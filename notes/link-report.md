@@ -1,10 +1,10 @@
 # Broken links to other websites
 
-Made by the GitHub link check (check-links.yml), Mondays 10:00, on 14 December 2026. Broken: 41.
+Made by the GitHub link check (check-links.yml), Mondays 10:00, on 15 December 2026. Broken: 60.
 
-Weekly check of every link from the site to other websites (22550 addresses). Made by tools/check_links.py; this issue is updated each week, and closes itself when nothing is broken.
+Weekly check of every link from the site to other websites (23860 addresses). Made by tools/check_links.py; this issue is updated each week, and closes itself when nothing is broken.
 
-## Broken (41)
+## Broken (60)
 
 - http://cynonculture.co.uk/wordpress/merthyr-tydfil/lewis-lewis-merthyr-riots-1831/ (404): on en/people/dic-penderyn.html, en/people/dic-penderyn.html, en/long-reads/merthyr-rising.html
 - https://archive.org/details/lifeofstsamsonof00balduoft (404): on en/long-reads/wealth-of-the-west.html, en/long-reads/wealth-of-the-west.html, en/long-reads/atlantic-sea-roads.html
@@ -14,7 +14,7 @@ Weekly check of every link from the site to other websites (22550 addresses). Ma
 - https://heritage.churchinwales.org.uk/CHR/ChurchDetails.aspx?id=3803 (404): on en/events/the-ricemarch-psalter.html, en/events/the-ricemarch-psalter.html, en/events/the-ricemarch-psalter.html
 - https://heritage.churchinwales.org.uk/CHR/ChurchDetails.aspx?id=4355 (404): on en/towns/llangammarch-wells.html, en/towns/llangammarch-wells.html, cy/trefi/llangammarch-wells.html
 - https://heritage.churchinwales.org.uk/CHR/ChurchDetails.aspx?id=4408 (404): on en/long-reads/radnor-forest-churches.html, en/long-reads/radnor-forest-churches.html, en/long-reads/radnor-forest-churches.html
-- https://heritage.churchinwales.org.uk/CHR/ChurchDetails.aspx?id=4419 (404): on en/events/the-swansea-blitz.html, en/events/the-swansea-blitz.html, en/events/the-swansea-blitz.html
+- https://heritage.churchinwales.org.uk/CHR/ChurchDetails.aspx?id=4419 (404): on en/people/percy-thomas.html, en/people/percy-thomas.html, en/events/the-swansea-blitz.html
 - https://heritage.churchinwales.org.uk/chr/ChurchDetails.aspx?id=4110 (404): on en/saints/gwent.html, en/saints/gwent.html, en/places/newport-cathedral.html
 - https://heritage.churchinwales.org.uk/church-heritage-record-st-dogfan-llanrhaeadr-yn-mochnant-1639 (404): on en/towns/llanrhaeadr-ym-mochnant.html, en/towns/llanrhaeadr-ym-mochnant.html, en/towns/llanrhaeadr-ym-mochnant.html
 - https://heritage.churchinwales.org.uk/church-heritage-record-st-patrick-llanbadrig-7704 (404): on en/events/patrick-goes-to-ireland.html, en/events/patrick-goes-to-ireland.html, cy/digwyddiadau/patrick-goes-to-ireland.html
@@ -22,6 +22,13 @@ Weekly check of every link from the site to other websites (22550 addresses). Ma
 - https://heritage.churchinwales.org.uk/church-heritage-record-st-teilo-llanddowror-3715 (404): on en/explore-learning.html, en/explore-learning.html, en/towns/llanddowror.html
 - https://heritagerecords.nationaltrust.org.uk/HBSMR/MonRecord.aspx?uid=MNA135108 (404): on en/towns/port-eynon.html, en/towns/port-eynon.html, cy/trefi/port-eynon.html
 - https://morristonorpheus.com/the-story-of-the-choir-1935-85 (404): on en/books-and-authors-online.html, en/online-sources.html, en/long-reads/male-voice-choirs.html
+- https://mylocalschool.gov.wales/School/6612122?lang=cy (no such website): on cy/pobl/dafydd-wigley.html, cy/pobl/dafydd-wigley.html
+- https://mylocalschool.gov.wales/School/6612122?lang=en (no such website): on en/people/dafydd-wigley.html, en/people/dafydd-wigley.html
+- https://mylocalschool.gov.wales/School/6614007?lang=en (no such website): on en/towns/penygroes.html, en/towns/penygroes.html, en/towns/penygroes.html
+- https://mylocalschool.gov.wales/School/6634020?lang=en (no such website): on en/towns/rhyl.html, en/towns/rhyl.html, en/events/the-first-welsh-medium-secondary-school.html
+- https://mylocalschool.gov.wales/School/6644018?lang=en (no such website): on en/events/the-first-welsh-medium-secondary-school.html, en/events/the-first-welsh-medium-secondary-school.html, cy/digwyddiadau/the-first-welsh-medium-secondary-school.html
+- https://mylocalschool.gov.wales/School/6672299?lang=en (no such website): on en/events/the-first-welsh-medium-state-school.html, en/events/the-first-welsh-medium-state-school.html, en/events/welsh-for-every-child.html
+- https://mylocalschool.gov.wales/School/6692396?lang=en (no such website): on en/people/eileen-beasley.html, en/people/eileen-beasley.html, cy/pobl/eileen-beasley.html
 - https://nation.cymru/culture/archivists-find-footage-of-s4cs-launch-night-on-a-40-year-old-vhs-tape (404): on en/events/gwynfor-and-s4c.html, en/events/gwynfor-and-s4c.html, en/events/gwynfor-and-s4c.html
 - https://nation.cymru/culture/archivists-find-footage-of-s4cs-launch-night-on-a-40-year-old-vhs-tape/ (404): on en/long-reads/welsh-revival.html, en/long-reads/welsh-revival.html, en/long-reads/welsh-revival.html
 - https://nation.cymru/culture/part-one-remembering-the-tonypandy-riots/ (404): on en/places/tonypandy.html, en/places/tonypandy.html, en/places/tonypandy.html
@@ -40,7 +47,19 @@ Weekly check of every link from the site to other websites (22550 addresses). Ma
 - https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Agricola*.html (404): on en/long-reads/wealth-of-the-west.html, en/long-reads/wealth-of-the-west.html, cy/erthyglau/cyfoeth-y-gorllewin.html
 - https://senedd.wales/media/fb3owhsv/bus-guide-n0000000000000000000000039591-english.pdf (404): on en/places/dolforwyn.html, en/3d/dolforwyn.html, cy/lleoedd/dolforwyn.html
 - https://theedgesusu.co.uk/?p=61562 (404): on en/people/bronwen-lewis.html, en/people/bronwen-lewis.html, en/people/bronwen-lewis.html
+- https://transdiffusion.org/2008/05/11/ryan_davies/ (no such website): on en/people/shane-williams.html, en/people/shane-williams.html, en/people/ryan-davies.html
+- https://transdiffusion.org/2025/11/01/serving-two-cultures/ (no such website): on en/explore-learning.html, en/explore-learning.html, en/onthisday.html
 - https://treasure1.tripod.com/starmounds.html (no such website): on en/long-reads/sun-stones.html, en/long-reads/sun-stones.html, cy/erthyglau/meini-ar-haul.html
+- https://web.archive.org/web/20160303223507/http://www.coflein.gov.uk/en/site/27548/details/ST+DWYNWEN& (404): on en/towns/newborough.html, en/towns/newborough.html, en/places/llysrhosyr.html
+- https://worldathletics.org/news/news/colin-jackson-launches-farewell-tour-with-win (404): on en/people/colin-jackson.html, en/people/colin-jackson.html, cy/pobl/colin-jackson.html
+- https://worldathletics.org/news/news/jackson-receives-cbe (404): on en/people/colin-jackson.html, en/people/colin-jackson.html, cy/pobl/colin-jackson.html
+- https://worldathletics.org/news/news/mens-110m-hurdles-final-6 (404): on en/events/a-world-record.html, en/events/a-world-record.html, cy/digwyddiadau/a-world-record.html
+- https://worldathletics.org/news/news/news-flash-liu-xiang-1288-world-110m-hurdle (404): on en/events/a-world-record.html, en/events/a-world-record.html, cy/digwyddiadau/a-world-record.html
+- https://worldathletics.org/news/news/time-rather-than-rivals-prepares-to-catch-up (404): on en/people/colin-jackson.html, en/people/colin-jackson.html, en/people/colin-jackson.html
+- https://worldathletics.org/results/world-athletics-championships/1993/4th-iaaf-world-championships-in-athletics-1/men/110-metres-hurdles/final/result (404): on en/events/a-world-record.html, en/events/a-world-record.html, cy/digwyddiadau/a-world-record.html
+- https://www.calonlan.wales/ (404): on en/people/daniel-james-gwyrosydd.html, en/people/daniel-james-gwyrosydd.html, en/people/daniel-james-gwyrosydd.html
+- https://www.calonlan.wales/daniel-james-gwyrosydd (404): on en/people/daniel-james-gwyrosydd.html, en/people/daniel-james-gwyrosydd.html, en/people/daniel-james-gwyrosydd.html
+- https://www.calonlan.wales/john-hughes (404): on en/people/john-henry-vivian.html, en/people/john-henry-vivian.html, en/people/daniel-james-gwyrosydd.html
 - https://www.culture.gouv.fr/en/Documentation-space/Repertoire-des-ressources-documentaires/Monuments-nationaux/Cairn-de-Barnenez (404): on en/long-reads/atlantic-sea-roads.html, en/long-reads/atlantic-sea-roads.html, cy/erthyglau/ffyrdd-mor-yr-iwerydd.html
 - https://www.johnnyowen.com/johnny_owen (404): on en/people/robbie-regan.html, en/people/robbie-regan.html, en/people/robbie-regan.html
 - https://www.shropshirestar.com/news/uk-news/2021/12/31/team-gb-boxer-made-mbe-says-late-grandfather-would-have-been-more-than-proud/ (404): on en/people/lauren-price.html, en/people/lauren-price.html, en/people/lauren-price.html
@@ -48,13 +67,16 @@ Weekly check of every link from the site to other websites (22550 addresses). Ma
 - https://www.vanhamel.nl/codecs/Enright_2006a (404): on en/long-reads/sutton-hoo-british-king.html, en/long-reads/sutton-hoo-british-king.html, en/long-reads/sutton-hoo-british-king.html
 - https://www.wrexhamheritage.wales/minera-lead-mines/ (404): on en/towns/coedpoeth.html, en/towns/coedpoeth.html, en/towns/coedpoeth.html
 
-## Plain http:// links (118)
+## Plain http:// links (122)
 
 - http://NationalArchives.gov.uk/doc/open-government-licence/version/1/: on en/picture-credits-c.html, en/picture-credits-w.html, en/castles.html
 - http://aleph.nkp.cz/F/?func=direct&doc_number=000084931&local_base=AUT: on en/people/gillian-clarke.html, en/people/gillian-clarke.html, en/people/gillian-clarke.html
 - http://cardiffrfc.com/1182-2: on en/people/gwyn-nicholls.html, en/people/gwyn-nicholls.html, en/events/wales-beat-the-all-blacks-1953.html
+- http://crwydro.co.uk/boduan/?page_id=38: on en/places/garn-boduan.html, en/places/garn-boduan.html, en/places/garn-boduan.html
 - http://crwydro.co.uk/boduan/?page_id=52: on en/royal-palaces.html, en/royal-palaces.html, en/towns/nefyn.html
+- http://crwydro.co.uk/boduan/?page_id=56: on en/places/garn-boduan.html, en/places/garn-boduan.html, cy/lleoedd/garn-boduan.html
 - http://cynonculture.co.uk/wordpress/merthyr-tydfil/lewis-lewis-merthyr-riots-1831/: on en/people/dic-penderyn.html, en/people/dic-penderyn.html, en/long-reads/merthyr-rising.html
+- http://disused-stations.org.uk/features/minera/index.shtml: on en/long-reads/minera-lead-mountain.html, en/long-reads/minera-lead-mountain.html, en/long-reads/minera-lead-mountain.html
 - http://dolgellau.wales/features/railway-town.php: on en/books-and-authors-online.html, en/online-sources.html, en/long-reads/lost-railway-stations.html
 - http://guardsmagazine.com/features/2024-summer/04-Camouflage%20smocks.html: on en/long-reads/welsh-at-cassino.html, en/long-reads/welsh-at-cassino.html, en/long-reads/welsh-at-cassino.html
 - http://history.powys.org.uk/history/common/price.html: on en/books/yny.html, en/books/yny.html, en/books/yny.html
@@ -156,6 +178,7 @@ Weekly check of every link from the site to other websites (22550 addresses). Ma
 - http://www.llanerchpress.com/book/category/celtic-interest/4/the-welsh-holy-greal-y-seint-greal/robert-williams/186143118X: on en/books-and-authors-saints.html, cy/books-and-authors-saints.html
 - http://www.llanerchpress.com/book/category/celtic-interest/4/two-lives-of-gildas/h-williams/0947992456: on en/books-and-authors-saints.html, cy/books-and-authors-saints.html
 - http://www.llechicymru.info/slatetradesjournal.english.htm: on en/towns/y-felinheli.html, en/towns/y-felinheli.html, en/towns/y-felinheli.html
+- http://www.musicweb-international.com/classRev/2003/Aug03/Jones_Aled.htm: on en/people/aled-jones.html, en/people/aled-jones.html, en/people/aled-jones.html
 - http://www.nuffield.ox.ac.uk/politics/aberfan/adf.htm: on en/events/aberfans-money-returned.html, en/events/aberfans-money-returned.html, en/events/aberfans-money-returned.html
 - http://www.offbeat.group.shef.ac.uk/statues/STUK_Driscoll_Jim.htm: on en/people/jim-driscoll.html, en/people/jim-driscoll.html, en/people/jim-driscoll.html
 - http://www.offbeat.group.shef.ac.uk/statues/STUK_Owen_Johnny.htm: on en/people/johnny-owen.html, en/people/johnny-owen.html, en/people/johnny-owen.html
@@ -169,7 +192,7 @@ Weekly check of every link from the site to other websites (22550 addresses). Ma
 - http://www.walesher1974.org/her/groups/GAT/media/GAT_Reports/GATreport_781_compressed.pdf: on en/visit/conwy.html, en/visit/conwy.html, en/texts/maelgwn.html
 - http://www.wg100.co.uk/number-three-company/: on en/long-reads/welsh-regiments-1944.html, en/long-reads/welsh-regiments-1944.html, en/long-reads/welsh-at-cassino.html
 
-## Could not check (5229)
+## Could not check (3912)
 
 These websites turned the checker away or were slow. They usually open fine in a browser, so they are not counted as broken.
 
@@ -182,13 +205,13 @@ These websites turned the checker away or were slow. They usually open fine in a
 - http://www.historyofparliamentonline.org/volume/1604-1629/member/myddelton-hugh-1560-1631 (401): on en/people/hugh-myddelton.html, cy/pobl/hugh-myddelton.html
 - http://www.historyofparliamentonline.org/volume/1754-1790/member/pennant-richard-1736-1808 (401): on en/people/richard-pennant.html, cy/pobl/richard-pennant.html
 - http://www.historyofparliamentonline.org/volume/1790-1820/member/williams-thomas-1737-1802 (401): on en/people/thomas-williams-llanidan.html, cy/pobl/thomas-williams-llanidan.html
-- http://www.walesher1974.org/her/groups/GAT/media/GAT_Reports/GATreport_781_compressed.pdf (timed out): on en/visit/conwy.html, en/visit/conwy.html, en/texts/maelgwn.html
-- https://aberystwyth.gov.uk/international-friendships/ (520): on en/people/briog.html, en/people/briog.html, en/people/briog.html
+- http://www.walesher1974.org/her/groups/GAT/media/GAT_Reports/GATreport_781_compressed.pdf (403): on en/visit/conwy.html, en/visit/conwy.html, en/texts/maelgwn.html
 - https://academic.oup.com/book/26898 (403): on index.html, en/further-reading.html, en/battles.html
 - https://agor.org.uk/cwm/themes/Life/society/language.asp (timed out): on en/events/a-million-welsh-speakers.html, en/events/a-million-welsh-speakers.html, en/events/a-million-welsh-speakers.html
 - https://agor.org.uk/cwm/themes/Life/society/migration.asp (timed out): on en/events/the-peak-of-coal.html, en/events/the-peak-of-coal.html, en/events/the-peak-of-coal.html
 - https://agor.org.uk/cwm/themes/Life/society/unions/south_wales_miners& (timed out): on en/events/the-fed.html, en/events/the-fed.html, en/events/the-fed.html
 - https://agor.org.uk/cwm/themes/people/noah_ablett.asp (timed out): on en/places/tonypandy.html, en/places/tonypandy.html, en/events/tonypandy-riots.html
+- https://american-interior.com/ ([Errno 111] Connection refused): on en/people/gruff-rhys.html, en/people/gruff-rhys.html, cy/pobl/gruff-rhys.html
 - https://americymru.net/geoff-brookes/blog/992/hywel-sele-and-the-demon-oak (403): on en/long-reads/lost-monuments.html, en/long-reads/lost-monuments.html, cy/erthyglau/henebion-coll.html
 - https://amgueddfa.cymru/ (403): on cy/online-sources.html, cy/index.html
 - https://amgueddfa.cymru/casgliadau/arlein/object/5fcf263a-b7b1-324f-81b2-e66090071da7 (403): on cy/athrawon/ancient.html
@@ -200,16 +223,33 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://ancientmonuments.uk/128141-bersham-ironworks-esclusham (403): on en/places/bersham-ironworks.html, en/places/bersham-ironworks.html, en/places/bersham-ironworks.html
 - https://ancientmonuments.uk/128253-bryn-cader-faner-round-cairn-talsarnau (403): on en/places/bryn-cader-faner-cairn-circle.html, en/places/bryn-cader-faner-cairn-circle.html, en/places/bryn-cader-faner-cairn-circle.html
 - https://ancientmonuments.uk/128422-caer-gai-roman-site-llanuwchllyn (403): on en/places/caer-gai.html, en/places/caer-gai.html, en/places/caer-gai.html
+- https://ancientmonuments.uk/128487-caersws-roman-fort-section-of-south-western-defences-caersws (403): on en/places/caersws-roman-fort.html, en/places/caersws-roman-fort.html, en/places/caersws-roman-fort.html
+- https://ancientmonuments.uk/128488-caersws-roman-fort-south-west-corner-defences-caersws (403): on en/places/caersws-roman-fort.html, en/places/caersws-roman-fort.html, en/places/caersws-roman-fort.html
+- https://ancientmonuments.uk/128490-caersws-roman-site-caersws (403): on en/places/caersws-roman-fort.html, en/places/caersws-roman-fort.html, en/places/caersws-roman-fort.html
+- https://ancientmonuments.uk/128606-carn-llidi-burial-chambers-st-davids-and-the-cathedral-close (403): on en/places/carn-wnda-llanwnda.html, en/places/carn-wnda-llanwnda.html, en/places/carn-llidi-burial-chambers.html
+- https://ancientmonuments.uk/128624-carn-wnda-burial-chamber-pencaer (403): on en/places/carn-wnda-llanwnda.html, en/places/carn-wnda-llanwnda.html, en/places/carn-wnda-llanwnda.html
 - https://ancientmonuments.uk/128658-carreg-bica-standing-stone-dyffryn-clydach (403): on en/places/drumau.html, en/places/drumau.html, en/places/drumau.html
 - https://ancientmonuments.uk/128706-castell-collen-llandrindod-wells (403): on en/places/castell-collen.html, en/places/castell-collen.html, en/places/castell-collen.html
+- https://ancientmonuments.uk/128904-cefnamwlch-burial-chamber-tudweiliog (403): on en/places/cefnamwlch-coetan-arthur.html, en/places/cefnamwlch-coetan-arthur.html, en/places/cefnamwlch-coetan-arthur.html
+- https://ancientmonuments.uk/128917-cerig-y-gof-burial-chamber-newport (403): on en/places/cerrig-y-gof-newport.html, en/places/cerrig-y-gof-newport.html, en/places/cerrig-y-gof-newport.html
 - https://ancientmonuments.uk/128921-cerrig-duon-stone-circle-llywel (403): on en/places/cerrig-duon-stone-circle.html, en/places/cerrig-duon-stone-circle.html, en/places/cerrig-duon-stone-circle.html
+- https://ancientmonuments.uk/129042-coetan-arthur-burial-chamber-st-davids-and-the-cathedral-close (403): on en/monuments.html, en/monuments.html, en/places/kings-quoit-manorbier.html
 - https://ancientmonuments.uk/129165-cross-on-croes-lwyd-farm-raglan (403): on en/towns/raglan.html, en/towns/raglan.html, en/places/rhaglan.html
+- https://ancientmonuments.uk/129412-dol-wilym-burial-chamber-llanboidy (403): on en/monuments.html, en/monuments.html, en/places/gwal-y-filiast-llanglydwen.html
+- https://ancientmonuments.uk/129707-garn-gilfach-burial-chamber-pencaer (403): on en/places/carn-wnda-llanwnda.html, en/places/carn-wnda-llanwnda.html, en/places/carn-wnda-llanwnda.html
 - https://ancientmonuments.uk/129917-harolds-stones-standing-stones-trellech-united (403): on en/places/harolds-stones-trellech.html, en/places/harolds-stones-trellech.html, en/places/harolds-stones-trellech.html
+- https://ancientmonuments.uk/130150-kanovium-roman-site-caerhun (403): on en/places/canovium-roman-fort.html, en/places/canovium-roman-fort.html, en/places/canovium-roman-fort.html
+- https://ancientmonuments.uk/130164-kings-quoit-burial-chamber-manorbier (403): on en/places/kings-quoit-manorbier.html, en/places/kings-quoit-manorbier.html, en/places/kings-quoit-manorbier.html
+- https://ancientmonuments.uk/130323-llech-y-tribedd-burial-chamber-nevern (403): on en/places/llech-y-drybedd-nevern.html, en/places/llech-y-drybedd-nevern.html, en/places/llech-y-drybedd-nevern.html
 - https://ancientmonuments.uk/130411-maen-llia-stone-maescar (403): on en/places/cerrig-duon-stone-circle.html, en/places/cerrig-duon-stone-circle.html, en/places/cerrig-duon-stone-circle.html
 - https://ancientmonuments.uk/130417-maen-madoc-ystradfellte (403): on en/places/maen-llia-standing-stone.html, en/places/maen-llia-standing-stone.html, en/places/maen-llia-standing-stone.html
+- https://ancientmonuments.uk/130717-neath-roman-site-blaenhonddan (403): on en/places/nidum-roman-fort.html, en/places/nidum-roman-fort.html, en/places/nidum-roman-fort.html
 - https://ancientmonuments.uk/130831-old-dynefwr-castle-cyngor-bro-dyffryn-cennen (403): on en/places/dinefwr.html, en/places/dinefwr.html, en/places/dinefwr.html
 - https://ancientmonuments.uk/130843-owain-glyndwrs-mount-corwen (403): on en/royal-palaces.html, en/royal-palaces.html, en/places/caerdrewyn.html
 - https://ancientmonuments.uk/130998-penmaenmawr-stone-circle-penmaenmawr (403): on en/people/huw-t-edwards.html, en/people/huw-t-edwards.html, en/places/druids-circle-penmaenmawr.html
+- https://ancientmonuments.uk/131295-roman-earthwork-north-east-of-caersws-revealed-by-aerial-photography-caersws (403): on en/places/caersws-roman-fort.html, en/places/caersws-roman-fort.html, en/places/caersws-roman-fort.html
+- https://ancientmonuments.uk/131747-the-veracius-stone-formerly-in-tudweiliog-dwyfer-aberdaron (403): on en/places/cefnamwlch-coetan-arthur.html, en/places/cefnamwlch-coetan-arthur.html, en/places/cefnamwlch-coetan-arthur.html
+- https://ancientmonuments.uk/131888-twlc-y-filliast-burial-chamber-llangynog (403): on en/places/twlc-y-filiast-llangynog.html, en/places/twlc-y-filiast-llangynog.html, en/places/twlc-y-filiast-llangynog.html
 - https://aps.org/publications/apsnews/201909/history.cfm (403): on en/people/william-grove.html, en/people/william-grove.html, en/people/tom-parry-jones.html
 - https://archaeologydataservice.ac.uk/archives/view/campbell_cba_2007/ (403): on en/books-and-authors-saints.html, en/places/dinaspowys-fort.html, en/places/dinaspowys-fort.html
 - https://archaeologydataservice.ac.uk/library/browse/issue.xhtml?recordId=1075279 (403): on en/towns/caldicot.html, en/towns/caldicot.html, en/towns/caldicot.html
@@ -217,6 +257,7 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://archifau.llyfrgell.cymru/index.php/jones-gwyn-1907-1999 (403): on en/onthisday-may.html, en/onthisday-may.html, en/people/james-dean-bradfield.html
 - https://archifau.llyfrgell.cymru/index.php/llyfr-cywyddau-sion-ap-william-ap-sion (403): on en/texts/huan.html, en/texts/huan.html, en/books/white.html
 - https://archifau.llyfrgell.cymru/index.php/richards-ceri-1903-1971 (403): on en/people/ross-lovegrove.html, en/people/ross-lovegrove.html, en/people/ceri-richards.html
+- https://archive.org/download/itineraryinwales00lelauoft/itineraryinwales00lelauoft_djvu.txt (500): on en/towns/kenfig.html, en/towns/kenfig.html, en/towns/kenfig.html
 - https://archives.library.wales/index.php/alun-lewis-1915-1944 (403): on en/towns/aberdare.html, en/towns/aberdare.html, en/people/alun-lewis.html
 - https://archives.library.wales/index.php/andes (403): on en/people/llwyd-ap-iwan.html, en/people/llwyd-ap-iwan.html, en/events/y-wladfa.html
 - https://archives.library.wales/index.php/breuddwyd-macsen-wledig (403): on en/people/elidir-mwynfawr.html, en/people/elidir-mwynfawr.html, en/people/nudd-hael.html
@@ -250,20 +291,6 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://archiveshub.jisc.ac.uk/data/gb386-a/48/1 (403): on en/people/david-jones-llandovery.html, en/people/david-jones-llandovery.html, en/long-reads/black-ox-bank.html
 - https://archiveshub.jisc.ac.uk/search/archives/26fda398-c6e1-344c-b483-2fc01ef15969 (403): on en/places/bala-bangor-college.html, en/places/bala-bangor-college.html, en/places/bala-bangor-college.html
 - https://archiveshub.jisc.ac.uk/search/archives/9c390075-1434-3030-9b8b-5f87af3246b8 (403): on en/places/further-education-colleges-of-wales.html, en/places/further-education-colleges-of-wales.html, en/places/further-education-colleges-of-wales.html
-- https://archwilio.org.uk/arch/query/page.php?watprn=GAT5114&dbname=gat&tbname=core (522): on en/towns/machynlleth.html, en/towns/machynlleth.html, cy/trefi/machynlleth.html
-- https://archwilio.org.uk/arch/query/page.php?watprn=GGAT00756w&dbname=ggat&tbname=core (522): on en/towns/margam.html, en/towns/margam.html, en/places/margam.html
-- https://archwilio.org.uk/arch/query/page.php?watprn=GGAT01124w&dbname=ggat&tbname=core (522): on en/people/julia-gillard.html, en/people/julia-gillard.html, cy/pobl/julia-gillard.html
-- https://archwilio.org.uk/her/chi3/report/page.php?watprn=CPAT130095 (522): on en/places/glyndyfrdwy.html, en/places/glyndyfrdwy.html, en/places/glyndyfrdwy.html
-- https://archwilio.org.uk/her/chi3/report/page.php?watprn=CPAT144279 (522): on en/long-reads/radnor-forest-churches.html, en/long-reads/radnor-forest-churches.html, en/long-reads/radnor-forest-churches.html
-- https://archwilio.org.uk/her/chi3/report/page.php?watprn=CPAT16124 (522): on en/people/thomas-jones-pencerrig.html, en/people/thomas-jones-pencerrig.html, en/places/cefnllys-castle.html
-- https://archwilio.org.uk/her/chi3/report/page.php?watprn=CPAT245 (522): on en/places/cwmhir.html, en/3d/cwmhir.html, cy/lleoedd/cwmhir.html
-- https://archwilio.org.uk/her/chi3/report/page.php?watprn=CPAT50092 (522): on en/places/dolforwyn.html, en/3d/dolforwyn.html, cy/lleoedd/dolforwyn.html
-- https://archwilio.org.uk/her/chi3/report/page.php?watprn=DAT5998 (522): on en/towns/llanddewi-brefi.html, en/towns/llanddewi-brefi.html, en/towns/llanddewi-brefi.html
-- https://archwilio.org.uk/her/chi3/report/page.php?watprn=GAT2816 (522): on en/royal-palaces.html, en/royal-palaces.html, en/places/caer-leb-romano-british-farm.html
-- https://archwilio.org.uk/her/chi3/report/page.php?watprn=GAT2908 (522): on recon/harlech/index.html
-- https://archwilio.org.uk/her/chi3/report/page.php?watprn=GAT5550 (522): on en/places/dolbadarn.html, en/3d/dolbadarn.html, cy/lleoedd/dolbadarn.html
-- https://archwilio.org.uk/her/chi3/report/page.php?watprn=GAT663 (522): on en/royal-palaces.html, en/royal-palaces.html, en/places/caerseion.html
-- https://archwilio.org.uk/her/chi3/report/page.php?watprn=GGATE008294 (522): on en/places/caerffili.html, en/3d/caerphilly.html, cy/lleoedd/caerffili.html
 - https://artuk.org/discover/artists/gibson-john-17901866 (403): on en/people/john-gibson.html, cy/pobl/john-gibson.html
 - https://artuk.org/discover/artists/john-augustus-edwin-18781961 (403): on en/people/augustus-john.html, cy/pobl/augustus-john.html
 - https://artuk.org/discover/artists/john-gwen-18761939 (403): on en/people/gwen-john.html, cy/pobl/gwen-john.html
@@ -273,548 +300,6 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://artuk.org/discover/artists/vicari-andrew-19382016 (403): on en/people/andrew-vicari.html, cy/pobl/andrew-vicari.html
 - https://artuk.org/discover/artists/williams-kyffin-19182006 (403): on en/people/kyffin-williams.html, cy/pobl/kyffin-williams.html
 - https://artuk.org/discover/stories/the-davies-sisters-collecting-art-for-wales (403): on en/towns/tregynon.html, en/towns/tregynon.html, en/people/gwendoline-margaret-davies.html
-- https://biography.wales/article/arc_s-PICT-THO-1758 (503): on en/people/thomas-picton.html, en/people/thomas-picton.html, en/people/thomas-picton.html
-- https://biography.wales/article/arc_s-RHYS-APT-1093 (503): on en/people/rhys-ap-tewdwr.html, en/people/rhys-ap-tewdwr.html, en/people/rhys-ap-tewdwr.html
-- https://biography.wales/article/s-ABRA-WIL-1842 (503): on en/long-reads/valleys-to-the-wells.html, en/long-reads/valleys-to-the-wells.html, en/long-reads/valleys-to-the-wells.html
-- https://biography.wales/article/s-ANEI-RIN-0550 (503): on en/literature.html, en/people/aneirin.html, en/people/aneirin.html
-- https://biography.wales/article/s-ANWY-EDW-1866 (503): on en/people/t-h-parry-williams.html, en/people/t-h-parry-williams.html, cy/pobl/t-h-parry-williams.html
-- https://biography.wales/article/s-BAIL-GLA-1700 (503): on en/long-reads/nantyglo-round-towers.html, en/long-reads/nantyglo-round-towers.html, en/long-reads/nantyglo-round-towers.html
-- https://biography.wales/article/s-BALL-JOH-1860 (503): on en/places/library.html, en/places/library.html, en/events/national-library-and-museum.html
-- https://biography.wales/article/s-BERN-ARD-1148 (503): on en/places/green-castle-llangain.html, en/places/green-castle-llangain.html, en/long-reads/wales-and-the-popes.html
-- https://biography.wales/article/s-BEVA-BRI-1698.html (503): on en/people/bridget-bevan.html, en/people/bridget-bevan.html, en/people/bridget-bevan.html
-- https://biography.wales/article/s-BLAC-JOH-1797 (503): on en/places/tintern.html, en/places/tintern.html, en/places/tintern.html
-- https://biography.wales/article/s-BLAY-NEY-1400 (503): on en/people/lewys-glyn-cothi.html, en/people/lewys-glyn-cothi.html, cy/pobl/lewys-glyn-cothi.html
-- https://biography.wales/article/s-BROC-YSG-0502 (503): on en/towns/meifod.html, en/towns/meifod.html, en/people/ystyffan.html
-- https://biography.wales/article/s-BRYC-APA-0419 (503): on en/towns/brecon.html, en/towns/brecon.html, en/towns/brecon.html
-- https://biography.wales/article/s-BRYN-ACH-0500 (503): on en/towns/newport-pembrokeshire.html, en/towns/newport-pembrokeshire.html, en/towns/newport-pembrokeshire.html
-- https://biography.wales/article/s-BUTE-BUT-1550 (503): on en/events/cardiff-becomes-a-city.html, en/events/cardiff-becomes-a-city.html, en/events/cardiff-becomes-a-city.html
-- https://biography.wales/article/s-CADE-APG-1175 (503): on en/battles/dinweiler-and-carmarthen-won-back.html, en/battles/dinweiler-and-carmarthen-won-back.html, en/battles/dinweiler-and-carmarthen-won-back.html
-- https://biography.wales/article/s-CADF-AN0-0550 (503): on en/towns/aberdaron.html, en/towns/aberdaron.html, en/towns/tywyn.html
-- https://biography.wales/article/s-CADW-ABB-1111 (503): on en/towns/welshpool.html, en/towns/welshpool.html, en/towns/welshpool.html
-- https://biography.wales/article/s-CADW-APG-1096 (503): on en/places/gaer-penrhos.html, en/places/gaer-penrhos.html, en/places/gaer-penrhos.html
-- https://biography.wales/article/s-CARA-APC-0550 (503): on en/towns/llangrannog.html, en/towns/llangrannog.html, en/towns/llangrannog.html
-- https://biography.wales/article/s-CARA-APG-1081 (503): on en/towns/chepstow.html, en/towns/chepstow.html, en/places/newport-castle-gwent.html
-- https://biography.wales/article/s-CATH-JON-1761 (503): on en/towns/buckley.html, en/towns/buckley.html, en/towns/buckley.html
-- https://biography.wales/article/s-CATR-BER-1534 (503): on en/people/harri-tudur.html, en/people/harri-tudur.html, en/people/harri-tudur.html
-- https://biography.wales/article/s-CHAR-THO-1755 (503): on en/explore-learning.html, en/explore-learning.html, en/explore-learning.html
-- https://biography.wales/article/s-CLOU-RIC-1570 (503): on en/people/catrin-o-ferain.html, en/people/catrin-o-ferain.html, en/people/catrin-o-ferain.html
-- https://biography.wales/article/s-CLOU-RIC-1570.html (503): on en/books-and-authors-online.html, en/online-sources.html, en/people/richard-clough.html
-- https://biography.wales/article/s-CLYN-MOR-1525 (503): on en/people/gruffydd-robert.html, en/people/gruffydd-robert.html, en/people/gruffydd-robert.html
-- https://biography.wales/article/s-CYBI-APS-0490 (503): on en/towns/holyhead.html, en/towns/holyhead.html, en/towns/holyhead.html
-- https://biography.wales/article/s-CYND-BRY-1155 (503): on en/towns/meifod.html, en/towns/meifod.html, en/towns/meifod.html
-- https://biography.wales/article/s-CYND-BRY-1155.html (503): on en/mabinogion/rhonabwy.html, en/mabinogion/rhonabwy.html, en/mabinogion/rhonabwy.html
-- https://biography.wales/article/s-CYNG-POW-0778 (503): on en/towns/llangollen.html, en/towns/llangollen.html, en/people/merfyn-frych.html
-- https://biography.wales/article/s-DAFY-ABE-1450 (503): on en/towns/carmarthen.html, en/towns/carmarthen.html, en/towns/carmarthen.html
-- https://biography.wales/article/s-DAFY-ABI-1440 (503): on en/towns/harlech.html, en/towns/harlech.html, en/people/dafydd-nanmor.html
-- https://biography.wales/article/s-DAFY-ABI-1440.html (503): on en/people/dafydd-ab-ifan-ab-einion.html, en/people/dafydd-ab-ifan-ab-einion.html, en/people/dafydd-ab-ifan-ab-einion.html
-- https://biography.wales/article/s-DAFY-ABO-1512 (503): on en/people/tudur-aled.html, en/people/tudur-aled.html, en/texts/gofyn-march.html
-- https://biography.wales/article/s-DAFY-APL-1420 (503): on en/people/harri-tudur.html, en/people/harri-tudur.html, en/people/harri-tudur.html
-- https://biography.wales/article/s-DAFY-APL-1420.html (503): on en/people/tydecho.html, en/people/tydecho.html, en/people/dafydd-llwyd-mathafarn.html
-- https://biography.wales/article/s-DAFY-BEN-1230 (503): on en/people/dafydd-benfras.html, en/people/dafydd-benfras.html, en/people/dafydd-benfras.html
-- https://biography.wales/article/s-DAFY-EPY-1460 (503): on en/texts/pen54.html, en/texts/pen54.html, cy/testunau/pen54.html
-- https://biography.wales/article/s-DAFY-GAM-1415 (503): on en/towns/brecon.html, en/towns/brecon.html, en/people/dafydd-gam.html
-- https://biography.wales/article/s-DAVI-BEN-1739 (503): on en/places/abergavenny-academy.html, en/places/abergavenny-academy.html, en/places/abergavenny-academy.html
-- https://biography.wales/article/s-DAVI-CAD-1849 (503): on en/onthisday-november.html, en/onthisday-november.html, en/people/goscombe-john.html
-- https://biography.wales/article/s-DAVI-CHA-1826 (503): on en/places/trefeca-college.html, en/places/trefeca-college.html, cy/lleoedd/trefeca-college.html
-- https://biography.wales/article/s-DAVI-DAV-1745 (503): on en/towns/llandysul.html, en/towns/llandysul.html, en/towns/llandysul.html
-- https://biography.wales/article/s-DAVI-DAV-1818 (503): on en/books-and-authors-online.html, en/online-sources.html, en/towns/llanidloes.html
-- https://biography.wales/article/s-DAVI-EDW-1796 (503): on en/people/david-jones-madagascar.html, en/people/david-jones-madagascar.html, en/places/brecon-memorial-college.html
-- https://biography.wales/article/s-DAVI-EVA-1826 (503): on en/places/swansea-training-college.html, en/places/swansea-training-college.html, en/places/swansea-training-college.html
-- https://biography.wales/article/s-DAVI-GET-1846 (503): on en/places/north-wales-baptist-college.html, en/places/north-wales-baptist-college.html, en/places/north-wales-baptist-college.html
-- https://biography.wales/article/s-DAVI-HOW-1716 (503): on en/events/the-methodist-revival.html, en/events/the-methodist-revival.html, en/events/the-methodist-revival.html
-- https://biography.wales/article/s-DAVI-HUG-1739 (503): on en/people/william-morris-anglesey.html, en/people/william-morris-anglesey.html, cy/pobl/william-morris-anglesey.html
-- https://biography.wales/article/s-DAVI-HUM-1871 (503): on en/events/the-book-of-the-three-birds.html, en/events/the-book-of-the-three-birds.html, en/events/the-book-of-the-three-birds.html
-- https://biography.wales/article/s-DAVI-JOH-1772 (503): on en/towns/llanfihangel-yng-ngwynfa.html, en/towns/llanfihangel-yng-ngwynfa.html, en/towns/llanfihangel-yng-ngwynfa.html
-- https://biography.wales/article/s-DAVI-RIC-1833 (503): on en/onthisday.html, en/onthisday.html, en/onthisday-january.html
-- https://biography.wales/article/s-DAVI-WAL-1761 (503): on en/towns/llanrhaeadr-ym-mochnant.html, en/towns/llanrhaeadr-ym-mochnant.html, en/towns/llanrhaeadr-ym-mochnant.html
-- https://biography.wales/article/s-DAVI-WIL-1593 (503): on en/towns/beaumaris.html, en/towns/beaumaris.html, en/places/beaumaris.html
-- https://biography.wales/article/s-DEIN-IOL-0584 (503): on en/towns/bangor.html, en/towns/bangor.html, en/people/pabo-post-prydain.html
-- https://biography.wales/article/s-DEIO-ABI-1460 (503): on en/events/the-red-dragon-made-official.html, en/events/the-red-dragon-made-official.html, en/events/the-red-dragon-made-official.html
-- https://biography.wales/article/s-DERF-JON-1824 (503): on en/people/r-j-derfel.html, en/people/r-j-derfel.html, en/people/r-j-derfel.html
-- https://biography.wales/article/s-DEWI-NES-1120 (503): on en/people/rhys-ap-tewdwr.html, en/people/rhys-ap-tewdwr.html, en/people/rhys-ap-tewdwr.html
-- https://biography.wales/article/s-DOGM-SAN-0500 (503): on en/towns/st-dogmaels.html, en/towns/st-dogmaels.html, en/towns/mynachlog-ddu.html
-- https://biography.wales/article/s-DRIS-JAM-1880 (503): on en/onthisday-december.html, en/onthisday-december.html, en/people/jim-driscoll.html
-- https://biography.wales/article/s-DUNA-BWR-0505 (503): on en/events/battle-of-chester.html, en/events/battle-of-chester.html, en/events/battle-of-chester.html
-- https://biography.wales/article/s-EDWA-CHA-1628.html (503): on en/people/huw-morys.html, en/people/huw-morys.html, en/people/charles-edwards.html
-- https://biography.wales/article/s-EDWA-ELL-1844 (503): on en/places/bala-college.html, en/places/bala-college.html, cy/lleoedd/bala-college.html
-- https://biography.wales/article/s-EDWA-LEW-1809 (503): on en/towns/bala.html, en/towns/bala.html, en/people/thomas-charles.html
-- https://biography.wales/article/s-EDWA-LEW-1809.html (503): on en/people/ieuan-gwyllt.html, en/people/ieuan-gwyllt.html, en/people/samuel-roberts-sr.html
-- https://biography.wales/article/s-EDWA-MOR-1858 (503): on en/onthisday-may.html, en/onthisday-may.html, en/towns/llanuwchllyn.html
-- https://biography.wales/article/s-EDWA-THO-1739 (503): on en/books-and-authors-lit.html, en/towns/denbigh.html, en/towns/denbigh.html
-- https://biography.wales/article/s-EDWA-THO-1863 (503): on en/onthisday-march.html, en/onthisday-march.html, en/towns/penrhyndeudraeth.html
-- https://biography.wales/article/s-EDWA-WIL-1719 (503): on en/towns/morriston.html, en/towns/morriston.html, en/towns/morriston.html
-- https://biography.wales/article/s-EDWI-N00-1073 (503): on en/places/cantref-tegeingl.html, en/places/cantref-tegeingl.html, en/places/cantref-tegeingl.html
-- https://biography.wales/article/s-EINI-APM-1237 (503): on en/people/gruffudd-ap-llywelyn-fawr.html, en/people/gruffudd-ap-llywelyn-fawr.html, en/people/gruffudd-ap-llywelyn-fawr.html
-- https://biography.wales/article/s-ELLI-SAN-0550 (503): on en/towns/llanelli.html, en/towns/llanelli.html, en/towns/llanelli.html
-- https://biography.wales/article/s-EUDD-OGW-0600 (503): on en/towns/llandaff.html, en/towns/llandaff.html, en/towns/llandaff.html
-- https://biography.wales/article/s-EVAN-CAD-1664 (503): on en/events/the-welsh-tract.html, en/events/the-welsh-tract.html, cy/digwyddiadau/the-welsh-tract.html
-- https://biography.wales/article/s-EVAN-JOH-1770 (503): on en/people/gruff-rhys.html, en/people/gruff-rhys.html, en/people/madog.html
-- https://biography.wales/article/s-EVAN-SIL-1818 (503): on en/people/john-davies-mallwyd.html, en/people/john-davies-mallwyd.html, en/people/john-davies-mallwyd.html
-- https://biography.wales/article/s-EVAN-THE-1693 (503): on en/books-and-authors-online.html, en/online-sources.html, en/towns/llanwrtyd-wells.html
-- https://biography.wales/article/s-EVAN-THO-1859 (503): on en/people/leoline-jenkins.html, en/people/leoline-jenkins.html, en/people/bonnie-tyler.html
-- https://biography.wales/article/s-EVAN-WIL-1718 (503): on en/places/carmarthen-academy.html, en/places/carmarthen-academy.html, en/places/carmarthen-academy.html
-- https://biography.wales/article/s-FRAN-GRA-1814 (503): on en/people/john-dillwyn-llewelyn.html, en/people/john-dillwyn-llewelyn.html, en/places/swansea-museum.html
-- https://biography.wales/article/s-GIBS-JOH-1790 (503): on en/towns/llangernyw.html, en/towns/llangernyw.html, en/towns/llangernyw.html
-- https://biography.wales/article/s-GILD-AS0-0495 (503): on en/people/caw-o-brydyn.html, en/people/caw-o-brydyn.html, en/people/gildas.html
-- https://biography.wales/article/s-GRIF-ROG-1708 (503): on en/places/brynllywarch-academy.html, en/places/brynllywarch-academy.html, en/places/brynllywarch-academy.html
-- https://biography.wales/article/s-GRIF-VAV-1741 (503): on en/places/carmarthen-academy.html, en/places/carmarthen-academy.html, en/places/carmarthen-academy.html
-- https://biography.wales/article/s-GRIF-WAL-1845 (503): on en/towns/merthyr-tydfil.html, en/towns/merthyr-tydfil.html, en/people/samuel-griffith.html
-- https://biography.wales/article/s-GRUF-APN-1425 (503): on en/people/dafydd-ab-edmwnd.html, en/people/dafydd-ab-edmwnd.html, en/people/dafydd-ab-edmwnd.html
-- https://biography.wales/article/s-GRUF-APN-1425.html (503): on en/people/gruffudd-ap-nicolas.html, en/people/gruffudd-ap-nicolas.html, en/people/gruffudd-ap-nicolas.html
-- https://biography.wales/article/s-GRUF-APR-1090 (503): on en/people/gruffudd-ap-cynan.html, en/people/gruffudd-ap-cynan.html, en/people/rhys-ap-tewdwr.html
-- https://biography.wales/article/s-GRUF-APY-1280 (503): on en/people/hywel-fychan.html, en/people/hywel-fychan.html, en/people/gruffudd-ab-yr-ynad-coch.html
-- https://biography.wales/article/s-GRUF-LLW-1335 (503): on en/towns/llangefni.html, en/towns/llangefni.html, en/towns/llangefni.html
-- https://biography.wales/article/s-GRUF-LLW-1380 (503): on en/people/owain-glyndwr.html, en/people/owain-glyndwr.html, cy/pobl/owain-glyndwr.html
-- https://biography.wales/article/s-GRUF-THO-1815 (503): on en/people/benjamin-hall.html, en/people/benjamin-hall.html, en/people/john-thomas-pencerdd-gwalia.html
-- https://biography.wales/article/s-GUES-DOW-1722 (503): on en/towns/merthyr-tydfil.html, en/towns/merthyr-tydfil.html, en/people/john-guest.html
-- https://biography.wales/article/s-GWAL-APM-1130 (503): on en/people/meilyr-brydydd.html, en/people/meilyr-brydydd.html, en/people/meilyr-brydydd.html
-- https://biography.wales/article/s-GWEN-FER-1100 (503): on en/topics/women.html, en/towns/kidwelly.html, en/towns/kidwelly.html
-- https://biography.wales/article/s-GWEN-FFR-0600 (503): on en/towns/holywell.html, en/towns/holywell.html, en/people/deifer.html
-- https://biography.wales/article/s-GWEN-WYN-1216 (503): on en/people/owain-cyfeiliog.html, en/people/owain-cyfeiliog.html, en/people/owain-cyfeiliog.html
-- https://biography.wales/article/s-GWER-MEC-1462 (503): on en/people/dafydd-llwyd-mathafarn.html, en/people/dafydd-llwyd-mathafarn.html, en/people/dafydd-llwyd-mathafarn.html
-- https://biography.wales/article/s-GWIL-DDU-1280 (503): on en/texts/crist-iesu-lleufer.html, en/texts/crist-iesu-lleufer.html, cy/testunau/crist-iesu-lleufer.html
-- https://biography.wales/article/s-GWYN-BRY-1180 (503): on en/texts/cynddelw-arwyrain-rhys.html, en/texts/cynddelw-arwyrain-rhys.html, en/texts/cynddelw-arwyrain-rhys.html
-- https://biography.wales/article/s-HERB-WIL-1469 (503): on en/books-and-authors-online.html, en/online-sources.html, en/towns/pembroke.html
-- https://biography.wales/article/s-HEYL-ROW-1562 (503): on en/long-reads/nation-of-readers.html, en/long-reads/nation-of-readers.html, en/long-reads/nation-of-readers.html
-- https://biography.wales/article/s-HIGG-DAN-1691 (503): on en/places/brynllywarch-academy.html, en/places/brynllywarch-academy.html, cy/lleoedd/brynllywarch-academy.html
-- https://biography.wales/article/s-HOMF-RAY-1726 (503): on en/people/edward-thomas.html, en/people/edward-thomas.html, en/people/edward-thomas.html
-- https://biography.wales/article/s-HOPC-APT-1330 (503): on en/people/hywel-fychan.html, en/people/hywel-fychan.html, en/people/hywel-fychan.html
-- https://biography.wales/article/s-HOWE-JAM-1594 (503): on en/towns/llangammarch-wells.html, en/towns/llangammarch-wells.html, en/towns/llangammarch-wells.html
-- https://biography.wales/article/s-HUGH-EDW-1831 (503): on en/onthisday-january.html, en/onthisday-january.html, en/people/david-edward-hughes.html
-- https://biography.wales/article/s-HUGH-JAN-1811 (503): on en/towns/llanfihangel-yng-ngwynfa.html, en/towns/llanfihangel-yng-ngwynfa.html, cy/trefi/llanfihangel-yng-ngwynfa.html
-- https://biography.wales/article/s-HUGH-JOH-1775 (503): on en/towns/llanfihangel-yng-ngwynfa.html, en/towns/llanfihangel-yng-ngwynfa.html, en/towns/llanfihangel-yng-ngwynfa.html
-- https://biography.wales/article/s-HUGH-JOH-1814 (503): on en/towns/merthyr-tydfil.html, en/towns/merthyr-tydfil.html, en/people/john-hughes-yuzovka.html
-- https://biography.wales/article/s-HUGH-JON-1721 (503): on en/people/gwallter-mechain.html, en/people/gwallter-mechain.html, en/people/huw-morys.html
-- https://biography.wales/article/s-HUGH-MIC-1752 (503): on en/people/edward-hughes-kinmel.html, en/people/edward-hughes-kinmel.html, en/people/edward-hughes-kinmel.html
-- https://biography.wales/article/s-HUGH-PHI-1851 (503): on en/people/elizabeth-phillips-hughes.html, en/people/elizabeth-phillips-hughes.html, en/people/elizabeth-phillips-hughes.html
-- https://biography.wales/article/s-HUGH-ROB-1827 (503): on en/people/edward-hughes-kinmel.html, en/people/edward-hughes-kinmel.html, en/people/edward-hughes-kinmel.html
-- https://biography.wales/article/s-HUGH-STE-1622 (503): on en/people/charles-edwards.html, en/people/charles-edwards.html, en/people/charles-edwards.html
-- https://biography.wales/article/s-HUMP-CHA-1836 (503): on en/events/schools-for-every-county.html, en/events/schools-for-every-county.html
-- https://biography.wales/article/s-HUMP-HUM-1648 (503): on en/books-and-authors-online.html, en/online-sources.html, en/towns/penrhyndeudraeth.html
-- https://biography.wales/article/s-HUW0-DAI-1568 (503): on en/events/the-caerwys-eisteddfod.html, en/events/the-caerwys-eisteddfod.html, cy/digwyddiadau/the-caerwys-eisteddfod.html
-- https://biography.wales/article/s-HUW0-LLW-1431 (503): on en/people/dafydd-gam.html, en/people/dafydd-gam.html, en/texts/pen54.html
-- https://biography.wales/article/s-HYWE-ABO-1170 (503): on en/people/hywel-ab-owain.html, en/people/hywel-ab-owain.html, en/people/hywel-ab-owain.html
-- https://biography.wales/article/s-HYWE-APG-1381 (503): on en/towns/criccieth.html, en/towns/criccieth.html, en/towns/llanystumdwy.html
-- https://biography.wales/article/s-JENK-JOH-1770 (503): on en/events/the-gorsedd-joins-the-eisteddfod.html, en/events/the-gorsedd-joins-the-eisteddfod.html, en/events/the-gorsedd-joins-the-eisteddfod.html
-- https://biography.wales/article/s-JENK-JOS-1859 (503): on en/events/the-great-revival.html, en/events/the-great-revival.html, en/events/the-great-revival.html
-- https://biography.wales/article/s-JENK-LEO-1625 (503): on en/towns/llantrisant.html, en/towns/llantrisant.html, en/towns/llantrisant.html
-- https://biography.wales/article/s-JENK-LEO-1625.html (503): on en/books-and-authors-online.html, en/online-sources.html, en/people/leoline-jenkins.html
-- https://biography.wales/article/s-JOB0-THO-1867 (503): on en/towns/ammanford.html, en/towns/ammanford.html, en/towns/llandybie.html
-- https://biography.wales/article/s-JOHN-APJ-1625 (503): on en/towns/ruabon.html, en/towns/ruabon.html, en/towns/ruabon.html
-- https://biography.wales/article/s-JOHN-GRI-1831 (503): on en/onthisday.html, en/onthisday.html, en/onthisday-december.html
-- https://biography.wales/article/s-JOHN-GRI-1831.html (503): on en/people/griffith-john.html, en/people/griffith-john.html, en/people/griffith-john.html
-- https://biography.wales/article/s-JOHN-THO-1748 (503): on en/books-and-authors-online.html, en/online-sources.html, en/people/thomas-johnes.html
-- https://biography.wales/article/s-JONE-AMB-1848 (503): on en/onthisday-march.html, en/onthisday-march.html, en/towns/abergele.html
-- https://biography.wales/article/s-JONE-BEN-1756 (503): on en/places/abergavenny-academy.html, en/places/abergavenny-academy.html, en/places/abergavenny-academy.html
-- https://biography.wales/article/s-JONE-DAF-1711 (503): on en/books-and-authors-online.html, en/online-sources.html, en/towns/llandovery.html
-- https://biography.wales/article/s-JONE-DAN-1822 (503): on en/welsh-overseas.html, en/welsh-overseas.html, en/welsh-overseas.html
-- https://biography.wales/article/s-JONE-DAV-1708 (503): on en/texts/huw-morys-love.html, en/texts/huw-morys-love.html, en/texts/huw-morys-love.html
-- https://biography.wales/article/s-JONE-DAV-1797 (503): on en/people/david-griffiths-missionary.html, en/people/david-griffiths-missionary.html, en/people/david-griffiths-missionary.html
-- https://biography.wales/article/s-JONE-DAV-1797.html (503): on en/people/elfed.html, en/people/elfed.html, en/people/elfed.html
-- https://biography.wales/article/s-JONE-DAV-1803 (503): on en/towns/llanybydder.html, en/towns/llanybydder.html, cy/trefi/llanybydder.html
-- https://biography.wales/article/s-JONE-EDM-1702 (503): on en/places/abergavenny-academy.html, en/places/abergavenny-academy.html, en/places/abergavenny-academy.html
-- https://biography.wales/article/s-JONE-EDW-1752 (503): on en/books-and-authors-online.html, en/online-sources.html, en/people/bardd-y-brenin.html
-- https://biography.wales/article/s-JONE-EVA-1820 (503): on en/people/ieuan-gwynedd.html, en/people/ieuan-gwynedd.html, en/people/ieuan-gwynedd.html
-- https://biography.wales/article/s-JONE-EVA-1840 (503): on en/towns/rhyl.html, en/towns/rhyl.html, cy/trefi/rhyl.html
-- https://biography.wales/article/s-JONE-GRI-1683 (503): on en/explore-learning.html, en/explore-learning.html, en/onthisday.html
-- https://biography.wales/article/s-JONE-HEN-1852 (503): on en/towns/brynamman.html, en/towns/brynamman.html, en/towns/llangernyw.html
-- https://biography.wales/article/s-JONE-HEN-1852.html (503): on en/people/henry-jones.html, en/people/henry-jones.html, en/people/henry-jones.html
-- https://biography.wales/article/s-JONE-JHN-1818 (503): on en/people/richard-pennant.html, en/people/richard-pennant.html, en/people/john-jones-seryddwr.html
-- https://biography.wales/article/s-JONE-JOH-1578 (503): on en/people/robert-vaughan-hengwrt.html, en/people/robert-vaughan-hengwrt.html, en/texts/huail.html
-- https://biography.wales/article/s-JONE-JOH-1766 (503): on en/books-and-authors-online.html, en/online-sources.html, en/people/jac-glan-y-gors.html
-- https://biography.wales/article/s-JONE-JOH-1792 (503): on en/people/benjamin-hall.html, en/people/benjamin-hall.html, en/people/gwallter-mechain.html
-- https://biography.wales/article/s-JONE-VIR-1856 (503): on en/towns/cardiff.html, en/towns/cardiff.html, en/towns/cardiff.html
-- https://biography.wales/article/s-LAUG-ROW-1676 (503): on en/towns/laugharne.html, en/towns/laugharne.html, en/people/john-poyer.html
-- https://biography.wales/article/s-LEE0-ROW-1543 (503): on en/long-reads/laws-in-wales-acts.html, en/long-reads/laws-in-wales-acts.html, en/long-reads/laws-in-wales-acts.html
-- https://biography.wales/article/s-LEWE-LLE-1798 (503): on en/places/st-davids-college-lampeter.html, en/places/st-davids-college-lampeter.html, en/places/university-of-wales-trinity-saint-david.html
-- https://biography.wales/article/s-LEWI-DAV-1617 (503): on en/towns/abergavenny.html, en/towns/abergavenny.html, en/towns/abergavenny.html
-- https://biography.wales/article/s-LEWI-FRA-1780 (503): on en/long-reads/rebecca-riots.html, en/long-reads/rebecca-riots.html, en/long-reads/rebecca-riots.html
-- https://biography.wales/article/s-LEWI-GEO-1763 (503): on en/places/brecon-memorial-college.html, en/places/brecon-memorial-college.html, en/places/brecon-memorial-college.html
-- https://biography.wales/article/s-LEWI-GLY-1447 (503): on en/towns/guilsfield.html, en/towns/guilsfield.html, en/towns/llanybydder.html
-- https://biography.wales/article/s-LEWI-HER-1858 (503): on en/events/national-library-and-museum.html, en/events/national-library-and-museum.html, en/events/national-library-and-museum.html
-- https://biography.wales/article/s-LEWI-JEN-1760 (503): on en/places/brecon-memorial-college.html, en/places/brecon-memorial-college.html, en/places/brecon-memorial-college.html
-- https://biography.wales/article/s-LEWI-JOH-1616 (503): on en/places/barland-motte.html, en/places/barland-motte.html, en/long-reads/john-lewis-history-of-great-britain.html
-- https://biography.wales/article/s-LEWI-LEW-1793 (503): on en/towns/hirwaun.html, en/towns/hirwaun.html, en/towns/hirwaun.html
-- https://biography.wales/article/s-LEWI-RIC-1807 (503): on en/towns/port-talbot.html, en/towns/port-talbot.html, en/towns/port-talbot.html
-- https://biography.wales/article/s-LEWI-RIC-1807.html (503): on en/towns/aberdare.html, en/towns/aberdare.html, en/towns/aberdare.html
-- https://biography.wales/article/s-LEWI-THO-1837 (503): on en/topics/industry.html, en/topics/industry.html, en/towns/trehafod.html
-- https://biography.wales/article/s-LEWI-TMS-1837 (503): on en/places/bala-bangor-college.html, en/places/bala-bangor-college.html, en/places/bala-bangor-college.html
-- https://biography.wales/article/s-LEWI-WIL-1831 (503): on en/towns/aberdare.html, en/towns/aberdare.html, en/long-reads/eisteddfod.html
-- https://biography.wales/article/s-LHUY-EDW-1660 (503): on en/topics/science.html, en/topics/science.html, en/people/edward-lhuyd.html
-- https://biography.wales/article/s-LLAW-DDE-1450 (503): on en/towns/pontarddulais.html, en/towns/pontarddulais.html, en/towns/pontarddulais.html
-- https://biography.wales/article/s-LLEI-THO-1513 (503): on en/towns/neath.html, en/towns/neath.html, en/places/neathabbey.html
-- https://biography.wales/article/s-LLEW-WIL-1735 (503): on en/places/abergavenny-academy.html, en/places/abergavenny-academy.html, en/places/abergavenny-academy.html
-- https://biography.wales/article/s-LLOY-DAV-1805 (503): on en/places/carmarthen-academy.html, en/places/carmarthen-academy.html, en/places/carmarthen-academy.html
-- https://biography.wales/article/s-LLOY-DOL-1292 (503): on en/towns/meifod.html, en/towns/meifod.html, en/people/john-ap-john.html
-- https://biography.wales/article/s-LLOY-THO-1765 (503): on en/places/carmarthen-academy.html, en/places/carmarthen-academy.html, cy/lleoedd/carmarthen-academy.html
-- https://biography.wales/article/s-LLOY-WIL-1627 (503): on en/books-and-authors-online.html, en/online-sources.html, en/towns/st-asaph.html
-- https://biography.wales/article/s-LLYW-API-1173 (503): on en/books-and-authors-online.html, en/online-sources.html, en/towns/dolwyddelan.html
-- https://biography.wales/article/s-LLYW-HEN-0550 (503): on en/people/hywel-fychan.html, en/people/hywel-fychan.html, en/people/coel-hen.html
-- https://biography.wales/article/s-LLYW-SIO-1540 (503): on en/towns/bridgend.html, en/towns/bridgend.html, en/people/llywelyn-sion.html
-- https://biography.wales/article/s-MAB0-CLO-1380 (503): on en/long-reads/llanafan-fawr.html, en/long-reads/llanafan-fawr.html, cy/erthyglau/llanafan-fawr.html
-- https://biography.wales/article/s-MACK-HUM-1657 (503): on en/towns/neath.html, en/towns/neath.html, en/towns/neath.html
-- https://biography.wales/article/s-MADO-ALE-1774 (503): on en/towns/porthmadog.html, en/towns/porthmadog.html, en/people/dewi-wyn-o-eifion.html
-- https://biography.wales/article/s-MADO-APG-1236 (503): on en/people/elisedd.html, en/people/elisedd.html, en/people/madog-ap-gruffudd-maelor.html
-- https://biography.wales/article/s-MADO-APG-1250 (503): on en/texts/geni-crist.html, en/texts/geni-crist.html, en/texts/geni-crist.html
-- https://biography.wales/article/s-MADO-APL-1294 (503): on en/towns/conwy.html, en/towns/conwy.html, en/towns/llanfair-caereinion.html
-- https://biography.wales/article/s-MADO-APM-1160 (503): on en/towns/overton-on-dee.html, en/towns/overton-on-dee.html, en/towns/overton-on-dee.html
-- https://biography.wales/article/s-MADO-APM-1160.html (503): on en/mabinogion/rhonabwy.html, en/mabinogion/rhonabwy.html, en/mabinogion/rhonabwy.html
-- https://biography.wales/article/s-MADO-BEN-1320 (503): on en/people/madog-benfras.html, en/people/madog-benfras.html, en/people/madog-benfras.html
-- https://biography.wales/article/s-MAEL-ABO-1173 (503): on en/events/owain-gwynedd-dies.html, en/events/owain-gwynedd-dies.html
-- https://biography.wales/article/s-MAEL-APR-1170 (503): on en/people/maelgwn-ap-rhys.html, en/people/maelgwn-ap-rhys.html, en/people/maelgwn-ap-rhys.html
-- https://biography.wales/article/s-MAEL-APR-1170.html (503): on en/places/tenby-castle.html, en/places/tenby-castle.html, en/events/the-lord-rhys-dies.html
-- https://biography.wales/article/s-MAEL-GWY-0547 (503): on en/royal-palaces.html, en/royal-palaces.html, en/towns/deganwy.html
-- https://biography.wales/article/s-MAEL-GWY-0547.html (503): on en/texts/pen54.html, en/texts/pen54.html, cy/testunau/pen54.html
-- https://biography.wales/article/s-MALO-SAN-0550 (503): on en/saints/morgannwg.html, en/saints/morgannwg.html, en/people/malo.html
-- https://biography.wales/article/s-MANS-FRA-1579 (503): on en/events/jesus-college-oxford.html, en/events/jesus-college-oxford.html, cy/digwyddiadau/jesus-college-oxford.html
-- https://biography.wales/article/s-MAP0-WAL-1140 (503): on en/people/walter-map.html, en/texts/walter-map.html
-- https://biography.wales/article/s-MARE-ABO-0999 (503): on en/people/hywel-dda.html, en/people/hywel-dda.html, en/people/maredudd-ab-owain.html
-- https://biography.wales/article/s-MARG-VCH-1696 (503): on en/people/marged-ferch-ifan.html, en/people/marged-ferch-ifan.html, en/people/marged-ferch-ifan.html
-- https://biography.wales/article/s-MAUR-HEN-1634 (503): on en/books-and-authors-online.html, en/online-sources.html, en/long-reads/maesyronnen.html
-- https://biography.wales/article/s-MAUR-WIL-1542 (503): on en/people/sir-john-owen.html, en/people/sir-john-owen.html, en/people/sir-john-owen.html
-- https://biography.wales/article/s-MAUR-WIL-1680 (503): on en/people/charles-edwards.html, en/people/charles-edwards.html, en/people/robert-vaughan-hengwrt.html
-- https://biography.wales/article/s-MORG-ELU-1870 (503): on en/people/lewis-jones-patagonia.html, en/people/lewis-jones-patagonia.html, en/people/lewis-jones-patagonia.html
-- https://biography.wales/article/s-MORG-FYC-1288 (503): on en/long-reads/kenfig-under-the-sand.html, en/long-reads/kenfig-under-the-sand.html, cy/erthyglau/cynffig-dan-y-tywod.html
-- https://biography.wales/article/s-MORG-GAM-1241 (503): on en/towns/neath.html, en/towns/neath.html, en/towns/port-talbot.html
-- https://biography.wales/article/s-MORG-GRI-1700 (503): on en/topics/sport.html, en/topics/sport.html, en/topics/sport.html
-- https://biography.wales/article/s-MORG-HEN-0975 (503): on en/people/hywel-dda.html, en/people/hywel-dda.html, en/people/morgan-hen.html
-- https://biography.wales/article/s-MORG-HEN-1635 (503): on en/onthisday-august.html, en/onthisday-august.html, en/people/henry-morgan.html
-- https://biography.wales/article/s-MORG-MWY-0730 (503): on en/people/morgan-mwynfawr.html, en/people/morgan-mwynfawr.html, en/people/morgan-mwynfawr.html
-- https://biography.wales/article/s-MORG-WIL-1545 (503): on en/explore-learning.html, en/explore-learning.html, en/onthisday.html
-- https://biography.wales/article/s-MORG-WIL-1815 (503): on en/people/r-w-morgan.html, en/people/r-w-morgan.html, en/people/r-w-morgan.html
-- https://biography.wales/article/s-MORR-EDW-1607 (503): on en/books-and-authors-online.html, en/online-sources.html, en/people/ieuan-gwas-padrig.html
-- https://biography.wales/article/s-MORR-JOH-1813 (503): on en/places/brecon-memorial-college.html, en/places/brecon-memorial-college.html, en/places/brecon-memorial-college.html
-- https://biography.wales/article/s-MORR-JOH-1864 (503): on en/people/john-morris-jones.html, en/people/john-morris-jones.html, en/people/john-morris-jones.html
-- https://biography.wales/article/s-MORR-LEW-1701 (503): on en/topics/science.html, en/topics/science.html, en/people/richard-morris.html
-- https://biography.wales/article/s-MORR-RIC-1703 (503): on en/people/william-jones.html, en/people/william-jones.html, en/people/lewis-morris.html
-- https://biography.wales/article/s-MORR-RIC-1703.html (503): on en/people/richard-morris.html, en/people/richard-morris.html, en/people/richard-morris.html
-- https://biography.wales/article/s-MORR-ROB-1768 (503): on en/towns/morriston.html, en/towns/morriston.html, en/towns/morriston.html
-- https://biography.wales/article/s-NONN-000-0450 (503): on en/towns/st-davids.html, en/towns/st-davids.html, en/people/non.html
-- https://biography.wales/article/s-OWAI-APC-1116 (503): on en/people/cadwgan-ap-bleddyn.html, en/people/cadwgan-ap-bleddyn.html, en/people/cadwgan-ap-bleddyn.html
-- https://biography.wales/article/s-OWAI-APG-1260 (503): on en/people/dafydd-ap-gruffudd.html, en/people/dafydd-ap-gruffudd.html, en/people/gruffudd-ap-llywelyn-fawr.html
-- https://biography.wales/article/s-OWAI-APT-1378 (503): on en/towns/cwmgwili.html, en/towns/cwmgwili.html, en/people/gwenllian-ferch-llywelyn.html
-- https://biography.wales/article/s-OWAI-APT-1378.html (503): on en/onthisday-august.html, en/onthisday-august.html, en/people/owain-lawgoch.html
-- https://biography.wales/article/s-OWAI-CYF-1130 (503): on en/towns/ruabon.html, en/towns/ruabon.html, en/people/owain-cyfeiliog.html
-- https://biography.wales/article/s-OWAI-FYC-1187 (503): on en/texts/cynddelw-englynion-owain-fychan.html, en/texts/cynddelw-englynion-owain-fychan.html, en/texts/cynddelw-englynion-owain-fychan.html
-- https://biography.wales/article/s-OWAI-GLY-1354 (503): on en/onthisday.html, en/onthisday.html, en/onthisday.html
-- https://biography.wales/article/s-OWAI-GWY-1100 (503): on en/towns/mold.html, en/towns/mold.html, en/towns/mold.html
-- https://biography.wales/article/s-OWAI-GWY-1550 (503): on en/events/the-caerwys-eisteddfod.html, en/events/the-caerwys-eisteddfod.html, cy/digwyddiadau/the-caerwys-eisteddfod.html
-- https://biography.wales/article/s-OWAI-TUD-1400 (503): on en/towns/penmynydd.html, en/towns/penmynydd.html, en/towns/penmynydd.html
-- https://biography.wales/article/s-OWEN-ANE-1792 (503): on en/people/angharad-llwyd.html, en/people/angharad-llwyd.html, en/people/angharad-llwyd.html
-- https://biography.wales/article/s-OWEN-DAN-1836 (503): on en/onthisday-october.html, en/onthisday-october.html, en/towns/mold.html
-- https://biography.wales/article/s-OWEN-DAV-1784.html (503): on en/people/margaret-lloyd-george.html, en/people/margaret-lloyd-george.html, en/people/ieuan-glan-geirionydd.html
-- https://biography.wales/article/s-PAUL-SAN-0500 (503): on en/people/peulin.html, en/people/peulin.html, en/people/peulin.html
-- https://biography.wales/article/s-PENN-ANT-1734 (503): on en/people/love-jones-parry.html, en/people/love-jones-parry.html, en/people/love-jones-parry.html
-- https://biography.wales/article/s-PENN-THO-1726 (503): on en/people/richard-clough.html, en/people/richard-clough.html, en/people/angharad-llwyd.html
-- https://biography.wales/article/s-PENN-THO-1726.html (503): on en/places/greenfield.html, en/places/greenfield.html, en/places/greenfield.html
-- https://biography.wales/article/s-PENR-JOH-1563 (503): on en/books-and-authors-online.html, en/online-sources.html, en/towns/llangammarch-wells.html
-- https://biography.wales/article/s-PERR-HEN-1560 (503): on en/long-reads/lost-letters.html, en/long-reads/lost-letters.html, cy/erthyglau/llythrennau-coll-y-gymraeg.html
-- https://biography.wales/article/s-PERR-THO-1733 (503): on en/places/carmarthen-academy.html, en/places/carmarthen-academy.html, en/places/carmarthen-academy.html
-- https://biography.wales/article/s-PERY-APC-1170 (503): on en/people/hywel-ab-owain.html, en/people/hywel-ab-owain.html, en/people/hywel-ab-owain.html
-- https://biography.wales/article/s-PETE-DAV-1765 (503): on en/places/carmarthen-academy.html, en/places/carmarthen-academy.html, en/places/carmarthen-academy.html
-- https://biography.wales/article/s-PHIL-JOH-1666 (503): on en/places/llanddowror.html, en/places/llanddowror.html, en/places/llanddowror.html
-- https://biography.wales/article/s-PHIL-JOH-1810 (503): on en/people/hugh-owen.html, en/people/hugh-owen.html, en/people/hugh-owen.html
-- https://biography.wales/article/s-PHIL-PIC-1491 (503): on en/people/lewys-glyn-cothi.html, en/people/lewys-glyn-cothi.html, en/people/lewys-glyn-cothi.html
-- https://biography.wales/article/s-PHIL-THO-1760 (503): on en/books-and-authors-online.html, en/online-sources.html, en/people/w-llewelyn-williams.html
-- https://biography.wales/article/s-PHIL-THO-1801 (503): on en/towns/newport.html, en/towns/newport.html, en/people/jane-williams-ysgafell.html
-- https://biography.wales/article/s-PHIL-THO-1868 (503): on en/places/north-wales-baptist-college.html, en/places/north-wales-baptist-college.html, en/places/south-wales-baptist-college.html
-- https://biography.wales/article/s-PIOZ-LYN-1741 (503): on en/people/richard-clough.html, en/people/richard-clough.html, en/people/richard-clough.html
-- https://biography.wales/article/s-POWE-DAV-1540 (503): on en/books-and-authors-online.html, en/online-sources.html, en/towns/meifod.html
-- https://biography.wales/article/s-POWE-DAV-1540.html (503): on en/people/david-powel.html, en/people/david-powel.html, en/people/david-powel.html
-- https://biography.wales/article/s-POWE-NAN-1650 (503): on en/long-reads/welsh-surnames.html, en/long-reads/welsh-surnames.html, cy/erthyglau/hanes-cyfenwau-cymreig.html
-- https://biography.wales/article/s-PRIC-JOH-1857 (503): on en/towns/llangammarch-wells.html, en/towns/llangammarch-wells.html, en/towns/llangammarch-wells.html
-- https://biography.wales/article/s-PRIC-LLE-1789 (503): on en/events/twm-sion-cati.html, en/events/twm-sion-cati.html, en/events/twm-sion-cati.html
-- https://biography.wales/article/s-PRIC-THO-1787 (503): on en/people/gwilym-hiraethog.html, en/people/gwilym-hiraethog.html, en/people/maria-jane-williams.html
-- https://biography.wales/article/s-PRIC-TRE-1784 (503): on en/people/samuel-roberts-sr.html, en/people/samuel-roberts-sr.html, en/people/dic-penderyn.html
-- https://biography.wales/article/s-PRIC-WIL-1800 (503): on en/towns/llantrisant.html, en/towns/llantrisant.html, en/towns/llantrisant.html
-- https://biography.wales/article/s-PROB-LEW-1837 (503): on en/places/bala-bangor-college.html, en/places/bala-bangor-college.html, en/places/bala-bangor-college.html
-- https://biography.wales/article/s-PROB-WIL-1790 (503): on en/texts/third-triads.html, en/texts/third-triads.html, en/long-reads/william-probert-ancient-laws.html
-- https://biography.wales/article/s-PROT-DAN-1866 (503): on en/onthisday-november.html, en/onthisday-november.html, en/towns/ystradgynlais.html
-- https://biography.wales/article/s-PRYS-EDM-1544 (503): on en/towns/llanrwst.html, en/towns/llanrwst.html, en/people/william-morgan.html
-- https://biography.wales/article/s-PRYS-ELI-1512 (503): on en/people/tudur-aled.html, en/people/tudur-aled.html, cy/pobl/tudur-aled.html
-- https://biography.wales/article/s-PRYS-GOG-1500 (503): on en/people/carbery-pryse.html, en/people/carbery-pryse.html, en/people/carbery-pryse.html
-- https://biography.wales/article/s-REIC-HAR-1856 (503): on en/people/henry-jones.html, en/people/henry-jones.html, en/people/henry-jones.html
-- https://biography.wales/article/s-RHYG-YFA-1056 (503): on en/books-and-authors-online.html, en/online-sources.html, en/towns/llanbadarn-fawr.html
-- https://biography.wales/article/s-RHYS-APG-1356 (503): on en/books/llyfr-ancr.html, en/books/llyfr-ancr.html, en/places/dryslwyn.html
-- https://biography.wales/article/s-RHYS-APT-1449 (503): on en/towns/carew.html, en/towns/carew.html, en/people/gruffudd-ap-nicolas.html
-- https://biography.wales/article/s-RHYS-DAV-1534 (503): on en/towns/st-donats.html, en/towns/st-donats.html, en/people/sion-dafydd-rhys.html
-- https://biography.wales/article/s-RHYS-FAR-1460 (503): on en/towns/mumbles.html, en/towns/mumbles.html, en/towns/mumbles.html
-- https://biography.wales/article/s-RHYS-GOC-1400 (503): on en/texts/gwagedd.html, en/texts/gwagedd.html, en/texts/gwagedd.html
-- https://biography.wales/article/s-RHYS-GRY-1234 (503): on en/towns/aberdyfi.html, en/towns/aberdyfi.html, en/people/meddygon-myddfai.html
-- https://biography.wales/article/s-RHYS-GRY-1234.html (503): on en/books/llyfr-ancr.html, en/books/llyfr-ancr.html, en/places/carmarthen-castle.html
-- https://biography.wales/article/s-RHYS-JOH-1760 (503): on en/onthisday.html, en/onthisday.html, en/onthisday-december.html
-- https://biography.wales/article/s-RHYS-JOH-1840 (503): on en/people/t-h-parry-williams.html, en/people/t-h-parry-williams.html, en/people/john-rhys.html
-- https://biography.wales/article/s-RICH-BRI-1819.html (503): on en/people/talhaiarn.html, en/people/talhaiarn.html, en/people/john-thomas-pencerdd-gwalia.html
-- https://biography.wales/article/s-RICH-EBE-1781 (503): on en/books-and-authors-online.html, en/online-sources.html, en/long-reads/soar-y-mynydd.html
-- https://biography.wales/article/s-RICH-EDW-1714 (503): on en/places/ystrad-meurig.html, en/places/ystrad-meurig.html, en/places/ystrad-meurig.html
-- https://biography.wales/article/s-RICH-HEN-1812 (503): on en/towns/merthyr-tydfil.html, en/towns/merthyr-tydfil.html, en/towns/merthyr-tydfil.html
-- https://biography.wales/article/s-RICH-THO-1710 (503): on en/long-reads/welsh-dictionaries.html, en/long-reads/welsh-dictionaries.html, en/long-reads/welsh-dictionaries.html
-- https://biography.wales/article/s-ROBE-JOH-1822 (503): on en/books-and-authors-online.html, en/online-sources.html, en/long-reads/male-voice-choirs.html
-- https://biography.wales/article/s-ROBE-JOH-1828 (503): on en/towns/trefriw.html, en/towns/trefriw.html, en/towns/trefriw.html
-- https://biography.wales/article/s-ROBE-RIC-1789 (503): on en/towns/llanymynech.html, en/towns/llanymynech.html, en/towns/llanymynech.html
-- https://biography.wales/article/s-ROBE-SAM-1800.html (503): on en/people/samuel-roberts-sr.html, en/people/samuel-roberts-sr.html, en/people/samuel-roberts-sr.html
-- https://biography.wales/article/s-ROBE-WIL-1813 (503): on en/long-reads/mari-lwyd.html, en/long-reads/mari-lwyd.html, en/long-reads/mari-lwyd.html
-- https://biography.wales/article/s-RODE-JOH-1675 (503): on en/people/isaac-carter.html, en/people/isaac-carter.html, en/people/isaac-carter.html
-- https://biography.wales/article/s-ROSS-JOH-1729 (503): on en/people/peter-williams.html, en/people/peter-williams.html, en/events/printing-comes-to-wales.html
-- https://biography.wales/article/s-ROWL-DAN-1713 (503): on en/towns/llangeitho.html, en/towns/llangeitho.html, en/towns/llangeitho.html
-- https://biography.wales/article/s-ROWL-DAN-1827 (503): on en/places/bangor-normal-college.html, en/places/bangor-normal-college.html, en/places/bangor-normal-college.html
-- https://biography.wales/article/s-ROWL-DAV-1836 (503): on en/places/bala-college.html, en/places/bala-college.html, en/places/brecon-memorial-college.html
-- https://biography.wales/article/s-ROWL-HEN-1655 (503): on en/places/cantref-aberffraw.html, en/places/cantref-aberffraw.html, en/places/presaddfed-chambered-tomb.html
-- https://biography.wales/article/s-SALE-WIL-1520 (503): on en/explore-learning.html, en/explore-learning.html, en/explore-learning.html
-- https://biography.wales/article/s-SALU-LLE-1250 (503): on en/onthisday-july.html, en/onthisday-july.html, en/people/tudur-aled.html
-- https://biography.wales/article/s-SAMS-ON0-0485 (503): on en/universities.html, en/universities.html, en/saints/gwent.html
-- https://biography.wales/article/s-SAMW-DAV-1751 (503): on en/books-and-authors-modern.html, en/people/mordeyrn.html, en/people/mordeyrn.html
-- https://biography.wales/article/s-SAUN-ERA-1670 (503): on en/events/the-circulating-schools.html, en/events/the-circulating-schools.html, cy/digwyddiadau/the-circulating-schools.html
-- https://biography.wales/article/s-SAUN-ROB-1780 (503): on en/events/thomas-charless-schools.html, en/events/thomas-charless-schools.html, en/events/thomas-charless-schools.html
-- https://biography.wales/article/s-SEIR-IOL-0500 (503): on en/people/meirion.html, en/people/meirion.html, en/people/meirion.html
-- https://biography.wales/article/s-SIDD-SAR-1755 (503): on en/people/sarah-siddons.html, en/people/sarah-siddons.html, en/people/sarah-siddons.html
-- https://biography.wales/article/s-SIEF-OFY-1090 (503): on en/towns/st-asaph.html, en/towns/st-asaph.html, en/towns/monmouth.html
-- https://biography.wales/article/s-SIMW-FYC-1530 (503): on en/towns/caerwys.html, en/towns/caerwys.html, en/people/richard-clough.html
-- https://biography.wales/article/s-SION-CEN-1367 (503): on en/people/sion-cent.html, en/people/sion-cent.html, en/people/sion-cent.html
-- https://biography.wales/article/s-SION-TUD-1522 (503): on en/people/richard-clough.html, en/people/richard-clough.html, en/texts/months.html
-- https://biography.wales/article/s-SOME-RAG-1450 (503): on en/towns/raglan.html, en/towns/raglan.html, en/towns/raglan.html
-- https://biography.wales/article/s-SPOO-JAM-1789 (503): on en/events/the-ffestiniog-railway-carries-passengers.html, en/events/the-ffestiniog-railway-carries-passengers.html, en/events/the-ffestiniog-railway-carries-passengers.html
-- https://biography.wales/article/s-SPUR-CAE-1775 (503): on en/long-reads/welsh-dictionaries.html, en/long-reads/welsh-dictionaries.html, en/long-reads/welsh-dictionaries.html
-- https://biography.wales/article/s-STAN-MOR-1841 (503): on en/towns/st-asaph.html, en/towns/st-asaph.html, en/towns/st-asaph.html
-- https://biography.wales/article/s-STEP-THO-1856 (503): on en/towns/brynamman.html, en/towns/brynamman.html, en/long-reads/male-voice-choirs.html
-- https://biography.wales/article/s-STRA-MOR-1275 (503): on en/towns/st-donats.html, en/towns/st-donats.html, en/towns/st-donats.html
-- https://biography.wales/article/s-SULI-EN0-1011 (503): on en/universities.html, en/universities.html, en/books-and-authors-online.html
-- https://biography.wales/article/s-SYMO-RIC-1609 (503): on en/people/walter-cradock.html, en/people/walter-cradock.html, en/places/llanfaches.html
-- https://biography.wales/article/s-SYPY-CYF-1340 (503): on en/texts/months.html, en/texts/months.html, cy/testunau/months.html
-- https://biography.wales/article/s-TALB-MAR-1700 (503): on en/places/st-michaels-college-llandaff.html, en/places/st-michaels-college-llandaff.html, en/places/margam.html
-- https://biography.wales/article/s-TALI-ESI-0575 (503): on en/literature.html, en/people/rhun-ab-urien.html, en/people/rhun-ab-urien.html
-- https://biography.wales/article/s-TATH-AN0-0450 (503): on en/towns/caerwent.html, en/towns/caerwent.html, en/people/tathan.html
-- https://biography.wales/article/s-TEIL-SAN-0500 (503): on en/churches.html, en/churches.html, en/towns/llandeilo.html
-- https://biography.wales/article/s-THOM-DAV-1759 (503): on en/people/robert-ap-gwilym-ddu.html, en/people/robert-ap-gwilym-ddu.html, en/people/dewi-wyn-o-eifion.html
-- https://biography.wales/article/s-THOM-HEN-1839 (503): on en/towns/pontypool.html, en/towns/pontypool.html, cy/trefi/pontypool.html
-- https://biography.wales/article/s-THOM-JOH-1730 (503): on en/places/abergavenny-academy.html, en/places/abergavenny-academy.html, en/places/abergavenny-academy.html
-- https://biography.wales/article/s-THOM-JOH-1826.html (503): on en/people/talhaiarn.html, en/people/talhaiarn.html, en/people/talhaiarn.html
-- https://biography.wales/article/s-THOM-LLE-1863 (503): on en/onthisday-august.html, en/onthisday-august.html
-- https://biography.wales/article/s-THOM-MIC-1778 (503): on en/places/north-wales-baptist-college.html, en/places/north-wales-baptist-college.html, en/places/north-wales-baptist-college.html
-- https://biography.wales/article/s-THOM-NIC-1741 (503): on en/people/isaac-carter.html, en/people/isaac-carter.html, en/people/isaac-carter.html
-- https://biography.wales/article/s-THOM-OWE-1834 (503): on en/people/hugh-owen-thomas.html, en/people/hugh-owen-thomas.html, en/people/hugh-owen-thomas.html
-- https://biography.wales/article/s-THOM-RHY-1720 (503): on en/people/isaac-carter.html, en/people/isaac-carter.html, en/long-reads/welsh-dictionaries.html
-- https://biography.wales/article/s-THOM-RIC-1833 (503): on en/towns/meifod.html, en/towns/meifod.html, cy/trefi/meifod.html
-- https://biography.wales/article/s-THOM-SAM-1692 (503): on en/places/carmarthen-academy.html, en/places/carmarthen-academy.html, en/places/carmarthen-academy.html
-- https://biography.wales/article/s-THOM-THO-1805 (503): on en/towns/pontypool.html, en/towns/pontypool.html, en/towns/pontypool.html
-- https://biography.wales/article/s-THOM-WIL-1832 (503): on en/people/islwyn.html, en/people/islwyn.html, en/people/islwyn.html
-- https://biography.wales/article/s-THOM-WIL-1834 (503): on en/places/carmarthen-academy.html, en/places/carmarthen-academy.html, en/places/carmarthen-academy.html
-- https://biography.wales/article/s-THOM-WIL-1843 (503): on en/towns/mountain-ash.html, en/towns/mountain-ash.html, cy/trefi/mountain-ash.html
-- https://biography.wales/article/s-TREV-JOH-1410 (503): on en/towns/st-asaph.html, en/towns/st-asaph.html, en/towns/st-asaph.html
-- https://biography.wales/article/s-TREV-JOH-1410.html (503): on en/people/john-trefor.html, en/people/john-trefor.html, en/people/john-trefor.html
-- https://biography.wales/article/s-TREW-JOH-1878 (503): on en/people/gwyn-nicholls.html, en/people/gwyn-nicholls.html, en/events/the-first-grand-slam.html
-- https://biography.wales/article/s-TUCK-JOS-1712 (503): on en/places/talacharn.html, en/places/talacharn.html
-- https://biography.wales/article/s-TUDO-EDM-1430 (503): on en/people/harri-tudur.html, en/people/harri-tudur.html, en/people/harri-tudur.html
-- https://biography.wales/article/s-TUDO-SIA-1431 (503): on en/towns/pembroke.html, en/towns/pembroke.html, en/towns/pembroke.html
-- https://biography.wales/article/s-TUDU-ALE-1480 (503): on en/towns/caerwys.html, en/towns/caerwys.html, en/people/dafydd-ab-edmwnd.html
-- https://biography.wales/article/s-TUDU-PEN-1400 (503): on en/towns/penmynydd.html, en/towns/penmynydd.html, en/towns/penmynydd.html
-- https://biography.wales/article/s-TYSI-LIO-0548 (503): on en/events/battle-of-chester.html, en/events/battle-of-chester.html, cy/digwyddiadau/battle-of-chester.html
-- https://biography.wales/article/s-VAUG-GEL-1500 (503): on en/people/richard-vaughan-carbery.html, en/people/richard-vaughan-carbery.html, en/people/richard-vaughan-carbery.html
-- https://biography.wales/article/s-VAUG-HEN-1621 (503): on en/people/henry-vaughan.html, en/people/henry-vaughan.html, en/people/henry-vaughan.html
-- https://biography.wales/article/s-VAUG-HER-1400 (503): on en/books/gwyn-hergest.html, en/books/gwyn-hergest.html, en/books/gwyn-hergest.html
-- https://biography.wales/article/s-VAUG-LLW-1325 (503): on en/towns/llanfihangel-yng-ngwynfa.html, en/towns/llanfihangel-yng-ngwynfa.html, en/towns/llanfihangel-yng-ngwynfa.html
-- https://biography.wales/article/s-VAUG-ROB-1592 (503): on en/archives.html, en/archives.html, en/archives.html
-- https://biography.wales/article/s-VAUG-ROB-1592.html (503): on en/people/robert-vaughan-hengwrt.html, en/people/robert-vaughan-hengwrt.html, en/people/robert-vaughan-hengwrt.html
-- https://biography.wales/article/s-VAUG-ROW-1590 (503): on en/towns/llanuwchllyn.html, en/towns/llanuwchllyn.html, en/towns/llanuwchllyn.html
-- https://biography.wales/article/s-VAUG-TRE-1450 (503): on en/people/dafydd-gam.html, en/people/dafydd-gam.html, en/places/tretower.html
-- https://biography.wales/article/s-VIVI-HUS-1821 (503): on en/people/john-henry-vivian.html, en/people/john-henry-vivian.html, en/people/john-henry-vivian.html
-- https://biography.wales/article/s-WALT-JOH-1721 (503): on en/people/owain-myfyr.html, en/people/owain-myfyr.html, en/places/hendy-castle.html
-- https://biography.wales/article/s-WILI-LLY-1534 (503): on en/events/the-caerwys-eisteddfod.html, en/events/the-caerwys-eisteddfod.html, en/events/the-caerwys-eisteddfod.html
-- https://biography.wales/article/s-WILI-PEN-1550 (503): on en/long-reads/the-welsh-harp.html, en/long-reads/the-welsh-harp.html, en/long-reads/the-welsh-harp.html
-- https://biography.wales/article/s-WILI-THO-1545 (503): on en/people/john-davies-mallwyd.html, en/people/john-davies-mallwyd.html, en/people/john-davies-mallwyd.html
-- https://biography.wales/article/s-WILK-INS-1350 (503): on en/people/hywel-fychan.html, en/people/hywel-fychan.html, en/people/hopcyn-ap-tomos.html
-- https://biography.wales/article/s-WILK-JOH-1728 (503): on en/towns/brymbo.html, en/towns/brymbo.html, en/towns/brymbo.html
-- https://biography.wales/article/s-WILL-AUB-1834 (503): on en/onthisday.html, en/onthisday.html, en/onthisday-november.html
-- https://biography.wales/article/s-WILL-EDW-1747 (503): on en/books-and-authors-online.html, en/online-sources.html, en/towns/flemingston.html
-- https://biography.wales/article/s-WILL-EDW-1750 (503): on en/places/brecon-memorial-college.html, en/places/brecon-memorial-college.html, en/places/brecon-memorial-college.html
-- https://biography.wales/article/s-WILL-HEZ-1844 (503): on en/onthisday-november.html, en/onthisday-november.html, en/towns/brynamman.html
-- https://biography.wales/article/s-WILL-HUG-1796 (503): on en/long-reads/rebecca-riots.html, en/long-reads/rebecca-riots.html, en/long-reads/rebecca-riots.html
-- https://biography.wales/article/s-WILL-HUG-1843 (503): on en/places/bala-college.html, en/places/bala-college.html, en/places/bala-college.html
-- https://biography.wales/article/s-WILL-HUG-1848 (503): on en/people/richard-pennant.html, en/people/richard-pennant.html, en/people/arafon.html
-- https://biography.wales/article/s-WILL-JAN-1806 (503): on en/people/betsi-cadwaladr.html, en/people/betsi-cadwaladr.html, en/people/betsi-cadwaladr.html
-- https://biography.wales/article/s-WILL-JOH-1582 (503): on en/towns/conwy.html, en/towns/conwy.html, en/towns/llansanffraid-glan-conwy.html
-- https://biography.wales/article/s-WILL-ROB-1810 (503): on en/books-and-authors-online.html, en/online-sources.html, en/people/robert-vaughan-hengwrt.html
-- https://biography.wales/article/s-WILL-SAM-1660 (503): on en/people/sir-john-williams.html, en/people/sir-john-williams.html, cy/pobl/sir-john-williams.html
-- https://biography.wales/article/s-WILL-TAL-1787 (503): on en/towns/flemingston.html, en/towns/flemingston.html, en/towns/flemingston.html
-- https://biography.wales/article/s-WILL-TAL-1787.html (503): on en/books-and-authors-online.html, en/online-sources.html, en/people/taliesin-ab-iolo.html
-- https://biography.wales/article/s-WILL-TRE-1623 (503): on en/places/llangibby-castle.html, en/places/llangibby-castle.html, en/places/llangibby-castle.html
-- https://biography.wales/article/s-WILL-WIL-1717 (503): on en/towns/llandovery.html, en/towns/llandovery.html, en/towns/llandovery.html
-- https://biography.wales/article/s-WILL-WIL-1738 (503): on en/people/richard-pennant.html, en/people/richard-pennant.html, en/people/richard-pennant.html
-- https://biography.wales/article/s-WILL-WIL-1788 (503): on en/people/ieuan-gwynedd.html, en/people/ieuan-gwynedd.html, en/people/ieuan-gwynedd.html
-- https://biography.wales/article/s-WILL-ZEP-1795 (503): on en/towns/blackwood.html, en/towns/blackwood.html, en/towns/blackwood.html
-- https://biography.wales/article/s-WILS-RIC-1713 (503): on en/towns/mold.html, en/towns/mold.html, en/people/richard-wilson.html
-- https://biography.wales/article/s-WINS-JAM-1863 (503): on en/events/keir-hardie-for-merthyr.html, en/events/keir-hardie-for-merthyr.html, cy/digwyddiadau/keir-hardie-for-merthyr.html
-- https://biography.wales/article/s-WOOD-SIP-1500 (503): on en/books-and-authors-online.html, en/books-and-authors-online.html, en/online-sources.html
-- https://biography.wales/article/s-WROT-WIL-1576 (503): on en/towns/llanfaches.html, en/towns/llanfaches.html, en/towns/llanfaches.html
-- https://biography.wales/article/s-WYNN-ELL-1670 (503): on en/towns/harlech.html, en/towns/harlech.html, en/towns/harlech.html
-- https://biography.wales/article/s-WYNN-GWY-1300 (503): on en/towns/llanrwst.html, en/towns/llanrwst.html, en/people/gwyddelan.html
-- https://biography.wales/article/s-WYNN-PEN-1275 (503): on en/onthisday-june.html, en/onthisday-june.html, en/people/sir-john-williams.html
-- https://biography.wales/article/s-WYNN-PEN-1275.html (503): on en/texts/pen54.html, en/texts/pen54.html, en/texts/pen54.html
-- https://biography.wales/article/s-WYNN-WIL-1671 (503): on en/books-and-authors-online.html, en/online-sources.html, en/long-reads/wynne-history-of-wales.html
-- https://biography.wales/article/s-YALE-PLA-1500 (503): on en/onthisday-july.html, en/onthisday-july.html, en/towns/wrexham.html
-- https://biography.wales/article/s-YORK-PHI-1743 (503): on en/places/erddig.html, en/places/erddig.html, en/places/erddig.html
-- https://biography.wales/article/s-YOUN-GRU-1370 (503): on en/towns/pennal.html, en/towns/pennal.html, en/people/gruffudd-young.html
-- https://biography.wales/article/s1-ABLE-NOA-1883 (503): on en/places/tonypandy.html, en/places/tonypandy.html, en/places/tonypandy.html
-- https://biography.wales/article/s1-CYND-EYR-0518 (503): on en/people/rhun-ab-urien.html, en/people/rhun-ab-urien.html, en/people/cyndeyrn.html
-- https://biography.wales/article/s1-CYND-EYR-0518.html (503): on en/texts/pen54.html, en/texts/pen54.html, en/mabinogion/rhonabwy.html
-- https://biography.wales/article/s1-DAVI-HIR-1797 (503): on en/towns/hirwaun.html, en/towns/hirwaun.html, en/towns/hirwaun.html
-- https://biography.wales/article/s1-GRIF-PEN-1300 (503): on en/people/tudur-aled.html, en/people/tudur-aled.html, cy/pobl/tudur-aled.html
-- https://biography.wales/article/s1-HUGH-JOH-1873 (503): on en/places/dowlais-ironworks.html, en/places/dowlais-ironworks.html, en/long-reads/male-voice-choirs.html
-- https://biography.wales/article/s1-INNE-DIC-1887 (503): on en/onthisday-february.html, en/onthisday-february.html
-- https://biography.wales/article/s1-IORW-APM-1240 (503): on en/people/gruffudd-ab-yr-ynad-coch.html, en/people/gruffudd-ab-yr-ynad-coch.html, en/texts/llyfr-cyfnerth.html
-- https://biography.wales/article/s1-JONE-WIL-1566 (503): on en/long-reads/welsh-surnames.html, en/long-reads/welsh-surnames.html, en/long-reads/welsh-surnames.html
-- https://biography.wales/article/s1-RHYS-APM-1291 (503): on en/towns/newcastle-emlyn.html, en/towns/newcastle-emlyn.html, en/towns/newcastle-emlyn.html
-- https://biography.wales/article/s1-RHYS-APM-1291.html (503): on en/places/dryslwyn.html, en/places/dryslwyn.html, en/places/dryslwyn.html
-- https://biography.wales/article/s1-ROBE-PET-1760 (503): on en/books/brut-brenhinedd.html, en/books/brut-brenhinedd.html, en/places/halkyn-castle.html
-- https://biography.wales/article/s1-WILL-DAV-1877 (503): on en/places/bala-college.html, en/places/bala-college.html, cy/lleoedd/bala-college.html
-- https://biography.wales/article/s10-BROM-SHE-1915 (503): on en/texts/third-triads.html, en/texts/third-triads.html, en/texts/drudwas.html
-- https://biography.wales/article/s10-EMMA-LEW-1927 (503): on en/towns/pontrhydyfen.html, en/towns/pontrhydyfen.html, en/towns/pontrhydyfen.html
-- https://biography.wales/article/s10-HALL-AUG-1802 (503): on en/books-and-authors-online.html, en/online-sources.html, en/towns/abergavenny.html
-- https://biography.wales/article/s10-HODD-ALU-1929 (503): on en/onthisday-august.html, en/onthisday-august.html, en/towns/gorseinon.html
-- https://biography.wales/article/s10-HUGH-ARW-1909 (503): on en/towns/rhosllannerchrugog.html, en/towns/rhosllannerchrugog.html, en/towns/rhosllannerchrugog.html
-- https://biography.wales/article/s10-JONE-MIC-1895 (503): on en/people/david-jones-artist.html, en/people/david-jones-artist.html, en/people/david-jones-artist.html
-- https://biography.wales/article/s10-LEWI-SAU-1893 (503): on en/topics/language.html, en/towns/penarth.html, en/towns/penarth.html
-- https://biography.wales/article/s10-MATH-JAM-1934 (503): on en/towns/st-asaph.html, en/towns/st-asaph.html, en/towns/whitland.html
-- https://biography.wales/article/s10-PARR-HER-1887 (503): on en/people/t-h-parry-williams.html, en/people/t-h-parry-williams.html, en/people/t-h-parry-williams.html
-- https://biography.wales/article/s10-SUND-ERI-1930 (503): on en/events/yes-to-devolution.html, en/events/yes-to-devolution.html, cy/digwyddiadau/yes-to-devolution.html
-- https://biography.wales/article/s10-THOM-MAR-1914 (503): on en/literature.html, en/towns/laugharne.html, en/towns/laugharne.html
-- https://biography.wales/article/s10-WILL-KYF-1918 (503): on en/towns/llangefni.html, en/towns/llangefni.html, en/towns/llangefni.html
-- https://biography.wales/article/s10-WILL-MAR-1906 (503): on en/towns/barry.html, en/towns/barry.html, en/people/walford-davies.html
-- https://biography.wales/article/s10-WOOL-WIL-1912 (503): on en/topics/sport.html, en/topics/sport.html, en/topics/sport.html
-- https://biography.wales/article/s11-ALLC-JOH-1929 (503): on en/people/ivor-allchurch.html, en/people/ivor-allchurch.html, en/people/ivor-allchurch.html
-- https://biography.wales/article/s11-CHAR-GEO-1909 (503): on en/towns/brymbo.html, en/towns/brymbo.html, en/events/protest-at-trefechan-bridge.html
-- https://biography.wales/article/s11-ELEA-WRL-1200 (503): on en/onthisday.html, en/onthisday.html, en/onthisday-june.html
-- https://biography.wales/article/s11-GRIF-JON-1936 (503): on en/people/philip-jones-griffiths.html, en/people/philip-jones-griffiths.html, en/people/philip-jones-griffiths.html
-- https://biography.wales/article/s11-HALL-BEN-1802 (503): on en/books-and-authors-online.html, en/online-sources.html, en/people/benjamin-hall.html
-- https://biography.wales/article/s11-HOGG-ELI-1843 (503): on en/towns/cwmgwili.html, en/towns/cwmgwili.html, en/people/frances-hoggan.html
-- https://biography.wales/article/s11-JAME-REE-1929 (503): on en/long-reads/llandovery-college.html, en/long-reads/llandovery-college.html, en/long-reads/llandovery-college.html
-- https://biography.wales/article/s11-JONE-GLY-1905 (503): on en/people/glyn-jones.html, en/people/glyn-jones.html, en/people/glyn-jones.html
-- https://biography.wales/article/s11-JONE-ROG-1908 (503): on en/people/hugh-griffith.html, en/people/hugh-griffith.html, en/people/hugh-griffith.html
-- https://biography.wales/article/s11-OWEN-LLO-1944 (503): on en/towns/criccieth.html, en/towns/criccieth.html, en/places/cilmeri.html
-- https://biography.wales/article/s11-OWEN-RIC-1956 (503): on en/people/johnny-owen.html, en/people/johnny-owen.html, en/people/johnny-owen.html
-- https://biography.wales/article/s11-OWEN-RIC-1956.html (503): on en/people/johnny-owen.html, en/people/johnny-owen.html, en/people/johnny-owen.html
-- https://biography.wales/article/s11-RECO-ROB-1558 (503): on en/firsts.html, en/topics/science.html, en/towns/tenby.html
-- https://biography.wales/article/s11-RHYS-APT-1093 (503): on en/people/rhys-ap-tewdwr.html, en/people/rhys-ap-tewdwr.html, en/people/rhys-ap-tewdwr.html
-- https://biography.wales/article/s11-STEP-THO-1821 (503): on en/books-and-authors-online.html, en/online-sources.html, en/long-reads/merthyr-and-dowlais-1849.html
-- https://biography.wales/article/s11-STEP-THO-1821.html (503): on en/towns/merthyr-tydfil.html, en/towns/merthyr-tydfil.html, en/towns/merthyr-tydfil.html
-- https://biography.wales/article/s11-VALE-EDW-1893 (503): on en/towns/colwyn-bay.html, en/towns/colwyn-bay.html, en/towns/pwllheli.html
-- https://biography.wales/article/s11-WATK-TAS-1918 (503): on en/towns/nelson.html, en/towns/nelson.html, en/people/simon-weston.html
-- https://biography.wales/article/s12-BAKE-STA-1928 (503): on en/towns/ferndale.html, en/towns/ferndale.html, en/towns/ferndale.html
-- https://biography.wales/article/s12-CHAR-JOH-1931 (503): on en/topics/sport.html, en/topics/sport.html, en/people/john-charles.html
-- https://biography.wales/article/s12-DAVI-ELI-1789 (503): on en/people/betsi-cadwaladr.html, en/people/betsi-cadwaladr.html, en/people/betsi-cadwaladr.html
-- https://biography.wales/article/s12-DAVI-GWI-1922 (503): on en/places/north-wales-baptist-college.html, en/places/north-wales-baptist-college.html, en/places/south-wales-baptist-college.html
-- https://biography.wales/article/s12-DWN0-HEN-1354 (503): on en/places/banc-y-betws.html, en/places/banc-y-betws.html, en/places/banc-y-betws.html
-- https://biography.wales/article/s12-GRUF-APL-1063 (503): on en/towns/pencader.html, en/towns/pencader.html, en/towns/pencader.html
-- https://biography.wales/article/s12-INSO-GEO-1790 (503): on en/people/lucy-thomas.html, en/people/lucy-thomas.html, en/people/lucy-thomas.html
-- https://biography.wales/article/s12-JENK-DAF-1911 (503): on en/books/chirk.html, en/books/chirk.html, cy/llyfrau/chirk.html
-- https://biography.wales/article/s12-JOHN-HAN-1874 (503): on en/towns/gorseinon.html, en/towns/gorseinon.html, en/people/evan-roberts.html
-- https://biography.wales/article/s12-JONE-PAR-1935 (503): on en/people/tom-parry-jones.html, en/people/tom-parry-jones.html, en/people/tom-parry-jones.html
-- https://biography.wales/article/s12-LLEW-WIL-1914 (503): on en/people/desmond-llewelyn.html, en/people/desmond-llewelyn.html, en/people/desmond-llewelyn.html
-- https://biography.wales/article/s12-LLOY-MAR-1899 (503): on en/people/daniel-rowland.html, en/people/daniel-rowland.html, en/people/daniel-rowland.html
-- https://biography.wales/article/s12-LOCK-MAT-1903 (503): on en/events/the-wales-coast-path.html, en/events/the-wales-coast-path.html, en/events/the-wales-coast-path.html
-- https://biography.wales/article/s12-MORG-ISA-1930 (503): on en/people/cliff-morgan.html, en/people/cliff-morgan.html, en/people/cliff-morgan.html
-- https://biography.wales/article/s12-MORG-NEV-1920 (503): on en/towns/mountain-ash.html, en/towns/mountain-ash.html, en/towns/mountain-ash.html
-- https://biography.wales/article/s12-RHYD-API-1430 (503): on en/towns/pontrhydfendigaid.html, en/towns/pontrhydfendigaid.html, en/people/dafydd-ap-gwilym.html
-- https://biography.wales/article/s12-ROBE-EDW-1837 (503): on en/welsh-overseas.html, en/welsh-overseas.html, en/welsh-overseas.html
-- https://biography.wales/article/s12-ROBE-GRU-1522 (503): on en/people/gruffydd-robert.html, en/people/gruffydd-robert.html, en/people/gruffydd-robert.html
-- https://biography.wales/article/s12-SULL-CLI-1943 (503): on en/people/clive-sullivan.html, en/people/clive-sullivan.html, en/people/clive-sullivan.html
-- https://biography.wales/article/s12-THOM-STU-1913 (503): on en/towns/aberdaron.html, en/towns/aberdaron.html, en/people/r-s-thomas.html
-- https://biography.wales/article/s12-WILL-JAN-1795.html (503): on en/books-and-authors-online.html, en/online-sources.html, en/people/thomas-stephens.html
-- https://biography.wales/article/s14-CAMP-ELI-1934 (503): on en/towns/cardiff.html, en/towns/cardiff.html, en/people/betty-campbell.html
-- https://biography.wales/article/s14-EVAN-LLE-1922 (503): on en/towns/pontypridd.html, en/towns/pontypridd.html, en/people/geraint-evans.html
-- https://biography.wales/article/s14-JONE-RIC-1934 (503): on en/places/st-michaels-college-llandaff.html, en/places/st-michaels-college-llandaff.html, en/places/st-michaels-college-llandaff.html
-- https://biography.wales/article/s14-JONE-VAU-1905 (503): on en/people/gareth-jones.html, en/people/gareth-jones.html, en/people/gareth-jones.html
-- https://biography.wales/article/s14-PICT-THO-1758 (503): on en/people/gwallter-mechain.html, en/people/gwallter-mechain.html, en/people/thomas-picton.html
-- https://biography.wales/article/s14-STEP-MEI-1938 (503): on en/books-and-authors-online.html, en/online-sources.html, en/people/meic-stephens.html
-- https://biography.wales/article/s15-DAVI-ELI-1942 (503): on en/events/the-womens-peace-petition.html, en/events/the-womens-peace-petition.html, en/events/the-womens-peace-petition.html
-- https://biography.wales/article/s2-BEVA-ANE-1897 (503): on en/firsts.html, en/topics/science.html, en/towns/tredegar.html
-- https://biography.wales/article/s2-BEYN-TOM-1886 (503): on en/towns/pontyberem.html, en/towns/pontyberem.html, en/people/ray-gravell.html
-- https://biography.wales/article/s2-BOWY-GWI-1906 (503): on en/places/bala-bangor-college.html, en/places/bala-bangor-college.html, en/places/bala-bangor-college.html
-- https://biography.wales/article/s2-BUSH-FRA-1879 (503): on en/events/the-first-grand-slam.html, en/events/the-first-grand-slam.html, en/events/the-first-grand-slam.html
-- https://biography.wales/article/s2-CHAN-WIL-1872 (503): on en/places/south-wales-baptist-college.html, en/places/south-wales-baptist-college.html, en/places/south-wales-baptist-college.html
-- https://biography.wales/article/s2-DAVI-DAV-1880 (503): on en/onthisday-may.html, en/onthisday-may.html, en/towns/abermule.html
-- https://biography.wales/article/s2-DAVI-ELI-1882 (503): on en/museums.html, en/museums.html, en/towns/tregynon.html
-- https://biography.wales/article/s2-DAVI-GWI-1879 (503): on en/people/gwilym-davies.html, en/people/gwilym-davies.html, en/people/gwilym-davies.html
-- https://biography.wales/article/s2-DAVI-IDR-1905 (503): on en/towns/treherbert.html, en/towns/treherbert.html, en/towns/rhymney.html
-- https://biography.wales/article/s2-DAVI-NOV-1861 (503): on en/people/ivor-novello.html, en/people/ivor-novello.html, en/people/ivor-novello.html
-- https://biography.wales/article/s2-DAVI-OWE-1895 (503): on en/places/trefeca-college.html, en/places/trefeca-college.html, cy/lleoedd/trefeca-college.html
-- https://biography.wales/article/s2-DAVI-THO-1861 (503): on en/events/the-welsh-revolt.html, en/events/the-welsh-revolt.html
-- https://biography.wales/article/s2-DAVI-WIL-1899 (503): on en/places/farming-colleges-of-wales.html, en/places/farming-colleges-of-wales.html, en/places/farming-colleges-of-wales.html
-- https://biography.wales/article/s2-EDWA-ALF-1882 (503): on en/people/richey-edwards.html, en/people/richey-edwards.html
-- https://biography.wales/article/s2-EVAN-CAR-1878.html (503): on en/people/caradoc-evans.html, en/people/caradoc-evans.html, en/people/caradoc-evans.html
-- https://biography.wales/article/s2-EVAN-DAN-1862 (503): on en/welsh-overseas.html, en/welsh-overseas.html, en/towns/mountain-ash.html
-- https://biography.wales/article/s2-EVAN-EMR-1891 (503): on en/onthisday-february.html, en/onthisday-february.html
-- https://biography.wales/article/s2-EVAN-LES-1897 (503): on en/events/the-university-of-wales.html, en/events/the-university-of-wales.html, en/events/the-university-of-wales.html
-- https://biography.wales/article/s2-FOX0-FRE-1882 (503): on en/events/national-library-and-museum.html, en/events/national-library-and-museum.html, cy/digwyddiadau/national-library-and-museum.html
-- https://biography.wales/article/s2-GREE-HOW-1864 (503): on en/events/the-church-in-wales.html, en/events/the-church-in-wales.html, en/events/the-church-in-wales.html
-- https://biography.wales/article/s2-GRIF-RIC-1861 (503): on en/legends/gelert.html, en/legends/gelert.html, en/legends/gelert.html
-- https://biography.wales/article/s2-HUGH-ERN-1877 (503): on en/people/richey-edwards.html, en/people/richey-edwards.html, en/places/swansea-university.html
-- https://biography.wales/article/s2-JAME-EMR-1881 (503): on en/people/mererid-hopwood.html, en/people/mererid-hopwood.html, cy/pobl/mererid-hopwood.html
-- https://biography.wales/article/s2-JAME-JOH-1887 (503): on en/towns/pontrhydfendigaid.html, en/towns/pontrhydfendigaid.html, en/towns/pontrhydfendigaid.html
-- https://biography.wales/article/s2-JEFF-IEU-1909 (503): on en/places/coleg-harlech.html, en/places/coleg-harlech.html, en/places/coleg-harlech.html
-- https://biography.wales/article/s2-JOHN-GOS-1860.html (503): on en/people/goscombe-john.html, en/people/goscombe-john.html, en/people/goscombe-john.html
-- https://biography.wales/article/s2-JONE-BRY-1872 (503): on en/places/farming-colleges-of-wales.html, en/places/farming-colleges-of-wales.html, en/places/farming-colleges-of-wales.html
-- https://biography.wales/article/s2-JONE-ERN-1879 (503): on en/onthisday-february.html, en/onthisday-february.html, en/topics/science.html
-- https://biography.wales/article/s2-JONE-EVA-1895 (503): on en/towns/pwllheli.html, en/towns/pwllheli.html, en/people/robert-ap-gwilym-ddu.html
-- https://biography.wales/article/s2-JONE-GWY-1871 (503): on en/people/t-gwynn-jones.html, en/people/t-gwynn-jones.html, en/people/t-gwynn-jones.html
-- https://biography.wales/article/s2-JONE-JAM-1899.html (503): on en/people/kate-roberts.html, en/people/kate-roberts.html, cy/pobl/kate-roberts.html
-- https://biography.wales/article/s2-JONE-JOS-1877 (503): on en/people/caradoc-evans.html, en/people/caradoc-evans.html, en/places/brecon-memorial-college.html
-- https://biography.wales/article/s2-JONE-MOR-1873 (503): on en/places/bala-bangor-college.html, en/places/bala-bangor-college.html, en/places/bala-bangor-college.html
-- https://biography.wales/article/s2-LEWI-ALU-1915 (503): on en/towns/cowbridge.html, en/towns/cowbridge.html, en/people/kelly-jones.html
-- https://biography.wales/article/s2-LEWI-ELV-1860 (503): on en/towns/buckley.html, en/towns/buckley.html, en/people/gwyn-ap-nudd.html
-- https://biography.wales/article/s2-LLOY-EDW-1861 (503): on en/people/j-e-lloyd.html, en/people/j-e-lloyd.html, en/people/j-e-lloyd.html
-- https://biography.wales/article/s2-LLOY-JOH-1883 (503): on en/people/walford-davies.html, en/people/walford-davies.html, en/people/bonnie-tyler.html
-- https://biography.wales/article/s2-MERE-WIL-1874 (503): on en/people/billy-meredith.html, en/people/billy-meredith.html, en/people/billy-meredith.html
-- https://biography.wales/article/s2-NOVE-IVO-1893 (503): on en/towns/cardiff.html, en/towns/cardiff.html, en/people/ivor-novello.html
-- https://biography.wales/article/s2-POWY-COW-1872 (503): on en/places/pilleth.html, en/places/pilleth.html, cy/lleoedd/pilleth.html
-- https://biography.wales/article/s2-REES-FRE-1883 (503): on en/towns/milford-haven.html, en/towns/milford-haven.html, en/events/the-university-of-wales.html
-- https://biography.wales/article/s2-ROBE-ALU-1894 (503): on en/places/farming-colleges-of-wales.html, en/places/farming-colleges-of-wales.html, en/places/farming-colleges-of-wales.html
-- https://biography.wales/article/s2-ROBE-DAF-1892 (503): on en/books-and-authors-online.html, en/online-sources.html, en/places/celyn.html
-- https://biography.wales/article/s2-SALM-DAV-1852 (503): on en/places/swansea-training-college.html, en/places/swansea-training-college.html, en/places/swansea-training-college.html
-- https://biography.wales/article/s2-SCOT-EVE-1880 (503): on en/towns/chirk.html, en/towns/chirk.html, en/places/chirk.html
-- https://biography.wales/article/s2-SIBL-FRA-1883 (503): on en/places/swansea-university.html, en/places/swansea-university.html, en/places/swansea-university.html
-- https://biography.wales/article/s2-STAN-BUT-1873 (503): on en/events/keir-hardie-for-merthyr.html, en/events/keir-hardie-for-merthyr.html, en/events/keir-hardie-for-merthyr.html
-- https://biography.wales/article/s2-STAP-GEO-1882 (503): on en/places/farming-colleges-of-wales.html, en/places/farming-colleges-of-wales.html, en/places/farming-colleges-of-wales.html
-- https://biography.wales/article/s2-THOM-JAM-1867 (503): on en/places/welsh-national-school-of-medicine.html, en/places/welsh-national-school-of-medicine.html, en/places/welsh-national-school-of-medicine.html
-- https://biography.wales/article/s2-WATK-PHI-1906 (503): on en/towns/maesteg.html, en/towns/maesteg.html, en/people/vernon-watkins.html
-- https://biography.wales/article/s2-WILD-JAM-1892 (503): on en/towns/treharris.html, en/towns/treharris.html, en/towns/treharris.html
-- https://biography.wales/article/s2-WILL-IFO-1881 (503): on en/people/ifor-williams.html, en/people/ifor-williams.html, en/people/ifor-williams.html
-- https://biography.wales/article/s2-WILL-JAM-1869 (503): on en/towns/mountain-ash.html, en/towns/mountain-ash.html, en/legends/cantre.html
-- https://biography.wales/article/s2-WILL-JOH-1892 (503): on en/people/w-llewelyn-williams.html, en/people/w-llewelyn-williams.html, en/people/w-j-gruffydd.html
-- https://biography.wales/article/s2-WILL-NAN-1874 (503): on en/events/the-great-revival.html, en/events/the-great-revival.html, en/events/the-great-revival.html
-- https://biography.wales/article/s2-WILL-WIL-1875 (503): on en/people/cerys-matthews.html, en/people/cerys-matthews.html, en/people/ednyfed-fychan.html
-- https://biography.wales/article/s3-EVAN-LEW-1700.html (503): on en/books-and-authors-online.html, en/online-sources.html, en/people/lewis-evans-mapmaker.html
-- https://biography.wales/article/s3-PRYC-PRY-1834 (503): on en/firsts.html, en/topics/industry.html, en/topics/industry.html
-- https://biography.wales/article/s3-RICH-THO-1859 (503): on en/towns/ebbw-vale.html, en/towns/ebbw-vale.html, en/events/the-fed.html
-- https://biography.wales/article/s3-ROWL-HUG-1828 (503): on en/topics/war.html, en/topics/war.html, en/battles/inkerman.html
-- https://biography.wales/article/s3-TURN-SHA-1768 (503): on en/people/sharon-turner.html, en/people/sharon-turner.html, en/people/sharon-turner.html
-- https://biography.wales/article/s3-WILL-CLO-1833 (503): on en/people/clough-williams-ellis.html, en/people/clough-williams-ellis.html, en/people/clough-williams-ellis.html
-- https://biography.wales/article/s6-EVAN-EWA-1909 (503): on en/towns/abercynon.html, en/towns/abercynon.html, en/towns/abercynon.html
-- https://biography.wales/article/s6-EVAN-HUM-1904 (503): on en/places/bala-college.html, en/places/bala-college.html, cy/lleoedd/bala-college.html
-- https://biography.wales/article/s6-GRIF-JAM-1890 (503): on en/towns/ammanford.html, en/towns/ammanford.html, en/towns/ammanford.html
-- https://biography.wales/article/s6-JONE-THO-1910 (503): on en/books/brut-tywysogion.html, en/books/brut-tywysogion.html, en/events/the-mabinogion-in-english.html
-- https://biography.wales/article/s6-PARR-THO-1904 (503): on en/towns/penygroes.html, en/towns/penygroes.html, en/towns/penygroes.html
-- https://biography.wales/article/s6-PEAT-CYF-1901 (503): on en/towns/st-fagans.html, en/towns/st-fagans.html, en/towns/st-fagans.html
-- https://biography.wales/article/s6-THOM-GEO-1909 (503): on en/towns/tonypandy.html, en/towns/tonypandy.html, en/towns/tonypandy.html
-- https://biography.wales/article/s6-WHIT-LLO-1909 (503): on en/onthisday-december.html, en/onthisday-december.html, en/towns/shotton.html
-- https://biography.wales/article/s6-YORK-SCO-1905 (503): on en/places/erddig.html, en/places/erddig.html, en/places/erddig.html
-- https://biography.wales/article/s7-LLOY-MAE-1902 (503): on en/places/north-wales-baptist-college.html, en/places/north-wales-baptist-college.html, en/places/north-wales-baptist-college.html
-- https://biography.wales/article/s7-MORG-DEW-1877 (503): on en/legends/cantre.html, en/legends/cantre.html, en/legends/cantre.html
-- https://biography.wales/article/s7-MORG-EIR-1918 (503): on en/events/seren-gomer.html, en/events/seren-gomer.html, cy/digwyddiadau/seren-gomer.html
-- https://biography.wales/article/s7-PARR-BLA-1508 (503): on en/people/william-herbert-earl-of-pembroke.html, en/people/william-herbert-earl-of-pembroke.html, en/people/david-powel.html
-- https://biography.wales/article/s7-RICH-MEL-1910 (503): on en/long-reads/place-names-2026.html, en/long-reads/place-names-2026.html, en/long-reads/place-names-2026.html
-- https://biography.wales/article/s7-ROBE-EDW-1886 (503): on en/places/south-wales-baptist-college.html, en/places/south-wales-baptist-college.html, cy/lleoedd/south-wales-baptist-college.html
-- https://biography.wales/article/s8-BOWE-GEO-1911 (503): on en/topics/science.html, en/topics/science.html, en/topics/science.html
-- https://biography.wales/article/s8-BURT-RIC-1925 (503): on en/towns/pontrhydyfen.html, en/towns/pontrhydyfen.html, en/towns/pontrhydyfen.html
-- https://biography.wales/article/s8-DAVI-PEN-1911 (503): on en/towns/mountain-ash.html, en/towns/mountain-ash.html, en/places/brecon-memorial-college.html
-- https://biography.wales/article/s8-EDWA-THO-1821 (503): on en/places/welsh-national-school-of-medicine.html, en/places/welsh-national-school-of-medicine.html, en/places/welsh-national-school-of-medicine.html
-- https://biography.wales/article/s8-GREN-RHY-1881 (503): on en/towns/gorseinon.html, en/towns/gorseinon.html, en/towns/gorseinon.html
-- https://biography.wales/article/s8-JONE-LLE-1915 (503): on en/towns/llandysul.html, en/towns/llandysul.html, en/towns/llandysul.html
-- https://biography.wales/article/s8-JONE-TRE-1901 (503): on en/places/welsh-national-school-of-medicine.html, en/places/welsh-national-school-of-medicine.html, en/places/welsh-national-school-of-medicine.html
-- https://biography.wales/article/s8-JONE-TUD-1921 (503): on en/places/bala-bangor-college.html, en/places/bala-bangor-college.html, en/places/bala-bangor-college.html
-- https://biography.wales/article/s8-KELS-JOH-1929 (503): on en/events/wales-at-the-world-cup.html, en/events/wales-at-the-world-cup.html, en/events/wales-at-the-world-cup.html
-- https://biography.wales/article/s8-MACL-JOH-1865 (503): on en/places/welsh-national-school-of-medicine.html, en/places/welsh-national-school-of-medicine.html, en/places/welsh-national-school-of-medicine.html
-- https://biography.wales/article/s8-WILL-ALF-1925 (503): on en/towns/dowlais.html, en/towns/dowlais.html, en/people/gwyn-alf-williams.html
 - https://blackwells.co.uk/bookshop/product/Celtic-High-Crosses-of-Wales-by-John-Sharkey/9780863814891 (403): on en/books-and-authors-saints.html, cy/books-and-authors-saints.html
 - https://blog.nationalarchives.gov.uk/bevin-boys/ (405): on en/books-and-authors-online.html, en/online-sources.html, en/long-reads/home-front-wales.html
 - https://blog.nationalarchives.gov.uk/how-findmypast-is-helping-us-provide-access-to-the-1921-census/ (405): on en/books-and-authors-online.html, en/online-sources.html, en/long-reads/peace-petition-guide.html
@@ -835,1050 +320,9 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://business.senedd.wales/documents/s37411/16.02.2015%20Correspondence%20-%20Petitioner%20to%20the%20Committee.html?CT=2 (403): on en/royal-palaces.html, en/royal-palaces.html, en/people/dafydd-ap-gruffudd.html
 - https://business.senedd.wales/documents/s85897/Research%20brief.html?CT=2 (403): on en/places/cofiwch-dryweryn.html, en/places/cofiwch-dryweryn.html, en/events/cofiwch-dryweryn-across-wales.html
 - https://business.senedd.wales/mgIssueHistoryHome.aspx?IId=10103 (403): on en/events/the-future-generations-act.html, en/events/the-future-generations-act.html, en/events/the-future-generations-act.html
-- https://bywgraffiadur.cymru/article/c-ABRA-WIL-1842 (503): on cy/digwyddiadau/the-fed.html, cy/digwyddiadau/the-fed.html, cy/digwyddiadau/the-fed.html
-- https://bywgraffiadur.cymru/article/c-ANEI-RIN-0550 (503): on en/people/aneirin.html, en/people/aneirin.html, en/books/aneirin.html
-- https://bywgraffiadur.cymru/article/c-BEVA-BRI-1698.html (503): on cy/pobl/bridget-bevan.html, cy/pobl/bridget-bevan.html, cy/pobl/bridget-bevan.html
-- https://bywgraffiadur.cymru/article/c-BRUC-AUS-1815 (503): on cy/trefi/aberdare.html, cy/trefi/aberdare.html, cy/digwyddiadau/the-university-of-wales.html
-- https://bywgraffiadur.cymru/article/c-DAFY-ABE-1450 (The read operation timed out): on cy/pobl/dafydd-ab-edmwnd.html, cy/pobl/dafydd-ab-edmwnd.html
-- https://bywgraffiadur.cymru/article/c-DAFY-BEN-1230 (503): on en/people/llywelyn-fawr.html, en/people/llywelyn-fawr.html, en/people/dafydd-ap-llywelyn.html
-- https://bywgraffiadur.cymru/article/c-DWNN-LEW-1550 (503): on cy/family-history.html, cy/family-history.html, cy/trefi/llandovery.html
-- https://bywgraffiadur.cymru/article/c-EDNY-FYC-1246 (503): on cy/lleoedd/penmynydd.html, cy/lleoedd/penmynydd.html, cy/lleoedd/penmynydd.html
-- https://bywgraffiadur.cymru/article/c-EDWA-CHA-1628.html (503): on cy/pobl/huw-morys.html, cy/pobl/huw-morys.html, cy/pobl/charles-edwards.html
-- https://bywgraffiadur.cymru/article/c-EVAN-SIL-1818 (503): on en/long-reads/welsh-dictionaries.html, en/long-reads/welsh-dictionaries.html, en/events/the-first-welsh-dictionary.html
-- https://bywgraffiadur.cymru/article/c-GWAL-APM-1130 (503): on cy/llwybrau/poets.html, cy/llwybrau/poets.html, cy/testunau/gwalchmai-tal-moelfre.html
-- https://bywgraffiadur.cymru/article/c-GWEN-FER-1100 (503): on cy/brwydrau/penweddig-won-for-deheubarth.html, cy/brwydrau/penweddig-won-for-deheubarth.html, cy/brwydrau/llanrhystud-castle.html
-- https://bywgraffiadur.cymru/article/c-GWEN-FFR-0600 (503): on cy/lleoedd/treffynnon.html, cy/lleoedd/treffynnon.html, cy/lleoedd/clynnog.html
-- https://bywgraffiadur.cymru/article/c-GWEN-WYN-1216 (503): on cy/brwydrau/caereinion-castle.html, cy/brwydrau/caereinion-castle.html, cy/brenhinoedd/powys.html
-- https://bywgraffiadur.cymru/article/c-HUGH-JOH-1814 (503): on cy/erthyglau/firsts.html, cy/erthyglau/firsts.html
-- https://bywgraffiadur.cymru/article/c-JOHN-THO-1748 (503): on en/long-reads/hafod-uchtryd.html, en/long-reads/hafod-uchtryd.html, en/long-reads/hafod-uchtryd.html
-- https://bywgraffiadur.cymru/article/c-JONE-BEN-1756 (503): on en/people/ann-griffiths.html, en/people/ann-griffiths.html, cy/pobl/ann-griffiths.html
-- https://bywgraffiadur.cymru/article/c-JONE-DAV-1797.html (503): on en/people/david-jones-madagascar.html, en/people/david-jones-madagascar.html, cy/pobl/elfed.html
-- https://bywgraffiadur.cymru/article/c-JONE-JOH-1810.html (503): on en/people/talhaiarn.html, en/people/talhaiarn.html, en/people/talhaiarn.html
-- https://bywgraffiadur.cymru/article/c-LEWI-RIC-1807 (503): on cy/erthyglau/protest.html, cy/erthyglau/protest.html, cy/erthyglau/merthyr-rising.html
-- https://bywgraffiadur.cymru/article/c-LLWY-HUW-1568 (503): on cy/digwyddiadau/the-book-of-the-three-birds.html, cy/digwyddiadau/the-book-of-the-three-birds.html, cy/digwyddiadau/the-book-of-the-three-birds.html
-- https://bywgraffiadur.cymru/article/c-LLYW-APG-1317 (503): on cy/lleoedd/cardiff-castle.html, cy/lleoedd/cardiff-castle.html, cy/lleoedd/coity-castle.html
-- https://bywgraffiadur.cymru/article/c-LLYW-SIO-1540 (503): on cy/trefi/bridgend.html, cy/trefi/bridgend.html, cy/pobl/llywelyn-sion.html
-- https://bywgraffiadur.cymru/article/c-MACK-HUM-1657 (503): on cy/digwyddiadau/copper-at-aberdulais.html, cy/digwyddiadau/copper-at-aberdulais.html, cy/digwyddiadau/the-mines-royal-act-frees-the-mines-of-wales.html
-- https://bywgraffiadur.cymru/article/c-MADO-APG-1250 (503): on cy/testunau/geni-crist.html, cy/testunau/geni-crist.html, cy/testunau/geni-crist.html
-- https://bywgraffiadur.cymru/article/c-MAP0-WAL-1140 (503): on en/people/walter-map.html, en/people/walter-map.html, en/people/walter-map.html
-- https://bywgraffiadur.cymru/article/c-MIDL-WIL-1550 (503): on cy/digwyddiadau/y-beibl-bach.html, cy/digwyddiadau/y-beibl-bach.html, cy/digwyddiadau/the-psalms-in-song.html
-- https://bywgraffiadur.cymru/article/c-MORG-WIL-1545 (503): on cy/lleoedd/llanelwy.html, cy/lleoedd/llanelwy.html, cy/lleoedd/llanrhaeadr.html
-- https://bywgraffiadur.cymru/article/c-MORR-LEW-1701 (503): on en/people/lewis-morris.html, en/people/lewis-morris.html, en/people/lewis-morris.html
-- https://bywgraffiadur.cymru/article/c-MORR-RIC-1703.html (503): on cy/pobl/richard-morris.html, cy/pobl/richard-morris.html, cy/pobl/richard-morris.html
-- https://bywgraffiadur.cymru/article/c-NICH-GWY-1875 (503): on en/people/gwyn-nicholls.html, en/people/gwyn-nicholls.html, en/people/gwyn-nicholls.html
-- https://bywgraffiadur.cymru/article/c-OWEN-ANE-1792 (503): on en/laws.html, en/laws.html, en/people/mor.html
-- https://bywgraffiadur.cymru/article/c-OWEN-HUG-1804 (503): on cy/erthyglau/brad-y-llyfrau-gleision.html, cy/erthyglau/brad-y-llyfrau-gleision.html, cy/erthyglau/brad-y-llyfrau-gleision.html
-- https://bywgraffiadur.cymru/article/c-OWEN-OWE-1850 (503): on cy/digwyddiadau/colleges-at-cardiff-and-bangor.html, cy/digwyddiadau/colleges-at-cardiff-and-bangor.html, cy/digwyddiadau/schools-for-every-county.html
-- https://bywgraffiadur.cymru/article/c-PARR-JOH-1842 (503): on cy/lleoedd/penrhyn-quarry.html, cy/lleoedd/penrhyn-quarry.html, cy/erthyglau/slate-roofing-the-world.html
-- https://bywgraffiadur.cymru/article/c-PHIL-THO-1801 (503): on cy/erthyglau/brad-y-llyfrau-gleision.html, cy/erthyglau/brad-y-llyfrau-gleision.html, cy/erthyglau/welsh-not.html
-- https://bywgraffiadur.cymru/article/c-PRIC-RHY-1579 (503): on cy/lleoedd/llanymddyfri.html, cy/lleoedd/llanymddyfri.html, cy/digwyddiadau/printing-comes-to-wales.html
-- https://bywgraffiadur.cymru/article/c-PRIC-THO-1764 (503): on cy/pobl/james-cowles-prichard.html, cy/pobl/james-cowles-prichard.html, cy/pobl/james-cowles-prichard.html
-- https://bywgraffiadur.cymru/article/c-PRYS-GOG-1500 (503): on cy/pobl/carbery-pryse.html
-- https://bywgraffiadur.cymru/article/c-REES-JAN-1839 (503): on cy/digwyddiadau/cranogwen-edits-y-frythones.html, cy/digwyddiadau/cranogwen-edits-y-frythones.html, cy/pobl/cranogwen.html
-- https://bywgraffiadur.cymru/article/c-REES-WIL-1802 (503): on cy/digwyddiadau/the-psalms-in-song.html, cy/digwyddiadau/the-psalms-in-song.html, cy/pobl/gwilym-hiraethog.html
-- https://bywgraffiadur.cymru/article/c-RHYS-APT-1449 (503): on cy/lleoedd/carregcennen.html, cy/lleoedd/carregcennen.html, cy/lleoedd/dale.html
-- https://bywgraffiadur.cymru/article/c-RHYS-DAV-1534 (503): on cy/trefi/st-donats.html, cy/trefi/st-donats.html, cy/digwyddiadau/sion-dafydd-rhyss-grammar.html
-- https://bywgraffiadur.cymru/article/c-RICH-TIM-1845.html (503): on en/people/timothy-richard.html, en/people/timothy-richard.html, en/people/timothy-richard.html
-- https://bywgraffiadur.cymru/article/c-ROBE-JOH-1822.html (503): on en/people/ieuan-gwyllt.html, en/people/ieuan-gwyllt.html, en/people/ieuan-gwyllt.html
-- https://bywgraffiadur.cymru/article/c-SION-CEN-1367 (503): on cy/testunau/gwagedd.html, cy/testunau/gwagedd.html, cy/testunau/gwagedd.html
-- https://bywgraffiadur.cymru/article/c-TALI-ESI-0575 (503): on cy/erthyglau/hen-ogledd.html, cy/erthyglau/hen-ogledd.html, cy/testunau/cadwallon.html
-- https://bywgraffiadur.cymru/article/c-THOM-EDW-1878.html (503): on en/people/edward-thomas.html, en/people/edward-thomas.html, en/people/edward-thomas.html
-- https://bywgraffiadur.cymru/article/c-THOM-JOH-1826.html (503): on en/people/john-thomas-pencerdd-gwalia.html, en/people/john-thomas-pencerdd-gwalia.html, en/people/john-thomas-pencerdd-gwalia.html
-- https://bywgraffiadur.cymru/article/c-TUDO-SIA-1431 (503): on cy/lleoedd/denbigh-castle.html, cy/lleoedd/denbigh-castle.html, cy/digwyddiadau/harri-tudur-is-born.html
-- https://bywgraffiadur.cymru/article/c-VAUG-ROW-1590 (503): on cy/brwydrau/harlech-the-last-castle.html, cy/brwydrau/harlech-the-last-castle.html, cy/digwyddiadau/y-beibl-bach.html
-- https://bywgraffiadur.cymru/article/c-VAUG-TRE-1450 (503): on cy/lleoedd/tretower.html, cy/lleoedd/tretower.html, cy/lleoedd/tretower.html
-- https://bywgraffiadur.cymru/article/c-WILL-JAN-1806 (503): on cy/erthyglau/brad-y-llyfrau-gleision.html, cy/erthyglau/brad-y-llyfrau-gleision.html, cy/erthyglau/brad-y-llyfrau-gleision.html
-- https://bywgraffiadur.cymru/article/c-WILL-LLE-1867 (503): on cy/pobl/w-llewelyn-williams.html, cy/pobl/w-llewelyn-williams.html, cy/pobl/w-llewelyn-williams.html
-- https://bywgraffiadur.cymru/article/c-WILL-PET-1723.html (503): on cy/pobl/joseph-harris-gomer.html, cy/pobl/joseph-harris-gomer.html, cy/pobl/peter-williams.html
-- https://bywgraffiadur.cymru/article/c-WILL-ROG-1540.html (503): on cy/pobl/roger-williams.html, cy/pobl/roger-williams.html, cy/pobl/roger-williams.html
-- https://bywgraffiadur.cymru/article/c1-GIBB-ART-1872 (503): on cy/digwyddiadau/the-first-grand-slam.html, cy/digwyddiadau/the-first-grand-slam.html, cy/digwyddiadau/the-first-grand-slam.html
-- https://bywgraffiadur.cymru/article/c1-MORR-JOH-1864 (503): on cy/llyfrau/llyfr-ancr.html, cy/llyfrau/llyfr-ancr.html, cy/lleoedd/bangor-university.html
-- https://bywgraffiadur.cymru/article/c10-HUGH-ARW-1909 (503): on cy/pobl/t-rowland-hughes.html, cy/pobl/t-rowland-hughes.html, cy/pobl/t-rowland-hughes.html
-- https://bywgraffiadur.cymru/article/c11-WILL-WAL-1904 (503): on cy/lleoedd/carn-menyn-bluestones.html, cy/lleoedd/carn-menyn-bluestones.html, cy/lleoedd/gors-fawr-stone-circle.html
-- https://bywgraffiadur.cymru/article/c12-DAVI-TAL-1909 (503): on cy/erthyglau/blits-cymru.html, cy/erthyglau/blits-cymru.html, cy/erthyglau/y-ffrynt-cartref.html
-- https://bywgraffiadur.cymru/article/c12-EDWA-THO-1892 (503): on en/people/huw-t-edwards.html, en/people/huw-t-edwards.html, cy/pobl/huw-t-edwards.html
-- https://bywgraffiadur.cymru/article/c12-ELDR-ELS-1909 (503): on cy/pobl/r-s-thomas.html, cy/pobl/r-s-thomas.html
-- https://bywgraffiadur.cymru/article/c12-MORG-RHO-1939 (503): on cy/pobl/rhodri-morgan.html, cy/pobl/rhodri-morgan.html, cy/pobl/rhodri-morgan.html
-- https://bywgraffiadur.cymru/article/c14-GREE-BEA-1894 (503): on cy/pobl/elizabeth-andrews.html, cy/pobl/elizabeth-andrews.html
-- https://bywgraffiadur.cymru/article/c14-IOLO-GOC-1320 (503): on en/people/iolo-goch.html, en/people/iolo-goch.html, en/people/iolo-goch.html
-- https://bywgraffiadur.cymru/article/c3-DAVI-HIR-1797 (503): on cy/trefi/hirwaun.html, cy/trefi/hirwaun.html, cy/trefi/aberdare.html
-- https://bywgraffiadur.cymru/article/c3-INNE-DIC-1887 (503): on cy/onthisday-february.html, cy/onthisday-february.html
-- https://bywgraffiadur.cymru/article/c3-IORW-APM-1240 (503): on cy/testunau/llyfr-iorwerth.html, cy/testunau/llyfr-iorwerth.html, cy/digwyddiadau/the-laws-of-hywel-dda.html
-- https://bywgraffiadur.cymru/article/c4-DAVI-TEG-1880 (503): on cy/onthisday-may.html, cy/onthisday-may.html
-- https://bywgraffiadur.cymru/article/c4-EDWA-ALF-1882 (503): on cy/pobl/richey-edwards.html, cy/pobl/richey-edwards.html
-- https://bywgraffiadur.cymru/article/c4-EDWA-OWE-1895 (503): on cy/explore-learning.html, cy/explore-learning.html, cy/erthyglau/eisteddfod.html
-- https://bywgraffiadur.cymru/article/c4-ELLI-IOR-1899 (503): on cy/onthisday-april.html, cy/onthisday-april.html, cy/pobl/tom-ellis.html
-- https://bywgraffiadur.cymru/article/c4-EVAN-EMR-1891 (503): on cy/onthisday-february.html, cy/onthisday-february.html
-- https://bywgraffiadur.cymru/article/c4-JONE-CIL-1855 (503): on cy/pobl/dafydd-iwan.html, cy/pobl/dafydd-iwan.html
-- https://bywgraffiadur.cymru/article/c4-JONE-THO-1870 (503): on cy/digwyddiadau/harlech-and-aberystwyth.html, cy/digwyddiadau/harlech-and-aberystwyth.html
-- https://bywgraffiadur.cymru/article/c4-LEWI-ELV-1860 (503): on en/people/elfed.html, en/people/elfed.html, en/people/elfed.html
-- https://bywgraffiadur.cymru/article/c4-ROBE-JOH-1878 (503): on cy/lleoedd/loughor-castle.html, cy/lleoedd/loughor-castle.html, cy/llwybrau/song.html
-- https://bywgraffiadur.cymru/article/c4-WATK-PHI-1906 (503): on cy/lleoedd/pennard-castle.html, cy/lleoedd/pennard-castle.html, cy/erthyglau/cymru-yn-y-rhyfel.html
-- https://bywgraffiadur.cymru/article/c4-WILD-JAM-1892 (503): on cy/trefi/treharris.html, cy/trefi/treharris.html, cy/trefi/treharris.html
-- https://bywgraffiadur.cymru/article/c5-MORG-EDW-1880 (503): on cy/onthisday-may.html, cy/onthisday-may.html, cy/digwyddiadau/the-first-grand-slam.html
-- https://bywgraffiadur.cymru/article/c5-PRYC-PRY-1834 (503): on cy/firsts.html, cy/lleoedd/newtown-textile-museum.html, cy/lleoedd/newtown-textile-museum.html
-- https://bywgraffiadur.cymru/article/c5-WILL-CLO-1833 (503): on cy/pobl/clough-williams-ellis.html, cy/pobl/clough-williams-ellis.html, cy/pobl/clough-williams-ellis.html
-- https://bywgraffiadur.cymru/article/c6-PARR-THO-1904 (503): on cy/pobl/r-williams-parry.html, cy/pobl/r-williams-parry.html
-- https://bywgraffiadur.cymru/article/s-ANAR-APR-0857 (503): on cy/brwydrau/cymryd-dial-rhodri.html, cy/brwydrau/cymryd-dial-rhodri.html, cy/brwydrau/cymryd-dial-rhodri.html
-- https://bywgraffiadur.cymru/article/s-ANEI-RIN-0550 (503): on cy/literature.html, cy/llyfrau/aneirin.html, cy/llyfrau/aneirin.html
-- https://bywgraffiadur.cymru/article/s-ASSE-JOH-0909 (503): on cy/churches.html, cy/churches.html, cy/llyfrau/martianus.html
-- https://bywgraffiadur.cymru/article/s-BALL-JOH-1860 (503): on cy/lleoedd/library.html, cy/lleoedd/library.html, cy/digwyddiadau/national-library-and-museum.html
-- https://bywgraffiadur.cymru/article/s-BRIO-G00-0500 (503): on cy/digwyddiadau/a-bishop-of-the-britons-in-gaul.html, cy/digwyddiadau/a-bishop-of-the-britons-in-gaul.html, cy/pobl/briog.html
-- https://bywgraffiadur.cymru/article/s-BROC-YSG-0502 (503): on cy/lleoedd/pennantmelangell.html, cy/lleoedd/pennantmelangell.html, cy/lleoedd/menai.html
-- https://bywgraffiadur.cymru/article/s-BRYC-APA-0419 (503): on cy/lleoedd/ygaer.html, cy/lleoedd/ygaer.html, cy/lleoedd/talgarth.html
-- https://bywgraffiadur.cymru/article/s-BRYN-ACH-0500 (503): on cy/lleoedd/nanhyfer.html, cy/lleoedd/nanhyfer.html, cy/lleoedd/nanhyfer.html
-- https://bywgraffiadur.cymru/article/s-BURG-THO-1756 (503): on cy/trefi/lampeter.html, cy/trefi/lampeter.html, cy/trefi/lampeter.html
-- https://bywgraffiadur.cymru/article/s-BUTT-THO-1634 (503): on cy/erthyglau/teyrnas-ranedig.html, cy/erthyglau/teyrnas-ranedig.html, cy/brwydrau/colby-moor.html
-- https://bywgraffiadur.cymru/article/s-CADF-AN0-0550 (503): on cy/lleoedd/enlli.html, cy/lleoedd/enlli.html, cy/lleoedd/enlli.html
-- https://bywgraffiadur.cymru/article/s-CATR-BER-1534 (503): on cy/lleoedd/gwydir-castle.html, cy/lleoedd/gwydir-castle.html, cy/erthyglau/plastai.html
-- https://bywgraffiadur.cymru/article/s-CHAR-THO-1755 (503): on cy/lleoedd/llanddowror.html, cy/lleoedd/llanddowror.html, cy/lleoedd/llanddowror.html
-- https://bywgraffiadur.cymru/article/s-COKE-THO-1747 (503): on cy/pobl/thomas-coke.html, cy/pobl/thomas-coke.html, cy/pobl/thomas-coke.html
-- https://bywgraffiadur.cymru/article/s-CRAW-CYF-1739 (503): on cy/lleoedd/cyfarthfa-castle.html, cy/lleoedd/cyfarthfa-castle.html, cy/lleoedd/cyfarthfa-castle.html
-- https://bywgraffiadur.cymru/article/s-CUNE-WLE-0380 (503): on cy/erthyglau/yr-oes-aur.html, cy/erthyglau/yr-oes-aur.html, cy/erthyglau/hen-ogledd.html
-- https://bywgraffiadur.cymru/article/s-DAFY-ABE-1450 (503): on cy/erthyglau/eisteddfod.html, cy/testunau/sion-eos.html, cy/testunau/sion-eos.html
-- https://bywgraffiadur.cymru/article/s-DAFY-ABI-1440.html (503): on cy/pobl/dafydd-ab-ifan-ab-einion.html, cy/pobl/dafydd-ab-ifan-ab-einion.html, cy/pobl/dafydd-ab-ifan-ab-einion.html
-- https://bywgraffiadur.cymru/article/s-DAFY-ABO-1203 (503): on cy/lleoedd/rhuddlan.html, cy/lleoedd/rhuddlan.html, cy/trefi/connahs-quay.html
-- https://bywgraffiadur.cymru/article/s-DAFY-APG-1283 (503): on cy/onthisday-april.html, cy/onthisday-april.html, cy/onthisday-march.html
-- https://bywgraffiadur.cymru/article/s-DAFY-APL-1246 (503): on cy/lleoedd/builth-castle.html, cy/lleoedd/builth-castle.html, cy/testunau/benfras-saesneg.html
-- https://bywgraffiadur.cymru/article/s-DAFY-APL-1420.html (503): on cy/pobl/tydecho.html, cy/pobl/tydecho.html, cy/pobl/dafydd-llwyd-mathafarn.html
-- https://bywgraffiadur.cymru/article/s-DAFY-BEN-1230 (503): on cy/llyfrau/hendregadredd.html, cy/llyfrau/hendregadredd.html, cy/llyfrau/hendregadredd.html
-- https://bywgraffiadur.cymru/article/s-DAFY-NAN-1400.html (503): on cy/pobl/dafydd-nanmor.html, cy/pobl/dafydd-nanmor.html, cy/pobl/dafydd-nanmor.html
-- https://bywgraffiadur.cymru/article/s-DAVI-CAD-1849 (503): on cy/onthisday-november.html, cy/onthisday-november.html
-- https://bywgraffiadur.cymru/article/s-DAVI-DAV-1818 (503): on cy/erthyglau/industry.html, cy/erthyglau/gwlan-gwlanen-a-r-gwyddiau.html, cy/erthyglau/gwlan-gwlanen-a-r-gwyddiau.html
-- https://bywgraffiadur.cymru/article/s-DAVI-HEN-1871 (503): on cy/trefi/newport.html, cy/trefi/newport.html, cy/pobl/w-h-davies.html
-- https://bywgraffiadur.cymru/article/s-DAVI-ISA-1839 (503): on cy/erthyglau/welsh-not.html, cy/erthyglau/welsh-not.html, cy/erthyglau/welsh-not.html
-- https://bywgraffiadur.cymru/article/s-DAVI-JOH-1567 (503): on cy/llyfrau/bible.html, cy/llyfrau/bible.html, cy/erthyglau/language.html
-- https://bywgraffiadur.cymru/article/s-DAVI-JOH-1843 (503): on cy/pobl/raymond-williams.html, cy/pobl/raymond-williams.html
-- https://bywgraffiadur.cymru/article/s-DAVI-RIC-1501 (503): on cy/llyfrau/testament.html, cy/llyfrau/testament.html, cy/erthyglau/cenedl-o-ddarllenwyr.html
-- https://bywgraffiadur.cymru/article/s-EDWA-THO-1739 (503): on cy/lleoedd/llanddowror.html, cy/lleoedd/llanddowror.html, cy/lleoedd/llanddowror.html
-- https://bywgraffiadur.cymru/article/s-EDWA-THO-1863 (503): on cy/onthisday-march.html, cy/onthisday-march.html
-- https://bywgraffiadur.cymru/article/s-EDWA-WIL-1719 (503): on cy/lleoedd/pontypridd-old-bridge.html, cy/lleoedd/pontypridd-old-bridge.html, cy/lleoedd/pontypridd-old-bridge.html
-- https://bywgraffiadur.cymru/article/s-ELFO-DDW-0809 (503): on cy/lleoedd/bangor.html, cy/lleoedd/bangor.html, cy/brwydrau/st-davids-burned.html
-- https://bywgraffiadur.cymru/article/s-ELIA-JOH-1774 (503): on cy/erthyglau/ffeiriau-cyflogi.html, cy/erthyglau/ffeiriau-cyflogi.html, cy/trefi/llangefni.html
-- https://bywgraffiadur.cymru/article/s-ELLI-EDW-1859 (503): on cy/onthisday.html, cy/onthisday.html, cy/onthisday-april.html
-- https://bywgraffiadur.cymru/article/s-EUDD-OGW-0600 (503): on cy/lleoedd/llandaf.html, cy/lleoedd/llandaf.html, cy/trefi/llandaff.html
-- https://bywgraffiadur.cymru/article/s-EVAN-CHR-1766 (503): on cy/onthisday-july.html, cy/onthisday-july.html, cy/trefi/tongwynlais.html
-- https://bywgraffiadur.cymru/article/s-EVAN-EVA-1731 (503): on cy/trefi/trefriw.html, cy/trefi/trefriw.html, cy/digwyddiadau/the-red-book-of-hergest.html
-- https://bywgraffiadur.cymru/article/s-EVAN-EVA-1795 (503): on cy/onthisday-january.html, cy/onthisday-january.html
-- https://bywgraffiadur.cymru/article/s-EVAN-GWY-1848 (503): on cy/digwyddiadau/cymru-fydd.html, cy/digwyddiadau/cymru-fydd.html, cy/digwyddiadau/cymru-fydd.html
-- https://bywgraffiadur.cymru/article/s-EVAN-HUM-1887 (503): on cy/lleoedd/trawsfynydd.html, cy/lleoedd/trawsfynydd.html, cy/lleoedd/trawsfynydd.html
-- https://bywgraffiadur.cymru/article/s-EVAN-JOH-1770 (503): on cy/erthyglau/arlywyddion-o-dras-gymreig.html, cy/erthyglau/john-williams-a-madog.html, cy/erthyglau/john-williams-a-madog.html
-- https://bywgraffiadur.cymru/article/s-EVAN-THE-1693 (503): on cy/llyfrau/drych.html, cy/llyfrau/drych.html, cy/erthyglau/o-gomer-ir-khumry.html
-- https://bywgraffiadur.cymru/article/s-EVAN-THO-1859 (503): on cy/lleoedd/neathabbey.html, cy/lleoedd/neathabbey.html, cy/pobl/leoline-jenkins.html
-- https://bywgraffiadur.cymru/article/s-FITZ-MAU-1176 (503): on cy/erthyglau/nest.html, cy/erthyglau/nest.html, cy/digwyddiadau/nest-and-the-night-at-cenarth-bychan.html
-- https://bywgraffiadur.cymru/article/s-FITZ-WAR-1130 (503): on cy/lleoedd/dinasbran.html, cy/lleoedd/dinasbran.html
-- https://bywgraffiadur.cymru/article/s-FITZ-WIL-1071 (503): on cy/lleoedd/chepstow.html, cy/lleoedd/chepstow.html, cy/lleoedd/chepstow.html
-- https://bywgraffiadur.cymru/article/s-FROS-JOH-1784 (503): on cy/lleoedd/tredegar-house.html, cy/lleoedd/tredegar-house.html, cy/lleoedd/westgate.html
-- https://bywgraffiadur.cymru/article/s-GEE0-THO-1815 (503): on cy/erthyglau/language.html, cy/erthyglau/language.html, cy/trefi/denbigh.html
-- https://bywgraffiadur.cymru/article/s-GIBS-JOH-1790 (503): on cy/trefi/conwy.html, cy/trefi/conwy.html, cy/pobl/john-gibson.html
-- https://bywgraffiadur.cymru/article/s-GILD-AS0-0495 (503): on cy/erthyglau/smithett-lewis-joseff-glastonbury.html, cy/erthyglau/christianity.html, cy/brwydrau/mount-badon-mynydd-baddon.html
-- https://bywgraffiadur.cymru/article/s-GIRA-CAM-1146 (503): on cy/lleoedd/stdavids.html, cy/lleoedd/stdavids.html, cy/lleoedd/manorbier-castle.html
-- https://bywgraffiadur.cymru/article/s-GRIF-ANN-1776 (503): on cy/onthisday.html, cy/onthisday.html, cy/onthisday-august.html
-- https://bywgraffiadur.cymru/article/s-GRIF-DAV-1792 (503): on cy/pobl/david-griffiths-missionary.html, cy/pobl/david-griffiths-missionary.html, cy/pobl/david-griffiths-missionary.html
-- https://bywgraffiadur.cymru/article/s-GRIF-WAL-1845 (503): on cy/erthyglau/world.html, cy/erthyglau/world.html, cy/trefi/merthyr-tydfil.html
-- https://bywgraffiadur.cymru/article/s-GROV-ROB-1811 (503): on cy/firsts.html, cy/erthyglau/cymry-a-newidiodd-y-byd.html, cy/erthyglau/cymry-a-newidiodd-y-byd.html
-- https://bywgraffiadur.cymru/article/s-GRUF-APC-1055 (503): on cy/llyfrau/peniarth-17.html, cy/testunau/meilyr-gruffudd.html, cy/brwydrau/carmarthen-burned.html
-- https://bywgraffiadur.cymru/article/s-GRUF-APL-1244 (503): on cy/lleoedd/dolbadarn.html, cy/lleoedd/dolbadarn.html, cy/lleoedd/cricieth.html
-- https://bywgraffiadur.cymru/article/s-GRUF-APN-1425 (503): on cy/lleoedd/carmarthen-castle.html, cy/lleoedd/carmarthen-castle.html, cy/lleoedd/carregcennen.html
-- https://bywgraffiadur.cymru/article/s-GRUF-APN-1425.html (503): on cy/pobl/gruffudd-ap-nicolas.html, cy/pobl/gruffudd-ap-nicolas.html, cy/pobl/gruffudd-ap-nicolas.html
-- https://bywgraffiadur.cymru/article/s-GRUF-APR-1090 (503): on cy/brwydrau/ystrad-peithyll.html, cy/brwydrau/ystrad-peithyll.html, cy/brwydrau/ystrad-peithyll.html
-- https://bywgraffiadur.cymru/article/s-GRUF-APY-1280 (503): on cy/testunau/marwnad-llywelyn.html, cy/pobl/gruffudd-ab-yr-ynad-coch.html
-- https://bywgraffiadur.cymru/article/s-GRUF-ELI-1490 (503): on cy/testunau/myrddin-wyllt.html, cy/testunau/huail.html, cy/testunau/six-ages.html
-- https://bywgraffiadur.cymru/article/s-GRUF-LLW-1335 (503): on cy/digwyddiadau/an-english-prince-of-wales.html, cy/digwyddiadau/an-english-prince-of-wales.html, cy/digwyddiadau/an-english-prince-of-wales.html
-- https://bywgraffiadur.cymru/article/s-HUGH-ROB-1827 (503): on cy/lleoedd/aberlleiniog-castle.html, cy/lleoedd/aberlleiniog-castle.html, cy/lleoedd/aberlleiniog-castle.html
-- https://bywgraffiadur.cymru/article/s-IDWA-FOE-0942 (503): on cy/brwydrau/anarawd-in-ceredigion-and-ystrad-tywi.html, cy/brwydrau/anarawd-in-ceredigion-and-ystrad-tywi.html, cy/digwyddiadau/rhodri-mawr-falls.html
-- https://bywgraffiadur.cymru/article/s-IEST-APG-1045 (503): on cy/royal-palaces.html, cy/royal-palaces.html, cy/lleoedd/ewenny-priory.html
-- https://bywgraffiadur.cymru/article/s-IEUA-APR-1430 (503): on cy/pobl/carbery-pryse.html, cy/pobl/carbery-pryse.html, cy/pobl/dafydd-llwyd-mathafarn.html
-- https://bywgraffiadur.cymru/article/s-ILLT-UD0-0475 (503): on cy/universities.html, cy/universities.html, cy/lleoedd/llanilltud.html
-- https://bywgraffiadur.cymru/article/s-IORW-DRW-1174 (503): on cy/lleoedd/dolwyddelan.html, cy/lleoedd/dolwyddelan.html, cy/lleoedd/dolwyddelan.html
-- https://bywgraffiadur.cymru/article/s-JAME-DAN-1847 (503): on cy/pobl/catherine-zeta-jones.html, cy/pobl/catherine-zeta-jones.html, cy/pobl/catherine-zeta-jones.html
-- https://bywgraffiadur.cymru/article/s-JAME-EVA-1809 (503): on cy/lleoedd/pontypridd-old-bridge.html, cy/lleoedd/pontypridd-old-bridge.html, cy/lleoedd/pontypridd-old-bridge.html
-- https://bywgraffiadur.cymru/article/s-JENK-JOS-1859 (503): on cy/digwyddiadau/the-great-revival.html, cy/digwyddiadau/the-great-revival.html, cy/digwyddiadau/the-great-revival.html
-- https://bywgraffiadur.cymru/article/s-JOHN-GRI-1831 (503): on cy/onthisday.html, cy/onthisday.html, cy/onthisday-december.html
-- https://bywgraffiadur.cymru/article/s-JOHN-THO-1748 (503): on cy/digwyddiadau/hafod.html, cy/digwyddiadau/hafod.html, cy/digwyddiadau/hafod.html
-- https://bywgraffiadur.cymru/article/s-JONE-AMB-1848 (503): on cy/onthisday-march.html, cy/onthisday-march.html, cy/pobl/t-gwynn-jones.html
-- https://bywgraffiadur.cymru/article/s-JONE-DAN-1822 (503): on cy/welsh-overseas.html, cy/welsh-overseas.html, cy/welsh-overseas.html
-- https://bywgraffiadur.cymru/article/s-JONE-DAV-1797 (503): on cy/pobl/david-griffiths-missionary.html, cy/pobl/david-griffiths-missionary.html, cy/pobl/david-griffiths-missionary.html
-- https://bywgraffiadur.cymru/article/s-JONE-EDW-1752 (503): on cy/digwyddiadau/the-first-gorsedd.html, cy/digwyddiadau/the-first-gorsedd.html, cy/pobl/bardd-y-brenin.html
-- https://bywgraffiadur.cymru/article/s-JONE-GRI-1683 (503): on cy/explore-learning.html, cy/explore-learning.html, cy/onthisday.html
-- https://bywgraffiadur.cymru/article/s-JONE-HEN-1852 (503): on cy/trefi/llangernyw.html, cy/trefi/llangernyw.html, cy/trefi/llangernyw.html
-- https://bywgraffiadur.cymru/article/s-JONE-JHN-1818 (503): on cy/lleoedd/penrhyn.html, cy/lleoedd/penrhyn.html, cy/pobl/richard-pennant.html
-- https://bywgraffiadur.cymru/article/s-JONE-JOH-1766 (503): on cy/erthyglau/y-daith-hir.html, cy/erthyglau/y-daith-hir.html, cy/pobl/jac-glan-y-gors.html
-- https://bywgraffiadur.cymru/article/s-JONE-JOH-1792 (503): on cy/lleoedd/ybala.html, cy/lleoedd/ybala.html, cy/erthyglau/mabinogi.html
-- https://bywgraffiadur.cymru/article/s-JONE-JOH-1796 (503): on cy/trefi/trefriw.html, cy/trefi/trefriw.html, cy/trefi/talysarn.html
-- https://bywgraffiadur.cymru/article/s-JONE-JOH-1810 (503): on cy/onthisday-january.html, cy/onthisday-january.html, cy/pobl/talhaearn.html
-- https://bywgraffiadur.cymru/article/s-JONE-LEW-1836 (503): on cy/welsh-overseas.html, cy/welsh-overseas.html, cy/welsh-overseas.html
-- https://bywgraffiadur.cymru/article/s-JONE-LEW-1897 (503): on cy/lleoedd/tonypandy.html, cy/lleoedd/tonypandy.html, cy/brwydrau/tonypandy.html
-- https://bywgraffiadur.cymru/article/s-JONE-OWE-1741 (503): on cy/llyfrau/llyfr-ancr.html, cy/llyfrau/llyfr-ancr.html, cy/llyfrau/brut-brenhinedd.html
-- https://bywgraffiadur.cymru/article/s-JONE-RHY-1834 (503): on cy/onthisday-december.html, cy/onthisday-december.html, cy/trefi/aberdare.html
-- https://bywgraffiadur.cymru/article/s-JONE-THO-1530 (503): on cy/lleoedd/brianne.html, cy/lleoedd/brianne.html, cy/lleoedd/brianne.html
-- https://bywgraffiadur.cymru/article/s-JONE-THO-1742 (503): on cy/pobl/thomas-jones-pencerrig.html, cy/pobl/thomas-jones-pencerrig.html, cy/pobl/thomas-jones-pencerrig.html
-- https://bywgraffiadur.cymru/article/s-JONE-THO-1810 (503): on cy/erthyglau/world.html, cy/erthyglau/world.html
-- https://bywgraffiadur.cymru/article/s-JONE-WIL-1675 (503): on cy/index.html, cy/index.html, cy/firsts.html
-- https://bywgraffiadur.cymru/article/s-LEWI-GLY-1447 (503): on cy/llyfrau/gwyn-hergest.html, cy/llyfrau/gwyn-hergest.html, cy/llyfrau/lewys-glyn-cothi.html
-- https://bywgraffiadur.cymru/article/s-LEWI-JOH-1616 (503): on cy/lleoedd/barland-motte.html, cy/lleoedd/barland-motte.html, cy/erthyglau/john-lewis-llynwene-a-hanes-prydain-fawr.html
-- https://bywgraffiadur.cymru/article/s-LEWI-LEW-1793 (503): on cy/lleoedd/merthyr.html, cy/lleoedd/merthyr.html, cy/erthyglau/protest.html
-- https://bywgraffiadur.cymru/article/s-LEWI-RIC-1807 (503): on cy/lleoedd/merthyr.html, cy/lleoedd/merthyr.html, cy/erthyglau/protest.html
-- https://bywgraffiadur.cymru/article/s-LEWI-THO-1837 (503): on cy/lleoedd/rhondda-heritage-park.html, cy/lleoedd/rhondda-heritage-park.html, cy/pobl/lucy-thomas.html
-- https://bywgraffiadur.cymru/article/s-LEWI-WIL-1831 (503): on cy/erthyglau/eisteddfod.html, cy/erthyglau/eisteddfod.html, cy/trefi/aberdare.html
-- https://bywgraffiadur.cymru/article/s-LHUY-EDW-1660 (503): on cy/lleoedd/bryn-cader-faner-cairn-circle.html, cy/lleoedd/bryn-cader-faner-cairn-circle.html, cy/erthyglau/stones.html
-- https://bywgraffiadur.cymru/article/s-LLAW-DDE-1450 (503): on cy/lleoedd/machynlleth.html, cy/lleoedd/machynlleth.html
-- https://bywgraffiadur.cymru/article/s-LLEI-THO-1513 (503): on cy/lleoedd/neathabbey.html, cy/lleoedd/neathabbey.html, cy/lleoedd/neathabbey.html
-- https://bywgraffiadur.cymru/article/s-LLWY-MOR-1619 (503): on cy/lleoedd/llanfaches.html, cy/lleoedd/llanfaches.html, cy/lleoedd/llanfaches.html
-- https://bywgraffiadur.cymru/article/s-LLYW-APG-1200 (503): on cy/castles.html, cy/lleoedd/dolbadarn.html, cy/lleoedd/dolbadarn.html
-- https://bywgraffiadur.cymru/article/s-LLYW-API-1173 (503): on cy/lleoedd/cardigan.html, cy/lleoedd/cardigan.html, cy/trefi/aberdyfi.html
-- https://bywgraffiadur.cymru/article/s-LLYW-APL-1173 (503): on cy/llyfrau/hendregadredd.html, cy/llyfrau/hendregadredd.html, cy/testunau/benfras.html
-- https://bywgraffiadur.cymru/article/s-LLYW-APS-1023 (503): on cy/brwydrau/lfhere-in-brycheiniog.html, cy/brwydrau/lfhere-in-brycheiniog.html, cy/brwydrau/maredudd-ab-owain-wins-gwynedd.html
-- https://bywgraffiadur.cymru/article/s-LLYW-HEN-0550 (503): on cy/llyfrau/juvencus.html, cy/llyfrau/juvencus.html, cy/erthyglau/hen-ogledd.html
-- https://bywgraffiadur.cymru/article/s-MACK-HUM-1657 (503): on cy/erthyglau/arian-a-phlwm.html, cy/erthyglau/arian-a-phlwm.html, cy/pobl/carbery-pryse.html
-- https://bywgraffiadur.cymru/article/s-MADO-APG-1236 (503): on cy/lleoedd/dinasbran.html, cy/lleoedd/dinasbran.html, cy/lleoedd/dinasbran.html
-- https://bywgraffiadur.cymru/article/s-MADO-APL-1294 (503): on cy/lleoedd/caernarfon.html, cy/lleoedd/caernarfon.html, cy/lleoedd/caernarfon.html
-- https://bywgraffiadur.cymru/article/s-MADO-APM-1160 (503): on cy/lleoedd/mathrafal.html, cy/lleoedd/mathrafal.html, cy/lleoedd/mathrafal.html
-- https://bywgraffiadur.cymru/article/s-MAEL-ABO-1173 (503): on cy/digwyddiadau/owain-gwynedd-dies.html, cy/digwyddiadau/owain-gwynedd-dies.html
-- https://bywgraffiadur.cymru/article/s-MALO-SAN-0550 (503): on cy/erthyglau/y-llen-lwch-a-r-fad-felen.html, cy/erthyglau/y-llen-lwch-a-r-fad-felen.html, cy/digwyddiadau/cadog-at-llancarfan.html
-- https://bywgraffiadur.cymru/article/s-MAP0-WAL-1140 (503): on cy/testunau/walter-map.html, cy/pobl/walter-map.html
-- https://bywgraffiadur.cymru/article/s-MARE-ABO-0999 (503): on cy/brwydrau/maredudd-ab-owain-wins-gwynedd.html, cy/brwydrau/maredudd-ab-owain-wins-gwynedd.html, cy/pobl/maredudd-ab-owain.html
-- https://bywgraffiadur.cymru/article/s-MARG-VCH-1696 (503): on cy/lleoedd/dolbadarn.html, cy/lleoedd/dolbadarn.html, cy/lleoedd/maenachwyfan.html
-- https://bywgraffiadur.cymru/article/s-MAUR-WIL-1680 (503): on cy/llyfrau/gwyn-hergest.html, cy/llyfrau/gwyn-hergest.html, cy/pobl/charles-edwards.html
-- https://bywgraffiadur.cymru/article/s-MEIL-BRY-1100 (503): on cy/llyfrau/hendregadredd.html, cy/llyfrau/hendregadredd.html, cy/lleoedd/din-dryfol-chambered-tomb.html
-- https://bywgraffiadur.cymru/article/s-MERF-FRY-0844 (503): on cy/brwydrau/cetill.html, cy/brwydrau/cetill.html, cy/brwydrau/hywel-and-cynan.html
-- https://bywgraffiadur.cymru/article/s-MEUR-ABI-0986 (503): on cy/pobl/idwal-foel.html, cy/pobl/idwal-foel.html, cy/pobl/idwal-foel.html
-- https://bywgraffiadur.cymru/article/s-MORG-GAM-1241 (503): on cy/trefi/neath.html, cy/trefi/neath.html, cy/trefi/port-talbot.html
-- https://bywgraffiadur.cymru/article/s-MORG-GRI-1700 (503): on cy/trefi/porth.html, cy/trefi/porth.html, cy/trefi/porth.html
-- https://bywgraffiadur.cymru/article/s-MORG-HEN-0975 (503): on cy/digwyddiadau/hywel-goes-to-rome.html, cy/digwyddiadau/hywel-goes-to-rome.html, cy/digwyddiadau/morgan-hen.html
-- https://bywgraffiadur.cymru/article/s-MORG-HEN-1635 (503): on cy/onthisday-august.html, cy/onthisday-august.html, cy/lleoedd/tredegar-house.html
-- https://bywgraffiadur.cymru/article/s-MORG-MWY-0730 (503): on cy/erthyglau/arthur.html, cy/erthyglau/arthur.html, cy/llwybrau/arthur.html
-- https://bywgraffiadur.cymru/article/s-MORG-WIL-1545 (503): on cy/llyfrau/bible.html, cy/llyfrau/bible.html, cy/llyfrau/bible.html
-- https://bywgraffiadur.cymru/article/s-MORG-WIL-1815 (503): on cy/pobl/r-w-morgan.html, cy/pobl/r-w-morgan.html, cy/pobl/r-w-morgan.html
-- https://bywgraffiadur.cymru/article/s-MORR-RIC-1703 (503): on cy/digwyddiadau/the-cymmrodorion.html, cy/digwyddiadau/the-cymmrodorion.html, cy/digwyddiadau/the-cymmrodorion.html
-- https://bywgraffiadur.cymru/article/s-MORR-ROB-1768 (503): on cy/trefi/morriston.html, cy/trefi/morriston.html, cy/trefi/morriston.html
-- https://bywgraffiadur.cymru/article/s-NENN-IUS-0800 (503): on cy/erthyglau/john-lewis-llynwene-a-hanes-prydain-fawr.html, cy/erthyglau/writers.html, cy/pobl/nennius.html
-- https://bywgraffiadur.cymru/article/s-OWEN-LLW-1891 (503): on cy/erthyglau/carol-caerwys.html, cy/erthyglau/carol-caerwys.html, cy/trefi/pontypridd.html
-- https://bywgraffiadur.cymru/article/s-OWEN-ROB-1771 (503): on cy/firsts.html, cy/erthyglau/gwlan-gwlanen-a-r-gwyddiau.html, cy/erthyglau/gwlan-gwlanen-a-r-gwyddiau.html
-- https://bywgraffiadur.cymru/article/s-PADA-SAN-0560 (503): on cy/lleoedd/llanbadarn.html, cy/lleoedd/llanbadarn.html, cy/erthyglau/yr-oes-aur.html
-- https://bywgraffiadur.cymru/article/s-PARR-JOH-1710 (503): on cy/trefi/nefyn.html, cy/trefi/nefyn.html, cy/trefi/penrhyndeudraeth.html
-- https://bywgraffiadur.cymru/article/s-PARR-JOH-1842 (503): on cy/erthyglau/slate-roofing-the-world.html, cy/erthyglau/penrhyn-dispute.html, cy/digwyddiadau/the-quarrymens-union-is-founded.html
-- https://bywgraffiadur.cymru/article/s-PARR-JOS-1841 (503): on cy/lleoedd/aberystwyth-university.html, cy/lleoedd/aberystwyth-university.html, cy/lleoedd/merthyr.html
-- https://bywgraffiadur.cymru/article/s-PARR-MAD-1658 (503): on cy/onthisday-january.html, cy/onthisday-january.html, cy/digwyddiadau/the-1868-election.html
-- https://bywgraffiadur.cymru/article/s-PAUL-AUR-0475 (503): on cy/erthyglau/yr-oes-aur.html, cy/erthyglau/yr-oes-aur.html, cy/digwyddiadau/gildas-writes.html
-- https://bywgraffiadur.cymru/article/s-PAUL-SAN-0500 (503): on cy/pobl/pol.html, cy/pobl/pol.html
-- https://bywgraffiadur.cymru/article/s-PENN-ANT-1734 (503): on cy/erthyglau/slate-roofing-the-world.html, cy/erthyglau/slate-roofing-the-world.html, cy/digwyddiadau/the-1868-election.html
-- https://bywgraffiadur.cymru/article/s-PENN-THO-1726 (503): on cy/lleoedd/maenachwyfan.html, cy/lleoedd/maenachwyfan.html, cy/lleoedd/maenachwyfan.html
-- https://bywgraffiadur.cymru/article/s-PENR-JOH-1563 (503): on cy/erthyglau/wythnos-olaf-epynt.html, cy/erthyglau/wythnos-olaf-epynt.html, cy/erthyglau/epynt.html
-- https://bywgraffiadur.cymru/article/s-POWE-DAV-1540 (503): on cy/erthyglau/madog.html, cy/erthyglau/madog.html, cy/erthyglau/david-powel-a-hanes-cambria.html
-- https://bywgraffiadur.cymru/article/s-POWE-THO-1839 (503): on cy/lleoedd/clywedog.html, cy/lleoedd/clywedog.html, cy/trefi/newtown.html
-- https://bywgraffiadur.cymru/article/s-POWY-HER-1674 (503): on cy/lleoedd/powis.html, cy/lleoedd/powis.html, cy/lleoedd/powis.html
-- https://bywgraffiadur.cymru/article/s-PREE-HEN-1834 (503): on cy/onthisday-february.html, cy/onthisday-february.html, cy/lleoedd/lavernock.html
-- https://bywgraffiadur.cymru/article/s-PRIC-HUG-1495 (503): on cy/llyfrau/llyfr-ancr.html, cy/llyfrau/llyfr-ancr.html, cy/llyfrau/jesus-20.html
-- https://bywgraffiadur.cymru/article/s-PRIC-JOH-1502 (503): on cy/llyfrau/yny.html, cy/llyfrau/yny.html, cy/llyfrau/yny.html
-- https://bywgraffiadur.cymru/article/s-PRIC-RHY-1579 (503): on cy/lleoedd/llanymddyfri.html, cy/lleoedd/llanymddyfri.html, cy/erthyglau/banc-yr-eidion-du.html
-- https://bywgraffiadur.cymru/article/s-PRIC-RIC-1723 (503): on cy/onthisday-april.html, cy/onthisday-april.html, cy/lleoedd/carmarthen-academy.html
-- https://bywgraffiadur.cymru/article/s-PRIC-WIL-1800 (503): on cy/erthyglau/protest.html, cy/erthyglau/protest.html, cy/trefi/llantrisant.html
-- https://bywgraffiadur.cymru/article/s-PROT-DAN-1866 (503): on cy/onthisday-november.html, cy/onthisday-november.html, cy/erthyglau/world.html
-- https://bywgraffiadur.cymru/article/s-ROBE-JOH-1828 (503): on cy/trefi/trefriw.html, cy/trefi/trefriw.html, cy/trefi/trefriw.html
-- https://bywgraffiadur.cymru/article/s-ROBE-RIC-1789 (503): on cy/trefi/llanymynech.html, cy/trefi/llanymynech.html, cy/pobl/richard-roberts-engineer.html
-- https://bywgraffiadur.cymru/article/s-RODE-JOH-1675 (503): on cy/digwyddiadau/printing-comes-to-wales.html, cy/digwyddiadau/printing-comes-to-wales.html, cy/digwyddiadau/printing-comes-to-wales.html
-- https://bywgraffiadur.cymru/article/s-ROSS-JOH-1729 (503): on cy/digwyddiadau/printing-comes-to-wales.html, cy/digwyddiadau/printing-comes-to-wales.html, cy/digwyddiadau/printing-comes-to-wales.html
-- https://bywgraffiadur.cymru/article/s-ROWL-DAN-1713 (503): on cy/lleoedd/llanddowror.html, cy/lleoedd/llanddowror.html, cy/lleoedd/llanddowror.html
-- https://bywgraffiadur.cymru/article/s-ROWL-HEN-1655 (503): on cy/lleoedd/presaddfed-chambered-tomb.html, cy/lleoedd/presaddfed-chambered-tomb.html, cy/lleoedd/caer-leb-romano-british-farm.html
-- https://bywgraffiadur.cymru/article/s-SALE-WIL-1520 (503): on cy/llyfrau/testament.html, cy/llyfrau/testament.html, cy/llyfrau/testament.html
-- https://bywgraffiadur.cymru/article/s-SALU-LLE-1250 (503): on cy/onthisday-july.html, cy/onthisday-july.html
-- https://bywgraffiadur.cymru/article/s-SAMS-ON0-0485 (503): on cy/universities.html, cy/universities.html, cy/lleoedd/llanilltud.html
-- https://bywgraffiadur.cymru/article/s-SEIR-IOL-0500 (503): on cy/lleoedd/penmon.html, cy/lleoedd/penmon.html, cy/lleoedd/penmon.html
-- https://bywgraffiadur.cymru/article/s-SIDD-SAR-1755 (503): on cy/pobl/sarah-siddons.html, cy/pobl/sarah-siddons.html, cy/pobl/sarah-siddons.html
-- https://bywgraffiadur.cymru/article/s-SIEF-OFY-1090 (503): on cy/llyfrau/brut-brenhinedd.html, cy/llyfrau/brut-brenhinedd.html, cy/llyfrau/llanstephan-1.html
-- https://bywgraffiadur.cymru/article/s-SION-CEN-1367 (503): on cy/pobl/sion-cent.html, cy/pobl/sion-cent.html, cy/pobl/sion-cent.html
-- https://bywgraffiadur.cymru/article/s-STAN-MOR-1841 (503): on cy/pobl/henry-morton-stanley.html, cy/pobl/henry-morton-stanley.html, cy/pobl/henry-morton-stanley.html
-- https://bywgraffiadur.cymru/article/s-SULI-EN0-1011 (503): on cy/llyfrau/de-trinitate.html, cy/llyfrau/de-trinitate.html, cy/llyfrau/de-trinitate.html
-- https://bywgraffiadur.cymru/article/s-SYMO-RIC-1609 (503): on cy/lleoedd/llanfaches.html, cy/lleoedd/llanfaches.html, cy/digwyddiadau/the-propagation-act.html
-- https://bywgraffiadur.cymru/article/s-TALI-ESI-0575 (503): on cy/literature.html, cy/llyfrau/taliesin.html, cy/llyfrau/taliesin.html
-- https://bywgraffiadur.cymru/article/s-TATH-AN0-0450 (503): on cy/lleoedd/caerwent.html, cy/lleoedd/caerwent.html, cy/lleoedd/caerwent.html
-- https://bywgraffiadur.cymru/article/s-THOM-DAV-1759 (503): on cy/erthyglau/gwlan-gwlanen-a-r-gwyddiau.html, cy/erthyglau/gwlan-gwlanen-a-r-gwyddiau.html, cy/pobl/robert-ap-gwilym-ddu.html
-- https://bywgraffiadur.cymru/article/s-THOM-DAV-1794 (503): on cy/erthyglau/industry.html, cy/erthyglau/industry.html, cy/erthyglau/industry.html
-- https://bywgraffiadur.cymru/article/s-THOM-HAL-1886 (503): on cy/trefi/pontypridd.html, cy/trefi/pontypridd.html, cy/digwyddiadau/freddie-welsh-world-champion.html
-- https://bywgraffiadur.cymru/article/s-THOM-NIC-1741 (503): on cy/lleoedd/newcastle-emlyn-castle.html, cy/lleoedd/newcastle-emlyn-castle.html, cy/digwyddiadau/printing-comes-to-wales.html
-- https://bywgraffiadur.cymru/article/s-TUCK-JOS-1712 (503): on cy/lleoedd/talacharn.html, cy/lleoedd/talacharn.html
-- https://bywgraffiadur.cymru/article/s-TUDU-PEN-1400 (503): on cy/lleoedd/penmynydd.html, cy/lleoedd/penmynydd.html, cy/lleoedd/penmynydd.html
-- https://bywgraffiadur.cymru/article/s-WILL-AUB-1834 (503): on cy/onthisday.html, cy/onthisday.html, cy/onthisday-november.html
-- https://bywgraffiadur.cymru/article/s-WILL-EDW-1747 (503): on cy/lleoedd/llancarfan.html, cy/lleoedd/llancarfan.html, cy/erthyglau/stones.html
-- https://bywgraffiadur.cymru/article/s-WILL-HEZ-1844 (503): on cy/onthisday-november.html, cy/onthisday-november.html
-- https://bywgraffiadur.cymru/article/s-WILL-HUG-1848 (503): on cy/erthyglau/slate-roofing-the-world.html, cy/digwyddiadau/the-quarrymens-union-is-founded.html, cy/pobl/arafon.html
-- https://bywgraffiadur.cymru/article/s-WILL-JOH-1727 (503): on cy/erthyglau/john-williams-a-madog.html, cy/erthyglau/john-williams-a-madog.html, cy/erthyglau/john-williams-a-madog.html
-- https://bywgraffiadur.cymru/article/s-WILL-JOH-1811 (503): on cy/erthyglau/ab-ithel-a-r-hen-gofnodion.html, cy/erthyglau/ab-ithel-a-r-hen-gofnodion.html, cy/erthyglau/ab-ithel-a-r-hen-gofnodion.html
-- https://bywgraffiadur.cymru/article/s-WILL-JOH-1840 (503): on cy/llyfrau/peniarth.html, cy/llyfrau/peniarth.html, cy/llyfrau/peniarth.html
-- https://bywgraffiadur.cymru/article/s-WILL-ROB-1766 (503): on cy/lleoedd/penarth-fawr.html, cy/lleoedd/penarth-fawr.html, cy/lleoedd/penarth-fawr.html
-- https://bywgraffiadur.cymru/article/s-WILL-THO-1737 (503): on cy/lleoedd/parys.html, cy/lleoedd/parys.html, cy/lleoedd/parys.html
-- https://bywgraffiadur.cymru/article/s-WILL-WIL-1717 (503): on cy/lleoedd/pantycelyn.html, cy/lleoedd/pantycelyn.html, cy/lleoedd/pantycelyn.html
-- https://bywgraffiadur.cymru/article/s-WILL-WIL-1738 (503): on cy/erthyglau/slate-roofing-the-world.html, cy/erthyglau/slate-roofing-the-world.html, cy/erthyglau/penrhyn-dispute.html
-- https://bywgraffiadur.cymru/article/s-WILS-RIC-1713 (503): on cy/trefi/mold.html, cy/trefi/mold.html, cy/pobl/richard-wilson.html
-- https://bywgraffiadur.cymru/article/s10-WILL-KYF-1918 (503): on cy/trefi/llangefni.html, cy/trefi/llangefni.html, cy/trefi/llangefni.html
-- https://bywgraffiadur.cymru/article/s10-WILL-MAR-1906 (503): on cy/trefi/barry.html, cy/trefi/barry.html, cy/pobl/walford-davies.html
-- https://bywgraffiadur.cymru/article/s11-ALLC-JOH-1929 (503): on cy/pobl/ivor-allchurch.html, cy/pobl/ivor-allchurch.html, cy/pobl/ivor-allchurch.html
-- https://bywgraffiadur.cymru/article/s11-ELEA-WRL-1200 (503): on cy/onthisday.html, cy/onthisday.html, cy/onthisday-june.html
-- https://bywgraffiadur.cymru/article/s11-GRIF-JON-1936 (503): on cy/pobl/philip-jones-griffiths.html, cy/pobl/philip-jones-griffiths.html, cy/pobl/philip-jones-griffiths.html
-- https://bywgraffiadur.cymru/article/s11-GRUF-GER-1928 (503): on cy/onthisday-june.html, cy/onthisday-june.html
-- https://bywgraffiadur.cymru/article/s11-HOGG-ELI-1843 (503): on cy/erthyglau/cymry-a-newidiodd-y-byd.html, cy/erthyglau/cymry-a-newidiodd-y-byd.html, cy/erthyglau/cymry-a-newidiodd-y-byd.html
-- https://bywgraffiadur.cymru/article/s11-OWEN-RIC-1956 (503): on cy/pobl/johnny-owen.html
-- https://bywgraffiadur.cymru/article/s11-RECO-ROB-1558 (503): on cy/firsts.html, cy/lleoedd/tenby-museum.html, cy/lleoedd/tenby-museum.html
-- https://bywgraffiadur.cymru/article/s11-RHYS-APT-1093 (503): on cy/lleoedd/brecon-castle.html, cy/lleoedd/brecon-castle.html, cy/lleoedd/brecon-castle.html
-- https://bywgraffiadur.cymru/article/s11-VALE-EDW-1893 (503): on cy/lleoedd/penyberth.html, cy/lleoedd/penyberth.html, cy/lleoedd/penyberth.html
-- https://bywgraffiadur.cymru/article/s11-WATK-TAS-1918 (503): on cy/erthyglau/cymru-yn-y-rhyfel.html, cy/erthyglau/cymru-yn-y-rhyfel.html, cy/erthyglau/cymru-yn-y-rhyfel.html
-- https://bywgraffiadur.cymru/article/s12-BAKE-STA-1928 (503): on cy/trefi/ferndale.html, cy/trefi/ferndale.html, cy/trefi/ferndale.html
-- https://bywgraffiadur.cymru/article/s12-BARR-RAC-1874 (503): on cy/pobl/rachel-barrett.html, cy/pobl/rachel-barrett.html, cy/pobl/rachel-barrett.html
-- https://bywgraffiadur.cymru/article/s12-CHAR-JOH-1931 (503): on cy/digwyddiadau/football-association-of-wales.html, cy/digwyddiadau/football-association-of-wales.html, cy/pobl/john-charles.html
-- https://bywgraffiadur.cymru/article/s12-DAFY-APG-1340 (503): on cy/literature.html, cy/llyfrau/llyfr-ancr.html, cy/llyfrau/llyfr-ancr.html
-- https://bywgraffiadur.cymru/article/s12-DAVI-ELI-1789 (503): on cy/lleoedd/ybala.html, cy/lleoedd/ybala.html, cy/erthyglau/world.html
-- https://bywgraffiadur.cymru/article/s12-EDMU-EDM-1906 (503): on cy/lleoedd/aberfan.html, cy/lleoedd/aberfan.html, cy/erthyglau/aberfan.html
-- https://bywgraffiadur.cymru/article/s12-LLEW-WIL-1914 (503): on cy/pobl/desmond-llewelyn.html, cy/pobl/desmond-llewelyn.html, cy/pobl/desmond-llewelyn.html
-- https://bywgraffiadur.cymru/article/s12-LLOY-MAR-1899 (503): on cy/lleoedd/llangeitho.html, cy/lleoedd/llangeitho.html, cy/lleoedd/llangeitho.html
-- https://bywgraffiadur.cymru/article/s12-LLWY-HUM-1527 (503): on cy/lleoedd/denbigh-castle.html, cy/lleoedd/denbigh-castle.html, cy/erthyglau/bruts.html
-- https://bywgraffiadur.cymru/article/s12-MORG-ISA-1930 (503): on cy/pobl/cliff-morgan.html, cy/pobl/cliff-morgan.html, cy/pobl/cliff-morgan.html
-- https://bywgraffiadur.cymru/article/s12-MORG-NEV-1920 (503): on cy/trefi/mountain-ash.html, cy/trefi/mountain-ash.html, cy/trefi/mountain-ash.html
-- https://bywgraffiadur.cymru/article/s12-MORG-RHO-1939 (503): on cy/pobl/rhodri-morgan.html
-- https://bywgraffiadur.cymru/article/s12-RHYD-API-1430 (503): on cy/lleoedd/llangeitho.html, cy/lleoedd/llangeitho.html, cy/lleoedd/llangeitho.html
-- https://bywgraffiadur.cymru/article/s12-ROBE-EDW-1837 (503): on cy/pobl/love-jones-parry.html, cy/pobl/love-jones-parry.html, cy/pobl/love-jones-parry.html
-- https://bywgraffiadur.cymru/article/s12-ROBE-GRU-1522 (503): on cy/digwyddiadau/a-welsh-grammar-in-milan.html, cy/digwyddiadau/a-welsh-grammar-in-milan.html, cy/digwyddiadau/a-welsh-grammar-in-milan.html
-- https://bywgraffiadur.cymru/article/s12-SULL-CLI-1943 (503): on cy/pobl/clive-sullivan.html, cy/pobl/clive-sullivan.html, cy/pobl/clive-sullivan.html
-- https://bywgraffiadur.cymru/article/s12-THOM-HAI-1883 (503): on cy/onthisday.html, cy/onthisday.html, cy/onthisday-june.html
-- https://bywgraffiadur.cymru/article/s12-THOM-STU-1913 (503): on cy/erthyglau/tryweryn.html, cy/trefi/aberdaron.html, cy/trefi/aberdaron.html
-- https://bywgraffiadur.cymru/article/s12-WILL-HEN-1921 (503): on cy/pobl/raymond-williams.html
-- https://bywgraffiadur.cymru/article/s14-CAMP-ELI-1934 (503): on cy/erthyglau/world.html, cy/erthyglau/world.html, cy/erthyglau/world.html
-- https://bywgraffiadur.cymru/article/s14-ELLI-JAN-1873 (503): on cy/lleoedd/llangeitho.html, cy/lleoedd/llangeitho.html, cy/lleoedd/llangeitho.html
-- https://bywgraffiadur.cymru/article/s14-EVAN-LLE-1922 (503): on cy/trefi/pontypridd.html, cy/trefi/pontypridd.html, cy/pobl/geraint-evans.html
-- https://bywgraffiadur.cymru/article/s14-JENK-HAR-1920 (503): on cy/onthisday-january.html, cy/onthisday-january.html, cy/trefi/pontypool.html
-- https://bywgraffiadur.cymru/article/s14-JONE-WAT-1907 (503): on cy/onthisday-march.html, cy/onthisday-march.html, cy/lleoedd/celyn.html
-- https://bywgraffiadur.cymru/article/s14-PRIC-BER-1941 (503): on cy/trefi/blackwood.html, cy/trefi/blackwood.html, cy/pobl/richey-edwards.html
-- https://bywgraffiadur.cymru/article/s14-STEP-MEI-1938 (503): on cy/lleoedd/cofiwch-dryweryn.html, cy/lleoedd/cofiwch-dryweryn.html, cy/erthyglau/revival.html
-- https://bywgraffiadur.cymru/article/s14-WILL-JAM-1903 (503): on cy/digwyddiadau/the-university-of-wales.html, cy/digwyddiadau/the-university-of-wales.html, cy/digwyddiadau/schools-for-every-county.html
-- https://bywgraffiadur.cymru/article/s15-EVAN-ELM-1882 (503): on cy/pobl/steve-jones.html, cy/pobl/steve-jones.html
-- https://bywgraffiadur.cymru/article/s15-HERM-JOS-1911 (503): on cy/trefi/ystradgynlais.html, cy/trefi/ystradgynlais.html, cy/trefi/ystradgynlais.html
-- https://bywgraffiadur.cymru/article/s15-MORR-JAN-1926 (503): on cy/onthisday-october.html, cy/onthisday-october.html, cy/lleoedd/llanystumdwy.html
-- https://bywgraffiadur.cymru/article/s15-ROBE-BEA-1909 (503): on cy/erthyglau/cymru-yn-y-rhyfel.html, cy/erthyglau/cymru-yn-y-rhyfel.html, cy/digwyddiadau/the-swansea-blitz.html
-- https://bywgraffiadur.cymru/article/s15-VACC-GIO-1932 (503): on cy/pobl/andrew-vicari.html, cy/pobl/andrew-vicari.html, cy/pobl/andrew-vicari.html
-- https://bywgraffiadur.cymru/article/s2-DAVI-DAV-1880 (503): on cy/onthisday-may.html, cy/onthisday-may.html, cy/lleoedd/national-war-memorial-cardiff.html
-- https://bywgraffiadur.cymru/article/s2-DAVI-NOV-1861 (503): on cy/digwyddiadau/keep-the-home-fires-burning.html, cy/digwyddiadau/keep-the-home-fires-burning.html, cy/pobl/ivor-novello.html
-- https://bywgraffiadur.cymru/article/s2-DAVI-THO-1861 (503): on cy/digwyddiadau/the-welsh-revolt.html, cy/digwyddiadau/the-welsh-revolt.html
-- https://bywgraffiadur.cymru/article/s2-HUGH-ROW-1903 (503): on cy/lleoedd/coleg-harlech.html, cy/lleoedd/coleg-harlech.html, cy/lleoedd/dinorwig.html
-- https://bywgraffiadur.cymru/article/s2-JONE-GWY-1871 (503): on cy/pobl/t-gwynn-jones.html, cy/pobl/t-gwynn-jones.html, cy/pobl/t-gwynn-jones.html
-- https://bywgraffiadur.cymru/article/s2-LEWI-THO-1881 (503): on cy/pobl/thomas-lewis.html, cy/pobl/thomas-lewis.html, cy/pobl/thomas-lewis.html
-- https://bywgraffiadur.cymru/article/s2-LLOY-DAV-1863 (503): on cy/lleoedd/penarth-fawr.html, cy/lleoedd/penarth-fawr.html, cy/lleoedd/llanystumdwy.html
-- https://bywgraffiadur.cymru/article/s2-LLOY-EDW-1861 (503): on cy/pobl/j-e-lloyd.html, cy/pobl/j-e-lloyd.html, cy/pobl/j-e-lloyd.html
-- https://bywgraffiadur.cymru/article/s2-LLOY-JOH-1883 (503): on cy/lleoedd/neathabbey.html, cy/lleoedd/neathabbey.html, cy/pobl/walford-davies.html
-- https://bywgraffiadur.cymru/article/s2-MACH-ART-1863 (503): on cy/lleoedd/caerleon.html, cy/lleoedd/caerleon.html, cy/trefi/caerleon.html
-- https://bywgraffiadur.cymru/article/s3-RICH-THO-1859 (503): on cy/trefi/ebbw-vale.html, cy/trefi/ebbw-vale.html, cy/digwyddiadau/the-fed.html
-- https://bywgraffiadur.cymru/article/s6-EVAN-EWA-1909 (503): on cy/trefi/abercynon.html, cy/trefi/abercynon.html, cy/trefi/abercynon.html
-- https://bywgraffiadur.cymru/article/s6-GRIF-JAM-1890 (503): on cy/erthyglau/coal.html, cy/erthyglau/coal.html, cy/erthyglau/tryweryn.html
-- https://bywgraffiadur.cymru/article/s6-PEAT-CYF-1901 (503): on cy/lleoedd/stfagans.html, cy/lleoedd/stfagans.html, cy/lleoedd/stfagans.html
-- https://bywgraffiadur.cymru/article/s8-GREN-RHY-1881 (503): on cy/trefi/gorseinon.html, cy/trefi/gorseinon.html, cy/trefi/gorseinon.html
-- https://bywgraffiadur.cymru/article/s8-JONE-LLE-1915 (503): on cy/trefi/llandysul.html, cy/trefi/llandysul.html, cy/pobl/t-llew-jones.html
-- https://bywgraffiadur.cymru/article/s8-PARR-HUG-1893 (503): on cy/erthyglau/welsh-not.html, cy/erthyglau/welsh-not.html, cy/digwyddiadau/tynged-yr-iaith.html
-- https://bywgraffiadur.cymru/article/s8-REES-JAM-1913 (503): on cy/digwyddiadau/the-ryder-cup-in-wales.html, cy/digwyddiadau/the-ryder-cup-in-wales.html, cy/digwyddiadau/the-ryder-cup-in-wales.html
-- https://bywgraffiadur.cymru/article/s8-THOM-EDW-1925 (503): on cy/pobl/johnny-owen.html, cy/pobl/johnny-owen.html, cy/pobl/johnny-owen.html
-- https://bywgraffiadur.cymru/article/s8-THOM-ISA-1911 (503): on cy/lleoedd/llanrhaeadr.html, cy/lleoedd/llanrhaeadr.html
-- https://bywgraffiadur.cymru/article/s8-WILL-ALF-1925 (503): on cy/lleoedd/dowlais-ironworks.html, cy/lleoedd/dowlais-ironworks.html, cy/trefi/dowlais.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=10208 (403): on en/towns/aberystwyth.html, en/towns/aberystwyth.html, en/towns/aberystwyth.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=10251 (403): on en/people/caradoc-evans.html, en/people/caradoc-evans.html, en/places/aberystwyth-university.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=10313 (403): on en/towns/aberystwyth.html, en/towns/aberystwyth.html, en/places/aberystwyth-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=10431 (403): on en/universities.html, en/universities.html, en/places/st-davids-college-lampeter.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=10458 (403): on en/towns/cardigan.html, en/towns/cardigan.html, en/people/j-geraint-jenkins.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=10479&lang=en (403): on en/towns/cardigan.html, en/towns/cardigan.html, en/towns/cardigan.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=10703 (403): on en/long-reads/hafod-uchtryd.html, en/long-reads/hafod-uchtryd.html, cy/erthyglau/hafod-uchtryd.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=10708 (403): on en/long-reads/hafod-uchtryd.html, en/long-reads/hafod-uchtryd.html, en/long-reads/hafod-uchtryd.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=10734 (403): on en/long-reads/hafod-uchtryd.html, en/long-reads/hafod-uchtryd.html, en/long-reads/hafod-uchtryd.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=10934 (403): on en/towns/llanarthne.html, en/towns/llanarthne.html, en/people/owain-ap-hywel.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=10957 (403): on en/people/meddygon-myddfai.html, en/people/meddygon-myddfai.html, en/legends/llynyfan.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=10965 (403): on en/towns/llandovery.html, en/towns/llandovery.html, en/towns/llandovery.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=10966 (403): on en/books-and-authors-online.html, en/online-sources.html, en/long-reads/llandovery-college.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=10972 (403): on en/towns/llandovery.html, en/towns/llandovery.html, en/people/david-jones-llandovery.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=10984 (403): on en/events/canwyll-y-cymry.html, en/events/canwyll-y-cymry.html, en/events/canwyll-y-cymry.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=10987 (403): on en/towns/llandovery.html, en/towns/llandovery.html, en/people/david-jones-llandovery.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=10991 (403): on en/events/canwyll-y-cymry.html, en/events/canwyll-y-cymry.html, en/events/canwyll-y-cymry.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=10995 (403): on en/books-and-authors-online.html, en/online-sources.html, en/towns/llandovery.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=11117 (403): on en/people/cadell-ap-rhodri.html, en/people/cadell-ap-rhodri.html, en/places/dinefwr.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=11184&lang=en (403): on en/towns/talley.html, en/towns/talley.html, cy/trefi/talley.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=11217 (403): on en/towns/porthcawl.html, en/towns/porthcawl.html, en/towns/porthcawl.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=11219 (403): on en/towns/kenfig.html, en/towns/kenfig.html, en/long-reads/kenfig-under-the-sand.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=11221 (403): on en/people/nicole-cooke.html, en/people/nicole-cooke.html, en/places/ewenny-priory.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=11227 (403): on en/towns/kenfig.html, en/towns/kenfig.html, en/long-reads/kenfig-under-the-sand.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=11248 (403): on en/towns/kenfig.html, en/towns/kenfig.html, en/towns/kenfig.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=11369 (403): on en/towns/porthcawl.html, en/towns/porthcawl.html, en/towns/porthcawl.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=11377 (403): on en/places/merthyr.html, en/places/merthyr.html, cy/lleoedd/merthyr.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=11396 (403): on en/towns/merthyr-tydfil.html, en/towns/merthyr-tydfil.html, en/towns/merthyr-tydfil.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=11448 (403): on en/topics/industry.html, en/topics/industry.html, en/towns/merthyr-tydfil.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=11449 (403): on en/people/tudful.html, en/people/tudful.html, en/people/tudful.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=11491 (403): on en/places/dowlais-ironworks.html, en/places/dowlais-ironworks.html, en/places/dowlais-ironworks.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=11521 (403): on en/people/ernest-jones.html, en/people/ernest-jones.html, cy/pobl/ernest-jones.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=11531 (403): on en/people/john-dillwyn-llewelyn.html, en/people/john-dillwyn-llewelyn.html, en/places/penrice-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=11543 (403): on en/places/penrice-castle.html, en/places/penrice-castle.html, en/places/penrice-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=11547 (403): on en/towns/rhossili.html, en/towns/rhossili.html, en/towns/rhossili.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=11571 (403): on en/places/swansea-rc-cathedral.html, en/places/swansea-rc-cathedral.html, en/places/swansea-rc-cathedral.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=11632 (403): on en/events/the-swansea-blitz.html, en/events/the-swansea-blitz.html, en/events/the-swansea-blitz.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=11644 (403): on en/people/john-henry-vivian.html, en/people/john-henry-vivian.html, en/people/john-henry-vivian.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=11653 (403): on en/people/john-dillwyn-llewelyn.html, en/people/john-dillwyn-llewelyn.html, en/places/swansea-museum.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=11734 (403): on en/books-and-authors-online.html, en/online-sources.html, en/long-reads/adelina-patti-craig-y-nos.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=11744 (403): on en/towns/morriston.html, en/towns/morriston.html, en/towns/morriston.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=11757 (403): on en/places/swansea-university.html, en/places/swansea-university.html, en/places/swansea-university.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=11779 (403): on en/topics/science.html, en/topics/science.html, en/towns/neath.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=11836 (403): on en/towns/aberdulais.html, en/towns/aberdulais.html, en/events/copper-at-aberdulais.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=11838 (403): on en/towns/aberdulais.html, en/towns/aberdulais.html, en/towns/aberdulais.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=11839 (403): on en/towns/aberdulais.html, en/towns/aberdulais.html, en/events/copper-at-aberdulais.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=11876 (403): on en/towns/kidwelly.html, en/towns/kidwelly.html, en/towns/kidwelly.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=11888 (403): on en/towns/llanelli.html, en/towns/llanelli.html, en/towns/llanelli.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=11894 (403): on en/towns/llanelli.html, en/towns/llanelli.html, en/towns/llanelli.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=11907 (403): on en/people/stepney-davies.html, en/people/stepney-davies.html, cy/pobl/stepney-davies.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=12537 (403): on en/churches.html, en/churches.html, en/churches.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=12538 (403): on en/places/school-of-dewi-at-st-davids.html, en/places/school-of-dewi-at-st-davids.html, en/places/school-of-dewi-at-st-davids.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=12541 (403): on en/events/the-bishops-palace-at-st-davids.html, en/events/the-bishops-palace-at-st-davids.html, en/events/the-bishops-palace-at-st-davids.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=12713 (403): on en/people/non.html, en/people/non.html, en/places/stnons.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=12927 (403): on en/battles/narberth-and-wiston.html, en/battles/narberth-and-wiston.html, cy/brwydrau/narberth-and-wiston.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13 (403): on en/towns/buckley.html, en/towns/buckley.html, en/towns/buckley.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13083 (403): on en/towns/newport-pembrokeshire.html, en/towns/newport-pembrokeshire.html, en/places/newport-castle-pembrokeshire.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13086 (403): on en/towns/st-dogmaels.html, en/towns/st-dogmaels.html, en/towns/st-dogmaels.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13122 (403): on en/places/rhondda-heritage-park.html, en/places/rhondda-heritage-park.html, en/places/rhondda-heritage-park.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13124 (403): on en/places/rhondda-heritage-park.html, en/places/rhondda-heritage-park.html, en/places/rhondda-heritage-park.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13129 (403): on en/towns/porth.html, en/towns/porth.html, en/towns/porth.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1315 (403): on en/places/chirk.html, en/places/chirk.html, en/places/chirk.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13253 (403): on en/towns/llantwit-major.html, en/towns/llantwit-major.html, cy/trefi/llantwit-major.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13254 (403): on en/towns/llantwit-major.html, en/towns/llantwit-major.html, cy/trefi/llantwit-major.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13406 (403): on en/books-and-authors-online.html, en/online-sources.html, en/long-reads/caerau-hillfort.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13414 (403): on en/places/barry-training-college.html, en/places/barry-training-college.html, en/places/barry-training-college.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13415 (403): on en/places/barry-training-college.html, en/places/barry-training-college.html, en/places/barry-training-college.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13416 (403): on en/places/barry-training-college.html, en/places/barry-training-college.html, en/places/barry-training-college.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13417 (403): on en/places/barry-training-college.html, en/places/barry-training-college.html, en/places/barry-training-college.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13443 (403): on en/towns/barry.html, en/towns/barry.html, en/events/barry-docks-open.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13445 (403): on en/towns/barry.html, en/towns/barry.html, en/towns/barry.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13493 (403): on en/events/dr-william-price-and-cremation.html, en/events/dr-william-price-and-cremation.html, en/events/dr-william-price-and-cremation.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13539 (403): on en/towns/llantrisant.html, en/towns/llantrisant.html, en/towns/caerphilly.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13548 (403): on en/long-reads/terraces.html, en/long-reads/terraces.html, en/long-reads/terraces.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13562 (403): on en/towns/nelson.html, en/towns/nelson.html, en/towns/nelson.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13574 (403): on en/towns/nelson.html, en/towns/nelson.html, en/towns/nelson.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13578 (403): on en/towns/rhymney.html, en/towns/rhymney.html, en/towns/rhymney.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13597 (403): on en/places/fonmon-castle.html, en/places/fonmon-castle.html, en/places/fonmon-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13644 (403): on en/towns/tongwynlais.html, en/towns/tongwynlais.html, en/towns/tongwynlais.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13657 (403): on en/places/st-michaels-college-llandaff.html, en/places/st-michaels-college-llandaff.html, en/places/st-michaels-college-llandaff.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1366 (403): on en/places/rhuddlan.html, en/places/rhuddlan.html, en/events/statute-of-rhuddlan.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13662 (403): on en/places/cardiff-castle.html, en/events/a-fort-at-cardiff.html, cy/lleoedd/cardiff-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13671 (403): on en/places/cardiff-rc-cathedral.html, en/places/cardiff-rc-cathedral.html, en/places/cardiff-rc-cathedral.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13694 (403): on en/people/goscombe-john.html, en/people/goscombe-john.html, en/people/goscombe-john.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13710 (403): on en/churches.html, en/churches.html, en/churches.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13718 (403): on en/towns/llandaff.html, en/towns/llandaff.html, en/towns/llandaff.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13738 (403): on en/events/cardiff-becomes-a-city.html, en/events/cardiff-becomes-a-city.html, cy/digwyddiadau/cardiff-becomes-a-city.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13739 (403): on en/places/cardiff-metropolitan-university.html, en/places/cardiff-metropolitan-university.html, en/places/further-education-colleges-of-wales.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13740 (403): on en/events/bomb-at-the-temple-of-peace.html, en/events/bomb-at-the-temple-of-peace.html, en/events/bomb-at-the-temple-of-peace.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13744 (403): on en/towns/cardiff.html, en/towns/cardiff.html, en/towns/cardiff.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13757 (403): on en/events/the-university-of-wales.html, en/events/the-university-of-wales.html, en/events/the-university-of-wales.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13758 (403): on en/places/welsh-national-school-of-medicine.html, en/places/welsh-national-school-of-medicine.html, en/places/welsh-national-school-of-medicine.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13764 (403): on en/places/royal-welsh-college-of-music-and-drama.html, en/places/royal-welsh-college-of-music-and-drama.html, en/places/royal-welsh-college-of-music-and-drama.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1383&lang=en (403): on en/towns/bodelwyddan.html, en/towns/bodelwyddan.html, cy/trefi/bodelwyddan.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13852 (403): on en/long-reads/welsh-longhouse.html, en/long-reads/welsh-longhouse.html, en/long-reads/welsh-longhouse.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13853 (403): on en/towns/st-fagans.html, en/towns/st-fagans.html, en/long-reads/cottages.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13859 (403): on en/long-reads/welsh-longhouse.html, en/long-reads/welsh-longhouse.html, en/long-reads/welsh-longhouse.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13888&lang=en (403): on en/towns/st-fagans.html, en/towns/st-fagans.html, en/towns/st-fagans.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=14170 (403): on en/events/the-abbey-works.html, en/events/the-abbey-works.html, en/events/the-abbey-works.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=14170&lang=en (403): on en/places/margam-castle.html, en/places/margam-castle.html, en/places/margam-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1422 (403): on en/towns/rhyl.html, en/towns/rhyl.html, en/towns/rhyl.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=14290 (403): on en/towns/rhyl.html, en/towns/rhyl.html, cy/trefi/rhyl.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=14299 (403): on en/towns/rhyl.html, en/towns/rhyl.html, en/towns/rhyl.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=14316 (403): on en/towns/rhyl.html, en/towns/rhyl.html, cy/trefi/rhyl.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=14322 (403): on en/towns/rhyl.html, en/towns/rhyl.html, en/towns/rhyl.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=14341 (403): on en/towns/pembroke-dock.html, en/towns/pembroke-dock.html, en/towns/pembroke-dock.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=14353 (403): on en/towns/pembroke-dock.html, en/towns/pembroke-dock.html, en/towns/pembroke-dock.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1460 (403): on en/towns/st-asaph.html, en/towns/st-asaph.html, en/towns/st-asaph.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1461 (403): on en/towns/st-asaph.html, en/towns/st-asaph.html, en/people/ian-rush.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=14977 (403): on en/towns/rhuddlan.html, en/towns/rhuddlan.html, en/people/james-of-st-george.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1498 (403): on en/towns/rhyl.html, en/towns/rhyl.html, en/towns/rhyl.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1526 (403): on en/towns/rhyl.html, en/towns/rhyl.html, en/towns/rhyl.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=15273 (403): on en/towns/blaenavon.html, en/towns/blaenavon.html, en/towns/blaenavon.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=15280 (403): on en/places/bigpit.html, en/places/bigpit.html, en/places/bigpit.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=15299 (403): on en/towns/blaenavon.html, en/towns/blaenavon.html, en/trails/coal.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1533 (403): on en/places/erddig.html, en/places/erddig.html, en/places/erddig.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=15621 (403): on en/dams-and-reservoirs.html, en/dams-and-reservoirs.html, en/books-and-authors-online.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=15622 (403): on en/towns/llanwddyn.html, en/towns/llanwddyn.html, en/towns/llanwddyn.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=15654 (403): on en/people/david-davies-llandinam.html, en/people/david-davies-llandinam.html, en/events/barry-docks-open.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=15669 (403): on en/towns/abercynon.html, en/towns/abercynon.html, en/towns/abercynon.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=15766&lang=en (403): on en/towns/talley.html, en/towns/talley.html, en/towns/talley.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=15767 (403): on en/towns/talley.html, en/towns/talley.html, en/towns/talley.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1586 (403): on en/places/bersham-ironworks.html, en/places/bersham-ironworks.html, en/places/bersham-ironworks.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1591 (403): on en/towns/gresford.html, en/towns/gresford.html, en/towns/gresford.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1595 (403): on en/places/holt-castle.html, en/places/holt-castle.html, en/places/holt-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1596&lang=en (403): on en/towns/holt.html, en/towns/holt.html, en/towns/holt.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1601 (403): on en/places/pontcysyllte.html, en/places/pontcysyllte.html, en/places/pontcysyllte.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1602 (403): on en/places/pontcysyllte.html, en/places/pontcysyllte.html, en/events/pontcysyllte-opens.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=16073 (403): on en/towns/merthyr-tydfil.html, en/towns/merthyr-tydfil.html, en/events/cyfarthfa.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=16076 (403): on en/places/llywernog.html, en/places/llywernog.html, en/places/llywernog.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1614 (403): on en/people/marchell.html, en/people/marchell.html, en/places/erddig.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=16198 (403): on en/people/james-mansergh.html, en/people/james-mansergh.html, en/people/james-mansergh.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=16199 (403): on en/people/james-mansergh.html, en/people/james-mansergh.html, en/people/james-mansergh.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=16200 (403): on en/people/james-mansergh.html, en/people/james-mansergh.html, cy/pobl/james-mansergh.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=16202 (403): on en/people/james-mansergh.html, en/people/james-mansergh.html, en/people/james-mansergh.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=16222 (403): on en/people/james-mansergh.html, en/people/james-mansergh.html, en/people/james-mansergh.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=16403 (403): on en/places/flint-castle.html, en/events/richard-ii-at-flint.html, cy/lleoedd/flint-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=16538 (403): on en/places/bersham-ironworks.html, en/places/bersham-ironworks.html, en/places/bersham-ironworks.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=16996 (403): on en/people/william-edwards.html, en/people/william-edwards.html, en/people/william-edwards.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=17126 (403): on en/places/rhondda-heritage-park.html, en/places/rhondda-heritage-park.html, cy/lleoedd/rhondda-heritage-park.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=17380 (403): on en/places/dinorwig.html, en/places/dinorwig.html, en/events/welsh-slate-at-its-peak.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=17385 (403): on en/people/iorwerth-peate.html, en/people/iorwerth-peate.html, en/places/wool-museum.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1769 (403): on en/towns/wrexham.html, en/towns/wrexham.html, cy/trefi/wrexham.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1770 (403): on en/onthisday-july.html, en/onthisday-july.html, en/towns/wrexham.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=17827 (403): on en/towns/betws-y-coed.html, en/towns/betws-y-coed.html, en/towns/betws-y-coed.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1801 (403): on en/places/wrexham-rc-cathedral.html, en/places/wrexham-rc-cathedral.html, en/places/wrexham-rc-cathedral.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1802 (403): on en/places/wrexham-rc-cathedral.html, en/places/wrexham-rc-cathedral.html, en/places/wrexham-rc-cathedral.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=18036 (403): on en/legends/dwynwen.html, en/legends/dwynwen.html, en/legends/dwynwen.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=18037 (403): on en/legends/dwynwen.html, en/legends/dwynwen.html, en/legends/dwynwen.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1804 (403): on en/places/wrexham-university.html, en/places/wrexham-university.html, en/places/wrexham-university.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=18253 (403): on en/royal-palaces.html, en/royal-palaces.html, en/towns/dolwyddelan.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=18274 (403): on en/places/university-of-south-wales.html, en/places/university-of-south-wales.html, cy/lleoedd/university-of-south-wales.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=18451 (403): on en/towns/saundersfoot.html, en/towns/saundersfoot.html, en/towns/saundersfoot.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1851 (403): on en/places/further-education-colleges-of-wales.html, en/places/further-education-colleges-of-wales.html, en/places/wrexham-university.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1861 (403): on en/towns/tredegar.html, en/towns/tredegar.html, en/towns/tredegar.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1862 (403): on en/towns/tredegar.html, en/towns/tredegar.html, en/towns/tredegar.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1869 (403): on en/towns/brynmawr.html, en/towns/brynmawr.html, en/towns/brynmawr.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1879 (403): on en/towns/tredegar.html, en/towns/tredegar.html, en/people/patrick-jones.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1886 (403): on en/people/islwyn.html, en/people/islwyn.html, en/people/islwyn.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=18907 (403): on en/events/the-britannia-bridge.html, en/events/the-britannia-bridge.html, cy/digwyddiadau/the-britannia-bridge.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1894 (403): on en/towns/crumlin.html, en/towns/crumlin.html, en/towns/crumlin.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=18943 (403): on en/long-reads/chapels.html, en/long-reads/chapels.html, en/long-reads/chapels.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1896 (403): on en/towns/crumlin.html, en/towns/crumlin.html, cy/trefi/crumlin.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1918 (403): on en/towns/llanfihangel-crucorney.html, en/towns/llanfihangel-crucorney.html, en/towns/llanfihangel-crucorney.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1919 (403): on en/towns/llanfihangel-crucorney.html, en/towns/llanfihangel-crucorney.html, en/towns/llanfihangel-crucorney.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=19288 (403): on en/towns/llanfihangel-crucorney.html, en/towns/llanfihangel-crucorney.html, en/towns/llanfihangel-crucorney.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=19358 (403): on en/towns/porthcawl.html, en/towns/porthcawl.html, en/towns/porthcawl.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=19359 (403): on en/towns/porthcawl.html, en/towns/porthcawl.html, en/towns/porthcawl.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=19362 (403): on en/towns/porthcawl.html, en/towns/porthcawl.html, en/towns/porthcawl.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=19365 (403): on en/towns/porthcawl.html, en/towns/porthcawl.html, en/towns/porthcawl.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1937 (403): on en/towns/llanfihangel-crucorney.html, en/towns/llanfihangel-crucorney.html, en/towns/llanfihangel-crucorney.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=19376 (403): on en/long-reads/erwood.html, en/long-reads/erwood.html, en/long-reads/erwood.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1939 (403): on en/towns/llanfihangel-crucorney.html, en/towns/llanfihangel-crucorney.html, en/towns/llanfihangel-crucorney.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1943 (403): on en/towns/llanfihangel-crucorney.html, en/towns/llanfihangel-crucorney.html, en/towns/llanfihangel-crucorney.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1958 (403): on en/people/ciwa.html, en/people/ciwa.html, en/people/ciwa.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1959 (403): on en/people/gwytherin.html, en/people/gwytherin.html, en/people/gwytherin.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=19674 (403): on en/places/llanfairpwll.html, en/places/llanfairpwll.html, en/places/menai.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=19678 (403): on en/towns/llangollen.html, en/towns/llangollen.html, en/towns/llangollen.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=19693 (403): on en/people/guto-r-glyn.html, en/people/guto-r-glyn.html, en/people/elisedd.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=2006 (403): on en/towns/caldicot.html, en/towns/caldicot.html, en/towns/caldicot.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=2007 (403): on en/people/tewdrig.html, en/people/tewdrig.html, en/events/tewdrig-at-tintern.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=2014 (403): on en/towns/caerwent.html, en/towns/caerwent.html, en/towns/caldicot.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=20197 (403): on en/people/john-hanbury.html, en/people/john-hanbury.html, en/places/kidwelly-tinplate.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=20209 (403): on en/towns/chirk.html, en/towns/chirk.html, en/places/chirk.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=20210 (403): on en/towns/chirk.html, en/towns/chirk.html, en/places/pontcysyllte.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=2040 (403): on en/people/tewdrig.html, en/people/tewdrig.html, en/kings/gwent.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=20495 (403): on en/places/farming-colleges-of-wales.html, en/places/farming-colleges-of-wales.html, cy/lleoedd/farming-colleges-of-wales.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=20553 (403): on en/people/ceinwen.html, en/people/ceinwen.html, en/people/ceinwen.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=20656 (403): on en/places/tretower.html, en/places/tretower.html, en/places/tretower.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=20716 (403): on en/towns/crickhowell.html, en/towns/crickhowell.html, en/towns/crickhowell.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=20900 (403): on en/towns/llandeilo.html, en/towns/llandeilo.html, en/towns/llandeilo.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=20923 (403): on en/towns/llandybie.html, en/towns/llandybie.html, en/towns/llandybie.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=20925 (403): on en/legends/gelert.html, en/legends/gelert.html, cy/chwedlau/gelert.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=2101 (403): on en/towns/raglan.html, en/towns/raglan.html, en/towns/raglan.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=21063 (403): on en/towns/caerphilly.html, en/towns/caerphilly.html, cy/trefi/caerphilly.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=21067 (403): on en/people/ceinwen.html, en/people/ceinwen.html, en/people/ceinwen.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=2127 (403): on en/towns/usk.html, en/towns/usk.html, en/events/a-fortress-at-usk.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=21397 (403): on en/long-reads/epynt-inns.html, en/long-reads/epynt-inns.html, cy/erthyglau/tafarnau-epynt.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=21428 (403): on en/towns/bargoed.html, en/towns/bargoed.html, en/towns/bargoed.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=2154 (403): on en/towns/usk.html, en/towns/usk.html, en/towns/usk.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=2155 (403): on en/towns/usk.html, en/towns/usk.html, en/towns/usk.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=21722 (403): on en/long-reads/nant-gwrtheyrn-village.html, en/long-reads/nant-gwrtheyrn-village.html, en/long-reads/nant-gwrtheyrn-village.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=21723 (403): on en/places/nant-gwrtheyrn.html, en/places/nant-gwrtheyrn.html, en/places/nant-gwrtheyrn.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=21724 (403): on en/books-and-authors-online.html, en/online-sources.html, en/long-reads/nant-gwrtheyrn-village.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=21725 (403): on en/places/nant-gwrtheyrn.html, en/places/nant-gwrtheyrn.html, en/long-reads/terraces.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=21811 (403): on en/long-reads/cottages.html, en/long-reads/cottages.html, cy/erthyglau/bythynnod.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=21854 (403): on en/towns/llanberis.html, en/towns/llanberis.html, en/places/dolbadarn.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=2216 (403): on en/places/monmouth-castle.html, en/places/monmouth-castle.html, en/places/monmouth-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=2217 (403): on en/places/monmouth-castle.html, en/places/monmouth-castle.html, en/places/monmouth-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=2218 (403): on en/towns/monmouth.html, en/towns/monmouth.html, en/towns/monmouth.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=22278 (403): on en/long-reads/hafod-uchtryd.html, en/long-reads/hafod-uchtryd.html, en/long-reads/hafod-uchtryd.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=2228 (403): on en/towns/monmouth.html, en/towns/monmouth.html, en/towns/monmouth.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=22280 (403): on en/long-reads/hafod-uchtryd.html, en/long-reads/hafod-uchtryd.html, en/long-reads/hafod-uchtryd.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=22313 (403): on en/people/islwyn.html, en/people/islwyn.html, cy/pobl/islwyn.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=22491 (403): on en/events/the-nhs.html, en/events/the-nhs.html, cy/digwyddiadau/the-nhs.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=22654 (403): on en/places/dinorwig.html, en/places/dinorwig.html, en/places/dinorwig.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=22801 (403): on en/towns/llandovery.html, en/towns/llandovery.html, en/towns/llandovery.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=22890 (403): on en/towns/pontrhydyfen.html, en/towns/pontrhydyfen.html, en/towns/pontrhydyfen.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=231 (403): on en/towns/abergele.html, en/towns/abergele.html, en/people/ralph-steadman.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=23166 (403): on en/people/mary-jones.html, en/people/mary-jones.html, en/people/mary-jones.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=232 (403): on en/places/gwrych-castle.html, en/places/gwrych-castle.html, en/places/gwrych-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=233 (403): on en/places/gwrych-castle.html, en/places/gwrych-castle.html, en/places/gwrych-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=23531 (403): on en/people/ann-griffiths.html, en/people/ann-griffiths.html, en/people/ann-griffiths.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=2373 (403): on en/towns/abergavenny.html, en/towns/abergavenny.html, en/towns/abergavenny.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=23899 (403): on en/people/mary-jones.html, en/people/mary-jones.html, en/people/mary-jones.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=2393 (403): on en/places/abergavenny-academy.html, en/places/abergavenny-academy.html, cy/lleoedd/abergavenny-academy.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=24037 (403): on en/churches.html, en/churches.html, en/churches.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=2416 (403): on en/towns/abergavenny.html, en/towns/abergavenny.html, en/towns/abergavenny.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=24349 (403): on en/long-reads/abergwesyn.html, en/long-reads/abergwesyn.html, en/long-reads/abergwesyn.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=24484 (403): on en/towns/builth-wells.html, en/towns/builth-wells.html, en/towns/builth-wells.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=24522 (403): on en/long-reads/abergwesyn.html, en/long-reads/abergwesyn.html, en/long-reads/abergwesyn.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=24526 (403): on en/long-reads/llanwrtyd-wells.html, en/long-reads/llanwrtyd-wells.html, cy/erthyglau/llanwrtyd-wells.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=24530 (403): on en/long-reads/llanwrtyd-wells.html, en/long-reads/llanwrtyd-wells.html, cy/erthyglau/llanwrtyd-wells.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=24532 (403): on en/long-reads/abergwesyn.html, en/long-reads/abergwesyn.html, en/long-reads/abergwesyn.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=24533 (403): on en/long-reads/abergwesyn.html, en/long-reads/abergwesyn.html, en/long-reads/abergwesyn.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=2475 (403): on en/towns/chepstow.html, en/towns/chepstow.html, en/towns/chepstow.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=2477 (403): on en/towns/chepstow.html, en/towns/chepstow.html, en/towns/chepstow.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=24881 (403): on en/places/university-of-south-wales.html, en/places/university-of-south-wales.html, en/places/university-of-south-wales.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=25481 (403): on en/towns/st-clears.html, en/towns/st-clears.html, en/towns/st-clears.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=25500 (403): on en/towns/harlech.html, en/towns/harlech.html, en/people/madog-ap-llywelyn.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=25500&lang=en (403): on en/places/harlech.html, en/3d/harlech.html, cy/lleoedd/harlech.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=25511 (403): on en/places/coleg-harlech.html, en/places/coleg-harlech.html, en/places/coleg-harlech.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=25650 (403): on en/long-reads/erwood.html, en/long-reads/erwood.html, cy/erthyglau/erwyd.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=25651 (403): on en/long-reads/erwood.html, en/long-reads/erwood.html, cy/erthyglau/erwyd.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=25652 (403): on en/long-reads/erwood.html, en/long-reads/erwood.html, en/long-reads/erwood.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=25653 (403): on en/long-reads/erwood.html, en/long-reads/erwood.html, cy/erthyglau/erwyd.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=25668 (403): on en/long-reads/erwood.html, en/long-reads/erwood.html, cy/erthyglau/erwyd.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=25956 (403): on en/towns/dyserth.html, en/towns/dyserth.html, en/towns/dyserth.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=25989 (403): on en/places/bala-college.html, en/places/bala-college.html, en/places/bala-college.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=25995 (403): on en/people/tom-ellis.html, en/people/tom-ellis.html, en/people/goscombe-john.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=26141 (403): on en/places/penmynydd.html, en/places/penmynydd.html, en/places/penmynydd.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=26353 (403): on en/places/tenby-museum.html, en/places/tenby-museum.html, en/places/tenby-museum.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=26434 (403): on en/towns/tenby.html, en/towns/tenby.html, en/towns/tenby.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=26710 (403): on en/people/patrick-jones.html, en/people/patrick-jones.html, cy/pobl/patrick-jones.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=26818 (403): on en/towns/brynamman.html, en/towns/brynamman.html, en/towns/brynamman.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=2924 (403): on en/people/maches.html, en/people/maches.html, en/people/william-wroth.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=2948 (403): on en/towns/caerleon.html, en/towns/caerleon.html, en/people/cadog.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=2990 (403): on en/places/roman-legion-museum.html, en/places/roman-legion-museum.html, en/places/roman-legion-museum.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=2995 (403): on en/towns/caerleon.html, en/towns/caerleon.html, en/people/arthur-machen.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3015 (403): on en/people/john-frost.html, en/people/john-frost.html, en/places/westgate.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3076 (403): on en/towns/newport.html, en/towns/newport.html, en/towns/newport.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3118 (403): on en/places/south-wales-baptist-college.html, en/places/south-wales-baptist-college.html, en/places/south-wales-baptist-college.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3129 (403): on en/places/south-wales-baptist-college.html, en/places/south-wales-baptist-college.html, en/places/south-wales-baptist-college.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3161 (403): on en/people/dafydd-elis-thomas.html, en/people/dafydd-elis-thomas.html, en/places/gwydir-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3211 (403): on en/long-reads/old-churches.html, en/long-reads/old-churches.html, en/long-reads/old-churches.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3229 (403): on en/towns/betws-y-coed.html, en/towns/betws-y-coed.html, cy/trefi/betws-y-coed.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3233 (403): on en/towns/conwy.html, en/towns/conwy.html, en/people/james-of-st-george.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3250 (403): on en/people/james-of-st-george.html, en/people/james-of-st-george.html, en/people/james-of-st-george.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3365 (403): on en/royal-palaces.html, en/royal-palaces.html, en/towns/deganwy.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3544 (403): on en/towns/llanfairfechan.html, en/towns/llanfairfechan.html, en/towns/llanfairfechan.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3567 (403): on en/towns/llanfairfechan.html, en/towns/llanfairfechan.html, en/towns/llanfairfechan.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3578 (403): on en/places/tymawrwybrnant.html, en/places/tymawrwybrnant.html, en/places/tymawrwybrnant.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3612 (403): on en/towns/llanrwst.html, en/towns/llanrwst.html, en/people/clydno-eidyn.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3634 (403): on en/towns/conwy.html, en/towns/conwy.html, en/towns/conwy.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3641 (403): on en/towns/llandudno.html, en/towns/llandudno.html, en/people/billy-hughes.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3659 (403): on en/towns/ysbyty-ifan.html, en/towns/ysbyty-ifan.html, en/people/richard-pennant.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3684 (403): on en/places/farming-colleges-of-wales.html, en/places/farming-colleges-of-wales.html, cy/lleoedd/farming-colleges-of-wales.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3758 (403): on en/towns/clynnog-fawr.html, en/towns/clynnog-fawr.html, en/towns/clynnog-fawr.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3804 (403): on en/places/bryn-bras-castle.html, en/places/bryn-bras-castle.html, en/places/bryn-bras-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3814 (403): on en/towns/caernarfon.html, en/towns/caernarfon.html, en/people/madog-ap-llywelyn.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3815 (403): on en/people/madog-ap-llywelyn.html, en/people/madog-ap-llywelyn.html, en/people/james-of-st-george.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3843 (403): on en/towns/caernarfon.html, en/towns/caernarfon.html, en/people/lloyd-george.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3963 (403): on en/places/bala-bangor-college.html, en/places/bala-bangor-college.html, en/places/bangor-university.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=4027 (403): on en/towns/bangor.html, en/towns/bangor.html, en/towns/bangor.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=4049 (403): on en/towns/menai-bridge.html, en/towns/menai-bridge.html, en/towns/menai-bridge.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=4088 (403): on en/people/henry-jones.html, en/people/henry-jones.html, en/places/bangor-normal-college.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=4151 (403): on en/events/dinorwig-quarry-closes.html, en/events/dinorwig-quarry-closes.html, en/events/dinorwig-quarry-closes.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=4225 (403): on en/towns/aberdaron.html, en/towns/aberdaron.html, en/people/hywyn.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=4229 (403): on en/towns/aberdaron.html, en/towns/aberdaron.html, en/people/dic-aberdaron.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=426 (403): on en/places/treffynnon.html, en/places/treffynnon.html, en/places/treffynnon.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=4304 (403): on en/people/einion-frenin.html, en/people/einion-frenin.html, en/people/einion-frenin.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=4317 (403): on en/people/cawrdaf.html, en/people/cawrdaf.html, en/people/cawrdaf.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=4371 (403): on en/towns/nefyn.html, en/towns/nefyn.html, en/towns/nefyn.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=4396 (403): on en/towns/criccieth.html, en/towns/criccieth.html, en/towns/criccieth.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=4437 (403): on en/people/t-e-lawrence.html, en/people/t-e-lawrence.html, en/people/t-e-lawrence.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=4683 (403): on en/places/caer-gai.html, en/places/caer-gai.html, en/places/caer-gai.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=4738 (403): on en/towns/dolgellau.html, en/towns/dolgellau.html, en/places/cwmhir.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=4756 (403): on en/people/dafydd-llwyd-mathafarn.html, en/people/dafydd-llwyd-mathafarn.html, en/people/amwn-ddu.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=4759 (403): on en/events/john-daviess-dictionary.html, en/events/john-daviess-dictionary.html, cy/digwyddiadau/john-daviess-dictionary.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=4777&lang=en (403): on en/people/clough-williams-ellis.html, en/people/clough-williams-ellis.html, cy/pobl/clough-williams-ellis.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=4808&lang=en (403): on en/people/clough-williams-ellis.html, en/people/clough-williams-ellis.html, en/people/clough-williams-ellis.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=4841 (403): on en/towns/penrhyndeudraeth.html, en/towns/penrhyndeudraeth.html, en/places/castell-deudraeth.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=4846 (403): on en/towns/trawsfynydd.html, en/towns/trawsfynydd.html, en/towns/trawsfynydd.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=4848 (403): on en/towns/trawsfynydd.html, en/towns/trawsfynydd.html, en/towns/trawsfynydd.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=4852 (403): on en/towns/penrhyndeudraeth.html, en/towns/penrhyndeudraeth.html, en/people/bertrand-russell.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=4878&lang=en (403): on en/people/clough-williams-ellis.html, en/people/clough-williams-ellis.html, cy/pobl/clough-williams-ellis.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=4897 (403): on en/towns/dyffryn-ardudwy.html, en/towns/dyffryn-ardudwy.html, en/towns/barmouth.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=4898 (403): on en/towns/barmouth.html, en/towns/barmouth.html, cy/trefi/barmouth.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=505 (403): on en/towns/holywell.html, en/towns/holywell.html, en/towns/greenfield.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=5207 (403): on en/towns/barmouth.html, en/towns/barmouth.html, en/towns/barmouth.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=5217 (403): on en/places/yrysgwrn.html, en/places/yrysgwrn.html, en/places/yrysgwrn.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=5356 (403): on en/people/padrig-ab-alfryd.html, en/people/padrig-ab-alfryd.html, en/people/padrig-ab-alfryd.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=5363 (403): on en/long-reads/old-churches.html, en/long-reads/old-churches.html, en/long-reads/old-churches.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=5413 (403): on en/places/tymawr.html, en/places/tymawr.html, en/battles/caergybi-and-llyn-raided.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=5415 (403): on en/people/serigi.html, en/people/serigi.html, en/people/cybi.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=5430 (403): on en/places/llanfairpwll.html, en/places/llanfairpwll.html, cy/lleoedd/llanfairpwll.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=5432 (403): on en/towns/llanfairpwllgwyngyll.html, en/towns/llanfairpwllgwyngyll.html, en/towns/llanfairpwllgwyngyll.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=5433 (403): on en/places/llanfairpwll.html, en/places/llanfairpwll.html, en/places/llanfairpwll.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=5447 (403): on en/places/penmynydd.html, en/places/penmynydd.html, en/places/penmynydd.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=5456 (403): on en/places/llanfairpwll.html, en/places/llanfairpwll.html, en/places/llanfairpwll.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=5464 (403): on en/places/llanfairpwll.html, en/places/llanfairpwll.html, cy/lleoedd/llanfairpwll.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=5465 (403): on en/places/llanfairpwll.html, en/places/llanfairpwll.html, cy/lleoedd/llanfairpwll.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=5466 (403): on en/places/llanfairpwll.html, en/places/llanfairpwll.html, en/places/llanfairpwll.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=5467 (403): on en/people/angharad-llwyd.html, en/people/angharad-llwyd.html, en/places/llanfairpwll.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=5488 (403): on en/towns/llanfairpwllgwyngyll.html, en/towns/llanfairpwllgwyngyll.html, en/towns/llanfairpwllgwyngyll.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=5489 (403): on en/places/llanfairpwll.html, en/places/llanfairpwll.html, cy/lleoedd/llanfairpwll.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=5491 (403): on en/places/llanfairpwll.html, en/places/llanfairpwll.html, en/places/llanfairpwll.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=5516 (403): on en/people/cawrdaf.html, en/people/cawrdaf.html, en/people/cawrdaf.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=5540 (403): on en/people/thomas-williams-llanidan.html, en/people/thomas-williams-llanidan.html, en/people/thomas-williams-llanidan.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=5552 (403): on en/legends/dwynwen.html, en/legends/dwynwen.html, en/legends/dwynwen.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=5555 (403): on en/towns/penmynydd.html, en/towns/penmynydd.html, en/people/owain-tudur.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=5574 (403): on en/towns/beaumaris.html, en/towns/beaumaris.html, en/towns/beaumaris.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=5581 (403): on en/towns/beaumaris.html, en/towns/beaumaris.html, en/towns/beaumaris.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=5620 (403): on en/towns/beaumaris.html, en/towns/beaumaris.html, en/towns/beaumaris.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=5715 (403): on en/people/thomas-williams-llanidan.html, en/people/thomas-williams-llanidan.html, en/people/thomas-williams-llanidan.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=5743 (403): on en/places/caerytwr.html, en/places/caerytwr.html, cy/lleoedd/caerytwr.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=5773 (403): on en/towns/holyhead.html, en/towns/holyhead.html, cy/trefi/holyhead.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=5797 (403): on en/towns/llandudno.html, en/towns/llandudno.html, en/people/billy-hughes.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=584 (403): on en/people/thomas-pennant.html, en/people/thomas-pennant.html, en/people/thomas-pennant.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=5938 (403): on en/towns/carew.html, en/towns/carew.html, en/towns/carew.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=598 (403): on en/towns/chirk.html, en/towns/chirk.html, en/towns/chirk.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=6038 (403): on en/towns/carew.html, en/towns/carew.html, en/towns/carew.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=6093 (403): on en/towns/saundersfoot.html, en/towns/saundersfoot.html, en/towns/saundersfoot.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=6119 (403): on en/towns/tenby.html, en/towns/tenby.html, en/people/tori-james.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=618 (403): on en/towns/chirk.html, en/towns/chirk.html, en/places/pontcysyllte.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=6314 (403): on en/towns/pembroke.html, en/towns/pembroke.html, en/towns/pembroke.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=636 (403): on en/places/llanrhaeadr.html, en/places/llanrhaeadr.html, en/places/llanrhaeadr.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=638 (403): on en/people/huw-morys.html, en/people/huw-morys.html, en/people/charles-edwards.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=6382 (403): on en/towns/pembroke.html, en/towns/pembroke.html, en/towns/pembroke.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=6415 (403): on en/towns/pembroke-dock.html, en/towns/pembroke-dock.html, cy/trefi/pembroke-dock.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=6434 (403): on en/towns/pembroke-dock.html, en/towns/pembroke-dock.html, en/towns/pembroke-dock.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=6448 (403): on en/towns/pembroke-dock.html, en/towns/pembroke-dock.html, en/towns/pembroke-dock.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=6458 (403): on en/towns/pembroke-dock.html, en/towns/pembroke-dock.html, cy/trefi/pembroke-dock.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=6473 (403): on en/towns/narberth.html, en/towns/narberth.html, en/towns/narberth.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=6481 (403): on en/towns/narberth.html, en/towns/narberth.html, cy/trefi/narberth.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=6636 (403): on en/towns/talgarth.html, en/towns/talgarth.html, en/towns/talgarth.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=6637 (403): on en/universities.html, en/universities.html, en/people/howell-harris.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=6651 (403): on en/places/trefeca.html, en/places/trefeca.html, en/places/trefeca.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=6687 (403): on en/people/isho.html, en/people/isho.html, en/people/isho.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=671 (403): on en/towns/corwen.html, en/towns/corwen.html, en/places/caerdrewyn.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=6715 (403): on en/books-and-authors-online.html, en/online-sources.html, en/towns/rhayader.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=6844 (403): on en/people/griffith-john.html, en/people/griffith-john.html, en/places/brecon-memorial-college.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=6998 (403): on en/towns/brecon.html, en/towns/brecon.html, en/towns/brecon.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=7 (403): on en/long-reads/gentry-houses.html, en/long-reads/gentry-houses.html, en/long-reads/gentry-houses.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=704 (403): on en/towns/corwen.html, en/towns/corwen.html, en/places/caerdrewyn.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=7192 (403): on en/places/crickhowell-castle.html, en/places/crickhowell-castle.html, en/places/crickhowell-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=7470 (403): on en/long-reads/valleys-to-the-wells.html, en/long-reads/valleys-to-the-wells.html, en/long-reads/valleys-to-the-wells.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=7471 (403): on en/long-reads/valleys-to-the-wells.html, en/long-reads/valleys-to-the-wells.html, en/long-reads/valleys-to-the-wells.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=7475 (403): on en/long-reads/llanwrtyd-wells.html, en/long-reads/llanwrtyd-wells.html, en/long-reads/llanwrtyd-wells.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=7476 (403): on en/books-and-authors-online.html, en/online-sources.html, en/long-reads/llanwrtyd-wells.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=7492 (403): on en/books-and-authors-online.html, en/online-sources.html, en/long-reads/adelina-patti-craig-y-nos.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=7550 (403): on en/towns/abermule.html, en/towns/abermule.html, en/towns/abermule.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=7567 (403): on en/places/llywernog.html, en/places/llywernog.html, en/places/llywernog.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=7580 (403): on en/people/gwynog.html, en/people/gwynog.html, en/people/gwynog.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=7620&lang=en (403): on en/towns/llanfair-caereinion.html, en/towns/llanfair-caereinion.html, en/towns/llanfair-caereinion.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=7630 (403): on en/people/ann-griffiths.html, en/people/ann-griffiths.html, en/people/ann-griffiths.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=7634 (403): on en/people/melangell.html, en/people/melangell.html, en/people/melangell.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=7746 (403): on en/towns/welshpool.html, en/towns/welshpool.html, en/towns/welshpool.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=7947 (403): on en/places/montgomery-castle.html, cy/lleoedd/montgomery-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=80763 (403): on en/towns/abercynon.html, en/towns/abercynon.html, en/towns/abercynon.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=80909 (403): on en/towns/treharris.html, en/towns/treharris.html, en/towns/treharris.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=8109 (403): on en/people/pryce-pryce-jones.html, en/people/pryce-pryce-jones.html, en/people/pryce-pryce-jones.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=8111 (403): on en/people/pryce-pryce-jones.html, en/people/pryce-pryce-jones.html, cy/pobl/pryce-pryce-jones.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=81256 (403): on en/places/st-michaels-college-llandaff.html, en/places/st-michaels-college-llandaff.html, en/places/st-michaels-college-llandaff.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=82037 (403): on en/places/ystrad-meurig.html, en/places/ystrad-meurig.html, en/places/ystrad-meurig.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=82333 (403): on en/people/david-thomas-iron.html, en/people/david-thomas-iron.html, en/people/david-thomas-iron.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=82534 (403): on en/towns/trawsfynydd.html, en/towns/trawsfynydd.html, cy/trefi/trawsfynydd.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=82545 (403): on en/towns/trawsfynydd.html, en/towns/trawsfynydd.html, en/towns/trawsfynydd.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=82676 (403): on en/places/st-michaels-college-llandaff.html, en/places/st-michaels-college-llandaff.html, en/places/st-michaels-college-llandaff.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=82880 (403): on en/people/david-jones-llandovery.html, en/people/david-jones-llandovery.html, en/people/david-jones-llandovery.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=83105 (403): on en/places/cwmhir.html, en/places/cwmhir.html, cy/lleoedd/cwmhir.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=83115 (403): on en/towns/flemingston.html, en/towns/flemingston.html, en/towns/flemingston.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=83119 (403): on en/towns/flemingston.html, en/towns/flemingston.html, cy/trefi/flemingston.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=83219 (403): on en/long-reads/hafod-uchtryd.html, en/long-reads/hafod-uchtryd.html, en/long-reads/hafod-uchtryd.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=83327 (403): on en/long-reads/leys.html, en/long-reads/leys.html, cy/erthyglau/leys.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=84378 (403): on en/long-reads/builth-longhouses.html, en/long-reads/builth-longhouses.html, en/long-reads/builth-longhouses.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=85247 (403): on en/towns/shotton.html, en/towns/shotton.html, en/towns/shotton.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=8609 (403): on en/towns/llanfyllin.html, en/towns/llanfyllin.html, en/towns/llanfyllin.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=8717 (403): on en/towns/llanidloes.html, en/towns/llanidloes.html, en/people/gruffudd-ab-yr-ynad-coch.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=8756 (403): on en/books-and-authors-online.html, en/online-sources.html, en/people/cynidr.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=87606 (403): on en/long-reads/llanwrtyd-wells.html, en/long-reads/llanwrtyd-wells.html, en/long-reads/llanwrtyd-wells.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=87726 (403): on en/places/caerleon-training-college.html, en/places/caerleon-training-college.html, en/places/caerleon-training-college.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=87729 (403): on en/places/caerleon-training-college.html, en/places/caerleon-training-college.html, en/places/caerleon-training-college.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=87767 (403): on en/towns/llantrisant.html, en/towns/llantrisant.html, en/towns/llantrisant.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=87791 (403): on en/events/tryweryn.html, en/events/tryweryn.html, en/events/tryweryn.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=87910 (403): on en/people/roald-dahl.html, en/people/roald-dahl.html, en/people/roald-dahl.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=8792 (403): on en/places/penarth-fawr.html, en/places/penarth-fawr.html, en/long-reads/hall-houses.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=890 (403): on en/people/mwrog.html, en/people/mwrog.html, en/people/mwrog.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=9056 (403): on en/long-reads/valleys-to-the-wells.html, en/long-reads/valleys-to-the-wells.html, cy/erthyglau/pan-aeth-y-cymoedd-i-r-ffynhonnau.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=9058 (403): on en/long-reads/valleys-to-the-wells.html, en/long-reads/valleys-to-the-wells.html, cy/erthyglau/pan-aeth-y-cymoedd-i-r-ffynhonnau.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=91 (403): on en/people/doged.html, en/people/doged.html, en/people/doged.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=913 (403): on en/events/glyndwrs-rising.html, en/events/glyndwrs-rising.html, cy/digwyddiadau/glyndwrs-rising.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=9346 (403): on en/places/cwmhir.html, en/places/cwmhir.html, cy/lleoedd/cwmhir.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=9385 (403): on en/people/sir-john-williams.html, en/people/sir-john-williams.html, en/people/sir-john-williams.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=9409 (403): on en/towns/st-clears.html, en/towns/st-clears.html, en/towns/st-clears.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=9435 (403): on en/towns/carmarthen.html, en/towns/carmarthen.html, en/people/isaac-carter.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=9441 (403): on en/places/trinity-college-carmarthen.html, en/places/trinity-college-carmarthen.html, en/places/trinity-college-carmarthen.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=9503 (403): on en/people/thomas-picton.html, en/people/thomas-picton.html, en/people/thomas-picton.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=9515 (403): on en/places/trinity-college-carmarthen.html, en/places/trinity-college-carmarthen.html, en/places/trinity-college-carmarthen.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=952 (403): on en/people/marchell.html, en/people/marchell.html, en/people/marchell.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=9575 (403): on en/places/trinity-college-carmarthen.html, en/places/trinity-college-carmarthen.html, en/places/trinity-college-carmarthen.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=9624 (403): on en/people/dylan-thomas.html, en/people/dylan-thomas.html, en/places/talacharn.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=9627 (403): on en/towns/laugharne.html, en/towns/laugharne.html, en/towns/laugharne.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=968 (403): on en/places/denbigh-castle.html, cy/lleoedd/denbigh-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=9822 (403): on en/places/dyfi-furnace.html, en/places/dyfi-furnace.html, en/places/dyfi-furnace.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=9823 (403): on en/places/dyfi-furnace.html, en/places/dyfi-furnace.html, en/places/dyfi-furnace.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=9832 (403): on en/towns/aberystwyth.html, en/towns/aberystwyth.html, en/towns/llanbadarn-fawr.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=9867 (403): on en/long-reads/hafod-uchtryd.html, en/long-reads/hafod-uchtryd.html, en/long-reads/hafod-uchtryd.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=9913 (403): on en/churches.html, en/churches.html, en/towns/talley.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=9916 (403): on en/places/ystrad-meurig.html, en/places/ystrad-meurig.html, en/places/ystrad-meurig.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=10251 (403): on en/long-reads/learning.html, en/long-reads/learning.html, en/events/a-university-for-wales.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=10431 (403): on en/places/lampeter-castle.html, en/places/lampeter-castle.html, en/places/lampeter-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=10556 (403): on en/places/albro-castle.html, en/places/albro-castle.html, en/places/albro-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=10574 (403): on en/towns/llandysul.html, en/towns/llandysul.html, en/people/tysul.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=10715 (403): on en/people/thomas-johnes.html, en/people/thomas-johnes.html, en/people/maelgwn-ap-rhys.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=10841 (403): on en/people/elfan.html, en/people/elfan.html, en/people/elfan.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=11230 (403): on en/places/candleston-castle.html, en/places/candleston-castle.html, en/places/candleston-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=11396 (403): on en/people/howard-winstone.html, en/people/howard-winstone.html, en/places/cyfarthfa-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=11518 (403): on en/places/oystermouth-castle.html, en/places/oystermouth-castle.html, en/places/oystermouth-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=11530 (403): on en/places/oxwich-castle.html, en/places/oxwich-castle.html, en/places/oxwich-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=11534 (403): on en/places/weobley-castle.html, en/places/weobley-castle.html, en/places/weobley-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=11547 (403): on en/people/ffili.html, en/people/ffili.html, cy/pobl/ffili.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=11568 (403): on en/places/swansea-castle.html, en/places/swansea-castle.html, en/places/swansea-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=11894 (403): on en/people/stepney-davies.html, en/people/stepney-davies.html, en/people/stepney-davies.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=11959 (403): on en/people/stepney-davies.html, en/people/stepney-davies.html, en/people/stepney-davies.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=11990 (403): on en/places/dale-castle.html, en/places/dale-castle.html, en/places/dale-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=12069 (403): on en/people/patrick.html, en/people/patrick.html, cy/pobl/patrick.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=12746 (403): on en/towns/nevern.html, en/towns/nevern.html, en/towns/nevern.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=13086 (403): on en/towns/st-dogmaels.html, en/towns/st-dogmaels.html, en/people/dogfael.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=13096 (403): on en/towns/st-dogmaels.html, en/towns/st-dogmaels.html, en/towns/st-dogmaels.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=13102 (403): on en/towns/st-dogmaels.html, en/towns/st-dogmaels.html, en/towns/st-dogmaels.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=13119 (403): on en/towns/trehafod.html, en/towns/trehafod.html, en/places/rhondda-heritage-park.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=13120 (403): on en/towns/trehafod.html, en/towns/trehafod.html, en/towns/trehafod.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=13121 (403): on en/towns/trehafod.html, en/towns/trehafod.html, en/towns/trehafod.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=13146 (403): on en/places/st-quintins-castle.html, en/places/st-quintins-castle.html, en/places/st-quintins-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=13152 (403): on en/places/llandough-castle.html, en/places/llandough-castle.html, en/places/llandough-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=13166 (403): on en/people/tathan.html, en/people/tathan.html, cy/pobl/tathan.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=13177 (403): on en/people/dyfan.html, en/people/dyfan.html, en/people/dyfan.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=13325 (403): on en/towns/st-donats.html, en/towns/st-donats.html, en/towns/st-donats.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=13347 (403): on en/people/joseph-parry.html, en/people/joseph-parry.html, en/events/myfanwy.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=13408 (403): on en/places/llandough-castle.html, en/places/llandough-castle.html, en/places/llandough-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=13421 (403): on en/places/llandough-castle.html, en/places/llandough-castle.html, en/places/llandough-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=13497 (403): on en/towns/pontypridd.html, en/towns/pontypridd.html, en/towns/pontypridd.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=13605 (403): on en/places/llancarfan.html, en/places/llancarfan.html, en/places/llancarfan.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=13742 (403): on en/topics/war.html, en/topics/war.html, en/events/the-guns-fall-silent.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=13744 (403): on en/people/carwyn-jones.html, en/people/carwyn-jones.html, en/people/gwyn-nicholls.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=1377 (403): on en/towns/bodelwyddan.html, en/towns/bodelwyddan.html, en/towns/bodelwyddan.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=1383 (403): on en/places/bodelwyddan-castle.html, en/places/bodelwyddan-castle.html, en/places/bodelwyddan-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=1384 (403): on en/places/bodelwyddan-castle.html, en/places/bodelwyddan-castle.html, en/places/bodelwyddan-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=13871 (403): on en/people/ffagan.html, en/people/ffagan.html, en/people/ffagan.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=13888 (403): on en/places/stfagans.html, en/places/stfagans.html, en/places/stfagans.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=1394 (403): on en/towns/dyserth.html, en/towns/dyserth.html, en/towns/dyserth.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=14069 (403): on en/places/llancaiach-fawr.html, en/places/llancaiach-fawr.html, en/places/tredegar-house.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=14152 (403): on en/towns/margam.html, en/towns/margam.html, en/towns/margam.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=14153 (403): on en/towns/margam.html, en/towns/margam.html, en/places/margam.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=15025 (403): on en/towns/hawarden.html, en/towns/hawarden.html, en/towns/hawarden.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=15749 (403): on en/towns/ruabon.html, en/towns/ruabon.html, en/people/parri-ddall.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=15764 (403): on en/places/llandough-castle.html, en/places/llandough-castle.html, en/places/llandough-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=1627 (403): on en/towns/ruabon.html, en/towns/ruabon.html, en/towns/ruabon.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=17022 (403): on en/towns/llansanffraid-glan-conwy.html, en/towns/llansanffraid-glan-conwy.html, cy/trefi/llansanffraid-glan-conwy.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=17025 (403): on en/towns/llansanffraid-glan-conwy.html, en/towns/llansanffraid-glan-conwy.html, cy/trefi/llansanffraid-glan-conwy.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=17029 (403): on en/towns/llansanffraid-glan-conwy.html, en/towns/llansanffraid-glan-conwy.html, cy/trefi/llansanffraid-glan-conwy.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=17030 (403): on en/towns/llansanffraid-glan-conwy.html, en/towns/llansanffraid-glan-conwy.html, en/towns/llansanffraid-glan-conwy.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=17043 (403): on en/towns/llansanffraid-glan-conwy.html, en/towns/llansanffraid-glan-conwy.html, cy/trefi/llansanffraid-glan-conwy.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=17380 (403): on en/towns/y-felinheli.html, en/towns/y-felinheli.html, en/towns/y-felinheli.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=17792 (403): on en/places/halkyn-castle.html, en/places/halkyn-castle.html, en/places/halkyn-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=17980 (403): on en/people/gofan.html, en/people/gofan.html, en/people/gofan.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=18476 (403): on en/people/henry-richard.html, en/people/henry-richard.html, en/people/henry-richard.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=18478 (403): on en/books-and-authors-online.html, en/online-sources.html, en/long-reads/end-of-the-drove.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=18943 (403): on en/books-and-authors-online.html, en/online-sources.html, en/places/brianne.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=19006 (403): on en/books-and-authors-online.html, en/online-sources.html, en/places/llangeitho.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=19128 (403): on en/places/dale-castle.html, en/places/dale-castle.html, en/places/dale-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=19231 (403): on en/towns/valley.html, en/towns/valley.html, en/towns/valley.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=19233 (403): on en/towns/valley.html, en/towns/valley.html, cy/trefi/valley.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=1938 (403): on en/places/llanthony.html, en/places/llanthony.html, cy/lleoedd/llanthony.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=1939 (403): on en/towns/llanthony.html, en/towns/llanthony.html, en/towns/llanthony.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=1940 (403): on en/places/llanthony.html, en/places/llanthony.html, en/places/llanthony.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=1992 (403): on en/towns/llanover.html, en/towns/llanover.html, en/towns/llanover.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=2006 (403): on en/places/caldicot-castle.html, en/places/caldicot-castle.html, en/places/caldicot-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=2007 (403): on en/saints/gwent.html, en/saints/gwent.html, en/people/meurig-ap-tewdrig.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=2014 (403): on en/people/tathan.html, en/people/tathan.html, en/places/caerwent.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=2040 (403): on en/people/meurig-ap-tewdrig.html, en/people/meurig-ap-tewdrig.html, en/people/tewdrig.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=2106 (403): on en/long-reads/trellech-lost-town.html, en/long-reads/trellech-lost-town.html, en/long-reads/trellech-lost-town.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=216 (403): on en/towns/llansanffraid-glan-conwy.html, en/towns/llansanffraid-glan-conwy.html, en/towns/llansanffraid-glan-conwy.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=21957 (403): on en/towns/pontypridd.html, en/towns/pontypridd.html, en/people/william-edwards.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=220 (403): on en/towns/llansanffraid-glan-conwy.html, en/towns/llansanffraid-glan-conwy.html, cy/trefi/llansanffraid-glan-conwy.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=221 (403): on en/towns/llansanffraid-glan-conwy.html, en/towns/llansanffraid-glan-conwy.html, cy/trefi/llansanffraid-glan-conwy.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=22544 (403): on en/places/oxwich-castle.html, en/places/oxwich-castle.html, en/places/oxwich-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=22901 (403): on en/towns/talysarn.html, en/towns/talysarn.html, en/towns/talysarn.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=23943 (403): on en/towns/llantrisant.html, en/towns/llantrisant.html, en/towns/llantrisant.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=24035 (403): on en/towns/tintern.html, en/towns/tintern.html, en/places/tintern.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=255 (403): on en/towns/llansanffraid-glan-conwy.html, en/towns/llansanffraid-glan-conwy.html, cy/trefi/llansanffraid-glan-conwy.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=25846 (403): on en/people/patrick.html, en/people/patrick.html, cy/pobl/patrick.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=262 (403): on en/towns/llangernyw.html, en/towns/llangernyw.html, en/towns/llangernyw.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=26200 (403): on en/places/halkyn-castle.html, en/places/halkyn-castle.html, cy/lleoedd/halkyn-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=26715 (403): on en/people/gareth-bale.html, en/people/gareth-bale.html, cy/pobl/gareth-bale.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=291 (403): on en/people/tudur-aled.html, en/people/tudur-aled.html, en/events/the-caerwys-eisteddfod.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=2997 (403): on en/places/newport-castle-gwent.html, en/places/newport-castle-gwent.html, en/places/newport-castle-gwent.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=2998 (403): on en/places/newport-cathedral.html, en/places/newport-cathedral.html, en/places/newport-cathedral.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=3078 (403): on en/places/penhow-castle.html, en/places/penhow-castle.html, en/places/penhow-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=3157 (403): on en/towns/dolwyddelan.html, en/towns/dolwyddelan.html, en/towns/dolwyddelan.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=3640 (403): on en/towns/betws-y-coed.html, en/towns/betws-y-coed.html, cy/trefi/betws-y-coed.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=3657 (403): on en/people/richard-pennant.html, en/people/richard-pennant.html, en/places/penrhyn.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=3759 (403): on en/people/beuno.html, en/people/beuno.html, en/places/clynnog.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=3881 (403): on en/books/llanbeblig.html, en/books/llanbeblig.html, en/books/llanbeblig.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=4166 (403): on en/people/bryn-terfel.html, en/people/bryn-terfel.html, cy/pobl/bryn-terfel.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=4173 (403): on en/people/bryn-terfel.html, en/people/bryn-terfel.html, cy/pobl/bryn-terfel.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=4297 (403): on en/people/pedrog.html, en/people/pedrog.html, en/people/pedrog.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=4357 (403): on en/people/clough-williams-ellis.html, en/people/clough-williams-ellis.html, en/places/llanystumdwy.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=4683 (403): on en/towns/llanuwchllyn.html, en/towns/llanuwchllyn.html, en/people/cai.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=4742 (403): on en/places/cymer-castle.html, en/places/cymer-castle.html, en/places/cymer-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=5270 (403): on en/towns/aberffraw.html, en/towns/aberffraw.html, en/places/aberffraw.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=5273 (403): on en/towns/aberffraw.html, en/towns/aberffraw.html, en/places/aberffraw.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=5354 (403): on en/people/pabo-post-prydain.html, en/people/pabo-post-prydain.html, en/people/pabo-post-prydain.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=5356 (403): on en/towns/cemaes.html, en/towns/cemaes.html, en/towns/cemaes.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=5363 (403): on en/people/cadwallon-lawhir.html, en/people/cadwallon-lawhir.html, cy/pobl/cadwallon-lawhir.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=5553 (403): on en/towns/newborough.html, en/towns/newborough.html, en/towns/newborough.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=5557 (403): on en/people/hywel-ab-owain.html, en/people/hywel-ab-owain.html, cy/pobl/hywel-ab-owain.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=5581 (403): on en/places/beaumaris.html, en/places/beaumaris.html, en/events/the-court-of-great-sessions.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=5927 (403): on en/people/gofan.html, en/people/gofan.html, cy/pobl/gofan.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=5937 (403): on en/towns/carew.html, en/towns/carew.html, en/towns/carew.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=5938 (403): on en/places/carewcross.html, en/places/carewcross.html, en/places/carewcross.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=5975 (403): on en/towns/manorbier.html, en/towns/manorbier.html, en/towns/manorbier.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=5976 (403): on en/places/manorbier-castle.html, en/places/manorbier-castle.html, en/places/manorbier-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=6041 (403): on en/places/amroth-castle.html, en/places/amroth-castle.html, en/places/amroth-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=6043 (403): on en/places/picton-castle.html, en/places/picton-castle.html, en/places/picton-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=6473 (403): on en/places/narberth-castle.html, en/places/narberth-castle.html, en/places/narberth-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=6622 (403): on en/people/elli.html, en/people/elli.html, cy/pobl/elli.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=7646 (403): on en/towns/meifod.html, en/towns/meifod.html, en/towns/meifod.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=7712 (403): on en/people/tysul.html, en/people/tysul.html, en/people/tysul.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=80752 (403): on en/places/bodelwyddan-castle.html, en/places/bodelwyddan-castle.html, en/places/bodelwyddan-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=81002 (403): on en/towns/pencader.html, en/towns/pencader.html, en/towns/pencader.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=825 (403): on en/places/ruthin-castle.html, en/places/ruthin-castle.html, en/places/ruthin-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=83118 (403): on en/places/east-orchard-castle.html, en/places/east-orchard-castle.html, en/places/east-orchard-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=83125 (403): on en/places/east-orchard-castle.html, en/places/east-orchard-castle.html, en/places/east-orchard-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=8710 (403): on en/towns/meifod.html, en/towns/meifod.html, cy/trefi/meifod.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=8756 (403): on en/events/the-first-chapel-at-llanfaches.html, en/events/the-first-chapel-at-llanfaches.html, en/events/the-first-chapel-at-llanfaches.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=8845 (403): on en/towns/presteigne.html, en/towns/presteigne.html, en/events/the-court-of-great-sessions.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=9383 (403): on en/people/llywelyn-ap-seisyll.html, en/people/llywelyn-ap-seisyll.html, en/events/llywelyn-ap-seisyll-wins-at-abergwili.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=9384 (403): on en/towns/llanarthne.html, en/towns/llanarthne.html, en/towns/llanarthne.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=9385 (403): on en/towns/llansteffan.html, en/towns/llansteffan.html, en/places/llansteffan-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=9392 (403): on en/people/william-mathias.html, en/people/william-mathias.html, en/places/laugharne-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=9404 (403): on en/towns/llansteffan.html, en/towns/llansteffan.html, en/towns/llansteffan.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=9405 (403): on en/places/llansteffan-castle.html, en/places/llansteffan-castle.html, en/places/llansteffan-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=9653 (403): on en/places/laugharne-castle.html, en/places/laugharne-castle.html, en/places/laugharne-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=9656 (403): on en/places/laugharne-castle.html, en/places/laugharne-castle.html, en/places/laugharne-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=9706 (403): on en/towns/newcastle-emlyn.html, en/towns/newcastle-emlyn.html, en/people/isaac-carter.html
-- https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=9917 (403): on en/towns/llangeitho.html, en/towns/llangeitho.html, en/towns/llangeitho.html
-- https://cadwpublic-api.azurewebsites.net/reports/parkgarden/FullReport?id=113 (403): on en/books-and-authors-online.html, en/online-sources.html, en/long-reads/hafod-uchtryd.html
-- https://cadwpublic-api.azurewebsites.net/reports/parkgarden/FullReport?id=159 (403): on en/people/clough-williams-ellis.html, en/people/clough-williams-ellis.html, en/people/clough-williams-ellis.html
-- https://cadwpublic-api.azurewebsites.net/reports/parkgarden/FullReport?id=256 (403): on en/onthisday.html, en/onthisday.html, en/onthisday.html
-- https://cadwpublic-api.azurewebsites.net/reports/parkgarden/FullReport?lang=en&id=112 (403): on en/towns/llanarthne.html, en/towns/llanarthne.html, en/towns/llanarthne.html
-- https://cadwpublic-api.azurewebsites.net/reports/parkgarden/FullReport?lang=en&id=113 (403): on en/people/thomas-johnes.html, en/people/thomas-johnes.html, en/people/thomas-johnes.html
-- https://cadwpublic-api.azurewebsites.net/reports/parkgarden/FullReport?lang=en&id=117 (403): on en/people/llywelyn-ap-seisyll.html, en/people/llywelyn-ap-seisyll.html, en/events/llywelyn-ap-seisyll-wins-at-abergwili.html
-- https://cadwpublic-api.azurewebsites.net/reports/parkgarden/FullReport?lang=en&id=204 (403): on en/towns/ogmore-by-sea.html, en/towns/ogmore-by-sea.html, en/towns/ogmore-by-sea.html
-- https://cadwpublic-api.azurewebsites.net/reports/parkgarden/FullReport?lang=en&id=215 (403): on en/people/rhodri-morgan.html, en/people/rhodri-morgan.html, cy/pobl/rhodri-morgan.html
-- https://cadwpublic-api.azurewebsites.net/reports/parkgarden/FullReport?lang=en&id=220 (403): on en/places/stfagans.html, en/places/stfagans.html, en/places/stfagans.html
-- https://cadwpublic-api.azurewebsites.net/reports/parkgarden/FullReport?lang=en&id=239 (403): on en/towns/port-talbot.html, en/towns/port-talbot.html, en/towns/margam.html
-- https://cadwpublic-api.azurewebsites.net/reports/parkgarden/FullReport?lang=en&id=241 (403): on en/people/mary-dillwyn.html, en/people/mary-dillwyn.html, en/people/john-dillwyn-llewelyn.html
-- https://cadwpublic-api.azurewebsites.net/reports/parkgarden/FullReport?lang=en&id=294 (403): on en/towns/llanover.html, en/towns/llanover.html, en/towns/llanover.html
-- https://cadwpublic-api.azurewebsites.net/reports/parkgarden/FullReport?lang=en&id=336 (403): on en/books-and-authors-online.html, en/online-sources.html, en/towns/llandrindod-wells.html
-- https://cadwpublic-api.azurewebsites.net/reports/parkgarden/FullReport?lang=en&id=347 (403): on en/towns/tregynon.html, en/towns/tregynon.html, en/towns/tregynon.html
-- https://cadwpublic-api.azurewebsites.net/reports/parkgarden/FullReport?lang=en&id=55 (403): on en/places/erddig.html, en/places/erddig.html, en/places/erddig.html
-- https://cadwpublic-api.azurewebsites.net/reports/parkgarden/FullReport?lang=en&id=57 (403): on en/towns/ruabon.html, en/towns/ruabon.html, en/towns/ruabon.html
-- https://cadwpublic-api.azurewebsites.net/reports/parkgarden/FullReport?lang=en&id=68 (403): on en/places/botanic.html, en/places/botanic.html, en/places/botanic.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?id=1010 (403): on en/people/red-lady-of-paviland.html, en/people/red-lady-of-paviland.html, cy/pobl/red-lady-of-paviland.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?id=2097 (403): on en/places/southern-royal-seats.html, en/places/southern-royal-seats.html, cy/lleoedd/southern-royal-seats.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?id=2571 (403): on en/places/dyfi-furnace.html, en/places/dyfi-furnace.html, en/places/dyfi-furnace.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?id=2578&lang=en (403): on en/places/cwmhir.html, en/3d/cwmhir.html, cy/lleoedd/cwmhir.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?id=2765 (403): on en/towns/pencader.html, en/towns/pencader.html, en/towns/pencader.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?id=2848&lang=en (403): on en/places/caerffili.html, en/3d/caerphilly.html, cy/lleoedd/caerffili.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?id=312 (403): on en/towns/briton-ferry.html, en/towns/briton-ferry.html, en/towns/briton-ferry.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?id=3137 (403): on en/towns/caerwent.html, en/towns/caerwent.html, en/places/chepstow.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?id=3304 (403): on en/towns/caerleon.html, en/towns/caerleon.html, en/towns/caerleon.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?id=3305 (403): on en/towns/caerleon.html, en/towns/caerleon.html, en/towns/caerleon.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?id=3411&lang=en (403): on en/places/conwy.html, en/3d/conwy.html, cy/lleoedd/conwy.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?id=3415 (403): on en/royal-palaces.html, en/royal-palaces.html, en/places/trerceiri.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?id=3566 (403): on en/places/drumau.html, en/places/drumau.html, en/places/drumau.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?id=3665 (403): on en/places/glyndyfrdwy.html, en/places/glyndyfrdwy.html, en/places/glyndyfrdwy.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?id=3668&lang=en (403): on en/places/sycharth.html, en/3d/sycharth.html, cy/lleoedd/sycharth.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?id=3705&lang=en (403): on en/places/pentreifan.html, en/3d/pentre-ifan.html, cy/lleoedd/pentreifan.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?id=3779 (403): on en/towns/tintern.html, en/towns/tintern.html, en/towns/tintern.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?id=4048 (403): on en/long-reads/firsts.html, en/long-reads/firsts.html, en/events/the-first-railway-locomotive.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?id=678&lang=en (403): on en/places/dinefwr.html, en/3d/dinefwr.html, cy/lleoedd/dinefwr.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?id=925 (403): on en/places/lavernock.html, en/places/lavernock.html, en/places/lavernock.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=1023 (403): on en/places/maen-llia-standing-stone.html, en/places/maen-llia-standing-stone.html, en/places/maen-llia-standing-stone.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=1045 (403): on en/places/llangibby-castle.html, en/places/llangibby-castle.html, cy/lleoedd/llangibby-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=1058 (403): on en/towns/saundersfoot.html, en/towns/saundersfoot.html, en/towns/saundersfoot.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=137 (403): on en/places/weobley-castle.html, en/places/weobley-castle.html, en/places/weobley-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=14 (403): on en/royal-palaces.html, en/royal-palaces.html, en/royal-palaces.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=1488 (403): on en/places/craig-ruperra-motte.html, en/places/craig-ruperra-motte.html, en/places/craig-ruperra-motte.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=160 (403): on en/places/carreghofa-castle.html, en/places/carreghofa-castle.html, en/places/carreghofa-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=171 (403): on en/places/llandough-castle.html, en/places/llandough-castle.html, en/places/llandough-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=1734 (403): on en/places/hay-castle.html, en/places/hay-castle.html, en/places/hay-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=174 (403): on en/places/hay-tump.html, en/places/hay-tump.html, en/places/hay-tump.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=1754 (403): on en/places/crickhowell-castle.html, en/places/crickhowell-castle.html, en/places/crickhowell-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=1761 (403): on en/places/castell-du-sennybridge.html, en/places/castell-du-sennybridge.html, en/places/castell-du-sennybridge.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=1762 (403): on en/places/cilwhybert-motte.html, en/places/cilwhybert-motte.html, en/places/cilwhybert-motte.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=177 (403): on en/places/old-beaupre-castle.html, en/places/old-beaupre-castle.html, en/places/old-beaupre-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=1826 (403): on en/places/castell-gwallter.html, en/places/castell-gwallter.html, en/places/castell-gwallter.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=1856 (403): on en/places/castell-pistog.html, en/places/castell-pistog.html, en/places/castell-nant-y-garan.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=1865 (403): on en/places/gaer-penrhos.html, en/places/gaer-penrhos.html, en/places/gaer-penrhos.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=1873 (403): on en/places/castell-pistog.html, en/places/castell-pistog.html, en/places/castell-pistog.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=1916 (403): on en/places/aberedw-castle.html, en/places/aberedw-castle.html, en/places/aberedw-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=1928 (403): on en/places/bleddfa-castle.html, en/places/bleddfa-castle.html, en/places/bleddfa-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=1950 (403): on en/places/castell-y-blaidd.html, en/places/castell-y-blaidd.html, en/places/castell-y-blaidd.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=1956 (403): on en/places/aberedw-castle.html, en/places/aberedw-castle.html, en/places/aberedw-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=1987 (403): on en/places/bron-felin-motte.html, en/places/bron-felin-motte.html, en/places/bron-felin-motte.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=2037 (403): on en/places/tenby-castle.html, en/places/tenby-castle.html, en/places/tenby-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=2083 (403): on en/towns/saundersfoot.html, en/towns/saundersfoot.html, en/towns/saundersfoot.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=2096 (403): on en/places/castell-llwyn-bedw.html, en/places/castell-llwyn-bedw.html, en/places/castell-llwyn-bedw.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=2097 (403): on en/places/castell-llwyn-bedw.html, en/places/castell-llwyn-bedw.html, en/places/castell-llwyn-bedw.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=2115 (403): on en/places/castell-meurig.html, en/places/castell-meurig.html, en/places/castell-meurig.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=2130 (403): on en/places/banc-y-betws.html, en/places/banc-y-betws.html, en/places/banc-y-betws.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=2231 (403): on en/towns/bodelwyddan.html, en/towns/bodelwyddan.html, en/towns/bodelwyddan.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=2243 (403): on en/places/candleston-castle.html, en/places/candleston-castle.html, en/places/candleston-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=225 (403): on en/places/llandaff-bishops-palace.html, en/places/llandaff-bishops-palace.html, en/places/llandaff-bishops-palace.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=2353 (403): on en/places/caldicot-castle.html, en/places/caldicot-castle.html, en/places/caldicot-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=2374 (403): on en/places/dixton-motte.html, en/places/dixton-motte.html, en/places/dixton-motte.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=2380 (403): on en/places/castell-arnallt.html, en/places/castell-arnallt.html, en/places/castell-arnallt.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=2410 (403): on en/places/castell-machen.html, en/places/castell-machen.html, en/places/castell-machen.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=2414 (403): on en/places/castell-glas.html, en/places/castell-glas.html, en/places/castell-glas.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=243 (403): on en/places/crug-eryr-castle.html, en/places/crug-eryr-castle.html, en/places/crug-eryr-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=2469 (403): on en/places/castell-gronw.html, en/places/castell-gronw.html, en/places/castell-gronw.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=2613 (403): on en/places/barland-motte.html, en/places/barland-motte.html, en/places/barland-motte.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=2616 (403): on en/places/domen-castell-welshpool.html, en/places/domen-castell-welshpool.html, en/places/domen-castell-welshpool.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=2626 (403): on en/places/domen-fawr-tafolwern.html, en/places/domen-fawr-tafolwern.html, en/places/domen-fawr-tafolwern.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=2640 (403): on en/places/nantcribba-castle.html, en/places/nantcribba-castle.html, en/places/nantcribba-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=2714 (403): on en/places/haverfordwest-castle.html, en/places/haverfordwest-castle.html, en/places/haverfordwest-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=2716 (403): on en/places/cresswell-castle.html, en/places/cresswell-castle.html, en/places/cresswell-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=2765 (403): on en/people/caradoc-evans.html, en/people/caradoc-evans.html, en/places/castell-pencader.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=2860 (403): on en/places/oystermouth-castle.html, en/places/oystermouth-castle.html, en/places/oystermouth-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=2922 (403): on en/places/erddig-castle.html, en/places/erddig-castle.html, en/places/erddig-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=2957 (403): on en/places/white-castle.html, en/places/white-castle.html, en/places/white-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=2967 (403): on en/places/caerleon-castle.html, en/places/caerleon-castle.html, en/places/caerleon-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=2996 (403): on en/places/nantcribba-castle.html, en/places/nantcribba-castle.html, en/places/nantcribba-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=305 (403): on en/places/dixton-motte.html, en/places/dixton-motte.html, en/places/dixton-motte.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=3118 (403): on en/people/william-crawshay-ii.html, en/people/william-crawshay-ii.html, en/people/william-crawshay-ii.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=3206 (403): on en/places/castell-prysor.html, en/places/castell-prysor.html, en/places/castell-prysor.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=328 (403): on en/places/halkyn-castle.html, en/places/halkyn-castle.html, cy/lleoedd/halkyn-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=3316 (403): on en/places/aber-castle-mound.html, en/places/aber-castle-mound.html, en/places/aber-castle-mound.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=3369 (403): on en/royal-palaces.html, en/royal-palaces.html, en/places/tinkinswood.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=3381 (403): on en/places/morgraig-castle.html, en/places/morgraig-castle.html, en/places/morgraig-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=3383 (403): on en/places/caer-castell.html, en/places/caer-castell.html, en/places/caer-castell.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=3389 (403): on en/places/st-quintins-castle.html, en/places/st-quintins-castle.html, en/places/st-quintins-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=3399 (403): on en/places/bryn-castell.html, en/places/bryn-castell.html, en/places/bryn-castell.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=3406 (403): on en/places/dolwyddelan.html, en/places/dolwyddelan.html, en/places/dolwyddelan.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=3453 (403): on en/towns/saundersfoot.html, en/towns/saundersfoot.html, en/towns/saundersfoot.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=3489 (403): on en/places/castell-llanddeiniolen.html, en/places/castell-llanddeiniolen.html, en/places/castell-llanddeiniolen.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=3580 (403): on en/places/lampeter-castle.html, en/places/lampeter-castle.html, en/places/lampeter-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=365 (403): on en/places/llangibby-castle.html, en/places/llangibby-castle.html, en/places/llangibby-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=3676 (403): on en/royal-palaces.html, en/royal-palaces.html, en/places/portskewett.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=3705 (403): on en/royal-palaces.html, en/royal-palaces.html, en/places/pentreifan.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=3738 (403): on en/places/swansea-castle.html, en/places/swansea-castle.html, en/places/swansea-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=3759 (403): on en/places/cerrig-duon-stone-circle.html, en/places/cerrig-duon-stone-circle.html, en/places/swansea-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=3790 (403): on en/places/llys-gwenllian.html, en/places/llys-gwenllian.html, en/places/llys-gwenllian.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=3792 (403): on en/places/erddig-castle.html, en/places/erddig-castle.html, en/places/erddig-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=3903 (403): on en/places/dixton-motte.html, en/places/dixton-motte.html, en/places/dixton-motte.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=4014 (403): on en/places/cresswell-castle.html, en/places/cresswell-castle.html, en/places/cresswell-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=416 (403): on en/places/maenachwyfan.html, en/places/maenachwyfan.html, en/places/maenachwyfan.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=432 (403): on en/places/hendy-castle.html, en/places/hendy-castle.html, en/places/hendy-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=434 (403): on en/places/castell-nonni.html, en/places/castell-nonni.html, en/places/castell-nonni.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=478 (403): on en/places/narberth-castle.html, en/places/narberth-castle.html, en/places/narberth-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=489 (403): on en/places/hen-domen.html, en/places/hen-domen.html, cy/lleoedd/hen-domen.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=513 (403): on en/places/castell-caer-wedros.html, en/places/castell-caer-wedros.html, en/places/castell-caer-wedros.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=533 (403): on en/places/cymer-castle.html, en/places/cymer-castle.html, en/places/cymer-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=538 (403): on en/people/arthur-machen.html, en/people/arthur-machen.html, en/people/arthur-machen.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=584 (403): on en/places/llangibby-castle.html, en/places/llangibby-castle.html, cy/lleoedd/llangibby-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=586 (403): on en/places/skenfrith-castle.html, en/places/skenfrith-castle.html, en/places/skenfrith-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=594 (403): on en/places/caer-licyn.html, en/places/caer-licyn.html, en/places/caer-licyn.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=608 (403): on en/places/oxwich-castle.html, en/places/oxwich-castle.html, cy/lleoedd/oxwich-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=636 (403): on en/places/morlais-castle.html, en/places/morlais-castle.html, en/places/morlais-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=640 (403): on en/places/dyserth-castle.html, en/places/dyserth-castle.html, en/places/dyserth-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=726 (403): on en/places/hen-domen.html, en/places/hen-domen.html, en/places/hen-domen.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=742 (403): on en/places/castle-nimble.html, en/places/castle-nimble.html, en/places/castle-nimble.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=758 (403): on en/places/dinerth-castle.html, en/places/dinerth-castle.html, en/places/dinerth-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=807 (403): on en/places/aberyscir-castle.html, en/places/aberyscir-castle.html, en/places/aberyscir-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=808 (403): on en/places/blaenllyfni-castle.html, en/places/blaenllyfni-castle.html, en/places/blaenllyfni-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=988 (403): on en/places/east-orchard-castle.html, en/places/east-orchard-castle.html, en/places/east-orchard-castle.html
-- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=BR011 (403): on en/long-reads/ty-illtud.html, en/long-reads/ty-illtud.html, en/long-reads/ty-illtud.html
+- https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=BR011 (500): on en/long-reads/ty-illtud.html, en/long-reads/ty-illtud.html, en/long-reads/ty-illtud.html
 - https://canmore.org.uk/site/53078 (403): on en/people/nudd-hael.html, en/people/nudd-hael.html, cy/pobl/nudd-hael.html
 - https://cardiff.moderngov.co.uk/Data/Cabinet/20140129/Agenda/Saving%20the%20Coal%20Exchange%20%288.48M%29.pdf (403): on en/long-reads/industry.html, en/long-reads/industry.html, cy/erthyglau/industry.html
-- https://cardiffrugbymuseum.org/articles/1893-triple-crown-and-triumph-cardiff-game (Remote end closed connection without response): on en/people/gwyn-nicholls.html, en/people/gwyn-nicholls.html, en/people/gwyn-nicholls.html
 - https://casgliadywerin.cymru/content/penrhyn-lockout-1900-1903 (400): on cy/lleoedd/penrhyn-quarry.html, cy/lleoedd/penrhyn-quarry.html, cy/erthyglau/slate-roofing-the-world.html
 - https://casgliadywerin.cymru/content/rebecca-riots (400): on cy/erthyglau/protest.html, cy/erthyglau/protest.html, cy/erthyglau/protest.html
 - https://casgliadywerin.cymru/items/8022 (400): on cy/erthyglau/slate-roofing-the-world.html, cy/erthyglau/slate-roofing-the-world.html, cy/erthyglau/protest.html
@@ -1888,7 +332,6 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://catalog.hathitrust.org/Record/009009805 (403): on en/books-and-authors-industry.html, en/people/william-betham.html, en/people/william-betham.html
 - https://catalog.hathitrust.org/Record/100183712 (403): on en/long-reads/welsh-dictionaries.html, en/long-reads/welsh-dictionaries.html, cy/erthyglau/y-geiriaduron-cymraeg.html
 - https://catalog.hathitrust.org/Record/102969426 (403): on en/books-and-authors-britons.html, en/triads.html, en/books-and-authors-saints.html
-- https://cbhc.gov.uk/ (520): on cy/online-sources.html, cy/index.html
 - https://cdn.antiquestradegazette.com/print-edition/2020/november/2469/news/gold-stater-of-king-caratacus-sets-auction-record-for-a-british-iron-age-coin (403): on en/people/cynfelyn.html, en/people/cynfelyn.html, en/long-reads/coins.html
 - https://clasp.ell.ox.ac.uk/db-latest/apmo/entry/30.5 (502): on en/manuscripts.html, en/books/martianus.html, en/books/martianus.html
 - https://coedpoethcommunitycouncil.gov.wales/?p=2 (403): on en/towns/coedpoeth.html, en/towns/coedpoeth.html, en/towns/coedpoeth.html
@@ -1951,6 +394,7 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://coflein.gov.uk/en/site/100682/ (403): on en/towns/llanarthne.html, en/towns/llanarthne.html, en/towns/llanarthne.html
 - https://coflein.gov.uk/en/site/100866 (403): on en/places/bethlehem.html, en/places/bethlehem.html, en/places/bethlehem.html
 - https://coflein.gov.uk/en/site/101450 (403): on en/royal-palaces.html, en/royal-palaces.html, en/towns/newport-pembrokeshire.html
+- https://coflein.gov.uk/en/site/101802 (403): on en/places/craig-gwrtheyrn.html, en/places/craig-gwrtheyrn.html, en/places/craig-gwrtheyrn.html
 - https://coflein.gov.uk/en/site/101870/ (403): on en/towns/talley.html, en/towns/talley.html, en/towns/talley.html
 - https://coflein.gov.uk/en/site/103458 (403): on en/towns/carew.html, en/towns/carew.html, en/towns/nevern.html
 - https://coflein.gov.uk/en/site/103828 (403): on en/towns/llandovery.html, en/towns/llandovery.html, en/towns/llandovery.html
@@ -1975,6 +419,7 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://coflein.gov.uk/en/site/13509 (403): on en/towns/loughor.html, en/towns/loughor.html, cy/trefi/loughor.html
 - https://coflein.gov.uk/en/site/140540 (403): on en/people/a-g-edwards.html, en/people/a-g-edwards.html, en/people/john-trefor.html
 - https://coflein.gov.uk/en/site/14069/ (403): on en/towns/mountain-ash.html, en/towns/mountain-ash.html, cy/trefi/mountain-ash.html
+- https://coflein.gov.uk/en/site/141162 (403): on en/places/breiddin.html, en/places/breiddin.html, en/places/breiddin.html
 - https://coflein.gov.uk/en/site/145757 (403): on en/towns/chirk.html, en/towns/chirk.html, en/towns/chirk.html
 - https://coflein.gov.uk/en/site/15607 (403): on en/towns/holyhead.html, en/towns/holyhead.html, en/people/elfoddw.html
 - https://coflein.gov.uk/en/site/16305 (403): on en/towns/crickhowell.html, en/towns/crickhowell.html, en/people/henry-vaughan.html
@@ -2016,8 +461,10 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://coflein.gov.uk/en/site/266455/ (403): on en/places/plas-newydd-llangollen.html, en/places/plas-newydd-llangollen.html, en/places/plas-newydd-llangollen.html
 - https://coflein.gov.uk/en/site/268069 (403): on en/towns/newport-pembrokeshire.html, en/towns/newport-pembrokeshire.html, en/towns/newport-pembrokeshire.html
 - https://coflein.gov.uk/en/site/268142 (403): on en/towns/bodelwyddan.html, en/towns/bodelwyddan.html, cy/trefi/bodelwyddan.html
+- https://coflein.gov.uk/en/site/268157 (403): on en/places/twmbarlwm.html, en/places/twmbarlwm.html, en/places/twmbarlwm.html
 - https://coflein.gov.uk/en/site/268441 (403): on en/books-and-authors-online.html, en/online-sources.html, en/towns/llanwrtyd-wells.html
 - https://coflein.gov.uk/en/site/26957 (403): on en/places/chirk.html, en/places/chirk.html, en/places/chirk.html
+- https://coflein.gov.uk/en/site/270526 (403): on en/places/dinas-dinlle.html, en/places/dinas-dinlle.html, en/places/dinas-dinlle.html
 - https://coflein.gov.uk/en/site/270847/ (403): on en/events/llywelyn-marries-siwan.html, en/events/llywelyn-marries-siwan.html
 - https://coflein.gov.uk/en/site/271 (403): on en/towns/llanbadarn-fawr.html, en/towns/llanbadarn-fawr.html, en/saints/ceredigion.html
 - https://coflein.gov.uk/en/site/27130 (403): on en/places/erddig.html, en/places/erddig.html, en/places/erddig.html
@@ -2025,8 +472,9 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://coflein.gov.uk/en/site/27500 (403): on en/places/tymawr.html, en/places/tymawr.html, en/places/ty-mawr-standing-stone.html
 - https://coflein.gov.uk/en/site/27555 (403): on en/towns/ruthin.html, en/towns/ruthin.html, en/places/ruthin-castle.html
 - https://coflein.gov.uk/en/site/275659 (403): on en/places/nant-y-moch.html, en/places/nant-y-moch.html, en/places/nant-y-moch.html
-- https://coflein.gov.uk/en/site/275721 (403): on en/towns/aberdaron.html, en/towns/aberdaron.html, en/long-reads/stones.html
+- https://coflein.gov.uk/en/site/275721 (403): on en/towns/aberdaron.html, en/towns/aberdaron.html, en/towns/aberdaron.html
 - https://coflein.gov.uk/en/site/275773 (403): on en/places/offasdyke.html, en/places/offasdyke.html, en/places/offasdyke.html
+- https://coflein.gov.uk/en/site/275798 (403): on en/long-reads/minera-lead-mountain.html, en/long-reads/minera-lead-mountain.html, en/long-reads/minera-lead-mountain.html
 - https://coflein.gov.uk/en/site/275868 (403): on en/people/richard-crawshay.html, en/people/richard-crawshay.html, en/places/cyfarthfa-castle.html
 - https://coflein.gov.uk/en/site/276300 (403): on en/long-reads/dolgarrog-1925.html, en/long-reads/dolgarrog-1925.html, en/long-reads/dolgarrog-1925.html
 - https://coflein.gov.uk/en/site/27760/ (403): on en/places/plas-newydd-llangollen.html, en/places/plas-newydd-llangollen.html, en/places/plas-newydd-llangollen.html
@@ -2052,6 +500,7 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://coflein.gov.uk/en/site/30097/ (403): on en/towns/milford-haven.html, en/towns/milford-haven.html, cy/trefi/milford-haven.html
 - https://coflein.gov.uk/en/site/301057/ (403): on en/places/penygwryd.html, en/places/penygwryd.html, en/places/penygwryd.html
 - https://coflein.gov.uk/en/site/301165 (403): on en/towns/clydach.html, en/towns/clydach.html, en/towns/clydach.html
+- https://coflein.gov.uk/en/site/301242 (403): on en/places/pen-dinas.html, en/places/pen-dinas.html, en/places/pen-dinas.html
 - https://coflein.gov.uk/en/site/301314 (403): on en/royal-palaces.html, en/royal-palaces.html, en/towns/dinas-powys.html
 - https://coflein.gov.uk/en/site/301348 (403): on en/people/patrick.html, en/people/patrick.html, en/long-reads/wales-against-rome.html
 - https://coflein.gov.uk/en/site/301355/ (403): on en/royal-palaces.html, en/royal-palaces.html, cy/royal-palaces.html
@@ -2075,15 +524,23 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://coflein.gov.uk/en/site/303046 (403): on en/towns/dolwyddelan.html, en/towns/dolwyddelan.html, en/towns/dolwyddelan.html
 - https://coflein.gov.uk/en/site/303129 (403): on en/towns/conwy.html, en/towns/conwy.html, en/places/conwy.html
 - https://coflein.gov.uk/en/site/303453 (403): on en/people/ieuan-gwas-padrig.html, en/people/ieuan-gwas-padrig.html, en/long-reads/hillforts.html
+- https://coflein.gov.uk/en/site/303515 (403): on en/places/pen-y-corddyn.html, en/places/pen-y-corddyn.html, en/places/pen-y-corddyn.html
 - https://coflein.gov.uk/en/site/303530 (403): on en/towns/llanddewi-brefi.html, en/towns/llanddewi-brefi.html, en/towns/llanddewi-brefi.html
 - https://coflein.gov.uk/en/site/303607/ (403): on en/people/taliesin.html, en/people/taliesin.html, en/events/taliesin-sings-for-urien.html
 - https://coflein.gov.uk/en/site/303679/ (403): on en/places/machynlleth.html, en/places/machynlleth.html, en/events/victory-at-hyddgen.html
 - https://coflein.gov.uk/en/site/303957 (403): on en/towns/carmarthen.html, en/towns/carmarthen.html, en/places/moridunum.html
+- https://coflein.gov.uk/en/site/304144/ (403): on en/places/gwal-y-filiast-llanglydwen.html, en/places/gwal-y-filiast-llanglydwen.html, en/places/gwal-y-filiast-llanglydwen.html
+- https://coflein.gov.uk/en/site/304270/ (403): on en/places/gwal-y-filiast-llanglydwen.html, en/places/gwal-y-filiast-llanglydwen.html, en/places/gwal-y-filiast-llanglydwen.html
 - https://coflein.gov.uk/en/site/304281/ (403): on en/places/penrhosfeilw-standing-stones.html, en/places/penrhosfeilw-standing-stones.html, en/places/penrhosfeilw-standing-stones.html
+- https://coflein.gov.uk/en/site/304344/ (403): on en/places/cerrig-y-gof-newport.html, en/places/cerrig-y-gof-newport.html, en/places/cerrig-y-gof-newport.html
 - https://coflein.gov.uk/en/site/304392 (403): on en/places/nanhyfer.html, en/places/nanhyfer.html, en/places/nanhyfer.html
 - https://coflein.gov.uk/en/site/305014 (403): on en/long-reads/epynt-inns.html, en/long-reads/epynt-inns.html, en/long-reads/epynt-inns.html
 - https://coflein.gov.uk/en/site/305020 (403): on en/long-reads/llanafan-fawr.html, en/long-reads/llanafan-fawr.html, en/long-reads/llanafan-fawr.html
 - https://coflein.gov.uk/en/site/305038 (403): on en/towns/llangammarch-wells.html, en/towns/llangammarch-wells.html, en/towns/llangammarch-wells.html
+- https://coflein.gov.uk/en/site/305197/ (403): on en/places/carn-wnda-llanwnda.html, en/places/carn-wnda-llanwnda.html, en/places/carn-wnda-llanwnda.html
+- https://coflein.gov.uk/en/site/305375/ (403): on en/places/coetan-arthur-st-davids-head.html, en/places/coetan-arthur-st-davids-head.html, en/places/coetan-arthur-st-davids-head.html
+- https://coflein.gov.uk/en/site/305392/ (403): on en/places/carn-llidi-burial-chambers.html, en/places/carn-llidi-burial-chambers.html, en/places/carn-llidi-burial-chambers.html
+- https://coflein.gov.uk/en/site/305436/ (403): on en/places/kings-quoit-manorbier.html, en/places/kings-quoit-manorbier.html, en/places/kings-quoit-manorbier.html
 - https://coflein.gov.uk/en/site/305611 (403): on en/people/helena.html, en/people/helena.html, cy/pobl/helena.html
 - https://coflein.gov.uk/en/site/305925 (403): on en/people/meic-stephens.html, en/people/meic-stephens.html, en/places/cofiwch-dryweryn.html
 - https://coflein.gov.uk/en/site/306 (403): on en/towns/st-davids.html, en/towns/st-davids.html, en/towns/st-davids.html
@@ -2092,9 +549,12 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://coflein.gov.uk/en/site/306352/ (403): on en/people/catrin-glyndwr.html, en/people/catrin-glyndwr.html, en/people/owain-glyndwr.html
 - https://coflein.gov.uk/en/site/306405 (403): on en/places/hen-domen.html, en/places/hen-domen.html, en/places/hen-domen.html
 - https://coflein.gov.uk/en/site/306480 (403): on en/towns/trellech.html, en/towns/trellech.html, en/towns/trellech.html
+- https://coflein.gov.uk/en/site/306714 (403): on en/long-reads/ffynnon-fair-cefn.html, en/long-reads/ffynnon-fair-cefn.html, cy/erthyglau/ffynnon-fair-cefn-meiriadog.html
 - https://coflein.gov.uk/en/site/306722 (403): on en/towns/prestatyn.html, en/towns/prestatyn.html, en/towns/prestatyn.html
 - https://coflein.gov.uk/en/site/306778 (403): on en/royal-palaces.html, en/royal-palaces.html, en/towns/meifod.html
 - https://coflein.gov.uk/en/site/306829 (403): on en/places/glyndyfrdwy.html, en/places/glyndyfrdwy.html, en/places/glyndyfrdwy.html
+- https://coflein.gov.uk/en/site/306898 (403): on en/places/penycloddiau.html, en/places/penycloddiau.html, en/places/penycloddiau.html
+- https://coflein.gov.uk/en/site/306899 (403): on en/places/moel-arthur.html, en/places/moel-arthur.html, en/places/moel-arthur.html
 - https://coflein.gov.uk/en/site/306904/ (403): on en/llys-rhosyr.html, en/llys-rhosyr.html, en/llys-rhosyr.html
 - https://coflein.gov.uk/en/site/306997/ (403): on en/towns/guilsfield.html, en/towns/guilsfield.html, en/towns/guilsfield.html
 - https://coflein.gov.uk/en/site/306999 (403): on en/royal-palaces.html, en/royal-palaces.html, en/people/iolo-goch.html
@@ -2107,8 +567,11 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://coflein.gov.uk/en/site/307223/ (403): on en/places/drumau.html, en/places/drumau.html, en/places/drumau.html
 - https://coflein.gov.uk/en/site/307474 (403): on en/people/julius-and-aaron.html, en/people/julius-and-aaron.html, en/events/julius-and-aaron.html
 - https://coflein.gov.uk/en/site/307634/ (403): on en/places/llanbedr-mynydd.html, en/places/llanbedr-mynydd.html, en/places/llanbedr-mynydd.html
+- https://coflein.gov.uk/en/site/307848 (403): on en/places/twmbarlwm.html, en/places/twmbarlwm.html, en/places/twmbarlwm.html
+- https://coflein.gov.uk/en/site/307849 (403): on en/places/twmbarlwm.html, en/places/twmbarlwm.html, cy/lleoedd/twmbarlwm.html
 - https://coflein.gov.uk/en/site/307960 (403): on en/places/llanmelin.html, en/places/llanmelin.html, en/places/llanmelin.html
 - https://coflein.gov.uk/en/site/308078 (403): on en/royal-palaces.html, en/royal-palaces.html, en/towns/holyhead.html
+- https://coflein.gov.uk/en/site/308285 (403): on en/places/sudbrook.html, en/places/sudbrook.html, en/places/sudbrook.html
 - https://coflein.gov.uk/en/site/309039 (403): on en/towns/fishguard.html, en/towns/fishguard.html, en/towns/goodwick.html
 - https://coflein.gov.uk/en/site/309171 (403): on en/royal-palaces.html, en/royal-palaces.html, en/royal-palaces.html
 - https://coflein.gov.uk/en/site/309366 (403): on en/ages/ancient.html, en/ages/ancient.html, en/ages/ancient.html
@@ -2126,6 +589,7 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://coflein.gov.uk/en/site/32405 (403): on en/towns/trellech.html, en/towns/trellech.html, en/places/harolds-stones-trellech.html
 - https://coflein.gov.uk/en/site/32562 (403): on en/towns/builth-wells.html, en/towns/builth-wells.html, en/towns/builth-wells.html
 - https://coflein.gov.uk/en/site/32562/ (403): on en/towns/llangammarch-wells.html, en/towns/llangammarch-wells.html, en/towns/llangammarch-wells.html
+- https://coflein.gov.uk/en/site/32637 (403): on en/places/pen-dinas.html, en/places/pen-dinas.html, en/places/pen-dinas.html
 - https://coflein.gov.uk/en/site/32811 (403): on en/towns/nelson.html, en/towns/nelson.html, en/towns/nelson.html
 - https://coflein.gov.uk/en/site/32845/ (403): on en/places/national-war-memorial-cardiff.html, en/places/national-war-memorial-cardiff.html, en/places/national-war-memorial-cardiff.html
 - https://coflein.gov.uk/en/site/32986 (403): on en/towns/aberffraw.html, en/towns/aberffraw.html, en/towns/aberffraw.html
@@ -2145,58 +609,61 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://coflein.gov.uk/en/site/33068 (403): on en/events/tinopolis.html, en/events/tinopolis.html, en/events/tinopolis.html
 - https://coflein.gov.uk/en/site/33125/ (403): on en/towns/cowbridge.html, en/towns/cowbridge.html, en/towns/cowbridge.html
 - https://coflein.gov.uk/en/site/33126 (403): on en/places/lavernock.html, en/places/lavernock.html, en/places/lavernock.html
-- https://coflein.gov.uk/en/site/33130/ (403): on en/towns/aberdare.html, en/towns/aberdare.html, en/towns/aberdare.html
-- https://coflein.gov.uk/en/site/33136 (403): on en/places/merthyr.html, en/events/iron-at-merthyr.html, en/events/the-merthyr-rising.html
-- https://coflein.gov.uk/en/site/33166 (403): on en/events/the-council-of-the-silures.html, en/events/caerwent-town-of-the-silures.html, cy/digwyddiadau/the-council-of-the-silures.html
-- https://coflein.gov.uk/en/site/33177 (403): on en/towns/trellech.html, en/towns/trellech.html, en/towns/trellech.html
-- https://coflein.gov.uk/en/site/33185/ (403): on en/dams-and-reservoirs.html, en/dams-and-reservoirs.html, en/books-and-authors-online.html
-- https://coflein.gov.uk/en/site/33188 (403): on en/books-and-authors-online.html, en/online-sources.html, en/towns/abermule.html
-- https://coflein.gov.uk/en/site/33204 (403): on en/events/pembroke-dock.html, cy/digwyddiadau/pembroke-dock.html
-- https://coflein.gov.uk/en/site/33298 (403): on en/people/phil-bennett.html, en/people/phil-bennett.html, en/people/phil-bennett.html
-- https://coflein.gov.uk/en/site/33600/details/llanreath-oil-fuel-depot-pembroke-dock (403): on en/books-and-authors-online.html, en/online-sources.html, en/towns/pembroke-dock.html
-- https://coflein.gov.uk/en/site/33679 (403): on en/towns/coedpoeth.html, en/towns/coedpoeth.html, en/towns/coedpoeth.html
-- https://coflein.gov.uk/en/site/33752/ (403): on en/people/jonathan-roose.html, en/people/jonathan-roose.html, en/people/jonathan-roose.html
-- https://coflein.gov.uk/en/site/34051/ (403): on en/places/bersham-ironworks.html, en/places/bersham-ironworks.html, en/places/bersham-ironworks.html
-- https://coflein.gov.uk/en/site/34085 (403): on en/people/john-guest.html, en/people/john-guest.html, en/people/john-guest.html
-- https://coflein.gov.uk/en/site/34094 (403): on en/towns/swansea.html, en/towns/swansea.html, en/places/waterfront-museum.html
-- https://coflein.gov.uk/en/site/34094/ (403): on en/long-reads/copper-kingdom.html, en/long-reads/copper-kingdom.html, en/events/copperopolis.html
-- https://coflein.gov.uk/en/site/34159 (403): on en/towns/llandudno.html, en/towns/llandudno.html, en/people/billy-hughes.html
-- https://coflein.gov.uk/en/site/34232 (403): on en/towns/rhyl.html, en/towns/rhyl.html, en/towns/rhyl.html
-- https://coflein.gov.uk/en/site/34237 (403): on en/towns/briton-ferry.html, en/towns/briton-ferry.html, en/towns/briton-ferry.html
-- https://coflein.gov.uk/en/site/34240/ (403): on en/events/cardiffs-first-dock.html, en/events/cardiffs-first-dock.html, cy/digwyddiadau/cardiffs-first-dock.html
-- https://coflein.gov.uk/en/site/34242/ (403): on en/events/cardiffs-first-dock.html, en/events/cardiffs-first-dock.html, en/events/the-first-million-pound-cheque.html
-- https://coflein.gov.uk/en/site/34257/ (403): on en/towns/cardiff.html, en/towns/cardiff.html, en/people/shirley-bassey.html
-- https://coflein.gov.uk/en/site/34268 (403): on en/towns/mumbles.html, en/towns/mumbles.html, en/towns/mumbles.html
-- https://coflein.gov.uk/en/site/34279/ (403): on en/events/cardiffs-first-dock.html, en/events/cardiffs-first-dock.html, en/events/the-first-million-pound-cheque.html
-- https://coflein.gov.uk/en/site/34376 (403): on en/towns/clydach.html, en/towns/clydach.html, en/towns/clydach.html
-- https://coflein.gov.uk/en/site/34410 (403): on en/places/pontcysyllte.html, en/places/pontcysyllte.html, en/places/pontcysyllte.html
-- https://coflein.gov.uk/en/site/34425 (403): on en/towns/pontypridd.html, en/towns/pontypridd.html, en/towns/pontypridd.html
-- https://coflein.gov.uk/en/site/34609/ (403): on en/towns/milford-haven.html, en/towns/milford-haven.html, en/towns/milford-haven.html
-- https://coflein.gov.uk/en/site/34611/ (403): on en/towns/saundersfoot.html, en/towns/saundersfoot.html, en/towns/saundersfoot.html
-- https://coflein.gov.uk/en/site/34614 (403): on en/towns/llanfairpwllgwyngyll.html, en/towns/llanfairpwllgwyngyll.html, en/towns/llanfairpwllgwyngyll.html
-- https://coflein.gov.uk/en/site/34627 (403): on en/books-and-authors-online.html, en/online-sources.html, en/long-reads/brecon-forest-tramroad.html
-- https://coflein.gov.uk/en/site/34660 (403): on en/towns/blaenau-ffestiniog.html, en/towns/blaenau-ffestiniog.html, en/towns/blaenau-ffestiniog.html
-- https://coflein.gov.uk/en/site/34727 (403): on en/towns/llanybydder.html, en/towns/llanybydder.html, en/towns/llanybydder.html
-- https://coflein.gov.uk/en/site/34728 (403): on en/towns/gorseinon.html, en/towns/gorseinon.html, en/towns/loughor.html
-- https://coflein.gov.uk/en/site/34786 (403): on en/places/merthyr.html, en/places/merthyr.html, cy/lleoedd/merthyr.html
-- https://coflein.gov.uk/en/site/34832 (403): on en/towns/mumbles.html, en/towns/mumbles.html, en/towns/mumbles.html
-- https://coflein.gov.uk/en/site/34861 (403): on en/towns/pontypridd.html, en/towns/pontypridd.html, en/people/john-guest.html
-- https://coflein.gov.uk/en/site/34876 (403): on en/events/the-taff-vale-railway.html, en/events/the-taff-vale-railway.html, en/events/the-taff-vale-railway.html
-- https://coflein.gov.uk/en/site/34918 (403): on en/towns/barmouth.html, en/towns/barmouth.html, en/towns/barmouth.html
-- https://coflein.gov.uk/en/site/34946 (403): on en/towns/tywyn.html, en/towns/tywyn.html, en/towns/tywyn.html
-- https://coflein.gov.uk/en/site/34959 (403): on en/towns/crumlin.html, en/towns/crumlin.html, en/towns/crumlin.html
-- https://coflein.gov.uk/en/site/35649 (403): on en/places/basingwerk.html, cy/lleoedd/basingwerk.html
-- https://coflein.gov.uk/en/site/35721/ (403): on en/towns/overton-on-dee.html, en/towns/overton-on-dee.html, en/towns/overton-on-dee.html
+- https://coflein.gov.uk/en/site/33130/ (429): on en/towns/aberdare.html, en/towns/aberdare.html, en/towns/aberdare.html
+- https://coflein.gov.uk/en/site/33136 (429): on en/places/merthyr.html, en/events/iron-at-merthyr.html, en/events/the-merthyr-rising.html
+- https://coflein.gov.uk/en/site/33166 (429): on en/events/the-council-of-the-silures.html, en/events/caerwent-town-of-the-silures.html, cy/digwyddiadau/the-council-of-the-silures.html
+- https://coflein.gov.uk/en/site/33177 (429): on en/towns/trellech.html, en/towns/trellech.html, en/towns/trellech.html
+- https://coflein.gov.uk/en/site/33185/ (429): on en/dams-and-reservoirs.html, en/dams-and-reservoirs.html, en/books-and-authors-online.html
+- https://coflein.gov.uk/en/site/33188 (429): on en/books-and-authors-online.html, en/online-sources.html, en/towns/abermule.html
+- https://coflein.gov.uk/en/site/33204 (429): on en/events/pembroke-dock.html, cy/digwyddiadau/pembroke-dock.html
+- https://coflein.gov.uk/en/site/33298 (429): on en/people/phil-bennett.html, en/people/phil-bennett.html, en/people/phil-bennett.html
+- https://coflein.gov.uk/en/site/33600/details/llanreath-oil-fuel-depot-pembroke-dock (429): on en/books-and-authors-online.html, en/online-sources.html, en/towns/pembroke-dock.html
+- https://coflein.gov.uk/en/site/33679 (429): on en/towns/coedpoeth.html, en/towns/coedpoeth.html, en/towns/coedpoeth.html
+- https://coflein.gov.uk/en/site/33752/ (429): on en/people/jonathan-roose.html, en/people/jonathan-roose.html, en/people/jonathan-roose.html
+- https://coflein.gov.uk/en/site/33932 (429): on en/books-and-authors-online.html, en/online-sources.html, en/long-reads/minera-lead-mountain.html
+- https://coflein.gov.uk/en/site/34051/ (429): on en/places/bersham-ironworks.html, en/places/bersham-ironworks.html, en/places/bersham-ironworks.html
+- https://coflein.gov.uk/en/site/34085 (429): on en/people/john-guest.html, en/people/john-guest.html, en/people/john-guest.html
+- https://coflein.gov.uk/en/site/34094 (429): on en/towns/swansea.html, en/towns/swansea.html, en/places/waterfront-museum.html
+- https://coflein.gov.uk/en/site/34094/ (429): on en/long-reads/copper-kingdom.html, en/long-reads/copper-kingdom.html, en/events/copperopolis.html
+- https://coflein.gov.uk/en/site/34159 (429): on en/towns/llandudno.html, en/towns/llandudno.html, en/people/billy-hughes.html
+- https://coflein.gov.uk/en/site/34232 (429): on en/towns/rhyl.html, en/towns/rhyl.html, en/towns/rhyl.html
+- https://coflein.gov.uk/en/site/34237 (429): on en/towns/briton-ferry.html, en/towns/briton-ferry.html, en/towns/briton-ferry.html
+- https://coflein.gov.uk/en/site/34240/ (429): on en/places/cardiff-bay-barrage.html, en/places/cardiff-bay-barrage.html, en/events/cardiffs-first-dock.html
+- https://coflein.gov.uk/en/site/34242/ (429): on en/places/cardiff-bay-barrage.html, en/places/cardiff-bay-barrage.html, en/places/cardiff-bay-barrage.html
+- https://coflein.gov.uk/en/site/34257/ (429): on en/towns/cardiff.html, en/towns/cardiff.html, en/people/shirley-bassey.html
+- https://coflein.gov.uk/en/site/34268 (429): on en/towns/mumbles.html, en/towns/mumbles.html, en/towns/mumbles.html
+- https://coflein.gov.uk/en/site/34279/ (429): on en/events/cardiffs-first-dock.html, en/events/cardiffs-first-dock.html, en/events/the-first-million-pound-cheque.html
+- https://coflein.gov.uk/en/site/34376 (429): on en/towns/clydach.html, en/towns/clydach.html, en/towns/clydach.html
+- https://coflein.gov.uk/en/site/34410 (429): on en/places/pontcysyllte.html, en/places/pontcysyllte.html, en/places/pontcysyllte.html
+- https://coflein.gov.uk/en/site/34425 (429): on en/towns/pontypridd.html, en/towns/pontypridd.html, en/towns/pontypridd.html
+- https://coflein.gov.uk/en/site/34609/ (429): on en/towns/milford-haven.html, en/towns/milford-haven.html, en/towns/milford-haven.html
+- https://coflein.gov.uk/en/site/34611/ (429): on en/towns/saundersfoot.html, en/towns/saundersfoot.html, en/towns/saundersfoot.html
+- https://coflein.gov.uk/en/site/34614 (429): on en/towns/llanfairpwllgwyngyll.html, en/towns/llanfairpwllgwyngyll.html, en/towns/llanfairpwllgwyngyll.html
+- https://coflein.gov.uk/en/site/34627 (429): on en/books-and-authors-online.html, en/online-sources.html, en/long-reads/brecon-forest-tramroad.html
+- https://coflein.gov.uk/en/site/34660 (429): on en/towns/blaenau-ffestiniog.html, en/towns/blaenau-ffestiniog.html, en/towns/blaenau-ffestiniog.html
+- https://coflein.gov.uk/en/site/34727 (429): on en/towns/llanybydder.html, en/towns/llanybydder.html, en/towns/llanybydder.html
+- https://coflein.gov.uk/en/site/34728 (429): on en/towns/gorseinon.html, en/towns/gorseinon.html, en/towns/loughor.html
+- https://coflein.gov.uk/en/site/34786 (429): on en/places/merthyr.html, en/places/merthyr.html, cy/lleoedd/merthyr.html
+- https://coflein.gov.uk/en/site/34832 (429): on en/towns/mumbles.html, en/towns/mumbles.html, en/towns/mumbles.html
+- https://coflein.gov.uk/en/site/34861 (429): on en/towns/pontypridd.html, en/towns/pontypridd.html, en/people/john-guest.html
+- https://coflein.gov.uk/en/site/34876 (429): on en/events/the-taff-vale-railway.html, en/events/the-taff-vale-railway.html, en/events/the-taff-vale-railway.html
+- https://coflein.gov.uk/en/site/34918 (429): on en/towns/barmouth.html, en/towns/barmouth.html, en/towns/barmouth.html
+- https://coflein.gov.uk/en/site/34946 (429): on en/towns/tywyn.html, en/towns/tywyn.html, en/towns/tywyn.html
+- https://coflein.gov.uk/en/site/34959 (429): on en/towns/crumlin.html, en/towns/crumlin.html, en/towns/crumlin.html
+- https://coflein.gov.uk/en/site/35649 (429): on en/places/basingwerk.html, cy/lleoedd/basingwerk.html
+- https://coflein.gov.uk/en/site/35721/ (429): on en/towns/overton-on-dee.html, en/towns/overton-on-dee.html, en/towns/overton-on-dee.html
 - https://coflein.gov.uk/en/site/35791 (429): on en/people/thomas-pennant.html, en/people/thomas-pennant.html, cy/pobl/thomas-pennant.html
 - https://coflein.gov.uk/en/site/359 (429): on en/towns/tintern.html, en/towns/tintern.html, en/places/tintern.html
 - https://coflein.gov.uk/en/site/359/ (429): on en/towns/tintern.html, en/towns/tintern.html, en/towns/tintern.html
 - https://coflein.gov.uk/en/site/36160/ (429): on en/long-reads/gentry-houses.html, en/long-reads/gentry-houses.html, en/long-reads/gentry-houses.html
 - https://coflein.gov.uk/en/site/36702 (429): on en/people/terry-matthews.html, en/people/terry-matthews.html, en/people/terry-matthews.html
 - https://coflein.gov.uk/en/site/37514/ (429): on en/towns/port-eynon.html, en/towns/port-eynon.html, cy/trefi/port-eynon.html
+- https://coflein.gov.uk/en/site/400392 (429): on en/long-reads/saints-bells.html, en/long-reads/saints-bells.html, cy/erthyglau/clychau-r-saint.html
 - https://coflein.gov.uk/en/site/400455 (429): on en/towns/llanfyllin.html, en/towns/llanfyllin.html, en/towns/llanfyllin.html
 - https://coflein.gov.uk/en/site/400479 (429): on en/long-reads/leys.html, en/long-reads/leys.html, cy/erthyglau/leys.html
 - https://coflein.gov.uk/en/site/401098/ (429): on en/places/carn-menyn-bluestones.html, en/places/carn-menyn-bluestones.html, en/places/carn-menyn-bluestones.html
 - https://coflein.gov.uk/en/site/401126 (429): on en/towns/aberffraw.html, en/towns/aberffraw.html, en/places/din-dryfol-chambered-tomb.html
+- https://coflein.gov.uk/en/site/401157 (429): on en/places/garn-boduan.html, en/places/garn-boduan.html, cy/lleoedd/garn-boduan.html
 - https://coflein.gov.uk/en/site/401385 (429): on en/towns/porthmadog.html, en/towns/porthmadog.html, en/towns/porthmadog.html
 - https://coflein.gov.uk/en/site/401672/ (429): on en/places/carn-menyn-bluestones.html, en/places/carn-menyn-bluestones.html, en/places/carn-menyn-bluestones.html
 - https://coflein.gov.uk/en/site/401811 (429): on en/people/tudwal.html, en/people/tudwal.html, cy/pobl/tudwal.html
@@ -2242,6 +709,7 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://coflein.gov.uk/en/site/40566/ (429): on en/places/nant-gwrtheyrn.html, en/places/nant-gwrtheyrn.html, en/places/nant-gwrtheyrn.html
 - https://coflein.gov.uk/en/site/406088 (429): on en/people/cadwallon-lawhir.html, en/people/cadwallon-lawhir.html
 - https://coflein.gov.uk/en/site/406576 (429): on en/long-reads/brecon-forest-tramroad.html, en/long-reads/brecon-forest-tramroad.html, en/long-reads/brecon-forest-tramroad.html
+- https://coflein.gov.uk/en/site/407068 (429): on en/places/braich-y-dinas.html, en/places/braich-y-dinas.html, en/places/braich-y-dinas.html
 - https://coflein.gov.uk/en/site/407377 (429): on en/towns/guilsfield.html, en/towns/guilsfield.html, en/towns/guilsfield.html
 - https://coflein.gov.uk/en/site/407803/ (429): on en/towns/gresford.html, en/towns/gresford.html, en/towns/gresford.html
 - https://coflein.gov.uk/en/site/408816/ (429): on en/towns/port-eynon.html, en/towns/port-eynon.html, cy/trefi/port-eynon.html
@@ -2274,6 +742,7 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://coflein.gov.uk/en/site/420753 (429): on en/towns/llanfairpwllgwyngyll.html, en/towns/llanfairpwllgwyngyll.html, en/towns/llanfairpwllgwyngyll.html
 - https://coflein.gov.uk/en/site/421092 (429): on en/towns/six-bells.html, en/towns/six-bells.html, cy/trefi/six-bells.html
 - https://coflein.gov.uk/en/site/423393 (429): on en/legends/cadair.html, en/legends/cadair.html, cy/chwedlau/cadair.html
+- https://coflein.gov.uk/en/site/423575 (429): on en/places/st-dogmaels-abbey.html, en/places/st-dogmaels-abbey.html, en/places/st-dogmaels-abbey.html
 - https://coflein.gov.uk/en/site/423824 (429): on en/towns/coedpoeth.html, en/towns/coedpoeth.html, en/towns/coedpoeth.html
 - https://coflein.gov.uk/en/site/424471/ (429): on en/long-reads/cottages.html, en/long-reads/cottages.html
 - https://coflein.gov.uk/en/site/424550 (429): on en/places/castellhenllys.html, en/places/castellhenllys.html, cy/lleoedd/castellhenllys.html
@@ -2283,11 +752,14 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://coflein.gov.uk/en/site/43064 (429): on en/towns/valley.html, en/towns/valley.html, en/towns/valley.html
 - https://coflein.gov.uk/en/site/43699 (429): on en/towns/aberdaron.html, en/towns/aberdaron.html, en/towns/clynnog-fawr.html
 - https://coflein.gov.uk/en/site/43727 (429): on en/people/elfoddw.html, en/people/elfoddw.html, en/people/deiniol.html
+- https://coflein.gov.uk/en/site/43745 (429): on en/long-reads/saints-bells.html, en/long-reads/saints-bells.html, cy/erthyglau/clychau-r-saint.html
 - https://coflein.gov.uk/en/site/43784/ (429): on en/towns/y-felinheli.html, en/towns/y-felinheli.html, cy/trefi/y-felinheli.html
 - https://coflein.gov.uk/en/site/45109/ (429): on en/long-reads/hall-houses.html, en/long-reads/hall-houses.html, en/long-reads/hall-houses.html
 - https://coflein.gov.uk/en/site/462 (429): on en/towns/whitland.html, en/towns/whitland.html, en/towns/whitland.html
+- https://coflein.gov.uk/en/site/500532 (429): on en/places/penycloddiau.html, en/places/penycloddiau.html, en/places/penycloddiau.html
 - https://coflein.gov.uk/en/site/527 (429): on en/places/penmon.html, en/places/penmon.html, en/places/penmon.html
 - https://coflein.gov.uk/en/site/54623 (429): on en/long-reads/nantyglo-round-towers.html, en/long-reads/nantyglo-round-towers.html, en/long-reads/nantyglo-round-towers.html
+- https://coflein.gov.uk/en/site/56668 (429): on en/places/braich-y-dinas.html, en/places/braich-y-dinas.html, en/places/braich-y-dinas.html
 - https://coflein.gov.uk/en/site/57658 (429): on en/people/aelhaearn.html, en/people/aelhaearn.html, en/people/ceredig-ap-gwallog.html
 - https://coflein.gov.uk/en/site/582 (429): on en/towns/pembroke.html, en/towns/pembroke.html, en/towns/pembroke.html
 - https://coflein.gov.uk/en/site/6068 (429): on en/towns/llangammarch-wells.html, en/towns/llangammarch-wells.html, en/long-reads/drovers-roads.html
@@ -2296,12 +768,16 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://coflein.gov.uk/en/site/6639 (429): on en/towns/ammanford.html, en/towns/ammanford.html, en/towns/ammanford.html
 - https://coflein.gov.uk/en/site/6645 (429): on en/towns/ammanford.html, en/towns/ammanford.html, en/towns/ammanford.html
 - https://coflein.gov.uk/en/site/702/ (429): on en/towns/pwllheli.html, en/towns/pwllheli.html, en/towns/pwllheli.html
+- https://coflein.gov.uk/en/site/703001 (429): on en/places/dinas-dinlle.html, en/places/dinas-dinlle.html, en/places/dinas-dinlle.html
+- https://coflein.gov.uk/en/site/703005 (429): on en/places/dinas-dinlle.html, en/places/dinas-dinlle.html, en/places/dinas-dinlle.html
+- https://coflein.gov.uk/en/site/703006 (429): on en/places/dinas-dinlle.html, en/places/dinas-dinlle.html, cy/lleoedd/dinas-dinlle.html
 - https://coflein.gov.uk/en/site/704005 (429): on en/towns/barry.html, en/towns/barry.html, en/events/barry-docks-open.html
 - https://coflein.gov.uk/en/site/7229 (429): on en/long-reads/soar-y-mynydd.html, en/long-reads/soar-y-mynydd.html, en/long-reads/soar-y-mynydd.html
 - https://coflein.gov.uk/en/site/7474 (429): on en/towns/coedpoeth.html, en/towns/coedpoeth.html, cy/trefi/coedpoeth.html
 - https://coflein.gov.uk/en/site/7484 (429): on en/towns/coedpoeth.html, en/towns/coedpoeth.html, cy/trefi/coedpoeth.html
 - https://coflein.gov.uk/en/site/760 (429): on en/long-reads/llanwrtyd-wells.html, en/long-reads/llanwrtyd-wells.html, cy/erthyglau/llanwrtyd-wells.html
 - https://coflein.gov.uk/en/site/7866/ (429): on en/towns/rhosllannerchrugog.html, en/towns/rhosllannerchrugog.html, en/towns/rhosllannerchrugog.html
+- https://coflein.gov.uk/en/site/800086 (429): on en/places/dinas-dinlle.html, en/places/dinas-dinlle.html, en/places/dinas-dinlle.html
 - https://coflein.gov.uk/en/site/81056/ (429): on en/books-and-authors-online.html, en/online-sources.html, en/long-reads/hall-houses.html
 - https://coflein.gov.uk/en/site/81107/ (429): on en/towns/st-fagans.html, en/towns/st-fagans.html, en/places/penarth-fawr.html
 - https://coflein.gov.uk/en/site/8238/ (429): on en/long-reads/chapels.html, en/long-reads/chapels.html
@@ -2328,10 +804,12 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://coflein.gov.uk/en/site/92025 (429): on en/towns/builth-wells.html, en/towns/builth-wells.html, en/places/builth-castle.html
 - https://coflein.gov.uk/en/site/92032 (429): on en/people/elined.html, en/people/elined.html, en/people/elined.html
 - https://coflein.gov.uk/en/site/92191 (429): on en/long-reads/ty-illtud.html, en/long-reads/ty-illtud.html, en/ages/ancient.html
+- https://coflein.gov.uk/en/site/92236 (429): on en/places/pen-dinas.html, en/places/pen-dinas.html, en/places/pen-dinas.html
 - https://coflein.gov.uk/en/site/92236/ (429): on en/towns/aberystwyth.html, en/towns/aberystwyth.html, en/towns/aberystwyth.html
 - https://coflein.gov.uk/en/site/92314 (429): on en/towns/cardigan.html, en/towns/cardigan.html, en/places/cardigan.html
-- https://coflein.gov.uk/en/site/92480 (429): on en/towns/montgomery.html, en/towns/montgomery.html, en/places/montgomery-castle.html
+- https://coflein.gov.uk/en/site/92480 (429): on en/towns/montgomery.html, en/towns/montgomery.html, en/places/ffridd-faldwyn.html
 - https://coflein.gov.uk/en/site/92482 (429): on en/places/montgomery-castle.html, cy/lleoedd/montgomery-castle.html
+- https://coflein.gov.uk/en/site/92487 (429): on en/places/llanymynech-hill.html, en/places/llanymynech-hill.html, en/places/llanymynech-hill.html
 - https://coflein.gov.uk/en/site/92709 (429): on en/towns/carew.html, en/towns/carew.html, en/places/carewcross.html
 - https://coflein.gov.uk/en/site/92750 (429): on en/places/talley.html, en/places/talley.html, en/places/talley.html
 - https://coflein.gov.uk/en/site/92750/ (429): on en/towns/talley.html, en/towns/talley.html, en/towns/talley.html
@@ -2345,6 +823,7 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://coflein.gov.uk/en/site/93387 (429): on en/towns/raglan.html, en/towns/raglan.html, en/towns/raglan.html
 - https://coflein.gov.uk/en/site/93470 (429): on en/events/a-fortress-at-usk.html, cy/digwyddiadau/a-fortress-at-usk.html
 - https://coflein.gov.uk/en/site/93473 (429): on en/places/monmouth-castle.html, cy/lleoedd/monmouth-castle.html
+- https://coflein.gov.uk/en/site/93509/ (429): on en/places/cefnamwlch-coetan-arthur.html, en/places/cefnamwlch-coetan-arthur.html, en/places/cefnamwlch-coetan-arthur.html
 - https://coflein.gov.uk/en/site/93541 (429): on en/people/llywelyn-fawr.html, en/people/llywelyn-fawr.html, en/places/dolbadarn.html
 - https://coflein.gov.uk/en/site/93541/ (429): on en/towns/llanberis.html, en/towns/llanberis.html, en/towns/llanberis.html
 - https://coflein.gov.uk/en/site/93620/ (429): on en/places/penrhyn.html, en/places/penrhyn.html, en/places/castell-bryngwyn-prehistoric-enclosure.html
@@ -2369,40 +848,45 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://coflein.gov.uk/en/site/94432 (429): on en/places/moridunum.html, en/places/moridunum.html, en/places/moridunum.html
 - https://coflein.gov.uk/en/site/94447 (429): on en/towns/buckley.html, en/towns/buckley.html, en/towns/buckley.html
 - https://coflein.gov.uk/en/site/94448 (429): on en/places/flint-castle.html, en/events/richard-ii-at-flint.html, cy/lleoedd/flint-castle.html
-- https://coflein.gov.uk/en/site/94449 (403): on en/places/maenachwyfan.html, cy/lleoedd/maenachwyfan.html
-- https://coflein.gov.uk/en/site/94449/ (403): on en/places/maenachwyfan.html, en/places/maenachwyfan.html, en/places/maenachwyfan.html
-- https://coflein.gov.uk/en/site/94497 (403): on en/towns/senghenydd.html, en/towns/senghenydd.html, en/towns/senghenydd.html
-- https://coflein.gov.uk/en/site/94508 (403): on en/towns/mumbles.html, en/towns/mumbles.html, en/towns/mumbles.html
-- https://coflein.gov.uk/en/site/94510/ (403): on en/places/tinkinswood.html, en/places/tinkinswood.html, en/places/tinkinswood.html
-- https://coflein.gov.uk/en/site/94517 (403): on en/books-and-authors-online.html, en/online-sources.html, en/long-reads/caerau-hillfort.html
-- https://coflein.gov.uk/en/site/94528/ (403): on en/towns/neath.html, en/towns/neath.html, en/places/neathabbey.html
-- https://coflein.gov.uk/en/site/94698/ (403): on en/people/teilo.html, en/people/teilo.html, en/long-reads/old-churches.html
-- https://coflein.gov.uk/en/site/94799 (403): on en/towns/abergele.html, en/towns/abergele.html, cy/trefi/abergele.html
-- https://coflein.gov.uk/en/site/94945 (403): on en/towns/pembroke.html, en/towns/pembroke.html, en/towns/pembroke.html
-- https://coflein.gov.uk/en/site/94948 (403): on en/towns/crymych.html, en/towns/crymych.html, en/people/waldo-williams.html
-- https://coflein.gov.uk/en/site/94989 (403): on en/royal-palaces.html, en/royal-palaces.html, en/royal-palaces.html
-- https://coflein.gov.uk/en/site/95141 (403): on en/towns/pumsaint.html, en/towns/pumsaint.html, en/towns/pumsaint.html
-- https://coflein.gov.uk/en/site/95142 (403): on en/towns/pumsaint.html, en/towns/pumsaint.html, en/towns/pumsaint.html
-- https://coflein.gov.uk/en/site/95205 (403): on en/towns/llangollen.html, en/towns/llangollen.html, en/towns/llangollen.html
-- https://coflein.gov.uk/en/site/95209 (403): on en/places/denbigh-castle.html, cy/lleoedd/denbigh-castle.html
-- https://coflein.gov.uk/en/site/95237 (403): on en/towns/chepstow.html, en/towns/chepstow.html, en/towns/chepstow.html
-- https://coflein.gov.uk/en/site/95238 (403): on en/places/llanthony.html, cy/lleoedd/llanthony.html
-- https://coflein.gov.uk/en/site/95271 (403): on en/royal-palaces.html, en/royal-palaces.html, en/towns/nefyn.html
-- https://coflein.gov.uk/en/site/95275 (403): on en/royal-palaces.html, en/royal-palaces.html, en/people/ceidio.html
-- https://coflein.gov.uk/en/site/95279/ (403): on en/places/caerseion.html, en/places/caerseion.html, en/places/caerseion.html
-- https://coflein.gov.uk/en/site/95281 (403): on en/towns/criccieth.html, en/towns/criccieth.html, en/towns/criccieth.html
-- https://coflein.gov.uk/en/site/95282 (403): on en/royal-palaces.html, en/royal-palaces.html, en/towns/deganwy.html
-- https://coflein.gov.uk/en/site/95283/ (403): on en/places/dinorwig.html, en/places/dinorwig.html, en/events/agricola-completes-the-conquest.html
-- https://coflein.gov.uk/en/site/95284 (403): on en/royal-palaces.html, en/royal-palaces.html, en/towns/beddgelert.html
-- https://coflein.gov.uk/en/site/95292 (403): on en/books-and-authors-online.html, en/online-sources.html, en/royal-palaces.html
-- https://coflein.gov.uk/en/site/95299 (403): on en/towns/dolwyddelan.html, en/towns/dolwyddelan.html, en/towns/dolwyddelan.html
-- https://coflein.gov.uk/en/site/95318 (403): on en/towns/caernarfon.html, en/towns/caernarfon.html, en/books/llanbeblig.html
-- https://coflein.gov.uk/en/site/95420 (403): on en/towns/dolgellau.html, en/towns/dolgellau.html, en/places/cwmhir.html
-- https://coflein.gov.uk/en/site/95431 (403): on en/royal-palaces.html, en/royal-palaces.html, en/towns/corwen.html
-- https://coflein.gov.uk/en/site/95436/ (403): on en/places/caer-gai.html, en/places/caer-gai.html, en/places/caer-gai.html
-- https://coflein.gov.uk/en/site/95476 (403): on en/places/tomenymur.html, cy/lleoedd/tomenymur.html
-- https://coflein.gov.uk/en/site/95532/ (403): on en/places/lligwy-burial-chamber.html, en/places/lligwy-burial-chamber.html, en/places/lligwy-burial-chamber.html
-- https://coflein.gov.uk/en/site/95535/ (403): on en/places/trefignath-chambered-tomb.html, en/places/trefignath-chambered-tomb.html, en/places/trefignath-chambered-tomb.html
+- https://coflein.gov.uk/en/site/94449 (429): on en/places/maenachwyfan.html, cy/lleoedd/maenachwyfan.html
+- https://coflein.gov.uk/en/site/94449/ (429): on en/places/maenachwyfan.html, en/places/maenachwyfan.html, en/places/maenachwyfan.html
+- https://coflein.gov.uk/en/site/94497 (429): on en/towns/senghenydd.html, en/towns/senghenydd.html, en/towns/senghenydd.html
+- https://coflein.gov.uk/en/site/94508 (429): on en/towns/mumbles.html, en/towns/mumbles.html, en/towns/mumbles.html
+- https://coflein.gov.uk/en/site/94510/ (429): on en/places/tinkinswood.html, en/places/tinkinswood.html, en/places/tinkinswood.html
+- https://coflein.gov.uk/en/site/94517 (429): on en/books-and-authors-online.html, en/online-sources.html, en/long-reads/caerau-hillfort.html
+- https://coflein.gov.uk/en/site/94528/ (429): on en/towns/neath.html, en/towns/neath.html, en/places/neathabbey.html
+- https://coflein.gov.uk/en/site/94698/ (429): on en/people/teilo.html, en/people/teilo.html, en/long-reads/old-churches.html
+- https://coflein.gov.uk/en/site/94799 (429): on en/towns/abergele.html, en/towns/abergele.html, cy/trefi/abergele.html
+- https://coflein.gov.uk/en/site/94873 (429): on en/places/sudbrook.html, en/places/sudbrook.html, en/places/sudbrook.html
+- https://coflein.gov.uk/en/site/94945 (429): on en/towns/pembroke.html, en/towns/pembroke.html, en/towns/pembroke.html
+- https://coflein.gov.uk/en/site/94948 (429): on en/towns/crymych.html, en/towns/crymych.html, en/people/waldo-williams.html
+- https://coflein.gov.uk/en/site/94989 (429): on en/royal-palaces.html, en/royal-palaces.html, en/royal-palaces.html
+- https://coflein.gov.uk/en/site/95090 (429): on en/places/moel-y-gaer-rhosesmor.html, en/places/moel-y-gaer-rhosesmor.html, en/places/moel-y-gaer-rhosesmor.html
+- https://coflein.gov.uk/en/site/95092 (429): on en/places/moel-hiraddug.html, en/places/moel-hiraddug.html, en/places/moel-hiraddug.html
+- https://coflein.gov.uk/en/site/95141 (429): on en/towns/pumsaint.html, en/towns/pumsaint.html, en/towns/pumsaint.html
+- https://coflein.gov.uk/en/site/95142 (429): on en/towns/pumsaint.html, en/towns/pumsaint.html, en/towns/pumsaint.html
+- https://coflein.gov.uk/en/site/95205 (429): on en/towns/llangollen.html, en/towns/llangollen.html, en/towns/llangollen.html
+- https://coflein.gov.uk/en/site/95209 (429): on en/places/denbigh-castle.html, cy/lleoedd/denbigh-castle.html
+- https://coflein.gov.uk/en/site/95237 (429): on en/towns/chepstow.html, en/towns/chepstow.html, en/towns/chepstow.html
+- https://coflein.gov.uk/en/site/95238 (429): on en/places/llanthony.html, cy/lleoedd/llanthony.html
+- https://coflein.gov.uk/en/site/95271 (429): on en/royal-palaces.html, en/royal-palaces.html, en/towns/nefyn.html
+- https://coflein.gov.uk/en/site/95275 (429): on en/royal-palaces.html, en/royal-palaces.html, en/people/ceidio.html
+- https://coflein.gov.uk/en/site/95279/ (429): on en/places/caerseion.html, en/places/caerseion.html, en/places/caerseion.html
+- https://coflein.gov.uk/en/site/95281 (429): on en/towns/criccieth.html, en/towns/criccieth.html, en/towns/criccieth.html
+- https://coflein.gov.uk/en/site/95282 (429): on en/royal-palaces.html, en/royal-palaces.html, en/towns/deganwy.html
+- https://coflein.gov.uk/en/site/95283/ (429): on en/places/dinorwig.html, en/places/dinorwig.html, en/events/agricola-completes-the-conquest.html
+- https://coflein.gov.uk/en/site/95284 (429): on en/royal-palaces.html, en/royal-palaces.html, en/towns/beddgelert.html
+- https://coflein.gov.uk/en/site/95289 (429): on en/places/pen-y-gaer-llanbedr.html, en/places/pen-y-gaer-llanbedr.html, en/places/pen-y-gaer-llanbedr.html
+- https://coflein.gov.uk/en/site/95292 (429): on en/books-and-authors-online.html, en/online-sources.html, en/royal-palaces.html
+- https://coflein.gov.uk/en/site/95299 (429): on en/towns/dolwyddelan.html, en/towns/dolwyddelan.html, en/towns/dolwyddelan.html
+- https://coflein.gov.uk/en/site/95309 (429): on en/places/dinas-dinlle.html, en/places/dinas-dinlle.html, en/places/dinas-dinlle.html
+- https://coflein.gov.uk/en/site/95318 (429): on en/towns/caernarfon.html, en/towns/caernarfon.html, en/books/llanbeblig.html
+- https://coflein.gov.uk/en/site/95420 (429): on en/towns/dolgellau.html, en/towns/dolgellau.html, en/places/cwmhir.html
+- https://coflein.gov.uk/en/site/95431 (429): on en/royal-palaces.html, en/royal-palaces.html, en/towns/corwen.html
+- https://coflein.gov.uk/en/site/95436/ (429): on en/places/canovium-roman-fort.html, en/places/canovium-roman-fort.html, en/places/canovium-roman-fort.html
+- https://coflein.gov.uk/en/site/95476 (429): on en/places/tomenymur.html, cy/lleoedd/tomenymur.html
+- https://coflein.gov.uk/en/site/95532/ (429): on en/places/lligwy-burial-chamber.html, en/places/lligwy-burial-chamber.html, en/places/lligwy-burial-chamber.html
+- https://coflein.gov.uk/en/site/95535/ (429): on en/places/trefignath-chambered-tomb.html, en/places/trefignath-chambered-tomb.html, en/places/trefignath-chambered-tomb.html
 - https://coflein.gov.uk/en/site/95537/ (403): on en/places/penrhosfeilw-standing-stones.html, en/places/penrhosfeilw-standing-stones.html, en/places/penrhosfeilw-standing-stones.html
 - https://coflein.gov.uk/en/site/95543/ (403): on en/places/penmon.html, en/places/penmon.html, en/places/penmon.html
 - https://coflein.gov.uk/en/site/95545 (403): on en/places/din-dryfol-chambered-tomb.html, en/places/din-dryfol-chambered-tomb.html, en/places/din-dryfol-chambered-tomb.html
@@ -2419,14 +903,16 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://coflein.gov.uk/en/site/96228 (403): on en/towns/y-felinheli.html, en/towns/y-felinheli.html, en/towns/y-felinheli.html
 - https://coflein.gov.uk/en/site/96228/ (403): on en/towns/y-felinheli.html, en/towns/y-felinheli.html, en/towns/y-felinheli.html
 - https://coflein.gov.uk/en/site/96484 (403): on en/towns/blaenavon.html, en/towns/blaenavon.html, cy/trefi/blaenavon.html
+- https://coflein.gov.uk/en/site/96522 (403): on en/places/foel-fenlli.html, en/places/foel-fenlli.html, en/places/foel-fenlli.html
 - https://coflein.gov.uk/en/site/96529 (403): on en/people/gruffudd-ab-yr-ynad-coch.html, en/people/gruffudd-ab-yr-ynad-coch.html, en/places/cwmhir.html
 - https://coflein.gov.uk/en/site/96544 (403): on en/places/pilleth.html, en/places/pilleth.html, en/places/pilleth.html
 - https://coflein.gov.uk/en/sites/100682 (403): on en/places/dryslwyn.html, en/places/dryslwyn.html, en/battles/dryslwyn.html
 - https://coflein.gov.uk/en/sites/101450 (403): on en/places/pentreifan.html, en/3d/pentre-ifan.html, cy/lleoedd/pentreifan.html
 - https://coflein.gov.uk/en/sites/143 (403): on en/places/ewenny-priory.html, en/places/ewenny-priory.html, en/places/ewenny-priory.html
-- https://coflein.gov.uk/en/sites/227289 (403): on en/places/tinkinswood.html, en/places/tinkinswood.html, en/places/tinkinswood.html
+- https://coflein.gov.uk/en/sites/227289 (403): on en/places/gwal-y-filiast-llanglydwen.html, en/places/gwal-y-filiast-llanglydwen.html, en/places/gwal-y-filiast-llanglydwen.html
 - https://coflein.gov.uk/en/sites/268015 (403): on en/towns/pontypool.html, en/towns/pontypool.html, en/towns/pontypool.html
 - https://coflein.gov.uk/en/sites/284 (403): on en/people/gwydre.html, en/people/gwydre.html, en/places/pentreifan.html
+- https://coflein.gov.uk/en/sites/301350 (403): on en/places/nidum-roman-fort.html, en/places/nidum-roman-fort.html, en/places/nidum-roman-fort.html
 - https://coflein.gov.uk/en/sites/301352 (403): on en/towns/merthyr-tydfil.html, en/towns/merthyr-tydfil.html, en/people/julien-macdonald.html
 - https://coflein.gov.uk/en/sites/301370 (403): on en/people/gwladys.html, en/people/gwladys.html, en/people/gwladys.html
 - https://coflein.gov.uk/en/sites/302268 (403): on en/places/ty-mawr-standing-stone.html, en/places/ty-mawr-standing-stone.html, en/places/ty-mawr-standing-stone.html
@@ -2435,6 +921,7 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://coflein.gov.uk/en/sites/303129 (403): on recon/conwy/index.html
 - https://coflein.gov.uk/en/sites/304320 (403): on en/places/dyffryn-ardudwy-chambered-tomb.html, en/places/dyffryn-ardudwy-chambered-tomb.html, en/places/dyffryn-ardudwy-chambered-tomb.html
 - https://coflein.gov.uk/en/sites/305612 (403): on en/places/parclebreos.html, en/places/parclebreos.html, en/places/parclebreos.html
+- https://coflein.gov.uk/en/sites/305926 (403): on en/places/caersws-roman-fort.html, en/places/caersws-roman-fort.html, en/places/caersws-roman-fort.html
 - https://coflein.gov.uk/en/sites/306295 (403): on en/towns/abergavenny.html, en/towns/abergavenny.html, en/towns/abergavenny.html
 - https://coflein.gov.uk/en/sites/309171 (403): on recon/aber/index.html
 - https://coflein.gov.uk/en/sites/32997 (403): on en/saints/brycheiniog.html, en/saints/brycheiniog.html, en/places/llangorse-crannog.html
@@ -2455,6 +942,7 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://coflein.gov.uk/en/sites/80489 (403): on en/towns/treharris.html, en/towns/treharris.html, en/towns/treharris.html
 - https://coflein.gov.uk/en/sites/84540 (403): on en/places/maen-llia-standing-stone.html, en/places/maen-llia-standing-stone.html, en/places/maen-llia-standing-stone.html
 - https://coflein.gov.uk/en/sites/84541 (403): on en/places/maen-llia-standing-stone.html, en/places/maen-llia-standing-stone.html, en/places/maen-llia-standing-stone.html
+- https://coflein.gov.uk/en/sites/92468 (403): on en/places/caersws-roman-fort.html, en/places/caersws-roman-fort.html, en/places/caersws-roman-fort.html
 - https://coflein.gov.uk/en/sites/93396 (403): on en/towns/caerleon.html, en/towns/caerleon.html, en/towns/caerleon.html
 - https://coflein.gov.uk/en/sites/93470 (403): on en/towns/usk.html, en/towns/usk.html, en/events/a-fortress-at-usk.html
 - https://coflein.gov.uk/en/sites/93541 (403): on en/places/dolbadarn.html, en/3d/dolbadarn.html, cy/lleoedd/dolbadarn.html
@@ -2469,6 +957,7 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://coflein.gov.uk/en/sites/95280 (403): on en/places/conwy.html, en/3d/conwy.html, cy/lleoedd/conwy.html
 - https://coflein.gov.uk/en/sites/95422 (403): on en/places/trefignath-chambered-tomb.html, en/places/trefignath-chambered-tomb.html, en/places/presaddfed-chambered-tomb.html
 - https://coflein.gov.uk/en/sites/95536 (403): on en/places/caer-leb-romano-british-farm.html, en/places/caer-leb-romano-british-farm.html, en/places/caer-leb-romano-british-farm.html
+- https://coflein.gov.uk/en/sites/95640 (403): on en/places/canovium-roman-fort.html, en/places/canovium-roman-fort.html, en/places/canovium-roman-fort.html
 - https://coflein.gov.uk/en/sites/96574 (403): on en/people/elined.html, en/people/elined.html, en/places/brecon-cathedral.html
 - https://coflein.gov.uk/media/17/161/cpg098.pdf (403): on en/towns/overton-on-dee.html, en/towns/overton-on-dee.html, en/towns/overton-on-dee.html
 - https://coflein.gov.uk/media/18/316/cpg347.pdf (403): on en/towns/tregynon.html, en/towns/tregynon.html, cy/trefi/tregynon.html
@@ -2477,12 +966,8 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://coflein.gov.uk/media/7/614/565/aent74.pdf (403): on en/places/caerffili.html, en/3d/caerphilly.html, cy/lleoedd/caerffili.html
 - https://coincraft.com/aberystwyth-mint (403): on en/people/thomas-bushell.html, en/people/thomas-bushell.html, en/people/thomas-bushell.html
 - https://collections.museumsvictoria.com.au/items/53428 (403): on en/long-reads/coins.html, en/long-reads/coins.html, cy/erthyglau/hen-ddarnau-arian.html
-- https://colwynbayheritage.org.uk/the-colwyn-bay-and-pwllycrochan-estate-company/ (Remote end closed connection without response): on en/towns/colwyn-bay.html, en/towns/colwyn-bay.html, en/towns/colwyn-bay.html
-- https://colwynbayheritage.org.uk/timeline-1800s/ (Remote end closed connection without response): on en/towns/colwyn-bay.html, en/towns/colwyn-bay.html, en/towns/colwyn-bay.html
 - https://corporate.dwrcymru.com/en/about-us/company-structure/glas-cymru (403): on en/long-reads/wales-water-and-power.html, en/long-reads/wales-water-and-power.html, cy/erthyglau/dwr-a-phwer-cymru.html
-- https://cuparucconcordia.ca/Newsletters/v18n1_Cuparuc_090300.pdf (Remote end closed connection without response): on en/places/henllan-chapel.html, en/places/henllan-chapel.html, en/places/henllan-chapel.html
-- https://curioustravellers.ac.uk/cy/ (Remote end closed connection without response): on en/people/thomas-pennant.html, en/people/thomas-pennant.html, en/people/thomas-pennant.html
-- https://curioustravellers.ac.uk/pennant-and-llandegla/ (Remote end closed connection without response): on en/people/tegla.html, en/people/tegla.html, en/long-reads/drovers-roads.html
+- https://cwmdonkinpark.com/797-2/in-and-around-cwmdonkin-park/ (500): on en/people/vernon-watkins.html, en/people/vernon-watkins.html, en/people/catherine-zeta-jones.html
 - https://cy.wikisource.org/wiki/Y_Cywyddwyr_Llyfrau%27r_Ford_Gron/Siôn_y_Glyn ('ascii' codec can't encode character '\xf4' in position 46: ordinal not in range(128)): on en/texts/sion-y-glyn.html, en/texts/sion-y-glyn.html, en/texts/sion-y-glyn.html
 - https://cy.yes.cymru/14_biliwn_rheilffyrdd_467_mlynedd (403): on cy/wales-today.html
 - https://cy.yes.cymru/clear_path_towards_independence_referendum (403): on cy/wales-today.html, cy/lleoedd/senedd.html, cy/digwyddiadau/devolution-rejected.html
@@ -2508,19 +993,11 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://deisebheddwch.llyfrgell.cymru/ (403): on cy/erthyglau/canllaw-deiseb-heddwch.html, cy/erthyglau/llais-dros-heddwch.html
 - https://democracy.carmarthenshire.gov.wales/documents/s3922/Report.pdf (403): on en/explore-learning.html, en/explore-learning.html, en/onthisday.html
 - https://democratic.bridgend.gov.uk/Data/Cabinet/201109201430/Agenda/$093777.doc.pdf ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'democratic.): on en/towns/bridgend.html, en/towns/bridgend.html, en/towns/bridgend.html
-- https://digital.bodleian.ox.ac.uk/ (timed out): on en/books-and-authors-online.html, en/online-sources.html, en/texts/demensuris.html
-- https://digital.bodleian.ox.ac.uk/objects/783d604c-a873-4d64-967a-8140cc0eafa5/ (timed out): on en/texts/demensuris.html, en/texts/demensuris.html, en/texts/demensuris.html
-- https://digital.bodleian.ox.ac.uk/objects/9bf187bf-f862-4453-bc4f-851f6d3948af/ (timed out): on en/people/hywel-fychan.html, en/people/hywel-fychan.html, en/texts/amlyn.html
-- https://digital.bodleian.ox.ac.uk/partners/jesus/ (timed out): on en/manuscripts.html, en/archives.html, en/archives.html
 - https://doi.org/10.1002/jqs.2811 (403): on en/places/pontnewydd.html, en/places/pontnewydd.html, en/places/pontnewydd.html
 - https://doi.org/10.1111/ojoa.70002 (403): on en/books-and-authors-online.html, en/online-sources.html, en/long-reads/pytheas.html
-- https://elan-valley.co.uk/claerwen/ (Remote end closed connection without response): on en/places/claerwen.html, en/places/claerwen.html, en/places/claerwen.html
 - https://en.numista.com/102744 (403): on en/long-reads/coins.html, en/long-reads/coins.html, en/long-reads/golden-age.html
 - https://explorepahistory.com/hmarker.php?markerId=1-A-2B9 (403): on en/people/david-thomas-iron.html, en/people/david-thomas-iron.html, cy/pobl/david-thomas-iron.html
 - https://explorepahistory.com/hmarker.php?markerId=1-A-2BA (403): on en/people/david-thomas-iron.html, en/people/david-thomas-iron.html, en/people/david-thomas-iron.html
-- https://filmhubwales.org/en/films/dan-y-wenallt-under-milk-wood (Remote end closed connection without response): on en/events/under-milk-wood.html, en/events/under-milk-wood.html, en/events/under-milk-wood.html
-- https://filmhubwales.org/en/films/under-milk-wood-1972/ (Remote end closed connection without response): on en/events/under-milk-wood.html, en/events/under-milk-wood.html, cy/digwyddiadau/under-milk-wood.html
-- https://filmhubwales.org/films/under-milk-wood-1972/ (Remote end closed connection without response): on en/people/richard-burton.html, en/people/richard-burton.html, en/places/fishguard.html
 - https://finds.org.uk/database/artefacts/record/id/119495 (403): on en/long-reads/coins.html, en/long-reads/coins.html, cy/erthyglau/hen-ddarnau-arian.html
 - https://finds.org.uk/database/artefacts/record/id/219207 (403): on en/long-reads/coins.html, en/long-reads/coins.html, cy/erthyglau/hen-ddarnau-arian.html
 - https://finds.org.uk/database/artefacts/record/id/259983 (403): on en/long-reads/coins.html, en/long-reads/coins.html, cy/erthyglau/hen-ddarnau-arian.html
@@ -2537,20 +1014,14 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://finds.org.uk/database/artefacts/record/id/980639 (403): on en/long-reads/coins.html, en/long-reads/coins.html, cy/erthyglau/hen-ddarnau-arian.html
 - https://freepages.rootsweb.com/~waggy/history/copper.html (403): on en/towns/aberdulais.html, en/towns/aberdulais.html, en/places/aberdulais-tin-works.html
 - https://gracesguide.co.uk/Davies_Brothers_(of_Llanelly) ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'gracesguide): on en/people/stepney-davies.html, en/people/stepney-davies.html, cy/pobl/stepney-davies.html
-- https://hdl.handle.net/10107/4385000 (503): on en/manuscripts.html, en/books/talgarth.html, cy/manuscripts.html
-- https://hdl.handle.net/10107/4533649 (503): on en/manuscripts.html, en/books/peniarth-16.html, cy/manuscripts.html
-- https://hdl.handle.net/10107/4686929 (The read operation timed out): on en/manuscripts.html, en/books/cwta-cyfarwydd.html, cy/manuscripts.html
-- https://hdl.handle.net/10107/5988049 (503): on en/manuscripts.html, en/books/peniarth-6.html, cy/manuscripts.html
-- https://herfootballhub.com/faw-restructure/ (Remote end closed connection without response): on en/events/football-association-of-wales.html, en/events/football-association-of-wales.html, cy/digwyddiadau/football-association-of-wales.html
-- https://hira.hope.ac.uk/2458/1/Wales%20and%20the%20Bloody%20Code%20FINAL.docx (500): on en/events/the-court-of-great-sessions.html, en/events/the-court-of-great-sessions.html, en/events/the-court-of-great-sessions.html
-- https://hira.hope.ac.uk/3711/1/History%20Compass%20-%202022%20-%20Walliss%20-%20The%20administration%20of%20justice%20in%20Wales%20during%20the%20long%20eighteenth%20century.pdf (500): on en/long-reads/laws-in-wales-acts.html, en/long-reads/laws-in-wales-acts.html, en/long-reads/laws-in-wales-acts.html
+- https://hansard.parliament.uk/Commons/1938-11-01/debates/485f080e-e5ac-4694-a302-478af375e9b3/SouthWalesAndMonmouthshire (403): on en/books-and-authors-online.html, en/online-sources.html, en/long-reads/what-if-wales-kept-its-wealth.html
+- https://hansard.parliament.uk/Commons/1956-04-24/debates/d4320e59-b15e-45dc-a310-d346511f7804/Petition (403): on en/people/huw-t-edwards.html, en/people/huw-t-edwards.html, en/long-reads/long-road-to-the-senedd.html
 - https://historicengland.org.uk/images-books/publications/dover-bronze-age-boat (403): on en/long-reads/atlantic-sea-roads.html, en/long-reads/atlantic-sea-roads.html, cy/erthyglau/ffyrdd-mor-yr-iwerydd.html
+- https://historicengland.org.uk/listing/the-list/list-entry/1005325 (403): on en/books-and-authors-online.html, en/online-sources.html, en/long-reads/glyndwrs-daughters.html
 - https://historicengland.org.uk/listing/the-list/list-entry/1157306 (403): on en/long-reads/drovers-roads.html, en/long-reads/drovers-roads.html, cy/erthyglau/ffyrdd-y-porthmyn.html
 - https://historicengland.org.uk/listing/the-list/list-entry/1298021 (403): on en/long-reads/end-of-the-drove.html, en/long-reads/end-of-the-drove.html, en/long-reads/drovers-roads.html
 - https://historicengland.org.uk/whats-new/research/astronomical-research-at-stonehenge/ (403): on en/long-reads/sun-stones.html, en/long-reads/sun-stones.html, cy/erthyglau/meini-ar-haul.html
-- https://hymnary.org/text/guide_me_o_thou_great_jehovah (403): on en/long-reads/lost-tribes.html, en/long-reads/lost-tribes.html, cy/erthyglau/y-cymry-a-llwythau-coll-israel.html
 - https://hymnary.org/text/let_all_the_world_in_every_corner_sing (403): on en/people/george-herbert.html, en/people/george-herbert.html, cy/pobl/george-herbert.html
-- https://imotorhead.com/ (520): on en/people/phil-campbell.html, en/people/phil-campbell.html, en/people/phil-campbell.html
 - https://itv.com/news/wales/2013-02-24/swansea-city-thrash-bradford-to-win-first-major-trophy (The read operation timed out): on en/events/swansea-lift-the-league-cup.html, en/events/swansea-lift-the-league-cup.html, cy/digwyddiadau/swansea-lift-the-league-cup.html
 - https://itv.com/news/wales/2014-09-03/the-nato-summit-by-numbers (The read operation timed out): on en/events/the-nato-summit.html, en/events/the-nato-summit.html, en/events/the-nato-summit.html
 - https://itv.com/news/wales/2014-09-04/bore-da-says-mr-president-to-welsh-schoolchildren (The read operation timed out): on en/towns/newport.html, en/towns/newport.html, en/events/the-nato-summit.html
@@ -2559,42 +1030,92 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://journals.library.wales/browse/1380216 (403): on en/books-and-authors-online.html, en/online-sources.html, en/long-reads/bleddyn-ap-maenarch.html
 - https://journals.library.wales/search?query=%22An%20exploration%20of%20some%20of%20the%20cytiau%20in%20Tre%27r%20Ceiri%22 (403): on en/people/aelhaearn.html, en/people/aelhaearn.html, en/places/trerceiri.html
 - https://journals.library.wales/search?query=%22An%20uprooted%20Community%22 (403): on en/long-reads/epynt-last-week.html, en/long-reads/epynt-last-week.html, en/long-reads/epynt-last-week.html
+- https://journals.library.wales/search?query=%22La+T%C3%A8ne+shield+from+Moel+Hiraddug%22 (403): on en/places/moel-hiraddug.html, en/places/moel-hiraddug.html, en/places/moel-hiraddug.html
+- https://journals.library.wales/search?query=%22Moel+Arthur%22+axes (403): on en/places/moel-arthur.html, en/places/moel-arthur.html, en/places/moel-arthur.html
+- https://journals.library.wales/search?query=%22Moel+Arthur%22+hill-fort+Forde-Johnston (403): on en/places/moel-arthur.html, en/places/moel-arthur.html, en/places/moel-arthur.html
 - https://journals.library.wales/search?query=%22Report%20on%20the%20excavations%20carried%20out%20at%20Tre%27r%20Ceiri%20in%201906%22 (403): on en/places/trerceiri.html, en/places/trerceiri.html, en/places/trerceiri.html
 - https://journals.library.wales/search?query=%22Ynys-hir%22%20Epynt (403): on en/long-reads/ynys-hir.html, en/long-reads/ynys-hir.html, cy/erthyglau/ynys-hir.html
+- https://journals.library.wales/search?query=Corddyn (403): on en/places/pen-y-corddyn.html, en/places/pen-y-corddyn.html, en/places/pen-y-corddyn.html
+- https://journals.library.wales/search?query=Hiraddug+Davies+excavation+1960s+ridge (403): on en/places/moel-hiraddug.html, en/places/moel-hiraddug.html, en/places/moel-hiraddug.html
+- https://journals.library.wales/search?query=Hiraddug+Raduch+Domesday (403): on en/places/moel-hiraddug.html, en/places/moel-hiraddug.html, en/places/moel-hiraddug.html
+- https://journals.library.wales/search?query=Hiraddug+quarry+excavation (403): on en/places/moel-hiraddug.html, en/places/moel-hiraddug.html, en/places/moel-hiraddug.html
+- https://journals.library.wales/search?query=Parc+y+Meirch (403): on en/places/pen-y-corddyn.html, en/places/pen-y-corddyn.html, en/places/pen-y-corddyn.html
+- https://journals.library.wales/search?query=Pen-y-Cloddiau+Forde-Johnston+quadruple (403): on en/places/penycloddiau.html, en/places/penycloddiau.html, cy/lleoedd/penycloddiau.html
+- https://journals.library.wales/search?query=Pen-y-Cloddiau+area+acres (403): on en/places/penycloddiau.html, en/places/penycloddiau.html, en/places/penycloddiau.html
+- https://journals.library.wales/search?query=Pen-y-Corddyn (403): on en/places/pen-y-corddyn.html, en/places/pen-y-corddyn.html, en/places/pen-y-corddyn.html
 - https://journals.library.wales/search?query=Saunders+Lewis+Dafydd+Nanmor (403): on en/people/dafydd-nanmor.html, en/people/dafydd-nanmor.html, en/people/lewis-edwards.html
+- https://journals.library.wales/search?query=flat+axes+Moel+Arthur+copper+Irish (403): on en/places/moel-arthur.html, en/places/moel-arthur.html, cy/lleoedd/moel-arthur.html
 - https://journals.library.wales/view/1073091/1081601/326 (403): on en/books-and-authors-tudor.html, en/towns/llandovery.html, en/towns/llandovery.html
+- https://journals.library.wales/view/1073091/1081601/418 (403): on en/places/breiddin.html, en/places/breiddin.html, en/places/breiddin.html
 - https://journals.library.wales/view/1073091/1083764/5 (403): on en/events/owain-gwynedd.html, en/events/owain-gwynedd.html, cy/digwyddiadau/owain-gwynedd.html
-- https://journals.library.wales/view/1093205/1097087/406 (403): on en/towns/aberystwyth.html, en/towns/aberystwyth.html, en/long-reads/black-ox-bank.html
+- https://journals.library.wales/view/1093205/1097087/406 (403): on en/towns/aberystwyth.html, en/towns/aberystwyth.html, en/long-reads/what-if-wales-kept-its-wealth.html
 - https://journals.library.wales/view/1134021/1157545/176 (403): on en/long-reads/was-iolo-a-forger.html, en/long-reads/was-iolo-a-forger.html, cy/erthyglau/ai-ffugiwr-oedd-iolo.html
 - https://journals.library.wales/view/1169834/1170880/43 (403): on en/people/hywel-dda.html, en/people/hywel-dda.html, en/books/peniarth-28.html
+- https://journals.library.wales/view/1177372/1178286/114 (403): on en/places/craig-gwrtheyrn.html, en/places/craig-gwrtheyrn.html, en/places/craig-gwrtheyrn.html
 - https://journals.library.wales/view/1191402/1192836/47 (403): on en/books-and-authors-online.html, en/online-sources.html, en/long-reads/radnorshire-cymraeg.html
 - https://journals.library.wales/view/1191402/1197089/28 (403): on en/books-and-authors-online.html, en/online-sources.html, en/long-reads/radnorshire-cymraeg.html
+- https://journals.library.wales/view/1218518/1220218/75 (403): on en/places/moel-y-gaer-rhosesmor.html, en/places/moel-y-gaer-rhosesmor.html, en/places/moel-y-gaer-rhosesmor.html
+- https://journals.library.wales/view/1238716/1239777/21 (403): on en/places/breiddin.html, en/places/breiddin.html, en/places/breiddin.html
+- https://journals.library.wales/view/1238716/1242188/159 (403): on en/places/llanymynech-hill.html, en/places/llanymynech-hill.html, en/places/llanymynech-hill.html
+- https://journals.library.wales/view/1238716/1243447/104 (403): on en/places/breiddin.html, en/places/breiddin.html, en/places/breiddin.html
+- https://journals.library.wales/view/1256711/1259098/99 (403): on en/places/moel-y-gaer-rhosesmor.html, en/places/moel-y-gaer-rhosesmor.html, cy/lleoedd/moel-y-gaer-rhosesmor.html
+- https://journals.library.wales/view/1256711/1259571/12 (403): on en/places/moel-hiraddug.html, en/places/moel-hiraddug.html, cy/lleoedd/moel-hiraddug.html
+- https://journals.library.wales/view/1256711/1259704/38 (403): on en/places/moel-y-gaer-rhosesmor.html, en/places/moel-y-gaer-rhosesmor.html, en/places/moel-y-gaer-rhosesmor.html
+- https://journals.library.wales/view/1264487/1270185/16 (403): on en/places/llanymynech-hill.html, en/places/llanymynech-hill.html, en/places/llanymynech-hill.html
 - https://journals.library.wales/view/1277425/1280045/5 (403): on en/people/thomas-bushell.html, en/people/thomas-bushell.html, en/people/thomas-bushell.html
 - https://journals.library.wales/view/1277425/1285311/13 (403): on en/long-reads/peniarth-28-and-the-four-ancient-books.html, en/long-reads/peniarth-28-and-the-four-ancient-books.html, en/long-reads/peniarth-28-and-the-four-ancient-books.html
 - https://journals.library.wales/view/1277425/1286027/30 (403): on en/books-and-authors-online.html, en/online-sources.html, en/long-reads/radnorshire-cymraeg.html
 - https://journals.library.wales/view/1311205/1314490/3 (403): on en/people/w-llewelyn-williams.html, en/people/w-llewelyn-williams.html, en/people/w-llewelyn-williams.html
 - https://journals.library.wales/view/1319198/1320624/68 (403): on en/long-reads/was-iolo-a-forger.html, en/long-reads/was-iolo-a-forger.html, cy/erthyglau/ai-ffugiwr-oedd-iolo.html
 - https://journals.library.wales/view/1319198/1324506/204 (403): on en/books-and-authors-online.html, en/online-sources.html, en/long-reads/epynt-last-week.html
+- https://journals.library.wales/view/1337678/1338124/41 (403): on en/places/sudbrook.html, en/places/sudbrook.html, cy/lleoedd/sudbrook.html
 - https://journals.library.wales/view/1380216/1380217/104 (403): on en/books-and-authors-online.html, en/online-sources.html, en/long-reads/ynys-hir.html
 - https://journals.library.wales/view/1386446/1407337/113 (403): on en/long-reads/radnorshire-cymraeg.html, en/long-reads/radnorshire-cymraeg.html, cy/erthyglau/pan-siaradai-maesyfed-gymraeg.html
+- https://journals.library.wales/view/1386666/1397730/97 (403): on en/places/braich-y-dinas.html, en/places/braich-y-dinas.html, en/places/braich-y-dinas.html
 - https://journals.library.wales/view/1386666/1425626/75 (403): on en/books-and-authors-online.html, en/online-sources.html, en/long-reads/radnorshire-cymraeg.html
+- https://journals.library.wales/view/2092910/2098453/2 (403): on en/places/llanymynech-hill.html, en/places/llanymynech-hill.html, en/places/llanymynech-hill.html
 - https://journals.library.wales/view/2139555/2139613/3 (403): on en/people/r-w-morgan.html, en/people/r-w-morgan.html, cy/pobl/r-w-morgan.html
+- https://journals.library.wales/view/2187889/2189236/6 (403): on en/places/llanymynech-hill.html, en/places/llanymynech-hill.html, en/places/llanymynech-hill.html
+- https://journals.library.wales/view/2867877/2886559/287 (403): on en/places/llanymynech-hill.html, en/places/llanymynech-hill.html, en/places/llanymynech-hill.html
+- https://journals.library.wales/view/2919943/2990469/33 (403): on en/places/breiddin.html, en/places/breiddin.html, en/places/breiddin.html
 - https://journals.library.wales/view/2919943/2998277/42 (403): on en/places/caerytwr.html, en/places/caerytwr.html, en/places/caerytwr.html
+- https://journals.library.wales/view/2919943/3001914/77 (403): on en/places/braich-y-dinas.html, en/places/braich-y-dinas.html, en/places/braich-y-dinas.html
+- https://journals.library.wales/view/2919943/3006194/62 (403): on en/places/foel-fenlli.html, en/places/foel-fenlli.html, en/places/foel-fenlli.html
+- https://journals.library.wales/view/4718179/4724545/222 (403): on en/places/braich-y-dinas.html, en/places/braich-y-dinas.html, en/places/braich-y-dinas.html
+- https://journals.library.wales/view/4718179/4725040/294 (403): on en/places/twmbarlwm.html, en/places/twmbarlwm.html, cy/lleoedd/twmbarlwm.html
+- https://journals.library.wales/view/4718179/4725040/403 (403): on en/places/braich-y-dinas.html, en/places/braich-y-dinas.html, en/places/braich-y-dinas.html
+- https://journals.library.wales/view/4718179/4726082/40 (403): on en/places/braich-y-dinas.html, en/places/braich-y-dinas.html, en/places/braich-y-dinas.html
 - https://journals.library.wales/view/4718179/4727032/25 (403): on en/books-and-authors-online.html, en/online-sources.html, en/places/cerrig-duon-stone-circle.html
+- https://journals.library.wales/view/4718179/4729445/268 (403): on en/places/foel-fenlli.html, en/places/foel-fenlli.html, en/places/foel-fenlli.html
+- https://journals.library.wales/view/4718179/4730517/276 (403): on en/places/braich-y-dinas.html, en/places/braich-y-dinas.html, en/places/braich-y-dinas.html
+- https://journals.library.wales/view/4718179/4732184/446 (403): on en/places/llanymynech-hill.html, en/places/llanymynech-hill.html, en/places/llanymynech-hill.html
 - https://journals.library.wales/view/4718179/4734246/470 (403): on en/places/llanmelin.html, en/places/llanmelin.html, cy/lleoedd/llanmelin.html
 - https://journals.library.wales/view/4718179/4734799/415 (403): on en/places/llanmelin.html, en/places/llanmelin.html, en/places/llanmelin.html
+- https://journals.library.wales/view/4718179/4735292/176 (403): on en/places/craig-gwrtheyrn.html, en/places/craig-gwrtheyrn.html, en/places/craig-gwrtheyrn.html
+- https://journals.library.wales/view/4718179/4735292/400 (403): on en/places/ffridd-faldwyn.html, en/places/ffridd-faldwyn.html, en/places/ffridd-faldwyn.html
+- https://journals.library.wales/view/4718179/4735292/481 (403): on en/places/ffridd-faldwyn.html, en/places/ffridd-faldwyn.html, en/places/ffridd-faldwyn.html
 - https://journals.library.wales/view/4718179/4735825/307 (403): on en/places/llanmelin.html, en/places/llanmelin.html, en/places/llanmelin.html
 - https://journals.library.wales/view/4718179/4735825/368 (403): on en/places/llanmelin.html, en/places/llanmelin.html, en/places/llanmelin.html
 - https://journals.library.wales/view/4718179/4736342/185 (403): on en/places/trefignath-chambered-tomb.html, en/places/trefignath-chambered-tomb.html, en/places/caerytwr.html
+- https://journals.library.wales/view/4718179/4736342/205 (403): on en/places/braich-y-dinas.html, en/places/braich-y-dinas.html, en/places/braich-y-dinas.html
+- https://journals.library.wales/view/4718179/4736781/188 (403): on en/places/sudbrook.html, en/places/sudbrook.html, en/places/sudbrook.html
+- https://journals.library.wales/view/4718179/4737663/120 (403): on en/places/breiddin.html, en/places/breiddin.html, en/places/breiddin.html
+- https://journals.library.wales/view/4718179/4737663/214 (403): on en/places/braich-y-dinas.html, en/places/braich-y-dinas.html, cy/lleoedd/braich-y-dinas.html
+- https://journals.library.wales/view/4718179/4738579/83 (403): on en/places/sudbrook.html, en/places/sudbrook.html, en/places/sudbrook.html
+- https://journals.library.wales/view/4718179/4739638/23 (403): on en/places/ffridd-faldwyn.html, en/places/ffridd-faldwyn.html, en/places/ffridd-faldwyn.html
 - https://journals.library.wales/view/4718179/4739638/251 (403): on en/books-and-authors-online.html, en/online-sources.html, en/places/cerrig-duon-stone-circle.html
+- https://journals.library.wales/view/4718179/4741823/77 (403): on en/places/braich-y-dinas.html, en/places/braich-y-dinas.html, en/places/braich-y-dinas.html
 - https://journals.library.wales/view/4718179/4743056/18 (403): on en/places/dinasemrys.html, en/places/dinasemrys.html, en/places/dinasemrys.html
+- https://journals.library.wales/view/4718179/4744076/109 (403): on en/places/twmbarlwm.html, en/places/twmbarlwm.html, cy/lleoedd/twmbarlwm.html
+- https://journals.library.wales/view/4718179/4744556/157 (403): on en/places/foel-fenlli.html, en/places/foel-fenlli.html, en/places/foel-fenlli.html
+- https://journals.library.wales/view/4718179/4746398/251 (403): on en/places/craig-gwrtheyrn.html, en/places/craig-gwrtheyrn.html, en/places/craig-gwrtheyrn.html
 - https://journals.library.wales/view/4718179/4749469/37 (403): on en/places/caerytwr.html, en/places/caerytwr.html, en/places/caer-leb-romano-british-farm.html
+- https://journals.library.wales/view/4718179/4751353/89 (403): on en/places/moel-y-gaer-rhosesmor.html, en/places/moel-y-gaer-rhosesmor.html, en/places/moel-y-gaer-rhosesmor.html
 - https://journals.sagepub.com/doi/10.1177/095968369400400211 (403): on en/long-reads/dust-veil.html, en/long-reads/dust-veil.html, en/long-reads/dust-veil.html
 - https://lake-vyrnwy.com/history.html ([Errno 101] Network is unreachable): on en/dams-and-reservoirs.html, en/dams-and-reservoirs.html, en/dams-and-reservoirs.html
 - https://le.ac.uk/people/simon-james (403): on en/people/simon-james.html, en/people/simon-james.html, en/people/simon-james.html
 - https://lewis-clark.org/?p=2297 (403): on en/events/john-evans-reaches-the-mandan.html, en/events/john-evans-reaches-the-mandan.html, en/events/john-evans-reaches-the-mandan.html
 - https://library.wales/information-for/family-historians/records/church-in-wales-records (403): on en/family-history.html, en/family-history.html, en/family-history.html
-- https://litfl.com/thomas-splint-hugh-owen-thomas/ (403): on en/people/hugh-owen-thomas.html, en/people/hugh-owen-thomas.html, en/people/hugh-owen-thomas.html
 - https://magnacarta.cmp.uea.ac.uk/read/magna_carta_1215/Clause_56 (The read operation timed out): on en/books-and-authors-online.html, en/online-sources.html, en/events/wales-in-magna-carta.html
 - https://magnacarta.cmp.uea.ac.uk/read/magna_carta_1215/Clause_57 (The read operation timed out): on en/events/wales-in-magna-carta.html, en/events/wales-in-magna-carta.html, cy/digwyddiadau/wales-in-magna-carta.html
 - https://magnacarta.cmp.uea.ac.uk/read/magna_carta_1215/Clause_58 (The read operation timed out): on en/people/gruffudd-ap-llywelyn-fawr.html, en/people/gruffudd-ap-llywelyn-fawr.html, en/people/gruffudd-ap-llywelyn-fawr.html
@@ -2602,9 +1123,7 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://maps.nls.uk/os/ (405): on en/books-and-authors-online.html, en/online-sources.html, en/long-reads/leys.html
 - https://maps.nls.uk/os/6inch-england-and-wales/index.html (405): on en/books-and-authors-online.html, en/books-and-authors-online.html, en/online-sources.html
 - https://maps.nls.uk/projects/os1900/ (405): on en/books-and-authors-online.html, en/online-sources.html, en/long-reads/leys.html
-- https://medieval.bodleian.ox.ac.uk/catalog/manuscript_10568 (timed out): on en/manuscripts.html, en/books/jesus-20.html, cy/manuscripts.html
-- https://medieval.bodleian.ox.ac.uk/catalog/manuscript_10635 (timed out): on en/manuscripts.html, en/archives.html, en/archives.html
-- https://medieval.bodleian.ox.ac.uk/catalog/manuscript_675 (timed out): on en/manuscripts.html, en/books-and-authors-online.html, en/online-sources.html
+- https://militarymaps.rct.uk/french-revolutionary-wars-1792-1802/fishguard-and-pembrokeshire-1797-a-plan-of (403): on en/events/the-last-invasion-of-britain.html, en/events/the-last-invasion-of-britain.html, en/events/the-last-invasion-of-britain.html
 - https://minorvictorianwriters.org.uk/smiles/c_brindley_2.htm ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)): on en/people/thomas-bushell.html, en/people/thomas-bushell.html, en/long-reads/silver-and-lead.html
 - https://museum.wales/ (403): on index.html, en/online-sources.html, en/archives.html
 - https://museum.wales/about/work-for-us/background/ (403): on en/museums.html, en/museums.html, en/archives.html
@@ -2680,7 +1199,7 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://museum.wales/blog/1350/The-Palace-in-the-Lake/ (403): on en/books-and-authors-online.html, en/online-sources.html, en/royal-palaces.html
 - https://museum.wales/blog/1362/The-Brynmawr-Experiment-1929-40/ (403): on en/towns/brynmawr.html, en/towns/brynmawr.html, en/towns/brynmawr.html
 - https://museum.wales/blog/1369/Where-Gladiators-Fought---Discoveries-at-Caerleons-Roman-Amphitheatre (403): on en/people/terry-matthews.html, en/people/terry-matthews.html, en/people/terry-matthews.html
-- https://museum.wales/blog/1375/Metal-detector-discoveries-from-Monmouthshire-Two-spectacular-treasure-finds (403): on en/long-reads/coins.html, en/long-reads/coins.html, en/long-reads/coins.html
+- https://museum.wales/blog/1375/Metal-detector-discoveries-from-Monmouthshire-Two-spectacular-treasure-finds (403): on en/places/dinas-dinlle.html, en/places/dinas-dinlle.html, en/places/dinas-dinlle.html
 - https://museum.wales/blog/1384/200-Years-of-Industrial-Innovation-at-Ebbw-Vale/ (403): on en/towns/ebbw-vale.html, en/towns/ebbw-vale.html, en/towns/ebbw-vale.html
 - https://museum.wales/blog/1394/The-Grand-Forum-basilica-at-Caerwent/ (403): on en/places/llanmelin.html, en/places/llanmelin.html, en/kings/dyfed.html
 - https://museum.wales/blog/1689/City-of-the-Unexpected (403): on en/people/roald-dahl.html, en/people/roald-dahl.html, cy/pobl/roald-dahl.html
@@ -2694,7 +1213,7 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://museum.wales/blog/2126/Dre-fach-Felindre-and-the-Woollen-Industry-/ (403): on en/books-and-authors-online.html, en/online-sources.html, en/people/j-geraint-jenkins.html
 - https://museum.wales/blog/2177/Historic-Hero-Lifeboat-Coxwain-Richard-Evans-of-Moelfre (403): on en/towns/moelfre.html, en/towns/moelfre.html, en/towns/moelfre.html
 - https://museum.wales/blog/2297/Tokens-of-Love-/ (403): on en/books-and-authors-online.html, en/online-sources.html, en/long-reads/lovespoons.html
-- https://museum.wales/blog/2304/Wales-First-Farmers/ (403): on en/long-reads/great-stone-tombs-of-wales.html, en/long-reads/great-stone-tombs-of-wales.html, en/long-reads/great-stone-tombs-of-wales.html
+- https://museum.wales/blog/2304/Wales-First-Farmers/ (403): on en/places/twlc-y-filiast-llangynog.html, en/places/twlc-y-filiast-llangynog.html, en/places/twlc-y-filiast-llangynog.html
 - https://museum.wales/blog/233/Calennig/ (403): on en/long-reads/calennig.html, en/long-reads/calennig.html, en/long-reads/calennig.html
 - https://museum.wales/blog/2352/Amy-Dillwyn---The-Pioneer/ (403): on en/people/amy-dillwyn.html, en/people/amy-dillwyn.html, en/people/amy-dillwyn.html
 - https://museum.wales/blog/2377/Museum-models/ (403): on en/museums.html, en/museums.html, en/places/national-museum-cardiff.html
@@ -2707,7 +1226,7 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://museum.wales/blog/2912/Ann-Francis/ (403): on en/long-reads/ann-francis.html, en/long-reads/ann-francis.html, cy/erthyglau/yr-ann-francis.html
 - https://museum.wales/blog/2927/Miners-Fortnight/ (403): on en/books-and-authors-online.html, en/online-sources.html, en/long-reads/valleys-to-the-wells.html
 - https://museum.wales/blog/496/Finding-Hendrer-Ywydd/ (403): on en/long-reads/welsh-longhouse.html, en/long-reads/welsh-longhouse.html, cy/erthyglau/y-ty-hir.html
-- https://museum.wales/blog/972/John-Dillwyn-Llewelyn--Welsh-Pioneer-Photographer/ (403): on en/people/john-dillwyn-llewelyn.html, en/people/john-dillwyn-llewelyn.html, en/people/john-dillwyn-llewelyn.html
+- https://museum.wales/blog/972/John-Dillwyn-Llewelyn--Welsh-Pioneer-Photographer/ (403): on en/books-and-authors-online.html, en/online-sources.html, en/people/john-dillwyn-llewelyn.html
 - https://museum.wales/cardiff/ (403): on en/places/national-museum-cardiff.html, en/places/national-museum-cardiff.html, en/places/national-museum-cardiff.html
 - https://museum.wales/cardiff/evolution-of-wales/ (403): on en/places/national-museum-cardiff.html, en/places/national-museum-cardiff.html, en/places/national-museum-cardiff.html
 - https://museum.wales/cardiff/natural-history/ (403): on en/places/national-museum-cardiff.html, en/places/national-museum-cardiff.html, en/places/national-museum-cardiff.html
@@ -2747,6 +1266,7 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://museum.wales/collections/online/object/1d58dc37-0240-321f-a953-6c7b07114f53 (403): on en/books-and-authors-online.html, en/online-sources.html, en/long-reads/chariot-burial.html
 - https://museum.wales/collections/online/object/1ddc4bab-dbe3-35c7-80d9-7c09f2d00d82 (403): on en/people/patrick-jones.html, en/people/patrick-jones.html, cy/pobl/patrick-jones.html
 - https://museum.wales/collections/online/object/1e01adaf-b5a7-3caa-93d6-5d63bec79703 (403): on en/towns/llanybydder.html, en/towns/llanybydder.html, en/towns/llanybydder.html
+- https://museum.wales/collections/online/object/1e83bc05-beaf-3a73-bffd-baafb8022c7a/Early-Medieval-iron-hand-bell (403): on en/long-reads/saints-bells.html, en/long-reads/saints-bells.html, en/long-reads/saints-bells.html
 - https://museum.wales/collections/online/object/1f587cf0-e3a7-3e63-b6cd-4364b01bd65c (403): on en/long-reads/coelbren.html, en/long-reads/coelbren.html, cy/erthyglau/coelbren.html
 - https://museum.wales/collections/online/object/1fa80c3e-b370-31e1-8fb8-73d426c87360 (403): on en/places/roman-legion-museum.html, en/places/roman-legion-museum.html, en/places/roman-legion-museum.html
 - https://museum.wales/collections/online/object/211599a3-909e-3ea5-8d27-6ecabfc4fbcd (403): on en/archives.html, en/archives.html, cy/archives.html
@@ -2757,11 +1277,13 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://museum.wales/collections/online/object/25bc3645-8265-3a91-8aa8-8757575399ea (403): on en/towns/pontypool.html, en/towns/pontypool.html, en/towns/pontypool.html
 - https://museum.wales/collections/online/object/2725e9ce-1e49-382e-a2c7-2fe8f44a4ecc/The-Little-Interior/ (403): on en/people/gwen-john.html, en/people/gwen-john.html, en/people/gwen-john.html
 - https://museum.wales/collections/online/object/283b48d7-294b-3607-a37a-f81e75f32784 (403): on en/towns/llanybydder.html, en/towns/llanybydder.html, cy/trefi/llanybydder.html
+- https://museum.wales/collections/online/object/29583ae7-2a83-3d8e-8826-7abad7732cea/Early-Medieval-copper-alloy-hand-bell-replica (403): on en/long-reads/saints-bells.html, en/long-reads/saints-bells.html, cy/erthyglau/clychau-r-saint.html
 - https://museum.wales/collections/online/object/2acf5527-f5fa-365a-99ba-9197e697c252 (403): on en/places/roman-legion-museum.html, en/places/roman-legion-museum.html, en/places/roman-legion-museum.html
 - https://museum.wales/collections/online/object/2bc09ed5-4e20-31f9-a110-0e2a2924a343/Early-Bronze-Age-gold-lunula/ (403): on en/places/mold.html, en/places/mold.html, en/events/the-caergwrle-bowl.html
 - https://museum.wales/collections/online/object/335c5762-a1e5-3592-9f4c-66a4a76637e0 (403): on en/long-reads/coins.html, en/long-reads/coins.html, cy/erthyglau/hen-ddarnau-arian.html
 - https://museum.wales/collections/online/object/3378d6b8-f73b-3ebb-8c85-f8d8181458e0/Admission-ticket/ (403): on en/events/cranogwen-edits-y-frythones.html, en/events/cranogwen-edits-y-frythones.html, cy/digwyddiadau/cranogwen-edits-y-frythones.html
 - https://museum.wales/collections/online/object/33a0de8c-8afa-3bd8-a3e7-ac39d12dc778 (403): on en/long-reads/coins.html, en/long-reads/coins.html, en/long-reads/coins.html
+- https://museum.wales/collections/online/object/34a335f8-85d2-333f-8b4f-32c435762841 (403): on en/places/moel-hiraddug.html, en/places/moel-hiraddug.html, en/places/moel-hiraddug.html
 - https://museum.wales/collections/online/object/357723a2-0fc8-3041-b5ca-ce65e2144b2a/ (403): on en/towns/deganwy.html, en/towns/deganwy.html, cy/trefi/deganwy.html
 - https://museum.wales/collections/online/object/3725ef7b-e7b3-3490-97df-8a54c0f475ff (403): on en/events/the-first-railway-locomotive.html, en/events/the-first-railway-locomotive.html, en/events/the-first-railway-locomotive.html
 - https://museum.wales/collections/online/object/38cd1cd6-fd7a-314d-9c92-4dbe3dc7ee45/Crystal-Palace-Challenge-Trophy (403): on en/people/caradog-griffith-rhys-jones.html, en/people/caradog-griffith-rhys-jones.html, en/people/caradog-griffith-rhys-jones.html
@@ -2841,6 +1363,7 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://museum.wales/collections/online/object/d8fa68ad-60f4-3c43-89e4-dd8f09ab7b49 (403): on en/towns/tywyn.html, en/towns/tywyn.html, cy/trefi/tywyn.html
 - https://museum.wales/collections/online/object/d9c419f5-40e5-35c8-ab95-63d0ce3c0af8 (403): on en/places/druids-circle-penmaenmawr.html, en/places/druids-circle-penmaenmawr.html, en/events/the-axe-factory-at-graig-lwyd.html
 - https://museum.wales/collections/online/object/d9cb0282-75c4-35f7-af1f-7225ed27ac23/Medieval-copper-alloy-crucifix/footer/ (403): on en/places/cricieth.html, en/places/cricieth.html, cy/lleoedd/cricieth.html
+- https://museum.wales/collections/online/object/ddbb7b5e-c8e8-3cf4-8b1c-ad9e828206b8/Early-Medieval-copper-alloy-bell (403): on en/books-and-authors-online.html, en/online-sources.html, en/long-reads/saints-bells.html
 - https://museum.wales/collections/online/object/dea4baf0-0a01-304a-9656-52d8c3c6a7b4 (403): on en/people/william-preece.html, en/people/william-preece.html, cy/pobl/william-preece.html
 - https://museum.wales/collections/online/object/e02e6365-7a5a-3cc0-89fe-aacd20494655 (403): on en/long-reads/wealth-of-the-west.html, en/long-reads/wealth-of-the-west.html, cy/erthyglau/cyfoeth-y-gorllewin.html
 - https://museum.wales/collections/online/object/e0c3c586-5655-3167-9616-6758e5204836/Late-Iron-Age-copper-alloy-terret (403): on en/long-reads/chariot-burial.html, en/long-reads/chariot-burial.html, en/long-reads/chariot-burial.html
@@ -2850,6 +1373,7 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://museum.wales/collections/online/object/e9c375d6-9955-321a-a407-bdf8fa986dca (403): on en/places/dinorben.html, en/places/dinorben.html, en/places/dinorben.html
 - https://museum.wales/collections/online/object/eba4b57c-c9ea-3006-adbf-b9c47532665f (403): on en/people/parri-ddall.html, en/people/parri-ddall.html, en/people/parri-ddall.html
 - https://museum.wales/collections/online/object/ed630e34-4028-3378-8645-2e5da2ef2c60/ (403): on en/people/thomas-jones-pencerrig.html, en/people/thomas-jones-pencerrig.html, en/people/thomas-jones-pencerrig.html
+- https://museum.wales/collections/online/object/ee0f758e-b7dc-3419-8c37-b4f1e591dacf/ECM-Clocaenog-Similinus-Tovisacus-Stone (403): on en/people/saints-of-dyffryn-clwyd.html, en/people/saints-of-dyffryn-clwyd.html, en/people/saints-of-dyffryn-clwyd.html
 - https://museum.wales/collections/online/object/f4abd0cc-fa6b-3267-ad6c-2502fd012fc8 (403): on en/long-reads/lovespoons.html, en/long-reads/lovespoons.html, cy/erthyglau/llwyau-caru.html
 - https://museum.wales/collections/online/object/f8564fe3-824f-33b6-9184-fa11613b03a0 (403): on en/places/dyfi-furnace.html, en/places/dyfi-furnace.html, cy/lleoedd/dyfi-furnace.html
 - https://museum.wales/collections/online/object/ff87983f-f165-3841-8bc4-28b3714fe5d3/Crwth/ (403): on en/long-reads/crwth-and-pibgorn.html, en/long-reads/crwth-and-pibgorn.html, cy/erthyglau/y-crwth-a-r-pibgorn.html
@@ -2905,6 +1429,7 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://museum.wales/wool/about/ (403): on en/topics/industry.html, en/topics/industry.html, en/places/wool-museum.html
 - https://newspapers.library.wales/ (403): on index.html, en/family-history.html, en/family-history.html
 - https://newspapers.library.wales/browse/4021860 (403): on en/archives.html, en/archives.html, en/archives.html
+- https://newspapers.library.wales/search?query=Twmbarlwm (403): on en/places/twmbarlwm.html, en/places/twmbarlwm.html, cy/lleoedd/twmbarlwm.html
 - https://newspapers.library.wales/view/3111590/3111595/55/ (403): on en/towns/brynamman.html, en/towns/brynamman.html, cy/trefi/brynamman.html
 - https://newspapers.library.wales/view/3112409/3112410/20/ (403): on en/towns/brynamman.html, en/towns/brynamman.html, cy/trefi/brynamman.html
 - https://newspapers.library.wales/view/3117801/3117805/66/ (403): on en/towns/brynamman.html, en/towns/brynamman.html, en/towns/brynamman.html
@@ -2913,6 +1438,7 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://newspapers.library.wales/view/3305912/3305915/19/ (403): on en/battles/the-mold-riot.html, en/battles/the-mold-riot.html, en/battles/the-mold-riot.html
 - https://newspapers.library.wales/view/3491093/3491095/36/ (403): on en/long-reads/ystafell-fach-stone.html, en/long-reads/ystafell-fach-stone.html, en/long-reads/ystafell-fach-stone.html
 - https://newspapers.library.wales/view/3562090/3562097 (403): on en/people/love-jones-parry.html, en/people/love-jones-parry.html, en/people/love-jones-parry.html
+- https://newspapers.library.wales/view/3631595/3631598/20/ (403): on en/books-and-authors-online.html, en/online-sources.html, en/long-reads/scotch-cattle.html
 - https://newspapers.library.wales/view/3690331/3690335/33/ (403): on en/long-reads/builth-longhouses.html, en/long-reads/builth-longhouses.html, cy/erthyglau/tai-hir-buallt.html
 - https://newspapers.library.wales/view/3853206/3853210/28/ (403): on en/events/the-church-in-wales.html, en/events/the-church-in-wales.html, en/battles/the-tithe-war-mochdre.html
 - https://newspapers.library.wales/view/3977391/3977392 (403): on en/places/senghennydd.html, en/places/senghennydd.html, en/events/senghenydd.html
@@ -2922,16 +1448,15 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://orca.cardiff.ac.uk/id/eprint/119115/1/08%20Dylan%20Foster%20Evans-DFE.pdf (403): on recon/conwy/index.html
 - https://orca.cardiff.ac.uk/id/eprint/120544/1/05-Arch_Camb_168_SeamanLane_109-135r.pdf (403): on en/books-and-authors-online.html, en/online-sources.html, en/long-reads/wealth-of-the-west.html
 - https://orca.cardiff.ac.uk/id/eprint/121115/1/energies-12-01035.pdf (403): on en/long-reads/wales-water-and-power.html, en/long-reads/wales-water-and-power.html, cy/erthyglau/dwr-a-phwer-cymru.html
+- https://orca.cardiff.ac.uk/id/eprint/186992/ (403): on en/places/pen-dinas.html, en/places/pen-dinas.html, en/places/pen-dinas.html
 - https://orca.cardiff.ac.uk/id/eprint/32539/ (403): on en/books-and-authors-tudor.html, en/people/william-herbert-earl-of-pembroke.html, en/people/william-herbert-earl-of-pembroke.html
 - https://orca.cardiff.ac.uk/id/eprint/37324/ (403): on en/towns/caerleon.html, en/towns/caerleon.html, cy/trefi/caerleon.html
 - https://orca.cardiff.ac.uk/id/eprint/47140/ (403): on en/long-reads/iron-and-tinplate.html, en/long-reads/iron-and-tinplate.html, en/long-reads/iron-and-tinplate.html
 - https://oro.open.ac.uk/61278/1/13834681.pdf (403): on en/long-reads/the-carol-at-caerwys.html, en/long-reads/the-carol-at-caerwys.html, en/long-reads/the-carol-at-caerwys.html
 - https://oro.open.ac.uk/65433/ (403): on en/books-and-authors-industry.html, en/books-and-authors-industry.html, en/towns/brynmawr.html
 - https://ota.bodleian.ox.ac.uk/repository/xmlui/handle/20.500.12024/A17946 (timed out): on en/welsh-overseas.html, en/welsh-overseas.html, en/welsh-overseas.html
+- https://oxrep.classics.ox.ac.uk/popup.php?ste=16 ([Errno 111] Connection refused): on en/towns/pumsaint.html, en/towns/pumsaint.html, en/towns/pumsaint.html
 - https://papuraunewydd.llyfrgell.cymru/ (403): on cy/online-sources.html, cy/index.html
-- https://pdht.org/a-brief-history-of-pembroke-dock/ (Remote end closed connection without response): on en/events/pembroke-dock.html, en/events/pembroke-dock.html, en/events/pembroke-dock.html
-- https://pdht.org/hms-erebus-from-dockyard-to-discovery/ (Remote end closed connection without response): on en/events/pembroke-dock.html, en/events/pembroke-dock.html, en/events/pembroke-dock.html
-- https://pdht.org/hms-erebus-the-welsh-connection/ (Remote end closed connection without response): on en/events/pembroke-dock.html, en/events/pembroke-dock.html, en/events/pembroke-dock.html
 - https://peacepetition.library.wales (403): on en/books-and-authors-online.html, en/online-sources.html, en/long-reads/voice-for-peace.html
 - https://peacepetition.library.wales/ (403): on en/family-history.html, en/family-history.html, en/family-history.html
 - https://places.library.wales/ (403): on en/family-history.html, en/family-history.html, cy/family-history.html
@@ -2940,19 +1465,8 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://press.museum.wales/news/rare-roman-treasure-found-on-dig-in-ceredigion (403): on en/towns/borth.html, en/towns/borth.html, en/towns/borth.html
 - https://press.museum.wales/news/shipwrecked-treasures-displayed-in-new-exhibition-in-swansea (403): on en/books-and-authors-online.html, en/online-sources.html, en/long-reads/ann-francis.html
 - https://prod.british-history.ac.uk/node/101347 (504): on en/people/macsen-wledig.html, en/people/macsen-wledig.html, en/long-reads/coins.html
-- https://pssauk.org/public-sculpture-of-britain/biography/kelly-christopher/ (Remote end closed connection without response): on en/places/westgate.html, en/places/westgate.html, en/events/newport-and-rebecca.html
-- https://pssauk.org/public-sculpture-of-britain/biography/thornycroft-thomas/ (Remote end closed connection without response): on en/people/buddug.html, en/people/buddug.html, en/events/mon-is-saved-by-boudica.html
-- https://pssauk.org/woman/betty-campbell/ (Remote end closed connection without response): on en/people/betty-campbell.html, en/people/betty-campbell.html, en/people/betty-campbell.html
 - https://quod.lib.umich.edu/e/eebo/A47085.0001.001/1:6?rgn=div1&view=fulltext (403): on en/long-reads/welsh-dictionaries.html, en/long-reads/welsh-dictionaries.html, cy/erthyglau/y-geiriaduron-cymraeg.html
 - https://railscot.co.uk/locations/B/Builth_Road_Low_Level (403): on en/long-reads/mid-wales-railway.html, en/long-reads/mid-wales-railway.html, cy/erthyglau/rheilffordd-canolbarth-cymru.html
-- https://rcahmw.gov.uk/ (520): on index.html, en/online-sources.html, en/archives.html
-- https://rcahmw.gov.uk/at-the-cocks-crow-y-plygain-an-early-morning-christmas-service-in-wales/ (520): on en/books-and-authors-online.html, en/online-sources.html, en/long-reads/the-carol-at-caerwys.html
-- https://rcahmw.gov.uk/cable-laying-project-leads-to-the-identification-of-a-15th-17th-century-fish-trap-in-north-wales/ (520): on en/people/cynbryd.html, en/people/cynbryd.html, en/people/cynbryd.html
-- https://rcahmw.gov.uk/historic-wales-beta-exploring-the-past-through-maps/ (520): on en/archives.html, en/archives.html, en/long-reads/place-names-2026.html
-- https://rcahmw.gov.uk/in-the-steps-of-owain-glyndwr/ (520): on en/places/glyndyfrdwy.html, en/3d/glyndyfrdwy.html, cy/lleoedd/glyndyfrdwy.html
-- https://rcahmw.gov.uk/kate-roberts-and-caer-gors/ (520): on en/people/kate-roberts.html, en/people/kate-roberts.html, en/people/kate-roberts.html
-- https://rcahmw.gov.uk/on-the-trail-of-owain-glyndwr-sycharth-and-machynlleth/ (520): on en/places/sycharth.html, en/3d/sycharth.html, cy/lleoedd/sycharth.html
-- https://rcahmw.gov.uk/submerged-forests-shipwrecks-and-sarns-exploring-the-mythical-kingdom-of-cantrer-gwaelod/ (520): on en/towns/borth.html, en/towns/borth.html, en/towns/borth.html
 - https://research.aber.ac.uk/en/datasets/bartrum-genealogical-project/ (403): on en/family-history.html, en/family-history.html, en/family-history.html
 - https://research.aber.ac.uk/en/persons/patrick-sims-williams/ (403): on en/long-reads/pytheas.html, en/long-reads/pytheas.html, cy/erthyglau/pytheas-a-r-brythoniaid.html
 - https://research.aber.ac.uk/en/publications/yr-ysbryd-canu-diwygiad-llangeitho-williams-pantycelyn-ar-emyn/ (403): on en/towns/llangeitho.html, en/towns/llangeitho.html, en/people/pantycelyn.html
@@ -2964,113 +1478,144 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://reviews.history.ac.uk/review/1800/print/ (403): on en/places/library.html, en/places/library.html, en/places/library.html
 - https://rnli.org/find-my-nearest/lifeboat-stations/horton-and-port-eynon-lifeboat-station/station-history-horton-and-port-eynon (403): on en/towns/port-eynon.html, en/towns/port-eynon.html, en/towns/port-eynon.html
 - https://rnli.org/find-my-nearest/lifeboat-stations/rhyl-lifeboat-station/station-history-rhyl (403): on en/towns/rhyl.html, en/towns/rhyl.html, en/towns/rhyl.html
+- https://rnli.org/magazine/magazine-featured-list/2016/december/saving-the-nafsiporos-50-years-on-from-one-of-the-most-epic-rescues-in-rnli-history (403): on en/books-and-authors-online.html, en/online-sources.html, en/long-reads/anglesey-lifeboats-nafsiporos.html
+- https://rnli.org/magazine/magazine-featured-list/2023/december/200-voices-graham-drinkwater (403): on en/long-reads/anglesey-lifeboats-nafsiporos.html, en/long-reads/anglesey-lifeboats-nafsiporos.html, cy/erthyglau/badau-achub-mon-a-r-nafsiporos.html
 - https://rsis.ramsar.org/ris/535 (418): on en/towns/bala.html, en/towns/bala.html, en/people/ceridwen.html
 - https://sacred-texts.com/neu/celt/bim1/bim1009.htm (403): on en/long-reads/druids.html, en/long-reads/druids.html, en/long-reads/druids.html
 - https://sacred-texts.com/neu/celt/bim1/bim1018.htm (403): on en/people/llywelyn-sion.html, en/people/llywelyn-sion.html, en/long-reads/was-iolo-a-forger.html
 - https://sacred-texts.com/neu/celt/mab/mab23.htm (403): on en/people/caratacus.html, en/people/caratacus.html, en/people/bran-fendigaid.html
-- https://scalar.usc.edu/works/praxis-of-social-imaginaries/media/topography_ireland.pdf ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)): on en/people/ffraid.html, en/people/ffraid.html, en/people/ffraid.html
 - https://search.worldcat.org/title/41312154 (403): on en/long-reads/dust-veil.html, en/long-reads/dust-veil.html, cy/erthyglau/y-llen-lwch-a-r-fad-felen.html
 - https://sites.nd.edu/manuscript-studies/tag/teacher (403): on en/people/rhodri-mawr.html, en/people/rhodri-mawr.html, en/events/merfyn-frych.html
 - https://substack.com/@willhayward (403): on en/wales-today.html, cy/wales-today.html
 - https://swanseagrand.co.uk/article/5341/The-history-of-Swansea-Grand-Theatre (403): on en/people/catherine-zeta-jones.html, en/people/catherine-zeta-jones.html, cy/pobl/catherine-zeta-jones.html
+- https://telsociety.org.uk/about-lawrence/places-to-visit/lawrence-family-homes/tremadog (521): on en/towns/porthmadog.html, en/towns/porthmadog.html, en/people/t-e-lawrence.html
 - https://thecollector.com/real-king-arthur-athrwys-gwent (429): on en/people/caleb-howells.html, en/people/caleb-howells.html, en/people/caleb-howells.html
 - https://thecoracle.com/spa-towns-of-mid-wales-i-llanwrtyd-wells-llandrindod-wells-llangammarch-wells-builth-wells/ (403): on en/long-reads/llanwrtyd-wells.html, en/long-reads/llanwrtyd-wells.html, en/long-reads/llanwrtyd-wells.html
-- https://ucmp.berkeley.edu/ordovician/ordovician.php (timed out): on en/places/caerdrewyn.html, en/places/caerdrewyn.html, en/places/caerytwr.html
 - https://uk.bookshop.org/a/18907/9780140284751 (403): on en/a-z.html, en/onthisday.html, en/wales-in-10.html
 - https://uk.bookshop.org/a/18907/9780140443394 (403): on en/family-history.html, en/battles.html, en/topics/war.html
 - https://uk.bookshop.org/a/18907/9780199218783 (403): on en/symbols.html, en/people/gwydre.html, en/people/ysbaddaden.html
 - https://university.open.ac.uk/scotland/news/blogs/jennie-lee-mp-minister-rebel-fighter-open-university-champion (403): on en/people/aneurin-bevan.html, en/people/aneurin-bevan.html, en/people/aneurin-bevan.html
-- https://viewer.library.wales/1500591 (503): on en/places/coleg-harlech.html, en/places/coleg-harlech.html
-- https://viewer.library.wales/1533536 (503): on en/places/coleg-harlech.html, en/places/coleg-harlech.html, cy/lleoedd/coleg-harlech.html
-- https://viewer.library.wales/4385000 (503): on en/texts/addaon.html, en/texts/addaon.html, en/texts/addaon.html
-- https://viewer.library.wales/4392256 (503): on en/texts/myrddin-wyllt.html, en/texts/myrddin-wyllt.html, en/texts/myrddin-wyllt.html
-- https://viewer.library.wales/4396205 (503): on en/texts/auguries.html, en/texts/auguries.html, en/texts/auguries.html
-- https://viewer.library.wales/4397453 (503): on en/texts/six-ages.html, en/texts/six-ages.html, cy/testunau/six-ages.html
-- https://viewer.library.wales/4524131 (503): on en/texts/knights.html, en/texts/knights.html, en/texts/knights.html
-- https://viewer.library.wales/6106403 (503): on en/texts/march.html, en/texts/march.html, en/texts/march.html
-- https://viewer.library.wales/6297134 (503): on en/texts/treasures.html, en/texts/treasures.html, cy/testunau/treasures.html
 - https://visionofbritain.org.uk/census/Cen_Guide/13 ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)): on en/family-history.html, en/family-history.html, en/long-reads/language.html
-- https://visionofbritain.org.uk/census/EW1901GEN/13 ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)): on en/events/welsh-in-the-census.html, en/events/welsh-in-the-census.html, en/events/welsh-in-the-census.html
+- https://visionofbritain.org.uk/census/EW1901GEN/13 (timed out): on en/events/welsh-in-the-census.html, en/events/welsh-in-the-census.html, en/events/welsh-in-the-census.html
 - https://visionofbritain.org.uk/travellers/Cambrensis_Desc/6 (timed out): on en/places/bethlehem.html, en/places/bethlehem.html, en/3d/aberffraw.html
-- https://visionofbritain.org.uk/travellers/Cambrensis_Tour/11 (timed out): on en/people/gwenllian.html, en/people/gwenllian.html, en/long-reads/longbow.html
-- https://visionofbritain.org.uk/unit/10375940 ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)): on en/towns/llandaff.html, en/towns/llandaff.html, cy/trefi/llandaff.html
-- https://walesher1974.org/herumd.php?docid=301449572&group=CPAT&level=3 (timed out): on en/places/dolforwyn.html, en/3d/dolforwyn.html, cy/lleoedd/dolforwyn.html
-- https://web.archive.org/web/20041116124659/http://www.gtj.org.uk/item.php?lang=en&id=17975&t=1 (timed out): on en/people/aneirin.html, en/people/aneirin.html, en/people/aneirin.html
-- https://web.archive.org/web/20050410190306/http://www.bbc.co.uk/wales/historyhunters/locations/pages/1_3_parys_mountain.shtml (_ssl.c:994: The handshake operation timed out): on en/towns/amlwch.html, en/towns/amlwch.html, en/towns/amlwch.html
+- https://visionofbritain.org.uk/travellers/Cambrensis_Tour/11 ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)): on en/people/gwenllian.html, en/people/gwenllian.html, en/long-reads/longbow.html
+- https://visionofbritain.org.uk/unit/10375940 (timed out): on en/towns/llandaff.html, en/towns/llandaff.html, cy/trefi/llandaff.html
+- https://walesher1974.org/herumd.php?docid=301449572&group=CPAT&level=3 ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)): on en/places/dolforwyn.html, en/3d/dolforwyn.html, cy/lleoedd/dolforwyn.html
+- https://web.archive.org/web/20010419231311/http://www.minersadvice.co.uk/tower.htm ([Errno 111] Connection refused): on en/events/the-miners-buy-tower.html, en/events/the-miners-buy-tower.html, en/events/the-miners-buy-tower.html
+- https://web.archive.org/web/20050410190306/http://www.bbc.co.uk/wales/historyhunters/locations/pages/1_3_parys_mountain.shtml ([Errno 111] Connection refused): on en/towns/amlwch.html, en/towns/amlwch.html, en/towns/amlwch.html
+- https://web.archive.org/web/20051027191019/http://www.llgc.org.uk/Ymgyrchu/Dwr/Tryweryn/index-e.htm ([Errno 111] Connection refused): on en/people/gwynfor-evans.html, en/people/gwynfor-evans.html, en/people/gwynfor-evans.html
 - https://web.archive.org/web/20051229202048/http://www.lamp.ac.uk/celtic/Samson.htm ([Errno 111] Connection refused): on en/people/tydecho.html, en/people/tydecho.html, en/people/samson.html
+- https://web.archive.org/web/20060205091429/http://www.bbc.co.uk/wales/southwest/halloffame/showbiz/robbrydon.shtml ([Errno 111] Connection refused): on en/towns/porthcawl.html, en/towns/porthcawl.html, en/people/rob-brydon.html
+- https://web.archive.org/web/20060310232125/http://celticdesignstudio.co.uk/the-banc-tynddol-sun-disc.html ([Errno 111] Connection refused): on en/places/cwmystwyth.html, en/places/cwmystwyth.html, en/places/cwmystwyth.html
 - https://web.archive.org/web/20060520131721/http://www.antiquity.cc/ProjGall/timberlake/index.html ([Errno 111] Connection refused): on en/places/cwmystwyth.html, en/places/cwmystwyth.html, en/places/cwmystwyth.html
-- https://web.archive.org/web/20060525183420/http://www.bbc.co.uk/wales/northwest/sites/history/pages/parysmountain.shtml ([Errno 111] Connection refused): on en/towns/amlwch.html, en/towns/amlwch.html, en/towns/amlwch.html
-- https://web.archive.org/web/20060627175029/http://www.bbc.co.uk/wales/southeast/halloffame/historical_figures/william_price.shtml (timed out): on en/towns/llantrisant.html, en/towns/llantrisant.html, en/towns/llantrisant.html
+- https://web.archive.org/web/20060525183420/http://www.bbc.co.uk/wales/northwest/sites/history/pages/parysmountain.shtml (_ssl.c:994: The handshake operation timed out): on en/towns/amlwch.html, en/towns/amlwch.html, en/towns/amlwch.html
+- https://web.archive.org/web/20060627175029/http://www.bbc.co.uk/wales/southeast/halloffame/historical_figures/william_price.shtml ([Errno 111] Connection refused): on en/towns/llantrisant.html, en/towns/llantrisant.html, en/towns/llantrisant.html
+- https://web.archive.org/web/20060826222150/http://www.museumwales.ac.uk/en/slate/ ([Errno 111] Connection refused): on en/towns/llanberis.html, en/towns/llanberis.html, en/towns/llanberis.html
+- https://web.archive.org/web/20070209020111/http://www.cpat.org.uk/educate/guides/caerdrew/w_caerdr.htm (_ssl.c:994: The handshake operation timed out): on en/royal-palaces.html, en/royal-palaces.html, en/places/caerdrewyn.html
+- https://web.archive.org/web/20070930232055/http://www.swan.ac.uk/english/crew/welshwriters/glewis.htm ([Errno 111] Connection refused): on en/people/gwyneth-lewis.html, en/people/gwyneth-lewis.html, en/people/gwyneth-lewis.html
+- https://web.archive.org/web/20071009012426/http://www.friendsofpilleth.co.uk/church.htm ([Errno 111] Connection refused): on en/places/pilleth.html, en/places/pilleth.html, en/places/pilleth.html
+- https://web.archive.org/web/20071127060709/http://www7.nationalgeographic.com/ngm/0603/feature3/index.html ([Errno 111] Connection refused): on en/people/llywelyn-ap-gruffudd-fychan.html, en/people/llywelyn-ap-gruffudd-fychan.html, en/people/llywelyn-ap-gruffudd-fychan.html
+- https://web.archive.org/web/20071203124148/http://www.lewis-clark.org/content/content-article.asp?ArticleID=832 ([Errno 111] Connection refused): on en/people/gruff-rhys.html, en/people/gruff-rhys.html, en/people/john-evans-waunfawr.html
 - https://web.archive.org/web/20080110235004/http://www.bbc.co.uk/wales/history/sites/st_david/pages/life.shtml ([Errno 111] Connection refused): on en/people/non.html, en/people/non.html, en/texts/buchedd-dewi.html
-- https://web.archive.org/web/20080514114019/http://www.bbc.co.uk/wales/southwest/sites/eisteddfod/pages/steelworks.shtml ([Errno 111] Connection refused): on en/events/the-abbey-works.html, en/events/the-abbey-works.html, en/events/tinopolis.html
-- https://web.archive.org/web/20080514215243/http://www.castlehotelneath.co.uk/history.htm (timed out): on en/towns/neath.html, en/towns/neath.html, en/towns/neath.html
 - https://web.archive.org/web/20080516132314/http://www.donaldgordon.org/projects/royalop.htm ([Errno 111] Connection refused): on en/places/wmc.html, en/places/wmc.html, en/places/wmc.html
 - https://web.archive.org/web/20080715163303/http://www.jesus.ox.ac.uk/history/welsh.php ([Errno 111] Connection refused): on en/universities.html, en/universities.html, en/people/charles-edwards.html
 - https://web.archive.org/web/20080820231910/http://webapps.rhondda-cynon-taf.gov.uk/heritagetrail/rhondda/tonypandy/tonypandy.htm ([Errno 111] Connection refused): on en/towns/tonypandy.html, en/towns/tonypandy.html, en/towns/tonypandy.html
-- https://web.archive.org/web/20101206031034/http://www.llgc.org.uk/ymgyrchu/Datganoli/PlaidCymru/index-e.htm ([Errno 111] Connection refused): on en/towns/pwllheli.html, en/towns/pwllheli.html, en/towns/pwllheli.html
+- https://web.archive.org/web/20080924160549/http://www.bbc.co.uk/wales/northwest/sites/history/pages/romanremains.shtml ([Errno 111] Connection refused): on en/places/caerytwr.html, en/places/caerytwr.html, en/places/caerytwr.html
+- https://web.archive.org/web/20080926163857/http://www.bbc.co.uk/wales/southwest/sites/pontarddulais/pages/rebecca_riots2.shtml ([Errno 111] Connection refused): on en/events/rebecca-rides.html, en/events/rebecca-rides.html, en/events/rebecca-rides.html
+- https://web.archive.org/web/20081010030911/http://www.britishmuseum.org/explore/highlights/highlight_objects/pe_prb/t/the_mold_gold_cape.aspx ([Errno 111] Connection refused): on en/places/mold.html, en/places/mold.html, en/places/mold.html
+- https://web.archive.org/web/20081206133040/http://www.bbc.co.uk/wales/southeast/sites/caldicot/pages/article_rlapthorn.shtml ([Errno 111] Connection refused): on en/towns/caldicot.html, en/towns/caldicot.html, en/towns/caldicot.html
+- https://web.archive.org/web/20081226045605/http://www.bardsey.org/cymraeg/bardsey/welcome.asp ([Errno 111] Connection refused): on en/people/elgar.html, en/people/elgar.html, en/places/enlli.html
+- https://web.archive.org/web/20090205213452/http://www.bbc.co.uk/wales/religion/sites/timeline/pages/religion_in_wales_11.shtml ([Errno 111] Connection refused): on en/events/sunday-closing-act.html, en/events/sunday-closing-act.html, en/events/sunday-closing-act.html
+- https://web.archive.org/web/20090216112313/http://wmc.org.uk/index.cfm?UUID=D1A492FF-65B8-F208-5711DE6C8A2D1DAA (_ssl.c:994: The handshake operation timed out): on en/people/gwyneth-lewis.html, en/people/gwyneth-lewis.html, en/places/wmc.html
+- https://web.archive.org/web/20091126110428/http://www.wru.co.uk/22630.php ([Errno 111] Connection refused): on en/people/tasker-watkins.html, en/people/tasker-watkins.html, en/places/stadiwm.html
+- https://web.archive.org/web/20100216010832/http://www.heneb.co.uk/llynhlc/llynhlcareasenglish/Bardsey1.html ([Errno 111] Connection refused): on en/towns/aberdaron.html, en/towns/aberdaron.html, en/towns/aberdaron.html
+- https://web.archive.org/web/20100803051500/http://www.srgw.demon.co.uk/CremSoc/History/HistSocy.html ([Errno 111] Connection refused): on en/people/william-price.html, en/people/william-price.html, en/people/william-price.html
 - https://web.archive.org/web/20110109005237/http://www.vam.ac.uk/collections/theatre_performance/features/history_of_musicals/the_stars/ivor_novello/index.html ([Errno 111] Connection refused): on en/people/ivor-novello.html, en/people/ivor-novello.html, en/people/ivor-novello.html
+- https://web.archive.org/web/20110310082638/http://www.museumwales.ac.uk/en/911 ([Errno 111] Connection refused): on en/people/mererid-hopwood.html, en/people/mererid-hopwood.html, en/people/mererid-hopwood.html
 - https://web.archive.org/web/20110523030859/http://www.eisteddfod.org.uk/english/content.php?nID=55 ([Errno 111] Connection refused): on en/towns/neath.html, en/towns/neath.html, cy/trefi/neath.html
-- https://web.archive.org/web/20110724185643/http://www.bridgend.gov.uk/web/groups/public/documents/services/048216.hcsp (_ssl.c:994: The handshake operation timed out): on en/towns/bridgend.html, en/towns/bridgend.html, en/people/david-emanuel.html
-- https://web.archive.org/web/20110916114757/http://www.coflein.gov.uk/en/site/33/details/CARDIFF+CASTLE/ ([Errno 111] Connection refused): on en/towns/cardiff.html, en/towns/cardiff.html, en/towns/cardiff.html
-- https://web.archive.org/web/20120129092402/http://www.walesonline.co.uk/news/welsh-politics/welsh-politics-news/2009/12/01/profile-of-carwyn-jones-91466-25292414/ (_ssl.c:994: The handshake operation timed out): on en/people/carwyn-jones.html, en/people/carwyn-jones.html, cy/pobl/carwyn-jones.html
+- https://web.archive.org/web/20110605021438/http://www.deremilitari.org/resources/sources/owainglyndwr.htm ([Errno 111] Connection refused): on en/towns/aberystwyth.html, en/towns/aberystwyth.html, en/towns/crickhowell.html
+- https://web.archive.org/web/20110606110332/http://tps.cr.nps.gov/nhl/detail.cfm?ResourceId=-248779612&ResourceType=Building ([Errno 111] Connection refused): on en/people/john-ap-john.html, en/people/john-ap-john.html, en/people/lewis-evans-mapmaker.html
+- https://web.archive.org/web/20110708111456/http://www.caerwys-town.com/thomaswynne.html ([Errno 111] Connection refused): on en/people/lewis-evans-mapmaker.html, en/people/lewis-evans-mapmaker.html, en/events/the-caerwys-eisteddfod.html
+- https://web.archive.org/web/20110718143934/http://webapps.rhondda-cynon-taff.gov.uk/heritagetrail/cynon/mountain_ash/mountainash.htm ([Errno 111] Connection refused): on en/towns/mountain-ash.html, en/towns/mountain-ash.html, en/towns/mountain-ash.html
+- https://web.archive.org/web/20110722094439/http://wru.co.uk/14256.php?player=33335&includeref=dynamic ([Errno 111] Connection refused): on en/people/sam-warburton.html, en/people/sam-warburton.html, en/people/sam-warburton.html
+- https://web.archive.org/web/20110724185643/http://www.bridgend.gov.uk/web/groups/public/documents/services/048216.hcsp ([Errno 111] Connection refused): on en/towns/bridgend.html, en/towns/bridgend.html, en/people/david-emanuel.html
+- https://web.archive.org/web/20110928063648/http://webapps.rhondda-cynon-taf.gov.uk/heritagetrail/big_anthem_fawr/anthem_baf.htm ([Errno 111] Connection refused): on en/towns/maesteg.html, en/towns/maesteg.html, en/towns/pontypridd.html
 - https://web.archive.org/web/20120401083044/http://www.coflein.gov.uk/en/site/95692/details/ABER+CASTLE+OR+PEN-Y-MWD+MOUND/ ([Errno 111] Connection refused): on en/people/gwenllian-ferch-llywelyn.html, en/people/gwenllian-ferch-llywelyn.html, en/events/dafydd-prince-of-wales.html
+- https://web.archive.org/web/20120409142240/http://www.le.ac.uk/ulas/publications/2001_Ann_Report_projects/port_talbot.html ([Errno 111] Connection refused): on en/towns/port-talbot.html, en/towns/port-talbot.html, en/towns/port-talbot.html
+- https://web.archive.org/web/20120612085348/http://arts.brighton.ac.uk/whats-on/student-shows/past-shows-and-events/celebrating-150-years-of-art-and-design ([Errno 111] Connection refused): on en/people/julien-macdonald.html, en/people/julien-macdonald.html, cy/pobl/julien-macdonald.html
+- https://web.archive.org/web/20120703003338/http://www.museumwales.ac.uk/en/roman ([Errno 111] Connection refused): on en/towns/caerleon.html, en/towns/caerleon.html, en/towns/caerleon.html
+- https://web.archive.org/web/20120815144757/http://www.carcanet.co.uk/np75.shtml ([Errno 111] Connection refused): on en/people/gwyneth-lewis.html, en/people/gwyneth-lewis.html, en/people/gillian-clarke.html
 - https://web.archive.org/web/20120819173945/http://www.coflein.gov.uk/en/site/306687/details/BONT+NEWYDD+CAVE;BONT-NEWYDD+CAVE;+PONTNEWYDD+CAVE/ ([Errno 111] Connection refused): on en/places/pontnewydd.html, en/places/pontnewydd.html, cy/lleoedd/pontnewydd.html
+- https://web.archive.org/web/20121018111405/http://www.heneb.co.uk/ffestiniogcharacter/ffeshisteng.html ([Errno 111] Connection refused): on en/towns/penrhyndeudraeth.html, en/towns/penrhyndeudraeth.html, en/towns/blaenau-ffestiniog.html
+- https://web.archive.org/web/20121113221455/http://www.bbc.co.uk/wales/southeast/tours/events/pages/doctorwho_s1e11.shtml?2 ([Errno 111] Connection refused): on en/places/wmc.html, en/places/wmc.html, cy/lleoedd/wmc.html
+- https://web.archive.org/web/20121225231946/http://www.bodelwyddan-castle.co.uk/history.html ([Errno 111] Connection refused): on en/towns/bodelwyddan.html, en/towns/bodelwyddan.html, en/towns/bodelwyddan.html
+- https://web.archive.org/web/20130103083509/http://www.bbc.co.uk/wales/southeast/sites/wmc/ (_ssl.c:994: The handshake operation timed out): on en/places/wmc.html, en/places/wmc.html, cy/lleoedd/wmc.html
+- https://web.archive.org/web/20130504114440/http://www.aber.ac.uk/en/development/alumniprofiles/some-notable-alumni/carwynjones/ ([Errno 111] Connection refused): on en/towns/bridgend.html, en/towns/bridgend.html, cy/trefi/bridgend.html
 - https://web.archive.org/web/20130922135530/http://www.museum.tv/archives/etv/W/htmlW/williamsray/williamsray.htm ([Errno 111] Connection refused): on en/people/raymond-williams.html, en/people/raymond-williams.html, en/people/raymond-williams.html
+- https://web.archive.org/web/20130930120845/http://www.museumwales.ac.uk/en/425/ ([Errno 111] Connection refused): on en/places/dinorwig.html, en/places/dinorwig.html, en/places/dinorwig.html
+- https://web.archive.org/web/20131203120031/http://www.trinityhouse.co.uk/lighthouses/lighthouse_list/mumbles.html ([Errno 111] Connection refused): on en/towns/mumbles.html, en/towns/mumbles.html, en/people/catherine-zeta-jones.html
+- https://web.archive.org/web/20131218080311/http://www.cofiadurcahcymru.org.uk/arch/query/page.php?watprn=GAT5550&dbname=gat&tbname=core ([Errno 111] Connection refused): on en/people/dafydd-ap-gruffudd.html, en/people/dafydd-ap-gruffudd.html, en/people/dafydd-ap-gruffudd.html
+- https://web.archive.org/web/20140107080453/http://www.museumwales.ac.uk/en/swansea/ ([Errno 111] Connection refused): on en/places/waterfront-museum.html, en/places/waterfront-museum.html, en/places/waterfront-museum.html
 - https://web.archive.org/web/20140417140930/http://www.itv.com/news/wales/story/2014-04-15/section-of-a477-to-officially-open-after-68m-upgrade ([Errno 111] Connection refused): on en/towns/llanddowror.html, en/towns/llanddowror.html, en/people/griffith-jones.html
+- https://web.archive.org/web/20140428073446/http://www.bbc.co.uk/wales/history/sites/themes/society/language_education.shtml ([Errno 111] Connection refused): on en/long-reads/language.html, en/long-reads/language.html, en/long-reads/welsh-not.html
 - https://web.archive.org/web/20140530084617/http://penarthtown.co.uk/civicinsignia.htm ([Errno 111] Connection refused): on en/towns/penarth.html, en/towns/penarth.html, en/people/ross-lovegrove.html
 - https://web.archive.org/web/20140714144426/http://www.museumwales.ac.uk/rhagor/article/1969 ([Errno 111] Connection refused): on en/trails/first-peoples.html, en/trails/first-peoples.html, en/places/trefignath-chambered-tomb.html
-- https://web.archive.org/web/20140716074712/http://www.britishmuseum.org/explore/highlights/highlight_objects/pe_prb/d/decorated_horse_jaw.aspx ([Errno 111] Connection refused): on en/events/the-beadmakers-of-nab-head.html, en/events/the-beadmakers-of-nab-head.html, en/events/art-in-kendricks-cave.html
-- https://web.archive.org/web/20141218140824/http://www.bracklaordnance.co.uk/ (timed out): on en/towns/bridgend.html, en/towns/bridgend.html, cy/trefi/bridgend.html
-- https://web.archive.org/web/20150222233255/http://sainwales.com/store/sain/sain-scd2718 ([Errno 111] Connection refused): on en/people/waldo-williams.html, en/people/waldo-williams.html, en/people/gwenallt.html
-- https://web.archive.org/web/20150723223040/https://www.llgc.org.uk/en/collections/digital-gallery/digitalmirror-manuscripts/the-middle-ages/blackbookofcarmarthen/ ([Errno 111] Connection refused): on en/archives.html, en/archives.html, en/towns/carmarthen.html
+- https://web.archive.org/web/20140901064142/http://www.usatoday.com/story/news/world/2014/08/31/nato-summit-heads-of-state-newport-wales/14524803/ ([Errno 111] Connection refused): on en/events/the-nato-summit.html, en/events/the-nato-summit.html, en/events/the-nato-summit.html
+- https://web.archive.org/web/20140904212141/http://www.theguardian.com/world/2014/sep/04/ukraine-nato-ceasefire-leaders-welcome-putin-poroshenko ([Errno 111] Connection refused): on en/events/the-nato-summit.html, en/events/the-nato-summit.html, en/events/the-nato-summit.html
+- https://web.archive.org/web/20141218140824/http://www.bracklaordnance.co.uk/ ([Errno 111] Connection refused): on en/towns/bridgend.html, en/towns/bridgend.html, cy/trefi/bridgend.html
+- https://web.archive.org/web/20150411225207/http://www.llgc.org.uk/ymgyrchu/Iaith/TyngedIaith/tynged.htm (_ssl.c:994: The handshake operation timed out): on en/explore-learning.html, en/explore-learning.html, en/onthisday.html
+- https://web.archive.org/web/20150717063914/http://www.coflein.gov.uk/en/site/91392/details/ABBEY+WORKS,+MARGAM+STEEL+WORKS,+MARGAM/ ([Errno 111] Connection refused): on en/towns/port-talbot.html, en/towns/port-talbot.html, en/towns/port-talbot.html
+- https://web.archive.org/web/20150723223040/https://www.llgc.org.uk/en/collections/digital-gallery/digitalmirror-manuscripts/the-middle-ages/blackbookofcarmarthen/ (_ssl.c:994: The handshake operation timed out): on en/archives.html, en/archives.html, en/towns/carmarthen.html
 - https://web.archive.org/web/20150914095653/http://www.100welshheroes.com/en/biography/jamesdeanbradfield ([Errno 111] Connection refused): on en/people/james-dean-bradfield.html, en/people/james-dean-bradfield.html, en/people/james-dean-bradfield.html
-- https://web.archive.org/web/20160303223507/http://www.coflein.gov.uk/en/site/27548/details/ST+DWYNWEN& ([Errno 111] Connection refused): on en/towns/newborough.html, en/towns/newborough.html, en/places/llysrhosyr.html
-- https://web.archive.org/web/20170620061117/http://www.cpat.org.uk/educate/guides/dinasb/dinasb.htm ([Errno 111] Connection refused): on en/towns/holt.html, en/towns/holt.html, en/places/dinasbran.html
-- https://web.archive.org/web/20170702053329/http://www.cilmeri.org/eng/?page_id=5 ([Errno 111] Connection refused): on en/people/gruffudd-ab-yr-ynad-coch.html, en/people/gruffudd-ab-yr-ynad-coch.html, en/places/cilmeri.html
-- https://web.archive.org/web/20170830234559/http://hansard.millbanksystems.com/written_answers/1955/dec/20/capital-of-principality-cardiff ([Errno 111] Connection refused): on en/towns/cardiff.html, en/towns/cardiff.html, en/towns/cardiff.html
-- https://web.archive.org/web/20180813144028/http://cadw.gov.wales/venuehire/weddingsandweddingphotography/?lang=en ([Errno 111] Connection refused): on en/places/plasmawr.html, en/places/plasmawr.html, en/places/plasmawr.html
+- https://web.archive.org/web/20160331091542/http://your.caerphilly.gov.uk/abervalleyheritage/visit-us/heritage-trail ([Errno 111] Connection refused): on en/places/senghennydd.html, en/places/senghennydd.html, en/places/senghennydd.html
+- https://web.archive.org/web/20160412051724/http://sondheim.org/student-competition/2011-2/ ([Errno 111] Connection refused): on en/people/taron-egerton.html, en/people/taron-egerton.html, en/people/taron-egerton.html
+- https://web.archive.org/web/20160420172820/http://www.independent.co.uk/news/people/profiles/catherine-zeta-jones-darling-bud-with-a-steely-core-2268655.html ([Errno 111] Connection refused): on en/people/catherine-zeta-jones.html, en/people/catherine-zeta-jones.html, en/people/catherine-zeta-jones.html
+- https://web.archive.org/web/20160424062429/http://cadw.gov.wales/historicenvironment/protection/worldheritage/blaenavon/?lang=en ([Errno 111] Connection refused): on en/books-and-authors-online.html, en/online-sources.html, en/topics/industry.html
+- https://web.archive.org/web/20160923191545/http://www.walesonline.co.uk/news/wales-news/new-welsh-language-bible---korea-2444886 ([Errno 111] Connection refused): on en/people/john-davies-mallwyd.html, en/people/john-davies-mallwyd.html, en/books/bible.html
+- https://web.archive.org/web/20161220064739/http://www.philological.bham.ac.uk/polverg/25eng.html ([Errno 111] Connection refused): on en/towns/milford-haven.html, en/towns/milford-haven.html, en/people/harri-tudur.html
 - https://web.archive.org/web/20181120222533/http://www.visitcardiff.com/about-cardiff/cardiff-history ([Errno 111] Connection refused): on en/towns/cardiff.html, en/towns/cardiff.html, en/towns/cardiff.html
-- https://web.archive.org/web/20190117151731/http://www.ucl.ac.uk:80/archaeology/cisp/database/stone/cilgn_1.html ([Errno 111] Connection refused): on en/places/cilgerran-castle.html, en/places/cilgerran-castle.html, en/long-reads/stones.html
+- https://web.archive.org/web/20190207034355/http://www.bbc.co.uk/blogs/wales/entries/a1b7c602-5c9b-3bc1-ba13-fd64dc068ffc ([Errno 111] Connection refused): on en/people/yr-arglwydd-rhys.html, en/people/yr-arglwydd-rhys.html, en/trails/song.html
+- https://web.archive.org/web/20190507111803/https://sainwales.com/store/sain/sain-scd-2372 ([Errno 111] Connection refused): on en/people/ryan-davies.html, en/people/ryan-davies.html, en/people/ryan-davies.html
+- https://web.archive.org/web/20190507193824/https://www.library.wales/davidlloydgeorge/ ([Errno 111] Connection refused): on en/people/lloyd-george.html, en/people/lloyd-george.html, en/places/llanystumdwy.html
+- https://web.archive.org/web/20190803031247/http://www.royalmintmuseum.org.uk/history/timeline/index.html ([Errno 111] Connection refused): on en/towns/llantrisant.html, en/towns/llantrisant.html, en/towns/llantrisant.html
+- https://web.archive.org/web/20190803110710/https://www.royalmint.com/aboutus/ ([Errno 111] Connection refused): on en/towns/llantrisant.html, en/towns/llantrisant.html, en/towns/llantrisant.html
+- https://web.archive.org/web/20190919082148/https://www.cardiff.ac.uk/news/view/654809-chancellor-steps-down ([Errno 111] Connection refused): on en/topics/science.html, en/topics/science.html, en/people/martin-evans.html
+- https://web.archive.org/web/2020/http://www.canolfanglyndwr.org/pennal-2.php ([Errno 111] Connection refused): on en/people/gruffudd-young.html, en/people/gruffudd-young.html, en/people/gruffudd-young.html
+- https://web.archive.org/web/2020/http://www.canolfanglyndwr.org/pennal-letter.php ([Errno 111] Connection refused): on en/books-and-authors-online.html, en/online-sources.html, en/long-reads/pennal-letter.html
 - https://web.archive.org/web/20200927110658/https://www.wrexham-history.com/saint-richard-gwyn-wrexham/ ([Errno 111] Connection refused): on en/people/richard-gwyn.html, en/people/richard-gwyn.html, en/people/richard-gwyn.html
 - https://web.archive.org/web/20210119201820/http://www.oxfordwelshmvc.org.uk/recordings/at%20home%20cd/panfornos.html ([Errno 111] Connection refused): on en/people/ryan-davies.html, en/people/ryan-davies.html, en/people/ryan-davies.html
+- https://web.archive.org/web/20210123210503/https://www.parliament.uk/about/living-heritage/transformingsociety/livinglearning/school/overview/reform1902-14/ (_ssl.c:994: The handshake operation timed out): on en/events/the-welsh-revolt.html, en/events/the-welsh-revolt.html, en/events/the-education-act.html
+- https://web.archive.org/web/20210129041540/https://www.ucl.ac.uk/archaeology/cisp/database/stone/ltwit_3.html ([Errno 111] Connection refused): on en/towns/llantwit-major.html, en/towns/llantwit-major.html, en/towns/llantwit-major.html
+- https://web.archive.org/web/20210308130200/https://www.bosworthbattlefield.org.uk/site-history/ ([Errno 111] Connection refused): on en/places/dale.html, en/places/dale.html, en/events/victory-at-bosworth.html
 - https://web.archive.org/web/20210414111300/https://lordslibrary.parliament.uk/royal-albert-hall-at-150/ ([Errno 111] Connection refused): on en/people/howard-winstone.html, en/people/howard-winstone.html, en/people/charlotte-church.html
-- https://web.archive.org/web/20211110161446/https://www.visitwales.com/en-us/things-do/attractions/tv-and-film-locations/lights-camera-action-welsh-film-and-tv-locations (_ssl.c:994: The handshake operation timed out): on en/events/dinorwig-quarry-closes.html, en/events/dinorwig-quarry-closes.html, cy/digwyddiadau/dinorwig-quarry-closes.html
-- https://web.archive.org/web/20220121110846/https://public.oed.com/blog/june-2016-update-release-notes-the-long-knife/ ([Errno 111] Connection refused): on en/people/gwrtheyrn.html, en/people/gwrtheyrn.html, en/people/gwrtheyrn.html
-- https://web.archive.org/web/20220221210701/https://www.bbc.co.uk/historyofthebbc/buildings/broadcasting-house-cardiff/ ([Errno 111] Connection refused): on en/towns/llandaff.html, en/towns/llandaff.html, en/towns/cardiff.html
-- https://web.archive.org/web/20230925074520/https://coflein.gov.uk/en/site/56668/ ([Errno 111] Connection refused): on en/long-reads/hillforts.html, en/long-reads/hillforts.html, en/long-reads/hillforts.html
-- https://web.archive.org/web/20231116173506/https://archiveshub.jisc.ac.uk/search/archives/9e1d660d-4ee7-3cbb-affe-6e80d028d727 ([Errno 111] Connection refused): on en/towns/tenby.html, en/towns/tenby.html, en/towns/tenby.html
-- https://web.archive.org/web/20240422192354/http://www.llechicymru.info/IPSLWJParry.english.htm ([Errno 111] Connection refused): on en/people/w-j-parry.html, en/people/w-j-parry.html, en/people/w-j-parry.html
+- https://web.archive.org/web/20210430160824/https://www.faw.cymru/en/news/new-visual-identity/ ([Errno 111] Connection refused): on en/events/wales-women-at-the-euros.html, en/events/wales-women-at-the-euros.html, en/legends/dragons.html
+- https://web.archive.org/web/20210516180636/https://www.hollywoodreporter.com/movies/movie-news/box-office-milestone-kingsman-crosses-792369/ ([Errno 111] Connection refused): on en/people/taron-egerton.html, en/people/taron-egerton.html, cy/pobl/taron-egerton.html
+- https://web.archive.org/web/20210823160852/https://coflein.gov.uk/en/site/268123/?term=FIBUA (_ssl.c:994: The handshake operation timed out): on en/long-reads/epynt.html, en/long-reads/epynt.html, cy/erthyglau/epynt.html
+- https://web.archive.org/web/20211110161446/https://www.visitwales.com/en-us/things-do/attractions/tv-and-film-locations/lights-camera-action-welsh-film-and-tv-locations ([Errno 111] Connection refused): on en/events/dinorwig-quarry-closes.html, en/events/dinorwig-quarry-closes.html, cy/digwyddiadau/dinorwig-quarry-closes.html
+- https://web.archive.org/web/20220707182055/https://www.dyfedarchaeology.org.uk/wp/discovery/projects/carmarthen/ ([Errno 111] Connection refused): on en/places/moridunum.html, en/places/moridunum.html, en/places/moridunum.html
+- https://web.archive.org/web/20220708132634/https://www.ucl.ac.uk/archaeology/cisp/database/stone/lgian_1.html ([Errno 111] Connection refused): on en/people/peris.html, en/people/peris.html, en/people/erfyl.html
+- https://web.archive.org/web/20220728141402/https://genome.ch.bbc.co.uk/34c9dd713c62428c970a490ef1d43746 ([Errno 111] Connection refused): on en/towns/new-quay.html, en/towns/new-quay.html, en/people/cerys-matthews.html
+- https://web.archive.org/web/20220916230416/https://www.thenational.wales/news/20075559.call-british-museum-return-mold-gold-cape/ ([Errno 111] Connection refused): on en/places/mold.html, en/places/mold.html, en/events/the-mold-gold-cape.html
+- https://web.archive.org/web/20220927100707/https://www.ucl.ac.uk/archaeology/cisp/database/stone/pmch1_1.html ([Errno 111] Connection refused): on en/towns/penmachno.html, en/towns/penmachno.html, en/towns/penmachno.html
+- https://web.archive.org/web/20220929122416/https://museum.wales/news/404/Origins-in-search-of-Early-Wales/ ([Errno 111] Connection refused): on en/places/paviland.html, en/places/paviland.html, en/events/the-red-lady-of-paviland.html
+- https://web.archive.org/web/20230331231830/https://www.nationalarchives.gov.uk/cabinetpapers/themes/employment-rationing.htm ([Errno 111] Connection refused): on en/long-reads/home-front-wales.html, en/long-reads/home-front-wales.html, en/long-reads/wales-at-war.html
+- https://web.archive.org/web/20230401162528/https://museum.wales/news/404/Origins-in-search-of-Early-Wales/ ([Errno 111] Connection refused): on en/people/red-lady-of-paviland.html, en/people/red-lady-of-paviland.html, en/people/red-lady-of-paviland.html
+- https://web.archive.org/web/20230925074520/https://coflein.gov.uk/en/site/56668/ (_ssl.c:994: The handshake operation timed out): on en/long-reads/hillforts.html, en/long-reads/hillforts.html, en/long-reads/hillforts.html
+- https://web.archive.org/web/20231116173506/https://archiveshub.jisc.ac.uk/search/archives/9e1d660d-4ee7-3cbb-affe-6e80d028d727 (_ssl.c:994: The handshake operation timed out): on en/towns/tenby.html, en/towns/tenby.html, en/towns/tenby.html
+- https://web.archive.org/web/2024/https://www.llangammarch.wales/epynt-clearances ([Errno 111] Connection refused): on en/people/john-penry.html, en/people/john-penry.html, en/places/epynt.html
 - https://web.archive.org/web/20240521190813/https://coflein.gov.uk/en/site/407068/ ([Errno 111] Connection refused): on en/people/huw-t-edwards.html, en/people/huw-t-edwards.html, en/events/the-axe-factory-at-graig-lwyd.html
-- https://web.archive.org/web/20240910215514/https://d.lib.rochester.edu/camelot/text/gerald-of-wales-arthurs-tomb ([Errno 111] Connection refused): on en/events/joseph-of-arimathea-comes-to-ynys-wydrin.html, en/events/joseph-of-arimathea-comes-to-ynys-wydrin.html, en/events/joseph-of-arimathea-comes-to-ynys-wydrin.html
 - https://web.archive.org/web/20240911055753/https://www.visitwales.com/attraction/historic-site/dyfi-furnace-cadw-1232305 ([Errno 111] Connection refused): on en/places/dyfi-furnace.html, en/places/dyfi-furnace.html, en/places/dyfi-furnace.html
-- https://web.archive.org/web/20241010045100/https://staffprofiles.bournemouth.ac.uk/display/journal-article/363552 ([Errno 111] Connection refused): on en/long-reads/sun-stones.html, en/long-reads/sun-stones.html, en/ages/ancient.html
 - https://web.archive.org/web/20241204115833/https://coflein.gov.uk/en/site/300812/ ([Errno 111] Connection refused): on en/towns/llandudno.html, en/towns/llandudno.html, en/events/art-in-kendricks-cave.html
 - https://web.archive.org/web/20241212233141/https://d.lib.rochester.edu/camelot/text/guest-kilwch-and-olwen ([Errno 111] Connection refused): on en/people/gwydre.html, en/people/gwydre.html, en/people/gwydre.html
 - https://web.archive.org/web/20241214161840/https://www.ucl.ac.uk/archaeology/cisp/database/stone/pbryn_1.html ([Errno 111] Connection refused): on en/people/allen-raine.html, en/people/allen-raine.html, en/long-reads/stones.html
-- https://web.archive.org/web/20241226185817/https://www.ucl.ac.uk/archaeology/cisp/database/stone/carew_1.html ([Errno 111] Connection refused): on en/towns/carew.html, en/towns/carew.html, en/places/carewcross.html
-- https://web.archive.org/web/20250114231512/https://www.library.wales/discover-learn/digital-exhibitions/manuscripts/the-middle-ages/hendregadredd-manuscript ([Errno 111] Connection refused): on en/people/robert-vaughan-hengwrt.html, en/people/robert-vaughan-hengwrt.html, en/books/hendregadredd.html
-- https://web.archive.org/web/20250120155612/https://www.ucl.ac.uk/archaeology/cisp/database/stone/yfll1_1.html ([Errno 111] Connection refused): on en/places/maen-llia-standing-stone.html, en/places/maen-llia-standing-stone.html, en/places/maen-llia-standing-stone.html
-- https://web.archive.org/web/20250121213059/https://www.ucl.ac.uk/archaeology/cisp/database/ ([Errno 111] Connection refused): on en/books-and-authors-online.html, en/online-sources.html, en/long-reads/stones.html
-- https://web.archive.org/web/20250122000639/https://www.slow-journalism.com/from-the-archive/i-curse-the-day-i-was-born-a-welshman ([Errno 111] Connection refused): on en/people/john-barnard-jenkins.html, en/people/john-barnard-jenkins.html, en/people/john-barnard-jenkins.html
 - https://web.archive.org/web/20250126055033/https://www.ucl.ac.uk/archaeology/cisp/database/stone/pmch1_3.html ([Errno 111] Connection refused): on en/towns/penmachno.html, en/towns/penmachno.html, en/towns/penmachno.html
-- https://web.archive.org/web/20250126133042/https://coflein.gov.uk/en/site/300889/ ([Errno 111] Connection refused): on en/events/the-axe-factory-at-graig-lwyd.html, en/events/the-axe-factory-at-graig-lwyd.html, cy/digwyddiadau/the-axe-factory-at-graig-lwyd.html
 - https://web.archive.org/web/20250220153717/https://www.ucl.ac.uk/archaeology/cisp/database/stone/caldy_1.html ([Errno 111] Connection refused): on en/places/st-dogmaels-abbey.html, en/places/st-dogmaels-abbey.html, en/long-reads/stones.html
-- https://web.archive.org/web/20250313010303/https://www.ucl.ac.uk/archaeology/cisp/database/stone/nevrn_1.html ([Errno 111] Connection refused): on en/towns/nevern.html, en/towns/nevern.html, en/people/brynach.html
 - https://web.archive.org/web/20250425013408/https://www.swansea.gov.uk/threenightsblitz ([Errno 111] Connection refused): on en/books-and-authors-online.html, en/online-sources.html, en/long-reads/wales-at-war.html
-- https://web.archive.org/web/20250427004623/https://www.ucl.ac.uk/archaeology/cisp/database/stone/marg1_1.html (timed out): on en/towns/margam.html, en/towns/margam.html, en/places/margam.html
-- https://web.archive.org/web/20250430125056/https://cofgar.wales/discover/selected-treasure-vortipor/ ([Errno 111] Connection refused): on en/people/gwrthefyr.html, en/people/gwrthefyr.html, en/people/gwrthefyr.html
 - https://web.archive.org/web/20250430135435/https://cofgar.wales/discover/selected-treasure-banknote/ ([Errno 111] Connection refused): on en/people/david-jones-llandovery.html, en/people/david-jones-llandovery.html, en/long-reads/black-ox-bank.html
-- https://web.archive.org/web/20250520231335/https://www.conted.ox.ac.uk/news/gary-lock-wins-public-engagement-award (timed out): on en/long-reads/hillforts.html, en/long-reads/hillforts.html, en/long-reads/hillforts.html
-- https://web.archive.org/web/20250527230859/https://www.ucl.ac.uk/archaeology/cisp/database/stone/cdwyr_1.html ([Errno 111] Connection refused): on en/people/gwrthefyr.html, en/people/gwrthefyr.html, en/people/gwrthefyr.html
+- https://web.archive.org/web/20250518095054/https://www.peoplescollection.wales/blogs/cofiwch-dryweryn-%E2%80%93-one-hundred-and-counting ([Errno 111] Connection refused): on en/people/meic-stephens.html, en/people/meic-stephens.html, en/people/meic-stephens.html
 - https://web.archive.org/web/20250629095514/https://www.visitwales.com/attraction/historic-site/great-orme-mines-527987 ([Errno 111] Connection refused): on en/people/tudno.html, en/people/tudno.html, en/places/orme.html
 - https://web.archive.org/web/20250808201940/https://www.aber.ac.uk/en/development/alumni/obituaries/obituary-profiles/meic-stephens/ ([Errno 111] Connection refused): on en/people/meic-stephens.html, en/people/meic-stephens.html, en/people/meic-stephens.html
 - https://web.archive.org/web/20251207001047/https://resources.hwb.gov.wales/VTC/chartism/eng/NewportRising/default.htm ([Errno 111] Connection refused): on en/people/samuel-roberts-sr.html, en/people/samuel-roberts-sr.html, en/people/john-frost.html
-- https://web.archive.org/web/20251209010300/https://www.library.wales/about-nlw/about-us/about-us ([Errno 111] Connection refused): on en/archives.html, en/archives.html, en/archives.html
-- https://web.archive.org/web/20260421080307/https://biography.wales/pdf/s-DEWI-SAN-0600.pdf ([Errno 111] Connection refused): on en/onthisday.html, en/onthisday.html, en/onthisday.html
-- https://web.archive.org/web/20260608194858/https://dyffrynclwyd.co.uk/our-church-buildings/st-mwrog-llanfwrog/ ([Errno 111] Connection refused): on en/onthisday-september.html, en/onthisday-september.html, cy/onthisday-september.html
-- https://web.archive.org/web/20260713175924/https://www.urdd.cymru/en/peace-and-goodwill/archive-message/ ([Errno 111] Connection refused): on en/books-and-authors-online.html, en/online-sources.html, en/long-reads/voice-for-peace.html
-- https://web.archive.org/web/20260713193738/https://www.urdd.cymru/en/residential-centres/llangrannog/about/history-llangrannog/ ([Errno 111] Connection refused): on en/towns/llangrannog.html, en/towns/llangrannog.html, en/towns/llangrannog.html
-- https://webapps.bgs.ac.uk/memoirs/docs/B01384.html (500): on en/places/university-of-south-wales.html, en/places/university-of-south-wales.html, en/places/maenceti.html
 - https://welshicons.org/?p=81800 (500): on en/towns/rhyl.html, en/towns/rhyl.html, en/towns/rhyl.html
 - https://willhaywardwales.substack.com/p/burnham-says-no (403): on en/wales-today.html, cy/wales-today.html
 - https://willhaywardwales.substack.com/p/exclusive-reform-leader-in-the-pub (403): on en/wales-today.html, cy/wales-today.html
@@ -3078,7 +1623,8 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://willhaywardwales.substack.com/p/wales-watching-the-midweek-briefing-02c (403): on en/wales-today.html, cy/wales-today.html
 - https://willhaywardwales.substack.com/p/wales-watching-the-midweek-briefing-b63 (403): on en/wales-today.html, cy/wales-today.html
 - https://willhaywardwales.substack.com/p/wales-watching-the-midweek-briefing-e25 (403): on en/wales-today.html, cy/wales-today.html
-- https://worldathletics.org/results/world-athletics-championships/1993/4th-iaaf-world-championships-in-athletics-1/men/110-metres-hurdles/final/result (302): on en/events/a-world-record.html, en/events/a-world-record.html, cy/digwyddiadau/a-world-record.html
+- https://worldathletics.org/athletes/-/1264 (403): on en/people/colin-jackson.html, cy/pobl/colin-jackson.html
+- https://worldathletics.org/athletes/-/5656 (403): on en/people/lynn-davies.html, cy/pobl/lynn-davies.html
 - https://www.academia.edu/10830622/First_BA_Dissertation_The_Cygnus_Enigma_at_Manorbier_an_investigation_of_a_monument_complex_in_coastal_south_Wales (403): on en/long-reads/sun-stones.html, en/long-reads/sun-stones.html, cy/erthyglau/meini-ar-haul.html
 - https://www.academia.edu/28394643/_Cistercian_Cloisters_in_England_and_Wales_Journal_of_the_British_Archaeological_Association_159_2006_131_207 (403): on en/places/strataflorida.html, en/3d/strata-florida.html, cy/lleoedd/strataflorida.html
 - https://www.agg-net.com/news/breaking-new-ground-at-tower-colliery (403): on en/towns/hirwaun.html, en/towns/hirwaun.html, en/towns/hirwaun.html
@@ -3086,19 +1632,17 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.akademibokhandeln.se/bok/the-psalter-and-martyrology-of-ricemarch/9781870252300 (429): on en/towns/llanbadarn-fawr.html, en/towns/llanbadarn-fawr.html, en/people/rhygyfarch.html
 - https://www.amazon.co.uk/s?k=%23AnniesDiary100+Welsh+Centre+for+International+Affairs&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=%E2%80%98%E2%80%9CIn+Praise+of+Hywel+ap+Goronwy%E2%80%9D+%E2%80%93+an+inauguration+poem+for+a+king+of+Brycheiniog%3F%E2%80%99+Frank+Olding&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
-- https://www.amazon.co.uk/s?k=%E2%80%98Cad+Goddeu%E2%80%99%2C+%E2%80%98The+Battle+of+the+Trees%E2%80%99+Anne+Elizabeth+Wagstaffe&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
+- https://www.amazon.co.uk/s?k=%E2%80%98Celtic+Britain%E2%80%99+in+Pre-Roman+Archaeology%2C+Reconsidered+Patrick+Sims-Williams&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=%E2%80%98Conquerors%2C+Courtiers+and+Careerists+David+Stephenson&i=stripbooks (503): on en/books-and-authors-princes.html, en/books-and-authors-saints.html, cy/books-and-authors-princes.html
 - https://www.amazon.co.uk/s?k=%E2%80%98Culture+and+Consciousness+Within+the+Marcher+Lordship+of+Brecknock%E2%80%99+Ivan+Price&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
 - https://www.amazon.co.uk/s?k=%E2%80%98English+and+Welsh%E2%80%99%2C+in+Angles+and+Britons+J.+R.+R.+Tolkien&i=stripbooks (503): on en/books-and-authors-lang.html, cy/books-and-authors-lang.html
 - https://www.amazon.co.uk/s?k=%E2%80%98Fferig+%E2%80%93+the+Lost+Kingdom%E2%80%99+Brynach+Parri&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
-- https://www.amazon.co.uk/s?k=%E2%80%98Oliver+Cromwell+%28alias+Williams%29+and+Wales%E2%80%99%2C+in+Patrick+Little+%28ed.%29%2C+Oliver+Cromwell+Lloyd+Bowen&i=stripbooks (503): on en/books-and-authors-tudor.html, cy/books-and-authors-tudor.html
 - https://www.amazon.co.uk/s?k=%E2%80%98Pedigrees+from+Jesus+College+MS.+20%E2%80%99+Egerton+Phillimore&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=%E2%80%98Some+Problematic+Place-names+in+Breconshire%E2%80%99+Brynach+Parri&i=stripbooks (503): on en/books-and-authors-saints.html, cy/books-and-authors-saints.html
 - https://www.amazon.co.uk/s?k=%E2%80%98The+Computus+Fragment%E2%80%99+Ifor+Williams&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=%E2%80%98The+Labyrinth+of+Flames%E2%80%99+Chris+Evans&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
-- https://www.amazon.co.uk/s?k=%E2%80%98The+Mediaeval+Lordship+of+Brecon%E2%80%99+William+Rees&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
 - https://www.amazon.co.uk/s?k=%E2%80%98The+Monastic+Presence+in+Medieval+Brecknock%E2%80%99+Janet+Burton&i=stripbooks (503): on en/books-and-authors-saints.html, cy/books-and-authors-saints.html
 - https://www.amazon.co.uk/s?k=%E2%80%98The+fifteenth-century+poet+Hywel+Dafi+and+his+connection+with+Breconshire%E2%80%99+A.+Cynfael+Lake&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
-- https://www.amazon.co.uk/s?k=%E2%80%98Welsh+Infantry+in+Flanders+in+1297%E2%80%99+Michael+Prestwich&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
 - https://www.amazon.co.uk/s?k=%E2%80%98Ymgyrch+Farchnata+o%E2%80%99r+Flwyddyn+1475+Eurig+Salisbury&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=%E2%80%98Yn+Ieith+ei+Wlat%E2%80%99+Martin+Robson+Riley&i=stripbooks (503): on en/books-and-authors-lang.html, cy/books-and-authors-lang.html
 - https://www.amazon.co.uk/s?k=%E2%80%98Ystrad+Yw%2C+1208+David+Stephenson&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
@@ -3110,6 +1654,7 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=A+Brief+History+of+Wales+Gerald+Morgan&i=stripbooks (503): on index.html, en/further-reading.html, en/books-and-authors-start.html
 - https://www.amazon.co.uk/s?k=A+Child%E2%80%99s+Christmas+in+Wales+Dylan+Thomas&i=stripbooks (503): on en/people/dylan-thomas.html, cy/pobl/dylan-thomas.html
 - https://www.amazon.co.uk/s?k=A+Chronicle+with+a+Genealogie+declaring+that+the+Brittons+and+Welshmen+are+lineally+descended+from+Brute+Arthur+Kelton&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
+- https://www.amazon.co.uk/s?k=A+Circumstantial+Narrative+of+the+Wreck+of+the+Rothsay+Castle+Joseph+Adshead&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=A+Commendacion+of+Welshmen+Arthur+Kelton&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=A+Copper+Age%2FEarly+Bronze+Age+gold+disc+from+Banc+Ty%E2%80%99ndd%C3%B4l+%28Penguelan%2C+Cwmystwyth+Mines%2C+Ceredigion%29+Simon+Timberlake&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=A+Corpus+of+Early+Medieval+Inscribed+Stones+and+Stone+Sculpture+in+Wales%2C+volume+I+Mark+Redknap&i=stripbooks (503): on en/books-and-authors-saints.html, cy/books-and-authors-saints.html
@@ -3118,6 +1663,7 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=A+Corpus+of+Early+Medieval+Inscribed+Stones+and+Stone+Sculpture+in+Wales+Mark+Redknap&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=A+Day%E2%80%99s+Ramble+in+Brecknockshire+J.+O.+Westwood&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=A+Dictionary+in+English+and+Welsh+%281547%29+Llewelyn+Hopwood&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=A+Dictionary+in+Englyshe+and+Welshe+William+Salesbury&i=stripbooks (503): on en/books-and-authors-lang.html, cy/books-and-authors-lang.html
 - https://www.amazon.co.uk/s?k=A+Dictionary+of+English+and+Welsh+Surnames+Charles+Wareing+Bardsley&i=stripbooks (503): on en/books-and-authors-lang.html, cy/books-and-authors-lang.html
 - https://www.amazon.co.uk/s?k=A+Dictionary+of+the+Welsh+Language%2C+Explained+in+English+William+Owen+Pughe&i=stripbooks (503): on en/books-and-authors-lang.html, cy/books-and-authors-lang.html
 - https://www.amazon.co.uk/s?k=A+Dictionary+of+the+Welsh+Language%2C+vol.+II+William+Owen+%5BPughe%5D&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
@@ -3127,24 +1673,18 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=A+Grammar+of+Middle+Welsh+D.+Simon+Evans&i=stripbooks (503): on en/books-and-authors-lang.html, cy/books-and-authors-lang.html
 - https://www.amazon.co.uk/s?k=A+Guide+to+Ancient+and+Historic+Wales+Frances+Lynch&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=A+Guide+to+Welsh+Literature%2C+c.1530%E2%80%931700+R.+Geraint+Gruffydd&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
-- https://www.amazon.co.uk/s?k=A+Guide+to+Welsh+Literature+A.+O.+H.+Jarman&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
-- https://www.amazon.co.uk/s?k=A+Historical+Tour+through+Pembrokeshire+Richard+Fenton&i=stripbooks (503): on en/books-and-authors-life.html, cy/books-and-authors-life.html
-- https://www.amazon.co.uk/s?k=A+History+of+Llandovery+College+W.+Gareth+Evans&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
-- https://www.amazon.co.uk/s?k=A+History+of+Modern+Wales%2C+1536%E2%80%931990+Philip+Jenkins&i=stripbooks (503): on en/books-and-authors-tudor.html, cy/books-and-authors-tudor.html
-- https://www.amazon.co.uk/s?k=A+History+of+Sport+in+Wales+Martin+Johnes&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
-- https://www.amazon.co.uk/s?k=A+History+of+Taxation+and+Taxes+in+England%2C+vols+III+and+IV+Stephen+Dowell&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=A+History+of+Wales%2C+1815%E2%80%931906+D.+Gareth+Evans&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=A+History+of+Wales%2C+1906%E2%80%932000+D.+Gareth+Evans&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
+- https://www.amazon.co.uk/s?k=A+History+of+Wales+Derived+from+Authentic+Sources+Jane+Williams&i=stripbooks (503): on en/people/jane-williams-ysgafell.html, cy/pobl/jane-williams-ysgafell.html
+- https://www.amazon.co.uk/s?k=A+History+of+Wales+John+Davies&i=stripbooks (503): on index.html, en/further-reading.html, en/books-and-authors-start.html
+- https://www.amazon.co.uk/s?k=A+History+of+Wales+from+the+Earliest+Times+to+the+Edwardian+Conquest%2C+vol.+I+J.+E.+Lloyd&i=stripbooks (503): on en/books-and-authors-law.html, cy/books-and-authors-law.html
 - https://www.amazon.co.uk/s?k=A+History+of+Wales+from+the+Earliest+Times+to+the+Edwardian+Conquest%2C+vol.+II+J.+E.+Lloyd&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
-- https://www.amazon.co.uk/s?k=A+History+of+Wales+from+the+Earliest+Times+to+the+Edwardian+Conquest%2C+volume+I+John+Edward+Lloyd&i=stripbooks (503): on en/books-and-authors-saints.html, cy/books-and-authors-saints.html
-- https://www.amazon.co.uk/s?k=A+History+of+Wales+from+the+Earliest+Times+to+the+Edwardian+Conquest+J.+E.+Lloyd&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=A+History+of+Wales+from+the+Earliest+Times+to+the+Edwardian+Conquest+John+Edward+Lloyd&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=A+History+of+Wales+from+the+Earliest+Times+to+the+Edwardian+Conquest+Sir+John+Edward+Lloyd&i=stripbooks (503): on en/people/j-e-lloyd.html, cy/pobl/j-e-lloyd.html
 - https://www.amazon.co.uk/s?k=A+History+of+Welsh+Literature+Thomas+Parry&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
 - https://www.amazon.co.uk/s?k=A+History+of+Western+Philosophy+Bertrand+Russell&i=stripbooks (503): on en/people/bertrand-russell.html, cy/pobl/bertrand-russell.html
-- https://www.amazon.co.uk/s?k=A+History+of+the+County+of+Brecknock%2C+vol.+I+Theophilus+Jones&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
-- https://www.amazon.co.uk/s?k=A+History+of+the+County+of+Brecknock%2C+volume+2+Theophilus+Jones&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=A+History+of+the+County+of+Brecknock+Theophilus+Jones&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
+- https://www.amazon.co.uk/s?k=A+History+of+the+North+Wales+Slate+Industry+Jean+Lindsay&i=stripbooks (503): on en/books-and-authors-tudor.html, cy/books-and-authors-tudor.html
 - https://www.amazon.co.uk/s?k=A+History+of+the+Quakers+in+Wales+and+their+Emigration+to+North+America+T.+M.+Rees&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=A+History+of+the+Red+Dragon+Carl+Lofmark&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=A+History+of+the+World+in+100+Objects+Neil+MacGregor&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
@@ -3152,25 +1692,19 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=A+Mediaeval+Prince+of+Wales+D.+Simon+Evans&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
 - https://www.amazon.co.uk/s?k=A+Narrative+of+the+Death+of+Captain+James+Cook+David+Samwell&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
 - https://www.amazon.co.uk/s?k=A+Nation+Under+Siege+Peter+Gaunt&i=stripbooks (503): on en/books-and-authors-tudor.html, cy/books-and-authors-tudor.html
-- https://www.amazon.co.uk/s?k=A+Rare+Drawing+of+the+Llangattock+Rail+Way+Geoffrey+J.+Williams&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
-- https://www.amazon.co.uk/s?k=A+Refuge+in+Peace+and+War+David+Jenkins&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
-- https://www.amazon.co.uk/s?k=A+Short+History+of+Wales+Owen+M.+Edwards&i=stripbooks (503): on en/books-and-authors-start.html, cy/books-and-authors-start.html
 - https://www.amazon.co.uk/s?k=A+Sketch+of+the+Early+History+of+the+Cymry%2C+or+Ancient+Britons%2C+from+the+Year+700+before+Christ+to+A.D.+500+Peter+Roberts&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=A+Stone+Circle+and+Cairn+on+Mynydd+Epynt%2C+Brecknockshire+G.+C.+Dunning&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
-- https://www.amazon.co.uk/s?k=A+Survey+of+London%2C+vol.+I+John+Stow&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=A+Tolerant+Nation%3F+Exploring+Ethnic+Diversity+in+Wales+Charlotte+Williams&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
 - https://www.amazon.co.uk/s?k=A+Topographical+Dictionary+of+Wales+Samuel+Lewis&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
 - https://www.amazon.co.uk/s?k=A+Tour+in+Wales%2C+volume+II+Thomas+Pennant&i=stripbooks (503): on en/books-and-authors-life.html, cy/books-and-authors-life.html
-- https://www.amazon.co.uk/s?k=A+Tour+in+Wales+Thomas+Pennant&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
-- https://www.amazon.co.uk/s?k=A+Very+Rare+Documentary+Mug+Ieuan+R.+Evans&i=stripbooks (503): on en/books-and-authors-life.html, cy/books-and-authors-life.html
-- https://www.amazon.co.uk/s?k=A+View+of+the+Primitive+Ages+Theophilus+Evans&i=stripbooks (503): on en/books-and-authors-tudor.html, cy/books-and-authors-tudor.html
-- https://www.amazon.co.uk/s?k=A+Vindication+of+the+Genuineness+of+the+Ancient+British+Poems+of+Aneurin%2C+Taliesin%2C+Llywarch+Hen%2C+and+Merdhin+Sharon+Turner&i=stripbooks (503): on en/books-and-authors-tudor.html, cy/books-and-authors-tudor.html
-- https://www.amazon.co.uk/s?k=A+Welsh+Classical+Dictionary+P.+C.+Bartrum&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
-- https://www.amazon.co.uk/s?k=A+Welsh+Classical+Dictionary+Peter+C.+Bartrum&i=stripbooks (503): on en/books-and-authors-britons.html, en/books-and-authors-lit.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=A+Welsh+Grammar%2C+Historical+and+Comparative+Sir+John+Morris-Jones&i=stripbooks (503): on en/people/john-morris-jones.html, cy/pobl/john-morris-jones.html
 - https://www.amazon.co.uk/s?k=A+Welsh+Longhouse+Royal+Commission+on+the+Ancient&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=A+Welsh+Tristan+Episode+T.+P.+Cross&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=A+Welsh+Version+of+the+Birth+of+Arthur+J.+H.+Davies&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
+- https://www.amazon.co.uk/s?k=A+Welshman+in+the+Bronx+Graeme+Kent&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
+- https://www.amazon.co.uk/s?k=A+Wider+Sky+Sir+Kyffin+Williams&i=stripbooks (503): on en/people/kyffin-williams.html, cy/pobl/kyffin-williams.html
+- https://www.amazon.co.uk/s?k=A+World+of+Welsh+Copper+Swansea+University&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=A+second+cauldron+and+an+iron+sword+from+the+Llyn+Fawr+hoard%2C+Rhigos%2C+Glamorganshire+Cyril+Fox&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=Ab+Ithel+James+Kenward&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Aberfan+Cadw&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Aberfan+Gaynor+Madgwick&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
@@ -3180,13 +1714,13 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=Across+the+Straits+Sir+Kyffin+Williams&i=stripbooks (503): on en/people/kyffin-williams.html, cy/pobl/kyffin-williams.html
 - https://www.amazon.co.uk/s?k=Acts+and+Ordinances+of+the+Interregnum%2C+1642%E2%80%931660+C.+H.+Firth&i=stripbooks (503): on en/books-and-authors-tudor.html, cy/books-and-authors-tudor.html
 - https://www.amazon.co.uk/s?k=Adelina+Patti+in+Breconshire+John+Rath&i=stripbooks (503): on en/books-and-authors-lang.html, cy/books-and-authors-lang.html
-- https://www.amazon.co.uk/s?k=After+20+years%E2%80%99+work+experts+are+ready+to+reassemble+the+medieval+ship+found+in+the+Newport+mud+Evan+Jones&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=After+the+Flood+Bill+Cooper&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=Against+Heresies%2C+book+III+Irenaeus+of+Lyons&i=stripbooks (503): on en/books-and-authors-saints.html, cy/books-and-authors-saints.html
 - https://www.amazon.co.uk/s?k=Agricola+Tacitus&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=Alfred+the+Great+Simon+Keynes&i=stripbooks (503): on en/books-and-authors-saints.html, cy/books-and-authors-saints.html
 - https://www.amazon.co.uk/s?k=All+Things+Betray+Thee+Gwyn+Thomas&i=stripbooks (503): on en/people/gwyn-thomas.html, cy/pobl/gwyn-thomas.html
 - https://www.amazon.co.uk/s?k=Almost+Like+a+Whale+Steve+Jones&i=stripbooks (503): on en/people/steve-jones.html, cy/pobl/steve-jones.html
+- https://www.amazon.co.uk/s?k=Amryw+Bethau+Thomas+Parry&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=An+%E2%80%98English%E2%80%99+Lady+among+the+Welsh+Folk+E.+Wyn+James&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=An+Acte+for+Lawes+%26+Justice+to+be+ministred+in+Wales+in+like+fourme+as+it+is+in+this+Realme+%2827+Henry+VIII%2C+c.+26%29+Parliament+of+England&i=stripbooks (503): on en/books-and-authors-lang.html, cy/books-and-authors-lang.html
 - https://www.amazon.co.uk/s?k=An+Answer+to+the+Jews+Tertullian&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
@@ -3197,6 +1731,9 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=An+Enquiry+into+the+Truth+of+the+Tradition%2C+concerning+the+Discovery+of+America%2C+by+Prince+Madog+ab+Owen+Gwynedd+John+Williams&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
 - https://www.amazon.co.uk/s?k=An+Essay+on+the+Value+of+the+Mines%2C+Late+of+Sir+Carbery+Price+William+Waller&i=stripbooks (503): on en/books-and-authors-tudor.html, cy/books-and-authors-tudor.html
 - https://www.amazon.co.uk/s?k=An+Essay+on+the+Welsh+Saints+Rice+Rees&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
+- https://www.amazon.co.uk/s?k=An+Historical+Atlas+of+Wales+from+Early+to+Modern+Times+William+Rees&i=stripbooks (503): on en/books-and-authors-lang.html, cy/books-and-authors-lang.html
+- https://www.amazon.co.uk/s?k=An+Historical+Tour+in+Monmouthshire+William+Coxe&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
+- https://www.amazon.co.uk/s?k=An+Introduction+to+the+History+of+Wales+A.+H.+Williams&i=stripbooks (503): on en/books-and-authors-start.html, cy/books-and-authors-start.html
 - https://www.amazon.co.uk/s?k=An+Inventory+of+the+Ancient+Monuments+in+Glamorgan%2C+Volume+I%2C+Part+2+Royal+Commission+on+Ancient&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=An+Old+Welsh+Englyn+in+Harley+Charter+75+C+38+F.+G.+Cowley&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=An+Uprooted+Community+Herbert+Hughes&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
@@ -3205,9 +1742,13 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=Ancient+Laws+and+Institutes+of+Wales+Aneurin+Owen&i=stripbooks (503): on en/books-and-authors-lit.html, en/books-and-authors-law.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Ancient+Siluria+Dewi+Bowen&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=Ancient+and+Modern+Denbigh+John+Williams&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
+- https://www.amazon.co.uk/s?k=Ancient+genomes+indicate+population+replacement+in+Early+Neolithic+Britain+Selina+Brace&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Aneirin+A.+O.+H.+Jarman&i=stripbooks (503): on en/books-and-authors-kings.html, en/books-and-authors-modern.html, en/books-and-authors-lit.html
+- https://www.amazon.co.uk/s?k=Aneurin+Bevan+Michael+Foot&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
+- https://www.amazon.co.uk/s?k=Ann+Griffiths+A.+M.+Allchin&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
+- https://www.amazon.co.uk/s?k=Annales+Cambriae%2C+from+Saint+Patrick+to+AD+682+Henry+Gough-Cooper&i=stripbooks (503): on en/books-and-authors-saints.html, cy/books-and-authors-saints.html
 - https://www.amazon.co.uk/s?k=Annales+Cambriae+Internet+Medieval+Sourcebook&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Annales+Cambriae+John+Williams+ab+Ithel&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
-- https://www.amazon.co.uk/s?k=Annales+de+Margan+Annals+of+Margam&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
 - https://www.amazon.co.uk/s?k=Annals+and+Antiquities+of+the+Counties+and+County+Families+of+Wales+Thomas+Nicholas&i=stripbooks (503): on en/books-and-authors-lang.html, cy/books-and-authors-lang.html
 - https://www.amazon.co.uk/s?k=Annals+of+South+Glamorgan+Marianne+Robertson+Spencer&i=stripbooks (503): on en/books-and-authors-start.html, cy/books-and-authors-start.html
 - https://www.amazon.co.uk/s?k=Antiquae+Linguae+Britannicae+...+Dictionarium+Duplex+John+Davies+of+Mallwyd&i=stripbooks (503): on en/books-and-authors-lang.html, cy/books-and-authors-lang.html
@@ -3219,24 +1760,15 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=Archaeologia+Cambrensis%2C+third+series%2C+vol.+X+Cambrian+Archaeological+Association&i=stripbooks (503): on en/books-and-authors-law.html, cy/books-and-authors-law.html
 - https://www.amazon.co.uk/s?k=Armes+Prydein+Ifor+Williams&i=stripbooks (503): on en/books-and-authors-kings.html, en/books-and-authors-kings.html, cy/books-and-authors-kings.html
 - https://www.amazon.co.uk/s?k=Armes+Prydein+o+Lyfr+Taliesin+Ifor+Williams&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
-- https://www.amazon.co.uk/s?k=Aros+Mae+Gwynfor+Evans&i=stripbooks (503): on en/people/gwynfor-evans.html, cy/pobl/gwynfor-evans.html
-- https://www.amazon.co.uk/s?k=Artegal+and+Elidure%2C+in+The+Poetical+Works%2C+ed.+William+Knight%2C+vol.+VI+William+Wordsworth&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
 - https://www.amazon.co.uk/s?k=Artegall%3B+or%2C+Remarks+on+the+Reports+of+the+Commissioners+of+Inquiry+into+the+State+of+Education+in+Wales+Jane+Williams&i=stripbooks (503): on en/books-and-authors-lang.html, cy/books-and-authors-lang.html
-- https://www.amazon.co.uk/s?k=Arthur%E2%80%99s+Britain+Leslie+Alcock&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
 - https://www.amazon.co.uk/s?k=Arthur+Machen+D.+P.+M.+Michael&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=Arthur+and+the+Britons+in+Wales+and+Scotland+W.+F.+Skene&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
 - https://www.amazon.co.uk/s?k=Arthur+and+the+Charters+of+the+Kings+Alan+Wilson&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
-- https://www.amazon.co.uk/s?k=Arthur+the+War+King+Alan+Wilson&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
 - https://www.amazon.co.uk/s?k=Arthur+y+Cymry+Bedwyr+Lewis+Jones&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
-- https://www.amazon.co.uk/s?k=Artorius+Rex+Discovered+Alan+Wilson&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=As+It+Was+and+World+Without+End+Helen+Thomas&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=Ash+on+a+Young+Man%E2%80%99s+Sleeve+Dannie+Abse&i=stripbooks (503): on en/people/dannie-abse.html, cy/pobl/dannie-abse.html
-- https://www.amazon.co.uk/s?k=Aspects+of+the+Poetry+of+Dafydd+ap+Gwilym+Rachel+Bromwich&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
 - https://www.amazon.co.uk/s?k=Astronomy+in+Prehistoric+Britain+and+Ireland+Clive+Ruggles&i=stripbooks (503): on en/books-and-authors-saints.html, cy/books-and-authors-saints.html
 - https://www.amazon.co.uk/s?k=Astudiaethau+ar+yr+Hengerdd+Rachel+Bromwich&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
-- https://www.amazon.co.uk/s?k=At+Llanidloes%2C+in+Montgomeryshire+The+Spectator&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
-- https://www.amazon.co.uk/s?k=At+the+Cock%E2%80%99s+Crow+Ywain+Tomos&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
-- https://www.amazon.co.uk/s?k=Atlas+of+Hillforts+of+Britain+and+Ireland+Gary+Lock&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Autobiography+Thomas+Jefferson&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
 - https://www.amazon.co.uk/s?k=Background+and+history+of+the+Message+of+Peace+and+Goodwill+Urdd+Gobaith+Cymru&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Bala+and+the+Bible+E.+Wyn+James&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
@@ -3248,8 +1780,7 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=Barddas+J.+Williams+ab+Ithel&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Barddas+John+Williams+ab+Ithel&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Barddoniaeth+Dafydd+ab+Gwilym+Owen+Jones&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
-- https://www.amazon.co.uk/s?k=Bedd+Gelert+D.+E.+Jenkins&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
-- https://www.amazon.co.uk/s?k=Bede%E2%80%99s+Ecclesiastical+History+of+England+Bede&i=stripbooks (503): on en/books-and-authors-saints.html, cy/books-and-authors-saints.html
+- https://www.amazon.co.uk/s?k=Barddoniaeth+Islwyn&i=stripbooks (503): on en/people/islwyn.html, cy/pobl/islwyn.html
 - https://www.amazon.co.uk/s?k=Beibl+i+Gymru+Prys+Morgan&i=stripbooks (503): on en/books-and-authors-tudor.html, cy/books-and-authors-tudor.html
 - https://www.amazon.co.uk/s?k=Bernard%3B+Dafydd+ap+Llywelyn%3B+Alfred+George+Edwards+Dictionary+of+Welsh+Biography&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Beth+G%C3%AAlert%2C+or+The+Grave+of+the+Greyhound+William+Robert+Spencer&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
@@ -3259,6 +1790,7 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=Blaenavon%2C+Pontcysyllte+and+the+Slate+Landscape+of+Northwest+Wales+UNESCO+World+Heritage+Centre&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Blaenavon+Industrial+Landscape+World+Heritage+Site+Cadw&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Blaenavon+Ironworks+J.+K.+Knight&i=stripbooks (503): on en/books-and-authors-life.html, cy/books-and-authors-life.html
+- https://www.amazon.co.uk/s?k=Blodeu-gerdd+Cymry+Dafydd+Jones+of+Trefriw&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Blodeuwedd+Saunders+Lewis&i=stripbooks (503): on en/people/saunders-lewis.html, cy/pobl/saunders-lewis.html
 - https://www.amazon.co.uk/s?k=Boom+and+bust+in+Bronze+Age+Britain+R.+Alan+Williams&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=Border+Country+Raymond+Williams&i=stripbooks (503): on en/people/raymond-williams.html, cy/pobl/raymond-williams.html
@@ -3269,12 +1801,12 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=Brad+y+Llyfrau+Gleision+R.+J.+Derfel&i=stripbooks (503): on en/books-and-authors-lang.html, en/people/r-j-derfel.html, cy/books-and-authors-lang.html
 - https://www.amazon.co.uk/s?k=Braslun+o+Hanes+Llenyddiaeth+Gymraeg+Saunders+Lewis&i=stripbooks (503): on en/books-and-authors-lit.html, en/people/saunders-lewis.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Brecknockshire+Churches+Survey+Clwyd-Powys+Archaeological+Trust&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Brecon%E2%80%99s+Priory+Woollen+Mill+Sue+Hiley+Harris&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=Breed+history+Welsh+Black+Cattle+Society&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Brenhinedd+y+Saesson%2C+or+The+Kings+of+the+Saxons+Thomas+Jones&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Breuddwyd+Maxen+Ifor+Williams&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Breuddwyd+Maxen+Wledig+Brynley+F.+Roberts&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Breudwyt+Maxen+Wledic+Brynley+F.+Roberts&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
-- https://www.amazon.co.uk/s?k=Breudwyt+Ronabwy+Melville+Richards&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Bridgend+Royal+Ordnance+Factory%2C+Waterton+%28NPRN+91719%29+Coflein&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Brief+for+the+defendants+in+an+indictment+for+a+nuisance+%5Bcopper+smoke%5D%2C+1833+Richard+Burton+Archives&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=Britain%E2%80%99s+earliest+mining+boom+revealed+Alan+Williams&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
@@ -3291,8 +1823,8 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=Bronze+Age+Goldwork+of+the+British+Isles+Joan+J.+Taylor&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=Brut+Dingestow+Henry+Lewis&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Brut+y+Brenhinedd+Brynley+F.+Roberts&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
-- https://www.amazon.co.uk/s?k=Brut+y+Tywysogion%2C+or+The+Chronicle+of+the+Princes+John+Williams+ab+Ithel&i=stripbooks (503): on en/books-and-authors-kings.html, en/books-and-authors-kings.html, cy/books-and-authors-kings.html
-- https://www.amazon.co.uk/s?k=Brut+y+Tywysogion%2C+or+The+Chronicle+of+the+Princes+Thomas+Jones&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
+- https://www.amazon.co.uk/s?k=Brut+y+Tywysogion%2C+or+The+Chronicle+of+the+Princes+John+Williams+ab+Ithel&i=stripbooks (503): on en/books-and-authors-kings.html, en/books-and-authors-kings.html, en/books-and-authors-lit.html
+- https://www.amazon.co.uk/s?k=Brut+y+Tywysogion%2C+or+The+Chronicle+of+the+Princes+of+Wales+John+Williams+ab+Ithel&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Brut+y+Tywysogion%3B+or%2C+The+Chronicle+of+the+Princes+John+Williams+ab+Ithel&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Brut+y+Tywysogyon%2C+or+The+Chronicle+of+the+Princes+Thomas+Jones&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
 - https://www.amazon.co.uk/s?k=Brwydr+yr+Iaith%2C+1962%E2%80%9367+Geraint+Jones&i=stripbooks (503): on en/books-and-authors-lang.html, cy/books-and-authors-lang.html
@@ -3305,10 +1837,7 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=By+the+Sweat+of+Their+Brow+Angela+V.+John&i=stripbooks (503): on en/books-and-authors-life.html, cy/books-and-authors-life.html
 - https://www.amazon.co.uk/s?k=Byw+neu+Farw%3F+Gwynfor+Evans&i=stripbooks (503): on en/books-and-authors-modern.html, en/people/gwynfor-evans.html, cy/books-and-authors-modern.html
 - https://www.amazon.co.uk/s?k=Bywyd+a+Gwaith+Islwyn+D.+Gwenallt+Jones&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
-- https://www.amazon.co.uk/s?k=CISP+University+College+London&i=stripbooks (503): on en/books-and-authors-online.html, en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=CT+Scans+Help+Unlock+400-Year-Old+Mystery+Amgueddfa+Cymru&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
-- https://www.amazon.co.uk/s?k=Caerau+Hillfort+%28NPRN+94517%29+RCAHMW&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
-- https://www.amazon.co.uk/s?k=Caerleon+Roman+Fortress+and+Baths+Cadw&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Caermead+Roman+Villa+%28NPRN+301356%29+RCAHMW&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Caernarfon+Castle+and+Town+Walls+Arnold+Taylor&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
 - https://www.amazon.co.uk/s?k=Caerwent+Roman+Town+Cadw&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
@@ -3321,27 +1850,23 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=Cambridge%2C+Corpus+Christi+College%2C+MS+199+Parker+Library&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Caniadau+Cranogwen+Cranogwen&i=stripbooks (503): on en/people/cranogwen.html, cy/pobl/cranogwen.html
 - https://www.amazon.co.uk/s?k=Caniadau+Islwyn&i=stripbooks (503): on en/people/islwyn.html, cy/pobl/islwyn.html
+- https://www.amazon.co.uk/s?k=Caniadau+Sir+John+Morris-Jones&i=stripbooks (503): on en/people/john-morris-jones.html, cy/pobl/john-morris-jones.html
 - https://www.amazon.co.uk/s?k=Caniadau+T.+Gwynn+Jones&i=stripbooks (503): on en/people/t-gwynn-jones.html, cy/pobl/t-gwynn-jones.html
-- https://www.amazon.co.uk/s?k=Cant+o+Ganeuon+Ceiriog&i=stripbooks (503): on en/people/ceiriog.html, cy/pobl/ceiriog.html
 - https://www.amazon.co.uk/s?k=Canu+Aneirin+Ifor+Williams&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Canu+Aneirin+Sir+Ifor+Williams&i=stripbooks (503): on en/books-and-authors-kings.html, en/people/ifor-williams.html, cy/books-and-authors-kings.html
 - https://www.amazon.co.uk/s?k=Canu+Llywarch+Hen+Ifor+Williams&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
 - https://www.amazon.co.uk/s?k=Canu+Llywarch+Hen+Sir+Ifor+Williams&i=stripbooks (503): on en/people/ifor-williams.html, cy/pobl/ifor-williams.html
 - https://www.amazon.co.uk/s?k=Canu+Taliesin+Ifor+Williams&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
-- https://www.amazon.co.uk/s?k=Canu+Taliesin+Sir+Ifor+Williams&i=stripbooks (503): on en/people/ifor-williams.html, cy/pobl/ifor-williams.html
-- https://www.amazon.co.uk/s?k=Capel+Celyn+Einion+Thomas&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
 - https://www.amazon.co.uk/s?k=Capel+Seilo%2C+Nant+Gwrtheyrn+%28listed+building+21724%29+Cadw&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Capitalism%2C+Community+and+Conflict+Chris+Williams&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=Captain+John+Lloyd+and+Breconshire%2C+1796%E2%80%931818+Ken+Jones&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=Caradoc+Evans+John+Harris&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
-- https://www.amazon.co.uk/s?k=Caradoc+Evans+T.+Ll.+Williams&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=Carausius+and+the+marks+RSR+and+INPCDA+Guy+de+la+B%C3%A9doy%C3%A8re&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
 - https://www.amazon.co.uk/s?k=Cardiff+Amgueddfa+Cymru&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Cardiff+Blitz+1941+Llandaff+Cathedral&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Cardiff+Records+J.+Hobson+Matthews&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
 - https://www.amazon.co.uk/s?k=Cardiff+and+the+Marquesses+of+Bute+John+Davies&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=Cardiganshire+Silver+and+the+Aberystwyth+Mint+in+Peace+and+War+George+C.+Boon&i=stripbooks (503): on en/books-and-authors-tudor.html, cy/books-and-authors-tudor.html
-- https://www.amazon.co.uk/s?k=Carolau+a%E2%80%99u+Cefndir+E.+Wyn+James&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Carswell+Medieval+House+Cadw&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Cartref+y+Teulu+yn+Nhrefeca+E.+D.+Evans&i=stripbooks (503): on en/books-and-authors-lang.html, cy/books-and-authors-lang.html
 - https://www.amazon.co.uk/s?k=Cartrefi+Cymru+Sir+O.+M.+Edwards&i=stripbooks (503): on en/people/om-edwards.html, cy/pobl/om-edwards.html
@@ -3351,7 +1876,6 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=Castles+in+the+Air+Judy+Corbett&i=stripbooks (503): on en/books-and-authors-life.html, cy/books-and-authors-life.html
 - https://www.amazon.co.uk/s?k=Cayo-Evans%2C+William+Edward+Julian+%281937%E2%80%931995%29%2C+political+activist+Lyn+Ebenezer&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Ceinion+Llenyddiaeth+Gymreig+Owen+Jones&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
-- https://www.amazon.co.uk/s?k=Ceiriog+%28Cyfres+y+Fil%29+Owen+M.+Edwards&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Ceiriog+Saunders+Lewis&i=stripbooks (503): on en/books-and-authors-lit.html, en/people/saunders-lewis.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Celestial+Stonehenge+English+Heritage&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Celt%2C+Druid+and+Culdee+Isabel+Hill+Elder&i=stripbooks (503): on en/books-and-authors-saints.html, cy/books-and-authors-saints.html
@@ -3361,43 +1885,48 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=Celtic+High+Crosses+of+Wales+John+Sharkey&i=stripbooks (503): on en/books-and-authors-saints.html, cy/books-and-authors-saints.html
 - https://www.amazon.co.uk/s?k=Celtic+Researches+on+the+Origin%2C+Traditions+and+Language+of+the+Ancient+Britons+Edward+Davies&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=Cerdd+Dafod+John+Morris-Jones&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
-- https://www.amazon.co.uk/s?k=Cerdd+Dafod+Sir+John+Morris-Jones&i=stripbooks (503): on en/people/john-morris-jones.html, cy/pobl/john-morris-jones.html
 - https://www.amazon.co.uk/s?k=Cerddi%E2%80%99r+Bugail+Hedd+Wyn&i=stripbooks (503): on en/books-and-authors-lit.html, en/people/hedd-wyn.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Cerddi%E2%80%99r+Gaeaf+R.+Williams+Parry&i=stripbooks (503): on en/people/r-williams-parry.html, cy/pobl/r-williams-parry.html
 - https://www.amazon.co.uk/s?k=Cerddi%E2%80%99r+Plant+Waldo+Williams&i=stripbooks (503): on en/people/waldo-williams.html, cy/pobl/waldo-williams.html
+- https://www.amazon.co.uk/s?k=Cerddi+Cynan+Albert+Evans-Jones&i=stripbooks (503): on en/people/cynan.html, cy/pobl/cynan.html
 - https://www.amazon.co.uk/s?k=Cerddi+Dafydd+ap+Gwilym+Dafydd+Johnston&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
 - https://www.amazon.co.uk/s?k=Cerddi+T.+H.+Parry-Williams&i=stripbooks (503): on en/people/t-h-parry-williams.html, cy/pobl/t-h-parry-williams.html
 - https://www.amazon.co.uk/s?k=Cestyll+Tywysogion+Gwynedd+Richard+Avent&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
+- https://www.amazon.co.uk/s?k=Chairman+Praises+All+for+Their+Efforts+Royal+National+Life-boat+Institution&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Chapels+in+Wales+John+B.+Hilling&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Chapters+on+the+Early+History+of+Glastonbury+Abbey+W.+H.+P.+Greswell&i=stripbooks (503): on en/books-and-authors-saints.html, cy/books-and-authors-saints.html
 - https://www.amazon.co.uk/s?k=Charles+and+the+Welsh+Revolt+Arwel+Vittle&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
 - https://www.amazon.co.uk/s?k=Charlie+and+the+Chocolate+Factory+Roald+Dahl&i=stripbooks (503): on en/people/roald-dahl.html, cy/pobl/roald-dahl.html
 - https://www.amazon.co.uk/s?k=Christianity+in+Roman+Britain+David+Petts&i=stripbooks (503): on en/books-and-authors-saints.html, cy/books-and-authors-saints.html
-- https://www.amazon.co.uk/s?k=Christianity+in+Roman+Britain+to+AD+500+Charles+Thomas&i=stripbooks (503): on en/books-and-authors-saints.html, cy/books-and-authors-saints.html
 - https://www.amazon.co.uk/s?k=Chronicon+Adae+de+Usk%2C+A.D.+1377%E2%80%931421+Adam+of+Usk&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
 - https://www.amazon.co.uk/s?k=Chronicon+Adae+de+Usk%2C+A.D.+1377%E2%80%931421+E.+Maunde+Thompson&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
 - https://www.amazon.co.uk/s?k=Chronicon+Adae+de+Usk%2C+A.D.+1377%E2%80%931421+Edward+Maunde+Thompson&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
+- https://www.amazon.co.uk/s?k=Church+of+St+Gwynno%2C+Llanwonno+%28listed+building+81029%29+Cadw&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Church+of+St+Mary%2C+Caerau+%28listed+building+13406%29+Cadw&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Chwalfa+T.+Rowland+Hughes&i=stripbooks (503): on en/books-and-authors-industry.html, en/people/t-rowland-hughes.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=Chwareli+a+Chwarelwyr+W.+J.+Parry&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=Chwedleu+Seith+Doethon+Rufein+Henry+Lewis&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
-- https://www.amazon.co.uk/s?k=Cilewent+Farmhouse+Amgueddfa+Cymru&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Claypon%E2%80%99s+Tramroad%2C+Brecon+Forest+Tramroad+%28NPRN+34627%29+Coflein&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Clement+Davies+Lord+Hooson&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=Clough%2C+Sir+Richard+%28died+1570%29%2C+merchant+Dictionary+of+Welsh+Biography&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Clwyd+Metal+Mines+Survey+Clwyd-Powys+Archaeological+Trust&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Clych+Atgof+O.+M.+Edwards&i=stripbooks (503): on en/books-and-authors-lang.html, cy/books-and-authors-lang.html
 - https://www.amazon.co.uk/s?k=Cnoi+Cil+Gwenallt&i=stripbooks (503): on en/people/gwenallt.html, cy/pobl/gwenallt.html
 - https://www.amazon.co.uk/s?k=Coal+Metropolis+M.+J.+Daunton&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=Coal+Society+David+Egan&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
+- https://www.amazon.co.uk/s?k=Coal+duty+and+the+price+of+cheaper+coal+%2816+May+1901%29+Hansard&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Coal+output%2C+workforce+and+selling+value+by+district%2C+1913+%28written+answer%2C+1+April+1930%29+Hansard&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Coelbren+y+Beirdd+Taliesin+Williams&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Cofiant+Elfed+1860%E2%80%931953+Emlyn+G.+Jenkins&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=Cofiant+a+Llythyrau+Ann+Griffiths+Anon.&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Coflein%2C+the+national+record+of+the+historic+environment+Royal+Commission+on+the+Ancient&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Coflein+Royal+Commission+on+the+Ancient&i=stripbooks (503): on en/books-and-authors-online.html, en/books-and-authors-online.html, en/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Coke%2C+Thomas+%281747+%E2%80%93+1814%29%2C+Wesleyan+Methodist+minister+Dictionary+of+Welsh+Biography&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Coleg+Harlech+Peter+Stead&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=Collected+Poems%2C+1945%E2%80%931990+R.+S.+Thomas&i=stripbooks (503): on en/books-and-authors-lit.html, en/people/r-s-thomas.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Collected+Poems+1934%E2%80%931952+Dylan+Thomas&i=stripbooks (503): on en/people/dylan-thomas.html, cy/pobl/dylan-thomas.html
 - https://www.amazon.co.uk/s?k=Collected+Poems+Lynette+Roberts&i=stripbooks (503): on en/books-and-authors-modern.html, en/people/lynette-roberts.html, cy/books-and-authors-modern.html
+- https://www.amazon.co.uk/s?k=Collecting+the+Works+of+Henry+and+Thomas+Vaughan+Elizabeth+Siberry&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
 - https://www.amazon.co.uk/s?k=Collection+online+The+British+Museum&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Collections+Online+Amgueddfa+Cymru&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Collections+Online+Amgueddfa+Cymru+%E2%80%93+Museum+Wales&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
@@ -3419,22 +1948,20 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=Copperopolis+Stephen+Hughes&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=Coronation+Everest+Jan+Morris&i=stripbooks (503): on en/people/jan-morris.html, cy/pobl/jan-morris.html
 - https://www.amazon.co.uk/s?k=Corresponding+Cultures+M.+Wynn+Thomas&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
-- https://www.amazon.co.uk/s?k=Councils+and+Ecclesiastical+Documents+relating+to+Great+Britain+and+Ireland%2C+volume+I+A.+W.+Haddan&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=Councils+and+Ecclesiastical+Documents+relating+to+Great+Britain+and+Ireland%2C+volume+I+Arthur+West+Haddan&i=stripbooks (503): on en/books-and-authors-saints.html, cy/books-and-authors-saints.html
 - https://www.amazon.co.uk/s?k=Cradoc%2C+Walter+%281610%3F+%E2%80%93+1659%29%2C+Puritan+theologian+Dictionary+of+Welsh+Biography&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Craig+Rhos-y-felin+Mike+Parker+Pearson&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
+- https://www.amazon.co.uk/s?k=Crawshay+family%2C+of+Cyfarthfa+Dictionary+of+Welsh+Biography&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Crefft+y+Cyfarwydd+Sioned+Davies&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
-- https://www.amazon.co.uk/s?k=Crefydd+yr+Oesoedd+Tywyll+William+Roberts&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Crickhowell+Manor+in+the+Late+Thirteenth+Century+Pamela&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
 - https://www.amazon.co.uk/s?k=Cromwelliana+2023+The+Cromwell+Association&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Cronica+Walliae%2C+edited+by+Ieuan+M.+Williams+Humphrey+Llwyd&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
-- https://www.amazon.co.uk/s?k=Culhwch+ac+Olwen+Rachel+Bromwich&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Culhwch+and+Olwen+Rachel+Bromwich&i=stripbooks (503): on en/books-and-authors-kings.html, en/books-and-authors-lit.html, cy/books-and-authors-kings.html
 - https://www.amazon.co.uk/s?k=Culture+and+Consciousness+Within+the+Marcher+Lordship+of+Brecknock+Ivan+Price&i=stripbooks (503): on en/books-and-authors-life.html, cy/books-and-authors-life.html
 - https://www.amazon.co.uk/s?k=Culture+and+Society+Raymond+Williams&i=stripbooks (503): on en/people/raymond-williams.html, cy/pobl/raymond-williams.html
 - https://www.amazon.co.uk/s?k=Cunedda%2C+Dyfrig%2C+Teilo%2C+Samson%2C+Aneirin%2C+Cadwallon%2C+Hywel+Dda+Dictionary+of+Welsh+Biography&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
-- https://www.amazon.co.uk/s?k=Curriculum+for+Wales+Welsh+Government&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Cwmdauddwr+Memories+Hetty+Price&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Cwyn+y+Gweithwyr+a+Cherddi+Eraill+R.+J.+Derfel&i=stripbooks (503): on en/books-and-authors-industry.html, en/people/r-j-derfel.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=Cyfarthfa+Papers+%28the+papers+of+the+Crawshay+family%29+National+Library+of+Wales&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=Cyfranc+Lludd+a+Llefelys+Brynley+F.+Roberts&i=stripbooks (503): on en/books-and-authors-lit.html, en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Cyfreithiau+Hywel+Dda+yn+%C3%B4l+Llyfr+Blegywryd+Stephen+J.+Williams&i=stripbooks (503): on en/books-and-authors-law.html, cy/books-and-authors-law.html
@@ -3444,19 +1971,21 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=Cymroglyphics+K.+R.+Broadstock&i=stripbooks (503): on en/books-and-authors-lang.html, cy/books-and-authors-lang.html
 - https://www.amazon.co.uk/s?k=Cymru+Fu+Isaac+Foulkes&i=stripbooks (503): on en/books-and-authors-lit.html, en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Cymru+Sir+O.+M.+Edwards&i=stripbooks (503): on en/people/om-edwards.html, cy/pobl/om-edwards.html
-- https://www.amazon.co.uk/s?k=Cypress+and+Acacia+Vernon+Watkins&i=stripbooks (503): on en/people/vernon-watkins.html, cy/pobl/vernon-watkins.html
 - https://www.amazon.co.uk/s?k=Cywyddau+Cymru+Arthur+Hughes&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Cywyddau+Goronwy+Owen+W.+J.+Gruffydd&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Cywyddau+Iolo+Goch+ac+Eraill+Henry+Lewis&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Dafydd+Jones+%281711%E2%80%931777%29%2C+hymn-writer+Dictionary+of+Welsh+Biography&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Dafydd+ap+Gwilym+Gwyneth+Thomas&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
 - https://www.amazon.co.uk/s?k=Dafydd+ap+Gwilym+R.+Geraint+Gruffydd&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
-- https://www.amazon.co.uk/s?k=Dafydd+ap+Gwilym+Rachel+Bromwich&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
+- https://www.amazon.co.uk/s?k=Dafydd+ap+Gwilym+Swansea+University&i=stripbooks (503): on en/books-and-authors-online.html, en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Dafydd+ap+Gwilym+and+the+European+Context+Helen+Fulton&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
 - https://www.amazon.co.uk/s?k=Dafydd+ap+Gwilym.net+Swansea+University&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Dafydd+ap+Llywelyn+%28died+1246%29%2C+prince+J.+E.+Lloyd&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Dail+Pren+Waldo+Williams&i=stripbooks (503): on en/books-and-authors-lit.html, en/people/waldo-williams.html, cy/books-and-authors-lit.html
+- https://www.amazon.co.uk/s?k=Daniel+Rowland+and+the+Great+Evangelical+Awakening+in+Wales+Eifion+Evans&i=stripbooks (503): on en/books-and-authors-tudor.html, cy/books-and-authors-tudor.html
+- https://www.amazon.co.uk/s?k=Danny%2C+the+Champion+of+the+World+Roald+Dahl&i=stripbooks (503): on en/people/roald-dahl.html, cy/pobl/roald-dahl.html
 - https://www.amazon.co.uk/s?k=Darwinism+Alfred+Russel+Wallace&i=stripbooks (503): on en/people/alfred-russel-wallace.html, cy/pobl/alfred-russel-wallace.html
+- https://www.amazon.co.uk/s?k=Database+of+the+people+in+Scottish+charters+People+of+Medieval+Scotland+1093%E2%80%931371&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=David+Davies+of+Llandinam%3B+Hugh+Williams+Dictionary+of+Welsh+Biography&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=David+Jones+%26+Company+Records+%28GB+386+A%2F48%29+Lloyds+Banking+Group+Archives&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=David+Samwell+%281751%E2%80%9398%29%2C+Surgeon+of+the+Discovery%2C+London-Welshman+and+Poet+William+Llewelyn+Davies&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
@@ -3465,91 +1994,54 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=De+l%E2%80%99affinit%C3%A9+des+langues+celtiques+avec+le+sanscrit+Adolphe+Pictet&i=stripbooks (503): on en/books-and-authors-lang.html, cy/books-and-authors-lang.html
 - https://www.amazon.co.uk/s?k=De+principis+instructione+and+Speculum+Ecclesiae+Gerald+of+Wales&i=stripbooks (503): on en/books-and-authors-kings.html, en/people/gerallt-gymro.html, cy/books-and-authors-kings.html
 - https://www.amazon.co.uk/s?k=Deaths+and+Entrances+Dylan+Thomas&i=stripbooks (503): on en/people/dylan-thomas.html, cy/pobl/dylan-thomas.html
+- https://www.amazon.co.uk/s?k=Deiniol+Williams%2C+Chief+Education+Officer+for+Breconshire+1948%E2%80%9372+Ieuan+R.+Evans&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
 - https://www.amazon.co.uk/s?k=Depicting+St+David+Martin+Crampin&i=stripbooks (503): on en/books-and-authors-saints.html, cy/books-and-authors-saints.html
+- https://www.amazon.co.uk/s?k=Dewi+Sant+%28Saint+David%29+Thomas+Jones&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Diaries%2C+Letters+and+Recollections+Lynette+Roberts&i=stripbooks (503): on en/books-and-authors-modern.html, en/people/lynette-roberts.html, cy/books-and-authors-modern.html
 - https://www.amazon.co.uk/s?k=Dic+Penderyn+Sally+Roberts+Jones&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=Dic+Penderyn+and+the+Merthyr+Rising+of+1831+Harri+Webb&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=Dictionary+of+Welsh+Biography+National+Library+of+Wales&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Dictionary+of+the+Place-Names+of+Wales+Hywel+Wyn+Owen&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
+- https://www.amazon.co.uk/s?k=Diddanwch+Teuluaidd+Huw+Jones&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=Die+celtischen+Sprachen+in+ihrem+Verh%C3%A4ltnisse+zum+Sanskrit+Franz+Bopp&i=stripbooks (503): on en/books-and-authors-lang.html, cy/books-and-authors-lang.html
 - https://www.amazon.co.uk/s?k=Digital+Collections+National+Library+of+Wales&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
-- https://www.amazon.co.uk/s?k=Digital+collections+National+Library+of+Wales&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Dim+Croeso+%E2%80%9969+Arwel+Vittle&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
 - https://www.amazon.co.uk/s?k=Din+Lligwy+Hut+Group+Cadw&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Dinas+Powys+Leslie+Alcock&i=stripbooks (503): on en/books-and-authors-britons.html, en/books-and-authors-saints.html, cy/books-and-authors-britons.html
+- https://www.amazon.co.uk/s?k=Discover+the+Holy+Grail+at+the+National+Library+of+Wales+National+Library+of+Wales&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Dismantling+prerogative+government+Lloyd+Bowen&i=stripbooks (503): on en/books-and-authors-tudor.html, cy/books-and-authors-tudor.html
 - https://www.amazon.co.uk/s?k=Dol+y+Coed+Well-House+%28listed+building+7476%29+Cadw&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Dolaucothi+National+Trust&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Dolaucothi-Pumsaint+Barry+C.+Burnham&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=Dolgarrog+Dolgarrog+Community+Council&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
-- https://www.amazon.co.uk/s?k=Donald+Davies%2C+2012+inductee+Internet+Hall+of+Fame&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Dr+William+Price+Cyril+Bracegirdle&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=Dre-fach+Felindre+and+the+Woollen+Industry+Amgueddfa+Cymru+%E2%80%93+Museum+Wales&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Dreaming+a+City+Colin+Thomas&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
 - https://www.amazon.co.uk/s?k=Dringo%E2%80%99r+Andes+Eluned+Morgan&i=stripbooks (503): on en/books-and-authors-industry.html, en/people/eluned-morgan.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=Drink+and+Sobriety+in+Victorian+Wales%2C+c.1820%E2%80%93c.1895+W.+R.+Lambert&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
+- https://www.amazon.co.uk/s?k=Drover%E2%80%99s+Arms%2C+Duhonw+%28NPRN+307124%29+Coflein&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Drover%E2%80%99s+Arms%2C+Duhonw+Coflein&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Droving+Joan+Featherstone&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Druids+Anne+Ross&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=Drych+y+Prif+Oesoedd+Theophilus+Evans&i=stripbooks (503): on en/books-and-authors-britons.html, en/books-and-authors-lit.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=Dwy+awdl+Hywel+Foel+ap+Griffri+Brynley+F.+Roberts&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
-- https://www.amazon.co.uk/s?k=Dyddan-gerdd+o+glod+i+weision+a+morwynion+ffarmwyr+Cymru+Ywain+Meirion&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
-- https://www.amazon.co.uk/s?k=Dyfi+Furnace+Cadw&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
-- https://www.amazon.co.uk/s?k=Dylan+Thomas+Paul+Ferris&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
-- https://www.amazon.co.uk/s?k=Early+British+Trackways%2C+Moats%2C+Mounds%2C+Camps+and+Sites+Alfred+Watkins&i=stripbooks (503): on en/books-and-authors-saints.html, cy/books-and-authors-saints.html
-- https://www.amazon.co.uk/s?k=Early+Brittany+Nora+K.+Chadwick&i=stripbooks (503): on en/books-and-authors-saints.html, cy/books-and-authors-saints.html
-- https://www.amazon.co.uk/s?k=Early+Humans+Nick+Ashton&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
-- https://www.amazon.co.uk/s?k=Early+Irish+and+Welsh+Kinship+T.+M.+Charles-Edwards&i=stripbooks (503): on en/books-and-authors-law.html, cy/books-and-authors-law.html
-- https://www.amazon.co.uk/s?k=Early+Modern+Wales%2C+c.1525%E2%80%931640+J.+Gwynfor+Jones&i=stripbooks (503): on en/books-and-authors-tudor.html, cy/books-and-authors-tudor.html
-- https://www.amazon.co.uk/s?k=Early+Vaticination+in+Welsh+with+English+Parallels+Margaret+Enid+Griffiths&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
-- https://www.amazon.co.uk/s?k=Early+Welsh+Genealogical+Tracts+P.+C.+Bartrum&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
-- https://www.amazon.co.uk/s?k=Early+Welsh+Gnomic+Poems+Kenneth+Jackson&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
-- https://www.amazon.co.uk/s?k=Early+Welsh+Saga+Poetry+Jenny+Rowland&i=stripbooks (503): on en/books-and-authors-kings.html, en/books-and-authors-lit.html, cy/books-and-authors-kings.html
-- https://www.amazon.co.uk/s?k=Early+Welsh+Saints+Daniel+J.+Mullins&i=stripbooks (503): on en/books-and-authors-saints.html, cy/books-and-authors-saints.html
-- https://www.amazon.co.uk/s?k=Early+banks+in+West+Wales+Francis+Green&i=stripbooks (503): on en/books-and-authors-tudor.html, cy/books-and-authors-tudor.html
-- https://www.amazon.co.uk/s?k=Early+stone+inscriptions+and+their+languages+People%E2%80%99s+Collection+Wales&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
-- https://www.amazon.co.uk/s?k=Ecclesiastical+History+Socrates+Scholasticus&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=Ecclesiastical+History+Sozomen&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
-- https://www.amazon.co.uk/s?k=Ecclesiastical+History+of+England+Bede&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
-- https://www.amazon.co.uk/s?k=Ecclesiastical+History+of+the+English+Nation+Bede&i=stripbooks (503): on en/books-and-authors-saints.html, cy/books-and-authors-saints.html
-- https://www.amazon.co.uk/s?k=Ecclesiastical+History+of+the+English+People+Bede&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
-- https://www.amazon.co.uk/s?k=Edward+I+and+Wales+T.+Herbert&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
-- https://www.amazon.co.uk/s?k=Edward+Lhuyd+Brynley+F.+Roberts&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
-- https://www.amazon.co.uk/s?k=Edward+Lhwyd+c.1660%E2%80%931709+Brynley+F.+Roberts&i=stripbooks (503): on en/books-and-authors-tudor.html, cy/books-and-authors-tudor.html
-- https://www.amazon.co.uk/s?k=Edward+Morris+%281607%E2%80%931689%29%2C+poet+and+drover+Dictionary+of+Welsh+Biography&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
-- https://www.amazon.co.uk/s?k=Edwards%2C+Thomas+%28Twm+o%E2%80%99r+Nant%3B+1739%E2%80%931810%29%2C+poet+and+writer+of+interludes+Thomas+Parry&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
-- https://www.amazon.co.uk/s?k=Eisteddfod+and+Gorsedd+join+forces+Amgueddfa+Cymru&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
-- https://www.amazon.co.uk/s?k=Eisteddfod+locations+The+National+Eisteddfod&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
-- https://www.amazon.co.uk/s?k=Elfed+a%E2%80%99i+Waith+Dafydd+Owen&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
-- https://www.amazon.co.uk/s?k=Elias%2C+John+%281774+%E2%80%93+1841%29%2C+Calvinistic+Methodist+minister%2C+and+famous+preacher+Dictionary+of+Welsh+Biography&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
-- https://www.amazon.co.uk/s?k=Ellis+Wynne+Gwyn+Thomas&i=stripbooks (503): on en/books-and-authors-tudor.html, cy/books-and-authors-tudor.html
-- https://www.amazon.co.uk/s?k=Emanuel%2C+Hywel+David+%281921%E2%80%931970%29+Margaret+Helen+Davies&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
-- https://www.amazon.co.uk/s?k=Empress+Helen%2C+the+True+Cross+and+the+Star+Map+of+West+Wales+Alan+Wilson&i=stripbooks (503): on en/books-and-authors-britons.html, en/books-and-authors-saints.html, cy/books-and-authors-britons.html
-- https://www.amazon.co.uk/s?k=Energy+Generation+in+Wales+2023+Welsh+Government&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
-- https://www.amazon.co.uk/s?k=England+and+the+Octopus+Sir+Clough+Williams-Ellis&i=stripbooks (503): on en/people/clough-williams-ellis.html, cy/pobl/clough-williams-ellis.html
-- https://www.amazon.co.uk/s?k=English+landscape+names+in+Snowdonia+National+Park+Dylan+Foster+Evans&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
-- https://www.amazon.co.uk/s?k=Englynion+y+Clywaid+Ifor+Williams&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
-- https://www.amazon.co.uk/s?k=Enwogion+Cymru+Robert+Williams&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
-- https://www.amazon.co.uk/s?k=Eos+Ceiriog%2C+sef+casgliad+o+b%C3%AAr+ganiadau+Huw+Morus+Walter+Davies&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
-- https://www.amazon.co.uk/s?k=Epigrams+Martial&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
-- https://www.amazon.co.uk/s?k=Eples+Gwenallt&i=stripbooks (503): on en/people/gwenallt.html, cy/pobl/gwenallt.html
-- https://www.amazon.co.uk/s?k=Epynt+NFU+Cymru&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
-- https://www.amazon.co.uk/s?k=Epynt+Without+People+Ronald+Davies&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
-- https://www.amazon.co.uk/s?k=Etymological+Glossary+of+Old+Welsh+Alexander+Falileyev&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
-- https://www.amazon.co.uk/s?k=Europa+Vasconica+%E2%80%93+Europa+Semitica+Theo+Vennemann&i=stripbooks (503): on en/books-and-authors-lang.html, cy/books-and-authors-lang.html
 - https://www.amazon.co.uk/s?k=Evacuees+at+Maesydderwen+1941+People%E2%80%99s+Collection+Wales&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Evacuees+in+Wales+Hwb&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Evan+Jones%2C+T%C5%B7%E2%80%99n-y-pant%2C+Llanwrtyd+Herbert+Hughes&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Evans%2C+Lewis+%28c.+1700+%E2%80%93+1756%29%2C+cartographer+Dictionary+of+Welsh+Biography&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Everywhere+in+Chains+Amgueddfa+Cymru&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Examination%2C+November+1839+James+Emery&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
 - https://www.amazon.co.uk/s?k=Excalibur+Gwyn+A.+Williams&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
 - https://www.amazon.co.uk/s?k=Excavation+of+the+Dinas+Powys+hillfort+Andrew+Seaman&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Excavations+at+Segontium+%28Caernarfon%29+Roman+Fort%2C+1975%E2%80%931979+P.+J.+Casey&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
+- https://www.amazon.co.uk/s?k=Excavations+on+Copa+Hill%2C+Cwmystwyth+%281986%E2%80%931999%29+Simon+Timberlake&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=Excerpta+Historica+Samuel+Bentley&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Exodus+to+Arthur+M.+G.+L.+Baillie&i=stripbooks (503): on en/books-and-authors-saints.html, cy/books-and-authors-saints.html
 - https://www.amazon.co.uk/s?k=Explorations+and+Explanations+Ieuan+Gwynedd+Jones&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=Explorer+OL35+Ordnance+Survey&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Expugnatio+Hibernica+Gerald+of+Wales&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
+- https://www.amazon.co.uk/s?k=Eye+of+the+Needle+Ken+Follett&i=stripbooks (503): on en/people/ken-follett.html, cy/pobl/ken-follett.html
 - https://www.amazon.co.uk/s?k=Facing+the+Ocean+Barry+Cunliffe&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=Facsimile+%26+Text+of+the+Book+of+Taliesin+J.+Gwenogvryn+Evans&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Facsimile+and+Text+of+the+Book+of+Aneirin+J.+Gwenogvryn+Evans&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
@@ -3562,11 +2054,16 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=Fantastic+Mr+Fox+Roald+Dahl&i=stripbooks (503): on en/people/roald-dahl.html, cy/pobl/roald-dahl.html
 - https://www.amazon.co.uk/s?k=Farming+in+Wales+1936%E2%80%932011+Farm+Business+Survey&i=stripbooks (503): on en/books-and-authors-life.html, cy/books-and-authors-life.html
 - https://www.amazon.co.uk/s?k=Farther+Observations%2C+on+the+Discovery+of+America%2C+by+Prince+Madog+ab+Owen+Gwynedd%2C+about+the+Year%2C+1170+John+Williams&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
+- https://www.amazon.co.uk/s?k=Ffynnon+Fair+%28Well%29%2C+Cefn+Cadw&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Ffynnon+Vair%2C+Wygfair%2C+Denbighshire%2C+near+St.+Asaph+Archaeologia+Cambrensis&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Fields+of+Praise+David+Smith&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
+- https://www.amazon.co.uk/s?k=Fighting+Was+My+Business+Jimmy+Wilde&i=stripbooks (503): on en/books-and-authors-modern.html, en/people/jimmy-wilde.html, cy/books-and-authors-modern.html
 - https://www.amazon.co.uk/s?k=Fighting+for+Wales+Gwynfor+Evans&i=stripbooks (503): on en/books-and-authors-modern.html, en/people/gwynfor-evans.html, cy/books-and-authors-modern.html
+- https://www.amazon.co.uk/s?k=Final+days+of+Owain+Glynd%C5%B5r+Owain+Glynd%C5%B5r+Society&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Final+report+Independent+Commission+on+the+Constitutional+Future+of+Wales&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Financial+developments+in+early+modern+Wales+and+the+emergence+of+the+first+banks+R.+O.+Roberts&i=stripbooks (503): on en/books-and-authors-tudor.html, cy/books-and-authors-tudor.html
 - https://www.amazon.co.uk/s?k=Find+War+Dead+Commonwealth+War+Graves+Commission&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=First+Gold+Medal+for+Ten+Years+Royal+National+Life-boat+Institution&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Five+Ancient+Books+of+Wales+Daniel+Huws&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Flame-Bearers+of+Welsh+History+Owen+Rhoscomyl&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
 - https://www.amazon.co.uk/s?k=Floreat+Landubriense+R.+Brinley+Jones&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
@@ -3579,10 +2076,8 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=Freedom+Fighters+John+Humphries&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
 - https://www.amazon.co.uk/s?k=From+Serfdom+to+Socialism+Keir+Hardie&i=stripbooks (503): on en/people/keir-hardie.html, cy/pobl/keir-hardie.html
 - https://www.amazon.co.uk/s?k=Further+items+relating+to+the+Pembrokeshire+chariot+declared+treasure+Amgueddfa+Cymru&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
-- https://www.amazon.co.uk/s?k=Future+Generations+Commissioner+Future+Generations+Commissioner+for+Wales&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=G%C5%B5yl+Gwalia+Hywel+Teifi+Edwards&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Gardd+o+Gerddi+Thomas+Edwards&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
-- https://www.amazon.co.uk/s?k=Garn+Boduan+and+Tre%E2%80%99r+Ceiri%2C+excavations+at+two+Caernarvonshire+hill-forts+A.+H.+A.+Hogg&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=Garn+Boduan+and+Tre%E2%80%99r+Ceiri+A.+H.+A.+Hogg&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=Geiriadur+Cymraeg+D.+Silvan+Evans&i=stripbooks (503): on en/books-and-authors-lang.html, cy/books-and-authors-lang.html
 - https://www.amazon.co.uk/s?k=Geiriadur+Prifysgol+Cymru+University+of+Wales&i=stripbooks (503): on en/books-and-authors-online.html, en/books-and-authors-online.html, cy/books-and-authors-online.html
@@ -3595,9 +2090,13 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=Gerald+of+Wales+Lewis+Thorpe&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
 - https://www.amazon.co.uk/s?k=Gerald+of+Wales+Robert+Bartlett&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Gildas+Michael+Winterbottom&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
+- https://www.amazon.co.uk/s?k=Glynd%C5%B5r%E2%80%99s+parliaments+Owain+Glynd%C5%B5r+Society&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Gods+with+Stainless+Ears+Lynette+Roberts&i=stripbooks (503): on en/people/lynette-roberts.html, cy/pobl/lynette-roberts.html
 - https://www.amazon.co.uk/s?k=Gorchestion+Beirdd+Cymru+Rhys+Jones&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Government+Expenditure+and+Revenue+Wales+2019+Wales+Governance+Centre&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Government+of+Wales+Act+1998+%28c.+38%29%2C+as+enacted+UK+Parliament&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Government+of+Wales+Act+2006+%28c.+32%29%2C+as+enacted+UK+Parliament&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Government+of+Wales+Bill%2C+second+reading%2C+8+December+1997+UK+Parliament&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Gramadegau%E2%80%99r+Penceirddiaid+G.+J.+Williams&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Gregory+of+Tours+Lewis+Thorpe&i=stripbooks (503): on en/books-and-authors-saints.html, cy/books-and-authors-saints.html
 - https://www.amazon.co.uk/s?k=Gronoviana+Goronwy+Owen&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
@@ -3605,7 +2104,7 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=Gruffudd+Hiraethog+a%E2%80%99i+Oes+D.+J.+Bowen&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Gruffudd+ap+Cynan+%28c.+1055%E2%80%931137%29%2C+king+of+Gwynedd+Dictionary+of+Welsh+Biography&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Gruffudd+ap+Llywelyn+%28d.+1063%29+Thomas+Jones+Pierce&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
-- https://www.amazon.co.uk/s?k=Grwyne+Fechan+After+Eighty+Years+Prys+Morgan&i=stripbooks (503): on en/books-and-authors-lang.html, cy/books-and-authors-lang.html
+- https://www.amazon.co.uk/s?k=Gruffudd+ap+Llywelyn+Dictionary+of+Welsh+Biography&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Guto%E2%80%99r+Glyn.net+Barry+J.+Lewis&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
 - https://www.amazon.co.uk/s?k=Guto%E2%80%99r+Glyn.net+Swansea+University&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Gwae+Fi+Fy+Myw+Alan+Llwyd&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
@@ -3615,7 +2114,6 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=Gwaith+Cynddelw+Brydydd+Mawr+Nerys+Ann+Jones&i=stripbooks (503): on en/books-and-authors-lit.html, en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Gwaith+Dafydd+Benfras+ac+Eraill+o+Feirdd+Hanner+Cyntaf+y+Drydedd+Ganrif+ar+Ddeg+N.+G.+Costigan&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Gwaith+Dafydd+ab+Edmwnd+Thomas+Roberts&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
-- https://www.amazon.co.uk/s?k=Gwaith+Dafydd+ap+Gwilym+Dafydd+Johnston&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Gwaith+Dafydd+ap+Gwilym+Thomas+Parry&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
 - https://www.amazon.co.uk/s?k=Gwaith+Gruffudd+Hiraethog+D.+J.+Bowen&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Gwaith+Guto%E2%80%99r+Glyn+Ann+Parry+Owen&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
@@ -3623,7 +2121,14 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=Gwaith+Hywel+Dafi+A.+Cynfael+Lake&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Gwaith+Iolo+Goch+Dafydd+Johnston&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Gwaith+Lewis+Glyn+Cothi+E.+D.+Jones&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
-- https://www.amazon.co.uk/s?k=Gwaith+Thomas+Edwards+%28Twm+o%E2%80%99r+Nant%29+Isaac+Foulkes&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
+- https://www.amazon.co.uk/s?k=Gwaith+Lewis+Glyn+Cothi+Walter+Davies&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
+- https://www.amazon.co.uk/s?k=Gwaith+Lewys+Glyn+Cothi+Dafydd+Johnston&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
+- https://www.amazon.co.uk/s?k=Gwaith+Llywarch+ap+Llywelyn%2C+%E2%80%98Prydydd+y+Moch%E2%80%99+Elin+M.+Jones&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
+- https://www.amazon.co.uk/s?k=Gwaith+Llywarch+ap+Llywelyn+%E2%80%98Prydydd+y+Moch%E2%80%99+Elin+M.+Jones&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
+- https://www.amazon.co.uk/s?k=Gwaith+Llywelyn+Goch+ap+Meurig+Hen+Dafydd+Johnston&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
+- https://www.amazon.co.uk/s?k=Gwaith+Maredudd+ap+Rhys+a%E2%80%99i+Gyfoedion%2C+edited+by+Enid+Roberts+Maredudd+ap+Rhys&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
+- https://www.amazon.co.uk/s?k=Gwaith+Meilyr+Brydydd+a%E2%80%99i+Ddisgynyddion+J.+E.+Caerwyn+Williams&i=stripbooks (503): on en/books-and-authors-lit.html, en/books-and-authors-lit.html, cy/books-and-authors-lit.html
+- https://www.amazon.co.uk/s?k=Gwaith+Si%C3%B4n+Cent+M.+Paul+Bryant-Quinn&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Gwaith+Tudur+Aled+T.+Gwynn+Jones&i=stripbooks (503): on en/books-and-authors-lit.html, en/people/t-gwynn-jones.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Gwaith+Twm+o%E2%80%99r+Nant%2C+vol.+II+Owen+M.+Edwards&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Gwalia+Deserta+Idris+Davies&i=stripbooks (503): on en/people/idris-davies.html, cy/pobl/idris-davies.html
@@ -3632,18 +2137,22 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=Gwen+Tomos+Daniel+Owen&i=stripbooks (503): on en/people/daniel-owen.html, cy/pobl/daniel-owen.html
 - https://www.amazon.co.uk/s?k=Gwent+in+Prehistory+and+Early+History+Miranda+Aldhouse-Green&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=Gwernvale+and+Penywyrlod+W.+J.+Britnell&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
+- https://www.amazon.co.uk/s?k=Gwilym+Tew%3B+Lewys+Morgannwg+Dictionary+of+Welsh+Biography&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Gwreiddiau+Gwenallt&i=stripbooks (503): on en/people/gwenallt.html, cy/pobl/gwenallt.html
 - https://www.amazon.co.uk/s?k=Gwynfor+Evans+Rhys+Evans&i=stripbooks (503): on index.html, en/further-reading.html, en/books-and-authors-modern.html
+- https://www.amazon.co.uk/s?k=HALL%2C+AUGUSTA+%281802%E2%80%931896%29%2C+Lady+Llanover+Dictionary+of+Welsh+Biography&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=HALL%2C+AUGUSTA+%28Gwenynen+Gwent%29%2C+Lady+Llanover+Marion+L%C3%B6ffler&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=HERBERT%2C+WILLIAM+%28died+1469%29%2C+earl+of+Pembroke+Dictionary+of+Welsh+Biography&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Ha%21+Ha%21+Among+the+Trumpets+Alun+Lewis&i=stripbooks (503): on en/books-and-authors-modern.html, en/people/alun-lewis.html, cy/books-and-authors-modern.html
 - https://www.amazon.co.uk/s?k=Hafod%2C+Cardiganshire+Early+Tourists+in+Wales&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Hafod%2C+Registered+Historic+Park+and+Garden+PGW%28Dy%2950%28CER%29+Cadw&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Hafod+and+the+Lower+Swansea+Valley+Cadw&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Hafodygarreg%2C+Erwood+Royal+Commission+on+the+Ancient&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Hall%2C+Benjamin+%281802%E2%80%931867%29%2C+Baron+Llanover+Dictionary+of+Welsh+Biography&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Hands+Off+Wales+Wyn+Thomas&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
-- https://www.amazon.co.uk/s?k=Hanes+Cymru+yn+y+Ddeunawfed+Ganrif+R.+T.+Jenkins&i=stripbooks (503): on en/books-and-authors-tudor.html, cy/books-and-authors-tudor.html
+- https://www.amazon.co.uk/s?k=Hanes+Cymru+yn+y+Ddeunawfed+Ganrif+R.+T.+Jenkins&i=stripbooks (503): on en/books-and-authors-industry.html, en/people/r-t-jenkins.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=Hanes+Dechreuad+y+Wladfa+Gymreig+yn+Mhatagonia%2C+vol.+1+Edwyn+Cynrig+Roberts&i=stripbooks (503): on en/books-and-authors-industry.html, en/people/edwyn-cynrig-roberts.html, cy/books-and-authors-industry.html
+- https://www.amazon.co.uk/s?k=Hanes+Llenyddiaeth+Gymraeg+hyd+1900+Thomas+Parry&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=Hanes+Tair+Sir+ar+Ddeg+Cymru+%E2%80%A6+At+yr+hon+y+chwanegwyd+Tair+o+Gerddi+Dwyfol+Dafydd+Thomas&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Hansard+House+of+Commons&i=stripbooks (503): on en/books-and-authors-industry.html, en/books-and-authors-online.html, en/books-and-authors-modern.html
 - https://www.amazon.co.uk/s?k=Harlech+Castle+Arnold+Taylor&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
@@ -3659,7 +2168,6 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=Henry+V+William+Shakespeare&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Henry+VI%2C+Part+2+William+Shakespeare&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=Henry+Vaughan+Alan+Rudrum&i=stripbooks (503): on en/books-and-authors-tudor.html, cy/books-and-authors-tudor.html
-- https://www.amazon.co.uk/s?k=Heraldic+Visitations+of+Wales+and+Part+of+the+Marches+between+the+years+1586+and+1613%2C+by+Lewys+Dwnn+S.+R.+Meyrick&i=stripbooks (503): on en/books-and-authors-lang.html, cy/books-and-authors-lang.html
 - https://www.amazon.co.uk/s?k=Herbert+family%2C+earls+of+Pembroke+%28second+creation%29+Dictionary+of+Welsh+Biography&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Heritage+CAER+Heritage&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Heritage+Story+Walks+Penybont+Community+Council&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
@@ -3692,23 +2200,15 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=History+of+devolution+Senedd+Cymru&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=History+of+the+Britons+%28Historia+Brittonum%29+Nennius&i=stripbooks (503): on en/books-and-authors-britons.html, en/books-and-authors-britons.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=History+of+the+Britons+Nennius&i=stripbooks (503): on en/books-and-authors-kings.html, en/books-and-authors-kings.html, cy/books-and-authors-kings.html
-- https://www.amazon.co.uk/s?k=History+of+the+Lines+Traws+Link+Cymru&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
-- https://www.amazon.co.uk/s?k=History+of+the+Wars+Procopius&i=stripbooks (503): on en/books-and-authors-kings.html, en/books-and-authors-saints.html, cy/books-and-authors-kings.html
-- https://www.amazon.co.uk/s?k=History+on+Our+Side+Hywel+Francis&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
-- https://www.amazon.co.uk/s?k=History+pages+Llanwrtyd+%26+District+Heritage&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
-- https://www.amazon.co.uk/s?k=Home-made+Homes+Eurwyn+Wiliam&i=stripbooks (503): on en/books-and-authors-life.html, cy/books-and-authors-life.html
-- https://www.amazon.co.uk/s?k=Homefront+Amgueddfa+Cymru+%E2%80%93+Museum+Wales&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
-- https://www.amazon.co.uk/s?k=Homiliau+Robert+Ambrose+Jones&i=stripbooks (503): on en/people/emrys-ap-iwan.html, cy/pobl/emrys-ap-iwan.html
-- https://www.amazon.co.uk/s?k=Homo+Britannicus+Chris+Stringer&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
-- https://www.amazon.co.uk/s?k=Hope+and+Heartbreak+Russell+Davies&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
-- https://www.amazon.co.uk/s?k=Houses+and+History+in+Rural+Breconshire+1600%E2%80%931800+Pamela+Redwood&i=stripbooks (503): on en/books-and-authors-life.html, cy/books-and-authors-life.html
-- https://www.amazon.co.uk/s?k=Houses+and+History+in+the+March+of+Wales+Richard+Suggett&i=stripbooks (503): on en/books-and-authors-life.html, cy/books-and-authors-life.html
 - https://www.amazon.co.uk/s?k=How+Findmypast+is+helping+us+provide+access+to+the+1921+Census+The+National+Archives&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=How+I+Found+Livingstone+Sir+Henry+Morton+Stanley&i=stripbooks (503): on en/people/henry-morton-stanley.html, cy/pobl/henry-morton-stanley.html
-- https://www.amazon.co.uk/s?k=Howell+Harris+%281714%E2%80%931773%29+Dictionary+of+Welsh+Biography&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=How+Welsh+devolution+has+evolved+over+two+decades+Adrian+Browne&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Howell+Harris+Geraint+Tudur&i=stripbooks (503): on en/books-and-authors-tudor.html, cy/books-and-authors-tudor.html
 - https://www.amazon.co.uk/s?k=Hughes+Griffiths%2C+Annie+Jane+%281873%E2%80%931942%29%2C+peace+campaigner+Meg+Elis&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Humphreys%2C+Humphrey+%281648%E2%80%931712%29+Dictionary+of+Welsh+Biography&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Huw+Morus+%28Eos+Ceiriog%29+T.+R.+Roberts&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
+- https://www.amazon.co.uk/s?k=Hywel+Dda+Dictionary+of+Welsh+Biography&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=I+discovered+a+Roman+fort+in+Wales+%E2%80%93+it+may+hold+the+key+to+the+ancient+Welsh+legend+of+Macsen+Wledig+Mark+Merrony&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Ice+Gillian+Clarke&i=stripbooks (503): on en/people/gillian-clarke.html, cy/pobl/gillian-clarke.html
 - https://www.amazon.co.uk/s?k=If+a+Pirate+I+Must+Be+Richard+Sanders&i=stripbooks (503): on en/books-and-authors-tudor.html, cy/books-and-authors-tudor.html
 - https://www.amazon.co.uk/s?k=In+Darkest+Africa+Sir+Henry+Morton+Stanley&i=stripbooks (503): on en/people/henry-morton-stanley.html, cy/pobl/henry-morton-stanley.html
@@ -3722,7 +2222,6 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=Industrial+Workers%E2%80%99+Housing+in+Wales+Cadw&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Information+for+family+historians+National+Library+of+Wales&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Introducing+the+Bala+Lake+Railway+Bala+Lake+Railway+Trust&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
-- https://www.amazon.co.uk/s?k=Investiture+John+S.+Ellis&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
 - https://www.amazon.co.uk/s?k=Iolo+Goch+Dafydd+Johnston&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Iolo+Manuscripts+Taliesin+Williams&i=stripbooks (503): on en/books-and-authors-britons.html, en/books-and-authors-lit.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=Iolo+Morganwg+Ceri+W.+Lewis&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
@@ -3740,6 +2239,7 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=Isotope+systematics+and+chemical+composition+of+tin+ingots+from+Mochlos+%28Crete%29+and+other+Late+Bronze+Age+sites+in+the+eastern+Mediterranean+Sea+Daniel+Berger&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Iuzovka+and+Revolution+Theodore+H.+Friedgut&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
 - https://www.amazon.co.uk/s?k=J.+Geraint+Jenkins+Meic+Stephens&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=J.+R.+R.+Tolkien+Humphrey+Carpenter&i=stripbooks (503): on en/books-and-authors-lang.html, cy/books-and-authors-lang.html
 - https://www.amazon.co.uk/s?k=JONES%2C+GRIFFITH+RHYS+%28Caradog%29+Robert+David+Griffith&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=James+II+and+Wales+William+Gibson&i=stripbooks (503): on en/books-and-authors-tudor.html, cy/books-and-authors-tudor.html
 - https://www.amazon.co.uk/s?k=James+Mansergh+Grace%E2%80%99s+Guide&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
@@ -3752,7 +2252,7 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=Jim+Driscoll+Gareth+Harris&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
 - https://www.amazon.co.uk/s?k=John+Ceiriog+Hughes+Isaac+Foulkes&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=John+Davies+and+the+Black+Mountains+Survey+of+1759+R.+J.+Silvester&i=stripbooks (503): on en/books-and-authors-life.html, cy/books-and-authors-life.html
-- https://www.amazon.co.uk/s?k=John+Dee+Ken+MacMillan+with+Jennifer+Abeles&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
+- https://www.amazon.co.uk/s?k=John+Dillwyn+Llewelyn+Amgueddfa+Cymru&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=John+Evans%E2%80%99s+Strange+Journey+David+Williams&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
 - https://www.amazon.co.uk/s?k=John+Jenkins+Wyn+Thomas&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
 - https://www.amazon.co.uk/s?k=John+Penry+%281563%E2%80%931593%29%3B+Thomas+Huet+%28died+1591%29+Dictionary+of+Welsh+Biography&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
@@ -3760,15 +2260,41 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=Johnes%2C+Thomas+%281748+%E2%80%93+1816%29%2C+landowner+and+man+of+letters+Dictionary+of+Welsh+Biography&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Johnny+Owen+Jeff+Murphy&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
 - https://www.amazon.co.uk/s?k=Jones%2C+Edward+%28Bardd+y+Brenin%3B+1752%E2%80%931824%29+Dictionary+of+Welsh+Biography&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Jones%2C+John+%28%E2%80%98Jac+Glan-y-gors%E2%80%99%3B+1766+%E2%80%93+1821%29%2C+satirical+poet+Dictionary+of+Welsh+Biography&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Jones%2C+Nansi+Richards+%28%E2%80%98Telynores+Maldwyn%E2%80%99%29+%281888%E2%80%931979%29+Nia+Gwyn+Evans&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Jones%2C+Nansi+Richards+%28%E2%80%98Telynores+Maldwyn%E2%80%99%29+Nia+Gwyn+Evans&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Jones+%28Mrowiec%29%2C+Elizabeth+May+Watkin+%281907%E2%80%931965%29%2C+teacher+and+campaigner+Dictionary+of+Welsh+Biography&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Joseph+Parry+Dulais+Rhys&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=Journal+of+the+Welsh+Folk-Song+Society%2C+vol.+II%2C+part+2+Welsh+Folk-Song+Society&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
-- https://www.amazon.co.uk/s?k=Journey+to+Avalon+Chris+Barber&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
-- https://www.amazon.co.uk/s?k=Kedymdeithyas+Amlyn+ac+Amic+Patricia+Williams&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Keeping+Mum+Gwyneth+Lewis&i=stripbooks (503): on en/people/gwyneth-lewis.html, cy/pobl/gwyneth-lewis.html
 - https://www.amazon.co.uk/s?k=Keir+Hardie+Caroline+Benn&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
+- https://www.amazon.co.uk/s?k=Kelton%2C+Arthur+W.+A.+J.+Archbold&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
+- https://www.amazon.co.uk/s?k=Keywords+Raymond+Williams&i=stripbooks (503): on en/people/raymond-williams.html, cy/pobl/raymond-williams.html
+- https://www.amazon.co.uk/s?k=King+Arthur%2C+King+of+Glamorgan+and+Gwent+Alan+Wilson&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
+- https://www.amazon.co.uk/s?k=King+Arthur%E2%80%99s+Official+Website+Alan+Wilson&i=stripbooks (503): on en/books-and-authors-online.html, en/books-and-authors-online.html, en/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=King+Arthur+Caleb+Howells&i=stripbooks (503): on en/books-and-authors-kings.html, en/people/caleb-howells.html, cy/books-and-authors-kings.html
+- https://www.amazon.co.uk/s?k=King+Arthur+in+Legend+and+History+Richard+White&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
+- https://www.amazon.co.uk/s?k=King+Copper+Ronald+Rees&i=stripbooks (503): on en/books-and-authors-tudor.html, cy/books-and-authors-tudor.html
+- https://www.amazon.co.uk/s?k=King+Lucius+of+Britain+David+J.+Knight&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
+- https://www.amazon.co.uk/s?k=LLOYD%2C+WILLIAM+%281627%E2%80%931717%29%2C+bishop+of+St+Asaph+Thomas+Richards&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Laboratories+of+the+Spirit+R.+S.+Thomas&i=stripbooks (503): on en/people/r-s-thomas.html, cy/pobl/r-s-thomas.html
+- https://www.amazon.co.uk/s?k=Labour+and+the+Poor%2C+Volume+VIII+The+Morning+Chronicle&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
+- https://www.amazon.co.uk/s?k=Labour+and+the+Poor+The+Morning+Chronicle%E2%80%99s+special+correspondent&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
+- https://www.amazon.co.uk/s?k=Lady+Charlotte+Revel+Guest&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
+- https://www.amazon.co.uk/s?k=Lamphey+Bishop%E2%80%99s+Palace+Cadw&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Land+of+My+Fathers+Gwynfor+Evans&i=stripbooks (503): on index.html, en/further-reading.html, en/books-and-authors-start.html
+- https://www.amazon.co.uk/s?k=Lapidarium+Walliae+J.+O.+Westwood&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
+- https://www.amazon.co.uk/s?k=Large-scale+migration+into+Britain+during+the+Middle+to+Late+Bronze+Age+Nick+Patterson&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Late+Iron+Age+chariot+burial+%282022.7H%29+Amgueddfa+Cymru&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Late+Stone+Age+Hunters+of+the+British+Isles+Christopher+Smith&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
+- https://www.amazon.co.uk/s?k=Laugharne%2C+Poyer%2C+Rice+Powell%2C+Sir+John+Owen%2C+Archbishop+Williams%2C+Vaughan+of+Golden+Grove%2C+Vavasor+Powell+Dictionary+of+Welsh+Biography&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Laws+in+Wales+Act+1535+%2827+Hen.+VIII+c.+26%29+legislation.gov.uk&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Lead+Mining+in+Wales+W.+J.+Lewis&i=stripbooks (503): on en/books-and-authors-tudor.html, cy/books-and-authors-tudor.html
+- https://www.amazon.co.uk/s?k=Learn+Welsh+National+Centre+for+Learning+Welsh&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Lectures+on+Early+Welsh+Poetry+Ifor+Williams&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
+- https://www.amazon.co.uk/s?k=Lectures+on+Early+Welsh+Poetry+Sir+Ifor+Williams&i=stripbooks (503): on en/people/ifor-williams.html, cy/pobl/ifor-williams.html
+- https://www.amazon.co.uk/s?k=Lectures+on+Our+Israelitish+Origin+John+Wilson&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
+- https://www.amazon.co.uk/s?k=Lectures+on+Welsh+Philology+John+Rh%C5%B7s&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=Lectures+on+Welsh+Philology+Sir+John+Rh%C5%B7s&i=stripbooks (503): on en/people/john-rhys.html, cy/pobl/john-rhys.html
 - https://www.amazon.co.uk/s?k=Lectures+on+the+Science+of+Language+F.+Max+M%C3%BCller&i=stripbooks (503): on en/books-and-authors-lang.html, cy/books-and-authors-lang.html
 - https://www.amazon.co.uk/s?k=Legendary+Poems+from+the+Book+of+Taliesin+Marged+Haycock&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
@@ -3780,8 +2306,9 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=Letters+on+the+Social+and+Political+Condition+of+the+Principality+of+Wales+Henry+Richard&i=stripbooks (503): on en/people/henry-richard.html, cy/pobl/henry-richard.html
 - https://www.amazon.co.uk/s?k=Letters+to+Davies+Giddy%2C+February+1804+Richard+Trevithick&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=Letting+in+the+Rumour+Gillian+Clarke&i=stripbooks (503): on en/people/gillian-clarke.html, cy/pobl/gillian-clarke.html
+- https://www.amazon.co.uk/s?k=Lewis+Morris%2C+an+Early+Welsh+Hydrographer+A.+H.+W.+Robinson&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Lewis+Morris+%28Llewelyn+Ddu+o+F%C3%B4n%29+Dictionary+of+Welsh+Biography&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Libri+Walliae+Eiluned+Rees&i=stripbooks (503): on en/books-and-authors-tudor.html, cy/books-and-authors-tudor.html
-- https://www.amazon.co.uk/s?k=Life+and+Letters+of+Thomas+Cromwell+Roger+Bigelow+Merriman&i=stripbooks (503): on en/books-and-authors-tudor.html, cy/books-and-authors-tudor.html
 - https://www.amazon.co.uk/s?k=Life+and+Tradition+in+Rural+Wales+J.+Geraint+Jenkins&i=stripbooks (503): on en/books-and-authors-industry.html, en/people/j-geraint-jenkins.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=Life+in+Early+Medieval+Wales+Nancy+Edwards&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
 - https://www.amazon.co.uk/s?k=Life+of+Constantine+Eusebius+of+Caesarea&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
@@ -3797,7 +2324,6 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=Living+off+the+Land+Rhiannon+Comeau&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
 - https://www.amazon.co.uk/s?k=Ll%C3%AAn+yr+Uchelwyr+Dafydd+Johnston&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Llainfadyn+Cottage+and+Cae+Adda+Byre+Amgueddfa+Cymru&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
-- https://www.amazon.co.uk/s?k=Llanafan-fawr%2C+St+Afan+Ancient+Yew+Group&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Llandovery+College+%28listed+building+10966%29+Cadw&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Llandrindod+Wells+Public+Parks+%28PGW%28Po%2920%28POW%29%29+Cadw&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Llanelly+Parish%2C+Breconshire+Gavin+Thomas+Eynon&i=stripbooks (503): on en/books-and-authors-industry.html, en/books-and-authors-industry.html, cy/books-and-authors-industry.html
@@ -3818,17 +2344,19 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=Llyfr+y+Psalmau%2C+wedi+eu+cyfieithu%2C+a%E2%80%99u+cyfansoddi+ar+fesur+cerdd%2C+yn+Gymraeg+Edmwnd+Prys&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Llyfr+y+Salmau%2C+wedi+eu+cyfieithu%2C+a%E2%80%99u+cyfansoddi+ar+fesur+cerdd%2C+yn+Gymraeg+Edmwnd+Prys&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Llyn+Brianne+Water+Scheme+Dafydd+Dafis&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Llyn+Cerrig+Bach+Philip+Macdonald&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=Llywelyn+ap+Gruffudd%2C+Prince+of+Wales+J.+Beverley+Smith&i=stripbooks (503): on index.html, en/further-reading.html, en/books-and-authors-kings.html
 - https://www.amazon.co.uk/s?k=Llywelyn+ap+Gruffydd%2C+%3F%E2%80%931282+A.+D.+Carr&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
 - https://www.amazon.co.uk/s?k=Llywelyn+ap+Gruffydd%2C+Prince+of+Wales+%28died+1282%29+Thomas+Jones+Pierce&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Llywelyn+ap+Iorwerth+%28%E2%80%98Llywelyn+the+Great%E2%80%99%2C+1173%E2%80%931240%29+Thomas+Jones+Pierce&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Llywelyn+the+Great+Roger+Turvey&i=stripbooks (503): on index.html, en/further-reading.html, en/books-and-authors-kings.html
 - https://www.amazon.co.uk/s?k=Llywelyn+y+Beirdd+Alan+Llwyd&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
-- https://www.amazon.co.uk/s?k=Llywernog+mine+The+Silver+Mountain+Experience&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Llywodraeth+Cymru+Welsh+Government&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Longbow+Robert+Hardy&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
+- https://www.amazon.co.uk/s?k=Looking+back%E2%80%A6+An+open+letter+to+the+crews+and+members+of+the+RNLI+Harold+H.+Harvey&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Louise+Imogen+Guiney+and+Henry+Vaughan+Jonathan+Nauman&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
 - https://www.amazon.co.uk/s?k=Lovespoons+at+St+Fagans+People%E2%80%99s+Collection+Wales&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
-- https://www.amazon.co.uk/s?k=Lower+Swansea+Valley+Project+records%2C+1936%E2%80%931967+Richard+Burton+Archives&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
+- https://www.amazon.co.uk/s?k=MAURICE%2C+HENRY+%281634%E2%80%931682%29%2C+Independent+minister+Thomas+Richards&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=MS.+Auct.+F.+4.+32+Bodleian+Library&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=MS.+Auct.+F.+4.+32+in+the+catalogue+of+medieval+manuscripts+Bodleian+Libraries&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Macsen+Wledig+a+Geni%E2%80%99r+Genedl+Gymreig+Gwynfor+Evans&i=stripbooks (503): on en/books-and-authors-britons.html, en/books-and-authors-britons.html, en/people/gwynfor-evans.html
@@ -3836,23 +2364,47 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=Madoc+Robert+Southey&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
 - https://www.amazon.co.uk/s?k=Madoc+Thomas+Stephens&i=stripbooks (503): on en/books-and-authors-princes.html, en/people/thomas-stephens.html, cy/books-and-authors-princes.html
 - https://www.amazon.co.uk/s?k=Madoc+and+the+Discovery+of+America+Richard+Deacon&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
-- https://www.amazon.co.uk/s?k=Madog%2C+the+First+White+American+Gwyn+Thomas&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
 - https://www.amazon.co.uk/s?k=Maesyronnen+Chapel+History+Album+Charlotte+Haslam&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Maesyronnen+Chapel+The+Landmark+Trust&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
-- https://www.amazon.co.uk/s?k=Maesyronnen+United+Reformed+Chapel+%28listed+building+8756%29+Cadw&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Magna+Carta+1215%2C+clauses+56+to+58+The+Magna+Carta+Project&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Major+grant+to+explore+the+discovery+of+Wales%E2%80%99+first+complete+ancient+chariot+University+of+Manchester&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Making+One%E2%80%99s+Way+in+the+World+Martin+Bell&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=Making+Tracks+Jon+Gower&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Man%2C+Myth+and+Museum+Eurwyn+Wiliam&i=stripbooks (503): on en/books-and-authors-life.html, cy/books-and-authors-life.html
-- https://www.amazon.co.uk/s?k=Modelling+the+Caergwrle+Bowl+Mary+Davis&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
-- https://www.amazon.co.uk/s?k=Modern+Wales+Gareth+Elwyn+Jones&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
+- https://www.amazon.co.uk/s?k=Man+of+Courage+Bob+Lonkhurst&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
+- https://www.amazon.co.uk/s?k=Maritime+Memorials+M4984+and+M4348+Royal+Museums+Greenwich&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Maritime+Memories+BBC+North+West+Wales&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Matilda+Roald+Dahl&i=stripbooks (503): on en/people/roald-dahl.html, cy/pobl/roald-dahl.html
+- https://www.amazon.co.uk/s?k=Meddygon+Myddvai+John+Pughe&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
+- https://www.amazon.co.uk/s?k=Mediaeval+Military+Architecture+in+England%2C+vol.+I+George+T.+Clark&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
+- https://www.amazon.co.uk/s?k=Medieval+Powys+David+Stephenson&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
+- https://www.amazon.co.uk/s?k=Medieval+Wales+A.+D.+Carr&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
+- https://www.amazon.co.uk/s?k=Medieval+Wales+David+Walker&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
+- https://www.amazon.co.uk/s?k=Medieval+Welsh+Manuscripts+Daniel+Huws&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
+- https://www.amazon.co.uk/s?k=Medieval+Welsh+Poems+Joseph+P.+Clancy&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
+- https://www.amazon.co.uk/s?k=Medieval+Welsh+Society+T.+Jones+Pierce&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
+- https://www.amazon.co.uk/s?k=Medieval+manuscripts+in+the+digital+gallery+National+Library+of+Wales&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Megalithic+Sites+in+Britain+Alexander+Thom&i=stripbooks (503): on en/books-and-authors-saints.html, cy/books-and-authors-saints.html
+- https://www.amazon.co.uk/s?k=Megalithic+Tombs+and+Long+Barrows+in+Britain+Frances+Lynch&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
+- https://www.amazon.co.uk/s?k=Memoir+and+Identity+in+Welsh+Patagonia+Geraldine+Lublin&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
+- https://www.amazon.co.uk/s?k=Memoir+of+Margaret%2C+Countess+of+Richmond+and+Derby+Charles+Henry+Cooper&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
+- https://www.amazon.co.uk/s?k=Memoirs+of+the+Civil+War+in+Wales+and+the+Marches%2C+1642%E2%80%931649+John+Roland+Phillips&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
+- https://www.amazon.co.uk/s?k=Memoirs+of+the+Protectoral-House+of+Cromwell+Mark+Noble&i=stripbooks (503): on en/books-and-authors-tudor.html, cy/books-and-authors-tudor.html
+- https://www.amazon.co.uk/s?k=Memorial+stone+from+Llywel+The+British+Museum&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Memorial+to+the+Dolgarrog+Dam+Disaster+of+2+November+1925+People%E2%80%99s+Collection+Wales&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Merion+in+the+Welsh+Tract%2C+with+sketches+of+the+townships+of+Haverford+and+Radnor+Thomas+Allen+Glenn&i=stripbooks (503): on en/books-and-authors-tudor.html, cy/books-and-authors-tudor.html
+- https://www.amazon.co.uk/s?k=Merthyr+Mawr%2C+Kenfig+and+Margam+Burrows+Heneb&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Military+Aspects+of+Roman+Wales+F.+Haverfield&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
+- https://www.amazon.co.uk/s?k=Minera+Lead+Mines+%28NPRN+33932%29+Coflein&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Miners%E2%80%99+Fortnight+Amgueddfa+Cymru&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Modern+Welsh+Gareth+King&i=stripbooks (503): on en/books-and-authors-lang.html, cy/books-and-authors-lang.html
 - https://www.amazon.co.uk/s?k=Mona+Antiqua+Restaurata+Henry+Rowlands&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
-- https://www.amazon.co.uk/s?k=Monmouthshire+Houses+Sir+Cyril+Fox&i=stripbooks (503): on en/books-and-authors-life.html, cy/books-and-authors-life.html
+- https://www.amazon.co.uk/s?k=Monnington+Straddle+Motte%2C+list+entry+1005325+Historic+England&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Monumentality+in+Later+Prehistory+Harold+Mytum&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=More+about+Bryn+Celli+Ddu+Cadw&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Morgan%2C+Gwenllian+Elizabeth+Fanny+%281852%E2%80%931939%29%2C+antiquary+R.+T.+Jenkins&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Morgan+Llwyd+M.+Wynn+Thomas&i=stripbooks (503): on en/books-and-authors-tudor.html, cy/books-and-authors-tudor.html
+- https://www.amazon.co.uk/s?k=Morgan+ap+Caradog+ap+Iestyn%3B+Morgan+Gam%3B+Morgan+Fychan%3B+Caradog+ap+Iestyn+Dictionary+of+Welsh+Biography&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Morwr+Tir+Sych+J.+Geraint+Jenkins&i=stripbooks (503): on en/books-and-authors-modern.html, en/people/j-geraint-jenkins.html, cy/books-and-authors-modern.html
 - https://www.amazon.co.uk/s?k=Morys%2C+Huw+%28Eos+Ceiriog%3B+1622%E2%80%931709%29%2C+poet+David+Jenkins&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Morys%2C+Huw+%28Eos+Ceiriog%3B+1622+%E2%80%93+1709%29%2C+poet+Dictionary+of+Welsh+Biography&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
@@ -3860,7 +2412,6 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=Most+compelling+evidence+yet+of+Cardiff%E2%80%99s+6%2C000-year-old+origins+Cardiff+University&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Movement%2C+settlement%2C+breeding+and+survival+of+Red+Kites+marked+in+Wales+Peter+Davis&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Music+in+Welsh+Culture+before+1650+Sally+Harper&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
-- https://www.amazon.co.uk/s?k=Musical+and+Poetical+Relicks+of+the+Welsh+Bards%2C+a+new+edition%2C+doubly+augmented+Edward+Jones&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Musical+and+Poetical+Relicks+of+the+Welsh+Bards+Edward+Jones&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=My+Life+Alfred+Russel+Wallace&i=stripbooks (503): on en/books-and-authors-industry.html, en/people/alfred-russel-wallace.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=My+Story+Julia+Gillard&i=stripbooks (503): on en/people/julia-gillard.html, cy/pobl/julia-gillard.html
@@ -3881,33 +2432,33 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=Neglected+British+History+W.+M.+Flinders+Petrie&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=Nennius+John+Morris&i=stripbooks (503): on en/books-and-authors-britons.html, en/books-and-authors-kings.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=Nets+and+Coracles+J.+Geraint+Jenkins&i=stripbooks (503): on en/books-and-authors-modern.html, en/people/j-geraint-jenkins.html, cy/books-and-authors-modern.html
-- https://www.amazon.co.uk/s?k=New+Year+Traditions+Amgueddfa+Cymru&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=New+discoveries+about+a+lost+ship+from+Britain%E2%80%99s+real+%E2%80%98Game+of+Thrones%E2%80%99+University+of+Bristol&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=New+finds+from+the+Pembrokeshire+chariot+burial+Current+Archaeology&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
-- https://www.amazon.co.uk/s?k=Newport+Medieval+Ship+Friends+of+the+Newport+Ship&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Newtown+%28NPRN+33188%29+Coflein&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Nineteenth-Century+Women%E2%80%99s+Writing+in+Wales+Jane+Aaron&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=No+Ordinary+Joe+Joe+Calzaghe+with+Brian+Doogan&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
 - https://www.amazon.co.uk/s?k=Nobody+Beats+Us+David+Tossell&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
 - https://www.amazon.co.uk/s?k=Norman+Cardiff+and+minting+coins+National+Museum+Wales&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Norway%E2%80%99s+petroleum+history+Norsk+Petroleum&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Notes+on+the+History+of+Llangurig%2C+in+Arwystli%2C+Montgomeryshire+J.+Youde+Wm.+Hinde&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Nye+Nick+Thomas-Symonds&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
-- https://www.amazon.co.uk/s?k=O%E2%80%99r+Bala+i+Geneva+Sir+O.+M.+Edwards&i=stripbooks (503): on en/people/om-edwards.html, cy/pobl/om-edwards.html
 - https://www.amazon.co.uk/s?k=O+Gors+y+Bryniau+Kate+Roberts&i=stripbooks (503): on en/people/kate-roberts.html, cy/pobl/kate-roberts.html
 - https://www.amazon.co.uk/s?k=O+Law+i+Law+T.+Rowland+Hughes&i=stripbooks (503): on en/people/t-rowland-hughes.html, cy/pobl/t-rowland-hughes.html
 - https://www.amazon.co.uk/s?k=O+Ran+Mererid+Hopwood&i=stripbooks (503): on en/people/mererid-hopwood.html, cy/pobl/mererid-hopwood.html
 - https://www.amazon.co.uk/s?k=OS+1900+text+search+%28GB1900+gazetteer%29+GB1900+partners&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Occupation+Andrew+Gallimore&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
-- https://www.amazon.co.uk/s?k=Offa%E2%80%99s+Dyke+Cyril+Fox&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
+- https://www.amazon.co.uk/s?k=October+Gales+Royal+National+Life-boat+Institution&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Offa%E2%80%99s+Dyke+David+Hill&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
 - https://www.amazon.co.uk/s?k=Official+apology+over+Tryweryn+BBC+News&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Offrymau+Neillduaeth+Daniel+Owen&i=stripbooks (503): on en/people/daniel-owen.html, cy/pobl/daniel-owen.html
 - https://www.amazon.co.uk/s?k=Ogham+Monuments+in+Wales+John+Sharkey&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=Old+Calan%2C+Gwaun+Valley+People%E2%80%99s+Collection+Wales&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Old+and+New+London%2C+vol.+2+Walter+Thornbury&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=On+the+Ancient+Portable+Hand-Bells+of+the+British+and+Irish+Churches+J.+O.+Westwood&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=On+the+Ruin+of+Britain%2C+in+Six+Old+English+Chronicles+Gildas&i=stripbooks (503): on en/books-and-authors-saints.html, cy/books-and-authors-saints.html
 - https://www.amazon.co.uk/s?k=On+the+Ruin+of+Britain+Gildas&i=stripbooks (503): on en/books-and-authors-britons.html, en/books-and-authors-kings.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=On+the+Study+of+Celtic+Literature+Matthew+Arnold&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
+- https://www.amazon.co.uk/s?k=One+Hundred+Years+%E2%80%93+a+Tribute+to+Gwenllian+Morgan+Gwenllian+Meredith&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
 - https://www.amazon.co.uk/s?k=Operation+Alan+Historic+UK&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Opposing+road+tolls+past+and+present+Amgueddfa+Cymru&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Ordnance+Survey+One-inch+Popular+Edition%2C+England+and+Wales%2C+1919+to+1926+National+Library+of+Scotland&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
@@ -3923,8 +2474,11 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=Our+Story+Llangollen+Railway&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Our+history+Urdd+Gobaith+Cymru&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Out+of+the+Shadows+Deirdre+Beddoe&i=stripbooks (503): on en/books-and-authors-life.html, cy/books-and-authors-life.html
+- https://www.amazon.co.uk/s?k=Over+the+Top+and+Back+Tom+Jones&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
 - https://www.amazon.co.uk/s?k=Owain+Glyn+D%C5%B5r+R.+R.+Davies&i=stripbooks (503): on index.html, en/further-reading.html, en/books-and-authors-princes.html
+- https://www.amazon.co.uk/s?k=Owain+Glynd%C5%B5r%3B+the+Scudamore+family+%28T.+Jones+Pierce%29+Dictionary+of+Welsh+Biography&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Owain+Glynd%C5%B5r+%28c.+1354%E2%80%931416%29%2C+%E2%80%98Prince+of+Wales%E2%80%99+Dictionary+of+Welsh+Biography&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Owain+Glynd%C5%B5r+Dictionary+of+Welsh+Biography&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Owain+Glynd%C5%B5r+Glanmor+Williams&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
 - https://www.amazon.co.uk/s?k=Owain+Glynd%C5%B5r+The+Owain+Glynd%C5%B5r+Society&i=stripbooks (503): on en/books-and-authors-online.html, en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Owein%2C+or+Chwedyl+Iarlles+y+Ffynnawn+R.+L.+Thomson&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
@@ -3940,7 +2494,6 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=Painted+Temples+Richard+Suggett&i=stripbooks (503): on en/books-and-authors-life.html, cy/books-and-authors-life.html
 - https://www.amazon.co.uk/s?k=Palaeolithic+and+Mesolithic+Settlement+in+Wales+Andrew+David&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=Parables+%26+Faxes+Gwyneth+Lewis&i=stripbooks (503): on en/people/gwyneth-lewis.html, cy/pobl/gwyneth-lewis.html
-- https://www.amazon.co.uk/s?k=Patagonia+Michael+D.+Jones&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=Paternalism+and+rural+protest+Lowri+Ann+Rees&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=Patterns+of+Power+in+Early+Wales+Wendy+Davies&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
 - https://www.amazon.co.uk/s?k=Patti+Pavilion%2C+Swansea+%28listed+building+11734%29+Cadw&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
@@ -3949,49 +2502,210 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=Peacocks+in+Paradise+Elisabeth+Inglis-Jones&i=stripbooks (503): on en/books-and-authors-tudor.html, cy/books-and-authors-tudor.html
 - https://www.amazon.co.uk/s?k=Peckham%2C+John+C.+L.+Kingsford&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Pedeir+Keinc+y+Mabinogi+Ifor+Williams&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
-- https://www.amazon.co.uk/s?k=Pedeir+Keinc+y+Mabinogi+Sir+Ifor+Williams&i=stripbooks (503): on en/people/ifor-williams.html, cy/pobl/ifor-williams.html
+- https://www.amazon.co.uk/s?k=Pedigrees+from+Jesus+College+MS.+20+Egerton+Phillimore&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=Peiryan+Vaban+A.+O.+H.+Jarman&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Pelagius+B.+R.+Rees&i=stripbooks (503): on en/books-and-authors-britons.html, en/books-and-authors-kings.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=Pembroke+Castle+Pembroke+Castle+Trust&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Pen-rhiw+Chapel+Amgueddfa+Cymru&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Peniarth+28+Daniel+Huws&i=stripbooks (503): on en/books-and-authors-lit.html, en/books-and-authors-law.html, cy/books-and-authors-lit.html
+- https://www.amazon.co.uk/s?k=Penrhyn+People%E2%80%99s+Collection+Wales&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Pentre+Ifan+Burial+Chamber+Cadw&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=People+of+the+Black+Mountains+Raymond+Williams&i=stripbooks (503): on en/people/raymond-williams.html, cy/pobl/raymond-williams.html
 - https://www.amazon.co.uk/s?k=Petition+of+Thomas+Williams+Esquire+and+partners%2C+7+July+1788+Parliamentary+Archives&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
-- https://www.amazon.co.uk/s?k=Pharsalia+%28The+Civil+War%29+Lucan&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
+- https://www.amazon.co.uk/s?k=Piet%C3%A0+R.+S.+Thomas&i=stripbooks (503): on en/people/r-s-thomas.html, cy/pobl/r-s-thomas.html
 - https://www.amazon.co.uk/s?k=Pigion+o+Hymnau+Welsh+settlers+of+Utica&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Place-Names+of+Glamorgan+Richard+Morgan&i=stripbooks (503): on en/books-and-authors-lang.html, cy/books-and-authors-lang.html
 - https://www.amazon.co.uk/s?k=Places+to+visit+Cadw&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Plaid+Cymru+Laura+McAllister&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
 - https://www.amazon.co.uk/s?k=Plas+Mawr%2C+Conwy+Rick+Turner&i=stripbooks (503): on en/books-and-authors-life.html, cy/books-and-authors-life.html
+- https://www.amazon.co.uk/s?k=Plasau%E2%80%99r+Brenin+Gwenallt&i=stripbooks (503): on en/people/gwenallt.html, cy/pobl/gwenallt.html
 - https://www.amazon.co.uk/s?k=Poems%2C+Lyric+and+Pastoral%2C+vol.+II+Edward+Williams&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=Poems+Lynette+Roberts&i=stripbooks (503): on en/books-and-authors-modern.html, en/people/lynette-roberts.html, cy/books-and-authors-modern.html
+- https://www.amazon.co.uk/s?k=Poems+from+the+Book+of+Taliesin+J.+Gwenogvryn+Evans&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
+- https://www.amazon.co.uk/s?k=Pontcysyllte+Aqueduct+and+Canal+UNESCO+World+Heritage+Centre&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Pontici+Virunnii+%E2%80%A6+Britannicae+historiae+libri+sex%2C+with+Gerald+of+Wales+and+De+Britannica+historia+recte+intelligenda+David+Powel&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
+- https://www.amazon.co.uk/s?k=Population+of+the+United+Kingdom+at+the+1911+census+%28written+answer%2C+21+October+1912%29+Hansard&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Portrait+of+the+Artist+as+a+Young+Dog+Dylan+Thomas&i=stripbooks (503): on en/people/dylan-thomas.html, cy/pobl/dylan-thomas.html
+- https://www.amazon.co.uk/s?k=Powell%2C+Vavasor+%281617+%E2%80%93+1670%29%2C+Puritan+divine+Dictionary+of+Welsh+Biography&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Preaching+and+Preachers+Martyn+Lloyd-Jones&i=stripbooks (503): on en/people/martyn-lloyd-jones.html, cy/pobl/martyn-lloyd-jones.html
+- https://www.amazon.co.uk/s?k=Prehistoric+Anglesey+Frances+Lynch&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
+- https://www.amazon.co.uk/s?k=Prehistoric+Brecknock+Brycheiniog&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Prehistoric+Coastal+Communities+Martin+Bell&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
+- https://www.amazon.co.uk/s?k=Prehistoric+London+E.+O.+Gordon&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
+- https://www.amazon.co.uk/s?k=Prehistoric+Sites+of+Breconshire+George+Children&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
+- https://www.amazon.co.uk/s?k=Prehistoric+Wales+Frances+Lynch&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
+- https://www.amazon.co.uk/s?k=Price%2C+David+%28Dewi+Dinorwig%29+Dictionary+of+Welsh+Biography&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Prif+weinidog+answyddogol+Cymru+Gwyn+Jenkins&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
+- https://www.amazon.co.uk/s?k=Prince+Madoc+Ronald+H.+Fritze&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Princess+Nest+of+Wales+Kari+Maund&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
+- https://www.amazon.co.uk/s?k=Principia+Mathematica+Bertrand+Russell&i=stripbooks (503): on en/people/bertrand-russell.html, cy/pobl/bertrand-russell.html
+- https://www.amazon.co.uk/s?k=Print+of+a+Hare%E2%80%99s+Foot+Rhys+Davies&i=stripbooks (503): on en/people/rhys-davies.html, cy/pobl/rhys-davies.html
+- https://www.amazon.co.uk/s?k=Privy+Purse+Expenses+of+the+Princess+Mary+Frederick+Madden&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
+- https://www.amazon.co.uk/s?k=Profedigaethau+Enoc+Huws+Daniel+Owen&i=stripbooks (503): on en/people/daniel-owen.html, cy/pobl/daniel-owen.html
+- https://www.amazon.co.uk/s?k=Project+Eliseg+Nancy+Edwards&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
+- https://www.amazon.co.uk/s?k=Prophecies+from+the+Book+of+Taliesin+Marged+Haycock&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
+- https://www.amazon.co.uk/s?k=Prophecy%2C+Poetry+and+Politics+in+Medieval+and+Tudor+Wales+Glanmor+Williams&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
+- https://www.amazon.co.uk/s?k=Proposal+to+add+medievalist+characters+to+the+UCS+%28N3027%29+Michael+Everson&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Pryce+Jones+of+Newtown+%28NLW+ex+1794%29+National+Library+of+Wales&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
+- https://www.amazon.co.uk/s?k=Pupil+to+President+Percy+Thomas&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
+- https://www.amazon.co.uk/s?k=Pyramid+Alan+Wilson&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
+- https://www.amazon.co.uk/s?k=Quarryman%E2%80%99s+Champion+J.+Roose+Williams&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
+- https://www.amazon.co.uk/s?k=R.+T.+Jenkins+Alun+Llywelyn-Williams&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
+- https://www.amazon.co.uk/s?k=RIB+online+Roman+Inscriptions+of+Britain&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=RICHARD%2C+EBENEZER+%281781%E2%80%931837%29+Dictionary+of+Welsh+Biography&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=ROBERTS%2C+EVELYN+BEATRICE+%28Lynette%29+%281909+-+1995%29%2C+poet+and+prose+writer+Daniel+Hughes&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=ROBERTS%2C+JOHN+%28Ieuan+Gwyllt%29+Robert+David+Griffith&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Radar+Days+Edward+%E2%80%98Taffy%E2%80%99+Bowen&i=stripbooks (503): on en/people/edward-bowen.html, cy/pobl/edward-bowen.html
+- https://www.amazon.co.uk/s?k=Radnorshire%E2%80%99s+Lost+Gem+Radnorshire+Society&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Radnorshire+Churches+Survey+Clwyd-Powys+Archaeological+Trust&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Raglan%2C+Harlech%2C+Denbigh+and+Conwy+castles+Cadw&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Raiders%E2%80%99+Dawn+Alun+Lewis&i=stripbooks (503): on en/people/alun-lewis.html, cy/pobl/alun-lewis.html
+- https://www.amazon.co.uk/s?k=Raiders%E2%80%99+Dawn+and+other+poems+Alun+Lewis&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
+- https://www.amazon.co.uk/s?k=Rape+of+the+Fair+Country+Alexander+Cordell&i=stripbooks (503): on en/people/alexander-cordell.html, cy/pobl/alexander-cordell.html
+- https://www.amazon.co.uk/s?k=Reaching+for+the+Stars+Brian+Hughes&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
+- https://www.amazon.co.uk/s?k=Rebecca%E2%80%99s+Children+David+J.+V.+Jones&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
+- https://www.amazon.co.uk/s?k=Rebecca+Riots+National+Library+of+Wales&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
+- https://www.amazon.co.uk/s?k=Rebecca+and+her+Daughters+H.+Tobit+Evans&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
+- https://www.amazon.co.uk/s?k=Rebecca+and+her+Daughters+The+Spectator&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
+- https://www.amazon.co.uk/s?k=Rebel+Heart+Dennis+Coslett&i=stripbooks (503): on en/books-and-authors-modern.html, en/people/dennis-coslett.html, cy/books-and-authors-modern.html
+- https://www.amazon.co.uk/s?k=Rebirth+of+a+Nation+Kenneth+O.+Morgan&i=stripbooks (503): on index.html, en/further-reading.html, en/books-and-authors-start.html
+- https://www.amazon.co.uk/s?k=Recent+excavations+at+Parc+Bryn+Cegin%2C+Llandygai%2C+near+Bangor%2C+North+Wales+Jane+Kenney&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
+- https://www.amazon.co.uk/s?k=Recovery%2C+Reorientation+and+Reformation+Glanmor+Williams&i=stripbooks (503): on en/books-and-authors-tudor.html, en/books-and-authors-princes.html, cy/books-and-authors-tudor.html
+- https://www.amazon.co.uk/s?k=Red+Crown+and+Dragon+Patrick+Delaforce&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
+- https://www.amazon.co.uk/s?k=Red+Dragons+Phil+Stead&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
+- https://www.amazon.co.uk/s?k=Red+Kite+Alun+Jones&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Redesigning+Democracy+Kevin+Morgan&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
+- https://www.amazon.co.uk/s?k=Rees%2C+William+%28Gwilym+Hiraethog%3B+1802+%E2%80%93+1883%29%2C+Independent+minister%2C+writer%2C+editor%2C+and+political+leader+Dictionary+of+Welsh+Biography&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Regional+GDP+in+Britain%2C+1871%E2%80%931911+Nicholas+F.+R.+Crafts&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Religion+and+Literature+in+Western+England%2C+600%E2%80%93800+Patrick+Sims-Williams&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
+- https://www.amazon.co.uk/s?k=Reliquiae+Diluvianae+William+Buckland&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
+- https://www.amazon.co.uk/s?k=Remember+Epynt%2C+by+Ifor+ap+Glyn+Literature+Wales&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Remembrance+of+a+Riot+John+Edwards&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
+- https://www.amazon.co.uk/s?k=Repercussions+of+the+Execution+of+William+de+Braose+J.+J.+Crump&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
+- https://www.amazon.co.uk/s?k=Report+of+the+Tribunal+appointed+to+inquire+into+the+Disaster+at+Aberfan+on+October+21st%2C+1966+Tribunal+appointed+to+inquire+into+the+Disaster+at+Aberfan&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
+- https://www.amazon.co.uk/s?k=Report+on+Manuscripts+in+the+Welsh+Language%2C+vol.+II%2C+part+I+J.+Gwenogvryn+Evans&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
+- https://www.amazon.co.uk/s?k=Report+on+Manuscripts+in+the+Welsh+Language%2C+volume+I+J.+Gwenogvryn+Evans&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
+- https://www.amazon.co.uk/s?k=Reports+of+the+Commissioners+of+Inquiry+into+the+State+of+Education+in+Wales+Commissioners+of+Inquiry&i=stripbooks (503): on en/books-and-authors-lang.html, cy/books-and-authors-lang.html
+- https://www.amazon.co.uk/s?k=Reports+of+the+Commissioners+of+Inquiry+into+the+State+of+Education+in+Wales+Commissioners+of+Inquiry+into+the+State+of+Education+in+Wales&i=stripbooks (503): on en/books-and-authors-lang.html, cy/books-and-authors-lang.html
+- https://www.amazon.co.uk/s?k=Reports+of+the+Commissioners+of+Inquiry+into+the+State+of+Education+in+Wales+R.+R.+W.+Lingen&i=stripbooks (503): on en/books-and-authors-lang.html, cy/books-and-authors-lang.html
+- https://www.amazon.co.uk/s?k=Request+records+of+deceased+service+personnel+GOV.UK&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Rerum+Scoticarum+Historia+George+Buchanan&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
+- https://www.amazon.co.uk/s?k=Researching+the+Welsh+woollen+industry+Amgueddfa+Cymru+%E2%80%93+Museum+Wales&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Reservoirs+of+Wales+People%E2%80%99s+Collection+Wales&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Revolt+in+the+Desert+T.+E.+Lawrence&i=stripbooks (503): on en/people/t-e-lawrence.html, cy/pobl/t-e-lawrence.html
+- https://www.amazon.co.uk/s?k=Rhigyfarch%E2%80%99s+Life+of+St+David+J.+W.+James&i=stripbooks (503): on en/books-and-authors-saints.html, cy/books-and-authors-saints.html
+- https://www.amazon.co.uk/s?k=Rhyd-y-car+Amgueddfa+Cymru&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Rhyd-y-car+Eurwyn+Wiliam&i=stripbooks (503): on en/books-and-authors-life.html, cy/books-and-authors-life.html
+- https://www.amazon.co.uk/s?k=Rhyfeddaf+Fyth+E.+Wyn+James&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
+- https://www.amazon.co.uk/s?k=Rhygyfarch%E2%80%99s+Life+of+St+David+Richard+Sharpe&i=stripbooks (503): on en/books-and-authors-lit.html, en/books-and-authors-lit.html, cy/books-and-authors-lit.html
+- https://www.amazon.co.uk/s?k=Rhygyfarch+%281056%2F7%E2%80%931099%29%2C+scholar+William+Hopkin+Davies&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Rhymney+Memories+Thomas+Jones&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
+- https://www.amazon.co.uk/s?k=Rhys+Gryg+%28died+1234%29%2C+prince+Dictionary+of+Welsh+Biography&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Rhys+Gryg+%28died+1234%29+Dictionary+of+Welsh+Biography&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Rhys+Lewis+Daniel+Owen&i=stripbooks (503): on en/books-and-authors-lit.html, en/people/daniel-owen.html, cy/books-and-authors-lit.html
+- https://www.amazon.co.uk/s?k=Richard+Morgan+Archive+Cymdeithas+Enwau+Lleoedd+Cymru+%2F+Welsh+Place-Name+Society&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Richard+Trevithick+Anthony+Burton&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
+- https://www.amazon.co.uk/s?k=Roads+and+Trackways+of+Wales+Richard+Moore-Colyer&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
+- https://www.amazon.co.uk/s?k=Robert+Bruce+and+the+Community+of+the+Realm+of+Scotland+G.+W.+S.+Barrow&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
+- https://www.amazon.co.uk/s?k=Robert+Recorde+Gareth+Roberts&i=stripbooks (503): on en/books-and-authors-industry.html, en/books-and-authors-tudor.html, cy/books-and-authors-industry.html
+- https://www.amazon.co.uk/s?k=Roberts%2C+Dafydd+%281892%E2%80%931965%29%2C+chairman+of+Capel+Celyn+Defence+Committee+Dictionary+of+Welsh+Biography&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Roman+Cardiff+John+Ward&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
+- https://www.amazon.co.uk/s?k=Roman+Frontiers+in+Wales+and+the+Marches+Barry+C.+Burnham&i=stripbooks (503): on en/books-and-authors-britons.html, en/books-and-authors-britons.html, cy/books-and-authors-britons.html
+- https://www.amazon.co.uk/s?k=Roman+History%2C+book+LX+Cassius+Dio&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
+- https://www.amazon.co.uk/s?k=Roman+History+Dio+Cassius&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
+- https://www.amazon.co.uk/s?k=Roman+and+Early+Medieval+Wales+C.+J.+Arnold&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
+- https://www.amazon.co.uk/s?k=Romans+in+South+Wales+Karl-James+Langford&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
+- https://www.amazon.co.uk/s?k=Rome+Against+Caratacus+Graham+Webster&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
+- https://www.amazon.co.uk/s?k=Rome+against+Caratacus+Graham+Webster&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
+- https://www.amazon.co.uk/s?k=Rome+and+the+Sword+Simon+James&i=stripbooks (503): on en/books-and-authors-modern.html, en/people/simon-james.html, cy/books-and-authors-modern.html
+- https://www.amazon.co.uk/s?k=Rug+Chapel+Cadw&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Rugby+Recollections+W.+J.+Townsend+Collins&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
+- https://www.amazon.co.uk/s?k=SAMWELL+%28SAMWEL%2C+SAMUEL%29%2C+DAVID+%281751%E2%80%931798%29%2C+naval+surgeon+and+poet+William+Llewelyn+Davies&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
+- https://www.amazon.co.uk/s?k=STEPHENS%2C+MICHAEL+%28Meic%29+%281938%E2%80%932018%29+Desmond+Clifford&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Saint+Brioc+G.+H.+Doble&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
+- https://www.amazon.co.uk/s?k=Saint+Paul+of+L%C3%A9on+G.+H.+Doble&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
+- https://www.amazon.co.uk/s?k=Salem%2C+by+Sydney+Curnow+Vosper+National+Museums+Liverpool&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Salmau+yr+Eglwys+yn+yr+Anialwch+Iolo+Morganwg&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
+- https://www.amazon.co.uk/s?k=Sarah+1835+University+of+Liverpool&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Save+Cwm+Tryweryn+for+Wales+Gwynfor+Evans&i=stripbooks (503): on en/books-and-authors-modern.html, en/people/gwynfor-evans.html, cy/books-and-authors-modern.html
+- https://www.amazon.co.uk/s?k=Saving+the+Nafsiporos+RNLI&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Scheduled+monuments+of+Wales+Cadw&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Searching+for+the+Silures+Ray+Howell&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
+- https://www.amazon.co.uk/s?k=Segontium+and+the+Roman+Occupation+of+Wales+R.+E.+M.+Wheeler&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
+- https://www.amazon.co.uk/s?k=Seintiau+University+of+Wales+Centre+for+Advanced+Welsh&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Selections+from+the+Hengwrt+Mss.+Preserved+in+the+Peniarth+Library+Robert+Williams&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
+- https://www.amazon.co.uk/s?k=Senghenydd+Michael+Lieven&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
+- https://www.amazon.co.uk/s?k=Seven+Pillars+of+Wisdom+T.+E.+Lawrence&i=stripbooks (503): on en/people/t-e-lawrence.html, cy/pobl/t-e-lawrence.html
+- https://www.amazon.co.uk/s?k=Seventy+Years+in+Archaeology+W.+M.+Flinders+Petrie&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
+- https://www.amazon.co.uk/s?k=Shipowners+of+Cardiff+David+Jenkins&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
+- https://www.amazon.co.uk/s?k=Shipwrecked+treasures+displayed+in+new+exhibition+in+Swansea+Amgueddfa+Cymru&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Short+cross+and+other+medieval+coins+from+Llanfaes%2C+Anglesey+Edward+Besly&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
+- https://www.amazon.co.uk/s?k=Sigmund+Freud+Ernest+Jones&i=stripbooks (503): on en/people/ernest-jones.html, cy/pobl/ernest-jones.html
+- https://www.amazon.co.uk/s?k=Singing+in+Chains+Mererid+Hopwood&i=stripbooks (503): on en/books-and-authors-princes.html, en/people/mererid-hopwood.html, cy/books-and-authors-princes.html
+- https://www.amazon.co.uk/s?k=Sir+Gruffydd+Llwyd+J.+Goronwy+Edwards&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
+- https://www.amazon.co.uk/s?k=Sir+Rhys+ap+Thomas+and+His+Family+Ralph+A.+Griffiths&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
+- https://www.amazon.co.uk/s?k=Sir+Rhys+ap+Thomas+and+his+Family+Ralph+A.+Griffiths&i=stripbooks (503): on en/books-and-authors-tudor.html, cy/books-and-authors-tudor.html
+- https://www.amazon.co.uk/s?k=Siwan+Saunders+Lewis&i=stripbooks (503): on en/people/saunders-lewis.html, cy/pobl/saunders-lewis.html
+- https://www.amazon.co.uk/s?k=Six+Old+English+Chronicles+J.+A.+Giles&i=stripbooks (503): on en/books-and-authors-britons.html, en/books-and-authors-britons.html, en/books-and-authors-kings.html
+- https://www.amazon.co.uk/s?k=Slave+Wales+Chris+Evans&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
+- https://www.amazon.co.uk/s?k=Soar-y-mynydd%2C+the+most+remote+chapel+in+Wales%2C+8+September+1955+People%E2%80%99s+Collection+Wales&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Soccer+and+Society+Martin+Johnes&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
+- https://www.amazon.co.uk/s?k=Some+Account+of+two+Musical+Instruments+used+in+Wales+Daines+Barrington&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
+- https://www.amazon.co.uk/s?k=Some+Specimens+of+the+Poetry+of+the+Antient+Welsh+Bards+Evan+Evans&i=stripbooks (503): on en/books-and-authors-tudor.html, cy/books-and-authors-tudor.html
+- https://www.amazon.co.uk/s?k=Some+Yeares+Travels+into+Divers+Parts+of+Asia+and+Afrique+Thomas+Herbert&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
+- https://www.amazon.co.uk/s?k=Some+Years+Travels+into+Divers+Parts+of+Africa%2C+and+Asia+the+Great+Sir+Thomas+Herbert&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
+- https://www.amazon.co.uk/s?k=Sonedau+Redsa+Gwyneth+Lewis&i=stripbooks (503): on en/people/gwyneth-lewis.html, cy/pobl/gwyneth-lewis.html
+- https://www.amazon.co.uk/s?k=Song+at+the+Year%E2%80%99s+Turning+R.+S.+Thomas&i=stripbooks (503): on en/people/r-s-thomas.html, cy/pobl/r-s-thomas.html
+- https://www.amazon.co.uk/s?k=Song+of+the+Earth+Alexander+Cordell&i=stripbooks (503): on en/people/alexander-cordell.html, cy/pobl/alexander-cordell.html
+- https://www.amazon.co.uk/s?k=Songs+of+Joy+W.+H.+Davies&i=stripbooks (503): on en/people/w-h-davies.html, cy/pobl/w-h-davies.html
+- https://www.amazon.co.uk/s?k=South+Wales+and+Monmouthshire+coal+statistics+%281+November+1938%29+Hansard&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=South+Wales+and+the+Rising+of+1839+Ivor+Wilks&i=stripbooks (503): on en/books-and-authors-industry.html, en/books-and-authors-princes.html, cy/books-and-authors-industry.html
+- https://www.amazon.co.uk/s?k=Spoils+of+war+College+of+St+George&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=St+David%E2%80%99s+Day+History+of+Parliament+Trust&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=St+David+Old+Church%2C+Llanwrtyd+Wells+National+Churches+Trust&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=St+David+of+Wales+J.+Wyn+Evans&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
+- https://www.amazon.co.uk/s?k=St+Davids+Bishop%E2%80%99s+Palace+Cadw&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=St+Fagans+National+Museum+of+History+Amgueddfa+Cymru&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=St+Gwynhoedl%E2%80%99s+bell+and+St+Cenau%E2%80%99s+bell+Amgueddfa+Cymru+%E2%80%93+Museum+Wales&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=St+Joseph+of+Arimathea+at+Glastonbury%2C+or%2C+The+Apostolic+Church+of+Britain+Lionel+Smithett+Lewis&i=stripbooks (503): on en/books-and-authors-saints.html, cy/books-and-authors-saints.html
+- https://www.amazon.co.uk/s?k=St+Patrick+Identified+Victor+V.+Orton&i=stripbooks (503): on en/books-and-authors-saints.html, cy/books-and-authors-saints.html
+- https://www.amazon.co.uk/s?k=St+Paul+in+Britain%3B+or%2C+The+Origin+of+British+as+Opposed+to+Papal+Christianity+Richard+Williams+Morgan&i=stripbooks (503): on en/books-and-authors-saints.html, cy/books-and-authors-saints.html
+- https://www.amazon.co.uk/s?k=St+Paul+in+Britain+R.+W.+Morgan&i=stripbooks (503): on en/books-and-authors-saints.html, en/people/r-w-morgan.html, cy/books-and-authors-saints.html
+- https://www.amazon.co.uk/s?k=St+Paul+in+Britain+Richard+Williams+Morgan&i=stripbooks (503): on en/books-and-authors-saints.html, cy/books-and-authors-saints.html
+- https://www.amazon.co.uk/s?k=St+Samson+of+Dol+and+the+Earliest+History+of+Brittany%2C+Cornwall+and+Wales+Lynette+Olson&i=stripbooks (503): on en/books-and-authors-saints.html, cy/books-and-authors-saints.html
 - https://www.amazon.co.uk/s?k=St+Teilo%E2%80%99s+Church+Amgueddfa+Cymru&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=St.+Patrick+A.+B.+E.+Hood&i=stripbooks (503): on en/books-and-authors-saints.html, cy/books-and-authors-saints.html
 - https://www.amazon.co.uk/s?k=Stephens%2C+Thomas+%281821%E2%80%931875%29+Marion+L%C3%B6ffler&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Stone+Tools+and+Society+Mark+Edmonds&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
+- https://www.amazon.co.uk/s?k=Stonehenge+Mike+Parker+Pearson&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
+- https://www.amazon.co.uk/s?k=Stonehenge+and+Other+British+Stone+Monuments+Astronomically+Considered+Norman+Lockyer&i=stripbooks (503): on en/books-and-authors-saints.html, cy/books-and-authors-saints.html
+- https://www.amazon.co.uk/s?k=Stor%C3%AFau%E2%80%99r+Tir+Glas+D.+J.+Williams&i=stripbooks (503): on en/people/d-j-williams.html, cy/pobl/d-j-williams.html
 - https://www.amazon.co.uk/s?k=Stories+of+a+Post-industrial+Hero+Martin+Johnes&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
 - https://www.amazon.co.uk/s?k=Straeon+Glasynys+Saunders+Lewis&i=stripbooks (503): on en/books-and-authors-lit.html, en/people/saunders-lewis.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Straeon+y+Pentan+Daniel+Owen&i=stripbooks (503): on en/people/daniel-owen.html, cy/pobl/daniel-owen.html
-- https://www.amazon.co.uk/s?k=Studies+in+Stuart+Wales+A.+H.+Dodd&i=stripbooks (503): on en/books-and-authors-tudor.html, cy/books-and-authors-tudor.html
 - https://www.amazon.co.uk/s?k=Studies+in+the+Early+British+Church+Nora+K.+Chadwick&i=stripbooks (503): on en/books-and-authors-saints.html, cy/books-and-authors-saints.html
 - https://www.amazon.co.uk/s?k=Studies+in+the+Sermon+on+the+Mount+Martyn+Lloyd-Jones&i=stripbooks (503): on en/people/martyn-lloyd-jones.html, cy/pobl/martyn-lloyd-jones.html
-- https://www.amazon.co.uk/s?k=Sulien+%281011%E2%80%931091%29%2C+teacher+and+Bishop+of+St+Davids+William+Hopkin+Davies&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Sunbathing+in+the+Rain+Gwyneth+Lewis&i=stripbooks (503): on en/people/gwyneth-lewis.html, cy/pobl/gwyneth-lewis.html
 - https://www.amazon.co.uk/s?k=Sunken+Cities+F.+J.+North&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Supplement+36774+The+London+Gazette&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
+- https://www.amazon.co.uk/s?k=Sutton+Hoo+ship+burial+The+British+Museum&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Swansea%E2%80%99s+Three+Day+Blitz+People%E2%80%99s+Collection+Wales&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Swansea+Copper+Chris+Evans&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=Sweet+Singers+of+Wales+H.+Elvet+Lewis&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
+- https://www.amazon.co.uk/s?k=Synfyfyrion+T.+H.+Parry-Williams&i=stripbooks (503): on en/people/t-h-parry-williams.html, cy/pobl/t-h-parry-williams.html
 - https://www.amazon.co.uk/s?k=Synopsis+Palmariorum+Matheseos+William+Jones&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=T%C3%A2n+ar+y+Comin+T.+Llew+Jones&i=stripbooks (503): on en/people/t-llew-jones.html, cy/pobl/t-llew-jones.html
 - https://www.amazon.co.uk/s?k=T%C3%A2n+yn+Ll%C5%B7n+Dafydd+Jenkins&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
+- https://www.amazon.co.uk/s?k=T.+J.+E.+L.+Ellis&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=Taliesin+Poems+Meirion+Pennar&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Te+yn+y+Grug+Kate+Roberts&i=stripbooks (503): on en/people/kate-roberts.html, cy/pobl/kate-roberts.html
 - https://www.amazon.co.uk/s?k=Telyn+y+Nos+Albert+Evans-Jones&i=stripbooks (503): on en/people/cynan.html, cy/pobl/cynan.html
 - https://www.amazon.co.uk/s?k=Tenby+Daffodil+National+Botanic+Garden+of+Wales&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
-- https://www.amazon.co.uk/s?k=Terfysgoedd+Cymru+Robert+M.+Morris&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=The+%E2%80%98Abergele+Martyrs%E2%80%99+killed+in+bomb+explosion+Daily+Post&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=The+%E2%80%98Act+of+Union%E2%80%99+in+Welsh+History+Peter+R.+Roberts&i=stripbooks (503): on en/books-and-authors-tudor.html, cy/books-and-authors-tudor.html
 - https://www.amazon.co.uk/s?k=The+%E2%80%98Gwardole%E2%80%99+Letters+of+1843+R.+C.+B.+Oliver&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=The+%E2%80%98Red+Lady%E2%80%99+of+Paviland+Oxford+University+Museum+of+Natural+History&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=The+1588+Welsh+Bible+National+Library+of+Wales&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
-- https://www.amazon.co.uk/s?k=The+Acts+of+Welsh+Rulers%2C+1120%E2%80%931283+Huw+Pryce&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
 - https://www.amazon.co.uk/s?k=The+Adventures+and+Vagaries+of+Twm+Shon+Catti+T.+J.+Llewelyn+Prichard&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=The+Age+of+Arthur+John+Morris&i=stripbooks (503): on en/books-and-authors-kings.html, en/books-and-authors-kings.html, cy/books-and-authors-kings.html
 - https://www.amazon.co.uk/s?k=The+Age+of+Conquest+R.+R.+Davies&i=stripbooks (503): on index.html, en/further-reading.html, en/books-and-authors-start.html
@@ -4026,6 +2740,7 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=The+Black+Book+of+Carmarthen+%E2%80%98Stanzas+of+the+Graves%E2%80%99+Thomas+Jones&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=The+Black+Book+of+Carmarthen+J.+Gwenogvryn+Evans&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=The+Black+Obelisk+of+Shalmaneser+III+British+Museum&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=The+Black+Venus+Rhys+Davies&i=stripbooks (503): on en/people/rhys-davies.html, cy/pobl/rhys-davies.html
 - https://www.amazon.co.uk/s?k=The+Blitz+Juliet+Gardiner&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
 - https://www.amazon.co.uk/s?k=The+Blood+of+Avalon+Adrian+Gilbert&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
 - https://www.amazon.co.uk/s?k=The+Blue+Bed+Glyn+Jones&i=stripbooks (503): on en/people/glyn-jones.html, cy/pobl/glyn-jones.html
@@ -4034,6 +2749,7 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=The+Bombing+of+Wales%E2%80%99+Temple+of+Peace%2C+November+1967+Welsh+Centre+for+International+Affairs&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=The+Book+of+Llandaf+and+the+Norman+Church+in+Wales+John+Reuben+Davies&i=stripbooks (503): on en/books-and-authors-saints.html, cy/books-and-authors-saints.html
 - https://www.amazon.co.uk/s?k=The+Book+of+Pontiffs+%28Liber+Pontificalis%29+Raymond+Davis&i=stripbooks (503): on en/books-and-authors-britons.html, en/books-and-authors-saints.html, cy/books-and-authors-britons.html
+- https://www.amazon.co.uk/s?k=The+Book+of+Taliesin+Gwyneth+Lewis&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=The+Book+of+Taliesin+National+Library+of+Wales&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=The+Book+of+the+Popes+%28Liber+Pontificalis%29%2C+I+Louise+Ropes+Loomis&i=stripbooks (503): on en/books-and-authors-saints.html, cy/books-and-authors-saints.html
 - https://www.amazon.co.uk/s?k=The+Boxers+of+Wales+Gareth+Jones&i=stripbooks (503): on en/books-and-authors-modern.html, en/people/gareth-jones.html, cy/books-and-authors-modern.html
@@ -4075,10 +2791,8 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=The+Copper+King+J.+R.+Harris&i=stripbooks (503): on en/books-and-authors-tudor.html, cy/books-and-authors-tudor.html
 - https://www.amazon.co.uk/s?k=The+Corris+Railway+Peter+Johnson&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=The+Cosmic+Winter+Victor+Clube&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
-- https://www.amazon.co.uk/s?k=The+Countries+of+the+King%E2%80%99s+Award+Thomas+H.+Holdich&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=The+Country+Justice+Michael+Dalton&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=The+Country+and+the+City+Raymond+Williams&i=stripbooks (503): on en/people/raymond-williams.html, cy/pobl/raymond-williams.html
-- https://www.amazon.co.uk/s?k=The+Crawshays+of+Cyfarthfa+Castle+Margaret+Stewart+Taylor&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=The+Cross+Gneth+The+Society+of+the+Friends+of+St+George%E2%80%99s&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=The+Crown+Estate+Senedd+Research&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=The+Dark+Philosophers+Gwyn+Thomas&i=stripbooks (503): on en/people/gwyn-thomas.html, cy/pobl/gwyn-thomas.html
@@ -4089,6 +2803,7 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=The+Description+of+Penbrokshire+George+Owen+of+Henllys&i=stripbooks (503): on en/books-and-authors-tudor.html, cy/books-and-authors-tudor.html
 - https://www.amazon.co.uk/s?k=The+Description+of+Wales%2C+trans.+Sir+Richard+Colt+Hoare+Gerald+of+Wales&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=The+Desert+and+the+Dream+Glyn+Williams&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
+- https://www.amazon.co.uk/s?k=The+Dictionary+of+Welsh+Biography+down+to+1940+J.+E.+Lloyd&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=The+Discovery+of+King+Arthur+Geoffrey+Ashe&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
 - https://www.amazon.co.uk/s?k=The+Discovery+of+the+Ark+of+the+Covenant+Alan+Wilson&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
 - https://www.amazon.co.uk/s?k=The+Discovery+of+the+Ark+of+the+Covenant+Baram+Blackett&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
@@ -4109,6 +2824,7 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=The+Eisteddfod+Chair+and+Crown+Amgueddfa+Cymru&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=The+Eisteddfod+Hywel+Teifi+Edwards&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=The+Elucidarium+and+Other+Tracts+in+Welsh+from+Llyvyr+Agkyr+Llandewivrevi%2C+A.D.+1346+J.+Morris+Jones&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
+- https://www.amazon.co.uk/s?k=The+Elucidarium+and+Other+Tracts+in+Welsh+from+Llyvyr+Agkyr+Llandewivrevi+J.+Morris+Jones&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=The+Elucidarium+and+Other+Tracts+in+Welsh+from+Llyvyr+Agkyr+Llandewivrevi+J.+Morris-Jones&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=The+Epynt+Way+Epynt+Way+Association&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=The+Erwood+Crossing+Local+Drove+Roads&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
@@ -4122,6 +2838,7 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=The+First+Principles+of+Good+Cookery+Lady+Llanover&i=stripbooks (503): on en/people/lady-llanover.html, cy/pobl/lady-llanover.html
 - https://www.amazon.co.uk/s?k=The+Four+Ancient+Books+of+Wales%2C+vol.+1+W.+F.+Skene&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
 - https://www.amazon.co.uk/s?k=The+Four+Ancient+Books+of+Wales%2C+vol.+I+W.+F.+Skene&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
+- https://www.amazon.co.uk/s?k=The+Four+Ancient+Books+of+Wales+W.+F.+Skene&i=stripbooks (503): on en/books-and-authors-lit.html, en/books-and-authors-lit.html, en/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=The+Four+Branches+of+the+Mabinogi+Sioned+Davies&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=The+Gael+and+Cymbri+Sir+William+Betham&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=The+Gallic+War+%28De+Bello+Gallico%29+Julius+Caesar&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
@@ -4133,17 +2850,17 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=The+Geography+of+Strabo%2C+volume+II+Strabo&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=The+Glamorganshire+and+Aberdare+Canals+Stephen+Rowson&i=stripbooks (503): on en/books-and-authors-tudor.html, cy/books-and-authors-tudor.html
 - https://www.amazon.co.uk/s?k=The+Gododdin+Gillian+Clarke&i=stripbooks (503): on en/books-and-authors-kings.html, en/people/gillian-clarke.html, cy/books-and-authors-kings.html
-- https://www.amazon.co.uk/s?k=The+Gododdin+Kenneth+Hurlstone+Jackson&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
 - https://www.amazon.co.uk/s?k=The+Gododdin+Poems+Edward+Anwyl&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=The+Gododdin+of+Aneirin+John+T.+Koch&i=stripbooks (503): on en/books-and-authors-kings.html, en/books-and-authors-kings.html, cy/books-and-authors-kings.html
 - https://www.amazon.co.uk/s?k=The+Gogerddan+and+Nanteos+estate+papers%2C+and+the+letters+of+the+Morris+brothers+National+Library+of+Wales&i=stripbooks (503): on en/books-and-authors-tudor.html, cy/books-and-authors-tudor.html
+- https://www.amazon.co.uk/s?k=The+Golden+Wreck+Alexander+McKee&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=The+Gothic+History+of+Jordanes+Charles+C.+Mierow&i=stripbooks (503): on en/books-and-authors-saints.html, cy/books-and-authors-saints.html
 - https://www.amazon.co.uk/s?k=The+Great+Awakening+in+Wales+Derec+Llwyd+Morgan&i=stripbooks (503): on en/books-and-authors-saints.html, cy/books-and-authors-saints.html
 - https://www.amazon.co.uk/s?k=The+Great+Penrhyn+Quarry+Strike+National+Trust&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=The+Great+Strike+Jean+Lindsay&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=The+Great+Warbow+Matthew+Strickland&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
 - https://www.amazon.co.uk/s?k=The+Growth+of+Law+in+Medieval+Wales%2C+c.1100%E2%80%93c.1500+Sara+Elin+Roberts&i=stripbooks (503): on en/books-and-authors-law.html, cy/books-and-authors-law.html
 - https://www.amazon.co.uk/s?k=The+Gwent+County+History%2C+volume+1+Miranda+Aldhouse-Green&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
-- https://www.amazon.co.uk/s?k=The+Herberts+of+Raglan+and+the+Battle+of+Edgecote+1469+D.+H.+Thomas&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=The+Hillforts+of+Iron+Age+Wales+Toby+Driver&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=The+Historia+Regum+Britanniae+of+Geoffrey+of+Monmouth%2C+with+Contributions+to+the+Study+of+its+Place+in+Early+British+History+Acton+Griscom&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=The+Historia+Regum+Britanniae+of+Geoffrey+of+Monmouth+Acton+Griscom&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
@@ -4153,6 +2870,7 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=The+History+and+Antiquities+of+Glamorganshire+and+its+Families+Thomas+Nicholas&i=stripbooks (503): on en/books-and-authors-start.html, cy/books-and-authors-start.html
 - https://www.amazon.co.uk/s?k=The+History+of+Brecknockshire%2C+vol.+I+Theophilus+Jones&i=stripbooks (503): on en/books-and-authors-saints.html, cy/books-and-authors-saints.html
 - https://www.amazon.co.uk/s?k=The+History+of+Count+Zosimus+Zosimus&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
+- https://www.amazon.co.uk/s?k=The+History+of+Great-Britain%2C+from+the+first+Inhabitants+thereof%2C+%E2%80%99till+the+Death+of+Cadwalader+John+Lewis+of+Llynwene&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=The+History+of+Gruffydd+ap+Cynan+Arthur+Jones&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
 - https://www.amazon.co.uk/s?k=The+History+of+Little+England+beyond+Wales+Edward+Laws&i=stripbooks (503): on en/books-and-authors-tudor.html, cy/books-and-authors-tudor.html
 - https://www.amazon.co.uk/s?k=The+History+of+Little+England+beyond+Wales+and+the+Non-Kymric+Colony+settled+in+Pembrokeshire+Edward+Laws&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
@@ -4162,31 +2880,33 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=The+History+of+the+Britons%2C+chapters+40%E2%80%9342+Historia+Brittonum&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=The+History+of+the+Diocese+of+St+Asaph+D.+R.+Thomas&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=The+History+of+the+Gwydir+Family+Sir+John+Wynn&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
+- https://www.amazon.co.uk/s?k=The+History+of+the+Iron%2C+Steel%2C+Tinplate+and+Other+Trades+of+Wales+Charles+Wilkins&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=The+History+of+the+Kings+of+Britain%2C+translated+by+A.+Thompson%2C+revised+by+J.+A.+Giles+Geoffrey+of+Monmouth&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
 - https://www.amazon.co.uk/s?k=The+History+of+the+Kings+of+Britain+Geoffrey+of+Monmouth&i=stripbooks (503): on en/books-and-authors-britons.html, en/books-and-authors-kings.html, en/people/geoffrey-of-monmouth.html
 - https://www.amazon.co.uk/s?k=The+History+of+the+Literature+of+Wales+from+the+Year+1300+to+the+Year+1650+Charles+Wilkins&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=The+History+of+the+Parish+of+Llangurig+Edward+Hamer&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
-- https://www.amazon.co.uk/s?k=The+Holy+Bible+The+Authorised+Version&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
 - https://www.amazon.co.uk/s?k=The+Holy+Bible+and+the+Apocrypha%2C+Authorised+%28King+James%29+Version&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
+- https://www.amazon.co.uk/s?k=The+Holy+Kingdom+Adrian+Gilbert&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=The+Honest+Mind+D.+O.+Thomas&i=stripbooks (503): on en/books-and-authors-tudor.html, cy/books-and-authors-tudor.html
 - https://www.amazon.co.uk/s?k=The+Hosts+of+Rebecca+Alexander+Cordell&i=stripbooks (503): on en/people/alexander-cordell.html, cy/pobl/alexander-cordell.html
 - https://www.amazon.co.uk/s?k=The+Hymns+of+Ann+Griffiths%2C+of+Dolwar+Fechan%2C+Translated+into+English+Verse+George+Richard+Gould+Pughe&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=The+Industrial+Development+of+South+Wales%2C+1750%E2%80%931850+A.+H.+John&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
+- https://www.amazon.co.uk/s?k=The+Industrial+Revolution+in+South+Wales+Ness+Edwards&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
+- https://www.amazon.co.uk/s?k=The+Iolo+Manuscripts+Taliesin+Williams&i=stripbooks (503): on en/books-and-authors-britons.html, en/books-and-authors-kings.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=The+Island+of+Apples+Glyn+Jones&i=stripbooks (503): on en/people/glyn-jones.html, cy/pobl/glyn-jones.html
 - https://www.amazon.co.uk/s?k=The+Isles+Norman+Davies&i=stripbooks (503): on en/books-and-authors-start.html, cy/books-and-authors-start.html
+- https://www.amazon.co.uk/s?k=The+Itinerary+of+Archbishop+Baldwin+through+Wales%2C+A.D.+1188+Gerald+of+Wales&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
 - https://www.amazon.co.uk/s?k=The+Itinerary+through+Wales+Gerald+of+Wales&i=stripbooks (503): on en/books-and-authors-britons.html, en/books-and-authors-online.html, en/books-and-authors-saints.html
-- https://www.amazon.co.uk/s?k=The+Itinerary+through+Wales+and+The+Description+of+Wales+Gerald+of+Wales&i=stripbooks (503): on en/books-and-authors-princes.html, en/books-and-authors-lit.html, cy/books-and-authors-princes.html
+- https://www.amazon.co.uk/s?k=The+Itinerary+through+Wales+and+The+Description+of+Wales+Gerald+of+Wales&i=stripbooks (503): on en/books-and-authors-online.html, en/books-and-authors-princes.html, en/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=The+Itinerary+through+Wales+and+the+Description+of+Wales+Gerald+of+Wales&i=stripbooks (503): on en/books-and-authors-britons.html, en/books-and-authors-kings.html, en/books-and-authors-princes.html
 - https://www.amazon.co.uk/s?k=The+Itinerary+through+Wales+and+the+Description+of+Wales+Giraldus+Cambrensis&i=stripbooks (503): on en/books-and-authors-lit.html, en/books-and-authors-saints.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=The+John+Thomas+photographs+National+Library+of+Wales&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
 - https://www.amazon.co.uk/s?k=The+Joseph+Bailey+Trail+Blaenau+Gwent+County+Borough+Council&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=The+Journey+through+Wales+and+The+Description+of+Wales+Gerald+of+Wales&i=stripbooks (503): on en/books-and-authors-britons.html, en/people/gerallt-gymro.html, cy/books-and-authors-britons.html
-- https://www.amazon.co.uk/s?k=The+Keep+Gwyn+Thomas&i=stripbooks (503): on en/people/gwyn-thomas.html, cy/pobl/gwyn-thomas.html
 - https://www.amazon.co.uk/s?k=The+King%E2%80%99s+Head%2C+1+Market+Square%2C+Llandovery+%28listed+building+10995%29+Cadw&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=The+King+Arthur+Conspiracy+Grant+Berkley&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
 - https://www.amazon.co.uk/s?k=The+L%C3%BCbeck+letter%2C+11+October+1297+Andrew+Moray&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
 - https://www.amazon.co.uk/s?k=The+Labyrinth+of+Flames+Chris+Evans&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
-- https://www.amazon.co.uk/s?k=The+Lamp+and+the+Veil+Vernon+Watkins&i=stripbooks (503): on en/people/vernon-watkins.html, cy/pobl/vernon-watkins.html
 - https://www.amazon.co.uk/s?k=The+Land+of+Morgan+G.+T.+Clark&i=stripbooks (503): on en/books-and-authors-princes.html, en/books-and-authors-princes.html, cy/books-and-authors-princes.html
 - https://www.amazon.co.uk/s?k=The+Landed+Families+of+Breconshire+John+Davies&i=stripbooks (503): on en/books-and-authors-life.html, cy/books-and-authors-life.html
 - https://www.amazon.co.uk/s?k=The+Language+of+the+Blue+Books+Gwyneth+Tyson+Roberts&i=stripbooks (503): on en/books-and-authors-industry.html, en/books-and-authors-industry.html, cy/books-and-authors-industry.html
@@ -4205,7 +2925,6 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=The+Legend+of+St.+Curig+H.+W.+Lloyd&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=The+Letters+of+Goronwy+Owen+%281723%E2%80%931769%29+J.+H.+Davies&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=The+Letters+of+J.+R.+R.+Tolkien+Humphrey+Carpenter&i=stripbooks (503): on en/books-and-authors-lang.html, cy/books-and-authors-lang.html
-- https://www.amazon.co.uk/s?k=The+Letters+of+Sidonius+O.+M.+Dalton&i=stripbooks (503): on en/books-and-authors-saints.html, cy/books-and-authors-saints.html
 - https://www.amazon.co.uk/s?k=The+Ley+Hunter%E2%80%99s+Companion+Paul+Devereux&i=stripbooks (503): on en/books-and-authors-saints.html, cy/books-and-authors-saints.html
 - https://www.amazon.co.uk/s?k=The+Ley+Hunter%E2%80%99s+Manual+Alfred+Watkins&i=stripbooks (503): on en/books-and-authors-saints.html, cy/books-and-authors-saints.html
 - https://www.amazon.co.uk/s?k=The+Liber+Landavensis%2C+Llyfr+Teilo%2C+or+the+Ancient+Register+of+the+Cathedral+Church+of+Llandaff+W.+J.+Rees&i=stripbooks (503): on en/books-and-authors-saints.html, cy/books-and-authors-saints.html
@@ -4217,20 +2936,25 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=The+Life+of+Gildas+Caradog+of+Llancarfan&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=The+Life+of+King+Alfred+Asser&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
 - https://www.amazon.co.uk/s?k=The+Life+of+Robert+Owen%2C+Written+by+Himself+Robert+Owen&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
+- https://www.amazon.co.uk/s?k=The+Life+of+Robert+Owen%2C+written+by+himself+Robert+Owen&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
 - https://www.amazon.co.uk/s?k=The+Life+of+St+Martin+and+the+Dialogues+Sulpicius+Severus&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=The+Life+of+St+Samson+of+Dol+Thomas+Taylor&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
 - https://www.amazon.co.uk/s?k=The+Life+of+St.+Patrick+and+His+Place+in+History+J.+B.+Bury&i=stripbooks (503): on en/books-and-authors-saints.html, cy/books-and-authors-saints.html
+- https://www.amazon.co.uk/s?k=The+Life+of+St.+Patrick+and+his+Place+in+History+J.+B.+Bury&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=The+Life+of+St.+Samson+of+Dol+Thomas+Taylor&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
 - https://www.amazon.co.uk/s?k=The+Life+of+the+Rev.+Thomas+Charles+of+Bala+D.+E.+Jenkins&i=stripbooks (503): on en/books-and-authors-tudor.html, cy/books-and-authors-tudor.html
+- https://www.amazon.co.uk/s?k=The+Life-Boat+journal%2C+1852+onwards+Royal+National+Life-boat+Institution&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=The+Literature+of+Wales+Dafydd+Johnston&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
-- https://www.amazon.co.uk/s?k=The+Llandaff+Charters+Wendy+Davies&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
+- https://www.amazon.co.uk/s?k=The+Lives+of+the+British+Saints+S.+Baring-Gould&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=The+Llywel+Stone+G.+F.+Browne&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=The+Long+Revolution+Raymond+Williams&i=stripbooks (503): on en/people/raymond-williams.html, cy/pobl/raymond-williams.html
 - https://www.amazon.co.uk/s?k=The+Lord+Rhys+Roger+Turvey&i=stripbooks (503): on index.html, en/further-reading.html, en/books-and-authors-kings.html
+- https://www.amazon.co.uk/s?k=The+Lords+of+Avan%2C+of+the+Blood+of+Jestyn+%5BG.+T.+Clark%5D&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=The+Lost+City+of+Trellech+Project+Lost+City+of+Trellech&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=The+Lost+Valleys+Elan+Valley+Trust&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=The+Mabinogi+and+Other+Medieval+Welsh+Tales+Patrick+K.+Ford&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=The+Mabinogion%2C+from+the+Llyfr+Coch+o+Hergest%2C+and+other+ancient+Welsh+manuscripts+Lady+Charlotte+Guest&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
+- https://www.amazon.co.uk/s?k=The+Mabinogion+Charlotte+Guest&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=The+Mabinogion+Gwyn+Jones&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=The+Mabinogion+Jeffrey+Gantz&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
 - https://www.amazon.co.uk/s?k=The+Mabinogion+Lady+Charlotte+Guest&i=stripbooks (503): on en/books-and-authors-britons.html, en/books-and-authors-kings.html, cy/books-and-authors-britons.html
@@ -4242,15 +2966,15 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=The+Matter+of+Wales+Jan+Morris&i=stripbooks (503): on en/books-and-authors-start.html, en/people/jan-morris.html, cy/books-and-authors-start.html
 - https://www.amazon.co.uk/s?k=The+Medieval+Castles+of+Wales+John+R.+Kenyon&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
 - https://www.amazon.co.uk/s?k=The+Men+of+the+North+Tim+Clarkson&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
+- https://www.amazon.co.uk/s?k=The+Merthyr+Guardian%2C+11+April+1835+Welsh+Newspapers+Online&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=The+Merthyr+Riots+Gwyn+A.+Williams&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=The+Merthyr+Rising+Gwyn+A.+Williams&i=stripbooks (503): on en/books-and-authors-tudor.html, cy/books-and-authors-tudor.html
 - https://www.amazon.co.uk/s?k=The+Merthyr+Rising+Gwyn+Alf+Williams&i=stripbooks (503): on en/people/gwyn-alf-williams.html, cy/pobl/gwyn-alf-williams.html
-- https://www.amazon.co.uk/s?k=The+Mid+Wales+Railway+Welsh+Railways+Research+Circle&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=The+Middle+Wye+Clwyd-Powys+Archaeological+Trust&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
-- https://www.amazon.co.uk/s?k=The+Middleman+at+Middleton+Hall+Lowri+Ann+Rees&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=The+Military+Campaigns+of+King+Arthur+II+Alan+Wilson&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
 - https://www.amazon.co.uk/s?k=The+Mold+gold+cape+The+British+Museum&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=The+Mona+Mine+papers+and+the+Plas+Newydd+papers+Bangor+University+Archives&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
+- https://www.amazon.co.uk/s?k=The+Monastery+of+Pen+Rhys%2C+Rhondda+Valley%2C+Glamorganshire+William+Llewellin&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=The+Monsters+and+the+Critics+and+Other+Essays+J.+R.+R.+Tolkien&i=stripbooks (503): on en/books-and-authors-lang.html, cy/books-and-authors-lang.html
 - https://www.amazon.co.uk/s?k=The+Mythology+and+Rites+of+the+British+Druids+Edward+Davies&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=The+Myvyrian+Archaiology+of+Wales%2C+vol.+1+Owen+Jones&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
@@ -4259,6 +2983,7 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=The+Natural+History+of+Pliny%2C+vol.+I+Pliny+the+Elder&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=The+New+Companion+to+the+Literature+of+Wales+Meic+Stephens&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=The+Newport+Uprising+People%E2%80%99s+Collection+Wales&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=The+Non-defensive+Medieval+Moated+Sites+of+the+South-east+Welsh+March+Cliff+Travers&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
 - https://www.amazon.co.uk/s?k=The+North+Wales+Quarrymen%2C+1874%E2%80%931922+R.+Merfyn+Jones&i=stripbooks (503): on en/books-and-authors-tudor.html, cy/books-and-authors-tudor.html
 - https://www.amazon.co.uk/s?k=The+Odyssey+Homer&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=The+Old+Straight+Track+Alfred+Watkins&i=stripbooks (503): on en/books-and-authors-saints.html, cy/books-and-authors-saints.html
@@ -4278,12 +3003,13 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=The+Penrhyn+Lock-out%2C+1900%E2%80%931901+W.+J.+Parry&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=The+Penrhyn+Lockout%2C+1900-1903+People%E2%80%99s+Collection+Wales&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=The+Phoenician+Origin+of+Britons%2C+Scots+and+Anglo-Saxons+L.+A.+Waddell&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
+- https://www.amazon.co.uk/s?k=The+Physicians+of+Myddvai%3B+Meddygon+Myddvai+John+Pughe&i=stripbooks (503): on en/books-and-authors-life.html, cy/books-and-authors-life.html
+- https://www.amazon.co.uk/s?k=The+Physicians+of+Myddvai+John+Pughe&i=stripbooks (503): on en/books-and-authors-life.html, cy/books-and-authors-life.html
 - https://www.amazon.co.uk/s?k=The+Physicians+of+Myddvai+John+Williams+ab+Ithel&i=stripbooks (503): on en/books-and-authors-lit.html, en/people/john-williams-ab-ithel.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=The+Pillars+of+the+Earth+Ken+Follett&i=stripbooks (503): on en/people/ken-follett.html, cy/pobl/ken-follett.html
 - https://www.amazon.co.uk/s?k=The+Place-Names+of+Wales+Hywel+Wyn+Owen&i=stripbooks (503): on en/books-and-authors-lang.html, cy/books-and-authors-lang.html
 - https://www.amazon.co.uk/s?k=The+Place-Names+of+Wales+Thomas+Morgan&i=stripbooks (503): on en/books-and-authors-lang.html, cy/books-and-authors-lang.html
 - https://www.amazon.co.uk/s?k=The+Poems+of+Taliesin+Ifor+Williams&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
-- https://www.amazon.co.uk/s?k=The+Poems+of+Taliesin+Sir+Ifor+Williams&i=stripbooks (503): on en/books-and-authors-kings.html, en/people/ifor-williams.html, cy/books-and-authors-kings.html
 - https://www.amazon.co.uk/s?k=The+Poetical+Works+of+Dafydd+Nanmor+Thomas+Roberts&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=The+Poetry+in+the+Red+Book+of+Hergest+J.+Gwenogvryn+Evans&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=The+Poetry+of+the+Gogynfeirdd+from+the+Myvyrian+Archaiology+of+Wales+Edward+Anwyl&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
@@ -4291,7 +3017,6 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=The+Principal+Navigations%2C+Voyages%2C+Traffiques+and+Discoveries+of+the+English+Nation%2C+vol.+VIII+Richard+Hakluyt&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
 - https://www.amazon.co.uk/s?k=The+Principal+Navigations%2C+vol.+XI+Richard+Hakluyt&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
 - https://www.amazon.co.uk/s?k=The+Principall+Navigations%2C+Voiages+and+Discoveries+of+the+English+Nation+Richard+Hakluyt&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
-- https://www.amazon.co.uk/s?k=The+Problems+of+Philosophy+Bertrand+Russell&i=stripbooks (503): on en/people/bertrand-russell.html, cy/pobl/bertrand-russell.html
 - https://www.amazon.co.uk/s?k=The+Psalter+and+Martyrology+of+Ricemarch+H.+J.+Lawlor&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
 - https://www.amazon.co.uk/s?k=The+Rebecca+Rioter+Amy+Dillwyn&i=stripbooks (503): on en/people/amy-dillwyn.html, cy/pobl/amy-dillwyn.html
 - https://www.amazon.co.uk/s?k=The+Rebecca+Riots+David+Williams&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
@@ -4306,11 +3031,13 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=The+Royal+Welch+Fusiliers+in+the+Second+World+War+Royal+Welch+Fusiliers+Museum&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=The+Satanic+Protocol+Grant+Berkley&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=The+Saxon%2C+Norman+and+Plantagenet+coinage+of+Wales+P.+W.+P.+Carlyon-Britton&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
+- https://www.amazon.co.uk/s?k=The+Scotch+Cattle+and+their+Black+Domain+David+J.+V.+Jones&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=The+Search+for+Beulah+Land+Gwyn+A.+Williams&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
 - https://www.amazon.co.uk/s?k=The+Second+Epistle+to+Timothy%2C+chapter+4+Paul+the+Apostle&i=stripbooks (503): on en/books-and-authors-saints.html, cy/books-and-authors-saints.html
 - https://www.amazon.co.uk/s?k=The+Shrine+Church+of+Saint+Melangell+St+Melangell%E2%80%99s+Church&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=The+Slate+Landscape+of+Northwest+Wales+UNESCO+World+Heritage+Centre&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=The+Soul%E2%80%99s+Destroyer+W.+H.+Davies&i=stripbooks (503): on en/people/w-h-davies.html, cy/pobl/w-h-davies.html
+- https://www.amazon.co.uk/s?k=The+Stones+of+the+Field+R.+S.+Thomas&i=stripbooks (503): on en/people/r-s-thomas.html, cy/pobl/r-s-thomas.html
 - https://www.amazon.co.uk/s?k=The+Story+of+Glamorgan+C.+J.+Evans&i=stripbooks (503): on en/books-and-authors-start.html, cy/books-and-authors-start.html
 - https://www.amazon.co.uk/s?k=The+Story+of+Wales+Jon+Gower&i=stripbooks (503): on en/books-and-authors-start.html, cy/books-and-authors-start.html
 - https://www.amazon.co.uk/s?k=The+Story+of+the+Cambrian+C.+P.+Gasquoine&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
@@ -4327,6 +3054,7 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=The+Three+Nights%E2%80%99+Blitz+J.+R.+Alban&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
 - https://www.amazon.co.uk/s?k=The+Three+Nights%E2%80%99+Blitz+West+Glamorgan+Archive+Service&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=The+Tinplate+Industry+The+Spectator&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
+- https://www.amazon.co.uk/s?k=The+Tollhouse+Amgueddfa+Cymru&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=The+Topography+of+Ireland%2C+in+The+Historical+Works+of+Giraldus+Cambrensis+Gerald+of+Wales&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
 - https://www.amazon.co.uk/s?k=The+Tour+According+to+G+Geraint+Thomas&i=stripbooks (503): on en/books-and-authors-modern.html, en/people/geraint-thomas.html, cy/books-and-authors-modern.html
 - https://www.amazon.co.uk/s?k=The+Towns+of+Medieval+Wales+Ian+Soulsby&i=stripbooks (503): on en/books-and-authors-lang.html, cy/books-and-authors-lang.html
@@ -4334,17 +3062,13 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=The+Trojan+Kings+of+Britain+Caleb+Howells&i=stripbooks (503): on en/books-and-authors-britons.html, en/people/caleb-howells.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=The+Trojan+War+of+650+BC+Alan+Wilson&i=stripbooks (503): on en/books-and-authors-britons.html, en/books-and-authors-britons.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=The+Truth+Against+the+World+Mary-Ann+Constantine&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
-- https://www.amazon.co.uk/s?k=The+Uncommercial+Traveller+Charles+Dickens&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
+- https://www.amazon.co.uk/s?k=The+Uncommercial+Traveller%2C+ch.+II%2C+%E2%80%98The+Shipwreck%E2%80%99+Charles+Dickens&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=The+University+College+of+North+Wales+J.+Gwynn+Williams&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=The+University+College+of+Wales%2C+Aberystwyth%2C+1872%E2%80%931972+E.+L.+Ellis&i=stripbooks (503): on en/books-and-authors-saints.html, cy/books-and-authors-saints.html
-- https://www.amazon.co.uk/s?k=The+University+of+Wales%2C+1893%E2%80%931939+J.+Gwynn+Williams&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=The+Valley%2C+the+City%2C+the+Village+Glyn+Jones&i=stripbooks (503): on en/people/glyn-jones.html, cy/pobl/glyn-jones.html
 - https://www.amazon.co.uk/s?k=The+Vernacular+Houses+of+Breconshire+Richard+Suggett&i=stripbooks (503): on en/books-and-authors-life.html, cy/books-and-authors-life.html
-- https://www.amazon.co.uk/s?k=The+View+Over+Atlantis+John+Michell&i=stripbooks (503): on en/books-and-authors-saints.html, cy/books-and-authors-saints.html
 - https://www.amazon.co.uk/s?k=The+Visual+Culture+of+Wales+Peter+Lord&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
-- https://www.amazon.co.uk/s?k=The+Vivian+and+Sons+papers+Richard+Burton+Archives&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=The+Vyrnwy+Works+for+the+Water+Supply+of+Liverpool+George+Frederick+Deacon&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
-- https://www.amazon.co.uk/s?k=The+Wallace+Blind+Harry&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
 - https://www.amazon.co.uk/s?k=The+Waters+That+Built+a+Town+Antony+David+Davies&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=The+Welsh+Academy+Encyclopaedia+of+Wales+John+Davies&i=stripbooks (503): on en/books-and-authors-start.html, cy/books-and-authors-start.html
 - https://www.amazon.co.uk/s?k=The+Welsh+Castles+of+Edward+I+Arnold+Taylor&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
@@ -4355,7 +3079,6 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=The+Welsh+Fairy+Book+W.+Jenkyn+Thomas&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=The+Welsh+Holy+Greal+Robert+Williams&i=stripbooks (503): on en/books-and-authors-saints.html, cy/books-and-authors-saints.html
 - https://www.amazon.co.uk/s?k=The+Welsh+House+Iorwerth+C.+Peate&i=stripbooks (503): on en/books-and-authors-life.html, cy/books-and-authors-life.html
-- https://www.amazon.co.uk/s?k=The+Welsh+House+Iorwerth+Peate&i=stripbooks (503): on en/people/iorwerth-peate.html, cy/pobl/iorwerth-peate.html
 - https://www.amazon.co.uk/s?k=The+Welsh+King+and+his+Court+T.+M.+Charles-Edwards&i=stripbooks (503): on en/books-and-authors-law.html, cy/books-and-authors-law.html
 - https://www.amazon.co.uk/s?k=The+Welsh+Kings+Kari+Maund&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
 - https://www.amazon.co.uk/s?k=The+Welsh+Language+Janet+Davies&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
@@ -4370,6 +3093,7 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=The+Welsh+People+Sir+John+Rh%C5%B7s&i=stripbooks (503): on en/people/john-rhys.html, cy/pobl/john-rhys.html
 - https://www.amazon.co.uk/s?k=The+Welsh+Presidents+of+the+United+States+of+America+Doug+Evans&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=The+Welsh+Princes%2C+1063%E2%80%931283+Roger+Turvey&i=stripbooks (503): on index.html, en/further-reading.html, en/books-and-authors-kings.html
+- https://www.amazon.co.uk/s?k=The+Welsh+Revival+of+1904+Eifion+Evans&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=The+Welsh+Tithe+War+People%E2%80%99s+Collection+Wales&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=The+Welsh+Versions+of+the+Life+of+Gwenfrewy+Jane+Cartwright&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
 - https://www.amazon.co.uk/s?k=The+Welsh+Warrior+Through+the+Ages+Jonathan+Morgan&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
@@ -4393,16 +3117,19 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=The+Young+Lloyd+George+John+Grigg&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=The+bizarre+plots+to+stop+Prince+Charles%E2%80%99s+investiture+Daily+Post&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=The+caban+Llechi+Cymru&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=The+coal+industry+and+the+Sankey+reports+%28House+of+Lords%2C+16+July+1919%29+Hansard&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=The+finds+database+Portable+Antiquities+Scheme&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=The+gold+ornament+from+Mold%2C+Flintshire%2C+North+Wales+T.+G.+E.+Powell&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=The+history+of+T%C5%B7+Hyll+The+Snowdonia+Society&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=The+history+of+the+fund+Norges+Bank+Investment+Management&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=The+ironmasters%2C+ironworks+and+people+of+the+North+West+Monmouthshire+area%2C+1780%E2%80%931850+Thomas+Eric+Davies&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=The+journal+of+the+Brecknock+Society+Brycheiniog&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=The+mines+of+central+Wales+Northern+Mine+Research+Society&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=The+mystery+of+Mari+Lwyd+Horniman+Museum&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=The+night+of+the+Nafsiporos+rescue+Vicki+Lovegrove-Fray&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=The+original+Stonehenge%3F+A+dismantled+stone+circle+in+the+Preseli+Hills+of+west+Wales+Mike+Parker+Pearson&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
+- https://www.amazon.co.uk/s?k=The+petroleum+tax+Norsk+Petroleum&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=The+record+offices+of+Wales+Archives+Wales&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
-- https://www.amazon.co.uk/s?k=The+revolt+of+Rhys+ap+Maredudd%2C+1287%E2%80%9388+Ralph+A.+Griffiths&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
 - https://www.amazon.co.uk/s?k=The+riddle+of+the+lake+Chris+Catling&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=The+water+supply+of+the+city+of+Toronto%2C+Canada+James+Mansergh&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=The+wreck+of+the+Ann+Francis+Amgueddfa+Cymru&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
@@ -4410,10 +3137,12 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=Theophilus+Evans+and+William+Williams+Pantycelyn+Dictionary+of+Welsh+Biography&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=These+Poor+Hands+B.+L.+Coombes&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=This+Was+My+World+Margaret&i=stripbooks (503): on en/people/lady-rhondda.html, cy/pobl/lady-rhondda.html
+- https://www.amazon.co.uk/s?k=Thomas%2C+Hugh+Owen+%281834%E2%80%931891%29%2C+and+the+Thomas+bone-setters+Dictionary+of+Welsh+Biography&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Thomas+Gee%3B+John+Parry+%281835%E2%80%931897%29%3B+Alfred+George+Edwards+Dictionary+of+Welsh+Biography&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Thomas+Phillips%2C+John+Williams%2C+A.+G.+Edwards+and+Carwyn+James+Dictionary+of+Welsh+Biography&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Thomas+Telford+L.+T.+C.+Rolt&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=Through+the+Dark+Continent+Sir+Henry+Morton+Stanley&i=stripbooks (503): on en/people/henry-morton-stanley.html, cy/pobl/henry-morton-stanley.html
+- https://www.amazon.co.uk/s?k=Timeline+for+1404+Owain+Glynd%C5%B5r+Society&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Timing+and+climate+forcing+of+volcanic+eruptions+for+the+past+2%2C500+years+M.+Sigl&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Tinkinswood+Burial+Chamber+Cadw&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=To+Dream+of+Freedom+Roy+Clews&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
@@ -4421,26 +3150,22 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=Toll+on+Lime+%28Wales%29%2C+debate+of+26+March+1844+House+of+Commons&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=Tonypandy+and+Other+Poems+Idris+Davies&i=stripbooks (503): on en/people/idris-davies.html, cy/pobl/idris-davies.html
 - https://www.amazon.co.uk/s?k=Tours+in+Wales+Thomas+Pennant&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
-- https://www.amazon.co.uk/s?k=Tower+of+Strength+Tyrone+O%E2%80%99Sullivan&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
 - https://www.amazon.co.uk/s?k=Traces+of+Troinovantum+Robert+Shaw&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=Tracing+Your+Welsh+Ancestors+Beryl+Evans&i=stripbooks (503): on en/books-and-authors-lang.html, cy/books-and-authors-lang.html
 - https://www.amazon.co.uk/s?k=Tracts+on+the+Origin+and+Independence+of+the+Ancient+British+Church+Thomas+Burgess&i=stripbooks (503): on en/books-and-authors-saints.html, cy/books-and-authors-saints.html
 - https://www.amazon.co.uk/s?k=Traddodiad+Llenyddol+Morgannwg+G.+J.+Williams&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Tradition+and+Folk+Life+Iorwerth+C.+Peate&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Tradition+and+Folk+Life+Iorwerth+Peate&i=stripbooks (503): on en/people/iorwerth-peate.html, cy/pobl/iorwerth-peate.html
-- https://www.amazon.co.uk/s?k=Traditions+of+the+Welsh+Saints+Elissa+R.+Henken&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
 - https://www.amazon.co.uk/s?k=Traed+mewn+Cyffion+Kate+Roberts&i=stripbooks (503): on en/books-and-authors-industry.html, en/people/kate-roberts.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=Tre%E2%80%99r+Ceiri+hillfort+%28NPRN+95292%29+RCAHMW&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Treasure+found+in+Anglesey+Amgueddfa+Cymru&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Tregaron+to+Newchurch%2C+drovers%E2%80%99+road+%28CPAT+140752%29+Archwilio&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Trellech+Conservation+Area+Appraisal+Monmouthshire+County+Council&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
-- https://www.amazon.co.uk/s?k=Tretower+Court+and+Castle+Cadw&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Tri+Thlws+ar+Ddeg+Ynys+Brydain+%28The+Thirteen+Treasures+of+the+Island+of+Britain%29+P.+C.+Bartrum&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
 - https://www.amazon.co.uk/s?k=Tri+Thlws+ar+Ddeg+Ynys+Prydain+Mary+Jones&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Trioedd+Ynys+Prydein+Rachel+Bromwich&i=stripbooks (503): on en/books-and-authors-britons.html, en/books-and-authors-britons.html, en/books-and-authors-kings.html
 - https://www.amazon.co.uk/s?k=Triple+harp%2C+about+1740%2C+attributed+to+John+Richards+Victoria&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Tro+yn+Llydaw+Sir+O.+M.+Edwards&i=stripbooks (503): on en/people/om-edwards.html, cy/pobl/om-edwards.html
-- https://www.amazon.co.uk/s?k=Troelus+a+Chresyd+W.+Beynon+Davies&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Tros+y+Tresi+Huw+T.+Edwards&i=stripbooks (503): on en/books-and-authors-industry.html, en/people/huw-t-edwards.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=Truck+Act+1831+%281+%26+2+Will.+IV%2C+c.+37%29%3B+Truck+Amendment+Act+1887+Parliament+of+the+United+Kingdom&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=Trwy+Ddulliau+Chwyldro%E2%80%A6%3F+Hanes+Cymdeithas+yr+Iaith+Gymraeg%2C+1962%E2%80%931992+Dylan+Phillips&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
@@ -4448,7 +3173,9 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=Tryweryn+National+Library+of+Wales&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Tryweryn+Owain+Williams&i=stripbooks (503): on en/books-and-authors-modern.html, en/books-and-authors-modern.html, cy/books-and-authors-modern.html
 - https://www.amazon.co.uk/s?k=Tryweryn+Wyn+Thomas&i=stripbooks (503): on index.html, en/further-reading.html, en/books-and-authors-modern.html
+- https://www.amazon.co.uk/s?k=Twenty+quotes+to+mark+twenty+years+since+Wales+said+yes+Senedd+Cymru&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Twenty-five+Poems+Dylan+Thomas&i=stripbooks (503): on en/people/dylan-thomas.html, cy/pobl/dylan-thomas.html
+- https://www.amazon.co.uk/s?k=Two+Gold+Medals+Royal+National+Life-boat+Institution&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Two+Lives+of+Gildas+Hugh+Williams&i=stripbooks (503): on en/books-and-authors-saints.html, cy/books-and-authors-saints.html
 - https://www.amazon.co.uk/s?k=Ty+Illtud+Long+Barrow+Royal+Commission+on+the+Ancient&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Ty+Illtyd%2C+Brecknockshire+H.+L.+J.&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
@@ -4458,6 +3185,7 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=Un+Nos+Ola+Leuad+Caradog+Prichard&i=stripbooks (503): on en/people/caradog-prichard.html, cy/pobl/caradog-prichard.html
 - https://www.amazon.co.uk/s?k=Unbelievable+Underdogs+and+Rebellious+Role+Models+James+Stafford&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
 - https://www.amazon.co.uk/s?k=Under+Milk+Wood+Dylan+Thomas&i=stripbooks (503): on en/books-and-authors-modern.html, en/books-and-authors-lit.html, en/people/dylan-thomas.html
+- https://www.amazon.co.uk/s?k=Under+the+Hammer+Fiona+Watson&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
 - https://www.amazon.co.uk/s?k=Valleys+of+Song+Gareth+Williams&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Vanished+Kingdoms+Norman+Davies&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
 - https://www.amazon.co.uk/s?k=Victorian+Ystradgynlais+Powys+Digital+History+Project&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
@@ -4465,10 +3193,11 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=Vita+Griffini+Filii+Conani+Paul+Russell&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
 - https://www.amazon.co.uk/s?k=Vitae+Sanctorum+Britanniae+et+Genealogiae+A.+W.+Wade-Evans&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=Vitae+Sanctorum+Britanniae+et+Genealogiae+A.+W.+Wade-Evans+%3B+new+edition+by+Scott+Lloyd&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
+- https://www.amazon.co.uk/s?k=Vivian%2C+Henry+Hussey+%281821%E2%80%931894%29%2C+first+Baron+Swansea+William+Llewelyn+Davies&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=W.+J.+Gruffydd+Geraint+Bowen&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
-- https://www.amazon.co.uk/s?k=W.+J.+Gruffydd+T.+Robin+Chapman&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=Wales%21+Wales%3F+Dai+Smith&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
 - https://www.amazon.co.uk/s?k=Wales%E2%80%99+1000+Best+Heritage+Sites+Terry+Breverton&i=stripbooks (503): on en/books-and-authors-start.html, cy/books-and-authors-start.html
+- https://www.amazon.co.uk/s?k=Wales+%28Self-Government%29+UK+Parliament&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Wales+1660%E2%80%931800%2C+in+Women%E2%80%99s+Poetry+from+Ireland%2C+Scotland%2C+and+Wales+1400%E2%80%931800+Cathryn+A.+Charnell-White&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Wales+Act+2017%2C+Part+2+UK+Parliament&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
 - https://www.amazon.co.uk/s?k=Wales+Coast+Path+Natural+Resources+Wales&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
@@ -4490,6 +3219,7 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=Wales+and+the+Wars+of+the+Roses+Howell+T.+Evans&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
 - https://www.amazon.co.uk/s?k=Wales+and+the+Welsh+in+the+Middle+Ages+Ralph+A.+Griffiths&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
 - https://www.amazon.co.uk/s?k=Wales+in+America+Bill+Jones&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
+- https://www.amazon.co.uk/s?k=Wales+in+British+Politics%2C+1868%E2%80%931922+Kenneth+O.+Morgan&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
 - https://www.amazon.co.uk/s?k=Wales+in+the+Early+Middle+Ages+Wendy+Davies&i=stripbooks (503): on index.html, en/further-reading.html, en/books-and-authors-kings.html
 - https://www.amazon.co.uk/s?k=Wales+since+1939+Martin+Johnes&i=stripbooks (503): on index.html, en/further-reading.html, en/books-and-authors-start.html
 - https://www.amazon.co.uk/s?k=Walter+Map+M.+R.+James&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
@@ -4497,15 +3227,16 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=War+Memorials+Register+Imperial+War+Museums&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=War+and+Society+in+Medieval+Wales+633%E2%80%931283+Sean+Davies&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
 - https://www.amazon.co.uk/s?k=Was+the+Welsh+crwth+unique+in+possessing+two+soundboxes%3F+Amgueddfa+Cymru+%E2%80%93+Museum+Wales&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Watkin+Williams+National+Historic+Ships+UK&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Welch+Piety+Griffith+Jones&i=stripbooks (503): on en/books-and-authors-tudor.html, en/books-and-authors-lang.html, cy/books-and-authors-tudor.html
 - https://www.amazon.co.uk/s?k=Well-being+of+Future+Generations+%28Wales%29+Act+2015+National+Assembly+for+Wales&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
+- https://www.amazon.co.uk/s?k=Wellhouse+to+Ffynnon+Fair%2C+Llwyn-y-pia+Cadw&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Welsh+Assembly+Hansard&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
 - https://www.amazon.co.uk/s?k=Welsh+Cattle+Drovers+in+the+Nineteenth+Century+Richard+Colyer&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
-- https://www.amazon.co.uk/s?k=Welsh+Chapels+Anthony+Jones&i=stripbooks (503): on en/books-and-authors-life.html, cy/books-and-authors-life.html
 - https://www.amazon.co.uk/s?k=Welsh+Costume+People%E2%80%99s+Collection+Wales&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Welsh+Family+History+John&i=stripbooks (503): on en/books-and-authors-lang.html, cy/books-and-authors-lang.html
 - https://www.amazon.co.uk/s?k=Welsh+Folk+Customs+Trefor+M.+Owen&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
-- https://www.amazon.co.uk/s?k=Welsh+Folk-Lore+Elias+Owen&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
+- https://www.amazon.co.uk/s?k=Welsh+Folk-Lore+Elias+Owen&i=stripbooks (503): on en/books-and-authors-life.html, en/books-and-authors-lit.html, cy/books-and-authors-life.html
 - https://www.amazon.co.uk/s?k=Welsh+Folklore+and+Folk-Custom+T.+Gwynn+Jones&i=stripbooks (503): on en/books-and-authors-lit.html, en/people/t-gwynn-jones.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Welsh+Genealogies%2C+AD+300%E2%80%931400+P.+C.+Bartrum&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
 - https://www.amazon.co.uk/s?k=Welsh+Genealogies+AD+300%E2%80%931400+and+Welsh+Genealogies+AD+1400%E2%80%931500+P.+C.+Bartrum&i=stripbooks (503): on en/books-and-authors-lang.html, cy/books-and-authors-lang.html
@@ -4515,7 +3246,7 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=Welsh+Land+Commission+D.+Lleufer+Thomas&i=stripbooks (503): on en/books-and-authors-industry.html, en/books-and-authors-online.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=Welsh+Language+%28Wales%29+Measure+2011+National+Assembly+for+Wales&i=stripbooks (503): on en/books-and-authors-lang.html, cy/books-and-authors-lang.html
 - https://www.amazon.co.uk/s?k=Welsh+Language+and+Education+%28Wales%29+Act+2025+Senedd+Cymru&i=stripbooks (503): on en/books-and-authors-lang.html, cy/books-and-authors-lang.html
-- https://www.amazon.co.uk/s?k=Welsh+Medieval+Law+A.+W.+Wade-Evans&i=stripbooks (503): on en/books-and-authors-lit.html, en/books-and-authors-law.html, cy/books-and-authors-lit.html
+- https://www.amazon.co.uk/s?k=Welsh+Medieval+Law+A.+W.+Wade-Evans&i=stripbooks (503): on en/books-and-authors-life.html, en/books-and-authors-lit.html, en/books-and-authors-law.html
 - https://www.amazon.co.uk/s?k=Welsh+Melodies+Felicia+Hemans&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Welsh+Military+Institutions%2C+633%E2%80%931283+Sean+Davies&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
 - https://www.amazon.co.uk/s?k=Welsh+Newspapers+National+Library+of+Wales&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
@@ -4527,6 +3258,7 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=Welsh+Political+and+Educational+Leaders+in+the+Victorian+Era+J.+Vyrnwy+Morgan&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=Welsh+Prose+1300%E2%80%931425+Cardiff+University&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Welsh+Records+in+Paris+T.+Matthews&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
+- https://www.amazon.co.uk/s?k=Welsh+Referendum+1997+BBC+News&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Welsh+Settlement+of+Pennsylvania+Charles+H.+Browning&i=stripbooks (503): on en/books-and-authors-tudor.html, cy/books-and-authors-tudor.html
 - https://www.amazon.co.uk/s?k=Welsh+Slate+David+Gwyn&i=stripbooks (503): on en/books-and-authors-tudor.html, cy/books-and-authors-tudor.html
 - https://www.amazon.co.uk/s?k=Welsh+Soldiers+in+the+Later+Middle+Ages%2C+1282%E2%80%931422+Adam+Chapman&i=stripbooks (503): on en/books-and-authors-princes.html, cy/books-and-authors-princes.html
@@ -4536,23 +3268,23 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=Welsh+Women%E2%80%99s+Peace+Petition+website+National+Library+of+Wales&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Welsh+and+English+in+Breconshire+from+the+Seventeenth+to+the+Nineteenth+Centuries+David+Willis&i=stripbooks (503): on en/books-and-authors-lang.html, cy/books-and-authors-lang.html
 - https://www.amazon.co.uk/s?k=Welsh+language%2C+Wales+Office+for+National+Statistics&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
-- https://www.amazon.co.uk/s?k=Welsh+love+spoons+Amgueddfa+Cymru+%E2%80%93+Museum+Wales&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Welshness%2C+Welsh+soldiers+and+the+Second+World+War+Martin+Johnes&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
 - https://www.amazon.co.uk/s?k=West+Wales+Historical+Records%2C+vol.+IX+Historical+Society+of+West+Wales&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=When+Pel%C3%A9+Broke+Our+Hearts+Mario+Risoli&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
+- https://www.amazon.co.uk/s?k=When+Wales+was+a+smugglers%E2%80%99+haven+Phil+Carradice&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=When+Was+Wales%3F+A+History+of+the+Welsh+Gwyn+A.+Williams&i=stripbooks (503): on en/books-and-authors-start.html, cy/books-and-authors-start.html
 - https://www.amazon.co.uk/s?k=When+Was+Wales%3F+Gwyn+A.+Williams&i=stripbooks (503): on index.html, en/further-reading.html, cy/further-reading.html
+- https://www.amazon.co.uk/s?k=When+Was+Wales%3F+Gwyn+Alf+Williams&i=stripbooks (503): on en/people/gwyn-alf-williams.html, cy/pobl/gwyn-alf-williams.html
 - https://www.amazon.co.uk/s?k=When+the+dam+broke+Lynda+Yorke&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Where+Jesus+Is+Buried+Alan+Wilson&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
 - https://www.amazon.co.uk/s?k=Where+Jesus+is+Buried+Alan+Wilson&i=stripbooks (503): on en/books-and-authors-saints.html, cy/books-and-authors-saints.html
-- https://www.amazon.co.uk/s?k=Where+the+Saints+Came+From+Anne+Hayward&i=stripbooks (503): on en/books-and-authors-saints.html, cy/books-and-authors-saints.html
 - https://www.amazon.co.uk/s?k=Who+Cares+About+Wales%3F+Why+the+Welsh+Need+to+Get+Angry+Will+Hayward&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
 - https://www.amazon.co.uk/s?k=Who+Was+Saint+Patrick%3F+E.+A.+Thompson&i=stripbooks (503): on en/books-and-authors-saints.html, cy/books-and-authors-saints.html
 - https://www.amazon.co.uk/s?k=Who+Were+the+Cimmerians%2C+and+Where+Did+They+Come+From%3F+Anne+Katrine+Gade+Kristensen&i=stripbooks (503): on en/books-and-authors-britons.html, cy/books-and-authors-britons.html
 - https://www.amazon.co.uk/s?k=Who+was+Alfred+Russel+Wallace%3F+Natural+History+Museum&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=Who+were+the+Ace+sisters%3F+Beth+Thomas&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Why+Set+Out+to+Find+King+Arthur+Anyway%3F+Alan+Wilson&i=stripbooks (503): on en/books-and-authors-kings.html, en/books-and-authors-kings.html, cy/books-and-authors-kings.html
 - https://www.amazon.co.uk/s?k=Why+men+in+19th+century+Wales+dressed+as+women+to+protest+taxation+Lowri+Ann+Rees&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
-- https://www.amazon.co.uk/s?k=Wild+Wales+George+Borrow&i=stripbooks (503): on en/books-and-authors-industry.html, en/books-and-authors-lang.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=William+Jenkins+Rees+%281772%E2%80%931855%29+Dictionary+of+Welsh+Biography&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=William+Jones+%281675%E2%80%931749%29+MacTutor+History+of+Mathematics&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=William+Jones+T.+Rowland+Hughes&i=stripbooks (503): on en/people/t-rowland-hughes.html, cy/pobl/t-rowland-hughes.html
@@ -4563,13 +3295,15 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=Williams%2C+Sir+Roger+%281540%3F+%E2%80%93+1595%29%2C+soldier+and+author+Dictionary+of+Welsh+Biography&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Williams%2C+Taliesin+%28Taliesin+ab+Iolo%3B+1787+%E2%80%93+1847%29%2C+poet+and+author+Dictionary+of+Welsh+Biography&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Williams+Pantycelyn+Glyn+Tegai+Hughes&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
-- https://www.amazon.co.uk/s?k=Williams+Pantycelyn+Saunders+Lewis&i=stripbooks (503): on en/books-and-authors-lit.html, en/people/saunders-lewis.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Winter+Folklore+and+Tradition+Amgueddfa+Cymru+%E2%80%93+Museum+Wales&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
+- https://www.amazon.co.uk/s?k=With+Dust+Still+in+His+Throat+Bill+Jones&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
+- https://www.amazon.co.uk/s?k=Women+and+the+First+World+War+in+the+Crickhowell+District+Ryland+Wallace&i=stripbooks (503): on en/books-and-authors-modern.html, cy/books-and-authors-modern.html
 - https://www.amazon.co.uk/s?k=Women+in+the+Tinplate+Industry+Llanelli+Community+Heritage&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Wood%2C+Welsh+gipsies+Dictionary+of+Welsh+Biography&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Wood%2C+family+of+Welsh+Romani+harpers+Dictionary+of+Welsh+Biography&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Word+of+the+Month+Anglo-Norman+Dictionary&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Workhouses+of+Wales+and+the+Welsh+Borders+Peter+Higginbotham&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
+- https://www.amazon.co.uk/s?k=Wreck+of+the+Mumbles+Life-Boat+Royal+National+Life-boat+Institution&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Wren+house%2C+Marloes%2C+1869+People%E2%80%99s+Collection+Wales&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Wynne%2C+William+%281671%3F%E2%80%931704%29%2C+historian+Dictionary+of+Welsh+Biography&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Y+Beibl+Cyssegr-lan+William+Morgan&i=stripbooks (503): on en/books-and-authors-tudor.html, cy/books-and-authors-tudor.html
@@ -4587,11 +3321,9 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=Y+L%C3%B4n+Wen+Kate+Roberts&i=stripbooks (503): on en/people/kate-roberts.html, cy/pobl/kate-roberts.html
 - https://www.amazon.co.uk/s?k=Y+Mabinogion+Dafydd+Ifans&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Y+P%C3%AAr+Ganiedydd+Gomer+Morgan+Roberts&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
-- https://www.amazon.co.uk/s?k=Y+Seint+Greal+Robert+Williams&i=stripbooks (503): on en/books-and-authors-kings.html, cy/books-and-authors-kings.html
 - https://www.amazon.co.uk/s?k=Y+Testament+Newydd+Cymraeg%2C+1551%E2%80%931620+Isaac+Thomas&i=stripbooks (503): on en/books-and-authors-lang.html, cy/books-and-authors-lang.html
 - https://www.amazon.co.uk/s?k=Y+Traddodiad+Rhyddiaith+yn+yr+Oesau+Canol+Geraint+Bowen&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Y+Tri+Thlws+ar+Ddeg+Eurys+I.+Rowlands&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
-- https://www.amazon.co.uk/s?k=Y+Wladfa+Gymreig+Lewis+Jones&i=stripbooks (503): on en/books-and-authors-industry.html, en/people/lewis-jones-patagonia.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=Y+Wladfa+R.+Bryn+Williams&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=Yellow+Gold+Aberystwyth+University&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Ymadawiad+Arthur+T.+Gwynn+Jones&i=stripbooks (503): on en/people/t-gwynn-jones.html, cy/pobl/t-gwynn-jones.html
@@ -4603,7 +3335,7 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=Yr+Hen+Iaith%2C+part+22+Jerry+Hunter&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.amazon.co.uk/s?k=Yr+Hirdaith+Elvey+MacDonald&i=stripbooks (503): on en/books-and-authors-industry.html, cy/books-and-authors-industry.html
 - https://www.amazon.co.uk/s?k=Yr+Ogof+T.+Rowland+Hughes&i=stripbooks (503): on en/people/t-rowland-hughes.html, cy/pobl/t-rowland-hughes.html
-- https://www.amazon.co.uk/s?k=Ysgubau%E2%80%99r+Awen+Gwenallt&i=stripbooks (503): on en/people/gwenallt.html, cy/pobl/gwenallt.html
+- https://www.amazon.co.uk/s?k=Ysgrifau+T.+H.+Parry-Williams&i=stripbooks (503): on en/people/t-h-parry-williams.html, cy/pobl/t-h-parry-williams.html
 - https://www.amazon.co.uk/s?k=Ystoria+Taliesin+Patrick+K.+Ford&i=stripbooks (503): on en/books-and-authors-lit.html, en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Ystorya+Bown+de+Hamtwn+Morgan+Watkin&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
 - https://www.amazon.co.uk/s?k=Ystorya+Gereint+uab+Erbin+R.+L.+Thomson&i=stripbooks (503): on en/books-and-authors-lit.html, cy/books-and-authors-lit.html
@@ -4611,23 +3343,6 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.amazon.co.uk/s?k=awen+Geiriadur+Prifysgol+Cymru&i=stripbooks (503): on en/books-and-authors-online.html, cy/books-and-authors-online.html
 - https://www.ancientmonuments.uk/131151-pontypridd-bridge-pontypridd (403): on en/places/pontypridd-old-bridge.html, en/places/pontypridd-old-bridge.html, en/places/pontypridd-old-bridge.html
 - https://www.ancientmonuments.uk/131763-three-round-cairns-on-mynydd-drumau-dyffryn-clydach (403): on en/places/drumau.html, en/places/drumau.html, cy/lleoedd/drumau.html
-- https://www.archwilio.org.uk/arch/query/page.php?dbname=cpat&tbname=core&watprn=CPAT140720 (522): on en/towns/llanwrtyd-wells.html, en/towns/llanwrtyd-wells.html, en/long-reads/abergwesyn.html
-- https://www.archwilio.org.uk/arch/query/page.php?dbname=cpat&tbname=core&watprn=CPAT140752 (522): on en/long-reads/drovers-roads.html, en/long-reads/drovers-roads.html, en/long-reads/llanafan-fawr.html
-- https://www.archwilio.org.uk/arch/query/page.php?watprn=CPAT140752&dbname=cpat&tbname=core (522): on en/books-and-authors-online.html, en/online-sources.html, en/long-reads/drovers-roads.html
-- https://www.archwilio.org.uk/arch/query/page.php?watprn=DAT1471&dbname=dat&tbname=core (522): on en/places/nanhyfer.html, en/places/nanhyfer.html, en/places/dyffryn-ardudwy-chambered-tomb.html
-- https://www.archwilio.org.uk/arch/query/page.php?watprn=DAT5998&dbname=dat&tbname=core (522): on en/places/llanddewibrefi.html, en/places/llanddewibrefi.html, cy/lleoedd/llanddewibrefi.html
-- https://www.archwilio.org.uk/arch/query/page.php?watprn=GAT2694&dbname=gat&tbname=core (522): on en/people/deiniol-the-younger.html, en/people/deiniol-the-younger.html, en/people/deiniol-the-younger.html
-- https://www.barry.cymru/?p=3731 (Remote end closed connection without response): on en/towns/trehafod.html, en/towns/trehafod.html, en/towns/barry.html
-- https://www.barry.cymru/history/barry-castle/ (Remote end closed connection without response): on en/towns/barry.html, en/towns/barry.html, en/towns/barry.html
-- https://www.barry.cymru/history/barry-island-the-making-of-a-resort/ (Remote end closed connection without response): on en/towns/barry.html, en/towns/barry.html, en/towns/barry.html
-- https://www.barry.cymru/history/barry-summer-school/ (Remote end closed connection without response): on en/towns/barry.html, en/towns/barry.html, cy/trefi/barry.html
-- https://www.barry.cymru/history/bronze-age-barry/ (Remote end closed connection without response): on en/towns/barry.html, en/towns/barry.html, cy/trefi/barry.html
-- https://www.barry.cymru/history/chapels-in-barry/ (Remote end closed connection without response): on en/towns/barry.html, en/towns/barry.html, en/towns/barry.html
-- https://www.barry.cymru/history/medieval-cadoxton/ (Remote end closed connection without response): on en/towns/barry.html, en/towns/barry.html, en/towns/barry.html
-- https://www.barry.cymru/history/roman-barry/ (Remote end closed connection without response): on en/towns/barry.html, en/towns/barry.html, cy/trefi/barry.html
-- https://www.barry.cymru/history/saint-baruc/ (Remote end closed connection without response): on en/towns/barry.html, en/towns/barry.html, en/towns/barry.html
-- https://www.barry.cymru/history/the-barry-railway/ (Remote end closed connection without response): on en/long-reads/industry.html, en/long-reads/industry.html, en/events/barry-docks-open.html
-- https://www.barry.cymru/history/triassic-barry/ (Remote end closed connection without response): on en/towns/barry.html, en/towns/barry.html, cy/trefi/barry.html
 - https://www.bradfordonavonmuseum.co.uk/?p=5258 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)): on en/towns/blackwood.html, en/towns/blackwood.html, en/towns/blackwood.html
 - https://www.britannica.com/art/Kulhwch-and-Olwen (403): on en/people/olwen.html, en/people/culhwch.html, cy/pobl/olwen.html
 - https://www.britannica.com/art/eisteddfod (403): on en/events/the-first-eisteddfod.html, cy/digwyddiadau/the-first-eisteddfod.html
@@ -4888,32 +3603,26 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.cardiff.ac.uk/news/view/36736-revealing-cardiffs-hidden-powerhouse (403): on en/long-reads/caerau-hillfort.html, en/long-reads/caerau-hillfort.html, en/long-reads/caerau-hillfort.html
 - https://www.cardiff.ac.uk/news/view/688810-uncovered-the-lost-pioneers-of-welsh-socialism (403): on en/people/r-j-derfel.html, en/people/r-j-derfel.html, en/people/r-j-derfel.html
 - https://www.cardiff.ac.uk/special-collections/subject-guides/welsh-ballads/ruth-herbert-lewis (403): on en/books-and-authors-online.html, en/online-sources.html, en/people/morfydd-owen.html
-- https://www.cemaesheritagecentre.org/ (Remote end closed connection without response): on en/towns/cemaes.html, en/towns/cemaes.html, en/towns/cemaes.html
 - https://www.cervantesvirtual.com/obra/proposicion-que-hizo-contra-los-ingleses-siendo-embajador-en-el-concilio-de-basilea-sobre-la-preemimencia-que-el-rey-nuestro-senor-ha-sobre-el-rey-de-inglaterra- (403): on en/long-reads/first-church.html, en/long-reads/first-church.html, cy/erthyglau/yr-eglwys-gyntaf.html
 - https://www.chess.com/news/view/lulas-experience-on-chess-masters-the-endgame (403): on en/events/the-coal-exchange-opens.html, en/events/the-coal-exchange-opens.html, cy/digwyddiadau/the-coal-exchange-opens.html
 - https://www.coflein.gov.uk/en/site/301346/details/CARDIFF+ROMAN+SETTLEMENT/ (403): on en/towns/cardiff.html, en/towns/cardiff.html, en/towns/cardiff.html
 - https://www.coflein.gov.uk/en/site/409700/ (403): on en/towns/y-felinheli.html, en/towns/y-felinheli.html, cy/trefi/y-felinheli.html
 - https://www.coflein.gov.uk/en/site/527/details (403): on en/places/penmon.html, en/places/penmon.html, en/places/penmon.html
 - https://www.coflein.gov.uk/en/site/93019/details/OGMORE+CASTLE/ (403): on en/towns/ogmore-by-sea.html, en/towns/ogmore-by-sea.html, en/towns/ogmore-by-sea.html
+- https://www.cs.ox.ac.uk/people/geraint.jones/rhydychen.org/gwasg.aredig/cynghanedd/gwers/09.html (timed out): on en/towns/ysbyty-ifan.html, en/towns/ysbyty-ifan.html, cy/trefi/ysbyty-ifan.html
 - https://www.csiro.au/en/about/facilities-collections/ATNF/Parkes-radio-telescope-Murriyang/Apollo-11-Moon-landing (403): on en/topics/science.html, en/topics/science.html, en/people/edward-bowen.html
-- https://www.culworthparishcouncil.gov.uk/community/culworth-parish-council-18681/the-drovers-routes (503): on en/long-reads/drovers-roads.html, en/long-reads/drovers-roads.html, en/long-reads/drovers-roads.html
 - https://www.cwgc.org/find-a-cemetery/cemetery/71401 (403): on en/battles/gaza-and-jerusalem.html, en/battles/gaza-and-jerusalem.html, en/battles/gaza-and-jerusalem.html
 - https://www.cwgc.org/find-records/find-war-dead/ (403): on en/books-and-authors-online.html, en/online-sources.html, en/long-reads/wales-at-war.html
 - https://www.cwgc.org/find-records/find-war-dead/casualty-details/2086909/alun-lewis/ (403): on en/people/edward-thomas.html, en/people/edward-thomas.html, en/long-reads/researching-the-war.html
 - https://www.cwgc.org/find-records/find-war-dead/casualty-details/2410338/walter-jones/ (403): on en/long-reads/wales-at-war.html, en/long-reads/wales-at-war.html, en/long-reads/researching-the-war.html
 - https://www.cwgc.org/find-records/find-war-dead/casualty-details/3161951/emily-palmer/ (403): on en/long-reads/researching-the-war.html, en/long-reads/researching-the-war.html, en/long-reads/blitz-on-wales.html
-- https://www.dalevillage.co.uk/ (Remote end closed connection without response): on en/places/dale.html, en/places/dale.html, en/places/dale.html
 - https://www.deeside.com/five-years-on-coleg-cambria-ceo-reflects-on-the-union-of-deeside-and-yale-to-form-the-leading-ne-wales-college/ (403): on en/people/elihu-yale.html, en/people/elihu-yale.html, en/events/yale.html
 - https://www.dib.ie/biography/betham-sir-william-a0637 (307): on en/people/william-betham.html, en/people/william-betham.html, en/people/william-betham.html
 - https://www.dyfedarchaeology.org.uk/wp/discovery/projects/churches/st-sadwrn-llansadwrn-carmarthenshire/ (302): on en/towns/talley.html, en/towns/talley.html, en/towns/talley.html
-- https://www.ebcpcw.cymru/en/latest_news/coleg-y-bala-childrens-weekend/ (520): on en/places/bala-college.html, en/places/bala-college.html, en/places/bala-college.html
+- https://www.europeantour.com/dpworld-tour/news/articles/detail/golf-in-wales-after-the-ryder-cup/ (503): on en/events/the-ryder-cup-in-wales.html, en/events/the-ryder-cup-in-wales.html, cy/digwyddiadau/the-ryder-cup-in-wales.html
+- https://www.europeantour.com/dpworld-tour/news/articles/detail/happy-birthday-woosie/ (503): on en/people/ian-woosnam.html, en/people/ian-woosnam.html, en/people/ian-woosnam.html
+- https://www.europeantour.com/players/ian-woosnam-210/ (503): on en/people/ian-woosnam.html, en/people/ian-woosnam.html, en/people/ian-woosnam.html
 - https://www.glynnvivian.co.uk/collections/ten-objects-from-the-collection/r-e-pfeninger-richard-glynn-vivian-1882/ (403): on en/people/john-henry-vivian.html, en/people/john-henry-vivian.html, cy/pobl/john-henry-vivian.html
-- https://www.gutorglyn.net/gutorglyn/poem/?poem-selection=112 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)): on en/texts/guto-r-glyn-valle-crucis.html, en/texts/guto-r-glyn-valle-crucis.html, en/texts/guto-r-glyn-valle-crucis.html
-- https://www.gutorglyn.net/gutorglyn/poem/?poem-selection=112&first-line=&lang=eng ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)): on en/places/vallecrucis.html, en/places/vallecrucis.html, cy/lleoedd/vallecrucis.html
-- https://www.gutorglyn.net/gutorglyn/poem/?poem-selection=116 ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)): on en/texts/guto-r-glyn-valle-crucis.html, en/texts/guto-r-glyn-valle-crucis.html, en/texts/guto-r-glyn-valle-crucis.html
-- https://www.gutorglyn.net/gutorglyn/poem/?poem-selection=116&first-line=&lang=eng (502): on en/places/vallecrucis.html, en/places/vallecrucis.html, cy/lleoedd/vallecrucis.html
-- https://www.heritagedaily.com/2012/10/new-skeleton-discovery-at-llanbedrgoch-anglesey-sheds-further-light-on-the-vikings-in-wales-2/61198 (Remote end closed connection without response): on en/places/llanbedrgoch.html, en/places/llanbedrgoch.html, en/places/llanbedrgoch.html
-- https://www.heritagedaily.com/2026/11/2000-year-old-roman-settlement-and-jewellery-workshop-discovered-beneath-welsh-housing-estate/159950 (Remote end closed connection without response): on en/towns/hawarden.html, en/towns/hawarden.html, en/towns/hawarden.html
 - https://www.heroicage.org/issues/15/gough-cooper.php (timed out): on en/books-and-authors-saints.html, en/long-reads/dust-veil.html, en/long-reads/dust-veil.html
 - https://www.ice.org.uk/about-us/who-we-are/our-governance/president (403): on en/people/james-mansergh.html, en/people/james-mansergh.html, en/people/james-mansergh.html
 - https://www.ice.org.uk/what-is-civil-engineering/what-do-civil-engineers-do/menai-crossings (403): on en/places/menai.html, en/places/menai.html, en/events/the-menai-bridge.html
@@ -4989,13 +3698,13 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.llyfrgell.cymru/ (403): on cy/online-sources.html, cy/index.html, cy/athrawon/index.html
 - https://www.londonmuseum.org.uk/collections/v/object-15677/coin-nummus-ae2/ (403): on en/people/constantine-the-great.html, en/people/constantine-the-great.html, cy/pobl/constantine-the-great.html
 - https://www.londonmuseum.org.uk/collections/v/object-456375/welsh-suffragettes (403): on en/people/rachel-barrett.html, en/people/rachel-barrett.html, en/people/rachel-barrett.html
-- https://www.medievalists.net/2016/07/becoming-a-prince-prince-arthurs-early-life-and-his-training-to-be-king/ (400): on en/people/arthur-prince-of-wales.html, en/people/arthur-prince-of-wales.html, en/people/arthur-prince-of-wales.html
+- https://www.mabinogi.net/bibliog_essay.htm ([SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)): on en/people/manawydan.html, en/people/manawydan.html, en/people/pwyll.html
+- https://www.madryn.gob.ar/inauguracion-del-monolito-en-homenaje-a-sir-thomas-love-duncombe-jones-parry/ ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)): on en/people/love-jones-parry.html, en/people/love-jones-parry.html, en/people/love-jones-parry.html
 - https://www.megalithic.co.uk/article.php?sid=8340 (403): on en/towns/penmaenmawr.html, en/towns/penmaenmawr.html, en/towns/penmaenmawr.html
 - https://www.merriam-webster.com/dictionary/penguin (403): on en/long-reads/pen-gwyn.html, en/long-reads/pen-gwyn.html, cy/erthyglau/pen-gwyn-enw-cymraeg-y-pengwin.html
-- https://www.naa.gov.au/explore-collection/australias-prime-ministers/julia-gillard/timeline (403): on en/people/julia-gillard.html, en/people/julia-gillard.html, cy/pobl/julia-gillard.html
-- https://www.nationaltrail.co.uk/en_GB/trails/glyndwrs-way/ (403): on en/towns/welshpool.html, en/towns/welshpool.html, en/towns/knighton.html
-- https://www.nationaltrail.co.uk/en_GB/trails/offas-dyke-path/ (403): on en/towns/chepstow.html, en/towns/chepstow.html, en/towns/knighton.html
+- https://www.naa.gov.au/explore-collection/australias-prime-ministers/julia-gillard/timeline (The read operation timed out): on en/people/julia-gillard.html, en/people/julia-gillard.html, cy/pobl/julia-gillard.html
 - https://www.newa.wales/collections/getrecord/GB209_CC (403): on en/events/counties-with-welsh-names.html, en/events/counties-with-welsh-names.html, cy/digwyddiadau/counties-with-welsh-names.html
+- https://www.newcivilengineer.com/archive/erwood-bridge-holding-position-01-06-2015/ (403): on en/long-reads/erwood.html, en/long-reads/erwood.html, en/long-reads/erwood.html
 - https://www.npr.org/2023/04/29/1171794048/war-peace-petition-wales-women-anniversary (The read operation timed out): on en/people/annie-hughes-griffiths.html, en/people/annie-hughes-griffiths.html, en/long-reads/voice-for-peace.html
 - https://www.nytimes.com/1981/04/19/obituaries/gwyn-thomas-67-dies-wrote-of-welsh-miners.html (403): on en/people/gwyn-thomas.html, en/people/gwyn-thomas.html, en/people/gwyn-thomas.html
 - https://www.nytimes.com/1987/09/26/obituaries/emlyn-williams-welsh-actor-and-writer-dies.html (403): on en/people/emlyn-williams.html, en/people/emlyn-williams.html, en/people/emlyn-williams.html
@@ -5004,8 +3713,9 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.open-concerts.co.uk/cathedrals/3844-bangor-cathedral/view-details.html (403): on en/places/bangor.html, en/places/bangor.html, cy/lleoedd/bangor.html
 - https://www.open.edu/openlearn/history-the-arts/introduction-law-wales/content-section-1.2 (403): on en/events/the-laws-of-hywel-dda.html, en/events/the-laws-of-hywel-dda.html, en/events/the-laws-of-hywel-dda.html
 - https://www.open.edu/openlearn/history-the-arts/music/the-story-the-welsh-national-anthem (403): on en/events/hen-wlad-fy-nhadau.html, en/events/hen-wlad-fy-nhadau.html, en/events/hen-wlad-fy-nhadau.html
-- https://www.open.edu/openlearn/mod/glossary/showentry.php?eid=1187 (403): on en/long-reads/nantyglo-round-towers.html, en/long-reads/nantyglo-round-towers.html, cy/erthyglau/tyrau-crwn-nant-y-glo.html
+- https://www.open.edu/openlearn/mod/glossary/showentry.php?eid=1187 (403): on en/long-reads/nantyglo-round-towers.html, en/long-reads/nantyglo-round-towers.html, en/long-reads/scotch-cattle.html
 - https://www.open.edu/openlearn/pluginfile.php/59855/mod_oucontent/oucontent/369/6a0adbe5/2e0db876/edwardiandwales.pdf (403): on en/books-and-authors-princes.html, en/people/dafydd-ap-gruffudd.html, en/people/dafydd-ap-gruffudd.html
+- https://www.open.edu/openlearn/society-politics-law/sociology/contemporary-wales/content-section-1.1.3 (403): on en/people/liza-burgess.html, en/people/liza-burgess.html, en/people/liza-burgess.html
 - https://www.open.edu/openlearn/society-politics-law/sociology/contemporary-wales/content-section-9.1.1 (403): on en/people/ioan-gruffudd.html, en/people/ioan-gruffudd.html, en/people/ioan-gruffudd.html
 - https://www.oxforddnb.com/view/article/101155 (403): on en/people/ryan-davies.html, cy/pobl/ryan-davies.html
 - https://www.oxforddnb.com/view/article/101749 (403): on en/people/clive-granger.html, cy/pobl/clive-granger.html
@@ -5305,33 +4015,29 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.oxforddnb.com/view/article/90000380193 (403): on en/people/betty-campbell.html, cy/pobl/betty-campbell.html
 - https://www.oxforddnb.com/view/article/90000380313 (403): on en/people/rhodri-morgan.html, cy/pobl/rhodri-morgan.html
 - https://www.oxforddnb.com/view/article/94244 (403): on en/people/john-charles.html, cy/pobl/john-charles.html
-- https://www.oxforddnb.com/view/article/95028 (403): on en/people/sir-john-williams.html, cy/pobl/sir-john-williams.html
+- https://www.oxforddnb.com/view/article/95028 (429): on en/people/sir-john-williams.html, cy/pobl/sir-john-williams.html
 - https://www.oxforddnb.com/view/article/95349 (403): on en/people/lewis-valentine.html, cy/pobl/lewis-valentine.html
 - https://www.oxforddnb.com/view/article/95754 (403): on en/people/gwynfor-evans.html, cy/pobl/gwynfor-evans.html
 - https://www.oxforddnb.com/view/article/96842 (403): on en/people/kyffin-williams.html, cy/pobl/kyffin-williams.html
 - https://www.oxforddnb.com/view/article/98 (403): on en/people/adam-of-usk.html, cy/pobl/adam-of-usk.html
 - https://www.oxforddnb.com/view/article/99120 (403): on en/people/tasker-watkins.html, cy/pobl/tasker-watkins.html
-- https://www.oxforddnb.com/view/article/99220 (403): on en/people/ray-gravell.html, cy/pobl/ray-gravell.html
-- https://www.oxforddnb.com/view/article/99901 (403): on en/people/philip-jones-griffiths.html, cy/pobl/philip-jones-griffiths.html
-- https://www.oxforddnb.com/view/article/99941 (403): on en/people/alun-hoddinott.html, cy/pobl/alun-hoddinott.html
-- https://www.oxfordreference.com/display/10.1093/oi/authority.20110803110707792 (302): on en/people/john-price.html, en/people/john-price.html, en/long-reads/laws-in-wales-acts.html
+- https://www.oxforddnb.com/view/article/99220 (429): on en/people/ray-gravell.html, cy/pobl/ray-gravell.html
+- https://www.oxforddnb.com/view/article/99901 (429): on en/people/philip-jones-griffiths.html, cy/pobl/philip-jones-griffiths.html
+- https://www.oxforddnb.com/view/article/99941 (429): on en/people/alun-hoddinott.html, cy/pobl/alun-hoddinott.html
+- https://www.oxfordreference.com/display/10.1093/oi/authority.20110803110707792 (302): on en/laws-of-wales.html, en/laws-of-wales.html, en/people/john-price.html
 - https://www.parliament.uk/about/living-heritage/transformingsociety/electionsvoting/chartists/case-study/the-right-to-vote/the-chartists-and-birmingham/1839-petition/ (403): on en/battles/the-newport-rising.html, en/battles/the-newport-rising.html, cy/brwydrau/the-newport-rising.html
 - https://www.parliament.uk/about/living-heritage/transformingsociety/electionsvoting/womenvote/parliamentary-collections/collections-the-vote-and-after/representation-of-the-people-act-1918/ (403): on en/people/rachel-barrett.html, en/people/rachel-barrett.html, en/long-reads/peace-petition-guide.html
 - https://www.parliament.uk/about/living-heritage/transformingsociety/livinglearning/19thcentury/overview/poorlaw/ (403): on en/long-reads/the-carol-at-caerwys.html, en/long-reads/the-carol-at-caerwys.html, cy/erthyglau/carol-caerwys.html
 - https://www.parliament.uk/about/living-heritage/transformingsociety/livinglearning/school/keydates/ (403): on en/long-reads/welsh-not.html, en/long-reads/welsh-not.html, cy/erthyglau/welsh-not.html
 - https://www.pastemagazine.com/articles/2016/12/john-cale.html (403): on en/people/john-cale.html, en/people/john-cale.html, en/people/john-cale.html
 - https://www.patreon.com/cw/historyofwales (403): on 404.html, 404.html, index.html
-- https://www.penybontcc.co.uk/HeritageStoryWalks/res/Sleeping%20Dragons_The%20Legend%20of%20the%20Last%20Dragon%20of%20Wales_Derek%20Turner.pdf (503): on en/books-and-authors-online.html, en/online-sources.html, en/long-reads/radnor-forest-churches.html
-- https://www.penybontcc.co.uk/HeritageStoryWalks/res/The%20Radnor%20Dragon%20by%20Carolyn%20Kennard_Bilingual.pdf (503): on en/long-reads/radnor-forest-churches.html, en/long-reads/radnor-forest-churches.html, en/long-reads/radnor-forest-churches.html
 - https://www.pnas.org/doi/10.1073/pnas.2003008117 (403): on en/long-reads/dust-veil.html, en/long-reads/dust-veil.html, cy/erthyglau/y-llen-lwch-a-r-fad-felen.html
 - https://www.repository.cam.ac.uk/handle/1810/274514 (503): on en/towns/tenby.html, en/towns/tenby.html, en/texts/edmyg-dinbych.html
 - https://www.researchgate.net/publication/259306780_Diario_de_Exploracion_al_interior_del_Chubut_Aaron_Jenkins_1871 (403): on en/people/rachel-jenkins.html, en/people/rachel-jenkins.html, cy/pobl/rachel-jenkins.html
 - https://www.science.org/content/article/why-536-was-worst-year-be-alive (403): on en/long-reads/dust-veil.html, en/long-reads/dust-veil.html, cy/erthyglau/y-llen-lwch-a-r-fad-felen.html
 - https://www.silvermountainexperience.co.uk/ ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.silverm): on en/books-and-authors-online.html, en/online-sources.html, en/places/llywernog.html
 - https://www.stdogmaelsabbey.org.uk (403): on en/places/st-dogmaels-abbey.html, en/battles/llandudoch-st-dogmaels.html, cy/lleoedd/st-dogmaels-abbey.html
-- https://www.stgeorges-windsor.org/image_of_the_month/the-cross-gneth/ (520): on en/long-reads/croes-naid.html, en/long-reads/croes-naid.html, en/long-reads/croes-naid.html
-- https://www.stgeorges-windsor.org/spoils-of-war-the-cross-gneth/ (520): on en/books-and-authors-online.html, en/online-sources.html, en/people/dafydd-ap-gruffudd.html
-- https://www.swansea.gov.uk/Blitz80 (403): on en/long-reads/wales-at-war.html, en/long-reads/wales-at-war.html, en/long-reads/wales-at-war.html
+- https://www.swansea.gov.uk/Blitz80 (403): on en/people/spencer-davis.html, en/people/spencer-davis.html, en/long-reads/wales-at-war.html
 - https://www.swansea.gov.uk/lowerswanseavalley (403): on en/towns/swansea.html, en/towns/swansea.html, en/towns/swansea.html
 - https://www.tandfonline.com/doi/abs/10.1080/00665983.1967.11078309 (403): on en/royal-palaces.html, en/royal-palaces.html, en/places/deganwy.html
 - https://www.tandfonline.com/doi/abs/10.1080/00665983.2004.11020583 (403): on en/people/john-collis.html, en/people/john-collis.html, en/people/john-collis.html
@@ -5364,12 +4070,12 @@ These websites turned the checker away or were slow. They usually open fine in a
 - https://www.visionofbritain.org.uk/travellers/Cambrensis_Tour/28 (timed out): on en/people/owain-cyfeiliog.html, en/people/owain-cyfeiliog.html, en/events/owain-gwynedd-dies.html
 - https://www.visionofbritain.org.uk/travellers/Cambrensis_Tour/4 (timed out): on en/long-reads/arthur.html, en/long-reads/arthur.html, en/events/geralds-journey.html
 - https://www.visionofbritain.org.uk/unit/10094550/cube/GENDER (timed out): on en/long-reads/abergwesyn.html, en/long-reads/abergwesyn.html, en/long-reads/abergwesyn.html
-- https://www.walesher1974.org/her/groups/GAT/media/GAT_Reports/GATreport_086_compressed.pdf (timed out): on en/places/garthcelyn.html, en/3d/aber.html, cy/lleoedd/garthcelyn.html
-- https://www.walesher1974.org/her/groups/GAT/media/GAT_Reports/GATreport_1562_compressed.pdf (timed out): on en/places/garthcelyn.html, en/3d/aber.html, cy/lleoedd/garthcelyn.html
+- https://www.visionofbritain.org.uk/unit/10150644 (timed out): on en/places/cantref-penllyn.html, en/places/cantref-penllyn.html, en/places/cantref-penllyn.html
+- https://www.walesher1974.org/her/groups/GAT/media/GAT_Reports/GATreport_086_compressed.pdf ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)): on en/places/garthcelyn.html, en/3d/aber.html, cy/lleoedd/garthcelyn.html
+- https://www.walesher1974.org/her/groups/GAT/media/GAT_Reports/GATreport_1562_compressed.pdf ([SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)): on en/places/garthcelyn.html, en/3d/aber.html, cy/lleoedd/garthcelyn.html
 - https://www.welshblackcattlesociety.com/breed-history.html (403): on en/books-and-authors-online.html, en/online-sources.html, en/long-reads/end-of-the-drove.html
 - https://www.welshguardscharity.co.uk/news-post/exercise-monte-cassino-dragon (timed out): on en/long-reads/welsh-at-cassino.html, en/long-reads/welsh-at-cassino.html, en/long-reads/welsh-at-cassino.html
 - https://www.worldhistory.org/article/2222/vikings-in-wales/ (403): on en/long-reads/unconquered.html, en/long-reads/unconquered.html, en/long-reads/unconquered.html
-- https://www.wyevalley-nl.org.uk/the-river-wye/river-stories/all-aboard-for-lundy/ (Remote end closed connection without response): on en/long-reads/erwood.html, en/long-reads/erwood.html, en/long-reads/erwood.html
 - https://www.yes.cymru/14_biliwn_rheilffyrdd_467_mlynedd (403): on en/wales-today.html
 - https://www.yes.cymru/clear_path_towards_independence_referendum (403): on en/wales-today.html, en/people/gwynfor-evans.html, en/people/ron-davies.html
 - https://www.yes.cymru/latest (403): on en/wales-today.html, en/people/gwynfor-evans.html, en/people/ron-davies.html
