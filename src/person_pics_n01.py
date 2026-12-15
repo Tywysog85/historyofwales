@@ -423,5 +423,37 @@ PICS = {
 }
 
 
+AT = {  # (person id, Commons file) -> a phrase from the English text the picture belongs beside (src/person_pics_sport.place)
+    ('catherine-zeta-jones', 'Grand Theatre - geograph.org.uk - 1485009.jpg'):
+        'It was on the stage of the Swansea Grand Theatre',
+    ('adam-of-usk', 'Usk Church.jpeg'):
+        'Adam came from the town of Usk, Brynbuga',
+    ('cadwaladr', 'Battle of Bosworth by Philip James de Loutherbourg.jpg'):
+        'The Welsh never let the name go',
+    ('cerys-matthews', 'Trefin NLW3363821.jpg'):
+        'Trefin, in English Trevine, lies near Fishguard',
+    ('cyngar', 'Sculpture of St Congar of Congresbury at the Museum of Somerset 2.JPG'):
+        'His Latin Life, printed in the Nova Legenda Angliae',
+    ('baruc', 'Aerial views of around Barry Island, Wales - December 2024 - awyrluniau o arfordir y Barri yn Rhagfyr 2024 09.jpg'):
+        'Where the tide once carried',
+    ('cynhafal', "St Cynhafal's church, Llangynhafal - interior - geograph.org.uk - 3065614.jpg"):
+        'The only church dedicated to him is Llangynhafal',
+    ('cynhafal', 'The Parish Church of St Cynhafal at Llangynhafal - geograph.org.uk - 5986260.jpg'):
+        'Samuel Lewis gives a picture of the parish',
+    ('custennin-gorneu', "Saint Digain's Parish Church, Llangernyw geograph-3530139-by-Jeff-Buck.jpg"):
+        'In Wales his church is Llangystennin',
+    ('amwn-ddu', 'Dol-de-Bretagne (35) Cathédrale Saint-Samson Sarcophage de Saint-Samson.jpg'):
+        'The child of that promise carried',
+    ('cawrdaf', 'Eglwys Sant St Cawrdaf Church (misspelt as St Cawdraf), Llangoed, Ynys Môn, Cymru, North Wales 02.JPG'):
+        'Cawrdaf’s name travelled north across the Menai',
+    ('cawrdaf', 'The church, Aber-erch NLW3360968.jpg'):
+        'The church where those candles burned',
+    ('cyngar', "St. Cyngar's Parish Church, Llangefni - geograph.org.uk - 2720930.jpg"):
+        'Ynys Gyngar lies not far from Llangybi',
+    ('dafydd-benfras', "Engraving of Dafydd ap Llywelyn's seal, 24 October 1241.png"):
+        'Gruffudd’s brother Dafydd ap Llywelyn ruled',
+}
+
+
 def place(long):
-    _place(long, PICS, "src/person_pics_n01.py", "pic")
+    _place(long, PICS, "src/person_pics_n01.py", "pic", AT)
