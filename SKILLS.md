@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **`_redirects`: exact rules first** (15 Dec 2026): Cloudflare counts every rule after the first one with `*` or `:name` as dynamic and skips all past 100, so two hand-written `*` lines (9 Dec) silently dropped 567 old-address forwards. `build.py` now reorders the file (`routes.order_redirects()`) and stops if over 100. Test: `npx wrangler@4.150.0 pages dev _site` prints "Parsed N valid redirect rules" and any skipped lines.
 - **Pictures in the text go beside the paragraph they show** (15 Dec 2026): `src/person_pics_sport.place()` matches each caption's words to the story's paragraphs (rarer words count more); a picture that ties to nothing is printed by the build as `WARNING ... picture not tied`; fix it with an `AT[(person id, Commons file)] = 'phrase from the English text'` line in that batch's file.
 - **Live check: honour `<base href="/">`** (15 Dec 2026): every page has `<base href="/">`, so a relative address like `share/today-en.jpg` on /en/today means `/share/today-en.jpg`. `tools/live_check.py` `today_pictures()` must join against the base, not the page URL (it flagged the daily pictures "missing" when they were fine).
 

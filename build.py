@@ -7947,6 +7947,17 @@ def main():
     fwd = ROUTES.redirects(pages)
     with open(os.path.join(out, "_redirects"), "a", encoding="utf-8") as fh:
         fh.write("\n# Old page addresses (before 16 November 2026) -> new ones. Made by build.py from src/routes.py.\n" + "\n".join(fwd) + "\n")
+    # Cloudflare counts every rule after the first one with * or :name as a "dynamic" rule and drops all of them past
+    # 100, so exact rules must all come first (15 Dec 2026: two hand-written * rules made it skip 567 lines). An exact
+    # rule wins over a pattern wherever it sits, so moving them up changes no answer (src/routes.py, order_redirects()).
+    rp = os.path.join(out, "_redirects")
+    with open(rp, encoding="utf-8") as fh:
+        ordered, n_dyn = ROUTES.order_redirects(fh.read())
+    with open(rp, "w", encoding="utf-8", newline="\n") as fh:
+        fh.write(ordered)
+    if n_dyn > 100:
+        print(f"FORWARDING RULES WRONG: {n_dyn} rules with * or :name in _redirects; Cloudflare drops all past 100.")
+        sys.exit(1)
     if TH.OK:
         print(f"Made {TH.write(out)} small card pictures")
     small = SH.report()  # pictures whose only copy is small, shown smaller than their space (src/sharp.py)
