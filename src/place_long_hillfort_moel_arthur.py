@@ -54,7 +54,7 @@ CITES["mar-atlas"] = src(
     "a possible votive significance suggested (Brown 2004); a hoard of Bronze Age Irish flat axes in the south part of the "
     "enclosure; Mesolithic worked flint in the vicinity; clearly intervisible with Penycloddiau; part of the Heather and "
     "Hillforts Landscape Partnership Scheme of Denbighshire County Council, 2006-2011; within Moel Famau Country Park; "
-    "stream 0.4 km outside the fort; community excavation on the slopes below from about 2013.",
+    "stream about a quarter of a mile outside the fort; community excavation on the slopes below from about 2013.",
     "Bryngaer gyfuchlin gain ar esgair uchel o greigiau Ordoficaidd ger Nannerch uwchben Dyffryn Clwyd; uchder 456 m; tua "
     "2 ha; ar y gogledd-ddwyrain llai serth ddau ragfur a ffos gryf, yr allanol yn uwch ac wedi’i godi cyn y mewnol; mynedfa "
     "wedi’i throi i mewn ar y gogledd-ddwyrain, a’r troadau’n crymu fel crafangau, â chelloedd gwarchod; llwyfannau cytiau "
@@ -63,7 +63,7 @@ CITES["mar-atlas"] = src(
     "cwmpas, a ddinistriwyd ers tro, ac awgrymwyd ystyr offrymol iddynt (Brown 2004); celc o fwyeill fflat Gwyddelig o Oes "
     "yr Efydd yn rhan ddeheuol y gaer; fflint wedi’i weithio o’r Oes Fesolithig gerllaw; i’w gweld yn glir o Benycloddiau; "
     "rhan o Gynllun Partneriaeth Tirwedd Grug a Bryngaerau Cyngor Sir Ddinbych, 2006-2011; ym Mharc Gwledig Moel Famau; "
-    "nant 0.4 km y tu allan i’r gaer; cloddio cymunedol ar y llethrau islaw o tua 2013.",
+    "nant tua chwarter milltir y tu allan i’r gaer; cloddio cymunedol ar y llethrau islaw o tua 2013.",
     url="https://hillforts.arch.ox.ac.uk/records/WA1156.html")
 
 CITES["mar-ffoulkes"] = src(
@@ -311,7 +311,7 @@ LONG["moel-arthur"] = dict(
         "## The Diggings of 1849",
         "The first man to dig at Moel Arthur was the Rev. W. Wynne Ffoulkes, in the autumn of 1849.[[cite:mar-atlas,mar-ffoulkes]] "
         "He worked for the Middletons of Ruthin Castle, and in the same weeks he dug at Moel Fenlli and at Moel y Gaer.[[cite:mar-aonb,mar-ffoulkes]] "
-        "Moel Arthur was the last of the three. By then his money was nearly spent and the weather so cold that he had to stop at "
+        "Moel Arthur was the last of the three. By then his money was spent and the weather so cold that he had to stop at "
         "the end of his fourth week.[[cite:mar-ffoulkes]]",
         "He found little. On the north-west there were one or two pieces of coarse red pottery, which he took to be Roman, "
         "veins of black soil, fragments of flint arrowheads or knives, and corroded iron.[[cite:mar-ffoulkes]] The Royal "
@@ -480,7 +480,7 @@ LONG["moel-arthur"] = dict(
         "## Cloddio 1849",
         "Y dyn cyntaf i gloddio ar Foel Arthur oedd y Parch. W. Wynne Ffoulkes, yn hydref 1849.[[cite:mar-atlas,mar-ffoulkes]] "
         "Gweithiai dros deulu Middleton o Gastell Rhuthun, ac yn yr un wythnosau cloddiodd ar Foel Fenlli ac ar Foel y "
-        "Gaer.[[cite:mar-aonb,mar-ffoulkes]] Moel Arthur oedd yr olaf o’r tair. Erbyn hynny roedd ei arian bron wedi darfod a’r "
+        "Gaer.[[cite:mar-aonb,mar-ffoulkes]] Moel Arthur oedd yr olaf o’r tair. Erbyn hynny roedd ei arian wedi darfod a’r "
         "tywydd mor oer fel y bu rhaid iddo roi’r gorau iddi ar ddiwedd ei bedwaredd wythnos.[[cite:mar-ffoulkes]]",
         "Ychydig a gafodd. Ar y gogledd-orllewin roedd darn neu ddau o grochenwaith coch bras, a gymerodd yn Rhufeinig, gwythiennau "
         "o bridd du, darnau o flaenau saethau neu gyllyll fflint, a haearn wedi rhydu.[[cite:mar-ffoulkes]] Noda’r Comisiwn "

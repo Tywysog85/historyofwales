@@ -61,7 +61,7 @@ CITES["pcl-atlas"] = src(
     "Atlas of Hillforts of Britain and Ireland, University of Oxford and University of Edinburgh",
     "Atlas of Hillforts of Britain and Ireland, Prifysgol Rhydychen a Phrifysgol Caeredin",
     "Very large and outstanding partial contour hillfort, one of the largest in Wales, on a high spur of Ordovician rocks "
-    "near Llangwyfan, dominating one of the main passes through the upland; altitude 440 m; Moel Arthur 1.8 km away; about "
+    "near Llangwyfan, dominating one of the main passes through the upland; altitude 440 m; Moel Arthur about 1.1 miles away; about "
     "794 m by 134-332 m, internal area about 21 ha; at the highest point to the north up to four banks and ditches, with a "
     "Bronze Age cairn; the fourth bank separated by a berm about 6 m wide, and the ditch outside it perhaps unfinished; to "
     "the north the ramparts largely of stone; an inner quarry ditch all round, rock-cut in places; the south gate flanked "
@@ -71,7 +71,7 @@ CITES["pcl-atlas"] = src(
     "of 1962 and 2003; CPAT ground survey 2006; cairn excavated and reinstated by CPAT 2009; Heather and Hillforts scheme "
     "2006-2011; excavation by Rachel Pope and Richard Mason from 2012.",
     "Bryngaer gyfuchlin rannol fawr iawn a nodedig, un o’r mwyaf yng Nghymru, ar esgair uchel o greigiau Ordoficaidd ger "
-    "Llangwyfan, yn tra-arglwyddiaethu ar un o’r prif fylchau drwy’r ucheldir; uchder 440 m; Moel Arthur 1.8 km i ffwrdd; tua "
+    "Llangwyfan, yn tra-arglwyddiaethu ar un o’r prif fylchau drwy’r ucheldir; uchder 440 m; Moel Arthur tua 1.1 milltir i ffwrdd; tua "
     "794 m wrth 134-332 m, arwynebedd mewnol tua 21 ha; yn y pwynt uchaf i’r gogledd hyd at bedwar clawdd a ffos, â charnedd "
     "o Oes yr Efydd; y pedwerydd clawdd wedi’i wahanu gan silff tua 6 m o led, a’r ffos y tu allan iddo’n anorffenedig efallai; "
     "i’r gogledd y rhagfuriau o gerrig yn bennaf; ffos chwarel fewnol yr holl ffordd o gwmpas, wedi’i thorri yn y graig mewn "
@@ -109,7 +109,7 @@ CITES["pcl-liverpool"] = src(
     "tua’r 4edd ganrif CC rhagfur 2.5 m o led a 1.8 m o uchder, a godwyd mewn tri chyfnod cyflym ac a gwympodd wedyn; tua’r "
     "3edd ganrif CC rhagfur 5 m o led a 1.9 m o uchder, ag wyneb newydd, cap o galch ac adeiladu drosto; llwyfan tŷ 6 m ar "
     "draws â muriau organig, drws ar y de-ddwyrain a llawr o bridd wedi’i guro, o’r 2il ganrif CC; 2012 cofnodi difrod crafu "
-    "defaid i Cadw; 2015 cap calch a llwybr metlin ag ymyl ar hyd y ffos; 2016 y ffos, wedi’i llenwi â 40 tunnell o gerrig; 2017 "
+    "defaid i Cadw; 2015 cap calch a llwybr metlin ag ymyl ar hyd y ffos; 2016 cloddio’r ffos a’i hôl-lenwi â 40 tunnell o gerrig; 2017 "
     "geoffiseg yr holl du mewn; 2018 haenau Oes yr Efydd; 2019 dim tystiolaeth o dir âr er samplu pob haen, a phrysgoedio cyll "
     "o Oes yr Efydd Ddiweddar; 2020 dyddio radiocarbon saith cyfnod; ar Digging for Britain yn 2018.",
     url="https://www.liverpool.ac.uk/archaeology-classics-and-egyptology/research/projects/penycloddiau-hillfort-excavations/")
@@ -337,7 +337,7 @@ LONG["penycloddiau"] = dict(
         "rebuilt on a grand scale, some sixteen feet wide and more than six feet high, with a new face and a capping of lime, "
         "and later built over.[[cite:pcl-liverpool]]",
         "Other details bring the walls to life. The ditch edge was joined to a kerbed walkway with a hard-metalled surface, "
-        "found in 2015, and the ditch itself had been filled in with forty tonnes of stone.[[cite:pcl-liverpool]] The national "
+        "found in 2015; in 2016 the diggers emptied the rock-cut ditch and filled it in again with forty tonnes of stone.[[cite:pcl-liverpool]] The national "
         "landscape office describes the eastern rampart at one stage as a dry-stone wall about ten feet wide, with a track "
         "running round its outside and a ditch beyond.[[cite:pcl-aonb]] The diggers of 2015 met ‘chaotic and dense layers of "
         "rocks’ at the east entrance, the mark of a wall repaired and rebuilt over a long time.[[cite:pcl-powell]] One "
@@ -485,7 +485,7 @@ LONG["penycloddiau"] = dict(
         "hailgodwyd ar raddfa fawreddog, tua un droedfedd ar bymtheg o led a dros chwe throedfedd o uchder, ag wyneb newydd a chap o "
         "galch, ac adeiladwyd drosto’n ddiweddarach.[[cite:pcl-liverpool]]",
         "Mae manylion eraill yn dod â’r muriau’n fyw. Roedd ymyl y ffos wedi’i chysylltu â llwybr ag ymyl o gerrig ac wyneb caled o "
-        "fetlin, a gafwyd yn 2015, ac roedd y ffos ei hun wedi’i llenwi â deugain tunnell o gerrig.[[cite:pcl-liverpool]] Mae swyddfa’r "
+        "fetlin, a gafwyd yn 2015; yn 2016 gwagiodd y cloddwyr y ffos yn y graig a’i llenwi eto â deugain tunnell o gerrig.[[cite:pcl-liverpool]] Mae swyddfa’r "
         "dirwedd genedlaethol yn disgrifio’r rhagfur dwyreiniol ar un cyfnod fel mur sych tua deg troedfedd o led, â llwybr yn rhedeg "
         "o gwmpas y tu allan iddo a ffos y tu hwnt.[[cite:pcl-aonb]] Cyfarfu cloddwyr 2015 â ‘haenau anhrefnus a thrwchus o gerrig’ "
         "wrth y fynedfa ddwyreiniol, ôl mur a drwsiwyd ac a ailgodwyd dros amser hir.[[cite:pcl-powell]] Amcangyfrifodd un cyfrif y "

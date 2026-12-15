@@ -60,7 +60,7 @@ CITES["mhd-atlas"] = src(
     "making a road to a mine on the summit in 1872, including swords, plaques and a shield-boss, the first two lost, the "
     "last surviving in the Powysland Museum at Welshpool; excavation found a fine bronze early La Tène bow brooch and an "
     "openwork iron disc harness mount, with items of antler, bone, stone, flint and chert; finds point to occupation in the "
-    "fourth century BC and radiocarbon dates to the sixth and fifth centuries BC; a stream 0.5 km outside the fort.",
+    "fourth century BC and radiocarbon dates to the sixth and fifth centuries BC; a stream about a third of a mile outside the fort.",
     "Bryngaer gyfuchlin gymhleth, fawr ac unig ar frigiad amlwg o Galchfaen Carbonifferaidd ym mhen gogleddol Bryniau Clwyd, "
     "uwchben gwastadedd yr arfordir a’r môr yn Nyserth; uchder 265 m; tua 450 m wrth 200 m, 10.5 ha; tua thraean wedi’i "
     "chwarelu ymaith, â chloddio achub 1954-80 (Brassil ac eraill 1982); rhagfuriau o rwbel cerrig rhwng wynebau o flociau "
@@ -69,7 +69,7 @@ CITES["mhd-atlas"] = src(
     "ffordd at fwynglawdd ar y copa yn 1872, gan gynnwys cleddyfau, platiau a both tarian, y ddau gyntaf ar goll, a’r olaf yn "
     "Amgueddfa Powysland yn y Trallwng; cafwyd yn y cloddio dlws bwa efydd cain o’r La Tène cynnar a disg haearn agored o "
     "harnais ceffyl, gydag eitemau o gorn carw, asgwrn, carreg, fflint a chert; mae’r darganfyddiadau’n dangos byw yno yn y "
-    "bedwaredd ganrif CC a’r dyddiadau radiocarbon yn y chweched a’r bumed ganrif CC; nant 0.5 km y tu allan i’r gaer.",
+    "bedwaredd ganrif CC a’r dyddiadau radiocarbon yn y chweched a’r bumed ganrif CC; nant tua thraean milltir y tu allan i’r gaer.",
     url="https://hillforts.arch.ox.ac.uk/records/WA1154.html")
 
 CITES["mhd-museum"] = src(
@@ -143,7 +143,7 @@ CITES["mhd-council"] = src(
     "Cyhoeddiadau Cymdeithas Hanes Sir y Fflint 22 (1965-6); Cylchgronau Cymru, Llyfrgell Genedlaethol Cymru",
     "The Society's yearly report on the rescue digging at Moel Hiraddug ahead of the quarry, naming the help of boys from Rydal School.",
     "Adroddiad blynyddol y Gymdeithas ar y cloddio achub ar Foel Hiraddug o flaen y chwarel, yn enwi help bechgyn o Ysgol Rydal.",
-    url="https://journals.library.wales/",
+    url="https://journals.library.wales/view/1256711/1259571/12",
 )
 
 CITES["mhd-brassil"] = src(
@@ -183,11 +183,11 @@ CITES["mhd-guilbert"] = src(
     "The North-West Gateway at Moel Hiraddug exposed by Houlder in 1954-5 fully enough to show only two postholes; the Main "
     "Inner Gateway later excavated by J. L. Davies; the similarity of its sequence, a plain stone-lined gate passage "
     "eventually supplanted by one with a pair of guard chambers behind the gate, to the entrance excavated by Gardner at "
-    "Dinorben, 'barely 10km east of Dinorben across the Vale of Clwyd'.",
+    "Dinorben, barely six miles east of Dinorben across the Vale of Clwyd.",
     "Dadorchuddiwyd Porth Gogledd-orllewinol Moel Hiraddug gan Houlder yn 1954-5 yn ddigon llawn i ddangos dau dwll postyn yn "
     "unig; cloddiwyd y Prif Borth Mewnol wedyn gan J. L. Davies; tebygrwydd ei ddilyniant, tramwyfa borth syml â cherrig yn ei "
     "leinio a ddisodlwyd gan un â phâr o gelloedd gwarchod y tu ôl i’r porth, i’r fynedfa a gloddiodd Gardner yn Ninorben, prin "
-    "10 km i’r dwyrain dros Ddyffryn Clwyd.",
+    "chwe milltir i’r dwyrain dros Ddyffryn Clwyd.",
     url="https://doi.org/10.11141/ia.48.3")
 
 CITES["mhd-clwyds"] = src(

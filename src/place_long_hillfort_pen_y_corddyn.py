@@ -219,7 +219,7 @@ LONG["pen-y-corddyn"] = dict(
         "Pen y Corddyn is among the largest hillforts in north Wales. Willoughby Gardner, who studied the hillforts of the "
         "north for many years, measured its main fort at 24 acres and the annexe beside it at 13 acres, 37 acres "
         "in all, and counted it the largest in north Wales after Penycloddiau on the Clwydian Range.[[cite:pyc-gardner26]] "
-        "It was also the first hillfort in north-east Wales where diggers set out to explore the walls and gates with the spade, between 1905 and 1909.[[cite:pyc-guilbert]] "
+        "It was also where Willoughby Gardner began his spade exploration of the walls and gates of the hillforts of north-east Wales, between 1905 and 1909.[[cite:pyc-guilbert]] "
         "Roman coins have come from the hill and from the ground at its foot, and the Romans left a shrine in the fields "
         "below.[[cite:pyc-coflein,pyc-coinage,pyc-llysawel]]",
         "## The Name and the Hill",
@@ -288,7 +288,7 @@ LONG["pen-y-corddyn"] = dict(
         "ways to entrust the digging to a single workman’.[[cite:pyc-guilbert]] Graeme Guilbert, writing on the history of "
         "hillfort digging in north Wales, notes that the work at Pen y Corddyn was a clearance of the gateways, and that "
         "Gardner went on from here to his larger excavations at Dinorben from 1912 to 1922.[[cite:pyc-guilbert]] Pen y "
-        "Corddyn was where the spade exploration of the walls and gates of the hillforts of north-east Wales began.[[cite:pyc-guilbert]]",
+        "Corddyn was where Gardner’s spade exploration of the walls and gates of the hillforts of north-east Wales began.[[cite:pyc-guilbert]]",
         "Inside the walls the diggers found few signs of houses. Trenches cut through a handful of round hollows that looked "
         "like hut sites found little, and Hughes noted how few such hollows there were for so large a camp.[[cite:pyc-hughes]] "
         "At the southern end of the fort low mounds held fragments of charcoal and burnt bone.[[cite:pyc-hughes]] The finds "
@@ -302,7 +302,7 @@ LONG["pen-y-corddyn"] = dict(
         "In his view Pen y Corddyn was a very strongly fortified refuge.[[cite:pyc-cambrians]]",
         "Gardner dated the occupation to the early centuries AD, and to the first century in particular, a judgement with "
         "which Professor A. H. Sayce agreed at the Cambrians’ meeting of 1911.[[cite:pyc-fieldclub,pyc-cambrians]] The "
-        "Association was so pleased with the work that it gave the Abergele society a grant of £10 for further digging.[[cite:pyc-cambrians]] "
+        "Association voted the Abergele society a grant of £10 for further digging.[[cite:pyc-cambrians]] "
         "When Gardner turned to Parc y Meirch in Kinmel Park, just east of Abergele, he recalled that the relics of Pen y "
         "Corddyn, though few, showed sentinels at the gateways during an early century AD.[[cite:pyc-parc]]",
         "## The Roman Coins",
@@ -333,9 +333,9 @@ LONG["pen-y-corddyn"] = dict(
         "come from those first years of the Roman wars in Wales.[[cite:pyc-coinage]]",
         "## The Pass Below the Fort",
         "The fort looks over one of the great roads of Welsh history. Between the hills of Abergele and the sea runs the pass "
-        "of Cefn Ogo, which Samuel Lewis called the narrowest pass on this part of the coast.[[cite:pyc-lewis]] The rocky "
-        "ridge of Cefn yr Ogof rises next to Pen y Corddyn, and the Field Club party climbed to the fort from the east, "
-        "behind it.[[cite:pyc-fieldclub,pyc-cambrians]]",
+        "of Cefn Ogo, which Samuel Lewis called the narrowest pass on this part of the coast.[[cite:pyc-lewis]] In 1911 the "
+        "Cambrians drove to Rhyd y Foel in the Dulas valley, beyond Cefn yr Ogo, and climbed to the fort from there; the Field "
+        "Club party climbed from the east, behind Garth Gogo.[[cite:pyc-fieldclub,pyc-cambrians]]",
         "Lewis set out the battles fought at this pass. Before the Norman Conquest, Gruffudd ap Llywelyn, king of the Cymry, "
         "met Harold on the plain near Cefn Ogo and drove him back to Rhuddlan.[[cite:pyc-lewis]] In the reign of William the "
         "Conqueror, an armed band of the Cymry held the defile against Hugh Lupus of Chester on his march to Anglesey.[[cite:pyc-lewis]] "
@@ -356,7 +356,7 @@ LONG["pen-y-corddyn"] = dict(
         "Pen y Corddyn is a fortress of the Britons built on a grand scale: two great stone walls, up to twenty-one feet thick, "
         "around a hilltop of 37 acres, with long walled passages leading to timber gates and guard chambers.[[cite:pyc-gardner26,pyc-hughes]] "
         "Its people chose a hill whose cliffs did half the work of defence, and they built where the cliffs gave out.[[cite:pyc-hughes,pyc-gardner26]] "
-        "Its walls and gates were the first in north-east Wales to be explored with the spade, by a society of Abergele people founded "
+        "Its walls and gates were the first in north-east Wales that Willoughby Gardner explored with the spade, for a society of Abergele people founded "
         "for the purpose in 1905.[[cite:pyc-parc,pyc-guilbert]] Sentinels kept the gates in the early centuries AD, Roman "
         "coins from Claudius to the fourth century reached the hill and the ground below it, and the spring at its foot "
         "became a shrine.[[cite:pyc-fieldclub,pyc-coinage,pyc-llysawel]] Above the pass where Gruffudd ap Llywelyn and Owain "
@@ -378,8 +378,8 @@ LONG["pen-y-corddyn"] = dict(
         "ac mae’n rheoli dyffryn dwfn, cul y Ddulas islaw ei chlogwyni dwyreiniol.[[cite:pyc-atlas,pyc-fieldclub]]",
         "Mae Pen y Corddyn ymhlith bryngaerau mwyaf gogledd Cymru. Mesurodd Willoughby Gardner, a astudiodd fryngaerau’r "
         "gogledd am flynyddoedd lawer, y brif gaer yn 24 erw a’r atodiad wrth ei hochr yn 13 erw, 37 erw i gyd, a’i chyfrif y fwyaf "
-        "yng ngogledd Cymru ar ôl Penycloddiau ar Fryniau Clwyd.[[cite:pyc-gardner26]] Hi hefyd oedd y fryngaer gyntaf yng "
-        "ngogledd-ddwyrain Cymru lle aeth cloddwyr ati i chwilio’r muriau a’r pyrth â’r rhaw, rhwng 1905 a 1909.[[cite:pyc-guilbert]] Daeth darnau arian Rhufeinig o’r "
+        "yng ngogledd Cymru ar ôl Penycloddiau ar Fryniau Clwyd.[[cite:pyc-gardner26]] Yma hefyd, rhwng 1905 a 1909, y dechreuodd "
+        "Willoughby Gardner chwilio muriau a phyrth bryngaerau gogledd-ddwyrain Cymru â’r rhaw.[[cite:pyc-guilbert]] Daeth darnau arian Rhufeinig o’r "
         "bryn ac o’r tir wrth ei droed, a gadawodd y Rhufeiniaid gysegrfa yn y caeau islaw.[[cite:pyc-coflein,pyc-coinage,pyc-llysawel]]",
         "## Yr Enw a’r Bryn",
         "Mae gan y gaer sawl enw yn y cofnodion. Pen y Corddyn Mawr yw hi, Pen y Gorddyn, ac yn yr hen adroddiadau Y Gorddyn "
@@ -444,7 +444,7 @@ LONG["pen-y-corddyn"] = dict(
         "yn 1910, astudiaeth o bron i bedwar ugain tudalen.[[cite:pyc-guilbert,pyc-cambrians]] Gwell oedd ganddo, ‘mewn llawer "
         "ffordd’, ymddiried y cloddio i un gweithiwr.[[cite:pyc-guilbert]] Noda Graeme Guilbert, wrth ysgrifennu hanes cloddio "
         "bryngaerau yng ngogledd Cymru, mai clirio’r pyrth oedd y gwaith ym Mhen y Corddyn, ac mai oddi yma yr aeth Gardner "
-        "ymlaen at ei gloddio mwy yn Ninorben o 1912 i 1922.[[cite:pyc-guilbert]] Ym Mhen y Corddyn y dechreuodd chwilio "
+        "ymlaen at ei gloddio mwy yn Ninorben o 1912 i 1922.[[cite:pyc-guilbert]] Ym Mhen y Corddyn y dechreuodd Gardner chwilio "
         "muriau a phyrth bryngaerau gogledd-ddwyrain Cymru â’r rhaw.[[cite:pyc-guilbert]]",
         "Y tu mewn i’r muriau cafodd y cloddwyr ychydig o olion tai. Prin oedd yr hyn a gafwyd mewn ffosydd a dorrwyd drwy "
         "ddyrnaid o bantiau crwn a edrychai fel safleoedd cytiau, a nododd Hughes mor brin oedd y pantiau hynny i wersyll mor "
@@ -458,8 +458,8 @@ LONG["pen-y-corddyn"] = dict(
         "gaer, gwylwyr o leiaf, fel y dangosai’r creiriau yn y tomenni sbwriel ger y pyrth.[[cite:pyc-fieldclub]] Yn ei farn ef "
         "roedd Pen y Corddyn yn lloches gadarn iawn.[[cite:pyc-cambrians]]",
         "Dyddiodd Gardner y meddiannu i ganrifoedd cynnar Oed Crist, ac i’r ganrif gyntaf yn arbennig, barn y cytunodd yr Athro "
-        "A. H. Sayce â hi yng nghyfarfod y Cambriaid yn 1911.[[cite:pyc-fieldclub,pyc-cambrians]] Roedd y Gymdeithas mor fodlon "
-        "ar y gwaith nes rhoi grant o £10 i gymdeithas Abergele ar gyfer rhagor o gloddio.[[cite:pyc-cambrians]] Pan drodd "
+        "A. H. Sayce â hi yng nghyfarfod y Cambriaid yn 1911.[[cite:pyc-fieldclub,pyc-cambrians]] Pleidleisiodd y Gymdeithas "
+        "grant o £10 i gymdeithas Abergele ar gyfer rhagor o gloddio.[[cite:pyc-cambrians]] Pan drodd "
         "Gardner at Barc y Meirch ym Mharc Cinmel, ychydig i’r dwyrain o Abergele, cofiodd fod creiriau Pen y Corddyn, er yn "
         "brin, yn dangos gwylwyr wrth y pyrth mewn canrif gynnar OC.[[cite:pyc-parc]]",
         "## Yr Arian Rhufeinig",
@@ -491,8 +491,8 @@ LONG["pen-y-corddyn"] = dict(
         "Mhen y Corddyn o flynyddoedd cyntaf rhyfeloedd Rhufain yng Nghymru.[[cite:pyc-coinage]]",
         "## Y Bwlch Islaw’r Gaer",
         "Mae’r gaer yn edrych dros un o ffyrdd mawr hanes Cymru. Rhwng bryniau Abergele a’r môr rhed bwlch Cefn Ogo, a "
-        "alwodd Samuel Lewis yn fwlch culaf y rhan hon o’r arfordir.[[cite:pyc-lewis]] Mae crib greigiog Cefn yr Ogof yn codi "
-        "wrth ymyl Pen y Corddyn, a dringodd cwmni’r Clwb Maes i’r gaer o’r dwyrain, y tu ôl iddi.[[cite:pyc-fieldclub,pyc-cambrians]]",
+        "alwodd Samuel Lewis yn fwlch culaf y rhan hon o’r arfordir.[[cite:pyc-lewis]] Yn 1911 gyrrodd y Cambriaid "
+        "i Ryd y Foel yn nyffryn Dulas, y tu hwnt i Gefn yr Ogo, a dringo i’r gaer oddi yno; dringodd cwmni’r Clwb Maes o’r dwyrain, y tu ôl i Garth Gogo.[[cite:pyc-fieldclub,pyc-cambrians]]",
         "Rhestrodd Lewis y brwydrau a ymladdwyd yn y bwlch hwn. Cyn y Goncwest Normanaidd, cyfarfu Gruffudd ap Llywelyn, brenin "
         "y Cymry, â Harold ar y gwastadedd ger Cefn Ogo a’i yrru’n ôl i Ruddlan.[[cite:pyc-lewis]] Yn nheyrnasiad Gwilym y "
         "Concwerwr, daliodd mintai arfog o’r Cymry y cyfyngle yn erbyn Hugh Lupus o Gaer ar ei ffordd i Fôn.[[cite:pyc-lewis]] "
@@ -514,7 +514,7 @@ LONG["pen-y-corddyn"] = dict(
         "Mae Pen y Corddyn yn gaer gan y Brythoniaid a godwyd ar raddfa fawr: dau fur cerrig mawr, hyd at un droedfedd ar hugain "
         "o drwch, o amgylch pen bryn o 37 erw, gyda thramwyfeydd hir â muriau’n arwain at byrth pren a chelloedd gwarchod.[[cite:pyc-gardner26,pyc-hughes]] "
         "Dewisodd ei phobl fryn y gwnâi ei glogwyni hanner gwaith yr amddiffyn, ac adeiladu lle darfyddai’r clogwyni.[[cite:pyc-hughes,pyc-gardner26]] "
-        "Ei muriau a’i phyrth hi oedd y cyntaf yng ngogledd-ddwyrain Cymru i’w chwilio â’r rhaw, gan gymdeithas o bobl Abergele a "
+        "Ei muriau a’i phyrth hi oedd y cyntaf yng ngogledd-ddwyrain Cymru i Willoughby Gardner eu chwilio â’r rhaw, ar ran cymdeithas o bobl Abergele a "
         "sefydlwyd i’r diben yn 1905.[[cite:pyc-parc,pyc-guilbert]] Cadwai gwylwyr y pyrth yng nghanrifoedd cynnar Oed Crist, "
         "cyrhaeddodd darnau arian Rhufeinig o Claudius hyd y bedwaredd ganrif y bryn a’r tir islaw iddo, a daeth y ffynnon wrth "
         "ei droed yn gysegrfa.[[cite:pyc-fieldclub,pyc-coinage,pyc-llysawel]] Uwchben y bwlch lle safodd Gruffudd ap Llywelyn ac "
