@@ -17,6 +17,8 @@ Ifan's one list of everything still to do or add to the site (remade 1 December 
 - Streams: castles, saints, poets' poems (about 15 a week), cantrefi, abbeys and churches (`notes/cathedrals-abbeys-todo.md`, hub /en/churches), dams (`notes/dams-reservoirs-todo.md`), the 36 hillforts (`/mnt/project-files/hillforts/list.md`), Epynt-style lost-place stories (Powys first), Dictionary people and Coflein sites (PC needs Allow), new topics, Archaeologia Cambrensis, site-review fixes, Sutton Hoo, audio off.
 - Welsh remedies section (Ifan approved 14 Dec): hub + 22 pages, 3 a night at 1:47 AM, Thu 17 to Thu 24 Dec (brief `/mnt/project-files/remedies/brief.md`, remedies thread).
 - The 11 newest university pages need In Brief and FAQ (all 33 live 9 Dec).
+- Searched pages: 15 a night from 16 Dec (Ifan, 15 Dec; queue `/mnt/project-files/searched-pages/queue.md`).
+- Home page description ("over 7,000 pages...", indexing requested 15 Dec): compare home clicks with the old one in the 21 and 28 Dec Monday search reports.
 - Mondays: Cysill and the weekly search improvements. The 15th of each month: can the old-address forwarding come out?
 
 ## Library English, in detail (Ifan 26 Nov)
