@@ -1546,3 +1546,13 @@ EXTRA["Sutton Hoo (5).JPG"] = ("Jononmac46", "CC BY-SA 3.0", _BYSA + "3.0/",
 EXTRA["Moelfre Seawatch Centre and Lifeboat Station - geograph.org.uk - 8357.jpg"] = ("Keith Williamson", "CC BY-SA 2.0", _BYSA + "2.0/",
     "The lifeboat station at Moelfre, with the statue of Coxswain Richard Evans looking out to sea",
     "Gorsaf y bad achub ym Moelfre, a cherflun y llywiwr Richard Evans yn edrych allan i’r môr")
+
+# Abbeys night 2 (14–15 Dec 2026): the two new abbey place pages (src/place_long_cathedral_<id>.py)
+EXTRA.update({
+    "Remains of Whitland Abbey - geograph.org.uk - 3709080.jpg": ("Philip Halling", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+        "What is left of Whitland Abbey, the mother of the Cistercian abbeys of Wales", "Yr hyn sy’n weddill o Abaty Hendy-gwyn, mam abatai Sistersaidd Cymru"),
+    "NLW Wynnstay Estate , Ystrad Marchell Charters 58 (seal 1) front (8633592701).jpg": ("National Library of Wales", "CC0", _CC0,
+        "The seal of Llywelyn ab Iorwerth on one of the charters of Strata Marcella, kept at the National Library of Wales", "Sêl Llywelyn ab Iorwerth ar un o siarteri Ystrad Marchell, yn y Llyfrgell Genedlaethol"),
+})
+PAGE["place-whitland-abbey.html"] = "c:Remains of Whitland Abbey - geograph.org.uk - 3709080.jpg"
+PAGE["place-strata-marcella.html"] = "c:NLW Wynnstay Estate , Ystrad Marchell Charters 58 (seal 1) front (8633592701).jpg@50% 40%"

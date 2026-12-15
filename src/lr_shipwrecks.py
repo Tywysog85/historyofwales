@@ -1,0 +1,275 @@
+"""Shipwrecks, Wreckers and Smugglers of the Welsh Coast, a ten-minute long read (story-shipwrecks-wreckers-smugglers.html,
+/en/long-reads/shipwrecks-wreckers-smugglers, /cy/erthyglau/llongddrylliadau-a-smyglwyr). Night run of new topics,
+15 December 2026.
+
+Read for this page (no Wikipedia): Diddanwch Teuluaidd (Huw Jones, 1763), pp. 130-133, Lewis Morris's ballad 'The Trial
+of the Mob' (Internet Archive full text); Dictionary of Welsh Biography, Lewis Morris (R. T. Jenkins); A. H. W. Robinson,
+'Lewis Morris, an Early Welsh Hydrographer', Journal of the Institute of Navigation, vol. XI (University of Liverpool
+copy); Phil Carradice, 'When Wales was a smugglers' haven', BBC Wales History blog, 10 March 2010; Visit Swansea Bay,
+'Tales of Piracy and Smuggling'; Royal Museums Greenwich Maritime Memorials M4348 (William Chate, Tenby) and M4984 (Royal
+Charter memorial, Llanallgo); Joseph Adshead, A Circumstantial Narrative of the Wreck of the Rothsay Castle (3rd thousand,
+1834), pp. 91-92, 126-130, 150, 171-172 and the list of persons on board; Charles Dickens, The Uncommercial Traveller,
+ch. II 'The Shipwreck' (Project Gutenberg 914). Reused site cites g32-metoffice-charter and g32-coflein-charter.
+Coflein (Cloudflare) and Welsh Newspapers Online would not open from here, so the 1741 ship's name and the 1773 Crigyll
+hangings are left out. The Royal Charter has its own event page and Moelfre's lifeboats their own long read: linked.
+House rules (EDITORIAL.md): proud; voice "I"; no feelings; never 'I stood'; miles; Cymraeg and the Cymry on the English
+side; 'north Wales' and 'south Wales' in lower case.
+"""
+_B, _W, _P = "b", "w", "p"  # same as refs.B, W, P (no import: refs imports this module)
+
+_DIDD = "https://archive.org/details/bim_eighteenth-century_diddanwch-teuluaidd-y-l_1763"
+_DWB = "https://biography.wales/article/s-MORR-LEW-1701"
+_ROB = "https://www.liverpool.ac.uk/~cmi/lewismorris/robinson.pdf"
+_BBC = "https://www.bbc.co.uk/blogs/waleshistory/2010/03/wales_smugglers_coastline_beaches.html"
+_VSB = "https://visitswanseabay.com/things-to-do/history-and-heritage/tales-of-piracy-and-smuggling"
+_CHATE = "https://memorials.rmg.co.uk/m4348/"
+_RMG = "https://memorials.rmg.co.uk/m4984/"
+_ADS = "https://archive.org/details/circumstantialna00adshiala"
+_DICK = "https://www.gutenberg.org/ebooks/914"
+
+_K = "lr-nt-wreck-"
+
+
+def _src(key, short_en, short_cy, t, by_en, by_cy, en, cy, url=None, lang="en"):
+    return _K + key, dict(short=(short_en, short_cy), t=t, by=(by_en, by_cy), note=(en, cy), url=url, lang=lang)
+
+
+CITES = dict([
+    _src("ballad", "Diddanwch Teuluaidd (1763), pp. 130–133", "Diddanwch Teuluaidd (1763), tt. 130–133",
+         "Diddanwch Teuluaidd, ‘The Trial of the Mob’, pp. 130–133",
+         "Lewis Morris, in Huw Jones’s collection, London, 1763", "Lewis Morris, yng nghasgliad Huw Jones, Llundain, 1763",
+         "Lewis Morris’s ballad in Cymraeg, ‘The Trial of the Mob: On robbing a Liverpool Brigantine, stranded at Grigyll in Anglesey; and of the Proceedings thereupon at Beaumares Assizes, 1741’, to the tune ‘Leave Land’; verse after verse ends on Crigyll, among them ‘I grogi Lladron Grigyll’ (to hang the robbers of Crigyll) and ‘Rhag mynd i Greigiau Grigyll’ (from going to the rocks of Crigyll); it calls them ‘Môr-yspeilwyr, trinwyr trais’ (sea-plunderers, dealers in violence), mocks the lawyers who played like children at the assizes, and has the robbers’ counsel scold the captain for coming with evil thoughts to the ‘harmless rocks’ of Crigyll.",
+         "Baled Lewis Morris yn Gymraeg, ‘The Trial of the Mob: On robbing a Liverpool Brigantine, stranded at Grigyll in Anglesey; and of the Proceedings thereupon at Beaumares Assizes, 1741’, ar y dôn ‘Leave Land’; diwedda pennill ar ôl pennill ar Grigyll, yn eu plith ‘I grogi Lladron Grigyll’ a ‘Rhag mynd i Greigiau Grigyll’; geilw hwy’n ‘Fôr-yspeilwyr, trinwyr trais’, gwatwara’r cyfreithwyr a chwaraeai fel plant yn y brawdlys, a rhydd i gwnsel y lladron geryddu’r capten am ddod â meddwl drwg i ‘Greigiau diddrwg Grigyll’.",
+         _DIDD),
+    _src("dwb", "Dictionary of Welsh Biography: Lewis Morris", "Y Bywgraffiadur: Lewis Morris",
+         "MORRIS, LEWIS (Llewelyn Ddu o Fôn; 1701–1765), poet and scholar",
+         "R. T. Jenkins, National Library of Wales", "R. T. Jenkins, Llyfrgell Genedlaethol Cymru",
+         "Born in 1701 in the parish of Llanfihangel Tre’r Beirdd, Anglesey; in 1729 appointed ‘searcher’ to the Customs at Beaumaris and Holyhead, an office he held till 1743; from 1737 employed to survey the Welsh ports, the work resumed in 1741; his Plans of Harbours, Bays, and Roads in St. George’s and the Bristol Channels published in 1748; in 1746 deputy steward of the Crown manors in Cardiganshire and collector of tolls at Aberdyfi; his poems printed in Diddanwch Teuluaidd, 1763; died 11 April 1765, buried at Llanbadarn Fawr.",
+         "Ganed yn 1701 ym mhlwyf Llanfihangel Tre’r Beirdd, Môn; yn 1729 penodwyd ef yn ‘searcher’ i’r Tollau ym Miwmares a Chaergybi, swydd a ddaliodd hyd 1743; o 1737 fe’i cyflogwyd i arolygu porthladdoedd Cymru, a’r gwaith yn ailddechrau yn 1741; cyhoeddwyd ei Plans of Harbours, Bays, and Roads in St. George’s and the Bristol Channels yn 1748; yn 1746 dirprwy stiward maenorau’r Goron yng Ngheredigion a chasglwr tollau yn Aberdyfi; argraffwyd ei gerddi yn Diddanwch Teuluaidd, 1763; bu farw 11 Ebrill 1765, a’i gladdu yn Llanbadarn Fawr.",
+         _DWB),
+    _src("robinson", "Robinson, ‘Lewis Morris, an Early Welsh Hydrographer’", "Robinson, ‘Lewis Morris, an Early Welsh Hydrographer’",
+         "Lewis Morris, an Early Welsh Hydrographer", "A. H. W. Robinson, Journal of the Institute of Navigation, vol. XI", "A. H. W. Robinson, Journal of the Institute of Navigation, cyf. XI",
+         "Morris was appointed a customs official at Holyhead in July 1729; he saw that the charts in use were inadequate and contributed to ‘the melancholy account of shipwrecks and losses, so frequent on the coast of Wales’; his notebook shows that on 4 July 1737 he was at Beaumaris and ‘commenced an intended survey of ye Isles of Anglesey’, and the survey proper began at Holyhead on 9 July; his general chart and his plans of harbours were published in September 1748.",
+         "Penodwyd Morris yn swyddog tollau yng Nghaergybi ym mis Gorffennaf 1729; gwelodd fod y siartiau a ddefnyddid yn annigonol ac yn cyfrannu at ‘the melancholy account of shipwrecks and losses, so frequent on the coast of Wales’; dengys ei lyfr nodiadau ei fod ar 4 Gorffennaf 1737 ym Miwmares ac wedi ‘commenced an intended survey of ye Isles of Anglesey’, a dechreuodd yr arolwg ei hun yng Nghaergybi ar 9 Gorffennaf; cyhoeddwyd ei siart cyffredinol a’i gynlluniau o’r harbyrau ym Medi 1748.",
+         _ROB),
+    _src("bbc", "Carradice, ‘When Wales was a smugglers’ haven’", "Carradice, ‘When Wales was a smugglers’ haven’",
+         "When Wales was a smugglers’ haven", "Phil Carradice, BBC Wales History blog, 10 March 2010", "Phil Carradice, blog Hanes Cymru y BBC, 10 Mawrth 2010",
+         "Customs duties on salt, brandy and tobacco; smuggling a capital offence for most of the 18th and 19th centuries; William Owen ran brandy and salt from the Isle of Man to Cardigan Bay and Llŷn, wrote his life story in gaol and was executed at Carmarthen in 1747; goods landed at low tide on Morfa Bychan sands between Criccieth and Porthmadog and stored in the caves at the north end of the beach; Brandy Cove on Gower the haunt of William Arthur’s gang until the early 1800s, with Smugglers’ Lane above; in 1733 smugglers of Sully Island broke into the warehouse of William Roberts, customs officer at Aberthaw, to take back six casks of brandy; in 1782 an armed cutter of 24 guns and nearly 40 men lay off Barry Island running goods; in 1798 the collector of customs landed on Barry Island while the smugglers were in Ireland and seized nearly 300 casks of brandy and three chests of tea.",
+         "Tollau ar halen, brandi a thybaco; smyglo’n drosedd marwolaeth am y rhan fwyaf o’r 18fed a’r 19eg ganrif; rhedai William Owen frandi a halen o Ynys Manaw i Fae Ceredigion a Llŷn, ysgrifennodd hanes ei fywyd yn y carchar a’i ddienyddio yng Nghaerfyrddin yn 1747; glanio nwyddau ar drai ar draeth Morfa Bychan rhwng Cricieth a Phorthmadog a’u cadw yn yr ogofâu ym mhen gogleddol y traeth; Brandy Cove yng Ngŵyr yn gyrchfan i griw William Arthur hyd ddechrau’r 1800au, a Smugglers’ Lane uwchben; yn 1733 torrodd smyglwyr Ynys Sili i mewn i warws William Roberts, swyddog tollau Aberddawan, i gymryd yn ôl chwe chasgen o frandi; yn 1782 gorweddai cwter arfog o 24 gwn a bron 40 o ddynion ger Ynys y Barri yn rhedeg nwyddau; yn 1798 glaniodd y casglwr tollau ar Ynys y Barri tra oedd y smyglwyr yn Iwerddon a chipio bron 300 casgen o frandi a thair cist o de.",
+         _BBC),
+    _src("gower", "Visit Swansea Bay: Tales of Piracy and Smuggling", "Visit Swansea Bay: Straeon Môr-ladrad a Smyglo",
+         "Tales of Piracy and Smuggling", "Visit Swansea Bay (City and County of Swansea)", "Visit Swansea Bay (Dinas a Sir Abertawe)",
+         "In the 18th and 19th centuries Gower was a smugglers’ hotbed; Culver Hole near Port Eynon is believed built in the 13th or 14th century as a dovecote, and legend makes it John Lucas’s storehouse, with a tunnel to the Salthouse, where modern archaeology has found little evidence of hidden cellars and passages; William Hawkin Arthur, one of the most daring smugglers of the 18th century, worked from Pwll Du, where more illegal goods were landed than anywhere else in the Bristol Channel, and Brandy Cove; in 1804 smugglers at Oxwich asked two men on the beach the way to Highway Farm, and the two were customs officers; a raid on Highway found 420 casks of spirits in hidden cellars and broke up the gang; the Helvetia was wrecked at Rhossili in 1887.",
+         "Yn y 18fed a’r 19eg ganrif roedd Gŵyr yn ferw o smyglwyr; credir i Culver Hole ger Porth Einon gael ei godi yn y 13eg neu’r 14eg ganrif yn golomendy, a gwna’r chwedl ef yn storfa i John Lucas, gyda thwnnel i’r Tŷ Halen, lle na chafodd archaeoleg ddiweddar fawr o dystiolaeth o selerydd a thwneli cudd; gweithiai William Hawkin Arthur, un o smyglwyr mwyaf beiddgar y 18fed ganrif, o Bwll Du, lle glaniwyd mwy o nwyddau anghyfreithlon nag yn unman arall ym Môr Hafren, ac o Brandy Cove; yn 1804 gofynnodd smyglwyr yn Oxwich i ddau ddyn ar y traeth y ffordd i fferm Highway, a swyddogion tollau oedd y ddau; cafwyd 420 casgen o wirod mewn selerydd cudd yn Highway, a chwalwyd y criw; drylliwyd yr Helvetia yn Rhosili yn 1887.",
+         _VSB),
+    _src("chate", "Maritime Memorials M4348", "Cofebion Morwrol M4348",
+         "Gravestone of William Chate of the Preventive Service, St Mary’s Church, Tenby", "Royal Museums Greenwich, Maritime Memorials", "Amgueddfeydd Brenhinol Greenwich, Cofebion Morwrol",
+         "‘Sacred to the memory of William Chate of the Preventive Service, who departed this life April 13, 1835 Age 49 “His end was peace”’, in the churchyard of St Mary’s, Tenby.",
+         "‘Sacred to the memory of William Chate of the Preventive Service, who departed this life April 13, 1835 Age 49 “His end was peace”’, ym mynwent eglwys y Santes Fair, Dinbych-y-pysgod.",
+         _CHATE),
+    _src("adshead", "Adshead, Wreck of the Rothsay Castle (1834)", "Adshead, Wreck of the Rothsay Castle (1834)",
+         "A Circumstantial Narrative of the Wreck of the Rothsay Castle Steam Packet, on her passage from Liverpool to Beaumaris, August 17, 1831",
+         "Joseph Adshead, 3rd thousand, 1834 (in my own words)", "Joseph Adshead, trydedd fil, 1834 (yn fy ngeiriau fy hun)",
+         "The packet left Liverpool for Beaumaris on 17 August 1831 and broke up on the Dutchman’s Bank in the night; a little before five in the morning a pilot at Penmon Point saw men clinging to the mast, and three pilots launched their boat to the wreck, hardly two miles off; Lloyd’s agent at Beaumaris listed the boats: a Beaumaris boat saved nine from the raft, the Penmon pilot boat six (William Roberts, Owen Roberts, Owen Williams), Beaumaris boats three and one, and the yacht Campeadora’s boat two; twenty-three were saved; eleven coffins lay in the Shire Hall at Beaumaris; the dead were buried in Beaumaris churchyard, at Penmon, Llanfaes, Conwy, Llandudno and elsewhere; at Bangor two new graves were dressed with laurel leaves, flowers and herbs ‘in the Welsh fashion’; a rumour that the Penmon people had hidden bodies to plunder them was traced to nothing, and in Bangor and Beaumaris the conduct of the people was found ‘marked with the strongest stamp of propriety’; Adshead reckoned about 150 on board, of whom 127 perished.",
+         "Gadawodd y paced Lerpwl am Fiwmares ar 17 Awst 1831 a thorrodd yn ddarnau ar Fanc yr Iseldirwr yn y nos; ychydig cyn pump y bore gwelodd peilot ar Drwyn Penmon ddynion yn glynu wrth yr hwylbren, a lansiodd tri pheilot eu cwch at y llongddrylliad, prin ddwy filltir i ffwrdd; rhestrodd asiant Lloyd’s ym Miwmares y cychod: achubodd cwch o Fiwmares naw oddi ar y rafft, cwch peilotiaid Penmon chwech (William Roberts, Owen Roberts, Owen Williams), cychod Biwmares dri ac un, a chwch yr iot Campeadora ddau; achubwyd tri ar hugain; gorweddai un arch ar ddeg yn Neuadd y Sir ym Miwmares; claddwyd y meirw ym mynwent Biwmares, ym Mhenmon, Llan-faes, Conwy, Llandudno a mannau eraill; ym Mangor addurnwyd dau fedd newydd â dail llawryf, blodau a pherlysiau ‘in the Welsh fashion’; olrheiniwyd si fod pobl Penmon wedi cuddio cyrff i’w hysbeilio i ddim, ac ym Mangor a Biwmares cafwyd ymddygiad y bobl ‘marked with the strongest stamp of propriety’; cyfrifai Adshead tua 150 ar fwrdd, a 127 ohonynt wedi trengi.",
+         _ADS),
+    _src("dickens", "Dickens, The Uncommercial Traveller, ch. II", "Dickens, The Uncommercial Traveller, pen. II",
+         "The Uncommercial Traveller, chapter II, ‘The Shipwreck’", "Charles Dickens, 1860 (Project Gutenberg)", "Charles Dickens, 1860 (Project Gutenberg)",
+         "Dickens came in the Christmas season, two months after the wreck; a man blown out of bed at daybreak saw the broken ship from a ladder and gave the alarm, and the quarrymen and fishermen came running with their clergyman; the church was given up to the dead and forty-four lay there at one time; the rector examined clothing, hair and marks from linen, numbered each body in a register and on coffin and grave, buried the unknown in graves of four and the known singly, and read the service again when relatives had a body moved; the ladies of his house, his wife and two sisters-in-law, helped the bereaved; at that time 145 bodies lay in the churchyard; his brother, rector of two neighbouring parishes, had buried thirty-four in his own churchyard; the rector had written 1,075 letters to relatives and friends of the lost; the office of the Chief Rabbi thanked him for having Jewish passengers buried in their own ground and by their own rites.",
+         "Daeth Dickens adeg y Nadolig, ddeufis wedi’r llongddrylliad; gwelodd dyn a chwythwyd o’i wely ar doriad gwawr y llong ddrylliedig o ben ysgol a chodi’r larwm, a daeth y chwarelwyr a’r pysgotwyr yn rhedeg gyda’u clerigwr; rhoddwyd yr eglwys i’r meirw a gorweddai pedwar a deugain yno ar un adeg; archwiliodd y rheithor ddillad, gwallt a nodau ar liain, rhifodd bob corff mewn cofrestr ac ar arch a bedd, claddodd y rhai anhysbys mewn beddau o bedwar a’r rhai a adwaenid ar wahân, a darllen y gwasanaeth eto pan symudai perthnasau gorff; helpodd merched ei dŷ, ei wraig a’i ddwy chwaer-yng-nghyfraith, y galarwyr; ar y pryd gorweddai 145 o gyrff yn y fynwent; claddasai ei frawd, rheithor dau blwyf cyfagos, bedwar ar ddeg ar hugain yn ei fynwent ei hun; ysgrifenasai’r rheithor 1,075 o lythyrau at berthnasau a chyfeillion y colledig; diolchodd swyddfa’r Prif Rabi iddo am gladdu teithwyr Iddewig yn eu tir eu hunain ac yn ôl eu defodau.",
+         _DICK),
+    _src("memorial", "Maritime Memorials M4984", "Cofebion Morwrol M4984",
+         "Royal Charter memorial, St Gallgo’s Church, Llanallgo", "Royal Museums Greenwich, Maritime Memorials", "Amgueddfeydd Brenhinol Greenwich, Cofebion Morwrol",
+         "Raised by public subscription to those who perished in the wreck of the Royal Charter off Moelfre on Wednesday 26 October 1859; she sailed from Melbourne on 16 August 1859 for Liverpool; 140 of the sufferers lie in Llanallgo churchyard and 45 in the churchyard of Penrhos Lligwy, ‘all of whom were buried by the pious and charitable incumbent the Rev. Stephen Roose Hughes and his brother the Rev. Hugh Robert Hughes’; others lie near the churches of Llaneugrad, Llanwenllwyfo, Pentraeth, Llanddona, Amlwch and more.",
+         "Codwyd drwy danysgrifiad cyhoeddus i’r rhai a fu farw yn llongddrylliad y Royal Charter ger Moelfre ddydd Mercher 26 Hydref 1859; hwyliodd o Melbourne ar 16 Awst 1859 am Lerpwl; gorwedd 140 o’r dioddefwyr ym mynwent Llanallgo a 45 ym mynwent Penrhos Lligwy, ‘all of whom were buried by the pious and charitable incumbent the Rev. Stephen Roose Hughes and his brother the Rev. Hugh Robert Hughes’; gorwedd eraill ger eglwysi Llaneugrad, Llanwenllwyfo, Pentraeth, Llanddona, Amlwch a rhagor.",
+         _RMG),
+])
+
+TITLE = "Shipwrecks, Wreckers and Smugglers of the Welsh Coast"
+TITLE_CY = "Llongddrylliadau, Ysbeilwyr a Smyglwyr Arfordir Cymru"
+
+_MET = "[[cite:g32-metoffice-charter]]"
+_COF = "[[cite:g32-coflein-charter]]"
+
+
+def c(*k):
+    return "[[cite:" + ",".join(_K + x for x in k) + "]]"
+
+
+P_EN = [
+    "Wales is a country of long coasts, and every cove of them has a story. Ships came to grief on the sandbanks of Anglesey, the reefs of Gower and the long beaches of Cardigan Bay, and the people of the shore met them: sometimes to plunder, far more often to save, and always, in the end, to bury the drowned. In the same coves, on dark nights, the smugglers ran in their brandy, salt and tea, and the customs men waited for them.",
+    "This is that coast in date order, cove by cove, from a ballad about the robbers of Crigyll in 1741 to the Royal Charter storm of 1859. Through all of it runs one thread: how the Cymry (the Welsh) of the shore, quarrymen, fishermen, pilots and parsons, took the sea’s dead into their own churchyards and gave them names.",
+    "|| The coast | Anglesey, Gower, Cardigan Bay, Llŷn and the Vale of Glamorgan",
+    "|| Wreckers | The robbers of Crigyll rocks, put into a Cymraeg (Welsh) ballad by Lewis Morris after the Beaumaris assizes of 1741",
+    "|| Smugglers | Brandy, salt and tea, from the Isle of Man to Llŷn and from Ireland to Gower, through the 18th century",
+    "|| Great wrecks | The Rothsay Castle, 17–18 August 1831; the Royal Charter, 25–26 October 1859",
+    "|| The dead | Buried in Beaumaris, Penmon, Llanallgo and Penrhos Lligwy, and numbered so that families could find them",
+    "|| How we know | Recorded: Lewis Morris’s ballad of 1763, Adshead’s narrative of 1834, Dickens’s report of 1860 and the gravestones themselves",
+    "## A Coast of Rocks and Tides",
+    "The man who first measured this coast properly was a customs officer. Lewis Morris of Anglesey, Llewelyn Ddu o Fôn, poet and scholar, was appointed ‘searcher’ to the Customs at Beaumaris and Holyhead in 1729, and held the post until 1743." + c("dwb") + " His work was to board ships, search their holds and find the goods that had not paid duty. It put him face to face with the sea trade of north Wales, and with its losses.",
+    "Morris saw that the charts the sailors carried were poor, little better than guesses, and that they added to what he called ‘the melancholy account of shipwrecks and losses, so frequent on the coast of Wales’." + c("robinson") + " On 4 July 1737 he was at Beaumaris, where he ‘commenced an intended survey of ye Isles of Anglesey’, and five days later the work began in earnest at Holyhead." + c("robinson") + " The result, his general chart and his Plans of Harbours, Bays, and Roads in St. George’s and the Bristol Channels, came out in September 1748, and sailors on the Welsh coast steered by them for years to come." + c("robinson", "dwb"),
+    "-> person-lewis-morris.html | Lewis Morris",
+    "## The Robbers of Crigyll, 1741",
+    "On the west coast of Anglesey the little river Crigyll reaches the sea by Rhosneigr, between low rocks. The men who stripped the ships stranded there in the eighteenth century are remembered by the name Lewis Morris gave them in his ballad: Lladron Grigyll, the robbers of Crigyll." + c("ballad") + "",
+    "In 1741 a brigantine out of Liverpool was driven ashore at Crigyll and robbed, and the men accused were brought before the assizes at Beaumaris. The robbers went free. Lewis Morris, the customs searcher, answered it with a ballad in Cymraeg, ‘The Trial of the Mob: On robbing a Liverpool Brigantine, stranded at Grigyll in Anglesey; and of the Proceedings thereupon at Beaumares Assizes, 1741’, to be sung to the tune ‘Leave Land’." + c("ballad"),
+    "Its verses end again and again on Crigyll. Morris calls the robbers ‘Môr-yspeilwyr, trinwyr trais’, sea-plunderers and dealers in violence, and prays that God will keep every honest heart ‘rhag mynd i Greigiau Grigyll’, from going to the rocks of Crigyll. He mocks the lawyers who played like children at the assizes, and has the robbers’ counsel scold the ship’s captain for coming with evil thoughts to the ‘harmless rocks’ of Crigyll. Again and again comes the cry of honest Anglesey: ‘I grogi Lladron Grigyll’, to hang the robbers of Crigyll." + c("ballad"),
+    "The ballad was printed in 1763 in Diddanwch Teuluaidd, the collection of Huw Jones of Llangwm that also carried the poems of Goronwy Owen." + c("ballad", "dwb") + " It is worth remembering who wrote it. The loudest voice against the wreckers of Anglesey was an Anglesey man and a customs officer, writing in his own language.",
+    "## Brandy, Salt and Tea",
+    "The smugglers were a different trade from the wreckers, and a far bigger one. Through the eighteenth century duties lay on salt, which every household needed, and on brandy and tobacco. Smuggling was a hanging matter for most of the eighteenth and nineteenth centuries, and still the goods came in." + c("bbc"),
+    "William Owen ran brandy and salt from his base on the Isle of Man to landing places all along Cardigan Bay and Llŷn. He wrote the story of his own life in Carmarthen gaol, in the year he was hanged there, 1747." + c("bbc"),
+    "On Morfa Bychan sands, between Criccieth and Porthmadog, the boats were unloaded at low tide and the casks of brandy and bags of salt were carried into the caves at the north end of the beach, to wait there for the carriers who took them inland. Those caves can still be entered when the tide is out." + c("bbc"),
+    "-> town-criccieth.html | Criccieth",
+    "## Gower: Culver Hole and the Highway Farms",
+    "In the eighteenth and nineteenth centuries Gower, quiet as it looks, was a hotbed of the trade." + c("gower") + " At Port Eynon, built into the cliff, is Culver Hole, built in the thirteenth or fourteenth century as a dovecote, ‘culver’ being an old word for a pigeon. Gower tradition makes it the storehouse of John Lucas, who used the ruined Salthouse on the shore below as his base, with a tunnel between the two. Modern archaeology at the Salthouse has found little sign of the hidden cellars and passages of the story, but the name of Lucas still belongs to the place." + c("gower"),
+    "-> town-port-eynon.html | Port Eynon",
+    "The real master of the Gower trade was William Hawkin Arthur, one of the boldest smugglers of the eighteenth century. He worked from Pwll Du, where more contraband was landed than anywhere else on the Bristol Channel, and from the next bay along, still called Brandy Cove, with Smugglers’ Lane on the cliff above. His gang worked the Gower coast until the early 1800s." + c("gower", "bbc"),
+    "The end came by a slip of the tongue. In 1804 a party of smugglers landing at Oxwich asked two men on the beach the way to Highway Farm. The two were customs officers. When the officers raided Highway they found 420 casks of spirits in cellars hidden under the farm, and the gang was broken." + c("gower"),
+    "## The Customs Men",
+    "Along the Severn shore of Glamorgan the trade was just as bold. In 1733 the smugglers who used Sully Island broke into the warehouse of William Roberts, the customs officer at Aberthaw, to take back six casks of brandy he had seized from them. In 1782 the excise men reported a cutter of 24 guns and nearly 40 men lying openly off Barry Island, running goods ashore." + c("bbc"),
+    "The customs held their ground. In 1798 the collector of customs led his officers across to Barry Island while the smugglers were away in Ireland, and seized nearly 300 casks of brandy and three chests of tea. That raid ended Barry Island as a smugglers’ base." + c("bbc"),
+    "-> town-barry.html | Barry",
+    "The men of the Preventive Service lie in the churchyards of the coast towns they guarded. In the churchyard of St Mary’s at Tenby a stone reads: ‘Sacred to the memory of William Chate of the Preventive Service, who departed this life April 13, 1835 Age 49. “His end was peace.”’" + c("chate") + " Lewis Morris himself, after he left Anglesey, became collector of tolls at Aberdyfi in 1746." + c("dwb"),
+    "-> town-tenby.html | Tenby",
+    "## The Rothsay Castle, 1831",
+    "The age of steam brought a new kind of wreck: packet boats full of passengers. On 17 August 1831 the paddle steamer Rothsay Castle left Liverpool for Beaumaris with about 150 people on board. Through a night of rising wind she laboured along the coast, and in the dark she struck the Dutchman’s Bank, the great sandbank off Puffin Island at the mouth of the Menai Strait, and broke up." + c("adshead"),
+    "A little before five in the morning, one of the pilots stationed at Penmon Point saw what looked like a vessel drifting over the bank. Through his glass he saw it was a wreck, with men clinging to the mast. Two more pilots joined him, they launched their boat at once, and reached the wreck, hardly two miles off; the mast with its men had come down only minutes after the pilot first saw it. They pulled a survivor named Duckworth from the water when he had been under the breaking sea so long that one of the pilots said he had never seen a man live so long under water." + c("adshead"),
+    "Lloyd’s agent at Beaumaris listed the boats that saved lives that morning. A Beaumaris boat took nine people off a raft. The Penmon pilot boat, crewed by William Roberts, Owen Roberts and Owen Williams, saved six. Two more Beaumaris boats saved three and one, and a yacht’s boat two. In all twenty-three were saved, and about 127 were lost." + c("adshead"),
+    "-> place-penmon.html | Penmon",
+    "Eleven coffins lay together on the floor of the Shire Hall at Beaumaris, and the dead were buried in Beaumaris churchyard, at Penmon, at Llanfaes, at Conwy, at Llandudno and along the coast where the sea gave them up. At Bangor two new graves were dressed with laurel leaves, flowers and herbs ‘in the Welsh fashion’. A rumour went round that the Penmon people had hidden bodies to rob them later. Joseph Adshead, who wrote the history of the wreck, followed it up and found nothing in it: in Bangor and Beaumaris alike, he wrote, the conduct of the people had been ‘marked with the strongest stamp of propriety’." + c("adshead"),
+    "-> town-beaumaris.html | Beaumaris",
+    "## The Royal Charter Storm, 1859",
+    "On the night of 25 to 26 October 1859 the worst storm to strike the Irish Sea in the nineteenth century swept over Wales, with winds well over 100 miles an hour. It took about 800 lives and 133 ships around the coasts of Britain." + _MET + " The greatest single loss was on the east coast of Anglesey.",
+    "The steam clipper Royal Charter had sailed from Melbourne for Liverpool on 16 August carrying gold from Australia." + c("memorial", "dickens") + " Off Anglesey her anchor cables parted and she was driven onto the rocks by Moelfre, where she broke in two. The Maltese seaman Joseph Rogers swam ashore through the surf with a line, and while the people of Moelfre made a human chain into the sea, 41 people were brought ashore before the line parted." + _COF + " About 459 were lost, the highest toll of any wreck on the Welsh coast." + _MET,
+    "-> event-the-royal-charter-storm.html | The Royal Charter Storm",
+    "-> town-moelfre.html | Moelfre",
+    "## Llanallgo: The Rector Who Gave the Drowned Their Names",
+    "The incumbent of Llanallgo, the parish above the wreck, was the Reverend Stephen Roose Hughes." + c("memorial") + " Charles Dickens came to Anglesey in the Christmas season, two months after the wreck, to see the place and to meet him, and wrote of it in The Uncommercial Traveller." + c("dickens"),
+    "Dickens heard the story from the rector himself. A man on the hill above the sea, blown out of bed at daybreak by the wind tearing at his roof, had climbed a ladder with a neighbour to save his house, and from the ladder had seen the broken ship below. The two ran down and gave the alarm, and ‘the scattered quarrymen and fishermen inhabiting that part of Wales had come running to the dismal sight—their clergyman among them’." + c("dickens"),
+    "The little church of Llanallgo was given up to the dead, and its congregation moved to the schoolroom. Forty-four drowned men and women lay in it at one time. Hughes went among them alone for hours, cutting off buttons, locks of hair and marks from linen, anything that might name them, and comparing them with the letters that came to him from families describing the ones they had lost. His wife and his two sisters-in-law went in among the bodies with each new mourner who came. He numbered every body in a register, and put the same number on the coffin and on the grave." + c("dickens"),
+    "Those no one knew he buried four to a grave; those who were named he buried singly. When a family came from far away, read his register and found their own, he had the body raised and buried again in a grave of its own, and read the funeral service a second time. Neighbours handy with tools made coffins all day, Sundays too. When the office of the Chief Rabbi wrote, it was to thank him for having the Jewish passengers buried in their own ground and by their own rites. By the time Dickens came, Hughes had written 1,075 letters to the families of the lost." + c("dickens"),
+    "His brother, the Reverend Hugh Robert Hughes, clergyman of two neighbouring parishes, did the same for the dead he buried in his own churchyard; he had buried thirty-four when Dickens came." + c("dickens") + " The memorial raised by public subscription in Llanallgo churchyard gives the final count: 140 of the dead lie at Llanallgo and 45 at Penrhos Lligwy, ‘all of whom were buried by the pious and charitable incumbent the Rev. Stephen Roose Hughes and his brother the Rev. Hugh Robert Hughes’. Others lie by the churches of Llaneugrad, Llanwenllwyfo, Pentraeth, Llanddona and Amlwch." + c("memorial"),
+    "## How the Coast Buried Its Dead",
+    "Put the stories side by side and the pattern is plain. In 1741 one wreck on Anglesey was plundered and the island’s own poet put the robbers to shame in its own language. In 1831 the pilots of Penmon and the boatmen of Beaumaris rowed out at dawn, the dead were laid out in the Shire Hall at Beaumaris, and at Bangor their graves were dressed in the Welsh way with laurel and flowers. In 1859 the quarrymen and fishermen of Moelfre went into the surf on a rope, and their rector made sure that not one of the drowned went into the ground without a number and a record that might one day give back a name.",
+    "The robbers of Crigyll are remembered because they were the exception. The rule of the Welsh coast was the rule of Penmon, Beaumaris and Llanallgo, where strangers from Liverpool, London, Australia and every part of the world were laid in Welsh churchyards with the same service as the parish’s own.",
+    "## The Sea Still Remembers",
+    "The Royal Charter changed more than Anglesey. Robert FitzRoy of the Meteorological Office showed that the storm could have been foreseen, and on 5 February 1861 he sent out the first storm warning, the beginning of the shipping forecast." + _MET + " Today the lifeboat crews of Moelfre, Beaumaris and the Anglesey coast carry on the work of the Penmon pilots, and their rescues have a long read of their own.",
+    "-> story-anglesey-lifeboats-nafsiporos.html | The Lifeboats of Anglesey and the Nafsiporos",
+    "-> story-lifeboat-rescues.html | The Lifeboat Crews of Wales",
+    "Older still is the story of the Ann Francis, coming home from Spain with a fortune in silver, which was driven ashore on Margam Sands in a storm on the evening of 28 December 1583.[[cite:lr-af-art]]",
+    "-> story-ann-francis.html | The Ann Francis",
+    "From Crigyll to Moelfre, then, the Welsh coast kept two sets of records. One was kept by the customs men, in seizures of brandy, salt and tea. The other was kept by the parish priests and the pilots, in registers of the drowned and lists of the saved. Lewis Morris charted the rocks so that fewer ships would strike them; the men of Penmon rowed out when they did; and Stephen Roose Hughes made sure that the drowned of Llanallgo were each given back to their families. The gravestones of strangers in the churchyards of Anglesey and the Menai shore stand today as the record of that care.",
+    "## Further Reading",
+    "Lewis Morris’s ballad of the robbers of Crigyll is in Diddanwch Teuluaidd (1763), free on the Internet Archive, and his life is in the Dictionary of Welsh Biography. Joseph Adshead’s Circumstantial Narrative of the Wreck of the Rothsay Castle (1834) names the boatmen of Penmon and Beaumaris. Charles Dickens’s chapter ‘The Shipwreck’ in The Uncommercial Traveller tells of Llanallgo in full. The Met Office archive tells the story of the Royal Charter gale and the first storm warnings, and the Royal Museums Greenwich Maritime Memorials record the stones of Llanallgo and Tenby.",
+]
+
+P_CY = [
+    "Gwlad o arfordiroedd hirion yw Cymru, ac mae stori ym mhob cilfach ohonynt. Drylliwyd llongau ar fanciau tywod Môn, ar riffiau Gŵyr ac ar draethau hirion Bae Ceredigion, a daeth pobl y glannau i’w cyfarfod: weithiau i ysbeilio, yn amlach o lawer i achub, a phob amser, yn y diwedd, i gladdu’r boddedigion. Yn yr un cilfachau, ar nosweithiau tywyll, rhedai’r smyglwyr eu brandi, eu halen a’u te i’r lan, a’r swyddogion tollau yn disgwyl amdanynt.",
+    "Dyma’r arfordir hwnnw mewn trefn amser, o gilfach i gilfach, o faled am ladron Crigyll yn 1741 hyd at storm y Royal Charter yn 1859. Drwy’r cyfan rhed un edau: sut y cymerodd Cymry’r glannau, chwarelwyr, pysgotwyr, peilotiaid a phersoniaid, feirw’r môr i’w mynwentydd eu hunain a rhoi enwau iddynt.",
+    "|| Yr arfordir | Môn, Gŵyr, Bae Ceredigion, Llŷn a Bro Morgannwg",
+    "|| Ysbeilwyr | Lladron Creigiau Crigyll, a roddwyd mewn baled Gymraeg gan Lewis Morris wedi brawdlys Biwmares 1741",
+    "|| Smyglwyr | Brandi, halen a the, o Ynys Manaw i Lŷn ac o Iwerddon i Ŵyr, drwy’r 18fed ganrif",
+    "|| Llongddrylliadau mawr | Y Rothsay Castle, 17–18 Awst 1831; y Royal Charter, 25–26 Hydref 1859",
+    "|| Y meirw | Wedi’u claddu ym Miwmares, Penmon, Llanallgo a Phenrhos Lligwy, a’u rhifo fel y gallai teuluoedd ddod o hyd iddynt",
+    "|| Sut y gwyddom | Cofnodwyd: baled Lewis Morris (1763), hanes Adshead (1834), adroddiad Dickens (1860) a’r cerrig beddau eu hunain",
+    "## Arfordir o Greigiau a Llanwau",
+    "Swyddog tollau oedd y dyn cyntaf i fesur yr arfordir hwn yn iawn. Penodwyd Lewis Morris o Fôn, Llewelyn Ddu o Fôn, bardd ac ysgolhaig, yn ‘searcher’ i’r Tollau ym Miwmares a Chaergybi yn 1729, a daliodd y swydd hyd 1743." + c("dwb") + " Ei waith oedd mynd ar fwrdd llongau, chwilio’u howldiau a chanfod y nwyddau na thalwyd toll arnynt. Daeth wyneb yn wyneb â masnach fôr gogledd Cymru, a’i cholledion.",
+    "Gwelodd Morris fod y siartiau a gariai’r morwyr yn wael, fawr gwell na dyfalu, a’u bod yn ychwanegu at yr hyn a alwodd yn ‘the melancholy account of shipwrecks and losses, so frequent on the coast of Wales’." + c("robinson") + " Ar 4 Gorffennaf 1737 roedd ym Miwmares, lle ‘commenced an intended survey of ye Isles of Anglesey’, a phum diwrnod yn ddiweddarach dechreuodd y gwaith o ddifrif yng Nghaergybi." + c("robinson") + " Daeth y ffrwyth, ei siart cyffredinol a’i Plans of Harbours, Bays, and Roads in St. George’s and the Bristol Channels, allan ym Medi 1748, a llywiodd morwyr arfordir Cymru wrthynt am flynyddoedd wedyn." + c("robinson", "dwb"),
+    "-> person-lewis-morris.html | Lewis Morris",
+    "## Lladron Crigyll, 1741",
+    "Ar arfordir gorllewinol Môn mae afon fechan Crigyll yn cyrraedd y môr ger Rhosneigr, rhwng creigiau isel. Cofir y dynion a ysbeiliai’r llongau a âi’n sownd yno yn y ddeunawfed ganrif wrth yr enw a roddodd Lewis Morris iddynt yn ei faled: Lladron Grigyll." + c("ballad") + "",
+    "Yn 1741 gyrrwyd brigantîn o Lerpwl i’r lan yng Nghrigyll a’i hysbeilio, a dygwyd y dynion a gyhuddwyd gerbron y brawdlys ym Miwmares. Aethant yn rhydd. Atebodd Lewis Morris, y chwiliwr tollau, â baled Gymraeg, ‘The Trial of the Mob: On robbing a Liverpool Brigantine, stranded at Grigyll in Anglesey; and of the Proceedings thereupon at Beaumares Assizes, 1741’, i’w chanu ar y dôn ‘Leave Land’." + c("ballad"),
+    "Diwedda ei phenillion dro ar ôl tro ar Grigyll. Geilw Morris y lladron yn ‘Fôr-yspeilwyr, trinwyr trais’, a gweddïa ar i Dduw gadw pob calon onest ‘rhag mynd i Greigiau Grigyll’. Gwatwara’r cyfreithwyr a chwaraeai fel plant yn y brawdlys, a rhydd i gwnsel y lladron geryddu capten y llong am ddod â meddwl drwg i ‘Greigiau diddrwg Grigyll’. Daw cri Môn onest dro ar ôl tro: ‘I grogi Lladron Grigyll’." + c("ballad"),
+    "Argraffwyd y faled yn 1763 yn Diddanwch Teuluaidd, casgliad Huw Jones o Langwm a gariai hefyd gerddi Goronwy Owen." + c("ballad", "dwb") + " Mae’n werth cofio pwy a’i hysgrifennodd. Y llais cryfaf yn erbyn ysbeilwyr Môn oedd gŵr o Fôn a swyddog tollau, yn ysgrifennu yn ei iaith ei hun.",
+    "## Brandi, Halen a The",
+    "Masnach wahanol i’r ysbeilwyr oedd eiddo’r smyglwyr, ac un fwy o lawer. Drwy’r ddeunawfed ganrif gorweddai tollau ar halen, angen pob aelwyd, ac ar frandi a thybaco. Roedd smyglo’n fater crogi am y rhan fwyaf o’r ddeunawfed a’r bedwaredd ganrif ar bymtheg, ac eto i gyd dôi’r nwyddau i mewn." + c("bbc"),
+    "Rhedai William Owen frandi a halen o’i ganolfan ar Ynys Manaw i fannau glanio ar hyd Bae Ceredigion a Llŷn. Ysgrifennodd hanes ei fywyd ei hun yng ngharchar Caerfyrddin, yn y flwyddyn y crogwyd ef yno, 1747." + c("bbc"),
+    "Ar draeth Morfa Bychan, rhwng Cricieth a Phorthmadog, dadlwythid y cychod ar drai a chludid y casgenni brandi a’r sachau halen i’r ogofâu ym mhen gogleddol y traeth, i aros yno am y cludwyr a’u dygai i’r tir. Gellir mynd i mewn i’r ogofâu hynny o hyd pan fo’r llanw allan." + c("bbc"),
+    "-> town-criccieth.html | Cricieth",
+    "## Gŵyr: Culver Hole a Ffermydd Highway",
+    "Yn y ddeunawfed a’r bedwaredd ganrif ar bymtheg roedd Gŵyr, mor dawel ag yr edrych, yn ferw o’r fasnach." + c("gower") + " Ym Mhorth Einon, wedi’i godi yn y clogwyn, mae Culver Hole, a godwyd yn y drydedd neu’r bedwaredd ganrif ar ddeg yn golomendy, gan mai hen air am golomen yw ‘culver’. Gwna traddodiad Gŵyr ef yn stordy John Lucas, a ddefnyddiai’r Tŷ Halen adfeiliedig ar y lan islaw yn ganolfan, gyda thwnnel rhwng y ddau. Ychydig o arwydd o selerydd a thwneli cudd y stori a gafodd archaeoleg ddiweddar yn y Tŷ Halen, ond mae enw Lucas yn perthyn i’r lle o hyd." + c("gower"),
+    "-> town-port-eynon.html | Porth Einon",
+    "Gwir feistr masnach Gŵyr oedd William Hawkin Arthur, un o smyglwyr mwyaf beiddgar y ddeunawfed ganrif. Gweithiai o Bwll Du, lle glaniwyd mwy o nwyddau anghyfreithlon nag yn unman arall ar Fôr Hafren, ac o’r bae nesaf, a elwir Brandy Cove hyd heddiw, gyda Smugglers’ Lane ar y clogwyn uwchben. Gweithiai ei griw arfordir Gŵyr hyd ddechrau’r 1800au." + c("gower", "bbc"),
+    "Llithriad tafod a ddaeth â’r diwedd. Yn 1804 gofynnodd criw o smyglwyr a laniai yn Oxwich i ddau ddyn ar y traeth y ffordd i fferm Highway. Swyddogion tollau oedd y ddau. Pan ymosododd y swyddogion ar Highway cawsant 420 casgen o wirod mewn selerydd cudd dan y fferm, a chwalwyd y criw." + c("gower"),
+    "## Y Swyddogion Tollau",
+    "Ar lan Môr Hafren ym Morgannwg roedd y fasnach yr un mor hy. Yn 1733 torrodd y smyglwyr a ddefnyddiai Ynys Sili i mewn i warws William Roberts, swyddog tollau Aberddawan, i gymryd yn ôl chwe chasgen o frandi a gipiodd oddi arnynt. Yn 1782 adroddodd y swyddogion ecseis am gwter o 24 gwn a bron 40 o ddynion yn gorwedd yn agored ger Ynys y Barri, yn rhedeg nwyddau i’r lan." + c("bbc"),
+    "Daliodd y tollau eu tir. Yn 1798 arweiniodd y casglwr tollau ei swyddogion draw i Ynys y Barri tra oedd y smyglwyr i ffwrdd yn Iwerddon, a chipio bron 300 casgen o frandi a thair cist o de. Rhoddodd y cyrch hwnnw ddiwedd ar Ynys y Barri fel canolfan smyglwyr." + c("bbc"),
+    "-> town-barry.html | Y Barri",
+    "Gorwedd dynion y Gwasanaeth Ataliol ym mynwentydd y trefi glan môr a warchodent. Ym mynwent y Santes Fair yn Ninbych-y-pysgod mae carreg yn darllen: ‘Sacred to the memory of William Chate of the Preventive Service, who departed this life April 13, 1835 Age 49. “His end was peace.”’" + c("chate") + " Daeth Lewis Morris ei hun, wedi iddo adael Môn, yn gasglwr tollau yn Aberdyfi yn 1746." + c("dwb"),
+    "-> town-tenby.html | Dinbych-y-pysgod",
+    "## Y Rothsay Castle, 1831",
+    "Daeth oes y stêm â math newydd o longddrylliad: cychod paced yn llawn o deithwyr. Ar 17 Awst 1831 gadawodd y stemar olwyn Rothsay Castle Lerpwl am Fiwmares gyda thua 150 o bobl ar ei bwrdd. Drwy noson o wynt cynyddol llafuriodd ar hyd yr arfordir, ac yn y tywyllwch trawodd Fanc yr Iseldirwr, y banc tywod mawr ger Ynys Seiriol wrth geg y Fenai, a thorri’n ddarnau." + c("adshead"),
+    "Ychydig cyn pump y bore gwelodd un o’r peilotiaid a orsafai ar Drwyn Penmon rywbeth a edrychai fel llong yn drifftio dros y banc. Drwy ei sbienddrych gwelodd mai llongddrylliad ydoedd, a dynion yn glynu wrth yr hwylbren. Ymunodd dau beilot arall ag ef, lansiwyd eu cwch ar unwaith, a chyraeddasant y llongddrylliad, prin ddwy filltir i ffwrdd; roedd yr hwylbren a’i dynion wedi syrthio funudau’n unig wedi i’r peilot ei gweld gyntaf. Tynasant oroeswr o’r enw Duckworth o’r dŵr wedi iddo fod dan y môr torrog mor hir nes i un o’r peilotiaid ddweud na welodd erioed ddyn yn byw cyhyd dan ddŵr." + c("adshead"),
+    "Rhestrodd asiant Lloyd’s ym Miwmares y cychod a achubodd fywydau’r bore hwnnw. Cymerodd cwch o Fiwmares naw o bobl oddi ar rafft. Achubodd cwch peilotiaid Penmon, a’i griw William Roberts, Owen Roberts ac Owen Williams, chwech. Achubodd dau gwch arall o Fiwmares dri ac un, a chwch iot ddau. Achubwyd tri ar hugain i gyd, a chollwyd tua 127." + c("adshead"),
+    "-> place-penmon.html | Penmon",
+    "Gorweddai un arch ar ddeg gyda’i gilydd ar lawr Neuadd y Sir ym Miwmares, a chladdwyd y meirw ym mynwent Biwmares, ym Mhenmon, yn Llan-faes, yng Nghonwy, yn Llandudno ac ar hyd y glannau lle rhoddai’r môr hwy i fyny. Ym Mangor addurnwyd dau fedd newydd â dail llawryf, blodau a pherlysiau ‘in the Welsh fashion’. Aeth si ar led fod pobl Penmon wedi cuddio cyrff i’w hysbeilio wedyn. Dilynodd Joseph Adshead, a ysgrifennodd hanes y llongddrylliad, y si a chanfod nad oedd dim ynddi: ym Mangor a Biwmares fel ei gilydd, meddai, roedd ymddygiad y bobl wedi ei ‘marked with the strongest stamp of propriety’." + c("adshead"),
+    "-> town-beaumaris.html | Biwmares",
+    "## Storm y Royal Charter, 1859",
+    "Ar noson 25 i 26 Hydref 1859 ysgubodd y storm waethaf i daro Môr Iwerddon yn y bedwaredd ganrif ar bymtheg dros Gymru, â gwyntoedd ymhell dros 100 milltir yr awr. Cymerodd tua 800 o fywydau a 133 o longau o amgylch glannau Prydain." + _MET + " Ar arfordir dwyreiniol Môn y bu’r golled unigol fwyaf.",
+    "Hwyliasai’r llong glipar stêm Royal Charter o Melbourne am Lerpwl ar 16 Awst yn cario aur o Awstralia." + c("memorial", "dickens") + " Ger Môn torrodd ceblau ei hangorau a gyrrwyd hi ar y creigiau ger Moelfre, lle torrodd yn ddwy. Nofiodd y morwr o Falta Joseph Rogers i’r lan drwy’r ewyn â rhaff, a thra gwnâi pobl Moelfre gadwyn ddynol i’r môr, dygwyd 41 o bobl i’r lan cyn i’r rhaff dorri." + _COF + " Collwyd tua 459, y golled fwyaf o unrhyw longddrylliad ar arfordir Cymru." + _MET,
+    "-> event-the-royal-charter-storm.html | Storm y Royal Charter",
+    "-> town-moelfre.html | Moelfre",
+    "## Llanallgo: Y Rheithor a Roddodd eu Henwau i’r Boddedigion",
+    "Periglor Llanallgo, y plwyf uwchben y llongddrylliad, oedd y Parchedig Stephen Roose Hughes." + c("memorial") + " Daeth Charles Dickens i Fôn adeg y Nadolig, ddeufis wedi’r llongddrylliad, i weld y lle ac i’w gyfarfod, ac ysgrifennodd amdano yn The Uncommercial Traveller." + c("dickens"),
+    "Clywodd Dickens yr hanes gan y rheithor ei hun. Roedd dyn ar y bryn uwchben y môr, a chwythwyd o’i wely ar doriad gwawr gan y gwynt yn rhwygo’i do, wedi dringo ysgol gyda chymydog i achub ei dŷ, ac o’r ysgol wedi gweld y llong ddrylliedig islaw. Rhedodd y ddau i lawr a chodi’r larwm, a daeth ‘the scattered quarrymen and fishermen inhabiting that part of Wales’ yn rhedeg, a’u clerigwr yn eu plith." + c("dickens"),
+    "Rhoddwyd eglwys fechan Llanallgo i’r meirw, a symudodd ei chynulleidfa i’r ysgoldy. Gorweddai pedwar a deugain o wŷr a gwragedd wedi boddi ynddi ar un adeg. Âi Hughes yn eu plith ar ei ben ei hun am oriau, yn torri botymau, cudynnau gwallt a nodau oddi ar liain, unrhyw beth a allai eu henwi, a’u cymharu â’r llythyrau a ddôi ato gan deuluoedd yn disgrifio’r rhai a gollasant. Âi ei wraig a’i ddwy chwaer-yng-nghyfraith i mewn ymhlith y cyrff gyda phob galarwr newydd a ddôi. Rhifodd bob corff mewn cofrestr, a rhoi’r un rhif ar yr arch ac ar y bedd." + c("dickens"),
+    "Y rhai nas adwaenai neb, claddodd bedwar ym mhob bedd; y rhai a enwyd, claddodd ar wahân. Pan ddôi teulu o bell, darllen ei gofrestr a chanfod eu hanwylyd, codai’r corff a’i gladdu eto mewn bedd ei hun, gan ddarllen y gwasanaeth angladd yr eilwaith. Gwnâi cymdogion medrus ag arfau eirch drwy’r dydd, ar y Sul hefyd. Pan ysgrifennodd swyddfa’r Prif Rabi, diolch iddo yr oedd am gladdu’r teithwyr Iddewig yn eu tir eu hunain ac yn ôl eu defodau. Erbyn i Dickens ddod, roedd Hughes wedi ysgrifennu 1,075 o lythyrau at deuluoedd y colledig." + c("dickens"),
+    "Gwnaeth ei frawd, y Parchedig Hugh Robert Hughes, clerigwr dau blwyf cyfagos, yr un peth dros y meirw a gladdodd yn ei fynwent ei hun; roedd wedi claddu pedwar ar ddeg ar hugain pan ddaeth Dickens." + c("dickens") + " Rhydd y gofeb a godwyd drwy danysgrifiad cyhoeddus ym mynwent Llanallgo y cyfrif terfynol: gorwedd 140 o’r meirw yn Llanallgo a 45 ym Mhenrhos Lligwy, ‘all of whom were buried by the pious and charitable incumbent the Rev. Stephen Roose Hughes and his brother the Rev. Hugh Robert Hughes’. Gorwedd eraill ger eglwysi Llaneugrad, Llanwenllwyfo, Pentraeth, Llanddona ac Amlwch." + c("memorial"),
+    "## Sut y Claddodd yr Arfordir ei Feirw",
+    "Rhowch y straeon ochr yn ochr ac mae’r patrwm yn amlwg. Yn 1741 ysbeiliwyd un llongddrylliad ym Môn a chywilyddiodd bardd yr ynys ei hun y lladron yn ei hiaith ei hun. Yn 1831 rhwyfodd peilotiaid Penmon a chychwyr Biwmares allan ar doriad gwawr, gosodwyd y meirw yn Neuadd y Sir ym Miwmares, ac ym Mangor addurnwyd eu beddau yn y dull Cymreig â llawryf a blodau. Yn 1859 aeth chwarelwyr a physgotwyr Moelfre i’r ewyn ar raff, a gofalodd eu rheithor nad âi’r un o’r boddedigion i’r ddaear heb rif a chofnod a allai ryw ddydd roi enw’n ôl iddo.",
+    "Cofir lladron Crigyll am mai hwy oedd yr eithriad. Rheol arfordir Cymru oedd rheol Penmon, Biwmares a Llanallgo, lle gosodwyd dieithriaid o Lerpwl, Llundain, Awstralia a phob rhan o’r byd mewn mynwentydd Cymreig gyda’r un gwasanaeth â phobl y plwyf ei hun.",
+    "## Mae’r Môr yn Cofio",
+    "Newidiodd y Royal Charter fwy na Môn. Dangosodd Robert FitzRoy o’r Swyddfa Feteorolegol y gellid bod wedi rhagweld y storm, ac ar 5 Chwefror 1861 anfonodd y rhybudd storm cyntaf, dechrau’r rhagolygon morwrol." + _MET + " Heddiw mae criwiau badau achub Moelfre, Biwmares ac arfordir Môn yn parhau gwaith peilotiaid Penmon, ac mae gan eu hachubiadau hwy eu herthygl hir eu hunain.",
+    "-> story-anglesey-lifeboats-nafsiporos.html | Badau Achub Môn a’r Nafsiporos",
+    "-> story-lifeboat-rescues.html | Criwiau Badau Achub Cymru",
+    "Hŷn eto yw hanes yr Ann Francis, a oedd yn dod adref o Sbaen â ffortiwn o arian, ac a yrrwyd i’r lan ar Draeth Margam mewn storm ar noson 28 Rhagfyr 1583.[[cite:lr-af-art]]",
+    "-> story-ann-francis.html | Yr Ann Francis",
+    "O Grigyll i Foelfre, felly, cadwodd arfordir Cymru ddwy gyfres o gofnodion. Cadwyd un gan y swyddogion tollau, mewn atafaeliadau o frandi, halen a the. Cadwyd y llall gan offeiriaid y plwyfi a’r peilotiaid, mewn cofrestrau o’r boddedigion a rhestrau o’r rhai a achubwyd. Siartiodd Lewis Morris y creigiau fel y trawai llai o longau arnynt; rhwyfodd dynion Penmon allan pan wnaent; a gofalodd Stephen Roose Hughes fod pob un o foddedigion Llanallgo yn cael ei roi’n ôl i’w deulu. Saif cerrig beddau dieithriaid ym mynwentydd Môn a glannau’r Fenai heddiw yn gofnod o’r gofal hwnnw.",
+    "## Darllen Pellach",
+    "Mae baled Lewis Morris am ladron Crigyll yn Diddanwch Teuluaidd (1763), am ddim ar yr Internet Archive, a’i hanes yn y Bywgraffiadur Cymreig. Mae Circumstantial Narrative of the Wreck of the Rothsay Castle (1834) gan Joseph Adshead yn enwi cychwyr Penmon a Biwmares. Mae pennod Charles Dickens, ‘The Shipwreck’, yn The Uncommercial Traveller yn adrodd hanes Llanallgo yn llawn. Mae archif y Swyddfa Dywydd yn adrodd stori storm y Royal Charter a’r rhybuddion storm cyntaf, a chofnoda Cofebion Morwrol Amgueddfeydd Brenhinol Greenwich gerrig Llanallgo a Dinbych-y-pysgod.",
+]
+
+STORY = dict(id="shipwrecks-wreckers-smugglers", era="industrial", art="book", mins=12, figs={},
+  people=["lewis-morris"],
+  places=[],
+  links=[("person-lewis-morris.html", "Lewis Morris", "Lewis Morris"),
+         ("event-the-royal-charter-storm.html", "The Royal Charter Storm", "Storm y Royal Charter"),
+         ("town-moelfre.html", "Moelfre", "Moelfre"),
+         ("story-anglesey-lifeboats-nafsiporos.html", "The Lifeboats of Anglesey and the Nafsiporos", "Badau Achub Môn a’r Nafsiporos"),
+         ("story-lifeboat-rescues.html", "The Lifeboat Crews of Wales", "Criwiau Badau Achub Cymru"),
+         ("story-ann-francis.html", "The Ann Francis", "Yr Ann Francis"),
+         ("town-beaumaris.html", "Beaumaris", "Biwmares"),
+         ("place-penmon.html", "Penmon", "Penmon"),
+         ("town-port-eynon.html", "Port Eynon", "Porth Einon"),
+         ("town-barry.html", "Barry", "Y Barri"),
+         ("town-tenby.html", "Tenby", "Dinbych-y-pysgod"),
+         ("town-criccieth.html", "Criccieth", "Cricieth")],
+  en=TITLE, cy=TITLE_CY,
+  sumEn="The Welsh coast cove by cove: Lewis Morris’s ballad of the robbers of Crigyll after the Beaumaris assizes of 1741, the brandy, salt and tea of the smugglers of Llŷn, Gower and Barry, the customs men who caught them, the Penmon pilots at the Rothsay Castle wreck of 1831, and the Royal Charter storm of 1859, when the rector of Llanallgo numbered and named the drowned.",
+  sumCy="Arfordir Cymru o gilfach i gilfach: baled Lewis Morris am ladron Crigyll wedi brawdlys Biwmares 1741, brandi, halen a the smyglwyr Llŷn, Gŵyr a’r Barri, y swyddogion tollau a’u daliodd, peilotiaid Penmon yn llongddrylliad y Rothsay Castle yn 1831, a storm y Royal Charter yn 1859, pan rifodd ac enwodd rheithor Llanallgo y boddedigion.",
+  pEn=P_EN, pCy=P_CY)
+
+WIRE = {
+    "shipwrecks-wreckers-smugglers": dict(cy_slug="llongddrylliadau-a-smyglwyr", picture="g:land-worms-head",
+        related=["anglesey-lifeboats-nafsiporos", "lifeboat-rescues", "ann-francis"],
+        subjects=["industry"], dwb=[],
+        refs=[(_B, "Huw Jones (ed.)", "Diddanwch Teuluaidd", "London, 1763",
+               "Lewis Morris’s ballad ‘The Trial of the Mob’ on the robbers of Crigyll, pp. 130–133.",
+               "Baled Lewis Morris, ‘The Trial of the Mob’, am ladron Crigyll, tt. 130–133.", _DIDD),
+              (_B, "Joseph Adshead", "A Circumstantial Narrative of the Wreck of the Rothsay Castle", "Manchester and London, 1834",
+               "The wreck on the Dutchman’s Bank, the Penmon pilots and Beaumaris boatmen, and the burials.",
+               "Y llongddrylliad ar Fanc yr Iseldirwr, peilotiaid Penmon a chychwyr Biwmares, a’r claddu.", _ADS),
+              (_B, "Charles Dickens", "The Uncommercial Traveller, ch. II, ‘The Shipwreck’", "Chapman and Hall, London, 1860",
+               "Llanallgo after the Royal Charter, and the rector who named the drowned.",
+               "Llanallgo wedi’r Royal Charter, a’r rheithor a enwodd y boddedigion.", _DICK),
+              (_W, "Dictionary of Welsh Biography", "Lewis Morris (Llewelyn Ddu o Fôn)", "National Library of Wales",
+               "The customs searcher, chart-maker and poet.", "Y chwiliwr tollau, y gwneuthurwr siartiau a’r bardd.", _DWB),
+              (_W, "A. H. W. Robinson", "Lewis Morris, an Early Welsh Hydrographer", "Journal of the Institute of Navigation, vol. XI",
+               "How Morris surveyed the Welsh coast from 1737 and published his charts in 1748.",
+               "Sut yr arolygodd Morris arfordir Cymru o 1737 a chyhoeddi ei siartiau yn 1748.", _ROB),
+              (_W, "Phil Carradice", "When Wales was a smugglers’ haven", "BBC Wales History blog, 2010",
+               "William Owen, Morfa Bychan, Brandy Cove, Sully, Aberthaw and Barry Island.",
+               "William Owen, Morfa Bychan, Brandy Cove, Ynys Sili, Aberddawan ac Ynys y Barri.", _BBC),
+              (_W, "Royal Museums Greenwich", "Maritime Memorials M4984 and M4348", "online",
+               "The Royal Charter memorial at Llanallgo and William Chate’s stone at Tenby.",
+               "Cofeb y Royal Charter yn Llanallgo a charreg William Chate yn Ninbych-y-pysgod.", _RMG)]),
+}
