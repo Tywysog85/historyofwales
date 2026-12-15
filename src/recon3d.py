@@ -66,7 +66,7 @@ RECONS = [
                 "https://castlestudiestrust.org/docs/CST-Leybourne-building-survey-final.pdf#page=118"),
                ("Heneb, the Great Hall (remodelled in 1325 and 1326)", "https://archwilio.org.uk/her/chi3/report/page.php?watprn=GGATE008294"),
                ("Archaeology Wales, Caerphilly Castle", "https://coflein.gov.uk/media/7/614/565/aent74.pdf")]),
-    dict(id="conwy", place="conwy", era="medieval", mb=87,
+    dict(id="conwy", place="conwy", era="medieval", mb=109,
          title=("Conwy Castle, c. 1290", "Castell Conwy tua 1290"),
          card=("Walk round Conwy and its walled town above the estuary, new-built in about 1290.",
                "Crwydrwch o amgylch Conwy a’i thref gaerog uwchben yr aber, newydd ei chodi tua 1290."),
