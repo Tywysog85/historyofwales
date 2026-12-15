@@ -9,6 +9,22 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-15", "New Page: Gerald Davies", "Tudalen Newydd: Gerald Davies",
+     "The wing from Llansaint who won 46 caps and three Grand Slams for Wales, and scored three Test tries in the Lions’ first series win in New Zealand in 1971.",
+     "Yr asgellwr o Lansaint a enillodd 46 o gapiau a thair Camp Lawn i Gymru, a sgorio tri chais prawf yng nghyfres fuddugol gyntaf y Llewod yn Seland Newydd yn 1971.",
+     "person-gerald-davies.html"),
+    ("2026-12-15", "New Page: Liza Burgess", "Tudalen Newydd: Liza Burgess",
+     "The story of Liza Burgess of Newport, first captain of Wales women at Pontypool in 1987, who led Wales a record 62 times, played at four World Cups and became the first Welsh woman in the World Rugby Hall of Fame.",
+     "Hanes Liza Burgess o Gasnewydd, capten cyntaf menywod Cymru ym Mhont-y-pŵl yn 1987, a arweiniodd Gymru 62 o weithiau, yn record, a chwaraeodd mewn pedwar Cwpan y Byd, ac a oedd y Gymraes gyntaf yn Oriel Anfarwolion World Rugby.",
+     "person-liza-burgess.html"),
+    ("2026-12-15", "New Page: Billy Boston", "Tudalen Newydd: Billy Boston",
+     "Sir Billy Boston of Tiger Bay, who scored 478 tries for Wigan, set a Lions record of 36 tries in 18 games in 1954 and became rugby league’s first knight.",
+     "Syr Billy Boston o Tiger Bay, a sgoriodd 478 o geisiau i Wigan, a osododd record y Llewod o 36 cais mewn 18 gêm yn 1954 ac a ddaeth yn farchog cyntaf rygbi’r gynghrair.",
+     "person-billy-boston.html"),
+    ("2026-12-15", "New: Sport in Wales", "Newydd: Chwaraeon yng Nghymru",
+     "A new Sport page brings together the great Welsh sportsmen and sportswomen on the site, from rugby, football and boxing to cycling, athletics and the Paralympics, with more added every night.",
+     "Mae tudalen Chwaraeon newydd yn dod â mawrion chwaraeon Cymru ar y wefan at ei gilydd, o rygbi, pêl-droed a bocsio i feicio, athletau a’r Gemau Paralympaidd, gyda mwy yn cael eu hychwanegu bob nos.",
+     "sport.html"),
     ("2026-12-14", "Jess Fishlock: a New Page", "Jess Fishlock: Tudalen Newydd",
      "A new page on Jess Fishlock, the girl from Llanrumney who won 166 caps and scored 48 goals for Wales, both records, won the Champions League twice and scored Wales’s first goal at a women’s major tournament.",
      "Tudalen newydd am Jess Fishlock, y ferch o Lanrhymni a enillodd 166 o gapiau a sgorio 48 gôl i Gymru, y ddau’n record, a enillodd Gynghrair y Pencampwyr ddwywaith ac a sgoriodd gôl gyntaf Cymru mewn twrnamaint mawr i fenywod.",

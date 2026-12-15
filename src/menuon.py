@@ -17,7 +17,7 @@ BIG = {
     "library.html": ["library", "text-", "texts", "manuscripts", "documents", "myvyrian", "lib-", "further-reading", "online-sources"],
     "literature.html": ["literature", "poem-", "poems", "poets", "poet-", "books", "book-", "author", "writers", "bard", "triads"],
     "stories.html": ["stories", "story-", "topic-", "topics", "long-read"],
-    "people.html": ["people", "person-", "kings", "saints", "family-", "princes", "figure-"],
+    "people.html": ["people", "person-", "kings", "saints", "sport", "family-", "princes", "figure-"],
     "map.html": ["map.html", "maps", "place-", "places", "town-", "towns", "court-", "courts", "3d", "castle", "battle", "visit",
                  "trail", "llys-", "then-and-now", "welsh-overseas", "dams-and-reservoirs", "monuments", "royal-palaces", "museums", "ride-", "kingdom", "region-"],
     "sites.html": ["sites", "site-", "monument"],

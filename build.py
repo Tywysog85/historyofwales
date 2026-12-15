@@ -592,6 +592,7 @@ NAV_GROUPS = [
                          ("kings.html", "Kings and princes", "Brenhinoedd a thywysogion"),
                          ("family-trees.html", "Royal family trees", "Coed teulu brenhinol"),
                          ("saints.html", "Saints of Wales", "Seintiau Cymru"),
+                         ("sport.html", "Sport in Wales", "Chwaraeon yng Nghymru"),
                          ("family-history.html", "Your Welsh family", "Eich teulu Cymreig")]),
     ("Places", "Lleoedd", [("explore-places.html", "Places Overview", "Trosolwg o’r Lleoedd"),
                          ("map.html", "Places and Kingdoms", "Lleoedd a Theyrnasoedd"),
@@ -6729,6 +6730,9 @@ HUB_LINES = {
     "churches.html": ("Cathedrals, Abbeys and Churches", "Eglwysi Cadeiriol, Abatai ac Eglwysi", "Churches", "Eglwysi",
                       "The cathedrals, abbeys and churches of Wales, with the story of each.",
                       "Eglwysi cadeiriol, abatai ac eglwysi Cymru, gyda hanes pob un."),
+    "sport.html": ("Sport in Wales", "Chwaraeon yng Nghymru", "Sport", "Chwaraeon",
+                   "The great Welsh sportsmen and sportswomen, every sport, each with their own story.",
+                   "Mawrion chwaraeon Cymru, pob camp, pob un â’i stori ei hun."),
     "monuments.html": ("Monuments of Wales", "Henebion Cymru", "Monuments", "Henebion",
                        "The cromlechs, standing stones, stone circles and inscribed stones of Wales, each with its story.",
                        "Cromlechi, meini hirion, cylchoedd cerrig a cherrig arysgrifenedig Cymru, pob un â’i stori."),
@@ -7585,6 +7589,7 @@ import overseas as OV  # noqa: E402  (the Welsh overseas landing page, src/overs
 OV.setup(globals())
 import damshub as DAMH  # noqa: E402  (Dams and Reservoirs hub, src/damshub.py)
 import monumentshub as MONH  # noqa: E402  (Monuments of Wales hub, src/monumentshub.py; Ifan 13 Dec 2026)
+import sporthub as SPH  # noqa: E402  (Sport in Wales hub, src/sporthub.py; Ifan 14 Dec 2026)
 import museumshub as MUSH  # noqa: E402  (The Museums of Wales hub, src/museumshub.py)
 MUSH.setup(globals())
 import localstories as LOCS  # noqa: E402  (Local Stories hub, county by county, src/localstories.py; Ifan 4 Dec 2026)
@@ -7597,6 +7602,7 @@ import archives as ARCH  # noqa: E402  (Archives and Sources hub, src/archives.p
 ARCH.setup(globals())
 DAMH.setup(globals())
 MONH.setup(globals())
+SPH.setup(globals())
 import forum as FORUM  # noqa: E402  (the forum and the YesCymru News headlines, src/forum.py)
 FORUM.setup(globals())
 import churches as CHU  # noqa: E402  (Cathedrals, Abbeys and Churches, the section page: src/churches.py)
@@ -7757,6 +7763,7 @@ def main():
     pages["royal-palaces.html"] = PAL.page()  # The Royal Palaces of Wales (src/palaces.py), under Places and Maps
     pages["churches.html"] = CHU.page()  # Cathedrals, Abbeys and Churches (src/churches.py), under Places and Maps
     pages["welsh-overseas.html"] = OV.page()  # the Welsh overseas, Y Cymry tramor (src/overseas.py); not in the Menu until Ifan says where
+    pages["sport.html"] = SPH.page()  # Sport in Wales (src/sporthub.py), in the Menu under People
     pages["monuments.html"] = MONH.page()  # Monuments of Wales (src/monumentshub.py), in the Menu under Places and Maps
     pages["dams-and-reservoirs.html"] = DAMH.page()  # Dams and Reservoirs (src/damshub.py), in the Menu under Places and Maps
     pages["cantrefi.html"] = CFH.page()  # The Cantrefi of Wales (src/cantrefhub.py), in the Menu under Places and Maps
