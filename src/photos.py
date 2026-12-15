@@ -188,7 +188,7 @@ PLACE_PHOTOS.update({
 
 # Group B castles: each src/place_long_castle_bNN.py may carry PHOTOS = {place id: (file, caption en, caption cy, credit)}
 import importlib as _il
-for _i in range(1, 31):
+for _i in range(1, 41):
     try:
         _m = _il.import_module("place_long_castle_b%02d" % _i)
     except ModuleNotFoundError as _err:

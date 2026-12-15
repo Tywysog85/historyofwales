@@ -411,7 +411,7 @@ add("Q6895734", "norman", "Robert de Montalt", "Robert de Montalt", "c. 1140",
 add("Q13126913", "norman", "Robert fitz Martin; strengthened by the Lord Rhys", "Robert fitz Martin; fe’i cryfhawyd gan yr Arglwydd Rhys", "c. 1108; 1190s",
     "The Lord Rhys took it in 1191 and gave it towers of stone.",
     "Cipiodd yr Arglwydd Rhys ef yn 1191 a rhoi tyrau carreg iddo.",
-    ["person-yr-arglwydd-rhys.html"])
+    ["place-nevern-castle.html", "person-yr-arglwydd-rhys.html"])
 add("Q15262178", "norman", "William FitzMartin", "William FitzMartin", "c. 1191",
     "Built after the Lord Rhys took Nevern; the gatehouse is now part of a house.",
     "Fe’i codwyd wedi i’r Arglwydd Rhys gipio Nanhyfer; mae’r porthdy bellach yn rhan o dŷ.",
@@ -478,7 +478,7 @@ add("Q17743117", "norman", "The Pauncefote family", "Teulu Pauncefote", "13th ce
 add("Q15114193", "norman", "William de Braose; a Jacobean house added", "William de Braose; ychwanegwyd tŷ Iagobeaidd", "c. 1200",
     "Now at the heart of Hay, the town of books.", "Yng nghanol y Gelli Gandryll, tref y llyfrau, bellach.",
     ["place-hay-castle.html"])
-add("Q24659303", "norman", "Payn fitz John", "Payn fitz John", "c. 1130", "", "")
+add("Q24659303", "norman", "Payn fitz John", "Payn fitz John", "c. 1130", "", "", ["place-painscastle-castle.html", "battle-painscastle.html"])
 add("Q5057282", "norman", "Roger Mortimer", "Roger Mortimer", "1240s",
     "Llywelyn ap Gruffudd took it in 1262.", "Cipiodd Llywelyn ap Gruffudd ef yn 1262.",
     ["place-cefnllys-castle.html", "person-llywelyn-ap-gruffudd.html"])

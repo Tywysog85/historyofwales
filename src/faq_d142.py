@@ -292,9 +292,9 @@ FAQ = {
     ],
     "story-crwth-and-pibgorn.html": [
         ("What is a crwth?",
-         "The crwth is a bowed instrument of Wales with six strings. Four of the strings ran over the finger-board and were played with the bow. The laws of Hywel Dda, as Edward Jones printed them, valued it at a pound, and a crwth of 1742 survives at St Fagans.",
+         "The crwth is a bowed instrument of Wales with six strings. Four of the strings ran over the finger-board and were played with the bow. A fifteenth-century cywydd, as Edward Jones printed it, valued it at a pound, and a crwth of 1742 survives at St Fagans.",
          "Beth yw crwth?",
-         "Offeryn bwa o Gymru â chwe thant yw’r crwth. Rhedai pedwar o’r tannau dros y byseddfwrdd a chenid hwy â’r bwa. Yn ôl cyfreithiau Hywel Dda, fel yr argraffodd Edward Jones hwy, roedd yn werth punt, ac mae crwth o 1742 wedi goroesi yn Sain Ffagan."),
+         "Offeryn bwa o Gymru â chwe thant yw’r crwth. Rhedai pedwar o’r tannau dros y byseddfwrdd a chenid hwy â’r bwa. Yn ôl cywydd o’r bymthegfed ganrif, fel yr argraffodd Edward Jones ef, roedd yn werth punt, ac mae crwth o 1742 wedi goroesi yn Sain Ffagan."),
         ("What is a pibgorn?",
          "The pibgorn is the shepherds’ pipe of Anglesey, made with a horn at each end. It was one of the old instruments of Wales beside the harp, the crwth, the pipes and the little drum called the tabwrdd.",
          "Beth yw pibgorn?",
@@ -304,9 +304,9 @@ FAQ = {
          "Beth a ddywedodd Gerallt Gymro am gerddoriaeth Cymru?",
          "Ar ddiwedd y ddeuddegfed ganrif rhoddodd Gerallt Gymro bennod gyfan i gerddoriaeth y Cymry. Nododd eu bod bob amser yn dechrau ac yn gorffen ar B fflat, ac enwodd eu hofferynnau: y delyn, y bib a’r crwth."),
         ("Who was the last old crwth player?",
-         "The last old crowder was John Morgan of Newborough in Anglesey, whom a London antiquary met in 1770. The harper Edward Jones later drew all the old instruments together in a single picture.",
+         "The last old crowder was John Morgan of Newborough in Anglesey, whom a London antiquary named in 1770 as the only man left who could play it. The harper Edward Jones later drew all the old instruments together in a single picture.",
          "Pwy oedd yr hen grythor olaf?",
-         "Yr hen grythor olaf oedd John Morgan o Niwbwrch ym Môn, a gyfarfu hynafiaethydd o Lundain ag ef yn 1770. Yn ddiweddarach tynnodd y telynor Edward Jones yr hen offerynnau i gyd ynghyd mewn un llun."),
+         "Yr hen grythor olaf oedd John Morgan o Niwbwrch ym Môn, a enwodd hynafiaethydd o Lundain yn 1770 fel yr unig un a allai ei ganu o hyd. Yn ddiweddarach tynnodd y telynor Edward Jones yr hen offerynnau i gyd ynghyd mewn un llun."),
     ],
     "story-cymraeg-in-breconshire.html": [
         ("Was Cymraeg spoken in Breconshire?",
