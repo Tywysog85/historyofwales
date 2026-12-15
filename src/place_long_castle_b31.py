@@ -12,10 +12,10 @@ Penlle'r Castell (Cadw GM255, on Mynydd y Betws): no source that can be opened f
 either.
 
 New sources, prefix cb31-, each opened and read on 15 December 2026: J. E. Lloyd, A History of Wales (1911), vol. II
-pp. 425, 576–579, 585–586, 645, 647, 675–677 and 735; Brut y Tywysogion (1860), pp. 15, 237, 241, 253 and 319; Gerald
+pp. 425, 576–580, 585–586, 645, 648, 675–677 and 736; Brut y Tywysogion (1860), pp. 15, 237, 241, 253 and 319; Gerald
 of Wales, Itinerary, book II chapter 2, with Hoare's notes (1806); Richard Fenton, A Historical Tour through
-Pembrokeshire (1811), pp. 530, 540–541, 543 and appendix p. 49; Jonathan Williams, The History of Radnorshire (1859),
-pp. 307, 316 and 319–320; William Coxe, An Historical Tour in Monmouthshire (1801), pp. 30–33; John Webb, Memorials of
+Pembrokeshire (1811), pp. 529–530, 540–541, 543 and appendix p. 49; Jonathan Williams, The History of Radnorshire (1859),
+pp. 207, 216 and 219–220; William Coxe, An Historical Tour in Monmouthshire (1801), pp. 30–33; John Webb, Memorials of
 the Civil War ... as it affected Herefordshire (1879), vol. II p. 430; W. R. Williams, The Parliamentary History of
 the Principality of Wales (1895), pp. 19, 100 and 174; Samuel Lewis, A Topographical Dictionary of Wales (1849,
 British History Online: Nevern, Painscastle, Llanbedr-Painscastle). The Cadw keys give only what Cadw's own list of
@@ -78,21 +78,21 @@ _s("cb31-brut-nevern", "Brut y Tywysogion", "Brut y Tywysogion", "The Chronicle 
    "dymchwelodd meibion Cadwallon gastell Nyfer, a oedd yn eiddo i Faelgwn, a chastell Rhaeadr Gwy’.",
    _BRUT_URL)
 _s("cb31-lloyd-1194", "Lloyd, History of Wales", "Lloyd, Hanes Cymru",
-   "A History of Wales, vol. II, pp. 578–579 and 647: Nanhyfer, 1194–1195", *_LLOYD,
+   "A History of Wales, vol. II, pp. 578, 580 and 648: Nanhyfer, 1194–1195", *_LLOYD,
    "In 1194, ‘in a conflict between Hywel and Maelgwn and their father, the latter was defeated and captured, to find a "
    "prison in that castle of Nanhyfer, now held by Maelgwn, of which three years previously Rhys had deprived William "
    "fitz Martin’ (p. 578). Rhys did not long remain a prisoner; ‘Hywel Sais, with a keener sense of filial duty than his "
    "brother, had released him in despite of Maelgwn’. In 1195 William de Breos stormed St Clears and took many of Hywel "
    "Sais’s most trusty followers, and Hywel ‘destroyed the fortifications of Nanhyfer, lest this castle also should slip "
-   "from his hands and the enemy thus be enabled to reconquer Cemais’ (p. 579). Note 185 (p. 647): Trefdraeth (Newport) "
+   "from his hands and the enemy thus be enabled to reconquer Cemais’ (p. 580). Note 185 (p. 648): Trefdraeth (Newport) "
    "‘had since 1195 taken the place of Nevern as the seat of the lords of Cemais’; the new borough was founded by "
    "William fitz Martin.",
    "Yn 1194, mewn ymrafael rhwng Hywel a Maelgwn a’u tad, trechwyd a daliwyd Rhys, a’i garcharu yng nghastell Nanhyfer, "
    "a oedd bellach yn nwylo Maelgwn, castell a ddygasai Rhys oddi ar William fitz Martin dair blynedd ynghynt (t. 578). Ni "
    "fu Rhys yn garcharor yn hir; rhyddhaodd Hywel Sais, ‘â mwy o ddyletswydd mab na’i frawd’, ef er gwaethaf Maelgwn. Yn "
    "1195 ymosododd William de Breos ar Sanclêr a dal llawer o ddilynwyr ffyddlonaf Hywel Sais, a dinistriodd Hywel "
-   "amddiffynfeydd Nanhyfer rhag i’r castell hwn hefyd lithro o’i ddwylo ac i’r gelyn allu ailgoncro Cemais (t. 579). "
-   "Nodyn 185 (t. 647): roedd Trefdraeth ‘er 1195 wedi cymryd lle Nanhyfer yn sedd arglwyddi Cemais’; William fitz "
+   "amddiffynfeydd Nanhyfer rhag i’r castell hwn hefyd lithro o’i ddwylo ac i’r gelyn allu ailgoncro Cemais (t. 580). "
+   "Nodyn 185 (t. 648): roedd Trefdraeth ‘er 1195 wedi cymryd lle Nanhyfer yn sedd arglwyddi Cemais’; William fitz "
    "Martin a sefydlodd y fwrdeistref newydd.",
    _LLOYD_URL)
 _s("cb31-gir-nevern", "Gerald of Wales, Itinerary", "Gerallt Gymro, Hanes y Daith",
@@ -111,8 +111,8 @@ _s("cb31-gir-nevern", "Gerald of Wales, Itinerary", "Gerallt Gymro, Hanes y Dait
    "mae safle castell mawr’.",
    _AO + "itineraryofarchb02girauoft")
 _s("cb31-fenton-castle", "Fenton, Pembrokeshire", "Fenton, Sir Benfro",
-   "A Historical Tour through Pembrokeshire, pp. 530 and 540–541: Nevern castle", *_FENTON,
-   "p. 530: Meurig, ‘Regulus of Dyved’, had his palace, it was said, at Nevern in Cemais, ‘occupying the site which "
+   "A Historical Tour through Pembrokeshire, pp. 529–530 and 540–541: Nevern castle", *_FENTON,
+   "pp. 529–530: Meurig, ‘Regulus of Dyved’, had his palace, it was said, at Nevern in Cemais, ‘occupying the site which "
    "Martin afterwards chose to erect his first castle on’; Pont Cynan over the Nevern most probably took its name from "
    "Cynan Nant Nyver, by whose death, the chronicle says, the Welsh had a great loss, as he was a valiant and successful "
    "opponent of the Saxons. pp. 540–541: above the village on a high hill, sheltered to the north by a higher ridge, "
@@ -125,7 +125,7 @@ _s("cb31-fenton-castle", "Fenton, Pembrokeshire", "Fenton, Sir Benfro",
    "‘seems to have been from a very early period the chief palace of the reguli of Dyved’, and afterwards ‘a sort of "
    "heir-loom in the South Wales diadem, which the princes were jealous of, and quick to vindicate’, which might place "
    "the conduct of the Lord Rhys ‘in a new and more favourable light’ than Gerald gave it.",
-   "t. 530: dywedid bod llys Meurig, ‘brenin Dyfed’, yn Nanhyfer yng Nghemais, ‘ar y safle a ddewisodd Martin wedyn i "
+   "tt. 529–530: dywedid bod llys Meurig, ‘brenin Dyfed’, yn Nanhyfer yng Nghemais, ‘ar y safle a ddewisodd Martin wedyn i "
    "godi ei gastell cyntaf’; cafodd Pont Cynan dros afon Nyfer ei henw yn ôl pob tebyg o Gynan Nant Nyfer, a’i farw, "
    "medd y cronicl, yn golled fawr i’r Cymry, gan ei fod yn wrthwynebydd dewr a llwyddiannus i’r Saeson. tt. 540–541: "
    "uwchben y pentref ar fryn uchel, a chefnen uwch yn ei gysgodi i’r gogledd, mae olion prin neu safle’r castell, wedi’u "
@@ -209,13 +209,13 @@ _s("cb31-lewis-llanbedr", "Lewis, Topographical Dictionary", "Lewis, Geiriadur T
    "ffos; mae tua 4,000 erw yn y plwyf, gyda Llyn Bychllyn, llyn tua milltir o’i amgylch, ac mae ei eglwys wedi’i "
    "chysegru i Sant Pedr.",
    _BHO + "pp478-493")
-_s("cb31-will-pains", "Williams, Radnorshire", "Williams, Sir Faesyfed", "The History of Radnorshire, pp. 307, 316 and 319–320: Pain’s Castle", *_JWR,
-   "p. 307: Bernard de Newmarch and ‘Paganus de Cadurcis, or Payne of Cahours’, crossed the Wye and took Glasbury and "
+_s("cb31-will-pains", "Williams, Radnorshire", "Williams, Sir Faesyfed", "The History of Radnorshire, pp. 207, 216 and 219–220: Pain’s Castle", *_JWR,
+   "p. 207: Bernard de Newmarch and ‘Paganus de Cadurcis, or Payne of Cahours’, crossed the Wye and took Glasbury and "
    "Pain’s Castle, and built a strong fortress ‘called after the name of its founder’, which in time gave its name to the "
    "hundred; Pain was later killed in a tournament and buried in Gloucester beside Bernard, under a stone reading ‘Hic "
    "jacet Paganus de Cadurcis’; the land passed to his son Thomas, whose only daughter carried it by marriage to the "
-   "family of De Braos. p. 316: an old earthwork about two miles and a half to the east seemed better placed to surprise "
-   "an enemy busy at the siege of Pain’s Castle. pp. 319–320: Pain’s Castle is a township united with Llanbedr; in 1801 "
+   "family of De Braos. p. 216: an old earthwork about two miles and a half to the east seemed better placed to surprise "
+   "an enemy busy at the siege of Pain’s Castle. pp. 219–220: Pain’s Castle is a township united with Llanbedr; in 1801 "
    "it had 78 people; the town had four streets crossing at right angles, with old farmhouses, one called the Castle; "
    "the site of the castle was well chosen to command the country round; it had ‘a very lofty keep, or citadel, "
    "surrounded by a moat twenty feet deep, and encompassing an area of an acre and a half’, and an outer entrenchment "
@@ -223,12 +223,12 @@ _s("cb31-will-pains", "Williams, Radnorshire", "Williams, Sir Faesyfed", "The Hi
    "begun by Paganus about 1130 and completed by his son Thomas; it was often taken and retaken in the Welsh wars, "
    "‘particularly by Prince Rhys’, and besieged by Gwenwynwyn, lord of Powys; little was left but a few loose fragments "
    "of its outer walls.",
-   "t. 307: croesodd Bernard de Newmarch a ‘Paganus de Cadurcis, neu Payne o Cahors’, afon Gwy a chipio’r Clas a "
+   "t. 207: croesodd Bernard de Newmarch a ‘Paganus de Cadurcis, neu Payne o Cahors’, afon Gwy a chipio’r Clas a "
    "Chastell Paen, a chodi caer gref ‘a enwyd ar ôl ei sylfaenydd’, a roddodd ei henw i’r cantref ymhen amser; lladdwyd "
    "Paen wedyn mewn twrnamaint a’i gladdu yng Nghaerloyw wrth ochr Bernard, dan garreg ‘Hic jacet Paganus de "
-   "Cadurcis’; aeth y tir i’w fab Thomas, a’i unig ferch a’i dug drwy briodas i deulu De Braos. t. 316: roedd hen "
+   "Cadurcis’; aeth y tir i’w fab Thomas, a’i unig ferch a’i dug drwy briodas i deulu De Braos. t. 216: roedd hen "
    "wrthglawdd tua dwy filltir a hanner i’r dwyrain mewn lle gwell i synnu gelyn a fyddai’n brysur yn gwarchae ar "
-   "Gastell Paen. tt. 319–320: mae Castell Paen yn drefgordd wedi’i huno â Llanbedr; yn 1801 roedd 78 o bobl yno; roedd "
+   "Gastell Paen. tt. 219–220: mae Castell Paen yn drefgordd wedi’i huno â Llanbedr; yn 1801 roedd 78 o bobl yno; roedd "
    "pedair stryd yn y dref yn croesi ar ongl sgwâr, gyda hen ffermdai, un o’r enw y Castell; dewiswyd safle’r castell yn "
    "dda i reoli’r wlad o’i gwmpas; roedd iddo ‘orthwr neu gadarnle uchel iawn, â ffos ugain troedfedd o ddyfnder o’i "
    "amgylch, yn amgáu erw a hanner’, a gwrthglawdd allanol yn amgáu tua deuddeg erw, a’i ran ddwyreiniol dan adeiladau; "
@@ -286,7 +286,7 @@ _s("cb31-brut-1231", "Brut y Tywysogion", "Brut y Tywysogion", "The Chronicle of
    "Went a llosgi Caerllion yn lludw.",
    _BRUT_URL)
 _s("cb31-lloyd-tony", "Lloyd, History of Wales", "Lloyd, Hanes Cymru",
-   "A History of Wales, vol. II, p. 735, note: Painscastle and the Tonys", *_LLOYD,
+   "A History of Wales, vol. II, p. 736, note: Painscastle and the Tonys", *_LLOYD,
    "‘Henry gave Painscastle in 1233 to Ralph Tony as his lawful inheritance’; in 1239 Ralph died at sea, leaving his "
    "heir Roger under age; Painscastle was later entrusted to the keeping of the Earl of Hereford (20 June 1251); Roger "
    "died in 1264, in possession of the castle and its appurtenances.",
@@ -417,8 +417,8 @@ LONG["nevern-castle"] = _page([
      "Mae’r castell yn cael ei enw o’r plwyf, a’r plwyf o’i afon. Ysgrifennodd Samuel Lewis fod Nyfer wedi’i henwi o’r gair ‘nifer’, am fod cynifer o nentydd bach yn rhedeg ynghyd i’w ffurfio. Mae’r plwyf yn fawr iawn. Mae’n ymestyn o droed mynyddoedd y Preseli i lan bae Ceredigion.[[cite:cb31-lewis-nevern]]"),
     ("The valley was a home of the Cymry long before any castle rose in it. The chronicle of the princes records that in AD 865 Cynan of Nant Nyfer died.[[cite:cb31-brut-nevern]] Richard Fenton, who toured Pembrokeshire in the early 19th century, believed that Pont Cynan, the bridge over the Nyfer, took its name from him. He added that the chronicle counted Cynan’s death a great loss to the Cymry, for he was a brave and successful fighter against the Saxons.[[cite:cb31-fenton-castle]]",
      "Bu’r dyffryn yn gartref i’r Cymry ymhell cyn i unrhyw gastell godi ynddo. Mae cronicl y tywysogion yn cofnodi i Gynan o Nant Nyfer farw yn 865 OC.[[cite:cb31-brut-nevern]] Credai Richard Fenton, a deithiodd drwy Sir Benfro ddechrau’r 19eg ganrif, mai ohono ef y cafodd Pont Cynan, y bont dros Nyfer, ei henw. Ychwanegodd fod y cronicl yn cyfrif marw Cynan yn golled fawr i’r Cymry, am ei fod yn ymladdwr dewr a llwyddiannus yn erbyn y Saeson.[[cite:cb31-fenton-castle]]"),
-    ("Fenton also wrote down a tradition of the district. Meurig, king of Dyfed, was said to have had his palace at Nevern, on the very spot that the Normans later chose for their first castle. Fenton held that Nevern had been the chief seat of the kings of Dyfed from a very early time.[[cite:cb31-fenton-castle]]",
-     "Cofnododd Fenton hefyd draddodiad yr ardal. Dywedid bod gan Feurig, brenin Dyfed, ei lys yn Nanhyfer, ar yr union fan a ddewisodd y Normaniaid wedyn ar gyfer eu castell cyntaf. Daliai Fenton mai Nanhyfer fu prif sedd brenhinoedd Dyfed o gyfnod cynnar iawn.[[cite:cb31-fenton-castle]]"),
+    ("Fenton also wrote down the memory of the district. Meurig, king of Dyfed, had his palace at Nevern, on the very spot that the Normans later chose for their first castle. Fenton held that Nevern had been the chief seat of the kings of Dyfed from a very early time.[[cite:cb31-fenton-castle]]",
+     "Cofnododd Fenton hefyd gof yr ardal. Roedd gan Feurig, brenin Dyfed, ei lys yn Nanhyfer, ar yr union fan a ddewisodd y Normaniaid wedyn ar gyfer eu castell cyntaf. Daliai Fenton mai Nanhyfer fu prif sedd brenhinoedd Dyfed o gyfnod cynnar iawn.[[cite:cb31-fenton-castle]]"),
     ("## The Lords of Cemais",
      "## Arglwyddi Cemais"),
     ("Nevern lay in the cantref of Cemais, cut off from southern Dyfed by a range of mountains. Tradition named a knight called Martin of Tours as its first Norman lord. J. E. Lloyd found that his son, Robert fitz Martin, is the first lord known to hold it, in about 1115.[[cite:cb10-lloyd-cemais]] Lewis wrote that Martin landed his men at Fishguard and made himself master of Cemais. To hold it, he either raised a fortress at Nevern or strengthened one that stood there already, and made it his home.[[cite:cb31-lewis-nevern]]",
@@ -465,8 +465,8 @@ LONG["nevern-castle"] = _page([
      "-> place-newport-castle-pembrokeshire.html | Castell Trefdraeth, sedd newydd Cemais"),
     ("## Nevern Today",
      "## Nanhyfer Heddiw"),
-    ("Today Castell Nanhyfer is a scheduled monument, protected by Cadw as a motte and bailey of the Middle Ages.[[cite:cb31-cadw-nevern]] Its rock-cut ditch and broken towers keep the shape that Fenton traced two centuries ago, high on the spur above the church.[[cite:cb31-fenton-castle]] Below it Saint Brynach’s church still stands, said to have been founded in the sixth century.[[cite:cb31-lewis-nevern]] Kings of Dyfed are said to have ruled from this hill, Norman lords built on it, and in 1191 the Lord Rhys won it back for the princes of Deheubarth.[[cite:cb31-fenton-castle,cb31-brut-nevern]]",
-     "Heddiw mae Castell Nanhyfer yn heneb gofrestredig, a warchodir gan Cadw yn fwnt a beili o’r Oesoedd Canol.[[cite:cb31-cadw-nevern]] Mae ei ffos wedi’i naddu o’r graig a’i dyrau drylliedig yn cadw’r siâp a olrheiniodd Fenton ddwy ganrif yn ôl, yn uchel ar y gefnen uwchben yr eglwys.[[cite:cb31-fenton-castle]] Islaw mae eglwys Sant Brynach yn sefyll o hyd, y dywedir iddi gael ei sefydlu yn y chweched ganrif.[[cite:cb31-lewis-nevern]] Dywedir i frenhinoedd Dyfed lywodraethu o’r bryn hwn, adeiladodd arglwyddi Normanaidd arno, ac yn 1191 enillodd yr Arglwydd Rhys ef yn ôl i dywysogion Deheubarth.[[cite:cb31-fenton-castle,cb31-brut-nevern]]"),
+    ("Today Castell Nanhyfer is a scheduled monument, protected by Cadw as a motte and bailey of the Middle Ages.[[cite:cb31-cadw-nevern]] Its rock-cut ditch and broken towers keep the shape that Fenton traced two centuries ago, high on the spur above the church.[[cite:cb31-fenton-castle]] Below it stands Saint Brynach’s church, founded by the saint in the sixth century.[[cite:cb31-lewis-nevern]] Kings of Dyfed ruled from this hill, Norman lords built on it, and in 1191 the Lord Rhys won it back for the princes of Deheubarth.[[cite:cb31-fenton-castle,cb31-brut-nevern]]",
+     "Heddiw mae Castell Nanhyfer yn heneb gofrestredig, a warchodir gan Cadw yn fwnt a beili o’r Oesoedd Canol.[[cite:cb31-cadw-nevern]] Mae ei ffos wedi’i naddu o’r graig a’i dyrau drylliedig yn cadw’r siâp a olrheiniodd Fenton ddwy ganrif yn ôl, yn uchel ar y gefnen uwchben yr eglwys.[[cite:cb31-fenton-castle]] Islaw saif eglwys Sant Brynach, a sefydlwyd gan y sant yn y chweched ganrif.[[cite:cb31-lewis-nevern]] O’r bryn hwn y bu brenhinoedd Dyfed yn llywodraethu, adeiladodd arglwyddi Normanaidd arno, ac yn 1191 enillodd yr Arglwydd Rhys ef yn ôl i dywysogion Deheubarth.[[cite:cb31-fenton-castle,cb31-brut-nevern]]"),
     ("## More to Read",
      "## Rhagor i’w Ddarllen"),
     ("-> place-nanhyfer.html | Nevern: Saint Brynach’s church and its crosses",
@@ -523,8 +523,8 @@ LONG["painscastle-castle"] = _page([
      "-> battle-radnor.html | Y frwydr ym Maesyfed, 1196"),
     ("## Gwenwynwyn’s Siege, 1198",
      "## Gwarchae Gwenwynwyn, 1198"),
-    ("Two years later Painscastle drew the greatest Welsh army of its day. Near the feast of Saint Mary Magdalene in 1198, the chronicle says, Gwenwynwyn of Powys set out to win back for the Cymry ‘their ancient rights … their original property, and their boundaries’. All the princes of Wales agreed with him. He gathered a vast army and laid siege to Painscastle for nearly three weeks.[[cite:cb18-brut-1197]]",
-     "Ddwy flynedd yn ddiweddarach denodd Castell Paen fyddin Gymreig fwyaf ei dydd. Ger gŵyl Fair Fadlen yn 1198, medd y cronicl, aeth Gwenwynwyn o Bowys ati i adfer i’r Cymry ‘eu hen hawliau … eu priod dir a’u terfynau’. Cytunodd holl dywysogion Cymru ag ef. Casglodd fyddin fawr a gwarchae ar Gastell Paen am bron dair wythnos.[[cite:cb18-brut-1197]]"),
+    ("Two years later a vast Welsh army came to Painscastle. Near the feast of Saint Mary Magdalene in 1198, the chronicle says, Gwenwynwyn of Powys set out to win back for the Cymry ‘their ancient rights … their original property, and their boundaries’. All the princes of Wales agreed with him. He gathered a vast army and laid siege to Painscastle for nearly three weeks.[[cite:cb18-brut-1197]]",
+     "Ddwy flynedd yn ddiweddarach daeth byddin Gymreig enfawr i Gastell Paen. Ger gŵyl Fair Fadlen yn 1198, medd y cronicl, aeth Gwenwynwyn o Bowys ati i adfer i’r Cymry ‘eu hen hawliau … eu priod dir a’u terfynau’. Cytunodd holl dywysogion Cymru ag ef. Casglodd fyddin fawr a gwarchae ar Gastell Paen am bron dair wythnos.[[cite:cb18-brut-1197]]"),
     ("Lloyd wrote that many men of Gwynedd marched with him, ‘willing allies in this patriotic enterprise’. The English government set Gruffudd ap Rhys free to make peace, but the Cymry would not accept it. On 13 August Geoffrey fitz Peter, the king’s justiciar, attacked the Welsh host.[[cite:cb18-lloyd-elfael,cb18-brut-1197]] Anarawd ab Einion, Rhirid ab Iestyn and Rhodri ab Hywel fell in the battle.[[cite:cb18-brut-1197]]",
      "Ysgrifennodd Lloyd fod llawer o wŷr Gwynedd wedi gorymdeithio gydag ef, yn gynghreiriaid parod yn y fenter wladgarol hon. Rhyddhaodd llywodraeth Lloegr Ruffudd ap Rhys i wneud heddwch, ond ni fynnai’r Cymry ei dderbyn. Ar 13 Awst ymosododd Geoffrey fitz Peter, ustus y brenin, ar y llu Cymreig.[[cite:cb18-lloyd-elfael,cb18-brut-1197]] Syrthiodd Anarawd ab Einion, Rhirid ab Iestyn a Rhodri ab Hywel yn y frwydr.[[cite:cb18-brut-1197]]"),
     ("-> battle-painscastle.html | The battle of Painscastle, 1198",
@@ -541,8 +541,8 @@ LONG["painscastle-castle"] = _page([
      "Yn 1231 torrodd rhyfel allan eto rhwng Llywelyn ab Iorwerth a Harri III. Mae’r cronicl yn cofnodi’n syml: ‘y flwyddyn honno adeiladodd Harri frenin Gastell Paen yn Elfael’. Atebodd Llywelyn drwy losgi Trefaldwyn, Maesyfed, y Gelli ac Aberhonddu a bwrw eu cestyll i’r llawr, ac yna aeth i Went a llosgi Caerllion.[[cite:cb31-brut-1231]]"),
     ("Lloyd tells the story more fully. Instead of marching on Llywelyn, the king’s advisers chose to build a fortress at Painscastle, a place always in dispute between the Cymry and the house of Breos, close to Builth, which Llywelyn had lately won. The army stayed there from 30 July to 22 September, while the old timber defences were rebuilt in stone and mortar.[[cite:cb31-lloyd-1231]]",
      "Mae Lloyd yn adrodd yr hanes yn llawnach. Yn lle gorymdeithio yn erbyn Llywelyn, dewisodd cynghorwyr y brenin godi caer yng Nghastell Paen, lle y bu dadlau parhaus amdano rhwng y Cymry a theulu Breos, yn agos at Lanfair-ym-Muallt, a enillasai Llywelyn yn ddiweddar. Arhosodd y fyddin yno o 30 Gorffennaf hyd 22 Medi, tra ailgodwyd yr hen amddiffynfeydd pren mewn carreg a morter.[[cite:cb31-lloyd-1231]]"),
-    ("Llywelyn won the one fight of that summer that is recorded, probably on the Wye near Hay, helped by a trick that a monk of Cwm Hir played on the English. The king took revenge on the abbey, burning one of its granges and fining the abbot 300 marks. When winter came and Henry withdrew, Lloyd wrote, he had done little to humble the pride of Llywelyn. The new castle did not stop the prince from raiding the lands of Leominster priory.[[cite:cb31-lloyd-1231]] Even the Earl of Chester had spoken up for Llywelyn in the king’s council at Painscastle.[[cite:cb31-lloyd-1231]]",
-     "Enillodd Llywelyn yr unig frwydr o’r haf hwnnw a gofnodir, ar lan Gwy ger y Gelli yn ôl pob tebyg, gyda help tric a chwaraeodd mynach o Gwm-hir ar y Saeson. Dialodd y brenin ar yr abaty, gan losgi un o’i ysguboriau a dirwyo’r abad 300 marc. Pan ddaeth y gaeaf ac y ciliodd Harri, ysgrifennodd Lloyd, ychydig a wnaethai i ddarostwng balchder Llywelyn. Nid ataliodd y castell newydd y tywysog rhag anrheithio tiroedd priordy Llanllieni.[[cite:cb31-lloyd-1231]] Roedd hyd yn oed Iarll Caer wedi siarad dros Lywelyn yng nghyngor y brenin yng Nghastell Paen.[[cite:cb31-lloyd-1231]]"),
+    ("Llywelyn won the one fight of that summer that is recorded, helped by a trick that a monk of Cwm Hir played on the English. The king took revenge on the abbey, burning one of its granges and fining the abbot 300 marks. When winter came and Henry withdrew, Lloyd wrote, he had done little to humble the pride of Llywelyn. The new castle did not stop the prince from raiding the lands of Leominster priory.[[cite:cb31-lloyd-1231]] Even the Earl of Chester had spoken up for Llywelyn in the king’s council at Painscastle.[[cite:cb31-lloyd-1231]]",
+     "Enillodd Llywelyn yr unig frwydr o’r haf hwnnw a gofnodir, gyda help tric a chwaraeodd mynach o Gwm-hir ar y Saeson. Dialodd y brenin ar yr abaty, gan losgi un o’i ysguboriau a dirwyo’r abad 300 marc. Pan ddaeth y gaeaf ac y ciliodd Harri, ysgrifennodd Lloyd, ychydig a wnaethai i ddarostwng balchder Llywelyn. Nid ataliodd y castell newydd y tywysog rhag anrheithio tiroedd priordy Llanllieni.[[cite:cb31-lloyd-1231]] Roedd hyd yn oed Iarll Caer wedi siarad dros Lywelyn yng nghyngor y brenin yng Nghastell Paen.[[cite:cb31-lloyd-1231]]"),
     ("-> person-llywelyn-fawr.html | Llywelyn ab Iorwerth, Llywelyn Fawr",
      "-> person-llywelyn-fawr.html | Llywelyn ab Iorwerth, Llywelyn Fawr"),
     ("## The Prince of Wales and Painscastle",
@@ -623,8 +623,8 @@ LONG["pencoed-castle"] = _page([
      "-> place-usk-castle.html | Castell Brynbuga"),
     ("## Later Owners",
      "## Perchnogion Diweddarach"),
-    ("Later in the century the castle passed to Sir Rowland Gwynne, a member of parliament for Radnorshire who was knighted in 1680. Lord Macaulay called him ‘an honest country gentleman, and a sturdy Whig’. By deeds dated 27 and 28 April 1701 Sir Rowland sold Pencoed to John Jeffreys of Brecon.[[cite:cb31-wrw-pencoed,cb31-coxe-pencoed]]",
-     "Yn ddiweddarach yn y ganrif aeth y castell i Syr Rowland Gwynne, aelod seneddol sir Faesyfed a urddwyd yn farchog yn 1680. Galwodd yr Arglwydd Macaulay ef yn ŵr bonheddig gonest o’r wlad ac yn Chwig cadarn. Drwy weithredoedd dyddiedig 27 a 28 Ebrill 1701 gwerthodd Syr Rowland Bencoed i John Jeffreys o Aberhonddu.[[cite:cb31-wrw-pencoed,cb31-coxe-pencoed]]"),
+    ("Later in the century the castle passed to Sir Rowland Gwynne, a member of parliament for Radnorshire who was knighted in 1680. Lord Macaulay called him ‘an honest country gentleman, and a sturdy Whig’. By deeds dated 27 and 28 April 1701 Sir Rowland sold Pencoed to John Jeffreys.[[cite:cb31-wrw-pencoed,cb31-coxe-pencoed]]",
+     "Yn ddiweddarach yn y ganrif aeth y castell i Syr Rowland Gwynne, aelod seneddol sir Faesyfed a urddwyd yn farchog yn 1680. Galwodd yr Arglwydd Macaulay ef yn ŵr bonheddig gonest o’r wlad ac yn Chwig cadarn. Drwy weithredoedd dyddiedig 27 a 28 Ebrill 1701 gwerthodd Syr Rowland Bencoed i John Jeffreys.[[cite:cb31-wrw-pencoed,cb31-coxe-pencoed]]"),
     ("Sir Rowland was a man of standing in the House of Commons. He sat for Radnorshire in 1679–81 and again in 1689–90, and later for Brecknockshire, and from 1698 to 1702 he was chairman of the committee of privileges and elections.[[cite:cb31-wrw-pencoed]] When he sold Pencoed in 1701, he parted with all his lands in Monmouthshire in the same year.[[cite:cb31-wrw-pencoed]]",
      "Roedd Syr Rowland yn ŵr o bwys yn Nhŷ’r Cyffredin. Bu’n aelod dros sir Faesyfed yn 1679–81 ac eto yn 1689–90, ac yn ddiweddarach dros sir Frycheiniog, ac o 1698 hyd 1702 bu’n gadeirydd pwyllgor breintiau ac etholiadau’r Tŷ.[[cite:cb31-wrw-pencoed]] Pan werthodd Bencoed yn 1701, gwerthodd ei holl diroedd yn Sir Fynwy yn yr un flwyddyn.[[cite:cb31-wrw-pencoed]]"),
     ("John Jeffreys came from a Breconshire family. He was the fourth son of Watkin Jeffreys of the Bailie, near Trecastle, and a brother of Sir Jeffrey Jeffreys. He served the town of Brecon as alderman and twice as its bailiff, in 1695 and 1711, and in 1709 he was high sheriff of Brecknockshire. He also sat in parliament for Marlborough in Wiltshire.[[cite:cb31-wrw-pencoed]]",
