@@ -412,7 +412,7 @@ def redirects(names):
             name = page if lang == "en" else "cy/" + page
             if name in names:
                 rules += [f"{src} {url_for(name)} 302" for src in (f"/{lang}/{folder}/", f"/{lang}/{folder}") if src != url_for(name)]
-    rules += ["/en/ / 302", "/en / 302"]
+    # /en/ and /en go home: hand-written in src/static/_redirects (a second rule for them is skipped by Cloudflare)
     # The Places and Kingdoms map moved from /en/map to /en/places/ (Ifan, 23 Nov 2026)
     if "map.html" in names:
         rules += ["/en/map /en/places/ 301"]   # /cy/map comes from the old Welsh name, above
@@ -428,6 +428,24 @@ def redirects(names):
                 folder = SECTIONS["library"][0 if lang == "en" else 1]
                 rules.append(f"/{lang}/{folder}/{book}* {url_for(name)} 301")
     return rules
+
+
+def order_redirects(text):
+    """_redirects with every exact rule first, then every rule with * or :name, each group in its first order;
+    comments stay with the rule under them. Returns (text, number of pattern rules). Cloudflare treats every rule after
+    the first pattern as a pattern and skips all past 100 (wrangler: "Maximum number of dynamic rules supported is 100")."""
+    head, static, dynamic, notes = [], [], [], []
+    for line in text.splitlines():
+        s = line.strip()
+        if not s or s.startswith("#"):
+            (notes if (static or dynamic) else head).append(line)
+            continue
+        src = s.split()[0]
+        (dynamic if ("*" in src or re.search(r":[A-Za-z]", src)) else static).extend(notes + [line])
+        notes = []
+    n = sum(1 for l in dynamic if l.strip() and not l.strip().startswith("#"))
+    body = head + static + ["", "# Rules with * or :name: Cloudflare needs these after every exact rule, at most 100."] + dynamic + notes
+    return "\n".join(body).rstrip("\n") + "\n", n
 
 
 # Library books removed for calling the Welsh Celts (Ifan, 18 November 2026); their old addresses forward (above).
