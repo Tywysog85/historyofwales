@@ -1,0 +1,78 @@
+"""Welsh Remedies (Ifan, 14 December 2026: "Make a section on Welsh remedies. A page about the Physicians of Myddfai.
+Add every Welsh remedy that you can."). The hub page remedies.html: the remedy long reads as cards at the top, the
+Physicians of Myddfai pages beside them, the short story below (hub rule: cards at top, story below; not a 10-minute
+page). Plan of 22 pages: /mnt/project-files/remedies/plan.md; each night adds its pages to CURES (newest first).
+Told as history, never as advice. In the Menu under Topics (NAV_GROUPS only).
+"""
+g = {}
+
+
+def setup(build_globals):
+    g.update(build_globals)
+
+
+# (link, label EN, label CY, title EN, title CY, line EN, line CY), newest first
+CURES = [
+    ("story-remedies-oxymel.html", "Long read", "Erthygl", "Honey, Vinegar, Mead and Ale: Oxymel and the Kitchen Cures", "Mêl, Finegr, Medd a Chwrw: Ocsimel a Meddyginiaethau’r Gegin",
+     "Oxymel, honey boiled with vinegar, and the cures of the Physicians built on honey, mead, ale and whey.",
+     "Ocsimel, mêl wedi’i ferwi gyda finegr, a meddyginiaethau’r Meddygon a seiliwyd ar fêl, medd, cwrw a maidd."),
+    ("story-remedies-wounds.html", "Long read", "Erthygl", "Wounds, Broken Bones and Bleeding", "Clwyfau, Esgyrn Toredig a Gwaedu",
+     "How the physicians of Rhys Gryg stopped bleeding, salved wounds and knit broken bones.",
+     "Sut yr ataliai meddygon Rhys Gryg waedu, eli’r clwyfau a chyfannu esgyrn toredig."),
+    ("story-remedies-bites-and-burns.html", "Long read", "Erthygl", "Bites, Stings and Burns", "Brathiadau, Pigiadau a Llosgiadau",
+     "The cures of Myddfai and the countryside for the mad dog, the adder, poison and burns.",
+     "Meddyginiaethau Myddfai a chefn gwlad at y ci cynddeiriog, y wiber, gwenwyn a llosgiadau."),
+]
+
+MYDDFAI = [
+    ("person-meddygon-myddfai.html", "People", "Pobl", "The Physicians of Myddfai", "Meddygon Myddfai",
+     "Rhiwallon and his sons, physicians to Rhys Gryg, and the family of healers after them.",
+     "Rhiwallon a’i feibion, meddygon Rhys Gryg, a’r teulu o iachawyr ar eu hôl."),
+    ("library-meddygon-myddfai.html", "The Library", "Y Llyfrgell", "Every Cure of the Physicians, in Full", "Pob Meddyginiaeth gan y Meddygon, yn Llawn",
+     "The Welsh of the Red Book of Hergest and the later book, beside John Pughe’s English of 1861.",
+     "Cymraeg Llyfr Coch Hergest a’r llyfr diweddarach, wrth ochr Saesneg John Pughe o 1861."),
+    ("legend-llynyfan.html", "Legend", "Chwedl", "The Lady of Llyn y Fan Fach", "Morwyn Llyn y Fan Fach",
+     "The lady of the lake who gave her son Rhiwallon the knowledge of healing.",
+     "Morwyn y llyn a roddodd i’w mab Rhiwallon wybodaeth iacháu."),
+    ("town-myddfai.html", "Village", "Pentref", "Myddfai", "Myddfai",
+     "The village at the foot of the Black Mountain where the Physicians lived and lie.",
+     "Y pentref wrth droed y Mynydd Du lle bu’r Meddygon yn byw ac yn gorwedd."),
+]
+
+STORY_EN = [
+    "## A Thousand Cures in the Welsh Tongue",
+    "Wales kept one of the great medical books of medieval Europe in its own language. In the thirteenth century Rhiwallon the physician and his sons Cadwgan, Gruffudd and Einion served Rhys Gryg, lord of Dinefwr, and their cures were written down so that their skill would not be lost. About 188 of them stand in the Red Book of Hergest, written about 1400, and a later book of 815 more was gathered by Hywel the Physician, a descendant of Einion. In 1861 John Pughe printed them all, in Welsh and English, for the Welsh Manuscripts Society.",
+    "Beside the Physicians stand the court physician of the Laws of Hywel Dda, the herbal of William Salesbury, the charmers and conjurors of the countryside, the healing wells and the bone-setters of Anglesey. Together they make the long story of Welsh healing.",
+    "## How These Pages Tell It",
+    "These pages tell the cures as history: what the Physicians of Myddfai and the healers after them prescribed, in their own words, and the world they worked in. This is history, not medical advice. The cures are grouped by the ailment they were meant for, and each page joins the cards at the top as it is written.",
+]
+
+STORY_CY = [
+    "## Mil o Feddyginiaethau yn yr Iaith Gymraeg",
+    "Cadwodd Cymru un o lyfrau meddygol mawr Ewrop yr Oesoedd Canol yn ei hiaith ei hun. Yn y drydedd ganrif ar ddeg gwasanaethai Rhiwallon feddyg a’i feibion Cadwgan, Gruffudd ac Einion Rys Gryg, arglwydd Dinefwr, ac ysgrifennwyd eu meddyginiaethau fel na chollid eu medr. Mae tua 188 ohonynt yn Llyfr Coch Hergest, a ysgrifennwyd tua 1400, a chasglwyd llyfr diweddarach o 815 arall gan Hywel Feddyg, un o ddisgynyddion Einion. Yn 1861 argraffodd John Pughe y cyfan, yn Gymraeg a Saesneg, i Gymdeithas Llawysgrifau Cymru.",
+    "Wrth ochr y Meddygon saif meddyg y llys yng Nghyfreithiau Hywel Dda, llysieulyfr William Salesbury, swynwyr a dynion hysbys cefn gwlad, y ffynhonnau iachus a meddygon esgyrn Môn. Gyda’i gilydd dyma hanes hir iacháu yng Nghymru.",
+    "## Sut yr Adroddir yr Hanes",
+    "Mae’r tudalennau hyn yn adrodd y meddyginiaethau fel hanes: yr hyn a ragnodai Meddygon Myddfai a’r iachawyr ar eu hôl, yn eu geiriau eu hunain, a’r byd y gweithient ynddo. Hanes yw hyn, nid cyngor meddygol. Mae’r meddyginiaethau wedi’u grwpio yn ôl yr anhwylder y bwriedid hwy ar ei gyfer, ac mae pob tudalen yn ymuno â’r cardiau ar y brig wrth iddi gael ei hysgrifennu.",
+]
+
+
+def _desk(rows):
+    bi = g["bi"]
+    return '<div class="ref-desk tp-reads">' + "".join(
+        f'<a href="{h}"><span class="n">{bi(le, lc)}</span><b>{bi(te, tc)}</b><span class="d">{bi(de, dc)}</span></a>'
+        for h, le, lc, te, tc, de, dc in rows) + "</div>"
+
+
+def page():
+    bi, section = g["bi"], g["section"]
+    main = (g["hero"]("medieval", f'<a href="index.html">{g["SITE"]}</a> / <a href="topics.html">{bi("Browse by topic", "Pori fesul pwnc")}</a>', "book",
+                      "Topics", "Pynciau", "Welsh Remedies", "Meddyginiaethau Cymreig",
+                      "The cures of the Physicians of Myddfai and the healers of Wales, from honey and vinegar to the bone-setters of Anglesey, told as history.",
+                      "Meddyginiaethau Meddygon Myddfai ac iachawyr Cymru, o fêl a finegr i feddygon esgyrn Môn, wedi’u hadrodd fel hanes.", art="arches")
+            + section(_desk(CURES), "The Cures", "Y Meddyginiaethau", top=True)
+            + section(_desk(MYDDFAI), "The Physicians of Myddfai", "Meddygon Myddfai")
+            + section(g["prose_bi"](STORY_EN, STORY_CY, "story prose"), "The Story of Welsh Healing", "Hanes Iacháu yng Nghymru"))
+    return g["page"]("remedies.html", "Welsh Remedies: the Physicians of Myddfai and old Welsh cures · History of Wales",
+                     "Old Welsh remedies as history: the cures of the Physicians of Myddfai, oxymel, wounds, bites and burns, herbs, charms and healing wells.",
+                     main, era="medieval", og_type="website", ld=g["RP"].ld_article("Welsh Remedies", "The cures of the Physicians of Myddfai and the healers of Wales"),
+                     track="page:remedies")
