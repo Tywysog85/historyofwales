@@ -280,7 +280,7 @@ FAQ = {
         ("When is Saint Cawrdaf’s feast day?",
          "His festival is 5 December, in many Welsh calendars and in the Welsh Primers of 1618 and 1633. At Abererch candles were lit on the eve of his feast, a custom recorded in Archaeologia Cambrensis in 1856.",
          "Pryd mae gŵyl Sant Cawrdaf?",
-         "Ei ŵyl yw 5 Rhagfyr, mewn llawer o galendrau Cymreig ac yn Llyfrau Gweddi Cymraeg 1618 a 1633. Yn Abererch cynheuid canhwyllau ar noswyl ei ŵyl, arfer a gofnodwyd yn Archaeologia Cambrensis yn 1856."),
+         "Ei ŵyl yw 5 Rhagfyr, mewn llawer o galendrau Cymreig ac yn Llyfrau Gweddi Cymraeg 1618 a 1633. Yn Abererch cyneuid canhwyllau ar noswyl ei ŵyl, arfer a gofnodwyd yn Archaeologia Cambrensis yn 1856."),
     ],
     "person-cewydd.html": [
         ("Who was Saint Cewydd?",

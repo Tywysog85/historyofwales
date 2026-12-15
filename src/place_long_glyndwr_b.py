@@ -70,7 +70,7 @@ LONG["pilleth"] = dict(
         "## Cynllun brwydr Owain",
         "Daeth Owain i lawr o’r mynyddoedd a sefyll ar un o’r bryniau ger Pyllalai, ac arweiniodd Edmund Mortimer ei wŷr yn hy i fyny’r llethr yn ei erbyn. Daeth llu cryf o Gymry dan Rys Gethin, un o gapteiniaid gorau Owain, arnynt yn ddirybudd, a phan gyfarfu’r ddwy fyddin mewn rhuthr mawr, trodd gwŷr Maelienydd yn rhengoedd Mortimer ei hun eu harfau ar y Saeson. Drylliwyd byddin Mortimer a’i gyrru i lawr dyffryn cul afon Llugwy.[[cite:bt-coflein-brynglas,bt-wylie1-pilleth,g19-bradley-pilleth]]",
         "## Mortimer yn ymuno ag Owain",
-        "Daliwyd Edmund Mortimer yn y frwydr, a thrinodd Owain ef â phob anrhydedd. Gan na allai dalu ei bridwerth, a’i fod yn chwerw yn erbyn Harri IV, ymunodd Mortimer ag Owain, a diwedd Tachwedd 1402 priododd Catrin, merch Owain.[[cite:lp-pilleth-coflein,bt-wylie1-pilleth,bt-brynglas-usk,g46-bradley-catrin,k5-ogs-1402]]",
+        "Daliwyd Edmund Mortimer yn y frwydr, a thriniodd Owain ef â phob anrhydedd. Gan na allai dalu ei bridwerth, a’i fod yn chwerw yn erbyn Harri IV, ymunodd Mortimer ag Owain, a diwedd Tachwedd 1402 priododd Catrin, merch Owain.[[cite:lp-pilleth-coflein,bt-wylie1-pilleth,bt-brynglas-usk,g46-bradley-catrin,k5-ogs-1402]]",
         "## Eglwys y Santes Fair",
         "Dywedir bod yr eglwys ar Fryn Glas yn dyddio o’r 14eg ganrif. Ynddi mae bedyddfaen wythochrog o’r 14eg ganrif, ffiol ddŵr sanctaidd o tua 1200 a chloch o tua 1450, a fwriwyd gan Richard le Beleyetere o Gaerwrangon ac sy’n dwyn y geiriau Sancta Radegunda ora pro nobis, ac mae ffynnon sanctaidd yn tarddu ar ochr ogleddol ei thŵr.[[cite:lp-pilleth-church,g19-friends-pilleth]]",
         "## Ymweld",

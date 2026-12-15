@@ -65,7 +65,7 @@ CITES = dict([
     _src("llyw2", "Wynne, the death of Lhewelyn ap Gruffydh", "Wynne, marw Llywelyn ap Gruffudd",
          "The History of Wales, Lhewelyn ap Gruffydh", *_BY,
          "At the bridge on the river (Irfon), Lhewelyn, unarmed, is run through by Adam Francton, who does not know him; ‘And thus fell this worthy Prince, the greatest, though the last of the British Blood’; the king of England ‘treated a lawful Prince like a Traytor, and exposed his crowned Head to the Derision of the Multitude’; Edward then built Conwy and Caernarfon castles.",
-         "Wrth y bont ar yr afon (Irfon), trywenir Llywelyn, heb arfau, gan Adam Francton, nad yw’n ei adnabod; ‘And thus fell this worthy Prince, the greatest, though the last of the British Blood’; trinodd brenin Lloegr dywysog cyfreithlon fel bradwr a dangos ei ben coronog i watwar y dyrfa; yna cododd Edward gestyll Conwy a Chaernarfon.",
+         "Wrth y bont ar yr afon (Irfon), trywenir Llywelyn, heb arfau, gan Adam Francton, nad yw’n ei adnabod; ‘And thus fell this worthy Prince, the greatest, though the last of the British Blood’; triniodd brenin Lloegr dywysog cyfreithlon fel bradwr a dangos ei ben coronog i watwar y dyrfa; yna cododd Edward gestyll Conwy a Chaernarfon.",
          _TCP),
     _src("blood", "Wynne, the Princes of Wales of English Blood", "Wynne, Tywysogion Cymru o Waed Seisnig",
          "The History of Wales, The Princes of Wales of English Blood", *_BY,
