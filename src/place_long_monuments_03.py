@@ -426,6 +426,6 @@ PLACES = [
 ]
 
 PHOTOS = {
- "llech-y-drybedd-nevern": ("Llech y Drybedd burial chamber, North Pembs. - geograph.org.uk - 227352.jpg", "Llech y Drybedd, the burial chamber on the high ground north of Nevern", "Llech y Drybedd, y siambr gladdu ar y tir uchel i’r gogledd o Nanhyfer", "ceridwen, CC BY-SA 2.0"),
+ "llech-y-drybedd-nevern": ("Llech-Y-TrypeddH8a.jpg", "Llech y Drybedd, the burial chamber on the high ground north of Nevern", "Llech y Drybedd, y siambr gladdu ar y tir uchel i’r gogledd o Nanhyfer", "Helge Klaus Rieder, CC0"),
  "cerrig-y-gof-newport": ("Cerrig y Gof chambered tomb - geograph.org.uk - 202375.jpg", "Cerrig y Gof, the ring of five chambers near Newport in Pembrokeshire", "Cerrig y Gof, y cylch o bum siambr ger Trefdraeth", "ceridwen, CC BY-SA 2.0"),
 }
