@@ -1,0 +1,30 @@
+"""Questions People Ask for the long read Honey, Vinegar, Mead and Ale: Oxymel and the Kitchen Cures of Wales (15 December 2026), from the page's own text."""
+
+FAQ = {
+    "story-remedies-oxymel.html": [
+        ("What is oxymel?",
+         "Honey boiled with vinegar. John Pughe used the word in his 1861 English of the Physicians of Myddfai, where section 64 of Howel the Physician’s book boils a red onion in oxymel, with oat malt, rue and red fennel, as a cure for deafness.",
+         "Beth yw ocsimel?",
+         "Mêl wedi’i ferwi gyda finegr. Defnyddiodd John Pughe y gair yn ei Saesneg o Feddygon Myddfai yn 1861, lle mae adran 64 o lyfr Hywel Feddyg yn berwi nionyn coch mewn ocsimel, gyda brag ceirch, rhiw a ffenigl coch, at fyddardod."),
+        ("How did the Physicians of Myddfai prepare honey for medicine?",
+         "Section 114 of Howel’s book boils one part honey with four parts spring water in a clean brass pot, skims off the wax and scum, and boils away the water, leaving clarified honey to keep in an earthen pot: ‘the best sort of honey for medicine or dietetic purposes’.",
+         "Sut y paratoai Meddygon Myddfai fêl at feddyginiaeth?",
+         "Mae adran 114 o lyfr Hywel yn berwi un rhan o fêl gyda phedair rhan o ddŵr ffynnon mewn crochan pres glân, yn codi’r cwyr a’r ewyn, ac yn berwi’r dŵr ymaith, gan adael mêl cras i’w gadw mewn llestr pridd, ‘goreu o bob mel’ mewn meddyginiaethau a bwydydd."),
+        ("Did the Physicians of Myddfai use mead in their cures?",
+         "Yes. Herbs were steeped in wine, ale, cider or mead, often with a choice: ‘if there be no wine, then ale, or mead’. One cure pours a gallon of strong old mead on buck bean and broom seed, and against the plague marigold was taken in wine, vinegar, strong mead or strong old ale.",
+         "A ddefnyddiai Meddygon Myddfai fedd yn eu meddyginiaethau?",
+         "Do. Mwydid llysiau mewn gwin, cwrw, seidr neu fedd, yn aml gyda dewis: os nad oedd gwin, cwrw neu fedd. Mae un feddyginiaeth yn tywallt galwyn o hen fedd cryf ar ffa’r gors a had banadl, a rhag y pla cymerid gold Mair mewn gwin, aesel, medd cryf neu hen gwrw cryf."),
+        ("What are the three medicines of the Physicians of Myddfai?",
+         "A medical proverb printed in 1861 from the book of Iaco ab Dewi names them: ‘The three medicines of the Physicians of Myddvai, water, honey, and labour.’ Another names ‘the three victuals of health, honey, butter, and milk’.",
+         "Beth yw tair meddyginiaeth Meddygon Myddfai?",
+         "Mae dihareb feddygol a argraffwyd yn 1861 o lyfr Iaco ab Dewi yn eu henwi: ‘Tair meddyginiaeth Meddygon Myddfai, dwr, mel, a llafur.’ Mae un arall yn enwi ‘tri enllyn iechyd, mel, ymenyn, a llaeth’."),
+        ("What do the laws of Hywel Dda say about bees and mead?",
+         "That ‘the origin of bees is from paradise’, so that the mass cannot be sung without their wax. A mother-hive was worth twenty-four pence. The king’s court had a mead-brewer who held his land free and had a third of the wax from the mead vat, and a vat of mead paid to the king was worth six score pence.",
+         "Beth a ddywed cyfreithiau Hywel Dda am wenyn a medd?",
+         "Mai o baradwys y mae tarddiad gwenyn, fel na ellir canu’r offeren heb eu cwyr. Roedd mamwenynfa’n werth pedair ceiniog ar hugain. Roedd gan lys y brenin feddydd a ddaliai ei dir yn rhydd ac a gâi draean y cwyr o’r cerwyn fedd, ac roedd cerwyn fedd a delid i’r brenin yn werth chweugain ceiniog."),
+        ("What was John Dillwyn Llewelyn’s Oxymel process?",
+         "A photographic process he invented in 1856 at Penllergare, near Swansea. It used honey to keep glass negatives ready, so that a photographer no longer had to carry a darkroom tent into the hills.",
+         "Beth oedd proses Oxymel John Dillwyn Llewelyn?",
+         "Proses ffotograffig a ddyfeisiodd yn 1856 ym Mhenlle’r-gaer, ger Abertawe. Defnyddiai fêl i gadw negatifau gwydr yn barod, fel nad oedd rhaid i ffotograffydd gario pabell dywyll i’r bryniau mwyach."),
+    ],
+}
