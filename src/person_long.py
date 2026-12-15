@@ -54,6 +54,7 @@ for _c in CASTLES:
     except ModuleNotFoundError as _err:
         if _err.name != "person_long_castle_" + _c:
             raise
+FILES.append(importlib.import_module("person_long_fishlock"))  # Jess Fishlock, full ten-minute page (14 Dec 2026)
 FILES.append(importlib.import_module("person_long_fychan"))  # Llywelyn ap Gruffudd Fychan as one story (Ifan, 4 Dec 2026)
 FILES.append(importlib.import_module("saintpages"))  # every Welsh saint with a page (src/saintpages.py)
 
@@ -143,6 +144,8 @@ def grow(short):
             LONG[k] = dict(LONG[k], en=list(LONG[k]["en"]) + list(v["en"]), cy=list(LONG[k]["cy"]) + list(v["cy"]))
             _FIVE_DONE.add(k)
     _five.weave(LONG, "person", "src/person_long_*.py")  # pages rewoven into one story (src/woven_*.py)
+    import person_pics_sport as _pps  # pictures through the sports people's stories (Ifan, 14 Dec 2026)
+    _pps.place(LONG)
 
 
 def check(people):

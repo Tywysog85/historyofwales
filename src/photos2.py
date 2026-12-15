@@ -172,6 +172,7 @@ PERSON_PHOTOS_MORE = {
  'alun-wyn-jones': ('Alun_Wyn_Jones_2019.jpg', 'Alun Wyn Jones', 'Alun Wyn Jones', 'Senedd Cymru / Welsh Parliament, CC BY 2.0'),
  'geraint-thomas': ('Geraint_Thomas_-_Deutschland_Tour_2018_(2).jpg', 'Geraint Thomas', 'Geraint Thomas', 'Nicola, CC BY-SA 4.0'),
  'gareth-bale': ('2022_FIFA_World_Cup_United_States_1–1_Wales_-_(32)_(cropped).jpg', 'Gareth Bale at the 2022 World Cup', 'Gareth Bale yng Nghwpan y Byd 2022', 'Hossein Zohrevand, CC BY 4.0'),
+ 'jess-fishlock': ('Jess Fishlock Gotham v Seattle 8 Nov 2026-108.jpg', 'Jess Fishlock playing for Seattle Reign, November 2026', 'Jess Fishlock yn chwarae i Seattle Reign, Tachwedd 2026', 'Bryan Berlin, CC BY-SA 4.0'),
  'lauren-price': ('Lauren_Price_in_2021.png', 'Lauren Price', 'Lauren Price', 'National Lottery Good Causes, CC BY 3.0'),
  'red-lady-of-paviland': ('Red_Lady_of_Paviland_from_feet.jpg', 'The bones of the Red Lady, stained with ochre', 'Esgyrn y Ddynes Goch, wedi’u lliwio ag ocr', 'Ethan Doyle White, CC BY-SA 3.0'),
  'caswallon': ('Cassivellaunus,_New_York_Public_Library,_version2.jpg', 'Cassivellaunus, from an old print', 'Caswallon, o hen brint', 'New York Public Library, CC BY-SA 4.0'),

@@ -308,7 +308,7 @@ _s("cb27-rcahmw-carew-barlow", "RCAHMW, Pembrokeshire", "CBHC, Sir Benfro", "An 
    "In the evidence given at Carew on 24 April in the ninth year of Charles I, ‘William Barlow, of Creswell, esq., aged 65, spoke of the "
    "occupation of the castle and premises by Sir John Carew some fifteen years previously’, and said that when Sir John Carew died the "
    "castle was in decay.",
-   "Yn y dystiolaeth a roddwyd yng Nghaeriw ar 24 Ebrill ym nawfed flwyddyn Siarl I, ‘siaradodd William Barlow, o Creswell, ysw., 65 oed, "
+   "Yn y dystiolaeth a roddwyd yng Nghaeriw ar 24 Ebrill yn nawfed flwyddyn Siarl I, ‘siaradodd William Barlow, o Creswell, ysw., 65 oed, "
    "am Syr John Carew yn byw yn y castell a’r tiroedd rhyw bymtheng mlynedd ynghynt’, a dywedodd fod y castell yn dadfeilio pan fu farw "
    "Syr John Carew.",
    _RCPU)

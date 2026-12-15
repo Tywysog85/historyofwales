@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-14", "Jess Fishlock: a New Page", "Jess Fishlock: Tudalen Newydd",
+     "A new page on Jess Fishlock, the girl from Llanrumney who won 166 caps and scored 48 goals for Wales, both records, won the Champions League twice and scored Wales’s first goal at a women’s major tournament.",
+     "Tudalen newydd am Jess Fishlock, y ferch o Lanrhymni a enillodd 166 o gapiau a sgorio 48 gôl i Gymru, y ddau’n record, a enillodd Gynghrair y Pencampwyr ddwywaith ac a sgoriodd gôl gyntaf Cymru mewn twrnamaint mawr i fenywod.",
+     "person-jess-fishlock.html"),
     ("2026-12-15", "New Page: Aled Jones", "Tudalen Newydd: Aled Jones",
      "A new page tells the story of the boy treble of Bangor Cathedral whose Walking in the Air reached the top five in 1985, and the singer and broadcaster he became.",
      "Mae tudalen newydd yn adrodd hanes bachgen trebl Eglwys Gadeiriol Bangor y cyrhaeddodd ei Walking in the Air y pump uchaf yn 1985, a’r canwr a’r darlledwr a ddaeth ohono.",

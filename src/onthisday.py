@@ -1300,8 +1300,8 @@ CITES.update({
 
 OTD += [
  ("07-16", 1989, "born", "Gareth Bale", "Gareth Bale",
-  "Born in Cardiff. Wales’ most capped player and greatest goalscorer, he led his country to the semi-finals of Euro 2016 and to the World Cup in 2022.",
-  "Ganed yng Nghaerdydd. Y chwaraewr â’r mwyaf o gapiau a phrif sgoriwr Cymru erioed, arweiniodd ei wlad i rownd gynderfynol Ewro 2016 ac i Gwpan y Byd yn 2022.",
+  "Born in Cardiff. The Wales men’s record holder for caps and goals, he led his country to the semi-finals of Euro 2016 and to the World Cup in 2022.",
+  "Ganed yng Nghaerdydd. Deiliad y recordiau am y nifer fwyaf o gapiau a goliau i dîm dynion Cymru, arweiniodd ei wlad i rownd gynderfynol Ewro 2016 ac i Gwpan y Byd yn 2022.",
   "person-gareth-bale.html", "g84-wo50-bale,g68-bbc-gbal-home,g39-rte-bale,g60-wshof-rush,g18-bbc-wal-bel,tb-wc22-f365"),
 ]
 

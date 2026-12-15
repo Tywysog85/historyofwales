@@ -1083,9 +1083,23 @@ SECTION_LINES = {
 }
 
 
+def _section_groups():
+    """The Menu groups, plus the two overview pages whose Menu heading was split or folded away (Ifan, 14 Dec 2026):
+    Places and Maps now covers the Places and the Maps and Days Out headings; Legends (the Stories Overview) keeps the
+    legends, the Mabinogion, the Triads and the long reads, which now sit under other headings."""
+    groups = {en: (cy, links) for en, cy, links in g["NAV_GROUPS"]}
+    every = {x[0]: x for _, (_, links) in groups.items() for x in links}
+    out = [(en, cy, links) for en, (cy, links) in groups.items()]
+    if "Places and Maps" not in groups and "Places" in groups:
+        out.append(("Places and Maps", "Lleoedd a Mapiau", groups["Places"][1] + groups.get("Maps and Days Out", ("", []))[1]))
+    if "Legends" not in groups:
+        out.append(("Legends", "Chwedlau", [every[h] for h in ("legends.html", "mabinogion.html", "triads.html", "stories.html", "local-stories.html") if h in every]))
+    return out
+
+
 def section_pages(have):
     out = {}
-    for en, cy, links in g["NAV_GROUPS"]:
+    for en, cy, links in _section_groups():
         if en not in SECTION_PAGES:
             continue
         name, era, _ = SECTION_PAGES[en]

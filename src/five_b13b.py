@@ -211,7 +211,7 @@ _c("f13b-lafc-bale", ("LAFC", "LAFC"), "Gareth Bale Announces Retirement From Pr
     "winner, he won 21 trophies from 2013; with LAFC he scored the equaliser, with LAFC down a man, in the 128th minute "
     "of the 2022 MLS Cup Final against Philadelphia, sending the match to penalties, which LAFC won for the club’s first "
     "MLS Cup; for Wales he made 111 appearances from 2006; he made his professional debut at 16 with Southampton in 2006 "
-    "and moved to Tottenham Hotspur in 2007, scoring 42 goals in 146 appearances from 2007 to 2013 and being named in the "
+    "and moved to Tottenham Hotspur in 2007, scoring 42 goals in 146 Premier League appearances from 2007 to 2013 and being named in the "
     "2011 UEFA Team of the Year; he helped lead Wales to the 2022 World Cup, their first in 64 "
     "years, and into the round of 16 of the 2020 European Championship; he captained Wales in Qatar and scored the "
     "equaliser in the 1–1 draw with the United States on 21 November; his last international match was against England "
@@ -222,7 +222,7 @@ _c("f13b-lafc-bale", ("LAFC", "LAFC"), "Gareth Bale Announces Retirement From Pr
     "UEFA bum gwaith, ac 21 o dlysau o 2013 ymlaen; gyda LAFC sgoriodd y gôl i unioni’r sgôr, a LAFC ddyn yn brin, yn "
     "y 128fed munud o Rownd Derfynol Cwpan MLS 2022 yn erbyn Philadelphia, gan anfon y gêm i giciau o’r smotyn, a "
     "enillodd LAFC am Gwpan MLS cyntaf y clwb; i Gymru chwaraeodd 111 o weithiau o 2006 ymlaen; chwaraeodd yn broffesiynol gyntaf yn 16 oed gyda Southampton yn "
-    "2006 a symud i Tottenham Hotspur yn 2007, gan sgorio 42 gôl mewn 146 o gemau o 2007 hyd 2013 a’i enwi yn Nhîm y "
+    "2006 a symud i Tottenham Hotspur yn 2007, gan sgorio 42 gôl mewn 146 o gemau’r Uwch Gynghrair o 2007 hyd 2013 a’i enwi yn Nhîm y "
     "Flwyddyn UEFA 2011; helpodd i arwain Cymru i "
     "Gwpan y Byd 2022, y cyntaf ers 64 mlynedd, ac i rownd yr 16 olaf ym Mhencampwriaeth Ewrop 2020; bu’n gapten ar "
     "Gymru yn Qatar a sgoriodd y gôl i unioni yn y gêm gyfartal 1–1 â’r Unol Daleithiau ar 21 Tachwedd; ei gêm "
@@ -939,7 +939,7 @@ ADD["person:gareth-bale"] = dict(
         "He had first pulled on the red shirt in 2006, and across those years he played 111 times for his country, and "
         "helped to take Wales to the 2022 World Cup and to the last sixteen of the European Championship of 2020.[[cite:f13b-lafc-bale]]",
         "## The Road from Southampton",
-        "Long before those last games, the boy from Cardiff had made his way through the English game. He made his professional debut for Southampton in 2006, at sixteen, and moved to Tottenham Hotspur the next year. In six seasons at Spurs, from 2007 to 2013, he scored 42 goals in 146 games, and in 2011 he was named in the UEFA Team of the Year, among the finest players in Europe.[[cite:f13b-lafc-bale]]",
+        "Long before those last games, the boy from Cardiff had made his way through the English game. He made his professional debut for Southampton in 2006, at sixteen, and moved to Tottenham Hotspur the next year. In six seasons at Spurs, from 2007 to 2013, he scored 42 goals in 146 Premier League games, and in 2011 he was named in the UEFA Team of the Year, among the finest players in Europe.[[cite:f13b-lafc-bale]]",
         "From there he went to Madrid, and in nine years in Spain he won trophy after trophy, five Champions Leagues among them. It was one of the great careers in the history of the game, and he played every part of it as a proud son of Wales.[[cite:f13b-lafc-bale]]",
         "## The Header in Los Angeles",
         "In June 2022, after nine years with Real Madrid, Bale joined Los Angeles FC in Major League Soccer. He played 13 "
@@ -972,7 +972,7 @@ ADD["person:gareth-bale"] = dict(
         "cyntaf. Gwisgodd y crys coch gyntaf yn 2006, a thros y blynyddoedd hynny chwaraeodd 111 o weithiau dros ei wlad, a "
         "helpu i fynd â Chymru i Gwpan y Byd 2022 ac i’r un ar bymtheg olaf ym Mhencampwriaeth Ewrop 2020.[[cite:f13b-lafc-bale]]",
         "## Y ffordd o Southampton",
-        "Ymhell cyn y gemau olaf hynny, roedd y bachgen o Gaerdydd wedi gwneud ei ffordd drwy’r gêm yn Lloegr. Chwaraeodd yn broffesiynol gyntaf i Southampton yn 2006, yn un ar bymtheg oed, a symud i Tottenham Hotspur y flwyddyn wedyn. Mewn chwe thymor gyda Spurs, o 2007 hyd 2013, sgoriodd 42 gôl mewn 146 o gemau, ac yn 2011 fe’i henwyd yn Nhîm y Flwyddyn UEFA, ymhlith chwaraewyr gorau Ewrop.[[cite:f13b-lafc-bale]]",
+        "Ymhell cyn y gemau olaf hynny, roedd y bachgen o Gaerdydd wedi gwneud ei ffordd drwy’r gêm yn Lloegr. Chwaraeodd yn broffesiynol gyntaf i Southampton yn 2006, yn un ar bymtheg oed, a symud i Tottenham Hotspur y flwyddyn wedyn. Mewn chwe thymor gyda Spurs, o 2007 hyd 2013, sgoriodd 42 gôl mewn 146 o gemau’r Uwch Gynghrair, ac yn 2011 fe’i henwyd yn Nhîm y Flwyddyn UEFA, ymhlith chwaraewyr gorau Ewrop.[[cite:f13b-lafc-bale]]",
         "Oddi yno aeth i Madrid, ac mewn naw mlynedd yn Sbaen enillodd dlws ar ôl tlws, pum Cynghrair y Pencampwyr yn eu plith. Roedd yn un o yrfaoedd mawr hanes y gêm, a chwaraeodd bob rhan ohoni’n fab balch i Gymru.[[cite:f13b-lafc-bale]]",
         "## Y peniad yn Los Angeles",
         "Ym Mehefin 2022, wedi naw mlynedd gyda Real Madrid, ymunodd Bale â Los Angeles FC yn Major League Soccer. "

@@ -522,7 +522,7 @@ ADD["A Welsh grammar in Milan"] = dict(en=[
     "## Yn y pla",
     "Ym Milan dewiswyd Gruffydd gan y Cardinal Carlo Borromeo yn un o’i gyffeswyr. Yn 1567 daeth yn ddiwinydd yr eglwys gadeiriol, ac yn 1571 yn ganon.[[cite:pt-grobert-dwb]] Ym mhla 1576 a 1577 cyfarfu’n wythnosol â’r meddyg Ludovico Settala, i gydlynu ymateb yr eglwys a’r coleg meddygol i anghenion dinasyddion ei ran ef o Filan.[[cite:pt-grobert-dwb]]",
     "## Doctor Gruffydd",
-    "Roedd wedi ennill doethuriaeth cyn 1571, ond ni wyddys eto ymhle.[[cite:pt-grobert-dwb]] Bu hefyd yn gaplan i leiandy, yn sensor, yn oruwchwyliwr addysg yn athrofeydd Milan ac yn gennad ar ran Borromeo. Tua mis Tachwedd 1582 caniataodd Borromeo iddo roi’r gorau i bregethu yn yr eglwys gadeiriol, ac wedi marw Borromeo gwasanaethodd yr archesgobion Gaspare Visconti a Federico Borromeo.[[cite:pt-grobert-dwb]]",
+    "Roedd wedi ennill doethuriaeth cyn 1571, ond ni wyddys eto ymhle.[[cite:pt-grobert-dwb]] Bu hefyd yn gaplan i leiandy, yn sensor, yn oruchwyliwr addysg yn athrofeydd Milan ac yn gennad ar ran Borromeo. Tua mis Tachwedd 1582 caniataodd Borromeo iddo roi’r gorau i bregethu yn yr eglwys gadeiriol, ac wedi marw Borromeo gwasanaethodd yr archesgobion Gaspare Visconti a Federico Borromeo.[[cite:pt-grobert-dwb]]",
     "## Y cyntaf o’i fath",
     "Gramadeg Gruffydd oedd y gramadeg Cymraeg printiedig cyntaf, ac mae’n un o weithiau Cymraeg pwysicaf y Dadeni.[[cite:pt-grobert-dwb]] Argraffwyd ei ran gyntaf, Dosparth Byrr, ym Milan yn 1567 yng ngwasg Vincenzo Girardoni, ar ffurf deialog rhwng ‘Gr’, Gruffydd ei hun, a ‘Mo’, ei ewythr Morys Clynnog.[[cite:pt-grobert-dwb]]",
     "## Cerddi a Cicero",

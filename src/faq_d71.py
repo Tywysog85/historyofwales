@@ -176,7 +176,7 @@ FAQ = {
         ("How did Wales qualify for Qatar?",
          "In the play-off semi-final in Cardiff on 24 March 2022 Bale scored twice to beat Austria 2–1. In the final on 5 June 2022 his free kick was headed into his own net by Andriy Yarmolenko of Ukraine, and Wayne Hennessey made nine saves and was named man of the match.",
          "Sut y cyrhaeddodd Cymru Qatar?",
-         "Yn rownd gynderfynol y gemau ail gyfle yng Nghaerdydd ar 24 Mawrth 2022 sgoriodd Bale ddwywaith i guro Awstria 2–1. Yn y rownd derfynol ar 5 Mehefin 2022 penwyd ei gic rydd i’w rwyd ei hun gan Andriy Yarmolenko o Wcráin, a gwnaeth Wayne Hennessey naw arbediad a’i enwi’n seren y gêm."),
+         "Yn rownd gynderfynol y gemau ail gyfle yng Nghaerdydd ar 24 Mawrth 2022 sgoriodd Bale ddwywaith i guro Awstria 2–1. Yn y rownd derfynol ar 5 Mehefin 2022 peniwyd ei gic rydd i’w rwyd ei hun gan Andriy Yarmolenko o Wcráin, a gwnaeth Wayne Hennessey naw arbediad a’i enwi’n seren y gêm."),
         ("What happened at the 1958 World Cup?",
          "In Sweden Wales drew all three group games and beat Hungary in a play-off. In the quarter-final at Gothenburg, without the injured John Charles, they held Brazil until the 66th minute, when Pelé scored his first goal at a World Cup. Brazil won 1–0.",
          "Beth ddigwyddodd yng Nghwpan y Byd 1958?",

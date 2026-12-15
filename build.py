@@ -581,55 +581,52 @@ NAV_GROUPS = [
                          ("onthisday.html", "On this day", "Ar y dydd hwn"),
                          ("today.html", "Today’s picture to share", "Llun heddiw i’w rannu"),
                          ("whatsnew.html", "What’s new", "Beth sy’n newydd"),
-                         ("wales-today.html", "Wales Today: news and politics", "Cymru Heddiw: newyddion a gwleidyddiaeth"),  # its own page (Ifan, 3 Dec 2026)
-                         ("forum.html", "The forum: ask and share", "Y fforwm: gofyn a rhannu"),
                          ("shop.html", "Shop and support the site", "Siop a chefnogi’r wefan")]),
     # the twelve ages, each with its dates, so a newcomer can tell the Age of Kings from the Age of Princes (Ifan, 2026-11-12)
     ("The twelve ages", "Y deuddeg oes", [(f'era-{x["id"]}.html', x["en"], x["cy"], x["spanEn"], x["spanCy"]) for x in D.ERAS]),
-    # Nine headings after the ages (Ifan, 24 Nov 2026: "organise the menu better"), about 5 to 8 links each. Nothing was taken out:
-    # the overlapping pairs share one link here (library.html holds the old texts too, documents.html the sources, quiz.html the weekly quiz),
-    # and the Books and authors periods are one click away on books-and-authors.html. The Welsh overseas page sits under Places and maps (Ifan, 23 Nov 2026).
+    # Menu order and groups (Ifan, 14 Dec 2026): Start Here, Twelve Ages, People, Places, Maps and Days Out, Topics, Long Reads,
+    # Books and Sources, Language and Learning, 3D and Pictures, News and Community, Play last. Places and Maps split in two;
+    # Legends joins Topics; the Mabinogion and the Triads sit with the old texts; Ride with Glyndŵr is under Play.
     ("People", "Pobl", [("people.html", "People", "Pobl"),
-                         ("kings.html", "Kings and princes", "Brenhinoedd a thywysogion"),
                          ("kings-chart.html", "Who ruled Wales when?", "Pwy oedd yn rheoli Cymru, a phryd?"),
+                         ("kings.html", "Kings and princes", "Brenhinoedd a thywysogion"),
                          ("family-trees.html", "Royal family trees", "Coed teulu brenhinol"),
                          ("saints.html", "Saints of Wales", "Seintiau Cymru"),
                          ("family-history.html", "Your Welsh family", "Eich teulu Cymreig")]),
-    ("Topics", "Pynciau", [("topics.html", "Browse by topic", "Pori fesul pwnc"),
-                         ("battles.html", "Battles of Wales", "Brwydrau Cymru"),
-                         ("topic-buildings.html", "Houses and buildings", "Tai ac adeiladau"),
-                         ("laws.html", "The Laws of Hywel Dda", "Cyfreithiau Hywel Dda"),
-                         ("symbols.html", "Symbols and traditions", "Symbolau a thraddodiadau"),
-                         ("firsts.html", "Welsh world firsts", "Cymru oedd y cyntaf")]),
-    # Menu tidy (Ifan, 13 Dec 2026): Triads to Books and Sources, Long Reads a heading of their own, this heading now "Legends"
-    ("Legends", "Chwedlau", [("explore-stories.html", "Stories Overview", "Trosolwg o’r Straeon"),
-                         ("legends.html", "Legends", "Chwedlau"),
-                         ("mabinogion.html", "The Mabinogion", "Y Mabinogion")]),
-    ("Long Reads", "Erthyglau", [("stories.html", "All long reads", "Pob erthygl"),
-                         ("local-stories.html", "Local Stories", "Straeon Lleol")]),
-    ("Places and Maps", "Lleoedd a Mapiau", [("explore-places.html", "Places Overview", "Trosolwg o’r Lleoedd"),
+    ("Places", "Lleoedd", [("explore-places.html", "Places Overview", "Trosolwg o’r Lleoedd"),
                          ("map.html", "Places and Kingdoms", "Lleoedd a Theyrnasoedd"),
-                         ("towns.html", "Towns and villages", "Trefi a phentrefi"),
-                         ("royal-palaces.html", "The Royal Palaces of Wales", "Llysoedd Brenhinol Cymru"),
                          ("cantrefi.html", "The Cantrefi of Wales", "Cantrefi Cymru"),
+                         ("royal-palaces.html", "The Royal Palaces of Wales", "Llysoedd Brenhinol Cymru"),
+                         ("towns.html", "Towns and villages", "Trefi a phentrefi"),
                          ("castles.html", "Castles of Wales", "Cestyll Cymru"),
                          ("churches.html", "Cathedrals, Abbeys and Churches", "Eglwysi Cadeiriol, Abatai ac Eglwysi"),
-                         ("dams-and-reservoirs.html", "Dams and Reservoirs", "Argaeau a Chronfeydd Dŵr"),
                          ("monuments.html", "Monuments of Wales", "Henebion Cymru"),
+                         ("dams-and-reservoirs.html", "Dams and Reservoirs", "Argaeau a Chronfeydd Dŵr"),
                          ("museums.html", "Museums", "Amgueddfeydd"),
                          ("universities.html", "Universities and Colleges", "Prifysgolion a Cholegau"),
-                         ("maps.html", "Maps through time", "Mapiau drwy’r oesoedd"),
+                         ("welsh-overseas.html", "The Welsh overseas", "Y Cymry tramor")]),
+    ("Maps and Days Out", "Mapiau a Diwrnodau Allan", [("maps.html", "Maps through time", "Mapiau drwy’r oesoedd"),
                          ("town-place-name-map.html", "Place-Name Map", "Map Enwau Lleoedd"),
                          ("sites.html", "Scheduled Monuments Map", "Map Henebion Cofrestredig"),
                          ("visit.html", "Plan a day out", "Cynllunio diwrnod allan"),
                          ("trails.html", "Themed trails", "Llwybrau thema"),
-                         ("then-and-now.html", "Then and now", "Ddoe a heddiw"),
-                         ("welsh-overseas.html", "The Welsh overseas", "Y Cymry tramor")]),
+                         ("then-and-now.html", "Then and now", "Ddoe a heddiw")]),
+    ("Topics", "Pynciau", [("topics.html", "Browse by topic", "Pori fesul pwnc"),
+                         ("battles.html", "Battles of Wales", "Brwydrau Cymru"),
+                         ("laws.html", "The Laws of Hywel Dda", "Cyfreithiau Hywel Dda"),
+                         ("topic-buildings.html", "Houses and buildings", "Tai ac adeiladau"),
+                         ("symbols.html", "Symbols and traditions", "Symbolau a thraddodiadau"),
+                         ("legends.html", "Legends", "Chwedlau"),
+                         ("firsts.html", "Welsh world firsts", "Cymru oedd y cyntaf")]),
+    ("Long Reads", "Erthyglau", [("stories.html", "All long reads", "Pob erthygl"),
+                         ("local-stories.html", "Local Stories", "Straeon Lleol"),
+                         ("explore-stories.html", "Stories Overview", "Trosolwg o’r Straeon")]),
     ("Books and Sources", "Llyfrau a Ffynonellau", [("explore-books.html", "Books Overview", "Trosolwg o’r Llyfrau"),
-                         ("books.html", "The great books of Wales", "Llyfrau mawr Cymru"),
-                         ("library.html", "The old books and texts", "Yr hen lyfrau a’r testunau"),
                          ("manuscripts.html", "Medieval manuscripts", "Llawysgrifau canoloesol"),
+                         ("library.html", "The old books and texts", "Yr hen lyfrau a’r testunau"),
+                         ("mabinogion.html", "The Mabinogion", "Y Mabinogion"),
                          ("triads.html", "The Welsh Triads", "Trioedd Ynys Prydain"),
+                         ("books.html", "The great books of Wales", "Llyfrau mawr Cymru"),
                          ("documents.html", "Sources and key documents", "Ffynonellau a dogfennau allweddol"),
                          ("archives.html", "Archives and sources", "Archifau a ffynonellau"),
                          ("literature.html", "Welsh literature", "Llenyddiaeth Gymraeg"),
@@ -645,11 +642,14 @@ NAV_GROUPS = [
                          ("teachers.html", "For teachers", "I athrawon"),
                          ("school-trails.html", "School Trails and Quizzes", "Llwybrau a Chwisiau Ysgol")]),
     ("In 3D and Pictures", "Mewn 3D a Lluniau", [("explore-3d.html", "3D and Pictures Overview", "Trosolwg 3D a Lluniau"), ("courts.html", "Wales in 3D", "Cymru mewn 3D"),
-                         ("ride-glyndwr.html", "Ride with Glyndŵr, 1400", "Marchogaeth gyda Glyndŵr, 1400"), ("gallery.html", "Photo gallery", "Oriel luniau"), ("videos.html", "Videos", "Fideos"),
+                         ("gallery.html", "Photo gallery", "Oriel luniau"), ("videos.html", "Videos", "Fideos"),
                          ("picture-credits.html", "Picture credits", "Cydnabod y lluniau")]),
+    ("News and Community", "Newyddion a Chymuned", [("wales-today.html", "Wales Today: news and politics", "Cymru Heddiw: newyddion a gwleidyddiaeth"),
+                         ("forum.html", "The forum: ask and share", "Y fforwm: gofyn a rhannu")]),
     ("Play", "Chwarae", [("play.html", "All games", "Pob gêm"), ("daily.html", "Daily challenge", "Her y dydd"), ("quiz.html", "Quizzes", "Cwisiau"),
                          ("map-game.html", "Where in Wales?", "Ble yng Nghymru?"), ("pairs.html", "Word pairs", "Parau geiriau"), ("hero.html", "Which figure from history are you?", "Pa ffigwr o hanes ydych chi?"),
-                         ("journey.html", "Your journey", "Eich taith")]),
+                         ("journey.html", "Your journey", "Eich taith"),
+                         ("ride-glyndwr.html", "Ride with Glyndŵr, 1400", "Marchogaeth gyda Glyndŵr, 1400")]),
 ]
 NAV_MORE = [x[:3] for g in NAV_GROUPS for x in g[2] if len(x) != 4]  # the same links as one flat list
 SEARCH_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>'
@@ -1576,7 +1576,9 @@ def date_cy(d):
     t = re.sub(r" and ", " a ", t)
     t = re.sub(r"\bBC\b", "CC", t)
     t = re.sub(r"\bAD ", "OC ", t)
-    return t
+    t = re.sub(r"\bwedi yr? ", "wedi’r ", t)   # "after the 6th century" -> "wedi’r 6ed ganrif"
+    import cy_dates_rule  # whole period labels: "medieval", "late 1100s", "New Stone Age to Roman" (audit 14 Dec 2026 evening, M7)
+    return cy_dates_rule.period_cy(t) or t
 
 
 def arthur_circle(slug):
@@ -2690,9 +2692,33 @@ def buyl(who, title, det=""):
             f' · <a href="{e(b[1])}" target="_blank" rel="noopener nofollow">AbeBooks</a></span>')
 
 
+# The Cymraeg side of the English notes in a work's (details): titles, publishers and names stay as written (audit 14 Dec 2026 evening, L3)
+DET_CY = [(r"\blater editions from Y Lolfa\b", "argraffiadau diweddarach gan Y Lolfa"), (r", later editions\b", ", argraffiadau diweddarach"),
+          (r"\bfirst published in Welsh as (.+?), (\d{4})", r"cyhoeddwyd gyntaf yn Gymraeg fel \1, \2"),
+          (r"\bfirst published in Welsh by (.+?), (\d{4})", r"cyhoeddwyd gyntaf yn Gymraeg gan \1, \2"),
+          (r"\bsecond and revised edition\b", "ail argraffiad diwygiedig"), (r"\brevised edition (\d{4})", r"argraffiad diwygiedig \1"),
+          (r"\bin the Library on this site\b", "yn Llyfrgell y wefan hon"), (r"\bin this site’s Library\b", "yn Llyfrgell y wefan hon"),
+          (r"\bearly ninth century\b", "dechrau’r nawfed ganrif"), (r"^ninth century\b", "y nawfed ganrif"),
+          (r"\babout AD (\d+)", r"tua \1 OC"), (r"\babout (\d+) BC\b", r"tua \1 CC"), (r"\bc\. (\d+) AD\b", r"tua \1 OC"),
+          (r"\bc\. (\d+) BC\b", r"tua \1 CC"), (r"^AD (\d+);", r"\1 OC;"),
+          (r"\btranslated by\b", "cyfieithwyd gan"), (r"\btrans\. (?=[A-Z])", "cyf. "), (r"\bLatin text\b", "testun Lladin"),
+          (r"\bonline, (?:from|as of) January 2026\b", "ar-lein, o fis Ionawr 2026"),
+          (r"\bonline record of the historic places of Wales\b", "cofnod ar-lein o leoedd hanesyddol Cymru"),
+          (r"^book ([IVXL]+), line (\d+)", r"llyfr \1, llinell \2"), (r" in Six Old English Chronicles", " yn Six Old English Chronicles"),
+          (r"\b(\d{4}) and (\d{4})\b", r"\1 a \2")]
+
+
+def det_cy(det):
+    """A work's (details) with its English notes in Cymraeg; the same text when there is nothing to change."""
+    t = det
+    for a, b in DET_CY:
+        t = re.sub(a, b, t)
+    return t.replace("gan Gwasg ", "gan Wasg ")
+
+
 def refd(det):
-    """The (details) after a work's title; nothing when a book has no details."""
-    return f'<span class="ref-d">({e(det)})</span>' if det else ""
+    """The (details) after a work's title; nothing when a book has no details. Cymraeg pages get the notes in Cymraeg (det_cy)."""
+    return f'<span class="ref-d">({bi(det, det_cy(det))})</span>' if det else ""
 
 
 OFF_SHELF = {"Rowland Jones"}   # authors kept off the Books and authors shelf
@@ -2799,7 +2825,7 @@ def bookshelf_page():
     # Y Lolfa, the Talybont press (src/ylolfa.py): every book on the shelf with a ylolfa.com link, each pointing to its place below
     yl = [(sid, it) for sid in order for it in works[sid] if len(it) > 6 and "ylolfa.com/" in it[6]]
     yl_lis = "".join(f'<li><span class="ref-w">{e(it[1])}</span>, <a href="{e(it[6])}" target="_blank" rel="noopener"><cite>{e(it[2])}</cite> ↗</a> '
-                     f'<span class="ref-d">({e(it[3])})</span><span class="ref-n">{bi(it[4], it[5])}</span>'
+                     f'{refd(it[3])}<span class="ref-n">{bi(it[4], it[5])}</span>'
                      f'<span class="ref-on">{bi("On the shelf:", "Ar y silff:")} <a href="{shelf_at(bid(it))}">{bi(*heads[sid])}</a></span></li>' for sid, it in yl)
     yl_sec = (f'<section class="refs shelf" id="ylolfa" aria-labelledby="h-ylolfa"><h2 id="h-ylolfa">{bi(*YLF.SECTION)}</h2>'
               f'<p class="refs-i">{bi(*YLF.INTRO)}</p><p><a class="btn" href="https://www.ylolfa.com/" target="_blank" rel="noopener">ylolfa.com ↗</a></p>'
@@ -7770,6 +7796,9 @@ def main():
     pages.update(SCH.pages())  # school trails and quizzes (src/schooltrails.py)
     pages.update(TPK.pages())  # teacher packs, one for each age (src/teachpacks.py)
     pages.update(EP.pages())  # a page for every event on the timeline (src/eventpages.py)
+    _steps_bad = EP.check_steps()   # Earlier/Later links in date order (evening audit, 14 Dec 2026, I2)
+    if _steps_bad:
+        raise SystemExit("Event Earlier/Later links out of date order:\n  " + "\n  ".join(_steps_bad[:20]))
     pages.update(TOWNP.pages(pages.keys()))  # a history page for every town and village (src/townpages.py)
     pages.update(RP.pages(pages.keys()))
     for _en, (_pg, _era, _pic) in RP.SECTION_PAGES.items():   # the section pages take the picture of their main page

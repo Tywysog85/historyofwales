@@ -169,7 +169,8 @@ NOT_A_STOP = {"enlli", "epynt", "penygwryd", "cerrigbach", "pontnewydd", "offasd
 # How long to spend, where the rule of thumb is wrong (minutes)
 MINS = {"dinasemrys": 75, "trerceiri": 90, "caerytwr": 75, "carregcennen": 90, "stfagans": 180, "bigpit": 150, "caernarfon": 105, "conwy": 105,
         "caerffili": 105, "treffynnon": 45, "rhaglan": 90, "tintern": 75, "stdavids": 90, "blaenavon": 75, "orme": 75, "dolaucothi": 105, "castellhenllys": 90,
-        "botanic": 120, "library": 60, "dinorwig": 60, "senedd": 45, "wmc": 30, "stadiwm": 75, "dinasbran": 120, "druids-circle-penmaenmawr": 150, "eliseg": 15, "pontcysyllte": 45, "yrysgwrn": 75, "llanystumdwy": 45}
+        "botanic": 120, "library": 60, "dinorwig": 60, "senedd": 45, "wmc": 30, "stadiwm": 75, "dinasbran": 120, "druids-circle-penmaenmawr": 150, "eliseg": 15, "pontcysyllte": 45, "yrysgwrn": 75, "llanystumdwy": 45,
+        "rhondda-heritage-park": 90, "tenby-museum": 90}
 # Hilltops reached on foot: the planner drives to the car park the walk starts from (the stop's note names it), so the
 # drive time and the Directions button lead there, not to the summit (audit, 28 Nov 2026, item 3).
 PARK_AT = {"dinasbran": (52.97029, -3.17211),   # East Street car park, Llangollen (OpenStreetMap)
@@ -218,6 +219,18 @@ HOURS = {
     "c-weobley-castle": ((570, 1050, 1080), (570, 990, 1020)),
     "x-manorbier": ((600, 930, 960), (600, 0, 0)),
     "yrysgwrn": ((630, 900, 960), (630, 0, 0)),
+    # evening audit, 14 Dec 2026 (official pages checked that day): Denbigh Castle 10 to 4 in winter, Friday to Sunday (Cadw;
+    # weekdays in WINTER_SHUT); the National Trust's Aberdulais, Penrhyn Castle, Plas Newydd (Anglesey) and Llanerchaeron
+    # houses and gardens closed in winter; Tenby Museum 1 November to 31 March Tuesday to Friday 10 to 3:30, last entry 3, so
+    # a 90-minute visit starts by 2 (tenbymuseum.org.uk); Rhondda Heritage Park open Tuesday to Saturday, underground tours
+    # hourly from 10 to 3, up to 90 minutes (rctcbc.gov.uk)
+    "c-denbigh-castle": ((570, 990, 1020), (600, 930, 960)),
+    "aberdulais-tin-works": ((600, 930, 1020), (600, 0, 0)),
+    "penrhyn": ((600, 930, 1020), (600, 0, 0)),
+    "x-plasnewydd": ((600, 930, 1020), (600, 0, 0)),
+    "x-llanerchaeron": ((600, 930, 1020), (600, 0, 0)),
+    "tenby-museum": ((600, 900, 960), (600, 840, 930)),
+    "rhondda-heritage-park": ((600, 900, 990), (600, 900, 990)),
 }
 _DAY = ((600, 930, 960), (600, 930, 960))
 # Hill walks that start in a town: daylight only, like open land (audit, 11 Dec 2026: a 1 PM start from Conwy put the
@@ -227,14 +240,23 @@ DAYLIGHT = {"deganwy", "eigiau"}
 
 # Weekdays a place is shut from November to March (0 = Sunday, as JavaScript's getDay): visitplan.js warns when today is
 # one of them (audit, 14 Dec 2026; Cadw and pembrokeshirecoast.wales, checked that day). The stop's note in visit.py says it too.
-WINTER_SHUT = {"castellhenllys": [1, 2], "tretower": [1, 2], "cricieth": [1, 2, 3, 4], "cardigan": [0, 1, 2]}
+WINTER_SHUT = {"castellhenllys": [1, 2], "tretower": [1, 2], "cricieth": [1, 2, 3, 4], "cardigan": [0, 1, 2],
+               # evening audit, 14 Dec 2026: Denbigh Castle closed Monday to Thursday (Cadw, 2 Nov to 29 Mar); Rhuddlan Castle
+               # closed every day (Cadw, 2 Nov to 24 Mar); National Wool Museum closed Mondays in winter (Museum Wales);
+               # Tenby Museum open Tuesday to Friday (1 Nov to 31 Mar)
+               "c-denbigh-castle": [1, 2, 3, 4], "rhuddlan": [0, 1, 2, 3, 4, 5, 6], "x-wool": [1], "tenby-museum": [0, 1, 6]}
+# Weekdays a place is shut all year (0 = Sunday): Swansea Museum and National Museum Cardiff on Mondays (except bank
+# holidays), Rhondda Heritage Park on Sundays and Mondays (evening audit, 14 Dec 2026; official pages checked that day).
+WEEK_SHUT = {"swansea-museum": [1], "national-museum-cardiff": [1], "rhondda-heritage-park": [0, 1]}
 
 
 def hours(pid, who, entry):
     """(summer, winter) opening hours as (opens, last entry, closes), plus the winter closed weekdays where there are any,
     or None when the place has no set hours."""
     h = _hours(pid, who, entry)
-    return h + (WINTER_SHUT[pid],) if h and pid in WINTER_SHUT else h
+    if h and (pid in WINTER_SHUT or pid in WEEK_SHUT):   # [2] winter closed weekdays, [3] closed weekdays all year (visitplan.js)
+        return h + (WINTER_SHUT.get(pid, []), WEEK_SHUT.get(pid, []))
+    return h
 
 
 def _hours(pid, who, entry):
@@ -717,6 +739,9 @@ def winter_cut(S, route, start):
                 m = close - ta
                 ne = f"In winter it closes at {hm(close)}, so this day gives it {dur(m)}; in summer there is time to stay longer."
                 nc = f"Yn y gaeaf mae’n cau am {hm(close)}, felly mae’r diwrnod hwn yn rhoi {dur(m, True)} iddo; yn yr haf mae amser i aros yn hirach."
+                if len(WINTER_SHUT.get(s["id"], [])) == 7:   # shut all winter, seen from outside (Rhuddlan; evening audit, 14 Dec 2026, M9)
+                    ne = f"In winter, allow {dur(m)} to see the castle from the bridge."
+                    nc = f"Yn y gaeaf, caniatewch {dur(m, True)} i weld y castell o’r bont."
                 old = s.get("note") or ["", ""]
                 S2[j] = dict(s, m=m, note=[(old[0] + " " + ne).strip(), (old[1] + " " + nc).strip()])
                 changed = True

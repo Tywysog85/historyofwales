@@ -115,7 +115,7 @@ CITES = {
         short=("National Library of Wales", "Llyfrgell Genedlaethol Cymru"),
         t="Tithe maps", by=("National Library of Wales, family history help", "Llyfrgell Genedlaethol Cymru, help hanes teulu"),
         note=("Drawn for every parish after the Tithe Commutation Act of 1836; the apportionments give landowner, tenant, field names, use and acreage. More than 1,200 maps for Wales can be searched on Places of Wales.",
-              "Fe’u lluniwyd ar gyfer pob plwyf ar ôl Deddf Cymudo’r Degwm 1836; mae’r rhanniadau’n rhoi’r tirfeddiannwr, y tenant, enwau’r caeau, eu defnydd a’u maint. Gellir chwilio mwy na 1,200 o fapiau Cymru ar wefan Lleoedd Cymru."),
+              "Fe’u lluniwyd ar gyfer pob plwyf ar ôl Deddf Cymudo’r Degwm 1836; mae’r rhaniadau’n rhoi’r tirfeddiannwr, y tenant, enwau’r caeau, eu defnydd a’u maint. Gellir chwilio mwy na 1,200 o fapiau Cymru ar wefan Lleoedd Cymru."),
         url="https://www.library.wales/catalogues-searching/help-to-search/family-history-help/tithe-maps", lang="en"),
     "fam-wills": dict(
         short=("National Library of Wales", "Llyfrgell Genedlaethol Cymru"),

@@ -116,6 +116,9 @@
      least late, then shortest; go() drops a stop that still cannot be reached in time and fills the day again. */
   var MON = new Date().getMonth() + 1, WIN = MON >= 11 || MON <= 2, WIN2 = MON >= 11 || MON <= 3;   /* WIN2: the weekday closures run November to March */
   function hrs(s) { return s.h ? s.h[WIN ? 1 : 0] : null; }
+  /* shut today: a winter weekday closure (h[2], November to March) or one that holds all year (h[3]) (evening audit, 14 Dec 2026) */
+  var TODAY = new Date().getDay();
+  function shutToday(s) { return !!(s.h && ((WIN2 && s.h[2] && s.h[2].indexOf(TODAY) >= 0) || (s.h[3] && s.h[3].indexOf(TODAY) >= 0))); }
   function sim(route, start, t0, len) {
     var t = t0, prev = start, lunch = D.L[len][5], rows = [];
     route.forEach(function (j) {
@@ -251,8 +254,7 @@
       '<p class="vp-time"><time>' + hm(ta) + "</time> – <time>" + hm(tl) + "</time> · " + T("about " + dur(s.m) + " here", "tua " + dur(s.m) + " yma") + "</p>" +
       "<h3>" + name + '</h3><p class="vp-d">' + esc(T(s.dEn, s.dCy)) + '</p><p class="vp-meta">' + meta + "</p>" +
       (s.note ? '<p class="vp-note">' + esc(T(s.note[0], s.note[1])) + "</p>" : "") +
-      (WIN2 && s.h && s.h[2] && s.h[2].indexOf(new Date().getDay()) >= 0 ? '<p class="vp-note vp-late">' + T("Closed today: in winter this place shuts on some weekdays (see above). Plan it for another day, or remove it.",
-        "Ar gau heddiw: yn y gaeaf mae’r lle hwn ar gau ar rai diwrnodau o’r wythnos (gweler uchod). Cynlluniwch ef ar gyfer diwrnod arall, neu tynnwch ef.") + "</p>" : "") +
+      (shutToday(s) ? '<p class="vp-note vp-late">' + T("Closed today. Choose another stop.", "Ar gau heddiw. Dewiswch arhosfan arall.") + "</p>" : "") +
       (lateH && !lateH[2] ? '<p class="vp-note vp-late">' + T("Closed at this time of year: check the official page for any special opening days, or remove it.",
         "Ar gau yr adeg hon o’r flwyddyn: gwiriwch y dudalen swyddogol am unrhyw ddiwrnodau agor arbennig, neu tynnwch ef.") + "</p>" :
        lateH && !lateH[0] ? '<p class="vp-note vp-late">' + T("Best seen in daylight: this day reaches it after " + hm(lateH[1]) + ". Leave earlier, or remove it.",
@@ -279,7 +281,7 @@
     if (d) lis.push('<li class="vp-drive">' + T(d + " min drive, about " + m + (m > 1 ? " miles" : " mile"), d + " munud yn y car, tua " + m + " milltir") + "</li>");
     lis.push('<li class="vp-mark"><time>' + hm(t) + "</time><span>" + esc(d ? T("Back at " + startName[0], "Yn ôl i’r man cychwyn, " + startName[1]) : T("Finish in " + startName[0], "Gorffen yn " + startName[1])) + "</span></li>");
     var n = route.length;
-    var sum = '<p class="vp-sum"><b>' + T(n + " stops", n + " arhosfan") + "</b><span>" + T(dur(road) + " on the road, about " + mi + " miles", dur(road) + " ar y ffordd, tua " + mi + " milltir") +
+    var sum = '<p class="vp-sum"><b>' + T(n + (n === 1 ? " stop" : " stops"), n + " arhosfan") + "</b><span>" + T(dur(road) + " on the road, about " + mi + " miles", dur(road) + " ar y ffordd, tua " + mi + " milltir") +
       "</span><span>" + T("Leave at " + hm(t0) + ", back by about " + hm(t), "Gadael am " + hm(t0) + ", yn ôl erbyn tua " + hm(t)) + "</span></p>";
     var addOpts = S.map(function (s, i) { return route.indexOf(i) < 0 ? '<option value="' + esc(T(s.en, s.cy)) + '">' : ""; }).join("");
     return '<h2 class="sub-h" tabindex="-1" id="vp-h">' + esc(T("Your day from " + startName[0], "Eich diwrnod: " + startName[1])) + "</h2>" +
@@ -379,15 +381,18 @@
     var pins = st.p ? st.p.map(function (id) { return IX[id]; }) : [];
     /* plan, put the stops in the order that keeps to opening hours, and leave out a stop the day still reaches after its
        last entry (never the start or a place the reader added), then fill the day again */
-    var ex = st.x.slice(), keep = {}, lo = s.first != null ? 1 : 0, route;
+    /* a start at a place that the reader then removed: the place stays the starting point on the map, but is no longer
+       the first stop (evening audit, 14 Dec 2026: "Remove" and "Show me another" put it straight back) */
+    var first = s.first != null && st.x.indexOf(S[s.first].id) < 0 ? s.first : null;
+    var ex = st.x.slice(), keep = {}, lo = first != null ? 1 : 0, route;
     pins.forEach(function (j) { keep[j] = 1; });
-    if (s.first != null) keep[s.first] = 1;
-    S.forEach(function (x, j) {   /* closed before the day could even reach it */
+    if (first != null) keep[first] = 1;
+    S.forEach(function (x, j) {   /* closed before the day could even reach it, or shut today */
       var h = hrs(x);
-      if (h && !keep[j] && Math.max(st.t + drive(s.ll, [x.lat, x.lon]), h[0]) > h[1]) ex.push(x.id);
+      if (!keep[j] && ((h && Math.max(st.t + drive(s.ll, [x.lat, x.lon]), h[0]) > h[1]) || shutToday(x))) ex.push(x.id);
     });
     for (var tries = 0; tries < 40; tries++) {
-      route = fit(plan(s.ll, st.len, st.k, st.f, st.o, ex, s.first, pins, !st.nf), s.ll, st.t, st.len, lo);
+      route = fit(plan(s.ll, st.len, st.k, st.f, st.o, ex, first, pins, !st.nf), s.ll, st.t, st.len, lo);
       var rows = sim(route, s.ll, st.t, st.len).rows, worst = null;
       rows.forEach(function (r) { if (r.late && !keep[r.j] && (!worst || r.late > worst.late)) worst = r; });
       if (!worst) break;
@@ -468,9 +473,13 @@
       if (b.dataset.swap) to = now.filter(function (x) { return ids.indexOf(x) < 0; })[0] || null;
       if (!to && now.length) to = now[Math.min(at, now.length - 1)];
       var li = to ? outEl.querySelector('.vp-stop[data-id="' + to + '"]') : null, h3 = li ? li.querySelector("h3") : null;
-      var said = h3 ? h3.textContent : "";
-      announce(b.dataset.swap ? (said ? T(gone + " replaced by " + said + ".", "Rhoddwyd " + said + " yn lle " + gone + ".") : T(gone + " removed.", "Tynnwyd " + gone + "."))
-                         : T(gone + " removed." + (said ? " Next stop: " + said + "." : ""), "Tynnwyd " + gone + "." + (said ? " Yr arhosiad nesaf: " + said + "." : "")));
+      var said = h3 ? h3.textContent : "", still = now.indexOf(id) >= 0, none = T("No alternative stop is available.", "Nid oes arhosfan arall ar gael.");
+      /* say only what really happened (evening audit, 14 Dec 2026): never "X replaced by X" */
+      if (to === id) said = "";
+      announce(still ? none
+             : b.dataset.swap ? (said ? T(gone + " replaced by " + said + ".", "Rhoddwyd " + said + " yn lle " + gone + ".") : T(gone + " removed. ", "Tynnwyd " + gone + ". ") + none)
+             : T(gone + " removed." + (said ? " Next stop: " + said + "." : ""), "Tynnwyd " + gone + "." + (said ? " Yr arhosiad nesaf: " + said + "." : "")));
+      if (still) { var nb = outEl.querySelector('.vp-stop[data-id="' + id + '"] .vp-links'); if (nb && !nb.querySelector(".vp-none")) nb.insertAdjacentHTML("beforebegin", '<p class="vp-note vp-late vp-none">' + esc(none) + "</p>"); }
       if (h3) { h3.tabIndex = -1; h3.focus({ preventScroll: true }); li.scrollIntoView({ block: "nearest" }); }
       else { var back = outEl.querySelector(".vp-plan"); if (back) back.scrollIntoView({ block: "nearest" }); }
     } else if (b.id === "vp-print") {

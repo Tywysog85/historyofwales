@@ -545,7 +545,7 @@ ADD["Battle of Bryn Glas"] = dict(en=[
     "## Y rhai a syrthiodd",
     "Ymhlith y meirw ar ochr Lloegr roedd pedwar marchog, Syr Kinard de la Bere a Syr Robert Whitney yn eu plith, a daliwyd Syr Thomas Clanvow gyda Mortimer.[[cite:bt-coflein-brynglas,g19-annals-owain]]",
     "## Cymru’n codi",
-    "Cododd y fuddugoliaeth frwdfrydedd mawr ymhlith y Cymry, ac ymunodd cannoedd a fuasai’n petruso ag Owain. Cludwyd y newydd ar frys i Loegr, a gorchmynnwyd siryfion un sir ar hugain i gyfarfod â’r brenin yn Lichfield.[[cite:g19-bradley-pilleth,bt-wylie1-pilleth]] Aed â Mortimer ei hun i fynyddoedd Caernarfon, lle trinodd Owain ef â phob anrhydedd a pharch.[[cite:bt-wylie1-pilleth]]",
+    "Cododd y fuddugoliaeth frwdfrydedd mawr ymhlith y Cymry, ac ymunodd cannoedd a fuasai’n petruso ag Owain. Cludwyd y newydd ar frys i Loegr, a gorchmynnwyd siryfion un sir ar hugain i gyfarfod â’r brenin yn Lichfield.[[cite:g19-bradley-pilleth,bt-wylie1-pilleth]] Aed â Mortimer ei hun i fynyddoedd Caernarfon, lle triniodd Owain ef â phob anrhydedd a pharch.[[cite:bt-wylie1-pilleth]]",
     "## Pridwerth a phriodas",
     "Ym mis Medi 1402 bu bron i Harri IV gael ei ladd mewn storm wrth arwain taith frenhinol i Gymru. Ar 11 Tachwedd talwyd pridwerth o 10,000 o farciau i Owain am Reginald Grey. Ar 30 Tachwedd priododd Mortimer â Chatrin, ac ar 13 Rhagfyr datganodd ei gefnogaeth i Owain i arglwyddi’r Mers.[[cite:k5-ogs-1402]]",
     "## Yr eglwys ar Fryn Glas",
