@@ -107,6 +107,13 @@ ALL = ALL + _T.PEOPLE  # Theophilus Jones, historian of Brecknockshire, 4 Decemb
 import people2w as _W
 ALL = ALL + _W.PEOPLE  # ab Ithel and W. Llewelyn Williams, defenders of Iolo, 5 December 2026 (src/people2w.py)
 
+import people2sp_gerald_davies as _SP_GERALD_DAVIES
+ALL = ALL + _SP_GERALD_DAVIES.PEOPLE  # sport pages night 1, 15 December 2026 (src/people2sp_gerald_davies.py)
+import people2sp_liza_burgess as _SP_LIZA_BURGESS
+ALL = ALL + _SP_LIZA_BURGESS.PEOPLE  # sport pages night 1, 15 December 2026 (src/people2sp_liza_burgess.py)
+import people2sp_billy_boston as _SP_BILLY_BOSTON
+ALL = ALL + _SP_BILLY_BOSTON.PEOPLE  # sport pages night 1, 15 December 2026 (src/people2sp_billy_boston.py)
+
 # tuples in the site's people format: (slug, era, dates, nameEn, nameCy, epithetEn, epithetCy, bioEn, bioCy, wikipediaTitle)
 PEOPLE_NEW = [(p["id"], p["era"], p["d"], p["en"], p["cy"], p["eEn"], p["eCy"], p["bEn"], p["bCy"], p["w"]) for p in ALL]
 PEOPLE_LONG = {p["id"]: (p["lEn"], p["lCy"]) for p in ALL}

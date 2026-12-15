@@ -85,33 +85,6 @@ GROW["cwmhir"] = dict(en=[
 
 
 
-GROW["talley"] = dict(en=[
-    "## The White Canons",
-    "The canons the Lord Rhys brought here between 1184 and 1189 were Premonstratensians, the White Canons, and Talley was the only house of their order ever founded in Wales. An ambitious church was planned, a Latin cross 73 metres long, but short funds and quarrels with the Cistercians of Ystrad Fflur and Hendy-gwyn cut the work back.[[cite:g06-castlewales-talley,g04-cadw-talley]]",
-    "## Among the wooded hills",
-    "The ruined tower rises among beautiful hills at the head of the two lakes that give the village its name, Talyllychau. Half of it still stands, the north and east walls of the crossing reaching 24 metres.[[cite:g06-castlewales-talley,g04-coflein-talley,g06-cadw-lb-talley]]",
-    "## The parish church",
-    "After the abbey was dissolved in 1536 its presbytery and choir served as the parish church until 1773, and then the ruins became a quarry for the builders of the district. In 1933 they were placed in the care of the Commissioners of H.M. Works.[[cite:g06-cadw-lb-talley,g04-cadw-talley]]",
-    "## Emanuel Bowen, the mapmaker",
-    "The mapmaker Emanuel Bowen was born in south Wales in 1693 or 1694. He was apprenticed to the globe and instrument maker Charles Price, and in 1729 he brought out his own New and Accurate Map of South Wales, with five views of Welsh towns. About 1747 he became geographer to King George II, and he liked to fill his maps with notes on the history, soil, trade and towns of the places they showed.[[cite:g73-gac-bowen]]",
-    "## Atlases",
-    "He drew seventy maps for his Complete System of Geography of 1744–47, and with Thomas Kitchin he made county maps for the Large English Atlas of 1760. He died in 1767, and his son Thomas was an engraver and mapmaker too.[[cite:g73-gac-bowen]]",
-    "## The princes’ abbey",
-    "Talyllychau lies five and a half miles north of Llandeilo. The princes descended from the Lord Rhys went on supporting the abbey, and his great-grandson Rhys Fychan was buried here in 1271.[[cite:g06-castlewales-talley]]",
-], cy=[
-    "## Y Canoniaid Gwynion",
-    "Premonstratensiaid, y Canoniaid Gwyn, oedd y canoniaid a ddaeth yr Arglwydd Rhys yma rhwng 1184 a 1189, a Thalyllychau oedd yr unig dŷ o’u hurdd a sefydlwyd erioed yng Nghymru. Cynlluniwyd eglwys uchelgeisiol, croes Ladin 73 metr o hyd, ond cwtogodd prinder arian a chwerylon â Sistersiaid Ystrad Fflur a’r Hendy-gwyn ar y gwaith.[[cite:g06-castlewales-talley,g04-cadw-talley]]",
-    "## Ymhlith y bryniau coediog",
-    "Mae’r tŵr adfeiliedig yn codi ymhlith bryniau hardd ym mhen y ddau lyn sy’n rhoi ei enw i’r pentref, Talyllychau. Mae hanner ohono’n dal i sefyll, a muriau gogleddol a dwyreiniol y groesfa’n cyrraedd 24 metr.[[cite:g06-castlewales-talley,g04-coflein-talley,g06-cadw-lb-talley]]",
-    "## Eglwys y plwyf",
-    "Wedi diddymu’r abaty yn 1536 bu ei bresbyteri a’i gôr yn eglwys y plwyf hyd 1773, ac yna aeth yr adfeilion yn chwarel i adeiladwyr yr ardal. Yn 1933 fe’u rhoddwyd yng ngofal Comisiynwyr Gweithfeydd Ei Fawrhydi.[[cite:g06-cadw-lb-talley,g04-cadw-talley]]",
-    "## Emanuel Bowen, y gwneuthurwr mapiau",
-    "Ganed y gwneuthurwr mapiau Emanuel Bowen yn ne Cymru yn 1693 neu 1694. Fe’i prentisiwyd i’r gwneuthurwr globau ac offerynnau Charles Price, ac yn 1729 cyhoeddodd ei New and Accurate Map of South Wales ei hun, gyda phum golygfa o drefi Cymru. Tua 1747 daeth yn ddaearyddwr i’r Brenin Siôr II, a hoffai lenwi ei fapiau â nodiadau am hanes, pridd, masnach a threfi’r lleoedd a ddangosent.[[cite:g73-gac-bowen]]",
-    "## Atlasau",
-    "Lluniodd saith deg o fapiau ar gyfer ei Complete System of Geography yn 1744–47, a chyda Thomas Kitchin gwnaeth fapiau sirol ar gyfer y Large English Atlas yn 1760. Bu farw yn 1767, ac roedd ei fab Thomas yn ysgythrwr ac yn wneuthurwr mapiau hefyd.[[cite:g73-gac-bowen]]",
-    "## Abaty’r tywysogion",
-    "Mae Talyllychau bum milltir a hanner i’r gogledd o Landeilo. Parhaodd y tywysogion o linach yr Arglwydd Rhys i gefnogi’r abaty, a chladdwyd ei orwyr Rhys Fychan yma yn 1271.[[cite:g06-castlewales-talley]]",
-])
 
 
 GROW["neathabbey"] = dict(en=[

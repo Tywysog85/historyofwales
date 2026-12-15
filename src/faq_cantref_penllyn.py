@@ -1,0 +1,30 @@
+"""Questions People Ask for the cantref of Penllyn (the Cantrefi of Wales section, 15 Dec 2026), from the page's own text."""
+
+FAQ = {
+    "place-cantref-penllyn.html": [
+        ("What does the name Penllyn mean?",
+         "‘Lakehead’: the cantref took its name from Llyn Tegid, the lake at its heart. J. E. Lloyd judged that the royal seat that gave the name stood at the head of the lake, at Caer Gai, while Bala, ‘the outlet’, stands where the Dee runs out of the lake at the other end.",
+         "Beth yw ystyr yr enw Penllyn?",
+         "‘Pen y llyn’: cafodd y cantref ei enw o Lyn Tegid, y llyn yn ei galon. Barnai J. E. Lloyd mai ym mhen y llyn, yng Nghaer Gai, y safai’r llys brenhinol a roddodd yr enw, tra saif y Bala, ‘yr allanfa’, lle mae Dyfrdwy’n llifo allan o’r llyn yn y pen arall."),
+        ("What were the commotes of Penllyn?",
+         "Two, named from the river Tryweryn: Uwch Tryweryn (‘above Tryweryn’) and Is Tryweryn (‘below Tryweryn’). Crown records also call them Uwch Meloch and Is Meloch. They lived on as the hundred of Penllyn in Merionethshire, with the parishes of Llanfor, Llanycil, Llangower, Llanuwchllyn and Llandderfel.",
+         "Beth oedd cymydau Penllyn?",
+         "Dau, a enwyd o afon Tryweryn: Uwch Tryweryn ac Is Tryweryn. Geilw cofnodion y Goron hwy hefyd yn Uwch Meloch ac Is Meloch. Buont fyw wedyn yn hwndrwd Penllyn yn sir Feirionnydd, gyda phlwyfi Llanfor, Llanycil, Llangywer, Llanuwchllyn a Llandderfel."),
+        ("Who lives in Llyn Tegid in the Mabinogion?",
+         "The story of Taliesin begins in Penllyn with Tegid Foel, whose dwelling was in the midst of Llyn Tegid, and his wife Ceridwen, who boiled the cauldron of Inspiration for a year and a day until Gwion Bach tasted its three drops. The Fourth Branch names Gronw Pebyr as ‘the lord of Penllyn’, and Castell Gronw by the lake still bears his name.",
+         "Pwy sy’n byw yn Llyn Tegid yn y Mabinogion?",
+         "Dechreua Hanes Taliesin ym Mhenllyn gyda Thegid Foel, a’i gartref yng nghanol Llyn Tegid, a’i wraig Ceridwen, a ferwodd bair yr Awen am flwyddyn a diwrnod nes i Wion Bach brofi ei dri dafn. Mae’r Bedwaredd Gainc yn enwi Gronw Pebr yn arglwydd Penllyn, ac mae Castell Gronw ger y llyn yn dwyn ei enw o hyd."),
+        ("When did Penllyn pass from Powys to Gwynedd?",
+         "In 1202. Llywelyn ab Iorwerth raised an army against Gwenwynwyn of Powys, and Elise ap Madog, lord of Penllyn, worked for peace instead. Llywelyn then took Penllyn and its castle at Bala, the mound of Tomen y Bala, and left Elise the castle of Crogen with seven small townships.",
+         "Pryd yr aeth Penllyn o Bowys i Wynedd?",
+         "Yn 1202. Cododd Llywelyn ab Iorwerth fyddin yn erbyn Gwenwynwyn o Bowys, a cheisiodd Elise ap Madog, arglwydd Penllyn, heddwch yn hytrach. Cymerodd Llywelyn Benllyn a’i gastell yn y Bala, sef Tomen y Bala, a gadael i Elise gastell Crogen gyda saith o drefi bychain."),
+        ("What is Caer Gai?",
+         "A small Roman fort of about four acres near the head of Llyn Tegid, guarding the way from the upper Dee to the Mawddach. Its name means ‘Cai’s fort’, and the Cymry made it the home of Cai son of Cynyr, Arthur’s foster-brother and companion.",
+         "Beth yw Caer Gai?",
+         "Caer Rufeinig fechan, tua phedair erw, ger pen Llyn Tegid, yn gwarchod y ffordd o Ddyfrdwy uchaf i’r Fawddach. Ystyr ei henw yw ‘caer Cai’, a gwnaeth y Cymry hi’n gartref i Gai fab Cynyr, brawd maeth Arthur a’i gydymaith."),
+        ("What became of Penllyn after 1284?",
+         "The Statute of Wales of 1284 set ‘the Commote of Penthlin’ under the sheriff of Merioneth. Roger de Mortimer founded the town of Bala about 1310, Edward II made it a free borough in 1324, and it became the chief market of Penllyn and later a centre of Welsh religious life.",
+         "Beth a ddaeth o Benllyn wedi 1284?",
+         "Gosododd Statud Cymru 1284 Gwmwd Penllyn dan siryf Meirionnydd. Sefydlodd Roger de Mortimer dref y Bala tua 1310, gwnaeth Edward II hi’n fwrdeistref rydd yn 1324, a daeth yn brif farchnad Penllyn ac yn ddiweddarach yn ganolfan i fywyd crefyddol Cymru."),
+    ],
+}

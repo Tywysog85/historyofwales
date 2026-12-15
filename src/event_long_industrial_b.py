@@ -170,8 +170,8 @@ CITES = {
         url="https://llanellich.org.uk/files/488-women-in-the-tinplate-industry", lang="en"),
     "ib-sunday-wiki": _wiki(
         "Sunday Closing (Wales) Act 1881",
-        "Given the royal assent on 27 August 1881, it “required the closure of all public houses in Wales on Sundays”; it was “the first act since the annexation of Wales which specifically applied only to Wales”, and “a formal acknowledgement of the separate character of Wales”; Monmouthshire came under it only in 1915; from 1961 each area could vote on Sunday opening, and Dwyfor was the last to end Sunday closing, in 1996.",
-        "Cafodd gydsyniad brenhinol ar 27 Awst 1881, a mynnai fod pob tafarn yng Nghymru ar gau ar y Sul; dyma’r ddeddf gyntaf ers cyfeddiannu Cymru a oedd yn berthnasol i Gymru’n unig, a chydnabyddiaeth ffurfiol o gymeriad arbennig Cymru; daeth Sir Fynwy dani yn 1915 yn unig; o 1961 gallai pob ardal bleidleisio ar agor ar y Sul, a Dwyfor oedd yr olaf i roi’r gorau i gau ar y Sul, yn 1996.",
+        "Given the royal assent on 27 August 1881, it “required the closure of all public houses in Wales on Sundays”; it was “the first act since the annexation of Wales which specifically applied only to Wales”, and “a formal acknowledgement of the separate character of Wales”; Monmouthshire came under Sunday closing in the First World War and by law in 1921; from 1961 each area could vote on Sunday opening, and Dwyfor was the last to end Sunday closing, in 1996.",
+        "Cafodd gydsyniad brenhinol ar 27 Awst 1881, a mynnai fod pob tafarn yng Nghymru ar gau ar y Sul; dyma’r ddeddf gyntaf ers cyfeddiannu Cymru a oedd yn berthnasol i Gymru’n unig, a chydnabyddiaeth ffurfiol o gymeriad arbennig Cymru; daeth Sir Fynwy dan gau ar y Sul yn y Rhyfel Byd Cyntaf ac yn ôl y gyfraith yn 1921; o 1961 gallai pob ardal bleidleisio ar agor ar y Sul, a Dwyfor oedd yr olaf i roi’r gorau i gau ar y Sul, yn 1996.",
         "Sunday_Closing_(Wales)_Act_1881"),
     "ib-wru-wiki": _wiki(
         "Welsh Rugby Union",
@@ -840,10 +840,10 @@ LONG["Sunday Closing Act"] = dict(
         'temperance': fig('Buckleys Temperance Hotel, Abertillery (4785922).jpg', 'Martin Ridley Collection', PD, 'Buckley’s Temperance Hotel, Abertillery, about 1905', 'Gwesty Dirwest Buckley, Abertyleri, tua 1905', 1200, 1591),
     },
     en=[
-        "On 27 August 1881 the Sunday Closing (Wales) Act received the royal assent. It required the licensed premises of Wales to close on Sundays, and the ban was extended to Monmouthshire in 1915.[[cite:g33-act-sunday1881,g21-bbc-sunday]]",
+        "On 27 August 1881 the Sunday Closing (Wales) Act received the royal assent. It required the licensed premises of Wales to close on Sundays, and Monmouthshire came under Sunday closing through wartime rules in the First World War, made law in 1921.[[cite:g33-act-sunday1881,g21-bbc-sunday]]",
         "|| Royal assent | 27 August 1881",
         "|| What it did | Closed the public houses of Wales on Sundays",
-        "|| Monmouthshire | Brought in from 1915, confirmed in 1921",
+        "|| Monmouthshire | Wartime rules, then the law of 1921",
         "|| Local polls | From 1961",
         "## A law for Wales alone",
         "It was the first law for Wales alone passed at Westminster since the Act of Union, and the first recognition in law of a distinct Welsh identity.[[cite:g21-bbc-sunday,g21-bbc-temperance]]",
@@ -852,10 +852,10 @@ LONG["Sunday Closing Act"] = dict(
         "!! temperance",
     ],
     cy=[
-        "Ar 27 Awst 1881 cafodd Deddf Cau ar y Sul (Cymru) gydsyniad brenhinol. Mynnai fod tai trwyddedig Cymru’n cau ar y Sul, ac estynnwyd y gwaharddiad i Sir Fynwy yn 1915.[[cite:g33-act-sunday1881,g21-bbc-sunday]]",
+        "Ar 27 Awst 1881 cafodd Deddf Cau ar y Sul (Cymru) gydsyniad brenhinol. Mynnai fod tai trwyddedig Cymru’n cau ar y Sul, a daeth Sir Fynwy dan gau ar y Sul drwy reolau’r Rhyfel Byd Cyntaf, a’i wneud yn gyfraith yn 1921.[[cite:g33-act-sunday1881,g21-bbc-sunday]]",
         "|| Cydsyniad brenhinol | 27 Awst 1881",
         "|| Beth a wnaeth | Cau tafarnau Cymru ar y Sul",
-        "|| Sir Fynwy | O 1915, wedi’i gadarnhau yn 1921",
+        "|| Sir Fynwy | Rheolau’r rhyfel, yna cyfraith 1921",
         "|| Pleidleisiau lleol | O 1961",
         "## Deddf i Gymru yn unig",
         "Hon oedd y gyfraith gyntaf i Gymru’n unig a basiwyd yn San Steffan er y Ddeddf Uno, a’r gydnabyddiaeth gyntaf mewn cyfraith o hunaniaeth Gymreig arbennig.[[cite:g21-bbc-sunday,g21-bbc-temperance]]",

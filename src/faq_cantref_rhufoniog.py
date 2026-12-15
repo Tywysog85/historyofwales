@@ -1,0 +1,30 @@
+"""Questions People Ask for the cantref of Rhufoniog (the Cantrefi of Wales section, 15 Dec 2026), from the page's own text."""
+
+FAQ = {
+    "place-cantref-rhufoniog.html": [
+        ("What does the name Rhufoniog mean?",
+         "‘The land of Rhufon’. The tenth-century genealogies in Harleian MS. 3859 name Rumaun, that is Rhufon, among the sons of Cunedda, and J. E. Lloyd showed that Rhufoniog, Romaniaca in Latin, was one of the districts that kept the names of Cunedda’s sons. Rhufon is the Latin name Romanus.",
+         "Beth yw ystyr yr enw Rhufoniog?",
+         "‘Gwlad Rhufon’. Mae achau’r ddegfed ganrif yn llawysgrif Harleian 3859 yn enwi Rumaun, sef Rhufon, ymhlith meibion Cunedda, a dangosodd J. E. Lloyd fod Rhufoniog, Romaniaca yn Lladin, yn un o’r gwledydd a gadwodd enwau meibion Cunedda. Yr enw Lladin Romanus yw Rhufon."),
+        ("What were the commotes of Rhufoniog?",
+         "Uwch Aled (‘above Aled’) and Is Aled (‘below Aled’), divided by the river Aled. A third commote, Ystrad or Cymeirch, lay between the Lliwen and the Clywedog. The survey of 1334 still treats ‘the cantred of Rewaynok’ with its two commotes of ‘Yssalet and Ughalet’.",
+         "Beth oedd cymydau Rhufoniog?",
+         "Uwch Aled ac Is Aled, a rennid gan afon Aled. Gorweddai trydydd cwmwd, Ystrad neu Gymeirch, rhwng Lliwen a Chlywedog. Mae arolwg 1334 yn dal i drafod ‘cantref Rhufoniog’ gyda’i ddau gwmwd, Is Aled ac Uwch Aled."),
+        ("Was Rhufoniog ever a kingdom?",
+         "Yes. The Latin annals of the Cymry name a ‘regnum Roweynauc’, the kingdom of Rhufoniog, under AD 816, when the English under Cenwulf of Mercia harried it, and Brut y Tywysogion says the Saxons ‘took the kingdom of Rhuvoniog’. In the eleventh century Hywel ab Ithel was the hereditary lord of Rhos and Rhufoniog.",
+         "A fu Rhufoniog yn deyrnas erioed?",
+         "Do. Mae cronicl Lladin y Cymry yn enwi ‘regnum Roweynauc’, teyrnas Rhufoniog, dan 816 OC, pan anrheithiodd y Saeson dan Cenwulf o Fersia hi, a dywed Brut y Tywysogion i’r Saeson ddwyn teyrnas Rhufoniog. Yn yr unfed ganrif ar ddeg Hywel ab Ithel oedd arglwydd etifeddol Rhos a Rhufoniog."),
+        ("How did Rhufoniog become part of Gwynedd?",
+         "In 1118 Hywel ab Ithel won a battle at Maes Maen Cymro near Ruthin against the sons of Owain ab Edwin, but he died of his wounds on the fortieth day. No one of his line was left, and Rhos and Rhufoniog passed to the sons of Gruffudd ap Cynan, the first lands Gwynedd won east of the Conwy.",
+         "Sut y daeth Rhufoniog yn rhan o Wynedd?",
+         "Yn 1118 enillodd Hywel ab Ithel frwydr ym Maes Maen Cymro ger Rhuthun yn erbyn meibion Owain ab Edwin, ond bu farw o’i glwyfau ar y deugeinfed dydd. Nid oedd neb o’i linach ar ôl, ac aeth Rhos a Rhufoniog i feibion Gruffudd ap Cynan, y tiroedd cyntaf a enillodd Gwynedd i’r dwyrain o Gonwy."),
+        ("What part did Denbigh play in the war of 1282?",
+         "After the Treaty of Aberconwy in 1277 the king gave Rhufoniog and Dyffryn Clwyd to Dafydd ap Gruffudd, and Denbigh became his royal residence. Dissatisfied with affairs in his lordships of Denbigh and Hope, Dafydd took Hawarden castle on the eve of Palm Sunday 1282, and the last war of the princes began.",
+         "Pa ran a chwaraeodd Dinbych yn rhyfel 1282?",
+         "Wedi Cytundeb Aberconwy yn 1277 rhoddodd y brenin Rufoniog a Dyffryn Clwyd i Ddafydd ap Gruffudd, a daeth Dinbych yn llys brenhinol iddo. Yn anfodlon ar gyflwr ei arglwyddiaethau yn Ninbych a’r Hob, cipiodd Dafydd gastell Penarlâg ar nos Sul y Blodau 1282, a dechreuodd rhyfel olaf y tywysogion."),
+        ("What became of Rhufoniog after the conquest?",
+         "It became part of Henry de Lacy’s lordship, the honour of Denbigh; a grant of 1322 still names ‘the cantreds of Ros and Royewynok’. The Act of 1535 joined Denbighland with other lordships into the shire of Denbigh, with Denbigh as its shire-town.",
+         "Beth a ddaeth o Rufoniog wedi’r goncwest?",
+         "Daeth yn rhan o arglwyddiaeth Henry de Lacy, arglwyddiaeth Dinbych; mae rhodd o 1322 yn dal i enwi cantrefi Rhos a Rhufoniog. Unodd Deddf 1535 dir Dinbych ag arglwyddiaethau eraill yn sir Ddinbych, gyda Dinbych yn brif dref y sir."),
+    ],
+}
