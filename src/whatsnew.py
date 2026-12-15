@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-15", "Three More Castles: Nevern, Painscastle and Pencoed", "Tri Chastell Arall: Nanhyfer, Castell Paen a Phencoed",
+     "Five-minute reads in English and Cymraeg: Nevern Castle in Cemais, taken by the Lord Rhys in 1191; Painscastle in Elfael, where a vast Welsh army came in 1198 and Henry III built a new castle in 1231; and Pencoed near Llanmartin, the great house of the Morgans.",
+     "Darlleniadau pum munud yn Saesneg a Chymraeg: Castell Nanhyfer yng Nghemais, a gipiwyd gan yr Arglwydd Rhys yn 1191; Castell Paen yn Elfael, lle daeth byddin fawr o Gymry yn 1198 ac y codwyd castell newydd gan Harri III yn 1231; a Phencoed ger Llanfarthin, plasty mawr teulu Morgan.",
+     "place-nevern-castle.html"),
     ("2026-12-14", "Jess Fishlock: a New Page", "Jess Fishlock: Tudalen Newydd",
      "A new page on Jess Fishlock, the girl from Llanrumney who won 166 caps and scored 48 goals for Wales, both records, won the Champions League twice and scored Wales’s first goal at a women’s major tournament.",
      "Tudalen newydd am Jess Fishlock, y ferch o Lanrhymni a enillodd 166 o gapiau a sgorio 48 gôl i Gymru, y ddau’n record, a enillodd Gynghrair y Pencampwyr ddwywaith ac a sgoriodd gôl gyntaf Cymru mewn twrnamaint mawr i fenywod.",
@@ -2987,6 +2991,7 @@ NEWS.sort(key=lambda n: n[0], reverse=True)
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "place-nevern-castle.html": ['places/nevern-castle', 'places/painscastle-castle', 'places/pencoed-castle'],
     '2026-12-14|person-thomas-parry.html': ['people/thomas-jones-ch', 'people/thomas-parry', 'people/r-t-jenkins', 'people/percy-thomas', 'places/canovium-roman-fort', 'places/nidum-roman-fort', 'places/caersws-roman-fort'],
     "2026-12-14|place-cantref-llyn.html": ['places/cantref-aberffraw', 'places/cantref-cemais-mon', 'places/cantref-rhosyr', 'places/cantref-llyn', 'places/cantref-arllechwedd', 'places/cantref-dunoding'],
     "2026-12-14|cantrefi.html": ['places/cantref-arfon', 'places/cantref-mawr', 'places/cantref-tegeingl'],

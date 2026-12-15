@@ -662,4 +662,11 @@ PLACES = [
      "Porth castell a thŵr crwn ynghlwm wrth dŷ mawr teulu Morgan Pencoed, ar ymyl Coed Gwent ger Casnewydd."),
 ]
 
-PHOTOS = {}
+PHOTOS = {
+    "nevern-castle": ("Castell Nanhyfer-Nevern Castle - geograph.org.uk - 284208.jpg", "One of the two mottes of Nevern Castle, seen from the bailey among the beech trees",
+                      "Un o ddau dwmpath Castell Nanhyfer, o’r beili rhwng y ffawydd", "ceridwen, CC BY-SA 2.0"),
+    "painscastle-castle": ("Painscastle Castle - geograph.org.uk - 4552136.jpg", "The great castle mound of Painscastle in Elfael",
+                           "Twmpath mawr Castell Paen yn Elfael", "Paul Wood, CC BY-SA 2.0"),
+    "pencoed-castle": ("Mansion of Pencoed (3375011).jpg", "The Mansion of Pencoed, engraved by William Byrne after Sir Richard Colt Hoare for Coxe’s tour of 1801",
+                       "Plasty Pencoed, engrafiad gan William Byrne ar ôl Syr Richard Colt Hoare ar gyfer taith Coxe yn 1801", "William Byrne after Richard Colt Hoare, 1800, public domain"),
+}
