@@ -134,6 +134,8 @@ def _sub(part, lang, own, seen, rx, names, ctx=""):
             return m.group(0)
         if names[m.group(1)][3] in ("town", "place") and (_tail_of_name(m.string[:m.start()]) or _in_longer(m)):
             return m.group(0)
+        if names[m.group(1)][3] == "person" and _in_longer(m):   # "David Jones" inside "John David Jones" is another man
+            return m.group(0)
         if h in GENERIC and not re.search(GENERIC[h], _ART[0]):
             return m.group(0)
         if ambiguous(m.group(1), names[m.group(1)][3]):   # a shared name: only with a year of that life, and no other calling
