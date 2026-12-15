@@ -145,6 +145,7 @@ PAGE = {
     "place-stilltud-church.html": "g:place-llanilltud",  # St Illtud’s Church itself (Colin Smith, geograph)  # Cathedrals, Abbeys and Churches (src/churches.py)
     "welsh-overseas.html": "c:Gaiman, Chubut ca.1911.jpg",  # the Welsh overseas (src/overseas.py)
     "royal-palaces.html": "g:anci-llys-rhosyr",  # The Royal Palaces of Wales hub (src/palaces.py)
+    "laws-of-wales.html": "c:Cynulliad Cenedlaethol Cymru, Tŷ Hywel, Bae Caerdydd.jpg",  # Laws Made for Wales hub (src/lawshub.py)
     "monuments.html": "q:gwal-y-filiast-llanglydwen",  # Monuments of Wales hub (src/monumentshub.py)
     "dams-and-reservoirs.html": "c:Lake Vyrnwy Dam into the sun.jpg",  # Dams and Reservoirs hub (src/damshub.py)
     "person-rachel-jenkins.html": "c:Vista de Gaiman.JPG",  # the watered valley of the Camwy (no portrait of her survives)
@@ -688,6 +689,8 @@ PAGE.update({
 
 # Yr Hen Ogledd, the Old North: the long read and the Men of the North (src/hen_ogledd.py)
 EXTRA.update({
+    "Cynulliad Cenedlaethol Cymru, Tŷ Hywel, Bae Caerdydd.jpg": ("Senedd Cymru", "CC BY 2.0", _BY + "2.0/",
+        "Tŷ Hywel in Cardiff Bay, where the National Assembly for Wales first sat in 1999", "Tŷ Hywel ym Mae Caerdydd, lle bu Cynulliad Cenedlaethol Cymru’n eistedd gyntaf yn 1999"),
     "Castle Rock Edinburgh.jpg": ("Scglossop1", "CC BY-SA 4.0", _BYSA + "4.0",
         "Castle Rock in Edinburgh, Din Eidyn, the stronghold of Mynyddog Mwynfawr and the Gododdin", "Craig y Castell yng Nghaeredin, Din Eidyn, cadarnle Mynyddog Mwynfawr a’r Gododdin"),
     "Dumbarton Castle from the south.JPG": ("Rosser1954", "CC BY-SA 4.0", _BYSA + "4.0",

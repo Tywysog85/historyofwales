@@ -1,0 +1,30 @@
+"""Questions People Ask for the long read The Government of Wales Act 1998 (15 December 2026), from the page's own text."""
+
+FAQ = {
+    "story-government-of-wales-act-1998.html": [
+        ("What did the Government of Wales Act 1998 do?",
+         "It created the National Assembly for Wales as one corporate body of sixty members, with an Assembly First Secretary and an executive committee. Functions of ministers in eighteen fields, from agriculture to the Welsh language, could be transferred to it, so that it made the secondary laws in those fields.",
+         "Beth a wnaeth Deddf Llywodraeth Cymru 1998?",
+         "Creodd Gynulliad Cenedlaethol Cymru yn un corff corfforaethol o drigain aelod, gyda Phrif Ysgrifennydd y Cynulliad a phwyllgor gweithredol. Gellid trosglwyddo iddo swyddogaethau gweinidogion mewn deunaw maes, o amaeth i’r Gymraeg, fel y gwnâi’r is-ddeddfau yn y meysydd hynny."),
+        ("When did the Government of Wales Act 1998 become law?",
+         "It received Royal Assent on 31 July 1998. The Bill had been presented in the House of Commons by Ron Davies on 26 November 1997.",
+         "Pryd y daeth Deddf Llywodraeth Cymru 1998 yn gyfraith?",
+         "Cafodd Gydsyniad Brenhinol ar 31 Gorffennaf 1998. Roedd Ron Davies wedi cyflwyno’r Mesur yn Nhŷ’r Cyffredin ar 26 Tachwedd 1997."),
+        ("How close was the 1997 Welsh referendum?",
+         "On 18 September 1997, 559,419 people voted for a Welsh Assembly and 552,698 against: 50.3 per cent to 49.7 per cent, a majority of 6,721. In 1979 Wales had voted No by 956,330 to 243,048.",
+         "Pa mor agos oedd refferendwm Cymru 1997?",
+         "Ar 18 Medi 1997 pleidleisiodd 559,419 o bobl dros Gynulliad i Gymru a 552,698 yn erbyn: 50.3 y cant i 49.7 y cant, mwyafrif o 6,721. Yn 1979 roedd Cymru wedi pleidleisio Na o 956,330 i 243,048."),
+        ("How many members did the first National Assembly for Wales have?",
+         "Sixty: forty for the constituencies and twenty for five electoral regions of four seats each. At the first election, on 6 May 1999, Labour won 28 seats, Plaid Cymru 17, the Conservatives 9 and the Liberal Democrats 6.",
+         "Faint o aelodau oedd gan Gynulliad Cenedlaethol cyntaf Cymru?",
+         "Trigain: deugain dros yr etholaethau ac ugain dros bum rhanbarth etholiadol o bedair sedd yr un. Yn yr etholiad cyntaf, ar 6 Mai 1999, enillodd Llafur 28 sedd, Plaid Cymru 17, y Ceidwadwyr 9 a’r Democratiaid Rhyddfrydol 6."),
+        ("What did the Act say about Cymraeg?",
+         "Section 47 told the Assembly to give effect, as far as appropriate and reasonably practicable, to the principle that the English and Welsh languages should be treated on a basis of equality, and its standing orders had to be made in both languages.",
+         "Beth a ddywedai’r Ddeddf am y Gymraeg?",
+         "Dywedai adran 47 wrth y Cynulliad am roi effaith, cyn belled ag y bo’n briodol ac yn rhesymol ymarferol, i’r egwyddor y dylid trin y Saesneg a’r Gymraeg ar sail cydraddoldeb, a bu’n rhaid gwneud ei reolau sefydlog yn y ddwy iaith."),
+        ("What replaced the Government of Wales Act 1998?",
+         "After the Richard Commission reported in 2004, the Government of Wales Act 2006 set up the Welsh Assembly Government in law, gave the Assembly power to make Measures, and opened the way to full Acts after a referendum, held on 3 March 2011.",
+         "Beth a ddaeth yn lle Deddf Llywodraeth Cymru 1998?",
+         "Wedi i Gomisiwn Richard adrodd yn 2004, sefydlodd Deddf Llywodraeth Cymru 2006 Lywodraeth Cynulliad Cymru yn y gyfraith, rhoi pŵer i’r Cynulliad wneud Mesurau, ac agor y ffordd i Ddeddfau llawn wedi refferendwm, a gynhaliwyd ar 3 Mawrth 2011."),
+    ],
+}
