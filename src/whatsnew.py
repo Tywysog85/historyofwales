@@ -9,6 +9,14 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-15", "New Long Read: The Government of Wales Act 1998", "Erthygl Newydd: Deddf Llywodraeth Cymru 1998",
+     "How Wales won its own National Assembly: the 1956 petition, the vote of 1997, the Act of 31 July 1998 and the first meeting of the Assembly on 12 May 1999. It begins a new section on every law made for Wales.",
+     "Sut yr enillodd Cymru ei Chynulliad Cenedlaethol ei hun: deiseb 1956, pleidlais 1997, Deddf 31 Gorffennaf 1998 a chyfarfod cyntaf y Cynulliad ar 12 Mai 1999. Mae’n dechrau adran newydd ar bob cyfraith a wnaed i Gymru.",
+     "story-government-of-wales-act-1998.html"),
+    ("2026-12-15", "The Sunday Closing Act Has Grown", "Deddf Cau ar y Sul Wedi Tyfu",
+     "The page on the Sunday Closing (Wales) Act 1881 has grown into a full story: John Roberts’s Bill, the chapels behind it, the Royal Commission, and the Sunday polls from 1961 until Dwyfor voted in 1996.",
+     "Mae’r dudalen ar Ddeddf Cau ar y Sul (Cymru) 1881 wedi tyfu’n stori lawn: Mesur John Roberts, y capeli y tu ôl iddo, y Comisiwn Brenhinol, a phleidleisiau’r Sul o 1961 nes i Ddwyfor bleidleisio yn 1996.",
+     "event-sunday-closing-act.html"),
     ("2026-12-15", "Breconshire Lives: Gwenllian Morgan, Meredith Jones, Deiniol Williams and the Priory Woollen Mill", "Bywydau Brycheiniog: Gwenllian Morgan, Meredith Jones, Deiniol Williams a Melin Wlân y Priordy",
      "Five new long reads from the Brycheiniog journal: Gwenllian Morgan, the first woman mayor in Wales, at Brecon; Evan Jones of Tyn-y-pant, historian of Builth; the Priory woollen mill at Brecon; Meredith Jones the Brecon mapmaker; and Deiniol Williams and education in Breconshire; with Thomas Coke grown into a full read.",
      "Pum erthygl hir newydd o gylchgrawn Brycheiniog: Gwenllian Morgan, y fenyw gyntaf yn faer yng Nghymru, yn Aberhonddu; Evan Jones Tyn-y-pant, hanesydd Buallt; melin wlân y Priordy yn Aberhonddu; Meredith Jones y mapiwr o Aberhonddu; a Deiniol Williams ac addysg ym Mrycheiniog; gyda Thomas Coke wedi tyfu’n ddarlleniad llawn.",
