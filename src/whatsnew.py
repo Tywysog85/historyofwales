@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-15", "The saints of Anglesey, Ceredigion and Gower", "Seintiau Môn, Ceredigion a Gŵyr",
+     "Three new saint pages in English and Cymraeg: six saints of Anglesey, among them Caian of Tregaian and Cynfarwy of Llechgynfarwy; Gwenog of Llanwenog, Gwenfyl and Cenwyn of Cilcennin in Ceredigion; and Cynwal, Morfael and Tydieu of Gower, Loughor and Ogmore. Ten more early saints are now told on their family pages, among them Teloi of Llandeloy and Sadyrnin, grandson of Cynyr.",
+     "Tair tudalen sant newydd yn Saesneg a Chymraeg: chwech o seintiau Môn, yn eu plith Caian Tregaian a Chynfarwy Llechgynfarwy; Gwenog Llanwenog, Gwenfyl a Chenwyn Cilcennin yng Ngheredigion; a Chynwal, Morfael a Thydieu Gŵyr, Casllwchwr ac Ogwr. Mae deg sant cynnar arall bellach ar dudalennau eu teuluoedd, yn eu plith Teloi Llandeloi a Sadyrnin, ŵyr Cynyr.",
+     "person-saints-of-anglesey.html"),
     ("2026-12-15", "Bites, Stings and Burns: Old Welsh Cures from Myddfai and the Countryside", "Brathiadau, Pigiadau a Llosgiadau: Hen Feddyginiaethau Cymreig o Fyddfai a Chefn Gwlad",
      "A new long read, told as history: the cures of the Physicians of Myddfai for the mad dog, the adder, the spider, poison and burns, with the glain neidr and the old Welsh charm for burns.",
      "Erthygl newydd, wedi’i hadrodd fel hanes: meddyginiaethau Meddygon Myddfai at y ci cynddeiriog, y wiber, y pry copyn, gwenwyn a llosgiadau, gyda’r glain neidr a’r hen swyn Cymreig rhag llosg.",
@@ -2999,6 +3003,7 @@ NEWS.sort(key=lambda n: n[0], reverse=True)
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "2026-12-15|person-saints-of-anglesey.html": ['people/saints-of-anglesey', 'people/saints-of-ceredigion', 'people/saints-of-gower-and-glamorgan'],
     '2026-12-14|person-thomas-parry.html': ['people/thomas-jones-ch', 'people/thomas-parry', 'people/r-t-jenkins', 'people/percy-thomas', 'places/canovium-roman-fort', 'places/nidum-roman-fort', 'places/caersws-roman-fort'],
     "2026-12-14|place-cantref-llyn.html": ['places/cantref-aberffraw', 'places/cantref-cemais-mon', 'places/cantref-rhosyr', 'places/cantref-llyn', 'places/cantref-arllechwedd', 'places/cantref-dunoding'],
     "2026-12-14|cantrefi.html": ['places/cantref-arfon', 'places/cantref-mawr', 'places/cantref-tegeingl'],
