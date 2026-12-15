@@ -232,7 +232,7 @@ STORY = dict(id="remedies-oxymel", era="medieval", art="book", mins=12, figs={},
 
 WIRE = {
     "remedies-oxymel": dict(cy_slug="meddyginiaethau-ocsimel", picture="g:trea-red-book",
-        related=["hywel", "latin-lawbooks", "peniarth-28-and-the-four-ancient-books"],
+        related=["remedies-wounds", "remedies-bites-and-burns", "hywel"],
         subjects=["books", "kings"], dwb=[],
         refs=[(_B, "John Pughe (trans.) and John Williams ab Ithel (ed.)", "The Physicians of Myddvai: Meddygon Myddfai", "Welsh Manuscripts Society, Llandovery, 1861",
                "Every cure of the Red Book and of Howel the Physician in Welsh and English, with the medical proverbs and the legend of Llyn y Fan.",

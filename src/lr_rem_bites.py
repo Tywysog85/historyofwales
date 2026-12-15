@@ -245,7 +245,7 @@ STORY = dict(id="remedies-bites-and-burns", era="medieval", art="book", mins=12,
 
 WIRE = {
     "remedies-bites-and-burns": dict(cy_slug="meddyginiaethau-brathiadau-a-llosgiadau", picture="g:cast-carreg-cennen",
-        related=["the-leek"],
+        related=["remedies-oxymel", "remedies-wounds", "the-leek"],
         subjects=["books"], dwb=[],
         refs=[(_B, "John Pughe (trans.) and John Williams ab Ithel (ed.)", "The Physicians of Myddvai; Meddygon Myddvai", "Welsh MSS Society, Llandovery, 1861",
                "The Red Book’s cures and the later book, in Welsh with Pughe’s English: every cure quoted on this page.",

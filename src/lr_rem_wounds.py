@@ -253,7 +253,7 @@ STORY = dict(id="remedies-wounds", era="medieval", art="book", mins=12, figs={},
 
 WIRE = {
     "remedies-wounds": dict(cy_slug="meddyginiaethau-clwyfau", picture="g:place-dinefwr",
-        related=["hywel", "rhys", "latin-lawbooks"],
+        related=["remedies-oxymel", "remedies-bites-and-burns", "hywel", "rhys"],
         subjects=["books", "kings", "war"], dwb=[],
         refs=[(_B, "John Pughe (trans.) and John Williams ab Ithel (ed.)", "The Physicians of Myddvai; Meddygon Myddvai", "Welsh MSS Society, Llandovery, 1861",
                "The Red Book cures and the book of Howel the Physician, Welsh and English, with the family’s later history.",
