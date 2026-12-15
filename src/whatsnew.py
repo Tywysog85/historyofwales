@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-15", "Four more Welsh dams and reservoirs", "Pedwar argae a chronfa arall yng Nghymru",
+     "Four new ten-minute pages in English and Cymraeg: the Cardiff Bay Barrage, which turned the mudflats of the old coal port into a freshwater lake; Llys-y-frân in the Preseli foothills; Llandegfedd near Pontypool, filled from the Usk; and the three Taf Fawr reservoirs of Beacons, Cantref and Llwyn-on, built for Cardiff from 1886.",
+     "Pedair tudalen deg munud newydd yn Saesneg a Chymraeg: Morglawdd Bae Caerdydd, a drodd wastadeddau llaid yr hen borthladd glo yn llyn dŵr croyw; Llys-y-frân yng ngodre’r Preseli; Llandegfedd ger Pont-y-pŵl, a lenwir o afon Wysg; a thair cronfa Taf Fawr, y Bannau, Cantref a Llwyn-on, a godwyd i Gaerdydd o 1886.",
+     "place-cardiff-bay-barrage.html"),
     ("2026-12-14", "Jess Fishlock: a New Page", "Jess Fishlock: Tudalen Newydd",
      "A new page on Jess Fishlock, the girl from Llanrumney who won 166 caps and scored 48 goals for Wales, both records, won the Champions League twice and scored Wales’s first goal at a women’s major tournament.",
      "Tudalen newydd am Jess Fishlock, y ferch o Lanrhymni a enillodd 166 o gapiau a sgorio 48 gôl i Gymru, y ddau’n record, a enillodd Gynghrair y Pencampwyr ddwywaith ac a sgoriodd gôl gyntaf Cymru mewn twrnamaint mawr i fenywod.",
@@ -3085,6 +3089,7 @@ GROUPS = {
     "person-dafydd-ab-ifan-ab-einion.html": ['people/john-trefor', 'people/gruffudd-ap-nicolas', 'people/dafydd-ab-ifan-ab-einion', 'people/dafydd-nanmor',
                                              'people/dafydd-llwyd-mathafarn', 'places/dyffryn-ardudwy-chambered-tomb', 'places/capel-garmon-chambered-tomb',
                                              'places/st-lythans-chambered-tomb', 'places/carreg-coetan-arthur-chambered-tomb'],
+    "2026-12-15|place-cardiff-bay-barrage.html": ['places/cardiff-bay-barrage', 'places/llys-y-fran', 'places/llandegfedd', 'places/taf-fawr'],
     "2026-12-14|place-electric-mountain.html": ['places/trawsfynydd', 'places/ffestiniog-stwlan', 'places/electric-mountain', 'places/nant-y-moch'],
     "place-eigiau.html": ['places/eigiau', 'places/claerwen', 'places/clywedog', 'places/brenig'],
     "place-llanelwy.html": ['places/llanelwy', 'places/bangor', 'places/brecon-cathedral'],

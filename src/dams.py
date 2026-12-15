@@ -32,6 +32,10 @@ PLACES = [
   "Yr argae concrit â bwtresi ar ben cynllun trydan dŵr Rheidol ar Bumlumon, a agorwyd yn 1964, gyda’r gofeb i fuddugoliaeth Owain Glyndŵr yn Hyddgen yn 1401 wrth ei ochr."),
  ("trawsfynydd", "Llyn Trawsfynydd", "Llyn Trawsfynydd", "modern", 52.9206, -3.9730, "1928", "arches", "", "A lake made in the 1920s for the Maentwrog hydro-electric station, beside the Roman fort of Tomen y Mur, Hedd Wyn’s Yr Ysgwrn and Britain’s only inland nuclear power station.", "Llyn a wnaed yn y 1920au ar gyfer gorsaf drydan dŵr Maentwrog, wrth gaer Rufeinig Tomen y Mur, Yr Ysgwrn Hedd Wyn ac unig atomfa fewndirol Prydain."),
  ("ffestiniog-stwlan", "Ffestiniog Pumped Storage: Llyn Stwlan", "Storfa Bwmp Ffestiniog: Llyn Stwlan", "modern", 52.9807, -3.9884, "1963", "arches", "", "Britain’s first major pumped storage power station, opened in 1963, with the buttressed Stwlan dam high on Moelwyn Mawr and the lower lake at Tanygrisiau.", "Gorsaf bŵer storfa bwmp fawr gyntaf Prydain, a agorwyd yn 1963, ag argae bwtresog Stwlan yn uchel ar y Moelwyn Mawr a’r llyn isaf yn Nhanygrisiau."),
+ ("cardiff-bay-barrage", "Cardiff Bay Barrage", "Morglawdd Bae Caerdydd", "modern", 51.4523, -3.1658, "1999", "arches", "", "The barrage of 1994–1999 that shut the Taff and Ely from the tide and made Cardiff Bay a freshwater lake.", "Y morglawdd o 1994–1999 a gaeodd Taf ac Elái rhag y llanw a gwneud Bae Caerdydd yn llyn dŵr croyw."),
+ ("llys-y-fran", "Llys-y-frân Reservoir", "Cronfa Llys-y-frân", "modern", 51.8815, -4.8560, "1971", "arches", "", "The Pembrokeshire Water Board’s dam on the Syfynwy, built 1968–1971 and opened in 1972, which supplies south Pembrokeshire.", "Argae Bwrdd Dŵr Sir Benfro ar y Syfynwy, a godwyd 1968–1971 ac a agorwyd yn 1972, sy’n cyflenwi de Sir Benfro."),
+ ("llandegfedd", "Llandegfedd Reservoir", "Cronfa Llandegfedd", "modern", 51.6830, -2.9760, "1964", "arches", "", "A Cardiff Corporation reservoir of the early 1960s on the Sor Brook near Pontypool, filled with water pumped from the River Usk.", "Cronfa Corfforaeth Caerdydd o ddechrau’r 1960au ar nant Sor ger Pont-y-pŵl, a lenwir â dŵr a bwmpir o afon Wysg."),
+ ("taf-fawr", "The Taf Fawr Reservoirs: Beacons, Cantref and Llwyn-on", "Cronfeydd Taf Fawr: y Bannau, Cantref a Llwyn-on", "modern", 51.7924, -3.4349, "1892", "arches", "", "Three reservoirs built by Cardiff Corporation in the Taf Fawr valley beside the A470 between 1886 and 1926.", "Tair cronfa a godwyd gan Gorfforaeth Caerdydd yng nghwm Taf Fawr wrth yr A470 rhwng 1886 a 1926."),
 ]
 
 _DRV = ("story-drowned-valleys.html", "Water and the drowned valleys: from Vyrnwy and Cwm Elan to Capel Celyn",
@@ -56,6 +60,14 @@ LINKS = {
                  ("place-ffestiniog-stwlan.html", "Ffestiniog pumped storage", "Storfa bwmp Ffestiniog")],
  "ffestiniog-stwlan": [_HUB, ("town-blaenau-ffestiniog.html", "Blaenau Ffestiniog", "Blaenau Ffestiniog"), ("place-electric-mountain.html", "Dinorwig, the Electric Mountain", "Dinorwig, y Mynydd Trydan"),
                        ("place-trawsfynydd.html", "Llyn Trawsfynydd", "Llyn Trawsfynydd")],
+ "cardiff-bay-barrage": [_HUB, ("town-cardiff.html", "Cardiff", "Caerdydd"), ("town-penarth.html", "Penarth", "Penarth"), ("place-senedd.html", "The Senedd", "Y Senedd"),
+                         ("place-llandegfedd.html", "Llandegfedd Reservoir", "Cronfa Llandegfedd"), ("place-taf-fawr.html", "The Taf Fawr reservoirs", "Cronfeydd Taf Fawr")],
+ "llys-y-fran": [_HUB, ("town-haverfordwest.html", "Haverfordwest", "Hwlffordd"), ("town-fishguard.html", "Fishguard", "Abergwaun"),
+                 ("place-brianne.html", "Llyn Brianne", "Llyn Brianne"), ("place-clywedog.html", "Llyn Clywedog", "Llyn Clywedog")],
+ "llandegfedd": [_HUB, ("town-pontypool.html", "Pontypool", "Pont-y-pŵl"), ("town-usk.html", "Usk", "Brynbuga"), ("town-newport.html", "Newport", "Casnewydd"),
+                 ("place-taf-fawr.html", "The Taf Fawr reservoirs", "Cronfeydd Taf Fawr"), ("place-cardiff-bay-barrage.html", "Cardiff Bay Barrage", "Morglawdd Bae Caerdydd")],
+ "taf-fawr": [_HUB, _DRV, ("town-merthyr-tydfil.html", "Merthyr Tydfil", "Merthyr Tudful"), ("town-brecon.html", "Brecon", "Aberhonddu"), ("town-cardiff.html", "Cardiff", "Caerdydd"),
+              ("place-elan.html", "The Elan Valley dams", "Argaeau Cwm Elan"), ("place-llandegfedd.html", "Llandegfedd Reservoir", "Cronfa Llandegfedd")],
 }
 PEOPLE = {"brianne": ["twm-sion-cati", "henry-richard"]}
 
@@ -88,4 +100,16 @@ FIGS = {
  "ffestiniog-stwlan": ("Looking across Llyn Stwlan to Moelwyn Bach - geograph.org.uk - 4436243.jpg", "David Medcalf", *_SA2,
                        "Llyn Stwlan high under the Moelwynion, the upper lake of the Ffestiniog pumped storage scheme",
                        "Llyn Stwlan yn uchel dan y Moelwynion, llyn uchaf cynllun storfa bwmp Ffestiniog", 1600, 1200),
+ "cardiff-bay-barrage": ("Cardiff Bay Barrage - geograph.org.uk - 6160374.jpg", "Eirian Evans", *_SA2,
+                         "The Cardiff Bay Barrage, with its locks and the bay behind",
+                         "Morglawdd Bae Caerdydd, gyda’i lociau a’r bae y tu ôl iddo", 3869, 2901),
+ "llys-y-fran": ("Dam at Llys-y-frân, Pembs. - geograph.org.uk - 2093742.jpg", "nick macneill", *_SA2,
+                 "The Llys-y-frân dam on the Afon Syfynwy in the Preseli foothills",
+                 "Argae Llys-y-frân ar Afon Syfynwy yng ngodre’r Preseli", 1600, 1200),
+ "llandegfedd": ("Llandegfedd dam - geograph.org.uk - 4271895.jpg", "Jonathan Billinger", *_SA2,
+                 "The earth dam of Llandegfedd Reservoir near Pontypool",
+                 "Argae pridd Cronfa Llandegfedd ger Pont-y-pŵl", 800, 451),
+ "taf-fawr": ("Llwyn-onn reservoir (geograph 6563539).jpg", "Alan Hughes", *_SA2,
+              "Llwyn-on, the largest of the three Taf Fawr reservoirs, beside the A470",
+              "Llwyn-on, y fwyaf o dair cronfa Taf Fawr, wrth yr A470", 2048, 1536),
 }
