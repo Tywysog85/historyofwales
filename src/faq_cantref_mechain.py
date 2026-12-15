@@ -1,0 +1,30 @@
+"""Questions People Ask for the cantref of Mechain (the Cantrefi of Wales section, 8 Dec 2026), from the page's own text."""
+
+FAQ = {
+    "place-cantref-mechain.html": [
+        ("What does the name Mechain mean?",
+         "‘The plain of the Cain’. J. E. Lloyd explained that the first part of the name means ‘field’ or ‘plain’, as at the start of Machynlleth, Mathrafal and Mallwyd, and the second is the river Cain, whose whole valley the cantref took in. Samuel Lewis gave the same meaning in 1849: ‘Mach Cain, the tract of the Cain’.",
+         "Beth yw ystyr yr enw Mechain?",
+         "‘Gwastadedd y Gain’. Esboniodd J. E. Lloyd mai ystyr rhan gyntaf yr enw yw ‘maes’ neu ‘wastadedd’, fel ar ddechrau Machynlleth, Mathrafal a Mallwyd, a’r ail ran yw afon Cain, y cymerai’r cantref ei dyffryn cyfan. Rhoddodd Samuel Lewis yr un ystyr yn 1849: ‘Mach Cain, tir y Gain’."),
+        ("What were the commotes of Mechain?",
+         "Two: Mechain Uwch Coed (‘above the wood’) and Mechain Is Coed (‘below the wood’), divided by a great forest in the middle of the cantref. Both names lasted into modern times: the commons of the manor of Mechain Is Coed were divided under an act of 1789.",
+         "Beth oedd cymydau Mechain?",
+         "Dau: Mechain Uwch Coed a Mechain Is Coed, a rennid gan fforest fawr yng nghanol y cantref. Parhaodd y ddau enw i’r oes fodern: rhannwyd tiroedd comin maenor Mechain Is Coed dan ddeddf 1789."),
+        ("Where was the court of Mechain?",
+         "At Llys Fechain, on the banks of the Cain east of Llanfyllin. Lloyd placed its site at the mound called Tomen Gastell, and Llys Fechain is still the name of a township in the parish of Llanfechain. Nearby stood the prince’s chapel of Llanfechain, dedicated to Garmon, patron saint of Powys.",
+         "Ble roedd llys Mechain?",
+         "Yn Llys Fechain, ar lan Cain i’r dwyrain o Lanfyllin. Gosododd Lloyd ei safle wrth y domen a elwir Tomen Gastell, a Llys Fechain yw enw trefgordd ym mhlwyf Llanfechain o hyd. Gerllaw safai capel y tywysog yn Llanfechain, a gysegrwyd i Armon, nawddsant Powys."),
+        ("Why is Meifod important?",
+         "Meifod, on the southern border of Mechain, was the premier church of Powys. It was linked about AD 550 with Gwyddfarch and founded by Tysilio, son of Brochwel Ysgithrog; its clas ruled daughter churches at Welshpool, Guilsfield, Alberbury and Llanfair Caereinion. The kings of Powys were buried there, among them Madog ap Maredudd in 1160 and Gruffudd Maelor in 1191, and its church of St Mary was consecrated in 1156.",
+         "Pam mae Meifod yn bwysig?",
+         "Meifod, ar ffin ddeheuol Mechain, oedd prif eglwys Powys. Fe’i cysylltir tua 550 OC â Gwyddfarch, a’i sefydlu gan Dysilio fab Brochwel Ysgithrog; rheolai ei chlas eglwysi merch yn y Trallwng, Cegidfa, Alberbury a Llanfair Caereinion. Claddwyd brenhinoedd Powys yno, yn eu plith Madog ap Maredudd yn 1160 a Gruffudd Maelor yn 1191, a chysegrwyd ei heglwys i Fair yn 1156."),
+        ("What happened at the battle of Mechain?",
+         "In 1070 Bleddyn and Rhiwallon, sons of Cynfyn, fought Maredudd and Ithel, sons of Gruffudd ap Llywelyn, at Mechain. Ithel was killed in the battle, Maredudd died of cold in his flight and Rhiwallon also fell. Bleddyn was the only one of the four to survive, and he then held Gwynedd and Powys.",
+         "Beth ddigwyddodd ym mrwydr Mechain?",
+         "Yn 1070 ymladdodd Bleddyn a Rhiwallon, meibion Cynfyn, yn erbyn Maredudd ac Ithel, meibion Gruffudd ap Llywelyn, ym Mechain. Lladdwyd Ithel yn y frwydr, bu farw Maredudd o oerfel ar ffo a syrthiodd Rhiwallon hefyd. Bleddyn oedd yr unig un o’r pedwar a oroesodd, ac yna daliodd Wynedd a Phowys."),
+        ("Who ruled Mechain after 1160?",
+         "Owain Fychan, son of Madog ap Maredudd, whose share of Powys lay in Mechain, Cynllaith and Mochnant Is Rhaeadr; the poet Cynddelw called him ‘rwyf mechein’, lord of Mechain. He died near his castle of Carreghofa in 1187, and his heirs ruled in Mechain until the end of the thirteenth century, holding Mechain Is Coed when almost all the rest of southern Powys lay under Gruffudd ap Gwenwynwyn.",
+         "Pwy a reolodd Fechain wedi 1160?",
+         "Owain Fychan, mab Madog ap Maredudd, a’i gyfran o Bowys ym Mechain, Cynllaith a Mochnant Is Rhaeadr; galwodd y bardd Cynddelw ef yn ‘rwyf mechein’, arglwydd Mechain. Bu farw ger ei gastell yng Ngharreghofa yn 1187, a rheolodd ei etifeddion ym Mechain hyd ddiwedd y drydedd ganrif ar ddeg, gan ddal Mechain Is Coed pan oedd bron y cyfan o weddill de Powys dan Ruffudd ap Gwenwynwyn."),
+    ],
+}

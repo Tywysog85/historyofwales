@@ -16,7 +16,7 @@ BIG = {
     "timeline.html": ["timeline", "event-", "onthisday", "wales-in-10", "today.html", "whatsnew"],
     "library.html": ["library", "text-", "texts", "manuscripts", "documents", "myvyrian", "lib-", "further-reading", "online-sources"],
     "literature.html": ["literature", "poem-", "poems", "poets", "poet-", "books", "book-", "author", "writers", "bard", "triads"],
-    "stories.html": ["stories", "story-", "topic-", "topics", "long-read"],
+    "stories.html": ["stories", "story-", "topic-", "topics", "long-read", "laws-of-wales"],
     "people.html": ["people", "person-", "kings", "saints", "sport", "family-", "princes", "figure-"],
     "map.html": ["map.html", "maps", "place-", "places", "town-", "towns", "court-", "courts", "3d", "castle", "battle", "visit",
                  "trail", "llys-", "then-and-now", "welsh-overseas", "dams-and-reservoirs", "monuments", "royal-palaces", "museums", "ride-", "kingdom", "region-"],

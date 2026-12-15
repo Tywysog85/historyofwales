@@ -1,0 +1,43 @@
+"""In-text Geograph photos for the woven town pages of batch t1215c (Trefriw, Tintern, Gelligaer, Llanybydder)."""
+FIGS = {}  # set before the import below, so either module can be imported first
+
+from townfigs import fig  # noqa: E402
+
+FIGS.update({
+    "trefriw-church": fig("trefriw", "2870946", "Richard Hoare", 640, 413,
+                          "St Mary’s Church, Trefriw, in its raised churchyard in the middle of the village",
+                          "Eglwys y Santes Fair, Trefriw, yn ei mynwent uchel yng nghanol y pentref"),
+    "trefriw-river": fig("trefriw", "3371346", "Dave Dunford", 640, 427,
+                         "Trefriw and the mouth of the Crafnant valley, seen across the Conwy floodplain from the Cob, the river’s flood bank",
+                         "Trefriw a cheg cwm Crafnant, o’r Cob, clawdd llifogydd yr afon, ar draws gorlifdir Conwy"),
+    "trefriw-mill": fig("trefriw", "4050508", "Richard Hoare", 640, 480,
+                        "Trefriw Woollen Mills, on the fast-running Crafnant",
+                        "Melin Wlân Trefriw, ar afon gyflym Crafnant"),
+    "tintern-tewdrig": fig("tintern", "6023560", "Colin Cheesman", 376, 640,
+                           "King Tewdrig, carved in wood in the grounds of the old Tintern station",
+                           "Y Brenin Tewdrig, wedi’i gerfio mewn pren ar dir hen orsaf Tyndyrn"),
+    "tintern-westfront": fig("tintern", "6409883", "Graham Hogg", 480, 640,
+                             "The west front of Tintern Abbey church",
+                             "Talcen gorllewinol eglwys Abaty Tyndyrn"),
+    "tintern-station": fig("tintern", "5333972", "Chris Allen", 640, 480,
+                           "The Old Station at Tintern, on the line of the Wye Valley Railway",
+                           "Yr Hen Orsaf yn Nhyndyrn, ar lein Rheilffordd Dyffryn Gwy"),
+    "gelligaer-fort": fig("gelligaer", "4975056", "Alan Richards", 640, 480,
+                          "Walkers passing the remains of the Roman fort at Gelligaer",
+                          "Cerddwyr yn mynd heibio i weddillion y gaer Rufeinig yng Ngelli-gaer"),
+    "gelligaer-gwladys": fig("gelligaer", "3507290", "Robin Drayton", 640, 480,
+                             "The cross on the site of Capel Gwladys, looking east over the Rhymney valley",
+                             "Y groes ar safle Capel Gwladys, yn edrych tua’r dwyrain dros gwm Rhymni"),
+    "gelligaer-church": fig("gelligaer", "3458266", "Jaggery", 640, 525,
+                            "The parish church of St Catwg, Gelligaer",
+                            "Eglwys blwyf Sant Catwg, Gelli-gaer"),
+    "llanybydder-church": fig("llanybydder", "8203213", "Peter Wood", 640, 480,
+                              "The church of St Peter and part of its burial ground, Llanybydder, from the north-east",
+                              "Eglwys Sant Pedr a rhan o’i mynwent, Llanybydder, o’r gogledd-ddwyrain"),
+    "llanybydder-bridge": fig("llanybydder", "3610058", "John Lord", 640, 480,
+                              "The bridge over the Teifi at Llanybydder",
+                              "Y bont dros Deifi yn Llanybydder"),
+    "llanybydder-market": fig("llanybydder", "3610078", "John Lord", 640, 480,
+                              "The market at Llanybydder",
+                              "Y mart yn Llanybydder"),
+})
