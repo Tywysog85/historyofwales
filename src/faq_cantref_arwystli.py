@@ -1,0 +1,30 @@
+"""Questions People Ask for the cantref of Arwystli (the Cantrefi of Wales section, 15 Dec 2026), from the page's own text."""
+
+FAQ = {
+    "place-cantref-arwystli.html": [
+        ("Where was Arwystli?",
+         "In mid Wales, at the head waters of the Severn: J. E. Lloyd called it ‘the land of the head waters of the Severn’. It took in the upper Severn valley round Llanidloes, Llandinam, Trefeglwys and Caersws, and Llangurig on the Wye, with Plynlimon to the west. After 1535 it became the hundred of Llanidloes in Montgomeryshire.",
+         "Ble roedd Arwystli?",
+         "Yng nghanolbarth Cymru, ym mlaenddyfroedd Hafren: galwodd J. E. Lloyd hi’n ‘wlad blaenddyfroedd Hafren’. Roedd yn cynnwys dyffryn uchaf Hafren o gwmpas Llanidloes, Llandinam, Trefeglwys a Chaersŵs, a Llangurig ar lan Gwy, gyda Phumlumon i’r gorllewin. Wedi 1535 daeth yn hwndrwd Llanidloes yn sir Drefaldwyn."),
+        ("What were the commotes of Arwystli?",
+         "Two: Uwch Coed (‘above the wood’) and Is Coed (‘below the wood’), named after a stretch of forest in the middle of the cantref. Lloyd placed their courts at Talgarth, near Trefeglwys, and at Caersws, the site of a Roman fort.",
+         "Beth oedd cymydau Arwystli?",
+         "Dau: Uwch Coed ac Is Coed, a enwyd ar ôl darn o goedwig yng nghanol y cantref. Gosododd Lloyd eu llysoedd yn Nhalgarth, ger Trefeglwys, ac yng Nghaersŵs, safle caer Rufeinig."),
+        ("Was Arwystli part of Powys or Gwynedd?",
+         "It lay in Powys, but its lords had close ties with Gwynedd, and Lloyd wrote that it was often treated as belonging to Aberffraw rather than to Mathrafal. Its churches belonged to the bishopric of Bangor for centuries. Its own dynasty, the house of Trahaearn, ruled it until 1197, when Gwenwynwyn joined it to Southern Powys.",
+         "Ai rhan o Bowys ynteu Gwynedd oedd Arwystli?",
+         "Ym Mhowys yr oedd, ond roedd gan ei harglwyddi gysylltiad agos â Gwynedd, ac ysgrifennodd Lloyd y cyfrifid hi’n aml yn eiddo i Aberffraw yn hytrach nag i Fathrafal. Perthynai ei heglwysi i esgobaeth Bangor am ganrifoedd. Ei llinach ei hun, tŷ Trahaearn, a’i rheolodd hyd 1197, pan gysylltodd Gwenwynwyn hi â Phowys Wenwynwyn."),
+        ("Who was Trahaearn ap Caradog?",
+         "The lord of Arwystli who took the crown of Gwynedd after Bleddyn ap Cynfyn died in 1075 and was its chief ruler for six years. He fell at Mynydd Carn in 1081, fighting Gruffudd ap Cynan and Rhys ap Tewdwr near the borders of Dyfed. His granddaughter Gwladus was the grandmother of Llywelyn the Great.",
+         "Pwy oedd Trahaearn ap Caradog?",
+         "Arglwydd Arwystli a gymerodd goron Gwynedd wedi marw Bleddyn ap Cynfyn yn 1075, a bu’n brif reolwr y wlad am chwe blynedd. Syrthiodd ym Mynydd Carn yn 1081, yn ymladd yn erbyn Gruffudd ap Cynan a Rhys ap Tewdwr ger ffiniau Dyfed. Ei wyres Gwladus oedd nain Llywelyn Fawr."),
+        ("What was the Arwystli case?",
+         "After the Treaty of Aberconwy (1277), Llywelyn ap Gruffudd claimed land in Arwystli against Gruffudd ap Gwenwynwyn. The case came before the king’s court at Rhuddlan, and Llywelyn held that by the treaty it should be judged by the law of Wales, but it was handled by English procedure. The Dictionary of Welsh Biography counts the dispute as part of the web of circumstances that led to the war of 1282.",
+         "Beth oedd achos Arwystli?",
+         "Wedi Cytundeb Aberconwy (1277), hawliodd Llywelyn ap Gruffudd dir yn Arwystli yn erbyn Gruffudd ap Gwenwynwyn. Daeth yr achos gerbron llys y brenin yn Rhuddlan, a daliai Llywelyn y dylid, yn ôl y cytundeb, ei farnu yn ôl cyfraith Cymru, ond yn ôl trefn Lloegr y’i triniwyd. Mae’r Bywgraffiadur yn cyfrif y ddadl yn rhan o’r we o amgylchiadau a arweiniodd at ryfel 1282."),
+        ("Which battle was fought at Carno?",
+         "The battle of Carno in AD 951, at Nant Carno in Arwystli, when Iago and Ieuaf, sons of Idwal Foel, defeated the sons of Hywel Dda and secured Gwynedd. The battle of Mynydd Carn in 1081 was a different battle, fought near the borders of Dyfed.",
+         "Pa frwydr a ymladdwyd yng Ngharno?",
+         "Brwydr Carno yn 951 OC, yn Nant Carno yn Arwystli, pan drechodd Iago ac Ieuaf, meibion Idwal Foel, feibion Hywel Dda a sicrhau Gwynedd. Brwydr arall oedd Mynydd Carn yn 1081, a ymladdwyd ger ffiniau Dyfed."),
+    ],
+}
