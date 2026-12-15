@@ -11,6 +11,7 @@ Ifan's one list of everything still to do or add to the site (remade 1 December 
 
 ## From Mon 14 Dec (nightly runs restart after the usage reset; times in project memory)
 
+- **Pace (Ifan, 15 Dec):** the per-stream counts and nights in `/mnt/project-files/pacing/nightly-pace.md` (about 6% of usage a night) override every count below.
 - Existing pages straight to 10+ minutes (about 350 a week): the 122 searched pages in /mnt/project-files/stats/gsc-under-10-5dec.txt, then /mnt/project-files/stats/gsc-short-pages-4dec.md; searched and visited pages (/mnt/project-files/seo/visited-pages-check-9dec.md) to 10+ with new titles.
 - Book pages batch 4 (Mon 14 to Tue 15 Dec; items 50 onward in `/mnt/project-files/book-pages/proposal-1dec.md`, plus Library long reads 71 to 78); batch 5 from Wed 16 Dec.
 - Streams: castles, saints, poets' poems (about 15 a week), cantrefi, abbeys and churches (`notes/cathedrals-abbeys-todo.md`, hub /en/churches), dams (`notes/dams-reservoirs-todo.md`), the 36 hillforts (`/mnt/project-files/hillforts/list.md`), Epynt-style lost-place stories (Powys first), Dictionary people and Coflein sites (PC needs Allow), new topics, Archaeologia Cambrensis, site-review fixes, Sutton Hoo, audio off.

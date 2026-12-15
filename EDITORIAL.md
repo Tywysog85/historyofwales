@@ -105,6 +105,8 @@ Ifan's rule (7 December 2026), for every new page and every page that is grown:
 4. **A modern authority too** (Ifan, 8 December 2026). Besides the writer's own sources, the checker tests every date, figure and "first/only/largest" against at least one modern authority (Coflein, Cadw, the Dictionary of Welsh Biography, the National Library, Museum Wales, Hansard or legislation.gov.uk).
 5. **A reliable source means no change** (Ifan, 8 December 2026). If a reliable source backs what the page says, it stays, even where another source, an outside review or the checker would put it differently.
 
+6. **Outside audits** (15 December 2026). Ifan's weekly outside-audit prompt is `/mnt/project-files/audit-prompt/master-weekly-audit-prompt-2026-12-15.txt`; every new choice he makes on an audit item goes into its PREVIOUS EDITORIAL DECISIONS list, so it is never raised again.
+
 The checker fixes wrong facts. It never adds doubt: no "historians debate", "legend has it" or two-sided tables, and every rule above (Arthur and Brutus, Iolo, the Cymry, Llywelyn's death) still holds.
 
 ## Where this lives in the code

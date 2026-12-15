@@ -660,3 +660,7 @@ Line numbers are fixed: the archive does not change except for entries added at 
 **New skills of 14 December 2026, late evening (word for word; short forms in SKILLS.md)**
 
 - Lloyd's two volumes are different editions, RNLI sources, second audit 14 Dec (LATE_ENTRY, Starting point, cy_dates_rule): lines 3535–3537
+
+**SKILLS.md short forms moved 15 December 2026 (word for word)**
+
+- 14 Dec evening (Lloyd's volumes, RNLI, second and evening audits, Cymraeg labels), 13–14 Dec (search titles, measure live, night runs in parallel, new page kinds, growing in place, Menu rename, sources, site fixes, 3D swap, Listen removed, GitHub checks), 10–12 Dec (bulk review fixes, Plan a Day Out, skills check, Guto'r Glyn, "I stood", install box, cut Actions use, small fixes, grow a topped-up page, reader's question, search gaps, journals), 9–10 Dec (10 minutes = 2,185 words, full build, Poets of the Princes note), 8 Dec and older pointer, Ifan's 3D models (swap a revised model, which models changed, 3D tests on the PC, Welsh notes, wrapper fixes, place page for a model, buttons step aside), old "Commons from the cloud": lines 3541–3598
