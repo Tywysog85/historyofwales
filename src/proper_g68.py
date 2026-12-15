@@ -245,10 +245,10 @@ CITES["g68-sondheim-tege"] = dict(short=("Stephen Sondheim Society", "Cymdeithas
     note=("Taron Egerton of RADA was the winner of the society’s 2011 Student Performer of the Year competition, singing “Giants in the Sky”; his own account of the final is included.",
           "Taron Egerton o RADA oedd enillydd cystadleuaeth Perfformiwr Myfyriwr y Flwyddyn y gymdeithas yn 2011, yn canu “Giants in the Sky”; cynhwysir ei hanes ei hun o’r rownd derfynol."),
     url="https://web.archive.org/web/20160412051724/http://sondheim.org/student-competition/2011-2/", lang="en")
-CITES["g68-thr-kingsman"] = dict(short=("The Hollywood Reporter, 2015", "The Hollywood Reporter, 2015"), t="Box Office Milestone: ‘Kingsman’ Crosses $400 Million Worldwide",
+CITES["g68-thr-kingsman"] = dict(short=("The Hollywood Reporter, 2015", "The Hollywood Reporter, 2015"), t="Box Office Milestone: ‘Kingsman’ Crosses $400 Million Worldwide",  # pounds-ok: the source’s own title
     by=("The Hollywood Reporter (archived)", "The Hollywood Reporter (archif)"),
-    note=("Kingsman: The Secret Service, in which Egerton plays the street kid recruited by a spy organisation, passed $400 million worldwide.",
-          "Aeth Kingsman: The Secret Service, lle mae Egerton yn chwarae’r llanc a recriwtir gan gorff o ysbiwyr, heibio i $400 miliwn ledled y byd."),
+    note=("Kingsman: The Secret Service, in which Egerton plays the street kid recruited by a spy organisation, passed 400 million dollars worldwide.",
+          "Aeth Kingsman: The Secret Service, lle mae Egerton yn chwarae’r llanc a recriwtir gan gorff o ysbiwyr, heibio i 400 miliwn o ddoleri ledled y byd."),
     url="https://web.archive.org/web/20210516180636/https://www.hollywoodreporter.com/movies/movie-news/box-office-milestone-kingsman-crosses-792369/", lang="en")
 CITES["g68-gdn-tege-2016"] = dict(short=("The Guardian, 2016", "The Guardian, 2016"), t="Taron Egerton: ‘A part of everyone wants to be Leonardo DiCaprio’",
     by=("Henry Barnes, The Guardian, 31 March 2016", "Henry Barnes, The Guardian, 31 Mawrth 2016"),

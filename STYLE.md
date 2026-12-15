@@ -61,3 +61,5 @@ The gap between home page sections is one setting, `--home-gap` near the end of 
 ## Both languages
 
 Every page exists in English and in Welsh (`cy/`), with the same layout. Welsh dates use CC and OC.
+
+Money is always shown in pounds (£) in both languages, never dollars (Ifan, 15 Dec 2026): "about £3.8 million (9 million dollars)" / "tua £3.8 miliwn (9 miliwn o ddoleri)"; full rule in `EDITORIAL.md`, "Pounds, not dollars".

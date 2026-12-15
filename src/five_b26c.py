@@ -1360,9 +1360,9 @@ ADD["event:Barti Ddu"] = dict(
         "The lights and candles were to be put out at eight o’clock at night, and anyone who wished to drink after that had to do it on "
         "the open deck, for Roberts, Johnson says, was a sober man himself. Every man was to keep his pistols and cutlass clean and "
         "ready, and there was to be no fighting on board: quarrels had to be settled on shore.[[cite:f26c-johnson]]",
-        "A man who lost a limb in the company’s service was to have 800 dollars from the common stock. The captain and quartermaster had "
+        "A man who lost a limb in the company’s service was to have 800 dollars from the common stock, Spanish silver pieces of eight worth about £180 in all. The captain and quartermaster had "
         "two shares of a prize, the master, boatswain and gunner a share and a half, and the other officers a share and a quarter. And "
-        "the musicians were to have rest on the Sabbath day.[[cite:f26c-johnson]]",
+        "the musicians were to have rest on the Sabbath day.[[cite:f26c-johnson,money-mw]]",
         "New men swore to the articles on a Bible kept for that purpose only, and if there was any doubt about their meaning, a jury was "
         "chosen to decide it.[[cite:f26c-johnson]]",
         "## The Grief of His Crew",
@@ -1387,9 +1387,9 @@ ADD["event:Barti Ddu"] = dict(
         "Roedd y goleuadau a’r canhwyllau i’w diffodd am wyth o’r gloch y nos, a phwy bynnag a fynnai yfed wedi hynny, rhaid oedd gwneud "
         "hynny ar y dec agored, oherwydd roedd Roberts, medd Johnson, yn ddyn sobr ei hun. Roedd pob dyn i gadw’i bistolau a’i gleddyf "
         "yn lân ac yn barod, ac nid oedd ymladd i fod ar y llong: rhaid oedd setlo cwerylon ar y lan.[[cite:f26c-johnson]]",
-        "Roedd dyn a gollai aelod yng ngwasanaeth y cwmni i gael 800 doler o’r gronfa gyffredin. Cawsai’r capten a’r cwartrfeistr ddwy "
+        "Roedd dyn a gollai aelod yng ngwasanaeth y cwmni i gael 800 doler o’r gronfa gyffredin, darnau arian Sbaenaidd gwerth tua £180 i gyd. Cawsai’r capten a’r cwartrfeistr ddwy "
         "gyfran o ysbail, y meistr, y bosn a’r gynnwr gyfran a hanner, a’r swyddogion eraill gyfran a chwarter. Ac roedd y cerddorion i "
-        "gael gorffwys ar y Saboth.[[cite:f26c-johnson]]",
+        "gael gorffwys ar y Saboth.[[cite:f26c-johnson,money-mw]]",
         "Tyngai dynion newydd i’r erthyglau ar Feibl a gedwid at hynny’n unig, ac os oedd unrhyw amheuaeth am eu hystyr, dewisid "
         "rheithgor i’w setlo.[[cite:f26c-johnson]]",
         "## Galar ei griw",
