@@ -23,6 +23,7 @@ Every thread costs Ifan usage, so work lean:
 
 - **At most 3 helpers (subagents, workflow agents) running at once**, across the whole job. Use none when the job is small enough to do yourself.
 - Use Medium effort unless Ifan asks for more.
+- **Nightly pace (Ifan, 15 Dec 2026):** every night run follows the counts and nights in `/mnt/project-files/pacing/nightly-pace.md` (A runs Mon/Wed/Fri, B runs Tue/Thu/Sat, a few every night); it overrides any bigger number in a task prompt or brief. Never widen a task's schedule back.
 - Read only what the job needs: grep for the part you want, read a few lines, not whole files. Never read the whole site or every page to check one change.
 - Build once with `CARDS=0 python3 build.py` and look only at the pages you changed. The build already checks every link and that every page can be found.
 - For checks across many pages, check a sample (a few of each kind), not every page, unless Ifan asks for a full check.
