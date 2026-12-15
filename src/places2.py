@@ -343,7 +343,7 @@ MORE_PLACES = [
 # Group B castles (Ifan, 23 November 2026): each src/place_long_castle_bNN.py may carry its new places as
 # PLACES = [(id, en, cy, era, lat, lon, year, icon, wiki title, dEn, dCy), ...], so helpers never edit this file at once.
 import importlib as _il
-for _i in range(1, 31):
+for _i in range(1, 41):
     try:
         _m = _il.import_module("place_long_castle_b%02d" % _i)
     except ModuleNotFoundError as _err:
