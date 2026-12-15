@@ -26,9 +26,9 @@ FAQ = {
     ],
     "story-enwogion-cymru-1852.html": [
         ("Who wrote Enwogion Cymru?",
-         "The Reverend Robert Williams, born at Conwy in 1810 and educated at Christ Church, Oxford. He was perpetual curate of Llangadwaladr and Rhydycroesau, upland parishes in the hills west of Oswestry, and also wrote a history of Aberconwy (1835) and the Lexicon Cornu-Britannicum (1865), a dictionary of Cornish. He died in 1881.",
+         "The Reverend Robert Williams, born at Conwy in 1810 and educated at Christ Church, Oxford. He was vicar of Llangadwaladr and perpetual curate of Rhydycroesau, upland parishes in the hills west of Oswestry, and also wrote a history of Aberconwy (1835) and the Lexicon Cornu-Britannicum (1865), a dictionary of Cornish. He died in 1881.",
          "Pwy ysgrifennodd Enwogion Cymru?",
-         "Y Parchedig Robert Williams, a aned yng Nghonwy yn 1810 ac a addysgwyd yng Ngholeg Christ Church, Rhydychen. Bu’n gurad parhaol Llangadwaladr a Rhydycroesau, plwyfi ucheldir yn y bryniau i’r gorllewin o Groesoswallt, ac ysgrifennodd hefyd hanes Aberconwy (1835) a’r Lexicon Cornu-Britannicum (1865), geiriadur Cernyweg. Bu farw yn 1881."),
+         "Y Parchedig Robert Williams, a aned yng Nghonwy yn 1810 ac a addysgwyd yng Ngholeg Christ Church, Rhydychen. Bu’n ficer Llangadwaladr ac yn gurad parhaol Rhydycroesau, plwyfi ucheldir yn y bryniau i’r gorllewin o Groesoswallt, ac ysgrifennodd hefyd hanes Aberconwy (1835) a’r Lexicon Cornu-Britannicum (1865), geiriadur Cernyweg. Bu farw yn 1881."),
         ("When and where was Enwogion Cymru printed?",
          "In 1852, by William Rees at Llandovery, and sold in London by Longman. Llandovery was then a centre of Welsh learning, and William Rees, brother of Professor Rice Rees, also printed Lady Charlotte Guest’s Mabinogion. The last line of the book reads ‘W. Rees, Printer, Llandovery.’",
          "Pryd a ble yr argraffwyd Enwogion Cymru?",
