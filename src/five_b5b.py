@@ -903,7 +903,7 @@ ADD["event:The first Welsh-medium secondary school"] = dict(
         "Welsh, and more than three quarters of it for children of seven to eleven, so that by the time they reached a "
         "school like Glan Clwyd the pupils could learn every subject through the language.[[cite:f5b-gov-review]]",
         "## Counting the speakers",
-        "The schools changed the census. In 2001, for the first time in more than a century, the number of Welsh "
+        "The schools changed the census. In 2001 the number of Welsh "
         "speakers rose, from 508,000 in 1991 to 582,000, and Amgueddfa Cymru gives the credit to Welsh-medium schools and "
         "to adult learners. It was the third census running to count more young speakers.[[cite:wr-census2001]]",
         "## Towards a million",
@@ -936,7 +936,7 @@ ADD["event:The first Welsh-medium secondary school"] = dict(
         "mwy na thri chwarter ohono i blant saith i un ar ddeg, fel y gallai’r disgyblion, erbyn cyrraedd ysgol fel Glan "
         "Clwyd, ddysgu pob pwnc drwy’r iaith.[[cite:f5b-gov-review]]",
         "## Cyfrif y siaradwyr",
-        "Newidiodd yr ysgolion y cyfrifiad. Yn 2001, am y tro cyntaf ers dros ganrif, cododd nifer y siaradwyr Cymraeg, o "
+        "Newidiodd yr ysgolion y cyfrifiad. Yn 2001 cododd nifer y siaradwyr Cymraeg, o "
         "508,000 yn 1991 i 582,000, ac mae Amgueddfa Cymru yn rhoi’r clod i ysgolion Cymraeg ac i ddysgwyr sy’n oedolion. "
         "Dyma’r trydydd cyfrifiad yn olynol i gyfrif mwy o siaradwyr ifanc.[[cite:wr-census2001]]",
         "## Tuag at filiwn",

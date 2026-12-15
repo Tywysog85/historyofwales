@@ -891,8 +891,8 @@ ADD["person:mike-peters"] = dict(
         "on the summit of Snowdon at Snowdon Rocks, raising money for Glan Clwyd and Ysbyty Gwynedd, the hospitals that had "
         "cared for him. Then he and a party of about forty, among them the musician Glenn Tilbrook, trekked for ten days to "
         "Everest base camp, raising money for the Bhaktapur cancer hospital in Nepal.[[cite:g60-bbc-everest]]",
-        "They played at 18,500 feet, the highest concert ever held on land, and the money helped to give Nepal its first "
-        "mammography machine, at the Bhaktapur Cancer Centre.[[cite:g60-alarm-peters]]",
+        "They played on Kala Patthar, near Everest base camp, at 18,500 feet, at the time the highest concert ever held on land, and the money helped fund the first "
+        "mammography machine at the Bhaktapur Cancer Centre in Nepal.[[cite:g60-alarm-peters]]",
         "## Farewell at Dyserth",
         "When he died on 29 April 2025, thousands gathered in Dyserth, the village he had made his home, for his funeral. "
         "Dafydd Iwan sang Yma o Hyd, and Rhys Meirion sang Anfonaf Angel.[[cite:g60-dp-peters-funeral]] It was a farewell "
@@ -929,8 +929,8 @@ ADD["person:mike-peters"] = dict(
         "Wyddfa yn Snowdon Rocks, gan godi arian i Ysbyty Glan Clwyd ac Ysbyty Gwynedd, yr ysbytai a fu’n gofalu amdano. Yna "
         "cerddodd ef a pharti o tua deugain, yn eu plith y cerddor Glenn Tilbrook, am ddeng niwrnod i wersyll sylfaen Everest, "
         "gan godi arian i ysbyty canser Bhaktapur yn Nepal.[[cite:g60-bbc-everest]]",
-        "Canasant ar uchder o 18,500 troedfedd, y cyngerdd uchaf a gynhaliwyd erioed ar dir, a helpodd yr arian i roi ei "
-        "pheiriant mamograffeg cyntaf i Nepal, yng Nghanolfan Ganser Bhaktapur.[[cite:g60-alarm-peters]]",
+        "Canasant ar Kala Patthar, ger gwersyll sylfaen Everest, ar uchder o 18,500 troedfedd, y cyngerdd uchaf ar dir hyd hynny, a helpodd yr arian i brynu’r "
+        "peiriant mamograffeg cyntaf yng Nghanolfan Ganser Bhaktapur yn Nepal.[[cite:g60-alarm-peters]]",
         "## Ffarwél yn Nyserth",
         "Pan fu farw ar 29 Ebrill 2025, ymgasglodd miloedd yn Nyserth, y pentref a wnaeth yn gartref iddo, ar gyfer ei "
         "angladd. Canodd Dafydd Iwan Yma o Hyd, a chanodd Rhys Meirion Anfonaf Angel.[[cite:g60-dp-peters-funeral]] Ffarwél "

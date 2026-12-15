@@ -505,9 +505,9 @@ FAQ = {
     ],
     "story-welsh-revival.html": [
         ("How did Cymraeg come back?",
-         "Ordinary people brought it back: the Urdd from 1922, the first Cymraeg school in 1939, Cymraeg nursery groups from 1971, campaigners who went to prison, and S4C in 1982. In 2001 the number of Cymraeg speakers rose for the first time in more than a century.",
+         "Ordinary people brought it back: the Urdd from 1922, the first Cymraeg school in 1939, Cymraeg nursery groups from 1971, campaigners who went to prison, and S4C in 1982. The proportion of people aged three and over who could speak Cymraeg rose from 18.7% in 1991 to 20.8% in 2001.",
          "Sut daeth y Gymraeg yn ôl?",
-         "Pobl gyffredin a’i dygodd yn ôl: yr Urdd o 1922, yr ysgol Gymraeg gyntaf yn 1939, y cylchoedd meithrin o 1971, ymgyrchwyr a aeth i’r carchar, ac S4C yn 1982. Yn 2001 cododd nifer siaradwyr y Gymraeg am y tro cyntaf ers dros ganrif."),
+         "Pobl gyffredin a’i dygodd yn ôl: yr Urdd o 1922, yr ysgol Gymraeg gyntaf yn 1939, y cylchoedd meithrin o 1971, ymgyrchwyr a aeth i’r carchar, ac S4C yn 1982. Cododd cyfran y bobl tair oed a throsodd a allai siarad Cymraeg o 18.7% yn 1991 i 20.8% yn 2001."),
         ("When did the first Cymraeg school open?",
          "In 1939 Ifan ab Owen Edwards opened Ysgol Gymraeg Aberystwyth, where every lesson was in Cymraeg. It began with seven pupils, and its first head was the young teacher Norah Isaac. On 1 March 1947 Ysgol Gymraeg Llanelli, named Ysgol Dewi Sant from 1953, became the first Cymraeg school set up by a local council.",
          "Pryd agorodd yr ysgol Gymraeg gyntaf?",
