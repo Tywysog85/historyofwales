@@ -47,7 +47,7 @@ for _s in ("a", "b", "c"):  # the Welsh overseas: Michael D. Jones, Lewis Jones,
 FILES.append(importlib.import_module("person_long_ww2"))  # Lynette Roberts, Wales at War part 3 (src/ww2.py)
 FILES.append(importlib.import_module("person_long_defenders_b"))  # Theophilus Evans, Ieuan Fardd, Sharon Turner grown to ten minutes (28 Nov 2026)
 # The big castles, one file per castle (Ifan, 23 November 2026): person_long_castle_<castle>.py, same format
-CASTLES = ("caernarfon", "harlech", "conwy", "dinefwr", "beaumaris", "dolwyddelan", "dolbadarn", "criccieth", "bere", "cardiff", "caerphilly", "pembroke", "chepstow", "kidwelly", "carreg_cennen", "raglan", "rhuddlan", "denbigh", "aberystwyth", "cardigan", "montgomery", "dinas_bran", "monmouth", "flint") + tuple("b%02d" % _i for _i in range(1, 31))
+CASTLES = ("caernarfon", "harlech", "conwy", "dinefwr", "beaumaris", "dolwyddelan", "dolbadarn", "criccieth", "bere", "cardiff", "caerphilly", "pembroke", "chepstow", "kidwelly", "carreg_cennen", "raglan", "rhuddlan", "denbigh", "aberystwyth", "cardigan", "montgomery", "dinas_bran", "monmouth", "flint") + tuple("b%02d" % _i for _i in range(1, 41))
 for _c in CASTLES:
     try:
         FILES.append(importlib.import_module("person_long_castle_" + _c))
@@ -55,6 +55,8 @@ for _c in CASTLES:
         if _err.name != "person_long_castle_" + _c:
             raise
 FILES.append(importlib.import_module("person_long_fishlock"))  # Jess Fishlock, full ten-minute page (14 Dec 2026)
+for _sp in ("gerald_davies", "liza_burgess", "billy_boston"):  # top Welsh sportspeople, night 1 (15 Dec 2026; /mnt/project-files/sports/list.md)
+    FILES.append(importlib.import_module("person_long_sport_" + _sp))
 FILES.append(importlib.import_module("person_long_fychan"))  # Llywelyn ap Gruffudd Fychan as one story (Ifan, 4 Dec 2026)
 FILES.append(importlib.import_module("saintpages"))  # every Welsh saint with a page (src/saintpages.py)
 

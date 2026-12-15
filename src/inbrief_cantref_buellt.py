@@ -1,0 +1,8 @@
+"""In Brief for the cantref of Buellt (the Cantrefi of Wales section, 15 Dec 2026), from the page's own text."""
+
+BRIEF = {
+    "place-cantref-buellt.html": dict(
+        en='Buellt was the cantref of the Irfon valley north of Mynydd Epynt, round Builth Wells (Llanfair-ym-Muallt, ‘St Mary’s in Buellt’), with the commotes of Treflys, Penbuellt, Dinan and Is Irfon, and it was counted with Rhwng Gwy a Hafren. The Historia Brittonum names its kings, from Pascent son of Gwrtheyrn to Ffernfael about AD 800, and records Carn Cabal, the cairn of Arthur’s hound, in Buellt; the laws of Hywel Dda counted its three score trefi, and its saint was Afan Buellt of Llanafan Fawr. Its castle at Builth was fought over from about 1095, and in December 1282 Llywelyn ap Gruffudd, drawn to Aberedw by promises of help, was betrayed and killed by the Irfon; in 1535 Buellt became part of the shire of Brecknock.',
+        cy='Buellt oedd cantref dyffryn Irfon i’r gogledd o Fynydd Epynt, o amgylch Llanfair-ym-Muallt, gyda chymydau Treflys, Penbuellt, Dinan ac Is Irfon, a rhifid ef gyda Rhwng Gwy a Hafren. Mae’r Historia Brittonum yn enwi ei frenhinoedd, o Basgen fab Gwrtheyrn hyd Ffernfael tua 800 OC, ac yn cofnodi Carn Cabal, carnedd ci Arthur, ym Muallt; rhifai cyfreithiau Hywel Dda ei drigain tref, a’i sant oedd Afan Buellt o Lanafan Fawr. Ymladdwyd am ei gastell yn Llanfair o tua 1095 ymlaen, ac ym mis Rhagfyr 1282 bradychwyd a lladdwyd Llywelyn ap Gruffudd ar lan Irfon, wedi ei ddenu i Aberedw gan addewidion o gymorth; yn 1535 daeth Buellt yn rhan o sir Frycheiniog.',
+        about=dict(jobTitle=None, events=[], alternateName=None, homeLocation=None)),
+}

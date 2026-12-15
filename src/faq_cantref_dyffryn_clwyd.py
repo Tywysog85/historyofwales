@@ -1,0 +1,30 @@
+"""Questions People Ask for the cantref of Dyffryn Clwyd (the Cantrefi of Wales section, 15 Dec 2026), from the page's own text."""
+
+FAQ = {
+    "place-cantref-dyffryn-clwyd.html": [
+        ("Where was the cantref of Dyffryn Clwyd?",
+         "In the southern half of the Vale of Clwyd, from Bodfari in the north to Derwen in the south, with the Clwydian hills on its east. It was one of the four cantrefi of the Perfeddwlad, the Middle Country between the Conwy and the Dee, with Rhos, Rhufoniog and Tegeingl.",
+         "Ble roedd cantref Dyffryn Clwyd?",
+         "Yn hanner deheuol Dyffryn Clwyd, o Fodfari yn y gogledd i Dderwen yn y de, a Bryniau Clwyd ar ei ddwyrain. Roedd yn un o bedwar cantref y Berfeddwlad, y wlad ganol rhwng Conwy a Dyfrdwy, gyda Rhos, Rhufoniog a Thegeingl."),
+        ("What were the commotes of Dyffryn Clwyd?",
+         "Three: Dogfeiling, also called Rhuthyn after its chief place, Llannerch and Coleion. The bishop of Bangor was lord of almost all of Llannerch, the parishes of Llanfair and Llanelidan. The laws of Gwynedd reckoned two commotes to a cantref, so Dyffryn Clwyd, with three, was easily shared among several lords.",
+         "Beth oedd cymydau Dyffryn Clwyd?",
+         "Tri: Dogfeiling, a elwid hefyd yn Rhuthyn ar ôl ei brif le, Llannerch a Choleion. Esgob Bangor oedd arglwydd bron y cyfan o Lannerch, sef plwyfi Llanfair a Llanelidan. Dau gwmwd i gantref a gyfrifai cyfreithiau Gwynedd, felly roedd Dyffryn Clwyd, â’i dri, yn hawdd ei rannu rhwng sawl arglwydd."),
+        ("Why is the commote called Dogfeiling?",
+         "It is the land of Dogfael, one of the sons of Cunedda Wledig. The genealogies in Harleian manuscript 3859 name him Docmail, and J. E. Lloyd held that Dogfeiling had once been the name of the whole cantref, ‘the realm of Dogfael, son of Cunedda Wledig’.",
+         "Pam y gelwir y cwmwd yn Ddogfeiling?",
+         "Gwlad Dogfael, un o feibion Cunedda Wledig, ydyw. Mae’r achau yn llawysgrif Harley 3859 yn ei enwi’n Docmail, a daliai J. E. Lloyd fod Dogfeiling unwaith yn enw ar y cantref cyfan, ‘teyrnas Dogfael fab Cunedda Wledig’."),
+        ("What happened at Maes Maen Cymro?",
+         "In 1118 Hywel ab Ithel, lord of Rhos and Rhufoniog, with Maredudd ap Bleddyn and the sons of Cadwgan and about four hundred men, fought the sons of Owain ab Edwin, lords of Dyffryn Clwyd, a mile north-west of Ruthin. Hywel’s side won and Llywarch ab Owain fell, but Hywel was wounded and died on the fortieth day. In 1124 the cantref passed into Gwynedd.",
+         "Beth a ddigwyddodd ym Maes Maen Cymro?",
+         "Yn 1118 ymladdodd Hywel ab Ithel, arglwydd Rhos a Rhufoniog, gyda Maredudd ap Bleddyn a meibion Cadwgan a thua phedwar cant o wŷr, yn erbyn meibion Owain ab Edwin, arglwyddi Dyffryn Clwyd, filltir i’r gogledd-orllewin o Ruthun. Enillodd ochr Hywel a syrthiodd Llywarch ab Owain, ond clwyfwyd Hywel a bu farw ar y deugeinfed diwrnod. Yn 1124 aeth y cantref i Wynedd."),
+        ("Who held Dyffryn Clwyd after 1277?",
+         "By the Treaty of Aberconwy in 1277 Edward I gave Rhufoniog and Dyffryn Clwyd, with the lordship of Hope, to Dafydd ap Gruffudd, brother of Llywelyn ap Gruffudd. Dafydd began the war of 1282 by taking Hawarden Castle. After 1282 the cantref went to Reginald de Grey as the marcher lordship of Ruthin, and Henry VII bought the lordship in 1508.",
+         "Pwy a ddaliodd Ddyffryn Clwyd wedi 1277?",
+         "Trwy Gytundeb Aberconwy yn 1277 rhoddodd Edward I Rufoniog a Dyffryn Clwyd, gydag arglwyddiaeth yr Hob, i Ddafydd ap Gruffudd, brawd Llywelyn ap Gruffudd. Dechreuodd Dafydd ryfel 1282 drwy gipio castell Penarlâg. Wedi 1282 aeth y cantref i Reginald de Grey yn arglwyddiaeth Rhuthun yn y Mers, a phrynodd Harri VII yr arglwyddiaeth yn 1508."),
+        ("Why did Owain Glyndŵr attack Ruthin in 1400?",
+         "Ruthin was the home of his neighbour and enemy Reginald de Grey, who had seized his land; Owain’s complaint to Parliament in the spring of 1400 was rejected. Two days after he was proclaimed Prince of Wales at Glyndyfrdwy, on 18 September 1400, he struck at Ruthin during its fair, burned the town and withdrew safely to the mountains. In 1402 he took Grey prisoner and won a ransom of 10,000 marks.",
+         "Pam yr ymosododd Owain Glyndŵr ar Ruthun yn 1400?",
+         "Rhuthun oedd cartref ei gymydog a’i elyn Reginald de Grey, a oedd wedi cipio’i dir; gwrthodwyd cwyn Owain i’r Senedd yng ngwanwyn 1400. Ddeuddydd wedi ei gyhoeddi’n Dywysog Cymru yng Nglyndyfrdwy, ar 18 Medi 1400, trawodd ar Ruthun adeg ei ffair, llosgi’r dref a chilio’n ddiogel i’r mynyddoedd. Yn 1402 daliodd Grey yn garcharor ac ennill pridwerth o 10,000 o farciau."),
+    ],
+}

@@ -1,0 +1,30 @@
+"""Questions People Ask for the cantref of Buellt (the Cantrefi of Wales section, 15 Dec 2026), from the page's own text."""
+
+FAQ = {
+    "place-cantref-buellt.html": [
+        ("What does the name Buellt mean?",
+         "Samuel Lewis took Buellt, or Buallt, from the Cymraeg words bu, ‘an ox’, and allt, ‘a wooded height’: a land of wooded hills used for pasture, especially of oxen. The name belonged to the whole country; the town is Llanfair-ym-Muallt, ‘St Mary’s in Buellt’, now Builth Wells.",
+         "Beth yw ystyr yr enw Buellt?",
+         "Tarddodd Samuel Lewis Buellt, neu Buallt, o’r geiriau bu, ‘ych’, ac allt, ‘llethr goediog’: gwlad o elltydd coediog i bori, yn enwedig i ychen. I’r holl wlad y perthynai’r enw; Llanfair-ym-Muallt, ‘eglwys Fair ym Muallt’, yw’r dref."),
+        ("What were the commotes of Buellt?",
+         "Four: Treflys, near Llangammarch; Penbuellt, in the southern part of Llangammarch parish; Dinan, with its court at Llys Dinan near Newbridge on Wye; and Is Irfon, with its court at Llanfair, where Builth Castle was later raised. Penbuellt and Treflys were still townships of the Builth poor-law union in 1837.",
+         "Beth oedd cymydau Buellt?",
+         "Pedwar: Treflys, ger Llangamarch; Penbuellt, yn rhan ddeheuol plwyf Llangamarch; Dinan, a’i lys yn Llys Dinan ger y Bontnewydd ar Wy; ac Is Irfon, a’i lys yn Llanfair, lle codwyd Castell Buellt wedyn. Roedd Penbuellt a Threflys yn dal yn drefgorddau yn undeb tlodion Buellt yn 1837."),
+        ("Why was Buellt counted with Rhwng Gwy a Hafren?",
+         "Buellt lies south of the Wye, but the Historia Brittonum shows that its kings also ruled Gwrtheyrnion across the river: Pascent son of Gwrtheyrn reigned in ‘the two provinces Builth and Guorthegirnaim’, and about AD 800 the two were joined under Ffernfael. So Buellt was counted with Gwrtheyrnion, Elfael and Maelienydd as the land between the Wye and the Severn.",
+         "Pam y rhifid Buellt gyda Rhwng Gwy a Hafren?",
+         "Mae Buellt i’r de o Wy, ond dengys yr Historia Brittonum fod ei frenhinoedd hefyd yn rheoli Gwrtheyrnion dros yr afon: teyrnasodd Pasgen fab Gwrtheyrn ‘yn y ddwy dalaith, Buellt a Gwrtheyrnion’, a thua 800 OC unwyd y ddwy dan Ffernfael. Felly rhifid Buellt gyda Gwrtheyrnion, Elfael a Maelienydd yn wlad rhwng Gwy a Hafren."),
+        ("What is Carn Cabal?",
+         "A marvel of Buellt in the Historia Brittonum: a cairn with a stone on top bearing the pawprint of Cabal, ‘the dog of Arthur the soldier’, made when he hunted the boar Troynt. Arthur gathered the cairn under the stone, and the record says that if the stone was carried away for a day and a night, it was found back on its cairn the next day. In the Welsh stories Arthur’s own hound is Cafall.",
+         "Beth yw Carn Cabal?",
+         "Rhyfeddod Buellt yn yr Historia Brittonum: carnedd a maen ar ei phen ag ôl troed Cabal, ‘ci Arthur y milwr’, a wnaed pan heliai’r baedd Troynt. Casglodd Arthur y garnedd dan y maen, a dywed y cofnod, pe cludid y maen ymaith am ddiwrnod a noson, y ceid ef yn ôl ar ei garnedd drannoeth. Yn y storïau Cymraeg Cafall yw ci Arthur ei hun."),
+        ("What happened at Aberedw and Builth in 1282?",
+         "In November 1282 Llywelyn ap Gruffudd came into the highlands of Builth. Led by promises of help from men of power in the hundred, he went to Aberedw to meet his friends, but found himself almost surrounded; the smith of Aberedw gave away the reversed shoes of his horse, and the garrison of Builth would not treat with him. He held the Irfon bridge at Pont y Coed until the English crossed by a ford, and on 11 December he was cut off from his men and killed in Cwm Llywelyn. The places were remembered as Bradwyr Aberedw, Bradwyr Buallt.",
+         "Beth ddigwyddodd yn Aberedw a Buellt yn 1282?",
+         "Ym mis Tachwedd 1282 daeth Llywelyn ap Gruffudd i ucheldir Buellt. Wedi ei arwain gan addewidion o gymorth gan wŷr grymus yn yr hwndrwd, aeth i Aberedw i gwrdd â’i gyfeillion, ond cafodd ei hun bron wedi ei amgylchynu; bradychodd gof Aberedw bedolau gwrthdro ei geffyl, ac ni fynnai gwarchodlu Buellt drafod ag ef. Daliodd bont Irfon ger Pont y Coed nes i’r Saeson groesi trwy ryd, ac ar 11 Rhagfyr fe’i gwahanwyd oddi wrth ei wŷr a’i ladd yng Nghwm Llywelyn. Cofiwyd y lleoedd fel Bradwyr Aberedw, Bradwyr Buallt."),
+        ("What became of the cantref of Buellt?",
+         "After 1282 it stayed a lordship of the March, held for the crown and then by the Mortimers, earls of March. The Act of 1535 named ‘Buelthe’ among the members of the new shire of Brecknock, and Buellt became the hundred of Builth in Breconshire, with Builth Wells as its town.",
+         "Beth fu hanes cantref Buellt wedyn?",
+         "Wedi 1282 arhosodd yn arglwyddiaeth yn y Mers, a ddelid dros y goron ac yna gan y Mortimeriaid, ieirll y Mers. Enwodd Deddf 1535 ‘Buelthe’ ymhlith aelodau sir newydd Brycheiniog, a daeth Buellt yn hwndrwd Buellt yn sir Frycheiniog, a Llanfair-ym-Muallt yn dref iddo."),
+    ],
+}

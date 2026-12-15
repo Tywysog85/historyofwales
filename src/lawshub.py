@@ -1,0 +1,104 @@
+"""Laws Made for Wales (Ifan, 14 December 2026: "a page for each law"): the hub page laws-of-wales.html
+(/en/laws-of-wales, /cy/laws-of-wales). The laws Parliament at Westminster made for Wales alone, and the Measures and
+Acts of the Senedd, as cards at the top, the story of Welsh law-making below (hub rule: cards at top, story below).
+Each night's new or grown law page joins by adding a card to GROUPS (only pages already 10+ minutes get a card).
+The pages still to write, and their night order, are in /mnt/project-files/laws/list.md.
+Cites below are the pages' own (lr-gowa98-, lw17-) and the Laws in Wales Acts long read's.
+"""
+g = {}
+
+
+def setup(build_globals):
+    g.update(build_globals)
+
+
+GROUPS = [  # (heading EN, heading CY, cards: (page, title EN, title CY, year, line EN, line CY)), in date order
+    ("Laws Made for Wales at Westminster", "Deddfau a Wnaed i Gymru yn San Steffan", [
+        ("event-statute-of-rhuddlan.html", "The Statute of Rhuddlan", "Statud Rhuddlan", "1284",
+         "Edward I’s law for the lands of the princes after 1282, which kept Welsh law for land and family.",
+         "Cyfraith Edward I i diroedd y tywysogion wedi 1282, a gadwodd gyfraith Cymru ar gyfer tir a theulu."),
+        ("story-laws-in-wales-acts.html", "The Laws in Wales Acts", "Y Deddfau Cyfreithiau yng Nghymru", "1535 and 1542",
+         "The Acts that made the shires of Wales, sent Welsh members to Parliament and set up the Great Sessions.",
+         "Y Deddfau a greodd siroedd Cymru, a anfonodd aelodau o Gymru i’r Senedd ac a sefydlodd y Sesiwn Fawr."),
+        ("event-sunday-closing-act.html", "The Sunday Closing (Wales) Act", "Deddf Cau ar y Sul (Cymru)", "1881",
+         "The first law in modern times made for Wales alone, carried by the chapels and the temperance movement.",
+         "Y gyfraith gyntaf yn yr oes fodern a wnaed i Gymru’n unig, wedi’i chario gan y capeli a’r mudiad dirwest."),
+        ("event-the-church-in-wales.html", "The Welsh Church Act", "Deddf yr Eglwys yng Nghymru", "1914",
+         "The Act that made the Church in Wales a church of its own, in force from 1920.",
+         "Y Ddeddf a wnaeth yr Eglwys yng Nghymru’n eglwys ar ei phen ei hun, mewn grym o 1920."),
+        ("story-tryweryn.html", "Tryweryn and the Liverpool Corporation Act", "Tryweryn a Deddf Corfforaeth Lerpwl", "1957",
+         "The Act that drowned Capel Celyn, passed although Welsh members voted against it.",
+         "Y Ddeddf a foddodd Gapel Celyn, a basiwyd er i aelodau Cymru bleidleisio yn ei herbyn."),
+        ("event-yes-to-devolution.html", "The Vote for Devolution", "Y Bleidlais dros Ddatganoli", "1997",
+         "The referendum of 18 September 1997 that opened the way for the National Assembly.",
+         "Refferendwm 18 Medi 1997 a agorodd y ffordd i’r Cynulliad Cenedlaethol."),
+        ("story-government-of-wales-act-1998.html", "The Government of Wales Act 1998", "Deddf Llywodraeth Cymru 1998", "1998",
+         "The Act that created the National Assembly for Wales, the first elected body to govern Wales.",
+         "Y Ddeddf a greodd Gynulliad Cenedlaethol Cymru, y corff etholedig cyntaf i lywodraethu Cymru."),
+    ]),
+    ("The Senedd and Its Laws", "Y Senedd a’i Chyfreithiau", [
+        ("event-the-first-assembly-election.html", "The First Assembly Election", "Etholiad Cyntaf y Cynulliad", "1999",
+         "The 60 members chosen on 6 May 1999, who met for the first time six days later.",
+         "Y 60 aelod a etholwyd ar 6 Mai 1999, a gyfarfu am y tro cyntaf chwe diwrnod wedyn."),
+        ("story-long-road-to-the-senedd.html", "The Long Road to the Senedd", "Y Ffordd Hir i’r Senedd", "1880s–2020",
+         "From Cymru Fydd to Senedd Cymru: the whole story of Wales winning back its own parliament.",
+         "O Gymru Fydd i Senedd Cymru: hanes cyfan Cymru’n ennill ei senedd ei hun yn ôl."),
+    ]),
+]
+
+READS = [  # (link, label EN, label CY, title EN, title CY, line EN, line CY)
+    ("laws.html", "The old law", "Yr hen gyfraith", "The Laws of Hywel Dda", "Cyfreithiau Hywel Dda",
+     "The law Wales made for itself, gathered at Whitland in the 900s.",
+     "Y gyfraith a wnaeth Cymru iddi’i hun, a gasglwyd yn Hendy-gwyn yn y 900au."),
+    ("story-hywel.html", "Long read", "Erthygl", "Hywel Dda", "Hywel Dda",
+     "The king who gave Wales one law.", "Y brenin a roddodd un gyfraith i Gymru."),
+]
+
+STORY_EN = [
+    "## Wales and Its Own Laws",
+    "Wales had its own law long before it had English law. Hywel Dda gathered the laws of Wales at Whitland in the 900s, and Cyfraith Hywel shaped Welsh life for centuries. After 1282 the Statute of Rhuddlan brought English criminal law into the lands of the princes, and the Laws in Wales Acts of 1535 and 1542 joined Wales to the English realm in law and gave it shires, justices of the peace and members of Parliament.[[cite:lw-oxref-union,lw-wjec-acts]]",
+    "## A Nation in Law Again",
+    "In 1881 the Sunday Closing (Wales) Act became the first law in modern times made for Wales alone. In the Commons John Roberts, the member for Flint Boroughs, set out the earnest wish of the people of Wales for it, and his Bill passed its second reading by 163 votes to 17.[[cite:lw17-hansard-1880]] The Welsh Intermediate Education Act followed in 1889 and the Welsh Church Act in 1914, each treating Wales as a nation with needs of its own.",
+    "## The Senedd Makes the Laws of Wales",
+    "On 18 September 1997 Wales voted for an assembly of its own, and the Government of Wales Act received the royal assent on 31 July 1998.[[cite:lr-gowa98-act]] The National Assembly for Wales met for the first time on 12 May 1999. Since then the Senedd has grown into a full parliament, and its own Measures and Acts now set the law of Wales on health, schools, homes, the land and the Cymraeg (Welsh) language.",
+    "## A Page for Every Law",
+    "I am adding a page for each of these laws, in English and Cymraeg: the laws made for Wales at Westminster, the great Acts of the Senedd one by one, and shared pages for the smaller laws on health, schools, homes, the land, elections and work. Each new page joins the cards above as it is finished.",
+]
+
+STORY_CY = [
+    "## Cymru a’i Chyfreithiau ei Hun",
+    "Roedd gan Gymru ei chyfraith ei hun ymhell cyn iddi gael cyfraith Lloegr. Casglodd Hywel Dda gyfreithiau Cymru yn Hendy-gwyn yn y 900au, a bu Cyfraith Hywel yn llunio bywyd Cymru am ganrifoedd. Wedi 1282 daeth Statud Rhuddlan â chyfraith droseddol Lloegr i diroedd y tywysogion, ac unodd Deddfau Cyfreithiau yng Nghymru 1535 a 1542 Gymru â Lloegr yn y gyfraith gan roi iddi siroedd, ynadon heddwch ac aelodau seneddol.[[cite:lw-oxref-union,lw-wjec-acts]]",
+    "## Cenedl yn y Gyfraith Eto",
+    "Yn 1881 Deddf Cau ar y Sul (Cymru) oedd y gyfraith gyntaf yn yr oes fodern a wnaed i Gymru’n unig. Yn Nhŷ’r Cyffredin gosododd John Roberts, yr aelod dros Fwrdeistrefi’r Fflint, ddymuniad taer pobl Cymru amdani, a phasiodd ei Fesur ei ail ddarlleniad o 163 pleidlais i 17.[[cite:lw17-hansard-1880]] Dilynodd Deddf Addysg Ganolraddol Cymru yn 1889 a Deddf yr Eglwys yng Nghymru yn 1914, pob un yn trin Cymru fel cenedl â’i hanghenion ei hun.",
+    "## Y Senedd yn Gwneud Cyfreithiau Cymru",
+    "Ar 18 Medi 1997 pleidleisiodd Cymru dros gynulliad ei hun, a chafodd Deddf Llywodraeth Cymru gydsyniad brenhinol ar 31 Gorffennaf 1998.[[cite:lr-gowa98-act]] Cyfarfu Cynulliad Cenedlaethol Cymru am y tro cyntaf ar 12 Mai 1999. Ers hynny mae’r Senedd wedi tyfu’n senedd lawn, ac mae ei Mesurau a’i Deddfau ei hun bellach yn gosod cyfraith Cymru ar iechyd, ysgolion, cartrefi, y tir a’r Gymraeg.",
+    "## Tudalen i Bob Deddf",
+    "Rwy’n ychwanegu tudalen i bob un o’r cyfreithiau hyn, yn Saesneg a Chymraeg: y cyfreithiau a wnaed i Gymru yn San Steffan, Deddfau mawr y Senedd fesul un, a thudalennau ar y cyd i’r cyfreithiau llai ar iechyd, ysgolion, cartrefi, y tir, etholiadau a gwaith. Mae pob tudalen newydd yn ymuno â’r cardiau uchod pan fydd yn barod.",
+]
+
+
+def _cards(cards):
+    bi, e = g["bi"], g["e"]
+    out = []
+    for href, te, tc, yr, de, dc in cards:
+        out.append(f'<a href="{href}" data-era="modern">{g["see_pic"]([href])}<b>{bi(te, tc)}</b>'
+                   f'<span class="dt">{e(yr)}</span><span class="d">{bi(de, dc)}</span></a>')
+    return f'<div class="tp-people">{"".join(out)}</div>'
+
+
+def page():
+    bi, section = g["bi"], g["section"]
+    reads = "".join(f'<a href="{h}"><span class="n">{bi(le, lc)}</span><b>{bi(te, tc)}</b><span class="d">{bi(de, dc)}</span></a>'
+                    for h, le, lc, te, tc, de, dc in READS)
+    groups = "".join(section(_cards(cards), he, hc, top=(i == 0)) for i, (he, hc, cards) in enumerate(GROUPS))
+    main = (g["hero"]("modern", f'<a href="index.html">{g["SITE"]}</a> / <a href="topics.html">{bi("Topics", "Pynciau")}</a>', "book",
+                      "Topics", "Pynciau", "Laws Made for Wales", "Deddfau a Wnaed i Gymru",
+                      "The laws Parliament made for Wales alone, from the Sunday Closing Act of 1881 to the Government of Wales Act, and the Measures and Acts of the Senedd, each with its own story.",
+                      "Y cyfreithiau a wnaeth y Senedd yn Llundain i Gymru’n unig, o Ddeddf Cau ar y Sul 1881 i Ddeddf Llywodraeth Cymru, a Mesurau a Deddfau Senedd Cymru, pob un â’i stori ei hun.", art="arches")
+            + groups
+            + section(f'<div class="ref-desk tp-reads">{reads}</div>', "Before the Acts: Welsh Law", "Cyn y Deddfau: Cyfraith Cymru")
+            + section(g["prose_bi"](STORY_EN, STORY_CY, "story prose"), "The Story of Welsh Law-Making", "Hanes Gwneud Cyfreithiau Cymru"))
+    return g["page"]("laws-of-wales.html", "Laws Made for Wales: Westminster Acts and Senedd laws · History of Wales",
+                     "Every law made for Wales: the Sunday Closing Act 1881, the Welsh Church Act, Tryweryn, the Government of Wales Acts and the Measures and Acts of the Senedd, each with its own page.",
+                     main, era="modern", og_type="website", ld=g["RP"].ld_article("Laws Made for Wales", "The laws made for Wales at Westminster and by the Senedd"),
+                     track="page:laws-of-wales")
