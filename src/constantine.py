@@ -271,6 +271,20 @@ SEE = {
     "rhys-ap-maredudd": ["maredudd-ap-rhys-gryg", "rhys-gryg"],
     "yr-arglwydd-rhys": ["maredudd-ap-rhys-gryg"],
 }
+# six singers, 14 Dec 2026 (src/singers_a.py, _b, _c): their own links, and links back from related singers
+for _k, _v in {"aled-jones": ["stuart-burrows", "bryn-terfel", "katherine-jenkins", "charlotte-church"],
+               "gwyneth-jones": ["geraint-evans", "margaret-price", "bryn-terfel"],
+               "stuart-burrows": ["aled-jones", "geraint-evans", "margaret-price"],
+               "spencer-davis": ["tom-jones", "mary-hopkin"],
+               "marina-diamandis": ["duffy", "cerys-matthews", "bonnie-tyler"],
+               "donna-lewis": ["marina-diamandis", "shirley-bassey", "bonnie-tyler"],
+               "bryn-terfel": ["gwyneth-jones", "stuart-burrows", "aled-jones"],
+               "geraint-evans": ["gwyneth-jones", "stuart-burrows"],
+               "margaret-price": ["gwyneth-jones"],
+               "tom-jones": ["spencer-davis"],
+               "duffy": ["marina-diamandis", "donna-lewis"],
+               "katherine-jenkins": ["aled-jones"]}.items():
+    SEE[_k] = SEE.get(_k, []) + [x for x in _v if x not in SEE.get(_k, [])]
 # The long read that each person page points to (build.py, in the same line)
 SEE_STORY = {
     "helena": "croes-naid", "llywelyn-ap-gruffudd": "croes-naid", "dafydd-ap-gruffudd": "croes-naid",

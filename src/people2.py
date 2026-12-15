@@ -48,6 +48,8 @@ import eight_a as _E8A, eight_b as _E8B, eight_c as _E8C  # the other eight new 
 ALL = ALL + _E8A.PEOPLE + _E8B.PEOPLE + _E8C.PEOPLE
 import maredudd_rg as _MRG
 ALL = ALL + _MRG.PEOPLE  # Maredudd ap Rhys Gryg, 2 Dec 2026 (src/maredudd_rg.py)
+import singers_a as _SGA, singers_b as _SGB, singers_c as _SGC
+ALL = ALL + _SGA.PEOPLE + _SGB.PEOPLE + _SGC.PEOPLE  # six singers, 14 Dec 2026 (src/singers_a.py, _b, _c)
 import civilwar as _CWPE
 ALL = ALL + _CWPE.PEOPLE  # Laugharne, Poyer, Sir John Owen, Worcester, Archbishop Williams, Carbery (src/civilwar.py)
 import ww2 as _WW2PE
