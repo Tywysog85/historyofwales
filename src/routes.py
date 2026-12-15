@@ -255,7 +255,7 @@ def relocate(pages, base_url):
     out = {}
     for name, doc in pages.items():
         if name.endswith(".html") and doc.lstrip().lower().startswith("<!doctype html"):
-            doc = in_page(rewrite(_head(doc), names, base_url), url_for(name))
+            doc = root_paths(in_page(rewrite(_head(doc), names, base_url), url_for(name)))
         out[file_for(name)] = doc
     assert len(out) == len(pages), "two pages would share one address"
     return out
@@ -272,6 +272,33 @@ def in_page(doc, url):
     parts = _KEEP.split(doc)
     for i in range(0, len(parts), 3):   # split() with two groups: text, whole block, tag name, text...
         parts[i] = _IN_PAGE.sub(lambda m: m.group(1) + url + "#" + m.group(2), parts[i])
+    return "".join(p for i, p in enumerate(parts) if i % 3 != 2)
+
+
+_ASSET = re.compile(r"""(\s(?:src|data-src|poster)=")([A-Za-z0-9_][^"\s'+]*")""")
+_SRCSET = re.compile(r'(\s(?:srcset|data-srcset)=")([^"]*)(")')
+
+
+def root_paths(doc):
+    """Pictures and scripts written from the top of the site: src="gallery/x.webp" becomes src="/gallery/x.webp".
+    Browsers read both the same (every page has <base href="/">), but some crawlers ignore <base> and asked for
+    /en/long-reads/gallery/x.webp, /en/t/photos-x.webp and /en/logo-64.png, which are not found (15 Dec 2026).
+    Only outside scripts and styles, and only on pages whose base is the top of the site."""
+    if '<base href="/">' not in doc:
+        return doc
+
+    def one(u):
+        u = u.strip()
+        return "/" + u if re.match(r"^[A-Za-z0-9_]", u) and not re.match(r"^[a-z][a-z0-9+.-]*:", u, re.I) else u
+
+    def srcset(m):
+        items = [" ".join([one(x.split()[0])] + x.split()[1:]) if x.strip() else x for x in m.group(2).split(",")]
+        return m.group(1) + ", ".join(i.strip() for i in items) + m.group(3)
+
+    parts = _KEEP.split(doc)
+    for i in range(0, len(parts), 3):
+        s = _ASSET.sub(lambda m: m.group(1) + m.group(2) if re.match(r"^[a-z][a-z0-9+.-]*:", m.group(2), re.I) else m.group(1) + "/" + m.group(2), parts[i])
+        parts[i] = _SRCSET.sub(srcset, s)
     return "".join(p for i, p in enumerate(parts) if i % 3 != 2)
 
 
@@ -416,6 +443,18 @@ def redirects(names):
     # The Places and Kingdoms map moved from /en/map to /en/places/ (Ifan, 23 Nov 2026)
     if "map.html" in names:
         rules += ["/en/map /en/places/ 301"]   # /cy/map comes from the old Welsh name, above
+    # Crawlers that ignored <base href="/"> asked for pictures under the page's folder (/en/long-reads/gallery/x.webp,
+    # /en/t/photos-x.webp, /en/logo-64.png; 15 Dec 2026). Pages now write them from the top (root_paths()), and these
+    # send the addresses crawlers already noted to the real picture. /en/:section/photos/* is in src/static/_redirects.
+    for lang in ("en", "cy"):
+        for folder in ("gallery", "t"):
+            rules += [f"/{lang}/{folder}/* /{folder}/:splat 301", f"/{lang}/:section/{folder}/* /{folder}/:splat 301"]
+        rules.append(f"/{lang}/photos/* /photos/:splat 301")
+        rules += [f"/{lang}/{f} /{f} 301" for f in ROOT_PICTURES]
+    # A section folder asked for without /en/ in front (/events/death-at-cilmeri, 12 Dec 2026). Only the busiest
+    # sections: Cloudflare allows 100 rules with * or :name in all (build.py stops past that).
+    for pre in ("event", "person", "place", "town", "story"):
+        rules.append(f"/{SECTIONS[pre][0]}/* /en/{SECTIONS[pre][0]}/:splat 301")
     # The princes' courts in 3D moved from /en/courts/ and /cy/llysoedd/ to /en/3d/ and /cy/3d/ (Ifan, 24 Nov 2026)
     if "courts.html" in names:
         rules += ["/en/courts /en/3d/ 301", "/en/courts/ /en/3d/ 301", "/en/courts/* /en/3d/:splat 301",
@@ -446,6 +485,11 @@ def order_redirects(text):
     n = sum(1 for l in dynamic if l.strip() and not l.strip().startswith("#"))
     body = head + static + ["", "# Rules with * or :name: Cloudflare needs these after every exact rule, at most 100."] + dynamic + notes
     return "\n".join(body).rstrip("\n") + "\n", n
+
+
+# Pictures at the top of the site (src/static), for the rules above.
+ROOT_PICTURES = sorted(f for f in os.listdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), "static"))
+                       if re.search(r"\.(png|webp|jpe?g|svg|ico|gif)$", f))
 
 
 # Library books removed for calling the Welsh Celts (Ifan, 18 November 2026); their old addresses forward (above).
