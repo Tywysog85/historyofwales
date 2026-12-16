@@ -1,0 +1,7 @@
+"""In Brief for the long read Head, Sleep and the Falling Sickness: Cures from Myddfai (16 December 2026, src/lr_rem_head.py)."""
+
+BRIEF = {
+    "story-remedies-head-and-sleep.html": dict(
+        en='The Physicians of Myddfai called the head the first part of the body, the seat of the five senses, and treated its troubles within the medicine of the four humours. Their books, printed with John Pughe’s English in 1861, give cures for headache and the migran, dizziness (y pendroni), sleeplessness and heavy sleep, the falling sickness (yr haint digwydd), madness, melancholy and memory, with betony, poppy and the mistletoe of the oak. Later country cures recorded about 1900 used rue tea and charms, and the sick slept in the church at Llandegla beside Ffynnon Degla, last about 1813. This is history, not medical advice.',
+        cy='Galwai Meddygon Myddfai’r pen yn rhan gyntaf y corff, cartref y pum synnwyr, a thrinient ei helbulon o fewn meddygaeth y pedwar gwlybwr. Mae eu llyfrau, a argraffwyd gyda Saesneg John Pughe yn 1861, yn rhoi meddyginiaethau rhag dolur pen a’r migran, y pendroni, diffyg cwsg a chwsg trwm, yr haint digwydd, gwallgofrwydd, y felan a’r cof, â chribau Sanffraid, y pabi ac uchelfar y derw. Defnyddiai meddyginiaethau gwlad tua 1900 de rhiw a swynion, a chysgai’r cleifion yn eglwys Llandegla ger Ffynnon Degla, am y tro olaf tua 1813. Hanes yw hyn, nid cyngor meddygol.'),
+}
