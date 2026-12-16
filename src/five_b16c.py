@@ -177,19 +177,19 @@ _c("f16c-ox-crankstart", ("University of Oxford", "Prifysgol Rhydychen"),
 _c("f16c-uchicago-moritz", ("UChicago News", "UChicago News"),
    "$100 million initiative enhances UChicago’s commitment to lower-income students (17 February 2016)",  # pounds-ok: the source’s own title
    ("University of Chicago News", "University of Chicago News"),
-   ("A 50-million-dollar gift and challenge from Harriet Heyman and Sir Michael Moritz launched a 100-million-dollar enhancement of the "
-    "Odyssey Scholarship Program, part of a 350-million-dollar university commitment; Odyssey removes loans and term-time work "
+   ("A gift and challenge of about £37 million (50 million dollars) from Harriet Heyman and Sir Michael Moritz launched an enhancement of about £74 million (100 million dollars) of the "
+    "Odyssey Scholarship Program, part of a university commitment of about £260 million (350 million dollars); Odyssey removes loans and term-time work "
     "for lower-income students, many the first in their families at college; the gift funds study abroad, enrichment and "
-    "paid internships and raises Collegiate Scholars Program admissions by nearly 40%; Odyssey began in 2007 with a 100-million-dollar "
+    "paid internships and raises Collegiate Scholars Program admissions by nearly 40%; Odyssey began in 2007 with a gift of about £50 million (100 million dollars) "
     "gift from a donor known as Homer, and over 3,500 students had been Odyssey Scholars; Heyman grew up in South "
     "Shore, went to Chicago public schools, worked at The New York Times and Life and wrote Between Two Rains and Private "
     "Acts: The Acrobat Sublime; Moritz co-wrote the best-seller Leading with Sir Alex Ferguson; his quotation on "
     "scholarships.",
-    "Lansiodd rhodd a her o 50 miliwn o ddoleri gan Harriet Heyman a Syr Michael Moritz hwb o 100 miliwn o ddoleri i Raglen Ysgoloriaethau "
-    "Odyssey, rhan o ymrwymiad o 350 miliwn o ddoleri gan y brifysgol; mae Odyssey yn dileu benthyciadau a gwaith yn ystod y tymor i "
+    "Lansiodd rhodd a her o dua £37 miliwn (50 miliwn o ddoleri) gan Harriet Heyman a Syr Michael Moritz hwb o dua £74 miliwn (100 miliwn o ddoleri) i Raglen Ysgoloriaethau "
+    "Odyssey, rhan o ymrwymiad o dua £260 miliwn (350 miliwn o ddoleri) gan y brifysgol; mae Odyssey yn dileu benthyciadau a gwaith yn ystod y tymor i "
     "fyfyrwyr incwm is, llawer ohonynt y cyntaf o’u teulu yn y coleg; mae’r rhodd yn talu am astudio dramor, cyfoethogi "
     "academaidd ac interniaethau cyflogedig ac yn codi derbyniadau’r Collegiate Scholars Program bron 40%; dechreuodd "
-    "Odyssey yn 2007 â rhodd o 100 miliwn o ddoleri gan roddwr a elwid yn Homer, ac roedd dros 3,500 o fyfyrwyr wedi bod yn "
+    "Odyssey yn 2007 â rhodd o dua £50 miliwn (100 miliwn o ddoleri) gan roddwr a elwid yn Homer, ac roedd dros 3,500 o fyfyrwyr wedi bod yn "
     "Ysgolheigion Odyssey; magwyd Heyman yn South Shore, aeth i ysgolion cyhoeddus Chicago, bu’n gweithio i’r New York Times "
     "a Life ac ysgrifennodd Between Two Rains a Private Acts: The Acrobat Sublime; cyd-ysgrifennodd Moritz y llyfr poblogaidd "
     "Leading gyda Syr Alex Ferguson; ei eiriau am ysgoloriaethau."),
@@ -212,12 +212,12 @@ ADD["person:michael-moritz"] = dict(
         "UNIQ+ gives about 130 interns a taste of research. The couple said that education should open the way for every child "
         "and adult, whatever their circumstances.[[cite:f16c-ox-crankstart]]",
         "## The Odyssey Scholars of Chicago",
-        "The same belief carried their giving across the Atlantic. In February 2016 the University of Chicago announced a push of about £74 million "
-        "(100 million dollars) to help lower-income students of outstanding promise, built on a gift and challenge of about £37 million (50 million dollars) from "
+        "The same belief carried their giving across the Atlantic. In February 2016 the University of Chicago announced a "
+        "push of about £74 million (100 million dollars) to help lower-income students of outstanding promise, built on a gift and challenge of about £37 million (50 million dollars) from "
         "Harriet Heyman and Michael Moritz. It was part of a commitment of about £260 million (350 million dollars) by the university to its Odyssey "
         "Scholarship Program, which supports undergraduates in the greatest need, many of them the first in their families to "
-        "go to college, and frees them from loans and from work in term time. The programme had begun in 2007 with a gift of about £50 million "
-        "(100 million dollars) from a donor known only as Homer, and more than 3,500 students had already been Odyssey "
+        "go to college, and frees them from loans and from work in term time. The programme had begun in 2007 with a "
+        "gift of about £50 million (100 million dollars) from a donor known only as Homer, and more than 3,500 students had already been Odyssey "
         "Scholars.[[cite:f16c-uchicago-moritz,money-mw]]",
         "The new gift paid for study abroad, academic enrichment and paid internships for every Odyssey Scholar, and it raised "
         "by nearly forty per cent the number of pupils from Chicago’s public schools taken into the Collegiate Scholars "

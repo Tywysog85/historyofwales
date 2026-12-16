@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Every currency into pounds** (16 Dec 2026): `src/pounds_rule.py` now catches written currencies, codes and symbols (EN and CY) unless in brackets right after a £ figure; rates: Bank of England CSV (`_iadb-fromshowcolumns.asp?csv.x=yes&SeriesCodes=XUDLNKS…`, XUALERS for euros), FRED `fredgraph.csv?id=AEXCAUS` for Canadian dollars, Maddison `mpd2020.xlsx` from rug.nl.
 Added 15 Dec (full text archive lines 3601–3625):
 - Money: dollars into pounds at MeasuringWorth's yearly rate (`src/proper_money.py`, build rule `src/pounds_rule.py`).
 - Pictures: paths written from the site top (`routes.root_paths()`); pictures placed beside their paragraph (`person_pics_sport.place()`, nightly `src/person_pics_n<NN>.py`); new Commons pictures need build, `tools/fetch_photos.py`, build again; Commons rate-limit gives 330 px copies (delete from `photo_files.json`, re-run); `Special:FilePath` works from the cloud again.
