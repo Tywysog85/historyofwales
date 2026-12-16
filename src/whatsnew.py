@@ -9,6 +9,26 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-16", "Four more Welsh dams and reservoirs: the Bannau", "Pedwar argae a chronfa arall: y Bannau",
+     "Four new ten-minute pages in English and Cymraeg on the reservoirs of Bannau Brycheiniog: Pentwyn and Pontsticill in the Taf Fechan valley, built for Merthyr after the cholera years; the Neuadd reservoirs under Pen y Fan; Talybont, built for Newport; and the Usk Reservoir near Trecastle, built for Swansea and opened in 1955.",
+     "Pedair tudalen deg munud newydd yn Saesneg a Chymraeg ar gronfeydd Bannau Brycheiniog: Pentwyn a Phontsticill yng nghwm Taf Fechan, a godwyd i Ferthyr wedi blynyddoedd y colera; cronfeydd y Neuadd dan Ben y Fan; Talybont, a godwyd i Gasnewydd; a Chronfa Wysg ger Trecastell, a godwyd i Abertawe ac a agorwyd yn 1955.",
+     "place-taf-fechan.html"),
+    ("2026-12-16", "Three More Castles: Roch, St Clears and Rhayader", "Tri Chastell Arall: Castell y Garn, Sanclêr a Rhaeadr Gwy",
+     "Five-minute reads in English and Cymraeg: Roch Castle, the tall tower of the de la Roche family on its rock above St Brides Bay, which changed hands twice in 1644; St Clears, taken by the Lord Rhys in 1189 and won again by Llywelyn ab Iorwerth in 1215; and Rhayader, built by the Lord Rhys above the Wye in 1177.",
+     "Darlleniadau pum munud yn Saesneg a Chymraeg: Castell y Garn, tŵr uchel teulu de la Roche ar ei graig uwchben Bae Sain Ffraid, a newidiodd ddwylo ddwywaith yn 1644; Sanclêr, a gipiwyd gan yr Arglwydd Rhys yn 1189 ac a enillwyd eto gan Lywelyn ab Iorwerth yn 1215; a Rhaeadr Gwy, a godwyd gan yr Arglwydd Rhys uwchben Gwy yn 1177.",
+     "place-roch-castle.html"),
+    ("2026-12-16", "New Long Read: Penillion Singing and Cerdd Dant", "Erthygl Newydd: Canu Penillion a Cherdd Dant",
+     "How the singer weaves verse against the harp’s air, from Edward Jones’s Relicks of the Welsh Bards to the society founded at Bala in 1934 and the cerdd dant festivals of today.",
+     "Sut mae’r datgeinydd yn plethu pennill yn erbyn alaw’r delyn, o Relicks of the Welsh Bards Edward Jones i’r gymdeithas a sefydlwyd yn y Bala yn 1934 a gwyliau cerdd dant heddiw.",
+     "story-penillion-and-cerdd-dant.html"),
+    ("2026-12-16", "New Long Read: Corris and Aberllefenni", "Erthygl Newydd: Corris ac Aberllefenni",
+     "The slate villages of the Dulas valley: Plas Aberllefenni and its bards, the quarries of the Narrow Vein, the chapels, the terraces and the people who made them.",
+     "Pentrefi llechi dyffryn Dulas: Plas Aberllefenni a’i feirdd, chwareli’r Wythïen Gul, y capeli, y rhesi tai a’r bobl a’u gwnaeth.",
+     "story-corris-aberllefenni.html"),
+    ("2026-12-16", "New Long Read: The Welsh Manor of Hay and Pencelli", "Erthygl Newydd: Maenor Gymreig y Gelli a Phencelli",
+     "Two Breconshire manors from John Lloyd’s Historical Memoranda: their courts, rents, lawsuits and the commons, with a companion page on the enclosure of the Breconshire commons and another on the chapels of Gilwern and Llanelly Hill.",
+     "Dwy faenor ym Mrycheiniog o Historical Memoranda John Lloyd: eu llysoedd, eu rhenti, eu hachosion cyfraith a’r tiroedd comin, gydag erthygl gydymaith am gau tiroedd comin Brycheiniog ac un arall am gapeli Gilwern a Bryn Llanelli.",
+     "story-welsh-manors-hay-pencelli.html"),
     ("2026-12-16", "Head, Sleep and the Falling Sickness: Cures from Myddfai", "Pen, Cwsg a’r Haint Digwydd: Meddyginiaethau o Fyddfai",
      "A new long read in the Welsh Remedies section: how the Physicians of Myddfai treated headache, dizziness, sleeplessness, the falling sickness and madness, and the healing well of Ffynnon Degla at Llandegla.",
      "Erthygl newydd yn yr adran Meddyginiaethau Cymreig: sut y triniai Meddygon Myddfai ddolur pen, y pendro, diffyg cwsg, yr haint digwydd a gwallgofrwydd, a Ffynnon Degla yn Llandegla.",
@@ -3221,6 +3241,8 @@ NEWS.sort(key=lambda n: n[0], reverse=True)
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "place-roch-castle.html": ['places/roch-castle', 'places/st-clears-castle', 'places/rhayader-castle'],
+    "story-welsh-manors-hay-pencelli.html": ['long-reads/welsh-manors-hay-pencelli', 'long-reads/breconshire-commons-enclosure', 'long-reads/gilwern-llanelly-hill'],
     "story-gwenllian-morgan.html": ['long-reads/gwenllian-morgan', 'long-reads/evan-jones-tyn-y-pant', 'long-reads/brecon-priory-woollen-mill', 'long-reads/meredith-jones-mapmaker', 'long-reads/deiniol-williams', 'people/thomas-coke'],
     "story-welsh-art-of-war.html": ['long-reads/welsh-medieval-towns', 'long-reads/great-church-rebuilding', 'long-reads/chronicler-of-cwmhir', 'long-reads/welsh-art-of-war', 'long-reads/old-fields-of-north-wales'],
     "story-swansea-copper-1850.html": ['long-reads/tredegar-and-ebbw-1850', 'long-reads/swansea-copper-1850', 'long-reads/renaissance-houses-glamorgan-gwent'],
@@ -3326,6 +3348,7 @@ GROUPS = {
     "person-dafydd-ab-ifan-ab-einion.html": ['people/john-trefor', 'people/gruffudd-ap-nicolas', 'people/dafydd-ab-ifan-ab-einion', 'people/dafydd-nanmor',
                                              'people/dafydd-llwyd-mathafarn', 'places/dyffryn-ardudwy-chambered-tomb', 'places/capel-garmon-chambered-tomb',
                                              'places/st-lythans-chambered-tomb', 'places/carreg-coetan-arthur-chambered-tomb'],
+    "2026-12-16|place-taf-fechan.html": ['places/taf-fechan', 'places/neuadd-reservoirs', 'places/talybont-reservoir', 'places/usk-reservoir'],
     "2026-12-15|place-cardiff-bay-barrage.html": ['places/cardiff-bay-barrage', 'places/llys-y-fran', 'places/llandegfedd', 'places/taf-fawr'],
     "2026-12-14|place-electric-mountain.html": ['places/trawsfynydd', 'places/ffestiniog-stwlan', 'places/electric-mountain', 'places/nant-y-moch'],
     "place-eigiau.html": ['places/eigiau', 'places/claerwen', 'places/clywedog', 'places/brenig'],

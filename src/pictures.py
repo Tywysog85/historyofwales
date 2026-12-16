@@ -1550,6 +1550,8 @@ EXTRA["Cwm Gwaun, from above Cwm Bach - geograph.org.uk - 2979964.jpg"] = ("Chri
     "Cwm Gwaun in Pembrokeshire, where the Hen Galan is still kept on 13 January", "Cwm Gwaun yn sir Benfro, lle cedwir yr Hen Galan o hyd ar 13 Ionawr")
 EXTRA["Llanerch Y Cawr - geograph.org.uk - 562733.jpg"] = ("Philip Halling", "CC BY-SA 2.0", _BYSA + "2.0/",
     "Llannerch-y-cawr, the finest longhouse of the Builth hills", "Llannerch-y-cawr, tŷ hir gorau bryniau Buallt")
+EXTRA["Salem Chapel, Corris - geograph.org.uk - 5899527.jpg"] = ("John Lucas", "CC BY-SA 2.0", _BYSA + "2.0/",
+    "Capel Salem, the Independent chapel of 1868 at Corris, with its front of slate pilasters", "Capel Salem, capel yr Annibynwyr o 1868 yng Nghorris, gyda’i ffasâd o bilastrau llechfaen")
 EXTRA["Portrait of Theophilus Jones (4671549).jpg"] = ("Thomas Price (Carnhuanawc), National Library of Wales", "Public domain", _PD,
     "Theophilus Jones, drawn by his young friend Thomas Price a short time before his death", "Theophilus Jones, wedi’i dynnu gan ei gyfaill ifanc Thomas Price ychydig cyn ei farw")
 PAGE["person-theophilus-jones.html"] = "c:Portrait of Theophilus Jones (4671549).jpg@50% 25%"
