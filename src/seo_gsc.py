@@ -1613,3 +1613,18 @@ T37R = {"story-remedies-wounds.html": "Wounds and Broken Bones: How the Physicia
 TC37R = {"story-remedies-oxymel.html": "Mêl, Finegr a Medd: Ocsimel a Meddyginiaethau’r Gegin"}
 assert all(len(v) <= 65 for v in list(T37R.values()) + list(TC37R.values()))
 T.update(T37R); TC.update(TC37R)
+
+# 16 Dec: GoatCounter, Search Console and Bing check (thread "Check titles and lengths of 16 Dec searched pages")
+T39S = {"battle-rorkes-drift.html": "Rorke’s Drift, 1879: The 24th Regiment of Brecon and Seven VCs",
+        "battle-llanidloes.html": "Llanidloes, 1839: The Chartist Rising in Mid Wales",
+        "battle-mynydd-hyddgen.html": "Battle of Hyddgen, 1401: Owain Glyndŵr’s Victory on Pumlumon",
+        "person-dic-penderyn.html": "Dic Penderyn: The Merthyr Rising Martyr Hanged in 1831",
+        "person-betsi-cadwaladr.html": "Betsi Cadwaladr: The Nurse from Bala Who Went to the Crimea",
+        "person-megan-lloyd-george.html": "Megan Lloyd George: First Woman MP for a Welsh Seat",
+        "event-y-beibl-bach.html": "Y Beibl Bach, 1630: The Little Welsh Bible for Every Home",
+        "event-rome-meets-the-deceangli.html": "Rome Meets the Deceangli, AD 48: Rome Reaches North-East Wales",
+        "place-caerleon.html": "Caerleon (Isca): Roman Legion Fortress, Amphitheatre and Baths",
+        "legend-lludd.html": "Lludd and Llefelys: The Three Plagues of the Island of Britain",
+        "text-gorwyn-blaen-onn.html": "Gorwyn Blaen Onn: ‘Bright Are the Ash-Tops’, an Old Welsh Poem"}
+assert all(len(v) <= 65 for v in T39S.values()), [v for v in T39S.values() if len(v) > 65]
+T.update(T39S)
