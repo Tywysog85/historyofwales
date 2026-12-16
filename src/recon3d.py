@@ -94,7 +94,7 @@ RECONS = [
                ("Cadw, scheduled monument CN004", "https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?id=3411&lang=en"),
                ("Royal Commission (Coflein), Conwy town walls, 95280", "https://coflein.gov.uk/en/sites/95280"),
                ("Royal Commission (Coflein), St Mary and All Saints, Conwy, 43768", "https://coflein.gov.uk/en/sites/43768")]),
-    dict(id="dinefwr", place="dinefwr", era="medieval", mb=30,
+    dict(id="dinefwr", place="dinefwr", era="medieval", mb=67,
          title=("Dinefwr Castle, c. 1257", "Castell Dinefwr tua 1257"),
          card=("Climb to Dinefwr, the royal seat of Deheubarth, high on its crag above the Tywi, as it stood in about 1257.",
                "Dringwch i Ddinefwr, llys brenhinol Deheubarth, yn uchel ar ei graig uwchben Tywi, fel yr oedd tua 1257."),
@@ -108,11 +108,11 @@ RECONS = [
              ("The ridge, the wards and the walls that still stand guide the plan: an inner ward of about 50 by 28 metres and a keep "
               "about 13.5 metres across, with its raised doorway and sloping base. The smaller north-west tower is shown in its early round "
               "form. The upper storeys, the roofs, the wall tops, the limewashed stone hall, the gates and the buildings of the outer ward are my "
-              "reconstruction; the river, the woods and the banks show how the land may have looked before the later park.",
+              "reconstruction; the river, the woods and the banks show the land as it was before the later park.",
               "Mae’r grib, y wardiau a’r muriau sy’n dal i sefyll yn arwain y cynllun: ward fewnol tua 50 wrth 28 metr a gorthwr tua "
               "13.5 metr ar draws, gyda’i ddrws uchel a’i waelod ar oledd. Dangosir y tŵr llai yn y gogledd-orllewin ar ei ffurf gron "
               "gynnar. Fy ailgread i yw’r lloriau uchaf, y toeau, pennau’r muriau, y neuadd gerrig wyngalchog, y pyrth ac adeiladau’r beili "
-              "allanol; mae’r afon, y coed a’r cloddiau yn dangos sut y gallai’r tir fod wedi edrych cyn y parc diweddarach."),
+              "allanol; mae’r afon, y coed a’r cloddiau yn dangos y tir fel yr oedd cyn y parc diweddarach."),
          ],
          srcs=[("Cadw, Castell Dinefwr", "https://cadw.gov.wales/visit/places-to-visit/castell-dinefwr"),
                ("Cadw, scheduled monument CM029", "https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?id=678&lang=en"),
