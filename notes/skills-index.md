@@ -672,3 +672,7 @@ Line numbers are fixed: the archive does not change except for entries added at 
 **New skills as of 16 December 2026, midday (word for word)**
 
 - Home description three places, live check `<base>` links, Commons without the PC, Senedd sources from the cloud, remedies pages, nightly pace file, in-text pictures gallery keys, Guto'r Glyn check, every currency into pounds, 15 Dec short forms (money, pictures, `_redirects`, night runs, page sets, notes tidy, names, sources, Dolbadarn 3D), redirect space, photos on their own site, Five savings, title keys: lines 3630–3656
+
+**New skills as of 16 December 2026, evening (word for word)**
+
+- Fixing an outside audit's shared items (Cymraeg labels), wrong auto-links, Cloudflare Single Redirect rules, photos split out, redirect space, outside audit register: lines 3660–3665
