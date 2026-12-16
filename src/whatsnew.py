@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-16", "Four New Lives and Two Historic Houses", "Pedwar Bywyd Newydd a Dau Dŷ Hanesyddol",
+     "Cledwyn Hughes of Holyhead, Secretary of State for Wales; Nansi Richards, Telynores Maldwyn, queen of the triple harp; the broadcaster Wynford Vaughan-Thomas; and Owain ap Cadwgan, prince of Powys, with Plas Newydd on the Menai Strait and Aberconwy House in Conwy, built in 1417–20.",
+     "Cledwyn Hughes o Gaergybi, Ysgrifennydd Gwladol Cymru; Nansi Richards, Telynores Maldwyn, brenhines y delyn deires; y darlledwr Wynford Vaughan-Thomas; ac Owain ap Cadwgan, tywysog Powys, gyda Phlas Newydd ar lan Afon Menai a Thŷ Aberconwy yng Nghonwy, a godwyd yn 1417–20.",
+     "person-nansi-richards.html"),
     ("2026-12-16", "Saint Edwen: the Page Has Grown", "Santes Edwen: Mae’r Dudalen wedi Tyfu",
      "The page on Saint Edwen has grown into a full story: the princess brought up at Cadfan’s court and her church at Llanedwen on the Menai.",
      "Mae’r dudalen am Santes Edwen wedi tyfu’n stori lawn: y dywysoges a fagwyd yn llys Cadfan a’i heglwys yn Llanedwen ar lan Menai.",
@@ -3321,6 +3325,7 @@ NEWS.sort(key=lambda n: n[0], reverse=True)
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    '2026-12-16|person-nansi-richards.html': ['people/cledwyn-hughes', 'people/nansi-richards', 'people/wynford-vaughan-thomas', 'people/owain-ap-cadwgan', 'places/plas-newydd-anglesey', 'places/aberconwy-house'],
     "place-roch-castle.html": ['places/roch-castle', 'places/st-clears-castle', 'places/rhayader-castle'],
     "story-welsh-manors-hay-pencelli.html": ['long-reads/welsh-manors-hay-pencelli', 'long-reads/breconshire-commons-enclosure', 'long-reads/gilwern-llanelly-hill'],
     "story-gwenllian-morgan.html": ['long-reads/gwenllian-morgan', 'long-reads/evan-jones-tyn-y-pant', 'long-reads/brecon-priory-woollen-mill', 'long-reads/meredith-jones-mapmaker', 'long-reads/deiniol-williams', 'people/thomas-coke'],

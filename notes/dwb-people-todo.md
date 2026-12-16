@@ -24,14 +24,14 @@ Done entries (with live addresses) moved word for word to `notes/archive/dwb-peo
 - [x] R. T. Jenkins (1881–1969): historian, editor of the Dictionary (/en/people/r-t-jenkins, 14 Dec)
 - [x] Sir Percy Thomas (1883–1969): architect (/en/people/percy-thomas, 14 Dec)
 - [~] Islwyn Ffowc Elis (1924–2004): novelist (no Dictionary article found, 14 Dec)
-- [ ] Cledwyn Hughes (1916–2001): Secretary of State for Wales
+- [x] Cledwyn Hughes (1916–2001): Secretary of State for Wales (/en/people/cledwyn-hughes, 16 Dec)
 - [ ] Carwyn James (1929–1983): rugby coach, 1971 Lions
-- [ ] Nansi Richards (1888–1979): harpist
-- [ ] Wynford Vaughan-Thomas (1908–1987): broadcaster and writer
+- [x] Nansi Richards (1888–1979): harpist (/en/people/nansi-richards, 16 Dec)
+- [x] Wynford Vaughan-Thomas (1908–1987): broadcaster and writer (/en/people/wynford-vaughan-thomas, 16 Dec)
 
 ## Tier 2: important
 
-- [ ] Owain ap Cadwgan (d. 1116): prince of Powys
+- [x] Owain ap Cadwgan (d. 1116): prince of Powys (/en/people/owain-ap-cadwgan, 16 Dec)
 - [ ] Hywel ap Goronwy (d. 1106): lord in Deheubarth
 - [ ] Morgan ab Owain (d. 1158): lord of Gwynllŵg and Caerleon
 - [ ] Iorwerth Drwyndwn (d. c. 1174): father of Llywelyn Fawr
