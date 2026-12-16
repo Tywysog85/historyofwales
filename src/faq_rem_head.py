@@ -1,0 +1,30 @@
+"""Questions People Ask for the long read Head, Sleep and the Falling Sickness: Cures from Myddfai (16 December 2026), from the page's own text."""
+
+FAQ = {
+    "story-remedies-head-and-sleep.html": [
+        ("What did the Physicians of Myddfai say about the head?",
+         "The Red Book of Hergest calls the head ‘the first and the most important portion of man’s body’, because the five senses are in it, and says that diseases of the head begin in three places: the pericranium, the cranium and the dura mater. The Physicians explained illness through the four humours.",
+         "Beth a ddywedai Meddygon Myddfai am y pen?",
+         "Mae Llyfr Coch Hergest yn galw’r pen yn rhan bennaf a chyntaf corff dyn, oherwydd bod y pum synnwyr ynddo, ac yn dweud bod clefydau’r pen yn codi mewn tri lle: y croen, y benglog a’r bilen. Eglurai’r Meddygon afiechyd drwy’r pedwar gwlybwr."),
+        ("What is the Welsh name for epilepsy in the Myddfai books?",
+         "The Red Book calls it ‘y cleuyt dygvyd’ and ‘yr heint dygvyd’, the falling disease; the later book uses ‘yr haint digwydd’, also called ‘y ffalmygwst’, and ‘y clefyd cadarn’. Later Welsh dictionaries also called it Clwyf Tegla, after the healing well at Llandegla.",
+         "Beth yw’r enw Cymraeg ar yr epilepsi yn llyfrau Myddfai?",
+         "Mae’r Llyfr Coch yn ei alw’n ‘y cleuyt dygvyd’ ac ‘yr heint dygvyd’; mae’r llyfr diweddarach yn sôn am ‘yr haint digwydd’, a elwir hefyd ‘y ffalmygwst’, ac ‘y clefyd cadarn’. Galwai geiriaduron Cymraeg diweddarach ef hefyd yn Glwyf Tegla, ar ôl y ffynnon iachus yn Llandegla."),
+        ("How did the Physicians of Myddfai bring sleep?",
+         "With pills of eryngo and orpine in milk, poppy heads boiled in ale, a head washed in water in which a goat’s horn had been boiled, and stronger pills of opium given hours apart. One cure carved the names of the Seven Sleepers on a knife haft of goat’s horn laid under the patient’s head.",
+         "Sut y peraient Meddygon Myddfai gwsg?",
+         "Â phelenni o’r morgelyn a’r orpin mewn llefrith, pennau’r pabi wedi’u berwi mewn cwrw, golchi’r pen mewn dŵr y berwyd corn gafr ynddo, a phelenni cryfach o’r opiwm a roddid oriau ar wahân. Roedd un feddyginiaeth yn ysgrifennu enwau’r Saith Gysgadur ar garn cyllell o gorn gafr a’i dodi dan ben y claf."),
+        ("What was the Myddfai cure for epilepsy using mistletoe?",
+         "The later book dried the mistletoe of the oak in a covered earthen pot over a slow fire, powdered it and gave it in every drink and food, with a piece the size of a pigeon’s egg in honey between meals, for nine weeks, ending ‘It is proven’.",
+         "Beth oedd meddyginiaeth Myddfai â’r uchelfar rhag yr haint digwydd?",
+         "Sychai’r llyfr diweddarach uchelfar y derw mewn ysten bridd gaeedig ar dân araf, ei falu’n bowdr a’i roi ym mhob diod a bwyd, gyda thoes gymaint ag wy colomen mewn mêl rhwng prydau, am naw wythnos, gan orffen ‘profedig yw’."),
+        ("How did the Physicians treat madness?",
+         "The Red Book gave daisy, field southernwood and sage in wine for fifteen days; the later book gave betony boiled in strong ale. For brain fever, which it said was caused by water under the fontanelle, it gave a linseed gruel with anise and ginger for nine days, and the patient slept in a dark room.",
+         "Sut y triniai’r Meddygon wallgofrwydd?",
+         "Rhoddai’r Llyfr Coch lygad y dydd, y brytwn a’r saets mewn gwin am bymtheg niwrnod; rhoddai’r llyfr diweddarach gribau Sanffraid wedi’u berwi mewn cwrw cryf. Rhag mwyth yr ymennydd, a achosid meddai gan ddŵr yn y iad, rhoddid gwysgon had llin ag anis a sinsir am naw diwrnod, a’r claf yn cysgu mewn ystafell dywyll."),
+        ("What was the cure at Ffynnon Degla?",
+         "People with the falling sickness washed their hands and feet in Tegla’s well at Llandegla, walked round it three times saying the Lord’s Prayer, offered four pence and a cock or a hen, and slept under the altar of the church with the church Bible under their heads. Edward Lhuyd recorded a smith cured this way in 1699; the last known to make the round was Evan Edwards, about 1813.",
+         "Beth oedd y gwellhad yn Ffynnon Degla?",
+         "Golchai’r rhai â’r haint digwydd eu dwylo a’u traed yn ffynnon Tegla yn Llandegla, cerdded deirgwaith o’i hamgylch gan ddweud Gweddi’r Arglwydd, offrymu pedair ceiniog a cheiliog neu iâr, a chysgu dan allor yr eglwys â Beibl yr eglwys dan eu pennau. Cofnododd Edward Lhuyd yn 1699 hanes gof a wellhawyd felly; yr olaf y gwyddys iddo wneud y ddefod oedd Evan Edwards, tua 1813."),
+    ],
+}

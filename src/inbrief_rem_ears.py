@@ -1,0 +1,7 @@
+"""In Brief for the long read Ears, Teeth, Mouth and Throat: Old Welsh Cures from Myddfai (16 December 2026, src/lr_rem_ears.py)."""
+
+BRIEF = {
+    "story-remedies-ears-teeth-and-throat.html": dict(
+        en='The Physicians of Myddfai, Rhiwallon and his sons, served Rhys Gryg, lord of Dinefwr, whose name means ‘Rhys the Hoarse’. Their books, printed with John Pughe’s English in 1861, give cures for deafness and noise in the ear, many of them stopped with black wool; for the toothache (dannoedd) and the worm held to cause it; for drawing a tooth without pain; and for quinsy, sore throat and hoarseness. One toothache cure ends ‘This I have often proved’. The Laws of Hywel Dda valued a front tooth at twenty four pence. Charms of Saint Peter for the toothache were still carried in Wales in 1909. This is history, not medical advice.',
+        cy='Gwasanaethai Meddygon Myddfai, Rhiwallon a’i feibion, Rys Gryg, arglwydd Dinefwr, a’i enw’n golygu ‘Rhys y llais cryg’. Mae eu llyfrau, a argraffwyd gyda Saesneg John Pughe yn 1861, yn rhoi meddyginiaethau rhag byddardod a sŵn yn y glust, llawer ohonynt wedi’u cau â gwlân du; rhag y ddannoedd a’r pryf y credid ei fod yn ei hachosi; i dynnu dant heb boen; a rhag y ceg-gornwyd, dolur gwddf a chrygni. Mae un feddyginiaeth rhag y ddannoedd yn gorffen ‘a hynn a brofwyd yn fynych gennyf’. Rhoddai Cyfraith Hywel Dda werth pedair ceiniog ar hugain ar flaenddant. Roedd swynion Sant Pedr rhag y ddannoedd yn dal i gael eu cario yng Nghymru yn 1909. Hanes yw hyn, nid cyngor meddygol.'),
+}

@@ -1,0 +1,7 @@
+"""In Brief for the long read Eyes and Sight: The Eye Cures of the Physicians of Myddfai (16 December 2026, src/lr_rem_eyes.py)."""
+
+BRIEF = {
+    "story-remedies-eyes.html": dict(
+        en='The Physicians of Myddfai wrote many cures for the eye, printed with John Pughe’s English in 1861. The Red Book names seven enemies of the eye, from weeping to smoke, and gives an eye salve said to restore lost sight. The later book of Howel the Physician makes eye-waters of copper quenched in wine, smith’s water and distilled herbs, and cures the stye, the watering eye and the web or film (in Cymraeg, magl and sychbilen) with celandine, fennel, eyebright and ground ivy, put in from a feather. Later Welsh country people bathed their eyes at holy wells such as Marcross in the Vale of Glamorgan. This is history, not medical advice.',
+        cy='Ysgrifennodd Meddygon Myddfai lawer o feddyginiaethau at y llygad, a argraffwyd gyda Saesneg John Pughe yn 1861. Mae’r Llyfr Coch yn enwi saith gelyn y llygad, o wylo i fwg, ac yn rhoi eli llygaid a adferodd olwg i rai a’i collasai. Mae llyfr diweddarach Hywel Feddyg yn gwneud dyfroedd llygaid o fwn pres wedi’i ddiffodd mewn gwin, dŵr gof a llysiau wedi’u distyllu, ac yn trin y llefelyn, y llygad dyfrllyd a’r magl a’r sychbilen â’r melynllys, y ffenigl, yr effros ac eiddew’r ddaear, wedi’u rhoi ag asgell. Yn ddiweddarach golchai pobl cefn gwlad eu llygaid mewn ffynhonnau sanctaidd fel Marcroes ym Mro Morgannwg. Hanes yw hyn, nid cyngor meddygol.'),
+}
