@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-16", "Three More Castles: Roch, St Clears and Rhayader", "Tri Chastell Arall: Castell y Garn, Sanclêr a Rhaeadr Gwy",
+     "Five-minute reads in English and Cymraeg: Roch Castle, the tall tower of the de la Roche family on its rock above St Brides Bay, which changed hands twice in 1644; St Clears, taken by the Lord Rhys in 1189 and won again by Llywelyn ab Iorwerth in 1215; and Rhayader, built by the Lord Rhys above the Wye in 1177.",
+     "Darlleniadau pum munud yn Saesneg a Chymraeg: Castell y Garn, tŵr uchel teulu de la Roche ar ei graig uwchben Bae Sain Ffraid, a newidiodd ddwylo ddwywaith yn 1644; Sanclêr, a gipiwyd gan yr Arglwydd Rhys yn 1189 ac a enillwyd eto gan Lywelyn ab Iorwerth yn 1215; a Rhaeadr Gwy, a godwyd gan yr Arglwydd Rhys uwchben Gwy yn 1177.",
+     "place-roch-castle.html"),
     ("2026-12-16", "New Long Read: Penillion Singing and Cerdd Dant", "Erthygl Newydd: Canu Penillion a Cherdd Dant",
      "How the singer weaves verse against the harp’s air, from Edward Jones’s Relicks of the Welsh Bards to the society founded at Bala in 1934 and the cerdd dant festivals of today.",
      "Sut mae’r datgeinydd yn plethu pennill yn erbyn alaw’r delyn, o Relicks of the Welsh Bards Edward Jones i’r gymdeithas a sefydlwyd yn y Bala yn 1934 a gwyliau cerdd dant heddiw.",
@@ -3221,6 +3225,7 @@ NEWS.sort(key=lambda n: n[0], reverse=True)
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "place-roch-castle.html": ['places/roch-castle', 'places/st-clears-castle', 'places/rhayader-castle'],
     "story-welsh-manors-hay-pencelli.html": ['long-reads/welsh-manors-hay-pencelli', 'long-reads/breconshire-commons-enclosure', 'long-reads/gilwern-llanelly-hill'],
     "story-gwenllian-morgan.html": ['long-reads/gwenllian-morgan', 'long-reads/evan-jones-tyn-y-pant', 'long-reads/brecon-priory-woollen-mill', 'long-reads/meredith-jones-mapmaker', 'long-reads/deiniol-williams', 'people/thomas-coke'],
     "story-welsh-art-of-war.html": ['long-reads/welsh-medieval-towns', 'long-reads/great-church-rebuilding', 'long-reads/chronicler-of-cwmhir', 'long-reads/welsh-art-of-war', 'long-reads/old-fields-of-north-wales'],
