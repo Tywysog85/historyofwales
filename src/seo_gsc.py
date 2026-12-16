@@ -1578,6 +1578,36 @@ T37S = {"person-gruffudd-ap-llywelyn-fawr.html": "Gruffudd ap Llywelyn Fawr: Son
 assert all(len(v) <= 65 for v in T37S.values()), [v for v in T37S.values() if len(v) > 65]
 T.update(T37S)
 
+T38S = {"person-gwyneth-jones.html": "Dame Gwyneth Jones: The Soprano from Pontnewynydd",
+        "person-aled-jones.html": "Aled Jones: The Boy Soprano from Llandegfan, Anglesey",
+        "place-ruthin-castle.html": "Ruthin Castle: Where Glyndŵr’s Rising Began in 1400",
+        "place-llys-y-fran.html": "Llys-y-frân Reservoir, Pembrokeshire: History of the Dam",
+        "place-carn-llidi-burial-chambers.html": "Carn Llidi Burial Chambers: Neolithic Tombs Near St Davids",
+        "place-garn-gilfach-pencaer.html": "Garn Gilfach, Pencaer: Neolithic Burial Chamber Near Strumble",
+        "place-carn-wnda-llanwnda.html": "Carn Wnda, Llanwnda: Neolithic Burial Chamber on Pencaer",
+        "place-llandegfedd.html": "Llandegfedd Reservoir: The Dam Between Pontypool and Usk",
+        "place-cardiff-bay-barrage.html": "Cardiff Bay Barrage: How the Tidal Bay Became a Lake",
+        "place-cerrig-y-gof-newport.html": "Cerrig y Gof, Newport: Five Neolithic Chambers in One Mound",
+        "place-garn-fadryn.html": "Garn Fadryn: The Hillfort at the Heart of Llŷn",
+        "place-llech-y-drybedd-nevern.html": "Llech y Drybedd, Nevern: Neolithic Burial Chamber",
+        "battle-maes-gwenllian.html": "Maes Gwenllian, 1136: Gwenllian’s Battle at Kidwelly",
+        "event-treaty-of-montgomery.html": "Treaty of Montgomery, 1267: Llywelyn Recognised Prince of Wales",
+        "mabinogi-math.html": "Math fab Mathonwy: The Fourth Branch of the Mabinogi",
+        "mabinogi-culhwch.html": "Culhwch and Olwen: Arthur’s Court in the Mabinogion",
+        "person-jemima-nicholas.html": "Jemima Nicholas: Jemima Fawr and the French Landing of 1797",
+        "town-dolgellau.html": "Dolgellau: Glyndŵr’s Council of 1404 and the Meaning of the Name",
+        "text-llyfr-cyfnerth.html": "The Book of Cyfnerth: Laws of Hywel Dda in Welsh and English",
+        "text-graves.html": "Englynion y Beddau: The Stanzas of the Graves",
+        "text-cad-goddau.html": "Cad Goddau: The Battle of the Trees, the Poem in Full",
+        "text-vita-gwenfrewi.html": "The Life of Gwenfrewi: The Maiden of Holywell and Her Well",
+        "person-usyllt.html": "Saint Usyllt: Father of Saint Teilo, Patron of St Issell’s",
+        "person-kelly-jones.html": "Kelly Jones: The Stereophonics Singer from Cwmaman",
+        "person-ken-follett.html": "Ken Follett: The Cardiff-Born Master Storyteller",
+        "town-llanelli.html": "Llanelli: Tinopolis, Its History and the Meaning of the Name",
+        "event-the-welsh-not.html": "The Welsh Not: How Children Were Punished for Speaking Welsh"}
+assert all(len(v) <= 65 for v in T38S.values()), [v for v in T38S.values() if len(v) > 65]
+T.update(T38S)
+
 # 15 Dec: Welsh Remedies long reads whose page titles run past 65 characters (src/remedieshub.py)
 T37R = {"story-remedies-wounds.html": "Wounds and Broken Bones: How the Physicians of Myddfai Healed"}
 TC37R = {"story-remedies-oxymel.html": "Mêl, Finegr a Medd: Ocsimel a Meddyginiaethau’r Gegin"}

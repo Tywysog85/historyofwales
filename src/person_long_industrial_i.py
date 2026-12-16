@@ -45,7 +45,7 @@ CITES["dv-aber-stephens"] = src("Aberystwyth University", "Prifysgol Aberystwyth
     "Aberystwyth University, alumni obituaries", "Prifysgol Aberystwyth, ysgrifau coffa’r cyn-fyfyrwyr",
     "A former student of Aberystwyth; the young rebel was on Trefechan Bridge in 1963 for the first protest of Cymdeithas yr Iaith, which he joined about that time; he stood for Plaid Cymru in Merthyr Tydfil in 1966; rumour had it that he painted Cofiwch Dryweryn at Llanrhystud; the Oxford Companion to the Literature of Wales the crown of his work.",
     "Cyn-fyfyriwr yn Aberystwyth; roedd y gwrthryfelwr ifanc ar Bont Trefechan yn 1963 ar gyfer protest gyntaf Cymdeithas yr Iaith, ac ymunodd â hi tua’r adeg honno; safodd dros Blaid Cymru ym Merthyr Tudful yn 1966; yn ôl y sôn ef a baentiodd Cofiwch Dryweryn yn Llanrhystud; Cydymaith i Lenyddiaeth Cymru yn goron ar ei waith.",
-    url="https://www.aber.ac.uk/en/development/alumni/obituaries/obituary-profiles/meic-stephens")
+    url="https://www.aber.ac.uk/en/news/archive/2018/05/title-213010-en.html")
 CITES["dv-lsw-stephens"] = src("Learned Society of Wales", "Cymdeithas Ddysgedig Cymru", "Professor Meic Stephens",
     "Learned Society of Wales, its fellows", "Cymdeithas Ddysgedig Cymru, ei chymrodyr",
     "Professor Meic Stephens, Fellow of the Society, writer, editor and teacher of the literature of Wales; died in Cardiff on 2 July 2018, aged seventy-nine.",
