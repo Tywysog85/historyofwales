@@ -7226,6 +7226,9 @@ def share_cards(pages):
     return jobs
 
 
+REDIRECT_CAP = "Redirect rules: not counted in this build"
+
+
 def count_files(out):
     """Cloudflare Pages takes at most 20,000 files in one upload (free plan). On 30 Nov 2026 the site reached 20,160 and the
     publish failed, so the share pictures moved to their own project (CARDS_OUT). Warn at FILE_WARN, stop at FILE_STOP, so a
@@ -7237,6 +7240,29 @@ def count_files(out):
                          "folder to its own Cloudflare Pages project, the way the share pictures went (SKILLS.md, \"Staying under 20,000 files\").")
     if n > FILE_WARN:
         print(f"WARNING: {n:,} files in _site, nearing Cloudflare's 20,000 limit. Plan to move a big folder out (SKILLS.md, \"Staying under 20,000 files\").")
+    # The other free-plan limits, in one note the weekly Monday Cloudflare check reads from the PC copy (16 Dec 2026):
+    # no file over 25 MiB, the share-picture project's own 20,000 files, and the redirect counts (REDIRECT_CAP).
+    big, big_f = 0, ""
+    for r, _d, fs in os.walk(out):
+        for f in fs:
+            sz = os.path.getsize(os.path.join(r, f))
+            if sz > big:
+                big, big_f = sz, os.path.relpath(os.path.join(r, f), out).replace(os.sep, "/")
+    n_cards = sum(len(fs) for _r, _d, fs in os.walk(CARDS_OUT)) if os.path.isdir(CARDS_OUT) else 0
+    lines = [f"Built {datetime.datetime.now().strftime('%Y-%m-%d %H:%M')}",
+             f"Files in the site: {n:,} / 20,000 (warn {FILE_WARN:,}, stop {FILE_STOP:,})",
+             f"Files in the share-picture project (_cards): {n_cards:,} / 20,000" + ("" if n_cards else " (not built here)"),
+             f"Largest file: {big / 1048576:.1f} MiB / 25 MiB ({big_f})", REDIRECT_CAP]
+    if n_cards > 17000:
+        lines.append(f"WARNING: {n_cards:,} share pictures, nearing that project's 20,000 limit.")
+    if big > 20 * 1048576:
+        lines.append(f"WARNING: {big_f} is {big / 1048576:.1f} MiB; Cloudflare takes no file over 25 MiB (tools/add_recon.py splits models).")
+    if big > 25 * 1048576:
+        raise SystemExit(f"STOP: {big_f} is {big / 1048576:.1f} MiB; Cloudflare Pages takes no file over 25 MiB.")
+    print("\n".join(lines[2:4]))
+    os.makedirs(os.path.join(ROOT, ".cache"), exist_ok=True)
+    with open(os.path.join(ROOT, ".cache", "cf_limits.txt"), "w", encoding="utf-8") as fh:
+        fh.write("\n".join(lines) + "\n")
     return n
 
 
@@ -7512,6 +7538,8 @@ def check_links(pages):
 NOT_FOUND_JS = r"""(function () {
   // Capital letters in a shared address (e.g. /en/long-reads/Epynt-last-week): every page address is lowercase, so go there (Ifan, 8 Dec 2026).
   if (/[A-Z]/.test(location.pathname)) { location.replace(location.pathname.toLowerCase() + location.search + location.hash); return; }
+  // A slash on the end of a page address (/en/library/gomer/): pages and their forwarding rules have none, so try it without (16 Dec 2026).
+  if (/[^/]\/$/.test(location.pathname)) { location.replace(location.pathname.replace(/\/+$/, "") + location.search + location.hash); return; }
   var SKIP = {en: 1, cy: 1, html: 1, htm: 1, php: 1, asp: 1, aspx: 1, index: 1, page: 1, pages: 1, www: 1, amp: 1, people: 1, pobl: 1, person: 1, places: 1, place: 1, lleoedd: 1, lle: 1,
     events: 1, event: 1, digwyddiadau: 1, digwyddiad: 1, "long": 1, reads: 1, read: 1, erthyglau: 1, erthygl: 1, story: 1, stories: 1, ages: 1, age: 1, oesoedd: 1, era: 1, battles: 1, brwydrau: 1,
     towns: 1, town: 1, trefi: 1, tref: 1, texts: 1, text: 1, testunau: 1, books: 1, book: 1, llyfrau: 1, legends: 1, legend: 1, chwedlau: 1, courts: 1, llysoedd: 1, kings: 1, the: 1, of: 1, and: 1, "in": 1, a: 1, y: 1, yr: 1, ar: 1, o: 1, i: 1};
@@ -8005,7 +8033,13 @@ def main():
                          + _ix.stderr[-1500:])
     # Cloudflare looks at _redirects before files, so no forwarding rule may catch a real file or page.
     served = [os.path.relpath(os.path.join(b, f), out).replace(os.sep, "/") for b, _d, fs in os.walk(out) for f in fs]
-    bad_fwd = ROUTES.check_redirects(fwd, pages, served)
+    # Every rule in the final _site/_redirects, hand-written ones too (outside redirect audit, 15 Dec 2026), and how full it is.
+    with open(rp, encoding="utf-8") as fh:
+        all_rules, rule_probs, cap = ROUTES.read_redirects(fh.read())
+    print(cap)
+    global REDIRECT_CAP
+    REDIRECT_CAP = cap
+    bad_fwd = rule_probs + ROUTES.check_redirects(all_rules, pages, served)
     if bad_fwd:
         print(f"FORWARDING RULES WRONG: {len(bad_fwd)} problem(s) in _redirects (src/routes.py, redirects()):")
         print("\n".join("  " + b for b in bad_fwd[:100]))

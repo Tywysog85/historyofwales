@@ -557,8 +557,8 @@ CITES["g15-bbc-tjbio1"] = dict(short=("BBC Wales Music", "BBC Wales Music"), t="
     url="https://www.bbc.co.uk/wales/music/sites/tom-jones/pages/biography_01.shtml", lang="en")
 CITES["g15-bbc-tjbio4"] = dict(short=("BBC Wales Music", "BBC Wales Music"), t="Tom Jones biography, part four",
     by=("BBC Wales, Music (archived page)", "BBC Cymru, Cerddoriaeth (tudalen archif)"),
-    note=("After 18 months in Las Vegas his show moved to the larger International and then to Caesars Palace; his television show, broadcast from February 1969, was a huge success, Lew Grade paying him 9 million dollars a series, and before it ended in 1971 he appeared with Johnny Cash, the Bee Gees, Janis Joplin and the Moody Blues.",
-          "Wedi 18 mis yn Las Vegas symudodd ei sioe i’r International, a oedd yn fwy, ac yna i Caesars Palace; bu ei sioe deledu, a ddarlledwyd o Chwefror 1969, yn llwyddiant ysgubol, gyda Lew Grade yn talu 9 miliwn o ddoleri y gyfres iddo, a chyn iddi ddod i ben yn 1971 ymddangosodd gyda Johnny Cash, y Bee Gees, Janis Joplin a’r Moody Blues."),
+    note=("After 18 months in Las Vegas his show moved to the larger International and then to Caesars Palace; his television show, broadcast from February 1969, was a huge success, Lew Grade paying him about £3.8 million (9 million dollars) a series, and before it ended in 1971 he appeared with Johnny Cash, the Bee Gees, Janis Joplin and the Moody Blues.",
+          "Wedi 18 mis yn Las Vegas symudodd ei sioe i’r International, a oedd yn fwy, ac yna i Caesars Palace; bu ei sioe deledu, a ddarlledwyd o Chwefror 1969, yn llwyddiant ysgubol, gyda Lew Grade yn talu tua £3.8 miliwn (9 miliwn o ddoleri) y gyfres iddo, a chyn iddi ddod i ben yn 1971 ymddangosodd gyda Johnny Cash, y Bee Gees, Janis Joplin a’r Moody Blues."),
     url="https://www.bbc.co.uk/wales/music/sites/tom-jones/pages/biography_04.shtml", lang="en")
 CITES["g15-amsong-inu"] = dict(short=("American Songwriter", "American Songwriter"), t="The Story and Meaning Behind “It’s Not Unusual”",
     by=("American Songwriter magazine", "Cylchgrawn American Songwriter"),

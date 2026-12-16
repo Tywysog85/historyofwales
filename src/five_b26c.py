@@ -554,7 +554,7 @@ _c("f26c-johnson", ("General History of the Pyrates", "General History of the Py
     "to fresh provisions and strong liquors; no person to game at cards or dice for money; lights and candles out at eight "
     "o’clock at night, any drinking after that on the open deck, which Roberts believed would give a check, for he was a sober "
     "man himself; arms to be kept clean and fit for service; no striking one another on board, quarrels to be ended on shore; "
-    "a man losing a limb to have 800 dollars from the public stock; the captain and quartermaster two shares of a prize, the "
+    "a man losing a limb to have about £180 (800 dollars, pieces of eight) from the public stock; the captain and quartermaster two shares of a prize, the "
     "master, boatswain and gunner one and a half, other officers one and a quarter; the musicians to have rest on the Sabbath "
     "day; new comers swore to the articles on a Bible kept for that purpose only, and a jury settled any doubt about them; "
     "Roberts was a tall dark man near forty, born at ‘Newey-bagh, nigh Haverford-West, in Pembrokshire’, of good natural parts "
@@ -567,7 +567,7 @@ _c("f26c-johnson", ("General History of the Pyrates", "General History of the Py
     "i fwyd ffres a diodydd cryf; neb i hapchwarae â chardiau na disiau am arian; diffodd y goleuadau a’r canhwyllau am wyth o’r "
     "gloch y nos, ac unrhyw yfed wedi hynny ar y dec agored, a gredai Roberts a fyddai’n ffrwyn, gan ei fod ef ei hun yn ddyn "
     "sobr; cadw arfau’n lân ac yn barod; dim taro’i gilydd ar fwrdd y llong, a therfynu cwerylon ar y lan; dyn a gollai aelod i "
-    "gael 800 doler o’r gronfa gyffredin; y capten a’r cwartrfeistr i gael dwy gyfran o ysbail, y meistr, y bosn a’r gynnwr gyfran "
+    "gael tua £180 (800 doler, darnau wyth) o’r gronfa gyffredin; y capten a’r cwartrfeistr i gael dwy gyfran o ysbail, y meistr, y bosn a’r gynnwr gyfran "
     "a hanner, a swyddogion eraill gyfran a chwarter; y cerddorion i gael gorffwys ar y Saboth; tyngai newydd-ddyfodiaid i’r "
     "erthyglau ar Feibl a gedwid i hynny’n unig, a setlai rheithgor unrhyw amheuaeth amdanynt; dyn tal, tywyll ydoedd Roberts, "
     "yn agos at ddeugain, wedi ei eni yn ‘Newey-bagh, nigh Haverford-West, in Pembrokshire’, o ddoniau naturiol da a dewrder "
@@ -1360,9 +1360,9 @@ ADD["event:Barti Ddu"] = dict(
         "The lights and candles were to be put out at eight o’clock at night, and anyone who wished to drink after that had to do it on "
         "the open deck, for Roberts, Johnson says, was a sober man himself. Every man was to keep his pistols and cutlass clean and "
         "ready, and there was to be no fighting on board: quarrels had to be settled on shore.[[cite:f26c-johnson]]",
-        "A man who lost a limb in the company’s service was to have 800 dollars from the common stock, Spanish silver pieces of eight worth about £180 in all. The captain and quartermaster had "
+        "A man who lost a limb in the company’s service was to have about £180 from the common stock (800 Spanish silver dollars, the pieces of eight, at about 4s 6d each). The captain and quartermaster had "
         "two shares of a prize, the master, boatswain and gunner a share and a half, and the other officers a share and a quarter. And "
-        "the musicians were to have rest on the Sabbath day.[[cite:f26c-johnson,money-mw]]",
+        "the musicians were to have rest on the Sabbath day.[[cite:f26c-johnson,money-newton]]",
         "New men swore to the articles on a Bible kept for that purpose only, and if there was any doubt about their meaning, a jury was "
         "chosen to decide it.[[cite:f26c-johnson]]",
         "## The Grief of His Crew",
@@ -1387,9 +1387,9 @@ ADD["event:Barti Ddu"] = dict(
         "Roedd y goleuadau a’r canhwyllau i’w diffodd am wyth o’r gloch y nos, a phwy bynnag a fynnai yfed wedi hynny, rhaid oedd gwneud "
         "hynny ar y dec agored, oherwydd roedd Roberts, medd Johnson, yn ddyn sobr ei hun. Roedd pob dyn i gadw’i bistolau a’i gleddyf "
         "yn lân ac yn barod, ac nid oedd ymladd i fod ar y llong: rhaid oedd setlo cwerylon ar y lan.[[cite:f26c-johnson]]",
-        "Roedd dyn a gollai aelod yng ngwasanaeth y cwmni i gael 800 doler o’r gronfa gyffredin, darnau arian Sbaenaidd gwerth tua £180 i gyd. Cawsai’r capten a’r cwartrfeistr ddwy "
+        "Roedd dyn a gollai aelod yng ngwasanaeth y cwmni i gael tua £180 o’r gronfa gyffredin (800 o ddoleri arian Sbaen, y darnau wyth, ar tua 4s 6c yr un). Cawsai’r capten a’r cwartrfeistr ddwy "
         "gyfran o ysbail, y meistr, y bosn a’r gynnwr gyfran a hanner, a’r swyddogion eraill gyfran a chwarter. Ac roedd y cerddorion i "
-        "gael gorffwys ar y Saboth.[[cite:f26c-johnson,money-mw]]",
+        "gael gorffwys ar y Saboth.[[cite:f26c-johnson,money-newton]]",
         "Tyngai dynion newydd i’r erthyglau ar Feibl a gedwid at hynny’n unig, ac os oedd unrhyw amheuaeth am eu hystyr, dewisid "
         "rheithgor i’w setlo.[[cite:f26c-johnson]]",
         "## Galar ei griw",
