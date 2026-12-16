@@ -68,7 +68,7 @@ WORD = re.compile(r"(?<![\w’'-])(?:(the )|(The ))?(" + _ALT + r")(?![\w-])")  
 # (also after "Cymraeg (Welsh) as", which the Cymraeg rule writes first: "known in Cymraeg (Welsh) as Maesyfed", 8 Dec 2026).
 GLOSS_BEFORE = re.compile(r"(?:\(\s*|\bCymraeg \(Welsh\)[^.;()]{0,14}|\b(?:Cymraeg|Welsh|Welsh name|name|named|names|called|calls|call|spelt|spelled|spelling|form|word|"
                           r"known as|means|meaning|or|now|today)\b[^.;()]{0,14})$")
-GLOSS_AFTER = re.compile(r"^\s*(?:\(|,? (?:in Cymraeg|in Welsh)\b| means\b| meaning\b)")
+GLOSS_AFTER = re.compile(r"^\s*(?:\(|,? (?:in Cymraeg|in Welsh)\b(?! tradition)| means\b| meaning\b)")   # ", in Welsh tradition," is no gloss (fact-check n16-03, 16 Dec 2026)
 # bards' names made from places, and books named after them, keep the Welsh form
 KEEP_AFTER = re.compile(r"^ (?:Penarth|Ffynnon Taf|and the Tanat|Mam|Fam|Mountain Railway|Society|Ranger|Lily|Fawr|Fach|Mawr|Du|Ddu|Cynfal|Mawddach|Ogwen|Nantcol|y |yr )\b")   # waterfalls named Rhaeadr ... keep theirs; the river Rhaeadr, the bound of Powys Fadog with the Tanat (DWB, Madog ap Gruffydd), is not the town (7 Dec 2026); the Snowdonia Society is an organisation's name, never "the Eryri Society" (fact-check n15-00, 15 Dec 2026)
 # the Senedd constituencies of 2026 keep their official names: Caerdydd Penarth, Caerdydd Ffynnon Taf, Ceredigion Penfro
