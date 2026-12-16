@@ -191,7 +191,7 @@ add("Q20600781", "welsh", "Owain Gwynedd", "Owain Gwynedd", "1149",
 add("Q13126920", "welsh", "Yr Arglwydd Rhys (the Lord Rhys)", "Yr Arglwydd Rhys", "1177",
     "Brut y Tywysogion records the Lord Rhys building the castle of Rhaeadr Gwy in 1177, on a rock above the Wye.",
     "Mae Brut y Tywysogion yn cofnodi’r Arglwydd Rhys yn codi castell Rhaeadr Gwy yn 1177, ar graig uwchben afon Gwy.",
-    ["person-yr-arglwydd-rhys.html"])
+    ["place-rhayader-castle.html", "person-yr-arglwydd-rhys.html"])
 add("Q4667053", "welsh", "Yr Arglwydd Rhys (the Lord Rhys)", "Yr Arglwydd Rhys", "1156",
     "Raised by the Lord Rhys in 1156 to hold the Dyfi against Owain Gwynedd. Llywelyn Fawr later held a council of the princes at Aberdyfi in 1216.",
     "Fe’i codwyd gan yr Arglwydd Rhys yn 1156 i ddal afon Dyfi yn erbyn Owain Gwynedd. Yn ddiweddarach cynhaliodd Llywelyn Fawr gyngor o’r tywysogion yn Aberdyfi yn 1216.",
@@ -436,7 +436,7 @@ add("Q7191106", "norman", "Sir John Wogan", "Syr John Wogan", "c. 1300",
 add("Q2637887", "norman", "The bishops of St Davids", "Esgobion Tyddewi", "12th–14th century",
     "A fortified palace of the bishops of St Davids.", "Palas caerog esgobion Tyddewi.", ["place-llawhaden-castle.html", "place-stdavids.html"])
 add("Q7353760", "norman", "Adam de Rupe", "Adam de Rupe", "13th century",
-    "A tower on a volcanic rock, seen for miles across St Brides Bay.", "Tŵr ar graig folcanig, i’w weld am filltiroedd ar draws Bae Sain Ffraid.")
+    "A tower on a volcanic rock, seen for miles across St Brides Bay.", "Tŵr ar graig folcanig, i’w weld am filltiroedd ar draws Bae Sain Ffraid.", ["place-roch-castle.html"])
 add("Q2968744", "norman", "The de Bohun family; restored in the 1800s", "Teulu de Bohun; fe’i hadferwyd yn y 1800au", "13th–14th century",
     "", "", ["place-caldicot-castle.html"])
 add("Q3402778", "norman", "Hubert de Burgh", "Hubert de Burgh", "1220s",
@@ -478,6 +478,8 @@ add("Q17743117", "norman", "The Pauncefote family", "Teulu Pauncefote", "13th ce
 add("Q15114193", "norman", "William de Braose; a Jacobean house added", "William de Braose; ychwanegwyd tŷ Iagobeaidd", "c. 1200",
     "Now at the heart of Hay, the town of books.", "Yng nghanol y Gelli Gandryll, tref y llyfrau, bellach.",
     ["place-hay-castle.html"])
+add("Q13130290", "norman", "The Normans; taken by the Lord Rhys in 1189", "Y Normaniaid; fe’i cipiwyd gan yr Arglwydd Rhys yn 1189", "12th century",
+    "", "", ["place-st-clears-castle.html", "person-yr-arglwydd-rhys.html"])
 add("Q24659303", "norman", "Payn fitz John", "Payn fitz John", "c. 1130", "", "", ["place-painscastle-castle.html", "battle-painscastle.html"])
 add("Q5057282", "norman", "Roger Mortimer", "Roger Mortimer", "1240s",
     "Llywelyn ap Gruffudd took it in 1262.", "Cipiodd Llywelyn ap Gruffudd ef yn 1262.",
