@@ -9,6 +9,18 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-16", "New Long Read: Penillion Singing and Cerdd Dant", "Erthygl Newydd: Canu Penillion a Cherdd Dant",
+     "How the singer weaves verse against the harp’s air, from Edward Jones’s Relicks of the Welsh Bards to the society founded at Bala in 1934 and the cerdd dant festivals of today.",
+     "Sut mae’r datgeinydd yn plethu pennill yn erbyn alaw’r delyn, o Relicks of the Welsh Bards Edward Jones i’r gymdeithas a sefydlwyd yn y Bala yn 1934 a gwyliau cerdd dant heddiw.",
+     "story-penillion-and-cerdd-dant.html"),
+    ("2026-12-16", "New Long Read: Corris and Aberllefenni", "Erthygl Newydd: Corris ac Aberllefenni",
+     "The slate villages of the Dulas valley: Plas Aberllefenni and its bards, the quarries of the Narrow Vein, the chapels, the terraces and the people who made them.",
+     "Pentrefi llechi dyffryn Dulas: Plas Aberllefenni a’i feirdd, chwareli’r Wythïen Gul, y capeli, y rhesi tai a’r bobl a’u gwnaeth.",
+     "story-corris-aberllefenni.html"),
+    ("2026-12-16", "New Long Read: The Welsh Manor of Hay and Pencelli", "Erthygl Newydd: Maenor Gymreig y Gelli a Phencelli",
+     "Two Breconshire manors from John Lloyd’s Historical Memoranda: their courts, rents, lawsuits and the commons, with a companion page on the enclosure of the Breconshire commons and another on the chapels of Gilwern and Llanelly Hill.",
+     "Dwy faenor ym Mrycheiniog o Historical Memoranda John Lloyd: eu llysoedd, eu rhenti, eu hachosion cyfraith a’r tiroedd comin, gydag erthygl gydymaith am gau tiroedd comin Brycheiniog ac un arall am gapeli Gilwern a Bryn Llanelli.",
+     "story-welsh-manors-hay-pencelli.html"),
     ("2026-12-15", "New Page: Gerald Davies", "Tudalen Newydd: Gerald Davies",
      "The wing from Llansaint who won 46 caps and three Grand Slams for Wales, and scored three Test tries in the Lions’ first series win in New Zealand in 1971.",
      "Yr asgellwr o Lansaint a enillodd 46 o gapiau a thair Camp Lawn i Gymru, a sgorio tri chais prawf yng nghyfres fuddugol gyntaf y Llewod yn Seland Newydd yn 1971.",
@@ -3209,6 +3221,7 @@ NEWS.sort(key=lambda n: n[0], reverse=True)
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "story-welsh-manors-hay-pencelli.html": ['long-reads/welsh-manors-hay-pencelli', 'long-reads/breconshire-commons-enclosure', 'long-reads/gilwern-llanelly-hill'],
     "story-gwenllian-morgan.html": ['long-reads/gwenllian-morgan', 'long-reads/evan-jones-tyn-y-pant', 'long-reads/brecon-priory-woollen-mill', 'long-reads/meredith-jones-mapmaker', 'long-reads/deiniol-williams', 'people/thomas-coke'],
     "story-welsh-art-of-war.html": ['long-reads/welsh-medieval-towns', 'long-reads/great-church-rebuilding', 'long-reads/chronicler-of-cwmhir', 'long-reads/welsh-art-of-war', 'long-reads/old-fields-of-north-wales'],
     "story-swansea-copper-1850.html": ['long-reads/tredegar-and-ebbw-1850', 'long-reads/swansea-copper-1850', 'long-reads/renaissance-houses-glamorgan-gwent'],
