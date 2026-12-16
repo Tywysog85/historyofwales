@@ -34,7 +34,7 @@ GENERIC = {"town-bridgend.html": r"Ogmore|Ogwr|Glamorgan|Morgannwg|Coity|Coety|P
            "town-bethesda.html": r"Ogwen|Penrhyn|Llandygai|Llandegai|Bangor|Caernarfon|Arfon|quarry|quarrymen|chwarel|chwarelwyr",}
 # ...and towns not to link when the story is plainly about their namesake (whole-site audit, 16 Dec 2026, H04): Llanelli
 # (Llanelly) parish by Gilwern in Breconshire; Clydach by Gilwern or Clydach Vale in the Rhondda, not Clydach on the Tawe
-NOT_IF = {"town-llanelli.html": r"Gilwern|Llanelly|Brynmawr|Crickhowell|Crucywel|Breconshire|Brycheiniog|Clydach Gorge|Ceunant Clydach",
+NOT_IF = {"town-llanelli.html": r"Gilwern|Llanelly|Clydach Gorge|Ceunant Clydach",
           "town-clydach.html": r"Gilwern|Llanelly|Brynmawr|Gelli-felen|Clydach Gorge|Ceunant Clydach|Clydach Ironworks|Gwaith Haearn Clydach|Rhondda|Tonypandy|Blaenclydach|Clydach Vale|Cwm Clydach"}
 _ART = [""]
 # A calling named beside a shared name must match the person's own page: "the photographer John Thomas" is not the
@@ -164,7 +164,7 @@ def _own_sentence_fits(h, m):
     """A shared name straight after a year ("in 1839 John Parry, Bardd Alaw"): that year must fall in the linked person's
     life, or it is someone else (the blind harper Parri Ddall died in 1782; whole-site audit, 16 Dec 2026, H04)."""
     life = LIFE.get(h)
-    y = re.search(r"(?<![\d£,.])(\d{4})(?![\d,])[^.;\d]{0,22}$", m.string[max(0, m.start() - 30):m.start()])
+    y = re.search(r"(?<![\d£,.(])(\d{4})(?![\d,)])[^.;\d),]{0,22}$", m.string[max(0, m.start() - 30):m.start()])
     if not life or not y:
         return True
     a, b = life
@@ -186,7 +186,16 @@ def _other_epithet(h, rec, m):
     """A shared name followed by its own home or bardic name ("John Jones of Myddfai", "D. J. Williams of Corris",
     "John Parry, Bardd Alaw, printed"): when the linked person's own page never names it, it is someone else (audit, 16 Dec 2026, H04)."""
     after = m.string[m.end():m.end() + 60]
-    x = (re.match(r"\s+(?:of|o)\s+([A-ZÂÊÎÔÛŴŶ][\w’'-]+(?:[\s-]+(?:y|yr|ar|[A-ZÂÊÎÔÛŴŶ][\w’'-]*)){0,3})", after)
+    o = re.match(r"\s+o\s+([A-ZÂÊÎÔÛŴŶ][\w’'-]+)", after)   # Cymraeg "o" + soft mutation: "o Fyddfai" is Myddfai
+    if o:
+        w = o.group(1)
+        forms = {w} | {r + w[len(k):] for k, rs in (("Dd", ["D"]), ("B", ["P"]), ("D", ["T"]), ("G", ["C"]), ("F", ["B", "M"]),
+                                                     ("L", ["Ll"]), ("R", ["Rh"])) if w.startswith(k) and not w.startswith("Ll") and not w.startswith("Rh") for r in rs}
+        if w[0] in "AEIOUWYÂÊÎÔÛŴŶ":
+            forms.add("G" + w.lower())
+        text = _page_text(h)
+        return bool(text) and not any(f.lower() in text for f in forms)
+    x = (re.match(r"\s+of\s+([A-ZÂÊÎÔÛŴŶ][\w’'-]+(?:[\s-]+(?:y|yr|ar|[A-ZÂÊÎÔÛŴŶ][\w’'-]*)){0,3})", after)
          or re.match(r",\s+([A-ZÂÊÎÔÛŴŶ][\w’'-]+(?:\s+(?:y|yr|ap|ab|[A-ZÂÊÎÔÛŴŶ][\w’'-]*)){0,3}),\s+[a-z]", after))
     if not x:
         return False
