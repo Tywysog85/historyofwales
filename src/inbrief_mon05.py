@@ -1,0 +1,10 @@
+"""In Brief for the monuments page of night 3, part 05 (16 Dec 2026): the shared area page for the cromlechs of
+Coity, Tythegston and Creigiau (text in src/place_long_monuments_05.py; every fact here is from that page and its
+sources)."""
+
+BRIEF = {
+    "place-cromlechs-coity-tythegston-creigiau.html": dict(
+        en="Three Neolithic tombs of Glamorgan, named together by C. J. Evans in The Story of Glamorgan in 1908, are each protected today as scheduled monuments: the Coity Burial Chamber near Bridgend, the Tythegston Long Barrow between Laleston and Tythegston, and the Cae-yr-Arfau Burial Chamber at Creigiau in Pentyrch parish. At Coity a capstone 2 metres long has collapsed onto the broken stones of its chamber. At Tythegston an oval stony mound about 30 metres long still carries a capstone 4.5 metres long over a filled-in chamber. At Cae-yr-Arfau three great slabs still form a chamber about 1.5 metres high, measured by J. W. Lukis in 1875 and now partly built into a garden wall. Its name, Lukis wrote, means ‘the field of arms’.",
+        cy="Mae tri bedd Neolithig ym Morgannwg, a enwyd gyda’i gilydd gan C. J. Evans yn The Story of Glamorgan yn 1908, wedi’u gwarchod heddiw fel henebion cofrestredig: Siambr Gladdu Coety ger Pen-y-bont ar Ogwr, Hirgrug Llandudwg rhwng Trelales a Llandudwg, a Siambr Gladdu Cae’r Arfau yng Nghreigiau ym mhlwyf Pentyrch. Yng Nghoety mae maen capan 2 fetr o hyd wedi cwympo ar feini drylliedig ei siambr. Yn Llandudwg mae twmpath caregog hirgrwn tua 30 metr o hyd yn dal i gario maen capan 4.5 metr o hyd dros siambr a lenwyd. Yng Nghae’r Arfau mae tri slab mawr yn dal i ffurfio siambr tua 1.5 metr o uchder, a fesurwyd gan J. W. Lukis yn 1875 ac sydd bellach wedi’i chynnwys yn rhannol mewn mur gardd. Ystyr ei henw, ysgrifennodd Lukis, yw ‘the field of arms’.",
+        about=dict(jobTitle=None, events=[], alternateName=["Coity Burial Chamber", "Tythegston Long Barrow", "Cae-yr-Arfau Burial Chamber", "Caer-yrfa cromlech"], homeLocation=["Coity", "Tythegston", "Creigiau"])),
+}

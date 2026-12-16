@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-16", "The Cromlechs of Coity, Tythegston and Creigiau", "Cromlechi Coety, Llandudwg a Chreigiau",
+     "More Monuments of Wales: the three Glamorgan tombs that C. J. Evans named together in 1908, the fallen chamber near Coity, the long barrow at Tythegston with its great capstone, and Cae-yr-Arfau at Creigiau, “the field of arms”, as J. W. Lukis drew it in 1875.",
+     "Rhagor o Henebion Cymru: y tri beddrod ym Morgannwg a enwodd C. J. Evans gyda’i gilydd yn 1908, y siambr syrthiedig ger Coety, y crug hir yn Llandudwg a’i faen capan mawr, a Chae’r Arfau yng Nghreigiau, fel y’i lluniodd J. W. Lukis yn 1875.",
+     "place-cromlechs-coity-tythegston-creigiau.html"),
     ("2026-12-15", "New Page: Gerald Davies", "Tudalen Newydd: Gerald Davies",
      "The wing from Llansaint who won 46 caps and three Grand Slams for Wales, and scored three Test tries in the Lions’ first series win in New Zealand in 1971.",
      "Yr asgellwr o Lansaint a enillodd 46 o gapiau a thair Camp Lawn i Gymru, a sgorio tri chais prawf yng nghyfres fuddugol gyntaf y Llewod yn Seland Newydd yn 1971.",

@@ -9,11 +9,11 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 ## Burial chambers and cromlechs (111)
 
 ### Bridgend
-- [ ] Coity Burial Chamber (Coity Higher; Chambered Tomb; SAM GM068; 51.52616,-3.54817) [A]
-- [ ] Tythegston Long Barrow (Merthyr Mawr; Long Barrow; SAM GM022; 51.50078,-3.63713) [A]
+- [x] Coity Burial Chamber (Coity Higher; Chambered Tomb; SAM GM068; 51.52616,-3.54817) [A] /en/places/cromlechs-coity-tythegston-creigiau (shared page)
+- [x] Tythegston Long Barrow (Merthyr Mawr; Long Barrow; SAM GM022; 51.50078,-3.63713) [A] /en/places/cromlechs-coity-tythegston-creigiau (shared page)
 
 ### Cardiff
-- [ ] Cae-yr-Arfau Burial Chamber (Pentyrch; Chambered Tomb; SAM GM030; 51.53066,-3.33166) [A]
+- [x] Cae-yr-Arfau Burial Chamber (Pentyrch; Chambered Tomb; SAM GM030; 51.53066,-3.33166) [A] /en/places/cromlechs-coity-tythegston-creigiau (shared page)
 
 ### Carmarthenshire
 - [ ] Burial Chamber near Cross Hands (Llanboidy; Chambered Tomb; SAM CM048; 51.87582,-4.62246) [B]
