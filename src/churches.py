@@ -20,7 +20,8 @@ GROUPS = [
     ("Abbeys", "Abatai", ["place-strataflorida.html", "place-tintern.html", "place-vallecrucis.html", "place-neathabbey.html",
                           "place-margam.html", "place-basingwerk.html", "place-cymer.html", "place-cwmhir.html", "place-talley.html",
                           "place-st-dogmaels-abbey.html", "place-enlli.html",
-                          "place-whitland-abbey.html", "place-strata-marcella.html"]),
+                          "place-whitland-abbey.html", "place-strata-marcella.html",
+                          "place-aberconwy-abbey.html", "place-llantarnam-abbey.html"]),
     ("Priories", "Priordai", ["place-ewenny-priory.html", "place-llanthony.html", "place-penmon.html"]),
     ("Churches and Chapels", "Eglwysi a Chapeli", ["place-stilltud-church.html", "place-llanbedr-mynydd.html", "story-first-home.html", "story-old-churches.html", "story-chapels.html"]),
 ]

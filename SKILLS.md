@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Senedd and legislation sources from the cloud (16 Dec 2026):** business.senedd.wales, record.senedd.wales and futuregenerations.wales give 403; research.senedd.wales, gov.wales, llyw.cymru, api.parliament.uk (historic Hansard) and bills-api.parliament.uk work; when legislation.gov.uk refuses curl, the WebFetch tool still reads it.
 - **Remedies pages (16 Dec):** hub `src/remedieshub.py` (CURES, newest first), pages `src/lr_rem_<id>.py`. Myddfai § numbers: use the 1861 print (archive.org `physiciansofmydd00llan_djvu.txt`), not the Library JSON, which drifts. `src/cymraeg_rule.py` turns "in the Welsh of…" into "the Cymry": write "in Cymraeg". A full build takes ~13 min: run it in the background.
 - **Nightly pace file (16 Dec 2026):** before any night run, read `/mnt/project-files/pacing/nightly-pace.md` (Ifan 15 Dec): it sets pages a night and which nights (castles 3, Mon/Wed/Fri) and overrides the numbers in older task prompts.
 - **In-text pictures in long reads** (16 Dec 2026): a `!! <name>` line must name a gallery key (`src/gallery_photos.py` GALLERY), not a `c:` Commons file, or the build stops with "unknown gallery picture". Cadw listing reports fetch from the cloud at `https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=<n>` (Coflein gives 403).
