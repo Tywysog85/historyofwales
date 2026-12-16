@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Home page description: three places to change** (16 Dec 2026): the English text is in `build.py` (`head_tags(...)` for index.html) and must match `HEAD_AS_WRITTEN` in `src/cymraeg_rule.py` word for word; the Cymraeg text is in `src/welshpages.py` (`name == "index.html"`). Check a page-count claim with `cat _site/sitemap-*.xml | grep -c "<loc>"` (8,034 on 16 Dec).
 - **Live check: compare where links lead, not how they are written** (16 Dec 2026): `tools/live_check.py` `today_pictures()` now resolves the picture and its download link against `<base href="/">` before matching, so `/share/x.jpg` and `share/x.jpg` count as the same file (a false "missing daily picture" alert on 16 Dec).
 - **New Commons pictures without the PC (16 Dec 2026):** list the files in `tools/photos_wanted.txt` and run `PHOTO_PAUSE=2 python3 tools/fetch_photos.py` before any build: it works from the cloud even when the Commons API gives 429. A 330 px result is a rate-limit copy: drop it from `photo_files.json`, delete its two webp files, wait 20 s, fetch again.
 - **Senedd and legislation sources from the cloud (16 Dec 2026):** business.senedd.wales, record.senedd.wales and futuregenerations.wales give 403; research.senedd.wales, gov.wales, llyw.cymru, api.parliament.uk (historic Hansard) and bills-api.parliament.uk work; when legislation.gov.uk refuses curl, the WebFetch tool still reads it.
