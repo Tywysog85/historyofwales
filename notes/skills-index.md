@@ -668,3 +668,7 @@ Line numbers are fixed: the archive does not change except for entries added at 
 **New skills as of 15 December 2026, evening (word for word)**
 
 - Dollars into pounds, picture paths from the site top, `_redirects` exact rules first, pictures beside their paragraph, live check `<base>`, weekly outside audit, 3D reviews, slowing night runs, Commons from the cloud, sport page file sets, town photos, laws hub, longer names, castle loaders b01–b40, remedies section, two builds for new pictures, singers' pages, blocked from the cloud, Menu groups, Skene text, pictures in person stories and nightly batches, Commons small fallback: lines 3601–3625
+
+**New skills as of 16 December 2026, midday (word for word)**
+
+- Home description three places, live check `<base>` links, Commons without the PC, Senedd sources from the cloud, remedies pages, nightly pace file, in-text pictures gallery keys, Guto'r Glyn check, every currency into pounds, 15 Dec short forms (money, pictures, `_redirects`, night runs, page sets, notes tidy, names, sources, Dolbadarn 3D), redirect space, photos on their own site, Five savings, title keys: lines 3630–3656
