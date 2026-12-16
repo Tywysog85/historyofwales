@@ -1,0 +1,30 @@
+"""Questions People Ask for the long read The Well-being of Future Generations (Wales) Act 2015 (16 December 2026), from the page's own text."""
+
+FAQ = {
+    "story-future-generations-act-2015.html": [
+        ("What is the Well-being of Future Generations (Wales) Act 2015?",
+         "A law made by the National Assembly for Wales that requires the public bodies of Wales to carry out sustainable development: to improve the economic, social, environmental and cultural well-being of Wales while meeting the needs of the present without compromising the ability of future generations to meet their own needs.",
+         "Beth yw Deddf Llesiant Cenedlaethau’r Dyfodol (Cymru) 2015?",
+         "Cyfraith a wnaed gan Gynulliad Cenedlaethol Cymru sy’n ei gwneud yn ofynnol i gyrff cyhoeddus Cymru gyflawni datblygu cynaliadwy: gwella llesiant economaidd, cymdeithasol, amgylcheddol a diwylliannol Cymru gan ddiwallu anghenion y presennol heb beryglu gallu cenedlaethau’r dyfodol i ddiwallu eu hanghenion hwythau."),
+        ("When did the Future Generations Act become law?",
+         "The Bill was laid before the Assembly on 7 July 2014 and approved at Stage 4 on 17 March 2015. It received Royal Assent on 29 April 2015, and its main duties came into force on 1 April 2016.",
+         "Pryd y daeth Deddf Cenedlaethau’r Dyfodol yn gyfraith?",
+         "Gosodwyd y Mesur gerbron y Cynulliad ar 7 Gorffennaf 2014 a’i gymeradwyo yng Nghyfnod 4 ar 17 Mawrth 2015. Cafodd Gydsyniad Brenhinol ar 29 Ebrill 2015, a daeth ei brif ddyletswyddau i rym ar 1 Ebrill 2016."),
+        ("What are the seven well-being goals?",
+         "A prosperous Wales; a resilient Wales; a healthier Wales; a more equal Wales; a Wales of cohesive communities; a Wales of vibrant culture and thriving Welsh language; and a globally responsible Wales.",
+         "Beth yw’r saith nod llesiant?",
+         "Cymru lewyrchus; Cymru gydnerth; Cymru iachach; Cymru sy’n fwy cyfartal; Cymru o gymunedau cydlynus; Cymru â diwylliant bywiog lle mae’r Gymraeg yn ffynnu; a Chymru sy’n gyfrifol ar lefel fyd-eang."),
+        ("What are the five ways of working?",
+         "Long term, prevention, integration, collaboration and involvement. Section 5 of the Act asks every public body to take account of them when it acts on the sustainable development principle.",
+         "Beth yw’r pum ffordd o weithio?",
+         "Hirdymor, atal, integreiddio, cydweithio a chynnwys. Mae adran 5 o’r Ddeddf yn gofyn i bob corff cyhoeddus eu hystyried wrth weithredu yn unol â’r egwyddor datblygu cynaliadwy."),
+        ("Who is the Future Generations Commissioner for Wales?",
+         "The Commissioner is appointed for seven years to act as a guardian of the ability of future generations to meet their needs. Sophie Howe was the first, appointed in February 2016; Derek Walker followed her in 2023.",
+         "Pwy yw Comisiynydd Cenedlaethau’r Dyfodol Cymru?",
+         "Penodir y Comisiynydd am saith mlynedd i weithredu fel gwarchodwr gallu cenedlaethau’r dyfodol i ddiwallu eu hanghenion. Sophie Howe oedd y cyntaf, a benodwyd ym mis Chwefror 2016; dilynodd Derek Walker hi yn 2023."),
+        ("How has the world looked to the Act?",
+         "The United Nations Secretary-General’s policy brief of March 2023 named Wales among the countries with laws and offices to safeguard the future, and on 22 September 2024 world leaders adopted a Declaration on Future Generations. The Welsh Government records that the Secretary-General cited Wales as an inspiration.",
+         "Sut y mae’r byd wedi edrych at y Ddeddf?",
+         "Enwodd papur polisi Ysgrifennydd Cyffredinol y Cenhedloedd Unedig ym mis Mawrth 2023 Gymru ymhlith y gwledydd sydd â chyfreithiau a swyddi i ddiogelu’r dyfodol, ac ar 22 Medi 2024 mabwysiadodd arweinwyr y byd Ddatganiad ar Genedlaethau’r Dyfodol. Mae Llywodraeth Cymru yn cofnodi i’r Ysgrifennydd Cyffredinol enwi Cymru’n ysbrydoliaeth."),
+    ],
+}

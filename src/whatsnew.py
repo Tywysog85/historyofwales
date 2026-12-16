@@ -9,6 +9,14 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-16", "New Long Read: The Future Generations Act 2015", "Erthygl Newydd: Deddf Cenedlaethau’r Dyfodol 2015",
+     "How Wales put the well-being of people not yet born into law: the Wales We Want conversation, the seven well-being goals, the Future Generations Commissioner and the Act’s place in the world.",
+     "Sut y rhoddodd Cymru les pobl sydd heb eu geni eto yn y gyfraith: sgwrs y Gymru a Garem, y saith nod llesiant, Comisiynydd Cenedlaethau’r Dyfodol a lle’r Ddeddf yn y byd.",
+     "story-future-generations-act-2015.html"),
+    ("2026-12-16", "The Welsh Language Act 1967 Has Grown", "Deddf yr Iaith Gymraeg 1967 Wedi Tyfu",
+     "The page on the Welsh Language Act 1967 has grown into a full story: Tynged yr Iaith, the sit-down at Trefechan bridge, the Hughes Parry committee, Cledwyn Hughes’s Bill and what it gave Cymraeg.",
+     "Mae’r dudalen ar Ddeddf yr Iaith Gymraeg 1967 wedi tyfu’n stori lawn: Tynged yr Iaith, yr eistedd i lawr ar bont Trefechan, pwyllgor Hughes Parry, Mesur Cledwyn Hughes a’r hyn a roddodd i’r Gymraeg.",
+     "event-welsh-language-act.html"),
     ("2026-12-16", "Aberconwy Abbey", "Abaty Aberconwy",
      "A new page on Aberconwy, the abbey of the princes of Gwynedd at the mouth of the Conwy, where Llywelyn the Great was buried in 1240, until Edward I moved its monks up the valley to Maenan in 1283 to build his castle and town on its ground.",
      "Tudalen newydd ar Aberconwy, abaty tywysogion Gwynedd wrth aber afon Conwy, lle claddwyd Llywelyn Fawr yn 1240, nes i Edward I symud ei fynaich i fyny’r dyffryn i Faenan yn 1283 er mwyn codi ei gastell a’i dref ar ei dir.",
