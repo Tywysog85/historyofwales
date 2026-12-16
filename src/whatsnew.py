@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-16", "Four more Welsh dams and reservoirs: the Bannau", "Pedwar argae a chronfa arall: y Bannau",
+     "Four new ten-minute pages in English and Cymraeg on the reservoirs of Bannau Brycheiniog: Pentwyn and Pontsticill in the Taf Fechan valley, built for Merthyr after the cholera years; the Neuadd reservoirs under Pen y Fan; Talybont, built for Newport; and the Usk Reservoir near Trecastle, built for Swansea and opened in 1955.",
+     "Pedair tudalen deg munud newydd yn Saesneg a Chymraeg ar gronfeydd Bannau Brycheiniog: Pentwyn a Phontsticill yng nghwm Taf Fechan, a godwyd i Ferthyr wedi blynyddoedd y colera; cronfeydd y Neuadd dan Ben y Fan; Talybont, a godwyd i Gasnewydd; a Chronfa Wysg ger Trecastell, a godwyd i Abertawe ac a agorwyd yn 1955.",
+     "place-taf-fechan.html"),
     ("2026-12-15", "New Page: Gerald Davies", "Tudalen Newydd: Gerald Davies",
      "The wing from Llansaint who won 46 caps and three Grand Slams for Wales, and scored three Test tries in the Lions’ first series win in New Zealand in 1971.",
      "Yr asgellwr o Lansaint a enillodd 46 o gapiau a thair Camp Lawn i Gymru, a sgorio tri chais prawf yng nghyfres fuddugol gyntaf y Llewod yn Seland Newydd yn 1971.",
@@ -3314,6 +3318,7 @@ GROUPS = {
     "person-dafydd-ab-ifan-ab-einion.html": ['people/john-trefor', 'people/gruffudd-ap-nicolas', 'people/dafydd-ab-ifan-ab-einion', 'people/dafydd-nanmor',
                                              'people/dafydd-llwyd-mathafarn', 'places/dyffryn-ardudwy-chambered-tomb', 'places/capel-garmon-chambered-tomb',
                                              'places/st-lythans-chambered-tomb', 'places/carreg-coetan-arthur-chambered-tomb'],
+    "2026-12-16|place-taf-fechan.html": ['places/taf-fechan', 'places/neuadd-reservoirs', 'places/talybont-reservoir', 'places/usk-reservoir'],
     "2026-12-15|place-cardiff-bay-barrage.html": ['places/cardiff-bay-barrage', 'places/llys-y-fran', 'places/llandegfedd', 'places/taf-fawr'],
     "2026-12-14|place-electric-mountain.html": ['places/trawsfynydd', 'places/ffestiniog-stwlan', 'places/electric-mountain', 'places/nant-y-moch'],
     "place-eigiau.html": ['places/eigiau', 'places/claerwen', 'places/clywedog', 'places/brenig'],
