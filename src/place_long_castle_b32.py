@@ -665,4 +665,11 @@ PLACES = [
      "Castell yr Arglwydd Rhys o 1177 ar graig uwchben Gwy, yn gwarchod Gwrtheyrnion a’r ffordd rhwng y gogledd a’r de."),
 ]
 
-PHOTOS = {}
+PHOTOS = {
+    "roch-castle": ("Roch Castle from the north - geograph.org.uk - 891290.jpg", "Roch Castle on its rock, seen from the north",
+                    "Castell y Garn ar ei graig, o’r gogledd", "Deborah Tilley, CC BY-SA 2.0"),
+    "st-clears-castle": ("St Clears Castle - geograph.org.uk - 7641647.jpg", "The castle mound at St Clears",
+                         "Twmpath y castell yn Sanclêr", "Eirian Evans, CC BY-SA 2.0"),
+    "rhayader-castle": ("Site of Rhayader Castle - geograph.org.uk - 3026491.jpg", "The site of the Lord Rhys’s castle above the Wye at Rhayader",
+                        "Safle castell yr Arglwydd Rhys uwchben Gwy yn Rhaeadr", "Jim Barton, CC BY-SA 2.0"),
+}

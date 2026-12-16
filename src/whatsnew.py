@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-16", "Three More Castles: Roch, St Clears and Rhayader", "Tri Chastell Arall: Castell y Garn, Sanclêr a Rhaeadr Gwy",
+     "Five-minute reads in English and Cymraeg: Roch Castle, the tall tower of the de la Roche family on its rock above St Brides Bay, which changed hands twice in 1644; St Clears, taken by the Lord Rhys in 1189 and won again by Llywelyn ab Iorwerth in 1215; and Rhayader, built by the Lord Rhys above the Wye in 1177.",
+     "Darlleniadau pum munud yn Saesneg a Chymraeg: Castell y Garn, tŵr uchel teulu de la Roche ar ei graig uwchben Bae Sain Ffraid, a newidiodd ddwylo ddwywaith yn 1644; Sanclêr, a gipiwyd gan yr Arglwydd Rhys yn 1189 ac a enillwyd eto gan Lywelyn ab Iorwerth yn 1215; a Rhaeadr Gwy, a godwyd gan yr Arglwydd Rhys uwchben Gwy yn 1177.",
+     "place-roch-castle.html"),
     ("2026-12-15", "New Page: Gerald Davies", "Tudalen Newydd: Gerald Davies",
      "The wing from Llansaint who won 46 caps and three Grand Slams for Wales, and scored three Test tries in the Lions’ first series win in New Zealand in 1971.",
      "Yr asgellwr o Lansaint a enillodd 46 o gapiau a thair Camp Lawn i Gymru, a sgorio tri chais prawf yng nghyfres fuddugol gyntaf y Llewod yn Seland Newydd yn 1971.",
@@ -3209,6 +3213,7 @@ NEWS.sort(key=lambda n: n[0], reverse=True)
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "place-roch-castle.html": ['places/roch-castle', 'places/st-clears-castle', 'places/rhayader-castle'],
     "story-gwenllian-morgan.html": ['long-reads/gwenllian-morgan', 'long-reads/evan-jones-tyn-y-pant', 'long-reads/brecon-priory-woollen-mill', 'long-reads/meredith-jones-mapmaker', 'long-reads/deiniol-williams', 'people/thomas-coke'],
     "story-welsh-art-of-war.html": ['long-reads/welsh-medieval-towns', 'long-reads/great-church-rebuilding', 'long-reads/chronicler-of-cwmhir', 'long-reads/welsh-art-of-war', 'long-reads/old-fields-of-north-wales'],
     "story-swansea-copper-1850.html": ['long-reads/tredegar-and-ebbw-1850', 'long-reads/swansea-copper-1850', 'long-reads/renaissance-houses-glamorgan-gwent'],
