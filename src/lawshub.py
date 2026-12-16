@@ -29,6 +29,9 @@ GROUPS = [  # (heading EN, heading CY, cards: (page, title EN, title CY, year, l
         ("story-tryweryn.html", "Tryweryn and the Liverpool Corporation Act", "Tryweryn a Deddf Corfforaeth Lerpwl", "1957",
          "The Act that drowned Capel Celyn, passed although Welsh members voted against it.",
          "Y Ddeddf a foddodd Gapel Celyn, a basiwyd er i aelodau Cymru bleidleisio yn ei herbyn."),
+        ("event-welsh-language-act.html", "The Welsh Language Act", "Deddf yr Iaith Gymraeg", "1967",
+         "The Act that gave Cymraeg equal validity in the courts and on official forms, after Tynged yr Iaith and Trefechan.",
+         "Y Ddeddf a roddodd ddilysrwydd cyfartal i’r Gymraeg yn y llysoedd ac ar ffurflenni swyddogol, wedi Tynged yr Iaith a Threfechan."),
         ("event-yes-to-devolution.html", "The Vote for Devolution", "Y Bleidlais dros Ddatganoli", "1997",
          "The referendum of 18 September 1997 that opened the way for the National Assembly.",
          "Refferendwm 18 Medi 1997 a agorodd y ffordd i’r Cynulliad Cenedlaethol."),
@@ -43,6 +46,9 @@ GROUPS = [  # (heading EN, heading CY, cards: (page, title EN, title CY, year, l
         ("story-long-road-to-the-senedd.html", "The Long Road to the Senedd", "Y Ffordd Hir i’r Senedd", "1880s–2020",
          "From Cymru Fydd to Senedd Cymru: the whole story of Wales winning back its own parliament.",
          "O Gymru Fydd i Senedd Cymru: hanes cyfan Cymru’n ennill ei senedd ei hun yn ôl."),
+        ("story-future-generations-act-2015.html", "The Future Generations Act", "Deddf Cenedlaethau’r Dyfodol", "2015",
+         "The Senedd law that binds public bodies in Wales to think of the people not yet born, with seven well-being goals.",
+         "Cyfraith y Senedd sy’n rhwymo cyrff cyhoeddus Cymru i feddwl am y bobl sydd heb eu geni eto, gyda saith nod llesiant."),
     ]),
 ]
 

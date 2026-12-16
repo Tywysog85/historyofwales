@@ -253,7 +253,7 @@ FAQ = {
     ],
     "story-mabinogi.html": [
         ("What is the Mabinogi?",
-         "Strictly, the Mabinogi is the Four Branches, each ending ‘and so ends this branch of the Mabinogi’. With seven other tales, among them Culhwch and Olwen and the Dream of Macsen, they make the eleven stories known as the Mabinogion, the finest stories of medieval Wales.",
+         "Strictly, the Mabinogi is the Four Branches, each ending ‘and so ends this branch of the Mabinogi’. With seven other stories, among them Culhwch and Olwen and the Dream of Macsen, they make the eleven stories known as the Mabinogion, the finest stories of medieval Wales.",
          "Beth yw’r Mabinogi?",
          "A siarad yn fanwl, y Mabinogi yw’r Pedair Cainc, pob un yn gorffen ‘ac felly y terfyna’r gainc hon o’r Mabinogi’. Gyda saith chwedl arall, yn eu plith Culhwch ac Olwen a Breuddwyd Macsen, maent yn ffurfio’r un chwedl ar ddeg a elwir y Mabinogion, chwedlau gorau Cymru’r Oesoedd Canol."),
         ("When was the Mabinogi written?",
@@ -333,7 +333,7 @@ FAQ = {
          "Pam mae Yma o Hyd yn sôn am Facsen?",
          "Mae cân Dafydd Iwan yn dechrau ‘Dwyt ti’m yn cofio Macsen’ ac yn cyfrif y blynyddoedd yn ôl i 383 OC, pan adawodd Magnus Maximus Brydain i ennill yr ymerodraeth a gadael cenedl gyfan ar ei ôl. Un ganrif ar bymtheg yn ddiweddarach, medd y gân, rydym yma o hyd."),
         ("Who was Elen of Caernarfon?",
-         "In the Welsh tale Breuddwyd Macsen Wledig, the emperor dreams of a maiden, and his messengers find her at Aber Seint in Arfon, Caernarfon. She is Elen, daughter of Eudaf. Macsen comes to Britain and marries her, and her brothers Cynan and Gadeon take Rome for him.",
+         "In the Welsh story Breuddwyd Macsen Wledig, the emperor dreams of a maiden, and his messengers find her at Aber Seint in Arfon, Caernarfon. She is Elen, daughter of Eudaf. Macsen comes to Britain and marries her, and her brothers Cynan and Gadeon take Rome for him.",
          "Pwy oedd Elen o Gaernarfon?",
          "Yn chwedl Breuddwyd Macsen Wledig, mae’r ymerawdwr yn breuddwydio am forwyn, ac mae ei negeswyr yn ei chael yn Aber Seint yn Arfon, Caernarfon. Elen ferch Eudaf yw hi. Daw Macsen i Brydain a’i phriodi, a’i brodyr Cynan a Gadeon sy’n cipio Rhufain iddo."),
         ("How is Macsen linked to Brittany?",
