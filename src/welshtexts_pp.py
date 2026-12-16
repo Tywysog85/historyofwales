@@ -72,3 +72,46 @@ for _f in sorted(glob.glob(os.path.join(_DIR, "pp_*.py"))):
                       links=[(f"person-{p['poet']}.html", p["poetName"], p["poetName"])] + p.get("links", []))
     REFS[f"text-{_id}"] = dict(dwb=[p["poet"]] + p.get("dwb", []), items=p.get("refs", []))
     (ITEMS if p.get("era", "glyndwr") in ("glyndwr", "tudor") else LATER).append((p["en"], p["cy"], f"text-{_id}"))
+
+
+# Check for the three Guto’r Glyn pages (audit of 16 Dec 2026): six whole poems each, Welsh and English line for line,
+# no stray line breaks, a permission note, and none of the old "short quotes only" wording left over.
+_GG_PAGES = {"guto-r-glyn-soldiers-raglan": ["001", "003", "019", "021", "024", "029"],
+             "guto-r-glyn-valle-crucis": ["110", "112", "116", "117", "118", "119"],
+             "guto-r-glyn-oswestry-powys": ["102", "096", "086", "094", "078", "044"]}
+_GG_OLD = ["at most four lines", "no whole poems", "poems=[]", "only short quotations", "only a few lines",
+           "quoted in part here", "whole poems will be added", "dyfyniadau byrion yn unig", "pedair llinell"]
+
+
+def _check_guto():
+    bad = []
+    for _id, nums in _GG_PAGES.items():
+        p = POEMS.get(_id)
+        if not p:
+            bad.append(f"{_id}: missing"); continue
+        got = [q["url"][-3:] for q in p["poems"]]
+        if got != nums:
+            bad.append(f"{_id}: poems {got}, expected {nums}")
+        for q in p["poems"]:
+            w, e = q["welsh"], q["english"]
+            if [x == "" for x in w] != [x == "" for x in e]:
+                bad.append(f"{_id} {q['url'][-3:]}: Welsh and English lines or verse breaks differ")
+            if any("\n" in x for x in w + e):
+                bad.append(f"{_id} {q['url'][-3:]}: a line holds a line break")
+            if "gutorglyn.net/gutorglyn/poem/?poem-selection=" not in q["url"]:
+                bad.append(f"{_id}: poem link is not the edition's poem page")
+        for n in range(1, len(nums) + 1):
+            for g in ("guideEn", "guideCy"):
+                if sum(x == f"!!POEM{n}" for x in p[g]) != 1:
+                    bad.append(f"{_id}: !!POEM{n} not once in {g}")
+        text = open(os.path.join(_DIR, f"pp_{_id}.py"), encoding="utf-8").read()
+        if "GG-2026-12-10" not in text:
+            bad.append(f"{_id}: permission note (GG-2026-12-10) missing")
+        for o in _GG_OLD:
+            if o in text:
+                bad.append(f"{_id}: old wording '{o}' left")
+    if bad:
+        raise SystemExit("Guto’r Glyn pages check failed:\n  " + "\n  ".join(bad))
+
+
+_check_guto()
