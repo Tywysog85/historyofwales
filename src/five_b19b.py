@@ -328,7 +328,7 @@ ADD["person:briog"] = dict(
         "garedig iawn, ac ar ôl ympryd o saith niwrnod bedyddiodd y sant ef. O Gernyw hwyliodd Briog ymlaen i Lydaw a glanio ym Mhorth "
         "Ach, yn Finistère.[[cite:f19b-lbs1-brioc]]",
         "## Y ffynnon ar lan y Gouet",
-        "Daeth ei daith olaf i ben ar y Gouet, lle gwersyllodd Briog wrth ffynnon gyda phedwar ar bymtheg a thrigain o’i fynaich. Daeth "
+        "Daeth ei daith olaf i ben ar y Gouet, lle gwersyllodd Briog wrth ffynnon gyda phedwar a phedwar ugain o’i fynaich. Daeth "
         "Rhiwal, arglwydd y Brythoniaid a oedd wedi ymsefydlu ar y glannau hynny, i weld pwy oedd y dieithriaid, a chafodd yn Briog un o’i "
         "deulu ei hun. ‘Dyma fy nghefnder Briocius,’ medd y Fuchedd ar ei wefusau, ‘y gorau o arweinwyr dros y môr.’ Rhoes Rhiwal iddo’r "
         "tir a elwid y Champ de Rouvre, maes y derw, ac ar ei wely angau gadawodd iddo ei holl diroedd yn Lishillon.[[cite:f19b-lbs1-brioc]]",

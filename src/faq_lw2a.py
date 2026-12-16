@@ -9,7 +9,7 @@ FAQ = {
         ("When did the Future Generations Act become law?",
          "The Bill was laid before the Assembly on 7 July 2014 and approved at Stage 4 on 17 March 2015. It received Royal Assent on 29 April 2015, and its main duties came into force on 1 April 2016.",
          "Pryd y daeth Deddf Cenedlaethau’r Dyfodol yn gyfraith?",
-         "Gosodwyd y Mesur gerbron y Cynulliad ar 7 Gorffennaf 2014 a’i gymeradwyo yng Nghyfnod 4 ar 17 Mawrth 2015. Cafodd Gydsyniad Brenhinol ar 29 Ebrill 2015, a daeth ei brif ddyletswyddau i rym ar 1 Ebrill 2016."),
+         "Gosodwyd y Bil gerbron y Cynulliad ar 7 Gorffennaf 2014 a’i gymeradwyo yng Nghyfnod 4 ar 17 Mawrth 2015. Cafodd Gydsyniad Brenhinol ar 29 Ebrill 2015, a daeth ei brif ddyletswyddau i rym ar 1 Ebrill 2016."),
         ("What are the seven well-being goals?",
          "A prosperous Wales; a resilient Wales; a healthier Wales; a more equal Wales; a Wales of cohesive communities; a Wales of vibrant culture and thriving Welsh language; and a globally responsible Wales.",
          "Beth yw’r saith nod llesiant?",

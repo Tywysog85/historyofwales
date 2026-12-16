@@ -132,7 +132,7 @@ CITES["jc-ind-burns"] = src("The Independent, 2014", "The Independent, 2014", "D
 
 CITES["pw-cos-wiki"] = wp("Dennis Coslett", "Dennis_Coslett",
     "David Frost referred to Coslett as ‘Dai Dayan’ because of his resemblance to Moshe Dayan, the Israeli general who also wore a patch over his left eye; Coslett claimed that the police officers given the task of watching the FWA ‘loved it’, with a degree of prestige in the work; his poems cover a wide range of subjects; the guard of honour led the funeral cortege to a cemetery on the outskirts of Llanelli.",
-    "Galwodd David Frost Coslett yn ‘Dai Dayan’ am ei fod yn debyg i Moshe Dayan, y cadfridog o Israel a wisgai yntau glwt dros ei lygad chwith; honnai Coslett fod yr heddlu a gafodd y gwaith o wylio’r Fyddin ‘wrth eu bodd’, gyda rhywfaint o fri yn y gwaith; mae ei gerddi’n ymdrin ag ystod eang o bynciau; arweiniodd y osgordd yr orymdaith i fynwent ar gyrion Llanelli.")
+    "Galwodd David Frost Coslett yn ‘Dai Dayan’ am ei fod yn debyg i Moshe Dayan, y cadfridog o Israel a wisgai yntau glwt dros ei lygad chwith; honnai Coslett fod yr heddlu a gafodd y gwaith o wylio’r Fyddin ‘wrth eu bodd’, gyda rhywfaint o fri yn y gwaith; mae ei gerddi’n ymdrin ag ystod eang o bynciau; arweiniodd yr osgordd yr orymdaith i fynwent ar gyrion Llanelli.")
 
 GROW["dennis-coslett"] = dict(en=[
     "## Soldier, sailor, miner",

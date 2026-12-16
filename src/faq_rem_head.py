@@ -21,7 +21,7 @@ FAQ = {
         ("How did the Physicians treat madness?",
          "The Red Book gave daisy, field southernwood and sage in wine for fifteen days; the later book gave betony boiled in strong ale. For brain fever, which it said was caused by water under the fontanelle, it gave a linseed gruel with anise and ginger for nine days, and the patient slept in a dark room.",
          "Sut y triniai’r Meddygon wallgofrwydd?",
-         "Rhoddai’r Llyfr Coch lygad y dydd, y brytwn a’r saets mewn gwin am bymtheg niwrnod; rhoddai’r llyfr diweddarach gribau Sanffraid wedi’u berwi mewn cwrw cryf. Rhag mwyth yr ymennydd, a achosid meddai gan ddŵr yn y iad, rhoddid gwysgon had llin ag anis a sinsir am naw diwrnod, a’r claf yn cysgu mewn ystafell dywyll."),
+         "Rhoddai’r Llyfr Coch lygad y dydd, y brytwn a’r saets mewn gwin am bymtheg niwrnod; rhoddai’r llyfr diweddarach gribau Sanffraid wedi’u berwi mewn cwrw cryf. Rhag mwyth yr ymennydd, a achosid meddai gan ddŵr yn yr iad, rhoddid gwysgon had llin ag anis a sinsir am naw diwrnod, a’r claf yn cysgu mewn ystafell dywyll."),
         ("What was the cure at Ffynnon Degla?",
          "People with the falling sickness washed their hands and feet in Tegla’s well at Llandegla, walked round it three times saying the Lord’s Prayer, offered four pence and a cock or a hen, and slept under the altar of the church with the church Bible under their heads. Edward Lhuyd recorded a smith cured this way in 1699; the last known to make the round was Evan Edwards, about 1813.",
          "Beth oedd y gwellhad yn Ffynnon Degla?",

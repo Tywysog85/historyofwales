@@ -83,8 +83,8 @@ ADD["person:billy-hughes"] = dict(
         "through three Labor governments.[[cite:f18b-portrait-hughes]] It was the schooling of the man who would lead his "
         "country through the war.",
         "## Two Cymry in the War Cabinet",
-        "In 1916 Billy went to Britain as part of the war cabinet, and there he and David Lloyd George, the two prime "
-        "ministers, spoke Cymraeg together.[[cite:f18b-nation-hughes]] That is the plain record behind the stories of "
+        "In 1916 Billy went to Britain to discuss the war. There he spoke Cymraeg with David Lloyd George, who became "
+        "Prime Minister of Britain that December.[[cite:f18b-nation-hughes]] That is the plain record behind the stories of "
         "their Morse messages: two men brought up in north Wales, sitting at the table where the war was run, and "
         "speaking their own language.",
         "He was in England again, for the Imperial War Cabinet, when the armistice was signed in November 1918, and he "
@@ -95,7 +95,7 @@ ADD["person:billy-hughes"] = dict(
         "On 27 August 1921 he made his last visit to the house of his boyhood, Bryn Rosa on Abbey Road. On the same "
         "journey he unveiled the statue of Lloyd George that still stands on the Maes at Caernarfon, one "
         "Cymraeg-speaking prime minister honouring the other in the heart of Gwynedd.[[cite:f18b-nation-hughes]]",
-        "Billy died at his home on 28 October 1952, a few days after his ninetieth birthday, and he was given a state "
+        "Billy died at his home on 28 October 1952, just over a month after his ninetieth birthday, and he was given a state "
         "funeral at St Andrew’s Cathedral in Sydney.[[cite:f18b-portrait-hughes]] Australia did not let him go easily. "
         "After his death a chair was set out for him at the Commonwealth Bank, with his hat upon it, until 1974, and a "
         "plaque now marks the custom; in 1972 his face was put on an Australian postage stamp.[[cite:f18b-nation-hughes]]",
@@ -123,8 +123,8 @@ ADD["person:billy-hughes"] = dict(
         "ddaliodd drwy dair llywodraeth Lafur.[[cite:f18b-portrait-hughes]] Dyna addysg y dyn a fyddai’n arwain ei wlad "
         "drwy’r rhyfel.",
         "## Dau Gymro yn y Cabinet Rhyfel",
-        "Yn 1916 aeth Billy i Brydain yn rhan o’r cabinet rhyfel, ac yno siaradai ef a David Lloyd George, y ddau brif "
-        "weinidog, Gymraeg â’i gilydd.[[cite:f18b-nation-hughes]] Dyna’r cofnod plaen y tu ôl i’r straeon am eu "
+        "Yn 1916 aeth Billy i Brydain i drafod y rhyfel. Yno siaradodd Gymraeg â David Lloyd George, a ddaeth yn Brif "
+        "Weinidog Prydain ym mis Rhagfyr y flwyddyn honno.[[cite:f18b-nation-hughes]] Dyna’r cofnod plaen y tu ôl i’r straeon am eu "
         "negeseuon Morse: dau ddyn a fagwyd yng ngogledd Cymru, yn eistedd wrth y bwrdd lle’r oedd y rhyfel yn cael ei "
         "redeg, ac yn siarad eu hiaith eu hunain.",
         "Roedd yn Lloegr eto, gyda Chabinet Rhyfel yr Ymerodraeth, pan arwyddwyd y cadoediad ym mis Tachwedd 1918, a "
@@ -135,7 +135,7 @@ ADD["person:billy-hughes"] = dict(
         "Ar 27 Awst 1921 ymwelodd am y tro olaf â thŷ ei fachgendod, Bryn Rosa ar Abbey Road. Ar yr un daith "
         "dadorchuddiodd gerflun Lloyd George sy’n dal i sefyll ar y Maes yng Nghaernarfon, un prif weinidog Cymraeg ei "
         "iaith yn anrhydeddu’r llall yng nghanol Gwynedd.[[cite:f18b-nation-hughes]]",
-        "Bu Billy farw yn ei gartref ar 28 Hydref 1952, ychydig ddyddiau wedi ei ben-blwydd yn naw deg, a chafodd angladd "
+        "Bu Billy farw yn ei gartref ar 28 Hydref 1952, ychydig dros fis wedi ei ben-blwydd yn naw deg, a chafodd angladd "
         "gwladol yn Eglwys Gadeiriol Sant Andreas yn Sydney.[[cite:f18b-portrait-hughes]] Ni ollyngodd Awstralia ef yn "
         "hawdd. Wedi ei farw gosodwyd cadair iddo yn y Commonwealth Bank, a’i het arni, hyd 1974, ac mae plac bellach yn "
         "nodi’r arfer; yn 1972 rhoddwyd ei wyneb ar stamp post yn Awstralia.[[cite:f18b-nation-hughes]]",
@@ -1510,7 +1510,7 @@ _c("f18b-cadw-aberdaron", ("Cadw", "Cadw"),
     "ganoniaid seciwlar yn 1252; diflannodd ei statws colegol tua 1500, ac adeg y Diwygiad roedd yr eglwys yn atebol i "
     "Abaty Enlli; wedi dirywiad hir codwyd eglwys newydd yn y tir yn 1841; achubwyd yr hen un am fod rhan o’r ystlys "
     "ddeheuol yn ysgol er 1835; cynigiwyd ei hadfer erbyn 1848 ar gynlluniau Henry Kennedy ond fe’i cwblhawyd yn 1868 yn "
-    "unig, gyda mwy gan John Williams o Fangor yn 1906; dwy ystlys gyfartal, y ogleddol yn gorff gwreiddiol, o’r "
+    "unig, gyda mwy gan John Williams o Fangor yn 1906; dwy ystlys gyfartal, yr ogleddol yn gorff gwreiddiol, o’r "
     "ddeuddegfed ganrif efallai, gyda chlochdy; drws gorllewinol cain o dair urdd siamffrog, y dywedir ei fod o’r "
     "ddeuddegfed ganrif, wedi’i newid yn y bymthegfed efallai; yr ystlys ddeheuol o tua 1500 gyda ffenestr ddwyreiniol "
     "fawr o bum golau; arcêd gain o tua 1500, pum bwa pedwar-canolbwynt ar bileri wythochrog; bedyddfaen wythochrog plaen "
@@ -1589,7 +1589,7 @@ ADD["person:hywyn"] = dict(
         "cael ei gwasanaethu gan ganoniaid; collodd ei statws colegol tua 1500, ac adeg y Diwygiad roedd dan Abaty Enlli "
         "dros y swnt.[[cite:f18b-cadw-aberdaron]] Roedd Lewis yn ei hadnabod fel eglwys a fu unwaith yn golegol, gyda "
         "hawl nawdd.[[cite:g23-lewis-aberdaron]]",
-        "Mae’r adeilad yn adrodd yr un hanes mewn carreg. Mae ganddo ddwy ystlys gyfartal ochr yn ochr, y ogleddol yn "
+        "Mae’r adeilad yn adrodd yr un hanes mewn carreg. Mae ganddo ddwy ystlys gyfartal ochr yn ochr, yr ogleddol yn "
         "gorff gwreiddiol, o’r ddeuddegfed ganrif efallai, gyda drws gorllewinol cain o dair urdd. Codwyd yr ystlys "
         "ddeheuol tua 1500, gyda ffenestr ddwyreiniol fawr o bum golau ac arcêd gain o bum bwa ar bileri "
         "wythochrog.[[cite:f18b-cadw-aberdaron]]",

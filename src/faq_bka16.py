@@ -21,9 +21,9 @@ FAQ = {
          "Pryd y gwerthwyd y ddwy faenor Gymreig?",
          "Gwerthodd y Goron Bencelli Gymreig ym 1817 i Charles Claude Clifton am £425, a phrynodd Thynne Howe Gwynne hi ganddo yng nghytundeb 1824. Gwerthodd y Gelli Gymreig i Henry, Is-iarll Hereford, am £2,100, a thalwyd yr arian ar 4 Mawrth 1828."),
         ("How did a court of 1788 decide a case in 1899?",
-         "On 21 April 1788 the Court Leet of Welsh Pencelli, held under the Great Oak at Talybont, walked and wrote down the bounds of its commons, Tor Glas among them. When the lord claimed Tor Glas as his own in the 1890s, that record and John Cheese’s survey of 1816 helped the commoners of Llanfrynach win both trials at Swansea.",
+         "The Court Leet of Welsh Pencelli met under the Great Oak at Talybont on 21 April 1788. After walking the bounds of its commons, Tor Glas among them, the jurors presented them on 13 June. When the lord claimed Tor Glas as his own in the 1890s, the commoners of Llanfrynach won both trials at Swansea. The record of 1788 came to light after the first trial in 1898, and with John Cheese’s survey of 1816 it helped them win the second in 1899.",
          "Sut y penderfynodd llys ym 1788 achos ym 1899?",
-         "Ar 21 Ebrill 1788 cerddodd ac ysgrifennodd Llys Lît Pencelli Gymreig, a gynhaliwyd dan y Dderwen Fawr yn Nhal-y-bont, derfynau ei gomins, Tor Glas yn eu plith. Pan hawliodd yr arglwydd Dor Glas yn eiddo iddo’i hun yn y 1890au, helpodd y cofnod hwnnw ac arolwg John Cheese ym 1816 gominwyr Llanfrynach i ennill y ddau achos yn Abertawe."),
+         "Cyfarfu Llys Lît Pencelli Gymreig dan y Dderwen Fawr yn Nhal-y-bont ar 21 Ebrill 1788. Wedi cerdded terfynau ei gomins, Tor Glas yn eu plith, cyflwynodd y rheithwyr eu cofnod ohonynt ar 13 Mehefin. Pan hawliodd yr arglwydd Dor Glas yn eiddo iddo’i hun yn y 1890au, enillodd cominwyr Llanfrynach y ddau achos yn Abertawe. Daeth cofnod 1788 i’r golwg ar ôl yr achos cyntaf ym 1898, a chydag arolwg John Cheese ym 1816 fe’u helpodd i ennill yr ail ym 1899."),
     ],
     "story-breconshire-commons-enclosure.html": [
         ("What was enclosure?",
@@ -43,8 +43,8 @@ FAQ = {
          "Beth yw arosfa?",
          "Y rhan o gomin lle cedwid defaid un fferm, yn hysbys i’r bugeiliaid ond heb ei nodi gan ffens na charreg. Disgrifiodd dyfarniad cymrodeddwr yn y 1890au hi yn Llanfrynach: gallai newid ei siâp a’i lle, gallai dwy fferm rannu un, nid oedd yn berthnasol i wartheg a merlod, ac nid oedd yn newid hawl comin pob rhydd-ddeiliad."),
         ("How much common land is there in Wales today?",
-         "Some 675 square miles, or 8.5 per cent of the land of Wales, according to the Welsh Government. The commons were first registered under the Commons Registration Act of 1965.",
+         "Some 675 square miles, or 8.5 per cent of the land of Wales, according to the Welsh Government. Registers of common land were first set up under the Commons Registration Act of 1965.",
          "Faint o dir comin sydd yng Nghymru heddiw?",
-         "Rhyw 675 milltir sgwâr, neu 8.5 y cant o dir Cymru, yn ôl Llywodraeth Cymru. Cofrestrwyd y comins gyntaf dan Ddeddf Cofrestru Tir Comin 1965."),
+         "Rhyw 675 milltir sgwâr, neu 8.5 y cant o dir Cymru, yn ôl Llywodraeth Cymru. Sefydlwyd cofrestrau o dir comin gyntaf dan Ddeddf Cofrestru Tir Comin 1965."),
     ],
 }

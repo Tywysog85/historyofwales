@@ -688,7 +688,7 @@ LONG["peredur"] = dict(
         "## Naw Gwiddon Caerloyw",
         "Ar ei deithiau roedd Peredur wedi dysgu arfau a marchogaeth gan Naw Gwiddon Caerloyw. Pan gafodd wybod o’r diwedd mai hwy a laddodd ei gefnder ac a gloffodd ei ewythr, anfonodd ef a Gwalchmai at Arthur i ddod yn eu herbyn. Gwaeddodd un o’r gwiddonod mai hwn oedd Peredur, a ddysgodd farchogaeth gyda hwy ac y tyngedwyd hwy i’w lladd ganddo, a syrthiodd Arthur a’i deulu ar widdonod Caerloyw a’u lladd bob un.[[cite:g65-peredur3,g65-wcd-peredur]]",
         "## Peredur o’r Gogledd",
-        "Efrawg, enw tad Peredur, yw enw Cymraeg Caerefrog, Efrog, ac mae’r enw’n clymu’r arwr wrth y wlad honno. Mae’r annalau Cymreig yn cofio Peredur o’r Gogledd hefyd, mab Eliffer Gosgorddfawr, Eliffer y Osgordd Fawr, a ymladdodd gyda’i frawd Gwrgi yn Arfderydd yn 573. Cedwir chwedl Peredur yn Llyfr Gwyn Rhydderch a Llyfr Coch Hergest, ac mae trioedd Cymraeg diweddar yn gwneud Peredur fab Efrawg yn un o dri marchog llys Arthur a enillodd y Greal.[[cite:g65-wcd-peredur,g65-wcd-eliffer,sa-ac]]",
+        "Efrawg, enw tad Peredur, yw enw Cymraeg Caerefrog, Efrog, ac mae’r enw’n clymu’r arwr wrth y wlad honno. Mae’r annalau Cymreig yn cofio Peredur o’r Gogledd hefyd, mab Eliffer Gosgorddfawr, Eliffer yr Osgordd Fawr, a ymladdodd gyda’i frawd Gwrgi yn Arfderydd yn 573. Cedwir chwedl Peredur yn Llyfr Gwyn Rhydderch a Llyfr Coch Hergest, ac mae trioedd Cymraeg diweddar yn gwneud Peredur fab Efrawg yn un o dri marchog llys Arthur a enillodd y Greal.[[cite:g65-wcd-peredur,g65-wcd-eliffer,sa-ac]]",
     ],
     refs=[MABINOGION, BROMWICH_ARTHUR, GANTZ],
 )

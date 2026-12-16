@@ -4,10 +4,10 @@ Aberllefenni, in English and Cymraeg, from the pages' own text."""
 
 FAQ = {
     "story-gilwern-llanelly-hill.html": [
-        ("What were the first chapels in Llanelly parish?",
-         "Siloam, the Independent chapel at Clydach (1829), Bethlehem, the Baptist chapel at Maesygwartha near Gilwern (1830), and Beersheba, the Baptist chapel at Darenfelen on Llanelly Hill (1836). Before them, preachers from Llanwenarth and Llangattock held meetings in houses, inns and the open air.",
-         "Beth oedd y capeli cyntaf ym mhlwyf Llanelli?",
-         "Siloam, capel yr Annibynwyr yng Nghlydach (1829), Bethlehem, capel y Bedyddwyr ym Maesygwartha ger Gilwern (1830), a Beersheba, capel y Bedyddwyr yn Naren-felen ar Fryn Llanelli (1836). Cyn hynny cynhaliai pregethwyr o Lanwenarth a Llangatwg gyfarfodydd mewn tai, tafarnau ac yn yr awyr agored."),
+        ("When Did Siloam, Bethlehem and Beersheba Open?",
+         "Siloam, the Independent chapel at Clydach (1829), Bethlehem, the Baptist chapel at Maesygwartha near Gilwern (1830), and Beersheba, the Baptist chapel at Darenfelen on Llanelly Hill (1836). Horeb (1821) and Ebenezer (1828) came before them, and earlier still preachers from Llanwenarth and Llangattock held meetings in houses, inns and the open air.",
+         "Pryd yr agorwyd Siloam, Bethlehem a Beersheba?",
+         "Siloam, capel yr Annibynwyr yng Nghlydach (1829), Bethlehem, capel y Bedyddwyr ym Maesygwartha ger Gilwern (1830), a Beersheba, capel y Bedyddwyr yn Naren-felen ar Fryn Llanelli (1836). Daeth Horeb (1821) ac Ebenezer (1828) o’u blaen, a chyn hynny eto cynhaliai pregethwyr o Lanwenarth a Llangatwg gyfarfodydd mewn tai, tafarnau ac yn yr awyr agored."),
         ("How strong was chapel-going in the parish in 1851?",
          "On Census Sunday 1851 the parish had twenty-four places of worship and made 10,135 attendances, more than its 9,632 people, an attendance rate of 105, higher than any district of Breconshire. The Baptists led with 3,574 attendances.",
          "Pa mor gryf oedd mynd i’r capel yn y plwyf yn 1851?",

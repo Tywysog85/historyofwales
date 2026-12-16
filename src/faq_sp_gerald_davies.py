@@ -20,8 +20,8 @@ FAQ = {
          "Pam nad aeth ar daith y Llewod i Dde Affrica yn 1974?",
          "Roedd yn erbyn apartheid, ac roedd newydd ddechrau dysgu mewn ysgol ac yn teimlo bod arno’i amser iddi. Dychwelodd i Dde Affrica yn 2009, wedi i apartheid ddod i ben, yn rheolwr y Llewod."),
         ("What did Gerald Davies do after rugby?",
-         "He wrote about rugby for The Times and wrote his own autobiography. He chaired the Wales Youth Agency and was made a CBE in 2002, sat on the board of the Welsh Rugby Union from 2005 to 2014, managed the 2009 Lions, chaired the Lions board and the PRO14, entered the World Rugby Hall of Fame in 2015, and was President of the Welsh Rugby Union from 2019 until after the 2023 Rugby World Cup.",
+         "He wrote about rugby for The Times and wrote his own autobiography. He chaired the Wales Youth Agency and was made a CBE in 2002, sat on the board of the Welsh Rugby Union from 2005 to 2014, managed the 2009 Lions, chaired the Lions board and the PRO12, entered the World Rugby Hall of Fame in 2015, and was President of the Welsh Rugby Union from 2019 until after the 2023 Rugby World Cup.",
          "Beth wnaeth Gerald Davies wedi rygbi?",
-         "Ysgrifennodd am rygbi i’r Times ac ysgrifennodd ei hunangofiant ei hun. Cadeiriodd Asiantaeth Ieuenctid Cymru a’i wneud yn CBE yn 2002, eisteddodd ar fwrdd Undeb Rygbi Cymru o 2005 hyd 2014, rheolodd Lewod 2009, cadeiriodd fwrdd y Llewod a’r PRO14, aeth i Oriel Anfarwolion World Rugby yn 2015, a bu’n Llywydd Undeb Rygbi Cymru o 2019 hyd wedi Cwpan Rygbi’r Byd 2023."),
+         "Ysgrifennodd am rygbi i’r Times ac ysgrifennodd ei hunangofiant ei hun. Cadeiriodd Asiantaeth Ieuenctid Cymru a’i wneud yn CBE yn 2002, eisteddodd ar fwrdd Undeb Rygbi Cymru o 2005 hyd 2014, rheolodd Lewod 2009, cadeiriodd fwrdd y Llewod a’r PRO12, aeth i Oriel Anfarwolion World Rugby yn 2015, a bu’n Llywydd Undeb Rygbi Cymru o 2019 hyd wedi Cwpan Rygbi’r Byd 2023."),
     ],
 }

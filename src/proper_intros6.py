@@ -98,7 +98,7 @@ CITES["i6-dwb-rees"] = dict(
     short=("Dictionary of Welsh Biography", "Y Bywgraffiadur Cymreig"),
     t="REES, WILLIAM (1808–1873), printer and publisher", by=("Selwyn Jones, " + _DWB[0], "Selwyn Jones, " + _DWB[1]),
     note=("Born 8 July 1808 at Tonn near Llandovery; with his uncle D. R. Rees he set up a press at Llandovery in 1829, which became one of the most celebrated in Wales and probably the best of all for craftsmanship; it printed Lady Charlotte Guest’s Mabinogion in 1848–9 and the publications of the Welsh MSS. Society, among them Llyfr Llandaf, the Iolo MSS., the Lives of the Cambro-British Saints, Meddygon Myddfai and Barddas.",
-          "Ganwyd 8 Gorffennaf 1808 yn y Tonn ger Llanymddyfri; gyda’i ewythr D. R. Rees sefydlodd wasg yn Llanymddyfri yn 1829, a ddaeth yn un o’r enwocaf yng Nghymru ac yn ôl pob tebyg y orau oll am ei chrefft; argraffodd Fabinogion yr Arglwyddes Charlotte Guest yn 1848–9 a chyhoeddiadau Cymdeithas Llawysgrifau Cymreig, yn eu plith Llyfr Llandaf, Iolo MSS., Lives of the Cambro-British Saints, Meddygon Myddfai a Barddas."),
+          "Ganwyd 8 Gorffennaf 1808 yn y Tonn ger Llanymddyfri; gyda’i ewythr D. R. Rees sefydlodd wasg yn Llanymddyfri yn 1829, a ddaeth yn un o’r enwocaf yng Nghymru ac yn ôl pob tebyg yr orau oll am ei chrefft; argraffodd Fabinogion yr Arglwyddes Charlotte Guest yn 1848–9 a chyhoeddiadau Cymdeithas Llawysgrifau Cymreig, yn eu plith Llyfr Llandaf, Iolo MSS., Lives of the Cambro-British Saints, Meddygon Myddfai a Barddas."),
     url="https://biography.wales/article/s-REES-WIL-1808", lang="en")
 CITES["i6-dwb-morganowen"] = dict(
     short=("Dictionary of Welsh Biography", "Y Bywgraffiadur Cymreig"),

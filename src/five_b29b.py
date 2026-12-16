@@ -463,7 +463,7 @@ ADD["person:eliffer-gosgorddfawr"] = dict(
         "Ef oedd tad Sant Deiniol o Fangor, a geilw’r Llyfr Du ef yn Ddunawd Deinwyn, Dunod y dannedd gwynion. Cofnoda Annales Cambriae dan 595 farw’r brenin Dunod, a geilw un copi ef yn fab Pabo, fel y tybiai Bartrum i ŵr Arfderydd fyw i oedran teg." + "[[cite:f29b-wcd-dunod]]",
         "## Eda Glinfawr",
         "Roedd y gŵr yr oedd Gwrgi a Pheredur i ymladd ag ef yng Nghaer Greu, Eda Glinfawr, ym marn Bartrum, yn Ongl o Northumbria yn ôl pob tebyg, a flodeuai tua blwyddyn eu marw, 580. Ceir yr un enw, Eata Glinmaur, yn Hanes y Brythoniaid fel enw tad Eadbert, brenin Northumbria." + "[[cite:f29b-wcd-eda]]",
-        "Felly syrthiodd meibion Eliffer y Osgordd Fawr, a enillodd yn Arfderydd yn erbyn eu tylwyth eu hunain, yn y diwedd yn wynebu Saeson y Gogledd, a chadwodd Cymru eu henwau yn ei Thrioedd, ei Hannales a’i rhamant Peredur." + "[[cite:f29b-wcd-eda,g65-wcd-eliffer]]",
+        "Felly syrthiodd meibion Eliffer yr Osgordd Fawr, a enillodd yn Arfderydd yn erbyn eu tylwyth eu hunain, yn y diwedd yn wynebu Saeson y Gogledd, a chadwodd Cymru eu henwau yn ei Thrioedd, ei Hannales a’i rhamant Peredur." + "[[cite:f29b-wcd-eda,g65-wcd-eliffer]]",
     ],
 )
 P, B, T = "[[cite:f29b-lewis-pennant]]", "[[cite:f29b-cadw-bere]]", "[[cite:f29b-dwb-tcharles]]"

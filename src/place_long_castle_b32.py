@@ -221,6 +221,16 @@ _s("cb32-cadw-stclears", "Cadw", "Cadw", "St Clears Mound and Bailey Castle: sch
    "canoloesol yng nghymuned Sanclêr, Sir Gaerfyrddin. Yn yr un rhestr mae ‘Claustral Buildings, St Clears Priory’, rhif "
    "CM290, priordy canoloesol yn yr un gymuned.",
    _SAM + "2773")
+_s("cb32-cadw-stclears-priory", "Cadw: St Clears Priory (CM290)", "Cadw: Priordy Sanclêr (CM290)", "Claustral Buildings, St Clears Priory: scheduled monument CM290", *_CADW,
+   "Cadw’s record of scheduled monuments lists ‘Claustral Buildings, St Clears Priory’, number CM290, designated on "
+   "12 September 1997: the remains of the claustral buildings of the Cluniac priory at St Clears, founded between 1147 "
+   "and 1184, showing as a rectangular platform in a small paddock south of the former priory church, now the parish "
+   "church; one of only two Cluniac cells founded in Wales.",
+   "Mae cofnod Cadw o henebion cofrestredig yn rhestru ‘Claustral Buildings, St Clears Priory’, rhif CM290, a "
+   "gofrestrwyd ar 12 Medi 1997: olion adeiladau clwystr priordy Clunaidd Sanclêr, a sefydlwyd rhwng 1147 a 1184, sy’n "
+   "dangos fel llwyfan petryal mewn padog fach i’r de o gyn-eglwys y priordy, sydd bellach yn eglwys y plwyf; un o ddim "
+   "ond dwy gell Glunaidd a sefydlwyd yng Nghymru.",
+   _SAM + "3658")
 _s("cb32-lewis-stclears", "Lewis, Topographical Dictionary", "Lewis, Topographical Dictionary",
    "A Topographical Dictionary of Wales: Clear’s, St. (St. Clare’s)", *_LEWIS,
    "A parish in the Higher division of the hundred of Derllŷs, 9 miles west by south of Carmarthen on the road to "
@@ -512,8 +522,8 @@ LONG["st-clears-castle"] = _page([
      "## Y Normaniaid yn Sanclêr"),
     ("The castle was raised soon after the Normans came into this part of Wales.[[cite:cb32-lewis-stclears]] One of its early holders was William fitz Hay, a son of the famous Nest.[[cite:cb32-lloyd-stclears]]",
      "Codwyd y castell yn fuan wedi i’r Normaniaid ddod i’r rhan hon o Gymru.[[cite:cb32-lewis-stclears]] Un o’i ddeiliaid cynnar oedd William fitz Hay, mab i Nest enwog.[[cite:cb32-lloyd-stclears]]"),
-    ("Beside the castle the Normans set a small priory of the Cluniac order. It was a cell of the abbey of Saint Martin des Champs in Paris, and Lewis wrote that it was made for a prior and two monks.[[cite:cb32-lewis-stclears]] J. E. Lloyd found that in 1279 it had only two monks.[[cite:cb32-lloyd-stclears]] It was closed with the other foreign priories under Henry V, and Henry VI gave its lands to All Souls College, Oxford.[[cite:cb32-lewis-stclears]] Cadw protects the remains of its cloister buildings as a scheduled monument.[[cite:cb32-cadw-stclears]]",
-     "Wrth ymyl y castell gosododd y Normaniaid briordy bach o urdd Cluny. Cell i abaty Saint Martin des Champs ym Mharis ydoedd, ac ysgrifennodd Lewis iddo gael ei wneud i brior a dau fynach.[[cite:cb32-lewis-stclears]] Canfu J. E. Lloyd mai dau fynach yn unig oedd ynddo yn 1279.[[cite:cb32-lloyd-stclears]] Fe’i caewyd gyda’r priordai estron eraill dan Harri V, a rhoddodd Harri VI ei diroedd i Goleg All Souls, Rhydychen.[[cite:cb32-lewis-stclears]] Mae Cadw yn gwarchod olion adeiladau ei glwystr yn heneb gofrestredig.[[cite:cb32-cadw-stclears]]"),
+    ("Beside the castle the Normans set a small priory of the Cluniac order. It was a cell of the abbey of Saint Martin des Champs in Paris, and Lewis wrote that it was made for a prior and two monks.[[cite:cb32-lewis-stclears]] J. E. Lloyd found that in 1279 it had only two monks.[[cite:cb32-lloyd-stclears]] It was closed with the other foreign priories under Henry V, and Henry VI gave its lands to All Souls College, Oxford.[[cite:cb32-lewis-stclears]] Cadw protects the remains of its cloister buildings as a scheduled monument.[[cite:cb32-cadw-stclears-priory]]",
+     "Wrth ymyl y castell gosododd y Normaniaid briordy bach o urdd Cluny. Cell i abaty Saint Martin des Champs ym Mharis ydoedd, ac ysgrifennodd Lewis iddo gael ei wneud i brior a dau fynach.[[cite:cb32-lewis-stclears]] Canfu J. E. Lloyd mai dau fynach yn unig oedd ynddo yn 1279.[[cite:cb32-lloyd-stclears]] Fe’i caewyd gyda’r priordai estron eraill dan Harri V, a rhoddodd Harri VI ei diroedd i Goleg All Souls, Rhydychen.[[cite:cb32-lewis-stclears]] Mae Cadw yn gwarchod olion adeiladau ei glwystr yn heneb gofrestredig.[[cite:cb32-cadw-stclears-priory]]"),
     ("## Gerald of Wales Passes By, 1188",
      "## Gerallt Gymro’n Mynd Heibio, 1188"),
     ("In 1188 Archbishop Baldwin rode through Wales to raise men for the crusade, with Gerald of Wales beside him. On the road from Carmarthen to Whitland they heard that a young Welshman had been murdered as he hurried to meet them. The archbishop turned aside, had the body covered with his almoner’s cloak, and prayed for the young man’s soul.[[cite:cb32-gir-stclears]]",

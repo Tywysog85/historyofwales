@@ -1015,12 +1015,12 @@ CITES["g09-monwales-llantarnam"] = dict(
           "Hywel ab Iorwerth, lord of Caerleon. Its community supported Owain Glyndŵr’s rising, and in 1405 its abbot John ap "
           "Hywel was killed in an attack on Usk Castle. It was closed on 27 August 1536 in the first wave of suppressions. An "
           "early nineteenth-century house now stands on the site, with a barn thought to be of the early thirteenth century; "
-          "the Sisters of St Joseph of Annecy live there.",
+          "the Sisters of St Joseph of Annecy lived there from 1946 until they moved out in October 2023.",
           "Sefydlwyd Llantarnam, a elwid Caerllion i ddechrau, yn ferch Sistersaidd i Ystrad Fflur, ar 22 Gorffennaf 1179 gan "
           "Hywel ab Iorwerth, arglwydd Caerllion. Cefnogodd ei chymuned wrthryfel Owain Glyndŵr, ac yn 1405 lladdwyd ei habad "
           "John ap Hywel mewn ymosodiad ar Gastell Brynbuga. Fe’i caewyd ar 27 Awst 1536 yn y don gyntaf o ddiddymiadau. Mae "
           "tŷ o ddechrau’r bedwaredd ganrif ar bymtheg ar y safle bellach, gydag ysgubor y credir ei bod o ddechrau’r drydedd "
-          "ganrif ar ddeg; Chwiorydd Sant Joseff o Annecy sy’n byw yno."),
+          "ganrif ar ddeg; bu Chwiorydd Sant Joseff o Annecy yn byw yno o 1946 nes iddynt symud allan ym mis Hydref 2023."),
     url="https://monasticwales.org/site/29", lang="en")
 
 # ---------- second pass: Monmouth, Abergavenny and Chepstow ----------

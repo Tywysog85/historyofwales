@@ -140,7 +140,7 @@ LONG["eliffer-gosgorddfawr"] = dict(
         "|| Ei feibion | Gwrgi a Pheredur",
         "|| Cedwir yn | Yr Annales Cambriae a’r Trioedd",
         "## Y llu mawr",
-        "Mae Bonedd Gwŷr y Gogledd yn gwneud Eliffer yn fab i Arthwys fab Mar fab Ceneu fab Coel, o’r un llinach â Cheidio, tad Gwenddolau. Yn yr achau hynaf, a gedwir yn llawysgrif Harley, ef yw Eleuther ‘cascord maur’, y osgordd fawr, fab Gwrwst Ledlwm fab Ceneu fab Coel Hen. Eleuther yw’r hen ffurf ar yr enw a ddaeth yn Eliffer, ac mae un testun Lladin yn ei alw’n Elidir.[[cite:ho-bonedd,g65-wcd-eliffer,g65-wcd-gwgon]]",
+        "Mae Bonedd Gwŷr y Gogledd yn gwneud Eliffer yn fab i Arthwys fab Mar fab Ceneu fab Coel, o’r un llinach â Cheidio, tad Gwenddolau. Yn yr achau hynaf, a gedwir yn llawysgrif Harley, ef yw Eleuther ‘cascord maur’, yr osgordd fawr, fab Gwrwst Ledlwm fab Ceneu fab Coel Hen. Eleuther yw’r hen ffurf ar yr enw a ddaeth yn Eliffer, ac mae un testun Lladin yn ei alw’n Elidir.[[cite:ho-bonedd,g65-wcd-eliffer,g65-wcd-gwgon]]",
         "## Priodas â Rheged",
         "Mae’r achau a’r Trioedd yn cofio gwraig Eliffer fel Efrddyl ferch Cynfarch, fel ei bod yn chwaer i Urien Rheged a meibion Eliffer yn neiaint i Urien. Dywed Triawd Tri Gwyn Dorllwyth Ynys Prydain iddi esgor ar dri phlentyn ar yr un enedigaeth: Gwrgi, Peredur, a merch, a elwir Arddun mewn un copi a Cheindrech Pen Asgell mewn un arall.[[cite:g65-wcd-eliffer,g65-wcd-urien]]",
         "## Arfderydd",
