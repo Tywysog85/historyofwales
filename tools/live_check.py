@@ -78,11 +78,14 @@ def today_pictures():
             raw = urllib.request.urlopen(urllib.request.Request(LIVE + pg, headers={"User-Agent": "history-of-wales-live-check"}), timeout=30).read().decode("utf-8", "replace")
         except Exception as e:
             bad.append((pg, "missing", f"page: {str(e)[:80]}")); continue
+        # pages carry <base href="/">, so a relative address starts from the site root, not the page
+        bm = re.search(r'<base href="([^"]*)"', raw)
+        base = urllib.parse.urljoin(LIVE + pg, bm.group(1)) if bm else LIVE + pg
+        # compare where the download links lead, not how they are written ("share/x.jpg" and "/share/x.jpg" are the same file)
+        dls = {urllib.parse.urljoin(base, html.unescape(h)) for h in re.findall(r'href="([^"]+)" download=', raw)}
         for img in re.findall(r'<figure class="today-fig"><img src="([^"]+)"', raw):
-            dl = re.search(r'href="' + re.escape(img) + r'" download=', raw)
-            # pages carry <base href="/">, so a relative picture address starts from the site root, not the page
-            bm = re.search(r'<base href="([^"]*)"', raw)
-            url = urllib.parse.urljoin(urllib.parse.urljoin(LIVE + pg, bm.group(1)) if bm else LIVE + pg, html.unescape(img))
+            url = urllib.parse.urljoin(base, html.unescape(img))
+            dl = url in dls
             try:
                 with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "history-of-wales-live-check"}), timeout=30) as r:
                     ct, body = r.headers.get("Content-Type", ""), r.read()
