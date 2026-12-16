@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **New Commons pictures without the PC (16 Dec 2026):** list the files in `tools/photos_wanted.txt` and run `PHOTO_PAUSE=2 python3 tools/fetch_photos.py` before any build: it works from the cloud even when the Commons API gives 429. A 330 px result is a rate-limit copy: drop it from `photo_files.json`, delete its two webp files, wait 20 s, fetch again.
 - **Guto’r Glyn pages check (16 Dec 2026):** `src/welshtexts_pp.py` `_check_guto()` stops the build if the three Guto pages lose a whole poem, a Welsh/English line pair, the permission note (GG-2026-12-10) or bring back the old "short quotes only" wording. `_poem(..., full=False, author=...)` for poems only quoted (20, 126 by Gutun Owain).
 - **Every currency into pounds** (16 Dec 2026): `src/pounds_rule.py` now catches written currencies, codes and symbols (EN and CY) unless in brackets right after a £ figure; rates: Bank of England CSV (`_iadb-fromshowcolumns.asp?csv.x=yes&SeriesCodes=XUDLNKS…`, XUALERS for euros), FRED `fredgraph.csv?id=AEXCAUS` for Canadian dollars, Maddison `mpd2020.xlsx` from rug.nl.
 Added 15 Dec (full text archive lines 3601–3625):
