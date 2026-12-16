@@ -18,7 +18,7 @@ Ifan's one list of everything still to do or add to the site (remade 1 December 
 - Welsh remedies section (Ifan approved 14 Dec): hub + 22 pages, 3 a night at 1 AM, Tue 15 to Tue 22 Dec; done: oxymel, wounds, bites and burns (15 Dec), eyes, ears and teeth, head and sleep (16 Dec) (brief `/mnt/project-files/remedies/brief.md`, remedies thread).
 - The 11 newest university pages need In Brief and FAQ (all 33 live 9 Dec).
 - Searched pages: 15 a night from 16 Dec (Ifan, 15 Dec; queue `/mnt/project-files/searched-pages/queue.md`).
-- Home page description ("over 7,000 pages...", indexing requested 15 Dec): compare home clicks with the old one in the 21 and 28 Dec Monday search reports.
+- Home page description ("over 8,000 pages..." from 16 Dec; "over 7,000" indexing requested 15 Dec): compare home clicks with the old one in the 21 and 28 Dec Monday search reports.
 - Mondays: Cysill and the weekly search improvements. The 15th of each month: can the old-address forwarding come out?
 
 ## Library English, in detail (Ifan 26 Nov)
