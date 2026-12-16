@@ -447,14 +447,14 @@ def redirects(names):
     # /en/t/photos-x.webp, /en/logo-64.png; 15 Dec 2026). Pages now write them from the top (root_paths()), and these
     # send the addresses crawlers already noted to the real picture. /en/:section/photos/* is in src/static/_redirects.
     for lang in ("en", "cy"):
-        for folder in ("gallery", "t"):
-            rules += [f"/{lang}/{folder}/* /{folder}/:splat 301", f"/{lang}/:section/{folder}/* /{folder}/:splat 301"]
+        for folder in ("gallery", "t"):   # /en/gallery/* and /en/t/* (no section): a Cloudflare Redirect Rule since 16 Dec 2026, below
+            rules.append(f"/{lang}/:section/{folder}/* /{folder}/:splat 301")
         rules.append(f"/{lang}/photos/* /photos/:splat 301")
         rules += [f"/{lang}/{f} /{f} 301" for f in ROOT_PICTURES]
-    # A section folder asked for without /en/ in front (/events/death-at-cilmeri, 12 Dec 2026). Only the busiest
-    # sections: Cloudflare allows 100 rules with * or :name in all (build.py stops past that).
-    for pre in ("event", "person", "place", "town", "story"):
-        rules.append(f"/{SECTIONS[pre][0]}/* /en/{SECTIONS[pre][0]}/:splat 301")
+    # A section folder asked for without /en/ in front (/events/death-at-cilmeri, 12 Dec 2026) and /en|cy/gallery/*,
+    # /en|cy/t/* are two Cloudflare Redirect Rules in the dashboard since 16 Dec 2026 ("Sections without en",
+    # "Pictures without language"; /mnt/project-files/redirects/cloudflare-steps.md), freeing 9 of the 100 * rules.
+    # They work on historyofwales.cymru only, not on pages.dev or a local wrangler test.
     # The princes' courts in 3D moved from /en/courts/ and /cy/llysoedd/ to /en/3d/ and /cy/3d/ (Ifan, 24 Nov 2026)
     if "courts.html" in names:
         rules += ["/en/courts /en/3d/ 301", "/en/courts/ /en/3d/ 301", "/en/courts/* /en/3d/:splat 301",

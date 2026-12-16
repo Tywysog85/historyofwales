@@ -937,7 +937,7 @@ LONG["town-conwy"] = dict(rich=True, en=[
     "## Plas Mawr",
     "Robert Wynn, the third son of a local landowner, served Tudor diplomats at the royal courts of Europe, and with his fortune he built Plas Mawr in stages between 1576 and 1585. It is the finest surviving Elizabethan town house in Britain, and his initials R.W. run all through its painted plasterwork.[[cite:g23-cadw-plasmawr-visit,g23-cadw-plasmawr]]",
     "## Visiting",
-    "The castle and walls are a World Heritage Site. Aberconwy House, built in the 1300s, is the only medieval merchant’s house left in the town, the smallest house in Britain stands on the quay, and Telford’s bridge and the railway from Chester to Holyhead cross the river below the castle.[[cite:mc-castles-unesco,g23-visitwales-conwy,lp-conwy-coflein]] Cadw lists the walls, built in 1283–6 under James of St George, at Grade I as the most complete medieval town wall in Wales.[[cite:g23-cadw-conwywalls]]",
+    "The castle and walls are a World Heritage Site. Aberconwy House, built in 1417–20, is the only medieval merchant’s house left in the town, the smallest house in Britain stands on the quay, and Telford’s bridge and the railway from Chester to Holyhead cross the river below the castle.[[cite:mc-castles-unesco,g23-visitwales-conwy,lp-conwy-coflein,d12s-coflein-aberconwy]] Cadw lists the walls, built in 1283–6 under James of St George, at Grade I as the most complete medieval town wall in Wales.[[cite:g23-cadw-conwywalls]]",
 ], cy=[
     "Saif Conwy o fewn ei chylch di-dor o furiau, 0.8 milltir o amgylch, wrth aber afon Conwy. Cyn i’r castell ddod, yma roedd Abaty Aberconwy, lle claddwyd Llywelyn Fawr.[[cite:g23-cadw-conwy-visit,g05-monwales-aberconwy]] Caer Gyffin oedd hen enw’r lle.[[cite:g23-lewis-conwy,g23-morgan-placenames]]",
     "|| Enw | O’r afon: cyn a wy, ‘prif afon’[[cite:g23-lewis-conwy,g23-morgan-placenames]]",
@@ -950,7 +950,7 @@ LONG["town-conwy"] = dict(rich=True, en=[
     "## Plas Mawr",
     "Bu Robert Wynn, trydydd mab tirfeddiannwr lleol, yng ngwasanaeth diplomyddion y Tuduriaid yn llysoedd brenhinol Ewrop, a chyda’i gyfoeth cododd Blas Mawr fesul cam rhwng 1576 ac 1585. Dyma’r tŷ tref Elisabethaidd gorau sydd wedi goroesi ym Mhrydain, ac mae ei lythrennau R.W. ar hyd ei waith plastr lliwgar.[[cite:g23-cadw-plasmawr-visit,g23-cadw-plasmawr]]",
     "## Ymweld",
-    "Mae’r castell a’r muriau yn Safle Treftadaeth y Byd. Tŷ Aberconwy, a godwyd yn y 1300au, yw’r unig dŷ masnachwr canoloesol sydd ar ôl yn y dref, mae’r tŷ lleiaf ym Mhrydain ar y cei, ac mae pont Telford a rheilffordd Caer i Gaergybi yn croesi’r afon islaw’r castell.[[cite:mc-castles-unesco,g23-visitwales-conwy,lp-conwy-coflein]] Mae Cadw yn rhestru’r muriau, a godwyd yn 1283–6 dan James o St George, yn Radd I fel y mur tref canoloesol mwyaf cyflawn yng Nghymru.[[cite:g23-cadw-conwywalls]]",
+    "Mae’r castell a’r muriau yn Safle Treftadaeth y Byd. Tŷ Aberconwy, a godwyd yn 1417–20, yw’r unig dŷ masnachwr canoloesol sydd ar ôl yn y dref, mae’r tŷ lleiaf ym Mhrydain ar y cei, ac mae pont Telford a rheilffordd Caer i Gaergybi yn croesi’r afon islaw’r castell.[[cite:mc-castles-unesco,g23-visitwales-conwy,lp-conwy-coflein,d12s-coflein-aberconwy]] Mae Cadw yn rhestru’r muriau, a godwyd yn 1283–6 dan James o St George, yn Radd I fel y mur tref canoloesol mwyaf cyflawn yng Nghymru.[[cite:g23-cadw-conwywalls]]",
 ])
 
 LONG["town-llandudno"] = dict(rich=True, en=[
