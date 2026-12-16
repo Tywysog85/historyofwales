@@ -114,7 +114,7 @@ LONG["vyrnwy"] = dict(
         "## The tower in the lake",
         "On the shore stands the straining tower, where the water begins its journey. It was designed by Deacon, is said to be modelled on the castle of Chillon on Lake Geneva, and stands 52 m high, about 35 m of it normally above the water. The aqueduct to Liverpool, about 68 miles long, first carried water to the city in 1892, and it was the first of the long-distance water supplies of Victorian Britain.[[cite:g06-cadw-lb-vyrnwytower,g06-cadw-lb-vyrnwydam]]",
         "## Llyn Efyrnwy today",
-        "Today the lake and its woods are one of the great nature reserves of Wales. The RSPB looks after some 5,000 hectares of the estate, with wood warblers, dippers, peregrines and black grouse, and one of the largest areas of blanket bog in the land.[[cite:g06-rspb-vyrnwy]] In very dry summers, as in 2022, the water falls far enough to show the walls of the old village again for a while.[[cite:dv-shropstar-vyrnwy]]",
+        "Today the lake and its woods are one of the great nature reserves of Wales. The RSPB looks after some 19 square miles of the estate, with wood warblers, dippers, peregrines and black grouse, and one of the largest areas of blanket bog in the land.[[cite:g06-rspb-vyrnwy]] In very dry summers, as in 2022, the water falls far enough to show the walls of the old village again for a while.[[cite:dv-shropstar-vyrnwy]]",
         "The loss of Llanwddyn, and of other Welsh-speaking valleys drowned for English cities after it, became part of the story of the Welsh national movement.[[cite:g06-pcw-reservoirs]] That story, from Llanwddyn to Cwm Elan and Capel Celyn, is told in my long read Water and the drowned valleys.",
     ],
     cy=[
@@ -136,7 +136,7 @@ LONG["vyrnwy"] = dict(
         "## Y tŵr yn y llyn",
         "Ar y lan saif y tŵr hidlo, lle mae’r dŵr yn cychwyn ar ei daith. Fe’i cynlluniwyd gan Deacon, dywedir iddo gael ei fodelu ar gastell Chillon ar Lyn Genefa, ac mae’n 52 m o uchder, gyda thua 35 m ohono uwchben y dŵr fel arfer. Cludodd y draphont i Lerpwl, tua 68 milltir o hyd, ddŵr i’r ddinas gyntaf yn 1892, a hi oedd y gyntaf o gyflenwadau dŵr pell Prydain Oes Victoria.[[cite:g06-cadw-lb-vyrnwytower,g06-cadw-lb-vyrnwydam]]",
         "## Llyn Efyrnwy heddiw",
-        "Heddiw mae’r llyn a’i goedwigoedd yn un o warchodfeydd natur mawr Cymru. Mae’r RSPB yn gofalu am ryw 5,000 hectar o’r ystâd, gyda thelor y coed, bronwen y dŵr, yr hebog tramor a’r rugiar ddu, ac un o’r ardaloedd mwyaf o orgors yn y wlad.[[cite:g06-rspb-vyrnwy]] Mewn hafau sych iawn, fel yn 2022, mae’r dŵr yn gostwng ddigon i ddangos muriau’r hen bentref eto am ychydig.[[cite:dv-shropstar-vyrnwy]]",
+        "Heddiw mae’r llyn a’i goedwigoedd yn un o warchodfeydd natur mawr Cymru. Mae’r RSPB yn gofalu am ryw 19 milltir sgwâr o’r ystâd, gyda thelor y coed, bronwen y dŵr, yr hebog tramor a’r rugiar ddu, ac un o’r ardaloedd mwyaf o orgors yn y wlad.[[cite:g06-rspb-vyrnwy]] Mewn hafau sych iawn, fel yn 2022, mae’r dŵr yn gostwng ddigon i ddangos muriau’r hen bentref eto am ychydig.[[cite:dv-shropstar-vyrnwy]]",
         "Daeth colli Llanwddyn, a’r cymoedd Cymraeg eraill a foddwyd i ddinasoedd Lloegr ar ei ôl, yn rhan o hanes y mudiad cenedlaethol Cymreig.[[cite:g06-pcw-reservoirs]] Adroddir yr hanes hwnnw, o Lanwddyn i Gwm Elan a Chapel Celyn, yn fy stori hir Dŵr a’r cymoedd a foddwyd.",
     ],
     refs=[

@@ -193,7 +193,7 @@ P_EN = [
     "-> story-laws-in-wales-acts.html | Law and union: the Laws in Wales Acts of 1535 and 1542",
     "## Reading More",
     "Brut y Tywysogion, the chronicle of the princes, tells the story year by year from the Welsh side, and the edition of John Williams ab Ithel (1860), with its English, is free to read online. J. E. Lloyd’s A History of Wales from the Earliest Times to the Edwardian Conquest (1911), volume II, tells Llywelyn’s life in full and is free to read too. The great modern life is J. Beverley Smith’s Llywelyn ap Gruffudd, Prince of Wales (1998). Ivor Bowen’s The Statutes of Wales (1908) prints the Statute of Rhuddlan in English. The elegy of Gruffudd ab yr Ynad Coch is in the Red Book of Hergest.",
-    "Llywelyn’s greatness is in that first story the Brut tells of him. When his people came to him in tears, saying they would rather die for their liberty than live in bondage, he did not count the cost. He rode for them, he won their land back, and he kept nothing for himself but honour. That is why the Cymry still gather at Cilmeri every December, and why, more than seven hundred years on, we still call him Ein Llyw Olaf.",
+    "Llywelyn’s greatness is in that first story the Brut tells of him. When his people came to him in tears, saying they would rather die for their liberty than live in bondage, he did not count the cost. He rode for them, he won their land back, and he kept nothing for himself but honour. That is why the Cymry still gather at Cilmeri every December, and why, more than seven hundred years on, Wales still calls him Ein Llyw Olaf.",
 ]
 
 P_CY = [
@@ -282,7 +282,7 @@ P_CY = [
     "-> story-laws-in-wales-acts.html | Cyfraith ac uno: Deddfau Cyfreithiau yng Nghymru 1535 a 1542",
     "## Darllen Rhagor",
     "Mae Brut y Tywysogion, cronicl y tywysogion, yn adrodd yr hanes flwyddyn wrth flwyddyn o ochr Cymru, ac mae argraffiad John Williams ab Ithel (1860), gyda’i Saesneg, i’w ddarllen am ddim ar-lein. Mae A History of Wales from the Earliest Times to the Edwardian Conquest J. E. Lloyd (1911), cyfrol II, yn adrodd bywyd Llywelyn yn llawn ac mae hithau am ddim hefyd. Y cofiant modern mawr yw Llywelyn ap Gruffudd, Tywysog Cymru J. Beverley Smith (1986; Saesneg 1998). Mae The Statutes of Wales Ivor Bowen (1908) yn argraffu Statud Rhuddlan yn Saesneg. Mae marwnad Gruffudd ab yr Ynad Coch yn Llyfr Coch Hergest.",
-    "Mae mawredd Llywelyn yn y stori gyntaf honno y mae’r Brut yn ei hadrodd amdano. Pan ddaeth ei bobl ato yn eu dagrau, gan ddweud y byddai’n well ganddynt farw dros eu rhyddid na byw mewn caethiwed, ni chyfrifodd y gost. Marchogodd drostynt, enillodd eu tir yn ôl, ac ni chadwodd ddim iddo’i hun ond anrhydedd. Dyna pam y mae’r Cymry’n dal i ymgasglu yng Nghilmeri bob mis Rhagfyr, a pham, fwy na saith gan mlynedd yn ddiweddarach, yr ydym yn dal i’w alw’n Ein Llyw Olaf.",
+    "Mae mawredd Llywelyn yn y stori gyntaf honno y mae’r Brut yn ei hadrodd amdano. Pan ddaeth ei bobl ato yn eu dagrau, gan ddweud y byddai’n well ganddynt farw dros eu rhyddid na byw mewn caethiwed, ni chyfrifodd y gost. Marchogodd drostynt, enillodd eu tir yn ôl, ac ni chadwodd ddim iddo’i hun ond anrhydedd. Dyna pam y mae’r Cymry’n dal i ymgasglu yng Nghilmeri bob mis Rhagfyr, a pham, fwy na saith gan mlynedd yn ddiweddarach, y mae Cymru’n dal i’w alw’n Ein Llyw Olaf.",
 ]
 
 STORY = dict(id="llywelyn-and-the-conquest", era="medieval", art="book", mins=18, figs={},
