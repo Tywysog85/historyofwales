@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-16", "Four more Welsh dams and reservoirs: the Bannau", "Pedwar argae a chronfa arall: y Bannau",
+     "Four new ten-minute pages in English and Cymraeg on the reservoirs of Bannau Brycheiniog: Pentwyn and Pontsticill in the Taf Fechan valley, built for Merthyr after the cholera years; the Neuadd reservoirs under Pen y Fan; Talybont, built for Newport; and the Usk Reservoir near Trecastle, built for Swansea and opened in 1955.",
+     "Pedair tudalen deg munud newydd yn Saesneg a Chymraeg ar gronfeydd Bannau Brycheiniog: Pentwyn a Phontsticill yng nghwm Taf Fechan, a godwyd i Ferthyr wedi blynyddoedd y colera; cronfeydd y Neuadd dan Ben y Fan; Talybont, a godwyd i Gasnewydd; a Chronfa Wysg ger Trecastell, a godwyd i Abertawe ac a agorwyd yn 1955.",
+     "place-taf-fechan.html"),
     ("2026-12-16", "Three More Castles: Roch, St Clears and Rhayader", "Tri Chastell Arall: Castell y Garn, Sanclêr a Rhaeadr Gwy",
      "Five-minute reads in English and Cymraeg: Roch Castle, the tall tower of the de la Roche family on its rock above St Brides Bay, which changed hands twice in 1644; St Clears, taken by the Lord Rhys in 1189 and won again by Llywelyn ab Iorwerth in 1215; and Rhayader, built by the Lord Rhys above the Wye in 1177.",
      "Darlleniadau pum munud yn Saesneg a Chymraeg: Castell y Garn, tŵr uchel teulu de la Roche ar ei graig uwchben Bae Sain Ffraid, a newidiodd ddwylo ddwywaith yn 1644; Sanclêr, a gipiwyd gan yr Arglwydd Rhys yn 1189 ac a enillwyd eto gan Lywelyn ab Iorwerth yn 1215; a Rhaeadr Gwy, a godwyd gan yr Arglwydd Rhys uwchben Gwy yn 1177.",
@@ -3332,6 +3336,7 @@ GROUPS = {
     "person-dafydd-ab-ifan-ab-einion.html": ['people/john-trefor', 'people/gruffudd-ap-nicolas', 'people/dafydd-ab-ifan-ab-einion', 'people/dafydd-nanmor',
                                              'people/dafydd-llwyd-mathafarn', 'places/dyffryn-ardudwy-chambered-tomb', 'places/capel-garmon-chambered-tomb',
                                              'places/st-lythans-chambered-tomb', 'places/carreg-coetan-arthur-chambered-tomb'],
+    "2026-12-16|place-taf-fechan.html": ['places/taf-fechan', 'places/neuadd-reservoirs', 'places/talybont-reservoir', 'places/usk-reservoir'],
     "2026-12-15|place-cardiff-bay-barrage.html": ['places/cardiff-bay-barrage', 'places/llys-y-fran', 'places/llandegfedd', 'places/taf-fawr'],
     "2026-12-14|place-electric-mountain.html": ['places/trawsfynydd', 'places/ffestiniog-stwlan', 'places/electric-mountain', 'places/nant-y-moch'],
     "place-eigiau.html": ['places/eigiau', 'places/claerwen', 'places/clywedog', 'places/brenig'],
