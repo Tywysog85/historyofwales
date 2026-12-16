@@ -1,0 +1,30 @@
+"""Questions People Ask for the long read Eyes and Sight: The Eye Cures of the Physicians of Myddfai (16 December 2026), from the page's own text."""
+
+FAQ = {
+    "story-remedies-eyes.html": [
+        ("What did the Physicians of Myddfai use for the eyes?",
+         "Most of all celandine (melynllys), fennel and red fennel, eyebright, ground ivy and betony, often with honey, white of egg or woman’s milk. They made eye-waters of copper ore quenched in wine, of red sage boiled in smith’s water, and of herbs distilled in white wine, and put them in drop by drop from a feather or a quill.",
+         "Beth a ddefnyddiai Meddygon Myddfai at y llygaid?",
+         "Yn bennaf y melynllys, y ffenigl a’r ffenigl cochion, yr effros, eiddew’r ddaear a’r betoni, yn aml gyda mêl, gwyn wy neu laeth bron gwraig. Gwnaent ddyfroedd llygaid o fwn pres wedi’i ddiffodd mewn gwin, o’r geidwad goch wedi’i berwi mewn dŵr gof, ac o lysiau wedi’u distyllu mewn gwin gwyn, a’u rhoi fesul diferyn ag asgell neu gwilsyn."),
+        ("What were the seven enemies of the eye?",
+         "The Red Book of Hergest lists them: weeping, watching, feasting, drunkenness, impurity, a dry film and smoke. The Welsh begins ‘Seith gelyn llygat yssyd’, there are seven enemies of the eye.",
+         "Beth oedd saith gelyn y llygad?",
+         "Mae Llyfr Coch Hergest yn eu rhestru: ‘wylaw, a gwylaw, a gwylamec, a meddawt, a godineb, a sychbilen, a mwc’, sef wylo, gwylio, gwledda, meddwdod, anlladrwydd, y sychbilen a mwg."),
+        ("What was the web or film on the eye?",
+         "It was the growth over the sight that John Pughe’s English calls an opacity, a speck, a pterygium, a web or a membrane. The Welsh mostly calls it magl, or sychbilen, the dry film. The cures included celandine juice with honey from a feather, galls tempered with wine, and an ointment of twelve plants put in ‘as much as a grain of wheat’.",
+         "Beth oedd y magl ar y llygad?",
+         "Y tyfiant dros y golwg a alwodd Saesneg John Pughe yn ‘opacity’, ‘speck’, ‘pterygium’, ‘web’ neu ‘membrane’. Magl yw’r gair Cymraeg gan amlaf, neu sychbilen. Ymhlith y meddyginiaethau roedd sudd y melynllys a mêl ag asgell, bustl wedi’i dymheru â gwin, ac eli o ddeuddeg llysieuyn, ‘gymaint a gronyn o wenith’ ar y llygad."),
+        ("Did the Physicians of Myddfai claim to cure blindness?",
+         "Their books give cures for lost sight. The Red Book’s eye salve of fennel root, celandine, honey, an eel’s blood and a cock’s gall ‘has restored sight to those who had quite lost it’, and the later book adds celandine seed gathered in the morning dew and a honey-like liquid pressed from twelve grains of wheat with a red-hot iron.",
+         "A honnai Meddygon Myddfai eu bod yn gwella dallineb?",
+         "Mae eu llyfrau’n rhoi meddyginiaethau at olwg a gollwyd. Yn ôl y Llyfr Coch adferodd ei eli llygaid o wraidd y ffenigl, y celidonia, mêl, gwaed llysywen a bustl ceiliog olwg i rai a’i collasai’n llwyr, ac mae’r llyfr diweddarach yn ychwanegu had y melynllys drwy wlith y bore, a hylif fel mêl a wesgid o ddeuddeg gronyn o wenith â haearn poeth."),
+        ("Which Welsh holy well was known for the eyes?",
+         "Marie Trevelyan (1909) records Marcross Well in the Vale of Glamorgan, near St Donat’s, whose waters were ‘of medicinal efficacy, and especially in cases of eye affections’; people left pins and tied rags on the bushes around it. She also writes that on All Souls’ Day old women washed their eyes in the parish holy well to keep their sight strong.",
+         "Pa ffynnon sanctaidd yng Nghymru oedd yn enwog at y llygaid?",
+         "Mae Marie Trevelyan (1909) yn cofnodi Ffynnon Marcroes ym Mro Morgannwg, ger Sain Dunwyd, a’i dŵr yn llesol yn enwedig at glefydau’r llygaid; gadawai pobl binnau a chlymu carpiau ar y llwyni o’i chwmpas. Mae hi hefyd yn ysgrifennu bod hen wragedd ar Ddydd y Meirw yn golchi eu llygaid yn ffynnon sanctaidd y plwyf i gadw eu golwg yn gryf."),
+        ("How was a stye treated in Wales?",
+         "The Myddfai book used a plaster of egg yolk, wheaten meal and a little sulphate of copper laid on the eye at night for three days. In later country life a wedding ring was rubbed across the stye nine times (Trevelyan), and Elias Owen records a charm of passing a knitting needle over it while counting from one to nine and back in one breath.",
+         "Sut y trinnid llefelyn yng Nghymru?",
+         "Rhoddai llyfr Myddfai blastr o felyn wy, blawd gwenith ac ychydig o goprys glas ar y llygad liw nos am dridiau. Ym mywyd cefn gwlad yn ddiweddarach rhwbid modrwy briodas ar draws y llefelyn naw gwaith (Trevelyan), ac mae Elias Owen yn cofnodi swyn o symud gwäell weu drosto gan gyfrif o un i naw ac yn ôl ar un anadl."),
+    ],
+}
