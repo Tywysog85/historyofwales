@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **New Commons pictures without the PC (16 Dec 2026):** list the files in `tools/photos_wanted.txt` and run `PHOTO_PAUSE=2 python3 tools/fetch_photos.py` before any build: it works from the cloud even when the Commons API gives 429. A 330 px result is a rate-limit copy: drop it from `photo_files.json`, delete its two webp files, wait 20 s, fetch again.
 - **Senedd and legislation sources from the cloud (16 Dec 2026):** business.senedd.wales, record.senedd.wales and futuregenerations.wales give 403; research.senedd.wales, gov.wales, llyw.cymru, api.parliament.uk (historic Hansard) and bills-api.parliament.uk work; when legislation.gov.uk refuses curl, the WebFetch tool still reads it.
 - **Nightly pace file (16 Dec 2026):** before any night run, read `/mnt/project-files/pacing/nightly-pace.md` (Ifan 15 Dec): it sets pages a night and which nights (castles 3, Mon/Wed/Fri) and overrides the numbers in older task prompts.
 - **In-text pictures in long reads** (16 Dec 2026): a `!! <name>` line must name a gallery key (`src/gallery_photos.py` GALLERY), not a `c:` Commons file, or the build stops with "unknown gallery picture". Cadw listing reports fetch from the cloud at `https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=<n>` (Coflein gives 403).

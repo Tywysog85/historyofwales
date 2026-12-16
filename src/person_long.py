@@ -150,6 +150,8 @@ def grow(short):
     _pps.place(LONG)
     import person_pics_n01 as _pp1  # pictures in the text, night 1 (15 Dec 2026): 40 more people
     _pp1.place(LONG)
+    import person_pics_n02 as _pp2  # pictures in the text, night 2 (16 Dec 2026): 15 more people
+    _pp2.place(LONG)
     for _u in _pps.UNTIED:  # a picture whose caption ties to nothing in the story: give it an AT phrase (Ifan, 15 Dec 2026)
         print(f"WARNING {_u[0]}: '{_u[1]}' picture not tied to the text, add an AT phrase: {_u[2][:80]}")
 
