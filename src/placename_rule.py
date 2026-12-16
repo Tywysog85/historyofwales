@@ -68,7 +68,7 @@ WORD = re.compile(r"(?<![\w’'-])(?:(the )|(The ))?(" + _ALT + r")(?![\w-])")  
 # (also after "Cymraeg (Welsh) as", which the Cymraeg rule writes first: "known in Cymraeg (Welsh) as Maesyfed", 8 Dec 2026).
 GLOSS_BEFORE = re.compile(r"(?:\(\s*|\bCymraeg \(Welsh\)[^.;()]{0,14}|\b(?:Cymraeg|Welsh|Welsh name|name|named|names|called|calls|call|spelt|spelled|spelling|form|word|"
                           r"known as|means|meaning|or|now|today)\b[^.;()]{0,14})$")
-GLOSS_AFTER = re.compile(r"^\s*(?:\(|,? (?:in Cymraeg|in Welsh)\b(?! tradition)| means\b| meaning\b)")   # ", in Welsh tradition," is no gloss (fact-check n16-03, 16 Dec 2026)
+GLOSS_AFTER = re.compile(r"^\s*(?:\(|,? (?:in Cymraeg|in Welsh)\b(?! tradition)| means\b| meaning\b|,\s*‘)")   # a name with its meaning after it in quotes is being explained: kept (outside audit, 16 Dec 2026, M03)   # ", in Welsh tradition," is no gloss (fact-check n16-03, 16 Dec 2026)
 # bards' names made from places, and books named after them, keep the Welsh form
 KEEP_AFTER = re.compile(r"^ (?:Penarth|Ffynnon Taf|and the Tanat|Mam|Fam|Mountain Railway|Society|Ranger|Lily|Fawr|Fach|Mawr|Du|Ddu|Cynfal|Mawddach|Ogwen|Nantcol|y |yr )\b")   # waterfalls named Rhaeadr ... keep theirs; the river Rhaeadr, the bound of Powys Fadog with the Tanat (DWB, Madog ap Gruffydd), is not the town (7 Dec 2026); the Snowdonia Society is an organisation's name, never "the Eryri Society" (fact-check n15-00, 15 Dec 2026)
 # the Senedd constituencies of 2026 keep their official names: Caerdydd Penarth, Caerdydd Ffynnon Taf, Ceredigion Penfro
@@ -84,7 +84,7 @@ def _talks_of_both(before, after, eng):
     return bool(re.search(r"\b" + re.escape(e) + r"\b", a + " " + z))
 
 
-KEEP_BEFORE = re.compile(r"(?:\bCeredigion |\bPistyll |\bLord |\bEarl of |\bOriel (?:Ynys )?|\bDdu |\bGoch |\bHwfa |\bLlyfr (?:Du |Coch |Gwyn )?|\bBrut |\bEtm[yi][cg] |\bAnnales |\bLlew |\bLewys |\bLewis |\bDewi |\bIoan |\bGwilym |\bIeuan |\bLlanfair |\bIs |\bUwch |\b[Rr]iver )$")   # Llanfair Dyffryn Clwyd is a village name, not "Llanfair the Vale of Clwyd" (7 Dec 2026); the commotes Mochnant Is/Uwch Rhaeadr and the river Rhaeadr are not the town of Rhayader (fact-check p2-07, 7 Dec 2026); the bard Lewys Môn is not "Lewys Anglesey" (fact-check n08-02, 8 Dec 2026); the poem Etmyg Dinbych praises Tenby, never "Etmyg Denbigh" (fact-check n15-01, 15 Dec 2026)
+KEEP_BEFORE = re.compile(r"(?:\bCeredigion |\bPistyll |\bLord |\bEarl of |\bCountess of |\bOriel (?:Ynys )?|\bDdu |\bGoch |\bHwfa |\bLlyfr (?:Du |Coch |Gwyn )?|\bBrut |\bEtm[yi][cg] |\bAnnales |\bLlew |\bLewys |\bLewis |\bDewi |\bIoan |\bGwilym |\bIeuan |\bLlanfair |\bIs |\bUwch |\b[Rr]iver )$")   # Llanfair Dyffryn Clwyd is a village name, not "Llanfair the Vale of Clwyd" (7 Dec 2026); the commotes Mochnant Is/Uwch Rhaeadr and the river Rhaeadr are not the town of Rhayader (fact-check p2-07, 7 Dec 2026); the bard Lewys Môn is not "Lewys Anglesey" (fact-check n08-02, 8 Dec 2026); the poem Etmyg Dinbych praises Tenby, never "Etmyg Denbigh" (fact-check n15-01, 15 Dec 2026)
 
 SKIP_CLS = re.compile(r'class="[^"]*\b(cite-t|cite-by|ref-w|ref-d|keep-case|keep-place|lib-text|verse)\b')
 COUNT = {}
@@ -156,7 +156,21 @@ def fix_html(html, page="", skip_ranges=()):
             parts.append(s)
             return
         pieces, quote = CYR._split_quotes(s, quote)
-        parts.append("".join(fix_text(p, page, True) if ok and WORD.search(p) else p for p, ok in pieces))
+        out = []
+        for i, (p, ok) in enumerate(pieces):
+            if ok and WORD.search(p):
+                # a name just before a quoted meaning ("Tyddewi, ‘the house of Dewi’") is being explained: the quote
+                # mark is shown to the rule so GLOSS_AFTER can see it (outside audit, 16 Dec 2026, M03)
+                nxt = i + 1 < len(pieces) and not pieces[i + 1][1]
+                if nxt and p.rstrip().endswith(","):
+                    out.append(fix_text(p + "‘", page, True)[:-1])
+                elif i == len(pieces) - 1 and re.match(r"</a>\s*,\s*‘", html[b:b + 20]):   # a linked name, its meaning after the link
+                    out.append(fix_text(p + ", ‘", page, True)[:-3])
+                else:
+                    out.append(fix_text(p, page, True))
+            else:
+                out.append(p)
+        parts.append("".join(out))
 
     for m in CYR.TAG.finditer(html):
         if m.start() > pos:

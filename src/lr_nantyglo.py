@@ -154,8 +154,8 @@ STORY = dict(id="nantyglo-round-towers", era="industrial", art="castle", mins=12
   ],
 )
 
-_BLB = "British Listed Buildings copy of the Cadw listing text (the Cadw report server refuses this container)"
-_BLB_CY = "copi British Listed Buildings o destun rhestriad Cadw (gwrthodir y cynhwysydd hwn gan weinydd adroddiadau Cadw)"
+_BLB = "I consulted the copy of Cadw’s listing on British Listed Buildings"
+_BLB_CY = "Defnyddiais y copi o gofnod Cadw ar wefan British Listed Buildings"
 
 CITES = {
     "nty-cadw-ne": _src("Cadw: NE roundhouse", "Cadw: tŵr crwn y gogledd-ddwyrain", "NE roundhouse at Roundhouse Farm, Nantyglo and Blaina (listed building 17086)",

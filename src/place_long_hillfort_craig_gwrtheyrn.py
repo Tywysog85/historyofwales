@@ -404,7 +404,7 @@ LONG["craig-gwrtheyrn"] = dict(
         "un o’r ychydig iawn o gaerau eraill yng Nghymru lle mae cerrig o’r fath wedi goroesi.[[cite:cgw-gardner]] Mae’r "
         "Comisiwn Brenhinol yn cyfrif y pigau yn rhan o waith y fynedfa.[[cite:cgw-coflein]]",
         "## Pryd y’i Codwyd?",
-        "Nid oes neb wedi cloddio Craig Gwrtheyrn eto. Nodir cynlluniau Gardner yn 1932 ‘heb ei chloddio’, glaswellt a "
+        "Nid oes neb wedi cloddio Craig Gwrtheyrn eto. Mae cynlluniau Gardner o 1932 yn ei nodi ‘heb ei chloddio’, glaswellt a "
         "aredig unwaith yw tu mewn y gaer, ac ni chofnodwyd unrhyw ddarganfyddiadau o bwys ohoni.[[cite:cgw-gardner]] Mae "
         "Cadw yn ei dyddio, o’i ffurf, i Oes yr Haearn, yr oes hir o tua 800 CC hyd goncwest Rufeinig Cymru yn 74 "
         "OC.[[cite:cgw-cadw]] Pan ddringodd Cymdeithas Hynafiaethau Cymru’r bryn yn 1973, cymerwyd y pigau cerrig yn "

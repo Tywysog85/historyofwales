@@ -371,7 +371,7 @@ LONG["garn-fadryn"] = dict(
         "Comisiwn Brenhinol yn eu galw ‘yn ei hanfod yn bentref bryn’, na ddangosir ond ei amlinell ar gynllun 1964.[[cite:gfd-coflein]] "
         "Roedd y dref ar Garn Fadryn yn fwy nag a luniodd neb.",
         "Mae George Smith o Ymddiriedolaeth Archaeolegol Gwynedd yn cyfrif tua hanner cant o dai y tu mewn i’r gaer, ag "
-        "ail ar bymtheg o iardiau caeedig yn eu plith, cowtiau a berthynai i grwpiau o dai, a deg clostir arall ar y "
+        "17 o iardiau caeedig yn eu plith, cowtiau a berthynai i grwpiau o dai, a deg clostir arall ar y "
         "llethrau isaf ychydig y tu allan. Mae dau ddarganfyddiad damweiniol yn tystio i oes hir y bryn: palstaf efydd "
         "dolennog, bwyell o ganol yr Oes Efydd, a glain o ganol Oes yr Haearn.[[cite:gfd-smith]]",
         "## Y Pentref yn yr Adfeilion",

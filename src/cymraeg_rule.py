@@ -111,6 +111,16 @@ COMPOUND = re.compile(r"\bCymraeg-(?:language|medium)\b")   # never English; the
 COMPOUNDS = {}
 
 
+# printed titles of books named in running text, kept word for word (outside audit, 16 Dec 2026, M06)
+KEEP_TITLES = ["Wales and the Welsh in the Middle Ages"]
+
+
+def _put_titles(t):
+    for i, title in enumerate(KEEP_TITLES):
+        t = t.replace(f"\x00T{i}\x00", title)
+    return t
+
+
 def fix_text(t, page=""):
     """Apply the rules to one piece of plain English text (no tags inside)."""
     if "Welsh" not in t:
@@ -118,8 +128,10 @@ def fix_text(t, page=""):
     # run twice, the rule must change nothing more (site check, 26 Nov 2026: "Cymry (the Cymry (the Welsh))" on 1,301 pages):
     # the "(Welsh)" and "(the Welsh)" that the first mention adds are kept out of the rules
     t = t.replace("(the Welsh)", "\x00P").replace("(Welsh)", "\x00L")
+    for i, title in enumerate(KEEP_TITLES):   # printed book titles keep their words (outside audit, 16 Dec 2026)
+        t = t.replace(title, f"\x00T{i}\x00")
     if "Welsh" not in t:
-        return t.replace("\x00P", "(the Welsh)").replace("\x00L", "(Welsh)")
+        return _put_titles(t.replace("\x00P", "(the Welsh)").replace("\x00L", "(Welsh)"))
     for name, rx, rep in RULES:
         new, n = rx.subn(rep, t)
         if n:
@@ -128,6 +140,7 @@ def fix_text(t, page=""):
             t = new
     t = ARTICLE.sub(lambda m: m.group(1)[0] + " " + m.group(2), t)   # "an Cymro" never; "a Cymro"
     t = t.replace("\x00P", "(the Welsh)").replace("\x00L", "(Welsh)").replace("Cymraeg (Cymraeg)", "Cymraeg (Welsh)")   # "Welsh (Cymraeg)" in a glossary
+    t = _put_titles(t)
     for m in COMPOUND.finditer(t):
         COMPOUNDS.setdefault(page, []).append(t[max(0, m.start() - 40):m.end() + 30].strip())
     for m in WATCH.finditer(t):   # what is left that still looks like the language, for the build to list

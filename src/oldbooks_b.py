@@ -122,7 +122,7 @@ PAGES["brut-tywysogion"] = dict(people=["cadwaladr", "hywel-dda", "gruffudd-ap-l
   "Mae’r fersiwn llawnaf yn Peniarth 20, llawysgrif o’r bedwaredd ganrif ar ddeg. Gyda’r Brut mae’n cadw Y Bibl Ynghymraec, hanes Cymraeg y byd o’r Creu, Kyvoesi Myrddin, proffwydoliaeth Myrddin, a gramadeg i’r beirdd. Mae ei Frut yn rhedeg hyd 1282, a dygodd llaw arall ef ymlaen hyd 1332.",
   "!! p20",
   "## Y fersiynau eraill",
-  "Mae’r ail fersiwn yn Llyfr Coch Hergest. Mae’r trydydd, Brenhinedd y Saesson, yn plethu cronicl Cymru ag anodau Lloegr; mae ei gopi gorau yn Llyfr Du Basing. Daeth yr argraffiadau modern mawr, gan Thomas Jones o Aberystwyth, allan rhwng 1941 ac 1971.[[cite:brut-jones]]",
+  "Mae’r ail fersiwn yn Llyfr Coch Hergest. Mae’r trydydd, Brenhinedd y Saesson, yn plethu cronicl Cymru â blwyddnodion Lloegr; mae ei gopi gorau yn Llyfr Du Basing. Daeth yr argraffiadau modern mawr, gan Thomas Jones o Aberystwyth, allan rhwng 1941 ac 1971.[[cite:brut-jones]]",
   "Adroddir stori’r cronicl, gyda’i eiriau am Hywel Dda, Gruffudd ap Llywelyn a’r tywysog olaf, yn yr erthygl ar y Brutiau.",
  ])
 

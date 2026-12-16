@@ -334,3 +334,6 @@ html:not(.js) [data-search] { display: none !important }
   .nav .wrap .search-btn .sb-l{display:none}
   .nav .wrap .search-btn .sb-ph{display:inline;flex:1 1 0;min-width:0;text-align:left;font-size:.86rem;opacity:.75;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 }
+/* Breadcrumbs over a page-top picture: an opaque backing so the links stay readable on any photo (outside audit, 16 Dec 2026, M01; WCAG 4.5:1) */
+.has-art .crumbs { color: #fff; text-shadow: 0 1px 2px rgba(0,0,0,.9) }
+.has-art .crumbs a { color: #fff; background-color: #15202b; padding: .08em .35em; border-radius: 3px; text-shadow: none; -webkit-box-decoration-break: clone; box-decoration-break: clone }

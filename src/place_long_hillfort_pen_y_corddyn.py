@@ -251,7 +251,7 @@ LONG["pen-y-corddyn"] = dict(
         "|| Gates | north-east, north-west and south into the main fort; one into the annexe; a postern on the east [[cite:pyc-atlas]]",
         "## The Great Stone Walls",
         "The walls of Pen y Corddyn are its glory. Around the main fort run two ramparts faced with stone, about forty feet "
-        "apart, each with a ditch outside it, but with no ditch between them.[[cite:pyc-atlas]] The annexe was closed by a "
+        "apart, with ditches outside the pair and none between them.[[cite:pyc-atlas]] The annexe was closed by a "
         "single wall.[[cite:pyc-atlas]] Gardner described the main rampart as a wall-faced bank with walks along its inner "
         "side for the defenders, and an outer ditch thirty to forty feet wide with an earthen bank on its far lip.[[cite:pyc-gardner26]]",
         "Harold Hughes saw the inner wall laid bare in 1905. It follows the crest of the hill, and its faces are of good "
@@ -409,7 +409,7 @@ LONG["pen-y-corddyn"] = dict(
         "|| Pyrth | gogledd-ddwyrain, gogledd-orllewin a de i’r brif gaer; un i’r atodiad; porth cefn ar y dwyrain [[cite:pyc-atlas]]",
         "## Y Muriau Cerrig Mawr",
         "Y muriau yw gogoniant Pen y Corddyn. O amgylch y brif gaer rhed dau ragfur â wyneb cerrig, tua deugain troedfedd ar "
-        "wahân, pob un â ffos y tu allan iddo, ond heb ffos rhyngddynt.[[cite:pyc-atlas]] Caewyd yr atodiad gan un mur.[[cite:pyc-atlas]] "
+        "wahân, â ffosydd y tu allan i’r ddau ond heb ffos rhyngddynt.[[cite:pyc-atlas]] Caewyd yr atodiad gan un mur.[[cite:pyc-atlas]] "
         "Disgrifiodd Gardner y prif ragfur fel clawdd â wyneb mur a rhodfeydd ar hyd ei ochr fewnol i’r amddiffynwyr, a ffos "
         "allanol deg ar hugain i ddeugain troedfedd o led gyda chlawdd pridd ar ei hymyl pellaf.[[cite:pyc-gardner26]]",
         "Gwelodd Harold Hughes y mur mewnol wedi’i ddinoethi yn 1905. Mae’n dilyn crib y bryn, ac mae ei wynebau o waith "

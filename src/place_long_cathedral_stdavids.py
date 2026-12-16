@@ -289,7 +289,7 @@ LONG["stdavids"] = dict(
         "gyrru’r Saeson o Brydain.[[cite:g29-dwb-dewi]] Canodd Gwynfardd Brycheiniog awdl iddo yn y ddeuddegfed ganrif, ac "
         "ysgrifennodd Iolo Goch, Lewys Glyn Cothi a llawer eraill ar eu hôl gerddi er clod iddo.[[cite:g29-dwb-dewi]]",
         "## Tŷ Dysg",
-        "Daeth mynachlog Dewi yn un o ysgolion mawr y Brythoniaid. Cadwyd anodau Lladin yma o’r wythfed ganrif, ac roedd "
+        "Daeth mynachlog Dewi yn un o ysgolion mawr y Brythoniaid. Cadwyd blwyddnodion Lladin yma o’r wythfed ganrif, ac roedd "
         "Tyddewi mor enwog am ddysg nes i’r Brenin Alfred o Wessex wahodd Asser o Dyddewi yn 885 i ymuno â’i gylch o "
         "ysgolheigion a helpu i ddod â dysg yn ôl i’w deyrnas. Aeth Asser, ac ysgrifennodd Fuchedd Alfred, ond cadwodd ei "
         "gysylltiad â’i eglwys ei hun yn y gorllewin.[[cite:lp-stdavids-coflein,g10-dwb-asser]]",

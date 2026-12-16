@@ -149,5 +149,5 @@ ADD["kings"] = dict(en=[
     "‘Hywel journeyed to Rome,’ says the Annales Cambriae, and the pilgrimage of Hywel Dda in 928 was followed by the gathering of the laws of Wales, probably about 945 at Whitland, Tŷ Gwyn ar Daf, the work credited to Blegywryd and his fellows. After 942 Hywel held most of Wales, and his law helped give the Welsh a sense of one nation. When he died in 950 the annals called him ‘king of the Britons’.[[cite:ac-wales,k3-hywel-dwb]]",
 ], cy=[
     "## Hywel yn mynd i Rufain",
-    "‘Aeth Hywel i Rufain,’ medd Annales Cambriae, ac ar ôl pererindod Hywel Dda yn 928 casglwyd cyfreithiau Cymru, mae’n debyg tua 945 yn Hendy-gwyn, Tŷ Gwyn ar Daf, gwaith a briodolir i Flegywryd a’i gyfeillion. Ar ôl 942 roedd Hywel yn dal y rhan fwyaf o Gymru, a helpodd ei gyfraith i roi i’r Cymry ymdeimlad o un genedl. Pan fu farw yn 950 galwodd yr anodau ef yn ‘frenin y Brythoniaid’.[[cite:ac-wales,k3-hywel-dwb]]",
+    "‘Aeth Hywel i Rufain,’ medd Annales Cambriae, ac ar ôl pererindod Hywel Dda yn 928 casglwyd cyfreithiau Cymru, mae’n debyg tua 945 yn Hendy-gwyn, Tŷ Gwyn ar Daf, gwaith a briodolir i Flegywryd a’i gyfeillion. Ar ôl 942 roedd Hywel yn dal y rhan fwyaf o Gymru, a helpodd ei gyfraith i roi i’r Cymry ymdeimlad o un genedl. Pan fu farw yn 950 galwodd y blwyddnodion ef yn ‘frenin y Brythoniaid’.[[cite:ac-wales,k3-hywel-dwb]]",
 ])

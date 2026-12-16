@@ -18,9 +18,9 @@ FAQ = {
          "Beth oedd ei ran yn sefydlu S4C?",
          "Yn 1982 cymerodd ran flaenllaw yn perswadio’r Ysgrifennydd Cartref, William Whitelaw, i ganiatáu gwasanaeth teledu yn Gymraeg. Gydag Archesgob Cymru a Syr Goronwy Daniel aeth at y llywodraeth wedi i Gwynfor Evans fygwth ymprydio. Dechreuodd S4C ar 1 Tachwedd 1982."),
         ("Why was he called Lord Cledwyn of Penrhos?",
-         "He was made a life peer on 15 June 1979 as Baron Cledwyn of Penrhos, of Holyhead in the Isle of Anglesey. He led the Labour peers in the House of Lords from 1982 to 1992.",
+         "He was made a life peer on 16 July 1979 as Baron Cledwyn of Penrhos, of Holyhead in the Isle of Anglesey. He led the Labour peers in the House of Lords from 1982 to 1992.",
          "Pam y’i gelwid yn Arglwydd Cledwyn o Benrhos?",
-         "Fe’i gwnaed yn arglwydd am oes ar 15 Mehefin 1979 yn Farwn Cledwyn o Benrhos, Caergybi yn Ynys Môn. Arweiniodd arglwyddi Llafur yn Nhŷ’r Arglwyddi o 1982 hyd 1992."),
+         "Fe’i gwnaed yn arglwydd am oes ar 16 Gorffennaf 1979 yn Farwn Cledwyn o Benrhos, Caergybi yn Ynys Môn. Arweiniodd arglwyddi Llafur yn Nhŷ’r Arglwyddi o 1982 hyd 1992."),
     ],
     "person-nansi-richards.html": [
         ("Who was Telynores Maldwyn?",

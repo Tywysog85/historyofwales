@@ -169,7 +169,7 @@ MINS = {"dinefwr": 90,   # 20 minutes up through the woods, time at the castle, 
         "dinasemrys": 75, "trerceiri": 90, "caerytwr": 75, "carregcennen": 90, "stfagans": 180, "bigpit": 150, "caernarfon": 105, "conwy": 105,
         "caerffili": 105, "treffynnon": 45, "rhaglan": 90, "tintern": 75, "stdavids": 90, "blaenavon": 75, "orme": 75, "dolaucothi": 105, "castellhenllys": 90,
         "botanic": 120, "library": 60, "dinorwig": 60, "senedd": 45, "wmc": 30, "stadiwm": 75, "dinasbran": 120, "druids-circle-penmaenmawr": 150, "eliseg": 15, "pontcysyllte": 45, "yrysgwrn": 75, "llanystumdwy": 45,
-        "rhondda-heritage-park": 90, "tenby-museum": 90}
+        "rhondda-heritage-park": 90, "tenby-museum": 90, "aberconwy-house": 40}
 # Hilltops reached on foot: the planner drives to the car park the walk starts from (the stop's note names it), so the
 # drive time and the Directions button lead there, not to the summit (audit, 28 Nov 2026, item 3).
 PARK_AT = {"dinasbran": (52.97029, -3.17211),   # East Street car park, Llangollen (OpenStreetMap)
@@ -235,6 +235,9 @@ HOURS = {
     "dolaucothi": ((600, 930, 1020), (600, 0, 0)),
     "penarth-fawr": ((600, 990, 1020), (600, 0, 0)),
     "orme": ((570, 930, 1020), (570, 0, 0)),
+    # second whole-site audit, 16 Dec 2026, H01: Aberconwy House is now the National Trust's second-hand bookshop, 10 AM to
+    # 4 PM; in December open Thursday to Saturday only (National Trust calendar, read 16 Dec 2026; weekdays in WINTER_SHUT)
+    "aberconwy-house": ((600, 930, 960), (600, 930, 960)),
     "margam": ((600, 870, 900), (600, 0, 0)),   # Margam Stones Museum: April to September, 10 AM to 3 PM (Cadw); closed October to March
 }
 _DAY = ((600, 930, 960), (600, 930, 960))
@@ -251,7 +254,9 @@ WINTER_SHUT = {"castellhenllys": [1, 2], "tretower": [1, 2], "cricieth": [1, 2, 
                # Tenby Museum open Tuesday to Friday (1 Nov to 31 Mar)
                "c-denbigh-castle": [1, 2, 3, 4], "rhuddlan": [0, 1, 2, 3, 4, 5, 6], "x-wool": [1], "tenby-museum": [0, 1, 6],
                # whole-site audit, 16 Dec 2026, H01: Blaenavon Ironworks and Denbigh Town Walls closed Monday to Thursday in winter (Cadw)
-               "blaenavon": [1, 2, 3, 4], "c-denbigh-town-walls": [1, 2, 3, 4], "margam": [0, 1, 2, 3, 4, 5, 6]}
+               "blaenavon": [1, 2, 3, 4], "c-denbigh-town-walls": [1, 2, 3, 4], "margam": [0, 1, 2, 3, 4, 5, 6],
+               # second whole-site audit, 16 Dec 2026, H01: Aberconwy House bookshop shut Sunday to Wednesday (National Trust)
+               "aberconwy-house": [0, 1, 2, 3]}
 # Weekdays a place is shut all year (0 = Sunday): Swansea Museum and National Museum Cardiff on Mondays (except bank
 # holidays), Rhondda Heritage Park on Sundays and Mondays (evening audit, 14 Dec 2026; official pages checked that day).
 WEEK_SHUT = {"margam": [1, 2, 4, 5], "swansea-museum": [1], "national-museum-cardiff": [1], "rhondda-heritage-park": [0, 1]}

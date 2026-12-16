@@ -154,7 +154,7 @@ _c("f20a-lloyd2-1162", ("Lloyd", "Lloyd"), "A History of Wales, vol. II, p. 510 
     "gwersylla yng nghanol Edeirnion; yn 1162 roedd Cyfeiliog a chastell Tafolwern gan Owain; cipiodd Hywel ab Ieuaf o "
     "Arwystli y castell yn ddirybudd, ond gyrrwyd ef allan gan dywysog Gwynedd, a anrheithiodd ei dir hyd Landinam, ei "
     "drechu mewn brwydr a chadarnhau’r castell eto; arwyddair Owain tuag at lywodraeth Lloegr oedd ‘Quieta non movere’; "
-    "‘Walwern’ yw’r ffurf yn yr anodau, ‘daualuern’ yn y Llyfr Coch, Tafolwern heddiw, efallai ‘dywalwern’ Cynddelw."),
+    "‘Walwern’ yw’r ffurf yn y blwyddnodion, ‘daualuern’ yn y Llyfr Coch, Tafolwern heddiw, efallai ‘dywalwern’ Cynddelw."),
    "https://archive.org/details/historyofwalesfr02lloyuoft")
 _c("f20a-lloyd2-1185", ("Lloyd", "Lloyd"), "A History of Wales, vol. II, pp. 566 and 598–599", LLOYD,
    ("In Arwystli the house of Trahaearn ap Caradog had kept its ancient position, and the cantref was not yet absorbed in "
@@ -239,7 +239,7 @@ ADD["battle:llandinam1162"] = dict(
         "Mae Lloyd yn crynhoi blwyddyn 1162 mewn ychydig linellau. Roedd Cyfeiliog a’i chastell, Tafolwern, gan Owain. "
         "Cipiodd Hywel o’r cantref cyfagos y castell yn ddirybudd, ond gyrrodd tywysog Gwynedd ef allan, anrheithio ei dir "
         "hyd Landinam, ei drechu mewn brwydr a chadarnhau’r castell eto.[[cite:f20a-lloyd2-1162]]",
-        "Daw enw’r castell ei hun i lawr mewn mwy nag un ffurf. Walwern sydd gan rai o destunau’r anodau, daualuern sydd yn "
+        "Daw enw’r castell ei hun i lawr mewn mwy nag un ffurf. Walwern sydd gan rai o destunau’r blwyddnodion, daualuern sydd yn "
         "y Llyfr Coch, sef Tafolwern yn Gymraeg heddiw, a thybiai Lloyd mai’r ffurf gywir efallai oedd dywalwern cerdd "
         "Cynddelw.[[cite:f20a-lloyd2-1162]]",
         "Drwy hyn i gyd cadwodd Owain heddwch gofalus â choron Lloegr. ‘Quieta non movere’, peidio â chyffroi’r hyn sy’n "
@@ -771,8 +771,8 @@ ADD["battle:mynyw1012"] = dict(
         "gydwladwyr, ac mae’r Brutiau’n sôn am lwyddiant y Cymry yn ei ddydd.[[cite:b3d-lloyd1-princes]]",
         "Tynnodd ei fab Gruffudd, yn nhyb Lloyd, ei uchelgais a mantais fawr ar y cychwyn o enwogrwydd ei "
         "dad.[[cite:b3d-lloyd1-princes]]",
-        "## Cadw’r anodau",
-        "Drwy’r holl newid brenhinoedd hyn, daliodd clerigwyr Mynyw ati i gadw eu hanodau, ac arnynt hwy yr adeiladwyd "
+        "## Cadw’r blwyddnodion",
+        "Drwy’r holl newid brenhinoedd hyn, daliodd clerigwyr Mynyw ati i gadw eu blwyddnodion, ac arnynt hwy yr adeiladwyd "
         "cronicl Cymreig y blynyddoedd hynny. Lluniwyd y cronicl a’r achau sydd bellach yn llawysgrif Harley 3859 yn "
         "nheyrnasiad Owain ap Hywel Dda, mab Hywel: ach Owain ei hun yw’r gyntaf, yn mynd yn ôl drwy Rodri Mawr a Maelgwn at "
         "Gunedda, a’r ail ach ei fam, yn cyrraedd yn ôl at Voteporix o Ddyfed. Mynnai Owain ddangos mai ef oedd unig etifedd "
@@ -1510,7 +1510,7 @@ ADD["person:cynan-garwyn"] = dict(
         "Mae ach ddiweddarach yn enwi merch, Tandreg Ddu, gwraig Cadfan ab Iago o Wynedd a mam Cadwallon, fel bod Cadwallon, "
         "brenin mawr Gwynedd, yn ôl yr ach honno, yn ŵyr i Gynan.[[cite:f20a-wcd-cynan]]",
         "## Solon fab Conan",
-        "Syrthiodd ei fab Selyf ym mrwydr Caer. Cofiai anodau Gwyddelig Tigernach hi fel brwydr Caer Legion, lle lladdwyd gwŷr "
+        "Syrthiodd ei fab Selyf ym mrwydr Caer. Cofiai blwyddnodion Gwyddelig Tigernach hi fel brwydr Caer Legion, lle lladdwyd gwŷr "
         "sanctaidd ac y syrthiodd Solon fab Conan, brenin y Brythoniaid. Gwelai Lloyd Selyf, o hen linach Powys, yn "
         "amddiffynnwr naturiol dyffryn Dyfrdwy, a enwir yng nghofnodion Cymru ac Iwerddon fel yr enwocaf o’r "
         "meirw.[[cite:g29-lloyd-chester]]",

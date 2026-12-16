@@ -22,7 +22,7 @@ PD = ("Public domain", "https://creativecommons.org/publicdomain/mark/1.0/")
 FIGS = {
     "annals": ("Catgualart fili' catguolaum obiit.png", "Medieval scribe; British Library, Harley MS 3859", *PD,
                "The Annals of Wales in Harley 3859: ‘a great mortality in Britain, in which Cadwaladr son of Cadwallon died’",
-               "Anodau Cymru yn Harley 3859: ‘marwolaeth fawr ym Mhrydain, pan fu farw Cadwaladr fab Cadwallon’", 914, 640),
+               "Blwyddnodion Cymru yn Harley 3859: ‘marwolaeth fawr ym Mhrydain, pan fu farw Cadwaladr fab Cadwallon’", 914, 640),
     "dormarch": ("Dormarch in the Black Book of Carmarthen (f. 49 r.).png", "Medieval scribe; National Library of Wales, Peniarth MS 1", *BYSA4,
                  "A scribe’s drawing of the hound Dormarch in the margin of the Black Book", "Llun copïydd o’r ci Dormarch yn ymyl y Llyfr Du", 772, 509),
     "redbook": ("Jesus-College-MS-111 00115 58r (cropped) Brut y Tywysogion.jpg", "Hywel Fychan ap Hywel Goch and others; Jesus College, Oxford", *BY4,

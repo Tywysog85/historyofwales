@@ -307,7 +307,7 @@ LONG["ffridd-faldwyn"] = dict(
         "rock. The Britons fenced the hilltop with a double palisade, raised a timber-laced rampart that burned until its "
         "stones melted, built it again with a great gate and granaries behind it, and threw a bigger fort round the old "
         "one.[[cite:ffw-oneil,ffw-coflein]] When Rome came to the border they made it stronger still. Then the Normans "
-        "built their castles below, the Welsh princes fought for them, and the town took the name of the hill, "
+        "built their castles below, the Welsh princes fought for them, and the town took Baldwin’s name, "
         "Trefaldwyn.[[cite:ffw-cambrian1932,ffw-cadw-castle]] Above it all the banks of Ffridd Faldwyn still stand, the "
         "fort that guarded the ford of the Severn long before the first castle was raised.",
     ],
@@ -459,8 +459,8 @@ LONG["ffridd-faldwyn"] = dict(
         "fflintiau ar y graig noeth. Amgylchynodd y Brythoniaid ben y bryn â phalis dwbl, codi rhagfur wedi’i gydblethu â "
         "phren a losgodd nes toddi ei gerrig, ei godi eto â phorth mawr ac ysguboriau y tu ôl iddo, a thaflu caer fwy o "
         "gwmpas yr hen un.[[cite:ffw-oneil,ffw-coflein]] Pan ddaeth Rhufain i’r ffin gwnaethant hi’n gryfach fyth. Yna "
-        "cododd y Normaniaid eu cestyll islaw, ymladdodd tywysogion Cymru amdanynt, a chymerodd y dref enw’r bryn, "
-        "Trefaldwyn.[[cite:ffw-cambrian1932,ffw-cadw-castle]] Uwchben y cyfan saif cloddiau Ffridd Faldwyn o hyd, y gaer a "
+        "cododd y Normaniaid eu cestyll islaw, ymladdodd tywysogion Cymru amdanynt, a chafodd y dref ei henw gan Baldwin, "
+        "sef Trefaldwyn.[[cite:ffw-cambrian1932,ffw-cadw-castle]] Uwchben y cyfan saif cloddiau Ffridd Faldwyn o hyd, y gaer a "
         "warchododd ryd Hafren ymhell cyn codi’r castell cyntaf.",
     ],
 )

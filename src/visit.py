@@ -396,7 +396,7 @@ VISIT = {
     "plas-newydd-anglesey": V("nt", NT + "plas-newydd-house-and-garden", "LL61 6DQ", "ticket",
                               note=("On the Anglesey shore of the Menai Strait, about a mile south-west of Llanfairpwll on the A4080; the National Trust cares for the house, and the Plas Newydd burial chambers stand in its park. Check the official page for the season before you go.", "Ar lan Môn i Afon Menai, tua milltir i’r de-orllewin o Lanfairpwll ar yr A4080; mae’r Ymddiriedolaeth Genedlaethol yn gofalu am y tŷ, a saif siambrau claddu Plas Newydd yn ei barc. Gwiriwch y dudalen swyddogol am y tymor cyn mynd.")),
     "aberconwy-house": V("nt", NT + "aberconwy-house", "", "ticket",
-                         note=("At 2 Castle Street, on the corner of High Street inside Conwy’s town walls, near the castle and Plas Mawr; the National Trust opens it to visitors, so check its page before you go.", "Yn 2 Stryd y Castell, ar gornel y Stryd Fawr o fewn muriau tref Conwy, ger y castell a Phlas Mawr; mae’r Ymddiriedolaeth Genedlaethol yn ei agor i ymwelwyr, felly gwiriwch ei dudalen cyn mynd.")),
+                         note=("At 2 Castle Street, on the corner of High Street inside Conwy’s town walls, near the castle and Plas Mawr; the National Trust runs it as a second-hand bookshop, open 10 AM to 4 PM, in winter Thursday to Saturday only, so check its page before you go.", "Yn 2 Stryd y Castell, ar gornel y Stryd Fawr o fewn muriau tref Conwy, ger y castell a Phlas Mawr; mae’r Ymddiriedolaeth Genedlaethol yn ei rhedeg yn siop lyfrau ail-law, ar agor 10 y bore tan 4 y prynhawn, yn y gaeaf o ddydd Iau i ddydd Sadwrn yn unig, felly gwiriwch ei thudalen cyn mynd.")),
 }
 
 import ages12 as _A12  # the places of the Age of Revival (src/ages12.py)

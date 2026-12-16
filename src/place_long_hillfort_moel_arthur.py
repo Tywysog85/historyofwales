@@ -56,7 +56,7 @@ CITES["mar-atlas"] = src(
     "Hillforts Landscape Partnership Scheme of Denbighshire County Council, 2006-2011; within Moel Famau Country Park; "
     "stream about a quarter of a mile outside the fort; community excavation on the slopes below from about 2013.",
     "Bryngaer gyfuchlin gain ar esgair uchel o greigiau Ordoficaidd ger Nannerch uwchben Dyffryn Clwyd; uchder 456 m; tua "
-    "2 ha; ar y gogledd-ddwyrain llai serth ddau ragfur a ffos gryf, yr allanol yn uwch ac wedi’i godi cyn y mewnol; mynedfa "
+    "2 ha; ar y gogledd-ddwyrain llai serth ddau ragfur cryf â ffosydd, yr allanol yn uwch ac wedi’i godi cyn y mewnol; mynedfa "
     "wedi’i throi i mewn ar y gogledd-ddwyrain, a’r troadau’n crymu fel crafangau, â chelloedd gwarchod; llwyfannau cytiau "
     "ar ôl llosgi 1938, ond dim ond dau neu dri a gafwyd mewn arolwg diweddar, o gwmpas y fynedfa; cloddiwyd gan y Parch. W. "
     "Wynne Ffoulkes yn 1849; dau ddarn o waith cerrig sych yn y teras chwarel i’r de o’r fynedfa, â lludw a fflint o’u "
@@ -421,7 +421,7 @@ LONG["moel-arthur"] = dict(
         "|| Ble | Copa Moel Arthur, Bryniau Clwyd, ar y ffin rhwng Sir y Fflint a Sir Ddinbych, uwchben Nannerch[[cite:mar-atlas,mar-aonb]]",
         "|| Uchder | Tua 1,495 troedfedd (456 metr)[[cite:mar-atlas]]",
         "|| Maint | Tua 175 wrth 155 llath, rhwng pedair a phum erw y tu mewn[[cite:mar-coflein,mar-atlas]]",
-        "|| Amddiffynfeydd | Un rhagfur teras ar yr ochrau serth; dau ragfur a ffos gref ar y gogledd; un porth wedi’i droi i mewn[[cite:mar-coflein]]",
+        "|| Amddiffynfeydd | Un rhagfur teras ar yr ochrau serth; dau ragfur cryf â ffosydd ar y gogledd; un porth wedi’i droi i mewn[[cite:mar-coflein]]",
         "|| Darganfyddiadau | Tair bwyell fflat gopr (1962); crochenwaith coch bras, fflintiau a haearn (1849)[[cite:mar-axes,mar-ffoulkes]]",
         "|| Traddodiad | Cartref tywysog, wedi’i warchod gan storm rhag y rhaw[[cite:mar-ffoulkes]]",
         "## Y Bryn yng Nghanol y Bryniau",

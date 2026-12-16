@@ -236,7 +236,7 @@ CITES = {
         "https://seearoundbritain.com/venues/red-kite-centre-museum-free-entry-open-daily"),
     "rkt-poll": _src("Daily Post: the 2007 vote", "Daily Post: pleidlais 2007", "Wales votes red kite favourite",
         "Daily Post (North Wales), 2007", "Daily Post (Gogledd Cymru), 2007",
-        "More than a third of those who took part in the poll organised by RSPB Cymru picked the red kite as the top bird in Wales; the robin second with 15% and the barn owl third with 11%; the vote launched by Iolo Williams in his series Iolo’s Welsh Safari. Read through search-result excerpts; the site blocks this container.",
+        "More than a third of those who took part in the poll organised by RSPB Cymru picked the red kite as the top bird in Wales; the robin second with 15% and the barn owl third with 11%; the vote launched by Iolo Williams in his series Iolo’s Welsh Safari. I consulted excerpts shown in search results.",
         "Dewisodd mwy na thraean o’r rhai a gymerodd ran ym mhleidlais RSPB Cymru y barcud coch yn brif aderyn Cymru; y robin goch yn ail gyda 15% a’r dylluan wen yn drydydd gydag 11%; Iolo Williams a lansiodd y bleidlais yn ei gyfres Iolo’s Welsh Safari. Darllenwyd drwy ddarnau o ganlyniadau chwilio.",
         "https://www.dailypost.co.uk/news/north-wales-news/wales-votes-red-kite-favourite-2860501"),
     "rkt-bbs": _src("Breeding Bird Survey in Wales 2018", "Arolwg Adar Nythu Cymru 2018", "BTO: Welsh Red Kites up over 350 percent in 21 years",
