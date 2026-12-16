@@ -1,0 +1,31 @@
+"""Questions People Ask for the monuments page of night 3, part 05 (16 Dec 2026): the cromlechs of Coity,
+Tythegston and Creigiau, from the page's own text (src/place_long_monuments_05.py)."""
+
+FAQ = {
+    "place-cromlechs-coity-tythegston-creigiau.html": [
+        ("Which three tombs does this page cover?",
+         "The Coity Burial Chamber near Bridgend (scheduled monument GM068), the Tythegston Long Barrow between Laleston and Tythegston (GM022), and the Cae-yr-Arfau Burial Chamber at Creigiau in Pentyrch parish (GM030). C. J. Evans named all three places in one sentence in The Story of Glamorgan in 1908.",
+         "Pa dri bedd y mae’r dudalen hon yn eu cynnwys?",
+         "Siambr Gladdu Coety ger Pen-y-bont ar Ogwr (heneb gofrestredig GM068), Hirgrug Llandudwg rhwng Trelales a Llandudwg (GM022), a Siambr Gladdu Cae’r Arfau yng Nghreigiau ym mhlwyf Pentyrch (GM030). Enwodd C. J. Evans y tri lle mewn un frawddeg yn The Story of Glamorgan yn 1908."),
+        ("How old are they?",
+         "All three are Neolithic, from the New Stone Age. Cadw dates such tombs to about 4,400–2,900 BC, and its record for Coity gives about 4,800–2,900 BC.",
+         "Pa mor hen ydyn nhw?",
+         "Mae’r tri’n Neolithig, o Oes Newydd y Cerrig. Mae Cadw yn dyddio beddau o’r fath i tua 4,400–2,900 CC, ac mae ei gofnod am Goety yn rhoi tua 4,800–2,900 CC."),
+        ("What does Cae-yr-Arfau mean?",
+         "J. W. Lukis wrote in 1875 that the site was better known as ‘Caer-yrfa’, which means ‘the field of arms’. The journal’s editor thought the word was probably aerfa, a place of battle.",
+         "Beth yw ystyr Cae’r Arfau?",
+         "Ysgrifennodd J. W. Lukis yn 1875 fod y safle’n fwy adnabyddus fel ‘Caer-yrfa’, sy’n golygu ‘the field of arms’. Credai golygydd y cylchgrawn mai aerfa, maes brwydr, oedd y gair yn ôl pob tebyg."),
+        ("What is unusual about Cae-yr-Arfau?",
+         "Its chamber lies nearly north and south and opens to the north. Lukis reckoned that nearly ninety per cent of such tombs open between east and south, and named Cae-yr-Arfau and Parc le Breos in Gower among the few that lie north and south.",
+         "Beth sy’n anarferol am Gae’r Arfau?",
+         "Mae ei siambr yn gorwedd bron yn union o’r gogledd i’r de ac yn agor i’r gogledd. Cyfrifodd Lukis fod bron naw deg y cant o feddau o’r fath yn agor rhwng y dwyrain a’r de, ac enwodd Gae’r Arfau a Pharc le Breos yng Ngŵyr ymhlith yr ychydig sy’n gorwedd o’r gogledd i’r de."),
+        ("Which tomb still has its mound?",
+         "Tythegston. Cadw records an oval stony mound about 30 metres long and up to 1.8 metres high, with a capstone 4.5 metres long on its summit over a filled-in chamber. At Cae-yr-Arfau, Lukis recorded in 1875 that part of the mound had still stood on the south side three years before, and that a garden wall had since been built across the south end of the capstone.",
+         "Pa fedd sy’n dal i gadw ei dwmpath?",
+         "Llandudwg. Mae Cadw yn cofnodi twmpath caregog hirgrwn tua 30 metr o hyd a hyd at 1.8 metr o uchder, a maen capan 4.5 metr o hyd ar ei gopa dros siambr a lenwyd. Yng Nghae’r Arfau, cofnododd Lukis yn 1875 fod rhan o’r twmpath yn dal i sefyll ar yr ochr ddeheuol dair blynedd ynghynt, a bod mur gardd wedi’i godi ers hynny ar draws pen deheuol y maen capan."),
+        ("Can I see Cae-yr-Arfau?",
+         "It is in the garden of a private house: Cadw records it as partly built into a modern stone wall of the house. Never climb on any of the stones.",
+         "A allaf weld Cae’r Arfau?",
+         "Mae yng ngardd tŷ preifat: mae Cadw yn ei chofnodi fel un sydd wedi’i chynnwys yn rhannol mewn mur cerrig modern y tŷ. Peidiwch byth â dringo ar yr un o’r meini."),
+    ],
+}
