@@ -1,0 +1,30 @@
+"""Questions People Ask for the long read Ears, Teeth, Mouth and Throat: Old Welsh Cures from Myddfai (16 December 2026), from the page's own text."""
+
+FAQ = {
+    "story-remedies-ears-teeth-and-throat.html": [
+        ("What is the Welsh word for toothache?",
+         "Dannoedd. The Red Book of Hergest spells it ‘dannoed’, and its cures are headed ‘Rac y dannoed’, against the toothache. The later Myddfai book writes ‘Rhag y ddannoedd’.",
+         "Beth yw’r gair Cymraeg am toothache?",
+         "Dannoedd. Mae Llyfr Coch Hergest yn ei sillafu ‘dannoed’, a phennawd ei feddyginiaethau yw ‘Rac y dannoed’. Mae llyfr diweddarach Myddfai yn ysgrifennu ‘Rhag y ddannoedd’."),
+        ("Why did the Physicians of Myddfai think a worm caused toothache?",
+         "They held that toothache could be the work of a worm in the tooth. The Red Book burns a candle of sheep’s suet and eringo seed near the tooth over cold water, so that ‘The worms (destroying the tooth) will drop into the water’, and the later book has a cure ‘To destroy a worm in the tooth’ with the roots of cat’s ear. Elias Owen recorded the same belief in Wales in 1896.",
+         "Pam y credai Meddygon Myddfai fod pryf yn achosi’r ddannoedd?",
+         "Credent y gallai’r ddannoedd fod yn waith pryf yn y dant. Mae’r Llyfr Coch yn llosgi cannwyll o wêr defaid a hadau’r môr-gelyn ger y dant uwchben dŵr oer, fel y syrthiai’r ‘pryuet’ i’r dŵr, ac mae gan y llyfr diweddarach feddyginiaeth ‘I ladd pryfyn mewn dant’ â gwraidd y felenydd. Cofnododd Elias Owen yr un gred yng Nghymru yn 1896."),
+        ("How did the Physicians of Myddfai treat deafness?",
+         "With warm drops in the ear: gall of cow, goat or sow with honey and milk, the oil of an eel, and the water drawn from elm or ash rods on the fire, the ear then plugged with black wool. One cure boils red onion in oxymel with oat malt, rue and red fennel, and ends ‘It is proven.’",
+         "Sut y triniai Meddygon Myddfai fyddardod?",
+         "Â diferion twym yn y glust: bustl buwch, gafr neu hwch gyda mêl a llaeth, saim llysywen, a’r dŵr a dynnid o wiail llwyfen neu onnen ar y tân, a’r glust wedyn wedi’i chau â gwlân du. Mae un feddyginiaeth yn berwi wynwyn coch mewn ocsimel gyda brag ceirch, rhiw a ffenigl coch, ac yn gorffen ‘profedig yw’."),
+        ("What was the ‘proved remedy for the toothache’?",
+         "Three small balls of the root of pellitory of Spain, each about as big as a plum, held one after another between the cheek and the painful tooth for as long as it takes to walk a mile, then sleep in a warm bed. The writer adds: ‘This I have often proved’; in the Welsh, ‘a hynn a brofwyd yn fynych gennyf’.",
+         "Beth oedd y ‘feddyginiaeth brofedig rhag y ddannoedd’?",
+         "Tair pelen fechan o wraidd pelydr Sbaen, pob un am faint eirinen, y naill ar ôl y llall rhwng y foch a’r dant dolurus am gyhyd ag y cymerai i gerdded milltir, ac yna cysgu mewn gwely cynnes. Ychwanega’r awdur: ‘a hynn a brofwyd yn fynych gennyf’."),
+        ("What was a tooth worth in the Laws of Hywel Dda?",
+         "A front tooth was worth twenty four pence with three augmentations, with the worth of a conspicuous scar paid as well; a back tooth was worth fifty pence. An ear that had lost its hearing was worth six kine and six score of silver.",
+         "Beth oedd gwerth dant yng Nghyfraith Hywel Dda?",
+         "Roedd blaenddant yn werth pedair ceiniog ar hugain gyda thri ychwanegiad, a gwerth craith amlwg yn cael ei dalu hefyd; roedd cilddant yn werth hanner can ceiniog. Roedd clust a gollodd ei chlyw yn werth chwe buwch a chwech ugain o arian."),
+        ("What was the Welsh toothache charm of Saint Peter?",
+         "A charm in which Peter sits on a marble stone with the toothache and Jesus cures him. It was printed in Y Gwyliedydd in 1826 and used at Coedpoeth and Bwlch Gwyn; in Carmarthenshire Peter sits under a sycamore tree. It was written on paper, sealed and carried, and Marie Trevelyan recorded colliers in the south passing it on in 1909.",
+         "Beth oedd swyn Sant Pedr rhag y ddannoedd?",
+         "Swyn lle mae Pedr yn eistedd ar faen marmor gyda’r ddannoedd ac Iesu’n ei iacháu. Fe’i hargraffwyd yn Y Gwyliedydd yn 1826 a’i ddefnyddio yng Nghoedpoeth a Bwlch Gwyn; yn Sir Gaerfyrddin mae Pedr yn eistedd dan sycamorwydden. Fe’i hysgrifennid ar bapur, ei selio a’i gario, a chofnododd Marie Trevelyan lowyr yn y de yn ei basio ymlaen yn 1909."),
+    ],
+}
