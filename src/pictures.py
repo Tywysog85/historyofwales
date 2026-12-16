@@ -1550,6 +1550,8 @@ EXTRA["Cwm Gwaun, from above Cwm Bach - geograph.org.uk - 2979964.jpg"] = ("Chri
     "Cwm Gwaun in Pembrokeshire, where the Hen Galan is still kept on 13 January", "Cwm Gwaun yn sir Benfro, lle cedwir yr Hen Galan o hyd ar 13 Ionawr")
 EXTRA["Llanerch Y Cawr - geograph.org.uk - 562733.jpg"] = ("Philip Halling", "CC BY-SA 2.0", _BYSA + "2.0/",
     "Llannerch-y-cawr, the finest longhouse of the Builth hills", "Llannerch-y-cawr, tŷ hir gorau bryniau Buallt")
+EXTRA["Salem Chapel, Corris - geograph.org.uk - 5899527.jpg"] = ("John Lucas", "CC BY-SA 2.0", _BYSA + "2.0/",
+    "Capel Salem, the Independent chapel of 1868 at Corris, with its front of slate pilasters", "Capel Salem, capel yr Annibynwyr o 1868 yng Nghorris, gyda’i ffasâd o bilastrau llechfaen")
 EXTRA["Portrait of Theophilus Jones (4671549).jpg"] = ("Thomas Price (Carnhuanawc), National Library of Wales", "Public domain", _PD,
     "Theophilus Jones, drawn by his young friend Thomas Price a short time before his death", "Theophilus Jones, wedi’i dynnu gan ei gyfaill ifanc Thomas Price ychydig cyn ei farw")
 PAGE["person-theophilus-jones.html"] = "c:Portrait of Theophilus Jones (4671549).jpg@50% 25%"
@@ -1584,3 +1586,13 @@ EXTRA.update({
 })
 PAGE["place-whitland-abbey.html"] = "c:Remains of Whitland Abbey - geograph.org.uk - 3709080.jpg"
 PAGE["place-strata-marcella.html"] = "c:NLW Wynnstay Estate , Ystrad Marchell Charters 58 (seal 1) front (8633592701).jpg@50% 40%"
+
+# Abbeys night 3 (16 Dec 2026): Aberconwy and Llantarnam (src/place_long_cathedral_<id>.py)
+EXTRA.update({
+    "Statue of Llywelyn the Great, Conwy - geograph.org.uk - 1964892.jpg": ("Jeremy Bolwell", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+        "The statue of Llywelyn the Great in Lancaster Square, Conwy, the town that grew on the site of his abbey of Aberconwy", "Cerflun Llywelyn Fawr yn Sgwâr Lancaster, Conwy, y dref a dyfodd ar safle ei abaty yn Aberconwy"),
+    "Entrance to Llantarnam Abbey - geograph.org.uk - 1595825.jpg": ("John Grayson", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+        "The entrance to Llantarnam Abbey near Cwmbran, on the site of the Cistercian abbey of Caerleon", "Mynedfa Abaty Llantarnam ger Cwmbrân, ar safle abaty Sistersaidd Caerllion"),
+})
+PAGE["place-aberconwy-abbey.html"] = "c:Statue of Llywelyn the Great, Conwy - geograph.org.uk - 1964892.jpg@50% 30%"
+PAGE["place-llantarnam-abbey.html"] = "c:Entrance to Llantarnam Abbey - geograph.org.uk - 1595825.jpg"
