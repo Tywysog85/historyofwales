@@ -483,7 +483,7 @@ CITES["pl-adam-usk-caeo"] = dict(short=("Adam of Usk", "Adda o Frynbuga"), t="Ch
 # Batch 2: saints, abbeys and holy places
 # ======================================================================================================
 NEW += [
- P("vallecrucis", "Valle Crucis Abbey", "Abaty Glyn y Groes", "medieval", 52.985, -3.187, "1201", "cross", "Valle_Crucis_Abbey",
+ P("vallecrucis", "Valle Crucis Abbey", "Abaty Glyn y Groes", "medieval", 52.98879, -3.18671, "1201", "cross", "Valle_Crucis_Abbey",
    "The Cistercian abbey of the princes of northern Powys, founded in 1201 near Llangollen and named after the Pillar of Eliseg. Poets praised its feasts, and Guto’r Glyn spent his last years here.",
    "Abaty Sistersaidd tywysogion gogledd Powys, a sefydlwyd yn 1201 ger Llangollen ac a enwyd ar ôl Colofn Eliseg. Canmolai’r beirdd ei wleddoedd, a threuliodd Guto’r Glyn ei flynyddoedd olaf yma."),
  P("penmon", "Penmon Priory and St Seiriol’s Well", "Priordy Penmon a Ffynnon Seiriol", "saints", 53.305, -4.056, "6th century", "cross", "Penmon_Priory",
@@ -870,7 +870,7 @@ CITES.update(dict([
 # ======================================================================================================
 NEW += [
  # ---------- Roman Wales ----------
- P("ygaer", "Y Gaer, Brecon", "Y Gaer, Aberhonddu", "roman", 51.962, -3.449, "c. AD 75", "arches", "Y_Gaer",
+ P("ygaer", "Y Gaer, Brecon", "Y Gaer, Aberhonddu", "roman", 51.95647, -3.45170, "c. AD 75", "arches", "Y_Gaer",
    "One of the largest Roman forts inland in Wales, at a crossroads of Roman roads in the Usk valley west of Brecon. Its stone walls still stand up to three metres high.",
    "Un o gaerau Rhufeinig mwyaf mewndirol Cymru, ar groesffordd ffyrdd Rhufeinig yn nyffryn Wysg i’r gorllewin o Aberhonddu. Mae ei muriau cerrig yn dal i sefyll hyd at dri metr o uchder."),
  P("tomenymur", "Tomen y Mur", "Tomen y Mur", "roman", 52.948, -3.930, "AD 78", "arches", "Tomen_y_Mur",
@@ -883,13 +883,13 @@ NEW += [
    "A walled farming village of the late Roman years on Ynys Môn, with round houses and workshops among the trees. A Neolithic tomb and a medieval chapel stand close by.",
    "Pentref ffermio caerog o flynyddoedd olaf y Rhufeiniaid ar Ynys Môn, gyda thai crwn a gweithdai ymysg y coed. Mae siambr gladdu Neolithig a chapel canoloesol gerllaw."),
  # ---------- hillforts ----------
- P("llanmelin", "Llanmelin Wood hillfort", "Bryngaer Coed Llanmelin", "ancient", 51.630, -2.772, "Iron Age", "mtn", "Llanmelin",
+ P("llanmelin", "Llanmelin Wood hillfort", "Bryngaer Coed Llanmelin", "ancient", 51.62908, -2.77981, "Iron Age", "mtn", "Llanmelin",
    "The Iron Age stronghold of the Silures above Caerwent. It seems to have been left around AD 75, just as the Roman town of Venta Silurum was built below.",
    "Cadarnle’r Silwriaid o Oes yr Haearn uwchben Caer-went. Ymddengys iddo gael ei adael tua OC 75, yr union adeg y codwyd tref Rufeinig Venta Silurum islaw."),
  P("caerytwr", "Caer y Twr, Holyhead Mountain", "Caer y Twr, Mynydd Twr", "ancient", 53.313, -4.675, "Iron Age", "mtn", "Caer_y_Twr",
    "An Iron Age fort on the summit of Holyhead Mountain, its ramparts still three metres high, with the base of a Roman watchtower inside looking out over the Irish Sea.",
    "Caer o Oes yr Haearn ar gopa Mynydd Twr, Caergybi, a’i rhagfuriau’n dal yn dri metr o uchder, gyda sylfaen gwylfa Rufeinig y tu mewn yn edrych dros Fôr Iwerddon."),
- P("tymawr", "Holyhead Mountain hut circles", "Cytiau Gwyddelod Tŷ Mawr", "ancient", 53.307, -4.684, "prehistoric", "stone", "Ty_Mawr_Hut_Circles",
+ P("tymawr", "Holyhead Mountain hut circles", "Cytiau Gwyddelod Tŷ Mawr", "ancient", 53.30459, -4.68557, "prehistoric", "stone", "Ty_Mawr_Hut_Circles",
    "A farming village on the slopes of Holyhead Mountain near South Stack. About twenty of its round stone houses survive, used by many generations of the same community.",
    "Pentref ffermio ar lethrau Mynydd Twr ger Ynys Lawd. Mae tua ugain o’i dai cerrig crwn wedi goroesi, a ddefnyddiwyd gan genedlaethau lawer o’r un gymuned."),
  P("caerdrewyn", "Caer Drewyn", "Caer Drewyn", "ancient", 52.991, -3.366, "c. 500 BC", "mtn", "Caer_Drewyn",
@@ -905,7 +905,7 @@ NEW += [
  P("maenceti", "Maen Ceti, Arthur’s Stone", "Maen Ceti", "ancient", 51.594, -4.180, "c. 3000 BC", "dolmen", "Arthur%27s_Stone,_Gower",
    "A Neolithic tomb with a huge capstone on the ridge of Cefn Bryn in Gower. The old story says Arthur threw the stone here from Llanelli.",
    "Siambr gladdu Neolithig â maen capan anferth ar gefnen Cefn Bryn ym Mro Gŵyr. Mae’r hen stori’n dweud mai Arthur a daflodd y maen yma o Lanelli."),
- P("parclebreos", "Parc le Breos burial chamber", "Siambr gladdu Parc le Breos", "ancient", 51.584, -4.114, "c. 3700 BC", "dolmen", "Parc_le_Breos_Cwm",
+ P("parclebreos", "Parc le Breos burial chamber", "Siambr gladdu Parc le Breos", "ancient", 51.58819, -4.11277, "c. 3700 BC", "dolmen", "Parc_le_Breos_Cwm",
    "A long cairn in a wooded valley in Gower, found in 1869 by men digging for road stone. The bones of at least forty people lay in its chambers.",
    "Carnedd hir mewn cwm coediog ym Mro Gŵyr, a gafwyd yn 1869 gan weithwyr yn cloddio am gerrig ffordd. Gorweddai esgyrn o leiaf deugain o bobl yn ei siambrau."),
  P("carregsamson", "Carreg Samson", "Carreg Samson", "ancient", 51.960, -5.135, "c. 3000 BC", "dolmen", "Carreg_Samson",

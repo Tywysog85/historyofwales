@@ -328,14 +328,16 @@ def figure(p, small=False):
     when_en, when_cy = t[4], t[5]
     alt_t = _e(f"{p['en']}, {when_en}: {t[6]}")
     alt_n = _e(f"{p['en']} today: {n[4]}")
+    alt_tc = _e(f"{p['cy']}, {when_cy}: {t[7]}")   # the Cymraeg page swaps these in (src/cy_labels_rule.py; audit, 16 Dec 2026, M05)
+    alt_nc = _e(f"{p['cy']} heddiw: {n[5]}")
     srcset = lambda kind: f'thennow/{p["id"]}-{kind}-s.webp 640w, thennow/{p["id"]}-{kind}.webp 1200w'
     sizes = "(max-width: 960px) 100vw, 60rem"
-    img = lambda kind, alt: (f'<img src="thennow/{p["id"]}-{kind}{sfx}.webp" srcset="{srcset(kind)}" sizes="{sizes}" width="{w}" height="{h}" '
-                             f'alt="{alt}" loading="lazy" decoding="async">')
+    img = lambda kind, alt, alt_cy: (f'<img src="thennow/{p["id"]}-{kind}{sfx}.webp" srcset="{srcset(kind)}" sizes="{sizes}" width="{w}" height="{h}" '
+                                     f'alt="{alt}" data-alt-cy="{alt_cy}" loading="lazy" decoding="async">')
     label = _e(f"{p['en']}: drag to compare {when_en} with today‖{p['cy']}: llusgwch i gymharu {when_cy} â heddiw")
     return (f'<figure class="thn" data-thn="{p["id"]}"><div class="thn-stage" style="--ar:{ar:.4f}">'
-            + img("now", alt_n)
-            + f'<div class="thn-then">{img("then", alt_t)}</div>'
+            + img("now", alt_n, alt_nc)
+            + f'<div class="thn-then">{img("then", alt_t, alt_tc)}</div>'
             + f'<span class="thn-tag thn-tag-then">{_bi(_e(when_en), _e(when_cy))}</span><span class="thn-tag thn-tag-now">{_bi("Today", "Heddiw")}</span>'
             + '<span class="thn-handle" aria-hidden="true"></span>'
             + f'<input class="thn-range" type="range" min="0" max="100" step="any" value="50" aria-label="{label}"></div>'

@@ -14,7 +14,7 @@ _SA2 = "https://creativecommons.org/licenses/by-sa/2.0"
 def fig(town, gid, by, w, h, en, cy):
     """A Geograph photo kept on the site, with its caption and credit in both languages."""
     return (f'<figure class="photo in-text"><img src="photos/{town}-geograph-{gid}.webp" width="{w}" height="{h}" '
-            f'style="width:100%;max-width:min(100%,{w}px);height:auto;display:block;margin:0 auto" alt="{en}" loading="lazy" decoding="async"><figcaption>'
+            f'style="width:100%;max-width:min(100%,{w}px);height:auto;display:block;margin:0 auto" alt="{en}" data-alt-cy="{cy}" loading="lazy" decoding="async"><figcaption>'
             f'<span class="l-en" lang="en">{en}</span><span class="l-cy" lang="cy">{cy}</span> · '
             f'<span class="l-en" lang="en">Picture</span><span class="l-cy" lang="cy">Llun</span>: {by}, '
             f'<a href="{_SA2}" target="_blank" rel="noopener license">CC BY-SA 2.0</a>, '

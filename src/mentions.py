@@ -29,7 +29,12 @@ COMMON = {"Jones", "Davies", "Davis", "Williams", "Thomas", "Evans", "Roberts", 
 GENERIC = {"town-bridgend.html": r"Ogmore|Ogwr|Glamorgan|Morgannwg|Coity|Coety|Porthcawl|Maesteg|Laleston|Merthyr Mawr|Tondu",
            "town-newtown.html": r"Montgomery|Trefaldwyn|Robert Owen|Llanllwchaiarn|Severn valley|Dyffryn Hafren|Drenewydd|Pryce Jones",
            # Castell Coch above Ystradfellte (Fforest Fawr) is not Burges's castle at Tongwynlais (fact-check n14-02)
-           "place-castell-coch.html": r"Tongwynlais|Burges|Bute|Taff's Well|Taff’s Well|Ffynnon Taf"}
+           "place-castell-coch.html": r"Tongwynlais|Burges|Bute|Taff's Well|Taff’s Well|Ffynnon Taf",
+           # whole-site audit, 16 Dec 2026, H04: Bethesda chapels are all over Wales; Clydach on the Tawe is not Clydach by
+           # Gilwern or in the Rhondda; Llanelli in Breconshire (Llanelly parish, Gilwern) is not the Carmarthenshire town
+           "town-bethesda.html": r"Ogwen|Penrhyn|Llandygai|Llandegai|Bangor|Caernarfon|Arfon|quarry|quarrymen|chwarel|chwarelwyr",
+           "town-clydach.html": r"Swansea|Abertawe|Tawe|Pontardawe|Mond|Ynystawe|Craig-cefn-parc|Glais",
+           "town-llanelli.html": r"Carmarthen|Caerfyrddin|tinplate|tunplat|Sosban|Scarlets|Burry|Llwchwr|Loughor|Felinfoel|Stradey|Strade|Pwll|Bynea|Dafen"}
 _ART = [""]
 # A calling named beside a shared name must match the person's own page: "the photographer John Thomas" is not the
 # harpist Pencerdd Gwalia, "the Reverend Robert Williams" is not the farmer-poet Robert ap Gwilym Ddu.
@@ -142,9 +147,44 @@ def _sub(part, lang, own, seen, rx, names, ctx=""):
             near = (m.string[max(0, m.start() - 60):m.start()] + " " + m.string[m.end():m.end() + 40]).lower()
             if not _fits(h, ctx) or any(re.search(c, near) and not re.search(c, BLURB.get(h, "")) for c in CALLINGS):
                 return m.group(0)
+            if not _own_sentence_fits(h, m) or _other_epithet(h, names[m.group(1)], m):
+                return m.group(0)
         seen[h] = names[m.group(1)]
         return f'<a class="mention" href="{h}">{m.group(1)}</a>'
     return rx.sub(one, part)
+
+
+def _own_sentence_fits(h, m):
+    """A shared name with a year in its own sentence: the year nearest the name must fall in that person's life ("in 1839
+    John Parry, Bardd Alaw" is not the blind harper who died in 1782; whole-site audit, 16 Dec 2026, H04)."""
+    life = LIFE.get(h)
+    if not life:
+        return False
+    a, b = life
+    if b - a < 15:
+        a, b = a - 40, b + 40
+    txt = m.string
+    st = max(txt.rfind(". ", 0, m.start()), txt.rfind("; ", 0, m.start()), -1) + 1
+    en = min([i for i in (txt.find(". ", m.end()), txt.find("; ", m.end())) if i >= 0] or [len(txt)])
+    ys = [(abs(st + x.start() - m.start()), int(x.group(1))) for x in re.finditer(r"(?<![\d£,.])(\d{4})(?![\d,])", txt[st:en])
+          if 400 <= int(x.group(1)) <= 2100]
+    if not ys:
+        return True
+    return a - 5 <= min(ys)[1] <= b + 5
+
+
+def _other_epithet(h, rec, m):
+    """A shared name followed by its own bardic name or home ("John Parry, Bardd Alaw", "John Jones of Myddfai", "D. J.
+    Williams of Corris"): when that name or place is not on the linked person's page, it is someone else (audit, 16 Dec 2026, H04)."""
+    after = m.string[m.end():m.end() + 60]
+    x = re.match(r"(?:,\s+|\s+of\s+|\s+o\s+|\s+\()(?:the\s+)?([A-ZÂÊÎÔÛŴŶ][\w’'-]+(?:\s+(?:y|yr|ap|ab|[A-ZÂÊÎÔÛŴŶ])[\w’'-]*){0,3})", after)
+    if not x:
+        return False
+    word = x.group(1).strip()
+    if word in _LEAD or word.split()[0] in ("He", "She", "It", "They", "Fe", "Ef", "Hi"):
+        return False
+    known = (BLURB.get(h, "") + " " + rec[1] + " " + rec[2] + " " + h.replace("-", " ")).lower()
+    return not any(w.lower() in known for w in word.split() if len(w) > 3)
 
 
 # Capitalised words that may stand just before a place's own name without being part of a longer name.

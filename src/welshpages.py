@@ -373,6 +373,8 @@ def split(pages, base_url, lang_boot, lang_js, tidy_title, tidy_desc):
                         '<meta property="og:locale" content="cy_GB">', 1)
         cy = cy.replace(f'<meta property="og:url" content="{en_url}">', f'<meta property="og:url" content="{cy_url}">', 1)
         cy = cy.replace(f'"{base_url}{name}"', f'"{cy_url}"').replace('"inLanguage":["en","cy"]', '"inLanguage":"cy"').replace('"inLanguage": ["en", "cy"]', '"inLanguage": "cy"')
+        # the Welsh page's own WebPage entry has the Welsh address; the subject (#main) stays shared (whole-site audit, 16 Dec 2026, M03)
+        cy = cy.replace(f'"{base_url}{name}#page"', f'"{cy_url}#page"')
         cy = cy.replace(lang_boot, boot_cy, 1).replace(lang_js, SWITCH_JS, 1)
         cy = re.sub(r'<link rel="canonical" href="[^"]*">\n', lambda m: f'<link rel="canonical" href="{cy_url}">\n' + alt, cy, count=1)
         cy = re.sub(r'<meta property="og:image:alt" content="[^"]*">', lambda m: f'<meta property="og:image:alt" content="{_html.escape(title)}">', cy, count=1)

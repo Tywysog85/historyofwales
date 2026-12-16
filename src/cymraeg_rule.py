@@ -90,6 +90,11 @@ RULES = [   # (name, pattern, replacement); order matters
     # the text, not the people (top-100 grammar review, 7 Dec 2026): "the Welsh of Peniarth MS 17", "English beside the Welsh"
     ("the Welsh of a manuscript", re.compile(r"\b([Tt]he) Welsh(?= of (?:Peniarth|Llanstephan|Hendregadredd|Cardiff MS|Jesus College|the Myvyrian|the (?:Red|White|Black) Book|the Book of|many old)\b)"), r"\1 Cymraeg"),
     ("beside the Welsh = the text", re.compile(r"\b((?:English|Hebrew|Latin|translations?|words|Library),? (?:set |printed )?beside) the Welsh\b(?! (?:on|in) \d| (?:army|forces|troops|princes?))"), r"\1 the Cymraeg"),
+    # the text again (whole-site audit, 16 Dec 2026, M09): "the Welsh of each poem", "the Welsh on this page",
+    # "the Welsh of the lawbook", "the Welsh with John Pughe's English translation" are words on a page, not the people
+    ("the Welsh = the text (2)", re.compile(r"\b([Tt])he Welsh(?= (?:of (?:each|every) (?:poem|song|text|line|verse|stanza|englyn|charm|cure|remedy)"
+                                            r"|on (?:this|these|that) pages?\b|of the (?:lawbook|(?:later|earlier|old|first|second|two|three|four|five|six) (?:\w+ )?(?:songs?|poems?|books?|texts?|lawbooks?|manuscripts?))"
+                                            r"|with [^.;:]{0,40}?translation))"), r"\1he Cymraeg text"),
     # the people
     ("the Welsh (people)", re.compile(r"(?<!edited )(?<!translated )(?<!printed )(?<!read )(?<!copied )\b([Tt])he Welsh(?!-)" + PEOPLE_NEXT), r"\1he Cymry"),
     ("Welshmen", re.compile(r"\b(?<!The )(?<!’)Welshmen\b"), "Cymry"),

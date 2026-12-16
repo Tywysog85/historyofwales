@@ -127,7 +127,7 @@ MORE_PLACES = [
     "Two thousand years in one place: Roman forts beside the Taf, the Norman keep that Ifor Bach climbed in 1158, the castle Owain Glyndŵr took in 1404, and the Butes’ Gothic palace, given to the people of Cardiff in 1947.",
     "Dwy fil o flynyddoedd mewn un lle: caerau Rhufeinig ar lan Taf, y gorthwr Normanaidd a ddringodd Ifor Bach yn 1158, y castell a gipiodd Owain Glyndŵr yn 1404, a phalas Gothig teulu Bute, a roddwyd i bobl Caerdydd yn 1947."),
 # Four places from the Coflein records (23 November 2026; text in place_long_medieval_d.py and place_long_kings_b.py)
- _p("ewenny-priory", "Ewenny Priory", "Priordy Ewenni", "medieval", 51.489, -3.563, "1141", "cross", "",
+ _p("ewenny-priory", "Ewenny Priory", "Priordy Ewenni", "medieval", 51.48857, -3.56786, "1141", "cross", "",
     "A Norman priory built like a fortress beside the river Ewenny, founded in 1141 as a daughter house of Gloucester. Its round-arched church is the finest surviving Norman Romanesque work in this part of Wales, and its nave is still the parish church.",
     "Priordy Normanaidd wedi’i godi fel caer ger afon Ewenni, a sefydlwyd yn 1141 yn ferch-dŷ i Gaerloyw. Ei eglwys fwâu crwn yw’r gwaith Romanésg Normanaidd gorau sydd wedi goroesi yn y rhan hon o Gymru, ac mae corff yr eglwys yn dal yn eglwys y plwyf."),
  _p("st-dogmaels-abbey", "St Dogmaels Abbey", "Abaty Llandudoch", "medieval", 52.081, -4.681, "1120", "cross", "",
@@ -338,7 +338,7 @@ MORE_PLACES = [
  _p("bodowyr-chambered-tomb", "Bodowyr Chambered Tomb", "Beddrod Siambr Bodowyr", "ancient", 53.189, -4.303, "New Stone Age", "dolmen", "",
     "A tomb of the first farmers on a hillock near Llangaffo, its mushroom-shaped capstone on three tall stones, with wide views of Eryri; never dug, so it still keeps its secret.",
     "Beddrod y ffermwyr cyntaf ar fryncyn ger Llangaffo, a’i faen capan ar ffurf madarchen ar dri maen tal, gyda golygfeydd eang o Eryri; ni chloddiwyd erioed, felly mae’n cadw ei gyfrinach o hyd."),
- _p("presaddfed-chambered-tomb", "Presaddfed Chambered Tomb", "Beddrod Siambr Presaddfed", "ancient", 53.299, -4.477, "New Stone Age", "dolmen", "",
+ _p("presaddfed-chambered-tomb", "Presaddfed Chambered Tomb", "Beddrod Siambr Presaddfed", "ancient", 53.29917, -4.48087, "New Stone Age", "dolmen", "",
     "Two tombs of the first farmers side by side at the southern end of Llyn Llywenan, near Bodedern, probably built in different ages; the southern one still holds up a capstone more than four metres long.",
     "Dau feddrod y ffermwyr cyntaf ochr yn ochr ym mhen deheuol Llyn Llywenan, ger Bodedern, a godwyd mewn gwahanol oesoedd yn ôl pob tebyg; mae’r un deheuol yn dal i gynnal maen capan dros bedwar metr o hyd."),
  _p("din-dryfol-chambered-tomb", "Din Dryfol Chambered Tomb", "Beddrod Siambr Din Dryfol", "ancient", 53.225, -4.405, "New Stone Age", "dolmen", "",

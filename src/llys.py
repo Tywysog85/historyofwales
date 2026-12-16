@@ -170,9 +170,11 @@ def page():
     nums = {8: ("eight", "wyth"), 9: ("nine", "naw"), 10: ("ten", "deg")}[n]
     main = (top + f'<section class="game-sec"><div class="wrap">{stage}</div></section>'
             + section(f'<ol class="ll-stops">{words}</ol>{more}', f"The {nums[0]} stops", f"Y {nums[1]} arhosfan"))
-    data = dict(stops=[dict(id=s["id"], t=list(s["t"]), p=[s["p"][0], s["p"][1]], src=[dict(t=list(SRC[k][0]), url=SRC[k][1]) for k in s.get("src", [])]) for s in STOPS],
+    import placename_rule as PLN   # the printed English place names in the live walk too (audit, 16 Dec 2026, item 49)
+    data = dict(stops=[dict(id=s["id"], t=list(s["t"]), p=[[PLN.fix_text(x) for x in s["p"][0]], s["p"][1]], src=[dict(t=list(SRC[k][0]), url=SRC[k][1]) for k in s.get("src", [])]) for s in STOPS],
                 ui={k: list(v) for k, v in UI.items()})
-    extra = (f'<script>var LLYS={json.dumps(data, ensure_ascii=False, separators=(",", ":"))};</script>\n<script>{START_JS.replace("@PANO@", _pano_js() if real else "").replace("@V@", JS_V)}</script>\n')
+    import courts as _CT
+    extra = (f'<script>var LLYS={json.dumps(data, ensure_ascii=False, separators=(",", ":"))};</script>\n' + _CT.BAR_JS + f'<script>{START_JS.replace("@PANO@", _pano_js() if real else "").replace("@V@", JS_V)}</script>\n')
     ld = {"@context": "https://schema.org", "@type": "LandmarksOrHistoricalBuildings", "name": "Llys Rhosyr",
           "description": "A royal court of the princes of Gwynedd at Niwbwrch, Ynys Môn, buried by sand in the 1330s and excavated 1992 to 1996.",
           "geo": {"@type": "GeoCoordinates", "latitude": 53.16, "longitude": -4.37}}
@@ -227,7 +229,8 @@ CSS = """
 .ll-stick i { position: absolute; left: 50%; top: 50%; width: 46px; height: 46px; margin: -23px; border-radius: 50%; background: rgba(242,193,78,.85) }
 @media (pointer: coarse) { .ll-stick { display: block } .ll-panel { bottom: auto; top: 3.6rem; max-height: 40% } .ll-help { display: none } }
 .ll-rh .ll-bar { right: 11rem }
-@media (max-width: 700px) { .ll-rh .ll-bar { right: .7rem; flex-wrap: nowrap; gap: .35rem } .ll-rh .ll-bar .btn { padding: .38rem .62rem; font-size: .8rem; white-space: nowrap } .ll-rh .ll-panel { top: 5.6rem } }
+@media (max-width: 700px) { .ll-rh .ll-bar { right: .7rem; flex-wrap: wrap; gap: .35rem } .ll-rh .ll-bar .btn { padding: .38rem .62rem; font-size: .8rem; white-space: nowrap }
+  .ll-rh .ll-panel { top: calc(var(--llbar-b, 2.7rem) + 2.9rem) } .ll-rh .ll-tab { top: calc(var(--llbar-b, 2.7rem) + .6rem) } }   /* toolbar wraps; restore button below it (audit, 16 Dec 2026, M01) */
 .ll-note { font-size: .88rem; margin-top: .7rem }
 .ll-go-row { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center }
 .ll-slow-msg { display: none } .ll-stage.slow .ll-slow-msg { display: block }
