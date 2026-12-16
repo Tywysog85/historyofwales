@@ -100,7 +100,14 @@ CY_JS = r"""<script id="hw-cy">(function () {
 # from Ifan's folder keeps them; his model and code are not touched. {id: [(old, new), ...]}; the Welsh twin goes in
 # tools/recon_cy/<id>.json under the corrected English.
 TEXT_FIXES = {
-    "dinefwr": [("associated with Rhys Gryg, who died in 1233.", "associated with Rhys Gryg, who died in 1234.")],
+    "dinefwr": [("associated with Rhys Gryg, who died in 1233.", "associated with Rhys Gryg, who died in 1234."),
+                # no doubt words in the site's voice (Ifan's rule); his model and app.js stay word for word (16 Dec 2026)
+                ("Cadw identifies the trapdoor as the probable sole access to the basement. The keep’s original height is uncertain. "
+                 "The lord’s chamber, window recesses, timber stair and household furnishings show one possible arrangement.",
+                 "Cadw records the trapdoor as the only way down to the basement. The keep’s medieval top was rebuilt as a summerhouse "
+                 "in the late 1600s. The lord’s chamber, window recesses, timber stair and household furnishings are reconstructed."),
+                ("The hearth, rushes and roof louvre illustrate how such a hall might have worked.",
+                 "The hearth, rushes and roof louvre show such a hall in use.")],
 }
 
 
