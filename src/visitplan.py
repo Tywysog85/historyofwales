@@ -238,6 +238,7 @@ HOURS = {
     "dolaucothi": ((600, 930, 1020), (600, 0, 0)),
     "penarth-fawr": ((600, 990, 1020), (600, 0, 0)),
     "orme": ((570, 930, 1020), (570, 0, 0)),
+    "margam": ((600, 870, 900), (600, 0, 0)),   # Margam Stones Museum: April to September, 10 AM to 3 PM (Cadw); closed October to March
 }
 _DAY = ((600, 930, 960), (600, 930, 960))
 # Hill walks that start in a town: daylight only, like open land (audit, 11 Dec 2026: a 1 PM start from Conwy put the
@@ -253,10 +254,10 @@ WINTER_SHUT = {"castellhenllys": [1, 2], "tretower": [1, 2], "cricieth": [1, 2, 
                # Tenby Museum open Tuesday to Friday (1 Nov to 31 Mar)
                "c-denbigh-castle": [1, 2, 3, 4], "rhuddlan": [0, 1, 2, 3, 4, 5, 6], "x-wool": [1], "tenby-museum": [0, 1, 6],
                # whole-site audit, 16 Dec 2026, H01: Blaenavon Ironworks and Denbigh Town Walls closed Monday to Thursday in winter (Cadw)
-               "blaenavon": [1, 2, 3, 4], "c-denbigh-town-walls": [1, 2, 3, 4]}
+               "blaenavon": [1, 2, 3, 4], "c-denbigh-town-walls": [1, 2, 3, 4], "margam": [0, 1, 2, 3, 4, 5, 6]}
 # Weekdays a place is shut all year (0 = Sunday): Swansea Museum and National Museum Cardiff on Mondays (except bank
 # holidays), Rhondda Heritage Park on Sundays and Mondays (evening audit, 14 Dec 2026; official pages checked that day).
-WEEK_SHUT = {"swansea-museum": [1], "national-museum-cardiff": [1], "rhondda-heritage-park": [0, 1]}
+WEEK_SHUT = {"margam": [1, 2, 4, 5], "swansea-museum": [1], "national-museum-cardiff": [1], "rhondda-heritage-park": [0, 1]}
 
 
 def hours(pid, who, entry):

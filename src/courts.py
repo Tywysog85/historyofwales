@@ -1084,7 +1084,7 @@ def page(c):
              + f'<button type="button" class="btn ll-pics" id="ll-pics">{bi("See it in pictures", "Ei weld mewn lluniau")}</button>'
              + '</p></div>'
              f'<p class="ll-fail-msg">{bi("Your browser cannot show 3D here, so here it is in pictures.", "Ni all eich porwr ddangos 3D yma, felly dyma fe mewn lluniau.")}</p></div>'
-             (f'<p class="muted ll-note">{bi("Pictures drawn in 3D on this site, from the excavation, the records and the poem. See below for what is known and what I have imagined.", "Lluniau 3D a dynnwyd ar y wefan hon, o’r cloddio, y cofnodion a’r gerdd. Gweler isod yr hyn sy’n hysbys a’r hyn a ddychmygais.")}</p>' if cid in POEM_COURTS else
+             + (f'<p class="muted ll-note">{bi("Pictures drawn in 3D on this site, from the excavation, the records and the poem. See below for what is known and what I have imagined.", "Lluniau 3D a dynnwyd ar y wefan hon, o’r cloddio, y cofnodion a’r gerdd. Gweler isod yr hyn sy’n hysbys a’r hyn a ddychmygais.")}</p>' if cid in POEM_COURTS else
               f'<p class="muted ll-note">{bi("These 3D pictures draw on archaeological evidence and the records. See below for what is known and what I have imagined.", "Mae’r lluniau 3D hyn yn seiliedig ar dystiolaeth archaeolegol a’r cofnodion. Gweler isod yr hyn sy’n hysbys a’r hyn a ddychmygais.")}</p>'))
     words = "".join(f'<li id="stop-{s["id"]}"><h3>{bi(*s["t"])}</h3>' + "".join(f"<p>{bi(a, b)}</p>" for a, b in zip(*s["p"])) + "</li>" for s in c["stops"])
     known = "".join(f"<li>{bi(a, b)}</li>" for a, b in zip(*c["known"]))

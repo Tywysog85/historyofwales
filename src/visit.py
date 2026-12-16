@@ -63,10 +63,6 @@ STATUS = {
     "llancaiach-fawr": dict(status=("Closed to regular visitors. Please check for a confirmed reopening date before travelling",
                                     "Ar gau i ymwelwyr ar hyn o bryd. Gwiriwch a oes dyddiad ailagor wedi’i gadarnhau cyn teithio"),
                             url="https://www.llancaiachfawr.co.uk/", by=("Llancaiach Fawr", "Llancaiach Fawr"), checked=("12 December 2026", "12 Rhagfyr 2026")),
-    # whole-site audit, 16 Dec 2026, H01: Cadw's page shows the museum as Closed
-    "margam": dict(status=("Margam Stones Museum is currently closed. Check Cadw before travelling",
-                           "Mae Amgueddfa Meini Margam ar gau ar hyn o bryd. Gwiriwch gyda Cadw cyn teithio"),
-                   url="https://cadw.gov.wales/visit/places-to-visit/margam-stones-museum", by=("Cadw", "Cadw"), checked=("16 December 2026", "16 Rhagfyr 2026")),
 }
 
 
@@ -126,7 +122,7 @@ VISIT = {
                     note=("A living place of pilgrimage, cared for day to day by St Winefride’s Shrine.", "Man pererindod byw, sy’n cael ei warchod o ddydd i ddydd gan Gysegrfa Gwenffrewi.")),
     "maenachwyfan": V("cadw", CADW + "maen-achwyfan-cross", "CH8 9DD", "free"),
     "margam": V("cadw", CADW + "margam-stones-museum", "SA13 2TA", "free",
-                note=("The stones museum opens on set days; the abbey church beside it is still a parish church.", "Mae amgueddfa’r cerrig ar agor ar ddyddiau penodol; mae eglwys yr abaty wrth ei hymyl yn dal yn eglwys blwyf.")),
+                note=("Margam Stones Museum is closed from October to March. From April to September it opens on Wednesdays, Saturdays, Sundays and bank holidays, 10 AM to 3 PM (Cadw). The abbey church beside it is still a parish church.", "Mae Amgueddfa Meini Margam ar gau o fis Hydref hyd fis Mawrth. O fis Ebrill hyd fis Medi mae ar agor ar ddydd Mercher, dydd Sadwrn, dydd Sul a gwyliau banc, 10 y bore hyd 3 y prynhawn (Cadw). Mae eglwys yr abaty wrth ei hymyl yn dal yn eglwys blwyf.")),
     "neathabbey": V("cadw", CADW + "neath-abbey", "SA10 7DW", "free"),
     "tintern": V("cadw", CADW + "tintern-abbey", "NP16 6SE", "ticket"),
     "llanthony": V("cadw", CADW + "llanthony-priory", "NP7 7NN", "free",
