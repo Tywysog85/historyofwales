@@ -7233,8 +7233,12 @@ def count_files(out):
     """Cloudflare Pages takes at most 20,000 files in one upload (free plan). On 30 Nov 2026 the site reached 20,160 and the
     publish failed, so the share pictures moved to their own project (CARDS_OUT). Warn at FILE_WARN, stop at FILE_STOP, so a
     thread sees it before merging rather than the hourly publish failing (SKILLS.md, "Staying under 20,000 files")."""
-    n = sum(len(fs) for _r, _d, fs in os.walk(out))
-    print(f"Files in the site: {n:,} (Cloudflare's limit is 20,000 an upload; share pictures are uploaded separately)")
+    # The photos go to their own project at publish (tools/split_photos.py, 16 Dec 2026), so they count apart.
+    n_ph = sum(len(fs) for _r, _d, fs in os.walk(os.path.join(out, "photos")))
+    n = sum(len(fs) for _r, _d, fs in os.walk(out)) - n_ph
+    print(f"Files in the site: {n:,} (Cloudflare's limit is 20,000 an upload; share pictures and the {n_ph:,} photos are uploaded separately)")
+    if n_ph > FILE_STOP:
+        raise SystemExit(f"STOP: {n_ph:,} photos, too close to the photos project's 20,000-file limit (tools/split_photos.py).")
     if n > FILE_STOP and os.environ.get("ALLOW_MANY_FILES") != "1":
         raise SystemExit(f"STOP: {n:,} files in _site, too close to Cloudflare's 20,000 limit (stop at {FILE_STOP:,}). Move a big "
                          "folder to its own Cloudflare Pages project, the way the share pictures went (SKILLS.md, \"Staying under 20,000 files\").")
@@ -7252,14 +7256,17 @@ def count_files(out):
     lines = [f"Built {datetime.datetime.now().strftime('%Y-%m-%d %H:%M')}",
              f"Files in the site: {n:,} / 20,000 (warn {FILE_WARN:,}, stop {FILE_STOP:,})",
              f"Files in the share-picture project (_cards): {n_cards:,} / 20,000" + ("" if n_cards else " (not built here)"),
+             f"Files in the photos project (photos/, split at publish): {n_ph:,} / 20,000",
              f"Largest file: {big / 1048576:.1f} MiB / 25 MiB ({big_f})", REDIRECT_CAP]
+    if n_ph > FILE_WARN:
+        lines.append(f"WARNING: {n_ph:,} photos, nearing the photos project's 20,000 limit.")
     if n_cards > 17000:
         lines.append(f"WARNING: {n_cards:,} share pictures, nearing that project's 20,000 limit.")
     if big > 20 * 1048576:
         lines.append(f"WARNING: {big_f} is {big / 1048576:.1f} MiB; Cloudflare takes no file over 25 MiB (tools/add_recon.py splits models).")
     if big > 25 * 1048576:
         raise SystemExit(f"STOP: {big_f} is {big / 1048576:.1f} MiB; Cloudflare Pages takes no file over 25 MiB.")
-    print("\n".join(lines[2:4]))
+    print("\n".join(lines[2:5]))
     os.makedirs(os.path.join(ROOT, ".cache"), exist_ok=True)
     with open(os.path.join(ROOT, ".cache", "cf_limits.txt"), "w", encoding="utf-8") as fh:
         fh.write("\n".join(lines) + "\n")

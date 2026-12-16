@@ -22,6 +22,10 @@
 #     historyofwales-cards, before the site (30 Nov 2026: with them inside, the site passed Cloudflare's
 #     20,000-files-per-upload limit and the 1 PM publish failed). The project is made on the first run if missing.
 #     (wrangler 4.150 needs --force to make a classic Pages project from a script.) A failed cards upload is logged but does not stop the site going up.
+#  8. The photos (about 5,900) move out of _site into _photos (tools/split_photos.py rewrites every photo address to
+#     https://historyofwales-photos.pages.dev) and go to their own free project, historyofwales-photos, before the
+#     site (16 Dec 2026: the site had reached 17,275 files). A failed photos upload STOPS the publish: the pages
+#     would point at photos that are not there.
 # A lock older than 50 minutes is cleared (and its run stopped if it is still hanging), so a killed or
 # stuck run can never block later publishes (28 Nov 2026: a run killed at 19:13 blocked 20:00 and 22:00).
 # Log: publish.log next to this script (trimmed to stay under ~1 MB).
@@ -39,6 +43,7 @@ $DayFile  = Join-Path $Here 'last-nightly.txt'
 $Status   = Join-Path $Here 'status.json'
 $Copy     = Join-Path $Here 'site'
 $CardCopy = Join-Path $Here 'cards'
+$PhotoCopy = Join-Path $Here 'photos'
 $Wrangler = 'wrangler@4.150.0'
 
 $env:WRANGLER_SEND_METRICS = 'false'
@@ -167,6 +172,31 @@ try {
         Status 'failed' "The build stopped: $lastLine" $head; return
     }
     Log "Build OK: $lastLine"
+
+    # The photos to their own project first (step 8), so the pages that point at them find them.
+    if (Test-Path "$Repo\tools\split_photos.py") {
+        $split = & $Python tools/split_photos.py 2>&1
+        if ($LASTEXITCODE -ne 0) { Log "Photos split FAILED: $(($split | Select-Object -Last 6) -join ' | ')"; Status 'failed' 'Moving the photos out of the site failed.' $head; return }
+        Log "Photos split: $(($split | Select-Object -First 3) -join ' | ')"
+        robocopy "$Repo\_photos" $PhotoCopy /MIR /NFL /NDL /NJH /NJS /NP /R:2 /W:5 | Out-Null
+        if ($LASTEXITCODE -ge 8) { Log "Copying _photos failed (robocopy $LASTEXITCODE)."; Status 'failed' 'Copying the photos failed.' $head; return }
+        $photosOk = $false
+        for ($try = 1; $try -le 4; $try++) {
+            $pout = npx --yes $Wrangler pages deploy $PhotoCopy --project-name historyofwales-photos --branch main --commit-dirty=true --commit-hash $head 2>&1 | Out-String
+            if ($LASTEXITCODE -eq 0 -and $pout -match 'Deployment complete') { $photosOk = $true; break }
+            if ($pout -match 'not found|does not exist|8000007|non-interactive') {
+                Log 'Making the Cloudflare Pages project historyofwales-photos (first run).'
+                npx --yes $Wrangler pages project create historyofwales-photos --production-branch main --force 2>&1 | Out-Null
+                continue
+            }
+            Start-Sleep -Seconds (20 * $try)
+        }
+        if (-not $photosOk) {
+            Log "Photos upload FAILED, so the site was not uploaded:$((($pout -split "`n") | Where-Object { $_ -match '\S' } | Select-Object -Last 6) -join ' | ')"
+            Status 'failed' 'The photos did not upload to their own Cloudflare project, so the site was not published.' $head; return
+        }
+        Log "Photos uploaded ($((Get-ChildItem $PhotoCopy -Recurse -File).Count) files, historyofwales-photos)."
+    }
 
     # Private copy for the upload.
     robocopy "$Repo\_site" $Copy /MIR /NFL /NDL /NJH /NJS /NP /R:2 /W:5 | Out-Null
