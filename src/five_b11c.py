@@ -58,7 +58,7 @@ _c("f11c-wrexham-minera", ("Wrexham Heritage", "Treftadaeth Wrecsam"), "Minera L
     "(City Shaft) engine house is the site of the visitor centre, and the old workings are now a country park.",
     "Sefydlwyd Cwmni Mwyngloddio Mwynglawdd yn 1845 gan John Taylor a’i Feibion; caeodd y mwynfeydd yn 1914; mae "
     "tŷ injan Siafft y Ddôl (City Shaft) yn safle’r ganolfan ymwelwyr, a’r hen weithfeydd bellach yn barc gwledig."),
-   "https://www.wrexhamheritage.wales/minera-lead-mines/")
+   "https://web.archive.org/web/20260812023712/https://www.wrexhamheritage.wales/minera-lead-mines/")
 _c("f11c-coflein-meadow", ("Coflein", "Coflein"), "Meadow Shaft Engine House, Minera Lead Mines (NPRN 33679)", _COFLEIN,
    ("The Cornish pumping engine house at Meadow Shaft was built in 1857 for a 42-inch pumping engine; the engine was "
     "scrapped in 1910, and the building is now part of the country park.",

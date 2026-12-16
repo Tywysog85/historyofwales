@@ -171,7 +171,7 @@ LONG["cymerau"] = dict(
         "Bu farw Maredudd ap Rhys yn Nryslwyn ar 27 Gorffennaf 1271.[[cite:dn-lloyd2-dinefwr]] Ei fab, Rhys ap Maredudd, oedd yr olaf o linach yr Arglwydd Rhys i ymladd dros Ddinefwr, yng ngwrthryfel 1287.[[cite:g19-dwb-rhysapm,dn-morris-1287]]",
         "Bum mlynedd ar hugain wedi Cymerau, ym Mehefin 1282, bu ymladd eto ger Llandeilo Fawr, islaw’r un graig yn Ninefwr.[[cite:dn-morris-1277]]",
         "## Y ffynonellau",
-        "Daw hanes y frwydr o ddau gronicl Cymreig ac un Saesneg. Yr Annales Cambriae, yr anodau Lladin a gadwyd yng Nghymru, sy’n rhoi’r hanes llawnaf, ddydd wrth ddydd, ac yn enwi Coed Llathen a Chymerau ill dau. Fe’u hargraffwyd ym 1860, dan olygyddiaeth John Williams ab Ithel.[[cite:dn-ac-1257]]",
+        "Daw hanes y frwydr o ddau gronicl Cymreig ac un Saesneg. Yr Annales Cambriae, y blwyddnodion Lladin a gadwyd yng Nghymru, sy’n rhoi’r hanes llawnaf, ddydd wrth ddydd, ac yn enwi Coed Llathen a Chymerau ill dau. Fe’u hargraffwyd ym 1860, dan olygyddiaeth John Williams ab Ithel.[[cite:dn-ac-1257]]",
         "Yn Gymraeg y mae Brut y Tywysogion, Cronicl y Tywysogion, ac mae testun Llyfr Coch Hergest yn enwi Cymerau yn ei eiriau ei hun.[[cite:b3g-brut-1257a]] Mae Matthew Paris, yn ysgrifennu yn St Albans, yn adrodd sut yr edrychai’r newydd o Loegr.[[cite:dn-paris-1257]]",
         "Ar gyfer rhyfel diweddarach yn yr un dyffryn, profodd yr hanesydd J. E. Morris yr Annales wrth gofnodion y brenin a chael eu ffeithiau ‘yn gywir bob amser’.[[cite:b3g-morris-dryslwyn]]",
         "## Rhagor am Ddinefwr",

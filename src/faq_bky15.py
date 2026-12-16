@@ -86,7 +86,7 @@ FAQ = {
         ("What was the customary acre of Breconshire?",
          "An acre of 3,920 square yards: a perch of seven yards squared, twenty perches to a quarter and four quarters to the acre. The statute acre was 4,840 square yards. Meredith Jones gave fields in both, and noted that the Welsh erw was twice the customary acre.",
          "Beth oedd erw arfer sir Frycheiniog?",
-         "Erw o 3,920 llath sgwâr: clwyd o saith llath sgwâr, ugain clwyd i chwarter a phedwar chwarter i’r erw. Roedd yr erw statud yn 4,840 llath sgwâr. Rhoddai Meredith Jones gaeau yn y ddau, a nododd fod yr erw Gymreig ddwywaith yr erw arfer."),
+         "Erw o 3,920 llath sgwâr: clwyd o 49 llath sgwâr, ugain clwyd i chwarter a phedwar chwarter i’r erw. Roedd yr erw statud yn 4,840 llath sgwâr. Rhoddai Meredith Jones gaeau yn y ddau, a nododd fod yr erw Gymreig ddwywaith yr erw arfer."),
         ("What do his maps show of the Usk commons?",
          "Compared with Robert Johnson’s atlas of 1587, his survey of 1760 shows cottages spreading on the commons: nine on Ffawyddog had become 26, sixteen on Coed-yr-Ynis twenty, and about 35 stood on the Myarth, where only four houses remained by the 1880s.",
          "Beth a ddengys ei fapiau am gomins Wysg?",

@@ -19,7 +19,7 @@ FAQ = {
         ("Has Craig Gwrtheyrn been excavated?",
          "No. Gardner’s plans of 1932 are marked unexcavated, and in 1973 there was still no excavated evidence from the hill. Cadw dates the fort to the Iron Age by its form and protects it as a scheduled monument of national importance.",
          "A gloddiwyd Craig Gwrtheyrn?",
-         "Naddo. Nodir cynlluniau Gardner yn 1932 heb eu cloddio, ac yn 1973 nid oedd tystiolaeth o gloddio ar y bryn o hyd. Mae Cadw yn dyddio’r gaer i Oes yr Haearn o’i ffurf ac yn ei gwarchod fel heneb gofrestredig o bwys cenedlaethol."),
+         "Naddo. Mae cynlluniau Gardner o 1932 yn nodi na chloddwyd y gaer, ac yn 1973 nid oedd tystiolaeth o gloddio ar y bryn o hyd. Mae Cadw yn dyddio’r gaer i Oes yr Haearn o’i ffurf ac yn ei gwarchod fel heneb gofrestredig o bwys cenedlaethol."),
         ("Is it the same place as Nant Gwrtheyrn?",
          "No. Nant Gwrtheyrn is a valley under Yr Eifl in Llŷn, in the north-west. Craig Gwrtheyrn is a hillfort on the Teifi in the south-west. Both keep the name of Gwrtheyrn, king of the Britons.",
          "Ai’r un lle â Nant Gwrtheyrn ydyw?",

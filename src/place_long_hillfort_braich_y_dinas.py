@@ -124,7 +124,7 @@ CITES["bydn-hughes1923"] = src(
     "more intensive occupation in the second century; thanks to the Penmaenmawr and North Wales Granite Co.",
     "Talodd grant o hanner can punt am gloddio yn hydref 1922, gyda Goronwy ap Griffith yn gwersylla ar y mynydd; "
     "denarii Nerva, Trajan a Hadrian, a adnabuwyd gan Willoughby Gardner; llestri Samaidd o ddiwedd y ganrif gyntaf neu "
-    "ddechrau’r ail, a ddyddiwyd gan Dr Wheeler; llawer darn o amfforâu yng nghwt T2, wedi’u taflu o Segontium neu "
+    "ddechrau’r ail, a ddyddiwyd gan Dr Wheeler; llawer o ddarnau o amfforâu yng nghwt T2, wedi’u taflu o Segontium neu "
     "Kanovium mae’n debyg; troellau gwerthyd, breuanau llaw, glain gwydr fel rhai Moel Trigarn a Segontium; mae’r "
     "dystiolaeth o blaid byw dwysach yn yr ail ganrif; diolch i’r Penmaenmawr and North Wales Granite Co.",
     url=_WJ + "4718179/4730517/276")
@@ -479,7 +479,7 @@ LONG["braich-y-dinas"] = dict(
         "chwe darn arian o rhwng y rhagfuriau allanol a chanol, lle mae’n ymddangos bod y teuluoedd cyfoethocaf yn byw.[[cite:bydn-coflein]] "
         "Denarii arian Nerva, Trajan a Hadrian oedd y darnau arian, ymerawdwyr y blynyddoedd 96 hyd 138 OC, a adnabuwyd "
         "gan Willoughby Gardner, a dyddiodd Dr Wheeler y dysglau Samaidd i ddiwedd y ganrif gyntaf neu ddechrau’r ail.[[cite:bydn-hughes1923]] "
-        "Roedd llawer darn o amfforâu, llestri storio mawr y byd Rhufeinig, yng nghwt T2, a thybiai Hughes eu bod fwy na "
+        "Roedd llawer o ddarnau o amfforâu, llestri storio mawr y byd Rhufeinig, yng nghwt T2, a thybiai Hughes eu bod fwy na "
         "thebyg wedi’u taflu o’r caerau yn Segontium neu Kanovium.[[cite:bydn-hughes1923]]",
         "Darllenodd Hughes y dystiolaeth yn blaen. Roedd y crochenwaith ar ei ben ei hun, ysgrifennodd, yn profi bod pobl "
         "yn byw yn y gaer yn ystod y cyfnod Rhufeinig, ac mae’n ymddangos bod y bobl ar delerau da â’r llywodraethwyr "

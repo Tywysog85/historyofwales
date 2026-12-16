@@ -346,7 +346,7 @@ LONG["Caradog fights the invasion"] = dict(
                    "Ymgyrchoedd Rhufain ym Mhrydain o OC 43 hyd 84: deugain mlynedd cyn i’r llengoedd ddal Cymru.", 2240, 4186),
     },
     en=[
-        "In AD 43 the emperor Claudius sent four legions across the sea to take Britain. Waiting for them was Caradog, son of King Cynfelyn, with his brother Togodumnus. Caradog would fight Rome until AD 51, first in the south-east and then from the mountains of Wales, and his name would live for ever in the memory of the Cymry.[[cite:g37-lloyd-conquest,ro-dio60]]",
+        "In AD 43 the emperor Claudius sent four legions across the sea to take Britain. Waiting for them was Caradog, son of King Cynfelyn, with his brother Togodumnus. Caradog would fight Rome until AD 51, first in south-east Britain and then from the mountains of Wales, and his name would live for ever in the memory of the Cymry.[[cite:g37-lloyd-conquest,ro-dio60]]",
         "|| When | AD 43",
         "|| Where | The south-east of Britain, at a great river and at the Thames",
         "|| Who | Caradog and Togodumnus, sons of Cynfelyn, against Aulus Plautius and four legions",

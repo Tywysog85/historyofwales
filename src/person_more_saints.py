@@ -14,7 +14,7 @@ def cyw(title, note_en, note_cy):
 # ---------------------------------------------------------------- Patrick
 CITES["pxs-pat"] = wp("Saint Patrick", "Saint_Patrick",
     "His Biblical quotations are a mixture of the Old Latin version and the Vulgate, completed in the early 5th century, suggesting he was writing at the point of transition from Old Latin to Vulgate; the annals record that in 553 the relics of Patrick were placed sixty years after his death in a shrine by Colum Cille.",
-    "Mae ei ddyfyniadau o’r Beibl yn gymysgedd o’r hen fersiwn Ladin a’r Fwlgat, a gwblhawyd yn gynnar yn y 5ed ganrif, sy’n awgrymu ei fod yn ysgrifennu ar adeg y newid o’r hen Ladin i’r Fwlgat; mae’r anodau’n cofnodi i greiriau Padrig gael eu gosod mewn creirfa gan Colum Cille yn 553, drigain mlynedd wedi ei farw.")
+    "Mae ei ddyfyniadau o’r Beibl yn gymysgedd o’r hen fersiwn Ladin a’r Fwlgat, a gwblhawyd yn gynnar yn y 5ed ganrif, sy’n awgrymu ei fod yn ysgrifennu ar adeg y newid o’r hen Ladin i’r Fwlgat; mae’r blwyddnodion’n cofnodi i greiriau Padrig gael eu gosod mewn creirfa gan Colum Cille yn 553, drigain mlynedd wedi ei farw.")
 CITES["pxs-pat-cy"] = cyw("Sant Padrig",
     "Churches dedicated to Patrick in Wales include St Patrick’s, Cardiff; St Patrick’s, Llyswyry, Newport (1962–3); the Church of St David and St Patrick, Haverfordwest (1871–2); Our Lady and St Patrick, Maesteg; St Patrick’s, Pencarreg; and St Patrick’s, Llanbadrig, Anglesey.",
     "Ymhlith yr eglwysi a gysegrwyd i Badrig yng Nghymru mae Eglwys Sant Padrig, Caerdydd; Eglwys Sant Padrig, Llyswyry, Casnewydd (1962–3); Eglwys Dewi Sant a Sant Padrig, Hwlffordd (1871–2); Eglwys Ein Harglwyddes a Sant Padrig, Maesteg; Eglwys Sant Padrig, Pencarreg; ac Eglwys Sant Padrig, Llanbadrig, Ynys Môn.")

@@ -6,7 +6,10 @@ Left alone: headings, links, quotes and old texts, source titles and lists (cite
 a phrase already followed by "(", and a paragraph that already names the region or a county or kingdom in it.
 A bare "in the south-east" / "yn y de-ddwyrain" (Ifan, 30 Nov: "finish them") gets its region too, but only as a place
 ("in/of/across the north-east" before a full stop, comma, "and", "where" ...), never "to/from the south-east" (a direction),
-and never in a paragraph about a castle's towers, a county's or parish's own corners, or a land outside Wales."""
+and never in a paragraph about a castle's towers, a county's or parish's own corners, or a land outside Wales.
+Nor (outside audit, 16 Dec 2026, M02) in a paragraph about a fort's gate or entrance, a tomb's chamber, a window, a view,
+farms of one district, the commotes of a cantref or Anglesey, roads branching from a town, or Britain-wide or Roman-Empire
+events (Caesar, Constantine, the Claudian invasion, Cornwall's Celliwig and Geraint, Strathclyde); the Library's old books keep their words."""
 import re
 
 EN = [
@@ -32,6 +35,8 @@ CY_BARE = [(re.compile(_CY_BARE.format(d)), r, n) for d, (_, r, n) in zip(
 # a paragraph about a building's corners, a county's own parts, or a land outside Wales keeps a bare compass word
 _BARE_SKIP = re.compile(r"\b(?:tower|towers|ward|gatehouse|corner|bailey|slope|rampart|wall|nave|chancel|tŵr|thŵr|dŵr|ward|cornel|porthdy|beili|llethr|mur|"
                         r"of the county|of the parish|of the island|of the town|of the forest|views?|golygfeydd|Long Mynd|coalfield|y sir|y plwyf|yr ynys|maes glo|"
+                        r"gates?|entrances?|fynedfa|mynedfa|facing|wynebu|chamber|siambr|windows?|ffenestr|ffenestri|farms?|fferm|ffermydd|olygfa|golygfa|branched|commotes?|cwmwd|cymydau|Anglesey|Môn|Fôn|"
+                        r"Caesar|Cesar|Constantine|Cystennin|Empire|Ymerodraeth|Claudius|Togodumnus|Plautius|invasion|goresgyniad|Thames|Medway|Celliwig|Geraint|Strathclyde|Cumbria|Ely|Dover|"
                         r"England|Lloegr|Dumnonia|Cornwall|Cernyw|Devon|Dyfnaint|Scotland|Alban|Ireland|Iwerddon|Europe|Ewrop|America|Brittany|Llydaw|Gaul|Dyrham|Deorham|West Saxons|Sacsoniaid y Gorllewin|their kin|eu tylwyth|Dumnonii)\b")
 _MAIN = re.compile(r"<main\b.*?</main>", re.S)
 _BLOCK = re.compile(r"<(p|li|td|dd|figcaption)(\s[^>]*)?>(.*?)</\1>", re.S)
@@ -83,7 +88,7 @@ def fix_page(name, text):
         return text
     cy = name.startswith("cy/")
     rules, bare = (CY, CY_BARE) if cy else (EN, EN_BARE)
-    if "/library/" in name or name.startswith(("en/texts/", "cy/testunau/")):
+    if "/library/" in name or name.startswith(("en/texts/", "cy/testunau/", "library-", "cy/library-", "cy/llyfrgell-")):
         bare = ()   # old texts keep their own words
     return _MAIN.sub(lambda m: _fix_main(m.group(0), rules, bare), text, count=1)
 

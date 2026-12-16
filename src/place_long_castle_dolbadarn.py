@@ -97,7 +97,7 @@ CITES["db-lloyd-1263"] = _s(
      "king’s and was promised the cantrefs of Rhufoniog and Dyffryn Clwyd; Lloyd notes that the Chester annals say Dafydd "
      "was anxious to bring about the freeing of his brother Owain.",
      "Yng ngwanwyn 1263, a rhyfel y barwniaid ar fin torri yn Lloegr, gadawodd Dafydd ochr ei frawd am ochr y brenin, ac "
-     "addawyd iddo gantrefi Rhufoniog a Dyffryn Clwyd; noda Lloyd fod anodiadau Caer yn dweud bod Dafydd yn awyddus i sicrhau "
+     "addawyd iddo gantrefi Rhufoniog a Dyffryn Clwyd; noda Lloyd fod blwyddnodion Caer yn dweud bod Dafydd yn awyddus i sicrhau "
      "rhyddid ei frawd Owain."),
     url=_LL)
 

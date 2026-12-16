@@ -203,7 +203,7 @@ _c("p0212a-lloyd-morgeneu", ("Lloyd, 1911", "Lloyd, 1911"), _LT1 + ", chapter X,
     "Denid ysbeilwyr y ddegfed ganrif yn bennaf gan ysbail y mynachlogydd; ymosodwyd ar Fynyw (Tyddewi) yn 982, 988 a "
     "999, ac yn 988 ar gyfres gyfan o noddfeydd, gan gynnwys Llanbadarn Fawr, Llandudoch, Llanilltud a Llancarfan; caethion "
     "ar gyfer y fasnach gaethweision oedd llawer o’r ysbail; yn 999 ysbeiliwyd Tyddewi a lladdwyd ei hesgob Morgeneu; seiliwyd y cronicl yn llawysgrif "
-    "Harley 3859 ar yr anodiadau a gedwid drwy’r cyfnod hwn yn Nhyddewi."),
+    "Harley 3859 ar yr blwyddnodion a gedwid drwy’r cyfnod hwn yn Nhyddewi."),
    _LLOYD1)
 
 _c("p0212a-lloyd-william", ("Lloyd, 1911", "Lloyd, 1911"), _LT2 + ", chapter XI, pp. 393–394", _LLOYDBY,
@@ -328,7 +328,7 @@ ADD["person:dewi-sant"] = dict(
         "Ni ddaeth eglwys Dewi i ben gyda Dewi. Am bum can mlynedd wedi ei farw eisteddai llinach o esgobion yn ei gadair ym "
         "Mynyw, a chadwai’r gymuned yno gof y Brytaniaid yn ogystal â chof eu sant. Dangosodd Lloyd fod y cronicl Cymreig "
         "hynaf sydd ar glawr, yr un a gopïwyd i lawysgrif Harley 3859 yn nheyrnasiad Owain ap Hywel Dda, wedi ei seilio ar yr "
-        "anodiadau a gedwid flwyddyn wrth flwyddyn yn Nhyddewi. Ysgrifennwyd llawer o’r hyn a wyddys am Gymru gynnar, gan "
+        "blwyddnodion a gedwid flwyddyn wrth flwyddyn yn Nhyddewi. Ysgrifennwyd llawer o’r hyn a wyddys am Gymru gynnar, gan "
         "gynnwys marw Rhodri Mawr a brwydrau’r brenhinoedd, am y tro cyntaf yn nyffryn Alun. [[cite:p0212a-lloyd-morgeneu]]",
         "!! holy-st-davids-bishops",
         "Roedd gwŷr y tŷ hwnnw’n byw yn ôl rheol Dewi ymhell wedi ei farw, a glynasant wrthi drwy amseroedd caled. "

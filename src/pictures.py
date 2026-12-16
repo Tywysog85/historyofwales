@@ -682,7 +682,7 @@ EXTRA.update({
     "Chronical of the Princes (f.260).jpg": ("Medieval scribe; National Library of Wales, Peniarth MS 20", "CC0", _CC0,
         "A page of Brut y Tywysogion in Peniarth 20", "Tudalen o Frut y Tywysogion yn Peniarth 20"),
     "Catgualart fili' catguolaum obiit.png": ("Medieval scribe; British Library, Harley MS 3859", "Public domain", _PD,
-        "The Annals of Wales in Harley 3859, the oldest copy of the History of the Britons", "Anodau Cymru yn Harley 3859, y copi hynaf o Hanes y Brythoniaid"),
+        "The Annals of Wales in Harley 3859, the oldest copy of the History of the Britons", "Blwyddnodion Cymru yn Harley 3859, y copi hynaf o Hanes y Brythoniaid"),
     "Liber Landavensis binding.png": ("Medieval craftsman; National Library of Wales", "CC0", _CC0,
         "The binding of the Book of Llandaf", "Rhwymiad Llyfr Llandaf"),
     "Llyfr Gwyn Rhydderch f. 45 r. Beginning of Macsen Wledig.png": ("Medieval scribe; National Library of Wales", "CC0", _CC0,

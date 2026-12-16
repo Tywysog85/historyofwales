@@ -217,7 +217,7 @@ END_EN = [
     "-> kings-dyfed.html | The kingdom of Dyfed",
     "-> era-saints.html | The next age: the Age of the Saints",
     "## The Years of Roman Wales",
-    "|| AD 43 | The Roman army lands in Britain; Caradog and his brother Togodumnus lead the fight in the south-east",
+    "|| AD 43 | The Roman army lands in Britain; Caradog and his brother Togodumnus lead the fight in south-east Britain",
     "|| AD 47–48 | Ostorius Scapula marches against the Deceangli; the war in Wales begins",
     "|| AD 48–51 | Caradog leads the Silures and Ordovices; taken to Rome, he speaks before Claudius and is set free",
     "|| AD 52 | The Silures defeat a Roman legion under Manlius Valens",
