@@ -32,7 +32,7 @@ CITES["ddl-coflein-fort"] = src(
     "under a metre of windblown sand which began to bury the site about 1,100 years ago; Iron Age construction with "
     "occupation into the Roman period; finds of Black Burnished ware, Samian, Roman coins and an intaglio. The name from "
     "Lleu Llaw Gyffes, ‘din’ meaning fort. Later a golf course and part of the defences of RAF Llandwrog. CHERISH work "
-    "2017-23 (over €5.9 million of EU funds, led by RCAHMW): surveys, a laser scan of the cliff, Mesolithic peat to the "
+    "2017-23 (EU funds of about £5 million (over 5.9 million euros), led by RCAHMW): surveys, a laser scan of the cliff, Mesolithic peat to the "
     "west showing the sea over half a mile further west, a rope-access dig on the cliff in 2019; excavations by Gwynedd "
     "Archaeological Trust 2019, 2021 and 2022: a 13-metre roundhouse, one of the largest dug in Wales, with a rectangular "
     "hearth and a doorway paved with slate, Roman coins and quernstones, red Samian perhaps from trade with Segontium; its "
@@ -286,10 +286,10 @@ LONG["dinas-dinlle"] = dict(
         "in low winter light picked out very low earthworks inside the fort that cannot be seen from the ground.[[cite:ddl-coflein-fort]]",
         "## The CHERISH Project",
         "In 2017 the fort became one of the chief sites of CHERISH, a project on climate, heritage and the coast shared "
-        "between Wales and Ireland, led by the Royal Commission and paid for with more than 5.9 million euros of European "
+        "between Wales and Ireland, led by the Royal Commission and paid for with about £5 million (more than 5.9 million euros) of European "
         "funds. Over six years its teams surveyed every bank of the fort with satellite instruments, flew drones over it "
         "again and again, scanned the cliff face with a laser to measure each fall, and took cores from the wetlands "
-        "around it to read the past of the landscape.[[cite:ddl-coflein-fort]] In June 2019 archaeologists hung on ropes "
+        "around it to read the past of the landscape.[[cite:ddl-coflein-fort,money-boe-eur]] In June 2019 archaeologists hung on ropes "
         "from the cliff to record the layers exposed in its face, and in October 2019 they cut twelve trenches through the "
         "ridges of shingle at Morfa Dinlle to learn how and when they formed.[[cite:ddl-coflein-fort]]",
         "## The First Dig",
@@ -444,10 +444,10 @@ LONG["dinas-dinlle"] = dict(
         "yng ngolau isel y gaeaf gloddiau isel iawn y tu mewn i’r gaer na ellir eu gweld o’r ddaear.[[cite:ddl-coflein-fort]]",
         "## Prosiect CHERISH",
         "Yn 2017 daeth y gaer yn un o brif safleoedd CHERISH, prosiect ar hinsawdd, treftadaeth a’r arfordir a rannwyd rhwng "
-        "Cymru ac Iwerddon, dan arweiniad y Comisiwn Brenhinol ac wedi’i ariannu â dros 5.9 miliwn ewro o gronfeydd Ewropeaidd. "
+        "Cymru ac Iwerddon, dan arweiniad y Comisiwn Brenhinol ac wedi’i ariannu â thua £5 miliwn (dros 5.9 miliwn ewro) o gronfeydd Ewropeaidd. "
         "Dros chwe blynedd bu ei dimau’n arolygu pob clawdd o’r gaer ag offerynnau lloeren, yn hedfan dronau drosti dro ar ôl "
         "tro, yn sganio wyneb y clogwyn â laser i fesur pob cwymp, ac yn codi creiddiau o’r gwlyptiroedd o’i chwmpas i ddarllen "
-        "gorffennol y tirlun.[[cite:ddl-coflein-fort]] Ym mis Mehefin 2019 bu archaeolegwyr yn hongian ar raffau o’r clogwyn i "
+        "gorffennol y tirlun.[[cite:ddl-coflein-fort,money-boe-eur]] Ym mis Mehefin 2019 bu archaeolegwyr yn hongian ar raffau o’r clogwyn i "
         "gofnodi’r haenau yn ei wyneb, ac ym mis Hydref 2019 torasant ddeuddeg ffos drwy gribau graean Morfa Dinlle i ddysgu sut "
         "a phryd y ffurfiwyd hwy.[[cite:ddl-coflein-fort]]",
         "## Y Cloddio Cyntaf",
