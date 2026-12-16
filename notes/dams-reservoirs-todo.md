@@ -28,10 +28,10 @@ Every new page: a 10-minute read (2,200+ English words) in English and Cymraeg, 
 
 ### Tier 2: the valley reservoirs that served the towns
 - [x] Taf Fawr: Beacons, Cantref and Llwyn-on (1890s–1926, for Cardiff), live 15 Dec: /en/places/taf-fawr
-- [ ] Taf Fechan: Pontsticill and Pentwyn (1863, 1927, for Merthyr)
-- [ ] Upper and Lower Neuadd (Brecon Beacons, for Merthyr)
-- [ ] Talybont Reservoir (1939, for Newport)
-- [ ] Usk Reservoir (1955, for Llanelli)
+- [x] Taf Fechan: Pontsticill and Pentwyn (1863, 1927, for Merthyr), live 16 Dec: /en/places/taf-fechan
+- [x] Upper and Lower Neuadd (Brecon Beacons, for Merthyr), live 16 Dec: /en/places/neuadd-reservoirs
+- [x] Talybont Reservoir (1939, for Newport), live 16 Dec: /en/places/talybont-reservoir
+- [x] Usk Reservoir (1955, for Swansea), live 16 Dec: /en/places/usk-reservoir
 - [ ] Crai (Cray) Reservoir (1907, for Swansea)
 - [ ] Grwyne Fawr (1912–1928; high in the Black Mountains, the navvies' village)
 - [ ] Llyn Fawr, Rhigos (1912; the Late Bronze Age / Early Iron Age hoard found while it was dug)

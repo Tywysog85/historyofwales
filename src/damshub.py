@@ -11,7 +11,7 @@ def setup(build_globals):
     g.update(build_globals)
 
 
-PLACES = ["vyrnwy", "taf-fawr", "elan", "eigiau", "trawsfynydd", "claerwen", "ffestiniog-stwlan", "nant-y-moch", "llandegfedd", "celyn", "clywedog", "llys-y-fran", "brianne", "brenig", "electric-mountain", "cardiff-bay-barrage"]   # oldest first
+PLACES = ["taf-fechan", "vyrnwy", "taf-fawr", "neuadd-reservoirs", "elan", "eigiau", "trawsfynydd", "talybont-reservoir", "claerwen", "usk-reservoir", "ffestiniog-stwlan", "nant-y-moch", "llandegfedd", "celyn", "clywedog", "llys-y-fran", "brianne", "brenig", "electric-mountain", "cardiff-bay-barrage"]   # oldest first
 
 READS = [  # (link, label EN, label CY, title EN, title CY, line EN, line CY)
     ("story-llanwddyn.html", "Long read", "Erthygl", "The Drowning of Llanwddyn and Lake Vyrnwy", "Boddi Llanwddyn a Llyn Efyrnwy",
