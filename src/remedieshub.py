@@ -13,6 +13,15 @@ def setup(build_globals):
 
 # (link, label EN, label CY, title EN, title CY, line EN, line CY), newest first
 CURES = [
+    ("story-remedies-head-and-sleep.html", "Long read", "Erthygl", "Head, Sleep and the Falling Sickness", "Pen, Cwsg a’r Haint Digwydd",
+     "Cures for headache, sleeplessness, the falling sickness and madness, and the well of Ffynnon Degla.",
+     "Meddyginiaethau at ddolur pen, diffyg cwsg, yr haint digwydd a gwallgofrwydd, a Ffynnon Degla."),
+    ("story-remedies-ears-teeth-and-throat.html", "Long read", "Erthygl", "Ears, Teeth, Mouth and Throat", "Clustiau, Dannedd, Ceg a Gwddf",
+     "Deafness, the toothache and the worm in the tooth, quinsy and hoarseness, and the toothache charms.",
+     "Byddardod, y ddannoedd a’r pryf yn y dant, y ceg-gornwyd a chrygni, a swynion y ddannoedd."),
+    ("story-remedies-eyes.html", "Long read", "Erthygl", "Eyes and Sight", "Llygaid a Golwg",
+     "The eye cures of the Physicians, from the Red Book’s seven enemies of the eye to the eye-wells of Wales.",
+     "Meddyginiaethau llygaid y Meddygon, o saith gelyn y llygad yn y Llyfr Coch i ffynhonnau llygaid Cymru."),
     ("story-remedies-oxymel.html", "Long read", "Erthygl", "Honey, Vinegar, Mead and Ale: Oxymel and the Kitchen Cures", "Mêl, Finegr, Medd a Chwrw: Ocsimel a Meddyginiaethau’r Gegin",
      "Oxymel, honey boiled with vinegar, and the cures of the Physicians built on honey, mead, ale and whey.",
      "Ocsimel, mêl wedi’i ferwi gyda finegr, a meddyginiaethau’r Meddygon a seiliwyd ar fêl, medd, cwrw a maidd."),

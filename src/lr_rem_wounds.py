@@ -234,7 +234,7 @@ P_CY = [
     "Mae The Physicians of Myddvai (1861) John Pughe, y Gymraeg a’r Saesneg ochr yn ochr, am ddim ar yr Internet Archive ac yn llawn yn fy Llyfrgell. Mae Welsh Medieval Law (1909) A. W. Wade-Evans yn rhoi Cyfraith Hywel Dda yn y ddwy iaith. Mae gan Y Bywgraffiadur Cymreig hanes Rhys Gryg a meddygon esgyrn teulu Thomas.",
 ]
 
-STORY = dict(id="remedies-wounds", era="medieval", art="book", mins=12, figs={},
+STORY = dict(id="remedies-wounds", era="medieval", art="book", mins=14, figs={},
   people=["meddygon-myddfai", "rhys-gryg", "hugh-owen-thomas"],
   places=["dinefwr"],
   links=[("person-meddygon-myddfai.html", "The Physicians of Myddfai", "Meddygon Myddfai"),

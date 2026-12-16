@@ -215,7 +215,7 @@ P_CY = [
     "Mae The Physicians of Myddvai, a gyfieithwyd gan John Pughe ac a olygwyd gan John Williams ab Ithel i Gymdeithas Llawysgrifau Cymreig yn 1861, yn rhoi Cymraeg a Saesneg pob meddyginiaeth, gyda’r diarhebion a chwedl Llyn y Fan Fach; mae am ddim ar yr Internet Archive ac yn Llyfrgell y wefan hon. Mae Welsh Medieval Law (1909) A. W. Wade-Evans yn rhoi’r cyfreithiau am wenyn, y meddydd a meddyg y llys yn Gymraeg ac yn Saesneg. Mae The Four Ancient Books of Wales (1868) William F. Skene yn argraffu’r Gododdin a Llyfr Taliesin, gyda chyfieithiadau, yn ei ddwy gyfrol.",
 ]
 
-STORY = dict(id="remedies-oxymel", era="medieval", art="book", mins=12, figs={},
+STORY = dict(id="remedies-oxymel", era="medieval", art="book", mins=14, figs={},
   people=["meddygon-myddfai", "hywel-dda", "aneirin", "john-dillwyn-llewelyn"],
   places=[],
   links=[("library-meddygon-myddfai.html", "The Physicians of Myddfai in the Library", "Meddygon Myddfai yn y Llyfrgell"),
