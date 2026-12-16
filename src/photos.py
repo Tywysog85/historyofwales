@@ -184,6 +184,9 @@ PLACE_PHOTOS.update({
  "canovium-roman-fort": ("Eglwys Caerhun and the Roman Fort of Canovivim - geograph.org.uk - 598841.jpg", "Caerhun church and the site of the Roman fort of Canovium above the Conwy", "Eglwys Caerhun a safle caer Rufeinig Canovium uwchben afon Conwy", "Eric Jones, CC BY-SA 2.0"),
  "nidum-roman-fort": ("Remains of Roman Fort of Nidum (Neath) - geograph.org.uk - 202248.jpg", "The stone footings of the Roman fort of Nidum at Neath", "Sylfeini carreg caer Rufeinig Nidum yng Nghastell-nedd", "Cedwyn Davies, CC BY-SA 2.0"),
  "caersws-roman-fort": ("Embankment, Roman Fort, Caersws - geograph.org.uk - 4623774.jpg", "A bank of the Roman fort in the village of Caersws", "Clawdd y gaer Rufeinig ym mhentref Caersŵs", "N Chadwick, CC BY-SA 2.0"),
+ # day 12 (16 December 2026): the houses (src/place_long_tudor_d.py), pictures from _research/day12/pictures.json
+ "plas-newydd-anglesey": ("Plas Newydd Anglesey House NW view.jpg", "Plas Newydd from the north-west, the house of the Marquesses of Anglesey on the Menai Strait", "Plas Newydd o’r gogledd-orllewin, cartref Ardalyddion Môn ar lan Afon Menai", "Waterborough, CC BY-SA 3.0"),
+ "aberconwy-house": ("Aberconwy House - view from NE.jpg", "Aberconwy House on the corner of Castle Street and High Street, Conwy: stone below, jettied timber above", "Tŷ Aberconwy ar gornel Stryd y Castell a’r Stryd Fawr, Conwy: carreg oddi tano, pren bargodol uwchben", "Tom Parnell, CC BY-SA 4.0"),
 })
 
 # Group B castles: each src/place_long_castle_bNN.py may carry PHOTOS = {place id: (file, caption en, caption cy, credit)}

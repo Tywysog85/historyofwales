@@ -377,6 +377,13 @@ MORE_PLACES = [
  _p("caersws-roman-fort", "Caersws Roman Forts", "Caerau Rhufeinig Caersŵs", "roman", 52.517, -3.432, "AD 70", "arches", "",
     "Two Roman forts in the upper Severn valley, the earlier at Llwyn-y-Brain seen only from the air and the later still banked in the village, the hub of Rome’s roads through the country of the Ordovices, with a settlement of streets and a temple.",
     "Dwy gaer Rufeinig yn nyffryn Hafren uchaf, y gynharaf yn Llwyn-y-Brain i’w gweld o’r awyr yn unig a’r ddiweddarach â’i chloddiau yn y pentref o hyd, canolbwynt ffyrdd Rhufain drwy wlad yr Ordoficiaid, ag anheddiad o strydoedd a theml."),
+ # day 12 (16 December 2026), two great houses from the Coflein and Cadw records in _research/day12/ (text in src/place_long_tudor_d.py)
+ _p("plas-newydd-anglesey", "Plas Newydd, Anglesey", "Plas Newydd, Môn", "revival", 53.202, -4.216, "1783–99", "crown", "",
+    "The Gothick mansion of the Marquesses of Anglesey on the Menai Strait, rebuilt by John Cooper of Beaumaris, James Wyatt and Joseph Potter around a hall-house of the Griffiths of Penrhyn, with New Stone Age tombs in its park and Rex Whistler’s last and largest mural in its dining room.",
+    "Plasty Gothig Ardalyddion Môn ar lan Afon Menai, a ailgodwyd gan John Cooper o Fiwmares, James Wyatt a Joseph Potter o gwmpas neuadd-dŷ Gruffyddiaid y Penrhyn, â beddrodau Oes Newydd y Cerrig yn ei barc a murlun olaf a mwyaf Rex Whistler yn ei ystafell fwyta."),
+ _p("aberconwy-house", "Aberconwy House, Conwy", "Tŷ Aberconwy, Conwy", "glyndwr", 53.282, -3.828, "1420", "house", "",
+    "The one house left of the medieval borough of Conwy, a merchant’s house of stone and jettied timber by the Lower Gate, built from oak felled in 1417–20: one of the oldest securely dated houses in Wales, later a temperance hotel and now the National Trust’s.",
+    "Yr unig dŷ ar ôl o fwrdeistref ganoloesol Conwy, tŷ masnachwr o gerrig a phren bargodol wrth y Porth Isaf, a godwyd o dderw a gwympwyd yn 1417–20: un o’r tai hynaf yng Nghymru a ddyddiwyd yn sicr, yn westy dirwest wedyn ac yn eiddo i’r Ymddiriedolaeth Genedlaethol heddiw.")
 ]
 
 # Group B castles (Ifan, 23 November 2026): each src/place_long_castle_bNN.py may carry its new places as
