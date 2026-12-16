@@ -461,11 +461,13 @@ def redirects(names):
                   "/cy/llysoedd /cy/3d/ 301", "/cy/llysoedd/ /cy/3d/ 301", "/cy/llysoedd/* /cy/3d/:splat 301"]
     # Library books taken off the site because they call the Welsh Celts (Ifan, 18 November 2026): their pages go to the
     # library's own page. Never add these books back (EDITORIAL.md, "Britons, not Celts").
+    # One exact rule per book and chapter (16 Dec 2026, was 14 * rules): the full list of their old pages, from the book
+    # files deleted in PR 685, is REMOVED_BOOKS. A slash on the end is dropped by the page-not-found page.
     if "library.html" in names:
-        for book in REMOVED_BOOKS:
+        for book, chapters in REMOVED_BOOKS.items():
             for lang, name in (("en", "library.html"), ("cy", "cy/library.html")):
                 folder = SECTIONS["library"][0 if lang == "en" else 1]
-                rules.append(f"/{lang}/{folder}/{book}* {url_for(name)} 301")
+                rules += [f"/{lang}/{folder}/{slug} {url_for(name)} 301" for slug in [book] + [f"{book}-{c}" for c in chapters.split()]]
     return rules
 
 
@@ -492,9 +494,32 @@ ROOT_PICTURES = sorted(f for f in os.listdir(os.path.join(os.path.dirname(os.pat
                        if re.search(r"\.(png|webp|jpe?g|svg|ico|gif)$", f))
 
 
-# Library books removed for calling the Welsh Celts (Ifan, 18 November 2026); their old addresses forward (above).
-REMOVED_BOOKS = ("celtic-folklore", "gomer", "church-of-the-cymry", "hanes-cenedl-y-cymry", "cymry-of-76",
-                 "ecclesiastical-antiquities", "british-goblins")
+# Library books removed for calling the Welsh Celts (Ifan, 18 November 2026), each with its chapter ids as they were
+# when the books came off (src/library_texts/<book>.json at commit 4b69242b); their old addresses forward (above).
+REMOVED_BOOKS = {
+    "celtic-folklore": """
+        part-1 part-2 part-3 part-4 part-5 part-6 part-7 part-8 part-9 part-10 part-11 part-12 part-13 part-14
+        part-15 part-16 part-17 part-18 part-19 part-20 part-21 part-22 part-23 part-24 part-25 part-26""",
+    "gomer": """
+        letter-to-his-countrymen thought-conditional words-being-mind-senses quotations-from-bards
+        appendix-hellas-britain-2""",
+    "church-of-the-cymry": """
+        ancient-britain-druids saint-garmon-hallelujah-victory welsh-bishops-augustine normans-first-norman-bishop
+        gerald-wales after-fall-llywelyn edward-vi-mary bishop-william-morgan-welsh charles-i william-mary-anne
+        george-iii-george-iv victoria""",
+    "hanes-cenedl-y-cymry": """
+        darlith-1 darlith-2 darlith-3-1 darlith-3-2 darlith-4 darlith-5-1 darlith-5-2 darlith-6-1 darlith-6-2
+        darlith-7-1 darlith-7-2 darlith-8-1 darlith-8-2 darlith-8-3 darlith-9-1 darlith-9-2 darlith-10 darlith-11
+        darlith-12 darlith-13-14 darlith-15""",
+    "cymry-of-76": """
+        preface appendix-notes-on-history appendix-david-jones-sir samuel-jenkins-letter-on
+        st-david-benevolent-society""",
+    "ecclesiastical-antiquities": """
+        preface introduction-bardism-2 coming-christianity councils-arles-sardica-ariminum defenders-faith
+        submission-church founding-endowment-churches monasteries relation-to-other-churches festivals-fasts""",
+    "british-goblins": """
+        part-1 part-2 part-3 part-4 part-5 part-6 part-7 part-8 part-9 part-10 part-11 part-12""",
+}
 
 
 # The page a folder without its own page sends people to (redirects() above).
@@ -506,6 +531,61 @@ def _rule_regex(src):
     s = "(?P<splat>.*)".join(re.escape(p) for p in src.split("*"))
     s = re.sub(r":([A-Za-z]\w*)", lambda m: f"(?P<{m.group(1)}>[^/]+)", s)
     return re.compile("^" + s + "$")
+
+
+# Cloudflare Pages limits (developers.cloudflare.com/pages/configuration/redirects/): 2,000 exact rules, 100 with * or
+# :name, 1,000 characters a line. The build warns well before them (outside redirect audit, 15 Dec 2026; SKILLS.md).
+EXACT_MAX, PATTERN_MAX, LINE_MAX = 2000, 100, 1000
+EXACT_WARN = ((1900, "REVIEW NEEDED"), (1800, "HIGH WARNING"), (1600, "WARNING"))
+PATTERN_WARN = ((96, "REVIEW NEEDED"), (90, "HIGH WARNING"), (80, "WARNING"))
+
+
+def _is_pattern(src):
+    return "*" in src or bool(re.search(r":[A-Za-z]", src))
+
+
+def read_redirects(text):
+    """Reads the whole final _redirects. Returns (rules to check with check_redirects(), problems, capacity report).
+    The 200 lines (Google's and Yandex's check files) are rewrites, not forwards, so they are counted but not checked."""
+    rules, probs, seen, n_exact, n_pat, longest, after_pat = [], [], {}, 0, 0, 0, False
+    for i, line in enumerate(text.splitlines(), 1):
+        s = line.strip()
+        if not s or s.startswith("#"):
+            continue
+        longest = max(longest, len(s))
+        bits = s.split()
+        if len(bits) not in (2, 3) or not bits[0].startswith("/") or (len(bits) == 3 and bits[2] not in ("200", "301", "302", "303", "307", "308")):
+            probs.append(f"line {i} is not 'from to status' with a status Cloudflare takes: {s}")
+            continue
+        if len(s) > LINE_MAX:
+            probs.append(f"line {i} is longer than {LINE_MAX} characters")
+        src, dst = bits[0], bits[1]
+        if src in seen:
+            probs.append(f"{src} has two rules (line {seen[src]} and line {i}); Cloudflare uses only the first")
+        seen[src] = i
+        if _is_pattern(src):
+            n_pat, after_pat = n_pat + 1, True
+        else:
+            n_exact += 1
+            if after_pat:
+                probs.append(f"line {i}: exact rule after a * or :name rule (Cloudflare would count it as one of the 100)")
+        if src == dst.split("?")[0]:
+            probs.append(f"{src} forwards to itself")
+        if len(bits) == 3 and bits[2] == "200":
+            continue
+        rules.append(f"{src} {dst}")
+    if n_exact > EXACT_MAX or n_pat > PATTERN_MAX:
+        probs.append(f"too many rules: {n_exact} exact (most {EXACT_MAX}), {n_pat} with * or :name (most {PATTERN_MAX})")
+    rep = ["CLOUDFLARE REDIRECT CAPACITY (whole _site/_redirects)",
+           f"  Exact rules:    {n_exact} / {EXACT_MAX}  ({EXACT_MAX - n_exact} left)",
+           f"  Pattern rules:  {n_pat} / {PATTERN_MAX}  ({PATTERN_MAX - n_pat} left)",
+           f"  Longest line:   {longest} / {LINE_MAX} characters"]
+    for n, limits, kind in ((n_exact, EXACT_WARN, "exact"), (n_pat, PATTERN_WARN, "pattern (* or :name)")):
+        for at, word in limits:
+            if n >= at:
+                rep.append(f"  {word}: {n} {kind} rules, near Cloudflare's limit. Free some before adding more (SKILLS.md, \"Redirect space\").")
+                break
+    return rules, probs, "\n".join(rep)
 
 
 def check_redirects(rules, names, served):
@@ -537,7 +617,7 @@ def check_redirects(rules, names, served):
         elif f.endswith(".html"):
             real.add("/" + f[:-5])
     for p in sorted(real):
-        if go(p) is not None:
+        if go(p) is not None and not (p.endswith("/index.html") and go(p) == p[:-len("index.html")]):   # /cy/index.html -> /cy/: one address per home page
             probs.append(f"{p} is a real file or page, but a rule would send it to {go(p)}")
     for name in names:
         if name.endswith(".html") and name not in STAY and _parts(name)[1] != "index" and "/" + name not in real:
