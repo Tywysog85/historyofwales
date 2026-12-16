@@ -142,7 +142,7 @@ FAQ = {
         ("Was truck against the law?",
          "Yes. The Truck Act of 1831 required the wages of iron workers and coal and ironstone miners to be paid in coin. But in 1850 many companies outwitted it: a shopkeeper traded on the company’s behalf, and a workman cashed his order at the cashier, then handed the same coin back at the counter. Convictions, The Morning Chronicle wrote, were very rarely heard of in south Wales.",
          "A oedd y tryc yn erbyn y gyfraith?",
-         "Oedd. Roedd Deddf y Tryc 1831 yn mynnu talu cyflogau gweithwyr haearn a glowyr glo a mwyn haearn mewn arian. Ond yn 1850 roedd llawer o gwmnïau’n ei thwyllo: masnachai siopwr ar ran y cwmni, a newidiai gweithiwr ei archeb wrth y ariannwr, yna rhoi’r un darnau arian yn ôl wrth y cownter. Anaml iawn, ysgrifennodd The Morning Chronicle, y clywid am gollfarn yn ne Cymru."),
+         "Oedd. Roedd Deddf y Tryc 1831 yn mynnu talu cyflogau gweithwyr haearn a glowyr glo a mwyn haearn mewn arian. Ond yn 1850 roedd llawer o gwmnïau’n ei thwyllo: masnachai siopwr ar ran y cwmni, a newidiai gweithiwr ei archeb wrth yr ariannwr, yna rhoi’r un darnau arian yn ôl wrth y cownter. Anaml iawn, ysgrifennodd The Morning Chronicle, y clywid am gollfarn yn ne Cymru."),
         ("What did the colliers tell The Morning Chronicle in 1850?",
          "A collier of Cwm Brain said the monthly pay often ran to ten or thirteen weeks, and that what cost fifteen shillings in Pontypool cost a pound at the shop. A collier at Cwm Tillery said he had once gone six or seven months without a penny in money. One man whose child had died sold a shop-note’s flour to pay the gravedigger.",
          "Beth a ddywedodd y glowyr wrth The Morning Chronicle yn 1850?",

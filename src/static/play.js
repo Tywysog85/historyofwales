@@ -172,7 +172,7 @@
   /* ================= Welsh names ================= */
   if (kind === "names") {
     var SN = {
-      jones: ["John’s child. From the Welsh ‘Siôn’ or ‘Ioan’ with an English -s. The most common surname in Wales.", "Plentyn John. O ‘Siôn’ neu ‘Ioan’ gydag -s Saesneg. Y cyfenw mwyaf cyffredin yng Nghymru."],
+      jones: ["John’s child. Jones comes from Jon or Jone, forms of John, with the ending -s. The most common surname in Wales.", "Plentyn John. Daw Jones o Jon neu Jone, ffurfiau ar John, gyda’r terfyniad -s. Y cyfenw mwyaf cyffredin yng Nghymru."],
       williams: ["William’s child. ‘Gwilym’ in Welsh.", "Plentyn William, sef Gwilym."],
       davies: ["David’s child, from ‘Dafydd’ and its pet form ‘Dai’. The patron saint’s name.", "Plentyn Dafydd, a’i ffurf anwes ‘Dai’. Enw’r nawddsant."],
       evans: ["Evan’s child. ‘Ifan’ or ‘Ieuan’ is the Welsh form of John.", "Plentyn Ifan neu Ieuan, ffurf Gymraeg ar John."],

@@ -2410,7 +2410,7 @@ def prose(pars, cls="prose", figs=None, hids=None, cy=False):
         glance = [a for a in pars[:first] if a.startswith("|| ")]
         links = [a for a in pars if a.startswith("-> ")]
         if glance:
-            tail = ["### " + ("Yn Gryno" if cy else "At a Glance")] + glance
+            tail = ["### " + ("Cipolwg" if cy else "At a Glance")] + glance
         pars = [a for i, a in enumerate(pars) if not a.startswith("-> ") and not (i < first and a.startswith("|| "))]
     for a in pars + tail + [""]:
         if a.startswith("|| "):
@@ -2929,6 +2929,9 @@ def _heads(pars):
     return [CITE.strip(a[3:]).strip() for a in pars if a.startswith("## ")]
 
 
+KEEP_HEAD_IDS = {"the-first-woman-elected-to-the-board": "the-first-woman-on-the-board"}   # Liza Burgess (audit, 16 Dec 2026, M17)
+
+
 def head_ids(x):
     """Anchor ids for a long read's sections, made from the English headings so that the English and Welsh pages share
     them (story-druids.html#taught-in-greek-letters and cy/story-druids.html#taught-in-greek-letters are the same
@@ -2946,7 +2949,7 @@ def head_ids(x):
             if sl and len(sl) + len(t) > 40:
                 break
             sl = f"{sl}-{t}" if sl else t
-        sl = sl or "section"
+        sl = KEEP_HEAD_IDS.get(sl, sl or "section")   # a renamed heading keeps its old anchor, so shared links still work
         base, n = sl, 2
         while sl in seen:
             sl, n = f"{base}-{n}", n + 1
@@ -4167,7 +4170,7 @@ def then_and_now_page():
 GAMES = [
  ("ride-glyndwr.html", "ride", "Ride with Glyndŵr, 1400", "Marchogaeth gyda Glyndŵr, 1400", "Answer Owain Glyndŵr’s call as a longbowman, a bard or a rider, and choose your way through the rising.", "Atebwch alwad Owain Glyndŵr fel saethwr bwa hir, bardd neu farchog, a dewiswch eich ffordd drwy’r gwrthryfel.", "A story you choose", "Stori rydych chi’n ei dewis", "medieval"),
  ("daily.html", "daily", "Daily challenge", "Her y dydd", "One event, six guesses to find the year. A new one every day, and a streak to keep.", "Un digwyddiad, chwe chynnig i ddyfalu’r flwyddyn. Un newydd bob dydd, a rhediad i’w gadw.", "Every day", "Bob dydd", "medieval"),
- ("school-trails.html", "school", "School trails and quizzes", "Llwybrau a chwisiau ysgol", "Walk through six pages of Welsh history, then take a quiz that marks itself. For ages 7 to 14.", "Cerddwch drwy chwe thudalen o hanes Cymru, yna gwnewch gwis sy’n marcio’i hun. I oed 7 i 14.", "Ages 7 to 14", "Oed 7 i 14", "saints"),
+ ("school-trails.html", "school", "School trails and quizzes", "Llwybrau a chwisiau ysgol", "Follow six or twelve stops in Welsh history, then take a quiz that marks itself. For ages 7 to 14.", "Dilynwch lwybr o chwe neu ddeuddeg arhosfan drwy hanes Cymru, yna gwnewch gwis sy’n marcio’i hun. I oed 7 i 14.", "Ages 7 to 14", "Oed 7 i 14", "saints"),
  ("weekly-quiz.html", "weekly", "The weekly quiz", "Cwis yr wythnos", "Ten new questions every Monday, starting with the week’s anniversaries. One go each, and a leaderboard.", "Deg cwestiwn newydd bob dydd Llun, yn dechrau gyda phen-blwyddi’r wythnos. Un cynnig yr un, a thabl y goreuon.", "New every Monday", "Newydd bob dydd Llun", "glyndwr"),
  ("quiz.html", "quiz", "The quiz", "Y cwis", "Ten questions drawn from the timeline and the people, picked at random for each round.", "Deg cwestiwn o’r llinell amser a’r bobl, wedi’u dewis ar hap ar gyfer pob rownd.", "10 questions", "10 cwestiwn", "kings"),
  ("map-game.html", "map", "Where in Wales?", "Ble yng Nghymru?", "Put castles, towns and battlefields on a blank map. How close can you get?", "Rhowch gestyll, trefi a meysydd brwydr ar fap gwag. Pa mor agos allwch chi fynd?", "5 rounds", "5 rownd", "modern"),
@@ -5886,7 +5889,8 @@ def first_badge(slug):
     f = P2.FIRSTS.get(slug)
     if not f:
         return ""
-    lab = ("World first", "Y cyntaf yn y byd") if f[0] == "world" else ("Welsh first", "Y Cymro cyntaf")
+    # Cymraeg "Welsh first": the star alone, as "Y Cymro cyntaf" is wrong for a woman (whole-site audit, 16 Dec 2026, M08)
+    lab = ("World first", "Y cyntaf yn y byd") if f[0] == "world" else ("Welsh first", "")
     badge = f'<a class="first-badge" href="firsts.html#f-{slug}" data-kind="{f[0]}"><b>★ {bi(*lab)}</b> {bi(f[1], f[2])}</a>'
     src = CITE.FIRST_CITES.get(slug)
     if not src:
@@ -7907,6 +7911,9 @@ def main():
     pages = {name: CYD.fix_page(name, text, date_cy) if isinstance(text, str) else text for name, text in pages.items()}   # English date labels on Cymraeg pages (src/cy_dates_rule.py, second audit 14 Dec 2026)
     if CYD.report():
         print(CYD.report())
+    import cy_labels_rule as CYL   # "At a Glance", "Public domain" and edition notes on Cymraeg pages (whole-site audit, 16 Dec 2026)
+    pages = {name: CYL.fix_page(name, text) for name, text in pages.items()}
+    print(CYL.report())
     pages = {name: SEO.retidy_descs(text) if isinstance(text, str) and name.endswith(".html") else text for name, text in pages.items()}   # the name rules above can make a description longer ("Môn" to "Anglesey"): cut it again to 160 (audit, 14 Dec 2026)
     pages = {name: re.sub(r'href="http://(creativecommons\.org|www\.nationalarchives\.gov\.uk|nationalarchives\.gov\.uk)', r'href="https://\1', text) if isinstance(text, str) and name.endswith(".html") else text for name, text in pages.items()}   # licence links straight to https (review, 4 Dec 2026)
     pages = {name: CONTENTS.add(name, text) if isinstance(text, str) else text for name, text in pages.items()}   # a contents list on long pages (src/contents.py)

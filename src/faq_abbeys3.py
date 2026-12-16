@@ -50,8 +50,8 @@ FAQ = {
          "Pryd y caewyd yr abaty?",
          "Fe’i caewyd gan y brenin ar 27 Awst 1536, yn y don gyntaf o ddiddymiadau, pan oedd pedwar mynach a dau was ar bymtheg yn byw yno. Yn 1554 prynodd William Morgan diroedd yr abaty, a chododd ei deulu, Morganiaid Llantarnam, dŷ dros ran o’r clwysty."),
         ("What stands at Llantarnam today?",
-         "A house rebuilt in 1834–6 for Reginald John Blewitt to the design of T. H. Wyatt, listed Grade II*, with a great barn of eleven bays from the early thirteenth century. The Sisters of St Joseph of Annecy bought it in 1946 and live there today; the house is private.",
+         "A house rebuilt in 1834–6 for Reginald John Blewitt to the design of T. H. Wyatt, listed Grade II*, with a great barn of eleven bays from the early thirteenth century. The Sisters of St Joseph of Annecy bought it in 1946 and moved out in October 2023. The house is private.",
          "Beth sy’n sefyll yn Llantarnam heddiw?",
-         "Tŷ a ailgodwyd yn 1834–6 i Reginald John Blewitt i gynllun T. H. Wyatt, rhestredig Gradd II*, gydag ysgubor fawr un ar ddeg bae o ddechrau’r drydedd ganrif ar ddeg. Prynodd Chwiorydd Sant Joseff o Annecy ef yn 1946 ac maent yn byw yno heddiw; mae’r tŷ yn breifat."),
+         "Tŷ a ailgodwyd yn 1834–6 i Reginald John Blewitt i gynllun T. H. Wyatt, rhestredig Gradd II*, gydag ysgubor fawr un ar ddeg bae o ddechrau’r drydedd ganrif ar ddeg. Prynodd Chwiorydd Sant Joseff o Annecy ef yn 1946 a symud allan ym mis Hydref 2023. Mae’r tŷ yn breifat."),
     ],
 }

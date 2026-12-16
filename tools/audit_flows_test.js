@@ -67,7 +67,7 @@ async function oneStop(b) {
 
 async function mondayTest(b) {
   const SHUT = { 'c-denbigh-castle': 1, 'swansea-museum': 1, 'national-museum-cardiff': 1, 'x-wool': 1, 'tenby-museum': 1, 'rhondda-heritage-park': 1,
-                 'aberdulais-tin-works': 1, 'penrhyn': 1, 'x-plasnewydd': 1, 'x-llanerchaeron': 1, 'rhuddlan': 1 };
+                 'aberdulais-tin-works': 1, 'penrhyn': 1, 'plas-newydd-anglesey': 1, 'x-llanerchaeron': 1, 'rhuddlan': 1 };
   const ctx = await b.newContext({ viewport: { width: 1366, height: 900 } }); await ctx.addInitScript(FIXED); const p = await ctx.newPage();
   for (const q of ['Denbigh', 'Aberdulais&k=4', 'Bangor&k=5', 'Aberaeron', 'Newcastle%20Emlyn&k=4', 'Cardiff&k=5', 'Tenby&k=5', 'Pontypridd&k=4']) {
     await p.goto(BASE + 'en/visit/?from=' + q); await p.waitForSelector('#vp-out .vp-stop, #vp-out .vp-err');

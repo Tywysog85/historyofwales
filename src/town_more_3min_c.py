@@ -256,7 +256,7 @@ CITES["t3c-mw-gorseddau"] = dict(short=("Museum Wales", "Amgueddfa Cymru"), t="G
 CITES["t3c-swansea-gwenallt"] = dict(short=("Swansea University", "Prifysgol Abertawe"), t="New biography of Gwenallt by Professor Alan Llwyd launched",
     by=("Swansea University press office, 2016", "Swyddfa’r wasg Prifysgol Abertawe, 2016"),
     note=("In 1928 Gwenallt entered the chair competition at the National Eisteddfod at Treorchy on the subject ‘The Saint’; his poem was by far the best, but its frank images troubled the adjudicators, who did not award him the chair, and it caused a sensation in Wales; he published ‘Y Mynach’ and ‘Y Sant’ in a booklet that year.",
-          "Yn 1928 cystadlodd Gwenallt am y gadair yn yr Eisteddfod Genedlaethol yn Nhreorci ar y testun ‘Y Sant’; ei awdl oedd y orau o bell ffordd, ond peri trafferth i’r beirniaid a wnaeth ei delweddau plaen, ac ni roddwyd y gadair iddo, a pharodd gyffro drwy Gymru; cyhoeddodd ‘Y Mynach’ ac ‘Y Sant’ mewn llyfryn y flwyddyn honno."),
+          "Yn 1928 cystadlodd Gwenallt am y gadair yn yr Eisteddfod Genedlaethol yn Nhreorci ar y testun ‘Y Sant’; ei awdl oedd yr orau o bell ffordd, ond peri trafferth i’r beirniaid a wnaeth ei delweddau plaen, ac ni roddwyd y gadair iddo, a pharodd gyffro drwy Gymru; cyhoeddodd ‘Y Mynach’ ac ‘Y Sant’ mewn llyfryn y flwyddyn honno."),
     url="https://www-2018.swansea.ac.uk/press-office/news-archive/2016/newbiographyofgwenalltbyprofessoralanllwydlaunched.php", lang="en")
 CITES["t3c-dwb-isaacthomas"] = dict(short=("Dictionary of Welsh Biography", "Y Bywgraffiadur"), t="THOMAS, ISAAC (1911-2004), biblical scholar",
     by=("John Tudno Williams, Dictionary of Welsh Biography, National Library of Wales", "John Tudno Williams, Y Bywgraffiadur Cymreig, Llyfrgell Genedlaethol Cymru"),
@@ -281,7 +281,7 @@ ADD["town-treorchy"] = dict(en=[
     "## Eisteddfod 1928",
     "Cofir Eisteddfod Genedlaethol Treorci yn 1928 yng Nghernyw yn ogystal ag yng Nghymru. Roedd y Gernyweg yn cael ei hadfywio, yn bennaf trwy waith Henry Jenner, Ceidwad Llawysgrifau’r Amgueddfa Brydeinig, ac yn Nhreorci derbyniwyd wyth o Gernywiaid i Orsedd y Beirdd yno, ac ym mis Medi’r flwyddyn honno cyfarfu Gorsedd gyntaf Cernyw, Gorseth Kernow, yn Boscawen Un, gyda Henry Jenner yn Fardd Mawr cyntaf Cernyw.[[cite:t3c-mw-gorseddau]]",
     "## Sant Gwenallt",
-    "Yn yr un Eisteddfod cystadlodd y Gwenallt ifanc am y gadair ar y testun Y Sant. Ei awdl oedd y orau o bell ffordd, ond peri trafferth i’r beirniaid a wnaeth ei delweddau plaen, ac ni roddwyd y gadair, a pharodd y penderfyniad gyffro drwy Gymru. Cyhoeddodd Y Sant yr un flwyddyn, ac aeth yn ei flaen i fod yn un o feirdd crefyddol mawr yr iaith Gymraeg.[[cite:t3c-swansea-gwenallt]]",
+    "Yn yr un Eisteddfod cystadlodd y Gwenallt ifanc am y gadair ar y testun Y Sant. Ei awdl oedd yr orau o bell ffordd, ond peri trafferth i’r beirniaid a wnaeth ei delweddau plaen, ac ni roddwyd y gadair, a pharodd y penderfyniad gyffro drwy Gymru. Cyhoeddodd Y Sant yr un flwyddyn, ac aeth yn ei flaen i fod yn un o feirdd crefyddol mawr yr iaith Gymraeg.[[cite:t3c-swansea-gwenallt]]",
     "## Gweinidog ac ysgolhaig",
     "Ordeiniwyd Isaac Thomas yn weinidog Bethania, Treorci, yn 1938, a phriododd Sibyl Jones o’r dref. O Dreorci aeth yn ei flaen i’r Coleg Coffa yn Aberhonddu ac yna i Fangor, a daeth yn brif awdurdod ar sut y troswyd y Beibl i’r Gymraeg.[[cite:t3c-dwb-isaacthomas]]",
     "## Un o’r mwyaf",

@@ -34,8 +34,8 @@ STORY_EN = [
     "## A Small Nation, a Great Sporting Story",
     "Wales has given the world of sport far more champions than its size would suggest. From the boxing booths of the valleys to the rugby grounds of every town, sport has been one of the great shared stories of the Cymry (the Welsh) for well over a century, and the men and women on this page carried the name of Wales across the world.",
     "In 1905 Hen Wlad Fy Nhadau became the first national anthem sung before a sporting match, at Cardiff Arms Park, and that same December the Welsh rugby team beat the touring New Zealanders there. Ever since, a Welsh crowd singing the anthem has been one of the great sounds of world sport.",
-    "## Every Sport, Men and Women",
-    "The page covers every sport, and women as well as men: rugby union and rugby league, football, boxing, athletics, cycling, swimming, golf, snooker and darts, tennis, horse racing, the Paralympics and more. Liza Burgess led the first Wales women’s rugby team at Pontypool in 1987; Jess Fishlock became the most capped footballer Wales has ever had; Tanni Grey-Thompson and Nicole Cooke won gold for their country on the greatest stages of all.",
+    "## Men and Women in Welsh Sport",
+    "The sports here include rugby union and rugby league, football, boxing, athletics, cycling, swimming, golf, snooker, taekwondo and the Paralympics. Liza Burgess led the first Wales women’s rugby team at Pontypool in 1987; Jess Fishlock became the most capped footballer Wales has ever had; Tanni Grey-Thompson and Nicole Cooke won gold for their country on the greatest stages of all.",
     "## A Page for Every Great Name",
     "I am adding the great Welsh sportspeople to the site a few at a time, each with a full page in English and Cymraeg telling their story from the first club to the last great match, with the records and the sources beside them. New pages join the cards above as they go live.",
 ]
@@ -44,8 +44,8 @@ STORY_CY = [
     "## Cenedl Fach, Stori Chwaraeon Fawr",
     "Mae Cymru wedi rhoi llawer mwy o bencampwyr i fyd y campau nag y byddai ei maint yn ei awgrymu. O fythau bocsio’r cymoedd i feysydd rygbi pob tref, bu chwaraeon yn un o straeon mawr cyffredin y Cymry ers ymhell dros ganrif, a chariodd y dynion a’r menywod ar y dudalen hon enw Cymru ar draws y byd.",
     "Yn 1905 daeth Hen Wlad Fy Nhadau yn yr anthem genedlaethol gyntaf i’w chanu cyn gêm chwaraeon, ym Mharc yr Arfau, Caerdydd, ac ym mis Rhagfyr yr un flwyddyn curodd tîm rygbi Cymru dîm Seland Newydd yno. Byth ers hynny, torf Gymreig yn canu’r anthem yw un o seiniau mawr chwaraeon y byd.",
-    "## Pob Camp, Dynion a Menywod",
-    "Mae’r dudalen yn cynnwys pob camp, a menywod yn ogystal â dynion: rygbi’r undeb a rygbi’r gynghrair, pêl-droed, bocsio, athletau, beicio, nofio, golff, snwcer a dartiau, tennis, rasio ceffylau, y Gemau Paralympaidd a mwy. Arweiniodd Liza Burgess dîm rygbi cyntaf menywod Cymru ym Mhont-y-pŵl yn 1987; daeth Jess Fishlock y chwaraewr pêl-droed â’r mwyaf o gapiau a gafodd Cymru erioed; enillodd Tanni Grey-Thompson a Nicole Cooke aur i’w gwlad ar y llwyfannau mwyaf oll.",
+    "## Dynion a Menywod ym Myd Chwaraeon Cymru",
+    "Ymhlith y campau yma mae rygbi’r undeb a rygbi’r gynghrair, pêl-droed, bocsio, athletau, beicio, nofio, golff, snwcer, taekwondo a’r Gemau Paralympaidd. Arweiniodd Liza Burgess dîm rygbi cyntaf menywod Cymru ym Mhont-y-pŵl yn 1987; daeth Jess Fishlock y chwaraewr pêl-droed â’r mwyaf o gapiau a gafodd Cymru erioed; enillodd Tanni Grey-Thompson a Nicole Cooke aur i’w gwlad ar y llwyfannau mwyaf oll.",
     "## Tudalen i Bob Enw Mawr",
     "Rwy’n ychwanegu mawrion chwaraeon Cymru at y wefan ychydig ar y tro, pob un â thudalen lawn yn Saesneg a Chymraeg yn adrodd eu stori o’r clwb cyntaf i’r gêm fawr olaf, gyda’r recordiau a’r ffynonellau wrth eu hochr. Mae tudalennau newydd yn ymuno â’r cardiau uchod wrth iddynt fynd yn fyw.",
 ]

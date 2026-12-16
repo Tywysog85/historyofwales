@@ -800,7 +800,7 @@ ADD["person:marged-ferch-ifan"] = dict(
         "blynyddoedd yn ôl,’ ysgrifennodd, ‘bu yma fentrau mawr am gopr’, ac yn y creigiau ceid weithiau haenau tenau "
         "iawn o’r metel pur.[[cite:f11c-pennant-marged]] Dyma’r gweithfeydd yr oedd Marged yn cadw tafarn y Telyrniau yn "
         "eu dyddiau mawr ac yn canu i’w chwsmeriaid ddawnsio.[[cite:pv-marged-dwb]]",
-        "Y tu hwnt i’r bwlch gorweddai dau lyn Nantlle, â golygfa ardderchog o’r Wyddfa ym mhen draw’r dyffryn, y olygfa a "
+        "Y tu hwnt i’r bwlch gorweddai dau lyn Nantlle, â golygfa ardderchog o’r Wyddfa ym mhen draw’r dyffryn, yr olygfa a "
         "wnaeth yr arlunydd Richard Wilson yn enwog.[[cite:f11c-pennant-marged]] O gopr Drws-y-coed i gychod copr Llyn "
         "Padarn, rhedodd holl oes hir Marged gyda gwaith y mynyddoedd a garai.",
     ],

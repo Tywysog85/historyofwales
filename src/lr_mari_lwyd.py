@@ -25,8 +25,11 @@ _FOLK = "https://www.folkwales.org.uk/mari.html"
 _K = "lr-mari-"
 
 
-def _src(key, short_en, short_cy, t, by_en, by_cy, en, cy, url=None, lang="en"):
-    return _K + key, dict(short=(short_en, short_cy), t=t, by=(by_en, by_cy), note=(en, cy), url=url, lang=lang)
+def _src(key, short_en, short_cy, t, by_en, by_cy, en, cy, url=None, lang="en", url_cy=None):
+    d = dict(short=(short_en, short_cy), t=t, by=(by_en, by_cy), note=(en, cy), url=url, lang=lang)
+    if url_cy:
+        d["url_cy"] = url_cy
+    return _K + key, d
 
 
 def _c(*keys):
@@ -77,10 +80,11 @@ CITES = dict([
          "Ar fore Calan codai plant yn gynnar a mynd o ddrws i ddrws ag afal addurnedig, a thair ffon ynddo a bocs a chnau cyll arno, fel cludwyr lwc dda, gan ganu penillion byr yn croesawu’r Flwyddyn Newydd ac yn dymuno blwyddyn dda i’r teulu, a chael bwyd, rhoddion neu arian yn dâl; gwelir yr arfer o hyd mewn rhai ardaloedd.",
          "https://museum.wales/blog/1188/New-Year-Traditions-Collecting-Calennig/"),
     _src("fag", "St Fagans, Christmas Traditions: The Mari Lwyd", "Sain Ffagan, Traddodiadau’r Nadolig: Y Fari Lwyd",
-         "Christmas Traditions: The Mari Lwyd Performances", "St Fagans National Museum of History", "Amgueddfa Werin Cymru, Sain Ffagan",
+         "Christmas Traditions: The Mari Lwyd & Hunting of the Wren Performances", "St Fagans National Museum of History", "Amgueddfa Werin Cymru, Sain Ffagan",
          "The museum’s winter programme calls the Mari Lwyd and the Hunting of the Wren ‘unusual ancient Welsh winter traditions’ and lists the dates of its performances.",
          "Mae rhaglen aeaf yr amgueddfa yn galw’r Fari Lwyd a Hela’r Dryw yn ‘hen draddodiadau gaeaf Cymreig anarferol’ ac yn rhestru dyddiadau’r perfformiadau.",
-         "https://museum.wales/stfagans/whatson/12104/Christmas-Traditions-The-Mari-Lwyd-Performances"),
+         "https://museum.wales/stfagans/whatson/12761/Christmas-Traditions/",
+         url_cy="https://amgueddfa.cymru/sainffagan/digwyddiadau/12761/Traddodiadaur-Nadolig--Perfformiadau-Y-Fari-Lwyd-a-Helar-Dryw/"),
     _src("arch", "Archaeologia Cambrensis, 1849", "Archaeologia Cambrensis, 1849",
          "Archaeologia Cambrensis, vol. IV (1849), notes on the Abergavenny Eisteddfod", "Cambrian Archaeological Association, 1849", "Cymdeithas Hynafiaethau Cymru, 1849",
          "The Abergavenny Cymreigyddion held their fifteenth eisteddfod on 11 and 12 October 1848; the prize for the best account of the origin of the Mari Lwyd, or Pen Ceffyl, went to the Rev. W. Roberts, Baptist minister, Blaina Works.",

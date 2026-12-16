@@ -970,6 +970,15 @@ LIVE = [c for c in COURTS if c["id"] not in RETIRED]
 def pname(cid):
     """The page a tour is built as (court-<id>.html, unless PAGE_OF gives another)."""
     return PAGE_OF.get(cid, f"court-{cid}.html")
+# Measures the 3D toolbar, which wraps onto two rows on a narrow phone, so the restore button and text box sit below it
+# (whole-site audit, 16 Dec 2026, M01): sets --llbar-b on the stage to the bar's bottom edge.
+BAR_JS = ("<script>(function(){var s=document.getElementById('ll-stage');if(!s||!window.ResizeObserver)return;"
+          "function f(){var b=s.querySelector('.ll-bar');if(!b||!b.offsetHeight)return;var t=s.getBoundingClientRect().top,m=0;"
+          "[b].concat([].slice.call(s.querySelectorAll('.ll-vol'))).forEach(function(e){var r=e.getBoundingClientRect();if(r.height)m=Math.max(m,r.bottom-t);});"
+          "var v=Math.round(m)+'px';if(s.style.getPropertyValue('--llbar-b')!==v)s.style.setProperty('--llbar-b',v);}"
+          "var ro=new ResizeObserver(f);new MutationObserver(function(){var b=s.querySelector('.ll-bar');if(b&&!b._hw){b._hw=1;ro.observe(b);}f();})"
+          ".observe(s,{childList:true,subtree:true,attributes:true,attributeFilter:['class','hidden']});})();</script>\n")
+POEM_COURTS = {"sycharth", "glyndyfrdwy"}   # the courts whose 3D draws on a poem (Iolo Goch's Sycharth); the rest: excavation and records
 CASTLE_IDS = ("dolwyddelan", "dinefwr")  # stone castles: shown with the castles in 3D on courts.html (Ifan, 24 Nov 2026)
 MOUND_IDS = ()   # Sycharth and Glyndyfrdwy were a "Courts on a Mound" group for a while; Ifan put them back with the princes' courts (24 Nov 2026)
 
@@ -1064,18 +1073,21 @@ def _still_v(cid, sid):
 
 
 def page(c):
+    import placename_rule as PLN
     bi, section, hero, SITE, e = g["bi"], g["section"], g["hero"], g["SITE"], g["e"]
     cid = c["id"]
+    what = ("castle", "castell") if cid in CASTLE_IDS else ("court", "llys")   # Dolwyddelan is a castle (whole-site audit, 16 Dec 2026, item 48)
     top = hero(c["era"], f'<a href="index.html">{SITE}</a> / <a href="map.html">{bi("Places and Kingdoms", "Lleoedd a Theyrnasoedd")}</a> / <a href="courts.html">{bi("Wales in 3D", "Cymru mewn 3D")}</a>', "book",
                c["eyebrow"][0], c["eyebrow"][1], c["title"][0], c["title"][1], c["sub"][0], c["sub"][1], art="castle")
     stage = (f'<div class="ll-stage ct" id="ll-stage"><img class="ll-poster" src="court/{cid}-poster.webp?v={_still_v(cid, "poster")}" alt="" width="1200" height="675" loading="lazy" decoding="async">'
-             f'<div class="ll-start"><p>{bi("The court is drawn on your device, so it takes a moment to load. On a slow connection, look at it in pictures instead.", "Caiff y llys ei dynnu ar eich dyfais, felly mae’n cymryd eiliad i lwytho. Ar gysylltiad araf, edrychwch arno mewn lluniau yn lle hynny.")}</p>'
-             f'<p class="ll-gos"><button type="button" class="btn solid ll-go" id="ll-go">{bi("Enter the court", "Mynd i mewn i’r llys")} →</button> '
+             f'<div class="ll-start"><p>{bi(f"The {what[0]} is drawn on your device, so it takes a moment to load. On a slow connection, look at it in pictures instead.", f"Caiff y {what[1]} ei dynnu ar eich dyfais, felly mae’n cymryd eiliad i lwytho. Ar gysylltiad araf, edrychwch arno mewn lluniau yn lle hynny.")}</p>'
+             f'<p class="ll-gos"><button type="button" class="btn solid ll-go" id="ll-go">{bi(f"Enter the {what[0]}", f"Mynd i mewn i’r {what[1]}")} →</button> '
              + (f'<button type="button" class="btn solid ll-real" id="ll-real">{bi("See it as in real life (360°)", "Ei weld fel mewn bywyd go iawn (360°)")}</button> ' if _has_pano(cid) else '')
              + f'<button type="button" class="btn ll-pics" id="ll-pics">{bi("See it in pictures", "Ei weld mewn lluniau")}</button>'
              + '</p></div>'
              f'<p class="ll-fail-msg">{bi("Your browser cannot show 3D here, so here it is in pictures.", "Ni all eich porwr ddangos 3D yma, felly dyma fe mewn lluniau.")}</p></div>'
-             f'<p class="muted ll-note">{bi("Pictures drawn in 3D on this site, from the excavation, the records and the poem. See below for what is known and what I have imagined.", "Lluniau 3D a dynnwyd ar y wefan hon, o’r cloddio, y cofnodion a’r gerdd. Gweler isod yr hyn sy’n hysbys a’r hyn a ddychmygais.")}</p>')
+             + (f'<p class="muted ll-note">{bi("Pictures drawn in 3D on this site, from the excavation, the records and the poem. See below for what is known and what I have imagined.", "Lluniau 3D a dynnwyd ar y wefan hon, o’r cloddio, y cofnodion a’r gerdd. Gweler isod yr hyn sy’n hysbys a’r hyn a ddychmygais.")}</p>' if cid in POEM_COURTS else
+              f'<p class="muted ll-note">{bi("These 3D pictures draw on archaeological evidence and the records. See below for what is known and what I have imagined.", "Mae’r lluniau 3D hyn yn seiliedig ar dystiolaeth archaeolegol a’r cofnodion. Gweler isod yr hyn sy’n hysbys a’r hyn a ddychmygais.")}</p>'))
     words = "".join(f'<li id="stop-{s["id"]}"><h3>{bi(*s["t"])}</h3>' + "".join(f"<p>{bi(a, b)}</p>" for a, b in zip(*s["p"])) + "</li>" for s in c["stops"])
     known = "".join(f"<li>{bi(a, b)}</li>" for a, b in zip(*c["known"]))
     keys = []
@@ -1114,12 +1126,12 @@ def page(c):
             + section(other, *GROUP_MORE[grp])
             + section(pager))
     data = dict(name=list(c["name"]),
-                stops=[dict(id=s["id"], v=_still_v(cid, s["id"]), pv=_pano_v(cid, s["id"]), t=list(s["t"]), p=[[_plain(x) for x in s["p"][0]], [_plain(x) for x in s["p"][1]]],
+                stops=[dict(id=s["id"], v=_still_v(cid, s["id"]), pv=_pano_v(cid, s["id"]), t=list(s["t"]), p=[[PLN.fix_text(_plain(x)) for x in s["p"][0]], [_plain(x) for x in s["p"][1]]],   # the printed English place names in the live walk too (audit, 16 Dec 2026, item 49)
                             src=[[_src_name(k, False) for k in s["src"]], [_src_name(k, True) for k in s["src"]]]) for s in c["stops"]],
                 ui={k: [v[0].replace("{name}", c["name"][0]), v[1].replace("{name}", c["name"][1])] for k, v in UI.items()})
     v = g["_static_fp"](f"court-{cid}.js")
-    extra = (f'<script>var LLYS={json.dumps(data, ensure_ascii=False, separators=(",", ":"))};LLYS.id="{cid}";</script>\n'
-             '<script>' + START_JS.replace("__JS__", f"./court-{cid}.js?v={v}") + '</script>\n')
+    extra = (f'<script>var LLYS={json.dumps(data, ensure_ascii=False, separators=(",", ":"))};LLYS.id="{cid}";</script>\n' + BAR_JS
+             + '<script>' + START_JS.replace("__JS__", f"./court-{cid}.js?v={v}") + '</script>\n')
     ld = {"@context": "https://schema.org", "@type": "LandmarksOrHistoricalBuildings", "name": c["ld"]["name"], "description": c["ld"]["description"],
           "geo": {"@type": "GeoCoordinates", "latitude": c["lat"], "longitude": c["lon"]}}
     return g["page"](pname(cid), c["seo"][0], c["seo"][1], main, era=c["era"], ld=ld, active="map.html", track=f"game:court-{cid}", extra=extra)
@@ -1133,8 +1145,9 @@ CSS = """
 .ct .ll-bar { right: 11rem }
 .ct .ll-panel { max-height: calc(100% - 9.6rem) }
 @media (pointer: coarse) and (min-width: 701px) { .ct .ll-panel { top: 8.8rem; max-height: calc(100% - 9.6rem) } .ct .ll-tab { top: 8.8rem } }
-@media (max-width: 700px) { .ct .ll-bar { right: .7rem; flex-wrap: nowrap; gap: .35rem } .ct .ll-bar .btn { padding: .38rem .62rem; font-size: .8rem; white-space: nowrap } .ct .ll-panel { top: 5.6rem } }
-@media (max-width: 700px) and (pointer: coarse) { .ct .ll-panel { max-height: calc(100% - 5.6rem - 110px - 1.6rem); z-index: 2 } }   /* phones: the text box (and its Back button) stops above the walking stick (audit 14 Dec 2026) */
+@media (max-width: 700px) { .ct .ll-bar { right: .7rem; flex-wrap: wrap; gap: .35rem } .ct .ll-bar .btn { padding: .38rem .62rem; font-size: .8rem; white-space: nowrap }
+  .ct .ll-panel { top: calc(var(--llbar-b, 2.7rem) + 2.9rem) } .ct .ll-tab { top: calc(var(--llbar-b, 2.7rem) + .6rem); max-width: calc(100% - 1.4rem); white-space: normal; text-align: center } }   /* the toolbar wraps on a narrow phone; the restore button and the text box sit below its whole height (whole-site audit, 16 Dec 2026, M01) */
+@media (max-width: 700px) and (pointer: coarse) { .ct .ll-panel { max-height: calc(100% - var(--llbar-b, 2.7rem) - 2.9rem - 110px - 1.6rem); z-index: 2 } }   /* phones: the text box (and its Back button) stops above the walking stick (audit 14 Dec 2026) */
 .ct-known { display: grid; gap: .7rem; padding-left: 1.2rem; max-width: 52rem }
 .ct-known li { line-height: 1.6 }
 .ct-srcs { display: grid; gap: .8rem; padding-left: 1.4rem; max-width: 56rem; font-size: .95rem; line-height: 1.55 }

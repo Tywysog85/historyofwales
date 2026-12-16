@@ -306,7 +306,7 @@ LONG["strata-marcella"] = dict(
         "## Strata Marcella Today",
         "Today there are no visible remains of the abbey, and the site is farmland. Its layout is known from the earthworks "
         "in the field and from the excavations of 1890, and new excavations on the site were reported in 2013.[[cite:stm-mw-site]] "
-        "The abbey’s font still stands in Buttington church, Powis Castle still looks down over the valley, and the charters "
+        "A carved capital from the abbey now serves as the font in Buttington church, Powis Castle still looks down over the valley, and the charters "
         "of the monks are kept at the National Library of Wales.[[cite:stm-williams-1891,g02-cadw-powis,u0712a-dwb-gwen]]",
         "From the day in July 1170 when the monks of Whitland came to the Severn, to the spring of 1536 when the last of "
         "them left, Ystrad Marchell was the abbey of the princes of southern Powys. Owain Cyfeiliog founded it and lies in "
@@ -460,8 +460,8 @@ LONG["strata-marcella"] = dict(
         "Collections yn 1891.[[cite:stm-jones-1891,stm-williams-1891]]",
         "## Ystrad Marchell Heddiw",
         "Heddiw nid oes olion o’r abaty i’w gweld, a thir fferm yw’r safle. Mae ei gynllun yn hysbys o’r gwrthgloddiau yn y "
-        "cae ac o gloddio 1890, a chyhoeddwyd adroddiad ar gloddio newydd ar y safle yn 2013.[[cite:stm-mw-site]] Mae bedyddfaen yr "
-        "abaty’n sefyll o hyd yn eglwys Buttington, mae Castell Powys yn dal i edrych i lawr dros y dyffryn, a chedwir "
+        "cae ac o gloddio 1890, a chyhoeddwyd adroddiad ar gloddio newydd ar y safle yn 2013.[[cite:stm-mw-site]] Mae capan cerfiedig o’r "
+        "abaty’n fedyddfaen yn eglwys Buttington, mae Castell Powys yn dal i edrych i lawr dros y dyffryn, a chedwir "
         "siarteri’r mynaich yn Llyfrgell Genedlaethol Cymru.[[cite:stm-williams-1891,g02-cadw-powis,u0712a-dwb-gwen]]",
         "O’r diwrnod ym mis Gorffennaf 1170 pan ddaeth mynaich Hendy-gwyn at Hafren, hyd wanwyn 1536 pan adawodd yr olaf "
         "ohonynt, Ystrad Marchell oedd abaty tywysogion de Powys. Owain Cyfeiliog a’i sefydlodd ac sy’n gorwedd ynddo, llanwodd "

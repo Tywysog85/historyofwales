@@ -136,9 +136,6 @@ EXTRA = {
     "x-cardiffcastle": ("Cardiff Castle", "Castell Caerdydd", 51.4822, -3.1812, "castles", ("Cardiff Council", "Cyngor Caerdydd"), "https://www.cardiffcastle.com/",
                         "CF10 3RB", "ticket", "A Roman fort, a Norman keep and a Victorian dream palace in the heart of the capital.",
                         "Caer Rufeinig, gorthwr Normanaidd a phalas breuddwydiol o oes Victoria yng nghanol y brifddinas.", "cast-cardiff-castle", 120, 4),
-    "x-plasnewydd": ("Plas Newydd, Anglesey", "Plas Newydd, Ynys Môn", 53.2047, -4.2149, "culture", ("the National Trust", "yr Ymddiriedolaeth Genedlaethol"),
-                     NT + "plas-newydd-house-and-garden", "LL61 6DQ", "ticket", "The home of the Marquesses of Anglesey on the Menai Strait, with Rex Whistler’s great painted room.",
-                     "Cartref Ardalyddion Môn ar lan Afon Menai, gydag ystafell fawr Rex Whistler wedi’i pheintio.", None, 120, 3),
     # "x-tredegar" stood here: since day 7 (7 Dec 2026) Tredegar House has its own place page (place-tredegar-house.html)
     # and Visiting box (src/visit.py), so the planner takes it from there, linked to the page, instead of twice.
     "x-llanerchaeron": ("Llanerchaeron", "Llanerchaeron", 52.2167, -4.2183, "culture", ("the National Trust", "yr Ymddiriedolaeth Genedlaethol"),
@@ -164,10 +161,12 @@ KIND_FIX = {"celyn": "culture", "pontypridd-old-bridge": "work", "mold": "early"
             "c-old-beaupre-castle": "castles", "c-pont-minllyn": "work", "c-st-hilarys-chapel": "faith"}
 # Old stop ids kept for shared links: the same place under its one id (audit, 12 Dec 2026, item 3)
 ALIASES = {"x-museumcardiff": "national-museum-cardiff", "x-aberdulais": "aberdulais-tin-works", "x-waterfront": "waterfront-museum",
-           "c-dyfi-furnace": "dyfi-furnace"}
-NOT_A_STOP = {"enlli", "epynt", "penygwryd", "cerrigbach", "pontnewydd", "offasdyke"}
+           "c-dyfi-furnace": "dyfi-furnace", "x-plasnewydd": "plas-newydd-anglesey"}
+NOT_A_STOP = {"enlli", "epynt", "penygwryd", "cerrigbach", "pontnewydd", "offasdyke",
+              "electric-mountain"}   # the visitor centre closed in 2018 and was demolished (whole-site audit, 16 Dec 2026, H06)
 # How long to spend, where the rule of thumb is wrong (minutes)
-MINS = {"dinasemrys": 75, "trerceiri": 90, "caerytwr": 75, "carregcennen": 90, "stfagans": 180, "bigpit": 150, "caernarfon": 105, "conwy": 105,
+MINS = {"dinefwr": 90,   # 20 minutes up through the woods, time at the castle, 20 back (whole-site audit, 16 Dec 2026, I01)
+        "dinasemrys": 75, "trerceiri": 90, "caerytwr": 75, "carregcennen": 90, "stfagans": 180, "bigpit": 150, "caernarfon": 105, "conwy": 105,
         "caerffili": 105, "treffynnon": 45, "rhaglan": 90, "tintern": 75, "stdavids": 90, "blaenavon": 75, "orme": 75, "dolaucothi": 105, "castellhenllys": 90,
         "botanic": 120, "library": 60, "dinorwig": 60, "senedd": 45, "wmc": 30, "stadiwm": 75, "dinasbran": 120, "druids-circle-penmaenmawr": 150, "eliseg": 15, "pontcysyllte": 45, "yrysgwrn": 75, "llanystumdwy": 45,
         "rhondda-heritage-park": 90, "tenby-museum": 90}
@@ -199,7 +198,6 @@ CLOSES = {"blaenavon": 16 * 60, "penmon": 16 * 60, "bigpit": 16 * 60, "orme": 16
 # None = no set hours (a town, a church path, a site seen from the road).
 HOURS = {
     "bigpit": ((570, 900, 960), (570, 900, 960)),     # open 9:30 AM to 4 PM, last entry 3 PM (museum.wales/bigpit, 8 Dec 2026)
-    "orme": ((570, 930, 1020), (570, 930, 1005)),     # last entry 3:30 PM (greatormemines.info)
     "x-carew": ((600, 930, 1020), (660, 870, 900)),   # 11 AM to 3 PM in winter
     # audit, 12 Dec 2026, items 2 and 5: Plas Mawr closed 2 November to 28 February (Cadw); Amgueddfa Cymru 10 AM to 4 PM in
     # winter, National Museum Cardiff's galleries close at 3:45; Chirk Castle and garden close at 4 PM in December (National Trust)
@@ -227,10 +225,17 @@ HOURS = {
     "c-denbigh-castle": ((570, 990, 1020), (600, 930, 960)),
     "aberdulais-tin-works": ((600, 930, 1020), (600, 0, 0)),
     "penrhyn": ((600, 930, 1020), (600, 0, 0)),
-    "x-plasnewydd": ((600, 930, 1020), (600, 0, 0)),
+    "plas-newydd-anglesey": ((600, 930, 1020), (600, 0, 0)),
     "x-llanerchaeron": ((600, 930, 1020), (600, 0, 0)),
     "tenby-museum": ((600, 900, 960), (600, 840, 930)),
     "rhondda-heritage-park": ((600, 900, 990), (600, 900, 990)),
+    # whole-site audit, 16 Dec 2026, H01 (official pages checked that day): Dolaucothi gold mine closed for the winter
+    # (National Trust); Penarth Fawr open 1 April to 30 September only (Cadw); Great Orme Mines shut in winter except a few
+    # December weekends (greatormemines.info), so the planner never picks them in winter (the Conwy winter plan names the dates)
+    "dolaucothi": ((600, 930, 1020), (600, 0, 0)),
+    "penarth-fawr": ((600, 990, 1020), (600, 0, 0)),
+    "orme": ((570, 930, 1020), (570, 0, 0)),
+    "margam": ((600, 870, 900), (600, 0, 0)),   # Margam Stones Museum: April to September, 10 AM to 3 PM (Cadw); closed October to March
 }
 _DAY = ((600, 930, 960), (600, 930, 960))
 # Hill walks that start in a town: daylight only, like open land (audit, 11 Dec 2026: a 1 PM start from Conwy put the
@@ -244,10 +249,12 @@ WINTER_SHUT = {"castellhenllys": [1, 2], "tretower": [1, 2], "cricieth": [1, 2, 
                # evening audit, 14 Dec 2026: Denbigh Castle closed Monday to Thursday (Cadw, 2 Nov to 29 Mar); Rhuddlan Castle
                # closed every day (Cadw, 2 Nov to 24 Mar); National Wool Museum closed Mondays in winter (Museum Wales);
                # Tenby Museum open Tuesday to Friday (1 Nov to 31 Mar)
-               "c-denbigh-castle": [1, 2, 3, 4], "rhuddlan": [0, 1, 2, 3, 4, 5, 6], "x-wool": [1], "tenby-museum": [0, 1, 6]}
+               "c-denbigh-castle": [1, 2, 3, 4], "rhuddlan": [0, 1, 2, 3, 4, 5, 6], "x-wool": [1], "tenby-museum": [0, 1, 6],
+               # whole-site audit, 16 Dec 2026, H01: Blaenavon Ironworks and Denbigh Town Walls closed Monday to Thursday in winter (Cadw)
+               "blaenavon": [1, 2, 3, 4], "c-denbigh-town-walls": [1, 2, 3, 4], "margam": [0, 1, 2, 3, 4, 5, 6]}
 # Weekdays a place is shut all year (0 = Sunday): Swansea Museum and National Museum Cardiff on Mondays (except bank
 # holidays), Rhondda Heritage Park on Sundays and Mondays (evening audit, 14 Dec 2026; official pages checked that day).
-WEEK_SHUT = {"swansea-museum": [1], "national-museum-cardiff": [1], "rhondda-heritage-park": [0, 1]}
+WEEK_SHUT = {"margam": [1, 2, 4, 5], "swansea-museum": [1], "national-museum-cardiff": [1], "rhondda-heritage-park": [0, 1]}
 
 
 def hours(pid, who, entry):
@@ -264,7 +271,7 @@ def _hours(pid, who, entry):
         return HOURS[pid]
     if pid in DAYLIGHT:
         return ((0, 1170, 1230), (0, 930, 975))   # a hill walk from a town: in daylight
-    if entry in ("outside",) or who in ("town",):
+    if entry in ("outside",) or who in ("town", "local", "dcww"):
         return None
     if entry == "open" or who in ("land", "nrw"):
         return ((0, 1170, 1230), (0, 930, 975))   # open land: in daylight (a winter dusk comes soon after 4 PM)
@@ -506,7 +513,7 @@ def _mins_weight(pid, who, entry, kind):
         m, w = (45, 2) if big else (40, 1.5)
         if who in ("nt", "amg"):
             m, w = 120, 3
-    elif who == "town":
+    elif who in ("town", "local", "dcww"):
         m, w = 40, 1.2
     else:  # open land
         m, w = (30, 1.5) if kind == "early" else (40, 1.5)
@@ -621,7 +628,7 @@ def towns():
 
 
 # ---------- a day, laid out (the same rows as render() in src/static/visitplan.js) ----------
-ENTRY = {"free": ("Free entry", "Mynediad am ddim"), "ticket": ("Paid entry", "Tâl mynediad"), "open": ("Open land, free", "Tir agored, am ddim"),
+ENTRY = {"free": ("Free entry", "Mynediad am ddim"), "ticket": ("Paid entry", "Tâl mynediad"), "open": ("Open land, free", "Tir agored, am ddim"), "check": ("Check local access arrangements", "Gwiriwch y trefniadau mynediad lleol"),
          "outside": ("Seen from the road or path", "I’w weld o’r ffordd neu’r llwybr"), "partfree": ("Grounds free, some parts paid", "Y tir am ddim, tâl am rai rhannau"),
          "estate": ("Wider estate free. Admission required for the castle and garden", "Yr ystâd ehangach am ddim. Tâl mynediad i’r castell a’r ardd"),
          "church": ("Free, open in daytime", "Am ddim, ar agor yn ystod y dydd"),

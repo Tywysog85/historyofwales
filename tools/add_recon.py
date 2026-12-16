@@ -65,7 +65,7 @@ CY_JS = r"""<script id="hw-cy">(function () {
   if (!cy) return;
   var T = {"Explore in 3D": "Crwydro mewn 3D", "Orbit": "Troi", "Map": "Map", "Fullscreen": "Sgrin gyfan", "Close": "Cau",
     "Reconstruction notes": "Nodiadau’r ailgread", "Terrain credits": "Cydnabod y tir", "History of Wales": "Hanes Cymru",
-    "Loading the 3D reconstruction…": "Yn llwytho’r ailgread 3D…", 
+    "Loading the 3D reconstruction…": "Yn llwytho’r ailgread 3D…", "Opening the 3D viewer…": "Yn agor y gwyliwr 3D…", "Reading the 3D model…": "Yn darllen y model 3D…", 
     "Building the scene and loading textures…": "Yn llwytho’r ailgread 3D…", "Applying materials and shadows…": "Yn llwytho’r ailgread 3D…", "Drawing the opening view…": "Yn llwytho’r ailgread 3D…", "Preparing sunlight and sea reflections…": "Yn llwytho’r ailgread 3D…", "Preparing lighting and reflections…": "Yn llwytho’r ailgread 3D…", "Unpacking the sky image…": "Yn llwytho’r ailgread 3D…", "Unpacking geometry and textures…": "Yn llwytho’r ailgread 3D…", "Setting up the sky and daylight…": "Yn llwytho’r ailgread 3D…", "Reading the sky image…": "Yn llwytho’r ailgread 3D…",
     "__TEN__": "__TCY__", "__TENS__": "__TCYS__",
     "The 3D could not load. Please check your connection and try again.": "Methodd y 3D lwytho. Gwiriwch eich cysylltiad a rhowch gynnig arall arni."};

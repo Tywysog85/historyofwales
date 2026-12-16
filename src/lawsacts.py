@@ -266,6 +266,6 @@ REFS = {
    JOHN_DAVIES,
    (_W, "National Library of Wales", "The Laws of Hywel Dda (Peniarth 28)", "library.wales",
     "The Latin lawbook with its pictures, page by page.", "Y llyfr cyfraith Lladin a’i luniau, dudalen wrth dudalen.",
-    "https://www.library.wales/discover-learn/digital-exhibitions/manuscripts/the-middle-ages/the-laws-of-hywel-dda"),
+    "https://www.library.wales/discover-learn/digital-exhibitions/manuscripts/the-middle-ages/laws-of-hywel-dda"),
  ]),
 }

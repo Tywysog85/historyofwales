@@ -22,8 +22,8 @@ FAQ = {
     "Beth yw’r garreg wrth yr argae?", "Cofeb i frwydr Hyddgen yn haf 1401, pan drechodd mintai fach Owain Glyndŵr lu o tua 1,500 ar lethrau Pumlumon."),
    ("Was anything lost under the water?", "Capel Blaen Rheidol, built in 1865, held its last service on 7 June 1961, and 29 graves were moved to Ponterwyd. The James brothers left Nant-y-moch farm in October 1961.",
     "A gollwyd rhywbeth dan y dŵr?", "Cynhaliodd Capel Blaen Rheidol, a godwyd yn 1865, ei oedfa olaf ar 7 Mehefin 1961, a symudwyd 29 o feddau i Bonterwyd. Gadawodd y brodyr James fferm Nant-y-moch ym mis Hydref 1961."),
-   ("Can I visit?", "Yes. A mountain road from Ponterwyd reaches a car park by the dam. The Rheidol visitor centre at Cwmrheidol is free, with tours booked ahead.",
-    "Alla i ymweld?", "Gallwch. Mae ffordd fynydd o Bonterwyd yn cyrraedd maes parcio wrth yr argae. Mae canolfan ymwelwyr Rheidol yng Nghwmrheidol am ddim, a rhaid trefnu teithiau ymlaen llaw."),
+   ("Can I visit?", "Yes. A mountain road from Ponterwyd reaches a car park by the dam. The Rheidol visitor centre at Cwmrheidol is free, with tours booked ahead. The visitor centre opens daily from 10.30am to 4pm between 1 May and 30 September.",
+    "Alla i ymweld?", "Gallwch. Mae ffordd fynydd o Bonterwyd yn cyrraedd maes parcio wrth yr argae. Mae canolfan ymwelwyr Rheidol yng Nghwmrheidol am ddim, a rhaid trefnu teithiau ymlaen llaw. Mae’r ganolfan ymwelwyr ar agor bob dydd rhwng 10:30 a 16:00 o 1 Mai hyd 30 Medi."),
   ],
   "place-trawsfynydd.html": [
    ("Is Llyn Trawsfynydd a natural lake?", "No. It was made in the mid-1920s, when four concrete dams held back the Afon Prysor to feed Maentwrog hydro-electric power station, which began generating on 15 October 1928.", "Ai llyn naturiol yw Llyn Trawsfynydd?", "Nage. Fe’i gwnaed yng nghanol y 1920au, pan ddaliodd pedwar argae concrit Afon Prysor yn ôl i fwydo gorsaf drydan dŵr Maentwrog, a ddechreuodd gynhyrchu ar 15 Hydref 1928."),

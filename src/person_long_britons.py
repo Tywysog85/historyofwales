@@ -425,7 +425,7 @@ LONG["teyrnon"] = dict(
         "|| Mab maeth | Gwri Wallt Euryn, sef Pryderi",
         "|| Ei enw | O’r hen Tigernos, ‘arglwydd mawr’",
         "## Y gaseg a gollai ei hebolion",
-        "Roedd gan Teyrnon gaseg, y orau yn ei deyrnas, a ebolai bob nos Galan Mai, a phob blwyddyn diflannai’r ebol yn y nos. Un flwyddyn tyngodd y câi wybod pam. Daeth â’r gaseg i’r tŷ, arfogi, a gwylio. Ebolodd y gaseg ebol mawr braf, ac ar unwaith bu twrw mawr a daeth crafanc anferth drwy’r ffenestr a gafael yn yr ebol gerfydd ei fwng. Tynnodd Teyrnon ei gleddyf a thorri’r fraich wrth y penelin.[[cite:g01-parker-pwyll]]",
+        "Roedd gan Teyrnon gaseg, yr orau yn ei deyrnas, a ebolai bob nos Galan Mai, a phob blwyddyn diflannai’r ebol yn y nos. Un flwyddyn tyngodd y câi wybod pam. Daeth â’r gaseg i’r tŷ, arfogi, a gwylio. Ebolodd y gaseg ebol mawr braf, ac ar unwaith bu twrw mawr a daeth crafanc anferth drwy’r ffenestr a gafael yn yr ebol gerfydd ei fwng. Tynnodd Teyrnon ei gleddyf a thorri’r fraich wrth y penelin.[[cite:g01-parker-pwyll]]",
         "## Y plentyn wrth y drws",
         "Rhedodd allan i’r tywyllwch ar ôl y twrw, ond ni welai ddim. Pan ddaeth yn ôl, wrth y drws gorweddai bachgen bach wedi’i lapio mewn mantell o bali. Ni fu gan wraig Teyrnon blentyn erioed, a gofynnodd am gael cadw’r bachgen yn eiddo iddi. Bedyddiwyd ef yn Gwri Wallt Euryn, am fod ei wallt mor felyn ag aur. Rhoddwyd yr ebol a aned y noson honno i’r bachgen.[[cite:g01-parker-pwyll]]",
         "## Gwneud yr hyn oedd yn iawn",

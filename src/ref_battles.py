@@ -797,7 +797,7 @@ BATTLES += [
    "The miners of Flintshire against the soldiers", "Glowyr Sir y Fflint yn erbyn y milwyr",
    "Miners at Leeswood had protested against a mine manager who banned the Welsh language underground. When two of them were sentenced at Mold, a crowd gathered and the soldiers opened fire, killing four people. Daniel Owen wrote about it in his novel Rhys Lewis.",
    "Roedd glowyr Coed-llai wedi protestio yn erbyn rheolwr pwll a waharddodd y Gymraeg dan ddaear. Pan ddedfrydwyd dau ohonynt yn yr Wyddgrug, ymgasglodd tyrfa a thaniodd y milwyr, gan ladd pedwar o bobl. Ysgrifennodd Daniel Owen amdano yn ei nofel Rhys Lewis.",
-   ["place-mold.html", "person-daniel-owen.html", "story-protest.html"], "o"),
+   ["town-mold.html", "person-daniel-owen.html", "story-protest.html"], "o"),
  B("gallipoli1915", "Suvla Bay, Gallipoli", "Bae Suvla, Gallipoli", 1915, "August 1915 · away", "Awst 1915 · dramor", None, "modern",
    "The 53rd (Welsh) Division against the Ottoman army", "Yr 53ain Adran (Gymreig) yn erbyn byddin yr Otomaniaid",
    "The 53rd (Welsh) Division landed at Suvla Bay and went straight into the attack in the heat of the Gallipoli summer, then held the line through the autumn until the whole army was taken off the peninsula.",

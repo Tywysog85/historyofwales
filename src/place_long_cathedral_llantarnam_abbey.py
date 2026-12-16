@@ -80,6 +80,17 @@ CITES["ltm-adam-latin"] = src(
     "T. 45: bu farw John ap Gruffudd, abad ‘de Lanternane’, a adferodd ei fynachlog wedi iddi gael ei llosgi trwy ddamwain, a’i olynu gan ‘Johannes ap Hoel, ejusdem monasterii prior’; t. 103: yn yr ymosodiad ar gastell Brynbuga syrthiodd llawer o wŷr Gruffudd, ‘et presertim abbas de Lanterna’, ac yn bennaf abad Llantarnam.",
     url="https://archive.org/details/chroniconadaedeu00adamuoft", lang="la")
 
+CITES["ltm-ssj-2023"] = src(
+    "Sisters of St Joseph of Annecy", "Chwiorydd Sant Joseff o Annecy",
+    "Trustees’ report and accounts for the year to 31 December 2023 (charity 232835)",
+    "The English Province of the Congregation of the Sisters of St Joseph of Annecy Charitable Trust",
+    "Ymddiriedolaeth Elusennol Talaith Lloegr Cynulleidfa Chwiorydd Sant Joseff o Annecy",
+    "Llantarnam Abbey was sold on 22 October 2021; the sisters needing care moved to a new home in June 2023; ‘After 77 "
+    "years of residing at Llantarnam Abbey … In October 2023 we finally moved out of the Abbey.’",
+    "Gwerthwyd Abaty Llantarnam ar 22 Hydref 2021; symudodd y chwiorydd yr oedd angen gofal arnynt i gartref newydd ym "
+    "mis Mehefin 2023; ar ôl 77 mlynedd yn Llantarnam, symudodd y chwiorydd allan o’r abaty o’r diwedd ym mis Hydref 2023.",
+    url="https://opencharities.uk/ew/232835/files/2023-12-31-accounts.md")
+
 CITES["ltm-cadw-house"] = src(
     "Cadw, listed building 85246", "Cadw, adeilad rhestredig 85246", "Llantarnam Abbey, Llantarnam (Grade II*)",
     "Cadw, the Welsh Government’s historic environment service: full report for listed buildings",
@@ -107,8 +118,9 @@ LONG["llantarnam-abbey"] = dict(
         "Abaty Llantarnam, Llantarnam Abbey, was the Welsh abbey of Gwent. It was founded in 1179 by a Welsh lord of "
         "Caerleon, Hywel ab Iorwerth, with white monks from Strata Florida, and for its first years it was known simply "
         "as the abbey of Caerleon. Its monks farmed the hills of Gwent and Glamorgan, kept the shrine of Our Lady at "
-        "Penrhys, and stood by Owain Glyndŵr, and their abbot gave his life beside Owain’s men at Usk. Today a house of the "
-        "Sisters of St Joseph stands on the site, near Cwmbran.[[cite:g09-monwales-llantarnam,ltm-mw-site,ltm-mw-glyndwr]]",
+        "Penrhys, and stood by Owain Glyndŵr, and their abbot gave his life beside Owain’s men at Usk. Today the house of "
+        "Llantarnam stands on the site, near Cwmbran, home to the Sisters of St Joseph from 1946 to "
+        "2023.[[cite:g09-monwales-llantarnam,ltm-mw-site,ltm-mw-glyndwr,ltm-ssj-2023]]",
         "|| Founded | 22 July 1179[[cite:g09-monwales-llantarnam,ltm-mw-found]]",
         "|| Founder | Hywel ab Iorwerth, lord of Caerleon[[cite:g09-monwales-llantarnam,ltm-cadw-house]]",
         "|| Mother house | Strata Florida[[cite:g09-monwales-llantarnam,f21a-lloyd2-llantarnam]]",
@@ -248,12 +260,12 @@ LONG["llantarnam-abbey"] = dict(
         "eleven bays from the early thirteenth century, from the monks’ own "
         "day.[[cite:g09-monwales-llantarnam,v14c7-mw-dissolution]]",
         "In 1946 the Sisters of St Joseph of Annecy bought the house as their British headquarters, and in 1957 they built "
-        "a chapel there. They live at Llantarnam today, and the house is private.[[cite:ltm-cadw-house,g09-monwales-llantarnam]] "
+        "a chapel there. They moved out in October 2023, and the house is private.[[cite:ltm-cadw-house,ltm-ssj-2023]] "
         "Nearby stands St Michael’s, the parish church of Llanfihangel Llantarnam.[[cite:f7b-lewis-llantarnam]]",
         "Llantarnam was a Welsh gift from first to last. A Welsh lord of Caerleon gave the land, monks of Strata Florida "
         "came to pray on it, and their granges reached across the hills to the shrine of Our Lady at Penrhys. When Owain "
         "Glyndŵr rose, their abbot went out with his men and fell beside them at Usk. The abbey church has gone, but the "
-        "great barn of the monks still stands, the well at Penrhys still flows, and a house of prayer still keeps the "
+        "great barn of the monks still stands, the well at Penrhys still flows, and the house of Llantarnam still stands on the "
         "ground that Hywel ab Iorwerth gave in 1179.",
         "-> place-caerleon.html | Caerleon, the founder’s lordship",
         "-> town-caerleon.html | The town of Caerleon",
@@ -271,8 +283,8 @@ LONG["llantarnam-abbey"] = dict(
         "Abaty Llantarnam oedd abaty Cymreig Gwent. Fe’i sefydlwyd yn 1179 gan arglwydd Cymreig Caerllion, Hywel ab "
         "Iorwerth, gyda mynaich gwyn o Ystrad Fflur, ac yn ei flynyddoedd cyntaf fe’i gelwid yn syml yn abaty Caerllion. "
         "Ffermiai ei fynaich fryniau Gwent a Morgannwg, cadwent gysegrfa Mair ym Mhenrhys, a safent gydag Owain Glyndŵr, a "
-        "rhoddodd eu habad ei fywyd wrth ochr gwŷr Owain ym Mrynbuga. Heddiw saif tŷ Chwiorydd Sant Joseff ar y safle, ger "
-        "Cwmbrân.[[cite:g09-monwales-llantarnam,ltm-mw-site,ltm-mw-glyndwr]]",
+        "rhoddodd eu habad ei fywyd wrth ochr gwŷr Owain ym Mrynbuga. Heddiw saif plasty Llantarnam ar y safle, ger "
+        "Cwmbrân, cartref Chwiorydd Sant Joseff o 1946 hyd 2023.[[cite:g09-monwales-llantarnam,ltm-mw-site,ltm-mw-glyndwr,ltm-ssj-2023]]",
         "|| Sefydlu | 22 Gorffennaf 1179[[cite:g09-monwales-llantarnam,ltm-mw-found]]",
         "|| Sylfaenydd | Hywel ab Iorwerth, arglwydd Caerllion[[cite:g09-monwales-llantarnam,ltm-cadw-house]]",
         "|| Mam-dŷ | Ystrad Fflur[[cite:g09-monwales-llantarnam,f21a-lloyd2-llantarnam]]",
@@ -405,13 +417,13 @@ LONG["llantarnam-abbey"] = dict(
         "phresbyteri.[[cite:ltm-cadw-house,v14c7-mw-dissolution]] I’r gogledd saif ysgubor fawr un ar ddeg bae "
         "o ddechrau’r drydedd ganrif ar ddeg, o oes y mynaich eu hunain.[[cite:g09-monwales-llantarnam,v14c7-mw-dissolution]]",
         "Yn 1946 prynodd Chwiorydd Sant Joseff o Annecy y tŷ yn bencadlys Prydeinig iddynt, ac yn 1957 codasant gapel yno. "
-        "Maent yn byw yn Llantarnam heddiw, ac mae’r tŷ yn breifat.[[cite:ltm-cadw-house,g09-monwales-llantarnam]] Gerllaw "
+        "Symudasant allan ym mis Hydref 2023, ac mae’r tŷ yn breifat.[[cite:ltm-cadw-house,ltm-ssj-2023]] Gerllaw "
         "saif Sant Mihangel, eglwys blwyf Llanfihangel Llantarnam.[[cite:f7b-lewis-llantarnam]]",
         "Rhodd Gymreig oedd Llantarnam o’r dechrau i’r diwedd. Rhoddodd arglwydd Cymreig Caerllion y tir, daeth mynaich "
         "Ystrad Fflur i weddïo arno, ac estynnai eu maenorau dros y bryniau hyd gysegrfa Mair ym Mhenrhys. Pan gododd Owain "
         "Glyndŵr, aeth eu habad allan gyda’i wŷr a syrthio wrth eu hochr ym Mrynbuga. Mae eglwys yr abaty wedi mynd, ond "
-        "mae ysgubor fawr y mynaich yn dal i sefyll, mae’r ffynnon ym Mhenrhys yn dal i lifo, ac mae tŷ gweddi’n dal i "
-        "gadw’r tir a roddodd Hywel ab Iorwerth yn 1179.",
+        "mae ysgubor fawr y mynaich yn dal i sefyll, mae’r ffynnon ym Mhenrhys yn dal i lifo, ac mae plasty Llantarnam yn dal i "
+        "sefyll ar y tir a roddodd Hywel ab Iorwerth yn 1179.",
         "-> place-caerleon.html | Caerllion, arglwyddiaeth y sylfaenydd",
         "-> town-caerleon.html | Tref Caerllion",
         "-> town-cwmbran.html | Cwmbrân a Llantarnam",

@@ -31,7 +31,7 @@ NEW_PLACES = [
  dict(id="offasdyke", en="Offa’s Dyke", cy="Clawdd Offa", era="saints", lat=52.343, lon=-3.049, year="c. 784", ill="mtn", src="Offa%27s_Dyke",
   dEn="The great earthwork raised by King Offa of Mercia along the Welsh frontier. Long stretches survive, followed today by a national trail.",
   dCy="Y clawdd pridd mawr a godwyd gan y Brenin Offa o Fersia ar hyd ffin Cymru. Mae darnau hir wedi goroesi, a llwybr cenedlaethol yn eu dilyn heddiw."),
- dict(id="eliseg", en="Pillar of Eliseg", cy="Piler Eliseg", era="kings", lat=52.989, lon=-3.186, year="c. 850", ill="stone", src="Pillar_of_Eliseg",
+ dict(id="eliseg", en="Pillar of Eliseg", cy="Piler Eliseg", era="kings", lat=52.99205, lon=-3.18941, year="c. 850", ill="stone", src="Pillar_of_Eliseg",
   dEn="A broken stone cross near Valle Crucis, raised by Cyngen of Powys in honour of his great-grandfather Elisedd. Its worn Latin text traced the kings of Powys back to Roman times.",
   dCy="Croes garreg doredig ger Glyn y Groes, a godwyd gan Gyngen o Bowys er anrhydedd i’w hen dad-cu Elisedd. Roedd ei harysgrif Ladin dreuliedig yn olrhain brenhinoedd Powys yn ôl i oes Rhufain."),
  dict(id="maenachwyfan", en="Maen Achwyfan", cy="Maen Achwyfan", era="kings", lat=53.2987, lon=-3.3085, year="c. 1000", ill="cross", src="Maen_Achwyfan_Cross",
