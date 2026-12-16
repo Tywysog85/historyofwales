@@ -136,9 +136,6 @@ EXTRA = {
     "x-cardiffcastle": ("Cardiff Castle", "Castell Caerdydd", 51.4822, -3.1812, "castles", ("Cardiff Council", "Cyngor Caerdydd"), "https://www.cardiffcastle.com/",
                         "CF10 3RB", "ticket", "A Roman fort, a Norman keep and a Victorian dream palace in the heart of the capital.",
                         "Caer Rufeinig, gorthwr Normanaidd a phalas breuddwydiol o oes Victoria yng nghanol y brifddinas.", "cast-cardiff-castle", 120, 4),
-    "x-plasnewydd": ("Plas Newydd, Anglesey", "Plas Newydd, Ynys Môn", 53.2047, -4.2149, "culture", ("the National Trust", "yr Ymddiriedolaeth Genedlaethol"),
-                     NT + "plas-newydd-house-and-garden", "LL61 6DQ", "ticket", "The home of the Marquesses of Anglesey on the Menai Strait, with Rex Whistler’s great painted room.",
-                     "Cartref Ardalyddion Môn ar lan Afon Menai, gydag ystafell fawr Rex Whistler wedi’i pheintio.", None, 120, 3),
     # "x-tredegar" stood here: since day 7 (7 Dec 2026) Tredegar House has its own place page (place-tredegar-house.html)
     # and Visiting box (src/visit.py), so the planner takes it from there, linked to the page, instead of twice.
     "x-llanerchaeron": ("Llanerchaeron", "Llanerchaeron", 52.2167, -4.2183, "culture", ("the National Trust", "yr Ymddiriedolaeth Genedlaethol"),
@@ -164,7 +161,7 @@ KIND_FIX = {"celyn": "culture", "pontypridd-old-bridge": "work", "mold": "early"
             "c-old-beaupre-castle": "castles", "c-pont-minllyn": "work", "c-st-hilarys-chapel": "faith"}
 # Old stop ids kept for shared links: the same place under its one id (audit, 12 Dec 2026, item 3)
 ALIASES = {"x-museumcardiff": "national-museum-cardiff", "x-aberdulais": "aberdulais-tin-works", "x-waterfront": "waterfront-museum",
-           "c-dyfi-furnace": "dyfi-furnace"}
+           "c-dyfi-furnace": "dyfi-furnace", "x-plasnewydd": "plas-newydd-anglesey"}
 NOT_A_STOP = {"enlli", "epynt", "penygwryd", "cerrigbach", "pontnewydd", "offasdyke",
               "electric-mountain"}   # the visitor centre closed in 2018 and was demolished (whole-site audit, 16 Dec 2026, H06)
 # How long to spend, where the rule of thumb is wrong (minutes)
@@ -228,7 +225,7 @@ HOURS = {
     "c-denbigh-castle": ((570, 990, 1020), (600, 930, 960)),
     "aberdulais-tin-works": ((600, 930, 1020), (600, 0, 0)),
     "penrhyn": ((600, 930, 1020), (600, 0, 0)),
-    "x-plasnewydd": ((600, 930, 1020), (600, 0, 0)),
+    "plas-newydd-anglesey": ((600, 930, 1020), (600, 0, 0)),
     "x-llanerchaeron": ((600, 930, 1020), (600, 0, 0)),
     "tenby-museum": ((600, 900, 960), (600, 840, 930)),
     "rhondda-heritage-park": ((600, 900, 990), (600, 900, 990)),
