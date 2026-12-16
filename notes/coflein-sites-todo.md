@@ -118,8 +118,8 @@ Done entries (with live addresses) moved word for word to `notes/archive/coflein
 - [ ] St Giles' Church, Wrexham (Wrexham): church, Elihu Yale's grave
 - [ ] Capel Newydd, Nanhoron (Gwynedd): chapel
 - [ ] Peniel, Tremadog (Gwynedd): chapel
-- [ ] Plas Newydd, Anglesey (Anglesey): house
-- [ ] Aberconwy House (Conwy): merchant's house
+- [x] Plas Newydd, Anglesey (Anglesey): house (/en/places/plas-newydd-anglesey, 16 Dec)
+- [x] Aberconwy House (Conwy): merchant's house (/en/places/aberconwy-house, 16 Dec)
 - [ ] Tudor Merchant's House, Tenby (Pembrokeshire): merchant's house
 - [ ] Llanerchaeron (Ceredigion): estate
 - [ ] Hafod Estate (Ceredigion): estate of Thomas Johnes
