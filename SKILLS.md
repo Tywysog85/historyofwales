@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Guto’r Glyn pages check (16 Dec 2026):** `src/welshtexts_pp.py` `_check_guto()` stops the build if the three Guto pages lose a whole poem, a Welsh/English line pair, the permission note (GG-2026-12-10) or bring back the old "short quotes only" wording. `_poem(..., full=False, author=...)` for poems only quoted (20, 126 by Gutun Owain).
 - **Every currency into pounds** (16 Dec 2026): `src/pounds_rule.py` now catches written currencies, codes and symbols (EN and CY) unless in brackets right after a £ figure; rates: Bank of England CSV (`_iadb-fromshowcolumns.asp?csv.x=yes&SeriesCodes=XUDLNKS…`, XUALERS for euros), FRED `fredgraph.csv?id=AEXCAUS` for Canadian dollars, Maddison `mpd2020.xlsx` from rug.nl.
 Added 15 Dec (full text archive lines 3601–3625):
 - Money: dollars into pounds at MeasuringWorth's yearly rate (`src/proper_money.py`, build rule `src/pounds_rule.py`).

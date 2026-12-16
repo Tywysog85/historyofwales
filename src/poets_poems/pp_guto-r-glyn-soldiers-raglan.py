@@ -1,21 +1,34 @@
+import re
 from person_long_common import src
 from refs import P as _PR, B as _BK, W as _WB
 
-# Guto’r Glyn’s poems (printed whole with the Centre’s agreement, Ifan 10 Dec 2026): the only full edition is Gwaith Guto’r Glyn at gutorglyn.net
-# (© 2013 Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru). So this page has no whole poems (poems=[]):
-# a guide in my own words, at most four lines of each poem quoted with credit, and a link to the poem in that edition.
+# This page reproduces six complete poems from Gwaith Guto’r Glyn (gutorglyn.net, 2013), the edition's Welsh texts and
+# English translations, with the permission of the University of Wales Centre for Advanced Welsh and Celtic Studies
+# (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru), given 10 Dec 2026 (Ifan holds the email; permission
+# ref. GG-2026-12-10). The texts and translations stay in the Centre's copyright and are NOT under the site's licence.
+# Keep the edition's wording, spelling and punctuation, each poem's editor credit and its direct link.
+# Earlier printed editions: Ifor Williams and John Llywelyn Williams, Gwaith Guto’r Glyn (1939; 2nd ed. 1961).
 
 _K = "pp-guto-r-glyn-soldiers-raglan-"
 _GG = "https://www.gutorglyn.net/gutorglyn/poem/?poem-selection="
 
 
-def _poem(n, title_cy, title_en, editor):
+def _poem(n, title_cy, title_en, editor, full=True, author="Guto’r Glyn", author_cy=None):
+    editor_cy = re.sub(r" and (?=[AEIOUaeiouÂÊÎÔŴŶ])", " ac ", editor).replace(" and ", " a ")
+    if full:
+        d_en = (f"{title_en}. The complete edited Welsh text and the edition’s English translation (editor: {editor}) are reproduced on this page "
+                "with the Centre’s permission. The edition also gives a modern Welsh paraphrase and full scholarly notes.")
+        d_cy = (f"{title_cy}. Atgynhyrchir y testun Cymraeg cyflawn wedi ei olygu a chyfieithiad Saesneg y golygiad (golygydd: {editor_cy}) ar y dudalen hon "
+                "gyda chaniatâd y Ganolfan. Ceir hefyd aralleiriad Cymraeg modern a nodiadau ysgolheigaidd manwl yn y golygiad.")
+    else:
+        d_en = (f"{title_en}. Not printed whole here: the lines quoted on this page are from this edition, with its English translation, "
+                "used with the Centre’s permission. The edition gives the whole Welsh text, a modern Welsh paraphrase, an English translation and full notes.")
+        d_cy = (f"{title_cy}. Nid argreffir hi’n gyflawn yma: o’r golygiad hwn y daw’r llinellau a ddyfynnir ar y dudalen hon, gyda’i gyfieithiad Saesneg, "
+                "gyda chaniatâd y Ganolfan. Rhydd y golygiad y testun Cymraeg cyflawn, aralleiriad Cymraeg modern, cyfieithiad Saesneg a nodiadau llawn.")
     return src(f"Gwaith Guto’r Glyn, poem {int(n)}", f"Gwaith Guto’r Glyn, cerdd {int(n)}", f"{int(n)} – {title_cy}",
-               f"Guto’r Glyn; edited by {editor}, in Gwaith Guto’r Glyn, ed. Ann Parry Owen and others (gutorglyn.net, 2013)",
-               f"Guto’r Glyn; golygwyd gan {editor}, yn Gwaith Guto’r Glyn, gol. Ann Parry Owen ac eraill (gutorglyn.net, 2013)",
-               f"{title_en}. The whole Welsh text, a modern translation and full notes; the lines quoted on this page are from this edition, in its spelling, and the English beside them is the edition’s own translation, by {editor}, used with the Centre’s agreement.",
-               f"{title_cy}. Y testun Cymraeg cyfan, aralleiriad a nodiadau llawn; o’r golygiad hwn y daw’r llinellau a ddyfynnir ar y dudalen hon, yn ei orgraff ef, a chyfieithiad Saesneg y golygiad ei hun, gan {editor}, sydd wrth eu hochr ar y dudalen Saesneg, gyda chytundeb y Ganolfan.",
-               _GG + n, lang="cy")
+               f"{author}; edited by {editor}, in Gwaith Guto’r Glyn, gen. ed. Ann Parry Owen (University of Wales Centre for Advanced Welsh and Celtic Studies, gutorglyn.net, 2013)",
+               f"{author_cy or author}; golygwyd gan {editor_cy}, yn Gwaith Guto’r Glyn, gol. cyff. Ann Parry Owen (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru, gutorglyn.net, 2013)",
+               d_en, d_cy, _GG + n, lang="cy")
 
 
 P = dict(
@@ -35,7 +48,7 @@ P = dict(
     kept=("Many manuscripts; edited in full in Gwaith Guto’r Glyn, gutorglyn.net (2013), poems 1, 3, 19, 21, 24 and 29",
           "Llawer o lawysgrifau; golygwyd yn llawn yn Gwaith Guto’r Glyn, gutorglyn.net (2013), cerddi 1, 3, 19, 21, 24 a 29"),
     factEn="6 whole poems, Welsh and English, from the Guto’r Glyn edition at gutorglyn.net",
-    factCy="6 cerdd gyfan, Cymraeg a Saesneg, o olygiad Guto’r Glyn ar gutorglyn.net",
+    factCy="Chwe cherdd gyflawn yn Gymraeg a Saesneg, o olygiad Guto’r Glyn ar gutorglyn.net",
     noteEn="The Welsh text and the English translation of every poem on this page are from Gwaith Guto’r Glyn, edited by Ann Parry Owen and others, at gutorglyn.net, the edition of the University of Wales Centre at Aberystwyth (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); the editor of each poem is named under its box. They are printed here in the edition’s own spelling and words with the Centre’s kind agreement, and remain the Centre’s copyright. The edition’s full notes on every line are on gutorglyn.net.",
     noteCy="Daw testun Cymraeg a chyfieithiad Saesneg pob cerdd ar y dudalen hon o Gwaith Guto’r Glyn, gol. Ann Parry Owen ac eraill, ar gutorglyn.net, golygiad Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru yn Aberystwyth; enwir golygydd pob cerdd dan ei blwch. Fe’u hargreffir yma yn orgraff a geiriau’r golygiad ei hun trwy garedigrwydd y Ganolfan, ac maent yn dal yn hawlfraint y Ganolfan. Mae nodiadau llawn y golygiad ar bob llinell ar gutorglyn.net.",
     links=[("place-rhaglan.html", "Raglan Castle", "Castell Rhaglan"),
@@ -50,7 +63,7 @@ P = dict(
         "He was also a soldier. A later poet, Gutun Owain, said in his elegy for him that Guto bore the collar and the badge of King Edward and that he was a fighting man before he was a famous poet. Guto himself says that he went to France, and the edition dates that service to the duke of York’s expeditions of the 1430s and 1441. Tudur Aled called him the best poet of all for praising men, and Guto said of himself, ‘ac erioed prydydd gŵr wyf’, ‘and I have always been a praiser of men’ (poem 20 in the edition). The six poems on this page show why: they are for captains, knights and lords, and they are full of horses, spears, castles and wine.[[cite:pp-guto-r-glyn-soldiers-raglan-dwb,pp-guto-r-glyn-soldiers-raglan-p020,pp-guto-r-glyn-soldiers-raglan-p126]]",
         "The six poems run from about 1437 to about 1473. Two are for Welsh captains in the wars in France, Sir Richard Gethin of Builth and Mathau Goch of Maelor. Two are for the Herberts of Raglan in Gwent: Sir William ap Thomas, who built up Raglan, and his son William Herbert, the first Welshman to be made an earl, whom Guto praised when Harlech fell in 1468. The fifth is Guto’s elegy for Herbert after the battle of Edgecote in 1469, and the sixth is a call to King Edward IV, a descendant of Gwladus Ddu, to bring order to Wales.[[cite:pp-guto-r-glyn-soldiers-raglan-ggl]]",
         "## How I Give These Poems",
-        "Guto’r Glyn’s poems were never gathered into a printed book before modern times. The whole of his work was edited from the manuscripts by a team led by Ann Parry Owen at the University of Wales Centre at Aberystwyth and published in 2013 as Gwaith Guto’r Glyn at gutorglyn.net, with every poem in Welsh, a modern paraphrase, an English translation and full notes. With the Centre’s kind agreement, each poem discussed here is printed whole on this page in the edition’s Welsh, with the edition’s own English translation by the editor of each poem, and a link to its place in the edition, where its full notes can be read.[[cite:pp-guto-r-glyn-soldiers-raglan-ggl]]",
+        "Guto’r Glyn’s poems survive in many manuscripts. Ifor Williams and John Llywelyn Williams printed a scholarly edition of them, Gwaith Guto’r Glyn, in 1939, with a second edition in 1961. The whole of his work was then edited afresh from the manuscripts by a team led by Ann Parry Owen at the University of Wales Centre at Aberystwyth and published in 2013 as Gwaith Guto’r Glyn at gutorglyn.net, with every poem in Welsh, a modern paraphrase, an English translation and full notes. With the Centre’s kind agreement, each poem discussed here is printed whole on this page in the edition’s Welsh, with the edition’s own English translation by the editor of each poem, and a link to its place in the edition, where its full notes can be read.[[cite:pp-guto-r-glyn-soldiers-raglan-ggl]]",
         "## Sir Richard Gethin, Captain of Mantes",
         "The earliest poem on this page, poem 1 in the edition, is for Sir Richard Gethin ap Rhys Gethin of Builth, a Welsh knight who made his career in the wars in France and was captain of Mantes on the Seine, between Rouen and Paris. The edition dates it to 1437 or 1438, after Guto had come home, and before Sir Richard vanishes from the records. It opens with the poet looking at the captains coming home from Normandy and missing the one he wanted to see:[[cite:pp-guto-r-glyn-soldiers-raglan-p001]]",
         "‘Oer oedd weled urddolion / A’r ieirll yn dyfod o Rôn’: ‘Sad it was to see knights and the earls coming from Rouen’, because the bailiff of Mantes was not among them. The poem then answers its own question. Sir Richard is held in France by duty, keeping his town against the enemy, and by the joy of the fight itself, winning fame with a straight lance near Paris. Guto calls him the boar of battle with a shield, the black lion of Rouen, ‘the jewel of all Wales’, the man whose dress alone was worth a country.[[cite:pp-guto-r-glyn-soldiers-raglan-p001]]",
@@ -90,40 +103,40 @@ P = dict(
 ],
     guideCy=[
         "## Guto’r Glyn, Bardd a Milwr",
-        "Mae Guto’r Glyn yn un o enwau mawr Beirdd yr Uchelwyr, meistri’r cywydd a deithiai o neuadd i neuadd yng Nghymru’r bymthegfed ganrif. Rhedodd ei flynyddoedd fel bardd o tua 1435 hyd tua 1493. Dywed Ifor Williams yn y Bywgraffiadur Cymreig iddo gael ei fagu yng Nglyn Ceiriog, y glyn a roes ei enw iddo, ac mai Powys oedd ei wlad; awgryma’r golygiad newydd o’i waith mai yn Edeirnion yr oedd ei wreiddiau, yn nyffryn Dyfrdwy ger Glyndyfrdwy. Y naill ffordd neu’r llall, gŵr o’r gogledd-ddwyrain ydoedd, o Ddyfrdwy a’r Mers, ac oddi yno y marchogai i Fôn yn y gogledd ac i Went yn y de.[[cite:pp-guto-r-glyn-soldiers-raglan-dwb,pp-guto-r-glyn-soldiers-raglan-ggl]]",
+        "Mae Guto’r Glyn yn un o enwau mawr Beirdd yr Uchelwyr, meistri’r cywydd a deithiai o neuadd i neuadd yng Nghymru’r bymthegfed ganrif. Bu’n fardd gweithgar rhwng tua 1435 a 1493. Dywed Ifor Williams yn y Bywgraffiadur Cymreig iddo gael ei fagu yng Nglyn Ceiriog, y glyn a roes ei enw iddo, ac mai Powys oedd ei wlad; awgryma’r golygiad newydd o’i waith mai yn Edeirnion yr oedd ei wreiddiau, yn nyffryn Dyfrdwy ger Glyndyfrdwy. Y naill ffordd neu’r llall, gŵr o’r gogledd-ddwyrain ydoedd, o Ddyfrdwy a’r Mers, ac oddi yno y marchogai i Fôn yn y gogledd ac i Went yn y de.[[cite:pp-guto-r-glyn-soldiers-raglan-dwb,pp-guto-r-glyn-soldiers-raglan-ggl]]",
         "Milwr ydoedd hefyd. Dywedodd bardd diweddarach, Gutun Owain, yn ei farwnad iddo, fod Guto yn dwyn coler a nod y Brenin Edward ac mai milwr ydoedd cyn bod yn fardd enwog. Dywed Guto ei hun iddo fynd i Ffrainc, ac mae’r golygiad yn dyddio’r gwasanaeth hwnnw i ymgyrchoedd dug Iorc yn y 1430au ac yn 1441. Galwodd Tudur Aled ef y bardd gorau oll i foli gwŷr, a dywedodd Guto amdano’i hun, ‘ac erioed prydydd gŵr wyf’ (cerdd 20 yn y golygiad). Dengys y chwe cherdd ar y dudalen hon pam: i gapteiniaid, marchogion ac arglwyddi y maent, ac yn llawn meirch, gwaywffyn, cestyll a gwin.[[cite:pp-guto-r-glyn-soldiers-raglan-dwb,pp-guto-r-glyn-soldiers-raglan-p020,pp-guto-r-glyn-soldiers-raglan-p126]]",
         "Rhed y chwe cherdd o tua 1437 hyd tua 1473. Mae dwy i gapteiniaid o Gymry yn rhyfeloedd Ffrainc, Syr Rhisiart Gethin o Fuellt a Mathau Goch o Faelor. Mae dwy i Herbertiaid Rhaglan yng Ngwent: Syr Wiliam ap Tomas, a gododd Raglan, a’i fab Wiliam Herbert, y Cymro cyntaf i’w wneud yn iarll, a folodd Guto pan gwympodd Harlech yn 1468. Y bumed yw marwnad Guto i Herbert wedi brwydr Edgecote yn 1469, a’r chweched yw galwad ar y Brenin Edward IV, un o ddisgynyddion Gwladus Ddu, i ddwyn trefn i Gymru.[[cite:pp-guto-r-glyn-soldiers-raglan-ggl]]",
         "## Sut y Rhoddaf y Cerddi Hyn",
-        "Ni chasglwyd cerddi Guto’r Glyn erioed i lyfr printiedig cyn ein hoes ni. Golygwyd ei holl waith o’r llawysgrifau gan dîm dan arweiniad Ann Parry Owen yng Nghanolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru yn Aberystwyth, a’i gyhoeddi yn 2013 fel Gwaith Guto’r Glyn ar gutorglyn.net, gyda phob cerdd yn Gymraeg, aralleiriad, cyfieithiad Saesneg a nodiadau llawn. Trwy garedigrwydd y Ganolfan, argreffir pob cerdd a drafodir yma yn gyfan ar y dudalen hon yng Nghymraeg y golygiad, gyda chyfieithiad Saesneg y golygiad ei hun gan olygydd pob cerdd, a dolen i’w lle yn y golygiad, lle gellir darllen ei nodiadau llawn.[[cite:pp-guto-r-glyn-soldiers-raglan-ggl]]",
+        "Mae cerddi Guto’r Glyn wedi goroesi mewn llawer o lawysgrifau. Cyhoeddodd Ifor Williams a John Llywelyn Williams olygiad ysgolheigaidd printiedig ohonynt, Gwaith Guto’r Glyn, yn 1939, ac ail argraffiad yn 1961. Yna golygwyd ei holl waith o’r newydd o’r llawysgrifau gan dîm dan arweiniad Ann Parry Owen yng Nghanolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru yn Aberystwyth, a’i gyhoeddi yn 2013 fel Gwaith Guto’r Glyn ar gutorglyn.net, gyda phob cerdd yn Gymraeg, aralleiriad, cyfieithiad Saesneg a nodiadau llawn. Gyda chaniatâd y Ganolfan, argreffir pob cerdd a drafodir yma yn gyfan ar y dudalen hon yng Nghymraeg y golygiad, gyda chyfieithiad Saesneg y golygiad ei hun gan olygydd pob cerdd, a dolen i’w lle yn y golygiad, lle gellir darllen ei nodiadau llawn.[[cite:pp-guto-r-glyn-soldiers-raglan-ggl]]",
         "## Syr Rhisiart Gethin, Capten Mantes",
         "Mae’r gerdd gynharaf ar y dudalen hon, cerdd 1 yn y golygiad, i Syr Rhisiart Gethin ap Rhys Gethin o Fuellt, marchog o Gymro a wnaeth ei yrfa yn rhyfeloedd Ffrainc ac a oedd yn gapten Mantes ar afon Seine, rhwng Rouen a Pharis. Mae’r golygiad yn ei dyddio i 1437 neu 1438, wedi i Guto ddod adref, a chyn i Syr Rhisiart ddiflannu o’r cofnodion. Mae’n agor gyda’r bardd yn gwylio’r capteiniaid yn dod adref o Normandi ac yn methu gweld yr un yr oedd am ei weld:[[cite:pp-guto-r-glyn-soldiers-raglan-p001]]",
         "‘Oer oedd weled urddolion / A’r ieirll yn dyfod o Rôn’, oherwydd nid oedd beili Mantes yn eu plith. Yna mae’r gerdd yn ateb ei chwestiwn ei hun. Cedwir Syr Rhisiart yn Ffrainc gan ddyletswydd, yn cadw ei dref rhag y gelyn, a chan lawenydd yr ymladd ei hun, yn ennill clod â gwaywffon union ger Paris. Geilw Guto ef yn faedd tarianog y frwydr, yn llew du Rouen, yn em ar Gymru gyfan, y gŵr yr oedd ei wisg yn unig yn werth gwlad.[[cite:pp-guto-r-glyn-soldiers-raglan-p001]]",
-        "Yna daw’r hen arwyr. ‘Unair ag Arthur yno / Yw ar faes â’i wŷr efô’, a’r cwpled nesaf yn ei osod wrth ochr Lawnslod Lac. Mae’r diwedd yn rhes o linellau sy’n dechrau â’r un gair, cadw: cadw’r garsiwn, cadw Rhôn, cadw Mawnt, cadw Ffrainc. Dyma’r Guto ifanc yn dysgu gan feistri’r ganrif o’i flaen, a noda’r golygiad gymaint sydd gan y gerdd gynnar hon i Iolo Goch. Talodd Syr Rhisiart am y mawl â mantell aur, rhodd a gofiodd beirdd eraill. Y gerdd gyfan yw cerdd 1 yn yr argraffiad o waith Guto’r Glyn ar gutorglyn.net.[[cite:pp-guto-r-glyn-soldiers-raglan-p001]]",
+        "Yna daw’r hen arwyr. ‘Unair ag Arthur yno / Yw ar faes â’i wŷr efô’, a’r cwpled nesaf yn ei osod wrth ochr Lawnslod Lac. Mae’r diwedd yn rhes o linellau sy’n dechrau â’r un gair, cadw: cadw’r garsiwn, cadw Rhôn, cadw Mawnt, cadw Ffrainc. Dyma’r Guto ifanc yn dysgu gan feistri’r ganrif o’i flaen, a noda’r golygiad gymaint sydd gan y gerdd gynnar hon i Iolo Goch. Talodd Syr Rhisiart am y mawl â mantell aur, rhodd a gofiodd beirdd eraill. Y gerdd gyfan yw cerdd 1 yn y golygiad o waith Guto’r Glyn ar gutorglyn.net.[[cite:pp-guto-r-glyn-soldiers-raglan-p001]]",
         "!!POEM1",
         "## Mathau Goch o Faelor",
         "Mathau Goch, Matthew Gough i’r Saeson, oedd milwr enwocaf Cymru yn ei ddydd, capten o Faelor ger Bangor Is-coed a ymladdodd yn Ffrainc am dros ugain mlynedd. Mae cerdd Guto iddo, cerdd 3 yn y golygiad, yn dechrau fel stori a adroddir mewn neuadd: ‘Pan sonier i’n amser ni / Am undyn yn Normandi’, yr enw a ddaw yw Mathau Goch, a fagwyd ar win.[[cite:pp-guto-r-glyn-soldiers-raglan-p003]]",
         "Calon y gerdd yw ymladdfa un-wrth-un ger Rouen â’r capten Ffrengig La Hire, cydymaith Jeanne d’Arc. Gwna Guto hi’n ddawns: rhoes La Hire ei law i Fathau, fel petaent yn bartneriaid, ac aeth y ddawns yn ei blaen drwy Anjou a Maine. Mathau yw’r eryr ar wŷr ieuainc, Rolant Le Mans, bugail a mur ei filwyr; teirw yw ei wŷr, pelenni gwn, ‘blodau rhyfel’, yn hela drwy goed a heolydd â’r floedd ‘Hw-a La Her!’ fel petaent ar ôl hydd.[[cite:pp-guto-r-glyn-soldiers-raglan-p003]]",
-        "Mae’r gerdd yn cofio cyfnod tywyll hefyd. Daliwyd Mathau yn garcharor, a dywed Guto i’r beirdd wylo beunydd tra bu yn y ddalfa, ac ymosodwyd ar drefi tra bu yn y carchar. Ond daeth allan heb fod ddim gwaeth, a’r Ffrancwyr, medd Guto, a dalai’r pridwerth yn y diwedd. Nid aur na thir a gâr Mathau ond prynu carcharorion, gwŷr a meirch. Y llinellau olaf yw’r balchaf oll: ‘Cymro da ei Gymräeg, / Cymered air Cymru deg’, a chlod Ffrainc a Lloegr hefyd. Dyddia’r golygiad y gerdd i’r blynyddoedd wedi ei ddal yn gynnar yn y 1430au neu i 1441. Bu farw Mathau Goch yn 1450 yn amddiffyn Pont Llundain, a galarodd beirdd Cymru amdano fel un o’u heiddo eu hunain. Y gerdd gyfan yw cerdd 3 yn yr argraffiad o waith Guto’r Glyn ar gutorglyn.net.[[cite:pp-guto-r-glyn-soldiers-raglan-p003]]",
+        "Mae’r gerdd yn cofio cyfnod tywyll hefyd. Daliwyd Mathau yn garcharor, a dywed Guto i’r beirdd wylo beunydd tra bu yn y ddalfa, ac ymosodwyd ar drefi tra bu yn y carchar. Ond daeth allan heb fod ddim gwaeth, a’r Ffrancwyr, medd Guto, a dalai’r pridwerth yn y diwedd. Nid aur na thir a gâr Mathau ond prynu carcharorion, gwŷr a meirch. Y llinellau olaf yw’r balchaf oll: ‘Cymro da ei Gymräeg, / Cymered air Cymru deg’, a chlod Ffrainc a Lloegr hefyd. Dyddia’r golygiad y gerdd i’r blynyddoedd wedi ei ddal yn gynnar yn y 1430au neu i 1441. Bu farw Mathau Goch yn 1450 yn amddiffyn Pont Llundain, a galarodd beirdd Cymru amdano fel un o’u heiddo eu hunain. Y gerdd gyfan yw cerdd 3 yn y golygiad o waith Guto’r Glyn ar gutorglyn.net.[[cite:pp-guto-r-glyn-soldiers-raglan-p003]]",
         "!!POEM2",
         "## Syr Wiliam ap Tomas, Sylfaenydd Rhaglan",
         "Yn y de, noddwyr mawr blynyddoedd canol oes Guto oedd teulu Rhaglan. Roedd Syr Wiliam ap Tomas, y Marchog Glas o Went, yn aelod o gyngor Rhisiart, dug Iorc, ac aeth i Ffrainc gydag ef yn 1441, fel yr aeth Guto. Daliai Raglan drwy ei wraig gyntaf a dechreuodd y gwaith adeiladu mawr yno a orffennodd ei fab. Mae cerdd Guto iddo, cerdd 19 yn y golygiad, yn perthyn i’w flynyddoedd yn ddirprwy ystiward y de, rhwng tua 1439 a 1445, ac mae’n agor drwy ei alw’n seiliwr Rhaglan ac yn Selyf a gododd deml.[[cite:pp-guto-r-glyn-soldiers-raglan-p019,pp-guto-r-glyn-soldiers-raglan-dwbwat]]",
         "Dywed Guto fod y llawenydd o ymweld ag ef yn tynnu’r bardd o bob cwr o Gymru: ‘O Fynyw i Efenni, / O Fôn y daw f’enaid i’. Rhestra dai Syr Wiliam, Rhaglan, Colbrwg, Llandeilo, Tretŵr a’r Tro, a chofia wisgo ei lifrai yno. Yna gofyn nid am darian aur ond am galon dda Syr Wiliam ei hun, sy’n werth unrhyw darian y gallai eurych ei gwneud, ac mae gwisgo ei arwydd ef, medd ef, cystal â gwisgo arfau’r brenin.[[cite:pp-guto-r-glyn-soldiers-raglan-p019]]",
-        "Cadwyn hir o gymariaethau yw’r ail hanner: mae Syr Wiliam uwchlaw gwŷr eraill fel y mae ei dŵr uwchlaw adeiladau eraill y llys, fel y mae’r eog uwchlaw mân bysgod, y dderwen uwchlaw llwyf a chyll, aur uwchlaw arian, maes uwchlaw llain. Mae’n drymach na maen Alecsander Fawr, ac mor drwm â Rhodri Mawr, tad llinachau brenhinol Cymru. Ddwywaith daw’r gerdd yn ôl at yr un pwynt, mai Cymro yw’r gŵr nerthol hwn: ‘Cedwid Duw ceidwad Dwywent, / Cymru walch, Cymro o Went’. Yn yr ail linell daw seiniau ‘Cymru walch’ yn ôl yn ‘Cymro o Went’, a’r gynghanedd yn selio’r mawl. Y gerdd gyfan yw cerdd 19 yn yr argraffiad o waith Guto’r Glyn ar gutorglyn.net.[[cite:pp-guto-r-glyn-soldiers-raglan-p019]]",
+        "Cadwyn hir o gymariaethau yw’r ail hanner: mae Syr Wiliam uwchlaw gwŷr eraill fel y mae ei dŵr uwchlaw adeiladau eraill y llys, fel y mae’r eog uwchlaw mân bysgod, y dderwen uwchlaw llwyf a chyll, aur uwchlaw arian, maes uwchlaw llain. Mae’n drymach na maen Alecsander Fawr, ac mor drwm â Rhodri Mawr, tad llinachau brenhinol Cymru. Ddwywaith daw’r gerdd yn ôl at yr un pwynt, mai Cymro yw’r gŵr nerthol hwn: ‘Cedwid Duw ceidwad Dwywent, / Cymru walch, Cymro o Went’. Yn yr ail linell daw seiniau ‘Cymru walch’ yn ôl yn ‘Cymro o Went’, a’r gynghanedd yn selio’r mawl. Y gerdd gyfan yw cerdd 19 yn y golygiad o waith Guto’r Glyn ar gutorglyn.net.[[cite:pp-guto-r-glyn-soldiers-raglan-p019]]",
         "!!POEM3",
         "## Harlech, 1468: Un Cymru o Gonwy i Nedd",
         "Daeth mab Syr Wiliam, Wiliam Herbert, yn ŵr mwyaf Cymru dan y Brenin Edward IV. Yn haf 1468 anfonodd y brenin ef i’r gogledd i gipio Harlech, y castell olaf yn y deyrnas a ddelid dros dŷ Lancaster, a safasai’n gadarn am flynyddoedd. Aeth byddin Herbert i Wynedd yn dair rhan, ac ildiodd Harlech ym mis Awst. Ar 8 Medi gwnaed Herbert yn iarll Penfro. Lluniwyd cerdd Guto, cerdd 21 yn y golygiad, rhwng y ddau ddyddiad hynny, ac mae’n un o gerddi enwocaf y ganrif.[[cite:pp-guto-r-glyn-soldiers-raglan-p021,pp-guto-r-glyn-soldiers-raglan-dwbherb]]",
         "Mae’n dechrau gyda’r fyddin: tri llu yn mynd drwy Wynedd fel taranau, tair mil a naw mil o iwmyn, a’r meirch yn dringo hyd yn oed lethrau’r Wyddfa. Mola Guto’r fuddugoliaeth yn llawn, ac yna try. Os cyneuodd Herbert dân am ennyd drwy ladd ac ymladd, medd ef, na fydded greulon wrth ddynion â thân yn awr. Na ladd y gweilch a wnâi wledd i ni; na fwrw dreth ar y fro na ellir ei chasglu; na ad i Fôn fynd i fâr.[[cite:pp-guto-r-glyn-soldiers-raglan-p021]]",
         "Yna daw llinellau mwyaf cofiadwy’r gerdd: ‘Na ad, f’arglwydd, swydd i Sais, / Na’i bardwn i un bwrdais’. Gofyn Guto i Herbert gymryd gwŷr Cymru yn gwnstabliaid o Farnstaple i Fôn, a gorffen â gweledigaeth: ‘Dwg Forgannwg a Gwynedd, / Gwna’n un o Gonwy i Nedd’. Os digia Lloegr a’i dugiaid, medd y cwpled olaf, fe dry Cymru at Herbert yn ei raid.[[cite:pp-guto-r-glyn-soldiers-raglan-p021]]",
-        "Geilw’r golygiad y gerdd yn fawl ac yn apêl, gyda Guto’n siarad dros uchelwyr Gwynedd, yr oedd ganddo lawer o noddwyr yn eu plith. Ysgrifennodd Ifor Williams na allai Guto oddef gweld Cymro yn lladd Cymro, ac iddo yn 1468 ofyn i Herbert fod yn drugarog wrth benaethiaid hael Gwynedd. Dyma’r alwad gryfaf am un Cymru rhwng oes Owain Glyndŵr ac oes y Tuduriaid. Y gerdd gyfan yw cerdd 21 yn yr argraffiad o waith Guto’r Glyn ar gutorglyn.net.[[cite:pp-guto-r-glyn-soldiers-raglan-p021,pp-guto-r-glyn-soldiers-raglan-dwb]]",
+        "Geilw’r golygiad y gerdd yn fawl ac yn apêl, gyda Guto’n siarad dros uchelwyr Gwynedd, yr oedd ganddo lawer o noddwyr yn eu plith. Ysgrifennodd Ifor Williams na allai Guto oddef gweld Cymro yn lladd Cymro, ac iddo yn 1468 ofyn i Herbert fod yn drugarog wrth benaethiaid hael Gwynedd. Dyma’r alwad gryfaf am un Cymru rhwng oes Owain Glyndŵr ac oes y Tuduriaid. Y gerdd gyfan yw cerdd 21 yn y golygiad o waith Guto’r Glyn ar gutorglyn.net.[[cite:pp-guto-r-glyn-soldiers-raglan-p021,pp-guto-r-glyn-soldiers-raglan-dwb]]",
         "!!POEM4",
         "## Y Farwnad wedi Edgecote",
         "Ni ddaliodd Herbert ei iarllaeth yn hir. Ym mis Gorffennaf 1469 trechwyd ei fyddin o Gymry yn Edgecote ger Banbri gan wrthryfelwyr y gogledd, a daliwyd ef a’i frawd Syr Rhisiart a’u dienyddio yn Northampton. Roedd yn un o ergydion mawr y ganrif i Gymru: galarodd y beirdd am y cannoedd o wŷr Gwent a Morgannwg a syrthiodd yno. Lluniwyd marwnad Guto, cerdd 24 yn y golygiad, yn fuan wedi 17 Awst 1469.[[cite:pp-guto-r-glyn-soldiers-raglan-p024,pp-guto-r-glyn-soldiers-raglan-dwbherb]]",
         "Mae’n agor â chri: ‘Dawns o Bowls! Doe’n ysbeiliwyd, / Dwyn yr holl dynion i’r rhwyd’. Y ddawns yw’r hen ddarlun o Ddawns Angau, lle mae Angau’n arwain gwŷr o bob gradd ymaith. Yna mae’r gerdd yn cyfrif dyddiau’r wythnos: dydd Llun y gwaed a’r lladd, dydd Iau y dydd y dug Duw iarll Dwywent a’r holl Ddeau, marwolaeth Syr Rhisiart, marwolaeth Tomas, brawd Syr Rhosier Fychan. Bwria Guto’r bai ar fradwyr a geilw ar wŷr Cymru i ddial eu hiaith.[[cite:pp-guto-r-glyn-soldiers-raglan-p024]]",
-        "Mae canol y gerdd yn dawelach. Gesyd Guto goler aur yr iarll wrth ochr y llafn a dorrodd ei wddf, a’r tair Tynged sy’n nyddu ac yn torri edau pob bywyd; dymuna pe gallai fod wedi torri pen Atropos. Yna cofia Raglan: ‘Gwinllan fu Raglan i’r iaith, / Gwae ni wŷl ei gwin eilwaith!’ Dywed yr â’n wyllt yn y coed fel Myrddin Wyllt. Ond mae’r gerdd yn gorffen mewn gobaith: mae Syr Rhosier Fychan yn fyw o hyd, a gadawodd yr iarll feibion, a gweddïa Guto y bydd un ohonynt yn iarll fel ei dad. Y gerdd gyfan yw cerdd 24 yn yr argraffiad o waith Guto’r Glyn ar gutorglyn.net.[[cite:pp-guto-r-glyn-soldiers-raglan-p024]]",
+        "Mae canol y gerdd yn dawelach. Gesyd Guto goler aur yr iarll wrth ochr y llafn a dorrodd ei wddf, a’r tair Tynged sy’n nyddu ac yn torri edau pob bywyd; dymuna pe gallai fod wedi torri pen Atropos. Yna cofia Raglan: ‘Gwinllan fu Raglan i’r iaith, / Gwae ni wŷl ei gwin eilwaith!’ Dywed yr â’n wyllt yn y coed fel Myrddin Wyllt. Ond mae’r gerdd yn gorffen mewn gobaith: mae Syr Rhosier Fychan yn fyw o hyd, a gadawodd yr iarll feibion, a gweddïa Guto y bydd un ohonynt yn iarll fel ei dad. Y gerdd gyfan yw cerdd 24 yn y golygiad o waith Guto’r Glyn ar gutorglyn.net.[[cite:pp-guto-r-glyn-soldiers-raglan-p024]]",
         "!!POEM5",
         "## Galwad ar y Brenin Edward",
         "Mae’r gerdd olaf yma, cerdd 29 yn y golygiad, wedi ei chyfeirio at Edward IV ei hun, a thybia’r golygiad mai yn Amwythig ym mis Mehefin 1473 y’i canwyd yn fwyaf tebygol, pan ddaeth y brenin i gyfarfod ag arglwyddi’r Mers ynghylch yr anhrefn yng Nghymru, efallai gyda’r ail iarll Penfro ifanc yn bresennol. Mae’n agor â chwestiwn: ‘Mae’r tarw mawr o’r Mortmeriaid? / Myn o waed Bleddyn dy blaid’. Atgoffa Guto’r brenin mai drwy’r Mortmeriaid y disgynnai o dywysogion Cymru ac o Wladus Ddu, merch Llywelyn Fawr.[[cite:pp-guto-r-glyn-soldiers-raglan-p029]]",
-        "Geilw’r gerdd ef yn darw, yn geiliog adeiniog, yn ymerawdwr mewn brwydr, a’i ddarlunio’n gorchfygu Ffrainc a thir y Twrc. Ond yn gyntaf, medd Guto, cadw Ynys y Cedyrn: ‘Gwae ni o’n geni yn gaeth / Gan ladron: gwna lywodraeth!’ Gofyn i’r brenin ddod ei hun, i ffrwyno’r drwg â dysg a chyfraith fel yr hen ddeddfwr Brythonig Dyfnwal Moelmud, i dorri pennau bradwyr a herwyr, ac i ddileu’r dreth. Ychydig gerddi sy’n dangos mor eglur yr hyn a obeithiai’r Cymry gan frenin o waed Cymreig. Y gerdd gyfan yw cerdd 29 yn yr argraffiad o waith Guto’r Glyn ar gutorglyn.net.[[cite:pp-guto-r-glyn-soldiers-raglan-p029]]",
+        "Geilw’r gerdd ef yn darw, yn geiliog adeiniog, yn ymerawdwr mewn brwydr, a’i ddarlunio’n gorchfygu Ffrainc a thir y Twrc. Ond yn gyntaf, medd Guto, cadw Ynys y Cedyrn: ‘Gwae ni o’n geni yn gaeth / Gan ladron: gwna lywodraeth!’ Gofyn i’r brenin ddod ei hun, i ffrwyno’r drwg â dysg a chyfraith fel yr hen ddeddfwr Brythonig Dyfnwal Moelmud, i dorri pennau bradwyr a herwyr, ac i ddileu’r dreth. Ychydig gerddi sy’n dangos mor eglur yr hyn a obeithiai’r Cymry gan frenin o waed Cymreig. Y gerdd gyfan yw cerdd 29 yn y golygiad o waith Guto’r Glyn ar gutorglyn.net.[[cite:pp-guto-r-glyn-soldiers-raglan-p029]]",
         "!!POEM6",
         "## Crefft Bardd y Milwyr",
         "Cywyddau yw’r chwe cherdd: cwpledi o linellau seithsill sy’n odli sillaf acennog â sillaf ddiacen, a phob llinell wedi ei rhwymo gan gynghanedd. Ysgrifenna Guto yn y mesur hwnnw mor rhwydd â siarad. Hoffa redegau o linellau sy’n dechrau â’r un gair, cadw y gerdd i Syr Rhisiart, na ad a na cerdd Harlech, gŵr rhan olaf y gerdd i Fathau Goch, ac mae’n feistr ar y cwpled clo cryf sy’n crynhoi’r cyfan. Tyn ar arwyr Prydain a Ffrainc, Arthur, Lawnslod, Rolant ac Otiel, ar y Beibl, ac ar hen feirdd Cymru, ond bob amser er mwyn y gwŷr byw o’i flaen.[[cite:pp-guto-r-glyn-soldiers-raglan-ggl,pp-guto-r-glyn-soldiers-raglan-dwb]]",
@@ -135,26 +148,26 @@ P = dict(
     poems=[
         {
                 "en": "Praise of Sir Richard Gethin of Builth, captain of Mantes in France, c.1437–8",
-                "cy": "Moliant i Syr Rhisiart Gethin ap Rhys Gethin o Fuellt, capten Mantes yn Ffrainc",
+                "cy": "Moliant i Syr Rhisiart Gethin ap Rhys Gethin o Fuellt, capten Mantes yn Ffrainc, tua 1437–8",
                 "welsh": [
                         "Oer oedd weled urddolion",
                         "A’r ieirll yn dyfod o Rôn.",
                         "Pob capten o sifften Sais",
-                        "O waelod Lloegr a\n                                welais.",
+                        "O waelod Lloegr a welais.",
                         "Pond rhyfedd (o’r mawredd mau!),",
-                        "Beili Mawnt, ble mae\n                                yntau?",
+                        "Beili Mawnt, ble mae yntau?",
                         "Bual du a blodeuyn",
-                        "Buellt dir, ni bu well\n                                dyn.",
+                        "Buellt dir, ni bu well dyn.",
                         "O gwelais lawer galawnt,",
                         "Gorau am win oedd garw Mawnt,",
                         "Y marchog dyledog daid",
                         "A’r sêr ar ei gwrseriaid,",
-                        "Syr Rhisiart goethwart\n                                    Gethin,",
+                        "Syr Rhisiart goethwart Gethin,",
                         "Serchog faedd tarianog trin.",
-                        "O Fair ddi-wair, a ddaw\n                                ef",
+                        "O Fair ddi-wair, a ddaw ef",
                         "Yn hydr yng nghefn Hydref,",
-                        "Myrdd wynfyd (Mair i’w\n                                ddanfon!),",
-                        "Mab Rhys ar frys o dref\n                                    Rôn?",
+                        "Myrdd wynfyd (Mair i’w ddanfon!),",
+                        "Mab Rhys ar frys o dref Rôn?",
                         "",
                         "Medd rhai, ‘Nid oes modd yrhawg,",
                         "Nis gad y wlad oludawg.",
@@ -170,7 +183,7 @@ P = dict(
                         "Glew oedd ef a gloyw ei ddart,",
                         "Gwlad a dâl trwsiad Rhisiart.",
                         "Gwagedd browysedd Bresawnt",
-                        "Wrth wŷr a meirch Arthur\n                                Mawnt.",
+                        "Wrth wŷr a meirch Arthur Mawnt.",
                         "Paun aur ddaly, pen urddolion,",
                         "Pan ddêl yr angel o Rôn,",
                         "Pwy a fedr ond edrych?",
@@ -179,25 +192,25 @@ P = dict(
                         "A’i ddwy law yn gwallaw gwin,",
                         "A phawb yn cyfarch, parch pêr,",
                         "I’r galawnt aur ei goler?",
-                        "Llewpart yw Rhisiart yn\n                                    Rhôn,",
+                        "Llewpart yw Rhisiart yn Rhôn,",
                         "Llew du’n ystaenu dynion,",
-                        "Llew Lloegr a’i llaw a’i\n                                llygad,",
+                        "Llew Lloegr a’i llaw a’i llygad,",
                         "Llew terwyn glew tir ein gwlad.",
                         "",
                         "Gŵr bellach a grybwyllwn,",
-                        "Gem ar holl Gymru yw\n                                hwn,",
+                        "Gem ar holl Gymru yw hwn,",
                         "Corf llorf llu deutu Dotawnt,",
                         "Capten ac arglwydd mên Mawnt.",
                         "Unair ag Arthur yno",
                         "Yw ar faes â’i wŷr efô,",
                         "Ac unwedd, fonedd fynag,",
-                        "Unglod â Lawnslod di\n                                    Lag.",
+                        "Unglod â Lawnslod di Lag.",
                         "Cadr gwrser yn cadw’r garsiwn,",
                         "Cadw’r tir yn hir a wna hwn,",
-                        "Cadw Rhôn,\n                                feilïon flaenawr,",
-                        "A chadw Mawnt â\n                                chadwayw mawr",
-                        "(Cadr mel Otiel\n                                ytiw)",
-                        "A chadw Ffrainc, iechyd i’w\n                                ffriw!"
+                        "Cadw Rhôn, feilïon flaenawr,",
+                        "A chadw Mawnt â chadwayw mawr",
+                        "(Cadr mel Otiel ytiw)",
+                        "A chadw Ffrainc, iechyd i’w ffriw!"
                 ],
                 "english": [
                         "Sad it was to see knights",
@@ -263,15 +276,15 @@ P = dict(
                         "and hold France, good health to his countenance!"
                 ],
                 "where": [
-                        "Gwaith Guto’r Glyn, poem 1, ed. Barry J. Lewis, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); Welsh text and English translation used by agreement",
-                        "Gwaith Guto’r Glyn, cerdd 1, gol. Barry J. Lewis, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); y testun Cymraeg a’r cyfieithiad Saesneg trwy gytundeb"
+                        "Gwaith Guto’r Glyn, poem 1, ed. Barry J. Lewis, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); Welsh text and English translation used with the Centre’s permission",
+                        "Gwaith Guto’r Glyn, cerdd 1, gol. Barry J. Lewis, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); y testun Cymraeg a’r cyfieithiad Saesneg gyda chaniatâd y Ganolfan"
                 ],
                 "url": "https://www.gutorglyn.net/gutorglyn/poem/?poem-selection=001",
                 "key": ["The whole poem: the Welsh, then the edition’s English translation", "Y gerdd gyfan: y Gymraeg, yna cyfieithiad Saesneg y golygiad"]
         },
         {
                 "en": "Praise of Mathau Goch (Matthew Gough) of Maelor",
-                "cy": "Moliant i Fathau Goch o Faelor",
+                "cy": "Moliant i Fathau Goch (Matthew Gough) o Faelor",
                 "welsh": [
                         "Pan sonier i’n amser ni",
                         "Am undyn yn Normandi,",
@@ -429,15 +442,15 @@ P = dict(
                         "and the praise of England, the red-haired man."
                 ],
                 "where": [
-                        "Gwaith Guto’r Glyn, poem 3, ed. Alaw Mai Edwards, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); Welsh text and English translation used by agreement",
-                        "Gwaith Guto’r Glyn, cerdd 3, gol. Alaw Mai Edwards, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); y testun Cymraeg a’r cyfieithiad Saesneg trwy gytundeb"
+                        "Gwaith Guto’r Glyn, poem 3, ed. Alaw Mai Edwards, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); Welsh text and English translation used with the Centre’s permission",
+                        "Gwaith Guto’r Glyn, cerdd 3, gol. Alaw Mai Edwards, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); y testun Cymraeg a’r cyfieithiad Saesneg gyda chaniatâd y Ganolfan"
                 ],
                 "url": "https://www.gutorglyn.net/gutorglyn/poem/?poem-selection=003",
                 "key": ["The whole poem: the Welsh, then the edition’s English translation", "Y gerdd gyfan: y Gymraeg, yna cyfieithiad Saesneg y golygiad"]
         },
         {
                 "en": "Praise of Sir William ap Thomas of Raglan, 1439–45",
-                "cy": "Moliant i Syr Wiliam ap Tomas o Raglan",
+                "cy": "Moliant i Syr Wiliam ap Tomas o Raglan, 1439–45",
                 "welsh": [
                         "Sâl rhugl yn seiliaw Rhaglan,",
                         "Syr Wiliam, wisg serloyw mân,",
@@ -607,15 +620,15 @@ P = dict(
                         "you are the jewel of the men of all Wales."
                 ],
                 "where": [
-                        "Gwaith Guto’r Glyn, poem 19, ed. Barry J. Lewis, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); Welsh text and English translation used by agreement",
-                        "Gwaith Guto’r Glyn, cerdd 19, gol. Barry J. Lewis, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); y testun Cymraeg a’r cyfieithiad Saesneg trwy gytundeb"
+                        "Gwaith Guto’r Glyn, poem 19, ed. Barry J. Lewis, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); Welsh text and English translation used with the Centre’s permission",
+                        "Gwaith Guto’r Glyn, cerdd 19, gol. Barry J. Lewis, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); y testun Cymraeg a’r cyfieithiad Saesneg gyda chaniatâd y Ganolfan"
                 ],
                 "url": "https://www.gutorglyn.net/gutorglyn/poem/?poem-selection=019",
                 "key": ["The whole poem: the Welsh, then the edition’s English translation", "Y gerdd gyfan: y Gymraeg, yna cyfieithiad Saesneg y golygiad"]
         },
         {
                 "en": "Praise of William Herbert of Raglan after the taking of Harlech castle, August–September 1468",
-                "cy": "Moliant i Wiliam Herbert o Raglan, iarll cyntaf Penfro, ar ôl cipio castell Harlech, 1468",
+                "cy": "Moliant i Wiliam Herbert o Raglan, iarll cyntaf Penfro, ar ôl cipio castell Harlech, Awst–Medi 1468",
                 "welsh": [
                         "Tri llu aeth i Gymru gynt,",
                         "Trwy Wynedd y trywenynt:",
@@ -761,15 +774,15 @@ P = dict(
                         "Wales will come to your need."
                 ],
                 "where": [
-                        "Gwaith Guto’r Glyn, poem 21, ed. Barry J. Lewis, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); Welsh text and English translation used by agreement",
-                        "Gwaith Guto’r Glyn, cerdd 21, gol. Barry J. Lewis, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); y testun Cymraeg a’r cyfieithiad Saesneg trwy gytundeb"
+                        "Gwaith Guto’r Glyn, poem 21, ed. Barry J. Lewis, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); Welsh text and English translation used with the Centre’s permission",
+                        "Gwaith Guto’r Glyn, cerdd 21, gol. Barry J. Lewis, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); y testun Cymraeg a’r cyfieithiad Saesneg gyda chaniatâd y Ganolfan"
                 ],
                 "url": "https://www.gutorglyn.net/gutorglyn/poem/?poem-selection=021",
                 "key": ["The whole poem: the Welsh, then the edition’s English translation", "Y gerdd gyfan: y Gymraeg, yna cyfieithiad Saesneg y golygiad"]
         },
         {
                 "en": "Elegy for William Herbert, first earl of Pembroke, 1469",
-                "cy": "Marwnad Wiliam Herbert o Raglan, iarll cyntaf Penfro",
+                "cy": "Marwnad Wiliam Herbert o Raglan, iarll cyntaf Penfro, 1469",
                 "welsh": [
                         "Dawns o Bowls! Doe’n ysbeiliwyd,",
                         "Dwyn yr holl dynion i’r rhwyd.",
@@ -953,15 +966,15 @@ P = dict(
                         "let another earl yet come from his son!"
                 ],
                 "where": [
-                        "Gwaith Guto’r Glyn, poem 24, ed. Barry J. Lewis, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); Welsh text and English translation used by agreement",
-                        "Gwaith Guto’r Glyn, cerdd 24, gol. Barry J. Lewis, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); y testun Cymraeg a’r cyfieithiad Saesneg trwy gytundeb"
+                        "Gwaith Guto’r Glyn, poem 24, ed. Barry J. Lewis, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); Welsh text and English translation used with the Centre’s permission",
+                        "Gwaith Guto’r Glyn, cerdd 24, gol. Barry J. Lewis, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); y testun Cymraeg a’r cyfieithiad Saesneg gyda chaniatâd y Ganolfan"
                 ],
                 "url": "https://www.gutorglyn.net/gutorglyn/poem/?poem-selection=024",
                 "key": ["The whole poem: the Welsh, then the edition’s English translation", "Y gerdd gyfan: y Gymraeg, yna cyfieithiad Saesneg y golygiad"]
         },
         {
                 "en": "Urging Edward IV to restore order in Wales, probably 1473",
-                "cy": "Annog Edward IV i adfer trefn yng Nghymru",
+                "cy": "Annog Edward IV i adfer trefn yng Nghymru, 1473 mae’n debyg",
                 "welsh": [
                         "Mae’r tarw mawr o’r Mortmeriaid?",
                         "Myn o waed Bleddyn dy blaid.",
@@ -1101,8 +1114,8 @@ P = dict(
                         "you are a tenth, set the world to rights!"
                 ],
                 "where": [
-                        "Gwaith Guto’r Glyn, poem 29, ed. Barry J. Lewis, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); Welsh text and English translation used by agreement",
-                        "Gwaith Guto’r Glyn, cerdd 29, gol. Barry J. Lewis, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); y testun Cymraeg a’r cyfieithiad Saesneg trwy gytundeb"
+                        "Gwaith Guto’r Glyn, poem 29, ed. Barry J. Lewis, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); Welsh text and English translation used with the Centre’s permission",
+                        "Gwaith Guto’r Glyn, cerdd 29, gol. Barry J. Lewis, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); y testun Cymraeg a’r cyfieithiad Saesneg gyda chaniatâd y Ganolfan"
                 ],
                 "url": "https://www.gutorglyn.net/gutorglyn/poem/?poem-selection=029",
                 "key": ["The whole poem: the Welsh, then the edition’s English translation", "Y gerdd gyfan: y Gymraeg, yna cyfieithiad Saesneg y golygiad"]
@@ -1112,8 +1125,8 @@ P = dict(
         _K + "ggl": src("Gwaith Guto’r Glyn", "Gwaith Guto’r Glyn", "Gwaith Guto’r Glyn",
                         "Ann Parry Owen and others (eds.), gutorglyn.net, University of Wales Centre at Aberystwyth, 2013",
                         "Ann Parry Owen ac eraill (goln.), gutorglyn.net, Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru, 2013",
-                        "The full modern edition of all the poems of Guto’r Glyn, edited from the manuscripts, with the Welsh text, a modern paraphrase, an English translation and notes for every poem. Still in copyright: only short quotations are given here.",
-                        "Y golygiad modern llawn o holl gerddi Guto’r Glyn, wedi ei olygu o’r llawysgrifau, gyda’r testun Cymraeg, aralleiriad, cyfieithiad Saesneg a nodiadau i bob cerdd. Dan hawlfraint o hyd: dyfyniadau byrion yn unig a roddir yma.",
+                        "The full modern edition of all the poems of Guto’r Glyn, edited from the manuscripts, with the Welsh text, a modern paraphrase, an English translation and notes for every poem. The scholarly edition remains in copyright. The six complete Welsh texts and their English translations reproduced on this page are used with the Centre’s permission. The original edition provides the modern Welsh paraphrases, detailed notes and manuscript information.",
+                        "Y golygiad modern llawn o holl gerddi Guto’r Glyn, wedi ei olygu o’r llawysgrifau, gyda’r testun Cymraeg, aralleiriad, cyfieithiad Saesneg a nodiadau i bob cerdd. Mae’r golygiad ysgolheigaidd yn parhau dan hawlfraint. Atgynhyrchir y chwe thestun Cymraeg cyflawn a’u cyfieithiadau Saesneg ar y dudalen hon gyda chaniatâd y Ganolfan. Ceir yr aralleiriadau Cymraeg modern, y nodiadau manwl a’r wybodaeth am y llawysgrifau yn y golygiad gwreiddiol.",
                         "https://www.gutorglyn.net/", lang="cy"),
         _K + "dwb": src("Dictionary of Welsh Biography", "Y Bywgraffiadur Cymreig", "GUTO’R GLYN, a bard who sang during the second half of the 15th century (1440–1493)",
                         "Ifor Williams, Dictionary of Welsh Biography, National Library of Wales", "Ifor Williams, Y Bywgraffiadur Cymreig, Llyfrgell Genedlaethol Cymru",
@@ -1135,7 +1148,7 @@ P = dict(
         _K + "p003": _poem("003", "Moliant i Fathau Goch o Faelor", "Praise of Mathau Goch (Matthew Gough) of Maelor", "Alaw Mai Edwards"),
         _K + "p019": _poem("019", "Moliant i Syr Wiliam ap Tomas o Raglan", "Praise of Sir William ap Thomas of Raglan, 1439–45", "Barry J. Lewis"),
         _K + "p020": _poem("020", "Ymryson Guto’r Glyn a Hywel Dafi yn llys Syr Wiliam Herbert",
-                           "The bardic dispute between Guto’r Glyn and Hywel Dafi at the court of Sir William Herbert", "Barry J. Lewis"),
+                           "The bardic dispute between Guto’r Glyn and Hywel Dafi at the court of Sir William Herbert", "Barry J. Lewis", full=False),
         _K + "p021": _poem("021", "Moliant i Wiliam Herbert o Raglan, iarll cyntaf Penfro, ar ôl cipio castell Harlech, 1468",
                            "Praise of William Herbert of Raglan after the taking of Harlech castle, August–September 1468", "Barry J. Lewis"),
         _K + "p024": _poem("024", "Marwnad Wiliam Herbert o Raglan, iarll cyntaf Penfro",
@@ -1143,7 +1156,7 @@ P = dict(
         _K + "p029": _poem("029", "Annog Edward IV i adfer trefn yng Nghymru",
                            "Urging Edward IV to restore order in Wales, probably 1473", "Barry J. Lewis"),
         _K + "p126": _poem("126", "Marwnad Guto’r Glyn gan Gutun Owain",
-                           "Gutun Owain’s elegy for Guto’r Glyn", "Eurig Salisbury"),
+                           "Gutun Owain’s elegy for Guto’r Glyn", "Eurig Salisbury", full=False, author="Gutun Owain"),
     },
     refs=[(_WB, "Ann Parry Owen and others (eds.)", "Gwaith Guto’r Glyn", "gutorglyn.net, University of Wales Centre at Aberystwyth, 2013",
            "The full edition of every poem of Guto’r Glyn, in Welsh with a modern paraphrase, an English translation and notes; read the whole poems here.",

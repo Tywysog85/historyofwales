@@ -1,21 +1,34 @@
+import re
 from person_long_common import src
 from refs import B as _BK, W as _WB, CADW as _CADW
 
-# Guto’r Glyn’s poems (printed whole with the Centre’s agreement, Ifan 10 Dec 2026): the only full edition is Gwaith Guto’r Glyn at gutorglyn.net
-# (© 2013 Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru). So this page has no whole poems (poems=[]):
-# a guide in my own words, at most four lines of each poem quoted with credit, and a link to the poem in that edition.
+# This page reproduces six complete poems from Gwaith Guto’r Glyn (gutorglyn.net, 2013), the edition's Welsh texts and
+# English translations, with the permission of the University of Wales Centre for Advanced Welsh and Celtic Studies
+# (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru), given 10 Dec 2026 (Ifan holds the email; permission
+# ref. GG-2026-12-10). The texts and translations stay in the Centre's copyright and are NOT under the site's licence.
+# Keep the edition's wording, spelling and punctuation, each poem's editor credit and its direct link.
+# Earlier printed editions: Ifor Williams and John Llywelyn Williams, Gwaith Guto’r Glyn (1939; 2nd ed. 1961).
 
 _K = "pp-guto-r-glyn-valle-crucis-"
 _GG = "https://www.gutorglyn.net/gutorglyn/poem/?poem-selection="
 
 
-def _poem(n, title_cy, title_en, editor):
+def _poem(n, title_cy, title_en, editor, full=True, author="Guto’r Glyn", author_cy=None):
+    editor_cy = re.sub(r" and (?=[AEIOUaeiouÂÊÎÔŴŶ])", " ac ", editor).replace(" and ", " a ")
+    if full:
+        d_en = (f"{title_en}. The complete edited Welsh text and the edition’s English translation (editor: {editor}) are reproduced on this page "
+                "with the Centre’s permission. The edition also gives a modern Welsh paraphrase and full scholarly notes.")
+        d_cy = (f"{title_cy}. Atgynhyrchir y testun Cymraeg cyflawn wedi ei olygu a chyfieithiad Saesneg y golygiad (golygydd: {editor_cy}) ar y dudalen hon "
+                "gyda chaniatâd y Ganolfan. Ceir hefyd aralleiriad Cymraeg modern a nodiadau ysgolheigaidd manwl yn y golygiad.")
+    else:
+        d_en = (f"{title_en}. Not printed whole here: the lines quoted on this page are from this edition, with its English translation, "
+                "used with the Centre’s permission. The edition gives the whole Welsh text, a modern Welsh paraphrase, an English translation and full notes.")
+        d_cy = (f"{title_cy}. Nid argreffir hi’n gyflawn yma: o’r golygiad hwn y daw’r llinellau a ddyfynnir ar y dudalen hon, gyda’i gyfieithiad Saesneg, "
+                "gyda chaniatâd y Ganolfan. Rhydd y golygiad y testun Cymraeg cyflawn, aralleiriad Cymraeg modern, cyfieithiad Saesneg a nodiadau llawn.")
     return src(f"Gwaith Guto’r Glyn, poem {int(n)}", f"Gwaith Guto’r Glyn, cerdd {int(n)}", f"{int(n)} – {title_cy}",
-               f"Guto’r Glyn; edited by {editor}, in Gwaith Guto’r Glyn, ed. Ann Parry Owen and others (gutorglyn.net, 2013)",
-               f"Guto’r Glyn; golygwyd gan {editor}, yn Gwaith Guto’r Glyn, gol. Ann Parry Owen ac eraill (gutorglyn.net, 2013)",
-               f"{title_en}. The whole Welsh text, a modern translation and full notes; the lines quoted on this page are from this edition, in its spelling, and the English beside them is the edition’s own translation, by {editor}, used with the Centre’s agreement.",
-               f"{title_cy}. Y testun Cymraeg cyfan, aralleiriad a nodiadau llawn; o’r golygiad hwn y daw’r llinellau a ddyfynnir ar y dudalen hon, yn ei orgraff ef, a chyfieithiad Saesneg y golygiad ei hun, gan {editor}, sydd wrth eu hochr ar y dudalen Saesneg, gyda chytundeb y Ganolfan.",
-               _GG + n, lang="cy")
+               f"{author}; edited by {editor}, in Gwaith Guto’r Glyn, gen. ed. Ann Parry Owen (University of Wales Centre for Advanced Welsh and Celtic Studies, gutorglyn.net, 2013)",
+               f"{author_cy or author}; golygwyd gan {editor_cy}, yn Gwaith Guto’r Glyn, gol. cyff. Ann Parry Owen (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru, gutorglyn.net, 2013)",
+               d_en, d_cy, _GG + n, lang="cy")
 
 
 P = dict(
@@ -35,7 +48,7 @@ P = dict(
     kept=("Many manuscripts; edited in full in Gwaith Guto’r Glyn, gutorglyn.net (2013), poems 110, 112, 116, 117, 118 and 119",
           "Llawer o lawysgrifau; golygwyd yn llawn yn Gwaith Guto’r Glyn, gutorglyn.net (2013), cerddi 110, 112, 116, 117, 118 a 119"),
     factEn="6 whole poems, Welsh and English, from the Guto’r Glyn edition at gutorglyn.net",
-    factCy="6 cerdd gyfan, Cymraeg a Saesneg, o olygiad Guto’r Glyn ar gutorglyn.net",
+    factCy="Chwe cherdd gyflawn yn Gymraeg a Saesneg, o olygiad Guto’r Glyn ar gutorglyn.net",
     noteEn="The Welsh text and the English translation of every poem on this page are from Gwaith Guto’r Glyn, edited by Ann Parry Owen and others, at gutorglyn.net, the edition of the University of Wales Centre at Aberystwyth (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); the editor of each poem is named under its box. They are printed here in the edition’s own spelling and words with the Centre’s kind agreement, and remain the Centre’s copyright. The edition’s full notes on every line are on gutorglyn.net.",
     noteCy="Daw testun Cymraeg a chyfieithiad Saesneg pob cerdd ar y dudalen hon o Gwaith Guto’r Glyn, gol. Ann Parry Owen ac eraill, ar gutorglyn.net, golygiad Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru yn Aberystwyth; enwir golygydd pob cerdd dan ei blwch. Fe’u hargreffir yma yn orgraff a geiriau’r golygiad ei hun trwy garedigrwydd y Ganolfan, ac maent yn dal yn hawlfraint y Ganolfan. Mae nodiadau llawn y golygiad ar bob llinell ar gutorglyn.net.",
     links=[("place-vallecrucis.html", "Valle Crucis Abbey", "Abaty Glyn y Groes"),
@@ -49,7 +62,7 @@ P = dict(
         "Valle Crucis had been founded in 1201 by Madog ap Gruffudd Maelor, prince of Powys Fadog, and took its name, the Valley of the Cross, from the ninth-century Pillar of Eliseg that stands nearby. By Guto’s day it was one of the great houses of the poets. Its abbot from about 1480 until 1503 was Dafydd ab Ieuan ab Iorwerth, a man of a gentry family of Trefor near Llangollen, who rebuilt much of the abbey, kept an open table for poets and the poor, wrote verse himself, and at the end of his life became bishop of St Asaph. Before him, Abbot Siôn ap Rhisiart had been praised by Gutun Owain; all the poems Guto made for the abbey that survive are for Dafydd.[[cite:pp-guto-r-glyn-valle-crucis-ggl,pp-guto-r-glyn-valle-crucis-p112,pp-guto-r-glyn-valle-crucis-cadw]]",
         "The six poems on this page follow Guto through those years: thanks for a gift of a buckler, a great praise of the abbey and its abbot, an angry defence of his own place there against three younger poets, a poem that begins ‘Where are the old men?’, a meditation on death, and a last englyn about blindness and old age. The edition places them between about 1480 and Guto’s death in the early 1490s.[[cite:pp-guto-r-glyn-valle-crucis-ggl]]",
         "## How I Give These Poems",
-        "Guto’r Glyn’s poems were never printed as a book before modern times. The whole of his work was edited from the manuscripts by a team led by Ann Parry Owen at the University of Wales Centre at Aberystwyth and published in 2013 as Gwaith Guto’r Glyn at gutorglyn.net, with every poem in Welsh, a modern paraphrase, an English translation and notes; Ann Parry Owen edited most of the Valle Crucis poems herself. With the Centre’s kind agreement, each poem discussed here is printed whole on this page in the edition’s Welsh, with the edition’s own English translation by the editor of each poem, and a link to its place in the edition, where its full notes can be read.[[cite:pp-guto-r-glyn-valle-crucis-ggl]]",
+        "Guto’r Glyn’s poems survive in many manuscripts. Ifor Williams and John Llywelyn Williams printed a scholarly edition of them, Gwaith Guto’r Glyn, in 1939, with a second edition in 1961. The whole of his work was then edited afresh from the manuscripts by a team led by Ann Parry Owen at the University of Wales Centre at Aberystwyth and published in 2013 as Gwaith Guto’r Glyn at gutorglyn.net, with every poem in Welsh, a modern paraphrase, an English translation and notes; Ann Parry Owen edited most of the Valle Crucis poems herself. With the Centre’s kind agreement, each poem discussed here is printed whole on this page in the edition’s Welsh, with the edition’s own English translation by the editor of each poem, and a link to its place in the edition, where its full notes can be read.[[cite:pp-guto-r-glyn-valle-crucis-ggl]]",
         "## A Buckler from the Abbot",
         "Poem 110 in the edition is a poem of thanks. Abbot Dafydd had given the old soldier a buckler, the small round shield that a man carried on his fist, and Guto describes it with all his old delight in weapons: a disc of steel like a sky, worked like a web by the smith, a wheel for turning a sword, with three rings around it and a white glove of a hollow in the middle for his hand and thumb. The nails of its arms shine like rays of the sun, and it was made, he says, by a craftsman of a shop in Wrexham.[[cite:pp-guto-r-glyn-valle-crucis-p110]]",
         "Guto praises the giver too: the eagle over the clergy of Maelor and the altar of St Collen, the angel of Iâl, of the blood of Iorwerth, with a gift worth four of any other abbot’s. He will not take the buckler to battle, he says, for he is too old; it is a sign of long life, to keep as a treasure. No wandering rhymer will ever have it. The end is the most striking part: ‘Mae Adda Fras ym medd fry, / Minnau ’n Iâl mynnwn wely / A’m bwcled a’m bywiocledd / Yn arfau maen ar fy medd’: ‘Adda Fras is in a grave yonder, I, for my part, would desire a bed in Yale with my buckler and lively sword as arms of stone upon my grave.’[[cite:pp-guto-r-glyn-valle-crucis-p110]]",
@@ -91,35 +104,35 @@ P = dict(
         "Sefydlwyd Glyn y Groes yn 1201 gan Fadog ap Gruffudd Maelor, tywysog Powys Fadog, a chafodd ei enw, Glyn y Groes, gan Golofn Eliseg o’r nawfed ganrif sy’n sefyll gerllaw. Erbyn dyddiau Guto roedd yn un o dai mawr y beirdd. Ei abad o tua 1480 hyd 1503 oedd Dafydd ab Ieuan ab Iorwerth, gŵr o deulu bonedd o Drefor ger Llangollen, a ailadeiladodd lawer o’r abaty, a gadwai fwrdd agored i feirdd ac i’r tlodion, a ganai ei hun, ac a ddaeth ar ddiwedd ei oes yn esgob Llanelwy. O’i flaen ef, molwyd yr Abad Siôn ap Rhisiart gan Gutun Owain; i Ddafydd y mae holl gerddi Guto i’r abaty a oroesodd.[[cite:pp-guto-r-glyn-valle-crucis-ggl,pp-guto-r-glyn-valle-crucis-p112,pp-guto-r-glyn-valle-crucis-cadw]]",
         "Dilyna’r chwe cherdd ar y dudalen hon Guto drwy’r blynyddoedd hynny: diolch am rodd o fwcled, moliant mawr i’r abaty a’i abad, amddiffyniad dig o’i le ei hun yno rhag tri bardd iau, cerdd sy’n dechrau ‘Mae’r henwyr?’, myfyrdod ar angau, ac englyn olaf am ddallineb a henaint. Gesyd y golygiad hwy rhwng tua 1480 a marw Guto yn gynnar yn y 1490au.[[cite:pp-guto-r-glyn-valle-crucis-ggl]]",
         "## Sut y Rhoddaf y Cerddi Hyn",
-        "Nid argraffwyd cerddi Guto’r Glyn erioed fel llyfr cyn ein hoes ni. Golygwyd ei holl waith o’r llawysgrifau gan dîm dan arweiniad Ann Parry Owen yng Nghanolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru yn Aberystwyth, a’i gyhoeddi yn 2013 fel Gwaith Guto’r Glyn ar gutorglyn.net, gyda phob cerdd yn Gymraeg, aralleiriad, cyfieithiad Saesneg a nodiadau; golygodd Ann Parry Owen ei hun y rhan fwyaf o gerddi Glyn y Groes. Trwy garedigrwydd y Ganolfan, argreffir pob cerdd a drafodir yma yn gyfan ar y dudalen hon yng Nghymraeg y golygiad, gyda chyfieithiad Saesneg y golygiad ei hun gan olygydd pob cerdd, a dolen i’w lle yn y golygiad, lle gellir darllen ei nodiadau llawn.[[cite:pp-guto-r-glyn-valle-crucis-ggl]]",
+        "Mae cerddi Guto’r Glyn wedi goroesi mewn llawer o lawysgrifau. Cyhoeddodd Ifor Williams a John Llywelyn Williams olygiad ysgolheigaidd printiedig ohonynt, Gwaith Guto’r Glyn, yn 1939, ac ail argraffiad yn 1961. Yna golygwyd ei holl waith o’r newydd o’r llawysgrifau gan dîm dan arweiniad Ann Parry Owen yng Nghanolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru yn Aberystwyth, a’i gyhoeddi yn 2013 fel Gwaith Guto’r Glyn ar gutorglyn.net, gyda phob cerdd yn Gymraeg, aralleiriad, cyfieithiad Saesneg a nodiadau; golygodd Ann Parry Owen ei hun y rhan fwyaf o gerddi Glyn y Groes. Gyda chaniatâd y Ganolfan, argreffir pob cerdd a drafodir yma yn gyfan ar y dudalen hon yng Nghymraeg y golygiad, gyda chyfieithiad Saesneg y golygiad ei hun gan olygydd pob cerdd, a dolen i’w lle yn y golygiad, lle gellir darllen ei nodiadau llawn.[[cite:pp-guto-r-glyn-valle-crucis-ggl]]",
         "## Bwcled gan yr Abad",
         "Cerdd o ddiolch yw cerdd 110 yn y golygiad. Rhoesai’r Abad Dafydd fwcled i’r hen filwr, y darian gron fechan a gariai gŵr ar ei ddwrn, a disgrifia Guto hi gyda’i hen hyfrydwch mewn arfau: disg o ddur fel wybren, wedi ei gweithio fel gwe gan y gof, olwyn i droi cleddyf, gyda thri chylch o’i hamgylch a maneg wen o bant yn ei chanol i’w law a’i fawd. Disgleiria hoelion ei breichiau fel pelydr haul, ac fe’i gwnaed, medd ef, gan grefftwr o siop yn Wrecsam.[[cite:pp-guto-r-glyn-valle-crucis-p110]]",
         "Mola Guto’r rhoddwr hefyd: eryr gwŷr llên Maelor ac allor Collen, angel du Iâl, o waed Iorwerth, a’i rodd yn werth pedair rhodd unrhyw abad arall. Nid â â’r bwcled i frwydr, medd ef, oherwydd mae’n rhy hen; arwydd einioes hir ydyw, i’w gadw’n grair. Ni chaiff yr un clerwr crwydrol byth mohono. Y diwedd yw’r rhan fwyaf trawiadol: ‘Mae Adda Fras ym medd fry, / Minnau ’n Iâl mynnwn wely / A’m bwcled a’m bywiocledd / Yn arfau maen ar fy medd’.[[cite:pp-guto-r-glyn-valle-crucis-p110]]",
-        "Hen fardd a brudiwr oedd Adda Fras a gladdwyd, yn ôl traddodiad, yng Nglyn y Groes, a dymuna Guto orwedd wrth ei ochr, gydag arfau’r milwr wedi eu cerfio ar ei garreg fedd fel rhai marchog. Dyddia’r golygiad y gerdd i flynyddoedd cynnar abadaeth Dafydd, tua 1480 i 1485. Y gerdd gyfan yw cerdd 110 yn yr argraffiad o waith Guto’r Glyn ar gutorglyn.net.[[cite:pp-guto-r-glyn-valle-crucis-p110]]",
+        "Hen fardd a brudiwr oedd Adda Fras a gladdwyd, yn ôl traddodiad, yng Nglyn y Groes, a dymuna Guto orwedd wrth ei ochr, gydag arfau’r milwr wedi eu cerfio ar ei garreg fedd fel rhai marchog. Dyddia’r golygiad y gerdd i flynyddoedd cynnar abadaeth Dafydd, tua 1480 i 1485. Y gerdd gyfan yw cerdd 110 yn y golygiad o waith Guto’r Glyn ar gutorglyn.net.[[cite:pp-guto-r-glyn-valle-crucis-p110]]",
         "!!POEM1",
         "## Tŷ’r Beirdd",
         "Cerdd 112 yw’r moliant mawr i’r abaty fel y’i gwnaeth yr Abad Dafydd. Dechreua Guto â phererindod: pe gallai redeg, rhifai dai Rhufain, ond prin bod angen taith dros y môr, ‘Anturus fydd hynt tros fôr / O chaid Rhufain uwch Trefor!’ Fe â at Arglwydd Ddafydd; yn nhir Iâl y mae enaid rhydd. Pe gwnâi’r abad ef yn fynach, medd ef, gelwid ef yn was Duw o Lyn Egwestl, ac mae mis yno yn awr yn esmwythach i hen flaidd na blwyddyn gynt.[[cite:pp-guto-r-glyn-valle-crucis-p112]]",
         "Yna daw gwaith yr abad. Mae’r fynachlog yn well o’i waith, mae’r dysg a’r llyfrau da yn well o’i gael. Gwnaeth gaead hardd o goed Hyrddin, ac mae’r mes a heuodd yn tyfu’n goed ifainc. Mae ganddo ysguboriau o ŷd am dair blynedd ymlaen, rhost bob awr, a bob dydd ddeuddeg o seiri yn gweithio am aur teg. Adnewyddodd dŷ Sant Bened, ei do a’i frig, neuadd fawr, cwyr, clych a cherrig, lle’r cwfaint a lloriau cyfun, a’r aur o amgylch ei allor wen.[[cite:pp-guto-r-glyn-valle-crucis-p112]]",
-        "Gorffen y gerdd â rhestr o’r hyn yw’r tŷ: tŷ’r brag iach, tŷ’r bara gwyn, tŷ’r bragod a’r tŵr brigwyn, ac yn olaf, ‘Tŷ’r gweiniaid tew ar ginio, / Tŷ’r beirdd, a phoed hir y bo!’ Noda’r golygiad i Gutun Owain hefyd foli to cywrain yr abad, ac awgryma y canwyd y gerdd i wneud gwaith da’r abad yn hysbys i deuluoedd y fro. Y gerdd gyfan yw cerdd 112 yn yr argraffiad o waith Guto’r Glyn ar gutorglyn.net.[[cite:pp-guto-r-glyn-valle-crucis-p112]]",
+        "Gorffen y gerdd â rhestr o’r hyn yw’r tŷ: tŷ’r brag iach, tŷ’r bara gwyn, tŷ’r bragod a’r tŵr brigwyn, ac yn olaf, ‘Tŷ’r gweiniaid tew ar ginio, / Tŷ’r beirdd, a phoed hir y bo!’ Noda’r golygiad i Gutun Owain hefyd foli to cywrain yr abad, ac awgryma y canwyd y gerdd i wneud gwaith da’r abad yn hysbys i deuluoedd y fro. Y gerdd gyfan yw cerdd 112 yn y golygiad o waith Guto’r Glyn ar gutorglyn.net.[[cite:pp-guto-r-glyn-valle-crucis-p112]]",
         "!!POEM2",
         "## Amddiffyn ei Le",
         "Nid oedd pawb yn falch o weld Guto wrth fwrdd yr abad. Yng ngherdd 116 cwyna fod iddo barch ac amarch: mae rhai yn ei fawrhau, ac eraill yn ei herio am ei fod yn byw bywyd rhydd yno gydag Arglwydd Ddafydd. Mynnai tri bardd ei le, Maredudd ap Rhys o Riwabon yn eu plith, ac enwa Guto hwy a’u hateb yn hen ffordd y beirdd, â cherdd.[[cite:pp-guto-r-glyn-valle-crucis-p116]]",
         "Gŵyr ei fod yn hen ac yn ddall ac nad hawdd ei symud: ‘Anodd yw dwyn annedd dall / A chleiriach uwchlaw arall. / Ac o’r plas nid â’r crupl hen / Er trywyr a’u tair awen’. Efallai eu bod yn uwch o waed, medd ef, ond maent yn is o gerdd, ac mae ei awen ef yn llymach na’u bonedd hwy. Mae ganddo ysgithr yn ei ên o hyd a genau serth i gnoi.[[cite:pp-guto-r-glyn-valle-crucis-p116]]",
-        "Gorffen y gerdd â chais plaen i’r abad heb ei enwi: troi un i mewn drwy ei enw maith, a throi amod y tri ymaith. Brwydr olaf yr hen filwr yw hi, ac mae’n ei hymladd â ffraethineb. Cymhara’r golygiad hi â honiad y bardd mawr o’r ddeuddegfed ganrif, Cynddelw, mai ef oedd y pencerdd uwchlaw cystadleuydd uwch ei dras, a’i dyddio i tua 1480 i 1485. Y gerdd gyfan yw cerdd 116 yn yr argraffiad o waith Guto’r Glyn ar gutorglyn.net.[[cite:pp-guto-r-glyn-valle-crucis-p116]]",
+        "Gorffen y gerdd â chais plaen i’r abad heb ei enwi: troi un i mewn drwy ei enw maith, a throi amod y tri ymaith. Brwydr olaf yr hen filwr yw hi, ac mae’n ei hymladd â ffraethineb. Cymhara’r golygiad hi â honiad y bardd mawr o’r ddeuddegfed ganrif, Cynddelw, mai ef oedd y pencerdd uwchlaw cystadleuydd uwch ei dras, a’i dyddio i tua 1480 i 1485. Y gerdd gyfan yw cerdd 116 yn y golygiad o waith Guto’r Glyn ar gutorglyn.net.[[cite:pp-guto-r-glyn-valle-crucis-p116]]",
         "!!POEM3",
         "## ‘Mae’r Henwyr?’",
         "Cerdd 117 yw’r anwylaf efallai o holl gerddi Guto. Agora: ‘Mae’r henwyr? Ai meirw’r rheini? / Hynaf oll heno wyf i’. Rhoes henaint iddo fwy na’i ran o anynadrwydd. Aeth yn siaradus, yn sôn byth am wŷr y gorffennol, yn holi am bob gŵr da a adwaenai gynt, a gŵyr mor flinedig yw hen ŵr na thau.[[cite:pp-guto-r-glyn-valle-crucis-p117]]",
         "Twng teulu’r tŷ ei fod yn galw o’i wely drwy’r dydd, a chyfaddefa Guto hynny: galw y mae ar yr abad, fel y gelwir ar sant ar ddydd ei ŵyl. Bu’r abad, medd ef, yn dadmaeth iddo, a theml Dduw yn famaeth. Tra bo byw fe â i seler a bwtri’r abad, ac o fro wen Iâl fe â i’r nef. Porthir miloedd gan yr abad, sy’n cynnal gweiniaid y tir ac a wnaeth dref ar draws Iâl, â muriau cerrig a thoeau o wydr a phlwm.[[cite:pp-guto-r-glyn-valle-crucis-p117]]",
-        "Yna daw un o gwpledi tristaf y gerdd, am ddiwedd ei deithiau. Gynt, medd Guto, âi ar gylch clera i Fôn, Gwent a Gwynedd am aur a medd, ond yn awr: ‘Clera’n nes, cael aur a wnaf, / Yma ’n Iâl, am na welaf’. Ni chwyna am nych a henaint tra rhoes Duw iddo abad hael a dau Siôn, Siôn Trefor a Siôn Edward o’r Plasnewydd ger y Waun, a gorffen y gerdd â’r tri ohonynt yn ddelwedd o’r Drindod. Gesyd y golygiad hi tua 1490, cyn marw Siôn Trefor yn 1493. Y gerdd gyfan yw cerdd 117 yn yr argraffiad o waith Guto’r Glyn ar gutorglyn.net.[[cite:pp-guto-r-glyn-valle-crucis-p117]]",
+        "Yna daw un o gwpledi tristaf y gerdd, am ddiwedd ei deithiau. Gynt, medd Guto, âi ar gylch clera i Fôn, Gwent a Gwynedd am aur a medd, ond yn awr: ‘Clera’n nes, cael aur a wnaf, / Yma ’n Iâl, am na welaf’. Ni chwyna am nych a henaint tra rhoes Duw iddo abad hael a dau Siôn, Siôn Trefor a Siôn Edward o’r Plasnewydd ger y Waun, a gorffen y gerdd â’r tri ohonynt yn ddelwedd o’r Drindod. Gesyd y golygiad hi tua 1490, cyn marw Siôn Trefor yn 1493. Y gerdd gyfan yw cerdd 117 yn y golygiad o waith Guto’r Glyn ar gutorglyn.net.[[cite:pp-guto-r-glyn-valle-crucis-p117]]",
         "!!POEM4",
         "## Myfyrdod ar Ddiwedd Oes",
         "Cerdd o fath gwahanol yw cerdd 118, myfyrdod crefyddol. Dechreua gyda’r abad ei hun yn fardd: pan wna Dafydd gywydd gwiw, fe’i rhydd i Fair. Edrych Guto yn ôl ar ei fywyd ei hun yn moli gwŷr ar ymylon byd ac yn eu cablu er pan oedd yn chwemlwydd, a dywed i’r abad orchymyn iddo beidio: ‘‘Taw’, heb hwn, ‘ateb henaint, / Tro fal Sawl trwy foli saint!’’ Fel Saul a ddaeth yn Pawl, mae’r hen fardd i roi ei gerddi i Frenin nef, er mor hwyr yw’r gwaith.[[cite:pp-guto-r-glyn-valle-crucis-p118]]",
         "Felly rhydd Guto ddegwm o’i hen ddeall i Dduw. Mola’r Drindod, yr Ymgnawdoliad a’r Creu, a Christ ar y Groes, a’i ystlys wedi ei thrywanu gan y waywffon. Yna enwa dri chledd sy’n ei daro, tri meddwl trwm: ‘Marw fyddaf i’m arfeddyd, / Ni wn ba awr yn y byd’, ac ni ŵyr i ble yr â wedyn. Olrhain y golygiad thema’r Tri Pheth Trist i ganu crefyddol Saesneg yr Oesoedd Canol.[[cite:pp-guto-r-glyn-valle-crucis-p118]]",
-        "Yn gorwedd yn ei wely, yn wylo’r nos o gariad at Dduw ac ofn y Farn, clyw gorn Dydd y Farn wrth ei glust yn ei alw o’i wely, a dychmyga ei weithredoedd wedi eu hysgrifennu ar draws ei dalcen i bawb eu darllen. Ond gorffen y gerdd mewn gobaith: bydd y Drindod yn gwrando ar ei weddi, a’i un Ceidwad yn nawdd iddo yn Nydd y Farn, a’r nef yn gartref olaf iddo. Dyddia’r golygiad hi i tua 1490, gan nodi y gallai fod ychydig yn gynharach. Y gerdd gyfan yw cerdd 118 yn yr argraffiad o waith Guto’r Glyn ar gutorglyn.net.[[cite:pp-guto-r-glyn-valle-crucis-p118]]",
+        "Yn gorwedd yn ei wely, yn wylo’r nos o gariad at Dduw ac ofn y Farn, clyw gorn Dydd y Farn wrth ei glust yn ei alw o’i wely, a dychmyga ei weithredoedd wedi eu hysgrifennu ar draws ei dalcen i bawb eu darllen. Ond gorffen y gerdd mewn gobaith: bydd y Drindod yn gwrando ar ei weddi, a’i un Ceidwad yn nawdd iddo yn Nydd y Farn, a’r nef yn gartref olaf iddo. Dyddia’r golygiad hi i tua 1490, gan nodi y gallai fod ychydig yn gynharach. Y gerdd gyfan yw cerdd 118 yn y golygiad o waith Guto’r Glyn ar gutorglyn.net.[[cite:pp-guto-r-glyn-valle-crucis-p118]]",
         "!!POEM5",
         "## Yr Englyn Olaf",
-        "Un englyn yw cerdd 119, pennill pedair llinell, a eilw’r llawysgrifau yn englyn olaf Guto. Cri yr hen a’r dall ydyw: gwae’r gwan dau oedran nad edrych ac na chwardd, na cherdd led y rhych, ‘Gwae ni wŷl yn gynilwych, / Gwae ni chlyw organ a chlych!’[[cite:pp-guto-r-glyn-valle-crucis-p119]]",
-        "Pwysa’r golygiad dystiolaeth y llawysgrifau, y mae rhai ohonynt yn rhoi’r englyn i Dudur Aled, a phenderfynu o blaid Guto, am ei fod yn dweud mewn tair o’r cerddi i’r Abad Dafydd ei fod yn colli ei olwg, ac am fod yr englyn yn rhannu eu tristwch. Os eiddo ef ydyw, organ a chlychau eglwys yr abaty yng Nglyn y Groes yw’r rhain, a glywid gan ŵr na allai mwyach weld ei hallor. Y gerdd gyfan yw cerdd 119 yn yr argraffiad o waith Guto’r Glyn ar gutorglyn.net.[[cite:pp-guto-r-glyn-valle-crucis-p119]]",
+        "Un englyn yw cerdd 119, pennill o bedair llinell, a eilw’r llawysgrifau yn englyn olaf Guto. Cri yr hen a’r dall ydyw: gwae’r gwan dau oedran nad edrych ac na chwardd, na cherdd led y rhych, ‘Gwae ni wŷl yn gynilwych, / Gwae ni chlyw organ a chlych!’[[cite:pp-guto-r-glyn-valle-crucis-p119]]",
+        "Pwysa’r golygiad dystiolaeth y llawysgrifau, y mae rhai ohonynt yn rhoi’r englyn i Dudur Aled, a phenderfynu o blaid Guto, am ei fod yn dweud mewn tair o’r cerddi i’r Abad Dafydd ei fod yn colli ei olwg, ac am fod yr englyn yn rhannu eu tristwch. Os eiddo ef ydyw, organ a chlychau eglwys yr abaty yng Nglyn y Groes yw’r rhain, a glywid gan ŵr na allai mwyach weld ei hallor. Y gerdd gyfan yw cerdd 119 yn y golygiad o waith Guto’r Glyn ar gutorglyn.net.[[cite:pp-guto-r-glyn-valle-crucis-p119]]",
         "!!POEM6",
         "## Crefft Henaint",
         "Dengys y cerddi hyn gelfyddyd Guto ar ei haeddfetaf. Noda’r golygiad fod ei gerddi diweddar yn defnyddio cyfran uchel o’r mathau mwyaf heriol o gynghanedd, y groes a’r draws, lle atebir pob cytsain yn un hanner llinell yn y llall. Eto darllenant fel sgwrs: yr hen ŵr yn cwyno am y teulu, yn ymffrostio yn ei fwcled, yn grwgnach am ei gystadleuwyr, yn chwerthin am ei ben ei hun ar ei ffordd i’r seler. Defnyddia’r un arfau ag yng ngherddi’r milwyr, y rhes o linellau’n dechrau â’r un gair, Tŷ’r ym moliant yr abaty, Af a Galw yn ‘Mae’r henwyr?’, Ofn yn y myfyrdod, ond yn awr i sôn am gartref, ffydd ac angau.[[cite:pp-guto-r-glyn-valle-crucis-p117,pp-guto-r-glyn-valle-crucis-p118,pp-guto-r-glyn-valle-crucis-ggl]]",
@@ -130,7 +143,7 @@ P = dict(
     poems=[
         {
                 "en": "Thanks to Abbot Dafydd ab Ieuan of Valle Crucis for a buckler, c.1480–5",
-                "cy": "Diolch i’r Abad Dafydd ab Ieuan o Lyn-y-groes am fwcled",
+                "cy": "Diolch i’r Abad Dafydd ab Ieuan o Lyn-y-groes am fwcled, tua 1480–5",
                 "welsh": [
                         "Mae eryr ar holl wŷr llên",
                         "Maelor ac allor Gollen;",
@@ -272,15 +285,15 @@ P = dict(
                         "as arms of stone upon my grave."
                 ],
                 "where": [
-                        "Gwaith Guto’r Glyn, poem 110, ed. Ann Parry Owen, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); Welsh text and English translation used by agreement",
-                        "Gwaith Guto’r Glyn, cerdd 110, gol. Ann Parry Owen, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); y testun Cymraeg a’r cyfieithiad Saesneg trwy gytundeb"
+                        "Gwaith Guto’r Glyn, poem 110, ed. Ann Parry Owen, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); Welsh text and English translation used with the Centre’s permission",
+                        "Gwaith Guto’r Glyn, cerdd 110, gol. Ann Parry Owen, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); y testun Cymraeg a’r cyfieithiad Saesneg gyda chaniatâd y Ganolfan"
                 ],
                 "url": "https://www.gutorglyn.net/gutorglyn/poem/?poem-selection=110",
                 "key": ["The whole poem: the Welsh, then the edition’s English translation", "Y gerdd gyfan: y Gymraeg, yna cyfieithiad Saesneg y golygiad"]
         },
         {
                 "en": "Praise of Abbot Dafydd ab Ieuan and his rebuilding of Valle Crucis, possibly c.1483–8",
-                "cy": "Moliant i’r Abad Dafydd ab Ieuan o Lyn-y-groes",
+                "cy": "Moliant i’r Abad Dafydd ab Ieuan a’i waith yn ailadeiladu Glyn-y-groes, tua 1483–8 efallai",
                 "welsh": [
                         "’Y nghred, pei gallwn redeg",
                         "Y rhifwn dai Rhufain deg;",
@@ -416,15 +429,15 @@ P = dict(
                         "house of the poets, and long may it remain that way!"
                 ],
                 "where": [
-                        "Gwaith Guto’r Glyn, poem 112, ed. Ann Parry Owen, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); Welsh text and English translation used by agreement",
-                        "Gwaith Guto’r Glyn, cerdd 112, gol. Ann Parry Owen, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); y testun Cymraeg a’r cyfieithiad Saesneg trwy gytundeb"
+                        "Gwaith Guto’r Glyn, poem 112, ed. Ann Parry Owen, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); Welsh text and English translation used with the Centre’s permission",
+                        "Gwaith Guto’r Glyn, cerdd 112, gol. Ann Parry Owen, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); y testun Cymraeg a’r cyfieithiad Saesneg gyda chaniatâd y Ganolfan"
                 ],
                 "url": "https://www.gutorglyn.net/gutorglyn/poem/?poem-selection=112",
                 "key": ["The whole poem: the Welsh, then the edition’s English translation", "Y gerdd gyfan: y Gymraeg, yna cyfieithiad Saesneg y golygiad"]
         },
         {
                 "en": "Guto’r Glyn defends his place at Valle Crucis, c.1480–5",
-                "cy": "Guto’r Glyn yn amddiffyn ei le yng Nglyn-y-groes",
+                "cy": "Guto’r Glyn yn amddiffyn ei le yng Nglyn-y-groes, tua 1480–5",
                 "welsh": [
                         "Mae poen ym a hap ennyd,",
                         "Mae parch ac amarch i gyd:",
@@ -568,15 +581,15 @@ P = dict(
                         "and rejecting the promise of the three!"
                 ],
                 "where": [
-                        "Gwaith Guto’r Glyn, poem 116, ed. Ann Parry Owen, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); Welsh text and English translation used by agreement",
-                        "Gwaith Guto’r Glyn, cerdd 116, gol. Ann Parry Owen, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); y testun Cymraeg a’r cyfieithiad Saesneg trwy gytundeb"
+                        "Gwaith Guto’r Glyn, poem 116, ed. Ann Parry Owen, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); Welsh text and English translation used with the Centre’s permission",
+                        "Gwaith Guto’r Glyn, cerdd 116, gol. Ann Parry Owen, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); y testun Cymraeg a’r cyfieithiad Saesneg gyda chaniatâd y Ganolfan"
                 ],
                 "url": "https://www.gutorglyn.net/gutorglyn/poem/?poem-selection=116",
                 "key": ["The whole poem: the Welsh, then the edition’s English translation", "Y gerdd gyfan: y Gymraeg, yna cyfieithiad Saesneg y golygiad"]
         },
         {
                 "en": "‘Where are the old men?’: praise of Abbot Dafydd ab Ieuan, c.1490",
-                "cy": "Moliant i’r Abad Dafydd ab Ieuan o Lyn-y-groes",
+                "cy": "‘Ble mae’r henwyr?’: moliant i’r Abad Dafydd ab Ieuan, tua 1490",
                 "welsh": [
                         "Mae’r henwyr? Ai meirw’r rheini?",
                         "Hynaf oll heno wyf i.",
@@ -720,15 +733,15 @@ P = dict(
                         "Three and One – through His permission."
                 ],
                 "where": [
-                        "Gwaith Guto’r Glyn, poem 117, ed. Ann Parry Owen, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); Welsh text and English translation used by agreement",
-                        "Gwaith Guto’r Glyn, cerdd 117, gol. Ann Parry Owen, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); y testun Cymraeg a’r cyfieithiad Saesneg trwy gytundeb"
+                        "Gwaith Guto’r Glyn, poem 117, ed. Ann Parry Owen, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); Welsh text and English translation used with the Centre’s permission",
+                        "Gwaith Guto’r Glyn, cerdd 117, gol. Ann Parry Owen, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); y testun Cymraeg a’r cyfieithiad Saesneg gyda chaniatâd y Ganolfan"
                 ],
                 "url": "https://www.gutorglyn.net/gutorglyn/poem/?poem-selection=117",
                 "key": ["The whole poem: the Welsh, then the edition’s English translation", "Y gerdd gyfan: y Gymraeg, yna cyfieithiad Saesneg y golygiad"]
         },
         {
                 "en": "A meditation at the end of life, c.1490",
-                "cy": "Myfyrdod diwedd oes",
+                "cy": "Myfyrdod diwedd oes, tua 1490",
                 "welsh": [
                         "Mae un cun yma i’n cynnal,",
                         "Yn moli saint ym mhlas Iâl,",
@@ -886,15 +899,15 @@ P = dict(
                         "be my sanctuary, the end of my life!"
                 ],
                 "where": [
-                        "Gwaith Guto’r Glyn, poem 118, ed. Ann Parry Owen, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); Welsh text and English translation used by agreement",
-                        "Gwaith Guto’r Glyn, cerdd 118, gol. Ann Parry Owen, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); y testun Cymraeg a’r cyfieithiad Saesneg trwy gytundeb"
+                        "Gwaith Guto’r Glyn, poem 118, ed. Ann Parry Owen, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); Welsh text and English translation used with the Centre’s permission",
+                        "Gwaith Guto’r Glyn, cerdd 118, gol. Ann Parry Owen, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); y testun Cymraeg a’r cyfieithiad Saesneg gyda chaniatâd y Ganolfan"
                 ],
                 "url": "https://www.gutorglyn.net/gutorglyn/poem/?poem-selection=118",
                 "key": ["The whole poem: the Welsh, then the edition’s English translation", "Y gerdd gyfan: y Gymraeg, yna cyfieithiad Saesneg y golygiad"]
         },
         {
                 "en": "His last englyn, c.1490",
-                "cy": "Ei englyn olaf",
+                "cy": "Ei englyn olaf, tua 1490",
                 "welsh": [
                         "Gwae’r gwan dau oedran nid edrych, – ni chwardd,",
                         "Ni cherdda led y rhych,",
@@ -908,8 +921,8 @@ P = dict(
                         "woe to him who doesn’t hear an organ and bells!"
                 ],
                 "where": [
-                        "Gwaith Guto’r Glyn, poem 119, ed. Eurig Salisbury, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); Welsh text and English translation used by agreement",
-                        "Gwaith Guto’r Glyn, cerdd 119, gol. Eurig Salisbury, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); y testun Cymraeg a’r cyfieithiad Saesneg trwy gytundeb"
+                        "Gwaith Guto’r Glyn, poem 119, ed. Eurig Salisbury, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); Welsh text and English translation used with the Centre’s permission",
+                        "Gwaith Guto’r Glyn, cerdd 119, gol. Eurig Salisbury, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); y testun Cymraeg a’r cyfieithiad Saesneg gyda chaniatâd y Ganolfan"
                 ],
                 "url": "https://www.gutorglyn.net/gutorglyn/poem/?poem-selection=119",
                 "key": ["The whole poem: the Welsh, then the edition’s English translation", "Y gerdd gyfan: y Gymraeg, yna cyfieithiad Saesneg y golygiad"]
@@ -919,8 +932,8 @@ P = dict(
         _K + "ggl": src("Gwaith Guto’r Glyn", "Gwaith Guto’r Glyn", "Gwaith Guto’r Glyn",
                         "Ann Parry Owen and others (eds.), gutorglyn.net, University of Wales Centre at Aberystwyth, 2013",
                         "Ann Parry Owen ac eraill (goln.), gutorglyn.net, Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru, 2013",
-                        "The full modern edition of all the poems of Guto’r Glyn, edited from the manuscripts, with the Welsh text, a modern paraphrase, an English translation and notes for every poem. Still in copyright: only short quotations are given here.",
-                        "Y golygiad modern llawn o holl gerddi Guto’r Glyn, wedi ei olygu o’r llawysgrifau, gyda’r testun Cymraeg, aralleiriad, cyfieithiad Saesneg a nodiadau i bob cerdd. Dan hawlfraint o hyd: dyfyniadau byrion yn unig a roddir yma.",
+                        "The full modern edition of all the poems of Guto’r Glyn, edited from the manuscripts, with the Welsh text, a modern paraphrase, an English translation and notes for every poem. The scholarly edition remains in copyright. The six complete Welsh texts and their English translations reproduced on this page are used with the Centre’s permission. The original edition provides the modern Welsh paraphrases, detailed notes and manuscript information.",
+                        "Y golygiad modern llawn o holl gerddi Guto’r Glyn, wedi ei olygu o’r llawysgrifau, gyda’r testun Cymraeg, aralleiriad, cyfieithiad Saesneg a nodiadau i bob cerdd. Mae’r golygiad ysgolheigaidd yn parhau dan hawlfraint. Atgynhyrchir y chwe thestun Cymraeg cyflawn a’u cyfieithiadau Saesneg ar y dudalen hon gyda chaniatâd y Ganolfan. Ceir yr aralleiriadau Cymraeg modern, y nodiadau manwl a’r wybodaeth am y llawysgrifau yn y golygiad gwreiddiol.",
                         "https://www.gutorglyn.net/", lang="cy"),
         _K + "dwb": src("Dictionary of Welsh Biography", "Y Bywgraffiadur Cymreig", "GUTO’R GLYN, a bard who sang during the second half of the 15th century (1440–1493)",
                         "Ifor Williams, Dictionary of Welsh Biography, National Library of Wales", "Ifor Williams, Y Bywgraffiadur Cymreig, Llyfrgell Genedlaethol Cymru",
@@ -942,7 +955,7 @@ P = dict(
                            "‘Where are the old men?’: praise of Abbot Dafydd ab Ieuan, c.1490", "Ann Parry Owen"),
         _K + "p118": _poem("118", "Myfyrdod diwedd oes", "A meditation at the end of life, c.1490", "Ann Parry Owen"),
         _K + "p119": _poem("119", "Ei englyn olaf", "His last englyn, c.1490", "Eurig Salisbury"),
-        _K + "p126": _poem("126", "Marwnad Guto’r Glyn gan Gutun Owain", "Gutun Owain’s elegy for Guto’r Glyn", "Eurig Salisbury"),
+        _K + "p126": _poem("126", "Marwnad Guto’r Glyn gan Gutun Owain", "Gutun Owain’s elegy for Guto’r Glyn", "Eurig Salisbury", full=False, author="Gutun Owain"),
     },
     refs=[(_WB, "Ann Parry Owen and others (eds.)", "Gwaith Guto’r Glyn", "gutorglyn.net, University of Wales Centre at Aberystwyth, 2013",
            "The full edition of every poem of Guto’r Glyn, in Welsh with a modern paraphrase, an English translation and notes; read the whole poems here.",

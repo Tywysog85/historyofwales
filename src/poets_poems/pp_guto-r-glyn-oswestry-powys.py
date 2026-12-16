@@ -1,21 +1,34 @@
+import re
 from person_long_common import src
 from refs import B as _BK, W as _WB
 
-# Guto’r Glyn’s poems (printed whole with the Centre’s agreement, Ifan 10 Dec 2026): the only full edition is Gwaith Guto’r Glyn at gutorglyn.net
-# (© 2013 Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru). So this page has no whole poems (poems=[]):
-# a guide in my own words, at most four lines of each poem quoted with credit, and a link to the poem in that edition.
+# This page reproduces six complete poems from Gwaith Guto’r Glyn (gutorglyn.net, 2013), the edition's Welsh texts and
+# English translations, with the permission of the University of Wales Centre for Advanced Welsh and Celtic Studies
+# (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru), given 10 Dec 2026 (Ifan holds the email; permission
+# ref. GG-2026-12-10). The texts and translations stay in the Centre's copyright and are NOT under the site's licence.
+# Keep the edition's wording, spelling and punctuation, each poem's editor credit and its direct link.
+# Earlier printed editions: Ifor Williams and John Llywelyn Williams, Gwaith Guto’r Glyn (1939; 2nd ed. 1961).
 
 _K = "pp-guto-r-glyn-oswestry-powys-"
 _GG = "https://www.gutorglyn.net/gutorglyn/poem/?poem-selection="
 
 
-def _poem(n, title_cy, title_en, editor):
+def _poem(n, title_cy, title_en, editor, full=True, author="Guto’r Glyn", author_cy=None):
+    editor_cy = re.sub(r" and (?=[AEIOUaeiouÂÊÎÔŴŶ])", " ac ", editor).replace(" and ", " a ")
+    if full:
+        d_en = (f"{title_en}. The complete edited Welsh text and the edition’s English translation (editor: {editor}) are reproduced on this page "
+                "with the Centre’s permission. The edition also gives a modern Welsh paraphrase and full scholarly notes.")
+        d_cy = (f"{title_cy}. Atgynhyrchir y testun Cymraeg cyflawn wedi ei olygu a chyfieithiad Saesneg y golygiad (golygydd: {editor_cy}) ar y dudalen hon "
+                "gyda chaniatâd y Ganolfan. Ceir hefyd aralleiriad Cymraeg modern a nodiadau ysgolheigaidd manwl yn y golygiad.")
+    else:
+        d_en = (f"{title_en}. Not printed whole here: the lines quoted on this page are from this edition, with its English translation, "
+                "used with the Centre’s permission. The edition gives the whole Welsh text, a modern Welsh paraphrase, an English translation and full notes.")
+        d_cy = (f"{title_cy}. Nid argreffir hi’n gyflawn yma: o’r golygiad hwn y daw’r llinellau a ddyfynnir ar y dudalen hon, gyda’i gyfieithiad Saesneg, "
+                "gyda chaniatâd y Ganolfan. Rhydd y golygiad y testun Cymraeg cyflawn, aralleiriad Cymraeg modern, cyfieithiad Saesneg a nodiadau llawn.")
     return src(f"Gwaith Guto’r Glyn, poem {int(n)}", f"Gwaith Guto’r Glyn, cerdd {int(n)}", f"{int(n)} – {title_cy}",
-               f"Guto’r Glyn; edited by {editor}, in Gwaith Guto’r Glyn, ed. Ann Parry Owen and others (gutorglyn.net, 2013)",
-               f"Guto’r Glyn; golygwyd gan {editor}, yn Gwaith Guto’r Glyn, gol. Ann Parry Owen ac eraill (gutorglyn.net, 2013)",
-               f"{title_en}. The whole Welsh text, a modern translation and full notes; the lines quoted on this page are from this edition, in its spelling, and the English beside them is the edition’s own translation, by {editor}, used with the Centre’s agreement.",
-               f"{title_cy}. Y testun Cymraeg cyfan, aralleiriad a nodiadau llawn; o’r golygiad hwn y daw’r llinellau a ddyfynnir ar y dudalen hon, yn ei orgraff ef, a chyfieithiad Saesneg y golygiad ei hun, gan {editor}, sydd wrth eu hochr ar y dudalen Saesneg, gyda chytundeb y Ganolfan.",
-               _GG + n, lang="cy")
+               f"{author}; edited by {editor}, in Gwaith Guto’r Glyn, gen. ed. Ann Parry Owen (University of Wales Centre for Advanced Welsh and Celtic Studies, gutorglyn.net, 2013)",
+               f"{author_cy or author}; golygwyd gan {editor_cy}, yn Gwaith Guto’r Glyn, gol. cyff. Ann Parry Owen (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru, gutorglyn.net, 2013)",
+               d_en, d_cy, _GG + n, lang="cy")
 
 
 P = dict(
@@ -27,7 +40,7 @@ P = dict(
     people=[],
     en="Guto’r Glyn’s Poems for Oswestry and the Gentry of Powys",
     cy="Cerddi Guto’r Glyn i Groesoswallt ac i Uchelwyr Powys",
-    date="Made between about 1437 and 1465", dateCy="Fe’u lluniwyd rhwng tua 1437 a 1465",
+    date="Made between about 1437 and 1467", dateCy="Fe’u lluniwyd rhwng tua 1437 a 1467",
     era="tudor",
     sumEn="Six poems by Guto’r Glyn from his own country of Powys and the March: the praise of the town of Oswestry, poems for its constable Sieffrai Cyffin, for Dafydd Llwyd of Abertanad, for Dafydd Cyffin of Llangedwyn and for John Talbot of Shrewsbury, and the comic tale of his drove of lambs for the parson of Corwen.",
     sumCy="Chwe cherdd gan Guto’r Glyn o’i fro ei hun ym Mhowys a’r Mers: moliant tref Croesoswallt, cerddi i’w chwnstabl Sieffrai Cyffin, i Ddafydd Llwyd o Abertanad, i Ddafydd Cyffin o Langedwyn ac i Siôn Talbod o Amwythig, a hanes doniol ei yrr o ŵyn i berson Corwen.",
@@ -35,7 +48,7 @@ P = dict(
     kept=("Many manuscripts; edited in full in Gwaith Guto’r Glyn, gutorglyn.net (2013), poems 44, 78, 86, 94, 96 and 102",
           "Llawer o lawysgrifau; golygwyd yn llawn yn Gwaith Guto’r Glyn, gutorglyn.net (2013), cerddi 44, 78, 86, 94, 96 a 102"),
     factEn="6 whole poems, Welsh and English, from the Guto’r Glyn edition at gutorglyn.net",
-    factCy="6 cerdd gyfan, Cymraeg a Saesneg, o olygiad Guto’r Glyn ar gutorglyn.net",
+    factCy="Chwe cherdd gyflawn yn Gymraeg a Saesneg, o olygiad Guto’r Glyn ar gutorglyn.net",
     noteEn="The Welsh text and the English translation of every poem on this page are from Gwaith Guto’r Glyn, edited by Ann Parry Owen and others, at gutorglyn.net, the edition of the University of Wales Centre at Aberystwyth (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); the editor of each poem is named under its box. They are printed here in the edition’s own spelling and words with the Centre’s kind agreement, and remain the Centre’s copyright. The edition’s full notes on every line are on gutorglyn.net.",
     noteCy="Daw testun Cymraeg a chyfieithiad Saesneg pob cerdd ar y dudalen hon o Gwaith Guto’r Glyn, gol. Ann Parry Owen ac eraill, ar gutorglyn.net, golygiad Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru yn Aberystwyth; enwir golygydd pob cerdd dan ei blwch. Fe’u hargreffir yma yn orgraff a geiriau’r golygiad ei hun trwy garedigrwydd y Ganolfan, ac maent yn dal yn hawlfraint y Ganolfan. Mae nodiadau llawn y golygiad ar bob llinell ar gutorglyn.net.",
     links=[("town-corwen.html", "Corwen", "Corwen"),
@@ -48,7 +61,7 @@ P = dict(
         "Guto’r Glyn travelled the whole of Wales, from Anglesey to Gwent, but his home ground was Powys and the March, the borderland of the upper Dee, the Ceiriog, the Tanat and the Vyrnwy. Ifor Williams, in the Dictionary of Welsh Biography, puts it well: from the valley where he grew up Guto could ride easily to nine out of ten of the noble houses that welcomed him in his long life. Corwen was within reach, Oswestry drew him like a magnet, and he called the abbey of Strata Marcella near Welshpool ‘our house’.[[cite:pp-guto-r-glyn-oswestry-powys-dwb]]",
         "The six poems on this page belong to that country. One praises the town of Oswestry itself, where Guto was made a burgess. One is for Sieffrai Cyffin, constable of Oswestry. One is for Dafydd Llwyd ap Gruffudd of Abertanad in the valley of the Tanat, one for Dafydd Cyffin, a doctor of canon law, at his court in Llangedwyn, and one for a young John Talbot, heir of the earl of Shrewsbury. The last is the comic tale of Guto’s journey as a drover, taking the lambs of the parson of Corwen to market in England. Together they show the borderland of the fifteenth century as a place where Cymraeg, wine and poetry were at home on both sides of Offa’s Dyke.[[cite:pp-guto-r-glyn-oswestry-powys-ggl]]",
         "## How I Give These Poems",
-        "Guto’r Glyn’s poems were never printed as a book before modern times. The whole of his work was edited from the manuscripts by a team led by Ann Parry Owen at the University of Wales Centre at Aberystwyth and published in 2013 as Gwaith Guto’r Glyn at gutorglyn.net, with every poem in Welsh, a modern paraphrase, an English translation and notes. With the Centre’s kind agreement, each poem discussed here is printed whole on this page in the edition’s Welsh, with the edition’s own English translation by the editor of each poem, and a link to its place in the edition, where its full notes can be read.[[cite:pp-guto-r-glyn-oswestry-powys-ggl]]",
+        "Guto’r Glyn’s poems survive in many manuscripts. Ifor Williams and John Llywelyn Williams printed a scholarly edition of them, Gwaith Guto’r Glyn, in 1939, with a second edition in 1961. The whole of his work was then edited afresh from the manuscripts by a team led by Ann Parry Owen at the University of Wales Centre at Aberystwyth and published in 2013 as Gwaith Guto’r Glyn at gutorglyn.net, with every poem in Welsh, a modern paraphrase, an English translation and notes. With the Centre’s kind agreement, each poem discussed here is printed whole on this page in the edition’s Welsh, with the edition’s own English translation by the editor of each poem, and a link to its place in the edition, where its full notes can be read.[[cite:pp-guto-r-glyn-oswestry-powys-ggl]]",
         "## In Praise of Oswestry",
         "Poem 102 in the edition is one of the few medieval Welsh poems in praise of a town. Guto made it when he had settled in Oswestry, probably in the early 1460s, when Sieffrai Cyffin was constable there. He begins with his own life: when he was young he was a leader, but now, coming to a man’s age, it is the nature of the old to live in a town. For a cold stomach, he says, milk is bad medicine; better a bowl of pottage in a pewter dish, the warmth of a town, white bread, ale and meat, and the masses of the valley to keep him as green as a young tree.[[cite:pp-guto-r-glyn-oswestry-powys-p102]]",
         "Then comes the town itself: the castle and the fine wall, the best town from there to Rome, Croesoswallt the friend of Jesus, ‘London of Owain’s territory and land’, full of wine houses and orchards. It has a free school, it is a town for preachers, and it has men of verse and grammar feeling God in a fair church. Its church has the best organ and bells, the best choir from there to Canterbury, the best company in its fair minster, and the best women, with fine hair and dress, are the women of Oswestry. Its lord, the earl of Arundel, is the best earl in England.[[cite:pp-guto-r-glyn-oswestry-powys-p102]]",
@@ -71,7 +84,7 @@ P = dict(
         "!!POEM4",
         "## John Talbot, Heir of Shrewsbury",
         "Across the border, Guto sang for the greatest family of Shropshire. Poem 78 in the edition is for John Talbot, the son and heir of the first earl of Shrewsbury, the famous soldier of the French wars. The edition dates it between about 1437 and 1445, when the young man was learning the law and before he became earl in 1453. Guto bids him take up his father’s place: ‘Cyfod, Meistr Talbod hy, / Faner dy dad i fyny’: ‘Raise your father’s banner, valiant Master Talbot.’[[cite:pp-guto-r-glyn-oswestry-powys-p078]]",
-        "The poem names the Talbot lands, Furnival, Sheffield, Shifnal and Blakemere, and praises the loyalty of the family to the kings Henry. But its most interesting lines are about blood. Guto traces Talbot’s line back to the princes of Wales, to Rhys Gryg of Deheubarth and to Gwladus Ddu, and greets him: ‘Aer Llywelyn ab Iorwerth / Drwyndwn wyd, derwen dy nerth’: ‘You are the heir of Llywelyn ab Iorwerth Drwyndwn, as an oak is your might.’ In Guto’s eyes an English earl of the March was also a grandson of Llywelyn the Great, and a patron of Welsh poetry. The edition notes that the poem was probably explained to him before or after it was sung. This John Talbot became the second earl of Shrewsbury and was killed fighting for King Henry VI at the battle of Northampton in 1460. The whole poem is poem 78 in the Guto’r Glyn edition at gutorglyn.net.[[cite:pp-guto-r-glyn-oswestry-powys-p078]]",
+        "The poem names the Talbot lands, Furnival, Sheffield, Shifnal and Blakemere, and praises the loyalty of the family to the kings Henry. But its most interesting lines are about blood. Guto traces Talbot’s line back to the princes of Wales, to Rhys Gryg of Deheubarth and to Gwladus Ddu, and greets him: ‘Aer Llywelyn ab Iorwerth / Drwyndwn wyd, derwen dy nerth’: ‘You are the heir of Llywelyn ab Iorwerth Drwyndwn, as an oak is your might.’ In Guto’s eyes an English earl of the March was also a descendant of Llywelyn the Great, and a patron of Welsh poetry. The edition notes that the poem was probably explained to him before or after it was sung. This John Talbot became the second earl of Shrewsbury and was killed fighting for King Henry VI at the battle of Northampton in 1460. The whole poem is poem 78 in the Guto’r Glyn edition at gutorglyn.net.[[cite:pp-guto-r-glyn-oswestry-powys-p078]]",
         "!!POEM5",
         "## Guto the Drover",
         "The most famous poem on this page is pure comedy. Sir Benet, parson of Corwen, paid Guto for a poem not in gold but in lambs, and Guto decided to drive them to England and sell them himself. The poem, called Porthmona, ‘droving’, poem 44 in the edition, was probably made in about 1450. It opens with mock praise: ‘Deubeth a red drwy’r gwledydd, / Dŵr a haul, a Duw a’u rhydd; / A’r trydydd, pen-llywydd llên, / Pwrs ein câr, person Corwen’: ‘There are two things that flow through the lands – water and sunlight, and God is their giver; and the third, high lord of learning, is the purse of our friend, the parson of Corwen.’[[cite:pp-guto-r-glyn-oswestry-powys-p044]]",
@@ -88,35 +101,35 @@ P = dict(
         "Teithiodd Guto’r Glyn Gymru gyfan, o Fôn i Went, ond Powys a’r Mers oedd ei fro ei hun, gororau Dyfrdwy uchaf, Ceiriog, Tanad ac Efyrnwy. Dywed Ifor Williams yn y Bywgraffiadur Cymreig yn dda: o’r glyn lle y’i magwyd gallai Guto farchogaeth yn rhwydd i naw o bob deg o’r tai bonedd a’i croesawodd yn ei oes hir. Roedd Corwen o fewn cyrraedd, tynnai Croesoswallt ef fel tynfaen, a galwai abaty Ystrad Marchell ger y Trallwng yn ‘ein tŷ’.[[cite:pp-guto-r-glyn-oswestry-powys-dwb]]",
         "Perthyn i’r fro honno y mae’r chwe cherdd ar y dudalen hon. Mae un yn moli tref Croesoswallt ei hun, lle y gwnaed Guto yn fwrdais. Mae un i Sieffrai Cyffin, cwnstabl Croesoswallt. Mae un i Ddafydd Llwyd ap Gruffudd o Abertanad yn nyffryn Tanad, un i Ddafydd Cyffin, doethur yng nghyfraith yr eglwys, yn ei lys yn Llangedwyn, ac un i Siôn Talbod ifanc, etifedd iarll Amwythig. Yr olaf yw hanes doniol taith Guto fel porthmon, yn mynd ag ŵyn person Corwen i farchnad yn Lloegr. Gyda’i gilydd dangosant y gororau yn y bymthegfed ganrif fel lle yr oedd y Gymraeg, gwin a barddoniaeth yn gartrefol ar ddwy ochr Clawdd Offa.[[cite:pp-guto-r-glyn-oswestry-powys-ggl]]",
         "## Sut y Rhoddaf y Cerddi Hyn",
-        "Nid argraffwyd cerddi Guto’r Glyn erioed fel llyfr cyn ein hoes ni. Golygwyd ei holl waith o’r llawysgrifau gan dîm dan arweiniad Ann Parry Owen yng Nghanolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru yn Aberystwyth, a’i gyhoeddi yn 2013 fel Gwaith Guto’r Glyn ar gutorglyn.net, gyda phob cerdd yn Gymraeg, aralleiriad, cyfieithiad Saesneg a nodiadau. Trwy garedigrwydd y Ganolfan, argreffir pob cerdd a drafodir yma yn gyfan ar y dudalen hon yng Nghymraeg y golygiad, gyda chyfieithiad Saesneg y golygiad ei hun gan olygydd pob cerdd, a dolen i’w lle yn y golygiad, lle gellir darllen ei nodiadau llawn.[[cite:pp-guto-r-glyn-oswestry-powys-ggl]]",
+        "Mae cerddi Guto’r Glyn wedi goroesi mewn llawer o lawysgrifau. Cyhoeddodd Ifor Williams a John Llywelyn Williams olygiad ysgolheigaidd printiedig ohonynt, Gwaith Guto’r Glyn, yn 1939, ac ail argraffiad yn 1961. Yna golygwyd ei holl waith o’r newydd o’r llawysgrifau gan dîm dan arweiniad Ann Parry Owen yng Nghanolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru yn Aberystwyth, a’i gyhoeddi yn 2013 fel Gwaith Guto’r Glyn ar gutorglyn.net, gyda phob cerdd yn Gymraeg, aralleiriad, cyfieithiad Saesneg a nodiadau. Gyda chaniatâd y Ganolfan, argreffir pob cerdd a drafodir yma yn gyfan ar y dudalen hon yng Nghymraeg y golygiad, gyda chyfieithiad Saesneg y golygiad ei hun gan olygydd pob cerdd, a dolen i’w lle yn y golygiad, lle gellir darllen ei nodiadau llawn.[[cite:pp-guto-r-glyn-oswestry-powys-ggl]]",
         "## Moliant Croesoswallt",
         "Mae cerdd 102 yn y golygiad yn un o’r ychydig gerddi Cymraeg canoloesol i foli tref. Fe’i lluniodd Guto wedi iddo ymgartrefu yng Nghroesoswallt, yn gynnar yn y 1460au yn ôl pob tebyg, pan oedd Sieffrai Cyffin yn gwnstabl yno. Dechreua gyda’i fywyd ei hun: pan oedd yn ifanc roedd yn flaenor, ond yn awr, wrth ddod i oedran gŵr, natur yr hen yw byw mewn tref. I gylla oer, medd ef, drwg yw llaeth; gwell potes mewn desgl bewter, gwres tref, bara can, cwrw a chig, ac offerennau’r dyffryn i’w gadw’n iach fel pren ir.[[cite:pp-guto-r-glyn-oswestry-powys-p102]]",
         "Yna daw’r dref ei hun: y castell a’r mur cain, y dref orau oddi yno hyd Rufain, Croesoswallt cares Iesu, Llundain gwlad Owain, yn llawn tai gwin a pherllannau. Mae ganddi ysgol rad, mae’n dref i’r pregethwyr, ac mae ganddi wŷr mydr a gramadeg yn teimlo Duw mewn teml deg. Gan ei heglwys y mae’r organ a’r clychau gorau, y côr gorau hyd Gaer-gaint, y llu gorau yn y fynachlog wen, a’r gwragedd gorau, o ran gwallt a gwisg, yw gwragedd Croesoswallt. Ei harglwydd, iarll Arundel, yw’r iarll gorau yn Lloegr.[[cite:pp-guto-r-glyn-oswestry-powys-p102]]",
-        "Jôc am arian yw’r ail hanner. Gwnaed Guto yn fwrdais y dref, ond rhaid talu ffi. ‘Bwrdais wyf, briodas hir, / Be talwn, i bwy telir?’ Arhosed y bwrdeisiaid am eu harian, medd ef, nes i’w wallt dyfu eto. Bu bardd cynharach, Owain Waed Da, yn fwrdais yno a thalu am ei ryddid â chân yn unig, a’r un geiniog a gynigia Guto: cywydd ar y dydd penodedig. ‘Hwy pery, Cymry a’i cân, / Henw a gair hwy nog arian.’ Y gerdd gyfan yw cerdd 102 yn yr argraffiad o waith Guto’r Glyn ar gutorglyn.net.[[cite:pp-guto-r-glyn-oswestry-powys-p102]]",
+        "Jôc am arian yw’r ail hanner. Gwnaed Guto yn fwrdais y dref, ond rhaid talu ffi. ‘Bwrdais wyf, briodas hir, / Be talwn, i bwy telir?’ Arhosed y bwrdeisiaid am eu harian, medd ef, nes i’w wallt dyfu eto. Bu bardd cynharach, Owain Waed Da, yn fwrdais yno a thalu am ei ryddid â chân yn unig, a’r un geiniog a gynigia Guto: cywydd ar y dydd penodedig. ‘Hwy pery, Cymry a’i cân, / Henw a gair hwy nog arian.’ Y gerdd gyfan yw cerdd 102 yn y golygiad o waith Guto’r Glyn ar gutorglyn.net.[[cite:pp-guto-r-glyn-oswestry-powys-p102]]",
         "!!POEM1",
         "## Sieffrai Cyffin, Cwnstabl Croesoswallt",
         "Mae cerdd 96 yn y golygiad i Sieffrai Cyffin ap Morus, y gŵr a gadwai gastell a thref Croesoswallt dros iarll Arundel tua 1460 i 1465. Agora Guto ag ailadroddiad hir o stori Joseff fab Jacob, a freuddwydiodd fod yr haul, y lleuad a’r sêr yn ymgrymu iddo, ac a ddaeth yn stiward mawr Pharo yn yr Aifft. Yna try at ei noddwr: ‘Sieffrai Cyffin a’i win iach / A’i freuddwyd a fu rwyddach, / Gŵr a ddug ar geyrydd allt / Gair Sioseb i Groesoswallt’.[[cite:pp-guto-r-glyn-oswestry-powys-p096]]",
         "Fel Joseff, teithiasai Sieffrai ymhell. Anfonodd ei dad ef dros y môr, a dwg Guto ef i Ffrainc a Bwrgwyn, i Roeg ac i’r Affrig, fel Siason, fel y brawd teithiol Odrig, fel Syr John Mandeville; cysyllta’r golygiad y llinellau hyn â’r bererindod i Rufain a Chaersalem a ddisgrifia Guto mewn cerdd arall i Sieffrai a’i wraig Siân. Yna troes Duw ef adref i dŵr Croesoswallt a’i wneud yn gapten y dref a’r ddwy wlad o’i hamgylch. Câr yr eglwys a nawddsant y dref, Oswallt, a chasâ ladron ac anllywodraeth.[[cite:pp-guto-r-glyn-oswestry-powys-p096]]",
-        "Daw’r rhan olaf â’r cynhaeaf i mewn. Fel Joseff, a storiodd ŷd yr Aifft, mae Sieffrai yn llenwi meysydd Croesoswallt rhwng ei thair allt ag ŷd; mae ganddo fwy o ŷd na Hu Gadarn, ac nid oes gŵr â mwy o wenith ac arian yn ei dai. Tra bydd ef yn iach, medd y gerdd, nid rhaid ofni blwyddyn ddrud ac afiach yn ein tref ni. Tybia’r golygiad y gall llinellau fel y rhain ddilyn haint yn y Mers yn y blynyddoedd 1463 i 1465. Y gerdd gyfan yw cerdd 96 yn yr argraffiad o waith Guto’r Glyn ar gutorglyn.net.[[cite:pp-guto-r-glyn-oswestry-powys-p096]]",
+        "Daw’r rhan olaf â’r cynhaeaf i mewn. Fel Joseff, a storiodd ŷd yr Aifft, mae Sieffrai yn llenwi meysydd Croesoswallt rhwng ei thair allt ag ŷd; mae ganddo fwy o ŷd na Hu Gadarn, ac nid oes gŵr â mwy o wenith ac arian yn ei dai. Tra bydd ef yn iach, medd y gerdd, nid rhaid ofni blwyddyn ddrud ac afiach yn ein tref ni. Tybia’r golygiad y gall llinellau fel y rhain ddilyn haint yn y Mers yn y blynyddoedd 1463 i 1465. Y gerdd gyfan yw cerdd 96 yn y golygiad o waith Guto’r Glyn ar gutorglyn.net.[[cite:pp-guto-r-glyn-oswestry-powys-p096]]",
         "!!POEM2",
         "## Dafydd Llwyd o Abertanad, na Wyddai ond Cymraeg",
         "Saif Abertanad lle rhed afon Tanad i Efyrnwy, ar union linell y ffin. Mae cerdd Guto i’w harglwydd ifanc, Dafydd Llwyd ap Gruffudd, cerdd 86 yn y golygiad, yn dechrau â dyddiau’r wythnos: dydd Sul, dydd Llun, dydd Mawrth, bob dydd, yr â Guto at Ddafydd. Adwaenai dad Dafydd, Gruffudd, a’i fam, Gweurful, a fu’n garedig wrtho, ac yn awr y mab sy’n talu ‘rhent’ y bardd dros y ddau.[[cite:pp-guto-r-glyn-oswestry-powys-p086]]",
         "Y rhan fwyaf trawiadol o’r gerdd yw honno am iaith. Mae’n debyg i rai chwerthin am ben Dafydd am na fedrai Saesneg. Try Guto’r gwawd ar ei ben: ‘Ni bydd Dafydd heb dyfiad, / Ni ŵyr iaith ond iaith ei dad’. Mae ganddo fwy o synnwyr, medd Guto, na dau o’r goreuon sy’n ei wawdio, ac ‘Arglwyddi Lloegr ogleddiaith / A’i peirch er na wypo’u iaith’. Mae’r Mers gyfan, medd Guto, yn ei gyfarch, rhag ofn ei ffon fawr a’i farch.[[cite:pp-guto-r-glyn-oswestry-powys-p086]]",
-        "Yna benthycia’r gerdd lais y brud. Dafydd yw’r llew llwyd a ddaw ar flaen llu o Lydaw, mab darogan yr hen gerddi brud, a chwery Guto ar ei enw Llwyd, y lliw iawn i arwr. Gorffenna â rhes o ddelweddau o ffrwythau: Dafydd yw’r afal da o flodeuyn da, y berllan sy’n porthi mil, yn felys wrth ochr afalau surion gwledydd eraill. Bu farw’n ifanc, o’r haint, ddiwedd Hydref neu ddechrau Tachwedd 1465. Y gerdd gyfan yw cerdd 86 yn yr argraffiad o waith Guto’r Glyn ar gutorglyn.net.[[cite:pp-guto-r-glyn-oswestry-powys-p086]]",
+        "Yna benthycia’r gerdd lais y brud. Dafydd yw’r llew llwyd a ddaw ar flaen llu o Lydaw, mab darogan yr hen gerddi brud, a chwery Guto ar ei enw Llwyd, y lliw iawn i arwr. Gorffenna â rhes o ddelweddau o ffrwythau: Dafydd yw’r afal da o flodeuyn da, y berllan sy’n porthi mil, yn felys wrth ochr afalau surion gwledydd eraill. Bu farw’n ifanc, o’r haint, ddiwedd Hydref neu ddechrau Tachwedd 1465. Y gerdd gyfan yw cerdd 86 yn y golygiad o waith Guto’r Glyn ar gutorglyn.net.[[cite:pp-guto-r-glyn-oswestry-powys-p086]]",
         "!!POEM3",
         "## Dafydd Cyffin a Llys Gwydr Llangedwyn",
         "I fyny dyffryn Tanad o Abertanad, ger bryngaer Llwyn Dinas a heb fod ymhell o Sycharth Owain Glyndŵr, safai llys Llangedwyn. Mae cerdd 94 Guto i Feistr Dafydd Cyffin ab Iolyn, a ddaeth adref yno yn ddoethur yng nghyfraith yr eglwys o Rydychen, gradd a gafodd wedi Ebrill 1454. Agora gyda’r tŷ: ‘Y llwyn gwydr yn Llangedwyn, / A’r llys a’r bont ar y llyn; / Llys gannaid, llewys gwynion, / Llys fwya’ ’m Mhowys yw hon’.[[cite:pp-guto-r-glyn-oswestry-powys-p094]]",
         "Codwyd y llys gan ewythr Dafydd, Meistr Hywel Cyffin, er lles i’w nai, ac mae hanner cyntaf y gerdd yn moli’r ddau ŵr dysgedig gyda’i gilydd: mae gwreichionen o fetel yr hen feistr yng nghalon y gŵr ifanc. Dysgodd Dafydd gyfraith ac ieithoedd a’r celfyddydau, gan chwynnu’r gyfraith sifil a’r ganon, a disgwylia Guto iddo neidio i fyny’r ysgol i sedd esgob. Mae’n farnwr yn llysoedd eglwys Llanelwy ac Iâl, yn Bawl i’w blwyf, yn bennaf gŵr cyfraith yr eglwys.[[cite:pp-guto-r-glyn-oswestry-powys-p094]]",
-        "Darlun o ŵr cyfiawn yw’r ail hanner: cadarn a gwan, gwâr wrth y gwâr a garw wrth y garw, oen difalch yn y dafarn a llew balch yn llywio barn. Ni ddelir tir, ni chedwir oed dydd, ni saif defod ym Mhowys hebddo. Roedd Dafydd yn ddu ei wallt, a gwna’r cwpled olaf fendith o hynny: boed i Dduw, a wnaeth Iolyn yn llwyd, wneud ei fab du yn wyn hefyd, hynny yw, roi iddo oes hir. Y gerdd gyfan yw cerdd 94 yn yr argraffiad o waith Guto’r Glyn ar gutorglyn.net.[[cite:pp-guto-r-glyn-oswestry-powys-p094]]",
+        "Darlun o ŵr cyfiawn yw’r ail hanner: cadarn a thyner, gwâr wrth y gwâr a garw wrth y garw, oen difalch yn y dafarn a llew balch yn llywio barn. Ni ddelir tir, ni chedwir oed dydd, ni saif defod ym Mhowys hebddo. Roedd Dafydd yn ddu ei wallt, a gwna’r cwpled olaf fendith o hynny: boed i Dduw, a wnaeth Iolyn yn llwyd, wneud ei fab du yn wyn hefyd, hynny yw, roi iddo oes hir. Y gerdd gyfan yw cerdd 94 yn y golygiad o waith Guto’r Glyn ar gutorglyn.net.[[cite:pp-guto-r-glyn-oswestry-powys-p094]]",
         "!!POEM4",
         "## Siôn Talbod, Etifedd Amwythig",
         "Dros y ffin, canodd Guto i deulu mwyaf swydd Amwythig. Mae cerdd 78 yn y golygiad i Siôn Talbod, mab ac etifedd iarll cyntaf Amwythig, milwr enwog rhyfeloedd Ffrainc. Dyddia’r golygiad hi rhwng tua 1437 a 1445, pan oedd y gŵr ifanc yn dysgu’r gyfraith a chyn iddo ddod yn iarll yn 1453. Gorchymyn Guto iddo gymryd lle ei dad: ‘Cyfod, Meistr Talbod hy, / Faner dy dad i fyny’.[[cite:pp-guto-r-glyn-oswestry-powys-p078]]",
-        "Enwa’r gerdd diroedd y Talbodiaid, Ffwrnfal, Sieffild, Siffnal a Blagmer, a mola deyrngarwch y teulu i’r brenhinoedd Harri. Ond ei llinellau mwyaf diddorol yw’r rhai am waed. Olrhain Guto linach Talbod yn ôl at dywysogion Cymru, at Rys Gryg o Ddeheubarth ac at Wladus Ddu, a’i gyfarch: ‘Aer Llywelyn ab Iorwerth / Drwyndwn wyd, derwen dy nerth’. Yng ngolwg Guto roedd iarll Seisnig yn y Mers hefyd yn ŵyr i Lywelyn Fawr, ac yn noddwr barddoniaeth Gymraeg. Noda’r golygiad mai tebyg yr esboniwyd y gerdd iddo cyn neu wedi ei chanu. Daeth y Siôn Talbod hwn yn ail iarll Amwythig a’i ladd yn ymladd dros y Brenin Harri VI ym mrwydr Northampton yn 1460. Y gerdd gyfan yw cerdd 78 yn yr argraffiad o waith Guto’r Glyn ar gutorglyn.net.[[cite:pp-guto-r-glyn-oswestry-powys-p078]]",
+        "Enwa’r gerdd diroedd y Talbodiaid, Ffwrnfal, Sieffild, Siffnal a Blagmer, a mola deyrngarwch y teulu i’r brenhinoedd Harri. Ond ei llinellau mwyaf diddorol yw’r rhai am waed. Olrhain Guto linach Talbod yn ôl at dywysogion Cymru, at Rys Gryg o Ddeheubarth ac at Wladus Ddu, a’i gyfarch: ‘Aer Llywelyn ab Iorwerth / Drwyndwn wyd, derwen dy nerth’. Yng ngolwg Guto roedd iarll Seisnig yn y Mers hefyd yn ddisgynnydd i Lywelyn Fawr, ac yn noddwr barddoniaeth Gymraeg. Noda’r golygiad mai tebyg yr esboniwyd y gerdd iddo cyn neu wedi ei chanu. Daeth y Siôn Talbod hwn yn ail iarll Amwythig a’i ladd yn ymladd dros y Brenin Harri VI ym mrwydr Northampton yn 1460. Y gerdd gyfan yw cerdd 78 yn y golygiad o waith Guto’r Glyn ar gutorglyn.net.[[cite:pp-guto-r-glyn-oswestry-powys-p078]]",
         "!!POEM5",
         "## Guto’r Porthmon",
         "Comedi bur yw’r gerdd enwocaf ar y dudalen hon. Talodd Syr Bened, person Corwen, i Guto am gerdd nid ag aur ond ag ŵyn, a phenderfynodd Guto eu gyrru i Loegr a’u gwerthu ei hun. Lluniwyd y gerdd, Porthmona, cerdd 44 yn y golygiad, tua 1450 yn ôl pob tebyg. Agora â mawl ffug: ‘Deubeth a red drwy’r gwledydd, / Dŵr a haul, a Duw a’u rhydd; / A’r trydydd, pen-llywydd llên, / Pwrs ein câr, person Corwen’.[[cite:pp-guto-r-glyn-oswestry-powys-p044]]",
         "Yna adrodda Guto’r hyn a ddigwyddodd. Gyda dau ŵr ar hur gyrrodd yr ŵyn, duon, gwynion ac unnod, drwy’r iâ a’r eira, hyd Warwig ac ymlaen drwy Loegr, o bwll i bant i bell byd. Nid oedd nant na foddai oen, cadwai’r llifogydd ef o’r ffeiriau, daliai pob cae draean ohonynt a glynai eu gwlân ym mhob clawdd. Rhoes gynnig ar drigain tref hyd Gwyntry; cynigiai rhai geiniogau, rhai dair a dimai am ddau. Aeth ymlaen i Litsffild a Stafford, a pho bellaf yr âi, gwaethaf oedd y pris, nes dod adref â cheiniog ernes ac un oen corniog.[[cite:pp-guto-r-glyn-oswestry-powys-p044]]",
-        "Gorffen y gerdd â phigiad i fardd arall, Tudur Penllyn, a werthai ei ddefaid ei hun yn Ardudwy, ac atebodd Tudur mewn cerdd o’i eiddo, gan ddechrau ymryson cyfeillgar rhwng y ddau. Cyfrifai Ifor Williams yr hanes ymhlith y dystiolaeth orau i hiwmor direidus Guto. Y tu ôl i’r jôc mae hanes go iawn: roedd porthmona gwartheg a defaid Cymru i farchnadoedd Lloegr eisoes yn fasnach fyw yn y bymthegfed ganrif. Y gerdd gyfan yw cerdd 44 yn yr argraffiad o waith Guto’r Glyn ar gutorglyn.net.[[cite:pp-guto-r-glyn-oswestry-powys-p044,pp-guto-r-glyn-oswestry-powys-dwb]]",
+        "Gorffen y gerdd â phigiad i fardd arall, Tudur Penllyn, a werthai ei ddefaid ei hun yn Ardudwy, ac atebodd Tudur mewn cerdd o’i eiddo, gan ddechrau ymryson cyfeillgar rhwng y ddau. Cyfrifai Ifor Williams yr hanes ymhlith y dystiolaeth orau i hiwmor direidus Guto. Y tu ôl i’r jôc mae hanes go iawn: roedd porthmona gwartheg a defaid Cymru i farchnadoedd Lloegr eisoes yn fasnach fyw yn y bymthegfed ganrif. Y gerdd gyfan yw cerdd 44 yn y golygiad o waith Guto’r Glyn ar gutorglyn.net.[[cite:pp-guto-r-glyn-oswestry-powys-p044,pp-guto-r-glyn-oswestry-powys-dwb]]",
         "!!POEM6",
         "## Y Grefft",
         "Cywyddau yw’r chwe cherdd, cwpledi o linellau seithsill, a phob llinell wedi ei rhwymo gan gynghanedd. Ysgrifenna Guto hwy mor rhwydd â sgwrs, a hoffa adeiladu cerdd mewn blociau mawr: stori Joseff cyn Sieffrai, dyddiau’r wythnos cyn Dafydd Llwyd, y tŷ cyn Dafydd Cyffin, y daith cyn y jôc. Llun neu bos yw ei agoriadau’n aml, a’r gerdd wedyn yn ei esbonio, fel y gwneir i’r ddeubeth sy’n rhedeg drwy’r gwledydd arwain at bwrs y person. Dengys y llinellau ar Langedwyn sut y defnyddia ailadrodd, a Llys yn dod yn ôl ar ddechrau llinell ar ôl llinell.[[cite:pp-guto-r-glyn-oswestry-powys-ggl]]",
@@ -126,7 +139,7 @@ P = dict(
     poems=[
         {
                 "en": "In praise of Oswestry, probably early 1460s",
-                "cy": "Moliant i Groesoswallt",
+                "cy": "Moliant i Groesoswallt, yn gynnar yn y 1460au mae’n debyg",
                 "welsh": [
                         "Yn ieuanc bûm flaeneuwr,",
                         "Weithian, tuag oedran gŵr,",
@@ -274,15 +287,15 @@ P = dict(
                         "to sell a poem away from them."
                 ],
                 "where": [
-                        "Gwaith Guto’r Glyn, poem 102, ed. Eurig Salisbury, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); Welsh text and English translation used by agreement",
-                        "Gwaith Guto’r Glyn, cerdd 102, gol. Eurig Salisbury, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); y testun Cymraeg a’r cyfieithiad Saesneg trwy gytundeb"
+                        "Gwaith Guto’r Glyn, poem 102, ed. Eurig Salisbury, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); Welsh text and English translation used with the Centre’s permission",
+                        "Gwaith Guto’r Glyn, cerdd 102, gol. Eurig Salisbury, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); y testun Cymraeg a’r cyfieithiad Saesneg gyda chaniatâd y Ganolfan"
                 ],
                 "url": "https://www.gutorglyn.net/gutorglyn/poem/?poem-selection=102",
                 "key": ["The whole poem: the Welsh, then the edition’s English translation", "Y gerdd gyfan: y Gymraeg, yna cyfieithiad Saesneg y golygiad"]
         },
         {
                 "en": "Praise of Sieffrai Cyffin, constable of Oswestry, c.1460–7",
-                "cy": "Moliant i Sieffrai Cyffin ap Morus o Groesoswallt",
+                "cy": "Moliant i Sieffrai Cyffin ap Morus, cwnstabl Croesoswallt, tua 1460–7",
                 "welsh": [
                         "Tyfodd un o blant difeth",
                         "Siacob a wyddiad pob peth;",
@@ -428,15 +441,15 @@ P = dict(
                         "never may the man be without gold and corn!"
                 ],
                 "where": [
-                        "Gwaith Guto’r Glyn, poem 96, ed. Eurig Salisbury, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); Welsh text and English translation used by agreement",
-                        "Gwaith Guto’r Glyn, cerdd 96, gol. Eurig Salisbury, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); y testun Cymraeg a’r cyfieithiad Saesneg trwy gytundeb"
+                        "Gwaith Guto’r Glyn, poem 96, ed. Eurig Salisbury, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); Welsh text and English translation used with the Centre’s permission",
+                        "Gwaith Guto’r Glyn, cerdd 96, gol. Eurig Salisbury, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); y testun Cymraeg a’r cyfieithiad Saesneg gyda chaniatâd y Ganolfan"
                 ],
                 "url": "https://www.gutorglyn.net/gutorglyn/poem/?poem-selection=096",
                 "key": ["The whole poem: the Welsh, then the edition’s English translation", "Y gerdd gyfan: y Gymraeg, yna cyfieithiad Saesneg y golygiad"]
         },
         {
                 "en": "Praise of Dafydd Llwyd ap Gruffudd of Abertanad, c.1455–65",
-                "cy": "Moliant i Ddafydd Llwyd ap Gruffudd o Abertanad",
+                "cy": "Moliant i Ddafydd Llwyd ap Gruffudd o Abertanad, tua 1455–65",
                 "welsh": [
                         "Af dduw Sul, foddus aelwyd,",
                         "Af dduw Llun at Ddafydd Llwyd;",
@@ -576,15 +589,15 @@ P = dict(
                         "it came from good trees."
                 ],
                 "where": [
-                        "Gwaith Guto’r Glyn, poem 86, ed. Eurig Salisbury, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); Welsh text and English translation used by agreement",
-                        "Gwaith Guto’r Glyn, cerdd 86, gol. Eurig Salisbury, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); y testun Cymraeg a’r cyfieithiad Saesneg trwy gytundeb"
+                        "Gwaith Guto’r Glyn, poem 86, ed. Eurig Salisbury, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); Welsh text and English translation used with the Centre’s permission",
+                        "Gwaith Guto’r Glyn, cerdd 86, gol. Eurig Salisbury, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); y testun Cymraeg a’r cyfieithiad Saesneg gyda chaniatâd y Ganolfan"
                 ],
                 "url": "https://www.gutorglyn.net/gutorglyn/poem/?poem-selection=086",
                 "key": ["The whole poem: the Welsh, then the edition’s English translation", "Y gerdd gyfan: y Gymraeg, yna cyfieithiad Saesneg y golygiad"]
         },
         {
                 "en": "Praise of Dafydd Cyffin of Llangedwyn, soon after 1454",
-                "cy": "Moliant i Ddafydd Cyffin ab Iolyn o Langedwyn",
+                "cy": "Moliant i Ddafydd Cyffin ab Iolyn o Langedwyn, yn fuan wedi 1454",
                 "welsh": [
                         "Y llwyn gwydr yn Llangedwyn,",
                         "A’r llys a’r bont ar y llyn;",
@@ -732,15 +745,15 @@ P = dict(
                         "may God make the black son white!"
                 ],
                 "where": [
-                        "Gwaith Guto’r Glyn, poem 94, ed. R. Iestyn Daniel, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); Welsh text and English translation used by agreement",
-                        "Gwaith Guto’r Glyn, cerdd 94, gol. R. Iestyn Daniel, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); y testun Cymraeg a’r cyfieithiad Saesneg trwy gytundeb"
+                        "Gwaith Guto’r Glyn, poem 94, ed. R. Iestyn Daniel, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); Welsh text and English translation used with the Centre’s permission",
+                        "Gwaith Guto’r Glyn, cerdd 94, gol. R. Iestyn Daniel, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); y testun Cymraeg a’r cyfieithiad Saesneg gyda chaniatâd y Ganolfan"
                 ],
                 "url": "https://www.gutorglyn.net/gutorglyn/poem/?poem-selection=094",
                 "key": ["The whole poem: the Welsh, then the edition’s English translation", "Y gerdd gyfan: y Gymraeg, yna cyfieithiad Saesneg y golygiad"]
         },
         {
                 "en": "Praise of John Talbot, later second earl of Shrewsbury, c.1437–45",
-                "cy": "Moliant i Siôn Talbod, ail iarll Amwythig",
+                "cy": "Moliant i Siôn Talbod, ail iarll Amwythig yn ddiweddarach, tua 1437–45",
                 "welsh": [
                         "Arglwyddwedd ar goel addas,",
                         "Arglwydd Siôn, wyargledd sias,",
@@ -884,15 +897,15 @@ P = dict(
                         "God’s feast and your authority."
                 ],
                 "where": [
-                        "Gwaith Guto’r Glyn, poem 78, ed. R. Iestyn Daniel and Eurig Salisbury, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); Welsh text and English translation used by agreement",
-                        "Gwaith Guto’r Glyn, cerdd 78, gol. R. Iestyn Daniel and Eurig Salisbury, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); y testun Cymraeg a’r cyfieithiad Saesneg trwy gytundeb"
+                        "Gwaith Guto’r Glyn, poem 78, ed. R. Iestyn Daniel and Eurig Salisbury, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); Welsh text and English translation used with the Centre’s permission",
+                        "Gwaith Guto’r Glyn, cerdd 78, gol. R. Iestyn Daniel ac Eurig Salisbury, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); y testun Cymraeg a’r cyfieithiad Saesneg gyda chaniatâd y Ganolfan"
                 ],
                 "url": "https://www.gutorglyn.net/gutorglyn/poem/?poem-selection=078",
                 "key": ["The whole poem: the Welsh, then the edition’s English translation", "Y gerdd gyfan: y Gymraeg, yna cyfieithiad Saesneg y golygiad"]
         },
         {
                 "en": "Droving: the lambs of Sir Benet, parson of Corwen, c.1450",
-                "cy": "Porthmona",
+                "cy": "Porthmona: ŵyn Syr Benet, person Corwen, tua 1450",
                 "welsh": [
                         "Deubeth a red drwy’r gwledydd,",
                         "Dŵr a haul, a Duw a’u rhydd;",
@@ -1042,8 +1055,8 @@ P = dict(
                         "in the March, I would not embark on it again."
                 ],
                 "where": [
-                        "Gwaith Guto’r Glyn, poem 44, ed. R. Iestyn Daniel, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); Welsh text and English translation used by agreement",
-                        "Gwaith Guto’r Glyn, cerdd 44, gol. R. Iestyn Daniel, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); y testun Cymraeg a’r cyfieithiad Saesneg trwy gytundeb"
+                        "Gwaith Guto’r Glyn, poem 44, ed. R. Iestyn Daniel, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); Welsh text and English translation used with the Centre’s permission",
+                        "Gwaith Guto’r Glyn, cerdd 44, gol. R. Iestyn Daniel, gutorglyn.net (Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru); y testun Cymraeg a’r cyfieithiad Saesneg gyda chaniatâd y Ganolfan"
                 ],
                 "url": "https://www.gutorglyn.net/gutorglyn/poem/?poem-selection=044",
                 "key": ["The whole poem: the Welsh, then the edition’s English translation", "Y gerdd gyfan: y Gymraeg, yna cyfieithiad Saesneg y golygiad"]
@@ -1053,8 +1066,8 @@ P = dict(
         _K + "ggl": src("Gwaith Guto’r Glyn", "Gwaith Guto’r Glyn", "Gwaith Guto’r Glyn",
                         "Ann Parry Owen and others (eds.), gutorglyn.net, University of Wales Centre at Aberystwyth, 2013",
                         "Ann Parry Owen ac eraill (goln.), gutorglyn.net, Canolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru, 2013",
-                        "The full modern edition of all the poems of Guto’r Glyn, edited from the manuscripts, with the Welsh text, a modern paraphrase, an English translation and notes for every poem. Still in copyright: only short quotations are given here.",
-                        "Y golygiad modern llawn o holl gerddi Guto’r Glyn, wedi ei olygu o’r llawysgrifau, gyda’r testun Cymraeg, aralleiriad, cyfieithiad Saesneg a nodiadau i bob cerdd. Dan hawlfraint o hyd: dyfyniadau byrion yn unig a roddir yma.",
+                        "The full modern edition of all the poems of Guto’r Glyn, edited from the manuscripts, with the Welsh text, a modern paraphrase, an English translation and notes for every poem. The scholarly edition remains in copyright. The six complete Welsh texts and their English translations reproduced on this page are used with the Centre’s permission. The original edition provides the modern Welsh paraphrases, detailed notes and manuscript information.",
+                        "Y golygiad modern llawn o holl gerddi Guto’r Glyn, wedi ei olygu o’r llawysgrifau, gyda’r testun Cymraeg, aralleiriad, cyfieithiad Saesneg a nodiadau i bob cerdd. Mae’r golygiad ysgolheigaidd yn parhau dan hawlfraint. Atgynhyrchir y chwe thestun Cymraeg cyflawn a’u cyfieithiadau Saesneg ar y dudalen hon gyda chaniatâd y Ganolfan. Ceir yr aralleiriadau Cymraeg modern, y nodiadau manwl a’r wybodaeth am y llawysgrifau yn y golygiad gwreiddiol.",
                         "https://www.gutorglyn.net/", lang="cy"),
         _K + "dwb": src("Dictionary of Welsh Biography", "Y Bywgraffiadur Cymreig", "GUTO’R GLYN, a bard who sang during the second half of the 15th century (1440–1493)",
                         "Ifor Williams, Dictionary of Welsh Biography, National Library of Wales", "Ifor Williams, Y Bywgraffiadur Cymreig, Llyfrgell Genedlaethol Cymru",
