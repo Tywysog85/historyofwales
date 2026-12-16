@@ -89,5 +89,5 @@ def fix_page(name, html):
 
 
 def report():
-    return (f"Cymraeg labels (src/cy_labels_rule.py): {COUNT['glance']} 'At a Glance' headings, {COUNT['pd']} 'Public domain' labels "
+    return (f"Cymraeg labels (src/cy_labels_rule.py): {COUNT['glance']} 'At a Glance' headings, {COUNT['pd']} 'Public domain' labels, "
             f"{COUNT['ed']} edition notes and {COUNT['alt']} picture descriptions put into Cymraeg on cy pages")

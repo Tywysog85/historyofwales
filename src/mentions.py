@@ -30,11 +30,12 @@ GENERIC = {"town-bridgend.html": r"Ogmore|Ogwr|Glamorgan|Morgannwg|Coity|Coety|P
            "town-newtown.html": r"Montgomery|Trefaldwyn|Robert Owen|Llanllwchaiarn|Severn valley|Dyffryn Hafren|Drenewydd|Pryce Jones",
            # Castell Coch above Ystradfellte (Fforest Fawr) is not Burges's castle at Tongwynlais (fact-check n14-02)
            "place-castell-coch.html": r"Tongwynlais|Burges|Bute|Taff's Well|Taff’s Well|Ffynnon Taf",
-           # whole-site audit, 16 Dec 2026, H04: Bethesda chapels are all over Wales; Clydach on the Tawe is not Clydach by
-           # Gilwern or in the Rhondda; Llanelli in Breconshire (Llanelly parish, Gilwern) is not the Carmarthenshire town
-           "town-bethesda.html": r"Ogwen|Penrhyn|Llandygai|Llandegai|Bangor|Caernarfon|Arfon|quarry|quarrymen|chwarel|chwarelwyr",
-           "town-clydach.html": r"Swansea|Abertawe|Tawe|Pontardawe|Mond|Ynystawe|Craig-cefn-parc|Glais",
-           "town-llanelli.html": r"Carmarthen|Caerfyrddin|tinplate|tunplat|Sosban|Scarlets|Burry|Llwchwr|Loughor|Felinfoel|Stradey|Strade|Pwll|Bynea|Dafen"}
+           # whole-site audit, 16 Dec 2026, H04: Bethesda chapels are all over Wales: link the quarry town only in its own story
+           "town-bethesda.html": r"Ogwen|Penrhyn|Llandygai|Llandegai|Bangor|Caernarfon|Arfon|quarry|quarrymen|chwarel|chwarelwyr",}
+# ...and towns not to link when the story is plainly about their namesake (whole-site audit, 16 Dec 2026, H04): Llanelli
+# (Llanelly) parish by Gilwern in Breconshire; Clydach by Gilwern or Clydach Vale in the Rhondda, not Clydach on the Tawe
+NOT_IF = {"town-llanelli.html": r"Gilwern|Llanelly|Brynmawr|Crickhowell|Crucywel|Breconshire|Brycheiniog|Clydach Gorge|Ceunant Clydach",
+          "town-clydach.html": r"Gilwern|Llanelly|Brynmawr|Gelli-felen|Clydach Gorge|Ceunant Clydach|Clydach Ironworks|Gwaith Haearn Clydach|Rhondda|Tonypandy|Blaenclydach|Clydach Vale|Cwm Clydach"}
 _ART = [""]
 # A calling named beside a shared name must match the person's own page: "the photographer John Thomas" is not the
 # harpist Pencerdd Gwalia, "the Reverend Robert Williams" is not the farmer-poet Robert ap Gwilym Ddu.
@@ -43,6 +44,7 @@ CALLINGS = [r"photograph", r"harp", r"paint|artist", r"mason|builder", r"farm", 
             r"miner|collier", r"drover|drovers|porthmon|porthmyn", r"soldier|captain|colonel|general", r"composer|musician|singer", r"architect", r"weaver|tailor|smith|carpenter|shoemaker",
             r"edit|scholar|antiquar|translat|golyg|argraffiad", r"squire|constable|archer|yswain|cwnstabl|saethwr", r"servant|\bgwas\b"]
 BLURB = {}  # href -> the person's own short description, lower case
+PAGES, _PAGE_TXT = {}, {}   # every page's html (for the home and bardic-name check), and its words once read
 LIFE = {}   # href -> (first year, last year) of a person, from the search index "y"
 
 
@@ -77,7 +79,9 @@ def _fits(href, ctx):
 
 
 def setup(index, pages):
-    """index: the search index; pages: the page names the site has."""
+    """index: the search index; pages: the page names the site has (a dict of page html, when the build passes it)."""
+    if isinstance(pages, dict):
+        PAGES.update(pages)
     for lang in ("en", "cy"):
         names = {}
         for x in sorted(index, key=lambda x: "(" in (x.get("a") or x["t"])):   # "Newport" is the Gwent town before "Newport (Pembrokeshire)"
@@ -143,6 +147,8 @@ def _sub(part, lang, own, seen, rx, names, ctx=""):
             return m.group(0)
         if h in GENERIC and not re.search(GENERIC[h], _ART[0]):
             return m.group(0)
+        if h in NOT_IF and re.search(NOT_IF[h], _ART[0]):
+            return m.group(0)
         if ambiguous(m.group(1), names[m.group(1)][3]):   # a shared name: only with a year of that life, and no other calling
             near = (m.string[max(0, m.start() - 60):m.start()] + " " + m.string[m.end():m.end() + 40]).lower()
             if not _fits(h, ctx) or any(re.search(c, near) and not re.search(c, BLURB.get(h, "")) for c in CALLINGS):
@@ -155,36 +161,39 @@ def _sub(part, lang, own, seen, rx, names, ctx=""):
 
 
 def _own_sentence_fits(h, m):
-    """A shared name with a year in its own sentence: the year nearest the name must fall in that person's life ("in 1839
-    John Parry, Bardd Alaw" is not the blind harper who died in 1782; whole-site audit, 16 Dec 2026, H04)."""
+    """A shared name straight after a year ("in 1839 John Parry, Bardd Alaw"): that year must fall in the linked person's
+    life, or it is someone else (the blind harper Parri Ddall died in 1782; whole-site audit, 16 Dec 2026, H04)."""
     life = LIFE.get(h)
-    if not life:
-        return False
+    y = re.search(r"(?<![\d£,.])(\d{4})(?![\d,])[^.;\d]{0,22}$", m.string[max(0, m.start() - 30):m.start()])
+    if not life or not y:
+        return True
     a, b = life
     if b - a < 15:
         a, b = a - 40, b + 40
-    txt = m.string
-    st = max(txt.rfind(". ", 0, m.start()), txt.rfind("; ", 0, m.start()), -1) + 1
-    en = min([i for i in (txt.find(". ", m.end()), txt.find("; ", m.end())) if i >= 0] or [len(txt)])
-    ys = [(abs(st + x.start() - m.start()), int(x.group(1))) for x in re.finditer(r"(?<![\d£,.])(\d{4})(?![\d,])", txt[st:en])
-          if 400 <= int(x.group(1)) <= 2100]
-    if not ys:
-        return True
-    return a - 5 <= min(ys)[1] <= b + 5
+    return a - 5 <= int(y.group(1)) <= b + 5
+
+
+def _page_text(h):
+    """The linked page's own words, lower case (for checking a home or bardic name against it)."""
+    if h not in _PAGE_TXT:
+        name = h.split("/")[-1]
+        t = PAGES.get(name) or PAGES.get(name if name.endswith(".html") else name + ".html") or ""
+        _PAGE_TXT[h] = _html.unescape(_TAG.sub(" ", t)).lower() if isinstance(t, str) else ""
+    return _PAGE_TXT[h]
 
 
 def _other_epithet(h, rec, m):
-    """A shared name followed by its own bardic name or home ("John Parry, Bardd Alaw", "John Jones of Myddfai", "D. J.
-    Williams of Corris"): when that name or place is not on the linked person's page, it is someone else (audit, 16 Dec 2026, H04)."""
+    """A shared name followed by its own home or bardic name ("John Jones of Myddfai", "D. J. Williams of Corris",
+    "John Parry, Bardd Alaw, printed"): when the linked person's own page never names it, it is someone else (audit, 16 Dec 2026, H04)."""
     after = m.string[m.end():m.end() + 60]
-    x = re.match(r"(?:,\s+|\s+of\s+|\s+o\s+|\s+\()(?:the\s+)?([A-ZÂÊÎÔÛŴŶ][\w’'-]+(?:\s+(?:y|yr|ap|ab|[A-ZÂÊÎÔÛŴŶ])[\w’'-]*){0,3})", after)
+    x = (re.match(r"\s+(?:of|o)\s+([A-ZÂÊÎÔÛŴŶ][\w’'-]+(?:[\s-]+(?:y|yr|ar|[A-ZÂÊÎÔÛŴŶ][\w’'-]*)){0,3})", after)
+         or re.match(r",\s+([A-ZÂÊÎÔÛŴŶ][\w’'-]+(?:\s+(?:y|yr|ap|ab|[A-ZÂÊÎÔÛŴŶ][\w’'-]*)){0,3}),\s+[a-z]", after))
     if not x:
         return False
-    word = x.group(1).strip()
-    if word in _LEAD or word.split()[0] in ("He", "She", "It", "They", "Fe", "Ef", "Hi"):
+    text = _page_text(h)
+    if not text:
         return False
-    known = (BLURB.get(h, "") + " " + rec[1] + " " + rec[2] + " " + h.replace("-", " ")).lower()
-    return not any(w.lower() in known for w in word.split() if len(w) > 3)
+    return x.group(1).lower() not in text
 
 
 # Capitalised words that may stand just before a place's own name without being part of a longer name.

@@ -230,7 +230,7 @@ CSS = """
 @media (pointer: coarse) { .ll-stick { display: block } .ll-panel { bottom: auto; top: 3.6rem; max-height: 40% } .ll-help { display: none } }
 .ll-rh .ll-bar { right: 11rem }
 @media (max-width: 700px) { .ll-rh .ll-bar { right: .7rem; flex-wrap: wrap; gap: .35rem } .ll-rh .ll-bar .btn { padding: .38rem .62rem; font-size: .8rem; white-space: nowrap }
-  .ll-rh .ll-panel { top: calc(var(--llbar-b, 2.7rem) + 2.9rem) } .ll-rh .ll-tab { top: calc(var(--llbar-b, 2.7rem) + .6rem) } }   /* toolbar wraps; restore button below it (audit, 16 Dec 2026, M01) */
+  .ll-rh .ll-panel { top: calc(var(--llbar-b, 2.7rem) + 2.9rem) } .ll-rh .ll-tab { top: calc(var(--llbar-b, 2.7rem) + .6rem); max-width: calc(100% - 1.4rem); white-space: normal; text-align: center } }   /* toolbar wraps; restore button below it (audit, 16 Dec 2026, M01) */
 .ll-note { font-size: .88rem; margin-top: .7rem }
 .ll-go-row { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center }
 .ll-slow-msg { display: none } .ll-stage.slow .ll-slow-msg { display: block }

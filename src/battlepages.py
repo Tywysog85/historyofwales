@@ -136,7 +136,7 @@ NOT_SITE = {"pilckem", "bosworth", "edgecote"}  # fought outside Wales: the plac
 def place_of(b):
     """The place page of a battle: one it names, else the nearest place within about 2 miles of where it was fought."""
     P = g["PLACE"]
-    if b["id"] in NOT_SITE or b["id"] in SITE:
+    if b["id"] in NOT_SITE or b["id"] in BATTLE_SITE:
         return None
     for pid in _see(b, "place-"):
         if pid in P:
@@ -367,9 +367,9 @@ def _glance(b, place, ev):
     if place:
         en.append(f"|| Where | {place['en']}")
         cy.append(f"|| Ble | {place['cy']}")
-    elif b["id"] in SITE:
-        en.append(f"|| Where | {SITE[b['id']]['en']}")
-        cy.append(f"|| Ble | {SITE[b['id']]['cy']}")
+    elif b["id"] in BATTLE_SITE:
+        en.append(f"|| Where | {BATTLE_SITE[b['id']]['where'][0]}")
+        cy.append(f"|| Ble | {BATTLE_SITE[b['id']]['where'][1]}")
     en += [f"|| Who fought | {b['sEn']}", f"|| Against | {vs}", f"|| How it ended | {WIN[b['win']][0]}"]
     cy += [f"|| Pwy a ymladdodd | {b['sCy']}", f"|| Yn erbyn | {vs_cy}", f"|| Sut y daeth i ben | {WIN[b['win']][1]}"]
     return en, cy
@@ -470,8 +470,8 @@ def battle_page(b, have):
         main += section(_link_list([(g["EP"].href(ev), ev[5], ev[6], ev[7], ev[8], None)]), "The wider story on the timeline", "Yr hanes ehangach ar y llinell amser")
     if place:
         main += section(f'<div class="era-places">{g["place_tile"](place)}</div>', "Where it happened", "Lle digwyddodd")
-    elif b["id"] in SITE:
-        st = SITE[b["id"]]
+    elif b["id"] in BATTLE_SITE:
+        st = BATTLE_SITE[b["id"]]
         main += section(f'<div class="venue"><p><b>{bi(st["en"], st["cy"])}</b> · <a href="{st["town"]}">{bi(st["tEn"], st["tCy"])}</a></p></div>',
                         "Where it happened", "Lle digwyddodd")
     if people:
@@ -554,7 +554,7 @@ SEO = {
 
 # A battle fought at a spot with no place page of its own (audit, 16 Dec 2026: the Mold riot was at the railway station,
 # not at Bryn yr Ellyllon, where the gold cape was found): the spot is named unlinked, with a link to its town page.
-SITE = {"mold1869": dict(en="Mold railway station, 2 June 1869", cy="Gorsaf reilffordd yr Wyddgrug, 2 Mehefin 1869",
+BATTLE_SITE = {"mold1869": dict(en="Mold railway station, 2 June 1869", cy="Gorsaf reilffordd yr Wyddgrug, 2 Mehefin 1869", where=("Mold railway station", "Gorsaf reilffordd yr Wyddgrug"),
                          town="town-mold.html", tEn="Mold", tCy="Yr Wyddgrug")}
 
 CONNECTED = {("newport-cathedral", "newport"): ("Burial of ten Chartists after the Newport Rising", "Claddu deg o’r Siartwyr wedi Gwrthryfel Casnewydd")}
@@ -574,7 +574,7 @@ def for_place(pl):
             continue
         if b["id"] not in NOT_SITE and f'place-{pl["id"]}.html' in b["see"]:
             out.append(b)
-        elif b["geo"] and b["id"] not in SITE:
+        elif b["geo"] and b["id"] not in BATTLE_SITE:
             lat, lon = b["geo"]
             if ((pl["lat"] - lat) ** 2 + ((pl["lon"] - lon) * 0.61) ** 2) ** .5 < 0.027:
                 out.append(b)

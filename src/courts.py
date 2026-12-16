@@ -973,9 +973,11 @@ def pname(cid):
 # Measures the 3D toolbar, which wraps onto two rows on a narrow phone, so the restore button and text box sit below it
 # (whole-site audit, 16 Dec 2026, M01): sets --llbar-b on the stage to the bar's bottom edge.
 BAR_JS = ("<script>(function(){var s=document.getElementById('ll-stage');if(!s||!window.ResizeObserver)return;"
-          "function f(){var b=s.querySelector('.ll-bar');if(b&&b.offsetHeight)s.style.setProperty('--llbar-b',(b.offsetTop+b.offsetHeight)+'px');}"
-          "var ro=new ResizeObserver(f);new MutationObserver(function(){var b=s.querySelector('.ll-bar');if(b&&!b._hw){b._hw=1;ro.observe(b);f();}})"
-          ".observe(s,{childList:true,subtree:true});})();</script>\n")
+          "function f(){var b=s.querySelector('.ll-bar');if(!b||!b.offsetHeight)return;var t=s.getBoundingClientRect().top,m=0;"
+          "[b].concat([].slice.call(s.querySelectorAll('.ll-vol'))).forEach(function(e){var r=e.getBoundingClientRect();if(r.height)m=Math.max(m,r.bottom-t);});"
+          "var v=Math.round(m)+'px';if(s.style.getPropertyValue('--llbar-b')!==v)s.style.setProperty('--llbar-b',v);}"
+          "var ro=new ResizeObserver(f);new MutationObserver(function(){var b=s.querySelector('.ll-bar');if(b&&!b._hw){b._hw=1;ro.observe(b);}f();})"
+          ".observe(s,{childList:true,subtree:true,attributes:true,attributeFilter:['class','hidden']});})();</script>\n")
 POEM_COURTS = {"sycharth", "glyndyfrdwy"}   # the courts whose 3D draws on a poem (Iolo Goch's Sycharth); the rest: excavation and records
 CASTLE_IDS = ("dolwyddelan", "dinefwr")  # stone castles: shown with the castles in 3D on courts.html (Ifan, 24 Nov 2026)
 MOUND_IDS = ()   # Sycharth and Glyndyfrdwy were a "Courts on a Mound" group for a while; Ifan put them back with the princes' courts (24 Nov 2026)
@@ -1144,7 +1146,7 @@ CSS = """
 .ct .ll-panel { max-height: calc(100% - 9.6rem) }
 @media (pointer: coarse) and (min-width: 701px) { .ct .ll-panel { top: 8.8rem; max-height: calc(100% - 9.6rem) } .ct .ll-tab { top: 8.8rem } }
 @media (max-width: 700px) { .ct .ll-bar { right: .7rem; flex-wrap: wrap; gap: .35rem } .ct .ll-bar .btn { padding: .38rem .62rem; font-size: .8rem; white-space: nowrap }
-  .ct .ll-panel { top: calc(var(--llbar-b, 2.7rem) + 2.9rem) } .ct .ll-tab { top: calc(var(--llbar-b, 2.7rem) + .6rem) } }   /* the toolbar wraps on a narrow phone; the restore button and the text box sit below its whole height (whole-site audit, 16 Dec 2026, M01) */
+  .ct .ll-panel { top: calc(var(--llbar-b, 2.7rem) + 2.9rem) } .ct .ll-tab { top: calc(var(--llbar-b, 2.7rem) + .6rem); max-width: calc(100% - 1.4rem); white-space: normal; text-align: center } }   /* the toolbar wraps on a narrow phone; the restore button and the text box sit below its whole height (whole-site audit, 16 Dec 2026, M01) */
 @media (max-width: 700px) and (pointer: coarse) { .ct .ll-panel { max-height: calc(100% - var(--llbar-b, 2.7rem) - 2.9rem - 110px - 1.6rem); z-index: 2 } }   /* phones: the text box (and its Back button) stops above the walking stick (audit 14 Dec 2026) */
 .ct-known { display: grid; gap: .7rem; padding-left: 1.2rem; max-width: 52rem }
 .ct-known li { line-height: 1.6 }
