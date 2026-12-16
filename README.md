@@ -53,7 +53,7 @@ python3 -m http.server -d _site 8000   # then open http://localhost:8000
 
 ## Publishing
 
-Merging a pull request into `main` publishes it: Ifan's Mini-PC builds `main` and uploads it to Cloudflare Pages every hour on the hour (details in `SKILLS.md`, "Publishing").
+Merging a pull request into `main` publishes it: Ifan's Mini-PC builds `main` and uploads it to Cloudflare Pages every hour on the hour, with the photos on their own Cloudflare project, `historyofwales-photos` (details in `SKILLS.md`, "Publishing").
 
 ## Visitor statistics
 

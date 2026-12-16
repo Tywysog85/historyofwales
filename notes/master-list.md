@@ -13,12 +13,14 @@ Ifan's one list of everything still to do or add to the site (remade 1 December 
 
 - **Pace (Ifan, 15 Dec):** the per-stream counts and nights in `/mnt/project-files/pacing/nightly-pace.md` (about 6% of usage a night) override every count below.
 - Existing pages straight to 10+ minutes (about 350 a week): the 122 searched pages in /mnt/project-files/stats/gsc-under-10-5dec.txt, then /mnt/project-files/stats/gsc-short-pages-4dec.md; searched and visited pages (/mnt/project-files/seo/visited-pages-check-9dec.md) to 10+ with new titles.
-- Book pages batch 4 (Mon 14 to Tue 15 Dec; items 50 onward in `/mnt/project-files/book-pages/proposal-1dec.md`, plus Library long reads 71 to 78); batch 5 from Wed 16 Dec.
+- Book pages batch 5 from Wed 16 Dec (`/mnt/project-files/book-pages/proposal-1dec.md`; batch 4 was items 50 onward plus Library long reads 71 to 78).
 - Streams: castles, saints, poets' poems (about 15 a week), cantrefi, abbeys and churches (`notes/cathedrals-abbeys-todo.md`, hub /en/churches), dams (`notes/dams-reservoirs-todo.md`), the 36 hillforts (`/mnt/project-files/hillforts/list.md`), Epynt-style lost-place stories (Powys first), Dictionary people and Coflein sites (PC needs Allow), new topics, Archaeologia Cambrensis, site-review fixes, Sutton Hoo, audio off.
 - Welsh remedies section (Ifan approved 14 Dec): hub + 22 pages, 3 a night at 1 AM, Tue 15 to Tue 22 Dec; done: oxymel, wounds, bites and burns (15 Dec), eyes, ears and teeth, head and sleep (16 Dec) (brief `/mnt/project-files/remedies/brief.md`, remedies thread).
 - The 11 newest university pages need In Brief and FAQ (all 33 live 9 Dec).
 - Searched pages: 15 a night from 16 Dec (Ifan, 15 Dec; queue `/mnt/project-files/searched-pages/queue.md`).
-- Home page description ("over 8,000 pages..." from 16 Dec; "over 7,000" indexing requested 15 Dec): compare home clicks with the old one in the 21 and 28 Dec Monday search reports.
+- Home page description ("over 8,000 pages...", live 16 Dec, PR 1649): compare home clicks with the old one in the 21 and 28 Dec Monday search reports.
+- Redirects: once the two Cloudflare dashboard rules ("Sections without en", "Pictures without language", added 16 Dec) test good, remove their old `_redirects` lines (frees ~9 pattern slots). Weekly Cloudflare limits check Mondays from 21 Dec (`/mnt/project-files/redirects/limits-log.md`).
+- Outside audit: 61 findings of 16 Dec being fixed (audit-fix thread).
 - Mondays: Cysill and the weekly search improvements. The 15th of each month: can the old-address forwarding come out?
 
 ## Library English, in detail (Ifan 26 Nov)

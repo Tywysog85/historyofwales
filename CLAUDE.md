@@ -42,7 +42,7 @@ Every thread costs Ifan usage, so work lean:
 
 ## Standing rules
 
-- **Go live straight away:** merge finished work into `main` without asking, then tell Ifan, with the addresses of any new pages. Ifan's PC publishes `main` to Cloudflare every hour on the hour (SKILLS.md, Publishing).
+- **Go live straight away:** merge finished work into `main` without asking, then tell Ifan, with the addresses of any new pages. Ifan's PC publishes `main` to Cloudflare every hour on the hour, photos to their own project first (SKILLS.md, Publishing).
 - Work on a `claude/` branch; one pull request per job.
 - Every page must be easy to find: linked from its section page and related pages, and its section in the Menu and footer (the build checks).
 - New history content that goes live gets a line at the top of `NEWS` in `src/whatsnew.py` (history only, with a picture). **What's New never mentions Google, searches, visits or visitor numbers** (Ifan, 30 Nov 2026), in English or Cymraeg.
@@ -51,7 +51,7 @@ Every thread costs Ifan usage, so work lean:
 - **Every page at least a 5-minute read** (Ifan, 23 Nov 2026): the build stops on any new or shrunk page under 1,100 English words; older short pages in `src/short_reads_known.txt` only warn (`SKILLS.md`, "Five-minute build check").
 - **Which pages get lengthened to 10 minutes** (Ifan, 29 Nov 2026): only pages that are already 3-minute reads or more (about 660 words). Hubs, lists and tools (the Library, Plan a Day Out, the A–Z, search pages) and the home page are never made 10-minute reads.
 - **Pictures in the text sit beside the paragraph about their subject** (Ifan, 15 Dec 2026); the build warns "picture not tied" otherwise (`STYLE.md`, Pictures).
-- **Outside audits:** Ifan's choices go into PREVIOUS EDITORIAL DECISIONS in `/mnt/project-files/audit-prompt/master-weekly-audit-prompt-2026-12-15.txt` (EDITORIAL.md, Fact-checking).
+- **Outside audits:** master prompt `/mnt/project-files/audit-prompt/master-weekly-audit-prompt-2026-12-16-final.txt` (whole site, 60 page pairs and up to 60 findings a run, CHECKED-PAGES.txt register; refresh `NIGHTLY-FACT-CHECKED.txt` beside it from `/mnt/project-files/fact-check/done.txt` before each audit). Ifan's choices go into its PREVIOUS EDITORIAL DECISIONS (EDITORIAL.md, Fact-checking).
 - Never cite Wikipedia. Real picture on every page. Sources beside claims and a reference list on every content page.
 - **No feelings in the site's voice** (Ifan, 8 Dec 2026): pages never say how "I" feel ("I feel", "I love", "I find it moving", "for me", "I like to think"; Cymraeg "rwy’n teimlo", "i mi"); write the fact, still proud. Quotes keep their words. The build warns (`src/feelings_rule.py`); EDITORIAL.md, Voice. **Never claim "I" stood at or visited a place** ("When I stand…", "Pan safaf…"; Ifan, 11 Dec 2026): write the place as a plain fact. **Every page has a real ending**, a closing paragraph that ties the story together, never a bare cut.
 - **Second fact-check before every merge** (Ifan, 7 Dec 2026): every new or grown page is checked by a SECOND helper (never the writer) against its real sources: every date, figure, name, quote, link; errors fixed in EN and CY before merge, wrong facts only, never added doubt. Brief `/mnt/project-files/fact-check/checker-brief.md`. The build stops on new links to shared names (`src/shared_names.py`; writer confirms in `src/shared_names_ok.txt`). Nightly recheck of ~20 live pages from 1:15 AM (`/mnt/project-files/fact-check/nightly.md`). EDITORIAL.md, "Fact-checking".
