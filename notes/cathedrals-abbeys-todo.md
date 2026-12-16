@@ -33,8 +33,8 @@ Before writing, measure the live page (src/short_reads.words): some were grown t
 - [x] Bardsey, Enlli (places/enlli) already 10 min; In Brief + FAQ 15 Dec
 - [x] Whitland, Hendy-gwyn (places/whitland-abbey) NEW 15 Dec, 10 min
 - [x] Strata Marcella, Ystrad Marchell (places/strata-marcella) NEW 15 Dec, 10 min
-- [ ] Aberconwy and Maenan (new)
-- [ ] Llantarnam (new)
+- [x] Aberconwy and Maenan (places/aberconwy-abbey) NEW 16 Dec, 10 min
+- [x] Llantarnam (places/llantarnam-abbey) NEW 16 Dec, 10 min
 - [ ] Grace Dieu (new)
 - [ ] Caldey, Ynys Bŷr (new; old priory and the monks' abbey of today)
 - [ ] Llanllugan and Llanllyr, the nunneries (new, perhaps one page)
@@ -55,7 +55,7 @@ Churches done: St Illtud’s, Llantwit Major (place stilltud-church, 29 Nov, 10 
 Then: the most historic churches (Partrishow, Llangar, Rug, Pennant Melangell, St Teilo's and more; see long read old-churches).
 
 ## Order and pace (Ifan 9 Dec 2026)
-Nightly run, 4 pages a night from Mon 14 Dec 1:31 AM (scheduled task "Nightly abbeys, priories and churches"): abbeys, then priories and friaries, then about 30 historic churches, then about 20 historic chapels. Expected finish about 5 Jan 2027.
+Nightly run, 4 pages a night from Mon 14 Dec 1:31 AM (scheduled task "Nightly abbeys, priories and churches"): abbeys, then priories and friaries, then about 30 historic churches, then about 20 historic chapels. Pace changed 15 Dec (Ifan): 2 a night, Mon/Wed/Fri (/mnt/project-files/pacing/nightly-pace.md); finish now about March 2027.
 
 ## Chapels (Ifan 9 Dec 2026): about 20, after the churches
 Same rules (10 min, EN + CY, picture, sources, In Brief + FAQ, card in churches.GROUPS "Churches and Chapels").

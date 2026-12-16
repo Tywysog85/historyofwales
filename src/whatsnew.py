@@ -9,6 +9,14 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-16", "Aberconwy Abbey", "Abaty Aberconwy",
+     "A new page on Aberconwy, the abbey of the princes of Gwynedd at the mouth of the Conwy, where Llywelyn the Great was buried in 1240, until Edward I moved its monks up the valley to Maenan in 1283 to build his castle and town on its ground.",
+     "Tudalen newydd ar Aberconwy, abaty tywysogion Gwynedd wrth aber afon Conwy, lle claddwyd Llywelyn Fawr yn 1240, nes i Edward I symud ei fynaich i fyny’r dyffryn i Faenan yn 1283 er mwyn codi ei gastell a’i dref ar ei dir.",
+     "place-aberconwy-abbey.html"),
+    ("2026-12-16", "Llantarnam Abbey", "Abaty Llantarnam",
+     "A new page on Llantarnam, the Cistercian abbey of Caerleon founded in 1179 by Hywel ab Iorwerth, Welsh lord of Caerleon, whose abbot John ap Hywel fell with Owain Glyndŵr’s men at Pwll Melyn in 1405.",
+     "Tudalen newydd ar Lantarnam, abaty Sistersaidd Caerllion a sefydlwyd yn 1179 gan Hywel ab Iorwerth, arglwydd Cymreig Caerllion, y syrthiodd ei abad John ap Hywel gyda gwŷr Owain Glyndŵr ym Mhwll Melyn yn 1405.",
+     "place-llantarnam-abbey.html"),
     ("2026-12-15", "New Page: Gerald Davies", "Tudalen Newydd: Gerald Davies",
      "The wing from Llansaint who won 46 caps and three Grand Slams for Wales, and scored three Test tries in the Lions’ first series win in New Zealand in 1971.",
      "Yr asgellwr o Lansaint a enillodd 46 o gapiau a thair Camp Lawn i Gymru, a sgorio tri chais prawf yng nghyfres fuddugol gyntaf y Llewod yn Seland Newydd yn 1971.",

@@ -1584,3 +1584,13 @@ EXTRA.update({
 })
 PAGE["place-whitland-abbey.html"] = "c:Remains of Whitland Abbey - geograph.org.uk - 3709080.jpg"
 PAGE["place-strata-marcella.html"] = "c:NLW Wynnstay Estate , Ystrad Marchell Charters 58 (seal 1) front (8633592701).jpg@50% 40%"
+
+# Abbeys night 3 (16 Dec 2026): Aberconwy and Llantarnam (src/place_long_cathedral_<id>.py)
+EXTRA.update({
+    "Statue of Llywelyn the Great, Conwy - geograph.org.uk - 1964892.jpg": ("Jeremy Bolwell", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+        "The statue of Llywelyn the Great in Lancaster Square, Conwy, the town that grew on the site of his abbey of Aberconwy", "Cerflun Llywelyn Fawr yn Sgwâr Lancaster, Conwy, y dref a dyfodd ar safle ei abaty yn Aberconwy"),
+    "Entrance to Llantarnam Abbey - geograph.org.uk - 1595825.jpg": ("John Grayson", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+        "The entrance to Llantarnam Abbey near Cwmbran, on the site of the Cistercian abbey of Caerleon", "Mynedfa Abaty Llantarnam ger Cwmbrân, ar safle abaty Sistersaidd Caerllion"),
+})
+PAGE["place-aberconwy-abbey.html"] = "c:Statue of Llywelyn the Great, Conwy - geograph.org.uk - 1964892.jpg@50% 30%"
+PAGE["place-llantarnam-abbey.html"] = "c:Entrance to Llantarnam Abbey - geograph.org.uk - 1595825.jpg"
