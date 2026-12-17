@@ -35,6 +35,7 @@ CY_BARE = [(re.compile(_CY_BARE.format(d)), r, n) for d, (_, r, n) in zip(
 # a paragraph about a building's corners, a county's own parts, or a land outside Wales keeps a bare compass word
 _BARE_SKIP = re.compile(r"\b(?:tower|towers|ward|gatehouse|corner|bailey|slope|rampart|wall|nave|chancel|tŵr|thŵr|dŵr|ward|cornel|porthdy|beili|llethr|mur|"
                         r"of the county|of the parish|of the island|of the town|of the forest|views?|golygfeydd|Long Mynd|coalfield|y sir|y plwyf|yr ynys|maes glo|"
+                        r"cantrefi?|gantref|Menai|Dindaethwy|Tindaethwy|inspector|arolygydd|lifeboats?|badau achub|bad achub|"   # local directions and an RNLI district (audit 17 Dec 2026, M07)
                         r"gates?|entrances?|fynedfa|mynedfa|facing|wynebu|chamber|siambr|windows?|ffenestr|ffenestri|farms?|fferm|ffermydd|olygfa|golygfa|branched|commotes?|cwmwd|cymydau|Anglesey|Môn|Fôn|"
                         r"Caesar|Cesar|Constantine|Cystennin|Empire|Ymerodraeth|Claudius|Togodumnus|Plautius|invasion|goresgyniad|Thames|Medway|Celliwig|Geraint|Strathclyde|Cumbria|Ely|Dover|"
                         r"England|Lloegr|Dumnonia|Cornwall|Cernyw|Devon|Dyfnaint|Scotland|Alban|Ireland|Iwerddon|Europe|Ewrop|America|Brittany|Llydaw|Gaul|Dyrham|Deorham|West Saxons|Sacsoniaid y Gorllewin|their kin|eu tylwyth|Dumnonii)\b")

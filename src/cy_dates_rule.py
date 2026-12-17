@@ -121,7 +121,20 @@ def _period_text(s):
     return "·".join(parts) if changed else s
 
 
+# "OC 51" and "OC 383–388" in modern Cymraeg wording become "51 OC" and "383–388 OC", the house form, as "560 OC"
+# (audit, 17 Dec 2026, L05); quotations and titles are skipped like every label here
+OC_FIRST = re.compile(r"\bOC (\d{1,4})(?:((?:–|-| i | hyd )\d{1,4})(?! ?(?:OC|CC)\b))?\b")
+OC_COUNT = [0]
+
+
+def _oc(m):
+    OC_COUNT[0] += 1
+    return m.group(1) + (m.group(2) or "") + " OC"
+
+
 def _fix_text(s, date_cy):
+    if "OC " in s:
+        s = OC_FIRST.sub(_oc, s)
     return LABEL.sub(lambda m: WHOLE.get(m.group(0)) or date_cy(m.group(0)).replace("tua y ", "tua’r "), s)
 
 
@@ -152,7 +165,7 @@ def fix_page(name, html, date_cy):
         return html
     if QUICK.search(html, b):
         html = _periods(html, b)   # whole period labels first (M7, 14 Dec 2026 evening)
-    if not LABEL.search(html, b):
+    if not LABEL.search(html, b) and not OC_FIRST.search(html, b):
         return html
     out, stack, pos = [html[:b]], [], b
     for m in TAG.finditer(html, b):
@@ -180,6 +193,8 @@ def fix_page(name, html, date_cy):
 
 
 def report():
+    if OC_COUNT[0]:
+        print(f"Cymraeg era markers: {OC_COUNT[0]} 'OC 51' put as '51 OC' on cy pages (src/cy_dates_rule.py)")
     if PERIODS.get("#"):
         print(f"Cymraeg period labels: {PERIODS['#']} put into Cymraeg on cy pages ({len(PERIODS) - 1} different labels, src/cy_dates_rule.py)")
     if not LEFT:

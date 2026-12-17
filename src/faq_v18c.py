@@ -35,9 +35,9 @@ FAQ = {
          "Ble mae Owain ab Urien wedi’i gladdu?",
          "Mae un o Englynion y Beddau yn Llyfr Du Caerfyrddin yn gosod Owain ab Urien ‘dan gverid llan morvael’. Mae traddodiad Cymru yn Llawysgrifau Iolo yn gosod Llanmorfael yng Nghasllwchwr, lle codasai’r Rhufeiniaid gaer Leucarum ac y safodd Castell Casllwchwr yn ddiweddarach."),
         ("Where was Capel Ogwr?",
-         "Capel Ogwr, the chapel of Tydieu, a daughter of Brychan, stood near the river Ogwr, or Ogmore, in the parish of St Bride’s Major in Glamorgan, the river overlooked by Ogmore Castle and its stepping stones.",
+         "Capel Ogwr, the chapel of Tydieu, a daughter of Brychan, stood near the river Ogwr, or Ogmore, in the parish of St Bride’s Major in Glamorgan.",
          "Ble roedd Capel Ogwr?",
-         "Safai Capel Ogwr, capel Tydieu, merch Brychan, ger afon Ogwr ym mhlwyf Saint-y-brid ym Morgannwg, yr afon y mae Castell Ogwr a’i gerrig sarn yn edrych drosti."),
+         "Safai Capel Ogwr, capel Tydieu, merch Brychan, ger afon Ogwr ym mhlwyf Saint-y-brid ym Morgannwg."),
     ],
     "person-howard-winstone.html": [
         ("How did Howard Winstone lose his fingertips?",

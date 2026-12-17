@@ -33,7 +33,7 @@ FAQ = {
         ("What does the name Boduan mean?",
          "Bod Fuan, the dwelling of Buan. Buan was the son of Ysgwn, son of Llywarch Hen, and is the patron saint of Boduan church, where his festival was kept on 4 August.",
          "Beth yw ystyr yr enw Boduan?",
-         "Bod Fuan, trigfan Buan. Roedd Buan yn fab i Ysgwn fab Llywarch Hen, a ef yw nawddsant eglwys Boduan, lle cedwid ei ŵyl ar 4 Awst."),
+         "Bod Fuan, trigfan Buan. Roedd Buan yn fab i Ysgwn fab Llywarch Hen, ac ef yw nawddsant eglwys Boduan, lle cedwid ei ŵyl ar 4 Awst."),
         ("What is the small fort on the summit?",
          "A small walled fort about 230 feet by 100 feet with steps up its wall, of late Roman or later date; the Royal Commission suggested it may have been the actual residence of Buan.",
          "Beth yw’r gaer fach ar y copa?",

@@ -76,7 +76,7 @@ CITES["ay-morris-shires"] = src(
 CITES["ay-morris-1294"] = src(
     "Morris, Welsh Wars, pp. 249–250", "Morris, Welsh Wars, tt. 249–250", "The Welsh Wars of Edward I, pp. 249–250",
     "J. E. Morris (Clarendon Press, Oxford, 1901)", "J. E. Morris (Gwasg Clarendon, Rhydychen, 1901)",
-    "In the rising of 1294 English foot were brought into South Wales, which argues a serious rising; the widow of Geoffrey Clement fled to Llanbadarn, and it may be that Cardigan was taken when her husband was killed; Roger de Molis had time to throw himself into Llanbadarn before it was blockaded.",
+    "In the rising of 1294 English foot were brought into south Wales, which argues a serious rising; the widow of Geoffrey Clement fled to Llanbadarn, and it may be that Cardigan was taken when her husband was killed; Roger de Molis had time to throw himself into Llanbadarn before it was blockaded.",
     "Yng ngwrthryfel 1294 dygwyd gwŷr traed o Loegr i’r De, sy’n dangos codiad difrifol; ffodd gweddw Geoffrey Clement i Lanbadarn, ac efallai i Aberteifi gael ei chipio pan laddwyd ei gŵr; cafodd Roger de Molis amser i daflu ei hun i Lanbadarn cyn ei warchae.",
     url=_MORRIS)
 
@@ -133,7 +133,7 @@ LONG["aberystwyth1282"] = dict(
         "The rising in the south was serious enough for the king to bring foot soldiers from England. Cardigan may have fallen, for the widow of Geoffrey Clement, who was killed, fled for shelter to Llanbadarn.[[cite:ay-morris-1294]] Then the Welsh of the west closed round Aberystwyth. Roger de Molis, the constable, just had time to throw himself into the castle.[[cite:ay-morris-1294]] With all their numbers the Welsh could not take it, but they cut it off from every road by land, and it was saved from surrender by hunger only by ships that came in from the sea.[[cite:g81-morris-llanbadarn]] The same thing happened at Criccieth and Harlech, where the castles were cut off by land and kept alive only by sea.[[cite:g19-morris-1294]]",
         "-> battle-caernarfon-taken.html | Madog ap Llywelyn takes Caernarfon, 1294",
         "## The king at Llanbadarn",
-        "The siege held through the winter and into the spring of 1295. In May the king himself marched into South Wales. The Constable of Bristol had already got food to Roger de Molis by sea, and however closely the Welsh had pressed Llanbadarn in the spring, they melted away before the king’s army. Edward stayed a week at Llanbadarn, and by 2 June he was at Cardigan.[[cite:ay-morris-1295]]",
+        "The siege held through the winter and into the spring of 1295. In May the king himself marched into south Wales. The Constable of Bristol had already got food to Roger de Molis by sea, and however closely the Welsh had pressed Llanbadarn in the spring, they melted away before the king’s army. Edward stayed a week at Llanbadarn, and by 2 June he was at Cardigan.[[cite:ay-morris-1295]]",
         "It was the last siege of Edward’s castle in his own lifetime. In eighteen years the Welsh had burned it once, burned its town a second time and besieged it a third, and each time it was held only by the money, the masons and the ships of the King of England.[[cite:b3g-brut-1282,ay-morris-1287,g81-morris-llanbadarn]] A century later, under Owain Glyndŵr, it would at last become a Welsh stronghold again.[[cite:g02-annals-owain]]",
         "-> battle-owain-takes-harlech-and-aberystwyth.html | Owain takes Harlech and Aberystwyth, 1404",
         "-> place-aberystwyth-castle.html | Castell Aberystwyth",

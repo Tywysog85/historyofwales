@@ -322,7 +322,7 @@ _c("f23a-lloyd2-1189", ("Lloyd", "Lloyd"), "A History of Wales, vol. II, p. 574:
     "cestyll Talacharn a Llansteffan yn y rhuthr cyntaf heb i’w gwarchodlu wrthsefyll, er i’r ddau gael eu colli wedyn; "
     "gwarchaewyd yn dynn ar gaer frenhinol Caerfyrddin."), _L2URL)
 _c("f23a-lloyd2-1215", ("Lloyd", "Lloyd"), "A History of Wales, vol. II, pp. 647–648: Llywelyn’s campaign in the south, December 1215", _LLOYD2,
-   ("Early in December 1215 Llywelyn came into South Wales with an army from every Welsh state that kept its independence, "
+   ("Early in December 1215 Llywelyn came into south Wales with an army from every Welsh state that kept its independence, "
     "the first time he had led all the rulers of Wales to battle; on the 8th he attacked Carmarthen, for seventy years the "
     "centre of royal power in the Tywi valley, which surrendered in five days; he then made himself master with little ado "
     "of Kidwelly, Llanstephan, St Clears, Laugharne, Narberth and Newport; on the 26th Cardigan and Cilgerran were taken; "
@@ -361,7 +361,7 @@ ADD["battle:llansteffan"] = dict(
         "that the rock above the Tywi could be won.[[cite:f23a-lloyd2-1189]]",
         "## Llywelyn Comes South, 1215",
         "A generation later Llansteffan fell to the greatest prince of the age. Early in December 1215 Llywelyn ab Iorwerth "
-        "came into South Wales at the head of an army gathered from every Welsh land that kept its freedom, with the princes "
+        "came into south Wales at the head of an army gathered from every Welsh land that kept its freedom, with the princes "
         "of the south beside him. It was the first time he had led all the rulers of Wales to battle, and his first "
         "campaign as a war-leader in the south.[[cite:f23a-lloyd2-1215]]",
         "On the 8th he attacked Carmarthen, for seventy years the centre of royal power in the Tywi valley, and in five days "

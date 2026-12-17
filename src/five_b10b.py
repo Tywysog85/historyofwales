@@ -104,7 +104,7 @@ _c("f10b-lewis-bangor", _LS, "Bangor", _LEWIS,
 _c("f10b-lewis-llanrwst", _LS, "Llanrwst (Llan-Rwst)", _LEWIS,
    ("In 952 (Lewis’s date) the sons of Hywel Dda laid waste North Wales as far as the Conwy and were met at Llanrwst by "
     "the sons of Idwal Foel, who won after an obstinate fight in which many men of rank fell on both sides, and "
-    "pursued them into South Wales in revenge; the Conwy is navigable to Trefriw for vessels of sixty tons, which bring "
+    "pursued them into south Wales in revenge; the Conwy is navigable to Trefriw for vessels of sixty tons, which bring "
     "coal, lime, timber and groceries and take back slate and ore; coracles are used for salmon and smelts; the "
     "Saturday market serves people up to twenty miles away, corn being sold not by sample but in small quantities "
     "suited to the buyer; at the September and October fairs great numbers of cattle are sold to English drovers; the "

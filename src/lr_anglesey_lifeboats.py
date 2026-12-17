@@ -237,7 +237,7 @@ P_CY = [
     "|| Y llong | Y Nafsiporos, llong fodur o Wlad Groeg, 1,287 tunnell, a phedwar ar bymtheg o ddynion arni" + c("lb67a", "lb16"),
     "|| Y badau achub | Y St Cybi o Gaergybi, 52 troedfedd, a’r Watkin Williams o Foelfre, 42 troedfedd" + c("lb67a"),
     "|| Achubwyd | Pump gan Gaergybi a deg gan Foelfre; arhosodd y capten a thri ar fwrdd y llong, a bu fyw’r pedwar ar bymtheg i gyd" + c("lb67b", "lb16"),
-    "|| Anrhydeddau | Medalau aur i Harold Harvey ac i Dic Evans, ei ail; arian ac efydd i weddill yr ail ar bymtheg" + c("lb67j"),
+    "|| Anrhydeddau | Medalau aur i Harold Harvey ac i Dic Evans, ei ail; arian i dri ac efydd i’r deuddeg arall" + c("lb67j"),
     "|| Sut y gwyddom | Wedi’i gofnodi: cylchgrawn y badau achub, Mawrth a Mehefin 1967, ac atgofion dynion y ddau fad a’r llong" + c("lb67b", "lb67j", "feat"),
     "## Y Llong o Lerpwl",
     "Roedd y Nafsiporos wedi dod â llwyth o orennau, grawnffrwyth, ffigys sych a chnau i Lerpwl mewn pryd at y Nadolig. Oddi yno roedd hi i fynd draw i Felffast i godi llwyth o datws, mynd â hwy i Gyprus a dychwelyd adref i Piraeus." + c("feat"),

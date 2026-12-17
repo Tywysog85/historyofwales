@@ -20,8 +20,8 @@ FAQ = {
          "Beth a gafwyd wrth gloddio Clegyr Boia?",
          "Cloddiodd Sabine Baring-Gould yno ym Mehefin 1902 a chael aelwydydd, crochenwaith garw, bwyell garreg wedi’i llathru’n rhannol, pen saeth fflint a llawer o gerrig ffon dafl. Yn 1943 cafodd Audrey Williams dyllau pyst tai crwn a phetryal o Oes Newydd y Cerrig o fewn ac o dan y rhagfur diweddarach, a alwodd hi’n anheddau cyntaf yr oes honno i’w cofnodi yng Nghymru."),
         ("How old is the fort on Clegyr Boia?",
-         "The rampart was built after the first houses, over the top of at least one of them. Cadw gives radiocarbon dates of 760 to 380 BC and 350 BC to AD 400 from charcoal at the south-west entrance, in the Iron Age, and the name links the rock with Boia in the sixth century AD.",
+         "The rampart was built after the first houses, over the top of at least one of them. Cadw gives radiocarbon dates of 760 to 380 BC and 350 BC to AD 400 from charcoal at the south-west entrance, from the Iron Age into the Roman period, and the name links the rock with Boia in the sixth century AD.",
          "Pa mor hen yw’r gaer ar Glegyr Boia?",
-         "Codwyd y rhagfur ar ôl y tai cyntaf, dros ben o leiaf un ohonynt. Mae Cadw yn rhoi dyddiadau radiocarbon o 760 i 380 CC a 350 CC i 400 OC o siarcol yn y fynedfa dde-orllewinol, yn Oes yr Haearn, ac mae’r enw’n cysylltu’r graig â Boia yn y chweched ganrif OC."),
+         "Codwyd y rhagfur ar ôl y tai cyntaf, dros ben o leiaf un ohonynt. Mae Cadw yn rhoi dyddiadau radiocarbon o 760 i 380 CC a 350 CC i 400 OC o siarcol yn y fynedfa dde-orllewinol, o Oes yr Haearn i’r cyfnod Rhufeinig, ac mae’r enw’n cysylltu’r graig â Boia yn y chweched ganrif OC."),
     ],
 }

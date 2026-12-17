@@ -337,3 +337,6 @@ html:not(.js) [data-search] { display: none !important }
 /* Breadcrumbs over a page-top picture: an opaque backing so the links stay readable on any photo (outside audit, 16 Dec 2026, M01; WCAG 4.5:1) */
 .has-art .crumbs { color: #fff; text-shadow: 0 1px 2px rgba(0,0,0,.9) }
 .has-art .crumbs a { color: #fff; background-color: #15202b; padding: .08em .35em; border-radius: 3px; text-shadow: none; -webkit-box-decoration-break: clone; box-decoration-break: clone }
+/* the line under the title on a photo hero is read against the photo (audit, 17 Dec 2026, M01: 1.84:1 on bright roofs and
+   sky): the whole paragraph gets a dark backing like the breadcrumbs, so every word passes 4.5:1 on any photo */
+.era-hero.has-art .lede { color: #f4f5f7; background-color: rgba(21, 32, 43, .9); padding: .35em .6em; border-radius: 6px; text-shadow: none; width: fit-content }

@@ -168,7 +168,7 @@ LONG["caleb-howells"] = dict(
                      "Muriau Rhufeinig Caer-went, tref gaerog Gwent, a gynigir gan Caleb Howells fel Camelot y rhamantau.", 1052, 732),
         "coin": fig("Gold Solidus of Magnus Maximus.jpg", "American Numismatic Society", CC0,
                     "A gold solidus of Magnus Maximus, Macsen Wledig, struck at Trier, AD 383–388: the emperor whose general Andragathius is Howells’s Arthur.",
-                    "Solidus aur Magnus Maximus, Macsen Wledig, a fathwyd yn Trier, OC 383–388: yr ymerawdwr y mae ei gadfridog Andragathius yn Arthur i Howells.", 2681, 2574),
+                    "Solidus aur Magnus Maximus, Macsen Wledig, a fathwyd yn Trier, 383–388 OC: yr ymerawdwr y mae ei gadfridog Andragathius yn Arthur i Howells.", 2681, 2574),
         "book": fig("Llyfr Gwyn Rhydderch f. 45 r. Beginning of Macsen Wledig.png", "National Library of Wales", CC0,
                     "The opening of Breuddwyd Macsen Wledig in the White Book of Rhydderch, written about 1350.",
                     "Dechrau Breuddwyd Macsen Wledig yn Llyfr Gwyn Rhydderch, a ysgrifennwyd tua 1350.", 867, 762),

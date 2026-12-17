@@ -84,7 +84,7 @@ def _talks_of_both(before, after, eng):
     return bool(re.search(r"\b" + re.escape(e) + r"\b", a + " " + z))
 
 
-KEEP_BEFORE = re.compile(r"(?:\bCeredigion |\bPistyll |\bLord |\bEarl of |\bCountess of |\bOriel (?:Ynys )?|\bDdu |\bGoch |\bHwfa |\bLlyfr (?:Du |Coch |Gwyn )?|\bBrut |\bEtm[yi][cg] |\bAnnales |\bLlew |\bLewys |\bLewis |\bDewi |\bIoan |\bGwilym |\bIeuan |\bLlanfair |\bIs |\bUwch |\b[Rr]iver )$")   # Llanfair Dyffryn Clwyd is a village name, not "Llanfair the Vale of Clwyd" (7 Dec 2026); the commotes Mochnant Is/Uwch Rhaeadr and the river Rhaeadr are not the town of Rhayader (fact-check p2-07, 7 Dec 2026); the bard Lewys Môn is not "Lewys Anglesey" (fact-check n08-02, 8 Dec 2026); the poem Etmyg Dinbych praises Tenby, never "Etmyg Denbigh" (fact-check n15-01, 15 Dec 2026)
+KEEP_BEFORE = re.compile(r"(?:\bCeredigion |\bPistyll |\bLord |\bEarl of |\bCountess of |\bOriel (?:Ynys )?|\bDdu |\bGoch |\bHwfa |\bLlyfr (?:Du |Coch |Gwyn )?|\bBrut |\bEtm[yi][cg] |\bAnnales |\bLlew |\bLewys |\bLewis |\bDewi |\bIoan |\bGwilym |\bIeuan |\bLlanfair |\bLlanbedr |\bIs |\bUwch |\b[Rr]iver )$")   # Llanfair and Llanbedr Dyffryn Clwyd are village names (audit 17 Dec 2026, M03), not "Llanfair the Vale of Clwyd" (7 Dec 2026); the commotes Mochnant Is/Uwch Rhaeadr and the river Rhaeadr are not the town of Rhayader (fact-check p2-07, 7 Dec 2026); the bard Lewys Môn is not "Lewys Anglesey" (fact-check n08-02, 8 Dec 2026); the poem Etmyg Dinbych praises Tenby, never "Etmyg Denbigh" (fact-check n15-01, 15 Dec 2026)
 
 SKIP_CLS = re.compile(r'class="[^"]*\b(cite-t|cite-by|ref-w|ref-d|keep-case|keep-place|lib-text|verse)\b')
 COUNT = {}
@@ -106,6 +106,9 @@ def fix_text(s, page="", keep=False):
             return m.group(0)   # "the Rhaeadr" and "Afon Rhaeadr" are the river by Llanrhaeadr-ym-Mochnant, never the town (fact-check n08-04, 8 Dec 2026)
         elif welsh == "Snowdon" and re.search(r"\b[Ll]ords? of $", b):
             return m.group(0)   # the princes' title "Lord of Snowdon" (dominus Snaudonie, all Eryri) stays as written; it was never the mountain (7 Dec 2026)
+        elif welsh == "Snowdon" and re.search(r"\b(?:[Mm]en of|[Pp]eople of|[Aa]nswer from|[Gg]iving up|[Gg]ive up|[Gg]ave up) $", b):
+            COUNT[welsh] = COUNT.get(welsh, 0) + 1
+            return lead + "\x02Eryri\x03"   # the men of Snowdon and their answer of 1282 were the people and land of Eryri, not the summit (audit 17 Dec 2026, M13)
         elif GLOSS_BEFORE.search(b) or _talks_of_both(before, after, eng) or GLOSS_AFTER.match(after) or KEEP_AFTER.match(after) or KEEP_BEFORE.search(b):
             return m.group(0)
         if eng.startswith("the "):   # "the Brecon Beacons": the sentence's own "the" or "The" is kept, not doubled
