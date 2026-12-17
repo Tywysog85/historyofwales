@@ -1,0 +1,15 @@
+# -*- coding: utf-8 -*-
+"""In Brief boxes, batch v17e (17 December 2026): Saint Gredifael of Penmynydd and Dennis Coslett."""
+
+BRIEF = {
+    "person-gredifael.html": dict(
+        en="Gredifael is the saint of Penmynydd in Anglesey, one of the sons of Ithel Hael of Llydaw who came to Wales in the company of Saint Cadfan. With his brother Fflewyn he is named in the Iolo Manuscripts at the college of Tŷ Gwyn ar Daf, Whitland, where Hywel Dda later gathered men from every commote to set out the Laws of Wales. His church at Penmynydd, once Llanredifael, became the church of the Tudors, with the tomb of Gronw Fychan; his grave and holy well were places of healing, and his feast is 13 November.",
+        cy="Gredifael yw sant Penmynydd ym Môn, un o feibion Ithel Hael o Lydaw a ddaeth i Gymru yng nghwmni Sant Cadfan. Gyda’i frawd Fflewyn fe’i henwir yn Llawysgrifau Iolo yng nghôr y Tŷ Gwyn ar Daf, Hendy-gwyn, lle casglodd Hywel Dda wedyn wŷr o bob cwmwd i lunio Cyfraith Cymru. Daeth ei eglwys ym Mhenmynydd, Llanredifael gynt, yn eglwys y Tuduriaid, gyda beddrod Goronwy Fychan; bu ei fedd a’i ffynnon sanctaidd yn fannau iacháu, a’i ŵyl yw 13 Tachwedd.",
+        about=dict(jobTitle="Saint", events=[("Church of St Gredifael built", "1400", "Penmynydd"), ("Church listed at Grade II*", "1968-01-30", "Penmynydd")],
+                   alternateName=["Gradifael", "Gredifel"], homeLocation=["Penmynydd"])),
+    "person-dennis-coslett.html": dict(
+        en="Dennis Coslett was born in Carmarthen on 12 September 1939. A former Royal Welch Fusilier, merchant seaman and shot-firer who lost the sight of an eye underground, he joined Julian Cayo Evans in the Free Wales Army in 1965 and became its commandant, marching with his Alsatian Gelert. After Tryweryn, Dublin in 1966 and Aberfan, he stood in the dock at Swansea for the 53-day trial of 1969, spoke only Cymraeg, and on investiture day, 1 July 1969, was given fifteen months, saying he was ready to suffer for Wales. He wrote Rebel Heart and Patriots and Scoundrels, and died at Llanelli on 20 May 2004.",
+        cy="Ganed Dennis Coslett yng Nghaerfyrddin ar 12 Medi 1939. Yn gyn-filwr gyda’r Ffiwsilwyr Cymreig Brenhinol, yn forwr masnach ac yn daniwr a gollodd olwg llygad dan ddaear, ymunodd â Julian Cayo Evans ym Myddin Rhyddid Cymru yn 1965 a dod yn gadlywydd arni, gan orymdeithio gyda’i Alsatian Gelert. Wedi Tryweryn, Dulyn yn 1966 ac Aberfan, safodd yn y doc yn Abertawe yn achos 53 diwrnod 1969, siaradodd Gymraeg yn unig, ac ar ddydd yr Arwisgo, 1 Gorffennaf 1969, cafodd bymtheg mis, gan ddweud ei fod yn barod i ddioddef dros Gymru. Ysgrifennodd Rebel Heart a Patriots and Scoundrels, a bu farw yn Llanelli ar 20 Mai 2004.",
+        about=dict(jobTitle="Commandant of the Free Wales Army", events=[("Joins the Free Wales Army", "1965", "Wales"), ("Sentenced at the end of the Free Wales Army trial", "1969-07-01", "Swansea"), ("Funeral at Llangennech", "2004-05", "Llangennech")],
+                   homeLocation=["Carmarthenshire"])),
+}
