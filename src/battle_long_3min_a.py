@@ -449,7 +449,7 @@ LONG["camlan"] = dict(
     en=[
         "The Annals of Wales give the last battle of King Arthur in eleven Latin words: ‘Gueith Camlann in qua Arthur et Medraut corruerunt’, ‘the strife of Camlan, in which Arthur and Medrawd fell’. They set it in the year 537, and add that there was plague in Britain and Ireland.[[cite:b3a-ac-camlan,b3a-wcd-camlan]]",
         "## The king",
-        "Welsh tradition holds that Arthur was Athrwys ap Meurig, king of Gwent and Glywysing, the kingdoms of the south-east. Other historians may see it differently.[[cite:holy-kingdom]]",
+        "Welsh tradition holds that Arthur was Athrwys ap Meurig, king of Gwent and Glywysing, the kingdoms of the south-east.[[cite:holy-kingdom]]",
         "The oldest account of his wars is in the Historia Brittonum. It says that Arthur fought against the Saxons ‘along with the kings of Britain … but Arthur himself was the military commander’, the dux bellorum, and it lists twelve battles, ending on Mount Badon, ‘and in all the wars he emerged as victor’. The same Annals that record Camlan set Badon, Arthur’s great victory, in 516.[[cite:b3a-hb-arthur,b3a-ac-camlan]]",
         "J. E. Lloyd pointed out that the name Arthur is probably of Roman origin, from the Artorian family, and that Gildas, writing in the sixth century, called Badon a decisive victory that gave the Britons peace for a generation. Such a victory, Lloyd wrote, could surely only have been won under a great captain.[[cite:b3a-lloyd-badon]]",
         "## What the Welsh remembered",
@@ -465,7 +465,7 @@ LONG["camlan"] = dict(
     cy=[
         "Mae Annales Cambriae yn rhoi brwydr olaf y Brenin Arthur mewn un gair ar ddeg o Ladin: ‘Gueith Camlann in qua Arthur et Medraut corruerunt’, ‘gwaith Camlan, lle syrthiodd Arthur a Medrawd’. Gosodant hi yn y flwyddyn 537, gan ychwanegu bod haint ym Mhrydain ac Iwerddon.[[cite:b3a-ac-camlan,b3a-wcd-camlan]]",
         "## Y brenin",
-        "Yn ôl traddodiad Cymru, Athrwys ap Meurig oedd Arthur, brenin Gwent a Glywysing, teyrnasoedd y de-ddwyrain. Gall haneswyr eraill weld pethau’n wahanol.[[cite:holy-kingdom]]",
+        "Yn ôl traddodiad Cymru, Athrwys ap Meurig oedd Arthur, brenin Gwent a Glywysing, teyrnasoedd y de-ddwyrain.[[cite:holy-kingdom]]",
         "Mae’r hanes hynaf am ei ryfeloedd yn yr Historia Brittonum. Dywed i Arthur ymladd yn erbyn y Saeson gyda brenhinoedd Prydain, ond mai Arthur ei hun oedd y cadfridog, y dux bellorum, ac mae’n rhestru deuddeg brwydr, gan orffen ar Fynydd Baddon, ‘ac ym mhob rhyfel ef a orfu’. Mae’r un Annales sy’n cofnodi Camlan yn gosod Baddon, buddugoliaeth fawr Arthur, yn 516.[[cite:b3a-hb-arthur,b3a-ac-camlan]]",
         "Nododd J. E. Lloyd fod yr enw Arthur yn debyg o fod o darddiad Rhufeinig, o deulu’r Artorii, a bod Gildas, yn ysgrifennu yn y chweched ganrif, yn galw Baddon yn fuddugoliaeth bendant a roddodd heddwch i’r Brythoniaid am genhedlaeth. Ni ellid ennill y fath fuddugoliaeth, ysgrifennodd Lloyd, ond dan arweiniad capten mawr.[[cite:b3a-lloyd-badon]]",
         "## Yr hyn a gofiai’r Cymry",

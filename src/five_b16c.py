@@ -594,7 +594,7 @@ ADD["person:william-edwards"] = dict(
         "Cadwodd ei air ar ei gost ei hun, ac yng ngeiriau’r Bywgraffiadur daeth cynllun unigryw’r bont, ei harddwch prin a’i "
         "chyfrinachau technegol ag enwogrwydd parhaol i’w chynllunydd.[[cite:f16c-dwb-wedwards]]",
         "## Dolauhirion",
-        "Bu syniad y tyllau fyw ar ôl yn ei feibion. Dros afon Tywi, tua chilomedr a hanner o Lanymddyfri, saif Pont "
+        "Bu syniad y tyllau fyw ar ôl yn ei feibion. Dros afon Tywi, tua milltir o Lanymddyfri, saif Pont "
         "Dolauhirion, a godwyd yn 1773 gan Thomas Edwards. Mae ganddi’r tyllau crwn drwy’r ysgwyddau a ddefnyddiodd ei dad "
         "gyntaf ym Mhontypridd yn 1756 i ysgafnhau’r pwysau, ac mae Cadw yn eu cyfrif ymhlith yr ychydig iawn o ddatblygiadau "
         "ym maes codi pontydd carreg ers oes y Rhufeiniaid.[[cite:f16c-cadw-dolauhirion]]",

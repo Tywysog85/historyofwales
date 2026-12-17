@@ -85,7 +85,7 @@ ADD["cadell-ap-rhodri"] = dict(en=[
     "## Dinefwr",
     "Cafodd y llinach a sefydlodd Cadell ei henw o Ddinefwr, yr hen amddiffynfa ar fryncyn uwchben glan ogleddol Tywi ger Llandeilo, y llys brenhinol a roddai i’w berchennog y lle blaenaf ymhlith llywodraethwyr y De. Credir mai’r Arglwydd Rhys a sefydlodd y castell sy’n sefyll yno heddiw yn niwedd y ddeuddegfed ganrif, efallai mai gwaith ei fab Rhys Gryg yw’r gorthwr crwn mawr, ac o’r drydedd ganrif ar ddeg a dechrau’r bedwaredd ganrif ar ddeg y daw’r rhan fwyaf o’r olion.[[cite:g45-lloyd1-owain,lp-dinefwr-coflein,ct-castlewales-dinefwr]]",
     "## Dinefwr heddiw",
-    "Codwyd Tŷ Newton yn ddiweddarach tua chilomedr i’r gogledd, a daeth yr hen gastell yn rhan amlwg o’i barc tirluniedig, gyda thŷ haf ar ben y gorthwr crwn. Saif y castell yng nghoed ystad Dinefwr, sy’n eiddo i’r Ymddiriedolaeth Genedlaethol, a Cadw sy’n gofalu amdano; fe’i gelwir bellach yn Castell Dinefwr yn Saesneg yn ogystal ag yn Gymraeg.[[cite:g30-cadw-dinefwr,g04-coflein-dinefwr,g70-cadw-dinefwr,g04-cadw-names]]",
+    "Codwyd Tŷ Newton yn ddiweddarach tua hanner milltir i’r gogledd, a daeth yr hen gastell yn rhan amlwg o’i barc tirluniedig, gyda thŷ haf ar ben y gorthwr crwn. Saif y castell yng nghoed ystad Dinefwr, sy’n eiddo i’r Ymddiriedolaeth Genedlaethol, a Cadw sy’n gofalu amdano; fe’i gelwir bellach yn Castell Dinefwr yn Saesneg yn ogystal ag yn Gymraeg.[[cite:g30-cadw-dinefwr,g04-coflein-dinefwr,g70-cadw-dinefwr,g04-cadw-names]]",
 ])
 
 # ---------------------------------------------------------------- Idwal Foel

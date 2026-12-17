@@ -236,7 +236,7 @@ CITES["g70-trinityhouse-tudwal"] = dict(short=("Trinity House", "Trinity House")
     t="St Tudwal’s Lighthouse upgraded",
     by=("Trinity House", "Trinity House"),
     note=("The St Tudwal’s Islands lie about half a mile off the southern tip of Llŷn, in an area of outstanding natural beauty; the western island is 650 metres long, and the islands are believed to be named after the eastern one, which gave a hermitage to St Tudwal in the sixth century; St Tudwal’s Lighthouse, at the centre of the west island, was first established in 1877; the islands host breeding grey seals and birds such as razorbills, guillemots and the rare chough.",
-          "Mae Ynysoedd Tudwal tua chilomedr oddi ar ben deheuol Llŷn, mewn ardal o harddwch naturiol eithriadol; mae’r ynys orllewinol yn 650 metr o hyd, a chredir i’r ynysoedd gael eu henwi ar ôl yr un ddwyreiniol, a roddodd feudwyfa i Sant Tudwal yn y chweched ganrif; sefydlwyd Goleudy Tudwal, yng nghanol yr ynys orllewinol, yn 1877; mae morloi llwyd yn bridio ar yr ynysoedd, ac adar fel llursod, gwylogod a’r frân goesgoch brin."),
+          "Mae Ynysoedd Tudwal tua hanner milltir oddi ar ben deheuol Llŷn, mewn ardal o harddwch naturiol eithriadol; mae’r ynys orllewinol yn 650 metr o hyd, a chredir i’r ynysoedd gael eu henwi ar ôl yr un ddwyreiniol, a roddodd feudwyfa i Sant Tudwal yn y chweched ganrif; sefydlwyd Goleudy Tudwal, yng nghanol yr ynys orllewinol, yn 1877; mae morloi llwyd yn bridio ar yr ynysoedd, ac adar fel llursod, gwylogod a’r frân goesgoch brin."),
     url="https://www.trinityhouse.co.uk/articles/st-tudwals-lighthouse-upgraded", lang="en")
 CITES["g70-abbaye-landevennec"] = dict(short=("Abbaye de Landévennec", "Abaty Landévennec"),
     t="Abbaye de Landévennec",

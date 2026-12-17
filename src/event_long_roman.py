@@ -621,7 +621,7 @@ LONG["Brân Fendigaid brings the faith from Rome"] = dict(
         "The triad tells the rest. When Caradog was betrayed and taken to Rome, his father Brân went with him as a hostage and stayed there seven years. In Rome he heard the faith of Christ, and he carried it home.[[cite:ro-bran-guest]]",
         "> Bran the Blessed, the son of Llyr Llediaith, who first brought the faith of Christ to the nation of the Cymry from Rome, where he was seven years a hostage for his son Caradawc. | The Triads, as quoted by Lady Charlotte Guest in her notes to Branwen",
         "## One of the holy families",
-        "For that gift, Lady Charlotte Guest wrote, Brân’s family was counted one of the three holy families of the Island of Britain, with the families of Cunedda Wledig and of Brychan Brycheiniog, whose children filled Wales with saints. Guest noted too that the story is very different from the Roman writers’ account of Caradog’s captivity, and other historians may see it differently. But it is the story Wales told of how the faith first came home.[[cite:ro-bran-guest]]",
+        "For that gift, Lady Charlotte Guest wrote, Brân’s family was counted one of the three holy families of the Island of Britain, with the families of Cunedda Wledig and of Brychan Brycheiniog, whose children filled Wales with saints. Guest noted too that the story is very different from the Roman writers’ account of Caradog’s captivity. But it is the story Wales told of how the faith first came home.[[cite:ro-bran-guest]]",
         "Brân still stands on the rock of Harlech today, in bronze, carrying the body of his young nephew Gwern.",
     ],
     cy=[
@@ -637,7 +637,7 @@ LONG["Brân Fendigaid brings the faith from Rome"] = dict(
         "Mae’r triawd yn adrodd y gweddill. Pan fradychwyd Caradog a’i ddwyn i Rufain, aeth ei dad Brân gydag ef yn wystl ac aros yno saith mlynedd. Yn Rhufain clywodd ffydd Crist, a’i chario adref.[[cite:ro-bran-guest]]",
         "> Brân Fendigaid fab Llŷr Llediaith, a ddaeth gyntaf â ffydd Crist i genedl y Cymry o Rufain, lle bu saith mlynedd yn wystl dros ei fab Caradog. | Y Trioedd, fel y’u dyfynnwyd gan yr Arglwyddes Charlotte Guest yn ei nodiadau i Franwen",
         "## Un o’r llwythau sanctaidd",
-        "Am y rhodd honno, ysgrifennodd yr Arglwyddes Charlotte Guest, cyfrifwyd teulu Brân yn un o dri llwyth sanctaidd Ynys Prydain, gyda theuluoedd Cunedda Wledig a Brychan Brycheiniog, y llanwodd eu plant Gymru â seintiau. Nododd Guest hefyd fod y stori yn wahanol iawn i hanes yr awduron Rhufeinig am gaethiwed Caradog, a gall haneswyr eraill ei gweld yn wahanol. Ond dyma’r stori a adroddai Cymru am sut y daeth y ffydd adref gyntaf.[[cite:ro-bran-guest]]",
+        "Am y rhodd honno, ysgrifennodd yr Arglwyddes Charlotte Guest, cyfrifwyd teulu Brân yn un o dri llwyth sanctaidd Ynys Prydain, gyda theuluoedd Cunedda Wledig a Brychan Brycheiniog, y llanwodd eu plant Gymru â seintiau. Nododd Guest hefyd fod y stori yn wahanol iawn i hanes yr awduron Rhufeinig am gaethiwed Caradog. Ond dyma’r stori a adroddai Cymru am sut y daeth y ffydd adref gyntaf.[[cite:ro-bran-guest]]",
         "Mae Brân yn sefyll ar graig Harlech o hyd heddiw, mewn efydd, yn cario corff ei nai ifanc Gwern.",
     ],
     refs=[GUEST, MABINOGION, TRIADS],

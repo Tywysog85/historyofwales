@@ -1,0 +1,30 @@
+"""Questions People Ask for the cantref of Maelienydd (the Cantrefi of Wales section, 17 Dec 2026), from the page's own text."""
+
+FAQ = {
+    "place-cantref-maelienydd.html": [
+        ("What does the name Maelienydd mean?",
+         "J. E. Lloyd took the name from a personal name which in Old Cymraeg would be Mailgen: Maelienydd is the land of Mailgen. He noted that there is no ancient authority for the later spelling ‘Moelynaidd’. The name lasted for centuries; in 1849 the manor round Heyop was still part of the crown manor of ‘Cantred Melenith’.",
+         "Beth yw ystyr yr enw Maelienydd?",
+         "Tarddodd J. E. Lloyd yr enw o enw personol a fyddai mewn Hen Gymraeg yn Mailgen: Maelienydd yw gwlad Mailgen. Nododd nad oes awdurdod hynafol i’r sillafiad diweddarach ‘Moelynaidd’. Parhaodd yr enw am ganrifoedd; yn 1849 roedd y faenor o gwmpas Heyop yn dal yn rhan o faenor y goron ‘Cantred Melenith’."),
+        ("What were the commotes of Maelienydd?",
+         "Three, each named from a royal court: Rhiwlallt along the river Lug, with its court near Llangynllo at the place the English called Weston; Buddugre, the northern part, named from the ‘Hill of Victory’ on the Ithon; and Dinieithon, the southern part, named from the fortress on the Ithon, which Lloyd placed at Cefnllys.",
+         "Beth oedd cymydau Maelienydd?",
+         "Tri, pob un wedi ei enwi ar ôl llys brenhinol: Rhiwlallt ar hyd afon Llugwy, a’i lys ger Llangynllo yn y fan a alwai’r Saeson yn Weston; Buddugre, y rhan ogleddol, a enwyd ar ôl ‘Bryn y Fuddugoliaeth’ ar Ieithon; a Dinieithon, y rhan ddeheuol, a enwyd ar ôl y gaer ar Ieithon, a osododd Lloyd yng Nghefn-llys."),
+        ("Who founded Abbey Cwmhir?",
+         "The Cistercian lists give 22 July 1143 for a first foundation by Maredudd ap Maelgwn, but the abbey’s true beginning was its refoundation on 1 August 1176 by Cadwallon ap Madog, prince of Ceri and Maelienydd, with help from his brother Einion Clud of Elfael. It was dedicated to St Mary and planned for sixty monks.",
+         "Pwy a sefydlodd Abaty Cwm Hir?",
+         "Rhydd rhestrau’r Sistersiaid 22 Gorffennaf 1143 am sefydliad cyntaf gan Faredudd ap Maelgwn, ond gwir ddechrau’r abaty oedd ei ailsefydlu ar 1 Awst 1176 gan Gadwallon ap Madog, tywysog Ceri a Maelienydd, gyda help ei frawd Einion Clud o Elfael. Fe’i cysegrwyd i Fair a’i gynllunio i drigain o fynaich."),
+        ("What happened at Cefnllys in 1262?",
+         "On 29 November 1262 the men of Maelienydd took Roger Mortimer’s new castle at Cefnllys by stratagem. Llywelyn ap Gruffudd closed in Mortimer and Humphrey de Bohun in the ruined fortress, let them go back across the border, received the homage of the men of Maelienydd, and before Christmas took Bleddfa, Knucklas, Knighton, Norton and Presteigne.",
+         "Beth ddigwyddodd yng Nghefn-llys yn 1262?",
+         "Ar 29 Tachwedd 1262 cipiodd gwŷr Maelienydd gastell newydd Roger Mortimer yng Nghefn-llys trwy ystryw. Caeodd Llywelyn ap Gruffudd am Mortimer a Humphrey de Bohun yn y gaer ddrylliedig, gadael iddynt fynd yn ôl dros y ffin, cymryd gwrogaeth gwŷr Maelienydd, a chyn y Nadolig cipio Bleddfa, Cnwclas, Trefyclo, Norton a Llanandras."),
+        ("Is Llywelyn ap Gruffudd buried at Abbey Cwmhir?",
+         "Yes. After he was betrayed and killed near Builth on 11 December 1282, his body was buried in the abbey of Cwm Hir in Maelienydd, the house refounded by Cadwallon ap Madog. No medieval stone marks the grave, but a memorial in the ruins bears his name, and on 13 December 2026 the Abbey Cwmhir Heritage Trust held a memorial service for him there.",
+         "A gladdwyd Llywelyn ap Gruffudd yn Abaty Cwm Hir?",
+         "Do. Wedi ei fradychu a’i ladd ger Llanfair-ym-Muallt ar 11 Rhagfyr 1282, claddwyd ei gorff yn abaty Cwm Hir ym Maelienydd, y tŷ a ailsefydlwyd gan Gadwallon ap Madog. Nid oes carreg ganoloesol yn nodi’r bedd, ond mae cofeb yn yr adfeilion yn dwyn ei enw, ac ar 13 Rhagfyr 2026 cynhaliodd Ymddiriedolaeth Treftadaeth Abaty Cwm Hir wasanaeth coffa iddo yno."),
+        ("What became of the cantref of Maelienydd?",
+         "It became a lordship of the Mortimers, with Cefnllys as its town. The Act of 1535 made the March into shires, and Maelienydd became part of Radnorshire, living on in the hundreds of Cefnllys and Knighton and in the church deaneries of ‘Melenith’ below and beyond the Ithon.",
+         "Beth fu hanes cantref Maelienydd wedyn?",
+         "Daeth yn arglwyddiaeth i’r Mortimeriaid, a Chefn-llys yn dref iddi. Gwnaeth Deddf 1535 y Mers yn siroedd, a daeth Maelienydd yn rhan o Sir Faesyfed, gan fyw ymlaen yn hwndrydau Cefn-llys a Threfyclo ac yn neoniaethau eglwysig ‘Melenith’ islaw a thu hwnt i Ieithon."),
+    ],
+}
