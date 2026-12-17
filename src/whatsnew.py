@@ -9,6 +9,14 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-17", "Clegyr Boia: The Rock of Boia Above St Davids", "Clegyr Boia: Craig Boia uwchben Tyddewi",
+     "The rocky fort west of St Davids: Boia, the Irish ruler of the Life of Dewi who saw the smoke of Dewi’s first fire and gave him Glyn Rhosyn for ever, and the houses of the New Stone Age found within and beneath its rampart in 1943.",
+     "Y gaer greigiog i’r gorllewin o Dyddewi: Boia, llywodraethwr Gwyddelig Buchedd Dewi a welodd fwg tân cyntaf Dewi ac a roddodd Lyn Rhosyn iddo am byth, a thai Oes Newydd y Cerrig a gafwyd o fewn ac o dan ei rhagfur yn 1943.",
+     "story-clegyr-boia.html"),
+    ("2026-12-17", "The Gesail Gyfarch Stone", "Carreg Gesail Gyfarch",
+     "A cowhouse lintel at Gesail Gyfarch near Penmorfa, saved from the masons in 1881, carries the 6th-century grave words of Cynog son of Cynllib; beside it stands the house burned in Glyndŵr’s war and the first home of the Wynns of Gwydir.",
+     "Mae capan drws beudy yng Ngesail Gyfarch ger Penmorfa, a achubwyd rhag y seiri yn 1881, yn cario geiriau bedd Cynog fab Cynllib o’r 6ed ganrif; wrth ei hymyl saif y tŷ a losgwyd yn rhyfel Glyndŵr, cartref cyntaf Wyniaid Gwedir.",
+     "story-gesail-gyfarch-stone.html"),
     ("2026-12-17", "New Page: Ryan Giggs", "Tudalen Newydd: Ryan Giggs",
      "The boy from Ely in Cardiff who won 34 trophies with Manchester United, captained Wales and as manager took Wales to Euro 2020.",
      "Y bachgen o Drelái yng Nghaerdydd a enillodd 34 o dlysau gyda Manchester United, a fu’n gapten ar Gymru ac a aeth â Chymru i Ewro 2020 fel rheolwr.",

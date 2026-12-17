@@ -1,0 +1,9 @@
+# -*- coding: utf-8 -*-
+"""In Brief summary, Archaeologia Cambrensis night 3 (17 December 2026): Clegyr Boia."""
+
+BRIEF = {
+    'story-clegyr-boia.html': dict(
+        en='Clegyr Boia is a rocky outcrop west of St Davids, walled round its top with a rampart of stone and earth, and protected by Cadw as scheduled monument PE109. In the Life of Dewi written by Rhygyfarch about 1090, it is the stronghold of Boia, the Irish ruler who saw the smoke of Dewi’s first fire in Glyn Rhosyn, was humbled, and gave the valley to the saint for ever. Sabine Baring-Gould dug the fort in June 1902, and in 1943 Audrey Williams found within and beneath its rampart the round and rectangular houses of New Stone Age farmers, which she called the first dwellings of that age recorded in Wales. Radiocarbon dates the fort’s entrance to the Iron Age.',
+        cy='Brigiad creigiog i’r gorllewin o Dyddewi yw Clegyr Boia, â rhagfur o gerrig a phridd o gwmpas ei gopa, ac mae Cadw yn ei warchod fel heneb gofrestredig PE109. Ym Muchedd Dewi a ysgrifennodd Rhygyfarch tua 1090, caer Boia ydyw, y llywodraethwr Gwyddelig a welodd fwg tân cyntaf Dewi yng Nglyn Rhosyn, a ddarostyngwyd, ac a roddodd y dyffryn i’r sant am byth. Cloddiodd Sabine Baring-Gould y gaer ym Mehefin 1902, ac yn 1943 cafodd Audrey Williams o fewn ac o dan ei rhagfur dai crwn a phetryal ffermwyr Oes Newydd y Cerrig, a alwodd hi’n anheddau cyntaf yr oes honno i’w cofnodi yng Nghymru. Mae radiocarbon yn dyddio mynedfa’r gaer i Oes yr Haearn.',
+        about=dict(jobTitle=None, events=[('Sabine Baring-Gould excavates Clegyr Boia', '1902-06', 'St Davids, Pembrokeshire'), ('Audrey Williams excavates the New Stone Age houses at Clegyr Boia', '1943', 'St Davids, Pembrokeshire')], alternateName=['Clegyr Fwya', 'Clegyr Voya', 'Clegyr-Boia Camp'], homeLocation=None)),
+}

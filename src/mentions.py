@@ -35,6 +35,8 @@ GENERIC = {"town-bridgend.html": r"Ogmore|Ogwr|Glamorgan|Morgannwg|Coity|Coety|P
 # ...and towns not to link when the story is plainly about their namesake (whole-site audit, 16 Dec 2026, H04): Llanelli
 # (Llanelly) parish by Gilwern in Breconshire; Clydach by Gilwern or Clydach Vale in the Rhondda, not Clydach on the Tawe
 NOT_IF = {"town-llanelli.html": r"Gilwern|Llanelly|Clydach Gorge|Ceunant Clydach",
+          # Sulien the Corwen saint is not Bishop Sulien of Llanbadarn, Rhygyfarch's father (17 Dec 2026)
+          "person-sulien-sant.html": r"Llanbadarn|Rhygyfarch|[Bb]ishop Sulien|[Ee]sgob Sulien|St Davids|Tyddewi",
           "town-clydach.html": r"Gilwern|Llanelly|Brynmawr|Gelli-felen|Clydach Gorge|Ceunant Clydach|Clydach Ironworks|Gwaith Haearn Clydach|Rhondda|Tonypandy|Blaenclydach|Clydach Vale|Cwm Clydach"}
 _ART = [""]
 # A calling named beside a shared name must match the person's own page: "the photographer John Thomas" is not the
