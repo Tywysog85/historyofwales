@@ -63,7 +63,7 @@ CITES["g72-indy-pjg"] = dict(short=("The Independent, 2008", "The Independent, 2
 CITES["g72-castlewales-sycharth"] = dict(short=("Castles of Wales", "Castles of Wales"), t="Sycharth Castle: home of Welsh patriot Owain Glyndŵr, Prince of Wales",
     by=("Richard Williams (text, 1994), castlewales.com", "Richard Williams (testun, 1994), castlewales.com"),
     note=("Sycharth, at Llangedwyn, lies in the south-east corner of the old Clwyd, a bare half-mile from the English border; beyond the farm are the earthworks of a motte and bailey castle, the site of Owain Glyndŵr’s court.",
-          "Mae Sycharth, yn Llangedwyn, yng nghornel de-ddwyreiniol yr hen Glwyd, prin gilomedr o ffin Lloegr; y tu hwnt i’r fferm mae gwrthgloddiau castell mwnt a beili, safle llys Owain Glyndŵr."),
+          "Mae Sycharth, yn Llangedwyn, yng nghornel de-ddwyreiniol yr hen Glwyd, prin hanner milltir o ffin Lloegr; y tu hwnt i’r fferm mae gwrthgloddiau castell mwnt a beili, safle llys Owain Glyndŵr."),
     url="https://www.castlewales.com/sycharth.html", lang="en")
 CITES["g72-dwb-powys"] = dict(short=("Dictionary of Welsh Biography", "Y Bywgraffiadur"), t="POWYS, JOHN COWPER (1872 - 1963), novelist, poet, literary critic and popular philosopher",
     by=("B. Humfrey (2001), Dictionary of Welsh Biography", "B. Humfrey (2001), Y Bywgraffiadur Cymreig"),

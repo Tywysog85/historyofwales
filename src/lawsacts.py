@@ -8,7 +8,7 @@
 # (story-hywel.html): they are linked, not repeated.
 #
 # Checked against the sources, 19 November 2026, and corrected where the record differs (Ifan was told each one):
-#  - Dates: 27 Hen. VIII c. 26 had the royal assent on 14 April 1535 (its short title in law is the Laws in Wales Act
+#  - Dates: 27 Hen. VIII c. 26 had the royal assent on 14 April 1536 (last day of the Reformation Parliament; Ifan chose 16 Dec 2026 to give the true assent date) (its short title in law is the Laws in Wales Act
 #    1535, the law year beginning on 25 March); 34 & 35 Hen. VIII c. 26 was passed in the session that met in January
 #    1542 (short title: the Laws in Wales Act 1542). Both ways are given.
 #  - "Over 130 Marcher lordships": no source outside Wikipedia-type pages gives a count that could be checked, so the page

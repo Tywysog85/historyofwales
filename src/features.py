@@ -209,7 +209,7 @@ STORIES = [
    "Mae’r rhan fwyaf o’r pennau pyllau wedi mynd ac mae’r cymoedd yn wyrdd eto. Gwnaed Blaenafon, lle tyfodd haearn a glo gyda’i gilydd, yn Safle Treftadaeth y Byd yn 2000.[[cite:g76-cadw-blaenavon]] Mae Pwll Mawr, sydd bellach yn Amgueddfa Lofaol Cymru, yn dal i fynd ag ymwelwyr 90 metr dan ddaear, mewn helmedau a lamp drom ar y gwregys, dan arweiniad dynion a fu unwaith yn gweithio’r gwythiennau.[[cite:g72-mw-bigpittour]]",
    "Gadawodd y maes glo ei lais hefyd. Daeth Idris Davies yn fardd y cymoedd glofaol, a galwodd T. S. Eliot, a ddewisodd ei Selected Poems, ei waith y cofnod barddonol gorau a wyddai amdano o gyfnod arbennig mewn lle arbennig.[[cite:pm-idav-dwb]] Cododd y glowyr danwydd ymerodraeth â’u dwylo, ac â’r ceiniogau a oedd dros ben codasant lyfrgelloedd, corau a gwasanaeth iechyd y mae Prydain gyfan yn ei rannu heddiw. Dyna, lawn cymaint â’r glo, yr hyn a roddodd y cymoedd i’r byd."]),
 
- dict(id="protest", era="medieval", art="torch", mins=13,
+ dict(id="protest", era="industrial", art="torch", mins=13,
   en="A nation of protest", cy="Cenedl o brotestwyr",
   sumEn="A red flag in Merthyr, farmers in petticoats smashing tollgates, an army of Chartists marching on Newport. Nineteenth-century Wales did not go quietly.",
   sumCy="Baner goch ym Merthyr, ffermwyr mewn peisiau’n malu tollbyrth, byddin o Siartwyr yn gorymdeithio ar Gasnewydd. Nid aeth Cymru’r bedwaredd ganrif ar bymtheg yn dawel.",
