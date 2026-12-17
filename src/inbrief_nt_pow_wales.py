@@ -1,0 +1,7 @@
+"""In Brief for the long read Prisoners of War in Wales (17 December 2026, src/lr_pow_wales.py)."""
+
+BRIEF = {
+    "story-prisoners-of-war-in-wales.html": dict(
+        en='Wales held prisoners of war in both world wars. German prisoners came to the old whisky works at Frongoch, near Bala, in the winter of 1914, and Irish internees followed in 1916. From 1942 more than a dozen camps stood in Wales. At Henllan Bridge, Camp 70, Italian prisoners made a hut into a chapel, consecrated in 1944. On 10–11 March 1945 seventy Germans tunnelled out of Hut 9 at Island Farm, Bridgend, and were hunted across Glamorgan. Later Island Farm held four German field marshals, and Rudolf Hess was kept at Maindiff Court, Abergavenny, from 1942 to 1945. Welsh farmers, ministers and families made the prisoners neighbours, and some married Welsh women.',
+        cy='Cadwodd Cymru garcharorion rhyfel yn y ddau ryfel byd. Daeth carcharorion o’r Almaen i’r hen waith wisgi yn Frongoch, ger y Bala, yng ngaeaf 1914, a daeth Gwyddelod ar eu hôl yn 1916. O 1942 roedd mwy na dwsin o wersylloedd yng Nghymru. Ym Mhont Henllan, Gwersyll 70, trodd carcharorion o’r Eidal gwt yn gapel, a gysegrwyd yn 1944. Ar 10–11 Mawrth 1945 twnelodd saith deg o Almaenwyr allan o Gwt 9 yn Island Farm, Pen-y-bont ar Ogwr, a’u hela drwy Forgannwg. Wedyn cadwai Island Farm bedwar maeslywydd o’r Almaen, a chadwyd Rudolf Hess ym Maindiff Court, y Fenni, o 1942 hyd 1945. Trodd ffermwyr, gweinidogion a theuluoedd Cymru y carcharorion yn gymdogion, a phriododd rhai ferched o Gymru.'),
+}
