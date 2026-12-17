@@ -357,7 +357,7 @@ TOWNS = {
     "Am gyfnod ei dociau, a agorwyd yn 1889, oedd porthladd allforio glo mwyaf y byd.", ["a-z.html#az-coal"]),
   T("Penarth", "Penarth", "the bear’s headland, or the hill’s end (pen + arth)", "pen yr arth, neu ben y garth",
     "A Victorian town above the docks. Captain Scott’s expedition ship Terra Nova sailed from Cardiff on 15 June 1910, past Penarth, for the Antarctic.",
-    "Tref Fictoraidd uwchben y dociau. Hwyliodd llong alldaith Capten Scott, y Terra Nova, o Gaerdydd ar 15 Mehefin 1910, heibio i Benarth, am yr Antarctig.", ["person-edgar-evans.html"]),
+    "Tref Fictoraidd uwchben y dociau. Hwyliodd llong alldaith Capten Scott, y Terra Nova, o Gaerdydd ar 15 Mehefin 1910, heibio i Benarth, am yr Antarctig.", ["person-edgar-evans.html", "story-cosmeston-lost-village.html"]),
   T("Flemingston", "Trefflemin", "the Fleming’s town", "tref y Ffleming",
     "The village of Iolo Morganwg, who founded the Gorsedd and saved a great store of Welsh learning.",
     "Pentref Iolo Morganwg, a sefydlodd yr Orsedd ac a achubodd stôr fawr o ddysg Gymraeg.", ["place-trefflemin.html", "person-iolo-morganwg.html"], (51.4250, -3.4170)),

@@ -41,6 +41,7 @@ STORIES = [
     ("kenfig-under-the-sand", "bridgend"),
     ("llanwonno", "rhondda"), ("minera-lead-mountain", "wrexham"),
     ("ffynnon-fair-cefn", "denbighshire"),
+    ("cosmeston-lost-village", "vale"),
     ("dolgarrog-1925", "conwy"),
     ("nantyglo-round-towers", "blaenau-gwent"),
     ("aberfan", "merthyr"), ("merthyr-rising", "merthyr"),
