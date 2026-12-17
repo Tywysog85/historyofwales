@@ -217,7 +217,7 @@ STORY = dict(id="morgan-norman-era", era="medieval", art="book", mins=12, figs={
          ("battle-mynydd-carn.html", "Mynydd Carn", "Mynydd Carn"),
          ("battle-crug-mawr.html", "Crug Mawr", "Crug Mawr")],
   en=TITLE, cy=TITLE_CY,
-  sumEn="In the Norman chapters of The British Kymry (1857) R. W. Morgan told four hundred years from the Marcher castles to Bosworth as the story of a free people: Gruffudd ap Cynan’s escape, Owain Gwynedd’s victories, ‘the lamp in darkness’, the answer from Snowdon, Welsh bowmen at Crécy, Glyndŵr, and a Welsh dynasty on the throne.",
+  sumEn="In the Norman chapters of The British Kymry (1857) R. W. Morgan told four hundred years from the Marcher castles to Bosworth as the story of a free people: Gruffudd ap Cynan’s escape, Owain Gwynedd’s victories, ‘the lamp in darkness’, the answer from Eryri, Welsh bowmen at Crécy, Glyndŵr, and a Welsh dynasty on the throne.",
   sumCy="Ym mhenodau Normanaidd The British Kymry (1857) adroddodd R. W. Morgan bedwar can mlynedd o gestyll y Mers hyd Bosworth fel hanes pobl rydd: dihangfa Gruffudd ap Cynan, buddugoliaethau Owain Gwynedd, ‘y lamp yn y tywyllwch’, yr ateb o Eryri, saethwyr Cymru yn Crécy, Glyndŵr, a theulu o Gymru ar yr orsedd.",
   pEn=P_EN, pCy=P_CY)
 
