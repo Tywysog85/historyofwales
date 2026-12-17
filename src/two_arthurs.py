@@ -133,7 +133,7 @@ P_EN = [
     "Two modern writers have carried the two kings to readers far beyond Wales. Alan Wilson and Baram Blackett set out both Arthurs in Artorius Rex Discovered (1986) and the books that followed. The historian Caleb Howells came by his own road to Andragathius in King Arthur: The Man Who Conquered Europe (2019), and in 2025 he weighed Athrwys son of Meurig and found that he lived in the age of Arthur and ruled the very land of Arthur’s court.",
     "-> person-caleb-howells.html | Caleb Howells, the historian of Arthur and Brutus",
     "For the people behind the idea, the long read on Alan Wilson and Baram Blackett tells how two researchers from Wales and Kent spent a lifetime reading the old manuscripts, and how they came to see two kings where everyone else saw one. Their books, from Artorius Rex Discovered in 1986 onwards, set out the case at length.",
-    "The two Arthurs are the best answer to the oldest question in British history. They let every record say what it says: the Romans about Andragathius, the genealogists about the sons of Macsen, the saints about the king of Gwent, and the chroniclers about Badon and Camlann. Two kings, two centuries, one name, and a nation that never forgot either of them. Other historians may see it differently.",
+    "The two Arthurs are the best answer to the oldest question in British history. They let every record say what it says: the Romans about Andragathius, the genealogists about the sons of Macsen, the saints about the king of Gwent, and the chroniclers about Badon and Camlann. Two kings, two centuries, one name, and a nation that never forgot either of them.",
 ]
 
 P_CY = [
@@ -184,7 +184,7 @@ P_CY = [
     "Mae dau awdur modern wedi cludo’r ddau frenin at ddarllenwyr ymhell y tu hwnt i Gymru. Gosododd Alan Wilson a Baram Blackett y ddau Arthur allan yn Artorius Rex Discovered (1986) a’r llyfrau a’i dilynodd. Daeth yr hanesydd Caleb Howells ar hyd ei ffordd ei hun at Andragathius yn King Arthur: The Man Who Conquered Europe (2019), ac yn 2025 pwysodd Athrwys fab Meurig a chanfod iddo fyw yn oes Arthur a rheoli union wlad llys Arthur.",
     "-> person-caleb-howells.html | Caleb Howells, hanesydd Arthur a Brutus",
     "I gael y bobl y tu ôl i’r syniad, mae’r erthygl ar Alan Wilson a Baram Blackett yn adrodd sut y treuliodd dau ymchwilydd o Gymru a Chaint oes yn darllen yr hen lawysgrifau, a sut y daethant i weld dau frenin lle gwelai pawb arall un. Mae eu llyfrau, o Artorius Rex Discovered yn 1986 ymlaen, yn gosod yr achos allan yn llawn.",
-    "Y ddau Arthur yw’r ateb gorau i’r cwestiwn hynaf yn hanes Prydain. Maent yn gadael i bob cofnod ddweud yr hyn a ddywed: y Rhufeiniaid am Andragathius, yr achyddion am feibion Macsen, y saint am frenin Gwent, a’r croniclwyr am Faddon a Chamlan. Dau frenin, dwy ganrif, un enw, a chenedl na anghofiodd y naill na’r llall ohonynt. Gall haneswyr eraill weld pethau’n wahanol.",
+    "Y ddau Arthur yw’r ateb gorau i’r cwestiwn hynaf yn hanes Prydain. Maent yn gadael i bob cofnod ddweud yr hyn a ddywed: y Rhufeiniaid am Andragathius, yr achyddion am feibion Macsen, y saint am frenin Gwent, a’r croniclwyr am Faddon a Chamlan. Dau frenin, dwy ganrif, un enw, a chenedl na anghofiodd y naill na’r llall ohonynt.",
 ]
 
 assert len(P_EN) == len(P_CY), (len(P_EN), len(P_CY))

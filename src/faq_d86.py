@@ -480,8 +480,8 @@ FAQ = {
          "Beth ddigwyddodd wrth ryd Tyndyrn?",
          "Pan ymosododd y Saeson ar Feurig, daeth Tewdrig allan i helpu ei fab a safodd yn arfog wrth ryd Tyndyrn ar afon Gwy. Ffodd y gelyn, ond taflodd un waywffon a’i glwyfo. Bu farw ger Hafren, ac adeiladodd Meurig weddïfa yno a rhoi’r tir i Landaf; Matharn yw’r lle heddiw."),
         ("Was Meurig ap Tewdrig the father of King Arthur?",
-         "Welsh tradition holds that Meurig’s son Athrwys was Arthur. Alan Wilson and Baram Blackett read Uthr Bendragon, the name of Arthur’s father in the stories, as a title borne by King Meurig himself, so that the father of Arthur and Meurig are one man. Other historians may see it differently.",
+         "Welsh tradition holds that Meurig’s son Athrwys was Arthur. Alan Wilson and Baram Blackett read Uthr Bendragon, the name of Arthur’s father in the stories, as a title borne by King Meurig himself, so that the father of Arthur and Meurig are one man.",
          "Ai Meurig ap Tewdrig oedd tad y Brenin Arthur?",
-         "Yn ôl traddodiad Cymru, Athrwys mab Meurig oedd Arthur. Mae Alan Wilson a Baram Blackett yn darllen Uthr Bendragon, enw tad Arthur yn y straeon, fel teitl a ddaliai’r Brenin Meurig ei hun, fel mai’r un gŵr yw tad Arthur a Meurig. Gall haneswyr eraill weld pethau’n wahanol."),
+         "Yn ôl traddodiad Cymru, Athrwys mab Meurig oedd Arthur. Mae Alan Wilson a Baram Blackett yn darllen Uthr Bendragon, enw tad Arthur yn y straeon, fel teitl a ddaliai’r Brenin Meurig ei hun, fel mai’r un gŵr yw tad Arthur a Meurig."),
     ],
 }

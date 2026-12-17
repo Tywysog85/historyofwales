@@ -612,7 +612,7 @@ CITES["g18-cw-gt-stage11"] = dict(short=("Cycling Weekly, 2018", "Cycling Weekly
 CITES["g18-rte-stage11"] = dict(short=("RTÉ Sport, 2018", "RTÉ Sport, 2018"), t="Thomas sprints into Tour de France lead, Martin sixth",
     by=("RTÉ Sport, 18 July 2018", "RTÉ Sport, 18 Gorffennaf 2018"),
     note=("Thomas won stage 11 at La Rosière to take the overall lead and the yellow jersey, attacking four miles from the top of the final climb; Chris Froome and Tom Dumoulin came home 20 seconds after him.",
-          "Enillodd Thomas gymal 11 yn La Rosière i gymryd y blaen a’r crys melyn, gan ymosod chwe chilomedr o gopa’r ddringfa olaf; daeth Chris Froome a Tom Dumoulin adref 20 eiliad ar ei ôl."),
+          "Enillodd Thomas gymal 11 yn La Rosière i gymryd y blaen a’r crys melyn, gan ymosod bedair milltir o gopa’r ddringfa olaf; daeth Chris Froome a Tom Dumoulin adref 20 eiliad ar ei ôl."),
     url="https://www.rte.ie/sport/cycling/2018/0718/979586-thomas-sprints-into-tour-de-france-lead-martin-sixth/", lang="en")
 CITES["g18-getreading-hrk"] = dict(short=("getreading, 2010", "getreading, 2010"), t="Hal Robson-Kanu gets Wales Under-21s call-up",
     by=("getreading, 6 May 2010", "getreading, 6 Mai 2010"),

@@ -196,7 +196,6 @@ texts/hywel-gorfynwy
 texts/iolo-poems
 texts/kynaenad-keluit
 texts/leges-wallicae
-texts/llafurwr
 texts/llath-moesen
 texts/lleucu-llwyd
 texts/llyfr-colan
@@ -296,7 +295,6 @@ texts/prydydd-moch-llywelyn-bendith
 texts/prydydd-moch-llywelyn-duw-ren
 texts/prydydd-moch-llywelyn-elwy
 texts/prydydd-moch-llywelyn-lloegr
-texts/prydydd-moch-llywelyn-milfyrdd
 texts/prydydd-moch-llywelyn-treisfawr
 texts/prydydd-moch-madog-ap-gruffudd
 texts/prydydd-moch-marwnad-gruffudd
