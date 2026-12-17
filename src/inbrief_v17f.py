@@ -1,0 +1,16 @@
+# -*- coding: utf-8 -*-
+"""In Brief boxes, batch v17f (17 December 2026): the battle of Edgecote and Ryan Davies, grown to ten minutes.
+(Sir Henry Morgan already has his box in inbrief_visited1012.py.)"""
+
+BRIEF = {
+    "battle-edgecote.html": dict(
+        en="At Edgecote, near Banbury, on 26 July 1469, William Herbert of Raglan, earl of Pembroke, led the best men of South Wales for King Edward IV against the rebels of the earl of Warwick. Left almost alone when the earl of Devon marched away, the Welsh came close to victory on Danesmoor until fresh men under Warwick’s banner came over the eastern hill. Herbert and his brother Sir Richard were beheaded at Northampton, and Guto’r Glyn and Lewis Glyn Cothi mourned the day as a national calamity. A year before, Herbert had taken Harlech, and Guto’r Glyn had asked him to make Wales one from the Conwy to the Neath.",
+        cy="Yn Edgecote, ger Banbri, ar 26 Gorffennaf 1469, arweiniodd William Herbert o Raglan, iarll Penfro, oreuon De Cymru dros y Brenin Edward IV yn erbyn gwrthryfelwyr iarll Warwick. Wedi’u gadael bron ar eu pennau eu hunain pan ymadawodd iarll Dyfnaint, daeth y Cymry’n agos at ennill ar Danesmoor nes i wŷr ffres dan faner Warwick ddod dros y bryn dwyreiniol. Dienyddiwyd Herbert a’i frawd Syr Richard yn Northampton, a galarodd Guto’r Glyn a Lewys Glyn Cothi am y dydd fel trychineb genedlaethol. Flwyddyn ynghynt roedd Herbert wedi cipio Harlech, a Guto’r Glyn wedi gofyn iddo uno Cymru o Gonwy i Nedd.",
+        about=dict(jobTitle=None, events=[("Harlech surrenders to William Herbert", "1468-08-14", "Harlech"), ("Battle of Edgecote", "1469-07-26", "Edgecote, near Banbury")],
+                   alternateName=["Battle of Banbury", "Danesmoor"], homeLocation=None)),
+    "person-ryan-davies.html": dict(
+        en="Ryan Davies (1937–1977), born at Glanamman on 22 January 1937 and brought up partly in Llanfyllin, was the first true superstar of Welsh television. A teacher in Croydon who turned full-time entertainer in 1965, he was paired with Ronnie Williams of Cefneithin by BBC Wales in 1967; Ryan a Ronnie filled halls across Wales and ran for three series on BBC One from 1971 to 1973. He played Twm Twm in Fo a Fe, Second Voice in Under Milk Wood, and wrote Nadolig Pwy a Ŵyr and Pan Fo’r Nos yn Hir. He died at Buffalo, New York State, on 22 April 1977, aged forty, and lies at Hen Bethel above Glanamman.",
+        cy="Ryan Davies (1937–1977), a aned yng Nglanaman ar 22 Ionawr 1937 ac a fagwyd yn rhannol yn Llanfyllin, oedd seren fawr gyntaf teledu Cymru. Yn athro yn Croydon a drodd yn ddiddanwr llawn amser yn 1965, fe’i parwyd â Ronnie Williams o Gefneithin gan BBC Cymru yn 1967; llanwodd Ryan a Ronnie neuaddau ledled Cymru a rhedodd am dair cyfres ar BBC One o 1971 hyd 1973. Chwaraeodd Twm Twm yn Fo a Fe, yr Ail Lais yn Under Milk Wood, ac ysgrifennodd Nadolig Pwy a Ŵyr a Pan Fo’r Nos yn Hir. Bu farw yn Buffalo, talaith Efrog Newydd, ar 22 Ebrill 1977, yn ddeugain oed, ac mae’n gorwedd yn Hen Bethel uwchben Glanaman.",
+        about=dict(jobTitle="Entertainer, actor and songwriter", events=[("Ryan a Ronnie begins on BBC Wales", "1967", "Cardiff"), ("Under Milk Wood film", "1972", None), ("How Green Was My Father", "1976-03-01", None)],
+                   alternateName=None, homeLocation=["Glanamman"])),
+}

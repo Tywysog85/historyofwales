@@ -9,6 +9,14 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-18", "Edgecote, 1469: the Page Has Grown", "Edgecote, 1469: Mae’r Dudalen wedi Tyfu",
+     "The page on the battle of Edgecote has grown into a full ten-minute story: William Herbert of Raglan, earl of Pembroke, the men of south Wales who marched with him in 1469, and Guto’r Glyn’s great elegy for him.",
+     "Mae’r dudalen am frwydr Edgecote wedi tyfu’n stori lawn deng munud: William Herbert o Raglan, iarll Penfro, gwŷr de Cymru a orymdeithiodd gydag ef yn 1469, a marwnad fawr Guto’r Glyn iddo.",
+     "battle-edgecote.html"),
+    ("2026-12-18", "Ryan Davies: the Page Has Grown", "Ryan Davies: Mae’r Dudalen wedi Tyfu",
+     "The page on Ryan Davies of Glanaman has grown into a full ten-minute story: Ryan a Ronnie on BBC Wales and BBC One, Fo a Fe, the pantomimes at the Grand in Swansea, his songs, and the nation’s loss in 1977.",
+     "Mae’r dudalen am Ryan Davies o Lanaman wedi tyfu’n stori lawn deng munud: Ryan a Ronnie ar BBC Cymru a BBC One, Fo a Fe, y pantomeimiau yn y Grand yn Abertawe, ei ganeuon, a cholled y genedl yn 1977.",
+     "person-ryan-davies.html"),
     ("2026-12-17", "Fire at Penyberth: the Page Has Grown", "Y Tân ym Mhenyberth: Mae’r Dudalen wedi Tyfu",
      "The page on the Fire at Penyberth has grown into a full ten-minute story: Saunders Lewis, Lewis Valentine and D. J. Williams, the bombing school in Llŷn, the trials at Caernarfon and the Old Bailey, and Wormwood Scrubs.",
      "Mae’r dudalen am y Tân ym Mhenyberth wedi tyfu’n stori lawn deng munud: Saunders Lewis, Lewis Valentine a D. J. Williams, yr ysgol fomio yn Llŷn, y prawf yng Nghaernarfon a’r Old Bailey, a Wormwood Scrubs.",
