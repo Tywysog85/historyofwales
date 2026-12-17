@@ -120,6 +120,37 @@ BRADLEY = (B, "A. G. Bradley", "Owen Glyndwr and the Last Struggle for Welsh Ind
            "Owain’s court, his council and his letters, told from the chronicles and records.",
            "Llys Owain, ei gyngor a’i lythyrau, o’r croniclau a’r cofnodion.")
 
+CITES["hw-edward-rhys-1286"] = src(
+    "Edward I to Edmund of Cornwall, 1286", "Edward I at Edmwnd o Gernyw, 1286",
+    "Letter close of Edward I to Edmund, earl of Cornwall, keeper of England, 17 September 1286 (14 Edward I)",
+    "Edward I; the original sealed letter in Latin, read and translated for this site",
+    "Edward I; y llythyr gwreiddiol dan sêl yn Lladin, wedi ei ddarllen a’i gyfieithu i’r wefan hon",
+    "Sent from France to the regent: Rhys son of Maredudd has complained that Robert de Tibetot, justice of West Wales, "
+    "demands more of him for a custody he holds by the king’s grant than he has had from it; that the justice’s bailiffs "
+    "take his men’s goods for unacknowledged debts; that Rhys and his men are made to make good thefts and robberies done in his "
+    "land by others, though they did their best to take the thieves; that outsiders, trusting in the justice’s favour, "
+    "drive his men from his pastures; and that the justice compels his Welsh men to plead by a law [name unclear on the original], ‘minus juste’. The "
+    "king wills that Rhys and his men be protected from every wrong and orders all the grievances corrected without delay.",
+    "Anfonwyd o Ffrainc at y rhaglaw: cwynodd Rhys fab Maredudd fod Robert de Tibetot, ustus Gorllewin Cymru, yn mynnu "
+    "mwy ganddo am ddalfa a ddaliai drwy rodd y brenin nag a gafodd ohoni; fod beilïaid yr ustus yn cymryd nwyddau ei wŷr "
+    "am ddyledion heb eu cydnabod; fod Rhys a’i wŷr yn gorfod talu am ladradau ac ysbeiliadau a wnaed yn ei dir gan eraill, er "
+    "iddynt wneud eu gorau i ddal y lladron; fod dieithriaid, gan bwyso ar ffafr yr ustus, yn gyrru ei wŷr o’i borfeydd; a "
+    "bod yr ustus yn gorfodi ei wŷr Cymreig i bledio yn ôl cyfraith [enw aneglur ar y gwreiddiol], ‘minus juste’. Mynn y brenin warchod Rhys a’i wŷr rhag "
+    "pob cam a gorchymyn unioni’r holl gwynion yn ddi-oed.",
+    lang=None)
+
+CITES["hw-cvcr-1287"] = src(
+    "Calendar of Welsh Rolls", "Calendr y Rholiau Cymreig",
+    "Calendar of Various Chancery Rolls … Welsh Rolls, 1277–1326 (Public Record Office, 1912), p. 306",
+    "Public Record Office, 1912", "Swyddfa’r Cofnodion Cyhoeddus, 1912",
+    "20 May 1287, Westminster: Ralph de Hengham, John de Cobeham and Roger de Boighull are appointed to hear, with the "
+    "suitors of the county court of Carmarthen, the record and process there between the king and Rhys son of Maredudd, "
+    "for which he had been put in exigent, and to go to the county court on the Thursday after Trinity.",
+    "20 Mai 1287, Westminster: penodi Ralph de Hengham, John de Cobeham a Roger de Boighull i wrando, gyda gwŷr "
+    "llys sir Caerfyrddin, gofnod a phroses yr achos yno rhwng y brenin a Rhys fab Maredudd, y gwysiwyd ef dan fygythiad "
+    "herwriaeth o’i blegid, ac i fynd i’r llys sir ar y dydd Iau wedi’r Drindod.",
+    url="https://archive.org/details/cu31924026113880", lang="en")
+
 LONG["rhys-ap-maredudd"] = dict(
     refs=[MORRIS, GRIFFITHS, MYV, R_R_DAVIES_AGE, JOHN_DAVIES, DWB],
     en=[
@@ -150,7 +181,12 @@ LONG["rhys-ap-maredudd"] = dict(
         'Yet his place in the new Wales was a hard one. In Powys, Morris noted, the sons of Gruffudd ap Gwenwynwyn had accepted the new order: Owain ap Gruffudd was no longer prince of Powys but Owen de la Pole of Welshpool, an English baron who took the king’s wages. Rhys was, in Morris’s words, ‘a descendant of an old line of princes, as well as an invaluable ally of England’, and he had his grievance.[[cite:t2a-morris-position]]',
         'The king’s men in the new shire pressed hard on him.[[cite:d1r-rhys-dwb]] J. E. Morris, who read the records of the war, found that Rhys resented the new shires and hundreds set up around him and the near-royal power of the justiciar of West Wales, Robert de Tibotot, who challenged his right to hold his own courts.[[cite:dn-morris-1287,b3g-morris-dryslwyn]]',
         'He had a quarrel too with John Giffard, who held Is Cennen and its castle of Carreg Cennen.[[cite:b3g-morris-dryslwyn,d1r-rhys-dwb]] Carreg Cennen had been part of the inheritance of the princes of Deheubarth, of the Lord Rhys and Rhys Fychan, before Giffard rebuilt it.[[cite:g03-cadw-carregcennen]]',
-        'Edward was in Gascony. He wrote promising justice, and judges were to hear the case in May 1287.[[cite:b3g-morris-dryslwyn]] Rhys did not wait for them.',
+        '## Rhys Takes His Case to the King',
+        'Rhys took the lawful road first. He laid his complaints before the king, and on 17 September 1286 Edward, who was then in France, sent a letter close to his cousin Edmund, earl of Cornwall, who was ruling England in his place. Its opening words are Rhys’s own case: ‘Resus filius Mereduci nobis exposuit conquerendo’, Rhys son of Maredudd has laid his complaint before us. It then sets out his grievances against Robert de Tibotot, the king’s justice of West Wales, and his bailiffs, one by one.[[cite:hw-edward-rhys-1286]]',
+        '> Resus filius Mereduci nobis exposuit conquerendo | Edward I to Edmund, earl of Cornwall, 17 September 1286',
+        'The justice, the letter says, demanded more from Rhys for a custody he held by the king’s own grant than Rhys had had from it. The justice’s bailiffs seized goods from Rhys’s men for debts they had never acknowledged. When thieves and robbers, among them men over whom Rhys had no jurisdiction, struck in his land, the justice made Rhys and his men make good their thefts, though Rhys and his people had done all they could to catch them. Outsiders, trusting in the justice’s favour, drove Rhys’s men off his pastures. And the justice forced Rhys’s Welsh men to plead at law. Three times the letter sets down the same two words against these doings: ‘minus juste’, unjustly.[[cite:hw-edward-rhys-1286]]',
+        'The king took Rhys’s side. He did not wish Rhys and his men to be troubled by Tibotot or by anyone else, the letter runs, but to be protected and defended by the king and his officers from every wrong and harm. Edmund was to have every one of these grievances, and any others Rhys showed him, put right without delay, so that the king need not be troubled any further with the matter.[[cite:hw-edward-rhys-1286]]',
+        'Eight months later the matter was still not settled. Edward was still in Gascony, and only on 20 May 1287 were judges named to hear the record of the case between the king and Rhys in the county court of Carmarthen, where by then Rhys had been summoned on pain of outlawry.[[cite:b3g-morris-dryslwyn,hw-cvcr-1287]] Rhys did not wait for them.',
         '## The summer of 1287',
         'On 8 June 1287 Rhys rose.[[cite:d1r-rhys-dwb]] He overran Is Cennen and drove Giffard back to Builth, and he took Dinefwr, Carreg Cennen and Llandovery. His men rode to the gates of Carmarthen, burned Swansea and reached Llanbadarn. An English chronicler adds that he took a royal castle and left his wife to hold it.[[cite:dn-morris-1287]]',
         'Of all the writers of the time, the Welsh chronicler who kept the Annales Cambriae told Rhys’s war best. Morris tested its account against the king’s own records, and found that its facts for this war ‘are always found to be correct’: it is the Annales that tell how Rhys, on taking up arms, seized Dinefwr, Carreg Cennen and Llandovery.[[cite:t2a-morris-position]]',
@@ -212,7 +248,12 @@ LONG["rhys-ap-maredudd"] = dict(
         'Eto roedd ei le yn y Gymru newydd yn un anodd. Ym Mhowys, nododd Morris, derbyniasai meibion Gruffudd ap Gwenwynwyn y drefn newydd: nid tywysog Powys oedd Owain ap Gruffudd mwyach ond Owen de la Pole o’r Trallwng, barwn Seisnig a gymerai gyflog y brenin. Roedd Rhys, yng ngeiriau Morris, ‘o hen linach o dywysogion, yn ogystal â chynghreiriad amhrisiadwy i Loegr’, ac roedd ganddo ei gŵyn.[[cite:t2a-morris-position]]',
         'Pwysai gwŷr y brenin yn y sir newydd yn drwm arno.[[cite:d1r-rhys-dwb]] Cafodd J. E. Morris, a ddarllenodd gofnodion y rhyfel, fod Rhys yn digio wrth y siroedd a’r cantrefi newydd a osodwyd o’i gwmpas ac wrth awdurdod bron brenhinol ustus Gorllewin Cymru, Robert de Tibotot, a heriai ei hawl i gynnal ei lysoedd ei hun.[[cite:dn-morris-1287,b3g-morris-dryslwyn]]',
         'Roedd ganddo gweryl hefyd â John Giffard, a ddaliai Is Cennen a’i gastell, Carreg Cennen.[[cite:b3g-morris-dryslwyn,d1r-rhys-dwb]] Bu Carreg Cennen yn rhan o etifeddiaeth tywysogion Deheubarth, yr Arglwydd Rhys a Rhys Fychan, cyn i Giffard ei ailgodi.[[cite:g03-cadw-carregcennen]]',
-        'Roedd Edward yng Ngasgwyn. Ysgrifennodd gan addo cyfiawnder, ac roedd barnwyr i wrando’r achos ym mis Mai 1287.[[cite:b3g-morris-dryslwyn]] Nid arhosodd Rhys amdanynt.',
+        '## Rhys yn Mynd â’i Achos at y Brenin',
+        'Ar hyd ffordd y gyfraith yr aeth Rhys yn gyntaf. Gosododd ei gwynion gerbron y brenin, ac ar 17 Medi 1286 anfonodd Edward, a oedd yn Ffrainc ar y pryd, lythyr caeedig at ei gefnder Edmwnd, iarll Cernyw, a lywodraethai Loegr yn ei le. Achos Rhys ei hun yw ei eiriau cyntaf: ‘Resus filius Mereduci nobis exposuit conquerendo’, gosododd Rhys fab Maredudd ei gŵyn ger ein bron. Yna mae’n rhestru ei gwynion yn erbyn Robert de Tibotot, ustus y brenin yng Ngorllewin Cymru, a’i feilïaid, fesul un.[[cite:hw-edward-rhys-1286]]',
+        '> Resus filius Mereduci nobis exposuit conquerendo | Edward I at Edmwnd, iarll Cernyw, 17 Medi 1286',
+        'Mynnai’r ustus, medd y llythyr, fwy gan Rys am ddalfa a ddaliai drwy rodd y brenin ei hun nag a gawsai Rhys ohoni. Atafaelai beilïaid yr ustus nwyddau gwŷr Rhys am ddyledion na chydnabuont erioed. Pan drawai lladron ac ysbeilwyr yn ei dir, rhai ohonynt yn wŷr nad oedd gan Rys awdurdod drostynt, gorfodai’r ustus Rys a’i wŷr i dalu am eu lladradau, er i Rys a’i bobl wneud eu gorau i’w dal. Gyrrai dieithriaid, gan bwyso ar ffafr yr ustus, wŷr Rhys oddi ar ei borfeydd. A gorfodai’r ustus wŷr Cymreig Rhys i bledio mewn cyfraith. Deirgwaith y gosododd y llythyr yr un ddau air yn erbyn y pethau hyn: ‘minus juste’, yn anghyfiawn.[[cite:hw-edward-rhys-1286]]',
+        'Cymerodd y brenin ochr Rhys. Nid oedd am i Rys a’i wŷr gael eu blino gan Tibotot na neb arall, medd y llythyr, ond eu gwarchod a’u hamddiffyn gan y brenin a’i swyddogion rhag pob cam a niwed. Roedd Edmwnd i beri unioni pob un o’r cwynion hyn, ac unrhyw rai eraill a ddangosai Rhys iddo, yn ddi-oed, fel na fyddai raid blino’r brenin ymhellach â’r mater.[[cite:hw-edward-rhys-1286]]',
+        'Wyth mis yn ddiweddarach nid oedd y mater wedi ei setlo o hyd. Roedd Edward yng Ngasgwyn o hyd, a dim ond ar 20 Mai 1287 yr enwyd barnwyr i wrando cofnod yr achos rhwng y brenin a Rhys yn llys sir Caerfyrddin, lle’r oedd Rhys erbyn hynny wedi ei wysio dan fygythiad herwriaeth.[[cite:b3g-morris-dryslwyn,hw-cvcr-1287]] Nid arhosodd Rhys amdanynt.',
         '## Haf 1287',
         'Ar 8 Mehefin 1287 cododd Rhys.[[cite:d1r-rhys-dwb]] Goresgynnodd Is Cennen a gyrru Giffard yn ôl i Fuellt, a chipiodd Ddinefwr, Carreg Cennen a Llanymddyfri. Marchogodd ei wŷr hyd byrth Caerfyrddin, llosgi Abertawe a chyrraedd Llanbadarn. Ychwanega cronicler o Sais iddo gipio castell brenhinol a gadael ei wraig i’w ddal.[[cite:dn-morris-1287]]',
         'O holl awduron yr oes, y croniclydd Cymreig a gadwai’r Annales Cambriae a adroddodd ryfel Rhys orau. Profodd Morris ei hanes yn erbyn cofnodion y brenin ei hun, a chael bod ei ffeithiau am y rhyfel hwn ‘bob amser yn gywir’: yr Annales sy’n adrodd sut y cipiodd Rhys, wrth godi arfau, Ddinefwr, Carreg Cennen a Llanymddyfri.[[cite:t2a-morris-position]]',
