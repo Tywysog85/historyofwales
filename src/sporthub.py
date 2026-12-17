@@ -17,7 +17,7 @@ GROUPS = [  # (heading EN, heading CY, person ids, newest first)
       "cliff-morgan", "ray-gravell", "shane-williams", "alun-wyn-jones", "sam-warburton"]),
     ("Rugby League", "Rygbi’r Gynghrair", ["billy-boston", "clive-sullivan"]),
     ("Football", "Pêl-droed",
-     ["jess-fishlock", "billy-meredith", "john-charles", "ivor-allchurch", "neville-southall", "ian-rush", "mark-hughes",
+     ["sophie-ingle", "ryan-giggs", "jess-fishlock", "billy-meredith", "john-charles", "ivor-allchurch", "neville-southall", "ian-rush", "mark-hughes",
       "gareth-bale"]),
     ("Boxing", "Bocsio",
      ["lauren-price", "jim-driscoll", "freddie-welsh", "jimmy-wilde", "tommy-farr", "howard-winstone", "johnny-owen",

@@ -55,7 +55,7 @@ for _c in CASTLES:
         if _err.name != "person_long_castle_" + _c:
             raise
 FILES.append(importlib.import_module("person_long_fishlock"))  # Jess Fishlock, full ten-minute page (14 Dec 2026)
-for _sp in ("gerald_davies", "liza_burgess", "billy_boston"):  # top Welsh sportspeople, night 1 (15 Dec 2026; /mnt/project-files/sports/list.md)
+for _sp in ("gerald_davies", "liza_burgess", "billy_boston", "ryan_giggs", "sophie_ingle"):  # top Welsh sportspeople, night 1 (15 Dec 2026; /mnt/project-files/sports/list.md)
     FILES.append(importlib.import_module("person_long_sport_" + _sp))
 FILES.append(importlib.import_module("person_long_fychan"))  # Llywelyn ap Gruffudd Fychan as one story (Ifan, 4 Dec 2026)
 FILES.append(importlib.import_module("saintpages"))  # every Welsh saint with a page (src/saintpages.py)

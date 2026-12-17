@@ -13,3 +13,5 @@ en/places/nevern-castle.html /en/places/newport-castle-pembrokeshire
 en/places/llech-y-drybedd-nevern.html /en/people/tegid
 en/places/cerrig-y-gof-newport.html /en/places/newport-castle-pembrokeshire
 en/long-reads/gesail-gyfarch-stone.html /en/people/william-herbert
+en/places/carn-ingli.html /en/places/newport-castle-pembrokeshire
+en/long-reads/cosmeston-lost-village.html /en/people/william-herbert-earl-of-pembroke

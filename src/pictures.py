@@ -151,6 +151,18 @@ PAGE = {
     "place-pen-y-gaer-llanbedr.html": "c:Chevaux de frise, Pen-y-gaer hill fort - geograph.org.uk - 2829430.jpg",  # hillforts batch 2, 15 Dec 2026
     "place-craig-gwrtheyrn.html": "c:Craig-gwrtheyrn Camp - geograph.org.uk - 723901.jpg",  # hillforts batch 2, 15 Dec 2026
     "place-ffridd-faldwyn.html": "c:Ffridd Faldwyn hillfort - geograph.org.uk - 1115125.jpg",  # hillforts batch 2, 15 Dec 2026
+    "place-garn-goch.html": "c:Defences on Garn Goch - geograph.org.uk - 2958957.jpg",  # hillforts batch 3, 17 Dec 2026
+    "place-carn-ingli.html": "c:Stone walls on Carn Ingli - geograph.org.uk - 4972687.jpg",  # hillforts batch 3, 17 Dec 2026
+    "place-foel-drygarn.html": "c:Triangulation pillar on a Bronze-Age cairn on Foeldrygarn (geograph 5192298).jpg",  # hillforts batch 3, 17 Dec 2026
+    "place-cefn-carnedd.html": "c:On a clear day you can see for miles - geograph.org.uk - 1614409.jpg",  # hillforts batch 3, 17 Dec 2026
+    "place-crug-hywel.html": "c:Crug Hywel - geograph.org.uk - 5862738.jpg",  # hillforts batch 3, 17 Dec 2026
+    "place-pen-y-crug.html": "c:Pen-y-Crug - Ditch and Ramparts - geograph.org.uk - 6617467.jpg",  # hillforts batch 3, 17 Dec 2026
+    "place-coed-y-bwnydd.html": "c:Hillfort banks on Coed y Bwnydd in bluebell season - geograph.org.uk - 1869879.jpg",  # hillforts batch 3, 17 Dec 2026
+    "place-y-bwlwarcau.html": "c:Y Bwlwarcau - geograph.org.uk - 5542706.jpg",  # hillforts batch 3, 17 Dec 2026
+    "place-castell-odo.html": "c:Castell Odo 609772.jpg",  # hillforts batch 3, 17 Dec 2026
+    "place-dinas-dinorwig.html": "c:The eastern ramparts of Dinas Dinorwig - geograph.org.uk - 4754566.jpg",  # hillforts batch 3, 17 Dec 2026
+    "place-moel-y-gaer-llanbedr.html": "c:Moel y Gaer, Llanbedr.jpg",  # hillforts batch 3, 17 Dec 2026
+    "place-gaer-fawr-guilsfield.html": "c:Ramparts at Gaer Fawr hill fort - geograph.org.uk - 568617.jpg",  # hillforts batch 3, 17 Dec 2026
     "place-stilltud-church.html": "g:place-llanilltud",  # St Illtud’s Church itself (Colin Smith, geograph)  # Cathedrals, Abbeys and Churches (src/churches.py)
     "welsh-overseas.html": "c:Gaiman, Chubut ca.1911.jpg",  # the Welsh overseas (src/overseas.py)
     "royal-palaces.html": "g:anci-llys-rhosyr",  # The Royal Palaces of Wales hub (src/palaces.py)
@@ -420,6 +432,7 @@ _BY = "https://creativecommons.org/licenses/by/"
 _BYSA = "https://creativecommons.org/licenses/by-sa/"
 _PD = "https://creativecommons.org/publicdomain/mark/1.0/"
 EXTRA = {
+    "A path through Cosmeston Medieval Village - geograph.org.uk - 3273508.jpg": ("Jaggery", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/", "A path through the rebuilt village at Cosmeston, near Penarth, set in the year 1350", "Llwybr drwy’r pentref a ailgodwyd yn Cosmeston, ger Penarth, wedi’i osod yn y flwyddyn 1350"),
     "Capel Ffynnon Fair (St. Mary's Well Chapel) - geograph.org.uk - 1949437.jpg": ("Joseph Jones", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/", "The ivy-grown gable of the ruined well chapel at Ffynnon Fair, Cefn Meiriadog, among the trees by the river Elwy", "Talcen eiddewog capel adfeiliedig y ffynnon yn Ffynnon Fair, Cefn Meiriadog, ymhlith y coed ar lan afon Elwy"),
     "Llanwonno Church - geograph.org.uk - 6743894.jpg": ("Alan Hughes", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0", "St Gwynno’s church, Llanwonno, on the hill between the Rhondda Fach and the Cynon, where Guto Nyth Brân and Glanffrwd are buried", "Eglwys Sant Gwynno, Llanwynno, ar y bryn rhwng y Rhondda Fach a Chwm Cynon, lle claddwyd Guto Nyth Brân a Glanffrwd"),
     "The Meadow Shaft at Minera Lead Mines Country Park, Wrexham, Cymru (Wales); 2022 25.jpg": ("Llywelyn2000", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0", "The restored Cornish engine house and chimney over Meadow Shaft, Minera Lead Mines", "Y tŷ injan Cernywaidd a’r simnai wedi’u hadfer uwchben Siafft y Meadow, Mwyngloddiau Plwm y Mwynglawdd"),
@@ -664,6 +677,30 @@ EXTRA.update({
         "The entrance and ramparts of Craig Gwrtheyrn above the Teifi", "Mynedfa a rhagfuriau Craig Gwrtheyrn uwchben Teifi"),
     "Ffridd Faldwyn hillfort - geograph.org.uk - 1115125.jpg": ("Derek Harper", "CC BY-SA 2.0", _BYSA + "2.0",
         "The summit of Ffridd Faldwyn hillfort above Montgomery", "Copa bryngaer Ffridd Faldwyn uwchben Trefaldwyn"),
+    "Defences on Garn Goch - geograph.org.uk - 2958957.jpg": ("Philip Halling", "CC BY-SA 2.0", _BYSA + "2.0",
+        "The stone defences of Y Gaer Fawr on Garn Goch", "Amddiffynfeydd cerrig Y Gaer Fawr ar Garn Goch"),
+    "Stone walls on Carn Ingli - geograph.org.uk - 4972687.jpg": ("Gareth James", "CC BY-SA 2.0", _BYSA + "2.0",
+        "Stone walls of the fort on Carn Ingli above Newport", "Muriau cerrig y gaer ar Garn Ingli uwchben Trefdraeth"),
+    "Triangulation pillar on a Bronze-Age cairn on Foeldrygarn (geograph 5192298).jpg": ("Humphrey Bolton", "CC BY-SA 2.0", _BYSA + "2.0",
+        "A Bronze Age cairn on the summit of Foel Drygarn", "Carnedd o’r Oes Efydd ar gopa Foel Drygarn"),
+    "On a clear day you can see for miles - geograph.org.uk - 1614409.jpg": ("Graham Horn", "CC BY-SA 2.0", _BYSA + "2.0",
+        "Cefn Carnedd, the prominent hill above Caersws, seen from the east", "Cefn Carnedd, y bryn amlwg uwchben Caersŵs, o’r dwyrain"),
+    "Crug Hywel - geograph.org.uk - 5862738.jpg": ("Alan Hughes", "CC BY-SA 2.0", _BYSA + "2.0",
+        "The flat top of Crug Hywel above Crickhowell", "Pen gwastad Crug Hywel uwchben Crucywel"),
+    "Pen-y-Crug - Ditch and Ramparts - geograph.org.uk - 6617467.jpg": ("Colin Smith", "CC BY-SA 2.0", _BYSA + "2.0",
+        "The ditches and ramparts of Pen y Crug", "Ffosydd a rhagfuriau Pen y Crug"),
+    "Hillfort banks on Coed y Bwnydd in bluebell season - geograph.org.uk - 1869879.jpg": ("Jeremy Bolwell", "CC BY-SA 2.0", _BYSA + "2.0",
+        "Bluebells on the banks of Coed y Bwnydd hillfort", "Clychau’r gog ar gloddiau caer fryn Coed y Bwnydd"),
+    "Y Bwlwarcau - geograph.org.uk - 5542706.jpg": ("Alan Hughes", "CC BY-SA 2.0", _BYSA + "2.0",
+        "The banks of Y Bwlwarcau on Mynydd Margam", "Cloddiau’r Bwlwarcau ar Fynydd Margam"),
+    "Castell Odo 609772.jpg": ("Eric Jones", "CC BY-SA 2.0", _BYSA + "2.0",
+        "Castell Odo on Mynydd Ystum near Aberdaron", "Castell Odo ar Fynydd Ystum ger Aberdaron"),
+    "The eastern ramparts of Dinas Dinorwig - geograph.org.uk - 4754566.jpg": ("Christine Johnstone", "CC BY-SA 2.0", _BYSA + "2.0",
+        "The eastern ramparts of Dinas Dinorwig", "Rhagfuriau dwyreiniol Dinas Dinorwig"),
+    "Moel y Gaer, Llanbedr.jpg": ("David Quinn", "CC BY-SA 2.0", _BYSA + "2.0",
+        "Moel y Gaer above Llanbedr Dyffryn Clwyd", "Moel y Gaer uwchben Llanbedr Dyffryn Clwyd"),
+    "Ramparts at Gaer Fawr hill fort - geograph.org.uk - 568617.jpg": ("Philip Ingram", "CC BY-SA 2.0", _BYSA + "2.0",
+        "Ramparts of Gaer Fawr hill fort in the oak wood", "Rhagfuriau bryngaer Gaer Fawr yn y coed derw"),
     "Breidden Hill - geograph.org.uk - 676305.jpg": ("John Horner", "CC BY-SA 2.0", _BYSA + "2.0",
         "The summit of Breidden Hill, crowned by the Breiddin hillfort", "Copa Bryn y Breiddin, a bryngaer y Breiddin arno"),
     "Llanymynech Hill - geograph.org.uk - 3296936.jpg": ("Rude Health", "CC BY-SA 2.0", _BYSA + "2.0",
@@ -1478,6 +1515,12 @@ EXTRA["Cardiff Bay Rugby Codebreakers - geograph.org.uk - 8355595.jpg"] = ("Stev
 PAGE["person-gerald-davies.html"] = "c:View to Carmarthen Bay from Llansaint - geograph.org.uk - 7426785.jpg@50% 50%"
 PAGE["person-liza-burgess.html"] = "c:Pontypool Park rugby ground.jpg@50% 50%"
 PAGE["person-billy-boston.html"] = "c:Cardiff Bay Rugby Codebreakers (3).jpg@50% 20%"
+EXTRA["Ryan Giggs vs Everton 2009.jpg"] = ("Gordon Flood", "CC BY 2.0", _BY + "2.0",
+    "Ryan Giggs playing for Manchester United at Old Trafford, November 2009", "Ryan Giggs yn chwarae i Manchester United yn Old Trafford, Tachwedd 2009")
+EXTRA["Sophie Ingle Lewes FC Women 1 Chelsea Women 2 Conti Cup 02 11 2019-222 (49005609968).jpg"] = ("James Boyes", "CC BY 2.0", _BY + "2.0",
+    "Sophie Ingle playing for Chelsea against Lewes, November 2019", "Sophie Ingle yn chwarae i Chelsea yn erbyn Lewes, Tachwedd 2019")
+PAGE["person-ryan-giggs.html"] = "c:Ryan Giggs vs Everton 2009.jpg@50% 20%"
+PAGE["person-sophie-ingle.html"] = "c:Sophie Ingle Lewes FC Women 1 Chelsea Women 2 Conti Cup 02 11 2019-222 (49005609968).jpg@50% 20%"
 PAGE["sport.html"] = "c:Cardiff Bay Rugby Codebreakers - geograph.org.uk - 8355595.jpg@50% 40%"
 PAGE["person-jay-harris.html"] = "g:buil-swansea-guildhall"
 PAGE["person-liam-williams.html"] = "g:place-tonypandy"
