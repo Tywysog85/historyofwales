@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-17", "Twelve More Hillfort Pages", "Deuddeg Tudalen Arall am Fryngaerau",
+     "Twelve more ten-minute reads in English and Cymraeg on the hillforts of Wales: Garn Goch above the Tywi, Carn Ingli and Foel Drygarn on the Preseli hills, and Cefn Carnedd above Caersws; Crug Hywel, Pen y Crug, Coed y Bwnydd and Y Bwlwarcau in the land of the Silures; and Castell Odo in Llŷn, Dinas Dinorwig in Arfon, Moel y Gaer above Llanbedr Dyffryn Clwyd and Gaer Fawr, the fort of the bronze boar, above Guilsfield.",
+     "Deuddeg darlleniad deg munud arall yn Saesneg a Chymraeg am fryngaerau Cymru: Garn Goch uwchben Tywi, Carn Ingli a Foel Drygarn ar y Preselau, a Chefn Carnedd uwchben Caersŵs; Crug Hywel, Pen y Crug, Coed y Bwnydd a’r Bwlwarcau yng ngwlad y Silwriaid; a Chastell Odo yn Llŷn, Dinas Dinorwig yn Arfon, Moel y Gaer uwchben Llanbedr Dyffryn Clwyd a Gaer Fawr, caer y baedd efydd, uwchben Cegidfa.",
+     "place-garn-goch.html"),
     ("2026-12-17", "Cosmeston: the Lost Village by the Lakes", "Cosmeston: y Pentref Coll wrth y Llynnoedd",
      "A new long read on the de Costentins’ manor near Penarth, its farmers of the 1300s, the quarries that made the lakes, and the village found again in 1978 and rebuilt as it stood in 1350.",
      "Erthygl hir newydd am faenor teulu de Costentin ger Penarth, ei ffermwyr yn y bedwaredd ganrif ar ddeg, y chwareli a wnaeth y llynnoedd, a’r pentref a gafwyd eto yn 1978 ac a ailgodwyd fel yr oedd yn 1350.",
@@ -3476,6 +3480,7 @@ GROUPS = {
     "place-llangibby-castle.html": ['places/llangibby-castle', 'places/llys-gwenllian', 'places/nantcribba-castle'],
     "person-saints-of-brycheiniog.html": ['people/idloes', 'people/saints-of-llandeilo-fawr', 'people/saints-of-dyffryn-clwyd', 'people/saints-of-brycheiniog'],
     # every page a line names, so each can be reached (outside recheck, 10 Dec 2026)
+    "2026-12-17|place-garn-goch.html": ['places/garn-goch', 'places/carn-ingli', 'places/foel-drygarn', 'places/cefn-carnedd', 'places/crug-hywel', 'places/pen-y-crug', 'places/coed-y-bwnydd', 'places/y-bwlwarcau', 'places/castell-odo', 'places/dinas-dinorwig', 'places/moel-y-gaer-llanbedr', 'places/gaer-fawr-guilsfield'],
     "2026-12-15|place-garn-fadryn.html": ['places/moel-arthur', 'places/penycloddiau', 'places/moel-hiraddug', 'places/pen-y-corddyn', 'places/garn-fadryn', 'places/braich-y-dinas', 'places/pen-y-gaer-llanbedr', 'places/craig-gwrtheyrn', 'places/ffridd-faldwyn'],
     "2026-12-14|place-breiddin.html": ['places/breiddin', 'places/llanymynech-hill', 'places/moel-y-gaer-rhosesmor', 'places/foel-fenlli', 'places/pen-dinas', 'places/garn-boduan', 'places/dinas-dinlle', 'places/twmbarlwm', 'places/sudbrook'],
     "2026-12-10|text-guto-r-glyn-valle-crucis.html": ['texts/guto-r-glyn-soldiers-raglan', 'texts/guto-r-glyn-oswestry-powys', 'texts/guto-r-glyn-valle-crucis'],
