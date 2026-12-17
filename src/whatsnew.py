@@ -9,6 +9,18 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-17", "What the Roman Writers Said About Wales", "Yr Hyn a Ddywedodd Awduron Rhufain am Gymru",
+     "A new long read: the Roman writers on Wales, writer by writer, from Julius Caesar and Tacitus on Caratacus, the Silures, the Ordovices and Anglesey in AD 60, to Cassius Dio, Ptolemy’s map, and Gildas, the first writer from among the Britons themselves.",
+     "Erthygl newydd: awduron Rhufain am Gymru, fesul awdur, o Iŵl Cesar a Tacitus ar Garadog, y Silwriaid, yr Ordoficiaid a Môn yn 60 OC, i Cassius Dio, map Ptolemi, a Gildas, yr awdur cyntaf o blith y Brythoniaid eu hunain.",
+     "story-roman-writers-on-wales.html"),
+    ("2026-12-17", "Prisoners of War in Wales", "Carcharorion Rhyfel yng Nghymru",
+     "A new long read: the prisoner of war camps of Wales in both world wars, from Frongoch near Bala to the Italian chapel at Henllan Bridge, the escape of seventy Germans from Hut 9 at Island Farm in March 1945, Rudolf Hess at Abergavenny, and the Welsh families who made the prisoners neighbours.",
+     "Erthygl newydd: gwersylloedd carcharorion rhyfel Cymru yn y ddau ryfel byd, o Frongoch ger y Bala i gapel yr Eidalwyr yn Henllan, dihangfa saith deg o Almaenwyr o Gwt 9 yn Island Farm ym Mawrth 1945, Rudolf Hess yn y Fenni, a’r teuluoedd Cymreig a wnaeth y carcharorion yn gymdogion.",
+     "story-prisoners-of-war-in-wales.html"),
+    ("2026-12-17", "Cholera in Wales, 1832–1866", "Y Colera yng Nghymru, 1832–1866",
+     "A new long read: the four cholera epidemics in Wales told town by town, from Denbigh and Merthyr to Swansea, Cardiff and Caernarfon, the chapels full at five in the morning, the doctors who fought it, and the clean water and reservoirs that ended it.",
+     "Erthygl newydd: pedwar haint y colera yng Nghymru fesul tref, o Ddinbych a Merthyr i Abertawe, Caerdydd a Chaernarfon, y capeli’n llawn am bump y bore, y meddygon a’i hymladdodd, a’r dŵr glân a’r cronfeydd a’i gorffennodd.",
+     "story-cholera-in-wales.html"),
     ("2026-12-16", "Llanfairpwllgwyngyll: the Page Has Grown", "Llanfairpwllgwyngyll: Mae’r Dudalen wedi Tyfu",
      "The page on Llanfairpwllgwyngyll has grown into a full story: the village by the Menai Strait, Telford's road, the Marquess of Anglesey's Column, the railway over the strait and the first Women's Institute in Britain, 1915.",
      "Mae’r dudalen am Llanfairpwllgwyngyll wedi tyfu’n stori lawn: y pentref ger Afon Menai, ffordd Telford, Tŵr Marcwis, y rheilffordd dros y Fenai a Sefydliad y Merched cyntaf ym Mhrydain, 1915.",
