@@ -245,7 +245,6 @@ LONG["cantref-aberffraw"] = dict(
         "Nothing stands above ground of the court at Aberffraw; Lewis found no remains of it in 1849, only a memory among the people of old foundations once seen in the field north of the church.[[cite:cf-abf-lewis-aberffraw]] But the cantref around it can still be read on the ground. At Llangadwaladr the stone of King Cadfan is set in the wall of the church that bears his grandson’s name, under the late medieval glass.[[cite:cf-abf-cadw-church]] At Aberffraw the round-headed doorway in St Beuno’s church recalls the building work of Gruffudd ap Cynan.[[cite:cf-abf-lloyd-v2,cf-abf-lewis-aberffraw]] The place-names Trefeilyr and Trewalchmai keep the memory of the poets who sang at the court.[[cite:cf-abf-dwb-meilyr]]",
         "On the coast, Barclodiad y Gawres keeps its carved stones above Porth Trecastell, and inland Din Dryfol and Tŷ Newydd are cared for by Cadw and open to visit.[[cite:cf-abf-cadw-tombs]] Across the cantref’s eastern edge the embanked flats of Malltraeth Marsh run down to the Cefni and the sands, with the mountains of Eryri beyond, as they were seen from Aberffraw by the kings who ruled from it.[[cite:cf-abf-lewis-anglesey,cf-abf-lloyd-ch8]]",
         "-> place-aberffraw.html | Aberffraw, the Royal Court",
-        "-> llys-rhosyr.html | Llys Rhosyr",
         "-> cantrefi.html | The Cantrefi of Wales",
     ],
     cy=[
@@ -314,7 +313,6 @@ LONG["cantref-aberffraw"] = dict(
         "Nid oes dim o lys Aberffraw yn sefyll uwchben y ddaear; ni chafodd Lewis olion ohono yn 1849, dim ond cof ymysg y bobl am hen sylfeini a welwyd unwaith yn y cae i’r gogledd o’r eglwys.[[cite:cf-abf-lewis-aberffraw]] Ond gellir darllen y cantref o’i gwmpas ar y tir o hyd. Yn Llangadwaladr mae carreg y Brenin Cadfan yn wal yr eglwys sy’n dwyn enw ei ŵyr, dan y gwydr canoloesol hwyr.[[cite:cf-abf-cadw-church]] Yn Aberffraw mae’r drws bwaog crwn yn eglwys Beuno yn cofio gwaith adeiladu Gruffudd ap Cynan.[[cite:cf-abf-lloyd-v2,cf-abf-lewis-aberffraw]] Mae’r enwau lleoedd Trefeilyr a Threwalchmai yn cadw cof y beirdd a ganai yn y llys.[[cite:cf-abf-dwb-meilyr]]",
         "Ar yr arfordir, mae Barclodiad y Gawres yn cadw ei meini cerfiedig uwchben Porth Trecastell, ac ymhellach i’r tir mae Din Dryfol a Thŷ Newydd yng ngofal Cadw ac ar agor i ymwelwyr.[[cite:cf-abf-cadw-tombs]] Ar draws ymyl ddwyreiniol y cantref mae gwastadeddau Cors Malltraeth y tu ôl i’w morglawdd yn rhedeg i lawr at afon Cefni a’r traeth, a mynyddoedd Eryri y tu hwnt, fel y’u gwelwyd o Aberffraw gan y brenhinoedd a deyrnasai oddi yno.[[cite:cf-abf-lewis-anglesey,cf-abf-lloyd-ch8]]",
         "-> place-aberffraw.html | Aberffraw, y Llys Brenhinol",
-        "-> llys-rhosyr.html | Llys Rhosyr",
         "-> cantrefi.html | Cantrefi Cymru",
     ],
 )

@@ -345,13 +345,10 @@ PAGE = {
     "then-and-now.html": "t:conwy",
     "404.html": "g:land-borth-forest",
     "laws.html": "g:trea-laws-hywel",
-    "llys-rhosyr.html": "g:anci-llys-rhosyr",
     "courts.html": "g:anci-llys-rhosyr",  # every court in 3D on one page
     "court-sycharth.html": "g:place-sycharth",  # the courts in 3D (src/courts.py); Ifan's own Sycharth model since 25 Nov 2026
     "court-aber.html": "g:person-siwan",
-    "court-dolwyddelan.html": "g:cast-dolwyddelan",
     "court-dinefwr.html": "g:place-dinefwr",
-    "court-aberffraw.html": "g:place-aberffraw",
     "court-glyndyfrdwy.html": "g:person-owain-glyndwr",  # Ifan's own Glyndyfrdwy model (27 Nov 2026)
     "place-glyndyfrdwy.html": "c:Owain Glyndwr's Mount from the A5 road - geograph.org.uk - 1862225.jpg",
     "place-llys-nefyn.html": "c:Old watch tower, Nefyn - geograph.org.uk - 5555932.jpg",  # Llys Nefyn (6 Dec 2026)

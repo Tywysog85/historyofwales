@@ -43,7 +43,6 @@ import cites as CITE  # noqa: E402  (sources beside the claims: [[cite:...]] mar
 import hub_reads as HR  # noqa: E402  (ten-minute stories below Language and Learning and On This Day, src/hub_reads.py)
 import linkfix as LF  # noqa: E402  (mends broken links to other websites: src/linkfix.py)
 import booklinks as BL  # noqa: E402  (a checked web page for books in the reading lists, src/booklinks.py)
-import llys as LLYS  # noqa: E402  (Llys Rhosyr in 3D: llys-rhosyr.html, src/llys.py, tools/llys3d.src.js -> src/static/llys3d.js)
 import recon3d as R3D  # noqa: E402  (Ifan's own 3D reconstructions, src/recon3d.py)
 import courts as COURTS  # noqa: E402  (more courts in 3D: court-<id>.html, src/courts.py, tools/court-<id>.src.js)
 import ride as RIDE  # noqa: E402  (Ride with Glyndŵr, 1400: ride-glyndwr.html, src/ride.py, src/static/ride.js)
@@ -4183,9 +4182,8 @@ GAMES = [
 ]
 
 # The courts in 3D are real places, not games, so they sit under Map, not Play (Ifan, 19 Nov 2026): courts.html lists them
-TOURS = [
- ("llys-rhosyr.html", "llys", "Llys Rhosyr in 3D", "Llys Rhosyr mewn 3D", "Walk through a royal court of the princes of Gwynedd: the great hall, the hearth, the prince’s seat.", "Cerddwch drwy un o lysoedd brenhinol tywysogion Gwynedd: y neuadd fawr, yr aelwyd, sedd y tywysog.", "Explore in 3D", "Crwydro mewn 3D", "medieval"),
-] + COURTS.games()
+# The older walk-through tours (Llys Rhosyr, Dolwyddelan, Aberffraw) came off on 17 Dec 2026: Ifan is making his own 3D of them.
+TOURS = COURTS.games()
 
 GAMES = AD.newest("game", GAMES, key=lambda g: g[0], ties="keep")  # a new game goes at the top
 
@@ -4268,9 +4266,9 @@ def courts_page():
             + (section(f'<div class="play-grid">{R3D.cards(bi, e, "court")}</div>', "Courts in 3D", "Llysoedd mewn 3D") if R3D.ready("court") else "")  # Ifan's Sycharth (25 Nov 2026), just under the castles
             + (section(f'<div class="play-grid">{R3D.cards(bi, e, "abbey")}</div>', "Abbeys in 3D", "Abatai mewn 3D") if R3D.ready("abbey") else "")
             + (section(f'<div class="play-grid">{R3D.cards(bi, e, "ancient")}</div>', "Ancient Sites in 3D", "Safleoedd Hynafol mewn 3D") if R3D.ready("ancient") else "")
-            + section(f'<div class="play-grid">{tour_cards}</div>', "Walk-Through Tours", "Teithiau Cerdded", top=not R3D.ready())
+            + (section(f'<div class="play-grid">{tour_cards}</div>', "Walk-Through Tours", "Teithiau Cerdded", top=not R3D.ready()) if tour_cards else "")
             + section(f'<div class="pager"><a class="btn" href="castles.html">{bi("Castles of Wales", "Cestyll Cymru")} →</a><a class="btn" href="kings.html">{bi("Kings and princes", "Brenhinoedd a thywysogion")} →</a><a class="btn solid" href="map.html">{bi("The map of Wales", "Map Cymru")} →</a></div>'))
-    return page("courts.html", "Wales in 3D · History of Wales", "Wales in 3D: the castles of Harlech, Caerphilly, Conwy, Dinefwr and Dolbadarn, Owain Glyndŵr’s Sycharth and Glyndyfrdwy, Strata Florida Abbey and the Pentre Ifan tomb, and walk-through tours of Dolwyddelan and the princes’ courts of Llys Rhosyr, Aberffraw and Garth Celyn.",
+    return page("courts.html", "Wales in 3D · History of Wales", "Wales in 3D: the castles of Harlech, Caerphilly, Conwy, Dinefwr and Dolbadarn, Owain Glyndŵr’s Sycharth and Glyndyfrdwy, Llywelyn’s court at Garth Celyn, Strata Florida Abbey and the Pentre Ifan tomb.",
                 main, era="medieval", og_type="website", active="map.html")
 
 
@@ -7690,19 +7688,6 @@ style += COURTS.CSS
 style += R3D.CSS
 
 
-def _court_stills_check():
-    """Ifan's rule (19 Nov 2026): whenever a 3D tour changes, its stop pictures are retaken from the 3D. tools/court_stills.js
-    records each 3D bundle's fingerprint in tools/court_stills.json when it retakes the pictures; stop if one no longer matches."""
-    import json as _j
-    stamp = _j.load(open(os.path.join(ROOT, "tools", "court_stills.json"), encoding="utf-8"))
-    stale = [cid for cid in [c["id"] for c in COURTS.LIVE] + ["llys"]
-             if stamp.get(cid) != _static_fp("llys3d.js" if cid == "llys" else f"court-{cid}.js")]
-    if stale:
-        raise SystemExit("STOP: the 3D of " + ", ".join(stale) + " changed but its stop pictures were not retaken. Serve _site and run "
-                         "node tools/court_stills.js http://localhost:8765 " + " ".join(stale) + " (SKILLS.md, \"3D tour pictures\").")
-
-LLYS.setup(globals())
-style += LLYS.CSS
 import visitplan as VP  # noqa: E402  (plan a day out: visit.html and the ready-made days, visit-<area>.html; src/visitplan.py, src/static/visitplan.js)
 import ref_sites as _VP_ST, ref_towns as _VP_RT  # noqa: E402
 VP.setup(dict(globals(), ST=_VP_ST, RT=_VP_RT))
@@ -7853,7 +7838,6 @@ def main():
                               + SUP.shop_main(PX.card_img), era="medieval", og_type="website")
     PCR.setup()   # picture credits: every picture's maker and licence (src/piccredits.py)
     pages.update(PCR.pages(globals()))   # the picture credits page and one page per letter (site review, 4 Dec 2026)
-    pages["llys-rhosyr.html"] = LLYS.page()  # Llys Rhosyr in 3D (src/llys.py)
     pages.update(COURTS.pages())  # more courts in 3D (src/courts.py)
     pages["ride-glyndwr.html"] = RIDE.page()  # Ride with Glyndŵr, 1400 (src/ride.py)
     pages.update(VP.pages())  # plan a day out, and the ready-made days out (src/visitplan.py)
@@ -8107,7 +8091,6 @@ def main():
     SCHK.cache_urls(out)   # a changed script always gets a new ?v= (src/site_checks.py, second 30 Nov 2026 review)
     count_files(out)   # Cloudflare's 20,000-file limit: warn early, stop before an upload would fail
     print(f"Built {len(pages)} pages -> {out}")
-    _court_stills_check()  # after the build, so _site is there to retake the pictures from
 
 
 if __name__ == "__main__":

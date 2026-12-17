@@ -227,9 +227,7 @@ STORY_EN = [
     "walls of Tre’r Ceiri and Caer y Twr stand on their summits, the walls of Caerwent rise up to five metres around the "
     "village, and the foundations of Llys Rhosyr lie open beside the dunes of Niwbwrch.[[cite:lp-trerceiri-coflein,pl-cadw-caerwent,g25-bbc-llysrhosyr]] "
     "I have also built several of the courts in 3D on this site, so that you can walk through them as they stood.",
-    "-> llys-rhosyr.html | Walk through Llys Rhosyr in 3D",
     "-> court-aber.html | Walk through Garth Celyn in 3D",
-    "-> court-aberffraw.html | Walk through Aberffraw in 3D",
     "From the stone houses of Tre’r Ceiri to the timber hall of Sycharth, the courts of Wales span more than two thousand "
     "years. Each was the heart of a kingdom, where the poets sang, the law was given and the guests were fed, and each "
     "card above tells one of their stories in full.",
@@ -381,9 +379,7 @@ STORY_CY = [
     "Mae muriau carreg Tre’r Ceiri a Chaer y Twr yn sefyll ar eu copaon, mae muriau Caer-went yn codi hyd at bum metr o "
     "gwmpas y pentref, ac mae sylfeini Llys Rhosyr yn agored wrth ymyl twyni Niwbwrch.[[cite:lp-trerceiri-coflein,pl-cadw-caerwent,g25-bbc-llysrhosyr]] "
     "Rwyf hefyd wedi codi nifer o’r llysoedd mewn 3D ar y wefan hon, fel y gallwch gerdded drwyddynt fel y safent.",
-    "-> llys-rhosyr.html | Cerddwch drwy Lys Rhosyr mewn 3D",
     "-> court-aber.html | Cerddwch drwy Arth Celyn mewn 3D",
-    "-> court-aberffraw.html | Cerddwch drwy Aberffraw mewn 3D",
     "O dai carreg Tre’r Ceiri hyd neuadd bren Sycharth, mae llysoedd Cymru’n rhychwantu dros ddwy fil o flynyddoedd. Bu pob "
     "un yn galon teyrnas, lle canai’r beirdd, lle rhoddid y gyfraith a lle bwydid y gwesteion, ac mae pob cerdyn uchod yn "
     "adrodd un o’u hanesion yn llawn.",
