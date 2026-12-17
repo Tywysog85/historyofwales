@@ -522,6 +522,14 @@ EXTRA = {
     "Brecon Castle (geograph 4250259).jpg": ("Philip Pankhurst", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
            "Brecon Castle, raised by Bernard de Neufmarché after Bleddyn ap Maenarch, the last king of Brycheiniog, fell in 1093",
            "Castell Aberhonddu, a godwyd gan Bernard de Neufmarché wedi i Bleddyn ap Maenarch, brenin olaf Brycheiniog, syrthio yn 1093"),
+    # Archaeologia Cambrensis page of 17 Dec 2026: Clegyr Boia (src/lr_clegyr_boia.py)
+    "Clegyr Boia - geograph.org.uk - 4787143.jpg": ("Alan Hughes", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "The rocky top of Clegyr Boia, with the grassy hollow inside the old stone rampart and the hills of the St Davids peninsula beyond",
+           "Copa creigiog Clegyr Boia, gyda’r pant glaswelltog y tu mewn i’r hen ragfur cerrig a bryniau penrhyn Tyddewi y tu hwnt"),
+    # Archaeologia Cambrensis page of 17 Dec 2026: the Gesail Gyfarch stone (src/lr_gesail_gyfarch.py)
+    "View across to Gesail Gyfarch - geograph.org.uk - 1815305.jpg": ("Eric Jones", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "Gesail Gyfarch among its trees below the wooded hill, across the sheep pastures of Eifionydd",
+           "Gesail Gyfarch ymysg ei choed dan y bryn coediog, o’r tu draw i borfeydd defaid Eifionydd"),
     # Archaeologia Cambrensis pages of 15 Dec 2026 (src/lr_penrhys.py, lr_saints_bells.py, lr_lords_of_afan.py)
     "Ffynnon Fair, Penrhys 2014-09-04 - 1.jpg": ("August Schwerdfeger", "CC BY 4.0", "https://creativecommons.org/licenses/by/4.0",
            "Ffynnon Fair, the holy well of Penrhys, with its little stone wellhouse above Llwynypia",

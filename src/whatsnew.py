@@ -9,6 +9,14 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-17", "Clegyr Boia: The Rock of Boia Above St Davids", "Clegyr Boia: Craig Boia uwchben Tyddewi",
+     "The rocky fort west of St Davids: Boia, the Irish ruler of the Life of Dewi who saw the smoke of Dewi’s first fire and gave him Glyn Rhosyn for ever, and the houses of the New Stone Age found within and beneath its rampart in 1943.",
+     "Y gaer greigiog i’r gorllewin o Dyddewi: Boia, llywodraethwr Gwyddelig Buchedd Dewi a welodd fwg tân cyntaf Dewi ac a roddodd Lyn Rhosyn iddo am byth, a thai Oes Newydd y Cerrig a gafwyd o fewn ac o dan ei rhagfur yn 1943.",
+     "story-clegyr-boia.html"),
+    ("2026-12-17", "The Gesail Gyfarch Stone", "Carreg Gesail Gyfarch",
+     "A cowhouse lintel at Gesail Gyfarch near Penmorfa, saved from the masons in 1881, carries the 6th-century grave words of Cynog son of Cynllib; beside it stands the house burned in Glyndŵr’s war and the first home of the Wynns of Gwydir.",
+     "Mae capan drws beudy yng Ngesail Gyfarch ger Penmorfa, a achubwyd rhag y seiri yn 1881, yn cario geiriau bedd Cynog fab Cynllib o’r 6ed ganrif; wrth ei hymyl saif y tŷ a losgwyd yn rhyfel Glyndŵr, cartref cyntaf Wyniaid Gwedir.",
+     "story-gesail-gyfarch-stone.html"),
     ("2026-12-17", "Eight more early saints of Gower, the Vale, Pembrokeshire and Dyffryn Clwyd", "Wyth sant cynnar arall yng Ngŵyr, y Fro, Sir Benfro a Dyffryn Clwyd",
      "Eight more early saints are now told on their area pages: Rhidian of Llanrhidian, Segin, Cadell and Gwerydd on the Gower page; Elldeyrn of Llanilltern near Cardiff; Tridian of north Pembrokeshire; Hychan of Llanychan in Dyffryn Clwyd; and Hawystl, Brychan’s daughter, on the Llandeilo Fawr page.",
      "Mae wyth sant cynnar arall bellach ar dudalennau eu hardaloedd: Rhidian Llanrhidian, Segin, Cadell a Gwerydd ar dudalen Gŵyr; Elldeyrn Llanilltern ger Caerdydd; Tridian gogledd Sir Benfro; Hychan Llanychan yn Nyffryn Clwyd; a Hawystl, merch Brychan, ar dudalen Llandeilo Fawr.",

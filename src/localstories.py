@@ -32,7 +32,7 @@ STORIES = [
     ("timber-houses-powys", "powys"), ("wool-and-the-looms", "powys"),
     ("silver-and-lead", "ceredigion"), ("soar-y-mynydd", "ceredigion"), ("hafod-uchtryd", "ceredigion"),
     ("black-ox-bank", "carmarthenshire"), ("rebecca-riots", "carmarthenshire"),
-    ("crymych-fort", "pembrokeshire"), ("chariot-burial", "pembrokeshire"), ("star-map-of-west-wales", "pembrokeshire"), ("vaulted-halls-pembrokeshire", "pembrokeshire"),
+    ("crymych-fort", "pembrokeshire"), ("clegyr-boia", "pembrokeshire"), ("chariot-burial", "pembrokeshire"), ("star-map-of-west-wales", "pembrokeshire"), ("vaulted-halls-pembrokeshire", "pembrokeshire"),
     ("ann-francis", "neath-port-talbot"), ("lords-of-afan", "neath-port-talbot"),
     ("newport-ship", "newport"), ("langstone-hoard", "newport"),
     ("caerau-hillfort", "cardiff"),
@@ -44,7 +44,7 @@ STORIES = [
     ("dolgarrog-1925", "conwy"),
     ("nantyglo-round-towers", "blaenau-gwent"),
     ("aberfan", "merthyr"), ("merthyr-rising", "merthyr"),
-    ("tryweryn", "gwynedd"), ("nant-gwrtheyrn-village", "gwynedd"), ("penrhyn-dispute", "gwynedd"), ("snowdonia-house", "gwynedd"),
+    ("tryweryn", "gwynedd"), ("gesail-gyfarch-stone", "gwynedd"), ("nant-gwrtheyrn-village", "gwynedd"), ("penrhyn-dispute", "gwynedd"), ("snowdonia-house", "gwynedd"),
     ("copper-kingdom", "anglesey"),
 ]
 
