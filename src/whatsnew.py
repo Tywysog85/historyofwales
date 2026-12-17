@@ -9,6 +9,14 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-17", "New Page: Ryan Giggs", "Tudalen Newydd: Ryan Giggs",
+     "The boy from Ely in Cardiff who won 34 trophies with Manchester United, captained Wales and as manager took Wales to Euro 2020.",
+     "Y bachgen o Drelái yng Nghaerdydd a enillodd 34 o dlysau gyda Manchester United, a fu’n gapten ar Gymru ac a aeth â Chymru i Ewro 2020 fel rheolwr.",
+     "person-ryan-giggs.html"),
+    ("2026-12-17", "New Page: Sophie Ingle", "Tudalen Newydd: Sophie Ingle",
+     "Sophie Ingle, the girl from Barry who captained Wales for nine years, won five league titles with Chelsea and reached 150 caps for her country.",
+     "Sophie Ingle, y ferch o’r Barri a fu’n gapten Cymru am naw mlynedd, a enillodd bum teitl cynghrair gyda Chelsea ac a gyrhaeddodd 150 o gapiau dros ei gwlad.",
+     "person-sophie-ingle.html"),
     ("2026-12-17", "Aberdulais: the Page Has Grown", "Aberdulais: Mae’r Dudalen wedi Tyfu",
      "The page on Aberdulais has grown into a full story with new photos: the Mines Royal copper works of 1584, Turner’s sketch, the canals, the tinplate works and the great waterwheel.",
      "Mae’r dudalen am Aberdulais wedi tyfu’n stori lawn gyda lluniau newydd: gwaith copr y Mines Royal yn 1584, braslun Turner, y camlesi, y gwaith tunplat a’r olwyn ddŵr fawr.",
