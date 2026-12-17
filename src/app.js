@@ -337,7 +337,22 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
   function drawStillLand(stacked) {
     var im = STILL_IMG.land, r = STILL_IMG.ref, s, w, h;
     if (stacked) { s = W / r.w; w = im.width / r.d * s; h = im.height / r.d * s; cx.drawImage(im, 0, M.tick + r.b * s - h, w, h); }
-    else { s = Math.max(W / r.w, H / r.h); w = im.width / r.d * s; h = im.height / r.d * s; cx.drawImage(im, W - w, H + r.b * s - h, w, h); }
+    else {
+      /* wide screens: size and place it the way the 3D land is drawn (HCL3.frame in draw()), by the hero's height with the castle
+         at min(0.885 W, W - 0.3 H). It used to cover the whole width, so on screens wider than 1440 x 650 the still castle and
+         mountains were drawn too big and the land "jumped backwards" when the 3D took over (Ifan, 17 Dec 2026). Where the
+         picture then falls short of the left edge, its left side melts into the valley mist (stillFade). */
+      s = H / r.h; w = im.width / r.d * s; h = im.height / r.d * s;
+      var x0 = Math.min(W * 0.885 + 0.3 * H, W) - w;
+      cx.drawImage(x0 > 0 ? stillFade(im) : im, x0, H + r.b * s - h, w, h);
+    }
+  }
+  function stillFade(im) {
+    if (STILL_IMG.fade && STILL_IMG.fadeOf === im) return STILL_IMG.fade;
+    var c = document.createElement("canvas"); c.width = im.width; c.height = im.height; var g = c.getContext("2d"); g.drawImage(im, 0, 0);
+    var lg = g.createLinearGradient(0, 0, im.width * 0.18, 0); lg.addColorStop(0, "rgba(0,0,0,0)"); lg.addColorStop(1, "#000");
+    g.globalCompositeOperation = "destination-in"; g.fillStyle = lg; g.fillRect(0, 0, im.width, im.height);
+    STILL_IMG.fade = c; STILL_IMG.fadeOf = im; return c;
   }
   var LANDT = 0, DT0 = -1, WING_UP = /[?&]wing=([\d.]+)/.test(location.search) ? +RegExp.$1 : 0.62; /* how far the wingtips rise above the chest, as a share of the wingspan */
   function drawDragon(t, sumX, sumY, narrow, stacked) {
@@ -495,41 +510,50 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
   size();
 
   /* ---------- Word strip: the six Menu headings drift by themselves and can be dragged, swiped or wheeled either way.
-     It moves with a GPU transform on the track, not by scrolling, so it glides at any speed with no stutter (Ifan, 23 Nov 2026:
-     "this is stuttering, fix it"; scrolling snaps to whole pixels and repaints the picture-painted words every frame).
+     It moves with a GPU transform on the track, not by scrolling (Ifan, 23 Nov 2026: "this is stuttering, fix it").
+     The drift is a Web Animation, not a requestAnimationFrame loop (Ifan, 17 Dec 2026: "when the page first loads, the timeline
+     stutters"): the browser runs it on the compositor, so it keeps gliding while the page's own scripts and the 3D scene load,
+     which used to freeze the loop for 100-150 ms at a time. Dragging, the wheel and Tab only move its clock (currentTime).
      On phones the words stand still, two a row (v6.css), and nothing moves. */
   (function () {
     var m = document.getElementById("marquee"); if (!m) return;
-    var nav = m.parentNode, tr = m.firstElementChild, off = 0, hold = false, idle = 0, down = null, moved = false, last = 0, H = 0;
+    var nav = m.parentNode, tr = m.firstElementChild, off = 0, hold = false, idle = 0, down = null, moved = false, H = 0, an = null, paused = false, SP = 0.04, idleT = 0; /* SP: pixels a millisecond */
     function half() { var k = tr.children[tr.children.length / 2]; return k && k.offsetParent ? k.offsetLeft - tr.children[0].offsetLeft : 0; }
     function still() { return tr.scrollWidth <= m.clientWidth + 2 || half() <= 0; }
-    function put() { if (H > 0) off = ((off % H) + H) % H; tr.style.transform = "translate3d(" + (-off).toFixed(2) + "px,0,0)"; }
-    function rest(ms) { idle = performance.now() + (ms || 2500); }
-    function measure() { H = half(); if (still()) { H = 0; tr.style.transform = ""; } else put(); }
+    function cur() { if (an && H) off = (an.currentTime || 0) * SP; return off; }
+    function put() { if (H > 0) off = ((off % H) + H) % H; if (an) an.currentTime = off / SP; else tr.style.transform = "translate3d(" + (-off).toFixed(2) + "px,0,0)"; }
+    function sync() { if (!an) return; var go = !hold && !down && !paused && performance.now() >= idle; if (go && an.playState !== "running") an.play(); else if (!go && an.playState === "running") an.pause(); }
+    function rest(ms) { idle = performance.now() + (ms || 2500); clearTimeout(idleT); idleT = setTimeout(sync, (ms || 2500) + 20); sync(); }
+    function measure() {
+      cur(); var h = half(); if (h === H && (an || reduce || !h)) return;
+      if (an) { an.cancel(); an = null; } H = h;
+      if (still()) { H = 0; tr.style.transform = ""; return; }
+      if (!reduce && tr.animate) { tr.style.transform = ""; an = tr.animate([{ transform: "translate3d(0,0,0)" }, { transform: "translate3d(" + (-H) + "px,0,0)" }], { duration: H / SP, iterations: Infinity }); }
+      put(); sync();
+    }
     window.addEventListener("resize", measure, { passive: true }); measure();
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(measure);
-    nav.addEventListener("pointerenter", function (e) { if (e.pointerType === "mouse") hold = true; });
+    nav.addEventListener("pointerenter", function (e) { if (e.pointerType === "mouse") { hold = true; sync(); } });
     nav.addEventListener("pointerleave", function () { hold = false; rest(600); });
     /* only the Tab key brings a word into view: a mouse or finger press also focuses the word, and moving the strip then made
        the click land on a different word (Ifan, 28 Nov 2026: "it jumps to another word when i click") */
-    nav.addEventListener("focusin", function (e) { hold = true; if (!H || down || !(e.target.matches && e.target.matches(":focus-visible"))) return; var a = e.target.closest && e.target.closest("a"); if (a) { off = a.offsetLeft - 40; put(); } });
+    nav.addEventListener("focusin", function (e) { hold = true; sync(); if (!H || down || !(e.target.matches && e.target.matches(":focus-visible"))) return; var a = e.target.closest && e.target.closest("a"); if (a) { off = a.offsetLeft - 40; put(); } });
     nav.addEventListener("focusout", function () { hold = false; rest(); });
-    m.addEventListener("wheel", function (e) { if (!H || Math.abs(e.deltaX) <= Math.abs(e.deltaY)) return; e.preventDefault(); off += e.deltaX; put(); rest(); }, { passive: false });
+    m.addEventListener("wheel", function (e) { if (!H || Math.abs(e.deltaX) <= Math.abs(e.deltaY)) return; e.preventDefault(); off = cur() + e.deltaX; put(); rest(); }, { passive: false });
     /* drag with a mouse or a finger; a finger moving up or down still scrolls the page (touch-action: pan-y in v6.css) */
-    nav.addEventListener("pointerdown", function (e) { if (!H || (e.pointerType === "mouse" && e.button)) return; down = { x: e.clientX, o: off }; moved = false; rest(4000); });
+    nav.addEventListener("pointerdown", function (e) { if (!H || (e.pointerType === "mouse" && e.button)) return; down = { x: e.clientX, o: cur() }; moved = false; rest(4000); });
     window.addEventListener("pointermove", function (e) {
       if (!down) return; var dx = e.clientX - down.x;
       if (!moved && Math.abs(dx) > 5) { moved = true; nav.classList.add("drag"); }
       if (moved) { off = down.o - dx; put(); rest(4000); }
     });
-    function drop() { if (!down) return; down = null; if (moved) { setTimeout(function () { nav.classList.remove("drag"); moved = false; }, 0); rest(); } }  // moved clears after the click it cancels
+    function drop() { if (!down) return; down = null; if (moved) { setTimeout(function () { nav.classList.remove("drag"); moved = false; }, 0); } rest(moved ? 2500 : 4000); }  // moved clears after the click it cancels
     window.addEventListener("pointerup", drop); window.addEventListener("pointercancel", drop);
     nav.addEventListener("click", function (e) { if (moved) { e.preventDefault(); moved = false; } }, true);
     nav.addEventListener("dragstart", function (e) { e.preventDefault(); });
     if (reduce) return;
     /* A pause button that stays paused until pressed again, remembered on this device (evening site check, 4 Dec 2026,
        item 2; Ifan chose a small button on the band only). Hidden where the band stands still (phones). */
-    var paused = false;
     try { paused = localStorage.getItem("hc-mq-paused") === "1"; } catch (e) {}
     var pb = document.createElement("button");
     pb.type = "button"; pb.className = "mq-pause";
@@ -537,13 +561,8 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
       pb.innerHTML = '<span aria-hidden="true">' + (paused ? "▶" : "❚❚") + "</span> " + (paused ? T("Play words", "Chwarae’r geiriau") : T("Pause words", "Oedi’r geiriau"));
       pb.title = paused ? T("Start the moving words again", "Ailddechrau’r geiriau sy’n symud") : T("Stop the moving words", "Atal y geiriau sy’n symud");
     }
-    pb.addEventListener("click", function () { paused = !paused; try { localStorage.setItem("hc-mq-paused", paused ? "1" : "0"); } catch (e) {} showPause(); });
-    showPause(); nav.appendChild(pb);
-    requestAnimationFrame(function step(t) {
-      var dt = Math.min(50, t - (last || t)); last = t;
-      if (H && !hold && !down && !paused && t > idle) { off += dt * 0.04; put(); }
-      requestAnimationFrame(step);
-    });
+    pb.addEventListener("click", function () { paused = !paused; try { localStorage.setItem("hc-mq-paused", paused ? "1" : "0"); } catch (e) {} showPause(); sync(); });
+    showPause(); nav.appendChild(pb); sync();
   })();
 
   /* ---------- Count-up ticker ---------- */
