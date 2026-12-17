@@ -1470,6 +1470,12 @@ EXTRA["Cardiff Bay Rugby Codebreakers - geograph.org.uk - 8355595.jpg"] = ("Stev
 PAGE["person-gerald-davies.html"] = "c:View to Carmarthen Bay from Llansaint - geograph.org.uk - 7426785.jpg@50% 50%"
 PAGE["person-liza-burgess.html"] = "c:Pontypool Park rugby ground.jpg@50% 50%"
 PAGE["person-billy-boston.html"] = "c:Cardiff Bay Rugby Codebreakers (3).jpg@50% 20%"
+EXTRA["Ryan Giggs vs Everton 2009.jpg"] = ("Gordon Flood", "CC BY 2.0", _BY + "2.0",
+    "Ryan Giggs playing for Manchester United at Old Trafford, November 2009", "Ryan Giggs yn chwarae i Manchester United yn Old Trafford, Tachwedd 2009")
+EXTRA["Sophie Ingle Lewes FC Women 1 Chelsea Women 2 Conti Cup 02 11 2019-222 (49005609968).jpg"] = ("James Boyes", "CC BY 2.0", _BY + "2.0",
+    "Sophie Ingle playing for Chelsea against Lewes, November 2019", "Sophie Ingle yn chwarae i Chelsea yn erbyn Lewes, Tachwedd 2019")
+PAGE["person-ryan-giggs.html"] = "c:Ryan Giggs vs Everton 2009.jpg@50% 20%"
+PAGE["person-sophie-ingle.html"] = "c:Sophie Ingle Lewes FC Women 1 Chelsea Women 2 Conti Cup 02 11 2019-222 (49005609968).jpg@50% 20%"
 PAGE["sport.html"] = "c:Cardiff Bay Rugby Codebreakers - geograph.org.uk - 8355595.jpg@50% 40%"
 PAGE["person-jay-harris.html"] = "g:buil-swansea-guildhall"
 PAGE["person-liam-williams.html"] = "g:place-tonypandy"
