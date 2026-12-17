@@ -480,7 +480,10 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
       } else if (gl3 && !lowMem && !(navigator.connection && navigator.connection.saveData)) {
         window.HCD3_WANT = window.HCL3_WANT = 1;
         var narrowP = Math.min(innerWidth, screen.width) < 1100; STILL_IMG.ref = narrowP ? STILL_REF.p : STILL_REF.w;
-        var lp = new Image(); lp.onload = function () { STILL_IMG.land = lp; cl.style.transition = "none"; }; lp.src = "hero-land-" + (narrowP ? "p" : "w") + "-" + (SKY.sun > 0.5 ? "day" : "night") + ".webp?v=5"; /* the preview: same file and number as the still pictures below */
+        /* no preview picture in the middle layout (640 to 1100 wide, tablets and phones in desktop mode): there the 3D is placed by
+           where the words end, so no single picture lines up with it, and the swap jumped. The 3D fades in over the sky instead. */
+        var midP = innerWidth >= 640 && innerWidth < 1100;
+        var lp = midP ? null : new Image(); if (lp) { lp.onload = function () { STILL_IMG.land = lp; cl.style.transition = "none"; }; lp.src = "hero-land-" + (narrowP ? "p" : "w") + "-" + (SKY.sun > 0.5 ? "day" : "night") + ".webp?v=5"; } /* the preview: same file and number as the still pictures below */
         var c3 = document.createElement("canvas"); c3.id = "sky3d"; c3.setAttribute("aria-hidden", "true"); cv.after(c3);
         var cl = document.createElement("canvas"); cl.id = "land3d"; cl.setAttribute("aria-hidden", "true"); cv.after(cl);
         /* the 3D scene starts downloading once the page itself has loaded, so the words, fonts and pictures come first on a slow phone */
