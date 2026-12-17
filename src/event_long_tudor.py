@@ -155,8 +155,8 @@ CITES.update({
         "Caerwys"),
     "tu-acts-wiki": _wiki(
         "Laws in Wales Acts 1535 and 1542",
-        "The Act of 1535 had royal assent on 14 April 1535: Wales was to be “incorporated, united and annexed to and with this his Realm of England”, and the Act set out to “utterly to extirp all and singular the sinister Usages and Customs” that differed from English law; the marcher lordships were ended and five new counties made, Monmouth, Brecknock, Radnor, Montgomery and Denbigh, giving thirteen; Wales sent members to Parliament; “All courts in Wales were to be conducted in the English language, not Welsh”; the Council of Wales and the Marches was put on a legal footing and the Court of Great Sessions set up; the Welsh gentry “saw the acts as bringing legal equality with English citizens”; the Act was repealed in 1993.",
-        "Cafodd Deddf 1535 gydsyniad brenhinol ar 14 Ebrill 1535: roedd Cymru i’w hymgorffori, ei huno a’i chysylltu â theyrnas Lloegr, a cheisiai’r Ddeddf ddileu’n llwyr bob arfer ac arferiad a wahaniaethai oddi wrth gyfraith Lloegr; daeth arglwyddiaethau’r Mers i ben a gwnaed pum sir newydd, Mynwy, Brycheiniog, Maesyfed, Trefaldwyn a Dinbych, gan roi tair ar ddeg; anfonai Cymru aelodau i’r Senedd; roedd pob llys yng Nghymru i’w gynnal yn Saesneg, nid yn Gymraeg; rhoddwyd Cyngor Cymru a’r Gororau ar sail gyfreithiol a sefydlwyd Llys y Sesiwn Fawr; gwelai uchelwyr Cymru’r deddfau’n dod â chydraddoldeb cyfreithiol â dinasyddion Lloegr; diddymwyd y Ddeddf yn 1993.",
+        "The Act of 1535 had royal assent on 14 April 1536: Wales was to be “incorporated, united and annexed to and with this his Realm of England”, and the Act set out to “utterly to extirp all and singular the sinister Usages and Customs” that differed from English law; the marcher lordships were ended and five new counties made, Monmouth, Brecknock, Radnor, Montgomery and Denbigh, giving thirteen; Wales sent members to Parliament; “All courts in Wales were to be conducted in the English language, not Welsh”; the Council of Wales and the Marches was put on a legal footing and the Court of Great Sessions set up; the Welsh gentry “saw the acts as bringing legal equality with English citizens”; the Act was repealed in 1993.",  # acts-date-ok: royal assent date, the Act keeps its 1535 name (Ifan, 16 Dec 2026)
+        "Cafodd Deddf 1535 gydsyniad brenhinol ar 14 Ebrill 1536: roedd Cymru i’w hymgorffori, ei huno a’i chysylltu â theyrnas Lloegr, a cheisiai’r Ddeddf ddileu’n llwyr bob arfer ac arferiad a wahaniaethai oddi wrth gyfraith Lloegr; daeth arglwyddiaethau’r Mers i ben a gwnaed pum sir newydd, Mynwy, Brycheiniog, Maesyfed, Trefaldwyn a Dinbych, gan roi tair ar ddeg; anfonai Cymru aelodau i’r Senedd; roedd pob llys yng Nghymru i’w gynnal yn Saesneg, nid yn Gymraeg; rhoddwyd Cyngor Cymru a’r Gororau ar sail gyfreithiol a sefydlwyd Llys y Sesiwn Fawr; gwelai uchelwyr Cymru’r deddfau’n dod â chydraddoldeb cyfreithiol â dinasyddion Lloegr; diddymwyd y Ddeddf yn 1993.",  # acts-date-ok: royal assent date, the Act keeps its 1535 name (Ifan, 16 Dec 2026)
         "Laws_in_Wales_Acts_1535_and_1542"),
     "tu-sessions-wiki": _wiki(
         "Court of Great Sessions in Wales",
@@ -526,7 +526,7 @@ LONG["The Laws in Wales Acts"] = dict(
     },
     en=[
         "In 1535 Parliament passed an Act under Henry VIII which declared Wales “incorporated, annexed, united” to the crown of England. A second Act followed in 1542. Together they are the Laws in Wales Acts.[[cite:g26-act1535-text,g26-leg-1535,g26-emw-greatsessions]]",
-        "|| First Act | Royal assent 14 April 1535",
+        "|| First Act | Royal assent 14 April 1536",  # acts-date-ok: royal assent date, the Act keeps its 1535 name (Ifan, 16 Dec 2026)
         "|| Second Act | 1542",
         "|| Repealed | 1993",
         "## One law for Wales",
@@ -539,7 +539,7 @@ LONG["The Laws in Wales Acts"] = dict(
     ],
     cy=[
         "Yn 1535 pasiodd y Senedd Ddeddf dan Harri VIII a ddatganai fod Cymru wedi’i hymgorffori, ei chysylltu a’i huno â choron Lloegr. Dilynodd ail Ddeddf yn 1542. Gyda’i gilydd dyma’r Deddfau Cyfreithiau yng Nghymru, neu’r Deddfau Uno.[[cite:g26-act1535-text,g26-leg-1535,g26-emw-greatsessions]]",
-        "|| Deddf gyntaf | Cydsyniad brenhinol 14 Ebrill 1535",
+        "|| Deddf gyntaf | Cydsyniad brenhinol 14 Ebrill 1536",  # acts-date-ok: royal assent date, the Act keeps its 1535 name (Ifan, 16 Dec 2026)
         "|| Ail Ddeddf | 1542",
         "|| Diddymwyd | 1993",
         "## Un gyfraith i Gymru",
