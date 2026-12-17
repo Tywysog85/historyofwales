@@ -92,7 +92,7 @@ CITES = dict([
          _HAN + "commons/1887/may/23/wales-anti-tithe-league"),
     _src("han87b", "Hansard, 7 July 1887", "Hansard, 7 Gorffennaf 1887",
          "Wales: the tithe agitation, inquiry into the Mochdre riot (HC Deb 7 July 1887 vol 317 cc71–2); the riot at Llangwm (cc80–1)", *_HBY,
-         "Henry Matthews named Mr Bridge, an experienced police magistrate, to inquire into the origin, extent and character of the disturbances at Mochdre and other places in North Wales; T. E. Ellis asked for a lay commissioner; a secretary conversant with the Welsh language was promised; the Llangwm men were summoned to Ruthin, 15 miles from the place of the offences.",
+         "Henry Matthews named Mr Bridge, an experienced police magistrate, to inquire into the origin, extent and character of the disturbances at Mochdre and other places in north Wales; T. E. Ellis asked for a lay commissioner; a secretary conversant with the Welsh language was promised; the Llangwm men were summoned to Ruthin, 15 miles from the place of the offences.",
          "Penododd Henry Matthews Mr Bridge, ynad heddlu profiadol, i holi am helyntion Mochdre a mannau eraill; gofynnodd T. E. Ellis am gomisiynydd lleyg; addawyd ysgrifennydd a fedrai’r Gymraeg; gwysiwyd dynion Llangwm i Ruthun, 15 milltir o fan y troseddau.",
          _HAN + "commons/1887/jul/07/wales-the-tithe-agitation-inquiry-into"),
     _src("han87c", "Hansard, 19 July 1887", "Hansard, 19 Gorffennaf 1887",

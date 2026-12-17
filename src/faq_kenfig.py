@@ -19,7 +19,7 @@ FAQ = {
          "Pa draddodiad a adroddir am Bwll Cynffig?",
          "Mae traddodiad yn Llawysgrifau Iolo fod yr hen dref dan y pwll. Lladdodd gŵr tlawd stiward yr arglwydd am ei arian i ennill merch arglwydd Clare; rhagfynegodd llais ddial yn y nawfed ach, a phan ddaeth roedd y dref wedi mynd, a dim ond llyn a thri chorn simnai’n mygu uwchben y dŵr."),
         ("Who owns Kenfig today?",
-         "When the Corporation was dissolved on 9 September 1886, its property passed to twelve trustees, who kept the burgesses’ rights of pasture and of cutting fern. The Kenfig Corporation Trust still owns the Kenfig National Nature Reserve, about 1,300 acres of dunes and wetland, home to the rare fen orchid, with Kenfig Pool, the largest natural lake in South Wales.",
+         "When the Corporation was dissolved on 9 September 1886, its property passed to twelve trustees, who kept the burgesses’ rights of pasture and of cutting fern. The Kenfig Corporation Trust still owns the Kenfig National Nature Reserve, about 1,300 acres of dunes and wetland, home to the rare fen orchid, with Kenfig Pool, the largest natural lake in south Wales.",
          "Pwy biau Cynffig heddiw?",
          "Pan ddiddymwyd y Gorfforaeth ar 9 Medi 1886, aeth ei heiddo i ddeuddeg ymddiriedolwr, a gadwodd hawliau’r bwrdeisiaid i bori ac i dorri rhedyn. Ymddiriedolaeth Corfforaeth Cynffig biau Gwarchodfa Natur Genedlaethol Cynffig o hyd, tua 1,300 o erwau o dwyni a gwlyptir, cartref tegeirian prin y fignen, gyda Phwll Cynffig, y llyn naturiol mwyaf yn Ne Cymru."),
     ],

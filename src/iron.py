@@ -255,7 +255,7 @@ CITES = dict([
          "Cyn tariff McKinley âi tri chwarter allforion tunplat De Cymru i’r Unol Daleithiau; ym misoedd cyntaf 1891 gwnaeth gwneuthurwyr De Cymru eu gorau glas i gael platiau i’r Unol Daleithiau cyn y doll.",
          url="https://archive.spectator.co.uk/article/18th-july-1903/13/the-tinplate-industry"),
     _src("it-pcw-emigration", "People’s Collection Wales", "Casgliad y Werin Cymru", "Working abroad: Welsh emigration", "People’s Collection Wales", "Casgliad y Werin Cymru",
-         "Wales held a near-monopoly of tinplate: in the early 1890s South Wales made over 80 per cent of the world’s tinplate, before the American tariff brought crisis and emigration.",
+         "Wales held a near-monopoly of tinplate: in the early 1890s south Wales made over 80 per cent of the world’s tinplate, before the American tariff brought crisis and emigration.",
          "Roedd gan Gymru fonopoli bron ar dunplat: ar ddechrau’r 1890au gwnâi De Cymru dros 80 y cant o dunplat y byd, cyn i’r tariff Americanaidd ddod ag argyfwng ac ymfudo.",
          url="https://www.peoplescollection.wales/content/working-abroad-welsh-emigration"),
     _src("it-mw-emigration", "Amgueddfa Cymru", "Amgueddfa Cymru", "Working Abroad: Welsh Emigration (Tinplate)", *_MW,

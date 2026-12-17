@@ -461,19 +461,26 @@
     if (!b || !current) return;
     var ids = current.route.map(function (j) { return S[j].id; });
     if (b.dataset.swap || b.dataset.drop) {
-      var id = b.dataset.swap || b.dataset.drop;
+      var id = b.dataset.swap || b.dataset.drop, undo = { p: st.p ? st.p.slice() : null, x: st.x.slice(), nf: st.nf };
       st.p = ids.filter(function (x) { return x !== id && (current.start.first == null || x !== S[current.start.first].id); });
       if (st.x.indexOf(id) < 0) st.x.push(id);
       st.nf = b.dataset.drop ? 1 : 0;
       var at = ids.indexOf(id), was = S.filter(function (x) { return x.id === id; })[0], gone = was ? T(was.en, was.cy) : "";
       go(false);
+      /* "Show me another" with nothing else in reach keeps the stop it had (audit, 17 Dec 2026, H01): it used to empty the day */
+      var kept = false;
+      if (b.dataset.swap && current && !current.route.some(function (j) { return ids.indexOf(S[j].id) < 0; })) {
+        st.p = undo.p; st.x = undo.x; st.nf = undo.nf; kept = true;
+        go(false);
+      }
       /* keyboard focus stays on the plan (audit, 11 Dec 2026, item 4): the new stop after "Show me another", the next stop after
          "Remove", and a short spoken note of the change; it used to fall back to the page body */
       var now = current ? current.route.map(function (j) { return S[j].id; }) : [], to = null;
       if (b.dataset.swap) to = now.filter(function (x) { return ids.indexOf(x) < 0; })[0] || null;
       if (!to && now.length) to = now[Math.min(at, now.length - 1)];
       var li = to ? outEl.querySelector('.vp-stop[data-id="' + to + '"]') : null, h3 = li ? li.querySelector("h3") : null;
-      var said = h3 ? h3.textContent : "", still = now.indexOf(id) >= 0, none = T("No alternative stop is available.", "Nid oes arhosfan arall ar gael.");
+      var said = h3 ? h3.textContent : "", still = now.indexOf(id) >= 0,
+          none = kept ? T("No alternative stop is available. I’ve kept your original stop.", "Nid oes arhosfan arall ar gael. Rwyf wedi cadw eich arhosfan wreiddiol.") : T("No alternative stop is available.", "Nid oes arhosfan arall ar gael.");
       /* say only what really happened (evening audit, 14 Dec 2026): never "X replaced by X" */
       if (to === id) said = "";
       announce(still ? none
