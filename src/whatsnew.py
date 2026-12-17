@@ -17,6 +17,10 @@ NEWS = [
      "Sophie Ingle, the girl from Barry who captained Wales for nine years, won five league titles with Chelsea and reached 150 caps for her country.",
      "Sophie Ingle, y ferch o’r Barri a fu’n gapten Cymru am naw mlynedd, a enillodd bum teitl cynghrair gyda Chelsea ac a gyrhaeddodd 150 o gapiau dros ei gwlad.",
      "person-sophie-ingle.html"),
+    ("2026-12-17", "Eight more early saints of Gower, the Vale, Pembrokeshire and Dyffryn Clwyd", "Wyth sant cynnar arall yng Ngŵyr, y Fro, Sir Benfro a Dyffryn Clwyd",
+     "Eight more early saints are now told on their area pages: Rhidian of Llanrhidian, Segin, Cadell and Gwerydd on the Gower page; Elldeyrn of Llanilltern near Cardiff; Tridian of north Pembrokeshire; Hychan of Llanychan in Dyffryn Clwyd; and Hawystl, Brychan’s daughter, on the Llandeilo Fawr page.",
+     "Mae wyth sant cynnar arall bellach ar dudalennau eu hardaloedd: Rhidian Llanrhidian, Segin, Cadell a Gwerydd ar dudalen Gŵyr; Elldeyrn Llanilltern ger Caerdydd; Tridian gogledd Sir Benfro; Hychan Llanychan yn Nyffryn Clwyd; a Hawystl, merch Brychan, ar dudalen Llandeilo Fawr.",
+     "person-saints-of-gower-and-glamorgan.html"),
     ("2026-12-16", "Llanfairpwllgwyngyll: the Page Has Grown", "Llanfairpwllgwyngyll: Mae’r Dudalen wedi Tyfu",
      "The page on Llanfairpwllgwyngyll has grown into a full story: the village by the Menai Strait, Telford's road, the Marquess of Anglesey's Column, the railway over the strait and the first Women's Institute in Britain, 1915.",
      "Mae’r dudalen am Llanfairpwllgwyngyll wedi tyfu’n stori lawn: y pentref ger Afon Menai, ffordd Telford, Tŵr Marcwis, y rheilffordd dros y Fenai a Sefydliad y Merched cyntaf ym Mhrydain, 1915.",
@@ -591,6 +595,10 @@ NEWS = [
      "The first pages of the new Monuments of Wales: Gwal y Filiast, Arthur’s Table above the Taf at Llanglydwen, Twlc y Filiast at Llangynog, King’s Quoit on the cliff at Manorbier, and the two Coetan Arthur tombs on St Davids Head and at Cefnamwlch in Llŷn.",
      "Tudalennau cyntaf Henebion Cymru: Gwâl y Filiast, Bwrdd Arthur uwchben afon Taf yn Llanglydwen, Twlc y Filiast yn Llangynog, Coetan y Brenin ar y clogwyn ym Maenorbŷr, a dau feddrod Coetan Arthur ar Benmaen Dewi ac yng Nghefnamwlch yn Llŷn.",
      "place-gwal-y-filiast-llanglydwen.html"),
+    ("2026-12-17", "Three Cantrefi Between Wye and Severn", "Tri Chantref Rhwng Gwy a Hafren",
+     "Three more full pages for the Cantrefi of Wales, in English and Cymraeg: Elfael, with Painscastle and Colwyn, Dewi’s bell Bangu at Glascwm and Gwenwynwyn’s stand of 1198; Maelienydd, the Ithon valley of Saint Cynllo, with Abbey Cwmhir where Llywelyn ap Gruffudd lies and Cefnllys taken in 1262; and Gwerthrynion and Ceri, from Gwrtheyrn’s line round Rhayader to Llywelyn the Great’s victory in the woods of Ceri in 1228.",
+     "Tair tudalen lawn arall i Gantrefi Cymru, yn Saesneg a Chymraeg: Elfael, gyda Chastell Paen a Cholwyn, cloch Dewi, Bangu, yng Nglascwm a safiad Gwenwynwyn yn 1198; Maelienydd, dyffryn Ieithon a Chynllo Sant, gydag Abaty Cwm Hir lle gorwedd Llywelyn ap Gruffudd a chipio Cefn-llys yn 1262; a Gwerthrynion a Cheri, o linach Gwrtheyrn o amgylch Rhaeadr hyd fuddugoliaeth Llywelyn Fawr yng nghoedwigoedd Ceri yn 1228.",
+     "place-cantref-maelienydd.html"),
     ("2026-12-15", "Seven More Cantrefi: the Perfeddwlad, Powys and Buellt", "Saith Cantref Arall: y Berfeddwlad, Powys a Buellt",
      "Seven more full pages for the Cantrefi of Wales, in English and Cymraeg: Rhufoniog, the land of Rhufon son of Cunedda on the moors of Hiraethog; Dyffryn Clwyd and Ruthin, the red fort where Owain Glyndŵr struck his first blow in 1400; Penllyn round Llyn Tegid, home of Tegid Foel and Ceridwen; Mechain and Meifod, the mother church where the kings of Powys lie; Cydewain and Llywelyn ap Gruffudd’s challenge at Dolforwyn; Arwystli, the land of the head waters of the Severn; and Buellt, the Irfon valley round Builth Wells and the betrayal at Aberedw in 1282.",
      "Saith tudalen lawn arall i Gantrefi Cymru, yn Saesneg a Chymraeg: Rhufoniog, gwlad Rhufon fab Cunedda ar rostir Hiraethog; Dyffryn Clwyd a Rhuthun, y gaer goch lle trawodd Owain Glyndŵr ei ergyd gyntaf yn 1400; Penllyn o gwmpas Llyn Tegid, cartref Tegid Foel a Cheridwen; Mechain a Meifod, y fam-eglwys lle gorwedd brenhinoedd Powys; Cedewain a her Llywelyn ap Gruffudd yn Nolforwyn; Arwystli, gwlad blaenddyfroedd Hafren; a Buellt, dyffryn Irfon o amgylch Llanfair-ym-Muallt a’r brad yn Aberedw yn 1282.",
@@ -3381,6 +3389,7 @@ NEWS.sort(key=lambda n: n[0], reverse=True)
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "2026-12-17|person-saints-of-gower-and-glamorgan.html": ['people/saints-of-gower-and-glamorgan', 'people/saints-of-cardiff-and-gwent', 'people/saints-of-north-pembrokeshire', 'people/saints-of-dyffryn-clwyd', 'people/saints-of-llandeilo-fawr'],
     '2026-12-16|person-nansi-richards.html': ['people/cledwyn-hughes', 'people/nansi-richards', 'people/wynford-vaughan-thomas', 'people/owain-ap-cadwgan', 'places/plas-newydd-anglesey', 'places/aberconwy-house'],
     "place-roch-castle.html": ['places/roch-castle', 'places/st-clears-castle', 'places/rhayader-castle'],
     "story-welsh-manors-hay-pencelli.html": ['long-reads/welsh-manors-hay-pencelli', 'long-reads/breconshire-commons-enclosure', 'long-reads/gilwern-llanelly-hill'],
@@ -3390,6 +3399,7 @@ GROUPS = {
     "place-nevern-castle.html": ['places/nevern-castle', 'places/painscastle-castle', 'places/pencoed-castle'],
     "2026-12-15|person-saints-of-anglesey.html": ['people/saints-of-anglesey', 'people/saints-of-ceredigion', 'people/saints-of-gower-and-glamorgan'],
     '2026-12-14|person-thomas-parry.html': ['people/thomas-jones-ch', 'people/thomas-parry', 'people/r-t-jenkins', 'people/percy-thomas', 'places/canovium-roman-fort', 'places/nidum-roman-fort', 'places/caersws-roman-fort'],
+    "2026-12-17|place-cantref-maelienydd.html": ['places/cantref-elfael', 'places/cantref-maelienydd', 'places/cantref-gwerthrynion-ceri'],
     "2026-12-15|place-cantref-penllyn.html": ['places/cantref-rhufoniog', 'places/cantref-dyffryn-clwyd', 'places/cantref-penllyn', 'places/cantref-mechain', 'places/cantref-cydewain', 'places/cantref-arwystli', 'places/cantref-buellt'],
     "2026-12-14|place-cantref-llyn.html": ['places/cantref-aberffraw', 'places/cantref-cemais-mon', 'places/cantref-rhosyr', 'places/cantref-llyn', 'places/cantref-arllechwedd', 'places/cantref-dunoding'],
     "2026-12-14|cantrefi.html": ['places/cantref-arfon', 'places/cantref-mawr', 'places/cantref-tegeingl'],

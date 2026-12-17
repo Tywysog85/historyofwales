@@ -1,0 +1,30 @@
+"""Questions People Ask for Gwerthrynion and Ceri (the Cantrefi of Wales section, 17 Dec 2026), from the page's own text."""
+
+FAQ = {
+    "place-cantref-gwerthrynion-ceri.html": [
+        ("Where were Gwerthrynion and Ceri?",
+         "Both were commotes of Rhwng Gwy a Hafren, the land between the Wye and the Severn. Gwerthrynion lay between the Wye and the Ithon, round Rhayader and St Harmon; Ceri lay on the hills round Kerry, south-east of Newtown, with the parish of Mochdre. In every old list Ceri is set with Gwerthrynion or Maelienydd, never with Cydewain or Arwystli.",
+         "Ble roedd Gwerthrynion a Cheri?",
+         "Cymydau yn Rhwng Gwy a Hafren oedd y ddau. Gorweddai Gwerthrynion rhwng Gwy ac Ieithon, o amgylch Rhaeadr a Llanarmon; gorweddai Ceri ar y bryniau o amgylch pentref Ceri, i’r de-ddwyrain o’r Drenewydd, gyda phlwyf Mochdre. Ym mhob hen restr gosodir Ceri gyda Gwerthrynion neu Faelienydd, byth gyda Chedewain nac Arwystli."),
+        ("Where does the name Gwerthrynion come from?",
+         "Its older form is Gwrtheyrnion. The Historia Brittonum says the province was named after Gwrtheyrn, and it gives the line of kings who ruled there, from his son Pascent to Ffernfael son of Tewdwr; J. E. Lloyd showed that about AD 800 Ffernfael ruled Buellt and Gwerthrynion together.",
+         "O ble daw’r enw Gwerthrynion?",
+         "Gwrtheyrnion yw ei ffurf hŷn. Dywed yr Historia Brittonum i’r dalaith gael ei henwi ar ôl Gwrtheyrn, ac mae’n rhoi llinach y brenhinoedd a’i rheolai, o’i fab Pasgen hyd Ffernfael fab Tewdwr; dangosodd J. E. Lloyd fod Ffernfael yn rheoli Buellt a Gwerthrynion ynghyd tua 800 OC."),
+        ("What happened at Kerry church in 1176?",
+         "Adam, bishop of St Asaph, tried to claim St Michael’s, the church of the commote of Kerry. Gerald of Wales, Archdeacon of Brecknock, got there first, had the bells rung and said mass, and met the bishop at the churchyard gate. Each excommunicated the other, and the bishop rode away. The church stayed in the diocese of St Davids until 1849.",
+         "Beth a ddigwyddodd yn eglwys Ceri yn 1176?",
+         "Ceisiodd Adda, esgob Llanelwy, hawlio eglwys Mihangel, eglwys cwmwd Ceri. Cyrhaeddodd Gerallt Gymro, Archddiacon Brycheiniog, yn gyntaf, canu’r clychau a gweinyddu’r offeren, a chwrdd â’r esgob wrth borth y fynwent. Esgymunodd y naill y llall, a marchogodd yr esgob ymaith. Arhosodd yr eglwys yn esgobaeth Tyddewi hyd 1849."),
+        ("What was the Kerry campaign of 1228?",
+         "Henry III and his justiciar Hubert de Burgh marched into Kerry and began a castle to threaten Llywelyn the Great’s lands in Arwystli. Llywelyn’s men fought them in the woods, and captured William de Breos, until the king’s food ran short; in October the king retreated, agreed to raze the half-built castle, called ‘Hubert’s Folly’, for £2,000 paid by Llywelyn, and, the chronicle says, ‘returned to England with shame’.",
+         "Beth oedd ymgyrch Ceri yn 1228?",
+         "Aeth Harri III a’i ustus Hubert de Burgh i mewn i Geri a dechrau castell i fygwth tiroedd Llywelyn Fawr yn Arwystli. Ymladdodd gwŷr Llywelyn â hwy yn y coed, a dal William de Breos, nes i fwyd y brenin brinhau; ym mis Hydref enciliodd y brenin, cytuno i chwalu’r castell hanner-adeiledig, ‘Ffolineb Hubert’, am £2,000 a dalodd Llywelyn, a, medd y cronicl, ‘dychwelyd i Loegr mewn cywilydd’."),
+        ("Who built Rhayader Castle?",
+         "The Lord Rhys, prince of Deheubarth, built the castle of Rhaeadr Gwy in 1177 and built it again in 1194, on a rock above the falls of the Wye. His son-in-law Einion ap Rhys then ruled Gwerthrynion. Gerald of Wales passed it in 1188 and called it the castle Rhys had ‘lately built’.",
+         "Pwy a gododd Gastell Rhaeadr Gwy?",
+         "Cododd yr Arglwydd Rhys, tywysog Deheubarth, gastell Rhaeadr Gwy yn 1177 a’i godi eto yn 1194, ar graig uwchben rhaeadr Gwy. Ei fab-yng-nghyfraith, Einion ap Rhys, a reolai Werthrynion bryd hynny. Aeth Gerallt Gymro heibio yn 1188 a’i alw’n gastell a godasai Rhys yn ddiweddar."),
+        ("What became of the two commotes?",
+         "In 1276–77 they were won for the king and Roger Mortimer. Ceri was joined to Cydewain and became part of the Mortimer lordship and then the county of Montgomery, as the Upper division of the hundred of Montgomery. Gwerthrynion became part of Radnorshire, and under the Act of 1535 Rhayader shared the county assizes with New Radnor.",
+         "Beth a ddaeth o’r ddau gwmwd?",
+         "Yn 1276–77 fe’u henillwyd i’r brenin a Roger Mortimer. Unwyd Ceri â Chedewain a daeth yn rhan o arglwyddiaeth y Mortimeriaid ac yna sir Drefaldwyn, fel rhan Uchaf hwndrwd Trefaldwyn. Daeth Gwerthrynion yn rhan o sir Faesyfed, a than Ddeddf 1535 rhannai Rhaeadr frawdlys y sir â Maesyfed Newydd."),
+    ],
+}
