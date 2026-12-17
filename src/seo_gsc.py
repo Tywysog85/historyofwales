@@ -1628,3 +1628,25 @@ T39S = {"battle-rorkes-drift.html": "Rorke’s Drift, 1879: The 24th Regiment of
         "text-gorwyn-blaen-onn.html": "Gorwyn Blaen Onn: ‘Bright Are the Ash-Tops’, an Old Welsh Poem"}
 assert all(len(v) <= 65 for v in T39S.values()), [v for v in T39S.values() if len(v) > 65]
 T.update(T39S)
+
+# 17 Dec: GoatCounter, Search Console, Bing and Cloudflare AI-paths check (thread "Check titles and lengths of 17 Dec searched pages")
+T40S = {"place-tintern.html": "Tintern Abbey: The First Cistercian Abbey in Wales, on the Wye",
+        "event-the-nhs.html": "The NHS, 1948: Aneurin Bevan and the Tredegar Medical Aid Society",
+        "battle-monte-cassino.html": "Monte Cassino, 1944: The Four Battles and the Welsh Guards",
+        "battle-maes-moydog.html": "Maes Moydog, 1295: The Battle of Madog ap Llywelyn’s Rising",
+        "story-hywel.html": "Hywel Dda and the Laws of Wales: Six Hundred Years of Welsh Law",
+        "story-welsh-at-cassino.html": "The Welsh at Monte Cassino, 1944: The Welsh Guards in Italy",
+        "story-language.html": "How the Welsh Language Survived: Banned, Beaten, Still Spoken",
+        "place-tenby-museum.html": "Tenby Museum: The Oldest Independent Museum in Wales, 1878",
+        "place-cantref-elfael.html": "Elfael: The Medieval Cantref of South Radnorshire",
+        "place-aberconwy-house.html": "Aberconwy House: The Medieval Merchant’s House of Conwy",
+        "text-cynddylan.html": "The Death of Cynddylan: One of the Oldest Poems in Welsh",
+        "text-trystan.html": "Trystan and Esyllt: The Welsh Telling of the Great Love Story",
+        "text-dunod.html": "The Answer of Dunod: The Abbot of Bangor-on-Dee to Augustine",
+        "text-gwaith-argoed-llwyfain.html": "Gwaith Argoed Llwyfain: Taliesin’s Song of Urien and Owain",
+        "town-ebbw-vale.html": "Ebbw Vale (Glynebwy): History of the Iron and Steel Town",
+        "person-rob-brydon.html": "Rob Brydon: Baglan’s Comedian, Uncle Bryn of Gavin and Stacey",
+        "person-sion-dafydd-rhys.html": "Siôn Dafydd Rhys: Anglesey Doctor and His Welsh Grammar of 1592",
+        "person-william-preece.html": "Sir William Preece: The Caernarfon Engineer Who Backed Marconi"}
+assert all(len(v) <= 65 for v in T40S.values()), [v for v in T40S.values() if len(v) > 65]
+T.update(T40S)
