@@ -1,0 +1,41 @@
+# -*- coding: utf-8 -*-
+"""Question-and-answer sets, batch v17e (17 December 2026): Saint Gredifael and Dennis Coslett, in English and Cymraeg."""
+
+FAQ = {
+    "person-gredifael.html": [
+        ("Who was Saint Gredifael?",
+         "Gredifael, also written Gradifael and Gredifel, was one of the sons of Ithel Hael of Llydaw, Brittany, who came to Wales in the company of Saint Cadfan. He founded the church of Penmynydd in Anglesey, once called Llanredifael after him, and his brother Fflewyn has his church at Llanfflewyn in the same island.",
+         "Pwy oedd Sant Gredifael?",
+         "Roedd Gredifael, a ysgrifennir hefyd Gradifael a Gredifel, yn un o feibion Ithel Hael o Lydaw, a ddaeth i Gymru yng nghwmni Sant Cadfan. Sefydlodd eglwys Penmynydd ym Môn, a elwid gynt yn Llanredifael ar ei ôl, ac mae eglwys ei frawd Fflewyn yn Llanfflewyn ar yr un ynys."),
+        ("What is his link with Whitland?",
+         "The Iolo Manuscripts name Gredifael and Fflewyn as saints of the college of Tŷ Gwyn ar Daf, Whitland, where they were with Pawl, a saint of the college of Illtud. It was at Tŷ Gwyn ar Daf that Hywel Dda later summoned six men from every commote to set out the laws, perhaps about 945.",
+         "Beth yw ei gysylltiad â Hendy-gwyn?",
+         "Mae Llawysgrifau Iolo yn enwi Gredifael a Fflewyn yn saint côr y Tŷ Gwyn ar Daf, Hendy-gwyn, lle buont gyda Phawl, sant o gôr Illtud. Yn y Tŷ Gwyn ar Daf y galwodd Hywel Dda wedyn chwe gŵr o bob cwmwd i lunio’r cyfreithiau, tua 945 efallai."),
+        ("Why is Penmynydd church linked with the Tudors?",
+         "Penmynydd was the home of the Tudors, descended from Ednyfed Fychan, seneschal of Llywelyn the Great. The church built about 1400 holds the alabaster tomb of Gronw Fychan and his wife in its Tudor Chapel, and Owain Tudur, grandfather of Henry VII, was the son of Maredudd of this family.",
+         "Pam mae eglwys Penmynydd yn gysylltiedig â’r Tuduriaid?",
+         "Penmynydd oedd cartref y Tuduriaid, disgynyddion Ednyfed Fychan, distain Llywelyn Fawr. Yng Nghapel y Tuduriaid yn yr eglwys a godwyd tua 1400 mae beddrod alabaster Goronwy Fychan a’i wraig, ac roedd Owain Tudur, taid Harri VII, yn fab i Faredudd o’r teulu hwn."),
+        ("When is Saint Gredifael’s feast day?",
+         "13 November, the day given in the earlier Welsh calendars, by Browne Willis in 1721 and by Robert Williams in Enwogion Cymru. A few calendars give 14 or 22 November, and the historians of Anglesey 30 November.",
+         "Pryd mae gŵyl Sant Gredifael?",
+         "13 Tachwedd, y dydd a roddir yn y calendrau Cymreig cynharach, gan Browne Willis yn 1721 a chan Robert Williams yn Enwogion Cymru. Mae ambell galendr yn rhoi 14 neu 22 Tachwedd, a haneswyr Môn 30 Tachwedd."),
+    ],
+    "person-dennis-coslett.html": [
+        ("Who was Dennis Coslett?",
+         "Dennis Coslett (1939–2004), born in Carmarthen, was a commandant of the Free Wales Army. He served in the Royal Welch Fusiliers, sailed as a merchant seaman and worked as a shot-firer in the anthracite mines of west Wales, where an accident cost him the sight of his left eye. He joined Julian Cayo Evans in the Free Wales Army in 1965.",
+         "Pwy oedd Dennis Coslett?",
+         "Roedd Dennis Coslett (1939–2004), a aned yng Nghaerfyrddin, yn un o gadlywyddion Byddin Rhyddid Cymru. Gwasanaethodd gyda’r Ffiwsilwyr Cymreig Brenhinol, hwyliodd yn forwr masnach a gweithiodd yn daniwr ym mhyllau glo carreg gorllewin Cymru, lle collodd olwg ei lygad chwith mewn damwain. Ymunodd â Julian Cayo Evans ym Myddin Rhyddid Cymru yn 1965."),
+        ("How did the Free Wales Army become known across Britain?",
+         "David Frost interviewed Coslett and Cayo Evans on his late-night television programme in 1967. Coslett, who like the Israeli general Moshe Dayan wore a black patch over his glass eye, often marched at the head of the movement with his Alsatian, Gelert.",
+         "Sut daeth Byddin Rhyddid Cymru’n hysbys drwy Brydain?",
+         "Holodd David Frost Coslett a Cayo Evans ar ei raglen deledu hwyr y nos yn 1967. Gorymdeithiai Coslett, a wisgai glwt du dros ei lygad gwydr fel y cadfridog o Israel Moshe Dayan, yn aml ar flaen y mudiad gyda’i Alsatian, Gelert."),
+        ("What happened at the Free Wales Army trial in 1969?",
+         "Nine members were arrested in dawn raids in February 1969 and tried at Swansea under the Public Order Act. Through the 53 days Coslett refused to speak English. On investiture day, 1 July 1969, he and Cayo Evans were given fifteen months each, and Coslett told the court: ‘I sought to serve Wales, and now I am prepared to suffer for Wales.’",
+         "Beth a ddigwyddodd yn achos Byddin Rhyddid Cymru yn 1969?",
+         "Arestiwyd naw aelod mewn cyrchoedd gyda’r wawr ym mis Chwefror 1969 a’u rhoi ar brawf yn Abertawe dan y Ddeddf Trefn Gyhoeddus. Drwy’r 53 diwrnod gwrthododd Coslett siarad Saesneg. Ar ddydd yr Arwisgo, 1 Gorffennaf 1969, cafodd ef a Cayo Evans bymtheg mis yr un, a dywedodd Coslett wrth y llys, yn ei eiriau Saesneg, ei fod wedi ceisio gwasanaethu Cymru a’i fod yn awr yn barod i ddioddef drosti."),
+        ("How is he remembered?",
+         "He died at Llanelli on 20 May 2004. Hundreds followed his coffin, draped in the Welsh flag, to Llangennech, with a guard of honour in black berets and the standard of Owain Glyndŵr above the grave. His own account lives on in his books Rebel Heart (2000) and Patriots and Scoundrels (2004).",
+         "Sut y’i cofir?",
+         "Bu farw yn Llanelli ar 20 Mai 2004. Dilynodd cannoedd ei arch, a baner Cymru drosti, i Langennech, gyda gosgordd mewn berets duon a baner Owain Glyndŵr uwchben y bedd. Mae ei hanes ei hun yn fyw yn ei lyfrau Rebel Heart (2000) a Patriots and Scoundrels (2004)."),
+    ],
+}

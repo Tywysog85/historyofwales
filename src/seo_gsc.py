@@ -1650,3 +1650,15 @@ T40S = {"place-tintern.html": "Tintern Abbey: The First Cistercian Abbey in Wale
         "person-william-preece.html": "Sir William Preece: The Caernarfon Engineer Who Backed Marconi"}
 assert all(len(v) <= 65 for v in T40S.values()), [v for v in T40S.values() if len(v) > 65]
 T.update(T40S)
+
+# 17 Dec evening: GoatCounter visited pages check (thread "Check titles and lengths of 17 Dec visited pages")
+T41S = {"place-hendy-castle.html": "Hendy Castle: The Earthwork on the Loughor in Carnwyllion",
+        "place-llys-nefyn.html": "Llys Nefyn: The Royal Court of the Princes of Gwynedd in Llŷn",
+        "event-art-in-kendricks-cave.html": "Kendrick’s Cave, Great Orme: The Oldest Decorated Object in Wales",
+        "event-fire-at-penyberth.html": "Fire at Penyberth, 1936: Saunders Lewis and the Bombing School",
+        "person-gredifael.html": "Saint Gredifael: Founder of the Church of Penmynydd, Anglesey",
+        "text-padarn.html": "The Englyn on Padarn’s Staff: Old Welsh Verse from Llanbadarn",
+        "text-caledfwlch.html": "Arthur and Caledfwlch: The Sword in the Stone, a Welsh Story",
+        "story-arthur-and-the-gilgamesh-epic.html": "Arthur and the Gilgamesh Epic: Owain, His Lion and Enkidu"}
+assert all(len(v) <= 65 for v in T41S.values()), [v for v in T41S.values() if len(v) > 65]
+T.update(T41S)

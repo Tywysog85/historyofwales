@@ -9,6 +9,22 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-17", "Fire at Penyberth: the Page Has Grown", "Y Tân ym Mhenyberth: Mae’r Dudalen wedi Tyfu",
+     "The page on the Fire at Penyberth has grown into a full ten-minute story: Saunders Lewis, Lewis Valentine and D. J. Williams, the bombing school in Llŷn, the trials at Caernarfon and the Old Bailey, and Wormwood Scrubs.",
+     "Mae’r dudalen am y Tân ym Mhenyberth wedi tyfu’n stori lawn deng munud: Saunders Lewis, Lewis Valentine a D. J. Williams, yr ysgol fomio yn Llŷn, y prawf yng Nghaernarfon a’r Old Bailey, a Wormwood Scrubs.",
+     "event-fire-at-penyberth.html"),
+    ("2026-12-17", "Dennis Coslett: the Page Has Grown", "Dennis Coslett: Mae’r Dudalen wedi Tyfu",
+     "The page on Dennis Coslett, commandant of the Free Wales Army, has grown into a full ten-minute story: soldier, sailor and miner, Tryweryn and Aberfan, the 53-day trial at Swansea in 1969, and his poems.",
+     "Mae’r dudalen am Dennis Coslett, cadlywydd Byddin Rhyddid Cymru, wedi tyfu’n stori lawn deng munud: milwr, morwr a glöwr, Tryweryn ac Aberfan, yr achos 53 diwrnod yn Abertawe yn 1969, a’i gerddi.",
+     "person-dennis-coslett.html"),
+    ("2026-12-17", "Art in Kendrick’s Cave: the Page Has Grown", "Celf yn Ogof Kendrick: Mae’r Dudalen wedi Tyfu",
+     "The page on the decorated horse’s jaw from Kendrick’s Cave on the Great Orme has grown into a full ten-minute story, with the cave’s beads, the DNA of its people, Paviland and Pontnewydd.",
+     "Mae’r dudalen am yr ên ceffyl addurnedig o Ogof Kendrick ar y Gogarth wedi tyfu’n stori lawn deng munud, gyda gleiniau’r ogof, DNA ei phobl, Paviland a Phontnewydd.",
+     "event-art-in-kendricks-cave.html"),
+    ("2026-12-17", "Hendy Castle and Saint Gredifael: Pages Grown", "Castell yr Hendy a Sant Gredifael: Tudalennau wedi Tyfu",
+     "Two more pages have grown into full ten-minute stories: Hendy Castle, the earthwork on the Loughor in Carnwyllion, with St Edi’s church and Pontarddulais; and Saint Gredifael of Penmynydd, the church of the Tudors in Anglesey.",
+     "Mae dwy dudalen arall wedi tyfu’n straeon llawn deng munud: Castell yr Hendy, y gwrthglawdd ar Lwchwr yng Ngharnwyllion, gydag eglwys Llanedi a Phontarddulais; a Sant Gredifael o Benmynydd, eglwys y Tuduriaid ym Môn.",
+     "place-hendy-castle.html"),
     ("2026-12-17", "Rhys ap Maredudd: the King’s Letter of 1286", "Rhys ap Maredudd: Llythyr y Brenin, 1286",
      "The page on Rhys ap Maredudd now tells of Edward I’s letter of 17 September 1286, which set out Rhys’s grievances against the justice of West Wales and his bailiffs and ordered every one put right without delay, nine months before Rhys rose.",
      "Mae’r dudalen am Rhys ap Maredudd bellach yn adrodd am lythyr Edward I ar 17 Medi 1286, a restrai gwynion Rhys yn erbyn ustus Gorllewin Cymru a’i feilïaid ac a orchmynnai unioni pob un yn ddi-oed, naw mis cyn i Rys godi.",
@@ -3529,6 +3545,7 @@ NEWS.sort(key=lambda n: n[0], reverse=True)
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "2026-12-17|place-hendy-castle.html": ['places/hendy-castle', 'people/gredifael'],
     "2026-12-17|person-saints-of-gower-and-glamorgan.html": ['people/saints-of-gower-and-glamorgan', 'people/saints-of-cardiff-and-gwent', 'people/saints-of-north-pembrokeshire', 'people/saints-of-dyffryn-clwyd', 'people/saints-of-llandeilo-fawr'],
     '2026-12-16|person-nansi-richards.html': ['people/cledwyn-hughes', 'people/nansi-richards', 'people/wynford-vaughan-thomas', 'people/owain-ap-cadwgan', 'places/plas-newydd-anglesey', 'places/aberconwy-house'],
     "place-roch-castle.html": ['places/roch-castle', 'places/st-clears-castle', 'places/rhayader-castle'],
