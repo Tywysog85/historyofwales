@@ -36,7 +36,13 @@ try {
     let chest = null; m.traverse((o) => { if (o.isBone && /^spine_05/.test(o.name)) chest = o; });
     const box = new Box3(); [0.1, 0.35, 0.6, 0.85].forEach((k) => { mixer.setTime(dur * k); m.updateMatrixWorld(true); m.traverse((o) => { if (o.isBone) box.expandByPoint(o.getWorldPosition(v1)); }); });
     mixer.setTime(0); m.updateMatrixWorld(true); const c = chest ? chest.getWorldPosition(v1).clone() : box.getCenter(v1).clone();
-    m.position.sub(c); span = box.getSize(v2).x || 1; rig.add(m); api.ready = true; window.dispatchEvent(new Event("hcd3"));
+    m.position.sub(c); span = box.getSize(v2).x || 1; rig.add(m);
+    /* upload its pictures one per frame and build its shaders in the background before the first frame (see warm() in land3d.src.js) */
+    const tx = []; m.traverse((o) => { if (o.isMesh) ["map", "normalMap", "roughnessMap", "metalnessMap", "emissiveMap", "aoMap"].forEach((k) => { if (o.material[k] && tx.indexOf(o.material[k]) < 0) tx.push(o.material[k]); }); });
+    const next = () => new Promise((ok) => requestAnimationFrame(() => ok())); let p = Promise.resolve();
+    tx.forEach((q) => { p = p.then(next).then(() => { try { renderer.initTexture(q); } catch (e) {} }); });
+    p.then(next).then(() => (renderer.compileAsync ? renderer.compileAsync(scene, cam) : renderer.compile(scene, cam))).catch(() => {}).then(next)
+      .then(() => { api.ready = true; window.dispatchEvent(new Event("hcd3")); });
   }, fail);
   /* st: W, H (hero size in CSS pixels), x, y (centre of the dragon), size (wingspan in pixels), alpha, t (ms), turn, fire (0..1), day (0..1), flame (canvas with the fire painted on it), fs (its scale) */
   api.frame = function (st) {

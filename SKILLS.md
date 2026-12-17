@@ -81,6 +81,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Still land pictures and smooth 3D start (17 Dec 2026):** the moving words still jumped as the 3D arrived because shader builds and texture uploads in its first frame stall the GPU: `warm()` in `tools/land3d.src.js` (and the dragon) uploads one texture a frame with `renderer.initTexture` and builds shaders with `renderer.compileAsync` before showing. Retake `hero-land-*.webp` whenever the 3D moves (old ones dated from before 14 Nov, so the land jumped): page at 1440x900 and 390x844, scale 1.5, save `#land3d.toDataURL()`, crop empty top rows, set `STILL_REF` h = hero height and phone b = canvas bottom minus ticker top, raise `?v=`. `useStills()` in `src/app.js` shows them whenever the 3D can't start (holding F5 makes Chrome refuse WebGL), never the old drawn land.
 Added 16–17 Dec (full text archive lines 3669–3682):
 - Batches: check a helper prefix is free first (`ls src/woven_<prefix>* src/inbrief_<prefix>* src/faq_<prefix>*`). Full `CARDS=0` build ~25 min: run it in the background (timeout 2400000 ms).
 - 3D: a tour off for good goes in `RETIRED` (src/courts.py) with exact 301s in `_redirects`; doubt words in Ifan's viewer notes via `TEXT_FIXES[<id>]` in `tools/add_recon.py` (his `app.js` untouched). Moving strips: animate on the compositor, not a `requestAnimationFrame` loop.
