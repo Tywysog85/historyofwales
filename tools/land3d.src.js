@@ -210,8 +210,18 @@ function buildMoor(tex) {
 const api = (window.HCL3 = window.HCL3 || {});
 const canvas = document.getElementById("land3d");
 function fail() { window.HCL3_WANT = 0; api.ready = false; if (canvas) canvas.remove(); }
+/* Before anything is drawn, send the pictures to the graphics card one per frame and build the shaders in the background
+   (KHR_parallel_shader_compile via compileAsync). Doing both inside the first frame froze the whole screen for a moment,
+   so the moving words under the opening screen jumped as the 3D arrived (Ifan, 17 Dec 2026). */
+let renderer0 = null;
+function warm(scene, cam, texs) {
+  const r = renderer0, next = () => new Promise((ok) => requestAnimationFrame(() => ok()));
+  let p = Promise.resolve();
+  (texs || []).forEach((tx) => { p = p.then(next).then(() => { try { r.initTexture(tx); } catch (e) {} }); });
+  return p.then(next).then(() => (r.compileAsync ? r.compileAsync(scene, cam) : r.compile(scene, cam))).catch(() => {}).then(next);
+}
 try {
-  const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true, preserveDrawingBuffer: true });
+  const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true, preserveDrawingBuffer: true }); renderer0 = renderer;
   renderer.autoClear = false; renderer.setClearColor(0x000000, 0); renderer.outputColorSpace = THREE.SRGBColorSpace; renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.3;
   renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap; renderer.shadowMap.autoUpdate = false;
   const L = new THREE.TextureLoader(), ld = (u) => new Promise((ok, no) => L.load(u, ok, undefined, no));
@@ -240,7 +250,7 @@ try {
     [t[3], t[4]].forEach((q) => { q.wrapS = q.wrapT = THREE.RepeatWrapping; q.anisotropy = 8; }); t[3].colorSpace = THREE.SRGBColorSpace;
     const h = readHeights(img); land.add(buildLand(h, t[0], t[1], t[2], t[3], t[4])); rockT = { rock: t[3], rockN: t[4] }; moor = buildMoor(rockT); fort.add(moor);
     camL.position.set(EYE[0], heightAt(h, EYE[0], EYE[1]) + 40, EYE[1]); camL.lookAt(SUMMIT); camL.updateMatrixWorld(true);
-    api.ready = true; window.dispatchEvent(new Event("hcl3"));
+    return warm(land, camL, t).then(() => { api.ready = true; window.dispatchEvent(new Event("hcl3")); });
   }).catch(fail);
   img.onerror = fail; img.src = "eryri-h.webp"; /* lossless WebP: heights in red and green, heights in red and green (blue empty since 30 Nov 2026) */
   /* the castle's stone is fetched straight away, and nothing is shown until the castle stands, so the scene arrives whole */
@@ -248,8 +258,9 @@ try {
   function loadCastle(flag) {
     wantCastle = true;
     (stoneP || Promise.all(["stone" + SM + ".webp", "stone-n" + SM + ".webp"].map(ld))).then((t) => {
-      castle = buildCastle({ stone: t[0], stoneN: t[1], rock: rockT.rock, rockN: rockT.rockN, flag }); castle.group.rotation.y = 0.42; fort.add(castle.group);
-      castle.base = castle.lights.map((l) => l.intensity); renderer.shadowMap.needsUpdate = true; key = "";
+      const cs = buildCastle({ stone: t[0], stoneN: t[1], rock: rockT.rock, rockN: rockT.rockN, flag }); cs.group.rotation.y = 0.42; fort.add(cs.group);
+      cs.base = cs.lights.map((l) => l.intensity);
+      return warm(fort, camF, t).then(() => { castle = cs; renderer.shadowMap.needsUpdate = true; key = ""; });
     }).catch(() => { noCastle = true; });
   }
   function place(cam, D, ppm, x, y) { /* put the point the camera looks at on pixel (x, y), at ppm pixels to the metre */

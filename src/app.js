@@ -63,7 +63,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
   var STILL_IMG = { land: null, dragon: null, ref: null };
   /* how the pictures were taken (tools: see SKILLS.md "Still pictures of the 3D land"): w = page width, d = pixels per CSS pixel,
      h = hero height, b = how far the bottom of the picture runs below the row of figures (p) or the hero's foot (w) */
-  var STILL_REF = { p: { w: 390, d: 1.5, h: 1191, b: 220 }, w: { w: 1440, d: 1.5, h: 650, b: 0 } };
+  var STILL_REF = { p: { w: 390, d: 1.5, h: 1096.6, b: 186.2 }, w: { w: 1440, d: 1.5, h: 714.3, b: 0 } }; /* retaken 17 Dec 2026 (SKILLS.md, "Still land pictures and smooth 3D start") */
   var MONTHS_EN = ["January","February","March","April","May","June","July","August","September","October","November","December"];
   var MONTHS_CY = ["Ionawr","Chwefror","Mawrth","Ebrill","Mai","Mehefin","Gorffennaf","Awst","Medi","Hydref","Tachwedd","Rhagfyr"];
   /* one day of On this day lives on its month's page (site review, 4 Dec 2026): "11-13" -> onthisday-november.html#d-11-13 */
@@ -180,6 +180,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     cx.fillStyle = hz; cx.fillRect(0, eb - eh * 0.75, W, eh * 0.85);
     /* where the device can draw it, the mountain and castle are real 3D on their own canvas (tools/land3d.src.js); until that is ready only the sky shows */
     /* the opening is staged: sky and title first, then the words, then the land fades in (never before 1.2 s, so it does not arrive under a half-drawn title), then the dragon flies in */
+    if (!SLOW && !window.HCL3_WANT && !(window.HCL3 && HCL3.ready)) useStills(); /* the 3D is not coming: show the still pictures, never the old drawn land */
     var L3 = window.HCL3 && HCL3.ready && performance.now() > 1200 && FONTS, noLand = L3 || window.HCL3_WANT || (SLOW && !STILL_IMG.failed);
     /* the still picture of the same land (about 50 KB on phones) stands in while the 3D files load, and stays under the 3D land
        until that has finished fading in, so the land never blinks (site audit, November 2026: "a lightweight preview first") */
@@ -334,6 +335,16 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
   var FIRE_PREVIEW = /[?&]fire=1/.test(location.search);
   var DPOS = { x: -999, y: -999, r: 0 }, fireAt = 0, nextFire = 5000;
   /* the still land: phones and narrow windows scale it to the width and stand it on the row of figures; wide screens cover from the bottom right */
+  /* the still pictures of the real 3D land and dragon, for old or slow phones, data saver, reduced motion, and whenever the 3D
+     cannot start (Ifan, 17 Dec 2026: holding F5 down showed the old drawn mountain and castle, because the browser refused WebGL
+     after so many reloads). The old drawn scene now shows only if these pictures cannot load either. */
+  function useStills() {
+    if (SLOW && (STILL_IMG.land || STILL_IMG.loading)) return; SLOW = true;
+    var narrowS = Math.min(innerWidth, screen.width) < 1100, sky = SKY.sun > 0.5 ? "day" : "night";
+    STILL_IMG.ref = narrowS ? STILL_REF.p : STILL_REF.w; STILL_IMG.loading = 1;
+    var li = new Image(); li.onload = function () { STILL_IMG.land = li; if (reduce) draw(); }; li.onerror = function () { STILL_IMG.failed = 1; if (reduce) draw(); }; li.src = "hero-land-" + (narrowS ? "p" : "w") + "-" + sky + ".webp?v=5"; /* raise v whenever the still pictures are retaken: sw.js serves cached files first */
+    var di = new Image(); di.onload = function () { STILL_IMG.dragon = di; if (reduce) draw(); }; di.src = "dragon-red.webp?v=2";
+  }
   function drawStillLand(stacked) {
     var im = STILL_IMG.land, r = STILL_IMG.ref, s, w, h;
     if (stacked) { s = W / r.w; w = im.width / r.d * s; h = im.height / r.d * s; cx.drawImage(im, 0, M.tick + r.b * s - h, w, h); }
@@ -465,20 +476,16 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
       var lowMem = navigator.deviceMemory && navigator.deviceMemory <= 1;
       /* old phones (1 GB of memory or less), data saver and browsers without WebGL get the still pictures too (Ifan, 13 Nov 2026) */
       if (SLOW || lowMem || !gl3 || (navigator.connection && navigator.connection.saveData)) {
-        SLOW = true;
-        var narrowS = Math.min(innerWidth, screen.width) < 1100, sky = SKY.sun > 0.5 ? "day" : "night";
-        STILL_IMG.ref = narrowS ? STILL_REF.p : STILL_REF.w;
-        var li = new Image(); li.onload = function () { STILL_IMG.land = li; }; li.onerror = function () { STILL_IMG.failed = 1; }; li.src = "hero-land-" + (narrowS ? "p" : "w") + "-" + sky + ".webp?v=4"; /* raise v whenever the still pictures are retaken: sw.js serves cached files first */
-        var di = new Image(); di.onload = function () { STILL_IMG.dragon = di; }; di.src = "dragon-red.webp?v=2";
+        useStills();
       } else if (gl3 && !lowMem && !(navigator.connection && navigator.connection.saveData)) {
         window.HCD3_WANT = window.HCL3_WANT = 1;
         var narrowP = Math.min(innerWidth, screen.width) < 1100; STILL_IMG.ref = narrowP ? STILL_REF.p : STILL_REF.w;
-        var lp = new Image(); lp.onload = function () { STILL_IMG.land = lp; cl.style.transition = "none"; }; lp.src = "hero-land-" + (narrowP ? "p" : "w") + "-" + (SKY.sun > 0.5 ? "day" : "night") + ".webp?v=4"; /* the preview: same file and number as the still pictures below */
+        var lp = new Image(); lp.onload = function () { STILL_IMG.land = lp; cl.style.transition = "none"; }; lp.src = "hero-land-" + (narrowP ? "p" : "w") + "-" + (SKY.sun > 0.5 ? "day" : "night") + ".webp?v=5"; /* the preview: same file and number as the still pictures below */
         var c3 = document.createElement("canvas"); c3.id = "sky3d"; c3.setAttribute("aria-hidden", "true"); cv.after(c3);
         var cl = document.createElement("canvas"); cl.id = "land3d"; cl.setAttribute("aria-hidden", "true"); cv.after(cl);
         /* the 3D scene starts downloading once the page itself has loaded, so the words, fonts and pictures come first on a slow phone */
         var go3 = function () {
-          var s3 = document.createElement("script"); s3.type = "module"; s3.src = "hero3d.js?v=13"; /* raise the number whenever hero3d.js changes, so browsers fetch the new one */ s3.onerror = function () { window.HCD3_WANT = window.HCL3_WANT = 0; c3.remove(); cl.remove(); }; document.head.appendChild(s3);
+          var s3 = document.createElement("script"); s3.type = "module"; s3.src = "hero3d.js?v=14"; /* raise the number whenever hero3d.js changes, so browsers fetch the new one */ s3.onerror = function () { window.HCD3_WANT = window.HCL3_WANT = 0; c3.remove(); cl.remove(); }; document.head.appendChild(s3);
           setTimeout(function () { if (!(window.HCD3 && HCD3.ready)) window.HCD3_WANT = 0; if (!(window.HCL3 && HCL3.ready)) { window.HCL3_WANT = 0; cl.remove(); } }, 15000);
         };
         /* and it starts a few seconds after the page has loaded, or at once when the reader first moves, taps, scrolls or types,
