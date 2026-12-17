@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Town page sources (17 Dec):** Cadw full reports come back as HTML (strip tags); biography.wales needs `curl -L`; National Trust pages other than history sit behind a bot check; Cadw has Lloyd George's first election as 1880 (it was 1890).
 - **Hillfort sources from the cloud (17 Dec):** Arch. Camb. as plain text at `archive.org/download/sim_archaeologia-cambrensis_YYYY-MM_V_N/…_djvu.txt` (grep for the fort); Cadw reports as JSON at `cadwpublic-api.azurewebsites.net/reports/sam/FullReport?id=N`; Atlas of Hillforts numbers by scanning record titles. When the device browser's tab cap is reached, read Welsh Journals search snippets with `fetch('/search?rows=30&query=…')` + DOMParser in an existing journals tab (no new tabs; /view/ pages need JavaScript).
 - **Chart and colliery facts from the cloud (17 Dec):** UK chart entries: officialcharts.com album pages fetch fine and give the entry date and peak (a BBC "first" claim was wrong there). Colliery opening/closing dates: the NMRS register of NCB collieries in Wales (nmrs.org.uk/resources/britains-nationalised-coal-mines-from-1947/ncb-collieries-wales/) beats community archives.
 - **Full build time (17 Dec):** `CARDS=0 python3 build.py` now takes ~25 min; run it in the background with a long timeout (2400000 ms) or the tool kills it at 10 min.
