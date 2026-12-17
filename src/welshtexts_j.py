@@ -215,7 +215,7 @@ PAGES["llyfr-iorwerth"] = dict(pEn=[
     "Ysgrifennwyd y copi hynaf, Llyfr Du’r Waun, tua chanol y 1200au, efallai ym Mangor yng Ngwynedd, gan ei fod yn cadw cyfreithiau sy’n perthyn i Arfon yn unig. Dyma’r casgliad cynharaf o gyfraith Hywel yn Gymraeg, ac mae bellach yn Llyfrgell Genedlaethol Cymru, fel Peniarth 29.[[cite:grant-chirk,g24-mj-chirk,g83-owen-preface]] Fel llyfrau cynnar eraill Iorwerth, mae’n un o’r llyfrau rhyddiaith Gymraeg hynaf sydd.[[cite:g83-roberts-z]]",
 ], people=["hywel-dda", "llywelyn-fawr", "maelgwn-gwynedd"],
     links=[("laws.html", "The laws of Hywel Dda", "Cyfraith Hywel Dda"), ("book-chirk.html", "The Black Book of Chirk", "Llyfr Du’r Waun"),
-           ("text-llyfr-prawf.html", "The Judges’ Test Book", "Llyfr Prawf Ynad"), ("court-aberffraw.html", "The court of Aberffraw in 3D", "Llys Aberffraw mewn 3D")])
+           ("text-llyfr-prawf.html", "The Judges’ Test Book", "Llyfr Prawf Ynad")])
 
 PAGES["llyfr-blegywryd"] = dict(pEn=[
     "|| Family | the lawbooks of Dyfed and Deheubarth",

@@ -558,7 +558,6 @@ LONG["beaumaris"] = dict(
         "-> battle-red-hill-beaumaris.html | The fight at Red Hill, 1648",
         "-> person-madog-ap-llywelyn.html | Madog ap Llywelyn and the rising of 1294",
         "-> person-james-of-st-george.html | Master James of St George, the builder",
-        "-> llys-rhosyr.html | Llys Rhosyr in 3D: a court of the princes of Gwynedd",
     ],
     cy=[
         "Saif Castell Biwmares ar fin y dŵr ym Môn, lle mae Afon Menai yn agor i’r bae dan fynyddoedd Eryri. Hwn oedd yr olaf o gestyll mawr Edward I yng Nghymru ac, er na chafodd ei orffen erioed, geilw Cadw y gaer hon o gymesuredd bron yn berffaith ‘efallai’n gamp fwyaf pensaer milwrol mwyaf yr oes’.[[cite:lp-beaumaris-coflein,g05-cadw-beaumaris-visit]]",
@@ -647,6 +646,5 @@ LONG["beaumaris"] = dict(
         "-> battle-red-hill-beaumaris.html | Yr ymladd ar Red Hill, 1648",
         "-> person-madog-ap-llywelyn.html | Madog ap Llywelyn a gwrthryfel 1294",
         "-> person-james-of-st-george.html | Meistr James o St George, yr adeiladwr",
-        "-> llys-rhosyr.html | Llys Rhosyr mewn 3D: un o lysoedd tywysogion Gwynedd",
     ],
 )
