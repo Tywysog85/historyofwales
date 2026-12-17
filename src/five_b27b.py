@@ -618,7 +618,7 @@ _P("battle:highnam1643", [
      "Cododd, arweiniodd ac arfogodd yr Arglwydd Herbert ar ei gost ei hun 1,500 o wŷr traed a 500 o wŷr meirch, a rhoddodd garsiynau yn Rhaglan, Cas-gwent, Trefynwy a Chaerllion. Roedd i ffwrdd o’r fyddin, a’i frawd yr Arglwydd John Somerset gyda hi, pan ymosododd Waller arni ger Caerloyw ar 24 Mawrth 1643.[[cite:f27b-dwb-somerset]]"),
     ("## Rallying the South",
      "## Casglu’r De Eto"),
-    ("Lord Herbert did not let the loss end the war in his country. He gathered what remained of his forces to check Waller as he came on into South Wales. Later in 1643 he gave up his Welsh command to serve the king in Ireland.[[cite:f27b-dwb-somerset]]",
+    ("Lord Herbert did not let the loss end the war in his country. He gathered what remained of his forces to check Waller as he came on into south Wales. Later in 1643 he gave up his Welsh command to serve the king in Ireland.[[cite:f27b-dwb-somerset]]",
      "Ni adawodd yr Arglwydd Herbert i’r golled roi terfyn ar y rhyfel yn ei wlad. Casglodd yr hyn a oedd ar ôl o’i luoedd i atal Waller wrth iddo ddod ymlaen i Dde Cymru. Yn ddiweddarach yn 1643 rhoddodd y gorau i’w awdurdod yng Nghymru i wasanaethu’r brenin yn Iwerddon.[[cite:f27b-dwb-somerset]]"),
     ("Raglan remained the heart of the cause. The marquess was made its governor on 20 July 1644, and in July and September 1645 King Charles himself came to stay there, twice, for long visits.[[cite:f27b-dwb-somerset]]",
      "Arhosodd Rhaglan yn galon yr achos. Gwnaed yr ardalydd yn llywodraethwr arno ar 20 Gorffennaf 1644, ac ym mis Gorffennaf a mis Medi 1645 daeth y Brenin Siarl ei hun i aros yno, ddwywaith, am ymweliadau hir.[[cite:f27b-dwb-somerset]]"),

@@ -153,7 +153,7 @@ _ll("ct-lloyd-pencerdd", "A History of Wales, ch. XIV, pp. 530–531",
      "pencerdd ei le am oes; rhoddai’r brenin iddo delyn yn dâl ei swydd."))
 _ll("ct-lloyd-1188", "A History of Wales, ch. XVI, p. 564",
     ("In 1188 the Lord Rhys smoothed the path of Archbishop Baldwin in every possible way, met him with all respect on his entry "
-     "into South Wales, ‘entertained him bountifully at his castle of Aberteifi and was all but persuaded to take the cross’; "
+     "into south Wales, ‘entertained him bountifully at his castle of Aberteifi and was all but persuaded to take the cross’; "
      "four days of the tour were given to Ceredigion.",
      "Yn 1188 hwylusodd yr Arglwydd Rhys daith yr Archesgob Baldwin ym mhob ffordd bosibl, ei gyfarfod â phob parch wrth iddo ddod "
      "i Ddeheudir Cymru, ei groesawu’n hael yn ei gastell yn Aberteifi, a bu ond y dim iddo gymryd y groes; rhoddwyd pedwar "

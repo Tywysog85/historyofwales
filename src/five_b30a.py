@@ -636,7 +636,7 @@ ADD["event:The wisest of kings"] = dict(
         "Llangadwaladr, where the stone was set up, lies close by, near the court of the kings.",
         "## Cadwallon, His Son",
         "The wise king left a fighting son. Cadwallon ap Cadfan probably followed his father in about 625, as J. E. Lloyd "
-        "judged. Edwin of Northumbria invaded North Wales and shut him up on Ynys Lannog, the little island off Môn, and "
+        "judged. Edwin of Northumbria invaded north Wales and shut him up on Ynys Lannog, the little island off Môn, and "
         "Cadwallon escaped to Ireland. His war-band stayed faithful to him in exile, and so it is one of the Three Faithful "
         "War-Bands of the Island of Britain. A prophetic poem in the Book of Taliesin says that when Cadwallon came back across "
         "the Irish Sea he set up his court again, and he was home in Wales in or before 633.[[cite:b3a-wcd-cadwallon]]",

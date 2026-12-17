@@ -57,7 +57,7 @@ LONG["Tinplate at Pontypool"] = dict(
 
 LONG["The McKinley tariff"] = dict(
     en=[
-        "In 1890 the Congress of the United States passed the McKinley tariff, which laid a heavy duty on foreign tinplate. South Wales made most of the world’s tinplate, and America was its greatest customer. The tariff shook the mills of the south-west and sent thousands of Welsh tinplate workers across the Atlantic.",
+        "In 1890 the Congress of the United States passed the McKinley tariff, which laid a heavy duty on foreign tinplate. The mills of south Wales made most of the world’s tinplate, and America was its greatest customer. The tariff shook the mills of the south-west and sent thousands of Welsh tinplate workers across the Atlantic.",
         "|| When | 1890; felt in the mills from 1891[[cite:it-irwin-nber,it-spectator-1903]]",
         "|| Where it struck | The tinplate works of Glamorgan, Carmarthenshire and Monmouthshire[[cite:ib-llanellich]]",
         "|| Out of work | Some 10,000 tinplate workers by the autumn of 1892[[cite:ib-llanellich]]",

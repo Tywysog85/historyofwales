@@ -1117,7 +1117,9 @@ def first_published(path):
             # one record for the date (site review, 4 Dec 2026: What's New said 3 December, the page 4 December): when What's
             # New announces the page within three days of its first build, the page, its structured data and What's New agree
             news = _NEWS_DAY.get(path)
-            if news and abs((datetime.date.fromisoformat(news) - datetime.date.fromisoformat(day)).days) <= 3:
+            # a What's New line two or more days AFTER the first build announces a grown page, never its first day (audit, 17 Dec 2026, M11)
+            gap = (datetime.date.fromisoformat(news) - datetime.date.fromisoformat(day)).days if news else None
+            if news and -3 <= gap <= 1:
                 return news
             return day
     return None

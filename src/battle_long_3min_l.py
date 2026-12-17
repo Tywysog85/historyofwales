@@ -96,7 +96,7 @@ _c("b3l-hansard-mochdre",
    ("Hansard, 7 July 1887", "Hansard, 7 Gorffennaf 1887"),
    "Wales: the tithe agitation, inquiry into the Mochdre riot (HC Deb 7 July 1887 vol 317 cc71–2)",
    ("House of Commons, Hansard", "Tŷ’r Cyffredin, Hansard"),
-   ("The Home Secretary, Henry Matthews, named Mr Bridge, an experienced police magistrate, to inquire on the spot into the origin, extent and character of the tithe disturbances at Mochdre and other places in North Wales; T. E. Ellis, member for Merioneth, asked for a lay commissioner as well; the Home Secretary hoped for a secretary ‘thoroughly conversant with the Welsh language’.",
+   ("The Home Secretary, Henry Matthews, named Mr Bridge, an experienced police magistrate, to inquire on the spot into the origin, extent and character of the tithe disturbances at Mochdre and other places in north Wales; T. E. Ellis, member for Merioneth, asked for a lay commissioner as well; the Home Secretary hoped for a secretary ‘thoroughly conversant with the Welsh language’.",
     "Penododd yr Ysgrifennydd Cartref Mr Bridge, ynad heddlu profiadol, i holi yn y fan a’r lle am helyntion y degwm ym Mochdre a mannau eraill; gofynnodd T. E. Ellis am gomisiynydd lleyg hefyd; gobeithiai’r Ysgrifennydd Cartref gael ysgrifennydd a fedrai’r Gymraeg yn drwyadl."),
    "https://api.parliament.uk/historic-hansard/commons/1887/jul/07/wales-the-tithe-agitation-inquiry-into")
 _c("b3l-rhyl-tithe",

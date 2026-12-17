@@ -115,13 +115,13 @@ def c(*k):
 
 
 P_EN = [
-    "What did the Roman writers say about Wales? The peoples of Wales left no books of their own in the Roman centuries, so the first words written about them came from their enemies: Julius Caesar, Tacitus, Cassius Dio and the map-maker Ptolemy. Then, in the sixth century, came Gildas, the first writer from among the Britons themselves. Read side by side, writer by writer, they tell the same story from the other bank: the Silures and the Ordovices were the peoples Rome could not easily break, and the Britons who came after them were still proud to call themselves citizens.",
+    "What did the Roman writers say about Wales? The peoples of Wales left no books of their own in the Roman centuries, so the first words written about them came from their enemies: Julius Caesar, Tacitus, Cassius Dio and the map-maker Ptolemy. Then, in the sixth century, came Gildas, author of the oldest surviving history of Britain written by a Briton. Read side by side, writer by writer, they tell the same story from the other bank: the Silures and the Ordovices were the peoples Rome could not easily break, and the Britons who came after them were still proud to call themselves citizens.",
     "Each writer had his own reasons for writing, and each saw only part of the picture. I have set them out here in the order they wrote, with short quotations from old translations, and with what each one shows about the peoples who lived in what is now Wales. The war itself, from the landing of AD 43 to the last fort, is told on its own page.",
     "-> story-wales-against-rome.html | Wales Against Rome",
     "|| The writers | Julius Caesar, Tacitus, Cassius Dio, Ptolemy, the Antonine Itinerary, the Ravenna Cosmography, and Gildas",
     "|| The peoples named | The Silures of the south-east, the Ordovices of mid and north Wales, the Demetae of the south-west, and the Deceangli of the north-east",
     "|| The famous words | Caratacus in Rome: ‘If you Romans choose to lord it over the world, does it follow that the world is to accept slavery?’",
-    "|| The first Briton to write | Gildas, De Excidio Britanniae, written before the death of Maelgwn Gwynedd in about AD 547",
+    "|| A Briton writes the history of Britain | Gildas, De Excidio Britanniae, written before the death of Maelgwn Gwynedd in about AD 547",
     "|| How we know | Recorded: the writers’ own books, read here in the translations of Church and Brodribb, McDevitte and Bohn, Cary and Giles",
     "## Julius Caesar and the Britons",
     "The first Roman to write about the island from first-hand knowledge was Julius Caesar, who crossed from Gaul in 55 BC and again in 54 BC. He never came near Wales, but his account in The Gallic War is the first picture of the people of Britain. He wrote that the interior of the island was held by people who said, by their own tradition, that they had been born in the island itself. He found the people ‘countless’ and their buildings very many, and he described their horsemen and charioteers fighting hard against his cavalry. He noted, too, the blue colour they painted on themselves before battle, which gave them ‘a more terrible appearance in fight’." + c("caesar5"),
@@ -161,7 +161,7 @@ P_EN = [
     "-> place-caerleon.html | Caerleon",
     "-> place-segontium.html | Segontium",
     "The second is the Ravenna Cosmography, a list of the place-names of the whole world compiled in the late seventh century by a churchman of Ravenna, in Italy, who never gave his own name." + c("ravenna") + " He wrote long after the legions had gone, copying from Roman maps and road-books, and among his names is Venta Silurum, the same town of the Silures that the Itinerary names." + c("lloyd-roads", "ravenna") + " Neither list tells a story, but between them they fix the Roman names of the towns and forts of Wales on the ground.",
-    "## Gildas, the First Writer of the Britons",
+    "## Gildas: a Briton Writes the History of Britain",
     "Every writer so far had been a Roman or a Greek looking in from outside. In the sixth century a Briton took up the pen. Gildas wrote De Excidio Britanniae, ‘On the Ruin of Britain’, before the death of Maelgwn Gwynedd in about AD 547, and it is the oldest history of Britain written by a Briton." + c("lloyd-gildas"),
     "-> person-gildas.html | Gildas",
     "Gildas wrote as a preacher, calling the kings and clergy of his day to mend their ways, and not as a historian. He says so himself: the records of his own country had been burnt by enemies or carried overseas by exiles, so for the Roman centuries he followed foreign writers." + c("gildas", "lloyd-gildas") + " His book still keeps much that no one else wrote down. He names the British martyrs Aaron and Julius, ‘citizens of the city of the legion’, and the local tradition of Wales has always placed them at Caerleon." + c("gildas", "lloyd-gildas") + " He quotes the letter the Britons sent to the Roman general Aëtius, headed ‘the groans of the Britons’." + c("gildas"),
@@ -182,13 +182,13 @@ P_EN = [
 ]
 
 P_CY = [
-    "Beth a ddywedodd awduron Rhufain am Gymru? Ni adawodd pobloedd Cymru lyfrau eu hunain yn y canrifoedd Rhufeinig, felly gan eu gelynion y daeth y geiriau cyntaf a ysgrifennwyd amdanynt: Iŵl Cesar, Tacitus, Cassius Dio a’r mapiwr Ptolemi. Yna, yn y chweched ganrif, daeth Gildas, yr awdur cyntaf o blith y Brythoniaid eu hunain. O’u darllen ochr yn ochr, fesul awdur, maent yn adrodd yr un stori o’r lan arall: y Silwriaid a’r Ordofigiaid oedd y pobloedd na allai Rhufain eu torri’n hawdd, a’r Brythoniaid a ddaeth ar eu hôl yn dal yn falch o’u galw eu hunain yn ddinasyddion.",
+    "Beth a ddywedodd awduron Rhufain am Gymru? Ni adawodd pobloedd Cymru lyfrau eu hunain yn y canrifoedd Rhufeinig, felly gan eu gelynion y daeth y geiriau cyntaf a ysgrifennwyd amdanynt: Iŵl Cesar, Tacitus, Cassius Dio a’r mapiwr Ptolemi. Yna, yn y chweched ganrif, daeth Gildas, awdur yr hanes hynaf sydd gennym am Brydain o law un o’r Brythoniaid eu hunain. O’u darllen ochr yn ochr, fesul awdur, maent yn adrodd yr un stori o’r lan arall: y Silwriaid a’r Ordofigiaid oedd y pobloedd na allai Rhufain eu torri’n hawdd, a’r Brythoniaid a ddaeth ar eu hôl yn dal yn falch o’u galw eu hunain yn ddinasyddion.",
     "Roedd gan bob awdur ei resymau ei hun dros ysgrifennu, a dim ond rhan o’r darlun a welai pob un. Rwyf wedi eu gosod yma yn nhrefn eu hysgrifennu, gyda dyfyniadau byr o hen gyfieithiadau, a’r hyn y mae pob un yn ei ddangos am y pobloedd a fu’n byw yn yr hyn sydd heddiw’n Gymru. Mae’r rhyfel ei hun, o’r glanio yn 43 OC hyd y gaer olaf, yn cael ei adrodd ar ei dudalen ei hun.",
     "-> story-wales-against-rome.html | Cymru yn Erbyn Rhufain",
     "|| Yr awduron | Iŵl Cesar, Tacitus, Cassius Dio, Ptolemi, Itinerariwm Antoninus, Cosmograffi Ravenna, a Gildas",
     "|| Y pobloedd a enwir | Y Silwriaid yn y de-ddwyrain, yr Ordofigiaid yng nghanolbarth a gogledd Cymru, y Demetae yn y de-orllewin, a’r Deceangli yn y gogledd-ddwyrain",
     "|| Y geiriau enwog | Caradog yn Rhufain: ‘Os myn y Rhufeiniaid lywodraethu’r byd, a yw’n dilyn fod rhaid i’r byd dderbyn caethiwed?’",
-    "|| Y Brython cyntaf i ysgrifennu | Gildas, De Excidio Britanniae, a ysgrifennwyd cyn marw Maelgwn Gwynedd tua 547 OC",
+    "|| Brython yn ysgrifennu hanes Prydain | Gildas, De Excidio Britanniae, a ysgrifennwyd cyn marw Maelgwn Gwynedd tua 547 OC",
     "|| Sut y gwyddom | Wedi’i gofnodi: llyfrau’r awduron eu hunain, a ddarllenwyd yma yng nghyfieithiadau Church a Brodribb, McDevitte a Bohn, Cary a Giles",
     "## Iŵl Cesar a’r Brythoniaid",
     "Y Rhufeiniwr cyntaf i ysgrifennu am yr ynys o’i brofiad ei hun oedd Iŵl Cesar, a groesodd o Âl yn 55 CC ac eto yn 54 CC. Ni ddaeth yn agos at Gymru, ond ei hanes yn Rhyfel Gâl yw’r darlun cyntaf o bobl Prydain. Ysgrifennodd fod canol yr ynys yn nwylo pobl a ddywedai, yn ôl eu traddodiad eu hunain, iddynt gael eu geni yn yr ynys ei hun. Cafodd y bobl yn ‘ddirifedi’ a’u tai yn niferus iawn, a disgrifiodd eu marchogion a’u cerbydwyr yn ymladd yn galed yn erbyn ei wŷr meirch. Nododd hefyd y lliw glas a beintient arnynt eu hunain cyn brwydr, a roddai iddynt olwg fwy dychrynllyd wrth ymladd." + c("caesar5"),
@@ -228,7 +228,7 @@ P_CY = [
     "-> place-caerleon.html | Caerllion",
     "-> place-segontium.html | Segontium",
     "Yr ail yw Cosmograffi Ravenna, rhestr o enwau lleoedd y byd i gyd a luniwyd ddiwedd y seithfed ganrif gan eglwyswr o Ravenna, yn yr Eidal, na roddodd ei enw ei hun erioed." + c("ravenna") + " Ysgrifennodd ymhell wedi i’r llengoedd fynd, gan gopïo o fapiau a llyfrau ffyrdd Rhufeinig, ac ymhlith ei enwau mae Venta Silurum, yr un dref y Silwriaid ag a enwir yn yr Itinerariwm." + c("lloyd-roads", "ravenna") + " Nid yw’r naill restr na’r llall yn adrodd stori, ond rhyngddynt maent yn gosod enwau Rhufeinig trefi a chaerau Cymru ar y tir.",
-    "## Gildas, Awdur Cyntaf y Brythoniaid",
+    "## Gildas: Brython yn Ysgrifennu Hanes Prydain",
     "Rhufeiniwr neu Roegwr yn edrych i mewn o’r tu allan fu pob awdur hyd yma. Yn y chweched ganrif cododd Brython ei bin. Ysgrifennodd Gildas De Excidio Britanniae, ‘Am Gwymp Prydain’, cyn marw Maelgwn Gwynedd tua 547 OC, a dyma’r hanes hynaf o Brydain a ysgrifennwyd gan Frython." + c("lloyd-gildas"),
     "-> person-gildas.html | Gildas",
     "Fel pregethwr yr ysgrifennai Gildas, yn galw brenhinoedd a chlerigwyr ei ddydd i ddiwygio’u ffyrdd, ac nid fel hanesydd. Mae’n dweud hynny ei hun: roedd cofnodion ei wlad ei hun wedi’u llosgi gan elynion neu’u cario dros y môr gan alltudion, felly ar gyfer y canrifoedd Rhufeinig dilynodd awduron estron." + c("gildas", "lloyd-gildas") + " Mae ei lyfr yn dal i gadw llawer na chofnododd neb arall. Mae’n enwi’r merthyron Aaron a Julius, ‘dinasyddion dinas y lleng’, ac mae traddodiad lleol Cymru erioed wedi eu gosod yng Nghaerllion." + c("gildas", "lloyd-gildas") + " Mae’n dyfynnu’r llythyr a anfonodd y Brythoniaid at y cadfridog Rhufeinig Aëtius, dan y pennawd ‘griddfannau’r Brythoniaid’." + c("gildas"),
@@ -262,8 +262,8 @@ STORY = dict(id="roman-writers-on-wales", era="roman", art="book", mins=12, figs
          ("person-gwrthefyr.html", "Gwrthefyr", "Gwrthefyr"),
          ("place-caerleon.html", "Caerleon", "Caerllion")],
   en=TITLE, cy=TITLE_CY,
-  sumEn="What the Roman writers said about Wales, writer by writer: Julius Caesar on the Britons and the druids, Tacitus on Caratacus, the Silures and the Ordovices and the attack on Anglesey in AD 60, Cassius Dio, Ptolemy’s map of the Silures, Demetae and Ordovices, the Deceangli of Tacitus, the Roman road-book, and Gildas, the first writer from among the Britons, on Mount Badon and Maelgwn Gwynedd.",
-  sumCy="Yr hyn a ddywedodd awduron Rhufain am Gymru, fesul awdur: Iŵl Cesar ar y Brythoniaid a’r derwyddon, Tacitus ar Garadog, y Silwriaid a’r Ordofigiaid a’r ymosodiad ar Fôn yn 60 OC, Cassius Dio, map Ptolemi o’r Silwriaid, y Demetae a’r Ordofigiaid, Deceangli Tacitus, llyfr ffyrdd Rhufain, a Gildas, yr awdur cyntaf o blith y Brythoniaid, ar Fynydd Baddon a Maelgwn Gwynedd.",
+  sumEn="What the Roman writers said about Wales, writer by writer: Julius Caesar on the Britons and the druids, Tacitus on Caratacus, the Silures and the Ordovices and the attack on Anglesey in AD 60, Cassius Dio, Ptolemy’s map of the Silures, Demetae and Ordovices, the Deceangli of Tacitus, the Roman road-book, and Gildas, author of the oldest surviving history of Britain by a Briton, on Mount Badon and Maelgwn Gwynedd.",
+  sumCy="Yr hyn a ddywedodd awduron Rhufain am Gymru, fesul awdur: Iŵl Cesar ar y Brythoniaid a’r derwyddon, Tacitus ar Garadog, y Silwriaid a’r Ordofigiaid a’r ymosodiad ar Fôn yn 60 OC, Cassius Dio, map Ptolemi o’r Silwriaid, y Demetae a’r Ordofigiaid, Deceangli Tacitus, llyfr ffyrdd Rhufain, a Gildas, awdur yr hanes hynaf sydd gennym am Brydain o law Brython, ar Fynydd Baddon a Maelgwn Gwynedd.",
   pEn=P_EN, pCy=P_CY)
 
 WIRE = {

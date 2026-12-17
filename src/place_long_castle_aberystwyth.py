@@ -132,7 +132,7 @@ _morris("ay-morris-1287", "pp. 205, 211",
         "In 1287 Rhys ap Maredudd ravaged up to the gates of Carmarthen, east to Swansea, which he burnt, and north to Llanbadarn, ‘where he destroyed part of the town, but not the castle’; afterwards Robert Tibetot spent £230 making good the damage at Llanbadarn.",
         "Yn 1287 anrheithiodd Rhys ap Maredudd hyd at byrth Caerfyrddin, i’r dwyrain hyd Abertawe, a losgodd, ac i’r gogledd hyd Lanbadarn, ‘lle dinistriodd ran o’r dref, ond nid y castell’; wedyn gwariodd Robert Tibetot £230 yn atgyweirio’r difrod yn Llanbadarn.")
 _morris("ay-morris-1295", "p. 263",
-        "In 1295 Edward advanced into South Wales and spent a week at Llanbadarn; Roger de Molis had already been revictualled by the Constable of Bristol, and however closely the Welsh had pressed Llanbadarn in the spring, as at Criccieth and Harlech, they melted away before the king’s army; he was at Cardigan on 2 and 3 June.",
+        "In 1295 Edward advanced into south Wales and spent a week at Llanbadarn; Roger de Molis had already been revictualled by the Constable of Bristol, and however closely the Welsh had pressed Llanbadarn in the spring, as at Criccieth and Harlech, they melted away before the king’s army; he was at Cardigan on 2 and 3 June.",
         "Yn 1295 aeth Edward ymlaen i’r De a threulio wythnos yn Llanbadarn; roedd Roger de Molis eisoes wedi cael bwyd newydd gan Gwnstabl Bryste, a pha mor dynn bynnag y gwasgodd y Cymry ar Lanbadarn yn y gwanwyn, fel yng Nghricieth a Harlech, diflannasant o flaen byddin y brenin; roedd yn Aberteifi ar 2 a 3 Mehefin.")
 
 # ---------------------------------------------------------------- Bradley

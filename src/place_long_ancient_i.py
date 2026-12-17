@@ -130,7 +130,7 @@ LONG["llancaiach-fawr"] = _page([
      "## Y Brenin ym Morgannwg, 1645"),
     ("Edward Prichard was the master of Llancaiach when the Civil War came. At first he stood for the King.[[cite:d7s-cadw-llancaiach]]",
      "Edward Prichard oedd meistr Llancaiach pan ddaeth y Rhyfel Cartref. Ar y dechrau safodd dros y Brenin.[[cite:d7s-cadw-llancaiach]]"),
-    ("In the summer of 1645, after his defeat at Naseby, Charles I came into South Wales to raise new men. The King stayed at Ruperra, the house of Sir Philip Morgan, from 25 to 29 July, and Ruperra was called one of the few houses fit for a king.[[cite:cb11-phil-ruperra,cb11-cadw-ruperra]]",
+    ("In the summer of 1645, after his defeat at Naseby, Charles I came into south Wales to raise new men. The King stayed at Ruperra, the house of Sir Philip Morgan, from 25 to 29 July, and Ruperra was called one of the few houses fit for a king.[[cite:cb11-phil-ruperra,cb11-cadw-ruperra]]",
      "Yn haf 1645, wedi iddo golli ym mrwydr Naseby, daeth Siarl I i Dde Cymru i godi gwŷr newydd. Arhosodd y Brenin yn Rhiwperra, tŷ Syr Philip Morgan, o 25 hyd 29 Gorffennaf, a galwyd Rhiwperra yn un o’r ychydig dai a oedd yn deilwng o frenin.[[cite:cb11-phil-ruperra,cb11-cadw-ruperra]]"),
     ("It is in these weeks that the King is said to have come to Llancaiach and taken a meal with the Prichards. A silver coin of 1645 bearing his likeness has been dug up at the manor.[[cite:d7s-cadw-llancaiach,fin1-pcw-llancoin]]",
      "Yn yr wythnosau hyn y dywedir i’r Brenin ddod i Lancaiach a chael pryd o fwyd gyda’r Prichardiaid. Mae darn arian o 1645 â’i lun arno wedi’i gloddio yn y faenor.[[cite:d7s-cadw-llancaiach,fin1-pcw-llancoin]]"),
