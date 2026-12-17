@@ -21,8 +21,8 @@
 # Library of Scotland. Run tools/ley_maps.py again after changing LINES or MAPS (it writes src/leylines_data.json and
 # src/static/leys/*.webp).
 #
-# House rules (EDITORIAL.md): proud; the Britons and the Cymry, never "Celts"; Watkins's view given as his own; the one
-# allowed line "Other historians may see it differently."; Arthur named only as Welsh tradition names him.
+# House rules (EDITORIAL.md): proud; the Britons and the Cymry, never "Celts"; Watkins's view given as his own; no doubt
+# lines ("Other historians may see it differently." is no longer used); Arthur named only as Welsh tradition names him.
 
 import json
 import os

@@ -258,8 +258,8 @@ LONG["mathern"] = dict(
         "Meurig’s son Athrwys stands in the Welsh tradition beside the greatest name in British history. Coxe wrote that "
         "Meurig was thought by some to be the father of the Arthur so renowned in British story, and the old college of "
         "Llanilltud Fawr remembered that it had been endowed by Meurig, Arthur and Morgan, kings one after another.[[cite:mth-coxe-mathern,sic-lewis-church]] "
-        "Welsh tradition holds that Arthur was Athrwys ap Meurig, king of Gwent and Glywysing. Other historians may see it "
-        "differently. In time Meurig was followed by his grandson Morgan ab Athrwys, Morgan Mwynfawr, the Benefactor, and it "
+        "Welsh tradition holds that Arthur was Athrwys ap Meurig, king of Gwent and Glywysing. "
+        "In time Meurig was followed by his grandson Morgan ab Athrwys, Morgan Mwynfawr, the Benefactor, and it "
         "was from him, Lloyd believed, that the whole realm took the name it has kept ever since, Morgannwg.[[cite:mth-lloyd1-meurig]] "
         "Later still, Ffernfael ab Ithel, who died in 775, was king of Gwent, and his line ruled there until 848.[[cite:mth-lloyd1-meurig]]",
         "-> person-meurig-ap-tewdrig.html | Meurig ap Tewdrig, king of Gwent and Glywysing",
@@ -429,8 +429,8 @@ LONG["mathern"] = dict(
         "Saif Athrwys fab Meurig yn y traddodiad Cymreig wrth ymyl yr enw mwyaf yn hanes Prydain. Ysgrifennodd Coxe y tybiai "
         "rhai mai Meurig oedd tad yr Arthur sydd mor enwog yn hanes Prydain, a chofiai hen goleg Llanilltud Fawr iddo gael ei "
         "waddoli gan Feurig, Arthur a Morgan, brenhinoedd y naill ar ôl y llall.[[cite:mth-coxe-mathern,sic-lewis-church]] "
-        "Mae’r traddodiad Cymreig yn dal mai Athrwys ap Meurig, brenin Gwent a Glywysing, oedd Arthur. Gall haneswyr eraill "
-        "weld pethau’n wahanol. Ymhen amser dilynwyd Meurig gan ei ŵyr Morgan ab Athrwys, Morgan Mwynfawr, a chredai Lloyd mai "
+        "Mae’r traddodiad Cymreig yn dal mai Athrwys ap Meurig, brenin Gwent a Glywysing, oedd Arthur. "
+        "Ymhen amser dilynwyd Meurig gan ei ŵyr Morgan ab Athrwys, Morgan Mwynfawr, a chredai Lloyd mai "
         "ganddo ef y cafodd yr holl deyrnas yr enw a gadwodd byth wedyn, Morgannwg.[[cite:mth-lloyd1-meurig]] Yn ddiweddarach "
         "eto roedd Ffernfael ab Ithel, a fu farw yn 775, yn frenin Gwent, a bu ei linach yn rheoli yno hyd 848.[[cite:mth-lloyd1-meurig]]",
         "-> person-meurig-ap-tewdrig.html | Meurig ap Tewdrig, brenin Gwent a Glywysing",

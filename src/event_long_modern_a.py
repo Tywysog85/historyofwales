@@ -1059,7 +1059,7 @@ LONG["The clearing of Epynt"] = dict(
         "Aredwyd rhai caeau y gwanwyn hwnnw, yn y gred y byddai’r teuluoedd yn dychwelyd ryw ddydd. Galwodd Euros Lewis y clirio’n ergyd farwol i Sir Frycheiniog Gymraeg, a symudodd ffin y Gymru Gymraeg tua’r gorllewin.[[cite:g14-bbc-epynt2020,g18-wo-epynt-lewis,ep-nfu]]",
         "!! across",
         "## Cofio Epynt",
-        "Heddiw mae Ffordd Epynt, llwybr 65 cilomedr, yn rhedeg o gwmpas ymyl y maes tanio, a Disgwylfa, un o’r hen ffermdai, yw’r ganolfan ymwelwyr.[[cite:ep-epyntway]]",
+        "Heddiw mae Ffordd Epynt, llwybr 40 milltir, yn rhedeg o gwmpas ymyl y maes tanio, a Disgwylfa, un o’r hen ffermdai, yw’r ganolfan ymwelwyr.[[cite:ep-epyntway]]",
     ],
     refs=[HUGHES_EPYNT, JOHN_DAVIES],
 )
