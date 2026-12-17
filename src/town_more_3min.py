@@ -781,7 +781,7 @@ CITES["t3a-lewis-hope"] = dict(short=("Lewis, 1849", "Lewis, 1849"), t="Hope, or
 CITES["t3a-cpat-hope"] = dict(short=("CPAT", "CPAT"), t="Historic Settlement Survey – Flintshire: Hope",
     by=("Clwyd-Powys Archaeological Trust (now Heneb)", "Ymddiriedolaeth Archaeolegol Clwyd-Powys (Heneb bellach)"),
     note=("Hope lies across the Alyn valley from Caergwrle, less than a mile away, with close ties to it; the church of St Cynfarch is an early medieval foundation, with early medieval inscribed stones built into its fabric, a portionary mother church in 1291; mostly Perpendicular, double-naved, with a 16th-century tower, glass of about 1500 and the monument of Sir John Trevor, who died in 1629; the name appears as Hob (1580) and yr Hob (1590); Wat’s Dyke runs along the eastern edge of the settlement.",
-          "Saif yr Hob dros ddyffryn Alun o Gaergwrle, lai na chilomedr i ffwrdd, a chysylltiad agos rhyngddynt; mae eglwys Sant Cynfarch yn sefydliad o’r Oesoedd Canol cynnar, â meini arysgrifedig cynnar yn ei muriau, a hi oedd y fam eglwys gyfrannol yn 1291; Perpendicwlar yn bennaf, â chorff dwbl, tŵr o’r 16eg ganrif, gwydr o tua 1500 a chofeb Syr John Trevor, a fu farw yn 1629; ceir yr enw fel Hob (1580) ac yr Hob (1590); mae Clawdd Wat yn rhedeg ar hyd ymyl ddwyreiniol y pentref."),
+          "Saif yr Hob dros ddyffryn Alun o Gaergwrle, lai na milltir i ffwrdd, a chysylltiad agos rhyngddynt; mae eglwys Sant Cynfarch yn sefydliad o’r Oesoedd Canol cynnar, â meini arysgrifedig cynnar yn ei muriau, a hi oedd y fam eglwys gyfrannol yn 1291; Perpendicwlar yn bennaf, â chorff dwbl, tŵr o’r 16eg ganrif, gwydr o tua 1500 a chofeb Syr John Trevor, a fu farw yn 1629; ceir yr enw fel Hob (1580) ac yr Hob (1590); mae Clawdd Wat yn rhedeg ar hyd ymyl ddwyreiniol y pentref."),
     url="https://heneb.org.uk/archive/cpat/ycom/flints/hope.pdf", lang="en")
 ADD["town-caergwrle"] = dict(
     en=["## The Roman sweating-room",
@@ -795,7 +795,7 @@ ADD["town-caergwrle"] = dict(
         "## Y fwrdeistref a’r calch",
         "Dan y siarter a roddodd Edward y Tywysog Du yng Nghaer yn 1351, cwnstabl castell Caergwrle, neu’r Hob, oedd i fod yn faer y fwrdeistref, ac o deyrnasiad Harri VIII rhannai’r fwrdeistref gyda’r Fflint, Caerwys, Owrtyn a Rhuddlan yn y gwaith o anfon aelod i’r senedd. Cynhelid ffeiriau ar Ddydd Mawrth Ynyd, 10 Mai, 12 Awst a 27 Hydref. Erbyn 1849 roedd gwaith calch y Frith yn rhoi gwaith i ddeg ar hugain neu ddeugain o ddynion, ac âi llawer iawn o galch i Gaer.[[cite:t3a-lewis-hope]]",
         "## Yr Hob dros yr Alun",
-        "Lai na chilomedr i ffwrdd, dros yr Alun, saif yr Hob, sydd wedi bod yn agos at Gaergwrle erioed, a Chlawdd Wat yn rhedeg ar hyd ei ymyl ddwyreiniol. Mae ei eglwys, eglwys Sant Cynfarch, yn sefydliad o’r Oesoedd Canol cynnar, â meini arysgrifedig o’r oes honno yn ei muriau, gwydr o tua 1500 a chofeb Syr John Trevor, a fu farw yn 1629.[[cite:t3a-cpat-hope]]"])
+        "Lai na milltir i ffwrdd, dros yr Alun, saif yr Hob, sydd wedi bod yn agos at Gaergwrle erioed, a Chlawdd Wat yn rhedeg ar hyd ei ymyl ddwyreiniol. Mae ei eglwys, eglwys Sant Cynfarch, yn sefydliad o’r Oesoedd Canol cynnar, â meini arysgrifedig o’r oes honno yn ei muriau, gwydr o tua 1500 a chofeb Syr John Trevor, a fu farw yn 1629.[[cite:t3a-cpat-hope]]"])
 
 CITES["t3a-dwb-ednyfed-pen"] = dict(short=("Dictionary of Welsh Biography", "Y Bywgraffiadur Cymreig"), t="EDNYFED FYCHAN (EDNYFED ap CYNWRIG) and his descendants, noble family of Gwynedd",
     by=DWB,

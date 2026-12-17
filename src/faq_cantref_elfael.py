@@ -1,0 +1,30 @@
+"""Questions People Ask for the cantref of Elfael (the Cantrefi of Wales section, 17 Dec 2026), from the page's own text."""
+
+FAQ = {
+    "place-cantref-elfael.html": [
+        ("What were the commotes of Elfael?",
+         "Two: Uwch Mynydd and Is Mynydd, ‘Above and Below the Mountain’, divided by the broad chain of hills south of Aberedw. In Norman times Uwch Mynydd had the castle of Colwyn and Is Mynydd the castle of Painscastle, and the two commotes lived on as the hundreds of Colwyn and Painscastle in Radnorshire.",
+         "Beth oedd cymydau Elfael?",
+         "Dau: Uwch Mynydd ac Is Mynydd, wedi eu rhannu gan y gadwyn lydan o fryniau i’r de o Aberedw. Yn oes y Normaniaid roedd castell Colwyn yn Uwch Mynydd a Chastell Paen yn Is Mynydd, a bu’r ddau gwmwd fyw fel hwndrydau Colwyn a Chastell Paen yn sir Faesyfed."),
+        ("Who ruled Elfael before the Normans took it?",
+         "Princes of the line of Elystan Glodrydd, founder of the fifth of the Royal Tribes of Wales. Through Madog ab Idnerth, who died in 1140, came Einion Clud, lord of Elfael, who died in 1177, and his son Einion o’r Porth, who took the cross at Radnor in 1188. In 1215 Elfael came back to Gwallter ab Einion Clud.",
+         "Pwy oedd yn rheoli Elfael cyn i’r Normaniaid ei chymryd?",
+         "Tywysogion o linach Elystan Glodrydd, sylfaenydd pumed o Lwythau Brenhinol Cymru. Trwy Fadog ab Idnerth, a fu farw yn 1140, y daeth Einion Clud, arglwydd Elfael, a fu farw yn 1177, a’i fab Einion o’r Porth, a gymerodd y groes ym Maesyfed yn 1188. Yn 1215 daeth Elfael yn ôl i Wallter ab Einion Clud."),
+        ("What is the bell Bangu?",
+         "A portable hand-bell said to have belonged to Dewi Sant, kept at his church of Glascwm in Elfael. Gerald of Wales told how a woman carried it to her husband, a prisoner in Rhayader castle; the keepers kept the bell, and that night the whole town burned except the wall on which the bell hung.",
+         "Beth yw’r gloch Bangu?",
+         "Cloch law gludadwy a fu, meddir, yn eiddo i Ddewi Sant, a gedwid yn ei eglwys yng Nglascwm yn Elfael. Adroddodd Gerallt Gymro i wraig ei chludo i’w gŵr, carcharor yng nghastell Rhaeadr Gwy; cadwodd y ceidwaid y gloch, a’r noson honno llosgwyd yr holl dref ond y mur y crogai’r gloch arno."),
+        ("Why did Gwenwynwyn besiege Painscastle in 1198?",
+         "The Chronicle of the Princes says he aimed to restore to the Welsh their ancient rights, possessions and boundaries, and Painscastle was the castle that linked William de Breos’s lands at Radnor and Brecon. With men of Gwynedd beside him and no siege engines, he kept up the siege for nearly three weeks from about 22 July, until the justiciar Geoffrey fitz Peter attacked the Welsh host on 13 August.",
+         "Pam y gwarchaeodd Gwenwynwyn ar Gastell Paen yn 1198?",
+         "Dywed Brut y Tywysogion mai ei nod oedd adfer i’r Cymry eu hen hawliau, eu hen eiddo a’u ffiniau, a Chastell Paen oedd y castell a gysylltai diroedd William de Breos ym Maesyfed ac Aberhonddu. Gyda gwŷr Gwynedd wrth ei ochr a heb beiriannau gwarchae, daliodd ati am bron dair wythnos o tua 22 Gorffennaf, nes i’r ustus Geoffrey fitz Peter ymosod ar y llu Cymreig ar 13 Awst."),
+        ("What happened at Aberedw in 1282?",
+         "In November 1282 Llywelyn ap Gruffudd came south into the highlands of Builth. Samuel Lewis, following Theophilus Jones, tells that he called his followers to a private conference at Aberedw, but his enemies had been told of his coming; a smith of Aberedw gave away the reversed shoes of his horse. He crossed the Wye, held the Irfon bridge, and on 11 December was cut off and killed. He was buried at Cwm Hir.",
+         "Beth ddigwyddodd yn Aberedw yn 1282?",
+         "Ym mis Tachwedd 1282 daeth Llywelyn ap Gruffudd i’r de i ucheldir Buellt. Yn ôl Samuel Lewis, gan ddilyn Theophilus Jones, galwodd ei ddilynwyr i gynhadledd gudd yn Aberedw, ond roedd ei elynion wedi cael gwybod am ei ddyfodiad; datgelodd gof yn Aberedw bedolau gwrthdro ei geffyl. Croesodd Wy, daliodd bont Irfon, ac ar 11 Rhagfyr fe’i gwahanwyd a’i ladd. Claddwyd ef yng Nghwm Hir."),
+        ("What did Elfael become?",
+         "After 1282 it stayed a lordship of the March. The Act of 27 Henry VIII, the Laws in Wales Act of 1535, made Radnorshire a county, and Elfael’s two commotes became its hundreds of Colwyn and Painscastle, while the church kept the deaneries of Upper and Lower Elfael.",
+         "Beth fu hanes Elfael wedyn?",
+         "Wedi 1282 arhosodd yn arglwyddiaeth yn y Mers. Gwnaeth Deddf 27 Harri VIII, Deddf Cyfreithiau yng Nghymru 1535, sir Faesyfed yn sir, a daeth dau gwmwd Elfael yn hwndrydau Colwyn a Chastell Paen, tra cadwodd yr eglwys ddeoniaethau Elfael Uwch ac Is."),
+    ],
+}
