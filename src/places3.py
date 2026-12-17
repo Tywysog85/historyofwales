@@ -152,14 +152,14 @@ LONG = {
    "## Buried by the sand",
    "In the winter of 1332 a great storm blew the dunes over the fields and buildings of Rhosyr, and the court was lost under the sand until our own time.",
    "## See it rebuilt",
-   "St Fagans National Museum of History has rebuilt the hall and chamber of Llys Rhosyr full size, as Llys Llywelyn, opened in 2018. On this site you can also walk through the court in 3D: see the link below."],
+   "St Fagans National Museum of History has rebuilt the hall and chamber of Llys Rhosyr full size, as Llys Llywelyn, opened in 2018."],
   ["## Un o lysoedd y tywysogion",
    "Symudai tywysogion Gwynedd o gwmpas eu tir gyda’u llys, gan aros mewn llys brenhinol ym mhob cwmwd. Llys Rhosyr oedd llys cwmwd Menai, ger y pentref a elwir heddiw yn Niwbwrch.",
    "Dechreuodd Ymddiriedolaeth Archaeolegol Gwynedd gloddio yma yn 1992 a chael lloc â mur o’i gwmpas a thri adeilad mawr: y neuadd fawr, ystafell y tywysog a stordai, yn ôl pob tebyg. Dyma’r unig lys diamddiffyn o eiddo tywysogion Cymru a gadarnhawyd drwy gloddio, a’r unig un â muriau y gallwch ymweld â nhw.[[cite:pl-cadw-llysrhosyr]]",
    "## Dan y tywod",
    "Yn ystod gaeaf 1332 chwythodd storm fawr y twyni dros gaeau ac adeiladau Rhosyr, a chollwyd y llys dan y tywod hyd ein hamser ni.",
    "## Ei weld wedi’i ailgodi",
-   "Mae Sain Ffagan Amgueddfa Werin Cymru wedi ailgodi neuadd ac ystafell Llys Rhosyr maint llawn, fel Llys Llywelyn, a agorwyd yn 2018. Ar y wefan hon gallwch hefyd gerdded drwy’r llys mewn 3D: gweler y ddolen isod."]),
+   "Mae Sain Ffagan Amgueddfa Werin Cymru wedi ailgodi neuadd ac ystafell Llys Rhosyr maint llawn, fel Llys Llywelyn, a agorwyd yn 2018."]),
 
  # ---------- castles of the princes ----------
  "dolbadarn": (
@@ -388,8 +388,7 @@ PEOPLE = {
 
 LINKS = {
  "dinasemrys": [("legend-dragons.html", "The red and the white dragon", "Y ddraig goch a’r ddraig wen")],
- "aberffraw": [("court-aberffraw.html", "Walk through Aberffraw in 3D", "Cerdded drwy Aberffraw mewn 3D"), ("legend-branwen.html", "Branwen daughter of Llŷr", "Branwen ferch Llŷr"), ("laws.html", "The Laws of Hywel Dda", "Cyfreithiau Hywel Dda")],
- "llysrhosyr": [("llys-rhosyr.html", "Walk through Llys Rhosyr in 3D", "Cerdded drwy Lys Rhosyr mewn 3D")],
+ "aberffraw": [("legend-branwen.html", "Branwen daughter of Llŷr", "Branwen ferch Llŷr"), ("laws.html", "The Laws of Hywel Dda", "Cyfreithiau Hywel Dda")],
  "deganwy": [("legend-taliesin.html", "The tale of Taliesin", "Hanes Taliesin")],
  "dinefwr": [("court-dinefwr.html", "Walk through Dinefwr in 3D", "Cerdded drwy Ddinefwr mewn 3D"), ("laws.html", "The Laws of Hywel Dda", "Cyfreithiau Hywel Dda")],
 }
@@ -1665,7 +1664,6 @@ PEOPLE.update({
 LINKS.update({
  "sycharth": [("court-sycharth.html", "Walk through Sycharth in 3D", "Cerdded drwy Sycharth mewn 3D"), ("court-glyndyfrdwy.html", "Glyndyfrdwy in 3D", "Glyndyfrdwy mewn 3D"), ("story-glyndwr.html", "Owain Glyndŵr", "Owain Glyndŵr"), ("ride-glyndwr.html", "Ride with Glyndŵr, 1400", "Marchogaeth gyda Glyndŵr, 1400")],
  "garthcelyn": [("court-aber.html", "Walk through Garth Celyn in 3D", "Cerdded drwy Garth Celyn mewn 3D")],
- "dolwyddelan": [("court-dolwyddelan.html", "Walk through Dolwyddelan in 3D", "Cerdded drwy Ddolwyddelan mewn 3D")],
  "pilleth": [("story-glyndwr.html", "Owain Glyndŵr", "Owain Glyndŵr")],
  "pennal": [("story-glyndwr.html", "Owain Glyndŵr", "Owain Glyndŵr")],
  "penmynydd": [("trail-tudors.html", "The Tudor trail", "Llwybr y Tuduriaid")],
