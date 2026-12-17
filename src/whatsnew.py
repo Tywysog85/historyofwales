@@ -9,6 +9,22 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-17", "Aberdulais: the Page Has Grown", "Aberdulais: Mae’r Dudalen wedi Tyfu",
+     "The page on Aberdulais has grown into a full story with new photos: the Mines Royal copper works of 1584, Turner’s sketch, the canals, the tinplate works and the great waterwheel.",
+     "Mae’r dudalen am Aberdulais wedi tyfu’n stori lawn gyda lluniau newydd: gwaith copr y Mines Royal yn 1584, braslun Turner, y camlesi, y gwaith tunplat a’r olwyn ddŵr fawr.",
+     "town-aberdulais.html"),
+    ("2026-12-17", "Aberffraw: the Page Has Grown", "Aberffraw: Mae’r Dudalen wedi Tyfu",
+     "The page on Aberffraw has grown into a full story with new photos: Barclodiad y Gawres, the court of the kings of Gwynedd, Rhodri Mawr and the title Prince of Aberffraw.",
+     "Mae’r dudalen am Aberffraw wedi tyfu’n stori lawn gyda lluniau newydd: Barclodiad y Gawres, llys brenhinoedd Gwynedd, Rhodri Mawr a’r teitl Tywysog Aberffraw.",
+     "town-aberffraw.html"),
+    ("2026-12-17", "Llanystumdwy: the Page Has Grown", "Llanystumdwy: Mae’r Dudalen wedi Tyfu",
+     "The page on Llanystumdwy has grown into a full story with new photos: Hywel y Fwyall, Penarth Fawr, Uncle Lloyd’s cottage and the boy who became Prime Minister.",
+     "Mae’r dudalen am Llanystumdwy wedi tyfu’n stori lawn gyda lluniau newydd: Hywel y Fwyall, Penarth Fawr, bwthyn Ewythr Lloyd a’r bachgen a ddaeth yn Brif Weinidog.",
+     "town-llanystumdwy.html"),
+    ("2026-12-17", "Pontrhydyfen: the Page Has Grown", "Pontrhydyfen: Mae’r Dudalen wedi Tyfu",
+     "The page on Pontrhydyfen has grown into a full story with new photos: the bridge on the ford of the Afan, the great aqueduct-bridge, the copper miners, Richard Burton and Ivor Emmanuel.",
+     "Mae’r dudalen am Pontrhydyfen wedi tyfu’n stori lawn gyda lluniau newydd: y bont ar ryd yr Afan, y bont ddŵr fawr, y mwynwyr copr, Richard Burton ac Ivor Emmanuel.",
+     "town-pontrhydyfen.html"),
     ("2026-12-16", "Llanfairpwllgwyngyll: the Page Has Grown", "Llanfairpwllgwyngyll: Mae’r Dudalen wedi Tyfu",
      "The page on Llanfairpwllgwyngyll has grown into a full story: the village by the Menai Strait, Telford's road, the Marquess of Anglesey's Column, the railway over the strait and the first Women's Institute in Britain, 1915.",
      "Mae’r dudalen am Llanfairpwllgwyngyll wedi tyfu’n stori lawn: y pentref ger Afon Menai, ffordd Telford, Tŵr Marcwis, y rheilffordd dros y Fenai a Sefydliad y Merched cyntaf ym Mhrydain, 1915.",
