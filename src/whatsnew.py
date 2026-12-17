@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-17", "Eight more early saints of Gower, the Vale, Pembrokeshire and Dyffryn Clwyd", "Wyth sant cynnar arall yng Ngŵyr, y Fro, Sir Benfro a Dyffryn Clwyd",
+     "Eight more early saints are now told on their area pages: Rhidian of Llanrhidian, Segin, Cadell and Gwerydd on the Gower page; Elldeyrn of Llanilltern near Cardiff; Tridian of north Pembrokeshire; Hychan of Llanychan in Dyffryn Clwyd; and Hawystl, Brychan’s daughter, on the Llandeilo Fawr page.",
+     "Mae wyth sant cynnar arall bellach ar dudalennau eu hardaloedd: Rhidian Llanrhidian, Segin, Cadell a Gwerydd ar dudalen Gŵyr; Elldeyrn Llanilltern ger Caerdydd; Tridian gogledd Sir Benfro; Hychan Llanychan yn Nyffryn Clwyd; a Hawystl, merch Brychan, ar dudalen Llandeilo Fawr.",
+     "person-saints-of-gower-and-glamorgan.html"),
     ("2026-12-16", "Llanfairpwllgwyngyll: the Page Has Grown", "Llanfairpwllgwyngyll: Mae’r Dudalen wedi Tyfu",
      "The page on Llanfairpwllgwyngyll has grown into a full story: the village by the Menai Strait, Telford's road, the Marquess of Anglesey's Column, the railway over the strait and the first Women's Institute in Britain, 1915.",
      "Mae’r dudalen am Llanfairpwllgwyngyll wedi tyfu’n stori lawn: y pentref ger Afon Menai, ffordd Telford, Tŵr Marcwis, y rheilffordd dros y Fenai a Sefydliad y Merched cyntaf ym Mhrydain, 1915.",
@@ -3373,6 +3377,7 @@ NEWS.sort(key=lambda n: n[0], reverse=True)
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "2026-12-17|person-saints-of-gower-and-glamorgan.html": ['people/saints-of-gower-and-glamorgan', 'people/saints-of-cardiff-and-gwent', 'people/saints-of-north-pembrokeshire', 'people/saints-of-dyffryn-clwyd', 'people/saints-of-llandeilo-fawr'],
     '2026-12-16|person-nansi-richards.html': ['people/cledwyn-hughes', 'people/nansi-richards', 'people/wynford-vaughan-thomas', 'people/owain-ap-cadwgan', 'places/plas-newydd-anglesey', 'places/aberconwy-house'],
     "place-roch-castle.html": ['places/roch-castle', 'places/st-clears-castle', 'places/rhayader-castle'],
     "story-welsh-manors-hay-pencelli.html": ['long-reads/welsh-manors-hay-pencelli', 'long-reads/breconshire-commons-enclosure', 'long-reads/gilwern-llanelly-hill'],
