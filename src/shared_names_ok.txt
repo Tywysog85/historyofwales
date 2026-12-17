@@ -12,3 +12,4 @@ en/long-reads/what-if-wales-kept-its-wealth.html /en/people/david-thomas-iron
 en/places/nevern-castle.html /en/places/newport-castle-pembrokeshire
 en/places/llech-y-drybedd-nevern.html /en/people/tegid
 en/places/cerrig-y-gof-newport.html /en/places/newport-castle-pembrokeshire
+en/places/carn-ingli.html /en/places/newport-castle-pembrokeshire
