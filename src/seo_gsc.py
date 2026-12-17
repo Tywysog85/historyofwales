@@ -1662,3 +1662,15 @@ T41S = {"place-hendy-castle.html": "Hendy Castle: The Earthwork on the Loughor i
         "story-arthur-and-the-gilgamesh-epic.html": "Arthur and the Gilgamesh Epic: Owain, His Lion and Enkidu"}
 assert all(len(v) <= 65 for v in T41S.values()), [v for v in T41S.values() if len(v) > 65]
 T.update(T41S)
+
+# 17 Dec night: GoatCounter visited pages check (thread "Check titles and lengths of tonight's visited pages")
+T42S = {"battle-edgecote.html": "Edgecote, 1469: Earl William Herbert and the Men of South Wales",
+        "person-ryan-davies.html": "Ryan Davies: Glanaman’s Star of Ryan a Ronnie and Fo a Fe",
+        "event-owain-is-never-taken.html": "Owain Glyndŵr Is Never Taken, c. 1415: Never Captured or Betrayed",
+        "place-bangor.html": "Bangor Cathedral: Saint Deiniol’s Church, Founded About AD 530",
+        "person-thomas-button.html": "Sir Thomas Button: The St Lythans Sailor Who Explored Hudson Bay",
+        "mabinogi-geraint.html": "Geraint fab Erbin: The Welsh Story of Geraint and Enid",
+        "story-civil-war.html": "The Civil War in Wales, 1642–1660: Sieges, St Fagans and the King",
+        "story-ffynnon-fair-cefn.html": "Ffynnon Fair: St Mary’s Star-Shaped Holy Well by the Elwy"}
+assert all(len(v) <= 65 for v in T42S.values()), [v for v in T42S.values() if len(v) > 65]
+T.update(T42S)
