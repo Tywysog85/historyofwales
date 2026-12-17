@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-17", "Rhys ap Maredudd: the King’s Letter of 1286", "Rhys ap Maredudd: Llythyr y Brenin, 1286",
+     "The page on Rhys ap Maredudd now tells of Edward I’s letter of 17 September 1286, which set out Rhys’s grievances against the justice of West Wales and his bailiffs and ordered every one put right without delay, nine months before Rhys rose.",
+     "Mae’r dudalen am Rhys ap Maredudd bellach yn adrodd am lythyr Edward I ar 17 Medi 1286, a restrai gwynion Rhys yn erbyn ustus Gorllewin Cymru a’i feilïaid ac a orchmynnai unioni pob un yn ddi-oed, naw mis cyn i Rys godi.",
+     "person-rhys-ap-maredudd.html"),
     ("2026-12-17", "Hanes Taliesin: the Page Has Grown", "Hanes Taliesin: Mae’r Dudalen wedi Tyfu",
      "The page on Hanes Taliesin has grown into a full ten-minute story: the story of Gwion Bach, Ceridwen’s cauldron, the bag in Gwyddno’s weir, and the young bard who outsang the court bards of Maelgwn Gwynedd at Deganwy.",
      "Mae’r dudalen am Hanes Taliesin wedi tyfu’n stori lawn deng munud: hanes Gwion Bach, pair Ceridwen, y god yng nghored Gwyddno, a’r bardd ifanc a drechodd feirdd llys Maelgwn Gwynedd yn Negannwy.",
