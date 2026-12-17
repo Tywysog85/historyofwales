@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-17", "Cosmeston: the Lost Village by the Lakes", "Cosmeston: y Pentref Coll wrth y Llynnoedd",
+     "A new long read on the de Costentins’ manor near Penarth, its farmers of the 1300s, the quarries that made the lakes, and the village found again in 1978 and rebuilt as it stood in 1350.",
+     "Erthygl hir newydd am faenor teulu de Costentin ger Penarth, ei ffermwyr yn y bedwaredd ganrif ar ddeg, y chwareli a wnaeth y llynnoedd, a’r pentref a gafwyd eto yn 1978 ac a ailgodwyd fel yr oedd yn 1350.",
+     "story-cosmeston-lost-village.html"),
     ("2026-12-16", "Llanfairpwllgwyngyll: the Page Has Grown", "Llanfairpwllgwyngyll: Mae’r Dudalen wedi Tyfu",
      "The page on Llanfairpwllgwyngyll has grown into a full story: the village by the Menai Strait, Telford's road, the Marquess of Anglesey's Column, the railway over the strait and the first Women's Institute in Britain, 1915.",
      "Mae’r dudalen am Llanfairpwllgwyngyll wedi tyfu’n stori lawn: y pentref ger Afon Menai, ffordd Telford, Tŵr Marcwis, y rheilffordd dros y Fenai a Sefydliad y Merched cyntaf ym Mhrydain, 1915.",
