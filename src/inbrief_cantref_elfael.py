@@ -1,0 +1,8 @@
+"""In Brief for the cantref of Elfael (the Cantrefi of Wales section, 17 Dec 2026), from the page's own text."""
+
+BRIEF = {
+    "place-cantref-elfael.html": dict(
+        en='Elfael was the cantref of south Radnorshire, parted from Buellt and Brycheiniog by the Wye, with two commotes, Uwch Mynydd and Is Mynydd, Above and Below the Mountain, whose castles were Colwyn and Painscastle; its lords were of the line of Elystan Glodrydd through Einion Clud, and its chief church was Dewi’s Glascwm, home of the bell Bangu. The Lord Rhys took Colwyn and Painscastle in 1196, and in 1198 Gwenwynwyn of Powys besieged Painscastle for nearly three weeks to restore to the Cymry their ancient rights and boundaries. Llywelyn ap Gruffudd held Elfael from 1264 to 1276, and in 1282 he was betrayed at Aberedw on its western edge; in 1535 the cantref became the hundreds of Colwyn and Painscastle in Radnorshire.',
+        cy='Elfael oedd cantref de sir Faesyfed, wedi ei wahanu oddi wrth Fuellt a Brycheiniog gan afon Gwy, gyda dau gwmwd, Uwch Mynydd ac Is Mynydd, a’u cestyll Colwyn a Chastell Paen; o linach Elystan Glodrydd trwy Einion Clud y daeth ei arglwyddi, a’i brif eglwys oedd Glascwm Dewi, cartref y gloch Bangu. Cipiodd yr Arglwydd Rhys Golwyn a Chastell Paen yn 1196, ac yn 1198 gwarchaeodd Gwenwynwyn o Bowys ar Gastell Paen am bron dair wythnos i adfer i’r Cymry eu hen hawliau a’u ffiniau. Daliodd Llywelyn ap Gruffudd Elfael o 1264 hyd 1276, ac yn 1282 fe’i bradychwyd yn Aberedw ar ei ffin orllewinol; yn 1535 daeth y cantref yn hwndrydau Colwyn a Chastell Paen yn sir Faesyfed.',
+        about=dict(jobTitle=None, events=[], alternateName=None, homeLocation=None)),
+}

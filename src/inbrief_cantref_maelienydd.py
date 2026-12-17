@@ -1,0 +1,8 @@
+"""In Brief for the cantref of Maelienydd (the Cantrefi of Wales section, 17 Dec 2026), from the page's own text."""
+
+BRIEF = {
+    "place-cantref-maelienydd.html": dict(
+        en='Maelienydd was the cantref of the Ithon valley in north Radnorshire, from the Teme to Radnor Forest and the neighbourhood of Llandrindod Wells, with the commotes of Rhiwlallt, Buddugre and Dinieithon, and it was counted with Rhwng Gwy a Hafren. Its princes, of the line of Elystan Glodrydd, held it against the Mortimers; Cadwallon ap Madog refounded the abbey of Cwm Hir on 1 August 1176, and Saint Cynllo’s church at Llanbister was its chief church. In 1262 the men of Maelienydd took Cefnllys castle for Llywelyn ap Gruffudd, whose body was buried at Cwm Hir in 1282, and on Bryn Glas near Pilleth Owain Glyndŵr won his victory of 22 June 1402; in 1535 the cantref became part of Radnorshire.',
+        cy='Maelienydd oedd cantref dyffryn Ieithon yng ngogledd Sir Faesyfed, o Dyfeidiad hyd Fforest Clud a chyffiniau Llandrindod, gyda chymydau Rhiwlallt, Buddugre a Dinieithon, a rhifid ef gyda Rhwng Gwy a Hafren. Daliodd ei dywysogion, o linach Elystan Glodrydd, ef yn erbyn y Mortimeriaid; ailsefydlodd Cadwallon ap Madog abaty Cwm Hir ar 1 Awst 1176, ac eglwys Cynllo Sant yn Llanbister oedd ei brif eglwys. Yn 1262 cipiodd gwŷr Maelienydd gastell Cefn-llys i Lywelyn ap Gruffudd, a gladdwyd yng Nghwm Hir yn 1282, ac ar Fryn Glas ger Pilalau enillodd Owain Glyndŵr ei fuddugoliaeth ar 22 Mehefin 1402; yn 1535 daeth y cantref yn rhan o Sir Faesyfed.',
+        about=dict(jobTitle=None, events=[], alternateName=None, homeLocation=None)),
+}

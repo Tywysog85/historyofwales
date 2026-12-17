@@ -430,9 +430,9 @@ FAQ = {
          "Pam y gallai’r hen lyfr Brythonig fod wedi’i gael yn Llydaw?",
          "Cyfeiriodd Roberts at bla ofnadwy yng nghanol y chweched ganrif, pan ffodd llawer o glerigwyr Prydain i Lydaw, Samson, archesgob Dol wedyn, yn eu plith. Ni fyddai gwŷr dysgedig o’r fath yn gadael eu llyfrau ar ôl, felly credai ei bod yn bosibl iawn i’r hanes gael ei ganfod yno, ac y gellid dod o hyd i ragor o lawysgrifau gwerthfawr yn Llydaw eto."),
         ("What else did Peter Roberts write?",
-         "In 1803 he published A Sketch of the Early History of the Cymry, the first book in English to tell the early story of the Cymry from their own records. In 1815 came Cambrian Popular Antiquities, on the customs, games and beliefs of the people of Wales, and a Cymraeg version was printed at Carmarthen in 1823 with pictures by Hugh Hughes.",
+         "In 1803 he published A Sketch of the Early History of the Cymry, a book in English that told the early story of the Cymry from their own records. In 1815 came Cambrian Popular Antiquities, on the customs, games and beliefs of the people of Wales, and a Cymraeg version was printed at Carmarthen in 1823 with pictures by Hugh Hughes.",
          "Beth arall a ysgrifennodd Peter Roberts?",
-         "Yn 1803 cyhoeddodd A Sketch of the Early History of the Cymry, y llyfr Saesneg cyntaf i adrodd hanes cynnar y Cymry o’u cofnodion eu hunain. Yn 1815 daeth Cambrian Popular Antiquities, am arferion, chwaraeon a chredoau pobl Cymru, ac argraffwyd fersiwn Gymraeg yng Nghaerfyrddin yn 1823 gyda lluniau gan Hugh Hughes."),
+         "Yn 1803 cyhoeddodd A Sketch of the Early History of the Cymry, llyfr Saesneg a adroddai hanes cynnar y Cymry o’u cofnodion eu hunain. Yn 1815 daeth Cambrian Popular Antiquities, am arferion, chwaraeon a chredoau pobl Cymru, ac argraffwyd fersiwn Gymraeg yng Nghaerfyrddin yn 1823 gyda lluniau gan Hugh Hughes."),
     ],
     "story-pirate-kingdom-carausius.html": [
         ("Who was Carausius?",
