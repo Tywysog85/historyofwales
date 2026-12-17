@@ -736,7 +736,7 @@ LONG["town-maesteg"] = dict(rich=True, en=[
     "## Iron",
     "The Maesteg Iron and Coal Company was formed on 24 March 1826, in a valley of scattered farms known to hold great reserves of coal and iron ore. By the middle of the century the Llynfi Ironworks and busy collieries were driving the town’s rapid growth.[[cite:g08-maesteg200]]",
     "## Coal",
-    "Later North’s Navigation Collieries (1889) Ltd worked the valley’s coal, and its records are kept at the Glamorgan Archives. From a valley of about 400 people Maesteg grew at its peak to about 30,000, drawing workers from west Wales, Ireland and the West Country.[[cite:g08-maesteg200]]",
+    "Later North’s Navigation Collieries (1889) Ltd worked the valley’s coal, and its records are kept at the Glamorgan Archives. From a valley of about 400 people Maesteg grew at its peak to about 30,000, drawing workers from across Wales and beyond.[[cite:g08-maesteg200]]",
     "## Hen Wlad Fy Nhadau",
     "Evan James and his son James James of Pontypridd wrote the words and tune in January 1856. A week later, as Glan Rhondda, the song was sung by Elizabeth John of Pontypridd in the vestry of Tabor Chapel in Maesteg, and it grew popular first here and then across Wales.[[cite:g08-bbc-anthem,pi-ejames-dwb]]",
     "## Painter and poet",
