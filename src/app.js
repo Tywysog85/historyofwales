@@ -392,28 +392,31 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     if (fc.width !== Math.ceil(fw * d) || fc.height !== Math.ceil(fh * d)) { fc.width = Math.ceil(fw * d); fc.height = Math.ceil(fh * d); }
     /* a copy of the flag painting at about twice the size it is drawn, made once per size: shrinking the 600 px painting straight
        down to a few dozen pixels made the edges and the dragon look jagged (Ifan, 18 Dec 2026: "less pixelated") */
-    var tw = Math.max(32, Math.round(FW * pm * d * 2)), sf = STILL_IMG.flagS;
+    var tw = Math.max(32, Math.round(FW * pm * d * 1.25)), sf = STILL_IMG.flagS;
     if (!sf || sf.width !== tw || STILL_IMG.flagV !== FLAGV) {
       sf = STILL_IMG.flagS = document.createElement("canvas"); sf.width = tw; sf.height = Math.round(tw * 0.6); STILL_IMG.flagV = FLAGV;
       var q = sf.getContext("2d"), mid = document.createElement("canvas"); mid.width = Math.max(tw, 300); mid.height = Math.round(mid.width * 0.6);
       var mq = mid.getContext("2d"); mq.imageSmoothingQuality = "high"; mq.drawImage(FLAG, 0, 0, mid.width, mid.height); /* halve in steps, so every pixel of the painting counts */
-      q.imageSmoothingQuality = "high"; q.drawImage(mid, 0, 0, sf.width, sf.height);
+      q.imageSmoothingQuality = "high"; q.filter = "brightness(1.06) saturate(1.12)"; q.drawImage(mid, 0, 0, sf.width, sf.height); /* the 3D flag glows a little (emissive), so its colours read brighter */
     }
     sw = sf.width / N;
     var g = fc.getContext("2d"); g.setTransform(d, 0, 0, d, 0, 0); g.clearRect(0, 0, fw, fh); g.globalCompositeOperation = "source-over"; g.imageSmoothingQuality = "high";
-    var col = [];
-    for (var i = 0; i < N; i++) {
-      var k0 = i / N, k1 = (i + 1) / N, km = (k0 + k1) / 2, xl = X(k0) + 1, xr = X(k1) + 1, sc = pm; /* the same height all along, so the bottom edge runs level with the top (Ifan, 18 Dec 2026) */
-      var top = 1 + drop(km, FH / 2) * sc, bot = top + FH * sc;
-      g.drawImage(sf, i * sw, 0, sw, sf.height, xl, top, xr - xl + 0.5, bot - top);
-      col.push([xl, xr - xl, top, bot - top, Math.max(-0.28, Math.min(0.12, -(z(k1) - z(k0)) / (FW / N) * 0.3))]);
+    /* each strip is drawn slanted to follow the wave, so its top and bottom edges join the next strip's in a smooth line, with no steps */
+    var col = [], sh = sf.height, prevT = null;
+    for (var i = 0; i <= N; i++) { var kk = i / N; col.push([X(kk) + 1, 1 + drop(kk, FH / 2) * pm, z(kk)]); }
+    for (i = 0; i < N; i++) {
+      var p0 = col[i], p1 = col[i + 1], ka = (p1[0] - p0[0]) / sw, kb = (p1[1] - p0[1]) / sw, kd = FH * pm / sh;
+      g.setTransform(d * ka, d * kb, 0, d * kd, d * (p0[0] - ka * i * sw), d * (p0[1] - kb * i * sw));
+      var ov = i < N - 1 ? Math.min(2, sf.width - (i + 1) * sw) : 0; g.drawImage(sf, i * sw, 0, sw + ov, sh, i * sw, 0, sw + ov, sh); /* a little overlap, so no hairline shows between strips */
     }
+    g.setTransform(d, 0, 0, d, 0, 0);
+    col = col.slice(0, N).map(function (p, i) { return [p[0], col[i + 1][0] - p[0], p[1], FH * pm, Math.max(-0.28, Math.min(0.12, -(col[i + 1][2] - p[2]) / (FW / N) * 0.3))]; });
     g.globalCompositeOperation = "source-atop"; /* the folds catch the light or fall into shade; then the evening light on the cloth, as in the still */
     /* one smooth sweep of light and shade along the flag, not a band per strip, so no upright stripes show */
     var x0g = col[0][0], x1g = col[N - 1][0] + col[N - 1][1], lg = g.createLinearGradient(x0g, 0, x1g, 0);
     col.forEach(function (c) { var v = c[4]; lg.addColorStop(Math.max(0, Math.min(1, (c[0] + c[1] / 2 - x0g) / (x1g - x0g))), v < 0 ? "rgba(0,0,0," + (-v).toFixed(3) + ")" : "rgba(255,255,255," + v.toFixed(3) + ")"); });
     g.fillStyle = lg; g.fillRect(0, 0, fw, fh);
-    g.fillStyle = "rgba(60,60,75,.15)"; g.fillRect(0, 0, fw, fh);
+    g.globalCompositeOperation = "source-over";
     cx.imageSmoothingQuality = "high"; cx.drawImage(fc, ax - 1, ay - 1, fw, fh);
   }
   function stillFade(im) {
