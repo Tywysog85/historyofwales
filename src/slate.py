@@ -181,8 +181,8 @@ REFS = {
  "slate-roofing-the-world": dict(dwb=["w-j-parry", "arafon", "kate-roberts", "t-rowland-hughes"], items=[
    QUARRY, LINDSAY_SLATE, GWYN_SLATE, LINDSAY_STRIKE, PARRY_CHWARELI,
    (_B, "Kate Roberts", "Traed mewn Cyffion", "Gwasg Aberystwyth, 1936",
-    "A quarrying family of Rhosgadfan between 1880 and 1914, by a quarryman’s daughter.",
-    "Teulu chwarelyddol yn Rhosgadfan rhwng 1880 a 1914, gan ferch i chwarelwr."),
+    "A quarrying family of Rhosgadfan between 1880 and 1917, by a quarryman’s daughter.",
+    "Teulu chwarelyddol yn Rhosgadfan rhwng 1880 a 1917, gan ferch i chwarelwr."),
    JOHN_DAVIES,
    (_W, "UNESCO World Heritage Centre", "The Slate Landscape of Northwest Wales", "whc.unesco.org",
     "Why the slate landscape was inscribed in 2021, and its six parts.",
