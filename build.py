@@ -312,9 +312,12 @@ def e(s):
     return html.escape(str(s), quote=True)
 
 
-head = read("head.html")
+# The still land pictures' version (hero-land-*.webp?v=): ONE number for the early fetch in head.html and for app.js, so the
+# picture is fetched once, not twice under two numbers (Ifan, 18 Dec 2026). Raise it whenever the pictures are retaken.
+LAND_V = "5"
+head = read("head.html").replace("__LANDV__", LAND_V)
 body = read("body.html")
-app = read("app.js")
+app = read("app.js").replace("__LANDV__", LAND_V)
 extra_css = read("extra.css") + read("browse.css") + read("v6.css") + read("onthisday.css") + read("people2.css") + read("weekly.css") + PN.css() + EVID.CSS
 import inbrief as IB   # "In Brief" boxes and hidden labels for AI tools (src/inbrief.py, Ifan 7 Dec 2026)
 extra_css += IB.CSS

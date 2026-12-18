@@ -189,6 +189,10 @@ html.menu-open { overflow: hidden }
 .marquee .mq-top { -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent) }
 .mq-top { overflow: hidden; cursor: grab; touch-action: pan-y }
 .marquee .track { will-change: transform; backface-visibility: hidden }  /* moved by a GPU transform in app.js, so it glides without stutter */
+/* the words wait, see-through but holding their place, until their font has arrived; app.js then adds .mq-on and they fade in
+   already moving at the right width (Ifan, 18 Dec 2026). html.rv-all is the safety net if app.js never runs. */
+html.js .marquee .track { opacity: 0; transition: opacity .35s ease }
+html.js .marquee.mq-on .track, html.rv-all .marquee .track { opacity: 1 }
 .mq-top::-webkit-scrollbar { display: none }
 .marquee .track { display: flex; align-items: center; gap: 1.6rem; width: max-content; padding-inline: 1.1rem; font-family: var(--f-display); font-size: clamp(2.35rem, 6vw, 4.3rem); line-height: 1; white-space: nowrap }
 .marquee.drag, .marquee.drag .mq-top { cursor: grabbing }

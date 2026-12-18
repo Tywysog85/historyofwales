@@ -236,7 +236,7 @@ try {
   const hemiF = new THREE.HemisphereLight(0x6272a8, 0x0c0e16, 0.5), moonF = new THREE.DirectionalLight(0xbfcfff, 1.9); moonF.position.set(70, 60, 25);
   moonF.castShadow = true; moonF.shadow.mapSize.set(2048, 2048); Object.assign(moonF.shadow.camera, { left: -60, right: 60, top: 60, bottom: -60, near: 1, far: 300 }); moonF.shadow.bias = -0.0006; moonF.shadow.normalBias = 0.05;
   fort.add(hemiF, moonF); camF.position.set(0, -4, FD); camF.lookAt(0, 14, 0);
-  let castle = null, wantCastle = false, W = 0, H = 0, key = "", flagV = -1;
+  let castle = null, wantCastle = false, W = 0, H = 0, key = "", flagV = -1, stage = 0;
   const cA = new THREE.Color(), cB = new THREE.Color(), v = new THREE.Vector3();
   const img = new Image();
   /* phones, and screens no more than 1600 real pixels wide, get half-size castle stone pictures (the same look there, 250 KB less).
@@ -268,7 +268,7 @@ try {
     cam.aspect = W / H; cam.setViewOffset(Wf, Hf, Wf / 2 - x, Hf / 2 - y, W, H); cam.updateProjectionMatrix();
   }
   /* st: W, H, sumX, sumY (where the summit goes), ppm (pixels to the metre at the summit), ground {x, y, ppm} (where the foot of the castle goes), castle (true to show it),
-     t (ms), sun (0..1), fog (colour of the haze), flag (the flag painted on a canvas), flagV (goes up when that painting changes) */
+     t (ms), sun (0..1, the light on the land), lit (0..1, daylight for the castle windows; sun when left out), fog (colour of the haze), flag (the flag painted on a canvas), flagV (goes up when that painting changes) */
   api.frame = function (st) {
     if (!api.ready) return;
     if (st.W !== W || st.H !== H) { W = st.W; H = st.H; renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, W < 700 ? 1.5 : 2)); renderer.setSize(W, H, false); key = ""; }
@@ -276,7 +276,8 @@ try {
     if (st.castle && !castle && !noCastle) return;
     const c = castle && st.castle, tt = st.t / 1000; if (castle) castle.group.visible = !!c;
     if (c && st.flagV !== flagV) { flagV = st.flagV; castle.flagTex.needsUpdate = true; key = ""; }
-    const k = [st.sumX, st.sumY, st.ppm * 1000, st.sun, st.fog, st.mist, st.ground.x, st.ground.y, st.ground.ppm * 1000, (st.ground.tilt || 0) * 1000, String(st.ground.fade || ""), c ? 1 : 0].map((q) => typeof q === "number" ? q.toFixed(1) : q).join("|");
+    const lit = st.lit == null ? st.sun || 0 : st.lit; /* castle windows and fires: they follow the real time of day, while the land keeps its own light (st.sun) */
+    const k = [st.sumX, st.sumY, st.ppm * 1000, st.sun, lit, st.fog, st.mist, st.ground.x, st.ground.y, st.ground.ppm * 1000, (st.ground.tilt || 0) * 1000, String(st.ground.fade || ""), c ? 1 : 0].map((q) => typeof q === "number" ? q.toFixed(1) : q).join("|");
     const full = k !== key; key = k;
     if (!full && !c) return;
     if (full) {
@@ -291,7 +292,7 @@ try {
       /* tilt lifts the far side of the moor (radians), so it rises to meet the mountains where they stand well above the castle (tablets, phones in desktop mode) */
       if (moor) moor.rotation.x = st.ground.tilt || 0;
       if (st.ground.fade) FADE.value.set(st.ground.fade[0], st.ground.fade[1]);
-      if (c) { castle.lights.forEach((l, i) => { l.intensity = castle.base[i] * (1 - 0.7 * sun); }); castle.glows.forEach((g) => { g.material.opacity = 0.4 * (1 - 0.7 * sun); }); }
+      if (c) { castle.lights.forEach((l, i) => { l.intensity = castle.base[i] * (1 - 0.7 * lit); }); castle.glows.forEach((g) => { g.material.opacity = 0.4 * (1 - 0.7 * lit); }); }
       renderer.setScissorTest(false);
     } else {
       /* only the flag has moved: draw again just the patch of screen it flies in */
@@ -302,6 +303,14 @@ try {
       renderer.setScissor(x0, y0, x1 - x0, y1 - y0); renderer.setScissorTest(true);
     }
     if (c) castle.wave(tt);
+    /* The first picture is drawn in steps, one per frame, while the canvas is still see-through: the mountains, then the castle
+       with its shadows, then the two together, which is the first one shown. Drawing it all in one frame held the browser for
+       up to half a second in Firefox (Ifan, 18 Dec 2026), so the opening screen stuttered as the 3D arrived. */
+    if (!api.shown && stage < 2) {
+      renderer.clear();
+      if (stage === 0) renderer.render(land, camL); else renderer.render(fort, camF);
+      stage++; key = ""; return;
+    }
     renderer.clear(); renderer.render(land, camL);
     renderer.clearDepth(); renderer.render(fort, camF);
     if (full && !api.shown) { api.shown = true; canvas.style.opacity = 1; }
