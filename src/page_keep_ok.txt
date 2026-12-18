@@ -1,0 +1,4 @@
+# Pages allowed to lose information in the next build (src/keep_info.py, Ifan 18 Dec 2026).
+# Only for a deliberate change: a page moved or merged into another, a wrong reference or picture taken out by the fact-check.
+# One page a line, then why:   en/people/some-page   merged into en/people/other-page
+# The build takes the page's new counts into src/page_keep.tsv and removes its line by itself (commit both files).

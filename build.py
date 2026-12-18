@@ -8198,6 +8198,7 @@ def main():
         PX.check_missing()  # every page has a picture of its own, never its age's stock picture (src/pictures.py)
     RT.fix(out)  # every "N min" label worked out from the page's own article text at 230 words a minute (src/read_time.py)
     SHORT.check(out)  # every content page at least a five-minute read (src/short_reads.py)
+    import keep_info as KEEP; KEEP.check(out)  # no page loses words, poem lines, quotes, references, citations, pictures or credits against src/page_keep.tsv (src/keep_info.py, Ifan 18 Dec 2026)
     AUDIT.check(out)  # the 5 Dec 2026 audit's checks: A–Z, What's New order, gallery buttons, Welsh 3D notes, quiz, death years, long reads, Cymraeg pairs (src/audit_checks.py)
     import release_checks as RELC; RELC.check(out)  # release checks: search marks, promoted pages in search, structured data, section/map links, castle years, print (src/release_checks.py, 7 Dec 2026)
     import shared_names as SHN; SHN.check(out)  # new links to a person/place name shared by two pages or places stop until confirmed (src/shared_names.py, Ifan 7 Dec 2026)
