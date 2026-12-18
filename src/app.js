@@ -377,7 +377,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
      and the flag is drawn again in thin upright strips that move with the same wave as the 3D flag (castle.wave in
      tools/land3d.src.js). FX, FY: where the flag meets the pole in the wide still picture (its pixels); FP: its pixels to the metre;
      BX, BY: where the picture behind it goes. */
-  var FLAGP = { FX: 1658, FY: 64, FP: 9.9, BX: 1648, BY: 54 };
+  var FLAGP = { FX: 1658, FY: 59.5, FP: 9.9, BX: 1648, BY: 54 };
   function drawStillFlag(t) {
     var im = STILL_IMG.land, r = STILL_IMG.ref, fb = STILL_IMG.flagBg; if (!fb || !FLAG || r !== STILL_REF.w) return;
     var WL = wideLand(W, H), s = WL.s / r.d, x0 = WL.right - im.width * s, y0 = H + r.b * WL.s - im.height * s;
@@ -547,7 +547,9 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
         /* Browsers that cannot build 3D shaders in the background (no KHR_parallel_shader_compile: Firefox, Safari) froze the
            screen for up to 0.3 s while the 3D land started, so the moving words paused there (Ifan, 18 Dec 2026, Firefox 162).
            They keep the still picture of the land, which lines up with the 3D exactly, and only the dragon is 3D. ?land=3d forces the 3D land. */
-        if (!midP && !/[?&]land=3d/.test(location.search) && !(gl3.getExtension && gl3.getExtension("KHR_parallel_shader_compile"))) { LANDONLY = true; window.HCL3_OFF = 1; window.HCL3_WANT = 0; if (!narrowP) { var fbi = new Image(); fbi.onload = function () { STILL_IMG.flagBg = fbi; }; fbi.src = "hero-flag-bg-w.webp?v=__LANDV__"; FLAG = flagArt(); } }
+        /* Wide screens in every browser keep the still land and its own waving flag (Ifan, 18 Dec 2026: "Can both Firefox and Chrome
+           use the new version?"): the same look everywhere, no swap, and about 1.5 MB less to download. */
+        if (!midP && !/[?&]land=3d/.test(location.search) && (!narrowP || !(gl3.getExtension && gl3.getExtension("KHR_parallel_shader_compile")))) { LANDONLY = true; window.HCL3_OFF = 1; window.HCL3_WANT = 0; if (!narrowP) { var fbi = new Image(); fbi.onload = function () { STILL_IMG.flagBg = fbi; }; fbi.src = "hero-flag-bg-w.webp?v=__LANDV__"; FLAG = flagArt(); } }
         var lp = midP ? null : new Image(); if (lp) { lp.onload = function () { STILL_IMG.land = lp; cl.style.transition = "none"; }; lp.src = "hero-land-" + (narrowP ? "p" : "w") + "-" + (!narrowP || SKY.sun > 0.5 ? "day" : "night") + ".webp?v=__LANDV__"; } /* the preview: same file and number as the still pictures below */
         var c3 = document.createElement("canvas"); c3.id = "sky3d"; c3.setAttribute("aria-hidden", "true"); cv.after(c3);
         var cl = document.createElement("canvas"); cl.id = "land3d"; cl.setAttribute("aria-hidden", "true"); cv.after(cl);
