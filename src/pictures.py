@@ -1585,7 +1585,7 @@ EXTRA.update({
     "Welsh Triple Harp MET DT267636.jpg": ("John Richards of Llanrwst; Metropolitan Museum of Art, New York", "CC0", "https://creativecommons.org/publicdomain/zero/1.0/",
         "A Welsh triple harp, the telyn deires, made by John Richards of Llanrwst", "Telyn deires Gymreig, gwaith John Richards o Lanrwst"),
     "Mari Lwyd at Llangynwyd in the early 20th century.jpg": ("Frederic Evans, about 1904–10", "Public domain", _PD,
-        "The Mari Lwyd at Llangynwyd in Glamorgan, about 1904–10", "Y Fari Lwyd yn Llangynwyd, Morgannwg, tua 1904–10"),
+        "The Mari Lwyd at Llangynwyd in Glamorgan", "Y Fari Lwyd yn Llangynwyd, Morgannwg"),
     "Salem (5141231).jpg": ("Sydney Curnow Vosper, 1908; National Library of Wales", "Public domain", _PD,
         "Salem, Curnow Vosper’s painting of 1908: Siân Owen in her Welsh shawl and tall hat at Capel Salem, Cefncymerau",
         "Salem, darlun Curnow Vosper o 1908: Siân Owen yn ei siôl a’i het Gymreig yng Nghapel Salem, Cefncymerau"),
