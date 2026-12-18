@@ -17,7 +17,7 @@ c = open(p, encoding="utf-8").read()
 # most viewers: function v(x){n.autoRotate=!1,n.enableDamping=!1,...  (n = controls, the camera is t)
 c, k = re.subn(r"(function \w+\(\w+\)\{)(\w+)(\.autoRotate=!1,\2\.enableDamping=!1)", r"window.__h={t,n:\2};\1\2\3", c, count=1)
 if not k:  # Caerphilly: function p(T){m=T;let{p:N,t:z}=d[T] ... n.fov=..., l.target.copy(V)
-    m = re.search(r"(\w+)\.updateProjectionMatrix\(\),__hwCam\.on=!1,\1\.position\.copy\(\w+\),(\w+)\.target\.copy", c)
+    m = re.search(r"(\w+)\.updateProjectionMatrix\(\),__hwCam\.on=!1,\1\.position\.copy\([\w$]+\),(\w+)\.target\.copy", c)
     f = re.search(r"function \w+\(\w+\)\{\w+=\w+;let\{p:", c)
     if m and not f:  # Dolbadarn 15 Dec: the nearest "function x(y){" before the camera move is the stop function
         f = list(re.finditer(r"function \w+\(\w+\)\{", c[:m.start()]))[-1:]
