@@ -211,7 +211,7 @@ cy/brwydrau/mechain	4660	22	1	0	3	206	8	1
 cy/brwydrau/meigen-hatfield-chase	4095	24	1	0	3	168	9	1
 cy/brwydrau/minden	2912	18	0	0	3	124	6	1
 cy/brwydrau/mocetauc	3972	21	1	0	3	190	6	1
-cy/brwydrau/moel-y-don	3678	24	1	0	3	172	9	1
+cy/brwydrau/moel-y-don	6010	29	2	0	3	325	9	1
 cy/brwydrau/mold-castle-taken	5261	29	3	0	3	209	8	1
 cy/brwydrau/mon-laid-waste	5232	22	1	0	3	180	7	1
 cy/brwydrau/mon-raided-again	4376	21	1	0	3	155	7	1
@@ -653,7 +653,7 @@ cy/digwyddiadau/the-first-chapel-at-llanfaches	3681	28	0	0	3	183	14	1
 cy/digwyddiadau/the-first-copper-works-at-swansea	3330	27	0	0	3	173	12	1
 cy/digwyddiadau/the-first-eisteddfod	7829	33	1	0	4	448	15	1
 cy/digwyddiadau/the-first-farmers	3817	24	0	0	4	174	10	1
-cy/digwyddiadau/the-first-gorsedd	3998	28	1	0	4	219	14	1
+cy/digwyddiadau/the-first-gorsedd	6451	30	1	0	4	379	14	1
 cy/digwyddiadau/the-first-grand-slam	5490	27	0	0	3	303	10	1
 cy/digwyddiadau/the-first-iron	3238	22	0	0	3	178	10	1
 cy/digwyddiadau/the-first-king-of-all-wales-falls	5621	31	0	0	4	221	11	1
@@ -707,7 +707,7 @@ cy/digwyddiadau/the-menai-bridge	3961	31	0	0	4	226	13	1
 cy/digwyddiadau/the-merthyr-rising	7034	40	0	0	4	313	18	1
 cy/digwyddiadau/the-message-of-peace-and-goodwill	3653	26	0	0	3	247	10	1
 cy/digwyddiadau/the-methodist-revival	6120	40	0	0	3	311	15	1
-cy/digwyddiadau/the-methodists-break-away	5345	27	0	0	4	220	12	1
+cy/digwyddiadau/the-methodists-break-away	7293	28	0	0	4	336	12	1
 cy/digwyddiadau/the-microphone	4120	30	0	0	2	217	15	1
 cy/digwyddiadau/the-millennium-stadium	5716	27	0	0	2	330	11	1
 cy/digwyddiadau/the-mills-of-the-west	3479	29	0	0	5	182	11	1
@@ -822,7 +822,7 @@ cy/digwyddiadau/william-at-st-davids	7824	34	0	0	3	412	13	1
 cy/digwyddiadau/y-beibl-bach	6683	25	0	0	2	342	12	1
 cy/digwyddiadau/y-gododdin	7847	31	1	0	4	349	12	1
 cy/digwyddiadau/y-wladfa	7728	31	0	0	11	511	14	1
-cy/digwyddiadau/yale	5061	29	1	0	4	262	13	1
+cy/digwyddiadau/yale	7965	30	1	0	4	422	14	1
 cy/digwyddiadau/yes-to-devolution	6382	33	0	0	4	309	13	1
 cy/erthyglau/ab-ithel-a-r-hen-gofnodion	5009	27	2	0	0	219	6	1
 cy/erthyglau/aberfan	5272	26	3	0	0	190	5	1
@@ -1461,7 +1461,7 @@ cy/lleoedd/moel-arthur	6619	33	0	0	7	476	9	1
 cy/lleoedd/moel-hiraddug	6706	34	0	0	7	460	9	1
 cy/lleoedd/moel-y-gaer-llanbedr	5321	32	0	0	7	238	10	1
 cy/lleoedd/moel-y-gaer-rhosesmor	5262	33	0	0	7	281	9	1
-cy/lleoedd/mold	5332	36	0	0	7	289	21	1
+cy/lleoedd/mold	8235	36	0	0	7	451	21	1
 cy/lleoedd/mold-castle	6153	28	0	0	10	378	9	1
 cy/lleoedd/monmouth-castle	12023	29	1	0	10	712	9	1
 cy/lleoedd/montgomery-castle	10607	37	1	0	10	688	11	1
@@ -2638,7 +2638,7 @@ cy/pobl/hywel-y-fwyall	7858	33	6	0	4	500	18	1
 cy/pobl/hywyn	3251	19	2	0	1	122	11	1
 cy/pobl/ian-rush	4179	21	0	0	1	261	25	1
 cy/pobl/ian-woosnam	4450	21	0	0	1	293	28	1
-cy/pobl/iddon	3350	17	1	0	1	114	14	1
+cy/pobl/iddon	6572	22	1	0	1	280	15	1
 cy/pobl/idloes	5924	23	0	0	1	289	10	1
 cy/pobl/idris-davies	5463	40	1	0	1	212	18	1
 cy/pobl/idwal-foel	10443	32	0	0	4	424	53	1
@@ -3784,7 +3784,7 @@ cy/trefi/llanystumdwy	6140	29	0	0	4	304	19	1
 cy/trefi/loughor	3240	27	0	0	4	134	15	1
 cy/trefi/machynlleth	4906	37	0	0	4	231	14	1
 cy/trefi/maesteg	6023	27	0	0	4	318	14	1
-cy/trefi/manorbier	3042	26	0	0	4	123	14	1
+cy/trefi/manorbier	5805	28	0	0	4	309	14	1
 cy/trefi/map-enwau-lleoedd	11331	272	0	0	6	278	9	1
 cy/trefi/margam	3991	28	0	0	4	185	15	1
 cy/trefi/meifod	6851	29	0	0	4	310	16	1
@@ -3863,7 +3863,7 @@ cy/trefi/st-fagans	6497	33	0	0	4	315	16	1
 cy/trefi/swansea	4225	47	0	0	4	152	39	1
 cy/trefi/talgarth	5152	31	0	0	4	177	15	1
 cy/trefi/talley	5721	31	0	0	4	361	14	1
-cy/trefi/talysarn	3419	26	0	0	4	162	15	1
+cy/trefi/talysarn	5795	28	0	0	4	294	15	1
 cy/trefi/tenby	4642	33	0	0	4	173	22	1
 cy/trefi/tintern	6748	28	0	0	4	418	19	1
 cy/trefi/tongwynlais	4135	26	0	0	4	168	14	1
@@ -3877,7 +3877,7 @@ cy/trefi/trehafod	3535	24	0	0	4	153	14	1
 cy/trefi/treharris	3000	25	0	0	4	130	14	1
 cy/trefi/treherbert	3038	25	0	0	4	122	14	1
 cy/trefi/trellech	3466	24	0	0	4	169	13	1
-cy/trefi/treorchy	4018	26	0	0	4	165	14	1
+cy/trefi/treorchy	5899	28	0	0	4	259	14	1
 cy/trefi/tywyn	4229	27	0	0	4	211	12	1
 cy/trefi/usk	3839	25	0	0	4	168	15	1
 cy/trefi/valley	3645	25	0	0	4	164	15	1
@@ -4098,7 +4098,7 @@ en/battles/mechain	5093	22	1	0	3	206	8	1
 en/battles/meigen-hatfield-chase	4501	24	1	0	3	168	9	1
 en/battles/minden	3022	18	0	0	3	124	6	1
 en/battles/mocetauc	4443	21	1	0	3	190	6	1
-en/battles/moel-y-don	3993	24	1	0	3	172	9	1
+en/battles/moel-y-don	6813	29	2	0	3	325	9	1
 en/battles/mold-castle-taken	5852	29	3	0	3	209	8	1
 en/battles/mon-laid-waste	5814	22	1	0	3	180	7	1
 en/battles/mon-raided-again	4737	21	1	0	3	155	7	1
@@ -4562,7 +4562,7 @@ en/events/the-first-chapel-at-llanfaches	4085	28	0	0	3	183	14	1
 en/events/the-first-copper-works-at-swansea	3518	27	0	0	3	173	12	1
 en/events/the-first-eisteddfod	8361	33	1	0	4	448	15	1
 en/events/the-first-farmers	3858	24	0	0	4	174	10	1
-en/events/the-first-gorsedd	4197	28	1	0	4	219	14	1
+en/events/the-first-gorsedd	7286	30	1	0	4	379	14	1
 en/events/the-first-grand-slam	5660	27	0	0	3	303	10	1
 en/events/the-first-iron	3370	22	0	0	3	178	10	1
 en/events/the-first-king-of-all-wales-falls	6006	31	0	0	4	221	11	1
@@ -4616,7 +4616,7 @@ en/events/the-menai-bridge	3949	31	0	0	4	226	13	1
 en/events/the-merthyr-rising	7378	40	0	0	4	313	18	1
 en/events/the-message-of-peace-and-goodwill	3769	26	0	0	3	247	10	1
 en/events/the-methodist-revival	6485	40	0	0	3	311	15	1
-en/events/the-methodists-break-away	5740	27	0	0	4	220	12	1
+en/events/the-methodists-break-away	7865	28	0	0	4	336	12	1
 en/events/the-microphone	4337	30	0	0	2	217	15	1
 en/events/the-millennium-stadium	5734	27	0	0	2	330	11	1
 en/events/the-mills-of-the-west	3644	29	0	0	5	182	11	1
@@ -4731,7 +4731,7 @@ en/events/william-at-st-davids	8470	34	0	0	3	412	13	1
 en/events/y-beibl-bach	7206	25	0	0	2	342	12	1
 en/events/y-gododdin	8253	31	1	0	4	349	12	1
 en/events/y-wladfa	8023	31	0	0	11	511	14	1
-en/events/yale	5418	29	1	0	4	262	13	1
+en/events/yale	8443	30	1	0	4	422	14	1
 en/events/yes-to-devolution	6529	33	0	0	4	309	13	1
 en/kings/brycheiniog	5576	29	0	0	6	171	6	1
 en/kings/ceredigion	8314	39	0	0	8	237	11	1
@@ -6017,7 +6017,7 @@ en/people/hywel-y-fwyall	8377	33	6	0	4	500	18	1
 en/people/hywyn	3445	19	2	0	1	122	11	1
 en/people/ian-rush	4194	21	0	0	1	261	25	1
 en/people/ian-woosnam	4449	21	0	0	1	293	28	1
-en/people/iddon	3699	17	1	0	1	114	14	1
+en/people/iddon	7014	22	1	0	1	280	15	1
 en/people/idloes	6401	23	0	0	1	289	10	1
 en/people/idris-davies	5558	40	1	0	1	212	18	1
 en/people/idwal-foel	11201	32	0	0	4	424	53	1
@@ -6820,7 +6820,7 @@ en/places/moel-arthur	6862	33	0	0	7	476	9	1
 en/places/moel-hiraddug	6991	34	0	0	7	460	9	1
 en/places/moel-y-gaer-llanbedr	5499	32	0	0	7	238	10	1
 en/places/moel-y-gaer-rhosesmor	5264	33	0	0	7	281	9	1
-en/places/mold	5421	36	0	0	7	289	21	1
+en/places/mold	8465	36	0	0	7	451	21	1
 en/places/mold-castle	6395	28	0	0	10	378	9	1
 en/places/monmouth-castle	12935	29	1	0	10	712	9	1
 en/places/montgomery-castle	11419	37	1	0	10	688	11	1
@@ -7671,7 +7671,7 @@ en/towns/llanystumdwy	6879	29	0	0	4	304	19	1
 en/towns/loughor	3459	27	0	0	4	134	15	1
 en/towns/machynlleth	5290	37	0	0	4	231	14	1
 en/towns/maesteg	6359	27	0	0	4	318	14	1
-en/towns/manorbier	3199	26	0	0	4	123	14	1
+en/towns/manorbier	6178	28	0	0	4	309	14	1
 en/towns/margam	4185	28	0	0	4	185	15	1
 en/towns/meifod	7813	29	0	0	4	318	16	1
 en/towns/menai-bridge	3484	28	0	0	4	132	16	1
@@ -7750,7 +7750,7 @@ en/towns/st-fagans	7020	33	0	0	4	315	16	1
 en/towns/swansea	4318	47	0	0	4	152	39	1
 en/towns/talgarth	5543	31	0	0	4	177	15	1
 en/towns/talley	6169	31	0	0	4	361	14	1
-en/towns/talysarn	3707	26	0	0	4	162	15	1
+en/towns/talysarn	6611	28	0	0	4	294	15	1
 en/towns/tenby	4832	33	0	0	4	173	22	1
 en/towns/tintern	7013	28	0	0	4	418	19	1
 en/towns/tongwynlais	4353	26	0	0	4	168	14	1
@@ -7764,7 +7764,7 @@ en/towns/trehafod	3632	24	0	0	4	153	14	1
 en/towns/treharris	3068	25	0	0	4	130	14	1
 en/towns/treherbert	3177	25	0	0	4	122	14	1
 en/towns/trellech	3522	24	0	0	4	169	13	1
-en/towns/treorchy	4219	26	0	0	4	165	14	1
+en/towns/treorchy	6582	28	0	0	4	263	14	1
 en/towns/tywyn	4533	27	0	0	4	211	12	1
 en/towns/usk	4250	25	0	0	4	168	15	1
 en/towns/valley	3847	25	0	0	4	164	15	1
