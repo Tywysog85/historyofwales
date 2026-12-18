@@ -390,18 +390,28 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     /* drawn on its own small canvas first, so the light and shade on each strip never doubles where strips overlap */
     var fw = Math.ceil(FW * pm * 1.1 + 4), fh = Math.ceil(FH * pm * 1.5 + 4), d = dpr, fc = STILL_IMG.fc || (STILL_IMG.fc = document.createElement("canvas"));
     if (fc.width !== Math.ceil(fw * d) || fc.height !== Math.ceil(fh * d)) { fc.width = Math.ceil(fw * d); fc.height = Math.ceil(fh * d); }
-    var g = fc.getContext("2d"); g.setTransform(d, 0, 0, d, 0, 0); g.clearRect(0, 0, fw, fh); g.globalCompositeOperation = "source-over";
+    /* a copy of the flag painting at about twice the size it is drawn, made once per size: shrinking the 600 px painting straight
+       down to a few dozen pixels made the edges and the dragon look jagged (Ifan, 18 Dec 2026: "less pixelated") */
+    var tw = Math.max(32, Math.round(FW * pm * d * 2)), sf = STILL_IMG.flagS;
+    if (!sf || sf.width !== tw || STILL_IMG.flagV !== FLAGV) {
+      sf = STILL_IMG.flagS = document.createElement("canvas"); sf.width = tw; sf.height = Math.round(tw * 0.6); STILL_IMG.flagV = FLAGV;
+      var q = sf.getContext("2d"), mid = document.createElement("canvas"); mid.width = Math.max(tw, 300); mid.height = Math.round(mid.width * 0.6);
+      var mq = mid.getContext("2d"); mq.imageSmoothingQuality = "high"; mq.drawImage(FLAG, 0, 0, mid.width, mid.height); /* halve in steps, so every pixel of the painting counts */
+      q.imageSmoothingQuality = "high"; q.drawImage(mid, 0, 0, sf.width, sf.height);
+    }
+    sw = sf.width / N;
+    var g = fc.getContext("2d"); g.setTransform(d, 0, 0, d, 0, 0); g.clearRect(0, 0, fw, fh); g.globalCompositeOperation = "source-over"; g.imageSmoothingQuality = "high";
     var col = [];
     for (var i = 0; i < N; i++) {
       var k0 = i / N, k1 = (i + 1) / N, km = (k0 + k1) / 2, xl = X(k0) + 1, xr = X(k1) + 1, sc = pm * (1 + 0.18 * km); /* the far end of the flag is nearer the eye, so a little taller */
       var top = 1 + drop(km, FH / 2) * sc, bot = 1 + (FH + drop(km, -FH / 2)) * sc;
-      g.drawImage(FLAG, i * sw, 0, sw, FLAG.height, xl, top, xr - xl + 0.5, bot - top);
+      g.drawImage(sf, i * sw, 0, sw, sf.height, xl, top, xr - xl + 0.5, bot - top);
       col.push([xl, xr - xl, top, bot - top, Math.max(-0.28, Math.min(0.12, -(z(k1) - z(k0)) / (FW / N) * 0.3))]);
     }
     g.globalCompositeOperation = "source-atop"; /* the folds catch the light or fall into shade; then the evening light on the cloth, as in the still */
     col.forEach(function (c) { g.fillStyle = c[4] < 0 ? "rgba(0,0,0," + (-c[4]) + ")" : "rgba(255,255,255," + c[4] + ")"; g.fillRect(c[0], c[2] - 2, c[1], c[3] + 4); });
     g.fillStyle = "rgba(60,60,75,.15)"; g.fillRect(0, 0, fw, fh);
-    cx.drawImage(fc, ax - 1, ay - 1, fw, fh);
+    cx.imageSmoothingQuality = "high"; cx.drawImage(fc, ax - 1, ay - 1, fw, fh);
   }
   function stillFade(im) {
     if (STILL_IMG.fade && STILL_IMG.fadeOf === im) return STILL_IMG.fade;
