@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-18", 'Dylan Thomas’s 18 Poems, 1934: the Page Has Grown', '18 Poems Dylan Thomas, 1934: Mae’r Dudalen wedi Tyfu',
+     'The page on Dylan Thomas’s first book has grown into a full story: his Welsh-speaking family, the Swansea Notebooks, the Poets’ Corner prize and the 250 copies of December 1934.',
+     'Mae’r dudalen am lyfr cyntaf Dylan Thomas wedi tyfu’n stori lawn: ei deulu Cymraeg, Llyfrau Nodiadau Abertawe, gwobr Poets’ Corner a’r 250 copi o Ragfyr 1934.',
+     'event-18-poems.html'),
     ("2026-12-18", 'Manorbier: the Page Has Grown', 'Maenorbŷr: Mae’r Dudalen wedi Tyfu',
      'The page on Manorbier has grown into a full story: the de Barri castle, Gerald of Wales’s boyhood, the church, the dovecote and the barn.',
      'Mae’r dudalen am Faenorbŷr wedi tyfu’n stori lawn: castell y de Barri, plentyndod Gerallt Gymro, yr eglwys, y colomendy a’r ysgubor.',
