@@ -675,7 +675,9 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     closeChapter();
     if (HERO && /^#(quiz|game)$/.test(location.hash)) { location.replace(hcGo("quiz.html" + location.hash)); return; }
     var q = /^#(ev-\d+|era-(\w+))$/.exec(location.hash);
-    if (q && HAS_TL) { if (q[2] && ERA[q[2]]) { setTlEra(q[2]); } else if (tlEra !== "all") setTlEra("all"); setTimeout(function () { if (q[2]) window.scrollTo(0, 0); else goTo(document.getElementById(q[1]), "center"); }, 60); }
+    /* #era-<id> shows that age with its heading at the top. The heading is in the page from the start now (build.py), so the
+       browser's own jump to it comes before this and no longer after: scroll to it here (Ifan, 18 Dec 2026) */
+    if (q && HAS_TL) { if (q[2] && ERA[q[2]]) { setTlEra(q[2]); } else if (tlEra !== "all") setTlEra("all"); setTimeout(function () { var h = document.getElementById(q[1]); if (q[2]) { if (h) h.scrollIntoView(); else window.scrollTo(0, 0); } else goTo(h, "center"); }, 60); }
     var p = /^#lle-([\w-]+)/.exec(location.hash); if (p && PLACE[p[1]]) { setMode("sites"); selectPlace(p[1]); setTimeout(function () { goTo($("#map")); }, 50); }
   }
   window.addEventListener("hashchange", route);
@@ -817,12 +819,15 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     var subj = D.TLT.map(function (t, k) { return [String(k), T(t[1], t[2])]; }).sort(function (a, b) { return key(a[1]).localeCompare(key(b[1]), lang); });
     var opts = [["", T("All", "Y cyfan")], ["key", T("Turning points", "Trobwyntiau")]].concat(subj);
     el.innerHTML = opts.map(function (o) { var c = n(o[0]); return c || tlTopic === o[0] ? '<button type="button" class="chip tl-subj" data-v="' + o[0] + '" aria-pressed="' + (tlTopic === o[0]) + '">' + esc(o[1]) + ' <span class="c-dates">' + c + "</span></button>" : ""; }).join("");
+    topicWire(el);
+    chipRowKeep(el, sl);
+  }
+  function topicWire(el) {
     el.onclick = function (ev) {
       var b = ev.target.closest(".chip"); if (!b) return;
       if (tlTopic !== b.dataset.v) { tlTopic = b.dataset.v; renderTimeline(); }
       var first = $("#events li"); if (first) goTo(first);
     };
-    chipRowKeep(el, sl);
   }
   /* the list of ages folds behind one "Choose an age" button, which opens it and names the age chosen,
      so the events start near the top of the page (outside review, 19 Nov 2026) */
@@ -844,6 +849,10 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
       $("#tl-teaser").innerHTML = '<a class="chip" href="timeline.html">' + T("All", "Y cyfan") + ' <span style="opacity:.7">' + EVENTS.length + "</span></a>" +
         ERAS.map(function (e) { return '<a class="chip" data-era="' + e.id + '" href="timeline.html#era-' + e.id + '"><i></i>' + T(e.en, e.cy) + ' <span class="c-dates">' + T(e.spanEn, e.spanCy) + "</span></a>"; }).join("");
       return;
+    }
+    if (tlSsr) {
+      tlSsr = false;
+      if (tlEra === "all" && !tlTopic && !tlQ && $$("#events .ev").length === EVENTS.length) { tlAdopt(counts); return; }
     }
     var tf = $("#tl-filter"), tsl = tf.scrollLeft;
     chips(tf, tlEra, setTlEra, counts);
@@ -868,6 +877,21 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     $("#dial-bar").innerHTML = ERAS.map(function (E) { return '<div data-era="' + E.id + '" style="--n:' + counts[E.id] + '" title="' + esc(T(E.en, E.cy)) + '"><i></i></div>'; }).join("");
     var kept = {}; EVENTS.forEach(function (e, i) { if (tlKeep(e, i)) kept[e[E_ERA]] = (kept[e[E_ERA]] || 0) + 1; });
     renderAgesBar(tlTopic ? kept : counts);
+    onScroll();
+  }
+  /* The first load keeps the Timeline build.py wrote in full (data-ssr="full" on #events: every event, the age cards, the
+     subject pills, the count and the year box, as renderTimeline draws them). Drawing all 490 events again made Firefox lay the
+     page out twice and stutter (Ifan, 18 Dec 2026). Here only the handlers and the state are set up, and nothing on the page is
+     measured until onScroll's next frame; any filter, search or age jump that changes the list still goes through renderTimeline. */
+  var tlSsr = HAS_TL && $("#events").getAttribute("data-ssr") === "full";
+  function tlAdopt(counts) {
+    var tf = $("#tl-filter");
+    chips(tf, tlEra, setTlEra, counts);  /* the hidden age filter: nothing to lay out */
+    tlPick(tf);
+    if ($("#tl-topic")) topicWire($("#tl-topic"));
+    evEls = $$("#events .ev");
+    active = evEls[0] && evEls[0].classList.contains("on") ? 0 : -1;  /* build.py marks the first event and fills the year box for it */
+    var cur = $("#tl-ages [aria-current]"); if (cur) agesCur = cur.dataset.age;
     onScroll();
   }
   /* ---------- Timeline: ages bar (Ifan, 21 Nov 2026) ----------

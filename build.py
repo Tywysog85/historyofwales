@@ -6611,21 +6611,132 @@ TL_MAP = (f'<dialog class="tl-map" id="tl-map" aria-labelledby="tlm-h"><div clas
           f'<p class="tlm-go"><a class="btn solid" id="tlm-place" href="#">{bi("Read about the place", "Darllen am y lle")} →</a> '
           f'<a class="btn" id="tlm-big" href="map.html">{bi("Open the big map", "Agor y map mawr")}</a></p></div></div></dialog>')
 tl_fragment = tl_fragment.replace("<!--TLMAP-->", TL_MAP, 1)
-# Every event is in the page itself, not only drawn by app.js (fourth audit, 19 Nov 2026): with scripts off, or for a
-# search engine, the timeline still lists each event with a link to its page, and /timeline#era-roman finds its age.
-# app.js replaces this list with the full one (filters, summaries, map buttons) as soon as it runs.
+# The whole Timeline is in the page itself, exactly as app.js would draw it (Ifan, 18 Dec 2026: the list was drawn twice on
+# loading, a short list here and the full one by app.js, so Firefox moved and stuttered). Every event with its words,
+# evidence label, page link and map button; the age cards, subject pills, event count and year box too. app.js sees
+# data-ssr="full" on #events and keeps all of it on the first load, drawing the list again only when a filter changes it.
+# Each piece below mirrors its function in src/app.js (renderTimeline, eviTag, yearLabel, topicChips, renderAgesBar,
+# setActive, showYear): change both together. Before 19 Nov 2026 the page had no list at all without scripts (fourth audit).
+def _raw_bi(en, cy, tag="span", cls=""):
+    """bi() for words that are already HTML (no escaping)."""
+    if en == cy:
+        return en
+    c = f" {cls}" if cls else ""
+    return f'<{tag} class="l-en{c}" lang="en">{en}</{tag}><{tag} class="l-cy{c}" lang="cy">{cy}</{tag}>'
+
+
+def _tl_fmt(n):  # app.js fmt(): 2026, not 2,026; 230,000 BC keeps its comma
+    n = abs(n)
+    return f"{n:,}" if n >= 10000 else str(n)
+
+
+def _tl_year(ev, cy):  # app.js yearLabel()
+    y, c, end = ev[1], ev[2], ev[3]
+    pre = ("tua " if cy else "c. ") if c else ""
+    if y < 0:
+        return f"{pre}{_tl_fmt(y)} {'CC' if cy else 'BC'}"
+    if y < 1000:
+        return f"{pre}{y} OC" if cy else f"{pre}AD {y}"
+    return f"{pre}{y}" + (f"–{end}" if end else "")
+
+
+def _tl_dial_year(ev, cy):  # app.js showYear() paint(), for the first event
+    v = ev[1]
+    neg, a = v < 0, abs(v)
+    return (('<small style="margin:0 .1em 0 0">c. </small>' if ev[2] else "") + ("<small>AD </small>" if not neg and a < 1000 and not cy else "") + _tl_fmt(a)
+            + (f"<small> {'CC' if cy else 'BC'}</small>" if neg else ("<small> OC</small>" if a < 1000 and cy else "")))
+
+
+_TL_EVK = "".join(EVID.event_kind(ev) if ev[0] in EVID.EARLY else "-" for ev in D.EVENTS)
+
+
+def _tl_evi(i, ev):  # app.js eviTag()
+    lab = EVID.LABELS.get(_TL_EVK[i])
+    if not lab:
+        return ""
+    keys = EVID.event_src_key(ev) if ev[0] in EVID.EARLY else None
+    tag = lambda n: f'<span class="evi" data-k="{_TL_EVK[i]}"><span class="vh"> (</span>{e(lab[n])}' + ('<span class="vh">: </span></span>' if keys else '<span class="vh">)</span></span>')
+    if not keys:
+        return _raw_bi(tag(0), tag(1))
+    src = ["; ".join((EVID.SOURCES.get(x) or ("", ""))[n] for x in keys.split("+")) for n in (0, 1)]
+    return _raw_bi(tag(0) + f'<span class="evi-src">{e(src[0])}<span class="vh">)</span></span>', tag(1) + f'<span class="evi-src">{e(src[1])}<span class="vh">)</span></span>')
+
+
+def _tl_en(t):
+    """An event's English words as data.js gives them to app.js: cite markers out, the Cymraeg rule in (write() runs
+    CYR.fix_data on data.js). The list is marked keep-case so the page's own passes (place names, regions, Title Case)
+    leave these words alone: the first load and a list redrawn by a filter then read the same."""
+    import cymraeg_rule as CYR_
+    return CYR_.fix_html(CITE.strip(t), "data.js")
+
+
 def _tl_ssr():
     out, last = [], None
     for i, ev in enumerate(D.EVENTS):
         if ev[0] != last:
             E = ERA[ev[0]]
-            out.append(f'<li class="era-head" id="era-{E["id"]}" data-era="{E["id"]}"><span class="eyebrow">{bi(E["spanEn"], E["spanCy"])}</span><h3>{bi(E["en"], E["cy"])}</h3></li>')
+            out.append(f'<li class="era-head" id="era-{E["id"]}" data-era="{E["id"]}"><span class="eyebrow">{bi(E["spanEn"], E["spanCy"])}</span><h3>{bi(E["en"], E["cy"])}</h3>'
+                       f'<button type="button" data-open="{E["id"]}">{bi("Read the chapter", "Darllen y bennod")}</button></li>')
             last = ev[0]
-        out.append(f'<li class="ev" data-era="{ev[0]}"><time>{bi(year_label(ev), year_label(ev, True))}</time><h4><a href="{EP.href(ev)}">{bi(ev[5], ev[6])}</a></h4></li>')
+        title = bi(_tl_en(ev[5]), ev[6])
+        mapb = (f'<button type="button" class="maplink" data-map="{ev[10]}"><svg aria-hidden="true"><use href="#i-pin"/></svg>{bi("See it on the map", "Gweld ar y map")}</button>' if ev[10] else "")
+        out.append(f'<li class="ev wl-card{" key" if ev[9] else ""}{" on" if i == 0 else ""} keep-case" id="ev-{i}" data-i="{i}" data-era="{ev[0]}"><time>{bi(_tl_year(ev, False), _tl_year(ev, True))}</time>'
+                   f'<h4 class="keep-case">{title}{_tl_evi(i, ev)}</h4><p class="keep-case">{bi(_tl_en(ev[7]), CITE.strip(ev[8]))}</p><div class="links"><a class="wl" href="{EP.href(ev)}">{title}</a>{mapb}</div></li>')
     return "".join(out)
 
 
-tl_fragment = tl_fragment.replace('<ol class="events" id="events"></ol>', f'<ol class="events" id="events">{_tl_ssr()}</ol>', 1)
+def _tl_counts():
+    c = {}
+    for ev in D.EVENTS:
+        c[ev[0]] = c.get(ev[0], 0) + 1
+    return c
+
+
+def _tl_topics():  # app.js topicChips(), "All" chosen: one row per language, as each sorts the subjects A to Z in its own words
+    import unicodedata
+    import cymraeg_rule as CYR_
+    def n(k):
+        return sum(1 for i, ev in enumerate(D.EVENTS) if k == "" or (ev[9] if k == "key" else int(k) in EVT[i]))
+    def key(w, cy):
+        w = re.sub(r"^(The|Yr?) ", "", w)
+        w = re.sub(r"^Ch", "Cz", w) if cy else w
+        return unicodedata.normalize("NFD", w).encode("ascii", "ignore").decode().casefold()
+    out = []
+    for cy, cls in ((False, "l-en"), (True, "l-cy")):
+        subj = sorted(([str(k), t[2] if cy else CYR_.fix_text(t[1])] for k, t in enumerate(TLT)), key=lambda o: key(o[1], cy))   # sorted by the words shown ("The Cymry abroad")
+        opts = [["", "Y cyfan" if cy else "All"], ["key", "Trobwyntiau" if cy else "Turning points"]] + subj
+        out += [f'<button type="button" class="chip tl-subj {cls}" lang="{"cy" if cy else "en"}" data-v="{o[0]}" aria-pressed="{"true" if o[0] == "" else "false"}">{e(o[1])} <span class="c-dates">{n(o[0])}</span></button>'
+                for o in opts if n(o[0]) or o[0] == ""]
+    return "".join(out)
+
+
+def _tl_controls(frag):
+    counts, ev0 = _tl_counts(), D.EVENTS[0]
+    ages = "".join(f'<li><a href="#era-{E["id"]}" data-era="{E["id"]}" data-age="{E["id"]}"{' aria-current="true"' if E["id"] == ev0[0] else ""}><i aria-hidden="true">{k + 1}</i><b>{bi(E["en"], E["cy"])}</b><small>{bi(E["spanEn"], E["spanCy"])}'
+                   f'<span class="vh">, </span><span class="tl-ages-n">{counts.get(E["id"], 0)} {bi("events", "digwyddiad")}</span></small></a></li>' for k, E in enumerate(D.ERAS))
+    seen0 = {ev0[0]: 1}
+    bar = "".join(f'<div data-era="{E["id"]}" style="--n:{counts[E["id"]]}" title="{e(E["en"])}‖{e(E["cy"])}"><i style="--p: {seen0.get(E["id"], 0) / counts[E["id"]]:g};"></i></div>' for E in D.ERAS)
+    E0 = ERA[ev0[0]]
+    swaps = [
+        ('<ol class="tl-ages-row" id="tl-ages"></ol>', f'<ol class="tl-ages-row" id="tl-ages">{ages}</ol>'),
+        ('<span class="people-count" id="tl-count" role="status"></span>', f'<span class="people-count" id="tl-count" role="status">{len(D.EVENTS)} {bi("events", "digwyddiad")}</span>'),
+        ('<div class="chips" id="tl-topic" role="group" aria-label="Filter by subject‖Hidlo yn ôl pwnc"></div>', f'<div class="chips" id="tl-topic" role="group" aria-label="Filter by subject‖Hidlo yn ôl pwnc">{_tl_topics()}</div>'),
+        ('placeholder="e.g. 1282, Hywel, Tryweryn"', 'placeholder="e.g. 1282, Hywel, Tryweryn‖e.e. 1282, Hywel, Tryweryn"'),
+        ('<div class="dial" id="dial">', f'<div class="dial" id="dial" data-era="{ev0[0]}">'),
+        ('<div class="yr" id="dial-yr">230,000<small> BC</small></div>', f'<div class="yr" id="dial-yr">{_raw_bi(_tl_dial_year(ev0, False), _tl_dial_year(ev0, True))}</div>'),
+        ('<div class="era-name" id="dial-era"></div>', f'<div class="era-name" id="dial-era">{bi(E0["en"], E0["cy"])}</div>'),
+        ('<p class="now" id="dial-now"></p>', f'<p class="now keep-case" id="dial-now">{bi(_tl_en(ev0[5]), ev0[6])}</p>'),
+        ('<div class="bar" id="dial-bar"></div>', f'<div class="bar" id="dial-bar">{bar}</div>'),
+        ('<ol class="events" id="events"></ol>', f'<ol class="events" id="events" data-ssr="full">{_tl_ssr()}</ol>'),
+    ]
+    for old, new in swaps:
+        if old not in frag:
+            sys.exit(f"Timeline: '{old[:60]}' not found in timeline_section.html (build.py _tl_controls)")
+        frag = frag.replace(old, new, 1)
+    return frag
+
+
+tl_fragment = _tl_controls(tl_fragment)
 tl_fragment = tl_fragment.replace('<h3 id="tlm-h"></h3>', f'<h3 id="tlm-h">{bi("On the map", "Ar y map")}</h3>', 1)
 _qz_hero = (f'<header class="era-hero has-art" id="top" data-era="kings"><div class="hero-art">{A.scene("book", COL["kings"])}</div><div class="wrap"><p class="crumbs"><a href="index.html" data-cy="Hanes Cymru">History of Wales</a> / <a href="play.html" data-cy="Chwarae">Play</a></p>'
             '<p class="span" data-cy="Cwis">Quiz</p>'
