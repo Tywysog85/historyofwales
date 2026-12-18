@@ -185,7 +185,7 @@ def fix_stops(code):
     # widen some stops on phones themselves (cameraPose, landmarkFov). A jump must never be pulled back to the last
     # spot, so the land check is skipped for the jump itself; and a stop his code neither pulls back nor widens gets
     # the same wider phone view as above.
-    code, k = re.subn(r"(let\{end:(\w+),target:(\w+)\}=\w+\((\w+)\),(\w+)=\4\.fov\?\?39,(\w+)=([^;]*?)\?(\w+)\(\5,(\w+)\.aspect\):\5;)"
+    code, k = re.subn(r"(let\{end:([\w$]+),target:([\w$]+)\}=[\w$]+\(([\w$]+)\),([\w$]+)=\4\.fov\?\?39,([\w$]+)=([^;]*?)\?([\w$]+)\(\5,([\w$]+)\.aspect\):\5;)"
                       r"(\9\.fov=\6,\9\.updateProjectionMatrix\(\),)",
                       r"\1\6===\5&&Math.abs(\2.x-\4.p[0])+Math.abs(\2.z-\4.p[2])<.01&&(\6=__hwFov(\5));\10__hwCam.on=!1,", code, count=1)
     n += 2 * k
@@ -211,7 +211,7 @@ def fix_stops(code):
                           r"\6.updateProjectionMatrix(),__hwCam.on=!1,\6.position.copy(\1)", code, count=1)
         n += 2 * k
     # Any jump to a stop must never be pulled back by the land check (Caerphilly sets the view by its title, 25 Nov 2026).
-    code, k = re.subn(r"(\w+)\.updateProjectionMatrix\(\),(\1\.position\.copy\(\w+\),\w+\.target\.copy\()",
+    code, k = re.subn(r"([\w$]+)\.updateProjectionMatrix\(\),(\1\.position\.copy\([\w$]+\),[\w$]+\.target\.copy\()",
                       r"\1.updateProjectionMatrix(),__hwCam.on=!1,\2", code)
     n += k
     # Viewers of 30 Nov 2026 (Harlech, Strata Florida, Conwy) change the camera's near plane with the distance to what it
@@ -222,7 +222,7 @@ def fix_stops(code):
                       r"Math\.abs\(\w+\.near-", code))
     if m:
         lib, f, lo, hi = (m.group(1) if "clamp(" + m.group(2) + ".position" in m.group(0) else m.group(2)), m.group(3), m.group(4), m.group(5)
-        code, k = re.subn(r"(\w+)\.updateProjectionMatrix\(\),__hwCam\.on=!1,\1\.position\.copy\((\w+)\),\w+\.target\.copy\((\w+)\)",
+        code, k = re.subn(r"([\w$]+)\.updateProjectionMatrix\(\),__hwCam\.on=!1,\1\.position\.copy\(([\w$]+)\),[\w$]+\.target\.copy\(([\w$]+)\)",
                           lambda q: f"{q.group(1)}.near={lib}.clamp({q.group(2)}.distanceTo({q.group(3)})*{f},{lo},{hi}),{q.group(0)}",
                           code, count=1)
         print("near plane set before each stop" if k else "warning: near plane found but not the stop jump")
