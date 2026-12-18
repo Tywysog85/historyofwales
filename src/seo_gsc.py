@@ -1689,3 +1689,10 @@ T43S = {"place-rhaglan.html": "Raglan Castle: The Herberts’ Great Tower and th
         "town-treorchy.html": "Treorchy (Treorci): Rhondda Home of the Male Voice Choir"}
 assert all(len(v) <= 65 for v in T43S.values()), [v for v in T43S.values() if len(v) > 65]
 T.update(T43S)
+
+# 18 Dec late (Ifan shared five pages on Facebook, "make sure they have good titles"): 18 Poems EN+CY, Capel Celyn march CY
+T44S = {"event-18-poems.html": "18 Poems, 1934: Dylan Thomas’s First Book, Published at Twenty"}
+TC44S = {"event-18-poems.html": "18 Poems, 1934: llyfr cyntaf Dylan Thomas, yn ugain oed",
+         "event-the-march-to-liverpool.html": "Capel Celyn yn gorymdeithio i Lerpwl, 1956: dros Dryweryn"}
+assert all(len(v) <= 65 for v in list(T44S.values()) + list(TC44S.values()))
+T.update(T44S); TC.update(TC44S)
