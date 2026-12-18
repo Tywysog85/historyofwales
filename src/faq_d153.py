@@ -326,9 +326,9 @@ FAQ = {
          "Sut y daeth bythynnod Rhyd-y-car i Sain Ffagan?",
          "Codwyd Rhyd-y-car ym Merthyr tua 1795–1800 gan y meistr haearn Richard Crawshay, mewn dau deras o un ar bymtheg a thri ar ddeg o dai. Wedi i lifogydd ddifrodi’r bythynnod yn 1979, tynnwyd chwech i lawr yn 1982 a’u hailgodi yn Sain Ffagan rhwng 1984 a 1987, pob un wedi’i ddodrefnu ar gyfer blwyddyn wahanol rhwng 1805 a 1985."),
         ("What is Bute Town?",
-         "Bute Town, near Rhymney, is a model village whose terraces were built in a grand neo-Palladian style. Drawings of them were shown at the Royal Academy in London in 1828, and on the company’s map of 1838 the place is called New Town. Since repairs in 1979 the rows have won back their even look, and Lower Row keeps a small museum.",
+         "Bute Town, near Rhymney, is a model village whose terraces were built in a grand neo-Palladian style. Drawings of the Egyptian-style furnaces of its ironworks were shown at the Royal Academy in London in 1828, and on the company’s map of 1838 the place is called New Town. Since repairs in 1979 the rows have won back their even look, and Lower Row keeps a small museum.",
          "Beth yw Bute Town?",
-         "Pentref model ger Rhymni yw Bute Town, a’i derasau wedi’u codi mewn arddull neo-Palladaidd fawreddog. Dangoswyd darluniau ohonynt yn yr Academi Frenhinol yn Llundain yn 1828, ac ar fap y cwmni yn 1838 gelwir y lle yn New Town. Ers atgyweirio yn 1979 mae’r rhesi wedi adennill eu golwg wastad, ac mae amgueddfa fach yn Lower Row."),
+         "Pentref model ger Rhymni yw Bute Town, a’i derasau wedi’u codi mewn arddull neo-Palladaidd fawreddog. Dangoswyd darluniau o ffwrneisi Eifftaidd ei waith haearn yn yr Academi Frenhinol yn Llundain yn 1828, ac ar fap y cwmni yn 1838 gelwir y lle yn New Town. Ers atgyweirio yn 1979 mae’r rhesi wedi adennill eu golwg wastad, ac mae amgueddfa fach yn Lower Row."),
     ],
     "story-teulu-and-llu.html": [
         ("What was the teulu?",
