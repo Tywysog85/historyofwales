@@ -540,7 +540,7 @@ CITES["k7-gorsedd-wiki"] = wp("Gorsedd Cymru", "Gorsedd_Cymru",
 
 ADD["The first Gorsedd"] = dict(en=[
     "## A sword laid down",
-    "Even the Proclamation Scroll of 1791, read before the first Gorsedd, promised that no naked weapon would be held against the bards.[[cite:g12-mw-gorsedd]] At the first Gorsedd in 1792 Iolo, a man of peace, wished to show that the bards met in peace, and a naked sword was laid down and then sheathed, as a sign of peace.[[cite:g12-mw-gorsedd]] To this day the Grand Sword is only ever partly drawn from its sheath, and the present sword was designed in 1899 by Hubert Herkomer.[[cite:g12-mw-gorsedd]]",
+    "Even the Proclamation Scroll of 1791, issued before the first Gorsedd, promised that no naked weapon would be held against the bards.[[cite:g12-mw-gorsedd]] At the first Gorsedd in 1792 Iolo, a man of peace, wished to show that the bards met in peace, and a naked sword was laid down and then sheathed, as a sign of peace.[[cite:g12-mw-gorsedd]] To this day the Grand Sword is only ever partly drawn from its sheath, and the present sword was designed in 1899 by Hubert Herkomer.[[cite:g12-mw-gorsedd]]",
     "## The Nod Cyfrin",
     "The sign of the Gorsedd, /|\\, is the Nod Cyfrin or Mystic Mark, and as it has three shafts, so the Gorsedd has three orders, the Ovates in green, the Bards in blue and the Druids in white.[[cite:g12-bbc-gorsedd,g12-mw-robes]] Iolo’s son Taliesin ab Iolo added it to the Proclamation Scroll in 1833, and by 1884 the bards wore it on their sashes.[[cite:g12-mw-gorsedd,g12-mw-robes]]",
     "## Bardic Lodge, Flimston",
@@ -553,7 +553,7 @@ ADD["The first Gorsedd"] = dict(en=[
     "Bretons came to the Cardiff eisteddfod in 1899, and the Breton Gorsedd was founded in 1900. It held its first public ceremony at Brignogan in 1903. The Cornish Gorsedh first met at Boscawen Un in 1928.[[cite:ic-gorseddau-museum]]",
 ], cy=[
     "## Gosod cleddyf i lawr",
-    "Roedd hyd yn oed Sgrôl y Cyhoeddi yn 1791, a ddarllenwyd cyn yr Orsedd gyntaf, yn addo na fyddai arf noeth yn erbyn y beirdd.[[cite:g12-mw-gorsedd]] Yn yr Orsedd gyntaf yn 1792 mynnai Iolo, gŵr heddwch, ddangos bod y beirdd yn cyfarfod mewn heddwch, a gosodwyd cleddyf noeth i lawr a’i wainio, yn arwydd o heddwch.[[cite:g12-mw-gorsedd]] Hyd heddiw ni thynnir y Cleddyf Mawr ond yn rhannol o’i wain, a Hubert Herkomer a gynlluniodd y cleddyf presennol yn 1899.[[cite:g12-mw-gorsedd]]",
+    "Roedd hyd yn oed Sgrôl y Cyhoeddi yn 1791, a gyhoeddwyd cyn yr Orsedd gyntaf, yn addo na fyddai arf noeth yn erbyn y beirdd.[[cite:g12-mw-gorsedd]] Yn yr Orsedd gyntaf yn 1792 mynnai Iolo, gŵr heddwch, ddangos bod y beirdd yn cyfarfod mewn heddwch, a gosodwyd cleddyf noeth i lawr a’i wainio, yn arwydd o heddwch.[[cite:g12-mw-gorsedd]] Hyd heddiw ni thynnir y Cleddyf Mawr ond yn rhannol o’i wain, a Hubert Herkomer a gynlluniodd y cleddyf presennol yn 1899.[[cite:g12-mw-gorsedd]]",
     "## Y Nod Cyfrin",
     "Arwydd yr Orsedd, /|\\, yw’r Nod Cyfrin, ac fel y mae iddo dri phaladr, felly mae gan yr Orsedd dair urdd, yr Ofyddion mewn gwyrdd, y Beirdd mewn glas a’r Derwyddon mewn gwyn.[[cite:g12-bbc-gorsedd,g12-mw-robes]] Ychwanegodd Taliesin ab Iolo, mab Iolo, ef at Sgrôl y Cyhoeddi yn 1833, ac erbyn 1884 gwisgai’r beirdd ef ar eu sashiau.[[cite:g12-mw-gorsedd,g12-mw-robes]]",
     "## Bardic Lodge, Flimston",
