@@ -89,6 +89,7 @@ Added 17–18 Dec (full text archive lines 3686–3694):
 - Timeline built once in build.py `_tl_controls()`, kept by app.js `tlAdopt()`: change both together.
 - Home land: `wideLand(W, H)` in `src/app.js` places still and 3D; `warm()` in `tools/land3d.src.js` preloads; retake `hero-land-*.webp` when the 3D moves; word strip waits for the Gloock font.
 - 3D stop fix: `fix_stops` in `tools/add_recon.py` matches `[\w$]+` (Ifan's viewers can name a variable `$`).
+- 3D notes with doubt words (Strata Florida, 18 Dec): Ifan's about-box `<p>` text is fixed by `TEXT_FIXES[<id>]` (index.html only, never `app.js`); add Welsh keys for the FIXED wording, then `add_recon.py --cy <id>`; `audit_checks.viewers()` lists pieces still missing.
 - Blocked sites (museum.wales, amgueddfa.cymru): read them in the PC's built-in browser. GoatCounter phone screenshots blur slugs: check the nearest real slug before calling a link broken.
 Added 16–17 Dec (full text archive lines 3669–3682):
 - Batches: check a helper prefix is free first (`ls src/woven_<prefix>* src/inbrief_<prefix>* src/faq_<prefix>*`). Full `CARDS=0` build ~25 min: run it in the background (timeout 2400000 ms).

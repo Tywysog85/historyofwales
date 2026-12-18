@@ -108,6 +108,12 @@ TEXT_FIXES = {
                  "in the late 1600s. The lord’s chamber, window recesses, timber stair and household furnishings are reconstructed."),
                 ("The hearth, rushes and roof louvre illustrate how such a hall might have worked.",
                  "The hearth, rushes and roof louvre show such a hall in use.")],
+    "strata-florida": [  # no doubt words in the site's voice (Ifan's rule); his app.js stays word for word (18 Dec 2026)
+        ("Fragments suggest the form of the vaults and carved capitals. The clustered nave piers show one possible arrangement. Roofs,",
+         "The vaults and carved capitals follow surviving fragments. The clustered nave piers, roofs,"),
+        ("four floor slabs are illustrative.", "four floor slabs are reconstructed."),
+        ("The scene imagines a prince kneeling", "The scene shows a prince kneeling"),
+        ("arrangement of the altar are interpretations.", "arrangement of the altar are reconstructed.")],
 }
 
 
