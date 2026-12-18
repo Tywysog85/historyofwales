@@ -405,3 +405,8 @@ for _k, _v in _five.woven("text").items():
     if len(_en) != len(_cy):
         raise SystemExit(f"src/woven_*.py: text '{_k}': its English and Welsh pages differ in length, so the old text can't be kept safely")
     PAGES[_k] = dict(PAGES[_k], pEn=list(_v["en"]) + _en[_a:], pCy=list(_v["cy"]) + _cy[_a:])
+# Old-text guard (Ifan, 18 Dec 2026): stop the build if any poem / old-text page lost its old text, verse boxes,
+# fact rows, quotations, sources or reading list against src/texts_guard_snapshot.json (src/texts_guard.py)
+import texts_guard as _TG  # noqa: E402
+if not _os.environ.get("TEXTS_GUARD_SNAPSHOT"):
+    _TG.check(PAGES, FIGS, REFS, CITES, BY_ID)
