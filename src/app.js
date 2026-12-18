@@ -382,7 +382,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     var im = STILL_IMG.land, r = STILL_IMG.ref, fb = STILL_IMG.flagBg; if (!fb || !FLAG || r !== STILL_REF.w) return;
     var WL = wideLand(W, H), s = WL.s / r.d, x0 = WL.right - im.width * s, y0 = H + r.b * WL.s - im.height * s;
     cx.drawImage(fb, x0 + FLAGP.BX * s, y0 + FLAGP.BY * s, fb.width * s, fb.height * s);
-    var N = 64, FW = 9.4, FH = 5.64, ct = Math.cos(0.42), sn = Math.sin(0.42), pm = FLAGP.FP * s, ax = x0 + FLAGP.FX * s, ay = y0 + FLAGP.FY * s;
+    var N = 96, FW = 9.4, FH = 5.64, ct = Math.cos(0.42), sn = Math.sin(0.42), pm = FLAGP.FP * s, ax = x0 + FLAGP.FX * s, ay = y0 + FLAGP.FY * s;
     var tt = reduce ? 0 : t / 1000, pull = 1 + 0.3 * Math.sin(tt * 0.9), sw = FLAG.width / N;
     function z(k) { var ph = k * FW * 1.25 - tt * 5.2; return (Math.sin(ph) * 0.42 + Math.sin(ph * 0.47 + 1.3 + tt * 1.1) * 0.3) * (0.15 + 0.85 * k); }
     function X(k) { return ((k * FW - 0.5 * k * k * pull) * ct + z(k) * sn) * pm; }
@@ -403,13 +403,16 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     var g = fc.getContext("2d"); g.setTransform(d, 0, 0, d, 0, 0); g.clearRect(0, 0, fw, fh); g.globalCompositeOperation = "source-over"; g.imageSmoothingQuality = "high";
     var col = [];
     for (var i = 0; i < N; i++) {
-      var k0 = i / N, k1 = (i + 1) / N, km = (k0 + k1) / 2, xl = X(k0) + 1, xr = X(k1) + 1, sc = pm * (1 + 0.18 * km); /* the far end of the flag is nearer the eye, so a little taller */
-      var top = 1 + drop(km, FH / 2) * sc, bot = 1 + (FH + drop(km, -FH / 2)) * sc;
+      var k0 = i / N, k1 = (i + 1) / N, km = (k0 + k1) / 2, xl = X(k0) + 1, xr = X(k1) + 1, sc = pm; /* the same height all along, so the bottom edge runs level with the top (Ifan, 18 Dec 2026) */
+      var top = 1 + drop(km, FH / 2) * sc, bot = top + FH * sc;
       g.drawImage(sf, i * sw, 0, sw, sf.height, xl, top, xr - xl + 0.5, bot - top);
       col.push([xl, xr - xl, top, bot - top, Math.max(-0.28, Math.min(0.12, -(z(k1) - z(k0)) / (FW / N) * 0.3))]);
     }
     g.globalCompositeOperation = "source-atop"; /* the folds catch the light or fall into shade; then the evening light on the cloth, as in the still */
-    col.forEach(function (c) { g.fillStyle = c[4] < 0 ? "rgba(0,0,0," + (-c[4]) + ")" : "rgba(255,255,255," + c[4] + ")"; g.fillRect(c[0], c[2] - 2, c[1], c[3] + 4); });
+    /* one smooth sweep of light and shade along the flag, not a band per strip, so no upright stripes show */
+    var x0g = col[0][0], x1g = col[N - 1][0] + col[N - 1][1], lg = g.createLinearGradient(x0g, 0, x1g, 0);
+    col.forEach(function (c) { var v = c[4]; lg.addColorStop(Math.max(0, Math.min(1, (c[0] + c[1] / 2 - x0g) / (x1g - x0g))), v < 0 ? "rgba(0,0,0," + (-v).toFixed(3) + ")" : "rgba(255,255,255," + v.toFixed(3) + ")"); });
+    g.fillStyle = lg; g.fillRect(0, 0, fw, fh);
     g.fillStyle = "rgba(60,60,75,.15)"; g.fillRect(0, 0, fw, fh);
     cx.imageSmoothingQuality = "high"; cx.drawImage(fc, ax - 1, ay - 1, fw, fh);
   }
