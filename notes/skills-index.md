@@ -680,3 +680,7 @@ Line numbers are fixed: the archive does not change except for entries added at 
 **New skills as of 17 December 2026, evening (word for word)**
 
 - Batch file names can already exist, taking a 3D tour off for good, smooth moving strips, National Archives Discovery API, 17 Dec audit fixes, moving a Menu link, Welsh Journals via IIIF, town page sources, hillfort sources, chart and colliery facts, full build time, second 16 Dec audit fixes, GoatCounter screenshots + WOVEN keys, 3D notes with doubt words: lines 3669–3682
+
+**New skills as of 18 December 2026, evening (word for word)**
+
+- Measure built pages with the site's counter, GoatCounter screenshots blur slugs, Timeline drawn once, reading sites that block the cloud, 3D stop fix and `$` names, searched-page keys, measuring every old-text/poem page, home land layout, still land pictures and smooth 3D start: lines 3686–3694

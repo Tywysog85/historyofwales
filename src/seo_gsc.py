@@ -1674,3 +1674,18 @@ T42S = {"battle-edgecote.html": "Edgecote, 1469: Earl William Herbert and the Me
         "story-ffynnon-fair-cefn.html": "Ffynnon Fair: St Mary’s Star-Shaped Holy Well by the Elwy"}
 assert all(len(v) <= 65 for v in T42S.values()), [v for v in T42S.values() if len(v) > 65]
 T.update(T42S)
+
+# 18 Dec evening visited check (Ifan 18 Dec 5:18 PM "Good titles? 10 minutes plus?"): pages read today whose titles were only the page name
+T43S = {"place-rhaglan.html": "Raglan Castle: The Herberts’ Great Tower and the Siege of 1646",
+        "place-cardiff-castle.html": "Cardiff Castle: Roman Fort, Norman Keep and Ifor Bach’s Raid",
+        "event-y-wladfa.html": "Y Wladfa, 1865: The Mimosa Lands the Welsh in Patagonia",
+        "event-the-first-gorsedd.html": "The First Gorsedd, 1792: Iolo Morganwg’s Bards on Primrose Hill",
+        "battle-moel-y-don.html": "Moel-y-don, 1282: Edward I’s Bridge of Boats Across the Menai",
+        "event-yale.html": "Elihu Yale, 1718: How Yale College Took a Welsh Family’s Name",
+        "place-mold.html": "Bryn yr Ellyllon, Mold: Where the Gold Cape Was Found in 1833",
+        "place-moel-y-gaer-llanbedr.html": "Moel y Gaer Hill Fort Above Llanbedr Dyffryn Clwyd",
+        "town-manorbier.html": "Manorbier: Gerald of Wales’s Birthplace and Its Castle",
+        "town-talysarn.html": "Talysarn: The Dorothea Quarry and R. Williams Parry’s Village",
+        "town-treorchy.html": "Treorchy (Treorci): Rhondda Home of the Male Voice Choir"}
+assert all(len(v) <= 65 for v in T43S.values()), [v for v in T43S.values() if len(v) > 65]
+T.update(T43S)
