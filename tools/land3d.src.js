@@ -221,6 +221,7 @@ function warm(scene, cam, texs) {
   return p.then(next).then(() => (r.compileAsync ? r.compileAsync(scene, cam) : r.compile(scene, cam))).catch(() => {}).then(next);
 }
 try {
+  if (window.HCL3_OFF) throw 0; /* app.js keeps the still land instead (browsers without background shader builds, see app.js) */
   const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true, preserveDrawingBuffer: true }); renderer0 = renderer;
   renderer.autoClear = false; renderer.setClearColor(0x000000, 0); renderer.outputColorSpace = THREE.SRGBColorSpace; renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.3;
   renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap; renderer.shadowMap.autoUpdate = false;
