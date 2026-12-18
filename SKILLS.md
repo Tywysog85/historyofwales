@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **GoatCounter long phone screenshot (18 Dec 2026):** a 270-px-wide list is unreadable as one picture; cut it into 6 strips and enlarge 3x with PIL (`im.crop(...).resize((w*3,h*3), Image.LANCZOS)`), then read each strip. Truncated slugs: match them with `glob(_site+u+'*.html')`.
 Added 17–18 Dec (full text archive lines 3686–3694):
 - Word counts: `read_time.words(html)` (src) on built pages matches the "N min" label (230 a minute; 10 min = 2,300); old-text/poem pages grow via WOVEN["text:<id>"] (job `/mnt/project-files/poems-to-ten/brief.md`); event WOVEN keys found with `tools/page_lines.py`.
 - Timeline built once in build.py `_tl_controls()`, kept by app.js `tlAdopt()`: change both together.
