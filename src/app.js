@@ -175,10 +175,9 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     /* the land's light: wide screens keep the daylight land of the still picture at every hour, under the changing sky (Ifan,
        18 Dec 2026: the mountains turned darker and reddish-purple when the dragon came). Phones and tablets follow the sky. */
     var landSky = stacked ? SKY : SKIES.day, landFog = mixHex(landSky.sky[2], landSky.sky[1], 0.45);
-    /* the parallax (mouse and scroll) eases in from nothing once the 3D is showing: the still picture does not move with the mouse,
-       so starting it at full strength made the land jump sideways on the first 3D frame */
-    var pk = !window.HCL3_WANT && !(window.HCL3 && HCL3.ready) ? 1 : LANDT ? Math.min(1, (t - LANDT) / 1400) : 0; pk = pk * pk * (3 - 2 * pk);
-    var lm = mouse * pk, ls = sy * pk;
+    /* the land stands still in every browser: no shift with the mouse, a tilted phone or the scroll (Ifan, 18 Dec 2026: "I want
+       the land to stop shifting slightly in all browsers"). The still picture never moved, so the 3D now matches it all the time. */
+    var lm = 0, ls = 0;
     var sumX = ex0 + 0.53 * ew - lm * 4, sumY = eb - eh - ls * 0.04;
     var mr = Math.max(narrow ? 15 : 18, Math.min(W, H) * 0.04);
     var mx = narrow ? W - mr - 14 : W * 0.9, my = (stacked ? Math.max(mr + 8, M.h1t - mr * 0.2) : H * 0.13) - sy * 0.03;
@@ -195,11 +194,11 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     cx.fillStyle = hz; cx.fillRect(0, eb - eh * 0.75, W, eh * 0.85);
     /* where the device can draw it, the mountain and castle are real 3D on their own canvas (tools/land3d.src.js); until that is ready only the sky shows */
     /* the opening is staged: sky and title first, then the words, then the land fades in (never before 1.2 s, so it does not arrive under a half-drawn title), then the dragon flies in */
-    if (!SLOW && !window.HCL3_WANT && !(window.HCL3 && HCL3.ready)) useStills(); /* the 3D is not coming: show the still pictures, never the old drawn land */
-    var L3 = window.HCL3 && HCL3.ready && performance.now() > 1200 && FONTS, noLand = L3 || window.HCL3_WANT || (SLOW && !STILL_IMG.failed);
+    if (!SLOW && !LANDONLY && !window.HCL3_WANT && !(window.HCL3 && HCL3.ready)) useStills(); /* the 3D is not coming: show the still pictures, never the old drawn land */
+    var L3 = window.HCL3 && HCL3.ready && performance.now() > 1200 && FONTS, noLand = L3 || window.HCL3_WANT || ((SLOW || LANDONLY) && !STILL_IMG.failed);
     /* the still picture of the same land (about 50 KB on phones) stands in while the 3D files load, and stays under the 3D land
        until that has finished fading in, so the land never blinks (site audit, November 2026: "a lightweight preview first") */
-    var STILLP = STILL_IMG.land && (SLOW || (window.HCL3_WANT && !(LANDT && t > LANDT + 1700)));
+    var STILLP = STILL_IMG.land && (SLOW || LANDONLY || (window.HCL3_WANT && !(LANDT && t > LANDT + 1700)));
     if (L3 || STILLP) {
       /* the valley mist the mountains rise out of, which also hides the stars below the skyline. It is dark at night and a soft blue
          haze by day: a light grey mist read as a flat grey sheet behind the castle at night (Ifan, 13 Nov 2026), so keep it dark. */
@@ -211,7 +210,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
       if (L3) {
         if (!FLAG) FLAG = flagArt(); /* the mountains stand close behind the castle (Ifan, 14 Nov 2026): on phones and in phone desktop mode they are drawn 1.2 times bigger and lower, and the moor melts away sooner (fade, metres from the eye) so little flat ground shows between the castle and the mountains */
         var mk = stacked ? 1.2 : 1, mdy = stacked ? 0.1 : 0.02;
-        HCL3.frame({ W: W, H: H, sumX: sumX - ew * 0.13, sumY: sumY + ew * (0.15 + mdy), ppm: ew / 2000 * mk, ground: stacked ? { x: W * 0.7, y: eb - eh * 0.07 - ls * 0.04, ppm: Math.min(W * 0.0095, eh * 0.019), tilt: narrow ? 0 : 0.12, fade: narrow ? [450, 1000] : [600, 1300] } : { x: WL.cx - lm * 9, y: H * 0.7 - ls * 0.1, ppm: H * 0.0098, tilt: 0.1, fade: [800, 1600] }, castle: true, t: t, sun: landSky.sun, lit: stacked ? SKY.sun : 1 - pk * (1 - SKY.sun), fog: landFog, mist: mistC, flag: FLAG, flagV: FLAGV });
+        HCL3.frame({ W: W, H: H, sumX: sumX - ew * 0.13, sumY: sumY + ew * (0.15 + mdy), ppm: ew / 2000 * mk, ground: stacked ? { x: W * 0.7, y: eb - eh * 0.07 - ls * 0.04, ppm: Math.min(W * 0.0095, eh * 0.019), tilt: narrow ? 0 : 0.12, fade: narrow ? [450, 1000] : [600, 1300] } : { x: WL.cx - lm * 9, y: H * 0.7 - ls * 0.1, ppm: H * 0.0098, tilt: 0.1, fade: [800, 1600] }, castle: true, t: t, sun: landSky.sun, lit: stacked ? SKY.sun : 1 - (LANDT ? Math.min(1, (t - LANDT) / 1400) : 0) * (1 - SKY.sun), /* the windows glow up from the still picture's daylight to the real hour */ fog: landFog, mist: mistC, flag: FLAG, flagV: FLAGV });
         if (HCL3.shown && !LANDT) LANDT = t; }
     }
     LAYERS.forEach(function (L, i) {
@@ -380,7 +379,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     g.globalCompositeOperation = "destination-in"; g.fillStyle = lg; g.fillRect(0, 0, im.width, im.height);
     STILL_IMG.fade = c; STILL_IMG.fadeOf = im; return c;
   }
-  var LANDT = 0, DT0 = -1, WING_UP = /[?&]wing=([\d.]+)/.test(location.search) ? +RegExp.$1 : 0.62; /* how far the wingtips rise above the chest, as a share of the wingspan */
+  var LANDONLY = false, LANDT = 0, DT0 = -1, WING_UP = /[?&]wing=([\d.]+)/.test(location.search) ? +RegExp.$1 : 0.62; /* how far the wingtips rise above the chest, as a share of the wingspan */
   function drawDragon(t, sumX, sumY, narrow, stacked) {
     /* the dragon waits for the land to finish fading in, then starts at the beginning of its flight */
     if (DT0 < 0 && !reduce) { if (window.HCD3_WANT && !(window.HCD3 && HCD3.ready)) return; if (window.HCL3_WANT && !(LANDT && t > LANDT + 1700)) return; DT0 = t; nextFire = t + 5000; }
@@ -498,12 +497,16 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
         /* no preview picture in the middle layout (640 to 1100 wide, tablets and phones in desktop mode): there the 3D is placed by
            where the words end, so no single picture lines up with it, and the swap jumped. The 3D fades in over the sky instead. */
         var midP = innerWidth >= 640 && innerWidth < 1100;
+        /* Browsers that cannot build 3D shaders in the background (no KHR_parallel_shader_compile: Firefox, Safari) froze the
+           screen for up to 0.3 s while the 3D land started, so the moving words paused there (Ifan, 18 Dec 2026, Firefox 162).
+           They keep the still picture of the land, which lines up with the 3D exactly, and only the dragon is 3D. ?land=3d forces the 3D land. */
+        if (!midP && !/[?&]land=3d/.test(location.search) && !(gl3.getExtension && gl3.getExtension("KHR_parallel_shader_compile"))) { LANDONLY = true; window.HCL3_OFF = 1; window.HCL3_WANT = 0; }
         var lp = midP ? null : new Image(); if (lp) { lp.onload = function () { STILL_IMG.land = lp; cl.style.transition = "none"; }; lp.src = "hero-land-" + (narrowP ? "p" : "w") + "-" + (!narrowP || SKY.sun > 0.5 ? "day" : "night") + ".webp?v=__LANDV__"; } /* the preview: same file and number as the still pictures below */
         var c3 = document.createElement("canvas"); c3.id = "sky3d"; c3.setAttribute("aria-hidden", "true"); cv.after(c3);
         var cl = document.createElement("canvas"); cl.id = "land3d"; cl.setAttribute("aria-hidden", "true"); cv.after(cl);
         /* the 3D scene starts downloading once the page itself has loaded, so the words, fonts and pictures come first on a slow phone */
         var go3 = function () {
-          var s3 = document.createElement("script"); s3.type = "module"; s3.src = "hero3d.js?v=15"; /* raise the number whenever hero3d.js changes, so browsers fetch the new one */ s3.onerror = function () { window.HCD3_WANT = window.HCL3_WANT = 0; c3.remove(); cl.remove(); }; document.head.appendChild(s3);
+          var s3 = document.createElement("script"); s3.type = "module"; s3.src = "hero3d.js?v=16"; /* raise the number whenever hero3d.js changes, so browsers fetch the new one */ s3.onerror = function () { window.HCD3_WANT = window.HCL3_WANT = 0; c3.remove(); cl.remove(); }; document.head.appendChild(s3);
           setTimeout(function () { if (!(window.HCD3 && HCD3.ready)) window.HCD3_WANT = 0; if (!(window.HCL3 && HCL3.ready)) { window.HCL3_WANT = 0; cl.remove(); } }, 15000);
         };
         /* and it starts a few seconds after the page has loaded, or at once when the reader first moves, taps, scrolls or types,
