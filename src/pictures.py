@@ -779,7 +779,7 @@ EXTRA.update({
     "Dumbarton Castle from the south.JPG": ("Rosser1954", "CC BY-SA 4.0", _BYSA + "4.0",
         "Dumbarton Rock, Alt Clut, the Rock of the Clyde, seat of the kings of Ystrad Clud", "Craig Dumbarton, Alclud, Craig y Clud, sedd brenhinoedd Ystrad Clud"),
     "Dumbarton Castle and rock, south-east view.JPG": ("Rosser1954", "CC BY-SA 4.0", _BYSA + "4.0",
-        "The twin peaks of Dumbarton Rock, Alt Clut, which King Arthgal held against the Vikings in 870", "Dau gopa Craig Dumbarton, Alclud, a ddaliodd y Brenin Arthgal yn erbyn y Llychlynwyr yn 870"),
+        "The twin peaks of Dumbarton Rock, Alt Clut, which King Arthgal defended against the Vikings in 870", "Dau gopa Craig Dumbarton, Alclud, a amddiffynnodd y Brenin Arthgal rhag y Llychlynwyr yn 870"),
     "Traprain Law from the north.JPG": ("Kim Traynor", "CC BY-SA 3.0", _BYSA + "3.0",
         "Traprain Law, the great hill fort of the Votadini, the Gododdin of Roman times", "Traprain Law, bryngaer fawr y Votadini, Gododdin oes Rhufain"),
     "LindisfarneCastleHolyIsland.jpg": ("Matthew Hunt", "CC BY 2.0", _BY + "2.0",
