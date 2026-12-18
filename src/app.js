@@ -385,8 +385,8 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     var N = 96, FW = 9.4, FH = 5.64, ct = Math.cos(0.42), sn = Math.sin(0.42), pm = FLAGP.FP * s, ax = x0 + FLAGP.FX * s, ay = y0 + FLAGP.FY * s;
     var tt = reduce ? 0 : t / 1000, pull = 1 + 0.3 * Math.sin(tt * 0.9), sw = FLAG.width / N;
     function z(k) { var ph = k * FW * 1.25 - tt * 5.2; return (Math.sin(ph) * 0.42 + Math.sin(ph * 0.47 + 1.3 + tt * 1.1) * 0.3) * (0.15 + 0.85 * k); }
-    function X(k) { return ((k * FW - 0.5 * k * k * pull) * ct + z(k) * sn) * pm; }
-    function drop(k, y) { var ph = k * FW * 1.25 - tt * 5.2 + y * 0.35; return 0.55 * k * k - Math.sin(ph * 0.8) * 0.12 * k; }
+    function X(k) { return ((k * FW - 0.5 * k * k * pull) * ct + z(k) * sn) * pm * 1.05; }
+    function drop(k, y) { var ph = k * FW * 1.25 - tt * 5.2 + y * 0.35; return 0.55 * k * k + 1.65 * k - Math.sin(ph * 0.8) * 0.12 * k; } /* 1.65 k: the gentle downward slant the 3D flag shows, seen from below */
     /* drawn on its own small canvas first, so the light and shade on each strip never doubles where strips overlap */
     var fw = Math.ceil(FW * pm * 1.1 + 4), fh = Math.ceil(FH * pm * 1.5 + 4), d = dpr, fc = STILL_IMG.fc || (STILL_IMG.fc = document.createElement("canvas"));
     if (fc.width !== Math.ceil(fw * d) || fc.height !== Math.ceil(fh * d)) { fc.width = Math.ceil(fw * d); fc.height = Math.ceil(fh * d); }
