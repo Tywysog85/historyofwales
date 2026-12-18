@@ -6,7 +6,7 @@
 <link rel="preload" href="fonts/gloock-latin-ext-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <script>
 /* Speed (8 Dec 2026): start fetching the still picture of the land at once, before the styles and scripts, so the top of the
-   home page is whole sooner. It must pick the SAME file as app.js (STILL_IMG): "p" under 1,100 px wide, "w" above; "day" when
+   home page is whole sooner. It must pick the SAME file as app.js (STILL_IMG): "p" under 1,100 px wide, "w" (always "day") above; on phones "day" when
    the sun over mid Wales is above -1.5 degrees (where app.js's SKY.sun passes 0.5); ?sky= forces it. Change both together. */
 (function () { try {
   if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
@@ -18,8 +18,12 @@
     var ha = ((18.697374558 + 24.06570982441908 * d) * 15 - 3.7) * R - ra, lat = 52.4 * R;
     day = Math.asin(Math.sin(lat) * Math.sin(dec) + Math.cos(lat) * Math.cos(dec) * Math.cos(ha)) / R > -1.5;
   }
+  /* 640 to 1,100 px wide shows no still picture while the 3D loads (app.js, midP), only on a slow connection (useStills) */
+  var c = navigator.connection, slow = !!(c && /^(slow-2g|2g|3g)$/.test(c.effectiveType || "")) && !c.saveData;
+  if (innerWidth >= 640 && innerWidth < 1100 && !slow) return;
+  var narrow = Math.min(innerWidth, screen.width) < 1100; /* wide screens always show the daylight land (Ifan, 18 Dec 2026) */
   var l = document.createElement("link"); l.rel = "preload"; l.as = "image"; l.setAttribute("fetchpriority", "high");
-  l.href = "hero-land-" + (Math.min(innerWidth, screen.width) < 1100 ? "p" : "w") + "-" + (day ? "day" : "night") + ".webp?v=4";
+  l.href = "hero-land-" + (narrow ? "p" : "w") + "-" + (!narrow || day ? "day" : "night") + ".webp?v=__LANDV__"; /* LAND_V in build.py: the same number as app.js, or the picture is fetched twice */
   document.head.appendChild(l);
 } catch (e) {} })();
 </script>

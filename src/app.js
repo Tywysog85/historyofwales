@@ -64,6 +64,14 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
   /* how the pictures were taken (tools: see SKILLS.md "Still pictures of the 3D land"): w = page width, d = pixels per CSS pixel,
      h = hero height, b = how far the bottom of the picture runs below the row of figures (p) or the hero's foot (w) */
   var STILL_REF = { p: { w: 390, d: 1.5, h: 1096.6, b: 186.2 }, w: { w: 1440, d: 1.5, h: 714.3, b: 0 } }; /* retaken 17 Dec 2026 (SKILLS.md, "Still land pictures and smooth 3D start") */
+  /* Wide screens: where the land stands, worked out in ONE place for both the still picture and the 3D, so the two always line up
+     (Ifan, 18 Dec 2026: the mountains still "jumped backwards" as the 3D took over at 1,200 to 1,440 px, because the 3D was sized
+     by min(0.6 W, 1.2 H) and the picture by the hero's height). Everything follows the hero's height H, as the picture was taken:
+     rw = the picture's width, right = its right edge, sx/sy = the summit pixel the 3D is placed on, cx = the castle's foot. */
+  function wideLand(W, H) {
+    var r = STILL_REF.w, rw = r.w * H / r.h, right = Math.min(W * 0.885 + 0.3 * H, W);
+    return { s: H / r.h, rw: rw, right: right, sx: right - rw * 0.015 - H * 0.72, sy: H * 0.444, ppm: H * 1.2 / 2000, cx: right - 0.3 * H };
+  }
   var MONTHS_EN = ["January","February","March","April","May","June","July","August","September","October","November","December"];
   var MONTHS_CY = ["Ionawr","Chwefror","Mawrth","Ebrill","Mai","Mehefin","Gorffennaf","Awst","Medi","Hydref","Tachwedd","Rhagfyr"];
   /* one day of On this day lives on its month's page (site review, 4 Dec 2026): "11-13" -> onthisday-november.html#d-11-13 */
@@ -163,8 +171,15 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     if (stacked) {
       var top = narrow ? M.cta + 18 : M.sub + 4, bot = Math.max(top + 120, M.tick + (narrow ? 26 : 10));
       eh = Math.min(bot - top, W * 0.62); if (narrow) eh = Math.max(120, eh * 0.56); /* on phones the mountains take the upper part of the strip and the moor the rest; this must not depend on the window height, which changes as the phone's address bar hides, or the castle jumps */ eb = top + eh; ew = Math.max(W * (narrow ? 1.05 : 0.8), eh * 2.3); ex0 = W * (narrow ? 0.6 : 0.7) - 0.53 * ew;
-    } else { ew = Math.min(W * 0.6, H * 1.2); ex0 = W * 0.985 - ew; eb = H * 0.74; eh = Math.min(H * 0.5, ew * 0.62); }
-    var sumX = ex0 + 0.53 * ew - mouse * 4, sumY = eb - eh - sy * 0.04;
+    } else { var WL = wideLand(W, H); ew = H * 1.2; ex0 = WL.sx - 0.4 * ew; eb = H * 0.74; eh = H * 0.5; } /* the summit lands on WL.sx, WL.sy (see wideLand) */
+    /* the land's light: wide screens keep the daylight land of the still picture at every hour, under the changing sky (Ifan,
+       18 Dec 2026: the mountains turned darker and reddish-purple when the dragon came). Phones and tablets follow the sky. */
+    var landSky = stacked ? SKY : SKIES.day, landFog = mixHex(landSky.sky[2], landSky.sky[1], 0.45);
+    /* the parallax (mouse and scroll) eases in from nothing once the 3D is showing: the still picture does not move with the mouse,
+       so starting it at full strength made the land jump sideways on the first 3D frame */
+    var pk = !window.HCL3_WANT && !(window.HCL3 && HCL3.ready) ? 1 : LANDT ? Math.min(1, (t - LANDT) / 1400) : 0; pk = pk * pk * (3 - 2 * pk);
+    var lm = mouse * pk, ls = sy * pk;
+    var sumX = ex0 + 0.53 * ew - lm * 4, sumY = eb - eh - ls * 0.04;
     var mr = Math.max(narrow ? 15 : 18, Math.min(W, H) * 0.04);
     var mx = narrow ? W - mr - 14 : W * 0.9, my = (stacked ? Math.max(mr + 8, M.h1t - mr * 0.2) : H * 0.13) - sy * 0.03;
     var mg = cx.createRadialGradient(sumX, sumY, 10, sumX, sumY, Math.max(W, H) * 0.45); mg.addColorStop(0, "rgba(226,69,61," + Math.min(0.42, 0.26 * SKY.glow) + ")"); mg.addColorStop(1, "rgba(226,69,61,0)");
@@ -188,7 +203,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     if (L3 || STILLP) {
       /* the valley mist the mountains rise out of, which also hides the stars below the skyline. It is dark at night and a soft blue
          haze by day: a light grey mist read as a flat grey sheet behind the castle at night (Ifan, 13 Nov 2026), so keep it dark. */
-      var vm = cx.createLinearGradient(0, eb - eh * 0.7, 0, H), mistC = mixHex(mixHex(SKY.sky[2], SKY.sky[1], 0.45), mixHex("#262b3d", "#444d68", SKY.sun), 0.7), vc = hex(mistC).join(",");
+      var vm = cx.createLinearGradient(0, eb - eh * 0.7, 0, H), mistC = mixHex(landFog, mixHex("#262b3d", "#444d68", landSky.sun), 0.7), vc = hex(mistC).join(",");
       vm.addColorStop(0, "rgba(" + vc + ",0)"); vm.addColorStop(0.34, "rgba(" + vc + ",.9)"); vm.addColorStop(0.55, "rgba(" + vc + ",1)"); vm.addColorStop(1, SKY.sky[3]); cx.fillStyle = vm; cx.fillRect(0, eb - eh * 0.7, W, H);
       /* the still and the 3D are never drawn together: they never line up exactly (the 3D moves with the scroll and the screen size),
          and the two castles showed two flags (Ifan, 23 Nov 2026). The 3D takes over at once, with no fade, when the still was showing. */
@@ -196,7 +211,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
       if (L3) {
         if (!FLAG) FLAG = flagArt(); /* the mountains stand close behind the castle (Ifan, 14 Nov 2026): on phones and in phone desktop mode they are drawn 1.2 times bigger and lower, and the moor melts away sooner (fade, metres from the eye) so little flat ground shows between the castle and the mountains */
         var mk = stacked ? 1.2 : 1, mdy = stacked ? 0.1 : 0.02;
-        HCL3.frame({ W: W, H: H, sumX: sumX - ew * 0.13, sumY: sumY + ew * (0.15 + mdy), ppm: ew / 2000 * mk, ground: stacked ? { x: W * 0.7, y: eb - eh * 0.07 - sy * 0.04, ppm: Math.min(W * 0.0095, eh * 0.019), tilt: narrow ? 0 : 0.12, fade: narrow ? [450, 1000] : [600, 1300] } : { x: Math.min(W * 0.885, W - H * 0.3) - mouse * 9, y: H * 0.7 - sy * 0.1, ppm: H * 0.0098, tilt: 0.1, fade: [800, 1600] }, castle: true, t: t, sun: SKY.sun, fog: mixHex(SKY.sky[2], SKY.sky[1], 0.45), mist: mistC, flag: FLAG, flagV: FLAGV });
+        HCL3.frame({ W: W, H: H, sumX: sumX - ew * 0.13, sumY: sumY + ew * (0.15 + mdy), ppm: ew / 2000 * mk, ground: stacked ? { x: W * 0.7, y: eb - eh * 0.07 - ls * 0.04, ppm: Math.min(W * 0.0095, eh * 0.019), tilt: narrow ? 0 : 0.12, fade: narrow ? [450, 1000] : [600, 1300] } : { x: WL.cx - lm * 9, y: H * 0.7 - ls * 0.1, ppm: H * 0.0098, tilt: 0.1, fade: [800, 1600] }, castle: true, t: t, sun: landSky.sun, lit: stacked ? SKY.sun : 1 - pk * (1 - SKY.sun), fog: landFog, mist: mistC, flag: FLAG, flagV: FLAGV });
         if (HCL3.shown && !LANDT) LANDT = t; }
     }
     LAYERS.forEach(function (L, i) {
@@ -340,9 +355,9 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
      after so many reloads). The old drawn scene now shows only if these pictures cannot load either. */
   function useStills() {
     if (SLOW && (STILL_IMG.land || STILL_IMG.loading)) return; SLOW = true;
-    var narrowS = Math.min(innerWidth, screen.width) < 1100, sky = SKY.sun > 0.5 ? "day" : "night";
+    var narrowS = Math.min(innerWidth, screen.width) < 1100, sky = !narrowS || SKY.sun > 0.5 ? "day" : "night"; /* wide screens: always the daylight land */
     STILL_IMG.ref = narrowS ? STILL_REF.p : STILL_REF.w; STILL_IMG.loading = 1;
-    var li = new Image(); li.onload = function () { STILL_IMG.land = li; if (reduce) draw(); }; li.onerror = function () { STILL_IMG.failed = 1; if (reduce) draw(); }; li.src = "hero-land-" + (narrowS ? "p" : "w") + "-" + sky + ".webp?v=5"; /* raise v whenever the still pictures are retaken: sw.js serves cached files first */
+    var li = new Image(); li.onload = function () { STILL_IMG.land = li; if (reduce) draw(); }; li.onerror = function () { STILL_IMG.failed = 1; if (reduce) draw(); }; li.src = "hero-land-" + (narrowS ? "p" : "w") + "-" + sky + ".webp?v=__LANDV__"; /* LAND_V in build.py, shared with the early fetch in head.html: raise it whenever the still pictures are retaken (sw.js serves cached files first) */
     var di = new Image(); di.onload = function () { STILL_IMG.dragon = di; if (reduce) draw(); }; di.src = "dragon-red.webp?v=2";
   }
   function drawStillLand(stacked) {
@@ -353,8 +368,8 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
          at min(0.885 W, W - 0.3 H). It used to cover the whole width, so on screens wider than 1440 x 650 the still castle and
          mountains were drawn too big and the land "jumped backwards" when the 3D took over (Ifan, 17 Dec 2026). Where the
          picture then falls short of the left edge, its left side melts into the valley mist (stillFade). */
-      s = H / r.h; w = im.width / r.d * s; h = im.height / r.d * s;
-      var x0 = Math.min(W * 0.885 + 0.3 * H, W) - w;
+      var WL = wideLand(W, H); s = WL.s; w = im.width / r.d * s; h = im.height / r.d * s;
+      var x0 = WL.right - w;
       cx.drawImage(x0 > 0 ? stillFade(im) : im, x0, H + r.b * s - h, w, h);
     }
   }
@@ -483,12 +498,12 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
         /* no preview picture in the middle layout (640 to 1100 wide, tablets and phones in desktop mode): there the 3D is placed by
            where the words end, so no single picture lines up with it, and the swap jumped. The 3D fades in over the sky instead. */
         var midP = innerWidth >= 640 && innerWidth < 1100;
-        var lp = midP ? null : new Image(); if (lp) { lp.onload = function () { STILL_IMG.land = lp; cl.style.transition = "none"; }; lp.src = "hero-land-" + (narrowP ? "p" : "w") + "-" + (SKY.sun > 0.5 ? "day" : "night") + ".webp?v=5"; } /* the preview: same file and number as the still pictures below */
+        var lp = midP ? null : new Image(); if (lp) { lp.onload = function () { STILL_IMG.land = lp; cl.style.transition = "none"; }; lp.src = "hero-land-" + (narrowP ? "p" : "w") + "-" + (!narrowP || SKY.sun > 0.5 ? "day" : "night") + ".webp?v=__LANDV__"; } /* the preview: same file and number as the still pictures below */
         var c3 = document.createElement("canvas"); c3.id = "sky3d"; c3.setAttribute("aria-hidden", "true"); cv.after(c3);
         var cl = document.createElement("canvas"); cl.id = "land3d"; cl.setAttribute("aria-hidden", "true"); cv.after(cl);
         /* the 3D scene starts downloading once the page itself has loaded, so the words, fonts and pictures come first on a slow phone */
         var go3 = function () {
-          var s3 = document.createElement("script"); s3.type = "module"; s3.src = "hero3d.js?v=14"; /* raise the number whenever hero3d.js changes, so browsers fetch the new one */ s3.onerror = function () { window.HCD3_WANT = window.HCL3_WANT = 0; c3.remove(); cl.remove(); }; document.head.appendChild(s3);
+          var s3 = document.createElement("script"); s3.type = "module"; s3.src = "hero3d.js?v=15"; /* raise the number whenever hero3d.js changes, so browsers fetch the new one */ s3.onerror = function () { window.HCD3_WANT = window.HCL3_WANT = 0; c3.remove(); cl.remove(); }; document.head.appendChild(s3);
           setTimeout(function () { if (!(window.HCD3 && HCD3.ready)) window.HCD3_WANT = 0; if (!(window.HCL3 && HCL3.ready)) { window.HCL3_WANT = 0; cl.remove(); } }, 15000);
         };
         /* and it starts a few seconds after the page has loaded, or at once when the reader first moves, taps, scrolls or types,
@@ -541,8 +556,20 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
       if (!reduce && tr.animate) { tr.style.transform = ""; an = tr.animate([{ transform: "translate3d(0,0,0)" }, { transform: "translate3d(" + (-H) + "px,0,0)" }], { duration: H / SP, iterations: Infinity }); }
       put(); sync();
     }
-    window.addEventListener("resize", measure, { passive: true }); measure();
-    if (document.fonts && document.fonts.ready) document.fonts.ready.then(measure);
+    /* The words start moving only once their own font (Gloock) has arrived, and they stay see-through until then (v6.css,
+       .mq-on), keeping their height. Measured in the stand-in font first, the strip was a few pixels shorter, so when Gloock
+       came the drift was stopped and started again and the words hitched (Ifan, 18 Dec 2026, Firefox). If the font has not
+       come in 3 seconds the strip starts in the stand-in font, and is measured again if Gloock comes later. */
+    var started = false;
+    function startStrip() {
+      if (started) return; started = true;
+      measure(); nav.classList.add("mq-on");
+      window.addEventListener("resize", measure, { passive: true });
+    }
+    if (document.fonts && document.fonts.load) {
+      var cs = getComputedStyle(tr), fT = setTimeout(function () { startStrip(); document.fonts.ready.then(measure); }, 3000);
+      document.fonts.load(cs.fontSize + " " + cs.fontFamily, tr.textContent).then(function () { clearTimeout(fT); startStrip(); }, function () { clearTimeout(fT); startStrip(); });
+    } else startStrip();
     nav.addEventListener("pointerenter", function (e) { if (e.pointerType === "mouse") { hold = true; sync(); } });
     nav.addEventListener("pointerleave", function () { hold = false; rest(600); });
     /* only the Tab key brings a word into view: a mouse or finger press also focuses the word, and moving the strip then made
