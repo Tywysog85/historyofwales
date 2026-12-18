@@ -206,7 +206,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
       vm.addColorStop(0, "rgba(" + vc + ",0)"); vm.addColorStop(0.34, "rgba(" + vc + ",.9)"); vm.addColorStop(0.55, "rgba(" + vc + ",1)"); vm.addColorStop(1, SKY.sky[3]); cx.fillStyle = vm; cx.fillRect(0, eb - eh * 0.7, W, H);
       /* the still and the 3D are never drawn together: they never line up exactly (the 3D moves with the scroll and the screen size),
          and the two castles showed two flags (Ifan, 23 Nov 2026). The 3D takes over at once, with no fade, when the still was showing. */
-      if (STILLP && !(L3 && HCL3.shown)) drawStillLand(stacked);
+      if (STILLP && !(L3 && HCL3.shown)) { drawStillLand(stacked); if (LANDONLY && !stacked) drawStillFlag(t); }
       if (L3) {
         if (!FLAG) FLAG = flagArt(); /* the mountains stand close behind the castle (Ifan, 14 Nov 2026): on phones and in phone desktop mode they are drawn 1.2 times bigger and lower, and the moor melts away sooner (fade, metres from the eye) so little flat ground shows between the castle and the mountains */
         var mk = stacked ? 1.2 : 1, mdy = stacked ? 0.1 : 0.02;
@@ -372,6 +372,53 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
       cx.drawImage(x0 > 0 ? stillFade(im) : im, x0, H + r.b * s - h, w, h);
     }
   }
+  /* Where the still land stays (LANDONLY, Firefox and Safari), the flag on the castle still waves (Ifan, 18 Dec 2026): a picture of
+     the land behind the flag (hero-flag-bg-w.webp, cut from a render of the 3D scene with the flag hidden) covers the still flag,
+     and the flag is drawn again in thin upright strips that move with the same wave as the 3D flag (castle.wave in
+     tools/land3d.src.js). FX, FY: where the flag meets the pole in the wide still picture (its pixels); FP: its pixels to the metre;
+     BX, BY: where the picture behind it goes. */
+  var FLAGP = { FX: 1658, FY: 59.5, FP: 9.9, BX: 1648, BY: 54 };
+  function drawStillFlag(t) {
+    var im = STILL_IMG.land, r = STILL_IMG.ref, fb = STILL_IMG.flagBg; if (!fb || !FLAG || r !== STILL_REF.w) return;
+    var WL = wideLand(W, H), s = WL.s / r.d, x0 = WL.right - im.width * s, y0 = H + r.b * WL.s - im.height * s;
+    cx.drawImage(fb, x0 + FLAGP.BX * s, y0 + FLAGP.BY * s, fb.width * s, fb.height * s);
+    var N = 96, FW = 9.4, FH = 5.64, ct = Math.cos(0.42), sn = Math.sin(0.42), pm = FLAGP.FP * s, ax = x0 + FLAGP.FX * s, ay = y0 + FLAGP.FY * s;
+    var tt = reduce ? 0 : t / 1000, pull = 1 + 0.3 * Math.sin(tt * 0.9), sw = FLAG.width / N;
+    function z(k) { var ph = k * FW * 1.25 - tt * 5.2; return (Math.sin(ph) * 0.42 + Math.sin(ph * 0.47 + 1.3 + tt * 1.1) * 0.3) * (0.15 + 0.85 * k); }
+    function X(k) { return ((k * FW - 0.5 * k * k * pull) * ct + z(k) * sn) * pm * 1.05; }
+    function drop(k, y) { var ph = k * FW * 1.25 - tt * 5.2 + y * 0.35; return 0.55 * k * k + 1.65 * k - Math.sin(ph * 0.8) * 0.12 * k; } /* 1.65 k: the gentle downward slant the 3D flag shows, seen from below */
+    /* drawn on its own small canvas first, so the light and shade on each strip never doubles where strips overlap */
+    var fw = Math.ceil(FW * pm * 1.1 + 4), fh = Math.ceil(FH * pm * 1.5 + 4), d = dpr, fc = STILL_IMG.fc || (STILL_IMG.fc = document.createElement("canvas"));
+    if (fc.width !== Math.ceil(fw * d) || fc.height !== Math.ceil(fh * d)) { fc.width = Math.ceil(fw * d); fc.height = Math.ceil(fh * d); }
+    /* a copy of the flag painting at about twice the size it is drawn, made once per size: shrinking the 600 px painting straight
+       down to a few dozen pixels made the edges and the dragon look jagged (Ifan, 18 Dec 2026: "less pixelated") */
+    var tw = Math.max(32, Math.round(FW * pm * d * 1.25)), sf = STILL_IMG.flagS;
+    if (!sf || sf.width !== tw || STILL_IMG.flagV !== FLAGV) {
+      sf = STILL_IMG.flagS = document.createElement("canvas"); sf.width = tw; sf.height = Math.round(tw * 0.6); STILL_IMG.flagV = FLAGV;
+      var q = sf.getContext("2d"), mid = document.createElement("canvas"); mid.width = Math.max(tw, 300); mid.height = Math.round(mid.width * 0.6);
+      var mq = mid.getContext("2d"); mq.imageSmoothingQuality = "high"; mq.drawImage(FLAG, 0, 0, mid.width, mid.height); /* halve in steps, so every pixel of the painting counts */
+      q.imageSmoothingQuality = "high"; q.filter = "brightness(1.06) saturate(1.12)"; q.drawImage(mid, 0, 0, sf.width, sf.height); /* the 3D flag glows a little (emissive), so its colours read brighter */
+    }
+    sw = sf.width / N;
+    var g = fc.getContext("2d"); g.setTransform(d, 0, 0, d, 0, 0); g.clearRect(0, 0, fw, fh); g.globalCompositeOperation = "source-over"; g.imageSmoothingQuality = "high";
+    /* each strip is drawn slanted to follow the wave, so its top and bottom edges join the next strip's in a smooth line, with no steps */
+    var col = [], sh = sf.height, prevT = null;
+    for (var i = 0; i <= N; i++) { var kk = i / N; col.push([X(kk) + 1, 1 + drop(kk, FH / 2) * pm, z(kk)]); }
+    for (i = 0; i < N; i++) {
+      var p0 = col[i], p1 = col[i + 1], ka = (p1[0] - p0[0]) / sw, kb = (p1[1] - p0[1]) / sw, kd = FH * pm / sh;
+      g.setTransform(d * ka, d * kb, 0, d * kd, d * (p0[0] - ka * i * sw), d * (p0[1] - kb * i * sw));
+      var ov = i < N - 1 ? Math.min(2, sf.width - (i + 1) * sw) : 0; g.drawImage(sf, i * sw, 0, sw + ov, sh, i * sw, 0, sw + ov, sh); /* a little overlap, so no hairline shows between strips */
+    }
+    g.setTransform(d, 0, 0, d, 0, 0);
+    col = col.slice(0, N).map(function (p, i) { return [p[0], col[i + 1][0] - p[0], p[1], FH * pm, Math.max(-0.28, Math.min(0.12, -(col[i + 1][2] - p[2]) / (FW / N) * 0.3))]; });
+    g.globalCompositeOperation = "source-atop"; /* the folds catch the light or fall into shade; then the evening light on the cloth, as in the still */
+    /* one smooth sweep of light and shade along the flag, not a band per strip, so no upright stripes show */
+    var x0g = col[0][0], x1g = col[N - 1][0] + col[N - 1][1], lg = g.createLinearGradient(x0g, 0, x1g, 0);
+    col.forEach(function (c) { var v = c[4]; lg.addColorStop(Math.max(0, Math.min(1, (c[0] + c[1] / 2 - x0g) / (x1g - x0g))), v < 0 ? "rgba(0,0,0," + (-v).toFixed(3) + ")" : "rgba(255,255,255," + v.toFixed(3) + ")"); });
+    g.fillStyle = lg; g.fillRect(0, 0, fw, fh);
+    g.globalCompositeOperation = "source-over";
+    cx.imageSmoothingQuality = "high"; cx.drawImage(fc, ax - 1, ay - 1, fw, fh);
+  }
   function stillFade(im) {
     if (STILL_IMG.fade && STILL_IMG.fadeOf === im) return STILL_IMG.fade;
     var c = document.createElement("canvas"); c.width = im.width; c.height = im.height; var g = c.getContext("2d"); g.drawImage(im, 0, 0);
@@ -500,7 +547,9 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
         /* Browsers that cannot build 3D shaders in the background (no KHR_parallel_shader_compile: Firefox, Safari) froze the
            screen for up to 0.3 s while the 3D land started, so the moving words paused there (Ifan, 18 Dec 2026, Firefox 162).
            They keep the still picture of the land, which lines up with the 3D exactly, and only the dragon is 3D. ?land=3d forces the 3D land. */
-        if (!midP && !/[?&]land=3d/.test(location.search) && !(gl3.getExtension && gl3.getExtension("KHR_parallel_shader_compile"))) { LANDONLY = true; window.HCL3_OFF = 1; window.HCL3_WANT = 0; }
+        /* Wide screens in every browser keep the still land and its own waving flag (Ifan, 18 Dec 2026: "Can both Firefox and Chrome
+           use the new version?"): the same look everywhere, no swap, and about 1.5 MB less to download. */
+        if (!midP && !/[?&]land=3d/.test(location.search) && (!narrowP || !(gl3.getExtension && gl3.getExtension("KHR_parallel_shader_compile")))) { LANDONLY = true; window.HCL3_OFF = 1; window.HCL3_WANT = 0; if (!narrowP) { var fbi = new Image(); fbi.onload = function () { STILL_IMG.flagBg = fbi; }; fbi.src = "hero-flag-bg-w.webp?v=__LANDV__"; FLAG = flagArt(); } }
         var lp = midP ? null : new Image(); if (lp) { lp.onload = function () { STILL_IMG.land = lp; cl.style.transition = "none"; }; lp.src = "hero-land-" + (narrowP ? "p" : "w") + "-" + (!narrowP || SKY.sun > 0.5 ? "day" : "night") + ".webp?v=__LANDV__"; } /* the preview: same file and number as the still pictures below */
         var c3 = document.createElement("canvas"); c3.id = "sky3d"; c3.setAttribute("aria-hidden", "true"); cv.after(c3);
         var cl = document.createElement("canvas"); cl.id = "land3d"; cl.setAttribute("aria-hidden", "true"); cv.after(cl);
