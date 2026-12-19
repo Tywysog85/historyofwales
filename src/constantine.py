@@ -243,6 +243,8 @@ SEE = {
     "liza-burgess": ["jess-fishlock", "alun-wyn-jones", "sam-warburton", "nicole-cooke", "jade-jones"],
     "ryan-giggs": ["gareth-bale", "ian-rush", "mark-hughes", "ivor-allchurch", "jess-fishlock"],
     "sophie-ingle": ["jess-fishlock", "gareth-bale", "liza-burgess", "lauren-price", "jade-jones"],
+    "maurice-turnbull": ["gwyn-nicholls", "gerald-davies", "cliff-morgan", "alun-lewis", "jess-fishlock"],
+    "percy-jones": ["jimmy-wilde", "jim-driscoll", "freddie-welsh", "tommy-farr", "johnny-owen"],
     "billy-boston": ["clive-sullivan", "betty-campbell", "shirley-bassey", "colin-jackson", "lynn-davies"],
     "joe-cordina": ["lee-selby", "jim-driscoll", "steve-robinson", "nathan-cleverly", "lauren-price"],
     "jay-harris": ["jimmy-wilde", "robbie-regan", "colin-jones", "enzo-maccarinelli", "gavin-rees"],

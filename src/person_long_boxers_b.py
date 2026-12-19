@@ -320,7 +320,7 @@ _c("bx-jw-boxrec", "BoxRec", "Jimmy Wilde: professional record", "BoxRec",
 # ================================================================ Jimmy Wilde
 LONG["jimmy-wilde"] = dict(
     en=[
-        "Jimmy Wilde was a collier from Tylorstown in the Rhondda who never weighed more than eight stone, and yet he knocked out nearly a hundred men, many of them far heavier than himself. The Mighty Atom became the first flyweight champion of the world in 1916, and the founder of the Ring magazine named him the greatest flyweight of all time. Many still call him the finest boxer, pound for pound, that Britain has ever produced.[[cite:pm-jwil-dwb,g52-wshof-wilde,bx-jw-wb]]",
+        "Jimmy Wilde was a collier from Tylorstown in the Rhondda who never weighed more than eight stone, and yet he knocked out nearly a hundred men, many of them far heavier than himself. In 1916 the Mighty Atom became the first flyweight to be recognised everywhere as champion of the world, and the founder of the Ring magazine named him the greatest flyweight of all time. Many still call him the finest boxer, pound for pound, that Britain has ever produced.[[cite:pm-jwil-dwb,g52-wshof-wilde,bx-jw-wb]]",
         "|| Born | 12 May 1892, Quakers Yard, near Merthyr Tydfil[[cite:pm-jwil-dwb]]",
         "|| Home | Pontygwaith, Tylorstown, Rhondda[[cite:pm-jwil-dwb]]",
         "|| Height and weight | 5 ft 2½ in; never more than 7 st 10 lb[[cite:g52-wshof-wilde,bx-jw-bn]]",
@@ -366,7 +366,7 @@ LONG["jimmy-wilde"] = dict(
         "He was chosen for the World Boxing Hall of Fame in 1959, the International Boxing Hall of Fame in 1990, and the Welsh Sports Hall of Fame in 1992.[[cite:g52-bbc-wilde,g52-wshof-wilde]] The Welsh Sports Hall of Fame calls him the first world champion of the flyweight division and arguably the greatest eight-stone champion of them all.[[cite:g52-wshof-wilde]] From the narrow seams of Tylorstown to the Royal Albert Hall and the Polo Grounds, the little collier from the Rhondda showed the world that the size of a man is no measure of his heart.[[cite:pm-jwil-dwb,bx-jw-fc]]",
     ],
     cy=[
-        "Glöwr o Tylorstown yn y Rhondda oedd Jimmy Wilde na phwysodd erioed fwy nag wyth stôn, ac eto lloriodd bron i gant o ddynion, llawer ohonynt yn llawer trymach nag ef. Daeth yr Atom Nerthol yn bencampwr pwysau pry cyntaf y byd yn 1916, ac enwodd sylfaenydd cylchgrawn y Ring ef y pwysau pry gorau erioed. Mae llawer yn dal i’w alw’r bocsiwr gorau, pwys am bwys, a gododd Prydain erioed.[[cite:pm-jwil-dwb,g52-wshof-wilde,bx-jw-wb]]",
+        "Glöwr o Tylorstown yn y Rhondda oedd Jimmy Wilde na phwysodd erioed fwy nag wyth stôn, ac eto lloriodd bron i gant o ddynion, llawer ohonynt yn llawer trymach nag ef. Yn 1916 daeth yr Atom Nerthol y pwysau pry cyntaf i gael ei gydnabod ym mhobman yn bencampwr y byd, ac enwodd sylfaenydd cylchgrawn y Ring ef y pwysau pry gorau erioed. Mae llawer yn dal i’w alw’r bocsiwr gorau, pwys am bwys, a gododd Prydain erioed.[[cite:pm-jwil-dwb,g52-wshof-wilde,bx-jw-wb]]",
         "|| Ganed | 12 Mai 1892, Mynwent y Crynwyr, ger Merthyr Tudful[[cite:pm-jwil-dwb]]",
         "|| Cartref | Pont-y-gwaith, Tylorstown, Rhondda[[cite:pm-jwil-dwb]]",
         "|| Taldra a phwysau | 5 tr 2½ mod; byth mwy na 7 st 10 pwys[[cite:g52-wshof-wilde,bx-jw-bn]]",

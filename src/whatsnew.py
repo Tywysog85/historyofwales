@@ -9,6 +9,14 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-19", "New Page: Maurice Turnbull", "Tudalen Newydd: Maurice Turnbull",
+     "The life of Maurice Turnbull of Cardiff, the Glamorgan captain who saved his county club, played Test cricket for England and rugby for Wales, and fell leading his men in Normandy in 1944.",
+     "Hanes Maurice Turnbull o Gaerdydd, capten Morgannwg a achubodd glwb ei sir, a chwaraeodd griced prawf i Loegr a rygbi i Gymru, ac a gwympodd yn arwain ei ddynion yn Normandi yn 1944.",
+     "person-maurice-turnbull.html"),
+    ("2026-12-19", "New Page: Percy Jones", "Tudalen Newydd: Percy Jones",
+     "Percy Jones of Porth, who beat Bill Ladbury in London on 26 January 1914 to become British, European and world flyweight champion, remembered by the Welsh Boxing Hall of Fame as Wales’ first world champion.",
+     "Percy Jones o’r Porth, a gurodd Bill Ladbury yn Llundain ar 26 Ionawr 1914 i ddod yn bencampwr pwysau pry Prydain, Ewrop a’r byd, a gofir gan Oriel Anfarwolion Bocsio Cymru fel pencampwr byd cyntaf Cymru.",
+     "person-percy-jones.html"),
     ("2026-12-19", 'Mail Order Is Born, 1861: the Page Has Grown', 'Geni Archebu drwy’r Post, 1861: Mae’r Dudalen wedi Tyfu',
      'The page on Pryce Pryce-Jones and the birth of mail order has grown into a full story: Newtown flannel, the Royal Welsh Warehouse, the Euklisia rug and the railway to London.',
      'Mae’r dudalen am Pryce Pryce-Jones a geni archebu drwy’r post wedi tyfu’n stori lawn: gwlanen y Drenewydd, y Royal Welsh Warehouse, ryg Euklisia a’r rheilffordd i Lundain.',
