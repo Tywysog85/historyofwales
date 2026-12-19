@@ -78,7 +78,7 @@ cy/brwydrau/caergybi-and-llyn-raided	3306	23	0	0	3	147	8	1
 cy/brwydrau/caernarfon-taken	7204	25	0	0	4	380	9	1
 cy/brwydrau/caerphilly	3829	24	0	0	3	223	8	1
 cy/brwydrau/camddwr	4205	20	1	0	3	180	6	1
-cy/brwydrau/camlan	5318	27	0	0	3	232	9	1
+cy/brwydrau/camlan	5638	32	0	0	3	232	9	1
 cy/brwydrau/campstone-hill	5293	31	1	0	3	225	8	1
 cy/brwydrau/caradogs-last-stand	3206	21	0	0	3	95	8	1
 cy/brwydrau/cardiff	7319	29	0	0	3	447	8	1
@@ -1412,7 +1412,7 @@ cy/lleoedd/llanbedr-mynydd	4985	31	0	0	7	242	13	1
 cy/lleoedd/llanbedrgoch	5818	29	0	0	7	234	11	1
 cy/lleoedd/llancaiach-fawr	4566	25	1	0	4	235	10	1
 cy/lleoedd/llancarfan	8062	38	1	0	7	389	18	1
-cy/lleoedd/llandaf	8280	38	0	0	7	410	17	1
+cy/lleoedd/llandaf	8614	43	0	0	7	410	17	1
 cy/lleoedd/llandaff-bishops-palace	4397	23	0	0	10	226	9	1
 cy/lleoedd/llanddewibrefi	5297	31	1	0	7	312	12	1
 cy/lleoedd/llanddowror	7396	32	0	0	4	440	9	1
@@ -3967,7 +3967,7 @@ en/battles/caergybi-and-llyn-raided	3593	23	0	0	3	147	8	1
 en/battles/caernarfon-taken	7830	25	0	0	4	380	9	1
 en/battles/caerphilly	4066	24	0	0	3	223	8	1
 en/battles/camddwr	4911	20	1	0	3	180	6	1
-en/battles/camlan	5734	27	0	0	3	232	9	1
+en/battles/camlan	6064	32	0	0	3	232	9	1
 en/battles/campstone-hill	5519	31	1	0	3	225	8	1
 en/battles/caradogs-last-stand	3403	21	0	0	3	95	8	1
 en/battles/cardiff	7731	29	0	0	3	447	8	1
@@ -6775,7 +6775,7 @@ en/places/llanbedr-mynydd	5649	31	0	0	7	242	13	1
 en/places/llanbedrgoch	6089	29	0	0	7	234	11	1
 en/places/llancaiach-fawr	4573	25	1	0	4	235	10	1
 en/places/llancarfan	8638	38	1	0	7	389	18	1
-en/places/llandaf	8713	38	0	0	7	410	17	1
+en/places/llandaf	9037	43	0	0	7	410	17	1
 en/places/llandaff-bishops-palace	4555	23	0	0	10	226	9	1
 en/places/llanddewibrefi	5681	31	1	0	7	312	12	1
 en/places/llanddowror	7660	32	0	0	4	440	9	1
