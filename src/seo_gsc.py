@@ -1696,3 +1696,10 @@ TC44S = {"event-18-poems.html": "18 Poems, 1934: llyfr cyntaf Dylan Thomas, yn u
          "event-the-march-to-liverpool.html": "Capel Celyn yn gorymdeithio i Lerpwl, 1956: dros Dryweryn"}
 assert all(len(v) <= 65 for v in list(T44S.values()) + list(TC44S.values()))
 T.update(T44S); TC.update(TC44S)
+
+# 19 Dec (Ifan: "Same for that page", good title): Llansteffan Castle EN+CY
+T45S = {"place-llansteffan-castle.html": "Llansteffan Castle: Iron Age Fort and Prize of the Welsh Princes"}
+TC45S = {"place-llansteffan-castle.html": "Castell Llansteffan: caer Oes yr Haearn a gwobr tywysogion Cymru",
+         "event-wales-beat-the-all-blacks-1953.html": "Cymru 13–8 y Crysau Duon, 1953: cais buddugol Ken Jones"}
+assert all(len(v) <= 65 for v in list(T45S.values()) + list(TC45S.values()))
+T.update(T45S); TC.update(TC45S)
