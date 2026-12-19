@@ -470,7 +470,7 @@ ADD["event:Owain sweeps the south"] = dict(
         "## Eight Thousand Spears",
         "With the country behind him, Owain moved on Kidwelly with 8,240 spearmen. Hearing that Thomas, Baron Carew, was coming against him with a strong force from Pembrokeshire, he rested on the evening of 9 July at St Clears. The next day was spent in talks with Carew, and that night Owain lay at Laugharne, meaning to slip past him to the hills; but seven hundred of his men, sent ahead to see whether the way was clear, were cut off on 12 July. Owain drew back to Carmarthen, the town of Myrddin and the old capital of the princes of the south.[[cite:f29c-wylie-1403]]",
         "## Riding Night and Day",
-        "From Hereford, on 28 July, Richard Kingston, archdeacon of Hereford and dean of Windsor, wrote to the king that the country was lost unless he came at once, in person, ‘riding night and day’, and Sir Hugh Waterton added his own urgent advice. By then Henry had already decided that he must take the field himself.[[cite:f29c-wylie-1403]] So the month in which Owain swept down the Tywi brought the king of England at last into the heart of Deheubarth, too late to undo what the Cymry had won.",
+        "From Hereford, on 8 July, Richard Kingston, archdeacon of Hereford and dean of Windsor, wrote to the king that the country was lost unless he came at once, in person, ‘riding night and day’, and Sir Hugh Waterton added his own urgent advice. By then Henry had already decided that he must take the field himself.[[cite:f29c-wylie-1403]] So the month in which Owain swept down the Tywi brought the king of England at last into the heart of Deheubarth, too late to undo what the Cymry had won.",
     ],
     cy=[
         "## Llythyrau o’r cestyll",
@@ -480,7 +480,7 @@ ADD["event:Owain sweeps the south"] = dict(
         "## Wyth mil o waywffyn",
         "A’r wlad o’i ôl, symudodd Owain ar Gydweli gyda 8,240 o waywffonwyr. Wedi clywed bod Thomas, y Barwn Carew, yn dod yn ei erbyn gyda llu cryf o Sir Benfro, gorffwysodd nos 9 Gorffennaf yn Sanclêr. Treuliwyd y diwrnod wedyn yn trafod â Carew, a’r noson honno gorweddai Owain yn Nhalacharn, gan fwriadu llithro heibio iddo i’r bryniau; ond torrwyd i ffwrdd ar 12 Gorffennaf saith gant o’i wŷr a anfonwyd ymlaen i weld a oedd y ffordd yn glir. Tynnodd Owain yn ôl i Gaerfyrddin, tref Myrddin a hen brifddinas tywysogion y de.[[cite:f29c-wylie-1403]]",
         "## Marchogaeth nos a dydd",
-        "O Henffordd, ar 28 Gorffennaf, ysgrifennodd Richard Kingston, archddiacon Henffordd a deon Windsor, at y brenin fod y wlad ar goll oni ddeuai ar unwaith, yn bersonol, gan farchogaeth nos a dydd, ac ychwanegodd Syr Hugh Waterton ei gyngor taer ei hun. Erbyn hynny roedd Harri eisoes wedi penderfynu y byddai’n rhaid iddo fynd i’r maes ei hun.[[cite:f29c-wylie-1403]] Felly daeth y mis yr ysgubodd Owain i lawr y Tywi â brenin Lloegr o’r diwedd i galon Deheubarth, yn rhy hwyr i ddadwneud yr hyn a enillodd y Cymry.",
+        "O Henffordd, ar 8 Gorffennaf, ysgrifennodd Richard Kingston, archddiacon Henffordd a deon Windsor, at y brenin fod y wlad ar goll oni ddeuai ar unwaith, yn bersonol, gan farchogaeth nos a dydd, ac ychwanegodd Syr Hugh Waterton ei gyngor taer ei hun. Erbyn hynny roedd Harri eisoes wedi penderfynu y byddai’n rhaid iddo fynd i’r maes ei hun.[[cite:f29c-wylie-1403]] Felly daeth y mis yr ysgubodd Owain i lawr y Tywi â brenin Lloegr o’r diwedd i galon Deheubarth, yn rhy hwyr i ddadwneud yr hyn a enillodd y Cymry.",
     ],
 )
 

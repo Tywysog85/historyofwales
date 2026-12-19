@@ -102,8 +102,8 @@ CITES = {
         "timeline/timeline_1401.html"),
     "gl-ogs-1403": _ogs(
         "Owain Glyndŵr timeline: 1403",
-        "3 July 1403: after besieging Llandovery Castle, Owain’s army moved down the Tywi valley; at Llandeilo Fawr he joined Henry Dwn, who had attacked Dinefwr; on 5 July he and 800 men attacked Carreg Cennen; in July he took Dryslwyn, Llansteffan and Newcastle Emlyn, and Carmarthen on 6 July; on 8 July he visited Hopcyn ap Tomas ab Einion, a “master of Brut”; by December 1403 he held almost all of Wales.",
-        "3 Gorffennaf 1403: wedi gwarchae ar gastell Llanymddyfri, symudodd byddin Owain i lawr dyffryn Tywi; yn Llandeilo Fawr ymunodd â Henry Dwn, a oedd wedi ymosod ar Ddinefwr; ar 5 Gorffennaf ymosododd ef ac 800 o wŷr ar Garreg Cennen; ym mis Gorffennaf cymerodd Ddryslwyn, Llansteffan a Chastellnewydd Emlyn, a Chaerfyrddin ar 6 Gorffennaf; ar 8 Gorffennaf ymwelodd â Hopcyn ap Tomas ab Einion, ‘meistr ar y Brut’; erbyn Rhagfyr 1403 daliai bron y cyfan o Gymru.",
+        "3 July 1403: after besieging Llandovery Castle, Owain’s army moved down the Tywi valley; at Llandeilo Fawr he joined Henry Dwn, who had attacked Dinefwr; on 5 July he and 800 men attacked Carreg Cennen; in July he took Dryslwyn, Llansteffan and Newcastle Emlyn, and Carmarthen on 6 July; after 12 July he visited Hopcyn ap Tomas ab Einion, a “master of Brut”; by December 1403 he held almost all of Wales.",
+        "3 Gorffennaf 1403: wedi gwarchae ar gastell Llanymddyfri, symudodd byddin Owain i lawr dyffryn Tywi; yn Llandeilo Fawr ymunodd â Henry Dwn, a oedd wedi ymosod ar Ddinefwr; ar 5 Gorffennaf ymosododd ef ac 800 o wŷr ar Garreg Cennen; ym mis Gorffennaf cymerodd Ddryslwyn, Llansteffan a Chastellnewydd Emlyn, a Chaerfyrddin ar 6 Gorffennaf; wedi 12 Gorffennaf ymwelodd â Hopcyn ap Tomas ab Einion, ‘meistr ar y Brut’; erbyn Rhagfyr 1403 daliai bron y cyfan o Gymru.",
         "timeline/timeline_1403.html"),
     "gl-ogs-1404": _ogs(
         "Owain Glyndŵr timeline: 1404",
