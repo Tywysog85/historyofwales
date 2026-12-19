@@ -1697,9 +1697,34 @@ TC44S = {"event-18-poems.html": "18 Poems, 1934: llyfr cyntaf Dylan Thomas, yn u
 assert all(len(v) <= 65 for v in list(T44S.values()) + list(TC44S.values()))
 T.update(T44S); TC.update(TC44S)
 
-# 19 Dec (Ifan: "Same for that page", good title): Llansteffan Castle EN+CY
-T45S = {"place-llansteffan-castle.html": "Llansteffan Castle: Iron Age Fort and Prize of the Welsh Princes"}
-TC45S = {"place-llansteffan-castle.html": "Castell Llansteffan: caer Oes yr Haearn a gwobr tywysogion Cymru",
-         "event-wales-beat-the-all-blacks-1953.html": "Cymru 13–8 y Crysau Duon, 1953: cais buddugol Ken Jones"}
-assert all(len(v) <= 65 for v in list(T45S.values()) + list(TC45S.values()))
+# 19 Dec visited check (Ifan 19 Dec 12:01 PM "Check these have good titles, briefs, 10 minutes plus, pictures"): titles that were only the page name
+T45S = {"story-the-carol-at-caerwys.html": "The Carol at Caerwys: Jane Ellis’s Carol, Recorded in 1910",
+        "person-baglan.html": "Saint Baglan ab Ithel Hael: Founder of Baglan Church in Glamorgan",
+        "place-nevern-castle.html": "Nevern Castle: Head of Cemais, Taken by the Lord Rhys in 1191",
+        "place-whitland-abbey.html": "Whitland Abbey: First Cistercian House of the Cymry, 1140",
+        "person-william-herbert.html": "William Herbert of Raglan: Earl of Pembroke and Builder of Raglan"}
+TC45S = {"story-the-carol-at-caerwys.html": "Carol Caerwys: carol Jane Ellis, a recordiwyd yn 1910",
+         "place-nevern-castle.html": "Castell Nanhyfer: caer Cemais a gipiodd yr Arglwydd Rhys, 1191",
+         "place-whitland-abbey.html": "Abaty Hendy-gwyn: tŷ Sistersaidd cyntaf y Cymry, 1140",
+         "person-william-herbert.html": "Wiliam Herbert o Raglan: Iarll Penfro ac adeiladwr Rhaglan",
+         "battle-the-fall-of-degannwy.html": "Cwymp Degannwy (822): y Mersiaid yn dinistrio’r gaer",
+         "event-cardiff-city-win-the-cup.html": "Caerdydd yn ennill Cwpan yr FA, 1927: y Cwpan yn gadael Lloegr",
+         "person-aneurin-bevan.html": "Aneurin Bevan: y glöwr o Dredegar a sefydlodd y GIG"}
+assert all(len(v) <= 65 for v in list(T45S.values()) + list(TC45S.values())), [v for v in list(T45S.values()) + list(TC45S.values()) if len(v) > 65]
 T.update(T45S); TC.update(TC45S)
+
+# 19 Dec afternoon visited check (Ifan 19 Dec 4:01 PM "Check these pages"): Cymraeg titles that were only the page name
+TC46S = {"event-the-act-of-uniformity.html": "Deddf Unffurfiaeth, 1662: bwrw’r Piwritaniaid o eglwysi Cymru",
+         "event-rome-lets-go.html": "Rhufain yn gadael Prydain, 410 OC: codi teyrnasoedd y Brythoniaid",
+         "event-early-written-welsh.html": "Y Gymraeg ysgrifenedig hynaf: cofnod Surexit, tua 820 OC",
+         "event-newport-and-rebecca.html": "Gwrthryfel Casnewydd a Merched Beca, 1839",
+         "story-hywel.html": "Hywel Dda a chyfraith Cymru: chwe chan mlynedd o gyfraith Gymreig"}
+assert all(len(v) <= 65 for v in TC46S.values()), [v for v in TC46S.values() if len(v) > 65]
+TC.update(TC46S)
+
+# 19 Dec (Ifan: "Same for that page", good title): Llansteffan Castle EN+CY
+T46S = {"place-llansteffan-castle.html": "Llansteffan Castle: Iron Age Fort and Prize of the Welsh Princes"}
+TC46S = {"place-llansteffan-castle.html": "Castell Llansteffan: caer Oes yr Haearn a gwobr tywysogion Cymru",
+         "event-wales-beat-the-all-blacks-1953.html": "Cymru 13–8 y Crysau Duon, 1953: cais buddugol Ken Jones"}
+assert all(len(v) <= 65 for v in list(T46S.values()) + list(TC46S.values()))
+T.update(T46S); TC.update(TC46S)
