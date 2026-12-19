@@ -9,6 +9,14 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-19", "New Page: Maurice Turnbull", "Tudalen Newydd: Maurice Turnbull",
+     "The life of Maurice Turnbull of Cardiff, the Glamorgan captain who saved his county club, played Test cricket for England and rugby for Wales, and fell leading his men in Normandy in 1944.",
+     "Hanes Maurice Turnbull o Gaerdydd, capten Morgannwg a achubodd glwb ei sir, a chwaraeodd griced prawf i Loegr a rygbi i Gymru, ac a gwympodd yn arwain ei ddynion yn Normandi yn 1944.",
+     "person-maurice-turnbull.html"),
+    ("2026-12-19", "New Page: Percy Jones", "Tudalen Newydd: Percy Jones",
+     "Percy Jones of Porth, who beat Bill Ladbury in London on 26 January 1914 to become British, European and world flyweight champion, remembered by the Welsh Boxing Hall of Fame as Wales’ first world champion.",
+     "Percy Jones o’r Porth, a gurodd Bill Ladbury yn Llundain ar 26 Ionawr 1914 i ddod yn bencampwr pwysau pry Prydain, Ewrop a’r byd, a gofir gan Oriel Anfarwolion Bocsio Cymru fel pencampwr byd cyntaf Cymru.",
+     "person-percy-jones.html"),
     ("2026-12-18", 'Dylan Thomas’s 18 Poems, 1934: the Page Has Grown', '18 Poems Dylan Thomas, 1934: Mae’r Dudalen wedi Tyfu',
      'The page on Dylan Thomas’s first book has grown into a full story: his Welsh-speaking family, the Swansea Notebooks, the Poets’ Corner prize and the 250 copies of December 1934.',
      'Mae’r dudalen am lyfr cyntaf Dylan Thomas wedi tyfu’n stori lawn: ei deulu Cymraeg, Llyfrau Nodiadau Abertawe, gwobr Poets’ Corner a’r 250 copi o Ragfyr 1934.',

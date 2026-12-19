@@ -1518,6 +1518,12 @@ EXTRA["Sophie Ingle Lewes FC Women 1 Chelsea Women 2 Conti Cup 02 11 2019-222 (4
     "Sophie Ingle playing for Chelsea against Lewes, November 2019", "Sophie Ingle yn chwarae i Chelsea yn erbyn Lewes, Tachwedd 2019")
 PAGE["person-ryan-giggs.html"] = "c:Ryan Giggs vs Everton 2009.jpg@50% 20%"
 PAGE["person-sophie-ingle.html"] = "c:Sophie Ingle Lewes FC Women 1 Chelsea Women 2 Conti Cup 02 11 2019-222 (49005609968).jpg@50% 20%"
+EXTRA["Cardiff, County Cricket at Sophia Gardens - geograph.org.uk - 7229076.jpg"] = ("John Sutton", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+    "County cricket at Sophia Gardens, Cardiff, home of Glamorgan, the club Maurice Turnbull saved", "Criced sirol yng Ngerddi Soffia, Caerdydd, cartref Morgannwg, y clwb a achubodd Maurice Turnbull")
+EXTRA["Percy Jones 1914.png"] = ("Unknown photographer", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
+    "Percy Jones in 1914, the year he became world flyweight champion", "Percy Jones yn 1914, y flwyddyn y daeth yn bencampwr pwysau pry’r byd")
+PAGE["person-maurice-turnbull.html"] = "c:Cardiff, County Cricket at Sophia Gardens - geograph.org.uk - 7229076.jpg@50% 50%"
+PAGE["person-percy-jones.html"] = "c:Percy Jones 1914.png@50% 20%"
 PAGE["sport.html"] = "c:Cardiff Bay Rugby Codebreakers - geograph.org.uk - 8355595.jpg@50% 40%"
 PAGE["person-jay-harris.html"] = "g:buil-swansea-guildhall"
 PAGE["person-liam-williams.html"] = "g:place-tonypandy"
