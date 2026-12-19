@@ -447,7 +447,7 @@ cy/digwyddiadau/from-llanfaes-to-newborough	7632	37	0	0	7	417	12	1
 cy/digwyddiadau/frontinus-and-the-silures	4200	29	1	0	3	156	13	1
 cy/digwyddiadau/geraint-thomas-wins-the-tour	6790	29	0	0	2	456	14	1
 cy/digwyddiadau/geralds-journey	7062	32	2	0	4	353	13	1
-cy/digwyddiadau/gildas-writes	4621	27	0	0	3	227	10	1
+cy/digwyddiadau/gildas-writes	6839	30	0	0	3	379	10	1
 cy/digwyddiadau/glyndwrs-rising	6934	48	0	0	4	303	15	1
 cy/digwyddiadau/grand-slam	3927	27	0	0	2	228	11	1
 cy/digwyddiadau/grand-slam-2008	7670	30	0	0	2	505	11	1
@@ -506,7 +506,7 @@ cy/digwyddiadau/madog-ap-llywelyns-revolt	6098	45	0	0	4	256	12	1
 cy/digwyddiadau/madog-sails-west	3809	29	0	0	2	123	13	1
 cy/digwyddiadau/madogs-voyage-in-print	4025	32	0	0	3	197	15	1
 cy/digwyddiadau/maelgwn-and-the-yellow-plague	7778	31	0	0	5	484	15	1
-cy/digwyddiadau/mail-order-is-born	3970	29	0	0	4	244	12	1
+cy/digwyddiadau/mail-order-is-born	6380	29	0	0	4	406	12	1
 cy/digwyddiadau/mametz-wood	3807	28	0	0	4	202	11	1
 cy/digwyddiadau/maredudd-ab-owain	4700	29	0	0	4	192	11	1
 cy/digwyddiadau/maredudd-ransoms-his-people	5891	39	0	0	3	205	12	1
@@ -3641,7 +3641,7 @@ cy/testunau/yr-afallennau	7352	22	0	176	3	261	10	1
 cy/testunau/yr-oianau	6580	17	0	428	3	126	10	1
 cy/testunau/yspeil-taliesin	3345	16	0	96	2	76	10	1
 cy/testunau/ystorie	2959	17	0	0	1	92	9	1
-cy/trefi/aberaeron	2611	27	0	0	4	96	9	1
+cy/trefi/aberaeron	4717	26	0	0	4	250	9	1
 cy/trefi/abercarn	3753	28	0	0	4	141	18	1
 cy/trefi/abercynon	5211	26	0	0	4	246	16	1
 cy/trefi/aberdare	7584	36	0	0	4	391	17	1
@@ -3737,7 +3737,7 @@ cy/trefi/holywell	5987	30	0	0	4	343	18	1
 cy/trefi/kenfig	5951	31	0	0	4	281	13	1
 cy/trefi/kidwelly	3658	30	0	0	4	151	18	1
 cy/trefi/knighton	4704	31	0	0	4	222	12	1
-cy/trefi/lampeter	3273	25	0	0	4	128	11	1
+cy/trefi/lampeter	5487	26	0	0	4	272	11	1
 cy/trefi/laugharne	4121	31	0	0	4	172	16	1
 cy/trefi/llanarthne	3698	26	0	0	4	187	15	1
 cy/trefi/llanbadarn-fawr	3972	35	0	0	4	147	24	1
@@ -4356,7 +4356,7 @@ en/events/from-llanfaes-to-newborough	8062	37	0	0	7	417	12	1
 en/events/frontinus-and-the-silures	4428	29	1	0	3	156	13	1
 en/events/geraint-thomas-wins-the-tour	7083	29	0	0	2	456	14	1
 en/events/geralds-journey	7795	32	2	0	4	353	13	1
-en/events/gildas-writes	5126	27	0	0	3	227	10	1
+en/events/gildas-writes	8013	30	0	0	3	379	10	1
 en/events/glyndwrs-rising	7238	48	0	0	4	303	15	1
 en/events/grand-slam	3779	27	0	0	2	228	11	1
 en/events/grand-slam-2008	7349	30	0	0	2	505	11	1
@@ -4415,7 +4415,7 @@ en/events/madog-ap-llywelyns-revolt	6462	45	0	0	4	256	12	1
 en/events/madog-sails-west	3859	29	0	0	2	123	13	1
 en/events/madogs-voyage-in-print	4261	32	0	0	3	197	15	1
 en/events/maelgwn-and-the-yellow-plague	8413	31	0	0	5	484	15	1
-en/events/mail-order-is-born	3932	29	0	0	4	244	12	1
+en/events/mail-order-is-born	6656	29	0	0	4	406	12	1
 en/events/mametz-wood	4134	28	0	0	4	202	11	1
 en/events/maredudd-ab-owain	5057	29	0	0	4	192	11	1
 en/events/maredudd-ransoms-his-people	6164	39	0	0	3	205	12	1
@@ -7528,7 +7528,7 @@ en/topics/science	9594	27	0	0	12	376	32	1
 en/topics/sport	7794	31	0	0	3	228	30	1
 en/topics/war	6480	25	0	0	9	123	24	1
 en/topics/women	4582	23	0	0	6	130	43	1
-en/towns/aberaeron	2654	27	0	0	4	96	9	1
+en/towns/aberaeron	5226	26	0	0	4	250	9	1
 en/towns/abercarn	3951	28	0	0	4	141	18	1
 en/towns/abercynon	5480	26	0	0	4	246	16	1
 en/towns/aberdare	7909	36	0	0	4	391	17	1
@@ -7624,7 +7624,7 @@ en/towns/holywell	6437	30	0	0	4	343	18	1
 en/towns/kenfig	6180	31	0	0	4	281	13	1
 en/towns/kidwelly	3908	30	0	0	4	151	18	1
 en/towns/knighton	4932	31	0	0	4	222	12	1
-en/towns/lampeter	3392	25	0	0	4	128	11	1
+en/towns/lampeter	6066	26	0	0	4	272	11	1
 en/towns/laugharne	4265	31	0	0	4	172	16	1
 en/towns/llanarthne	3817	26	0	0	4	187	15	1
 en/towns/llanbadarn-fawr	4197	35	0	0	4	147	24	1

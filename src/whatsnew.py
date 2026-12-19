@@ -9,6 +9,22 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-19", 'Mail Order Is Born, 1861: the Page Has Grown', 'Geni Archebu drwy’r Post, 1861: Mae’r Dudalen wedi Tyfu',
+     'The page on Pryce Pryce-Jones and the birth of mail order has grown into a full story: Newtown flannel, the Royal Welsh Warehouse, the Euklisia rug and the railway to London.',
+     'Mae’r dudalen am Pryce Pryce-Jones a geni archebu drwy’r post wedi tyfu’n stori lawn: gwlanen y Drenewydd, y Royal Welsh Warehouse, ryg Euklisia a’r rheilffordd i Lundain.',
+     'event-mail-order-is-born.html'),
+    ("2026-12-19", 'Lampeter: the Page Has Grown', 'Llanbedr Pont Steffan: Mae’r Dudalen wedi Tyfu',
+     "The page on Lampeter has grown into a full story: Stephen's castle, the Lloyds of Peterwell, Bishop Burgess and the college of 1822, whose charter is the oldest in Wales.",
+     'Mae’r dudalen am Lanbedr Pont Steffan wedi tyfu’n stori lawn: castell Steffan, teulu Lloyd Peterwell, yr Esgob Burgess a choleg 1822, a’i siarter yw’r hynaf yng Nghymru.',
+     'town-lampeter.html'),
+    ("2026-12-19", 'Aberaeron: the Page Has Grown', 'Aberaeron: Mae’r Dudalen wedi Tyfu',
+     "The page on Aberaeron has grown into a full story: Henfynyw and Dewi, the Act of 1807, Alban Thomas Jones Gwynne's planned harbour town and its Georgian squares.",
+     'Mae’r dudalen am Aberaeron wedi tyfu’n stori lawn: Henfynyw a Dewi, Deddf 1807, tref harbwr gynlluniedig Alban Thomas Jones Gwynne a’i sgwariau Sioraidd.',
+     'town-aberaeron.html'),
+    ("2026-12-19", 'Gildas Writes: the Page Has Grown', 'Gildas yn Ysgrifennu: Mae’r Dudalen wedi Tyfu',
+     'The page on Gildas has grown into a full story: the monk of Llanilltud, the Ruin of Britain, Badon and Emrys Wledig, the islands of the Severn Sea and his last years in Brittany.',
+     'Mae’r dudalen am Gildas wedi tyfu’n stori lawn: mynach Llanilltud, Dinistr Prydain, Baddon ac Emrys Wledig, ynysoedd Môr Hafren a’i flynyddoedd olaf yn Llydaw.',
+     'event-gildas-writes.html'),
     ("2026-12-18", 'Dylan Thomas’s 18 Poems, 1934: the Page Has Grown', '18 Poems Dylan Thomas, 1934: Mae’r Dudalen wedi Tyfu',
      'The page on Dylan Thomas’s first book has grown into a full story: his Welsh-speaking family, the Swansea Notebooks, the Poets’ Corner prize and the 250 copies of December 1934.',
      'Mae’r dudalen am lyfr cyntaf Dylan Thomas wedi tyfu’n stori lawn: ei deulu Cymraeg, Llyfrau Nodiadau Abertawe, gwobr Poets’ Corner a’r 250 copi o Ragfyr 1934.',
