@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Home flag slant (19 Dec 2026):** on PCs the castle flag is the 2D one, `drop()` in `drawStillFlag` (`src/app.js`), not the 3D; the 3D flag (`wave` in `tools/land3d.src.js`, phones) slants mostly from perspective. Test a change by editing `_site/app.js` the same way and screenshotting localhost, no rebuild needed.
 - **Measure visited pages from the live site (19 Dec 2026):** `python3 /mnt/project-files/visited-pages/measure.py /en/... ` prints per EN page and its CY twin: sharp title (Y/n), read time from the contents box (`Nt`, else `~N` rough), In Brief, FAQ, pictures in the text (`figure.photo` not portrait). No build needed; queue lists go in `/mnt/project-files/visited-pages/`.
 - **Measure what every page lacks (19 Dec 2026):** after one build, `python3 /mnt/project-files/every-page-complete/measure.py` (run from the repo) writes words, sharp title (`<title>` not just the h1), In Brief (`class="in-brief`), FAQ (`faq-box`) and pictures in the text (every `<figure>` except `top-dup`) for each EN content page; lists and plan beside it.
 - **Quarter-size nights (19 Dec):** at 4 pages, run 1 writer x 4 and 1 checker, in the foreground; same writer/checker prompts. Checkers list the same slip in older files: fix those lines too in the same PR (grep the exact phrase).
