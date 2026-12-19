@@ -1736,3 +1736,10 @@ TC47S = {"person-cybi.html": "Sant Cybi: sant Caergybi a’i eglwys mewn caer Ru
          "person-tudno.html": "Sant Tudno: meudwy’r Gogarth a roddodd ei enw i Landudno"}
 assert all(len(v) <= 65 for v in list(T47S.values()) + list(TC47S.values()))
 T.update(T47S); TC.update(TC47S)
+
+# 19 Dec evening visited check (Ifan 19 Dec 6:54 PM "And these")
+T48S = {"place-old-beaupre-castle.html": "Old Beaupre Castle: The Bassetts’ Manor and Its Porch of 1600"}
+TC48S = {"place-old-beaupre-castle.html": "Hen Gastell y Bewpyr: maenor teulu Basset a’i phorth o 1600",
+         "place-llandaf.html": "Eglwys Gadeiriol Llandaf: 1,400 o flynyddoedd Dyfrig a Theilo"}
+assert all(len(v) <= 65 for v in list(T48S.values()) + list(TC48S.values()))
+T.update(T48S); TC.update(TC48S)
