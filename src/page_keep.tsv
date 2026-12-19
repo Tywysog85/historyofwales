@@ -269,7 +269,7 @@ cy/brwydrau/the-banks-of-the-rhymni	3881	21	1	0	3	163	7	1
 cy/brwydrau/the-fall-of-cadwgan-ab-owain	3368	20	1	0	3	124	7	1
 cy/brwydrau/the-fall-of-cyngen	3640	19	1	0	3	147	6	1
 cy/brwydrau/the-fall-of-cynwrig-ap-rhiwallon	3984	21	0	0	3	181	7	1
-cy/brwydrau/the-fall-of-degannwy	7027	28	1	0	3	314	10	1
+cy/brwydrau/the-fall-of-degannwy	7303	33	1	0	3	314	10	1
 cy/brwydrau/the-fall-of-idwal-foel	4057	23	0	0	3	155	9	1
 cy/brwydrau/the-fall-of-meurig-of-gwent	4138	18	1	0	3	216	6	1
 cy/brwydrau/the-fall-of-rhodri-mawr	6341	22	0	0	3	218	9	1
@@ -2574,7 +2574,7 @@ cy/pobl/gwenwynwyn	8218	35	0	0	5	340	61	1
 cy/pobl/gwerful-mechain	5589	25	0	0	3	259	34	1
 cy/pobl/gwerthefyr-fendigaid	3188	22	1	0	4	123	14	1
 cy/pobl/gwilym-davies	4805	21	3	0	7	243	16	1
-cy/pobl/gwilym-hiraethog	4674	23	0	0	4	219	15	1
+cy/pobl/gwilym-hiraethog	4928	28	0	0	4	219	15	1
 cy/pobl/gwladus-ddu	6119	32	4	0	10	253	21	1
 cy/pobl/gwladys	5159	33	0	0	3	151	75	1
 cy/pobl/gwrddelw	3460	14	1	0	1	149	13	1
@@ -2862,7 +2862,7 @@ cy/pobl/nidan	2861	19	1	0	1	88	10	1
 cy/pobl/noethon	2926	16	1	0	1	90	14	1
 cy/pobl/non	3987	25	0	0	5	141	30	1
 cy/pobl/nudd-hael	4761	25	0	0	7	164	49	1
-cy/pobl/olwen	5477	41	0	0	4	105	130	1
+cy/pobl/olwen	5717	46	0	0	4	105	130	1
 cy/pobl/om-edwards	3770	27	1	0	1	137	29	1
 cy/pobl/onbrawst	5936	25	0	0	13	185	69	1
 cy/pobl/owain-ab-urien	5677	45	1	0	4	94	168	1
@@ -3682,7 +3682,7 @@ cy/trefi/buckley	6110	25	0	0	4	331	14	1
 cy/trefi/builth-wells	5685	32	0	0	4	276	15	1
 cy/trefi/burry-port	4790	25	0	0	4	232	14	1
 cy/trefi/caergwrle	3826	29	0	0	4	211	15	1
-cy/trefi/caerleon	4210	34	0	0	4	210	21	1
+cy/trefi/caerleon	4480	39	0	0	4	210	21	1
 cy/trefi/caernarfon	4120	37	0	0	4	192	28	1
 cy/trefi/caerphilly	8215	38	0	0	4	356	21	1
 cy/trefi/caerwent	3836	28	0	0	4	167	17	1
@@ -4158,7 +4158,7 @@ en/battles/the-banks-of-the-rhymni	4344	21	1	0	3	163	7	1
 en/battles/the-fall-of-cadwgan-ab-owain	3599	20	1	0	3	124	7	1
 en/battles/the-fall-of-cyngen	3941	19	1	0	3	147	6	1
 en/battles/the-fall-of-cynwrig-ap-rhiwallon	4542	21	0	0	3	181	7	1
-en/battles/the-fall-of-degannwy	7746	28	1	0	3	314	10	1
+en/battles/the-fall-of-degannwy	8062	33	1	0	3	314	10	1
 en/battles/the-fall-of-idwal-foel	4253	23	0	0	3	155	9	1
 en/battles/the-fall-of-meurig-of-gwent	4587	18	1	0	3	216	6	1
 en/battles/the-fall-of-rhodri-mawr	6982	22	0	0	3	218	9	1
@@ -5955,7 +5955,7 @@ en/people/gwenwynwyn	8817	35	0	0	5	340	61	1
 en/people/gwerful-mechain	6320	25	0	0	3	259	34	1
 en/people/gwerthefyr-fendigaid	3540	22	1	0	4	123	14	1
 en/people/gwilym-davies	5105	21	3	0	7	243	16	1
-en/people/gwilym-hiraethog	5368	23	0	0	4	219	15	1
+en/people/gwilym-hiraethog	5642	28	0	0	4	219	15	1
 en/people/gwladus-ddu	6645	32	4	0	10	253	21	1
 en/people/gwladys	5526	33	0	0	3	151	75	1
 en/people/gwrddelw	3766	14	1	0	1	149	13	1
@@ -6243,7 +6243,7 @@ en/people/nidan	3053	19	1	0	1	88	10	1
 en/people/noethon	3172	16	1	0	1	90	14	1
 en/people/non	4224	25	0	0	5	141	30	1
 en/people/nudd-hael	5372	25	0	0	7	164	49	1
-en/people/olwen	5853	41	0	0	4	105	130	1
+en/people/olwen	6117	46	0	0	4	105	130	1
 en/people/om-edwards	4037	27	1	0	1	137	29	1
 en/people/onbrawst	6402	25	0	0	13	185	69	1
 en/people/owain-ab-urien	6191	45	1	0	4	94	168	1
@@ -7571,7 +7571,7 @@ en/towns/buckley	6373	25	0	0	4	331	14	1
 en/towns/builth-wells	6055	32	0	0	4	276	15	1
 en/towns/burry-port	4895	25	0	0	4	232	14	1
 en/towns/caergwrle	3915	29	0	0	4	211	15	1
-en/towns/caerleon	4406	34	0	0	4	210	21	1
+en/towns/caerleon	4702	39	0	0	4	210	21	1
 en/towns/caernarfon	4264	37	0	0	4	192	28	1
 en/towns/caerphilly	8723	38	0	0	4	356	21	1
 en/towns/caerwent	4002	28	0	0	4	167	17	1

@@ -1696,3 +1696,19 @@ TC44S = {"event-18-poems.html": "18 Poems, 1934: llyfr cyntaf Dylan Thomas, yn u
          "event-the-march-to-liverpool.html": "Capel Celyn yn gorymdeithio i Lerpwl, 1956: dros Dryweryn"}
 assert all(len(v) <= 65 for v in list(T44S.values()) + list(TC44S.values()))
 T.update(T44S); TC.update(TC44S)
+
+# 19 Dec visited check (Ifan 19 Dec 12:01 PM "Check these have good titles, briefs, 10 minutes plus, pictures"): titles that were only the page name
+T45S = {"story-the-carol-at-caerwys.html": "The Carol at Caerwys: Jane Ellis’s Carol, Recorded in 1910",
+        "person-baglan.html": "Saint Baglan ab Ithel Hael: Founder of Baglan Church in Glamorgan",
+        "place-nevern-castle.html": "Nevern Castle: Head of Cemais, Taken by the Lord Rhys in 1191",
+        "place-whitland-abbey.html": "Whitland Abbey: First Cistercian House of the Cymry, 1140",
+        "person-william-herbert.html": "William Herbert of Raglan: Earl of Pembroke and Builder of Raglan"}
+TC45S = {"story-the-carol-at-caerwys.html": "Carol Caerwys: carol Jane Ellis, a recordiwyd yn 1910",
+         "place-nevern-castle.html": "Castell Nanhyfer: caer Cemais a gipiodd yr Arglwydd Rhys, 1191",
+         "place-whitland-abbey.html": "Abaty Hendy-gwyn: tŷ Sistersaidd cyntaf y Cymry, 1140",
+         "person-william-herbert.html": "Wiliam Herbert o Raglan: Iarll Penfro ac adeiladwr Rhaglan",
+         "battle-the-fall-of-degannwy.html": "Cwymp Degannwy (822): y Mersiaid yn dinistrio’r gaer",
+         "event-cardiff-city-win-the-cup.html": "Caerdydd yn ennill Cwpan yr FA, 1927: y Cwpan yn gadael Lloegr",
+         "person-aneurin-bevan.html": "Aneurin Bevan: y glöwr o Dredegar a sefydlodd y GIG"}
+assert all(len(v) <= 65 for v in list(T45S.values()) + list(TC45S.values())), [v for v in list(T45S.values()) + list(TC45S.values()) if len(v) > 65]
+T.update(T45S); TC.update(TC45S)
