@@ -9,6 +9,14 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-19", "Saint Cybi of Holyhead: the Page Has Grown", "Sant Cybi o Gaergybi: Mae’r Dudalen wedi Tyfu",
+     "The page on Saint Cybi has grown into a full story: the Cornish prince who refused a crown, his four years on Aran, his holy well at Llangybi, and the Roman fort at Holyhead that King Maelgwn Gwynedd gave him.",
+     "Mae’r dudalen am Sant Cybi wedi tyfu’n stori lawn: y tywysog o Gernyw a wrthododd goron, ei bedair blynedd ar Aran, ei ffynnon sanctaidd yn Llangybi, a’r gaer Rufeinig yng Nghaergybi a roddodd y Brenin Maelgwn Gwynedd iddo.",
+     "person-cybi.html"),
+    ("2026-12-19", "Saint Tudno of the Great Orme: the Page Has Grown", "Sant Tudno y Gogarth: Mae’r Dudalen wedi Tyfu",
+     "The page on Saint Tudno has grown into a full story: the hermit of Ogof Llech, his church in Pant yr Eglwys with its twelfth-century font, the storm of 1839, and the town of Llandudno that still bears his name.",
+     "Mae’r dudalen am Sant Tudno wedi tyfu’n stori lawn: meudwy Ogof Llech, ei eglwys ym Mhant yr Eglwys a’i bedyddfaen o’r ddeuddegfed ganrif, storm 1839, a thref Llandudno sy’n dal i ddwyn ei enw.",
+     "person-tudno.html"),
     ("2026-12-19", "Elizabeth Phillips Hughes: the Page Has Grown", "Elizabeth Phillips Hughes: Mae’r Dudalen wedi Tyfu",
      "The page on Elizabeth Phillips Hughes of Carmarthen has grown into a full story: Cheltenham and Newnham, the Cambridge college for women teachers she led from its first fourteen students, and her work for the University of Wales.",
      "Mae’r dudalen am Elizabeth Phillips Hughes o Gaerfyrddin wedi tyfu’n stori lawn: Cheltenham a Newnham, y coleg yng Nghaergrawnt i athrawesau a arweiniodd o’i bedair myfyrwraig ar ddeg cyntaf, a’i gwaith dros Brifysgol Cymru.",

@@ -224,7 +224,8 @@
   var missed = null;  // [words that matched nothing, words searched instead]
   function search(q) {
     fixed = null; missed = null;
-    var words = plain(q).split(" ").filter(function (w, i, a) { return w && a.indexOf(w) === i; }); if (!words.length) return [];   /* a word typed twice is one word to find */  /* "Glyndŵr?" and "\"Glyndŵr\"" find the same as Glyndŵr (site review, 4 Dec 2026) */
+    var words = plain(q).split(" ").filter(function (w, i, a) { return w && a.indexOf(w) === i; }); if (!words.length) return [];
+    if (words.length > 2) words = words.filter(function (w) { return w !== "and" && w !== "ac" && w !== "a"; });   /* "cybi and tudno" finds both saints: a joining word between names is not a word to find (19 Dec 2026) */   /* a word typed twice is one word to find */  /* "Glyndŵr?" and "\"Glyndŵr\"" find the same as Glyndŵr (site review, 4 Dec 2026) */
     var groups = words.map(function (w) { var a = [w]; if (ALIAS[w]) a = a.concat(ALIAS[w].split(" ")); return a; });
     var swapped = [];
     groups = groups.map(function (alts) {

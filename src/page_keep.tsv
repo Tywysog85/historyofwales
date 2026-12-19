@@ -2354,7 +2354,7 @@ cy/pobl/curig	5802	27	1	0	1	189	20	1
 cy/pobl/custennin-fendigaid	5182	28	2	0	7	266	8	1
 cy/pobl/custennin-gorneu	6036	27	2	0	1	196	15	1
 cy/pobl/cwyfen	3501	18	0	0	1	151	8	1
-cy/pobl/cybi	4527	27	0	0	5	203	32	1
+cy/pobl/cybi	8434	34	0	0	5	369	35	1
 cy/pobl/cyfelach	2829	15	3	0	1	91	11	1
 cy/pobl/cymorth	3234	14	1	0	1	144	9	1
 cy/pobl/cynan	2718	23	0	0	1	92	15	1
@@ -3069,7 +3069,7 @@ cy/pobl/tori-james	4040	24	0	0	1	253	26	1
 cy/pobl/trillo	6671	30	3	0	1	245	13	1
 cy/pobl/tudclyd	4240	17	2	0	1	171	13	1
 cy/pobl/tudful	3268	20	0	0	3	162	9	1
-cy/pobl/tudno	3943	23	0	0	3	171	27	1
+cy/pobl/tudno	7424	26	0	0	3	364	30	1
 cy/pobl/tudur-aled	6491	28	1	0	3	281	19	1
 cy/pobl/tudur-sant	3249	19	1	0	1	122	13	1
 cy/pobl/tudwal	3423	24	0	0	3	88	29	1
@@ -5735,7 +5735,7 @@ en/people/curig	6156	27	1	0	1	189	20	1
 en/people/custennin-fendigaid	5600	28	2	0	7	266	8	1
 en/people/custennin-gorneu	6453	27	2	0	1	196	15	1
 en/people/cwyfen	3692	18	0	0	1	151	8	1
-en/people/cybi	4779	27	0	0	5	203	32	1
+en/people/cybi	8724	34	0	0	5	369	35	1
 en/people/cyfelach	3060	15	3	0	1	91	11	1
 en/people/cymorth	3414	14	1	0	1	144	9	1
 en/people/cynan	2998	23	0	0	1	92	15	1
@@ -6450,7 +6450,7 @@ en/people/tori-james	4153	24	0	0	1	253	26	1
 en/people/trillo	7065	30	3	0	1	245	13	1
 en/people/tudclyd	4600	17	2	0	1	171	13	1
 en/people/tudful	3423	20	0	0	3	162	9	1
-en/people/tudno	4079	23	0	0	3	171	27	1
+en/people/tudno	7739	26	0	0	3	364	30	1
 en/people/tudur-aled	7079	28	1	0	3	281	19	1
 en/people/tudur-sant	3629	19	1	0	1	122	13	1
 en/people/tudwal	3594	24	0	0	3	88	29	1

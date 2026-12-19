@@ -1729,6 +1729,14 @@ TC46S = {"place-llansteffan-castle.html": "Castell Llansteffan: caer Oes yr Haea
 assert all(len(v) <= 65 for v in list(T46S.values()) + list(TC46S.values()))
 T.update(T46S); TC.update(TC46S)
 
+# 19 Dec (Ifan: Cybi and Tudno pages made complete after site searches for "cybi" and "tudno")
+T47S = {"person-cybi.html": "Saint Cybi: Holyhead’s Saint and His Church in a Roman Fort",
+        "person-tudno.html": "Saint Tudno: Hermit of the Great Orme Who Gave Llandudno Its Name"}
+TC47S = {"person-cybi.html": "Sant Cybi: sant Caergybi a’i eglwys mewn caer Rufeinig",
+         "person-tudno.html": "Sant Tudno: meudwy’r Gogarth a roddodd ei enw i Landudno"}
+assert all(len(v) <= 65 for v in list(T47S.values()) + list(TC47S.values()))
+T.update(T47S); TC.update(TC47S)
+
 # 19 Dec evening visited check (Ifan 19 Dec 6:54 PM "And these")
 T48S = {"place-old-beaupre-castle.html": "Old Beaupre Castle: The Bassetts’ Manor and Its Porch of 1600"}
 TC48S = {"place-old-beaupre-castle.html": "Hen Gastell y Bewpyr: maenor teulu Basset a’i phorth o 1600",

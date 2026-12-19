@@ -1,0 +1,41 @@
+# -*- coding: utf-8 -*-
+"""Question-and-answer sets for Saint Cybi and Saint Tudno (19 December 2026), in English and Cymraeg."""
+
+FAQ = {
+    "person-cybi.html": [
+        ("Why is Holyhead called Caergybi?",
+         "Caergybi means Cybi’s fort. King Maelgwn Gwynedd gave Saint Cybi the old Roman fort on the harbour, built about AD 300 against raiders from Ireland, and Cybi founded his monastery inside its walls. St Cybi’s Church still stands within them, and the whole of Holy Island is called Ynys Gybi after him.",
+         "Pam y gelwir Caergybi yn Gaergybi?",
+         "Ystyr Caergybi yw caer Cybi. Rhoddodd y Brenin Maelgwn Gwynedd yr hen gaer Rufeinig ar yr harbwr i Sant Cybi, caer a godwyd tua 300 OC rhag ysbeilwyr o Iwerddon, a sefydlodd Cybi ei fynachlog o fewn ei muriau. Mae Eglwys Sant Cybi yn sefyll o’u mewn o hyd, a gelwir Ynys Gybi gyfan ar ei ôl."),
+        ("Where was Saint Cybi from?",
+         "Cybi was born in Cornwall, between the rivers Tamar and Lynher, the son of Selyf ap Geraint ab Erbin. His mother Gwen was the sister of Non, so he was a cousin of Dewi Sant. He refused to be king of the Cornish and gave his life to the church instead.",
+         "O ble roedd Sant Cybi’n dod?",
+         "Ganed Cybi yng Nghernyw, rhwng afonydd Tamar a Lynher, yn fab i Selyf ap Geraint ab Erbin. Roedd ei fam Gwen yn chwaer i Non, felly roedd yn gefnder i Ddewi Sant. Gwrthododd fod yn frenin ar y Cernywiaid a rhoi ei fywyd i’r eglwys yn hytrach."),
+        ("What is Ffynnon Gybi?",
+         "Ffynnon Gybi is Cybi’s holy well at Llangybi in Eifionydd, below Garn Bentyrch. Its water was held good for the eyes, the skin and rheumatism; about 1750 a cottage was built beside it for pilgrims, and Cadw lists the well house at Grade I.",
+         "Beth yw Ffynnon Gybi?",
+         "Ffynnon Gybi yw ffynnon sanctaidd Cybi yn Llangybi yn Eifionydd, islaw Garn Bentyrch. Credid bod ei dŵr yn dda at y llygaid, y croen a chryd cymalau; tua 1750 codwyd bwthyn wrth ei hymyl i bererinion, ac mae Cadw yn rhestru tŷ’r ffynnon yn Radd I."),
+        ("Why was Cybi called Cybi Felyn?",
+         "Cybi Felyn means Cybi the tanned. An Anglesey story says that Cybi and his friend Seiriol of Penmon met each week at the wells of Clorach; Cybi walked with the sun in his face both ways and grew brown, while Seiriol stayed fair, so they are called Seiriol Wyn and Cybi Felyn.",
+         "Pam y gelwid Cybi yn Gybi Felyn?",
+         "Ystyr Cybi Felyn yw Cybi lliw haul. Mae stori o Fôn yn dweud bod Cybi a’i gyfaill Seiriol o Benmon yn cyfarfod bob wythnos wrth ffynhonnau Clorach; cerddai Cybi â’r haul yn ei wyneb bob ffordd a throi’n felyn, tra arhosai Seiriol yn wyn, felly y’u gelwir yn Seiriol Wyn a Chybi Felyn."),
+    ],
+    "person-tudno.html": [
+        ("Is Llandudno named after Saint Tudno?",
+         "Yes. Llandudno means the church of Tudno. The saint lived as a hermit on the Great Orme in the sixth century and founded the first church there, and the parish, and later the Victorian resort that grew from 1849, kept his name.",
+         "Ai ar ôl Sant Tudno yr enwyd Llandudno?",
+         "Ie. Ystyr Llandudno yw llan Tudno. Bu’r sant fyw fel meudwy ar y Gogarth yn y chweched ganrif a sefydlodd yr eglwys gyntaf yno, a chadwodd y plwyf, a’r dref wyliau Fictoraidd a dyfodd o 1849 wedyn, ei enw."),
+        ("Where did Saint Tudno live?",
+         "Tudno lived at first in Ogof Llech, a small sea cave on the cliffs of the Great Orme, about six and a half feet across and ten feet high, with a spring of fresh water beside it. The old Welsh name of the headland was Cyngreawdr.",
+         "Ble roedd Sant Tudno’n byw?",
+         "Bu Tudno fyw ar y dechrau yn Ogof Llech, ogof fôr fach ar glogwyni’r Gogarth, tua chwe throedfedd a hanner ar draws a deg troedfedd o uchder, gyda ffynnon o ddŵr croyw wrth ei hymyl. Hen enw Cymraeg y pentir oedd Cyngreawdr."),
+        ("How old is St Tudno’s Church on the Great Orme?",
+         "The church stands on the site of Tudno’s sixth-century church. Cadw dates its origins to the twelfth century and its basic fabric to the fifteenth. It was damaged by a great storm in January 1839 and restored in 1855, and it is still used for worship, with open-air services in summer.",
+         "Pa mor hen yw Eglwys Sant Tudno ar y Gogarth?",
+         "Saif yr eglwys ar safle eglwys Tudno o’r chweched ganrif. Mae Cadw yn dyddio ei gwreiddiau i’r ddeuddegfed ganrif a’i phrif wead i’r bymthegfed. Fe’i difrodwyd gan storm fawr ym mis Ionawr 1839 a’i hadfer yn 1855, ac fe’i defnyddir o hyd i addoli, gyda gwasanaethau awyr agored yn yr haf."),
+        ("Who were Saint Tudno’s family?",
+         "By Welsh tradition Tudno was one of the seven sons of Seithenyn, king of Maes Gwyddno, the plain that the sea covered to form Cardigan Bay. His brothers Gwynhoedl, Merin, Senewyr and Tudclyd were also saints, and they became monks at Bangor-is-y-coed.",
+         "Pwy oedd teulu Sant Tudno?",
+         "Yn ôl traddodiad Cymru roedd Tudno yn un o saith mab Seithenyn, brenin Maes Gwyddno, y gwastadedd a orchuddiodd y môr i ffurfio Bae Ceredigion. Roedd ei frodyr Gwynhoedl, Merin, Senewyr a Thudclyd hefyd yn saint, ac aethant yn fynaich ym Mangor-is-y-coed."),
+    ],
+}
