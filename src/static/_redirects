@@ -63,3 +63,6 @@
 # Crawlers that ignore <base href="/"> ask for /en/places/photos/x.webp; the picture is at /photos/x.webp (9 Dec 2026).
 /en/:section/photos/* /photos/:splat 301
 /cy/:section/photos/* /photos/:splat 301
+# The Fall of Degannwy was visited at the English spelling "Deganwy" and found nothing (visited pages, 19 Dec 2026).
+/en/battles/the-fall-of-deganwy /en/battles/the-fall-of-degannwy 301
+/cy/brwydrau/the-fall-of-deganwy /cy/brwydrau/the-fall-of-degannwy 301
