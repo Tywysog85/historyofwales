@@ -1728,3 +1728,10 @@ TC46S = {"place-llansteffan-castle.html": "Castell Llansteffan: caer Oes yr Haea
          "event-wales-beat-the-all-blacks-1953.html": "Cymru 13–8 y Crysau Duon, 1953: cais buddugol Ken Jones"}
 assert all(len(v) <= 65 for v in list(T46S.values()) + list(TC46S.values()))
 T.update(T46S); TC.update(TC46S)
+
+# 19 Dec evening visited check (Ifan 19 Dec 6:54 PM "And these")
+T48S = {"place-old-beaupre-castle.html": "Old Beaupre Castle: The Bassetts’ Manor and Its Porch of 1600"}
+TC48S = {"place-old-beaupre-castle.html": "Hen Gastell y Bewpyr: maenor teulu Basset a’i phorth o 1600",
+         "place-llandaf.html": "Eglwys Gadeiriol Llandaf: 1,400 o flynyddoedd Dyfrig a Theilo"}
+assert all(len(v) <= 65 for v in list(T48S.values()) + list(TC48S.values()))
+T.update(T48S); TC.update(TC48S)
