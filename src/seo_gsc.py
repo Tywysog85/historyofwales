@@ -1712,3 +1712,12 @@ TC45S = {"story-the-carol-at-caerwys.html": "Carol Caerwys: carol Jane Ellis, a 
          "person-aneurin-bevan.html": "Aneurin Bevan: y glöwr o Dredegar a sefydlodd y GIG"}
 assert all(len(v) <= 65 for v in list(T45S.values()) + list(TC45S.values())), [v for v in list(T45S.values()) + list(TC45S.values()) if len(v) > 65]
 T.update(T45S); TC.update(TC45S)
+
+# 19 Dec afternoon visited check (Ifan 19 Dec 4:01 PM "Check these pages"): Cymraeg titles that were only the page name
+TC46S = {"event-the-act-of-uniformity.html": "Deddf Unffurfiaeth, 1662: bwrw’r Piwritaniaid o eglwysi Cymru",
+         "event-rome-lets-go.html": "Rhufain yn gadael Prydain, 410 OC: codi teyrnasoedd y Brythoniaid",
+         "event-early-written-welsh.html": "Y Gymraeg ysgrifenedig hynaf: cofnod Surexit, tua 820 OC",
+         "event-newport-and-rebecca.html": "Gwrthryfel Casnewydd a Merched Beca, 1839",
+         "story-hywel.html": "Hywel Dda a chyfraith Cymru: chwe chan mlynedd o gyfraith Gymreig"}
+assert all(len(v) <= 65 for v in TC46S.values()), [v for v in TC46S.values() if len(v) > 65]
+TC.update(TC46S)
