@@ -9,6 +9,14 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-19", "Elizabeth Phillips Hughes: the Page Has Grown", "Elizabeth Phillips Hughes: Mae’r Dudalen wedi Tyfu",
+     "The page on Elizabeth Phillips Hughes of Carmarthen has grown into a full story: Cheltenham and Newnham, the Cambridge college for women teachers she led from its first fourteen students, and her work for the University of Wales.",
+     "Mae’r dudalen am Elizabeth Phillips Hughes o Gaerfyrddin wedi tyfu’n stori lawn: Cheltenham a Newnham, y coleg yng Nghaergrawnt i athrawesau a arweiniodd o’i bedair myfyrwraig ar ddeg cyntaf, a’i gwaith dros Brifysgol Cymru.",
+     "person-elizabeth-phillips-hughes.html"),
+    ("2026-12-19", "Desmond Llewelyn: the Page Has Grown", "Desmond Llewelyn: Mae’r Dudalen wedi Tyfu",
+     "The page on Desmond Llewelyn of Newport, Q in seventeen James Bond films, has grown into a full story: five years a prisoner after 1940, Colditz, thirty-six years at Q Branch and the boy from Bettws.",
+     "Mae’r dudalen am Desmond Llewelyn o Gasnewydd, Q mewn dwy ffilm ar bymtheg James Bond, wedi tyfu’n stori lawn: pum mlynedd yn garcharor wedi 1940, Colditz, tri deg chwech o flynyddoedd yn Q Branch a’r bachgen o Fettws.",
+     "person-desmond-llewelyn.html"),
     ("2026-12-19", "New Page: Maurice Turnbull", "Tudalen Newydd: Maurice Turnbull",
      "The life of Maurice Turnbull of Cardiff, the Glamorgan captain who saved his county club, played Test cricket for England and rugby for Wales, and fell leading his men in Normandy in 1944.",
      "Hanes Maurice Turnbull o Gaerdydd, capten Morgannwg a achubodd glwb ei sir, a chwaraeodd griced prawf i Loegr a rygbi i Gymru, ac a gwympodd yn arwain ei ddynion yn Normandi yn 1944.",

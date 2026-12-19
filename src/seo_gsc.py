@@ -1721,3 +1721,10 @@ TC46S = {"event-the-act-of-uniformity.html": "Deddf Unffurfiaeth, 1662: bwrw’r
          "story-hywel.html": "Hywel Dda a chyfraith Cymru: chwe chan mlynedd o gyfraith Gymreig"}
 assert all(len(v) <= 65 for v in TC46S.values()), [v for v in TC46S.values() if len(v) > 65]
 TC.update(TC46S)
+
+# 19 Dec (Ifan: "Same for that page", good title): Llansteffan Castle EN+CY
+T46S = {"place-llansteffan-castle.html": "Llansteffan Castle: Iron Age Fort and Prize of the Welsh Princes"}
+TC46S = {"place-llansteffan-castle.html": "Castell Llansteffan: caer Oes yr Haearn a gwobr tywysogion Cymru",
+         "event-wales-beat-the-all-blacks-1953.html": "Cymru 13–8 y Crysau Duon, 1953: cais buddugol Ken Jones"}
+assert all(len(v) <= 65 for v in list(T46S.values()) + list(TC46S.values()))
+T.update(T46S); TC.update(TC46S)

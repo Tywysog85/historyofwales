@@ -807,7 +807,7 @@ cy/digwyddiadau/wales-accepts-the-roman-easter	4894	25	0	0	4	256	11	1
 cy/digwyddiadau/wales-and-france-make-a-treaty	5622	45	0	0	3	258	15	1
 cy/digwyddiadau/wales-at-the-world-cup	6292	27	0	0	2	393	13	1
 cy/digwyddiadau/wales-beat-the-all-blacks	6861	31	0	0	4	409	14	1
-cy/digwyddiadau/wales-beat-the-all-blacks-1953	5325	41	0	0	2	259	15	1
+cy/digwyddiadau/wales-beat-the-all-blacks-1953	5403	41	0	0	2	259	17	1
 cy/digwyddiadau/wales-beat-the-all-blacks-2026	4977	27	1	0	2	256	16	1
 cy/digwyddiadau/wales-in-magna-carta	5937	32	2	0	3	228	11	1
 cy/digwyddiadau/wales-women-at-the-euros	5301	29	0	0	2	261	11	1
@@ -1429,7 +1429,7 @@ cy/lleoedd/llangynwyd-castle	5987	26	0	0	10	302	9	1
 cy/lleoedd/llanilltud	6212	49	0	0	7	263	35	1
 cy/lleoedd/llanmelin	6590	34	0	0	7	307	13	1
 cy/lleoedd/llanrhaeadr	7559	32	0	0	4	398	19	1
-cy/lleoedd/llansteffan-castle	6694	29	0	0	10	356	9	1
+cy/lleoedd/llansteffan-castle	7154	35	0	0	10	356	12	1
 cy/lleoedd/llantarnam-abbey	8629	33	0	0	10	565	9	1
 cy/lleoedd/llanthony	4959	32	1	0	10	214	12	1
 cy/lleoedd/llantrisant-castle	6714	27	0	0	10	378	10	1
@@ -2420,7 +2420,7 @@ cy/pobl/deiniol	8097	40	0	0	6	327	67	1
 cy/pobl/deiniol-the-younger	3922	17	1	0	1	219	8	1
 cy/pobl/dennis-coslett	5727	26	1	0	7	292	17	1
 cy/pobl/derfel	5464	32	1	0	1	170	17	1
-cy/pobl/desmond-llewelyn	3173	21	0	0	1	116	15	1
+cy/pobl/desmond-llewelyn	6027	35	0	0	1	339	18	1
 cy/pobl/dewi-sant	8571	62	1	0	13	102	116	1
 cy/pobl/dewi-wyn-o-eifion	7487	23	0	0	3	280	16	1
 cy/pobl/dic-aberdaron	3677	23	0	0	3	141	16	1
@@ -2484,7 +2484,7 @@ cy/pobl/elis-gruffydd	5401	38	0	0	3	124	93	1
 cy/pobl/elisedd	5524	30	0	0	3	193	57	1
 cy/pobl/eliwlod	7157	30	0	0	13	280	58	1
 cy/pobl/elizabeth-andrews	3498	19	0	0	1	186	16	1
-cy/pobl/elizabeth-phillips-hughes	3216	20	1	0	1	149	17	1
+cy/pobl/elizabeth-phillips-hughes	6368	34	1	0	1	278	20	1
 cy/pobl/elli	3606	22	0	0	3	122	16	1
 cy/pobl/ellis-wynne	3064	26	1	0	4	93	16	1
 cy/pobl/eluned-morgan	5799	23	1	0	1	385	17	1
@@ -2691,7 +2691,7 @@ cy/pobl/john-cale	6509	22	0	0	1	426	16	1
 cy/pobl/john-charles	3276	21	0	0	1	120	23	1
 cy/pobl/john-collis	2762	22	0	0	2	135	17	1
 cy/pobl/john-davies-mallwyd	4348	34	0	0	4	158	28	1
-cy/pobl/john-dee	5809	44	0	0	4	187	30	1
+cy/pobl/john-dee	5915	44	0	0	4	187	33	1
 cy/pobl/john-dillwyn-llewelyn	5643	26	0	0	3	329	15	1
 cy/pobl/john-elias	6035	25	0	0	4	257	18	1
 cy/pobl/john-evans-waunfawr	3931	32	0	0	4	118	30	1
@@ -4718,7 +4718,7 @@ en/events/wales-accepts-the-roman-easter	5242	25	0	0	4	256	11	1
 en/events/wales-and-france-make-a-treaty	5927	45	0	0	3	258	15	1
 en/events/wales-at-the-world-cup	6262	27	0	0	2	393	13	1
 en/events/wales-beat-the-all-blacks	6998	31	0	0	4	409	14	1
-en/events/wales-beat-the-all-blacks-1953	5299	41	0	0	2	259	15	1
+en/events/wales-beat-the-all-blacks-1953	5373	41	0	0	2	259	17	1
 en/events/wales-beat-the-all-blacks-2026	4985	27	1	0	2	256	16	1
 en/events/wales-in-magna-carta	6328	32	2	0	3	228	11	1
 en/events/wales-women-at-the-euros	5149	29	0	0	2	261	11	1
@@ -5801,7 +5801,7 @@ en/people/deiniol	8622	40	0	0	6	327	67	1
 en/people/deiniol-the-younger	4156	17	1	0	1	219	8	1
 en/people/dennis-coslett	5865	26	1	0	7	292	17	1
 en/people/derfel	5849	32	1	0	1	170	17	1
-en/people/desmond-llewelyn	3202	21	0	0	1	116	15	1
+en/people/desmond-llewelyn	6162	35	0	0	1	339	18	1
 en/people/dewi-sant	9102	62	1	0	13	102	116	1
 en/people/dewi-wyn-o-eifion	8022	23	0	0	3	280	16	1
 en/people/dic-aberdaron	3899	23	0	0	3	141	16	1
@@ -5865,7 +5865,7 @@ en/people/elis-gruffydd	5780	38	0	0	3	124	93	1
 en/people/elisedd	5892	30	0	0	3	193	57	1
 en/people/eliwlod	7716	30	0	0	13	280	58	1
 en/people/elizabeth-andrews	3578	19	0	0	1	186	16	1
-en/people/elizabeth-phillips-hughes	3383	20	1	0	1	149	17	1
+en/people/elizabeth-phillips-hughes	6769	34	1	0	1	278	20	1
 en/people/elli	3759	22	0	0	3	122	16	1
 en/people/ellis-wynne	3263	26	1	0	4	93	16	1
 en/people/eluned-morgan	6045	23	1	0	1	385	17	1
@@ -6072,7 +6072,7 @@ en/people/john-cale	6675	22	0	0	1	426	16	1
 en/people/john-charles	3383	21	0	0	1	120	23	1
 en/people/john-collis	2827	22	0	0	2	135	17	1
 en/people/john-davies-mallwyd	4574	34	0	0	4	158	28	1
-en/people/john-dee	6283	44	0	0	4	187	30	1
+en/people/john-dee	6393	44	0	0	4	187	33	1
 en/people/john-dillwyn-llewelyn	6012	26	0	0	3	329	15	1
 en/people/john-elias	6537	25	0	0	4	257	18	1
 en/people/john-evans-waunfawr	4040	32	0	0	4	118	30	1
@@ -6792,7 +6792,7 @@ en/places/llangynwyd-castle	6436	26	0	0	10	302	9	1
 en/places/llanilltud	6691	49	0	0	7	263	35	1
 en/places/llanmelin	6921	34	0	0	7	307	13	1
 en/places/llanrhaeadr	7958	32	0	0	4	398	19	1
-en/places/llansteffan-castle	7058	29	0	0	10	356	9	1
+en/places/llansteffan-castle	7528	35	0	0	10	356	12	1
 en/places/llantarnam-abbey	9689	33	0	0	10	565	9	1
 en/places/llanthony	5092	32	1	0	10	214	12	1
 en/places/llantrisant-castle	7109	27	0	0	10	378	10	1
