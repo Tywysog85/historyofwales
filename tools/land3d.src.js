@@ -153,7 +153,7 @@ function buildCastle(tex) {
     for (let i = 0; i < a.length; i += 3) {
       const x = rest[i], y = rest[i + 1], k = x / FW, ph = x * 1.25 - t * 5.2 + y * 0.35;
       a[i + 2] = (Math.sin(ph) * 0.42 + Math.sin(ph * 0.47 + 1.3 + t * 1.1) * 0.3) * (0.15 + 0.85 * k);
-      a[i] = x - 0.5 * k * k * (1 + 0.3 * Math.sin(t * 0.9)); a[i + 1] = y - 0.55 * k * k + Math.sin(ph * 0.8) * 0.12 * k;
+      a[i] = x - 0.5 * k * k * (1 + 0.3 * Math.sin(t * 0.9)); a[i + 1] = y - 0.2 * k * k + Math.sin(ph * 0.8) * 0.12 * k; /* tip drops 0.2, not 0.55: the flag slants down less (Ifan, 19 Dec 2026) */
     }
     fg.attributes.position.needsUpdate = true; fg.computeVertexNormals();
   };
