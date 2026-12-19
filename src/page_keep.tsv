@@ -526,12 +526,12 @@ cy/digwyddiadau/normans-at-chepstow	7764	37	0	0	5	421	10	1
 cy/digwyddiadau/offas-dyke	5427	34	0	0	4	194	9	1
 cy/digwyddiadau/offerings-at-llyn-cerrig-bach	3515	27	0	0	4	146	11	1
 cy/digwyddiadau/one-king-for-all-wales	4499	31	0	0	5	197	12	1
-cy/digwyddiadau/owain-glyndwr-at-carreg-cennen	7958	32	1	0	4	413	12	1
+cy/digwyddiadau/owain-glyndwr-at-carreg-cennen	8295	38	1	0	4	413	12	1
 cy/digwyddiadau/owain-gwynedd	8679	36	1	0	4	472	15	1
-cy/digwyddiadau/owain-gwynedd-dies	7608	32	0	0	3	451	11	1
-cy/digwyddiadau/owain-is-never-taken	7294	42	0	0	4	343	13	1
-cy/digwyddiadau/owain-lawgoch-sails	6161	39	0	0	3	298	14	1
-cy/digwyddiadau/owain-sweeps-the-south	6639	45	0	0	4	315	13	1
+cy/digwyddiadau/owain-gwynedd-dies	7919	38	0	0	3	451	11	1
+cy/digwyddiadau/owain-is-never-taken	7628	48	0	0	4	343	13	1
+cy/digwyddiadau/owain-lawgoch-sails	6503	45	0	0	3	298	14	1
+cy/digwyddiadau/owain-sweeps-the-south	6985	51	0	0	4	315	13	1
 cy/digwyddiadau/owain-tudur-and-the-queen	7335	39	0	0	3	404	11	1
 cy/digwyddiadau/owain-writes-to-scotland-and-ireland	5337	32	0	0	3	268	12	1
 cy/digwyddiadau/padarn-at-llanbadarn-fawr	8260	33	0	0	4	431	13	1
@@ -2200,7 +2200,7 @@ cy/oesoedd/glyndwr	16861	104	0	0	9	564	111	1
 cy/oesoedd/industrial	14716	218	0	0	6	132	257	1
 cy/oesoedd/kings	5190	85	0	0	7	0	93	1
 cy/oesoedd/medieval	8604	101	0	0	10	9	252	1
-cy/oesoedd/modern	13298	238	0	0	7	9	274	1
+cy/oesoedd/modern	13426	240	0	0	7	9	276	1
 cy/oesoedd/revival	7118	113	0	0	4	0	128	1
 cy/oesoedd/roman	13894	80	1	0	5	459	75	1
 cy/oesoedd/saints	25579	374	0	0	7	0	388	1
@@ -2509,7 +2509,7 @@ cy/pobl/ffinan	4876	22	0	0	1	174	17	1
 cy/pobl/fflewyn	3337	17	1	0	1	178	11	1
 cy/pobl/ffraid	6074	31	1	0	1	178	12	1
 cy/pobl/frances-hoggan	6521	36	1	0	1	193	30	1
-cy/pobl/freddie-welsh	4834	25	1	0	2	365	17	1
+cy/pobl/freddie-welsh	4850	25	1	0	2	365	18	1
 cy/pobl/gareth-bale	7886	24	0	0	1	488	25	1
 cy/pobl/gareth-edwards	7846	36	0	0	1	360	27	1
 cy/pobl/gareth-jones	5238	29	4	0	7	292	17	1
@@ -2816,6 +2816,7 @@ cy/pobl/mary-hopkin	4092	20	0	0	1	182	26	1
 cy/pobl/mary-jones	6043	40	1	0	3	223	29	1
 cy/pobl/math	4415	36	0	0	5	93	73	1
 cy/pobl/matholwch	3931	34	0	0	5	69	71	1
+cy/pobl/maurice-turnbull	6719	31	2	0	1	552	17	1
 cy/pobl/max-boyce	6069	30	1	0	1	334	19	1
 cy/pobl/meddygon-myddfai	7542	38	0	0	3	276	20	1
 cy/pobl/medrawd	7090	50	1	0	5	175	75	1
@@ -2889,6 +2890,7 @@ cy/pobl/pedyr	3087	15	1	0	1	99	13	1
 cy/pobl/peirio	3324	16	2	0	1	130	15	1
 cy/pobl/peithian	4411	16	2	0	1	164	13	1
 cy/pobl/pelagius	4671	24	1	0	4	169	16	1
+cy/pobl/percy-jones	6314	26	2	0	1	497	19	1
 cy/pobl/percy-thomas	5542	38	0	0	1	333	16	1
 cy/pobl/peredur	7564	44	0	0	4	180	130	1
 cy/pobl/peris	6043	29	2	0	1	195	13	1
@@ -2928,7 +2930,7 @@ cy/pobl/rhychwyn	3785	17	1	0	1	156	12	1
 cy/pobl/rhydderch-ab-ieuan-llwyd	5068	34	0	0	5	131	76	1
 cy/pobl/rhydderch-hael	5266	34	0	0	3	208	59	1
 cy/pobl/rhygyfarch	3950	31	0	0	7	123	37	1
-cy/pobl/rhys-ap-maredudd	7144	24	2	0	7	394	16	1
+cy/pobl/rhys-ap-maredudd	7485	30	2	0	7	394	16	1
 cy/pobl/rhys-ap-tewdwr	10186	50	0	0	5	321	75	1
 cy/pobl/rhys-ap-thomas	3807	27	0	0	4	136	26	1
 cy/pobl/rhys-davies	3805	23	0	0	1	221	16	1
@@ -3834,7 +3836,7 @@ cy/trefi/pontypool	5374	30	0	0	4	275	16	1
 cy/trefi/pontypridd	8569	37	0	0	4	417	23	1
 cy/trefi/port-eynon	6479	27	0	0	4	315	15	1
 cy/trefi/port-talbot	6882	33	0	0	4	349	17	1
-cy/trefi/porth	6047	28	0	0	4	338	14	1
+cy/trefi/porth	6116	29	0	0	4	338	15	1
 cy/trefi/porthcawl	7121	31	0	0	4	346	15	1
 cy/trefi/porthmadog	3767	28	0	0	4	172	16	1
 cy/trefi/prestatyn	3580	26	0	0	4	149	15	1
@@ -3875,7 +3877,7 @@ cy/trefi/tregaron	3889	32	0	0	4	173	17	1
 cy/trefi/tregynon	3796	28	0	0	4	175	15	1
 cy/trefi/trehafod	3535	24	0	0	4	153	14	1
 cy/trefi/treharris	3000	25	0	0	4	130	14	1
-cy/trefi/treherbert	3038	25	0	0	4	122	14	1
+cy/trefi/treherbert	3109	27	0	0	4	122	15	1
 cy/trefi/trellech	3466	24	0	0	4	169	13	1
 cy/trefi/treorchy	5899	28	0	0	4	259	14	1
 cy/trefi/tywyn	4229	27	0	0	4	211	12	1
@@ -3924,7 +3926,7 @@ en/ages/glyndwr	18116	104	0	0	9	573	111	1
 en/ages/industrial	14943	218	0	0	6	132	257	1
 en/ages/kings	5411	85	0	0	7	0	93	1
 en/ages/medieval	9019	101	0	0	10	9	252	1
-en/ages/modern	13263	238	0	0	7	9	274	1
+en/ages/modern	13381	240	0	0	7	9	276	1
 en/ages/revival	7341	113	0	0	4	9	128	1
 en/ages/roman	14441	80	1	0	5	459	75	1
 en/ages/saints	27625	374	0	0	7	0	388	1
@@ -4435,12 +4437,12 @@ en/events/normans-at-chepstow	8491	37	0	0	5	421	10	1
 en/events/offas-dyke	5800	34	0	0	4	194	9	1
 en/events/offerings-at-llyn-cerrig-bach	3603	27	0	0	4	146	11	1
 en/events/one-king-for-all-wales	4745	31	0	0	5	197	12	1
-en/events/owain-glyndwr-at-carreg-cennen	8544	32	1	0	4	413	12	1
+en/events/owain-glyndwr-at-carreg-cennen	8909	38	1	0	4	413	12	1
 en/events/owain-gwynedd	9514	36	1	0	4	472	15	1
-en/events/owain-gwynedd-dies	8214	32	0	0	3	451	11	1
-en/events/owain-is-never-taken	7578	42	0	0	4	343	13	1
-en/events/owain-lawgoch-sails	6583	39	0	0	3	298	14	1
-en/events/owain-sweeps-the-south	6909	45	0	0	4	315	13	1
+en/events/owain-gwynedd-dies	8533	38	0	0	3	451	11	1
+en/events/owain-is-never-taken	7925	48	0	0	4	343	13	1
+en/events/owain-lawgoch-sails	6957	45	0	0	3	298	14	1
+en/events/owain-sweeps-the-south	7262	51	0	0	4	315	13	1
 en/events/owain-tudur-and-the-queen	7919	39	0	0	3	404	11	1
 en/events/owain-writes-to-scotland-and-ireland	5626	32	0	0	3	268	12	1
 en/events/padarn-at-llanbadarn-fawr	8853	33	0	0	4	431	13	1
@@ -5888,7 +5890,7 @@ en/people/ffinan	5175	22	0	0	1	174	17	1
 en/people/fflewyn	3545	17	1	0	1	178	11	1
 en/people/ffraid	6382	31	1	0	1	178	12	1
 en/people/frances-hoggan	6811	36	1	0	1	193	30	1
-en/people/freddie-welsh	4922	25	1	0	2	365	17	1
+en/people/freddie-welsh	4937	25	1	0	2	365	18	1
 en/people/gareth-bale	7698	24	0	0	1	488	25	1
 en/people/gareth-edwards	7762	36	0	0	1	360	27	1
 en/people/gareth-jones	5449	29	4	0	7	292	17	1
@@ -6195,6 +6197,7 @@ en/people/mary-hopkin	4117	20	0	0	1	182	26	1
 en/people/mary-jones	6203	40	1	0	3	223	29	1
 en/people/math	4817	36	0	0	5	93	73	1
 en/people/matholwch	4344	34	0	0	5	69	71	1
+en/people/maurice-turnbull	6652	31	2	0	1	552	17	1
 en/people/max-boyce	6153	30	1	0	1	334	19	1
 en/people/meddygon-myddfai	8177	38	0	0	3	276	20	1
 en/people/medrawd	7606	50	1	0	5	175	75	1
@@ -6268,6 +6271,7 @@ en/people/pedyr	3264	15	1	0	1	99	13	1
 en/people/peirio	3568	16	2	0	1	130	15	1
 en/people/peithian	4707	16	2	0	1	164	13	1
 en/people/pelagius	4812	24	1	0	4	169	16	1
+en/people/percy-jones	6588	26	2	0	1	497	19	1
 en/people/percy-thomas	6352	38	0	0	1	333	16	1
 en/people/peredur	8198	44	0	0	4	180	130	1
 en/people/peris	6417	29	2	0	1	195	13	1
@@ -6307,7 +6311,7 @@ en/people/rhychwyn	4015	17	1	0	1	156	12	1
 en/people/rhydderch-ab-ieuan-llwyd	5446	34	0	0	5	131	76	1
 en/people/rhydderch-hael	5696	34	0	0	3	208	59	1
 en/people/rhygyfarch	4160	31	0	0	7	123	37	1
-en/people/rhys-ap-maredudd	7795	24	2	0	7	394	16	1
+en/people/rhys-ap-maredudd	8151	30	2	0	7	394	16	1
 en/people/rhys-ap-tewdwr	11103	50	0	0	5	321	75	1
 en/people/rhys-ap-thomas	3957	27	0	0	4	136	26	1
 en/people/rhys-davies	3889	23	0	0	1	221	16	1
@@ -7721,7 +7725,7 @@ en/towns/pontypool	5597	30	0	0	4	275	16	1
 en/towns/pontypridd	8871	37	0	0	4	417	23	1
 en/towns/port-eynon	6790	27	0	0	4	315	15	1
 en/towns/port-talbot	7212	33	0	0	4	349	17	1
-en/towns/porth	6194	28	0	0	4	338	14	1
+en/towns/porth	6260	29	0	0	4	338	15	1
 en/towns/porthcawl	7278	31	0	0	4	346	15	1
 en/towns/porthmadog	3857	28	0	0	4	172	16	1
 en/towns/prestatyn	3755	26	0	0	4	149	15	1
@@ -7762,7 +7766,7 @@ en/towns/tregaron	4203	32	0	0	4	173	17	1
 en/towns/tregynon	4036	28	0	0	4	175	15	1
 en/towns/trehafod	3632	24	0	0	4	153	14	1
 en/towns/treharris	3068	25	0	0	4	130	14	1
-en/towns/treherbert	3177	25	0	0	4	122	14	1
+en/towns/treherbert	3246	27	0	0	4	122	15	1
 en/towns/trellech	3522	24	0	0	4	169	13	1
 en/towns/treorchy	6582	28	0	0	4	263	14	1
 en/towns/tywyn	4533	27	0	0	4	211	12	1
