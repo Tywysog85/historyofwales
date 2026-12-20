@@ -452,7 +452,7 @@ cy/digwyddiadau/glyndwrs-rising	6934	48	0	0	4	303	15	1
 cy/digwyddiadau/grand-slam	3927	27	0	0	2	228	11	1
 cy/digwyddiadau/grand-slam-2008	7670	30	0	0	2	505	11	1
 cy/digwyddiadau/green-and-white-at-crecy	3993	30	0	0	3	166	9	1
-cy/digwyddiadau/gresford	3720	26	0	0	4	189	11	1
+cy/digwyddiadau/gresford	5924	28	0	0	4	334	11	1
 cy/digwyddiadau/gruffudd-ap-cynan-rebuilds-gwynedd	7172	35	1	0	3	366	14	1
 cy/digwyddiadau/gruffudd-ap-madog-and-powys-fadog	6628	37	4	0	3	343	12	1
 cy/digwyddiadau/gruffudd-ap-rhys-comes-home	4028	31	0	0	3	200	12	1
@@ -3018,7 +3018,7 @@ cy/pobl/t-e-lawrence	3177	21	0	0	1	133	15	1
 cy/pobl/t-gwynn-jones	3057	21	0	0	1	111	16	1
 cy/pobl/t-h-parry-williams	6349	32	0	0	1	237	30	1
 cy/pobl/t-llew-jones	3149	22	0	0	1	116	16	1
-cy/pobl/t-rowland-hughes	3186	24	0	0	1	159	18	1
+cy/pobl/t-rowland-hughes	7203	27	0	0	1	386	18	1
 cy/pobl/talhaearn	6367	32	3	0	3	254	50	1
 cy/pobl/talhaiarn	4888	23	0	0	3	270	14	1
 cy/pobl/taliesin	8179	72	1	0	5	136	187	1
@@ -3094,7 +3094,7 @@ cy/pobl/vavasor-powell	4550	25	0	0	5	205	18	1
 cy/pobl/vernon-watkins	5616	41	2	0	1	272	17	1
 cy/pobl/w-h-davies	3420	20	1	0	1	189	16	1
 cy/pobl/w-j-gruffydd	7180	38	0	0	4	372	15	1
-cy/pobl/w-j-parry	3238	24	0	0	5	150	21	1
+cy/pobl/w-j-parry	6482	27	0	0	5	420	21	1
 cy/pobl/w-llewelyn-williams	5577	32	3	0	3	211	16	1
 cy/pobl/waldo-williams	5727	32	1	0	1	261	27	1
 cy/pobl/walford-davies	4970	22	0	0	3	263	16	1
@@ -3705,7 +3705,7 @@ cy/trefi/corwen	6931	39	0	0	4	265	17	1
 cy/trefi/cowbridge	3727	27	0	0	4	166	15	1
 cy/trefi/criccieth	6336	34	0	0	4	297	17	1
 cy/trefi/crickhowell	4615	31	0	0	4	153	14	1
-cy/trefi/crumlin	3578	24	1	0	4	161	13	1
+cy/trefi/crumlin	6441	25	1	0	4	364	13	1
 cy/trefi/crymych	4071	28	0	0	4	223	15	1
 cy/trefi/cwmbran	5613	27	0	0	4	242	14	1
 cy/trefi/cwmgwili	6488	33	0	0	4	336	23	1
@@ -4363,7 +4363,7 @@ en/events/glyndwrs-rising	7238	48	0	0	4	303	15	1
 en/events/grand-slam	3779	27	0	0	2	228	11	1
 en/events/grand-slam-2008	7349	30	0	0	2	505	11	1
 en/events/green-and-white-at-crecy	4158	30	0	0	3	166	9	1
-en/events/gresford	3760	26	0	0	4	189	11	1
+en/events/gresford	6291	28	0	0	4	334	11	1
 en/events/gruffudd-ap-cynan-rebuilds-gwynedd	7590	35	1	0	3	366	14	1
 en/events/gruffudd-ap-madog-and-powys-fadog	7227	37	4	0	3	343	12	1
 en/events/gruffudd-ap-rhys-comes-home	4385	31	0	0	3	200	12	1
@@ -6399,7 +6399,7 @@ en/people/t-e-lawrence	3220	21	0	0	1	133	15	1
 en/people/t-gwynn-jones	3227	21	0	0	1	111	16	1
 en/people/t-h-parry-williams	6694	32	0	0	1	237	30	1
 en/people/t-llew-jones	3288	22	0	0	1	116	16	1
-en/people/t-rowland-hughes	3386	24	0	0	1	159	18	1
+en/people/t-rowland-hughes	7789	27	0	0	1	386	18	1
 en/people/talhaearn	7211	32	3	0	3	254	50	1
 en/people/talhaiarn	5378	23	0	0	3	270	14	1
 en/people/taliesin	9047	72	1	0	5	136	187	1
@@ -6475,7 +6475,7 @@ en/people/vavasor-powell	4950	25	0	0	5	205	18	1
 en/people/vernon-watkins	5892	41	2	0	1	272	17	1
 en/people/w-h-davies	3563	20	1	0	1	189	16	1
 en/people/w-j-gruffydd	7855	38	0	0	4	372	15	1
-en/people/w-j-parry	3482	24	0	0	5	150	21	1
+en/people/w-j-parry	6912	27	0	0	5	420	21	1
 en/people/w-llewelyn-williams	6067	32	3	0	3	211	16	1
 en/people/waldo-williams	6069	32	1	0	1	261	27	1
 en/people/walford-davies	5331	22	0	0	3	263	16	1
@@ -7594,7 +7594,7 @@ en/towns/corwen	7366	39	0	0	4	265	17	1
 en/towns/cowbridge	3783	27	0	0	4	166	15	1
 en/towns/criccieth	6635	34	0	0	4	297	17	1
 en/towns/crickhowell	4870	31	0	0	4	153	14	1
-en/towns/crumlin	3727	24	1	0	4	161	13	1
+en/towns/crumlin	6665	25	1	0	4	364	13	1
 en/towns/crymych	4245	28	0	0	4	223	15	1
 en/towns/cwmbran	6068	27	0	0	4	242	14	1
 en/towns/cwmgwili	6759	33	0	0	4	336	23	1
