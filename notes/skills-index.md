@@ -688,3 +688,7 @@ Line numbers are fixed: the archive does not change except for entries added at 
 **New skills as of 19 December 2026, evening (word for word)**
 
 - New gallery id from a fetched photo, home flag slant, measure visited pages, measure what every page lacks, "Whenever I pass…", quarter-size nights, quick 10-minute check, pages for a given day, no page loses its information (keep_info), old-text guard, Firefox and the 3D land, GoatCounter long phone screenshot: lines 3698–3709
+
+**New skills as of 20 December 2026, evening (word for word)**
+
+- Woven page from pairs (Cybi/Tudno, Lives of the British Saints text), visited-page 404s, Facebook-ready check without a build: lines 3713–3715
