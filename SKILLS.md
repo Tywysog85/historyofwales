@@ -83,6 +83,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 Added 18–19 Dec (full text archive lines 3698–3709):
 - No page loses its information: `src/keep_info.py` checks pages against `src/page_keep.tsv` (commit it with every job; deliberate losses in `src/page_keep_ok.txt`; on a conflict take main's copy and rebuild). Old texts: `src/texts_guard.py` against `src/texts_guard_snapshot.json` (`tools/texts_guard.py accept <id> "<reason>"`).
 - Measuring: `/mnt/project-files/visited-pages/measure.py` (live pages, no build), `/mnt/project-files/every-page-complete/measure.py` (after a build); live word count with `read_time.words()` on a curl'd page; pages for a date `/mnt/project-files/on-this-day-list/day_pages.py MM-DD`.
+- Google snippet: if Google shows stitched page text instead of the meta description, add `data-nosnippet` to that text (home: `<main class="home">` in `src/body.html` and the hero `<p class="intro">` in `src/head.html`, 20 Dec 2026); Google then falls back to the description.
 - Gallery: a new `!! <id>` also needs `src/static/gallery/<id>.webp` and `-s.webp` (copy from `src/static/photos/`).
 - Home: PC flag is 2D (`drawStillFlag` in `src/app.js`); `LANDONLY` keeps the still land on Firefox/Safari and wide screens (`?land=3d` to test); no parallax (Ifan).
 - Voice: "Whenever I pass…" slips past `src/feelings_rule.py`; grep `I pass\|byddaf yn mynd heibio`. Quarter-size nights: 1 writer x 4 and 1 checker.
