@@ -9,6 +9,22 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-20", 'W. J. Parry: the Page Has Grown', 'W. J. Parry: Mae’r Dudalen wedi Tyfu',
+     "The page on W. J. Parry has grown into a full story: the Quarryman's Champion of Bethesda, the North Wales Quarrymen's Union and the Great Strike at Penrhyn.",
+     'Mae’r dudalen am W. J. Parry wedi tyfu’n stori lawn: pencampwr chwarelwyr Bethesda, Undeb Chwarelwyr Gogledd Cymru a Streic Fawr y Penrhyn.',
+     'person-w-j-parry.html'),
+    ("2026-12-20", 'Crumlin: the Page Has Grown', 'Crymlyn: Mae’r Dudalen wedi Tyfu',
+     "The page on Crumlin has grown into a full story: the great iron viaduct of 1857, the Kennards' works and the Navigation Colliery.",
+     'Mae’r dudalen am Grymlyn wedi tyfu’n stori lawn: traphont haearn fawr 1857, gwaith y Kennards a Glofa’r Navigation.',
+     'town-crumlin.html'),
+    ("2026-12-20", 'Gresford, 1934: the Page Has Grown', 'Gresffordd, 1934: Mae’r Dudalen wedi Tyfu',
+     'The page on the Gresford disaster has grown into a full story: the 266 miners lost in 1934, the families, the inquiry and the memorial of 1982.',
+     'Mae’r dudalen am drychineb Gresffordd wedi tyfu’n stori lawn: y 266 o lowyr a gollwyd yn 1934, y teuluoedd, yr ymchwiliad a chofeb 1982.',
+     'event-gresford.html'),
+    ("2026-12-20", 'T. Rowland Hughes: the Page Has Grown', 'T. Rowland Hughes: Mae’r Dudalen wedi Tyfu',
+     'The page on T. Rowland Hughes has grown into a full story: the boy from Llanberis, the novels of the quarrymen, Tydi a roddaist and the brave last years.',
+     'Mae’r dudalen am T. Rowland Hughes wedi tyfu’n stori lawn: y bachgen o Lanberis, nofelau’r chwarelwyr, Tydi a roddaist a’r blynyddoedd olaf dewr.',
+     'person-t-rowland-hughes.html'),
     ("2026-12-19", "Saint Cybi of Holyhead: the Page Has Grown", "Sant Cybi o Gaergybi: Mae’r Dudalen wedi Tyfu",
      "The page on Saint Cybi has grown into a full story: the Cornish prince who refused a crown, his four years on Aran, his holy well at Llangybi, and the Roman fort at Holyhead that King Maelgwn Gwynedd gave him.",
      "Mae’r dudalen am Sant Cybi wedi tyfu’n stori lawn: y tywysog o Gernyw a wrthododd goron, ei bedair blynedd ar Aran, ei ffynnon sanctaidd yn Llangybi, a’r gaer Rufeinig yng Nghaergybi a roddodd y Brenin Maelgwn Gwynedd iddo.",
