@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-20", 'Lloyd George Elected: the Page Has Grown', 'Ethol Lloyd George: Mae’r Dudalen wedi Tyfu',
+     'The page on Lloyd George’s first election has grown into a full story: the Tithe War, Udgorn Rhyddid, his choice as candidate on 20 December 1888, the eighteen votes of 1890 and how he held the Caernarfon Boroughs.',
+     'Mae’r dudalen am ethol Lloyd George gyntaf wedi tyfu’n stori lawn: Rhyfel y Degwm, Udgorn Rhyddid, ei ddewis yn ymgeisydd ar 20 Rhagfyr 1888, deunaw pleidlais 1890 a sut y daliodd Fwrdeistrefi Caernarfon.',
+     'event-lloyd-george-elected.html'),
     ("2026-12-20", 'W. J. Parry: the Page Has Grown', 'W. J. Parry: Mae’r Dudalen wedi Tyfu',
      "The page on W. J. Parry has grown into a full story: the Quarryman's Champion of Bethesda, the North Wales Quarrymen's Union and the Great Strike at Penrhyn.",
      'Mae’r dudalen am W. J. Parry wedi tyfu’n stori lawn: pencampwr chwarelwyr Bethesda, Undeb Chwarelwyr Gogledd Cymru a Streic Fawr y Penrhyn.',

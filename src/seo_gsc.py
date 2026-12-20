@@ -1743,3 +1743,11 @@ TC48S = {"place-old-beaupre-castle.html": "Hen Gastell y Bewpyr: maenor teulu Ba
          "place-llandaf.html": "Eglwys Gadeiriol Llandaf: 1,400 o flynyddoedd Dyfrig a Theilo"}
 assert all(len(v) <= 65 for v in list(T48S.values()) + list(TC48S.values()))
 T.update(T48S); TC.update(TC48S)
+
+# 20 Dec (Ifan's Facebook picks from the on-this-day list: Lloyd George chosen 20 Dec 1888; Builth fire 20 Dec 1691)
+T49S = {"event-lloyd-george-elected.html": "Lloyd George Elected: Won by 18 Votes in Caernarfon, 1890",
+        "town-builth-wells.html": "Builth Wells: Llywelyn’s Last Fight, the Castle and Great Fire"}
+TC49S = {"event-lloyd-george-elected.html": "Ethol Lloyd George: ennill o 18 pleidlais yng Nghaernarfon, 1890",
+         "town-builth-wells.html": "Llanfair-ym-Muallt: brwydr olaf Llywelyn, y castell a’r tân mawr"}
+assert all(len(v) <= 65 for v in list(T49S.values()) + list(TC49S.values())), [len(v) for v in list(T49S.values()) + list(TC49S.values())]
+T.update(T49S); TC.update(TC49S)

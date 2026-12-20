@@ -402,7 +402,7 @@ cy/digwyddiadau/caratacus-speaks-in-rome	7259	31	1	0	3	296	14	1
 cy/digwyddiadau/caratacuss-last-stand	3883	28	1	0	3	125	13	1
 cy/digwyddiadau/cardiff-becomes-a-city	5318	28	0	0	4	269	12	1
 cy/digwyddiadau/cardiff-city-win-the-cup	6068	37	0	0	3	332	12	1
-cy/digwyddiadau/cardiff-named-capital	5595	28	0	0	4	328	11	1
+cy/digwyddiadau/cardiff-named-capital	6021	34	0	0	4	334	11	1
 cy/digwyddiadau/cardiffs-first-dock	6439	30	0	0	4	375	14	1
 cy/digwyddiadau/castell-henllys	3881	32	0	0	4	161	13	1
 cy/digwyddiadau/caswallon-against-caesar	6123	31	0	0	6	244	11	1
@@ -490,7 +490,7 @@ cy/digwyddiadau/liverpool-says-sorry	6867	30	0	0	2	393	15	1
 cy/digwyddiadau/llanelwy	4930	25	1	0	3	228	9	1
 cy/digwyddiadau/llangrannog	5703	41	0	0	2	282	13	1
 cy/digwyddiadau/llanwddyn-drowned-for-liverpool	3659	28	0	0	6	223	13	1
-cy/digwyddiadau/lloyd-george-elected	3806	32	0	0	5	175	14	1
+cy/digwyddiadau/lloyd-george-elected	5547	44	0	0	5	254	14	1
 cy/digwyddiadau/llywelyn-ap-gruffudd-at-caerphilly	6823	40	1	0	4	379	12	1
 cy/digwyddiadau/llywelyn-ap-seisyll-wins-at-abergwili	4798	28	0	0	4	191	12	1
 cy/digwyddiadau/llywelyn-bren-rises	7282	42	1	0	5	391	13	1
@@ -3679,7 +3679,7 @@ cy/trefi/brymbo	5663	23	0	0	4	325	14	1
 cy/trefi/brynamman	7034	32	0	0	4	373	22	1
 cy/trefi/brynmawr	4573	32	0	0	4	175	15	1
 cy/trefi/buckley	6110	25	0	0	4	331	14	1
-cy/trefi/builth-wells	5685	32	0	0	4	276	15	1
+cy/trefi/builth-wells	5958	37	0	0	4	276	15	1
 cy/trefi/burry-port	4790	25	0	0	4	232	14	1
 cy/trefi/caergwrle	3826	29	0	0	4	211	15	1
 cy/trefi/caerleon	4480	39	0	0	4	210	21	1
@@ -4313,7 +4313,7 @@ en/events/caratacus-speaks-in-rome	7736	31	1	0	3	296	14	1
 en/events/caratacuss-last-stand	4034	28	1	0	3	125	13	1
 en/events/cardiff-becomes-a-city	5593	28	0	0	4	269	12	1
 en/events/cardiff-city-win-the-cup	5987	37	0	0	3	332	12	1
-en/events/cardiff-named-capital	5760	28	0	0	4	328	11	1
+en/events/cardiff-named-capital	6218	34	0	0	4	334	11	1
 en/events/cardiffs-first-dock	6728	30	0	0	4	375	14	1
 en/events/castell-henllys	3969	32	0	0	4	161	13	1
 en/events/caswallon-against-caesar	6436	31	0	0	6	244	11	1
@@ -4401,7 +4401,7 @@ en/events/liverpool-says-sorry	7034	30	0	0	2	393	15	1
 en/events/llanelwy	5202	25	1	0	3	228	9	1
 en/events/llangrannog	6042	41	0	0	2	282	13	1
 en/events/llanwddyn-drowned-for-liverpool	3817	28	0	0	6	223	13	1
-en/events/lloyd-george-elected	3968	32	0	0	5	175	14	1
+en/events/lloyd-george-elected	5833	44	0	0	5	254	14	1
 en/events/llywelyn-ap-gruffudd-at-caerphilly	7282	40	1	0	4	379	12	1
 en/events/llywelyn-ap-seisyll-wins-at-abergwili	5218	28	0	0	4	191	12	1
 en/events/llywelyn-bren-rises	7728	42	1	0	5	391	13	1
@@ -7568,7 +7568,7 @@ en/towns/brymbo	5923	23	0	0	4	325	14	1
 en/towns/brynamman	7383	32	0	0	4	373	22	1
 en/towns/brynmawr	4683	32	0	0	4	175	15	1
 en/towns/buckley	6373	25	0	0	4	331	14	1
-en/towns/builth-wells	6055	32	0	0	4	276	15	1
+en/towns/builth-wells	6348	37	0	0	4	276	15	1
 en/towns/burry-port	4895	25	0	0	4	232	14	1
 en/towns/caergwrle	3915	29	0	0	4	211	15	1
 en/towns/caerleon	4702	39	0	0	4	210	21	1
