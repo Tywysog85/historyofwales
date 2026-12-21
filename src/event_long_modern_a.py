@@ -852,7 +852,7 @@ LONG["Gresford"] = dict(
         'painting': fig('Gresford, All Saints Church, Painting of the Gresford Colliery Disaster (1934) when 266 men died - geograph.org.uk - 7781142.jpg', 'Michael Garlick', SA2, 'A painting of the Gresford disaster in All Saints Church, Gresford', 'Paentiad o drychineb Gresffordd yn Eglwys yr Holl Saint, Gresffordd', 7862, 4761),
     },
     en=[
-        "At about two in the morning of 22 September 1934 an explosion in the Dennis section of Gresford Colliery, near Wrexham, killed 261 men and boys, and three men of the rescue team died soon after. On 25 September George Brown was killed on the surface by debris from further explosions in the pit, and the memorial remembers 266 lives lost in the disaster.[[cite:g24-wxm-gresford,rv5-tna-gresford,g24-coflein-gresfordmemorial]]",
+        "At about two in the morning of 22 September 1934 an explosion in the Dennis section of Gresford Colliery, near Wrexham, killed 261 men and boys, and three men of the rescue team died soon after. On 25 September George Brown was killed on the surface by debris from further explosions in the pit, and on 14 October Frederick Strange died in hospital, so the memorial remembers 266 lives lost in the disaster.[[cite:g24-wxm-gresford,rv5-tna-gresford,g24-coflein-gresfordmemorial]]",
         "|| Date | 22 September 1934, about 2 am",
         "|| Pit | Gresford Colliery, near Wrexham",
         "|| Killed | 266",
@@ -864,7 +864,7 @@ LONG["Gresford"] = dict(
         "In 1982 a memorial made from a wheel of the old pithead winding gear was put up near the site.[[cite:g24-coflein-gresfordmemorial,g35-pcw-gresford]] The hymn tune Gresford, written by the former miner Robert Saint in memory of the disaster, is known as the Miners’ Hymn and has been played at mining events ever since.[[cite:g35-bbc-gresfordhymn]]",
     ],
     cy=[
-        "Tua dau o’r gloch fore 22 Medi 1934 lladdodd ffrwydrad yn adran Dennis Glofa Gresffordd, ger Wrecsam, 261 o ddynion a bechgyn, a bu farw tri dyn o’r tîm achub yn fuan wedyn. Ar 25 Medi lladdwyd George Brown ar yr wyneb gan falurion o ffrwydradau pellach yn y pwll, ac mae’r gofeb yn cofio 266 o fywydau a gollwyd yn y trychineb.[[cite:g24-wxm-gresford,rv5-tna-gresford,g24-coflein-gresfordmemorial]]",
+        "Tua dau o’r gloch fore 22 Medi 1934 lladdodd ffrwydrad yn adran Dennis Glofa Gresffordd, ger Wrecsam, 261 o ddynion a bechgyn, a bu farw tri dyn o’r tîm achub yn fuan wedyn. Ar 25 Medi lladdwyd George Brown ar yr wyneb gan falurion o ffrwydradau pellach yn y pwll, ac ar 14 Hydref bu farw Frederick Strange yn yr ysbyty, felly mae’r gofeb yn cofio 266 o fywydau a gollwyd yn y trychineb.[[cite:g24-wxm-gresford,rv5-tna-gresford,g24-coflein-gresfordmemorial]]",
         "|| Dyddiad | 22 Medi 1934, tua 2 y bore",
         "|| Pwll | Glofa Gresffordd, ger Wrecsam",
         "|| Lladdwyd | 266",
