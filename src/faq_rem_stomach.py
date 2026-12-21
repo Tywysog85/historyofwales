@@ -1,0 +1,30 @@
+"""Questions People Ask for the long read Stomach, Bowels and Worms: Cures of the Physicians of Myddfai (21 December 2026), from the page's own text."""
+
+FAQ = {
+    "story-remedies-stomach-and-bowels.html": [
+        ("How did the Physicians of Myddfai think the stomach worked?",
+         "The Red Book of Hergest pictures digestion as cooking by heat: strong food suits a hot stomach, ‘comparable to fire consuming loose flax’, and weak food a cold stomach, ‘comparable to fire consuming straw’. A healthy digestion showed in an active body, a clear understanding and a frequent desire for food.",
+         "Sut y credai Meddygon Myddfai fod y stumog yn gweithio?",
+         "Mae Llyfr Coch Hergest yn gweld treulio fel coginio drwy wres: bwyd cryf i gylla poeth, fel tân yn llosgi llin rhydd, a bwyd gwan i gylla oer, fel tân yn llosgi gwellt. Dangosid treulio iach mewn corff heini, deall eglur a chwant bwyd mynych: ‘Arwydon kylla iach ynt’."),
+        ("What did they use for appetite and thirst?",
+         "Above all centaury. Boiled in spring water, nine spoonfuls fasting for three days were given ‘to provoke an appetite’, and the Red Book says centaury in hot water ‘will quench thirst, and clear the breast and stomach’. The Welsh text calls it ‘bustl y ddaiar’, the gall of the earth.",
+         "Beth a ddefnyddient at chwant bwyd a syched?",
+         "Y canri yn anad dim. Wedi’i ferwi mewn dŵr ffynnon, rhoddid naw llwyaid ar stumog wag am dri diwrnod ‘i beri blys at fwyd’, ac yn ôl y Llyfr Coch mae’r canri mewn dŵr twym yn torri syched ac yn puro’r ddwyfron a’r cylla. ‘Bustl y ddaiar’ yw ei enw yn y testun Cymraeg."),
+        ("How was dysentery treated?",
+         "Its Welsh name is ‘clefyd y gwaed’, the disease of the blood. Ripe sloes were dried and powdered, and a spoonful taken in warm old ale, cider or mead for three mornings fasting; the patient lived on a gruel of fine wheaten meal and milk. For the pain, wheaten bread and old cheese were boiled in milk with plenty of pepper.",
+         "Sut y trinnid y dysentri?",
+         "‘Clefyd y gwaed’ yw ei enw Cymraeg. Sychid eirin duon bach aeddfed a’u malu’n bowdr, a chymryd llwyaid mewn hen gwrw, seidr neu fedd twym am dri bore ar stumog wag; bwydid y claf ar uwd o flawd gwenith main a llaeth. At y boen, berwid bara gwenith a hen gaws mewn llefrith gyda digon o bupur."),
+        ("What was Rhiwallon Feddyg’s own treatment?",
+         "One section of the later book is headed ‘The following is the treatment employed by Rhiwallon Feddyg for the relief of constipation’. Small beer, unsalted butter and wheat bran were boiled, strained and given as a clyster from a bladder through a pipe made, the Welsh says, from the quill of a goose’s wing.",
+         "Beth oedd triniaeth Rhiwallon Feddyg ei hun?",
+         "Mae un adran o’r llyfr diweddarach dan y pennawd ‘Llyma feddyginiaeth Rhiwallon Feddyg i beri gwared y bola a fo yndaw lle bo rhwym y bola’. Berwid cwrw main, menyn heb halen a bran gwenith, eu hidlo a’u rhoi o bledren drwy ‘bibell o fon asgell gwydd’."),
+        ("How did the Physicians cure worms?",
+         "With many cures, most taken in the morning fasting: a drink of elder, walnut and white thorn bark with bittersweet repeated nine times, plantain juice with the herb laid on the navel, roasted turnip powder for nine mornings, tansy boiled in milk, and for children fine wheaten flour in spring water, measured on three golden crowns.",
+         "Sut yr iachâi’r Meddygon lyngyr?",
+         "Â llawer o feddyginiaethau, y rhan fwyaf ar stumog wag yn y bore: diod o risgl yr ysgaw, y gneuen Ffrengig a’r ddraenen wen gyda’r elinog naw gwaith, sudd y llydan a’r llysieuyn ar y bogail, powdr erfin wedi’u crasu am naw bore, tanclys wedi’i ferwi mewn llefrith, ac i blant flawd gwenith main mewn dŵr ffynnon, wedi’i fesur ar dair coron aur."),
+        ("What stomach cures did later Welsh country people use?",
+         "Marie Trevelyan (1909) records syrup of elderberries with water of wormwood and boiled leeks for colic, nettles in broth to bring on the appetite, the first three sloe-blossoms of the year against heartburn, and a colic charm said nine times.",
+         "Pa feddyginiaethau stumog a ddefnyddiai pobl cefn gwlad Cymru yn ddiweddarach?",
+         "Mae Marie Trevelyan (1909) yn cofnodi surop aeron ysgaw gyda dŵr wermod a chennin wedi’u berwi at y cyllwst, danadl mewn cawl i godi chwant bwyd, tri blodyn cyntaf y ddraenen ddu rhag dŵr poeth, a swyn y cyllwst a ddywedid naw gwaith."),
+    ],
+}
