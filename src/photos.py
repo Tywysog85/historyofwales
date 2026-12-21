@@ -187,6 +187,8 @@ PLACE_PHOTOS.update({
  # day 12 (16 December 2026): the houses (src/place_long_tudor_d.py), pictures from _research/day12/pictures.json
  "plas-newydd-anglesey": ("Plas Newydd Anglesey House NW view.jpg", "Plas Newydd from the north-west, the house of the Marquesses of Anglesey on the Menai Strait", "Plas Newydd o’r gogledd-orllewin, cartref Ardalyddion Môn ar lan Afon Menai", "Waterborough, CC BY-SA 3.0"),
  "aberconwy-house": ("Aberconwy House - view from NE.jpg", "Aberconwy House on the corner of Castle Street and High Street, Conwy: stone below, jettied timber above", "Tŷ Aberconwy ar gornel Stryd y Castell a’r Stryd Fawr, Conwy: carreg oddi tano, pren bargodol uwchben", "Tom Parnell, CC BY-SA 4.0"),
+ "tudor-merchants-house-tenby": ("Tudor Merchant's House on Quay Hill - geograph.org.uk - 893347.jpg", "The Tudor Merchant’s House on Quay Hill, Tenby: a narrow gabled front of rubble stone with its corbelled chimney", "Y Tŷ Masnachwr Tuduraidd ar Quay Hill, Dinbych-y-pysgod: ffrynt talcen cul o rwbel cerrig â’i simnai ar gorbelau", "Robert Edwards, CC BY-SA 2.0"),
+ "llanerchaeron": ("Llanerchaeron House - geograph.org.uk - 646177.jpg", "Llanerchaeron, John Nash’s villa of 1794 in the Aeron valley near Aberaeron", "Llanerchaeron, fila John Nash o 1794 yn nyffryn Aeron ger Aberaeron", "Chris Denny, CC BY-SA 2.0"),
 })
 
 # Group B castles: each src/place_long_castle_bNN.py may carry PHOTOS = {place id: (file, caption en, caption cy, credit)}

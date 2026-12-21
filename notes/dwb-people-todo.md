@@ -32,10 +32,10 @@ Done entries (with live addresses) moved word for word to `notes/archive/dwb-peo
 ## Tier 2: important
 
 - [x] Owain ap Cadwgan (d. 1116): prince of Powys (/en/people/owain-ap-cadwgan, 16 Dec)
-- [ ] Hywel ap Goronwy (d. 1106): lord in Deheubarth
-- [ ] Morgan ab Owain (d. 1158): lord of Gwynllŵg and Caerleon
-- [ ] Iorwerth Drwyndwn (d. c. 1174): father of Llywelyn Fawr
-- [ ] Rhodri ab Owain Gwynedd (d. 1195): king in Gwynedd
+- [~] Hywel ap Goronwy (d. 1106): lord in Deheubarth (no Dictionary article, none covers him; checked 21 Dec)
+- [x] Morgan ab Owain (d. 1158): lord of Gwynllŵg and Caerleon (/en/people/morgan-ab-owain, 21 Dec)
+- [x] Iorwerth Drwyndwn (d. c. 1174): father of Llywelyn Fawr (/en/people/iorwerth-drwyndwn, 21 Dec)
+- [x] Rhodri ab Owain Gwynedd (d. 1195): king in Gwynedd (/en/people/rhodri-ab-owain-gwynedd, 21 Dec)
 - [ ] Dafydd ab Owain Gwynedd (d. 1203): king in Gwynedd
 - [ ] Owain Brogyntyn (fl. 1160–1215): lord in Powys
 - [ ] Gruffudd ap Madog (d. 1269): lord of Powys Fadog

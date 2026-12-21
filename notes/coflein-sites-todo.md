@@ -120,8 +120,8 @@ Done entries (with live addresses) moved word for word to `notes/archive/coflein
 - [ ] Peniel, Tremadog (Gwynedd): chapel
 - [x] Plas Newydd, Anglesey (Anglesey): house (/en/places/plas-newydd-anglesey, 16 Dec)
 - [x] Aberconwy House (Conwy): merchant's house (/en/places/aberconwy-house, 16 Dec)
-- [ ] Tudor Merchant's House, Tenby (Pembrokeshire): merchant's house
-- [ ] Llanerchaeron (Ceredigion): estate
+- [x] Tudor Merchant's House, Tenby (Pembrokeshire): merchant's house (/en/places/tudor-merchants-house-tenby, 21 Dec)
+- [x] Llanerchaeron (Ceredigion): estate (/en/places/llanerchaeron, 21 Dec)
 - [ ] Hafod Estate (Ceredigion): estate of Thomas Johnes
 - [ ] Nanteos (Ceredigion): mansion
 - [ ] Aberglasney (Carmarthenshire): house and gardens
