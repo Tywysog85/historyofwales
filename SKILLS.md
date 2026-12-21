@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Poems written in English (21 Dec 2026):** in `src/poets_poems/pp_*.py` a poem dict with `olang="en"`, `english=[]`, `labels=[["English","Saesneg"],["",""]]` and its own `key` prints the poet’s English in one column; the fact box then counts "lines in English" (src/welshtexts_pp.py).
 Added 18–19 Dec (full text archive lines 3698–3709):
 - No page loses its information: `src/keep_info.py` checks pages against `src/page_keep.tsv` (commit it with every job; deliberate losses in `src/page_keep_ok.txt`; on a conflict take main's copy and rebuild). Old texts: `src/texts_guard.py` against `src/texts_guard_snapshot.json` (`tools/texts_guard.py accept <id> "<reason>"`).
 - Measuring: `/mnt/project-files/visited-pages/measure.py` (live pages, no build), `/mnt/project-files/every-page-complete/measure.py` (after a build); live word count with `read_time.words()` on a curl'd page; pages for a date `/mnt/project-files/on-this-day-list/day_pages.py MM-DD`.
