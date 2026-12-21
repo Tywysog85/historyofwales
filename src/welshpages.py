@@ -265,7 +265,7 @@ def _ld_lang(doc, lang, url, title=None, desc=None):
                 continue
             own = n.get("url") == url or n.get("mainEntityOfPage") == url or str(n.get("@id", "")).split("#")[0] == url
             kinds = n.get("@type") if isinstance(n.get("@type"), list) else [n.get("@type")]
-            if not own:
+            if not own or "WebSite" in kinds:   # the site-wide WebSite stays ["en-GB", "cy"], on the home page too (audit 21 Dec 2026)
                 continue
             if not any(k in _PAGE_KINDS for k in kinds):   # a Person, a Place...: only say which language the page is in
                 if "inLanguage" in n:

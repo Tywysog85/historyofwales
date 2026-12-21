@@ -46,8 +46,8 @@ CITES["mu5-own-about"] = src("Bronwen Lewis", "Bronwen Lewis", "About", "Bronwen
     "thad, ei hewythr a’i thad-cu yn canu yn yr un côr; aeth ar daith deirgwaith gyda Max Boyce, 31 o nosweithiau llawn.",
     url="http://www.bronwen-lewis.co.uk/about/")
 CITES["mu5-edge"] = src("The Edge, 2015", "The Edge, 2015", "Introducing: Bronwen Lewis (2015)",
-    "The Edge, University of Southampton students’ magazine (interview)",
-    "The Edge, cylchgrawn myfyrwyr Prifysgol Southampton (cyfweliad)",
+    "Kirsty Bradley, The Edge, University of Southampton students’ magazine, 20 February 2015 (interview)",
+    "Kirsty Bradley, The Edge, cylchgrawn myfyrwyr Prifysgol Southampton, 20 Chwefror 2015 (cyfweliad)",
     "Interview: on The Voice in 2013 she sang Fields of Gold, after Eva Cassidy’s version, with Welsh words, and no judge "
     "turned; she had first translated it at fifteen for a Welsh event; she was studying illustration at St Martins in "
     "London when she applied; ‘You have to take everything that happens to you as a step in a new direction’; Hugh Padgham "
@@ -62,7 +62,7 @@ CITES["mu5-edge"] = src("The Edge, 2015", "The Edge, 2015", "Introducing: Bronwe
     "chwaer yn ddeunaw; bydd hi bob amser yn ysgrifennu yn Gymraeg hefyd er mwyn cadw’r iaith yn ffres ac yn fyw, ac mae’n "
     "falch iawn o’i threftadaeth ac o’r lle y daw ohono; mae ei thad-cu, ei hewythr a’i thad yn canu yn yr un côr; roedd "
     "cerdded i mewn i noson gyntaf Pride a chael ei chyfarch gan y cyfarwyddwr a Bill Nighy yn brofiad arallfydol.",
-    url="https://theedgesusu.co.uk/?p=61562")
+    url=None)   # was theedgesusu.co.uk/?p=61562: gone (404; a gambling page through one check), no verified copy yet (audit 21 Dec 2026)
 CITES["mu5-yh-warchus"] = src("Young Hollywood, 2014", "Young Hollywood, 2014",
     "Director Matthew Warchus plucked movie singer from TV talent show (2014)", "Young Hollywood", "Young Hollywood",
     "Matthew Warchus cast Bronwen Lewis in a key singing scene of Pride, the story of a gay group that raised money for "

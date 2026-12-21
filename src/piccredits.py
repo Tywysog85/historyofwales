@@ -196,7 +196,7 @@ def add(doc, cy=False):
 
 
 def all_files():
-    return sorted(set(LOCAL.values()), key=lambda f: _title(f, False).lower())
+    return sorted(set(LOCAL.values()), key=lambda f: (_title(f, False).casefold(), f.casefold(), f))   # file name breaks ties: same order on every machine (audit 21 Dec 2026)
 
 
 def pages(g):

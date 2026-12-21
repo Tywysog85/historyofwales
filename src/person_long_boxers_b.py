@@ -29,7 +29,7 @@ _c("bx-fw-boxrec", "BoxRec", "Freddie Welsh: professional record", "BoxRec",
 _c("bx-fw-plaque", "Open Plaques", "Freddie Welsh (1886–1927) historical plaques and markers", "Open Plaques",
    "A plaque on High Street, Pontypridd, marks where Freddie Welsh trained during his reign as lightweight champion of the world, 1914–17.",
    "Mae plac ar y Stryd Fawr, Pontypridd, yn nodi lle bu Freddie Welsh yn ymarfer yn ystod ei deyrnasiad fel pencampwr pwysau ysgafn y byd, 1914–17.",
-   "http://openplaques.org/people/4954")
+   "https://openplaques.org/people/4954")
 
 
 # ================================================================ Freddie Welsh

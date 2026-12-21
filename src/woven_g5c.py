@@ -127,7 +127,7 @@ CITES = dict([
         "transepts were added in 1160–70; the eastern arch of the crossing is low and plain, the western arch richly carved.",
         "Corff yr eglwys yw’r rhan gynharaf, o tua 1140, yn gynnar yn nheyrnasiad Owain Gwynedd; ychwanegwyd y tŵr canol a’r "
         "croesfreichiau yn 1160–70; mae bwa dwyreiniol y groesfa’n isel a phlaen, a’r bwa gorllewinol wedi’i gerfio’n gyfoethog."),
-       "https://heritage.churchinwales.org.uk/church-heritage-record-st-seiriol-penmon-2520"),
+       None),   # the old Church Heritage Record system is gone (404, no copy found); kept as a reference without a link (audit 21 Dec 2026)
     # Jesus College
     _c("g5c7-vch-jesus",
        ("Victoria County History, Oxford", "Victoria County History, Rhydychen"),

@@ -39,13 +39,14 @@ jobs:
       # The weekly quiz leaderboard (worker/, a Cloudflare Worker on the free plan). It goes up only once the
       # CLOUDFLARE_API_TOKEN secret is set (SKILLS.md, "The weekly quiz and its leaderboard"). Without it, or if this
       # step fails, the site is still built and the quiz keeps each visitor's score on their own device.
+      # Only from main, like the site itself (audit 21 Dec 2026): a run started on another branch never puts up the Worker.
       - uses: actions/setup-node@v4
-        if: env.CF_TOKEN != ''
+        if: env.CF_TOKEN != '' && github.ref == 'refs/heads/main'
         with:
           node-version: "22"
       - name: Put up the quiz leaderboard
         id: lb
-        if: env.CF_TOKEN != ''
+        if: env.CF_TOKEN != '' && github.ref == 'refs/heads/main'
         continue-on-error: true
         run: |
           set +e   # carry on to the end, so the summary below always says what happened
@@ -126,9 +127,10 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ steps.lb.outputs.acc }}
       # Tell Bing and other IndexNow search engines which pages changed today (see tools/indexnow.py). It reads the
-      # live site, so it also works on the daily run, when Ifan's PC has done the publishing.
+      # live site. Only after this run really put the site up (audit 21 Dec 2026: a skipped Cloudflare step is not a
+      # failure, so the old test sent IndexNow from other branches too). The separate manual IndexNow workflow stays.
       - name: Tell search engines about changed pages
-        if: steps.cloudflare.outcome != 'failure'
+        if: steps.cloudflare.outcome == 'success'
         continue-on-error: true
         run: python3 tools/indexnow.py https://historyofwales.cymru/
       # Last in the build, so it is at the end of the log: what happened to the quiz leaderboard

@@ -54,7 +54,7 @@ _LLANG = "https://www.llangammarchhistory.co.uk/drovers.html"
 _TFW = "https://tfw.wales/help-and-contact/rail/faq/on-board/how-do-i-get-on-or-off-the-train-at-a-request-stop"
 _NATION = "https://nation.cymru/news/britains-busiest-and-quietest-railway-stations-revealed-with-one-welsh-station-among-the-quietest/"
 _GRACE = "https://www.gracesguide.co.uk/Caernarvonshire_Railway"
-_CODES = "http://www.railwaycodes.org.uk/stations/bilingualcy.shtm"
+_CODES = "https://www.railwaycodes.org.uk/stations/bilingualcy.shtm"
 
 
 def _src(key, short_en, short_cy, t, by_en, by_cy, en, cy, url=None, lang="en"):

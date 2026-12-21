@@ -127,6 +127,26 @@ import defenders as _DFR  # noqa: E402  the more defenders of the old records (s
 CY_NAMES.update({"story-" + _k: _w["cy_slug"] for _k, _w in _DFR.WIRE.items()})
 import kings_before_rome as _KBRR  # noqa: E402  the kings of the Britons before Rome (src/kings_before_rome.py WIRE)
 CY_NAMES.update({"story-" + _k: _w["cy_slug"] for _k, _w in _KBRR.WIRE.items()})
+# Where each 3D court's old /en/courts/<id> and /cy/llysoedd/<id> address ends up (audit, 21 Dec 2026). Dolwyddelan and
+# Aberffraw tours came off on 17 Dec 2026 (Ifan is making his own 3D of them), so they go to the place pages; the others
+# are Ifan's own models at /en/3d/<id>. If a court moves again, change it here and in src/static/_redirects.
+COURT_FINAL = {
+    "sycharth": ("/en/3d/sycharth", "/cy/3d/sycharth"), "aber": ("/en/3d/aber", "/cy/3d/aber"),
+    "dinefwr": ("/en/3d/dinefwr", "/cy/3d/dinefwr"), "glyndyfrdwy": ("/en/3d/glyndyfrdwy", "/cy/3d/glyndyfrdwy"),
+    "dolwyddelan": ("/en/places/dolwyddelan", "/cy/lleoedd/dolwyddelan"), "aberffraw": ("/en/places/aberffraw", "/cy/lleoedd/aberffraw"),
+}
+# Retired addresses the build proves still land on a real page in one hop, in the right language (audit, 21 Dec 2026:
+# six of these answered 404). Each is checked with and without .html (check_redirects()).
+RETIRED = {
+    "/llys-rhosyr": "/en/places/llysrhosyr", "/en/llys-rhosyr": "/en/places/llysrhosyr", "/cy/llys-rhosyr": "/cy/lleoedd/llysrhosyr",
+    "/en/3d/aberffraw": "/en/places/aberffraw", "/cy/3d/aberffraw": "/cy/lleoedd/aberffraw",
+    "/en/3d/dolwyddelan": "/en/places/dolwyddelan", "/cy/3d/dolwyddelan": "/cy/lleoedd/dolwyddelan",
+    "/en/3d/dinefwr-tour": "/en/3d/dinefwr", "/cy/3d/dinefwr-tour": "/cy/3d/dinefwr",
+    "/en/3d/sycharth-tour": "/en/3d/sycharth", "/cy/3d/sycharth-tour": "/cy/3d/sycharth",
+    "/en/3d/glyndyfrdwy-tour": "/en/3d/glyndyfrdwy", "/cy/3d/glyndyfrdwy-tour": "/cy/3d/glyndyfrdwy",
+}
+RETIRED.update({f"/en/courts/{c}": en for c, (en, cy) in COURT_FINAL.items()})
+RETIRED.update({f"/cy/llysoedd/{c}": cy for c, (en, cy) in COURT_FINAL.items()})
 INDEX = {v[2]: k for k, v in SECTIONS.items() if v[2]}   # "people" -> "person"
 STAY = {"404.html", "cy/404.html"}   # served by GitHub for any missing address, so it stays at the top
 
@@ -207,14 +227,14 @@ def shim():
     table = {k: [v[0], v[1]] for k, v in SECTIONS.items()}
     index = {k: v for k, v in INDEX.items()}
     return ('<script>(function(){var d=document,P=location.pathname,S=location.search,H=history,rs=H.replaceState,ps=H.pushState,'
-            'L=d.documentElement.lang==="cy"?"cy":"en",T=' + json.dumps(table, separators=(",", ":")) + ',I=' + json.dumps(index, separators=(",", ":")) + ',W=' + json.dumps(CY_NAMES, separators=(",", ":")) + ';'
+            'L=d.documentElement.lang==="cy"?"cy":"en",T=' + json.dumps(table, separators=(",", ":")) + ',I=' + json.dumps(index, separators=(",", ":")) + ',W=' + json.dumps(CY_NAMES, separators=(",", ":")) + ',Y=' + json.dumps(CY_TOP, separators=(",", ":")) + ';'   # Y: /cy/siop (audit 21 Dec 2026)
             'function fx(u){return typeof u==="string"&&u.charAt(0)==="#"?P+S+u:u}'
             'H.replaceState=function(s,t,u){return rs.call(H,s,t,fx(u))};H.pushState=function(s,t,u){return ps.call(H,s,t,fx(u))};'
             # R("person-x.html#y") -> "/en/people/x#y"; anything that is not an old page name comes back unchanged
             'function R(h,l){var m=/^(?:\\.\\/|\\/)?(cy\\/)?([a-z0-9-]+\\.html)?([?#].*)?$/.exec(h||"");if(!m||(!m[1]&&!m[2]&&!/^\\.\\//.test(h)))return h;'
             'var g=m[1]?"cy":(l||L),b=(m[2]||"index.html").slice(0,-5),r=m[3]||"",k=g==="cy"?1:0,p;'
             'if(b==="index")p=g==="cy"?"/cy/":"/";else if(I[b])p="/"+g+"/"+T[I[b]][k]+"/";'
-            'else{var i=b.indexOf("-"),x=i>0?b.slice(0,i):"";p=T[x]?"/"+g+"/"+T[x][k]+"/"+(k&&W[b]?W[b]:b.slice(i+1)):"/"+g+"/"+b}return p+r}'
+            'else{var i=b.indexOf("-"),x=i>0?b.slice(0,i):"";p=T[x]?"/"+g+"/"+T[x][k]+"/"+(k&&W[b]?W[b]:b.slice(i+1)):"/"+g+"/"+(k&&Y[b]?Y[b]:b)}return p+r}'
             'window.hcRoute=R;'
             'function fa(a){if(a.hasAttribute("hreflang"))return;var h=a.getAttribute("href");if(h==null||h==="#")return;var n=h.charAt(0)==="#"?P+S+h:R(h);if(n!==h)a.setAttribute("href",n)}'
             'function sc(n){if(n.nodeType!==1)return;if(n.tagName==="A"&&n.hasAttribute("href"))fa(n);if(n.querySelectorAll)[].forEach.call(n.querySelectorAll("a[href]"),fa)}'
@@ -457,6 +477,12 @@ def redirects(names):
     # They work on historyofwales.cymru only, not on pages.dev or a local wrangler test.
     # The princes' courts in 3D moved from /en/courts/ and /cy/llysoedd/ to /en/3d/ and /cy/3d/ (Ifan, 24 Nov 2026)
     if "courts.html" in names:
+        # Each court's old address, with and without .html, goes straight to where it is now (audit, 21 Dec 2026): the
+        # * rule below sent /en/courts/aberffraw.html to /en/3d/aberffraw.html, a 404 once that tour came off.
+        # Exact rules sit ahead of the * rules in the final file (order_redirects()), so they win; no new * rule.
+        for cid, (en, cy) in COURT_FINAL.items():
+            for ext in ("", ".html"):
+                rules += [f"/en/courts/{cid}{ext} {en} 301", f"/cy/llysoedd/{cid}{ext} {cy} 301"]
         rules += ["/en/courts /en/3d/ 301", "/en/courts/ /en/3d/ 301", "/en/courts/* /en/3d/:splat 301",
                   "/cy/llysoedd /cy/3d/ 301", "/cy/llysoedd/ /cy/3d/ 301", "/cy/llysoedd/* /cy/3d/:splat 301"]
     # Library books taken off the site because they call the Welsh Celts (Ifan, 18 November 2026): their pages go to the
@@ -624,4 +650,47 @@ def check_redirects(rules, names, served):
             want, got = url_for(name), go("/" + name)
             if got != want:
                 probs.append(f"/{name} would go to {got}, not {want}")
+    # Retired addresses (RETIRED), with and without .html: one hop to a real page, English to English, Welsh to Welsh
+    for old, want in RETIRED.items():
+        for path in (old, old + ".html"):
+            got = go(path)
+            if path in real:
+                continue   # a real page again: Cloudflare serves it, and the check above stops any rule catching it
+            if got != want:
+                probs.append(f"retired address {path} would go to {got}, not {want}")
+            elif want not in real:
+                probs.append(f"retired address {path} goes to {want}, which is not a page on the site")
+            elif go(want) is not None:
+                probs.append(f"retired address {path} goes to {want}, which forwards again to {go(want)} (two hops)")
+            elif (path.startswith("/cy/")) != want.startswith("/cy/"):
+                probs.append(f"retired address {path} goes to {want}, a page in the other language")
+    return probs
+
+
+def check_shim(names):
+    """Problems (empty when all is well) where the page script's router (shim(), window.hcRoute) and url_for() disagree,
+    for every English and Welsh page name, with a query and a #part on the end too (audit, 21 Dec 2026: the script
+    missed CY_TOP, so Welsh search results went to /cy/shop, not /cy/siop). Needs node; without it, says so and passes."""
+    import shutil
+    import subprocess
+    node = shutil.which("node")
+    if not node:
+        return []
+    m = re.search(r"T=(\{.*?\}),I=(\{.*?\}),W=(\{.*?\}),Y=(\{.*?\});", shim())
+    fn = re.search(r"(function R\(h,l\)\{.*?return p\+r\})", shim())
+    if not (m and fn):
+        return ["could not find the router in shim()"]
+    pages = sorted(n for n in names if n.endswith(".html") and n not in STAY)
+    js = (f"const T={m.group(1)},I={m.group(2)},W={m.group(3)},Y={m.group(4)},L='en';{fn.group(1)};"
+          "const ns=JSON.parse(require('fs').readFileSync(0,'utf8'));"
+          "process.stdout.write(JSON.stringify(ns.map(n=>[R(n),R(n+'?q=1#part'),R('/'+n)])));")
+    r = subprocess.run([node, "-e", js], input=json.dumps(pages), capture_output=True, text=True)
+    if r.returncode:
+        return ["the router script would not run: " + r.stderr[-300:]]
+    probs = []
+    for n, (a, b, c) in zip(pages, json.loads(r.stdout)):
+        want = url_for(n)
+        for got, w in ((a, want), (b, want + "?q=1#part"), (c, want)):
+            if got != w:
+                probs.append(f"{n}: page script goes to {got}, the site's address is {w}")
     return probs

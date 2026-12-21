@@ -133,7 +133,7 @@ CITES = {
         by=("Powys Digital History Project, Powys County Council", "Prosiect Hanes Digidol Powys, Cyngor Sir Powys"),
         note=("A noted humanist and disciple of Erasmus, he was responsible for the first book to be printed in Welsh, Yn y Lhyvyr hwnn, of 1546/7, in the nature of an instruction manual for the ordinary priesthood of Wales; he lived at Brecon Priory, enjoying its library, before taking up residence at St Guthlac’s Priory in Hereford.",
               "Dyneiddiwr nodedig a disgybl i Erasmus, ef oedd yn gyfrifol am y llyfr cyntaf a argraffwyd yn Gymraeg, Yn y Lhyvyr hwnn, 1546/7, math o lawlyfr i offeiriadaeth gyffredin Cymru; bu’n byw ym Mhriordy Aberhonddu, yn mwynhau ei lyfrgell, cyn symud i Briordy San Gutlac yn Henffordd."),
-        url="http://history.powys.org.uk/history/common/price.html",
+        url="https://history.powys.org.uk/history/common/price.html",
         lang="en",
     ),
     "t10e5-ia-yny": dict(

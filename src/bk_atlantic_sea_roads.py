@@ -135,7 +135,7 @@ CITES = dict([
          "Cairn de Barnenez", "Ministère de la Culture, Centre des monuments nationaux", "Gweinyddiaeth Diwylliant Ffrainc, Centre des monuments nationaux",
          "The great cairn of Barnenez in Finistère, built in the New Stone Age, among the oldest monuments of Europe, with eleven passage graves under one long cairn, each with its own passage.",
          "Carnedd fawr Barnenez yn Finistère, a godwyd yn Oes Newydd y Cerrig, ymhlith henebion hynaf Ewrop, ag un ar ddeg o feddau cyntedd dan un garnedd hir, pob un â’i gyntedd ei hun.",
-         "https://www.culture.gouv.fr/en/Documentation-space/Repertoire-des-ressources-documentaires/Monuments-nationaux/Cairn-de-Barnenez"),
+         "https://www.barnenez.fr/en/discover/history-of-the-barnenez-cairn"),   # the monument's own Centre des monuments nationaux site; the culture.gouv.fr page went (404, audit 21 Dec 2026)
     _src("gavrinis", "Ministère de la Culture: the megaliths of Morbihan", "Gweinyddiaeth Diwylliant Ffrainc: meini mawr Morbihan",
          "Gavrinis: an exceptional monument", "Ministère de la Culture, Mégalithes du Morbihan", "Gweinyddiaeth Diwylliant Ffrainc, Mégalithes du Morbihan",
          "The passage grave on the island of Gavrinis in the Gulf of Morbihan, its passage and chamber lined with slabs carved over almost every face with curving lines, among the richest megalithic art in Europe.",
@@ -198,7 +198,7 @@ CITES = dict([
          "The Life of St Samson of Dol", "Thomas Taylor (trans.), SPCK, 1925", "Thomas Taylor (cyf.), SPCK, 1925",
          "The Life written in Brittany: Samson, pupil of Illtud, ordained by Dyfrig, crossed the sea to Ireland, then to Cornwall, and on to Brittany, where he founded Dol.",
          "Y Fuchedd a ysgrifennwyd yn Llydaw: Samson, disgybl Illtud, a ordeiniwyd gan Ddyfrig, a groesodd y môr i Iwerddon, yna i Gernyw, ac ymlaen i Lydaw, lle sefydlodd Dol.",
-         "https://archive.org/details/lifeofstsamsonof00balduoft"),
+         "https://archive.org/details/lifeofstsamsonof00sams"),
 ])
 
 P_EN = [

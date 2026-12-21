@@ -210,7 +210,7 @@ CITES = {
         "Natural Resources Wales, bilingual walks leaflet", "Cyfoeth Naturiol Cymru, taflen deithiau ddwyieithog",
         "Radnor Forest once a royal hunting ground, to the Norman kings an unenclosed piece of land legally set aside for them to hunt deer; today hill farming and great moorlands, steep narrow valleys and hills, rising to Black Mixen at 2,150 feet (650 metres), the highest point in Radnorshire; the views from the open areas and the saying about the Urals.",
         "Coedwig Maesyfed yn dir hela brenhinol ar un adeg, i frenhinoedd y Normaniaid yn dir heb ei gau wedi’i neilltuo trwy gyfraith iddynt hela ceirw; heddiw ffermio mynydd a gweundiroedd mawr, dyffrynnoedd cul a serth a bryniau, yn codi i Black Mixen, 2,150 troedfedd (650 metr), man uchaf Sir Faesyfed; y golygfeydd o’r mannau agored a’r dywediad am yr Ural.",
-        "https://cdn.naturalresources.wales/media/686400/radnor-forest-nash-wood.pdf"),
+        "https://cdn.naturalresources.wales/686400/radnor-forest-nash-wood.pdf"),
     "rfc-nrw-fishpools": _src("Natural Resources Wales: Fishpools", "Cyfoeth Naturiol Cymru: Fishpools", "Radnor Forest: Fishpools trail, the last haven of the wolf",
         "Natural Resources Wales, bilingual walks leaflet", "Cyfoeth Naturiol Cymru, taflen deithiau ddwyieithog",
         "Nearby Bleddfa (‘the wolf’s place’); a tradition that the marauding wolves of the ancient hunting forest of Radnor were finally cleared by being driven into the valley there and shot, the last wolves in Wales; an old Birmingham Water Board observation tower used to map the 73-mile pipeline from the Elan Valley to Frankley Reservoir, west of Birmingham, which moves the water by gravity alone; the Water-break-its-neck waterfall (Dŵr Torri Gwddf).",
@@ -275,7 +275,7 @@ CITES = {
         "The Church in Wales, Church Heritage Record", "Yr Eglwys yng Nghymru, Cofnod Treftadaeth Eglwysi",
         "In a remote valley on the eastern edge of Radnor Forest beside the Cascob Brook; the hamlet on the old pre-turnpike London to Aberystwyth road between Presteigne and Rhayader; ruinous by 1877, the Revd George E. Machugh engaging Lewis Powell of Hereford, reopened 25 April 1897, tower restored 1899; 14th-century font; two bells from Worcester dated 1633; a memorial tablet to William Jenkins Rees, rector 1806–1855; Grade II* listed.",
         "Mewn cwm anghysbell ar ymyl ddwyreiniol Fforest Clud ger Nant Casgob; y pentrefan ar yr hen ffordd o Lundain i Aberystwyth cyn y tyrpeg, rhwng Llanandras a Rhaeadr; yn adfail erbyn 1877, y Parch. George E. Machugh yn cyflogi Lewis Powell o Henffordd, ailagorwyd 25 Ebrill 1897, adferwyd y tŵr 1899; bedyddfaen o’r 14eg ganrif; dwy gloch o Gaerwrangon, 1633; cofeb i William Jenkins Rees, rheithor 1806–1855; rhestredig Gradd II*.",
-        "https://heritage.churchinwales.org.uk/CHR/ChurchDetails.aspx?id=4408"),
+        None),   # the old Church Heritage Record system is gone (404, no copy found); kept as a reference without a link (audit 21 Dec 2026)
     "rfc-mercia": _src("Mysteries of Mercia: Cascob", "Mysteries of Mercia: Casgob", "A Church That Was Sacred Before It Was Built",
         "Mysteries of Mercia (blog)", "Mysteries of Mercia (blog)",
         "St Michael’s, Cascob: a charm found during renovations around 1890, rolled up in one of the graves, with occult symbols and the word ABRACADABRA written as a shrinking ladder, prepared for Elizabeth Lloyd for protection against witchcraft, evil spirits and ‘all manner of evil’.",

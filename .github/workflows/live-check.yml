@@ -22,10 +22,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: main
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - run: pip install pillow
@@ -36,16 +36,21 @@ jobs:
           GOATCOUNTER: historyofwales
           SITE_URL: https://historyofwales.cymru/
           EMAIL_FORM: ${{ vars.EMAIL_FORM }}
+          # The quiz Worker's public address, as the PC publish uses (tools/pc_publish.ps1), so the forum and quiz pages
+          # come out as they do live. Not a secret: it is written in every live forum page (audit 21 Dec 2026).
+          LEADERBOARD_URL: https://historyofwales-quiz.historyofwales.workers.dev
       - name: Compare every page with the live site
         id: compare
         shell: bash  # with pipefail, so a missing page still fails this step through tee
         run: python3 tools/live_check.py _site https://historyofwales.cymru 2>&1 | tee live-check.log
       # The only way a problem reaches Ifan: in chat, through the pc-alerts branch (never an email or issue).
-      - name: Leave an alert for the chat if a page is missing
+      # Every kind of defect, not only "missing" (audit 21 Dec 2026): tools/live_check.py writes them to live-alerts.txt.
+      - name: Leave an alert for the chat if a page is missing or broken
         if: failure() && steps.compare.outcome == 'failure'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          { echo "$(TZ=Europe/London date '+%Y-%m-%d %H:%M') GitHub live check: pages missing from historyofwales.cymru"
-            grep "missing" live-check.log | head -60 || true; } > alert.txt
+          { echo "$(TZ=Europe/London date '+%Y-%m-%d %H:%M') GitHub live check: pages missing or broken on historyofwales.cymru"
+            if [ -s live-alerts.txt ]; then head -60 live-alerts.txt
+            else echo "The check itself stopped before it finished:"; tail -20 live-check.log; fi; } > alert.txt
           tools/push_to_branch.sh pc-alerts alert.txt alerts/live-check.txt "Live check alert"

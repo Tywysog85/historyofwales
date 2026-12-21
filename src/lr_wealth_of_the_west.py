@@ -200,7 +200,7 @@ CITES = dict([
          "The Life of St Samson of Dol, chapter 7", "translated by Thomas Taylor (SPCK, 1925)", "cyfieithiad Thomas Taylor (SPCK, 1925)",
          "The seventh-century Life says Illtud was the most learned of all the Britons in the Old and New Testaments and in every branch of learning, geometry, rhetoric, grammar and arithmetic, and that Samson was brought to his school as a boy.",
          "Dywed y Fuchedd o’r seithfed ganrif mai Illtud oedd y dysgedicaf o’r holl Frythoniaid yn yr Hen Destament a’r Newydd ac ym mhob cangen o ddysg, geometreg, rhethreg, gramadeg a rhifyddeg, ac y daethpwyd â Samson i’w ysgol yn fachgen.",
-         "https://archive.org/details/lifeofstsamsonof00balduoft"),
+         "https://archive.org/details/lifeofstsamsonof00sams"),
 ])
 
 TITLE = "The Wealth of the West: Gold, Copper and Learning in Ancient Wales"

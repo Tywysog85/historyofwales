@@ -230,6 +230,7 @@ TC = {   # Welsh search titles (the name people type first)
 }
 
 DC = {   # Welsh search descriptions
+    "book-peniarth.html": "Casglodd Robert Vaughan o’r Hengwrt lawysgrifau Peniarth yn yr ail ganrif ar bymtheg. Mae’r casgliad yn cynnwys Llyfr Du Caerfyrddin a Llyfr Taliesin.",   # the old one stopped halfway (audit 21 Dec 2026)
     "story-the-cymry.html": "Pwy yw’r Cymry? Pobl Cymru: eu henw o combrogi, cyd-wladwyr, eu hiaith, eu cyfraith, eu baner a’u hanthem, a Chymru heddiw.",
     "story-laws-in-wales-acts.html": "Sut yr ysgubodd Deddfau 1535 a 1542 Gyfraith Hywel ymaith a gwneud y Saesneg yn iaith y llysoedd a’r swyddi, a sut y cadwodd y Cymry eu hiaith.",
     "town-port-eynon.html": "Port Eynon ar arfordir Gŵyr: pentref y pysgotwyr wystrys, ger Ogof Paviland a ‘Arglwyddes Goch’ Paviland. Hanes y pentref a’r enw.",

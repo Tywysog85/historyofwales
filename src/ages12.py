@@ -380,7 +380,7 @@ CITES = {
      by=("The Church in Wales", "Yr Eglwys yng Nghymru"),
      note=("Late medieval west tower, the rest rebuilt in 1865 by Thomas David of Laugharne; a 15th-century font; on the A477 about 2 miles south-west of St Clears; Griffith Jones and Bridget Bevan began the circulating schools.",
            "Tŵr gorllewinol o ddiwedd yr Oesoedd Canol, y gweddill wedi’i ailgodi yn 1865 gan Thomas David o Dalacharn; bedyddfaen o’r 15fed ganrif; ar yr A477 tua 2 filltir i’r de-orllewin o Sanclêr; dechreuodd Griffith Jones a Bridget Bevan yr ysgolion cylchynol."),
-     url="https://heritage.churchinwales.org.uk/church-heritage-record-st-teilo-llanddowror-3715", lang="en"),
+     url=None, lang="en"),   # the old Church Heritage Record system is gone (404, no copy found); kept as a reference without a link (audit 21 Dec 2026)
  "ag-lb-pantycelyn": dict(short=("British Listed Buildings", "British Listed Buildings"), t="Pantycelyn Farmhouse, Llanfair-ar-y-bryn",
      by=("British Listed Buildings, from the Cadw listing (10905)", "British Listed Buildings, o restriad Cadw (10905)"),
      note=("Grade II*; down a lane east of Pentre-tŷ-gwyn; the family home of Dorothy Williams, mother of William Williams; he lived there from his marriage in 1748 or 1749 until his death; possibly late 16th-century; still in the family.",

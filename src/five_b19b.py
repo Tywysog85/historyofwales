@@ -45,20 +45,20 @@ _c("f19b-wa-cj-preview", ("World Athletics", "World Athletics"),
     "Jon Ridgeon; 18 mlynedd ar y brig; arian Olympaidd 1988 ei unig fedal yn y Gemau, seithfed yn 1992, pedwerydd yn 1996, pumed yn "
     "2000; 1994 ei uchafbwynt; 12.91 y perfformiad unigol hynaf yn hanes y ras; mwy o fedalau pencampwriaethau mawr nag unrhyw "
     "athletwr arall o Brydain; ei 71ain crys, yn gapten, yn Birmingham; 25 medal i’w rieni a dros 70 o watshis."),
-   "https://worldathletics.org/news/news/time-rather-than-rivals-prepares-to-catch-up")
+   "https://www.worldathletics.org/en/news/time-rather-than-rivals-prepares-to-catch-up")
 _c("f19b-wa-cj-erfurt", ("World Athletics", "World Athletics"),
    "Jackson launches ‘Farewell Tour’ with win in Erfurt (1 February 2003)", _WA,
    ("Jackson began his farewell season by winning the 60 metres hurdles in Erfurt on 31 January 2003 in 7.58, shared with Maurice "
     "Wignall, a time he had bettered 95 times indoors; 3,000 fans came out after a snowstorm, and he said he wished he could go on longer.",
     "Dechreuodd Jackson ei dymor ffarwel drwy ennill y 60 metr dros y clwydi yn Erfurt ar 31 Ionawr 2003 mewn 7.58, yn gyfartal â "
     "Maurice Wignall, amser yr oedd wedi ei guro 95 gwaith dan do; daeth 3,000 allan ar ôl storm eira, a dywedodd y carai fynd yn ei flaen."),
-   "https://worldathletics.org/news/news/colin-jackson-launches-farewell-tour-with-win")
+   "https://www.worldathletics.org/en/news/colin-jackson-launches-farewell-tour-with-win")
 _c("f19b-wa-cj-cbe", ("World Athletics", "World Athletics"), "Jackson receives CBE (11 December 2003)", _WA,
    ("Jackson retired after the 60 metres hurdles at the World Indoor Championships in Birmingham on 16 March 2003, where he was fifth, "
     "and received the CBE at Buckingham Palace on 10 December, after the MBE of 1990 and OBE of 1999; his words on the day are quoted.",
     "Ymddeolodd Jackson ar ôl y 60 metr dros y clwydi ym Mhencampwriaethau Dan Do’r Byd yn Birmingham ar 16 Mawrth 2003, lle daeth "
     "yn bumed, a derbyniodd y CBE ym Mhalas Buckingham ar 10 Rhagfyr, ar ôl MBE 1990 ac OBE 1999; dyfynnir ei eiriau ar y dydd."),
-   "https://worldathletics.org/news/news/jackson-receives-cbe")
+   "https://www.worldathletics.org/en/news/jackson-receives-cbe")
 
 _c("f19b-lloyd2-abertywi", ("Lloyd", "Lloyd"), "A History of Wales, vol. II, pp. 357–361: Gruffudd ap Llywelyn and Deheubarth", _LLOYD,
    ("The return to the old lines (Iago in Gwynedd; Hywel and Maredudd, grandsons of Einion ab Owain who fell in 984, in Deheubarth); "

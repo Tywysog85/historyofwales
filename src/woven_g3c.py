@@ -31,7 +31,7 @@ CITES = dict([
        ("The Church in Wales, Church Heritage Record", "Yr Eglwys yng Nghymru, Cofnod Treftadaeth Eglwysi"),
        ("On 21 February 1941 fire caused by the air raids destroyed the church along with much of the town centre; while it was closed the congregation worshipped at the daughter church of St James in the Uplands; rebuilt 1954–59 by Leslie T. Moore and Sir Percy Thomas; reconsecrated and reopened on 28 May 1959 in the presence of the Queen Mother.",
         "Ar 21 Chwefror 1941 dinistriwyd yr eglwys gan dân y cyrchoedd awyr ynghyd â llawer o ganol y dref; tra oedd ar gau addolai’r gynulleidfa yn y ferch-eglwys, Sant Iago yn yr Uplands; ailgodwyd 1954–59 gan Leslie T. Moore a Syr Percy Thomas; ailgysegrwyd ac ailagorwyd ar 28 Mai 1959 ym mhresenoldeb y Fam Frenhines."),
-       "https://heritage.churchinwales.org.uk/CHR/ChurchDetails.aspx?id=4419"),
+       None),   # the old Church Heritage Record system is gone (404, no copy found); kept as a reference without a link (audit 21 Dec 2026)
     _c("g3c7-cadw-stmarys", ("Cadw", "Cadw"), "Listed building 11632: Church of St Mary, Swansea",
        ("Cadw, full report for listed buildings", "Cadw, adroddiad llawn ar adeiladau rhestredig"),
        ("Grade II, listed 22 April 1952; medieval in origin, the nave rebuilt in 1739 by Thomas Woodward of Worcester, the whole church rebuilt in 1895–9 by Sir A. Blomfield; burnt out in 1941 and largely rebuilt in 1954–9 by Leslie T. Moore and Sir Percy Thomas; inside, a damaged fourteenth-century effigy of a lady in the north transept and a brass of a knight and lady of about 1510 north of the altar.",
