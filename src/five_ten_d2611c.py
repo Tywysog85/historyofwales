@@ -122,7 +122,7 @@ ADD["person:owain-glyndwr"] = dict(
         "!! trea-seal-glyndwr",
         "## Owain on the Stage",
         "Two centuries after that seal was cut, Owain’s fame reached the London stage. In William Shakespeare’s play Henry IV, Part 1 he appears as ‘Owen Glendower’, a prince of mystery and learning. He tells his allies that at his birth ‘The front of heaven was full of fiery shapes’, and he declares, ‘I can call spirits from the vasty deep.’[[cite:td2611c-folger]]",
-        "Shakespeare’s Owain is no rough chieftain. He reminds the hot-headed Hotspur that he was trained up in the English court, where as a young man he set many an English song to the harp, and so gave the English tongue ‘a helpful ornament’, a grace that Hotspur himself lacks.[[cite:td2611c-folger]]",
+        "Shakespeare’s Owain is no rough prince. He reminds the hot-headed Hotspur that he was trained up in the English court, where as a young man he set many an English song to the harp, and so gave the English tongue ‘a helpful ornament’, a grace that Hotspur himself lacks.[[cite:td2611c-folger]]",
         "And it is Mortimer, his own son-in-law in the play as in life, who gives him the warmest words of all: ‘In faith, he is a worthy gentleman, / Exceedingly well read and profited’. He goes on to praise Owain’s courage, his kindness and his generosity.[[cite:td2611c-folger]]",
         "So the prince who held parliaments at Machynlleth and Harlech became one of the great figures of the English stage, and audiences have met him there ever since.",
         "## Remembering Owain Today",

@@ -41,12 +41,12 @@ _c("p0212a-nd-cryptogram", ("Theuerkauf, 2019", "Theuerkauf, 2019"),
 _c("p0212a-dwb-merfyn", ("Pierce, 1959", "Pierce, 1959"), "MERFYN FRYCH (died 844), king of Gwynedd",
    ("Thomas Jones Pierce, Dictionary of Welsh Biography, National Library of Wales",
     "Thomas Jones Pierce, Y Bywgraffiadur Cymreig, Llyfrgell Genedlaethol Cymru"),
-   ("Merfyn was the son of Gwriad, probably a Manx chieftain and a reputed descendant of Llywarch Hen, by Ethyllt, a "
+   ("Merfyn was the son of Gwriad, probably a Manx prince and a reputed descendant of Llywarch Hen, by Ethyllt, a "
     "princess of Gwynedd; on the death in 825 of Hywel ap Rhodri Molwynog, his mother’s uncle, he became king in Anglesey, "
     "and later, on the death of Hywel ap Caradog, appears to have acquired the kingship of the adjacent mainland cantrefs; "
     "thus were united the inheritances of the last direct descendants in Gwynedd of the line of Cunedda Wledig; he "
     "married Nest, daughter of Cadell ap Brochwel of Powys, and Rhodri Mawr was their son.",
-    "Roedd Merfyn yn fab i Wriad, pennaeth o Fanaw yn ôl pob tebyg a disgynnydd honedig i Lywarch Hen, ac i Ethyllt, "
+    "Roedd Merfyn yn fab i Wriad, tywysog o Fanaw yn ôl pob tebyg a disgynnydd honedig i Lywarch Hen, ac i Ethyllt, "
     "tywysoges o Wynedd; ar farwolaeth Hywel ap Rhodri Molwynog, ewythr ei fam, yn 825, daeth yn frenin ym Môn, ac yn "
     "ddiweddarach, ar farwolaeth Hywel ap Caradog, ymddengys iddo gael brenhiniaeth y cantrefi cyfagos ar y tir mawr; felly "
     "yr unwyd etifeddiaethau disgynyddion uniongyrchol olaf llinach Cunedda Wledig yng Ngwynedd; priododd Nest, merch "

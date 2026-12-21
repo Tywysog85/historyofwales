@@ -44,7 +44,7 @@ _c("t29c-lloyd-bern", ("Lloyd", "Lloyd"), "A History of Wales, vol. I, pp. 162�
     "royal stronghold; his people called themselves Baernice, a name possibly derived from the Brigantes, transferred into "
     "Welsh as Byrneich and Bryneich; Theoderic son of Ida reigned 572 to 579, ‘against him Urien and his sons valiantly did "
     "battle’, and Hussa 585 to 592; in 592 Æthelfrith, whom Bede terms a very Saul, obtained the crown, and by the end of the "
-    "century Bernicia had become ‘a most formidable power’; the Britons fought under local chieftains, among them Urien ap "
+    "century Bernicia had become ‘a most formidable power’; the Britons fought under local princes, among them Urien ap "
     "Cynfarch, Gwallog ap Llyenog, Morgan (ap Coleddog?) and Rhydderch ap Tudwal, with Llywarch Hen, Clydno Eiddin, Gwrgi, "
     "Peredur and Gwenddoleu; Adamnan’s Life of Columba calls Rhydderch a friend of the saint who ruled at the Rock of Clyde, "
     "Allt Glud, now Dumbarton; he sent a private message to Iona to ask whether he would fall by his enemies’ hands, and "
@@ -158,7 +158,7 @@ _c("t29c-skene-tal", ("Skene, Book of Taliesin", "Skene, Llyfr Taliesin"),
     "Galystem; Argoed Llwyfain: brwydr fawr fore Sadwrn, Fflamddwyn mewn pedwar llu yn erbyn Goddau a Rheged, o Argoed hyd "
     "Arfynydd; gofynnodd Fflamddwyn am wystlon; atebodd Owain na roddent, nad oeddent yn barod; galwodd Urien am godi baner "
     "uwch y mynydd a rhuthro ar Fflamddwyn a’i lu; roedd y brain yn rhudd rhag rhyfel gwŷr; y cytgan na fyddai’r bardd yn "
-    "gwenu hyd ei henaint ac angau oni folai Urien; Marwnad Owain: enaid Owain fab Urien, pennaeth Rheged dan y dywarchen "
+    "gwenu hyd ei henaint ac angau oni folai Urien; Marwnad Owain: enaid Owain fab Urien, tywysog Rheged dan y dywarchen "
     "drom; pan laddodd Fflamddwyn Owain nid oedd neb mwy nag ef yn cysgu; ymlidiai’r gelyn fel haid o fleiddiaid ar ôl "
     "defaid; rhoddai feirch i’r rhai a ofynnai."),
    _SK1)
@@ -328,9 +328,9 @@ ADD["battle:metcaut"] = dict(
         "fought.[[cite:t29c-lloyd-bern]]",
         "That means Urien was in the field against the house of Ida for something like twenty years. The Historia is honest "
         "about how it went: ‘sometimes the enemy and sometimes our countrymen were defeated’.[[cite:t29c-hb]] Lloyd thought "
-        "the Britons of those years were much divided and fought under the leadership of local chieftains, with no single "
+        "the Britons of those years were much divided and fought under the leadership of local princes, with no single "
         "great ruler over them all, and that the struggle with Bernicia was what first made them call themselves Cymry, "
-        "fellow-countrymen.[[cite:t29c-lloyd-bern]] The siege of Metcaut was the moment when those chieftains stood "
+        "fellow-countrymen.[[cite:t29c-lloyd-bern]] The siege of Metcaut was the moment when those princes stood "
         "together, and it shows what the Men of the North could do when they did.",
         "After Hussa the tide turned. In AD 592, Lloyd writes, a grandson of Ida, Æthelfrith, took the crown, a man whom "
         "Bede called a very Saul for plundering his enemies, and by the end of the century Bernicia had grown, out of small "
@@ -651,7 +651,7 @@ ADD["event:Urien besieges Lindisfarne"] = dict(
         "!! trea-book-taliesin",
         "## Owain ab Urien",
         "Safai mab Urien wrth ei ochr yng ngherddi rhyfel, a chafodd farwnad ei hun. Dechreua marwnad Taliesin iddo, yn "
-        "Saesneg Robert Williams, fel gweddi: enaid Owain fab Urien, boed i’w Arglwydd ystyried ei angen; pennaeth Rheged, "
+        "Saesneg Robert Williams, fel gweddi: enaid Owain fab Urien, boed i’w Arglwydd ystyried ei angen; tywysog Rheged, "
         "mae’r dywarchen drom yn ei guddio. Geilw ef yn amddiffynnydd enwog y beirdd, a dywed na cheir neb i’w gymharu â "
         "phennaeth y gorllewin disglair.[[cite:t29c-skene-tal]]",
         "Cofia’r gerdd ei ryfel yn erbyn yr un Fflamddwyn ag yn Argoed Llwyfain: pan laddodd Fflamddwyn Owain, nid oedd neb "

@@ -129,7 +129,7 @@ _ll("mg-lloyd-1267b", "pp. 738–739, with notes 108–114",
     "ddiweddarach am yr heddwch fel un a wnaed yn ‘Rhydchwima’.")
 _ll("mg-lloyd-1267c", "pp. 740–741",
     "The foremost concession was the crown’s acknowledgment of Llywelyn’s right to bear the title of prince of Wales, "
-    "confirmed to him and his heirs, carrying feudal overlordship over the other chieftains of the Welsh race save Maredudd "
+    "confirmed to him and his heirs, carrying feudal overlordship over the other princes of the Welsh race save Maredudd "
     "ap Rhys; the four cantrefs of the Perfeddwlad were resigned to him; Gruffudd ap Gwenwynwyn kept the land he had held as "
     "the king’s ally; Llywelyn the Great had held places such as Cardigan and Montgomery, but had no such position along "
     "the southern march, from Kerry to Crickhowel, and ‘was but prince of North Wales and his claim to lordship in the South "

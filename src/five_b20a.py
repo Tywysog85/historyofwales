@@ -1318,7 +1318,7 @@ _c("f20a-lloyd2-woodstock", ("Lloyd", "Lloyd"), "A History of Wales, vol. II, p.
    ("The young princes met the king at Woodstock and on 30 April 1247 agreed to terms which remained in force for the next "
     "eight years; they were recognised as the rightful rulers of Gwynedd above Conway and rendered homage, but were forced "
     "to abandon all claim to the four cantrefs of the Middle Country, Rhos, Rhufoniog, Tegeingl and Dyffryn Clwyd; Mold too "
-    "was resigned, and the homages of all the minor chieftains of North Wales; ‘The Peace of Woodstock was a painful "
+    "was resigned, and the homages of all the minor princes of North Wales; ‘The Peace of Woodstock was a painful "
     "humiliation for Gwynedd’, but the sacrifice of the Middle Country was necessary if the main body of the province was "
     "to retain its independent life, ‘and the ruthless surgery was ultimately followed by a complete recovery of strength’.",
     "Cyfarfu’r tywysogion ifanc â’r brenin yn Woodstock ac ar 30 Ebrill 1247 cytuno ar delerau a barhaodd wyth mlynedd; "
@@ -1347,7 +1347,7 @@ _c("f20a-lloyd2-montgomery", ("Lloyd", "Lloyd"), "A History of Wales, vol. II, p
    ("In the autumn of 1267 the eleven years’ war was closed; Henry and the cardinal at Shrewsbury agreed on 25 September to "
     "terms which met the wishes of Llywelyn; on the 29th the prince of Wales did homage and swore fealty at Rhyd Chwima, the "
     "ford of Montgomery; the Treaty of Montgomery was a remarkable triumph for Llywelyn; the crown acknowledged his right to "
-    "the title of prince of Wales, confirmed to him and his heirs, with feudal overlordship over the other chieftains of the "
+    "the title of prince of Wales, confirmed to him and his heirs, with feudal overlordship over the other princes of the "
     "Welsh race except Maredudd ap Rhys; ‘The four cantrefs of the Perfeddwlad are resigned to him by the crown.’ Llywelyn was also to have Whittington, Kerry, "
     "Cydewain, Builth, Gwerthrynion and Brycheiniog. Note 18 (p. 718): Llywelyn was at Llanbadarn on 4 December 1256 and "
     "was met by Maredudd ab Owain at Morfa Mawr, near Llannon, a grange of Strata Florida, on the 6th.",

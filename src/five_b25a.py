@@ -269,7 +269,7 @@ ADD["battle:pwllgwdig"] = dict(
 ADD["battle:dyfed645"] = dict(
     en=[
         "## Boia’s Rocks",
-        "The monastery that burned in 645 had been won from the land with struggle. Rhygyfarch, in his Life of David, tells of the saint’s contests with the chieftain of the district, ‘Baia Scottus’, an Irishman, before he was allowed to settle in peace in Glyn Rhosyn. Boia’s fort, Lloyd wrote, is still shown at Clegyr Boia, Boia’s Rocks, and when Sabine Baring-Gould dug there in 1902 he found that people of the early Iron Age had lived on the spot.[[cite:f25a-lloyd1-mynyw]]",
+        "The monastery that burned in 645 had been won from the land with struggle. Rhygyfarch, in his Life of David, tells of the saint’s contests with the lord of the district, ‘Baia Scottus’, an Irishman, before he was allowed to settle in peace in Glyn Rhosyn. Boia’s fort, Lloyd wrote, is still shown at Clegyr Boia, Boia’s Rocks, and when Sabine Baring-Gould dug there in 1902 he found that people of the early Iron Age had lived on the spot.[[cite:f25a-lloyd1-mynyw]]",
         "## The Annals of Mynyw",
         "The record of the burning comes from the house of Dewi itself. The Welsh annals, Lloyd showed, were kept at St Davids as a record set down year by year: after 809 the only bishops they name are those of that see, and of them they give a fairly full account. The earliest entries were built on an Irish source, which the Irish annalists also used.[[cite:f25a-lloyd1-mynyw]]",
         "So the line under 645 is the memory of the monastery about itself. The keepers of the annals at St Davids set down the burning of their own house in the same book as the deaths of kings and the great battles of the age.",

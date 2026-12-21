@@ -442,7 +442,7 @@ CITES["k5-dnb-owain"] = src("Dictionary of National Biography", "Dictionary of N
     url="https://en.wikisource.org/wiki/Glendower,_Owen_(DNB00)")
 CITES["k5-usk-thompson"] = src("Adam of Usk", "Adda o Frynbuga", "Chronicon Adae de Usk, A.D. 1377–1421: introduction",
     "Edward Maunde Thompson (ed.), London, 1904", "Edward Maunde Thompson (gol.), Llundain, 1904",
-    "The editor’s introduction: Adam incorporated Owain’s letters of appeal to the king of Scotland and the Irish chieftains in his chronicle; Adam himself later joined Glyndŵr’s followers, and Henry IV pardoned him in 1411.",
+    "The editor’s introduction: Adam incorporated Owain’s letters of appeal to the king of Scotland and the Irish lords in his chronicle; Adam himself later joined Glyndŵr’s followers, and Henry IV pardoned him in 1411.",
     "Rhagymadrodd y golygydd: rhoddodd Adda lythyrau apêl Owain at frenin yr Alban a phenaethiaid Iwerddon yn ei gronicl; ymunodd Adda ei hun â dilynwyr Glyndŵr yn ddiweddarach, a rhoddodd Harri IV bardwn iddo yn 1411.",
     url="https://archive.org/details/chroniconadaedeu00adamuoft")
 CITES["k5-owain-wiki"] = wp("Owain Glyndŵr", "Owain_Glynd%C5%B5r",

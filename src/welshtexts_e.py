@@ -341,7 +341,7 @@ PAGES["addaon"] = dict(pEn=[
     "|| Copied | about 1400, in the Red Book of Talgarth",
     "|| Form | englynion of religious counsel",
     "|| Named for | Addaon, or Afaon, son of Taliesin",
-    "Afaon son of Taliesin is remembered in the triads as one of the three bull-chieftains of the Island of Britain, and in the stanzas of ‘Have you heard?’ as the son of Taliesin of the singing art. This set of englynion is headed Kyssul Adaon, ‘the counsel of Addaon’, and it is kept in the Red Book of Talgarth, written about 1400 by the scribes who also wrote the Red Book of Hergest.[[cite:g29-triads-pen54,g45-mj-clyweid,nlw-llst27,wt-mj-addaon]]",
+    "Afaon son of Taliesin is remembered in the triads as one of the three bull-princes of the Island of Britain, and in the stanzas of ‘Have you heard?’ as the son of Taliesin of the singing art. This set of englynion is headed Kyssul Adaon, ‘the counsel of Addaon’, and it is kept in the Red Book of Talgarth, written about 1400 by the scribes who also wrote the Red Book of Hergest.[[cite:g29-triads-pen54,g45-mj-clyweid,nlw-llst27,wt-mj-addaon]]",
     "## Mary’s son",
     "The poem opens with a run of stanzas in praise of Christ, each beginning with Mary nursing her son.[[cite:wt-mj-addaon]]",
     "!! addaon-mary",

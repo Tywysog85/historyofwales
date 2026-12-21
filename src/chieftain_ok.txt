@@ -1,0 +1,37 @@
+# Lines the old-text guard protects (verse translations, guarded source notes), kept until Ifan chooses (21 Dec 2026). path|words on the line
+src/textintro_gsd3a.py|elyn ap Iorwerth and the chieftains of Gwynedd; hi
+src/textintro_mix5.py|ending of plague under a chieftain called Gwynnyr,
+src/poems_en/benfras-marwnad-gruffudd.en|e to them for what their chieftains did;
+src/poems_en/benfras-marwnad-tri.en|three gentle chiefest of chieftains,
+src/poems_en/canu-dewi.en|and loving God more than chieftains;
+src/poems_en/cynddelw-dadolwch-rhys.en|Line of Coel, a spear of chieftains,
+src/poems_en/cynddelw-englynion-madog.en|many a chieftain is not joyful;
+src/poems_en/cynddelw-owain-cyfrgain.en|I saw before Pembroke a chieftain without shame,
+src/poems_en/einion-gwalchmai-duw-dewin.en|after serving the chieftains,
+src/poems_en/einion-wan-gruffudd.en|very night, wise, choice chieftain,
+src/poems_en/einion-wan-marwnad-llywelyn.en|generous, sparing of chieftains;
+src/poems_en/einion-wan-marwnad-madog.en|f the land, a prospering chieftain;
+src/poems_en/elidir-rhodri-ab-owain.en|oned a broad host from a chieftain.
+src/poems_en/gwalchmai-marwnad-madog.en|scatterer of chieftains.
+src/poems_en/gwalchmai-marwnad-madog.en|fellow of chieftains in public, str
+src/poems_en/gwalchmai-marwnad-madog.en|a chieftain wont to fight;
+src/poems_en/gwilym-ryfel-dadolwch.en|God made you of the chieftains
+src/poems_en/llygad-gwr-deirawdl.en|a chieftain of the hard bla
+src/poems_en/meilir-divri-divroed.en|l, without fault, to the chieftains;
+src/poems_en/prydydd-moch-canu-dafydd.en|a fearsome chieftain of the estuary,
+src/poems_en/prydydd-moch-canu-dafydd.en|Grief of the chieftain on every grievi
+src/poems_en/prydydd-moch-marwnad-gruffudd.en|and of the chieftains the chief of t
+src/poems_en/seisyll-arglwydd-rhys.en|ngth, of mighty wrath, a chieftain.
+src/poets_poems/pp_iolo-goch-kings-captains.py|old coronet,", "a great chieftain of dear fortune
+src/poets_poems/pp_iolo-goch-owain-tudur.py|"a chieftain who turned to d
+src/poets_poems/pp_iolo-goch-st-asaph.py|ss, wise peacock, on the chieftain,", "on whoever
+src/poets_poems/pp_lewys-glyn-cothi-dafydd-gam.py|, "For the marking of my chieftain",
+src/poets_poems/pp_lewys-glyn-cothi-dinefwr.py|"The charge of the chieftain who is king,",
+src/poets_poems/pp_lewys-glyn-cothi-elegies.py|lamenting sorely", "its chieftain and its royal p
+src/poets_poems/pp_lewys-glyn-cothi-gwynedd.py|sadness over it;", "one chieftain of Gwynedd",
+src/poets_poems/pp_lewys-glyn-cothi-gwynedd.py|", "God gave him, a free chieftain!", "Fair God bo
+src/poets_poems/pp_lewys-glyn-cothi-powys.py|he land of Gwynedd.", "A chieftain, one free spark
+src/poets_poems/pp_lewys-glyn-cothi-powys.py|"He is the chieftain of the line of
+src/poets_poems/pp_lewys-glyn-cothi-women-patrons.py|"A picture of a chieftain’s shield, and o
+src/poets_poems/pp_tudur-aled-marwnadau.py|d six maidens besides, a chieftain’s brood.',
+src/poets_poems/pp_tudur-aled-marwnadau.py|'our chieftains had to',

@@ -133,7 +133,7 @@ _l("ysg-lloyd-tomen", "I", "pp. 69–70; vol. II, p. 405", _V1,
    "Tomen y Mur, on the south-western slope of a hill with a wide view, was a small Roman fort of not more than half an "
    "acre, carefully built of hard stone brought from elsewhere, with centurial stones naming Julius Mansuetus and "
    "Perpetuus; the tomen, the mound, in one angle of its walls was probably added in the Middle Ages, ‘when the place was "
-   "a residence of the chieftains of Ardudwy’. Vol. II: in the autumn of 1095 William Rufus’s whole army assembled about "
+   "a residence of the chieftains of Ardudwy’. Vol. II: in the autumn of 1095 William Rufus’s whole army assembled about "  # chieftain-ok (quote)
    "1 November at Mur y Castell in northern Ardudwy, and found that the campaign could not be closed before winter.",
    "Caer Rufeinig fach, dim mwy na hanner erw, oedd Tomen y Mur, ar lethr de-orllewinol bryn ag iddo olygfa eang, wedi’i "
    "chodi’n ofalus o garreg galed o bell, gyda meini canwriaid yn enwi Julius Mansuetus a Perpetuus; ychwanegwyd y domen "
@@ -228,7 +228,7 @@ LONG["ystumgwern"] = dict(
         "Mur y Castell is a real place. It is Tomen y Mur, a small Roman fort on a hillside above Trawsfynydd, carefully "
         "built of hard stone, with stones naming the centurions whose men put up its walls. In one corner of the fort "
         "stands a tall mound, the tomen. Lloyd thought it was added in the Middle Ages, ‘when the place was a residence of "
-        "the chieftains of Ardudwy’.[[cite:ysg-lloyd-tomen]] In the autumn of 1095 the English king William Rufus gathered "
+        "the chieftains of Ardudwy’.[[cite:ysg-lloyd-tomen]] In the autumn of 1095 the English king William Rufus gathered "  # chieftain-ok (quote)
         "his whole army at Mur y Castell to strike into Eryri, and found he could not finish the war before winter.[[cite:ysg-lloyd-tomen]]",
         "Tomen y Mur stood high in the mountains, on the road through the north of the commote. Ystumgwern lay on the "
         "rich plain by the sea. Between them, the rulers of Ardudwy held both halves of their country, the hill and the "
@@ -402,7 +402,7 @@ LONG["ystumgwern"] = dict(
         "Gwyddai’r cyfarwyddiaid beth oedd llys, am fod un ganddynt ar garreg eu drws.",
         "-> person-bran-fendigaid.html | Bendigeidfran, y brenin coronog",
         "-> person-branwen.html | Branwen ferch Llŷr",
-        "## Tomen y Mur a Phenaethiaid Ardudwy",
+        "## Tomen y Mur a Thywysogion Ardudwy",
         "Mae Mur y Castell yn lle go iawn. Tomen y Mur ydyw, caer Rufeinig fach ar lethr uwchben Trawsfynydd, wedi’i chodi’n "
         "ofalus o garreg galed, gyda meini’n enwi’r canwriaid y cododd eu gwŷr ei muriau. Yn un gornel o’r gaer saif tomen "
         "uchel. Tybiai Lloyd iddi gael ei hychwanegu yn yr Oesoedd Canol, ‘pan oedd y lle’n gartref i benaethiaid Ardudwy’.[[cite:ysg-lloyd-tomen]] "

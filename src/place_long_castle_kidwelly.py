@@ -246,10 +246,10 @@ _s("kw-lloyd-1201", "Lloyd, History of Wales", "Lloyd, History of Wales", "Vol. 
    "Carnwyllion gan ddilynwyr William o Lundain, arglwydd Cydweli; claddwyd Maredudd yng Nghydweli.",
    _LL)
 _s("kw-lloyd-1215", "Lloyd, History of Wales", "Lloyd, History of Wales", "Vol. II, p. 648", *_LLBY,
-   "In December 1215 Llywelyn led the whole chieftaincy of Wales to battle for the first time; on the 8th he attacked "
+   "In December 1215 Llywelyn led all the princes of Wales to battle for the first time; on the 8th he attacked "
    "Carmarthen, which surrendered in five days, and then with little ado made himself master of the castles of Kidwelly, "
    "Llansteffan, St Clears, Laugharne, Narberth and Newport; on the 26th Cardigan and Cilgerran were taken.",
-   "Ym mis Rhagfyr 1215 arweiniodd Llywelyn holl benaethiaid Cymru i ryfel am y tro cyntaf; ar yr 8fed ymosododd ar "
+   "Ym mis Rhagfyr 1215 arweiniodd Llywelyn holl dywysogion Cymru i ryfel am y tro cyntaf; ar yr 8fed ymosododd ar "
    "Gaerfyrddin, a ildiodd ymhen pum niwrnod, ac yna heb fawr o drafferth daeth yn feistr ar gestyll Cydweli, Llansteffan, "
    "Sanclêr, Talacharn, Arberth a Threfdraeth; ar y 26ain cipiwyd Aberteifi a Chilgerran.",
    _LL)

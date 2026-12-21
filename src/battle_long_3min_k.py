@@ -63,7 +63,7 @@ _c("b3k-highnam-waller", ("Waller and Haslerig, 1643", "Waller a Haslerig, 1643"
    "Chepstow were left by the Welsh garrisons; they were ‘very weary of the Welch wayes over the mountaines’.",
    "Gan orymdeithio ddydd a nos o Malmesbury daethant i fferi Framilode, croesi afon Hafren â chychod o Gaerloyw, mynd ymlaen "
    "i Huntley ac felly i Highnam, lle daethant ar y Cymry o’r tu ôl; ildiwyd y lle ar nawdd heb golli mwy na dau; 1,444 o "
-   "garcharorion cyffredin wedi’u harfogi’n dda, a thua 150 o swyddogion a boneddigion, llawer o benaethiaid Cymru a Swydd "
+   "garcharorion cyffredin wedi’u harfogi’n dda, a thua 150 o swyddogion a boneddigion, llawer o dywysogion Cymru a Swydd "
    "Henffordd; yna gorymdeithiasant i Gymru, lle gadawyd Newnham, pont Rhosan, Trefynwy a Chas-gwent gan y garsiynau Cymreig; "
    "roeddynt ‘yn flinedig iawn ar ffyrdd y Cymry dros y mynyddoedd’.",
    "https://archive.org/download/bibliothecaglou00webbgoog/bibliothecaglou00webbgoog_djvu.txt")
