@@ -1434,9 +1434,8 @@ cy/lleoedd/llangibby-castle	6462	28	0	0	10	357	10	1
 cy/lleoedd/llangollen	7556	30	1	0	7	438	13	1
 cy/lleoedd/llangorse-crannog	7320	35	0	0	7	367	14	1
 cy/lleoedd/llangynwyd-castle	5987	26	0	0	10	302	9	1
-cy/lleoedd/llanilltud	6212	49	0	0	7	263	35	1
-cy/lleoedd/llanllugan-llanllyr	6075	33	1	0	10	371	9	1
 cy/lleoedd/llanilltud	6364	51	0	0	7	263	37	1
+cy/lleoedd/llanllugan-llanllyr	6075	33	1	0	10	371	9	1
 cy/lleoedd/llanmelin	6590	34	0	0	7	307	13	1
 cy/lleoedd/llanrhaeadr	7559	32	0	0	4	398	19	1
 cy/lleoedd/llansteffan-castle	7154	35	0	0	10	356	12	1
@@ -2212,10 +2211,7 @@ cy/oesoedd/britons	5609	66	0	0	7	19	104	1
 cy/oesoedd/glyndwr	16876	104	0	0	9	564	112	1
 cy/oesoedd/industrial	14716	218	0	0	6	132	257	1
 cy/oesoedd/kings	5190	85	0	0	7	0	93	1
-cy/oesoedd/medieval	8637	101	0	0	10	9	254	1
 cy/oesoedd/medieval	8652	101	0	0	10	9	254	1
-cy/oesoedd/modern	13426	240	0	0	7	9	276	1
-cy/oesoedd/medieval	8604	101	0	0	10	9	252	1
 cy/oesoedd/modern	13466	240	0	0	7	9	278	1
 cy/oesoedd/revival	7118	113	0	0	4	0	128	1
 cy/oesoedd/roman	13894	80	1	0	5	459	75	1
@@ -2326,8 +2322,6 @@ cy/pobl/cathan	3077	19	1	0	1	133	13	1
 cy/pobl/catherine-zeta-jones	8496	30	0	0	1	404	28	1
 cy/pobl/catrin-glyndwr	6420	40	0	0	4	256	24	1
 cy/pobl/catrin-o-ferain	6101	36	1	0	4	239	27	1
-cy/pobl/caw-o-brydyn	5475	24	0	0	7	178	41	1
-cy/pobl/catrin-o-ferain	5771	30	1	0	4	239	27	1
 cy/pobl/caw-o-brydyn	5558	25	0	0	7	178	42	1
 cy/pobl/cawrdaf	6042	30	4	0	1	223	16	1
 cy/pobl/cayo-evans	6469	31	0	0	7	254	22	1
@@ -2543,9 +2537,7 @@ cy/pobl/geraint-h-jenkins	4765	24	3	0	5	305	14	1
 cy/pobl/geraint-thomas	4259	26	0	0	1	235	28	1
 cy/pobl/gerald-davies	6179	32	1	0	1	489	16	1
 cy/pobl/gerallt-gymro	6008	59	3	0	10	39	72	1
-cy/pobl/gildas	6857	61	0	0	6	115	104	1
-cy/pobl/gerallt-gymro	5944	59	3	0	10	39	69	1
-cy/pobl/gildas	6875	62	0	0	6	115	102	1
+cy/pobl/gildas	6875	62	0	0	6	115	104	1
 cy/pobl/gilfaethwy	3790	35	0	0	5	60	70	1
 cy/pobl/gillian-clarke	6594	36	0	0	1	406	25	1
 cy/pobl/glewlwyd	5290	31	0	0	4	145	70	1
@@ -2865,10 +2857,8 @@ cy/pobl/morfydd-owen	3802	23	0	0	1	196	17	1
 cy/pobl/morgan-hen	7507	38	0	0	4	272	52	1
 cy/pobl/morgan-john-rhys	2817	24	1	0	4	79	17	1
 cy/pobl/morgan-llwyd	3267	30	0	0	4	99	23	1
-cy/pobl/morgan-mwynfawr	7700	48	0	0	4	209	77	1
-cy/pobl/mwrog	5311	24	6	0	1	205	15	1
 cy/pobl/morgan-mwynfawr	7763	49	0	0	4	209	78	1
-cy/pobl/mwrog	5009	19	6	0	1	205	15	1
+cy/pobl/mwrog	5311	24	6	0	1	205	15	1
 cy/pobl/mygnach	3587	17	5	0	1	249	13	1
 cy/pobl/mynyddog-mwynfawr	4005	32	1	0	2	117	56	1
 cy/pobl/myrddin	8179	57	0	0	4	168	113	1
@@ -3947,10 +3937,7 @@ en/ages/britons	5939	66	0	0	7	19	104	1
 en/ages/glyndwr	18133	104	0	0	9	573	112	1
 en/ages/industrial	14943	218	0	0	6	132	257	1
 en/ages/kings	5411	85	0	0	7	0	93	1
-en/ages/medieval	9056	101	0	0	10	9	254	1
 en/ages/medieval	9068	101	0	0	10	9	254	1
-en/ages/modern	13381	240	0	0	7	9	276	1
-en/ages/medieval	9019	101	0	0	10	9	252	1
 en/ages/modern	13424	240	0	0	7	9	278	1
 en/ages/revival	7341	113	0	0	4	9	128	1
 en/ages/roman	14441	80	1	0	5	459	75	1
@@ -5721,8 +5708,6 @@ en/people/cathan	3295	19	1	0	1	133	13	1
 en/people/catherine-zeta-jones	8702	30	0	0	1	404	28	1
 en/people/catrin-glyndwr	6796	40	0	0	4	256	24	1
 en/people/catrin-o-ferain	6394	36	1	0	4	239	27	1
-en/people/caw-o-brydyn	5826	24	0	0	7	178	41	1
-en/people/catrin-o-ferain	6037	30	1	0	4	239	27	1
 en/people/caw-o-brydyn	5923	25	0	0	7	178	42	1
 en/people/cawrdaf	6501	30	4	0	1	223	16	1
 en/people/cayo-evans	6623	31	0	0	7	254	22	1
@@ -5938,9 +5923,7 @@ en/people/geraint-h-jenkins	5027	24	3	0	5	305	14	1
 en/people/geraint-thomas	4183	26	0	0	1	235	28	1
 en/people/gerald-davies	6323	32	1	0	1	489	16	1
 en/people/gerallt-gymro	6499	59	3	0	10	39	72	1
-en/people/gildas	7365	61	0	0	6	115	104	1
-en/people/gerallt-gymro	6435	59	3	0	10	39	69	1
-en/people/gildas	7393	62	0	0	6	115	102	1
+en/people/gildas	7393	62	0	0	6	115	104	1
 en/people/gilfaethwy	4055	35	0	0	5	60	70	1
 en/people/gillian-clarke	6724	36	0	0	1	406	25	1
 en/people/glewlwyd	5680	31	0	0	4	145	70	1
@@ -6260,10 +6243,8 @@ en/people/morfydd-owen	3912	23	0	0	1	196	17	1
 en/people/morgan-hen	7999	38	0	0	4	272	52	1
 en/people/morgan-john-rhys	2970	24	1	0	4	79	17	1
 en/people/morgan-llwyd	3578	30	0	0	4	99	23	1
-en/people/morgan-mwynfawr	8204	48	0	0	4	209	77	1
-en/people/mwrog	5793	24	6	0	1	205	15	1
 en/people/morgan-mwynfawr	8274	49	0	0	4	209	78	1
-en/people/mwrog	5461	19	6	0	1	205	15	1
+en/people/mwrog	5793	24	6	0	1	205	15	1
 en/people/mygnach	3950	17	5	0	1	249	13	1
 en/people/mynyddog-mwynfawr	4366	32	1	0	2	117	56	1
 en/people/myrddin	9009	57	0	0	4	168	113	1
@@ -6828,9 +6809,8 @@ en/places/llangibby-castle	6771	28	0	0	10	357	10	1
 en/places/llangollen	7914	30	1	0	7	438	13	1
 en/places/llangorse-crannog	7818	35	0	0	7	367	14	1
 en/places/llangynwyd-castle	6436	26	0	0	10	302	9	1
-en/places/llanilltud	6691	49	0	0	7	263	35	1
-en/places/llanllugan-llanllyr	6387	33	1	0	10	375	9	1
 en/places/llanilltud	6850	51	0	0	7	263	37	1
+en/places/llanllugan-llanllyr	6387	33	1	0	10	375	9	1
 en/places/llanmelin	6921	34	0	0	7	307	13	1
 en/places/llanrhaeadr	7958	32	0	0	4	398	19	1
 en/places/llansteffan-castle	7528	35	0	0	10	356	12	1
