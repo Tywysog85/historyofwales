@@ -9,6 +9,14 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-21", "The Tryweryn Act Has Grown", "Deddf Tryweryn Wedi Tyfu",
+     "The page on the Liverpool Corporation Act 1957 has grown into the full story of the law that drowned Capel Celyn: the private Bill, the protests of Wales, the debates in both Houses and the royal assent of 1 August 1957.",
+     "Mae’r dudalen ar Ddeddf Corfforaeth Lerpwl 1957 wedi tyfu’n hanes llawn y gyfraith a foddodd Gapel Celyn: y Mesur preifat, protestiadau Cymru, y dadleuon yn y ddau Dŷ a’r cydsyniad brenhinol ar 1 Awst 1957.",
+     "event-the-tryweryn-act.html"),
+    ("2026-12-21", "Votes at Sixteen Has Grown", "Pleidlais yn Un ar Bymtheg Wedi Tyfu",
+     "The page on votes at sixteen has grown into a full story: the expert panel and the Youth Parliament, the Senedd and Elections (Wales) Act 2020, and the young voters at the Senedd elections of 2021 and 2026.",
+     "Mae’r dudalen ar bleidlais yn un ar bymtheg wedi tyfu’n stori lawn: y panel arbenigol a’r Senedd Ieuenctid, Deddf Senedd ac Etholiadau (Cymru) 2020, a’r pleidleiswyr ifanc yn etholiadau’r Senedd yn 2021 a 2026.",
+     "event-votes-at-sixteen.html"),
     ("2026-12-21", "Meredith Lloyd of Welshpool, the Cymry of Stanley Camp, and Six New Finds", "Meredith Lloyd o’r Trallwng, Cymry Gwersyll Stanley, a Chwe Darganfyddiad Newydd",
      "A new page on Meredith Lloyd of Welshpool, the antiquary who saved and shared the old Welsh manuscripts, and a new long read on the Cymry of Stanley camp in Hong Kong in 1943; with new sections on the ship beneath the sands at Goodwick, the painted lines of Bacon Hole on Gower, the weights of Llanbedrgoch, the hilltop courts of the early kings at Dinas Powys, Tewdwr and the name of the Tudors at Penmynydd, and an Aberfan teacher’s papers and the village’s gift to a school in Australia.",
      "Tudalen newydd am Meredith Lloyd o’r Trallwng, yr hynafiaethydd a achubodd ac a rannodd yr hen lawysgrifau Cymraeg, ac erthygl hir newydd am Gymry gwersyll Stanley yn Hong Kong yn 1943; gydag adrannau newydd ar y llong dan y tywod yn Wdig, llinellau paent Bacon Hole ar Benrhyn Gŵyr, pwysau Llanbedr-goch, llysoedd bryn y brenhinoedd cynnar yn Ninas Powys, Tewdwr ac enw’r Tuduriaid ym Mhenmynydd, a phapurau athrawes o Aberfan a rhodd y pentref i ysgol yn Awstralia.",
