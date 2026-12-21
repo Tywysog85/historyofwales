@@ -13,6 +13,12 @@ def setup(build_globals):
 
 # (link, label EN, label CY, title EN, title CY, line EN, line CY), newest first
 CURES = [
+    ("story-remedies-stomach-and-bowels.html", "Long read", "Erthygl", "Stomach, Bowels and Worms", "Stumog, Coluddion a Llyngyr",
+     "Centaury for the appetite, sloes for the flux and a clyster named for Rhiwallon himself.",
+     "Canri at chwant bwyd, eirin duon bach rhag y gwaedlif a chwistrell a enwir ar ôl Rhiwallon ei hun."),
+    ("story-remedies-chest-and-heart.html", "Long read", "Erthygl", "Chest, Coughs and the Heart", "Brest, Peswch a’r Galon",
+     "The Red Book’s three kinds of lung disease, honey confections and the cures for the cough and the heart.",
+     "Tri math o glefyd yr ysgyfaint yn y Llyfr Coch, cyffeithiau mêl a meddyginiaethau’r peswch a’r galon."),
     ("story-remedies-head-and-sleep.html", "Long read", "Erthygl", "Head, Sleep and the Falling Sickness", "Pen, Cwsg a’r Haint Digwydd",
      "Cures for headache, sleeplessness, the falling sickness and madness, and the well of Ffynnon Degla.",
      "Meddyginiaethau at ddolur pen, diffyg cwsg, yr haint digwydd a gwallgofrwydd, a Ffynnon Degla."),
