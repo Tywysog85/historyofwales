@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- Place-name rule and book titles (21 Dec): a title like "A Journey to Snowdon" is kept by adding `\bJourney to ` to KEEP_BEFORE in `src/placename_rule.py`; for a one-off, reword so a gloss word comes just before the name ("The names Snowdon…", "its Welsh name Caerdydd").
 Added 18–19 Dec (full text archive lines 3698–3709):
 - No page loses its information: `src/keep_info.py` checks pages against `src/page_keep.tsv` (commit it with every job; deliberate losses in `src/page_keep_ok.txt`; on a conflict take main's copy and rebuild). Old texts: `src/texts_guard.py` against `src/texts_guard_snapshot.json` (`tools/texts_guard.py accept <id> "<reason>"`).
 - Measuring: `/mnt/project-files/visited-pages/measure.py` (live pages, no build), `/mnt/project-files/every-page-complete/measure.py` (after a build); live word count with `read_time.words()` on a curl'd page; pages for a date `/mnt/project-files/on-this-day-list/day_pages.py MM-DD`.

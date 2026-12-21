@@ -296,7 +296,7 @@ LONG = {
         "## Ffynnon Allgo and the Well Chapel",
         "Near the church is Ffynnon Allgo, his holy well. Its waters are rich in sulphate of lime, and they were long held in high honour for the cures ascribed to them; when the Lives of the British Saints was written they were still thought good for some long-standing illnesses.[[cite:sp-alleccus-lbs]]",
         "Joined to the west end of the church is Capel y Ffynnon, the Well Chapel, a small building set apart in old times for those who came to the saint of the spring. Church, well and chapel together show how the people of Anglesey honoured him.[[cite:sp-alleccus-lbs]]",
-        "Llanallgo had its poets too. Sir Dafydd Trefor, a poet who flourished from about 1470 to 1500, was curate of Llanallgo, and several of his poems are kept in manuscript.[[cite:sp-alleccus-enw]]",
+        "Llanallgo had its poets too. Sir Dafydd Trefor, a poet who died about 1528, was rector of Llaneugrad and Llanallgo by 1504, and several of his poems are kept in manuscript.[[cite:sp-alleccus-enw,sp-alleccus-dwb-trefor]]",
         "## The House of Caw",
         "Gallgo belongs to one of the great families of Welsh saints. His father Caw of Prydyn and his brothers Gildas, the first historian of the Britons, and Eugrad of Llaneugrad have pages of their own, and so does Madog ab Gildas, the pupil of Saint David who became the first bishop of Ferns, whom the pedigrees make a grandson of Caw.[[cite:sp-alleccus-iolo6,sp-alleccus-lbs]]",
         "From Llanilltud and Llancarfan in the south to the three oratories on the coast of Anglesey, the house of Caw left its names on the churches of Wales, and Llanallgo, with its well and its Well Chapel, keeps the name of Gallgo to this day.[[cite:sp-alleccus-lbs,sp-alleccus-eugrad]]",
@@ -333,7 +333,7 @@ LONG = {
         "## Ffynnon Allgo a Chapel y Ffynnon",
         "Ger yr eglwys mae Ffynnon Allgo, ei ffynnon sanctaidd. Mae ei dyfroedd yn gyfoethog mewn sylffad calch, ac am amser hir fe’u parchwyd yn fawr am yr iachâd a briodolid iddynt; pan ysgrifennwyd y Lives of the British Saints, credid o hyd eu bod yn dda at rai afiechydon hirhoedlog.[[cite:sp-alleccus-lbs]]",
         "Wedi’i gysylltu â phen gorllewinol yr eglwys mae Capel y Ffynnon, adeilad bach a neilltuwyd yn yr hen amser i’r rhai a ddeuai at sant y ffynnon. Mae’r eglwys, y ffynnon a’r capel ynghyd yn dangos fel yr anrhydeddai pobl Môn ef.[[cite:sp-alleccus-lbs]]",
-        "Roedd gan Lanallgo ei beirdd hefyd. Roedd Syr Dafydd Trefor, bardd a flodeuai o tua 1470 hyd 1500, yn gurad Llanallgo, a chedwir nifer o’i gerddi mewn llawysgrif.[[cite:sp-alleccus-enw]]",
+        "Roedd gan Lanallgo ei beirdd hefyd. Roedd Syr Dafydd Trefor, bardd a fu farw tua 1528, yn rheithor Llaneugrad a Llanallgo erbyn 1504, a chedwir nifer o’i gerddi mewn llawysgrif.[[cite:sp-alleccus-enw,sp-alleccus-dwb-trefor]]",
         "## Tŷ Caw",
         "Perthyn Gallgo i un o deuluoedd mawr saint Cymru. Mae gan ei dad Caw o Brydyn a’i frodyr Gildas, hanesydd cyntaf y Brythoniaid, ac Eugrad o Laneugrad dudalennau eu hunain, felly hefyd Madog ab Gildas, disgybl Dewi Sant a ddaeth yn esgob cyntaf Ferns, y mae’r achau yn ei wneud yn ŵyr i Gaw.[[cite:sp-alleccus-iolo6,sp-alleccus-lbs]]",
         "O Lanilltud a Llancarfan yn y de hyd y tair myfyrgell ar arfordir Môn, gadawodd tŷ Caw ei enwau ar eglwysi Cymru, ac mae Llanallgo, gyda’i ffynnon a Chapel y Ffynnon, yn cadw enw Gallgo hyd heddiw.[[cite:sp-alleccus-lbs,sp-alleccus-eugrad]]",
@@ -472,6 +472,11 @@ CITES = {
         note=("Gallgo, a saint who flourished in the sixth century, one of the sons of Caw, founded the church of Llanallgo in Anglesey and is commemorated 27 November; Sir Davydd Trevor, an eminent poet who flourished from about 1470 to 1500, several of whose poems are preserved in manuscript, was curate of Llanallgo in Anglesey.",
               "Gallgo, sant a flodeuai yn y chweched ganrif, un o feibion Caw, a sefydlodd eglwys Llanallgo ym Môn ac fe’i coffeir ar 27 Tachwedd; roedd Syr Dafydd Trefor, bardd enwog a flodeuai o tua 1470 hyd 1500, y cedwir nifer o’i gerddi mewn llawysgrif, yn gurad Llanallgo ym Môn."),
         **_lib("enwogion-cymru-part-31")),
+    "sp-alleccus-dwb-trefor": dict(short=("Dictionary of Welsh Biography", "Y Bywgraffiadur Cymreig"),
+        t="DAFYDD TREFOR, ‘Syr’ (died 1528?), cleric and bard", by=("William Llewelyn Davies, Dictionary of Welsh Biography, National Library of Wales", "William Llewelyn Davies, Y Bywgraffiadur Cymreig, Llyfrgell Genedlaethol Cymru"),
+        note=("In a list of clergy of the diocese of Bangor in 1504 Dafydd Trevor is described as rector of Llanygrad, that is Llaneugrad-cum-Llanallgo, Anglesey, and as a canon; he died in 1528 or soon after.",
+              "Mewn rhestr o glerigwyr esgobaeth Bangor yn 1504 disgrifir Dafydd Trevor yn rheithor Llanygrad, sef Llaneugrad gyda Llanallgo, Môn, ac yn ganon; bu farw yn 1528 neu’n fuan wedyn."),
+        url="https://biography.wales/article/s-DAFY-TRE-1528", url_cy="https://bywgraffiadur.cymru/article/c-DAFY-TRE-1528"),
 }
 
 REGION = {
