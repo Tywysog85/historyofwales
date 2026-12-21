@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-21", "Henry Vaughan, George Herbert, Edward Thomas and W. H. Davies", "Henry Vaughan, George Herbert, Edward Thomas a W. H. Davies",
+     "Eight new pages of whole poems by Welsh poets who wrote in English: Henry Vaughan, the Silurist of the Usk valley; George Herbert of Montgomery; Edward Thomas, son of Welsh parents, with “Words” and “Roads”; and W. H. Davies of Newport, with “Leisure” and “Days That Have Been”.",
+     "Wyth tudalen newydd o gerddi cyfan gan feirdd o Gymry a ysgrifennai yn Saesneg: Henry Vaughan, y Silwriad o Ddyffryn Wysg; George Herbert o Drefaldwyn; Edward Thomas, mab i rieni o Gymry, gyda “Words” a “Roads”; a W. H. Davies o Gasnewydd, gyda “Leisure” a “Days That Have Been”.",
+     "text-henry-vaughan-usk.html"),
     ("2026-12-21", 'Prestatyn: the Page Has Grown', 'Prestatyn: Mae’r Dudalen wedi Tyfu',
      "The page on Prestatyn has grown into a full story: the Roman bath-house, Offa's Dyke reaching the sea, the railway of 1848 and the seaside town.",
      'Mae’r dudalen am Brestatyn wedi tyfu’n stori lawn: y baddondy Rhufeinig, Clawdd Offa’n cyrraedd y môr, rheilffordd 1848 a’r dref glan môr.',
