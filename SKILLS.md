@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Commons when search is busy (21 Dec):** `generator=search` gives "cirrussearch-too-busy" and curl gets 429; `list=categorymembers` and `prop=imageinfo&titles=A|B|…` (up to ~20 titles, with `iiextmetadatafilter=Artist|LicenseShortName|DateTimeOriginal|ImageDescription`) through WebFetch still work. A 500 px copy from `fetch_photos.py` is a rate limit too: drop it from `photo_files.json` (keep `indent=0`, sorted), delete its webp files, wait a minute, retry with `PHOTO_PAUSE=5`.
 - **Name-only titles, counted (21 Dec 2026):** a built page still has only its name as title when `<title>` minus the site ending equals its h1 and has no colon or dash; built path → key by reversing `routes.SECTIONS` (folder → prefix) and `CY_NAMES`. Page ledes are the 3D/event pages' own summary text, so a checker must read the lede, not only the body.
 - **Commons credits when the API 429s (21 Dec 2026):** the plain file page `commons.wikimedia.org/w/index.php?title=File:<name>` still loads; strip tags (`sed 's/<[^>]*>/ /g'`) and grep `Author` / `licensed` to read the photographer and licence of structured-data Geograph files.
 - Place-name rule and book titles (21 Dec): a title like "A Journey to Snowdon" is kept by adding `\bJourney to ` to KEEP_BEFORE in `src/placename_rule.py`; for a one-off, reword so a gloss word comes just before the name ("The names Snowdon…", "its Welsh name Caerdydd").
