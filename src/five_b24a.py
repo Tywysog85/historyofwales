@@ -473,7 +473,7 @@ ADD["event:The White Book of Rhydderch"] = dict(
 ADD["place:newtown-textile-museum"] = dict(
     en=[
         "## Flannel by the Severn",
-        "The looms that once filled the upper floors of this building wove the cloth that made Newtown’s name. When Samuel Lewis wrote in 1849, the town had about 7,000 people, counting its suburb in Llanllwchaearn, and it had grown since the start of the century through the fame of its flannel.[[cite:f15c-lewis-newtown]]",
+        "The looms that once filled the upper floors of this building wove the cloth that made Newtown’s name. When Samuel Lewis wrote in 1849, the town had about 7,000 people (from the census of 1841), counting its suburb in Llanllwchaearn, and it had grown since the start of the century through the fame of its flannel.[[cite:f15c-lewis-newtown]]",
         "Flannel had first been made there about sixty years before, at first only about ten pieces a week. Lewis put its quality down to the fine Welsh wool, the softness of the water of the Severn and the care the masters took in finishing, which gave Newtown flannels ‘unrivalled excellence’. The trade gave work to some thousands of people, and Newtown and Llanllwchaearn held the chief flannel factories of north Wales.[[cite:f15c-lewis-newtown]]",
         "The flannel market had once been held at Welshpool. It was brought to Newtown, to the Public Rooms opened in 1832 by shareholders of £25 each, and it was held every other Thursday, with flannel coming in from Radnor, Merioneth, Shropshire, Cardigan, Flint and Denbigh.[[cite:f15c-lewis-newtown]]",
         "## The Canal Comes to Town",
@@ -487,7 +487,7 @@ ADD["place:newtown-textile-museum"] = dict(
     ],
     cy=[
         "## Gwlanen ar Lan Hafren",
-        "Y gwyddiau a lenwai loriau uchaf yr adeilad hwn unwaith a wehyddodd y brethyn a roes i’r Drenewydd ei henw. Pan ysgrifennodd Samuel Lewis yn 1849, roedd tua 7,000 o bobl yn y dref, gan gyfrif ei maestref yn Llanllwchaearn, ac roedd wedi tyfu ers dechrau’r ganrif ar sail enwogrwydd ei gwlanen.[[cite:f15c-lewis-newtown]]",
+        "Y gwyddiau a lenwai loriau uchaf yr adeilad hwn unwaith a wehyddodd y brethyn a roes i’r Drenewydd ei henw. Pan ysgrifennodd Samuel Lewis yn 1849, roedd tua 7,000 o bobl (yn ôl cyfrifiad 1841) yn y dref, gan gyfrif ei maestref yn Llanllwchaearn, ac roedd wedi tyfu ers dechrau’r ganrif ar sail enwogrwydd ei gwlanen.[[cite:f15c-lewis-newtown]]",
         "Gwnaed gwlanen yno gyntaf tua thrigain mlynedd ynghynt, ar y dechrau ddim ond tua deg darn yr wythnos. Priodolai Lewis ei rhagoriaeth i’r gwlân Cymreig main, i feddalwch dŵr Hafren ac i’r gofal a gymerai’r meistri wrth orffen y brethyn, a roddai i wlanenni’r Drenewydd ‘unrivalled excellence’. Rhoddai’r fasnach waith i filoedd o bobl, ac yn y Drenewydd a Llanllwchaearn yr oedd prif ffatrïoedd gwlanen gogledd Cymru.[[cite:f15c-lewis-newtown]]",
         "Bu’r farchnad wlanen unwaith yn y Trallwng. Fe’i dygwyd i’r Drenewydd, i’r Public Rooms a agorwyd yn 1832 gan gyfranddalwyr o £25 yr un, a chynhelid hi bob yn ail ddydd Iau, a gwlanen yn dod iddi o sir Faesyfed, Meirionnydd, swydd Amwythig, Ceredigion, y Fflint a Dinbych.[[cite:f15c-lewis-newtown]]",
         "## Y Gamlas yn Cyrraedd y Dref",

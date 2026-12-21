@@ -248,7 +248,7 @@ LONG["cymer"] = dict(
         "the treasure of Cymer in the very museum that was asked about in 1890.[[cite:cym-amgueddfa-paten,lp-cymer-monwales]]",
         "## Across the River from the Abbey",
         "The monks’ world did not end at the abbey walls. Across the Mawddach, nearly opposite the ruins, stands the church "
-        "of Llanelltyd, and in 1849 its parish had 504 people. It stretched for nearly five miles from the church, with fine "
+        "of Llanelltyd, and in 1841 its parish had 504 people. It stretched for nearly five miles from the church, with fine "
         "meadow and arable land, and an Act of 1809 had enclosed 4,164 acres of its common.[[cite:f11b-lewis-llanelltyd]]",
         "The river was a road as well as a boundary. Vessels of up to twenty tons could come up the Mawddach as far as "
         "Maesygarnedd, a quarter of a mile from the village, and three and a half miles away, near the road to Trawsfynydd, "
@@ -415,7 +415,7 @@ LONG["cymer"] = dict(
         "amdani yn 1890.[[cite:cym-amgueddfa-paten,lp-cymer-monwales]]",
         "## Dros yr Afon o’r Abaty",
         "Nid oedd byd y mynaich yn gorffen wrth furiau’r abaty. Dros y Fawddach, bron gyferbyn â’r adfeilion, saif eglwys "
-        "Llanelltyd, ac yn 1849 roedd 504 o bobl yn y plwyf. Ymestynnai bron bum milltir o’r eglwys, gyda thir gwair a thir âr "
+        "Llanelltyd, ac yn 1841 roedd 504 o bobl yn y plwyf. Ymestynnai bron bum milltir o’r eglwys, gyda thir gwair a thir âr "
         "da, ac roedd Deddf 1809 wedi cau 4,164 erw o’i dir comin.[[cite:f11b-lewis-llanelltyd]]",
         "Roedd yr afon yn ffordd yn ogystal â ffin. Gallai llongau hyd at ugain tunnell ddod i fyny’r Fawddach cyn belled â "
         "Maesygarnedd, chwarter milltir o’r pentref, a thair milltir a hanner i ffwrdd, ger y ffordd i Drawsfynydd, denai "

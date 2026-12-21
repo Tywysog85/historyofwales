@@ -452,7 +452,7 @@ ADD["person:ciwa"] = dict(
         "new windows and a vestry on the north side. In 1954 and 1955 E. A. Roiser carried out major repairs for Ivor "
         "Bulmer-Thomas, who chaired the Redundant Churches Fund, and who restored the church in memory of his wife, Dilys "
         "Thomas. The screen at the west end, with painted panels of the Virgin and Child, Christ, a king and a bishop, is said "
-        "to have come at that time from a chapel at Whitford in Devon. Cadw listed the church at Grade II* in 1956, as a "
+        "to have come at that time from a chapel at Whitford in Devon. The church was listed at Grade II* in 1956, as a "
         "well-preserved and well-restored church of the fifteenth century with important medieval work.[[cite:f16c-cadw-llangua]]",
         "So the saint whom the calendars remember on 8 February, whose name passed to a parish in Cornwall and who may have "
         "nursed a saint in Ireland, is remembered still in the name of a quiet church in Gwent. Its dedication changed to St "
@@ -487,7 +487,7 @@ ADD["person:ciwa"] = dict(
         "a ychwanegodd ffenestri newydd a festri ar yr ochr ogleddol. Yn 1954 ac 1955 gwnaeth E. A. Roiser waith atgyweirio "
         "mawr i Ivor Bulmer-Thomas, cadeirydd y Redundant Churches Fund, a adferodd yr eglwys er cof am ei wraig, Dilys Thomas. "
         "Dywedir mai bryd hynny y daeth y sgrin yn y pen gorllewinol, a’i phaneli paentiedig o’r Forwyn a’r Plentyn, Crist, "
-        "brenin ac esgob, o gapel yn Whitford yn Nyfnaint. Rhestrodd Cadw yr eglwys yn Radd II* yn 1956, fel eglwys o’r "
+        "brenin ac esgob, o gapel yn Whitford yn Nyfnaint. Rhestrwyd yr eglwys yn Radd II* yn 1956, fel eglwys o’r "
         "bymthegfed ganrif wedi’i chadw a’i hadfer yn dda, gyda gwaith canoloesol pwysig.[[cite:f16c-cadw-llangua]]",
         "Felly mae’r santes a gofir yn y calendrau ar 8 Chwefror, yr aeth ei henw i blwyf yng Nghernyw ac a fu efallai’n magu "
         "sant yn Iwerddon, yn dal i gael ei chofio yn enw eglwys dawel yng Ngwent. Newidiodd y cysegriad i Sant Iago, ond bob "

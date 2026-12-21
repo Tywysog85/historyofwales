@@ -30,10 +30,10 @@ P = dict(
     kept=("Printed in Poems (Selwyn & Blount, London, 1917); his War Diary of 1917 is NLW MS 24030 at the National Library of Wales",
           "Fe’u hargraffwyd yn Poems (Selwyn & Blount, Llundain, 1917); mae ei Ddyddiadur Rhyfel 1917 yn LlGC 24030 yn Llyfrgell Genedlaethol Cymru"),
     noteEn=("Edward Thomas wrote these poems in English, and each is printed whole as it stands in Poems (London, Selwyn & Blount, "
-            "1917), the first book of his poems, in that book’s own spelling and punctuation, mending only plain slips of the scan. "
+            "1917), his first posthumous poetry collection, in that book’s own spelling and punctuation, mending only plain slips of the scan. "
             "No translation is given: the Cymraeg guide explains each poem."),
     noteCy=("Yn Saesneg y lluniodd Edward Thomas y cerddi hyn, ac argreffir pob un yn gyfan fel y mae yn Poems (Llundain, Selwyn & "
-            "Blount, 1917), llyfr cyntaf ei gerddi, yn orgraff ac atalnodi’r llyfr hwnnw, gan drwsio dim ond gwallau amlwg y sgan. "
+            "Blount, 1917), ei gasgliad cyntaf o gerddi ar ôl ei farw, yn orgraff ac atalnodi’r llyfr hwnnw, gan drwsio dim ond gwallau amlwg y sgan. "
             "Ni roddir cyfieithiad: mae’r arweiniad Cymraeg yn egluro pob cerdd."),
     links=[("text-edward-thomas-words-roads.html", "Edward Thomas’s Words and Roads", "Words a Roads gan Edward Thomas"),
            ("person-hedd-wyn.html", "Hedd Wyn", "Hedd Wyn"),
@@ -86,7 +86,7 @@ P = dict(
         "## Arras",
         "Edward Thomas went to France with the Artillery in February 1917.[[cite:" + _K + "dwb]] On 9 April 1917, the first day of the battle of Arras, he was killed by a shell blast.[[cite:" + _K + "poets," + _K + "dwb]] The Cymraeg article in the Dictionary of Welsh Biography says simply that he was killed on the field of battle.[[cite:" + _K + "dwbcy]]",
         "The National Library of Wales keeps his War Diary of 1917, NLW MS 24030, as well as the manuscript of his poems of 1914 and 1915, NLW MS 24122B.[[cite:" + _K + "dwb]] Poems came out in October 1917, and was reprinted in November and again in December of the same year.[[cite:" + _K + "p17]]",
-        "A second book, Last Poems, followed from the same publisher in 1918, and in 1920 all his poems were gathered in the Collected Poems, with a foreword by Walter de la Mare. The poet who had spent nearly twenty years writing about other men’s books thus had three books of his own poems in print within three years of his death, all of them after it.[[cite:" + _K + "dwb," + _K + "cp20]]",
+        "Only one small book of his poems, Six Poems, had been printed in his lifetime, in 1916, under the name Edward Eastaway. After Poems came Last Poems from the same publisher in 1918, and in September 1920 all his poems were gathered in the Collected Poems, with a foreword by Walter de la Mare. The poet who had spent nearly twenty years writing about other men’s books thus had three more books of his own poems in print within three years of his death.[[cite:" + _K + "dwb," + _K + "cp20]]",
         "## Two Poets of 1917",
         "Wales lost two poets to the war that year. On 31 July 1917, less than four months after Edward Thomas fell, Hedd Wyn of Yr Ysgwrn, Trawsfynydd, was killed at the battle of Pilkem Ridge. When his pen name, Fleur-de-lis, was called at the National Eisteddfod at Birkenhead on 6 September 1917, it was announced that he was dead.[[cite:" + _K + "heddwyn]]",
         "One wrote in Cymraeg, the other in English; one was a shepherd of Meirionnydd, the other a Londoner of Tredegar and Newport blood. Both wrote of the fields they loved while the war called them away from them, and the poems of both were printed after their deaths: Hedd Wyn’s Cerddi’r Bugail in 1918, Edward Thomas’s Poems in 1917 and Last Poems in 1918.[[cite:" + _K + "heddwyn," + _K + "p17]]",
@@ -139,7 +139,7 @@ P = dict(
         "## Arras",
         "Aeth Edward Thomas i Ffrainc gyda’r Magnelwyr ym mis Chwefror 1917.[[cite:" + _K + "dwb]] Ar 9 Ebrill 1917, diwrnod cyntaf brwydr Arras, fe’i lladdwyd gan ffrwydrad siel.[[cite:" + _K + "poets," + _K + "dwb]] Dywed yr erthygl Gymraeg yn y Bywgraffiadur yn syml iddo gael ei ladd ar faes y frwydr.[[cite:" + _K + "dwbcy]]",
         "Mae Llyfrgell Genedlaethol Cymru yn cadw ei Ddyddiadur Rhyfel 1917, LlGC 24030, yn ogystal â llawysgrif ei gerddi o 1914 a 1915, LlGC 24122B.[[cite:" + _K + "dwb]] Daeth Poems allan ym mis Hydref 1917, ac fe’i hailargraffwyd ym mis Tachwedd ac eto ym mis Rhagfyr yr un flwyddyn.[[cite:" + _K + "p17]]",
-        "Dilynodd ail lyfr, Last Poems, gan yr un cyhoeddwr yn 1918, ac yn 1920 casglwyd ei holl gerddi yn Collected Poems, gyda rhagair gan Walter de la Mare. Felly roedd gan y bardd a dreuliodd bron i ugain mlynedd yn ysgrifennu am lyfrau dynion eraill dri llyfr o’i gerddi ei hun mewn print cyn pen tair blynedd i’w farw, a’r cyfan wedi hynny.[[cite:" + _K + "dwb," + _K + "cp20]]",
+        "Dim ond un llyfr bach o’i gerddi, Six Poems, a argraffwyd yn ystod ei oes, yn 1916, dan yr enw Edward Eastaway. Wedi Poems daeth Last Poems gan yr un cyhoeddwr yn 1918, ac ym mis Medi 1920 casglwyd ei holl gerddi yn Collected Poems, gyda rhagair gan Walter de la Mare. Felly roedd gan y bardd a dreuliodd bron i ugain mlynedd yn ysgrifennu am lyfrau dynion eraill dri llyfr arall o’i gerddi ei hun mewn print cyn pen tair blynedd i’w farw.[[cite:" + _K + "dwb," + _K + "cp20]]",
         "## Dau Fardd 1917",
         "Collodd Cymru ddau fardd i’r rhyfel y flwyddyn honno. Ar 31 Gorffennaf 1917, lai na phedwar mis wedi i Edward Thomas syrthio, lladdwyd Hedd Wyn o’r Ysgwrn, Trawsfynydd, ym mrwydr Cefn Pilkem. Pan alwyd ei ffugenw, Fleur-de-lis, yn Eisteddfod Genedlaethol Penbedw ar 6 Medi 1917, cyhoeddwyd ei fod wedi marw.[[cite:" + _K + "heddwyn]]",
         "Yn Gymraeg yr ysgrifennai’r naill, yn Saesneg y llall; bugail o Feirionnydd oedd y naill, a Llundeiniwr o waed Tredegar a Chasnewydd y llall. Canodd y ddau am y caeau a garent tra galwai’r rhyfel hwy oddi wrthynt, ac argraffwyd cerddi’r ddau wedi eu marw: Cerddi’r Bugail Hedd Wyn yn 1918, Poems Edward Thomas yn 1917 a Last Poems yn 1918.[[cite:" + _K + "heddwyn," + _K + "p17]]",
@@ -184,8 +184,8 @@ P = dict(
                             "https://biography.wales/article/s-EVAN-HUM-1887"),
     },
     refs=[(_PR, "Edward Thomas", "Poems", "Selwyn & Blount, London, 1917",
-           "The first book of his poems, printed in October 1917 and reprinted twice before the end of the year; the source of the five poems on this page.",
-           "Llyfr cyntaf ei gerddi, a argraffwyd ym mis Hydref 1917 ac a ailargraffwyd ddwywaith cyn diwedd y flwyddyn; ffynhonnell y pum cerdd ar y dudalen hon.", _P17),
+           "His first posthumous poetry collection, printed in October 1917 and reprinted twice before the end of the year; the source of the five poems on this page.",
+           "Ei gasgliad cyntaf o gerddi ar ôl ei farw, a argraffwyd ym mis Hydref 1917 ac a ailargraffwyd ddwywaith cyn diwedd y flwyddyn; ffynhonnell y pum cerdd ar y dudalen hon.", _P17),
           (_PR, "Edward Thomas", "Collected Poems, with a foreword by Walter de la Mare", "Selwyn & Blount, London, 1920",
            "All his poems in one book, three years after his death.", "Ei holl gerddi mewn un llyfr, dair blynedd wedi ei farw.",
            "https://archive.org/details/collectedpoemswi00thomuoft"),

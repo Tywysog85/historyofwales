@@ -468,7 +468,7 @@ LONG["penycloddiau"] = dict(
         "Tymor prawf oedd y cyntaf, yn 2012. Roedd defaid wedi crafu pantiau yn y rhagfur mewnol, a chofnododd y "
         "tîm y difrod i Cadw a chael bod haenau cynhanesyddol dwfn odano.[[cite:pcl-liverpool]] O hynny ymlaen y prif waith oedd un "
         "ffos hir, agored, tua 118 troedfedd wrth 26, a dorrwyd ar draws yr amddiffynfeydd dwyreiniol o’r pant chwarel y tu mewn, "
-        "drwy’r rhagfur mewnol a’r ffos, at y rhagfur allanol.[[cite:pcl-liverpool]] Roedd ail ardal, tua 40 troedfedd sgwâr, yn "
+        "drwy’r rhagfur mewnol a’r ffos, at y rhagfur allanol.[[cite:pcl-liverpool]] Roedd ail ardal, tua 40 troedfedd wrth 40 troedfedd, yn "
         "cynnwys llwyfan tŷ.[[cite:pcl-liverpool]]",
         "Ychydig o wrthrychau a oroesodd ar y bryn, felly adeiladwyd stori’r gaer o’r haenau eu hunain ac o ddyddiadau "
         "radiocarbon.[[cite:pcl-aonb]] Talwyd am rywfaint o’r dyddio hwnnw gan fore coffi cymunedol yn Llandyrnog.[[cite:pcl-aonb]] "

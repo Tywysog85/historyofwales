@@ -858,7 +858,7 @@ LONG["southern-royal-seats"] = dict(
         "Tua milltir a hanner i’r gogledd o hen Aberafan, ar ymyl ceunant serth Cwm Baglan ac yn agos at hen eglwys Sant "
         "Baglan, mae adfeilion Plas Baglan. Am amser hir fe’i cymerwyd yn dŷ bonheddwr. Dangosodd y Comisiwn Brenhinol mai "
         "castell carreg Cymreig cryf ydoedd, yn sefyll erbyn y drydedd ganrif ar ddeg ac wedi’i sefydlu yn y ddeuddegfed yn "
-        "ôl pob tebyg. Torrai ffos lwyfan tua 21 metr sgwâr, ac yn ei gornel ogledd-orllewinol safai tŵr mawr neu neuadd "
+        "ôl pob tebyg. Torrai ffos lwyfan tua 21 metr wrth 21 metr, ac yn ei gornel ogledd-orllewinol safai tŵr mawr neu neuadd "
         "llawr cyntaf, 17 metr o hyd a 10 o led, a’i muriau fetr a hanner o drwch. Mae ôl naddu garw ar rai "
         "o’i gerrig nadd a allai bwyntio at y ddeuddegfed ganrif.[[cite:srs-gh-baglan]]",
         "Nid yw’r un cronicl yn ei enwi. Ond yn arolwg 1262 gelwir lle’r arglwydd yn Bagelan, a chredai’r Comisiwn mai o’r "

@@ -61,7 +61,7 @@ FAQ = {
         ("Who was Gildas?",
          "Gildas, called the Wise, was a monk of the Britons, born about AD 500 in Arecluta on the Clyde, the son of Caw; in Welsh he is Gildas fab Caw. He studied at the school of Illtud, taught the clergy of Ireland, founded the monastery of Rhuys in Brittany, and died in 570.",
          "Pwy oedd Gildas?",
-         "Mynach o’r Brythoniaid oedd Gildas, a elwid y Doeth, a aned tua 500 OC yn Arecluta ar afon Clud, yn fab i Caw; Gildas fab Caw yw ef yn Gymraeg. Astudiodd yn ysgol Illtud, dysgodd glerigwyr Iwerddon, sefydlodd fynachlog Rhuys yn Llydaw, a bu farw yn 570."),
+         "Mynach o’r Brythoniaid oedd Gildas, a elwid y Doeth, a aned tua 500 OC yn Arecluta ar afon Clud, yn fab i Gaw; Gildas fab Caw yw ef yn Gymraeg. Astudiodd yn ysgol Illtud, dysgodd glerigwyr Iwerddon, sefydlodd fynachlog Rhuys yn Llydaw, a bu farw yn 570."),
         ("What does Gildas say about the battle of Badon?",
          "He tells of the siege of Badon Hill, ‘almost the last great slaughter’ of the enemy, and of the peace that followed. Ifor Williams read his words to mean that Badon was fought in the year of Gildas’s own birth, and that the victory was won by Arthur, according to credible testimony.",
          "Beth mae Gildas yn ei ddweud am frwydr Baddon?",

@@ -5,9 +5,9 @@ Penyberth, in English and Cymraeg."""
 FAQ = {
     "place-hendy-castle.html": [
         ("What is Hendy Castle?",
-         "Hendy Castle is the Hendy Earthwork, a square enclosure about 25 yards across, built of earth and stone, with a bank on three sides and the river Loughor on the fourth. From outside the bank rises about 12 feet. Cadw places it in the later prehistoric period or the Middle Ages and scheduled it on 9 November 1950.",
+         "Hendy Castle is the Hendy Earthwork, a square enclosure about 25 yards across, built of earth and stone, with a bank on three sides and the river Loughor on the fourth. From outside the bank rises about 12 feet. Cadw places it in the later prehistoric period or the Middle Ages, and it was scheduled on 9 November 1950.",
          "Beth yw Castell yr Hendy?",
-         "Castell yr Hendy yw Gwrthglawdd yr Hendy, clostir sgwâr tua 25 llath ar draws, o bridd a cherrig, gyda chlawdd ar dair ochr ac afon Llwchwr ar y bedwaredd. O’r tu allan mae’r clawdd yn codi tua 12 troedfedd. Mae Cadw yn ei osod yn y cyfnod cynhanesyddol diweddar neu yn yr Oesoedd Canol a’i gofrestru ar 9 Tachwedd 1950."),
+         "Castell yr Hendy yw Gwrthglawdd yr Hendy, clostir sgwâr tua 25 llath ar draws, o bridd a cherrig, gyda chlawdd ar dair ochr ac afon Llwchwr ar y bedwaredd. O’r tu allan mae’r clawdd yn codi tua 12 troedfedd. Mae Cadw yn ei osod yn y cyfnod cynhanesyddol diweddar neu yn yr Oesoedd Canol ac fe’i cofrestrwyd ar 9 Tachwedd 1950."),
         ("What was the commote of Carnwyllion?",
          "Carnwyllion was one of the three commotes of Cantref Eginog in Ystrad Tywi, with Cydweli and Gŵyr, lying along the Loughor. The princes fought for it again and again: Rhys Ieuanc took it in 1215, Rhys Gryg was given it at Aberdyfi in 1216, and the army of Llywelyn ap Gruffudd won its people to his side in 1257.",
          "Beth oedd cwmwd Carnwyllion?",

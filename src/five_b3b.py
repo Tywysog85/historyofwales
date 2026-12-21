@@ -851,7 +851,7 @@ ADD["town:town-llanfihangel-crucorney"] = dict(
         "That evening Coxe joined friends coming back from the ruins of Llanthony for supper on the bank of the Honddu, with the wine "
         "cooled in the clear stream." + _CX,
         "## The parish in 1849",
-        "By 1849, Samuel Lewis wrote, the parish held about 400 people, with the hamlet of Penbiddle, in a valley between the Holy "
+        "By 1849, Samuel Lewis wrote, the parish held about 400 people (from the census of 1841), with the hamlet of Penbiddle, in a valley between the Holy "
         "Mountain and the Black Mountain. Stone was quarried for roads and building, and a tramway and the Hereford road ran through "
         "it. It covered about 2,603 acres, and the living of its church was in the gift of the Queen." + _LC,
         "St Michael’s church had been rebuilt in 1835, all but its tower, chancel and porch, and the Baptists had a chapel in the "
@@ -886,7 +886,7 @@ ADD["town:town-llanfihangel-crucorney"] = dict(
         "Y noson honno ymunodd Coxe â chyfeillion yn dychwelyd o adfeilion Llanthony am swper ar lan Honddu, a’r gwin wedi’i oeri yn y "
         "nant loyw." + _CX,
         "## Y plwyf yn 1849",
-        "Erbyn 1849, meddai Samuel Lewis, roedd tua 400 o bobl yn y plwyf, gyda phentref Penbiddle, mewn dyffryn rhwng y Mynydd "
+        "Erbyn 1849, meddai Samuel Lewis, roedd tua 400 o bobl (yn ôl cyfrifiad 1841) yn y plwyf, gyda phentref Penbiddle, mewn dyffryn rhwng y Mynydd "
         "Sanctaidd a’r Mynydd Du. Cloddid cerrig at ffyrdd ac adeiladu, a rhedai tramffordd a ffordd Henffordd drwyddo. Roedd yn cwmpasu tua 2,603 erw, ac roedd bywoliaeth ei eglwys yn rhodd y Frenhines." + _LC,
         "Roedd eglwys Sant Mihangel wedi’i hailgodi yn 1835, ar wahân i’w thŵr, ei changell a’i phorth, ac roedd gan y Bedyddwyr gapel "
         "yn y plwyf. Drwy’r un dyffryn, heibio’r eglwys, y Llys a’r dafarn, mae’r ffordd yn dal i arwain i fyny i Lanthony a "

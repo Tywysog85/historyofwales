@@ -1455,7 +1455,7 @@ def roman_map():
     for i, (key, en, cy, kind, lat, lon) in enumerate(RW.SITES, 1):
         x, y = xy[key]
         pins += (f'<a href="#rw-{i}" class="ar-pin rw-{kind}"><circle cx="{x:.0f}" cy="{y:.0f}" r="{15 if kind == "legion" else 12}"/>'
-                 f'<text x="{x:.0f}" y="{y + 5:.0f}">{i}</text><title>{e(en)}</title></a>')
+                 f'<text x="{x:.0f}" y="{y + 5:.0f}">{i}</text><title data-cy="{e(cy)}">{e(en)}</title></a>')
         items += f'<li id="rw-{i}" class="rw-{kind}"><b>{bi(en, cy)}</b></li>'
     svg = (f'<svg class="ar-map" viewBox="-10 -10 630 691" role="img" aria-label="Map of Roman forts, roads and towns in Wales‖Map o gaerau, ffyrdd a threfi Rhufeinig yng Nghymru">'
            f'<path class="land" d="{geo["outline"]}"/>{roads}{pins}</svg>')
@@ -1519,7 +1519,7 @@ def arthur_extra():
         if dx or dy:
             pins += f'<circle class="ar-dot" cx="{x0:.0f}" cy="{y0:.0f}" r="3" fill="#d43c34"/><line class="ar-lead" x1="{x0:.0f}" y1="{y0:.0f}" x2="{x:.0f}" y2="{y:.0f}"/>'
         pins += (f'<a href="#ar-{i}" class="ar-pin"><circle cx="{x:.0f}" cy="{y:.0f}" r="13"/>'
-                 f'<text x="{x:.0f}" y="{y + 5:.0f}">{i}</text><title>{e(en)}</title></a>')
+                 f'<text x="{x:.0f}" y="{y + 5:.0f}">{i}</text><title data-cy="{e(cy)}">{e(en)}</title></a>')
         more = f'<a class="wl" href="{link}">{bi(en, cy)}</a>' if link else ""
         items += f'<li id="ar-{i}"{' class="wl-card"' if link else ""}><b>{bi(en, cy)}</b><p>{bi(ten, tcy)}{more}</p></li>'
     svg = (f'<svg class="ar-map" viewBox="-10 -10 630 691" role="img" aria-label="Map of places in Wales linked to Arthur‖Map o leoedd yng Nghymru sy’n gysylltiedig ag Arthur">'
@@ -1667,7 +1667,7 @@ def pin_parts(places, pre, g):
                 pins += f'<circle class="ar-dot" cx="{x0:.0f}" cy="{y0:.0f}" r="3" fill="#d43c34"/><line class="ar-lead" x1="{x0:.0f}" y1="{y0:.0f}" x2="{x:.0f}" y2="{y:.0f}"/>'
             seen.append((x, y))
             pins += (f'<a href="#{pre}-{i}" class="ar-pin"><circle cx="{x:.0f}" cy="{y:.0f}" r="13"/>'
-                     f'<text x="{x:.0f}" y="{y + 5:.0f}">{i}</text><title>{e(en)}</title></a>')
+                     f'<text x="{x:.0f}" y="{y + 5:.0f}">{i}</text><title data-cy="{e(cy)}">{e(en)}</title></a>')
         more = f'<a class="wl" href="{link}">{bi(en, cy)}</a>' if link else ""
         items += f'<li id="{pre}-{i}"{' class="wl-card"' if link else ""}><b>{bi(en, cy)}</b><p>{bi(ten, tcy)}{more}</p></li>'
     return pins, items
@@ -1810,7 +1810,7 @@ def brittany_map():
             pins += f'<circle class="ar-dot" cx="{x0:.0f}" cy="{y0:.0f}" r="3" fill="#d43c34"/><line class="ar-lead" x1="{x0:.0f}" y1="{y0:.0f}" x2="{x:.0f}" y2="{y:.0f}"/>'
         seen.append((x, y))
         pins += (f'<a href="#bz-{i}" class="ar-pin"><circle cx="{x:.0f}" cy="{y:.0f}" r="12"/>'
-                 f'<text x="{x:.0f}" y="{y + 5:.0f}">{i}</text><title>{e(en)}</title></a>')
+                 f'<text x="{x:.0f}" y="{y + 5:.0f}">{i}</text><title data-cy="{e(cy)}">{e(en)}</title></a>')
         more = f'<a class="wl" href="{link}">{bi(en, cy)}</a>' if link else ""
         items += f'<li id="bz-{i}"{' class="wl-card"' if link else ""}><b>{bi(en, cy)}</b><p>{bi(ten, tcy)}{more}</p></li>'
     roads = ""
@@ -2398,6 +2398,10 @@ JOURNEY_TOTAL = len(D.ERAS) + len(D.PEOPLE) + len(D.PLACES) + len(F.STORIES) + l
 STORY = {x["id"]: x for x in F.STORIES}
 
 
+
+KV_CY_ROWS = {"welsh name", "cymraeg name", "in cymraeg", "name in cymraeg", "welsh", "cymraeg", "enw cymraeg"}
+KV_CY = ' class="keep-place"'
+
 def prose(pars, cls="prose", figs=None, hids=None, cy=False):
     # "## " sub-heading, "> quote | source" pull quote, "|| left | right" table row (rows in a run make one table),
     # "!! key" a credited picture: from the long read's own figs={key: Commons tuple} (see lit_fig), or a gallery id
@@ -2421,7 +2425,8 @@ def prose(pars, cls="prose", figs=None, hids=None, cy=False):
             rows.append(a[3:].split(" | ", 1))
             continue
         if rows:
-            out += '<table class="kv"><tbody>' + "".join(f"<tr><th scope=\"row\">{e(r[0])}</th><td>{e(r[-1])}</td></tr>" for r in rows) + "</tbody></table>"
+            # a row that gives the Cymraeg form of a name keeps it (outside audit, 21 Dec 2026, D18: "Welsh name | Ynys Bŷr" became "Caldey Island")
+            out += '<table class="kv"><tbody>' + "".join(f"<tr><th scope=\"row\">{e(r[0])}</th><td{KV_CY if r[0].strip().lower() in KV_CY_ROWS else ''}>{e(r[-1])}</td></tr>" for r in rows) + "</tbody></table>"
             rows = []
         if not a:
             continue
@@ -5688,7 +5693,7 @@ def saints_map(focus=None):
         on = focus is None or any(rr["id"] == focus for _, rr in who)
         ids = " ".join(x["id"] for x, _ in who)
         dots.append((not on, f'<g class="sm-dot{"" if on else " dim"}" tabindex="0" role="button" data-n="{e(n)}" data-en="{e(en or "")}" data-s="{ids}" data-r="{reg["id"]}" style="--c:{reg["col"]}" transform="translate({cx:.1f} {cy:.1f})">'
-                     f'<circle class="h" r="15"/><circle class="d" r="6"/><title>{e(n)}: {e(", ".join(x["en"] for x, _ in who))}</title></g>'))
+                     f'<circle class="h" r="15"/><circle class="d" r="6"/><title data-cy="{e(n)}: {e(", ".join(x.get("cy") or x["en"] for x, _ in who))}">{e(n)}: {e(", ".join(x["en"] for x, _ in who))}</title></g>'))
     dots.sort(key=lambda d: d[0], reverse=True)  # dimmed dots first, so the region's own sit on top
     return (f'<svg class="sm-map" viewBox="-20 -20 640 711" role="group" aria-label="Map of Wales showing the llannau named after the saints‖Map o Gymru yn dangos y llannau a enwyd ar ôl y saint">'
             f'<text class="sea-l" x="40" y="430">{bi("CARDIGAN BAY", "BAE CEREDIGION", "tspan")}</text><text class="sea-l" x="80" y="680">{bi("BRISTOL CHANNEL", "MÔR HAFREN", "tspan")}</text>'
@@ -6596,6 +6601,7 @@ def app_page(path, title, desc, hero_html, section_file, active, skip):
     """A page that reuses the home page's script with only one of its sections (timeline, quiz)."""
     hero_html = PX.dress(path, None, hero_html)
     h = re.sub(r'<header class="hero" id="top">.*?</header>', lambda m: hero_html, _bare_head, count=1, flags=re.S)
+    h = re.sub(r"<script>\n/\* Speed \(8 Dec 2026\).*?</script>\n", "", h, count=1, flags=re.S)  # the home page's land picture is fetched on the home page only (audit 21 Dec 2026, D25)
     h = head_tags(title, desc, path, image=card_for(path, title, desc)) + SEO.ld_script(SEO.page_ld(BASE_URL, path, title, desc, "website", None, hero_html)) + "\n" + h
     # Full Lists box on people.html etc.; then the footer and the page's scripts (a comment once swallowed these, 27 Nov 2026)
     b = "<main>\n" + full_lists_box(path, None) + read(section_file) + "</main>\n" + _body_filled[_body_filled.index("__FOOTER__"):]

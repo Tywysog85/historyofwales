@@ -191,7 +191,7 @@ EVENTS_MORE = [
  # ---------- Modern Wales ----------
  ("modern",1916,0,0,"07-07","Mametz Wood","Coed Mametz",
   "The 38th (Welsh) Division attacks Mametz Wood on the Somme. It takes the wood after five days at a cost of about 4,000 casualties.",
-  "Mae’r 38ain Adran (Gymreig) yn ymosod ar Goed Mametz ar y Somme. Mae’n cipio’r coed ar ôl pum diwrnod ar gost o tua 4,000 o glwyfedigion.",0,"","Battle_of_Mametz_Wood"),
+  "Mae’r 38ain Adran (Gymreig) yn ymosod ar Goed Mametz ar y Somme. Mae’n cipio’r coed ar ôl pum diwrnod, gyda thua 4,000 o’i milwyr wedi’u lladd neu eu clwyfo.",0,"","Battle_of_Mametz_Wood"),
  ("modern",1917,0,0,"09-06","The black chair","Y Gadair Ddu",
   "At the Birkenhead Eisteddfod the winning poet is announced as Hedd Wyn. He had been killed at Passchendaele weeks earlier, and the chair is draped in black.",
   "Yn Eisteddfod Penbedw cyhoeddir mai Hedd Wyn yw’r bardd buddugol. Roedd wedi’i ladd ym Mhasschendaele wythnosau ynghynt, a gorchuddir y gadair â lliain du.",1,"","Hedd_Wyn"),
@@ -414,7 +414,7 @@ PLACES_MORE = [
  dict(id="brynceliddu", en="Bryn Celli Ddu", cy="Bryn Celli Ddu", era="ancient", lat=53.2077, lon=-4.2357, year="c. 3000 BC", ill="dolmen", src="Bryn_Celli_Ddu",
   dEn="A Neolithic passage tomb on Ynys Môn whose passage lines up with sunrise on the longest day of the year.",
   dCy="Beddrod cyntedd Neolithig ar Ynys Môn y mae ei gyntedd yn cyd-fynd â chodiad haul ar ddiwrnod hiraf y flwyddyn."),
- dict(id="mold", en="Bryn yr Ellyllon, Mold", cy="Bryn yr Ellyllon, yr Wyddgrug", era="ancient", lat=53.1660, lon=-3.1400, year="c. 1900 BC", ill="crown", src="Mold_cape",
+ dict(id="mold", en="Bryn yr Ellyllon, Mold", cy="Bryn yr Ellyllon, yr Wyddgrug", era="ancient", lat=53.1671, lon=-3.1332, year="c. 1900 BC", ill="crown", src="Mold_cape",
   dEn="The burial mound where the gold cape of Mold was found in 1833. The cape itself is in the British Museum.",
   dCy="Y twmpath claddu lle cafwyd clogyn aur yr Wyddgrug yn 1833. Mae’r clogyn ei hun yn yr Amgueddfa Brydeinig."),
  dict(id="cerrigbach", en="Llyn Cerrig Bach", cy="Llyn Cerrig Bach", era="ancient", lat=53.2580, lon=-4.5270, year="c. 300 BC – AD 60", ill="stone", src="Llyn_Cerrig_Bach",

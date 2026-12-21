@@ -347,7 +347,7 @@ _c("f23a-cadw-llansteffan", ("Cadw", "Cadw"), "Castell Llansteffan", ("Cadw", "C
     "stone walls, from the late 12th century, enclose an Iron Age promontory fort occupied in 600 BC; its massive "
     "twin-towered gatehouse was built around 1280.",
     "Rheolai Llansteffan groesfan bwysig ar yr afon ac mae ar safle a amddiffynnwyd ers y cyfnod cynhanesyddol; mae ei "
-    "muriau cerrig garw, o ddiwedd y 12fed ganrif, yn amgáu caer bentir o Oes yr Haearn a oedd yn byw ynddi yn 600 CC; "
+    "muriau cerrig garw, o ddiwedd y 12fed ganrif, yn amgáu caer bentir o Oes yr Haearn y bu pobl yn byw ynddi yn 600 CC; "
     "codwyd ei borthdy mawr â dau dŵr tua 1280."),
    "https://cadw.gov.wales/visit/places-to-visit/llansteffan-castle")
 
@@ -411,7 +411,7 @@ ADD["battle:llansteffan"] = dict(
         "## Y castell ar y pentir",
         "Ymladdwyd yr holl warchaeau hynny dros yr un pentir. Dywed Cadw fod Llansteffan yn rheoli croesfan bwysig ar yr "
         "afon a’i fod ar safle a amddiffynnwyd ers y cyfnod cynhanesyddol. Mae ei furiau cerrig garw, o ddiwedd y ddeuddegfed "
-        "ganrif, yn amgáu caer bentir o Oes yr Haearn a oedd yn byw ynddi yn 600 CC, a chodwyd ei borthdy mawr â dau dŵr tua "
+        "ganrif, yn amgáu caer bentir o Oes yr Haearn y bu pobl yn byw ynddi yn 600 CC, a chodwyd ei borthdy mawr â dau dŵr tua "
         "1280.[[cite:f23a-cadw-llansteffan]]",
         "Roedd y groesfan yn bwysig. Ni chafodd Lloyd unrhyw arwydd o bont yng Nghaerfyrddin yn yr Oesoedd Canol cynnar, a "
         "nododd i Gerallt Gymro groesi Tywi ar y fferi yn Llansteffan. Felly cadwodd y castell a ddaliodd Maredudd ifanc yn "

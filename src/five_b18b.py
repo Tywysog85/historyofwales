@@ -223,7 +223,7 @@ ADD["person:iestyn"] = dict(
     en=[
         "## The Church Granted to Llan-faes",
         "From the sea roads of Cornwall and Brittany, Iestyn’s story comes home to his two churches in Gwynedd, and first "
-        "to Llaniestyn in Môn. In 1849 it was a small parish of 275 people, three and a half miles from Beaumaris, set "
+        "to Llaniestyn in Môn. In 1841 it was a small parish of 275 people, three and a half miles from Beaumaris, set "
         "almost in the middle of the headland between Beaumaris Roads and the Irish Sea, with wide views over the Menai "
         "Strait to the south and the open sea to the north. Its name, Samuel Lewis wrote, comes from its church of St "
         "Iestyn, son of Geraint.[[cite:f18b-lewis-llaniestyn-mon]]",
@@ -263,7 +263,7 @@ ADD["person:iestyn"] = dict(
     cy=[
         "## Yr Eglwys a Roddwyd i Lan-faes",
         "O ffyrdd môr Cernyw a Llydaw, daw hanes Iestyn adref at ei ddwy eglwys yng Ngwynedd, ac yn gyntaf at Laniestyn ym "
-        "Môn. Yn 1849 plwyf bach o 275 o bobl ydoedd, tair milltir a hanner o Fiwmares, bron yng nghanol y penrhyn rhwng "
+        "Môn. Yn 1841 plwyf bach o 275 o bobl ydoedd, tair milltir a hanner o Fiwmares, bron yng nghanol y penrhyn rhwng "
         "Angorfa Biwmares a Môr Iwerddon, gyda golygfeydd eang dros Afon Menai i’r de a’r môr agored i’r gogledd. Daw ei "
         "enw, ysgrifennodd Samuel Lewis, o’i eglwys i Sant Iestyn, mab Geraint.[[cite:f18b-lewis-llaniestyn-mon]]",
         "Rhoddwyd yr eglwys, medd Lewis, yn 1243 gan y Tywysog Llywelyn i’r priordy yr oedd newydd ei sefydlu yn "
@@ -917,7 +917,7 @@ _c("f18b-lewis-tregaron", ("Lewis 1849", "Lewis 1849"),
 ADD["town:town-tregaron"] = dict(
     en=[
         "## The Market Town in 1849",
-        "The town of the drovers and of Henry Richard was still a small place when Samuel Lewis described it. In 1849 the "
+        "The town of the drovers and of Henry Richard was still a small place when Samuel Lewis described it. In 1841 the "
         "parish had 2,572 people, 692 of them in the town itself, which stood on the high road from Lampeter to Rhaeadr, "
         "on the little river Berwyn, close to where it meets the Teifi; a new stone bridge had lately been built over the "
         "Berwyn.[[cite:f18b-lewis-tregaron]]",
@@ -956,7 +956,7 @@ ADD["town:town-tregaron"] = dict(
     ],
     cy=[
         "## Y Dref Farchnad yn 1849",
-        "Lle bach oedd tref y porthmyn a Henry Richard o hyd pan ddisgrifiodd Samuel Lewis hi. Yn 1849 roedd gan y plwyf "
+        "Lle bach oedd tref y porthmyn a Henry Richard o hyd pan ddisgrifiodd Samuel Lewis hi. Yn 1841 roedd gan y plwyf "
         "2,572 o bobl, 692 ohonynt yn y dref ei hun, a safai ar y briffordd o Lanbedr i Raeadr, ar afon fach Berwyn, yn "
         "ymyl ei chymer â Theifi; roedd pont garreg newydd wedi’i chodi’n ddiweddar dros Berwyn.[[cite:f18b-lewis-tregaron]]",
         "Cynhelid y farchnad ar ddyddiau Mawrth, am fwyd, hosanau a gwlanen, a gwerthai ffeiriau Mawrth a Mai nwyddau "
@@ -1306,7 +1306,7 @@ ADD["person:tysul"] = dict(
         "Later poets kept his name alive. He is called upon, with many other saints of Wales, in the Ode to King Henry "
         "VII, and Lewis Glyn Cothi names him in his poetry.[[cite:f18b-lbs4-tysul]]",
         "## The Seven Hamlets of Llandysul",
-        "Tysul’s parish on the Teifi was a great one. Samuel Lewis, in 1849, counted 2,957 people on nearly 25,000 acres, "
+        "Tysul’s parish on the Teifi was a great one. Samuel Lewis, in 1849, counted 2,957 people (from the census of 1841) on nearly 25,000 acres, "
         "in two divisions, Is Cerdin and Uwch Cerdin, with the Teifi on the south and the Clettwr running through "
         "it.[[cite:f18b-lewis-llandysul]] The parish was divided into seven hamlets, and in every one of them except the "
         "hamlet of the parish church there had once been a chapel of ease; by the seventeenth century they lay in "
@@ -1346,7 +1346,7 @@ ADD["person:tysul"] = dict(
         "Cadwodd beirdd diweddarach ei enw’n fyw. Gelwir arno, gyda llawer o saint eraill Cymru, yn yr Awdl i’r Brenin Harri "
         "VII, ac mae Lewis Glyn Cothi yn ei enwi yn ei farddoniaeth.[[cite:f18b-lbs4-tysul]]",
         "## Saith Treflan Llandysul",
-        "Roedd plwyf Tysul ar Deifi yn un mawr. Yn 1849 cyfrifodd Samuel Lewis 2,957 o bobl ar bron 25,000 erw, mewn dwy "
+        "Roedd plwyf Tysul ar Deifi yn un mawr. Yn 1849 cyfrifodd Samuel Lewis 2,957 o bobl (yn ôl cyfrifiad 1841) ar bron 25,000 erw, mewn dwy "
         "ran, Is Cerdin ac Uwch Cerdin, gyda Theifi i’r de a Clettwr yn rhedeg drwyddo.[[cite:f18b-lewis-llandysul]] "
         "Rhennid y plwyf yn saith treflan, ac ym mhob un ohonynt ac eithrio treflan eglwys y plwyf bu capel anwes unwaith; "
         "erbyn yr ail ganrif ar bymtheg roeddent yn adfeilion.[[cite:f18b-lbs4-tysul]]",
@@ -1682,7 +1682,7 @@ ADD["event:The National Wool Museum is founded"] = dict(
     en=[
         "## Felindre in 1849",
         "Long before the museum, and before the great mills, the village was a small place in the parish of Penboyr. "
-        "Samuel Lewis, in 1849, found a parish of 1,376 people, bounded by the Teifi on the north and crossed by the "
+        "Samuel Lewis, in 1849, found a parish of 1,376 people (from the census of 1841), bounded by the Teifi on the north and crossed by the "
         "Bargod, with Moelfre hill and the village of Felindre within it.[[cite:f18b-lewis-penboyr]]",
         "Its church was dedicated to Saint Llawddog. The old church had been taken down "
         "and rebuilt from the ground in 1809, at the sole cost of the incumbent, Thomas Beynon, archdeacon of Cardigan, who "
@@ -1721,7 +1721,7 @@ ADD["event:The National Wool Museum is founded"] = dict(
     cy=[
         "## Felindre yn 1849",
         "Ymhell cyn yr amgueddfa, a chyn y melinau mawr, lle bach ym mhlwyf Penboyr oedd y pentref. Yn 1849 cafodd Samuel "
-        "Lewis blwyf o 1,376 o bobl, gyda Theifi’n ffin iddo i’r gogledd a’r Bargod yn ei groesi, a bryn Moelfre a "
+        "Lewis blwyf o 1,376 o bobl (yn ôl cyfrifiad 1841), gyda Theifi’n ffin iddo i’r gogledd a’r Bargod yn ei groesi, a bryn Moelfre a "
         "phentref Felindre ynddo.[[cite:f18b-lewis-penboyr]]",
         "Roedd ei eglwys wedi’i chysegru i Sant Llawddog. Roedd yr hen eglwys wedi’i thynnu i "
         "lawr a’i hailgodi o’r sylfeini yn 1809, ar draul y periglor yn unig, Thomas Beynon, archddiacon Aberteifi, a "
@@ -1804,7 +1804,7 @@ ADD["person:dyfnog"] = dict(
     en=[
         "## The Parish Under Cader yr Arglwyddes",
         "The places that bear Dyfnog’s name are scattered across Wales, but his own parish was a great one. Samuel Lewis, "
-        "in 1849, found Llanrhaeadr yng Nghinmeirch a parish of 2,039 people, fourteen miles long and on average three "
+        "in 1849, found Llanrhaeadr yng Nghinmeirch a parish of 2,039 people (from the census of 1841), fourteen miles long and on average three "
         "wide, three miles south-east of Denbigh on the road to Ruthin.[[cite:f18b-lewis-llanrhaeadr]]",
         "The same limestone that sends Dyfnog’s stream bursting from the hill was quarried all over the parish and burnt "
         "in kilns for the fields. A quarter of a mile west of the church rises Cader yr Arglwyddes, ‘the peeress’s chair’, "
@@ -1842,7 +1842,7 @@ ADD["person:dyfnog"] = dict(
     cy=[
         "## Y Plwyf dan Gader yr Arglwyddes",
         "Mae’r lleoedd sy’n dwyn enw Dyfnog ar wasgar drwy Gymru, ond roedd ei blwyf ei hun yn un mawr. Yn 1849 cafodd "
-        "Samuel Lewis Lanrhaeadr yng Nghinmeirch yn blwyf o 2,039 o bobl, pedair milltir ar ddeg o hyd a thair o led ar "
+        "Samuel Lewis Lanrhaeadr yng Nghinmeirch yn blwyf o 2,039 o bobl (yn ôl cyfrifiad 1841), pedair milltir ar ddeg o hyd a thair o led ar "
         "gyfartaledd, dair milltir i’r de-ddwyrain o Ddinbych ar y ffordd i Ruthun.[[cite:f18b-lewis-llanrhaeadr]]",
         "Cloddid yr un calchfaen sy’n gyrru nant Dyfnog allan o’r bryn ar hyd a lled y plwyf, a’i losgi mewn odynau ar "
         "gyfer y caeau. Chwarter milltir i’r gorllewin o’r eglwys mae Cader yr Arglwyddes yn codi, ac yn y graig oddi "

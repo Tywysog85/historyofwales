@@ -306,7 +306,7 @@ LONG["talley"] = dict(
         "fell.[[cite:g06-cadw-lb-talley,tly-mhe]] In 1933 the ruins were placed in the care of the Commissioners of H.M. Works, "
         "and clearing and strengthening of the remains began.[[cite:g06-cadw-lb-talley,g06-coflein-talley,g04-cadw-talley]]",
         "## The Parish by the Lakes",
-        "In 1849 the parish had 1,068 people, living in two small villages, Talley and Cwmdu, and it held a small fair on 6 "
+        "In 1841 the parish had 1,068 people, living in two small villages, Talley and Cwmdu, and it held a small fair on 6 "
         "August. There had once been five chapels of ease. Two of them were remembered only in the names of small fields, "
         "Mynwent Capel Llanfihangel and Mynwent Capel Crist, the churchyards of St Michael’s and of Christ’s chapel, and the "
         "parish had chapels of the Baptists and the Calvinistic Methodists.[[cite:f23c-lewis-talley]]",
@@ -467,7 +467,7 @@ LONG["talley"] = dict(
         "eglwys.[[cite:g06-cadw-lb-talley,tly-mhe]] Yn 1933 rhoddwyd yr adfeilion yng ngofal Comisiynwyr Gweithfeydd Ei "
         "Fawrhydi, a dechreuwyd clirio a chryfhau’r olion.[[cite:g06-cadw-lb-talley,g06-coflein-talley,g04-cadw-talley]]",
         "## Y Plwyf wrth y Llynnoedd",
-        "Yn 1849 roedd 1,068 o bobl yn y plwyf, yn byw mewn dau bentref bach, Talyllychau a Chwm-du, a chynhelid ffair fach "
+        "Yn 1841 roedd 1,068 o bobl yn y plwyf, yn byw mewn dau bentref bach, Talyllychau a Chwm-du, a chynhelid ffair fach "
         "yno ar 6 Awst. Bu yno unwaith bum capel anwes. Cofid dau ohonynt yn unig yn enwau caeau bach, Mynwent Capel "
         "Llanfihangel a Mynwent Capel Crist, ac roedd gan y plwyf gapeli’r Bedyddwyr a’r Methodistiaid "
         "Calfinaidd.[[cite:f23c-lewis-talley]]",

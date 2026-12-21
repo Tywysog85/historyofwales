@@ -530,7 +530,7 @@ ADD['person:clough-williams-ellis'] = dict(
 ADD['town:town-nelson'] = dict(
     en=[
         '## A Village of Llanfabon',
-        'Long before the handball crowds, Nelson was a village in the old parish of Llanfabon. Samuel Lewis, writing in 1849, described a parish of about 5,000 acres between the Taf on the west and the Rhymni on the east, mountainous and picturesque, with 1,449 people.[[cite:f16a-lewis-llanfabon]]',
+        'Long before the handball crowds, Nelson was a village in the old parish of Llanfabon. Samuel Lewis, writing in 1849, described a parish of about 5,000 acres between the Taf on the west and the Rhymni on the east, mountainous and picturesque, with 1,449 people (from the census of 1841).[[cite:f16a-lewis-llanfabon]]',
         'Its farmers grew more oats than wheat or barley; there were tile works, excellent stone quarries and coal mines, and most of the colliers of Gelligaer, the next parish, lived in Llanfabon. Besides the village of Craig-yr-Berthlwyd it held Quakers’ Yard and Nelson.[[cite:f16a-lewis-llanfabon]]',
         'At the Navigation House the Aberdare canal joined the Glamorganshire canal, and barges were loaded there with coal and iron for the port of Cardiff. The Taff Vale railway passed by Quakers’ Yard, and close by it was joined by the Aberdare railway, approved by an act of 1846.[[cite:f16a-lewis-llanfabon]]',
         'The parish church, dedicated to St Mabon, was an ancient building of nave and chancel, forty-three feet long, with room for about 120 people.[[cite:f16a-lewis-llanfabon]]',
@@ -551,7 +551,7 @@ ADD['town:town-nelson'] = dict(
     ],
     cy=[
         '## Pentref yn Llanfabon',
-        'Ymhell cyn torfeydd y bêl-law, pentref yn hen blwyf Llanfabon oedd Nelson. Disgrifiodd Samuel Lewis, yn 1849, blwyf o tua 5,000 o erwau rhwng afon Taf i’r gorllewin a Rhymni i’r dwyrain, yn fynyddig a phrydferth, â 1,449 o bobl.[[cite:f16a-lewis-llanfabon]]',
+        'Ymhell cyn torfeydd y bêl-law, pentref yn hen blwyf Llanfabon oedd Nelson. Disgrifiodd Samuel Lewis, yn 1849, blwyf o tua 5,000 o erwau rhwng afon Taf i’r gorllewin a Rhymni i’r dwyrain, yn fynyddig a phrydferth, â 1,449 o bobl (yn ôl cyfrifiad 1841).[[cite:f16a-lewis-llanfabon]]',
         'Tyfai ei ffermwyr fwy o geirch nag o wenith neu haidd; yr oedd yno waith teils, chwareli cerrig rhagorol a phyllau glo, ac yn Llanfabon y trigai’r rhan fwyaf o lowyr Gelli-gaer, y plwyf nesaf. Heblaw pentref Craig-yr-Berthlwyd yr oedd ynddo Fynwent y Crynwyr a Nelson.[[cite:f16a-lewis-llanfabon]]',
         'Wrth y Navigation House ymunai camlas Aberdâr â chamlas Morgannwg, a llwythid badau yno â glo a haearn ar gyfer porthladd Caerdydd. Âi rheilffordd Cwm Taf heibio i Fynwent y Crynwyr, a gerllaw ymunai rheilffordd Aberdâr â hi, a gymeradwywyd gan ddeddf yn 1846.[[cite:f16a-lewis-llanfabon]]',
         'Adeilad hynafol o gorff a changell oedd eglwys y plwyf, a gysegrwyd i Sant Mabon, yn dri deg tair troedfedd o hyd, a lle i tua 120 o bobl.[[cite:f16a-lewis-llanfabon]]',
