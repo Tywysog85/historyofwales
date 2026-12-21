@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Stats check from phone screenshots (21 Dec 2026):** long GoatCounter/Search Console screenshots are too small to read whole; crop them into ~1,000 px strips with PIL and read each strip. Tiny-text slugs misread easily ("tathaearn" was talhaearn, "penarth" peniarth): a MISSING from `visited-pages/measure.py` means check the slug, not a dead page. Its "~N" minutes count the whole page, so use `every-page-complete/measure-19dec.tsv` words for those.
 - **Allow-lists must match on Windows too (21 Dec 2026):** a build check that compares `os.path.relpath(...)` with `src/x.py` lines in an allow-list must `.replace(os.sep, "/")`, or the PC (Windows) build stops where the cloud build passes (the 2 PM chieftain stop)
 - **Word sweep that skips quotes (21 Dec 2026):** to replace a word site-wide but keep quotes, test each hit with a ‘/“ open-quote counter on its line (a ’ followed by a letter is an apostrophe), skip `src/library_texts/`, `poems_full/`, `famous_poems/`, `*_text.py` and permission translations (Guto'r Glyn); quotes that run over two string lines need a manual look. Used for `src/chieftain_rule.py`.
 - **Same text in two source files (21 Dec 2026):** a rewoven page (`src/woven_*.py`) often repeats paragraphs still in its old source (`src/event_more_*.py`); grep the sentence across `src/` and fix every copy, EN and CY. Spelling "Camber" in the site's own words; quotes keep "Kamber"; Geoffrey's "Kambria" in translated quotes stays.
