@@ -9,6 +9,14 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-21", "Caldey Island", "Ynys Bŷr",
+     "A new page on Caldey, Ynys Bŷr: the island of Pyr and Samson, the Caldey Stone, the priory with its leaning spire, and the monks who still live there.",
+     "Tudalen newydd am Ynys Bŷr: ynys Pyr a Samson, Carreg Ynys Bŷr, y priordy a’i feindwr gwyrgam, a’r mynaich sy’n byw yno o hyd.",
+     "place-caldey-island.html"),
+    ("2026-12-21", "Llanllugan and Llanllyr Nunneries", "Lleiandai Llanllugan a Llanllŷr",
+     "A new page on the two Cistercian nunneries of medieval Wales: Llanllugan, founded by Maredudd ap Rhobert of Cydewain, and Llanllyr, founded by the Lord Rhys.",
+     "Tudalen newydd am ddau leiandy Sistersaidd Cymru’r Oesoedd Canol: Llanllugan, a sefydlwyd gan Faredudd ap Rhobert o Gedewain, a Llanllŷr, a sefydlwyd gan yr Arglwydd Rhys.",
+     "place-llanllugan-llanllyr.html"),
     ("2026-12-20", 'Lloyd George Elected: the Page Has Grown', 'Ethol Lloyd George: Mae’r Dudalen wedi Tyfu',
      'The page on Lloyd George’s first election has grown into a full story: the Tithe War, Udgorn Rhyddid, his choice as candidate on 20 December 1888, the eighteen votes of 1890 and how he held the Caernarfon Boroughs.',
      'Mae’r dudalen am ethol Lloyd George gyntaf wedi tyfu’n stori lawn: Rhyfel y Degwm, Udgorn Rhyddid, ei ddewis yn ymgeisydd ar 20 Rhagfyr 1888, deunaw pleidlais 1890 a sut y daliodd Fwrdeistrefi Caernarfon.',
