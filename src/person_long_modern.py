@@ -500,7 +500,7 @@ LONG["annie-hughes-griffiths"] = dict(
     en=[
         "Annie Hughes Griffiths of Llangeitho led the great peace appeal of the women of Wales. In 1923 the women of Wales went from door to door gathering 390,296 names on an appeal to the women of America, and in 1924 she carried it across the Atlantic in an oak chest and put it before the President of the United States.[[cite:pm-ahg-conv,pm-ahg-dwb]]",
         "|| Born | 5 April 1873, Cwrt Mawr, Llangeitho, Ceredigion",
-        "|| Office | First president of the Welsh League of Nations Union, 1923",
+        "|| Office | President of the Welsh National Council of the League of Nations Union, 1923",
         "|| The appeal | 390,296 signatures of the women of Wales",
         "|| Journey | New York and Washington, February 1924",
         "|| Died | 7 October 1942, Aberystwyth",
@@ -524,7 +524,7 @@ LONG["annie-hughes-griffiths"] = dict(
     cy=[
         "Arweiniodd Annie Hughes Griffiths o Langeitho apêl heddwch fawr menywod Cymru. Yn 1923 aeth menywod Cymru o ddrws i ddrws i gasglu 390,296 o enwau ar apêl at fenywod America, ac yn 1924 cariodd hi’r apêl dros yr Iwerydd mewn cist dderw a’i gosod gerbron Arlywydd yr Unol Daleithiau.[[cite:pm-ahg-conv,pm-ahg-dwb]]",
         "|| Ganed | 5 Ebrill 1873, Cwrt Mawr, Llangeitho, Ceredigion",
-        "|| Swydd | Llywydd cyntaf Undeb Cynghrair y Cenhedloedd yng Nghymru, 1923",
+        "|| Swydd | Llywydd Cyngor Cenedlaethol Cymru Undeb Cynghrair y Cenhedloedd, 1923",
         "|| Yr apêl | 390,296 o enwau menywod Cymru",
         "|| Taith | Efrog Newydd a Washington, Chwefror 1924",
         "|| Bu farw | 7 Hydref 1942, Aberystwyth",

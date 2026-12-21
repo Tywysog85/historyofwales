@@ -225,11 +225,11 @@ CITES["g16-bbccy-ysgolgymraeg75"] = dict(short=("BBC Cymru Fyw", "BBC Cymru Fyw"
     note=("Ysgol Gymraeg Aberystwyth, the first Welsh school in Wales, founded by Sir Ifan ab Owen Edwards in 1939, celebrated its 75th birthday; its head teacher at the start was Norah Isaac; the school grew until the county council took it over, and so began the network of Welsh schools across Wales; it now has more than 400 pupils.",
           "Dathlodd Ysgol Gymraeg Aberystwyth, yr ysgol Gymraeg gyntaf yng Nghymru, a sefydlwyd gan Syr Ifan ab Owen Edwards yn 1939, ei phen-blwydd yn 75; ei phrifathrawes ar y dechrau oedd Norah Isaac; tyfodd yr ysgol nes i’r Cyngor Sir ei chymryd drosodd, ac felly y dechreuodd y rhwydwaith o ysgolion Cymraeg dros Gymru gyfan; mae ynddi bellach dros 400 o ddisgyblion."),
     url="https://www.bbc.co.uk/cymrufyw/29350922", lang="cy")
-CITES["g16-mls-ysgolgymraeg"] = dict(short=("My Local School", "Fy Ysgol Leol"), t="Ysgol Gymraeg Aberystwyth (school 6672299)",
-    by=("My Local School, Welsh Government", "Fy Ysgol Leol, Llywodraeth Cymru"),
-    note=("A Welsh-medium nursery, infants and junior school on Plascrug Avenue, Aberystwyth, run by Ceredigion; 342 pupils in 2026.",
-          "Ysgol feithrin, babanod ac iau Gymraeg ar Rodfa Plascrug, Aberystwyth, a gynhelir gan Geredigion; 342 o ddisgyblion yn 2026."),
-    url="https://mylocalschool.gov.wales/School/6672299?lang=en", lang="en")
+CITES["g16-mls-ysgolgymraeg"] = dict(short=("Estyn, 2025", "Estyn, 2025"), t="Inspection report: Ysgol Gymraeg Aberystwyth 2025 (school 6672299)",
+    by=("Estyn, His Majesty’s Inspectorate for Education and Training in Wales, May 2025", "Estyn, Arolygiaeth Ei Fawrhydi dros Addysg a Hyfforddiant yng Nghymru, Mai 2025"),
+    note=("A Welsh-medium nursery, infants and junior school on Plascrug Avenue, Aberystwyth, maintained by Ceredigion; inspection begun 17 March 2025; number of pupils on roll 365.",
+          "Ysgol feithrin, babanod ac iau Gymraeg ar Rodfa Plascrug, Aberystwyth, a gynhelir gan Geredigion; dechreuwyd yr arolygiad 17 Mawrth 2025; nifer y disgyblion ar y gofrestr 365."),
+    url="https://estyn.gov.wales/app/uploads/2025/05/Inspection-report-Ysgol-Gymraeg-Aberystwyth-2025-1.pdf", lang="en")
 CITES["g16-bbccy-glanclwyd50"] = dict(short=("BBC Cymru’r Byd", "BBC Cymru’r Byd"), t="Addysg Gymraeg: Dathlu 50 mlynedd",
     by=("BBC Newyddion, 4 September 2006", "BBC Newyddion, 4 Medi 2006"),
     note=("Half a century since the first Welsh secondary school opened: Ysgol Glan Clwyd was founded in Rhyl in 1956 with 94 pupils, under its first head teacher Haydn Thomas, and moved to St Asaph in 1969; its numbers rose to 1,300 before Ysgol y Creuddyn opened in the west of its catchment.",

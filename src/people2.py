@@ -102,6 +102,8 @@ import people2zg as _ZG
 ALL = ALL + _ZG.PEOPLE  # Thomas Jones CH, Thomas Parry, R. T. Jenkins, Percy Thomas, 14 December 2026 (src/people2zg.py)
 import people2zh as _ZH
 ALL = ALL + _ZH.PEOPLE  # Cledwyn Hughes, Nansi Richards, Wynford Vaughan-Thomas, Owain ap Cadwgan, 16 December 2026 (src/people2zh.py)
+import people2zi as _ZI
+ALL = ALL + _ZI.PEOPLE  # Meredith Lloyd of Welshpool, 21 December 2026 (src/people2zi.py)
 import people2z as _Z
 ALL = ALL + _Z.PEOPLE  # Thomas Stephens, Ieuan Gwyllt, Talhaiarn, Allen Raine, Abraham Matthews, David Jones, Dictionary research of 7 December 2026 (src/people2z.py)
 import people2t as _T

@@ -291,7 +291,7 @@ ADD["bran"] = dict(
         "Hopcyn was one of the chief patrons of the bards of the south and a collector of Welsh manuscripts, and the Red Book contains five awdlau that poets sang in his praise. "
         "He was so famous for his knowledge of the old history of the Britons that in 1403 Owain Glyndŵr himself sent for him.[[cite:stenc-bran-b]]",
         "In 1907 the scholar J. Gwenogvryn Evans printed the whole text of the White Book, letter by letter, so that anyone could read Branwen as the scribes of the 1300s wrote it.[[cite:stenc-bran-a]] "
-        "When I read of Brân lying down across the river so that his host could cross over him, I think of these men too: the scribes, the patrons and the copyists, who made themselves a bridge across six hundred years so that his story could reach us.",
+        "Brân lay down across the river so that his host could cross over him, and these men did the same: the scribes, the patrons and the copyists made themselves a bridge across six hundred years so that his story could reach readers today.",
     ],
     cy=[
         "## Y Ddau Lyfr a Gadwodd Hanes Brân",
@@ -304,7 +304,7 @@ ADD["bran"] = dict(
         "Roedd Hopcyn yn un o brif noddwyr beirdd y De ac yn gasglwr llawysgrifau Cymraeg, ac mae’r Llyfr Coch yn cynnwys pum awdl a ganodd beirdd i’w glod. "
         "Roedd mor enwog am ei wybodaeth o hen hanes y Brythoniaid nes i Owain Glyndŵr ei hun anfon amdano yn 1403.[[cite:stenc-bran-b]]",
         "Yn 1907 argraffodd yr ysgolhaig J. Gwenogvryn Evans destun cyfan y Llyfr Gwyn, lythyren wrth lythyren, fel y gallai unrhyw un ddarllen Branwen fel yr ysgrifennodd copïwyr y 1300au hi.[[cite:stenc-bran-a]] "
-        "Pan ddarllenaf am Frân yn gorwedd ar draws yr afon er mwyn i’w lu groesi drosto, rwy’n meddwl am y dynion hyn hefyd: y copïwyr, y noddwyr a’r ysgrifwyr, a wnaeth eu hunain yn bont ar draws chwe chan mlynedd er mwyn i’w hanes ein cyrraedd ni.",
+        "Gorweddodd Brân ar draws yr afon er mwyn i’w lu groesi drosto, a gwnaeth y dynion hyn yr un peth: gwnaeth y copïwyr, y noddwyr a’r ysgrifwyr eu hunain yn bont ar draws chwe chan mlynedd er mwyn i’w hanes gyrraedd darllenwyr heddiw.",
     ],
 )
 
