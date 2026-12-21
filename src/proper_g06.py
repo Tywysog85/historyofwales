@@ -348,7 +348,7 @@ CITES["g06-aber-ysbrydcanu"] = dict(short=("Aberystwyth University", "Prifysgol 
 # ---------- Llansteffan ----------
 CITES["g06-cadw-llansteffan"] = dict(short=_CADW, t="Castell Llansteffan", by=_CADW_BY,
     note=("A headland castle overlooking the Tywi estuary and Carmarthen Bay, in one of the most stunning settings in Wales; it controlled an important river crossing on a site defended since prehistoric times, and its stone walls of the late 12th century enclose an Iron Age promontory fort occupied in 600 BC; its massive twin-towered gatehouse was built about 1280.",
-          "Castell ar bentir uwchben aber Tywi a Bae Caerfyrddin, yn un o leoliadau mwyaf trawiadol Cymru; rheolai groesfan bwysig ar yr afon ar safle a amddiffynnwyd ers cyn hanes, ac mae ei furiau cerrig o ddiwedd y 12g yn amgáu caer bentir o Oes yr Haearn a oedd yn byw ynddi yn 600 CC; codwyd ei borthdy mawr â dau dŵr tua 1280."),
+          "Castell ar bentir uwchben aber Tywi a Bae Caerfyrddin, yn un o leoliadau mwyaf trawiadol Cymru; rheolai groesfan bwysig ar yr afon ar safle a amddiffynnwyd ers cyn hanes, ac mae ei furiau cerrig o ddiwedd y 12g yn amgáu caer bentir o Oes yr Haearn y bu pobl yn byw ynddi yn 600 CC; codwyd ei borthdy mawr â dau dŵr tua 1280."),
     url="https://cadw.gov.wales/visit/places-to-visit/castell-llansteffan", lang="en")
 CITES["g06-cadw-lb-ystyffan"] = dict(short=_CADW, t="Church of St Ystyffan, Llansteffan (listed building 9404, Grade II*)", by=_LB_BY,
     note=("The first church here was probably founded about 650, possibly by St Ystyffan; the Normans rebuilt it soon after about 1112; the present nave is of the 13th century and the transepts of the 15th; listed Grade II* as an exceptionally good restored medieval church.",

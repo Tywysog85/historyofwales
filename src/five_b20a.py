@@ -914,7 +914,7 @@ ADD["person:celer"] = dict(
     en=[
         "## The Parish in the Teifi Valley",
         "The people who came to Celer’s well came to a wide and lovely parish. When Samuel Lewis described Llangeler in "
-        "1849 it had 1,747 people, and it lay in the north-west corner of Carmarthenshire, on the road from Carmarthen to "
+        "1849 it had 1,747 people (from the census of 1841), and it lay in the north-west corner of Carmarthenshire, on the road from Carmarthen to "
         "Cardigan, five miles from Newcastle Emlyn.[[cite:f20a-lewis-llangeler]]",
         "The river Teifi divided it from Cardiganshire on the north. The land rose and fell in gentle hills, taking in part "
         "of the fertile Vale of Teifi with its winding river, and brooks ran among the hills. A few people worked in a slate "
@@ -950,7 +950,7 @@ ADD["person:celer"] = dict(
     cy=[
         "## Y plwyf yn Nyffryn Teifi",
         "I blwyf eang a hyfryd y deuai’r bobl at ffynnon Celer. Pan ddisgrifiodd Samuel Lewis Langeler yn 1849 roedd ganddo "
-        "1,747 o bobl, ac roedd yng nghornel ogledd-orllewinol sir Gaerfyrddin, ar y ffordd o Gaerfyrddin i Aberteifi, bum "
+        "1,747 o bobl (yn ôl cyfrifiad 1841), ac roedd yng nghornel ogledd-orllewinol sir Gaerfyrddin, ar y ffordd o Gaerfyrddin i Aberteifi, bum "
         "milltir o Gastellnewydd Emlyn.[[cite:f20a-lewis-llangeler]]",
         "Gwahanai afon Teifi ef oddi wrth sir Aberteifi i’r gogledd. Codai a disgynnai’r tir yn fryniau tyner, gan gynnwys "
         "rhan o Ddyffryn Teifi ffrwythlon a’i afon droellog, a rhedai nentydd rhwng y bryniau. Gweithiai ychydig o bobl "

@@ -296,13 +296,29 @@
 },
 "quotes": {
 "cy": [
+"Y dryded vlwydyn a chweugeint a mil oed hynny o’r pan gymerth iessu grist gnawt",
+"Y kywiraf o’r kedymdeithyon. A’r dewraf o’r marchogyon. a’r haelaf o’r dynyon",
 "Yn y modd hwn y treithir cydymdeithas Amlyn ac Amig",
+"a c veỻy y teruyna kedymdeithyas amlyn ac amic",
+"a elwit gynt y koet tec",
+"although I have translated and examined them, I have given them no place in these volumes.",
+"ual bleidyeu ymplith swrn o deueit",
+"ual edeu sidan coch",
+"yn y vlwydyn y bu uarw seint bernat a oed abat yng kleros",
 "yn yr amser yr oedd Pepin Hen yn frenin yng ngwlad Ffrainc"
 ],
 "en": [
 "In this way is told the fellowship of Amlyn and Amig",
+"Y dryded vlwydyn a chweugeint a mil oed hynny o’r pan gymerth iessu grist gnawt",
+"Y kywiraf o’r kedymdeithyon. A’r dewraf o’r marchogyon. a’r haelaf o’r dynyon",
+"a c veỻy y teruyna kedymdeithyas amlyn ac amic",
+"a elwit gynt y koet tec",
+"although I have translated and examined them, I have given them no place in these volumes.",
 "in the time when Pepin the Old was king in the land of France",
-"the fellowship of Amlyn and Amig"
+"the fellowship of Amlyn and Amig",
+"ual bleidyeu ymplith swrn o deueit",
+"ual edeu sidan coch",
+"yn y vlwydyn y bu uarw seint bernat a oed abat yng kleros"
 ]
 },
 "refs": [
@@ -320,7 +336,7 @@
 "|| Made | perhaps in the early fourteenth century",
 "|| Opens | ‘In this way is told the fellowship of Amlyn and Amig’"
 ],
-"tail": "40cf925d407447e4",
+"tail": "44afdee66bf3cd3e",
 "text": "682a77e759e00d85"
 },
 "angar-cyfyndawd": {
@@ -2864,12 +2880,33 @@
 "wt-mj-braint": "9d25ba96d5df6118"
 },
 "figs": {
-"braint-poem": "e4a9299097e851db",
+"braint-poem": "66b4938a35324719",
 "ms-braint": "541095f49bd99731"
 },
 "quotes": {
-"cy": [],
-"en": []
+"cy": [
+"CATAMANUS REX SAPIENTISIMUS OPINATISIMUS OMNIUM REGUM",
+"Pan dyfu gatwallawn dros eigyawn iwerdon",
+"When Cadwallon came across the Irish Sea, he established his court again",
+"a dyfod Cymru yn un andaw",
+"gal Edwin ac Eingl"
+],
+"en": [
+"CATAMANUS REX SAPIENTISIMUS OPINATISIMUS OMNIUM REGUM",
+"Pan dyfu gatwallawn dros eigyawn iwerdon",
+"When Cadwallon came across the Irish Sea, he established his court again",
+"a dyfod Cymru yn un andaw",
+"and all his army was either slain or dispersed",
+"and the forces of Cymru with him",
+"every bold defender of the freedom of Wales was hailed as a new Cadwallon",
+"fourteen chief battles for fair Britain, and sixty encounters",
+"holds a place in the forefront of those who have earned the grateful remembrance of the Welsh race by vigorous championship of the national cause",
+"in the twenty second degree",
+"the camp of Cadwallon the famous, on the uplands of Mynydd Digoll, seven months and seven battles each day",
+"the third plague that was reared in Môn",
+"there was no lack of spirit in the defence",
+"with only twelve chosen soldiers, to sue for peace"
+]
 },
 "refs": [
 "08bf9190efc6625f",
@@ -2930,7 +2967,7 @@
 "|| Tlws | corn Brân Galed o’r Gogledd: y ddiod a ddymunid a geid ynddo",
 "|| Treasure | the horn of Brân Galed of the North: whatever drink was wished for was found in it"
 ],
-"tail": "d191f47b0446beeb",
+"tail": "d0bfc173070c6a15",
 "text": "0509d5186cdf6e1d"
 },
 "breiniau-gwyr-powys": {
@@ -24050,14 +24087,14 @@
 "tl-skene2": "6bba845b842b2a58"
 },
 "figs": {
-"tl-rhyfeddaf-na-chiawr": "df79827518526d30"
+"tl-rhyfeddaf-na-chiawr": "2176da0c02238c07"
 },
 "quotes": {
 "cy": [
 "A geisso keluydyt / Bit o iewin y vryt.",
 "A heuyt oe diwed / Gan duw trugared.",
 "Aeth dan eigyawn. / Dan eigawn eithyd",
-"Eithyd oduch gwynt. / Rwg deu grifft ar hunt",
+"Eithyd oduch gwynt. / Rwg deu grifft ar hynt",
 "He broke upon Darius three times in battle",
 "Hewys hayarndawn / Cledyfal anwogawn",
 "To see a sight. / A sight he saw. / The present was not sufficient. / He saw a wonder, / A superiority of lineage with fishes.",

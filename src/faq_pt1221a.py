@@ -3,7 +3,7 @@
 
 FAQ = {
     "text-demensuris.html": [
-        ("How old is the Welsh in De mensuris?",
+        ("How old is the Cymraeg in De mensuris?",
          "It was written in the ninth century in the Welsh part of the book, the Book of Commoneus, whose Easter tables run from 817 to 835. It is among the oldest Welsh writing that survives, and one of the earliest pieces of connected Welsh prose.",
          "Pa mor hen yw’r Gymraeg yn De mensuris?",
          "Fe’i hysgrifennwyd yn y nawfed ganrif yn rhan Gymreig y llyfr, Llyfr Commoneus, y mae ei dablau Pasg yn rhedeg o 817 hyd 835. Mae ymhlith yr ysgrifennu Cymraeg hynaf sydd wedi goroesi, ac yn un o’r darnau cynharaf o ryddiaith Gymraeg gyswllt."),

@@ -173,7 +173,7 @@ ADD["person:gwytherin"] = dict(
         "floorstone to Anthony Powell, and on the south wall a monument to John Price, who died in 1705.[[cite:f10a-cadw-llanvetherine]]",
         "## Gwytherin in the Hills",
         "Far to the north, the other Gwytherin carries the same Latin name of Victorinus into the hills of Denbighshire. "
-        "When Samuel Lewis described it in 1849, it was a mountain parish of 403 people, six miles from Llanrwst. The rivers "
+        "When Samuel Lewis described it in 1849, it was a mountain parish of 403 people (from the census of 1841), six miles from Llanrwst. The rivers "
         "Elwy, Aled and Alwen all rise within it, and the village stands on the Elwy about two miles below its source. Of its "
         "3,559 acres, some 2,000 were open common, and it held three fine lakes, Llyn Alwen, Llyn Moelfre and Llyn Aled.[[cite:f10a-lewis-gwytherin]]",
         "Lewis thought that its church, dedicated to Saint James, might once have belonged to a Saint Gwytherin of the late "
@@ -219,7 +219,7 @@ ADD["person:gwytherin"] = dict(
         "lawr dda i Anthony Powell, ac ar y mur deheuol gofeb i John Price, a fu farw yn 1705.[[cite:f10a-cadw-llanvetherine]]",
         "## Gwytherin yn y bryniau",
         "Ymhell i’r gogledd, mae’r Gwytherin arall yn cario’r un enw Lladin, Victorinus, i fryniau sir Ddinbych. Pan "
-        "ddisgrifiodd Samuel Lewis y lle yn 1849, plwyf mynyddig o 403 o bobl ydoedd, chwe milltir o Lanrwst. Mae afonydd "
+        "ddisgrifiodd Samuel Lewis y lle yn 1849, plwyf mynyddig o 403 o bobl (yn ôl cyfrifiad 1841) ydoedd, chwe milltir o Lanrwst. Mae afonydd "
         "Elwy, Aled ac Alwen i gyd yn tarddu ynddo, a saif y pentref ar Elwy tua dwy filltir islaw ei tharddiad. O’i 3,559 "
         "erw, roedd tua 2,000 yn gomin agored, ac roedd ynddo dri llyn hardd, Llyn Alwen, Llyn Moelfre a Llyn Aled.[[cite:f10a-lewis-gwytherin]]",
         "Credai Lewis y gallai ei eglwys, a gysegrwyd i Sant Iago, fod wedi perthyn unwaith i Sant Gwytherin o ddiwedd y "
@@ -1764,7 +1764,7 @@ ADD["town:town-llanarthne"] = dict(
     en=[
         "## The Vale From Llanarthne",
         "Before there was a garden, there was the view. When Samuel Lewis wrote in 1849, Llanarthne was a parish of 2,171 "
-        "people on the south bank of the Tywi, some 11,000 acres reaching up onto Mynydd Mawr, with between two and three "
+        "people (from the census of 1841) on the south bank of the Tywi, some 11,000 acres reaching up onto Mynydd Mawr, with between two and three "
         "thousand acres of woodland, most of it oak. Its soil, he wrote, was as good as any in Wales.[[cite:f10a-lewis-llanarthney]]",
         "The village, on the road from Carmarthen to Llandeilo, seemed to him to be closed in on every side by lofty hills, "
         "in one of the finest reaches of that beautiful river. From it the eye ran to the shattered walls of Dryslwyn on "
@@ -1802,7 +1802,7 @@ ADD["town:town-llanarthne"] = dict(
     ],
     cy=[
         "## Y dyffryn o Lanarthne",
-        "Cyn bod gardd, roedd yr olygfa. Pan ysgrifennodd Samuel Lewis yn 1849, plwyf o 2,171 o bobl oedd Llanarthne ar lan "
+        "Cyn bod gardd, roedd yr olygfa. Pan ysgrifennodd Samuel Lewis yn 1849, plwyf o 2,171 o bobl (yn ôl cyfrifiad 1841) oedd Llanarthne ar lan "
         "ddeheuol Tywi, rhyw 11,000 erw yn ymestyn i fyny i Fynydd Mawr, gyda rhwng dwy a thair mil o erwau o goed, derw gan "
         "mwyaf. Roedd ei bridd, meddai, cystal ag unrhyw un yng Nghymru.[[cite:f10a-lewis-llanarthney]]",
         "Ymddangosai’r pentref, ar y ffordd o Gaerfyrddin i Landeilo, iddo ef wedi’i gau i mewn ar bob ochr gan fryniau "

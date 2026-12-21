@@ -51,14 +51,14 @@ _RCAHM = ("Royal Commission on Ancient and Historical Monuments in Wales and Mon
 # ---------- shared ----------
 _s("cb12-lewis-barry", "Lewis, Topographical Dictionary", "Lewis, Topographical Dictionary",
    "A Topographical Dictionary of Wales: Barry; Barry Island", *_LEWIS,
-   "Barry is a parish on the shore of the Bristol Channel, 10 miles south-west of Cardiff, with 104 people in 1849; the manor "
+   "Barry is a parish on the shore of the Bristol Channel, 10 miles south-west of Cardiff, with 104 people in 1841; the manor "
    "belonged to the six sons of the late Sir Samuel Romilly; the church is dedicated to St Nicholas; ‘the only memorial of the "
    "ancient castle that stood here, is its gateway, which still remains’. Barry Island is a small islet joined to the mainland "
    "by a narrow isthmus dry at low water, about a mile and a half round and about 300 acres; Barry is supposed to take its name "
    "from St Baruch, who was buried there; in later times it was held by the family of Barri, of whom Giraldus de Barri was the most "
    "distinguished, born at Manorbier; some of the family later settled in Ireland and were ennobled; on the western side of the "
    "island, opposite the ruins of Barry Castle, were faint traces of a similar building and of two ancient chapels.",
-   "Plwyf ar lan Môr Hafren yw’r Barri, 10 milltir i’r de-orllewin o Gaerdydd, gyda 104 o bobl yn 1849; roedd y faenor yn eiddo i "
+   "Plwyf ar lan Môr Hafren yw’r Barri, 10 milltir i’r de-orllewin o Gaerdydd, gyda 104 o bobl yn 1841; roedd y faenor yn eiddo i "
    "chwe mab y diweddar Syr Samuel Romilly; cysegrwyd yr eglwys i Sant Nicolas; ‘yr unig gofeb o’r hen gastell a safai yma yw ei "
    "borth, sy’n aros o hyd’. Ynys fechan yw Ynys y Barri wedi’i chysylltu â’r tir mawr gan wddf cul sy’n sych ar drai, tua milltir "
    "a hanner o’i hamgylch a thua 300 erw; tybir mai o Sant Baruch, a gladdwyd yno, y daw’r enw; yn ddiweddarach daliwyd hi gan "
@@ -775,7 +775,7 @@ LONG["barry-castle"] = dict(
         "Most of the castle that can be seen today is later than the first de Barris. In the reign of Henry III, Clark wrote, a great age of castle building in Wales, many of the strong places of Glamorgan were renewed, and to that reign or the reign of Edward I belong the fine gateways of Neath and Llanblethian ‘and a smaller one at Barry’.[[cite:cb12-clark-morgan]] So in the thirteenth century the little castle was given a proper stone gateway, a sign that its lords still thought it worth keeping strong.",
         "When Leland rode along the coast he came to Aberbarrey, where the little brook met the Severn, about a mile from the mouth of the Sully. The castle of Barry, he wrote, stood about a quarter of a mile beyond the west bank of the brook. ‘This castelle stondith on a litle hil, and most of it is in ruine.’[[cite:cb12-leland-barry]] By then the de Barris were long gone. Its lord was Master St John of Bedfordshire, and before him it had belonged to Maurice St John, uncle of Sir John St John.[[cite:cb12-leland-barry]]",
         "## The Ruin",
-        "In the centuries after Leland the castle went on crumbling. When Samuel Lewis wrote in 1849, Barry was a quiet parish of a hundred and four people, with a small church of St Nicholas and a manor owned by the six sons of Sir Samuel Romilly. ‘The only memorial of the ancient castle that stood here,’ he wrote, ‘is its gateway, which still remains.’[[cite:cb12-lewis-barry]]",
+        "In the centuries after Leland the castle went on crumbling. When Samuel Lewis wrote in 1849, Barry was a quiet parish of a hundred and four people (from the census of 1841), with a small church of St Nicholas and a manor owned by the six sons of Sir Samuel Romilly. ‘The only memorial of the ancient castle that stood here,’ he wrote, ‘is its gateway, which still remains.’[[cite:cb12-lewis-barry]]",
         "Then everything changed around it. The great dock was built, and the island was joined to the mainland and covered with houses.[[cite:cb12-gerald-barry]] The town that grew up kept the name the island had given to the castle, and the castle had given to Gerald.",
         "-> town-barry.html | The town of Barry",
         "-> event-barry-docks-open.html | Barry Docks open",
@@ -818,7 +818,7 @@ LONG["barry-castle"] = dict(
         "Mae’r rhan fwyaf o’r castell sydd i’w weld heddiw yn ddiweddarach na’r teulu de Barri cyntaf. Yn nheyrnasiad Harri III, ysgrifennodd Clark, oes fawr codi cestyll yng Nghymru, adnewyddwyd llawer o amddiffynfeydd Morgannwg, ac i’r deyrnasiad honno neu deyrnasiad Edward I y perthyn pyrth gwych Castell-nedd a Llanfleiddan ‘ac un llai yn y Barri’.[[cite:cb12-clark-morgan]] Felly yn y drydedd ganrif ar ddeg cafodd y castell bach borth carreg iawn, arwydd bod ei arglwyddi’n dal i’w ystyried yn werth ei gadw’n gryf.",
         "Pan farchogodd Leland ar hyd yr arfordir daeth i Aberbarrey, lle cyfarfyddai’r nant fach â Hafren, tua milltir o aber Sili. Safai castell y Barri, meddai, tua chwarter milltir y tu hwnt i lan orllewinol y nant. ‘This castelle stondith on a litle hil, and most of it is in ruine.’[[cite:cb12-leland-barry]] Erbyn hynny roedd teulu de Barri wedi hen fynd. Ei arglwydd oedd Meistr St John o Swydd Bedford, a chyn hynny bu’n eiddo i Maurice St John, ewythr Syr John St John.[[cite:cb12-leland-barry]]",
         "## Yr Adfail",
-        "Yn y canrifoedd wedi Leland aeth y castell yn ei flaen i ddadfeilio. Pan ysgrifennodd Samuel Lewis yn 1849, plwyf tawel o gant a phedwar o bobl oedd y Barri, gydag eglwys fach Sant Nicolas a maenor yn eiddo i chwe mab Syr Samuel Romilly. ‘Yr unig gofeb o’r hen gastell a safai yma,’ ysgrifennodd, ‘yw ei borth, sy’n aros o hyd.’[[cite:cb12-lewis-barry]]",
+        "Yn y canrifoedd wedi Leland aeth y castell yn ei flaen i ddadfeilio. Pan ysgrifennodd Samuel Lewis yn 1849, plwyf tawel o gant a phedwar o bobl (yn ôl cyfrifiad 1841) oedd y Barri, gydag eglwys fach Sant Nicolas a maenor yn eiddo i chwe mab Syr Samuel Romilly. ‘Yr unig gofeb o’r hen gastell a safai yma,’ ysgrifennodd, ‘yw ei borth, sy’n aros o hyd.’[[cite:cb12-lewis-barry]]",
         "Yna newidiodd popeth o’i gwmpas. Codwyd y doc mawr, a chysylltwyd yr ynys â’r tir mawr a’i gorchuddio â thai.[[cite:cb12-gerald-barry]] Cadwodd y dref a dyfodd yr enw a roddodd yr ynys i’r castell, ac a roddodd y castell i Gerallt.",
         "-> town-barry.html | Tref y Barri",
         "-> event-barry-docks-open.html | Agor Dociau’r Barri",

@@ -242,7 +242,7 @@ _s("cb05-cartae-cohs", "Clark, Cartae Glamorgan", "Clark, Cartae Glamorgan",
    "Cartae et alia munimenta … de Glamorgancia, vol. III, p. 1335 (note on the Coh family)", *_CART,
    "Res Coh, who witnessed a charter in 1138, granted to Margam lands that had belonged to Ketherech in the territory of "
    "Newcastle, and with his brothers Roger, Cradoc, Ketherech and Wronu land between the Garw and the Ogmore; ‘The "
-   "Newcastle grant was confirmed by Morgan ab Cradoc, the overlord’; the name Coh may come from the Welsh ‘coch’.",
+   "Newcastle grant was confirmed by Morgan ab Cradoc, the overlord’; the name Coh may come from the Cymraeg word ‘coch’.",
    "Rhoddodd Res Coh, a fu’n dyst i siarter yn 1138, diroedd i Fargam a fu’n eiddo i Ketherech yn nhiriogaeth y Castell "
    "Newydd, a chyda’i frodyr Roger, Cradoc, Ketherech a Gronw dir rhwng Garw ac Ogwr; ‘Cadarnhawyd rhodd y Castell Newydd "
    "gan Forgan ap Caradog, y pen arglwydd’; efallai mai o’r gair Cymraeg ‘coch’ y daw’r enw Coh.",

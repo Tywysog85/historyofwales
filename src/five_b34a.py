@@ -596,7 +596,7 @@ ADD["person:pedrog"] = dict(
         "The poets kept his name too. An ode to King Henry VII in the Iolo Manuscripts calls on the saints of the island "
         "to guard King Harri, and among Beuno, Padrig, Dwynwen and Padarn it names Pedrog.[[cite:lm-iolo-harri]]",
         "## Llanbedrog in 1849",
-        "When Samuel Lewis described Llanbedrog in 1849, it was a parish of 512 people on the north-western shore of "
+        "When Samuel Lewis described Llanbedrog in 1849, it was a parish of 512 people (from the census of 1841) on the north-western shore of "
         "Cardigan Bay, near St Tudwal’s Roads, 4 miles south-west of Pwllheli, with a small but secure bay that gave good "
         "anchorage. The village lay in a beautiful valley among the hills, and on one of them, partly in Llangian, was a "
         "walled well called Ffynnon Dduw, God’s Well, whose waters were once valued for rheumatism; the people of the "
@@ -635,7 +635,7 @@ ADD["person:pedrog"] = dict(
         "Cadwodd y beirdd ei enw hefyd. Mae awdl i’r Brenin Harri VII yn Llawysgrifau Iolo yn galw ar saint yr ynys i "
         "warchod y Brenin Harri, ac ymhlith Beuno, Padrig, Dwynwen a Phadarn mae’n enwi Pedrog.[[cite:lm-iolo-harri]]",
         "## Llanbedrog yn 1849",
-        "Pan ddisgrifiodd Samuel Lewis Lanbedrog yn 1849, roedd yn blwyf o 512 o bobl ar lan ogledd-orllewinol Bae "
+        "Pan ddisgrifiodd Samuel Lewis Lanbedrog yn 1849, roedd yn blwyf o 512 o bobl (yn ôl cyfrifiad 1841) ar lan ogledd-orllewinol Bae "
         "Ceredigion, ger Ffordd Sant Tudwal, 4 milltir i’r de-orllewin o Bwllheli, gyda bae bach ond diogel a roddai "
         "angorfa dda. Gorweddai’r pentref mewn dyffryn hardd ymysg y bryniau, ac ar un ohonynt, yn rhannol yn Llangian, "
         "roedd ffynnon â mur o’i chwmpas o’r enw Ffynnon Dduw, y bu parch mawr gynt i’w dyfroedd at y gwynegon; arferai "

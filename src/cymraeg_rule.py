@@ -95,6 +95,8 @@ RULES = [   # (name, pattern, replacement); order matters
     ("the Welsh = the text (2)", re.compile(r"\b([Tt])he Welsh(?= (?:of (?:each|every) (?:poem|song|text|line|verse|stanza|englyn|charm|cure|remedy)"
                                             r"|on (?:this|these|that) pages?\b|of the (?:lawbook|(?:later|earlier|old|first|second|two|three|four|five|six) (?:\w+ )?(?:songs?|poems?|books?|texts?|lawbooks?|manuscripts?))"
                                             r"|with [^.;:]{0,40}?translation))"), r"\1he Cymraeg text"),
+    # the language, not the people (outside audit, 21 Dec 2026, D14): "hear the Welsh of a thousand years ago", "learn the Welsh of the Middle Ages"
+    ("hear the Welsh", re.compile(r"\b(hear|hearing|learn|learning|study|studying|speak|speaking|understand|scraped away) the Welsh(?= of\b|\s*[.,;:!?)]|\s*$)"), r"\1 the Cymraeg"),
     # the people
     ("the Welsh (people)", re.compile(r"(?<!edited )(?<!translated )(?<!printed )(?<!read )(?<!copied )\b([Tt])he Welsh(?!-)" + PEOPLE_NEXT), r"\1he Cymry"),
     ("Welshmen", re.compile(r"\b(?<!The )(?<!’)Welshmen\b"), "Cymry"),
@@ -218,7 +220,19 @@ def fix_html(html, page="", skip_ranges=(), first=False):
             parts.append(s)
             return
         pieces, quote = _split_quotes(s, quote)
-        parts.append("".join(firsts(fix_text(p, page)) if ok else p for p, ok in pieces))
+        out = []
+        for j, (p, ok) in enumerate(pieces):
+            if not ok:
+                out.append(p)
+                continue
+            # "Welsh" just before a quoted word describes it ("the Welsh ‘Bantams’", "the Welsh ‘teulu’"), never the people
+            # (outside audit, 21 Dec 2026, D14): it stays as written; the text can say "the Cymraeg word ‘teulu’" itself
+            tail = re.search(r"Welsh(\s*)$", p) if j + 1 < len(pieces) and pieces[j + 1][0][:1] in "‘“" else None
+            if tail:
+                out.append(firsts(fix_text(p[:tail.start()], page)) + p[tail.start():])
+            else:
+                out.append(firsts(fix_text(p, page)))
+        parts.append("".join(out))
 
     for m in TAG.finditer(html):
         if m.start() > pos:

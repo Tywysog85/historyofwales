@@ -685,7 +685,7 @@ ADD["town:town-pontardawe"] = dict(
 ADD["person:teyrnog"] = dict(
     en=[
         "## Llandyrnog in 1849",
-        "Whether or not the saint of Clones and the saint of the Vale of Clwyd were one man, it is in Dyffryn Clwyd that Teyrnog’s name has been kept alive longest, in the parish that bears it. Samuel Lewis, writing in 1849, described Llandyrnog as a parish three miles east of Denbigh, with 645 people, beautifully placed in the fertile and picturesque Vale of Clwyd.[[cite:f16b-lewis-llandyrnog]]",
+        "Whether or not the saint of Clones and the saint of the Vale of Clwyd were one man, it is in Dyffryn Clwyd that Teyrnog’s name has been kept alive longest, in the parish that bears it. Samuel Lewis, writing in 1849, described Llandyrnog as a parish three miles east of Denbigh, with 645 people (from the census of 1841), beautifully placed in the fertile and picturesque Vale of Clwyd.[[cite:f16b-lewis-llandyrnog]]",
         "The parish ran about three and a half miles one way and three the other. Much of it was a mountain common with heather on its summit, while the hills and lower ground were divided into fields of corn and meadow, and the river Clwyd passed along its lower end. The soil was mostly sand and clay, swampy in places, and wheat and barley were the chief crops. In 1748 Henry Powell left a hundred pounds to apprentice one or two boys of the parish each year.[[cite:f16b-lewis-llandyrnog]]",
         "The living was held by the Bishop of Bangor. It had been given to the bishops at the Reformation, Lewis explained, in place of the mortuaries, the old payments made at a death, which had been paid to them throughout the deanery of Dyffryn Clwyd.[[cite:f16b-lewis-llandyrnog]]",
         "## A Church of the Time of Henry VII",
@@ -699,7 +699,7 @@ ADD["person:teyrnog"] = dict(
     ],
     cy=[
         "## Llandyrnog yn 1849",
-        "Pa un bynnag ai’r un gŵr oedd sant Clones a sant Dyffryn Clwyd ai peidio, yn Nyffryn Clwyd y cadwyd enw Teyrnog yn fyw hwyaf, yn y plwyf sy’n ei ddwyn. Disgrifiodd Samuel Lewis, yn ysgrifennu yn 1849, Landyrnog fel plwyf dair milltir i’r dwyrain o Ddinbych, gyda 645 o bobl, mewn lle hyfryd yn Nyffryn Clwyd ffrwythlon a hardd.[[cite:f16b-lewis-llandyrnog]]",
+        "Pa un bynnag ai’r un gŵr oedd sant Clones a sant Dyffryn Clwyd ai peidio, yn Nyffryn Clwyd y cadwyd enw Teyrnog yn fyw hwyaf, yn y plwyf sy’n ei ddwyn. Disgrifiodd Samuel Lewis, yn ysgrifennu yn 1849, Landyrnog fel plwyf dair milltir i’r dwyrain o Ddinbych, gyda 645 o bobl (yn ôl cyfrifiad 1841), mewn lle hyfryd yn Nyffryn Clwyd ffrwythlon a hardd.[[cite:f16b-lewis-llandyrnog]]",
         "Ymestynnai’r plwyf tua thair milltir a hanner un ffordd a thair y ffordd arall. Comin mynydd oedd llawer ohono gyda grug ar ei gopa, tra rhennid y bryniau a’r tir isel yn gaeau ŷd a dolydd, a llifai afon Clwyd ar hyd ei waelod. Tywod a chlai oedd y pridd gan mwyaf, yn gorsiog mewn mannau, a gwenith a haidd oedd y prif gnydau. Yn 1748 gadawodd Henry Powell gan punt i brentisio un neu ddau o fechgyn y plwyf bob blwyddyn.[[cite:f16b-lewis-llandyrnog]]",
         "Esgob Bangor a ddaliai’r fywoliaeth. Fe’i rhoddwyd i’r esgobion adeg y Diwygiad, eglurodd Lewis, yn lle’r mortuaries, yr hen daliadau a wneid adeg marwolaeth, a delid iddynt drwy holl ddeoniaeth Dyffryn Clwyd.[[cite:f16b-lewis-llandyrnog]]",
         "## Eglwys o oes Harri VII",

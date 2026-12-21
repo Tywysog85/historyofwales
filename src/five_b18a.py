@@ -728,7 +728,7 @@ ADD["person:d-j-williams"] = dict(
         "taught Welsh.[[cite:pm-djw-dwb]]",
         "## The Parish of Llansawel",
         "The square mile of his stories lay in the old parish of Llansawel, where he was born. Samuel Lewis described it in "
-        "1849: a parish eleven miles north of Llandeilo on the road to Lampeter, with 982 people in the hamlets of Edwinsford, "
+        "1849: a parish eleven miles north of Llandeilo on the road to Lampeter, with 982 people (from the census of 1841) in the hamlets of Edwinsford, "
         "Genol, Glyn and Wen. It lay pleasantly on the little river Cothi and one of its streams, each crossed by a neat "
         "bridge, and its land was for the most part enclosed and well farmed.[[cite:f18a-lewis-llansawel]]",
         "The old market had long been given up, but four fairs were still held every year, and the parish had a chapel of the "
@@ -768,7 +768,7 @@ ADD["person:d-j-williams"] = dict(
         "Cymraeg.[[cite:pm-djw-dwb]]",
         "## Plwyf Llansawel",
         "Yn hen blwyf Llansawel, lle cafodd ei eni, yr oedd milltir sgwâr ei straeon. Disgrifiodd Samuel Lewis ef yn 1849: "
-        "plwyf un filltir ar ddeg i’r gogledd o Landeilo ar y ffordd i Lanbedr Pont Steffan, gyda 982 o bobl yn nhrefi "
+        "plwyf un filltir ar ddeg i’r gogledd o Landeilo ar y ffordd i Lanbedr Pont Steffan, gyda 982 o bobl (yn ôl cyfrifiad 1841) yn nhrefi "
         "Edwinsford, Genol, Glyn a Wen. Gorweddai’n braf ar afon fach Cothi ac un o’i nentydd, pob un â phont dwt drosti, ac "
         "roedd ei dir gan mwyaf wedi’i amgáu a’i ffermio’n dda.[[cite:f18a-lewis-llansawel]]",
         "Roedd yr hen farchnad wedi hen beidio, ond cynhelid pedair ffair bob blwyddyn o hyd, ac roedd gan y plwyf gapel y "
@@ -912,7 +912,7 @@ ADD["person:mike-peters"] = dict(
         "Wales’.[[cite:b3g-lloyd-1263]] The Brut remembers it simply: Llywelyn destroyed the castles of Degannwy and Caer "
         "Faelan.[[cite:b3g-brut-1263]]",
         "## The Village by the Waterfall",
-        "Samuel Lewis found 892 people in Dyserth in 1849. The few remains of the castle crowned a limestone rock half a mile "
+        "Samuel Lewis found 892 people (from the census of 1841) in Dyserth in 1849. The few remains of the castle crowned a limestone rock half a mile "
         "from the village, with a wide view over the Irish Sea and the Vale of Clwyd, and in the siege Einion, son of Rhirid "
         "Flaidd, was slain; a cross was raised where he fell, and its carved shaft was later built into a stile of the "
         "churchyard.[[cite:t3d-lewis-dyserth]]",
@@ -950,7 +950,7 @@ ADD["person:mike-peters"] = dict(
         "Wales’.[[cite:b3g-lloyd-1263]] Mae’r Brut yn ei gofio’n syml: dinistriodd Llywelyn gestyll Degannwy a Chaer "
         "Faelan.[[cite:b3g-brut-1263]]",
         "## Y pentref wrth y rhaeadr",
-        "Cafodd Samuel Lewis 892 o bobl yn Nyserth yn 1849. Coronai ychydig olion y castell graig galch hanner milltir o’r "
+        "Cafodd Samuel Lewis 892 o bobl (yn ôl cyfrifiad 1841) yn Nyserth yn 1849. Coronai ychydig olion y castell graig galch hanner milltir o’r "
         "pentref, gyda golygfa eang dros Fôr Iwerddon a Dyffryn Clwyd, ac yn y gwarchae lladdwyd Einion fab Rhirid Flaidd; "
         "codwyd croes lle syrthiodd, ac yn ddiweddarach adeiladwyd ei choes gerfiedig i mewn i gamfa’r fynwent.[[cite:t3d-lewis-dyserth]]",
         "Roedd rhaeadr hardd ger yr eglwys, a fwydid o Ffynnon Asaph yng Nghwm, er bod y nant wedi’i throi o’r neilltu i "

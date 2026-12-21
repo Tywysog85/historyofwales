@@ -323,7 +323,7 @@ LONG["town-llangrannog"] = dict(rich=True, en=[
     "Carreg Bica, a rock by the sea here, is one of the names of the shore set down on the Llangrannog Topographical Map in 2019.[[cite:g06-hpn-carregbica]]",
 ], cy=[
     "Llangrannog, ar arfordir Ceredigion, yw pentref y bardd a’r meistr morwr Cranogwen a gwersyll yr Urdd.[[cite:pi-cran-dwb,g06-bbc-cran2018,ma-llangrannog-urdd]]",
-    "|| Gwersyll cyntaf yr Urdd | haf 1932[[cite:ma-llangrannog-urdd]]",
+    "|| Gwersyll cyntaf yr Urdd yn Llangrannog | haf 1932[[cite:ma-llangrannog-urdd]]",
     "|| Geni Cranogwen | 1839[[cite:pi-cran-dwb]]",
     "|| Poblogaeth | 775 (2011)[[cite:g06-citypop-llangrannog]]",
     "## Cranogwen",

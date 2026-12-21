@@ -403,7 +403,7 @@ ADD["person:phil-campbell"] = dict(
 ADD["person:eleri"] = dict(
     en=[
         "## A Parish of Three Rivers",
-        "Eleri’s church stands high in the hills, and the parish around it is still the one he knew. Samuel Lewis, in 1849, found Gwytherin six miles east-south-east of Llanrwst, a parish of 403 people where the Elwy, the Aled and the Alwen rise, with the village on the Elwy about two miles below its source, and three lakes, Llyn Alwen, Llyn Moelfre and Llyn Aled.[[cite:f10a-lewis-gwytherin]]",
+        "Eleri’s church stands high in the hills, and the parish around it is still the one he knew. Samuel Lewis, in 1849, found Gwytherin six miles east-south-east of Llanrwst, a parish of 403 people (from the census of 1841) where the Elwy, the Aled and the Alwen rise, with the village on the Elwy about two miles below its source, and three lakes, Llyn Alwen, Llyn Moelfre and Llyn Aled.[[cite:f10a-lewis-gwytherin]]",
         "Lewis still knew the story of Eleri’s house. He wrote that Gwenfrewi put herself under the protection of St Elerius here, finding a convent of nuns under Theonia, where she took the veil and later became abbess, and that the church had held the remains of Theonia and of Gwenfrewi, whose wooden chest was still kept there.[[cite:f10a-lewis-gwytherin]]",
         "## The Stones in the Churchyard",
         "In the churchyard, Lewis wrote, four upright stones marked Gwenfrewi’s grave, and one of them was inscribed.[[cite:f10a-lewis-gwytherin]] The early inscribed stone of Gwytherin reads ‘Vinnemagli fili Senemagli’, the stone of Vinnemaglus son of Senemaglus.[[cite:f10a-lbs-gwenfrewi]]",
@@ -418,7 +418,7 @@ ADD["person:eleri"] = dict(
     ],
     cy=[
         "## Plwyf y tair afon",
-        "Saif eglwys Eleri yn uchel yn y bryniau, a’r plwyf o’i chwmpas yw’r un a adnabu ef o hyd. Cafodd Samuel Lewis, yn 1849, Wytherin chwe milltir i’r dwyrain-de-ddwyrain o Lanrwst, plwyf o 403 o bobl lle tardd Elwy, Aled ac Alwen, a’r pentref ar lan Elwy tua dwy filltir islaw ei tharddiad, a thri llyn, Llyn Alwen, Llyn Moelfre a Llyn Aled.[[cite:f10a-lewis-gwytherin]]",
+        "Saif eglwys Eleri yn uchel yn y bryniau, a’r plwyf o’i chwmpas yw’r un a adnabu ef o hyd. Cafodd Samuel Lewis, yn 1849, Wytherin chwe milltir i’r dwyrain-de-ddwyrain o Lanrwst, plwyf o 403 o bobl (yn ôl cyfrifiad 1841) lle tardd Elwy, Aled ac Alwen, a’r pentref ar lan Elwy tua dwy filltir islaw ei tharddiad, a thri llyn, Llyn Alwen, Llyn Moelfre a Llyn Aled.[[cite:f10a-lewis-gwytherin]]",
         "Roedd Lewis yn dal i wybod hanes tŷ Eleri. Ysgrifennodd i Wenfrewi ei rhoi ei hun dan nawdd Sant Elerius yma, gan gael lleiandy dan Theonia, lle cymerodd y fêl a dod yn abades wedyn, a bod yr eglwys wedi dal gweddillion Theonia a Gwenfrewi, y cedwid eu cist bren yno o hyd.[[cite:f10a-lewis-gwytherin]]",
         "## Y meini yn y fynwent",
         "Yn y fynwent, meddai Lewis, roedd pedwar maen unionsyth yn nodi bedd Gwenfrewi, ac roedd arysgrif ar un ohonynt.[[cite:f10a-lewis-gwytherin]] Mae carreg arysgrifedig gynnar Gwytherin yn darllen ‘Vinnemagli fili Senemagli’, carreg Vinnemaglus fab Senemaglus.[[cite:f10a-lbs-gwenfrewi]]",

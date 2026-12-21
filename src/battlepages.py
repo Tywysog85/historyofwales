@@ -133,20 +133,45 @@ def _see(b, pre):
 NOT_SITE = {"pilckem", "bosworth", "edgecote"}  # fought outside Wales: the place they name (a poet's home, a march, a lord's castle) is not the battlefield
 
 
+# Where each battle was fought, in words, when the place page it links to is only a related place (audit, 21 Dec 2026, D01:
+# Campstone Hill was sending visitors to Machynlleth). The location row shows this; the related place keeps its own card.
+WHERE = {
+    "campstone": ("Campstone Hill, near Grosmont", "Bryn Campstone, ger y Grysmwnt"),
+    "mon987": ("Anglesey", "Môn"),
+    "colbymoor": ("Colby Moor, near Wiston", "Rhos Colby, ger Cas-wis"),
+    "ynyslannog": ("Puffin Island", "Ynys Seiriol"),
+    "moelydon": ("Menai Strait", "Y Fenai"),
+    "flemings1108": ("The cantref of Rhos, Dyfed", "Cantref Rhos, Dyfed"),
+    "rhydygroes": ("A ford of the Severn near Welshpool", "Rhyd ar afon Hafren ger y Trallwng"),
+    "rebecca": ("Tollgates in west Wales", "Tollbyrth yng ngorllewin Cymru"),
+    "hereford": ("Hereford", "Henffordd"), "hereford760": ("Hereford", "Henffordd"),
+    "aberystwyth1282": ("Aberystwyth Castle and the town", "Castell Aberystwyth a’r dref"),
+}
+NEAR = 0.075   # a linked place counts as the battlefield only within about 5 miles of where the battle was fought
+
+
+def _dist(b, p):
+    lat, lon = b["geo"]
+    return ((p["lat"] - lat) ** 2 + ((p["lon"] - lon) * 0.61) ** 2) ** .5
+
+
 def place_of(b):
-    """The place page of a battle: one it names, else the nearest place within about 2 miles of where it was fought."""
+    """The place page where a battle was fought: one it names within about 5 miles, else the nearest place within about
+    2 miles. A named place further off (or any, for a battle with no known spot) is only related: see related_of()."""
     P = g["PLACE"]
-    if b["id"] in NOT_SITE or b["id"] in BATTLE_SITE:
+    if b["id"] in NOT_SITE or b["id"] in BATTLE_SITE or not b["geo"]:
         return None
     for pid in _see(b, "place-"):
-        if pid in P:
+        if pid in P and _dist(b, P[pid]) < NEAR:
             return P[pid]
-    if b["geo"]:
-        lat, lon = b["geo"]
-        best = min(P.values(), key=lambda p: (p["lat"] - lat) ** 2 + ((p["lon"] - lon) * 0.61) ** 2)
-        if ((best["lat"] - lat) ** 2 + ((best["lon"] - lon) * 0.61) ** 2) ** .5 < 0.027:
-            return best
-    return None
+    best = min(P.values(), key=lambda p: _dist(b, p))
+    return best if _dist(b, best) < 0.027 else None
+
+
+def related_of(b):
+    """Place pages a battle names that are not where it was fought (shown as "Related place", with no directions)."""
+    P, here = g["PLACE"], place_of(b)
+    return [P[pid] for pid in _see(b, "place-") if pid in P and P[pid] is not here]
 
 
 def people_of(b):
@@ -357,6 +382,9 @@ def mini_map(b):
             f'<figcaption>{bi("Where it was fought", "Lle’r ymladdwyd hi")} · <a href="battles.html#b-{b["id"]}">{bi("All the battles on the map", "Yr holl frwydrau ar y map")} →</a></figcaption></figure>')
 
 
+CATEGORY = {"roses", "civil", "risings", "abroad"}  # AGAINST groups that name a kind of war, not an enemy
+
+
 def _glance(b, place, ev):
     """The facts at the top, as long-read fact rows ("|| left | right")."""
     WIN = g["RP"].WIN
@@ -364,14 +392,20 @@ def _glance(b, place, ev):
     vs_cy = ", ".join(BT.AGAINST[v][1] for v in b["vs"])
     en = [f"|| When | {b['dEn']}"]
     cy = [f"|| Pryd | {b['dCy']}"]
-    if place:
+    if b["id"] in WHERE:
+        en.append(f"|| Where | {WHERE[b['id']][0]}")
+        cy.append(f"|| Ble | {WHERE[b['id']][1]}")
+    elif place:
         en.append(f"|| Where | {place['en']}")
         cy.append(f"|| Ble | {place['cy']}")
     elif b["id"] in BATTLE_SITE:
         en.append(f"|| Where | {BATTLE_SITE[b['id']]['where'][0]}")
         cy.append(f"|| Ble | {BATTLE_SITE[b['id']]['where'][1]}")
-    en += [f"|| Who fought | {b['sEn']}", f"|| Against | {vs}", f"|| How it ended | {WIN[b['win']][0]}"]
-    cy += [f"|| Pwy a ymladdodd | {b['sCy']}", f"|| Yn erbyn | {vs_cy}", f"|| Sut y daeth i ben | {WIN[b['win']][1]}"]
+    # audit 21 Dec 2026 (D12): a category ("Risings and protests") is not an opponent, and "Battle or rising" is not a result
+    ag_en, ag_cy = ("Category", "Categori") if set(b["vs"]) & CATEGORY else ("Against", "Yn erbyn")
+    end_en, end_cy = ("Type of event", "Math o ddigwyddiad") if b["win"] == "o" else ("How it ended", "Sut y daeth i ben")
+    en += [f"|| Who fought | {b['sEn']}", f"|| {ag_en} | {vs}", f"|| {end_en} | {WIN[b['win']][0]}"]
+    cy += [f"|| Pwy a ymladdodd | {b['sCy']}", f"|| {ag_cy} | {vs_cy}", f"|| {end_cy} | {WIN[b['win']][1]}"]
     return en, cy
 
 
@@ -474,11 +508,15 @@ def battle_page(b, have):
         st = BATTLE_SITE[b["id"]]
         main += section(f'<div class="venue"><p><b>{bi(st["en"], st["cy"])}</b> · <a href="{st["town"]}">{bi(st["tEn"], st["tCy"])}</a></p></div>',
                         "Where it happened", "Lle digwyddodd")
+    rel = related_of(b)
+    if rel:
+        main += section(f'<div class="era-places">{"".join(g["place_tile"](p) for p in rel)}</div>',
+                        "Related place" if len(rel) == 1 else "Related places", "Lle cysylltiedig" if len(rel) == 1 else "Lleoedd cysylltiedig")
     if people:
         main += section(f'<div class="people">{"".join(g["plaque"](p) for p in people)}</div>', "The people", "Y bobl")
     RP = g["RP"]
     RP._titles()
-    more = [s for s in b["see"] if not s.startswith(("person-", "place-" if place else "person-")) and s != f"battles.html#b-{b['id']}"]
+    more = [s for s in b["see"] if not s.startswith(("person-", "place-")) and s != f"battles.html#b-{b['id']}"]
     chips = RP.link_chips(more, have)
     if chips:
         chips = _LINK.sub(lambda m: href(m.group(1)) if m.group(1) in SLUG else m.group(0), chips)
@@ -573,7 +611,8 @@ def for_place(pl):
         if (pl["id"], b["id"]) in CONNECTED:
             continue
         if b["id"] not in NOT_SITE and f'place-{pl["id"]}.html' in b["see"]:
-            out.append(b)
+            if b["geo"] and _dist(b, pl) < NEAR:
+                out.append(b)
         elif b["geo"] and b["id"] not in BATTLE_SITE:
             lat, lon = b["geo"]
             if ((pl["lat"] - lat) ** 2 + ((pl["lon"] - lon) * 0.61) ** 2) ** .5 < 0.027:

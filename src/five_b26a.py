@@ -25,7 +25,7 @@ _WCDU = "https://archive.org/details/a-welsh-classical-dictionary-people-in-hist
 
 # ---------------------------------------------------------------- Lewis
 _c("f26a-lewis-aber", _LS, "Aber, or Aber-Gwyngregyn, in A Topographical Dictionary of Wales", _LEWIS,
-   ("A parish of 556 people in 1849, anciently a residence of the native princes of North Wales; from Aber "
+   ("A parish of 556 people in 1841, anciently a residence of the native princes of North Wales; from Aber "
     "Llywelyn the Great sent his princess to Conwy to intercede with her father King John; Llywelyn ap Gruffudd "
     "made it his principal residence, able either to retire into the mountains or to take ship in the bay; the "
     "village lies near the Lafan sands at the end of a glen a mile and a half long, with the rock of Maes-y-Gaer "
@@ -35,7 +35,7 @@ _c("f26a-lewis-aber", _LS, "Aber, or Aber-Gwyngregyn, in A Topographical Diction
     "half, four of them sands that may be walked at low water, though since the suspension bridge at Bangor opened "
     "in 1826 few carriages cross; a station on the Holyhead railway; the church of St Bodfan, spacious, with a good "
     "square tower, greatly improved in 1811.",
-    "Plwyf o 556 o bobl yn 1849, gynt yn breswylfa i dywysogion brodorol Gogledd Cymru; o Aber yr anfonodd "
+    "Plwyf o 556 o bobl yn 1841, gynt yn breswylfa i dywysogion brodorol Gogledd Cymru; o Aber yr anfonodd "
     "Llywelyn Fawr ei dywysoges i Gonwy i eiriol â’i thad y Brenin John; gwnaeth Llywelyn ap Gruffudd ef yn brif "
     "breswylfa iddo, gan allu naill ai encilio i’r mynyddoedd neu fynd ar long yn y bae; saif y pentref ger Traeth "
     "Lafan ar ben glyn milltir a hanner o hyd, gyda chraig Maes-y-Gaer a rhaeadr y mae ei chwymp isaf yn disgyn yn "
@@ -47,7 +47,7 @@ _c("f26a-lewis-aber", _LS, "Aber, or Aber-Gwyngregyn, in A Topographical Diction
    "https://www.british-history.ac.uk/topographical-dict/wales/pp1-12")
 
 _c("f26a-lewis-cwmhir", _LS, "Abbey Cwm Hîr, in A Topographical Dictionary of Wales", _LEWIS,
-   ("A parish of 589 people in 1849, its name meaning ‘the abbey in the long dingle’; the abbey of St Mary was "
+   ("A parish of 589 people in 1841, its name meaning ‘the abbey in the long dingle’; the abbey of St Mary was "
     "designed for sixty Cistercian brethren; at the Dissolution the house had only three monks and a revenue of "
     "£28 17s. 4d.; in the 37th year of Henry VIII the site was granted to Walter Henley and John Williams, passing "
     "later to the Fowler family and to Thomas Wilson, who built a house in the Elizabethan style with materials "
@@ -56,7 +56,7 @@ _c("f26a-lewis-cwmhir", _LS, "Abbey Cwm Hîr, in A Topographical Dictionary of W
     "the ground holds fragments of richly carved freestone with details as perfect as when first carved; the parish "
     "of 7,000 acres was until recently the upper part of Llanbister, to which the church of Cwm Hir was a chapel of "
     "ease; St Mary’s church had 120 sittings.",
-    "Plwyf o 589 o bobl yn 1849, a’i enw’n golygu ‘yr abaty yn y cwm hir’; cynlluniwyd abaty Mair i drigain o "
+    "Plwyf o 589 o bobl yn 1841, a’i enw’n golygu ‘yr abaty yn y cwm hir’; cynlluniwyd abaty Mair i drigain o "
     "frodyr Sistersaidd; adeg y Diddymu dim ond tri mynach oedd yn y tŷ a’i incwm yn £28 17s. 4c.; ym "
     "mlwyddyn 37 Harri VIII rhoddwyd y safle i Walter Henley a John Williams, ac aeth wedyn i deulu Fowler ac i "
     "Thomas Wilson, a gododd dŷ yn null Elisabeth â deunydd o’r adfeilion; darnau o bedair wal yr eglwys "
@@ -67,7 +67,7 @@ _c("f26a-lewis-cwmhir", _LS, "Abbey Cwm Hîr, in A Topographical Dictionary of W
    "https://www.british-history.ac.uk/topographical-dict/wales/pp1-12")
 
 _c("f26a-lewis-llanberis", _LS, "Llanberis (Llan-Beris), in A Topographical Dictionary of Wales", _LEWIS,
-   ("A parish of 1,024 people in 1849, named from its church of St Peris, who is said to have lived in this "
+   ("A parish of 1,024 people in 1841, named from its church of St Peris, who is said to have lived in this "
     "sequestered spot with Padarn, whose cell stood in a meadow between Dolbadarn Castle and the Dolbadarn Inn; "
     "half of Snowdon is in the parish; the village has only three or four houses with an inn; the vale is five "
     "miles long, with no more than eighty or a hundred acres of arable land, oats the only grain; Llyn Peris is a "
@@ -81,7 +81,7 @@ _c("f26a-lewis-llanberis", _LS, "Llanberis (Llan-Beris), in A Topographical Dict
     "restored from 1848 under Henry Kennedy; the well of St Peris near the church is enclosed with a wall; the "
     "Gorphwysfa, ‘resting-place’, at the head of the pass is the highest point of the new road, looking down the "
     "pass of Llanberis.",
-    "Plwyf o 1,024 o bobl yn 1849, wedi’i enwi o’i eglwys i Sant Peris, y dywedir iddo fyw yn y fan neilltuedig "
+    "Plwyf o 1,024 o bobl yn 1841, wedi’i enwi o’i eglwys i Sant Peris, y dywedir iddo fyw yn y fan neilltuedig "
     "hon gyda Phadarn, yr oedd ei gell mewn dôl rhwng Castell Dolbadarn a Gwesty Dolbadarn; mae hanner yr Wyddfa yn "
     "y plwyf; dim ond tri neu bedwar tŷ a gwesty sydd yn y pentref; mae’r dyffryn yn bum milltir o hyd, heb fwy "
     "nag wyth deg neu gant o erwau o dir âr, a cheirch yr unig ŷd; mae Llyn Peris yn filltir o hyd a chwarter "
@@ -97,7 +97,7 @@ _c("f26a-lewis-llanberis", _LS, "Llanberis (Llan-Beris), in A Topographical Dict
    "https://www.british-history.ac.uk/topographical-dict/wales/pp493-505")
 
 _c("f26a-lewis-carnarvon", _LS, "Carnarvon (Caer-yn-Arfon), in A Topographical Dictionary of Wales", _LEWIS,
-   ("A sea-port, borough and market town of 8,001 people in 1849, the county town; a charter of Llywelyn ab "
+   ("A sea-port, borough and market town of 8,001 people in 1841, the county town; a charter of Llywelyn ab "
     "Iorwerth to the priory of Penmon is dated from Carnarvon in 1221, and Gerald of Wales mentions the place in "
     "1188; for the castle, stone from the walls of Segontium was used, limestone brought from Anglesey and gritstone "
     "from near Vaenol, both carried by the Menai; the Eagle Tower was roofed in November 1316, floored in February "
@@ -110,7 +110,7 @@ _c("f26a-lewis-carnarvon", _LS, "Carnarvon (Caer-yn-Arfon), in A Topographical D
     "coasting trade, of 51,226 tons with 3,500 men; a breakwater at Llanddwyn Point, seven miles off, with two "
     "beacons, and harbour offices on the slate quay; a broad terrace under the wall from the Eagle Tower along the Menai made "
     "a promenade with a view of Anglesey at high water; the principal market was on Saturday, with others almost daily.",
-    "Porthladd, bwrdeistref a thref farchnad o 8,001 o bobl yn 1849, tref y sir; mae siarter Llywelyn ab Iorwerth "
+    "Porthladd, bwrdeistref a thref farchnad o 8,001 o bobl yn 1841, tref y sir; mae siarter Llywelyn ab Iorwerth "
     "i briordy Penmon wedi’i dyddio o Gaernarfon yn 1221, ac mae Gerallt Gymro yn sôn am y lle yn 1188; i’r castell "
     "defnyddiwyd cerrig o furiau Segontium, calchfaen o Fôn a grutfaen o gyffiniau’r Faenol, a’r ddau’n cael eu "
     "cario ar y Fenai; towyd Tŵr yr Eryr ym mis Tachwedd 1316, rhoddwyd llawr iddo ym mis Chwefror 1317 a gosod "
@@ -126,7 +126,7 @@ _c("f26a-lewis-carnarvon", _LS, "Carnarvon (Caer-yn-Arfon), in A Topographical D
    "https://www.british-history.ac.uk/topographical-dict/wales/pp202-228")
 
 _c("f26a-lewis-newtown", _LS, "Newtown, in A Topographical Dictionary of Wales", _LEWIS,
-   ("A newly created borough and market town of about 7,000 people in 1849 with its suburb in Llanllwchaiarn, risen "
+   ("A newly created borough and market town of about 7,000 people in 1841 with its suburb in Llanllwchaiarn, risen "
     "into importance through its flannel; the manufacture was first brought in about sixty years before, at first "
     "no more than ten pieces a week, but the fineness of the Welsh wool, the softness of the Severn water and the "
     "skill of the masters in finishing made Newtown flannel of unrivalled excellence, employing some thousands in "
@@ -134,7 +134,7 @@ _c("f26a-lewis-newtown", _LS, "Newtown, in A Topographical Dictionary of Wales",
     "the market from Welshpool, and was brought in from Radnor, Merioneth, Shropshire, Cardigan, Flint and Denbigh; "
     "the western branch of the Montgomeryshire canal, eight miles from Garthmill, opened on 1 March 1819, with a "
     "basin 300 feet long; the Long Bridge of three arches over the Severn was finished in 1827.",
-    "Bwrdeistref newydd a thref farchnad o tua 7,000 o bobl yn 1849 gyda’i maestref yn Llanllwchaiarn, a ddaeth "
+    "Bwrdeistref newydd a thref farchnad o tua 7,000 o bobl yn 1841 gyda’i maestref yn Llanllwchaiarn, a ddaeth "
     "yn bwysig drwy ei gwlanen; dygwyd y gwaith i mewn gyntaf tua thrigain mlynedd ynghynt, heb fod yn fwy na deg "
     "darn yr wythnos ar y dechrau, ond gwnaeth manylder gwlân Cymru, meddalwch dŵr Hafren a medr y meistri wrth "
     "orffen y brethyn wlanen y Drenewydd yn ddigymar, gan gyflogi rhai miloedd yn y dref a’r cylch; gwerthid y "
@@ -709,7 +709,7 @@ ADD["place:garthcelyn"] = dict(
         "The sands were also a road. The ferry from Aber to Beaumaris was four and a half miles, and four of those miles were firm sand that could be walked at low water. Travellers went that way for centuries, until the suspension bridge at Bangor opened in 1826; after that, Lewis noted, few carriages were taken over the sands, though walkers still crossed.[[cite:f26a-lewis-aber]]",
         "## The Falls and the Church of Bodfan",
         "Behind the village the glen runs a mile and a half into the mountains, with the tall wooded rock of Maes-y-Gaer on one side. At its head a stream comes down from a hollow in the hills in two great falls: the upper one broken by rocks into many torrents, the lower dropping in one broad sheet from more than sixty feet. These are the falls that still draw visitors up the path from the village today.[[cite:f26a-lewis-aber]]",
-        "In the village stood the parish church of Saint Bodfan, a spacious church with a good square tower, much improved in 1811, and in 1849 the parish had 556 people and a station on the new Holyhead railway. The princes were long gone, but the place they loved kept its saint, its sands and its falls, and the memory of the court where Llywelyn ap Gruffudd and his people gave their answer to Canterbury.[[cite:f26a-lewis-aber]]",
+        "In the village stood the parish church of Saint Bodfan, a spacious church with a good square tower, much improved in 1811, and in 1849 the parish had 556 people (from the census of 1841) and a station on the new Holyhead railway. The princes were long gone, but the place they loved kept its saint, its sands and its falls, and the memory of the court where Llywelyn ap Gruffudd and his people gave their answer to Canterbury.[[cite:f26a-lewis-aber]]",
     ],
     cy=[
         "## Llys brenhinol Arllechwedd",
@@ -723,7 +723,7 @@ ADD["place:garthcelyn"] = dict(
         "Roedd y tywod hefyd yn ffordd. Roedd y fferi o Aber i Fiwmares yn bedair milltir a hanner, a phedair o’r milltiroedd hynny’n dywod cadarn y gellid ei gerdded ar drai. Âi teithwyr y ffordd honno am ganrifoedd, nes agor y bont grog ym Mangor yn 1826; wedi hynny, sylwodd Lewis, ychydig o gerbydau a âi dros y tywod, er bod cerddwyr yn dal i groesi.[[cite:f26a-lewis-aber]]",
         "## Y rhaeadr ac eglwys Bodfan",
         "Y tu ôl i’r pentref rhed y glyn filltir a hanner i’r mynyddoedd, gyda chraig uchel goediog Maes-y-Gaer ar un ochr. Ar ei ben daw nant i lawr o bant yn y bryniau mewn dau gwymp mawr: yr uchaf wedi’i dorri gan greigiau’n llawer llifeiriant, a’r isaf yn disgyn yn un llen lydan o fwy na thrigain troedfedd. Dyma’r rhaeadr sy’n dal i ddenu ymwelwyr i fyny’r llwybr o’r pentref heddiw.[[cite:f26a-lewis-aber]]",
-        "Yn y pentref safai eglwys y plwyf i Sant Bodfan, eglwys eang gyda thŵr sgwâr da, wedi’i gwella’n fawr yn 1811, ac yn 1849 roedd 556 o bobl yn y plwyf a gorsaf ar reilffordd newydd Caergybi. Roedd y tywysogion wedi hen fynd, ond cadwodd y lle a garent ei sant, ei dywod a’i raeadr, a’r cof am y llys lle rhoes Llywelyn ap Gruffudd a’i bobl eu hateb i Gaergaint.[[cite:f26a-lewis-aber]]",
+        "Yn y pentref safai eglwys y plwyf i Sant Bodfan, eglwys eang gyda thŵr sgwâr da, wedi’i gwella’n fawr yn 1811, ac yn 1849 roedd 556 o bobl (yn ôl cyfrifiad 1841) yn y plwyf a gorsaf ar reilffordd newydd Caergybi. Roedd y tywysogion wedi hen fynd, ond cadwodd y lle a garent ei sant, ei dywod a’i raeadr, a’r cof am y llys lle rhoes Llywelyn ap Gruffudd a’i bobl eu hateb i Gaergaint.[[cite:f26a-lewis-aber]]",
     ],
 )
 
@@ -737,7 +737,7 @@ ADD["person:peris"] = dict(
         "The parish was wide and wild. Half of Snowdon lay within it, and the narrow vale ran for five miles between mountains whose tops were often in the clouds. There were rich meadows on the valley floor, but no more than eighty or a hundred acres of ploughland, and oats were the only grain the people grew.[[cite:f26a-lewis-llanberis]]",
         "## The Quarrymen of Llanberis",
         "By Lewis’s day the valley of the saint had become a valley of slate. The great Dinorwig quarry, across the boundary of Llanberis and Llanddeiniolen, gave work to about two thousand men and sent out nearly a hundred thousand tons of slate a year, in nine different colours. A railway of about eight miles, built in 1843, ran beside the lakes to carry the slate down to the Menai.[[cite:f26a-lewis-llanberis]]",
-        "Yet in 1849 the village of Llanberis itself was still only three or four houses and an inn, in a parish of 1,024 people. The quarrymen kept a British school at Dinorwig for the children of both parishes, and there were two Calvinistic Methodist chapels and one Independent chapel, each with its Sunday school.[[cite:f26a-lewis-llanberis]]",
+        "Yet in 1849 the village of Llanberis itself was still only three or four houses and an inn, in a parish of 1,024 people (from the census of 1841). The quarrymen kept a British school at Dinorwig for the children of both parishes, and there were two Calvinistic Methodist chapels and one Independent chapel, each with its Sunday school.[[cite:f26a-lewis-llanberis]]",
         "## The Resting-Place on the Pass",
         "Lewis followed the road up the pass to the place that still bears the saint’s name. Just above Bwlch-yr-Eisteddfa, where Snowdon suddenly bursts into view, he came to the Gorffwysfa, ‘the resting-place’, at the head of the pass and the highest point of the new road. From there he looked down the pass of Llanberis, with the two lakes far below and the tower of Dolbadarn between them.[[cite:f26a-lewis-llanberis]]",
         "So the traveller of 1849 stood where Edward Lhuyd had seen a man walk round the cairn, and where the people of the valley believed Peris rested after the steep climb. Near the church below, Lewis noted, the well of Saint Peris was still there, now closed in by a wall, and still remembered for the cures it had given.[[cite:f26a-lewis-llanberis]]",
@@ -751,7 +751,7 @@ ADD["person:peris"] = dict(
         "Roedd y plwyf yn eang a gwyllt. Roedd hanner yr Wyddfa ynddo, a rhedai’r dyffryn cul am bum milltir rhwng mynyddoedd yr oedd eu copaon yn aml yn y cymylau. Roedd dolydd breision ar lawr y dyffryn, ond dim mwy nag wyth deg neu gant o erwau o dir âr, a cheirch oedd yr unig ŷd a dyfai’r bobl.[[cite:f26a-lewis-llanberis]]",
         "## Chwarelwyr Llanberis",
         "Erbyn dydd Lewis roedd dyffryn y sant wedi troi’n ddyffryn llechi. Rhoddai chwarel fawr Dinorwig, ar draws y ffin rhwng Llanberis a Llanddeiniolen, waith i tua dwy fil o ddynion ac anfonai allan bron gan mil o dunelli o lechi’r flwyddyn, mewn naw lliw gwahanol. Rhedai rheilffordd o tua wyth milltir, a godwyd yn 1843, ar hyd glan y llynnoedd i gario’r llechi i lawr at y Fenai.[[cite:f26a-lewis-llanberis]]",
-        "Eto yn 1849 dim ond tri neu bedwar tŷ a gwesty oedd pentref Llanberis ei hun, mewn plwyf o 1,024 o bobl. Cadwai’r chwarelwyr ysgol Frutanaidd yn Ninorwig i blant y ddau blwyf, ac roedd dau gapel gan y Methodistiaid Calfinaidd ac un gan yr Annibynwyr, a’i ysgol Sul gan bob un.[[cite:f26a-lewis-llanberis]]",
+        "Eto yn 1849 dim ond tri neu bedwar tŷ a gwesty oedd pentref Llanberis ei hun, mewn plwyf o 1,024 o bobl (yn ôl cyfrifiad 1841). Cadwai’r chwarelwyr ysgol Frutanaidd yn Ninorwig i blant y ddau blwyf, ac roedd dau gapel gan y Methodistiaid Calfinaidd ac un gan yr Annibynwyr, a’i ysgol Sul gan bob un.[[cite:f26a-lewis-llanberis]]",
         "## Yr orffwysfa ar y bwlch",
         "Dilynodd Lewis y ffordd i fyny’r bwlch at y fan sy’n dal i ddwyn enw’r sant. Ychydig uwchlaw Bwlch-yr-Eisteddfa, lle daw’r Wyddfa’n sydyn i’r golwg, daeth at y Gorffwysfa ar ben y bwlch, man uchaf y ffordd newydd. Oddi yno edrychodd i lawr Bwlch Llanberis, gyda’r ddau lyn ymhell islaw a thŵr Dolbadarn rhyngddynt.[[cite:f26a-lewis-llanberis]]",
         "Felly safai teithiwr 1849 lle gwelsai Edward Lhuyd ŵr yn cerdded o amgylch y garnedd, a lle credai pobl y dyffryn y gorffwysai Peris wedi’r dringo serth. Ger yr eglwys islaw, nododd Lewis, roedd ffynnon Sant Peris yno o hyd, wedi’i chau bellach â mur, ac yn dal yn enwog am yr iachâd a roesai.[[cite:f26a-lewis-llanberis]]",
@@ -1217,7 +1217,7 @@ ADD["event:Mail order is born"] = dict(
         "The Royal Welsh Warehouse stands in a town far older than the business it housed. Newtown was founded with a motte and bailey to take the place of the settlement around Llywelyn ap Gruffudd’s castle of Dolforwyn, after that castle was destroyed in 1277.[[cite:g02-coflein-newtown]]",
         "Edward I’s charter of 1279 allowed the town a weekly market every Tuesday, and that market goes on to this day. Long before, the Cistercian monks had pioneered the wool industry of Wales, and by the nineteenth century Newtown had become a key place in it.[[cite:g02-coflein-newtown]][[cite:g02-bbc-legacies-wool]]",
         "## The Flannel Town",
-        "When Samuel Lewis described Newtown in 1849, it was a newly made borough and market town of about 7,000 people, with its suburb in Llanllwchaiarn, and it had risen into importance through its flannel.[[cite:f26a-lewis-newtown]]",
+        "When Samuel Lewis described Newtown in 1849, it was a newly made borough and market town of about 7,000 people (from the census of 1841), with its suburb in Llanllwchaiarn, and it had risen into importance through its flannel.[[cite:f26a-lewis-newtown]]",
         "The making of flannel had been brought in only about sixty years before, at first no more than ten pieces a week. But the fineness of the Welsh wool, the softness of the Severn water and the skill of the masters in finishing the cloth made Newtown flannel, Lewis wrote, of unrivalled excellence, and it gave work to some thousands of people in the town and round about.[[cite:f26a-lewis-newtown]]",
         "Flannel was sold every other Thursday in the Public Rooms, opened in 1832 to bring the market from Welshpool, and it came in from Radnorshire, Meirionnydd, Shropshire, Ceredigion, Flintshire and Denbighshire. The western branch of the Montgomeryshire canal, eight miles from Garthmill, had opened on 1 March 1819, and the Long Bridge of three arches over the Severn was finished in 1827.[[cite:f26a-lewis-newtown]]",
         "The town was a great centre of handloom weaving, its people more than quadrupled in number, and a Flannel Exchange was built. Newtown was a place of new ideas as well as new cloth: the first Chartist meeting in Wales was held there in 1838.[[cite:g02-coflein-newtown]]",
@@ -1231,7 +1231,7 @@ ADD["event:Mail order is born"] = dict(
         "Saif y Warws Frenhinol Gymreig mewn tref sy’n llawer hŷn na’r busnes a gartrefai. Sefydlwyd y Drenewydd gyda mwnt a beili yn lle’r anheddiad o gwmpas castell Llywelyn ap Gruffudd yn Nolforwyn, wedi i’r castell hwnnw gael ei ddinistrio yn 1277.[[cite:g02-coflein-newtown]]",
         "Caniataodd siarter Edward I yn 1279 farchnad wythnosol i’r dref bob dydd Mawrth, ac mae’r farchnad honno’n parhau hyd heddiw. Ymhell cyn hynny roedd y mynachod Sistersaidd wedi arloesi diwydiant gwlân Cymru, ac erbyn y bedwaredd ganrif ar bymtheg roedd y Drenewydd yn lle pwysig ynddo.[[cite:g02-coflein-newtown]][[cite:g02-bbc-legacies-wool]]",
         "## Tref y wlanen",
-        "Pan ddisgrifiodd Samuel Lewis y Drenewydd yn 1849, roedd yn fwrdeistref newydd ac yn dref farchnad o tua 7,000 o bobl, gyda’i maestref yn Llanllwchaiarn, ac roedd wedi codi’n bwysig drwy ei gwlanen.[[cite:f26a-lewis-newtown]]",
+        "Pan ddisgrifiodd Samuel Lewis y Drenewydd yn 1849, roedd yn fwrdeistref newydd ac yn dref farchnad o tua 7,000 o bobl (yn ôl cyfrifiad 1841), gyda’i maestref yn Llanllwchaiarn, ac roedd wedi codi’n bwysig drwy ei gwlanen.[[cite:f26a-lewis-newtown]]",
         "Dim ond tua thrigain mlynedd ynghynt y dygwyd gwneud gwlanen i mewn, heb fod yn fwy na deg darn yr wythnos ar y dechrau. Ond gwnaeth manylder gwlân Cymru, meddalwch dŵr Hafren a medr y meistri wrth orffen y brethyn wlanen y Drenewydd, ysgrifennodd Lewis, yn ddigymar, a rhoddai waith i rai miloedd o bobl yn y dref a’r cylch.[[cite:f26a-lewis-newtown]]",
         "Gwerthid y wlanen bob yn ail ddydd Iau yn yr Ystafelloedd Cyhoeddus, a agorwyd yn 1832 i ddod â’r farchnad o’r Trallwng, a deuid â hi o Faesyfed, Meirionnydd, Swydd Amwythig, Ceredigion, Sir y Fflint a Sir Ddinbych. Agorwyd cangen orllewinol camlas Maldwyn, wyth milltir o Garthmyl, ar 1 Mawrth 1819, a gorffennwyd y Bont Hir o dri bwa dros Hafren yn 1827.[[cite:f26a-lewis-newtown]]",
         "Roedd y dref yn ganolfan fawr gwehyddu â llaw, cynyddodd ei phobl fwy na phedair gwaith, a chodwyd Cyfnewidfa Wlanen. Lle syniadau newydd yn ogystal â brethyn newydd oedd y Drenewydd: yno y cynhaliwyd y cyfarfod Siartaidd cyntaf yng Nghymru, yn 1838.[[cite:g02-coflein-newtown]]",
@@ -1254,7 +1254,7 @@ ADD["place:cwmhir"] = dict(
         "The friendship of the abbey with the princes of Gwynedd lasted to the end. Llywelyn ap Gruffudd, Lloyd wrote, was on the best of terms with the religious orders, and in 1274 the abbot of Cwm Hir joined the abbots of Whitland, Strata Florida, Strata Marcella, Aberconwy, Cymer and Valle Crucis in writing in his defence.[[cite:f26a-lloyd2-1274]]",
         "Together they assured the pope that Llywelyn was a prominent and vigorous champion of their order. And in 1282 it was at Cwm Hir that the prince was buried.[[cite:f26a-lloyd2-1274]][[cite:g05-cadw-cwmhir]]",
         "## The Ruins in 1849",
-        "When Samuel Lewis wrote of Abbey Cwm Hir in 1849 it was a parish of 589 people and some 7,000 acres, until lately the upper part of Llanbister. The abbey of St Mary had been designed for sixty brethren, but at the Dissolution there were only three monks, with a revenue of £28 17s. 4d.[[cite:f26a-lewis-cwmhir]]",
+        "When Samuel Lewis wrote of Abbey Cwm Hir in 1849 it was a parish of 589 people (from the census of 1841) and some 7,000 acres, until lately the upper part of Llanbister. The abbey of St Mary had been designed for sixty brethren, but at the Dissolution there were only three monks, with a revenue of £28 17s. 4d.[[cite:f26a-lewis-cwmhir]]",
         "In the 37th year of Henry VIII the site was granted to Walter Henley and John Williams. It passed later to the Fowler family, and then to Thomas Wilson, who built a house in the Elizabethan style with stone taken from the ruins.[[cite:f26a-lewis-cwmhir]]",
         "What remained were parts of the four walls of the unfinished church, enclosing a space 238 feet long and 64 feet broad, from four to twelve feet high, with the bases and shafts of twelve clustered pillars. Lewis saw on the ground fragments of richly carved freestone with their details as perfect as when they were first carved.[[cite:f26a-lewis-cwmhir]]",
         "Those carved stones and broken walls are what is left of the great church begun early in the thirteenth century, and of the house where the last prince was laid to rest.[[cite:f26a-lewis-cwmhir]][[cite:g05-cadw-cwmhir]]",
@@ -1270,7 +1270,7 @@ ADD["place:cwmhir"] = dict(
         "Parhaodd cyfeillgarwch yr abaty â thywysogion Gwynedd hyd y diwedd. Roedd Llywelyn ap Gruffudd, ysgrifennodd Lloyd, ar delerau rhagorol â’r urddau crefyddol, ac yn 1274 ymunodd abad Cwm Hir ag abadau Hendy-gwyn, Ystrad Fflur, Ystrad Marchell, Aberconwy, Cymer a Glyn-y-groes i ysgrifennu i’w amddiffyn.[[cite:f26a-lloyd2-1274]]",
         "Gyda’i gilydd sicrhasant y pab fod Llywelyn yn bencampwr amlwg ac egnïol i’w hurdd. Ac yn 1282 yng Nghwm Hir y claddwyd y tywysog.[[cite:f26a-lloyd2-1274]][[cite:g05-cadw-cwmhir]]",
         "## Yr adfeilion yn 1849",
-        "Pan ysgrifennodd Samuel Lewis am Abaty Cwm Hir yn 1849 roedd yn blwyf o 589 o bobl a rhyw 7,000 erw, a fu tan yn ddiweddar yn rhan uchaf Llanbister. Cynlluniwyd abaty Mair i drigain o frodyr, ond adeg y Diddymu dim ond tri mynach oedd yno, gydag incwm o £28 17s. 4c.[[cite:f26a-lewis-cwmhir]]",
+        "Pan ysgrifennodd Samuel Lewis am Abaty Cwm Hir yn 1849 roedd yn blwyf o 589 o bobl (yn ôl cyfrifiad 1841) a rhyw 7,000 erw, a fu tan yn ddiweddar yn rhan uchaf Llanbister. Cynlluniwyd abaty Mair i drigain o frodyr, ond adeg y Diddymu dim ond tri mynach oedd yno, gydag incwm o £28 17s. 4c.[[cite:f26a-lewis-cwmhir]]",
         "Ym mlwyddyn 37 Harri VIII rhoddwyd y safle i Walter Henley a John Williams. Aeth wedyn i deulu Fowler, ac yna i Thomas Wilson, a gododd dŷ yn null Elisabeth â cherrig a gymerwyd o’r adfeilion.[[cite:f26a-lewis-cwmhir]]",
         "Yr hyn a arhosai oedd darnau o bedair wal yr eglwys anorffenedig, yn amgáu lle 238 troedfedd o hyd a 64 troedfedd o led, rhwng pedair a deuddeg troedfedd o uchder, gyda gwaelodion a choesau deuddeg piler clwstwr. Gwelodd Lewis ar y tir ddarnau o garreg nadd wedi’u cerfio’n gyfoethog, a’u manylion mor berffaith â phan gerfiwyd hwy gyntaf.[[cite:f26a-lewis-cwmhir]]",
         "Y cerrig cerfiedig a’r muriau drylliedig hynny yw’r hyn sy’n weddill o’r eglwys fawr a ddechreuwyd yn gynnar yn y drydedd ganrif ar ddeg, ac o’r tŷ lle rhoddwyd y tywysog olaf i orffwys.[[cite:f26a-lewis-cwmhir]][[cite:g05-cadw-cwmhir]]",
@@ -1287,7 +1287,7 @@ ADD["town:town-caernarfon"] = dict(
         "The work went on for many years. The Eagle Tower was roofed in November 1316 and floored in February 1317, and its stone eagle was put in place that March. The royal figure over the gateway was fixed in April 1320. These dates were brought to light by the Reverend C. H. Hartshorne at the meeting of the Cambrian Archaeological Association held at Caernarfon in 1848.[[cite:f26a-lewis-carnarvon]]",
         "The town walls had a walk along the whole circuit, and at first there were only two gates, one facing the mountains and one facing the Menai and the ferry to Môn.[[cite:f26a-lewis-carnarvon]]",
         "## The Slate Port",
-        "By 1849, when Samuel Lewis described it, Caernarfon was the county town, a sea-port, borough and market town of 8,001 people. A museum held coins and other remains found at Segontium.[[cite:f26a-lewis-carnarvon]]",
+        "By 1849, when Samuel Lewis described it, Caernarfon was the county town, a sea-port, borough and market town of 8,001 people (from the census of 1841). A museum held coins and other remains found at Segontium.[[cite:f26a-lewis-carnarvon]]",
         "The port traded with Liverpool, Bristol and Dublin. It shipped out about 30,000 tons of slate a year, with copper ore, and brought in timber from the American colonies, and coal. Some twenty of its vessels sailed in the foreign trade and about 1,100 in the coasting trade, of 51,226 tons, with 3,500 men.[[cite:f26a-lewis-carnarvon]]",
         "Seven miles off, at Llanddwyn Point, a breakwater with two beacons guarded the way in, and the harbour offices stood on the slate quay.[[cite:f26a-lewis-carnarvon]] Under the wall running from the Eagle Tower along the shore of the Menai was a broad terrace, a pleasant promenade with a view across to Môn at high water. The chief market was held on Saturday, but there were others almost every day, well supplied with meat, fish and vegetables.[[cite:f26a-lewis-carnarvon]]",
         "So the town grew in layers, from the Roman fort, through the courts of the princes and the castle built of Segontium’s own stone, to the quays where the slate of the quarrymen of Arfon went out across the sea.[[cite:f26a-lewis-carnarvon]][[cite:f26a-lloyd2-1274]]",
@@ -1301,7 +1301,7 @@ ADD["town:town-caernarfon"] = dict(
         "Parhaodd y gwaith am flynyddoedd lawer. Toewyd Tŵr yr Eryr ym mis Tachwedd 1316 a rhoddwyd llawr iddo ym mis Chwefror 1317, a gosodwyd ei eryr carreg yn ei le y mis Mawrth hwnnw. Gosodwyd y ddelw frenhinol uwchben y porth ym mis Ebrill 1320. Daeth y dyddiadau hyn i’r golwg drwy’r Parchedig C. H. Hartshorne yng nghyfarfod Cymdeithas Hynafiaethau Cymru a gynhaliwyd yng Nghaernarfon yn 1848.[[cite:f26a-lewis-carnarvon]]",
         "Roedd rhodfa ar hyd muriau’r dref i gyd, ac ar y dechrau dau borth yn unig oedd, un yn wynebu’r mynyddoedd ac un yn wynebu’r Fenai a’r fferi i Fôn.[[cite:f26a-lewis-carnarvon]]",
         "## Y porthladd llechi",
-        "Erbyn 1849, pan ddisgrifiodd Samuel Lewis hi, Caernarfon oedd tref y sir, yn borthladd, yn fwrdeistref ac yn dref farchnad o 8,001 o bobl. Cadwai amgueddfa ddarnau arian a gweddillion eraill a gafwyd yn Segontium.[[cite:f26a-lewis-carnarvon]]",
+        "Erbyn 1849, pan ddisgrifiodd Samuel Lewis hi, Caernarfon oedd tref y sir, yn borthladd, yn fwrdeistref ac yn dref farchnad o 8,001 o bobl (yn ôl cyfrifiad 1841). Cadwai amgueddfa ddarnau arian a gweddillion eraill a gafwyd yn Segontium.[[cite:f26a-lewis-carnarvon]]",
         "Masnachai’r porthladd â Lerpwl, Bryste a Dulyn. Allforiai tua 30,000 tunnell o lechi’r flwyddyn, gyda mwyn copr, a deuai â choed o drefedigaethau America, a glo. Hwyliai rhyw ugain o’i llongau yn y fasnach dramor a thua 1,100 yn y fasnach arfordirol, o 51,226 tunnell, gyda 3,500 o ddynion.[[cite:f26a-lewis-carnarvon]]",
         "Saith milltir i ffwrdd, ym Mhwynt Llanddwyn, gwarchodai morglawdd â dau oleufa’r ffordd i mewn, a safai swyddfeydd yr harbwr ar y cei llechi.[[cite:f26a-lewis-carnarvon]] O dan y mur a redai o Dŵr yr Eryr ar hyd glan y Fenai roedd teras llydan, rhodfa braf gyda golygfa draw i Fôn ar benllanw. Cynhelid y brif farchnad ar ddydd Sadwrn, ond roedd eraill bron bob dydd, yn llawn cig, pysgod a llysiau.[[cite:f26a-lewis-carnarvon]]",
         "Felly tyfodd y dref yn haenau, o’r gaer Rufeinig, drwy lysoedd y tywysogion a’r castell a godwyd o gerrig Segontium ei hun, i’r ceiau lle’r âi llechi chwarelwyr Arfon allan dros y môr.[[cite:f26a-lewis-carnarvon]][[cite:f26a-lloyd2-1274]]",

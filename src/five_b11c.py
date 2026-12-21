@@ -216,7 +216,7 @@ ADD["town:town-dyffryn-ardudwy"] = dict(
     en=[
         "## Llanenddwyn",
         "Dwywe’s church at Llanddwywe has a neighbour, for the village of Dyffryn Ardudwy grew up in the old parish of "
-        "Llanenddwyn, whose church is dedicated to St Enddwyn. In 1849 Samuel Lewis counted 940 people in the parish. "
+        "Llanenddwyn, whose church is dedicated to St Enddwyn. In 1849 Samuel Lewis counted 940 people (from the census of 1841) in the parish. "
         "Some wove webs of cloth, some worked the manganese found in its hills, and the rest farmed the land.[[cite:f11c-lewis-llanenddwyn]] "
         "An act of Parliament of 1810 had enclosed the waste, 2,307 acres of it, and much of that ground had since been "
         "brought into good heart, while a great number of new cottages had gone up.[[cite:f11c-lewis-llanenddwyn]]",
@@ -258,7 +258,7 @@ ADD["town:town-dyffryn-ardudwy"] = dict(
     cy=[
         "## Llanenddwyn",
         "Mae gan eglwys Dwywe yn Llanddwywe gymydog, oherwydd tyfodd pentref Dyffryn Ardudwy yn hen blwyf Llanenddwyn, "
-        "y mae ei eglwys wedi’i chysegru i Sant Enddwyn. Yn 1849 cyfrifodd Samuel Lewis 940 o bobl yn y plwyf. Roedd rhai’n "
+        "y mae ei eglwys wedi’i chysegru i Sant Enddwyn. Yn 1849 cyfrifodd Samuel Lewis 940 o bobl (yn ôl cyfrifiad 1841) yn y plwyf. Roedd rhai’n "
         "gwehyddu gwe, rhai’n gweithio’r manganîs a geid yn ei fryniau, a’r lleill yn ffermio’r tir.[[cite:f11c-lewis-llanenddwyn]] "
         "Roedd deddf Seneddol yn 1810 wedi cau’r tir diffaith, 2,307 erw ohono, a llawer o’r tir hwnnw wedi’i wella’n dda "
         "ers hynny, tra codwyd nifer fawr o fythynnod newydd.[[cite:f11c-lewis-llanenddwyn]]",
@@ -1650,7 +1650,7 @@ ADD["person:tudful"] = dict(
         "and in 1821 it made the rails for the Stockton and Darlington Railway.[[cite:cadw-dowlais]] By 1845 the Dowlais "
         "works had eighteen furnaces and 7,300 workers, and made about 89,000 tons of iron a year.[[cite:graces-dowlais]] "
         "The people needed more churches as well as more seats: in 1846 a new church of St David was begun in the "
-        "town.[[cite:f11c-lewis-merthyr]] By 1849 the parish of "
+        "town.[[cite:f11c-lewis-merthyr]] By 1841 the parish of "
         "Merthyr Tydfil held 34,977 people.[[cite:f11c-lewis-merthyr]] The furnaces, the chapels and the crowded streets "
         "all grew round the little church of a daughter of Brychan, and the greatest town of industrial Wales still "
         "carries her name.",
@@ -1691,7 +1691,7 @@ ADD["person:tudful"] = dict(
         "cledrau ar gyfer Rheilffordd Stockton a Darlington.[[cite:cadw-dowlais]] Erbyn 1845 roedd gan waith Dowlais "
         "ddeunaw ffwrnais a 7,300 o weithwyr, a gwnâi tua 89,000 tunnell o haearn y flwyddyn.[[cite:graces-dowlais]] Roedd "
         "ar y bobl angen rhagor o eglwysi yn ogystal â rhagor o seddau: yn 1846 dechreuwyd eglwys newydd Dewi Sant yn y "
-        "dref.[[cite:f11c-lewis-merthyr]] Erbyn 1849 roedd 34,977 o bobl ym mhlwyf "
+        "dref.[[cite:f11c-lewis-merthyr]] Erbyn 1841 roedd 34,977 o bobl ym mhlwyf "
         "Merthyr Tudful.[[cite:f11c-lewis-merthyr]] Tyfodd y ffwrneisi, y capeli a’r strydoedd llawn i gyd o amgylch eglwys "
         "fach un o ferched Brychan, ac mae tref fwyaf Cymru ddiwydiannol yn dal i ddwyn ei henw.",
     ],
@@ -1908,7 +1908,7 @@ ADD["town:town-pontrhydyfen"] = dict(
         "thousand people, making bar iron, tinplate, fine copper and chemicals, and the smoke of its copper furnaces was "
         "carried in one great stone culvert some fifteen hundred feet long to the top of the Foel mountain.[[cite:f11c-lewis-cwmavon]]",
         "The parish of Michaelston-super-Avon, in which Pontrhydyfen lies, had been changed beyond knowing. Its village "
-        "had once been a few scattered cottages, rarely visited by strangers, but by 1849 the parish held 2,531 people, "
+        "had once been a few scattered cottages, rarely visited by strangers, but by 1849 the parish held 2,531 people (from the census of 1841), "
         "and many houses had been built for the workmen. In its coal the miners even found the fossil trunk of an "
         "ancient tree, which was dug out and admired.[[cite:f11c-lewis-cwmavon]] It was into this world of copper and "
         "coal that the Jenkins family was born.[[cite:t3e-swansea-burton]]",
@@ -1950,7 +1950,7 @@ ADD["town:town-pontrhydyfen"] = dict(
         "tunplat, copr pur a chemegion, a chariwyd mwg ei ffwrneisi copr mewn un geuffos garreg fawr tua mil a hanner o "
         "droedfeddi o hyd i ben mynydd y Foel.[[cite:f11c-lewis-cwmavon]]",
         "Roedd plwyf Llanfihangel Ynys Afan, lle mae Pontrhydyfen, wedi newid y tu hwnt i adnabod. Ychydig fythynnod ar "
-        "wasgar fu ei bentref unwaith, nad ymwelai dieithriaid ag ef ond anaml, ond erbyn 1849 roedd 2,531 o bobl yn y plwyf, "
+        "wasgar fu ei bentref unwaith, nad ymwelai dieithriaid ag ef ond anaml, ond erbyn 1849 roedd 2,531 o bobl (yn ôl cyfrifiad 1841) yn y plwyf, "
         "a llawer o dai wedi’u codi i’r gweithwyr. Yn ei lo cafodd y glowyr hyd yn oed foncyff ffosil hen goeden, a’i godi "
         "a’i edmygu.[[cite:f11c-lewis-cwmavon]] I’r byd hwn o gopr a glo y ganwyd teulu Jenkins.[[cite:t3e-swansea-burton]]",
         "## Ivor Emmanuel",
