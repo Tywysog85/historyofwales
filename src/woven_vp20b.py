@@ -534,3 +534,6 @@ WOVEN['town:town-ammanford'] = dict(en=[
     'Adroddir ei hanes yn yr enwau a gadwa: y twmpath castell yn Nhir-y-dail, y garreg yng Ngellimanwydd sy’n dweud Vox Populi a Vox Dei, y Gwynfryn lle dysgai Watcyn Wyn, y Bethany lle pregethai Nantlais, y Christian Temple lle ffarweliodd y dref â Jim Griffiths, a beddau beirdd, pregethwyr a gwladweinwyr y dref ei hun.[[cite:g03-coflein-gellimanwydd,g03-coflein-gwynfryn,vp20b7-dwb-nantlais,pm-jgri-dwb]]',
     'Felly daeth y dref a dyfodd o dafarn ar groesffordd, ymhlith y pyllau glo carreg a’r capeli, ddwywaith mewn un ganrif yn gartref i ŵyl fwyaf y Cymry, o fewn golwg i’r hen dwmpath lle dechreuodd ei hanes.[[cite:f13c-eist-list]]',
 ])
+
+# Ammanford was grown the same night by the searched-pages run (woven_v22c.py, PR 1729): its version stands.
+del WOVEN["town:town-ammanford"]

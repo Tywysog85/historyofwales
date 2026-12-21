@@ -25,11 +25,11 @@ CITES["fin1-hansard-wigley"] = dict(short=("Hansard", "Hansard"), t="Mr Dafydd W
     note=("Dafydd Wigley, born 1 April 1943, sat for Caernarvon from 28 February 1974 to 9 June 1983 and for Caernarfon from 9 June 1983 to 7 June 2001; his first recorded contribution was on 18 March 1974.",
           "Bu Dafydd Wigley, a anwyd ar 1 Ebrill 1943, yn aelod dros Gaernarfon (Caernarvon) o 28 Chwefror 1974 hyd 9 Mehefin 1983 a thros Gaernarfon o 9 Mehefin 1983 hyd 7 Mehefin 2001; roedd ei gyfraniad cyntaf a gofnodwyd ar 18 Mawrth 1974."),
     url="https://api.parliament.uk/historic-hansard/people/mr-dafydd-wigley", lang="en")
-CITES["fin1-mls-bontnewydd"] = dict(short=("My Local School", "Fy Ysgol Leol"), t="Ysgol Bontnewydd (school 6612122)",
-    by=("Welsh Government, My Local School", "Llywodraeth Cymru, Fy Ysgol Leol"),
+CITES["fin1-mls-bontnewydd"] = dict(short=("Estyn", "Estyn"), t="Ysgol Gynradd Bontnewydd (school 6612122)",
+    by=("Estyn, school profile", "Estyn, proffil yr ysgol"),
     note=("Ysgol Bontnewydd, at Bontnewydd near Caernarfon, Gwynedd, is a Welsh-medium nursery, infants and junior school.",
           "Mae Ysgol Bontnewydd, ym Montnewydd ger Caernarfon, Gwynedd, yn ysgol feithrin, babanod ac iau cyfrwng Cymraeg."),
-    url="https://mylocalschool.gov.wales/School/6612122?lang=en", url_cy="https://mylocalschool.gov.wales/School/6612122?lang=cy")
+    url="https://estyn.gov.wales/education-providers/ysgol-gynradd-bontnewydd/")
 CITES["fin1-dwb-myra"] = dict(short=("Dictionary of Welsh Biography", "Y Bywgraffiadur"), t="EVANS, ELMIRA (Myra) (1883–1972), teacher, author and folklorist",
     by=("Peter Stevenson, Dictionary of Welsh Biography, National Library of Wales", "Peter Stevenson, Y Bywgraffiadur Cymreig, Llyfrgell Genedlaethol Cymru"),
     note=("Myra Evans was born on 1 November 1883 at 4 George Street, New Quay, Ceredigion, daughter of Thomas Rees, a fisherman and ship’s captain; she was named Elmira after the ship of her uncle Dan, who died at sea aged 24.",

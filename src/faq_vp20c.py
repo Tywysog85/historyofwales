@@ -199,3 +199,6 @@ FAQ = {
          "Oes. Pleidleisiodd Cymru, o’r mymryn lleiaf, dros ei Chynulliad ei hun, a ddaeth yn Senedd gyda phwerau i wneud deddfau. Yn 2026 etholwyd Senedd fwy o 96 aelod, gyda Plaid Cymru yn blaid fwyaf am y tro cyntaf."),
     ],
 }
+
+# Britons, Not Celts: FAQ from the In Brief run (faq_d211.py) stands.
+del FAQ["story-celts.html"]

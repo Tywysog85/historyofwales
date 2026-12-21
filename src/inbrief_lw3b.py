@@ -1,0 +1,9 @@
+# -*- coding: utf-8 -*-
+"""In Brief summary, batch lw3b (21 December 2026): the event page Votes at sixteen (2021), grown to a 10-minute read."""
+
+BRIEF = {
+    "event-votes-at-sixteen.html": dict(
+        en="On 6 May 2021 sixteen and seventeen-year-olds voted in a Senedd election for the first time. The Senedd and Elections (Wales) Act 2020, passed by the Assembly by 41 votes to 19 on 27 November 2019 and given the royal assent on 15 January 2020, gave them the vote, with qualifying foreign citizens, and renamed the Assembly Senedd Cymru, the Welsh Parliament, from 6 May 2020. It used powers from the Wales Act 2017 and followed the Expert Panel report A Parliament that Works for Wales (2017). Scotland had led in 2015; Wales was second. Council elections followed on 5 May 2022.",
+        cy="Ar 6 Mai 2021 pleidleisiodd rhai un ar bymtheg a dwy ar bymtheg oed mewn etholiad i’r Senedd am y tro cyntaf. Rhoddodd Deddf Senedd ac Etholiadau (Cymru) 2020, a basiwyd gan y Cynulliad o 41 pleidlais i 19 ar 27 Tachwedd 2019 ac a gafodd gydsyniad brenhinol ar 15 Ionawr 2020, y bleidlais iddynt, gyda dinasyddion tramor cymwys, ac ailenwi’r Cynulliad yn Senedd Cymru o 6 Mai 2020. Defnyddiodd bwerau Deddf Cymru 2017 a dilyn adroddiad y Panel Arbenigol, A Parliament that Works for Wales (2017). Yr Alban a arweiniodd yn 2015; Cymru oedd yr ail. Dilynodd etholiadau’r cynghorau ar 5 Mai 2022.",
+        about=dict(jobTitle=None, events=[("The Assembly passes the Senedd and Elections (Wales) Bill", "2019-11-27", "Cardiff Bay"), ("The Senedd and Elections (Wales) Act 2020 receives the royal assent", "2020-01-15", "Wales"), ("Sixteen and seventeen-year-olds vote in a Senedd election for the first time", "2021-05-06", "Wales")], alternateName=["Pleidlais yn un ar bymtheg", "Votes at 16 in Wales"], homeLocation=None)),
+}

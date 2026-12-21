@@ -29,3 +29,6 @@ BRIEF = {
         about=dict(jobTitle=None, events=[("Gellimanwydd chapel built", "1782", "Ammanford"), ("The name Ammanford chosen", "1880", "Ammanford"), ("Gwynfryn chapel opens", "1903", "Ammanford")],
                    alternateName=["Rhydaman"], homeLocation=None)),
 }
+
+# Ammanford: In Brief from the searched-pages run (inbrief_v22c.py) stands.
+del BRIEF["town-ammanford.html"]

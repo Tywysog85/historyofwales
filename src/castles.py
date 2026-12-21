@@ -243,6 +243,9 @@ add("Q2630723", "welsh", "Sir William ap Thomas and his son William Herbert, Ear
     "A palace-castle raised by Welsh lords. William ap Thomas was the Blue Knight of Gwent; his son was the first Welshman made an earl, and young Harri Tudur grew up here.",
     "Castell-palas a godwyd gan arglwyddi o Gymry. William ap Thomas oedd y Marchog Glas o Went; ei fab oedd y Cymro cyntaf i’w wneud yn iarll, a magwyd Harri Tudur ifanc yma.",
     ["place-rhaglan.html", "person-william-ap-thomas.html", "person-william-herbert.html", "person-henry-somerset-worcester.html", "battle-the-siege-of-raglan.html", "person-harri-tudur.html"])
+add("Q24660542", "welsh", "The lords of Afan", "Arglwyddi Afan", "12th–13th century",
+    "The stone court of the heirs of Iestyn ap Gwrgant above Cwm Baglan.", "Llys carreg etifeddion Iestyn ap Gwrgant uwchben Cwm Baglan.",
+    ["place-plas-baglan.html", "story-lords-of-afan.html"])
 add("Q7838880", "welsh", "Sir Roger Vaughan", "Syr Roger Vaughan", "15th century",
     "A Welsh gentleman’s courtyard house beside the older castle. The Vaughans of Tretower were patrons of the Welsh poets.",
     "Tŷ cwrt bonheddwr o Gymro wrth ymyl yr hen gastell. Roedd Fychaniaid Tretŵr yn noddwyr i feirdd Cymru.")
@@ -514,7 +517,7 @@ add("Q5049674", "norman", "Walter de Bec", "Walter de Bec", "c. 1110",
     "Castell Walter de Bec yn Llanfihangel Genau’r Glyn, a losgwyd gan feibion Gruffudd ap Cynan yn 1136.",
     ["place-castell-gwallter.html"])
 add("Q7241757", "norman", "Robert de Banastre", "Robert de Banastre", "1160s",
-    "Owain Gwynedd destroyed it in 1167.", "Dinistriodd Owain Gwynedd ef yn 1167.", ["person-owain-gwynedd.html"])
+    "Owain Gwynedd destroyed it in 1167.", "Dinistriodd Owain Gwynedd ef yn 1167.", ["place-prestatyn-castle.html", "person-owain-gwynedd.html"])
 add("Q2614444", "norman", "Norman lords of Glamorgan", "Arglwyddi Normanaidd Morgannwg", "12th century",
     "Its carved Norman doorway is one of the finest in Wales.", "Mae ei ddrws Normanaidd cerfiedig ymhlith y gorau yng Nghymru.", ["place-newcastle-castle-bridgend.html"])
 add("Q4185855", "norman", "The lords of Gower", "Arglwyddi Gŵyr", "13th century",
@@ -594,6 +597,9 @@ add("Q4923814", "norman", "The Marcher lords of Blaenllyfni", "Arglwyddi’r Mer
 add("Q4925839", "norman", "First named in 1195", "Enwir gyntaf yn 1195", "1195",
     "Taken by Llywelyn ap Gruffudd in 1262.", "Cipiwyd gan Lywelyn ap Gruffudd yn 1262.",
     ["place-bleddfa-castle.html", "place-pilleth.html"])
+add("Q20878229", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "",
+    "A great ringed earthwork with an inner ring, once crowned by St Leonard’s chapel.", "Gwrthglawdd cylchog mawr â chylch mewnol, a chapel Sant Lenard arno gynt.",
+    ["place-rudbaxton-rath.html"])
 add("Q20584311", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "",
     "A castle mound above the Severn near Llandinam.", "Twmpath castell uwchben Hafren ger Llandinam.",
     ["place-bron-felin-motte.html"])

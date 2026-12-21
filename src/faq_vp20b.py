@@ -94,3 +94,6 @@ FAQ = {
          "Bu Jim Griffiths, a aned yn y Betws yn 1890, yn Aelod Seneddol Llanelli o 1936 hyd 1970. Fel Gweinidog Yswiriant Gwladol wedi 1945 helpodd i osod sylfeini’r wladwriaeth les, a gwasanaethodd fel Ysgrifennydd Gwladol cyntaf Cymru o Hydref 1964 hyd Fawrth 1966. Fe’i claddwyd yn Rhydaman."),
     ],
 }
+
+# Ammanford: FAQ from the searched-pages run (faq_v22c.py) stands.
+del FAQ["town-ammanford.html"]

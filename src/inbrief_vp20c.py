@@ -60,3 +60,6 @@ BRIEF = {
         about=dict(jobTitle=None, events=[("Edward Lhuyd publishes Archaeologia Britannica", "1707", "Oxford")],
                    alternateName=["Britons, Not Celts"], homeLocation=None)),
 }
+
+# Britons, Not Celts: In Brief added the same night by the In Brief run (inbrief_d211.py) stands.
+del BRIEF["story-celts.html"]
