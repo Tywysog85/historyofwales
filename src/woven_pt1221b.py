@@ -493,7 +493,7 @@ WOVEN["text:coronog"] = dict(en=[
 
 WOVEN["text:bidiau"] = dict(en=[
     "|| Kept in | the Red Book of Hergest, column 1030, about 1400",
-    "|| Form | two runs of three-line stanzas, every line opening Bid",
+    "|| Form | two runs of three-line stanzas, most lines opening with Bid",
     "|| First lines | Bit goch crib keilyawc; Bid gogor gan iar",
     "|| Edited by | Kenneth Jackson, as poems VII and VIII of his gnomic poems",
     "Bid in Middle Welsh means ‘let it be’ or ‘it is the way of things to be’. There are two runs of stanzas in which most lines begin with it, and so they are called the Bidiau. The first opens with the red comb of the cock; the second with a hen and the chatter of birds.[[cite:wt-mj-bidiau,wt-jackson-gnomic]]",
@@ -526,7 +526,7 @@ WOVEN["text:bidiau"] = dict(en=[
     "Below is the text as the old printed edition gave it, in its own spelling, so that the lines can be heard much as the scribes wrote them, with my own plain English beside it.",
 ], cy=[
     "|| Cedwir yn | Llyfr Coch Hergest, colofn 1030, tua 1400",
-    "|| Ffurf | dwy gyfres o benillion tair llinell, pob llinell yn agor â Bid",
+    "|| Ffurf | dwy gyfres o benillion tair llinell, y rhan fwyaf o’r llinellau yn agor â Bid",
     "|| Llinellau cyntaf | Bit goch crib keilyawc; Bid gogor gan iar",
     "|| Golygwyd gan | Kenneth Jackson, fel cerddi VII a VIII ei gerddi gwirebol",
     "Ystyr bid mewn Cymraeg Canol yw ‘boed’ neu ‘dyna drefn pethau’. Mae dwy gyfres o benillion lle mae’r rhan fwyaf o’r llinellau yn dechrau ag ef, ac felly y’u gelwir y Bidiau. Mae’r gyntaf yn agor â chrib goch y ceiliog; yr ail â iâr a thrydar adar.[[cite:wt-mj-bidiau,wt-jackson-gnomic]]",
