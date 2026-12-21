@@ -121,6 +121,7 @@ Short forms of the 15 and 16 Dec entries (full wording: archive lines 3630–365
 - Home description: `build.py` head_tags + `HEAD_AS_WRITTEN` in `src/cymraeg_rule.py` (word for word) + `src/welshpages.py`; count pages with `cat _site/sitemap-*.xml | grep -c "<loc>"`.
 - Live check resolves links against `<base href="/">` (`tools/live_check.py`).
 - Commons from the cloud: `tools/photos_wanted.txt` + `PHOTO_PAUSE=2 python3 tools/fetch_photos.py`; a 330 px copy is a rate-limit: drop from `photo_files.json`, delete its webp files, retry.
+- Commons search 429s from the cloud (21 Dec 2026): run the `/w/api.php?list=search&srnamespace=6` fetch from a commons.wikimedia.org tab in the PC browser. A file fetch_photos.py can't get: curl `upload.wikimedia.org/wikipedia/commons/<md5[0]>/<md5[:2]>/<name_with_underscores>`, save both WebPs as `pid(name)` and add it to `src/photo_files.json`.
 - Blocked from the cloud (403): business/record.senedd.wales, futuregenerations.wales, Coflein, library.wales, ancientmonuments.uk; working: research.senedd.wales, gov.wales, api.parliament.uk, Cadw report API, archive.org djvu.txt; WebFetch reads legislation.gov.uk.
 - Remedies: hub `src/remedieshub.py`, pages `src/lr_rem_<id>.py`; Myddfai § from the 1861 print; write "in Cymraeg". Full build ~13 min: run in the background.
 - In-text pictures: `!! <name>` must be a GALLERY key (`src/gallery_photos.py`). Guto'r Glyn pages guarded by `_check_guto()` in `src/welshtexts_pp.py`.
