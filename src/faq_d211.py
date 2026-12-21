@@ -480,9 +480,9 @@ FAQ = {
     ],
     "story-llanwddyn.html": [
         ("Where was Llanwddyn?",
-         "Llanwddyn stood in the hills of the Berwyn, in the old county of Maldwyn, by the Afon Wddyn, a little river running into the Efyrnwy. In 1849 the parish had 593 people in 19,400 acres. The village had a church among great yew trees, chapels, three inns, a corn mill and some forty houses.",
+         "Llanwddyn stood in the hills of the Berwyn, in the old county of Maldwyn, by the Afon Wddyn, a little river running into the Efyrnwy. In 1841 the parish had 593 people in 19,400 acres. The village had a church among great yew trees, chapels, three inns, a corn mill and some forty houses.",
          "Ble roedd Llanwddyn?",
-         "Safai Llanwddyn ym mryniau’r Berwyn, yn yr hen sir Drefaldwyn, wrth Afon Wddyn, afon fach yn llifo i’r Efyrnwy. Yn 1849 roedd gan y plwyf 593 o bobl mewn 19,400 o erwau. Roedd gan y pentref eglwys ymysg ywennod mawr, capeli, tair tafarn, melin ŷd a rhyw ddeugain o dai."),
+         "Safai Llanwddyn ym mryniau’r Berwyn, yn yr hen sir Drefaldwyn, wrth Afon Wddyn, afon fach yn llifo i’r Efyrnwy. Yn 1841 roedd gan y plwyf 593 o bobl mewn 19,400 o erwau. Roedd gan y pentref eglwys ymysg ywennod mawr, capeli, tair tafarn, melin ŷd a rhyw ddeugain o dai."),
         ("Who was Gwyddyn?",
          "The village took its name from Gwyddyn, a hermit who lived there long ago. His bed, Gwely Wddyn, is a smooth mound on a hill south of the drowned village, and his path, Llwybr Wddyn, can still be traced over the mountain to St Melangell at Pennant, five miles off. His causeway, Sarn Wddyn, now lies under the lake.",
          "Pwy oedd Gwyddyn?",

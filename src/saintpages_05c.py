@@ -307,7 +307,7 @@ LONG = {
         "## Ffynnon Sawyl",
         "Close to the village, by Penygarn, is his well, Ffynnon Sawyl. It is named as Pistyll Sawyl in a patent roll of 1331 concerning Talley Abbey. People in Llansawel say that Sawyl sat down beside it and drank of its water as he came home from St Davids, and it has long given the village excellent water.[[cite:sp-sawyl-lbs]]",
         "## His feast",
-        "His day is 15 January in the Welsh calendar of 1643–4 kept in the British Museum as Additional manuscript 14,886. Briton Ferry in Glamorgan was sometimes called Llansawel too, but its true Welsh name is Llanisawel, and its church is St Mary’s.[[cite:sp-sawyl-lbs]]",
+        "His day is 15 January in the Welsh calendar of 1643–4 kept in the British Library as Additional manuscript 14,886. Briton Ferry in Glamorgan was sometimes called Llansawel too, but its true Welsh name is Llanisawel, and its church is St Mary’s.[[cite:sp-sawyl-lbs]]",
     ], cy=[
         "Sawyl yw sant Llansawel yn Sir Gaerfyrddin, lle mae ei ffynnon yn dal i roi dŵr i’r pentref. Ffurf Gymraeg gynnar ar Samuel yw ei enw, ac mae’r hen gofnodion Cymraeg yn adnabod dau sant a’i dygai: Sawyl Benuchel, brenin o’r Hen Ogledd a thad Sant Asa, a Sawyl Felyn, ŵyr i’r Brenin Meurig o Ddyfed, a’i eglwys yw Llansawel.[[cite:sp-sawyl-lbs]]",
         "|| Enw | Sawyl, ffurf Gymraeg gynnar ar Samuel[[cite:sp-sawyl-lbs]]",
@@ -339,7 +339,7 @@ LONG = {
         "## Ffynnon Sawyl",
         "Yn ymyl y pentref, ger Penygarn, mae ei ffynnon, Ffynnon Sawyl. Fe’i henwir yn Bistyll Sawyl mewn rhòl batent o 1331 am Abaty Talyllychau. Dywed pobl Llansawel i Sawyl eistedd wrth ei hymyl ac yfed o’i dŵr wrth ddod adref o Dyddewi, ac ers amser maith mae’n rhoi dŵr rhagorol i’r pentref.[[cite:sp-sawyl-lbs]]",
         "## Ei ŵyl",
-        "Ei ddydd yw 15 Ionawr yng nghalendr Cymraeg 1643–4 a gedwir yn yr Amgueddfa Brydeinig fel llawysgrif Ychwanegol 14,886. Gelwid Llansawel weithiau ar Lansawel ym Morgannwg (Briton Ferry) hefyd, ond Llanisawel yw ei henw Cymraeg cywir, ac eglwys Fair yw ei heglwys.[[cite:sp-sawyl-lbs]]",
+        "Ei ddydd yw 15 Ionawr yng nghalendr Cymraeg 1643–4 a gedwir yn y Llyfrgell Brydeinig fel llawysgrif Ychwanegol 14,886. Gelwid Llansawel weithiau ar Lansawel ym Morgannwg (Briton Ferry) hefyd, ond Llanisawel yw ei henw Cymraeg cywir, ac eglwys Fair yw ei heglwys.[[cite:sp-sawyl-lbs]]",
     ], refs=[BARING]),
 
     "sant-ab-ceredig": dict(en=[

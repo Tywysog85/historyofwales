@@ -227,7 +227,7 @@ LONG["Aberfan’s money returned"] = dict(
         "Cymerwyd yr arian am na fynnai’r Bwrdd Glo na’r Trysorlys dalu holl gost symud y tomenni. Yn Nhŷ’r Cyffredin galwodd aelod seneddol Merthyr Tudful, S. O. Davies, ef yn ‘beth creulon cymryd yr arian hwnnw oddi ar y pentref hwnnw wedi’r trychineb erchyll hwnnw’.[[cite:g17-gov-aberfan-fund,g38-hansard-sodavies]]",
         "!! rain",
         "## Wedi’i dalu’n ôl o’r diwedd",
-        "Bron i ddeng mlynedd ar hugain yn ddiweddarach, rhoddodd Ron Davies grant o £150,000 i ad-dalu’r swm a gyfrannwyd yn wreiddiol, y swm ei hun a dim mwy am y blynyddoedd rhwng.[[cite:aberfan-hansard-1997,aberfan-bar]]",
+        "Bron i ddeng mlynedd ar hugain yn ddiweddarach, rhoddodd Ron Davies grant o £150,000 i ad-dalu’r swm a gyfrannwyd yn wreiddiol, y swm ei hun a dim mwy am y blynyddoedd rhwng 1968 a 1997.[[cite:aberfan-hansard-1997,aberfan-bar]]",
         "Yn 2007 rhoddodd y Cynulliad £2 filiwn yn rhagor: £1.5 miliwn i Elusen Goffa Aberfan a £500,000 i Elusen Addysg Aberfan.[[cite:aberfan-oxford-2007]]",
         "!! dedication",
     ],

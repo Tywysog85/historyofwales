@@ -16,7 +16,7 @@ PEOPLE = [
     "O 1099 rheolai Geredigion yn ogystal â Phowys. Collodd ac enillodd ei diroedd yn ôl fwy nag unwaith, ac yn 1111 fe’i lladdwyd yn y Trallwng, lle bwriadai godi castell. Galwodd y Cronicl Eingl-Sacsonaidd ef y mwyaf teilwng o arweinwyr Cymru."]),
  P("rhys-ap-maredudd", "medieval", "died 1292", "Rhys ap Maredudd", "Rhys ap Maredudd", "Lord of Dryslwyn", "Arglwydd Dryslwyn", "", "rulers",
    "The lord of Dryslwyn, grandson of Rhys Gryg, who rose in 1287, took back Dinefwr and kept an army of eleven thousand busy in the Tywi valley.",
-   "Arglwydd Dryslwyn, ŵyr i Rys Gryg, a gododd yn 1287, cipio Dinefwr yn ôl a chadw byddin o un mil ar ddeg yn brysur yn nyffryn Tywi.",
+   "Arglwydd Dryslwyn, ŵyr i Rys Gryg, a gododd yn 1287, cipio Dinefwr yn ôl a chadw byddin o un fil ar ddeg yn brysur yn nyffryn Tywi.",
    ["Rhys ap Maredudd held Dryslwyn, the largest castle in Wales built by a Welsh lord, and was recognised as lord of Ystrad Tywi after 1283. Pressed by the king’s officers, he rose on 8 June 1287 and took Dinefwr, Carreg Cennen and Llandovery.",
     "Dryslwyn fell after a hard siege and Emlyn in January 1288, but Rhys stayed free in the hills until 1291. He was put to death at York in 1292. Bleddyn Fardd praised him as the eagle of Carmarthen and the brave dragon of Deheubarth."],
    ["Daliai Rhys ap Maredudd Ddryslwyn, y castell mwyaf yng Nghymru a godwyd gan arglwydd Cymreig, ac fe’i cydnabuwyd yn arglwydd Ystrad Tywi wedi 1283. Dan bwysau swyddogion y brenin, cododd ar 8 Mehefin 1287 a chipio Dinefwr, Carreg Cennen a Llanymddyfri.",

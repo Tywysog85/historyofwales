@@ -22,6 +22,6 @@ FAQ = {
         ("How did Maurice Turnbull die?",
          "He was a major commanding No. 2 Company, 1st Battalion, Welsh Guards, in Normandy. On 4 August 1944, near Montchamp, German tanks counter-attacked; he led a small party along a hedge to stop the leading tank and was killed instantly when it fired through the hedge. He was 38. His men carried his body back, and he is buried at Bayeux War Cemetery.",
          "Sut bu farw Maurice Turnbull?",
-         "Roedd yn uwchgapten yn arwain Cwmni Rhif 2, Bataliwn 1af y Gwarchodlu Cymreig, yn Normandi. Ar 4 Awst 1944, ger Montchamp, gwrthymosododd tanciau’r Almaen; arweiniodd griw bach ar hyd clawdd i atal y tanc blaen a’i ladd ar unwaith pan daniodd hwnnw drwy’r clawdd. Roedd yn 38 oed. Cariodd ei ddynion ei gorff yn ôl, ac fe’i claddwyd ym Mynwent Ryfel Bayeux."),
+         "Roedd yn uwchgapten yn arwain Cwmni Rhif 2, Bataliwn 1af y Gwarchodlu Cymreig, yn Normandi. Ar 4 Awst 1944, ger Montchamp, gwrthymosododd tanciau’r Almaen; arweiniodd griw bach ar hyd clawdd i atal y tanc blaen a chafodd ei ladd ar unwaith pan daniodd hwnnw drwy’r clawdd. Roedd yn 38 oed. Cariodd ei ddynion ei gorff yn ôl, ac fe’i claddwyd ym Mynwent Ryfel Bayeux."),
     ],
 }

@@ -1940,3 +1940,15 @@ TC52S = {"book-black.html": "Llyfr Du Caerfyrddin: y llyfr hynaf yn Gymraeg, tua
          "battle-morfa-rhuddlan.html": "Morfa Rhuddlan, 796: Caradog o Wynedd a’r alaw alar"}
 assert all(len(v) <= 65 for v in list(T52S.values()) + list(TC52S.values()))
 T.update(T52S); TC.update(TC52S)
+# 21 Dec weekly run: shown pages still carrying a plain "· History of Wales" title
+T52W = {"battle-mynydd-carn.html": "Mynydd Carn, 1081: Gruffudd ap Cynan and Rhys ap Tewdwr’s Victory",
+        "battle-aberconwy.html": "Aberconwy, 1194: Young Llywelyn ab Iorwerth Defeats His Uncle",
+        "battle-frontinus-and-the-silures.html": "Frontinus and the Silures, c. AD 74: Rome’s War in Gwent",
+        "event-builders-of-the-dolmens.html": "Builders of the Dolmens, c. 3500 BC: Pentre Ifan’s Stone Tombs",
+        "event-macsen-wledig.html": "Macsen Wledig, AD 383: Magnus Maximus, Emperor from Britain",
+        "place-eliseg.html": "Pillar of Eliseg, Llangollen: Cyngen of Powys’s Stone Cross",
+        "person-thomas-charles.html": "Thomas Charles of Bala: Sunday Schools, Mary Jones and the Bible",
+        "town-blackwood.html": "Blackwood (Coed-duon) History: The Chartists’ Town of 1839",
+        "battle-the-fall-of-degannwy.html": "The Fall of Degannwy, AD 822: the Saxons Destroy the Fortress",
+        "book-peniarth.html": "The Peniarth Manuscripts: Robert Vaughan’s Great Welsh Library"}
+T.update(T52W)

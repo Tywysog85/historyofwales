@@ -98,7 +98,7 @@ def _note(b):
           "misreadings of the old scanned copies have been put right by comparing five scans of the same page. The English "
           f"beside it is the translation printed by Skene, made by {tr_en}. It keeps close to the words, and in the hardest "
           f"lines it can only guess, so scholars today read some lines differently.[[cite:{c1},{c2}]]")
-    cy = (f"Mae’r Gymraeg wedi’i hargraffu fel yr argraffodd W. F. Skene hi o {name_cy} yn 1868, yn hen orgraff y copïydd; "
+    cy = (f"Mae’r Gymraeg wedi’i hargraffu fel yr argraffodd W. F. Skene hi o {('L' + name_cy[2:]) if name_cy.startswith('Ll') else name_cy} yn 1868, yn hen orgraff y copïydd; "
           "cywirwyd camddarlleniadau’r hen gopïau wedi’u sganio drwy gymharu pum sgan o’r un dudalen. Y Saesneg wrth ei hochr "
           f"yw’r cyfieithiad a argraffodd Skene, gwaith {tr_cy}. Mae’n cadw’n agos at y geiriau, ac yn y llinellau anoddaf ni "
           f"all ond dyfalu, felly mae ysgolheigion heddiw’n darllen rhai llinellau’n wahanol.[[cite:{c1},{c2}]]")

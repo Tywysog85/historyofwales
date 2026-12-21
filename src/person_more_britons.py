@@ -30,8 +30,8 @@ ADD["caswallon"] = dict(en=[
 ], cy=[
     "## Rhyd afon Tafwys",
     "Cyn i Gesar ddod, roedd Cassivellaunus wedi trechu brenin y Trinovantes, ac roedd mab y brenin, Mandubracius, wedi ffoi at Gesar yng Ngâl. Pan orymdeithiodd y llengoedd tua’r tir, daliwyd unig ryd afon Tafwys yn eu herbyn a’i phlannu â pholion miniog. Bu’n rhaid i bump o bobloedd y Brythoniaid, y Cenimagni, y Segontiaci, yr Ancalites, y Bibroci a’r Cassi, droi at Gesar a dangos y ffordd i’r gaer cyn y gellid dod â’r rhyfel i ben. Commius, cynghreiriad Cesar o Âl, a gludodd yr amodau rhyngddynt.[[cite:caesar-v]]",
-    "## Meinlas a’r un mil ar hugain",
-    "Cofiodd y Cymry fwy nag a ysgrifennodd y Rhufeiniaid. Yn y Drydedd Gainc mae Pryderi’n mynd i Rydychen i wneud gwrogaeth i Gaswallawn yn frenin. Mae un o’r Trioedd yn enwi ei farch, Meinlas, ymhlith Tri Rhoddfarch Ynys Prydain, a dywed un arall i un mil ar hugain o wŷr adael yr ynys gydag ef i ymlid gwŷr Cesar, ac na ddaethant byth yn ôl. Mae cerdd a briodolir i Gynddelw neu i Brydydd y Moch yn dweud i Iwl Cesar geisio Fflur deg gan arglwydd Prydain, a chredai Peter Bartrum fod y nodiadau byr hyn yn cyfeirio at stori gyfan am Gaswallawn sydd bellach ar goll.[[cite:g69-wcd-cassivellaunus,g31-triads-caswallon,g69-guest-manawydan]]",
+    "## Meinlas a’r un fil ar hugain",
+    "Cofiodd y Cymry fwy nag a ysgrifennodd y Rhufeiniaid. Yn y Drydedd Gainc mae Pryderi’n mynd i Rydychen i wneud gwrogaeth i Gaswallawn yn frenin. Mae un o’r Trioedd yn enwi ei farch, Meinlas, ymhlith Tri Rhoddfarch Ynys Prydain, a dywed un arall i un fil ar hugain o wŷr adael yr ynys gydag ef i ymlid gwŷr Cesar, ac na ddaethant byth yn ôl. Mae cerdd a briodolir i Gynddelw neu i Brydydd y Moch yn dweud i Iwl Cesar geisio Fflur deg gan arglwydd Prydain, a chredai Peter Bartrum fod y nodiadau byr hyn yn cyfeirio at stori gyfan am Gaswallawn sydd bellach ar goll.[[cite:g69-wcd-cassivellaunus,g31-triads-caswallon,g69-guest-manawydan]]",
 ])
 
 # ---------------------------------------------------------------- Beli Mawr

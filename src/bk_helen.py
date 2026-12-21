@@ -125,7 +125,7 @@ P_EN = [
 ]
 
 P_CY = [
-    "Un mil chwe chan mlynedd yn ôl merch i’r Brythoniaid oedd y wraig rymusaf yn y byd. Elen oedd hi, merch y Brenin Coel, gwraig i un ymerawdwr a mam i un arall, ac mae’r holl fyd Cristnogol yn ei chofio fel yr ymerodres a aeth i Gaersalem a chanfod y Groes y bu farw Iesu arni. Yr hyn a anghofiodd y byd, a’r hyn y mynnodd Alan Wilson a Baram Blackett ei ddangos, yw iddi ddod â hi adref i Brydain, a’i gadael yng ngorllewin Cymru.",
+    "Un fil chwe chan mlynedd yn ôl merch i’r Brythoniaid oedd y wraig rymusaf yn y byd. Elen oedd hi, merch y Brenin Coel, gwraig i un ymerawdwr a mam i un arall, ac mae’r holl fyd Cristnogol yn ei chofio fel yr ymerodres a aeth i Gaersalem a chanfod y Groes y bu farw Iesu arni. Yr hyn a anghofiodd y byd, a’r hyn y mynnodd Alan Wilson a Baram Blackett ei ddangos, yw iddi ddod â hi adref i Brydain, a’i gadael yng ngorllewin Cymru.",
     "Dyma ei hanes fel y mae’r hen destunau a’u hymchwil hwy yn ei adrodd: Sieffre o Fynwy a’r Brut Cymraeg am y dywysoges, R. W. Morgan am ei theulu, hen ach brenhinoedd Dyfed a ysgrifennwyd yn amser Hywel Dda, ac enwau, ffyrdd a meini gogledd Sir Benfro, lle y dringodd pererinion am ganrifoedd i benlinio wrth groes wedi’i cherfio yn y graig fyw yn Nanhyfer.",
     "|| Enw | Elen, Helen neu Helena; Helen Luitdauc yn hen ach Dyfed",
     "|| Tad | Y Brenin Coel, a’i hoff ddinas oedd Colchester",

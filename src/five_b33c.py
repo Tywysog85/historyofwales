@@ -484,7 +484,7 @@ ADD["event:The great revival"] = dict(
 ADD["place:llanbadarn"] = dict(
     en=[
         "## The Walled Llanbadarn",
-        "The great church once gave its name to its neighbour on the coast. Samuel Lewis wrote in 1849 that Aberystwyth was anciently called Llanbadarn Gaerog, the walled Llanbadarn, and that the great parish, with 11,239 people and some 44,800 acres between the Ystwyth and the Rheidol, still took in the town. The stone for building Aberystwyth came chiefly from Craig Glais, a dark blue cliff near the town.[[cite:f33c-lewis-llanbadarn]]",
+        "The great church once gave its name to its neighbour on the coast. Samuel Lewis wrote in 1849 that Aberystwyth was anciently called Llanbadarn Gaerog, the walled Llanbadarn, and that the great parish, with 11,239 people (from the census of 1841) and some 44,800 acres between the Ystwyth and the Rheidol, still took in the town. The stone for building Aberystwyth came chiefly from Craig Glais, a dark blue cliff near the town.[[cite:f33c-lewis-llanbadarn]]",
         "## Padarn’s Monks and His Heir",
         "Lewis gathered the old account of the see: Padarn ruled it for twenty-one years and sent out colonies of monks from Llanbadarn to the monasteries he founded through Ceredigion, and when he was called back to Brittany to be bishop of Vannes, Cynog followed him. A bishop of Llanbadarn is noticed at a synod in the year 601.[[cite:f33c-lewis-llanbadarn]]",
         "## The College Lives On",
@@ -492,7 +492,7 @@ ADD["place:llanbadarn"] = dict(
     ],
     cy=[
         "## Llanbadarn Gaerog",
-        "Rhoddodd yr eglwys fawr ei henw unwaith i’w chymydog ar yr arfordir. Ysgrifennodd Samuel Lewis yn 1849 mai Llanbadarn Gaerog, y Llanbadarn furiog, oedd hen enw Aberystwyth, a bod y plwyf mawr, gyda 11,239 o bobl a rhyw 44,800 erw rhwng Ystwyth a Rheidol, yn dal i gynnwys y dref. Deuai’r garreg i godi Aberystwyth yn bennaf o Graig Lais, clogwyn glas tywyll ger y dref.[[cite:f33c-lewis-llanbadarn]]",
+        "Rhoddodd yr eglwys fawr ei henw unwaith i’w chymydog ar yr arfordir. Ysgrifennodd Samuel Lewis yn 1849 mai Llanbadarn Gaerog, y Llanbadarn furiog, oedd hen enw Aberystwyth, a bod y plwyf mawr, gyda 11,239 o bobl (yn ôl cyfrifiad 1841) a rhyw 44,800 erw rhwng Ystwyth a Rheidol, yn dal i gynnwys y dref. Deuai’r garreg i godi Aberystwyth yn bennaf o Graig Lais, clogwyn glas tywyll ger y dref.[[cite:f33c-lewis-llanbadarn]]",
         "## Mynaich Padarn a’i etifedd",
         "Casglodd Lewis yr hen hanes am yr esgobaeth: bu Padarn yn ei llywodraethu am un mlynedd ar hugain gan anfon mintai o fynaich o Lanbadarn i’r mynachlogydd a sefydlodd drwy Geredigion, a phan alwyd ef yn ôl i Lydaw i fod yn esgob Gwened, Cynog a’i dilynodd. Sonnir am esgob Llanbadarn mewn synod yn y flwyddyn 601.[[cite:f33c-lewis-llanbadarn]]",
         "## Y clas yn byw",

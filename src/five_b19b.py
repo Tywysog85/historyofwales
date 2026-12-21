@@ -1104,7 +1104,7 @@ ADD["town:town-pwllheli"] = dict(
         "trifling allotment: the Gimlet rock, Carreg yr Imbill, at the harbour mouth. The embankments, he adds, had also done some harm to "
         "the harbour, which was nearly choked up.[[cite:f19b-lewis-pwllheli]]",
         "## Old Denio",
-        "Pwllheli has never been a parish of its own: it lies in the parish of Denio, which in 1849 had 2,367 people. The old church, "
+        "Pwllheli has never been a parish of its own: it lies in the parish of Denio, which in 1841 had 2,367 people. The old church, "
         "dedicated to St Beuno, stands about half a mile north of the town, built in the shape of the letter L, and when a new church was "
         "built in the town the dead were still buried at the old.[[cite:f19b-lewis-denio]]",
         "Its benefactors were remembered on a table in the church, dated 1767. Grace Stoddart gave land whose rent, with that of six small "
@@ -1133,7 +1133,7 @@ ADD["town:town-pwllheli"] = dict(
         "oedd rhandir bitw: craig y Gimbill, Carreg yr Imbill, yng ngheg yr harbwr. Ychwanega fod y morgloddiau hefyd wedi niweidio’r "
         "harbwr, a oedd bron wedi tagu.[[cite:f19b-lewis-pwllheli]]",
         "## Hen Ddenio",
-        "Ni fu Pwllheli erioed yn blwyf ar ei ben ei hun: mae ym mhlwyf Denio, lle roedd 2,367 o bobl yn 1849. Saif yr hen eglwys, a "
+        "Ni fu Pwllheli erioed yn blwyf ar ei ben ei hun: mae ym mhlwyf Denio, lle roedd 2,367 o bobl yn 1841. Saif yr hen eglwys, a "
         "gysegrwyd i Feuno, tua hanner milltir i’r gogledd o’r dref, wedi ei chodi ar ffurf y llythyren L, a phan godwyd eglwys newydd yn "
         "y dref, yn yr hen un y cleddid y meirw o hyd.[[cite:f19b-lewis-denio]]",
         "Cofid ei chymwynaswyr ar fwrdd yn yr eglwys, dyddiedig 1767. Rhoes Grace Stoddart dir y rhennid ei rent, gyda rhent chwe bwthyn "

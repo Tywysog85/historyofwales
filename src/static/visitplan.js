@@ -32,20 +32,21 @@
   }
   function o3(a, b, c) { return (b[1] * .61 - a[1] * .61) * (c[0] - a[0]) - (b[0] - a[0]) * (c[1] * .61 - a[1] * .61); }
   function cross(p, q, r, s) { return ((o3(p, q, r) > 0) !== (o3(p, q, s) > 0)) && ((o3(r, s, p) > 0) !== (o3(r, s, q) > 0)); }
-  function roadKm(a, b) {
-    var d = km(a, b);
+  /* round any barrier (src/visitplan.py BARRIERS, _via): [distance, extra minutes for slow mountain roads] */
+  function via(a, b) {
     for (var i = 0; i < D.B.length; i++) {
       var br = D.B[i];
       if (cross(a, b, br[0], br[1])) {
-        d = Infinity;
+        var d = Infinity;
         br[2].forEach(function (x) { d = Math.min(d, km(a, x) + km(x, b)); });
-        break;
+        return [d * (br[3] || 1), br[4] || 0];
       }
     }
-    return d * ROAD;
+    return [km(a, b), 0];
   }
+  function roadKm(a, b) { return via(a, b)[0] * ROAD; }
   function r5(x) { return Math.floor(x / 5.0 + 0.5) * 5; }
-  function drive(a, b) { return r5(roadKm(a, b) / KMH * 60.0 + PARK); }
+  function drive(a, b) { return r5(roadKm(a, b) / KMH * 60.0 + PARK + via(a, b)[1]); }
   function miles(k) { return k < 0.3 ? 0 : Math.max(1, Math.floor(k / 1.609344 + .5)); }
 
   function plan(start, len, kinds, free, outside, exclude, first, pins, fill) {
@@ -58,7 +59,7 @@
     var cand = [];
     S.forEach(function (s, i) {
       if (route.indexOf(i) >= 0 || ex[s.id] || !ks[s.k]) return;
-      if (s.e === "outside" && !outside) return;
+      if ((s.e === "outside" || s.e === "plaque") && !outside) return;
       if (s.e === "tour" || s.e === "appt" || s.e === "closed") return;   /* tour dates, by appointment or closed: never added by the planner (audits, 11 and 12 Dec 2026) */
       if (free && s.e === "ticket") return;
       if (km(start, pos[i]) > radius) return;
