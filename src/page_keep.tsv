@@ -410,7 +410,7 @@ cy/digwyddiadau/charts-of-the-welsh-coast	5194	28	0	0	4	201	12	1
 cy/digwyddiadau/cofiwch-dryweryn-across-wales	3682	24	0	0	2	237	13	1
 cy/digwyddiadau/colleges-at-cardiff-and-bangor	9041	42	0	0	3	486	13	1
 cy/digwyddiadau/conwy-taken-on-good-friday	8764	40	0	0	10	443	14	1
-cy/digwyddiadau/copper-at-aberdulais	3498	28	0	0	3	217	11	1
+cy/digwyddiadau/copper-at-aberdulais	6373	27	0	0	3	433	12	1
 cy/digwyddiadau/copper-at-parys-mountain	3229	26	0	0	2	158	12	1
 cy/digwyddiadau/copper-at-parys-mountain-1768	4754	29	0	0	4	257	13	1
 cy/digwyddiadau/copper-bolts-for-the-navy	3840	29	0	0	3	222	14	1
@@ -1536,7 +1536,7 @@ cy/lleoedd/penycloddiau	6192	32	0	0	7	473	10	1
 cy/lleoedd/penygwryd	3247	25	0	0	5	196	9	1
 cy/lleoedd/picton-castle	5468	27	1	0	9	259	8	1
 cy/lleoedd/pilleth	6298	38	1	0	9	383	10	1
-cy/lleoedd/plas-baglan	5242	24	0	0	10	319	9	1
+cy/lleoedd/plas-baglan	7797	30	0	0	10	463	9	1
 cy/lleoedd/plas-newydd-anglesey	7217	35	0	0	4	419	10	1
 cy/lleoedd/plas-newydd-llangollen	5288	25	0	0	4	355	10	1
 cy/lleoedd/plasmawr	3338	32	1	0	4	194	10	1
@@ -1554,7 +1554,7 @@ cy/lleoedd/rhuddlan	15869	45	0	0	9	751	24	1
 cy/lleoedd/roch-castle	5031	23	0	0	10	252	10	1
 cy/lleoedd/roman-legion-museum	5575	28	1	0	6	327	8	1
 cy/lleoedd/royal-welsh-college-of-music-and-drama	5637	27	2	0	7	372	9	1
-cy/lleoedd/rudbaxton-rath	4248	22	0	0	9	270	10	1
+cy/lleoedd/rudbaxton-rath	6841	28	0	0	9	393	10	1
 cy/lleoedd/ruperra-castle	3262	25	1	0	4	144	10	1
 cy/lleoedd/ruthin-castle	8230	30	1	0	10	515	9	1
 cy/lleoedd/school-of-dewi-at-st-davids	6913	29	1	0	7	364	8	1
@@ -2264,7 +2264,7 @@ cy/pobl/asa	4372	23	0	0	4	145	24	1
 cy/pobl/asser	8378	43	1	0	7	333	43	1
 cy/pobl/augustus-john	3147	23	0	0	1	135	16	1
 cy/pobl/bach-sant	3025	16	0	0	1	103	9	1
-cy/pobl/baglan	3169	17	1	0	1	75	13	1
+cy/pobl/baglan	5537	21	1	0	1	165	13	1
 cy/pobl/bardd-y-brenin	5777	38	0	0	3	156	20	1
 cy/pobl/barry-john	6498	39	0	0	1	300	27	1
 cy/pobl/barti-ddu	3881	26	0	0	4	138	26	1
@@ -4352,7 +4352,7 @@ en/events/charts-of-the-welsh-coast	5610	28	0	0	4	201	12	1
 en/events/cofiwch-dryweryn-across-wales	3739	24	0	0	2	237	13	1
 en/events/colleges-at-cardiff-and-bangor	9670	42	0	0	3	486	13	1
 en/events/conwy-taken-on-good-friday	9051	40	0	0	10	443	14	1
-en/events/copper-at-aberdulais	3508	28	0	0	3	217	11	1
+en/events/copper-at-aberdulais	6464	27	0	0	3	433	12	1
 en/events/copper-at-parys-mountain	3305	26	0	0	2	158	12	1
 en/events/copper-at-parys-mountain-1768	4887	29	0	0	4	257	13	1
 en/events/copper-bolts-for-the-navy	4013	29	0	0	3	222	14	1
@@ -5664,7 +5664,7 @@ en/people/asa	4558	23	0	0	4	145	24	1
 en/people/asser	9249	43	1	0	7	333	43	1
 en/people/augustus-john	3327	23	0	0	1	135	16	1
 en/people/bach-sant	3224	16	0	0	1	103	9	1
-en/people/baglan	3329	17	1	0	1	75	13	1
+en/people/baglan	5779	21	1	0	1	165	13	1
 en/people/bardd-y-brenin	6292	38	0	0	3	156	20	1
 en/people/barry-john	6402	39	0	0	1	300	27	1
 en/people/barti-ddu	3977	26	0	0	4	138	26	1
@@ -6934,7 +6934,7 @@ en/places/penycloddiau	6420	32	0	0	7	473	10	1
 en/places/penygwryd	3372	25	0	0	5	196	9	1
 en/places/picton-castle	5660	27	1	0	9	259	8	1
 en/places/pilleth	6695	38	1	0	9	383	10	1
-en/places/plas-baglan	6740	24	0	0	10	319	9	1
+en/places/plas-baglan	9517	30	0	0	10	463	9	1
 en/places/plas-newydd-anglesey	7885	35	0	0	4	419	10	1
 en/places/plas-newydd-llangollen	5503	25	0	0	4	355	10	1
 en/places/plasmawr	3704	32	1	0	4	194	10	1
@@ -6952,7 +6952,7 @@ en/places/rhuddlan	16584	45	0	0	9	751	24	1
 en/places/roch-castle	5189	23	0	0	10	252	10	1
 en/places/roman-legion-museum	5848	28	1	0	6	327	8	1
 en/places/royal-welsh-college-of-music-and-drama	5773	27	2	0	7	372	9	1
-en/places/rudbaxton-rath	4955	22	0	0	9	270	10	1
+en/places/rudbaxton-rath	7781	28	0	0	9	393	10	1
 en/places/ruperra-castle	3394	25	1	0	4	144	10	1
 en/places/ruthin-castle	8687	30	1	0	10	515	9	1
 en/places/school-of-dewi-at-st-davids	7495	29	1	0	7	364	8	1

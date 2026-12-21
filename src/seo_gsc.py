@@ -1940,6 +1940,26 @@ TC52S = {"book-black.html": "Llyfr Du Caerfyrddin: y llyfr hynaf yn Gymraeg, tua
          "battle-morfa-rhuddlan.html": "Morfa Rhuddlan, 796: Caradog o Wynedd a’r alaw alar"}
 assert all(len(v) <= 65 for v in list(T52S.values()) + list(TC52S.values()))
 T.update(T52S); TC.update(TC52S)
+
+# T53S: Monday search and AI-read pages of 21 Dec 2026 evening (Bing keywords, AI crawler paths), grown pages and name-only titles
+T53S = {"symbols.html": "Symbols of Wales: The Red Dragon, Leek, Daffodil, Harp and More",
+        "place-rudbaxton-rath.html": "Rudbaxton Rath: Iron Age Hillfort and St Leonard’s Chapel",
+        "place-plas-baglan.html": "Plas Baglan: Castle of the Lords of Afan Above Port Talbot",
+        "event-copper-at-aberdulais.html": "Copper at Aberdulais, 1584: The Mines Royal at the Falls",
+        "place-caldey-island.html": "Caldey Island: Samson’s Abbey and the Caldey Stone, Tenby",
+        "place-llanllugan-llanllyr.html": "Llanllugan and Llanllyr: The Two Cistercian Nunneries of Wales",
+        "place-grwyne-fawr.html": "Grwyne Fawr Reservoir: The Black Mountains Dam of 1912–1928",
+        "place-crai-reservoir.html": "Crai Reservoir: Swansea’s Fforest Fawr Dam, 1898–1907"}
+TC53S = {"symbols.html": "Symbolau Cymru: y Ddraig Goch, y Genhinen, y Delyn a’r Fari Lwyd",
+         "place-rudbaxton-rath.html": "Rhath Rudbaxton: bryngaer Oes yr Haearn a chapel Sant Lleonard",
+         "place-plas-baglan.html": "Plas Baglan: castell arglwyddi Afan uwchben Port Talbot",
+         "event-copper-at-aberdulais.html": "Copr yn Aberdulais, 1584: y ffwrneisi copr wrth y rhaeadr",
+         "place-caldey-island.html": "Ynys Bŷr: abaty Samson a Charreg Bŷr ger Dinbych-y-pysgod",
+         "place-llanllugan-llanllyr.html": "Llanllugan a Llanllŷr: dau leiandy Sistersaidd Cymru",
+         "place-grwyne-fawr.html": "Cronfa Grwyne Fawr: argae’r Mynydd Du, 1912–1928",
+         "place-crai-reservoir.html": "Cronfa Crai: argae Abertawe yn Fforest Fawr, 1898–1907"}
+assert all(len(v) <= 65 for v in list(T53S.values()) + list(TC53S.values()))
+T.update(T53S); TC.update(TC53S)
 # 21 Dec weekly run: shown pages still carrying a plain "· History of Wales" title
 T52W = {"battle-mynydd-carn.html": "Mynydd Carn, 1081: Gruffudd ap Cynan and Rhys ap Tewdwr’s Victory",
         "battle-aberconwy.html": "Aberconwy, 1194: Young Llywelyn ab Iorwerth Defeats His Uncle",
