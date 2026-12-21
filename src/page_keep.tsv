@@ -1310,6 +1310,7 @@ cy/lleoedd/coleg-cymraeg-cenedlaethol	5075	26	2	0	7	250	8	1
 cy/lleoedd/coleg-harlech	6214	26	0	0	7	372	9	1
 cy/lleoedd/colwyn-castle	5072	28	0	0	10	314	9	1
 cy/lleoedd/conwy	12521	51	0	0	9	547	33	1
+cy/lleoedd/crai-reservoir	5211	34	0	0	7	351	9	1
 cy/lleoedd/craig-gwrtheyrn	5513	35	0	0	7	292	10	1
 cy/lleoedd/craig-ruperra-motte	4473	21	0	0	10	187	10	1
 cy/lleoedd/cresswell-castle	3860	23	0	0	10	256	10	1
@@ -1386,6 +1387,7 @@ cy/lleoedd/gors-fawr-stone-circle	4427	26	0	0	7	257	9	1
 cy/lleoedd/green-castle-llangain	4253	24	0	0	10	241	10	1
 cy/lleoedd/greenfield	6399	31	0	0	4	385	12	1
 cy/lleoedd/grosmont-castle	7998	30	0	0	10	454	10	1
+cy/lleoedd/grwyne-fawr	5433	38	0	0	7	347	9	1
 cy/lleoedd/gwal-y-filiast-llanglydwen	6253	37	0	0	6	369	9	1
 cy/lleoedd/gwrych-castle	5259	27	0	0	6	279	9	1
 cy/lleoedd/gwydir-castle	6632	26	0	0	4	391	10	1
@@ -2205,7 +2207,7 @@ cy/oesoedd/glyndwr	16861	104	0	0	9	564	111	1
 cy/oesoedd/industrial	14716	218	0	0	6	132	257	1
 cy/oesoedd/kings	5190	85	0	0	7	0	93	1
 cy/oesoedd/medieval	8604	101	0	0	10	9	252	1
-cy/oesoedd/modern	13426	240	0	0	7	9	276	1
+cy/oesoedd/modern	13466	240	0	0	7	9	278	1
 cy/oesoedd/revival	7118	113	0	0	4	0	128	1
 cy/oesoedd/roman	13894	80	1	0	5	459	75	1
 cy/oesoedd/saints	25579	374	0	0	7	0	388	1
@@ -3935,7 +3937,7 @@ en/ages/glyndwr	18116	104	0	0	9	573	111	1
 en/ages/industrial	14943	218	0	0	6	132	257	1
 en/ages/kings	5411	85	0	0	7	0	93	1
 en/ages/medieval	9019	101	0	0	10	9	252	1
-en/ages/modern	13381	240	0	0	7	9	276	1
+en/ages/modern	13424	240	0	0	7	9	278	1
 en/ages/revival	7341	113	0	0	4	9	128	1
 en/ages/roman	14441	80	1	0	5	459	75	1
 en/ages/saints	27625	374	0	0	7	0	388	1
@@ -6686,6 +6688,7 @@ en/places/coleg-cymraeg-cenedlaethol	5151	26	2	0	7	250	8	1
 en/places/coleg-harlech	6590	26	0	0	7	377	9	1
 en/places/colwyn-castle	5379	28	0	0	10	314	9	1
 en/places/conwy	13436	51	0	0	9	547	33	1
+en/places/crai-reservoir	5403	34	0	0	7	351	9	1
 en/places/craig-gwrtheyrn	5710	35	0	0	7	292	10	1
 en/places/craig-ruperra-motte	4668	21	0	0	10	187	10	1
 en/places/cresswell-castle	3973	23	0	0	10	256	10	1
@@ -6762,6 +6765,7 @@ en/places/gors-fawr-stone-circle	4578	26	0	0	7	257	9	1
 en/places/green-castle-llangain	4363	24	0	0	10	241	10	1
 en/places/greenfield	6792	31	0	0	4	385	12	1
 en/places/grosmont-castle	8392	30	0	0	10	454	10	1
+en/places/grwyne-fawr	5620	38	0	0	7	347	9	1
 en/places/gwal-y-filiast-llanglydwen	6463	37	0	0	6	369	9	1
 en/places/gwrych-castle	5413	27	0	0	6	279	9	1
 en/places/gwydir-castle	7302	26	0	0	4	391	10	1
