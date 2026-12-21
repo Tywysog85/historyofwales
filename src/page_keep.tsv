@@ -1022,11 +1022,13 @@ cy/erthyglau/maesyronnen	6047	27	0	0	0	427	6	1
 cy/erthyglau/map-ser-gorllewin-cymru	3725	24	0	0	0	34	7	1
 cy/erthyglau/mari-lwyd	5190	25	2	0	0	227	9	1
 cy/erthyglau/meddyginiaethau-brathiadau-a-llosgiadau	5672	26	0	0	0	177	5	1
+cy/erthyglau/meddyginiaethau-brest-a-chalon	5715	27	0	0	0	167	5	1
 cy/erthyglau/meddyginiaethau-clustiau-dannedd-a-gwddf	6055	27	0	0	0	207	5	1
 cy/erthyglau/meddyginiaethau-clwyfau	6102	25	0	0	0	222	5	1
 cy/erthyglau/meddyginiaethau-llygaid	5676	25	0	0	0	175	5	1
 cy/erthyglau/meddyginiaethau-ocsimel	5909	28	0	0	0	215	6	1
 cy/erthyglau/meddyginiaethau-pen-a-chwsg	6031	25	0	0	0	190	6	1
+cy/erthyglau/meddyginiaethau-stumog-a-choluddion	6431	27	0	0	0	220	5	1
 cy/erthyglau/meini-anghofiedig-y-brenhinoedd-arwrol	5414	26	0	0	0	149	7	1
 cy/erthyglau/meini-ar-haul	7524	27	0	0	0	374	17	1
 cy/erthyglau/melin-wlan-y-priordy-aberhonddu	6100	25	0	0	0	80	7	1
@@ -1480,7 +1482,7 @@ cy/lleoedd/narberth-castle	7115	28	0	0	10	457	10	1
 cy/lleoedd/national-museum-cardiff	4875	28	0	0	7	326	8	1
 cy/lleoedd/national-war-memorial-cardiff	5634	26	1	0	7	334	9	1
 cy/lleoedd/neath-castle	6814	28	0	0	10	332	10	1
-cy/lleoedd/neathabbey	7160	35	0	0	10	421	13	1
+cy/lleoedd/neathabbey	7225	36	0	0	10	421	14	1
 cy/lleoedd/neuadd-reservoirs	5520	32	0	0	7	329	8	1
 cy/lleoedd/nevern-castle	3836	24	0	0	10	219	10	1
 cy/lleoedd/newcastle-castle-bridgend	5373	29	0	0	10	351	10	1
@@ -1608,7 +1610,7 @@ cy/lleoedd/university-of-south-wales	6348	24	1	0	7	359	9	1
 cy/lleoedd/university-of-wales-trinity-saint-david	6585	23	0	0	7	436	9	1
 cy/lleoedd/usk-castle	6072	30	0	0	10	304	10	1
 cy/lleoedd/usk-reservoir	5526	32	0	0	7	389	8	1
-cy/lleoedd/vallecrucis	8512	38	0	0	10	478	9	1
+cy/lleoedd/vallecrucis	8536	39	0	0	10	478	10	1
 cy/lleoedd/vyrnwy	6705	30	0	0	6	384	11	1
 cy/lleoedd/waterfront-museum	3723	27	0	0	5	235	12	1
 cy/lleoedd/welsh-national-school-of-medicine	5959	24	0	0	6	345	9	1
@@ -2821,7 +2823,7 @@ cy/pobl/math	4415	36	0	0	5	93	73	1
 cy/pobl/matholwch	3931	34	0	0	5	69	71	1
 cy/pobl/maurice-turnbull	6719	31	2	0	1	552	17	1
 cy/pobl/max-boyce	6069	30	1	0	1	334	19	1
-cy/pobl/meddygon-myddfai	7542	38	0	0	3	276	20	1
+cy/pobl/meddygon-myddfai	7709	40	0	0	3	276	22	1
 cy/pobl/medrawd	7090	50	1	0	5	175	75	1
 cy/pobl/medwy	5798	26	2	0	7	266	8	1
 cy/pobl/megan-lloyd-george	6371	27	1	0	1	334	21	1
@@ -5488,10 +5490,12 @@ en/long-reads/rebecca-riots	7440	26	2	0	0	394	12	1
 en/long-reads/red-kites	7320	24	1	0	0	506	6	1
 en/long-reads/relicks-of-the-welsh-bards	5891	24	0	0	0	211	10	1
 en/long-reads/remedies-bites-and-burns	7010	26	0	0	0	177	5	1
+en/long-reads/remedies-chest-and-heart	7110	27	0	0	0	167	5	1
 en/long-reads/remedies-ears-teeth-and-throat	7819	27	0	0	0	207	5	1
 en/long-reads/remedies-eyes	7128	25	0	0	0	175	5	1
 en/long-reads/remedies-head-and-sleep	7322	25	0	0	0	190	6	1
 en/long-reads/remedies-oxymel	6823	28	0	0	0	215	6	1
+en/long-reads/remedies-stomach-and-bowels	8065	27	0	0	0	220	5	1
 en/long-reads/remedies-wounds	7333	25	0	0	0	222	5	1
 en/long-reads/renaissance-houses-glamorgan-gwent	5723	25	0	0	0	135	8	1
 en/long-reads/researching-the-war	5608	30	0	0	0	288	7	1
@@ -6205,7 +6209,7 @@ en/people/math	4817	36	0	0	5	93	73	1
 en/people/matholwch	4344	34	0	0	5	69	71	1
 en/people/maurice-turnbull	6652	31	2	0	1	552	17	1
 en/people/max-boyce	6153	30	1	0	1	334	19	1
-en/people/meddygon-myddfai	8177	38	0	0	3	276	20	1
+en/people/meddygon-myddfai	8358	40	0	0	3	276	22	1
 en/people/medrawd	7606	50	1	0	5	175	75	1
 en/people/medwy	7185	26	2	0	7	266	8	1
 en/people/megan-lloyd-george	6792	27	1	0	1	334	21	1
@@ -6846,7 +6850,7 @@ en/places/narberth-castle	7626	28	0	0	10	457	10	1
 en/places/national-museum-cardiff	5095	28	0	0	7	326	8	1
 en/places/national-war-memorial-cardiff	6120	26	1	0	7	334	9	1
 en/places/neath-castle	7294	28	0	0	10	332	10	1
-en/places/neathabbey	7667	35	0	0	10	421	13	1
+en/places/neathabbey	7733	36	0	0	10	421	14	1
 en/places/neuadd-reservoirs	5687	32	0	0	7	329	8	1
 en/places/nevern-castle	4157	24	0	0	10	219	10	1
 en/places/newcastle-castle-bridgend	5548	29	0	0	10	351	10	1
@@ -6974,7 +6978,7 @@ en/places/university-of-south-wales	6604	24	1	0	7	359	9	1
 en/places/university-of-wales-trinity-saint-david	6740	23	0	0	7	436	9	1
 en/places/usk-castle	6548	30	0	0	10	304	10	1
 en/places/usk-reservoir	5632	32	0	0	7	389	8	1
-en/places/vallecrucis	9038	38	0	0	10	478	9	1
+en/places/vallecrucis	9057	39	0	0	10	478	10	1
 en/places/vyrnwy	7227	30	0	0	6	384	11	1
 en/places/waterfront-museum	3816	27	0	0	5	235	12	1
 en/places/welsh-national-school-of-medicine	6264	24	0	0	6	345	9	1
