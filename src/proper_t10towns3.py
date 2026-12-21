@@ -27,7 +27,7 @@ CITES = {
         by=("Powys Digital History Project", "Prosiect Hanes Digidol Powys"),
         note=("On Friday 22 September 1843 the Pen-y-pistyll tollgate on the north road from Rhayader was attacked, and two days later the Llangurig gates were destroyed; at about 1 a.m. on 29 September forty to fifty people in women’s clothes, armed, attacked the bridge tollgates in Cwmdeuddwr, sawed off the gateposts, smashed the gates and threw the pieces into the river; others in the town said there were 100 or 150; many claimed to know who ‘Rebecca’ was but revealed nothing; special constables under a trained sergeant were appointed to guard the rebuilt gates.",
               "Ddydd Gwener 22 Medi 1843 ymosodwyd ar glwyd Pen-y-pistyll ar y ffordd i’r gogledd o Raeadr, a deuddydd yn ddiweddarach dinistriwyd clwydi Llangurig; tua 1 y bore ar 29 Medi ymosododd deugain i hanner cant o bobl arfog mewn dillad merched ar glwydi’r bont yng Nghwmdeuddwr, llifio’r pyst, chwalu’r clwydi a thaflu’r darnau i’r afon; dywedai eraill yn y dref fod 100 neu 150; honnai llawer eu bod yn gwybod pwy oedd ‘Beca’ ond ni ddatgelwyd dim; penodwyd cwnstabliaid arbennig dan ringyll hyfforddedig i warchod y clwydi a ailgodwyd."),
-        url="http://history.powys.org.uk/school1/rhayader/atoms.shtml", lang="en"),
+        url="https://history.powys.org.uk/school1/rhayader/atoms.shtml", lang="en"),
     "t10t3-lewis-newbridge": dict(
         short=("Lewis, 1849", "Lewis, 1849"),
         t="Newbridge, and Pont-y-Pridd (Newbridge – Nottage)",

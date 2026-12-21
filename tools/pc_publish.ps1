@@ -68,6 +68,17 @@ $env:GOATCOUNTER     = 'historyofwales'
 $env:LEADERBOARD_URL = 'https://historyofwales-quiz.historyofwales.workers.dev'
 $env:EMAIL_FORM      = 'https://d28aeba3.sibforms.com/serve/MUIFAPDBYFv6E05HJ9Fc49REwHP6xPF5JvrfH99Y76JelFHFetBwPILzCw1nNHcZ93WkB4n_D-CU6XmIwEcjWdHFzPYuj5Lh9LzADGQZENmqLztJJ9mUtxe_b5oCuqXMoCHtjOiCLR69AEAhha6pzHRz8AneZ19ZGkT1IaNhZgFzHaYswONGHzrWF4mPjPPrbhianGIthb_Xl9MDAQ=='
 
+# Before any reset, keep a copy of what would be thrown away (audit 21 Dec 2026): saved-changes-<time>-<why>.patch next
+# to this script. Nothing on main is lost by a reset, but a change made by hand in this copy would be.
+function Save-Changes($why) {
+    $diff = git diff HEAD 2>$null
+    if ($diff) {
+        $f = Join-Path $Here "saved-changes-$(Get-Date -Format 'yyyyMMdd-HHmm')-$why.patch"
+        $diff | Set-Content $f -Encoding utf8
+        Log "Kept the changed files as $f before resetting."
+    }
+}
+
 function Log($msg) { "$(Get-Date -Format 'yyyy-MM-dd HH:mm:ss')  $msg" | Out-File -FilePath $Log -Append -Encoding utf8 }
 
 # status.json: result is ok, nothing-new, failed or skipped; message is in plain words.
@@ -89,29 +100,26 @@ if ((Test-Path $Log) -and (Get-Item $Log).Length -gt 1MB) {
     $keep | Set-Content $Log -Encoding utf8
 }
 
-# --- Lock: never two runs at once. A normal run takes 10 to 45 minutes. The lock is left over (stale) when the
-# run that made it is gone, or when it is older than 45 minutes (that run is stuck: stop it). Ifan, 8 Dec 2026:
-# "make sure that the locks are cleared". ---
-if (Test-Path $Lock) {
-    $age = (Get-Date) - (Get-Item $Lock).LastWriteTime
-    $owner = $null
-    $lockPid = 0
-    try { $lockPid = [int](((Get-Content $Lock -Raw).Trim() -split ' ')[0]) } catch { }
-    if ($lockPid -gt 0) {
-        $owner = Get-CimInstance Win32_Process -Filter "ProcessId=$lockPid" -ErrorAction SilentlyContinue |
-            Where-Object { $_.Name -like 'powershell*' -or $_.Name -like 'pwsh*' }
-    }
-    if ($owner -and $age.TotalMinutes -lt 45) {
-        Log "Another run holds the lock (started $([int]$age.TotalMinutes) min ago); exiting."
-        Status 'skipped' "Another publish was still running (started $([int]$age.TotalMinutes) min ago)." ''
-        exit 0
-    }
-    if ($owner) {
-        Log "Stopping a stuck run (process $lockPid, started $([int]$age.TotalMinutes) min ago)."
-        Stop-Process -Id $lockPid -Force -ErrorAction SilentlyContinue
-        Start-Sleep -Seconds 5
-    }
-    Log "Removing stale lock (made $([int]$age.TotalMinutes) min ago by a run that is no longer working)."
+# --- Lock: never two runs at once (audit 21 Dec 2026, replacing the lock file and its 45-minute kill). Windows itself
+# holds a named mutex for this run and frees it the moment the run ends, even if it crashes, so a lock can never be
+# left over, and only the run that holds it can let it go. A run still going is never stopped, however long it takes:
+# the next run just waits its turn (an hour later), and says how long the other has been going. publish.lock is kept
+# only as a note of who holds the mutex and since when (for the log and for people looking). ---
+$CardsPending = Join-Path $Here 'cards-pending.txt'
+$Mutex = New-Object System.Threading.Mutex($false, 'Global\HistoryOfWalesPublish')
+$HaveLock = $false
+try { $HaveLock = $Mutex.WaitOne(0) }
+catch [System.Threading.AbandonedMutexException] { $HaveLock = $true; Log 'The last run stopped without letting go of the lock; Windows passed it on to this run.' }
+if (-not $HaveLock) {
+    $since = ''
+    try { $since = ((Get-Content $Lock -Raw).Trim() -split ' ')[1] } catch { }
+    $mins = 0
+    try { $mins = [int]((Get-Date) - [datetime]$since).TotalMinutes } catch { }
+    $note = if ($mins -ge 120) { " It has been going $mins minutes, which is longer than usual: look at publish.log." } else { '' }
+    Log "Another run holds the lock (started $mins min ago); this run waits for the next hour.$note"
+    Status 'skipped' "Another publish was still running (started $mins min ago).$note" ''
+    $Mutex.Dispose()
+    exit 0
 }
 Set-Content $Lock "$PID $(Get-Date -Format s)"
 
@@ -119,13 +127,20 @@ try {
     Log "=== run start === (token found: $TokenFound)"
     Set-Location $Repo
 
-    # Wait (up to 30 min) if the daily-update task is pulling/building right now.
-    for ($w = 0; $w -lt 30; $w++) {
-        $daily = Get-CimInstance Win32_Process -Filter "Name='powershell.exe'" |
+    # Wait (up to 30 min) if the daily-update task is pulling/building right now. If it is still going after that,
+    # do not touch the same folder at the same time: skip this hour and say why (audit 21 Dec 2026).
+    $daily = $null
+    for ($w = 0; $w -lt 31; $w++) {
+        $daily = Get-CimInstance Win32_Process -Filter "Name='powershell.exe' OR Name='pwsh.exe'" |
             Where-Object { $_.CommandLine -like '*update-historyofwales.ps1*' }
-        if (-not $daily) { break }
+        if (-not $daily -or $w -eq 30) { break }
         if ($w -eq 0) { Log 'Daily-update task is running; waiting for it to finish.' }
         Start-Sleep -Seconds 60
+    }
+    if ($daily) {
+        Log 'Daily-update task is still running after 30 minutes; not publishing this hour, so the two never change the same folder together.'
+        Status 'skipped' 'The daily update was still running after 30 minutes, so this publish waited for the next hour.' ''
+        return
     }
 
     # A run that dies mid-pull leaves git's own lock and a half-updated copy (8 Dec 2026: the 15:00 run died, leaving
@@ -146,13 +161,31 @@ try {
     $dirty = @(git status --porcelain --untracked-files=no 2>$null)
     if ($dirty.Count -gt 0) {
         Log "Repairing the PC copy: $($dirty.Count) changed file(s) left over ($((($dirty | Select-Object -First 5) -join '; ').Trim())); resetting to main."
+        Save-Changes 'left-over'
         git reset --hard origin/main 2>&1 | Out-Null
     }
     $last   = if (Test-Path $LastFile) { (Get-Content $LastFile -Raw).Trim() } else { '' }
     $today  = Get-Date -Format 'yyyy-MM-dd'
     $doneToday = (Test-Path $DayFile) -and ((Get-Content $DayFile -Raw).Trim() -eq $today)
 
-    if ($remote -eq $last -and $doneToday) { Log "Nothing new (main is $($remote.Substring(0,8)), already published)."; Status 'nothing-new' 'Nothing new to publish.' $remote; return }
+    if ($remote -eq $last -and $doneToday) {
+        # Share pictures that failed last time are tried again, even with nothing new on main (audit 21 Dec 2026).
+        if ((Test-Path $CardsPending) -and (Test-Path $CardCopy)) {
+            $pend = (Get-Content $CardsPending -Raw).Trim()
+            Log "Nothing new on main, but the share pictures of $($pend.Substring(0, [Math]::Min(8, $pend.Length))) did not upload last time: trying them again."
+            $cout = npx --yes $Wrangler pages deploy $CardCopy --project-name historyofwales-cards --branch main --commit-dirty=true --commit-hash $remote 2>&1 | Out-String
+            if ($LASTEXITCODE -eq 0 -and $cout -match 'Deployment complete') {
+                Remove-Item $CardsPending -Force -ErrorAction SilentlyContinue
+                Log 'Share pictures uploaded on the retry.'
+                Status 'ok' "Published $($remote.Substring(0,8)) (share pictures uploaded on a retry)." $remote
+            } else {
+                Log "Share pictures retry FAILED:$((($cout -split "`n") | Where-Object { $_ -match '\S' } | Select-Object -Last 6) -join ' | ')"
+                Status 'partial' 'The site is published, but its share pictures still did not upload; trying again next hour.' $remote
+            }
+            return
+        }
+        Log "Nothing new (main is $($remote.Substring(0,8)), already published)."; Status 'nothing-new' 'Nothing new to publish.' $remote; return
+    }
     $reason = if ($remote -ne $last) { "main is at $($remote.Substring(0,8)), last published $(if ($last) { $last.Substring(0,8) } else { 'none' })" } else { 'first run of the day (anniversaries move on)' }
     Log "Publishing: $reason."
 
@@ -164,6 +197,7 @@ try {
     if ($LASTEXITCODE -ne 0) {
         # e.g. new files from a stopped update stand in the way: put the copy straight onto main instead.
         Log "git pull refused ($((($pull | Select-Object -First 3) -join ' | ').Trim())); repairing: resetting the PC copy to main."
+        Save-Changes 'pull-refused'
         git reset --hard origin/main 2>&1 | Out-Null
         if ($LASTEXITCODE -ne 0 -or (git rev-parse HEAD).Trim() -ne $remote) { Log 'Repair failed; not publishing.'; Status 'failed' 'The PC copy would not update from GitHub, even after a repair.' $remote; return }
     }
@@ -181,7 +215,8 @@ try {
     if (Test-Path "$Repo\tools\split_photos.py") {
         $split = & $Python tools/split_photos.py 2>&1
         if ($LASTEXITCODE -ne 0) { Log "Photos split FAILED: $(($split | Select-Object -Last 6) -join ' | ')"; Status 'failed' 'Moving the photos out of the site failed.' $head; return }
-        Log "Photos split: $(($split | Select-Object -First 3) -join ' | ')"
+        # the whole report, Cloudflare's redirect capacity after the split included, for later audits (audit 21 Dec 2026)
+        Log "Photos split: $((($split | Where-Object { $_ -match '\S' }) -join ' | '))"
         # Add only (/E): never remove a photo before the new site is up (step 8).
         robocopy "$Repo\_photos" $PhotoCopy /E /NFL /NDL /NJH /NJS /NP /R:2 /W:5 | Out-Null
         if ($LASTEXITCODE -ge 8) { Log "Copying _photos failed (robocopy $LASTEXITCODE)."; Status 'failed' 'Copying the photos failed.' $head; return }
@@ -225,8 +260,13 @@ try {
             Start-Sleep -Seconds (20 * $try)
         }
         $nCards = (Get-ChildItem $CardCopy -Recurse -File).Count
-        if ($cardsOk) { Log "Share pictures uploaded ($nCards files, historyofwales-cards)." }
-        else { $cardNote = ' Share pictures did not upload.'; Log "Share pictures upload FAILED:$((($cout -split "`n") | Where-Object { $_ -match '\S' } | Select-Object -Last 6) -join ' | ')" }
+        if ($cardsOk) { Log "Share pictures uploaded ($nCards files, historyofwales-cards)."; Remove-Item $CardsPending -Force -ErrorAction SilentlyContinue }
+        else {
+            # Never counted as a full success: noted for a retry each hour until they go up (audit 21 Dec 2026).
+            $cardNote = ' Share pictures did not upload; they are tried again next hour.'
+            Set-Content $CardsPending $head
+            Log "Share pictures upload FAILED (kept for a retry):$((($cout -split "`n") | Where-Object { $_ -match '\S' } | Select-Object -Last 6) -join ' | ')"
+        }
     }
     $nSite = (Get-ChildItem $Copy -Recurse -File).Count
     Log "Files in the site upload: $nSite (Cloudflare's limit is 20,000)."
@@ -249,7 +289,8 @@ try {
         Log "Upload try $try failed:$((($out -split "`n") | Where-Object { $_ -match '\S' } | Select-Object -Last 6) -join ' | ')"
     }
     if (-not $ok) { Log 'Upload FAILED after 4 tries.'; Status 'failed' 'The upload to Cloudflare failed 4 times.' $head; return }
-    Status 'ok' "Published $($head.Substring(0,8)).$cardNote" $head
+    if (Test-Path $CardsPending) { Status 'partial' "Published $($head.Substring(0,8)), but not completely.$cardNote" $head }
+    else { Status 'ok' "Published $($head.Substring(0,8))." $head }
     # The new site is live: now trim the photos copy to the photos it uses (step 8); Cloudflare gets the trim next run.
     if (Test-Path "$Repo\_photos") {
         robocopy "$Repo\_photos" $PhotoCopy /MIR /NFL /NDL /NJH /NJS /NP /R:2 /W:5 | Out-Null
@@ -265,6 +306,9 @@ try {
 }
 catch { Log "Error: $_"; Status 'failed' "The publish stopped with an error: $_" '' }
 finally {
+    # Only this run holds the mutex, so only this run clears the note and lets go (audit 21 Dec 2026).
     Remove-Item $Lock -Force -ErrorAction SilentlyContinue
+    try { $Mutex.ReleaseMutex() } catch { }
+    $Mutex.Dispose()
     Log '=== run end ==='
 }

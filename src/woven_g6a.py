@@ -133,7 +133,7 @@ CITES = dict([
        ("The Church in Wales, Church Heritage Cymru; Cadw", "Yr Eglwys yng Nghymru, Church Heritage Cymru; Cadw"),
        ("The church is traditionally ‘founded by St Patrick himself’, and ‘below is a cave where St Patrick himself worshipped having been shipwrecked’; Cadw: in an isolated coastal place north-west of Cemaes Bay, the present church may have twelfth-century origins, with a twelfth-century font, and is listed in the Norwich Taxation of 1254.",
         "Yn ôl traddodiad sefydlwyd yr eglwys gan Badrig Sant ei hun, ac oddi tani mae ogof lle bu Padrig yn addoli wedi iddo gael ei longddryllio; Cadw: mewn lle unig ar yr arfordir i’r gogledd-orllewin o Gemaes, efallai fod gwreiddiau’r eglwys bresennol yn y ddeuddegfed ganrif, gyda bedyddfaen o’r ddeuddegfed ganrif, ac fe’i rhestrir yn Nhrethiant Norwich 1254."),
-       "https://heritage.churchinwales.org.uk/church-heritage-record-st-patrick-llanbadrig-7704"),
+       None),   # the old Church Heritage Record system is gone (404, no copy found); kept as a reference without a link (audit 21 Dec 2026)
     # Pelagius
     _c("g6a7-ce-pel-rome", ("Catholic Encyclopedia, ‘Pelagius and Pelagianism’", "Catholic Encyclopedia, ‘Pelagius and Pelagianism’"),
        "Pelagius and Pelagianism: Carthage, Jerusalem and Rome, 411 to 418", _CE_BY,

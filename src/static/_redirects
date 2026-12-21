@@ -43,6 +43,19 @@
 /cy/llys-rhosyr /cy/lleoedd/llysrhosyr 301
 /llys-rhosyr.html /en/places/llysrhosyr 301
 /cy/llys-rhosyr.html /cy/lleoedd/llysrhosyr 301
+# Their .html and short forms answered 404 (audit, 21 Dec 2026); straight to the final page, no second hop.
+/llys-rhosyr /en/places/llysrhosyr 301
+/en/llys-rhosyr.html /en/places/llysrhosyr 301
+/en/3d/aberffraw.html /en/places/aberffraw 301
+/cy/3d/aberffraw.html /cy/lleoedd/aberffraw 301
+/en/3d/dolwyddelan.html /en/places/dolwyddelan 301
+/cy/3d/dolwyddelan.html /cy/lleoedd/dolwyddelan 301
+/en/3d/dinefwr-tour.html /en/3d/dinefwr 301
+/cy/3d/dinefwr-tour.html /cy/3d/dinefwr 301
+/en/3d/sycharth-tour.html /en/3d/sycharth 301
+/cy/3d/sycharth-tour.html /cy/3d/sycharth 301
+/en/3d/glyndyfrdwy-tour.html /en/3d/glyndyfrdwy 301
+/cy/3d/glyndyfrdwy-tour.html /cy/3d/glyndyfrdwy 301
 # Topics Overview and Topic guides became one page, Browse by Topic (outside navigation review, Ifan 28 Nov 2026).
 /en/explore-topics /en/topics/ 301
 /cy/explore-topics /cy/pynciau/ 301

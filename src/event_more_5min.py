@@ -23,7 +23,7 @@ _c("e5-wru-bleddyn", WRU, "Tribute to Bleddyn Williams, 1923–2009", WRU,
 _c("e5-cardiff-1953", ("Cardiff RFC", "Clwb Rygbi Caerdydd"), "Cardiff RFC Season Review 1953", ("Cardiff RFC", "Clwb Rygbi Caerdydd"),
    "Cardiff beat New Zealand 8–3 at the Arms Park on 21 November 1953, with Bleddyn Williams as captain for the match.",
    "Curodd Caerdydd Seland Newydd 8–3 ar Barc yr Arfau ar 21 Tachwedd 1953, gyda Bleddyn Williams yn gapten am y gêm.",
-   "http://cardiffrfc.com/1182-2")
+   "https://cardiffrfc.com/1182-2")
 _c("e5-wru-lloyd", WRU, "Obituary: ex-Wales captain Lloyd Williams dies (2017)", WRU,
    "Lloyd Williams, who later captained Wales, was a reserve for Cardiff when they beat the All Blacks in 1953, when his brother Bleddyn was captain.",
    "Roedd Lloyd Williams, a fu’n gapten Cymru yn ddiweddarach, yn eilydd i Gaerdydd pan gurwyd y Crysau Duon yn 1953, a’i frawd Bleddyn yn gapten.",

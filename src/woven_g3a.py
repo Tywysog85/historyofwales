@@ -93,7 +93,7 @@ CITES = dict([
        ("The Church in Wales, Church Heritage Record", "Yr Eglwys yng Nghymru, Cofnod Treftadaeth Eglwysi"),
        ("Griffith Jones, with the aid of his patron Bridget Bevan, set up the circulating schools, which established literacy such that over half the population of Wales passed through them; the church is built of Old Red Sandstone rubble, with a limestone west tower of three stages.",
         "Sefydlodd Griffith Jones, gyda chymorth Bridget Bevan, yr ysgolion cylchynol, a bu dros hanner poblogaeth Cymru drwyddynt; codwyd yr eglwys o rwbel Hen Dywodfaen Coch, gyda thŵr calchfaen."),
-       "https://heritage.churchinwales.org.uk/church-heritage-record-st-teilo-llanddowror-3715"),
+       None),   # the old Church Heritage Record system is gone (404, no copy found); kept as a reference without a link (audit 21 Dec 2026)
     _c("g3a7-glam-gibbs", ("Glamorgan Cricket Archives", "Archifau Criced Morgannwg"), "Reggie Gibbs (Glamorgan player biography)",
        ("Glamorgan Cricket Archives", "Archifau Criced Morgannwg"),
        ("Educated at Queen’s College, Taunton; Glamorgan debut against Wiltshire at Trowbridge in 1902; scored a try in the 1905 win over New Zealand and for Cardiff against the 1907 South Africans; six tries in four matches for Wales in 1908; top scorer for the Anglo-Welsh team in New Zealand in 1908 with 28 points in ten appearances; captain of Penarth 1903-04; career-best 95 against Monmouthshire at Rodney Parade in 1913; on the Glamorgan committee 1910-26 and in 1921 one of three advisers as the club prepared for first-class cricket; his daughter Shelagh was a Welsh international golfer.",

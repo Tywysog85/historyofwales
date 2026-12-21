@@ -49,7 +49,7 @@ CITES["sj-socialism"] = src("Socialism Today, 1999", "Socialism Today, 1999", "T
     "Geoff Jones, Socialism Today 41 (September 1999)", "Geoff Jones, Socialism Today 41 (Medi 1999)",
     "Review: James finds no evidence that the ancient islanders called themselves Celts or that Greek and Roman writers called them so; he holds that the modern idea of the island Celts grew in the eighteenth and nineteenth centuries, above all among scholars in Wales and Scotland, as an answer to an English-led British identity.",
     "Adolygiad: ni wêl James dystiolaeth i hen bobl yr ynysoedd alw eu hunain yn Geltiaid nac i awduron Groeg a Rhufain eu galw felly; daliai i’r syniad modern o Geltiaid yr ynysoedd dyfu yn y ddeunawfed a’r bedwaredd ganrif ar bymtheg, yn anad dim ymysg ysgolheigion yng Nghymru a’r Alban, fel ateb i hunaniaeth Brydeinig dan arweiniad Lloegr.",
-    url="http://socialismtoday.org/archive/41/celts41.html")
+    url="https://socialismtoday.org/archive/41/celts41.html")
 CITES["sj-dura"] = src("Simon James, Dura-Europos", "Simon James, Dura-Europos", "The Excavations at Dura-Europos 1928–1937, Final Report VII: The Arms and Armour and other Military Equipment",
     "Simon James (London: British Museum Press, 2004)", "Simon James (Llundain: British Museum Press, 2004)",
     "The final report on the Roman and Persian arms and armour found by Yale University and the French Academy at Dura-Europos on the Euphrates; reviewed in Antiquity.",

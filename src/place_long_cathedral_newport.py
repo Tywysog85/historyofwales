@@ -50,7 +50,7 @@ CITES["nc-chc"] = src(
     "fwrdeistref wreiddiol, tua 1140, yn rhyw draean o blwyf Gwynllyw; tyfodd ceiau Casnewydd yn gyflym ar ôl agor camlesi "
     "Sir Fynwy yn 1799, ac erbyn 1830 hi oedd porthladd glo mwyaf Cymru; daeth statws dinas yn 2002; mae’r eglwys gadeiriol "
     "ar agor ar gyfer addoli.",
-    url="https://heritage.churchinwales.org.uk/chr/ChurchDetails.aspx?id=4110")
+    url=None)   # the old Church Heritage Record system is gone (404, no copy found); kept as a reference without a link (audit 21 Dec 2026)
 CITES["nc-medieval"] = src(
     "Medieval Heritage", "Medieval Heritage", "Newport: St Woolos’ Church",
     "medievalheritage.eu, Ancient and medieval architecture", "medievalheritage.eu, Pensaernïaeth hynafol a chanoloesol",

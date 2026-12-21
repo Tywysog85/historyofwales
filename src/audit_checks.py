@@ -178,27 +178,96 @@ def long_reads(site):
     return bad, still
 
 
-_HREFLANG = re.compile(r'<(?:link|a)\b[^>]*?hreflang="cy"[^>]*?href="(?:https?://[^"]*?)?(/cy/[^"#?]*)"|<(?:link|a)\b[^>]*?href="(?:https?://[^"]*?)?(/cy/[^"#?]*)"[^>]*?hreflang="cy"')
+_ALT = re.compile(r'<link\b[^>]*\brel="alternate"[^>]*>')
+_CANON = re.compile(r'<link\b[^>]*\brel="canonical"[^>]*\bhref="([^"]*)"')
+_HEAD_END = re.compile(r"</head>", re.I)
+SITE_ROOT = "https://historyofwales.cymru"
+
+
+def _addr(site, path):
+    """The address a built file is served at: en/places/x.html -> /en/places/x, cy/index.html -> /cy/, index.html -> /."""
+    rel = os.path.relpath(path, site).replace(os.sep, "/")
+    if rel.endswith("index.html"):
+        return "/" + rel[:-len("index.html")]
+    return "/" + rel[:-5]
+
+
+def _built(site, addr):
+    """True when an address has a page: /x -> x.html or x/index.html; /x/ -> x/index.html (an empty folder is not a page)."""
+    a = addr.lstrip("/")
+    if not a:
+        return os.path.isfile(os.path.join(site, "index.html"))
+    if a.endswith("/"):
+        return os.path.isfile(os.path.join(site, a, "index.html"))
+    return os.path.isfile(os.path.join(site, a + ".html")) or os.path.isfile(os.path.join(site, a, "index.html"))
+
+
+def head_links(doc):
+    """(canonical, {hreflang: address}, problems) from the page head only: a language-switch link in the page body is
+    not an hreflang (audit 21 Dec 2026: the old check took any <a hreflang="cy"> as the pair)."""
+    m = _HEAD_END.search(doc)
+    head = doc[:m.start()] if m else doc
+    alts, probs = {}, []
+    for tag in _ALT.findall(head):
+        hl = re.search(r'\bhreflang="([^"]+)"', tag)
+        hr = re.search(r'\bhref="([^"]+)"', tag)
+        if not (hl and hr):
+            continue
+        k, v = hl.group(1), hr.group(1)
+        if k in alts and alts[k] != v:
+            probs.append(f"two hreflang=\"{k}\" links")
+        alts[k] = v
+    c = _CANON.search(head)
+    return (c.group(1) if c else ""), alts, probs
+
+
+def pair_problems(site, files, root=SITE_ROOT):
+    """Every indexable English and Welsh page (home pages too) must carry, in its head: a canonical to itself; hreflang
+    en, cy and x-default; the en and cy links naming built pages; x-default the English page; and its pair must name it
+    back (audit 21 Dec 2026). Pages with noindex, no <main> (tools, 3D viewers) and the 404 page are left out."""
+    bad, info = [], {}
+    for path in files:
+        s = _read(path)
+        if "<main" not in s or 'name="robots" content="noindex' in s or os.path.basename(path) == "404.html":
+            continue
+        me = _addr(site, path)
+        canon, alts, probs = head_links(s)
+        rel = os.path.relpath(path, site).replace(os.sep, "/")
+        bad += [f"{rel}: {p}" for p in probs]
+        if canon != root + me:
+            bad.append(f"{rel}: canonical is {canon or 'missing'}, not {root + me}")
+        lang = "cy" if me.startswith("/cy/") else "en"
+        for k in ("en", "cy", "x-default"):
+            if k not in alts:
+                bad.append(f"{rel}: no hreflang=\"{k}\" link in the head")
+        for k in ("en", "cy"):
+            v = alts.get(k, "")
+            if v and not v.startswith(root + "/"):
+                bad.append(f"{rel}: hreflang=\"{k}\" is not an address on this site: {v}")
+            elif v and not _built(site, v[len(root):]):
+                bad.append(f"{rel}: its hreflang=\"{k}\" page {v[len(root):]} was not built")
+        if alts.get(lang) and alts[lang] != root + me:
+            bad.append(f"{rel}: hreflang=\"{lang}\" names {alts[lang]}, not this page")
+        if alts.get("x-default") and alts.get("en") and alts["x-default"] != alts["en"]:
+            bad.append(f"{rel}: x-default {alts['x-default']} is not the English page {alts['en']}")
+        info[me] = (rel, alts)
+    # each pair names the other back
+    for me, (rel, alts) in info.items():
+        lang = "cy" if me.startswith("/cy/") else "en"
+        other = "en" if lang == "cy" else "cy"
+        v = alts.get(other, "")
+        there = info.get(v[len(root):]) if v.startswith(root) else None
+        if there and there[1].get(lang) != root + me:
+            bad.append(f"{rel}: its pair {v[len(root):]} names {there[1].get(lang) or 'no page'} back, not {me}")
+    return bad
 
 
 def pairs(site):
-    bad = []
-    for dp, _, fs in os.walk(os.path.join(site, "en")):
-        for f in fs:
-            if not f.endswith(".html"):
-                continue
-            s = _read(os.path.join(dp, f))
-            if "<main" not in s or 'name="robots" content="noindex' in s:
-                continue
-            m = _HREFLANG.search(s)
-            rel = os.path.relpath(os.path.join(dp, f), site)
-            if not m:
-                bad.append(f"{rel}: no Cymraeg pair")
-                continue
-            u = (m.group(1) or m.group(2)).rstrip("/")
-            if not any(os.path.exists(os.path.join(site, u.lstrip("/") + x)) for x in (".html", "/index.html", "")):
-                bad.append(f"{rel}: its Cymraeg pair {u} was not built")
-    return bad
+    files = [os.path.join(dp, f) for top in ("en", "cy") for dp, _, fs in os.walk(os.path.join(site, top)) for f in fs if f.endswith(".html")]
+    files += [os.path.join(site, "index.html")]
+    # the site's own address, as this build wrote it (the publish builds for historyofwales.cymru; a test build may not)
+    root = (head_links(_read(os.path.join(site, "index.html")))[0] or SITE_ROOT + "/").rstrip("/")
+    return pair_problems(site, [f for f in files if os.path.exists(f)], root)
 
 
 def cy_buttons():

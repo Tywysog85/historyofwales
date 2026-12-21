@@ -99,7 +99,7 @@ _c("t5-cymbeline", ("Shakespeare, Cymbeline", "Shakespeare, Cymbeline"), "Cymbel
    ("William Shakespeare, The Complete Works, MIT Shakespeare text", "William Shakespeare, The Complete Works, testun Shakespeare MIT"),
    "Imogen: ‘O, for a horse with wings! … how far it is to this same blessed Milford’; later the Roman legions from Gaul come to land at Milford-Haven.",
    "Imogen: ‘O, for a horse with wings! … how far it is to this same blessed Milford’; yn ddiweddarach daw llengoedd Rhufain o Âl i lanio yn Aberdaugleddau.",
-   "http://shakespeare.mit.edu/cymbeline/full.html")
+   "https://shakespeare.mit.edu/cymbeline/full.html")
 
 
 # ---------------------------------------------------------------- Bridgend

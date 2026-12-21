@@ -63,9 +63,12 @@ STATUS = {
     "llywernog": dict(status=("The Silver Mountain Experience is temporarily closed. Check the operator’s website for reopening news",
                               "Mae Profiad y Mynydd Arian ar gau dros dro. Gwiriwch wefan y gweithredwr am newyddion am ailagor"),
                       url="https://www.silvermountainexperience.co.uk/", by=("The Silver Mountain Experience", "Profiad y Mynydd Arian"), checked=("14 December 2026", "14 Rhagfyr 2026")),
-    "llancaiach-fawr": dict(status=("Closed to regular visitors. Please check for a confirmed reopening date before travelling",
-                                    "Ar gau i ymwelwyr ar hyn o bryd. Gwiriwch a oes dyddiad ailagor wedi’i gadarnhau cyn teithio"),
-                            url="https://www.llancaiachfawr.co.uk/", by=("Llancaiach Fawr", "Llancaiach Fawr"), checked=("12 December 2026", "12 Rhagfyr 2026")),
+    # 21 Dec 2026 (Ifan): the old llancaiachfawr.co.uk domain now carries gambling adverts, so it is never linked again
+    # (src/bad_domains.py stops the build if it comes back). Preferred operator withdrew, Caerphilly Observer 18 Dec 2026.
+    "llancaiach-fawr": dict(status=("Closed to regular visitors. No reopening date has been confirmed",
+                                    "Ar gau i ymwelwyr ar hyn o bryd. Nid oes dyddiad ailagor wedi’i gadarnhau"),
+                            url="https://caerphilly.observer/news/1065381/llancaiach-fawr-takeover-plans-fall-through/",
+                            by=("Caerphilly Observer", "Caerphilly Observer (Saesneg)"), checked=("21 December 2026", "21 Rhagfyr 2026")),
 }
 
 
@@ -375,8 +378,8 @@ VISIT = {
     "plas-newydd-llangollen": V(("Denbighshire County Council", "Cyngor Sir Ddinbych"), "", "", "partfree",
                                 note=("On the south-east edge of Llangollen; the house is a museum, and its gardens are a public park with the Gorsedd circle of 1908.", "Ar gyrion de-ddwyreiniol Llangollen; amgueddfa yw’r tŷ, ac mae ei erddi’n barc cyhoeddus gyda chylch yr Orsedd o 1908.")),
     # day 7 (7 December 2026), from the Cadw records and the National Trust page in _research/day7/
-    "llancaiach-fawr": V(("Caerphilly County Borough Council", "Cyngor Bwrdeistref Sirol Caerffili"), "https://www.llancaiachfawr.co.uk/", "", "ticket",
-                         note=("A short way north-east of Nelson, up a short track from the main road; check the official page before you go.", "Ychydig i’r gogledd-ddwyrain o Nelson, i fyny llwybr byr o’r briffordd; gwiriwch y dudalen swyddogol cyn mynd.")),
+    "llancaiach-fawr": V(("Caerphilly County Borough Council", "Cyngor Bwrdeistref Sirol Caerffili"), "", "", "check",
+                         note=("A short distance north-east of Nelson. Check for a confirmed reopening before travelling.", "Ychydig i’r gogledd-ddwyrain o Nelson. Gwiriwch fod y safle wedi ailagor cyn teithio.")),
     "tredegar-house": V("nt", NT + "tredegar-house", "NP10 8YW", "ticket",
                         note=("On the edge of Newport; the National Trust cares for the house, its gardens and its parkland, with the Stables across the courtyard.", "Ar gyrion Casnewydd; mae’r Ymddiriedolaeth Genedlaethol yn gofalu am y tŷ, ei erddi a’i barcdir, a’r Stablau ar draws y cwrt.")),
     "national-war-memorial-cardiff": V(("Cardiff Council", "Cyngor Caerdydd"), "", "", "open",

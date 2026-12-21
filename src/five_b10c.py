@@ -532,7 +532,7 @@ _c("f10c-cl-hughes", ("Calon Lân Society", "Cymdeithas Calon Lân"), "History o
     "Calon Lân yn boblogaidd yn gyflym iawn a hi yw’r dôn a gysylltir â’r gân; cerddai bob dydd i’r gwaith; ar 15 "
     "Mehefin 1914 aeth â gweithiwr clwyfedig o Dreforys i Ysbyty Cyffredinol Abertawe; bu farw fore trannoeth, 16 "
     "Mehefin 1914, yn ddeugain a dwy oed, a’i gladdu ym mynwent Caersalem Newydd, capel y Bedyddwyr Cymraeg, Treboeth. Roedd yn byw yn ei dŷ diymhongar, 3 Stockwell Villas, Mount Pleasant."),
-   "https://www.calonlan.wales/john-hughes")
+   None)   # calonlan.wales no longer has a website (404, domain not connected); kept without a link (audit 21 Dec 2026)
 _c("f10c-cl-james", ("Calon Lân Society", "Cymdeithas Calon Lân"), "History of Daniel James Gwyrosydd",
    ("The Calon Lân Society", "Cymdeithas Calon Lân"),
    ("Daniel James received very little schooling, at a local circulating school, which ended when his father died; "
@@ -545,7 +545,7 @@ _c("f10c-cl-james", ("Calon Lân Society", "Cymdeithas Calon Lân"), "History of
     "pan oedd yn byw ym Mlaengarw; fe’u gosodwyd gyntaf ar dôn gan Thomas Bedford Richards, ond John Hughes a gyfansoddodd "
     "y dôn a genir drwy’r byd; yn 1936 dadorchuddiwyd plac efydd iddo yn Neuadd Gyhoeddus Treboeth; yn 1953 agorwyd "
     "Ysgol Gynradd Gwyrosydd i 520 o blant babanod ac iau."),
-   "https://www.calonlan.wales/daniel-james-gwyrosydd")
+   None)   # calonlan.wales no longer has a website (404, domain not connected); kept without a link (audit 21 Dec 2026)
 _c("f10c-coflein-gaer", ("Coflein", "Coflein"), "Gaer Fawr, Guilsfield (NPRN 306997)",
    ("Coflein, Royal Commission on the Ancient and Historical Monuments of Wales",
     "Coflein, Comisiwn Brenhinol Henebion Cymru"),

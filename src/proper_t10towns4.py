@@ -74,7 +74,7 @@ CITES = {
         by=("Powys Digital History Project", "Prosiect Hanes Digidol Powys"),
         note=("Llanwrtyd Wells was one of the small group of mid-Wales spa towns that drew huge numbers to take the waters; the railway opened it up and it became a very busy summer resort, with families from the industrial valleys; stories of miners gathering on the Irfon bridge and forming choirs to entertain other visitors; fishing, golf, bowling and croquet; the main springs were the Dolecoed and Victoria springs, with another found at Henfron in 1922; Ffynnon Ddrewllyd at Dolecoed has the highest sulphur content of any natural source in Britain; once thought poisonous, its water was claimed good for the kidneys, liver, heart, rheumatism and skin.",
               "Roedd Llanwrtyd yn un o’r grŵp bach o drefi sba yn y canolbarth a ddenai niferoedd mawr i gymryd y dyfroedd; agorodd y rheilffordd hi a daeth yn gyrchfan haf brysur iawn, gyda theuluoedd o’r cymoedd diwydiannol; straeon am lowyr yn ymgasglu ar bont Irfon ac yn ffurfio corau i ddiddanu ymwelwyr eraill; pysgota, golff, bowlio a croquet; y prif ffynhonnau oedd rhai Dôl-y-coed a Victoria, a chafwyd un arall yn Henfron yn 1922; Ffynnon Ddrewllyd yn Nôl-y-coed sydd â’r cynnwys swlffwr uchaf o unrhyw ffynhonnell naturiol ym Mhrydain; tybid unwaith ei bod yn wenwynig, ond honnid bod ei dŵr yn dda i’r arennau, yr afu, y galon, cryd cymalau a’r croen."),
-        url="http://history.powys.org.uk/school1/llanwrtyd/resort.shtml", lang="en"),
+        url="https://history.powys.org.uk/school1/llanwrtyd/resort.shtml", lang="en"),
     "t10t4-cnn-manhorse": dict(
         short=("CNN, 2016", "CNN, 2016"),
         t="The foot and hoof race that pits humans against horses",

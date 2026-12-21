@@ -25,8 +25,8 @@ jobs:
     continue-on-error: true  # never emails Ifan: see SKILLS.md, "Emails from GitHub"
     timeout-minutes: 150   # 13 Dec: build 15 min + over 44 min of checking hit the old 60
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - name: Build the site
@@ -35,9 +35,12 @@ jobs:
           CARDS: "0"
           SITE_URL: https://historyofwales.cymru/
       - name: Check the links
+        id: links
         continue-on-error: true
         run: python3 tools/check_links.py
       - name: Update the issue
+        id: issue
+        if: steps.links.outcome == 'success'   # a failed check never closes the issue as if nothing were broken
         continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
@@ -46,7 +49,8 @@ jobs:
           { echo "# Broken links to other websites"; echo
             echo "Made by the GitHub link check (check-links.yml), Mondays 10:00, on $(TZ=Europe/London date '+%-d %B %Y'). Broken: $(cat link-count.txt)."; echo
             cat link-report.md; } > full-report.md
-          tools/push_to_branch.sh link-report full-report.md notes/link-report.md "Link report $(date +%F)" || true
+          tools/push_to_branch.sh link-report full-report.md notes/link-report.md "Link report $(date +%F)" \
+            || echo "**The report could not be saved to the link-report branch** (notes/link-report.md is the old one)." >> "$GITHUB_STEP_SUMMARY"
           # An issue body holds at most 65,536 characters: keep the broken list, cut the long "could not check" part.
           python3 - <<'PY'
           s = open("link-report.md", encoding="utf-8").read()
@@ -64,3 +68,15 @@ jobs:
           fi
           if [ -n "$num" ]; then gh issue edit "$num" --body-file link-report.md && gh issue reopen "$num" || true
           else gh issue create --title "$title" --body-file link-report.md; fi
+      # Says plainly in the run's summary whether the check finished (audit 21 Dec 2026): a check that failed is not
+      # "no broken links". Writes to the summary only, never an email or a failed run.
+      - name: Say whether the check finished
+        if: always()
+        run: |
+          if [ "${{ steps.links.outcome }}" != "success" ] || [ ! -f link-count.txt ]; then
+            echo "## The link check did NOT finish (${{ steps.links.outcome }}): this run found nothing either way. The issue and report were left as they were." >> "$GITHUB_STEP_SUMMARY"
+          elif [ "${{ steps.issue.outcome }}" != "success" ]; then
+            echo "## The link check finished (broken: $(cat link-count.txt)), but updating the issue or report failed (${{ steps.issue.outcome }})." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "## The link check finished: broken links found: $(cat link-count.txt)." >> "$GITHUB_STEP_SUMMARY"
+          fi

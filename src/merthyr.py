@@ -281,7 +281,7 @@ CITES = dict([
          "Cynon Valley history pages", "Tudalennau hanes Cwm Cynon",
          "Christened 21 March 1793 at Penderyn; a haulier; led the attack on Joseph Coffin’s house on 2 June; caught on 7 June in the woods of Hendrebolon; condemned to death at Cardiff by Mr Justice Bosanquet for riotous assembly and the destruction of the house and property of Joseph Coffin; sentence commuted to transportation for life.",
          "Bedyddiwyd 21 Mawrth 1793 ym Mhenderyn; halier; arweiniodd yr ymosodiad ar dŷ Joseph Coffin ar 2 Mehefin; fe’i daliwyd ar 7 Mehefin yng nghoed Hendrebolon; fe’i dedfrydwyd i farwolaeth yng Nghaerdydd gan yr Ustus Bosanquet am ymgynnull terfysglyd a dinistrio tŷ ac eiddo Joseph Coffin; newidiwyd y ddedfryd i alltudiaeth am oes.",
-         url="http://cynonculture.co.uk/wordpress/merthyr-tydfil/lewis-lewis-merthyr-riots-1831/"),
+         url="https://www.cynonculture.co.uk/penderyn/mr-lewis-lewis-lewsyn-yr-heliwr-also-known-as-lewsyn-shanco-lewis/"),
     _src("mr-arbuthnot", "Harriet Arbuthnot’s journal", "Dyddiadur Harriet Arbuthnot", "New petition launched to clear the name of Dic Penderyn",
          "Nation.Cymru, 8 May 2023, quoting the journal of Harriet Arbuthnot, June 1831", "Nation.Cymru, 8 Mai 2023, yn dyfynnu dyddiadur Harriet Arbuthnot, Mehefin 1831",
          "Harriet Arbuthnot wrote in June 1831 of ‘a great riot in Wales’ in which ‘the soldiers have killed 24 people’, and set it beside Peterloo, which the newspapers had written up for weeks while ‘this Welsh riot is scarcely mentioned’.",

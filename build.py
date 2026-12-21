@@ -8173,6 +8173,21 @@ def main():
         print("\n".join("  " + b for b in bad_fwd[:100]))
         sys.exit(1)
     print(f"Old addresses forward to new ones: {len(fwd)} rules in _redirects")
+    # The page script's router must give every page the same address as the build (audit, 21 Dec 2026: Welsh search
+    # results went to /cy/shop, not /cy/siop). src/routes.py, check_shim(); needs node, which every build machine has.
+    bad_js = ROUTES.check_shim(pages)
+    if bad_js:
+        print(f"PAGE SCRIPT ROUTES WRONG: {len(bad_js)} page(s) where links made by scripts would differ (src/routes.py, shim()):")
+        print("\n".join("  " + b for b in bad_js[:50]))
+        sys.exit(1)
+    # No link to a domain that now shows gambling adverts (Ifan, 21 Dec 2026; src/bad_domains.py).
+    import bad_domains as BADDOM
+    bad_dom = BADDOM.check(out)
+    if bad_dom:
+        print(f"LINKS TO TAKEN-OVER WEBSITES: {len(bad_dom)} file(s) link to a domain that now shows gambling adverts; "
+              "make the source a plain reference (url=None), src/bad_domains.py:")
+        print("\n".join("  " + b for b in bad_dom[:50]))
+        sys.exit(1)
     # Every picture a page shows must be on the site (1 December 2026: three Tryweryn pictures were listed in
     # src/gallery_photos.py but their files never reached src/static/gallery, so the live page showed broken pictures).
     nopic = missing_pictures(files, set(served))

@@ -1371,7 +1371,10 @@ def chip(ks, cy=False, prefix="cite", seen=None):
     # the button is hidden then (html has no "js" class), and readers with scripts see only the button and its card;
     # outside audit, 11 Dec 2026: the button now waits for site.js itself (html.cite-on), so if scripts run but site.js
     # never loads, the plain links still show and no button sits there doing nothing
-    nj = [f'<a class="cite-nj" href="{e((s.get("url_cy") or s["url"]) if cy else s["url"])}" rel="noopener">{e(s["short"][i])} ↗</a>' for s in srcs if s.get("url")]
+    # a source with no address (a page that has gone, kept as a reference) shows its name and title as plain text instead,
+    # so readers without scripts still see it (audit 21 Dec 2026)
+    nj = [f'<a class="cite-nj" href="{e((s.get("url_cy") or s["url"]) if cy else s["url"])}" rel="noopener">{e(s["short"][i])} ↗</a>' if s.get("url")
+          else f'<span class="cite-nj cite-nt">{e(s["short"][i])}: <i>{e(s["t"])}</i></span>' for s in srcs]
     nj, njc = (f'<span class="cite-njw">{" ".join(nj)}</span>', " has-nj") if nj else ("", "")
     if seen is not None and key in seen:
         return (f'<span class="cite-w"><button type="button" class="cite{njc}" aria-expanded="false" aria-controls="{seen[key]}" aria-label="{e(aria)}" data-cite>{e(label)}</button>{nj}</span>')
@@ -1463,6 +1466,7 @@ CSS = """
 .cite-pop[hidden] { display: none }
 html:not(.cite-on) .cite.has-nj, html.cite-on .cite-njw { display: none }
 .cite-nj { font-size: .78em; white-space: nowrap }
+.cite-nj.cite-nt { white-space: normal }
 .cite-h { font-family: var(--f-mono); font-size: .75rem; text-transform: uppercase; letter-spacing: .1em; color: var(--muted) }
 .cite-i { display: grid; gap: .2rem }
 .cite-i + .cite-i { padding-top: .7rem; border-top: 1px solid var(--line) }
