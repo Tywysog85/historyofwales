@@ -1577,7 +1577,7 @@ cy/lleoedd/stfagans	6955	53	0	0	4	277	30	1
 cy/lleoedd/stilltud-church	6164	31	0	0	7	354	9	1
 cy/lleoedd/stnons	4113	29	0	0	7	224	9	1
 cy/lleoedd/stones-of-cynwyl-elfed-and-llangeler	8010	33	0	0	6	416	10	1
-cy/lleoedd/stones-of-efailwen-and-the-taf	8291	35	0	0	6	451	11	1
+cy/lleoedd/stones-of-efailwen-and-the-taf	8291	35	0	0	6	451	10	1
 cy/lleoedd/stones-of-llansteffan-and-llangain	9889	38	0	0	6	597	12	1
 cy/lleoedd/strata-marcella	8279	36	0	0	10	463	9	1
 cy/lleoedd/strataflorida	8052	56	0	0	10	323	33	1
@@ -2215,7 +2215,7 @@ cy/oesoedd/britons	5609	66	0	0	7	19	104	1
 cy/oesoedd/glyndwr	16876	104	0	0	9	564	112	1
 cy/oesoedd/industrial	14716	218	0	0	6	132	257	1
 cy/oesoedd/kings	5190	85	0	0	7	0	93	1
-cy/oesoedd/medieval	8652	101	0	0	10	9	254	1
+cy/oesoedd/medieval	8685	101	0	0	10	9	256	1
 cy/oesoedd/modern	13466	240	0	0	7	9	278	1
 cy/oesoedd/revival	7118	113	0	0	4	0	128	1
 cy/oesoedd/roman	13894	80	1	0	5	459	75	1
@@ -2541,7 +2541,7 @@ cy/pobl/geraint-h-jenkins	4765	24	3	0	5	305	14	1
 cy/pobl/geraint-thomas	4259	26	0	0	1	235	28	1
 cy/pobl/gerald-davies	6179	32	1	0	1	489	16	1
 cy/pobl/gerallt-gymro	6008	59	3	0	10	39	72	1
-cy/pobl/gildas	6875	62	0	0	6	115	104	1
+cy/pobl/gildas	6977	62	0	0	6	115	105	1
 cy/pobl/gilfaethwy	3790	35	0	0	5	60	70	1
 cy/pobl/gillian-clarke	6594	36	0	0	1	406	25	1
 cy/pobl/glewlwyd	5290	31	0	0	4	145	70	1
@@ -3942,7 +3942,7 @@ en/ages/britons	5939	66	0	0	7	19	104	1
 en/ages/glyndwr	18133	104	0	0	9	573	112	1
 en/ages/industrial	14943	218	0	0	6	132	257	1
 en/ages/kings	5411	85	0	0	7	0	93	1
-en/ages/medieval	9068	101	0	0	10	9	254	1
+en/ages/medieval	9105	101	0	0	10	9	256	1
 en/ages/modern	13424	240	0	0	7	9	278	1
 en/ages/revival	7341	113	0	0	4	9	128	1
 en/ages/roman	14441	80	1	0	5	459	75	1
@@ -5929,7 +5929,7 @@ en/people/geraint-h-jenkins	5027	24	3	0	5	305	14	1
 en/people/geraint-thomas	4183	26	0	0	1	235	28	1
 en/people/gerald-davies	6323	32	1	0	1	489	16	1
 en/people/gerallt-gymro	6499	59	3	0	10	39	72	1
-en/people/gildas	7393	62	0	0	6	115	104	1
+en/people/gildas	7501	62	0	0	6	115	105	1
 en/people/gilfaethwy	4055	35	0	0	5	60	70	1
 en/people/gillian-clarke	6724	36	0	0	1	406	25	1
 en/people/glewlwyd	5680	31	0	0	4	145	70	1
@@ -6958,7 +6958,7 @@ en/places/stfagans	7244	53	0	0	4	277	30	1
 en/places/stilltud-church	6592	31	0	0	7	354	9	1
 en/places/stnons	4328	29	0	0	7	224	9	1
 en/places/stones-of-cynwyl-elfed-and-llangeler	8083	33	0	0	6	416	10	1
-en/places/stones-of-efailwen-and-the-taf	8333	35	0	0	6	451	11	1
+en/places/stones-of-efailwen-and-the-taf	8333	35	0	0	6	451	10	1
 en/places/stones-of-llansteffan-and-llangain	9752	38	0	0	6	597	12	1
 en/places/strata-marcella	8808	36	0	0	10	463	9	1
 en/places/strataflorida	8783	56	0	0	10	323	33	1
