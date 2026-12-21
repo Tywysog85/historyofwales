@@ -447,12 +447,12 @@ cy/digwyddiadau/from-llanfaes-to-newborough	7632	37	0	0	7	417	12	1
 cy/digwyddiadau/frontinus-and-the-silures	4200	29	1	0	3	156	13	1
 cy/digwyddiadau/geraint-thomas-wins-the-tour	6790	29	0	0	2	456	14	1
 cy/digwyddiadau/geralds-journey	7062	32	2	0	4	353	13	1
-cy/digwyddiadau/gildas-writes	6839	30	0	0	3	379	10	1
+cy/digwyddiadau/gildas-writes	6908	30	0	0	3	387	10	1
 cy/digwyddiadau/glyndwrs-rising	6934	48	0	0	4	303	15	1
 cy/digwyddiadau/grand-slam	3927	27	0	0	2	228	11	1
 cy/digwyddiadau/grand-slam-2008	7670	30	0	0	2	505	11	1
 cy/digwyddiadau/green-and-white-at-crecy	3993	30	0	0	3	166	9	1
-cy/digwyddiadau/gresford	5924	28	0	0	4	334	11	1
+cy/digwyddiadau/gresford	6068	28	0	0	4	347	11	1
 cy/digwyddiadau/gruffudd-ap-cynan-rebuilds-gwynedd	7172	35	1	0	3	366	14	1
 cy/digwyddiadau/gruffudd-ap-madog-and-powys-fadog	6628	37	4	0	3	343	12	1
 cy/digwyddiadau/gruffudd-ap-rhys-comes-home	4028	31	0	0	3	200	12	1
@@ -1080,7 +1080,7 @@ cy/erthyglau/sutton-hoo-brenin-brythonig	7350	27	0	0	0	265	5	1
 cy/erthyglau/tafarnau-epynt	6342	25	1	0	0	360	6	1
 cy/erthyglau/tai-dadeni-morgannwg-a-gwent	5910	25	0	0	0	135	8	1
 cy/erthyglau/tai-ffram-bren-powys	5629	24	0	0	0	126	8	1
-cy/erthyglau/tai-hir-buallt	8746	26	0	0	0	349	14	1
+cy/erthyglau/tai-hir-buallt	8881	26	0	0	0	359	14	1
 cy/erthyglau/tai-teras	4455	22	1	0	0	214	10	1
 cy/erthyglau/temlau-wedi-eu-gosod-gan-y-ser	5542	23	0	0	0	131	8	1
 cy/erthyglau/teulu-a-llu	6461	24	0	0	0	180	8	1
@@ -3178,7 +3178,7 @@ cy/testunau/bendith-y-wenwas	1609	12	0	71	3	42	6	1
 cy/testunau/benfras	1612	13	0	0	3	46	11	1
 cy/testunau/benfras-cynnydd-llywelyn	2621	15	0	270	4	53	7	1
 cy/testunau/benfras-englynion-angau	1310	13	0	24	3	35	6	1
-cy/testunau/benfras-gwr-a-wnaeth	1981	15	0	92	4	53	7	1
+cy/testunau/benfras-gwr-a-wnaeth	2109	15	0	92	4	62	7	1
 cy/testunau/benfras-hanbych-well	2188	15	0	114	4	53	6	1
 cy/testunau/benfras-mab-duw	2815	15	0	184	4	53	7	1
 cy/testunau/benfras-marwnad-dafydd	7218	23	0	184	5	328	8	1
@@ -3318,12 +3318,12 @@ cy/testunau/eagle	6602	22	0	312	3	211	7	1
 cy/testunau/edmwnd-prys-salmau-can	5489	28	0	192	6	188	8	1
 cy/testunau/edmyg-dinbych	4031	17	0	149	2	132	7	1
 cy/testunau/eg-gorffowys	2866	16	0	109	2	96	8	1
-cy/testunau/einion-ap-gwgon-llywelyn	3396	15	0	278	4	48	7	1
+cy/testunau/einion-ap-gwgon-llywelyn	3524	15	0	278	4	57	7	1
 cy/testunau/einion-ap-madog-gruffudd	1774	15	0	60	5	39	7	1
 cy/testunau/einion-gwalchmai-adef-nef	1718	14	0	70	3	30	7	1
 cy/testunau/einion-gwalchmai-duw-dewin	2731	14	0	218	3	30	6	1
 cy/testunau/einion-gwalchmai-llywelyn	1571	15	0	36	4	48	8	1
-cy/testunau/einion-gwalchmai-marwnad-nest	2134	14	0	116	3	30	6	1
+cy/testunau/einion-gwalchmai-marwnad-nest	2226	14	0	116	3	39	6	1
 cy/testunau/einion-gwalchmai-peryf-nef	1901	14	0	94	3	30	7	1
 cy/testunau/einion-wan-dadolwch-dafydd	1899	14	0	86	3	48	7	1
 cy/testunau/einion-wan-gruffudd	1788	14	0	72	3	39	8	1
@@ -3378,7 +3378,7 @@ cy/testunau/gwalchmai-o-hil-gruffudd	1653	14	0	52	3	49	8	1
 cy/testunau/gwalchmai-o-hil-iago	1437	14	0	16	3	49	7	1
 cy/testunau/gwalchmai-o-hil-rhun	1427	14	0	8	3	49	9	1
 cy/testunau/gwalchmai-rhodri	2392	14	0	178	3	44	6	1
-cy/testunau/gwalchmai-tal-moelfre	6707	20	0	64	3	323	7	1
+cy/testunau/gwalchmai-tal-moelfre	6823	20	0	64	3	332	7	1
 cy/testunau/gwallt-llio	2100	14	0	104	4	33	7	1
 cy/testunau/gwarchan-adebon	2349	17	0	33	4	76	7	1
 cy/testunau/gwarchan-cynfelyn	3250	17	0	148	4	91	9	1
@@ -3400,7 +3400,7 @@ cy/testunau/gyc-moli-duw	2134	14	0	120	3	30	6	1
 cy/testunau/gyc-yn-enw-domini	1581	14	0	90	3	30	6	1
 cy/testunau/harleian	2025	12	0	0	1	38	11	1
 cy/testunau/hen-gyfreithiau	1867	13	0	0	3	70	6	1
-cy/testunau/hirlas	4107	14	0	298	4	68	10	1
+cy/testunau/hirlas	4235	14	0	298	4	77	10	1
 cy/testunau/horses	1334	13	0	30	3	26	11	1
 cy/testunau/huail	5995	25	0	0	4	250	12	1
 cy/testunau/huan	5640	24	0	0	4	230	10	1
@@ -3452,7 +3452,7 @@ cy/testunau/llyfr-colan	943	9	0	0	3	27	6	1
 cy/testunau/llyfr-cyfnerth	4974	25	0	0	4	212	8	1
 cy/testunau/llyfr-iorwerth	6044	24	0	0	5	279	9	1
 cy/testunau/llyfr-prawf	1280	13	0	0	3	37	7	1
-cy/testunau/llygad-gwr-bymhawdl	3468	15	0	320	4	48	7	1
+cy/testunau/llygad-gwr-bymhawdl	3601	15	0	320	4	57	7	1
 cy/testunau/llygad-gwr-deirawdl	2506	15	0	172	4	39	6	1
 cy/testunau/llygad-gwr-gruffudd-maelor	1845	15	0	72	4	39	6	1
 cy/testunau/llygad-gwr-hywel-ap-madog	2092	15	0	104	4	30	6	1
@@ -3558,7 +3558,7 @@ cy/testunau/prydydd-moch-bygwth-gruffudd	2019	15	0	92	4	44	7	1
 cy/testunau/prydydd-moch-canu-bychan	2311	15	0	120	5	53	7	1
 cy/testunau/prydydd-moch-canu-dafydd	3775	15	0	350	4	44	7	1
 cy/testunau/prydydd-moch-canu-i-dduw	3365	15	0	280	4	35	7	1
-cy/testunau/prydydd-moch-canu-mawr	4265	15	0	414	5	53	8	1
+cy/testunau/prydydd-moch-canu-mawr	4397	15	0	414	5	62	8	1
 cy/testunau/prydydd-moch-croeso-gruffudd	1509	15	0	32	5	44	9	1
 cy/testunau/prydydd-moch-cyfarch-dafydd	1608	15	0	42	4	44	7	1
 cy/testunau/prydydd-moch-englyn-bleddyn	1258	15	0	8	4	35	7	1
@@ -3710,7 +3710,7 @@ cy/trefi/corwen	6931	39	0	0	4	265	17	1
 cy/trefi/cowbridge	3727	27	0	0	4	166	15	1
 cy/trefi/criccieth	6336	34	0	0	4	297	17	1
 cy/trefi/crickhowell	4615	31	0	0	4	153	14	1
-cy/trefi/crumlin	6441	25	1	0	4	364	13	1
+cy/trefi/crumlin	6522	25	1	0	4	374	13	1
 cy/trefi/crymych	4071	28	0	0	4	223	15	1
 cy/trefi/cwmbran	5613	27	0	0	4	242	14	1
 cy/trefi/cwmgwili	6488	33	0	0	4	336	23	1
@@ -3767,7 +3767,7 @@ cy/trefi/llanfairpwllgwyngyll	5826	26	0	0	4	268	15	1
 cy/trefi/llanfihangel-crucorney	6131	27	0	0	4	332	15	1
 cy/trefi/llanfihangel-yng-ngwynfa	4832	30	0	0	4	223	13	1
 cy/trefi/llanfyllin	4066	29	0	0	4	181	17	1
-cy/trefi/llangammarch-wells	9077	32	0	0	4	467	19	1
+cy/trefi/llangammarch-wells	9160	32	0	0	4	477	19	1
 cy/trefi/llangefni	3747	27	0	0	4	137	17	1
 cy/trefi/llangeitho	3642	26	0	0	4	167	16	1
 cy/trefi/llangernyw	3087	26	0	0	4	105	14	1
@@ -4363,12 +4363,12 @@ en/events/from-llanfaes-to-newborough	8062	37	0	0	7	417	12	1
 en/events/frontinus-and-the-silures	4428	29	1	0	3	156	13	1
 en/events/geraint-thomas-wins-the-tour	7083	29	0	0	2	456	14	1
 en/events/geralds-journey	7795	32	2	0	4	353	13	1
-en/events/gildas-writes	8013	30	0	0	3	379	10	1
+en/events/gildas-writes	8084	30	0	0	3	387	10	1
 en/events/glyndwrs-rising	7238	48	0	0	4	303	15	1
 en/events/grand-slam	3779	27	0	0	2	228	11	1
 en/events/grand-slam-2008	7349	30	0	0	2	505	11	1
 en/events/green-and-white-at-crecy	4158	30	0	0	3	166	9	1
-en/events/gresford	6291	28	0	0	4	334	11	1
+en/events/gresford	6441	28	0	0	4	347	11	1
 en/events/gruffudd-ap-cynan-rebuilds-gwynedd	7590	35	1	0	3	366	14	1
 en/events/gruffudd-ap-madog-and-powys-fadog	7227	37	4	0	3	343	12	1
 en/events/gruffudd-ap-rhys-comes-home	4385	31	0	0	3	200	12	1
@@ -5302,7 +5302,7 @@ en/long-reads/brut-chronicles-of-england	5795	24	0	0	0	135	8	1
 en/long-reads/bruts	4795	27	3	0	0	71	10	1
 en/long-reads/brutus	4370	30	4	0	0	27	6	1
 en/long-reads/brycheiniog-holds-on	5664	24	0	0	0	167	8	1
-en/long-reads/builth-longhouses	8820	26	0	0	0	349	14	1
+en/long-reads/builth-longhouses	8948	26	0	0	0	359	14	1
 en/long-reads/cad-goddeu	9436	29	1	0	0	413	12	1
 en/long-reads/caerau-hillfort	6424	24	1	0	0	352	10	1
 en/long-reads/calennig	4912	22	5	0	0	174	8	1
@@ -7060,7 +7060,7 @@ en/texts/bendith-y-wenwas	1690	12	0	71	3	42	6	1
 en/texts/benfras	1779	13	0	0	3	46	11	1
 en/texts/benfras-cynnydd-llywelyn	2776	15	0	270	4	53	7	1
 en/texts/benfras-englynion-angau	1403	13	0	24	3	35	6	1
-en/texts/benfras-gwr-a-wnaeth	2117	15	0	92	4	53	7	1
+en/texts/benfras-gwr-a-wnaeth	2243	15	0	92	4	62	7	1
 en/texts/benfras-hanbych-well	2307	15	0	114	4	53	6	1
 en/texts/benfras-mab-duw	2942	15	0	184	4	53	7	1
 en/texts/benfras-marwnad-dafydd	7737	23	0	184	5	328	8	1
@@ -7200,12 +7200,12 @@ en/texts/eagle	6859	22	0	312	3	211	7	1
 en/texts/edmwnd-prys-salmau-can	6046	28	0	192	6	188	8	1
 en/texts/edmyg-dinbych	4080	17	0	149	2	132	7	1
 en/texts/eg-gorffowys	3077	16	0	109	2	96	8	1
-en/texts/einion-ap-gwgon-llywelyn	3535	15	0	278	4	48	7	1
+en/texts/einion-ap-gwgon-llywelyn	3661	15	0	278	4	57	7	1
 en/texts/einion-ap-madog-gruffudd	1906	15	0	60	5	39	7	1
 en/texts/einion-gwalchmai-adef-nef	1843	14	0	70	3	30	7	1
 en/texts/einion-gwalchmai-duw-dewin	2874	14	0	218	3	30	6	1
 en/texts/einion-gwalchmai-llywelyn	1719	15	0	36	4	48	8	1
-en/texts/einion-gwalchmai-marwnad-nest	2270	14	0	116	3	30	6	1
+en/texts/einion-gwalchmai-marwnad-nest	2349	14	0	116	3	39	6	1
 en/texts/einion-gwalchmai-peryf-nef	2027	14	0	94	3	30	7	1
 en/texts/einion-wan-dadolwch-dafydd	2041	14	0	86	3	48	7	1
 en/texts/einion-wan-gruffudd	1920	14	0	72	3	39	8	1
@@ -7260,7 +7260,7 @@ en/texts/gwalchmai-o-hil-gruffudd	1771	14	0	52	3	49	8	1
 en/texts/gwalchmai-o-hil-iago	1554	14	0	16	3	49	7	1
 en/texts/gwalchmai-o-hil-rhun	1547	14	0	8	3	49	9	1
 en/texts/gwalchmai-rhodri	2469	14	0	178	3	44	6	1
-en/texts/gwalchmai-tal-moelfre	7135	20	0	64	3	323	7	1
+en/texts/gwalchmai-tal-moelfre	7247	20	0	64	3	332	7	1
 en/texts/gwallt-llio	2201	14	0	104	4	33	7	1
 en/texts/gwarchan-adebon	2617	17	0	33	4	76	7	1
 en/texts/gwarchan-cynfelyn	3572	17	0	148	4	91	9	1
@@ -7282,7 +7282,7 @@ en/texts/gyc-moli-duw	2277	14	0	120	3	30	6	1
 en/texts/gyc-yn-enw-domini	1721	14	0	90	3	30	6	1
 en/texts/harleian	2207	12	0	0	1	38	11	1
 en/texts/hen-gyfreithiau	1993	13	0	0	3	70	6	1
-en/texts/hirlas	4286	14	0	298	4	68	10	1
+en/texts/hirlas	4410	14	0	298	4	77	10	1
 en/texts/horses	1460	13	0	30	3	26	11	1
 en/texts/huail	6529	25	0	0	4	250	12	1
 en/texts/huan	6072	24	0	0	4	230	10	1
@@ -7334,7 +7334,7 @@ en/texts/llyfr-colan	1010	9	0	0	3	27	6	1
 en/texts/llyfr-cyfnerth	5268	25	0	0	4	212	8	1
 en/texts/llyfr-iorwerth	6632	24	0	0	5	279	9	1
 en/texts/llyfr-prawf	1415	13	0	0	3	37	7	1
-en/texts/llygad-gwr-bymhawdl	3681	15	0	320	4	48	7	1
+en/texts/llygad-gwr-bymhawdl	3809	15	0	320	4	57	7	1
 en/texts/llygad-gwr-deirawdl	2677	15	0	172	4	39	6	1
 en/texts/llygad-gwr-gruffudd-maelor	1990	15	0	72	4	39	6	1
 en/texts/llygad-gwr-hywel-ap-madog	2213	15	0	104	4	30	6	1
@@ -7440,7 +7440,7 @@ en/texts/prydydd-moch-bygwth-gruffudd	2141	15	0	92	4	44	7	1
 en/texts/prydydd-moch-canu-bychan	2426	15	0	120	5	53	7	1
 en/texts/prydydd-moch-canu-dafydd	3879	15	0	350	4	44	7	1
 en/texts/prydydd-moch-canu-i-dduw	3488	15	0	280	4	35	7	1
-en/texts/prydydd-moch-canu-mawr	4388	15	0	414	5	53	8	1
+en/texts/prydydd-moch-canu-mawr	4511	15	0	414	5	62	8	1
 en/texts/prydydd-moch-croeso-gruffudd	1619	15	0	32	5	44	9	1
 en/texts/prydydd-moch-cyfarch-dafydd	1713	15	0	42	4	44	7	1
 en/texts/prydydd-moch-englyn-bleddyn	1357	15	0	8	4	35	7	1
@@ -7604,7 +7604,7 @@ en/towns/corwen	7366	39	0	0	4	265	17	1
 en/towns/cowbridge	3783	27	0	0	4	166	15	1
 en/towns/criccieth	6635	34	0	0	4	297	17	1
 en/towns/crickhowell	4870	31	0	0	4	153	14	1
-en/towns/crumlin	6665	25	1	0	4	364	13	1
+en/towns/crumlin	6742	25	1	0	4	374	13	1
 en/towns/crymych	4245	28	0	0	4	223	15	1
 en/towns/cwmbran	6068	27	0	0	4	242	14	1
 en/towns/cwmgwili	6759	33	0	0	4	336	23	1
@@ -7661,7 +7661,7 @@ en/towns/llanfairpwllgwyngyll	6141	26	0	0	4	268	15	1
 en/towns/llanfihangel-crucorney	6371	27	0	0	4	332	15	1
 en/towns/llanfihangel-yng-ngwynfa	5177	30	0	0	4	223	13	1
 en/towns/llanfyllin	4238	29	0	0	4	181	17	1
-en/towns/llangammarch-wells	9559	32	0	0	4	467	19	1
+en/towns/llangammarch-wells	9650	32	0	0	4	477	19	1
 en/towns/llangefni	3955	27	0	0	4	137	17	1
 en/towns/llangeitho	3808	26	0	0	4	167	16	1
 en/towns/llangernyw	3280	26	0	0	4	105	14	1
