@@ -3,7 +3,7 @@ its era): two houses of west Wales, the Tudor Merchant's House on Quay Hill in T
 Llanerchaeron in the Aeron valley. Ten-minute pages from the Coflein NPRN records and Cadw's listed-building full reports
 fetched on Ifan's PC (_research/day13/). New sources here have the prefix d13s-; the older keys (g03-, f11b-, pb-, gl-,
 pt-, pm-, g70-, d5a-, hfd-, g02-, e8c-) were checked by earlier threads and are reused, none of them Wikipedia.
-Distances: Cadw places Llanerchaeron about 2 miles south-east of Aberaeron (its "3 km", turned into miles).
+Distances: Cadw places Llanerchaeron about 2 miles south-east of Aberaeron.
 House rules (EDITORIAL.md): Cymraeg and the Cymry on English pages; English place names on English pages (Tenby,
 Strata Florida); distances in miles (metres only for sizes); the site speaks as "I" and never says how "I" feels; no
 opening times or prices. Each page is written as (English, Cymraeg) pairs, so the two languages always pair up line by line.

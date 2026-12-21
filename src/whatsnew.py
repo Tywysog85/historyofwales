@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-21", "Three Lords of Twelfth-Century Wales and Two Houses of the West", "Tri Arglwydd o Gymru’r Ddeuddegfed Ganrif a Dau Dŷ yn y Gorllewin",
+     "Iorwerth Drwyndwn, father of Llywelyn Fawr; Rhodri ab Owain Gwynedd of Anglesey; and Morgan ab Owain, lord of Caerleon, with the Tudor Merchant’s House on Quay Hill in Tenby and John Nash’s villa of Llanerchaeron near Aberaeron.",
+     "Iorwerth Drwyndwn, tad Llywelyn Fawr; Rhodri ab Owain Gwynedd o Fôn; a Morgan ab Owain, arglwydd Caerllion, gyda’r Tŷ Masnachwr Tuduraidd ar Quay Hill yn Ninbych-y-pysgod a fila John Nash yn Llanerchaeron ger Aberaeron.",
+     "person-iorwerth-drwyndwn.html"),
     ('2026-12-21', 'The Cymry: Wales and the Welsh', 'Y Cymry: Cymru a’r Cymry', 'A new long read on who the Cymry are: their name from combrogi, the fellow countrymen, Hywel Dda’s law, William Morgan’s Bible, the red dragon, the Senedd and the people of Wales today.', 'Erthygl newydd am bwy yw’r Cymry: eu henw o combrogi, y cyd-wladwyr, cyfraith Hywel Dda, Beibl William Morgan, y Ddraig Goch, y Senedd a phobl Cymru heddiw.', 'story-the-cymry.html'),
     ('2026-12-21', 'Keir Hardie: the Page Has Grown', 'Keir Hardie: Mae’r Dudalen wedi Tyfu', 'The page on Keir Hardie has grown into a full story: the miners’ strike of 1898, his election for Merthyr in 1900, the Merthyr Pioneer and how Wales remembers him.', 'Mae’r dudalen am Keir Hardie wedi tyfu’n stori lawn: streic y glowyr 1898, ei ethol dros Ferthyr yn 1900, y Merthyr Pioneer a sut y mae Cymru’n ei gofio.', 'person-keir-hardie.html'),
     ('2026-12-21', 'Dr William Price: the Page Has Grown', 'Dr William Price: Mae’r Dudalen wedi Tyfu', 'The page on Dr William Price of Llantrisant has grown into a full story: the workers’ doctor, the druid of the Rocking Stone, the Chartists and the fire on Caerlan hill.', 'Mae’r dudalen am Dr William Price o Lantrisant wedi tyfu’n stori lawn: meddyg y gweithwyr, derwydd y Maen Chwyf, y Siartwyr a’r tân ar fryn Caerlan.', 'person-william-price.html'),
@@ -3814,6 +3818,7 @@ NEWS.sort(key=lambda n: n[0], reverse=True)
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    '2026-12-21|person-iorwerth-drwyndwn.html': ['people/iorwerth-drwyndwn', 'people/rhodri-ab-owain-gwynedd', 'people/morgan-ab-owain', 'places/tudor-merchants-house-tenby', 'places/llanerchaeron'],
     "2026-12-21|text-padarn.html": ['texts/demensuris', 'texts/march', 'texts/padarn', 'texts/oil', 'texts/eiri', 'texts/crane', 'texts/bardic', 'texts/auguries', 'texts/braint', 'texts/mostyn', 'texts/branhorn', 'texts/peirian', 'texts/elaeth', 'texts/coronog', 'texts/bidiau', 'texts/amlyn', 'texts/troelus'],
     "place-plas-baglan.html": ['places/plas-baglan', 'places/prestatyn-castle', 'places/rudbaxton-rath'],
     "2026-12-17|place-hendy-castle.html": ['places/hendy-castle', 'people/gredifael'],
