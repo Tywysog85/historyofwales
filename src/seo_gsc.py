@@ -144,7 +144,7 @@ D = {   # English search descriptions
     "person-yr-arglwydd-rhys.html": "Rhys ap Gruffudd, the Lord Rhys, ruled Deheubarth for forty years, built castles and held the first recorded eisteddfod at Cardigan in 1176. His life.",
     "event-protest-at-trefechan-bridge.html": "In February 1963 members of Cymdeithas yr Iaith sat down on Trefechan Bridge in Aberystwyth: the first protest for the Welsh language.",
     "person-patrick.html": "Saint Patrick was a Briton, taken from his home by Irish raiders as a boy. He escaped, then went back as a bishop to bring the faith to Ireland.",
-    "event-cardiff-named-capital.html": "On 20 December 1955 Cardiff was proclaimed the capital city of Wales. How Wales got its capital city, and what it meant.",
+    "event-cardiff-named-capital.html": "On 20 December 1955 the government recognised Cardiff as the capital city of Wales. How Wales got its capital city, and what it meant.",
     "place-bethlehem.html": "A small village in the Tywi valley named after its chapel. Every December thousands of Christmas cards are posted here for the Bethlehem postmark.",
     "town-burry-port.html": "A coal port of the 1830s where Amelia Earhart landed in June 1928, the first woman to cross the Atlantic by air. The history of Burry Port, Porth Tywyn.",
     "town-pembroke.html": "Harri Tudur, who became Henry VII, was born in Pembroke Castle in 1457. The history of Pembroke (Penfro), its castle and its town walls.",
@@ -230,7 +230,7 @@ DC = {   # Welsh search descriptions
     "story-laws-in-wales-acts.html": "Sut yr ysgubodd Deddfau 1535 a 1542 Gyfraith Hywel ymaith a gwneud y Saesneg yn iaith y llysoedd a’r swyddi, a sut y cadwodd y Cymry eu hiaith.",
     "town-port-eynon.html": "Port Eynon ar arfordir Gŵyr: pentref y pysgotwyr wystrys, ger Ogof Paviland a ‘Arglwyddes Goch’ Paviland. Hanes y pentref a’r enw.",
     "person-waldo-williams.html": "Bardd heddwch o Sir Benfro. Mae ei unig gyfrol i oedolion, Dail Pren (1956), ymhlith y mwyaf yn y Gymraeg. Ei fywyd, ei gerddi a’r Preselau.",
-    "event-cardiff-named-capital.html": "Ar 20 Rhagfyr 1955 cyhoeddwyd Caerdydd yn brifddinas Cymru. Sut cafodd Cymru ei phrifddinas, a beth oedd ei ystyr.",
+    "event-cardiff-named-capital.html": "Ar 20 Rhagfyr 1955 cydnabu’r llywodraeth Gaerdydd yn brifddinas Cymru. Sut cafodd Cymru ei phrifddinas, a beth oedd ei ystyr.",
     "place-aberfan.html": "Ar 21 Hydref 1966 llithrodd tomen lo ar Ysgol Pantglas yn Aberfan. Hanes y dydd, y plant a gollwyd, a’r ardd goffa lle bu’r ysgol.",
     "event-protest-at-trefechan-bridge.html": "Ym mis Chwefror 1963 eisteddodd aelodau Cymdeithas yr Iaith ar Bont Trefechan yn Aberystwyth: y brotest gyntaf dros y Gymraeg.",
 }

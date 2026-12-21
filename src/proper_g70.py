@@ -256,12 +256,12 @@ CITES["g70-dwb-gabe"] = dict(short=("Dictionary of Welsh Biography", "Y Bywgraff
     note=("Born 22 June 1880 in Llangennech, Carmarthenshire; he played for Llanelli first at seventeen, and won 24 caps for Wales between 1901 and 1908.",
           "Ganed 22 Mehefin 1880 yn Llangennech, Sir Gaerfyrddin; chwaraeodd i Lanelli gyntaf yn ddwy ar bymtheg oed, ac enillodd 24 cap dros Gymru rhwng 1901 a 1908."),
     url="https://biography.wales/article/s2-GABE-THO-1880", lang="en")
-CITES["g70-mls-llangennech"] = dict(short=("My Local School", "Fy Ysgol Leol"),
-    t="Ysgol Gymraeg Llangennech",
-    by=("My Local School, Welsh Government", "Fy Ysgol Leol, Llywodraeth Cymru"),
-    note=("A Welsh-medium school, formed on 1 September 2017 when Llangennech Infants School and Llangennech Junior School were amalgamated.",
-          "Ysgol cyfrwng Cymraeg, a ffurfiwyd ar 1 Medi 2017 pan unwyd Ysgol Fabanod Llangennech ac Ysgol Iau Llangennech."),
-    url="https://mylocalschool.gov.wales/School/6692396?lang=en", lang="en")
+CITES["g70-mls-llangennech"] = dict(short=("Estyn", "Estyn"),
+    t="Ysgol Gymraeg Llangennech (school 6692396)",
+    by=("Estyn, inspection report, May 2022", "Estyn, adroddiad arolygu, Mai 2022"),
+    note=("Ysgol Gymraeg Llangennech, inspected from 28 March 2022; its leaders had brought two schools together into one and changed the school’s language to Welsh.",
+          "Ysgol Gymraeg Llangennech, a arolygwyd o 28 Mawrth 2022; roedd ei harweinwyr wedi uno dwy ysgol yn un a newid iaith yr ysgol i’r Gymraeg."),
+    url="https://estyn.gov.wales/app/uploads/2022/05/Inspection-report-Ysgol-Gymraeg-Llangennech-2022_0.pdf", lang="en")
 CITES["g70-bbc-carnofactory"] = dict(short=("BBC News", "BBC News"),
     t="Laura Ashley shuts ‘home’ factory",
     by=("BBC News, 25 October 2004", "BBC News, 25 Hydref 2004"),
