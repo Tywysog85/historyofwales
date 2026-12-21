@@ -40,6 +40,8 @@ PLACES = [
  ("neuadd-reservoirs", "The Neuadd Reservoirs", "Cronfeydd y Neuadd", "modern", 51.8590, -3.4112, "1902", "arches", "", "Two reservoirs under Pen y Fan built for Merthyr: the Lower Neuadd of 1884, now returned to nature, and George F. Deacon’s Grade II* Upper Neuadd dam of 1902.", "Dwy gronfa dan Ben y Fan a godwyd i Ferthyr: Neuadd Isaf 1884, a roddwyd yn ôl i natur, ac argae Neuadd Uchaf George F. Deacon o 1902, Gradd II*."),
  ("talybont-reservoir", "Talybont Reservoir", "Cronfa Talybont", "modern", 51.8746, -3.3006, "1939", "arches", "", "An earth dam built 1932–1939 by Newport Corporation across the Caerfanell valley in Bannau Brycheiniog, beside the old Brecon and Merthyr Railway.", "Argae pridd a godwyd 1932–1939 gan Gorfforaeth Casnewydd ar draws cwm y Caerfanell ym Mannau Brycheiniog, wrth hen Reilffordd Aberhonddu a Merthyr."),
  ("usk-reservoir", "Usk Reservoir", "Cronfa Wysg", "modern", 51.9459, -3.6997, "1955", "arches", "", "An earth dam built 1950–1955 for Swansea at the head of the Usk valley near Trecastle, opened by Queen Elizabeth II on 6 August 1955.", "Argae pridd a godwyd 1950–1955 i Abertawe ym mhen cwm Wysg ger Trecastell, a agorwyd gan y Frenhines Elizabeth II ar 6 Awst 1955."),
+ ("crai-reservoir", "Crai Reservoir", "Cronfa Crai", "modern", 51.8820, -3.6232, "1907", "arches", "", "A masonry dam built about 1898–1907 by Swansea Corporation in the upper Crai valley, Fforest Fawr, sending mountain water through a tunnel and pipeline to Swansea.", "Argae maen a godwyd tua 1898–1907 gan Gorfforaeth Abertawe yng nghwm uchaf Crai, Fforest Fawr, yn anfon dŵr y mynydd drwy dwnnel a phibell i Abertawe."),
+ ("grwyne-fawr", "Grwyne Fawr Reservoir", "Cronfa Grwyne Fawr", "modern", 51.9686, -3.1224, "1928", "arches", "", "A masonry dam built 1912–1928 for the Abertillery and District Water Board, 1,790 feet up in the Black Mountains, with a navvy village and railway in the valley below.", "Argae maen a godwyd 1912–1928 i Fwrdd Dŵr Abertyleri a’r Cylch, 1,790 troedfedd i fyny yn y Mynyddoedd Duon, gyda phentref llafurwyr a rheilffordd yn y cwm islaw."),
 ]
 
 _DRV = ("story-drowned-valleys.html", "Water and the drowned valleys: from Vyrnwy and Cwm Elan to Capel Celyn",
@@ -80,6 +82,10 @@ LINKS = {
                         ("place-taf-fechan.html", "The Taf Fechan reservoirs", "Cronfeydd Taf Fechan"), ("place-usk-reservoir.html", "Usk Reservoir", "Cronfa Wysg")],
  "usk-reservoir": [_HUB, ("town-llandovery.html", "Llandovery", "Llanymddyfri"), ("town-brecon.html", "Brecon", "Aberhonddu"), ("town-swansea.html", "Swansea", "Abertawe"),
                    ("place-talybont-reservoir.html", "Talybont Reservoir", "Cronfa Talybont"), ("place-brianne.html", "Llyn Brianne", "Llyn Brianne")],
+ "crai-reservoir": [_HUB, ("town-swansea.html", "Swansea", "Abertawe"), ("town-brecon.html", "Brecon", "Aberhonddu"),
+                    ("place-usk-reservoir.html", "Usk Reservoir", "Cronfa Wysg"), ("place-taf-fawr.html", "The Taf Fawr reservoirs", "Cronfeydd Taf Fawr")],
+ "grwyne-fawr": [_HUB, _DRV, ("town-abergavenny.html", "Abergavenny", "Y Fenni"), ("town-crickhowell.html", "Crickhowell", "Crucywel"),
+                 ("place-llanthony.html", "Llanthony", "Llanddewi Nant Hodni"), ("place-talybont-reservoir.html", "Talybont Reservoir", "Cronfa Talybont")],
 }
 PEOPLE = {"brianne": ["twm-sion-cati", "henry-richard"]}
 
@@ -112,6 +118,12 @@ FIGS = {
  "ffestiniog-stwlan": ("Looking across Llyn Stwlan to Moelwyn Bach - geograph.org.uk - 4436243.jpg", "David Medcalf", *_SA2,
                        "Llyn Stwlan high under the Moelwynion, the upper lake of the Ffestiniog pumped storage scheme",
                        "Llyn Stwlan yn uchel dan y Moelwynion, llyn uchaf cynllun storfa bwmp Ffestiniog", 1600, 1200),
+ "crai-reservoir": ("The dam at the Cray Reservoir (geograph 6046480).jpg", "Mat Fascione", *_SA2,
+                    "The masonry dam of Crai Reservoir in the upper Crai valley, Fforest Fawr",
+                    "Argae maen Cronfa Crai yng nghwm uchaf Crai, Fforest Fawr", 800, 640),
+ "grwyne-fawr": ("Grwyne Fawr reservoir dam (geograph 3590130).jpg", "Gareth James", *_SA2,
+                 "The Grwyne Fawr dam high in the Black Mountains",
+                 "Argae Grwyne Fawr yn uchel yn y Mynyddoedd Duon", 3382, 2534),
  "taf-fechan": ("Pontsticill Reservoir spillway and tower - geograph.org.uk - 2957202.jpg", "David Purchase", *_SA2,
                 "The spillway and Gothic valve tower of Pontsticill reservoir in the Taf Fechan valley",
                 "Gorlifan a thŵr falfiau Gothig cronfa Pontsticill yng nghwm Taf Fechan", 2592, 1944),

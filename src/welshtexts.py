@@ -82,13 +82,17 @@ for _f in sorted(_os.listdir(_EN_DIR)) if _os.path.isdir(_EN_DIR) else []:
                           key=("The whole poem: the Welsh, then my English translation", "Y gerdd gyfan: y Gymraeg, yna fy nghyfieithiad Saesneg"))
     PAGES[_id] = dict(PAGES[_id],
                       pEn=[x.replace("No English translation stands beside it: the guide at the top of the page says what the poem is about.",
-                                     "No English translation was printed before 1925, so the English beside it is my own, made for this page: close and plain, and in the hardest lines a careful best reading.") for x in PAGES[_id]["pEn"]],
+                                     "The English beside it is my own, made for this page: close and plain, and in the hardest lines a careful best reading.") for x in PAGES[_id]["pEn"]],
                       pCy=[x.replace("Nid oes cyfieithiad Saesneg wrth ei ochr: mae’r arweiniad ar ben y dudalen yn dweud am beth y mae’r gerdd.",
-                                     "Ni argraffwyd cyfieithiad Saesneg cyn 1925, felly fy nghyfieithiad i yw’r Saesneg wrth ei ochr, a wnaed i’r dudalen hon: agos a phlaen, ac yn y llinellau anoddaf y darlleniad gorau y gallaf ei roi.") for x in PAGES[_id]["pCy"]])
-if "gwalchmai-tal-moelfre" in PAGES:  # Evan Evans printed an English prose version in 1764 (28 Nov 2026)
-    PAGES["gwalchmai-tal-moelfre"] = dict(PAGES["gwalchmai-tal-moelfre"],
-        pEn=[x.replace("No English translation was printed before 1925, so", "Evan Evans printed an English prose version in 1764, but no full modern English translation was printed before 1925, so") for x in PAGES["gwalchmai-tal-moelfre"]["pEn"]],
-        pCy=[x.replace("Ni argraffwyd cyfieithiad Saesneg cyn 1925, felly", "Argraffodd Evan Evans fersiwn Saesneg mewn rhyddiaith yn 1764, ond ni argraffwyd cyfieithiad Saesneg modern llawn cyn 1925, felly") for x in PAGES["gwalchmai-tal-moelfre"]["pCy"]])
+                                     "Fy nghyfieithiad i yw’r Saesneg wrth ei ochr, a wnaed i’r dudalen hon: agos a phlaen, ac yn y llinellau anoddaf y darlleniad gorau y gallaf ei roi.") for x in PAGES[_id]["pCy"]])
+# Evan Evans (Ieuan Fardd) printed English prose versions of these poems in Some Specimens of the Poetry of the Antient
+# Welsh Bards, 1764 (Gwalchmai 28 Nov 2026; the other six checked against the book 21 Dec 2026): credited, my English kept.
+for _id in ("gwalchmai-tal-moelfre", "hirlas", "benfras-gwr-a-wnaeth", "einion-ap-gwgon-llywelyn", "einion-gwalchmai-marwnad-nest",
+            "prydydd-moch-canu-mawr", "llygad-gwr-bymhawdl"):
+    if _id in PAGES:
+        PAGES[_id] = dict(PAGES[_id],
+            pEn=[x.replace("The English beside it is my own, made for this page: close and plain, and in the hardest lines a careful best reading.", "Evan Evans, Ieuan Fardd, printed an English prose version of it in 1764, in his Some Specimens of the Poetry of the Antient Welsh Bards.[[cite:ev-specimens-1764]] " + "The English beside it is my own, made for this page: close and plain, and in the hardest lines a careful best reading.") for x in PAGES[_id]["pEn"]],
+            pCy=[x.replace("Fy nghyfieithiad i yw’r Saesneg wrth ei ochr, a wnaed i’r dudalen hon: agos a phlaen, ac yn y llinellau anoddaf y darlleniad gorau y gallaf ei roi.", "Argraffodd Evan Evans, Ieuan Fardd, fersiwn Saesneg ohoni mewn rhyddiaith yn 1764, yn ei Some Specimens of the Poetry of the Antient Welsh Bards.[[cite:ev-specimens-1764]] " + "Fy nghyfieithiad i yw’r Saesneg wrth ei ochr, a wnaed i’r dudalen hon: agos a phlaen, ac yn y llinellau anoddaf y darlleniad gorau y gallaf ei roi.") for x in PAGES[_id]["pCy"]])
 import welshtexts_full as _WF  # noqa: E402  whole texts added to pages that had only a guide (Ifan, 18 Nov 2026)
 FIGS = {**FIGS, **_WF.FIGS}
 for _k, (_en, _cy) in _WF.EXTRA.items():
@@ -99,9 +103,9 @@ if "sycharth" in PAGES:  # George Borrow printed his English verse version whole
         pCy=[x.replace("Ni argraffwyd cyfieithiad Saesneg ohono cyn 1925, felly", "Argraffodd George Borrow fersiwn Saesneg rhydd ar fydr ohono yn Wild Wales yn 1862, ond ni argraffwyd cyfieithiad Saesneg agos cyn 1925, felly") for x in PAGES["sycharth"]["pCy"]])
 if "marwnad-llywelyn" in PAGES:  # Richard Williams's abridged English verse in Edward Jones's Bardic Museum, 1809, p. 42 (Ifan, 10 Dec 2026)
     PAGES["marwnad-llywelyn"] = dict(PAGES["marwnad-llywelyn"],
-        pEn=[x.replace("No English translation was printed before 1925, so the English beside it is my own, made for this page: close and plain, and in the hardest lines a careful best reading.",
+        pEn=[x.replace("The English beside it is my own, made for this page: close and plain, and in the hardest lines a careful best reading.",
                        "An abridged English verse translation was in print by 1809.[[cite:ml-bardic-1809]] The English alongside the full Cymraeg text here is my own.") for x in PAGES["marwnad-llywelyn"]["pEn"]],
-        pCy=[x.replace("Ni argraffwyd cyfieithiad Saesneg cyn 1925, felly fy nghyfieithiad i yw’r Saesneg wrth ei ochr, a wnaed i’r dudalen hon: agos a phlaen, ac yn y llinellau anoddaf y darlleniad gorau y gallaf ei roi.",
+        pCy=[x.replace("Fy nghyfieithiad i yw’r Saesneg wrth ei ochr, a wnaed i’r dudalen hon: agos a phlaen, ac yn y llinellau anoddaf y darlleniad gorau y gallaf ei roi.",
                        "Roedd cyfieithiad Saesneg byrrach ar fydr mewn print erbyn 1809.[[cite:ml-bardic-1809]] Fy Saesneg fy hun yw’r Saesneg ochr yn ochr â’r testun Cymraeg llawn yma.") for x in PAGES["marwnad-llywelyn"]["pCy"]])
 import treasures_text as _TT  # noqa: E402  the fuller page on the Thirteen Treasures text (Ifan, 19 Nov 2026)
 FIGS = {**FIGS, **_TT.FIGS}

@@ -9,11 +9,11 @@ CITES["g35-bbc-dewisant70"] = dict(
     url="https://www.bbc.com/news/uk-wales-south-west-wales-39130333", lang="en")
 
 CITES["g35-mls-glanclwyd"] = dict(
-    short=("My Local School", "Fy Ysgol Leol"), t="Ysgol Uwchradd Glan Clwyd (school 6634020)",
-    by=("Welsh Government, My Local School", "Llywodraeth Cymru, Fy Ysgol Leol"),
-    note=("The Welsh Government’s record for the school at Ffordd Dinbych, St Asaph: a mixed Welsh-medium secondary school for ages 11 to 19 in Denbighshire, with 1,020 pupils in 2026, 132 of them in years 12 and 13.",
-          "Cofnod Llywodraeth Cymru o’r ysgol yn Ffordd Dinbych, Llanelwy: ysgol uwchradd Gymraeg gymysg i oedran 11 i 19 yn Sir Ddinbych, gyda 1,020 o ddisgyblion yn 2026, 132 ohonynt ym mlynyddoedd 12 a 13."),
-    url="https://mylocalschool.gov.wales/School/6634020?lang=en")
+    short=("Estyn, 2022", "Estyn, 2022"), t="Inspection report: Ysgol Uwchradd Glan Clwyd 2022 (school 6634020)",
+    by=("Estyn, Her Majesty’s Inspectorate for Education and Training in Wales, May 2022", "Estyn, Arolygiaeth Ei Mawrhydi dros Addysg a Hyfforddiant yng Nghymru, Mai 2022"),
+    note=("Ysgol Uwchradd Glan Clwyd, St Asaph, a Welsh-medium secondary school for ages 11 to 19 maintained by Denbighshire County Council; inspected May 2022; number of pupils on roll 926.",
+          "Ysgol Uwchradd Glan Clwyd, Llanelwy, ysgol uwchradd Gymraeg i rai 11 i 19 oed a gynhelir gan Gyngor Sir Ddinbych; arolygwyd Mai 2022; nifer y disgyblion ar y gofrestr 926."),
+    url="https://estyn.gov.wales/app/uploads/2022/07/Inspection-report-Ysgol-Uwchradd-Glan-Clwyd-2022_0.pdf")
 
 CITES["g35-bbc-tjbio2"] = dict(
     short=("BBC Wales Music", "BBC Wales Music"), t="Tom Jones biography, part two",
