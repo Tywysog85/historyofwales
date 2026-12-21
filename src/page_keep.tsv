@@ -712,7 +712,7 @@ cy/digwyddiadau/the-microphone	4120	30	0	0	2	217	15	1
 cy/digwyddiadau/the-millennium-stadium	5716	27	0	0	2	330	11	1
 cy/digwyddiadau/the-mills-of-the-west	3479	29	0	0	5	182	11	1
 cy/digwyddiadau/the-miners-buy-tower	3443	27	0	0	2	207	11	1
-cy/digwyddiadau/the-miners-strike	3506	25	0	0	4	192	12	1
+cy/digwyddiadau/the-miners-strike	5842	37	0	0	4	261	12	1
 cy/digwyddiadau/the-mines-royal-act-frees-the-mines-of-wales	3847	26	0	0	3	196	12	1
 cy/digwyddiadau/the-mirror-of-the-first-ages	5366	34	0	0	4	232	12	1
 cy/digwyddiadau/the-mold-gold-cape	3624	26	0	0	4	182	11	1
@@ -753,7 +753,7 @@ cy/digwyddiadau/the-slate-tax-abolished	3987	30	0	0	2	192	13	1
 cy/digwyddiadau/the-songs-of-heledd	4750	29	1	0	3	205	10	1
 cy/digwyddiadau/the-swansea-blitz	5636	29	0	0	3	286	14	1
 cy/digwyddiadau/the-synod-at-llanddewi-brefi	4150	26	0	0	4	195	12	1
-cy/digwyddiadau/the-taff-vale-railway	3902	29	0	0	4	209	13	1
+cy/digwyddiadau/the-taff-vale-railway	6389	41	0	0	4	302	13	1
 cy/digwyddiadau/the-tournament-at-carew	3777	28	0	0	3	175	12	1
 cy/digwyddiadau/the-treachery-of-the-blue-books	6566	29	0	0	4	377	13	1
 cy/digwyddiadau/the-tripartite-indenture	6516	36	0	0	3	313	13	1
@@ -815,7 +815,7 @@ cy/digwyddiadau/welsh-for-every-child	7057	29	0	0	2	470	11	1
 cy/digwyddiadau/welsh-in-the-census	5037	28	0	0	4	258	11	1
 cy/digwyddiadau/welsh-in-the-courts	4468	29	0	0	4	182	14	1
 cy/digwyddiadau/welsh-language-act	8226	30	0	0	4	510	15	1
-cy/digwyddiadau/welsh-language-act-1993	4570	26	0	0	2	251	13	1
+cy/digwyddiadau/welsh-language-act-1993	7159	39	0	0	2	355	13	1
 cy/digwyddiadau/welsh-made-official	4083	25	0	0	2	205	13	1
 cy/digwyddiadau/welsh-slate-at-its-peak	4704	27	0	0	3	260	14	1
 cy/digwyddiadau/william-at-st-davids	7824	34	0	0	3	412	13	1
@@ -1572,7 +1572,7 @@ cy/lleoedd/st-fagans-castle	6761	25	0	0	4	445	10	1
 cy/lleoedd/st-lythans-chambered-tomb	4578	23	0	0	6	254	9	1
 cy/lleoedd/st-michaels-college-llandaff	5483	25	1	0	6	298	8	1
 cy/lleoedd/st-quintins-castle	6573	29	0	0	10	353	9	1
-cy/lleoedd/stadiwm	7521	40	0	0	5	519	15	1
+cy/lleoedd/stadiwm	7803	46	0	0	5	519	15	1
 cy/lleoedd/stdavids	10023	61	0	0	7	492	41	1
 cy/lleoedd/stfagans	6955	53	0	0	4	277	30	1
 cy/lleoedd/stilltud-church	6164	31	0	0	7	354	9	1
@@ -1617,7 +1617,7 @@ cy/lleoedd/twthill-castle	6164	30	0	0	10	342	9	1
 cy/lleoedd/ty-mawr-standing-stone	6094	25	0	0	7	378	10	1
 cy/lleoedd/ty-newydd-chambered-tomb	5811	23	0	0	6	317	10	1
 cy/lleoedd/tymawr	3293	28	0	0	7	145	8	1
-cy/lleoedd/tymawrwybrnant	3869	32	0	0	4	265	11	1
+cy/lleoedd/tymawrwybrnant	6871	44	0	0	4	383	11	1
 cy/lleoedd/university-of-south-wales	6348	24	1	0	7	359	9	1
 cy/lleoedd/university-of-wales-trinity-saint-david	6585	23	0	0	7	436	9	1
 cy/lleoedd/usk-castle	6072	30	0	0	10	304	10	1
@@ -4649,7 +4649,7 @@ en/events/the-microphone	4337	30	0	0	2	217	15	1
 en/events/the-millennium-stadium	5734	27	0	0	2	330	11	1
 en/events/the-mills-of-the-west	3644	29	0	0	5	182	11	1
 en/events/the-miners-buy-tower	3466	27	0	0	2	207	11	1
-en/events/the-miners-strike	3481	25	0	0	4	192	12	1
+en/events/the-miners-strike	5783	37	0	0	4	261	12	1
 en/events/the-mines-royal-act-frees-the-mines-of-wales	4141	26	0	0	3	196	12	1
 en/events/the-mirror-of-the-first-ages	5672	34	0	0	4	232	12	1
 en/events/the-mold-gold-cape	3686	26	0	0	4	182	11	1
@@ -4690,7 +4690,7 @@ en/events/the-slate-tax-abolished	4098	30	0	0	2	192	13	1
 en/events/the-songs-of-heledd	5398	29	1	0	3	205	10	1
 en/events/the-swansea-blitz	5697	29	0	0	3	286	14	1
 en/events/the-synod-at-llanddewi-brefi	4565	26	0	0	4	195	12	1
-en/events/the-taff-vale-railway	4034	29	0	0	4	209	13	1
+en/events/the-taff-vale-railway	6674	41	0	0	4	302	13	1
 en/events/the-tournament-at-carew	4044	28	0	0	3	175	12	1
 en/events/the-treachery-of-the-blue-books	7159	29	0	0	4	377	13	1
 en/events/the-tripartite-indenture	6855	36	0	0	3	313	13	1
@@ -4752,7 +4752,7 @@ en/events/welsh-for-every-child	7198	29	0	0	2	470	11	1
 en/events/welsh-in-the-census	5071	28	0	0	4	258	11	1
 en/events/welsh-in-the-courts	4697	29	0	0	4	182	14	1
 en/events/welsh-language-act	8594	30	0	0	4	510	15	1
-en/events/welsh-language-act-1993	4627	26	0	0	2	251	13	1
+en/events/welsh-language-act-1993	7301	39	0	0	2	355	13	1
 en/events/welsh-made-official	4164	25	0	0	2	205	13	1
 en/events/welsh-slate-at-its-peak	4834	27	0	0	3	260	14	1
 en/events/william-at-st-davids	8470	34	0	0	3	412	13	1
@@ -6962,7 +6962,7 @@ en/places/st-fagans-castle	7197	25	0	0	4	445	10	1
 en/places/st-lythans-chambered-tomb	4640	23	0	0	6	254	9	1
 en/places/st-michaels-college-llandaff	5640	25	1	0	6	298	8	1
 en/places/st-quintins-castle	6955	29	0	0	10	353	9	1
-en/places/stadiwm	7440	40	0	0	5	519	15	1
+en/places/stadiwm	7702	46	0	0	5	519	15	1
 en/places/stdavids	10573	61	0	0	7	492	41	1
 en/places/stfagans	7244	53	0	0	4	277	30	1
 en/places/stilltud-church	6592	31	0	0	7	354	9	1
@@ -7007,7 +7007,7 @@ en/places/twthill-castle	6551	30	0	0	10	342	9	1
 en/places/ty-mawr-standing-stone	6270	25	0	0	7	378	10	1
 en/places/ty-newydd-chambered-tomb	5905	23	0	0	6	317	10	1
 en/places/tymawr	3349	28	0	0	7	145	8	1
-en/places/tymawrwybrnant	4081	32	0	0	4	265	11	1
+en/places/tymawrwybrnant	7257	44	0	0	4	383	11	1
 en/places/university-of-south-wales	6604	24	1	0	7	359	9	1
 en/places/university-of-wales-trinity-saint-david	6740	23	0	0	7	436	9	1
 en/places/usk-castle	6548	30	0	0	10	304	10	1
