@@ -23,8 +23,8 @@ FAQ = {
          "Sut yr iachâi’r Meddygon lyngyr?",
          "Â llawer o feddyginiaethau, y rhan fwyaf ar stumog wag yn y bore: diod o risgl yr ysgaw, y gneuen Ffrengig a’r ddraenen wen gyda’r elinog naw gwaith, sudd y llydan a’r llysieuyn ar y bogail, powdr erfin wedi’u crasu am naw bore, tanclys wedi’i ferwi mewn llefrith, ac i blant flawd gwenith main mewn dŵr ffynnon, wedi’i fesur ar dair coron aur."),
         ("What stomach cures did later Welsh country people use?",
-         "Marie Trevelyan (1909) records syrup of elderberries with water of wormwood and boiled leeks for colic, nettles in broth to bring on the appetite, the first three sloe-blossoms of the year against heartburn, and a colic charm said nine times.",
+         "Marie Trevelyan (1909) records syrup of elderberries with water of wormwood and boiled leeks for colic, nettles in broth to bring on the appetite, the first three sloe-blossoms a person saw against heartburn for the whole year, and a colic charm said nine times.",
          "Pa feddyginiaethau stumog a ddefnyddiai pobl cefn gwlad Cymru yn ddiweddarach?",
-         "Mae Marie Trevelyan (1909) yn cofnodi surop aeron ysgaw gyda dŵr wermod a chennin wedi’u berwi at y cyllwst, danadl mewn cawl i godi chwant bwyd, tri blodyn cyntaf y ddraenen ddu rhag dŵr poeth, a swyn y cyllwst a ddywedid naw gwaith."),
+         "Mae Marie Trevelyan (1909) yn cofnodi surop aeron ysgaw gyda dŵr wermod a chennin wedi’u berwi at y cyllwst, danadl mewn cawl i godi chwant bwyd, tri blodyn cyntaf y ddraenen ddu a welai rhywun rhag dŵr poeth drwy’r flwyddyn, a swyn y cyllwst a ddywedid naw gwaith."),
     ],
 }
