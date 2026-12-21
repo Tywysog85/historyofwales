@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-21", 'Seventeen Old Welsh Texts Told in Full', 'Dau ar Bymtheg o Hen Destunau Cymraeg yn Llawn',
+     'Seventeen old Welsh texts now have their full story beside the words: the englyn on Padarn’s staff, Braint’s flood and Cadwallon, the oldest Welsh music and bards’ laws, the crane of the Levels, Amlyn and Amig from the Red Book, the Welsh Troilus and more.',
+     'Mae gan ddau ar bymtheg o hen destunau Cymraeg eu stori lawn wrth ochr y geiriau bellach: englyn ffon Padarn, llif Braint a Chadwallon, cerdd a chyfreithiau’r beirdd, garan y Gwastadeddau, Amlyn ac Amig o’r Llyfr Coch, Troelus Cymraeg a mwy.',
+     'text-padarn.html'),
     ("2026-12-21", "Henry Vaughan, George Herbert, Edward Thomas and W. H. Davies", "Henry Vaughan, George Herbert, Edward Thomas a W. H. Davies",
      "Eight new pages of whole poems by Welsh poets who wrote in English: Henry Vaughan, the Silurist of the Usk valley; George Herbert of Montgomery; Edward Thomas, son of Welsh parents, with “Words” and “Roads”; and W. H. Davies of Newport, with “Leisure” and “Days That Have Been”.",
      "Wyth tudalen newydd o gerddi cyfan gan feirdd o Gymry a ysgrifennai yn Saesneg: Henry Vaughan, y Silwriad o Ddyffryn Wysg; George Herbert o Drefaldwyn; Edward Thomas, mab i rieni o Gymry, gyda “Words” a “Roads”; a W. H. Davies o Gasnewydd, gyda “Leisure” a “Days That Have Been”.",
@@ -3793,6 +3797,7 @@ NEWS.sort(key=lambda n: n[0], reverse=True)
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "2026-12-21|text-padarn.html": ['texts/demensuris', 'texts/march', 'texts/padarn', 'texts/oil', 'texts/eiri', 'texts/crane', 'texts/bardic', 'texts/auguries', 'texts/braint', 'texts/mostyn', 'texts/branhorn', 'texts/peirian', 'texts/elaeth', 'texts/coronog', 'texts/bidiau', 'texts/amlyn', 'texts/troelus'],
     "place-plas-baglan.html": ['places/plas-baglan', 'places/prestatyn-castle', 'places/rudbaxton-rath'],
     "2026-12-17|place-hendy-castle.html": ['places/hendy-castle', 'people/gredifael'],
     "2026-12-17|person-saints-of-gower-and-glamorgan.html": ['people/saints-of-gower-and-glamorgan', 'people/saints-of-cardiff-and-gwent', 'people/saints-of-north-pembrokeshire', 'people/saints-of-dyffryn-clwyd', 'people/saints-of-llandeilo-fawr'],
