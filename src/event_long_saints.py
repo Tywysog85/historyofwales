@@ -788,7 +788,7 @@ LONG["Gildas writes"] = dict(
         "Nid hanes a fwriadai Gildas ei ysgrifennu. Galwad i edifeirwch yn null proffwydi’r Hebreaid yw ei lyfr: mae’n adrodd hanes Prydain, ac yna’n ceryddu pum brenin ei ddydd ei hun a’r clerigwyr. Ysgrifennodd iddo fod yn dawel am ddeng mlynedd neu ragor cyn llefaru.[[cite:ps-gildas,g38-gildas-kings,sa-gildas-25]]",
         "Y pum brenin oedd Cystennin, Aurelius Caninus, Gwrthefyr o Ddyfed, Cynlas a Maelgwn Gwynedd. Pregethwr llym oedd Gildas, a hyd yn oed wrth geryddu Maelgwn galwodd ef yn uwch na bron holl frenhinoedd Prydain.[[cite:g38-gildas-kings,ps-maelgwn,sa-gildas-kings]]",
         "## Gildas Ddoeth",
-        "Fe’i ganed yn Arecluta, y wlad ar afon Clud, yn fab i Caw. Astudiodd yn ysgol Illtud, ac mewn ysgolion eraill hefyd yn ôl Buchedd a ysgrifennodd mynach o Rhuys, ac yn y diwedd ymsefydlodd yn Llydaw, lle sefydlodd fynachlog Rhuys.[[cite:g38-bg-gildas,ps-pol]]",
+        "Fe’i ganed yn Arecluta, y wlad ar afon Clud, yn fab i Gaw. Astudiodd yn ysgol Illtud, ac mewn ysgolion eraill hefyd yn ôl Buchedd a ysgrifennodd mynach o Rhuys, ac yn y diwedd ymsefydlodd yn Llydaw, lle sefydlodd fynachlog Rhuys.[[cite:g38-bg-gildas,ps-pol]]",
         "Mae Blwyddnodau Cymru yn cofnodi ei farw yn 570: ‘bu farw Gildas, doethaf y Brythoniaid.’ Ysgrifennwyd y copi pwysicaf o’i lyfr sydd wedi goroesi yn yr unfed ganrif ar ddeg, a Polydore Vergil a’i hargraffodd gyntaf yn 1525.[[cite:sa-ac,g38-lloyd-gildasmss]]",
     ],
     refs=[GILDAS_G, GILDAS, CHARLES_EDWARDS],

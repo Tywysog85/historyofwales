@@ -285,7 +285,7 @@ def towns_map(rows):
     for r in rows:
         x, y = wales_xy(r["lat"], r["lon"])
         dots += (f'<a href="#{r["id"]}" class="tw-dot" aria-label="{e(r["cy"])} / {e(r["en"])}"><g transform="translate({x:.1f} {y:.1f})"><circle class="h" r="12"/><circle class="d" r="4.5"/></g>'
-                 f'<title>{e(r["cy"])}{" / " + e(r["en"]) if r["cy"] != r["en"] else ""}: {e(r["mEn"])}</title></a>')
+                 f'<title data-cy="{e(r["cy"])}: {e(r["mCy"])}">{e(r["cy"])}{" / " + e(r["en"]) if r["cy"] != r["en"] else ""}: {e(r["mEn"])}</title></a>')
     return (f'<svg class="tw-map" viewBox="-20 -20 640 711" role="group" aria-label="Map of Wales: tap a town to read about it‖Map o Gymru: tapiwch dref i ddarllen amdani">'
             f'<path class="land" d="{g["geo"]["outline"]}"/>{dots}</svg>')
 
@@ -411,7 +411,7 @@ def battles_map(rows):
             continue
         x, y = wales_xy(*b["geo"])
         dots += (f'<a href="{BP.href(b["id"])}" class="bt-dot bt-{b["win"]}" data-vs="{" ".join(b["vs"])}" aria-label="{e(b["en"])}, {e(b["dEn"])}‖{e(b["cy"])}, {e(b["dCy"])}"><g transform="translate({x:.1f} {y:.1f})"><circle class="h" r="14"/>'
-                 f'<path class="d" d="M-6 -6L6 6M6 -6L-6 6"/></g><title>{e(b["en"])} · {e(b["dEn"])}</title></a>')
+                 f'<path class="d" d="M-6 -6L6 6M6 -6L-6 6"/></g><title data-cy="{e(b["cy"])} · {e(b["dCy"])}">{e(b["en"])} · {e(b["dEn"])}</title></a>')
     return (f'<svg class="tw-map bt-map" viewBox="-20 -20 640 711" role="group" aria-label="Map of the battles of Wales‖Map o frwydrau Cymru">'
             f'<path class="land" d="{g["geo"]["outline"]}"/>{dots}</svg>')
 

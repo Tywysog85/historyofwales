@@ -310,8 +310,8 @@ G = {
         "went, / To seek for science’, and ‘He went above the wind, / Between two griffins on a journey’. The poem draws a "
         "lesson from it: ‘Whoever seeks science, / Let him be clamorous in mind.’ At the end he had all he wished from the "
         "world, ‘And also at his end / With God, mercy.’" + _C,
-        "Mae Alecsander yn ‘Hewys hayarndawn / Cledyfal anwogawn’. ‘Aeth dan eigyawn’, ‘Y geisiaw keuydyt’, ac ‘Eithyd oduch "
-        "gwynt. / Rwg deu grifft ar hunt’. Mae’r gerdd yn tynnu gwers ohono: ‘A geisso keluydyt / Bit o iewin y vryt.’ Ar y "
+        "Mae Alecsander yn ‘Hewys hayarndawn / Cledyfal anwogawn’. ‘Aeth dan eigyawn’, ‘Y geisiaw keluydyt’, ac ‘Eithyd oduch "
+        "gwynt. / Rwg deu grifft ar hynt’. Mae’r gerdd yn tynnu gwers ohono: ‘A geisso keluydyt / Bit o iewin y vryt.’ Ar y "
         "diwedd cafodd y cyfan a fynnai o’r byd, ‘A heuyt oe diwed / Gan duw trugared.’" + _C),
     "ad-duw-meiddad": (
         "It is a prayer for the poet and for all his listeners: its last line asks for ‘admission to thee’ in ‘the cities "

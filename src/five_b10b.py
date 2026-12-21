@@ -751,7 +751,7 @@ ADD["place:llancarfan"] = dict(
     en=[
         "## Llancarfan in 1849",
         "Long after the canons of Cadog had gone, Llancarfan lived on as a quiet farming parish. Samuel Lewis counted "
-        "699 people here in 1849, or 728 with the farms of Llanoethin, where an old chapel had once stood. The Carfan "
+        "699 people here in 1841, or 728 with the farms of Llanoethin, where an old chapel had once stood. The Carfan "
         "brook ran through the parish, and its 4,500 acres were nearly all arable and pasture, with 200 acres of oak, "
         "ash and elm. Limestone was quarried and burned for the fields, and a fair was held on the Wednesday before "
         "Easter.[[cite:f10b-lewis-llancarfan]]",
@@ -774,7 +774,7 @@ ADD["place:llancarfan"] = dict(
     cy=[
         "## Llancarfan yn 1849",
         "Ymhell wedi i ganoniaid Cadog fynd, parhaodd Llancarfan yn blwyf amaethyddol tawel. Cyfrifodd Samuel Lewis "
-        "699 o bobl yma yn 1849, neu 728 gyda ffermydd Llanoethin, lle safai hen gapel unwaith. Rhedai nant Carfan drwy’r "
+        "699 o bobl yma yn 1841, neu 728 gyda ffermydd Llanoethin, lle safai hen gapel unwaith. Rhedai nant Carfan drwy’r "
         "plwyf, ac roedd ei 4,500 erw bron i gyd yn dir âr a phorfa, gyda 200 erw o dderw, onnen a llwyfen. Codid "
         "calchfaen a’i losgi i’r caeau, a chynhelid ffair ar y dydd Mercher cyn y Pasg.[[cite:f10b-lewis-llancarfan]]",
         "Cafodd Lewis y pentref mewn pant diarffordd yng nghanol y plwyf, a sylwodd ar gerrig cafnog rhyfedd ei nant, y "
@@ -835,7 +835,7 @@ ADD["person:dona"] = dict(
         "house.[[cite:f10b-lewis-bangor]] If that is right, Dona, son of the king who fell at Chester, found a home "
         "among the very community whose brothers had prayed for his father.",
         "## The Parish of Llanddona",
-        "From Bangor, across the Menai, Dona came to the shore where his parish still bears his name. In 1849 Llanddona "
+        "From Bangor, across the Menai, Dona came to the shore where his parish still bears his name. In 1841 Llanddona "
         "had 506 people, on a headland in the east of Môn that divides the bay of Beaumaris from the Irish Sea. Samuel "
         "Lewis found farmhouses scattered all over the parish, which gave it an air of cheerfulness, and an old house, "
         "Cremlyn Mynach, whose window showed that it had been a gentleman’s home in the sixteenth century. A good "
@@ -883,7 +883,7 @@ ADD["person:dona"] = dict(
         "ddod ag enw eu hen dŷ gyda hwy.[[cite:f10b-lewis-bangor]] Os felly, cafodd Dona, mab y brenin a syrthiodd yng "
         "Nghaer, gartref ymhlith yr union gymuned y bu ei brodyr yn gweddïo dros ei dad.",
         "## Plwyf Llanddona",
-        "O Fangor, dros y Fenai, daeth Dona i’r lan lle mae ei blwyf yn dwyn ei enw o hyd. Yn 1849 roedd gan Landdona 506 "
+        "O Fangor, dros y Fenai, daeth Dona i’r lan lle mae ei blwyf yn dwyn ei enw o hyd. Yn 1841 roedd gan Landdona 506 "
         "o bobl, ar benrhyn yn nwyrain Môn sy’n gwahanu bae Biwmares oddi wrth Fôr Iwerddon. Cafodd Samuel Lewis ffermdai "
         "ar wasgar drwy’r plwyf i gyd, a roddai olwg siriol iddo, a hen dŷ, Cremlyn Mynach, y dangosai ei ffenestr iddo "
         "fod yn gartref bonheddwr yn yr unfed ganrif ar bymtheg. Ceid pysgota penwaig da yn ei dymor ym Mae Traeth "
@@ -1331,7 +1331,7 @@ ADD["town:town-aberffraw"] = dict(
         "Lewis adds that the court was destroyed by raiders from Ireland in those years, and rebuilt.[[cite:f10b-lewis-aberffraw]] "
         "Like the line of princes it sheltered, Aberffraw rose again.",
         "## The Village by the Bay",
-        "By 1849 Aberffraw was a village of 1,336 people on the shore of Caernarfon Bay. The Ffraw rose in a lake just "
+        "By 1841 Aberffraw was a village of 1,336 people on the shore of Caernarfon Bay. The Ffraw rose in a lake just "
         "above it and made a small harbour at its mouth for boats of forty tons, and great quantities of oats and barley "
         "were shipped from it. Black cattle, sheep and pigs were bred in the parish, and its people lived by farming and "
         "fishing. St Beuno’s church held 800 sittings, and the ruined chapel of Eglwys y Beili had been rebuilt in 1729 "
@@ -1370,7 +1370,7 @@ ADD["town:town-aberffraw"] = dict(
         "Ychwanega Lewis i’r llys gael ei ddinistrio gan ysbeilwyr o Iwerddon yn y blynyddoedd hynny, a’i "
         "ailgodi.[[cite:f10b-lewis-aberffraw]] Fel y llinach o dywysogion a gysgododd, cododd Aberffraw eto.",
         "## Y pentref ger y bae",
-        "Erbyn 1849 roedd Aberffraw yn bentref o 1,336 o bobl ar lan Bae Caernarfon. Codai’r Ffraw mewn llyn ychydig "
+        "Erbyn 1841 roedd Aberffraw yn bentref o 1,336 o bobl ar lan Bae Caernarfon. Codai’r Ffraw mewn llyn ychydig "
         "uwchlaw iddo a gwneud harbwr bach wrth ei haber i longau deugain tunnell, ac allforid llawer iawn o geirch a haidd "
         "ohono. Megid gwartheg duon, defaid a moch yn y plwyf, ac roedd ei bobl yn byw ar ffermio a physgota. Roedd gan "
         "eglwys Sant Beuno 800 o seddau, ac roedd capel adfeiliedig Eglwys y Beili wedi’i ailgodi yn 1729 gan Syr Arthur "

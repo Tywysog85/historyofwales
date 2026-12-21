@@ -233,7 +233,7 @@ ADD["battle:poitiers"] = dict(
 ADD["place:vyrnwy"] = dict(
     en=[
         "## Llanwddyn in 1849",
-        "Before the engineers came, the valley had a long history of its own. When Samuel Lewis described the parish in 1849, it had 593 people and 19,400 acres, of which 13,600 were common or waste. The vale where the village stood was about five miles long and from half a mile to a mile wide, and it was often under water in winter.[[cite:f11b-lewis-llanwddyn]]",
+        "Before the engineers came, the valley had a long history of its own. When Samuel Lewis described the parish in 1849, it had 593 people (from the census of 1841) and 19,400 acres, of which 13,600 were common or waste. The vale where the village stood was about five miles long and from half a mile to a mile wide, and it was often under water in winter.[[cite:f11b-lewis-llanwddyn]]",
         "The village lay by the Afon Wddyn, a tributary of the Vyrnwy, sheltered by mountains on both sides. There were slate quarries at Gallt Forgan near Rhiwargor and at Lluestwen, opened in 1830, though little was raised for want of roads, and fairs for cattle and horses were held in the village on 8 May and 2 October.[[cite:f11b-lewis-llanwddyn]]",
         "The church of St John the Baptist had once belonged to the Knights Hospitallers, and there were fine yew trees in its churchyard. In the parish there were three Calvinistic Methodist chapels and one Wesleyan, each with its own Sunday school.[[cite:f11b-lewis-llanwddyn]]",
         "## The Hermit Wddyn",
@@ -250,7 +250,7 @@ ADD["place:vyrnwy"] = dict(
     ],
     cy=[
         "## Llanwddyn yn 1849",
-        "Cyn i’r peirianwyr ddod, roedd gan y cwm hanes hir ei hun. Pan ddisgrifiodd Samuel Lewis y plwyf yn 1849, roedd ynddo 593 o bobl a 19,400 erw, a 13,600 ohonynt yn dir comin neu ddiffaith. Roedd y dyffryn lle safai’r pentref tua phum milltir o hyd a rhwng hanner milltir a milltir o led, ac yn aml dan ddŵr yn y gaeaf.[[cite:f11b-lewis-llanwddyn]]",
+        "Cyn i’r peirianwyr ddod, roedd gan y cwm hanes hir ei hun. Pan ddisgrifiodd Samuel Lewis y plwyf yn 1849, roedd ynddo 593 o bobl (yn ôl cyfrifiad 1841) a 19,400 erw, a 13,600 ohonynt yn dir comin neu ddiffaith. Roedd y dyffryn lle safai’r pentref tua phum milltir o hyd a rhwng hanner milltir a milltir o led, ac yn aml dan ddŵr yn y gaeaf.[[cite:f11b-lewis-llanwddyn]]",
         "Safai’r pentref ar lan Afon Wddyn, un o lednentydd Efyrnwy, dan gysgod mynyddoedd o boptu. Roedd chwareli llechi yng Ngallt Forgan ger Rhiwargor ac yn Lluest-wen, a agorwyd yn 1830, er mai ychydig a gloddid am nad oedd ffyrdd, a chynhelid ffeiriau gwartheg a cheffylau yn y pentref ar 8 Mai a 2 Hydref.[[cite:f11b-lewis-llanwddyn]]",
         "Bu eglwys Sant Ioan Fedyddiwr ar un adeg yn eiddo i Farchogion yr Ysbyty, ac roedd ywennod braf yn y fynwent. Yn y plwyf roedd tri chapel y Methodistiaid Calfinaidd ac un Wesleaidd, a’i Ysgol Sul ei hun gan bob un.[[cite:f11b-lewis-llanwddyn]]",
         "## Wddyn y meudwy",

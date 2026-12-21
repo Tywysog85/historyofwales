@@ -65,7 +65,7 @@ FAQ = {
         ("When was the money paid back?",
          "On 31 July 1997, answering Ted Rowlands in the Commons, Ron Davies, the Secretary of State for Wales, announced a grant of £150,000 ‘to repay the sum originally contributed’. It was the sum itself, with nothing added for the years between.",
          "Pryd y talwyd yr arian yn ôl?",
-         "Ar 31 Gorffennaf 1997, wrth ateb Ted Rowlands yn Nhŷ’r Cyffredin, cyhoeddodd Ron Davies, Ysgrifennydd Gwladol Cymru, grant o £150,000 i ad-dalu’r swm a gyfrannwyd yn wreiddiol. Y swm ei hun ydoedd, heb ddim wedi’i ychwanegu am y blynyddoedd rhwng."),
+         "Ar 31 Gorffennaf 1997, wrth ateb Ted Rowlands yn Nhŷ’r Cyffredin, cyhoeddodd Ron Davies, Ysgrifennydd Gwladol Cymru, grant o £150,000 i ad-dalu’r swm a gyfrannwyd yn wreiddiol. Y swm ei hun ydoedd, heb ddim wedi’i ychwanegu am y blynyddoedd rhwng 1968 a 1997."),
         ("Was £150,000 in 1997 worth what had been taken?",
          "No. Counting inflation and interest, Oxford’s Department of Politics records that it was only about a tenth of the value of what had been taken in 1968. In 2007 the National Assembly for Wales gave £2 million more: £1.5 million to the Aberfan Memorial Charity and £500,000 to the Aberfan Education Charity.",
          "A oedd £150,000 yn 1997 yn werth yr hyn a gymerwyd?",

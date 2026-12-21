@@ -269,7 +269,7 @@ LONG = {
         "|| Yn Llydaw | Sant Ergat o Pouldergat a Tréouergat",
         "|| Dydd gŵyl | Nid yw yng nghalendrau Cymru; 6 Ionawr gan Browne Willis, 8 Mehefin gan Nicolas Owen ac Angharad Llwyd",
         "## Mab i Gaw",
-        "Roedd Eugrad, neu Eigrad, yn fab i Caw ac yn frawd i Gildas. Ymddengys fod yr enw’n dod o’r Lladin Eucratius. Mae Bonedd Saint Cymru yn enwi tri llwyth saint Ynys Prydain fel plant Brychan, plant Cunedda Wledig a phlant Caw o Brydain, ac ymhlith plant Caw mae’n enwi ei frawd Gallgo. Mae llawysgrifau Iolo yn gwneud Eugrad yn aelod o gynulleidfa Sant Illtud yn Llanilltud Fawr.[[cite:sp-eugrad-lbs,sp-eugrad-bsc]]",
+        "Roedd Eugrad, neu Eigrad, yn fab i Gaw ac yn frawd i Gildas. Ymddengys fod yr enw’n dod o’r Lladin Eucratius. Mae Bonedd Saint Cymru yn enwi tri llwyth saint Ynys Prydain fel plant Brychan, plant Cunedda Wledig a phlant Caw o Brydain, ac ymhlith plant Caw mae’n enwi ei frawd Gallgo. Mae llawysgrifau Iolo yn gwneud Eugrad yn aelod o gynulleidfa Sant Illtud yn Llanilltud Fawr.[[cite:sp-eugrad-lbs,sp-eugrad-bsc]]",
         "> Tair gwelygorth Sant ynys Brydain … a plant Kaw o Brydain | Bonedd Saint Cymru",
         "## Tŷ Caw",
         "Roedd Caw, tad Eugrad, yn fab i Geraint ab Erbin, tywysog Dyfnaint a Chernyw. Fe’i gelwir yn Caw o Brydyn, Arglwydd Cwm Cawlwyd ym Mhrydyn, ac yn Caw o Dwrcelyn ym Môn. Mae Buchedd Gildas gan fynach Rhuys yn ei alw’n ŵr bonheddig iawn a chatholig a deyrnasai yn Arecluta, gwlad ar lan afon Clud, ac mae Buchedd Gildas gan Garadog o Lancarfan yn ei alw’n Frenin Scotia a’r bonheddicaf o Frenhinoedd y Gogledd.[[cite:sp-eugrad-caw]]",

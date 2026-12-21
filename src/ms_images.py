@@ -24,6 +24,9 @@ def _lic(s):
     return ("Shown with the library’s leave for non-commercial use", "Dangosir gyda chaniatâd y llyfrgell at ddefnydd anfasnachol")
 
 
+# Texts that were printed before 1925 after all (21 Dec 2026 audit, D53): plain wording, no "no printing found" claim.
+PLAIN = {"amlyn", "branhorn"}
+
 FIGS, EXTRA = {}, {}
 for _id, _m in DATA.items():
     _imgs = "".join(f'<a href="{_e(_m["viewer"])}" target="_blank" rel="noopener"><img src="manuscripts/{_e(f)}" width="{w}" height="{h}" '
@@ -32,6 +35,14 @@ for _id, _m in DATA.items():
     FIGS[f"ms-{_id}"] = (f'<figure class="msf"><div class="msf-imgs">{_imgs}</div>'
                          f'<figcaption>{_e(_m["credit"])}. {_bi(*_l)}. <a href="{_e(_m["viewer"])}" target="_blank" rel="noopener">'
                          f'{_bi("See the whole manuscript in the library’s viewer", "Gweld y llawysgrif gyfan yng ngwyliwr y llyfrgell")} ↗</a></figcaption></figure>')
+    if _id in PLAIN:
+        EXTRA[_id] = (["## The manuscript",
+                       "Here is the manuscript itself, photographed by the library that keeps it. Tap a page to open the "
+                       "library’s own viewer, where you can turn the leaves and zoom in.", f"!! ms-{_id}"],
+                      ["## Y llawysgrif",
+                       "Dyma’r llawysgrif ei hun mewn llun gan y llyfrgell sy’n ei chadw. Tapiwch dudalen i agor gwyliwr y "
+                       "llyfrgell ei hun, lle gallwch droi’r dail a chwyddo.", f"!! ms-{_id}"])
+        continue
     EXTRA[_id] = (["## The manuscript",
                    "No printing of this text from before about 1925 has been found, so here is the manuscript itself: the "
                    "page or pages where the scribe wrote it, photographed by the library that keeps it. Tap a page to open the "

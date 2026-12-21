@@ -274,7 +274,7 @@ def wales_map(geo):
         off = {"ingli": (30, -24), "ridge": (8, 22), "coast": (-34, -16), "four": (16, -16), "elan": (0, 22), "hay": (22, 4), "mon": (0, -22), "pumlumon": (-4, 22), "glandy": (-30, 26), "myarth": (-34, -6)}.get(ln["id"], (0, -20))
         href = f"#map-{ln['id']}" if ln["id"] in DATA["maps"] else f"#sites-{ln['id']}"
         svg += (f'<a href="{href}" class="ar-pin"><circle cx="{mx + off[0]:.0f}" cy="{my + off[1]:.0f}" r="12"/>'
-                f'<text x="{mx + off[0]:.0f}" y="{my + off[1] + 5:.0f}">{i}</text><title>{_e(ln["en"])}</title></a>')
+                f'<text x="{mx + off[0]:.0f}" y="{my + off[1] + 5:.0f}">{i}</text><title data-cy="{_e(ln["cy"])}">{_e(ln["en"])}</title></a>')
         items += (f'<li class="wl-card"><b>{_bi(ln["en"], ln["cy"])}</b><p>'
                   f'{_bi(f"{len(d["pts"])} monuments in {_km(d["km"])} miles, all within {d["maxoff"]} m of the line", f"{len(d["pts"])} heneb mewn {_km(d["km"])} milltir, pob un o fewn {d["maxoff"]} m i’r llinell")}'
                   f'<a class="wl" href="{href}">{_bi(ln["en"], ln["cy"])}</a></p></li>')

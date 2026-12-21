@@ -74,9 +74,9 @@ FAQ = {
     ],
     "text-bidiau.html": [
         ("What are the Bidiau?",
-         "Two runs of three-line stanzas in which almost every line begins with Bid, Middle Welsh for ‘let it be’ or ‘it is the way of things to be’. They set short pictures of nature beside short sayings of wisdom about people.",
+         "Two runs of three-line stanzas in which most lines begin with Bid, Middle Welsh for ‘let it be’ or ‘it is the way of things to be’. They set short pictures of nature beside short sayings of wisdom about people.",
          "Beth yw’r Bidiau?",
-         "Dwy gyfres o benillion tair llinell lle mae bron pob llinell yn dechrau â Bid, Cymraeg Canol am ‘boed’ neu ‘dyna drefn pethau’. Maent yn gosod darluniau byr o natur wrth ochr dywediadau byr o ddoethineb am bobl."),
+         "Dwy gyfres o benillion tair llinell lle mae’r rhan fwyaf o’r llinellau yn dechrau â Bid, Cymraeg Canol am ‘boed’ neu ‘dyna drefn pethau’. Maent yn gosod darluniau byr o natur wrth ochr dywediadau byr o ddoethineb am bobl."),
         ("How old are they?",
          "Kenneth Jackson showed that they are in early kinds of englyn, in common use from the ninth century to the twelfth; some of their sayings are quoted in a list of proverbs in Peniarth MS 17, written about 1250, and he believed wise-saying poetry in Wales goes back to the ninth century at least.",
          "Pa mor hen ydynt?",

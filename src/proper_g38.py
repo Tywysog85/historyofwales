@@ -126,7 +126,7 @@ CITES["g38-bg-illtud"] = dict(short=_LBS, t="The Lives of the British Saints, vo
 CITES["g38-bg-gildas"] = dict(short=_LBS, t="The Lives of the British Saints, vol. III, pp. 81–130: S. Gildas, Abbot, Confessor",
     by=_LBS_BY,
     note=("Gildas was born in Arecluta, ‘the country on the Clyde’, the son of Caw; besides the Life by Caradog there is a Life by a monk of Rhuys; he was a pupil of Illtud with Samson and Paul, and the Rhuys Life says he went to other schools besides; he settled at Rhuys in Brittany and was its abbot; the authors date his death to 570.",
-          "Ganed Gildas yn Arecluta, ‘y wlad ar afon Clud’, yn fab i Caw; yn ogystal â’r Fuchedd gan Garadog mae Buchedd gan fynach o Rhuys; roedd yn ddisgybl i Illtud gyda Samson a Pol, a dywed Buchedd Rhuys iddo fynd i ysgolion eraill hefyd; ymsefydlodd yn Rhuys yn Llydaw a bu’n abad yno; mae’r awduron yn dyddio ei farw i 570."),
+          "Ganed Gildas yn Arecluta, ‘y wlad ar afon Clud’, yn fab i Gaw; yn ogystal â’r Fuchedd gan Garadog mae Buchedd gan fynach o Rhuys; roedd yn ddisgybl i Illtud gyda Samson a Pol, a dywed Buchedd Rhuys iddo fynd i ysgolion eraill hefyd; ymsefydlodd yn Rhuys yn Llydaw a bu’n abad yno; mae’r awduron yn dyddio ei farw i 570."),
     url="https://archive.org/stream/livesofbritishsa03bariuoft/livesofbritishsa03bariuoft_djvu.txt", lang="en")
 CITES["g38-lloyd-gildasmss"] = dict(short=_LLOYD, t="A History of Wales from the Earliest Times to the Edwardian Conquest, vol. I, note to chapter V § ii: MSS. and Editions of Gildas (pp. 160–161)",
     by=_LLOYD_BY,

@@ -36,7 +36,7 @@ FAQ = {
         ("What does Coetan Samson mean?",
          "Samson’s quoit. T. H. Thomas wrote in 1903 that the great cromlechs of south Wales are called Coetan Gawr, Coetan Samson and Coetan Arthur, the quoits of the giant, of Samson and of Arthur. Carreg Samson in Pembrokeshire bears the name of Saint Samson.",
          "Beth yw ystyr Coetan Samson?",
-         "Coetan Samson. Ysgrifennodd T. H. Thomas yn 1903 fod cromlechi mawr de Cymru’n cael eu galw’n Goetan Gawr, Coetan Samson a Choetan Arthur. Mae Carreg Samson yn Sir Benfro yn dwyn enw Sant Samson."),
+         "Hen enw ar gromlech yw ‘coetan’, ac yma mae enw Samson arni. Ysgrifennodd T. H. Thomas yn 1903 fod cromlechi mawr de Cymru’n cael eu galw’n Goetan Gawr, Coetan Samson a Choetan Arthur. Mae Carreg Samson yn Sir Benfro yn dwyn enw Sant Samson."),
         ("What is left of Coetan Samson?",
          "Five large slabs and a split capstone 2.5 metres long, resting on two slumped side-stones and a smaller boulder, on a round mound 0.8 metres high with small boulders round its edge.",
          "Beth sydd ar ôl o Goetan Samson?",

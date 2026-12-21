@@ -286,7 +286,7 @@ FAQ = {
         ("Who was Saint Cewydd?",
          "Cewydd is the rain saint of Wales. He was a son of Caw of Prydyn, of the family that came south into Wales from the north of Britain, and the Iolo manuscripts make him a saint of Côr Catwg at Llancarfan. His name means the son of Caw.",
          "Pwy oedd Sant Cewydd?",
-         "Cewydd yw sant y glaw yng Nghymru. Roedd yn fab i Caw o Brydyn, o’r teulu a ddaeth i’r de i Gymru o ogledd Prydain, ac mae Llawysgrifau Iolo yn ei wneud yn sant yng Nghôr Catwg yn Llancarfan. Ystyr ei enw yw mab Caw."),
+         "Cewydd yw sant y glaw yng Nghymru. Roedd yn fab i Gaw o Brydyn, o’r teulu a ddaeth i’r de i Gymru o ogledd Prydain, ac mae Llawysgrifau Iolo yn ei wneud yn sant yng Nghôr Catwg yn Llancarfan. Ystyr ei enw yw mab Caw."),
         ("Why is Cewydd called the rain saint?",
          "He was held to set the weather for forty days, according as it rained or not on his festival in July. England had Swithun and France had Médard, and in Wales it was Cewydd. In Glamorgan he was still called ‘Hen Gewydd y Glaw’, Old Cewydd of the Rain.",
          "Pam y gelwir Cewydd yn sant y glaw?",

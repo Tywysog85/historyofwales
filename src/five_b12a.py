@@ -13,7 +13,7 @@ _LS = ("Lewis, 1849", "Lewis, 1849")
 
 # ---------------------------------------------------------------- sources
 _c("f12a-lewis-machynlleth", _LS, "Machynlleth (Machynllaeth), in A Topographical Dictionary of Wales", _LEWIS,
-   ("A market town and borough of 2,482 people in 1849, 1,636 of them in the township; flannels made with more than "
+   ("A market town and borough of 2,482 people in 1841, 1,636 of them in the township; flannels made with more than "
     "forty carding engines and seven fulling mills, the weaving done in the workers’ homes, and about 200 pieces of "
     "some 150 yards each sent to Newtown market every other Thursday; the Dyfi navigable to Derwenlas, two miles off, "
     "with yearly exports of 500 tons of bark, 40,000 feet of oak timber, 150,000 yards of oak poles for collieries, "
@@ -23,7 +23,7 @@ _c("f12a-lewis-machynlleth", _LS, "Machynlleth (Machynllaeth), in A Topographica
     "1832; a town hall of 1783 built by Sir W. W. Wynn; St Peter’s church rebuilt in 1827 except the tower, with "
     "873 sittings; chapels of four denominations; National schools founded in 1829 by John Jones, a native of the "
     "town living in London, with £1,000, and ten Sunday schools kept by the dissenters.",
-    "Tref farchnad a bwrdeistref o 2,482 o bobl yn 1849, 1,636 ohonynt yn y dreflan; gwneid gwlanen gyda mwy na "
+    "Tref farchnad a bwrdeistref o 2,482 o bobl yn 1841, 1,636 ohonynt yn y dreflan; gwneid gwlanen gyda mwy na "
     "deugain injan gardio a saith pandy, y gwehyddu yng nghartrefi’r gweithwyr, ac anfonid tua 200 o ddarnau o ryw "
     "150 llath yr un i farchnad y Drenewydd bob yn ail ddydd Iau; Dyfi yn fordwyol hyd Dderwen-las, ddwy filltir i "
     "ffwrdd, gydag allforion blynyddol o 500 tunnell o risgl, 40,000 troedfedd o goed derw, 150,000 llath o bolion "
@@ -36,7 +36,7 @@ _c("f12a-lewis-machynlleth", _LS, "Machynlleth (Machynllaeth), in A Topographica
    "https://www.british-history.ac.uk/topographical-dict/wales/pp179-186")
 
 _c("f12a-lewis-llangranog", _LS, "Llangranog (Llan-Garanog), in A Topographical Dictionary of Wales", _LEWIS,
-   ("A parish of 884 people in 1849 on the shore of Cardigan Bay, named from its church of St Caranog; the village "
+   ("A parish of 884 people in 1841 on the shore of Cardigan Bay, named from its church of St Caranog; the village "
     "lies in a deep dingle opening to the sea, and a few summer visitors come for the bathing, with fine views from the higher ground; above it stands "
     "Pigeonsford, once the seat of the Parry family; a considerable herring fishery, and a trade in limestone and "
     "culm, the limestone burnt into lime on the shore, employing eight to ten small vessels and twenty to thirty "
@@ -45,7 +45,7 @@ _c("f12a-lewis-llangranog", _LS, "Llangranog (Llan-Garanog), in A Topographical 
     "Baptists and Independents; the living annexed to Llandysilio-Gogo, with a small but elegant vicarage built on the glebe; a new schoolroom helped by a grant of £52, and three Sunday schools; the rock called "
     "Eisteddfa Cranwg, which some writers take to have been a meeting place of the bards; and on a hilltop near by a "
     "great tumulus shaped like an upturned pan, called Pen Moel Badell.",
-    "Plwyf o 884 o bobl yn 1849 ar lan Bae Ceredigion, wedi’i enwi ar ôl ei eglwys i Sant Caranog; mae’r pentref "
+    "Plwyf o 884 o bobl yn 1841 ar lan Bae Ceredigion, wedi’i enwi ar ôl ei eglwys i Sant Caranog; mae’r pentref "
     "mewn cwm dwfn sy’n agor i’r môr, a daw ambell ymwelydd yn yr haf i ymdrochi, a cheir golygfeydd hardd o’r tir uwch; uwch ei ben saif Pigeonsford, "
     "cartref teulu Parry gynt; pysgodfa benwaig sylweddol, a masnach mewn calchfaen a chwlm, a’r calchfaen yn cael "
     "ei losgi’n galch ar y traeth, yn cyflogi wyth i ddeg o longau bach ac ugain i ddeg ar hugain o ddynion, a "
@@ -57,7 +57,7 @@ _c("f12a-lewis-llangranog", _LS, "Llangranog (Llan-Garanog), in A Topographical 
    "https://www.british-history.ac.uk/topographical-dict/wales/pp47-55")
 
 _c("f12a-lewis-bosherston", _LS, "Bosherston, in A Topographical Dictionary of Wales", _LEWIS,
-   ("A parish of 225 people in 1849 on the shore of the Bristol Channel, whose rocks the sea has worn into deep "
+   ("A parish of 225 people in 1841 on the shore of the Bristol Channel, whose rocks the sea has worn into deep "
     "caverns; Bosherston Meer, running about a quarter of a mile from the sea, opens as a small cleft and widens into "
     "a great unexplored cavern, from which loud noises are heard before a storm and columns of spray are thrown up in "
     "a tempest; the Stack Rocks are thronged with sea-birds in summer; the church of St Michael, patron Earl "
@@ -66,7 +66,7 @@ _c("f12a-lewis-bosherston", _LS, "Bosherston, in A Topographical Dictionary of W
     "cut in the rock in the shape of a human body, said to have been his retreat; below it is his well; Gawen, who "
     "gives his name to St Gawen’s Head, is said to have been a nephew of King Arthur and one of the knights of his "
     "Round Table.",
-    "Plwyf o 225 o bobl yn 1849 ar lan Môr Hafren, y mae’r môr wedi treulio ei greigiau yn ogofâu dwfn; mae "
+    "Plwyf o 225 o bobl yn 1841 ar lan Môr Hafren, y mae’r môr wedi treulio ei greigiau yn ogofâu dwfn; mae "
     "Bosherston Meer, sy’n rhedeg tua chwarter milltir o’r môr, yn agor fel hollt fach ac yn lledu’n ogof fawr nas "
     "archwiliwyd, a chlywir sŵn mawr ohoni cyn storm a theflir colofnau o ewyn ohoni mewn tymestl; mae Creigiau’r "
     "Stac yn llawn adar y môr yn yr haf; eglwys Sant Mihangel, a’r Iarll Cawdor yn noddwr; mae meudwyfa Sant Gawen "
@@ -152,7 +152,7 @@ ADD["town:town-machynlleth"] = dict(
     en=[
         "## The Market Town of the Dyfi",
         "When the old town hall came down, Machynlleth was still what it had been for centuries: a market town at the "
-        "head of the Dyfi. In 1849 Samuel Lewis counted 2,482 people in the parish, 1,636 of them in the town itself, "
+        "head of the Dyfi. In 1849 Samuel Lewis counted 2,482 people (from the census of 1841) in the parish, 1,636 of them in the town itself, "
         "and he praised its wide streets and its neat, well-built houses, set in a ring of mountains with a fine view "
         "down the Vale of Dyfi to the sea.[[cite:f12a-lewis-machynlleth]]",
         "Its living came from wool. Flannel, mostly of the coarser kind, was made here on a large scale. More than "
@@ -194,7 +194,7 @@ ADD["town:town-machynlleth"] = dict(
     cy=[
         "## Tref farchnad Dyfi",
         "Pan dynnwyd yr hen neuadd i lawr, roedd Machynlleth o hyd yr hyn a fuasai ers canrifoedd: tref farchnad ym "
-        "mhen uchaf Dyfi. Yn 1849 cyfrifodd Samuel Lewis 2,482 o bobl yn y plwyf, 1,636 ohonynt yn y dref ei hun, a "
+        "mhen uchaf Dyfi. Yn 1849 cyfrifodd Samuel Lewis 2,482 o bobl (yn ôl cyfrifiad 1841) yn y plwyf, 1,636 ohonynt yn y dref ei hun, a "
         "chanmolodd ei strydoedd llydan a’i thai taclus, cadarn, mewn cylch o fynyddoedd gyda golygfa hardd i lawr "
         "Dyffryn Dyfi at y môr.[[cite:f12a-lewis-machynlleth]]",
         "O’r gwlân y deuai ei bywoliaeth. Gwneid gwlanen, y rhan fwyaf o’r math brasaf, ar raddfa fawr yma. Gweithiai "
@@ -241,7 +241,7 @@ ADD["person:tudno"] = dict(
     en=[
         "## The Gogarth in 1849",
         "The goats and the tramway belong to the modern town, but the headland had a busy life long before Llandudno "
-        "grew. In 1849 the parish held 1,047 people. Samuel Lewis wrote that the Cymry called the promontory Gogarth "
+        "grew. In 1841 the parish held 1,047 people. Samuel Lewis wrote that the Cymry called the promontory Gogarth "
         "and the English the Great and Little Orme’s Heads, and that the crescent bay between them was one of the "
         "finest on the coast, giving ships safe shelter in heavy gales.[[cite:g23-lewis-llandudno]]",
         "There was even a plan to turn the bay into a harbour of refuge, to be called St George’s Harbour, until the "
@@ -281,7 +281,7 @@ ADD["person:tudno"] = dict(
     cy=[
         "## Y Gogarth yn 1849",
         "I’r dref fodern y perthyn geifr a thramffordd Tudno, ond roedd bywyd prysur ar y pentir ymhell cyn i "
-        "Landudno dyfu. Yn 1849 roedd 1,047 o bobl yn y plwyf. Ysgrifennodd Samuel Lewis mai Gogarth oedd enw’r "
+        "Landudno dyfu. Yn 1841 roedd 1,047 o bobl yn y plwyf. Ysgrifennodd Samuel Lewis mai Gogarth oedd enw’r "
         "Cymry ar y penrhyn, a’r Great and Little Orme’s Heads oedd enw’r Saeson arno, a bod y bae ar ffurf cilgant "
         "rhyngddynt yn un o’r gorau ar yr arfordir, yn rhoi cysgod diogel i longau mewn stormydd.[[cite:g23-lewis-llandudno]]",
         "Bu cynllun hyd yn oed i droi’r bae yn harbwr lloches, i’w alw’n Harbwr San Siôr, nes i’r llywodraeth ddewis "
@@ -357,7 +357,7 @@ ADD["person:gofan"] = dict(
         "Before a storm the air trapped inside it was stirred into fierce noises that could be heard a great way off, "
         "and in the height of a tempest it threw up great columns of spray. Not far away the Stack Rocks were crowded "
         "every summer with sea-birds of every kind.[[cite:f12a-lewis-bosherston]]",
-        "Above the cliffs the parish was small and quiet, with 225 people in 1849, most of its land farmed, and wide "
+        "Above the cliffs the parish was small and quiet, with 225 people in 1841, most of its land farmed, and wide "
         "open downs along the sea. Its church of St Michael was in the gift of Earl Cawdor, and the children of the "
         "parish went to a day school at Stackpole that the earl paid for.[[cite:f12a-lewis-bosherston]]",
         "So the hermit who hid from his enemies in the rock left a whole coast full of his memory: the chapel and its "
@@ -399,7 +399,7 @@ ADD["person:gofan"] = dict(
         "Cyn storm cynhyrfid yr aer a gaethiwyd ynddi yn synau ffyrnig y gellid eu clywed o bell, ac yng nghanol "
         "tymestl taflai golofnau mawr o ewyn i fyny. Heb fod ymhell roedd Creigiau’r Stac yn llawn bob haf o adar y "
         "môr o bob math.[[cite:f12a-lewis-bosherston]]",
-        "Uwchben y clogwyni roedd y plwyf yn fach ac yn dawel, gyda 225 o bobl yn 1849, y rhan fwyaf o’i dir yn cael "
+        "Uwchben y clogwyni roedd y plwyf yn fach ac yn dawel, gyda 225 o bobl yn 1841, y rhan fwyaf o’i dir yn cael "
         "ei ffermio, a thwyni agored llydan ar hyd y môr. Roedd ei eglwys, eglwys Sant Mihangel, yn rhodd yr Iarll "
         "Cawdor, ac âi plant y plwyf i ysgol ddyddiol yn Ystagbwll a dalai’r iarll amdani.[[cite:f12a-lewis-bosherston]]",
         "Felly gadawodd y meudwy a guddiodd rhag ei elynion yn y graig arfordir cyfan yn llawn o’i gof: y capel a’i "
@@ -412,7 +412,7 @@ ADD["town:town-llangrannog"] = dict(
     en=[
         "## Herring, Lime and Little Ships",
         "Carannog’s village was, for most of its history, a place of fishermen and sailors. In 1849 Samuel Lewis "
-        "counted 884 people in the parish. He found the village in a deep dingle, sheltered by hills on each side and "
+        "counted 884 people (from the census of 1841) in the parish. He found the village in a deep dingle, sheltered by hills on each side and "
         "opening at one end to the sea, and he noted that a few visitors already came in summer for the "
         "bathing. From the higher ground there were fine views over the bay and the country around.[[cite:f12a-lewis-llangranog]]",
         "The herring fishery was carried on to a large extent in its season. The village also had its own sea trade in "
@@ -451,7 +451,7 @@ ADD["town:town-llangrannog"] = dict(
     cy=[
         "## Penwaig, calch a llongau bach",
         "Am y rhan fwyaf o’i hanes, lle pysgotwyr a morwyr oedd pentref Carannog. Yn 1849 cyfrifodd Samuel Lewis 884 o "
-        "bobl yn y plwyf. Cafodd y pentref mewn cwm dwfn, wedi’i gysgodi gan fryniau o boptu ac yn agor ar un pen i’r "
+        "bobl (yn ôl cyfrifiad 1841) yn y plwyf. Cafodd y pentref mewn cwm dwfn, wedi’i gysgodi gan fryniau o boptu ac yn agor ar un pen i’r "
         "môr, a nododd fod ambell ymwelydd eisoes yn dod yn yr haf i ymdrochi. O’r tir uwch ceid golygfeydd hardd dros y bae a’r wlad o gwmpas.[[cite:f12a-lewis-llangranog]]",
         "Roedd y bysgodfa benwaig yn fawr yn ei thymor. Roedd gan y pentref hefyd ei fasnach forol ei hun mewn "
         "calchfaen a chwlm, glo mân y de: llosgid y calchfaen yn galch ar y traeth ei hun, i ffermydd yr ardal, a "
@@ -577,7 +577,7 @@ ADD["book:bardd-cwsc"] = dict(
 
 # ---------------------------------------------------------------- more sources
 _c("f12a-lewis-manorbier", _LS, "Manorbeer (Maenor-Bŷr), in A Topographical Dictionary of Wales", _LEWIS,
-   ("A parish of 691 people in 1849, 3,464 acres, 2,855 of them meadow and pasture and 450 arable, almost without "
+   ("A parish of 691 people in 1841, 3,464 acres, 2,855 of them meadow and pasture and 450 arable, almost without "
     "timber; the castle probably founded by William de Barri, held by his family until the first year of Henry IV, "
     "then given to John de Windsor, and after it came back to the crown granted for a large sum by letters patent to "
     "Thomas ab Owain of Trellwyn, from whose family it passed by marriage to the Philipps family; Sir Richard Colt "
@@ -593,7 +593,7 @@ _c("f12a-lewis-manorbier", _LS, "Manorbeer (Maenor-Bŷr), in A Topographical Dic
     "the castle remains (state apartments round a court, embattled walls, a gateway between two bastions, two "
     "portcullises and a moat) are perhaps the most perfect model of a Norman baron’s residence in Wales, never "
     "ravaged by enemies; a small ancient encampment on Oldcastle Point.",
-    "Plwyf o 691 o bobl yn 1849, 3,464 erw, 2,855 ohonynt yn weirglodd a phorfa a 450 yn dir âr, bron heb goed; y "
+    "Plwyf o 691 o bobl yn 1841, 3,464 erw, 2,855 ohonynt yn weirglodd a phorfa a 450 yn dir âr, bron heb goed; y "
     "castell wedi’i sefydlu gan William de Barri yn ôl pob tebyg, ym meddiant ei deulu hyd flwyddyn gyntaf Harri IV, "
     "yna wedi’i roi i John de Windsor, ac wedi iddo ddychwelyd i’r goron wedi’i roi am swm mawr drwy lythyrau "
     "breinlen i Thomas ab Owain o Drellwyn, ac o’i deulu ef drwy briodas i deulu Philipps; tybiai Syr Richard Colt "
@@ -612,7 +612,7 @@ _c("f12a-lewis-manorbier", _LS, "Manorbeer (Maenor-Bŷr), in A Topographical Dic
    "https://www.british-history.ac.uk/topographical-dict/wales/pp186-196")
 
 _c("f12a-lewis-llanberis", _LS, "Llanberis (Llan-Beris), in A Topographical Dictionary of Wales", _LEWIS,
-   ("A parish of 1,024 people in 1849; the village only three or four houses, with the Dolbadarn Inn; since the new "
+   ("A parish of 1,024 people in 1841; the village only three or four houses, with the Dolbadarn Inn; since the new "
     "road from Caernarfon to Capel Curig was opened, Llanberis has become the chief resort of parties climbing "
     "Snowdon, the ascent being easier from here than from any other place and possible on ponies almost to the "
     "summit, with guides in attendance in summer; Thomas Assheton Smith, chief owner of the land, built the Royal "
@@ -627,7 +627,7 @@ _c("f12a-lewis-llanberis", _LS, "Llanberis (Llan-Beris), in A Topographical Dict
     "Llyn Du’r Arddu for a few years; fairs on 18 and 27 September; the church of St Peris, in a sheltered glen a "
     "quarter of a mile above Llyn Peris, is small, low and cross-shaped, mostly of the reign of Henry VI with older "
     "parts, with two small chapels opening into the chancel and some highly curious timber work.",
-    "Plwyf o 1,024 o bobl yn 1849; y pentref yn ddim ond tri neu bedwar tŷ, gyda Gwesty Dolbadarn; er pan agorwyd y "
+    "Plwyf o 1,024 o bobl yn 1841; y pentref yn ddim ond tri neu bedwar tŷ, gyda Gwesty Dolbadarn; er pan agorwyd y "
     "ffordd newydd o Gaernarfon i Gapel Curig, daeth Llanberis yn brif gyrchfan y rhai a ddringai’r Wyddfa, a’r "
     "esgyniad yn haws oddi yma nag o unman arall ac yn bosibl ar ferlod bron hyd y copa, gyda thywyswyr ar gael yn "
     "yr haf; cododd Thomas Assheton Smith, prif berchennog y tir, westy’r Royal Victoria; gosodwyd polyn o bedwar "
@@ -645,7 +645,7 @@ _c("f12a-lewis-llanberis", _LS, "Llanberis (Llan-Beris), in A Topographical Dict
    "https://www.british-history.ac.uk/topographical-dict/wales/pp493-505")
 
 _c("f12a-lewis-hay", _LS, "Hay, in A Topographical Dictionary of Wales", _LEWIS,
-   ("A market town and parish of 2,160 people in 1849, 1,455 of them in the town; Bernard de Neufmarché was present "
+   ("A market town and parish of 2,160 people in 1841, 1,455 of them in the town; Bernard de Neufmarché was present "
     "at the dedication of the church of St Mary ‘at the Hay’, given to the priory at Brecon; in the reign of James I "
     "Hay Castle came to Howel Gwyn of Trecastle by marriage, and he is supposed to have built on part of the castle "
     "site the mansion still standing, in the style of the late Elizabethan or Jacobean age; after Mrs Gwyn’s death in "
@@ -658,7 +658,7 @@ _c("f12a-lewis-hay", _LS, "Hay, in A Topographical Dictionary of Wales", _LEWIS,
     "10 October, and in the reign of James I a Monday market too; anciently a borough by prescription, with a bailiff "
     "chosen at the lord’s court leet, whose duties are now billeting soldiers and taking the tolls of market and "
     "fairs; a county debt court established in 1847.",
-    "Tref farchnad a phlwyf o 2,160 o bobl yn 1849, 1,455 ohonynt yn y dref; roedd Bernard de Neufmarché yn "
+    "Tref farchnad a phlwyf o 2,160 o bobl yn 1841, 1,455 ohonynt yn y dref; roedd Bernard de Neufmarché yn "
     "bresennol yng nghysegru eglwys y Santes Fair ‘yn y Gelli’, a roddwyd i’r priordy yn Aberhonddu; yn nheyrnasiad "
     "Iago I daeth castell y Gelli i Howel Gwyn o Drecastell drwy briodas, a thybir iddo godi ar ran o safle’r "
     "castell y plasty sy’n sefyll o hyd, yn null diwedd oes Elisabeth neu oes Iago; wedi marw Mrs Gwyn yn 1702 "
@@ -674,7 +674,7 @@ _c("f12a-lewis-hay", _LS, "Hay, in A Topographical Dictionary of Wales", _LEWIS,
    "https://www.british-history.ac.uk/topographical-dict/wales/pp411-418")
 
 _c("f12a-lewis-llandeilo", _LS, "Llandilo-Vawr (Llan-Deilo-Fawr), in A Topographical Dictionary of Wales", _LEWIS,
-   ("A large parish of 5,471 people in 1849, 1,313 in the town and liberties; the town owed its former importance "
+   ("A large parish of 5,471 people in 1841, 1,313 in the town and liberties; the town owed its former importance "
     "to Dinefwr, built as a royal palace by Rhodri the Great; after his death in 877 the seat of government of the "
     "south was moved from Carmarthen to Dinefwr for greater safety, and in the tenth century a copy of the laws of "
     "Hywel Dda was kept there; in 1142 Cadell ap Gruffudd took the castle from the Normans, and about 1150 his "
@@ -689,7 +689,7 @@ _c("f12a-lewis-llandeilo", _LS, "Llandilo-Vawr (Llan-Deilo-Fawr), in A Topograph
     "county quarter sessions held here in turn with Carmarthen, in a modern town hall with a corn market beneath; "
     "the church of St Teilo rebuilt on the same site in 1848–9 to designs by Mr Scott; seventeen dissenting places "
     "of worship and fifteen Sunday schools in the parish.",
-    "Plwyf mawr o 5,471 o bobl yn 1849, 1,313 yn y dref a’i rhyddfreiniau; roedd y dref yn ddyledus am ei hen "
+    "Plwyf mawr o 5,471 o bobl yn 1841, 1,313 yn y dref a’i rhyddfreiniau; roedd y dref yn ddyledus am ei hen "
     "bwysigrwydd i Ddinefwr, a godwyd yn llys brenhinol gan Rodri Fawr; wedi ei farw yn 877 symudwyd sedd "
     "llywodraeth y de o Gaerfyrddin i Ddinefwr er mwyn diogelwch, ac yn y ddegfed ganrif cedwid copi o gyfreithiau "
     "Hywel Dda yno; yn 1142 cipiodd Cadell ap Gruffudd y castell oddi ar y Normaniaid, a thua 1150 ailgododd ei "
@@ -796,7 +796,7 @@ ADD["town:town-llanberis"] = dict(
     en=[
         "## The Road to Yr Wyddfa",
         "Long before the railway climbed to the summit, Llanberis had become the gateway to Yr Wyddfa. In 1849 the "
-        "parish had 1,024 people, but the village itself was only three or four houses, with a large and comfortable "
+        "parish had 1,024 people (from the census of 1841), but the village itself was only three or four houses, with a large and comfortable "
         "inn, the Dolbadarn Inn, for the summer visitors.[[cite:f12a-lewis-llanberis]]",
         "What changed it was the new road from Caernarfon through the Llanberis Pass to Capel Curig. Once it was open, "
         "Llanberis became the main starting place for parties climbing the mountain, for the ascent was easier from "
@@ -837,7 +837,7 @@ ADD["town:town-llanberis"] = dict(
     cy=[
         "## Y ffordd i’r Wyddfa",
         "Ymhell cyn i’r rheilffordd ddringo i’r copa, roedd Llanberis wedi dod yn borth i’r Wyddfa. Yn 1849 roedd 1,024 "
-        "o bobl yn y plwyf, ond dim ond tri neu bedwar tŷ oedd yn y pentref ei hun, gyda gwesty mawr a chysurus, "
+        "o bobl (yn ôl cyfrifiad 1841) yn y plwyf, ond dim ond tri neu bedwar tŷ oedd yn y pentref ei hun, gyda gwesty mawr a chysurus, "
         "Gwesty Dolbadarn, i ymwelwyr yr haf.[[cite:f12a-lewis-llanberis]]",
         "Y ffordd newydd o Gaernarfon drwy Fwlch Llanberis i Gapel Curig a’i newidiodd. Unwaith yr agorwyd hi, daeth "
         "Llanberis yn brif fan cychwyn y rhai a ddringai’r mynydd, gan fod yr esgyniad yn haws oddi yma nag o unman "
@@ -896,7 +896,7 @@ ADD["town:town-hay-on-wye"] = dict(
         "a gentleman’s home. So the stronghold of the Marches became a Welsh family’s house, and its old walls and the "
         "newer mansion stand together above the town to this day.[[cite:f12a-lewis-hay]]",
         "## A Town Made New",
-        "In 1849 the parish had 2,160 people, 1,455 of them in the town. Lewis wrote that within the century Hay had "
+        "In 1841 the parish had 2,160 people, 1,455 of them in the town. Lewis wrote that within the century Hay had "
         "improved greatly and steadily. Its streets had been paved and in many places widened, ugly obstructions taken "
         "away, old houses made modern and handsome new ones built, among them a fine hotel and posting house, the "
         "Swan.[[cite:f12a-lewis-hay]]",
@@ -938,7 +938,7 @@ ADD["town:town-hay-on-wye"] = dict(
         "ŵr bonheddig unwaith eto. Felly daeth cadarnle’r Mers yn dŷ i deulu Cymreig, ac mae ei hen furiau a’r plasty "
         "mwy newydd yn sefyll gyda’i gilydd uwchben y dref hyd heddiw.[[cite:f12a-lewis-hay]]",
         "## Tref ar ei newydd wedd",
-        "Yn 1849 roedd 2,160 o bobl yn y plwyf, 1,455 ohonynt yn y dref. Ysgrifennodd Lewis fod y Gelli wedi gwella’n "
+        "Yn 1841 roedd 2,160 o bobl yn y plwyf, 1,455 ohonynt yn y dref. Ysgrifennodd Lewis fod y Gelli wedi gwella’n "
         "fawr ac yn gyson o fewn y ganrif. Palmantwyd ei strydoedd a’u lledu mewn llawer man, symudwyd rhwystrau hyll, "
         "moderneiddiwyd hen dai a chodwyd rhai newydd hardd, yn eu plith westy a thŷ post gwych, y "
         "Swan.[[cite:f12a-lewis-hay]]",
@@ -1045,7 +1045,7 @@ ADD["town:town-llandeilo"] = dict(
 
 # ---------------------------------------------------------------- sources, last six pages
 _c("f12a-lewis-llanallgo", _LS, "Llanallgo (Llan-Allgof), in A Topographical Dictionary of Wales", _LEWIS,
-   ("A parish of 384 people in 1849 on the coast of Twrcelyn, its church founded by St Allgo, son of Caw, about the "
+   ("A parish of 384 people in 1841 on the coast of Twrcelyn, its church founded by St Allgo, son of Caw, about the "
     "beginning of the seventh century; the great band of limestone from Flintshire by the Great Orme and under the "
     "bay of Beaumaris ends at Moelfre, where there are extensive quarries of clouded or variegated marble, prized "
     "for its colours and high polish and sent to all parts of Britain for mantelpieces and ornamental statuary; "
@@ -1055,7 +1055,7 @@ _c("f12a-lewis-llanallgo", _LS, "Llanallgo (Llan-Allgof), in A Topographical Dic
     "well, against the west front of the church; Capel Lligwy once belonged to this church; places of worship for "
     "Independents and Calvinistic Methodists; a Church school, a British school of 1845 in Llaneugrad, and two Sunday "
     "schools.",
-    "Plwyf o 384 o bobl yn 1849 ar arfordir Twrcelyn, a’i eglwys wedi’i sefydlu gan Allgo, mab Caw, tua dechrau’r "
+    "Plwyf o 384 o bobl yn 1841 ar arfordir Twrcelyn, a’i eglwys wedi’i sefydlu gan Allgo, mab Caw, tua dechrau’r "
     "seithfed ganrif; mae’r llain fawr o galchfaen o Sir y Fflint heibio i’r Gogarth a than fae Biwmares yn dod i ben "
     "ym Moelfre, lle mae chwareli helaeth o farmor cymylog neu amryliw, a brisir am ei liwiau a’i sglein uchel ac a "
     "anfonir i bob rhan o Brydain i wneud silffoedd ben tân a cherfluniau addurnol; rhoddodd chwareli marmor du a "

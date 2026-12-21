@@ -68,7 +68,20 @@ BARRIERS = [
     ((53.130, -4.330), (53.222, -4.163), [(53.222, -4.163), (53.216, -4.186)]),
     ((53.222, -4.163), (53.252, -4.090), [(53.222, -4.163), (53.216, -4.186)]),
     ((53.252, -4.090), (53.285, -3.930), [(53.222, -4.163), (53.216, -4.186)]),
+    # Uplands with no road across (outside audit, 21 Dec 2026, D02: Strata Florida to Claerwen was "25 min, 10 miles"; the
+    # road is about 34 miles and 92 minutes, round by Rhayader). An upland line also carries a mountain-road factor on the
+    # distance and extra minutes for slow single-track roads: (mouth, head, bridges, factor, extra minutes).
+    ((52.330, -3.720), (52.190, -3.700), [(52.302, -3.511)], 1.2, 24),   # Elan and Claerwen uplands: round by Rhayader
 ]
+
+
+def _via(a, b):
+    """The straight-line distance a journey must cover (round any barrier) and the extra minutes for slow mountain roads."""
+    d = _km(a, b)
+    for br in BARRIERS:
+        if _cross(a, b, br[0], br[1]):
+            return min(_km(a, x) + _km(x, b) for x in br[2]) * (br[3] if len(br) > 3 else 1.0), (br[4] if len(br) > 4 else 0)
+    return d, 0
 
 
 # ---------- the Cadw sites with no place page yet: Cadw's own page for each ----------
@@ -271,7 +284,11 @@ def hours(pid, who, entry):
     return h
 
 
+LIKE = {"permissive": "open", "plaque": "outside"}   # entries planned like another (src/visit.py; audit 21 Dec 2026, D04/D05)
+
+
 def _hours(pid, who, entry):
+    entry = LIKE.get(entry, entry)
     if pid in HOURS:
         return HOURS[pid]
     if pid in DAYLIGHT:
@@ -395,12 +412,7 @@ def _cross(p, q, r, s):
 
 
 def road_km(a, b):
-    d = _km(a, b)
-    for m, hd, bridges in BARRIERS:
-        if _cross(a, b, m, hd):
-            d = min(_km(a, x) + _km(x, b) for x in bridges)
-            break
-    return d * ROAD
+    return _via(a, b)[0] * ROAD
 
 
 def r5(x):
@@ -408,7 +420,7 @@ def r5(x):
 
 
 def drive(a, b):
-    return r5(road_km(a, b) / KMH * 60.0 + PARK)
+    return r5(road_km(a, b) / KMH * 60.0 + PARK + _via(a, b)[1])
 
 
 def plan(sites, start, length="day", kinds=None, free=False, outside=False, exclude=(), first=None, pins=(), fill=True):
@@ -427,7 +439,7 @@ def plan(sites, start, length="day", kinds=None, free=False, outside=False, excl
     for i, s in enumerate(sites):
         if i in route or s["id"] in ex or s["k"] not in kinds:
             continue
-        if s["e"] == "outside" and not outside:
+        if s["e"] in ("outside", "plaque") and not outside:
             continue
         if s["e"] in ("tour", "appt", "closed"):   # tour dates, by appointment or closed: never added by the planner (audits, 11 and 12 Dec 2026)
             continue
@@ -507,6 +519,7 @@ def _place_kind(p):
 
 
 def _mins_weight(pid, who, entry, kind):
+    entry = LIKE.get(entry, entry)
     big = who in ("cadw", "nt", "amg") or (isinstance(who, tuple))
     if entry == "outside":
         m, w = 10, .6
@@ -634,7 +647,8 @@ def towns():
 
 # ---------- a day, laid out (the same rows as render() in src/static/visitplan.js) ----------
 ENTRY = {"free": ("Free entry", "Mynediad am ddim"), "ticket": ("Paid entry", "Tâl mynediad"), "open": ("Open land, free", "Tir agored, am ddim"), "check": ("Check local access arrangements", "Gwiriwch y trefniadau mynediad lleol"),
-         "outside": ("Seen from the road or path", "I’w weld o’r ffordd neu’r llwybr"), "partfree": ("Grounds free, some parts paid", "Y tir am ddim, tâl am rai rhannau"),
+         "outside": ("Seen from the road or path", "I’w weld o’r ffordd neu’r llwybr"),
+         "permissive": ("Permissive access", "Mynediad drwy ganiatâd"), "plaque": ("View the plaque from the road", "Gwelwch y plac o’r ffordd"), "partfree": ("Grounds free, some parts paid", "Y tir am ddim, tâl am rai rhannau"),
          "estate": ("Wider estate free. Admission required for the castle and garden", "Yr ystâd ehangach am ddim. Tâl mynediad i’r castell a’r ardd"),
          "church": ("Free, open in daytime", "Am ddim, ar agor yn ystod y dydd"),
          "tour": ("Guided tours only, on selected dates: book ahead", "Teithiau tywys yn unig, ar ddyddiau penodol: archebwch ymlaen llaw"),
@@ -925,7 +939,7 @@ def _payload(S, T):
     geo = g["geo"]
     return dict(s=[[s["id"], s["en"], s["cy"], s["lat"], s["lon"], s["k"], s["m"], s["w"], s["e"], s["who"][0], s["who"][1], s["url"], s["pc"], s["href"],
                     s["dEn"], s["dCy"], s["pic"], s["ill"], *(s["note"] or ["", ""]), s["h"] and [list(x) for x in s["h"]]] for s in S],
-                t=T, K=[[k[1], k[2]] for k in KINDS], L={k: list(v) for k, v in LENGTHS.items()}, B=[[list(m), list(h), [list(x) for x in br]] for m, h, br in BARRIERS],
+                t=T, K=[[k[1], k[2]] for k in KINDS], L={k: list(v) for k, v in LENGTHS.items()}, B=[[list(x[0]), list(x[1]), [list(y) for y in x[2]], x[3] if len(x) > 3 else 1.0, x[4] if len(x) > 4 else 0] for x in BARRIERS],
                 E={k: list(v) for k, v in ENTRY.items()}, G=[geo["minx"], geo["maxy"], geo["k"], geo["sc"], geo["W"], geo["H"]],
                 sp=g.get("SPRITE_URL", "sprite.svg"), C=[ROAD, KMH, PARK, LUNCH], X=ALIASES, A=[[a[0], a[1], a[2], a[3][0]] for a in AREAS])
 
@@ -1016,7 +1030,7 @@ def pages():
             d_route, d_day, d_acts = one_day(DECEMBER[aid][0])
             winter += section(f'<p class="lede">{bi(DECEMBER[aid][1], DECEMBER[aid][2])}</p>{d_day}{d_acts}', *DECEMBER[aid][3])
             w_in |= set(d_route)
-        others = sorted((i for i, s in enumerate(S) if i not in route and i not in w_in and s["e"] not in ("outside", "tour", "appt", "closed") and _km(start, (s["lat"], s["lon"])) <= 30),
+        others = sorted((i for i, s in enumerate(S) if i not in route and i not in w_in and s["e"] not in ("outside", "plaque", "tour", "appt", "closed") and _km(start, (s["lat"], s["lon"])) <= 30),
                         key=lambda i: _km(start, (S[i]["lat"], S[i]["lon"])))[:12]
         more = "".join(f'<li class="vp-near{" wl-card" if (S[i]["href"] or S[i]["url"]) else ""}"><b>{bi(S[i]["en"], S[i]["cy"])}</b><span>{bi(f"{miles(road_km(start, (S[i]["lat"], S[i]["lon"])))} mile{"" if miles(road_km(start, (S[i]["lat"], S[i]["lon"]))) == 1 else "s"} · {ENTRY[S[i]["e"]][0]}", f"{miles(road_km(start, (S[i]["lat"], S[i]["lon"])))} milltir · {ENTRY[S[i]["e"]][1]}")}</span>'
                        + (f'<a class="wl" href="{S[i]["href"]}">{bi(S[i]["en"], S[i]["cy"])}</a>' if S[i]["href"] else

@@ -405,7 +405,7 @@ ADD["person:terry-matthews"] = dict(
 ADD["town:town-saundersfoot"] = dict(
     en=[
         "## St Issell’s parish in 1849",
-        "Bill Frost’s village had grown up around coal, and in his boyhood the parish looked much as Samuel Lewis found it. In 1849 Saundersfoot was a village in the parish of St Issell’s, which with the village had 1,552 people. Samuel Lewis described a land of steep hills and deep wooded dingles, in sharp contrast to the coal workings close by.[[cite:f2a-lewis-stissells]]",
+        "Bill Frost’s village had grown up around coal, and in his boyhood the parish looked much as Samuel Lewis found it. In 1841 Saundersfoot was a village in the parish of St Issell’s, which with the village had 1,552 people. Samuel Lewis described a land of steep hills and deep wooded dingles, in sharp contrast to the coal workings close by.[[cite:f2a-lewis-stissells]]",
         "Even then the first visitors came. A few families who wanted peace and quiet spent the summer here, preferring the simple inns of the parish to the gaieties of Tenby, and the sands were very good for sea-bathing. The beach was rich in shells, and the miners found fossils deep underground, among them the ‘turtle’ or ‘scorpion’ stone, which took a beautiful polish.[[cite:f2a-lewis-stissells]]",
         "## Coal of the finest kind",
         "The anthracite of the parish, Lewis wrote, was ninety-five per cent carbon, and there was plenty of ironstone and limestone too. The ironstone had once been worked on a large scale by the Penbrey Iron Company, and he expected it soon to be worked again.[[cite:f2a-lewis-stissells]] The harbour company of 1829 joined the port by tramways to the collieries of St Issell’s and of the next parish, Begelly.[[cite:f2a-lewis-stissells]]",
@@ -419,7 +419,7 @@ ADD["town:town-saundersfoot"] = dict(
     ],
     cy=[
         "## Plwyf Llanusyllt yn 1849",
-        "Roedd pentref Bill Frost wedi tyfu o amgylch y glo, ac yn ei blentyndod edrychai’r plwyf yn debyg iawn i’r hyn a welodd Samuel Lewis. Yn 1849 pentref ym mhlwyf Llanusyllt oedd Saundersfoot, ac roedd 1,552 o bobl yn y plwyf gyda’r pentref. Disgrifiodd Samuel Lewis wlad o fryniau serth a phantiau coediog dwfn, yn wrthgyferbyniad llwyr i’r gweithfeydd glo gerllaw.[[cite:f2a-lewis-stissells]]",
+        "Roedd pentref Bill Frost wedi tyfu o amgylch y glo, ac yn ei blentyndod edrychai’r plwyf yn debyg iawn i’r hyn a welodd Samuel Lewis. Yn 1841 pentref ym mhlwyf Llanusyllt oedd Saundersfoot, ac roedd 1,552 o bobl yn y plwyf gyda’r pentref. Disgrifiodd Samuel Lewis wlad o fryniau serth a phantiau coediog dwfn, yn wrthgyferbyniad llwyr i’r gweithfeydd glo gerllaw.[[cite:f2a-lewis-stissells]]",
         "Hyd yn oed bryd hynny deuai’r ymwelwyr cyntaf. Treuliai ambell deulu a chwenychai heddwch a thawelwch yr haf yma, gan ffafrio tafarnau syml y plwyf i rialtwch Dinbych-y-pysgod, ac roedd y traethau’n dda iawn i ymdrochi. Roedd y traeth yn llawn cregyn, a châi’r glowyr ffosilau yn ddwfn dan ddaear, yn eu plith y garreg ‘crwban’ neu ‘sgorpion’, a gymerai sglein hardd.[[cite:f2a-lewis-stissells]]",
         "## Y glo gorau oll",
         "Roedd glo carreg y plwyf, ysgrifennodd Lewis, yn naw deg pump y cant o garbon, ac roedd digon o fwyn haearn a chalchfaen hefyd. Bu Cwmni Haearn Pen-bre yn gweithio’r mwyn haearn ar raddfa fawr unwaith, a disgwyliai ef iddo gael ei weithio eto cyn hir.[[cite:f2a-lewis-stissells]] Cysylltodd cwmni’r harbwr o 1829 y porthladd â thramffyrdd i lofeydd Llanusyllt a’r plwyf nesaf, Begeli.[[cite:f2a-lewis-stissells]]",
