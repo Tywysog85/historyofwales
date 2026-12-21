@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-21", "The Cromlechs and Standing Stones of West Carmarthenshire", "Cromlechi a Meini Hirion Gorllewin Sir Gaerfyrddin",
+     "More Monuments of Wales: twenty tombs and standing stones on three new pages, from Carn Besi and Yr Allor, the altar, by Efailwen, to Coetan Samson and Gareg Hir in the hills of Llangeler, and Myrddin’s Quoit and Maen Llwyd by the Tywi below Llansteffan.",
+     "Rhagor o Henebion Cymru: ugain bedd a maen hir ar dair tudalen newydd, o Garn Besi a’r Allor ger Efail-wen, i Goetan Samson a Gareg Hir ar fryniau Llangeler, a Choetan Myrddin a Maen Llwyd wrth Dywi islaw Llansteffan.",
+     "place-stones-of-llansteffan-and-llangain.html"),
     ("2026-12-21", 'Seventeen Old Welsh Texts Told in Full', 'Dau ar Bymtheg o Hen Destunau Cymraeg yn Llawn',
      'Seventeen old Welsh texts now have their full story beside the words: the englyn on Padarn’s staff, Braint’s flood and Cadwallon, the oldest Welsh music and bards’ laws, the crane of the Levels, Amlyn and Amig from the Red Book, the Welsh Troilus and more.',
      'Mae gan ddau ar bymtheg o hen destunau Cymraeg eu stori lawn wrth ochr y geiriau bellach: englyn ffon Padarn, llif Braint a Chadwallon, cerdd a chyfreithiau’r beirdd, garan y Gwastadeddau, Amlyn ac Amig o’r Llyfr Coch, Troelus Cymraeg a mwy.',

@@ -2,6 +2,8 @@
 # (Welsh captions: tools/gallery_cy.json; left out: tools/gallery_skip.json).
 # id -> (Commons file name, author, licence, licence link, what it shows EN, CY, width, height)
 GALLERY = {
+ # Monuments of Wales, night 4: picture in the text (src/place_long_monuments_07.py), 21 December 2026
+ 'mon-clomendy': ('Standing stone at Clomendy - geograph.org.uk - 4158262.jpg', 'Gordon Hatton', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The standing stone near Clomendy farm in Llangain parish, a Bronze Age stone less than a mile from Myrddin’s Quoit', 'Y maen hir ger fferm Clomendy ym mhlwyf Llan-gain, maen o’r Oes Efydd lai na milltir o Goetan Myrddin', 4320, 3240),
  # Wales beat the All Blacks, 1953: two of the winning fifteen on the 1950 Lions tour (natlib.govt.nz), 19 December 2026
  'ab53-rex-willis': ('Rex Willis 1950.jpg', 'Crown Studios, Wellington', 'Public domain', 'https://creativecommons.org/publicdomain/mark/1.0/', 'Rex Willis of Cardiff, the Wales scrum-half in the 1953 win over New Zealand, photographed on the 1950 Lions tour', 'Rex Willis o Gaerdydd, mewnwr Cymru yn y fuddugoliaeth dros Seland Newydd yn 1953, wedi’i dynnu ar daith y Llewod yn 1950', 930, 1220),
  'ab53-rees-stephens': ('Rees Stephens 1950.jpg', 'Crown Studios, Wellington', 'Public domain', 'https://creativecommons.org/publicdomain/mark/1.0/', 'Rees Stephens of Neath, in the Wales second row in the 1953 win over New Zealand, photographed on the 1950 Lions tour', 'Rees Stephens o Gastell-nedd, yn ail reng Cymru yn y fuddugoliaeth dros Seland Newydd yn 1953, wedi’i dynnu ar daith y Llewod yn 1950', 908, 1284),
