@@ -150,7 +150,7 @@ CITES["pm-ebea-cy"] = src("Wicipedia", "Wicipedia", "Eileen Beasley", "Welsh Wik
                           url="https://cy.wikipedia.org/wiki/Eileen_Beasley", lang="cy")
 LONG["eileen-beasley"] = dict(
     en=[
-        "Eileen Beasley of Llangennech, a teacher, and her husband Trefor, a collier, refused for eight years to pay their council tax until the bill came in Welsh, and they won. She is remembered as the mother of direct action in Wales and the Rosa Parks of the language movement in Wales, and her stand helped bring Cymdeithas yr Iaith Gymraeg into being.[[cite:g56-indep-beasley,g21-bbc-beasley,g56-bbcarlein-beasley2006,g56-bbccy-beasley2012]]",
+        "Eileen Beasley of Llangennech, a teacher, and her husband Trefor, a collier, refused for eight years to pay their domestic rates, the local tax of the day, until the rate bill came in Welsh, and they won. She is remembered as the mother of direct action in Wales and the Rosa Parks of the language movement in Wales, and her stand helped bring Cymdeithas yr Iaith Gymraeg into being.[[cite:g56-indep-beasley,g21-bbc-beasley,g56-bbcarlein-beasley2006,g56-bbccy-beasley2012]]",
         "|| Born | 4 April 1921, as Catherine Eileen James, from the Whitland area",
         "|| Training | University College Cardiff; a teacher",
         "|| Married | Trefor Beasley, 31 July 1951",
@@ -176,7 +176,7 @@ LONG["eileen-beasley"] = dict(
         "Trefor died in 1994 and Eileen on 12 August 2012; they had a son, Elidyr, and a daughter, Delyth. She published a selection of her short stories, Yr Eithin Pigog, in 1997; in 2006, at a ceremony in Aberystwyth in her honour, she was presented with a cywydd by Gerallt Lloyd Owen; and in 2008 a community centre named after the Beasleys opened in Llangennech.[[cite:g56-indep-beasley,g56-bbcarlein-beasley2006,g56-bbccy-beasley2012]]",
     ],
     cy=[
-        "Gwrthododd Eileen Beasley o Langennech, athrawes, a’i gŵr Trefor, glöwr, am wyth mlynedd dalu eu treth i’r cyngor nes i’r papur ddod yn Gymraeg, ac fe enillon nhw. Fe’i cofir fel mam gweithredu uniongyrchol yng Nghymru a Rosa Parks Cymru, a helpodd ei safiad i greu Cymdeithas yr Iaith Gymraeg.[[cite:g56-indep-beasley,g21-bbc-beasley,g56-bbcarlein-beasley2006,g56-bbccy-beasley2012]]",
+        "Gwrthododd Eileen Beasley o Langennech, athrawes, a’i gŵr Trefor, glöwr, am wyth mlynedd dalu’r trethi lleol ar eu cartref nes i’r papur treth ddod yn Gymraeg, ac fe enillon nhw. Fe’i cofir fel mam gweithredu uniongyrchol yng Nghymru a Rosa Parks Cymru, a helpodd ei safiad i greu Cymdeithas yr Iaith Gymraeg.[[cite:g56-indep-beasley,g21-bbc-beasley,g56-bbcarlein-beasley2006,g56-bbccy-beasley2012]]",
         "|| Ganed | 4 Ebrill 1921, yn Catherine Eileen James, o ardal Hendy-gwyn ar Daf",
         "|| Hyfforddiant | Coleg Prifysgol Caerdydd; athrawes",
         "|| Priododd | Trefor Beasley, 31 Gorffennaf 1951",

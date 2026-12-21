@@ -363,7 +363,7 @@ LONG["pryderi"] = dict(
 
 LONG["arawn"] = dict(
     en=[
-        "Arawn, king of Annwn, rides into the First Branch of the Mabinogi on a great dapple-grey horse, dressed in grey hunting clothes, behind a pack of shining white hounds with red ears. He is the king of the Otherworld, and the tale shows him as a just and courteous ruler who rewards faithfulness above all things.[[cite:g01-parker-pwyll]]",
+        "Arawn, king of Annwn, rides into the First Branch of the Mabinogi on a great dapple-grey horse, dressed in grey hunting clothes, behind a pack of shining white hounds with red ears. He is the king of the Otherworld, and the story shows him as a just and courteous ruler who rewards faithfulness above all things.[[cite:g01-parker-pwyll]]",
         "|| In the stories | The First Branch, and his gifts in the Fourth",
         "|| Kingdom | Annwn, the Otherworld",
         "|| Enemy | Hafgan, a rival king in Annwn",
