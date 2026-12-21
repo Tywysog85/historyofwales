@@ -2897,6 +2897,8 @@
 "!! ms-branhorn"
 ],
 "cites": {
+"g2a-dwb-taliesin": "06702008dcc6568f",
+"g3a-dwb-rhydderch": "9e6e9ca560509744",
 "wt-mj-branhorn": "be61bff697ceecff"
 },
 "figs": {
@@ -2904,8 +2906,14 @@
 "ms-branhorn": "4abc466aa756444b"
 },
 "quotes": {
-"cy": [],
-"en": []
+"cy": [
+"Bran galed alias Bran Ewerydd ap Emellyr ap k. Kynwydion",
+"ag aeth ag hwy yr tu gwydyr ag yn hwy byth mwy"
+],
+"en": [
+"Bran galed alias Bran Ewerydd ap Emellyr ap k. Kynwydion",
+"ag aeth ag hwy yr tu gwydyr ag yn hwy byth mwy"
+]
 },
 "refs": [
 "08bf9190efc6625f",
@@ -2913,12 +2921,12 @@
 "f9fea24f861161f6"
 ],
 "rows": [
-"|| Beirdd | Guto’r Glyn, Tudur Aled, Iorwerth Fynglwyd",
+"|| Bardd | Guto’r Glyn",
 "|| Cedwir yn | nodiadau ar ymyl Llawysgrif Peniarth 147, tua 1566",
 "|| Kept in | notes in the margin of Peniarth MS 147, about 1566",
 "|| People | Brân Galed, Myrddin, Taliesin",
 "|| Pobl | Brân Galed, Myrddin, Taliesin",
-"|| Poets | Guto’r Glyn, Tudur Aled, Iorwerth Fynglwyd",
+"|| Poet | Guto’r Glyn",
 "|| Tlws | corn Brân Galed o’r Gogledd: y ddiod a ddymunid a geid ynddo",
 "|| Treasure | the horn of Brân Galed of the North: whatever drink was wished for was found in it"
 ],
