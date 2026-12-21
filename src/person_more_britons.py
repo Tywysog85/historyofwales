@@ -97,7 +97,7 @@ CITES["pxb-arawn-cy"] = cyw("Arawn",
     "Ar ôl ei flwyddyn yn Annwn, gelwir Pwyll yn Pwyll Pen Annwfn; mae Arawn yn ei alw ei hun yn frenin coronog yn ei wlad ei hun; mae’n marchogaeth march brychlas mewn gwisg hela o frethyn llwyd.")
 ADD["arawn"] = dict(en=[
     "## Pwyll Head of Annwn",
-    "Arawn calls himself a crowned king in his own land, and the friendship he made with Pwyll lasted: ever after the two sent each other horses, greyhounds, hawks and jewels. After the year in Annwn, the tale no longer calls Pwyll simply lord of Dyfed: he is Pwyll Pen Annwfn, Pwyll Head of Annwn, from that time forward.[[cite:g69-guest-pwyll]]",
+    "Arawn calls himself a crowned king in his own land, and the friendship he made with Pwyll lasted: ever after the two sent each other horses, greyhounds, hawks and jewels. After the year in Annwn, the story no longer calls Pwyll simply lord of Dyfed: he is Pwyll Pen Annwfn, Pwyll Head of Annwn, from that time forward.[[cite:g69-guest-pwyll]]",
     "## The Battle of the Trees",
     "His name lived on in other old verse. Englynion kept in a Peniarth manuscript tell of the Battle of the Trees, Cad Goddau, also called the Battle of Achren, fought over a white roebuck and a whelp brought from Annwn by Amathaon son of Dôn, and in it Amathaon fought against Arawn, King of Annwn.[[cite:g69-mj-cadgoddeu]]",
     "## A friend of Arthur",
