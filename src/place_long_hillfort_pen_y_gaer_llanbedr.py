@@ -462,7 +462,7 @@ LONG["pen-y-gaer-llanbedr"] = dict(
         "clawdd nesaf, yn syrthio i bigau cudd y ffos y tu hwnt, ‘gyda nerth eu rhuthr dros y clawdd a gwasgfa’r dyrfa y "
         "tu ôl’.[[cite:pygl-gardner]] Ychydig, barnai, a fyddai byth yn cyrraedd troed y mur.",
         "## Prin ym Mhrydain",
-        "Mae’r Comisiwn Brenhinol yn disgrifio’r pigau fel creigiau lleol rhwng tua troedfedd a thair troedfedd o hyd, y "
+        "Mae’r Comisiwn Brenhinol yn disgrifio’r pigau fel creigiau lleol rhwng tua throedfedd a thair troedfedd o hyd, y "
         "rhai byrraf gan mwyaf, wedi’u gosod mewn dwy ardal y tu allan i’r rhagfur allanol ar y de a’r gorllewin, ac mae "
         "cae arall yn gwarchod y fynedfa.[[cite:pygl-coflein,pygl-her]] Mae Heneb yn galw’r amddiffynfeydd hyn yn brin "
         "ym Mhrydain.[[cite:pygl-her]] Yn 1907 cyfeiriodd William Boyd Dawkins, wrth gyflwyno’r adroddiad ar Dre’r Ceiri, "

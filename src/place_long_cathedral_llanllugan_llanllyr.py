@@ -106,7 +106,7 @@ CITES["lln-cadw-church"] = src(
     "reassembled in 1891; a small round font of about 1200; £25 awarded for reseating and restoring the church in 1873.",
     "Eglwys lleiandy yn wreiddiol, rhan o’r unig leiandy cyn y Diwygiad yng ngogledd Cymru; bron i gyd o’r 15fed ganrif, "
     "gyda drysau wedi’u cau ar yr ochrau deheuol a gogleddol a allai fod wedi arwain i’r clwysty; corff a changell heb "
-    "raniad, porth deheuol, clochdwr gorllewinol; to canoloesol â thrawstiau croes bwaog a breichiau gwynt cwspiog; gwydr "
+    "raniad, porth deheuol, clochdwr gorllewinol; to canoloesol â thrawstiau croes bwaog a breichiau gwynt cwsbiog; gwydr "
     "lliw yn y ffenestr ddwyreiniol yn dangos croeshoeliad, brenin, abades ac arysgrif Ladin, o’r 15fed ganrif yn ôl pob "
     "sôn ac wedi’i ailosod yn 1891; bedyddfaen crwn bychan o tua 1200; dyfarnwyd £25 i ailseddu ac adfer yr eglwys yn 1873.",
     url=_CADW + "7579")
@@ -469,7 +469,7 @@ LONG["llanllugan-llanllyr"] = dict(
         "Daeth eglwys y lleiandy yn eglwys y plwyf, ac felly y goroesodd. Mae Cadw yn ei rhestru fel eglwys wledig fechan "
         "sydd wedi’i chadw’n dda ac sy’n cadw ei chymeriad o’r bymthegfed ganrif bron heb ei gyffwrdd: un ystafell ddi-dor "
         "i’r corff a’r gangell, porth deheuol a chlochdwr syml yn y pen gorllewinol.[[cite:lln-cadw-church]] Mae gan ei "
-        "hen do drawstiau croes bwaog a rhwyllau cwspiog a dwy res o freichiau gwynt cwspiog, ac mae’r bedyddfaen crwn "
+        "hen do drawstiau croes bwaog a rhwyllau cwsbiog a dwy res o freichiau gwynt cwsbiog, ac mae’r bedyddfaen crwn "
         "bychan o tua 1200.[[cite:lln-cadw-church]] Arweiniai drysau sydd bellach wedi’u cau yn y muriau deheuol a "
         "gogleddol allan i’r clwysty ac adeiladau’r lleianod, a safai ar y tir gwastad i’r de uwchben afon "
         "Rhiw.[[cite:lln-cadw-church,lln-rcahmw]] Wrth ymyl y fynwent, saif ffermdy ffrâm bren Tynllan, o ddechrau’r "
