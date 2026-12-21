@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-21", "Two mountain reservoirs: Crai and Grwyne Fawr", "Dwy gronfa fynydd: Crai a Grwyne Fawr",
+     "Two new ten-minute pages in English and Cymraeg: Crai Reservoir in Fforest Fawr, built for Swansea between 1898 and about 1907, and Grwyne Fawr high in the Black Mountains, built from 1912 to 1928 with its own railway and the navvy village of Tin Town.",
+     "Dwy dudalen deg munud newydd yn Saesneg a Chymraeg: Cronfa Crai yn Fforest Fawr, a godwyd i Abertawe rhwng 1898 a thua 1907, a Grwyne Fawr yn uchel yn y Mynyddoedd Duon, a godwyd rhwng 1912 a 1928 gyda’i rheilffordd ei hun a phentref y llafurwyr, Tin Town.",
+     "place-grwyne-fawr.html"),
     ("2026-12-20", 'Lloyd George Elected: the Page Has Grown', 'Ethol Lloyd George: Mae’r Dudalen wedi Tyfu',
      'The page on Lloyd George’s first election has grown into a full story: the Tithe War, Udgorn Rhyddid, his choice as candidate on 20 December 1888, the eighteen votes of 1890 and how he held the Caernarfon Boroughs.',
      'Mae’r dudalen am ethol Lloyd George gyntaf wedi tyfu’n stori lawn: Rhyfel y Degwm, Udgorn Rhyddid, ei ddewis yn ymgeisydd ar 20 Rhagfyr 1888, deunaw pleidlais 1890 a sut y daliodd Fwrdeistrefi Caernarfon.',
@@ -3797,6 +3801,7 @@ GROUPS = {
     "person-dafydd-ab-ifan-ab-einion.html": ['people/john-trefor', 'people/gruffudd-ap-nicolas', 'people/dafydd-ab-ifan-ab-einion', 'people/dafydd-nanmor',
                                              'people/dafydd-llwyd-mathafarn', 'places/dyffryn-ardudwy-chambered-tomb', 'places/capel-garmon-chambered-tomb',
                                              'places/st-lythans-chambered-tomb', 'places/carreg-coetan-arthur-chambered-tomb'],
+    "2026-12-21|place-grwyne-fawr.html": ['places/crai-reservoir', 'places/grwyne-fawr'],
     "2026-12-16|place-taf-fechan.html": ['places/taf-fechan', 'places/neuadd-reservoirs', 'places/talybont-reservoir', 'places/usk-reservoir'],
     "2026-12-15|place-cardiff-bay-barrage.html": ['places/cardiff-bay-barrage', 'places/llys-y-fran', 'places/llandegfedd', 'places/taf-fawr'],
     "2026-12-14|place-electric-mountain.html": ['places/trawsfynydd', 'places/ffestiniog-stwlan', 'places/electric-mountain', 'places/nant-y-moch'],
