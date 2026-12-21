@@ -11,7 +11,7 @@ Sudbrook Chapel; Gerald of Wales, Description of Wales, book I, chapter 1 (Every
 Tywysogion was searched: it has no entry for Portskewett in 1065, so it is cited only for Caradog in 1070 (the
 existing key k3-brut-late11 was not needed). Older key mth-lloyd1-meurig (src/place_long_palace_mathern.py) reused.
 House rules (EDITORIAL.md): Caradog is a king (Domesday Book itself calls him "king Caradog"), told as a Welsh king
-defending Gwent; Lewis's "chieftain" is not repeated; never "Celts" (Cadw's word is given as Britons)."""
+defending Gwent; Lewis's "chieftain" is not repeated; never "Celts" (Cadw's word is given as Britons)."""  # chieftain-ok
 from person_long_common import src
 
 LONG, CITES = {}, {}

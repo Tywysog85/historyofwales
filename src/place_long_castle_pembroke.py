@@ -333,7 +333,7 @@ CITES["pb-cooper-letter"] = _s(
 # ---------------------------------------------------------------- Evans, Wales and the Wars of the Roses (1915)
 _ev("pb-evans-robin", "chapter I, pp. 10–11", (
     "Evans gives, as ‘interesting and suggestive’ though from a history to be used with caution, Ellis Griffith’s story: "
-    "William ap Gruffudd, a chieftain of North Wales, threw his bard Robin Ddu into prison when Edmund Tudor died without a "
+    "William ap Gruffudd, a prince of North Wales, threw his bard Robin Ddu into prison when Edmund Tudor died without a "
     "son, saying, ‘You made me believe that a scion of the House of Owen would one day restore us the crown of Britain’, but when it was known that a child was coming, Robin was set free and sent to Pembroke; ‘A son was born, and they "
     "called his name Owen, by which name young Henry Tudor was for many years known among the Welsh.’",
     "Mae Evans yn rhoi, fel stori ddiddorol ac awgrymog, er o hanes y dylid ei ddefnyddio’n ofalus, hanes Elis Gruffydd: "

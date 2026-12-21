@@ -112,7 +112,7 @@ _ll("ct-lloyd-1145", "A History of Wales, ch. XIII, pp. 503–505 and notes",
 _ll("ct-lloyd-1171", "A History of Wales, ch. XV, p. 541",
     ("In the summer of 1171 Rhys ‘had resolved to make Aberteifi the chief stronghold of his dominions; on the ruins of the "
      "dismantled fortress of Robert fitz Stephen there arose ere long a brand new castle of stone and mortar, a visible "
-     "emblem of the power of a prince who … was resolved henceforth to be recognised not only as a great Welsh chieftain but "
+     "emblem of the power of a prince who … was resolved henceforth to be recognised not only as a great Welsh chieftain but "  # chieftain-ok (quote)
      "also as a great baron of the realm’; from then on he held a position of unquestioned supremacy in South Wales.",
      "Yn haf 1171 roedd Rhys wedi penderfynu gwneud Aberteifi’n brif gadarnle ei diroedd; ar adfeilion caer ddrylliedig Robert "
      "fitz Stephen cododd cyn hir gastell newydd sbon o garreg a morter, arwydd gweladwy o rym tywysog a oedd yn benderfynol o "

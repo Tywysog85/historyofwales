@@ -93,7 +93,7 @@ CITES = dict([
         "Yn yr hen amser roedd tri llys brenhinol yng Nghymru: Dinefwr yn y de, Aberffraw yn y gogledd, ym Môn, a Phengwern ym Mhowys, a elwir bellach yn Amwythig; taith 1188 gyda’r Archesgob Baldwin."),
        "https://www.gutenberg.org/ebooks/1148"),
     _c("t1217a7-lloyd-cantrefs", ("Lloyd, History of Wales, I, p. 229", "Lloyd, History of Wales, I, t. 229"), "A History of Wales, vol. I, chapter VII: Anglesey", _LLOYD,
-       ("Anglesey is divided into three cantrefs, which bear in their names of Cemais, Aberffraw and Rhosyr the marks of their origin as areas mapped out with reference to the three principal courts of the chieftains of the island.",
+       ("Anglesey is divided into three cantrefs, which bear in their names of Cemais, Aberffraw and Rhosyr the marks of their origin as areas mapped out with reference to the three principal courts of the princes of the island.",
         "Rhennir Môn yn dri chantref, sy’n dwyn yn eu henwau, Cemais, Aberffraw a Rhosyr, olion eu tarddiad fel ardaloedd a fapiwyd o gwmpas tri phrif lys rheolwyr yr ynys."),
        _LLOYD1),
     _c("t1217a7-lloyd-gruffudd", ("Lloyd, History of Wales, II, pp. 468, 531–2", "Lloyd, History of Wales, II, tt. 468, 531–2"), "A History of Wales, vol. II: Gruffudd ap Cynan and Meilyr", _LLOYD,

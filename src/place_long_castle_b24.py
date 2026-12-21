@@ -143,7 +143,7 @@ _s("cb24-coxe-caerlicyn", "Coxe, Tour in Monmouthshire", "Coxe, Tour in Monmouth
    "with a double rampart; half a mile further, at Kemeys Folly, an oblong camp of Roman character, three miles from "
    "Caerleon; and a quarter of a mile from Kemeys Folly, Caerlicyn, ‘a circular encampment, with a tumulus on its northern "
    "side’, which might have been an exploratory camp or used for guarding cattle, and is supposed to take its name from "
-   "Lycyn, a British chieftain who posted himself there after the departure of the Romans; the camps are very strong and, "
+   "Lycyn, a British prince who posted himself there after the departure of the Romans; the camps are very strong and, "
    "though high, supplied with springs of water; the chain continued along central Monmouthshire towards Monmouth.",
    "Wedi i Coxe adael sir Fynwy, ymwelodd Mr Evans ar ei gais â’r gadwyn o wersylloedd ar ben y grib o ymyl Cat’s Ash i’r "
    "Pencamawr, a dybiai ef eu bod yn nodi ffordd Frythonig neu Rufeinig efallai o’r Julia Strata i Drefynwy: Coed y Caerau, "
@@ -444,13 +444,13 @@ _s("cb24-brut-1175", "Brut y Tywysogion", "Brut y Tywysogion",
    "The Lord Rhys took the princes of the South to the king at Gloucester, among them Seisyll son of Dyfnwal, of Gwent "
    "Uwch Coed, ‘the man who was then married to Gwladus, sister of the lord Rhys’, and all returned peaceably; ‘immediately "
    "after that, Seisyll, son of Dyvnwal, was slain, through the treachery of the lord of Brecheiniog, in the castle of "
-   "Abergavenny’, and with him Gruffudd his son and many of the chieftains of Gwent; the French went to Seisyll’s court, "
+   "Abergavenny’, and with him Gruffudd his son and many of the princes of Gwent; the French went to Seisyll’s court, "
    "seized Gwladus his wife and killed his son Cadwaladr; ‘and on that day there was the most miserable slaughter of the "
    "good people of Gwent’, and after that open treachery none of the Welsh dared trust the French.",
    "Aeth yr Arglwydd Rhys â thywysogion y De at y brenin yng Nghaerloyw, yn eu plith Seisyll ap Dyfnwal o Went Uwch Coed, "
    "‘y gŵr a oedd yn briod bryd hynny â Gwladus, chwaer yr Arglwydd Rhys’, a dychwelasant oll mewn heddwch; ‘yn union wedi "
    "hynny lladdwyd Seisyll ap Dyfnwal drwy frad arglwydd Brycheiniog yng nghastell y Fenni’, a chydag ef Gruffudd ei fab a "
-   "llawer o benaethiaid Gwent; aeth y Ffrancod i lys Seisyll, dal Gwladus ei wraig a lladd ei fab Cadwaladr; ‘ac ar y dydd "
+   "llawer o dywysogion Gwent; aeth y Ffrancod i lys Seisyll, dal Gwladus ei wraig a lladd ei fab Cadwaladr; ‘ac ar y dydd "
    "hwnnw y bu’r lladdfa druenusaf ar bobl dda Gwent’, ac wedi’r brad agored hwnnw ni feiddiai’r un o’r Cymry ymddiried yn "
    "y Ffrancod.",
    _BT)
@@ -993,7 +993,7 @@ LONG["caer-licyn"] = dict(
         "Caer Licyn is a small castle mound with a wide round bailey on the top of the Wentwood ridge, east of Newport. From here a watcher could see the coastal plain and the Severn Sea to the south-east and the valley of the Usk to the north-west, and it stands in a chain of old camps that runs along the crest of the ridge above Caerleon.[[cite:cb24-cadw-licyn,cb24-coxe-caerlicyn]]",
         "|| Stands | On the Wentwood ridge, in the community of Langstone, Newport[[cite:cb24-cadw-licyn]]",
         "|| Kind | A motte and bailey, the bailey about 2 acres[[cite:cb24-cadw-licyn]]",
-        "|| Named | By tradition after Licyn, a chieftain of the Britons[[cite:cb24-coxe-caerlicyn]]",
+        "|| Named | By tradition after Licyn, a prince of the Britons[[cite:cb24-coxe-caerlicyn]]",
         "|| Protected | A scheduled monument[[cite:cb24-cadw-licyn]]",
         "## The Ridge Above the Usk",
         "The old kingdom of Gwent lay between the Usk, the Wye, the Monnow and the sea. Across the middle of it ran a great forest, of which a large part still remains under the name of Wentwood. J. E. Lloyd wrote that the forest parted the realm into two: Gwent Is Coed, the land below the wood along the Bristol Channel, and Gwent Uwch Coed, the uplands above it.[[cite:cb24-lloyd-gwent]]",
@@ -1004,7 +1004,7 @@ LONG["caer-licyn"] = dict(
         "The first camp was Coed y Caerau, about two miles and a half from Caerleon, made of three round camps joined together, two of them with double ramparts. Half a mile further on, at Kemeys Folly, was an oblong camp which Mr Evans thought looked Roman, three miles from Caerleon.[[cite:cb24-coxe-caerlicyn]]",
         "A quarter of a mile from Kemeys Folly was Caerlicyn: ‘a circular encampment, with a tumulus on its northern side’. Mr Evans thought it might have been a look-out post or a place for guarding cattle. He noted how strong all these camps were, and that high as they stood, they had springs of water close by.[[cite:cb24-coxe-caerlicyn]]",
         "## The Name of Licyn",
-        "Coxe also set down the story of the name. Caer Licyn, it was said, took its name from Licyn, a chieftain of the Britons who made his stand on this spot after the Romans had gone.[[cite:cb24-coxe-caerlicyn]] Caer means a fort, so Caer Licyn is Licyn’s fort.[[cite:cb24-coxe-caerlicyn]]",
+        "Coxe also set down the story of the name. Caer Licyn, it was said, took its name from Licyn, a prince of the Britons who made his stand on this spot after the Romans had gone.[[cite:cb24-coxe-caerlicyn]] Caer means a fort, so Caer Licyn is Licyn’s fort.[[cite:cb24-coxe-caerlicyn]]",
         "No older record of Licyn is known to me, and I give the story as Coxe heard it. It was still told in Gwent in Coxe’s day, more than a thousand years after the Romans left.[[cite:cb24-coxe-caerlicyn]]",
         "## What Cadw Sees",
         "Cadw describes Caer Licyn as a medieval motte and bailey. The motte is a small stony mound, 7 metres across and up to 2.5 metres high, on the north-west side of the site beside the modern lane. That is the ‘tumulus on its northern side’ that Mr Evans saw.[[cite:cb24-cadw-licyn,cb24-coxe-caerlicyn]]",
@@ -1261,7 +1261,7 @@ PLACES = [
      "The castle mound of the commote of Caerwedros near Llwyndafydd, burned by Owain Gwynedd and Cadwaladr in their great campaign of 1136.",
      "Twmpath castell cwmwd Caerwedros ger Llwyndafydd, a losgwyd gan Owain Gwynedd a Chadwaladr yn eu hymgyrch fawr yn 1136."),
     ("caer-licyn", "Caer Licyn", "Caer Licyn", "medieval", 51.63096, -2.883, "1100s", "castle", "",
-     "A small castle mound with a wide round bailey on the Wentwood ridge above the Usk, named by tradition after Licyn, a chieftain of the Britons.",
+     "A small castle mound with a wide round bailey on the Wentwood ridge above the Usk, named by tradition after Licyn, a prince of the Britons.",
      "Twmpath castell bychan â beili crwn llydan ar grib Coed Gwent uwchben yr Wysg, a enwyd yn ôl traddodiad ar ôl Licyn, pennaeth o’r Brythoniaid."),
     ("caer-castell", "Caer Castell", "Caer Castell", "medieval", 51.51669, -3.11566, "1100s", "castle", "",
      "A round castle mound above Rumney on the eastern edge of Cardiff, looking over the Wentloog Levels in the old cantref of Gwynllŵg.",

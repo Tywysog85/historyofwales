@@ -236,7 +236,7 @@ CITES["cc-lewis-llandeilo"] = _s(
     "Samuel Lewis (London: S. Lewis and Co., 1849); British History Online",
     "Samuel Lewis (Llundain: S. Lewis and Co., 1849); British History Online",
     ("Carreg Cennen stands on the summit of an isolated rock nearly a hundred yards high, at the foot of which flows the Cennen, "
-     "‘whence it derives its name’; its building is ascribed by some to a chieftain named Goronw and by others ‘to Urien Reged, "
+     "‘whence it derives its name’; its building is ascribed by some to a prince named Goronw and by others ‘to Urien Reged, "
      "the remote ancestor of the house of Dynevor, whose ancient territories extended from the river Neath … to the river "
      "Towy’; Roman coins are continually found, and a stone hatchet has been found close by; the castle is finely seen from "
      "Llandybie; a narrow arched passage leads down to a gallery cut in the rock, about fifty yards long, three to twelve feet "
@@ -430,7 +430,7 @@ CITES["cc-bradley-alice"] = _s(
     "A. G. Bradley (Efrog Newydd a Llundain: G. P. Putnam’s Sons, 1901); Internet Archive",
     ("Monnington and Kentchurch both claim to have sheltered Owain in his last years; at Kentchurch Court, ‘where his daughter "
      "Alice Scudamore lived with her husband, and which still belongs to the family, a tower of the building is even yet "
-     "cherished as the lodging of the fallen chieftain’; above the Court a chase climbs Garway Hill, with oaks and yews of "
+     "cherished as the lodging of the fallen chieftain’; above the Court a chase climbs Garway Hill, with oaks and yews of "  # chieftain-ok (quote)
      "great age, and across the Monnow stands Grosmont; a few years after Owain’s death Parliament, ‘softening towards his "
      "memory’, passed a law for the benefit of his heirs, and Alice Scudamore made an effort to recover Glyndyfrdwy and "
      "Sycharth.",

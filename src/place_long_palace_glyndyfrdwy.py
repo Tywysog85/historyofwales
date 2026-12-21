@@ -126,7 +126,7 @@ CITES["gdw-lewis-llansantffraid"] = src(
     "Samuel Lewis, 1849", "Samuel Lewis, 1849", "A Topographical Dictionary of Wales: Llansaintfraid-Glyn-Dyvrdwy, pp. 85–98",
     "Samuel Lewis (London, 1849), via British History Online", "Samuel Lewis (Llundain, 1849), drwy British History Online",
     "A small parish on the Dee in Merioneth, once a chapel of ease to Corwen, with a church of St Bride; in the village a small "
-    "building, then a dwelling house, called Carchardy Owain Glyndŵr, ‘Owain Glyndwr’s prison house’, in which the chieftain is "
+    "building, then a dwelling house, called Carchardy Owain Glyndŵr, ‘Owain Glyndwr’s prison house’, in which the prince is "
     "said to have kept the captives he took in battle.",
     "Plwyf bach ar lan Dyfrdwy ym Meirionnydd, a fu gynt yn gapel anwes i Gorwen, gydag eglwys Sant Ffraid; yn y pentref adeilad "
     "bach, tŷ annedd erbyn hynny, o’r enw Carchardy Owain Glyndŵr, lle dywedir i’r pennaeth gadw’r carcharorion a ddaliai mewn "
@@ -230,7 +230,7 @@ LONG["glyndyfrdwy"] = dict(
         "country. Sycharth, he wrote, was charming, but it could not compare with ‘that almost matchless gem of Welsh scenery’ "
         "where the vales of Edeirnion and Llangollen meet among the woods and sounding gorges of Glyndyfrdwy. It struck him as "
         "a fitting cradle for the most romantic figure in the history of Wales.[[cite:gdw-brad-estates]]",
-        "The young lord of Glyndyfrdwy was no backwoods chieftain. He spent time in London at the Inns of Court, learning the "
+        "The young lord of Glyndyfrdwy was no backwoods lord. He spent time in London at the Inns of Court, learning the "
         "law and the ways of the court. He married Margaret, daughter of Sir David Hanmer of Maelor, a judge of the King’s "
         "Bench, about 1383, and two years later he rode with the king’s army to Scotland. In his own country he was famous for "
         "his welcome, and the poets were always at his table.[[cite:gl-owain-dwb,gdw-brad-estates]]",

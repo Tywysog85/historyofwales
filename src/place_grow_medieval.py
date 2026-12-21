@@ -39,7 +39,7 @@ GROW["cilmeri"] = dict(en=[
     "## Eleanor",
     "Llywelyn married Eleanor de Montfort by proxy in 1275, and after Edward I had held her at Windsor, they were wed at Worcester on 13 October 1278. Eleanor died in 1282 after giving birth to their daughter, Gwenllian, who ended her days as a nun at Sempringham.[[cite:pm-eleanor-dwb,g07-dwb-llywg,g05-dwb-llew2]]",
     "## Llywelyn’s answer",
-    "In November 1282 Archbishop Peckham offered to make peace, and Llywelyn was offered an estate in England if he would give up Wales. He refused to abandon the people his forefathers had guarded since the days of Kamber son of Brutus, and he marched south to draw the war away from Gwynedd.[[cite:ct-hurlock,senedd-peckham-1282,bt-irfon-lloyd]]",
+    "In November 1282 Archbishop Peckham offered to make peace, and Llywelyn was offered an estate in England if he would give up Wales. He refused to abandon the people his forefathers had guarded since the days of Camber son of Brutus, and he marched south to draw the war away from Gwynedd.[[cite:ct-hurlock,senedd-peckham-1282,bt-irfon-lloyd]]",
     "## Cefn-y-Bedd",
     "The place where he fell, on 11 December 1282, is also called Cefn-y-Bedd, the ridge of the grave. His head was sent to London, and his body was buried by the Cistercians of Cwm Hir, an order he held dear.[[cite:bt-cilmeri-org,g07-dwb-llywg,bt-irfon-lloyd]]",
     "## Around Cilmeri",

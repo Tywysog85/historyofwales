@@ -12,7 +12,7 @@ New sources, prefix dpf- (all opened and read 30 Nov 2026):
     castles of Iestyn ap Gwrgan.
 Reused: f11a-cadw-dinascastle, f11a-leland-dinaspowys (five_b11a.py), g70-coflein-dinaspowys (proper_g70.py),
 sic-lewis-church (place_long_cathedral_stilltud_church.py).
-House rules (EDITORIAL.md): kings are kings (Alcock's word "chieftain" is not used or quoted); never "Celts"; Arthur is
+House rules (EDITORIAL.md): kings are kings (Alcock's word "prince" is not used or quoted); never "Celts"; Arthur is
 named as Welsh tradition holds; the Gwentian Brut's harsh words about Iestyn are left out.
 Not used: the brief's "feasting on pig" (no source opened gives pig as the main animal; the bones are cattle,
 sheep/goat and pigs) and "the later Norman ringwork" (the 2023 dating shows the banks are early medieval, not Norman;

@@ -404,14 +404,14 @@ TRIAD_GROUPS += [
     ("Rhun son of Maelgwn", "Rhun fab Maelgwn"),
     ("Rhufawn the Radiant, son of Dewrarth Wledig", "Rhufawn Befr fab Dewrarth Wledig"),
    ], note=("Owain son of Urien of Rheged was praised by Taliesin in his lifetime, and lives on as the hero of the tale of the Lady of the Fountain. Rhun son of Maelgwn Gwynedd ruled Gwynedd after his father.", "Moliannwyd Owain fab Urien Rheged gan Daliesin yn ei oes, ac mae’n fyw o hyd fel arwr chwedl Iarlles y Ffynnon. Teyrnasodd Rhun fab Maelgwn Gwynedd ar Wynedd ar ôl ei dad.")),
-  dict(cy="Tri Lleddf Unben Ynys Prydain", en="The Three Gentle Chieftains of the Island of Britain", three=[
+  dict(cy="Tri Lleddf Unben Ynys Prydain", en="The Three Gentle Princes of the Island of Britain", three=[
     ("Llywarch Hen, son of Elidir Lydanwyn", "Llywarch Hen fab Elidir Lydanwyn"),
     ("Manawydan son of Llŷr Llediaith", "Manawydan fab Llŷr Llediaith"),
     ("Gwgon Gwron, son of Peredur son of Eliffer of the Great War Band", "Gwgon Gwron fab Peredur fab Eliffer Gosgorddfawr"),
    ], note=("Princes who would not seek a kingdom, though no one could have denied it to them. Manawydan is the patient, wise hero of the Third Branch of the Mabinogi, and Llywarch Hen the old prince of the englynion, who outlived all his sons.", "Tywysogion na cheisient deyrnas, er na allai neb ei gwrthod iddynt. Manawydan yw arwr amyneddgar, doeth Trydedd Gainc y Mabinogi, a Llywarch Hen yw hen dywysog yr englynion, a oroesodd ei feibion oll.")),
  ]),
  dict(en="Arthur’s court", cy="Llys Arthur", triads=[
-  dict(cy="Tri Unben Llys Arthur", en="The Three Chieftains of Arthur’s Court", three=[
+  dict(cy="Tri Unben Llys Arthur", en="The Three Princes of Arthur’s Court", three=[
     ("Gobrwy son of Echel Forddwyd-twll", "Gobrwy fab Echel Forddwyd-twll"),
     ("Ffleudur Fflam son of Godo", "Ffleudur Fflam fab Godo"),
     ("Caedrieith son of Seidi", "Caedrieith fab Seidi"),

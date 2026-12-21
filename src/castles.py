@@ -557,7 +557,7 @@ add("Q13126473", "norman", "Builder unknown; in the cantref of Gwynllŵg", "Ni w
     "Twmpath castell crwn uwchben Tredelerch, yn edrych dros Wastadeddau Gwynllŵg.",
     ["place-caer-castell.html"])
 add("Q20592323", "norman", "Builder unknown; on the Wentwood ridge", "Ni wyddys pwy a’i cododd; ar grib Coed Gwent", "",
-    "A small castle mound with a wide round bailey, named by tradition after Licyn, a chieftain of the Britons.",
+    "A small castle mound with a wide round bailey, named by tradition after Licyn, a prince of the Britons.",
     "Twmpath castell bychan â beili crwn llydan, a enwyd yn ôl traddodiad ar ôl Licyn, pennaeth o’r Brythoniaid.",
     ["place-caer-licyn.html"])
 add("Q15097770", "norman", "Robert of Bellême; later held by Gwenwynwyn of Powys", "Robert de Bellême; fe’i daliwyd wedyn gan Wenwynwyn o Bowys", "1101",

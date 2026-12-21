@@ -665,7 +665,7 @@ SHELF_EXTRA["britons"] += [
      "The standing stones, circles and cromlechs of Wales and the lore around them.", "Meini hirion, cylchoedd a chromlechi Cymru a’r llên o’u cwmpas.",
      "https://openlibrary.org/books/OL1977732M/The_ancient_stones_of_Wales"),
     (B, "John Sharkey", "Ogham Monuments in Wales", "Llanerch Press",
-     "The stones carved in ogham and Latin for the kings and chiefs of early Wales.", "Y meini a gerfiwyd mewn ogam a Lladin i frenhinoedd a phenaethiaid Cymru gynnar.",
+     "The stones carved in ogham and Latin for the kings and chiefs of early Wales.", "Y meini a gerfiwyd mewn ogam a Lladin i frenhinoedd a thywysogion Cymru gynnar.",
      "https://llanerchpress.com/book/category/celtic-interest/4/ogham-monuments-in-wales/john-sharkey/094799288X"),
 ]
 SHELF_EXTRA["kings"] += [

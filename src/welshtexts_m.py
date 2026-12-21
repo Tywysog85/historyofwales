@@ -87,7 +87,7 @@ _P = {
         "Like a turning wheel", "Mal rhod yn troi", _K_PROPH,
         "A prophecy of a world turning like a wheel: heavy taxes, wars, the Franks coming on a Thursday, and in the end joy for the men of Gwynedd.",
         "Darogan am fyd sy’n troi fel olwyn: trethi trwm, rhyfeloedd, y Ffrancod yn dod ar ddydd Iau, ac yn y diwedd llawenydd i wŷr Gwynedd.",
-        "‘Like a wheel revolving immense courses,’ the poem begins, and it foresees heavy taxes, conflict about the ports and ferries, chieftains at war, and the key of Rome in the hands of commanders.[[cite:rb-skene1]]",
+        "‘Like a wheel revolving immense courses,’ the poem begins, and it foresees heavy taxes, conflict about the ports and ferries, princes at war, and the key of Rome in the hands of commanders.[[cite:rb-skene1]]",
         "‘Mal rot yn troi tramhweilyeu,’ medd y dechrau, ac mae’n rhagweld trethi trwm, ymladd am y porthladdoedd a’r fferïau, penaethiaid yn rhyfela, ac allwedd Rhufain yn nwylo rhyfelwyr.[[cite:rb-skene1,rb-evans]]",
         "Then the tide turns: happiness to the men of Gwynedd, weakness to the Saxon from his own treaties, and Lloegr brought low by the treachery of its chiefs and the battle of Dover. It ends with a prayer for a share of God’s feast for ever.[[cite:rb-skene1]]",
         "Yna mae’r llanw’n troi: llawenydd i wŷr Gwynedd, gwendid i’r Sais o’i gytundebau ei hun, a Lloegr wedi’i darostwng gan frad ei phenaethiaid a brwydr Dofr. Mae’n gorffen â gweddi am ran o wledd Duw am byth.[[cite:rb-skene1]]"),

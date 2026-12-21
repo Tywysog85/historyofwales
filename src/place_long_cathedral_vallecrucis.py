@@ -46,7 +46,7 @@ CITES["vcx-lewis-llantysilio"] = src(
 CITES["vcx-guto112"] = src(
     "Guto'r Glyn, poem 112", "Guto’r Glyn, cerdd 112", "Poem 112: In praise of Abbot Dafydd ab Ieuan of Valle Crucis",
     _GG_BY[0], _GG_BY[1],
-    "Guto calls the abbey Llynegwestl and Pant-y-groes in the land of Yale, and the abbot a black-haired chieftain with a "
+    "Guto calls the abbey Llynegwestl and Pant-y-groes in the land of Yale, and the abbot a black-haired lord with a "
     "golden crozier and ‘a second St Asaph for Eglwyseg’; through his work the monastery, its learning and its good books "
     "were made better; Dafydd made a beautiful roof with timber from Hyrddin and scattered acorns so that trees were growing "
     "for him; he kept corn in store for three years and two kinds of mead; ‘No hour for us was without a roast, there was "
