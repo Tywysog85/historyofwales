@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Allow-lists must match on Windows too (21 Dec 2026):** a build check that compares `os.path.relpath(...)` with `src/x.py` lines in an allow-list must `.replace(os.sep, "/")`, or the PC (Windows) build stops where the cloud build passes (the 2 PM chieftain stop)
 - **Word sweep that skips quotes (21 Dec 2026):** to replace a word site-wide but keep quotes, test each hit with a ‘/“ open-quote counter on its line (a ’ followed by a letter is an apostrophe), skip `src/library_texts/`, `poems_full/`, `famous_poems/`, `*_text.py` and permission translations (Guto'r Glyn); quotes that run over two string lines need a manual look. Used for `src/chieftain_rule.py`.
 - **Same text in two source files (21 Dec 2026):** a rewoven page (`src/woven_*.py`) often repeats paragraphs still in its old source (`src/event_more_*.py`); grep the sentence across `src/` and fix every copy, EN and CY. Spelling "Camber" in the site's own words; quotes keep "Kamber"; Geoffrey's "Kambria" in translated quotes stays.
 - **3D model swap, captions unchanged (21 Dec 2026):** before a re-import list the old and new `app.js` caption strings (`re.findall(r'(?:text|title|name|label)\s*:\s*"(.{15,}?)"')`) and diff the sets; none new = no Welsh keys or `--cy` needed, only `mb=` in `src/recon3d.py` (the import's "NN MB in all" line). Ifan's newer viewers stream the base64 parts (loader in `app.js`), so a part count change (4 to 5) needs nothing else.

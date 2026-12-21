@@ -70,7 +70,7 @@ def find(root):
                         continue
                 if COMMENT.match(line) or "chieftain-ok" in line:
                     continue
-                rel = os.path.relpath(path, root)
+                rel = os.path.relpath(path, root).replace(os.sep, "/")  # Windows gives src\\x.py; the allow-list uses src/x.py
                 if any(rel == a and b in line for a, b in known):
                     continue
                 for m in WORD.finditer(line):
