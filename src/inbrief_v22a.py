@@ -1,0 +1,31 @@
+# -*- coding: utf-8 -*-
+"""In Brief boxes for five pages grown to ten minutes on 21 December 2026 (batch v22a): Prestatyn, the Elegy for
+Llywelyn, Welshpool, Robert Owen and Lavernock."""
+
+BRIEF = {
+    "town-prestatyn.html": dict(
+        en="Prestatyn lies on the Irish Sea at the northern end of the Offa’s Dyke Path. The Twentieth Legion built a bath-house here about AD 120. Gruffudd ap Llywelyn cleared its fields of English settlers by 1063, Owain Gwynedd destroyed its castle in 1167, and Llywelyn ap Gruffudd stormed Dyserth on the hill above in 1263. The railway came in 1848, Henry Davis Pochin made the resort from 1869, and Prestatyn Holiday Camp opened in 1939.",
+        cy="Saif Prestatyn ar lan Môr Iwerddon ym mhen gogleddol Llwybr Clawdd Offa. Cododd yr Ugeinfed Lleng faddondy yma tua 120 OC. Cliriodd Gruffudd ap Llywelyn ei chaeau o wladfawyr Seisnig erbyn 1063, dinistriodd Owain Gwynedd ei chastell yn 1167, a chipiodd Llywelyn ap Gruffudd Ddyserth ar y bryn uwchben yn 1263. Daeth y rheilffordd yn 1848, gwnaeth Henry Davis Pochin y dref wyliau o 1869, ac agorodd Gwersyll Gwyliau Prestatyn yn 1939.",
+        about=dict(jobTitle=None, events=[("Owain Gwynedd destroys the castle of Prestatyn", "1167", "Prestatyn"), ("Railway station opens", "1848-05-01", "Prestatyn"), ("Prestatyn Holiday Camp opens", "1939", "Prestatyn")],
+                   alternateName=["Prestatyn"], homeLocation=None)),
+    "event-the-elegy-for-llywelyn.html": dict(
+        en="The Elegy for Llywelyn is the awdl that Gruffudd ab yr Ynad Coch made after Llywelyn ap Gruffudd, Prince of Wales, was betrayed and killed near Builth on 11 December 1282. It keeps one rhyme, -aw, from first line to last, and sees the whole world breaking: the wind and the rain, the oaks striking together, the fallen stars and the sea over the land. It is kept in the Red Book of Hergest, written about 1400.",
+        cy="Marwnad Llywelyn yw’r awdl a ganodd Gruffudd ab yr Ynad Coch wedi i Lywelyn ap Gruffudd, Tywysog Cymru, gael ei fradychu a’i ladd ger Llanfair-ym-Muallt ar 11 Rhagfyr 1282. Mae’n cadw un odl, -aw, o’r llinell gyntaf i’r olaf, ac yn gweld y byd i gyd yn torri: y gwynt a’r glaw, y deri’n ymdaro, y sêr wedi syrthio a’r môr dros y tir. Fe’i cedwir yn Llyfr Coch Hergest, a ysgrifennwyd tua 1400.",
+        about=dict(jobTitle=None, events=[("Llywelyn ap Gruffudd killed near Builth", "1282-12-11", "Cilmeri"), ("The Red Book of Hergest written", "1400", "Ynysforgan")],
+                   alternateName=["Marwnad Llywelyn ap Gruffudd"], homeLocation=None)),
+    "town-welshpool.html": dict(
+        en="Welshpool, Y Trallwng, grew beneath Powis Castle, which began about 1170 as a Welsh stronghold of the princes of Powys. Gwenwynwyn won his castle back in 1196, the princes made the town a borough, and a market is recorded in 1252. William Morgan, translator of the Bible, was vicar here from 1575 to 1579. The town has the only cockpit in Wales still on its original site, the Powysland Museum of 1874 and the Welshpool and Llanfair Light Railway of 1903.",
+        cy="Tyfodd y Trallwng islaw Castell Powys, a ddechreuodd tua 1170 fel cadarnle Cymreig tywysogion Powys. Enillodd Gwenwynwyn ei gastell yn ôl yn 1196, gwnaeth y tywysogion y dref yn fwrdeistref, a chofnodir marchnad yn 1252. Bu William Morgan, cyfieithydd y Beibl, yn ficer yma o 1575 hyd 1579. Yn y dref mae’r unig dalwrn yng Nghymru sy’n dal ar ei safle gwreiddiol, Amgueddfa Powysland o 1874 a Rheilffordd Ysgafn y Trallwng a Llanfair o 1903.",
+        about=dict(jobTitle=None, events=[("Gwenwynwyn wins back his castle at the Pool", "1196", "Welshpool"), ("Market recorded", "1252", "Welshpool"), ("Powysland Museum opens", "1874", "Welshpool")],
+                   alternateName=["Y Trallwng"], homeLocation=None)),
+    "person-robert-owen.html": dict(
+        en="Robert Owen was born in Newtown on 14 May 1771, the son of the town’s saddler. From 1800 he ran the cotton mills of New Lanark, where he kept children under ten out of the mills and opened the Institute for the Formation of Character on 1 January 1816. He bought New Harmony in Indiana in 1825, led the Grand National Consolidated Trades Union in 1833–34 and is called the father of co-operation. He died in Newtown on 17 November 1858.",
+        cy="Ganed Robert Owen yn y Drenewydd ar 14 Mai 1771, yn fab i gyfrwywr y dref. O 1800 rhedai felinau cotwm New Lanark, lle cadwodd blant dan ddeg oed o’r melinau ac agor yr Athrofa er Ffurfio Cymeriad ar 1 Ionawr 1816. Prynodd New Harmony yn Indiana yn 1825, arweiniodd yr Undeb Llafur Cenedlaethol Mawr Cyfunol yn 1833–34, a gelwir ef yn dad cydweithrediad. Bu farw yn y Drenewydd ar 17 Tachwedd 1858.",
+        about=dict(jobTitle="Social reformer", events=[("Takes charge of New Lanark", "1800", "New Lanark"), ("Opens the Institute for the Formation of Character", "1816-01-01", "New Lanark"), ("Buys New Harmony", "1825", "New Harmony, Indiana")],
+                   alternateName=None, homeLocation=["Newtown"])),
+    "place-lavernock.html": dict(
+        en="Lavernock, a small parish on the Glamorgan shore, looks across to Flat Holm, where Saint Cadog spent Lent in the sixth century. Its church of St Lawrence, perhaps of the twelfth century, served the manor of Cosmeston. William Preece of Caernarfon tested wireless signals here in 1892, and in 1897 Marconi sent the first signals over open sea from the point. A battery guarded the point in the Second World War, and a trust has cared for the church since 2010.",
+        cy="Mae Larnog, plwyf bach ar lan Morgannwg, yn edrych draw at Ynys Echni, lle treuliai Sant Cadog y Grawys yn y chweched ganrif. Gwasanaethai ei heglwys, San Lawrens, o’r ddeuddegfed ganrif efallai, faenor Cosmeston. Profodd William Preece o Gaernarfon signalau diwifr yma yn 1892, ac yn 1897 anfonodd Marconi y signalau cyntaf dros y môr agored o’r trwyn. Gwarchodai batri’r trwyn yn yr Ail Ryfel Byd, ac mae ymddiriedolaeth wedi gofalu am yr eglwys ers 2010.",
+        about=dict(jobTitle=None, events=[("Preece’s wireless trials across the Bristol Channel", "1892", "Lavernock Point"), ("Marconi’s signals across open sea", "1897-05", "Lavernock Point")],
+                   alternateName=["Trwyn Larnog"], homeLocation=None)),
+}
