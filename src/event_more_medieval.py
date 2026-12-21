@@ -1140,7 +1140,7 @@ ADD["The war of 1282 begins"] = dict(en=[
     "## Victory at Llandeilo",
     "Llandeilo Fawr stands at the crossing of the Tywi, with Dinefwr Castle on the ridge above.[[cite:g03-coflein-llandeilo]] On 16 June 1282 the Earl of Gloucester’s force was defeated near the town, one of the serious checks to the king’s designs that heartened the Welsh to fight on.[[cite:g05-lloyd-1282]]",
     "## Peckham’s offer",
-    "In November 1282 Archbishop Peckham proposed that Llywelyn should give up Wales for an estate in England, and that Dafydd should go on crusade. Llywelyn refused to abandon the people his forefathers had protected since ‘the days of Kamber son of Brutus’.[[cite:ct-hurlock]] The estate he turned down was worth £1,000 a year.[[cite:g05-lloyd-1282]]",
+    "In November 1282 Archbishop Peckham proposed that Llywelyn should give up Wales for an estate in England, and that Dafydd should go on crusade. Llywelyn refused to abandon the people his forefathers had always protected.[[cite:ct-hurlock]] The estate he turned down was worth £1,000 a year.[[cite:g05-lloyd-1282]]",
     "## Since the time of Camber",
     "The prince’s council answered that the cantrefs had been held by the princes ‘since the time of Camber, son of Brutus’.[[cite:senedd-peckham-1282]] These replies of Llywelyn, his council and the men of Snowdon, made in November 1282, are kept in the archbishop’s own letter book.[[cite:ct-peckham]]",
 ], cy=[
@@ -1155,7 +1155,7 @@ ADD["The war of 1282 begins"] = dict(en=[
     "## Buddugoliaeth Llandeilo",
     "Saif Llandeilo Fawr wrth groesfan y Tywi, gyda Chastell Dinefwr ar y grib uwchben.[[cite:g03-coflein-llandeilo]] Ar 16 Mehefin 1282 trechwyd llu Iarll Caerloyw ger y dref, un o’r ergydion trwm i gynlluniau’r brenin a roddodd galon i’r Cymry ddal ati.[[cite:g05-lloyd-1282]]",
     "## Cynnig Peckham",
-    "Ym mis Tachwedd 1282 cynigiodd yr Archesgob Peckham y dylai Llywelyn ildio Cymru am ystad yn Lloegr, ac y dylai Dafydd fynd ar groesgad. Gwrthododd Llywelyn gefnu ar y bobl a amddiffynnwyd gan ei hynafiaid er ‘dyddiau Camber fab Brutus’.[[cite:ct-hurlock]] Roedd yr ystad a wrthododd yn werth £1,000 y flwyddyn.[[cite:g05-lloyd-1282]]",
+    "Ym mis Tachwedd 1282 cynigiodd yr Archesgob Peckham y dylai Llywelyn ildio Cymru am ystad yn Lloegr, ac y dylai Dafydd fynd ar groesgad. Gwrthododd Llywelyn gefnu ar y bobl a amddiffynnwyd gan ei hynafiaid erioed.[[cite:ct-hurlock]] Roedd yr ystad a wrthododd yn werth £1,000 y flwyddyn.[[cite:g05-lloyd-1282]]",
     "## Er amser Camber",
     "Atebodd cyngor y tywysog fod y cantrefi wedi’u dal gan y tywysogion ‘er amser Camber fab Brutus’.[[cite:senedd-peckham-1282]] Mae’r atebion hyn gan Lywelyn, ei gyngor a gwŷr Eryri, a wnaed ym mis Tachwedd 1282, yn cael eu cadw yn llyfr llythyrau’r archesgob ei hun.[[cite:ct-peckham]]",
 ])
