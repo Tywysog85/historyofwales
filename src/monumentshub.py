@@ -13,7 +13,8 @@ def setup(build_globals):
 
 GROUPS = [  # (heading EN, heading CY, place ids, newest first)
     ("Burial Chambers and Cromlechs", "Siambrau Claddu a Chromlechi",
-     ["cromlechs-coity-tythegston-creigiau", "llech-y-drybedd-nevern", "cerrig-y-gof-newport", "carn-wnda-llanwnda", "garn-gilfach-pencaer",
+     ["stones-of-llansteffan-and-llangain", "stones-of-cynwyl-elfed-and-llangeler", "stones-of-efailwen-and-the-taf",
+      "cromlechs-coity-tythegston-creigiau", "llech-y-drybedd-nevern", "cerrig-y-gof-newport", "carn-wnda-llanwnda", "garn-gilfach-pencaer",
       "carn-llidi-burial-chambers", "gwal-y-filiast-llanglydwen", "twlc-y-filiast-llangynog", "kings-quoit-manorbier", "coetan-arthur-st-davids-head",
       "cefnamwlch-coetan-arthur",
       "pentreifan", "carregsamson", "carreg-coetan-arthur-chambered-tomb", "st-lythans-chambered-tomb", "tinkinswood",

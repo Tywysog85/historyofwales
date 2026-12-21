@@ -1565,6 +1565,9 @@ cy/lleoedd/stdavids	10023	61	0	0	7	492	41	1
 cy/lleoedd/stfagans	6955	53	0	0	4	277	30	1
 cy/lleoedd/stilltud-church	6164	31	0	0	7	354	9	1
 cy/lleoedd/stnons	4113	29	0	0	7	224	9	1
+cy/lleoedd/stones-of-cynwyl-elfed-and-llangeler	8010	33	0	0	6	416	10	1
+cy/lleoedd/stones-of-efailwen-and-the-taf	8291	35	0	0	6	451	11	1
+cy/lleoedd/stones-of-llansteffan-and-llangain	9889	38	0	0	6	597	12	1
 cy/lleoedd/strata-marcella	8279	36	0	0	10	463	9	1
 cy/lleoedd/strataflorida	8052	56	0	0	10	323	33	1
 cy/lleoedd/sudbrook	5980	33	0	0	7	309	9	1
@@ -2196,7 +2199,7 @@ cy/mabinogion/peredur	4894	26	1	0	6	128	12	1
 cy/mabinogion/pwyll	3648	29	1	0	8	29	12	1
 cy/mabinogion/rhonabwy	5342	25	1	0	6	199	11	1
 cy/mabinogion/taliesin	5541	25	1	0	7	148	13	1
-cy/oesoedd/ancient	7553	42	0	0	6	284	51	1
+cy/oesoedd/ancient	7636	42	0	0	6	284	54	1
 cy/oesoedd/britons	5609	66	0	0	7	19	104	1
 cy/oesoedd/glyndwr	16861	104	0	0	9	564	111	1
 cy/oesoedd/industrial	14716	218	0	0	6	132	257	1
@@ -3922,7 +3925,7 @@ en/3d/harlech	305	1	0	0	0	0	2	1
 en/3d/pentre-ifan	304	1	0	0	0	0	2	1
 en/3d/strata-florida	321	1	0	0	0	0	2	1
 en/3d/sycharth	370	1	0	0	0	0	2	1
-en/ages/ancient	7609	42	0	0	6	292	51	1
+en/ages/ancient	7702	42	0	0	6	292	54	1
 en/ages/britons	5939	66	0	0	7	19	104	1
 en/ages/glyndwr	18116	104	0	0	9	573	111	1
 en/ages/industrial	14943	218	0	0	6	132	257	1
@@ -6930,6 +6933,9 @@ en/places/stdavids	10573	61	0	0	7	492	41	1
 en/places/stfagans	7244	53	0	0	4	277	30	1
 en/places/stilltud-church	6592	31	0	0	7	354	9	1
 en/places/stnons	4328	29	0	0	7	224	9	1
+en/places/stones-of-cynwyl-elfed-and-llangeler	8083	33	0	0	6	416	10	1
+en/places/stones-of-efailwen-and-the-taf	8333	35	0	0	6	451	11	1
+en/places/stones-of-llansteffan-and-llangain	9752	38	0	0	6	597	12	1
 en/places/strata-marcella	8808	36	0	0	10	463	9	1
 en/places/strataflorida	8783	56	0	0	10	323	33	1
 en/places/sudbrook	6118	33	0	0	7	309	9	1

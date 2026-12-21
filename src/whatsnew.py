@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-21", "The Cromlechs and Standing Stones of West Carmarthenshire", "Cromlechi a Meini Hirion Gorllewin Sir Gaerfyrddin",
+     "More Monuments of Wales: twenty tombs and standing stones on three new pages, from Carn Besi and Yr Allor, the altar, by Efailwen, to Coetan Samson and Gareg Hir in the hills of Llangeler, and Myrddin’s Quoit and Maen Llwyd by the Tywi below Llansteffan.",
+     "Rhagor o Henebion Cymru: ugain bedd a maen hir ar dair tudalen newydd, o Garn Besi a’r Allor ger Efail-wen, i Goetan Samson a Gareg Hir ar fryniau Llangeler, a Choetan Myrddin a Maen Llwyd wrth Dywi islaw Llansteffan.",
+     "place-stones-of-llansteffan-and-llangain.html"),
     ("2026-12-21", "Stomach, Bowels and Worms: Cures of the Physicians of Myddfai", "Stumog, Coluddion a Llyngyr: Meddyginiaethau Myddfai",
      "A new long read in the Welsh Remedies section: how the Physicians of Myddfai treated the stomach, the bowels and worms, from centaury for the appetite and sloes for dysentery to a clyster named for Rhiwallon himself, with the stomach cures of later Welsh country life.",
      "Erthygl newydd yn yr adran Meddyginiaethau Cymreig: sut y triniai Meddygon Myddfai y stumog, y coluddion a llyngyr, o’r canri at chwant bwyd ac eirin duon bach rhag y gwaedlif i chwistrell a enwir ar ôl Rhiwallon ei hun, gyda meddyginiaethau stumog cefn gwlad Cymru.",
