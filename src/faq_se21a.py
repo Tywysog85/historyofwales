@@ -1,0 +1,41 @@
+# -*- coding: utf-8 -*-
+"""Question-and-answer sets, batch se21a (21 December 2026): Rudbaxton Rath and Plas Baglan, in English and Cymraeg."""
+
+FAQ = {
+    "place-rudbaxton-rath.html": [
+        ("How old is Rudbaxton Rath?",
+         "Cadw records it as a hillfort of the Iron Age, the age that ran from about 800 BC to the Roman conquest of Wales in AD 74. Two ramparts follow the contours of the hill, and the first entrance was on the north side.",
+         "Pa mor hen yw Rhath Rudbaxton?",
+         "Mae Cadw yn ei chofnodi’n fryngaer o Oes yr Haearn, yr oes a redodd o tua 800 CC hyd at oresgyniad Rhufeinig Cymru yn 74 OC. Mae dau glawdd yn dilyn cyfuchliniau’r bryn, ac ar yr ochr ogleddol roedd y fynedfa gyntaf."),
+        ("What was Simon’s Castle?",
+         "Simon’s Castle was the medieval castle inside the old hillfort. Its oval inner ring, about 165 by 105 feet, still stands as a step above the ploughed interior, and the chapel of St Leonard on the rampart was called in its grant the chapel ‘de Castro Symonis’, of Simon’s Castle.",
+         "Beth oedd Castell Simon?",
+         "Castell Simon oedd y castell canoloesol y tu mewn i’r hen fryngaer. Mae ei gylch mewnol hirgrwn, tua 165 wrth 105 troedfedd, yn sefyll o hyd fel gris uwchben y tu mewn a aredig, a gelwid capel Sant Lenard ar y clawdd yn ei rodd yn gapel ‘de Castro Symonis’, Castell Simon."),
+        ("What does the word rath mean?",
+         "Rath is a Welsh word. Professor Edward Anwyl explained rhath as an old Welsh word for a circular fortified spot, mound or hill, and the same name is found in Roath, Y Rhath, near Cardiff. The oldest record of it in Pembrokeshire is George Owen’s ‘St. Leonard’s Rathe’, this very site.",
+         "Beth yw ystyr y gair rhath?",
+         "Gair Cymraeg yw rhath. Esboniodd yr Athro Edward Anwyl mai hen air Cymraeg yw rhath am fan caerog crwn, twmpath neu fryn, ac mae’r un enw i’w gael yn y Rhath ger Caerdydd. Y cofnod hynaf ohono yn Sir Benfro yw ‘St. Leonard’s Rathe’ George Owen, sef y safle hwn ei hun."),
+        ("What was found at Rudbaxton Rath?",
+         "About 1865 two twisted iron rings, each about 20 centimetres across and thought to be torcs, were found in the fort with an iron model of a hand about half life size. They are in the collection of the British Museum and are thought to be of the Iron Age or of Roman times.",
+         "Beth a gafwyd yn Rhath Rudbaxton?",
+         "Tua 1865 cafwyd yn y gaer ddwy fodrwy haearn droellog, pob un tua 20 centimetr ar draws, y credir eu bod yn dorchau, gyda model haearn o law tua hanner ei maint. Maent yng nghasgliad yr Amgueddfa Brydeinig, a chredir eu bod o Oes yr Haearn neu o’r cyfnod Rhufeinig."),
+    ],
+    "place-plas-baglan.html": [
+        ("Who built Plas Baglan?",
+         "Plas Baglan was built by the Welsh lords of Afan, the heirs of Iestyn ap Gwrgant, the last king of Morgannwg. The Royal Commission dated its founding to the 12th century, and judged that if it stood before 1200 its builder was Morgan ap Caradog, lord of Afan from about 1147 to about 1207.",
+         "Pwy a gododd Blas Baglan?",
+         "Codwyd Plas Baglan gan arglwyddi Cymreig Afan, etifeddion Iestyn ap Gwrgant, brenin olaf Morgannwg. Dyddiodd y Comisiwn Brenhinol ei sefydlu i’r 12fed ganrif, a barnu, os safai cyn 1200, mai Morgan ap Caradog, arglwydd Afan o tua 1147 hyd tua 1207, oedd ei adeiladydd."),
+        ("Was Plas Baglan a castle or a house?",
+         "For a long time the ruin was taken for a gentleman’s house, but the Royal Commission showed that it was a Welsh castle of mortared stone. A ditch cut off a platform about 70 feet square, and on it stood a tower or first-floor hall 57 feet long and 33 feet wide.",
+         "Ai castell neu dŷ oedd Plas Baglan?",
+         "Am amser hir cymerwyd yr adfail yn dŷ bonheddwr, ond dangosodd y Comisiwn Brenhinol mai castell Cymreig o gerrig a morter ydoedd. Torrai ffos lwyfan tua 70 troedfedd sgwâr i ffwrdd, ac arno safai tŵr neu neuadd llawr cyntaf 57 troedfedd o hyd a 33 troedfedd o led."),
+        ("How did the lords of Afan hold Baglan?",
+         "The survey of Glamorgan made about 1262 records that Morgan Fychan held half a commote in Bagelan by Welsh law, owing no service except a heriot, a horse and arms, when he died. G. T. Clark explained that Baglan here meant the lands from Aberavon to the Nedd.",
+         "Sut y daliai arglwyddi Afan Faglan?",
+         "Mae arolwg Morgannwg a wnaed tua 1262 yn cofnodi bod Morgan Fychan yn dal hanner cwmwd ym Magelan drwy gyfraith Gymreig, heb wasanaeth ond ebediw, march ac arfau, pan fyddai farw. Esboniodd G. T. Clark mai’r tiroedd o Aberafan i Nedd oedd Baglan yma."),
+        ("Which poet lived at Plas Baglan?",
+         "In the 15th century Plas Baglan was the home of Ieuan Gethin, a gentleman-poet descended from Caradog ab Iestyn. Bards from north and south Wales were welcomed at his court, and ten of his own poems survive, among them a cywydd to Owain Tudur of Penmynydd and poems on his children taken by the plague.",
+         "Pa fardd a drigai ym Mhlas Baglan?",
+         "Yn y 15fed ganrif Plas Baglan oedd cartref Ieuan Gethin, bardd bonheddig a ddisgynnai o Garadog ab Iestyn. Croesawyd beirdd o ogledd a de Cymru i’w lys, ac mae deg o’i gerddi ei hun wedi goroesi, yn eu plith gywydd i Owain Tudur o Benmynydd a cherddi am ei blant a gymerwyd gan y pla."),
+    ],
+}
