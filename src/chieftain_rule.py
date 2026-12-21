@@ -1,20 +1,23 @@
 """No king or prince is ever called a "chieftain" (Ifan, 21 Dec 2026), on any page, in the site's own words.
 
+The rule is for the site's own wording only, never poems (Ifan, 21 Dec 2026): a poem written or translated with
+"chieftain" in it stays that way, and so do quotes.
+
 Welsh rulers are kings (brenin) or princes (tywysog); a lesser ruler is a lord (arglwydd). This check reads the site's
 own text in src/ before the long build and stops it if "chieftain", "chieftains" or "chieftaincy" has crept back in.
 
 Left alone, because they are other people's words: a quote inside ‘…’ or “…” on the same line, the Library's old books
 (src/library_texts/), old published translations (src/poems_full/, src/famous_poems/, the *_text.py files) and the
 Centre's Guto'r Glyn translations. Comment lines are skipped. A quote that runs over two lines, or a book or
-picture title, can carry the marker  chieftain-ok  on the same line. Lines the old-text guard (src/texts_guard.py)
-protects, such as verse translations, are listed in src/chieftain_ok.txt (path|words on the line) until Ifan chooses.
+picture title, can carry the marker  chieftain-ok  on the same line. Poem lines are skipped: src/poems_en/ and the verse
+lines (english=[...] lists) of src/poets_poems/. Any other line to leave goes in src/chieftain_ok.txt (path|words).
 """
 import os
 import re
 
 WORD = re.compile(r"chieftain\w*", re.I)
 COMMENT = re.compile(r"^\s*(?:#|//|/\*|\*)")
-SKIP_DIRS = ("library_texts", "poems_full", "famous_poems")
+SKIP_DIRS = ("library_texts", "poems_full", "poems_en", "famous_poems")
 
 
 def _quoted(line, pos):
@@ -55,7 +58,16 @@ def find(root):
                 continue
             if "hieftain" not in text and "HIEFTAIN" not in text:
                 continue
+            verse = "poets_poems" in dirpath
+            in_list = False
             for n, line in enumerate(text.split("\n"), 1):
+                if verse:  # poem lines: an english=[...] list, which may run over several lines
+                    if "english=[" in line:
+                        in_list = "]" not in line.split("english=[", 1)[1]
+                        continue
+                    if in_list:
+                        in_list = "]" not in line
+                        continue
                 if COMMENT.match(line) or "chieftain-ok" in line:
                     continue
                 rel = os.path.relpath(path, root)
