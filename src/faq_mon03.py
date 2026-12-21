@@ -40,7 +40,7 @@ FAQ = {
         ("What was found in the chambers?",
          "Richard Fenton opened all five in the early 1800s and, about a foot down, found charcoal, ‘pieces of urns of the rudest pottery, some particles of bones, and a quantity of black sea pebbles’, much the same in each. In the centre and the spaces between he found no burial.",
          "Beth a gafwyd yn y siambrau?",
-         "Agorodd Richard Fenton y pump ar ddechrau’r 1800au ac, tua troedfedd i lawr, cafodd siarcol, ‘pieces of urns of the rudest pottery, some particles of bones, and a quantity of black sea pebbles’, bron yr un fath ym mhob un. Yn y canol ac yn y gofodau rhyngddynt ni chafodd gladdedigaeth."),
+         "Agorodd Richard Fenton y pump ar ddechrau’r 1800au ac, tua throedfedd i lawr, cafodd siarcol, ‘pieces of urns of the rudest pottery, some particles of bones, and a quantity of black sea pebbles’, bron yr un fath ym mhob un. Yn y canol ac yn y gofodau rhyngddynt ni chafodd gladdedigaeth."),
         ("How big is the mound?",
          "Cadw gives some 50 feet across, the Royal Commission 35 to 40 feet, and the Dyfed Archaeological Trust about 16 metres across and only 0.35 metres high.",
          "Pa mor fawr yw’r twmpath?",
