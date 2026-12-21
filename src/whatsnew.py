@@ -9,6 +9,14 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-21", "Stomach, Bowels and Worms: Cures of the Physicians of Myddfai", "Stumog, Coluddion a Llyngyr: Meddyginiaethau Myddfai",
+     "A new long read in the Welsh Remedies section: how the Physicians of Myddfai treated the stomach, the bowels and worms, from centaury for the appetite and sloes for dysentery to a clyster named for Rhiwallon himself, with the stomach cures of later Welsh country life.",
+     "Erthygl newydd yn yr adran Meddyginiaethau Cymreig: sut y triniai Meddygon Myddfai y stumog, y coluddion a llyngyr, o’r canri at chwant bwyd ac eirin duon bach rhag y gwaedlif i chwistrell a enwir ar ôl Rhiwallon ei hun, gyda meddyginiaethau stumog cefn gwlad Cymru.",
+     "story-remedies-stomach-and-bowels.html"),
+    ("2026-12-21", "Chest, Coughs and the Heart: Cures of the Physicians of Myddfai", "Brest, Peswch a’r Galon: Meddyginiaethau Meddygon Myddfai",
+     "A new long read in the Welsh Remedies section: the Myddfai cures for the cough, the chest and the heart, from the Red Book’s three kinds of lung disease to honey confections and the cure the book says healed Edward the Confessor, with the whooping-cough cures of later Welsh country life.",
+     "Erthygl newydd yn yr adran Meddyginiaethau Cymreig: meddyginiaethau Myddfai at y peswch, y frest a’r galon, o dri math o glefyd yr ysgyfaint yn y Llyfr Coch i gyffeithiau mêl a’r feddyginiaeth a iachaodd Edward y Cyffeswr yn ôl y llyfr, gyda meddyginiaethau’r pas yng nghefn gwlad Cymru.",
+     "story-remedies-chest-and-heart.html"),
     ("2026-12-20", 'Lloyd George Elected: the Page Has Grown', 'Ethol Lloyd George: Mae’r Dudalen wedi Tyfu',
      'The page on Lloyd George’s first election has grown into a full story: the Tithe War, Udgorn Rhyddid, his choice as candidate on 20 December 1888, the eighteen votes of 1890 and how he held the Caernarfon Boroughs.',
      'Mae’r dudalen am ethol Lloyd George gyntaf wedi tyfu’n stori lawn: Rhyfel y Degwm, Udgorn Rhyddid, ei ddewis yn ymgeisydd ar 20 Rhagfyr 1888, deunaw pleidlais 1890 a sut y daliodd Fwrdeistrefi Caernarfon.',

@@ -241,6 +241,8 @@ STORY_SUBJECTS = {
     "remedies-eyes": ["books"],
     "remedies-ears-teeth-and-throat": ["books"],
     "remedies-head-and-sleep": ["books", "faith"],
+    "remedies-chest-and-heart": ["books"],
+    "remedies-stomach-and-bowels": ["books"],
     "when-did-wales-become-a-country": ["kings", "modern"],
     "sutton-hoo-british-king": ["britons", "kings"],
     "voice-for-peace": ["modern", "overseas"],
