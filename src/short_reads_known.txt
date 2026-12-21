@@ -6,16 +6,13 @@ texts/ad-duw-meiddad
 texts/addaon
 texts/addfwynau-taliesin
 texts/amaethon
-texts/amlyn
 texts/animals
 texts/ar-clawr-elfydd
 texts/ardwyreaf
 texts/arfon
 texts/asswynaf
-texts/auguries
 texts/awdl-cymryd-crefydd
 texts/baglawg-byddin
-texts/bardic
 texts/bendith-y-wenwas
 texts/benfras
 texts/benfras-cynnydd-llywelyn
@@ -45,8 +42,6 @@ texts/bleddyn-rhys-ap-maredudd
 texts/bleddyn-tri-meib-gruffudd
 texts/bonedd
 texts/bown
-texts/braint
-texts/branhorn
 texts/breiniau-gwyr-powys
 texts/brenhin-guirthvin
 texts/breuddwyd-gwalchmai
@@ -75,8 +70,6 @@ texts/charlemagne
 texts/claddu-ithel
 texts/clywaid
 texts/collen
-texts/coronog
-texts/crane
 texts/cyfraith-y-gwragedd
 texts/cynddelw-amryson
 texts/cynddelw-arwyrain-madog
@@ -120,7 +113,6 @@ texts/cynddylan
 texts/cyntaf-gair
 texts/daniel-marwnad-owain
 texts/daronwy
-texts/demensuris
 texts/deus-duw
 texts/deus-ren
 texts/dinas-maon
@@ -140,8 +132,6 @@ texts/einion-wan-llywelyn
 texts/einion-wan-madog
 texts/einion-wan-marwnad-llywelyn
 texts/einion-wan-marwnad-madog
-texts/eiri
-texts/elaeth
 texts/elidir-awdl-dduwiol
 texts/elidir-dadolwch-llywelyn
 texts/elidir-ednyfed-fychan
@@ -211,7 +201,6 @@ texts/llywelyn-fardd-llywelyn
 texts/llywelyn-fardd-owain-fychan
 texts/llywelyn-fardd-owain-gwenwynwyn
 texts/mal-rhod-yn-troi
-texts/march
 texts/marwnad-aeddon
 texts/marwnad-corroi
 texts/marwnad-dafydd
@@ -237,13 +226,10 @@ texts/mochdaw-byd
 texts/modron
 texts/moli-duw
 texts/mor-yw-gwael-gweled
-texts/mostyn
 texts/myrddin-wyllt
 texts/nac-im-adneirun
-texts/oil
 texts/owain-cyfeiliog-cylch
 texts/owain-goch
-texts/padarn
 texts/pb-maredudd-aestromrut
 texts/pb-maredudd-fragment
 texts/pb-maredudd-gwalch
@@ -264,7 +250,6 @@ texts/pb-marwnad-rhys-gryg
 texts/pb-marwnad-rhys-ieuanc
 texts/pb-owain-ap-gruffudd
 texts/pb-owain-goch
-texts/peirian
 texts/phylip-amrysson
 texts/phylip-dadolwch-rhys-gryg
 texts/phylip-englynion-rhys-ieuanc
@@ -326,7 +311,6 @@ texts/sion-y-glyn
 texts/teilo
 texts/tra-vom-kyd-keredd
 texts/troell-y-gwir
-texts/troelus
 texts/trystan
 texts/tysilio
 texts/vita-brynach

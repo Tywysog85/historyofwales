@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-21", 'Seventeen Old Welsh Texts Told in Full', 'Dau ar Bymtheg o Hen Destunau Cymraeg yn Llawn',
+     'Seventeen old Welsh texts now have their full story beside the words: the englyn on Padarn’s staff, Braint’s flood and Cadwallon, the oldest Welsh music and bards’ laws, the crane of the Levels, Amlyn and Amig from the Red Book, the Welsh Troilus and more.',
+     'Mae gan ddau ar bymtheg o hen destunau Cymraeg eu stori lawn wrth ochr y geiriau bellach: englyn ffon Padarn, llif Braint a Chadwallon, cerdd a chyfreithiau’r beirdd, garan y Gwastadeddau, Amlyn ac Amig o’r Llyfr Coch, Troelus Cymraeg a mwy.',
+     'text-padarn.html'),
     ("2026-12-20", 'Lloyd George Elected: the Page Has Grown', 'Ethol Lloyd George: Mae’r Dudalen wedi Tyfu',
      'The page on Lloyd George’s first election has grown into a full story: the Tithe War, Udgorn Rhyddid, his choice as candidate on 20 December 1888, the eighteen votes of 1890 and how he held the Caernarfon Boroughs.',
      'Mae’r dudalen am ethol Lloyd George gyntaf wedi tyfu’n stori lawn: Rhyfel y Degwm, Udgorn Rhyddid, ei ddewis yn ymgeisydd ar 20 Rhagfyr 1888, deunaw pleidlais 1890 a sut y daliodd Fwrdeistrefi Caernarfon.',
@@ -3685,6 +3689,7 @@ NEWS.sort(key=lambda n: n[0], reverse=True)
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "2026-12-21|text-padarn.html": ['texts/demensuris', 'texts/march', 'texts/padarn', 'texts/oil', 'texts/eiri', 'texts/crane', 'texts/bardic', 'texts/auguries', 'texts/braint', 'texts/mostyn', 'texts/branhorn', 'texts/peirian', 'texts/elaeth', 'texts/coronog', 'texts/bidiau', 'texts/amlyn', 'texts/troelus'],
     "2026-12-17|place-hendy-castle.html": ['places/hendy-castle', 'people/gredifael'],
     "2026-12-17|person-saints-of-gower-and-glamorgan.html": ['people/saints-of-gower-and-glamorgan', 'people/saints-of-cardiff-and-gwent', 'people/saints-of-north-pembrokeshire', 'people/saints-of-dyffryn-clwyd', 'people/saints-of-llandeilo-fawr'],
     '2026-12-16|person-nansi-richards.html': ['people/cledwyn-hughes', 'people/nansi-richards', 'people/wynford-vaughan-thomas', 'people/owain-ap-cadwgan', 'places/plas-newydd-anglesey', 'places/aberconwy-house'],
