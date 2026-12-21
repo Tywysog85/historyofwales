@@ -41,11 +41,11 @@ cy/brenhinoedd/gwynedd	9030	67	0	0	8	301	21	1
 cy/brenhinoedd/meirionnydd	6542	28	0	0	8	302	7	1
 cy/brenhinoedd/powys	8794	60	0	0	6	322	15	1
 cy/brenhinoedd/rheged	5328	27	0	0	7	192	13	1
-cy/brenhinoedd/rhos	3526	22	0	0	8	135	9	1
+cy/brenhinoedd/rhos	6365	26	0	0	8	257	9	1
 cy/brenhinoedd/ystrad-clud	2823	28	0	0	7	96	10	1
 cy/brwydrau/aber-tywi	4420	22	1	0	3	163	8	1
 cy/brwydrau/aberafan-castle-stormed	3517	24	2	0	3	129	8	1
-cy/brwydrau/aberconwy	4401	24	1	0	3	184	10	1
+cy/brwydrau/aberconwy	8163	30	1	0	3	376	11	1
 cy/brwydrau/aberffraw-laid-waste	3546	23	1	0	3	157	8	1
 cy/brwydrau/abergavenny	6412	26	1	0	3	300	10	1
 cy/brwydrau/abergwili	6301	35	2	0	3	285	11	1
@@ -135,7 +135,7 @@ cy/brwydrau/ewloe-coed-eulo	5239	24	1	0	3	183	10	1
 cy/brwydrau/ffinnant	4062	18	1	0	3	220	6	1
 cy/brwydrau/fishguard-the-last-invasion	5711	25	0	0	3	309	9	1
 cy/brwydrau/fitzroy-and-the-sir-galahad	3590	21	0	0	3	210	7	1
-cy/brwydrau/frontinus-and-the-silures	3370	23	1	0	3	122	7	1
+cy/brwydrau/frontinus-and-the-silures	7788	27	1	0	3	359	8	1
 cy/brwydrau/gaza-and-jerusalem	5257	23	1	0	3	182	5	1
 cy/brwydrau/gelli-carnant	4452	19	1	0	3	174	6	1
 cy/brwydrau/gerald-of-windsors-raid	4407	24	1	0	3	190	8	1
@@ -713,7 +713,7 @@ cy/digwyddiadau/the-millennium-stadium	5716	27	0	0	2	330	11	1
 cy/digwyddiadau/the-mills-of-the-west	3479	29	0	0	5	182	11	1
 cy/digwyddiadau/the-miners-buy-tower	3443	27	0	0	2	207	11	1
 cy/digwyddiadau/the-miners-strike	5842	37	0	0	4	261	12	1
-cy/digwyddiadau/the-mines-royal-act-frees-the-mines-of-wales	3847	26	0	0	3	196	12	1
+cy/digwyddiadau/the-mines-royal-act-frees-the-mines-of-wales	6715	28	0	0	3	350	12	1
 cy/digwyddiadau/the-mirror-of-the-first-ages	5366	34	0	0	4	232	12	1
 cy/digwyddiadau/the-mold-gold-cape	3624	26	0	0	4	182	11	1
 cy/digwyddiadau/the-mumbles-railway	3674	29	0	0	3	245	13	1
@@ -1361,7 +1361,7 @@ cy/lleoedd/east-orchard-castle	6314	28	0	0	9	409	10	1
 cy/lleoedd/eigiau	4091	30	0	0	7	236	10	1
 cy/lleoedd/elan	3641	29	0	0	6	159	14	1
 cy/lleoedd/electric-mountain	6232	35	0	0	7	474	8	1
-cy/lleoedd/eliseg	6155	34	1	0	7	281	15	1
+cy/lleoedd/eliseg	7913	36	1	0	7	392	15	1
 cy/lleoedd/enlli	9297	48	0	0	7	443	21	1
 cy/lleoedd/epynt	7633	46	0	0	7	356	21	1
 cy/lleoedd/erddig	3405	28	0	0	4	219	8	1
@@ -1678,7 +1678,7 @@ cy/llyfrau/annales	7096	29	0	0	2	263	12	1
 cy/llyfrau/bardd-cwsc	2666	23	0	0	8	81	7	1
 cy/llyfrau/basingwerk	2832	22	0	0	4	99	9	1
 cy/llyfrau/bible	3574	22	0	0	8	155	10	1
-cy/llyfrau/black	3217	21	0	0	8	76	14	1
+cy/llyfrau/black	6532	23	0	0	8	211	14	1
 cy/llyfrau/boston	3056	21	0	0	3	143	8	1
 cy/llyfrau/brut-brenhinedd	6433	27	0	0	8	217	12	1
 cy/llyfrau/brut-tywysogion	5853	22	0	0	8	216	14	1
@@ -1703,7 +1703,7 @@ cy/llyfrau/llyfr-ancr	8267	23	0	0	2	381	10	1
 cy/llyfrau/martianus	4946	24	0	0	2	179	6	1
 cy/llyfrau/myddfai	3967	23	0	0	2	143	8	1
 cy/llyfrau/myvyrian	2457	18	0	0	8	53	9	1
-cy/llyfrau/peniarth	3230	19	0	0	4	93	9	1
+cy/llyfrau/peniarth	5702	23	0	0	4	211	9	1
 cy/llyfrau/peniarth-16	5399	22	0	0	2	207	10	1
 cy/llyfrau/peniarth-17	2934	22	0	0	3	100	8	1
 cy/llyfrau/peniarth-28	3668	19	0	0	3	150	8	1
@@ -2611,7 +2611,7 @@ cy/pobl/gwyn-ap-nudd	4633	29	0	0	4	121	57	1
 cy/pobl/gwyn-nicholls	7317	40	0	0	3	526	17	1
 cy/pobl/gwyn-sant	5795	30	1	0	1	203	15	1
 cy/pobl/gwyn-thomas	5268	34	0	0	1	255	17	1
-cy/pobl/gwyndaf-hen	4635	17	0	0	1	203	6	1
+cy/pobl/gwyndaf-hen	7515	22	0	0	1	314	6	1
 cy/pobl/gwynen	2973	22	0	0	1	110	9	1
 cy/pobl/gwyneth-jones	6035	27	2	0	7	415	18	1
 cy/pobl/gwyneth-lewis	4145	24	0	0	1	321	18	1
@@ -2729,7 +2729,7 @@ cy/pobl/john-thomas-pencerdd-gwalia	5586	21	0	0	3	268	15	1
 cy/pobl/john-trefor	5550	22	0	0	4	279	14	1
 cy/pobl/john-viriamu-jones	4954	22	0	0	3	312	16	1
 cy/pobl/john-williams-ab-ithel	6100	31	2	0	3	332	13	1
-cy/pobl/john-williams-archbishop	2824	26	0	0	4	112	19	1
+cy/pobl/john-williams-archbishop	6596	28	0	0	4	364	20	1
 cy/pobl/john-wynn-gwydir	6060	33	5	0	4	258	20	1
 cy/pobl/johnny-owen	5856	25	0	0	3	441	18	1
 cy/pobl/jonathan-roose	7155	36	0	0	2	343	21	1
@@ -3064,7 +3064,7 @@ cy/pobl/theophilus-evans	6322	39	1	0	6	210	24	1
 cy/pobl/theophilus-jones	6092	33	4	0	3	177	19	1
 cy/pobl/thomas-bushell	3146	25	0	0	3	158	21	1
 cy/pobl/thomas-button	6064	36	0	0	4	222	28	1
-cy/pobl/thomas-charles	4120	30	0	0	4	144	32	1
+cy/pobl/thomas-charles	6676	32	0	0	4	288	33	1
 cy/pobl/thomas-coke	8491	34	0	0	4	328	15	1
 cy/pobl/thomas-gee	3632	30	0	0	3	139	20	1
 cy/pobl/thomas-johnes	5740	25	0	0	4	266	17	1
@@ -3693,7 +3693,7 @@ cy/trefi/beaumaris	7742	38	0	0	4	321	17	1
 cy/trefi/beddgelert	3461	26	1	0	4	131	15	1
 cy/trefi/bethesda	4498	32	0	0	4	255	22	1
 cy/trefi/betws-y-coed	3578	24	0	0	4	171	15	1
-cy/trefi/blackwood	3685	29	0	0	4	137	18	1
+cy/trefi/blackwood	6113	30	0	0	4	250	18	1
 cy/trefi/blaenau-ffestiniog	6651	27	0	0	4	373	15	1
 cy/trefi/blaenavon	3784	25	0	0	4	222	13	1
 cy/trefi/bodelwyddan	3363	25	0	0	4	149	15	1
@@ -3886,7 +3886,7 @@ cy/trefi/st-asaph	7078	34	0	0	4	328	18	1
 cy/trefi/st-clears	5656	31	0	0	4	256	16	1
 cy/trefi/st-davids	3779	36	0	0	4	153	23	1
 cy/trefi/st-dogmaels	6301	29	0	0	4	307	17	1
-cy/trefi/st-donats	3587	23	0	0	4	138	14	1
+cy/trefi/st-donats	6101	25	0	0	4	234	14	1
 cy/trefi/st-fagans	6497	33	0	0	4	315	16	1
 cy/trefi/swansea	4225	47	0	0	4	152	39	1
 cy/trefi/talgarth	5152	31	0	0	4	177	15	1
@@ -3904,7 +3904,7 @@ cy/trefi/tregynon	3796	28	0	0	4	175	15	1
 cy/trefi/trehafod	3535	24	0	0	4	153	14	1
 cy/trefi/treharris	3000	25	0	0	4	130	14	1
 cy/trefi/treherbert	3109	27	0	0	4	122	15	1
-cy/trefi/trellech	3466	24	0	0	4	169	13	1
+cy/trefi/trellech	6118	25	0	0	4	310	13	1
 cy/trefi/treorchy	5899	28	0	0	4	259	14	1
 cy/trefi/tywyn	4229	27	0	0	4	211	12	1
 cy/trefi/usk	3839	25	0	0	4	168	15	1
@@ -3960,7 +3960,7 @@ en/ages/today	6472	116	0	0	5	28	112	1
 en/ages/tudor	6919	113	0	0	4	9	117	1
 en/battles/aber-tywi	4886	22	1	0	3	163	8	1
 en/battles/aberafan-castle-stormed	3960	24	2	0	3	129	8	1
-en/battles/aberconwy	4848	24	1	0	3	184	10	1
+en/battles/aberconwy	8957	30	1	0	3	376	11	1
 en/battles/aberffraw-laid-waste	3801	23	1	0	3	157	8	1
 en/battles/abergavenny	7067	26	1	0	3	300	10	1
 en/battles/abergwili	6783	35	2	0	3	285	11	1
@@ -4050,7 +4050,7 @@ en/battles/ewloe-coed-eulo	5574	24	1	0	3	183	10	1
 en/battles/ffinnant	4404	18	1	0	3	220	6	1
 en/battles/fishguard-the-last-invasion	5792	25	0	0	3	309	9	1
 en/battles/fitzroy-and-the-sir-galahad	3617	21	0	0	3	210	7	1
-en/battles/frontinus-and-the-silures	3520	23	1	0	3	122	7	1
+en/battles/frontinus-and-the-silures	8043	27	1	0	3	359	8	1
 en/battles/gaza-and-jerusalem	5677	23	1	0	3	182	5	1
 en/battles/gelli-carnant	4788	19	1	0	3	174	6	1
 en/battles/gerald-of-windsors-raid	4844	24	1	0	3	190	8	1
@@ -4246,7 +4246,7 @@ en/books/annales	7671	29	0	0	2	263	12	1
 en/books/bardd-cwsc	2872	23	0	0	8	81	7	1
 en/books/basingwerk	3051	22	0	0	4	99	9	1
 en/books/bible	3857	22	0	0	8	155	10	1
-en/books/black	3443	21	0	0	8	76	14	1
+en/books/black	6981	23	0	0	8	211	14	1
 en/books/boston	3379	21	0	0	3	143	8	1
 en/books/brut-brenhinedd	6863	27	0	0	8	217	12	1
 en/books/brut-tywysogion	6869	22	0	0	8	216	14	1
@@ -4271,7 +4271,7 @@ en/books/llyfr-ancr	8923	23	0	0	2	381	10	1
 en/books/martianus	5229	24	0	0	2	179	6	1
 en/books/myddfai	4373	23	0	0	2	143	8	1
 en/books/myvyrian	2682	18	0	0	8	53	9	1
-en/books/peniarth	3449	19	0	0	4	93	9	1
+en/books/peniarth	6079	23	0	0	4	211	9	1
 en/books/peniarth-16	5902	22	0	0	2	207	10	1
 en/books/peniarth-17	3227	22	0	0	3	100	8	1
 en/books/peniarth-28	3920	19	0	0	3	150	8	1
@@ -4650,7 +4650,7 @@ en/events/the-millennium-stadium	5734	27	0	0	2	330	11	1
 en/events/the-mills-of-the-west	3644	29	0	0	5	182	11	1
 en/events/the-miners-buy-tower	3466	27	0	0	2	207	11	1
 en/events/the-miners-strike	5783	37	0	0	4	261	12	1
-en/events/the-mines-royal-act-frees-the-mines-of-wales	4141	26	0	0	3	196	12	1
+en/events/the-mines-royal-act-frees-the-mines-of-wales	7123	28	0	0	3	350	12	1
 en/events/the-mirror-of-the-first-ages	5672	34	0	0	4	232	12	1
 en/events/the-mold-gold-cape	3686	26	0	0	4	182	11	1
 en/events/the-mumbles-railway	3689	29	0	0	3	245	13	1
@@ -4777,7 +4777,7 @@ en/kings/gwynedd	9788	67	0	0	8	301	21	1
 en/kings/meirionnydd	7057	28	0	0	8	302	7	1
 en/kings/powys	9684	60	0	0	6	322	15	1
 en/kings/rheged	5906	27	0	0	7	192	13	1
-en/kings/rhos	3808	22	0	0	8	135	9	1
+en/kings/rhos	6982	26	0	0	8	257	9	1
 en/kings/ystrad-clud	3094	28	0	0	7	96	10	1
 en/legends/afanc	6061	23	0	0	1	231	12	1
 en/legends/arthur	6602	28	0	0	5	236	12	1
@@ -6008,7 +6008,7 @@ en/people/gwyn-ap-nudd	5020	29	0	0	4	121	57	1
 en/people/gwyn-nicholls	7532	40	0	0	3	526	17	1
 en/people/gwyn-sant	6225	30	1	0	1	203	15	1
 en/people/gwyn-thomas	5402	34	0	0	1	255	17	1
-en/people/gwyndaf-hen	4927	17	0	0	1	203	6	1
+en/people/gwyndaf-hen	7914	22	0	0	1	314	6	1
 en/people/gwynen	3188	22	0	0	1	110	9	1
 en/people/gwyneth-jones	6150	27	2	0	7	415	18	1
 en/people/gwyneth-lewis	4329	24	0	0	1	321	18	1
@@ -6126,7 +6126,7 @@ en/people/john-thomas-pencerdd-gwalia	6381	21	0	0	3	268	15	1
 en/people/john-trefor	5950	22	0	0	4	279	14	1
 en/people/john-viriamu-jones	5246	22	0	0	3	312	16	1
 en/people/john-williams-ab-ithel	6762	31	2	0	3	332	13	1
-en/people/john-williams-archbishop	3356	26	0	0	4	112	19	1
+en/people/john-williams-archbishop	7239	28	0	0	4	364	20	1
 en/people/john-wynn-gwydir	6708	33	5	0	4	258	20	1
 en/people/johnny-owen	5917	25	0	0	3	441	18	1
 en/people/jonathan-roose	7332	36	0	0	2	343	21	1
@@ -6461,7 +6461,7 @@ en/people/theophilus-evans	6974	39	1	0	6	210	24	1
 en/people/theophilus-jones	6926	33	4	0	3	177	19	1
 en/people/thomas-bushell	3315	25	0	0	3	158	21	1
 en/people/thomas-button	6499	36	0	0	4	222	28	1
-en/people/thomas-charles	4271	30	0	0	4	144	32	1
+en/people/thomas-charles	6927	32	0	0	4	288	33	1
 en/people/thomas-coke	8882	34	0	0	4	328	15	1
 en/people/thomas-gee	3836	30	0	0	3	139	20	1
 en/people/thomas-johnes	6133	25	0	0	4	266	17	1
@@ -6751,7 +6751,7 @@ en/places/east-orchard-castle	6643	28	0	0	9	409	10	1
 en/places/eigiau	4161	30	0	0	7	236	10	1
 en/places/elan	3694	29	0	0	6	159	14	1
 en/places/electric-mountain	6299	35	0	0	7	474	8	1
-en/places/eliseg	6604	34	1	0	7	281	15	1
+en/places/eliseg	8520	36	1	0	7	392	15	1
 en/places/enlli	9642	48	0	0	7	443	21	1
 en/places/epynt	7960	46	0	0	7	356	21	1
 en/places/erddig	3496	28	0	0	4	219	8	1
@@ -7608,7 +7608,7 @@ en/towns/beaumaris	8079	38	0	0	4	321	17	1
 en/towns/beddgelert	3703	26	1	0	4	131	15	1
 en/towns/bethesda	4658	32	0	0	4	255	22	1
 en/towns/betws-y-coed	3769	24	0	0	4	171	15	1
-en/towns/blackwood	3804	29	0	0	4	137	18	1
+en/towns/blackwood	6388	30	0	0	4	250	18	1
 en/towns/blaenau-ffestiniog	6781	27	0	0	4	373	15	1
 en/towns/blaenavon	4117	25	0	0	4	222	13	1
 en/towns/bodelwyddan	3540	25	0	0	4	149	15	1
@@ -7801,7 +7801,7 @@ en/towns/st-asaph	7512	34	0	0	4	328	18	1
 en/towns/st-clears	5906	31	0	0	4	256	16	1
 en/towns/st-davids	4081	36	0	0	4	153	23	1
 en/towns/st-dogmaels	6766	29	0	0	4	307	17	1
-en/towns/st-donats	3715	23	0	0	4	138	14	1
+en/towns/st-donats	6453	25	0	0	4	234	14	1
 en/towns/st-fagans	7020	33	0	0	4	315	16	1
 en/towns/swansea	4318	47	0	0	4	152	39	1
 en/towns/talgarth	5543	31	0	0	4	177	15	1
@@ -7819,7 +7819,7 @@ en/towns/tregynon	4036	28	0	0	4	175	15	1
 en/towns/trehafod	3632	24	0	0	4	153	14	1
 en/towns/treharris	3068	25	0	0	4	130	14	1
 en/towns/treherbert	3246	27	0	0	4	122	15	1
-en/towns/trellech	3522	24	0	0	4	169	13	1
+en/towns/trellech	6367	25	0	0	4	310	13	1
 en/towns/treorchy	6582	28	0	0	4	263	14	1
 en/towns/tywyn	4533	27	0	0	4	211	12	1
 en/towns/usk	4250	25	0	0	4	168	15	1

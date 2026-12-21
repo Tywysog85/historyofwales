@@ -1893,3 +1893,50 @@ TC51S = {"place-tymawrwybrnant.html": "Tŷ Mawr Wybrnant: man geni’r gŵr a ro
          "event-the-taff-vale-railway.html": "Rheilffordd Cwm Taf: lein Brunel, glo’r cymoedd ac achos 1901"}
 assert all(len(v) <= 65 for v in list(T51S.values()) + list(TC51S.values()))
 T.update(T51S); TC.update(TC51S)
+
+# T52S: visited/searched pages of 21 Dec 2026 (Ifan "Check"), grown pages and name-only titles
+T52S = {"book-black.html": "The Black Book of Carmarthen: Oldest Book in Cymraeg, c.1250",
+        "book-peniarth.html": "The Peniarth Manuscripts: Hengwrt, Robert Vaughan and the NLW",
+        "place-eliseg.html": "Pillar of Eliseg: Cyngen’s Cross for the Kings of Powys",
+        "person-gwyndaf-hen.html": "Saint Gwyndaf Hen: Son of Emyr Llydaw and the Two Llanwndas",
+        "town-trellech.html": "Trellech: The Lost Medieval Iron Town of Monmouthshire",
+        "town-st-donats.html": "St Donat’s: The Stradlings’ Castle and Atlantic College",
+        "town-blackwood.html": "Blackwood: Chartist Town of the Sirhowy Valley and Islwyn",
+        "person-thomas-charles.html": "Thomas Charles of Bala: Sunday Schools, Mary Jones and the Bible",
+        "person-john-williams-archbishop.html": "Archbishop John Williams (1582–1650): Conwy’s Lord Keeper",
+        "battle-aberconwy.html": "Battle of Aberconwy, 1194: Llywelyn Fawr’s First Victory",
+        "battle-frontinus-and-the-silures.html": "Frontinus and the Silures, AD 74: Rome’s Long War in Gwent",
+        "event-the-mines-royal-act-frees-the-mines-of-wales.html": "Mines Royal Act 1693: How the Mines of Wales Were Freed",
+        "place-dinasbran.html": "Castell Dinas Brân: The Princes of Powys Fadog Above Llangollen",
+        "battle-morfa-rhuddlan.html": "Morfa Rhuddlan, 796: Caradog of Gwynedd and the Lament",
+        "event-madog-ap-llywelyns-revolt.html": "Madog ap Llywelyn’s Revolt, 1294: The Rising Across Wales"}
+TC52S = {"book-black.html": "Llyfr Du Caerfyrddin: y llyfr hynaf yn Gymraeg, tua 1250",
+         "book-peniarth.html": "Llawysgrifau Peniarth: Hengwrt, Robert Vaughan a’r Llyfrgell",
+         "place-eliseg.html": "Colofn Eliseg: croes Cyngen i frenhinoedd Powys",
+         "person-gwyndaf-hen.html": "Gwyndaf Hen Sant: mab Emyr Llydaw, nawddsant y ddwy Lanwnda",
+         "town-trellech.html": "Tryleg (Trellech): tref haearn goll yr Oesoedd Canol",
+         "town-st-donats.html": "Sain Dunwyd: castell y Stradlingiaid a Choleg yr Iwerydd",
+         "town-blackwood.html": "Coed-duon: tref y Siartwyr yng Nghwm Sirhywi ac Islwyn",
+         "person-thomas-charles.html": "Thomas Charles o’r Bala: yr ysgolion Sul, Mari Jones a’r Beibl",
+         "person-john-williams-archbishop.html": "Yr Archesgob John Williams (1582–1650): Ceidwad y Sêl o Gonwy",
+         "battle-aberconwy.html": "Brwydr Aberconwy, 1194: buddugoliaeth gyntaf Llywelyn Fawr",
+         "battle-frontinus-and-the-silures.html": "Frontinus a’r Silwriaid, 74 OC: rhyfel hir Rhufain yng Ngwent",
+         "event-the-mines-royal-act-frees-the-mines-of-wales.html": "Deddf y Mwynfeydd Brenhinol 1693: rhyddhau mwynfeydd Cymru",
+         "place-dinasbran.html": "Castell Dinas Brân: tywysogion Powys Fadog uwch Llangollen",
+         "place-eliseg.html": "Colofn Eliseg: croes Cyngen i frenhinoedd Powys",
+         "event-madog-ap-llywelyns-revolt.html": "Gwrthryfel Madog ap Llywelyn, 1294: codi ar draws Cymru",
+         "place-stadiwm.html": "Hanes Stadiwm Principality: cartref rygbi Cymru",
+         "place-llanrhaeadr.html": "Llanrhaeadr-ym-Mochnant: William Morgan a’r Beibl Cymraeg",
+         "place-brecon-castle.html": "Castell Aberhonddu: Bernard de Neufmarché a Brycheiniog",
+         "legend-dwynwen.html": "Dydd Santes Dwynwen, 25 Ionawr: nawddsant cariadon Cymru",
+         "legend-pwyll.html": "Pwyll a Rhiannon: Cainc Gyntaf y Mabinogi",
+         "place-parclebreos.html": "Siambr gladdu Parc le Breos, Gŵyr: beddrod 5,800 oed",
+         "place-dinlligwy.html": "Din Lligwy, Môn: pentref caerog o oes y Rhufeiniaid",
+         "place-deganwy.html": "Degannwy: llys Maelgwn Gwynedd uwchben afon Conwy",
+         "place-pentreifan.html": "Pentre Ifan: beddrod cerrig mawr y Preseli",
+         "book-brut-brenhinedd.html": "Brut y Brenhinedd: hanes Cymraeg brenhinoedd Prydain",
+         "book-llanbeblig.html": "Llyfr Oriau Llanbeblig: llyfr gweddi lliwgar Caernarfon",
+         "kings-rhos.html": "Brenhinoedd a Thywysogion Rhos: Maelgwn a llys Degannwy",
+         "battle-morfa-rhuddlan.html": "Morfa Rhuddlan, 796: Caradog o Wynedd a’r alaw alar"}
+assert all(len(v) <= 65 for v in list(T52S.values()) + list(TC52S.values()))
+T.update(T52S); TC.update(TC52S)
