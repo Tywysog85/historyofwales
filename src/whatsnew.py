@@ -9,6 +9,14 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-21", "New Long Read: The Arthurian Dynasty", "Erthygl Newydd: Llinach Arthur",
+     "Arthur’s Glamorgan ancestors king by king, from the numbered line of the old kings of Morgannwg to Iestyn, as Wilson and Blackett trace them, with a companion page on St Gildas and the saints of Arthur’s age.",
+     "Hynafiaid Arthur ym Morgannwg fesul brenin, o linach rifedig hen frenhinoedd Morgannwg hyd Iestyn, fel yr olrheinia Wilson a Blackett hwy, gydag erthygl gydymaith am Sant Gildas a saint oes Arthur.",
+     "story-arthurian-dynasty-glamorgan.html"),
+    ("2026-12-21", "New Long Read: Pen-y-gaer Roman Fort", "Erthygl Newydd: Caer Rufeinig Pen-y-gaer",
+     "The Roman fort and village by Bwlch on the road from Brecon to Abergavenny, and what the digs of 2006 to 2012 found there.",
+     "Y gaer Rufeinig a’r pentref ger Bwlch ar y ffordd o Aberhonddu i’r Fenni, a’r hyn a gafwyd yno yng nghloddiadau 2006 i 2012.",
+     "story-pen-y-gaer-roman-fort.html"),
     ("2026-12-21", "Stomach, Bowels and Worms: Cures of the Physicians of Myddfai", "Stumog, Coluddion a Llyngyr: Meddyginiaethau Myddfai",
      "A new long read in the Welsh Remedies section: how the Physicians of Myddfai treated the stomach, the bowels and worms, from centaury for the appetite and sloes for dysentery to a clyster named for Rhiwallon himself, with the stomach cures of later Welsh country life.",
      "Erthygl newydd yn yr adran Meddyginiaethau Cymreig: sut y triniai Meddygon Myddfai y stumog, y coluddion a llyngyr, o’r canri at chwant bwyd ac eirin duon bach rhag y gwaedlif i chwistrell a enwir ar ôl Rhiwallon ei hun, gyda meddyginiaethau stumog cefn gwlad Cymru.",
@@ -3697,6 +3705,7 @@ GROUPS = {
     "2026-12-17|person-saints-of-gower-and-glamorgan.html": ['people/saints-of-gower-and-glamorgan', 'people/saints-of-cardiff-and-gwent', 'people/saints-of-north-pembrokeshire', 'people/saints-of-dyffryn-clwyd', 'people/saints-of-llandeilo-fawr'],
     '2026-12-16|person-nansi-richards.html': ['people/cledwyn-hughes', 'people/nansi-richards', 'people/wynford-vaughan-thomas', 'people/owain-ap-cadwgan', 'places/plas-newydd-anglesey', 'places/aberconwy-house'],
     "place-roch-castle.html": ['places/roch-castle', 'places/st-clears-castle', 'places/rhayader-castle'],
+    "story-arthurian-dynasty-glamorgan.html": ['long-reads/arthurian-dynasty-glamorgan', 'long-reads/saints-of-arthurs-age'],
     "story-welsh-manors-hay-pencelli.html": ['long-reads/welsh-manors-hay-pencelli', 'long-reads/breconshire-commons-enclosure', 'long-reads/gilwern-llanelly-hill'],
     "story-gwenllian-morgan.html": ['long-reads/gwenllian-morgan', 'long-reads/evan-jones-tyn-y-pant', 'long-reads/brecon-priory-woollen-mill', 'long-reads/meredith-jones-mapmaker', 'long-reads/deiniol-williams', 'people/thomas-coke'],
     "story-welsh-art-of-war.html": ['long-reads/welsh-medieval-towns', 'long-reads/great-church-rebuilding', 'long-reads/chronicler-of-cwmhir', 'long-reads/welsh-art-of-war', 'long-reads/old-fields-of-north-wales'],
