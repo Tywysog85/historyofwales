@@ -24,7 +24,7 @@ STORY = dict(id="welsh-presidents", era="modern", art="ship", mins=11,
          ("story-patrick.html", "Saint Patrick, the Briton from Wales", "Sant Padrig, y Brython o Gymru")],
   en="The presidents of America with Welsh roots",
   cy="Arlywyddion America o dras Gymreig",
-  sumEn="Thomas Jefferson recorded a family tradition that his ancestor came from near Yr Wyddfa (Snowdon). Lists say anywhere from five to seventeen presidents had Welsh roots. Here is what the records show, president by president, and my honest count.",
+  sumEn="Thomas Jefferson recorded a family tradition that his ancestor came from near Yr Wyddfa. Lists say anywhere from five to seventeen presidents had Welsh roots. Here is what the records show, president by president, and my honest count.",
   sumCy="Cofnododd Thomas Jefferson draddodiad teuluol fod ei gyndad wedi dod o gyffiniau’r Wyddfa. Mae rhestrau’n dweud bod rhwng pump a dau ar bymtheg o arlywyddion o dras Gymreig. Dyma beth y mae’r cofnodion yn ei ddangos, fesul arlywydd, a’m cyfrif gonest i.",
   pEn=[
    "In January 1821, at the age of seventy-seven, Thomas Jefferson sat down at Monticello to write the story of his life. The man who wrote the Declaration of Independence and served as the third president of the United States began with his family, and the very first thing he wrote about them was this: ‘The tradition in my father’s family was that their ancestor came to this country from Wales, and from near the mountain of Snowdon, the highest in Gr. Br.’[[cite:usp-jeff-auto]]",

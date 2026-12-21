@@ -209,7 +209,7 @@ WIRE = {
                "The doubled dynasties of Egypt, the two Helens and the date of the war.",
                "Llinachau dwbl yr Aifft, y ddwy Helen a dyddiad y rhyfel.", _CYM + "98"),
               (_B, "Alan Wilson and Baram Blackett", "Bronwen and the Flood", "Cymroglyphics",
-               "Their reading of the tale of Branwen, with the migration led by Brutus about 504 BC.",
+               "Their reading of the text of Branwen, with the migration led by Brutus about 504 BC.",
                "Eu darlleniad o stori Branwen, gydag ymfudiad Brutus tua 504 CC.", _CYM + "97"),
               (_O, "Peter Roberts (trans.)", "The Chronicle of the Kings of Britain (Brut Tysilio)", "London, 1811",
                "The Brut with Dares Phrygius from the Book of Basingwerke and an index of the reigns. Free to read.",

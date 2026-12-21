@@ -805,7 +805,7 @@ for _p, (_bid, _cid) in {"text-dares.html": ("red-book-histories", "dares-1"), "
 TOP_FIRST = {"legend-pwyll.html": ("mabinogion", "pwyll"), "legend-branwen.html": ("mabinogion", "branwen"),
              "legend-manawydan.html": ("mabinogion", "manawydan"), "legend-blodeuwedd.html": ("mabinogion", "math"),
              "legend-culhwch.html": ("mabinogion", "culhwch"), "legend-lludd.html": ("mabinogion", "lludd"),
-             "legend-macsen.html": ("mabinogion", "macsen"), "legend-owain.html": ("mabinogion", "owain"),
+             "legend-macsen.html": ("mabinogion", "macsen"),
              "legend-taliesin.html": ("mabinogion", "taliesin")}
 TOP_MORE = {
     "laws.html": ("cyfraith-hywel", None), "event-the-laws-of-hywel-dda.html": ("cyfraith-hywel", None),
@@ -860,6 +860,12 @@ def _the(t):
     return "the " + t[4:] if t.startswith("The ") else t
 
 
+# a button whose chapter holds more than the page's own story gets its own words (audit 21 Dec 2026, E27: the Tylwyth Teg
+# chapter of Cymru Fu runs from Traddodiadau Eryri to Mân-gofion, so it is "more about", not "the full account")
+BTN_LABEL = {"legend-tylwyth.html": ("More about the Tylwyth Teg in the Library — Traddodiadau Eryri to Mân-gofion, from Cymru Fu",
+                                     "Rhagor am y Tylwyth Teg yn y Llyfrgell — Traddodiadau Eryri hyd Mân-gofion, o’r gyfrol Cymru Fu")}
+
+
 def read_btn(page):
     """The solid "Read it in full" button for a page of the site that tells of a book in the library ("" if none)."""
     hit = FOR_PAGE.get(page)
@@ -867,6 +873,8 @@ def read_btn(page):
         return ""
     b, c = hit
     b = dict(b, en=_the(b["en"]), cy=b["cy"][0].lower() + b["cy"][1:] if b["cy"].startswith("Y ") else b["cy"])
+    if c and page in BTN_LABEL:
+        return f'<a class="btn solid lib-go" href="{ch_href(b, c)}">{bi(*BTN_LABEL[page])} →</a> '
     if c:
         o_cy = "o’r " + b["cy"][2:] if b["cy"].startswith("y ") else "o " + b["cy"]
         return (f'<a class="btn solid lib-go" href="{ch_href(b, c)}">{bi("Read it in full in the library: " + c["en"] + ", from " + b["en"], "Darllen yn llawn yn y llyfrgell: " + c["cy"] + ", " + o_cy)} →</a> ')

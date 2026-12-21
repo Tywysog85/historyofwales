@@ -200,6 +200,9 @@ FIRSTS.update({
 })
 
 # Firsts that belong to a place or to the nation rather than to one person: (kind, year, titleEn, titleCy, textEn, textCy, link)
+# a first for western Europe, not the world (audit 21 Dec 2026, E13): its own badge, shown among the firsts for Wales
+FIRSTS["red-lady-of-paviland"] = ("europe",) + tuple(FIRSTS["red-lady-of-paviland"][1:])
+
 OTHER_FIRSTS = [
  ("world", 1804, "The first steam railway journey", "Y daith reilffordd stêm gyntaf",
   "At Penydarren in Merthyr Tydfil, Trevithick’s engine hauled ten tons of iron and seventy men to Abercynon: the first time a steam locomotive pulled a load on rails anywhere in the world.[[cite:g09-mw-trevithick]]",

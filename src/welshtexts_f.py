@@ -147,7 +147,7 @@ PAGES["greal"] = dict(pEn=[
     "## A Welsh book of knighthood",
     "The Welsh is some of the finest prose of the Middle Ages, rich and stately, and the translator gave the knights their Welsh names: Gwalchmai for Gawain, Peredur for Perceval, Cai for Kay. The book was kept at Hengwrt among the treasures of Robert Vaughan, and the Welsh scholar Robert Williams printed it with an English translation in 1876.[[cite:wt-dwb-rwilliams]]",
     "## The Grail in Wales",
-    "The Welsh had their own stories of a wondrous vessel long before the French romances, in the cauldron of the chief of Annwfn in the Book of Taliesin, and the tale of Peredur son of Efrog shares many adventures with the French story of the Grail. Y Seint Greal brought the great European story of the Grail into Welsh, and its knights joined the old heroes of the Island of Britain in the triads and in the twenty-four knights of Arthur’s court.[[cite:g01-mj-preiddeu,g71-wcd-peredur,g83-wcd-galath,wt-mj-knights]]",
+    "The Welsh had their own stories of a wondrous vessel long before the French romances, in the cauldron of the chief of Annwfn in the Book of Taliesin, and the text of Peredur son of Efrog shares many adventures with the French story of the Grail. Y Seint Greal brought the great European story of the Grail into Welsh, and its knights joined the old heroes of the Island of Britain in the triads and in the twenty-four knights of Arthur’s court.[[cite:g01-mj-preiddeu,g71-wcd-peredur,g83-wcd-galath,wt-mj-knights]]",
 ], pCy=[
     "|| Copïwyd | tua 1400, yn Llawysgrif Peniarth 11",
     "|| O | ddwy ramant Ffrangeg: y Queste del Saint Graal a Perlesvaus",
@@ -183,7 +183,7 @@ PAGES["bonedd"] = dict(pEn=[
     "|| Begins | Urien son of Cynfarch son of Meirchion son of Gorwst Lledlwm son of Ceneu son of Coel",
     "Bonedd Gwŷr y Gogledd, the Descent of the Men of the North, sets out the family lines of the British kings who ruled between the Clyde and the Pennines in the sixth century, the age of Arthur and of the first poets. Its oldest copy is in Peniarth MS 45, of the thirteenth century.[[cite:ho-bonedd,wt-mj-bonedd]]",
     "## The heroes of the North",
-    "Almost every hero of the Old North is here. Urien of Rheged, the patron of Taliesin, and Llywarch Hen, the old poet-warrior, both descend from Coel Hen. So do Clydno Eiddyn, Pabo Post Prydain and his sons, Peredur son of Eliffer, and Gwenddolau son of Ceidio, the lord of Myrddin. Rhydderch the Generous, Elffin son of Gwyddno, the patron of Taliesin in the tale, and Elidir Mwynfawr descend from Dyfnwal Hen.[[cite:wt-mj-bonedd]]",
+    "Almost every hero of the Old North is here. Urien of Rheged, the patron of Taliesin, and Llywarch Hen, the old poet-warrior, both descend from Coel Hen. So do Clydno Eiddyn, Pabo Post Prydain and his sons, Peredur son of Eliffer, and Gwenddolau son of Ceidio, the lord of Myrddin. Rhydderch the Generous, Elffin son of Gwyddno, the patron of Taliesin in the text, and Elidir Mwynfawr descend from Dyfnwal Hen.[[cite:wt-mj-bonedd]]",
     "## The three hundred",
     "In the middle of the list stands a line of praise for the three great families: the three hundred swords of the Cynferchyn, the three hundred shields of the Cynwydion and the three hundred spears of the Coeling, who never failed on any errand they went on together.[[cite:wt-mj-bonedd]]",
 ], pCy=[

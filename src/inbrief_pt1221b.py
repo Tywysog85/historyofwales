@@ -3,7 +3,7 @@
 
 BRIEF = {
     'text-mostyn.html': dict(
-        en='Mostyn MS 117, written in the last quarter of the thirteenth century by the scribe of the Book of Taliesin, keeps Geoffrey of Monmouth’s history in Welsh and two pages of royal pedigrees: the line of Llywelyn ap Gruffudd back through Merfyn Frych, Rhodri Mawr’s father, and Maelgwn Gwynedd to Beli Mawr, and the line of the Lord Rhys back through Hywel Dda and Rhodri Mawr to Merfyn Frych.',
+        en='Mostyn MS 117, written in the last quarter of the thirteenth century by the scribe of the Book of Taliesin, keeps Geoffrey of Monmouth’s history in Cymraeg and two pages of royal pedigrees: the line of Llywelyn ap Gruffudd back through Merfyn Frych, Rhodri Mawr’s father, and Maelgwn Gwynedd to Beli Mawr, and the line of the Lord Rhys back through Hywel Dda and Rhodri Mawr to Merfyn Frych.',
         cy='Mae Llawysgrif Mostyn 117, a ysgrifennwyd yn chwarter olaf y drydedd ganrif ar ddeg gan gopïydd Llyfr Taliesin, yn cadw hanes Sieffre o Fynwy yn Gymraeg a dwy dudalen o achau brenhinol: llinach Llywelyn ap Gruffudd yn ôl drwy Ferfyn Frych, tad Rhodri Mawr, a Maelgwn Gwynedd at Feli Mawr, a llinach yr Arglwydd Rhys yn ôl drwy Hywel Dda a Rhodri Mawr at Ferfyn Frych.',
         about=dict(jobTitle=None, events=[('Mostyn MS 117 marked with the arms and signature of Thomas Mostyn', '1744', 'Gloddaeth'), ('J. Gwenogvryn Evans describes Mostyn MS 117', '1898', None)], alternateName=None, homeLocation=None)),
     'text-branhorn.html': dict(

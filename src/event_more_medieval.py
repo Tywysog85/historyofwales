@@ -105,7 +105,7 @@ ADD["The Book of Llandaf"] = dict(en=[
     "## Its later life",
     "In the seventeenth century the book came to Robert Davies of Llanerch and Gwysaney. In 1696 he had it, ‘having suffered the injuries of time’, given a new cover, and the words and the date are set out in small brass nails on the front board. It passed to his heirs, and in 1893 it was still at Gwysaney.[[cite:g04-evans-llandav-pref]]",
     "## Braint Teilo",
-    "Braint Teilo, the privilege of Teilo, is written in Welsh, and Gwenogvryn Evans held that neither Geoffrey of Monmouth nor anyone of his time could have written the Welsh of the Privilege or of the boundaries.[[cite:g07-evans-llandav]]",
+    "Braint Teilo, the privilege of Teilo, is written in Welsh, and Gwenogvryn Evans held that neither Geoffrey of Monmouth nor anyone of his time could have written the Cymraeg of the Privilege or of the boundaries.[[cite:g07-evans-llandav]]",
     "## The kings in its charters",
     "The charters record the gifts of the kings of Gwent and Glywysing.[[cite:llandav-text]] Among the kings they name is Athrwys ap Meurig, king of Gwent and Glywysing, whom Welsh tradition holds to have been King Arthur.[[cite:llandav-text,holy-kingdom]]",
     "## Bishop Urban’s church",

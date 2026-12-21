@@ -87,6 +87,9 @@ CLOSE_Q = "’”"
 
 def title_case_html(inner):
     """Title-case the words of one heading's inner HTML, keeping tags, Welsh, italics and quotes as they are."""
+    # an encoded apostrophe before a small letter is part of the word ("Robert&#39;s"), never a word break that makes "Robert'S"
+    # (audit 21 Dec 2026, E53)
+    inner = re.sub(r"&(?:#39|#x27|apos);(?=[a-z])", "'", inner)
     tokens = []      # [text, eligible] for text runs; tags kept as [tag, None]
     stack = []       # skip flags of open tags
     pos = 0

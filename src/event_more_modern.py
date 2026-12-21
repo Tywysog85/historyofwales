@@ -1641,7 +1641,7 @@ ADD["Bomb at the Temple of Peace"] = dict(en=[
     "## Bombed again",
     "It was not the last attack. The Temple was bombed again in 1968 by nationalists opposed to the investiture, and an appeal was raised to restore the building.[[cite:g16-bbc-temple75,temple-wcia]]",
     "## The Temple today",
-    "At the end of 2017 Cardiff University bought the building, and the Welsh Centre for International Affairs, there since it first opened, stays on as its guardian.[[cite:g16-wo-templesold,g16-coflein-temple]] The Temple has even had a part in Doctor Who, as a space station of the future and as ancient Pompeii.[[cite:g16-bbc-temple75]]",
+    "At the end of 2017 Cardiff University bought the building, and the Welsh Centre for International Affairs, founded in 1973 and called Cymru Global since 2025, stays on as its guardian.[[cite:g16-wo-templesold,g16-coflein-temple]] The Temple has even had a part in Doctor Who, as a space station of the future and as ancient Pompeii.[[cite:g16-bbc-temple75]]",
 ], cy=[
     "## Heddwch ac iechyd",
     "Roedd gan yr Arglwydd Davies ddau achos mewn golwg, ymgyrch Cymru yn erbyn y diciâu a’r groesgad dros heddwch byd. Yn 1911, gyda’i chwiorydd Gwendoline a Margaret Davies o Gregynog, roedd wedi sefydlu Cymdeithas Goffa Genedlaethol Gymreig y Brenin Edward VII, a gododd sanatoria ac ysbytai ledled Cymru, ac roedd yn un o sylfaenwyr Undeb Cynghrair y Cenhedloedd. Codwyd yr adeilad ar gyfer y ddau, a phan gwblhawyd Teml Heddwch ac Iechyd ym mis Tachwedd 1938, gwireddwyd un o’i uchelgeisiau mawr.[[cite:g16-dwb-lorddavies,g16-wo-templesold]]",
@@ -1654,7 +1654,7 @@ ADD["Bomb at the Temple of Peace"] = dict(en=[
     "## Bom arall",
     "Nid hwnnw oedd yr ymosodiad olaf. Bomiwyd y Deml eto yn 1968 gan genedlaetholwyr a wrthwynebai’r arwisgo, a chodwyd apêl i adfer yr adeilad.[[cite:g16-bbc-temple75,temple-wcia]]",
     "## Y Deml heddiw",
-    "Ar ddiwedd 2017 prynodd Prifysgol Caerdydd yr adeilad, ac mae Canolfan Materion Rhyngwladol Cymru, a fu yno ers iddo agor gyntaf, yn aros yn warcheidwad arno.[[cite:g16-wo-templesold,g16-coflein-temple]] Cafodd y Deml ran yn Doctor Who hyd yn oed, fel gorsaf ofod y dyfodol ac fel Pompeii gynt.[[cite:g16-bbc-temple75]]",
+    "Ar ddiwedd 2017 prynodd Prifysgol Caerdydd yr adeilad, ac mae Canolfan Materion Rhyngwladol Cymru, a sefydlwyd yn 1973 ac a elwir yn Cymru Global ers 2025, yn aros yn warcheidwad arno.[[cite:g16-wo-templesold,g16-coflein-temple]] Cafodd y Deml ran yn Doctor Who hyd yn oed, fel gorsaf ofod y dyfodol ac fel Pompeii gynt.[[cite:g16-bbc-temple75]]",
 ])
 
 # ---------------------------------------------------------------- Investiture at Caernarfon

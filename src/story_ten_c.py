@@ -282,7 +282,7 @@ _c("stenc-bran-b", ("DWB, Hopcyn ap Tomas", "Y Bywgraffiadur, Hopcyn ap Tomas"),
 ADD["bran"] = dict(
     en=[
         "## The Two Books That Kept Brân’s Story",
-        "Everything we know of Brân, the bridge and the wondrous head comes down to us through two great books written in Wales in the 1300s and around 1400. Without them the Second Branch, the tale of Branwen daughter of Llŷr, would be lost.",
+        "Everything we know of Brân, the bridge and the wondrous head comes down to us through two great books written in Wales in the 1300s and around 1400. Without them the Second Branch, the text of Branwen daughter of Llŷr, would be lost.",
         "The older is Llyfr Gwyn Rhydderch, the White Book of Rhydderch, now kept in the National Library of Wales at Aberystwyth as Peniarth Manuscript 4. "
         "It is a book that has suffered with the years. Many of its leaves are missing. Some of them were not lost at all but strayed into another volume, and they now form part of Peniarth Manuscript 12: they hold the Historical Triads, the old triads of the Island of Britain, along with poetry.[[cite:stenc-bran-a]]",
         "Other leaves of the White Book were still there in February 1573, when a Welsh copyist named Richard Langford sat down to save them. He wrote that he copied them “in a good light where the sun shone”, and that even so he had to strain his eyes, “because the writing was both so dark and old”. "

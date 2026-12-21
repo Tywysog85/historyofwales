@@ -23,7 +23,7 @@ NAMES = [
     ("Sir Forgannwg", "Glamorgan"), ("Bro Morgannwg", "Vale of Glamorgan"),
     # towns, cities and villages
     ("Dinbych-y-pysgod", "Tenby"), ("Dinbych-y-Pysgod", "Tenby"), ("Caerdydd", "Cardiff"), ("Abertawe", "Swansea"), ("Llandaf", "Llandaff"),
-    ("Casnewydd", "Newport"), ("Caerfyrddin", "Carmarthen"), ("Aberhonddu", "Brecon"), ("Aberteifi", "Cardigan"), ("Caergybi", "Holyhead"),
+    ("Casnewydd Bach", "Little Newcastle"), ("Casnewydd", "Newport"), ("Caerfyrddin", "Carmarthen"), ("Aberhonddu", "Brecon"), ("Aberteifi", "Cardigan"), ("Caergybi", "Holyhead"),
     ("Dinbych", "Denbigh"), ("Abergwaun", "Fishguard"), ("Hwlffordd", "Haverfordwest"), ("Penfro", "Pembroke"), ("Trefynwy", "Monmouth"),
     ("Y Fenni", "Abergavenny"), ("Cas-gwent", "Chepstow"), ("Wrecsam", "Wrexham"), ("Yr Wyddgrug", "Mold"), ("Tyddewi", "St Davids"),
     ("Llanelwy", "St Asaph"), ("Caerllion", "Caerleon"), ("Llanilltud Fawr", "Llantwit Major"), ("Cydweli", "Kidwelly"),

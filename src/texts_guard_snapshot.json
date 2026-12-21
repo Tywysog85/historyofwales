@@ -275,7 +275,7 @@
 "rows": [
 "|| Cadwyd | mewn copi a argraffwyd yn y Myvyrian Archaiology of Wales, 1801",
 "|| Ffurf | chwedl ryddiaith fer, gyda’r englynion a ganwyd yn y frwydr",
-"|| Form | a short prose tale, with the englynion sung at the battle",
+"|| Form | a short prose text, with the englynion sung at the battle",
 "|| Kept | in a copy printed in the Myvyrian Archaiology of Wales, 1801",
 "|| People | Amaethon and Gwydion, sons of Dôn, Arawn king of Annwfn, and Brân",
 "|| Pobl | Amaethon a Gwydion, meibion Dôn, Arawn brenin Annwfn, a Brân"
@@ -442,7 +442,7 @@
 "!! wf-animals"
 ],
 "cites": {
-"wt-mj-animals": "1934bd7faa1f4121"
+"wt-mj-animals": "f850c6569f79e264"
 },
 "figs": {
 "wf-animals": "d04547a125f0d548"
@@ -960,7 +960,7 @@
 "arfon": {
 "bangs": [],
 "cites": {
-"wt-mj-arfon": "b94349547ce00413"
+"wt-mj-arfon": "ce1cfb029fcdd2d2"
 },
 "figs": {},
 "quotes": {
@@ -8274,7 +8274,7 @@
 "!! wf-eagle"
 ],
 "cites": {
-"wt-mj-animals": "1934bd7faa1f4121",
+"wt-mj-animals": "f850c6569f79e264",
 "wt-mj-eagle": "30366ff7628af697"
 },
 "figs": {
@@ -13356,8 +13356,8 @@
 "g1a-dwb-gellilyfdy": "75963ae1f54e4ffd",
 "g1a-math": "040108bf77e993af",
 "g1a-nation-stars": "ed739c67898943db",
-"wt-gwynn-jones": "d14e9cda76fcc131",
-"wt-mj-huan": "41a08691fa3dd661",
+"wt-gwynn-jones": "58e1c6854f5286e5",
+"wt-mj-huan": "de29c4d6a55eb922",
 "wt-nlw-pen112": "ca7b442a467b04e7"
 },
 "figs": {
@@ -13383,9 +13383,9 @@
 ]
 },
 "refs": [
-"0181aedfb25bf057",
 "479450e1bd3c508b",
 "4e3f2ac4ded203e8",
+"52ed6923c49894ec",
 "cf656dae74b99c4c"
 ],
 "rows": [
@@ -18008,8 +18008,8 @@
 ],
 "cites": {
 "lb-owen-ven": "38443c4e7c68a234",
-"wt-mj-arfon": "b94349547ce00413",
-"wt-mj-maelgwn": "ea112b7bf14aeec8"
+"wt-mj-arfon": "ce1cfb029fcdd2d2",
+"wt-mj-maelgwn": "1a56923eec4bd7c6"
 },
 "figs": {
 "wf-maelgwn": "0457ff9b5649f009"
@@ -18113,17 +18113,29 @@
 "!! ms-march"
 ],
 "cites": {
-"wt-mj-march": "3e8181ebbb3c8370"
+"wt-mj-lhuyd": "f0e71eb7470412e3",
+"wt-mj-march": "6c6ec064d0000477",
+"wt-mj-trystan": "ad910a876cc5fd7e"
 },
 "figs": {
 "ms-march": "a07a3df535932f7b"
 },
 "quotes": {
 "cy": [
-"Clustiau march i March ap Meirchion!"
+"Aeth ar gyrn a phibau",
+"Bet y march, bet y guythur, / Bet y gugaun cletyfrut. / Anoeth bid bet y arthur.",
+"Clustiau march i March ap Meirchion!",
+"Hawthorn, to you I speak, not to any vassal, Marc has horse’s ears.",
+"the lay that sire Dynadan made by kynge Marke, whyche was the worste lay that ever harper songe with harpe or with ony other instrument"
 ],
 "en": [
-"March son of Meirchion has horse’s ears!"
+"Bet y march, bet y guythur",
+"Blessed be the judgment and he who gave it!",
+"Hawthorn, to you I speak, not to any vassal, Marc has horse’s ears.",
+"March son of Meirchion has horse’s ears!",
+"That is gone on horns and pipes",
+"The grave of March, the grave of Gwythur, the grave of Gwgawn Gleddyvrudd; a mystery to the world, the grave of Arthur.",
+"the lay that sire Dynadan made by kynge Marke, whyche was the worste lay that ever harper songe with harpe or with ony other instrument"
 ]
 },
 "refs": [
@@ -19423,7 +19435,7 @@
 "!! ms-modron"
 ],
 "cites": {
-"wt-mj-modron": "86142a6551a663f6"
+"wt-mj-modron": "5b3d48f12d35e75f"
 },
 "figs": {
 "ms-modron": "d0dbc4611a72526d"
@@ -19654,7 +19666,7 @@
 "!! ms-myrddin-wyllt"
 ],
 "cites": {
-"wt-mj-myrddin": "0461b4505b11161a"
+"wt-mj-myrddin": "190974c057bbcf5e"
 },
 "figs": {
 "ms-myrddin-wyllt": "80fff53a7ee9c749"
@@ -19731,24 +19743,33 @@
 "oil": {
 "bangs": [],
 "cites": {
-"wt-hengwrt": "2ed0e173ce87a158",
-"wt-mj-oil": "b727ec84984083c5"
+"wt-hengwrt": "44e11fe5be11988b",
+"wt-mj-oil": "88de00113a90bbe1"
 },
 "figs": {},
 "quotes": {
 "cy": [
+"Llyma ddechreu stori yr olew bendigeid gwedi droi o lyfr lucas or Llading yn gymraeg",
+"Rex Walliae, princeps Wallensium",
 "o Ladin i Gymraeg",
 "ystyr yr Olew Bendigaid, wedi’i throi o lyfr Lucas, o Ladin i Gymraeg"
 ],
 "en": [
+"Llyma ddechreu stori yr olew bendigeid gwedi droi o lyfr lucas or Llading yn gymraeg",
+"Rex Walliae, princeps Wallensium",
+"descended from the line of the prophet David, and of Joseph of Arimathea by lineage",
 "from Latin into Welsh",
-"the account of the Blessed Oil, turned out of Lucas’s book, from Latin into Welsh"
+"that got their bread in their drink",
+"the account of the Blessed Oil, turned out of Lucas’s book, from Latin into Welsh",
+"the work of Llewelyn Offeiriad",
+"to St. Dubricius and all his successors in the church of Llandaff for ever",
+"until God sees good to show it"
 ]
 },
 "refs": [
-"39e256a10d86e952",
 "4e3f2ac4ded203e8",
-"72421b367b900d56"
+"72421b367b900d56",
+"dbb2a4e3f0ea6ba3"
 ],
 "rows": [
 "|| Cedwir yn | llawysgrifau Hengwrt, a argraffwyd gan Robert Williams yn 1892",
@@ -25208,7 +25229,7 @@
 ],
 "cites": {
 "wt-mj-pen54": "b13ad2b9833c12d7",
-"wt-mj-trystan": "adceb98a46df496f"
+"wt-mj-trystan": "ad910a876cc5fd7e"
 },
 "figs": {
 "trystan-fear": "9daf4867e5ebffda",
@@ -25223,11 +25244,11 @@
 "08bf9190efc6625f",
 "4e3f2ac4ded203e8",
 "72421b367b900d56",
-"acd0e0a0364a2d7a"
+"ee0f01a886b8a5bb"
 ],
 "rows": [
 "|| Ffurf | rhyddiaith, gydag englynion a leferir gan bobl y chwedl",
-"|| Form | prose, with englynion spoken by the people of the tale",
+"|| Form | prose, with englynion spoken by the people of the story",
 "|| People | Trystan son of Tallwch, Esyllt, March son of Meirchion, Arthur, Gwalchmai and Cai",
 "|| Pobl | Trystan fab Tallwch, Esyllt, March fab Meirchion, Arthur, Gwalchmai a Chai",
 "|| Written down | in the 1500s and 1600s, in several copies",

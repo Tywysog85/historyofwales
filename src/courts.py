@@ -821,7 +821,7 @@ COURTS = [
                      "Fy narlun i yw eu tai, y stryd a lleiniau’r caeau agored."])),
             dict(id="meadow", t=("Branwen’s wedding feast", "Gwledd briodas Branwen"), src=["g01-parker-branwen", "g11-guest-branwen"],
                  p=(["In the Second Branch of the Mabinogi, Bendigeidfran gives his sister Branwen in marriage to Matholwch, king of Ireland, and the wedding feast is held here at Aberffraw.[[cite:g01-parker-branwen,g11-guest-branwen]]",
-                     "The feast is held in tents, for no house could ever hold Bendigeidfran. And here Efnysien, angry that he was not asked, maimed the horses of the Irish: the start of the sorrow of the tale.[[cite:g01-parker-branwen,g11-guest-branwen]]"],
+                     "The feast is held in tents, for no house could ever hold Bendigeidfran. And here Efnysien, angry that he was not asked, maimed the horses of the Irish: the start of the sorrow of the text.[[cite:g01-parker-branwen,g11-guest-branwen]]"],
                     ["Yn Ail Gainc y Mabinogi, mae Bendigeidfran yn rhoi ei chwaer Branwen yn wraig i Fatholwch, brenin Iwerddon, a chynhelir y wledd briodas yma yn Aberffraw.[[cite:g01-parker-branwen,g11-guest-branwen]]",
                      "Cynhelir y wledd mewn pebyll, gan na allai’r un tŷ fyth ddal Bendigeidfran. Ac yma yr anffurfiodd Efnysien, yn ddig na ofynnwyd iddo, feirch y Gwyddyl: dechrau tristwch y chwedl.[[cite:g01-parker-branwen,g11-guest-branwen]]"])),
             dict(id="shore", t=("The dunes and the bay", "Y twyni a’r bae"), src=["g10-coflein-aberffraw", "g30-brut-ithel"],

@@ -408,7 +408,7 @@ PAGES["arthur-circle"] = L(
      "The poems of the Book of Taliesin about Arthur, Uthr and the Spoils of Annwfn, in Welsh and English.",
      "Cerddi Llyfr Taliesin am Arthur, Uthr a Phreiddeu Annwfn, yn Gymraeg ac yn Saesneg."),
     (B, "Rachel Bromwich and D. Simon Evans (eds)", "Culhwch and Olwen: An Edition and Study of the Oldest Arthurian Tale", "University of Wales Press, 1992",
-     "The tale with full notes on every one of Arthur’s warriors.", "Y chwedl gyda nodiadau llawn ar bob un o ryfelwyr Arthur."),
+     "The text with full notes on every one of Arthur’s warriors.", "Y chwedl gyda nodiadau llawn ar bob un o ryfelwyr Arthur."),
     (B, "P. C. Bartrum", "A Welsh Classical Dictionary: People in History and Legend up to about A.D. 1000", "National Library of Wales, 1993",
      "Every person of early Welsh history and story, from the pedigrees, Lives, poems and stories.", "Pob person o hanes a chwedlau cynnar Cymru, o’r achau, y bucheddau, y cerddi a’r chwedlau."),
     BROMWICH_ARTHUR, GEOFFREY,

@@ -87,7 +87,7 @@ EVENTS_MORE = [
   "A nationwide rising captures Caernarfon and burns the new town. Edward responds by building Beaumaris, the last of his great castles.",
   "Mae gwrthryfel ledled y wlad yn cipio Caernarfon ac yn llosgi’r dref newydd. Ateb Edward yw codi Biwmares, yr olaf o’i gestyll mawr.",0,"beaumaris","Madog_ap_Llywelyn"),
  ("medieval",1350,1,0,"","The White Book of Rhydderch","Llyfr Gwyn Rhydderch",
-  "A manuscript is made that keeps ten of the eleven tales of the Mabinogion, including the Four Branches of the Mabinogi.",
+  "A manuscript is made that keeps ten of the eleven texts of the Mabinogion, including the Four Branches of the Mabinogi.",
   "Gwneir llawysgrif sy’n cadw deg o un ar ddeg o chwedlau’r Mabinogion, gan gynnwys Pedair Cainc y Mabinogi.",0,"","White_Book_of_Rhydderch"),
  ("medieval",1401,0,0,"04-01","Conwy taken on Good Friday","Cipio Conwy ar Ddydd Gwener y Groglith",
   "Glyndŵr’s cousins Rhys and Gwilym ap Tudur seize Conwy Castle while the garrison is at church.",
