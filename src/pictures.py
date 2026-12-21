@@ -1660,3 +1660,8 @@ EXTRA.update({
 })
 PAGE["place-caldey-island.html"] = "c:Caldey Monastery.jpg"
 PAGE["place-llanllugan-llanllyr.html"] = "c:Llanllugan church (geograph 5805970).jpg"
+
+# The Cymry: Wales and the Welsh (src/lr_the_cymry.py, 21 December 2026): top picture, the flag over the Menai (already on the site)
+EXTRA["Y Ddraig Goch ar y Fenai - National banner of Wales (Y Ddraig Goch) on the Fenai, Cymru (Wales) 02.jpg"] = (
+    "Llywelyn2000", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",
+    "Y Ddraig Goch, the flag of Wales, flying over the Menai", "Y Ddraig Goch, baner Cymru, yn chwifio uwchben y Fenai")
