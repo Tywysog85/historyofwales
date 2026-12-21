@@ -1,0 +1,18 @@
+# -*- coding: utf-8 -*-
+"""In Brief summaries, batch d21 (21 December 2026): Meredith Lloyd of Welshpool, lawyer, antiquary and alchemist (page in
+src/person_long_tudor_u.py, entry in src/people2zi.py). Every fact is from that page and its sources."""
+
+BRIEF = {
+    "person-meredith-lloyd.html": dict(
+        en="Meredith Lloyd (born 1619) was a lawyer and scholar of Welshpool and a kinsman of Robert Vaughan of Hengwrt. A specialist in Middle Welsh, a genealogist and bard, and an alchemist, chemist and metallurgist, he translated verses of Taliesin for Vaughan and was urged by him to study the laws of Hywel Dda. On 17 December 1652 he sent a copy of Hanes Taliesin to the alchemist Thomas Vaughan, asking whether the knowledge of Ceridwen’s cauldron applied to alchemy. In 1655 he was entrusted with winning the loan of the Book of Llandaff, and he gave Hengwrt the manuscripts of Thomas Wiliems of Trefriw.",
+        cy="Roedd Meredith Lloyd (ganed 1619) yn gyfreithiwr ac ysgolhaig o’r Trallwng ac yn berthynas i Robert Vaughan o Hengwrt. Yn arbenigwr mewn Cymraeg Canol, yn achyddwr a bardd, ac yn alcemydd, cemegydd a metelegydd, cyfieithodd benillion Taliesin i Vaughan a chafodd ei annog ganddo i astudio cyfreithiau Hywel Dda. Ar 17 Rhagfyr 1652 anfonodd gopi o Hanes Taliesin at yr alcemydd Thomas Vaughan, gan ofyn a oedd gwybodaeth pair Ceridwen yn perthyn i alcemi. Yn 1655 ymddiriedwyd iddo’r gwaith o gael benthyg Llyfr Llandaf, a rhoddodd lawysgrifau Thomas Wiliems o Drefriw i Hengwrt.",
+        about=dict(jobTitle="Lawyer, antiquary and alchemist", alternateName=["Meredydd Lloyd", "Meredith Lloyd of Brynelen"], homeLocation=["Welshpool", "London"],
+                   events=[("Sends Hanes Taliesin to Thomas Vaughan", "1652-12-17", "London"),
+                           ("Entrusted with the loan of the Book of Llandaff", "1655", "London"),
+                           ("Writes to William Maurice about the Hengwrt library", "1677", None)])),
+    "story-stanley-camp-welsh.html": dict(
+        en="From January 1942 to August 1945 about 2,800 civilians were held by the Japanese occupiers in Stanley camp, on the south side of Hong Kong Island, and the Cymry among them kept their nation together. In 1943 a list of the Welsh people in the camp was drawn up, and on 1 March 1943 the St David’s Society of Hong Kong held its St David’s Day dinner behind the wire, with music by the Welsh Male Voice Choir. The choir’s leader, the Reverend Richards of Radnor, taught Cymraeg to any internee who wished to learn. The camp was freed on 30 August 1945. The Society was re-established in 1946, and a copy of the 1943 list and the papers of that St David’s Day are kept in the National Library of Wales.",
+        cy="O Ionawr 1942 hyd Awst 1945 cadwyd tua 2,800 o sifiliaid gan y meddianwyr Japaneaidd yng ngwersyll Stanley, ar ochr ddeheuol Ynys Hong Kong, a chadwodd y Cymry yn eu plith eu cenedl ynghyd. Yn 1943 lluniwyd rhestr o’r Cymry yn y gwersyll, ac ar 1 Mawrth 1943 cynhaliodd Cymdeithas Dewi Sant Hong Kong ei chinio Gŵyl Dewi y tu ôl i’r weiren, gyda cherddoriaeth gan Gôr Meibion Cymreig. Rhoddodd arweinydd y côr, y Parchedig Richards o Faesyfed, wersi Cymraeg i unrhyw garcharor a fynnai ddysgu. Rhyddhawyd y gwersyll ar 30 Awst 1945. Ailsefydlwyd y Gymdeithas yn 1946, a chedwir copi o restr 1943 a phapurau’r Ŵyl Dewi honno yn Llyfrgell Genedlaethol Cymru.",
+        about=dict(jobTitle=None, events=[("St David’s Day dinner in Stanley camp", "1943-03-01", "Stanley, Hong Kong"),
+                                          ("Stanley camp freed", "1945-08-30", "Stanley, Hong Kong")])),
+}

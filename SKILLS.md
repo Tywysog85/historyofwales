@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Outside discovery lists (21 Dec 2026):** check every link with a curl loop (403 = cloud block, not dead); glamorgan.epexio.com record pages give each item's title in plain HTML; Cambridge Core full texts open; Wiley, NLW, ORCA and People's Collection 403. New person: `src/people2<x>.py` P() + `import` line in `src/people2.py` + `person_long_<era>_<x>.py` (auto-loaded) + `PERSON_PHOTOS_MORE` in `src/photos2.py`.
 Added 18–19 Dec (full text archive lines 3698–3709):
 - No page loses its information: `src/keep_info.py` checks pages against `src/page_keep.tsv` (commit it with every job; deliberate losses in `src/page_keep_ok.txt`; on a conflict take main's copy and rebuild). Old texts: `src/texts_guard.py` against `src/texts_guard_snapshot.json` (`tools/texts_guard.py accept <id> "<reason>"`).
 - Measuring: `/mnt/project-files/visited-pages/measure.py` (live pages, no build), `/mnt/project-files/every-page-complete/measure.py` (after a build); live word count with `read_time.words()` on a curl'd page; pages for a date `/mnt/project-files/on-this-day-list/day_pages.py MM-DD`.
