@@ -208,7 +208,7 @@ CITES["g08-coflein-abbeyworks"] = dict(short=("Coflein", "Coflein"), t="Abbey Wo
 CITES["g08-bbc-hopkins"] = dict(short=("BBC News", "BBC News"), t="Oscars 2021: Anthony Hopkins accepts award from Welsh countryside",
     by=("BBC News Wales, 26 April 2021", "BBC News Wales, 26 Ebrill 2021"),
     note=("Sir Anthony Hopkins, born in Margam, Port Talbot, on 31 December 1937, became the oldest person to win an Academy Award for acting, for The Father, and accepted it from Wales.",
-          "Daeth Syr Anthony Hopkins, a aned ym Margam, Port Talbot, ar 31 Rhagfyr 1937, y person hynaf i ennill Oscar am actio, am The Father, a’i dderbyn o Gymru."),
+          "Daeth Syr Anthony Hopkins, a aned ym Margam, Port Talbot, ar 31 Rhagfyr 1937, yn berson hynaf i ennill Oscar am actio, am The Father, a’i dderbyn o Gymru."),
     url="https://www.bbc.co.uk/news/uk-wales-56892612", lang="en")
 
 CITES["g08-nation-passion"] = dict(short=("Nation.Cymru", "Nation.Cymru"), t="Revisiting Michael Sheen’s groundbreaking Passion of Port Talbot",

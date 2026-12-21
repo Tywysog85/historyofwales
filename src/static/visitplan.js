@@ -13,7 +13,7 @@
   var CY = document.documentElement.classList.contains("cy");
   var S = D.s.map(function (r) {
     return { id: r[0], en: r[1], cy: r[2], lat: r[3], lon: r[4], k: r[5], m: r[6], w: r[7], e: r[8], who: [r[9], r[10]], url: r[11], pc: r[12], href: r[13],
-             dEn: r[14], dCy: r[15], pic: r[16], ill: r[17], note: r[18] ? [r[18], r[19]] : null, h: r[20] || null };
+             dEn: r[14], dCy: r[15], pic: r[16], ill: r[17], note: r[18] ? [r[18], r[19]] : null, h: r[20] || null, pk: r[21] || null };
   });
   var IX = {}; S.forEach(function (s, i) { IX[s.id] = i; });
   var AL = D.X || {};   /* old stop ids in shared links: the same place under its one id (audit, 12 Dec 2026) */
@@ -244,7 +244,7 @@
     var ent = D.E[s.e];
     var meta = esc(cap(T(s.who[0], s.who[1])) + " · " + T(ent[0], ent[1])) + (s.pc ? " · <b>" + esc(s.pc) + "</b>" : "") + fromStart(s);
     var links = (s.url ? '<a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + T("Opening times and prices", "Amseroedd agor a phrisiau") + " ↗</a>" : "") +
-      '<a href="' + directions(s) + '" target="_blank" rel="noopener">' + T("Directions", "Cyfarwyddiadau") + " ↗</a>" +
+      '<a href="' + directions(s) + '" target="_blank" rel="noopener">' + (s.pk ? esc(T("Directions to " + s.pk[0], "Cyfarwyddiadau i " + s.pk[1])) : T("Directions", "Cyfarwyddiadau")) + " ↗</a>" +
       '<button type="button" data-swap="' + esc(s.id) + '">' + T("Show me another", "Dangos un arall") + "</button>" +
       '<button type="button" data-drop="' + esc(s.id) + '">' + T("Remove", "Tynnu") + "</button>";
     var name = esc(T(s.en, s.cy));

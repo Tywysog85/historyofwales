@@ -113,7 +113,7 @@ CITES["cf-rhs-lewis-llanvaes"] = src(
     "Samuel Lewis, A Topographical Dictionary of Wales (London, 1849), on British History Online",
     "Samuel Lewis, A Topographical Dictionary of Wales (Llundain, 1849), ar British History Online",
     "Llanvaes, in the hundred of Tyndaethwy, a mile from Beaumaris on the shore of the Menai; Joan, wife of Llywelyn ab Iorwerth, was buried here in 1237 on the sea-shore according to her own wish, and Llywelyn raised over her grave a house of Franciscan friars, which became the burial place of many chiefs slain in the Welsh wars.",
-    "Llan-faes, yn hwndrwd Tindaethwy, filltir o Fiwmares ar lan y Fenai; claddwyd Siwan, gwraig Llywelyn ab Iorwerth, yma yn 1237 ar lan y môr yn ôl ei dymuniad ei hun, a chododd Llywelyn dros ei bedd dŷ i frodyr Ffransisgaidd, a ddaeth yn fan claddu llawer o benaethiaid a laddwyd yn rhyfeloedd Cymru.",
+    "Llan-faes, yn hwndrwd Tindaethwy, filltir o Fiwmares ar lan y Fenai; claddwyd Siwan, gwraig Llywelyn ab Iorwerth, yma yn 1237 ar lan y môr yn ôl ei dymuniad ei hun, a chododd Llywelyn dros ei bedd dŷ i frodyr Ffransisgaidd, a ddaeth yn fan claddu llawer o arglwyddi a laddwyd yn rhyfeloedd Cymru.",
     url=_BHO + "pp111-115")
 
 CITES["cf-rhs-cadw-rhosyr"] = src(
@@ -296,7 +296,7 @@ LONG["cantref-rhosyr"] = dict(
         "-> person-llywelyn-fawr.html | Llywelyn Fawr",
         "-> person-siwan.html | Siwan",
         "## Llywelyn ap Gruffudd a Thindaethwy",
-        "Wedi marw Dafydd ap Llywelyn, rhannwyd Gwynedd rhwng y brodyr Owain a Llywelyn ap Gruffudd. Nid yw’n gwbl hysbys pa gymydau a aeth i ba frawd, ond eiddo Llywelyn oedd Tindaethwy, fel y dengys ei siarter i Benmon, dyddiedig 6 Ionawr 1247.[[cite:cf-rhs-lloyd-v2]] Dan Lywelyn ffynnodd brodordy Llan-faes, ac roedd un o frodyr y tŷ, Iorwerth ap Cadwgan o Lan-faes, ymhlith y brodyr Cymreig yng ngosgordd y tywysog.[[cite:cf-rhs-lloyd-v2]] Mae Lewis yn cofnodi i’r brodordy ddod yn orffwysfa llawer o benaethiaid a laddwyd yn rhyfeloedd Cymru.[[cite:cf-rhs-lewis-llanvaes]]",
+        "Wedi marw Dafydd ap Llywelyn, rhannwyd Gwynedd rhwng y brodyr Owain a Llywelyn ap Gruffudd. Nid yw’n gwbl hysbys pa gymydau a aeth i ba frawd, ond eiddo Llywelyn oedd Tindaethwy, fel y dengys ei siarter i Benmon, dyddiedig 6 Ionawr 1247.[[cite:cf-rhs-lloyd-v2]] Dan Lywelyn ffynnodd brodordy Llan-faes, ac roedd un o frodyr y tŷ, Iorwerth ap Cadwgan o Lan-faes, ymhlith y brodyr Cymreig yng ngosgordd y tywysog.[[cite:cf-rhs-lloyd-v2]] Mae Lewis yn cofnodi i’r brodordy ddod yn orffwysfa llawer o arglwyddi a laddwyd yn rhyfeloedd Cymru.[[cite:cf-rhs-lewis-llanvaes]]",
         "Ym Mehefin 1282, yng nghanol y rhyfel olaf, bu farw gwraig Llywelyn, Elinor de Montfort, wrth eni plentyn. Claddwyd hi ym mrodordy Llan-faes, yng nghabidyldy’r brodyr, medd y Brut.[[cite:cf-rhs-lloyd-v2,cf-rhs-brut]] Bu fyw ei merch, Gwenllian. Ar 11 Rhagfyr 1282 lladdwyd Llywelyn ei hun drwy frad ger Llanfair-ym-Muallt, a gorweddai Gwynedd yn agored i’r brenin.[[cite:cf-rhs-bowen]]",
         "-> person-llywelyn-ap-gruffudd.html | Llywelyn ap Gruffudd",
         "-> person-eleanor-de-montfort.html | Elinor de Montfort",

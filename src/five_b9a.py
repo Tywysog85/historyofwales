@@ -543,7 +543,7 @@ ADD["person:catrin-glyndwr"] = dict(
         "defenders used it. They held out, Bradley wrote, ‘with singular valour and tenacity’, attacking the supply "
         "boats that came from Bristol for the besieging army.[[cite:f9a-bradley-letter]]",
         "When Harlech fell at last in 1409, Catrin, her children and her mother were taken to London. So the marriage "
-        "that began with a letter from Maelienydd ended with a long siege by the sea, and the daughter who shared every "
+        "that sealed the alliance ended with a long siege by the sea, and the daughter who shared every "
         "step of her father’s war is the one member of his family whose resting place is known.[[cite:g46-parks-stswithin]]",
     ],
     cy=[
@@ -576,7 +576,7 @@ ADD["person:catrin-glyndwr"] = dict(
         "Bradley, yn hynod ddewr a dyfal, gan ymosod ar y cychod cyflenwi a ddeuai o Fryste i’r fyddin a "
         "warchaeai.[[cite:f9a-bradley-letter]]",
         "Pan syrthiodd Harlech o’r diwedd yn 1409, aethpwyd â Chatrin, ei phlant a’i mam i Lundain. Felly daeth y briodas "
-        "a ddechreuodd â llythyr o Faelienydd i ben â gwarchae hir ger y môr, a’r ferch a rannodd bob cam o ryfel ei thad "
+        "a seliodd y gynghrair i ben â gwarchae hir ger y môr, a’r ferch a rannodd bob cam o ryfel ei thad "
         "yw’r unig aelod o’i deulu y gwyddys ble mae ei bedd.[[cite:g46-parks-stswithin]]",
     ],
 )

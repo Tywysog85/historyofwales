@@ -588,7 +588,7 @@ LONG["Barti Ddu"] = dict(
     },
     en=[
         "In 1718 a Pembrokeshire seaman, John Roberts of Casnewydd Bach, was taken by pirates, and within six weeks the crew had elected him their captain. As Bartholomew Roberts, Barti Ddu, he took over 400 ships and is believed to have been the most successful pirate of them all.[[cite:pt-barti-dwb,g36-wo-barti]]",
-        "|| Born | Casnewydd Bach (Little Newcastle), 1682",
+        "|| Born | Casnewydd Bach, 1682",
         "|| Captain | Elected by his crew",
         "|| Ships taken | Over 400",
         "## Captain by vote",

@@ -1315,7 +1315,7 @@ ADD["legend:lludd"] = dict(
         "It was this Cassibelaunus, Geoffrey reminds his readers, who fought with Julius Caesar. So the line of Beli ran on "
         "from the king who built the walls of London to the king who stood against the might of Rome.[[cite:f23a-geoff-troy]]",
         "## Two Books, One King",
-        "The Welsh text and Geoffrey’s Latin tell of the same king from two sides: the Welsh of the plagues he lifted from "
+        "The Welsh text and Geoffrey’s Latin tell of the same king from two sides: the Cymraeg text of the plagues he lifted from "
         "the island with his brother’s counsel, Geoffrey of the city he built and the kingdom he left to his brother. Both "
         "remember Lludd son of Beli as a great king of Britain, and his gate, Geoffrey wrote, was still called Porthlud in "
         "British and Ludgate in English.[[cite:f23a-geoff-lud]]",

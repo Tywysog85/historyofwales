@@ -98,7 +98,7 @@ CITES["g29-hb-urien"] = dict(short=("History of the Britons", "Historia Brittonu
 
 CITES["g29-bbc-owain"] = dict(short=("BBC Wales History", "BBC Wales History"), t="Owain, or the Lady of the Fountain",
     by=("BBC Wales History", "BBC Wales History"),
-    note=("One of the three Welsh romances that go with the Mabinogion, found in the White Book of Rhydderch and the Red Book of Hergest; its hero Owain is based on the historical Owain mab Urien; versions of the tale were popular in the days of chivalry across Europe, above all Chrétien de Troyes’s Old French poem Yvain, le Chevalier au Lion.",
+    note=("One of the three Welsh romances that go with the Mabinogion, found in the White Book of Rhydderch and the Red Book of Hergest; its hero Owain is based on the historical Owain mab Urien; versions of the text were popular in the days of chivalry across Europe, above all Chrétien de Troyes’s Old French poem Yvain, le Chevalier au Lion.",
           "Un o’r tair rhamant Gymraeg sy’n mynd gyda’r Mabinogion, yn Llyfr Gwyn Rhydderch a Llyfr Coch Hergest; mae ei harwr Owain wedi’i seilio ar Owain ab Urien hanesyddol; roedd fersiynau o’r chwedl yn boblogaidd yn oes sifalri ar draws Ewrop, yn bennaf oll gerdd Hen Ffrangeg Chrétien de Troyes, Yvain, le Chevalier au Lion."),
     url="https://www.bbc.co.uk/wales/history/sites/themes/society/myths_owain.shtml", lang="en")
 

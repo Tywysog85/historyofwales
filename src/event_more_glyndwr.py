@@ -116,7 +116,7 @@ ADD["The Book of Taliesin"] = dict(en=[
     "## The chair of the poet",
     "Other poems are songs of the poet’s chair and of the world: Kadeir Taliesin, the Chair of Taliesin, Kadeir Kerrituen, the Chair of Cerridwen, and Kanu y Byt Mawr, the Great Song of the World.[[cite:g19-mj-taliesin-contents]]",
     "## The shining brow",
-    "The old tale of Gwion Bach tells how he was reborn as a child ‘iesin ei dalcen’, with a shining brow, and so was named Taliesin.[[cite:ps-taliesin]] The Historia Brittonum names him among five poets of renown, with Talhaearn Tad Awen, Aneirin, Blwchfardd and Cian Gwenith Gwawd.[[cite:hb-giles]] Bedd Taliesin in Ceredigion, an Early Bronze Age burial cairn, is held by tradition to be his grave.[[cite:g19-coflein-beddtaliesin]]",
+    "The old text of Gwion Bach tells how he was reborn as a child ‘iesin ei dalcen’, with a shining brow, and so was named Taliesin.[[cite:ps-taliesin]] The Historia Brittonum names him among five poets of renown, with Talhaearn Tad Awen, Aneirin, Blwchfardd and Cian Gwenith Gwawd.[[cite:hb-giles]] Bedd Taliesin in Ceredigion, an Early Bronze Age burial cairn, is held by tradition to be his grave.[[cite:g19-coflein-beddtaliesin]]",
     "## Urien’s battles",
     "The odes sing of Urien Rheged, of his son Owain and of Gwallawg, with Urien’s victories at Argoed Llwyfain and Gwen Ystrad, and Yspeil Taliesin, the Spoils of Taliesin, is another song to Urien.[[cite:g10-dwb-taliesin,g19-mj-taliesin-contents]] There is praise too for Cynan Garwyn son of Brochfael, and in Ifor Williams’s judgement, if any of the genuine work of Taliesin has survived, it is in these old poems.[[cite:g10-dwb-taliesin]]",
     "## Armes Prydein",

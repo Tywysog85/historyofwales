@@ -429,7 +429,7 @@ LONG["pengwern"] = dict(
         "syml: ‘Yn ddiweddarach dywedid bod llys brenhinol Powys ym Mathrafal’, yng Nghaereinion.[[cite:g76-wcd-pengwern]] "
         "Dywedodd David Powel, yn ei Historie of Cambria yn 1584, i brifddinas Powys gael ei symud ‘o Bengwern (sef Amwythig) i "
         "Fathrafal ar Efyrnwy’, a noda Lloyd nad yw’r ffynonellau hŷn yn unman yn dweud pwy a barodd y newid.[[cite:pgw-lloyd-pengwern]] "
-        "Ym Mathrafal mae lloc mawr â chlawdd a ffos yno o hyd, tua chan metr sgwâr, ar lan afon Banwy, gyda thwmpath yn ei "
+        "Ym Mathrafal mae lloc mawr â chlawdd a ffos yno o hyd, tua 100 metr wrth 100 metr, ar lan afon Banwy, gyda thwmpath yn ei "
         "gornel.[[cite:lp-mathrafal-coflein]]",
         "Dengys Lloyd hefyd mor gynnar yr aeth y tir o gwmpas Amwythig i’r Saeson: dengys lleiandy Wenlock, a sefydlwyd gan Santes "
         "Milburh, fod yr ardal yn nwylo’r Saeson cyn diwedd y seithfed ganrif, ac enwir Amwythig ei hun gyntaf mewn siarter o "

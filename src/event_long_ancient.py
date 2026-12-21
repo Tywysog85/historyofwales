@@ -80,7 +80,7 @@ CITES = {
         short=("Bangor University, 2002", "Prifysgol Bangor, 2002"),
         t="Investigations into the mineralogy and petrology of the artefacts and sediments from the Lower Palaeolithic site of Pontnewydd Cave, North Wales",
         by=("Heather Jackson, MPhil thesis, Bangor University, 2002", "Heather Jackson, traethawd MPhil, Prifysgol Bangor, 2002"),
-        note=("The 1,284 stone artefacts, about 225,000 years old, are mostly of volcanic rock, most of it from Eryri (Snowdonia) and some from the Lake District. Denser lavas went into handaxes and cores; flint, chert and fine tuff into the finer scrapers.",
+        note=("The 1,284 stone artefacts, about 225,000 years old, are mostly of volcanic rock, most of it from Eryri and some from the Lake District. Denser lavas went into handaxes and cores; flint, chert and fine tuff into the finer scrapers.",
               "Mae’r 1,284 o arteffactau carreg, tua 225,000 oed, gan mwyaf o graig folcanig, y rhan fwyaf ohoni o Eryri a pheth o Ardal y Llynnoedd. Aeth lafâu dwysach yn fwyeill llaw a chreiddiau; fflint, cert a thwff mân yn grafwyr mwy cain."),
         url="https://research.bangor.ac.uk/en/studentTheses/investigations-into-the-mineralogy-and-petrology-of-the-artefacts/", lang="en"),
     "pont-registry": dict(

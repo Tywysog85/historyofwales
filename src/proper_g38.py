@@ -163,7 +163,7 @@ CITES["g38-bbc-llancarfan"] = dict(short=("BBC News, 2013", "BBC News, 2013"),
 # ---------- Camlann ----------
 CITES["g38-bg-cynwyl"] = dict(short=_LBS, t="The Lives of the British Saints, vol. II, pp. 275–277: S. Cynwyl",
     by=_LBS_BY,
-    note=("Cynwyl Sant is named in the tale of Culhwch and Olwen as ‘the third man that escaped from the Battle of Camlan, and he was the last who parted from Arthur, on Hengroen his horse’, the other two being Morfran ab Tegid and Sandde Bryd Angel; Cad Gamlan is ‘so often alluded to in the mediaeval Welsh bards’.",
+    note=("Cynwyl Sant is named in the text of Culhwch and Olwen as ‘the third man that escaped from the Battle of Camlan, and he was the last who parted from Arthur, on Hengroen his horse’, the other two being Morfran ab Tegid and Sandde Bryd Angel; Cad Gamlan is ‘so often alluded to in the mediaeval Welsh bards’.",
           "Enwir Cynwyl Sant yn chwedl Culhwch ac Olwen fel y trydydd gŵr a ddihangodd o frwydr Camlan, a’r olaf a ymadawodd ag Arthur, ar Hengroen ei farch, a’r ddau arall oedd Morfran ab Tegid a Sandde Bryd Angel; cyfeirir yn fynych at Gad Gamlan gan feirdd Cymru’r Oesoedd Canol."),
     url="https://archive.org/stream/livesofbritishsa02bariuoft/livesofbritishsa02bariuoft_djvu.txt", lang="en")
 
@@ -203,7 +203,7 @@ CITES["g38-taliesin-refrain"] = dict(short=("Book of Taliesin", "Llyfr Taliesin"
     note=("These songs to Urien end with the same closing lines: ‘And until I fail in old age, In the sore necessity of death, May I not be smiling, If I praise not Urien.’",
           "Mae’r caneuon hyn i Urien yn diweddu â’r un llinellau: ‘A hyd nes y methaf mewn henaint, yn angen dygn angau, na fyddaf lawen, oni molaf Urien.’"),
     url="https://www.maryjones.us/ctexts/t35.html", lang="en")
-CITES["g38-hanes-taliesin"] = dict(short=("Hanes Taliesin", "Hanes Taliesin"), t="The History of Taliesin (Hanes Taliesin), the opening of the tale",
+CITES["g38-hanes-taliesin"] = dict(short=("Hanes Taliesin", "Hanes Taliesin"), t="The History of Taliesin (Hanes Taliesin), the opening of the text",
     by=("Hanes Taliesin, English text on maryjones.us", "Hanes Taliesin, testun Saesneg ar maryjones.us"),
     note=("Caridwen set ‘Gwion Bach the son of Gwreang of Llanfair in Caereinion’ to stir her cauldron; later a leathern bag was found on a pole of the weir of Gwyddno, between Dyfi and Aberystwyth, and when it was opened the man who saw the boy’s forehead said, ‘Behold a radiant brow!’ ‘Taliesin be he called,’ said Elphin, son of Gwyddno, who took him home, where his wife nursed him.",
           "Gosododd Ceridwen ‘Gwion Bach fab Gwreang o Lanfair yng Nghaereinion’ i droi ei pheiriant; yn ddiweddarach cafwyd cwd lledr ar bolyn yng nghored Gwyddno, rhwng Dyfi ac Aberystwyth, a phan agorwyd ef dywedodd y gŵr a welodd dalcen y bachgen, ‘Wele dalcen disglair!’ ‘Taliesin y gelwir ef,’ meddai Elffin fab Gwyddno, a aeth ag ef adref, lle magwyd ef gan ei wraig."),

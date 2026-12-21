@@ -136,7 +136,7 @@ _ll("mg-lloyd-1267c", "pp. 740–741",
     "… was never formally recognised by the crown’; the son of Gruffudd ‘might well be pardoned for thinking that he had "
     "raised his country to a state of security and well-being unknown before’.",
     "Y consesiwn pennaf oedd cydnabod gan y goron hawl Llywelyn i ddwyn y teitl tywysog Cymru, wedi’i gadarnhau iddo ef a’i "
-    "etifeddion, gydag arglwyddiaeth ffiwdal dros benaethiaid eraill y genedl Gymreig ac eithrio Maredudd ap Rhys; "
+    "etifeddion, gydag arglwyddiaeth ffiwdal dros arglwyddi eraill y genedl Gymreig ac eithrio Maredudd ap Rhys; "
     "ildiwyd pedwar cantref y Berfeddwlad iddo; cadwodd Gruffudd ap Gwenwynwyn y tir a ddaliodd fel cynghreiriad y brenin; "
     "bu Llywelyn Fawr yn dal lleoedd fel Aberteifi a Threfaldwyn, ond nid oedd ganddo’r fath safle ar hyd y gororau deheuol, "
     "o Geri i Grucywel, ac nid oedd ond tywysog Gogledd Cymru, heb i’r goron erioed gydnabod ei hawl yn y De; gellid maddau "

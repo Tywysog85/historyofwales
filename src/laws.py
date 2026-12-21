@@ -238,12 +238,12 @@ CHAPTERS = [
 
  dict(id="proof", en="Oaths, sureties and witnesses", cy="Llwon, meichiau a thystion", figs=[],
   pEn=[
-   "Medieval Wales had no police and no prisons. The law worked because people gave their word, and because their neighbours stood behind it.",
+   "Under Hywel’s law, a person’s sworn word carried weight. The law worked because people gave their word, and because their neighbours stood behind it.",
    "A person accused of a wrong could deny it on oath, and bring a rhaith, a group of oath-helpers, to swear that they believed him. The worse the charge, the more oath-helpers he needed: a few for a small theft, three hundred to deny a killing. A false oath was a sin before God as well as a crime before men, sworn on the relics of the saints in the church.",
    "A bargain was made safe by a mach, a surety, who promised before witnesses that the debt would be paid, and who had to make the debtor pay if he would not. Land could be pledged for four years at a time, and the pledge renewed up to three times; after sixteen years the land passed for good to the one who held it. Witnesses, gwybyddiaid, who had seen a bargain made could be called to say so before the judge.",
   ],
   pCy=[
-   "Nid oedd heddlu na charchardai yng Nghymru’r Oesoedd Canol. Gweithiai’r gyfraith am fod pobl yn rhoi eu gair, ac am fod eu cymdogion yn sefyll y tu ôl iddo.",
+   "Dan gyfraith Hywel, roedd gair rhywun ar lw yn bwysig. Gweithiai’r gyfraith am fod pobl yn rhoi eu gair, ac am fod eu cymdogion yn sefyll y tu ôl iddo.",
    "Gallai person a gyhuddwyd o gam ei wadu ar ei lw, a dod â rhaith, criw o gynorthwywyr llw, i dyngu eu bod yn ei gredu. Po waethaf y cyhuddiad, mwyaf o wŷr rhaith yr oedd eu hangen: ychydig am fân ladrad, tri chant i wadu lladd. Roedd llw anudon yn bechod gerbron Duw yn ogystal â throsedd gerbron dynion, wedi’i dyngu ar greiriau’r saint yn yr eglwys.",
    "Diogelid bargen gan fach, sef mechnïydd, a addawai o flaen tystion y telid y ddyled, ac y bu’n rhaid iddo wneud i’r dyledwr dalu os gwrthodai. Gellid gwystlo tir am bedair blynedd ar y tro, ac adnewyddu’r gwystl hyd at dair gwaith; wedi un mlynedd ar bymtheg âi’r tir am byth i’r sawl a’i daliai. Gellid galw gwybyddiaid, tystion a welodd fargen yn cael ei gwneud, i ddweud hynny gerbron yr ynad.",
   ]),
@@ -525,7 +525,7 @@ WORDS = [
  ("Edling", "the heir to the throne", "etifedd yr orsedd", "ED-ling"),
  ("Penteulu", "captain of the king’s household warband", "capten osgordd y brenin", "pen-TAY-lee"),
  ("Cantref", "a hundred townships, a district of Wales", "can tref, un o ardaloedd Cymru", "KAN-trev"),
- ("Cwmwd", "a commote, half a cantref", "hanner cantref", "KOO-mood"),
+ ("Cwmwd", "a commote, a subdivision of a cantref", "rhan o gantref", "KOO-mood"),
 ]
 
 SOURCES_EN = "Sources: the lawbooks in translation (Aneurin Owen, Ancient Laws and Institutes of Wales, 1841; Dafydd Jenkins, The Law of Hywel Dda, 1986); A. W. Wade-Evans, Welsh Medieval Law, 1909; Ivor Bowen, The Statutes of Wales, 1908; T. M. Charles-Edwards, Morfydd E. Owen and Paul Russell (eds), The Welsh King and His Court, 2000; Huw Pryce, Native Law and the Church in Medieval Wales, 1993; the Cyfraith Hywel website; the British Library; the Dictionary of Welsh Biography (Blegywryd, Aneurin Owen); the National Library of Wales; the Hywel Dda Centre, Whitland. Values differ a little from one lawbook to another; I give one version."

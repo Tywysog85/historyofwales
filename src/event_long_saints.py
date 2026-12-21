@@ -741,7 +741,7 @@ LONG["Camlann"] = dict(
         "The entry does not say that Arthur and Medrawd fought on opposite sides, or who won. The story of the two as enemies came later, in Geoffrey of Monmouth’s History of the Kings of Britain, about 1136, which sets the battle by the river Camel in Cornwall.[[cite:g28-camelot-mordred,g28-geoffrey]]",
         "The scholar Andrew Breeze holds that Arthur is ‘as historical as Oliver Cromwell or Abraham Lincoln’, and that he fell at Camlann in 537, when the Annals’ mortalitas was a famine, part of a worldwide one in the volcanic winter of 536 and 537.[[cite:g38-breeze-camlan]]",
         "## Camlann in Welsh story",
-        "The Welsh Triads tell that the battle of Camlann came about after a blow that Gwenhwyfach struck upon Gwenhwyfar, one of the ‘Three Harmful Blows’ of the Island of Britain. The tale of Culhwch and Olwen names three men who came out of it alive: Morfran son of Tegid, Sandde Bryd Angel, and Cynwyl Sant, the last who parted from Arthur, on Hengroen his horse.[[cite:g28-triads-camlan,g38-bg-cynwyl]]",
+        "The Welsh Triads tell that the battle of Camlann came about after a blow that Gwenhwyfach struck upon Gwenhwyfar, one of the ‘Three Harmful Blows’ of the Island of Britain. The text of Culhwch and Olwen names three men who came out of it alive: Morfran son of Tegid, Sandde Bryd Angel, and Cynwyl Sant, the last who parted from Arthur, on Hengroen his horse.[[cite:g28-triads-camlan,g38-bg-cynwyl]]",
         "The archaeologist O. G. S. Crawford identified Camlann with Camboglanna, a Roman fort on Hadrian’s Wall, and Breeze places the battle there, at Castlesteads, north-east of Carlisle.[[cite:g38-breeze-camlan]]",
     ],
     cy=[
@@ -1009,7 +1009,7 @@ LONG["Taliesin sings for Urien"] = dict(
         "Eight poems in the Book of Taliesin are addressed to Urien, and several of them end with the same promise: ‘May I not be smiling, If I praise not Urien.’ The ancient poems in the book number about a dozen, and if any of Taliesin’s own work of the sixth century survives, it is probably to be found in these.[[cite:g29-mj-taliesin-list,g38-taliesin-refrain,g10-dwb-taliesin]]",
         "> Gweleis i lyw Katraeth tra maeu. I saw the lord of Catraeth across the plains. | Taliesin, Yspeil Taliesin, for Urien",
         "## Taliesin Ben Beirdd",
-        "Later Wales made him the hero of a tale of its own, Hanes Taliesin. There he begins life as Gwion Bach, set by Ceridwen to stir her cauldron, and is found in the weir of Gwyddno and named by Elffin ap Gwyddno, who takes him home to be brought up.[[cite:g38-hanes-taliesin,g24-mj-taliesin]]",
+        "Later Wales made him the hero of a text of its own, Hanes Taliesin. There he begins life as Gwion Bach, set by Ceridwen to stir her cauldron, and is found in the weir of Gwyddno and named by Elffin ap Gwyddno, who takes him home to be brought up.[[cite:g38-hanes-taliesin,g24-mj-taliesin]]",
         "!! person-taliesin",
         "The Book of Taliesin was copied by a single scribe in the first half of the 1300s, probably in Glamorgan, and is kept today in the National Library of Wales.[[cite:nlw-taliesin]]",
     ],

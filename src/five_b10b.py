@@ -406,7 +406,7 @@ _c("f10b-lloyd-aberffraw", ("Lloyd", "Lloyd"),
     "bod Aberffraw eisoes yn brif drigfan y teulu; o hynny ymlaen Aberffraw, clwstwr o anheddau ar y codiad bach uwchlaw "
     "gwastad tywod aber y Ffraw, oedd ‘prif lys’ Gwynedd, a rhoddai ei meddiant urddas a blaenoriaeth na allai unrhyw "
     "deitl arall. t. 309: gallai’r rheolwr fod yn feistr ar bymtheg cantref Gwynedd gyda’i brif lys yn Aberffraw; nid "
-    "yw’r cyfreithiau’n gwahaniaethu mewn teitl rhwng pennaeth mawr a bach, brenhinoedd ac arglwyddi yw pawb, a dim ond "
+    "yw’r cyfreithiau’n gwahaniaethu mewn teitl rhwng rheolwr mawr a bach, brenhinoedd ac arglwyddi yw pawb, a dim ond "
     "y sarhaed mwy sy’n ddyledus iddynt sy’n gwahaniaethu rheolwyr Deheubarth a Gwynedd. t. 351: rhwng 950 a 1000 anarferol "
     "oedd i fwy na phum mlynedd fynd heibio heb ymosodiad Danaidd ar Gymru; dioddefodd Môn yn arbennig; anrhaith y "
     "mynachlogydd a geisiai’r ysbeilwyr, ac mae anrheithio Aberffraw, y llys brenhinol, yn 968 yn sefyll ar ei ben ei "

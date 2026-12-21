@@ -129,7 +129,7 @@ CITES["gdw-lewis-llansantffraid"] = src(
     "building, then a dwelling house, called Carchardy Owain Glyndŵr, ‘Owain Glyndwr’s prison house’, in which the prince is "
     "said to have kept the captives he took in battle.",
     "Plwyf bach ar lan Dyfrdwy ym Meirionnydd, a fu gynt yn gapel anwes i Gorwen, gydag eglwys Sant Ffraid; yn y pentref adeilad "
-    "bach, tŷ annedd erbyn hynny, o’r enw Carchardy Owain Glyndŵr, lle dywedir i’r pennaeth gadw’r carcharorion a ddaliai mewn "
+    "bach, tŷ annedd erbyn hynny, o’r enw Carchardy Owain Glyndŵr, lle dywedir i’r tywysog gadw’r carcharorion a ddaliai mewn "
     "brwydr.",
     url="https://www.british-history.ac.uk/topographical-dict/wales/pp85-98")
 CITES["gdw-cadw-me017"] = src(

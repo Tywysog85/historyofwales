@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Audit fixes, 21 Dec evening (E01–E60):** a walk from a car park: add the stop to `PARK_AT` + `PARK_NAME` in `src/visitplan.py` (planner and place-page Directions say "Directions to <car park>"); an upland with no road over it goes in `BARRIERS` (Black Mountains ridge added). "north/south Wales" lower case is done in the build (`_lower_ns` in `src/region_rule.py`; names followed by a capital word, "New South Wales" and "X of South Wales" stay). Encoded `&#39;s` in headings no longer becomes "'S" (`src/titlecase.py`). Old-text guard: renaming a heading or commentary after the old-text heading changes the `[tail]` and can never be accepted; revert those lines, accept the rest with Ifan's yes.
 - **Allow-lists must match on Windows too (21 Dec 2026):** a build check that compares `os.path.relpath(...)` with `src/x.py` lines in an allow-list must `.replace(os.sep, "/")`, or the PC (Windows) build stops where the cloud build passes (the 2 PM chieftain stop)
 - **Word sweep that skips quotes (21 Dec 2026):** to replace a word site-wide but keep quotes, test each hit with a ‘/“ open-quote counter on its line (a ’ followed by a letter is an apostrophe), skip `src/library_texts/`, `poems_full/`, `famous_poems/`, `*_text.py` and permission translations (Guto'r Glyn); quotes that run over two string lines need a manual look. Used for `src/chieftain_rule.py`.
 - **Same text in two source files (21 Dec 2026):** a rewoven page (`src/woven_*.py`) often repeats paragraphs still in its old source (`src/event_more_*.py`); grep the sentence across `src/` and fix every copy, EN and CY. Spelling "Camber" in the site's own words; quotes keep "Kamber"; Geoffrey's "Kambria" in translated quotes stays.
@@ -122,7 +123,7 @@ Added 16 Dec evening (full text archive lines 3660–3665):
 - Audit fixes: Cymraeg page labels set at build end by `src/cy_labels_rule.py`. Wrong auto-links: `src/mentions.py` skips a shared name when the nearest year is outside that life, or a bardic name / "of <place>" follows.
 - Redirects: pattern rules `_redirects` can't spare go in Cloudflare Redirect Rules (dashboard, Free plan 10; 3 used); the build prints CLOUDFLARE REDIRECT CAPACITY (`routes.read_redirects()`).
 - Photos: `tools/split_photos.py` publishes `_site/photos` to project `historyofwales-photos` first (main deploy ~11,400 files).
-- Outside audit: master prompt `/mnt/project-files/audit-prompt/master-weekly-audit-prompt-2026-12-21.txt`, 60 page pairs a run, skips CHECKED-PAGES.txt.
+- Outside audit: master prompt `/mnt/project-files/audit-prompt/master-weekly-audit-prompt-2026-12-21-eve.txt`, 60 page pairs a run, skips CHECKED-PAGES.txt.
 Short forms of the 15 and 16 Dec entries (full wording: archive lines 3630–3656):
 - Home description: `build.py` head_tags + `HEAD_AS_WRITTEN` in `src/cymraeg_rule.py` (word for word) + `src/welshpages.py`; count pages with `cat _site/sitemap-*.xml | grep -c "<loc>"`.
 - Live check resolves links against `<base href="/">` (`tools/live_check.py`).

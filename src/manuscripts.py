@@ -64,7 +64,7 @@ FIGS = {
                "A page of the Boston Manuscript, the pocket lawbook that came home from America in 2012",
                "Tudalen o Lawysgrif Boston, y llyfr cyfraith poced a ddaeth adref o America yn 2012", 648, 1000),
     "starling": ("Branwen drudwy.JPG", "W. Williams", *PD,
-                 "Branwen teaches the starling to carry her letter over the sea to Brân: her tale’s oldest pages are in Peniarth 6",
+                 "Branwen teaches the starling to carry her letter over the sea to Brân: her text’s oldest pages are in Peniarth 6",
                  "Branwen yn dysgu’r drudwy i gludo’i llythyr dros y môr at Frân: mae tudalennau hynaf ei chwedl yn Peniarth 6", 1100, 825),
     "annals-a": ("Catgualart fili' catguolaum obiit.png", "Medieval scribe; British Library, Harley MS 3859", *PD,
                  "The Annals of Wales in Harley 3859: ‘a great mortality in Britain, in which Cadwaladr son of Cadwallon died’",

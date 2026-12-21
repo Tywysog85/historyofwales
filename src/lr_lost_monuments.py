@@ -224,7 +224,7 @@ CITES = {
         "https://americymru.net/geoff-brookes/blog/992/hywel-sele-and-the-demon-oak"),
     "lm-marmion": _src("Walter Scott, Marmion", "Walter Scott, Marmion", "Marmion: A Tale of Flodden Field, canto VI and its notes",
         "Walter Scott, Edinburgh, 1808", "Walter Scott, Caeredin, 1808",
-        "The poem that names Nannau’s oak ‘the spirit’s Blasted Tree’, with Scott’s note on the tale of Owain and Hywel Sele.",
+        "The poem that names Nannau’s oak ‘the spirit’s Blasted Tree’, with Scott’s note on the text of Owain and Hywel Sele.",
         "Y gerdd sy’n galw derwen Nannau yn ‘the spirit’s Blasted Tree’, gyda nodyn Scott ar hanes Owain a Hywel Sele.",
         "https://www.gutenberg.org/ebooks/4010"),
     "lm-elian": _src("Wellhopper: Ffynnon Elian", "Wellhopper: Ffynnon Elian", "Ffynnon Elian, Llanelian-yn-Rhos",

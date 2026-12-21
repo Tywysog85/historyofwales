@@ -133,7 +133,7 @@ LONG["barti-ddu"] = dict(
         "|| Flagship | The Royal Fortune",
         "|| Died | 10 February 1722, off Cape Lopez",
         "## A boy of Pembrokeshire",
-        "John Roberts, who later took the name Bartholomew, was born in 1682 at Casnewydd Bach, Little Newcastle, near Fishguard. He was named Barti Ddu for his dark colouring and hair. Like many of his countrymen who lived near the coast, he went to sea young.[[cite:pt-barti-dwb,g36-wo-barti,g12-wo-barti]]",
+        "John Roberts, who later took the name Bartholomew, was born in 1682 at Casnewydd Bach, near Fishguard. He was named Barti Ddu for his dark colouring and hair. Like many of his countrymen who lived near the coast, he went to sea young.[[cite:pt-barti-dwb,g36-wo-barti,g12-wo-barti]]",
         "## Captain in six weeks",
         "In 1718 he was a mate on the Princess when she was taken by another Welshman, Hywel Davies of Milford Haven, and he was made to serve under him; his name as a navigator made the pirates want him. When Davies was killed six weeks later, the crew elected Roberts their captain, for the great courage and resourcefulness he had shown. He accepted, saying that since he had dipped his hands in muddy water, it was better to be a commander than a common man.[[cite:pt-barti-dwb,g36-wo-barti]]",
         "## The treasure of Portugal",

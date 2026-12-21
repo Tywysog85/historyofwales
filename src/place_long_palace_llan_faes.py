@@ -192,7 +192,7 @@ CITES["lfs-lewis-llanvaes"] = src(
     "frwydr yn gynnar yn y nawfed ganrif, pan laniodd Egbert o Wessex ger Biwmares, er i Ferfyn Frych, brenin Gwynedd, ei yrru’n "
     "ôl i Loegr yn fuan. Yn 1237 claddwyd Siwan, gwraig Llywelyn ab Iorwerth, yn ôl ei dymuniad ei hun, ar lan y môr yma, a "
     "chododd Llywelyn frodordy Ffransisgaidd dros ei bedd, a gysegrwyd cyn 1240; codwyd capel y brodordy dros ei beddrod, a "
-    "chladdwyd yno lawer o benaethiaid a laddwyd yn y rhyfeloedd Cymreig. Wedi’r diddymu aeth y safle i deulu White, a gododd y "
+    "chladdwyd yno lawer o arglwyddi a laddwyd yn y rhyfeloedd Cymreig. Wedi’r diddymu aeth y safle i deulu White, a gododd y "
     "tŷ a elwir y Friary, ag arfau Collwyn ap Tangno, arglwydd Eifionydd ac Ardudwy, a’r dyddiad 1623 uwch ei borth; mae rhan o "
     "furiau’r capel yn goroesi mewn ysgubor. Bu arch garreg Siwan am dros ddwy ganrif a hanner wrth nant yn gafn dŵr i geffylau, "
     "nes i’r Arglwydd Bulkeley ei gosod dan fwa yn Baron Hill. Mae eglwys Santes Catrin yn hynafol ac yn eang; codwyd ei thŵr "

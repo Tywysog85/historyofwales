@@ -219,7 +219,7 @@ P = dict(
            "His first posthumous poetry collection, printed in October 1917 and dedicated to Robert Frost; the source of ‘Words’, ‘Adlestrop’ and ‘Tall Nettles’ on this page.",
            "Ei gasgliad cyntaf o gerddi ar ôl ei farw, a argraffwyd ym mis Hydref 1917 ac a gyflwynwyd i Robert Frost; ffynhonnell ‘Words’, ‘Adlestrop’ a ‘Tall Nettles’ ar y dudalen hon.", _P17),
           (_PR, "Edward Thomas", "Last Poems", "Selwyn & Blount, London, 1918",
-           "The second book of his poems; the source of ‘Roads’ on this page.", "Ail lyfr ei gerddi; ffynhonnell ‘Roads’ ar y dudalen hon.", _LP),
+           "His second posthumous collection of poems; the source of ‘Roads’ on this page.", "Ei ail gasgliad o gerddi ar ôl ei farw; ffynhonnell ‘Roads’ ar y dudalen hon.", _LP),
           (_PR, "Edward Thomas", "Beautiful Wales", "A. & C. Black, London, 1905",
            "His book of Wales, which the Dictionary of Welsh Biography says shows his deep love of the country.",
            "Ei lyfr am Gymru, sydd, medd y Bywgraffiadur, yn dangos ei gariad dwfn at y wlad.", "https://archive.org/details/beautifulwales00thomuoft"),

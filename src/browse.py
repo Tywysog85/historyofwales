@@ -99,7 +99,7 @@ def items(index, pages):
 # "Aberfan, long read"): different pages to tell apart, not copies (outside navigation review, Ifan 28 Nov 2026, item 9).
 WHAT = {"person": ("person", "person"), "event": ("event", "digwyddiad"), "place": ("historic place", "lle hanesyddol"), "town": ("town or village", "tref neu bentref"),
         "story": ("long read", "erthygl"), "topic": ("topic guide", "canllaw pwnc"), "era": ("age", "oes"), "trail": ("trail", "llwybr"), "legend": ("legend", "chwedl"),
-        "text": ("old text", "hen destun"), "book": ("old book", "hen lyfr"), "battle": ("battle", "brwydr"), "mabinogi": ("Mabinogion tale", "chwedl y Mabinogion"),
+        "text": ("old text", "hen destun"), "book": ("old book", "hen lyfr"), "battle": ("battle", "brwydr"), "mabinogi": ("Mabinogion text", "chwedl y Mabinogion"),
         "saint": ("saint", "sant"), "kingdom": ("kingdom", "teyrnas"), "visit": ("day out", "diwrnod allan"), "pack": ("teacher pack", "pecyn athrawon"), "court": ("in 3D", "mewn 3D")}
 
 

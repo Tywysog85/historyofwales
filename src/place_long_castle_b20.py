@@ -737,7 +737,7 @@ LONG["mathrafal"] = dict(
         "|| Saif | Uwchben afon Banwy ger ei chymer ag Efyrnwy, tua 6 milltir i’r gorllewin-ogledd-orllewin o’r Trallwng[[cite:g06-castlewales-mathrafal,cb20-pennant-mathrafal]]",
         "|| Llys brenhinol | Brenhinoedd a thywysogion Powys[[cite:g06-castlewales-mathrafal,g11-cadw-meifod]]",
         "|| Cwmwd | Caereinion[[cite:t3b-lloyd-caereinion,cb20-lloyd1-mathrafal]]",
-        "|| Gwrthgloddiau | Tua 100 metr sgwâr, gyda thwmpath mewn un gornel[[cite:lp-mathrafal-coflein]]",
+        "|| Gwrthgloddiau | Tua 100 metr wrth 100 metr, gyda thwmpath mewn un gornel[[cite:lp-mathrafal-coflein]]",
         "|| Castell 1212 | Gwarchaewyd gan dywysogion Cymru a’i losgi[[cite:b3f-brut-1212,g11-lloyd-john]]",
         "|| Gwarchodir | Heneb gofrestredig MG044[[cite:g11-gatehouse-mathrafal]]",
         "## Calon Powys",

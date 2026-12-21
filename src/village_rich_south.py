@@ -595,7 +595,7 @@ LONG["town-llanthony"] = dict(rich=True, en=[
     "## Gerald’s praise",
     "Gerald came this way on his journey through Wales in 1188, and wrote of the vale, ‘about an arrow-shot broad, encircled on all sides by lofty mountains’, and of the place as ‘more adapted to canonical discipline, than all the monasteries of the British isle’.[[cite:g78-gerald-llanthony,g04-dwb-gerald]]",
     "## The ruins today",
-    "The great church was built from about 1175 to about 1220, its east end with a grant from King Henry II. The ruins have been in Cadw’s care since 1963 and are listed Grade I.[[cite:g73-cadw-llanthony]] J. M. W. Turner painted the ruins in 1794, with cloud, rain and rushing water, to show the awe of the wild valley.[[cite:fin2-db-llanthony]]",
+    "The great church was built from about 1175 to about 1220, its east end with a grant from King Henry II. The ruins passed into state care in 1963 and are now maintained by Cadw. They are listed Grade I.[[cite:g73-cadw-llanthony]] J. M. W. Turner painted the ruins in 1794, with cloud, rain and rushing water, to show the awe of the wild valley.[[cite:fin2-db-llanthony]]",
 ], cy=[
     "Mae Llanddewi Nant Hodni yn Nyffryn Ewias yn y Mynydd Du, lle sefydlodd Dewi ei hun gapel, yn ôl traddodiad, cyn codi’r priordy.[[cite:g09-cadw-llanthony,g78-gerald-llanthony]]",
     "|| Cysegru’r eglwys | 1108[[cite:g09-cadw-llanthony,g78-gerald-llanthony]]",
@@ -608,5 +608,5 @@ LONG["town-llanthony"] = dict(rich=True, en=[
     "## Clod Gerallt",
     "Daeth Gerallt y ffordd hon ar ei daith drwy Gymru yn 1188, ac ysgrifennodd am y cwm, ‘nad yw ond tuag ergyd saeth o led, wedi’i amgylchynu ar bob tu gan fynyddoedd uchel’, ac am y lle fel un ‘yn fwy cymwys i ddisgyblaeth y canoniaid na holl fynachlogydd ynys Prydain’.[[cite:g78-gerald-llanthony,g04-dwb-gerald]]",
     "## Yr adfeilion heddiw",
-    "Codwyd yr eglwys fawr rhwng tua 1175 a thua 1220, a’i phen dwyreiniol â grant gan y Brenin Harri II. Mae’r adfeilion yng ngofal Cadw ers 1963 ac yn rhestredig Gradd I.[[cite:g73-cadw-llanthony]] Paentiodd J. M. W. Turner yr adfeilion yn 1794, â chymylau, glaw a dŵr rhuthrol, i ddangos aruthredd y cwm gwyllt.[[cite:fin2-db-llanthony]]",
+    "Codwyd yr eglwys fawr rhwng tua 1175 a thua 1220, a’i phen dwyreiniol â grant gan y Brenin Harri II. Daeth yr adfeilion i ofal y wladwriaeth yn 1963 ac maent bellach yng ngofal Cadw. Maent wedi’u rhestru’n Radd I.[[cite:g73-cadw-llanthony]] Paentiodd J. M. W. Turner yr adfeilion yn 1794, â chymylau, glaw a dŵr rhuthrol, i ddangos aruthredd y cwm gwyllt.[[cite:fin2-db-llanthony]]",
 ])

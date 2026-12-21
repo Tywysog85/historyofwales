@@ -56,7 +56,7 @@ INTRO = ("Cymroglyphics keeps the work of Alan Wilson and Baram Blackett in prin
 NEW = {
     "lit": [
         (B, "Alan Wilson and Baram Blackett", "Bronwen and the Flood", "Cymroglyphics, PDF",
-         "Their reading of the Second Branch of the Mabinogi, the tale of Branwen, as an old story of the beginning of things and the flood.",
+         "Their reading of the Second Branch of the Mabinogi, the text of Branwen, as an old story of the beginning of things and the flood.",
          "Eu darlleniad o Ail Gainc y Mabinogi, chwedl Branwen, fel hen stori am ddechrau pethau a’r dilyw.",
          URL + "97"),
     ],

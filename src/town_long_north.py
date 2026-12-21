@@ -127,7 +127,7 @@ LONG = {
  ]),
  "town-bethesda": dict(era="industrial", en=[
     "Through the long strike, cards reading ‘Nid oes bradwr yn y tŷ hwn’ (There is no traitor in this house) hung in the windows of the town, and its choirs toured Britain to raise money for the families.",
-    "Caradog Prichard, whose novel Un Nos Ola Leuad is one of the classics of Welsh writing, was born here in 1904, and the town still speaks the Welsh of the quarries.",
+    "Caradog Prichard, whose novel Un Nos Ola Leuad is one of the classics of Welsh writing, was born here in 1904, and the town still speaks the Cymraeg of the quarries.",
  ], cy=[
     "Drwy’r streic hir crogai cardiau ‘Nid oes bradwr yn y tŷ hwn’ yn ffenestri’r dref, a theithiodd ei chorau drwy Brydain i godi arian i’r teuluoedd.",
     "Ganwyd Caradog Prichard, y mae ei nofel Un Nos Ola Leuad yn un o glasuron llên Cymru, yma yn 1904, ac mae’r dref yn dal i siarad Cymraeg y chwareli.",

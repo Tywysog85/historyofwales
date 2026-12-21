@@ -355,7 +355,7 @@ T2 = {
     "person-mererid-hopwood.html": "Mererid Hopwood: the First Woman to Win the Eisteddfod Chair",
     "person-terry-matthews.html": "Sir Terry Matthews: Newport’s Telecoms Billionaire",
     "place-caerwent.html": "Caerwent Roman Town (Venta Silurum): the Finest Roman Walls",
-    "place-dolwyddelan.html": "Dolwyddelan Castle: Llywelyn the Great’s Tower in Snowdonia",
+    "place-dolwyddelan.html": "Dolwyddelan Castle: Llywelyn the Great’s Tower in Eryri",
     "place-epynt.html": "Mynydd Epynt: the Welsh Community Cleared in 1940",
     "story-epynt.html": "Cofiwch Epynt: How 219 People Lost Their Mountain in 1940",
     "town-llangammarch-wells.html": "Llangammarch Wells: John Penry, Epynt Ponies and a Barium Spa",

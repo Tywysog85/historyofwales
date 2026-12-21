@@ -83,7 +83,7 @@ GROW["caerwent"] = dict(en=[
 
 GROW["segontium"] = dict(en=[
     "## Macsen the emperor",
-    "Magnus Maximus, the Macsen of the tale, was born in Iberia and served under Theodosius the Elder, becoming a leading figure in Britain, and in 381 he held back a great raid of the Picts. In 383 his troops raised him to the purple; he crossed to Gaul, defeated Gratian, and from Trier ruled Gaul, Britain and Spain until he was captured and put to death at Aquileia in August 388.[[cite:g37-mabinogion-macsen,g37-lloyd-maximus]]",
+    "Magnus Maximus, the Macsen of the text, was born in Iberia and served under Theodosius the Elder, becoming a leading figure in Britain, and in 381 he held back a great raid of the Picts. In 383 his troops raised him to the purple; he crossed to Gaul, defeated Gratian, and from Trier ruled Gaul, Britain and Spain until he was captured and put to death at Aquileia in August 388.[[cite:g37-mabinogion-macsen,g37-lloyd-maximus]]",
     "## Father of kings",
     "Wales never forgot him. The Pillar of Eliseg names Sevira, ‘daughter of King Maximus, who killed the king of the Romans’, as an ancestor of the royal house of Powys, and the Harleian genealogies name Maxim Guletic among the forebears of the lines of Powys, Dyfed and the North. In the Dream of Macsen Wledig Cynan stays in Armorica with his men, and when Edward I began his castle at Caernarfon in 1283, below the old fort, its banded towers played on the story of Macsen.[[cite:g37-mabinogion-macsen,g37-lloyd-maximus,g37-macsen-guest,lp-caernarfon-coflein]]",
     "## Elen of the roads",

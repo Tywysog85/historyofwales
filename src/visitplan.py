@@ -72,6 +72,9 @@ BARRIERS = [
     # road is about 34 miles and 92 minutes, round by Rhayader). An upland line also carries a mountain-road factor on the
     # distance and extra minutes for slow single-track roads: (mouth, head, bridges, factor, extra minutes).
     ((52.330, -3.720), (52.190, -3.700), [(52.302, -3.511)], 1.2, 24),   # Elan and Claerwen uplands: round by Rhayader
+    # The Black Mountains ridge between the Grwyne Fawr and the Vale of Ewyas (audit 21 Dec 2026, E01: Blaen-y-Cwm car park to
+    # Llanthony is about 12.4 miles by road, round by Forest Coal Pit and the Gaer, not 5 miles over the hill)
+    ((51.910, -3.058), (51.995, -3.075), [(51.893, -3.055)], 1.2, 0),
 ]
 
 
@@ -182,11 +185,15 @@ MINS = {"dinefwr": 90,   # 20 minutes up through the woods, time at the castle, 
         "dinasemrys": 75, "trerceiri": 90, "caerytwr": 75, "carregcennen": 90, "stfagans": 180, "bigpit": 150, "caernarfon": 105, "conwy": 105,
         "caerffili": 105, "treffynnon": 45, "rhaglan": 90, "tintern": 75, "stdavids": 90, "blaenavon": 75, "orme": 75, "dolaucothi": 105, "castellhenllys": 90,
         "botanic": 120, "library": 60, "dinorwig": 60, "senedd": 45, "wmc": 30, "stadiwm": 75, "dinasbran": 120, "druids-circle-penmaenmawr": 150, "eliseg": 15, "pontcysyllte": 45, "yrysgwrn": 75, "llanystumdwy": 45,
-        "rhondda-heritage-park": 90, "tenby-museum": 90, "aberconwy-house": 40}
+        "rhondda-heritage-park": 90, "tenby-museum": 90, "aberconwy-house": 40,
+        "grwyne-fawr": 90}   # the walk from Blaen-y-Cwm car park to the dam and back takes just over an hour (Visit Mid Wales; audit 21 Dec 2026, E01)
 # Hilltops reached on foot: the planner drives to the car park the walk starts from (the stop's note names it), so the
 # drive time and the Directions button lead there, not to the summit (audit, 28 Nov 2026, item 3).
 PARK_AT = {"dinasbran": (52.97029, -3.17211),   # East Street car park, Llangollen (OpenStreetMap)
-           "druids-circle-penmaenmawr": (53.26771, -3.92213)}   # Fernbrook Road car park, Penmaenmawr, start of Conwy council's upland walk (OpenStreetMap; audit, 11 Dec 2026)
+           "druids-circle-penmaenmawr": (53.26771, -3.92213),   # Fernbrook Road car park, Penmaenmawr, start of Conwy council's upland walk (OpenStreetMap; audit, 11 Dec 2026)
+           "grwyne-fawr": (51.94977, -3.08917)}   # Blaen-y-Cwm car park, head of the Grwyne Fawr road (Geograph 3590513; audit 21 Dec 2026, E01)
+# the car park's name, for the Directions button ("Directions to Blaen-y-Cwm car park")
+PARK_NAME = {"grwyne-fawr": ("Blaen-y-Cwm car park", "faes parcio Blaen-y-Cwm")}   # the Cymraeg follows "i", so it is mutated
 
 # The best known: these win a place in a day before smaller sites nearby
 FLAGSHIP = {"caernarfon", "conwy", "harlech", "beaumaris", "caerffili", "stdavids", "tintern", "rhaglan", "stfagans", "bigpit", "pentreifan",
@@ -560,7 +567,7 @@ def stops():
         la, lo = PARK_AT.get(pid, (p["lat"], p["lon"]))   # a hilltop you walk up to: drive to its car park
         out.append(dict(id=pid, en=p["en"], cy=p["cy"], lat=la, lon=lo, k=KIX[kind], m=m, w=w + .3, e=v["entry"],
                         who=list(wn), url=v["url"], pc=v["pc"], href=f"place-{pid}.html", dEn=p["dEn"], dCy=p["dCy"],
-                        pic=TH.thumb(pic[0]) if pic else "", ill=p["ill"], note=list(v["note"]) if v.get("note") else None, h=hours(pid, who if isinstance(who, str) else "other", v["entry"])))
+                        pic=TH.thumb(pic[0]) if pic else "", ill=p["ill"], pk=list(PARK_NAME[pid]) if pid in PARK_NAME else None, note=list(v["note"]) if v.get("note") else None, h=hours(pid, who if isinstance(who, str) else "other", v["entry"])))
     # the Cadw sites with no place page yet
     root = os.path.dirname(g["SRC"])
     gp = os.path.join(root, "tools", "data", "sites_guardian.json")
@@ -894,7 +901,7 @@ def stop_li(s, n, ta, tl):
     who = s["who"]
     meta = bi(f'{who[0][0].upper() + who[0][1:]} · {ent[0]}', f'{who[1][0].upper() + who[1][1:]} · {ent[1]}') + (f' · <b>{e(s["pc"])}</b>' if s["pc"] else "")
     links = ((f'<a href="{e(s["url"])}" target="_blank" rel="noopener">{bi("Opening times and prices", "Amseroedd agor a phrisiau")} ↗</a>' if s["url"] else "")
-             + f'<a href="{directions(s)}" target="_blank" rel="noopener">{bi("Directions", "Cyfarwyddiadau")} ↗</a>')
+             + f'<a href="{directions(s)}" target="_blank" rel="noopener">{bi("Directions to " + s["pk"][0], "Cyfarwyddiadau i " + s["pk"][1]) if s.get("pk") else bi("Directions", "Cyfarwyddiadau")} ↗</a>')
     note = f'<p class="vp-note">{bi(s["note"][0], s["note"][1])}</p>' if s.get("note") else ""
     if s["href"]:
         wl = f'<a class="wl" href="{s["href"]}">{bi(s["en"], s["cy"])}</a>'
@@ -938,7 +945,7 @@ def area_cards(skip=None):
 def _payload(S, T):
     geo = g["geo"]
     return dict(s=[[s["id"], s["en"], s["cy"], s["lat"], s["lon"], s["k"], s["m"], s["w"], s["e"], s["who"][0], s["who"][1], s["url"], s["pc"], s["href"],
-                    s["dEn"], s["dCy"], s["pic"], s["ill"], *(s["note"] or ["", ""]), s["h"] and [list(x) for x in s["h"]]] for s in S],
+                    s["dEn"], s["dCy"], s["pic"], s["ill"], *(s["note"] or ["", ""]), s["h"] and [list(x) for x in s["h"]], s.get("pk")] for s in S],
                 t=T, K=[[k[1], k[2]] for k in KINDS], L={k: list(v) for k, v in LENGTHS.items()}, B=[[list(x[0]), list(x[1]), [list(y) for y in x[2]], x[3] if len(x) > 3 else 1.0, x[4] if len(x) > 4 else 0] for x in BARRIERS],
                 E={k: list(v) for k, v in ENTRY.items()}, G=[geo["minx"], geo["maxy"], geo["k"], geo["sc"], geo["W"], geo["H"]],
                 sp=g.get("SPRITE_URL", "sprite.svg"), C=[ROAD, KMH, PARK, LUNCH], X=ALIASES, A=[[a[0], a[1], a[2], a[3][0]] for a in AREAS])
