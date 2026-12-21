@@ -130,11 +130,11 @@ CITES["g15-bbc-maesgarmon"] = dict(short=("BBC Papur Fama, 2001", "BBC Papur Fam
     note=("Ysgol Maes Garmon in Mold marked forty years since its founding in 1961; it was the second bilingual secondary school in the whole of Wales, then had 550 pupils, and had taught the actor Rhys Ifans, the broadcaster Gareth Glyn and the judge and football commentator Nic Parry.",
           "Roedd Ysgol Maes Garmon yn yr Wyddgrug yn nodi deugain mlynedd ers ei sefydlu yn 1961; hi oedd yr ail ysgol uwchradd ddwyieithog yng Nghymru gyfan, roedd ganddi 550 o ddisgyblion, ac roedd wedi addysgu’r actor Rhys Ifans, y darlledwr Gareth Glyn a’r barnwr a’r sylwebydd pêl-droed Nic Parry."),
     url="https://www.bbc.co.uk/cymru/gogleddddwyrain/papurau_bro/papur_fama/newyddion/hydref01.shtml", lang="cy")
-CITES["g15-mls-maesgarmon"] = dict(short=("My Local School", "Fy Ysgol Leol"), t="Maes Garmon (school 6644018)",
-    by=("Welsh Government, My Local School", "Llywodraeth Cymru, Fy Ysgol Leol"),
-    note=("Maes Garmon, Mold, in Flintshire, is a Welsh-medium secondary school for ages 11 to 19, with 557 pupils in 2026.",
-          "Mae Maes Garmon, yr Wyddgrug, yn Sir y Fflint, yn ysgol uwchradd Gymraeg i rai 11 i 19 oed, gyda 557 o ddisgyblion yn 2026."),
-    url="https://mylocalschool.gov.wales/School/6644018?lang=en")
+CITES["g15-mls-maesgarmon"] = dict(short=("Estyn, 2026", "Estyn, 2026"), t="Inspection report: Ysgol Maes Garmon 2026 (school 6644018)",
+    by=("Estyn, His Majesty’s Inspectorate for Education and Training in Wales, December 2026", "Estyn, Arolygiaeth Ei Fawrhydi dros Addysg a Hyfforddiant yng Nghymru, Rhagfyr 2026"),
+    note=("Ysgol Maes Garmon, Stryd Conwy, Mold, a secondary school maintained by Flintshire County Council; inspection begun 19 October 2026; number of pupils on roll 557.",
+          "Ysgol Maes Garmon, Stryd Conwy, yr Wyddgrug, ysgol uwchradd a gynhelir gan Gyngor Sir y Fflint; dechreuwyd yr arolygiad 19 Hydref 2026; nifer y disgyblion ar y gofrestr 557."),
+    url="https://estyn.gov.wales/app/uploads/2026/12/Inspection-report-Ysgol-Maes-Garmon-2026.pdf")
 CITES["g15-bbc-glanclwyd70"] = dict(short=("BBC Cymru Fyw, 2026", "BBC Cymru Fyw, 2026"), t="Lluniau: Cyn-ddisgyblion adnabyddus Ysgol Glan Clwyd",
     by=("Rhys Ffrancon, BBC Cymru Fyw, 23 January 2026", "Rhys Ffrancon, BBC Cymru Fyw, 23 Ionawr 2026"),
     note=("For the school’s seventieth year: Ysgol Glan Clwyd opened in Rhyl in 1956 and moved to St Asaph in 1969. Its well-known former pupils include Non Parry and Rachael Solomon of Eden, Becky Brewerton, Arfon Haines Davies, Manon Rhys, Mared Williams, Tara Bethan, Bryn Williams, Amber Davies, Caryl Parry Jones, Rebecca Trehearn, Peredur Owen Griffiths, Lisa Gwilym, Eleri Earnshaw and Gareth ‘Gaz Top’ Jones.",

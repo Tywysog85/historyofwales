@@ -35,9 +35,9 @@ Before writing, measure the live page (src/short_reads.words): some were grown t
 - [x] Strata Marcella, Ystrad Marchell (places/strata-marcella) NEW 15 Dec, 10 min
 - [x] Aberconwy and Maenan (places/aberconwy-abbey) NEW 16 Dec, 10 min
 - [x] Llantarnam (places/llantarnam-abbey) NEW 16 Dec, 10 min
-- [ ] Grace Dieu (new)
-- [ ] Caldey, Ynys Bŷr (new; old priory and the monks' abbey of today)
-- [ ] Llanllugan and Llanllyr, the nunneries (new, perhaps one page)
+- [ ] Grace Dieu (new; no picture on the site yet: fetch one first, then write)
+- [x] Caldey, Ynys Bŷr (new; old priory and the monks' abbey of today) — 21 Dec, place-caldey-island
+- [x] Llanllugan and Llanllyr, the nunneries (new, one page) — 21 Dec, place-llanllugan-llanllyr
 - [ ] Beddgelert (new)
 - [ ] Ynys Seiriol, Puffin Island (new, or with Penmon)
 

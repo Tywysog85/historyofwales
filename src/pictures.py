@@ -1650,3 +1650,13 @@ EXTRA.update({
 })
 PAGE["place-aberconwy-abbey.html"] = "c:Statue of Llywelyn the Great, Conwy - geograph.org.uk - 1964892.jpg@50% 30%"
 PAGE["place-llantarnam-abbey.html"] = "c:Entrance to Llantarnam Abbey - geograph.org.uk - 1595825.jpg"
+
+# Abbeys night 4 (21 Dec 2026): Caldey and Llanllugan/Llanllyr (src/place_long_cathedral_<id>.py)
+EXTRA.update({
+    "Caldey Monastery.jpg": ("Natalie-S", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",
+        "The monastery on Caldey, Ynys Bŷr, off Tenby, where Cistercian monks live today", "Y fynachlog ar Ynys Bŷr, ger Dinbych-y-pysgod, lle mae mynaich Sistersaidd yn byw heddiw"),
+    "Llanllugan church (geograph 5805970).jpg": ("Philip Halling", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+        "Llanllugan church, the church of the Cistercian nuns of Llanllugan, which keeps their fifteenth-century glass", "Eglwys Llanllugan, eglwys lleianod Sistersaidd Llanllugan, sy’n cadw eu gwydr o’r bymthegfed ganrif"),
+})
+PAGE["place-caldey-island.html"] = "c:Caldey Monastery.jpg"
+PAGE["place-llanllugan-llanllyr.html"] = "c:Llanllugan church (geograph 5805970).jpg"

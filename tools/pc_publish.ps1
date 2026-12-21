@@ -26,6 +26,10 @@
 #     https://historyofwales-photos.pages.dev) and go to their own free project, historyofwales-photos, before the
 #     site (16 Dec 2026: the site had reached 17,275 files). A failed photos upload STOPS the publish: the pages
 #     would point at photos that are not there.
+#     Photos are only ever ADDED before the site goes up (robocopy /E, never /MIR), so a photo the new pages no longer
+#     use stays in the photos project while the live (older) site may still point at it. Only after the site upload
+#     succeeds is the photos copy trimmed to what the new site uses (robocopy /MIR); the trim reaches Cloudflare with
+#     the next photos upload, which the then-live site no longer needs (ChatGPT finding on PR 1648, 21 Dec 2026).
 # A lock older than 50 minutes is cleared (and its run stopped if it is still hanging), so a killed or
 # stuck run can never block later publishes (28 Nov 2026: a run killed at 19:13 blocked 20:00 and 22:00).
 # Log: publish.log next to this script (trimmed to stay under ~1 MB).
@@ -178,7 +182,8 @@ try {
         $split = & $Python tools/split_photos.py 2>&1
         if ($LASTEXITCODE -ne 0) { Log "Photos split FAILED: $(($split | Select-Object -Last 6) -join ' | ')"; Status 'failed' 'Moving the photos out of the site failed.' $head; return }
         Log "Photos split: $(($split | Select-Object -First 3) -join ' | ')"
-        robocopy "$Repo\_photos" $PhotoCopy /MIR /NFL /NDL /NJH /NJS /NP /R:2 /W:5 | Out-Null
+        # Add only (/E): never remove a photo before the new site is up (step 8).
+        robocopy "$Repo\_photos" $PhotoCopy /E /NFL /NDL /NJH /NJS /NP /R:2 /W:5 | Out-Null
         if ($LASTEXITCODE -ge 8) { Log "Copying _photos failed (robocopy $LASTEXITCODE)."; Status 'failed' 'Copying the photos failed.' $head; return }
         $photosOk = $false
         for ($try = 1; $try -le 4; $try++) {
@@ -245,6 +250,11 @@ try {
     }
     if (-not $ok) { Log 'Upload FAILED after 4 tries.'; Status 'failed' 'The upload to Cloudflare failed 4 times.' $head; return }
     Status 'ok' "Published $($head.Substring(0,8)).$cardNote" $head
+    # The new site is live: now trim the photos copy to the photos it uses (step 8); Cloudflare gets the trim next run.
+    if (Test-Path "$Repo\_photos") {
+        robocopy "$Repo\_photos" $PhotoCopy /MIR /NFL /NDL /NJH /NJS /NP /R:2 /W:5 | Out-Null
+        if ($LASTEXITCODE -ge 8) { Log "Trimming the photos copy failed (robocopy $LASTEXITCODE); the old photos stay until next time." }
+    }
 
     Set-Content $LastFile $head
     Set-Content $DayFile $today
