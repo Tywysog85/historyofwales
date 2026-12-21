@@ -9,6 +9,22 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-21", "Three More Castles: Plas Baglan, Prestatyn and Rudbaxton Rath", "Tri Chastell Arall: Plas Baglan, Prestatyn a Rhath Rudbaxton",
+     "Five-minute reads in English and Cymraeg: Plas Baglan above Port Talbot, the stone court of the lords of Afan, heirs of Iestyn ap Gwrgant; Prestatyn Castle in Tegeingl, destroyed by Owain Gwynedd, Cadwaladr and the Lord Rhys at the end of 1167; and Rudbaxton Rath near Haverfordwest, the best preserved of the raths of Pembrokeshire.",
+     "Darlleniadau pum munud yn Saesneg a Chymraeg: Plas Baglan uwchben Port Talbot, llys carreg arglwyddi Afan, etifeddion Iestyn ap Gwrgant; Castell Prestatyn yn Nhegeingl, a ddinistriwyd gan Owain Gwynedd, Cadwaladr a’r Arglwydd Rhys ddiwedd 1167; a Rhath Rudbaxton ger Hwlffordd, y gorau ei chyflwr o rathau Sir Benfro.",
+     "place-plas-baglan.html"),
+    ("2026-12-21", "Caldey Island", "Ynys Bŷr",
+     "A new page on Caldey, Ynys Bŷr: the island of Pyr and Samson, the Caldey Stone, the priory with its leaning spire, and the monks who still live there.",
+     "Tudalen newydd am Ynys Bŷr: ynys Pyr a Samson, Carreg Ynys Bŷr, y priordy a’i feindwr gwyrgam, a’r mynaich sy’n byw yno o hyd.",
+     "place-caldey-island.html"),
+    ("2026-12-21", "Llanllugan and Llanllyr Nunneries", "Lleiandai Llanllugan a Llanllŷr",
+     "A new page on the two Cistercian nunneries of medieval Wales: Llanllugan, founded by Maredudd ap Rhobert of Cydewain, and Llanllyr, founded by the Lord Rhys.",
+     "Tudalen newydd am ddau leiandy Sistersaidd Cymru’r Oesoedd Canol: Llanllugan, a sefydlwyd gan Faredudd ap Rhobert o Gedewain, a Llanllŷr, a sefydlwyd gan yr Arglwydd Rhys.",
+     "place-llanllugan-llanllyr.html"),
+    ("2026-12-21", "Two mountain reservoirs: Crai and Grwyne Fawr", "Dwy gronfa fynydd: Crai a Grwyne Fawr",
+     "Two new ten-minute pages in English and Cymraeg: Crai Reservoir in Fforest Fawr, built for Swansea between 1898 and about 1907, and Grwyne Fawr high in the Black Mountains, built from 1912 to 1928 with its own railway and the navvy village of Tin Town.",
+     "Dwy dudalen deg munud newydd yn Saesneg a Chymraeg: Cronfa Crai yn Fforest Fawr, a godwyd i Abertawe rhwng 1898 a thua 1907, a Grwyne Fawr yn uchel yn y Mynyddoedd Duon, a godwyd rhwng 1912 a 1928 gyda’i rheilffordd ei hun a phentref y llafurwyr, Tin Town.",
+     "place-grwyne-fawr.html"),
     ("2026-12-21", "New Long Read: The Arthurian Dynasty", "Erthygl Newydd: Llinach Arthur",
      "Arthur’s Glamorgan ancestors king by king, from the numbered line of the old kings of Morgannwg to Iestyn, as Wilson and Blackett trace them, with a companion page on St Gildas and the saints of Arthur’s age.",
      "Hynafiaid Arthur ym Morgannwg fesul brenin, o linach rifedig hen frenhinoedd Morgannwg hyd Iestyn, fel yr olrheinia Wilson a Blackett hwy, gydag erthygl gydymaith am Sant Gildas a saint oes Arthur.",
@@ -3701,6 +3717,7 @@ NEWS.sort(key=lambda n: n[0], reverse=True)
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "place-plas-baglan.html": ['places/plas-baglan', 'places/prestatyn-castle', 'places/rudbaxton-rath'],
     "2026-12-17|place-hendy-castle.html": ['places/hendy-castle', 'people/gredifael'],
     "2026-12-17|person-saints-of-gower-and-glamorgan.html": ['people/saints-of-gower-and-glamorgan', 'people/saints-of-cardiff-and-gwent', 'people/saints-of-north-pembrokeshire', 'people/saints-of-dyffryn-clwyd', 'people/saints-of-llandeilo-fawr'],
     '2026-12-16|person-nansi-richards.html': ['people/cledwyn-hughes', 'people/nansi-richards', 'people/wynford-vaughan-thomas', 'people/owain-ap-cadwgan', 'places/plas-newydd-anglesey', 'places/aberconwy-house'],
@@ -3814,6 +3831,7 @@ GROUPS = {
     "person-dafydd-ab-ifan-ab-einion.html": ['people/john-trefor', 'people/gruffudd-ap-nicolas', 'people/dafydd-ab-ifan-ab-einion', 'people/dafydd-nanmor',
                                              'people/dafydd-llwyd-mathafarn', 'places/dyffryn-ardudwy-chambered-tomb', 'places/capel-garmon-chambered-tomb',
                                              'places/st-lythans-chambered-tomb', 'places/carreg-coetan-arthur-chambered-tomb'],
+    "2026-12-21|place-grwyne-fawr.html": ['places/crai-reservoir', 'places/grwyne-fawr'],
     "2026-12-16|place-taf-fechan.html": ['places/taf-fechan', 'places/neuadd-reservoirs', 'places/talybont-reservoir', 'places/usk-reservoir'],
     "2026-12-15|place-cardiff-bay-barrage.html": ['places/cardiff-bay-barrage', 'places/llys-y-fran', 'places/llandegfedd', 'places/taf-fawr'],
     "2026-12-14|place-electric-mountain.html": ['places/trawsfynydd', 'places/ffestiniog-stwlan', 'places/electric-mountain', 'places/nant-y-moch'],

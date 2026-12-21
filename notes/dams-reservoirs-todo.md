@@ -32,8 +32,8 @@ Every new page: a 10-minute read (2,200+ English words) in English and Cymraeg, 
 - [x] Upper and Lower Neuadd (Brecon Beacons, for Merthyr), live 16 Dec: /en/places/neuadd-reservoirs
 - [x] Talybont Reservoir (1939, for Newport), live 16 Dec: /en/places/talybont-reservoir
 - [x] Usk Reservoir (1955, for Swansea), live 16 Dec: /en/places/usk-reservoir
-- [ ] Crai (Cray) Reservoir (1907, for Swansea)
-- [ ] Grwyne Fawr (1912–1928; high in the Black Mountains, the navvies' village)
+- [x] Crai (Cray) Reservoir (1907, for Swansea), live 21 Dec: /en/places/crai-reservoir
+- [x] Grwyne Fawr (1912–1928; high in the Black Mountains, the navvies' village), live 21 Dec: /en/places/grwyne-fawr
 - [ ] Llyn Fawr, Rhigos (1912; the Late Bronze Age / Early Iron Age hoard found while it was dug)
 - [ ] Upper and Lower Lliw (1860s–1890s, for Swansea)
 - [ ] Ystradfellte Reservoir (1914)
