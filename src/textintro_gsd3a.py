@@ -42,7 +42,7 @@ CITES = {
         "https://biography.wales/article/s-DAFY-BEN-1230"),
     "g3a-dwb-bleddyn": _c(
         DWB_S, "Bleddyn Fardd (fl. 1268–1283), poet", DWB,
-        ("One of the poets of the independent Welsh princes; thirteen of his odes are kept in the Hendregadredd manuscript (NLW MS 6680B); he sang chiefly to the sons of Gruffydd ap Llywelyn ap Iorwerth and the lords of Gwynedd; his earliest datable ode is the elegy for Goronwy ab Ednyfed (died 1268), his latest an ode to the three sons of Gruffydd after 1283.",
+        ("One of the poets of the independent Welsh princes; thirteen of his odes are kept in the Hendregadredd manuscript (NLW MS 6680B); he sang chiefly to the sons of Gruffydd ap Llywelyn ap Iorwerth and the chieftains of Gwynedd; his earliest datable ode is the elegy for Goronwy ab Ednyfed (died 1268), his latest an ode to the three sons of Gruffydd after 1283.",
          "Un o feirdd y tywysogion Cymreig annibynnol; cedwir tair awdl ar ddeg o’i waith yn Llawysgrif Hendregadredd (LlGC 6680B); canai’n bennaf i feibion Gruffudd ap Llywelyn ap Iorwerth ac i benaethiaid Gwynedd; ei awdl gynharaf y gellir ei dyddio yw’r farwnad i Oronwy ab Ednyfed (bu farw 1268), a’r ddiweddaraf awdl i dri mab Gruffudd wedi 1283."),
         "https://biography.wales/article/s-BLED-FAR-1268"),
     # ---- Cynddelw and Owain Fychan ----
