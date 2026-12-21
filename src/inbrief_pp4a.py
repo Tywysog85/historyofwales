@@ -1,0 +1,21 @@
+# -*- coding: utf-8 -*-
+"""In Brief summaries, batch pp4a (poem pages, week 4: Henry Vaughan and George Herbert), English and Cymraeg."""
+
+BRIEF = {
+    'text-henry-vaughan-retreat.html': dict(
+        en='Henry Vaughan (1621–1695), the Silurist of Newton by the Usk in Brecknockshire, printed Silex Scintillans in 1650, with a second book in 1655, after turning to a religious life under the influence of George Herbert. This page gives four whole poems of light in his own English: ‘The Retreate’, ‘Peace’, ‘The World’, which begins ‘I saw Eternity the other night’, and ‘They are all gone into the world of light!’',
+        cy='Argraffodd Henry Vaughan (1621–1695), y Silwriad o Drenewydd ar Wysg ym Mrycheiniog, Silex Scintillans yn 1650, gydag ail lyfr yn 1655, wedi iddo droi at fywyd crefyddol dan ddylanwad George Herbert. Mae’r dudalen hon yn rhoi pedair cerdd gyfan am oleuni yn ei Saesneg ei hun: ‘The Retreate’, ‘Peace’, ‘The World’, sy’n dechrau ‘I saw Eternity the other night’, a ‘They are all gone into the world of light!’',
+        about=dict(jobTitle=None, events=[('Silex Scintillans printed', '1650', 'London'), ('Silex Scintillans printed again with a second book', '1655', 'London'), ('Henry Vaughan dies and is buried at Llansantffraed', '1695', 'Llansantffraed')], alternateName=None, homeLocation=None)),
+    'text-henry-vaughan-usk.html': dict(
+        en='Henry Vaughan called himself Olor Iscanus, the Swan of Usk, and in ‘To the River Isca’ (1651) he vowed to leave such a light behind him as would redeem the Usk from oblivious night. This page gives that poem whole with three more from Silex Scintillans full of the life of his valley in Brecknockshire: ‘The Water-fall’, ‘Man’ and ‘Cock-crowing’.',
+        cy='Galwodd Henry Vaughan ei hun yn Olor Iscanus, Alarch Wysg, ac yn ‘To the River Isca’ (1651) addunedodd adael ar ei ôl y fath oleuni ag a achubai Wysg rhag nos angof. Mae’r dudalen hon yn rhoi’r gerdd honno’n gyfan gyda thair arall o Silex Scintillans sy’n llawn o fywyd ei ddyffryn ym Mrycheiniog: ‘The Water-fall’, ‘Man’ a ‘Cock-crowing’.',
+        about=dict(jobTitle=None, events=[('Olor Iscanus dedicated at Newton by Usk', '1647', 'Newton by Usk'), ('Olor Iscanus printed', '1651', 'London')], alternateName=None, homeLocation=None)),
+    'text-george-herbert-collar.html': dict(
+        en='George Herbert (1593–1633), of the Herberts of Montgomery, Public Orator of Cambridge and member of Parliament for Montgomery, became a country priest at Bemerton, and his poems were printed in The Temple at Cambridge in 1633, the year of his death. This page gives four whole poems: ‘The Collar’, ‘The Pulley’, ‘Vertue’ and ‘Love’, the welcome that ends ‘So I did sit and eat.’',
+        cy='Daeth George Herbert (1593–1633), o Herbertiaid Trefaldwyn, Areithydd Cyhoeddus Caergrawnt ac aelod seneddol dros Drefaldwyn, yn offeiriad gwlad yn Bemerton, ac argraffwyd ei gerddi yn The Temple yng Nghaergrawnt yn 1633, blwyddyn ei farw. Mae’r dudalen hon yn rhoi pedair cerdd gyfan: ‘The Collar’, ‘The Pulley’, ‘Vertue’ a ‘Love’, y croeso sy’n gorffen ‘So I did sit and eat.’',
+        about=dict(jobTitle=None, events=[('George Herbert elected member of Parliament for Montgomery', '1624', 'Montgomery'), ('The Temple printed', '1633', 'Cambridge')], alternateName=None, homeLocation=None)),
+    'text-george-herbert-easter-wings.html': dict(
+        en='Four whole poems of praise by George Herbert of the Herberts of Montgomery, from The Temple (Cambridge, 1633): ‘Easter wings’, printed sideways in the shape of two pairs of wings; ‘Prayer’, a sonnet of pictures ending ‘something understood’; ‘Antiphon’, ‘Let all the world in ev’ry corner sing’; and ‘The Elixer’, ‘Teach me, my God and King’.',
+        cy='Pedair cerdd gyfan o fawl gan George Herbert o Herbertiaid Trefaldwyn, o The Temple (Caergrawnt, 1633): ‘Easter wings’, a argraffwyd ar ei hochr ar lun dau bâr o adenydd; ‘Prayer’, soned o ddarluniau sy’n gorffen ‘something understood’; ‘Antiphon’, ‘Let all the world in ev’ry corner sing’; a ‘The Elixer’, ‘Teach me, my God and King’.',
+        about=dict(jobTitle=None, events=[('The Temple printed', '1633', 'Cambridge')], alternateName=None, homeLocation=None)),
+}

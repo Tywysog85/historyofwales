@@ -243,10 +243,10 @@ CITES["g25-coflein-stmary-felinheli"] = dict(short=_COF, t="Eglwys Santes Fair, 
     url="https://coflein.gov.uk/en/site/43784/", lang="en")
 
 # ---------- Penygroes and Talysarn ----------
-CITES["g25-mls-dyffrynnantlle"] = dict(short=("My Local School", "Fy Ysgol Leol"), t="Ysgol Dyffryn Nantlle (school 6614007)", by=("Welsh Government, My Local School", "Llywodraeth Cymru, Fy Ysgol Leol"),
+CITES["g25-mls-dyffrynnantlle"] = dict(short=("Estyn", "Estyn"), t="Ysgol Dyffryn Nantlle (school 6614007)", by=("Estyn, school profile", "Estyn, proffil yr ysgol"),
     note=("Ysgol Dyffryn Nantlle, Penygroes, is a Welsh-medium secondary school for ages 11 to 19, maintained by Gwynedd Council.",
           "Ysgol uwchradd Gymraeg ar gyfer oedran 11 i 19 yw Ysgol Dyffryn Nantlle, Pen-y-groes, a gynhelir gan Gyngor Gwynedd."),
-    url="https://mylocalschool.gov.wales/School/6614007?lang=en", lang="en")
+    url="https://estyn.gov.wales/education-providers/ysgol-dyffryn-nantlle/", lang="en")
 CITES["g25-coflein-dorothea"] = dict(short=_COF, t="Dorothea Quarry (NPRN 40539)", by=_COF_BY,
     note=("One of the iconic slate quarries of north-west Wales (Gwynedd), opened in 1829, where smaller quarries grew together into one giant pit, now flooded; it closed in 1970; its Cornish beam engine was one of the last installed and is the youngest survivor in Britain; part of the Slate Landscape of Northwest Wales World Heritage Site, inscribed in July 2021.",
           "Un o chwareli llechi eiconig gogledd-orllewin Cymru (Gwynedd), a agorwyd yn 1829, lle tyfodd chwareli llai yn un twll anferth, dan ddŵr heddiw; caeodd yn 1970; roedd ei pheiriant trawst Cernywaidd yn un o’r olaf a osodwyd a hi yw’r ieuengaf sydd wedi goroesi ym Mhrydain; rhan o Safle Treftadaeth y Byd Tirwedd Llechi Gogledd-orllewin Cymru, a arysgrifwyd ym mis Gorffennaf 2020."),

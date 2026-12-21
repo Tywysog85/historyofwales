@@ -50,6 +50,10 @@ for _f in sorted(glob.glob(os.path.join(_DIR, "pp_*.py"))):
     for n, q in enumerate(p["poems"], 1):
         fig = f"pp-{_id}-{n}"
         kw = {"key": q["key"]} if q.get("key") else ({} if q.get("old") else {"key": _MINE})
+        if q.get("labels"):  # a poem written in English: labels/olang name the original's language
+            kw["labels"] = tuple(tuple(x) for x in q["labels"])
+        if q.get("olang"):
+            kw["olang"] = q["olang"]
         FIGS[fig] = full((q["en"], q["cy"]), q["welsh"], q["english"], q["where"], q.get("url", ""), **kw)
         figs[f"!!POEM{n}"] = f"!! {fig}"
     for g in ("guideEn", "guideCy"):
@@ -59,9 +63,10 @@ for _f in sorted(glob.glob(os.path.join(_DIR, "pp_*.py"))):
     TEXTS.append(dict(id=_id, en=p["en"], cy=p["cy"], date=p["date"], dateCy=p["dateCy"], era=p.get("era", "glyndwr"),
                       sumEn=p["sumEn"], sumCy=p["sumCy"], kept=p["kept"], pic=p["pic"]))
     nl = sum(1 for q in p["poems"] for x in q["welsh"] if x)
+    _eng = bool(p["poems"]) and all(q.get("olang") == "en" for q in p["poems"])
     if p["poems"]:
-        pen = [f"|| Poet | {p['poetEn']}", f"|| Poems | {len(p['poems'])} poems, {nl} lines in Welsh"]
-        pcy = [f"|| Bardd | {p['poetCy']}", f"|| Cerddi | {len(p['poems'])} o gerddi, {nl} o linellau yn Gymraeg"]
+        pen = [f"|| Poet | {p['poetEn']}", f"|| Poems | {len(p['poems'])} poems, {nl} lines in {"English" if _eng else "Welsh"}"]
+        pcy = [f"|| Bardd | {p['poetCy']}", f"|| Cerddi | {len(p['poems'])} o gerddi, {nl} o linellau yn {"Saesneg" if _eng else "Gymraeg"}"]
     else:  # poems still in copyright: guide and short quotes only, the whole poems linked (noteEn/noteCy say where)
         pen = [f"|| Poet | {p['poetEn']}", f"|| Poems | {p['factEn']}"]
         pcy = [f"|| Bardd | {p['poetCy']}", f"|| Cerddi | {p['factCy']}"]
