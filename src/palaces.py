@@ -273,7 +273,7 @@ STORY_CY = [
     "gwaith maen sych, ac efallai iddo sefyll dros bedwar metr o uchder ar un adeg.[[cite:lp-caerdrewyn-coflein,g75-cpat-caerdrewyn]] "
     "Mae’r rhan fwyaf o dai crwn â muriau carreg yn y gogledd-orllewin yn perthyn i Oes yr Haearn, a buont yn cael eu "
     "defnyddio drwy’r blynyddoedd Rhufeinig.[[cite:rr-roundhouse]]",
-    "## A Adeiladodd Penaethiaid y De Mewn Carreg?",
+    "## A Adeiladodd Tywysogion y De Mewn Carreg?",
     "Yn y de hefyd adeiladodd y Brythoniaid â charreg, er mai fel wyneb clawdd yn amlach nag fel mur ar ei ben ei hun. Yng "
     "Nghastell Henllys yng ngogledd Sir Benfro, lle roedd y Demetae’n byw, roedd prif borth y bumed ganrif CC yn dramwyfa "
     "hir â muriau carreg rhwng parau o byst pren mawr, gyda siambrau gwylwyr yn ei hochrau, ac mae enw’r lle ei hun yn "
@@ -281,7 +281,7 @@ STORY_CY = [
     "glawdd mewnol wedi’i wynebu â charreg, ffosydd wedi’u torri’n ddwfn i’r calchfaen, a mynedfa a ailadeiladwyd ac a "
     "gryfhawyd tua 50 CC.[[cite:lp-llanmelin-cadwdig]] Ar lan Hafren roedd y gaer bentir fawr yn Sudbrook yn gwarchod y "
     "groesfan, a muriau carreg yn dal ei rhagfur mewnol, a bu pobl yn byw ynddi o’r ail ganrif CC hyd yr ail ganrif OC.[[cite:psk-cadw-sudbrook]]",
-    "Tai crwn o bren, plethwaith a gwellt oedd tai penaethiaid y de gan mwyaf, hyd y gwyddom o’r cloddio, o fewn y "
+    "Tai crwn o bren, plethwaith a gwellt oedd tai tywysogion y de gan mwyaf, hyd y gwyddom o’r cloddio, o fewn y "
     "rhagfuriau hyn â’u hwynebau carreg, fel y tai crwn mawr sy’n sefyll eto yng Nghastell Henllys ar yr union fannau lle "
     "safent.[[cite:lp-henllys-coflein,rr-roundhouse]] Felly dyma’r ateb gorau i’r cwestiwn: adeiladodd Brythoniaid Cymru’n "
     "odidog mewn carreg cyn Rhufain, yn eu beddau, eu caerau ac, yn y gogledd-orllewin, eu tai; ond gyda’r Rhufeiniaid y "

@@ -314,7 +314,7 @@ CITES = {
         short=("Wikipedia", "Wikipedia"),
         t="The Dream of Macsen Wledig",
         by=("Wikipedia", "Wikipedia"),
-        note=("“Macsen Wledig, the Emperor of Rome, dreams one night of a lovely maiden in a wonderful, far-off land”; his messengers find her in a castle in Britain, daughter of a chieftain at Segontium; Elen accepts and loves him; he orders three castles built for his bride and gives her father rule over the island; with men of Britain under Elen’s brother Cynan he wins back Rome, and rewards them with the part of Gaul that becomes Brittany.",
+        note=("“Macsen Wledig, the Emperor of Rome, dreams one night of a lovely maiden in a wonderful, far-off land”; his messengers find her in a castle in Britain, daughter of a prince at Segontium; Elen accepts and loves him; he orders three castles built for his bride and gives her father rule over the island; with men of Britain under Elen’s brother Cynan he wins back Rome, and rewards them with the part of Gaul that becomes Brittany.",
               "Mae Macsen Wledig, Ymerawdwr Rhufain, yn breuddwydio un noson am forwyn hyfryd mewn gwlad bell ryfeddol; mae ei negeswyr yn ei chael mewn castell ym Mhrydain, merch i bennaeth yn Segontium; mae Elen yn ei dderbyn a’i garu; mae’n peri codi tri chastell i’w briodferch ac yn rhoi rheolaeth yr ynys i’w thad; gyda gwŷr Prydain dan Gynan, brawd Elen, mae’n ennill Rhufain yn ôl, ac yn eu gwobrwyo â’r rhan o Âl a ddaw’n Llydaw."),
         url="https://en.wikipedia.org/wiki/The_Dream_of_Macsen_Wledig", lang="en"),
     "ro-confessio": dict(

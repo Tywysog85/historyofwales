@@ -604,7 +604,7 @@ LONG["town-margam"] = dict(rich=True, en=[
     "## Mynydd y Castell",
     "In the park an isolated hill, Mynydd y Castell, was fortified in the Iron Age by a single rampart that encloses a D-shaped hillfort of 2.7 hectares.[[cite:g08-heneb-mynyddcastell]]",
     "## The stones",
-    "Nearly thirty inscribed stones and crosses, some from the first days of Christianity in sixth-century Wales, show the Christian culture of Margam; many first stood as milestones on Roman roads and were reused in memory of local chieftains. One reads BODVOCI HIC IACIT, Bodvoc lies here, son of Catotigirnus. Later come great disc-headed crosses of the ninth and tenth centuries. They stand today in the Margam Stones Museum, one of the earliest church schools in Wales.[[cite:g08-cadw-margamstones,st-bodvoc]]",
+    "Nearly thirty inscribed stones and crosses, some from the first days of Christianity in sixth-century Wales, show the Christian culture of Margam; many first stood as milestones on Roman roads and were reused in memory of local princes. One reads BODVOCI HIC IACIT, Bodvoc lies here, son of Catotigirnus. Later come great disc-headed crosses of the ninth and tenth centuries. They stand today in the Margam Stones Museum, one of the earliest church schools in Wales.[[cite:g08-cadw-margamstones,st-bodvoc]]",
     "## The abbey",
     "Margam Abbey was founded in 1147, when Robert of Gloucester, Earl of Glamorgan, granted lands to the Cistercians, and most of the nave of its church is still the parish church. By 1540 Sir Rice Mansel of Oxwich had acquired most of the abbey lands and built a great Tudor house there, and in 1805 Thomas Mansel Talbot restored the church.[[cite:g08-blb-margamabbey]]",
     "## Castle and orangery",

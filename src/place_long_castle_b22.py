@@ -494,7 +494,7 @@ _s("cb22-gh-domen", "Gatehouse gazetteer", "Gasetïr Gatehouse", "Castell y Dome
 _s("cb22-lewis-llangyndeyrn", "Lewis, Topographical Dictionary", "Lewis, Topographical Dictionary", "A Topographical Dictionary of Wales: Llangendeirn", *_LEWISW,
    "Llangendeirn (Llan-gyndeyrn), a parish in the hundred of Kidwelly, 5 miles south-east of Carmarthen, 2,624 inhabitants; named from "
    "Cyndeyrn, a Welsh saint, whose festival is 25 July; ‘thought to have been anciently the residence either of some of the native "
-   "princes of South Wales, or of some chieftain of distinction’, and the remains of an old mansion called Hên Blâs, ‘the old hall’, "
+   "princes of South Wales, or of some chieftain of distinction’, and the remains of an old mansion called Hên Blâs, ‘the old hall’, "  # chieftain-ok (quote)
    "turned into a stable, seem to confirm it; coal, iron and limestone, with a ridge of excellent limestone and fine black and speckled "
    "marble sent to Bristol; a fair on 5 August; the church of St Cyndeyrn, ‘spacious and plain’, with one of the finest churchyards in "
    "the country; Glyn Abbey, a private house, thought to stand on the site of an ancient religious house.",

@@ -23,6 +23,8 @@ import phone_rows as PROWS  # noqa: E402  (phones: chip rows wrap down the page,
 PROWS.check(ROOT)  # stops at once, before the long build
 import miles_rule as MILES  # noqa: E402  (miles, never km, on every page: src/miles_rule.py, Ifan 26 Nov 2026)
 MILES.check(ROOT)  # stops at once if a distance in km has crept back in
+import chieftain_rule as CHIEF  # noqa: E402  (no king or prince called a chieftain, Ifan 21 Dec 2026)
+CHIEF.check(ROOT)
 import pounds_rule as POUNDS  # noqa: E402  (pounds, never dollars, for money: src/pounds_rule.py, Ifan 15 Dec 2026)
 POUNDS.check(ROOT)  # stops at once if a dollar sign before a number has crept into page text
 import feelings_rule as FEEL  # noqa: E402  (no feelings in the site's own voice, Ifan 8 Dec 2026: src/feelings_rule.py)

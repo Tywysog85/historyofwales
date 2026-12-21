@@ -42,7 +42,7 @@ _s("cb11-borrow-ode", "Borrow, Wild Wales", "Borrow, Wild Wales",
    "smoke-ejecting chimneys up’; nine halls, each with nine wardrobes; a church with glazed windows, an orchard, a park of "
    "fallow deer, a warren, a mill ‘a rushing brook upon’, a pigeon tower of stone, a fish-pond with perch and jack, herons "
    "and peacocks, ale from Shrewsbury; ‘Of all her sex his wife’s the best’; ‘His bairns approach me, pair by pair, / O what "
-   "a nest of chieftains fair!’; ‘Here difficult it is to catch / A sight of either bolt or latch’; ‘And ne’er shall thirst "
+   "a nest of chieftains fair!’; ‘Here difficult it is to catch / A sight of either bolt or latch’; ‘And ne’er shall thirst "  # chieftain-ok (quote)
    "or hunger rude / In Sycharth venture to intrude.’",
    "Ar y domen yn Sycharth llafarganodd Borrow y cyfieithiad Saesneg a wnaeth yn fachgen o gywydd Iolo Goch i Sycharth, a’i "
    "argraffu’n gyfan: mae’n dechrau ‘Twice have I pledg’d my word to thee / To come thy noble face to see’; mae’n sôn am y "
@@ -391,7 +391,7 @@ LONG["sycharth"] = dict(
         "The fishpond was full of pike, and Bradley adds that it held gwyniaid brought from Bala Lake. Herons and peacocks walked about the grounds.[[cite:t3pb-brad-sycharth,cb11-borrow-ode]] The table was famous. The ale came from Shrewsbury, there was whisky and bragget, white bread and wine, and a cook who was always busy.[[cite:cb11-borrow-ode,cw-sycharth-ws]] The bards were always welcome. ‘His mansion is the minstrels’ home’, in Borrow’s words, and you would find them there whenever you came.[[cite:cb11-borrow-ode]]",
         "## The Best of Wives",
         "At the heart of the court was Owain’s family. Iolo praised Marged as the best of wives, a lady of knightly stock, dignified, kind and generous, and he welcomed the children as they came to greet him.[[cite:cb11-borrow-ode,g19-bradley-sycharth]]",
-        "> His bairns approach me, pair by pair, / O what a nest of chieftains fair! | Iolo Goch, translated by George Borrow[[cite:cb11-borrow-ode,cw-sycharth-ws]]",
+        "> His bairns approach me, pair by pair, / O what a nest of princes fair! | Iolo Goch, translated by George Borrow[[cite:cb11-borrow-ode,cw-sycharth-ws]]",
         "The poem ends with the welcome for which Sycharth was known. The hospitality was so open, Bradley wrote, that the porter had nothing to do.[[cite:g19-bradley-sycharth]] No door was locked and no one went without.",
         "> Here difficult it is to catch / A sight of either bolt or latch; / … / And ne’er shall thirst or hunger rude / In Sycharth venture to intrude. | Iolo Goch, translated by George Borrow[[cite:cb11-borrow-ode,cw-sycharth-ws]]",
         "## The Mound and the Digging",

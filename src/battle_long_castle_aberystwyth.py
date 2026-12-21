@@ -70,7 +70,7 @@ CITES["ay-lewis-1834"] = src(
 CITES["ay-morris-shires"] = src(
     "Morris, Welsh Wars, p. 145", "Morris, Welsh Wars, t. 145", "The Welsh Wars of Edward I, p. 145",
     "J. E. Morris (Clarendon Press, Oxford, 1901)", "J. E. Morris (Gwasg Clarendon, Rhydychen, 1901)",
-    "Bogo de Knovill was appointed Justiciar of South Wales on 10 June 1280; a county court was to be held on two days every month at Carmarthen, and all the lands of the lately independent chieftains, even those of Rhys ap Maredudd, were included in the shires; so the custody of the castles, Cardigan and the growing works at Llanbadarn, Carmarthen and Dinefwr, Caercynan and Llandovery, fell to him.",
+    "Bogo de Knovill was appointed Justiciar of South Wales on 10 June 1280; a county court was to be held on two days every month at Carmarthen, and all the lands of the lately independent princes, even those of Rhys ap Maredudd, were included in the shires; so the custody of the castles, Cardigan and the growing works at Llanbadarn, Carmarthen and Dinefwr, Caercynan and Llandovery, fell to him.",
     "Penodwyd Bogo de Knovill yn Ustus De Cymru ar 10 Mehefin 1280; roedd llys sir i’w gynnal ar ddau ddiwrnod bob mis yng Nghaerfyrddin, a chynhwyswyd holl diroedd yr arglwyddi a fu’n annibynnol yn ddiweddar, hyd yn oed rhai Rhys ap Maredudd, yn y siroedd; felly syrthiodd gofal y cestyll, Aberteifi a’r gwaith cynyddol yn Llanbadarn, Caerfyrddin a Dinefwr, Caercynan a Llanymddyfri, iddo ef.",
     url=_MORRIS)
 CITES["ay-morris-1294"] = src(

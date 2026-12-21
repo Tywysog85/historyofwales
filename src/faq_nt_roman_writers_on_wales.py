@@ -21,6 +21,6 @@ FAQ = {
         ("What did Gildas write about the kings of Wales?",
          "Gildas, who wrote before Maelgwn Gwynedd died in about AD 547, named Vortipor of the Demetians, ‘son of a good king’, whose memorial stone was found at Castell Dwyran in 1895, and Maelgwn Gwynedd, ‘dragon of the island’, higher than almost all the chiefs of Britain ‘as well in kingdom as in stature of body’ and ‘more liberal than others in giving’. He called both to repent.",
          "Beth a ysgrifennodd Gildas am frenhinoedd Cymru?",
-         "Enwodd Gildas, a ysgrifennodd cyn marw Maelgwn Gwynedd tua 547 OC, Wrthefyr y Demetiaid, ‘mab brenin da’, y cafwyd ei garreg goffa yng Nghastell Dwyran yn 1895, a Maelgwn Gwynedd, ‘draig yr ynys’, uwch na bron holl benaethiaid Prydain o ran teyrnas a maint corff, ac yn haelach na’r lleill wrth roi. Galwodd y ddau i edifarhau."),
+         "Enwodd Gildas, a ysgrifennodd cyn marw Maelgwn Gwynedd tua 547 OC, Wrthefyr y Demetiaid, ‘mab brenin da’, y cafwyd ei garreg goffa yng Nghastell Dwyran yn 1895, a Maelgwn Gwynedd, ‘draig yr ynys’, uwch na bron holl dywysogion Prydain o ran teyrnas a maint corff, ac yn haelach na’r lleill wrth roi. Galwodd y ddau i edifarhau."),
     ],
 }

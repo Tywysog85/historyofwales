@@ -434,14 +434,14 @@ _c("f26a-lloyd2-1282", _LL, "A History of Wales, vol. II, chapter XX (pp. 761–
    ("The final breach came suddenly, and Edward was taken by surprise at Devizes by news of the outbreak of March "
     "1282; the cause was the oppressive rule of royal officials in the lands taken from Llywelyn, and the prince was "
     "drawn into the field less by his own wrongs than by those of his former subjects; Dafydd took Hawarden on the "
-    "eve of Palm Sunday and the chieftains of the south attacked Aberystwyth, Llandovery and Carreg Cennen; Eleanor "
+    "eve of Palm Sunday and the princes of the south attacked Aberystwyth, Llandovery and Carreg Cennen; Eleanor "
     "died in childbirth in June in the midst of the conflict and was buried at Llanfaes; Gruffudd ab yr Ynad Coch "
     "lamented the prince; ‘it was for a far distant generation to see that the last Prince had not lived in vain, "
     "but by his life-work had helped to build solidly the enduring fabric of Welsh nationality’.",
     "Daeth y rhwyg terfynol yn sydyn, a synnwyd Edward yn Devizes gan newydd y codiad ym mis Mawrth 1282; yr achos "
     "oedd gormes swyddogion y brenin yn y tiroedd a gymerwyd oddi ar Lywelyn, a thynnwyd y tywysog i’r maes yn llai "
     "gan ei gamweddau ei hun na chan rai ei hen ddeiliaid; cipiodd Dafydd Benarlâg ar noswyl Sul y Blodau ac "
-    "ymosododd penaethiaid y de ar Aberystwyth, Llanymddyfri a Charreg Cennen; bu Elinor farw wrth eni plentyn ym "
+    "ymosododd tywysogion y de ar Aberystwyth, Llanymddyfri a Charreg Cennen; bu Elinor farw wrth eni plentyn ym "
     "mis Mehefin ynghanol y rhyfel a’i chladdu yn Llan-faes; galarodd Gruffudd ab yr Ynad Coch am y tywysog; ‘roedd "
     "i genhedlaeth bell weld nad yn ofer y bu fyw’r Tywysog olaf, ond iddo drwy waith ei oes helpu i adeiladu’n "
     "gadarn wead parhaol cenedligrwydd Cymru’ (yn ôl geiriau Lloyd)."),
@@ -1189,7 +1189,7 @@ ADD["event:Llywelyn marries Eleanor"] = dict(
         "## The Breach of 1282",
         "For a few years after the wedding the prince and his wife lived in peace. The final breach, Lloyd says, came suddenly: Edward was at Devizes when the news of the rising of March 1282 took him by surprise.[[cite:f26a-lloyd2-1282]]",
         "The cause was the oppressive rule of the royal officials in the lands that had been taken from Llywelyn. In Lloyd’s judgement the prince was drawn into the field less by his own wrongs than by the wrongs done to his former subjects.[[cite:f26a-lloyd2-1282]]",
-        "Dafydd, the prince’s brother, took Hawarden on the eve of Palm Sunday, and the chieftains of the south attacked Aberystwyth, Llandovery and Carreg Cennen. In June, in the midst of the war, Eleanor died in childbirth, and she was buried at Llan-faes.[[cite:f26a-lloyd2-1282]]",
+        "Dafydd, the prince’s brother, took Hawarden on the eve of Palm Sunday, and the princes of the south attacked Aberystwyth, Llandovery and Carreg Cennen. In June, in the midst of the war, Eleanor died in childbirth, and she was buried at Llan-faes.[[cite:f26a-lloyd2-1282]]",
         "## Not in Vain",
         "Llywelyn himself was killed in that same war, and the poet Gruffudd ab yr Ynad Coch sang the great lament for him. The peace that the wedding at Worcester had crowned did not outlast the year 1282.[[cite:f26a-lloyd2-1282]]",
         "Yet Lloyd ended his history with a different verdict. ‘It was for a far distant generation’, he wrote, ‘to see that the last Prince had not lived in vain, but by his life-work had helped to build solidly the enduring fabric of Welsh nationality.’[[cite:f26a-lloyd2-1282]]",
@@ -1203,7 +1203,7 @@ ADD["event:Llywelyn marries Eleanor"] = dict(
         "## Rhwyg 1282",
         "Am rai blynyddoedd wedi’r briodas bu’r tywysog a’i wraig fyw mewn heddwch. Daeth y rhwyg terfynol, medd Lloyd, yn sydyn: roedd Edward yn Devizes pan synnwyd ef gan newydd codiad Mawrth 1282.[[cite:f26a-lloyd2-1282]]",
         "Yr achos oedd gormes swyddogion y brenin yn y tiroedd a gymerwyd oddi ar Lywelyn. Ym marn Lloyd tynnwyd y tywysog i’r maes yn llai gan ei gamweddau ei hun na chan y camweddau a wnaed i’w hen ddeiliaid.[[cite:f26a-lloyd2-1282]]",
-        "Cipiodd Dafydd, brawd y tywysog, Benarlâg ar noswyl Sul y Blodau, ac ymosododd penaethiaid y de ar Aberystwyth, Llanymddyfri a Charreg Cennen. Ym mis Mehefin, ynghanol y rhyfel, bu Elinor farw wrth eni plentyn, a’i chladdu yn Llan-faes.[[cite:f26a-lloyd2-1282]]",
+        "Cipiodd Dafydd, brawd y tywysog, Benarlâg ar noswyl Sul y Blodau, ac ymosododd tywysogion y de ar Aberystwyth, Llanymddyfri a Charreg Cennen. Ym mis Mehefin, ynghanol y rhyfel, bu Elinor farw wrth eni plentyn, a’i chladdu yn Llan-faes.[[cite:f26a-lloyd2-1282]]",
         "## Nid yn ofer",
         "Lladdwyd Llywelyn ei hun yn yr un rhyfel, a chanodd y bardd Gruffudd ab yr Ynad Coch y farwnad fawr iddo. Ni pharhaodd yr heddwch a goronwyd gan y briodas yng Nghaerwrangon y tu hwnt i 1282.[[cite:f26a-lloyd2-1282]]",
         "Eto gorffennodd Lloyd ei hanes â barn wahanol. Cenhedlaeth bell, ysgrifennodd, a welai nad yn ofer y bu’r Tywysog olaf fyw, ond iddo drwy waith ei oes helpu i godi’n gadarn adeiladwaith parhaol cenedligrwydd Cymru.[[cite:f26a-lloyd2-1282]]",

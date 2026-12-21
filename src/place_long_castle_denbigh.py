@@ -47,7 +47,7 @@ def _l(key, title, note):
 _l("dy-lewis-name", "A Topographical Dictionary of Wales, ‘Denbigh’",
    ("The place was first named by the Welsh Castell Caled-Vryn yn Rhôs, ‘the castle on the craggy hill in Rhôs’; Denbigh is "
     "a modern form of the Welsh Dinbech; Edward I gave the lordship to Dafydd, brother of Llywelyn, who on Llywelyn’s death "
-    "took the title of Prince of Wales and called an assembly of the Welsh chieftains here to decide how best to carry on the "
+    "took the title of Prince of Wales and called an assembly of the Welsh princes here to decide how best to carry on the "
     "war; Edward then granted the castle and lordship to Henry de Lacy, Earl of Lincoln, who built a magnificent castle on the "
     "site of the old one, walled the small town, a mile and a half round, and gave its people privileges; it is said, after "
     "Camden, that he left the castle unfinished when his son was drowned in a deep well, and ‘desisted from his work before "
@@ -55,7 +55,7 @@ _l("dy-lewis-name", "A Topographical Dictionary of Wales, ‘Denbigh’",
     "the English were compelled to retire.",
     "Enw cyntaf y Cymry ar y lle oedd Castell Caled-fryn yn Rhos, ‘y castell ar y bryn caregog yn Rhos’; ffurf ddiweddar ar "
     "y Gymraeg Dinbech yw Denbigh; rhoddodd Edward I yr arglwyddiaeth i Ddafydd, brawd Llywelyn, a gymerodd deitl Tywysog "
-    "Cymru wedi marw Llywelyn a galw cynulliad o benaethiaid Cymru yma i drafod sut orau i ddal ati gyda’r rhyfel; rhoddodd "
+    "Cymru wedi marw Llywelyn a galw cynulliad o dywysogion Cymru yma i drafod sut orau i ddal ati gyda’r rhyfel; rhoddodd "
     "Edward y castell a’r arglwyddiaeth wedyn i Henry de Lacy, Iarll Lincoln, a gododd gastell gwych ar safle’r hen un, codi "
     "mur am y dref fechan, milltir a hanner o’i hamgylch, a rhoi breintiau i’w phobl; dywedir, ar ôl Camden, iddo adael y "
     "castell heb ei orffen pan foddwyd ei fab mewn ffynnon ddofn; ar 11 Tachwedd 1294, ger y dref, ymosododd y Cymry ar "

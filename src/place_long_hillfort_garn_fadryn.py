@@ -59,7 +59,7 @@ CITES["gfd-pennant"] = src(
     "Thomas Pennant, Tours in Wales, golygwyd gan John Rhys (Caernarfon, 1883); archive.org",
     "A ride of about five miles inland from Nefyn to Carn Madryn, ‘a lofty rocky insulated hill, noted for having been a "
     "strong hold of the sons of Owen Gwynedd, Roderick and Malgwyn’; its bottom, sides and top filled with cells, "
-    "oblong, oval or circular; the chieftains on the top, the people with their cattle on the sides in times of "
+    "oblong, oval or circular; the princes on the top, the people with their cattle on the sides in times of "
     "invasion; the summit walled; views over the bays of Caernarfon and Cardigan, Sarn Badrig, south Wales, Ireland and "
     "Snowdonia; Madryn at its foot, passed by bequest to Love Parry of Wern Fawr.",
     "Taith o tua phum milltir i’r tir o Nefyn i Garn Fadryn, ‘bryn creigiog uchel ar ei ben ei hun, a fu’n gadarnle i "
@@ -171,7 +171,7 @@ LONG["garn-fadryn"] = dict(
         "north and south gates, and they stop at the gates, so they belong to the same period as the outer wall. The "
         "southern track is especially well built and evenly graded, a road for people and cattle, not a goat path.[[cite:gfd-coflein]] "
         "Pennant was told that in times of invasion the people of the country came up with their cattle to the sides of "
-        "the hill, while the chieftains lived on the top.[[cite:gfd-pennant]] The tracks show how they came.",
+        "the hill, while the princes lived on the top.[[cite:gfd-pennant]] The tracks show how they came.",
         "## The Houses of the Hill",
         "The Britons of Garn Fadryn lived in round stone houses. Nine or ten can still be picked out inside the greater "
         "fort, from 15 to 25 feet across, with walls 3 to 4 feet thick, faced with laid stone or sometimes with slabs "

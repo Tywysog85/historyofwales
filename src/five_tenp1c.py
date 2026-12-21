@@ -430,7 +430,7 @@ _c("t1c-lloyd-1282", _LL_S, "Llywelyn ap Gruffydd, vol. II, pp. 761–764", _LL_
     "Llywelyn, and the prince was drawn into the field not so much by his own wrongs as by those endured by his former "
     "subjects; the situation recalled that of 1256, when he had made his fortune by listening to the cries of the men "
     "of the Four Cantrefs; on the eve of Palm Sunday David took Hawarden by assault, and in the week after the "
-    "chieftains of the South attacked Aberystwyth, Llandovery and Carreg Cennen; when Llywelyn joined, the whole "
+    "princes of the South attacked Aberystwyth, Llandovery and Carreg Cennen; when Llywelyn joined, the whole "
     "country was aflame; Edward sent knights to clear the way, came to North Wales himself and undertook the conquest "
     "of Anglesey with the sailors of the Cinque Ports; on 16 June a force under the Earl of Gloucester was defeated "
     "near Llandeilo Fawr; on 6 November some sixteen knights and their followers crossing the bridge of boats over the "

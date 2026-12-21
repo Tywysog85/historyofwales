@@ -566,7 +566,7 @@ LONG["marshal1223"] = dict(
         "Emlyn.[[cite:ct-lloyd-sons,ct-lloyd-1199]] The chronicler, grieving, called it ‘the key of all Wales’.[[cite:ct-brut-1200]]",
         "## Llywelyn wins the key",
         "In December 1215, the year of Magna Carta, Llywelyn ab Iorwerth led the princes of Wales south. Lloyd calls it the first "
-        "time he had led the whole chieftaincy of Wales to battle.[[cite:b3g-lloyd-1215]] Carmarthen fell in five days, and then "
+        "time he had led all the princes of Wales to battle.[[cite:b3g-lloyd-1215]] Carmarthen fell in five days, and then "
         "Kidwelly, Llansteffan, St Clears, Laugharne and Newport, and on 26 December Cardigan and Cilgerran. The crown was left "
         "no foothold in the south except around Pembroke and Haverfordwest.[[cite:b3g-lloyd-1215,b3g-brut-1215]]",
         "-> battle-llywelyns-march-on-the-south.html | Llywelyn’s march on the south, 1215",
@@ -671,7 +671,7 @@ LONG["marshal1223"] = dict(
         "alar, yn ‘allwed holl Gymry’.[[cite:ct-brut-1200]]",
         "## Llywelyn yn ennill yr allwedd",
         "Ym mis Rhagfyr 1215, blwyddyn y Magna Carta, arweiniodd Llywelyn ab Iorwerth dywysogion Cymru i’r de. Mae Lloyd yn ei alw’r tro "
-        "cyntaf iddo arwain holl benaethiaid Cymru i frwydr.[[cite:b3g-lloyd-1215]] Syrthiodd Caerfyrddin mewn pum niwrnod, ac yna "
+        "cyntaf iddo arwain holl dywysogion Cymru i frwydr.[[cite:b3g-lloyd-1215]] Syrthiodd Caerfyrddin mewn pum niwrnod, ac yna "
         "Cydweli, Llansteffan, Sanclêr, Talacharn a Threfdraeth, ac ar 26 Rhagfyr Aberteifi a Chilgerran. Ni adawyd troedle i’r goron "
         "yn y de ond o gwmpas Penfro a Hwlffordd.[[cite:b3g-lloyd-1215,b3g-brut-1215]]",
         "-> battle-llywelyns-march-on-the-south.html | Ymgyrch Llywelyn yn y de, 1215",

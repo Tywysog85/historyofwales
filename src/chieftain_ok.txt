@@ -1,0 +1,3 @@
+# Lines in guarded source notes of poem pages, left as they are (Ifan 21 Dec 2026: the rule is the site's own words only, never poems). path|words on the line
+src/textintro_gsd3a.py|elyn ap Iorwerth and the chieftains of Gwynedd; hi
+src/textintro_mix5.py|ending of plague under a chieftain called Gwynnyr,

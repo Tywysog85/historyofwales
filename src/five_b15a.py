@@ -536,7 +536,7 @@ _c("f15a-lloyd2-carn", _LS, "The Norman Conquest, first stage, vol. II, pp. 376�
     "Ireland; the host marched out with the blessing of Bishop Sulien and his clergy and at the close of the day came upon the enemy’s camp at "
     "Mynydd Carn, a spot not identified, though it cannot have been far from the borders of Dyfed; the victory disposed of Caradog and firmly "
     "established Rhys upon his throne; Gruffudd had sailed from Waterford harbour; Rhys ap Tewdwr was a great-grandson of Einon ab Owain ap Hywel Dda; the poem of Meilyr Brydydd on the battle is the earliest piece of Welsh verse that can be dated by its "
-    "allusions; in 1081 William the Conqueror made his one visit to Wales, as far as St Davids, a pilgrimage according to the monks of St Davids, though Lloyd thought his real motive was to impress the chieftains of South Wales.",
+    "allusions; in 1081 William the Conqueror made his one visit to Wales, as far as St Davids, a pilgrimage according to the monks of St Davids, though Lloyd thought his real motive was to impress the princes of South Wales.",
     "Daliai Caradog ap Gruffudd ap Rhydderch, o linach Rhydderch ab Iestyn, Wynllŵg a Gwent Uwch Coed; ‘y mwyaf tirion a’r mwyaf trugarog o frenhinoedd’ "
     "oedd Bleddyn yn ôl y Brut, ‘ofnadwy mewn rhyfel, ond annwyl mewn heddwch’; un o’r ychydig dywysogion a ddiwygiodd gyfraith Hywel; sefydlodd linach "
     "ym Mhowys a barhaodd hyd y bedwaredd ganrif ar ddeg; yn 1081 bu raid i Rys ap Tewdwr gilio i Dyddewi, lle ymunodd Gruffudd ap Cynan ag ef ym Mhorth "

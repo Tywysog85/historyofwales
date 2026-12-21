@@ -75,11 +75,11 @@ _l("srs-lloyd-cyfeiliog-land", "I", "p. 250", _V1,
    "gwmpas cadarnle ei bennaeth yn Nhafolwern.")
 _l("srs-lloyd-gwerthrynion", "I", "p. 254", _V1,
    "Gwerthrynion took its name from Gwrtheyrn; its people told that after his day his descendants were settled in the "
-   "commote as its rulers, and it is certain that the early chieftains of Gwerthrynion traced their origin to Gwrtheyrn "
+   "commote as its rulers, and it is certain that the early princes of Gwerthrynion traced their origin to Gwrtheyrn "
    "Gwrthenau; ‘the castle of Gwerthrynion on the river Wye’, named in the old accounts of his last days, probably means "
    "Rhayader; St Harmon’s, under the patronage of Germanus, had a clas.",
    "Cafodd Gwerthrynion ei enw o Wrtheyrn; dywedai ei bobl i’w ddisgynyddion, wedi ei ddydd ef, gael eu gosod yn y cwmwd "
-   "yn llywodraethwyr arno, ac mae’n sicr fod penaethiaid cynnar Gwerthrynion yn olrhain eu tras i Wrtheyrn Gwrthenau; "
+   "yn llywodraethwyr arno, ac mae’n sicr fod tywysogion cynnar Gwerthrynion yn olrhain eu tras i Wrtheyrn Gwrthenau; "
    "mae ‘castell Gwerthrynion ar afon Gwy’, a enwir yn yr hen hanesion am ei ddyddiau olaf, yn golygu Rhaeadr yn ôl pob "
    "tebyg; roedd clas yn Llanarmon (St Harmon’s), dan nawdd Garmon.")
 _l("srs-lloyd-ceredigion-castles", "II", "p. 426 and note", _V2,
