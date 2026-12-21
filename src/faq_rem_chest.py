@@ -1,0 +1,30 @@
+"""Questions People Ask for the long read Chest, Coughs and the Heart: Cures of the Physicians of Myddfai (21 December 2026), from the page's own text."""
+
+FAQ = {
+    "story-remedies-chest-and-heart.html": [
+        ("What did the Physicians of Myddfai use for a cough?",
+         "Most of their cough cures were confections boiled in honey: sage, rue and cummin for a dangerous cough; elecampane (marchalan) with figs, mallow roots or black pepper; and for a dry cough a mixture of pepper, fennel seed, aniseed, cummin, liquorice, canella and grains of paradise boiled in honey ‘till it becomes a clear bay colour’. The Red Book used hemp agrimony in boiling milk, or rye meal and butter eaten hot.",
+         "Beth a ddefnyddiai Meddygon Myddfai at y peswch?",
+         "Cyffeithiau wedi’u berwi mewn mêl oedd y rhan fwyaf: y geidwad, rhyw a chwmin at beswch peryglus; marchalan gyda ffigys, gwraidd y malws neu bupur du; ac at y sych beswch gymysgedd o bupur, had ffenigl, anis, cwmin, licris, canel a grawn Paris wedi’i ferwi mewn mêl nes troi’n winau. Defnyddiai’r Llyfr Coch laeth berwedig gyda sudd llysieuyn, neu flawd rhyg ac ymenyn wedi’u bwyta’n boeth."),
+        ("What were the three kinds of lung disease?",
+         "The Red Book of Hergest names them as simple pneumonia, white pneumonia (bronchitis) and black pneumonia (phthisis), the last marked by pain below the breasts, under the armpit and in the shoulders, with redness of the cheeks. The Welsh begins ‘Tri ryw ysgyueint yssyd’.",
+         "Beth oedd y tri math o glefyd yr ysgyfaint?",
+         "Mae Llyfr Coch Hergest yn eu henwi, yn Saesneg Pughe, yn ‘simple pneumonia, white pneumonia (bronchitis) and black pneumonia (phthysis)’, a’r olaf yn dangos poen dan y bronnau, dan y gesail ac yn yr ysgwyddau, a chochni yn y bochau. Mae’r Gymraeg yn dechrau ‘Tri ryw ysgyueint yssyd’."),
+        ("Did a Myddfai physician cure Edward the Confessor?",
+         "The later Myddfai book records it. After a cure of baked or boiled apples with cow’s or goat’s milk, taken as the only food for a month or nine weeks, it says that ‘Hywel Feddyg, of Llangynwyd, cured Edward the Confessor’ when no physician in Christendom would promise him an hour of life, because of the violence of the lung disease (§ 756).",
+         "A wellhaodd un o feddygon Myddfai Edward y Cyffeswr?",
+         "Mae llyfr diweddarach Myddfai yn ei gofnodi. Ar ôl meddyginiaeth o afalau wedi’u pobi neu’u berwi gyda llaeth gwartheg neu eifr, yn unig fwyd am fis neu naw wythnos, mae’n dweud ‘y iachaodd Hywel Feddyg o Langynwyd y Brenin Edwart gyffesor’, pan nad oedd meddyg a addawai awr o fywyd iddo gan faint angerdd brech yr ysgyfaint (§ 756)."),
+        ("How did the Physicians of Myddfai treat the heart?",
+         "With centaury and fennel above all. Centaury boiled in old ale with honey was to remove ‘the oppression from the heart, and restore the desire for food and drink’; fennel juice and honey, measure for measure, was given for faintings of the heart. The book also lists things hurtful to the heart, from onions to sorrow and bad news, and ends with the saying ‘iach calon, iach y cyfan’, a merry heart and all is well.",
+         "Sut y triniai Meddygon Myddfai y galon?",
+         "Â’r ganrhi a’r ffenigl yn bennaf. Roedd y ganrhi wedi’i berwi mewn hen gwrw gyda mêl i dorri’r fogfa oddi wrth y galon a rhoi chwant bwyd a diod; rhoddid sudd y ffenigl a mêl, mesur am fesur, rhag llewygon ynghylch y galon. Mae’r llyfr hefyd yn rhestru pethau drwg i’r galon, o wynwyn i dristwch a newyddion drwg, ac yn gorffen â’r dywediad ‘iach calon, iach y cyfan’."),
+        ("What were the old Welsh cures for whooping cough?",
+         "The Myddfai book gave ground ivy in milk and water, or lard, garlic and honey rubbed on the feet under plenty of blankets. In later country life children were drawn three times through a hawthorn hedge or walked at the edge of the tide (Trevelyan), or taken to a seventh son, who made them a cake to eat (Elias Owen).",
+         "Beth oedd yr hen feddyginiaethau Cymreig at y pas?",
+         "Rhoddai llyfr Myddfai lysieuyn mewn glastwr, neu floneg, garlleg a mêl wedi’u rhwbio ar y traed dan ddigon o ddillad gwely. Ym mywyd cefn gwlad yn ddiweddarach tynnid plant deirgwaith drwy berth ddraenen wen neu eu cerdded wrth ymyl y llanw (Trevelyan), neu eu cymryd at seithfed mab, a wnâi deisen iddynt (Elias Owen)."),
+        ("What was the yarn charm for the heart?",
+         "Elias Owen records the charm for Clefyd y Galon, heart disease. A charmer measured a yarn thread from the elbow to the tip of the middle finger; if it lengthened when stretched, the person was sick of heart disease. The yarn was tied around the left arm and measured again at the next visit. The same measuring with yarn was used for consumption.",
+         "Beth oedd swyn yr edau at y galon?",
+         "Mae Elias Owen yn cofnodi’r swyn at Glefyd y Galon. Mesurai’r swynwr edau wlân o’r penelin hyd flaen y bys canol; os ymestynnai wrth ei thynnu, roedd y person yn dioddef o glefyd y galon. Clymid yr edau am y fraich chwith a’i mesur eto ar yr ymweliad nesaf. Defnyddid yr un mesur ag edafedd at y darfodedigaeth."),
+    ],
+}
