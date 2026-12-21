@@ -259,7 +259,7 @@ LONG = {
  "deganwy": (
   ["## Maelgwn’s court",
    "The two rocky hills of Deganwy, the Faerdre, look across the mouth of the Conwy to Conwy town. Welsh tradition holds that Maelgwn Gwynedd, the great king of the 500s, kept his court here. When Leslie Alcock dug on the hill from 1961 to 1966, he found pieces of pottery brought from the Mediterranean in that very age, the sign of a royal household with links across the seas.",
-   "In the tale of Taliesin, the boy poet came to Maelgwn’s court at Deganwy to free his master Elffin, and with his song struck Maelgwn’s twenty-four bards dumb.",
+   "In Hanes Taliesin, the boy poet came to Maelgwn’s court at Deganwy to free his master Elffin, and with his song struck Maelgwn’s twenty-four bards dumb.",
    "## Fought over for centuries",
    "The Annals of Wales record the fortress destroyed in the early 800s. The Normans built a castle here in the 1080s, the Welsh princes took it back, and Henry III built a great new castle in the 1240s. Llywelyn ap Gruffudd destroyed it in 1263, and when Edward I came he built Conwy Castle across the river instead and left Deganwy in ruins.",
    "Footpaths from the town lead up to the two summits, with some of the finest views in north Wales."],
@@ -389,7 +389,7 @@ PEOPLE = {
 LINKS = {
  "dinasemrys": [("legend-dragons.html", "The red and the white dragon", "Y ddraig goch a’r ddraig wen")],
  "aberffraw": [("legend-branwen.html", "Branwen daughter of Llŷr", "Branwen ferch Llŷr"), ("laws.html", "The Laws of Hywel Dda", "Cyfreithiau Hywel Dda")],
- "deganwy": [("legend-taliesin.html", "The tale of Taliesin", "Hanes Taliesin")],
+ "deganwy": [("legend-taliesin.html", "Hanes Taliesin", "Hanes Taliesin")],
  "dinefwr": [("court-dinefwr.html", "Walk through Dinefwr in 3D", "Cerdded drwy Ddinefwr mewn 3D"), ("laws.html", "The Laws of Hywel Dda", "Cyfreithiau Hywel Dda")],
 }
 
@@ -1442,7 +1442,7 @@ LONG.update({
    "Gwnaeth Robert Wynn, mab iau i deulu o Wynedd, ei ffortiwn yn gwasanaethu diplomyddion y Tuduriaid yn llysoedd Ewrop. Daeth adref, prynu tŷ yng Nghonwy am £200, a rhwng 1576 ac 1585 ei droi’n Blas Mawr.[[cite:pl-cadw-plasmawr]]",
    "Mae ei waith plastr, wedi’i baentio mewn lliwiau llachar, yn dwyn ei lythrennau R.W. drwy’r tŷ i gyd.[[cite:pl-cadw-plasmawr]] Mae haneswyr yn ei alw’n dŷ tref gorau oes Elisabeth sydd wedi goroesi, a’r gofeb fwyaf cyflawn i Gymru Elisabethaidd.",
    "## Ymweld",
-   "O 1887 i 1993 roedd yn gartref i’r Academi Gymreig Frenhinol; Cadw sydd wedi gofalu amdano ers hynny. Mae ar agor o fis Mawrth hyd ddechrau Tachwedd, ac mae’r ardd Elisabethaidd wedi’i hail-greu.[[cite:pl-cadw-plasmawr]]"]),
+   "O 1887 i 1993 roedd yn gartref i’r Academi Frenhinol Gymreig; Cadw sydd wedi gofalu amdano ers hynny. Mae ar agor o fis Mawrth hyd ddechrau Tachwedd, ac mae’r ardd Elisabethaidd wedi’i hail-greu.[[cite:pl-cadw-plasmawr]]"]),
 
  "beaumaris": (
   ["## The castle to end all castles",
@@ -1740,7 +1740,7 @@ CITES.update(dict([
        "Ysgrifennodd Owain Glyndŵr Lythyr Pennal yma yn 1406 at Frenin Ffrainc, polisi ar gyfer Cymru annibynnol; dangoswyd yn y Llyfrgell Genedlaethol yn 2000; ymgyrch iddo ddychwelyd."),
  _wiki("pl-wiki-plasmawr", "Plas Mawr", "Plas_Mawr",
        "Built by Robert Wynn in three phases, 1576–85; ‘the finest surviving town house of the Elizabethan era’ (Rick Turner); ‘the most perfect and the most complete memorial to Elizabethan Wales’ (Peter Smith); Royal Cambrian Academy 1887–1993; then Cadw.",
-       "Codwyd gan Robert Wynn mewn tri chyfnod, 1576–85; y tŷ tref Elisabethaidd gorau sydd wedi goroesi; y gofeb fwyaf cyflawn i Gymru Elisabethaidd; yr Academi Gymreig Frenhinol 1887–1993; yna Cadw."),
+       "Codwyd gan Robert Wynn mewn tri chyfnod, 1576–85; y tŷ tref Elisabethaidd gorau sydd wedi goroesi; y gofeb fwyaf cyflawn i Gymru Elisabethaidd; yr Academi Frenhinol Gymreig 1887–1993; yna Cadw."),
  _wiki("pl-wiki-penmynydd", "Penmynydd", "Penmynydd",
        "Home of the Tudors of Penmynydd; Tudur ap Goronwy, Maredudd, Owen Tudor who married Catherine of Valois, and their grandson Henry VII; Plas Penmynydd built 1576 by Richard Owen Tudor; almshouses of the early 1600s.",
        "Cartref Tuduriaid Penmynydd; Tudur ap Goronwy, Maredudd, Owain Tudur a briododd Catrin o Valois, a’u hŵyr Harri VII; Plas Penmynydd 1576; elusendai o ddechrau’r 1600au."),

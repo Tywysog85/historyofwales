@@ -290,7 +290,7 @@ _c("gsa-ana-annales", ("Annales Cambriae", "Annales Cambriae"), "Annales Cambria
 
 ADD["person:anarawd"] = dict(
     en=[
-        "## The Sons of Rhodri",
+        "## Rhodri’s Inheritance",
         "Anarawd did not stand alone, for Rhodri Mawr left six sons to carry on his line. Only three of them, Anarawd, Cadell and Merfyn, are named in the records of their own time. As the eldest, Anarawd took Anglesey and the nearby lands of Gwynedd, the heart of his father’s inheritance, while Cadell most probably received a broad domain in South Wales, where his descendants would rule for many generations.[[cite:gsa-ana-lloyd326,pk-anarawd-dwb]]",
         "Asser of St Davids, who knew these men in his own lifetime, shows the sons of Rhodri as a strong family who worked hard together, and their strength moved the smaller kings of the south to seek Alfred’s friendship.[[cite:gsa-ana-lloyd326,asser-giles]] J. E. Lloyd counted Asser’s account of these years ‘a most valuable account of Welsh politics in the period 880–93’, written by a Cymro who knew the ground.[[cite:gsa-ana-lloyd326]]",
         "## King of Môn, Ruler of Gwynedd",
@@ -308,7 +308,7 @@ ADD["person:anarawd"] = dict(
         "Above all, from Anarawd came the later rulers of Gwynedd, the house of Aberffraw, as those of Deheubarth came from his brother Cadell.[[cite:pk-anarawd-dwb]] The kings and princes who defended the north for four more centuries, down to Llywelyn ap Gruffudd, all looked back to the son of Rhodri who avenged his father at the mouth of the Conwy.",
     ],
     cy=[
-        "## Meibion Rhodri",
+        "## Etifeddiaeth Rhodri",
         "Nid oedd Anarawd ar ei ben ei hun, oherwydd gadawodd Rhodri Mawr chwe mab i gynnal ei linach. Dim ond tri ohonynt, Anarawd, Cadell a Merfyn, a enwir yng nghofnodion eu hoes eu hunain. Fel yr hynaf cymerodd Anarawd Fôn a thiroedd cyfagos Gwynedd, calon etifeddiaeth ei dad, tra cafodd Cadell yn fwy na thebyg diriogaeth eang yn Ne Cymru, lle byddai ei ddisgynyddion yn rheoli am genedlaethau lawer.[[cite:gsa-ana-lloyd326,pk-anarawd-dwb]]",
         "Mae Asser o Dyddewi, a adwaenai’r dynion hyn yn ei oes ei hun, yn dangos meibion Rhodri fel teulu cryf a gydweithiai’n galed, a’u nerth a symbylodd frenhinoedd llai y de i geisio cyfeillgarwch Alffred.[[cite:gsa-ana-lloyd326,asser-giles]] Cyfrifai J. E. Lloyd hanes Asser am y blynyddoedd hyn yn ‘a most valuable account of Welsh politics in the period 880–93’, wedi’i ysgrifennu gan Gymro a adwaenai’r tir.[[cite:gsa-ana-lloyd326]]",
         "## Brenin Môn, rheolwr Gwynedd",

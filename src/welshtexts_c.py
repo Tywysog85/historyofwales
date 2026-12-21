@@ -163,7 +163,7 @@ PAGES["amlyn"] = dict(pEn=[
     "## Two friends",
     "The Welsh tale begins ‘in the time when Pepin the Old was king in the land of France’. Two boys are born on the same day, one the son of a noble knight of Germany at the castle of Berigan, and they grow up so alike in face and form that no one can tell one from the other. They swear friendship to each other, and serve at the court of Charlemagne.[[cite:wt-rhyddiaith-amlyn]]",
     "## A Welsh book of Europe",
-    "The Red Book of Hergest, made about 1400 for Hopcyn ap Tomas of Ynysforgan, set this tale beside the Mabinogion, the histories of the Britons and the poems of the princes. To its makers the great stories of Europe belonged in Welsh as much as their own.",
+    "The Red Book of Hergest, made about 1400 for Hopcyn ap Tomas of Ynysforgan, set this text beside the Mabinogion, the histories of the Britons and the poems of the princes. To its makers the great stories of Europe belonged in Welsh as much as their own.",
 ], pCy=[
     "|| Cedwir yn | Llyfr Coch Hergest, o dudalen 271r",
     "|| Lluniwyd | efallai ddechrau’r bedwaredd ganrif ar ddeg",

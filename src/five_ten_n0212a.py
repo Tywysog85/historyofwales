@@ -433,7 +433,7 @@ _c("n0212a-dwb-taliesin", ("DWB", "Y Bywgraffiadur"), "TALIESIN, a bard who sang
    ("Sir Ifor Williams, Dictionary of Welsh Biography, National Library of Wales, 1959",
     "Syr Ifor Williams, Y Bywgraffiadur Cymreig, Llyfrgell Genedlaethol Cymru, 1959"),
    ("The ancient poems ‘number about a dozen, but the manuscript contains many poems which cannot be dated before the 9th "
-    "and the 10th centuries’; poems were wrongly attributed to Taliesin which formed part of a tale put together later, "
+    "and the 10th centuries’; poems were wrongly attributed to Taliesin which formed part of a text put together later, "
     "possibly in the 9th century, whose chief character is Gwion Bach, who swallowed the three drops from the cauldron of "
     "Ceridwen and was reborn ‘iesin ei dalcen’, knowing past, present and future; this Taliesin sang to Elphin ap Gwyddno, "
     "his exploits told in ‘Hanes Taliesin’; he became much more popular than the historical Taliesin, as the Gogynfeirdd "

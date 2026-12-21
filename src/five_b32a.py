@@ -1368,7 +1368,7 @@ ADD["person:madog-ap-maredudd"] = dict(
         "Roedd cartref grym Madog uwchben Meifod. Mae Syr John Edward Lloyd yn disgrifio Mathrafal fel prif lys Powys ac un o "
         "dair prif lys brenhinol Cymru, gyda bryniau tonnog cwmwd mawr Caereinion y tu ôl iddo, calon de Powys, lle gallai ei "
         "thywysogion gael lloches yn eu hangen mwyaf.[[cite:t3b-lloyd-caereinion]] Mae Coflein yn cofnodi yno gaeadle â chlawdd "
-        "a ffos tua chan metr sgwâr ar lan afon Banwy, gyda thomen bron bum metr o uchder yn un gornel, a gloddiwyd yn 1989."
+        "a ffos tua 100 metr wrth 100 metr ar lan afon Banwy, gyda thomen bron bum metr o uchder yn un gornel, a gloddiwyd yn 1989."
         "[[cite:lp-mathrafal-coflein]] Yn 1156 ailadeiladodd Madog eglwys Meifod yn yr arddull newyddaf, gyda chysegriad newydd i’r "
         "Forwyn Fair, a chododd gastell ym Mathrafal, efallai i wneud y ddau’n ganolfan grym i’w fab Llywelyn."
         "[[cite:g1a-saints-tysilio]]",

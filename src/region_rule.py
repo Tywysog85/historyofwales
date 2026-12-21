@@ -46,6 +46,28 @@ _QUOTE = re.compile(r"<(blockquote|nav|aside|footer|details|ol class=\"refs[^\"]
 _INNER_SKIP = re.compile(r"<(a|q|cite|i|em|sup|button|span class=\"[^\"]*(?:cite|keep-case)[^\"]*\")\b.*?</(?:a|q|cite|i|em|sup|button|span)>|<[^>]+>", re.S)
 _TAG = re.compile(r"<[^>]+>")
 COUNT = [0]
+LOWER = [0]
+
+# "north Wales" and "south Wales" in lower case in the site's own words (Ifan, 11 Dec 2026; audit 21 Dec 2026, E54): "in North Wales"
+# reads "in north Wales", "North and South Wales" reads "north and south Wales". A name stays as written: one followed by another
+# capital word (North Wales Police, South Wales Borderers, the South Wales Daily News), "New South Wales", and a name made with
+# "of" (University of South Wales, College of North Wales). A sentence that begins with it keeps its capital. Quotes, links, source
+# titles and the Library's old texts are left alone like everything else here.
+_NS = re.compile(r"(?<![\w-])(North|South)( and | or | to |–| & )?(North|South)?( Wales)\b(?!(?:’s|'s)? [A-Z]|-)")
+_NS_KEEP_BEFORE = re.compile(r"(?:\bNew |\b[A-Z][\w’'.]*(?: [A-Z][\w’'.]*)* (?:of|for) (?:the )?|[.!?:]\s*[‘“]?|^\s*[‘“]?)$")
+
+
+def _lower_ns(text):
+    def f(m):
+        if m.group(2) and not m.group(3):
+            return m.group(0)   # "South to Wales" is not a region
+        if not m.group(2) and m.group(3):
+            return m.group(0)
+        if _NS_KEEP_BEFORE.search(text[:m.start()]):
+            return m.group(0)
+        LOWER[0] += 1
+        return m.group(1).lower() + (m.group(2) or "") + (m.group(3) or "").lower() + m.group(4)
+    return _NS.sub(f, text)
 
 
 def _fix_block(inner, rules, bare=()):
@@ -60,6 +82,8 @@ def _fix_block(inner, rules, bare=()):
     parts.append((inner[last:], True))
     done = set()
     for text, ok in parts:
+        if ok and rules is EN and ("North" in text or "South" in text):
+            text = _lower_ns(text)
         if ok and text.strip():
             for rx, region, names in list(rules) + list(bare):
                 if region in done or any(n in plain for n in names):
@@ -95,4 +119,4 @@ def fix_page(name, text):
 
 
 def report():
-    return f"Welsh region named beside a bare area: {COUNT[0]:,} place(s) (src/region_rule.py)"
+    return f"Welsh region named beside a bare area: {COUNT[0]:,} place(s); 'north/south Wales' put in lower case {LOWER[0]:,} time(s) (src/region_rule.py)"

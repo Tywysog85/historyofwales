@@ -226,7 +226,7 @@ WIRE = {
                "Their dating of the Trojan War and of the kings of Egypt, Assyria and the Hittites.",
                "Eu dyddiad i Ryfel Caerdroea ac i frenhinoedd yr Aifft, Asyria a’r Hethiaid.", _CYM + "65"),
               (_B, "Alan Wilson and Baram Blackett", "Bronwen and the Flood", "Cymroglyphics",
-               "Their reading of the tale of Branwen, with the migration led by Brutus about 504 BC.",
+               "Their reading of the text of Branwen, with the migration led by Brutus about 504 BC.",
                "Eu darlleniad o stori Branwen, gydag ymfudiad Brutus tua 504 CC.", _CYM + "97"),
               (_O, "Homer", "The Odyssey", "trans. Samuel Butler, London, 1900",
                "Books IV to XII: the Elysian plain, the Phaeacians, the Cimmerians and the Sirens. Free to read.",

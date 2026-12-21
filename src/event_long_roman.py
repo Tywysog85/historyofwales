@@ -1076,7 +1076,7 @@ LONG["Sarn Helen"] = dict(
         "!! anci-tomen-y-mur",
         "Today, in places, its line is followed by a modern road; in others it is a green track over the moorland or a stony path through the woods.",
         "## Elen of the roads",
-        "The road carries the name of Elen. In Breuddwyd Macsen Wledig she is the maiden of Caer Seint, Segontium, whom the emperor Macsen dreamed of and came to Britain to marry. The tale tells how she had great roads made across the land, from one fort to another, and Welsh tradition gave her name to this old road: Sarn Helen, Elen’s causeway.[[cite:g37-macsen-guest,g23-lloyd-arfon,g25-lloyd1-tomen]]",
+        "The road carries the name of Elen. In Breuddwyd Macsen Wledig she is the maiden of Caer Seint, Segontium, whom the emperor Macsen dreamed of and came to Britain to marry. The text tells how she had great roads made across the land, from one fort to another, and Welsh tradition gave her name to this old road: Sarn Helen, Elen’s causeway.[[cite:g37-macsen-guest,g23-lloyd-arfon,g25-lloyd1-tomen]]",
         "So a Roman road became a Welsh one, and the soldiers’ highway is remembered by the name of a princess of Arfon.",
     ],
     cy=[

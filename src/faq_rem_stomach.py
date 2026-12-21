@@ -15,7 +15,7 @@ FAQ = {
          "Sut y trinnid y dysentri?",
          "‘Clefyd y gwaed’ yw ei enw Cymraeg. Sychid eirin duon bach aeddfed a’u malu’n bowdr, a chymryd llwyaid mewn hen gwrw, seidr neu fedd twym am dri bore ar stumog wag; bwydid y claf ar uwd o flawd gwenith main a llaeth. At y boen, berwid bara gwenith a hen gaws mewn llefrith gyda digon o bupur."),
         ("What was Rhiwallon Feddyg’s own treatment?",
-         "One section of the later book is headed ‘The following is the treatment employed by Rhiwallon Feddyg for the relief of constipation’. Small beer, unsalted butter and wheat bran were boiled, strained and given as a clyster from a bladder through a pipe made, the Welsh says, from the quill of a goose’s wing.",
+         "One section of the later book is headed ‘The following is the treatment employed by Rhiwallon Feddyg for the relief of constipation’. Small beer, unsalted butter and wheat bran were boiled, strained and given as a clyster from a bladder through a pipe made, the Cymraeg text says, from the quill of a goose’s wing.",
          "Beth oedd triniaeth Rhiwallon Feddyg ei hun?",
          "Mae un adran o’r llyfr diweddarach dan y pennawd ‘Llyma feddyginiaeth Rhiwallon Feddyg i beri gwared y bola a fo yndaw lle bo rhwym y bola’. Berwid cwrw main, menyn heb halen a bran gwenith, eu hidlo a’u rhoi o bledren drwy ‘bibell o fon asgell gwydd’."),
         ("How did the Physicians cure worms?",

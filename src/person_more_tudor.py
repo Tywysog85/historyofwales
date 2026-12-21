@@ -232,13 +232,13 @@ CITES["pxt-bar-tr"] = wp("Trepassey", "Trepassey",
     "Cymuned bysgota fechan ar Fae Trepassey yw Trepassey, yng nghornel de-ddwyreiniol Penrhyn Avalon yn Newfoundland; aeth Jacques Cartier drwyddi yn 1536, a’i henw gan fforwyr Portiwgal oedd Rio das Rosas, Afon y Rhosod; cyrhaeddodd Bartholomew Roberts yno ar 21 Mehefin 1720; ar 28 Mehefin 1928 gadawodd Amelia Earhart Trepassey yn deithiwr ar y Friendship a hi oedd y fenyw gyntaf i hedfan ar draws yr Iwerydd.")
 ADD["barti-ddu"] = dict(en=[
     "## Casnewydd Bach",
-    "His village of Casnewydd Bach, Little Newcastle, near Fishguard, remembers him with a stone memorial. Barti was born there in 1682, and he is believed to have been the most successful pirate of all, taking more than 400 ships.[[cite:g36-wo-barti]]",
-    "## Newfoundland",
+    "His village of Casnewydd Bach, near Fishguard, remembers him with a stone memorial. Barti was born there in 1682, and he is believed to have been the most successful pirate of all, taking more than 400 ships.[[cite:g36-wo-barti]]",
+    "## From Newfoundland to Burry Port",
     "In 1720 he sailed into a harbour in Newfoundland, and the crews of more than twenty ships there fled and left them to him. In 1928 Amelia Earhart became the first woman to cross the Atlantic by air, travelling as a passenger in the Friendship from Newfoundland to Burry Port. In 1932 she became the first woman to fly solo across the Atlantic.[[cite:g12-wo-barti,g03-bbc-earhart]]",
 ], cy=[
     "## Casnewydd Bach",
     "Mae ei bentref, Casnewydd Bach, ger Abergwaun, yn ei gofio â chofeb garreg. Ganed Barti yno yn 1682, a chredir mai ef oedd y môr-leidr mwyaf llwyddiannus oll, gan gipio dros 400 o longau.[[cite:g36-wo-barti]]",
-    "## Newfoundland",
+    "## O Newfoundland i Borth Tywyn",
     "Yn 1720 hwyliodd i mewn i harbwr yn Newfoundland, a ffodd criwiau dros ugain o longau oedd yno gan eu gadael iddo. Yn 1928 Amelia Earhart oedd y fenyw gyntaf i groesi’r Iwerydd yn yr awyr, yn deithiwr yn y Friendship o Newfoundland i Borth Tywyn. Yn 1932 hi oedd y fenyw gyntaf i hedfan ar ei phen ei hun ar draws yr Iwerydd.[[cite:g12-wo-barti,g03-bbc-earhart]]",
 ])
 

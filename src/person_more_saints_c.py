@@ -98,7 +98,7 @@ ADD["cynan-garwyn"] = dict(en=[
 
 # ---------------------------------------------------------------- Cynon ap Clydno
 CITES["pxk-cnn"] = wp("Cynon ap Clydno", "Cynon_ap_Clydno",
-    "In the tale of Owain, Cynon finds a shining castle by the sea whose lord, a yellow-haired man, shares his home with twenty-four maidens; after his defeat by the black knight, the lord of the castle tends him and gives him a new horse for the journey home, and Cynon says he still has that palfrey; when Owain does not return, Arthur gathers 3,000 men and, with Cynon as his guide, searches for him; Cynon takes the role given to Calogrenant in other versions of the story.",
+    "In the text of Owain, Cynon finds a shining castle by the sea whose lord, a yellow-haired man, shares his home with twenty-four maidens; after his defeat by the black knight, the lord of the castle tends him and gives him a new horse for the journey home, and Cynon says he still has that palfrey; when Owain does not return, Arthur gathers 3,000 men and, with Cynon as his guide, searches for him; Cynon takes the role given to Calogrenant in other versions of the story.",
     "Yn stori Owain, mae Cynon yn dod o hyd i gaer ddisglair ar lan y môr, a’i harglwydd, gŵr pengoch-felyn, yn rhannu ei gartref â phedair morwyn ar hugain; wedi iddo gael ei orchfygu gan y marchog du, mae arglwydd y gaer yn ei ymgeleddu ac yn rhoi ceffyl newydd iddo ar gyfer y daith adref, a dywed Cynon fod y palffrai hwnnw ganddo o hyd; pan na ddychwel Owain, mae Arthur yn casglu 3,000 o wŷr a, chyda Chynon yn dywysydd, yn chwilio amdano; mae Cynon yn cymryd y rhan a roddir i Calogrenant mewn fersiynau eraill o’r stori.")
 ADD["cynon-ap-clydno"] = dict(en=[
     "## The shining castle",

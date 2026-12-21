@@ -108,7 +108,7 @@ Ifan's rule (7 December 2026), for every new page and every page that is grown:
 5. **A reliable source means no change** (Ifan, 8 December 2026). If a reliable source backs what the page says, it stays, even where another source, an outside review or the checker would put it differently.
 6. **A full read-through** (Ifan, 21 December 2026). After the facts, the checker reads the whole page, English and Cymraeg, from start to finish as a reader would, and fixes repeated lines, wording that makes no sense, belittling words (such as "chieftains" for princes), empty dramatic lines, and anything that clashes with the site's own story (Llywelyn betrayed near Builth, Arthur, Brutus, Iolo). This applies to every new or grown page before merge and to every page the nightly recheck covers. Brief: `/mnt/project-files/fact-check/checker-brief.md`, "Full read-through".
 
-7. **Outside audits** (15 December 2026; whole site, 60 page pairs a run from 16 December). Ifan's weekly outside-audit prompt is `/mnt/project-files/audit-prompt/master-weekly-audit-prompt-2026-12-21.txt`; every new choice he makes on an audit item goes into its PREVIOUS EDITORIAL DECISIONS list, so it is never raised again.
+7. **Outside audits** (15 December 2026; whole site, 60 page pairs a run from 16 December). Ifan's weekly outside-audit prompt is `/mnt/project-files/audit-prompt/master-weekly-audit-prompt-2026-12-21-eve.txt`; every new choice he makes on an audit item goes into its PREVIOUS EDITORIAL DECISIONS list, so it is never raised again.
 
 The checker fixes wrong facts. It never adds doubt: no "historians debate", "legend has it" or two-sided tables, and every rule above (Arthur and Brutus, Iolo, the Cymry, Llywelyn's death) still holds.
 

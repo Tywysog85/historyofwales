@@ -122,12 +122,12 @@ ADD["historia"] = dict(en=[
     "## The twelve battles of Arthur",
     "In chapter 56 Arthur is the dux bellorum, the leader in battle, and his twelve battles are named: at the mouth of the Glein, four on the Dubglas in Linnuis, on the Bassas, in the forest of Celidon, at the fort of Guinnion, at the City of the Legion, on the Tribruit, on Mount Agned, and at Mount Badon, where 960 men fell in one charge.[[cite:g10-hb-fordham]]",
     "## The wonders of Britain",
-    "With the History travel the Mirabilia, the Wonders of Britain. One is in the region called Buellt: the print of the paw of Arthur’s hound Cabal, left on a stone when he hunted the boar Troynt, under a cairn that Arthur raised and called Carn Cabal. Another wonder is a tomb in Ercing.[[cite:g10-hb-fordham]]",
+    "With the History travel the Mirabilia, the Wonders of Britain. One is in the region called Buellt: the print of the paw of Arthur’s hound Cabal, left on a stone when he hunted the boar Troynt; Arthur heaped a cairn beneath the stone, and it was called Carn Cabal. Another wonder is a tomb in Ercing.[[cite:g10-hb-fordham]]",
 ], cy=[
     "## Deuddeg brwydr Arthur",
     "Ym mhennod 56 Arthur yw’r dux bellorum, yr arweinydd mewn brwydr, ac enwir ei ddeuddeg brwydr: yn aber y Glein, pedair ar y Dubglas yn Linnuis, ar y Bassas, yng nghoed Celidon, yng nghaer Guinnion, yn Ninas y Lleng, ar y Tribruit, ar Fynydd Agned, ac ar Fynydd Baddon, lle cwympodd 960 o wŷr mewn un rhuthr.[[cite:g10-hb-fordham]]",
     "## Rhyfeddodau Prydain",
-    "Gyda’r Hanes daw’r Mirabilia, Rhyfeddodau Prydain. Mae un yn y wlad a elwir Buellt: ôl pawen Cabal, ci Arthur, a adawyd ar garreg pan oedd yn hela’r baedd Troynt, dan garnedd a gododd Arthur ac a alwodd yn Garn Cabal. Rhyfeddod arall yw bedd yn Erging.[[cite:g10-hb-fordham]]",
+    "Gyda’r Hanes daw’r Mirabilia, Rhyfeddodau Prydain. Mae un yn y wlad a elwir Buellt: ôl pawen Cabal, ci Arthur, a adawyd ar garreg pan oedd yn hela’r baedd Troynt; cododd Arthur garnedd o dan y maen, a galwyd hi’n Garn Cabal. Rhyfeddod arall yw bedd yn Erging.[[cite:g10-hb-fordham]]",
 ])
 
 ADD["annales"] = dict(en=[
@@ -220,7 +220,7 @@ ADD["brut-tywysogion"] = dict(en=[
 
 ADD["brut-brenhinedd"] = dict(en=[
     "## Nine early copies",
-    "Geoffrey’s History was soon turned into Welsh as Brut y Brenhinedd, by three different translators, and nine Welsh copies older than the end of the fourteenth century survive. One of the oldest, Llanstephan 1 in the National Library, was written in the second quarter of the 1200s by three scribes of the same school, and the hand of one of them also forms part of Peniarth 44; it holds the earliest copy of the tale of Lludd and Llefelys. Later the Brut was copied into the Red Book of Hergest and the Black Book of Basingwerk.[[cite:g07-dwb-geoffrey,nlw-llst1,g01-guest-lludd,g11-rhyddiaith-redbook,nlw-basingwerk]]",
+    "Geoffrey’s History was soon turned into Welsh as Brut y Brenhinedd, by three different translators, and nine Welsh copies older than the end of the fourteenth century survive. One of the oldest, Llanstephan 1 in the National Library, was written in the second quarter of the 1200s by three scribes of the same school, and the hand of one of them also forms part of Peniarth 44; it holds the earliest copy of the text of Lludd and Llefelys. Later the Brut was copied into the Red Book of Hergest and the Black Book of Basingwerk.[[cite:g07-dwb-geoffrey,nlw-llst1,g01-guest-lludd,g11-rhyddiaith-redbook,nlw-basingwerk]]",
     "## Into print",
     "The Brut was printed in the Myvyrian Archaiology in 1801, Peter Roberts put it into English as The Chronicles of the Kings of Britain in 1811, and Henry Lewis edited Brut Dingestow in 1942.[[cite:pv-myfyr-dwb,g30-dwb-proberts,g30-dwb-hlewis]]",
 ], cy=[

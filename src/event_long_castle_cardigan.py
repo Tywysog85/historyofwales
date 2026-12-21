@@ -68,7 +68,7 @@ LONG["The first eisteddfod"] = dict(
         "## Two contests",
         "The chronicler set down what happened in plain words.",
         "> And the lord Rhys held a grand festival at the castle of Aberteivi, wherein he appointed two sorts of contention; one between the bards and poets, and the other between the harpers, fiddlers, pipers, and various performers of instrumental music; and he assigned two chairs for the victors in the contentions, and these he enriched with vast gifts. | Brut y Tywysogion, the year 1176",
-        "In the Welsh of the chronicle it was ‘gwled arbennic’, a special feast, held ‘yn castell Aber Teiui’.[[cite:ct-brut-1176]] "
+        "In the Cymraeg of the chronicle it was ‘gwled arbennic’, a special feast, held ‘yn castell Aber Teiui’.[[cite:ct-brut-1176]] "
         "One contest was for the bards and poets, and Lloyd thinks it was meant to test the bards of North and South Wales in "
         "their skill in the Welsh metres.[[cite:ct-lloyd-1176]] The other was for music. It was open, it seems, to minstrels of "
         "any nation and players of any instrument, for the harpers, the crowders with their crwth and the pipers are all named.[[cite:ct-lloyd-1176,ct-brut-1176]]",

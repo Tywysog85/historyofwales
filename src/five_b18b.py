@@ -478,8 +478,8 @@ ADD["person:carwyn-jones"] = dict(
         "the Office of the Welsh Language Commissioner, with a panel to advise the Commissioner. It made provision for "
         "treating Cymraeg no less favourably than English, through standards that bodies must keep and rights for people "
         "to see them kept, for looking into any interference with the freedom to use the language, and for a Welsh "
-        "Language Tribunal. The old Welsh Language Board and its language schemes came to an "
-        "end.[[cite:f18b-leg-wlm2011]]",
+        "Language Tribunal. The Welsh Language Board came to an end, but some bodies still operate language "
+        "schemes under the 1993 Act.[[cite:f18b-leg-wlm2011]]",
         "For a First Minister brought up in a Cymraeg-speaking family in Bridgend, who had served as minister for "
         "education, culture and Cymraeg, it was a law close to his own life.",
         "## Pen-y-bont ar Ogwr",
@@ -514,8 +514,8 @@ ADD["person:carwyn-jones"] = dict(
         "Gosododd y Mesur statws swyddogol y Gymraeg yng Nghymru. Creodd Gyngor Partneriaeth y Gymraeg a Swyddfa "
         "Comisiynydd y Gymraeg, gyda phanel i gynghori’r Comisiynydd. Gwnaeth ddarpariaeth ar gyfer trin y Gymraeg heb "
         "fod yn llai ffafriol na’r Saesneg, drwy safonau y mae’n rhaid i gyrff eu cadw a hawliau i bobl weld eu cadw, ar "
-        "gyfer ymchwilio i unrhyw ymyrraeth â’r rhyddid i ddefnyddio’r iaith, ac ar gyfer Tribiwnlys y Gymraeg. Daeth hen "
-        "Fwrdd yr Iaith Gymraeg a’i gynlluniau iaith i ben.[[cite:f18b-leg-wlm2011]]",
+        "gyfer ymchwilio i unrhyw ymyrraeth â’r rhyddid i ddefnyddio’r iaith, ac ar gyfer Tribiwnlys y Gymraeg. Daeth "
+        "Bwrdd yr Iaith Gymraeg i ben, ond mae rhai cyrff yn dal i weithredu cynlluniau iaith o dan Ddeddf 1993.[[cite:f18b-leg-wlm2011]]",
         "I Brif Weinidog a fagwyd ar aelwyd Gymraeg ym Mhen-y-bont, ac a fu’n weinidog addysg, diwylliant a’r Gymraeg, "
         "roedd hon yn ddeddf yn agos at ei fywyd ei hun.",
         "## Pen-y-bont ar Ogwr",

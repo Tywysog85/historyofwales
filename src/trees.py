@@ -268,7 +268,7 @@ COELING = T("Coel Hen", "fl. c. 400", ("Forefather of the Men of the North", "Cy
      T("Urien Rheged", "fl. late 6th century", ("King of Rheged", "Brenin Rheged"),
        ("The greatest of the Men of the North, praised by Taliesin, who led the kings of the Britons against the Angles at Lindisfarne.",
         "Y mwyaf o Wŷr y Gogledd, a ganmolwyd gan Daliesin, ac a arweiniodd frenhinoedd y Brythoniaid yn erbyn yr Eingl yn Lindisfarne."), P("urien-rheged"), crown=True, id="hn-urien", kids=[
-      T("Owain ab Urien", "fl. late 6th century", ("King of Rheged", "Brenin Rheged"), ("Victor over Fflamddwyn, and the Owain of the tale of the Lady of the Fountain.", "Trechodd Fflamddwyn, ac ef yw Owain chwedl Iarlles y Ffynnon."), P("owain-ab-urien"), crown=True),
+      T("Owain ab Urien", "fl. late 6th century", ("King of Rheged", "Brenin Rheged"), ("Victor over Fflamddwyn, and the Owain of the Lady of the Fountain.", "Trechodd Fflamddwyn, ac ef yw Owain chwedl Iarlles y Ffynnon."), P("owain-ab-urien"), crown=True),
       T("Rhun ab Urien", "fl. early 7th century", note=("Welsh tradition holds that he baptised King Edwin of Northumbria.", "Yn ôl traddodiad Cymru, ef a fedyddiodd y Brenin Edwin o Northumbria."), link=P("rhun-ab-urien"), kids=[
        T("Rhoth ap Rhun", kids=[
         T("Rhiainfellt", "fl. c. 640", ("Queen of Northumbria", "Brenhines Northumbria"), ("Heiress of Rheged, married to King Oswiu.", "Aeres Rheged, yn wraig i’r Brenin Oswiu."), P("rhiainfellt"))])])])]),

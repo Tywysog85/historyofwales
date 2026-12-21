@@ -116,7 +116,7 @@ _ll("ct-lloyd-1171", "A History of Wales, ch. XV, p. 541",
      "also as a great baron of the realm’; from then on he held a position of unquestioned supremacy in South Wales.",
      "Yn haf 1171 roedd Rhys wedi penderfynu gwneud Aberteifi’n brif gadarnle ei diroedd; ar adfeilion caer ddrylliedig Robert "
      "fitz Stephen cododd cyn hir gastell newydd sbon o garreg a morter, arwydd gweladwy o rym tywysog a oedd yn benderfynol o "
-     "gael ei gydnabod nid yn unig yn bennaeth mawr o Gymro ond hefyd yn farwn mawr y deyrnas; o hynny ymlaen daliai "
+     "gael ei gydnabod nid yn unig yn dywysog mawr o Gymro ond hefyd yn farwn mawr y deyrnas; o hynny ymlaen daliai "
      "oruchafiaeth ddiamheuol yn Neheudir Cymru."))
 _ll("ct-lloyd-1176", "A History of Wales, ch. XV, pp. 548–549 and notes",
     ("The great festival held by the Lord Rhys at Christmastide 1176 ‘was celebrated in the new castle of Aberteifi, and is of "

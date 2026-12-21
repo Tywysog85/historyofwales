@@ -146,7 +146,7 @@ ADD["person:owain-glyndwr"] = dict(
         "!! trea-seal-glyndwr",
         "## Owain ar y llwyfan",
         "Ddwy ganrif wedi torri’r sêl honno cyrhaeddodd enwogrwydd Owain lwyfan Llundain. Yn nrama William Shakespeare, Henry IV, Part 1, mae’n ymddangos fel ‘Owen Glendower’, tywysog dirgel a dysgedig. Dywed wrth ei gynghreiriaid fod ‘The front of heaven was full of fiery shapes’ adeg ei eni, a chyhoedda, ‘I can call spirits from the vasty deep.’[[cite:td2611c-folger]]",
-        "Nid pennaeth garw yw Owain Shakespeare. Mae’n atgoffa’r Hotspur penboeth iddo gael ei fagu yn y llys Seisnig, lle y gosododd, yn ŵr ifanc, lawer cân Saesneg ar y delyn, gan roi i’r iaith Saesneg ‘a helpful ornament’, gras nad oedd gan Hotspur ei hun.[[cite:td2611c-folger]]",
+        "Nid tywysog garw yw Owain Shakespeare. Mae’n atgoffa’r Hotspur penboeth iddo gael ei fagu yn y llys Seisnig, lle y gosododd, yn ŵr ifanc, lawer cân Saesneg ar y delyn, gan roi i’r iaith Saesneg ‘a helpful ornament’, gras nad oedd gan Hotspur ei hun.[[cite:td2611c-folger]]",
         "A Mortimer, ei fab-yng-nghyfraith yn y ddrama fel mewn bywyd, sy’n rhoi’r geiriau cynhesaf oll iddo: ‘In faith, he is a worthy gentleman, / Exceedingly well read and profited’. Â ymlaen i ganmol dewrder Owain, ei garedigrwydd a’i haelioni.[[cite:td2611c-folger]]",
         "Felly daeth y tywysog a gynhaliodd seneddau ym Machynlleth a Harlech yn un o ffigurau mawr llwyfan Lloegr, ac mae cynulleidfaoedd wedi cwrdd ag ef yno byth ers hynny.",
         "## Cofio Owain heddiw",

@@ -368,7 +368,7 @@ PEOPLE = {
  "mabon": ("Mabon fab Modron", "the Son, son of the Mother (from the old names Maponos and Matrona)", "y Mab, mab y Fam (o’r hen enwau Maponos a Matrona)",
            [W(("Mabon", "son, the young one (Maponos)", "mab, yr ieuanc (Maponos)")), W(FAB), W(("Modron", "mother (Matrona); his mother’s name", "mam (Matrona); enw ei fam"))]),
  "buddug": ("Buddug", "victory, the Welsh form of Boudica", "buddugoliaeth, ffurf Gymraeg Boudica", []),
- "culhwch": ("Culhwch", "pig-run: the tale says he was born in a pig run (cul + hwch)", "twlc hwch: dywed y chwedl iddo gael ei eni mewn twlc (cul + hwch)",
+ "culhwch": ("Culhwch", "pig-run: the text says he was born in a pig run (cul + hwch)", "twlc hwch: dywed y chwedl iddo gael ei eni mewn twlc (cul + hwch)",
              [W(("Cul", "narrow place, run", "lle cul"), ("hwch", "sow, pig", "hwch"))]),
  "rhys-gwilym-ap-tudur": ("Rhys a Gwilym ap Tudur", "Rhys and Gwilym, sons of Tudur", "Rhys a Gwilym, meibion Tudur",
                           [W(("Rhys", "the elder brother’s name", "enw’r brawd hŷn")), W(("a", "and", "a")), W(("Gwilym", "the younger brother’s name", "enw’r brawd iau")), W(AP), W(("Tudur", "their father’s name", "enw eu tad"))]),

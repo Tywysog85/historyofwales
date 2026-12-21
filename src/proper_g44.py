@@ -64,7 +64,7 @@ CITES["g44-bbc-culhwch"] = dict(short=("BBC Wales History", "BBC Cymru, Hanes"),
     url="https://www.bbc.co.uk/wales/history/sites/themes/society/myths_mabinogion_culhwch.shtml", lang="en")
 CITES["g44-bromwich-culhwch"] = dict(short=("Bromwich and Evans, 1992", "Bromwich ac Evans, 1992"), t="Culhwch and Olwen: an edition and study of the oldest Arthurian tale",
     by=("Rachel Bromwich and D. Simon Evans (Cardiff: University of Wales Press, 1992); Internet Archive", "Rachel Bromwich a D. Simon Evans (Caerdydd: Gwasg Prifysgol Cymru, 1992); Internet Archive"),
-    note=("An edition of the Welsh text with a study; its title calls the tale the oldest Arthurian tale.",
+    note=("An edition of the Welsh text with a study; its title calls the text the oldest Arthurian tale.",
           "Golygiad o’r testun Cymraeg gydag astudiaeth; mae ei deitl yn galw’r chwedl yn chwedl Arthuraidd hynaf."),
     url="https://archive.org/details/culhwcholwenedit00brom", lang="en")
 CITES["g44-mj-gwarchan"] = dict(short=("Gwarchan Cynfelyn", "Gwarchan Cynfelyn"), t="The Gwarchan of Cynfelyn (Book of Aneirin IV)",

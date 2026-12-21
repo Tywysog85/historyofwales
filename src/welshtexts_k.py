@@ -137,7 +137,7 @@ _P = {
         "Cân fer i foli’r medd, ‘a gasgl y gwenyn’, a Duw a roddodd bob peth da, gyda dymuniad am ryddid Elffin.",
         "The poet adores the Ruler who made heaven, water and every gift. He wishes that Maelgwn of Môn may be merry with mead from the foaming horns, the pure drink that the bees collect but do not enjoy themselves.[[cite:tl-skene1]]",
         "Mae’r bardd yn addoli’r Rhwyf a wnaeth y nef, y dŵr a phob rhodd. Mae’n dymuno i Faelgwn Môn fod yn llawen gan fedd o’r cyrn ewynnog, y ddiod bur a gasgl y gwenyn heb ei mwynhau eu hunain.[[cite:tl-skene1]]",
-        "Then he prays to the lord of the land of peace to free Elffin from exile, and thanks the man who gave him wine, ale and mead and fine horses. It links with the tale of Taliesin, in which the young poet wins his master Elffin’s freedom.[[cite:tl-skene1,tl-skene2]]",
+        "Then he prays to the lord of the land of peace to free Elffin from exile, and thanks the man who gave him wine, ale and mead and fine horses. It links with Hanes Taliesin, in which the young poet wins his master Elffin’s freedom.[[cite:tl-skene1,tl-skene2]]",
         "Yna mae’n gweddïo ar arglwydd gwlad hedd i ryddhau Elffin o alltudiaeth, ac yn diolch i’r gŵr a roddodd iddo win, cwrw a medd a meirch hardd. Mae’n cysylltu â hanes Taliesin, lle mae’r bardd ifanc yn ennill rhyddid ei feistr Elffin.[[cite:tl-skene1,tl-skene2]]"),
     "canu-y-cwrw": (
         "The song of the ale", "Canu y Cwrw", "a poem of praise", "cerdd fawl",

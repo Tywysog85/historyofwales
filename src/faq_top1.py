@@ -25,7 +25,7 @@ FAQ = {
          "Pryd roedd brwydrau Badon a Chamlan?",
          "Mae’r Annales Cambriae, blwyddnodion Cymru, yn cofnodi Badon dan 516 OC a brwydr Camlan, ‘lle syrthiodd Arthur a Medrawd’, dan 537 OC. O’u cyfrif o Ddioddefaint Crist, fel y cyfrifai hen glerigwyr y Brythoniaid, maent yn disgyn tua 550 OC a 570 OC, yn oes Athrwys."),
         ("Where was King Arthur’s court?",
-         "Geoffrey of Monmouth, a man of Gwent, placed Arthur’s court at Caerleon on the Usk, and the old tale of Geraint son of Erbin says Arthur was accustomed to hold court there. The oldest stories name his chief court as Celliwig in Cerniw, which some believe is the hill fort in Llanmelin Wood above Caerwent.",
+         "Geoffrey of Monmouth, a man of Gwent, placed Arthur’s court at Caerleon on the Usk, and the old text of Geraint son of Erbin says Arthur was accustomed to hold court there. The oldest stories name his chief court as Celliwig in Cerniw, which some believe is the hill fort in Llanmelin Wood above Caerwent.",
          "Ble roedd llys y Brenin Arthur?",
          "Gosododd Sieffre o Fynwy, gŵr o Went, lys Arthur yng Nghaerllion ar Wysg, ac mae hen chwedl Geraint fab Erbin yn dweud mai yno y byddai Arthur yn arfer cynnal ei lys. Mae’r chwedlau hynaf yn enwi ei brif lys yng Nghelliwig yng Ngherniw, ac mae rhai’n credu mai’r gaer yng Nghoed Llanmelin uwchben Caer-went yw hwnnw."),
     ],

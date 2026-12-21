@@ -1586,6 +1586,7 @@ def date_cy(d):
     t = re.sub(r"\bbefore ", "cyn ", t)
     t = re.sub(r" and ", " a ", t)
     t = re.sub(r"\bBC\b", "CC", t)
+    t = re.sub(r"\bAD (\d[\d,]*)", r"\1 OC", t)   # Welsh puts OC after the year: "bu farw tua 40 OC" (audit 21 Dec 2026, E50)
     t = re.sub(r"\bAD ", "OC ", t)
     t = re.sub(r"\bwedi yr? ", "wedi’r ", t)   # "after the 6th century" -> "wedi’r 6ed ganrif"
     import cy_dates_rule  # whole period labels: "medieval", "late 1100s", "New Stone Age to Roman" (audit 14 Dec 2026 evening, M7)
@@ -2075,8 +2076,13 @@ def person_ld_dates(slug, dates):
 
 
 # ---------- place pages ----------
+from visitplan import PARK_NAME  # noqa: E402  (a walk from a car park names the car park on its Directions button)
+
+
 def directions_url(pl):
-    return f'https://www.google.com/maps/dir/?api=1&destination={pl["lat"]},{pl["lon"]}'
+    import visitplan as _VP
+    la, lo = _VP.PARK_AT.get(pl.get("id"), (pl["lat"], pl["lon"]))   # a walk from a car park: directions lead to the car park (audit 21 Dec 2026, E01)
+    return f'https://www.google.com/maps/dir/?api=1&destination={la},{lo}'
 
 
 def visit_info(pid):
@@ -2123,7 +2129,7 @@ def visit_box(pl):
     if st:
         rows = f'<div><dt>{bi("Now", "Nawr")}</dt><dd>{st}</dd></div>' + rows
     where = (f'{bi("Postcode", "Cod post")} <b>{e(pc)}</b> · ' if pc else "") + \
-        (f'<a href="{directions_url(pl)}" target="_blank" rel="noopener">{bi("Directions", "Cyfarwyddiadau")} ↗</a> · '
+        (f'<a href="{directions_url(pl)}" target="_blank" rel="noopener">{bi(*(("Directions to " + PARK_NAME[pl["id"]][0], "Cyfarwyddiadau i " + PARK_NAME[pl["id"]][1]) if pl.get("id") in PARK_NAME else ("Directions", "Cyfarwyddiadau")))} ↗</a> · '
          f'<a href="map.html#lle-{pid}">{bi("On this site’s map", "Ar fap y wefan hon")} →</a>'
          + (f' · <a href="visit.html?from=s:{pid}">{bi("Plan a day out from here", "Cynllunio diwrnod allan o’r fan hon")} →</a>' if pid not in VP.NOT_A_STOP and pid not in VS.STATUS else ""))
     rows += f'<div><dt>{bi("Getting there", "Cyrraedd")}</dt><dd>{where}</dd></div>'
@@ -4876,7 +4882,7 @@ def wales_in_10_page():
         h = "h1" if i == 0 else "h2"
         body = "".join(f"<p>{bi(a, b)}</p>" for a, b in zip(pen, pcy))
         more = "".join(f'<a href="{u}">{bi(a, b)} →</a>' for u, a, b in links)
-        eyebrow = (f'<p class="eyebrow">{bi(when, when.replace("BC", "CC").replace("AD ", "").replace("today", "heddiw").replace("c. ", "tua "))}</p>' if when
+        eyebrow = (f'<p class="eyebrow">{bi(when, re.sub(r"\bAD (\d[\d,]*)", r"\1 OC", when).replace("BC", "CC").replace("AD ", "").replace("today", "heddiw").replace("c. ", "tua "))}</p>' if when
                    else f'<p class="eyebrow">{bi("Wales in 10 minutes", "Cymru mewn 10 munud")}</p>')
         steps += (f'<article class="w10-step{" on" if i == 0 else ""}" data-i="{i}" data-stage="{stage}"><div class="w10-card">'
                   f'<span class="w10-n">{i + 1} / {n}</span>{eyebrow}<{h}>{bi(ten, tcy)}</{h}>{PX.small_fig(PX.W10[i]) if i < len(PX.W10) else ""}{body}'
@@ -5900,7 +5906,7 @@ def first_badge(slug):
     if not f:
         return ""
     # Cymraeg "Welsh first": the star alone, as "Y Cymro cyntaf" is wrong for a woman (whole-site audit, 16 Dec 2026, M08)
-    lab = ("World first", "Y cyntaf yn y byd") if f[0] == "world" else ("Welsh first", "")
+    lab = ("World first", "Y cyntaf yn y byd") if f[0] == "world" else ("First in western Europe", "Y cyntaf yng ngorllewin Ewrop") if f[0] == "europe" else ("Welsh first", "")
     badge = f'<a class="first-badge" href="firsts.html#f-{slug}" data-kind="{f[0]}"><b>★ {bi(*lab)}</b> {bi(f[1], f[2])}</a>'
     src = CITE.FIRST_CITES.get(slug)
     if not src:
@@ -5926,7 +5932,7 @@ def first_card(slug=None, other=None):
 
 def firsts_page():
     def cards(kind):
-        rows = [(v[3], first_card(slug=k)) for k, v in P2.FIRSTS.items() if v[0] == kind and k in PERSON]
+        rows = [(v[3], first_card(slug=k)) for k, v in P2.FIRSTS.items() if (v[0] == kind or (kind == "wales" and v[0] == "europe")) and k in PERSON]
         rows += [(o[1], first_card(other=o)) for o in P2.OTHER_FIRSTS if o[0] == kind]
         return len(rows), '<div class="firsts">' + "".join(c for _, c in sorted(rows, key=lambda r: r[0])) + "</div>"
     nw, world = cards("world")
@@ -5940,7 +5946,7 @@ def firsts_page():
             f'<p><a class="go" href="story-firsts.html">{bi("Read the long read: Wales did it first", "Darllen yr erthygl: Cymru oedd y cyntaf")} →</a> &nbsp; <a class="go" href="people.html?field=first">{bi("See them among all the famous Welsh people", "Eu gweld ymhlith holl enwogion Cymru")} →</a></p>')
     note = bi("Some firsts are firsts for the world, some for Britain, and some are records. Where a claim rests on tradition, as with Madog, I say so. Tap any card to read the full story.",
               "Mae rhai’n bethau cyntaf i’r byd, rhai i Brydain, a rhai’n recordiau. Lle mae honiad yn dibynnu ar draddodiad, fel gyda Madog, rwy’n dweud hynny. Tapiwch unrhyw gerdyn i ddarllen yr hanes llawn.")
-    main = (hero("industrial", f'<a href="index.html">{SITE}</a> / <a href="people.html">{bi("People", "Pobl")}</a>', "book", "From c. 410 to today", "O tua 410 hyd heddiw",
+    main = (hero("industrial", f'<a href="index.html">{SITE}</a> / <a href="people.html">{bi("People", "Pobl")}</a>', "book", "From c. 31,000 BC to today", "O tua 31,000 CC hyd heddiw",
                  "Welsh world firsts", "Cymru oedd y cyntaf", "The things Wales and the Welsh gave the world first, and the people who did them.",
                  "Y pethau a roddodd Cymru a’r Cymry i’r byd gyntaf, a’r bobl a’u gwnaeth.", art="terrace")
             + section(lede + chips, top=True)
