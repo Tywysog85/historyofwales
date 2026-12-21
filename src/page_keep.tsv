@@ -361,7 +361,7 @@ cy/digwyddiadau/a-welsh-grammar-in-milan	2734	28	0	0	3	117	11	1
 cy/digwyddiadau/a-welsh-king	4689	30	0	0	4	242	11	1
 cy/digwyddiadau/a-welsh-prime-minister	3776	32	0	0	4	199	13	1
 cy/digwyddiadau/a-world-record	6048	29	0	0	2	379	12	1
-cy/digwyddiadau/aberfan	8287	44	0	0	3	451	13	1
+cy/digwyddiadau/aberfan	9370	45	0	0	3	542	13	1
 cy/digwyddiadau/aberfans-money-returned	6548	34	0	0	2	392	14	1
 cy/digwyddiadau/agricola-completes-the-conquest	4132	27	0	0	3	132	11	1
 cy/digwyddiadau/an-act-for-the-bible-in-welsh	3815	29	0	0	3	162	14	1
@@ -920,6 +920,7 @@ cy/erthyglau/cymru-fu-eryri-a-nant-gwrtheyrn	5181	25	0	0	0	153	9	1
 cy/erthyglau/cymru-yn-erbyn-rhufain	9954	26	1	0	0	470	17	1
 cy/erthyglau/cymru-yn-y-rhyfel	9467	24	0	0	0	567	13	1
 cy/erthyglau/cymry-a-newidiodd-y-byd	13160	26	1	0	0	586	16	1
+cy/erthyglau/cymry-gwersyll-stanley	6326	30	0	0	0	349	6	1
 cy/erthyglau/cynffig-dan-y-tywod	7885	26	0	0	0	349	6	1
 cy/erthyglau/darganfod-arch-y-cyfamod	4779	23	0	0	0	95	9	1
 cy/erthyglau/darganfod-artorius-rex	5246	27	0	0	0	139	9	1
@@ -1334,7 +1335,7 @@ cy/lleoedd/dinas-dinlle	5837	35	0	0	7	347	9	1
 cy/lleoedd/dinas-dinorwig	5714	30	0	0	7	334	10	1
 cy/lleoedd/dinasbran	9512	33	3	0	10	540	10	1
 cy/lleoedd/dinasemrys	5052	33	0	0	7	230	10	1
-cy/lleoedd/dinaspowys-fort	6075	29	0	0	7	301	10	1
+cy/lleoedd/dinaspowys-fort	6925	30	0	0	7	340	10	1
 cy/lleoedd/dindryfan	6471	26	0	0	5	384	8	1
 cy/lleoedd/dinefwr	13292	44	1	0	10	623	26	1
 cy/lleoedd/dinerth-castle	4283	27	0	0	10	295	10	1
@@ -1417,7 +1418,7 @@ cy/lleoedd/library	10807	51	0	0	6	626	15	1
 cy/lleoedd/llan-faes	8470	29	0	0	10	401	9	1
 cy/lleoedd/llanbadarn	4946	38	0	0	7	202	16	1
 cy/lleoedd/llanbedr-mynydd	4985	31	0	0	7	242	13	1
-cy/lleoedd/llanbedrgoch	5818	29	0	0	7	234	11	1
+cy/lleoedd/llanbedrgoch	6807	30	0	0	7	277	11	1
 cy/lleoedd/llancaiach-fawr	4566	25	1	0	4	235	10	1
 cy/lleoedd/llancarfan	8172	39	1	0	7	389	19	1
 cy/lleoedd/llandaf	8769	45	0	0	7	410	19	1
@@ -1519,10 +1520,10 @@ cy/lleoedd/penfro	10399	53	0	0	9	620	30	1
 cy/lleoedd/pengwern	5135	25	2	0	7	300	8	1
 cy/lleoedd/penhow-castle	4634	26	0	0	10	259	9	1
 cy/lleoedd/penmon	4757	28	0	0	7	258	8	1
-cy/lleoedd/penmynydd	7908	41	0	0	4	421	13	1
+cy/lleoedd/penmynydd	8709	42	0	0	4	474	13	1
 cy/lleoedd/pennal	5448	37	0	0	9	275	10	1
 cy/lleoedd/pennantmelangell	4624	30	0	0	7	241	10	1
-cy/lleoedd/pennard-castle	7377	30	0	0	10	404	12	1
+cy/lleoedd/pennard-castle	8324	31	0	0	10	430	12	1
 cy/lleoedd/penrhosfeilw-standing-stones	4469	25	0	0	7	251	9	1
 cy/lleoedd/penrhyn	7360	39	0	0	6	422	12	1
 cy/lleoedd/penrhyn-quarry	4973	32	0	0	4	241	11	1
@@ -2217,7 +2218,7 @@ cy/oesoedd/revival	7118	113	0	0	4	0	128	1
 cy/oesoedd/roman	13894	80	1	0	5	459	75	1
 cy/oesoedd/saints	25579	374	0	0	7	0	388	1
 cy/oesoedd/today	6658	116	0	0	5	28	112	1
-cy/oesoedd/tudor	6698	112	0	0	4	9	116	1
+cy/oesoedd/tudor	6769	113	0	0	4	9	117	1
 cy/pobl/a-g-edwards	5262	20	0	0	3	261	16	1
 cy/pobl/abraham-matthews	4735	25	0	0	3	254	15	1
 cy/pobl/adam-of-usk	5810	42	0	0	4	177	39	1
@@ -2841,6 +2842,7 @@ cy/pobl/meirion	3698	15	1	0	1	187	13	1
 cy/pobl/melangell	3760	27	0	0	3	126	24	1
 cy/pobl/menw	4830	26	0	0	13	119	58	1
 cy/pobl/mered	3348	25	0	0	1	118	16	1
+cy/pobl/meredith-lloyd	6925	28	0	0	4	373	15	1
 cy/pobl/mererid-hopwood	7013	24	0	0	1	497	18	1
 cy/pobl/merfyn-frych	7145	35	0	0	7	138	73	1
 cy/pobl/merin	3269	14	0	0	1	108	13	1
@@ -3731,7 +3733,7 @@ cy/trefi/dyffryn-ardudwy	3552	26	0	0	4	174	15	1
 cy/trefi/dyserth	5161	31	0	0	4	230	14	1
 cy/trefi/ebbw-vale	5793	24	0	0	4	296	14	1
 cy/trefi/ferndale	3511	25	0	0	4	136	15	1
-cy/trefi/fishguard	3812	30	0	0	4	192	16	1
+cy/trefi/fishguard	4451	31	0	0	4	210	16	1
 cy/trefi/flemingston	7338	41	0	0	4	372	15	1
 cy/trefi/flint	3712	29	0	0	4	141	17	1
 cy/trefi/gelligaer	5484	28	0	0	4	233	19	1
@@ -3943,7 +3945,7 @@ en/ages/revival	7341	113	0	0	4	9	128	1
 en/ages/roman	14441	80	1	0	5	459	75	1
 en/ages/saints	27625	374	0	0	7	0	388	1
 en/ages/today	6472	116	0	0	5	28	112	1
-en/ages/tudor	6848	112	0	0	4	9	116	1
+en/ages/tudor	6919	113	0	0	4	9	117	1
 en/battles/aber-tywi	4886	22	1	0	3	163	8	1
 en/battles/aberafan-castle-stormed	3960	24	2	0	3	129	8	1
 en/battles/aberconwy	4848	24	1	0	3	184	10	1
@@ -4284,7 +4286,7 @@ en/events/a-welsh-grammar-in-milan	2946	28	0	0	3	117	11	1
 en/events/a-welsh-king	4904	30	0	0	4	242	11	1
 en/events/a-welsh-prime-minister	4190	32	0	0	4	199	13	1
 en/events/a-world-record	6329	29	0	0	2	379	12	1
-en/events/aberfan	8406	44	0	0	3	451	13	1
+en/events/aberfan	9551	45	0	0	3	542	13	1
 en/events/aberfans-money-returned	6886	34	0	0	2	392	14	1
 en/events/agricola-completes-the-conquest	4327	27	0	0	3	132	11	1
 en/events/an-act-for-the-bible-in-welsh	4083	29	0	0	3	162	14	1
@@ -5524,6 +5526,7 @@ en/long-reads/slate-roofing-the-world	18107	30	0	0	0	1049	17	1
 en/long-reads/smithett-lewis-joseph-glastonbury	4997	26	2	0	0	173	6	1
 en/long-reads/snowdonia-house	6060	27	0	0	0	138	8	1
 en/long-reads/soar-y-mynydd	6901	25	0	0	0	467	6	1
+en/long-reads/stanley-camp-welsh	6605	30	0	0	0	349	6	1
 en/long-reads/star-map-of-west-wales	4008	24	0	0	0	34	7	1
 en/long-reads/stone-of-brutus	5154	24	0	0	0	181	8	1
 en/long-reads/stones	12476	37	3	0	0	437	41	1
@@ -6227,6 +6230,7 @@ en/people/meirion	3938	15	1	0	1	187	13	1
 en/people/melangell	3984	27	0	0	3	126	24	1
 en/people/menw	5194	26	0	0	13	119	58	1
 en/people/mered	3558	25	0	0	1	118	16	1
+en/people/meredith-lloyd	7529	28	0	0	4	373	15	1
 en/people/mererid-hopwood	7415	24	0	0	1	497	18	1
 en/people/merfyn-frych	7849	35	0	0	7	138	73	1
 en/people/merin	3452	14	0	0	1	108	13	1
@@ -6709,7 +6713,7 @@ en/places/dinas-dinlle	6002	35	0	0	7	347	9	1
 en/places/dinas-dinorwig	5984	30	0	0	7	334	10	1
 en/places/dinasbran	10261	33	3	0	10	540	10	1
 en/places/dinasemrys	5441	33	0	0	7	230	10	1
-en/places/dinaspowys-fort	6315	29	0	0	7	301	10	1
+en/places/dinaspowys-fort	7179	30	0	0	7	340	10	1
 en/places/dindryfan	6989	26	0	0	5	384	8	1
 en/places/dinefwr	14003	44	1	0	10	623	26	1
 en/places/dinerth-castle	4504	27	0	0	10	295	10	1
@@ -6792,7 +6796,7 @@ en/places/library	11328	51	0	0	6	626	15	1
 en/places/llan-faes	9002	29	0	0	10	401	9	1
 en/places/llanbadarn	5159	38	0	0	7	202	16	1
 en/places/llanbedr-mynydd	5649	31	0	0	7	242	13	1
-en/places/llanbedrgoch	6089	29	0	0	7	234	11	1
+en/places/llanbedrgoch	7049	30	0	0	7	277	11	1
 en/places/llancaiach-fawr	4573	25	1	0	4	235	10	1
 en/places/llancarfan	8749	39	1	0	7	389	19	1
 en/places/llandaf	9208	45	0	0	7	410	19	1
@@ -6894,10 +6898,10 @@ en/places/penfro	10961	53	0	0	9	620	30	1
 en/places/pengwern	5540	25	2	0	7	300	8	1
 en/places/penhow-castle	4744	26	0	0	10	259	9	1
 en/places/penmon	4986	28	0	0	7	258	8	1
-en/places/penmynydd	8497	41	0	0	4	421	13	1
+en/places/penmynydd	9356	42	0	0	4	474	13	1
 en/places/pennal	5863	37	0	0	9	275	10	1
 en/places/pennantmelangell	4965	30	0	0	7	241	10	1
-en/places/pennard-castle	7803	30	0	0	10	404	12	1
+en/places/pennard-castle	8737	31	0	0	10	430	12	1
 en/places/penrhosfeilw-standing-stones	4522	25	0	0	7	251	9	1
 en/places/penrhyn	8033	39	0	0	6	422	12	1
 en/places/penrhyn-quarry	5164	32	0	0	4	241	11	1
@@ -7632,7 +7636,7 @@ en/towns/dyffryn-ardudwy	3739	26	0	0	4	174	15	1
 en/towns/dyserth	5448	31	0	0	4	230	14	1
 en/towns/ebbw-vale	6320	24	0	0	4	296	14	1
 en/towns/ferndale	3608	25	0	0	4	136	15	1
-en/towns/fishguard	3979	30	0	0	4	192	16	1
+en/towns/fishguard	4606	31	0	0	4	210	16	1
 en/towns/flemingston	7666	41	0	0	4	372	15	1
 en/towns/flint	3952	29	0	0	4	141	17	1
 en/towns/gelligaer	5753	28	0	0	4	233	19	1
