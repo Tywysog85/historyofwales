@@ -9,6 +9,14 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-21", "New Long Read: The Arthurian Dynasty", "Erthygl Newydd: Llinach Arthur",
+     "Arthur’s Glamorgan ancestors king by king, from the numbered line of the old kings of Morgannwg to Iestyn, as Wilson and Blackett trace them, with a companion page on St Gildas and the saints of Arthur’s age.",
+     "Hynafiaid Arthur ym Morgannwg fesul brenin, o linach rifedig hen frenhinoedd Morgannwg hyd Iestyn, fel yr olrheinia Wilson a Blackett hwy, gydag erthygl gydymaith am Sant Gildas a saint oes Arthur.",
+     "story-arthurian-dynasty-glamorgan.html"),
+    ("2026-12-21", "New Long Read: Pen-y-gaer Roman Fort", "Erthygl Newydd: Caer Rufeinig Pen-y-gaer",
+     "The Roman fort and village by Bwlch on the road from Brecon to Abergavenny, and what the digs of 2006 to 2012 found there.",
+     "Y gaer Rufeinig a’r pentref ger Bwlch ar y ffordd o Aberhonddu i’r Fenni, a’r hyn a gafwyd yno yng nghloddiadau 2006 i 2012.",
+     "story-pen-y-gaer-roman-fort.html"),
     ("2026-12-20", 'Lloyd George Elected: the Page Has Grown', 'Ethol Lloyd George: Mae’r Dudalen wedi Tyfu',
      'The page on Lloyd George’s first election has grown into a full story: the Tithe War, Udgorn Rhyddid, his choice as candidate on 20 December 1888, the eighteen votes of 1890 and how he held the Caernarfon Boroughs.',
      'Mae’r dudalen am ethol Lloyd George gyntaf wedi tyfu’n stori lawn: Rhyfel y Degwm, Udgorn Rhyddid, ei ddewis yn ymgeisydd ar 20 Rhagfyr 1888, deunaw pleidlais 1890 a sut y daliodd Fwrdeistrefi Caernarfon.',
@@ -3689,6 +3697,7 @@ GROUPS = {
     "2026-12-17|person-saints-of-gower-and-glamorgan.html": ['people/saints-of-gower-and-glamorgan', 'people/saints-of-cardiff-and-gwent', 'people/saints-of-north-pembrokeshire', 'people/saints-of-dyffryn-clwyd', 'people/saints-of-llandeilo-fawr'],
     '2026-12-16|person-nansi-richards.html': ['people/cledwyn-hughes', 'people/nansi-richards', 'people/wynford-vaughan-thomas', 'people/owain-ap-cadwgan', 'places/plas-newydd-anglesey', 'places/aberconwy-house'],
     "place-roch-castle.html": ['places/roch-castle', 'places/st-clears-castle', 'places/rhayader-castle'],
+    "story-arthurian-dynasty-glamorgan.html": ['long-reads/arthurian-dynasty-glamorgan', 'long-reads/saints-of-arthurs-age'],
     "story-welsh-manors-hay-pencelli.html": ['long-reads/welsh-manors-hay-pencelli', 'long-reads/breconshire-commons-enclosure', 'long-reads/gilwern-llanelly-hill'],
     "story-gwenllian-morgan.html": ['long-reads/gwenllian-morgan', 'long-reads/evan-jones-tyn-y-pant', 'long-reads/brecon-priory-woollen-mill', 'long-reads/meredith-jones-mapmaker', 'long-reads/deiniol-williams', 'people/thomas-coke'],
     "story-welsh-art-of-war.html": ['long-reads/welsh-medieval-towns', 'long-reads/great-church-rebuilding', 'long-reads/chronicler-of-cwmhir', 'long-reads/welsh-art-of-war', 'long-reads/old-fields-of-north-wales'],
