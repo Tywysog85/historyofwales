@@ -57,7 +57,7 @@ cy/brwydrau/agincourt	7144	21	3	0	0	371	7	1
 cy/brwydrau/agricola-and-mon	3378	21	0	0	3	151	6	1
 cy/brwydrau/albuera	3173	16	0	0	3	150	6	1
 cy/brwydrau/anarawd-in-ceredigion-and-ystrad-tywi	5744	20	0	0	3	222	8	1
-cy/brwydrau/arfderydd	3875	24	1	0	3	142	10	1
+cy/brwydrau/arfderydd	5948	29	1	0	3	245	10	1
 cy/brwydrau/argoed-llwyfain	3210	23	1	0	3	111	9	1
 cy/brwydrau/bannguolou	4205	18	1	0	3	175	6	1
 cy/brwydrau/blenheim	2868	17	0	0	3	126	5	1
@@ -205,7 +205,7 @@ cy/brwydrau/maes-gwenllian	8282	34	0	0	6	467	13	1
 cy/brwydrau/maes-hyfaidd	4372	21	1	0	3	218	7	1
 cy/brwydrau/maes-moydog	5073	22	1	0	0	244	6	1
 cy/brwydrau/maes-osfeilion	6361	29	1	0	3	272	9	1
-cy/brwydrau/mametz-wood	4039	24	0	0	3	184	9	1
+cy/brwydrau/mametz-wood	6283	29	0	0	3	320	9	1
 cy/brwydrau/maredudd-ab-owain-wins-gwynedd	4628	21	1	0	3	192	8	1
 cy/brwydrau/mechain	4660	22	1	0	3	206	8	1
 cy/brwydrau/meigen-hatfield-chase	4095	24	1	0	3	168	9	1
@@ -338,7 +338,7 @@ cy/chwedlau/dwynwen	6694	27	0	0	4	339	9	1
 cy/chwedlau/gelert	6472	25	0	0	3	294	13	1
 cy/chwedlau/gwenffrewi	6595	29	0	0	3	258	10	1
 cy/chwedlau/lludd	5214	27	0	0	5	226	13	1
-cy/chwedlau/llynyfan	2690	20	0	0	1	117	12	1
+cy/chwedlau/llynyfan	5787	21	0	0	1	242	12	1
 cy/chwedlau/macsen	8401	27	0	0	5	411	13	1
 cy/chwedlau/manawydan	5413	25	0	0	5	282	9	1
 cy/chwedlau/melangell	2975	21	0	0	3	121	8	1
@@ -639,7 +639,7 @@ cy/digwyddiadau/the-depression	4665	27	0	0	4	207	10	1
 cy/digwyddiadau/the-druids-of-mon	3254	27	1	0	4	125	14	1
 cy/digwyddiadau/the-education-act	3005	24	0	0	4	115	12	1
 cy/digwyddiadau/the-elan-valley-water-opens	3520	29	0	0	7	161	13	1
-cy/digwyddiadau/the-elegy-for-llywelyn	2947	32	9	0	3	111	13	1
+cy/digwyddiadau/the-elegy-for-llywelyn	6510	34	10	0	3	311	13	1
 cy/digwyddiadau/the-empire-games-in-cardiff	3151	27	0	0	2	162	11	1
 cy/digwyddiadau/the-equals-sign	5617	31	0	0	3	347	15	1
 cy/digwyddiadau/the-evacuees-arrive	2968	26	0	0	3	122	15	1
@@ -1353,7 +1353,7 @@ cy/lleoedd/dryslwyn	6571	31	0	0	10	474	9	1
 cy/lleoedd/dyffryn-ardudwy-chambered-tomb	4450	25	0	0	6	246	9	1
 cy/lleoedd/dyfi-furnace	5231	37	0	0	4	287	11	1
 cy/lleoedd/dyserth-castle	6897	27	0	0	10	353	11	1
-cy/lleoedd/east-orchard-castle	3551	25	0	0	9	245	10	1
+cy/lleoedd/east-orchard-castle	6314	28	0	0	9	409	10	1
 cy/lleoedd/eigiau	4091	30	0	0	7	236	10	1
 cy/lleoedd/elan	3641	29	0	0	6	159	14	1
 cy/lleoedd/electric-mountain	6232	35	0	0	7	474	8	1
@@ -1409,7 +1409,7 @@ cy/lleoedd/kidwelly-tinplate	2684	28	0	0	4	157	11	1
 cy/lleoedd/kings-quoit-manorbier	5684	32	0	0	6	333	10	1
 cy/lleoedd/lampeter-castle	3500	21	0	0	10	165	9	1
 cy/lleoedd/laugharne-castle	6907	30	0	0	10	359	10	1
-cy/lleoedd/lavernock	3683	26	0	0	6	176	11	1
+cy/lleoedd/lavernock	6615	32	0	0	6	380	11	1
 cy/lleoedd/library	10807	51	0	0	6	626	15	1
 cy/lleoedd/llan-faes	8470	29	0	0	10	401	9	1
 cy/lleoedd/llanbadarn	4946	38	0	0	7	202	16	1
@@ -1620,7 +1620,7 @@ cy/lleoedd/white-castle	7141	28	0	0	10	307	10	1
 cy/lleoedd/whitland-abbey	7841	35	0	0	10	495	9	1
 cy/lleoedd/wiston-castle	7735	28	0	0	10	423	9	1
 cy/lleoedd/wmc	3660	32	0	0	5	238	9	1
-cy/lleoedd/wool-museum	3374	27	0	0	6	169	11	1
+cy/lleoedd/wool-museum	5601	31	0	0	6	308	11	1
 cy/lleoedd/wrexham-rc-cathedral	5641	26	0	0	6	391	8	1
 cy/lleoedd/wrexham-university	5694	23	1	0	6	382	9	1
 cy/lleoedd/y-bwlwarcau	5064	35	0	0	7	239	9	1
@@ -2302,7 +2302,7 @@ cy/pobl/camber	6694	32	1	0	4	267	15	1
 cy/pobl/canna	4885	23	1	0	1	173	11	1
 cy/pobl/caradoc-evans	4839	23	0	0	5	279	14	1
 cy/pobl/caradog-freichfras	4784	31	0	0	5	117	70	1
-cy/pobl/caradog-griffith-rhys-jones	3424	23	0	0	1	170	16	1
+cy/pobl/caradog-griffith-rhys-jones	6038	23	0	0	1	345	16	1
 cy/pobl/caradog-llancarfan	4663	29	0	0	5	146	36	1
 cy/pobl/caradog-prichard	3237	26	0	0	1	112	18	1
 cy/pobl/carannog	4012	27	0	0	4	107	71	1
@@ -2938,7 +2938,7 @@ cy/pobl/rhygyfarch	3950	31	0	0	7	123	37	1
 cy/pobl/rhys-ap-maredudd	7485	30	2	0	7	394	16	1
 cy/pobl/rhys-ap-tewdwr	10186	50	0	0	5	321	75	1
 cy/pobl/rhys-ap-thomas	3807	27	0	0	4	136	26	1
-cy/pobl/rhys-davies	3805	23	0	0	1	221	16	1
+cy/pobl/rhys-davies	7007	25	0	0	1	422	16	1
 cy/pobl/rhys-gryg	7811	44	4	0	6	340	56	1
 cy/pobl/rhys-gwilym-ap-tudur	9178	31	0	0	11	515	16	1
 cy/pobl/rhys-prichard	3404	26	1	0	3	134	20	1
@@ -2961,7 +2961,7 @@ cy/pobl/rob-brydon	7323	23	0	0	1	507	17	1
 cy/pobl/robbie-regan	4732	22	6	0	1	338	17	1
 cy/pobl/robert-ap-gwilym-ddu	6039	25	0	0	3	235	16	1
 cy/pobl/robert-jones-surgeon	6299	35	0	0	1	292	18	1
-cy/pobl/robert-owen	3349	27	0	0	4	116	21	1
+cy/pobl/robert-owen	6593	29	0	0	4	358	21	1
 cy/pobl/robert-recorde	5431	39	1	0	4	203	30	1
 cy/pobl/robert-vaughan-hengwrt	4887	20	0	0	5	259	16	1
 cy/pobl/roger-williams	3793	21	0	0	4	145	16	1
@@ -3662,7 +3662,7 @@ cy/trefi/abergele	5723	31	0	0	4	220	17	1
 cy/trefi/abermule	6915	36	0	0	4	323	16	1
 cy/trefi/aberystwyth	4975	41	0	0	4	231	29	1
 cy/trefi/amlwch	3701	25	0	0	4	151	15	1
-cy/trefi/ammanford	3864	30	0	0	4	168	16	1
+cy/trefi/ammanford	5984	29	0	0	4	292	16	1
 cy/trefi/bala	4623	31	0	0	4	180	23	1
 cy/trefi/bangor	3855	34	0	0	4	140	24	1
 cy/trefi/bargoed	4989	28	0	0	4	184	18	1
@@ -3823,7 +3823,7 @@ cy/trefi/ogmore-by-sea	3372	24	0	0	4	157	14	1
 cy/trefi/overton-on-dee	6337	25	0	0	4	391	14	1
 cy/trefi/pembroke	6285	36	0	0	4	391	19	1
 cy/trefi/pembroke-dock	6279	27	0	0	4	316	15	1
-cy/trefi/penarth	4133	26	0	0	4	168	15	1
+cy/trefi/penarth	6641	28	0	0	4	359	15	1
 cy/trefi/pencader	5731	34	0	0	4	275	14	1
 cy/trefi/penclawdd	3192	25	1	0	4	134	15	1
 cy/trefi/penmachno	3565	27	0	0	4	176	14	1
@@ -3844,7 +3844,7 @@ cy/trefi/port-talbot	6882	33	0	0	4	349	17	1
 cy/trefi/porth	6116	29	0	0	4	338	15	1
 cy/trefi/porthcawl	7121	31	0	0	4	346	15	1
 cy/trefi/porthmadog	3767	28	0	0	4	172	16	1
-cy/trefi/prestatyn	3580	26	0	0	4	149	15	1
+cy/trefi/prestatyn	6598	29	0	0	4	325	15	1
 cy/trefi/presteigne	3216	26	0	0	4	130	11	1
 cy/trefi/pumsaint	2978	26	0	0	4	138	15	1
 cy/trefi/pwllheli	3436	29	0	0	4	141	18	1
@@ -3858,7 +3858,7 @@ cy/trefi/rhymney	5458	35	0	0	4	199	17	1
 cy/trefi/ruabon	4666	26	0	0	4	220	14	1
 cy/trefi/ruthin	5316	33	0	0	4	252	15	1
 cy/trefi/saundersfoot	5557	27	0	0	4	267	14	1
-cy/trefi/senghenydd	3714	28	0	0	4	142	17	1
+cy/trefi/senghenydd	7845	30	0	0	4	365	17	1
 cy/trefi/shotton	3486	23	0	0	4	169	14	1
 cy/trefi/six-bells	3536	21	1	0	4	165	14	1
 cy/trefi/st-asaph	7078	34	0	0	4	328	18	1
@@ -3888,7 +3888,7 @@ cy/trefi/treorchy	5899	28	0	0	4	259	14	1
 cy/trefi/tywyn	4229	27	0	0	4	211	12	1
 cy/trefi/usk	3839	25	0	0	4	168	15	1
 cy/trefi/valley	3645	25	0	0	4	164	15	1
-cy/trefi/welshpool	3941	24	0	0	4	183	13	1
+cy/trefi/welshpool	6974	26	0	0	4	399	13	1
 cy/trefi/whitland	6167	34	0	0	4	237	20	1
 cy/trefi/wrexham	4532	33	0	0	4	188	20	1
 cy/trefi/y-felinheli	4904	30	0	0	4	283	15	1
@@ -3951,7 +3951,7 @@ en/battles/agincourt	7633	21	3	0	0	371	7	1
 en/battles/agricola-and-mon	3556	21	0	0	3	151	6	1
 en/battles/albuera	3218	16	0	0	3	150	6	1
 en/battles/anarawd-in-ceredigion-and-ystrad-tywi	6220	20	0	0	3	222	8	1
-en/battles/arfderydd	4068	24	1	0	3	142	10	1
+en/battles/arfderydd	6384	29	1	0	3	245	10	1
 en/battles/argoed-llwyfain	3497	23	1	0	3	111	9	1
 en/battles/bannguolou	4562	18	1	0	3	175	6	1
 en/battles/blenheim	2967	17	0	0	3	126	5	1
@@ -4099,7 +4099,7 @@ en/battles/maes-gwenllian	8867	34	0	0	6	467	13	1
 en/battles/maes-hyfaidd	4754	21	1	0	3	218	7	1
 en/battles/maes-moydog	5996	22	1	0	0	244	6	1
 en/battles/maes-osfeilion	6854	29	1	0	3	272	9	1
-en/battles/mametz-wood	4454	24	0	0	3	184	9	1
+en/battles/mametz-wood	6790	29	0	0	3	320	9	1
 en/battles/maredudd-ab-owain-wins-gwynedd	5008	21	1	0	3	192	8	1
 en/battles/mechain	5093	22	1	0	3	206	8	1
 en/battles/meigen-hatfield-chase	4501	24	1	0	3	168	9	1
@@ -4555,7 +4555,7 @@ en/events/the-depression	4871	27	0	0	4	207	10	1
 en/events/the-druids-of-mon	3552	27	1	0	4	125	14	1
 en/events/the-education-act	2966	24	0	0	4	115	12	1
 en/events/the-elan-valley-water-opens	3512	29	0	0	7	161	13	1
-en/events/the-elegy-for-llywelyn	3395	32	9	0	3	111	13	1
+en/events/the-elegy-for-llywelyn	7443	34	10	0	3	311	13	1
 en/events/the-empire-games-in-cardiff	3114	27	0	0	2	162	11	1
 en/events/the-equals-sign	5883	31	0	0	3	347	15	1
 en/events/the-evacuees-arrive	3148	26	0	0	3	122	15	1
@@ -4770,7 +4770,7 @@ en/legends/dwynwen	7099	27	0	0	4	339	9	1
 en/legends/gelert	6982	25	0	0	3	294	13	1
 en/legends/gwenffrewi	6912	29	0	0	3	258	10	1
 en/legends/lludd	5830	27	0	0	5	226	13	1
-en/legends/llynyfan	3028	20	0	0	1	117	12	1
+en/legends/llynyfan	6498	21	0	0	1	242	12	1
 en/legends/macsen	8897	27	0	0	5	411	13	1
 en/legends/manawydan	5773	25	0	0	5	282	9	1
 en/legends/melangell	3088	21	0	0	3	121	8	1
@@ -5688,7 +5688,7 @@ en/people/camber	7167	32	1	0	4	267	15	1
 en/people/canna	5521	23	1	0	1	173	11	1
 en/people/caradoc-evans	5152	23	0	0	5	279	14	1
 en/people/caradog-freichfras	5065	31	0	0	5	117	70	1
-en/people/caradog-griffith-rhys-jones	3660	23	0	0	1	170	16	1
+en/people/caradog-griffith-rhys-jones	6455	23	0	0	1	345	16	1
 en/people/caradog-llancarfan	4979	29	0	0	5	146	36	1
 en/people/caradog-prichard	3445	26	0	0	1	112	18	1
 en/people/carannog	4274	27	0	0	4	107	71	1
@@ -6324,7 +6324,7 @@ en/people/rhygyfarch	4160	31	0	0	7	123	37	1
 en/people/rhys-ap-maredudd	8151	30	2	0	7	394	16	1
 en/people/rhys-ap-tewdwr	11103	50	0	0	5	321	75	1
 en/people/rhys-ap-thomas	3957	27	0	0	4	136	26	1
-en/people/rhys-davies	3889	23	0	0	1	221	16	1
+en/people/rhys-davies	7107	25	0	0	1	422	16	1
 en/people/rhys-gryg	8398	44	4	0	6	340	56	1
 en/people/rhys-gwilym-ap-tudur	9634	31	0	0	11	515	16	1
 en/people/rhys-prichard	3682	26	1	0	3	134	20	1
@@ -6347,7 +6347,7 @@ en/people/rob-brydon	7601	23	0	0	1	507	17	1
 en/people/robbie-regan	4794	22	6	0	1	338	17	1
 en/people/robert-ap-gwilym-ddu	6504	25	0	0	3	235	16	1
 en/people/robert-jones-surgeon	6603	35	0	0	1	292	18	1
-en/people/robert-owen	3546	27	0	0	4	116	21	1
+en/people/robert-owen	7161	29	0	0	4	358	21	1
 en/people/robert-recorde	5671	39	1	0	4	203	30	1
 en/people/robert-vaughan-hengwrt	5249	20	0	0	5	259	16	1
 en/people/roger-williams	4054	21	0	0	4	145	16	1
@@ -6721,7 +6721,7 @@ en/places/dryslwyn	6976	31	0	0	10	474	9	1
 en/places/dyffryn-ardudwy-chambered-tomb	4576	25	0	0	6	246	9	1
 en/places/dyfi-furnace	5263	37	0	0	4	287	11	1
 en/places/dyserth-castle	7290	27	0	0	10	353	11	1
-en/places/east-orchard-castle	3717	25	0	0	9	245	10	1
+en/places/east-orchard-castle	6643	28	0	0	9	409	10	1
 en/places/eigiau	4161	30	0	0	7	236	10	1
 en/places/elan	3694	29	0	0	6	159	14	1
 en/places/electric-mountain	6299	35	0	0	7	474	8	1
@@ -6777,7 +6777,7 @@ en/places/kidwelly-tinplate	2874	28	0	0	4	157	11	1
 en/places/kings-quoit-manorbier	5819	32	0	0	6	333	10	1
 en/places/lampeter-castle	3721	21	0	0	10	165	9	1
 en/places/laugharne-castle	7278	30	0	0	10	359	10	1
-en/places/lavernock	3806	26	0	0	6	176	11	1
+en/places/lavernock	7291	32	0	0	6	380	11	1
 en/places/library	11328	51	0	0	6	626	15	1
 en/places/llan-faes	9002	29	0	0	10	401	9	1
 en/places/llanbadarn	5159	38	0	0	7	202	16	1
@@ -6988,7 +6988,7 @@ en/places/white-castle	7301	28	0	0	10	307	10	1
 en/places/whitland-abbey	8218	35	0	0	10	495	9	1
 en/places/wiston-castle	8196	28	0	0	10	423	9	1
 en/places/wmc	3754	32	0	0	5	238	9	1
-en/places/wool-museum	3704	27	0	0	6	169	11	1
+en/places/wool-museum	6036	31	0	0	6	308	11	1
 en/places/wrexham-rc-cathedral	5832	26	0	0	6	391	8	1
 en/places/wrexham-university	5849	23	1	0	6	382	9	1
 en/places/y-bwlwarcau	5225	35	0	0	7	239	9	1
@@ -7556,7 +7556,7 @@ en/towns/abergele	6066	31	0	0	4	220	17	1
 en/towns/abermule	7468	36	0	0	4	323	16	1
 en/towns/aberystwyth	5192	41	0	0	4	231	29	1
 en/towns/amlwch	3874	25	0	0	4	151	15	1
-en/towns/ammanford	4077	30	0	0	4	168	16	1
+en/towns/ammanford	6351	29	0	0	4	292	16	1
 en/towns/bala	4911	31	0	0	4	180	23	1
 en/towns/bangor	4097	34	0	0	4	140	24	1
 en/towns/bargoed	5409	28	0	0	4	184	18	1
@@ -7716,7 +7716,7 @@ en/towns/ogmore-by-sea	3461	24	0	0	4	157	14	1
 en/towns/overton-on-dee	6564	25	0	0	4	391	14	1
 en/towns/pembroke	6498	36	0	0	4	391	19	1
 en/towns/pembroke-dock	6320	27	0	0	4	316	15	1
-en/towns/penarth	4322	26	0	0	4	168	15	1
+en/towns/penarth	6933	28	0	0	4	359	15	1
 en/towns/pencader	6058	34	0	0	4	275	14	1
 en/towns/penclawdd	3319	25	1	0	4	134	15	1
 en/towns/penmachno	3751	27	0	0	4	176	14	1
@@ -7738,7 +7738,7 @@ en/towns/port-talbot	7212	33	0	0	4	349	17	1
 en/towns/porth	6260	29	0	0	4	338	15	1
 en/towns/porthcawl	7278	31	0	0	4	346	15	1
 en/towns/porthmadog	3857	28	0	0	4	172	16	1
-en/towns/prestatyn	3755	26	0	0	4	149	15	1
+en/towns/prestatyn	7026	29	0	0	4	326	15	1
 en/towns/presteigne	3387	26	0	0	4	130	11	1
 en/towns/pumsaint	3177	26	0	0	4	138	15	1
 en/towns/pwllheli	3639	29	0	0	4	141	18	1
@@ -7752,7 +7752,7 @@ en/towns/rhymney	5663	35	0	0	4	199	17	1
 en/towns/ruabon	4881	26	0	0	4	220	14	1
 en/towns/ruthin	5537	33	0	0	4	252	15	1
 en/towns/saundersfoot	5877	27	0	0	4	267	14	1
-en/towns/senghenydd	3897	28	0	0	4	142	17	1
+en/towns/senghenydd	8316	30	0	0	4	365	17	1
 en/towns/shotton	3531	23	0	0	4	169	14	1
 en/towns/six-bells	3566	21	1	0	4	165	14	1
 en/towns/st-asaph	7512	34	0	0	4	328	18	1
@@ -7782,7 +7782,7 @@ en/towns/treorchy	6582	28	0	0	4	263	14	1
 en/towns/tywyn	4533	27	0	0	4	211	12	1
 en/towns/usk	4250	25	0	0	4	168	15	1
 en/towns/valley	3847	25	0	0	4	164	15	1
-en/towns/welshpool	4228	24	0	0	4	183	13	1
+en/towns/welshpool	7551	26	0	0	4	399	13	1
 en/towns/whitland	6599	34	0	0	4	237	20	1
 en/towns/wrexham	4772	33	0	0	4	188	20	1
 en/towns/y-felinheli	5302	30	0	0	4	283	15	1

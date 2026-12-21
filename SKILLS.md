@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Worktrees fill the disk (21 Dec):** each `git worktree add` of the repo is about 2 GB (3D recon data), so delete each night's `/home/user/wt-*` once its PR is merged (`rm -rf /home/user/wt-*; git worktree prune`); 25 old ones had filled the disk.
 - Place-name rule and book titles (21 Dec): a title like "A Journey to Snowdon" is kept by adding `\bJourney to ` to KEEP_BEFORE in `src/placename_rule.py`; for a one-off, reword so a gloss word comes just before the name ("The names Snowdon…", "its Welsh name Caerdydd").
 - **Held pages under a nightly cap** (21 Dec 2026): pages written beyond a night's quota wait unchecked in `/mnt/project-files/<job>/held-<date>/` with a README; before publishing one alone, strip `related`/links to its unpublished partner (and its In Brief/FAQ entries) or the link check stops the build.
 - **Myddfai print index (21 Dec):** the 1861 djvu text (archive.org physiciansofmydd00llan) ends with its own subject index by page: the quickest way to every section on one ailment; split the text on "§ N." for print numbering (the Library JSON numbers drift).
