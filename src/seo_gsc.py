@@ -7,6 +7,7 @@ Batch 1: every page seen 5+ times in the week to 22 Nov 2026 (notes/searchconsol
 """
 
 T = {   # English search titles
+    "story-the-cymry.html": "The Cymry: Wales and the Welsh, Who They Are and Their Name",
     "story-the-leek.html": "The Leek, Emblem of Wales: St David, the Welsh Archers and St David's Day",
     "story-the-welsh-harp.html": "The Welsh Harp: History of the Triple Harp and the Harpers of Wales",
     "story-lovespoons.html": "Welsh Lovespoons: History, Meaning and Symbols of the Llwy Garu",
@@ -126,6 +127,7 @@ T = {   # English search titles
 }
 
 D = {   # English search descriptions
+    "story-the-cymry.html": "Who are the Cymry? The people of Wales and the Welsh: their name from combrogi, fellow countrymen, their language, laws, flag and anthem, and Wales today.",
     "story-laws-in-wales-acts.html": "How the Laws in Wales Acts of 1535 and 1542 swept away the Law of Hywel, made English the language of the courts and of office, and how the Cymry kept their language.",
     "event-tonypandy-riots.html": "November 1910: Rhondda miners on strike for a fair wage faced police and troops at Tonypandy. What happened, why, and how the valleys remember it.",
     "event-wales-beat-the-all-blacks-1953.html": "Wales beat New Zealand 13–8 at Cardiff Arms Park in December 1953, their third win in four games against the All Blacks. The match and the men.",
@@ -162,6 +164,7 @@ D = {   # English search descriptions
 }
 
 TC = {   # Welsh search titles (the name people type first)
+    "story-the-cymry.html": "Y Cymry: Cymru a’r Cymry, Pwy Ydyn Nhw a’u Henw",
     "story-the-leek.html": "Y Genhinen, Arwyddlun Cymru: Dewi Sant, y Saethwyr a Gŵyl Ddewi",
     "story-the-daffodil.html": "Y Genhinen Bedr, Blodyn Cenedlaethol Cymru",
     "story-the-welsh-harp.html": "Y Delyn Gymreig: Hanes y Delyn Deires a Thelynorion Cymru",
@@ -227,6 +230,7 @@ TC = {   # Welsh search titles (the name people type first)
 }
 
 DC = {   # Welsh search descriptions
+    "story-the-cymry.html": "Pwy yw’r Cymry? Pobl Cymru: eu henw o combrogi, cyd-wladwyr, eu hiaith, eu cyfraith, eu baner a’u hanthem, a Chymru heddiw.",
     "story-laws-in-wales-acts.html": "Sut yr ysgubodd Deddfau 1535 a 1542 Gyfraith Hywel ymaith a gwneud y Saesneg yn iaith y llysoedd a’r swyddi, a sut y cadwodd y Cymry eu hiaith.",
     "town-port-eynon.html": "Port Eynon ar arfordir Gŵyr: pentref y pysgotwyr wystrys, ger Ogof Paviland a ‘Arglwyddes Goch’ Paviland. Hanes y pentref a’r enw.",
     "person-waldo-williams.html": "Bardd heddwch o Sir Benfro. Mae ei unig gyfrol i oedolion, Dail Pren (1956), ymhlith y mwyaf yn y Gymraeg. Ei fywyd, ei gerddi a’r Preselau.",
@@ -1751,3 +1755,9 @@ TC49S = {"event-lloyd-george-elected.html": "Ethol Lloyd George: ennill o 18 ple
          "town-builth-wells.html": "Llanfair-ym-Muallt: brwydr olaf Llywelyn, y castell a’r tân mawr"}
 assert all(len(v) <= 65 for v in list(T49S.values()) + list(TC49S.values())), [len(v) for v in list(T49S.values()) + list(TC49S.values())]
 T.update(T49S); TC.update(TC49S)
+
+
+# T50S: visited pages of 20 Dec 2026 (Ifan "If they need improving, do them Monday 1:30am"), run 21 Dec
+T50S = {'person-caemen.html': 'Saint Caemen: The Irish Abbot of Eglwys Gymyn', 'person-keir-hardie.html': "Keir Hardie: Merthyr's First Labour MP and the Valleys of Wales", 'person-william-price.html': 'Dr William Price: Surgeon, Druid and Pioneer of Cremation', 'person-cynfran.html': 'Saint Cynfran: Son of Brychan, Llysfaen and His Holy Well', 'person-madog-ap-maredudd.html': 'Madog ap Maredudd: The Last King of All Powys', 'event-the-cymmrodorion.html': 'The Cymmrodorion: The London Welsh Society Founded in 1751', 'event-the-war-of-1282-begins.html': 'The War of 1282: Hawarden, Aberedw and the Last Prince', 'town-llangrannog.html': 'Llangrannog: St Carannog, Cranogwen and the Urdd Camp', 'town-kidwelly.html': 'Kidwelly: Gwenllian’s Battle and the Castle of 1106', 'town-ammanford.html': 'Ammanford: Anthracite, Chapels and Jim Griffiths', 'kings-gwynedd.html': 'Kings and Princes of Gwynedd: Aberffraw, Maelgwn to Llywelyn', 'kings-gwent.html': 'Kings of Gwent: Caerwent, Tewdrig, Caradog and Caerleon', 'place-rhondda-heritage-park.html': 'Rhondda Heritage Park: The Lewis Merthyr Colliery, Trehafod', 'battle-the-vyrnwy.html': 'The Vyrnwy (1400): Glyndŵr’s First Battle Near Welshpool', 'place-oxwich-castle.html': 'Oxwich Castle, Gower: The Mansels’ Tudor Manor and Dovecote', 'story-wallace.html': 'William Wallace: The Scottish Hero Called “the Welshman”'}
+TC50S = {'person-caemen.html': 'Sant Caemen: Abad o Iwerddon ac Eglwys Gymyn', 'person-keir-hardie.html': 'Keir Hardie: Aelod Llafur Cyntaf Cymru, dros Ferthyr Tudful', 'person-william-price.html': 'Dr William Price: Llawfeddyg, Derwydd ac Arloeswr Amlosgi', 'person-cynfran.html': 'Sant Cynfran: Mab Brychan, Llysfaen a Ffynnon Gynfran', 'person-madog-ap-maredudd.html': 'Madog ap Maredudd: Brenin Olaf Powys Gyfan', 'event-the-cymmrodorion.html': 'Y Cymmrodorion: Cymdeithas Cymry Llundain ers 1751', 'event-the-war-of-1282-begins.html': 'Rhyfel 1282: Penarlâg, Aberedw a’r Tywysog Olaf', 'town-llangrannog.html': 'Llangrannog: Sant Carannog, Cranogwen a Gwersyll yr Urdd', 'town-kidwelly.html': 'Cydweli: Brwydr Gwenllian a Chastell 1106', 'town-ammanford.html': 'Rhydaman: Glo Carreg, Capeli a Jim Griffiths', 'kings-gwynedd.html': 'Brenhinoedd a Thywysogion Gwynedd: Maelgwn i Lywelyn', 'kings-gwent.html': 'Brenhinoedd Gwent: Caer-went, Tewdrig a Chaerllion', 'place-rhondda-heritage-park.html': 'Parc Treftadaeth Cwm Rhondda: Glofa Lewis Merthyr', 'battle-the-vyrnwy.html': 'Efyrnwy (1400): Brwydr Gyntaf Glyndŵr ger y Trallwng', 'place-oxwich-castle.html': 'Castell Oxwich, Gŵyr: Plasty Tuduraidd y Mansel', 'battle-the-lord-rhys-takes-the-castles.html': 'Yr Arglwydd Rhys yn Cipio’r Cestyll (1189)', 'event-the-merthyr-rising.html': 'Gwrthryfel Merthyr 1831: y Faner Goch a Dic Penderyn', 'event-the-silures-defeat-a-legion.html': 'Y Silwriaid yn Trechu Lleng Rufeinig (52 OC)', 'book-annales.html': 'Annales Cambriae: Cronicl Hynaf Cymru, Baddon a Chamlan', 'place-harlech.html': 'Castell Harlech: Llys Owain Glyndŵr a’r Gwarchae Hir', 'person-red-lady-of-paviland.html': 'Dynes Goch Paviland: Claddedigaeth 33,000 Oed yng Ngŵyr', 'legend-culhwch.html': 'Culhwch ac Olwen: Llys Arthur yn y Mabinogion', 'story-joseph.html': 'Joseff o Arimathea ym Mhrydain: Glastonbury a’r Eglwys Gyntaf', 'event-aberfans-money-returned.html': 'Arian Aberfan yn Dychwelyd, 1997: Ad-dalu’r £150,000', 'person-dafydd-ap-gwilym.html': 'Dafydd ap Gwilym: Bywyd Bardd Mawr Serch a Natur', 'wales-in-10.html': 'Hanes Cymru mewn 10 Munud: Yr Holl Stori yn Fyr'}
+T.update(T50S); TC.update(TC50S)

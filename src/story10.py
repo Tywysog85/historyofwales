@@ -108,7 +108,7 @@ STEPS = [
    "Hundreds of thousands speak Welsh today, the nation has set its sights on a million speakers by 2050, and the story goes on in the oldest living language of Britain."],
   ["Yn 1997 pleidleisiodd Cymru, o drwch blewyn, dros ei Chynulliad ei hun. Daeth yn Senedd, â phwerau i wneud deddfau, ac yn 2026 etholwyd Senedd fwy o 96 aelod, gyda Phlaid Cymru’n blaid fwyaf am y tro cyntaf.",
    "Mae cannoedd o filoedd yn siarad Cymraeg heddiw, mae’r genedl wedi gosod ei golwg ar filiwn o siaradwyr erbyn 2050, ac mae’r stori’n parhau yn iaith fyw hynaf Prydain."],
-  [("era-today.html", "Wales today", "Cymru heddiw"), ("timeline.html", "The whole timeline", "Y llinell amser gyfan")]),
+  [("era-today.html", "Wales today", "Cymru heddiw"), ("story-the-cymry.html", "The Cymry: Wales and the Welsh", "Y Cymry: Cymru a’r Cymry"), ("timeline.html", "The whole timeline", "Y llinell amser gyfan")]),
 ]
 
 # Places marked on the map at each step (by step number, counting the opening step as 0): place ids from data.py.
