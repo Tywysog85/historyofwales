@@ -585,6 +585,9 @@ ADD["town-aberaeron"] = dict(en=[
     "Captain Evans’s cable car soon won the name ‘carriage bach’, the little carriage. When tall ships came in, the cable was lowered to the riverbed to let them pass, and every winter the gear was taken down and stored. By 1885 the publican and coal merchant Evan Loyn had set up a rival, and in July 1896 a thousand halfpenny fares were paid; by the summer of 1901 the Aeron Express had carried about 12,500 passengers, and it ran until the early 1930s.[[cite:g02-chs-aberaeron]]",
     "## The town in 1891",
     "The census of 1891 found 1,331 people living in 375 houses in Aberaeron. The Harbourmaster Hotel on the quay was built for the harbourmaster, with a tavern on its first floor.[[cite:g02-chs-aberaeron]]",
+    "## Llanerchaeron",
+    "About two miles south-east of the town, in the Aeron valley, John Nash built the villa of Llanerchaeron in 1794 for William Lewis. Cadw lists it at Grade I as the most complete surviving work by Nash in Wales, and it is now in the care of the National Trust.[[cite:d13s-cadw-llan,g70-chs-llanerchaeron]]",
+    "-> place-llanerchaeron.html | Llanerchaeron",
 ], cy=[
     "## Yr enw",
     "Saif Aberaeron wrth aber yr Aeron, afon y darllenodd T. Morgan ei henw fel dŵr gloyw, clir.[[cite:t3b-morgan-aberaeron]]",
@@ -596,6 +599,9 @@ ADD["town-aberaeron"] = dict(en=[
     "Cyn hir enillodd car cebl Capten Evans yr enw ‘carriage bach’. Pan ddeuai llongau tal i mewn, gostyngid y cebl i wely’r afon i adael iddynt basio, a phob gaeaf tynnid y cyfarpar i lawr a’i gadw. Erbyn 1885 roedd y tafarnwr a’r masnachwr glo Evan Loyn wedi codi un arall, ac ym mis Gorffennaf 1896 talwyd mil o docynnau dimai; erbyn haf 1901 roedd yr Aeron Express wedi cario tua 12,500 o deithwyr, a bu’n rhedeg hyd ddechrau’r 1930au.[[cite:g02-chs-aberaeron]]",
     "## Y dref yn 1891",
     "Cafodd cyfrifiad 1891 fod 1,331 o bobl yn byw mewn 375 o dai yn Aberaeron. Codwyd Gwesty’r Harbourmaster ar y cei i feistr yr harbwr, gyda thafarn ar ei lawr cyntaf.[[cite:g02-chs-aberaeron]]",
+    "## Llanerchaeron",
+    "Tua dwy filltir i’r de-ddwyrain o’r dref, yn nyffryn Aeron, cododd John Nash fila Llanerchaeron yn 1794 i William Lewis. Mae Cadw yn ei rhestru’n Radd I fel gwaith mwyaf cyflawn Nash sydd wedi goroesi yng Nghymru, ac mae bellach yng ngofal yr Ymddiriedolaeth Genedlaethol.[[cite:d13s-cadw-llan,g70-chs-llanerchaeron]]",
+    "-> place-llanerchaeron.html | Llanerchaeron",
 ])
 
 # ---------------------------------------------------------------- Llanwrtyd Wells
