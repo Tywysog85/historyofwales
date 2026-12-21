@@ -9,6 +9,14 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-21", "Caldey Island", "Ynys Bŷr",
+     "A new page on Caldey, Ynys Bŷr: the island of Pyr and Samson, the Caldey Stone, the priory with its leaning spire, and the monks who still live there.",
+     "Tudalen newydd am Ynys Bŷr: ynys Pyr a Samson, Carreg Ynys Bŷr, y priordy a’i feindwr gwyrgam, a’r mynaich sy’n byw yno o hyd.",
+     "place-caldey-island.html"),
+    ("2026-12-21", "Llanllugan and Llanllyr Nunneries", "Lleiandai Llanllugan a Llanllŷr",
+     "A new page on the two Cistercian nunneries of medieval Wales: Llanllugan, founded by Maredudd ap Rhobert of Cydewain, and Llanllyr, founded by the Lord Rhys.",
+     "Tudalen newydd am ddau leiandy Sistersaidd Cymru’r Oesoedd Canol: Llanllugan, a sefydlwyd gan Faredudd ap Rhobert o Gedewain, a Llanllŷr, a sefydlwyd gan yr Arglwydd Rhys.",
+     "place-llanllugan-llanllyr.html"),
     ("2026-12-21", "Two mountain reservoirs: Crai and Grwyne Fawr", "Dwy gronfa fynydd: Crai a Grwyne Fawr",
      "Two new ten-minute pages in English and Cymraeg: Crai Reservoir in Fforest Fawr, built for Swansea between 1898 and about 1907, and Grwyne Fawr high in the Black Mountains, built from 1912 to 1928 with its own railway and the navvy village of Tin Town.",
      "Dwy dudalen deg munud newydd yn Saesneg a Chymraeg: Cronfa Crai yn Fforest Fawr, a godwyd i Abertawe rhwng 1898 a thua 1907, a Grwyne Fawr yn uchel yn y Mynyddoedd Duon, a godwyd rhwng 1912 a 1928 gyda’i rheilffordd ei hun a phentref y llafurwyr, Tin Town.",

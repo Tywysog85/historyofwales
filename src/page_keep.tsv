@@ -1220,6 +1220,7 @@ cy/lleoedd/caersws-roman-fort	8529	35	0	0	5	564	10	1
 cy/lleoedd/caerwent	7522	44	0	0	5	376	25	1
 cy/lleoedd/caerwrgan	6043	30	1	0	7	291	10	1
 cy/lleoedd/caerytwr	5743	37	0	0	7	279	11	1
+cy/lleoedd/caldey-island	6691	34	1	0	10	388	8	1
 cy/lleoedd/caldicot-castle	4971	24	0	0	10	221	10	1
 cy/lleoedd/candleston-castle	3783	25	0	0	9	215	9	1
 cy/lleoedd/canovium-roman-fort	7658	35	0	0	5	529	10	1
@@ -1433,6 +1434,8 @@ cy/lleoedd/llangibby-castle	6462	28	0	0	10	357	10	1
 cy/lleoedd/llangollen	7556	30	1	0	7	438	13	1
 cy/lleoedd/llangorse-crannog	7320	35	0	0	7	367	14	1
 cy/lleoedd/llangynwyd-castle	5987	26	0	0	10	302	9	1
+cy/lleoedd/llanilltud	6212	49	0	0	7	263	35	1
+cy/lleoedd/llanllugan-llanllyr	6075	33	1	0	10	371	9	1
 cy/lleoedd/llanilltud	6364	51	0	0	7	263	37	1
 cy/lleoedd/llanmelin	6590	34	0	0	7	307	13	1
 cy/lleoedd/llanrhaeadr	7559	32	0	0	4	398	19	1
@@ -2206,6 +2209,8 @@ cy/oesoedd/britons	5609	66	0	0	7	19	104	1
 cy/oesoedd/glyndwr	16861	104	0	0	9	564	111	1
 cy/oesoedd/industrial	14716	218	0	0	6	132	257	1
 cy/oesoedd/kings	5190	85	0	0	7	0	93	1
+cy/oesoedd/medieval	8652	101	0	0	10	9	254	1
+cy/oesoedd/modern	13426	240	0	0	7	9	276	1
 cy/oesoedd/medieval	8604	101	0	0	10	9	252	1
 cy/oesoedd/modern	13466	240	0	0	7	9	278	1
 cy/oesoedd/revival	7118	113	0	0	4	0	128	1
@@ -3936,6 +3941,8 @@ en/ages/britons	5939	66	0	0	7	19	104	1
 en/ages/glyndwr	18116	104	0	0	9	573	111	1
 en/ages/industrial	14943	218	0	0	6	132	257	1
 en/ages/kings	5411	85	0	0	7	0	93	1
+en/ages/medieval	9068	101	0	0	10	9	254	1
+en/ages/modern	13381	240	0	0	7	9	276	1
 en/ages/medieval	9019	101	0	0	10	9	252	1
 en/ages/modern	13424	240	0	0	7	9	278	1
 en/ages/revival	7341	113	0	0	4	9	128	1
@@ -6598,6 +6605,7 @@ en/places/caersws-roman-fort	9050	35	0	0	5	564	10	1
 en/places/caerwent	7928	44	0	0	5	376	25	1
 en/places/caerwrgan	6369	30	1	0	7	291	10	1
 en/places/caerytwr	5913	37	0	0	7	279	11	1
+en/places/caldey-island	6993	34	1	0	10	397	8	1
 en/places/caldicot-castle	5163	24	0	0	10	221	10	1
 en/places/candleston-castle	3887	25	0	0	9	215	9	1
 en/places/canovium-roman-fort	8062	35	0	0	5	529	10	1
@@ -6811,6 +6819,8 @@ en/places/llangibby-castle	6771	28	0	0	10	357	10	1
 en/places/llangollen	7914	30	1	0	7	438	13	1
 en/places/llangorse-crannog	7818	35	0	0	7	367	14	1
 en/places/llangynwyd-castle	6436	26	0	0	10	302	9	1
+en/places/llanilltud	6691	49	0	0	7	263	35	1
+en/places/llanllugan-llanllyr	6387	33	1	0	10	375	9	1
 en/places/llanilltud	6850	51	0	0	7	263	37	1
 en/places/llanmelin	6921	34	0	0	7	307	13	1
 en/places/llanrhaeadr	7958	32	0	0	4	398	19	1
