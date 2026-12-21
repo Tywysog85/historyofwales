@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Keeping "the Welsh" in a phrase (21 Dec 2026):** page text is HTML-escaped, so a `<span class="keep-case">` shows as raw text; add the phrase (e.g. "Wales and the Welsh") to `KEEP_TITLES` in `src/cymraeg_rule.py` instead. Before merging a night job, list duplicate keys across `inbrief_*.py`/`faq_*.py` and `woven twice` errors (another run may have done the same page) and `del` yours at the end of your file.
 - **Poems written in English (21 Dec 2026):** in `src/poets_poems/pp_*.py` a poem dict with `olang="en"`, `english=[]`, `labels=[["English","Saesneg"],["",""]]` and its own `key` prints the poet’s English in one column; the fact box then counts "lines in English" (src/welshtexts_pp.py).
 - **Worktrees fill the disk (21 Dec):** each `git worktree add` of the repo is about 2 GB (3D recon data), so delete each night's `/home/user/wt-*` once its PR is merged (`rm -rf /home/user/wt-*; git worktree prune`); 25 old ones had filled the disk.
 - **Outside discovery lists (21 Dec 2026):** check every link with a curl loop (403 = cloud block, not dead); glamorgan.epexio.com record pages give each item's title in plain HTML; Cambridge Core full texts open; Wiley, NLW, ORCA and People's Collection 403. New person: `src/people2<x>.py` P() + `import` line in `src/people2.py` + `person_long_<era>_<x>.py` (auto-loaded) + `PERSON_PHOTOS_MORE` in `src/photos2.py`.
