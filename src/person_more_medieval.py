@@ -105,11 +105,13 @@ CITES["pxm-mae-sf"] = wp("Strata Florida Abbey", "Strata_Florida_Abbey",
 ADD["maelgwn-ap-rhys"] = dict(en=[
     "## Llannerch Aeron",
     "Llannerch Aeron, where Maelgwn died, lies in the Aeron valley about two miles south-east of Aberaeron, and its church, as Samuel Lewis wrote in 1833, is dedicated to St Non, the mother of St David. A house called Plas yn Llanychayron stood there by 1634, and in 1794 the architect John Nash built a new house around it for William Lewis, with a picturesque enclosed service court behind. The house is listed at Grade I, and Llanerchaeron is now in the care of the National Trust.[[cite:g70-cadw-llanerchaeron,g70-chs-llanerchaeron]]",
+    "-> place-llanerchaeron.html | Llanerchaeron, John Nash’s villa",
     "## Strata Florida",
     "Strata Florida, where Maelgwn was buried with his kin, had been taken under the patronage of the house of Deheubarth by his father, who confirmed its grants in a charter of 1184, and in 1201 the monks took possession of their new church. The Lord Rhys’s sons, Maelgwn among them, and their sons and grandsons were buried there between 1201 and 1275, and it was at Strata Florida that Brut y Tywysogion, the Chronicle of the Princes, was written.[[cite:g07-cadw-strata,lp-strataflorida-coflein,g06-dhi-strata]]",
 ], cy=[
     "## Llannerch Aeron",
     "Saif Llannerch Aeron, lle bu farw Maelgwn, yn nyffryn Aeron tua dwy filltir i’r de-ddwyrain o Aberaeron, ac mae ei heglwys, fel yr ysgrifennodd Samuel Lewis yn 1833, wedi’i chysegru i Non, mam Dewi Sant. Safai tŷ o’r enw Plas yn Llanychayron yno erbyn 1634, ac yn 1794 cododd y pensaer John Nash dŷ newydd o’i gwmpas i William Lewis, gyda chwrt gwasanaeth caeedig darluniadwy y tu ôl iddo. Mae’r tŷ yn rhestredig Gradd I, ac mae Llanerchaeron bellach yng ngofal yr Ymddiriedolaeth Genedlaethol.[[cite:g70-cadw-llanerchaeron,g70-chs-llanerchaeron]]",
+    "-> place-llanerchaeron.html | Llanerchaeron, fila John Nash",
     "## Ystrad Fflur",
     "Roedd Ystrad Fflur, lle claddwyd Maelgwn gyda’i deulu, wedi’i gymryd dan nawdd llinach Deheubarth gan ei dad, a gadarnhaodd ei roddion mewn siarter yn 1184, ac yn 1201 cymerodd y mynaich feddiant o’u heglwys newydd. Claddwyd meibion yr Arglwydd Rhys, Maelgwn yn eu plith, a’u meibion a’u hwyrion yno rhwng 1201 a 1275, ac yn Ystrad Fflur yr ysgrifennwyd Brut y Tywysogion.[[cite:g07-cadw-strata,lp-strataflorida-coflein,g06-dhi-strata]]",
 ])

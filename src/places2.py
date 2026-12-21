@@ -425,7 +425,13 @@ MORE_PLACES = [
     "Plasty Gothig Ardalyddion Môn ar lan Afon Menai, a ailgodwyd gan John Cooper o Fiwmares, James Wyatt a Joseph Potter o gwmpas neuadd-dŷ Gruffyddiaid y Penrhyn, â beddrodau Oes Newydd y Cerrig yn ei barc a murlun olaf a mwyaf Rex Whistler yn ei ystafell fwyta."),
  _p("aberconwy-house", "Aberconwy House, Conwy", "Tŷ Aberconwy, Conwy", "glyndwr", 53.282, -3.828, "1420", "house", "",
     "The one house left of the medieval borough of Conwy, a merchant’s house of stone and jettied timber by the Lower Gate, built from oak felled in 1417–20: one of the oldest securely dated houses in Wales, later a temperance hotel and now the National Trust’s.",
-    "Yr unig dŷ ar ôl o fwrdeistref ganoloesol Conwy, tŷ masnachwr o gerrig a phren bargodol wrth y Porth Isaf, a godwyd o dderw a gwympwyd yn 1417–20: un o’r tai hynaf yng Nghymru a ddyddiwyd yn sicr, yn westy dirwest wedyn ac yn eiddo i’r Ymddiriedolaeth Genedlaethol heddiw.")
+    "Yr unig dŷ ar ôl o fwrdeistref ganoloesol Conwy, tŷ masnachwr o gerrig a phren bargodol wrth y Porth Isaf, a godwyd o dderw a gwympwyd yn 1417–20: un o’r tai hynaf yng Nghymru a ddyddiwyd yn sicr, yn westy dirwest wedyn ac yn eiddo i’r Ymddiriedolaeth Genedlaethol heddiw."),
+ _p("tudor-merchants-house-tenby", "Tudor Merchant’s House, Tenby", "Tŷ Masnachwr Tuduraidd, Dinbych-y-pysgod", "tudor", 51.672, -4.698, "c. 1500", "house", "",
+    "A narrow stone town house on Quay Hill in Tenby, of the fifteenth or early sixteenth century, with its corbelled chimney, latrine turret, painted front room and five-bay attic roof: graded I by Cadw as the exceptional survival of a late medieval town house, and the National Trust’s since 1937.",
+    "Tŷ tref carreg cul ar Quay Hill yn Ninbych-y-pysgod, o’r bymthegfed ganrif neu ddechrau’r unfed ganrif ar bymtheg, â’i simnai ar gorbelau, ei dŵr tŷ bach, ei ystafell flaen baentiedig a’i do atig pum bae: Gradd I gan Cadw fel goroesiad eithriadol o dŷ tref o ddiwedd yr Oesoedd Canol, ac yn eiddo i’r Ymddiriedolaeth Genedlaethol ers 1937."),
+ _p("llanerchaeron", "Llanerchaeron", "Llanerchaeron", "revival", 52.219, -4.228, "1794", "crown", "",
+    "John Nash’s villa of 1794 in the Aeron valley near Aberaeron, built for William Lewis round an older plas, with a domed hall, two oval dressing rooms and a whole service court of kitchens, salting room and brewhouse: the most complete surviving work by Nash in Wales, now the National Trust’s.",
+    "Fila John Nash o 1794 yn nyffryn Aeron ger Aberaeron, a godwyd i William Lewis o gwmpas plas hŷn, â neuadd gromennog, dwy ystafell wisgo hirgrwn a chwrt gwasanaeth cyfan o geginau, ystafell halltu a bragdy: gwaith mwyaf cyflawn Nash sydd wedi goroesi yng Nghymru, bellach yn eiddo i’r Ymddiriedolaeth Genedlaethol.")
 ]
 
 # Group B castles (Ifan, 23 November 2026): each src/place_long_castle_bNN.py may carry its new places as
