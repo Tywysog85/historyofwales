@@ -65,7 +65,7 @@ FAQ = {
          "‘Prayer’ is a sonnet of fourteen lines with no main verb: it is a chain of names for prayer, from ‘the Churches banquet’ and ‘Reversed thunder’ to ‘Heaven in ordinarie’ and ‘The milkie way’, and it ends with the plainest name of all, ‘something understood’.",
          "Beth sy’n anarferol am soned Herbert ‘Prayer’?",
          "Soned o bedair llinell ar ddeg heb brif ferf yw ‘Prayer’: cadwyn o enwau ar weddi ydyw, o ‘the Churches banquet’ a ‘Reversed thunder’ i ‘Heaven in ordinarie’ a ‘The milkie way’, ac mae’n gorffen â’r enw plaenaf oll, ‘something understood’, rhywbeth a ddeallwyd."),
-        ("What does ‘Cho.’ and ‘Vers.’ mean in Herbert’s ‘Antiphon’?",
+        ("What do ‘Cho.’ and ‘Vers.’ mean in Herbert’s ‘Antiphon’?",
          "‘Antiphon’ is written for two groups of singers, as an antiphon is sung in church: ‘Cho.’ marks the chorus, the whole choir, singing ‘Let all the world in ev’ry corner sing, / My God and King’, and ‘Vers.’ marks the verses sung by fewer voices. Walton wrote that music was Herbert’s ‘chiefest recreation’.",
          "Beth yw ystyr ‘Cho.’ a ‘Vers.’ yn ‘Antiphon’ Herbert?",
          "Ysgrifennwyd ‘Antiphon’ i ddau grŵp o gantorion, fel y cenir antiffon yn yr eglwys: mae ‘Cho.’ yn nodi’r corws, y côr cyfan, yn canu ‘Let all the world in ev’ry corner sing, / My God and King’, a ‘Vers.’ yn nodi’r adnodau a genir gan lai o leisiau. Ysgrifennodd Walton mai cerddoriaeth oedd ‘chiefest recreation’ Herbert."),

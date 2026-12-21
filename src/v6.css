@@ -177,7 +177,7 @@ html.menu-open { overflow: hidden }
 /* the twelve ages always carry their dates, so a newcomer can tell the Age of Kings (800 – 1100) from the Age of Princes (1100 – 1485) */
 .m-dates, .c-dates { font: 500 .78em var(--f-mono); letter-spacing: .02em; opacity: .72; white-space: nowrap }
 .menu-group .m-dates { display: block; margin-top: .1rem; font-size: .75rem }
-.pager .m-dates { opacity: .75; margin-inline: .15rem }
+.pager .m-dates { opacity: .75; margin-inline: .15rem; white-space: normal; overflow-wrap: anywhere; min-width: 0 }  /* a long date wraps on phones (audit 21 Dec 2026) */
 .foot-cols .m-dates { display: block; font-size: .75rem; margin-top: .05rem }
 
 /* ---------- marquee: the scrolling words band (Ifan, 14 Nov 2026) ----------

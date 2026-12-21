@@ -389,7 +389,7 @@ ADD["battle:llandeilo1282"] = dict(
         "## Llywelyn Still in Ystrad Tywi",
         "After it there was no more serious fighting south of the Aeron, but, in Morris’s words, Llywelyn ‘had not yet been beaten out of Carmarthenshire’. The English kept a garrison at Dinefwr considerably stronger than the one at Cardigan, which shows that the country round Llandeilo was still unsettled, and in September Plukenet took two knights and thirty-eight lances back into pay there, with Welsh foot and a dozen light horse." + MO,
         "## Teilo’s Town in 1849",
-        "In the centuries after the war Llandeilo grew into a market town below Dinefwr. Samuel Lewis, writing in 1849, counted 1,313 people in the town and its liberties, in a great parish of 5,471. He noted that the town had owed its old importance to the castle, and that the church took its name from Saint Teilo, whose body was claimed by three churches after his death: Llandeilo where he died, Penally where his forefathers lay, and Llandaf where he had been bishop. It was laid at last in Llandaf." + LD,
+        "In the centuries after the war Llandeilo grew into a market town below Dinefwr. Samuel Lewis, writing in 1849, counted 1,313 people (from the census of 1841) in the town and its liberties, in a great parish of 5,471. He noted that the town had owed its old importance to the castle, and that the church took its name from Saint Teilo, whose body was claimed by three churches after his death: Llandeilo where he died, Penally where his forefathers lay, and Llandaf where he had been bishop. It was laid at last in Llandaf." + LD,
         "Lewis recorded too that Rhys Fychan, lord of Dinefwr, died at Llandeilo Fawr in 1234 and was buried at St Davids. The town under the castle rock had been a home of princes long before the summer of 1282, and it has kept the name of the battle fought at its door." + LD,
     ],
     cy=[
@@ -402,7 +402,7 @@ ADD["battle:llandeilo1282"] = dict(
         "## Llywelyn yn Ystrad Tywi o hyd",
         "Wedi hynny ni bu rhagor o ymladd difrifol i’r de o’r Aeron, ond, yng ngeiriau Morris, nid oedd Llywelyn wedi ei yrru eto o Sir Gaerfyrddin. Cadwai’r Saeson garsiwn yn Ninefwr a oedd gryn dipyn yn gryfach na’r un yn Aberteifi, sy’n dangos fod y wlad o gylch Llandeilo heb ei thawelu, ac ym mis Medi cymerodd Plukenet ddau farchog a thri deg ac wyth o waywffyn yn ôl i’w gyflog yno, gyda gwŷr traed Cymreig a dwsin o feirch ysgafn." + MO,
         "## Tref Teilo yn 1849",
-        "Yn y canrifoedd wedi’r rhyfel tyfodd Llandeilo yn dref farchnad islaw Dinefwr. Cyfrifodd Samuel Lewis, yn ysgrifennu yn 1849, 1,313 o bobl yn y dref a’i rhyddfreiniau, mewn plwyf mawr o 5,471. Nododd mai i’r castell y dyledai’r dref ei hen bwysigrwydd, a bod yr eglwys yn cymryd ei henw o Sant Teilo, y bu tair eglwys yn hawlio ei gorff wedi ei farw: Llandeilo lle bu farw, Penalun lle gorweddai ei hynafiaid, a Llandaf lle bu’n esgob. Yn Llandaf y rhoddwyd ef i orwedd yn y diwedd." + LD,
+        "Yn y canrifoedd wedi’r rhyfel tyfodd Llandeilo yn dref farchnad islaw Dinefwr. Cyfrifodd Samuel Lewis, yn ysgrifennu yn 1849, 1,313 o bobl (yn ôl cyfrifiad 1841) yn y dref a’i rhyddfreiniau, mewn plwyf mawr o 5,471. Nododd mai i’r castell y dyledai’r dref ei hen bwysigrwydd, a bod yr eglwys yn cymryd ei henw o Sant Teilo, y bu tair eglwys yn hawlio ei gorff wedi ei farw: Llandeilo lle bu farw, Penalun lle gorweddai ei hynafiaid, a Llandaf lle bu’n esgob. Yn Llandaf y rhoddwyd ef i orwedd yn y diwedd." + LD,
         "Cofnododd Lewis hefyd i Rys Fychan, arglwydd Dinefwr, farw yn Llandeilo Fawr yn 1234 a’i gladdu yn Nhyddewi. Bu’r dref islaw craig y castell yn gartref i dywysogion ymhell cyn haf 1282, ac mae wedi cadw enw’r frwydr a ymladdwyd wrth ei drws." + LD,
     ],
 )
@@ -470,7 +470,7 @@ P, B, T = "[[cite:f29b-lewis-pennant]]", "[[cite:f29b-cadw-bere]]", "[[cite:f29b
 ADD["person:mary-jones"] = dict(
     en=[
         "## The Valley of the Dysynni",
-        "Mary’s story begins and ends in the valleys under Cader Idris. Her own parish, Llanfihangel-y-Pennant, was a small one when Samuel Lewis described it in 1849, with 375 people, about four miles long and three broad. Nearly half of it lay in a fertile vale that grew excellent corn, while the high ground, part of the great Cader Idris range, gave only pasture for sheep." + P,
+        "Mary’s story begins and ends in the valleys under Cader Idris. Her own parish, Llanfihangel-y-Pennant, was a small one when Samuel Lewis described it in 1849, with 375 people (from the census of 1841), about four miles long and three broad. Nearly half of it lay in a fertile vale that grew excellent corn, while the high ground, part of the great Cader Idris range, gave only pasture for sheep." + P,
         "The little village stood on the banks of the Dysynni, which runs to the sea at Aber-dysynni, and its church was dedicated to St Michael. There was a chapel of the Independents in the parish." + P,
         "On a rocky ridge in the same valley stand the remains of Castell y Bere, which Llywelyn ap Iorwerth began to build in 1221 to guard the southern frontier of Gwynedd, and which was in use until 1294. Cadw praises the skill of its Welsh builders: its entrance, with two gatehouses and drawbridges, was very advanced for its time. Mary grew up with the castle of the princes on her doorstep." + B,
         "## Thomas Charles of Bala",
@@ -481,7 +481,7 @@ ADD["person:mary-jones"] = dict(
     ],
     cy=[
         "## Dyffryn Dysynni",
-        "Mae hanes Mari yn dechrau ac yn gorffen yn y dyffrynnoedd dan Gadair Idris. Plwyf bychan oedd ei phlwyf ei hun, Llanfihangel-y-Pennant, pan ddisgrifiodd Samuel Lewis ef yn 1849, gyda 375 o bobl, tua phedair milltir o hyd a thair o led. Gorweddai bron ei hanner mewn dyffryn ffrwythlon a dyfai ŷd rhagorol, tra nad oedd y tir uchel, rhan o gadwyn fawr Cadair Idris, yn rhoi ond porfa i ddefaid." + P,
+        "Mae hanes Mari yn dechrau ac yn gorffen yn y dyffrynnoedd dan Gadair Idris. Plwyf bychan oedd ei phlwyf ei hun, Llanfihangel-y-Pennant, pan ddisgrifiodd Samuel Lewis ef yn 1849, gyda 375 o bobl (yn ôl cyfrifiad 1841), tua phedair milltir o hyd a thair o led. Gorweddai bron ei hanner mewn dyffryn ffrwythlon a dyfai ŷd rhagorol, tra nad oedd y tir uchel, rhan o gadwyn fawr Cadair Idris, yn rhoi ond porfa i ddefaid." + P,
         "Safai’r pentref bach ar lan y Dysynni, sy’n cyrraedd y môr yn Aber-dysynni, a chysegrwyd ei eglwys i Sant Mihangel. Roedd capel yr Annibynwyr yn y plwyf." + P,
         "Ar grib greigiog yn yr un dyffryn saif olion Castell y Bere, a ddechreuodd Llywelyn ab Iorwerth ei godi yn 1221 i warchod ffin ddeheuol Gwynedd, ac a fu’n cael ei ddefnyddio hyd 1294. Mae Cadw yn canmol medr ei adeiladwyr Cymreig: roedd ei fynedfa, â dau borthdy a phontydd codi, yn ddatblygedig iawn am ei chyfnod. Tyfodd Mari i fyny â chastell y tywysogion ar garreg ei drws." + B,
         "## Thomas Charles o’r Bala",

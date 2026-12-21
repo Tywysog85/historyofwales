@@ -191,7 +191,7 @@ ADD["battle:brynonnen869"] = dict(
 ADD["town:town-st-dogmaels"] = dict(
     en=[
         "## Fishermen of the Teifi",
-        "Those ties with the river are very old. When Samuel Lewis described the parish in 1849 it had 2,109 people. A salmon fishery was worked in the summer and a herring fishery in the autumn and winter, giving work to those who did not farm the fertile, well-kept fields around the village.[[cite:f8c-lewis-stdogmaels]]",
+        "Those ties with the river are very old. When Samuel Lewis described the parish in 1849 it had 2,109 people (from the census of 1841). A salmon fishery was worked in the summer and a herring fishery in the autumn and winter, giving work to those who did not farm the fertile, well-kept fields around the village.[[cite:f8c-lewis-stdogmaels]]",
         "Gerald of Wales had praised the same river more than six and a half centuries before. The Teifi, he wrote, had the finest salmon, more than any other river of Wales, which leapt the falls at Cenarth, and it was the only river in Wales or England that still had beavers.[[cite:f2c-gerald-beaver]]",
         "## Gerald and the Lord Rhys",
         "Gerald knew St Dogmaels at first hand. In 1188, on their way from St Davids to meet the Lord Rhys at Aberteifi, he and Archbishop Baldwin slept at the monastery, and Rhys entertained them handsomely there and the next day at Aberteifi.[[cite:g11-gerald-stdogmael]]",
@@ -208,7 +208,7 @@ ADD["town:town-st-dogmaels"] = dict(
     ],
     cy=[
         "## Pysgotwyr y Teifi",
-        "Mae’r cysylltiadau hynny â’r afon yn hen iawn. Pan ddisgrifiodd Samuel Lewis y plwyf yn 1849 roedd ynddo 2,109 o bobl. Gweithid pysgodfa eog yn yr haf a physgodfa benwaig yn yr hydref a’r gaeaf, gan roi gwaith i’r rhai nad oeddent yn ffermio’r caeau ffrwythlon, graenus o gwmpas y pentref.[[cite:f8c-lewis-stdogmaels]]",
+        "Mae’r cysylltiadau hynny â’r afon yn hen iawn. Pan ddisgrifiodd Samuel Lewis y plwyf yn 1849 roedd ynddo 2,109 o bobl (yn ôl cyfrifiad 1841). Gweithid pysgodfa eog yn yr haf a physgodfa benwaig yn yr hydref a’r gaeaf, gan roi gwaith i’r rhai nad oeddent yn ffermio’r caeau ffrwythlon, graenus o gwmpas y pentref.[[cite:f8c-lewis-stdogmaels]]",
         "Roedd Gerallt Gymro wedi canmol yr un afon fwy na chwe chanrif a hanner ynghynt. Roedd gan y Teifi, meddai, yr eogiaid gorau, mwy nag unrhyw afon arall yng Nghymru, a llamai’r rheini’r rhaeadr yng Nghenarth, a hi oedd yr unig afon yng Nghymru neu Loegr a chanddi lostlydain o hyd.[[cite:f2c-gerald-beaver]]",
         "## Gerallt a’r Arglwydd Rhys",
         "Roedd Gerallt yn adnabod Llandudoch yn uniongyrchol. Yn 1188, ar eu ffordd o Dyddewi i gwrdd â’r Arglwydd Rhys yn Aberteifi, cysgodd ef a’r Archesgob Baldwin yn y fynachlog, a rhoddodd Rhys groeso hael iddynt yno a thrannoeth yn Aberteifi.[[cite:g11-gerald-stdogmael]]",

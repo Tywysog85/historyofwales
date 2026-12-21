@@ -116,7 +116,7 @@ WOVEN["event:The Tryweryn Act"] = dict(en=[
     "## What the Valley Held",
     "The law of 1957 was made for one small place. Capel Celyn, in Cwm Tryweryn near Bala, had its chapel, its school, its post office and twelve houses, and was one of the last villages in Wales where people spoke only Cymraeg. All of it was to go under the water.[[cite:g15-bbc-tryweryn-2015,g15-bbc-tryweryn-pics,g15-senedd-devolution]] Around the village lay twelve farms. Its people were rooted there: Dafydd Roberts, born at Weirglodd-ddu, farmed Cae Fadog and carried the post for more than forty years, and Elizabeth Watkin Jones, the postmaster’s daughter, had taught at the village school where she had been a pupil before moving to teach in Bala.[[cite:dwb-dafydd-roberts,mx-ewj-dwb,g15-coflein-celyn]]",
     "!! farms",
-    "Liverpool, across the border, needed water. The new lake was to supply water for the industry of Liverpool and for Merseyside.[[cite:g15-telegraph-celyn]] In the 1950s Liverpool was looking for more water for its people and its works.[[cite:mx-celyn-nlw2]] The people of the valley first read of the scheme in the Liverpool Daily Post of 22 December 1955, five days before Christmas, in the paper’s Welsh edition.[[cite:nlw-tryweryn,g15-telegraph-celyn]]",
+    "Liverpool, across the border, needed water. The new lake was to supply water for the industry of Liverpool and for Merseyside.[[cite:g15-telegraph-celyn]] In the 1950s Liverpool was looking for more water for its people and its works.[[cite:mx-celyn-nlw2]] The people of the valley first read of the scheme in the Liverpool Daily Post of 22 December 1955, three days before Christmas, in the paper’s Welsh edition.[[cite:nlw-tryweryn,g15-telegraph-celyn]]",
     # 10
     "!! valley",
     "## Wales Says No",
@@ -179,7 +179,7 @@ WOVEN["event:The Tryweryn Act"] = dict(en=[
     "## Yr hyn oedd yn y cwm",
     "I un lle bach y gwnaed cyfraith 1957. Roedd gan Gapel Celyn, yng Nghwm Tryweryn ger y Bala, ei chapel, ei hysgol, ei swyddfa bost a deuddeg o dai, ac roedd yn un o’r pentrefi olaf yng Nghymru lle siaradai’r bobl Gymraeg yn unig. Roedd y cyfan i fynd o dan y dŵr.[[cite:g15-bbc-tryweryn-2015,g15-bbc-tryweryn-pics,g15-senedd-devolution]] O gwmpas y pentref roedd deuddeg fferm. Roedd gwreiddiau’r bobl yn ddwfn yno: ganed Dafydd Roberts yn Weirglodd-ddu, ffermiai Gae Fadog a bu’n cario’r post am dros ddeugain mlynedd, ac roedd Elizabeth Watkin Jones, merch y postfeistr, wedi dysgu yn ysgol y pentref lle bu’n ddisgybl cyn symud i ddysgu yn y Bala.[[cite:dwb-dafydd-roberts,mx-ewj-dwb,g15-coflein-celyn]]",
     "!! farms",
-    "Roedd ar Lerpwl, dros y ffin, angen dŵr. Roedd y llyn newydd i roi dŵr i ddiwydiant Lerpwl ac i Lannau Mersi.[[cite:g15-telegraph-celyn]] Yn y 1950au roedd Lerpwl yn chwilio am ragor o ddŵr i’w phobl a’i gweithfeydd.[[cite:mx-celyn-nlw2]] Darllenodd pobl y cwm am y cynllun gyntaf yn y Liverpool Daily Post ar 22 Rhagfyr 1955, bum niwrnod cyn y Nadolig, yn argraffiad Cymreig y papur.[[cite:nlw-tryweryn,g15-telegraph-celyn]]",
+    "Roedd ar Lerpwl, dros y ffin, angen dŵr. Roedd y llyn newydd i roi dŵr i ddiwydiant Lerpwl ac i Lannau Mersi.[[cite:g15-telegraph-celyn]] Yn y 1950au roedd Lerpwl yn chwilio am ragor o ddŵr i’w phobl a’i gweithfeydd.[[cite:mx-celyn-nlw2]] Darllenodd pobl y cwm am y cynllun gyntaf yn y Liverpool Daily Post ar 22 Rhagfyr 1955, dri diwrnod cyn y Nadolig, yn argraffiad Cymreig y papur.[[cite:nlw-tryweryn,g15-telegraph-celyn]]",
     # 10
     "!! valley",
     "## Cymru’n dweud na",

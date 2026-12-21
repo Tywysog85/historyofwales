@@ -612,7 +612,7 @@ ADD["town:town-llanfyllin"] = dict(
         "night at Llanfyllin. The next day he dined at Brithdir and rode on through Mochnant and along the tops of the "
         "mountains to Chirk Castle.[[cite:f14a-lewis-llanfyllin]]",
         "The town he saw lay in a fertile valley on the road from Shrewsbury to Bala, cut through by the little river Abel, "
-        "which joins the Cain on its way to the Vyrnwy. When Samuel Lewis described it in 1849 it had 1,955 people, a neat "
+        "which joins the Cain on its way to the Vyrnwy. When Samuel Lewis described it in 1849 it had 1,955 people (from the census of 1841), a neat "
         "bridge over the Abel in the main street, and a trade chiefly in malt, with several kilns and some tanneries. Six times a year fairs were held for horses, cattle and wares, and sheep and pigs were sold on the day before most of them.[[cite:f14a-lewis-llanfyllin]]",
         "## Charters and Freedoms",
         "The charter of Llywelyn ap Gruffudd ap Gwenwynwyn was kept and renewed for centuries. It was ratified by Edward de "
@@ -647,7 +647,7 @@ ADD["town:town-llanfyllin"] = dict(
         "i Gastell y Waun.[[cite:f14a-lewis-llanfyllin]]",
         "Gorweddai’r dref a welodd mewn dyffryn ffrwythlon ar y ffordd o Amwythig i’r Bala, a’r afon fach Abel yn rhedeg "
         "drwyddi cyn ymuno â’r Cain ar ei ffordd i afon Efyrnwy. Pan ddisgrifiodd Samuel Lewis hi yn 1849 roedd ynddi 1,955 o "
-        "bobl, pont daclus dros yr Abel yn y brif stryd, a masnach mewn brag yn bennaf, gyda sawl odyn a rhai tanerdai. Chwe gwaith y flwyddyn cynhelid ffeiriau am geffylau, gwartheg a nwyddau, a gwerthid defaid a moch y diwrnod cyn y rhan fwyaf ohonynt.[[cite:f14a-lewis-llanfyllin]]",
+        "bobl (yn ôl cyfrifiad 1841), pont daclus dros yr Abel yn y brif stryd, a masnach mewn brag yn bennaf, gyda sawl odyn a rhai tanerdai. Chwe gwaith y flwyddyn cynhelid ffeiriau am geffylau, gwartheg a nwyddau, a gwerthid defaid a moch y diwrnod cyn y rhan fwyaf ohonynt.[[cite:f14a-lewis-llanfyllin]]",
         "## Siarteri a rhyddfreiniau",
         "Cadwyd ac adnewyddwyd siarter Llywelyn ap Gruffudd ap Gwenwynwyn am ganrifoedd. Fe’i cadarnhawyd gan Edward de "
         "Charlton, arglwydd Powys, yn nheyrnasiad Harri V, gan Harri Grey yn nheyrnasiad Harri VI, a chan y Frenhines "
@@ -680,7 +680,7 @@ ADD["town:town-llanelli"] = dict(
     en=[
         "## A Small Port Grows",
         "Before tinplate made Llanelli famous, copper, coal and the sea had already made it a town. When Samuel Lewis wrote in "
-        "1849, Llanelli had 11,155 people, yet forty years before it had been described as a small place, lived in chiefly by "
+        "1849, Llanelli had 11,155 people (from the census of 1841), yet forty years before it had been described as a small place, lived in chiefly by "
         "sailors and by men from the nearby coal pits. Its navigable estuary on the Burry and the iron, coal and limestone "
         "around it had raised it, he wrote, to manufacturing and commercial importance, and it was still growing fast.[[cite:f14a-lewis-llanelli]]",
         "An Act of 1807 enclosed the commons near the town and put the land in the hands of trustees chosen from the "
@@ -713,7 +713,7 @@ ADD["town:town-llanelli"] = dict(
     cy=[
         "## Porthladd bach yn tyfu",
         "Cyn i’r tunplat wneud Llanelli’n enwog, roedd copr, glo a’r môr eisoes wedi’i gwneud yn dref. Pan ysgrifennodd Samuel "
-        "Lewis yn 1849, roedd gan Lanelli 11,155 o bobl, ac eto ddeugain mlynedd ynghynt fe’i disgrifiwyd fel lle bach, a’i "
+        "Lewis yn 1849, roedd gan Lanelli 11,155 o bobl (yn ôl cyfrifiad 1841), ac eto ddeugain mlynedd ynghynt fe’i disgrifiwyd fel lle bach, a’i "
         "drigolion yn forwyr ac yn ddynion o’r pyllau glo cyfagos yn bennaf. Roedd ei haber fordwyol ar afon Llwchwr a’r "
         "haearn, y glo a’r calchfaen o’i chwmpas wedi’i chodi, meddai, yn dref o bwys mewn diwydiant a masnach, ac roedd yn "
         "dal i dyfu’n gyflym.[[cite:f14a-lewis-llanelli]]",
@@ -749,7 +749,7 @@ ADD["town:town-llanelli"] = dict(
 ADD["town:town-llanybydder"] = dict(
     en=[
         "## The Parish Between Teifi and Cothi",
-        "The fair and the poets belong to a wide parish of hill and valley. In 1849 Samuel Lewis counted 1,120 people in "
+        "The fair and the poets belong to a wide parish of hill and valley. In 1849 Samuel Lewis counted 1,120 people (from the census of 1841) in "
         "Llanybydder, in a parish of more than 10,000 acres that took in a large part of the country between the Teifi and "
         "the Cothi, with Cardiganshire on its west and north. Fir and young oak were its chief trees, oats and barley its "
         "chief crops, and some 2,000 acres were still open land.[[cite:f14a-lewis-llanybydder]]",
@@ -783,7 +783,7 @@ ADD["town:town-llanybydder"] = dict(
     ],
     cy=[
         "## Y plwyf rhwng Teifi a Chothi",
-        "Perthyn y ffair a’r beirdd i blwyf eang o fryn a dyffryn. Yn 1849 cyfrifodd Samuel Lewis 1,120 o bobl yn Llanybydder, "
+        "Perthyn y ffair a’r beirdd i blwyf eang o fryn a dyffryn. Yn 1849 cyfrifodd Samuel Lewis 1,120 o bobl (yn ôl cyfrifiad 1841) yn Llanybydder, "
         "mewn plwyf o fwy na 10,000 erw a gynhwysai ran fawr o’r wlad rhwng Teifi a Chothi, a sir Aberteifi i’r gorllewin ac "
         "i’r gogledd iddo. Ffynidwydd a derw ifanc oedd ei brif goed, ceirch a haidd ei brif gnydau, ac roedd tua 2,000 erw "
         "yn dal yn dir agored.[[cite:f14a-lewis-llanybydder]]",
@@ -822,7 +822,7 @@ ADD["town:town-bargoed"] = dict(
     en=[
         "## The Parish of Gelligaer",
         "Long before the pit was sunk, Bargoed lay in the great hill parish of Gelligaer, and its river was a boundary then "
-        "too. In 1849 Samuel Lewis described a parish of 3,215 people, nearly fourteen miles long and almost four broad, "
+        "too. In 1849 Samuel Lewis described a parish of 3,215 people (from the census of 1841), nearly fourteen miles long and almost four broad, "
         "bounded on the east by the Rhymney and on the west by the Bargoed Taf and the Clydach. He took the name to mean "
         "‘the fortress of the hazel grove’, from an ancient camp in the parish that some thought Roman, from its shape and "
         "the Roman masonry found near it.[[cite:f14a-lewis-gelligaer]]",
@@ -855,7 +855,7 @@ ADD["town:town-bargoed"] = dict(
     cy=[
         "## Plwyf Gelli-gaer",
         "Ymhell cyn suddo’r pwll, gorweddai Bargod ym mhlwyf mynyddig mawr Gelli-gaer, ac roedd ei afon yn ffin bryd hynny "
-        "hefyd. Yn 1849 disgrifiodd Samuel Lewis blwyf o 3,215 o bobl, bron pedair milltir ar ddeg o hyd a bron pedair o led, "
+        "hefyd. Yn 1849 disgrifiodd Samuel Lewis blwyf o 3,215 o bobl (yn ôl cyfrifiad 1841), bron pedair milltir ar ddeg o hyd a bron pedair o led, "
         "ac afon Rhymni’n ffin iddo i’r dwyrain a Thaf Bargod a Chlydach i’r gorllewin. Credai fod yr enw’n golygu ‘caer y "
         "gelli gyll’, oddi wrth wersyll hynafol yn y plwyf a dybid gan rai yn Rhufeinig, oherwydd ei ffurf a’r gwaith maen "
         "Rhufeinig a gafwyd gerllaw.[[cite:f14a-lewis-gelligaer]]",
@@ -890,7 +890,7 @@ ADD["place:lavernock"] = dict(
     en=[
         "## The Parish on the Shore",
         "Before the world heard of it, Lavernock was one of the smallest parishes on the Glamorgan coast. When Samuel Lewis "
-        "wrote in 1849, it had just 85 people. It lay in the hundred of Dinas Powys, seven and a half miles from Cardiff, on "
+        "wrote in 1849, it had just 85 people (from the census of 1841). It lay in the hundred of Dinas Powys, seven and a half miles from Cardiff, on "
         "the shore of the Bristol Channel, and its living was joined with that of Penarth. Its church of St Lawrence stood "
         "close to the water’s edge, a few steps from the sea.[[cite:f14a-lewis-lavernock]]",
         "The cliffs themselves drew men of science long before the wireless did. Lewis noted that lead ore had once been "
@@ -926,7 +926,7 @@ ADD["place:lavernock"] = dict(
     cy=[
         "## Y plwyf ar y lan",
         "Cyn i’r byd glywed amdano, roedd Larnog yn un o’r plwyfi lleiaf ar arfordir Morgannwg. Pan ysgrifennodd Samuel Lewis "
-        "yn 1849, dim ond 85 o bobl oedd ynddo. Gorweddai yng nghantref Dinas Powys, saith milltir a hanner o Gaerdydd, ar lan "
+        "yn 1849, dim ond 85 o bobl (yn ôl cyfrifiad 1841) oedd ynddo. Gorweddai yng nghantref Dinas Powys, saith milltir a hanner o Gaerdydd, ar lan "
         "Môr Hafren, ac roedd ei fywoliaeth wedi’i chyfuno â Phenarth. Safai ei eglwys, Sant Lawrens, yn agos at fin y dŵr, "
         "ychydig gamau o’r môr.[[cite:f14a-lewis-lavernock]]",
         "Denodd y clogwyni eu hunain wŷr gwyddoniaeth ymhell cyn y diwifr. Nododd Lewis fod mwyn plwm wedi’i weithio yma "

@@ -91,7 +91,7 @@ ADD["place:llanthony"] = dict(
         "## The Lands of the Priory",
         "Those mountains became a great estate. When the priory was founded, Hugh de Lacy granted it a number of manors in "
         "the lordship of Ewyas and beyond, the largest of them Cwmyoy, and at their height in 1135 the canons numbered about "
-        "forty.[[cite:g82-ewyaslacy-llanthony]] His son Walter gave them ‘all the valley in which the said church is situated’, "
+        "forty.[[cite:g82-ewyaslacy-llanthony]] Walter de Lacy, son of a later Hugh de Lacy, gave them ‘all the valley in which the said church is situated’, "
         "so that from an early date the priory held some 20,000 acres around it, and it held lands in County Meath in Ireland "
         "as well. Its own chronicler praised the ‘very fruitful pastures… and rich meadows for feeding cattle’. The priory sent "
         "cheese to the royal household, and in the sixteenth century it still paid 20 pounds of beeswax a year to St Davids "
@@ -126,7 +126,7 @@ ADD["place:llanthony"] = dict(
         "## Tiroedd y priordy",
         "Daeth y mynyddoedd hynny’n stad fawr. Pan sefydlwyd y priordy, rhoddodd Hugh de Lacy nifer o faenorau iddo yn "
         "arglwyddiaeth Ewias a thu hwnt, Cwm-iou y mwyaf ohonynt, ac ar eu hanterth yn 1135 roedd tua deugain o "
-        "ganoniaid.[[cite:g82-ewyaslacy-llanthony]] Rhoddodd ei fab Walter iddynt ‘yr holl ddyffryn y saif yr eglwys honno "
+        "ganoniaid.[[cite:g82-ewyaslacy-llanthony]] Rhoddodd Walter de Lacy, mab i Hugh de Lacy arall o gyfnod diweddarach, iddynt ‘yr holl ddyffryn y saif yr eglwys honno "
         "ynddo’, fel bod y priordy o’r dechrau’n dal tua 20,000 erw o’i amgylch, ac roedd ganddo diroedd yn Swydd Meath yn "
         "Iwerddon hefyd. Canmolodd ei groniclydd ei hun y ‘porfeydd ffrwythlon iawn… a dolydd breision i borthi gwartheg’. "
         "Anfonai’r priordy gaws i’r llys brenhinol, ac yn yr unfed ganrif ar bymtheg roedd yn dal i dalu 20 pwys o gŵyr gwenyn "
@@ -358,7 +358,7 @@ ADD["person:llwchaiarn"] = dict(
         "## The Saint’s Parish and the Flannel Town",
         "The ridge above the Severn where Siôn Ceri’s saint heard the bells became, in time, the parish around a busy Welsh "
         "town. The Ordnance Survey maps of 1898 to 1908 name it ‘Newtown (Llanfair-yn-Nghedewain)’, in the parish of "
-        "Llanllwchaiarn.[[cite:g02-hpn-newtown]] Samuel Lewis, writing in 1849, counted about 7,000 people in Newtown with its "
+        "Llanllwchaiarn.[[cite:g02-hpn-newtown]] Samuel Lewis, writing in 1849, counted about 7,000 people (from the census of 1841) in Newtown with its "
         "suburb in Llanllwchaiarn, and told how the town had risen through its flannel. The fineness of the Welsh wool, the "
         "softness of the Severn water and the skill of the masters in finishing made Newtown flannel of unrivalled excellence, "
         "and some thousands worked at it in the town and round about.[[cite:f26a-lewis-newtown]]",
@@ -376,7 +376,7 @@ ADD["person:llwchaiarn"] = dict(
         "Kymry’.[[cite:f10b-dwb-dwnn]]",
         "## His Church by the Sea",
         "Far from the Severn, the saint’s other Llanllwchaiarn looks out over Cardigan Bay. It is the parish of New Quay, and "
-        "in 1849 Lewis found 1,475 people there and a port that kept a regular trade with Bristol. The church of St Llwchaiarn "
+        "in 1849 Lewis found 1,475 people (from the census of 1841) there and a port that kept a regular trade with Bristol. The church of St Llwchaiarn "
         "stood a quarter of a mile from the town, with a nave and chancel parted by a pointed arch, a square font of great age "
         "with a human head at each corner, and a carved royal motto dated 1621. Its churchyard looked over the sea to the "
         "mountains of Caernarfonshire and held the remains of a stone cross.[[cite:f11a-lewis-llanllwch]]",
@@ -387,7 +387,7 @@ ADD["person:llwchaiarn"] = dict(
         "## Plwyf y sant a thref y wlanen",
         "Daeth y grib uwchben Hafren lle clywodd sant Siôn Ceri’r clychau, ymhen amser, yn blwyf o amgylch tref Gymreig brysur. "
         "Mae mapiau’r Arolwg Ordnans o 1898 i 1908 yn ei henwi’n ‘Newtown (Llanfair-yn-Nghedewain)’, ym mhlwyf "
-        "Llanllwchaearn.[[cite:g02-hpn-newtown]] Cyfrifodd Samuel Lewis, yn ysgrifennu yn 1849, tua 7,000 o bobl yn y Drenewydd "
+        "Llanllwchaearn.[[cite:g02-hpn-newtown]] Cyfrifodd Samuel Lewis, yn ysgrifennu yn 1849, tua 7,000 o bobl (yn ôl cyfrifiad 1841) yn y Drenewydd "
         "gyda’i maestref yn Llanllwchaearn, ac adroddodd sut y codasai’r dref drwy ei gwlanen. Gwnaeth mânder gwlân Cymru, "
         "meddalwch dŵr Hafren a medr y meistri wrth orffen y brethyn wlanen y Drenewydd yn ddigymar, a gweithiai rhai miloedd "
         "arni yn y dref a’r cylch.[[cite:f26a-lewis-newtown]]",
@@ -404,7 +404,7 @@ ADD["person:llwchaiarn"] = dict(
         "ddirprwy herodr dros ‘three provinces of Kymry’.[[cite:f10b-dwb-dwnn]]",
         "## Ei eglwys ger y môr",
         "Ymhell o Hafren, mae Llanllwchaearn arall y sant yn edrych allan dros Fae Ceredigion. Dyma blwyf Cei Newydd, ac yn 1849 "
-        "cafodd Lewis 1,475 o bobl yno a phorthladd a gadwai fasnach reolaidd â Bryste. Safai eglwys Sant Llwchaiarn chwarter "
+        "cafodd Lewis 1,475 o bobl (yn ôl cyfrifiad 1841) yno a phorthladd a gadwai fasnach reolaidd â Bryste. Safai eglwys Sant Llwchaiarn chwarter "
         "milltir o’r dref, gyda chorff a changell wedi’u gwahanu gan fwa pigfain, bedyddfaen sgwâr hen iawn gyda phen dynol ar "
         "bob cornel, ac arwyddair brenhinol cerfiedig dyddiedig 1621. Edrychai ei mynwent dros y môr at fynyddoedd Sir "
         "Gaernarfon, ac ynddi weddillion croes garreg.[[cite:f11a-lewis-llanllwch]]",

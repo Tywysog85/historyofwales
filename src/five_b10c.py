@@ -268,12 +268,12 @@ _c("f10c-dwb-myfyr", ("DWB", "Y Bywgraffiadur"), "Jones, Owen (Owain Myfyr; 1741
     "manuscripts; one of the editors of Dafydd ap Gwilym’s work in 1789; in 1801 two large volumes of The Myvyrian "
     "Archaiology of Wales appeared, with the works of the Cynfeirdd and the Gogynfeirdd and the Bruts, and a third in "
     "1807; he spent thousands of pounds supporting the poets and writers of Wales, and must be ranked among the chief "
-    "benefactors of Welsh scholarship. His manuscripts and papers are in the British Museum.",
+    "benefactors of Welsh scholarship. His manuscripts and papers are in the British Library.",
     "Ganed 3 Medi 1741 yn Llanfihangel Glyn Myfyr; aeth i Lundain yn ŵr ifanc yn brentis i grwynwr a daeth yn gyfoethog; "
     "yn 1768, gyda Robin Ddu o Fôn, copïodd waith Dafydd ap Gwilym o lawysgrifau’r Morrisiaid; un o olygyddion gwaith "
     "Dafydd ap Gwilym yn 1789; yn 1801 ymddangosodd dwy gyfrol fawr The Myvyrian Archaiology of Wales, gyda gwaith y "
     "Cynfeirdd a’r Gogynfeirdd a’r Brutiau, a’r drydedd yn 1807; gwariodd filoedd o bunnoedd yn cynnal beirdd a llenorion "
-    "Cymru, ac y mae ymhlith prif gymwynaswyr ysgolheictod Cymraeg. Mae ei lawysgrifau a’i bapurau yn yr Amgueddfa Brydeinig."),
+    "Cymru, ac y mae ymhlith prif gymwynaswyr ysgolheictod Cymraeg. Mae ei lawysgrifau a’i bapurau yn y Llyfrgell Brydeinig."),
    "https://biography.wales/article/s-JONE-OWE-1741")
 _c("f10c-dwb-rrees", ("DWB", "Y Bywgraffiadur"), "Rees, Rice (1804–1839), cleric and scholar", _DWB,
    ("Born 31 March 1804 at Ton near Llandovery; at Jesus College, Oxford, from 1822 and a Fellow in 1828; lecturer in "
@@ -566,7 +566,7 @@ ADD["person:ilar"] = dict(
         "## The Parish by the Ystwyth",
         "The church the poets knew still stands in a parish that carries Ilar’s name. When Samuel Lewis described "
         "Llanilar in 1849, it lay six miles south-south-east of Aberystwyth, on the southern bank of the river Ystwyth "
-        "and close to the high road from Aberystwyth to Cardigan, and 1,010 people lived in its Upper and Lower "
+        "and close to the high road from Aberystwyth to Cardigan, and 1,010 people (from the census of 1841) lived in its Upper and Lower "
         "divisions.[[cite:f10c-lewis-llanilar]]",
         "The saint’s name reached even further than his parish. Lewis placed Llanilar in the Upper division of the "
         "hundred of Ilar, so that a whole district of Ceredigion was known by the saint’s name, and he noted that the "
@@ -605,7 +605,7 @@ ADD["person:ilar"] = dict(
         "brothers. In 1801 he brought out two large volumes of the Myvyrian Archaiology, holding the works of the "
         "Cynfeirdd, the early poets, and of the Gogynfeirdd, the poets of the princes, with the Bruts, and a third "
         "volume followed in 1807.[[cite:f10c-dwb-myfyr]]",
-        'He had already, in 1789, been one of the editors of the first printed edition of the work of Dafydd ap Gwilym, and his own manuscripts and papers are kept today in the British Museum.[[cite:f10c-dwb-myfyr]]',
+        'He had already, in 1789, been one of the editors of the first printed edition of the work of Dafydd ap Gwilym, and his own manuscripts and papers are kept today in the British Library.[[cite:f10c-dwb-myfyr]]',
         "Owain Myfyr spent thousands of pounds on the poets and writers of Wales, and he is ranked among the chief "
         "benefactors of Welsh scholarship. Through his work the Fisherman of Llanilar was set in print beside the old "
         "poetry of Wales, and the saint whom the poets of the fifteenth century had called on by name could be found "
@@ -615,7 +615,7 @@ ADD["person:ilar"] = dict(
         "## Y plwyf ar lan Ystwyth",
         "Mae’r eglwys a adwaenai’r beirdd yn sefyll o hyd mewn plwyf sy’n dwyn enw Ilar. Pan ddisgrifiodd Samuel Lewis "
         "Lanilar yn 1849, roedd chwe milltir i’r de-dde-ddwyrain o Aberystwyth, ar lan ddeheuol afon Ystwyth ac yn "
-        "agos at y ffordd fawr o Aberystwyth i Aberteifi, ac roedd 1,010 o bobl yn byw yn ei rhannau Uchaf ac "
+        "agos at y ffordd fawr o Aberystwyth i Aberteifi, ac roedd 1,010 o bobl (yn ôl cyfrifiad 1841) yn byw yn ei rhannau Uchaf ac "
         "Isaf.[[cite:f10c-lewis-llanilar]]",
         "Aeth enw’r sant ymhellach na’i blwyf hyd yn oed. Gosododd Lewis Lanilar yn rhan uchaf hwndrwd Ilar, fel bod "
         "ardal gyfan o Geredigion yn cael ei hadnabod wrth enw’r sant, a nododd fod y plwyf ei hun yn cael ei enw o "
@@ -652,7 +652,7 @@ ADD["person:ilar"] = dict(
         "Fôn, roedd yn copïo gwaith Dafydd ap Gwilym o lawysgrifau’r Morrisiaid. Yn 1801 cyhoeddodd ddwy gyfrol fawr y "
         "Myvyrian Archaiology, yn cynnwys gwaith y Cynfeirdd, y beirdd cynnar, a’r Gogynfeirdd, beirdd y tywysogion, "
         "gyda’r Brutiau, a daeth trydedd gyfrol yn 1807.[[cite:f10c-dwb-myfyr]]",
-        'Roedd eisoes, yn 1789, wedi bod yn un o olygyddion yr argraffiad printiedig cyntaf o waith Dafydd ap Gwilym, a chedwir ei lawysgrifau a’i bapurau ei hun heddiw yn yr Amgueddfa Brydeinig.[[cite:f10c-dwb-myfyr]]',
+        'Roedd eisoes, yn 1789, wedi bod yn un o olygyddion yr argraffiad printiedig cyntaf o waith Dafydd ap Gwilym, a chedwir ei lawysgrifau a’i bapurau ei hun heddiw yn y Llyfrgell Brydeinig.[[cite:f10c-dwb-myfyr]]',
         "Gwariodd Owain Myfyr filoedd o bunnoedd ar feirdd a llenorion Cymru, ac y mae ymhlith prif gymwynaswyr "
         "ysgolheictod Cymraeg. Drwy ei waith ef rhoddwyd Pysgotwr Llanilar mewn print wrth ochr hen farddoniaeth Cymru, "
         "a gallai pob darllenydd a agorai’r tudalennau hynny ganfod y sant y bu beirdd y bymthegfed ganrif yn galw "
@@ -695,7 +695,7 @@ ADD["person:mor"] = dict(
         "selection from them that the Welsh MSS. Society published in 1848 as the Iolo Manuscripts.[[cite:f10c-dwb-taliesin]]",
         "## Llannor of the Holy Cross",
         "Of the churches once given to Mor, Llannor in Llŷn shows how wide the ‘great church’ of its old name really "
-        "was. In 1849 it was a very extensive parish of 1,227 people, two miles north-west of Pwllheli, nearly in the "
+        "was. In 1841 it was a very extensive parish of 1,227 people, two miles north-west of Pwllheli, nearly in the "
         "middle of the great promontory between Cardigan Bay and Caernarfon Bay. Its village stood near the meeting "
         "of two small streams, in a plain open to the sea and sheltered by mountains.[[cite:f10c-lewis-llannor]]",
         "Bodegroes in the parish was the old home of the Glynne family, where Bishop Glynne sometimes lived with his "
@@ -738,7 +738,7 @@ ADD["person:mor"] = dict(
         "Morganwg, bapurau ei dad, treuliodd flynyddoedd yn eu trefnu a’u rhwymo’n gyfrolau, a gwnaeth ddetholiad ohonynt "
         "a gyhoeddwyd gan Gymdeithas y Llawysgrifau Cymreig yn 1848 fel Iolo Manuscripts.[[cite:f10c-dwb-taliesin]]",
         "## Llannor y Groes Sanctaidd",
-        "O’r eglwysi a roddwyd i Mor unwaith, dengys Llannor yn Llŷn pa mor eang oedd ‘eglwys fawr’ ei hen enw. Yn 1849 "
+        "O’r eglwysi a roddwyd i Mor unwaith, dengys Llannor yn Llŷn pa mor eang oedd ‘eglwys fawr’ ei hen enw. Yn 1841 "
         "roedd yn blwyf eang iawn o 1,227 o bobl, ddwy filltir i’r gogledd-orllewin o Bwllheli, bron yng nghanol y "
         "penrhyn mawr rhwng Bae Ceredigion a Bae Caernarfon. Safai’r pentref ger cymer dwy nant fechan, mewn gwastadedd "
         "yn agored i’r môr ac yng nghysgod mynyddoedd.[[cite:f10c-lewis-llannor]]",
@@ -845,7 +845,7 @@ ADD["town:town-pontarddulais"] = dict(
     en=[
         "## The Parish of Llandeilo Tal-y-bont",
         "Before the choir and the bridge made its name, Pontarddulais was a village in the old parish of Llandeilo "
-        "Tal-y-bont. In 1849 that parish held 1,410 people and stretched for eight miles along the Loughor, the river "
+        "Tal-y-bont. In 1841 that parish held 1,410 people and stretched for eight miles along the Loughor, the river "
         "that here divides Glamorgan from Carmarthenshire, over some 6,000 acres of field, pasture, common and "
         "wood.[[cite:f10c-lewis-llandeilo]]",
         "It lay within the great coal basin of the county. There was good bituminous coal in the south-west and a "
@@ -885,7 +885,7 @@ ADD["town:town-pontarddulais"] = dict(
     ],
     cy=[
         "## Plwyf Llandeilo Tal-y-bont",
-        "Cyn i’r côr a’r bont wneud ei henw, pentref yn hen blwyf Llandeilo Tal-y-bont oedd Pontarddulais. Yn 1849 roedd "
+        "Cyn i’r côr a’r bont wneud ei henw, pentref yn hen blwyf Llandeilo Tal-y-bont oedd Pontarddulais. Yn 1841 roedd "
         "1,410 o bobl yn y plwyf hwnnw, ac ymestynnai am wyth milltir ar hyd Llwchwr, yr afon sy’n gwahanu Morgannwg a "
         "Sir Gaerfyrddin yma, dros ryw 6,000 erw o gaeau, porfa, tir comin a choed.[[cite:f10c-lewis-llandeilo]]",
         "Roedd o fewn maes glo mawr y sir. Roedd glo rhwym da yn y de-orllewin a glo caled yn y gogledd-ddwyrain, glofa "
@@ -1009,7 +1009,7 @@ ADD["town:town-pencader"] = dict(
         "The old chapel of Pencader had been in ruins for more than a century by Lewis’s day, but its graveyard was "
         "still kept with care. A British school was opened in the village in 1846.[[cite:f10c-lewis-pencader,f10c-lewis-llanfihangel]]",
         "## St Michael’s above the Teifi",
-        "Pencader’s mother parish was a wide one. Llanfihangel-ar-Arth had 1,993 people in 1849 and stretched nearly "
+        "Pencader’s mother parish was a wide one. Llanfihangel-ar-Arth had 1,993 people in 1841 and stretched nearly "
         "eight miles from north to south and seven from east to west, over 17,020 acres. A handsome stone bridge "
         "carried the Carmarthen to Aberystwyth road over the Teifi, and fairs were held on 12 May and 10 October.[[cite:f10c-lewis-llanfihangel]]",
         "The church of St Michael stands on a rise on the south bank of the Teifi, with a wide view of the river and "
@@ -1049,7 +1049,7 @@ ADD["town:town-pencader"] = dict(
         "Roedd hen gapel Pencader yn adfail ers dros ganrif erbyn dydd Lewis, ond cedwid ei fynwent yn ofalus o hyd. "
         "Agorwyd ysgol Frutanaidd yn y pentref yn 1846.[[cite:f10c-lewis-pencader,f10c-lewis-llanfihangel]]",
         "## Eglwys Mihangel uwch Teifi",
-        "Roedd mam-blwyf Pencader yn un eang. Roedd 1,993 o bobl yn Llanfihangel-ar-Arth yn 1849, ac ymestynnai bron wyth "
+        "Roedd mam-blwyf Pencader yn un eang. Roedd 1,993 o bobl yn Llanfihangel-ar-Arth yn 1841, ac ymestynnai bron wyth "
         "milltir o’r gogledd i’r de a saith o’r dwyrain i’r gorllewin, dros 17,020 erw. Cludai pont gerrig hardd y "
         "ffordd o Gaerfyrddin i Aberystwyth dros Deifi, a chynhelid ffeiriau ar 12 Mai a 10 Hydref.[[cite:f10c-lewis-llanfihangel]]",
         "Saif eglwys Mihangel ar godiad tir ar lan ddeheuol Teifi, â golwg eang ar yr afon a’r wlad o gwmpas. Yn ei "
@@ -1407,7 +1407,7 @@ ADD["town:town-llansteffan"] = dict(
         "castle was still fairly whole, above all its main gateway, and from the towers, reached by the old stair, there "
         "was a fine view over the sea to the coasts of Glamorgan and Pembrokeshire.[[cite:f10c-lewis-llansteffan]]",
         "## A Village by the Sands",
-        "Below the castle lay one of the most pleasant villages of the county. In 1849 the parish had 1,253 people and "
+        "Below the castle lay one of the most pleasant villages of the county. In 1841 the parish had 1,253 people and "
         "5,000 acres, half of them ploughland, and its commons had been inclosed under an act of 1807. Llanstephan Place "
         "stood in a richly wooded park with a lawn sloping down to the Tywi, and in a quiet corner of the parish was "
         "Laques, the old home of the Lloyd family.[[cite:f10c-lewis-llansteffan]]",
@@ -1443,7 +1443,7 @@ ADD["town:town-llansteffan"] = dict(
         "gyfan o hyd, yn enwedig y brif fynedfa, ac o’r tyrau, a gyrhaeddid ar yr hen risiau, roedd golwg braf dros y môr "
         "at arfordir Morgannwg a Sir Benfro.[[cite:f10c-lewis-llansteffan]]",
         "## Pentref wrth y traeth",
-        "Islaw’r castell gorweddai un o bentrefi mwyaf dymunol y sir. Yn 1849 roedd 1,253 o bobl a 5,000 erw yn y plwyf, "
+        "Islaw’r castell gorweddai un o bentrefi mwyaf dymunol y sir. Yn 1841 roedd 1,253 o bobl a 5,000 erw yn y plwyf, "
         "hanner ohonynt yn dir âr, ac roedd ei diroedd comin wedi’u cau dan ddeddf 1807. Safai Plas Llansteffan mewn parc "
         "coediog cyfoethog â lawnt yn goleddfu i lawr at Dywi, ac mewn cornel dawel o’r plwyf roedd Laques, hen gartref "
         "teulu Lloyd.[[cite:f10c-lewis-llansteffan]]",
@@ -1492,7 +1492,7 @@ ADD["town:town-llangeitho"] = dict(
         "He died on 16 October 1790 and was buried at Llangeitho on 20 October, aged seventy-seven by the parish "
         "register. A plain stone to his memory was fixed to the outside wall of the church where he lies.[[cite:f10c-dwb-rowland,f10c-lewis-llangeitho]]",
         "## The Parish by the Aeron",
-        "The village that Rowland made famous was a farming parish in a lovely valley. In 1849 Llangeitho had 431 "
+        "The village that Rowland made famous was a farming parish in a lovely valley. In 1841 Llangeitho had 431 "
         "people and about 3,000 acres, two-thirds of them ploughland, with oak and ash woods, and most of its farmers "
         "owned the land they worked. Barley and oats were the chief crops, and fairs were held five times a year.[[cite:f10c-lewis-llangeitho]]",
         'The fairs fell on 14 March, 7 May, 4 August and 9 October, and on the first Monday after 12 November, and the old mansions of Cwrt Mawr and Parkea stood in the parish.[[cite:f10c-lewis-llangeitho]]',
@@ -1533,7 +1533,7 @@ ADD["town:town-llangeitho"] = dict(
         "Bu farw ar 16 Hydref 1790 a’i gladdu yn Llangeitho ar 20 Hydref, yn saith deg saith oed yn ôl cofrestr y plwyf. "
         "Gosodwyd carreg blaen er cof amdano ar fur allanol yr eglwys lle mae’n gorwedd.[[cite:f10c-dwb-rowland,f10c-lewis-llangeitho]]",
         "## Y plwyf ar lan Aeron",
-        "Plwyf ffermio mewn dyffryn hyfryd oedd y pentref a wnaeth Rowland yn enwog. Yn 1849 roedd 431 o bobl a thua 3,000 "
+        "Plwyf ffermio mewn dyffryn hyfryd oedd y pentref a wnaeth Rowland yn enwog. Yn 1841 roedd 431 o bobl a thua 3,000 "
         "erw yn Llangeitho, dwy ran o dair yn dir âr, gyda choed derw ac onn, ac roedd y rhan fwyaf o’i ffermwyr yn berchen "
         "ar y tir a weithient. Haidd a cheirch oedd y prif gnydau, a chynhelid ffeiriau bum gwaith y flwyddyn.[[cite:f10c-lewis-llangeitho]]",
         'Cynhelid y ffeiriau ar 14 Mawrth, 7 Mai, 4 Awst a 9 Hydref, ac ar y dydd Llun cyntaf wedi 12 Tachwedd, a safai hen blastai Cwrt Mawr a Parkea yn y plwyf.[[cite:f10c-lewis-llangeitho]]',

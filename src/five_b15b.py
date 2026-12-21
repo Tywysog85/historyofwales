@@ -176,7 +176,7 @@ ADD["person:cawrdaf"] = dict(
         "that stands today was raised in the fourteenth century on the site of an earlier one, and stones at the west end of the "
         "nave floor are said to be the footings of a church of the thirteenth century. In the late fifteenth century it was "
         "lengthened to the east, and early in the sixteenth century a large north aisle was added.[[cite:f15b-cadw-abererch]]",
-        "When Samuel Lewis described it in 1849, Abererch was a parish of 1,613 people by the sea, near the mouth of the river Erch "
+        "When Samuel Lewis described it in 1849, Abererch was a parish of 1,613 people (from the census of 1841) by the sea, near the mouth of the river Erch "
         "from which it took its name, a mile and a half from Pwllheli. He called the church of Saint Cawrdaf an ancient and spacious "
         "building, twenty-six yards long and thirteen broad, with a nave, a north aisle and a chancel, and its two east windows were "
         "rich with tracery and coloured glass.[[cite:f15b-lewis-abererch]]",
@@ -210,7 +210,7 @@ ADD["person:cawrdaf"] = dict(
         "heddiw yn y bedwaredd ganrif ar ddeg ar safle un cynharach, a dywedir mai sylfeini eglwys o’r drydedd ganrif ar ddeg yw’r "
         "cerrig ym mhen gorllewinol llawr y corff. Ddiwedd y bymthegfed ganrif fe’i hestynnwyd tua’r dwyrain, a dechrau’r unfed ganrif "
         "ar bymtheg ychwanegwyd ystlys ogleddol fawr.[[cite:f15b-cadw-abererch]]",
-        "Pan ddisgrifiodd Samuel Lewis y lle yn 1849, plwyf o 1,613 o bobl ar lan y môr oedd Abererch, ger aber afon Erch a roes ei "
+        "Pan ddisgrifiodd Samuel Lewis y lle yn 1849, plwyf o 1,613 o bobl (yn ôl cyfrifiad 1841) ar lan y môr oedd Abererch, ger aber afon Erch a roes ei "
         "henw iddo, filltir a hanner o Bwllheli. Galwodd eglwys Sant Cawrdaf yn adeilad hynafol ac eang, chwe llath ar hugain o hyd a "
         "thair ar ddeg o led, gyda chorff, ystlys ogleddol a changell, ac roedd ei dwy ffenestr ddwyreiniol yn gyfoethog o rwyllwaith "
         "a gwydr lliw.[[cite:f15b-lewis-abererch]]",
@@ -1021,7 +1021,7 @@ ADD["person:nidan"] = dict(
     en=[
         "## A Church of Beddgelert",
         "While the calendars of Wales and of Aberdeen kept Nidan’s day, his church in Môn lived on through the centuries. Samuel "
-        "Lewis, writing in 1849, describes Llanidan as a parish of 1,370 people on the western shore of the Menai, seven miles from "
+        "Lewis, writing in 1849, describes Llanidan as a parish of 1,370 people (from the census of 1841) on the western shore of the Menai, seven miles from "
         "Bangor. Its people quarried and burnt limestone, much of it shipped along the coast to Liverpool, and fairs were held at "
         "Bryn Siencyn near the strait. The parish covered some 4,000 acres of well-farmed land, and from Llanidan Hall, the home of Lord "
         "Boston, there were fine views across the water.[[cite:f15b-lewis-llanidan]]",
@@ -1056,7 +1056,7 @@ ADD["person:nidan"] = dict(
     cy=[
         "## Eglwys i Feddgelert",
         "Tra cadwai calendrau Cymru ac Aberdeen ddydd Nidan, parhaodd ei eglwys ym Môn i fyw drwy’r canrifoedd. Mae Samuel Lewis, yn "
-        "ysgrifennu yn 1849, yn disgrifio Llanidan fel plwyf o 1,370 o bobl ar lan orllewinol y Fenai, saith milltir o Fangor. Cloddiai "
+        "ysgrifennu yn 1849, yn disgrifio Llanidan fel plwyf o 1,370 o bobl (yn ôl cyfrifiad 1841) ar lan orllewinol y Fenai, saith milltir o Fangor. Cloddiai "
         "a llosgai ei phobl galchfaen, a llawer ohono’n cael ei gludo ar hyd yr arfordir i Lerpwl, a chynhelid ffeiriau ym Mrynsiencyn "
         "ger y culfor. Roedd y plwyf yn ymestyn dros ryw 4,000 o erwau o dir wedi’i ffermio’n dda, ac o Blas Llanidan, cartref yr Arglwydd "
         "Boston, roedd golygfeydd braf dros y dŵr.[[cite:f15b-lewis-llanidan]]",

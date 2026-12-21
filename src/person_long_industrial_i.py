@@ -49,7 +49,7 @@ CITES["dv-aber-stephens"] = src("Aberystwyth University", "Prifysgol Aberystwyth
 CITES["dv-lsw-stephens"] = src("Learned Society of Wales", "Cymdeithas Ddysgedig Cymru", "Professor Meic Stephens",
     "Learned Society of Wales, its fellows", "Cymdeithas Ddysgedig Cymru, ei chymrodyr",
     "Professor Meic Stephens, Fellow of the Society, writer, editor and teacher of the literature of Wales; died in Cardiff on 2 July 2018, aged seventy-nine.",
-    "Yr Athro Meic Stephens, Cymrawd y Gymdeithas, awdur, golygydd ac athro llenyddiaeth Cymru; bu farw yng Nghaerdydd ar 2 Gorffennaf 2018, yn naw a thrigain oed.",
+    "Yr Athro Meic Stephens, Cymrawd y Gymdeithas, awdur, golygydd ac athro llenyddiaeth Cymru; bu farw yng Nghaerdydd ar 2 Gorffennaf 2018, yn 79 oed.",
     url="https://www.learnedsociety.wales/fellow/meic-stephens/")
 CITES["dv-guardian-stephens"] = src("The Guardian, 2018", "The Guardian, 2018", "Meic Stephens obituary",
     "Sam Adams, The Guardian, 5 July 2018", "Sam Adams, The Guardian, 5 Gorffennaf 2018",
@@ -176,7 +176,7 @@ LONG["meic-stephens"] = dict(
         "Yn 1967 daeth yn gyfarwyddwr llenyddiaeth Cyngor Celfyddydau Cymru, ac am dair blynedd ar hugain, hyd 1990, bu’n helpu awduron, cylchgronau a chyhoeddwyr yn Gymraeg ac yn Saesneg ledled y wlad.[[cite:dv-dwb-stephens,dv-guardian-stephens]]",
         "Ei gamp fwyaf oedd The Oxford Companion to the Literature of Wales, a olygodd ac a ymddangosodd yn 1986: cyfrol gyfeirio fawr am awduron, llyfrau a thraddodiadau Cymru dros bymtheg canrif. Daeth allan yn ddiweddarach mewn argraffiad newydd fel The New Companion to the Literature of Wales.[[cite:dv-guardian-stephens,dv-aber-stephens]] Yn ddiweddarach bu’n dysgu ym Mhrifysgol Morgannwg, lle daeth yn athro, ac fe’i gwnaed yn Gymrawd Cymdeithas Ddysgedig Cymru.[[cite:dv-lsw-stephens,dv-aber-stephens]]",
         "## Ei gofeb",
-        "Bu farw Meic Stephens yng Nghaerdydd ar 2 Gorffennaf 2018, yn naw a thrigain oed.[[cite:dv-dwb-stephens,dv-lsw-stephens]] Galwodd The Guardian ef yn un o ffigurau mwyaf cynhyrchiol a dylanwadol llên Cymru.[[cite:dv-guardian-stephens]]",
+        "Bu farw Meic Stephens yng Nghaerdydd ar 2 Gorffennaf 2018, yn 79 oed.[[cite:dv-dwb-stephens,dv-lsw-stephens]] Galwodd The Guardian ef yn un o ffigurau mwyaf cynhyrchiol a dylanwadol llên Cymru.[[cite:dv-guardian-stephens]]",
         "Mae ei silffoedd llyfrau’n un gofeb. Mae’r llall yn sefyll wrth y ffordd yn Llanrhystud, yn goch a gwyn, wedi’i phaentio’n ffres gan bobl na chwrddon nhw ag ef erioed. Pan fwriwyd y wal i lawr ym mis Ebrill 2019, fe’i hailgodwyd gan wirfoddolwyr drannoeth, ac o fewn wythnosau roedd mwy na chant o gopïau o’i ddau air wedi’u paentio ledled Cymru a thu hwnt.[[cite:pcw-cofiwch]] Adroddir hanes y wal, a’r cymoedd a foddwyd y tu ôl iddi, yn fy stori hir Dŵr a’r cymoedd a foddwyd.[[cite:pcw-cofiwch]]",
     ],
     refs=[

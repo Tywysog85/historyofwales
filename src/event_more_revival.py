@@ -242,7 +242,7 @@ ADD["Charts of the Welsh coast"] = dict(en=[
     "By the middle of the eighteenth century Lewis Morris was the highest authority on the Welsh language, acknowledged as such in Wales and beyond.[[cite:pt-lmorris-dwb]] Following John Davies of Mallwyd and Edward Lhuyd, he planned a larger Welsh dictionary and gathered old manuscripts to study the language scientifically. He finished a dictionary of Welsh place-names in 1757, and its first part was published in 1878.[[cite:pt-lmorris-dwb]] His own press printed Tlysau o’r Hen Oesoedd in 1753.[[cite:pt-lmorris-dwb]]",
     "## Poet and friend of poets",
     "Morris loved the old poetry in cynghanedd, and wrote a cywydd as early as 1720. His greatest gift to Welsh literature was his success, and that of his circle, in bringing it back to life.[[cite:pt-lmorris-dwb]] With his brothers Richard and William he stood at the heart of that circle of poets and scholars.[[cite:pt-lmorris-dwb]] He is best remembered as a poet for his penillion in praise of Meirionnydd, and his poems appeared in Diddanwch Teuluaidd in 1763.[[cite:pt-lmorris-dwb]]",
-    "He gave Welsh writers untiring support all his life, advising them and improving their work.[[cite:pt-lmorris-dwb]] Many volumes of his manuscripts are kept in the British Museum and the National Library of Wales.[[cite:pt-lmorris-dwb]]",
+    "He gave Welsh writers untiring support all his life, advising them and improving their work.[[cite:pt-lmorris-dwb]] Many volumes of his manuscripts are kept in the British Library and the National Library of Wales.[[cite:pt-lmorris-dwb]]",
 ], cy=[
     "## Bachgen o Fôn",
     "Ganed Lewis Morris, mab hynaf Morris ap Rhisiart Morris, yn 1701 ym mhlwyf Llanfihangel Tre’r Beirdd, Môn.[[cite:pt-lmorris-dwb]] Fel ei frodyr dysgodd grefft ei dad, ac yn ôl ei eiriau ei hun ychydig o ysgol a gafodd, er bod ei gamp yn awgrymu fel arall.[[cite:g12-dwb-lmorris]] Yn ei ugeiniau, yn byw gyda’i rieni, gweithiodd fel tirfesurydd i deulu Meyrick, Bodorgan, ac yn 1729 daeth yn ‘searcher’ i’r Tollau ym Miwmares a Chaergybi.[[cite:pt-lmorris-dwb]]",
@@ -254,7 +254,7 @@ ADD["Charts of the Welsh coast"] = dict(en=[
     "Erbyn canol y ddeunawfed ganrif Lewis Morris oedd yr awdurdod pennaf ar y Gymraeg, a chydnabyddid hynny yng Nghymru a thu hwnt.[[cite:pt-lmorris-dwb]] Gan ddilyn John Davies, Mallwyd, ac Edward Lhuyd, cynlluniodd eiriadur Cymraeg helaethach a chasglu hen lawysgrifau i astudio’r iaith yn wyddonol. Gorffennodd eiriadur o enwau lleoedd Cymru yn 1757, a chyhoeddwyd ei ran gyntaf yn 1878.[[cite:pt-lmorris-dwb]] Argraffodd ei wasg ei hun Tlysau o’r Hen Oesoedd yn 1753.[[cite:pt-lmorris-dwb]]",
     "## Bardd a chyfaill beirdd",
     "Carai Morris yr hen farddoniaeth gynganeddol, ac ysgrifennodd gywydd mor gynnar ag 1720. Ei rodd fwyaf i lenyddiaeth Gymraeg oedd ei lwyddiant, a llwyddiant ei gylch, yn ei hadfywio.[[cite:pt-lmorris-dwb]] Gyda’i frodyr Richard a William safai yng nghanol y cylch hwnnw o feirdd ac ysgolheigion.[[cite:pt-lmorris-dwb]] Fe’i cofir orau fel bardd am ei benillion i glod Meirionnydd, ac ymddangosodd ei gerddi yn Diddanwch Teuluaidd yn 1763.[[cite:pt-lmorris-dwb]]",
-    "Rhoddodd gefnogaeth ddiflino i lenorion Cymraeg ar hyd ei oes, gan eu cynghori a gwella eu gwaith.[[cite:pt-lmorris-dwb]] Cedwir llawer cyfrol o’i lawysgrifau yn yr Amgueddfa Brydeinig a’r Llyfrgell Genedlaethol.[[cite:pt-lmorris-dwb]]",
+    "Rhoddodd gefnogaeth ddiflino i lenorion Cymraeg ar hyd ei oes, gan eu cynghori a gwella eu gwaith.[[cite:pt-lmorris-dwb]] Cedwir llawer cyfrol o’i lawysgrifau yn y Llyfrgell Brydeinig a’r Llyfrgell Genedlaethol.[[cite:pt-lmorris-dwb]]",
 ])
 
 # ---------------------------------------------------------------- The Cymmrodorion
@@ -519,7 +519,7 @@ ADD["The Corwen eisteddfod"] = dict(en=[
     "## The Myvyrian Archaiology",
     "In 1798 a grand plan was made to publish the whole contents of the old manuscripts, and in 1801 came two large volumes of The Myvyrian Archaiology of Wales, with the poems of the Cynfeirdd and the Gogynfeirdd and the Bruts; a third followed in 1807.[[cite:pv-myfyr-dwb]] Owain Myfyr paid copyists to gather a fairly full collection of the works of the cywyddwyr, and he paid the costs of publishing, spending thousands of pounds.[[cite:pv-myfyr-dwb]]",
     "## A great benefactor",
-    "Owain Myfyr must be ranked among the chief benefactors of Welsh scholarship, and the great work of the years 1789 to 1807 would not have been possible without his generosity.[[cite:pv-myfyr-dwb]] His manuscripts and papers are kept in the British Museum.[[cite:pv-myfyr-dwb]]",
+    "Owain Myfyr must be ranked among the chief benefactors of Welsh scholarship, and the great work of the years 1789 to 1807 would not have been possible without his generosity.[[cite:pv-myfyr-dwb]] His manuscripts and papers are kept in the British Library.[[cite:pv-myfyr-dwb]]",
 ], cy=[
     "## Bro Glyndŵr",
     "Hanai Owain Glyndŵr o bentref ger Corwen, a bob blwyddyn fe’i cofir ar 16 Medi.[[cite:g12-newales-statue]] Er 2007 mae cerflun mawr o Owain yn carlamu ar ei farch arfog, gan y cerflunydd Colin Spofforth, yn sefyll ar sgwâr y dref.[[cite:g12-newales-statue]]",
@@ -530,7 +530,7 @@ ADD["The Corwen eisteddfod"] = dict(en=[
     "## The Myvyrian Archaiology",
     "Yn 1798 lluniwyd cynllun mawreddog i gyhoeddi holl gynnwys yr hen lawysgrifau, ac yn 1801 daeth dwy gyfrol fawr The Myvyrian Archaiology of Wales, gyda gwaith y Cynfeirdd a’r Gogynfeirdd a’r Brutiau; dilynodd trydedd gyfrol yn 1807.[[cite:pv-myfyr-dwb]] Talodd Owain Myfyr i gopïwyr am gasglu gweithiau’r cywyddwyr yn weddol gyflawn, ac ef a dalai gostau’r cyhoeddi, gan wario miloedd o bunnoedd.[[cite:pv-myfyr-dwb]]",
     "## Cymwynaswr mawr",
-    "Rhaid cyfrif Owain Myfyr ymhlith prif gymwynaswyr ysgolheictod Cymraeg, ac ni fyddai gwaith mawr y blynyddoedd 1789 hyd 1807 wedi bod yn bosibl heb ei haelioni.[[cite:pv-myfyr-dwb]] Cedwir ei lawysgrifau a’i bapurau yn yr Amgueddfa Brydeinig.[[cite:pv-myfyr-dwb]]",
+    "Rhaid cyfrif Owain Myfyr ymhlith prif gymwynaswyr ysgolheictod Cymraeg, ac ni fyddai gwaith mawr y blynyddoedd 1789 hyd 1807 wedi bod yn bosibl heb ei haelioni.[[cite:pv-myfyr-dwb]] Cedwir ei lawysgrifau a’i bapurau yn y Llyfrgell Brydeinig.[[cite:pv-myfyr-dwb]]",
 ])
 
 # ---------------------------------------------------------------- The first Gorsedd

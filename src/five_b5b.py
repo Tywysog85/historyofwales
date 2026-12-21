@@ -339,7 +339,7 @@ ADD["place:llanfairpwll"] = dict(
     en=[
         "## A parish of quarries and chapels",
         "Before the tailor’s long name ever went up on the station, Llanfairpwll was a small parish on the Menai shore. "
-        "When Samuel Lewis described it in 1849 it had 617 people on 745 acres. They worked partly on the land and partly "
+        "When Samuel Lewis described it in 1849 it had 617 people (from the census of 1841) on 745 acres. They worked partly on the land and partly "
         "in large quarries of a hard, fine-grained schist, which was shipped from a good wharf on the "
         "strait.[[cite:t3a-lewis-llanfairpwll]]",
         "The village had chapels of the Calvinistic Methodists, the Wesleyan Methodists and the Independents, each with "
@@ -377,7 +377,7 @@ ADD["place:llanfairpwll"] = dict(
     cy=[
         "## Plwyf o chwareli a chapeli",
         "Cyn i enw hir y teiliwr fynd i fyny ar yr orsaf erioed, plwyf bach ar lan y Fenai oedd Llanfairpwll. Pan "
-        "ddisgrifiodd Samuel Lewis ef yn 1849 roedd ynddo 617 o bobl ar 745 erw. Gweithient yn rhannol ar y tir ac yn "
+        "ddisgrifiodd Samuel Lewis ef yn 1849 roedd ynddo 617 o bobl (yn ôl cyfrifiad 1841) ar 745 erw. Gweithient yn rhannol ar y tir ac yn "
         "rhannol mewn chwareli mawr o sgist caled, mân, a gludid o lanfa dda ar y "
         "culfor.[[cite:t3a-lewis-llanfairpwll]]",
         "Roedd gan y pentref gapeli’r Methodistiaid Calfinaidd, y Wesleaid a’r Annibynwyr, pob un â’i ysgol Sul ei hun, "

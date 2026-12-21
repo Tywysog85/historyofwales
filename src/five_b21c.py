@@ -1350,7 +1350,7 @@ ADD["place:llanystumdwy"] = dict(
         "Samuel Lewis gave it as ‘the church on the windings of the river Dwy’; ystum is a bend or a curve, and another "
         "old writer read the name as the shape made by two rivers.[[cite:t3a-morgan-llanystumdwy,f13b-lewis-llanyst]]",
         "When Samuel Lewis described the parish in 1849, it held 1,241 "
-        "people on about 6,200 acres. He found the village small but very pretty, in a fine vale watered by the Dwy, "
+        "people (from the census of 1841) on about 6,200 acres. He found the village small but very pretty, in a fine vale watered by the Dwy, "
         "the largest river in that part of the county, which was crossed by a bridge of three arches. A fair was held "
         "there every 17 April.[[cite:f13b-lewis-llanyst]]",
         "## Sir Hywel of the Axe",
@@ -1386,7 +1386,7 @@ ADD["place:llanystumdwy"] = dict(
         "Rhoddodd Samuel Lewis ef fel ‘yr eglwys ar droeon afon Dwy’; tro neu gromlin yw ystum, a darllenodd hen awdur "
         "arall yr enw fel y siâp a wna dwy afon.[[cite:t3a-morgan-llanystumdwy,f13b-lewis-llanyst]]",
         "Pan ddisgrifiodd Samuel Lewis y plwyf yn 1849, roedd ynddo 1,241 o "
-        "bobl ar tua 6,200 erw. Cafodd y pentref yn fach ond yn dlws iawn, mewn dyffryn hardd a ddyfrheir gan y Ddwy, "
+        "bobl (yn ôl cyfrifiad 1841) ar tua 6,200 erw. Cafodd y pentref yn fach ond yn dlws iawn, mewn dyffryn hardd a ddyfrheir gan y Ddwy, "
         "afon fwyaf y rhan honno o’r sir, a phont o dri bwa drosti. Cynhelid ffair yno bob 17 Ebrill.[[cite:f13b-lewis-llanyst]]",
         "## Syr Hywel y Fwyall",
         "Cofnododd Lewis hen dai’r plwyf hefyd. Un oedd Plas Hen, hen gartref, meddai, Syr Hywel y Fwyall, a aeth gyda’r "
