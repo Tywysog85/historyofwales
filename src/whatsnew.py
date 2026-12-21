@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-21", "Three More Castles: Plas Baglan, Prestatyn and Rudbaxton Rath", "Tri Chastell Arall: Plas Baglan, Prestatyn a Rhath Rudbaxton",
+     "Five-minute reads in English and Cymraeg: Plas Baglan above Port Talbot, the stone court of the lords of Afan, heirs of Iestyn ap Gwrgant; Prestatyn Castle in Tegeingl, destroyed by Owain Gwynedd, Cadwaladr and the Lord Rhys at the end of 1167; and Rudbaxton Rath near Haverfordwest, the best preserved of the raths of Pembrokeshire.",
+     "Darlleniadau pum munud yn Saesneg a Chymraeg: Plas Baglan uwchben Port Talbot, llys carreg arglwyddi Afan, etifeddion Iestyn ap Gwrgant; Castell Prestatyn yn Nhegeingl, a ddinistriwyd gan Owain Gwynedd, Cadwaladr a’r Arglwydd Rhys ddiwedd 1167; a Rhath Rudbaxton ger Hwlffordd, y gorau ei chyflwr o rathau Sir Benfro.",
+     "place-plas-baglan.html"),
     ("2026-12-21", "Caldey Island", "Ynys Bŷr",
      "A new page on Caldey, Ynys Bŷr: the island of Pyr and Samson, the Caldey Stone, the priory with its leaning spire, and the monks who still live there.",
      "Tudalen newydd am Ynys Bŷr: ynys Pyr a Samson, Carreg Ynys Bŷr, y priordy a’i feindwr gwyrgam, a’r mynaich sy’n byw yno o hyd.",
@@ -3713,6 +3717,7 @@ NEWS.sort(key=lambda n: n[0], reverse=True)
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "place-plas-baglan.html": ['places/plas-baglan', 'places/prestatyn-castle', 'places/rudbaxton-rath'],
     "2026-12-17|place-hendy-castle.html": ['places/hendy-castle', 'people/gredifael'],
     "2026-12-17|person-saints-of-gower-and-glamorgan.html": ['people/saints-of-gower-and-glamorgan', 'people/saints-of-cardiff-and-gwent', 'people/saints-of-north-pembrokeshire', 'people/saints-of-dyffryn-clwyd', 'people/saints-of-llandeilo-fawr'],
     '2026-12-16|person-nansi-richards.html': ['people/cledwyn-hughes', 'people/nansi-richards', 'people/wynford-vaughan-thomas', 'people/owain-ap-cadwgan', 'places/plas-newydd-anglesey', 'places/aberconwy-house'],
