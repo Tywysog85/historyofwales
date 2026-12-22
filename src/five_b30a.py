@@ -192,7 +192,7 @@ ADD["person:buddug"] = dict(
         "Silwriaid, ac i Suetonius Paulinus, a ddaeth ar ôl Veranius, eu gadael yn llonydd am gyfnod a throi tua’r "
         "gogledd.[[cite:f28a-lloyd-didius]]",
         "Felly paratôdd Paulinus i ymosod ar Fôn, a oedd â phoblogaeth fawr ei hun ac a oedd yn hafan i ffoaduriaid. Mae "
-        "cyfieithydd Tacitus yn nodi bod ei bencadlys yn rhaid ei fod yng Nghaer, caer Deva.[[cite:b3a-tac14-veranius]] Mae Lloyd "
+        "cyfieithydd Tacitus yn nodi bod rhaid mai yng Nghaer, caer Deva, yr oedd ei bencadlys.[[cite:b3a-tac14-veranius]] Mae Lloyd "
         "yn adrodd sut yr adeiladodd gychod gwaelod gwastad i’r llengfilwyr tra nofiai’r marchoglu eu meirch ar draws, ac ar yr "
         "union adeg honno y daeth y newydd am wrthryfel yr Iceni.[[cite:g43-lloyd-mona]]",
         "## Y wers a ddysgodd Rhufain",
@@ -1233,8 +1233,7 @@ ADD["person:bleddyn-ap-cynfyn"] = dict(
         "leading poets of the day sang his praises, the prose romances of the time keep the memory of his power in central "
         "Wales, and he was buried in the mother church of Powys, St Tysilio’s at Meifod.[[cite:pm-madogm-dwb]]",
         "Mathrafal itself, beside the Banwy, was ranked with Aberffraw and Dinefwr as one of the three royal seats of Wales, "
-        "and its banks and ditches may belong to the tenth or eleventh century, the very age of Bleddyn.[[cite:g06-castlewales-mathrafal]] "
-        "From that court the line of the mildest of kings ruled Powys until the fourteenth century.",
+        "and its banks and ditches may belong to the tenth or eleventh century, the very age of Bleddyn.[[cite:g06-castlewales-mathrafal]]",
     ],
     cy=[
         "## Croniclydd Llanbadarn",
@@ -1260,8 +1259,7 @@ ADD["person:bleddyn-ap-cynfyn"] = dict(
         "rhyddiaith y cyfnod yn cadw cof am ei rym yng nghanolbarth Cymru, a chladdwyd ef ym mam-eglwys Powys, eglwys Sant Tysilio "
         "ym Meifod.[[cite:pm-madogm-dwb]]",
         "Rhestrid Mathrafal ei hun, ar lan y Banwy, gydag Aberffraw a Dinefwr yn un o dri llys brenhinol Cymru, a gall ei gloddiau a’i "
-        "ffosydd berthyn i’r ddegfed neu’r unfed ganrif ar ddeg, union oes Bleddyn.[[cite:g06-castlewales-mathrafal]] O’r llys hwnnw "
-        "bu llinach y mwynaf o frenhinoedd yn llywodraethu Powys hyd y bedwaredd ganrif ar ddeg.",
+        "ffosydd berthyn i’r ddegfed neu’r unfed ganrif ar ddeg, union oes Bleddyn.[[cite:g06-castlewales-mathrafal]]",
     ],
 )
 

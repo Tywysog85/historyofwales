@@ -824,7 +824,7 @@ ADD["battle:severn632"] = dict(
 ADD["person:asa"] = dict(
     en=[
         "## Kin of the Saints of the North",
-        "That north door remembers the master; Asa’s own family takes us back to the North. His grandfather Pabo, the Pillar "
+        "That north door remembers the master; Asa’s own family came from the North. His grandfather Pabo, the Pillar "
         "of Prydyn, came into Wales after he had been worsted by the Picts, and Cyngen, king of Powys, welcomed him and gave "
         "him land.[[cite:f22a-lbs-asaph]]",
         "Asa was a nephew of Saint Dunawd, founder of the monastery of Bangor on Dee, where his father Sawyl was also a member, "
@@ -859,7 +859,7 @@ ADD["person:asa"] = dict(
     ],
     cy=[
         "## Perthynas i saint y Gogledd",
-        "Mae’r drws gogleddol hwnnw’n cofio’r athro; mae teulu Asa ei hun yn ein dwyn yn ôl i’r Gogledd. Daeth ei daid Pabo, "
+        "Mae’r drws gogleddol hwnnw’n cofio’r athro; o’r Gogledd y daeth teulu Asa ei hun. Daeth ei daid Pabo, "
         "Post Prydyn, i Gymru wedi iddo gael ei drechu gan y Pictiaid, a chroesawodd Cyngen, brenin Powys, ef a rhoi tir "
         "iddo.[[cite:f22a-lbs-asaph]]",
         "Nai oedd Asa i Sant Dunawd, sefydlydd mynachlog Bangor Is-coed, lle’r oedd ei dad Sawyl yn aelod hefyd, a chefnder i "

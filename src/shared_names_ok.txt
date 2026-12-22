@@ -16,3 +16,4 @@ en/long-reads/gesail-gyfarch-stone.html /en/people/william-herbert
 en/places/carn-ingli.html /en/places/newport-castle-pembrokeshire
 en/long-reads/cosmeston-lost-village.html /en/people/william-herbert-earl-of-pembroke
 en/long-reads/vaughans-of-corsygedol.html /en/people/william-herbert
+en/places/cantref-penweddig.html /en/people/sulien

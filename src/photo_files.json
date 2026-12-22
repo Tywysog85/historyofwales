@@ -1484,6 +1484,11 @@
 640,
 428
 ],
+"Bedd Taliesin - geograph.org.uk - 7147435.jpg": [
+"bedd-taliesin-geograph-org-uk-7147435-a4abde",
+330,
+160
+],
 "Bedd_Gwenallt.jpg": [
 "bedd-gwenallt-5e5de7",
 712,
@@ -2238,11 +2243,6 @@
 "caer-gai-llanuwchllyn-plasty-o-r-17g-y-t-094237",
 1280,
 879
-],
-"Caer Gai, Llanuwchllyn, Plasty o'r 17g y tu fewn i gaer Rhufeinig; a grade II* important mid C17 gentry house withing a Roman fort (Caer Gai); Eryri National Park 02.jpg": [
-"caer-gai-llanuwchllyn-plasty-o-r-17g-y-t-593708",
-1280,
-960
 ],
 "Caer Leb - geograph.org.uk - 1003789.jpg": [
 "caer-leb-geograph-org-uk-1003789-9077bf",
@@ -3374,11 +3374,6 @@
 1280,
 960
 ],
-"Church of St Silin, Llansilin - geograph.org.uk - 3671458.jpg": [
-"church-of-st-silin-llansilin-geograph-or-d0a4ce",
-1280,
-960
-],
 "Church of St Stephen, Old Radnor (geograph 4933463).jpg": [
 "church-of-st-stephen-old-radnor-geograph-a9ac4b",
 500,
@@ -3798,16 +3793,6 @@
 "corbalengi-stone-geograph-org-uk-7368118-0431bd",
 1280,
 960
-],
-"Cors y Gedol 02360.jpg": [
-"cors-y-gedol-02360-a2fa15",
-1280,
-556
-],
-"Cors-y-Gedol Gatehouse - geograph.org.uk - 220369.jpg": [
-"cors-y-gedol-gatehouse-geograph-org-uk-2-1d413b",
-500,
-375
 ],
 "Corwen town centre - geograph.org.uk - 5786396.jpg": [
 "corwen-town-centre-geograph-org-uk-57863-abaff0",
@@ -4783,11 +4768,6 @@
 "eglwys-llanbeblig-caernarfon-geograph-or-99deb8",
 1280,
 960
-],
-"Eglwys Llanddwywe - geograph.org.uk - 220430.jpg": [
-"eglwys-llanddwywe-geograph-org-uk-220430-48d511",
-500,
-375
 ],
 "Eglwys Llanegwad, Llanegwad Church (geograph 6578976).jpg": [
 "eglwys-llanegwad-llanegwad-church-geogra-2a3f6f",
@@ -6358,6 +6338,11 @@
 "impression-of-llywelyn-ab-iorwerth-s-pri-b415f0",
 542,
 379
+],
+"In search of Bwrdd Arthur (2) - geograph.org.uk - 4157614.jpg": [
+"in-search-of-bwrdd-arthur-2-geograph-org-de4be5",
+960,
+535
 ],
 "Incised stone, Spittal - geograph.org.uk - 309735.jpg": [
 "incised-stone-spittal-geograph-org-uk-30-8f7b08",
@@ -8139,6 +8124,11 @@
 1280,
 960
 ],
+"Maenhir ger Tyle-pengam - Standing stone near Tyle-pengam - geograph.org.uk - 7467607.jpg": [
+"maenhir-ger-tyle-pengam-standing-stone-n-3ad547",
+960,
+720
+],
 "Maes D yr Eisteddfod 2026.jpg": [
 "maes-d-yr-eisteddfod-2026-3a35e7",
 1280,
@@ -8868,6 +8858,11 @@
 "monument-yvain-de-galles-6e866b",
 1280,
 960
+],
+"Morfa Bychan, Pendine - geograph.org.uk - 2312530.jpg": [
+"morfa-bychan-pendine-geograph-org-uk-231-ec3350",
+500,
+375
 ],
 "Morgan,Henry.jpg": [
 "morgan-henry-793812",
@@ -10508,6 +10503,11 @@
 "post-office-cross-keys-and-war-memorial-697516",
 1024,
 768
+],
+"Powis Castle, Welshpool - geograph.org.uk - 5814481.jpg": [
+"powis-castle-welshpool-geograph-org-uk-5-b1bc1c",
+1280,
+853
 ],
 "PowisCastle.jpg": [
 "powiscastle-789ebd",
@@ -13029,11 +13029,6 @@
 1280,
 960
 ],
-"Sycharth, Llansilin 01.JPG": [
-"sycharth-llansilin-01-32fb7b",
-1280,
-960
-],
 "Syr_Ifor_Williams,_yr_Ysgolhaig_Cymreig_(1564776).jpg": [
 "syr-ifor-williams-yr-ysgolhaig-cymreig-1-043d47",
 653,
@@ -14058,6 +14053,11 @@
 "tredegar-house-1-16984431737-961b59",
 1280,
 795
+],
+"Trees and Folly Tower - geograph.org.uk - 1997643.jpg": [
+"trees-and-folly-tower-geograph-org-uk-19-892c8b",
+500,
+667
 ],
 "Trefeca 1 (Cartrefi Cymru OME).jpg": [
 "trefeca-1-cartrefi-cymru-ome-d70e13",
@@ -15176,6 +15176,36 @@
 ],
 "Église Saint-Gouescat à Tréouergat, Finistère 01.JPG": [
 "glise-saint-gouescat-tr-ouergat-finist-r-230bcd",
+1280,
+960
+],
+"Caer Gai, Llanuwchllyn, Plasty o'r 17g y tu fewn i gaer Rhufeinig; a grade II* important mid C17 gentry house withing a Roman fort (Caer Gai); Eryri National Park 02.jpg": [
+"caer-gai-llanuwchllyn-plasty-o-r-17g-y-t-593708",
+1280,
+960
+],
+"Church of St Silin, Llansilin - geograph.org.uk - 3671458.jpg": [
+"church-of-st-silin-llansilin-geograph-or-d0a4ce",
+1280,
+960
+],
+"Cors y Gedol 02360.jpg": [
+"cors-y-gedol-02360-a2fa15",
+1280,
+556
+],
+"Cors-y-Gedol Gatehouse - geograph.org.uk - 220369.jpg": [
+"cors-y-gedol-gatehouse-geograph-org-uk-2-1d413b",
+500,
+375
+],
+"Eglwys Llanddwywe - geograph.org.uk - 220430.jpg": [
+"eglwys-llanddwywe-geograph-org-uk-220430-48d511",
+500,
+375
+],
+"Sycharth, Llansilin 01.JPG": [
+"sycharth-llansilin-01-32fb7b",
 1280,
 960
 ]

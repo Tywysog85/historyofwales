@@ -231,15 +231,11 @@ CITES["pxt-bar-tr"] = wp("Trepassey", "Trepassey",
     "Trepassey is a small fishing community on Trepassey Bay, at the south-eastern corner of the Avalon Peninsula in Newfoundland; Jacques Cartier passed through in 1536, and Portuguese explorers called it Rio das Rosas, the River of Roses; Bartholomew Roberts arrived there on 21 June 1720; on 28 June 1928 Amelia Earhart left Trepassey as a passenger aboard the Friendship and became the first woman to fly across the Atlantic.",
     "Cymuned bysgota fechan ar Fae Trepassey yw Trepassey, yng nghornel de-ddwyreiniol Penrhyn Avalon yn Newfoundland; aeth Jacques Cartier drwyddi yn 1536, a’i henw gan fforwyr Portiwgal oedd Rio das Rosas, Afon y Rhosod; cyrhaeddodd Bartholomew Roberts yno ar 21 Mehefin 1720; ar 28 Mehefin 1928 gadawodd Amelia Earhart Trepassey yn deithiwr ar y Friendship a hi oedd y fenyw gyntaf i hedfan ar draws yr Iwerydd.")
 ADD["barti-ddu"] = dict(en=[
-    "## Casnewydd Bach",
-    "His village of Casnewydd Bach, near Fishguard, remembers him with a stone memorial. Barti was born there in 1682, and he is believed to have been the most successful pirate of all, taking more than 400 ships.[[cite:g36-wo-barti]]",
-    "## From Newfoundland to Burry Port",
-    "In 1720 he sailed into a harbour in Newfoundland, and the crews of more than twenty ships there fled and left them to him. In 1928 Amelia Earhart became the first woman to cross the Atlantic by air, travelling as a passenger in the Friendship from Newfoundland to Burry Port. In 1932 she became the first woman to fly solo across the Atlantic.[[cite:g12-wo-barti,g03-bbc-earhart]]",
+    "## Trepassey, 1720",
+    "Captain Charles Johnson’s General History of the Pyrates, printed in London in 1724, names the Newfoundland harbour. Late in June 1720 Roberts came onto the Banks of Newfoundland and sailed into the harbour of Trepassey with his black colours flying, drums beating and trumpets sounding. There were twenty-two vessels in the harbour, and their men all left them and went ashore at the sight of him. He took a galley from Bristol there and mounted sixteen guns on her, and cruising out on the Banks in her he met nine or ten French ships. The best of them, a ship of sixteen guns, he kept for his own use, and his men named her the Fortune.[[cite:f15c-johnson-roberts]]",
 ], cy=[
-    "## Casnewydd Bach",
-    "Mae ei bentref, Casnewydd Bach, ger Abergwaun, yn ei gofio â chofeb garreg. Ganed Barti yno yn 1682, a chredir mai ef oedd y môr-leidr mwyaf llwyddiannus oll, gan gipio dros 400 o longau.[[cite:g36-wo-barti]]",
-    "## O Newfoundland i Borth Tywyn",
-    "Yn 1720 hwyliodd i mewn i harbwr yn Newfoundland, a ffodd criwiau dros ugain o longau oedd yno gan eu gadael iddo. Yn 1928 Amelia Earhart oedd y fenyw gyntaf i groesi’r Iwerydd yn yr awyr, yn deithiwr yn y Friendship o Newfoundland i Borth Tywyn. Yn 1932 hi oedd y fenyw gyntaf i hedfan ar ei phen ei hun ar draws yr Iwerydd.[[cite:g12-wo-barti,g03-bbc-earhart]]",
+    "## Trepassey, 1720",
+    "Mae General History of the Pyrates y Capten Charles Johnson, a argraffwyd yn Llundain yn 1724, yn enwi’r harbwr yn Newfoundland. Ddiwedd Mehefin 1720 daeth Roberts i Fanciau Newfoundland a hwylio i mewn i harbwr Trepassey â’i faner ddu’n chwifio, drymiau’n curo a thrwmpedau’n seinio. Roedd dau ar hugain o longau yn yr harbwr, a gadawodd eu gwŷr hwy i gyd a mynd i’r lan pan welsant ef. Cymerodd yno gali o Fryste a gosod un gwn ar bymtheg arni, ac wrth fordeithio ar y Banciau ynddi cyfarfu â naw neu ddeg o longau Ffrengig. Yr orau ohonynt, llong o un gwn ar bymtheg, a gadwodd at ei ddefnydd ei hun, a’i wŷr a’i henwodd yn Fortune.[[cite:f15c-johnson-roberts]]",
 ])
 
 # ---------------------------------------------------------------- Theophilus Evans

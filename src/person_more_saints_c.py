@@ -61,13 +61,13 @@ CITES["pxk-bro-mei"] = wp("Meifod", "Meifod",
 ADD["brochwel-ysgithrog"] = dict(en=[
     "## Where Pengwern stood",
     "No one knows for certain where on the hill of Shrewsbury Brochwel’s hall of Pengwern stood: some place it where the castle was later built, others on the site of old St Chad’s.[[cite:pxk-bro-dwb]]",
-    "## Meifod and Mathrafal",
-    "Meifod lay close by Mathrafal, the royal seat of Brochwel, and there his son Tysilio fled to the abbot Gwyddfarch and in time followed him as abbot. Its churchyard is unusually large, some nine acres, and may once have held a line of small churches. In 1156 a church of Mary was consecrated there, raised by Madog ap Maredudd, king of Powys, and inside is a tomb slab of about the ninth century, perhaps from a princely grave. In 2015 the National Eisteddfod came to Meifod, to the land of Brochwel.[[cite:g06-cadw-lb-meifod,g64-lbs-tysilio,g06-dailypost-eist2015]]",
+    "## Meifod",
+    "Brochwel made Meifod his summer home, and there his son Tysilio fled to the abbot Gwyddfarch and in time followed him as abbot. Its churchyard is unusually large, some nine acres, and may once have held a line of small churches. In 1156 a church of Mary was consecrated there, raised by Madog ap Maredudd, king of Powys, and inside is a tomb slab of about the ninth century, perhaps from a princely grave. In 2015 the National Eisteddfod came to Meifod, to the land of Brochwel.[[cite:g06-cadw-lb-meifod,g64-lbs-tysilio,g06-dailypost-eist2015]]",
 ], cy=[
     "## Lle safai Pengwern",
     "Ni ŵyr neb i sicrwydd ymhle ar fryn Amwythig y safai neuadd Pengwern Brochwel: mae rhai yn ei gosod lle codwyd y castell yn ddiweddarach, eraill ar safle hen eglwys St Chad.[[cite:pxk-bro-dwb]]",
-    "## Meifod a Mathrafal",
-    "Roedd Meifod yn agos at Fathrafal, llys brenhinol Brochwel, ac yno y ffodd ei fab Tysilio at yr abad Gwyddfarch a’i ddilyn yn abad maes o law. Mae ei mynwent yn anarferol o fawr, rhyw naw erw, ac efallai iddi ddal rhes o eglwysi bychain gynt. Yn 1156 cysegrwyd eglwys Fair yno, a godwyd gan Fadog ap Maredudd, brenin Powys, ac ynddi mae slab bedd o tua’r nawfed ganrif, o fedd tywysogaidd efallai. Yn 2015 daeth yr Eisteddfod Genedlaethol i Feifod, i dir Brochwel.[[cite:g06-cadw-lb-meifod,g64-lbs-tysilio,g06-dailypost-eist2015]]",
+    "## Meifod",
+    "Gwnaeth Brochwel Feifod yn gartref haf iddo, ac yno y ffodd ei fab Tysilio at yr abad Gwyddfarch a’i ddilyn yn abad maes o law. Mae ei mynwent yn anarferol o fawr, rhyw naw erw, ac efallai iddi ddal rhes o eglwysi bychain gynt. Yn 1156 cysegrwyd eglwys Fair yno, a godwyd gan Fadog ap Maredudd, brenin Powys, ac ynddi mae slab bedd o tua’r nawfed ganrif, o fedd tywysogaidd efallai. Yn 2015 daeth yr Eisteddfod Genedlaethol i Feifod, i dir Brochwel.[[cite:g06-cadw-lb-meifod,g64-lbs-tysilio,g06-dailypost-eist2015]]",
 ])
 
 # ---------------------------------------------------------------- Cynan Garwyn

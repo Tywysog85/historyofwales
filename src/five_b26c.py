@@ -1565,8 +1565,8 @@ ADD["person:cadell-ap-rhodri"] = dict(
         "mean that they were pressing on the royal houses that still held out in the south.[[cite:f26c-lloyd1-rhodri]]",
         "In Dyfed, Hyfaidd ap Bledri feared the new lords of Seisyllwg, and in Brycheiniog, Elise ap Tewdwr feared for his crown. With "
         "the kings of Glywysing and Gwent they placed themselves under the protection of Alfred of Wessex.[[cite:f26c-lloyd1-rhodri]]",
-        "Seisyllwg was the land from which Cadell faced them. In the end it was not war but marriage that joined Dyfed to his house: his "
-        "son Hywel married Elen, daughter of Llywarch ap Hyfaidd, the last king of the old line of Dyfed, who died in 904.[[cite:f26c-lloyd1-918]]",
+        "Seisyllwg was the land from which Cadell faced them. In the end it was not war but marriage, his "
+        "son Hywel’s to Elen, Llywarch’s daughter, that joined Dyfed to his house.[[cite:f26c-lloyd1-918]]",
         "## The Great Army in the West",
         "Cadell’s years were also the years of the last great Danish war in southern Britain. The army led by Haesten swept the south "
         "from 892 to 896, and Wales and its border have a large place in the record of its movements.[[cite:f26c-lloyd1-893]]",
@@ -1580,16 +1580,16 @@ ADD["person:cadell-ap-rhodri"] = dict(
         "Its seven commotes lay along the Teifi, the Cothi and the Tywi. Among them Maenor Deilo, the manor of Saint Teilo, ran along the "
         "river from Dinefwr to Llanwrda, so that the royal seat of Cadell’s house and Teilo’s great church at Llandeilo Fawr stood side "
         "by side.[[cite:f26c-lloyd1-ystrad]]",
-        "When Cadell died, Hywel and Clydog shared his kingdom between them by the custom of Wales. From that shared inheritance Hywel "
-        "built Deheubarth, from the Dyfi to the Tawe, and the house that Cadell founded began its long rule of the south.[[cite:f26c-lloyd1-918]]"],
+        "From the kingdom Cadell left, shared by the custom of Wales, Hywel "
+        "built Deheubarth, and the house that Cadell founded began its long rule of the south.[[cite:f26c-lloyd1-918]]"],
     cy=["## Y brenhinoedd a ofnai feibion Rhodri",
         "Gwaith diweddarach yw’r castell ar fryn Dinefwr, ond mewn blynyddoedd caled yr enillwyd y grym a sefydlodd Cadell yno. Ysgrifennodd "
         "Asser o Dyddewi, a oedd yn byw yn oes Cadell ei hun, fod meibion Rhodri’n cydweithio’n daer, a darllenodd J. E. Lloyd ei eiriau "
         "i olygu eu bod yn pwyso ar y tai brenhinol a ddaliai allan o hyd yn y de.[[cite:f26c-lloyd1-rhodri]]",
         "Yn Nyfed, ofnai Hyfaidd ap Bledri arglwyddi newydd Seisyllwg, ac ym Mrycheiniog ofnai Elise ap Tewdwr am ei goron. Gyda "
         "brenhinoedd Glywysing a Gwent rhoesant eu hunain dan nawdd Alffred o Wessex.[[cite:f26c-lloyd1-rhodri]]",
-        "O Seisyllwg yr wynebai Cadell hwy. Yn y diwedd nid rhyfel ond priodas a unodd Ddyfed â’i dŷ: priododd ei fab Hywel ag Elen, merch "
-        "Llywarch ap Hyfaidd, brenin olaf hen linach Dyfed, a fu farw yn 904.[[cite:f26c-lloyd1-918]]",
+        "O Seisyllwg yr wynebai Cadell hwy. Yn y diwedd nid rhyfel ond priodas a unodd Ddyfed â’i dŷ, sef priodas ei fab Hywel ag "
+        "Elen, merch Llywarch.[[cite:f26c-lloyd1-918]]",
         "## Y fyddin fawr yn y gorllewin",
         "Blynyddoedd Cadell hefyd oedd blynyddoedd y rhyfel mawr olaf â’r Daniaid yn ne Prydain. Ysgubodd y fyddin dan Haesten y de o 892 "
         "hyd 896, ac mae i Gymru a’i gororau le mawr yn hanes ei symudiadau.[[cite:f26c-lloyd1-893]]",
@@ -1602,8 +1602,8 @@ ADD["person:cadell-ap-rhodri"] = dict(
         "Gymro ef, am ei fforestydd trwchus, yn noddfa ddiogelaf gwŷr y de.[[cite:f26c-lloyd1-ystrad]]",
         "Gorweddai ei saith cwmwd ar hyd y Teifi, y Cothi a’r Tywi. Yn eu plith rhedai Maenor Deilo, maenor Sant Teilo, ar hyd yr afon o "
         "Ddinefwr i Lanwrda, fel bod llys brenhinol tŷ Cadell ac eglwys fawr Teilo yn Llandeilo Fawr yn sefyll ochr yn ochr.[[cite:f26c-lloyd1-ystrad]]",
-        "Pan fu farw Cadell, rhannodd Hywel a Chlydog ei deyrnas rhyngddynt yn ôl arfer Cymru. O’r etifeddiaeth rannedig honno adeiladodd "
-        "Hywel Ddeheubarth, o’r Ddyfi i’r Tawe, a dechreuodd y tŷ a sefydlodd Cadell ei deyrnasiad hir ar y de.[[cite:f26c-lloyd1-918]]"],
+        "O’r deyrnas a adawodd Cadell, a rannwyd yn ôl arfer Cymru, adeiladodd "
+        "Hywel Ddeheubarth, a dechreuodd y tŷ a sefydlodd Cadell ei deyrnasiad hir ar y de.[[cite:f26c-lloyd1-918]]"],
 )
 
 ADD["battle:buttington"] = dict(
