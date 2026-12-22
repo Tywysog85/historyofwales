@@ -117,7 +117,7 @@ LONG["martin-evans"] = dict(
         "From University College he moved to the Department of Genetics at Cambridge, where he worked with Matthew Kaufman. In 1981 he and Kaufman were the first to report that they had established embryonic stem cell lines from mice in the laboratory: cells that can grow into many kinds of cell in the body. Gail Martin in California independently reported mouse embryonic stem cells later that year.[[cite:g66-nobel-evans-bio,g66-nobel-evans-facts,g66-cardiff-evans-2017]]",
         "He went on to change these cells genetically and use them to breed mice that carried the changes. Building on this, scientists can now study human illnesses such as cystic fibrosis and breast cancer in mice and work towards new treatments.[[cite:g66-nobel-evans-facts,g66-nobel-evans-bio]]",
         "## Cardiff",
-        "In 1999 he came to Cardiff University as Professor of Mammalian Genetics and Director of its School of Biosciences, and he worked there until the end of 2007. In the New Year Honours of 2004, on his birthday, he was knighted for his work on stem cells.[[cite:g66-christs-evans,g66-bbc-evans-knighted]]",
+        "In 1999 he came to Cardiff University as Professor of Mammalian Genetics and Director of its School of Biosciences, and he worked there until the end of 2007. His knighthood of 2004, while he was at Cardiff, was for his work on stem cells.[[cite:g66-christs-evans,g66-bbc-evans-knighted]]",
         "In 2007, with Mario Capecchi and Oliver Smithies, he was awarded the Nobel Prize in Physiology or Medicine. Cardiff University inaugurated him as its President in 2009 and made him its Chancellor in 2012, and he was elected a Fellow of the Learned Society of Wales.[[cite:g66-christs-evans,g66-cardiff-evans-2017,g66-lsw-evans]]",
     ],
     cy=[
@@ -133,7 +133,7 @@ LONG["martin-evans"] = dict(
         "O Goleg y Brifysgol symudodd i’r Adran Geneteg yng Nghaergrawnt, lle bu’n gweithio gyda Matthew Kaufman. Yn 1981 ef a Kaufman oedd y cyntaf i adrodd eu bod wedi sefydlu llinellau o fôn-gelloedd embryonig o lygod yn y labordy: celloedd a all dyfu’n sawl math o gell yn y corff. Adroddodd Gail Martin yng Nghaliffornia, yn annibynnol, am fôn-gelloedd embryonig llygod yn ddiweddarach yr un flwyddyn.[[cite:g66-nobel-evans-bio,g66-nobel-evans-facts,g66-cardiff-evans-2017]]",
         "Aeth ymlaen i newid y celloedd hyn yn enetig a’u defnyddio i fridio llygod a gariai’r newidiadau. Gan adeiladu ar hyn, gall gwyddonwyr bellach astudio afiechydon dynol fel ffibrosis systig a chanser y fron mewn llygod a gweithio tuag at driniaethau newydd.[[cite:g66-nobel-evans-facts,g66-nobel-evans-bio]]",
         "## Caerdydd",
-        "Yn 1999 daeth i Brifysgol Caerdydd yn Athro Geneteg Mamalaidd ac yn Gyfarwyddwr ei Hysgol Biowyddorau, a bu’n gweithio yno hyd ddiwedd 2007. Yn Anrhydeddau’r Flwyddyn Newydd 2004, ar ei ben-blwydd, fe’i hurddwyd yn farchog am ei waith ar fôn-gelloedd.[[cite:g66-christs-evans,g66-bbc-evans-knighted]]",
+        "Yn 1999 daeth i Brifysgol Caerdydd yn Athro Geneteg Mamalaidd ac yn Gyfarwyddwr ei Hysgol Biowyddorau, a bu’n gweithio yno hyd ddiwedd 2007. Tra oedd yng Nghaerdydd, yn 2004, fe’i hurddwyd yn farchog am ei waith ar fôn-gelloedd.[[cite:g66-christs-evans,g66-bbc-evans-knighted]]",
         "Yn 2007, gyda Mario Capecchi ac Oliver Smithies, dyfarnwyd iddo Wobr Nobel mewn Ffisioleg neu Feddygaeth. Urddodd Prifysgol Caerdydd ef yn Llywydd yn 2009 a’i wneud yn Ganghellor yn 2012, ac fe’i hetholwyd yn Gymrawd Cymdeithas Ddysgedig Cymru.[[cite:g66-christs-evans,g66-cardiff-evans-2017,g66-lsw-evans]]",
     ],
     refs=[ENCYC],
@@ -300,7 +300,7 @@ LONG["rowan-williams"] = dict(
         "## Poet",
         "An accomplished poet and translator, he has published more than two dozen books and collections of articles, sermons and poetry.[[cite:g66-gresham-rwilliams,g66-gifford-rwilliams]]",
         "## Oystermouth",
-        "On leaving Canterbury he entered the House of Lords as Lord Williams of Oystermouth, in the City and County of Swansea, where he was born and schooled. From January 2013 he was the thirty-fifth Master of Magdalene College, Cambridge; he became Chancellor of the University of South Wales, was a founding Fellow of the Learned Society of Wales, and co-chaired the Independent Commission on the Constitutional Future of Wales.[[cite:g66-bbccy-rwilliams-lords,g66-aru-rwilliams,g66-bbc-rwilliams-2012,g66-lsw-rwilliams,g66-gov-commission-foreword]]",
+        "On leaving Canterbury he entered the House of Lords as Lord Williams of Oystermouth, in the City and County of Swansea, where he was born and schooled. From January 2013 he was the thirty-fifth Master of Magdalene College, Cambridge; and he became Chancellor of the University of South Wales.[[cite:g66-bbccy-rwilliams-lords,g66-aru-rwilliams,g66-bbc-rwilliams-2012,g66-lsw-rwilliams,g66-gov-commission-foreword]]",
     ],
     cy=[
         "Daeth Rowan Williams, bachgen Cymraeg o Abertawe, yn Archesgob Cymru ac yna’n 104fed Archesgob Caergaint, yr olynydd Cymreig cyntaf i Awstin Sant a’r cyntaf ers y drydedd ganrif ar ddeg i ddod o’r tu hwnt i Eglwys Loegr. Mae’n ddiwinydd, ac yn fardd a chyfieithydd medrus.[[cite:fin1-it-rowan,g66-gresham-rwilliams]]",
@@ -318,7 +318,7 @@ LONG["rowan-williams"] = dict(
         "## Bardd",
         "Yn fardd a chyfieithydd medrus, mae wedi cyhoeddi mwy na dau ddwsin o lyfrau a chasgliadau o erthyglau, pregethau a barddoniaeth.[[cite:g66-gresham-rwilliams,g66-gifford-rwilliams]]",
         "## Ystumllwynarth",
-        "Wrth adael Caergaint aeth i Dŷ’r Arglwyddi fel yr Arglwydd Williams o Ystumllwynarth, yn Ninas a Sir Abertawe, lle’i ganed ac yr aeth i’r ysgol. O Ionawr 2013 ef oedd tri deg pumed Meistr Coleg Magdalene, Caergrawnt; daeth yn Ganghellor Prifysgol De Cymru, roedd yn Gymrawd Cychwynnol Cymdeithas Ddysgedig Cymru, a bu’n gyd-gadeirydd y Comisiwn Annibynnol ar Ddyfodol Cyfansoddiadol Cymru.[[cite:g66-bbccy-rwilliams-lords,g66-aru-rwilliams,g66-bbc-rwilliams-2012,g66-lsw-rwilliams,g66-gov-commission-foreword]]",
+        "Wrth adael Caergaint aeth i Dŷ’r Arglwyddi fel yr Arglwydd Williams o Ystumllwynarth, yn Ninas a Sir Abertawe, lle’i ganed ac yr aeth i’r ysgol. O Ionawr 2013 ef oedd tri deg pumed Meistr Coleg Magdalene, Caergrawnt; a daeth yn Ganghellor Prifysgol De Cymru.[[cite:g66-bbccy-rwilliams-lords,g66-aru-rwilliams,g66-bbc-rwilliams-2012,g66-lsw-rwilliams,g66-gov-commission-foreword]]",
     ],
     refs=[ENCYC],
 )

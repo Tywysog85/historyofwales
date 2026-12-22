@@ -84,12 +84,12 @@ CITES["pxt-pri-ll"] = wp("Llandovery", "Llandovery",
     "Ystyr yr enw Llanymddyfri yw’r llan ymhlith y dyfroedd, gan fod y dref rhwng afonydd Tywi a Brân; mae eglwys Sant Dingad o’r 14eg ganrif, yn rhestredig Gradd II*, ac yn un o eglwysi canoloesol mwyaf sir Gaerfyrddin; mae eglwys y Santes Fair, Llanfair-ar-y-bryn, o’r 12fed ganrif ac yn rhestredig Gradd I; sefydlwyd Banc yr Eidion Du gan borthmon yn nhafarn y King’s Head ac yn ddiweddarach daeth yn rhan o Fanc Lloyds; codwyd neuadd y dref yn 1857–58; mae’r clwb rygbi, y Porthmyn, wedi chwarae er o leiaf 1877.")
 ADD["rhys-prichard"] = dict(en=[
     "## The church among the waters",
-    "Rhys was given the living of Llandovery in 1602. His chapel of St Mary at Llanfair-ar-y-bryn stands on the hill above the town, within a Roman site thought to be the auxiliary fort of Alabum, set up in the 70s AD, and its walls hold fragments of Roman tile; William Williams of Pantycelyn lies in its churchyard. Below it, the castle of Llandovery stands on a rocky outcrop: first a motte and bailey of the early twelfth century, it was lost again and again to the lords of Deheubarth, and Owain Glyndŵr besieged it in 1403.[[cite:tu-prichard-dwb,g03-coflein-llanfair-alabum,lp-llanymddyfri-cadw]]",
+    "Rhys’s chapel of St Mary at Llanfair-ar-y-bryn stands on the hill above the town, within a Roman site thought to be the auxiliary fort of Alabum, set up in the 70s AD, and its walls hold fragments of Roman tile; William Williams of Pantycelyn lies in its churchyard. Below it, the castle of Llandovery stands on a rocky outcrop: first a motte and bailey of the early twelfth century, it was lost again and again to the lords of Deheubarth, and Owain Glyndŵr besieged it in 1403.[[cite:tu-prichard-dwb,g03-coflein-llanfair-alabum,lp-llanymddyfri-cadw]]",
     "## A town of drovers",
     "Llanymddyfri was a town of the drovers. The Bank of the Black Ox was founded by David Jones to serve them, and from 1799 to 1848 it had its first office in the rear wing of the King’s Head, an inn of the sixteenth century on the Market Square. In the High Street stands the memorial chapel to William Williams of Pantycelyn, built in 1886–88 by national subscription, whose communion table and chairs were a gift from converts in the Khasi Hills of India.[[cite:g03-cadw-kingshead,g03-cadw-pantycelyn-chapel]]",
 ], cy=[
     "## Y llan ymhlith y dyfroedd",
-    "Cafodd Rhys fywoliaeth Llanymddyfri yn 1602. Saif ei gapel, y Santes Fair yn Llanfair-ar-y-bryn, ar y bryn uwchben y dref, o fewn safle Rhufeinig y credir mai caer gynorthwyol Alabum ydoedd, a sefydlwyd yn y 70au OC, ac mae darnau o deils Rhufeinig yn ei waliau; mae William Williams Pantycelyn yn gorwedd yn ei fynwent. Islaw iddo saif castell Llanymddyfri ar frigiad creigiog: mwnt a beili o ddechrau’r ddeuddegfed ganrif i ddechrau, fe’i collwyd dro ar ôl tro i arglwyddi Deheubarth, a gwarchaeodd Owain Glyndŵr arno yn 1403.[[cite:tu-prichard-dwb,g03-coflein-llanfair-alabum,lp-llanymddyfri-cadw]]",
+    "Saif capel Rhys, y Santes Fair yn Llanfair-ar-y-bryn, ar y bryn uwchben y dref, o fewn safle Rhufeinig y credir mai caer gynorthwyol Alabum ydoedd, a sefydlwyd yn y 70au OC, ac mae darnau o deils Rhufeinig yn ei waliau; mae William Williams Pantycelyn yn gorwedd yn ei fynwent. Islaw iddo saif castell Llanymddyfri ar frigiad creigiog: mwnt a beili o ddechrau’r ddeuddegfed ganrif i ddechrau, fe’i collwyd dro ar ôl tro i arglwyddi Deheubarth, a gwarchaeodd Owain Glyndŵr arno yn 1403.[[cite:tu-prichard-dwb,g03-coflein-llanfair-alabum,lp-llanymddyfri-cadw]]",
     "## Tref y porthmyn",
     "Tref y porthmyn oedd Llanymddyfri. Sefydlwyd Banc yr Eidion Du gan David Jones i’w gwasanaethu, ac o 1799 hyd 1848 roedd ei swyddfa gyntaf yn adain gefn y King’s Head, tafarn o’r unfed ganrif ar bymtheg ar y Sgwâr. Yn y Stryd Fawr saif capel coffa William Williams Pantycelyn, a godwyd yn 1886–88 drwy danysgrifiad cenedlaethol, a’i fwrdd cymun a’i gadeiriau’n rhodd gan gredinwyr ym Mryniau Khasi yn India.[[cite:g03-cadw-kingshead,g03-cadw-pantycelyn-chapel]]",
 ])
@@ -133,10 +133,10 @@ ADD["george-herbert"] = dict(en=[
 # ---------------------------------------------------------------- Morgan Llwyd
 ADD["morgan-llwyd"] = dict(en=[
     "## Cynfal Fawr",
-    "Morgan was born at Cynfal, in the parish of Maentwrog, the home of the soldier and bard Huw Llwyd, who is thought to have built the present house of Cynfal Fawr. Huw had fought in France and Holland in a Welsh regiment raised against the armies of Spain, and he wrote poems in both the strict and the free metres.[[cite:g27-dwb-huwllwyd,pt-mllwyd-dwb]]",
+    "The soldier and bard Huw Llwyd is thought to have built the present house of Cynfal Fawr. Huw had fought in France and Holland in a Welsh regiment raised against the armies of Spain.[[cite:g27-dwb-huwllwyd,pt-mllwyd-dwb]]",
 ], cy=[
     "## Cynfal Fawr",
-    "Ganed Morgan yng Nghynfal, ym mhlwyf Maentwrog, cartref y milwr a’r bardd Huw Llwyd, y credir iddo godi tŷ presennol Cynfal Fawr. Roedd Huw wedi ymladd yn Ffrainc a’r Iseldiroedd mewn catrawd Gymreig a godwyd yn erbyn byddinoedd Sbaen, ac ysgrifennodd gerddi yn y mesurau caeth a rhydd.[[cite:g27-dwb-huwllwyd,pt-mllwyd-dwb]]",
+    "Credir mai’r milwr a’r bardd Huw Llwyd a gododd dŷ presennol Cynfal Fawr. Roedd Huw wedi ymladd yn Ffrainc a’r Iseldiroedd mewn catrawd Gymreig a godwyd yn erbyn byddinoedd Sbaen.[[cite:g27-dwb-huwllwyd,pt-mllwyd-dwb]]",
 ])
 
 # ---------------------------------------------------------------- Henry Vaughan
@@ -200,21 +200,6 @@ CITES["pxt-wyn-ta"] = wp("Talsarnau", "Talsarnau",
 CITES["pxt-wyn-lf"] = wp("Llanfair, Gwynedd", "Llanfair,_Gwynedd",
     "Llanfair lies in Ardudwy, east of the A496 between Llanbedr and Harlech, and the community includes Llandanwg and Pensarn; its parish church of St Mary dates from the 12th century, was restored in the 19th century and is Grade II* listed; the Chwarel Hen slate quarry, worked in the 19th and early 20th centuries, is close to the village and open to the public.",
     "Saif Llanfair yn Ardudwy, i’r dwyrain o’r A496 rhwng Llanbedr a Harlech, ac mae’r gymuned yn cynnwys Llandanwg a Phensarn; mae eglwys y plwyf, eglwys y Santes Fair, yn dyddio o’r 12fed ganrif, fe’i hadferwyd yn y 19eg ganrif ac mae’n rhestredig Gradd II*; mae chwarel lechi Chwarel Hen, a weithiwyd yn y 19eg ganrif a dechrau’r 20fed, yn agos at y pentref ac yn agored i’r cyhoedd.")
-ADD["ellis-wynne"] = dict(en=[
-    "## Glyn Cywarch",
-    "The Lasynys lies near Harlech, in the parish of Llandanwg. Ellis’s father, Edward Wynne, came of the well-known family of Glyn Cywarch, and it was his mother who had inherited the Lasynys itself. Ellis married twice, and with his second wife, Lowry Lloyd of Hafod Lwyfog in Beddgelert, he had nine children.[[cite:pt-wynne-dwb,g12-dwb-wynne]]",
-    "## A copyist",
-    "Ellis was a man of learning as well as a writer of genius. In 1701 he published Rheol Buchedd Sanctaidd, a Welsh translation of Jeremy Taylor’s Holy Living, and in 1710 he edited the Welsh Book of Common Prayer, in which appeared his best-known hymn, ‘Myfi yw’r Adgyfodiad Mawr’. More of his hymns, and two carols for the plygain, were published by his son Edward in 1755.[[cite:pt-wynne-dwb]]",
-    "## St Mary’s, Llanfair",
-    "Ellis served first as incumbent of Llandanwg with Llanbedr, from 1 January 1705, and in 1706 he wrote that he and his parishioners were ‘extreamly desirous of a Chappell again at Harlech’. From July 1711 until his death he was incumbent of Llanfair, near Harlech, and when he died on 13 July 1734 he was buried under the altar of its church.[[cite:pt-wynne-dwb,g12-dwb-wynne]]",
-], cy=[
-    "## Glyn Cywarch",
-    "Mae’r Lasynys ger Harlech, ym mhlwyf Llandanwg. Roedd Edward Wynne, tad Ellis, o deulu adnabyddus Glyn Cywarch, a’i fam oedd wedi etifeddu’r Lasynys ei hun. Priododd Ellis ddwywaith, a chyda’i ail wraig, Lowri Llwyd o Hafod Lwyfog ym Meddgelert, cafodd naw o blant.[[cite:pt-wynne-dwb,g12-dwb-wynne]]",
-    "## Copïwr",
-    "Roedd Ellis yn ŵr dysgedig yn ogystal ag yn awdur athrylithgar. Yn 1701 cyhoeddodd Rheol Buchedd Sanctaidd, cyfieithiad Cymraeg o Holy Living Jeremy Taylor, ac yn 1710 golygodd y Llyfr Gweddi Gyffredin Cymraeg, lle yr ymddangosodd ei emyn enwocaf, ‘Myfi yw’r Adgyfodiad Mawr’. Cyhoeddwyd rhagor o’i emynau, a dwy garol blygain, gan ei fab Edward yn 1755.[[cite:pt-wynne-dwb]]",
-    "## Eglwys y Santes Fair, Llanfair",
-    "Gwasanaethodd Ellis yn gyntaf yn beriglor Llandanwg gyda Llanbedr, o 1 Ionawr 1705, ac yn 1706 ysgrifennodd fod ei blwyfolion ac yntau’n ‘extreamly desirous of a Chappell again at Harlech’. O fis Gorffennaf 1711 hyd ei farw bu’n beriglor Llanfair, ger Harlech, a phan fu farw ar 13 Gorffennaf 1734 fe’i claddwyd dan allor ei heglwys.[[cite:pt-wynne-dwb,g12-dwb-wynne]]",
-])
 
 # ---------------------------------------------------------------- Barti Ddu
 CITES["pxt-bar-ln"] = wp("Little Newcastle", "Little_Newcastle",
@@ -255,4 +240,13 @@ ADD["daniel-rowland"] = dict(en=[
 ], cy=[
     "## Cwrt Mawr",
     "Yng Nghwrt Mawr, ger Llangeitho, y ganed Annie Jane Hughes Griffiths yn 1873, un o ddeg o blant. Yn 1924 cariodd hi a thri chydymaith i America, mewn cist dderw, ddeiseb heddwch 390,296 o fenywod Cymru, yn galw ar fenywod America i bwyso ar eu gwlad i ymuno â Chynghrair y Cenhedloedd, a chawsant gwrdd â’r Arlywydd Calvin Coolidge yn y Tŷ Gwyn.[[cite:pm-ahg-dwb,ma-petition-dwb]]",
+])
+
+# Glyn Cywarch kept (fact-check 22 Dec: page must stay a five-minute read)
+ADD["ellis-wynne"] = dict(en=[
+    "## Glyn Cywarch",
+    "The Lasynys lies near Harlech, in the parish of Llandanwg. Ellis’s father, Edward Wynne, came of the well-known family of Glyn Cywarch, and it was his mother who had inherited the Lasynys itself. Ellis married twice, and with his second wife, Lowry Lloyd of Hafod Lwyfog in Beddgelert, he had nine children.[[cite:pt-wynne-dwb,g12-dwb-wynne]]",
+], cy=[
+    "## Glyn Cywarch",
+    "Mae’r Lasynys ger Harlech, ym mhlwyf Llandanwg. Roedd Edward Wynne, tad Ellis, o deulu adnabyddus Glyn Cywarch, a’i fam oedd wedi etifeddu’r Lasynys ei hun. Priododd Ellis ddwywaith, a chyda’i ail wraig, Lowri Llwyd o Hafod Lwyfog ym Meddgelert, cafodd naw o blant.[[cite:pt-wynne-dwb,g12-dwb-wynne]]",
 ])

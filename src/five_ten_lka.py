@@ -288,12 +288,12 @@ ADD["person:elihu-yale"] = dict(
         "as the family’s home, as it remained until 1721.[[cite:lka-dwb-yale]] So the Yales came down from the hills of Iâl "
         "to the edge of Wrexham, and it was to Plas Grono that Elihu would one day come home.",
         "## A Grandmother Who Crossed the Sea",
-        "The road from Wales to New Haven ran through one remarkable woman. Anne Yale, widow of a David Yale of the old "
+        "The road from Wales to New Haven ran through one remarkable woman. Anne Yale, widow of Thomas Yale of the old "
         "Denbighshire family, was a daughter of George Lloyd, Bishop of Chester, whom the historian Franklin Dexter called "
         "‘a Welshman’. As her second husband she married the London merchant Theophilus Eaton, who led a company of settlers "
         "across the Atlantic and became governor of New Haven. Her Yale sons went with them, and the name of the "
         "young David Yale stands near the top of the first list of New Haven landholders in 1640. That David later moved to "
-        "Boston as a merchant, and it was there that his son Elihu was born.[[cite:lka-dexter]]",
+        "Boston as a merchant, and it was there that his son Elihu was born.[[cite:lka-dexter,lka-dwb-yale]]",
         "When the old man in London sent his gift to New Haven, then, he was giving to the very town his grandmother and her "
         "husband had helped to found.",
         "## The Ship to Boston",
@@ -357,12 +357,12 @@ ADD["person:elihu-yale"] = dict(
         "fel y bu hyd 1721.[[cite:lka-dwb-yale]] Felly daeth teulu Iâl i lawr o fryniau Iâl i gyrion Wrecsam, ac i Blas Grono "
         "y byddai Elihu yn dod adref ryw ddydd.",
         "## Nain a Groesodd y Môr",
-        "Rhedai’r ffordd o Gymru i New Haven trwy un wraig ryfeddol. Roedd Anne Yale, gweddw David Yale o’r hen deulu o sir "
+        "Rhedai’r ffordd o Gymru i New Haven trwy un wraig ryfeddol. Roedd Anne Yale, gweddw Thomas Yale o’r hen deulu o sir "
         "Ddinbych, yn ferch i George Lloyd, Esgob Caer, a alwyd yn Gymro gan yr hanesydd Franklin Dexter. Yn ail ŵr priododd y "
         "masnachwr o Lundain Theophilus Eaton, a arweiniodd gwmni o wladfawyr dros yr Iwerydd ac a ddaeth yn llywodraethwr "
         "New Haven. Aeth ei meibion o deulu Iâl gyda hwy, ac mae enw’r David Yale ifanc yn agos at frig y rhestr gyntaf "
         "o dirfeddianwyr New Haven yn 1640. Symudodd y David hwnnw wedyn i Boston yn fasnachwr, ac yno y ganed ei fab "
-        "Elihu.[[cite:lka-dexter]]",
+        "Elihu.[[cite:lka-dexter,lka-dwb-yale]]",
         "Pan anfonodd yr hen ŵr yn Llundain ei rodd i New Haven, felly, roedd yn rhoi i’r union dref y bu ei nain a’i gŵr yn "
         "helpu i’w sefydlu.",
         "## Y Llong i Boston",
@@ -551,11 +551,10 @@ ADD["person:robert-recorde"] = dict(
     en=[
         "## A Boy of Tenby",
         "Recorde’s story begins by the walls of a busy Pembrokeshire port. His family seems to have lived in the Maudlins, "
-        "an old medieval house for the sick that stood just outside the town walls of Tenby, and his mother, Rose, was a "
-        "daughter of Thomas Jones of Machynlleth.[[cite:lka-dwb-recorde]] His grandfather had founded a merchant business in the town, and so the boy "
+        "an old medieval house for the sick that stood just outside the town walls of Tenby.[[cite:lka-dwb-recorde]] So the merchant’s son "
         "grew up among the weights, measures and money that his books would one day teach the world to reckon.",
         "!! buil-tenby",
-        "## A Teacher for Everyone",
+        "## How He Taught",
         "What made Recorde great was not only what he knew but how he taught it. He wrote every one of his books in English, "
         "in clear and simple words, so that his learning would be open to everyone and not only to the few who could read "
         "Latin or Greek. He planned them as one complete course, to be read in order, and in his pages ideas grow step by "
@@ -644,11 +643,10 @@ ADD["person:robert-recorde"] = dict(
     cy=[
         "## Bachgen o Ddinbych-y-pysgod",
         "Mae hanes Recorde yn dechrau wrth furiau porthladd prysur yn sir Benfro. Roedd ei deulu, mae’n debyg, yn byw yn y "
-        "Maudlins, hen dŷ canoloesol i’r cleifion a safai ychydig y tu allan i furiau tref Dinbych-y-pysgod, ac roedd ei fam, "
-        "Rose, yn ferch i Thomas Jones o Fachynlleth.[[cite:lka-dwb-recorde]] Roedd ei daid wedi sefydlu busnes masnach yn y dref, "
-        "ac felly tyfodd y bachgen ymhlith y pwysau, y mesurau a’r arian y byddai ei lyfrau un dydd yn dysgu’r byd i’w cyfrif.",
+        "Maudlins, hen dŷ canoloesol i’r cleifion a safai ychydig y tu allan i furiau tref Dinbych-y-pysgod.[[cite:lka-dwb-recorde]] Felly tyfodd mab y masnachwr "
+        "ymhlith y pwysau, y mesurau a’r arian y byddai ei lyfrau un dydd yn dysgu’r byd i’w cyfrif.",
         "!! buil-tenby",
-        "## Athro i Bawb",
+        "## Sut y Dysgai",
         "Yr hyn a wnaeth Recorde yn fawr oedd nid yn unig yr hyn a wyddai ond y ffordd y dysgai. Ysgrifennodd bob un o’i lyfrau "
         "yn Saesneg, mewn geiriau clir a syml, er mwyn i’w ddysg fod yn agored i bawb ac nid yn unig i’r ychydig a fedrai "
         "ddarllen Lladin neu Roeg. Cynlluniodd hwy fel un cwrs cyflawn, i’w darllen yn eu trefn, ac yn ei dudalennau mae’r "

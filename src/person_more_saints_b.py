@@ -79,14 +79,10 @@ CITES["pxs-gwl-cy"] = cyw("Santes Gwladys",
     "Saif Capel Gwladys oddeutu 3 milltir ar hyd y ffordd Rufeinig, filltir o Fargod; i’r Oesoedd Canol y mae’r seiliau’n perthyn a gosodwyd wal fodern i ddangos eu hamlinell.")
 ADD["gwladys"] = dict(en=[
     "## Gladys of Gwent",
-    "Around Newport her name lies behind more places than one. She built a church at Pencarnou, probably Pencarn in Bassaleg, on a cliff above the Ebbw. In Tredegar Park a spring of very cold water, over which a bath-house was built in 1719, was always called the Lady’s Well, and C. O. S. Morgan took the name to come from Gwladys’ Well, and the ground nearby to be the site of her hermitage.[[cite:g63-lbs-gwladys,g63-lbs-ladywell,g63-wcd-gwladus]]",
-    "## On Gelli-gaer mountain",
-    "Eglwys Wladus, or Capel Gwladys, stands on Gelli-gaer mountain. A medieval slab carved with a ring cross was taken from it to the south porch of Gelligaer church.[[cite:g63-wcd-gwladus,g63-coflein-301370]]",
+    "Around Newport her name lies behind more places than one. Her church on a cliff above the Ebbw is named Pencarnou, probably Pencarn in Bassaleg. Of the Lady’s Well in Tredegar Park, C. O. S. Morgan took the name to come from Gwladys’ Well, and the ground nearby to be the site of her hermitage.[[cite:g63-lbs-gwladys,g63-lbs-ladywell,g63-wcd-gwladus]]",
 ], cy=[
     "## Gladys Gwent",
-    "O gwmpas Casnewydd mae ei henw y tu ôl i fwy nag un lle. Cododd eglwys ym Mhencarnou, Pencarn ym Masaleg yn ôl pob tebyg, ar glogwyn uwchben Ebwy. Ym Mharc Tredegar gelwid ffynnon o ddŵr oer iawn, y codwyd baddondy drosti yn 1719, erioed yn Lady’s Well, a chredai C. O. S. Morgan mai o Ffynnon Wladys y daw’r enw, ac mai’r tir gerllaw oedd safle ei meudwyfa.[[cite:g63-lbs-gwladys,g63-lbs-ladywell,g63-wcd-gwladus]]",
-    "## Ar fynydd Gelli-gaer",
-    "Saif Eglwys Wladus, neu Gapel Gwladys, ar fynydd Gelli-gaer. Aed â slab canoloesol wedi’i gerfio â chroes gylch oddi yno i borth deheuol eglwys Gelligaer.[[cite:g63-wcd-gwladus,g63-coflein-301370]]",
+    "O gwmpas Casnewydd mae ei henw y tu ôl i fwy nag un lle. Pencarnou yw enw ei heglwys ar glogwyn uwchben Ebwy, Pencarn ym Masaleg yn ôl pob tebyg. Am y Lady’s Well ym Mharc Tredegar, credai C. O. S. Morgan mai o Ffynnon Wladys y daw’r enw, ac mai’r tir gerllaw oedd safle ei meudwyfa.[[cite:g63-lbs-gwladys,g63-lbs-ladywell,g63-wcd-gwladus]]",
 ])
 
 # ---------------------------------------------------------------- Cyndeyrn
@@ -172,13 +168,9 @@ CITES["pxs-gwe-gun"] = wp("Gunwalloe", "Gunwalloe",
 ADD["gwenole"] = dict(en=[
     "## Landévennec today",
     "Landévennec was Gwenole’s abbey, and the abbey of Saint-Guénolé there is a living house still: a community of Benedictine monks keeps the daily round of Lauds, Mass and Vespers, so that monks pray again where Gwenole prayed.[[cite:g28-bg-fracan,g70-abbaye-landevennec]]",
-    "## Gunwalloe",
-    "In Cornwall he is patron of Gunwalloe, with its holy well on the beach, and of Landewednack, Tremaine, Towednack and Tresmere, and in Devon of Portlemouth. His day is 3 March, but at Gunwalloe and Towednack they keep 28 April, the day his relics were moved.[[cite:g63-lbs-winwaloe]]",
 ], cy=[
     "## Landévennec heddiw",
     "Landévennec oedd abaty Gwenole, ac mae abaty Saint-Guénolé yno yn dŷ byw o hyd: mae cymuned o fynaich Benedictaidd yn cadw cylch beunyddiol y Moliant, yr Offeren a’r Gosber, fel bod mynaich yn gweddïo eto lle gweddïodd Gwenole.[[cite:g28-bg-fracan,g70-abbaye-landevennec]]",
-    "## Gunwalloe",
-    "Yng Nghernyw ef yw nawddsant Gunwalloe, gyda’i ffynnon sanctaidd ar y traeth, a Landewednack, Tremaine, Towednack a Tresmere, ac yn Nyfnaint Portlemouth. Ei ddydd yw 3 Mawrth, ond yn Gunwalloe a Towednack cedwir 28 Ebrill, y dydd y symudwyd ei greiriau.[[cite:g63-lbs-winwaloe]]",
 ])
 
 # ---------------------------------------------------------------- Meurig ap Tewdrig
@@ -202,12 +194,12 @@ CITES["pxs-mor-ll"] = wp("Llandaff Cathedral", "Llandaff_Cathedral",
     "Mae Llyfr Llandaf o’r 12fed ganrif yn disgrifio’r eglwys cyn y Normaniaid fel un heb fod yn fwy na 28 troedfedd o hyd, 15 troedfedd o led ac 20 troedfedd o uchder; mae’r gadeirlan wedi’i chysegru i’r Saint Pedr a Paul, ac i Ddyfrig, Teilo ac Euddogwy.")
 ADD["morgan-mwynfawr"] = dict(en=[
     "## In good company",
-    "The chariot of Morgan Mwynfawr keeps fine company in the list of the Thirteen Treasures of the Island of Britain, which were in the North: whoever went in it might wish to be wherever he would, and he would be there quickly. Beside it stand the sword of Rhydderch Hael, the hamper of Gwyddno Garanhir, the halter of Clydno Eiddyn, the chessboard of Gwenddolau son of Ceidio and the mantle of Arthur in Cornwall. The earliest manuscript gives only their names, and a note in one copy tells how Myrddin gathered all the treasures and went with them to the Glass House, where they remain for ever.[[cite:g43-mj-treasures]]",
+    "The chariot of Morgan Mwynfawr keeps fine company in the list of the Thirteen Treasures of the Island of Britain, which were in the North. Beside it stand the sword of Rhydderch Hael, the hamper of Gwyddno Garanhir, the halter of Clydno Eiddyn, the chessboard of Gwenddolau son of Ceidio and the mantle of Arthur in Cornwall. The earliest manuscript gives only their names, and a note in one copy tells how Myrddin gathered all the treasures and went with them to the Glass House, where they remain for ever.[[cite:g43-mj-treasures]]",
     "## The church he enriched",
     "The church of Llandaf that Morgan’s gifts enriched was a monastic church before the Normans came, and Bishop Urban began to rebuild his little cathedral on a greater scale in 1120. The cathedral that grew there is dedicated to Saint Peter and to the three saints of Llandaf, Dyfrig, Teilo and Euddogwy.[[cite:g04-cadw-llandaf,g07-lloyd-urban,g28-bg-dyfrig]]",
 ], cy=[
     "## Mewn cwmni da",
-    "Mae cerbyd Morgan Mwynfawr mewn cwmni da yn rhestr Tri Thlws ar Ddeg Ynys Prydain, a oedd yn y Gogledd: a âi ynddo a allai ddymuno bod lle y mynnai, ac fe fyddai yno’n fuan. Wrth ei ochr saif cleddyf Rhydderch Hael, mwys Gwyddno Garanhir, cebystr Clydno Eiddyn, gwyddbwyll Gwenddolau fab Ceidio a llen Arthur yng Nghernyw. Dim ond eu henwau a rydd y llawysgrif gynharaf, ac mae nodyn mewn un copi yn adrodd sut y casglodd Myrddin y tlysau i gyd a mynd â hwy i’r Tŷ Gwydr, lle y maent hyd byth.[[cite:g43-mj-treasures]]",
+    "Mae cerbyd Morgan Mwynfawr mewn cwmni da yn rhestr Tri Thlws ar Ddeg Ynys Prydain, a oedd yn y Gogledd. Wrth ei ochr saif cleddyf Rhydderch Hael, mwys Gwyddno Garanhir, cebystr Clydno Eiddyn, gwyddbwyll Gwenddolau fab Ceidio a llen Arthur yng Nghernyw. Dim ond eu henwau a rydd y llawysgrif gynharaf, ac mae nodyn mewn un copi yn adrodd sut y casglodd Myrddin y tlysau i gyd a mynd â hwy i’r Tŷ Gwydr, lle y maent hyd byth.[[cite:g43-mj-treasures]]",
     "## Yr eglwys a gyfoethogodd",
     "Eglwys fynachaidd oedd eglwys Llandaf, a gyfoethogwyd gan roddion Morgan, cyn i’r Normaniaid ddod, a dechreuodd yr Esgob Urban ailgodi ei gadeirlan fechan ar raddfa fwy yn 1120. Mae’r gadeirlan a dyfodd yno wedi’i chysegru i Sant Pedr ac i dri sant Llandaf, Dyfrig, Teilo ac Euddogwy.[[cite:g04-cadw-llandaf,g07-lloyd-urban,g28-bg-dyfrig]]",
 ])
