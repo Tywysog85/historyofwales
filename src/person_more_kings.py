@@ -161,12 +161,12 @@ CITES["pxg-ieu-pd"] = wp("St Padarn’s Church, Llanbadarn Fawr", "St_Padarn%27s
     "Y tu mewn i’r eglwys mae dwy groes garreg: gall y gyntaf fod o ddiwedd y ddegfed ganrif; dyddir yr ail, maen hir main o granoffyr, a ddygwyd efallai o aber Mawddach yng Ngwynedd, yn ansicr rhwng y nawfed a’r unfed ganrif ar ddeg; sefydlwyd Llanbadarn Fawr ddechrau’r chweched ganrif.")
 ADD["ieuan-ap-sulien"] = dict(en=[
     "## Inside the Psalter",
-    "The Psalter that Ieuan painted is now manuscript 50 in Trinity College Dublin. Besides the Psalms, in Saint Jerome’s translation from the Hebrew, it holds a shortened form of the Martyrology of Jerome, and in verses on one of its last leaves his brother Rhygyfarch names himself as their author, Ieuan as the painter of the book and Ithael as its scribe.[[cite:k3-lawlor,k3-gameson,g11-lawlor-plates]]",
+    "The Psalter that Ieuan painted is now manuscript 50 in Trinity College Dublin. Its martyrology is a shortened form of the Martyrology of Jerome, and Rhygyfarch’s verses naming its makers stand on one of its last leaves.[[cite:k3-lawlor,k3-gameson,g11-lawlor-plates]]",
     "## The crosses of Llanbadarn",
     "Inside the church at Llanbadarn, which succeeds the monastery that Saint Padarn founded in the sixth century, stand two old stone crosses of the ninth to eleventh centuries, which once stood outside.[[cite:g02-cadw-llanbadarn,lp-llanbadarn-coflein]]",
 ], cy=[
     "## Y tu mewn i’r Sallwyr",
-    "Llawysgrif 50 yng Ngholeg y Drindod Dulyn yw’r Sallwyr a baentiodd Ieuan bellach. Heblaw’r Salmau, yng nghyfieithiad Sant Jerôm o’r Hebraeg, mae ynddo ffurf fyrrach ar Ferthyrdraeth Jerôm, ac mewn penillion ar un o’i ddail olaf mae ei frawd Rhygyfarch yn ei enwi ei hun yn awdur arnynt, Ieuan yn arlunydd y llyfr ac Ithael yn ysgrifydd iddo.[[cite:k3-lawlor,k3-gameson,g11-lawlor-plates]]",
+    "Llawysgrif 50 yng Ngholeg y Drindod Dulyn yw’r Sallwyr a baentiodd Ieuan bellach. Ffurf fyrrach ar Ferthyrdraeth Jerôm yw ei ferthyrdraeth, ac mae penillion Rhygyfarch sy’n enwi ei wneuthurwyr ar un o’i ddail olaf.[[cite:k3-lawlor,k3-gameson,g11-lawlor-plates]]",
     "## Croesau Llanbadarn",
     "Y tu mewn i’r eglwys yn Llanbadarn, olynydd y fynachlog a sefydlodd Padarn Sant yn y chweched ganrif, saif dwy hen groes garreg o’r nawfed i’r unfed ganrif ar ddeg, a fu unwaith yn sefyll y tu allan.[[cite:g02-cadw-llanbadarn,lp-llanbadarn-coflein]]",
 ])

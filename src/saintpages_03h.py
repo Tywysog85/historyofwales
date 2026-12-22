@@ -332,7 +332,7 @@ LONG = {
         "His feast day is not written in any of the calendars, but the wakes, the gŵyl mabsant, at Aberdaron are said to have been kept on 1 or 6 January.[[cite:sp-hywyn-lbs]]",
         "## His name in the land and in poetry",
         "An old list, Hanesyn Hen, enters him as ‘Hywyn, in Aberdaron’. There is a Bod Hywyn in the parish of Llanegryn in Meirionnydd, and over against it, in the next parish of Llangelynin, a Bod Gadfan, so that the two cousins are remembered side by side there too.[[cite:sp-hywyn-lbs]]",
-        "In a poem in the thirteenth-century Book of Taliesin, which names many of the famous horses of early Wales, comes the line: ‘The good Henwyn brought tidings from Hiraddug’.[[cite:sp-hywyn-lbs]]",
+        "In a poem in the fourteenth-century Book of Taliesin, which names many of the famous horses of early Wales, comes the line: ‘The good Henwyn brought tidings from Hiraddug’.[[cite:sp-hywyn-lbs]]",
         "> The good Henwyn brought tidings from Hiraddug | The Book of Taliesin",
     ], cy=[
         "Daeth Hywyn, neu Henwyn, i Gymru o Lydaw gyda’i gefnder Cadfan, sefydlydd y fynachlog ar Enlli, a bu’n beriglor iddo. Ef yw nawddsant Aberdaron, ym mhen eithaf Llŷn, lle deuai’r pererinion ynghyd i weddïo cyn croesi’r swnt i ynys y saint.[[cite:sp-hywyn-lbs]]",
@@ -358,7 +358,7 @@ LONG = {
         "Nid yw ei ddydd gŵyl wedi’i ysgrifennu yn yr un o’r calendrau, ond dywedir bod gwylmabsant Aberdaron yn cael ei chadw ar 1 neu 6 Ionawr.[[cite:sp-hywyn-lbs]]",
         "## Ei enw yn y tir ac mewn barddoniaeth",
         "Mae hen restr, Hanesyn Hen, yn ei gofnodi fel ‘Hywyn, yn Aberdaron’. Mae Bod Hywyn ym mhlwyf Llanegryn ym Meirionnydd, a gyferbyn ag ef, yn y plwyf nesaf, Llangelynin, Bod Gadfan, fel bod y ddau gefnder yn cael eu cofio ochr yn ochr yno hefyd.[[cite:sp-hywyn-lbs]]",
-        "Mewn cerdd yn Llyfr Taliesin o’r drydedd ganrif ar ddeg, sy’n enwi llawer o feirch enwog Cymru gynnar, daw’r llinell: ‘Daeth Henwyn da â newyddion o Hiraddug’.[[cite:sp-hywyn-lbs]]",
+        "Mewn cerdd yn Llyfr Taliesin o’r bedwaredd ganrif ar ddeg, sy’n enwi llawer o feirch enwog Cymru gynnar, daw’r llinell: ‘Daeth Henwyn da â newyddion o Hiraddug’.[[cite:sp-hywyn-lbs]]",
         "> Daeth Henwyn da â newyddion o Hiraddug | Llyfr Taliesin",
     ], refs=[BARING]),
 }

@@ -233,7 +233,7 @@ CITES["tlg-lewis"] = src(
     "Leland mai hen garchar y fwrdeistref ydoedd; saith ffair y flwyddyn i geffylau a gwartheg; eglwys y Santes Gwen, "
     "helaeth a hynafol, â thŵr sgwâr bylchog â thyredau, corff ac ystlys ddeheuol ar bum bwa, a mynwent o ywennod â golwg "
     "dros Henffordd a Maesyfed; codwyd Tŷ Trefeca gan Hywel Harris, a aned yno yn 1714, cartref ei gymuned grefyddol, a "
-    "wnâi beth o’r gwlanen orau yng Nghymru.",
+    "wnâi beth o’r wlanen orau yng Nghymru.",
     url="https://archive.org/details/topographicaldic12lewi")
 
 

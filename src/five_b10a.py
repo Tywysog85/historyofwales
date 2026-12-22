@@ -149,8 +149,8 @@ _c("f10a-lbs-gwenfrewi", ("Lives of the British Saints", "Lives of the British S
 ADD["person:gwytherin"] = dict(
     en=[
         "## The Church Above the Trothy",
-        "The charter in the Book of Llandaf gave the church of Gueithirin to Llandaf with the land around it, and a church "
-        "still stands on that ground, in a gently sloping churchyard in the centre of the village. It probably has early "
+        "A church "
+        "still stands on the ground that the charter gave, in a gently sloping churchyard in the centre of the village. It probably has early "
         "medieval origins, for the outer walls of the chancel seem older than those of the nave.[[cite:f10a-cadw-llanvetherine]]",
         "Most of the church that stands today was built late in the 1400s, of red sandstone rubble, with a nave, a chancel, a "
         "south porch and a west tower. The tower rises in three stages, with a stair turret at one corner, and its top was "
@@ -178,7 +178,7 @@ ADD["person:gwytherin"] = dict(
         "3,559 acres, some 2,000 were open common, and it held three fine lakes, Llyn Alwen, Llyn Moelfre and Llyn Aled.[[cite:f10a-lewis-gwytherin]]",
         "Lewis thought that its church, dedicated to Saint James, might once have belonged to a Saint Gwytherin of the late "
         "sixth century.[[cite:f10a-lewis-gwytherin]] The scholars of the Lives of the British Saints later showed that its "
-        "first saint was Eleri, who is named ‘at Pennant Gwytherin in Rhufoniog’ in the old pedigrees of the saints.[[cite:sp-gwytherin-lbs]]",
+        "first saint was Eleri, the saint of the old pedigrees.[[cite:sp-gwytherin-lbs]]",
         "## Gwenfrewi at Gwytherin",
         "It was to that quiet valley, Lewis wrote, that Gwenfrewi came after the death of Beuno. She put herself under the care "
         "of Eleri and found there a house of holy women led by Theonia. She took the veil among them, and when Theonia died "
@@ -196,8 +196,8 @@ ADD["person:gwytherin"] = dict(
     ],
     cy=[
         "## Yr eglwys uwchben Troddi",
-        "Rhoddodd y siarter yn Llyfr Llandaf eglwys Gueithirin i Landaf gyda’r tir o’i chwmpas, ac mae eglwys yn sefyll ar y "
-        "tir hwnnw o hyd, mewn mynwent sy’n goleddfu’n dyner yng nghanol y pentref. Mae’n debyg fod iddi wreiddiau "
+        "Mae eglwys yn sefyll o hyd ar y "
+        "tir a roddodd y siarter, mewn mynwent sy’n goleddfu’n dyner yng nghanol y pentref. Mae’n debyg fod iddi wreiddiau "
         "canoloesol cynnar, oherwydd ymddengys muriau allanol y gangell yn hŷn na rhai corff yr eglwys.[[cite:f10a-cadw-llanvetherine]]",
         "Codwyd y rhan fwyaf o’r eglwys sy’n sefyll heddiw ar ddiwedd y 1400au, o rwbel tywodfaen coch, gyda chorff, cangell, "
         "cyntedd deheuol a thŵr gorllewinol. Mae’r tŵr yn codi’n dri chymal, gyda thyred grisiau mewn un gornel, a chodwyd ei "
@@ -224,7 +224,7 @@ ADD["person:gwytherin"] = dict(
         "erw, roedd tua 2,000 yn gomin agored, ac roedd ynddo dri llyn hardd, Llyn Alwen, Llyn Moelfre a Llyn Aled.[[cite:f10a-lewis-gwytherin]]",
         "Credai Lewis y gallai ei eglwys, a gysegrwyd i Sant Iago, fod wedi perthyn unwaith i Sant Gwytherin o ddiwedd y "
         "chweched ganrif.[[cite:f10a-lewis-gwytherin]] Dangosodd ysgolheigion y Lives of the British Saints yn ddiweddarach "
-        "mai Eleri oedd ei sant cyntaf, a enwir ‘ym Mhennant Gwytherin yn Rhufoniog’ yn hen achau’r saint.[[cite:sp-gwytherin-lbs]]",
+        "mai Eleri, sant yr hen achau, oedd ei sant cyntaf.[[cite:sp-gwytherin-lbs]]",
         "## Gwenfrewi yng Ngwytherin",
         "I’r dyffryn tawel hwnnw, ysgrifennodd Lewis, y daeth Gwenfrewi wedi marwolaeth Beuno. Rhoddodd ei hun dan ofal Eleri "
         "a chael yno dŷ o wragedd sanctaidd dan arweiniad Theonia. Cymerodd y fêl yn eu plith, a phan fu farw Theonia daeth yn "
