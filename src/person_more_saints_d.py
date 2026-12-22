@@ -189,16 +189,16 @@ ADD["cynfarch-oer"] = dict(en=[
     "## The name of Rheged",
     "No old writer set down the borders of Cynfarch’s kingdom. Rheged seems to have taken in Galloway, and perhaps the country about Carlisle south of the Wall, and its name may survive in Dunragit, near Stranraer. Taliesin called Cynfarch’s son Urien Llyw Catraeth, Ruler of Catraeth, the place now called Catterick, and so at one time the kingdom reached across the mountains into the plains.[[cite:g71-wcd-urien]]",
     "## Kings of North and South",
-    "Cynfarch’s brother Elidir Lydanwyn was the father of Llywarch Hen, who was thus first cousin to Urien on both his father’s and his mother’s side. In the old poems Llywarch mourns Urien and carries away his head, and tells how Rhun son of Urien, Cynfarch’s grandson, gave him a cantref and a hundred oxen.[[cite:g71-wcd-llywarch,ps-llywarch]]",
+    "Llywarch Hen was first cousin to Urien on both his father’s and his mother’s side. In the old poems Llywarch mourns Urien and carries away his head, and tells how Rhun son of Urien, Cynfarch’s grandson, gave him a cantref and a hundred oxen.[[cite:g71-wcd-llywarch,ps-llywarch]]",
     "## Britons again",
-    "The Britons of the North lived on. The family of Rhydderch furnished kings of Cumbria or Strathclyde for many generations, and the name of the Cymry is still kept in Cumberland, the land of the Cymry.[[cite:g71-lloyd-167]]",
+    "The Britons of the North lived on. The family of Rhydderch furnished kings of Cumbria or Strathclyde for many generations.[[cite:g71-lloyd-167]]",
 ], cy=[
     "## Enw Rheged",
     "Ni chofnododd yr un hen awdur ffiniau teyrnas Cynfarch. Mae’n ymddangos bod Rheged yn cynnwys Galloway, ac efallai’r wlad o gwmpas Caerliwelydd i’r de o’r Mur, a gall ei henw oroesi yn Dunragit, ger Stranraer. Galwodd Taliesin Urien fab Cynfarch yn Llyw Catraeth, y lle a elwir heddiw yn Catterick, ac felly ar un adeg ymestynnai’r deyrnas dros y mynyddoedd i’r gwastadeddau.[[cite:g71-wcd-urien]]",
     "## Brenhinoedd y Gogledd a’r De",
-    "Brawd Cynfarch, Elidir Lydanwyn, oedd tad Llywarch Hen, a oedd felly’n gefnder i Urien o du ei dad a’i fam. Yn yr hen gerddi mae Llywarch yn galaru am Urien ac yn dwyn ei ben ymaith, ac yn adrodd sut y rhoddodd Rhun fab Urien, ŵyr Cynfarch, iddo gantref a chant o ychen.[[cite:g71-wcd-llywarch,ps-llywarch]]",
+    "Roedd Llywarch Hen yn gefnder i Urien o du ei dad a’i fam. Yn yr hen gerddi mae Llywarch yn galaru am Urien ac yn dwyn ei ben ymaith, ac yn adrodd sut y rhoddodd Rhun fab Urien, ŵyr Cynfarch, iddo gantref a chant o ychen.[[cite:g71-wcd-llywarch,ps-llywarch]]",
     "## Brythoniaid eto",
-    "Parhaodd Brythoniaid y Gogledd. Rhoes teulu Rhydderch frenhinoedd i Gumbria neu Ystrad Clud am genedlaethau lawer, a chedwir enw’r Cymry o hyd yn Cumberland, gwlad y Cymry.[[cite:g71-lloyd-167]]",
+    "Parhaodd Brythoniaid y Gogledd. Rhoes teulu Rhydderch frenhinoedd i Gumbria neu Ystrad Clud am genedlaethau lawer.[[cite:g71-lloyd-167]]",
 ])
 
 # ---------------------------------------------------------------- Eliffer Gosgorddfawr

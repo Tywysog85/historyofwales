@@ -399,7 +399,7 @@ PICS = {
             'Eglwys Merthyr Cynog, a godwyd dros fedd Cynog, tynnwyd Mawrth 2018', 1024, 680),
         fig('Y Gaer Brecon - North Wall.JPG', 'ViennaUK', SA4,
             'The north wall of Y Gaer, the Roman fort of Bannium near Brecon, where Brychan’s home of Benni probably stood, photographed July 2012',
-            'Mur gogleddol Y Gaer, caer Rufeinig Bannium ger Aberhonddu, lle safai cartref Brychan yn Benni yn ôl pob tebyg, tynnwyd Gorffennaf 2012', 3208, 2128),
+            'Mur gogleddol Y Gaer, caer Rufeinig Bannium ger Aberhonddu, lle safai cartref Brychan ym Menni yn ôl pob tebyg, tynnwyd Gorffennaf 2012', 3208, 2128),
     ],
     "dafydd-benfras": [
         fig('Marwolaeth Llywelyn Fawr.JPG', 'Matthew Paris', PD,

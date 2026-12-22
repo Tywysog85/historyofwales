@@ -58,7 +58,7 @@ STEPS = [
  ("c1057", "1055 – 1063", "One king of all Wales", "Un brenin dros Gymru gyfan",
   ["Gruffudd ap Llywelyn won battle after battle against the English, took every kingdom in Wales, and became the only king ever to rule the whole of it.",
    "The chroniclers called him the head, shield and defender of the Britons. For eight years Wales was one realm under one Welsh king."],
-  ["Enillodd Gruffudd ap Llywelyn frwydr ar ôl brwydr yn erbyn y Saeson, cipiodd bob teyrnas yng Nghymru, a daeth yr unig frenin erioed i reoli’r cyfan ohoni.",
+  ["Enillodd Gruffudd ap Llywelyn frwydr ar ôl brwydr yn erbyn y Saeson, cipiodd bob teyrnas yng Nghymru, ac ef oedd yr unig frenin erioed i reoli’r cyfan ohoni.",
    "Galwodd y croniclwyr ef yn ben a tharian ac amddiffynnwr y Brythoniaid. Am wyth mlynedd roedd Cymru’n un deyrnas dan un brenin o Gymro."],
   [("person-gruffudd-ap-llywelyn.html", "Gruffudd ap Llywelyn", "Gruffudd ap Llywelyn")]),
  ("c1200", "1067 – 1240", "The princes and the March", "Y tywysogion a’r Mers",

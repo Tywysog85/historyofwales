@@ -355,8 +355,8 @@ CITES["g70-cadw-whitland"] = dict(short=("Cadw listed building 9392", "Adeilad r
 CITES["g70-cadw-vaynoloh"] = dict(short=("Cadw listed building 4166", "Adeilad rhestredig Cadw 4166"),
     t="Vaynol Old Hall (listed building 4166, Grade I)",
     by=("Cadw, Full Report for Listed Buildings", "Cadw, Adroddiad Llawn ar Adeiladau Rhestredig"),
-    note=("In the Middle Ages Vaynol belonged to the bishops of Bangor; Bishop Skevington made it over to the Cochwillan family in 1533, and it came to the Williams family, baronets from 1608; the Old Hall, begun in the early or mid sixteenth century, is listed Grade I as an outstanding house of largely sixteenth-century date at the heart of Vaynol Park.",
-          "Yn yr Oesoedd Canol eiddo esgobion Bangor oedd y Faenol; trosglwyddodd yr Esgob Skevington hi i deulu Cochwillan yn 1533, a daeth i deulu Williams, barwniaid o 1608; rhestrwyd yr Hen Neuadd, a ddechreuwyd yn gynnar neu ganol yr unfed ganrif ar bymtheg, yn Radd I fel tŷ rhagorol o’r unfed ganrif ar bymtheg yn bennaf yng nghanol Parc y Faenol."),
+    note=("In the Middle Ages Vaynol belonged to the bishops of Bangor; Bishop Skevington made it over to the Cochwillan family in 1533, and it came to the Williams family, later baronets; the Old Hall, begun in the early or mid sixteenth century, is listed Grade I as an outstanding house of largely sixteenth-century date at the heart of Vaynol Park.",
+          "Yn yr Oesoedd Canol eiddo esgobion Bangor oedd y Faenol; trosglwyddodd yr Esgob Skevington hi i deulu Cochwillan yn 1533, a daeth i deulu Williams, a gafodd deitl barwnig yn ddiweddarach; rhestrwyd yr Hen Neuadd, a ddechreuwyd yn gynnar neu ganol yr unfed ganrif ar bymtheg, yn Radd I fel tŷ rhagorol o’r unfed ganrif ar bymtheg yn bennaf yng nghanol Parc y Faenol."),
     url="https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=4166", lang="en")
 CITES["g70-cadw-vaynolhall"] = dict(short=("Cadw listed building 4173", "Adeilad rhestredig Cadw 4173"),
     t="Vaynol Hall (listed building 4173, Grade I)",
