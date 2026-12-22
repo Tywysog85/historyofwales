@@ -358,7 +358,7 @@ ADD["person:christmas-evans"] = dict(
         "llethol, y ddwy bregeth gyntaf yn drwm, a’r dyrfa fel petai hanner ynghwsg.[[cite:f19c-cross-cevans]]",
         "Yna cododd Christmas Evans. Cyn iddo siarad pymtheg munud roedd ugeiniau o bobl ar eu traed, rhai’n wylo, rhai’n "
         "moli, rhai’n curo dwylo mewn llawenydd. Drwy’r noson honno a thrwy’r nos clywyd sŵn gorfoledd a gweddi ar bob llaw. "
-        "O’r gymanfa honno ymlaen, barn y Bywgraffiadur yw mai ef efallai oedd y pregethwr mwyaf poblogaidd o holl "
+        "O’r gymanfa honno ymlaen, barn y Bywgraffiadur yw mai ef efallai oedd y pregethwr mwyaf poblogaidd o’r holl "
         "Fedyddwyr.[[cite:f19c-cross-cevans,f19c-dwb-cevans]]",
         "## Y dyn ymysg y beddau",
         "Lle bynnag y deuai yn y de wedi hynny, heidiai’r bobl wrth y miloedd i glywed ‘dyn unllygeidiog Môn’. Mewn un "

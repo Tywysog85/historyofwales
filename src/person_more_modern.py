@@ -646,12 +646,12 @@ ADD["bryn-terfel"] = dict(en=[
     "## The green hollow",
     "Pant Glas means the green hollow, and Bryn was born there on 9 November 1965. He showed a talent for music from a very young age.[[cite:g16-gov-terfel,g16-operawire-terfel]]",
     "## Y Faenol",
-    "Y Faenol, the manor, where Bryn founded his Faenol Festival in 2000, is an estate near Y Felinheli. In the Middle Ages it belonged to the bishops of Bangor; in 1533 it passed to the Cochwillan family, and so to the Williams family, baronets from 1608. Its Old Hall, begun in the sixteenth century, and Vaynol Hall, of the eighteenth, are both listed Grade I. From 1764 the estate belonged to the Assheton Smiths, and the Vaynol estate worked the great Dinorwic slate quarry until its sudden closure in 1969.[[cite:g16-operawire-terfel,g70-cadw-vaynoloh,g70-cadw-vaynolhall,g16-coflein-dinorwic]]",
+    "Y Faenol, the manor, where Bryn founded his Faenol Festival in 2000, is an estate near Y Felinheli. In the Middle Ages it belonged to the bishops of Bangor; in 1533 it passed to the Cochwillan family, and so to the Williams family, later baronets. Its Old Hall, begun in the sixteenth century, and Vaynol Hall, of the eighteenth, are both listed Grade I. From 1764 the estate belonged to the Assheton Smiths, and the Vaynol estate worked the great Dinorwic slate quarry until its sudden closure in 1969.[[cite:g16-operawire-terfel,g70-cadw-vaynoloh,g70-cadw-vaynolhall,g16-coflein-dinorwic]]",
 ], cy=[
     "## Y pant glas",
     "Ystyr Pant Glas yw’r pant gwyrdd, ac yno y ganwyd Bryn ar 9 Tachwedd 1965. Dangosodd ddawn gerddorol o oedran ifanc iawn.[[cite:g16-gov-terfel,g16-operawire-terfel]]",
     "## Y Faenol",
-    "Mae’r Faenol, lle sefydlodd Bryn Ŵyl y Faenol yn 2000, yn ystad ger Y Felinheli. Yn yr Oesoedd Canol eiddo esgobion Bangor ydoedd; yn 1533 aeth i deulu Cochwillan, ac felly i deulu Williams, barwniaid o 1608. Mae ei Hen Neuadd, a ddechreuwyd yn yr unfed ganrif ar bymtheg, a Phlas y Faenol, o’r ddeunawfed, ill dwy’n rhestredig Gradd I. O 1764 roedd yr ystad yn eiddo i deulu Assheton Smith, a bu ystad y Faenol yn gweithio chwarel lechi fawr Dinorwig nes iddi gau’n sydyn yn 1969.[[cite:g16-operawire-terfel,g70-cadw-vaynoloh,g70-cadw-vaynolhall,g16-coflein-dinorwic]]",
+    "Mae’r Faenol, lle sefydlodd Bryn Ŵyl y Faenol yn 2000, yn ystad ger Y Felinheli. Yn yr Oesoedd Canol eiddo esgobion Bangor ydoedd; yn 1533 aeth i deulu Cochwillan, ac felly i deulu Williams, a gafodd deitl barwnig yn ddiweddarach. Mae ei Hen Neuadd, a ddechreuwyd yn yr unfed ganrif ar bymtheg, a Phlas y Faenol, o’r ddeunawfed, ill dwy’n rhestredig Gradd I. O 1764 roedd yr ystad yn eiddo i deulu Assheton Smith, a bu ystad y Faenol yn gweithio chwarel lechi fawr Dinorwig nes iddi gau’n sydyn yn 1969.[[cite:g16-operawire-terfel,g70-cadw-vaynoloh,g70-cadw-vaynolhall,g16-coflein-dinorwic]]",
 ])
 
 # ---------------------------------------------------------------- Colin Jackson
