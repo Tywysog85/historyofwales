@@ -1,0 +1,21 @@
+# -*- coding: utf-8 -*-
+"""In Brief boxes for three pages grown to ten minutes on 22 December 2026 (batch v23u): Brinley Richards, Saint Brynach
+and Saint Afan Buellt."""
+
+BRIEF = {
+    "person-brinley-richards.html": dict(
+        en="Henry Brinley Richards was born in Lower Market Street, Carmarthen, on 13 November 1819, the son of the organist of St Peter’s. A prize at the eisteddfod of 1834 for variations on ‘Llwyn Onn’ turned him from medicine to music. He won the King’s scholarship at the Royal Academy of Music in 1835 and 1837, came to know Chopin in Paris, and became a director of the Academy. His ‘God Bless the Prince of Wales’ (1862) was sung by thousands across Wales in 1863, and his Songs of Wales followed in 1873. He died on 2 May 1885.",
+        cy="Ganed Henry Brinley Richards yn Heol y Farchnad Isaf, Caerfyrddin, ar 13 Tachwedd 1819, yn fab i organydd San Pedr. Trodd gwobr yn eisteddfod 1834 am amrywiadau ar ‘Llwyn Onn’ ef o feddygaeth at gerddoriaeth. Enillodd ysgoloriaeth y brenin yn yr Academi Gerddorol Frenhinol yn 1835 a 1837, daeth i adnabod Chopin ym Mharis, a daeth yn gyfarwyddwr yr Academi. Canwyd ei ‘Ar D’wysog Gwlad y Bryniau’ (1862) gan filoedd drwy Gymru yn 1863, a dilynodd ei Songs of Wales yn 1873. Bu farw ar 2 Mai 1885.",
+        about=dict(jobTitle="Pianist and composer", events=[("Prize for variations on Llwyn Onn", "1834", "Wales"), ("God Bless the Prince of Wales written", "1862", "London"), ("Songs of Wales published", "1873", "London")],
+                   alternateName=["Henry Brinley Richards"], homeLocation=["Carmarthen", "London"])),
+    "person-brynach.html": dict(
+        en="Brynach, remembered as Brynach Wyddel, the Irishman, was the saint of Nevern in north Pembrokeshire in the late fifth and early sixth centuries. His Life tells how he came by way of Rome and Brittany, landed at Milford Haven, and moved by the Gwaun and the Nevern to the Caman, where Clechre, lord of the country, gave him land. He prayed among the angels on Carn Ingli, and won freedom from royal tribute from Maelgwn Gwynedd. His churches run from Llanfyrnach to Dinas, Henry’s Moat and Pontfaen, and his feast is 7 April.",
+        cy="Brynach, a gofir fel Brynach Wyddel, oedd sant Nanhyfer yng ngogledd Sir Benfro ar ddiwedd y bumed ganrif a dechrau’r chweched. Mae ei Fuchedd yn adrodd sut y daeth drwy Rufain a Llydaw, glanio yn Aberdaugleddau, a symud heibio i Waun a Nyfer i’r Caman, lle rhoddodd Clechre, arglwydd y wlad, dir iddo. Gweddïai ymhlith yr angylion ar Garn Ingli, ac enillodd ryddid rhag teyrnged frenhinol gan Faelgwn Gwynedd. Mae ei eglwysi’n ymestyn o Lanfyrnach i Ddinas, Castellhenri a Phontfaen, a’i ŵyl yw 7 Ebrill.",
+        about=dict(jobTitle="Saint and abbot", events=[("Nevern castle taken by the Lord Rhys", "1191", "Nevern"), ("Nevern church restored", "1864", "Nevern")],
+                   alternateName=["Brynach Wyddel", "Saint Brynach"], homeLocation=["Nevern"])),
+    "person-afan-buellt.html": dict(
+        en="Afan Buellt was a bishop of the early sixth century, son of Cedig son of Ceredig son of Cunedda Wledig, and of Saint Tegfedd, daughter of Tegid Foel of Penllyn, which made him a cousin of Dewi Sant. He gave his name to Llanafan Fawr and Llanafan Fechan in Buellt and to Llanafan in Ceredigion, and shares Llantrisant in Anglesey with Sannan and Ieuan. Tradition says he was slain by raiders on the banks of the Chwefri; his medieval tomb at Llanafan Fawr reads HIC IACET SANCTUS AVANUS EPISCOPUS. His feast is 16 November.",
+        cy="Roedd Afan Buellt yn esgob ar ddechrau’r chweched ganrif, yn fab i Gedig fab Ceredig fab Cunedda Wledig, ac i Degfedd Sant, merch Tegid Foel o Benllyn, a oedd yn ei wneud yn gefnder i Ddewi Sant. Rhoddodd ei enw i Lanafan Fawr a Llanafan Fechan ym Muellt ac i Lanafan yng Ngheredigion, ac mae’n rhannu Llantrisant ym Môn â Sannan ac Ieuan. Yn ôl traddodiad fe’i lladdwyd gan ysbeilwyr ar lannau’r Chwefri; mae ei feddrod canoloesol yn Llanafan Fawr yn dwyn y geiriau HIC IACET SANCTUS AVANUS EPISCOPUS. Ei ŵyl yw 16 Tachwedd.",
+        about=dict(jobTitle="Bishop and saint", events=[("Tower of Llanafan Fawr church built", "1765", "Llanafan Fawr"), ("Llanafan Fawr church rebuilt", "1887", "Llanafan Fawr")],
+                   alternateName=["Saint Afan", "Avanus"], homeLocation=["Llanafan Fawr", "Builth"])),
+}
