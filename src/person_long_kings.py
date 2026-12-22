@@ -296,7 +296,7 @@ CITES["pk-morgan-wiki"] = wp("Morgan Hen ab Owain", "Morgan_Hen_ab_Owain",
 
 LONG["morgan-hen"] = dict(
     en=[
-        "Morgan Hen ab Owain, Morgan the Old, was king in the south-east from about 930 until his death in 974. He followed his father Owain, whom the English called king of Gwent, and when his brothers had died the whole land west of the Usk was his; in his day the kingdom of Morgannwg, Gwlad Morgan, once more took in Gwent. He reigned for more than forty years, and he lived so long that he was remembered as Morgan the Old.[[cite:pk-morgan-dwb,g50-lloyd1-morgan]]",
+        "Morgan Hen ab Owain, Morgan the Old, was king in the south-east from about 930 until his death in 974. He followed his father Owain, whom the English called king of Gwent, and when his brothers had died the whole land west of the Usk was his; in his day the kingdom of Morgannwg, Gwlad Morgan, once more took in Gwent.[[cite:pk-morgan-dwb,g50-lloyd1-morgan]]",
         "|| When | King about 930 to 974",
         "|| Kingdom | Gwent and Glywysing, made one as Morgannwg",
         "|| Father | Owain ap Hywel of Glywysing",
@@ -314,7 +314,7 @@ LONG["morgan-hen"] = dict(
         "Morgan was followed as king by his son Owain, whose sons Rhys and Hywel carried the line on into the eleventh century, and his descendants held Morgannwg until his great-great-grandson Meurig. The kingdom kept its name long after its kings were gone, in the lordship, the county and the Vale of Glamorgan.[[cite:g50-lloyd1-morgan,pk-morgan-dwb]]",
     ],
     cy=[
-        "Roedd Morgan Hen ab Owain yn frenin yn y de-ddwyrain o tua 930 hyd ei farw yn 974. Dilynodd ei dad Owain, a alwai’r Saeson yn frenin Gwent, a phan fu farw ei frodyr daeth yr holl wlad i’r gorllewin o Wysg yn eiddo iddo; yn ei ddydd ef daeth teyrnas Morgannwg, Gwlad Morgan, unwaith eto i gynnwys Gwent. Teyrnasodd am fwy na deugain mlynedd, a bu fyw mor hir nes ei gofio fel Morgan Hen.[[cite:pk-morgan-dwb,g50-lloyd1-morgan]]",
+        "Roedd Morgan Hen ab Owain yn frenin yn y de-ddwyrain o tua 930 hyd ei farw yn 974. Dilynodd ei dad Owain, a alwai’r Saeson yn frenin Gwent, a phan fu farw ei frodyr daeth yr holl wlad i’r gorllewin o Wysg yn eiddo iddo; yn ei ddydd ef daeth teyrnas Morgannwg, Gwlad Morgan, unwaith eto i gynnwys Gwent.[[cite:pk-morgan-dwb,g50-lloyd1-morgan]]",
         "|| Pryd | Brenin tua 930 i 974",
         "|| Teyrnas | Gwent a Glywysing, yn un fel Morgannwg",
         "|| Ei dad | Owain ap Hywel o Glywysing",
@@ -387,7 +387,7 @@ CITES["pk-llseisyll-wiki"] = wp("Llywelyn ap Seisyll", "Llywelyn_ap_Seisyll",
 
 LONG["llywelyn-ap-seisyll"] = dict(
     en=[
-        "Llywelyn ap Seisyll was king of Gwynedd, Powys and Deheubarth in the years after 1018, and the chroniclers remembered his short reign as a golden age. The Chronicle of the Princes calls him ‘the chief and most renowned king of all the Britons’, and says that in his days there was neither poor man nor empty hamlet in all his lands. His son was Gruffudd ap Llywelyn, the only king ever to rule the whole of Wales.[[cite:ki-brut-late,pk-llseisyll-dwb]]",
+        "Llywelyn ap Seisyll was king of Gwynedd, Powys and Deheubarth in the years after 1018, and the chroniclers remembered his short reign as a golden age. His son was Gruffudd ap Llywelyn, the only king ever to rule the whole of Wales.[[cite:ki-brut-late,pk-llseisyll-dwb]]",
         "|| When | Died 1023",
         "|| Kingdoms | Gwynedd, Powys and Deheubarth",
         "|| Mother | Prawst ferch Elisedd",
@@ -405,7 +405,7 @@ LONG["llywelyn-ap-seisyll"] = dict(
         "Llywelyn died in 1023, after only a few years of rule over a large part of Wales. His commanding place was long remembered, and his son Gruffudd grew up on the memory of his father’s kingdom; in time he did what his father had begun, and became king of all Wales from end to end. The Dictionary of Welsh Biography says that Gruffudd’s great career was made possible by his father’s example.[[cite:pk-llseisyll-dwb,g50-lloyd1-llseisyll,k3-gruffudd-dwb]]",
     ],
     cy=[
-        "Roedd Llywelyn ap Seisyll yn frenin Gwynedd, Powys a Deheubarth yn y blynyddoedd wedi 1018, a chofiai’r croniclwyr ei deyrnasiad byr fel oes aur. Mae Brut y Tywysogion yn ei alw’n ‘bennaf a chlotaf brenin y Brytaniaid oll’, ac yn dweud nad oedd yn ei ddyddiau na thlawd na threfgordd wag yn ei holl diroedd. Ei fab oedd Gruffudd ap Llywelyn, yr unig frenin erioed i reoli Cymru gyfan.[[cite:ki-brut-late,pk-llseisyll-dwb]]",
+        "Roedd Llywelyn ap Seisyll yn frenin Gwynedd, Powys a Deheubarth yn y blynyddoedd wedi 1018, a chofiai’r croniclwyr ei deyrnasiad byr fel oes aur. Ei fab oedd Gruffudd ap Llywelyn, yr unig frenin erioed i reoli Cymru gyfan.[[cite:ki-brut-late,pk-llseisyll-dwb]]",
         "|| Pryd | Bu farw 1023",
         "|| Teyrnasoedd | Gwynedd, Powys a Deheubarth",
         "|| Ei fam | Prawst ferch Elisedd",

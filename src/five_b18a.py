@@ -967,8 +967,8 @@ ADD["person:owain-tudur"] = dict(
         "belonged to the forefathers of Owain ap Maredudd ap Tudur, and that Owain was born there.[[cite:g23-lewis-penmynydd]] "
         "The parish lay two miles east of Llangefni and six west of Beaumaris, on the old Holyhead road between the rivers "
         "Braint and Ceint.[[cite:f14b-lewis-penm]]",
-        "From Goronwy, who died in 1382, the estate passed from father to son for seven generations, and Goronwy’s grandson "
-        "Owain was the first of that branch to take the surname Tudor. The senior line of the family stayed among the squires "
+        "From Goronwy, who died in 1382, the estate passed from father to son for seven generations, and another Owain, Goronwy’s "
+        "grandson, was the first of that branch to take the surname Tudor. The senior line of the family stayed among the squires "
         "of Anglesey until the early eighteenth century.[[cite:g20-dwb-tudorpen]]",
         "## Plas Penmynydd",
         "Plas Penmynydd is known as the home of the Tudors. The house that stands today was built in 1576 for Richard Owen "
@@ -984,8 +984,8 @@ ADD["person:owain-tudur"] = dict(
         "late fourteenth century, with the figures of Gronw Fychan and his wife, thought to have come from the friary church "
         "at Llanfaes after the dissolution.[[cite:g23-cadw-penmynydd-church]]",
         "Lewis described the knight in armour and his lady, with angels at their heads and lions at their feet, and noted "
-        "that Queen Victoria gave £50 for the Tudor chapel.[[cite:f14b-lewis-penm]] Gronw was great-uncle of Henry "
-        "VII.[[cite:g80-bbc-gredifael]] The chapel window, of the early fifteenth century, shows a Tudor rose with a motto "
+        "that Queen Victoria gave £50 for the Tudor chapel.[[cite:f14b-lewis-penm]] Gronw was the uncle of Owain Tudur, and so a great-great-uncle of Henry "
+        "VII.[[cite:g80-bbc-gredifael,g20-dwb-tudorpen]] The chapel window, of the early fifteenth century, shows a Tudor rose with a motto "
         "that plays on the family name: ‘Undeb fel rhosyn yw ar lan afonydd ac fel tŷ dur ar ben y mynydd’, union is like a "
         "rose on a river bank and like a house of steel on a mountain top.[[cite:g23-cadw-penmynydd-church]]",
         "## The Poets and the Red Dragon",
@@ -1005,7 +1005,7 @@ ADD["person:owain-tudur"] = dict(
         "hynafiaid Owain ap Maredudd ap Tudur, ac mai yno y ganed Owain.[[cite:g23-lewis-penmynydd]] Gorweddai’r plwyf ddwy "
         "filltir i’r dwyrain o Langefni a chwech i’r gorllewin o Fiwmares, ar yr hen ffordd i Gaergybi rhwng afonydd Braint a "
         "Cheint.[[cite:f14b-lewis-penm]]",
-        "O Oronwy, a fu farw yn 1382, aeth yr ystad o dad i fab am saith cenhedlaeth, ac ŵyr Goronwy, Owain, oedd y cyntaf o’r "
+        "O Oronwy, a fu farw yn 1382, aeth yr ystad o dad i fab am saith cenhedlaeth, ac Owain arall, ŵyr Goronwy, oedd y cyntaf o’r "
         "gangen honno i gymryd y cyfenw Tudur. Arhosodd prif linach y teulu ymhlith sgweieriaid Môn tan ddechrau’r ddeunawfed "
         "ganrif.[[cite:g20-dwb-tudorpen]]",
         "## Plas Penmynydd",
@@ -1022,8 +1022,8 @@ ADD["person:owain-tudur"] = dict(
         "y bedwaredd ganrif ar ddeg, gyda delwau Gronw Fychan a’i wraig, y credir iddo ddod o eglwys y brodyr yn Llan-faes ar "
         "ôl y diddymu.[[cite:g23-cadw-penmynydd-church]]",
         "Disgrifiodd Lewis y marchog mewn arfwisg a’i arglwyddes, gydag angylion wrth eu pennau a llewod wrth eu traed, a nododd "
-        "i’r Frenhines Victoria roi £50 i gapel y Tuduriaid.[[cite:f14b-lewis-penm]] Roedd Gronw’n hen ewythr i Harri "
-        "VII.[[cite:g80-bbc-gredifael]] Mae ffenestr y capel, o ddechrau’r bymthegfed ganrif, yn dangos rhosyn Tuduraidd gydag "
+        "i’r Frenhines Victoria roi £50 i gapel y Tuduriaid.[[cite:f14b-lewis-penm]] Roedd Gronw’n ewythr i Owain Tudur, ac felly’n hen hen ewythr i Harri "
+        "VII.[[cite:g80-bbc-gredifael,g20-dwb-tudorpen]] Mae ffenestr y capel, o ddechrau’r bymthegfed ganrif, yn dangos rhosyn Tuduraidd gydag "
         "arwyddair sy’n chwarae ar enw’r teulu: ‘Undeb fel rhosyn yw ar lan afonydd ac fel tŷ dur ar ben y mynydd’.[[cite:g23-cadw-penmynydd-church]]",
         "## Y beirdd a’r ddraig goch",
         "Roedd Tuduriaid Penmynydd yn noddwyr i feirdd mwyaf Cymru. Canodd Iolo Goch farwnad i Dudur Fychan, a fu farw yn 1367, "

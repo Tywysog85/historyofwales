@@ -1,0 +1,21 @@
+# -*- coding: utf-8 -*-
+"""In Brief boxes for three pages grown to ten minutes on 22 December 2026 (batch v23e): Borth, Sir Henry Jones and
+Swansea. (The older Swansea box in src/inbrief_top1.py was removed so that this one shows.)"""
+
+BRIEF = {
+    "town-borth.html": dict(
+        en="Borth, Y Borth, is a seaside village of Ceredigion on Cardigan Bay. At low tide the stumps of a forest more than 4,500 years old show on its beach, the trees of Cantre’r Gwaelod, the drowned land of King Gwyddno Garanhir, whose weir, in one telling close to Borth, gave his son Elffin the child Taliesin. Two Roman lead pigs of AD 87 were found near by at Llangynfelyn. The railway came in 1863–4, Uppingham School lived here in exile in 1876–77, and since 2011 a museum in the old station has kept the village’s story.",
+        cy="Pentref glan môr yng Ngheredigion ar Fae Ceredigion yw’r Borth. Ar drai mae bonion coedwig dros 4,500 o flynyddoedd oed i’w gweld ar ei draeth, coed Cantre’r Gwaelod, tir y Brenin Gwyddno Garanhir a foddwyd, y rhoddodd ei gored, mewn un fersiwn yn ymyl y Borth, y plentyn Taliesin i’w fab Elffin. Cafwyd dau fochyn plwm Rhufeinig o 87 OC gerllaw yn Llangynfelyn. Daeth y rheilffordd yn 1863–4, bu Ysgol Uppingham yn byw yma’n alltud yn 1876–77, ac ers 2011 mae amgueddfa yn yr hen orsaf yn cadw stori’r pentref.",
+        about=dict(jobTitle=None, events=[("Borth Station built for Thomas Savin", "1864", "Borth"), ("Uppingham School comes to Borth", "1876", "Borth"), ("Borth Station Museum opens", "2011", "Borth")],
+                   alternateName=["Y Borth"], homeLocation=None)),
+    "person-henry-jones.html": dict(
+        en="Sir Henry Jones was born at Llangernyw on 30 November 1852, the son of the village shoemaker, and was apprenticed to his father at twelve. He studied through the night to win a place at the Normal College, Bangor, taught the miners’ children of Brynaman, and in 1875 went to Glasgow to study under Edward Caird. He taught at Aberystwyth and Bangor, led the movement for the Welsh Intermediate Education Act of 1889, and from 1894 held Caird’s chair of moral philosophy at Glasgow. He was knighted in 1912 and died on 4 February 1922.",
+        cy="Ganed Syr Henry Jones yn Llangernyw ar 30 Tachwedd 1852, yn fab i grydd y pentref, a’i brentisio i’w dad yn ddeuddeg oed. Astudiodd drwy’r nos i ennill lle yn y Coleg Normal, Bangor, dysgodd blant glowyr Brynaman, ac yn 1875 aeth i Glasgow i astudio dan Edward Caird. Bu’n dysgu yn Aberystwyth a Bangor, arweiniodd y mudiad dros Ddeddf Addysg Ganolradd Cymru 1889, ac o 1894 daliodd gadair athroniaeth foesol Caird yn Glasgow. Fe’i hurddwyd yn farchog yn 1912 a bu farw ar 4 Chwefror 1922.",
+        about=dict(jobTitle="Philosopher", events=[("Birth of Henry Jones", "1852-11-30", "Llangernyw"), ("Professor of moral philosophy at Glasgow", "1894", "Glasgow"), ("Death of Sir Henry Jones", "1922-02-04", "Tighnabruaich")],
+                   alternateName=["Syr Henry Jones"], homeLocation=["Llangernyw"])),
+    "town-swansea.html": dict(
+        en="Swansea, Abertawe, ‘the mouth of the Tawe’, is the second city of Wales. Its castle was founded about 1106 and was besieged by Gruffudd ap Rhys and the Lord Rhys before Llywelyn ab Iorwerth took the town in 1217. In 1306 the people of Swansea and Gower won a charter of their rights. In the 1800s Copperopolis smelted about nine-tenths of Britain’s copper, and in 1807 the first fare-paying railway passengers rode along its bay. Dylan Thomas was born here in 1914, and Swansea became a city in 1969.",
+        cy="Abertawe, wrth aber afon Tawe, yw ail ddinas Cymru. Sefydlwyd ei chastell tua 1106, a gwarchaeodd Gruffudd ap Rhys a’r Arglwydd Rhys arno cyn i Lywelyn ab Iorwerth gipio’r dref yn 1217. Yn 1306 enillodd pobl Abertawe a Gŵyr siarter o’u hawliau. Yn yr 1800au toddai Copropolis tua naw rhan o ddeg o gopr Prydain, ac yn 1807 teithiodd y teithwyr rheilffordd cyntaf i dalu ar hyd ei bae. Ganed Dylan Thomas yma yn 1914, a daeth Abertawe yn ddinas yn 1969.",
+        about=dict(jobTitle=None, events=[("Llywelyn ab Iorwerth takes Swansea", "1217", "Swansea"), ("First fare-paying railway passengers", "1807-03", "Swansea"), ("Swansea made a city", "1969", "Swansea")],
+                   alternateName=["Abertawe"], homeLocation=None)),
+}

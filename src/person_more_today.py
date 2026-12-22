@@ -158,15 +158,11 @@ CITES["pxd-mmo-wh"] = wp("Wharton School", "Wharton_School",
     "The Wharton School, Pennsylvania, was founded in 1881 with a pledge of about £20,700 (100,000 dollars) from Joseph Wharton, a Bethlehem Steel co-founder; it was the first business school established in the United States; the first five students received degrees in 1884; it began awarding MBA degrees in 1921.",
     "Sefydlwyd Ysgol Wharton, Pennsylvania, yn 1881 gydag addewid o dua £20,700 (100,000 o ddoleri) gan Joseph Wharton, un o sylfaenwyr Bethlehem Steel; hi oedd yr ysgol fusnes gyntaf a sefydlwyd yn yr Unol Daleithiau; graddiodd y pum myfyriwr cyntaf yn 1884; dechreuodd ddyfarnu graddau MBA yn 1921.")
 ADD["michael-moritz"] = dict(en=[
-    "## Christ Church",
-    "Michael read history at Christ Church, Oxford, where he edited the student magazine Isis. In 2012 he and his wife Harriet Heyman gave Oxford £75 million to found the Moritz-Heyman Scholarship for students from families on low incomes, called the biggest gift for undergraduate financial support in European history.[[cite:g66-cherwell-moritz-2012,g66-jta-moritz-2012]]",
     "## Wharton",
-    "Like his father before him he did well enough to win a Thouron Scholarship to the Wharton School of the University of Pennsylvania, where he took his MBA. It was the first business school of its kind in the world: in 1881 the industrialist Joseph Wharton founded it as the world’s first collegiate school of business, and in 1973, fitting for a man who would back so many young companies, Wharton opened the first collegiate centre for entrepreneurship in the United States.[[cite:g66-aber-moritz-2014,g71-wharton]]",
+    "Like his father, who had studied on scholarships, he won one himself: a Thouron Scholarship to the Wharton School of the University of Pennsylvania, where he took his MBA. In 1881 the industrialist Joseph Wharton founded it as the world’s first collegiate school of business, and in 1973, fitting for a man who would back so many young companies, Wharton opened the first collegiate centre for entrepreneurship in the United States.[[cite:g66-aber-moritz-2014,g71-wharton]]",
 ], cy=[
-    "## Christ Church",
-    "Astudiodd Michael hanes yn Christ Church, Rhydychen, lle bu’n golygu cylchgrawn y myfyrwyr, Isis. Yn 2012 rhoddodd ef a’i wraig Harriet Heyman £75 miliwn i Rydychen i sefydlu Ysgoloriaeth Moritz-Heyman ar gyfer myfyrwyr o deuluoedd ar incwm isel, a alwyd y rhodd fwyaf at gymorth ariannol i israddedigion yn hanes Ewrop.[[cite:g66-cherwell-moritz-2012,g66-jta-moritz-2012]]",
     "## Wharton",
-    "Fel ei dad o’i flaen, gwnaeth yn ddigon da i ennill Ysgoloriaeth Thouron i Ysgol Wharton Prifysgol Pennsylvania, lle cafodd ei MBA. Hon oedd yr ysgol fusnes gyntaf o’i bath yn y byd: yn 1881 sefydlodd y diwydiannwr Joseph Wharton hi fel ysgol fusnes golegol gyntaf y byd, ac yn 1973, yn addas i ddyn a fyddai’n cefnogi cymaint o gwmnïau ifanc, agorodd Wharton y ganolfan golegol gyntaf ar gyfer entrepreneuriaeth yn yr Unol Daleithiau.[[cite:g66-aber-moritz-2014,g71-wharton]]",
+    "Fel ei dad, a fu’n astudio ar ysgoloriaethau, enillodd yntau un: Ysgoloriaeth Thouron i Ysgol Wharton Prifysgol Pennsylvania, lle cafodd ei MBA. Yn 1881 sefydlodd y diwydiannwr Joseph Wharton hi fel ysgol fusnes golegol gyntaf y byd, ac yn 1973, yn addas i ddyn a fyddai’n cefnogi cymaint o gwmnïau ifanc, agorodd Wharton y ganolfan golegol gyntaf ar gyfer entrepreneuriaeth yn yr Unol Daleithiau.[[cite:g66-aber-moritz-2014,g71-wharton]]",
 ])
 
 # ---------------------------------------------------------------- Ross Lovegrove
@@ -576,16 +572,12 @@ ADD["luke-evans"] = dict(en=[
     "The colliery closed on 4 June 1977. Its site has been cleared and landscaped, and the great tip has been turned into a nature park.[[cite:g09-coflein-bargoed]]",
     "## Pontypool",
     "Pontypool has been a place of iron mining since Roman times. Richard Hanbury acquired a small ironworks there in 1578, the world’s first water-powered rolling mill was built in 1700, and by the middle of the eighteenth century, with tinplating, the works was one of the most important in Europe. Major John Hanbury is commonly known as the father of the British tinplate industry, and the Allgood family brought in japanning, so that Pontypool japan ware was made from 1730 to 1820.[[cite:g09-coflein-pontypool,g09-mw-hanbury]]",
-    "## The Donmar",
-    "His acting career was made at the Donmar Warehouse, the small theatre in London’s Covent Garden. After the original West End cast of Taboo and years in shows such as Rent and Miss Saigon, he played in Small Change and Piaf at the Donmar, where casting directors spotted him, and the offer of Clash of the Titans followed.[[cite:g67-wo-levn-2010,g67-bbcw-levn,g67-guardian-levn]]",
 ], cy=[
     "## Aberbargoed",
     "Glo yw stori Aberbargod. Dechreuodd y Powell Duffryn Steam Coal Company suddo Glofa Bargod yn 1897, cafodd y wythïen naw troedfedd ar 625 llath yn 1901, a gorffen ei siafftiau ym mis Tachwedd 1903. Erbyn 1910 roedd y pwll yn cyflogi 1,943 o lowyr a hi oedd glofa fwyaf Cwm Rhymni.[[cite:g09-coflein-bargoed]]",
     "Caeodd y lofa ar 4 Mehefin 1977. Mae ei safle wedi’i glirio a’i dirlunio, a’r domen fawr wedi’i throi’n barc natur.[[cite:g09-coflein-bargoed]]",
     "## Pont-y-pŵl",
     "Bu Pont-y-pŵl yn fan cloddio haearn ers cyfnod y Rhufeiniaid. Cafodd Richard Hanbury waith haearn bach yno yn 1578, codwyd melin rolio gyntaf y byd a weithid gan ddŵr yn 1700, ac erbyn canol y ddeunawfed ganrif, gyda thunplatio, roedd y gwaith yn un o’r pwysicaf yn Ewrop. Adwaenir yr Uwchgapten John Hanbury yn gyffredin fel tad diwydiant tunplat Prydain, a daeth teulu Allgood â’r grefft o japanio, fel y gwnaed nwyddau japan Pont-y-pŵl o 1730 hyd 1820.[[cite:g09-coflein-pontypool,g09-mw-hanbury]]",
-    "## Y Donmar",
-    "Yn y Donmar Warehouse, y theatr fach yn Covent Garden, Llundain, y gwnaed ei yrfa fel actor. Ar ôl cast gwreiddiol Taboo yn y West End a blynyddoedd mewn sioeau fel Rent a Miss Saigon, chwaraeodd yn Small Change a Piaf yn y Donmar, lle sylwodd cyfarwyddwyr castio arno, a daeth cynnig Clash of the Titans wedyn.[[cite:g67-wo-levn-2010,g67-bbcw-levn,g67-guardian-levn]]",
 ])
 
 # ---- Katherine Jenkins

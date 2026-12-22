@@ -133,10 +133,10 @@ ADD["george-herbert"] = dict(en=[
 # ---------------------------------------------------------------- Morgan Llwyd
 ADD["morgan-llwyd"] = dict(en=[
     "## Cynfal Fawr",
-    "Morgan was born at Cynfal, in the parish of Maentwrog, the home of the soldier and bard Huw Llwyd, who is thought to have built the present house of Cynfal Fawr. Huw had fought in France and Holland in a Welsh regiment raised against the armies of Spain, and he wrote poems in both the strict and the free metres.[[cite:g27-dwb-huwllwyd,pt-mllwyd-dwb]]",
+    "The soldier and bard Huw Llwyd is thought to have built the present house of Cynfal Fawr. Huw had fought in France and Holland in a Welsh regiment raised against the armies of Spain.[[cite:g27-dwb-huwllwyd,pt-mllwyd-dwb]]",
 ], cy=[
     "## Cynfal Fawr",
-    "Ganed Morgan yng Nghynfal, ym mhlwyf Maentwrog, cartref y milwr a’r bardd Huw Llwyd, y credir iddo godi tŷ presennol Cynfal Fawr. Roedd Huw wedi ymladd yn Ffrainc a’r Iseldiroedd mewn catrawd Gymreig a godwyd yn erbyn byddinoedd Sbaen, ac ysgrifennodd gerddi yn y mesurau caeth a rhydd.[[cite:g27-dwb-huwllwyd,pt-mllwyd-dwb]]",
+    "Credir mai’r milwr a’r bardd Huw Llwyd a gododd dŷ presennol Cynfal Fawr. Roedd Huw wedi ymladd yn Ffrainc a’r Iseldiroedd mewn catrawd Gymreig a godwyd yn erbyn byddinoedd Sbaen.[[cite:g27-dwb-huwllwyd,pt-mllwyd-dwb]]",
 ])
 
 # ---------------------------------------------------------------- Henry Vaughan

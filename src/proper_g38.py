@@ -213,7 +213,7 @@ CITES["g38-hanes-taliesin"] = dict(short=("Hanes Taliesin", "Hanes Taliesin"), t
 CITES["g38-lloyd-arfderydd"] = dict(short=_LLOYD, t="A History of Wales from the Earliest Times to the Edwardian Conquest, vol. I, pp. 166–167, with notes 20–22",
     by=_LLOYD_BY,
     note=("The battle of Arderydd is said to have given Rhydderch his commanding position, ‘a triumph won by Rhydderch over Gwenddoleu’; Skene placed it ‘in the neighbourhood of Arthuret, a little north of Carlisle’, following a passage in the fifteenth-century chronicle of Fordun on a battle ‘between Lidel and Carwanolow’; the name of Gwenddoleu lives on in Carwhinelow, near Arthuret.",
-          "Dywedir i frwydr Arfderydd roi i Rydderch ei safle uchel, ‘buddugoliaeth a enillodd Rhydderch ar Wenddolau’; gosododd Skene hi yng nghyffiniau Arthuret, ychydig i’r gogledd o Gaerliwelydd, gan ddilyn darn yng nghronicl Fordun o’r bymthegfed ganrif am frwydr rhwng Lidel a Carwanolow; mae enw Gwenddolau yn fyw o hyd yn Carwhinelow, ger Arthuret."),
+          "Dywedir i frwydr Arfderydd roi i Rydderch ei safle uchel, ‘buddugoliaeth a enillodd Rhydderch ar Wenddolau’; gosododd Skene hi yng nghyffiniau Arthuret, ychydig i’r gogledd o Gaerliwelydd, gan ddilyn darn mewn argraffiad o’r bymthegfed ganrif o gronicl Fordun am frwydr rhwng Lidel a Carwanolow; mae enw Gwenddolau yn fyw o hyd yn Carwhinelow, ger Arthuret."),
     url=_LLOYD1, lang="en")
 CITES["g38-triads-faithful"] = dict(short=("The Welsh Triads, Red Book", "Trioedd Ynys Prydain, y Llyfr Coch"),
     t="The Hergest Triads: the Three Faithful War-Bands of the Island of Britain",
