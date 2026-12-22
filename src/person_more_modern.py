@@ -157,11 +157,11 @@ CITES["pxn-tjo-tr"] = wp("Treforest", "Treforest",
     "Treforest, in Welsh Trefforest, is where the Crawshay family established a major tinplate works in 1835; its university campus was established as the School of Mines in 1913 and is now part of the University of South Wales, formerly the University of Glamorgan; the first sod of the Treforest Industrial Estate was cut on 29 December 1936; Treforest station is on the Merthyr and Rhondda lines; Tom Jones was born on 7 June 1940 at 57 Kingsland Terrace.",
     "Yn Nhrefforest y sefydlodd teulu Crawshay waith tunplat mawr yn 1835; sefydlwyd campws y brifysgol yno fel yr Ysgol Fwyngloddio yn 1913 ac mae’n awr yn rhan o Brifysgol De Cymru, Prifysgol Morgannwg gynt; torrwyd y dywarchen gyntaf ar Ystad Ddiwydiannol Trefforest ar 29 Rhagfyr 1936; mae gorsaf Trefforest ar linellau Merthyr a’r Rhondda; ganed Tom Jones ar 7 Mehefin 1940 yn 57 Kingsland Terrace.")
 ADD["tom-jones"] = dict(en=[
-    "## Trefforest",
-    "Tom was born in Treforest and grew up in Laura Street, a few hundred yards from Ynysangharad Park, where in 2005 he sang to some 20,000 fans to mark his sixty-fifth birthday. Treforest has given Wales other music too: the composer Morfydd Owen, whom her generation held to be the most gifted musician Wales had ever produced, was born there in 1891.[[cite:g15-bbc-ponty2005,pm-mowe-dwb,g52-tycerdd-owen]]",
+    "## Treforest and Morfydd Owen",
+    "Treforest has given Wales other music too: the composer Morfydd Owen, whom her generation held to be the most gifted musician Wales had ever produced, was born there in 1891.[[cite:g15-bbc-ponty2005,pm-mowe-dwb,g52-tycerdd-owen]]",
 ], cy=[
-    "## Trefforest",
-    "Ganed Tom yn Nhrefforest a’i fagu yn Laura Street, ychydig gannoedd o lathenni o Barc Ynysangharad, lle yn 2005 canodd i ryw 20,000 o’i gefnogwyr i ddathlu ei ben-blwydd yn chwe deg pump. Mae Trefforest wedi rhoi cerddoriaeth arall i Gymru hefyd: ganed y gyfansoddwraig Morfydd Owen, a ystyrid gan ei chenhedlaeth y cerddor dawnusaf a gynhyrchodd Cymru erioed, yno yn 1891.[[cite:g15-bbc-ponty2005,pm-mowe-dwb,g52-tycerdd-owen]]",
+    "## Trefforest a Morfydd Owen",
+    "Mae Trefforest wedi rhoi cerddoriaeth arall i Gymru hefyd: ganed y gyfansoddwraig Morfydd Owen, a ystyrid gan ei chenhedlaeth y cerddor dawnusaf a gynhyrchodd Cymru erioed, yno yn 1891.[[cite:g15-bbc-ponty2005,pm-mowe-dwb,g52-tycerdd-owen]]",
 ])
 
 # ---------------------------------------------------------------- Brian Josephson

@@ -194,6 +194,13 @@ _lw("gcc-lewis-llanfor", "Llanvawr (Llan-Vawr), vol. II", _LW2,
     "carreg yn yr eglwys yn dwyn y geiriau ‘Cavos Eniarcii’.")
 
 # ---------- Royal Commission, Merioneth, 1921 ----------
+CITES["gcc-dwb-lmorris"] = src(
+    "DWB: Lewis Morris", "Y Bywgraffiadur: Lewis Morris", "MORRIS, LEWIS (1701–1765), poet, scholar, surveyor",
+    "Dictionary of Welsh Biography", "Y Bywgraffiadur Cymreig",
+    "Born in 1701 (christened 2 March 1700/1) in the parish of Llanfihangel Tre’r Beirdd, Anglesey; in his twenties he was still living with his parents at Pentrerianell, working as a land surveyor; from 1737 he surveyed the harbours of Wales for the navy office.",
+    "Ganed yn 1701 (bedyddiwyd 2 Mawrth 1700/1) ym mhlwyf Llanfihangel Tre’r Beirdd, Môn; yn ei ugeiniau roedd yn dal i fyw gyda’i rieni ym Mhentre-eiriannell, yn dirfesurydd; o 1737 bu’n arolygu porthladdoedd Cymru i swyddfa’r llynges.",
+    url="https://biography.wales/article/s-MORR-LEW-1701")
+
 CITES["gcc-inv-prysor"] = src(
     "RCAHMW, Merioneth Inventory", "Comisiwn Brenhinol, Rhestr Meirionnydd", "No. 568, Castell Prysor", _INV_BY[0], _INV_BY[1],
     "The mound-castle of Cwm Prysor stands about 100 yards from the little river Prysor, built of the valley’s stones mixed "
@@ -361,7 +368,7 @@ LONG["gwynedd-commote-courts"] = dict(
         "during the third and fourth centuries and perhaps long before. Its people were farmers, and its walls were most "
         "likely built to hold their animals.[[cite:td2611e-cadw-dinlligwy]] Not far off is the little ruined chapel above the "
         "bay of Lligwy, and the huge capstone of the burial chamber that the country people called Arthur’s Quoit. The parish "
-        "also gave Wales Lewis Morris, the poet, scholar and map-maker, born there in 1702.[[cite:t3d-lewis-penrhoslligwy]]",
+        "was also the home of Lewis Morris, the poet, scholar and map-maker, who lived with his parents at Pentrerianell; he was born in 1701 in the next parish, Llanfihangel Tre’r Beirdd.[[cite:t3d-lewis-penrhoslligwy,gcc-dwb-lmorris]]",
         "The prince’s court of Twrcelyn stood among all of this: an old farming land, with good soil and the sea close by. The "
         "renders of the commote, its corn and cattle, came here, and from here the prince’s officers ruled the north-east "
         "corner of the island.",
@@ -409,7 +416,7 @@ LONG["gwynedd-commote-courts"] = dict(
         "enclosures on both sides of it. It is thought to have been a princely court, a llys, perhaps raised by the princes "
         "before Llywelyn.[[cite:gcc-gh-prysor]] The Royal Commission, who visited in 1913, thought it was probably built by a "
         "Welsh ruler, possibly Gruffudd ap Cynan, as an answer to the Norman mound at Tomen y Mur a few miles away. Prysor lay "
-        "in the royal Forest of Snowdon, and the chief forester most likely lived at the castle.[[cite:gcc-inv-prysor]]",
+        "in the royal forest of Eryri, and the chief forester most likely lived at the castle.[[cite:gcc-inv-prysor]]",
         "Lewis was told that urns and coins had been found near it, and some thought it Roman.[[cite:g23-lewis-trawsfynydd]] "
         "But it was a court of the princes of Gwynedd that the English king came to. After the fall of Llywelyn ap Gruffudd, "
         "Edward I stayed at Castell Prysor while he toured his new lands, and on 1 July 1284 he wrote a letter from "
@@ -557,8 +564,8 @@ LONG["gwynedd-commote-courts"] = dict(
         "Gerllaw mae muriau Din Lligwy, pentref o adeiladau carreg crwn a sgwâr o fewn mur carreg, lle bu pobl yn byw yn y "
         "drydedd a’r bedwaredd ganrif ac efallai ymhell cyn hynny. Ffermwyr oedd ei bobl, a chodwyd ei furiau i ddal eu "
         "hanifeiliaid yn fwyaf tebyg.[[cite:td2611e-cadw-dinlligwy]] Heb fod ymhell mae’r capel bach adfeiliedig uwchben bae "
-        "Lligwy, a maen capan anferth y siambr gladdu a alwai pobl y wlad yn Goetan Arthur. Rhoddodd y plwyf hefyd Lewis "
-        "Morris i Gymru, y bardd, yr ysgolhaig a’r gwneuthurwr mapiau, a aned yno yn 1702.[[cite:t3d-lewis-penrhoslligwy]]",
+        "Lligwy, a maen capan anferth y siambr gladdu a alwai pobl y wlad yn Goetan Arthur. Yma hefyd, ym Mhentre-eiriannell gyda’i rieni, y bu "
+        "Lewis Morris yn byw, y bardd, yr ysgolhaig a’r gwneuthurwr mapiau; fe’i ganed yn 1701 yn y plwyf nesaf, Llanfihangel Tre’r Beirdd.[[cite:t3d-lewis-penrhoslligwy,gcc-dwb-lmorris]]",
         "Safai llys y tywysog yn Nhwrcelyn yng nghanol hyn i gyd: hen wlad amaeth, â phridd da a’r môr gerllaw. Deuai "
         "taliadau’r cwmwd, ei ŷd a’i wartheg, yma, ac oddi yma y rheolai swyddogion y tywysog gornel ogledd-ddwyreiniol yr "
         "ynys.",

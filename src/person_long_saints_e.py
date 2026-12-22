@@ -207,7 +207,7 @@ CITES["ps-ysbaddaden-wiki"] = wp("Ysbaddaden", "Ysbaddaden",
 
 LONG["ysbaddaden"] = dict(
     en=[
-        "Ysbaddaden Bencawr, Ysbaddaden Chief of Giants, is the great obstacle in Culhwch and Olwen, the earliest full-length tale of Arthur. He is the father of the beautiful Olwen, and before he would give her up he set Culhwch a long list of seemingly impossible tasks, the anoethau, which Arthur and his warriors went far and wide to achieve.[[cite:g65-wcd-ysbaddaden,g65-wcd-culhwch]]",
+        "Ysbaddaden Bencawr, Ysbaddaden Chief of Giants, is the great obstacle in Culhwch and Olwen, the earliest full-length story of Arthur. He is the father of the beautiful Olwen, and before he would give her up he set Culhwch a long list of seemingly impossible tasks, the anoethau, which Arthur and his warriors went far and wide to achieve.[[cite:g65-wcd-ysbaddaden,g65-wcd-culhwch]]",
         "|| When | Age of Arthur",
         "|| Daughter | Olwen",
         "|| Brother | Custennin the shepherd",
@@ -221,8 +221,6 @@ LONG["ysbaddaden"] = dict(
         "Arthur’s men slew the nine porters at the nine gates in silence, and the nine watchdogs without one of them barking. Three days running they asked the giant for his daughter, and three times he threw a poisoned dart after them as they left. Bedwyr caught the first and threw it back, then Menw the second, then Culhwch the third, and each time it wounded the giant. At last Ysbaddaden named his conditions: he would give his daughter, if Culhwch would first win him everything he asked for.[[cite:g65-cul-ysbaddaden,g65-wcd-ysbaddaden]]",
         "## The anoethau",
         "So began the great list of anoethau, the things hard to get, thirty-nine in all, every one of them for the wedding feast. Among them were the hamper of Gwyddno Garanhir, the freeing of Mabon son of Modron, the hound Drudwyn, and the comb and shears between the ears of the boar Twrch Trwyth, which led to the greatest hunt in Welsh story, across south Wales to the Severn and into Cornwall, until the boar was driven into the deep sea. To every task Culhwch gave the same answer: ‘It will be easy for me to compass this, although thou mayest think that it will not be easy.’ With Arthur’s help every task was done.[[cite:g65-wcd-ysbaddaden,g65-cul-ysbaddaden,g65-wcd-gwyddno,g65-cul-mabon]]",
-        "## The end of the giant",
-        "When the tasks were done, Culhwch rode back with Goreu son of Custennin and all who wished ill to the giant. Caw of Prydyn shaved him to the bone, and the giant gave up his daughter, saying that Culhwch should thank not him but Arthur. Then Goreu took his head and set it on a stake, and they took possession of his castle and his treasures, and that night Olwen became Culhwch’s bride.[[cite:g65-cul-ysbaddaden,g65-wcd-ysbaddaden]]",
     ],
     cy=[
         "Ysbaddaden Bencawr yw’r rhwystr mawr yn Culhwch ac Olwen, y chwedl hir gynharaf am Arthur. Ef yw tad yr Olwen hardd, a chyn y rhoddai hi i fyny gosododd i Gulhwch restr hir o dasgau a ymddangosai’n amhosibl, yr anoethau, a aeth Arthur a’i wŷr ymhell ac agos i’w cyflawni.[[cite:g65-wcd-ysbaddaden,g65-wcd-culhwch]]",
@@ -239,8 +237,6 @@ LONG["ysbaddaden"] = dict(
         "Lladdodd gwŷr Arthur y naw porthor wrth y naw porth yn ddistaw, a’r naw gwyliwr heb i un ohonynt gyfarth. Dri diwrnod yn olynol gofynasant i’r cawr am ei ferch, a theirgwaith taflodd bicell wenwynig ar eu hôl wrth iddynt ymadael. Daliodd Bedwyr y gyntaf a’i thaflu’n ôl, yna Menw yr ail, yna Culhwch y drydedd, a phob tro clwyfodd y cawr. O’r diwedd enwodd Ysbaddaden ei amodau: rhoddai ei ferch, pe bai Culhwch yn gyntaf yn ennill iddo bopeth a ofynnai.[[cite:g65-cul-ysbaddaden,g65-wcd-ysbaddaden]]",
         "## Yr anoethau",
         "Felly y dechreuodd rhestr fawr yr anoethau, y pethau anodd eu cael, naw ar hugain a deg i gyd, bob un ar gyfer gwledd y briodas. Yn eu plith roedd mwys Gwyddno Garanhir, rhyddhau Mabon fab Modron, y ci Drudwyn, a’r grib a’r gwellaif rhwng dwy glust y Twrch Trwyth, a arweiniodd at yr helfa fwyaf yn chwedlau Cymru, ar draws de Cymru i Hafren ac i mewn i Gernyw, nes gyrru’r twrch i’r môr dwfn. I bob tasg rhoddodd Culhwch yr un ateb: ‘Hawdd yw gennyf gael hynny, cyd tybiech nad hawdd.’ Gyda chymorth Arthur cyflawnwyd pob tasg.[[cite:g65-wcd-ysbaddaden,g65-cul-ysbaddaden,g65-wcd-gwyddno,g65-cul-mabon]]",
-        "## Diwedd y cawr",
-        "Wedi cyflawni’r tasgau, marchogodd Culhwch yn ôl gyda Goreu fab Custennin a phawb a ddymunai ddrwg i’r cawr. Eilliodd Caw o Brydyn ef hyd yr asgwrn, a rhoddodd y cawr ei ferch i fyny, gan ddweud y dylai Culhwch ddiolch nid iddo ef ond i Arthur. Yna cymerodd Goreu ei ben a’i osod ar bawl, a chymerasant feddiant o’i gaer a’i drysorau, a’r noson honno daeth Olwen yn wraig i Gulhwch.[[cite:g65-cul-ysbaddaden,g65-wcd-ysbaddaden]]",
     ],
     refs=[MABINOGION, GUEST_MABINOGION, BROMWICH_ARTHUR],
 )

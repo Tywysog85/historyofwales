@@ -161,9 +161,8 @@ ADD["person:math"] = dict(
 # ---------------------------------------------------------------- Selyf
 ADD["person:selyf"] = dict(
     en=[
-        "## The Brothers of Selyf",
-        "The Selyf of Cornwall, unlike his namesake of Powys, is remembered through his kin more than his wars, and he did not stand alone among the sons of Geraint. His brother Iestyn founded Llaniestyn in Llŷn and another Llaniestyn in Môn, where a carved slab of the fourteenth century shows him as a hermit, its letters beginning ‘Hic iacet Sanctus Yestinus’.[[cite:sp-iestyn-lbs]] His brother Cyngar founded Congresbury in Somerset and Llandochau in Morgannwg, and went with Cybi to Môn in his old age.[[cite:f13a-lbs-cyngar]]",
-        "Iestyn seems to have left Cornwall at the same time as Cybi, in the struggle within the royal house that the Life of Saint Cybi hints at. He may be the Justin of Plestin in Brittany, which takes its name from him.[[cite:sp-iestyn-lbs]]",
+        "## Cyngar and Iestyn",
+        "Cyngar founded Llandough in Morgannwg too, and went with Cybi to Môn in his old age.[[cite:f13a-lbs-cyngar]] Iestyn may be the Justin of Plestin in Brittany, which takes its name from him.[[cite:sp-iestyn-lbs]]",
         "## Cystennin Gorneu",
         "The family looked back to a Cornish king. The early pedigrees of the saints run Cybi’s line from Selyf to Geraint, to Erbin and to Cystennin Gorneu, and Egerton Phillimore believed that Cystennin Gorneu was the Constantine, king of Domnonia, of whom Gildas wrote. In Wales Llangystennin in Caernarfonshire seems to be his church, and not far off stands Llangernyw, ‘the church of the Cornishman’.[[cite:sp-custennin-gorneu-lbs2]]",
         "## His Son’s Churches in Wales",
@@ -171,9 +170,8 @@ ADD["person:selyf"] = dict(
         "There Cybi settled within the walls of a Roman fort, and the clas he founded lasted through the Middle Ages as a collegiate church, with twelve prebendaries in the sixteenth century.[[cite:ps-cybi]] Holy Island is called Ynys Gybi after him.[[cite:g63-lbs-cybi]] So the king who ruled between the Tamar and the Lynher is remembered most of all in Môn, through the son who chose the kingdom of heaven over his father’s throne.",
     ],
     cy=[
-        "## Brodyr Selyf",
-        "Yn wahanol i’w enw o Bowys, cofir Selyf Cernyw drwy ei deulu yn fwy na’i ryfeloedd, ac nid oedd ar ei ben ei hun ymhlith meibion Geraint. Sefydlodd ei frawd Iestyn Laniestyn yn Llŷn a Llaniestyn arall ym Môn, lle mae llechfaen gerfiedig o’r bedwaredd ganrif ar ddeg yn ei ddangos yn feudwy, a’i llythrennau’n dechrau ‘Hic iacet Sanctus Yestinus’.[[cite:sp-iestyn-lbs]] Sefydlodd ei frawd Cyngar Congresbury yng Ngwlad yr Haf a Llandochau ym Morgannwg, ac aeth gyda Chybi i Fôn yn ei henaint.[[cite:f13a-lbs-cyngar]]",
-        "Ymddengys i Iestyn adael Cernyw yr un pryd â Chybi, yn yr ymrafael o fewn y tŷ brenhinol y mae Buchedd Sant Cybi yn awgrymu amdano. Efallai mai ef yw Justin Plestin yn Llydaw, sy’n dwyn ei enw.[[cite:sp-iestyn-lbs]]",
+        "## Cyngar ac Iestyn",
+        "Sefydlodd Cyngar Landochau ym Morgannwg hefyd, ac aeth gyda Chybi i Fôn yn ei henaint.[[cite:f13a-lbs-cyngar]] Efallai mai Iestyn yw Justin Plestin yn Llydaw, sy’n dwyn ei enw.[[cite:sp-iestyn-lbs]]",
         "## Cystennin Gorneu",
         "Edrychai’r teulu’n ôl at frenin o Gernyw. Mae achau cynnar y saint yn olrhain llinach Cybi o Selyf i Geraint, i Erbin ac i Gystennin Gorneu, a chredai Egerton Phillimore mai Cystennin Gorneu oedd y Custennin, brenin Dyfnaint, yr ysgrifennodd Gildas amdano. Yng Nghymru ymddengys mai Llangystennin yn Sir Gaernarfon yw ei eglwys, a heb fod ymhell saif Llangernyw, ‘eglwys y Cernyw’.[[cite:sp-custennin-gorneu-lbs2]]",
         "## Eglwysi ei fab yng Nghymru",
@@ -363,21 +361,21 @@ ADD["person:stinan"] = dict(
     en=[
         "## Ynys Dewi",
         "The island where Stinan lived and died has carried more than one name. The English name Ramsey is Norse: the Norse names of the islands off the south coast, Ramsey, Caldey, Grassholm and Gateholm, seem to mark a Viking trade route between Dublin and the Severn. In Cymraeg it is Ynys Dewi, St David’s island.[[cite:b3d-fj-norse]]",
-        "That name binds the hermit’s island to the saint whose soul-friend he was. The Life records that Dewi gave Justinian land on the mainland for his disciples, and that the body Dewi carried from Porth Stinan lay at last in the same church where Dewi himself was later buried.[[cite:sp-stinan-lbs]]",
+        "That name binds the hermit’s island to the saint whose soul-friend he was.[[cite:sp-stinan-lbs]]",
         "## The Chapel Above the Sound",
         "Capel Stinan was more than a place to pray for a safe crossing. The national record of Wales describes its ruins west of St Davids, above Ramsey Sound, with the lifeboat station below, and notes that in the Middle Ages it was a stopping place for pilgrims, whose offerings went to the cathedral. Banks found in 2002 may be what is left of two enclosures, one inside the other, around the chapel, and Saint Justinian’s Well lies about 40 metres to the south-east.[[cite:f31c-coflein-stinan]]",
         "## Llanstinan by the Cleddau",
-        "Inland, his church of Llanstinan lies in the hundred of Dewisland, two and a half miles south of Fishguard, on the road from Haverfordwest. Samuel Lewis, writing in 1849, took its name for a shortened form of the saint’s, Justinian, to whom the church is dedicated. The parish is bounded on the north by Fishguard, from which the Western Cleddau divides it, and the river rises close by.[[cite:f31c-lewis-llanstinan]]",
+        "His church of Llanstinan lies in the hundred of Dewisland, two and a half miles south of Fishguard, on the road from Haverfordwest. Samuel Lewis, writing in 1849, took its name for a shortened form of the saint’s, Justinian, to whom the church is dedicated. The parish is bounded on the north by Fishguard, from which the Western Cleddau divides it, and the river rises close by.[[cite:f31c-lewis-llanstinan]]",
         "Lewis found it a parish of rich crops of wheat, barley and oats, where woods grew in great luxuriance and a slate quarry gave work to two or three men.[[cite:f31c-lewis-llanstinan]] So the hermit from Brittany is remembered at both ends of Dewisland: on the cliffs facing his island, where the pilgrims prayed, and in a quiet parish by a river, far from the sea that he crossed for Christ.[[cite:f31c-lewis-llanstinan]]",
     ],
     cy=[
         "## Ynys Dewi",
         "Bu mwy nag un enw ar yr ynys lle bu Stinan fyw a marw. Enw Llychlynnaidd yw’r enw Saesneg Ramsey: ymddengys fod enwau Llychlynnaidd yr ynysoedd oddi ar yr arfordir deheuol, Ramsey, Caldey, Grassholm a Gateholm, yn nodi llwybr masnach y Llychlynwyr rhwng Dulyn a Hafren. Yn Gymraeg Ynys Dewi yw hi.[[cite:b3d-fj-norse]]",
-        "Mae’r enw hwnnw’n clymu ynys y meudwy wrth y sant yr oedd yn beriglor iddo. Mae’r Fuchedd yn adrodd i Ddewi roi tir i Iestinian ar y tir mawr i’w ddisgyblion, ac i’r corff a gariodd Dewi o Borth Stinan orwedd yn y diwedd yn yr un eglwys lle claddwyd Dewi ei hun yn ddiweddarach.[[cite:sp-stinan-lbs]]",
+        "Mae’r enw hwnnw’n clymu ynys y meudwy wrth y sant yr oedd yn beriglor iddo.[[cite:sp-stinan-lbs]]",
         "## Y capel uwchben y Swnt",
         "Roedd Capel Stinan yn fwy na lle i weddïo am groesiad diogel. Mae cofnod cenedlaethol Cymru yn disgrifio’i adfeilion i’r gorllewin o Dyddewi, uwchben Swnt Dewi, a’r orsaf bad achub islaw, ac yn nodi ei fod yn yr Oesoedd Canol yn fan aros i bererinion, a âi eu rhoddion i’r eglwys gadeiriol. Gall cloddiau a gafwyd yn 2002 fod yn weddillion dau glostir, un o fewn y llall, o gwmpas y capel, a saif Ffynnon Stinan tua 40 metr i’r de-ddwyrain.[[cite:f31c-coflein-stinan]]",
         "## Llanstinan ger Cleddau",
-        "Yn y berfeddwlad mae ei eglwys, Llanstinan, yng nghantref Pebidiog, ddwy filltir a hanner i’r de o Abergwaun, ar y ffordd o Hwlffordd. Credai Samuel Lewis, yn ysgrifennu yn 1849, mai ffurf fer ar enw’r sant, Iestinian, y cysegrwyd yr eglwys iddo, oedd ei henw. Ffin ogleddol y plwyf yw Abergwaun, a Chleddau Wen yn ei wahanu oddi wrthi, ac mae’r afon yn tarddu gerllaw.[[cite:f31c-lewis-llanstinan]]",
+        "Mae ei eglwys, Llanstinan, yng nghantref Pebidiog, ddwy filltir a hanner i’r de o Abergwaun, ar y ffordd o Hwlffordd. Credai Samuel Lewis, yn ysgrifennu yn 1849, mai ffurf fer ar enw’r sant, Iestinian, y cysegrwyd yr eglwys iddo, oedd ei henw. Ffin ogleddol y plwyf yw Abergwaun, a Chleddau Wen yn ei wahanu oddi wrthi, ac mae’r afon yn tarddu gerllaw.[[cite:f31c-lewis-llanstinan]]",
         "Cafodd Lewis yno blwyf o gnydau cyfoethog o wenith, haidd a cheirch, lle tyfai coed yn doreithiog a lle rhoddai chwarel lechi waith i ddau neu dri.[[cite:f31c-lewis-llanstinan]] Felly cofir y meudwy o Lydaw ym mhen draw Pebidiog bob ochr: ar y clogwyni sy’n wynebu ei ynys, lle gweddïai’r pererinion, ac mewn plwyf tawel ger afon, ymhell o’r môr a groesodd er mwyn Crist.[[cite:f31c-lewis-llanstinan]]",
     ],
 )
