@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-22", 'Twelve Poems of the Black Book of Carmarthen', 'Deuddeg Cerdd o Lyfr Du Caerfyrddin',
+     'Twelve more old Welsh poems now have their full story, most from the Black Book of Carmarthen: Meigant’s dream, the song to Hywel ap Goronwy, the Blessing of the Wenwas, Deus Rên, the Calends of Winter, the Wheel of Fortune and more.',
+     'Mae gan ddeuddeg hen gerdd Gymraeg arall eu stori lawn, y rhan fwyaf o Lyfr Du Caerfyrddin: breuddwyd Meigant, y gân i Hywel ap Goronwy, Bendith y Wenwas, Deus Rên, Calan Gaeaf, Mal Rhod yn Troi a mwy.',
+     'text-calan-gaeaf.html'),
     ("2026-12-22", 'Twelve More Old Poems Told in Full', 'Deuddeg Hen Gerdd Arall yn Llawn',
      'Twelve more old Welsh poems now have their full story: the Song of the Ale, the poems to Gwallawg, Romani Kar, the Song of the Thousand Sons, Dinas Maon, Ysgolan and his black horse and more from the Books of Taliesin and Carmarthen.',
      'Mae gan ddeuddeg hen gerdd Gymraeg arall eu stori lawn: Canu y Cwrw, y cerddi i Wallawg, Romani Kar, Marwnad y Milfeib, Dinas Maon, Ysgolan a’i farch du a mwy o Lyfr Taliesin a Llyfr Du Caerfyrddin.',
@@ -4311,6 +4315,7 @@ NEWS.sort(key=lambda n: n[0], reverse=True)
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "2026-12-22|text-calan-gaeaf.html": ['texts/meigant', 'texts/ardwyreaf', 'texts/duw-yn-cymorth', 'texts/nac-im-adneirun', 'texts/bendith-y-wenwas', 'texts/deus-ren', 'texts/cyntaf-gair', 'texts/kynaenad-keluit', 'texts/moli-duw', 'texts/brenhin-guirthvin', 'texts/mal-rhod-yn-troi', 'texts/calan-gaeaf'],
     "2026-12-22|text-du-dy-farch.html": ['texts/canu-y-cwrw', 'texts/romani-kar', 'texts/y-gofeisws-byd', 'texts/deus-duw', 'texts/marwnad-y-milfeib', 'texts/canu-gwallawg', 'texts/tra-vom-kyd-keredd', 'texts/dinas-maon', 'texts/gwledig-ar-bennic', 'texts/gogoneddog-arglwydd', 'texts/asswynaf', 'texts/du-dy-farch'],
     "2026-12-22|text-cadair-taliesin.html": ['texts/canu-y-byd-mawr', 'texts/daronwy', 'texts/marwnad-aeddon', 'texts/cadau-gwallawg', 'texts/cadair-taliesin', 'texts/rhagoriaeth-gwallawg', 'texts/llath-moesen', 'texts/canu-y-meirch', 'texts/ad-duw-meiddad', 'texts/addfwynau-taliesin', 'texts/canu-y-gwynt', 'texts/calchfynydd'],
     "2026-12-22|text-canu-y-medd.html": ['texts/llyfr-prawf', 'texts/marwnad-ercwlf', 'texts/marwnad-madawg', 'texts/canu-y-byd-bychan', 'texts/ar-clawr-elfydd', 'texts/cein-gyfeddwch', 'texts/marwnad-corroi', 'texts/y-drindod-dragwyddol', 'texts/plaau-yr-aifft', 'texts/canu-y-medd', 'texts/rhydyrchafwy-duw', 'texts/glaswawd-taliesin'],

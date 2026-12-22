@@ -64,5 +64,3 @@ en/towns/machynlleth   fact-check d21-05 read-through: repeated 1404 parliament 
 cy/trefi/machynlleth   fact-check d21-05 read-through: repeated 1404 parliament sentence cut (kept in intro)
 en/people/gwynog   d9 fact-check read-through: repeated Pennant Gwytherin line cut (PR 1800)
 cy/pobl/gwynog   d9 fact-check read-through: repeat cut (PR 1800)
-en/texts/calchfynydd   poems day batch F: own translation shown as quotation made plain words (quote count drops)
-cy/testunau/calchfynydd   poems day batch F: own translation shown as quotation made plain words (quote count drops)
