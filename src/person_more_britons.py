@@ -169,11 +169,9 @@ CITES["pxb-efn-cy"] = cyw("Efnysien",
 ADD["efnysien"] = dict(en=[
     "## A lost text of his birth",
     "The Triads call Llŷr, father of Bendigeidfran and Branwen, one of the Three Exalted Prisoners of the Island of Britain, held captive by Euroswydd, who seems to have taken Llŷr’s wife Penarddun. That points to a lost text of how her sons Nisien and Efnysien were born. The englyn Efnysien sang over the bags in Ireland survives too: ‘In this bag there is flour of a kind’, the warriors hidden in it now ground like grain.[[cite:g69-wcd-llyr,g69-parker-branwen]]",
-    "It was Efnysien, too, who found out the trick the Irish had planned against Bendigeidfran and foiled it, and at the very end he lay down among the Irish dead, was thrown into the cauldron of rebirth, and stretched himself out until it burst into four pieces and his own heart burst with it.[[cite:g69-wcd-llyr]]",
 ], cy=[
     "## Stori goll am ei eni",
     "Mae’r Trioedd yn galw Llŷr, tad Bendigeidfran a Branwen, yn un o Dri Goruchel Garcharor Ynys Prydain, a gadwyd yn garcharor gan Euroswydd, a gymerodd, mae’n debyg, wraig Llŷr, Penarddun. Mae hyn yn cyfeirio at stori goll am sut y ganwyd ei meibion Nisien ac Efnysien. Mae’r englyn a ganodd Efnysien dros y boliau yn Iwerddon wedi goroesi hefyd: ‘Mae yn y bol hwn amryw flawd’, a’r rhyfelwyr a guddiwyd ynddo bellach wedi’u malu fel grawn.[[cite:g69-wcd-llyr,g69-parker-branwen]]",
-    "Efnysien hefyd a ddarganfu’r cynllwyn a fwriadai’r Gwyddyl yn erbyn Bendigeidfran ac a’i drechodd, ac yn y diwedd un gorweddodd ymhlith meirw’r Gwyddyl, fe’i taflwyd i’r pair dadeni, ac ymestynnodd nes iddo dorri’n bedwar darn a thorrodd ei galon yntau gydag ef.[[cite:g69-wcd-llyr]]",
 ])
 
 # ---------------------------------------------------------------- Math
@@ -258,12 +256,12 @@ CITES["pxb-dyl"] = wp("Dylan ail Don", "Dylan_ail_Don",
     "Ymddengys fod yr elfen dylanw- yn dylanwad yn gyfansawdd o’r rhagddodiad dy- a llanw, o air sy’n golygu llif neu lenwi; Math, ei hen ewythr, a gydnabu’r bachgen a rhoi’r enw Dylan iddo.")
 ADD["dylan-ail-don"] = dict(en=[
     "## Named by Math",
-    "It was Math, his great-uncle, who took the boy as his own and gave him his name. ‘I will cause this one to be baptised,’ the king said of the fine yellow-haired child, ‘and Dylan is the name I will give him.’ The moment he was baptised he made for the sea and took its nature, and so he was called Dylan Eil Ton, Sea son of Wave, though W. J. Gruffydd took eil to mean ‘like’, so that he was like a wave.[[cite:pxb-math-guest,g69-wcd-dylan]]",
+    "It was Math, his great-uncle, who took the boy as his own and gave him his name. ‘I will cause this one to be baptised,’ the king said of the fine yellow-haired child, ‘and Dylan is the name I will give him.’ His name, Dylan Eil Ton, is rendered Sea son of Wave, though W. J. Gruffydd took eil to mean ‘like’, so that he was like a wave.[[cite:pxb-math-guest,g69-wcd-dylan]]",
     "## Maen Dylan",
     "Wales also remembered where he lies. The Stanzas of the Graves in the Black Book of Carmarthen place Dylan’s grave at Llanfeuno, where the wave makes a noise: that is Clynnog in Arfon. In that parish a small headland running into the sea was called Pwynt Maen Dylan, and Maen Dylan is still a name on the shore.[[cite:g69-wcd-dylan,wt-mj-graves]]",
 ], cy=[
     "## Wedi’i enwi gan Math",
-    "Math, ei hen ewythr, a gymerodd y bachgen yn eiddo iddo a rhoi ei enw iddo. ‘Mi a baraf fedyddio hwn,’ meddai’r brenin am y plentyn penfelyn hardd, ‘a Dylan yw’r enw a roddaf arno.’ Y funud y’i bedyddiwyd aeth am y môr a chymryd ei anian, ac felly fe’i galwyd yn Dylan Eil Ton, mab y môr a’r don, er i W. J. Gruffydd gymryd bod eil yn golygu ‘tebyg’, fel ei fod yn debyg i don.[[cite:pxb-math-guest,g69-wcd-dylan]]",
+    "Math, ei hen ewythr, a gymerodd y bachgen yn eiddo iddo a rhoi ei enw iddo. ‘Mi a baraf fedyddio hwn,’ meddai’r brenin am y plentyn penfelyn hardd, ‘a Dylan yw’r enw a roddaf arno.’ Mae ei enw, Dylan Eil Ton, yn golygu mab y môr a’r don, er i W. J. Gruffydd gymryd bod eil yn golygu ‘tebyg’, fel ei fod yn debyg i don.[[cite:pxb-math-guest,g69-wcd-dylan]]",
     "## Maen Dylan",
     "Cofiodd Cymru hefyd ble mae’n gorwedd. Mae Englynion y Beddau yn Llyfr Du Caerfyrddin yn gosod bedd Dylan yn Llanfeuno, lle mae’r don yn gwneud twrw: hynny yw Clynnog yn Arfon. Yn y plwyf hwnnw galwyd penrhyn bach sy’n rhedeg i’r môr yn Bwynt Maen Dylan, ac mae Maen Dylan yn enw ar y glannau o hyd.[[cite:g69-wcd-dylan,wt-mj-graves]]",
 ])

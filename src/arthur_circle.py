@@ -346,9 +346,9 @@ GROUPS = [
  ("Arthur’s line: the house of Gwent and Glywysing", "Llinach Arthur: tŷ Gwent a Glywysing",
   ["tewdrig", "meurig-ap-tewdrig", "onbrawst", "arthur", "morgan-mwynfawr"]),
  ("Arthur’s family in the Welsh stories", "Teulu Arthur yn y chwedlau Cymraeg",
-  ["amlawdd-wledig", "uthr-bendragon", "eigr", "gwrfoddw-hen", "llygadrudd-emys", "emrys-wledig", "gwenhwyfar", "madog-ap-uthr", "eliwlod", "llacheu", "amr", "gwydre", "gwyar", "gwalchmai", "medrawd", "culhwch", "olwen"]),
+  ["amlawdd-wledig", "uthr-bendragon", "eigr", "gormant", "cador-of-cornwall", "gwrfoddw-hen", "llygadrudd-emys", "emrys-wledig", "gwenhwyfar", "cywryd-gwent", "gwythyr-ap-greidiol", "gogfran-gawr", "madog-ap-uthr", "sons-of-iaen", "eliwlod", "llacheu", "amr", "gwydre", "duran-ap-arthur", "cydfan-ap-arthur", "gwyar", "gwalchmai", "medrawd", "culhwch", "olwen"]),
  ("Arthur’s warriors and court", "Rhyfelwyr a llys Arthur",
-  ["cai", "bedwyr", "glewlwyd", "caradog-freichfras", "tegau-eurfron", "mabon", "gwrhyr", "menw", "owain-ab-urien", "peredur", "geraint-fab-erbin", "enid", "gwyn-ap-nudd"]),
+  ["cai", "bedwyr", "glewlwyd", "caradog-freichfras", "tegau-eurfron", "mabon", "gwrhyr", "menw", "owain-ab-urien", "peredur", "geraint-fab-erbin", "march-ap-meirchion", "enid", "gwyn-ap-nudd", "stater-king-of-dyfed"]),
  ("Saints, bards and seers of Arthur’s story", "Saint, beirdd a phroffwydi hanes Arthur",
   ["myrddin", "taliesin", "aneirin", "dyfrig", "illtud", "cadog", "gwynllyw", "gwladys", "brychan", "carannog", "dewi-sant", "maelgwn-gwynedd", "urien-rheged", "gildas", "nennius", "geoffrey-of-monmouth"]),
 ]
