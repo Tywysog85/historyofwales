@@ -778,6 +778,30 @@ def words(c):
     return sum(len(p.split()) for p in c.get("welsh", []) + c.get("english", []) if not p.startswith("@@"))
 
 
+def _wc(ps):
+    return sum(len(p.split()) for p in ps if not p.startswith("@@"))
+
+
+def words_label(b, c):
+    """The words of a part, with each language counted on its own when the original and the English are side by side:
+    "14,536 words: 6,537 in Cymraeg, 7,999 in English" (review list 5, no. 79)."""
+    w, o, n = words(c), _wc(c.get("welsh", [])), _wc(c.get("english", []))
+    if not (o and n) or b.get("englishOnly"):
+        return bi(f"{w:,} words", f"{w:,} o eiriau")
+    la = (c.get("lang") or ("la" if b.get("latinOnly") or b.get("orig", ("Welsh",))[0] == "Latin" else "cy")) == "la"
+    oe, oc = ("Latin", "Lladin") if la else ("Cymraeg", "Cymraeg")
+    return bi(f"{w:,} words: {o:,} in {oe}, {n:,} in English", f"{w:,} o eiriau: {o:,} yn {oc}, {n:,} yn Saesneg")
+
+
+def part_tag(b, c):
+    """In a book where only some parts have the English beside them, each part in the contents says which it is (no. 77)."""
+    chs = b.get("chapters") or []
+    if b.get("englishOnly") or not any(x.get("english") for x in chs) or all(x.get("english") for x in chs):
+        return ""
+    return (f' <span class="lib-tag">{bi("English beside it", "Saesneg wrth ei ochr")}</span>' if c.get("english")
+            else f' <span class="lib-tag">{bi("Original only", "Y gwreiddiol yn unig")}</span>')
+
+
 # the chapter of a book that a page of the site tells of: {"mabinogi-pwyll.html": (book, chapter)}, for "Read it in full" links
 FOR_PAGE = {}
 for _b in BOOKS:
@@ -1226,7 +1250,7 @@ def book_page(i):
     toc = "".join(
         f'<li><a href="{ch_href(b, c)}"><span class="n">{k:02d}</span><span>'
         + (f'<b lang="en">{e(c["en"])}</b><small lang="cy">{e(c["cy"])}</small>' if eo else f'<b lang="cy">{e(c["cy"])}</b><small lang="en">{e(c["en"])}</small>')
-        + f'</span><span class="w">{bi(f"{words(c):,} words", f"{words(c):,} o eiriau")}</span></a></li>'
+        + f'{part_tag(b, c)}</span><span class="w">{words_label(b, c)}</span></a></li>'
         for k, c in enumerate(b["chapters"], 1))
     about = f'<a class="btn" href="{b["about"]}">{bi(*b.get("aboutBookLab", ("About " + b["en"], "Am " + b["cy"])))} →</a> ' if b.get("about") else ""
     sib = BY_ID.get(b.get("sibling", ""))   # sibling="<book id>": a companion book in the library gets a button
@@ -1316,7 +1340,8 @@ PART_NOTES = {
 }
 
 
-_ROMAN = re.compile(r"<h3( lang=\"en\")?>([IVXLC]+)\. ([^<]+)</h3>")
+# "XLVII. Title", and the extra poems "Ychwanegiad IV. Title" (review list 5, no. 78: #poem-ych-4)
+_ROMAN = re.compile(r"<h3( lang=\"en\")?>((?:Ychwanegiad )?)([IVXLC]+)\. ([^<]+)</h3>")
 
 
 def _roman(r):
@@ -1331,15 +1356,16 @@ def poem_toc(cym_html, eng_html):
     found = _ROMAN.findall(cym_html)
     if len(found) < 5:
         return "", cym_html, eng_html
-    en_t = {r: t for _, r, t in _ROMAN.findall(eng_html)}
+    en_t = {(y, r): t for _, y, r, t in _ROMAN.findall(eng_html)}
+    key = lambda y, r: ("ych-" if y else "") + str(_roman(r))
     def tag(html, suf):
-        return _ROMAN.sub(lambda m: f'<h3{m.group(1) or ""} id="poem-{_roman(m.group(2))}{suf}">{m.group(2)}. {m.group(3)}</h3>', html)
+        return _ROMAN.sub(lambda m: f'<h3{m.group(1) or ""} id="poem-{key(m.group(2), m.group(3))}{suf}">{m.group(2)}{m.group(3)}. {m.group(4)}</h3>', html)
     rows = ""
-    for _, r, t in found:
-        n = _roman(r)
-        en = en_t.get(r)
-        rows += (f'<li><a href="#poem-{n}"><b>{n}</b> · {r}. <span lang="cy">{t}</span></a>'
-                 + (f' <a class="lib-toc-en" href="#poem-{n}-en" lang="en">{en}</a>' if en else "") + "</li>")
+    for _, y, r, t in found:
+        n, k = _roman(r), key(y, r)
+        en = en_t.get((y, r))
+        rows += (f'<li><a href="#poem-{k}"><b>{n}</b> · {y}{r}. <span lang="cy">{t}</span></a>'
+                 + (f' <a class="lib-toc-en" href="#poem-{k}-en" lang="en">{en}</a>' if en else "") + "</li>")
     toc = (f'<nav class="lib-toc" id="poems" aria-label="Poems in this part‖Cerddi’r rhan hon"><h2>{bi("Poems in This Part", "Cerddi’r Rhan Hon")}</h2>'
            f'<p class="muted">{bi("Each poem has its own link to share in class: open a poem from this list and copy the address.", "Mae gan bob cerdd ei dolen ei hun i’w rhannu yn y dosbarth: agorwch gerdd o’r rhestr hon a chopïwch y cyfeiriad.")}</p>'
            f'<ol>{rows}</ol></nav>')
@@ -1365,7 +1391,7 @@ def chapter_page(b, k):
                   f'<button type="button" data-v="en" aria-pressed="false">{bi("English", "Saesneg")}</button></div>')
     about = f'<a class="btn" href="{c["about"]}">{bi(*(c.get("aboutLab") or b.get("aboutLab", ("About this text", "Am y testun hwn"))))} →</a> ' if c.get("about") else ""
     note = (f'<p class="byline"><span>{bi(b["en"], b["cy"])} · {bi(f"part {k + 1} of {len(b["chapters"])}", f"rhan {k + 1} o {len(b["chapters"])}")}</span>'
-            f'<span>{bi(f"{words(c):,} words", f"{words(c):,} o eiriau")}</span></p>')
+            f'<span>{words_label(b, c)}</span></p>')
     note += scan_note(c) if b["id"] not in PROOFREAD else ""
     if b["id"] in PROOFREAD:
         note += '<p class="muted lib-scan">' + bi(*PROOFREAD[b["id"]]) + "</p>"

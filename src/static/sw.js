@@ -54,7 +54,7 @@ function keep(req, res) {
   if (!res || !res.ok || res.type !== "basic" || res.status !== 200) return Promise.resolve();
   const copy = res.clone();
   return caches.open(FILES).then((c) => c.put(req, copy).then(() => {
-    if (++puts % 25) return;
+    if (puts++ % 25) return;   // the first copy after the worker (re)starts checks the size too, then every 25th (review list 5, no. 89)
     return c.keys().then((ks) => Promise.all(ks.slice(0, Math.max(0, ks.length - MAX_FILES)).map((k) => c.delete(k))));
   })).catch(() => {}); // storage full or refused: the file still shows, it just isn't kept
 }
@@ -116,7 +116,7 @@ let pagePuts = 0;
 function keepPage(req, res) {
   const copy = res.clone();
   return caches.open(PAGES).then((c) => c.put(req, copy).then(() => {
-    if (++pagePuts % 20) return;
+    if (pagePuts++ % 20) return;   // no. 89: checked straight after a restart, then every 20th
     return c.keys().then((ks) => {
       const old = ks.filter((k) => { const p = new URL(k.url).pathname; return p !== "/" && p !== "/cy/"; });
       return Promise.all(old.slice(0, Math.max(0, old.length - MAX_PAGES)).map((k) => c.delete(k)));

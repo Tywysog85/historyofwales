@@ -15,10 +15,11 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
   /* The home page's data-home.js leaves out the words it does not show at first (the age pop-ups, most Did you know?
      facts); they come in data-home-more.js once the page has loaded, or at once when wanted sooner (site review, 4 Dec 2026).
      Other pages have every word in data.js, so this does nothing there. */
-  var moreDone = !D.MORE, moreWait = [];
-  function loadMore(cb) {
+  var moreDone = !D.MORE, moreWait = [], moreFail = [];
+  function loadMore(cb, fail) {
     if (moreDone) { if (cb) cb(); return; }
     if (cb) moreWait.push(cb);
+    if (fail) moreFail.push(fail);
     if (moreWait.loading) return;
     moreWait.loading = true;
     var s = document.createElement("script"); s.src = D.MORE; s.async = true;
@@ -27,9 +28,9 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
       M.eras.forEach(function (x, i) { if (ERAS[i]) { ERAS[i].storyEn = x[0]; ERAS[i].storyCy = x[1]; } });
       M.facts.forEach(function (f, i) { D.FACTS[i] = f; });
       Object.keys(M.evb || {}).forEach(function (i) { var e = EVENTS[+i]; if (e) { e[E_BEN] = M.evb[i][0]; e[E_BCY] = M.evb[i][1]; } });
-      moreDone = true; var w = moreWait; moreWait = []; w.forEach(function (f) { f(); });
+      moreDone = true; var w = moreWait; moreWait = []; moreFail = []; w.forEach(function (f) { f(); });
     };
-    s.onerror = function () { moreWait.loading = false; };
+    s.onerror = function () { moreWait.loading = false; s.remove(); var f = moreFail; moreFail = []; moreWait = []; f.forEach(function (x) { x(); }); };
     document.head.appendChild(s);
   }
   if (D.MORE) { var moreSoon = function () { setTimeout(function () { (window.requestIdleCallback || setTimeout)(function () { loadMore(); }); }, 1500); };
@@ -683,11 +684,17 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     var i = ERAS.indexOf(e), prev = ERAS[i - 1], next = ERAS[i + 1];
     var keys = EVENTS.filter(function (x) { return x[E_ERA] === id && x[E_KEY]; });
     var story = T(e.storyEn, e.storyCy);
-    if (!story.length && D.MORE && !moreDone) loadMore(function () { if (!ov.hidden && location.hash === "#pennod-" + id) openChapter(id, false); });
+    /* the chapter's words still on their way: say so, and if they fail, say that with Try again, never an empty sheet (review list 5, no. 68) */
+    var waiting = !story.length && D.MORE && !moreDone;
+    if (waiting) loadMore(function () { if (!ov.hidden && location.hash === "#pennod-" + id) openChapter(id, false); }, function () {
+      var w = $(".era-wait", ov); if (!w || ov.hidden) return;
+      w.innerHTML = T("The words of this chapter could not load just now. ", "Nid oedd modd llwytho geiriau’r bennod hon ar hyn o bryd. ") + '<button type="button" class="btn ghost" data-more-retry>' + T("Try again", "Rhoi cynnig arall") + "</button>";
+      $("[data-more-retry]", w).onclick = function () { w.textContent = T("Loading…", "Wrthi’n llwytho…"); openChapter(id, false); };
+    });
     ov.innerHTML = '<div class="overlay" data-close="1"><div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sh-t" data-era="' + id + '">' +
       '<button type="button" class="icon-btn close" data-close="1" aria-label="' + T("Close", "Cau") + '"><svg><use href="#i-x"/></svg></button>' +
       '<div class="top"><svg class="ill" aria-hidden="true"><use href="#i-' + e.ill + '"/></svg><p class="eyebrow">' + T("Chapter", "Pennod") + " " + (i + 1) + " · " + T(e.spanEn, e.spanCy) + '</p><h2 id="sh-t">' + T(e.en, e.cy) + "</h2></div>" +
-      '<div class="body">' + story.map(function (p) { return "<p>" + esc(p) + "</p>"; }).join("") +
+      '<div class="body">' + (waiting ? '<p class="muted era-wait" role="status">' + T("Loading…", "Wrthi’n llwytho…") + "</p>" : "") + story.map(function (p) { return "<p>" + esc(p) + "</p>"; }).join("") +
       '<div class="keys"><p class="eyebrow">' + T("Turning points", "Trobwyntiau") + "</p><ul>" + keys.map(function (k) { return "<li><time>" + yearLabel(k) + "</time><span><b>" + esc(T(k[E_TEN], k[E_TCY])) + "</b>. " + esc(T(k[E_BEN], k[E_BCY])) + "</span></li>"; }).join("") + "</ul></div>" +
       '<p><a class="btn" href="era-' + id + '.html">' + T("Open the full chapter page", "Agor tudalen lawn y bennod") + " →</a></p></div>" +
       '<div class="foot">' + (prev ? '<button type="button" class="btn" data-open="' + prev.id + '">← ' + T(prev.en, prev.cy) + "</button>" : "<span></span>") +

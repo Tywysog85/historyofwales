@@ -5,6 +5,8 @@
   var d = document, KEY = "hc-ride";
   var box = d.getElementById("rd-story"), log = d.getElementById("rd-log"), bar = d.getElementById("rd-bar");
   var path = d.getElementById("rd-path"), here = d.getElementById("rd-here");
+  /* phones get the chronicle too, folded at first to save room (review list 5, no. 82) */
+  var lb = d.querySelector(".rd-log-box"); if (lb && matchMedia("(max-width: 899px)").matches) lb.open = false;
   var cy = function () { return d.documentElement.lang === "cy" || d.documentElement.classList.contains("cy"); };
   var T = function (p) { return p ? p[cy() ? 1 : 0] : ""; };
   var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
@@ -28,6 +30,8 @@
     if (path) path.setAttribute("points", uniq.join(" "));
     var last = uniq[uniq.length - 1];
     if (here && last) here.setAttribute("transform", "translate(" + last + ")");
+    /* a scene off the map (Paris, Scotland): the "you are here" mark hides, the road so far stays (review list 5, no. 81) */
+    if (here) { var off = !R.nodes[S.at].xy && S.at !== "start" && S.at !== "why"; here.style.display = off ? "none" : ""; }
     if (log) log.innerHTML = items;
     var n = R.nodes[S.at];
     if (bar) bar.style.width = Math.max(0, Math.min(100, (n.y - 1400) / 15 * 100)) + "%";
