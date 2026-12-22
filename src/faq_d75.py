@@ -120,7 +120,7 @@ FAQ = {
         ("Where does Arthur sleep?",
          "The people of the Vale of Neath tell that Arthur and his warriors sleep in a cave under Craig y Ddinas, the king with a crown on his head and a heap of gold beside him. A bell hangs in the passage, and when the day comes that the Britons need them, the bell will ring and the king will wake.",
          "Ble mae Arthur yn cysgu?",
-         "Dywed pobl Glyn-nedd fod Arthur a’i ryfelwyr yn cysgu mewn ogof dan Graig y Ddinas, y brenin â choron ar ei ben a thomen o aur wrth ei ochr. Mae cloch yn hongian yn y twnnel, a phan ddaw’r dydd y bydd y Brythoniaid eu hangen, bydd y gloch yn canu a’r brenin yn deffro."),
+         "Dywed pobl Glyn-nedd fod Arthur a’i ryfelwyr yn cysgu mewn ogof dan Graig y Ddinas, y brenin â choron ar ei ben a thomen o aur wrth ei ochr. Mae cloch yn hongian yn y twnnel, a phan ddaw’r dydd y bydd ar y Brythoniaid eu hangen, bydd y gloch yn canu a’r brenin yn deffro."),
         ("What were Arthur’s battles?",
          "The Historia Brittonum, gathered about AD 829, counts twelve battles, from the mouth of the river Glein to Mount Badon, where 960 men fell in one day from one charge by Arthur. The Welsh Annals record Badon under AD 516, and under AD 537 the battle of Camlann, in which Arthur and Medraut fell.",
          "Beth oedd brwydrau Arthur?",
