@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-22", "Henblas and the Standing Stones of North Anglesey", "Henblas a Meini Hirion Gogledd Môn",
+     "More Monuments of Wales: the great stones of the Henblas burial chamber above the Cefni and the Malltraeth standing stone, the Llanfechell triangle with Bodewryd, Werthyr and Pen-yr-Orsedd, and the standing stones of the Alaw valley, Tregwehelydd, Glan Alaw and Capel Soar.",
+     "Rhagor o Henebion Cymru: meini mawr siambr gladdu Henblas uwchben afon Cefni a maen hir Malltraeth, triongl Llanfechell gyda Bodewryd, Werthyr a Phen-yr-Orsedd, a meini hirion dyffryn Alaw, Tregwehelydd, Glan Alaw a Chapel Soar.",
+     "place-standing-stones-of-llanfechell.html"),
     ("2026-12-23", "Ednowain Bendew and the Houses of Tegeingl", "Ednywain Bendew a Thai Tegeingl",
      "The lord of Tegeingl in the eleventh century and head of one of the Fifteen Tribes: his court at Coed y Mynydd, his shield of three boars’ heads, and the houses of his descendants, from Bychton and Basingwerk to Downing, the house that took its name from his township.",
      "Arglwydd Tegeingl yn yr unfed ganrif ar ddeg a phen un o’r Pymtheg Llwyth: ei lys yng Nghoed y Mynydd, ei darian o dri phen baedd, a thai ei ddisgynyddion, o Bychton a Dinas Basing i Downing, y tŷ a gafodd ei enw o’i dreflan ef.",
