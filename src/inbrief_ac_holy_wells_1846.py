@@ -1,0 +1,9 @@
+# -*- coding: utf-8 -*-
+"""In Brief summary for the Archaeologia Cambrensis long read on the holy wells of Wales in 1846 (23 December 2026)."""
+
+BRIEF = {
+    'story-holy-wells-1846.html': dict(
+        en='In the first volume of Archaeologia Cambrensis, in 1846, Ab Ithel (John Williams, 1811–1862) wrote a paper on the holy wells of Wales: St Winefride’s at Holywell, St Tegla’s at Llandegla, famed against epilepsy, St Dwynwen’s on Llanddwyn, St Elian’s at Llanelian-yn-Rhos, St Cynhafal’s in his home parish of Llangynhafal, a well for warts, and the wells of St Mary. Letters the same year added St George’s well for horses near Abergele, Ffynnon Beris, Cynfran’s well for cattle at Llysfaen, Ffynnon Ddyfnog, the wells of Llŷn and Beuno’s well at Clynnog.',
+        cy='Yng nghyfrol gyntaf Archaeologia Cambrensis, yn 1846, ysgrifennodd Ab Ithel (John Williams, 1811–1862) bapur ar ffynhonnau sanctaidd Cymru: Ffynnon Gwenfrewi yn Nhreffynnon, Ffynnon Degla yn Llandegla, enwog rhag yr epilepsi, Ffynnon Dwynwen ar Landdwyn, Ffynnon Elian yn Llanelian-yn-Rhos, Ffynnon Gynhafal yn ei blwyf genedigol, Llangynhafal, ffynnon at ddafadennau, a ffynhonnau Mair. Ychwanegodd llythyrau’r un flwyddyn ffynnon Sant Siôr i’r ceffylau ger Abergele, Ffynnon Beris, ffynnon Cynfran i’r gwartheg yn Llysfaen, Ffynnon Ddyfnog, ffynhonnau Llŷn a Ffynnon Beuno yng Nghlynnog.',
+        about=dict(jobTitle=None, events=[('Ab Ithel’s paper “Holy Wells” printed in Archaeologia Cambrensis', '1846', 'Wales'), ('J. O. Westwood describes St Beuno’s Well at Clynnog', '1846', 'Clynnog Fawr, Caernarfonshire'), ('T. L. D. Jones Parry writes from Madryn Park on the wells of Llŷn', '1846', 'Madryn, Llŷn')], alternateName=['Ffynhonnau Sanctaidd Cymru yn 1846', 'Holy Wells, Archaeologia Cambrensis 1846'], homeLocation=None)),
+}

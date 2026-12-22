@@ -1,0 +1,9 @@
+# -*- coding: utf-8 -*-
+"""In Brief summary, Archaeologia Cambrensis day 7 (22 December 2026): Radnorshire's Bronze Tools and Weapons."""
+
+BRIEF = {
+    'story-radnorshire-bronze-tools.html': dict(
+        en='In January 1875 the Kington antiquary Richard W. Banks, signing himself R. W. B., recorded three Bronze Age bronzes from Radnorshire in Archaeologia Cambrensis so that their story would not be lost: a rapier-shaped dagger found in the 1830s at the foot of the Castle Tump on Dolbedwyn Farm, Newchurch; a broad blade found in 1874 at the top of Glaney Wood near Cwm Elan, which John Evans in 1881 called the only Welsh halberd he had to mention; and a looped palstave from Upper Woodhouse Farm, Knighton. Each had been lost or laid down alone, in the hills where the people of Maelienydd and Elfael raised their burial mounds between about 2300 and 800 BC.',
+        cy='Ym mis Ionawr 1875 cofnododd yr hynafiaethydd o Kington Richard W. Banks, a lofnodai R. W. B., dri darn efydd o Oes yr Efydd o Sir Faesyfed yn Archaeologia Cambrensis rhag i’w hanes fynd ar goll: dagr ar lun cleddyf main a gafwyd yn y 1830au wrth droed y Castle Tump ar fferm Dolbedwyn, Newchurch; llafn llydan a gafwyd yn 1874 ar ben Glaney Wood ger Cwm Elan, a alwyd gan John Evans yn 1881 yr unig halbard Cymreig a oedd ganddo i’w nodi; a phalstaf dolennog o fferm Upper Woodhouse, Tref-y-clawdd. Roedd pob un wedi’i golli neu ei osod ar ei ben ei hun, yn y bryniau lle cododd pobl Maelienydd ac Elfael eu crugiau claddu rhwng tua 2300 ac 800 CC.',
+        about=dict(jobTitle=None, events=[('R. W. B. (Richard W. Banks) publishes "On some Radnorshire Bronze Implements"', '1875-01', 'Radnorshire'), ('The halberd found in Glaney Wood near Cwm Elan', '1874', 'Llansanffraid Cwmdeuddwr, Radnorshire')], alternateName=['Offer ac Arfau Efydd Sir Faesyfed'], homeLocation=None)),
+}

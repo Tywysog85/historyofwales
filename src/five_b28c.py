@@ -796,7 +796,7 @@ ADD["event:Freddie Welsh, world champion"] = dict(
     en=[
         "## The Night at Olympia",
         "The fight with Ritchie was the event of the year in Wales. On 7 July 1914, the day of the fight, ‘Pendragon’ wrote in the Western Mail that grief and despair would be the portion of the Welsh people if Freddie Welsh did not take the title that night.[[cite:f28c-harris-fw]] A big crowd, among them many hundreds of Welshmen, was at Olympia for the weigh-in at two o’clock, and by the time the fight began the spectators, fully fourteen thousand of them, were massed tier upon tier around the great arena.[[cite:f28c-harris-fw]]",
-        "‘Gentleman’ Jim Corbett, at the ringside, said that Welsh was the only boxer whose side-stepping could perform the miracle of being in two places at once.[[cite:f28c-harris-fw]]",
+        "‘Gentleman’ Jim Corbett, at the ringside, said that Freddie was the only boxer whose side-stepping could perform the miracle of being in two places at once.[[cite:f28c-harris-fw]]",
         "## Benny Leonard",
         "As champion he boxed on in America, often in ten-round no-decision bouts, where the newspapers gave the verdict. In the spring of 1916, at Madison Square Garden, before more than nine thousand people, the young Benny Leonard of New York had the better of him in the papers’ judgement. That summer at Washington Park in Brooklyn Freddie had his answer: he out-boxed and outfought Leonard, in his best performance since winning the title, and the papers reported ‘Welsh trims Leonard’.[[cite:f28c-harris-fw]]",
         "Leonard took the title from him at last on 28 May 1917, at the Manhattan Casino in New York, and the Americans came to rate Leonard one of the best there had ever been.[[cite:f28c-harris-fw]]",
