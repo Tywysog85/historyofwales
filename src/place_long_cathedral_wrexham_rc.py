@@ -89,13 +89,13 @@ LONG["wrexham-rc-cathedral"] = dict(
         "born at Llanidloes about 1537 and brought up a Protestant. He went first to Oxford and then to St John’s College, "
         "Cambridge, and in 1562 he left Cambridge and came home to Wales.[[cite:pt-gwyn-dwb]]",
         "He kept school in one place after another around Wrexham, and while he was at Overton he became a Catholic. From then "
-        "on he had to move from place to place to keep out of the hands of the authorities. He was taken at Wrexham in 1579 "
-        "but escaped, and was arrested a second time in July 1580.[[cite:pt-gwyn-dwb]]",
+        "on he had to move from place to place to keep out of the hands of the authorities. In the end he was "
+        "arrested in July 1580.[[cite:pt-gwyn-dwb]]",
         "## The School in the Barn",
         "Gwyn came of a family that traced its line to Bleddyn, who ruled Powys in the eleventh century, and in English he was known as Richard White. At Cambridge he was kept chiefly by the Master of his college, Dr Bullock.[[cite:pt-gwyn-dwb,g27-nce-gwyn]] Back in Wales he won a name as a scholar of Cymraeg. He married Catherine, and they had six children.[[cite:pt-gwyn-dwb,g27-cathenc-gwyn]]",
         "Hard pressed for his faith, he later opened a school at Erbistock, on the Dee, while his family lived in an old barn. In 1579 he was recognised in Wrexham market place, but he escaped the next day and stayed free for a year and a half.[[cite:g27-nce-gwyn,pt-gwyn-dwb,g27-wrexhamhist-gwyn]]",
-        "## Four Years in Prison",
-        "For four years he was kept in prison. In those years he wrote poems in Cymraeg (Welsh), which he called carols, in "
+        "## Carols in Prison",
+        "In prison he wrote poems in Cymraeg (Welsh), which he called carols, in "
         "defence of the Catholic faith, so that the schoolmaster of Llanidloes became one of the poets of his people too.[[cite:pt-gwyn-dwb]] "
         "He was convicted on 9 October 1584 and put to death at Wrexham on 15 October.[[cite:pt-gwyn-dwb,wrc-ts]] The Church of "
         "Rome regards him as its first martyr in Wales.[[cite:pt-gwyn-dwb]]",
@@ -134,7 +134,7 @@ LONG["wrexham-rc-cathedral"] = dict(
         "Three years before the church was built, Richard Thompson’s wife Ellen died of cholera, in 1854.[[cite:wrc-ts]] Her "
         "tomb stands in the church he built. It is an arched tomb-chest carved with reliefs, and on it lies her effigy in "
         "medieval dress.[[cite:wrc-cadw,wrc-ts]] It stood at first at the west end of the north aisle, and now lies in the north "
-        "cloister.[[cite:wrc-ts]] I think there is something very tender in it: a church raised in grief as well as in faith.",
+        "cloister.[[cite:wrc-ts]] It is a church raised in grief as well as in faith.",
         "Her daughter, Lady Ffrench, later gave the great east window in memory of her own husband, Sir Thomas Ffrench, who died "
         "in 1892. At its centre is a Pietà, Mary holding her dead son, and around it are the saints of Wales, the apostles and "
         "the archangels.[[cite:wrc-ts]] So Our Lady of Sorrows looks down over the altar of the church that bears her name.",
@@ -152,7 +152,7 @@ LONG["wrexham-rc-cathedral"] = dict(
         "coal that brought Richard Thompson to the town and paid for the church has more than once threatened to bring its "
         "spire down.",
         "The stone of the cathedral came from the same hills. Minera, in the west of the old parish of Wrexham, was known in Cymraeg as Mwynglawdd, ‘the mine upon the dyke’, from Offa’s Dyke, and in the 1840s most of its people worked in the mines of iron, lead and coal.[[cite:g24-lewis-minera,wrc-ts]]",
-        "Coal brought sorrow to the town as well as wealth. At 2.08 in the morning of 22 September 1934 an explosion tore through the Dennis section of Gresford Colliery, a few miles to the north. Only six of the men below came back, and after forty hours the shafts were sealed.[[cite:g24-wxm-gresford]] Two hundred and sixty-six men and boys died. Almost every village around Wrexham lost someone, two hundred women were widowed and eight hundred children left without a father.[[cite:g24-wxm-gresford]] I remember them here, because the coal that built this church also took them.",
+        "Coal brought sorrow to the town as well as wealth. At 2.08 in the morning of 22 September 1934 an explosion tore through the Dennis section of Gresford Colliery, a few miles to the north. Only six of the men below came back, and after forty hours the shafts were sealed.[[cite:g24-wxm-gresford]] Two hundred and sixty-six men and boys died. Almost every village around Wrexham lost someone, two hundred women were widowed and eight hundred children left without a father.[[cite:g24-wxm-gresford]] The coal that built this church also took them.",
         "## Frederick Roberts of Mold",
         "In 1957 the Mold architect Frederick Roberts added a north-west porch and new sacristies, and reordered the sanctuary "
         "to take the bishop’s throne, the cathedra, and the canons’ stalls. He moved Pugin’s old high altar into what became "
@@ -203,13 +203,13 @@ LONG["wrexham-rc-cathedral"] = dict(
         "yn Llanidloes tua 1537 a’i fagu’n Brotestant. Aeth yn gyntaf i Rydychen ac yna i Goleg St John, Caergrawnt, ac yn 1562 "
         "gadawodd Gaergrawnt a dod adref i Gymru.[[cite:pt-gwyn-dwb]]",
         "Cadwodd ysgol mewn un lle ar ôl y llall o gwmpas Wrecsam, a thra oedd yn Owrtyn daeth yn Gatholig. O hynny ymlaen bu’n "
-        "rhaid iddo symud o le i le i gadw o afael yr awdurdodau. Fe’i daliwyd yn Wrecsam yn 1579 ond dihangodd, ac fe’i "
-        "harestiwyd eilwaith ym mis Gorffennaf 1580.[[cite:pt-gwyn-dwb]]",
+        "rhaid iddo symud o le i le i gadw o afael yr awdurdodau. Yn y diwedd fe’i "
+        "harestiwyd ym mis Gorffennaf 1580.[[cite:pt-gwyn-dwb]]",
         "## Yr Ysgol yn yr Ysgubor",
         "Deuai Gwyn o deulu a olrheiniai ei linach i Fleddyn, a fu’n rheoli Powys yn yr unfed ganrif ar ddeg, ac yn Saesneg fe’i gelwid yn Richard White. Yng Nghaergrawnt fe’i cynhaliwyd yn bennaf gan Feistr ei goleg, Dr Bullock.[[cite:pt-gwyn-dwb,g27-nce-gwyn]] Yn ôl yng Nghymru enillodd enw fel ysgolhaig Cymraeg. Priododd Catherine, a bu iddynt chwech o blant.[[cite:pt-gwyn-dwb,g27-cathenc-gwyn]]",
         "Dan bwysau oherwydd ei ffydd, agorodd ysgol yn ddiweddarach yn Erbistog, ar lan Dyfrdwy, a’i deulu’n byw mewn hen ysgubor. Yn 1579 fe’i hadnabuwyd ym marchnad Wrecsam, ond dihangodd drannoeth a bu’n rhydd am flwyddyn a hanner.[[cite:g27-nce-gwyn,pt-gwyn-dwb,g27-wrexhamhist-gwyn]]",
-        "## Pedair Blynedd yn y Carchar",
-        "Am bedair blynedd fe’i cadwyd yn y carchar. Yn y blynyddoedd hynny ysgrifennodd gerddi yn Gymraeg, a alwai’n garolau, i "
+        "## Carolau yn y Carchar",
+        "Yn y carchar ysgrifennodd gerddi yn Gymraeg, a alwai’n garolau, i "
         "amddiffyn y ffydd Gatholig, fel y daeth ysgolfeistr Llanidloes yn un o feirdd ei bobl hefyd.[[cite:pt-gwyn-dwb]] Fe’i "
         "cafwyd yn euog ar 9 Hydref 1584 a’i roi i farwolaeth yn Wrecsam ar 15 Hydref.[[cite:pt-gwyn-dwb,wrc-ts]] Mae Eglwys Rufain "
         "yn ei gyfrif yn ferthyr cyntaf iddi yng Nghymru.[[cite:pt-gwyn-dwb]]",
@@ -245,8 +245,8 @@ LONG["wrexham-rc-cathedral"] = dict(
         "## Ellen Thompson",
         "Dair blynedd cyn codi’r eglwys, bu farw Ellen, gwraig Richard Thompson, o’r colera, yn 1854.[[cite:wrc-ts]] Saif ei bedd yn "
         "yr eglwys a gododd ef. Cist fedd fwaog wedi’i cherfio â cherfwedd ydyw, ac arni gorwedd ei delw mewn gwisg ganoloesol.[[cite:wrc-cadw,wrc-ts]] "
-        "Safai ar y dechrau ym mhen gorllewinol yr eil ogleddol, ac mae’n awr yn y clwystr gogleddol.[[cite:wrc-ts]] Credaf fod rhywbeth "
-        "tyner iawn ynddi: eglwys a godwyd mewn galar yn ogystal â mewn ffydd.",
+        "Safai ar y dechrau ym mhen gorllewinol yr eil ogleddol, ac mae’n awr yn y clwystr gogleddol.[[cite:wrc-ts]] Eglwys ydyw a godwyd "
+        "mewn galar yn ogystal â mewn ffydd.",
         "Rhoddodd ei merch, y Fonesig Ffrench, y ffenestr ddwyreiniol fawr yn ddiweddarach er cof am ei gŵr ei hun, Syr Thomas Ffrench, "
         "a fu farw yn 1892. Yn ei chanol mae Pietà, Mair yn dal ei mab marw, ac o’i chwmpas mae saint Cymru, yr apostolion a’r "
         "archangylion.[[cite:wrc-ts]] Felly mae Mair Ofidus yn edrych i lawr dros allor yr eglwys sy’n dwyn ei henw.",
@@ -262,7 +262,7 @@ LONG["wrexham-rc-cathedral"] = dict(
         "meindwr ddwywaith oherwydd ymsuddiant y pyllau, unwaith yn gynnar yn yr ugeinfed ganrif ac eto yn 2007.[[cite:wrc-ts]] Mae’r "
         "glo a ddaeth â Richard Thompson i’r dref ac a dalodd am yr eglwys wedi bygwth dwyn ei meindwr i lawr fwy nag unwaith.",
         "Daeth carreg yr eglwys gadeiriol o’r un bryniau. Roedd Mwynglawdd, yng ngorllewin hen blwyf Wrecsam, yn cael ei enw, ‘y mwyn ar y clawdd’, o Glawdd Offa, ac yn y 1840au roedd y rhan fwyaf o’i bobl yn gweithio ym mwyngloddiau haearn, plwm a glo.[[cite:g24-lewis-minera,wrc-ts]]",
-        "Daeth y glo â thristwch i’r dref yn ogystal â chyfoeth. Am 2.08 fore 22 Medi 1934 rhwygodd ffrwydrad drwy adran Dennis Glofa Gresffordd, ychydig filltiroedd i’r gogledd. Dim ond chwech o’r dynion dan ddaear a ddaeth yn ôl, ac ar ôl deugain awr seliwyd y siafftiau.[[cite:g24-wxm-gresford]] Bu farw dau gant chwe deg a chwech o ddynion a bechgyn. Collodd bron bob pentref o gwmpas Wrecsam rywun, gadawyd dau gant o wragedd yn weddw ac wyth gant o blant heb dad.[[cite:g24-wxm-gresford]] Rwy’n eu cofio yma, oherwydd y glo a gododd yr eglwys hon a’u cymerodd hwythau hefyd.",
+        "Daeth y glo â thristwch i’r dref yn ogystal â chyfoeth. Am 2.08 fore 22 Medi 1934 rhwygodd ffrwydrad drwy adran Dennis Glofa Gresffordd, ychydig filltiroedd i’r gogledd. Dim ond chwech o’r dynion dan ddaear a ddaeth yn ôl, ac ar ôl deugain awr seliwyd y siafftiau.[[cite:g24-wxm-gresford]] Bu farw dau gant chwe deg a chwech o ddynion a bechgyn. Collodd bron bob pentref o gwmpas Wrecsam rywun, gadawyd dau gant o wragedd yn weddw ac wyth gant o blant heb dad.[[cite:g24-wxm-gresford]] Y glo a gododd yr eglwys hon a’u cymerodd hwythau hefyd.",
         "## Frederick Roberts o’r Wyddgrug",
         "Yn 1957 ychwanegodd y pensaer Frederick Roberts o’r Wyddgrug borth gogledd-orllewinol a festrïoedd newydd, ac ad-drefnu’r "
         "cysegr i dderbyn gorsedd yr esgob, y gadair, a seddau’r canoniaid. Symudodd hen allor fawr Pugin i’r hyn a ddaeth yn Gapel y "

@@ -40,9 +40,9 @@ FAQ = {
          "Pa lawysgrif sy’n ei chadw?",
          "Llawysgrif Peniarth 50, Hengwrt 34 gynt, yn Llyfrgell Genedlaethol Cymru, a ddyddir tua 1445 ac a ysgrifennwyd gan gopïydd o’r enw Dafydd. Dangosodd J. Gwenogvryn Evans yn 1899 nad oedd yn llaw Gwilym Tew, y priodolwyd hi iddo."),
         ("Who edited the poem?",
-         "A. O. H. Jarman edited Peirian Vaban from Peniarth 50 in the Bulletin of the Board of Celtic Studies in 1952.",
+         "A. O. H. Jarman edited Peirian Vaban from Peniarth 50 in the Bulletin of the Board of Celtic Studies in 1951.",
          "Pwy a olygodd y gerdd?",
-         "Golygodd A. O. H. Jarman Peirian Vaban o Peniarth 50 ym Mwletin y Bwrdd Gwybodau Celtaidd yn 1952."),
+         "Golygodd A. O. H. Jarman Peirian Vaban o Peniarth 50 ym Mwletin y Bwrdd Gwybodau Celtaidd yn 1951."),
     ],
     "text-elaeth.html": [
         ("Who was Elaeth?",

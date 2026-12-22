@@ -13,7 +13,9 @@ def setup(build_globals):
 
 GROUPS = [  # (heading EN, heading CY, place ids, newest first)
     ("Burial Chambers and Cromlechs", "Siambrau Claddu a Chromlechi",
-     ["pant-y-saer-and-the-tombs-of-benllech", "tombs-and-stones-of-four-crosses", "tombs-and-stones-of-west-llyn",
+     ["standing-stones-of-glynllifon", "bwlch-y-ddeufaen-and-the-old-road", "sling-and-the-stones-of-arfon",
+      "maen-chwyf-and-the-stones-of-rhosybol", "hendrefor-and-the-stones-of-cwm-cadnant", "bryn-yr-hen-bobl-and-the-tombs-of-plas-newydd",
+      "pant-y-saer-and-the-tombs-of-benllech", "tombs-and-stones-of-four-crosses", "tombs-and-stones-of-west-llyn",
       "tombs-of-eifionydd", "bachwen-and-the-monuments-of-clynnog", "carneddau-hengwm-and-the-circles-of-ardudwy",
       "tombs-of-dyffryn-ardudwy-and-llanfair", "tyddyn-bleiddyn-and-ffynnon-fair-cefn", "monuments-of-llandrillo",
       "monuments-of-the-upper-conwy", "hendre-waelod-and-llety-r-filiast", "maen-y-bardd-and-the-stones-of-tal-y-fan",
