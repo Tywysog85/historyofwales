@@ -22,8 +22,6 @@ en/people/elen-luyddog   d5-02 read-through: cut repeated Arfon, Sulpicius and s
 cy/pobl/elen-luyddog   d5-02 read-through: cut repeated Arfon, Sulpicius and sons sentences
 en/people/eleri   d5-02 read-through: cut repeated Iolo/Llancarfan and Philip Leigh lines
 cy/pobl/eleri   d5-02 read-through: cut repeated Iolo/Llancarfan and Philip Leigh lines
-en/people/ednyfed-fychan   fact-check d5-01: repeated lines cut (Dafydd support, sons as stewards, Lloyd 'shade')
-cy/pobl/ednyfed-fychan   fact-check d5-01: repeated lines cut (Dafydd support, sons as stewards, Lloyd 'shade')
 en/people/edward-hughes-kinmel   fact-check d5-01: repeated Dinorben and Michael Hughes intros cut
 cy/pobl/edward-hughes-kinmel   fact-check d5-01: repeated Dinorben and Michael Hughes intros cut
 en/people/lleuddad   fact-check d11-00 read-through: repeated Cilgerran fair and straight-line lines cut
