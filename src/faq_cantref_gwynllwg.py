@@ -1,0 +1,30 @@
+"""Questions People Ask for the cantref of Gwynllŵg (the Cantrefi of Wales section, 22 Dec 2026), from the page's own text."""
+
+FAQ = {
+    "place-cantref-gwynllwg.html": [
+        ("Where was Gwynllŵg?",
+         "Gwynllŵg was the cantref of Morgannwg between the Rhymney and the Usk, the last cantref of the old kingdom of Glywysing. It took in Newport, Bassaleg, Machen and the Wentloog Level along the Severn shore. Across the Usk lay Gwent and Caerleon.",
+         "Ble roedd Gwynllŵg?",
+         "Gwynllŵg oedd cantref Morgannwg rhwng Rhymni ac Wysg, cantref olaf hen deyrnas Glywysing. Roedd Casnewydd, Basaleg, Machen a Gwastadedd Gwynllŵg ar lan Hafren ynddo. Dros afon Wysg roedd Gwent a Chaerllion."),
+        ("Where does the name Gwynllŵg come from?",
+         "It is named after Gwynllyw, the eldest son of King Glywys and the father of St Cadog. The name is made like Morgannwg and Seisyllwg, a man’s name with the ending -wg. Its oldest written form is Guinnliguiauc, and in English it became Wentloog.",
+         "O ble daw’r enw Gwynllŵg?",
+         "Fe’i henwyd ar ôl Gwynllyw, mab hynaf y brenin Glywys a thad Sant Cadog. Mae’r enw wedi’i lunio fel Morgannwg a Seisyllwg, enw dyn a’r terfyniad -wg. Y ffurf ysgrifenedig hynaf arno yw Guinnliguiauc, ac yn Saesneg daeth yn Wentloog."),
+        ("What were the commotes of Gwynllŵg?",
+         "The list of cantrefi and commotes in the Red Book of Hergest gives five: Yr Heid, Y Dref Berfedd, Edelygion, Eithaf and Y Mynydd. Edelygion, round Machen, was held by the Welsh lords of Gwynllŵg in the thirteenth century, by Morgan ap Hywel and then his grandson Maredudd ap Gruffudd.",
+         "Beth oedd cymydau Gwynllŵg?",
+         "Mae rhestr y cantrefi a’r cymydau yn Llyfr Coch Hergest yn rhoi pump: Yr Heid, Y Dref Berfedd, Edelygion, Eithaf ac Y Mynydd. Daliwyd Edelygion, o amgylch Machen, gan arglwyddi Cymreig Gwynllŵg yn y drydedd ganrif ar ddeg, gan Forgan ap Hywel ac yna ei ŵyr Maredudd ap Gruffudd."),
+        ("Who was St Woolos?",
+         "St Woolos is Gwynllyw, the king who gave his name to the cantref; Woolos is the English form of his name. He married Gwladys, daughter of Brychan Brycheiniog, and their son was St Cadog. His church on Stow Hill, founded about AD 500, became his grave and is Newport Cathedral today. His feast day is 29 March.",
+         "Pwy oedd St Woolos?",
+         "Gwynllyw yw St Woolos, y brenin a roddodd ei enw i’r cantref; Woolos yw’r ffurf Saesneg ar ei enw. Priododd Wladys ferch Brychan Brycheiniog, a’u mab oedd Sant Cadog. Daeth ei eglwys ar Allt Stow, a sefydlwyd tua 500 OC, yn fedd iddo, a hi yw Eglwys Gadeiriol Casnewydd heddiw. Ei ŵyl yw 29 Mawrth."),
+        ("Who were the Welsh lords of Gwynllŵg and Caerleon?",
+         "They were the descendants of Caradog ap Gruffudd. His grandson Morgan ab Owain made himself lord of Caerleon in the rising of 1136 and was recognised by Henry II in 1154. Morgan’s brother Iorwerth won back Caerleon in 1173 with the help of the Lord Rhys, Iorwerth’s son Hywel founded Llantarnam Abbey in 1179, and Hywel’s son Morgan ap Hywel held Machen until he died in 1248.",
+         "Pwy oedd arglwyddi Cymreig Gwynllŵg a Chaerllion?",
+         "Disgynyddion Caradog ap Gruffudd oedden nhw. Gwnaeth ei ŵyr Morgan ab Owain ei hun yn arglwydd Caerllion yng ngwrthryfel 1136, a chydnabu Harri II ef yn 1154. Adenillodd brawd Morgan, Iorwerth, Gaerllion yn 1173 gyda chymorth yr Arglwydd Rhys, sefydlodd mab Iorwerth, Hywel, Abaty Llantarnam yn 1179, a daliodd mab Hywel, Morgan ap Hywel, Fachen hyd ei farw yn 1248."),
+        ("Who was Ifor Hael?",
+         "Ifor ap Llywelyn of Bassaleg, of the family of Tredegar and Gwern-y-Clepa, flourished about 1340 to 1360. Dafydd ap Gwilym made him his patron and gave him the name Ifor Hael, Ifor the Generous, and in seven poems shows a very special friendship between them. Ifor Hael became the pattern of the ideal patron for later Welsh poets.",
+         "Pwy oedd Ifor Hael?",
+         "Roedd Ifor ap Llywelyn o Fasaleg, o deulu Tredegar a Gwern-y-Clepa, yn ei flodau tua 1340 i 1360. Gwnaeth Dafydd ap Gwilym ef yn noddwr iddo a rhoi iddo’r enw Ifor Hael, ac mewn saith cerdd mae’n dangos cyfeillgarwch arbennig iawn rhyngddynt. Daeth Ifor Hael yn batrwm o’r noddwr delfrydol i feirdd Cymraeg diweddarach."),
+    ],
+}

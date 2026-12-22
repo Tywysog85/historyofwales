@@ -1,0 +1,30 @@
+"""Questions People Ask for the cantref of Penychen (the Cantrefi of Wales section, 22 Dec 2026), from the page's own text."""
+
+FAQ = {
+    "place-cantref-penychen.html": [
+        ("Where was Penychen?",
+         "Penychen was a cantref of Morgannwg. J. E. Lloyd wrote that it lay across the Thaw from Gorfynydd and stretched as far as the Taff, so it ran from the Vale of Glamorgan up into the hills of Meisgyn and the Rhondda, with Llancarfan, Llandaff, St Fagans and Llantrisant inside it. The name is old: it appears as ‘Penn Ohen’ in a ninth-century life of St Paul Aurelian.",
+         "Ble roedd Penychen?",
+         "Cantref ym Morgannwg oedd Penychen. Ysgrifennodd J. E. Lloyd ei fod yn gorwedd dros Ddawan o Orfynydd ac yn ymestyn hyd at Daf, felly rhedai o Fro Morgannwg i fyny i fryniau Meisgyn a’r Rhondda, a Llancarfan, Llandaf, Sain Ffagan a Llantrisant ynddo. Mae’r enw’n hen: fe’i ceir fel ‘Penn Ohen’ mewn buchedd Sant Paul Aurelian o’r nawfed ganrif."),
+        ("What were the commotes of Penychen?",
+         "The list in the Red Book of Hergest gives four: Meisgyn, Glyn Rhondda, Maenor Tal-y-fan and Maenor Ruthyn. Lloyd judged that these, as usually given, were the ‘members’ of the Norman lordship of Glamorgan, so they leave out the Vale, which the lord kept for himself. Meisgyn lived on as the hundred of Miskin, and Glyn Rhondda was the parish of Ystradyfodwg.",
+         "Beth oedd cymydau Penychen?",
+         "Mae’r rhestr yn Llyfr Coch Hergest yn rhoi pedwar: Meisgyn, Glyn Rhondda, Maenor Tal-y-fan a Maenor Ruthun. Barnodd Lloyd mai ‘aelodau’ arglwyddiaeth Normanaidd Morgannwg oedd y rhain, fel y’u rhoddir fel arfer, felly nid ydynt yn cynnwys y Fro, a gadwodd yr arglwydd iddo’i hun. Parhaodd Meisgyn fel hwndrwd Meisgyn, a phlwyf Ystradyfodwg oedd Glyn Rhondda."),
+        ("Was Llandaff in Penychen?",
+         "Yes. Lloyd wrote that Penychen held two church centres of the first rank: one was the seat of the bishop of Morgannwg, at Llandaff on the Taff, and the other was Nant Carfan, Llancarfan, the clas of St Cadog. Llandaff had a ‘priest of Teilo’ and twenty-four canons, and Bishop Urban began to rebuild its small cathedral in 1120.",
+         "Oedd Llandaf ym Mhenychen?",
+         "Oedd. Ysgrifennodd Lloyd fod gan Benychen ddwy ganolfan eglwysig o’r radd flaenaf: sedd esgob Morgannwg yn Llandaf ar Daf, a Nant Carfan, Llancarfan, clas Sant Cadog. Roedd gan Landaf ‘offeiriad Teilo’ a phedwar ar hugain o ganoniaid, a dechreuodd yr Esgob Urban ailgodi ei heglwys gadeiriol fach yn 1120."),
+        ("Who founded Llancarfan?",
+         "St Cadog, son of Gwynllyw, prince of Glywysing, and Gwladus, daughter of King Brychan. The Dictionary of Welsh Biography calls the monastery at Llancarfan his great achievement, where he became renowned for his learning and as a teacher of saints. Lloyd records that its abbot ruled thirty-six canons, and the Life of Cadog was written about 1075 by Lifris, master of Llancarfan.",
+         "Pwy sefydlodd Llancarfan?",
+         "Sant Cadog, mab Gwynllyw, tywysog Glywysing, a Gwladus, merch y Brenin Brychan. Mae’r Bywgraffiadur yn galw’r fynachlog yn Llancarfan yn gamp fawr iddo, lle daeth yn enwog am ei ddysg ac fel athro saint. Cofnoda Lloyd fod ei habad yn rheoli un ar bymtheg ar hugain o ganoniaid, ac ysgrifennwyd Buchedd Cadog tua 1075 gan Lifris, athro Llancarfan."),
+        ("Who were the Welsh lords of Meisgyn?",
+         "They were of the line of Iestyn ap Gwrgant, the last Welsh ruler of Morgannwg. Lloyd wrote that after the Norman conquest Meisgyn, Glyn Rhondda and Senghenydd were left in Welsh hands. In the thirteenth century Hywel ap Maredudd, great-grandson of Iestyn, held Meisgyn and from 1228 Glyn Rhondda too; he helped Llywelyn ab Iorwerth take Neath castle in 1231, and in 1246 Richard de Clare drove him out and built Llantrisant castle.",
+         "Pwy oedd arglwyddi Cymreig Meisgyn?",
+         "Roedden nhw o linach Iestyn ap Gwrgant, rheolwr Cymreig olaf Morgannwg. Ysgrifennodd Lloyd i Feisgyn, Glyn Rhondda a Senghennydd gael eu gadael yn nwylo’r Cymry wedi’r goncwest Normanaidd. Yn y drydedd ganrif ar ddeg daliai Hywel ap Maredudd, gor-ŵyr Iestyn, Feisgyn, ac o 1228 Lyn Rhondda hefyd; helpodd Lywelyn ab Iorwerth i gipio castell Castell-nedd yn 1231, ac yn 1246 gyrrodd Richard de Clare ef allan a chododd castell Llantrisant."),
+        ("Where was Iolo Morganwg born?",
+         "In the parish of Llancarfan, in the Vale of Glamorgan, within old Penychen. The Dictionary of Welsh Biography records that Edward Williams, Iolo Morganwg, was the son of Edward Williams of Pennon in that parish, born by his own account on 10 March 1747, and that he made his home at nearby Trefflemin, Flemingston, where he died on 18 December 1826.",
+         "Ble ganwyd Iolo Morganwg?",
+         "Ym mhlwyf Llancarfan, ym Mro Morgannwg, o fewn hen Benychen. Cofnoda’r Bywgraffiadur fod Edward Williams, Iolo Morganwg, yn fab i Edward Williams o Bennon yn y plwyf hwnnw, wedi’i eni yn ôl ei hanes ei hun ar 10 Mawrth 1747, ac iddo wneud ei gartref yn Nhrefflemin gerllaw, lle bu farw ar 18 Rhagfyr 1826."),
+    ],
+}
