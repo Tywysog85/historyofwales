@@ -1022,7 +1022,7 @@ ADD["person:david-brunt"] = dict(
         "In the same year he took the top entrance scholarship at Aberystwyth, worth £40 a year for the same three years. For the son of a farm worker who had gone down the pit, those two awards opened the way to the university, and to everything that followed.[[cite:f26a-dwb-brunt]]",
         "## From the Front to the Air Ministry",
         "When the war ended he did not go back to teaching. He entered the Meteorological Office, which in 1921 became part of the Air Ministry, and he went on with his own research there.[[cite:f26a-dwb-brunt]]",
-        "His study of the lowest layers of the air, the BBC says, had been spurred by the use of poison gas in that war. He was brilliant at mathematics, and he saw early how statistics could master great piles of data.[[cite:f26a-dwb-brunt]][[cite:g52-bbc-brunt]]",
+        "His study of the lowest layers of the air, the BBC says, had been spurred by the use of poison gas in that war.[[cite:f26a-dwb-brunt]][[cite:g52-bbc-brunt]]",
         "His first book, Combination of Observations, came out in 1917, while the war was still being fought. It was followed in 1928 by Meteorology, and then by the great Physical and Dynamical Meteorology of 1934 and the two books he wrote for everyone.[[cite:f26a-dwb-brunt]]",
         "## Leader of the Learned Societies",
         "His fellow scientists trusted him to lead them. He was president of the Royal Meteorological Society from 1942 to 1944, and that society gave him both its Buchan prize and its Symons gold medal.[[cite:f26a-dwb-brunt]]",
@@ -1038,7 +1038,7 @@ ADD["person:david-brunt"] = dict(
         "Yn yr un flwyddyn cipiodd brif ysgoloriaeth fynediad Aberystwyth, gwerth £40 y flwyddyn am yr un tair blynedd. I fab gwas fferm a aethai i lawr y pwll, agorodd y ddwy wobr honno’r ffordd i’r brifysgol, ac i bopeth a ddilynodd.[[cite:f26a-dwb-brunt]]",
         "## O’r ffrynt i’r Weinyddiaeth Awyr",
         "Wedi i’r rhyfel ddod i ben nid aeth yn ôl i ddysgu. Aeth i’r Swyddfa Dywydd, a ddaeth yn rhan o’r Weinyddiaeth Awyr yn 1921, a pharhaodd â’i ymchwil ei hun yno.[[cite:f26a-dwb-brunt]]",
-        "Ysgogwyd ei astudiaeth o haenau isaf yr awyr, medd y BBC, gan y defnydd o nwy gwenwynig yn y rhyfel hwnnw. Roedd yn ddisglair mewn mathemateg, a gwelodd yn gynnar sut y gallai ystadegaeth feistroli tomenni o ddata.[[cite:f26a-dwb-brunt]][[cite:g52-bbc-brunt]]",
+        "Ysgogwyd ei astudiaeth o haenau isaf yr awyr, medd y BBC, gan y defnydd o nwy gwenwynig yn y rhyfel hwnnw.[[cite:f26a-dwb-brunt]][[cite:g52-bbc-brunt]]",
         "Daeth ei lyfr cyntaf, Combination of Observations, allan yn 1917, a’r rhyfel yn dal i gael ei ymladd. Fe’i dilynwyd yn 1928 gan Meteorology, ac wedyn gan y gwaith mawr Physical and Dynamical Meteorology yn 1934 a’r ddau lyfr a ysgrifennodd i bawb.[[cite:f26a-dwb-brunt]]",
         "## Arweinydd y cymdeithasau dysgedig",
         "Roedd ei gyd-wyddonwyr yn ymddiried ynddo i’w harwain. Bu’n llywydd y Gymdeithas Feteorolegol Frenhinol o 1942 hyd 1944, a rhoddodd y gymdeithas honno iddo ei gwobr Buchan a’i medal aur Symons.[[cite:f26a-dwb-brunt]]",
@@ -1053,7 +1053,7 @@ ADD["person:david-brunt"] = dict(
 ADD["person:cynfarch-oer"] = dict(
     en=[
         "## Nyfain, Daughter of Brychan",
-        "The Britons of the North lived on in memory as well as in names, and Welsh tradition remembered the household of Cynfarch too. His wife, the genealogies say, was Nyfain, daughter of Brychan, and she was the mother of Urien and of his sister Efrddyl.[[cite:f26a-wcd-cynfarch]]",
+        "The Britons of the North lived on in memory as well as in names, and Welsh tradition remembered Cynfarch’s wife Nyfain, daughter of Brychan, too.[[cite:f26a-wcd-cynfarch]]",
         "A triad, one of the old groups of three in which Welsh learning was kept, names her among the ‘Three Fair Womb-Burdens’ of the Isle of Britain, for she bore twins, Urien and Efrddyl. That is the version in the manuscript Peniarth 50. The Peniarth 47 version makes it triplets, Urien, Llew and Arawn.[[cite:f26a-wcd-cynfarch]]",
         "## Four Sons in Hanesyn Hen",
         "Another old tract, Hanesyn Hen, gives Cynfarch four sons: Llew, Arawn, Urien and Anarawn, who is called ‘archesgob Llydaw’, archbishop of Brittany. Cynfarch was also the father of a daughter, Enynny.[[cite:f26a-wcd-cynfarch]]",
@@ -1068,7 +1068,7 @@ ADD["person:cynfarch-oer"] = dict(
     ],
     cy=[
         "## Nyfain ferch Brychan",
-        "Bu Brythoniaid y Gogledd fyw yn y cof yn ogystal â mewn enwau, a chofiai traddodiad Cymru deulu Cynfarch hefyd. Ei wraig, medd yr achau, oedd Nyfain ferch Brychan, a hi oedd mam Urien a’i chwaer Efrddyl.[[cite:f26a-wcd-cynfarch]]",
+        "Bu Brythoniaid y Gogledd fyw yn y cof yn ogystal â mewn enwau, a chofiai traddodiad Cymru wraig Cynfarch, Nyfain ferch Brychan, hefyd.[[cite:f26a-wcd-cynfarch]]",
         "Mae triawd, un o’r hen grwpiau o dri y cedwid dysg Cymru ynddynt, yn ei henwi ymhlith ‘Tri Gwyndorllwyth’ Ynys Prydain, gan iddi esgor ar efeilliaid, Urien ac Efrddyl. Dyna’r fersiwn yn llawysgrif Peniarth 50. Gwna fersiwn Peniarth 47 hwy’n dripledi, Urien, Llew ac Arawn.[[cite:f26a-wcd-cynfarch]]",
         "## Pedwar mab yn Hanesyn Hen",
         "Rhydd hen dract arall, Hanesyn Hen, bedwar mab i Gynfarch: Llew, Arawn, Urien ac Anarawn, a elwir yn ‘archesgob Llydaw’. Roedd Cynfarch hefyd yn dad i ferch, Enynny.[[cite:f26a-wcd-cynfarch]]",

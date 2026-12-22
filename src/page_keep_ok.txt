@@ -2,3 +2,11 @@
 # Only for a deliberate change: a page moved or merged into another, a wrong reference or picture taken out by the fact-check.
 # One page a line, then why:   en/people/some-page   merged into en/people/other-page
 # The build takes the page's new counts into src/page_keep.tsv and removes its line by itself (commit both files).
+en/people/elen-luyddog   d5-02 read-through: cut repeated Arfon, Sulpicius and sons sentences
+cy/pobl/elen-luyddog   d5-02 read-through: cut repeated Arfon, Sulpicius and sons sentences
+en/people/eleri   d5-02 read-through: cut repeated Iolo/Llancarfan and Philip Leigh lines
+cy/pobl/eleri   d5-02 read-through: cut repeated Iolo/Llancarfan and Philip Leigh lines
+en/people/ednyfed-fychan   fact-check d5-01: repeated lines cut (Dafydd support, sons as stewards, Lloyd 'shade')
+cy/pobl/ednyfed-fychan   fact-check d5-01: repeated lines cut (Dafydd support, sons as stewards, Lloyd 'shade')
+en/people/edward-hughes-kinmel   fact-check d5-01: repeated Dinorben and Michael Hughes intros cut
+cy/pobl/edward-hughes-kinmel   fact-check d5-01: repeated Dinorben and Michael Hughes intros cut

@@ -315,11 +315,11 @@ ADD["person:dafydd-wigley"] = dict(
         "Dros ugain mlynedd yn ddiweddarach roedd yn dal i wylio’r un ffordd: yn Rhagfyr 1998 dywedodd Peter Hain wrtho fod y "
         "Swyddfa Gymreig yn trafod gydag Ymddiriedolaeth Rebecca, a oedd yn berchen ar y waliau bob ochr i’r Cob.[[cite:g41-hansard-cob-1998]] "
         "Daeth ei eiriau olaf a gofnodwyd yn Nhŷ’r Cyffredin ar 11 Mai 2001.[[cite:g58-hansard-wigley]]",
-        "## Y llechi a doodd y byd",
+        "## Y llechi a doeodd y byd",
         "Daeth y llechi y bu’n galaru am eu dirywiad yn 1974, yn y diwedd, yn waith balchaf iddo dros ei gornel ei hun o Gymru. "
         "Erbyn y 1890au roedd diwydiant llechi Cymru wedi cyflogi tua 17,000 o weithwyr a chynhyrchu bron i 500,000 tunnell y "
         "flwyddyn; yn 1830 roedd gan hanner adeiladau Efrog Newydd doeau o lechi Cymru, ac maent ar Neuadd San Steffan yn "
-        "Llundain, Adeilad yr Arddangosfa Frenhinol ym Melbourne a Neuadd y Ddinas yn Copenhagen.[[cite:tx-slt-museum]]",
+        "Llundain, Adeilad yr Arddangosfa Frenhinol ym Melbourne a Neuadd y Ddinas yng Nghopenhagen.[[cite:tx-slt-museum]]",
         "Am dros bum mlynedd bu’r Arglwydd Wigley’n cadeirio Grŵp Llywio Partneriaeth Llechi Cymru. Pan ddaeth tirwedd y llechi "
         "yn bedwerydd Safle Treftadaeth y Byd yng Nghymru, meddai: “Partners have worked tirelessly over more than a decade to "
         "reach this important milestone.”[[cite:tx-slt-museum]] Siaradodd â Phwyllgor Treftadaeth y Byd o’r Amgueddfa Lechi "
@@ -724,8 +724,6 @@ ADD["person:d-j-williams"] = dict(
         "at Stephens’ School in Llanybydder, and from 1908 to 1910 he was a pupil-teacher at Llandrillo in Edeyrnion, before "
         "going on to the Old College School in Carmarthen. After graduating at Aberystwyth he won a Meyricke Scholarship in "
         "1916 to Jesus College.[[cite:pm-djw-dwb]]",
-        "At Fishguard he taught English and physical education from 1919 to 1936, and from 1937 until he retired in 1945 he "
-        "taught Welsh.[[cite:pm-djw-dwb]]",
         "## The Parish of Llansawel",
         "The square mile of his stories lay in the old parish of Llansawel, where he was born. Samuel Lewis described it in "
         "1849: a parish eleven miles north of Llandeilo on the road to Lampeter, with 982 people (from the census of 1841) in the hamlets of Edwinsford, "
@@ -764,8 +762,6 @@ ADD["person:d-j-williams"] = dict(
         "Stephens yn Llanybydder, ac o 1908 i 1910 bu’n ddisgybl-athro yn Llandrillo yn Edeirnion, cyn mynd ymlaen i Ysgol yr "
         "Hen Goleg yng Nghaerfyrddin. Wedi graddio yn Aberystwyth enillodd Ysgoloriaeth Meyricke yn 1916 i Goleg yr "
         "Iesu.[[cite:pm-djw-dwb]]",
-        "Yn Abergwaun bu’n dysgu Saesneg ac addysg gorfforol o 1919 i 1936, ac o 1937 nes iddo ymddeol yn 1945 bu’n dysgu "
-        "Cymraeg.[[cite:pm-djw-dwb]]",
         "## Plwyf Llansawel",
         "Yn hen blwyf Llansawel, lle cafodd ei eni, yr oedd milltir sgwâr ei straeon. Disgrifiodd Samuel Lewis ef yn 1849: "
         "plwyf un filltir ar ddeg i’r gogledd o Landeilo ar y ffordd i Lanbedr Pont Steffan, gyda 982 o bobl (yn ôl cyfrifiad 1841) yn nhrefi "

@@ -31,30 +31,30 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 - [x] Waun Pwtlyn Long Barrow (Llangadog; Long Barrow; SAM CM012; 51.91763,-3.87876) [A] /en/places/monuments-of-llandovery-and-llangadog (shared page)
 
 ### Conwy
-- [ ] Afon Bedol cist (Capel Curig; Cist burial; SAM CN361; 53.12873,-3.93531) [A]
-- [ ] Cefn-y-Gadfa Stone Rows and Cists (Pentrefoelas; Cist burial; SAM DE094; 53.06730,-3.67570) [A]
-- [ ] Hendre-Waelod Burial Chamber (Llansanffraid Glan Conwy; Chambered Long Cairn; SAM DE125; 53.25599,-3.81106) [A]
-- [ ] Llandudno Burial Chamber (Llandudno; Chambered Long Cairn; SAM CN005; 53.32916,-3.84520) [A]
-- [ ] Maen y Bardd Burial Chamber (Caerhun; Chambered Long Cairn; SAM CN027; 53.22814,-3.88802) [A]
-- [ ] Maen-Pebyll Burial Chamber (Bro Garmon; Long Cairn; SAM DE004; 53.09444,-3.72808) [A]
+- [x] Afon Bedol cist (Capel Curig; Cist burial; SAM CN361; 53.12873,-3.93531) [A] /en/places/monuments-of-the-upper-conwy (shared page)
+- [x] Cefn-y-Gadfa Stone Rows and Cists (Pentrefoelas; Cist burial; SAM DE094; 53.06730,-3.67570) [A] /en/places/monuments-of-the-upper-conwy (shared page)
+- [x] Hendre-Waelod Burial Chamber (Llansanffraid Glan Conwy; Chambered Long Cairn; SAM DE125; 53.25599,-3.81106) [A] /en/places/hendre-waelod-and-llety-r-filiast (shared page)
+- [x] Llandudno Burial Chamber (Llandudno; Chambered Long Cairn; SAM CN005; 53.32916,-3.84520) [A] /en/places/hendre-waelod-and-llety-r-filiast (shared page)
+- [x] Maen y Bardd Burial Chamber (Caerhun; Chambered Long Cairn; SAM CN027; 53.22814,-3.88802) [A] /en/places/maen-y-bardd-and-the-stones-of-tal-y-fan (shared page)
+- [x] Maen-Pebyll Burial Chamber (Bro Garmon; Long Cairn; SAM DE004; 53.09444,-3.72808) [A] /en/places/monuments-of-the-upper-conwy (shared page)
 
 ### Denbighshire
-- [ ] Branas-Uchaf Round Barrow (Llandrillo; Chambered Tomb; SAM ME070; 52.92599,-3.47227) [A]
-- [ ] Tan-y-Coed Burial Chamber (Llandrillo; Chambered Long Cairn; SAM ME048; 52.94542,-3.41878) [A]
-- [ ] Tyddyn Bleiddyn Burial Chamber (Cefnmeiriadog; Chambered Long Cairn; SAM DE007; 53.23984,-3.48887) [A]
+- [x] Branas-Uchaf Round Barrow (Llandrillo; Chambered Tomb; SAM ME070; 52.92599,-3.47227) [A] /en/places/monuments-of-llandrillo (shared page)
+- [x] Tan-y-Coed Burial Chamber (Llandrillo; Chambered Long Cairn; SAM ME048; 52.94542,-3.41878) [A] /en/places/monuments-of-llandrillo (shared page)
+- [x] Tyddyn Bleiddyn Burial Chamber (Cefnmeiriadog; Chambered Long Cairn; SAM DE007; 53.23984,-3.48887) [A] /en/places/tyddyn-bleiddyn-and-ffynnon-fair-cefn (shared page)
 
 ### Gwynedd
 - [ ] Bachwen Burial Chamber (Clynnog; Chambered Long Cairn; SAM CN008; 53.01891,-4.37525) [A]
-- [ ] Bron-y-Foel West Burial Chamber (Dyffryn Ardudwy; Chambered Long Cairn; SAM ME065; 52.80129,-4.06669) [A]
+- [x] Bron-y-Foel West Burial Chamber (Dyffryn Ardudwy; Chambered Long Cairn; SAM ME065; 52.80129,-4.06669) [A] /en/places/tombs-of-dyffryn-ardudwy-and-llanfair (shared page)
 - [ ] Caer-Dynni Burial Chamber (Criccieth; Chambered Long Cairn; SAM CN081; 52.92065,-4.21614) [A]
 - [ ] Carneddau Hengwm Long Cairns (Dyffryn Ardudwy; Chambered Long Cairn; SAM ME007; 52.76468,-4.05662) [A]
 - [ ] Cefn-Isaf Burial Chamber (Llanystumdwy; Chambered Tomb; SAM CN003; 52.94388,-4.25829) [A]
 - [x] Cefnamwlch Burial Chamber (Tudweiliog; Chambered round cairn; SAM CN002; 52.87920,-4.63202) [A] /en/places/cefnamwlch-coetan-arthur
 - [ ] Cilan-Uchaf Burial Chamber (Llanengan; Chambered Tomb; SAM CN104; 52.78246,-4.52179) [A]
 - [ ] Cist Cerrig Burial Chamber & Cup Marked Rock (Dolbenmaen; Chambered Tomb; SAM CN118; 52.92324,-4.16807) [A]
-- [ ] Cors-y-Gedol Burial Chamber (Dyffryn Ardudwy; Chambered Long Cairn; SAM ME038; 52.78482,-4.07249) [A]
+- [x] Cors-y-Gedol Burial Chamber (Dyffryn Ardudwy; Chambered Long Cairn; SAM ME038; 52.78482,-4.07249) [A] /en/places/tombs-of-dyffryn-ardudwy-and-llanfair (shared page)
 - [ ] Cromlech Farm Burial Chamber, Four Crosses (Llannor; Chambered Tomb; SAM CN095; 52.91991,-4.38271) [A]
-- [ ] Gwern Einion Burial Chamber (Llanfair; Chambered Tomb; SAM ME011; 52.83641,-4.09858) [A]
+- [x] Gwern Einion Burial Chamber (Llanfair; Chambered Tomb; SAM ME011; 52.83641,-4.09858) [A] /en/places/tombs-of-dyffryn-ardudwy-and-llanfair (shared page)
 - [ ] Penarth Burial Chamber (Clynnog; Chambered Tomb; SAM CN078; 53.03379,-4.34287) [A]
 - [ ] Rhiw Burial Chambers (Aberdaron; Chambered Long Cairn; SAM CN026; 52.82757,-4.61708) [A]
 - [ ] Sling Burial Chamber (Llandygai; Chambered Tomb; SAM CN119; 53.18045,-4.08817) [A]
@@ -162,17 +162,17 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 - [ ] Stone Circle and Round Cairns, Hirnant (Blaenrheidol; Stone Circle; SAM CD014; 52.43864,-3.83563) [A]
 
 ### Conwy
-- [ ] Bryn Derwydd stone circle (Penmaenmawr; Stone Circle; SAM CN339; 53.25731,-3.90185) [A]
-- [ ] Cefn Llechen Stone Circle (Henryd; Stone Circle; SAM CN124; 53.26002,-3.87921) [A]
-- [ ] Cefn Maen Amor stone circle (Henryd; Stone Circle; SAM CN355; 53.24430,-3.89161) [A]
-- [ ] Cerrig Pryfaid Stone Circle (Caerhun; Stone Circle; SAM CN130; 53.22367,-3.91191) [A]
+- [x] Bryn Derwydd stone circle (Penmaenmawr; Stone Circle; SAM CN339; 53.25731,-3.90185) [A] /en/places/maen-y-bardd-and-the-stones-of-tal-y-fan (shared page)
+- [x] Cefn Llechen Stone Circle (Henryd; Stone Circle; SAM CN124; 53.26002,-3.87921) [A] /en/places/maen-y-bardd-and-the-stones-of-tal-y-fan (shared page)
+- [x] Cefn Maen Amor stone circle (Henryd; Stone Circle; SAM CN355; 53.24430,-3.89161) [A] /en/places/maen-y-bardd-and-the-stones-of-tal-y-fan (shared page)
+- [x] Cerrig Pryfaid Stone Circle (Caerhun; Stone Circle; SAM CN130; 53.22367,-3.91191) [A] /en/places/maen-y-bardd-and-the-stones-of-tal-y-fan (shared page)
 
 ### Denbighshire
 - [ ] Bryn Beddau Stone Circle (Clocaenog; Stone Circle; SAM DE245; 53.06189,-3.42316) [A]
 - [ ] Creigiau Eglwyseg Stone Circle (Llantysilio; Stone Circle; SAM DE080; 52.99792,-3.15146) [A]
-- [ ] Moel Ty-Uchaf Circles (Llandrillo; Stone Circle; SAM ME013; 52.92314,-3.40602) [A]
+- [x] Moel Ty-Uchaf Circles (Llandrillo; Stone Circle; SAM ME013; 52.92314,-3.40602) [A] /en/places/monuments-of-llandrillo (shared page)
 - [ ] Nant Croes-y-wernen stone circle (Cynwyd; Stone Circle; SAM DE300; 52.94138,-3.34354) [A]
-- [ ] Tyfos Stone Circle (Llandrillo; Stone Circle; SAM ME024; 52.93738,-3.44697) [A]
+- [x] Tyfos Stone Circle (Llandrillo; Stone Circle; SAM ME024; 52.93738,-3.44697) [A] /en/places/monuments-of-llandrillo (shared page)
 
 ### Flintshire
 - [ ] Penbedw Park Stone Circle & Standing Stone (Nannerch; Stone Circle; SAM FL008; 53.20200,-3.24382) [A]
@@ -182,7 +182,7 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 - [ ] Eglwys Gwyddelod Stone Circle (Tywyn; Stone Circle; SAM ME229; 52.58280,-3.97520) [A]
 - [ ] Henge Monument and Cursus (Llandygai; Cursus; SAM CN153; 53.21665,-4.10441) [A]
 - [ ] Hengwm Stone Circles (Dyffryn Ardudwy; Stone Circle; SAM ME136; 52.77163,-4.05217) [A]
-- [ ] Llecheiddior Stone Circle (Dyffryn Ardudwy; Stone Circle; SAM ME129; 52.77540,-4.06034) [A]
+- [x] Llecheiddior Stone Circle (Dyffryn Ardudwy; Stone Circle; SAM ME129; 52.77540,-4.06034) [A] /en/places/tombs-of-dyffryn-ardudwy-and-llanfair (shared page)
 
 ### Monmouthshire
 - [ ] Grey Hill Stone Circle (Caerwent; Stone Circle; SAM MM031; 51.63798,-2.81368) [A]
@@ -725,7 +725,7 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 - [ ] St George's Well, Abergele (Abergele; Holy Well; SAM DE186; 53.26804,-3.53626) [A]
 
 ### Denbighshire
-- [ ] Ffynnon Fair (Well), Cefn (Cefnmeiriadog; Holy Well; SAM DE038; 53.22777,-3.45572) [A]
+- [x] Ffynnon Fair (Well), Cefn (Cefnmeiriadog; Holy Well; SAM DE038; 53.22777,-3.45572) [A] /en/places/tyddyn-bleiddyn-and-ffynnon-fair-cefn (shared page)
 
 ### Gwynedd
 - [ ] St Beuno's Well (Clynnog; Holy Well; SAM CN091; 53.01876,-4.36698) [A]

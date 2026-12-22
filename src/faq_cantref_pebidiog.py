@@ -1,0 +1,30 @@
+"""Questions People Ask for the cantref of Pebidiog (the Cantrefi of Wales section, 22 Dec 2026), from the page's own text."""
+
+FAQ = {
+    "place-cantref-pebidiog.html": [
+        ("Where was the cantref of Pebidiog?",
+         "Pebidiog was the westernmost of the seven cantrefi of Dyfed. It lay west of the river Gwaun and met the sea with a rocky front at St Davids Head. To its east lay Cemais and to its south, across St Brides Bay, lay Rhos. The English called it Dewisland, the land of Dewi.",
+         "Ble roedd cantref Pebidiog?",
+         "Pebidiog oedd y mwyaf gorllewinol o saith cantref Dyfed. Gorweddai i’r gorllewin o afon Gwaun a wynebai’r môr â ffrynt creigiog ym Mhen Dewi. I’r dwyrain yr oedd Cemais ac i’r de, dros Fae Sain Ffraid, yr oedd Rhos. Dewisland, gwlad Dewi, oedd enw’r Saeson arno."),
+        ("What were the commotes of Pebidiog?",
+         "Two: Pencaer in the north, the rocky headland between St George’s Channel and Fishguard Bay with its church at Llanwnda, and Mynyw in the south, the country of St Davids. The Red Book of Hergest names them ‘kymwt pennkaer’ and ‘kymwt mynyw’.",
+         "Beth oedd cymydau Pebidiog?",
+         "Dau: Pencaer yn y gogledd, y pentir creigiog rhwng Môr Iwerddon a Bae Abergwaun a’i eglwys yn Llanwnda, a Mynyw yn y de, gwlad Tyddewi. Mae Llyfr Coch Hergest yn eu henwi’n ‘kymwt pennkaer’ a ‘kymwt mynyw’."),
+        ("Why was Pebidiog called the bishop’s land?",
+         "The ancient princes of Wales gave it to the bishops of St Davids, and the whole cantref may have had no lord but the successor of Dewi. George Owen wrote in 1603 that warriors held it a wicked act to touch the church’s land, so the country was never harried by armies. The bishops called its people their subjects, and it stayed their land until the Act of 1535 made it the hundred of Dewisland in Pembrokeshire.",
+         "Pam y gelwid Pebidiog yn dir yr esgob?",
+         "Rhoddodd hen dywysogion Cymru ef i esgobion Tyddewi, ac efallai nad oedd gan y cantref cyfan arglwydd ond olynydd Dewi. Ysgrifennodd George Owen yn 1603 fod milwyr yn cyfrif yn weithred ddrwg gyffwrdd â thir yr eglwys, felly ni chafodd y wlad erioed ei hanrheithio gan fyddinoedd. Galwai’r esgobion ei phobl yn ddeiliaid iddynt, a pharhaodd yn dir iddynt hyd nes i Ddeddf 1535 ei wneud yn hwndrwd Pebidiog yn Sir Benfro."),
+        ("What does the Mabinogion say about Porth Clais?",
+         "In Culhwch and Olwen the great boar Twrch Trwyth crossed the sea from Ireland: ‘Twrch Trwyth landed in Porth Cleis in Dyved, and Arthur came to Mynyw.’ From there Arthur and his men followed the boar east to Preseli. Porth Clais is the harbour of St Davids, at the mouth of the Alun.",
+         "Beth mae’r Mabinogion yn ei ddweud am Borth Clais?",
+         "Yn Culhwch ac Olwen croesodd y Twrch Trwyth y môr o Iwerddon: glaniodd ym Mhorth Clais yn Nyfed, a daeth Arthur i Fynyw. Oddi yno dilynodd Arthur a’i wŷr y baedd tua’r dwyrain i Breseli. Porth Clais yw harbwr Tyddewi, yn aber afon Alun."),
+        ("What was Gerald of Wales’s fight for St Davids?",
+         "After Bishop Peter died in 1198, the chapter elected Gerald on 29 June 1199. He took the case to Pope Innocent III and asked that St Davids be recognised as the archbishopric of Wales, free of Canterbury, with the princes of Wales behind him. The pope quashed the election in 1203, but Llywelyn the Great said the fight would be remembered ‘as long as Wales should stand’.",
+         "Beth oedd brwydr Gerallt Gymro dros Dyddewi?",
+         "Wedi marw’r Esgob Pedr yn 1198, etholodd y cabidwl Gerallt ar 29 Mehefin 1199. Aeth â’r achos at y Pab Innocent III a gofyn am gydnabod Tyddewi’n archesgobaeth Cymru, yn rhydd o Gaergaint, a thywysogion Cymru y tu ôl iddo. Diddymodd y pab yr etholiad yn 1203, ond dywedodd Llywelyn Fawr y cofid y frwydr tra safai Cymru."),
+        ("What happened at Carreg Wastad in 1797?",
+         "On 22 February 1797 four French warships with 1,400 soldiers under Colonel William Tate were turned away from Fishguard by the fort’s guns and landed at Carreg Wastad on Pencaer, in the old Pebidiog. On 24 February, with the British forces drawn up on Goodwick Sands, Tate surrendered without condition. Jemima Nicholas of Fishguard rounded up twelve French soldiers with a pitchfork and locked them in a church.",
+         "Beth ddigwyddodd yng Ngharreg Wastad yn 1797?",
+         "Ar 22 Chwefror 1797 trowyd pedair llong ryfel Ffrengig gyda 1,400 o filwyr dan y Cyrnol William Tate ymaith o Abergwaun gan fagnelau’r gaer, a glaniasant yng Ngharreg Wastad ar Bencaer, yn yr hen Bebidiog. Ar 24 Chwefror, a’r lluoedd Prydeinig yn rhes ar Draeth Wdig, ildiodd Tate yn ddiamod. Corlannodd Jemima Nicholas o Abergwaun ddeuddeg o filwyr Ffrengig â phicfforch a’u cloi mewn eglwys."),
+    ],
+}

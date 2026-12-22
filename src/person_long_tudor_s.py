@@ -881,7 +881,7 @@ LONG["david-jones-madagascar"] = dict(
         "## Jaonjilava",
         "In Madagascar David Jones is still remembered as Jaonjilava, the great Jones, for his work on the language and for translating the Bible with David Griffiths.[[cite:f15a-dacb-jones]]",
         "The young man from Pen-rhiw, who first stepped ashore at Tamatave in 1818, is honoured as the man with whom the Protestant Church of Madagascar began. A school of eight pupils, a school of three, an alphabet and a Bible: that was his gift to a nation on the far side of the world.[[cite:f15a-dacb-jones,d8a-dj-dwb]]",
-        "When the Church of Madagascar kept its 150th anniversary in 1968, it was the day of his landing that it celebrated. His name, with that of David Griffiths, stands at the very start of its story, and the island has not forgotten the Cymro who taught its people to read.[[cite:f15a-dacb-jones,f15a-dacb-griffiths]]",
+        "His name, with that of David Griffiths, stands at the very start of its story, and the island has not forgotten the Cymro who taught its people to read.[[cite:f15a-dacb-jones,f15a-dacb-griffiths]]",
     ],
     cy=[
         "David Jones, gŵr ifanc o Sir Aberteifi, oedd un o’r ddau genhadwr y cychwynnodd Eglwys Brotestannaidd Madagascar gyda’u glaniad. Gyda’i gyd-Gymro David Griffiths rhoddodd i bobl Madagascar eu Beibl yn eu hiaith eu hunain, a helpodd i roi i’r Falagaseg ei sillafu yn y wyddor Ladin. Gwasanaethodd genhadaeth Madagascar am yn agos i chwarter canrif, drwy alar ac alltudiaeth, ac ni throdd ei gefn ar ei phobl. Ym Madagascar fe’i cofir o hyd wrth yr enw Jaonjilava, Jones fawr.[[cite:d8a-dj-dwb,f15a-dacb-jones]]",
@@ -893,7 +893,7 @@ LONG["david-jones-madagascar"] = dict(
         "|| Cofir fel | Jaonjilava, ‘Jones fawr’[[cite:f15a-dacb-jones]]",
         "|| Bu farw | Medi 1841, Mauritius[[cite:d8a-dj-dwb]]",
         "## Penrhiw ger Neuadd-lwyd",
-        "Ganed David Jones yn 1797 yn Penrhiw, gerllaw Neuadd-lwyd, Sir Aberteifi.[[cite:d8a-dj-dwb]] Cornel dawel o’r sir oedd hi, ond anfonodd wŷr nodedig allan i’r byd.",
+        "Ganed David Jones yn 1797 ym Mhenrhiw, gerllaw Neuadd-lwyd, Sir Aberteifi.[[cite:d8a-dj-dwb]] Cornel dawel o’r sir oedd hi, ond anfonodd wŷr nodedig allan i’r byd.",
         "Pan oedd yn bedair ar ddeg oed aeth i astudio dan Thomas Phillips yn yr athrofa yn Neuadd-lwyd.[[cite:d8a-dj-dwb]] Yn un ar bymtheg oed dechreuodd deimlo y carai bregethu.[[cite:d8a-dj-dwb,d8a-dj-cy]]",
         "## Yr Athrofa Fechan",
         "Hyfforddodd athrofa Neuadd-lwyd gwmni cyfan o weinidogion a chenhadon. Daeth Michael Jones, a aned yn Neuadd-lwyd yn 1787, yn brifathro cyntaf coleg yr Annibynwyr yn y Bala, ac yn dad i Michael D. Jones, a gymerodd ran flaenllaw yn y gwaith o sefydlu’r Wladfa ym Mhatagonia.[[cite:ov-mdj-dwb-father,pi-mdj-dwb]] Aeth David Griffiths o Wynfe, Sir Gaerfyrddin, i athrofa Neuadd-lwyd yn 1814, a byddai ef yn bartner i David Jones yng ngwaith mawr ei fywyd.[[cite:pi-dgriff-dwb]]",
@@ -938,6 +938,6 @@ LONG["david-jones-madagascar"] = dict(
         "## Jaonjilava",
         "Ym Madagascar cofir David Jones o hyd fel Jaonjilava, Jones fawr, am ei waith ar yr iaith ac am gyfieithu’r Beibl gyda David Griffiths.[[cite:f15a-dacb-jones]]",
         "Anrhydeddir y gŵr ifanc o Benrhiw, a gamodd i’r lan yn Tamatave yn 1818, fel y gŵr y cychwynnodd Eglwys Brotestannaidd Madagascar gydag ef. Ysgol o wyth disgybl, ysgol o dri, gwyddor a Beibl: dyna ei rodd i genedl yr ochr draw i’r byd.[[cite:f15a-dacb-jones,d8a-dj-dwb]]",
-        "Pan ddathlodd Eglwys Madagascar ei chanmlwyddiant a hanner yn 1968, diwrnod ei laniad ef a ddathlwyd. Saif ei enw, gydag enw David Griffiths, ar union ddechrau ei stori, ac nid yw’r ynys wedi anghofio’r Cymro a ddysgodd ei phobl i ddarllen.[[cite:f15a-dacb-jones,f15a-dacb-griffiths]]",
+        "Saif ei enw, gydag enw David Griffiths, ar union ddechrau ei stori, ac nid yw’r ynys wedi anghofio’r Cymro a ddysgodd ei phobl i ddarllen.[[cite:f15a-dacb-jones,f15a-dacb-griffiths]]",
     ],
 )
