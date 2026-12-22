@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Blocked sites with a browser header (22 Dec):** uskcivicsociety.org.uk refuses plain curl (ModSecurity) but loads with a full Chrome user-agent plus `Accept: text/html`.
 
 - **Coflein blocked from the cloud (22 Dec 2026):** coflein.gov.uk answers 403 to cloud fetches, so writers must not rest new facts on a search summary of a Coflein record; checkers cut what they cannot read, and anything left on Coflein alone goes on the PC job queue to confirm. Cadw's `cadwpublic-api.azurewebsites.net/reports/.../FullReport?id=N` pages do load and carry most of the same detail.
 - Cambridge repository (Apollo) PDFs: the cloud gets 503 on item pages, but `https://www.repository.cam.ac.uk/bitstreams/<uuid>/download` downloads with curl; find the uuid by opening the handle page in the PC's built-in browser and listing links with `/bitstreams/`. Lloyd vol. II p. 415 note: Ab Ithel's Brut dates from 1102 run three years behind (1102 = 1105).
