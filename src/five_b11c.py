@@ -1613,8 +1613,7 @@ _c("f11c-cadw-sttydfil", ("Cadw", "Cadw"), "St Tydfil’s Church, Merthyr Tydfil
 ADD["person:tudful"] = dict(
     en=[
         "## The Account in Lewis",
-        "The hope of finding her grave shows how dear Tudful was to the valleys, and every age has told her story in "
-        "its own words. When Samuel Lewis came to write of Merthyr Tydfil in 1849, he began with her. The town, he "
+        "Every age has told her story in its own words. When Samuel Lewis came to write of Merthyr Tydfil in 1849, he began with her. The town, he "
         "wrote, takes its name from Tudful, daughter of Brychan, prince of Brycheiniog in the fifth century.[[cite:f11c-lewis-merthyr]]",
         "In the account he gave, Brychan, near the end of his life, came with part of his family to live in this "
         "valley. A raiding party of Saxons and Irish Picts fell upon them and killed Brychan, his son Rhun Dremrudd and "
@@ -1655,8 +1654,7 @@ ADD["person:tudful"] = dict(
     ],
     cy=[
         "## Hanes Lewis",
-        "Mae’r gobaith o gael hyd i’w bedd yn dangos mor annwyl oedd Tudful i’r cymoedd, ac mae pob oes wedi adrodd ei "
-        "hanes yn ei geiriau ei hun. Pan ddaeth Samuel Lewis i ysgrifennu am Ferthyr Tudful yn 1849, gyda hi y dechreuodd. "
+        "Mae pob oes wedi adrodd hanes Tudful yn ei geiriau ei hun. Pan ddaeth Samuel Lewis i ysgrifennu am Ferthyr Tudful yn 1849, gyda hi y dechreuodd. "
         "Mae’r dref, meddai, yn cymryd ei henw oddi wrth Dudful, merch Brychan, tywysog Brycheiniog yn y bumed "
         "ganrif.[[cite:f11c-lewis-merthyr]]",
         "Yn yr hanes a roddodd, daeth Brychan, tua diwedd ei oes, gyda rhan o’i deulu i fyw yn y cwm hwn. Ymosododd "

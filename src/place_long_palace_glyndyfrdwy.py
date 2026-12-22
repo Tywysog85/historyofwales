@@ -253,8 +253,8 @@ LONG["glyndyfrdwy"] = dict(
         "lay about there.[[cite:gdw-brad-estates]] No one has yet dug the platform, and Cadw counts it of national importance "
         "for what may still lie beneath the grass.[[cite:gdw-cadw-me017]]",
         "## Owain’s Park",
-        "The lord of Glyndyfrdwy had a park, a great stretch of wood and pasture closed with a pale, with a lodge in it. We know "
-        "it from his enemy. In May 1403 Prince Henry wrote to his father that at Glyndyfrdwy he had burned ‘a fine lodge in his "
+        "The lord of Glyndyfrdwy had a park, a great stretch of wood and pasture closed with a pale, with a lodge in it. It is known "
+        "from his enemy. In May 1403 Prince Henry wrote to his father that at Glyndyfrdwy he had burned ‘a fine lodge in his "
         "park’.[[cite:g19-bradley-1403,gdw-llmuseum]]",
         "The land still remembers it. About 600 metres west of the mound is Llidiart y Parc, the park gate. Across the A5 is "
         "a wood still called Parc, and the farm of Pen-y-parc, the head of the park, is said to mark its south-eastern corner. "

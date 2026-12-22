@@ -1,0 +1,30 @@
+"""Questions People Ask for the cantref of Gwent Uwch Coed (the Cantrefi of Wales section, 22 Dec 2026), from the page's own text."""
+
+FAQ = {
+    "place-cantref-gwent-uwch-coed.html": [
+        ("Where was Gwent Uwch Coed?",
+         "Gwent Uwch Coed, ‘Gwent above the wood’, was the upland half of the kingdom of Gwent, north of the great forest of Wentwood, between the Usk, the Monnow and the Wye. It took in Usk, Abergavenny, Raglan and Monmouth. The coastal half, with Caerwent, was Gwent Is Coed.",
+         "Ble roedd Gwent Uwch Coed?",
+         "Gwent Uwch Coed, ‘Gwent uwchlaw’r coed’, oedd hanner ucheldirol teyrnas Gwent, i’r gogledd o fforest fawr Coed Gwent, rhwng Wysg, Mynwy a Gwy. Roedd Brynbuga, y Fenni, Rhaglan a Threfynwy ynddo. Gwent Is Coed oedd yr hanner ar yr arfordir, gyda Chaer-went."),
+        ("What were the commotes of Gwent Uwch Coed?",
+         "The list of cantrefi and commotes in the Red Book of Hergest counts the whole of Gwent as one cantref with four commotes: Is Coed, Llemynydd, Tref y Grug and Uwch Coed. So in that list the land above the wood is itself a commote. J. E. Lloyd, following the seven cantrefi of Morgannwg, counts Gwent Is Coed and Gwent Uwch Coed as two cantrefi.",
+         "Beth oedd cymydau Gwent Uwch Coed?",
+         "Mae rhestr y cantrefi a’r cymydau yn Llyfr Coch Hergest yn cyfrif Gwent gyfan yn un cantref â phedwar cwmwd: Is Coed, Llemynydd, Tref y Grug ac Uwch Coed. Felly yn y rhestr honno mae’r tir uwchlaw’r coed ei hun yn gwmwd. Mae J. E. Lloyd, gan ddilyn saith cantref Morgannwg, yn cyfrif Gwent Is Coed a Gwent Uwch Coed yn ddau gantref."),
+        ("What happened at Abergavenny in 1175?",
+         "At the end of 1175 William de Braose, the new lord of Abergavenny, called Seisyll ap Dyfnwal, his son and the leading Welshmen of Gwent to the castle to hear a royal ordinance on bearing arms, and had them killed without warning. His men then killed Seisyll’s seven-year-old son Cadwaladr in his mother’s arms. The Chronicle of the Princes calls it ‘the most miserable slaughter of the good people of Gwent’.",
+         "Beth ddigwyddodd yn y Fenni yn 1175?",
+         "Ar ddiwedd 1175 galwodd Wiliam de Braose, arglwydd newydd y Fenni, Seisyll ap Dyfnwal, ei fab a gwŷr blaenllaw Gwent i’r castell i glywed ordinhad brenhinol am ddwyn arfau, a’u lladd heb rybudd. Yna lladdodd ei wŷr fab saith oed Seisyll, Cadwaladr, ym mreichiau ei fam. Mae Brut y Tywysogion yn ei galw ‘y druanaf aerua ar wyrda Gwent’."),
+        ("How did the men of Gwent answer the massacre?",
+         "In 1182, led by Seisyll’s kinsfolk, they climbed the walls of Abergavenny castle at dawn, took the constable and his wife prisoner and burned all but the main tower. Soon after they attacked the new castle at Dingestow, near Monmouth, and killed Ranulf Poer, the sheriff of Hereford, with nine of the chief men of Hereford. J. E. Lloyd wrote that ‘the prestige and glory of the day remained with the Welsh’.",
+         "Sut yr atebodd gwŷr Gwent y lladdfa?",
+         "Yn 1182, dan arweiniad tylwyth Seisyll, dringasant furiau castell y Fenni ar doriad gwawr, dal y cwnstabl a’i wraig a llosgi’r cyfan ond y prif dŵr. Yn fuan wedyn ymosodasant ar y castell newydd yn Llanddingad, ger Trefynwy, a lladd Ranulf Poer, siryf Henffordd, gyda naw o brif wŷr Henffordd. Ysgrifennodd J. E. Lloyd mai i’r Cymry yr aeth bri a gogoniant y dydd."),
+        ("What happened at Pwll Melyn in 1405?",
+         "Gruffudd, the eldest son of Owain Glyndŵr, led a great host against Usk castle. The garrison sallied out and the fight went back through the river Usk to the hills of Higher Gwent and Monkswood, where Gruffudd was taken; Owain’s brother Tudur fell. Gruffudd died a prisoner in the Tower of London, but Owain held out for many years after.",
+         "Beth ddigwyddodd ym Mhwll Melyn yn 1405?",
+         "Arweiniodd Gruffudd, mab hynaf Owain Glyndŵr, lu mawr yn erbyn castell Brynbuga. Rhuthrodd y garsiwn allan ac aeth yr ymladd yn ôl drwy afon Wysg i fryniau Gwent Uchaf a Monkswood, lle daliwyd Gruffudd; syrthiodd Tudur, brawd Owain. Bu farw Gruffudd yn garcharor yn Nhŵr Llundain, ond daliodd Owain ati am flynyddoedd lawer wedyn."),
+        ("Who built Raglan Castle?",
+         "Sir William ap Thomas, ‘the blue knight of Gwent’, raised the moated Great Tower in 1435, and his son William Herbert, Earl of Pembroke, built the gatehouse. Cadw calls Raglan ‘the grandest castle ever built by Welshmen’. William ap Thomas married Gwladys, daughter of Dafydd Gam, and through her Dafydd Gam was forefather of all the Herberts.",
+         "Pwy gododd Gastell Rhaglan?",
+         "Cododd Syr Wiliam ap Thomas, marchog glas Gwent, y Tŵr Mawr â ffos o’i amgylch yn 1435, a chododd ei fab Wiliam Herbert, Iarll Penfro, y porthdy. Mae Cadw yn galw Rhaglan y castell mwyaf mawreddog a godwyd erioed gan Gymry. Priododd Wiliam ap Thomas Wladys, merch Dafydd Gam, a thrwyddi hi daeth Dafydd Gam yn gyndad yr holl Herbertiaid."),
+    ],
+}

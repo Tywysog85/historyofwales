@@ -253,7 +253,7 @@ LONG["carewcross"] = dict(
         "Its carvings blend Welsh, Irish and Viking patterns, and it has been called a milestone in Welsh art. When it was listed in 1970 it was described in these words:[[cite:lp-carewcross-coflein,g06-cadw-lb-carewcross]]",
         "> A characteristically Welsh composite cross and one of the finest early Christian monuments in the Principality. | The listing of 1970[[cite:g76-cadw-carewcross-hist,g06-cadw-lb-carewcross]]",
         "## The sign of Cadw",
-        "The Carew Cross has been at Carew since at least 1690. During the Second World War it was taken down and kept safe, then set up again. It inspired the symbol of Cadw, which cares for the historic monuments of Wales.[[cite:g76-cadw-carewcross-hist,lp-carewcross-coflein,pl-cadw-carewcross]]",
+        "The Carew Cross inspired the symbol of Cadw, which cares for the historic monuments of Wales.[[cite:g76-cadw-carewcross-hist,lp-carewcross-coflein,pl-cadw-carewcross]]",
     ],
     cy=[
         "Saif Croes Caeriw bedwar metr o uchder ger Castell Caeriw yn Sir Benfro. Fe’i codwyd yn yr 1030au i Faredudd ab Edwin, brenin Deheubarth a disgynnydd i Hywel Dda, ac fe’i hystyrir yn un o henebion Cristnogol cynnar gorau Cymru.[[cite:g06-cadw-carewcross,lp-carewcross-coflein,g04-cadw-carewcross,pl-cadw-carewcross]]",
@@ -268,6 +268,6 @@ LONG["carewcross"] = dict(
         "Mae ei cherfiadau’n cyfuno patrymau Cymreig, Gwyddelig a Llychlynnaidd, ac fe’i galwyd yn garreg filltir yng nghelfyddyd Cymru. Pan restrwyd hi yn 1970 fe’i disgrifiwyd yn y geiriau hyn:[[cite:lp-carewcross-coflein,g06-cadw-lb-carewcross]]",
         "> Croes gyfansawdd nodweddiadol Gymreig ac un o henebion Cristnogol cynnar gorau’r Dywysogaeth. | Y rhestru yn 1970[[cite:g76-cadw-carewcross-hist,g06-cadw-lb-carewcross]]",
         "## Arwydd Cadw",
-        "Bu Croes Caeriw yng Nghaeriw ers o leiaf 1690. Yn yr Ail Ryfel Byd tynnwyd hi i lawr a’i chadw’n ddiogel, yna’i chodi eto. Ysbrydolodd arwydd Cadw, sy’n gofalu am henebion hanesyddol Cymru.[[cite:g76-cadw-carewcross-hist,lp-carewcross-coflein,pl-cadw-carewcross]]",
+        "Croes Caeriw a ysbrydolodd arwydd Cadw, sy’n gofalu am henebion hanesyddol Cymru.[[cite:g76-cadw-carewcross-hist,lp-carewcross-coflein,pl-cadw-carewcross]]",
     ],
 )

@@ -1200,8 +1200,7 @@ ADD["person:seiriol"] = dict(
         "Seiriol’s headland gave more than prayer to the world. Its quarries held a fine grey marble, clouded in endless "
         "shades and taking a high polish, and in Lewis’s time it was chosen for the piers of the great suspension bridge over "
         "the Menai, and used for harbour works at Holyhead, the piers of the bridge at Conwy, Penrhyn Castle and the Town Hall "
-        "of Birmingham.[[cite:f18b-lewis-penmon]] So the stone of the saint’s own shore carries the roads of Gwynedd over "
-        "the water, as his causeway once carried him.",
+        "of Birmingham.[[cite:f18b-lewis-penmon]]",
     ],
     cy=[
         "## Côr Seiriol, Ysgol i Wynedd",
@@ -1238,8 +1237,7 @@ ADD["person:seiriol"] = dict(
         "Rhoddodd pentir Seiriol fwy na gweddi i’r byd. Daliai ei chwareli farmor llwyd cain, cymylog mewn arlliwiau "
         "di-ben-draw ac yn cymryd caboliad uchel, ac yn amser Lewis fe’i dewiswyd ar gyfer pileri’r bont grog fawr dros y "
         "Fenai, a’i ddefnyddio ar gyfer gwaith harbwr Caergybi, pileri’r bont yng Nghonwy, Castell Penrhyn a Neuadd y Dref "
-        "Birmingham.[[cite:f18b-lewis-penmon]] Felly mae carreg glannau’r sant ei hun yn cario ffyrdd Gwynedd dros y dŵr, "
-        "fel y cariai ei sarn ef gynt.",
+        "Birmingham.[[cite:f18b-lewis-penmon]]",
     ],
 )
 
