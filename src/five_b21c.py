@@ -1503,16 +1503,15 @@ ADD["person:betty-campbell"] = dict(
         "was going to be a teacher by hook or by crook.’[[cite:f21c-cadw-betty]]",
         "The road was not easy even when she reached the classroom. Some parents had never seen a black teacher. ‘It "
         "was as if you could do a job,’ she remembered, ‘but if you are black, you were not quite as good.’ She answered "
-        "by teaching the children of Butetown, one of the first places in Britain where people of many lands had made "
-        "their home together, about the good and the bad of the immigrant story.[[cite:f21c-dwb-betty]]",
+        "by teaching the children of Butetown about the good and the bad of the immigrant story.[[cite:f21c-dwb-betty]]",
         "Long before her national work, she served on the Race Relations Board from 1972 to 1976.[[cite:f21c-pssa-betty]] "
-        "At home she and Rupert raised four children, and she lived to see fourteen grandchildren and seventeen "
+        "She lived to see fourteen grandchildren and seventeen "
         "great-grandchildren.[[cite:f21c-dwb-betty]]",
         "## Hidden Heroines",
         "Her statue came out of a campaign called Hidden Heroines. It was organised by the group Monumental Welsh Women "
         "and broadcast on BBC Wales, and the people of Wales were asked to choose from a shortlist of great Welsh women. "
         "Betty Campbell topped the vote.[[cite:f21c-w247-betty,f21c-cadw-betty]]",
-        "When it was unveiled in Central Square on 29 September 2021, it was thought to be the first statue of a named, "
+        "When it was unveiled, it was thought to be the first statue of a named, "
         "real woman to stand in an outdoor public place anywhere in Wales.[[cite:f21c-w247-betty,f21c-pssa-betty]] The "
         "leader of Cardiff Council, Huw Thomas, called it a fitting tribute to ‘such an important woman in Welsh and "
         "Cardiff history’. Saeed Ebrahim, councillor for Butetown, said, ‘This is a very special moment for the Butetown "
@@ -1540,16 +1539,15 @@ ADD["person:betty-campbell"] = dict(
         "was going to be a teacher by hook or by crook.’[[cite:f21c-cadw-betty]]",
         "Nid oedd y ffordd yn hawdd hyd yn oed wedi iddi gyrraedd yr ystafell ddosbarth. Nid oedd rhai rhieni erioed wedi "
         "gweld athrawes ddu. Roedd fel petai modd i chi wneud swydd, meddai, ond os oeddech yn ddu nad oeddech cystal. "
-        "Atebodd drwy ddysgu plant Tre-biwt, un o’r lleoedd cyntaf ym Mhrydain lle gwnaeth pobl o lawer gwlad eu cartref "
-        "gyda’i gilydd, am dda a drwg stori’r mewnfudwyr.[[cite:f21c-dwb-betty]]",
+        "Atebodd drwy ddysgu plant Tre-biwt am dda a drwg stori’r mewnfudwyr.[[cite:f21c-dwb-betty]]",
         "Ymhell cyn ei gwaith cenedlaethol, bu ar y Bwrdd Cysylltiadau Hiliol o 1972 hyd 1976.[[cite:f21c-pssa-betty]] "
-        "Gartref magodd hi a Rupert bedwar o blant, a bu fyw i weld pedwar ar ddeg o wyrion a dau ar bymtheg o "
+        "Bu fyw i weld pedwar ar ddeg o wyrion a dau ar bymtheg o "
         "orwyrion.[[cite:f21c-dwb-betty]]",
         "## Hidden Heroines",
         "Daeth ei cherflun o ymgyrch o’r enw Hidden Heroines. Fe’i trefnwyd gan y grŵp Monumental Welsh Women a’i "
         "darlledu ar BBC Cymru, a gofynnwyd i bobl Cymru ddewis o restr fer o fenywod mawr Cymru. Daeth Betty Campbell i "
         "frig y bleidlais.[[cite:f21c-w247-betty,f21c-cadw-betty]]",
-        "Pan ddadorchuddiwyd ef yn y Sgwâr Canolog ar 29 Medi 2021, credid mai dyma’r cerflun cyntaf i fenyw go iawn a "
+        "Pan ddadorchuddiwyd ef, credid mai dyma’r cerflun cyntaf i fenyw go iawn a "
         "enwir i sefyll mewn man cyhoeddus awyr agored yn unman yng Nghymru.[[cite:f21c-w247-betty,f21c-pssa-betty]] "
         "Galwodd arweinydd Cyngor Caerdydd, Huw Thomas, ef yn deyrnged addas i ‘such an important woman in Welsh and "
         "Cardiff history’. Dywedodd Saeed Ebrahim, cynghorydd Tre-biwt, ‘This is a very special moment for the Butetown "

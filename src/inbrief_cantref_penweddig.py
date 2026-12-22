@@ -1,0 +1,8 @@
+"""In Brief for the cantref of Penweddig (the Cantrefi of Wales section, 22 Dec 2026), from the page's own text."""
+
+BRIEF = {
+    "place-cantref-penweddig.html": dict(
+        en='Penweddig, also called Y Cantref Gwarthaf, ‘the uppermost cantref’, was the northernmost of the four cantrefi of Ceredigion, between the Dyfi and the Ystwyth, with the commotes of Genau’r Glyn, Perfedd and Creuddyn round Aberystwyth. Its mother church was Saint Padarn’s clas at Llanbadarn Fawr, where Sulien the Wise and his sons, Rhygyfarch among them, taught and wrote in the eleventh century, and its coast is the shore of Gwyddno’s weir, where the boy Taliesin was found, with Bedd Taliesin in its hills. Gilbert fitz Richard built the first castle of Aberystwyth in 1110; Owain Gwynedd and Cadwaladr took it in 1136, the Lord Rhys won all Penweddig in 1153, and Llywelyn the Great, Edward I and Owain Glyndŵr each held the castle in turn.',
+        cy='Penweddig, a elwid hefyd Y Cantref Gwarthaf, ‘y cantref uchaf’, oedd y mwyaf gogleddol o bedwar cantref Ceredigion, rhwng Dyfi ac Ystwyth, gyda chymydau Genau’r Glyn, Perfedd a Chreuddyn o amgylch Aberystwyth. Ei fam-eglwys oedd clas Sant Padarn yn Llanbadarn Fawr, lle bu Sulien Ddoeth a’i feibion, Rhygyfarch yn eu plith, yn dysgu ac yn ysgrifennu yn yr unfed ganrif ar ddeg, a’i arfordir yw traeth cored Gwyddno, lle cafwyd y bachgen Taliesin, gyda Bedd Taliesin yn ei fryniau. Cododd Gilbert fab Richard gastell cyntaf Aberystwyth yn 1110; cipiodd Owain Gwynedd a Chadwaladr ef yn 1136, enillodd yr Arglwydd Rhys Benweddig gyfan yn 1153, a daliodd Llywelyn Fawr, Edward I ac Owain Glyndŵr y castell yn eu tro.',
+        about=dict(jobTitle=None, events=[], alternateName=None, homeLocation=None)),
+}
