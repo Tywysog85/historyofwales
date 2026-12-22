@@ -9,6 +9,14 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-22", "Stone Circles and Tombs from the Berwyn to Ardudwy", "Cylchoedd Cerrig a Beddau o’r Berwyn i Ardudwy",
+     "More Monuments of Wales: the circles of Tyfos and Moel Ty-uchaf and the Branas and Tan-y-coed tombs at Llandrillo, the long cairn of Tyddyn Bleiddyn above the Elwy beside Ffynnon Fair, and the Cors-y-gedol, Bron-y-foel and Gwern Einion tombs of Ardudwy.",
+     "Rhagor o Henebion Cymru: cylchoedd Tyfos a Moel Ty-uchaf a beddau Branas a Than-y-coed yn Llandrillo, carnedd hir Tyddyn Bleiddyn uwchben Elwy ger Ffynnon Fair, a beddau Cors-y-gedol, Bron-y-foel a Gwern Einion yn Ardudwy.",
+     "place-monuments-of-llandrillo.html"),
+    ("2026-12-22", "Tombs and Stone Circles of the Conwy Valley", "Beddau a Chylchoedd Cerrig Dyffryn Conwy",
+     "More Monuments of Wales: Maen y Bardd and the four stone circles on the old road over Tal y Fan, Allor Moloch at Glan Conwy and Llety’r Filiast on the Great Orme, and Maen Pebyll, the stone rows of Pentrefoelas and the cairn by Afon Bedol above Capel Curig.",
+     "Rhagor o Henebion Cymru: Maen y Bardd a’r pedwar cylch cerrig ar yr hen ffordd dros Dal y Fan, Allor Moloch yn Llansanffraid Glan Conwy a Llety’r Filiast ar y Gogarth, a Maen Pebyll, rhesi cerrig Pentrefoelas a’r garnedd ger Afon Bedol uwchben Capel Curig.",
+     "place-maen-y-bardd-and-the-stones-of-tal-y-fan.html"),
     ("2026-12-22", "The Civil War in North Wales, Told in Its Own Letters", "Y Rhyfel Cartref yng Ngogledd Cymru, yn ei Lythyrau ei Hun",
      "A Llansilin squire's notebook and Sir John Owen of Clenennau's letters: Denbighshire's regiment for the king, the colonel shot before Bristol, Conwy's garrison, the archbishop's letters, and what the siege of Harlech cost the people of Ardudwy.",
      "Llyfr nodiadau sgweier o Lansilin a llythyrau Syr John Owen o Glenennau: catrawd Sir Ddinbych dros y brenin, y cyrnol a saethwyd o flaen Bryste, garsiwn Conwy, llythyrau’r archesgob, a’r hyn a gostiodd gwarchae Harlech i bobl Ardudwy.",
