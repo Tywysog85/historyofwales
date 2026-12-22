@@ -47,7 +47,7 @@ ADD["town-ystradgynlais"] = dict(en=[
     "## The miners on the bridge",
     "Josef Herman found his great subject here. He saw a group of miners coming home from work, outlined on a bridge against a copper-coloured sunset, and wrote that the image ‘filled me with certainty that this village was the right place for me’. In 1948 he made a derelict pop factory into a studio and home. His Miners mural for the Festival of Britain in 1951, painted on six panels each 29 feet by 14, is in the Glynn Vivian Art Gallery in Swansea. In 1962 he won the Gold Medal of the National Eisteddfod, and in June 2023 it was announced that Sardis, an empty chapel in the town, would become a gallery of his work.[[cite:g02-dwb-herman]]",
     "## Protheroe’s music",
-    "Daniel Protheroe won prizes at the national eisteddfodau of Swansea and Merthyr Tydfil as a boy, and at nineteen he went to Scranton, Pennsylvania. He became a doctor of music, led choirs in Milwaukee and Chicago, wrote the books Arwain Corau and Nodau Damweiniol a D’rawyd, and composed the hymn tune ‘Bryn Calfaria’ and much choral music. He came home often to judge at the National Eisteddfod.[[cite:g02-dwb-protheroe]]",
+    "Daniel Protheroe won prizes at the national eisteddfodau of Swansea and Merthyr Tydfil as a boy, and at nineteen he went to Scranton, Pennsylvania. He became a doctor of music, led choirs in Milwaukee and Chicago, wrote the books Arwain Corau and Nodau Damweiniol a D’rawyd, and composed much choral music, among it his setting of ‘Bryn Calfaria’ for male voices. He came home often to judge at the National Eisteddfod.[[cite:g02-dwb-protheroe]]",
 ], cy=[
     "## Yr enw",
     "Ystyr ystrad yw dyffryn. Dywed hen hanes mai’r ystrad hwn oedd y gwaddol priodas a gafodd Gwynllyw, brenin Gwent a thad Sant Cadog, gyda’i wraig Gwladys ferch Brychan. Mae eraill yn rhoi’r enw fel Ystrad Gwrlais, ‘ystrad y nant arw ei sŵn’, o’r nant sy’n gwahanu Brycheiniog a Morgannwg.[[cite:t3b-morgan-ystrad]]",
@@ -56,7 +56,7 @@ ADD["town-ystradgynlais"] = dict(en=[
     "## Y glowyr ar y bont",
     "Yma y cafodd Josef Herman ei destun mawr. Gwelodd griw o lowyr yn dod adref o’u gwaith, eu hamlinell ar bont yn erbyn machlud lliw copr, ac ysgrifennodd fod y ddelwedd wedi’i lenwi â sicrwydd mai’r pentref hwn oedd y lle iawn iddo. Yn 1948 trodd hen ffatri bop yn stiwdio ac yn gartref. Mae ei furlun Miners ar gyfer Gŵyl Prydain yn 1951, wedi’i beintio ar chwe phanel 29 troedfedd wrth 14 yr un, yn Oriel Gelf Glynn Vivian yn Abertawe. Yn 1962 enillodd Fedal Aur yr Eisteddfod Genedlaethol, ac ym Mehefin 2023 cyhoeddwyd y byddai Sardis, capel gwag yn y dref, yn troi’n oriel i’w waith.[[cite:g02-dwb-herman]]",
     "## Cerddoriaeth Protheroe",
-    "Enillodd Daniel Protheroe wobrau yn eisteddfodau cenedlaethol Abertawe a Merthyr Tudful yn fachgen, ac yn bedair ar bymtheg aeth i Scranton, Pennsylvania. Daeth yn ddoethur mewn cerddoriaeth, arweiniodd gorau ym Milwaukee a Chicago, ysgrifennodd y llyfrau Arwain Corau a Nodau Damweiniol a D’rawyd, a chyfansoddodd y dôn ‘Bryn Calfaria’ a llawer o gerddoriaeth gorawl. Deuai adref yn aml i feirniadu yn yr Eisteddfod Genedlaethol.[[cite:g02-dwb-protheroe]]",
+    "Enillodd Daniel Protheroe wobrau yn eisteddfodau cenedlaethol Abertawe a Merthyr Tudful yn fachgen, ac yn bedair ar bymtheg aeth i Scranton, Pennsylvania. Daeth yn ddoethur mewn cerddoriaeth, arweiniodd gorau ym Milwaukee a Chicago, ysgrifennodd y llyfrau Arwain Corau a Nodau Damweiniol a D’rawyd, a chyfansoddodd lawer o gerddoriaeth gorawl, yn eu plith ei drefniant o ‘Bryn Calfaria’ i leisiau meibion. Deuai adref yn aml i feirniadu yn yr Eisteddfod Genedlaethol.[[cite:g02-dwb-protheroe]]",
 ])
 
 # ---------------------------------------------------------------- Presteigne
@@ -709,7 +709,7 @@ ADD["town-mynachlog-ddu"] = dict(en=[
     "## Nigra Grangia",
     "The name means ‘the black monastery’. In 1118 William FitzMartin gave the whole of this upland, as part of the grange the monks called Nigra Grangia, to the monks of St Dogmaels Abbey, and it stayed theirs until the Dissolution, when it passed to John Bradshaw. Glynsaithmaen is one of the farmsteads that stood here in the 17th century.[[cite:t3b-morgan-mynachlog,g03-heneb-mynachlog]]",
     "Slate was worked here too. The Lower Tyrch quarry on the slopes of Foel Dyrch was opened in the late 18th century and kept going until 1939, and the cottages built for its quarrymen helped the village to grow.[[cite:g03-heneb-mynachlog]]",
-    "## Twm Carnabwth",
+    "## The Boxer of Carnabwth",
     "Thomas Rees was born at Carnabwth in the parish, a big man who won great fame for boxing at the fairs. A month after Rebecca’s Daughters broke the gate at Efail-wen, a new gate was put up there, and they came back and broke that one too. It was the last toll-gate ever to stand at Efail-wen.[[cite:pi-twm-dwb,g03-stdavids-twm]]",
     "Twm became a member of Bethel, the Baptist chapel of Mynachlog-ddu. He lived in a house called Trial and died there on 17 November 1876, and his stone in Bethel graveyard says that he was 70 years old.[[cite:pi-twm-dwb]]",
     "## Waldo’s stone",
@@ -718,7 +718,7 @@ ADD["town-mynachlog-ddu"] = dict(en=[
     "## Nigra Grangia",
     "Ystyr yr enw yw ‘y fynachlog ddu’. Yn 1118 rhoddodd William FitzMartin yr holl ucheldir hwn, yn rhan o’r faenor a alwai’r mynaich yn Nigra Grangia, i fynaich abaty Llandudoch, ac yn eiddo iddynt y bu hyd y Diddymu, pan aeth i John Bradshaw. Mae Glynsaithmaen yn un o’r ffermydd a safai yma yn yr 17eg ganrif.[[cite:t3b-morgan-mynachlog,g03-heneb-mynachlog]]",
     "Câi llechi eu gweithio yma hefyd. Agorwyd chwarel Tyrch Isaf ar lethrau Foel Dyrch ddiwedd y 18fed ganrif a bu’n gweithio hyd 1939, a helpodd y bythynnod a godwyd i’w chwarelwyr i’r pentref dyfu.[[cite:g03-heneb-mynachlog]]",
-    "## Twm Carnabwth",
+    "## Paffiwr Carnabwth",
     "Ganwyd Thomas Rees yng Ngharnabwth yn y plwyf, gŵr mawr a enillodd fri am focsio yn y ffeiriau. Fis wedi i Ferched Beca dorri’r glwyd yn Efail-wen, codwyd clwyd newydd yno, a daethant yn ôl a thorri honno hefyd. Hi oedd y glwyd dollau olaf erioed yn Efail-wen.[[cite:pi-twm-dwb,g03-stdavids-twm]]",
     "Daeth Twm yn aelod ym Methel, capel y Bedyddwyr ym Mynachlog-ddu. Roedd yn byw mewn tŷ o’r enw Trial a bu farw yno ar 17 Tachwedd 1876, ac mae ei garreg ym mynwent Bethel yn dweud ei fod yn 70 oed.[[cite:pi-twm-dwb]]",
     "## Carreg Waldo",
@@ -1442,5 +1442,5 @@ ADD["town-tenby"] = dict(en=[
     "Dinbych means a little fort, and the town is Dinbych-y-pysgod, ‘of the fish’, T. Morgan explained, to tell it from Denbigh, its namesake in the north. Some, he added, hold that the English Tenby is the old Welsh dinbych worn down.[[cite:t3b-morgan-tenby]]",
 ], cy=[
     "## Dinbych y pysgod",
-    "Ystyr dinbych yw caer fach, a’r dref yw Dinbych-y-pysgod, eglurodd T. Morgan, i’w gwahaniaethu oddi wrth Ddinbych, ei henw yn y gogledd. Mae rhai, ychwanegodd, yn dal mai’r hen Gymraeg dinbych wedi treulio yw’r Saesneg Tenby.[[cite:t3b-morgan-tenby]]",
+    "Ystyr dinbych yw caer fach, a’r dref yw Dinbych-y-pysgod, eglurodd T. Morgan, i’w gwahaniaethu oddi wrth Ddinbych, y dref o’r un enw yn y gogledd. Mae rhai, ychwanegodd, yn dal mai’r hen Gymraeg dinbych wedi treulio yw’r Saesneg Tenby.[[cite:t3b-morgan-tenby]]",
 ])

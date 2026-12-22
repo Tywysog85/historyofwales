@@ -23,7 +23,7 @@ FAQ = {
     ],
     "town-usk.html": [
         ("What do the names Usk and Brynbuga mean?",
-         "Brynbuga is Buga’s hill. The English name comes from the river Usk, the Wysg, which Thomas Morgan read as wysg, a current.",
+         "The name Brynbuga means Buga’s hill. The English name comes from the river Usk, the Wysg, which Thomas Morgan read as wysg, a current.",
          "Beth yw ystyr yr enwau Brynbuga ac Usk?",
          "Bryn Buga yw Brynbuga. Daw’r enw Saesneg o afon Wysg, a ddarllenodd Thomas Morgan fel wysg, ffrwd."),
         ("Was there a Roman fortress at Usk?",

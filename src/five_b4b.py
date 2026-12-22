@@ -552,9 +552,7 @@ ADD["event:The castles become World Heritage"] = dict(
         "finished.[[cite:g05-cadw-beaumaris]]",
         "## Four castles, one story",
         "Conwy rose fast, and its castle and town wall were largely complete by 1287. It passed to the town in 1865 and "
-        "to the care of the state in 1953.[[cite:g16-cadw-conwy]] So when UNESCO took the four into its list in 1986, it "
-        "honoured not only the stone of Master James, but every chapter written on it: the princes’ ground on which "
-        "they stand, the Welsh who rose against them, and Owain Glyndŵr, who held his court in one of them.",
+        "to the care of the state in 1953.[[cite:g16-cadw-conwy]]",
     ],
     cy=[
         "## Meistr James o Safwy",
@@ -580,9 +578,7 @@ ADD["event:The castles become World Heritage"] = dict(
         "Llan-faes erioed.[[cite:g05-cadw-beaumaris]]",
         "## Pedwar castell, un hanes",
         "Cododd Conwy yn gyflym, ac yr oedd ei gastell a mur y dref wedi’u cwblhau i raddau helaeth erbyn 1287. Aeth i "
-        "ddwylo’r dref yn 1865 ac i ofal y wladwriaeth yn 1953.[[cite:g16-cadw-conwy]] Felly pan gymerodd UNESCO y pedwar "
-        "i’w restr yn 1986, anrhydeddodd nid yn unig gerrig Meistr James, ond pob pennod a ysgrifennwyd arnynt: tir y "
-        "tywysogion y safant arno, y Cymry a gododd yn eu herbyn, ac Owain Glyndŵr, a gadwodd ei lys yn un ohonynt.",
+        "ddwylo’r dref yn 1865 ac i ofal y wladwriaeth yn 1953.[[cite:g16-cadw-conwy]]",
     ],
 )
 
