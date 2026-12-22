@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Leftover conflict lines (22 Dec 2026):** after `git merge main` into a branch, `git grep -nE '^(<<<<<<<|=======|>>>>>>>)( |$)'` must print nothing; committed markers in `src/added.json` crashed `build.py` at `import added` and stopped the 11 AM publish (PR 1773)
 - Wikimedia 429 from the cloud (22 Dec 2026): open the Commons file page in the PC built-in browser, `fetch()` the upload.wikimedia.org file there, return it as base64, then save the two webp sizes with `pid()` from `tools/fetch_photos.py`; rewrite `src/photo_files.json` as `json.dumps(sorted, indent=0)` with `\r\n` so the diff is only the new lines. Welsh Newspapers Online also opens only from the PC browser. One file per browser call (results over ~190 KB are cut off); for big files fetch a standard thumbnail (`/thumb/x/xy/Name/960px-Name`, or 500px; other widths give 400).
 - Two people with one name (22 Dec 2026): give the new one an id like `steve-jones-runner`; stop wrong automatic links with a `NOT_IF` regex in `src/mentions.py`, and confirm the People list links in `src/shared_names_ok.txt`.
 - Bartrum's Welsh Classical Dictionary in full (22 Dec 2026): the archive.org item `a-welsh-classical-dictionary-people-in-history-and-legend-up-to-about-a.-d.-1000` has a `_djvu.txt`; grep headwords in capitals (`^GWYAR`). Best source for story people of Arthur's circle; new circle pages go in `person_long_saints_<letter>.py` (auto-loaded) and `arthur_circle.GROUPS`.
