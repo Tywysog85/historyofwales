@@ -372,9 +372,9 @@ FAQ = {
          "Sawl ras yn olynol a enillodd Colin Jackson?",
          "Enillodd bedair ras a deugain dros y clwydi yn olynol, record byd ynddi’i hun. Daeth y rhediad i ben ym mis Chwefror 1995, pan gurodd Allen Johnson ef dan do yn yr un amser, 7.42 eiliad. Yn 1994 gosododd hefyd record byd dan do o 7.30 eiliad am y 60 metr dros y clwydi."),
         ("Did Colin Jackson win the world title again?",
-         "Yes. At Seville in 1999, at the age of thirty-two, he was world champion again, the first athlete ever to win back a world title. He retired in March 2003, having won more medals than any other athlete in the history of the sport in Britain.",
+         "Yes. At Seville in 1999, at the age of thirty-two, he was world champion again. He retired in March 2003, having won more medals than any other athlete in the history of the sport in Britain.",
          "A enillodd Colin Jackson deitl y byd eto?",
-         "Do. Yn Seville yn 1999, yn dri deg dau oed, roedd yn bencampwr y byd unwaith eto, yr athletwr cyntaf erioed i adennill teitl byd. Ymddeolodd ym mis Mawrth 2003, wedi ennill mwy o fedalau nag unrhyw athletwr arall yn hanes y gamp ym Mhrydain."),
+         "Do. Yn Seville yn 1999, yn dri deg dau oed, roedd yn bencampwr y byd unwaith eto. Ymddeolodd ym mis Mawrth 2003, wedi ennill mwy o fedalau nag unrhyw athletwr arall yn hanes y gamp ym Mhrydain."),
     ],
     "event-battle-of-mynydd-carn.html": [
         ("When was the battle of Mynydd Carn?",

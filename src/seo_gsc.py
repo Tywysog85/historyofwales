@@ -1961,6 +1961,19 @@ TC53S = {"symbols.html": "Symbolau Cymru: y Ddraig Goch, y Genhinen, y Delyn a�
          "place-crai-reservoir.html": "Cronfa Crai: argae Abertawe yn Fforest Fawr, 1898–1907"}
 assert all(len(v) <= 65 for v in list(T53S.values()) + list(TC53S.values()))
 T.update(T53S); TC.update(TC53S)
+
+# T54S: GoatCounter visited pages of 21 Dec 2026 late evening, grown pages with name-only titles
+T54S = {"person-daniel-james-gwyrosydd.html": "Daniel James (Gwyrosydd): The Treboeth Poet Who Wrote Calon Lân",
+        "place-aberffraw.html": "Aberffraw: Royal Court of the Princes of Gwynedd, Anglesey",
+        "place-llysrhosyr.html": "Llys Rhosyr: Llywelyn’s Royal Court Under the Newborough Sands",
+        "event-the-fed.html": "The Fed, 1898: The South Wales Miners’ Federation",
+        "town-newborough.html": "Newborough (Niwbwrch): Princes’ Rhosyr and the Borough of 1303"}
+TC54S = {"place-aberffraw.html": "Aberffraw: llys brenhinol tywysogion Gwynedd ym Môn",
+         "place-llysrhosyr.html": "Llys Rhosyr: llys Llywelyn dan dywod Niwbwrch",
+         "event-the-fed.html": "Y Ffed, 1898: Ffederasiwn Glowyr De Cymru",
+         "town-newborough.html": "Niwbwrch: Rhosyr y tywysogion a bwrdeistref 1303"}
+assert all(len(v) <= 65 for v in list(T54S.values()) + list(TC54S.values())), [(k,len(v)) for k,v in T54S.items()]
+T.update(T54S); TC.update(TC54S)
 # 21 Dec weekly run: shown pages still carrying a plain "· History of Wales" title
 T52W = {"battle-mynydd-carn.html": "Mynydd Carn, 1081: Gruffudd ap Cynan and Rhys ap Tewdwr’s Victory",
         "battle-aberconwy.html": "Aberconwy, 1194: Young Llywelyn ab Iorwerth Defeats His Uncle",
