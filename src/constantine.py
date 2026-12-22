@@ -245,6 +245,8 @@ SEE = {
     "sophie-ingle": ["jess-fishlock", "gareth-bale", "liza-burgess", "lauren-price", "jade-jones"],
     "maurice-turnbull": ["gwyn-nicholls", "gerald-davies", "cliff-morgan", "alun-lewis", "jess-fishlock"],
     "steve-jones-runner": ["colin-jackson", "lynn-davies", "nicole-cooke", "geraint-thomas", "johnny-owen"],
+    "leigh-halfpenny": ["shane-williams", "alun-wyn-jones", "sam-warburton", "jpr-williams", "gerald-davies"],
+    "phil-woosnam": ["ivor-allchurch", "billy-meredith", "ryan-giggs", "gareth-bale", "ian-rush"],
     "arthur-linton": ["geraint-thomas", "nicole-cooke", "freddie-welsh", "jim-driscoll", "percy-jones"],
     "percy-jones": ["jimmy-wilde", "jim-driscoll", "freddie-welsh", "tommy-farr", "johnny-owen"],
     "billy-boston": ["clive-sullivan", "betty-campbell", "shirley-bassey", "colin-jackson", "lynn-davies"],

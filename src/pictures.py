@@ -1680,3 +1680,15 @@ PAGE["place-llanllugan-llanllyr.html"] = "c:Llanllugan church (geograph 5805970)
 EXTRA["Y Ddraig Goch ar y Fenai - National banner of Wales (Y Ddraig Goch) on the Fenai, Cymru (Wales) 02.jpg"] = (
     "Llywelyn2000", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",
     "Y Ddraig Goch, the flag of Wales, flying over the Menai", "Y Ddraig Goch, baner Cymru, yn chwifio uwchben y Fenai")
+
+# 22 December story pages (22 Dec 2026): Leigh Halfpenny, Phil Woosnam, Shoni and Dai, Vale of Rheidol Railway
+EXTRA["Six Nations 2013 Italy v Wales - 8501070979.jpg"] = ("Simone Ramella", "CC BY 2.0", "https://creativecommons.org/licenses/by/2.0/",
+    "Leigh Halfpenny playing for Wales against Italy in Rome, February 2013", "Leigh Halfpenny yn chwarae i Gymru yn erbyn yr Eidal yn Rhufain, Chwefror 2013")
+EXTRA["Embankment, Roman Fort, Caersws - geograph.org.uk - 4623774.jpg"] = ("N Chadwick", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+    "A bank of the Roman fort in Caersws, where Phil Woosnam was born in 1932", "Clawdd y gaer Rufeinig yng Nghaersŵs, lle ganed Phil Woosnam yn 1932")
+EXTRA["Rebecca Riots, drawing from the Illustrated London News.png"] = ("Illustrated London News (artist unknown)", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
+    "Rebecca and her daughters at a tollgate, a drawing from the Illustrated London News, 1843", "Beca a’i merched wrth dollborth, llun o’r Illustrated London News, 1843")
+EXTRA["Locomotive 8 'Llywelyn' at Aberystwyth, Vale of Rheidol Railway - geograph.org.uk - 7944294.jpg"] = ("Rod Grealish", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+    "No. 8 Llywelyn at Aberystwyth, Vale of Rheidol Railway", "Rhif 8 Llywelyn yn Aberystwyth, Rheilffordd Cwm Rheidol")
+PAGE["person-leigh-halfpenny.html"] = "c:Six Nations 2013 Italy v Wales - 8501070979.jpg@50% 20%"
+PAGE["person-phil-woosnam.html"] = "c:Embankment, Roman Fort, Caersws - geograph.org.uk - 4623774.jpg@50% 40%"
