@@ -519,7 +519,7 @@ LONG["gildas"] = dict(
         "## The boat on the tide",
         "Gildas died on 29 January, in 570 by the Annals of Wales, which call him the wisest of the Britons. At his own last request his body was laid in a boat and given to the waves. Three months later, on 11 May, a body came ashore on the sands of Crouesty by Arzon, and the monks of Rhuys carried it to their church and buried it there. A silver bust in the treasury at Rhuys holds his skull.[[cite:g45-lbs-gildas,sa-ac,g28-bg-gildas,g38-bg-gildas]]",
         "## The Breastplate",
-        "A Lorica, a breastplate prayer for protection, is credited to Gildas, and the Welsh pedigrees of the saints name his sons Gwynog and Noethon. He wrote his great letter in the manner of the Hebrew prophets, Jeremiah above all.[[cite:g28-bg-gildas,g62-lbs-noethon,ps-gildas]]",
+        "A Lorica, a breastplate prayer for protection, is credited to Gildas, and the Welsh pedigrees of the saints name his sons Gwynog and Noethon.[[cite:g28-bg-gildas,g62-lbs-noethon,ps-gildas]]",
     ],
     cy=[
         "Gildas Ddoeth, Gildas Sapiens, Gildas fab Caw, yn ddisgybl i Illtud ac yn awdur De Excidio Britanniae, Am Ddinistr Prydain, yr hanes mawr am yr ynys yn y blynyddoedd wedi Rhufain, a ysgrifennwyd gan ŵr a fu fyw yn agos i’r amseroedd hynny. Gildas sy’n dweud wrthym am y fuddugoliaeth ym Mynydd Baddon, ac iddo gael ei eni yn yr union flwyddyn yr enillwyd hi.[[cite:ps-gildas,g38-bg-gildas,g28-gildas-williams]]",
@@ -539,7 +539,7 @@ LONG["gildas"] = dict(
         "## Y cwch ar y llanw",
         "Bu farw Gildas ar 29 Ionawr, yn 570 yn ôl Blwyddnodau Cymru, sy’n ei alw’n ddoethaf y Brythoniaid. Ar ei gais olaf rhoddwyd ei gorff mewn cwch a’i roi i’r tonnau. Dri mis yn ddiweddarach, ar 11 Mai, daeth corff i’r lan ar draethau Crouesty ger Arzon, a chariodd mynaich Ruys ef i’w heglwys a’i gladdu yno. Mae penddelw arian yn nhrysorfa Ruys yn dal ei benglog.[[cite:g45-lbs-gildas,sa-ac,g28-bg-gildas,g38-bg-gildas]]",
         "## Y Llurig",
-        "Priodolir Lorica, gweddi llurig am amddiffyn, i Gildas, ac mae achau saint Cymru yn enwi ei feibion Gwynog a Noethon. Ysgrifennodd ei lythyr mawr yn null proffwydi’r Hebreaid, Jeremeia yn anad neb.[[cite:g28-bg-gildas,g62-lbs-noethon,ps-gildas]]",
+        "Priodolir Lorica, gweddi llurig am amddiffyn, i Gildas, ac mae achau saint Cymru yn enwi ei feibion Gwynog a Noethon.[[cite:g28-bg-gildas,g62-lbs-noethon,ps-gildas]]",
     ],
     refs=[GILDAS, WADE_EVANS, BARING, CHARLES_EDWARDS, JOHN_DAVIES],
 )

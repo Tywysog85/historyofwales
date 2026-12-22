@@ -43,7 +43,10 @@
     var blank = function (s) { return esc(s).replace(/\b(1[0-9]{3}|20[0-9]{2}|[5-9][0-9]{2})\b/g, "<b>____</b>"); };
     function grade(g) { var a = Math.abs(g - ANS); return a === 0 ? ["#7cc495", "🟩", T("Correct!", "Cywir!")] : a <= 5 ? ["#e8c65a", "🟨", T("So close", "Agos iawn")] : a <= 25 ? ["#f0975a", "🟧", T("Close", "Agos")] : a <= 100 ? ["#f26a62", "🟥", T("Within a century", "O fewn canrif")] : ["#6b7385", "⬛", T("Far off", "Ymhell")]; }
     function persist() {
-      if (!HC()) return; var jj = HC().load(); jj.daily = st;
+      if (!HC()) return; var jj = HC().load();
+      /* a day finished after midnight keeps today's attempt, if one was started in another tab, and never overwrites a newer state */
+      var keep = jj.daily && (jj.daily.date > st.date || (jj.daily.date === st.date && ((jj.daily.done && !st.done) || (jj.daily.g || []).length > st.g.length)));
+      if (!keep) jj.daily = st;
       if (st.done && jj.d.last !== key) {
         var yk = new Date(Date.parse(key) - 864e5).toISOString().slice(0, 10);
         jj.d.streak = jj.d.last === yk ? (jj.d.streak || 0) + 1 : 1; jj.d.best = Math.max(jj.d.best || 0, jj.d.streak); jj.d.played = (jj.d.played || 0) + 1; if (st.win) jj.d.wins = (jj.d.wins || 0) + 1; jj.d.last = key;
@@ -58,10 +61,11 @@
         var gr = grade(g);
         rows += '<li style="--k:' + gr[0] + '"><b>' + g + "</b><span>" + gr[2] + (g === ANS ? "" : " · " + (g < ANS ? T("it was later", "roedd yn hwyrach") + " ↑" : T("it was earlier", "roedd yn gynharach") + " ↓")) + "</span><i>" + gr[1] + "</i></li>";
       }
-      var hint = st.g.length >= 3 && !st.done ? '<p class="g-note">' + T("Clue: it happened in ", "Cliw: digwyddodd yn ") + "<b>" + T((ERA_NAMES[ev[4]] || ["", ""])[0], (ERA_NAMES[ev[4]] || ["", ""])[1]) + "</b>.</p>" : "";
+      /* the clue has an id, the year box points to it, and it is read out with the guess that brings it (review list 8, no. 168) */
+      var hint = st.g.length >= 3 && !st.done ? '<p class="g-note" id="d-clue">' + T("Clue: it happened in ", "Cliw: digwyddodd yn ") + "<b>" + T((ERA_NAMES[ev[4]] || ["", ""])[0], (ERA_NAMES[ev[4]] || ["", ""])[1]) + "</b>.</p>" : "";
       var h = '<div class="q-top"><span>' + T("Challenge", "Her") + " #" + (dayN + 1) + "</span><span>" + T("Guess", "Cynnig") + " " + Math.min(st.g.length + (st.done ? 0 : 1), MAX) + " / " + MAX + "</span></div>" +
         "<h2>" + blank(T(ev[2], ev[3])) + '</h2><p class="g-ctx">' + blank(T(ev[5], ev[6])) + "</p>";
-      if (!st.done) h += '<form class="g-form" id="d-form" autocomplete="off"><label for="d-in" class="sr-only">' + T("Year", "Blwyddyn") + '</label><input class="g-in" id="d-in" inputmode="numeric" pattern="[0-9]*" maxlength="4" placeholder="' + T("Year", "Blwyddyn") + '" aria-describedby="d-range d-msg" required><button class="btn solid" type="submit">' + T("Guess", "Cynnig") + '</button><span class="g-range" id="d-range">' + T("A year from ", "Blwyddyn o ") + LO + T(" to ", " hyd ") + HI + '</span></form><p class="g-msg" id="d-msg" role="status" aria-live="polite"></p>' + hint;
+      if (!st.done) h += '<form class="g-form" id="d-form" autocomplete="off"><label for="d-in" class="sr-only">' + T("Year", "Blwyddyn") + '</label><input class="g-in" id="d-in" inputmode="numeric" pattern="[0-9]*" maxlength="4" placeholder="' + T("Year", "Blwyddyn") + '" aria-describedby="' + (hint ? "d-clue " : "") + 'd-range d-msg" required><button class="btn solid" type="submit">' + T("Guess", "Cynnig") + '</button><span class="g-range" id="d-range">' + T("A year from ", "Blwyddyn o ") + LO + T(" to ", " hyd ") + HI + '</span></form><p class="g-msg" id="d-msg" role="status" aria-live="polite"></p>' + hint;
       h += '<ol class="g-rows">' + rows + "</ol>";
       if (st.done) {
         var jj = HC() ? HC().load() : { d: {} }, squares = st.g.map(function (g) { return grade(g)[1]; }).join("");
@@ -81,6 +85,10 @@
         e.preventDefault(); var raw = $("#d-in").value.trim(), v = parseInt(raw, 10), msg = $("#d-msg");
         var say = function (t) { if (msg) { msg.textContent = ""; setTimeout(function () { msg.textContent = t; }, 30); } var n = $("#d-in"); if (n) { n.select(); n.focus(); } };
         if (!/^[0-9]{1,4}$/.test(raw) || v < LO || v > HI) return say(T("Please enter a year from ", "Rhowch flwyddyn o ") + LO + T(" to ", " hyd ") + HI + ".");
+        /* another tab may have moved this day's attempt on: take the newer one first, so an old tab never undoes guesses
+           or reopens a finished day (outside review, Ifan 22 Dec 2026) */
+        var fresh = HC() && HC().load().daily;
+        if (fresh && fresh.date === key && (fresh.done || (fresh.g || []).length > st.g.length)) { st = fresh; if (st.ev && st.ev.length === 8) ev = st.ev; render(); return; }
         if (st.g.indexOf(v) >= 0) return say(T("You’ve already tried ", "Rydych wedi cynnig ") + v + T(".", " eisoes."));
         st.g.push(v); if (v === ANS) { st.done = true; st.win = true; } else if (st.g.length >= MAX) st.done = true;
         persist(); render(); var n = $("#d-in"); if (n) n.focus();
@@ -88,7 +96,7 @@
         var live = d.getElementById("d-live");
         if (!live) { live = d.createElement("p"); live.id = "d-live"; live.className = "sr-only"; live.setAttribute("role", "status"); live.setAttribute("aria-live", "polite"); root.parentNode.insertBefore(live, root.nextSibling); }
         var left = MAX - st.g.length;
-        live.textContent = v + ": " + (v === ANS ? T("correct! Solved in " + st.g.length + (st.g.length === 1 ? " guess." : " guesses."), "cywir! Wedi’i datrys mewn " + st.g.length + " cynnig.") : (v < ANS ? T("it was later", "roedd yn hwyrach") : T("it was earlier", "roedd yn gynharach")) + ". " + (st.done ? T("No guesses left. The answer was ", "Dim cynigion ar ôl. Yr ateb oedd ") + ANS + "." : left + T(" guesses left.", " cynnig ar ôl.")));
+        live.textContent = v + ": " + (v === ANS ? T("correct! Solved in " + st.g.length + (st.g.length === 1 ? " guess." : " guesses."), "cywir! Wedi’i datrys mewn " + st.g.length + " cynnig.") : (v < ANS ? T("it was later", "roedd yn hwyrach") : T("it was earlier", "roedd yn gynharach")) + ". " + (st.done ? T("No guesses left. The answer was ", "Dim cynigion ar ôl. Yr ateb oedd ") + ANS + "." : left + T(" guesses left.", " cynnig ar ôl.") + (st.g.length >= 3 ? " " + T("Clue: it happened in ", "Cliw: digwyddodd yn ") + T((ERA_NAMES[ev[4]] || ["", ""])[0], (ERA_NAMES[ev[4]] || ["", ""])[1]) + "." : "")));
       };
       var sb = $("#d-share"); if (sb) sb.onclick = function () { copy(sb, share); };
       var tb = $("#d-today"); if (tb) tb.onclick = function () { location.reload(); };
@@ -115,16 +123,17 @@
     var proj = function (lat, lon) { return [(lon - M.minx) * M.k * M.sc, (M.maxy - lat) * M.sc]; };
     var unproj = function (x, y) { return [M.maxy - y / M.sc, M.minx + x / (M.k * M.sc)]; };
     var km = function (a, b, c, e) { var R = 6371, r = Math.PI / 180, x = Math.sin((c - a) * r / 2), y = Math.sin((e - b) * r / 2); return 2 * R * Math.asin(Math.sqrt(x * x + Math.cos(a * r) * Math.cos(c * r) * y * y)); };
-    var all = P.PL.map(function (p) { return [p[1], p[2], p[3], p[4], "place-" + p[0] + ".html"]; }).concat(P.TW.map(function (t) { return [t[0], t[1], t[2], t[3], ""]; }));
+    var all = P.PL.map(function (p) { return [p[1], p[2], p[3], p[4], "place-" + p[0] + ".html"]; }).concat(P.TW.map(function (t) { return [t[0], t[1], t[2], t[3], (P.TWL || {})[t[0]] || ""]; }));
     var newGame = function () { G = { r: 0, total: 0, qs: shuffle(all).slice(0, 5), guess: null, pts: 0, km: 0 }; };
     newGame();
     /* keyboard play (outside review, 19 Nov 2026): Tab to the map, arrow keys move a marker, Enter guesses; the result is read out */
     /* where the keyboard marker is, read out after each arrow key (follow-up audit, 29 Nov 2026): a square on a grid of A to F across and 1 to 7 down, and a compass part of Wales */
-    var where = function () {
-      var c = Math.max(0, Math.min(5, Math.floor(kx / 100))), r = Math.max(0, Math.min(6, Math.floor(ky / 96))), a = ky < 224 ? 0 : ky < 448 ? 1 : 2, b = kx < 200 ? 0 : kx < 400 ? 1 : 2;
+    var square = function (x, y) {
+      var c = Math.max(0, Math.min(5, Math.floor(x / 100))), r = Math.max(0, Math.min(6, Math.floor(y / 96))), a = y < 224 ? 0 : y < 448 ? 1 : 2, b = x < 200 ? 0 : x < 400 ? 1 : 2;
       var en = [["north-west", "north", "north-east"], ["west", "middle", "east"], ["south-west", "south", "south-east"]][a][b], cyw = [["gogledd-orllewin", "gogledd", "gogledd-ddwyrain"], ["gorllewin", "canol", "dwyrain"], ["de-orllewin", "de", "de-ddwyrain"]][a][b];
-      return T("Marker in square ", "Marciwr yn sgwâr ") + "ABCDEF"[c] + (r + 1) + ", " + T("the " + en + " of the map", cyw + " y map") + ".";
+      return "ABCDEF"[c] + (r + 1) + ", " + T("the " + en + " of the map", cyw + " y map");
     };
+    var where = function () { return T("Marker in square ", "Marciwr yn sgwâr ") + square(kx, ky) + "."; };
     var kx = 300, ky = 336, live = document.createElement("p");
     live.className = "sr-only"; live.setAttribute("role", "status"); live.setAttribute("aria-live", "polite");
     root.parentNode.insertBefore(live, root.nextSibling);
@@ -144,34 +153,44 @@
         marks = '<line class="link" x1="' + gp[0] + '" y1="' + gp[1] + '" x2="' + xy[0] + '" y2="' + xy[1] + '"/><circle class="guess" cx="' + gp[0] + '" cy="' + gp[1] + '" r="7"/><circle class="real" cx="' + xy[0] + '" cy="' + xy[1] + '" r="9"/><text x="' + (xy[0] + (right ? -14 : 14)) + '" y="' + (xy[1] + 4) + '" text-anchor="' + (right ? "end" : "start") + '">' + esc(T(q[0], q[1])) + "</text>";
       }
       root.innerHTML = '<div class="q-top"><span>' + T("Round", "Rownd") + " " + (G.r + 1) + " / 5</span> <span>" + T("Score", "Sgôr") + " " + G.total + "</span></div><h2>" + T("Where is ", "Ble mae ") + '<span style="color:var(--gold)">' + esc(T(q[0], q[1])) + "</span>?</h2>" +
-        '<p class="g-note">' + (done ? "<b style=\"color:var(--ink)\">" + (G.km < 1 ? T("Spot on", "Yn union") : Math.round(G.km * 0.621371) + " " + T(Math.round(G.km * 0.621371) === 1 ? "mile away" : "miles away", "milltir i ffwrdd")) + "</b> · +" + G.pts + " " + T("points", "pwynt") : T("Tap the map where you think it is.", "Tapiwch y map lle credwch ei fod.") + '<span class="g-kb"> ' + T("With a keyboard: Tab to the map, move the marker with the arrow keys (hold Shift for big steps) and press Enter.", "Gyda bysellfwrdd: Tab i’r map, symudwch y marciwr â’r bysellau saeth (daliwch Shift am gamau mawr) a phwyswch Enter.") + "</span>") + "</p>" +
+        '<p class="g-note">' + (done ? "<b style=\"color:var(--ink)\">" + (G.km < 1 ? T("Spot on", "Yn union") : Math.round(G.km * 0.621371) + " " + T(Math.round(G.km * 0.621371) === 1 ? "mile away" : "miles away", "milltir i ffwrdd")) + "</b> · +" + G.pts + " " + T("points", "pwynt") : T("Tap the map where you think it is.", "Tapiwch y map lle credwch ei fod.") + '<span class="g-kb"> ' + T("With a keyboard: Tab to the map, move the marker with the arrow keys (hold Shift for big steps, Alt for small ones) and press Enter.", "Gyda bysellfwrdd: Tab i’r map, symudwch y marciwr â’r bysellau saeth (daliwch Shift am gamau mawr, Alt am gamau bach) a phwyswch Enter.") + "</span>") + "</p>" +
         '<svg class="g-map" id="g-map" viewBox="-20 -20 640 712" ' + (done ? 'role="img" aria-label="' + T("Map of Wales", "Map Cymru") + '"' : 'tabindex="0" role="application" aria-roledescription="' + T("map", "map") + '" aria-label="' + T("Map of Wales, in squares A to F across and 1 to 7 down. Move the marker with the arrow keys, then press Enter to guess where ", "Map Cymru, mewn sgwariau A i F ar draws ac 1 i 7 i lawr. Symudwch y marciwr â’r bysellau saeth, yna pwyswch Enter i ddyfalu ble mae ") + esc(T(q[0], q[1])) + T(" is.", ".") + '"') + '><path class="land" d="' + P.OUT + '"/>' + marks +
         (done ? "" : '<g class="kb-mark" id="kb-mark" transform="translate(' + kx + " " + ky + ')"><circle r="11"/><path d="M-18 0H-6M6 0H18M0 -18V-6M0 6V18"/></g>') + "</svg>" +
         (done ? '<div class="g-row"><button type="button" class="btn solid" id="m-next">' + (G.r < 4 ? T("Next place", "Lle nesaf") : T("See my score", "Gweld fy sgôr")) + " →</button>" + (q[4] ? '<a class="btn" href="' + q[4] + '">' + T("Read about it", "Darllen amdano") + "</a>" : "") + "</div>" : "");
       var svg = $("#g-map");
       var guess = function (ll) {
         G.guess = ll; G.km = km(ll[0], ll[1], q[2], q[3]); G.pts = Math.round(100 * Math.exp(-G.km / 45)); G.total += G.pts; render(); var n = $("#m-next"); if (n) n.focus({ preventScroll: true });
-        live.textContent = (G.km < 1 ? T("Spot on", "Yn union") : Math.round(G.km * 0.621371) + " " + T(Math.round(G.km * 0.621371) === 1 ? "mile away" : "miles away", "milltir i ffwrdd")) + ". +" + G.pts + " " + T("points", "pwynt") + ". " + T("Score", "Sgôr") + " " + G.total + ".";
+        live.textContent = (G.km < 1 ? T("Spot on", "Yn union") : Math.round(G.km * 0.621371) + " " + T(Math.round(G.km * 0.621371) === 1 ? "mile away" : "miles away", "milltir i ffwrdd")) + ". +" + G.pts + " " + T("points", "pwynt") + ". " + T("Score", "Sgôr") + " " + G.total + "." +
+          /* where it really is, read out too, on the same grid as the keyboard marker (review list 6, no. 100) */
+          (function () { var pq = proj(q[2], q[3]); return " " + T("It is in square ", "Mae yn sgwâr ") + square(pq[0], pq[1]) + "."; })();
       };
       if (!done) svg.addEventListener("click", function (e) {
         var pt = svg.createSVGPoint(); pt.x = e.clientX; pt.y = e.clientY; var p = pt.matrixTransform(svg.getScreenCTM().inverse());
         guess(unproj(p.x, p.y));
       });
       if (!done) svg.addEventListener("keydown", function (e) {
-        var st = e.shiftKey ? 40 : 10, mk = $("#kb-mark");
+        var st = e.shiftKey ? 40 : e.altKey ? 1 : 10, mk = $("#kb-mark");   /* Alt: a fine step, so a full 100 can be reached by keyboard (review list 7, no. 129) */
         if (e.key === "ArrowLeft") kx -= st; else if (e.key === "ArrowRight") kx += st; else if (e.key === "ArrowUp") ky -= st; else if (e.key === "ArrowDown") ky += st;
         else if (e.key === "Enter" || e.key === " ") { e.preventDefault(); guess(unproj(kx, ky)); return; } else return;
         e.preventDefault(); kx = Math.max(-10, Math.min(610, kx)); ky = Math.max(-10, Math.min(682, ky));
         if (mk) mk.setAttribute("transform", "translate(" + kx + " " + ky + ")");
         live.textContent = where();
       });
-      var nx = $("#m-next"); if (nx) nx.onclick = function () { G.r++; G.guess = null; kx = 300; ky = 336; render(); root.scrollIntoView({ block: "start", behavior: "auto" }); };
+      /* the next round puts focus on the new map, so the arrow keys work at once, and says which place to find; after the last
+         round the score is read out and focus goes to Play again (review list 3, no. 34) */
+      var nx = $("#m-next"); if (nx) nx.onclick = function () {
+        G.r++; G.guess = null; kx = 300; ky = 336; render(); root.scrollIntoView({ block: "start", behavior: "auto" });
+        if (G.r >= 5) { live.textContent = T("Final score ", "Sgôr terfynol ") + G.total + " / 500."; var ag = $("#m-again"); if (ag) ag.focus({ preventScroll: true }); }
+        else { var nq = G.qs[G.r]; live.textContent = T("Round ", "Rownd ") + (G.r + 1) + " / 5. " + T("Where is ", "Ble mae ") + T(nq[0], nq[1]) + "?"; var mp = $("#g-map"); if (mp) mp.focus({ preventScroll: true }); }
+      };
     };
   }
 
   /* ================= Welsh names ================= */
   if (kind === "names") {
     var SN = {
+      morris: ["From Morys (Maurice), with the ending -s.", "O Morys, y ffurf Gymraeg ar Maurice, gyda’r terfyniad -s."],   /* the two of Family History's twenty that were missing (review list 8, no. 161) */
+      harris: ["From Harri (Harry), with the ending -s.", "O Harri, y ffurf Gymraeg ar Harry, gyda’r terfyniad -s."],
       jones: ["John’s child. Jones comes from Jon or Jone, forms of John, with the ending -s. The most common surname in Wales.", "Plentyn John. Daw Jones o Jon neu Jone, ffurfiau ar John, gyda’r terfyniad -s. Y cyfenw mwyaf cyffredin yng Nghymru."],
       williams: ["William’s child. ‘Gwilym’ in Welsh.", "Plentyn William, sef Gwilym."],
       davies: ["David’s child, from ‘Dafydd’ and its pet form ‘Dai’. The patron saint’s name.", "Plentyn Dafydd, a’i ffurf anwes ‘Dai’. Enw’r nawddsant."],
@@ -223,7 +242,7 @@
     var ALIAS = { davis: "davies", evan: "evans", hugh: "hughes", griffith: "griffiths", owens: "owen", pryce: "price", preece: "price", prys: "price", howell: "howells", powel: "powell", bevin: "bevan", prichard: "pritchard", pugh: "pugh", pew: "pugh", floyd: "lloyd", llwyd: "lloyd", vaughn: "vaughan", fychan: "vaughan", gooch: "gough", goch: "gough", wynne: "wynn", wyn: "wynn", gwyn: "wynn", gwynn: "gwynne", rhys: "rees", reese: "rees", rice: "rees", reece: "rees", philips: "phillips", jenkin: "jenkins", llewelyn: "llewellyn", llywelyn: "llewellyn", maddocks: "maddox", madoc: "maddox", tudur: "tudor", welsh: "walsh", welch: "walsh", lewes: "lewis", roberts: "roberts", robert: "roberts", william: "williams", edward: "edwards", john: "jones", bennion: "beynon", beinon: "beynon", protheroe: "prothero", meredydd: "meredith", maredudd: "meredith" };
     var CYN = { john: "Siôn", david: "Dafydd", dave: "Dafydd", william: "Gwilym", will: "Gwilym", evan: "Ifan", hugh: "Huw", richard: "Rhisiart", thomas: "Tomos", tom: "Tomos", james: "Iago", edward: "Iorwerth", stephen: "Steffan", steven: "Steffan", peter: "Pedr", paul: "Pawl", andrew: "Andreas", michael: "Mihangel", george: "Siôr", henry: "Harri", harry: "Harri", philip: "Phylip", mary: "Mair", margaret: "Marged", elizabeth: "Elisabeth", catherine: "Catrin", katherine: "Catrin", kate: "Catrin", jane: "Siân", jean: "Siân", joan: "Siwan", alice: "Alys", helen: "Elen", ellen: "Elen", sarah: "Sara", eleanor: "Elinor", matthew: "Mathew", mark: "Marc", luke: "Luc", jacob: "Iago", owen: "Owain", griffith: "Gruffudd", rees: "Rhys", lewis: "Llywelyn", howell: "Hywel", roger: "Rosser", walter: "Gwallter", morris: "Morys", maurice: "Morys", geoffrey: "Sieffre", jeffrey: "Sieffre", charles: "Siarl", anne: "Ann", anna: "Ann", martha: "Martha", lucy: "Lleucu", gwen: "Gwen", daniel: "Deiniol", joseph: "Ioseff", samuel: "Samiwel", nicholas: "Nicolas", laura: "Lowri", emily: "Emlyn" };
     delete CYN.emily;
-    var sex = "m", cap = function (s) { s = s.trim().replace(/\s+/g, " "); return s ? s.charAt(0).toUpperCase() + s.slice(1) : ""; };
+    var sex = "m", psex = "m", cap = function (s) { s = s.trim().replace(/\s+/g, " "); return s ? s.charAt(0).toUpperCase() + s.slice(1) : ""; };
     var cyName = function (s) { var k = s.trim().toLowerCase(); return CYN[k] || cap(s); };
     var link = function (parent) { if (sex === "f") return "ferch"; return /^[aeiouwyâêîôûŵŷAEIOUWY]/.test(parent) ? "ab" : "ap"; };
     var vals = { sn: "", a: "", b: "", c: "" };
@@ -234,22 +253,33 @@
         '<h2 class="g-sub">' + T("Your name in the age of the princes", "Eich enw yn oes y tywysogion") + '</h2><p class="g-ctx">' + T("Enter your first name, a parent’s first name, and a grandparent’s if you like. Medieval Welsh people could recite their line back seven generations or more.", "Rhowch eich enw cyntaf, enw cyntaf rhiant, ac enw taid neu nain os dymunwch. Gallai Cymry’r Oesoedd Canol adrodd eu hachau’n ôl saith cenhedlaeth neu fwy.") + "</p>" +
         '<div class="seg2" role="group" aria-label="' + T("I am a", "Rwy’n") + '"><button type="button" data-sex="m" aria-pressed="' + (sex === "m") + '">' + T("Son (ap)", "Mab (ap)") + '</button><button type="button" data-sex="f" aria-pressed="' + (sex === "f") + '">' + T("Daughter (ferch)", "Merch (ferch)") + "</button></div>" +
         '<div class="g-form"><label class="sr-only" for="n-a">' + T("Your first name", "Eich enw cyntaf") + '</label><input class="g-in txt" id="n-a" placeholder="' + T("Your first name", "Eich enw cyntaf") + '" value="' + esc(vals.a) + '"><label class="sr-only" for="n-b">' + T("Parent’s first name", "Enw cyntaf rhiant") + '</label><input class="g-in txt" id="n-b" placeholder="' + T("Parent’s first name", "Enw cyntaf rhiant") + '" value="' + esc(vals.b) + '"><label class="sr-only" for="n-c">' + T("Grandparent’s first name (optional)", "Enw cyntaf taid neu nain (dewisol)") + '</label><input class="g-in txt" id="n-c" placeholder="' + T("Grandparent (optional)", "Taid neu nain (dewisol)") + '" value="' + esc(vals.c) + '"></div>' +
+        /* the parent's own link to the grandparent: a mother is "ferch", never "ap" (review list 4, no. 43) */
+        '<div class="seg2" role="group" aria-label="' + T("Your parent is your", "Eich rhiant yw eich") + '"><button type="button" data-psex="m" aria-pressed="' + (psex === "m") + '">' + T("Parent is my father", "Fy nhad yw’r rhiant") + '</button><button type="button" data-psex="f" aria-pressed="' + (psex === "f") + '">' + T("Parent is my mother", "Fy mam yw’r rhiant") + "</button></div>" +
         '<div class="sn-out" id="n-out" aria-live="polite"></div>';
       var lookup = function () {
-        var raw = $("#sn-in").value; vals.sn = raw; var k = raw.trim().toLowerCase().replace(/[^a-zâêîôûŵŷ]/g, ""); var hit = SN[k] || SN[ALIAS[k]] || (k.slice(-1) === "s" ? SN[k.slice(0, -1)] : null) || SN[k + "s"];
+        var raw = $("#sn-in").value; vals.sn = raw; var k = raw.trim().toLowerCase().replace(/[^a-zâêîôûŵŷ]/g, "");
+        var find = function (k) { return SN[k] || SN[ALIAS[k]] || (k.slice(-1) === "s" ? SN[k.slice(0, -1)] : null) || SN[k + "s"]; };
+        var hit = find(k);
+        /* a double-barrelled name (Jones-Davies, Lloyd George): the whole name first, then each part, one origin to a line (review list 8, no. 195) */
+        var parts = raw.trim().toLowerCase().split(/[\s\-‐–]+/).map(function (w) { return w.replace(/[^a-zâêîôûŵŷ]/g, ""); }).filter(Boolean);
+        if (!hit && parts.length > 1) {
+          var got = parts.map(function (w) { var h = find(w); return h ? "<b>" + esc(cap(w)) + "</b><span>" + T(h[0], h[1]) + "</span>" : ""; }).filter(Boolean);
+          if (got.length) { $("#sn-out").innerHTML = "<b>" + esc(cap(raw)) + "</b><span>" + T("Each part of the name has its own origin:", "Mae tarddiad ei hun i bob rhan o’r enw:") + "</span>" + got.join(""); return; }
+        }
         $("#sn-out").innerHTML = !k ? "<span>" + T("Type a surname above, or choose one below.", "Teipiwch gyfenw uchod, neu dewiswch un isod.") + "</span>" : hit ? "<b>" + esc(cap(raw)) + "</b><span>" + T(hit[0], hit[1]) + "</span>" : "<b>" + esc(cap(raw)) + "</b><span>" + T("Not in our list of Welsh surnames yet. If it starts with P or B, try reading it as ‘ap’ plus a name: Probert is ap Robert.", "Nid yw yn ein rhestr o gyfenwau Cymreig eto. Os yw’n dechrau â P neu B, ceisiwch ei ddarllen fel ‘ap’ ac enw: ap Robert yw Probert.") + "</span>";
       };
       var make = function () {
         vals.a = $("#n-a").value; vals.b = $("#n-b").value; vals.c = $("#n-c").value;
         var a = cyName(vals.a), b = cyName(vals.b), c = cyName(vals.c);
         if (!a || !b) { $("#n-out").innerHTML = "<span>" + T("Your name will appear here.", "Bydd eich enw’n ymddangos yma.") + "</span>"; return; }
-        var name = a + " " + link(b) + " " + b + (c ? " " + (/^[aeiouwyAEIOUWY]/.test(c) ? "ab" : "ap") + " " + c : "");
+        var name = a + " " + link(b) + " " + b + (c ? " " + (psex === "f" ? "ferch" : /^[aeiouwyâêîôûŵŷAEIOUWY]/.test(c) ? "ab" : "ap") + " " + c : "");
         var notes = [vals.a, vals.b, vals.c].filter(function (x) { return CYN[x.trim().toLowerCase()]; }).map(function (x) { return cap(x) + " → " + CYN[x.trim().toLowerCase()]; });
         $("#n-out").innerHTML = "<b>" + esc(name) + "</b><span>" + T("‘" + (sex === "f" ? "ferch" : "ap") + "’ means ‘" + (sex === "f" ? "daughter" : "son") + " of’. ‘ap’ becomes ‘ab’ before a vowel.", "Mae ‘ap’ yn troi’n ‘ab’ o flaen llafariad.") + (notes.length ? " " + T("Welsh forms used: ", "Ffurfiau Cymraeg: ") + esc(notes.join(", ")) + "." : "") + "</span>";
       };
       $("#sn-in").oninput = lookup; $("#sn-form").onsubmit = function (e) { e.preventDefault(); };
       $("#sn-list").onclick = function (e) { var b = e.target.closest("button"); if (b) { $("#sn-in").value = b.textContent; lookup(); } };
       ["#n-a", "#n-b", "#n-c"].forEach(function (id) { $(id).oninput = make; });
+      root.querySelectorAll("[data-psex]").forEach(function (b) { b.onclick = function () { psex = b.dataset.psex; vals.a = $("#n-a").value; vals.b = $("#n-b").value; vals.c = $("#n-c").value; render(); }; });
       root.querySelectorAll("[data-sex]").forEach(function (b) { b.onclick = function () { sex = b.dataset.sex; vals.a = $("#n-a").value; vals.b = $("#n-b").value; vals.c = $("#n-c").value; render(); }; });
       lookup(); make();
     };
@@ -262,7 +292,7 @@
       if (H.i >= P.HQ.length) {
         var best = null, bn = -1; Object.keys(P.HEROES).forEach(function (k) { var n = H.tally[k] || 0; if (n > bn) { bn = n; best = k; } });
         var h = P.HEROES[best], share = T("I am " + h[4] + " (“" + h[0] + "”) on History of Wales. Which figure from Welsh history are you? ", "Fi yw " + h[5] + " (“" + h[1] + "”) ar Hanes Cymru. Pa ffigwr o hanes Cymru ydych chi? ") + "https://historyofwales.cymru" + (window.hcRoute ? window.hcRoute("hero.html") : "/");
-        root.innerHTML = '<div class="g-hero-card"><p class="eyebrow">' + T("You are", "Chi yw") + "</p><h2>" + esc(T(h[4], h[5])) + '</h2><p class="who">' + esc(T(h[0], h[1])) + " · " + esc(h[6]) + '</p><p class="g-ctx">' + esc(T(h[2], h[3])) + '</p></div><div class="g-row"><a class="btn solid" href="person-' + best + '.html">' + T("Read their story", "Darllen eu stori") + ' →</a><button type="button" class="btn" id="h-share">' + T("Copy to share", "Copïo i’w rannu") + '</button><button type="button" class="btn" id="h-again">' + T("Start again", "Dechrau eto") + "</button></div>";
+        root.innerHTML = '<div class="g-hero-card"><p class="eyebrow">' + T("You are", "Chi yw") + "</p><h2>" + esc(T(h[4], h[5])) + '</h2><p class="who">' + esc(T(h[0], h[1])) + " · " + esc(T(h[6], h[7] || h[6])) + '</p><p class="g-ctx">' + esc(T(h[2], h[3])) + '</p></div><div class="g-row"><a class="btn solid" href="person-' + best + '.html">' + T("Read their story", "Darllen eu stori") + ' →</a><button type="button" class="btn" id="h-share">' + T("Copy to share", "Copïo i’w rannu") + '</button><button type="button" class="btn" id="h-again">' + T("Start again", "Dechrau eto") + "</button></div>";
         var b = $("#h-share"); b.onclick = function () { copy(b, share); };
         $("#h-again").onclick = function () { H = { i: 0, tally: {} }; render(); };
         return;
@@ -290,7 +320,7 @@
       var all = Object.keys(S.done).length === 8;
       root.innerHTML = '<div class="q-top"><span>' + T("Pairs found", "Parau a gafwyd") + " " + Object.keys(S.done).length + " / 8</span><span>" + T("Turns", "Troeon") + " " + S.moves + '</span></div><div class="pairs">' + S.cards.map(function (c, i) {
         var up = S.up.indexOf(i) >= 0 || S.done[c.p];
-        return '<button type="button" class="pair' + (up ? " up" : "") + (S.done[c.p] ? " done" : "") + '" data-i="' + i + '" aria-label="' + (up ? esc(lab(c)) : T("Card", "Cerdyn") + " " + (i + 1)) + '"><span class="bk">C</span><span class="ft' + (c.cy ? " cy" : "") + '">' + (c.cy ? esc(c.t) : "<span style=\"position:static;display:block;font-size:1.6em\">" + (PIC[c.t] || "") + "</span>" + (cy() ? "" : esc(c.t))) + "</span></button>";
+        return '<button type="button" class="pair' + (up ? " up" : "") + (S.done[c.p] ? " done\" aria-disabled=\"true\" tabindex=\"-1" : "") + '" data-i="' + i + '" aria-label="' + (up ? esc(lab(c)) : T("Card", "Cerdyn") + " " + (i + 1)) + '"><span class="bk">C</span><span class="ft' + (c.cy ? " cy" : "") + '">' + (c.cy ? esc(c.t) : "<span style=\"position:static;display:block;font-size:1.6em\">" + (PIC[c.t] || "") + "</span>" + (cy() ? "" : esc(c.t))) + "</span></button>";
       }).join("") + "</div>" + (all ? '<div class="g-result"><h2>' + T("Da iawn! All eight pairs in " + S.moves + " turns.", "Da iawn! Pob un o’r wyth pâr mewn " + S.moves + " tro.") + '</h2><div class="g-row"><button type="button" class="btn solid" id="p-again">' + T("Play again with new words", "Chwarae eto â geiriau newydd") + "</button></div></div>" : '<p class="g-note">' + T("Gold cards are Welsh words. Find the picture that matches each one.", "Geiriau Cymraeg yw’r cardiau aur. Dewch o hyd i’r llun sy’n cyfateb i bob un.") + "</p>");
       root.querySelectorAll(".pair").forEach(function (b) {
         b.onclick = function () {
