@@ -41,4 +41,5 @@ en/places/cantref-gwent-uwch-coed.html /en/people/william-herbert
 en/places/cantref-ewias.html /en/people/william-herbert
 en/places/cantref-ewias.html /en/people/gruffudd-ap-llywelyn
 en/places/cantref-gwynllwg.html /en/people/william-jones-chartist
+en/long-reads/bulkeley-papers-baron-hill.html /en/people/william-jones
 en/places/sling-and-the-stones-of-arfon.html /en/people/dafydd-ddu-eryri

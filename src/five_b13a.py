@@ -930,7 +930,7 @@ ADD["town:town-morriston"] = dict(
         "By then it had a neat chapel of ease, whose living was in the gift of Sir John Morris, places of worship for the "
         "dissenters, and a National day and Sunday school, and it lay within the borough of Swansea.[[cite:"
         "f13a-lewis-morriston]]",
-        "## The Morris Family",
+        "## Where the Morrises Came From",
         "The family who gave the town its name had come a long way. Robert Morris was the son of Robert Morris of "
         "Bishop’s Castle and Cleobury Mortimer. He went into business in North Wales, married Margaret Jenkins of "
         "Machynlleth, and moved to Tredegar before he came to the Tawe in 1727, as partner of Richard Lockwood and of "
@@ -972,7 +972,7 @@ ADD["town:town-morriston"] = dict(
         "sefyll o hyd, yn 91A Woodfield Street a 35 Morfydd Street.[[cite:f13a-cof-morriston]]",
         "Erbyn hynny roedd ganddo gapel anwes twt, a’i fywoliaeth yn rhodd Syr John Morris, addoldai i’r anghydffurfwyr, ac "
         "ysgol ddyddiol Genedlaethol ac ysgol Sul, ac roedd o fewn bwrdeistref Abertawe.[[cite:f13a-lewis-morriston]]",
-        "## Teulu Morris",
+        "## O Ble y Daeth y Morrisiaid",
         "Roedd y teulu a roddodd ei enw i’r dref wedi dod o bell. Mab Robert Morris o Bishop’s Castle a Cleobury Mortimer "
         "oedd Robert Morris. Aeth i fusnes yng Ngogledd Cymru, priodi Margaret Jenkins o Fachynlleth, a symud i Dredegar cyn "
         "dod at Dawe yn 1727, yn bartner i Richard Lockwood ac i Edward Gibbon, taid yr hanesydd.[[cite:f13a-dwb-rmorris]]",
