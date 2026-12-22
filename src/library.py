@@ -953,7 +953,7 @@ CSS = """
 .lib-start-card{display:grid;align-content:start;gap:.2rem;padding:.8rem .9rem;border:1px solid var(--line);border-radius:var(--r);text-decoration:none;color:inherit}.lib-start-card b{font-family:var(--f-display);font-size:1.15rem}
 .lib-start-card .d{color:var(--muted);font-size:.92rem}.lib-start-card .go{font-weight:600;font-size:.88rem;margin-top:.3rem;color:var(--gold,#c9a14a)}.lib-start-card:hover b{text-decoration:underline}
 .lib-toc{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.5rem}
-ol.lib-toc a{display:grid;grid-template-columns:2.4rem 1fr auto;gap:.8rem;align-items:baseline;padding:.7rem .9rem;border:1px solid var(--line);border-radius:var(--r);background:var(--card);text-decoration:none;color:inherit}
+ol.lib-toc a{display:grid;grid-template-columns:2.4rem minmax(0,1fr) auto;gap:.8rem;align-items:baseline;padding:.7rem .9rem;border:1px solid var(--line);border-radius:var(--r);background:var(--card);text-decoration:none;color:inherit}
 .lib-toc a:hover b{text-decoration:underline}
 .lib-toc .n{font-family:var(--f-mono);color:var(--gold);font-size:.85rem}
 .lib-toc b{font-family:var(--f-display);font-weight:600;font-size:1.08rem}.lib-toc small{display:block;color:var(--muted);font-style:italic}

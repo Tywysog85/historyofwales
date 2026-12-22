@@ -3994,7 +3994,7 @@ MS_CSS = """
 .ms-row .shelf{margin:.25rem 0 0;font-size:.92rem}
 .ms-row .on{white-space:nowrap;font-size:.85rem}
 .ms-row .on.none{color:var(--muted);font-family:var(--f-mono);font-size:.72rem;text-transform:uppercase;letter-spacing:.05em}
-@media (max-width:640px){.ms-row{grid-template-columns:4.2rem 1fr}.ms-row .th{width:4.2rem;height:4.2rem}.ms-row .on{grid-column:2;justify-self:start}}
+@media (max-width:640px){.ms-row{grid-template-columns:4.2rem minmax(0,1fr)}.ms-row .th{width:4.2rem;height:4.2rem}.ms-row .on{grid-column:2;justify-self:start;white-space:normal}}
 .ms-libs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:1rem}
 .ms-lib{border:1px solid var(--line);border-radius:var(--r);padding:1rem 1.1rem;background:var(--card)}
 .ms-lib h3{font-family:var(--f-display);font-size:1.15rem;margin:0 0 .1rem}
