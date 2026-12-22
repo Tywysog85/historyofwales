@@ -270,8 +270,7 @@ LONG["dinorben"] = dict(
         "and kingdom trembled in the balance’.[[cite:dnb-lloyd-1157]]",
         "Owain then drew back westward, first to near St Asaph and then, as Henry reached Rhuddlan, to a place the chronicle "
         "calls Tal Llwyn Pina. David Powel, the Tudor historian, placed it at Bryn y Pin above Kinmel, in this very parish, "
-        "and Lloyd agreed that it ‘certainly fits in well with the geography of the campaign’.[[cite:dnb-lloyd-1157]] While "
-        "Owain held the high ground, Henry’s fleet met disaster in Anglesey.[[cite:dnb-lloyd-1157]]",
+        "and Lloyd agreed that it ‘certainly fits in well with the geography of the campaign’.[[cite:dnb-lloyd-1157]]",
         "Local memory kept the story on the old fort itself. Samuel Lewis wrote that the parish of St George was ‘memorable "
         "as the scene of the resistance which Owain Gwynedd opposed to Henry II’, and that on Pen-y-Parc stood ‘the "
         "stronghold which Owain occupied on that occasion, still in an entire state’.[[cite:dnb-lewis-kegidock]] Whether "
@@ -438,8 +437,7 @@ LONG["dinorben"] = dict(
         "theyrnas yn y fantol’.[[cite:dnb-lloyd-1157]]",
         "Yna enciliodd Owain tua’r gorllewin, yn gyntaf i gyffiniau Llanelwy ac yna, pan gyrhaeddodd Harri Ruddlan, i le a "
         "eilw’r cronicl yn Dal Llwyn Pina. Gosododd David Powel, yr hanesydd Tuduraidd, ef ym Mryn y Pin uwchben Cinmel, yn y "
-        "plwyf hwn, a chytunodd Lloyd ei fod ‘yn sicr yn gweddu i ddaearyddiaeth yr ymgyrch’.[[cite:dnb-lloyd-1157]] Tra "
-        "daliai Owain y tir uchel, aeth llynges Harri i drybini ym Môn.[[cite:dnb-lloyd-1157]]",
+        "plwyf hwn, a chytunodd Lloyd ei fod ‘yn sicr yn gweddu i ddaearyddiaeth yr ymgyrch’.[[cite:dnb-lloyd-1157]]",
         "Cadwodd y cof lleol y stori ar yr hen gaer ei hun. Ysgrifennodd Samuel Lewis fod plwyf Llan Sain Siôr yn ‘nodedig fel "
         "man y gwrthsafiad a roes Owain Gwynedd i Harri II’, a bod ar Ben-y-Parc ‘y gadarnfa a ddaliodd Owain bryd hynny, yn "
         "gyfan o hyd’.[[cite:dnb-lewis-kegidock]] Pa un ai y tu mewn i’r hen ragfuriau neu ar y bryn nesaf y gwersyllodd "

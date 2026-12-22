@@ -116,14 +116,14 @@ CITES["pg-blackbook-wiki"] = wp("Black Book of Carmarthen", "Black_Book_of_Carma
 
 GROW["library"] = dict(en=[
     "## Robert Vaughan’s Hengwrt",
-    "The heart of the Peniarth manuscripts was gathered by Robert Vaughan of Hengwrt, near Dolgellau, who lived from about 1592 to 1667. The collection stayed at Hengwrt until 1859, when it passed by will to William Watkin Edward Wynne of Peniarth, and Sir John Williams’s purchase of the Hengwrt-Peniarth library helped bring the National Library to Aberystwyth.[[cite:g72-dwb-rvaughan,nlw-black]]",
+    "The heart of the Peniarth manuscripts was gathered by Robert Vaughan of Hengwrt, near Dolgellau, who lived from about 1592 to 1667.[[cite:g72-dwb-rvaughan,nlw-black]]",
     "Its treasures include Peniarth MS 6, of the second half of the thirteenth century, which holds the earliest fragments of Branwen and Manawydan from the Four Branches of the Mabinogi, and the Book of Taliesin, copied by a single scribe in the first half of the fourteenth century.[[cite:nlw-pen6,nlw-taliesin]]",
     "## Peniarth Manuscript 1",
     "The Black Book of Carmarthen is numbered Peniarth MS 1. It is thought to be the work of a single scribe writing at different times of his life before and about 1250, which makes it one of the earliest surviving manuscripts written wholly in Welsh, on 54 leaves of vellum only 17 by 12.5 centimetres. Its name comes from the colour of its binding and from the Priory of St John at Carmarthen.[[cite:g03-nlw-black,g05-bbc-black2015]]",
     "Sir John Price found it with the treasurer of St Davids Cathedral. It is the first Welsh text to name Arthur and Myrddin, and among its poems are Englynion y Beddau, the Stanzas of the Graves. In 2015 Professor Paul Russell and Myriah Williams of Cambridge used ultraviolet light to bring back writing and drawings erased from its margins in the sixteenth century, among them two faces and a page of medieval Welsh verse not seen before.[[cite:nlw-black,g05-bbc-black2015,g28-bb-beddau]]",
 ], cy=[
     "## Hengwrt Robert Vaughan",
-    "Casglwyd calon llawysgrifau Peniarth gan Robert Vaughan o Hengwrt, ger Dolgellau, a fu fyw o tua 1592 hyd 1667. Arhosodd y casgliad yn Hengwrt hyd 1859, pan aeth trwy ewyllys i William Watkin Edward Wynne o Beniarth, a bu pryniant Syr John Williams o lyfrgell Hengwrt-Peniarth yn help i ddod â’r Llyfrgell Genedlaethol i Aberystwyth.[[cite:g72-dwb-rvaughan,nlw-black]]",
+    "Casglwyd calon llawysgrifau Peniarth gan Robert Vaughan o Hengwrt, ger Dolgellau, a fu fyw o tua 1592 hyd 1667.[[cite:g72-dwb-rvaughan,nlw-black]]",
     "Ymhlith ei thrysorau mae Llawysgrif Peniarth 6, o ail hanner y drydedd ganrif ar ddeg, sy’n cynnwys y darnau cynharaf o Branwen a Manawydan o Bedair Cainc y Mabinogi, a Llyfr Taliesin, a gopïwyd gan un ysgrifydd yn hanner cyntaf y bedwaredd ganrif ar ddeg.[[cite:nlw-pen6,nlw-taliesin]]",
     "## Llawysgrif Peniarth 1",
     "Llawysgrif Peniarth 1 yw Llyfr Du Caerfyrddin. Credir mai gwaith un ysgrifydd ydyw, yn ysgrifennu ar wahanol adegau yn ei fywyd cyn tua 1250 ac o gwmpas hynny, sy’n ei gwneud yn un o’r llawysgrifau cynharaf sydd wedi goroesi a ysgrifennwyd yn gyfan gwbl yn Gymraeg, ar 54 dalen o femrwn dim ond 17 wrth 12.5 centimetr. Daw ei enw o liw ei rwymiad ac o Briordy Sant Ioan yng Nghaerfyrddin.[[cite:g03-nlw-black,g05-bbc-black2015]]",

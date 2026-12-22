@@ -45,7 +45,7 @@ LONG["stanley-baker"] = dict(
         "In 1975 he gave his finest television performance as Gwilym Morgan in Elaine Morgan’s How Green Was My Valley, opposite Siân Phillips. His Gwilym, says the Dictionary of Welsh Biography, has never been bettered.[[cite:pm-sbak-dwb]]",
         "> All that has happened since is immensely important, but not as important as where I come from. | Stanley Baker, on his home in Ferndale",
         "## Remembered",
-        "He married the actor Ellen Martin in 1950, and they had four children. He was awarded a knighthood in 1976, and Sir Stanley Baker died in Spain on 28 June that year, aged only forty-eight, before his investiture. With the Houstons he made the Rhondda a cradle of actors to rival Port Talbot, and he carried the humanity of his valley to the heights of cinema, theatre and television.[[cite:pm-sbak-dwb]]",
+        "He was awarded a knighthood in 1976, and Sir Stanley Baker died in Spain on 28 June that year, aged only forty-eight, before his investiture. With the Houstons he made the Rhondda a cradle of actors to rival Port Talbot, and he carried the humanity of his valley to the heights of cinema, theatre and television.[[cite:pm-sbak-dwb]]",
     ],
     cy=[
         "Roedd Syr Stanley Baker o Lynrhedynog yn un o brif sêr ffilm Prydain ddiwedd y 1950au ac yn ddyn a wnaeth Zulu. Yn fab i löwr o’r Rhondda, arweiniodd y newid yn y troseddwr ar sgrin Prydain o’r lleidr bonheddig i ddynion caletach, yn aml o’r dosbarth gweithiol, ac nid anghofiodd o ble y daeth.[[cite:pm-sbak-dwb,g56-bfi-baker]]",
@@ -72,7 +72,7 @@ LONG["stanley-baker"] = dict(
         "Yn 1975 rhoddodd ei berfformiad teledu gorau fel Gwilym Morgan yn How Green Was My Valley Elaine Morgan, gyferbyn â Siân Phillips. Ni ragorwyd erioed ar ei Gwilym, medd y Bywgraffiadur Cymreig.[[cite:pm-sbak-dwb]]",
         "> Mae popeth a ddigwyddodd wedyn yn eithriadol o bwysig, ond nid mor bwysig ag o ble rwy’n dod. | Stanley Baker, am ei gartref yng Nglynrhedynog",
         "## Ei gofio",
-        "Priododd yr actores Ellen Martin yn 1950, a chawsant bedwar o blant. Dyfarnwyd iddo urdd marchog yn 1976, a bu farw Syr Stanley Baker yn Sbaen ar 28 Mehefin y flwyddyn honno, yn ddim ond pedwar deg ac wyth, cyn ei arwisgo. Gyda’r Houstons gwnaeth y Rhondda yn grud actorion i gystadlu â Phort Talbot, a chariodd ddynoliaeth ei gwm i uchelfannau’r sinema, y theatr a’r teledu.[[cite:pm-sbak-dwb]]",
+        "Dyfarnwyd iddo urdd marchog yn 1976, a bu farw Syr Stanley Baker yn Sbaen ar 28 Mehefin y flwyddyn honno, yn ddim ond pedwar deg ac wyth, cyn ei arwisgo. Gyda’r Houstons gwnaeth y Rhondda yn grud actorion i gystadlu â Phort Talbot, a chariodd ddynoliaeth ei gwm i uchelfannau’r sinema, y theatr a’r teledu.[[cite:pm-sbak-dwb]]",
     ],
     refs=[ENCYC],
 )

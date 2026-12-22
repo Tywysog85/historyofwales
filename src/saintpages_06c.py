@@ -223,7 +223,7 @@ LONG = {
         "So within two or three hundred years of the saint’s own day, a deacon of his church named Heli carved a cross in Tegwyn’s honour, calling him priest and ‘most illustrious servant of God’.[[cite:sp-tegwyn-lbs]]",
         "## His Holy Well",
         "Edward Lhuyd, the great scholar of Wales, wrote of the parish in 1699 and named the saint’s holy well: ‘Fynnon Dekwyn by plas Dekwyn not far from ye Church’. It is the little well by the roadside now called Ffynnon y Foel. Y Foel is the hill pasture called in full Moel Tecwyn.[[cite:sp-tegwyn-lbs]]",
-        "Maen Tecwyn, Tegwyn’s stone, once stood a little way from the church in a field still known as Cae Maen Tecwyn, beside the churchyard, which belongs to Plas Tecwyn. Its exact place is no longer known: it was broken up early in the eighteenth century, it is believed to build a cow-house, Beudy’r Foel.[[cite:sp-tegwyn-lbs]]",
+        "Maen Tecwyn, Tegwyn’s stone, once stood a little way from the church in a field still known as Cae Maen Tecwyn, beside the churchyard, which belongs to Plas Tecwyn. Its exact place is no longer known: it was broken up early in the eighteenth century to build, it is believed, a cow-house, Beudy’r Foel.[[cite:sp-tegwyn-lbs]]",
         "## His Name in the Land",
         "The saint’s name is kept in the land around his church more than almost any other in Ardudwy. The two lakes of the parish are Llyn Tecwyn Uchaf and Llyn Tecwyn Isaf, the upper and the lower; the hill is Moel Tecwyn; the house is Plas Tecwyn; and the common is Gwyllt Tecwyn.[[cite:sp-tegwyn-lbs]]",
         "## His Feast",
