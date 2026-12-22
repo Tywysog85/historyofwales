@@ -24,3 +24,6 @@ BRIEF = {
         about=dict(jobTitle="Novelist and industrialist", events=[("The Rebecca Rioter published", "1880", "London"), ("Takes over the Llansamlet spelter works", "1892", "Swansea"), ("Sells the works", "1905-10", "Swansea")],
                    alternateName=["Elizabeth Amy Dillwyn"], homeLocation=["Swansea"])),
 }
+
+# Amy Dillwyn was grown the same day by batch v23n, whose In Brief stands
+BRIEF.pop("person-amy-dillwyn.html", None)

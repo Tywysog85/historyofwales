@@ -76,3 +76,6 @@ FAQ = {
          "Bu farw yn Abertawe ar 13 Rhagfyr 1935, yn naw deg oed. Mae Cymdeithas Amy Dillwyn wedi gosod dau blac glas er cof amdani, un ar safle ei chartref, Tŷ Glyn yn West Cross."),
     ],
 }
+
+# Amy Dillwyn was grown the same day by batch v23n, whose FAQ stands
+FAQ.pop("person-amy-dillwyn.html", None)
