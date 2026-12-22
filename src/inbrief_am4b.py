@@ -1,0 +1,18 @@
+# -*- coding: utf-8 -*-
+"""In Brief summary, batch am4b (23 December 2026, Arthurian pages night 4): Stater, king of Dyfed, and Arthur ap Pedr
+(pages in src/person_long_saints_m.py, entries in src/people2am4b.py). Every fact is from those pages and their sources."""
+
+BRIEF = {
+    "person-stater-king-of-dyfed.html": dict(
+        en="Stater was king of Dyfed at the crowning of King Arthur at Caerleon. Geoffrey of Monmouth names ‘Sater, King of the Demeti, that is, of the South Welsh’ among the kings who came to the City of Legions at Whitsun, beside Cadwallon Lawhir of Gwynedd. At the crowning the kings of Albany, Cornwall, North and South Wales walked before Arthur carrying four golden swords, and their queens carried four white doves before Gwenhwyfar. The Welsh Bruts call the king of Dyfed Meurig, and later pedigrees remember Meurig as one of the four who bore the golden swords. The name Stater also stands in the oldest pedigree of the kings of Dyfed, beside the Roman title Protector.",
+        cy="Stater oedd brenin Dyfed yng nghoroni’r Brenin Arthur yng Nghaerllion. Mae Sieffre o Fynwy yn enwi ‘Sater, brenin y Demetae, sef gwŷr y De’ ymhlith y brenhinoedd a ddaeth i Ddinas y Llengoedd adeg y Sulgwyn, wrth ochr Cadwallon Lawhir o Wynedd. Yn y coroni cerddodd brenhinoedd yr Alban, Cernyw, Gogledd a De Cymru o flaen Arthur yn dwyn pedwar cleddyf aur, a dygai eu breninesau bedair colomen wen o flaen Gwenhwyfar. Mae’r Brutiau Cymraeg yn galw brenin Dyfed yn Feurig, ac mae achau diweddarach yn cofio Meurig fel un o’r pedwar a ddygodd y cleddyfau aur. Saif yr enw Stater hefyd yn ach hynaf brenhinoedd Dyfed, wrth ochr y teitl Rhufeinig Protector.",
+        about=dict(jobTitle="King of Dyfed at Arthur’s crowning in Geoffrey of Monmouth", alternateName=["Sater", "Meurig, king of Dyfed"],
+                   homeLocation=["Dyfed", "Caerleon"],
+                   events=[])),
+    "person-arthur-ap-pedr.html": dict(
+        en="Arthur ap Pedr was a king of Dyfed about AD 600, born about 560 by Peter Bartrum’s reckoning. The Harleian genealogies, written in the reign of Owain ap Hywel Dda, name him ‘Arthur map Petr’ in the line of the kings of Dyfed, and the Irish Expulsion of the Déisi gives the same line, with him as ‘Artuir’. He was the son of Pedr ap Cyngar and the great-grandson of Gwrthefyr, Voteporix the Protector, whose memorial stone was found at Castell Dwyran in 1895. John Leland found his name, ‘Arturius Petri filius’, beside a bishop of Mynyw, and the Book of Llandaff remembers his son Nowy giving Penally, Llandeilo Fawr and Llanddowror to Archbishop Dyfrig and the church of Llandaff. His line ruled Dyfed until Elen, daughter of Llywarch, married Hywel Dda.",
+        cy="Brenin Dyfed tua 600 OC oedd Arthur ap Pedr, a aned tua 560 yn ôl cyfrif Peter Bartrum. Mae achau Harley, a ysgrifennwyd yn nheyrnasiad Owain ap Hywel Dda, yn ei enwi’n ‘Arthur map Petr’ yn llinach brenhinoedd Dyfed, ac mae Alltudio’r Déisi Wyddeleg yn rhoi’r un llinach, gydag ef yn ‘Artuir’. Roedd yn fab i Bedr ap Cyngar ac yn orŵyr i Wrthefyr, Voteporix yr Amddiffynnwr, y cafwyd ei garreg goffa yng Nghastell Dwyran yn 1895. Cafodd John Leland ei enw, ‘Arturius Petri filius’, wrth ymyl esgob Mynyw, ac mae Llyfr Llandaf yn cofio ei fab Nowy yn rhoi Penalun, Llandeilo Fawr a Llanddowror i’r Archesgob Dyfrig ac i eglwys Llandaf. Rheolodd ei linach Ddyfed nes i Elen, merch Llywarch, briodi Hywel Dda.",
+        about=dict(jobTitle="King of Dyfed", alternateName=["Arthur map Petr", "Artuir mac Retheoir", "Arturius Petri filius"],
+                   homeLocation=["Dyfed"],
+                   events=[])),
+}

@@ -279,7 +279,7 @@ COELING = T("Coel Hen", "fl. c. 400", ("Forefather of the Men of the North", "Cy
    T("Lleënog", kids=[
     T("Gwallog ap Lleënog", "fl. late 6th century", ("King, probably of Elfed", "Brenin, Elfed yn ôl pob tebyg"), ("Fought beside Urien at Lindisfarne and was praised by Taliesin.", "Ymladdodd ochr yn ochr ag Urien yn Lindisfarne ac fe’i canmolwyd gan Daliesin."), P("gwallog"), crown=True)])]),
   T("Mar ap Ceneu", kids=[
-   T("Arthwys ap Mar", kids=[
+   T("Arthwys ap Mar", "fl. c. 500", ("King in the North", "Brenin yn y Gogledd"), ("Forefather of four royal lines in Bonedd Gwŷr y Gogledd.", "Cyndad pedair llinach frenhinol ym Monedd Gwŷr y Gogledd."), P("arthwys-ap-mar"), crown=True, kids=[
     T("Pabo Post Prydain", "fl. early 6th century", ("King, Pillar of Britain", "Brenin, Post Prydain"), ("Ended his days at Llanbabo in Môn, where his crowned figure is carved in stone.", "Diweddodd ei ddyddiau yn Llanbabo ym Môn, lle mae ei ddelw goronog wedi’i cherfio mewn carreg."), P("pabo-post-prydain"), crown=True, kids=[
      T("Dunod Fawr", "d. 595", ("King in the North", "Brenin yn y Gogledd"), ("One of the Three Pillars of Battle of the Island of Britain.", "Un o Dri Phost Cad Ynys Prydain."), P("dunod-fawr"), crown=True, kids=[
       T("Deiniol", "d. c. 584", ("Saint, first bishop of Bangor", "Sant, esgob cyntaf Bangor"), ("Founded the church of Bangor in Gwynedd.", "Sefydlodd eglwys Bangor yng Ngwynedd."), P("deiniol"))])]),
