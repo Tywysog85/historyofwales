@@ -58,6 +58,8 @@ for _f in sorted(os.listdir(_DIR)):
         _kw["key"] = _MINE_KEY_P if _prose else _MINE_KEY
     elif _prose:
         _kw["key"] = _OLD_KEY_P
+    if _m.get("key"):      # "key": [en, cy]: the box's own first line, where the text is an extract, not a whole poem
+        _kw["key"] = tuple(_m["key"])
     _lang = _m.get("lang", "cy")
     _lab = (("The original", "Y gwreiddiol") if _lang != "cy" else ("Cymraeg", "Y Gymraeg"), ("English", "Saesneg"))
     if not _en:      # written in English (Iolo's 1794 poems): one column, no translation

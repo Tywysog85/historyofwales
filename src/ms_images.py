@@ -53,17 +53,18 @@ CITES = {
         url="https://medieval.bodleian.ox.ac.uk/catalog/manuscript_675", lang="en"),
     "ms-myvyrian-cynddylan": dict(
         short=("Myvyrian Archaiology, 1870", "Myvyrian Archaiology, 1870"),
-        t="Marwnad Cynddylan ab Cyndrwyn",
+        t="Marwnad Cynddylan (Meigant ai Cant)",
         by=("The Myvyrian Archaiology of Wales, ed. Owen Jones, Edward Williams and William Owen Pughe, second edition, Denbigh, 1870",
             "The Myvyrian Archaiology of Wales, gol. Owen Jones, Edward Williams a William Owen Pughe, ail argraffiad, Dinbych, 1870"),
-        note=("A version of the elegy, with other readings at the foot of the page.", "Fersiwn o’r farwnad, gyda darlleniadau eraill wrth droed y dudalen."),
+        note=("A version of the elegy, beginning on p. 121 and given there to Meigant, with other readings at the foot of the page.",
+              "Fersiwn o’r farwnad, yn dechrau ar d. 121 ac wedi’i phriodoli yno i Feigant, gyda darlleniadau eraill wrth droed y dudalen."),
         url=_AR + "myvyrianarchaiol00jone", lang="cy"),
     "ms-pryse-lleucu": dict(
         short=("Evans, Some Specimens, Pryse edition, c. 1862", "Evans, Some Specimens, argraffiad Pryse, tua 1862"),
         t="Cywydd Marwnad Lleucu Llwyd",
         by=("Evan Evans, Some Specimens of the Poetry of the Ancient Welsh Bards, John Pryse, Llanidloes, about 1862",
             "Evan Evans, Some Specimens of the Poetry of the Ancient Welsh Bards, John Pryse, Llanidloes, tua 1862"),
-        note=("The Welsh poem is on pp. 176–180, after an English prose version.", "Mae’r gerdd Gymraeg ar dt. 176–180, ar ôl fersiwn Saesneg mewn rhyddiaith."),
+        note=("The Welsh poem is on pp. 176–180, after an English prose version.", "Mae’r gerdd Gymraeg ar dudalennau 176–180, ar ôl fersiwn Saesneg mewn rhyddiaith."),
         url=_AR + "cu31924026877294", lang="en"),
     "ms-matthews-xxx": dict(
         short=("Gwaith Sion Cent, 1914, XXX", "Gwaith Sion Cent, 1914, XXX"),
@@ -79,14 +80,51 @@ CITES = {
             "Gwaith Sion Cent, gol. Thomas Matthews, Cyfres y Fil, Ab Owen, Llanuwchllyn, 1914"),
         note=("Poem XXVII, a version that opens ‘Pruddlawn fydd y corff priddlyd’.", "Cerdd XXVII, fersiwn sy’n agor ‘Pruddlawn fydd y corff priddlyd’."),
         url="https://cy.wikisource.org/wiki/Gwaith_Sion_Cent/Twyll_y_Byd", lang="cy"),
+    "ms-graves-sion": dict(
+        short=("Graves, Welsh Poetry Old and New, 1912, pp. 37–39", "Graves, Welsh Poetry Old and New, 1912, tt. 37–39"),
+        t="The Elegy on Sion Glyn, a Child of Five Years of Age",
+        by=("Alfred Perceval Graves, Welsh Poetry Old and New, in English Verse, London, Longmans, Green and Co., 1912",
+            "Alfred Perceval Graves, Welsh Poetry Old and New, in English Verse, Llundain, Longmans, Green and Co., 1912"),
+        note=("The elegy in English verse, pp. 37–39.", "Y farwnad ar fydr yn Saesneg, tt. 37–39."),
+        url=_AR + "welshpoetryoldne00graviala", lang="en"),
+    "ms-tatlock-troelus": dict(
+        short=("Tatlock, Modern Language Review, 1915", "Tatlock, Modern Language Review, 1915"),
+        t="The Welsh “Troilus and Cressida” and Its Relation to the Elizabethan Drama",
+        by=("John S. P. Tatlock, The Modern Language Review, vol. 10, no. 3, July 1915, pp. 265–282",
+            "John S. P. Tatlock, The Modern Language Review, cyf. 10, rhif 3, Gorffennaf 1915, tt. 265–282"),
+        note=("The opening scenes in English, pp. 269–275.", "Y golygfeydd agoriadol yn Saesneg, tt. 269–275."),
+        url="https://www.jstor.org/stable/3712619", lang="en"),
+    "ms-evans-mostyn148": dict(
+        short=("Evans, Report, 1898, p. 210", "Evans, Report, 1898, t. 210"),
+        t="Mostyn MS 148: Cywyddau",
+        by=("J. Gwenogvryn Evans, Report on Manuscripts in the Welsh Language, vol. I, part I: Mostyn, Historical Manuscripts Commission, 1898",
+            "J. Gwenogvryn Evans, Report on Manuscripts in the Welsh Language, cyf. I, rhan I: Mostyn, y Comisiwn Llawysgrifau Hanesyddol, 1898"),
+        note=("Page 698 of the manuscript: the opening and closing lines of the cywydd asking Huw Pilstwn of Maelor for the song thrush for Mr Ifans, with Gruffudd Hiraethog’s name (p. 210).",
+              "Tudalen 698 y llawysgrif: llinellau cyntaf ac olaf y cywydd yn gofyn i Huw Pilstwn o Faelor am y ceiliog bronfraith dros Mr Ifans, gydag enw Gruffudd Hiraethog (t. 210)."),
+        url=_AR + "cu31924091752034", lang="en"),
 }
+
+
+def _evans2(ms, p, ms_p, en, cy):
+    """J. Gwenogvryn Evans's Report, vol. II part II (1903): the Llanstephan manuscripts."""
+    return dict(short=(f"Evans, Report, 1903, p. {p}", f"Evans, Report, 1903, t. {p}"), t=f"Llanstephan MS {ms}, {ms_p}",
+                by=("J. Gwenogvryn Evans, Report on Manuscripts in the Welsh Language, vol. II, part II, Historical Manuscripts Commission, 1903",
+                    "J. Gwenogvryn Evans, Report on Manuscripts in the Welsh Language, cyf. II, rhan II, y Comisiwn Llawysgrifau Hanesyddol, 1903"),
+                note=(en, cy), url=_AR + "reportonmanuscri22grea", lang="en")
+
+
+CITES["ms-evans-llan7"] = _evans2(7, 439, "p. 293", "The opening and closing lines of the elegy for Siôn (p. 439).", "Llinellau cyntaf ac olaf y farwnad i Siôn (t. 439).")
+CITES["ms-evans-llan27"] = _evans2(27, 461, "f. 163v", "The first englyn of Addaon’s counsel and lines from its end (p. 461).", "Englyn cyntaf Cyngor Addaon a llinellau o’i ddiwedd (t. 461).")
+CITES["ms-evans-llan28"] = _evans2(28, 462, "p. 8", "The opening words of the list of the twenty-four knights (p. 462).", "Geiriau agoriadol rhestr y pedwar marchog ar hugain (t. 462).")
+CITES["ms-evans-llan52"] = _evans2(52, 532, "p. 56", "Extracts from another copy of the list: the three golden-tongued knights and the names of Arthur’s weapons (p. 532).",
+                                   "Darnau o gopi arall o’r rhestr: y tri marchog aur eu tafodau ac enwau arfau Arthur (t. 532).")
 
 # Where a text was printed, for the pages that do not already say so just above. Each one read in its source on
 # 22 December 2026. Never "first printed" unless that has been shown on its own evidence.
 PRINTED = {
     "modron": (
-        "The story was written in the inner margin of page 10 and the outer margin of page 11 of Peniarth MS 147. J. Gwenogvryn Evans printed the Welsh text in his Report on Manuscripts in the Welsh Language, volume I, part II (1899), page 911.[[cite:pt1222b-evans-pen147]]",
-        "Ysgrifennwyd y stori ar ymyl fewnol tudalen 10 ac ar ymyl allanol tudalen 11 o Lawysgrif Peniarth 147. Argraffodd J. Gwenogvryn Evans y testun Cymraeg yn ei Report on Manuscripts in the Welsh Language, cyfrol I, rhan II (1899), tudalen 911.[[cite:pt1222b-evans-pen147]]"),
+        "J. Gwenogvryn Evans printed the Welsh text in his Report on Manuscripts in the Welsh Language, volume I, part II (1899), page 911.[[cite:pt1222b-evans-pen147]]",
+        "Argraffodd J. Gwenogvryn Evans y testun Cymraeg yn ei Report on Manuscripts in the Welsh Language, cyfrol I, rhan II (1899), tudalen 911.[[cite:pt1222b-evans-pen147]]"),
     "march": (
         "J. Gwenogvryn Evans printed the Welsh account of March’s ears from Peniarth MS 134 in his Report on Manuscripts in the Welsh Language, volume I, part II (1899), page 837.[[cite:ms-evans-pen134]]",
         "Argraffodd J. Gwenogvryn Evans yr hanes Cymraeg am glustiau March o Lawysgrif Peniarth 134 yn ei Report on Manuscripts in the Welsh Language, cyfrol I, rhan II (1899), tudalen 837.[[cite:ms-evans-pen134]]"),
@@ -108,6 +146,21 @@ PRINTED = {
     "gwagedd": (
         "A version of this poem appears under the title Twyll y Byd in Thomas Matthews’s edition of Gwaith Sion Cent (1914).[[cite:ms-matthews-xxvii]]",
         "Ceir fersiwn o’r gerdd hon o dan y teitl Twyll y Byd yn argraffiad Thomas Matthews o Gwaith Sion Cent (1914).[[cite:ms-matthews-xxvii]]"),
+    "sion-y-glyn": (
+        "In 1903 J. Gwenogvryn Evans printed the opening and closing lines of Lewys Glyn Cothi’s elegy for his son Siôn from Llanstephan MS 7.[[cite:ms-evans-llan7]] Alfred Perceval Graves published an English verse translation of the elegy in Welsh Poetry Old and New, in English Verse (1912), pp. 37–39.[[cite:ms-graves-sion]]",
+        "Yn 1903 argraffodd J. Gwenogvryn Evans linellau cyntaf ac olaf marwnad Lewys Glyn Cothi i’w fab Siôn o Lawysgrif Llansteffan 7.[[cite:ms-evans-llan7]] Cyhoeddodd Alfred Perceval Graves gyfieithiad Saesneg ar fydr o’r farwnad yn Welsh Poetry Old and New, in English Verse (1912), tt. 37–39.[[cite:ms-graves-sion]]"),
+    "troelus": (
+        "An English translation of the opening scenes of Troelus a Chresyd appeared in J. S. P. Tatlock’s article in The Modern Language Review, volume 10 (1915), pp. 269–275.[[cite:ms-tatlock-troelus]]",
+        "Cyhoeddwyd cyfieithiad Saesneg o olygfeydd agoriadol Troelus a Chresyd yn erthygl J. S. P. Tatlock yn The Modern Language Review, cyfrol 10 (1915), tt. 269–275.[[cite:ms-tatlock-troelus]]"),
+    "addaon": (
+        "In 1903 J. Gwenogvryn Evans printed the opening englyn and selected lines from the end of Addaon’s Counsel from the Red Book of Talgarth, Llanstephan MS 27, folio 163v.[[cite:ms-evans-llan27]]",
+        "Yn 1903 argraffodd J. Gwenogvryn Evans yr englyn cyntaf a rhai llinellau o ddiwedd Cyngor Addaon o Lyfr Coch Talgarth, Llawysgrif Llansteffan 27, dalen 163v.[[cite:ms-evans-llan27]]"),
+    "knights": (
+        "In 1903 J. Gwenogvryn Evans printed the opening words of the list of Arthur’s twenty-four knights from Llanstephan MS 28.[[cite:ms-evans-llan28]] He also printed extracts from another copy in Llanstephan MS 52, including the three golden-tongued knights and the names of Arthur’s weapons.[[cite:ms-evans-llan52]]",
+        "Yn 1903 argraffodd J. Gwenogvryn Evans eiriau agoriadol y rhestr o bedwar marchog ar hugain Arthur o Lawysgrif Llansteffan 28.[[cite:ms-evans-llan28]] Argraffodd hefyd ddarnau o gopi arall yn Llawysgrif Llansteffan 52, gan gynnwys y tri marchog aur eu tafodau ac enwau arfau Arthur.[[cite:ms-evans-llan52]]"),
+    "ceiliog-bronfraith": (
+        "Ceiliog Bronfraith is an extract from a longer cywydd by Gruffudd Hiraethog asking Huw Pilstwn of Maelor for a song thrush on behalf of Mr Ifans. In 1898 J. Gwenogvryn Evans printed the opening and closing lines of the longer poem from Mostyn MS 148, now NLW MS 3051D.[[cite:ms-evans-mostyn148]]",
+        "Darn o gywydd hwy gan Gruffudd Hiraethog yn gofyn i Huw Pilstwn o Faelor am geiliog bronfraith ar ran Mr Ifans yw Ceiliog Bronfraith. Yn 1898 argraffodd J. Gwenogvryn Evans linellau cyntaf ac olaf y cywydd hwy o Lawysgrif Mostyn 148, sef Llawysgrif LlGC 3051D erbyn hyn.[[cite:ms-evans-mostyn148]]"),
 }
 
 FIGS, EXTRA = {}, {}
