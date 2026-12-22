@@ -222,7 +222,7 @@ PEOPLE = [
 
 # ---------------------------------------------------------------- the "Men of the North" block on each of their pages
 GROUPS = [
- ("The forefathers", "Y cyndadau", ["coel-hen", "dyfnwal-hen", "cunedda", "cynfarch-oer", "pabo-post-prydain", "caw-o-brydyn"]),
+ ("The forefathers", "Y cyndadau", ["coel-hen", "arthwys-ap-mar", "dyfnwal-hen", "cunedda", "cynfarch-oer", "pabo-post-prydain", "caw-o-brydyn"]),
  ("Rheged", "Rheged", ["urien-rheged", "owain-ab-urien", "rhun-ab-urien", "rhiainfellt", "llywarch-hen"]),
  ("Gododdin and Eidyn", "Gododdin ac Eidyn", ["mynyddog-mwynfawr", "clydno-eidyn", "cynon-ap-clydno"]),
  ("Ystrad Clud, the kingdom of the Clyde", "Ystrad Clud, teyrnas y Clud", ["rhydderch-hael", "mordaf-hael", "nudd-hael", "owain-ap-beli", "arthgal", "owain-foel"]),
@@ -277,7 +277,7 @@ ROUTES = [
 
 # ---------------------------------------------------------------- the long read
 STORY = dict(id="hen-ogledd", era="saints", art="sword", mins=22,
-  people=["coel-hen", "dyfnwal-hen", "cunedda", "cynfarch-oer", "urien-rheged", "owain-ab-urien", "rhun-ab-urien", "rhiainfellt", "llywarch-hen",
+  people=["coel-hen", "arthwys-ap-mar", "dyfnwal-hen", "cunedda", "cynfarch-oer", "urien-rheged", "owain-ab-urien", "rhun-ab-urien", "rhiainfellt", "llywarch-hen",
           "mynyddog-mwynfawr", "clydno-eidyn", "cynon-ap-clydno", "rhydderch-hael", "mordaf-hael", "nudd-hael", "owain-ap-beli", "arthgal", "owain-foel",
           "gwallog", "ceredig-ap-gwallog", "eliffer-gosgorddfawr", "dunod-fawr", "pabo-post-prydain", "gwenddolau", "elidir-mwynfawr",
           "talhaearn", "aneirin", "taliesin", "myrddin", "cyndeyrn", "deiniol", "caw-o-brydyn", "merfyn-frych", "rhun-ap-maelgwn"],
