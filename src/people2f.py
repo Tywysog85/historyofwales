@@ -234,7 +234,7 @@ PEOPLE += [
    ["Darganfuwyd Charlotte Church yn canu ar y teledu’n ferch yng Nghaerdydd, ac yn 1998, yn ddeuddeg oed, rhyddhaodd Voice of an Angel, a werthodd filiynau o gopïau ledled y byd. Canodd i arlywyddion, pabau a brenhinoedd, ac ar drac sain y ffilm A Beautiful Mind.",
     "Wrth dyfu’n hŷn troes at bop gyda chaneuon fel Crazy Chick, cyflwynodd ei sioe deledu ei hun, a daeth yn ymgyrchydd huawdl ar faterion cymdeithasol. Mae wedi gwerthu dros ddeg miliwn o recordiau."]),
  P("taron-egerton", "today", "born 1989", "Taron Egerton", "Taron Egerton", "Golden Globe-winning actor", "Actor a enillodd Golden Globe", "Taron_Egerton", "stage",
-   "Actor raised in Anglesey and Aberystwyth who starred in the Kingsman films and won a Golden Globe for playing Elton John in Rocketman. His name, Taran, is Welsh for thunder.",
+   "Actor raised in Anglesey and Aberystwyth who starred in the Kingsman films and won a Golden Globe for playing Elton John in Rocketman. His name, Taron, comes from taran, Welsh for thunder.",
    "Actor a fagwyd ym Môn ac Aberystwyth a fu’n serennu yn ffilmiau Kingsman ac a enillodd Golden Globe am chwarae Elton John yn Rocketman. Daw ei enw, Taron, o’r gair Cymraeg taran.",
    ["Taron Egerton was born in 1989 and grew up in Llangefni on Anglesey and then in Aberystwyth, where he discovered acting in school plays and youth theatre. He trained at the Royal Academy of Dramatic Art in London.",
     "His big break came as Eggsy in Kingsman: The Secret Service (2014). In Rocketman (2019) he played Elton John and sang the songs himself, winning the Golden Globe for best actor in a musical. He loves to come home to the beach at Aberystwyth."],

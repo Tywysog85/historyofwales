@@ -62,7 +62,7 @@ LONG["ewenny-priory"] = dict(
         "## A Welsh church first",
         "Coflein, the national record of the historic environment of Wales, says that a Welsh church probably stood on this spot before the Normans came to Glamorgan.[[cite:d1s-coflein-ewenny]] Glamorgan, Morgannwg, was then a Welsh kingdom. Its last king was Iestyn ap Gwrgant, who seems to have ruled from Cardiff, and most of the noble families of Glamorgan were proud to trace their line to him.[[cite:pk-iestyn-dwb]]",
         "-> person-iestyn-ap-gwrgant.html | Iestyn ap Gwrgant, the last king of Morgannwg",
-        "When the Normans came, Robert fitz Hamon kept the rich coast lands from the Rhymni to the Afan in his own hands and shared out other lordships among his followers. Between the Ogwr and the Ewenni lay the lordship of Coety, where Payn de Turberville made his home.[[cite:b3h-lloyd-glam]]",
+        "When the Normans came, Robert fitz Hamon kept the rich coast lands from the Rhymney to the Afan in his own hands and shared out other lordships among his followers. Between the Ogmore and the Ewenny lay the lordship of Coity, where Payn de Turberville made his home.[[cite:b3h-lloyd-glam]]",
         "## The lords of Ogmore",
         "A little to the west, where the Ewenny runs into the Ogmore, William de Londres raised a castle of earth and timber as early as 1116, beside the stepping stones that still cross the river.[[cite:g08-coflein-ogmorecastle,g08-blb-ogmore]] Its stone keep, one of the earliest of its kind in Wales, was built in the early 12th century, possibly by William’s son Maurice.[[cite:g08-coflein-ogmorecastle]]",
         "-> town-ogmore-by-sea.html | Ogmore and its castle",

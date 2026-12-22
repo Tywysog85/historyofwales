@@ -61,12 +61,10 @@ GROW["cwmhir"] = dict(en=[
     "The story of the abbey began more than thirty years before 1176. As early as 1143, it is said, a first community of Cistercian monks, a colony of Hendy-gwyn, was settled here, but it failed. On 1 August 1176 the community was restored to its old seat, most likely by Cadwallon ap Madog, prince of Ceri and Maelienydd, with some help from Einion Clud of Elfael.[[cite:g73-lloyd-cwmhir,g05-cadw-cwmhir]]",
     "## The largest church in Wales",
     "The fourteen bays of the nave give some idea of the ambition of the Welsh princes here. Had the church ever been finished it would have been the largest in Wales, and it has been argued that its size reflected the political ambitions of Llywelyn the Great; work on it stopped after his death in 1240.[[cite:g05-cadw-cwmhir]]",
-    "## The ruins after the abbey",
-    "After the abbey closed, part of the north arcade of its nave was carried away to form the nave of the parish church of Llanidloes, where it still stands.[[cite:g05-cadw-cwmhir]]",
     "## The church and the hall",
     "Close to the ruins, St Mary’s Church was built in 1865 and 1866 in the French High Gothic style, in place of a seventeenth-century church, with Miss Mary Philips as its main benefactor. Inside is a grave slab of about 1200 to Mabli, an abbot of Cwmhir, dug from the abbey in 1824–5. The same architects built the Hall beside it in 1865–7 for Francis Aspinall Philips, taking in an earlier house that Thomas Wilson is said to have finished in 1833.[[cite:g73-cadw-cwmhirchurch,g73-cadw-cwmhirhall]]",
     "## The prince remembered",
-    "The prince who rests here is remembered as Llywelyn ein Llyw Olaf, our last leader. In 1258 he took the title Prince of Wales, and by the Treaty of Montgomery in 1267 Henry III recognised him as Prince of Wales. After he was killed near the Irfon on 11 December 1282, his body was buried here at Cwm Hir.[[cite:g05-dwb-llew2,g05-lloyd-1256,g05-cadw-cwmhir]]",
+    "The prince who rests here is remembered as Llywelyn ein Llyw Olaf, our last leader. In 1258 he took the title Prince of Wales, and by the Treaty of Montgomery in 1267 Henry III recognised him as Prince of Wales.[[cite:g05-dwb-llew2,g05-lloyd-1256,g05-cadw-cwmhir]]",
 ], cy=[
     "## Yr abaty yn y cwm hir",
     "Ystyr Abaty Cwm Hir yw’r abaty yn y cwm hir, ac roedd yr abaty ar lannau’r Clywedog, ym Maelienydd.[[cite:g73-lloyd-cwmhir]]",
@@ -74,12 +72,10 @@ GROW["cwmhir"] = dict(en=[
     "Dechreuodd hanes yr abaty fwy na deng mlynedd ar hugain cyn 1176. Mor gynnar â 1143, meddir, sefydlwyd cymuned gyntaf o fynachod Sistersaidd yma, nythfa o’r Hendy-gwyn, ond methodd. Ar 1 Awst 1176 adferwyd y gymuned i’w hen gartref, gan Gadwallon ap Madog, tywysog Ceri a Maelienydd, yn fwy na thebyg, gyda pheth help gan Einion Clud o Elfael.[[cite:g73-lloyd-cwmhir,g05-cadw-cwmhir]]",
     "## Yr eglwys fwyaf yng Nghymru",
     "Mae pedwar bwa ar ddeg y corff yn rhoi syniad o uchelgais tywysogion Cymru yma. Pe bai’r eglwys wedi’i gorffen erioed hi fyddai’r fwyaf yng Nghymru, a dadleuwyd bod ei maint yn adlewyrchu uchelgais wleidyddol Llywelyn Fawr; daeth y gwaith arni i ben wedi ei farw yn 1240.[[cite:g05-cadw-cwmhir]]",
-    "## Yr adfeilion wedi’r abaty",
-    "Wedi cau’r abaty, cludwyd rhan o arcêd ogleddol ei gorff i ffurfio corff eglwys blwyf Llanidloes, lle mae’n sefyll o hyd.[[cite:g05-cadw-cwmhir]]",
     "## Yr eglwys a’r neuadd",
     "Yn agos at yr adfeilion codwyd Eglwys y Santes Fair yn 1865 a 1866 yn null Gothig Uchel Ffrainc, yn lle eglwys o’r ail ganrif ar bymtheg, a Miss Mary Philips yn brif noddwr. Ynddi mae carreg fedd o tua 1200 i Mabli, abad Cwm-hir, a gloddiwyd o’r abaty yn 1824–5. Cododd yr un penseiri y Plas wrth ei hymyl yn 1865–7 i Francis Aspinall Philips, gan gynnwys tŷ cynharach y dywedir i Thomas Wilson ei orffen yn 1833.[[cite:g73-cadw-cwmhirchurch,g73-cadw-cwmhirhall]]",
     "## Cofio’r tywysog",
-    "Cofir y tywysog sy’n gorffwys yma fel Llywelyn ein Llyw Olaf. Yn 1258 cymerodd y teitl Tywysog Cymru, a thrwy Gytundeb Trefaldwyn yn 1267 cydnabu Harri III ef yn Dywysog Cymru. Wedi iddo gael ei ladd ger yr Irfon ar 11 Rhagfyr 1282, claddwyd ei gorff yma yng Nghwm Hir.[[cite:g05-dwb-llew2,g05-lloyd-1256,g05-cadw-cwmhir]]",
+    "Cofir y tywysog sy’n gorffwys yma fel Llywelyn ein Llyw Olaf. Yn 1258 cymerodd y teitl Tywysog Cymru, a thrwy Gytundeb Trefaldwyn yn 1267 cydnabu Harri III ef yn Dywysog Cymru.[[cite:g05-dwb-llew2,g05-lloyd-1256,g05-cadw-cwmhir]]",
 ])
 
 

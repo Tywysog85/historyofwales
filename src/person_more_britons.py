@@ -120,13 +120,13 @@ ADD["teyrnon"] = dict(en=[
     "It was Teyrnon’s wife who first saw what the child was. The mantle of satin round him, she said, showed he was of gentle birth, and she told her women she had been with child so that he could be raised as her own. He walked before he was a year old, at two he was as big as a child of six, and before the end of his fourth year he was bribing the grooms to let him take the horses down to water.[[cite:pxb-pwyll-guest]]",
     "## Three gains",
     "When Teyrnon said they must give the boy back, his wife agreed at once, and saw three good things in it: thanks and gifts for freeing Rhiannon, thanks from Pwyll for raising his son, and a foster-son who would do them all the good he could. At Arberth Rhiannon offered to carry him on her back, as her penance demanded, and Teyrnon would not let her. At the feast he gave the praise to his wife: it was she who had nursed the boy, he said, and no one in the world grieved more to part with him.[[cite:pxb-pwyll-guest]]",
-    "Pwyll promised to uphold Teyrnon and his lands for as long as he lived, and made him and Pendaran Dyfed foster-fathers to the boy together. Teyrnon was offered the finest jewels, horses and hounds of the court before he rode home, and he would take none of them.[[cite:pxb-pwyll-guest]]",
+    "Pwyll made Teyrnon and Pendaran Dyfed foster-fathers to the boy together.[[cite:pxb-pwyll-guest]]",
 ], cy=[
     "## Bachgen o waed bonheddig",
     "Gwraig Teyrnon a welodd gyntaf beth oedd y plentyn. Roedd y fantell sidan amdano, meddai hi, yn dangos ei fod o waed bonheddig, a dywedodd wrth ei gwragedd ei bod wedi bod yn feichiog fel y gellid ei fagu’n fab iddi hi. Cerddodd cyn ei fod yn flwydd oed, yn ddwy roedd mor fawr â phlentyn chwech oed, a chyn diwedd ei bedwaredd flwyddyn roedd yn llwgrwobrwyo’r gweision i gael mynd â’r meirch i lawr i’r dŵr.[[cite:pxb-pwyll-guest]]",
     "## Tri pheth i’w hennill",
     "Pan ddywedodd Teyrnon fod rhaid rhoi’r bachgen yn ôl, cytunodd ei wraig ar unwaith, a gwelodd dri pheth da yn hynny: diolch a rhoddion am ryddhau Rhiannon, diolch gan Bwyll am fagu ei fab, a mab maeth a wnâi bob daioni a allai iddynt. Yn Arberth cynigiodd Rhiannon ei gario ar ei chefn, fel y mynnai ei phenyd, ac ni adawai Teyrnon iddi. Yn y wledd rhoddodd y clod i’w wraig: hi a fagodd y bachgen, meddai, ac nid oedd neb yn y byd yn fwy trist o’i golli.[[cite:pxb-pwyll-guest]]",
-    "Addawodd Pwyll gynnal Teyrnon a’i diroedd tra byddai byw, a’i wneud ef a Phendaran Dyfed yn dadau maeth i’r bachgen gyda’i gilydd. Cynigiwyd i Deyrnon dlysau, meirch a chŵn gorau’r llys cyn iddo farchogaeth adref, ac ni chymerai yr un ohonynt.[[cite:pxb-pwyll-guest]]",
+    "Gwnaeth Pwyll Deyrnon a Phendaran Dyfed yn dadau maeth i’r bachgen gyda’i gilydd.[[cite:pxb-pwyll-guest]]",
 ])
 
 # ---------------------------------------------------------------- Cigfa
