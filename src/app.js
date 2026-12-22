@@ -592,31 +592,54 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
      The drift is a Web Animation, not a requestAnimationFrame loop (Ifan, 17 Dec 2026: "when the page first loads, the timeline
      stutters"): the browser runs it on the compositor, so it keeps gliding while the page's own scripts and the 3D scene load,
      which used to freeze the loop for 100-150 ms at a time. Dragging, the wheel and Tab only move its clock (currentTime).
+     The words are cut into groups of three (.mq-g), each with the same animation on the same clock: Firefox will not run
+     a moving piece wider than 4,096 screen pixels on the compositor (layout.animation.prerender.absolute-limit-x), and the
+     whole strip is about 5,600; nor anything inside a box with a mask (v6.css, .mq-top). Either way it moved on the page's
+     own thread and caught whenever a script was busy (22 Dec 2026).
      On phones the words stand still, two a row (v6.css), and nothing moves. */
   (function () {
     var m = document.getElementById("marquee"); if (!m) return;
-    var nav = m.parentNode, tr = m.firstElementChild, off = 0, hov = false, foc = false, idle = 0, down = null, moved = false, H = 0, an = null, paused = false, SP = 0.04, idleT = 0; /* SP: pixels a millisecond */
+    var nav = m.parentNode, tr = m.firstElementChild, off = 0, hov = false, foc = false, idle = 0, down = null, moved = false, H = 0, an = null, gs = [], paused = false, SP = 0.04, idleT = 0; /* SP: pixels a millisecond */
+    if (!reduce && tr.animate) (function () { /* the second half repeats the first, so each half is cut in the same places */
+      var k = [].slice.call(tr.children), h = k.length / 2, g = null;
+      k.forEach(function (el, i) { if ((i % h) % 6 === 0) { g = document.createElement("span"); g.className = "mq-g"; tr.appendChild(g); gs.push(g); } g.appendChild(el); });
+    })();
     function half() { var k = tr.children[tr.children.length / 2]; return k && k.offsetParent ? k.offsetLeft - tr.children[0].offsetLeft : 0; }
     function still() { return tr.scrollWidth <= m.clientWidth + 2 || half() <= 0; }
-    function cur() { if (an && H) off = (an.currentTime || 0) * SP; return off; }
-    function put() { if (H > 0) off = ((off % H) + H) % H; if (an) an.currentTime = off / SP; else tr.style.transform = "translate3d(" + (-off).toFixed(2) + "px,0,0)"; }
-    function sync() { if (!an) return; var go = !hov && !foc && !down && !paused && performance.now() >= idle; if (go && an.playState !== "running") an.play(); else if (!go && an.playState === "running") an.pause(); }
+    function cur() { if (an && H) off = (an[0].currentTime || 0) * SP; return off; }
+    function put() { if (H > 0) off = ((off % H) + H) % H; if (an) an.forEach(function (a) { a.currentTime = off / SP; }); else tr.style.transform = "translate3d(" + (-off).toFixed(2) + "px,0,0)"; }
+    function sync() { if (!an) return; var go = !hov && !foc && !down && !paused && performance.now() >= idle;
+      if (go === (an[0].playState === "running")) return;
+      var t = an[0].currentTime || 0, now = document.timeline ? document.timeline.currentTime : null;
+      /* one start time for every group, so they never drift apart */
+      an.forEach(function (a) { if (!go) { a.pause(); a.currentTime = t; } else if (now == null) a.play(); else a.startTime = now - t; });
+    }
     function rest(ms) { idle = performance.now() + (ms || 2500); clearTimeout(idleT); idleT = setTimeout(sync, (ms || 2500) + 20); sync(); }
     function measure() {
       cur(); var h = half(); if (h === H && (an || reduce || !h)) return;
-      if (an) { an.cancel(); an = null; } H = h;
+      if (an) { an.forEach(function (a) { a.cancel(); }); an = null; } H = h;
       if (still()) { H = 0; tr.style.transform = ""; return; }
-      if (!reduce && tr.animate) { tr.style.transform = ""; an = tr.animate([{ transform: "translate3d(0,0,0)" }, { transform: "translate3d(" + (-H) + "px,0,0)" }], { duration: H / SP, iterations: Infinity }); }
+      if (gs.length) { tr.style.transform = ""; an = gs.map(function (g) { return g.animate([{ transform: "translate3d(0,0,0)" }, { transform: "translate3d(" + (-H) + "px,0,0)" }], { duration: H / SP, iterations: Infinity }); }); an.forEach(function (a) { a.pause(); }); }
       put(); sync();
     }
     /* The words start moving only once their own font (Gloock) has arrived, and they stay see-through until then (v6.css,
        .mq-on), keeping their height. Measured in the stand-in font first, the strip was a few pixels shorter, so when Gloock
        came the drift was stopped and started again and the words hitched (Ifan, 18 Dec 2026, Firefox). If the font has not
        come in 3 seconds the strip starts in the stand-in font, and is measured again if Gloock comes later. */
+    /* and they are shown already moving: the page is busiest in its first second, so the words fade in once four frames in a
+       row have come on time (1.5 seconds at most), never standing still first (Ifan, 22 Dec 2026, Firefox) */
+    function show() {
+      if (!an) { nav.classList.add("mq-on"); return; }
+      var t0 = performance.now(), last = 0, good = 0;
+      requestAnimationFrame(function f(ts) {
+        good = last && ts - last < 40 ? good + 1 : 0; last = ts;
+        if (good >= 4 || performance.now() - t0 > 1500) nav.classList.add("mq-on"); else requestAnimationFrame(f);
+      });
+    }
     var started = false;
     function startStrip() {
       if (started) return; started = true;
-      measure(); nav.classList.add("mq-on");
+      measure(); show();
       window.addEventListener("resize", measure, { passive: true });
     }
     if (document.fonts && document.fonts.load) {
@@ -627,7 +650,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     nav.addEventListener("pointerleave", function () { hov = false; rest(600); });
     /* only the Tab key brings a word into view: a mouse or finger press also focuses the word, and moving the strip then made
        the click land on a different word (Ifan, 28 Nov 2026: "it jumps to another word when i click") */
-    nav.addEventListener("focusin", function (e) { foc = true; sync(); if (!H || down || !(e.target.matches && e.target.matches(":focus-visible"))) return; var a = e.target.closest && e.target.closest("a"); if (a) { off = a.offsetLeft - 40; put(); } });
+    nav.addEventListener("focusin", function (e) { foc = true; sync(); if (!H || down || !(e.target.matches && e.target.matches(":focus-visible"))) return; var a = e.target.closest && e.target.closest("a"); if (a) { off = a.getBoundingClientRect().left - tr.children[0].getBoundingClientRect().left - 40; put(); } });
     nav.addEventListener("focusout", function (e) { if (e.relatedTarget && nav.contains(e.relatedTarget)) return; foc = false; rest(); });
     m.addEventListener("wheel", function (e) { if (!H || Math.abs(e.deltaX) <= Math.abs(e.deltaY)) return; e.preventDefault(); off = cur() + e.deltaX; put(); rest(); }, { passive: false });
     /* drag with a mouse or a finger; a finger moving up or down still scrolls the page (touch-action: pan-y in v6.css) */
