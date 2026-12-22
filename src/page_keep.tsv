@@ -1491,7 +1491,7 @@ cy/lleoedd/morlais-castle	5743	26	0	0	9	290	10	1
 cy/lleoedd/mynydd-y-gaer	5976	37	0	0	7	205	19	1
 cy/lleoedd/nanhyfer	5896	39	0	0	7	285	16	1
 cy/lleoedd/nant-gwrtheyrn	4829	27	0	0	6	297	12	1
-cy/lleoedd/nant-y-moch	5677	33	0	0	7	455	9	1
+cy/lleoedd/nant-y-moch	5738	33	0	0	7	455	11	1
 cy/lleoedd/nantcribba-castle	6668	29	0	0	10	402	10	1
 cy/lleoedd/narberth-castle	7115	28	0	0	10	457	10	1
 cy/lleoedd/national-museum-cardiff	4875	28	0	0	7	326	8	1
@@ -1852,7 +1852,7 @@ cy/llyfrgell/cymru-fu-y-gwiberod	11297	16	0	0	0	0	5	1
 cy/llyfrgell/dagrau-yr-awen	808	7	0	0	0	0	6	1
 cy/llyfrgell/dagrau-yr-awen-marwnad	3478	10	0	540	0	0	6	1
 cy/llyfrgell/dylan-christmas-in-wales	1075	7	0	0	0	31	5	1
-cy/llyfrgell/dylan-christmas-in-wales-the-whole-story	3384	7	0	2	0	0	5	1
+cy/llyfrgell/dylan-christmas-in-wales-the-whole-story	3687	12	0	2	0	0	5	1
 cy/llyfrgell/dylan-under-milk-wood	1676	7	0	0	0	69	6	1
 cy/llyfrgell/dylan-under-milk-wood-night-and-morning	9827	7	0	126	0	0	6	1
 cy/llyfrgell/dylan-under-milk-wood-noon-to-night	5483	7	0	167	0	0	6	1
@@ -2987,7 +2987,7 @@ cy/pobl/richard-price	4001	29	1	0	4	202	21	1
 cy/pobl/richard-roberts-engineer	5796	38	0	0	3	229	17	1
 cy/pobl/richard-vaughan-carbery	6539	40	0	0	4	309	21	1
 cy/pobl/richard-wilson	3595	22	1	0	3	128	16	1
-cy/pobl/richey-edwards	4159	22	0	0	1	229	16	1
+cy/pobl/richey-edwards	6768	25	0	0	1	393	19	1
 cy/pobl/riothamus	3229	23	0	0	1	138	12	1
 cy/pobl/roald-dahl	6569	38	0	0	1	272	28	1
 cy/pobl/rob-brydon	7323	23	0	0	1	507	17	1
@@ -4946,7 +4946,7 @@ en/library/cymru-fu-y-gwiberod	11317	16	0	0	0	0	5	1
 en/library/dagrau-yr-awen	859	7	0	0	0	0	6	1
 en/library/dagrau-yr-awen-marwnad	3492	10	0	540	0	0	6	1
 en/library/dylan-christmas-in-wales	1066	7	0	0	0	31	5	1
-en/library/dylan-christmas-in-wales-the-whole-story	3379	7	0	2	0	0	5	1
+en/library/dylan-christmas-in-wales-the-whole-story	3692	12	0	2	0	0	5	1
 en/library/dylan-under-milk-wood	1694	7	0	0	0	69	6	1
 en/library/dylan-under-milk-wood-night-and-morning	9804	7	0	126	0	0	6	1
 en/library/dylan-under-milk-wood-noon-to-night	5464	7	0	167	0	0	6	1
@@ -6318,6 +6318,7 @@ en/people/owain-ap-cadwgan	13603	36	0	0	6	632	15	1
 en/people/owain-ap-hywel	10906	30	0	0	7	379	53	1
 en/people/owain-cyfeiliog	8956	40	1	0	10	317	70	1
 en/people/owain-foel	6757	32	0	0	2	216	47	1
+en/people/owain-glyndwr	9992	67	0	0	6	269	80	1
 en/people/owain-glyndwr	9994	67	0	0	6	269	80	1
 en/people/owain-gwynedd	6165	56	1	0	10	12	98	1
 en/people/owain-lawgoch	7380	42	1	0	9	212	67	1
@@ -6397,7 +6398,7 @@ en/people/richard-price	4158	29	1	0	4	202	21	1
 en/people/richard-roberts-engineer	6188	38	0	0	3	229	17	1
 en/people/richard-vaughan-carbery	6942	40	0	0	4	309	21	1
 en/people/richard-wilson	3776	22	1	0	3	128	16	1
-en/people/richey-edwards	4231	22	0	0	1	229	16	1
+en/people/richey-edwards	7153	25	0	0	1	393	19	1
 en/people/riothamus	3428	23	0	0	1	138	12	1
 en/people/roald-dahl	6614	38	0	0	1	272	28	1
 en/people/rob-brydon	7601	23	0	0	1	507	17	1
@@ -6912,7 +6913,7 @@ en/places/morlais-castle	5979	26	0	0	9	290	10	1
 en/places/mynydd-y-gaer	6496	37	0	0	7	205	19	1
 en/places/nanhyfer	6239	39	0	0	7	285	16	1
 en/places/nant-gwrtheyrn	5128	27	0	0	6	297	12	1
-en/places/nant-y-moch	5855	33	0	0	7	455	9	1
+en/places/nant-y-moch	5919	33	0	0	7	455	11	1
 en/places/nantcribba-castle	7021	29	0	0	10	402	10	1
 en/places/narberth-castle	7626	28	0	0	10	457	10	1
 en/places/national-museum-cardiff	5095	28	0	0	7	326	8	1

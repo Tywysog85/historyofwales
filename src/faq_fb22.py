@@ -1,0 +1,46 @@
+# -*- coding: utf-8 -*-
+"""Question-and-answer set for the page Ifan posts on Facebook on 22 December 2026 (English and Cymraeg): Richey
+Edwards of the Manic Street Preachers, born in Blackwood on 22 December 1967 (page grown in src/woven_fb22.py)."""
+
+FAQ = {
+    "person-richey-edwards.html": [
+        ("Where was Richey Edwards from?",
+         "He was born in Blackwood on 22 December 1967, the son of Graham and Sherry Edwards, who kept a hairdresser’s on the High Street. He went to Oakdale Comprehensive School with James Dean Bradfield, Nicky Wire and Sean Moore, and studied political science at Swansea University.",
+         "O ble roedd Richey Edwards yn dod?",
+         "Fe’i ganed yn y Coed-duon ar 22 Rhagfyr 1967, yn fab i Graham a Sherry Edwards, a gadwai siop trin gwallt ar y Stryd Fawr. Aeth i Ysgol Gyfun Oakdale gyda James Dean Bradfield, Nicky Wire a Sean Moore, ac astudiodd wyddor gwleidyddiaeth ym Mhrifysgol Abertawe."),
+        ("What did Richey Edwards do in the Manic Street Preachers?",
+         "He began as the band’s van driver and its ‘Minister of Information’, sending out its press releases. After designing the cover of their first single, Suicide Alley, he joined in 1989 as the fourth member, playing rhythm guitar and writing lyrics. Seldom without his notebook, he was the band’s co-lyricist.",
+         "Beth oedd gwaith Richey Edwards yn y Manic Street Preachers?",
+         "Dechreuodd yn yrrwr fan i’r band ac yn ‘Weinidog Gwybodaeth’ iddo, yn anfon ei ddatganiadau i’r wasg. Wedi dylunio clawr eu sengl gyntaf, Suicide Alley, ymunodd yn 1989 yn bedwerydd aelod, yn chwarae gitâr rhythm ac yn ysgrifennu geiriau. Anaml heb ei lyfr nodiadau, ef oedd cyd-delynegwr y band."),
+        ("When was The Holy Bible released?",
+         "The Holy Bible, the band’s third album, came out on the Columbia label on 30 August 1994. It was recorded at Soundspace, a small studio in Cardiff, and most of its lyrics came from Richey’s notebooks. Its first single was Faster.",
+         "Pryd y rhyddhawyd The Holy Bible?",
+         "Daeth The Holy Bible, trydydd albwm y band, allan ar label Columbia ar 30 Awst 1994. Fe’i recordiwyd yn Soundspace, stiwdio fach yng Nghaerdydd, a daeth y rhan fwyaf o’i eiriau o lyfrau nodiadau Richey. Ei sengl gyntaf oedd Faster."),
+        ("When did Richey Edwards go missing?",
+         "He left the Embassy Hotel in London at seven in the morning on 1 February 1995, the day he and James Dean Bradfield were due to fly to the United States. His car was found at Aust services, beside the Severn Bridge, on 17 February. In 2008 the Probate Registry of Wales recorded that he had ‘died on or since’ 1 February 1995.",
+         "Pryd yr aeth Richey Edwards ar goll?",
+         "Gadawodd westy’r Embassy yn Llundain am saith y bore ar 1 Chwefror 1995, y diwrnod yr oedd ef a James Dean Bradfield i fod i hedfan i’r Unol Daleithiau. Cafwyd hyd i’w gar yng ngwasanaethau Aust, ger Pont Hafren, ar 17 Chwefror. Yn 2008 cofnododd Cofrestrfa Brofiant Cymru iddo farw ar 1 Chwefror 1995 neu wedi hynny."),
+        ("What is Journal for Plague Lovers?",
+         "It is the Manic Street Preachers’ ninth studio album, released on 18 May 2009, made entirely of songs set to the lyrics Richey left them. It was produced by Steve Albini, and its cover was again a painting by Jenny Saville, as The Holy Bible’s had been.",
+         "Beth yw Journal for Plague Lovers?",
+         "Dyma nawfed albwm stiwdio’r Manic Street Preachers, a ryddhawyd ar 18 Mai 2009, wedi’i wneud yn gyfan gwbl o ganeuon ar y geiriau a adawodd Richey iddynt. Steve Albini a’i cynhyrchodd, a’i glawr eto oedd llun gan Jenny Saville, fel clawr The Holy Bible."),
+    ],
+    "library-dylan-christmas-in-wales-the-whole-story.html": [
+        ("When did Dylan Thomas write A Child’s Christmas in Wales?",
+         "He first wrote of the Christmases of his boyhood as Memories of Christmas, for the Children’s Hour of BBC Wales, broadcast on 16 December 1945. He later joined it with another piece, Conversation about Christmas, and the whole was printed as A Child’s Christmas in Wales by Harper’s Bazaar in December 1950.",
+         "Pryd yr ysgrifennodd Dylan Thomas A Child’s Christmas in Wales?",
+         "Ysgrifennodd gyntaf am Nadoligau ei fachgendod fel Memories of Christmas, i Awr y Plant BBC Cymru, a ddarlledwyd ar 16 Rhagfyr 1945. Yn ddiweddarach unodd ef â darn arall, Conversation about Christmas, ac argraffwyd y cyfan fel A Child’s Christmas in Wales gan Harper’s Bazaar ym mis Rhagfyr 1950."),
+        ("Where is A Child’s Christmas in Wales set?",
+         "It is a boyhood Christmas in a Welsh sea-town, told by a grown man looking back. Dylan Thomas was born in Swansea in 1914 and grew up there, and the story is drawn from the Christmases of his own childhood by the sea.",
+         "Ble mae A Child’s Christmas in Wales wedi’i gosod?",
+         "Nadolig bachgendod mewn tref glan môr yng Nghymru ydyw, wedi’i adrodd gan ddyn yn edrych yn ôl. Ganed Dylan Thomas yn Abertawe yn 1914 a magwyd ef yno, ac mae’r stori’n tynnu ar Nadoligau ei blentyndod ei hun ar lan y môr."),
+        ("Did Dylan Thomas record A Child’s Christmas in Wales?",
+         "Yes. He recorded it in New York on 22 February 1952 for Caedmon Records.",
+         "A recordiodd Dylan Thomas A Child’s Christmas in Wales?",
+         "Do. Recordiodd ef yn Efrog Newydd ar 22 Chwefror 1952 i Caedmon Records."),
+        ("How does A Child’s Christmas in Wales end?",
+         "It ends on Christmas night, with the boy in bed, the gas turned down, saying ‘some words to the close and holy darkness’, and then sleeping.",
+         "Sut mae A Child’s Christmas in Wales yn gorffen?",
+         "Mae’n gorffen ar noson Nadolig, gyda’r bachgen yn ei wely, y nwy wedi’i droi i lawr, yn dweud ‘some words to the close and holy darkness’, ac yna’n cysgu."),
+    ],
+}
