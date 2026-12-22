@@ -589,6 +589,10 @@ SEO = {
                     desc="Merched Beca, the Rebecca Riots of 1839 to 1844: Efail-wen, the Mermaid gate at St Clears, Mynydd Sylen, Pontarddulais and the law they won.",
                     about=["Rebecca Riots", "Merched Beca", "Turnpike trusts", "Twm Carnabwth", "Hugh Williams"]),
 }
+import battles_arthur_a as _AA  # noqa: E402
+SEO.update(_AA.SEO)  # search titles without the sorting year "500"
+import battles_arthur_b as _AB  # noqa: E402
+SEO.update(_AB.SEO)
 
 # A battle fought at a spot with no place page of its own (audit, 16 Dec 2026: the Mold riot was at the railway station,
 # not at Bryn yr Ellyllon, where the gold cape was found): the spot is named unlinked, with a link to its town page.

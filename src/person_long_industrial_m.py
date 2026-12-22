@@ -89,7 +89,7 @@ _c("pg-nlw-derfel-mss", ("National Library of Wales", "Llyfrgell Genedlaethol Cy
 # ---------------------------------------------------------------- Ieuan Gwynedd
 LONG["ieuan-gwynedd"] = dict(
     en=[
-        "Evan Jones, known to Wales by his bardic name Ieuan Gwynedd, lived only thirty-one years. In that short life he became the first and bravest defender of his country against the Blue Books of 1847, answering their charges fact by fact, and he gave the women of Wales a magazine of their own. I think of him as one of the quiet heroes of our history.",
+        "Evan Jones, known to Wales by his bardic name Ieuan Gwynedd, lived only thirty-one years. In that short life he became the first and bravest defender of his country against the Blue Books of 1847, answering their charges fact by fact, and he gave the women of Wales a magazine of their own. He is one of the quiet heroes of the history of Wales.",
         "|| Born | 5 September 1820, Bryn Tynoriad, near Dolgellau[[cite:pg-dwb-ieuan-life]]",
         "|| Work | Independent minister, journalist and poet[[cite:g32-dwb-ieuan]]",
         "|| Great work | His defence of Wales against the Blue Books, 1847–49[[cite:g32-dwb-ieuan]]",
@@ -121,7 +121,7 @@ LONG["ieuan-gwynedd"] = dict(
         "I think his life is a lesson in how to answer an insult. He did not shout. He counted, he checked and he printed, in English as well as Welsh, so that no fair-minded reader could say Wales had not been heard. And when he had answered the charge against the women of Wales, he went one better, and gave them a magazine of their own.",
     ],
     cy=[
-        "Bu Evan Jones, a adwaenir gan Gymru wrth ei enw barddol Ieuan Gwynedd, fyw am ddim ond un mlynedd ar ddeg ar hugain. Yn y bywyd byr hwnnw daeth yn amddiffynnwr cyntaf a dewraf ei wlad rhag Llyfrau Gleision 1847, gan ateb eu cyhuddiadau ffaith wrth ffaith, a rhoes i ferched Cymru gylchgrawn o’u heiddo eu hunain. Credaf ei fod yn un o arwyr tawel ein hanes.",
+        "Bu Evan Jones, a adwaenir gan Gymru wrth ei enw barddol Ieuan Gwynedd, fyw am ddim ond un mlynedd ar ddeg ar hugain. Yn y bywyd byr hwnnw daeth yn amddiffynnwr cyntaf a dewraf ei wlad rhag Llyfrau Gleision 1847, gan ateb eu cyhuddiadau ffaith wrth ffaith, a rhoes i ferched Cymru gylchgrawn o’u heiddo eu hunain. Mae’n un o arwyr tawel hanes Cymru.",
         "|| Ganed | 5 Medi 1820, Bryn Tynoriad, ger Dolgellau[[cite:pg-dwb-ieuan-life]]",
         "|| Gwaith | Gweinidog gyda’r Annibynwyr, newyddiadurwr a bardd[[cite:g32-dwb-ieuan]]",
         "|| Prif waith | Amddiffyn Cymru rhag y Llyfrau Gleision, 1847–49[[cite:g32-dwb-ieuan]]",
