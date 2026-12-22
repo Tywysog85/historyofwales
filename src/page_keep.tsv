@@ -24,7 +24,6 @@ cy/athrawon/revival	2997	27	1	0	0	0	11	1
 cy/athrawon/roman	3199	27	1	0	0	0	11	1
 cy/athrawon/saints	3189	27	1	0	0	0	11	1
 cy/athrawon/today	2747	27	1	0	0	10	11	1
-cy/athrawon/tudor	2971	27	1	0	0	0	11	1
 cy/athrawon/tudor	2972	27	1	0	0	0	11	1
 cy/brenhinoedd/brycheiniog	5230	29	0	0	6	183	6	1
 cy/brenhinoedd/ceredigion	7568	39	0	0	8	237	11	1
@@ -1249,7 +1248,6 @@ cy/lleoedd/cantref-mawr	6551	34	0	0	7	369	9	1
 cy/lleoedd/cantref-mechain	8081	34	0	0	7	513	9	1
 cy/lleoedd/cantref-penllyn	7504	33	0	0	7	456	8	1
 cy/lleoedd/cantref-penweddig	9038	37	0	0	10	444	9	1
-cy/lleoedd/cantref-powys-fadog	10141	34	0	0	10	605	9	1
 cy/lleoedd/cantref-powys-fadog	10142	34	0	0	10	605	9	1
 cy/lleoedd/cantref-powys-wenwynwyn	9102	34	0	0	10	471	8	1
 cy/lleoedd/cantref-rhosyr	7198	36	0	0	9	414	9	1
@@ -2232,16 +2230,11 @@ cy/oesoedd/glyndwr	16885	104	0	0	9	565	112	1
 cy/oesoedd/industrial	14862	220	0	0	6	132	259	1
 cy/oesoedd/kings	5190	85	0	0	7	0	93	1
 cy/oesoedd/medieval	9072	105	0	0	10	9	263	1
-cy/oesoedd/modern	13636	242	0	0	7	9	280	1
+cy/oesoedd/modern	13718	243	0	0	7	9	281	1
 cy/oesoedd/revival	7137	113	0	0	4	0	129	1
 cy/oesoedd/roman	13894	80	1	0	5	459	75	1
 cy/oesoedd/saints	25836	378	0	0	7	0	392	1
-cy/oesoedd/today	6751	117	0	0	5	28	113	1
-cy/oesoedd/modern	13631	242	0	0	7	9	280	1
-cy/oesoedd/revival	7137	113	0	0	4	0	129	1
-cy/oesoedd/roman	13894	80	1	0	5	459	75	1
-cy/oesoedd/saints	25836	378	0	0	7	0	392	1
-cy/oesoedd/today	6922	120	0	0	5	28	116	1
+cy/oesoedd/today	7015	121	0	0	5	28	117	1
 cy/oesoedd/tudor	6798	113	0	0	4	9	118	1
 cy/pobl/a-g-edwards	5262	20	0	0	3	261	16	1
 cy/pobl/abraham-matthews	4735	25	0	0	3	254	15	1
@@ -2818,7 +2811,6 @@ cy/pobl/llywelyn-ap-gruffudd-fychan	10096	30	0	0	5	523	17	1
 cy/pobl/llywelyn-ap-seisyll	4881	32	0	0	3	129	55	1
 cy/pobl/llywelyn-bren	9146	38	1	0	6	465	26	1
 cy/pobl/llywelyn-fawr	13220	61	1	0	7	486	115	1
-cy/pobl/llywelyn-fawr	13106	60	1	0	7	486	114	1
 cy/pobl/llywelyn-sant	3560	13	2	0	1	135	13	1
 cy/pobl/llywelyn-sion	2731	19	2	0	3	106	19	1
 cy/pobl/lord-davies-llandinam	5039	27	4	0	7	268	16	1
@@ -2876,7 +2868,6 @@ cy/pobl/meic-stephens	5640	26	0	0	5	354	14	1
 cy/pobl/meic-stevens	3680	19	0	0	1	273	15	1
 cy/pobl/meilyr-brydydd	7221	33	0	0	5	333	28	1
 cy/pobl/meirion	3698	15	1	0	1	187	13	1
-cy/pobl/melangell	4043	27	0	0	3	135	26	1
 cy/pobl/melangell	4044	27	0	0	3	135	26	1
 cy/pobl/menw	4873	26	0	0	13	119	62	1
 cy/pobl/mered	3348	25	0	0	1	118	16	1
@@ -2927,7 +2918,6 @@ cy/pobl/owain-ap-hywel	10217	30	0	0	7	379	53	1
 cy/pobl/owain-cyfeiliog	8328	40	1	0	10	317	70	1
 cy/pobl/owain-foel	5836	32	0	0	2	216	47	1
 cy/pobl/owain-glyndwr	9503	68	0	0	6	269	81	1
-cy/pobl/owain-glyndwr	9411	67	0	0	6	269	80	1
 cy/pobl/owain-gwynedd	5865	56	1	0	10	12	98	1
 cy/pobl/owain-lawgoch	6887	42	1	0	9	212	67	1
 cy/pobl/owain-myfyr	6031	32	1	0	3	229	23	1
@@ -3053,8 +3043,7 @@ cy/pobl/shakin-stevens	6070	30	1	0	1	426	16	1
 cy/pobl/shane-williams	7955	24	0	0	1	517	27	1
 cy/pobl/sharon-turner	5181	32	2	0	2	205	17	1
 cy/pobl/shirley-bassey	7710	24	0	0	1	599	23	1
-cy/pobl/sian-phillips	3683	22	0	0	1	222	25	1
-cy/pobl/sian-phillips	5928	24	0	0	1	416	24	1
+cy/pobl/sian-phillips	5944	24	0	0	1	416	25	1
 cy/pobl/simon-james	2867	21	0	0	2	127	16	1
 cy/pobl/simon-weston	4385	21	0	0	1	268	16	1
 cy/pobl/sion-cent	6148	35	3	0	7	295	16	1
@@ -3828,7 +3817,6 @@ cy/trefi/llanfair-caereinion	6408	30	0	0	4	273	13	1
 cy/trefi/llanfairfechan	3364	27	0	0	4	144	14	1
 cy/trefi/llanfairpwllgwyngyll	5826	26	0	0	4	268	15	1
 cy/trefi/llanfihangel-crucorney	6131	27	0	0	4	332	15	1
-cy/trefi/llanfihangel-yng-ngwynfa	4860	30	0	0	4	223	14	1
 cy/trefi/llanfihangel-yng-ngwynfa	4861	30	0	0	4	223	14	1
 cy/trefi/llanfyllin	4066	29	0	0	4	181	17	1
 cy/trefi/llangammarch-wells	9233	32	0	0	4	484	19	1
@@ -3995,16 +3983,11 @@ en/ages/glyndwr	18142	104	0	0	9	574	112	1
 en/ages/industrial	15091	220	0	0	6	132	259	1
 en/ages/kings	5411	85	0	0	7	0	93	1
 en/ages/medieval	9510	105	0	0	10	9	263	1
-en/ages/modern	13591	242	0	0	7	9	280	1
+en/ages/modern	13676	243	0	0	7	9	281	1
 en/ages/revival	7361	113	0	0	4	9	129	1
 en/ages/roman	14441	80	1	0	5	459	75	1
 en/ages/saints	27906	378	0	0	7	0	392	1
-en/ages/today	6558	117	0	0	5	28	113	1
-en/ages/modern	13593	242	0	0	7	9	280	1
-en/ages/revival	7361	113	0	0	4	9	129	1
-en/ages/roman	14441	80	1	0	5	459	75	1
-en/ages/saints	27906	378	0	0	7	0	392	1
-en/ages/today	6713	120	0	0	5	28	116	1
+en/ages/today	6799	121	0	0	5	28	117	1
 en/ages/tudor	6949	113	0	0	4	9	118	1
 en/battles/aber-tywi	4886	22	1	0	3	163	8	1
 en/battles/aberafan-castle-stormed	3960	24	2	0	3	129	8	1
@@ -6248,7 +6231,6 @@ en/people/llywelyn-ap-gruffudd-fychan	10566	30	0	0	5	523	17	1
 en/people/llywelyn-ap-seisyll	5252	32	0	0	3	129	55	1
 en/people/llywelyn-bren	9709	38	1	0	6	465	26	1
 en/people/llywelyn-fawr	14398	61	1	0	7	486	115	1
-en/people/llywelyn-fawr	14269	60	1	0	7	486	114	1
 en/people/llywelyn-sant	3853	13	2	0	1	135	13	1
 en/people/llywelyn-sion	2912	19	2	0	3	106	19	1
 en/people/lord-davies-llandinam	5391	27	4	0	7	268	16	1
@@ -6306,7 +6288,6 @@ en/people/meic-stephens	5853	26	0	0	5	354	14	1
 en/people/meic-stevens	3756	19	0	0	1	273	15	1
 en/people/meilyr-brydydd	7861	33	0	0	5	333	28	1
 en/people/meirion	3938	15	1	0	1	187	13	1
-en/people/melangell	4300	27	0	0	3	135	26	1
 en/people/melangell	4301	27	0	0	3	135	26	1
 en/people/menw	5243	26	0	0	13	119	62	1
 en/people/mered	3558	25	0	0	1	118	16	1
@@ -6356,9 +6337,7 @@ en/people/owain-ap-cadwgan	13603	36	0	0	6	632	15	1
 en/people/owain-ap-hywel	10906	30	0	0	7	379	53	1
 en/people/owain-cyfeiliog	8956	40	1	0	10	317	70	1
 en/people/owain-foel	6757	32	0	0	2	216	47	1
-en/people/owain-glyndwr	10103	68	0	0	6	269	81	1
-en/people/owain-glyndwr	9992	67	0	0	6	269	80	1
-en/people/owain-glyndwr	9994	67	0	0	6	269	80	1
+en/people/owain-glyndwr	10101	68	0	0	6	269	81	1
 en/people/owain-gwynedd	6165	56	1	0	10	12	98	1
 en/people/owain-lawgoch	7380	42	1	0	9	212	67	1
 en/people/owain-myfyr	6461	32	1	0	3	229	23	1
@@ -6484,8 +6463,7 @@ en/people/shakin-stevens	6026	30	1	0	1	426	16	1
 en/people/shane-williams	7785	24	0	0	1	517	27	1
 en/people/sharon-turner	5831	32	2	0	2	205	17	1
 en/people/shirley-bassey	7928	24	0	0	1	599	23	1
-en/people/sian-phillips	3737	22	0	0	1	222	25	1
-en/people/sian-phillips	6034	24	0	0	1	416	24	1
+en/people/sian-phillips	6054	24	0	0	1	416	25	1
 en/people/simon-james	2909	21	0	0	2	127	16	1
 en/people/simon-weston	4486	21	0	0	1	268	16	1
 en/people/sion-cent	6588	35	3	0	7	295	16	1
@@ -6709,7 +6687,6 @@ en/places/cantref-mawr	7105	34	0	0	7	369	9	1
 en/places/cantref-mechain	9006	34	0	0	7	513	9	1
 en/places/cantref-penllyn	8132	33	0	0	7	456	8	1
 en/places/cantref-penweddig	10464	37	0	0	10	444	9	1
-en/places/cantref-powys-fadog	10951	34	0	0	10	605	9	1
 en/places/cantref-powys-fadog	10952	34	0	0	10	605	9	1
 en/places/cantref-powys-wenwynwyn	9881	34	0	0	10	471	8	1
 en/places/cantref-rhosyr	7851	36	0	0	9	414	9	1
@@ -7786,7 +7763,6 @@ en/towns/llanfair-caereinion	6878	30	0	0	4	273	13	1
 en/towns/llanfairfechan	3435	27	0	0	4	144	14	1
 en/towns/llanfairpwllgwyngyll	6141	26	0	0	4	268	15	1
 en/towns/llanfihangel-crucorney	6371	27	0	0	4	332	15	1
-en/towns/llanfihangel-yng-ngwynfa	5225	30	0	0	4	223	14	1
 en/towns/llanfihangel-yng-ngwynfa	5226	30	0	0	4	223	14	1
 en/towns/llanfyllin	4238	29	0	0	4	181	17	1
 en/towns/llangammarch-wells	9721	32	0	0	4	484	19	1
