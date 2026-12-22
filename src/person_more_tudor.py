@@ -84,12 +84,12 @@ CITES["pxt-pri-ll"] = wp("Llandovery", "Llandovery",
     "Ystyr yr enw Llanymddyfri yw’r llan ymhlith y dyfroedd, gan fod y dref rhwng afonydd Tywi a Brân; mae eglwys Sant Dingad o’r 14eg ganrif, yn rhestredig Gradd II*, ac yn un o eglwysi canoloesol mwyaf sir Gaerfyrddin; mae eglwys y Santes Fair, Llanfair-ar-y-bryn, o’r 12fed ganrif ac yn rhestredig Gradd I; sefydlwyd Banc yr Eidion Du gan borthmon yn nhafarn y King’s Head ac yn ddiweddarach daeth yn rhan o Fanc Lloyds; codwyd neuadd y dref yn 1857–58; mae’r clwb rygbi, y Porthmyn, wedi chwarae er o leiaf 1877.")
 ADD["rhys-prichard"] = dict(en=[
     "## The church among the waters",
-    "Rhys was given the living of Llandovery in 1602. His chapel of St Mary at Llanfair-ar-y-bryn stands on the hill above the town, within a Roman site thought to be the auxiliary fort of Alabum, set up in the 70s AD, and its walls hold fragments of Roman tile; William Williams of Pantycelyn lies in its churchyard. Below it, the castle of Llandovery stands on a rocky outcrop: first a motte and bailey of the early twelfth century, it was lost again and again to the lords of Deheubarth, and Owain Glyndŵr besieged it in 1403.[[cite:tu-prichard-dwb,g03-coflein-llanfair-alabum,lp-llanymddyfri-cadw]]",
+    "Rhys’s chapel of St Mary at Llanfair-ar-y-bryn stands on the hill above the town, within a Roman site thought to be the auxiliary fort of Alabum, set up in the 70s AD, and its walls hold fragments of Roman tile; William Williams of Pantycelyn lies in its churchyard. Below it, the castle of Llandovery stands on a rocky outcrop: first a motte and bailey of the early twelfth century, it was lost again and again to the lords of Deheubarth, and Owain Glyndŵr besieged it in 1403.[[cite:tu-prichard-dwb,g03-coflein-llanfair-alabum,lp-llanymddyfri-cadw]]",
     "## A town of drovers",
     "Llanymddyfri was a town of the drovers. The Bank of the Black Ox was founded by David Jones to serve them, and from 1799 to 1848 it had its first office in the rear wing of the King’s Head, an inn of the sixteenth century on the Market Square. In the High Street stands the memorial chapel to William Williams of Pantycelyn, built in 1886–88 by national subscription, whose communion table and chairs were a gift from converts in the Khasi Hills of India.[[cite:g03-cadw-kingshead,g03-cadw-pantycelyn-chapel]]",
 ], cy=[
     "## Y llan ymhlith y dyfroedd",
-    "Cafodd Rhys fywoliaeth Llanymddyfri yn 1602. Saif ei gapel, y Santes Fair yn Llanfair-ar-y-bryn, ar y bryn uwchben y dref, o fewn safle Rhufeinig y credir mai caer gynorthwyol Alabum ydoedd, a sefydlwyd yn y 70au OC, ac mae darnau o deils Rhufeinig yn ei waliau; mae William Williams Pantycelyn yn gorwedd yn ei fynwent. Islaw iddo saif castell Llanymddyfri ar frigiad creigiog: mwnt a beili o ddechrau’r ddeuddegfed ganrif i ddechrau, fe’i collwyd dro ar ôl tro i arglwyddi Deheubarth, a gwarchaeodd Owain Glyndŵr arno yn 1403.[[cite:tu-prichard-dwb,g03-coflein-llanfair-alabum,lp-llanymddyfri-cadw]]",
+    "Saif capel Rhys, y Santes Fair yn Llanfair-ar-y-bryn, ar y bryn uwchben y dref, o fewn safle Rhufeinig y credir mai caer gynorthwyol Alabum ydoedd, a sefydlwyd yn y 70au OC, ac mae darnau o deils Rhufeinig yn ei waliau; mae William Williams Pantycelyn yn gorwedd yn ei fynwent. Islaw iddo saif castell Llanymddyfri ar frigiad creigiog: mwnt a beili o ddechrau’r ddeuddegfed ganrif i ddechrau, fe’i collwyd dro ar ôl tro i arglwyddi Deheubarth, a gwarchaeodd Owain Glyndŵr arno yn 1403.[[cite:tu-prichard-dwb,g03-coflein-llanfair-alabum,lp-llanymddyfri-cadw]]",
     "## Tref y porthmyn",
     "Tref y porthmyn oedd Llanymddyfri. Sefydlwyd Banc yr Eidion Du gan David Jones i’w gwasanaethu, ac o 1799 hyd 1848 roedd ei swyddfa gyntaf yn adain gefn y King’s Head, tafarn o’r unfed ganrif ar bymtheg ar y Sgwâr. Yn y Stryd Fawr saif capel coffa William Williams Pantycelyn, a godwyd yn 1886–88 drwy danysgrifiad cenedlaethol, a’i fwrdd cymun a’i gadeiriau’n rhodd gan gredinwyr ym Mryniau Khasi yn India.[[cite:g03-cadw-kingshead,g03-cadw-pantycelyn-chapel]]",
 ])
@@ -133,10 +133,10 @@ ADD["george-herbert"] = dict(en=[
 # ---------------------------------------------------------------- Morgan Llwyd
 ADD["morgan-llwyd"] = dict(en=[
     "## Cynfal Fawr",
-    "Morgan was born at Cynfal, in the parish of Maentwrog, the home of the soldier and bard Huw Llwyd, who is thought to have built the present house of Cynfal Fawr. Huw had fought in France and Holland in a Welsh regiment raised against the armies of Spain, and he wrote poems in both the strict and the free metres.[[cite:g27-dwb-huwllwyd,pt-mllwyd-dwb]]",
+    "The soldier and bard Huw Llwyd is thought to have built the present house of Cynfal Fawr. Huw had fought in France and Holland in a Welsh regiment raised against the armies of Spain.[[cite:g27-dwb-huwllwyd,pt-mllwyd-dwb]]",
 ], cy=[
     "## Cynfal Fawr",
-    "Ganed Morgan yng Nghynfal, ym mhlwyf Maentwrog, cartref y milwr a’r bardd Huw Llwyd, y credir iddo godi tŷ presennol Cynfal Fawr. Roedd Huw wedi ymladd yn Ffrainc a’r Iseldiroedd mewn catrawd Gymreig a godwyd yn erbyn byddinoedd Sbaen, ac ysgrifennodd gerddi yn y mesurau caeth a rhydd.[[cite:g27-dwb-huwllwyd,pt-mllwyd-dwb]]",
+    "Credir mai’r milwr a’r bardd Huw Llwyd a gododd dŷ presennol Cynfal Fawr. Roedd Huw wedi ymladd yn Ffrainc a’r Iseldiroedd mewn catrawd Gymreig a godwyd yn erbyn byddinoedd Sbaen.[[cite:g27-dwb-huwllwyd,pt-mllwyd-dwb]]",
 ])
 
 # ---------------------------------------------------------------- Henry Vaughan

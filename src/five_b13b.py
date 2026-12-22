@@ -778,8 +778,7 @@ ADD["person:neil-kinnock"] = dict(
         "Neil Kinnock’s voice was heard in the Commons for nearly a quarter of a century. Hansard records him as Member "
         "for Bedwellty from 18 June 1970 until 9 June 1983, and then for Islwyn, the same valleys under a new name, "
         "until 20 January 1995.[[cite:f13b-hansard-kinnock]]",
-        "In those years he spoke 4,771 times. The first, on 9 July 1970, was on regional planning and the training of "
-        "workers in Wales; the last, on 12 May 1994, was a farewell to a friend.[[cite:f13b-hansard-kinnock]]",
+        "In those years he spoke 4,771 times, and his last speech, on 12 May 1994, was a farewell to a friend.[[cite:f13b-hansard-kinnock]]",
         "In 1974 and 1975 he served as a parliamentary private secretary, his first step into office, and from 1983 to 1992 he was Leader of the Opposition, facing the government across the dispatch box week after week on behalf of the valleys and of millions beyond them.[[cite:f13b-hansard-kinnock]]",
         "## A Farewell to John Smith",
         "John Smith, who had followed him as leader of the Labour Party, died suddenly on the morning of 12 May 1994, and "
@@ -819,8 +818,7 @@ ADD["person:neil-kinnock"] = dict(
         "Clywyd llais Neil Kinnock yn Nhŷ’r Cyffredin am bron i chwarter canrif. Mae Hansard yn ei gofnodi’n Aelod dros "
         "Fedwellte o 18 Mehefin 1970 hyd 9 Mehefin 1983, ac yna dros Islwyn, yr un cymoedd dan enw newydd, hyd 20 Ionawr "
         "1995.[[cite:f13b-hansard-kinnock]]",
-        "Yn y blynyddoedd hynny siaradodd 4,771 o weithiau. Roedd y cyntaf, ar 9 Gorffennaf 1970, ar gynllunio rhanbarthol "
-        "a hyfforddi gweithwyr yng Nghymru; yr olaf, ar 12 Mai 1994, oedd ffarwél i gyfaill.[[cite:f13b-hansard-kinnock]]",
+        "Yn y blynyddoedd hynny siaradodd 4,771 o weithiau, a’i araith olaf, ar 12 Mai 1994, oedd ffarwél i gyfaill.[[cite:f13b-hansard-kinnock]]",
         "Yn 1974 ac 1975 bu’n ysgrifennydd seneddol preifat, ei gam cyntaf i swydd, ac o 1983 hyd 1992 bu’n Arweinydd yr Wrthblaid, yn wynebu’r llywodraeth ar draws y blwch dogfennau wythnos ar ôl wythnos ar ran y cymoedd a miliynau y tu hwnt iddynt.[[cite:f13b-hansard-kinnock]]",
         "## Ffarwél i John Smith",
         "Bu farw John Smith, a’i dilynodd yn arweinydd y Blaid Lafur, yn sydyn fore 12 Mai 1994, a’r prynhawn hwnnw "
