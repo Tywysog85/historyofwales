@@ -9,6 +9,8 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-22", "New Page: Steve Jones, Marathon Runner", "Tudalen Newydd: Steve Jones, Rhedwr Marathon", "A new page on Steve Jones, the boy from Hilltop in Ebbw Vale who broke the marathon world record in Chicago in 1984 in the first marathon he finished, won London, Chicago and New York, and won nine Welsh cross-country titles.", "Tudalen newydd am Steve Jones, y bachgen o Hilltop yng Nglynebwy a dorrodd record marathon y byd yn Chicago yn 1984 yn y marathon cyntaf iddo ei orffen, a enillodd Lundain, Chicago ac Efrog Newydd, ac a enillodd naw teitl traws gwlad Cymru.", "person-steve-jones-runner.html"),
+    ("2026-12-22", "New Page: Arthur Linton", "Tudalen Newydd: Arthur Linton", "The collier from Aberaman who was hailed in Paris as champion cyclist of the world and came home first in the 370-mile Bordeaux to Paris race of 1896.", "Y glöwr o Aberaman a gyfarchwyd ym Mharis yn bencampwr seiclo’r byd ac a ddaeth adref yn gyntaf yn ras 370 milltir Bordeaux i Baris yn 1896.", "person-arthur-linton.html"),
     ("2026-12-21", "Hywel ap Goronwy, the Welsh Prince of Ystrad Tywi", "Hywel ap Goronwy, Tywysog Cymreig Ystrad Tywi",
      "Hywel ap Goronwy of the house of Buellt, who besieged Pembroke in 1096, ruled Ystrad Tywi, Kidwelly and Gower, raised the country and won it back in 1105, and whose praise poem is kept in the Black Book of Carmarthen.",
      "Hywel ap Goronwy o dŷ Buellt, a warchaeodd ar Benfro yn 1096, a reolodd Ystrad Tywi, Cydweli a Gŵyr, a gododd y wlad a’i hennill yn ôl yn 1105, ac y cedwir ei gerdd fawl yn Llyfr Du Caerfyrddin.",

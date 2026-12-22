@@ -121,7 +121,7 @@ import people2sp_liza_burgess as _SP_LIZA_BURGESS
 ALL = ALL + _SP_LIZA_BURGESS.PEOPLE  # sport pages night 1, 15 December 2026 (src/people2sp_liza_burgess.py)
 import people2sp_billy_boston as _SP_BILLY_BOSTON
 ALL = ALL + _SP_BILLY_BOSTON.PEOPLE  # sport pages night 1, 15 December 2026 (src/people2sp_billy_boston.py)
-for _sp in ("ryan_giggs", "sophie_ingle", "maurice_turnbull", "percy_jones"):  # sport pages nights 2-3, 17 and 19 December 2026
+for _sp in ("ryan_giggs", "sophie_ingle", "maurice_turnbull", "percy_jones", "steve_jones_runner", "arthur_linton"):  # sport pages nights 2-4, 17, 19 and 22 December 2026
     ALL = ALL + __import__("people2sp_" + _sp).PEOPLE
 
 # tuples in the site's people format: (slug, era, dates, nameEn, nameCy, epithetEn, epithetCy, bioEn, bioCy, wikipediaTitle)
