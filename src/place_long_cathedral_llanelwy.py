@@ -18,7 +18,7 @@ CITES["sac-cadw-full"] = src(
     "The monastery was founded by St Kentigern of Glasgow about 560 and continued under St Asaph; the see was "
     "re-established in 1143 and a Norman cathedral built; the Early English choir was probably built about 1239; attacks by "
     "royal troops in 1245 and 1282 led to a rebuilding thought to have begun in 1284 under Bishop Anian and to have gone on "
-    "until 1381; the main part of this work is dated about 1310–20 and given to Master Henry of Ellerton, from likenesses "
+    "until 1381; the main part of this work is dated about 1310–20 and attributed to Master Henry of Ellerton, from likenesses "
     "with Caernarfon Castle; the central tower was added in 1391–2 by Robert Fagan and the cathedral was burnt ten years "
     "later in the war of Owain Glyndŵr; restoration was completed under Bishop Redman in 1482; the top of the tower was "
     "blown down on 2 February 1714; the chapter house was pulled down in 1778–9; Lewis Wyatt lowered the nave ceiling about "
@@ -112,14 +112,14 @@ LONG["llanelwy"] = dict(
         "the death of the Pope whose leave was needed, and letters from the archbishop urging the bishop and canons to build "
         "again where they were.[[cite:t3a-lewis-stasaph]]",
         "So in 1284 the rebuilding began on the old ground, and it went on until 1381. Much of the stone church we see today "
-        "is the work of about 1310 to 1320, given to Master Henry of Ellerton, because its details are so like those of "
+        "is the work of about 1310 to 1320, attributed to Master Henry of Ellerton, because its details are so like those of "
         "Caernarfon Castle. The crossing arches, Cadw says, are a fine example of early fourteenth-century work, and Anian’s "
         "carved effigy, with a lion at his feet, lies in the south aisle.[[cite:sac-cadw-full,lp-llanelwy-coflein]]",
         "## The Tower and the War of Owain Glyndŵr",
         "The central tower was added in 1391 and 1392 by Robert Fagan.[[cite:sac-cadw-full]] Within ten years all Wales was at "
         "war. Bishop John Trefor had taken the side of Henry IV, and in the war of Owain Glyndŵr the cathedral was burnt, with "
         "only its outer walls left standing, and the canons’ houses and the bishop’s palace with it.[[cite:sac-cadw-full,t3a-lewis-stasaph]] "
-        "Yet the story has a turn that I always like to tell. As the rising grew, Trefor himself came over to Owain, was put "
+        "Yet the story has a turn. As the rising grew, Trefor himself came over to Owain, was put "
         "out of his see for it by the English, and served Owain as his envoy abroad until he died in 1410.[[cite:t3a-lewis-stasaph]]",
         "The church lay in ruin for many years. Bishop Richard Redman rebuilt it with the help of the gentry of the country "
         "around, and the work was completed in 1482.[[cite:sac-cadw-full,t3a-lewis-stasaph]] Nearly a century after the "
@@ -267,14 +267,14 @@ LONG["llanelwy"] = dict(
         "Mae Lewis yn rhoi tri rheswm a gynigiwyd: cariad y bobl at yr hen le lle gorwedd Asaff, marw’r Pab yr oedd angen ei "
         "ganiatâd, a llythyrau gan yr archesgob yn annog yr esgob a’r canoniaid i adeiladu eto lle’r oeddent.[[cite:t3a-lewis-stasaph]]",
         "Felly yn 1284 dechreuodd yr ailgodi ar yr hen dir, a pharhaodd hyd 1381. Gwaith tua 1310 i 1320 yw llawer o’r eglwys "
-        "garreg a welwn heddiw, a roddir i’r Meistr Henry o Ellerton, am fod ei manylion mor debyg i rai Castell Caernarfon. Mae "
+        "garreg a welwn heddiw, a briodolir i’r Meistr Henry o Ellerton, am fod ei manylion mor debyg i rai Castell Caernarfon. Mae "
         "bwâu’r groesfa, medd Cadw, yn enghraifft gain o waith dechrau’r bedwaredd ganrif ar ddeg, a gorwedd delw gerfiedig "
         "Anian, gyda llew wrth ei draed, yn yr eil ddeheuol.[[cite:sac-cadw-full,lp-llanelwy-coflein]]",
         "## Y Tŵr a Rhyfel Owain Glyndŵr",
         "Ychwanegwyd y tŵr canol yn 1391 a 1392 gan Robert Fagan.[[cite:sac-cadw-full]] O fewn deng mlynedd roedd Cymru gyfan "
         "mewn rhyfel. Roedd yr Esgob John Trefor wedi ochri â Harri IV, ac yn rhyfel Owain Glyndŵr llosgwyd yr eglwys "
         "gadeiriol, gan adael dim ond ei muriau allanol yn sefyll, a thai’r canoniaid a phlas yr esgob gyda hi.[[cite:sac-cadw-full,t3a-lewis-stasaph]] "
-        "Eto mae tro yn yr hanes y byddaf bob amser yn hoffi ei adrodd. Wrth i’r gwrthryfel dyfu, daeth Trefor ei hun drosodd at "
+        "Eto mae tro yn yr hanes. Wrth i’r gwrthryfel dyfu, daeth Trefor ei hun drosodd at "
         "Owain, fe’i diswyddwyd o’i esgobaeth am hynny gan y Saeson, a gwasanaethodd Owain yn llysgennad iddo dramor hyd ei farw yn 1410.[[cite:t3a-lewis-stasaph]]",
         "Bu’r eglwys yn adfail am flynyddoedd lawer. Ailgododd yr Esgob Richard Redman hi gyda help bonedd y wlad o gwmpas, a "
         "chwblhawyd y gwaith yn 1482.[[cite:sac-cadw-full,t3a-lewis-stasaph]] Bron i ganrif wedi’r rhyfel, ailgododd yr Esgob "

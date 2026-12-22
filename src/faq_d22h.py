@@ -452,8 +452,8 @@ FAQ = {
          "Beth ddigwyddodd i Gastell Llangynwyd yn 1257?",
          "Mae Brut y Tywysogion yn galw’r castell yn ‘Llan geneu’, a dangosodd J. E. Lloyd mai Llangynwyd oedd hynny. Yn 1257 trawodd gwŷr Llywelyn ap Gruffudd y castell, ac roedd y difrod yn amlwg o hyd bum mlynedd yn ddiweddarach. Fe’i hailgodwyd wedyn gyda phorthdy mawr dau dŵr, tua 1262–3 yn ôl pob tebyg."),
         ("How did Llangynwyd Castle end?",
-         "The castle stood for barely thirty years more. In 1294 there was great unrest across south Wales, and in the spring of 1295 the whole country rose, and the castle was burned. Rice Merrick, writing in 1578, listed it among the seven castles in the mountains of Glamorgan and called it Castell Coch.",
+         "The castle stood for barely thirty years more. In 1294 there was great unrest across south Wales, and that autumn the whole country rose, and the castle was burned. Rice Merrick, writing in 1578, listed it among the seven castles in the mountains of Glamorgan and called it Castell Coch.",
          "Sut daeth Castell Llangynwyd i ben?",
-         "Safodd y castell am brin ddeng mlynedd ar hugain arall. Yn 1294 roedd aflonyddwch mawr ar draws de Cymru, ac yng ngwanwyn 1295 cododd y wlad gyfan, a llosgwyd y castell. Rhestrodd Rice Merrick, yn ysgrifennu yn 1578, ef ymhlith saith castell mynyddoedd Morgannwg a’i alw’n Gastell Coch."),
+         "Safodd y castell am brin ddeng mlynedd ar hugain arall. Yn 1294 roedd aflonyddwch mawr ar draws de Cymru, a’r hydref hwnnw cododd y wlad gyfan, a llosgwyd y castell. Rhestrodd Rice Merrick, yn ysgrifennu yn 1578, ef ymhlith saith castell mynyddoedd Morgannwg a’i alw’n Gastell Coch."),
     ],
 }

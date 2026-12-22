@@ -480,7 +480,7 @@ CITES["pb-trust-trust"] = _s(
 
 LONG["penfro"] = dict(
     en=[
-        "Castell Penfro is the castle that was never taken by storm. It was raised in a hurry in 1093, held through the great Welsh rising that followed, rebuilt in stone by the greatest knight of his age, and in 1457 it saw the birth of Harri Tudur, the Welshman who became king. Its round keep still stands over the town like a crown.[[cite:pb-lloyd-401,g20-cadw-pembroke,pb-trust-henry]]",
+        "Pembroke Castle is the castle that was never taken by storm. It was raised in a hurry in 1093, held through the great Welsh rising that followed, rebuilt in stone by the greatest knight of his age, and in 1457 it saw the birth of Harri Tudur, the Welshman who became king. Its round keep still stands over the town like a crown.[[cite:pb-lloyd-401,g20-cadw-pembroke,pb-trust-henry]]",
         "|| Begun | 1093, by Arnulf of Montgomery[[cite:pb-lloyd-401,pb-trust-timeline]]",
         "|| Great Keep | Begun about 1201, finished about 1204[[cite:pb-trust-timeline,g20-cadw-pembroke]]",
         "|| Harri Tudur born | 28 January 1457[[cite:g31-dwb-henry7,pb-trust-henry]]",
@@ -513,7 +513,7 @@ LONG["penfro"] = dict(
         "Cadw counts it the finest keep in Britain.[[cite:g20-cadw-pembroke]] Builders across the south-west copied it, at Manorbier, Tenby, Llawhaden and Benton.[[cite:lp-penfro-coflein]] Marshal’s sons, William, Richard, Gilbert and Walter, built most of the rest of the inner ward after him.[[cite:pb-cadw-list]]",
         "## The Wogan",
         "Below the inner ward lies the Wogan, a great natural cavern that the builders walled in and made part of the castle.[[cite:lp-penfro-coflein]] Seen from the water to the north, its walled mouth looks like a great water-gate. A stair, half cut in the rock and half built, climbs from it to the Great Hall above, and there was once a well inside.[[cite:pb-laws-wogan,g20-cadw-pembroke]]",
-        "The cave is far older than the castle. Small digs between 2021 and 2024 found the bones of mammoth, woolly rhinoceros, reindeer and wild horse, stone tools, and the bones of a hippopotamus from about 120,000 years ago. It is now counted one of the most important prehistoric archives in Britain, and a five-year dig has been funded to explore it.[[cite:g03-abdn-wogan]]",
+        "The cave is far older than the castle, and it is now counted one of the most important prehistoric archives in Britain.[[cite:g03-abdn-wogan]]",
         "## The earls of Pembroke",
         "After the last of Marshal’s sons died in 1245 the castle passed through his daughter Joan to William de Valence, half-brother of Henry III, who was earl until 1296.[[cite:pb-cadw-list]] The Valences walled the outer ward, built the Great Gatehouse and a new suite of rooms in the inner ward, and ringed the town with walls, three gates and a postern.[[cite:pb-trust-timeline,pb-cadw-list]]",
         "Aymer de Valence died in 1324 and the earldom went to the Hastings family. In the fourteenth century the earls were mostly away, and the castle was only repaired when an attack from France was feared, in 1377 and again in 1405.[[cite:pb-cadw-list]]",
@@ -536,7 +536,7 @@ LONG["penfro"] = dict(
         "For more than two centuries the castle lay in ruin under the Pryse family of Gogerddan. Local people took its stones, and the Romantic painters came to paint it.[[cite:pb-trust-trust]] In 1880–83 the antiquary J. R. Cobb leased it and restored part of it.[[cite:g03-cadw-pembroke-castle,pb-trust-trust]]",
         "The great rebirth began in 1928, when Major-General Sir Ivor Philipps bought the ruins.[[cite:g20-cadw-pembroke]] The keep was restored in 1928–30, the Henry VII Tower and Westgate Tower rebuilt in 1929–31, and the Barbican Tower in 1930.[[cite:pb-cadw-list]] By the Second World War the work was done.[[cite:pb-trust-trust]] In 1969 his daughter, Mrs Basil Ramsden, gave the castle into a charitable trust run by the family and the people of Pembroke, which cares for it still.[[cite:pb-trust-trust]]",
         "## Visiting today",
-        "Castell Penfro has been listed Grade I since 1951 as ‘one of the outstanding medieval castles of Britain’.[[cite:pb-cadw-list]] It is open all year.[[cite:pb-trust-trust]] There are free guided tours every day.[[cite:pl-pembroke-henry]]",
+        "Pembroke Castle has been listed Grade I since 1951 as ‘one of the outstanding medieval castles of Britain’.[[cite:pb-cadw-list]] It is open all year.[[cite:pb-trust-trust]] There are free guided tours every day.[[cite:pl-pembroke-henry]]",
         "You can climb the stair inside Marshal’s keep to the dome, go down the rock-cut steps from the Great Hall into the Wogan, and stand in the Henry VII Tower, where a tableau shows the birth of the king and a film tells the life of Jasper Tudor.[[cite:pb-laws-keep,g20-cadw-pembroke,pb-trust-henry]] Below the walls the Mill Pond fills the old tidal inlet, and across the water stands Monkton, where Arnulf founded a priory in 1098.[[cite:g72-monastic-pembroke]]",
         "## More on Pembroke Castle",
         "-> battle-the-siege-of-pembroke.html | Gerald of Windsor and the siege of 1096",
@@ -580,7 +580,7 @@ LONG["penfro"] = dict(
         "Mae Cadw yn ei gyfrif y gorthwr gorau ym Mhrydain.[[cite:g20-cadw-pembroke]] Copïwyd ef gan adeiladwyr ar draws y de-orllewin, ym Maenorbŷr, Dinbych-y-pysgod, Llanhuadain a Benton.[[cite:lp-penfro-coflein]] Cododd meibion Marshal, William, Richard, Gilbert a Walter, y rhan fwyaf o weddill y ward fewnol ar ei ôl.[[cite:pb-cadw-list]]",
         "## Y Wogan",
         "O dan y ward fewnol mae’r Wogan, ogof naturiol fawr a gaewyd â mur gan yr adeiladwyr a’i gwneud yn rhan o’r castell.[[cite:lp-penfro-coflein]] O’r dŵr i’r gogledd, mae ei cheg gaeedig yn edrych fel porth dŵr mawr. Mae grisiau, hanner wedi’u torri yn y graig a hanner wedi’u codi, yn dringo ohoni i’r Neuadd Fawr uwchben, a bu ffynnon y tu mewn gynt.[[cite:pb-laws-wogan,g20-cadw-pembroke]]",
-        "Mae’r ogof yn llawer hŷn na’r castell. Rhwng 2021 a 2024 cafodd cloddio bach esgyrn mamoth, rhinoseros gwlanog, carw Llychlyn a cheffyl gwyllt, offer carreg, ac esgyrn hipopotamws o tua 120,000 o flynyddoedd yn ôl. Fe’i cyfrifir bellach yn un o archifau cynhanesyddol pwysicaf Prydain, ac mae arian ar gael i gloddio yno am bum mlynedd.[[cite:g03-abdn-wogan]]",
+        "Mae’r ogof yn llawer hŷn na’r castell, ac fe’i cyfrifir bellach yn un o archifau cynhanesyddol pwysicaf Prydain.[[cite:g03-abdn-wogan]]",
         "## Ieirll Penfro",
         "Wedi i’r olaf o feibion Marshal farw yn 1245 aeth y castell drwy ei ferch Joan i William de Valence, hanner brawd Harri III, a fu’n iarll hyd 1296.[[cite:pb-cadw-list]] Cododd teulu de Valence furiau’r ward allanol, y Porthdy Mawr a chyfres newydd o ystafelloedd yn y ward fewnol, ac amgylchynu’r dref â muriau, tri phorth a phorth cefn.[[cite:pb-trust-timeline,pb-cadw-list]]",
         "Bu farw Aymer de Valence yn 1324 ac aeth yr iarllaeth i deulu Hastings. Yn y bedwaredd ganrif ar ddeg roedd yr ieirll i ffwrdd gan mwyaf, ac ni thrwsiwyd y castell ond pan ofnid ymosodiad o Ffrainc, yn 1377 ac eto yn 1405.[[cite:pb-cadw-list]]",

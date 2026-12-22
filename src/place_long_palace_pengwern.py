@@ -227,9 +227,8 @@ LONG["pengwern"] = dict(
         "he wrote, ‘lies in the neighbourhood’ of Pengwern.[[cite:pgw-pughe-1792]]",
         "## Where Was Pengwern?",
         "Now to the question that has filled many books: where did the court stand? Welsh tradition gives one answer above "
-        "all others. Gerald of Wales, writing in 1191, said it plainly: ‘In ancient "
-        "times, there were three regal palaces in Wales: Dinevor in South Wales, Aberfrau in North Wales, situated in "
-        "Anglesea, and Pengwern in Powys, now called Shrewsbury’.[[cite:pgw-gerald]] In his Description of Wales he added "
+        "all others. Gerald of Wales, writing in 1191, counted Pengwern in Powys, now called Shrewsbury, among the three "
+        "royal palaces of Wales in ancient times.[[cite:pgw-gerald]] In his Description of Wales he added "
         "that the land now called Shropshire had once belonged to Powys, and that ‘the place where the castle of "
         "Shrewsbury stands bore the name of Pengwern, or the head of the Alder Grove’.[[cite:pgw-gerald]]",
         "> In ancient times, there were three regal palaces in Wales: Dinevor in South Wales, Aberfrau in North Wales, situated in Anglesea, and Pengwern in Powys, now called Shrewsbury. | Gerald of Wales, The Itinerary through Wales (1191)",
@@ -373,9 +372,8 @@ LONG["pengwern"] = dict(
         "golygfa’r gerdd gyfan, ysgrifennodd, ‘yng nghymdogaeth’ Pengwern.[[cite:pgw-pughe-1792]]",
         "## Ble roedd Pengwern?",
         "Yn awr at y cwestiwn a lanwodd lawer o lyfrau: ble safai’r llys? Mae traddodiad Cymru’n rhoi un ateb uwchlaw pob un "
-        "arall. Dywedodd Gerallt Gymro, yn ysgrifennu yn 1191, yn blaen: ‘Yn yr hen amser "
-        "roedd tri phalas brenhinol yng Nghymru: Dinefwr yn y De, Aberffraw yn y Gogledd, ym Môn, a Phengwern ym Mhowys, a elwir "
-        "yn awr yn Amwythig’.[[cite:pgw-gerald]] Yn ei Ddisgrifiad o Gymru ychwanegodd fod y wlad a elwir yn awr yn swydd "
+        "arall. Yn ysgrifennu yn 1191, cyfrifodd Gerallt Gymro Bengwern ym Mhowys, a elwir yn awr yn Amwythig, ymhlith "
+        "tri phalas brenhinol Cymru yn yr hen amser.[[cite:pgw-gerald]] Yn ei Ddisgrifiad o Gymru ychwanegodd fod y wlad a elwir yn awr yn swydd "
         "Amwythig gynt yn perthyn i Bowys, a bod ‘y lle y saif castell Amwythig arno yn dwyn yr enw Pengwern, sef pen y llwyn "
         "gwern’.[[cite:pgw-gerald]]",
         "> Yn yr hen amser roedd tri phalas brenhinol yng Nghymru: Dinefwr yn y De, Aberffraw yn y Gogledd, ym Môn, a Phengwern ym Mhowys, a elwir yn awr yn Amwythig. | Gerallt Gymro, Y Daith drwy Gymru (1191)",
