@@ -15,10 +15,11 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
   /* The home page's data-home.js leaves out the words it does not show at first (the age pop-ups, most Did you know?
      facts); they come in data-home-more.js once the page has loaded, or at once when wanted sooner (site review, 4 Dec 2026).
      Other pages have every word in data.js, so this does nothing there. */
-  var moreDone = !D.MORE, moreWait = [];
-  function loadMore(cb) {
+  var moreDone = !D.MORE, moreWait = [], moreFail = [];
+  function loadMore(cb, fail) {
     if (moreDone) { if (cb) cb(); return; }
     if (cb) moreWait.push(cb);
+    if (fail) moreFail.push(fail);
     if (moreWait.loading) return;
     moreWait.loading = true;
     var s = document.createElement("script"); s.src = D.MORE; s.async = true;
@@ -27,9 +28,9 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
       M.eras.forEach(function (x, i) { if (ERAS[i]) { ERAS[i].storyEn = x[0]; ERAS[i].storyCy = x[1]; } });
       M.facts.forEach(function (f, i) { D.FACTS[i] = f; });
       Object.keys(M.evb || {}).forEach(function (i) { var e = EVENTS[+i]; if (e) { e[E_BEN] = M.evb[i][0]; e[E_BCY] = M.evb[i][1]; } });
-      moreDone = true; var w = moreWait; moreWait = []; w.forEach(function (f) { f(); });
+      moreDone = true; var w = moreWait; moreWait = []; moreFail = []; w.forEach(function (f) { f(); });
     };
-    s.onerror = function () { moreWait.loading = false; };
+    s.onerror = function () { moreWait.loading = false; s.remove(); var f = moreFail; moreFail = []; moreWait = []; f.forEach(function (x) { x(); }); };
     document.head.appendChild(s);
   }
   if (D.MORE) { var moreSoon = function () { setTimeout(function () { (window.requestIdleCallback || setTimeout)(function () { loadMore(); }); }, 1500); };
@@ -594,12 +595,12 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
      On phones the words stand still, two a row (v6.css), and nothing moves. */
   (function () {
     var m = document.getElementById("marquee"); if (!m) return;
-    var nav = m.parentNode, tr = m.firstElementChild, off = 0, hold = false, idle = 0, down = null, moved = false, H = 0, an = null, paused = false, SP = 0.04, idleT = 0; /* SP: pixels a millisecond */
+    var nav = m.parentNode, tr = m.firstElementChild, off = 0, hov = false, foc = false, idle = 0, down = null, moved = false, H = 0, an = null, paused = false, SP = 0.04, idleT = 0; /* SP: pixels a millisecond */
     function half() { var k = tr.children[tr.children.length / 2]; return k && k.offsetParent ? k.offsetLeft - tr.children[0].offsetLeft : 0; }
     function still() { return tr.scrollWidth <= m.clientWidth + 2 || half() <= 0; }
     function cur() { if (an && H) off = (an.currentTime || 0) * SP; return off; }
     function put() { if (H > 0) off = ((off % H) + H) % H; if (an) an.currentTime = off / SP; else tr.style.transform = "translate3d(" + (-off).toFixed(2) + "px,0,0)"; }
-    function sync() { if (!an) return; var go = !hold && !down && !paused && performance.now() >= idle; if (go && an.playState !== "running") an.play(); else if (!go && an.playState === "running") an.pause(); }
+    function sync() { if (!an) return; var go = !hov && !foc && !down && !paused && performance.now() >= idle; if (go && an.playState !== "running") an.play(); else if (!go && an.playState === "running") an.pause(); }
     function rest(ms) { idle = performance.now() + (ms || 2500); clearTimeout(idleT); idleT = setTimeout(sync, (ms || 2500) + 20); sync(); }
     function measure() {
       cur(); var h = half(); if (h === H && (an || reduce || !h)) return;
@@ -622,12 +623,12 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
       var cs = getComputedStyle(tr), fT = setTimeout(function () { startStrip(); document.fonts.ready.then(measure); }, 3000);
       document.fonts.load(cs.fontSize + " " + cs.fontFamily, tr.textContent).then(function () { clearTimeout(fT); startStrip(); }, function () { clearTimeout(fT); startStrip(); });
     } else startStrip();
-    nav.addEventListener("pointerenter", function (e) { if (e.pointerType === "mouse") { hold = true; sync(); } });
-    nav.addEventListener("pointerleave", function () { hold = false; rest(600); });
+    nav.addEventListener("pointerenter", function (e) { if (e.pointerType === "mouse") { hov = true; sync(); } });   /* the mouse and the keyboard each hold the band on their own (review list 7, no. 152) */
+    nav.addEventListener("pointerleave", function () { hov = false; rest(600); });
     /* only the Tab key brings a word into view: a mouse or finger press also focuses the word, and moving the strip then made
        the click land on a different word (Ifan, 28 Nov 2026: "it jumps to another word when i click") */
-    nav.addEventListener("focusin", function (e) { hold = true; sync(); if (!H || down || !(e.target.matches && e.target.matches(":focus-visible"))) return; var a = e.target.closest && e.target.closest("a"); if (a) { off = a.offsetLeft - 40; put(); } });
-    nav.addEventListener("focusout", function () { hold = false; rest(); });
+    nav.addEventListener("focusin", function (e) { foc = true; sync(); if (!H || down || !(e.target.matches && e.target.matches(":focus-visible"))) return; var a = e.target.closest && e.target.closest("a"); if (a) { off = a.offsetLeft - 40; put(); } });
+    nav.addEventListener("focusout", function (e) { if (e.relatedTarget && nav.contains(e.relatedTarget)) return; foc = false; rest(); });
     m.addEventListener("wheel", function (e) { if (!H || Math.abs(e.deltaX) <= Math.abs(e.deltaY)) return; e.preventDefault(); off = cur() + e.deltaX; put(); rest(); }, { passive: false });
     /* drag with a mouse or a finger; a finger moving up or down still scrolls the page (touch-action: pan-y in v6.css) */
     nav.addEventListener("pointerdown", function (e) { if (!H || (e.pointerType === "mouse" && e.button)) return; down = { x: e.clientX, o: cur() }; moved = false; rest(4000); });
@@ -683,11 +684,17 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     var i = ERAS.indexOf(e), prev = ERAS[i - 1], next = ERAS[i + 1];
     var keys = EVENTS.filter(function (x) { return x[E_ERA] === id && x[E_KEY]; });
     var story = T(e.storyEn, e.storyCy);
-    if (!story.length && D.MORE && !moreDone) loadMore(function () { if (!ov.hidden && location.hash === "#pennod-" + id) openChapter(id, false); });
+    /* the chapter's words still on their way: say so, and if they fail, say that with Try again, never an empty sheet (review list 5, no. 68) */
+    var waiting = !story.length && D.MORE && !moreDone;
+    if (waiting) loadMore(function () { if (!ov.hidden && location.hash === "#pennod-" + id) openChapter(id, false); }, function () {
+      var w = $(".era-wait", ov); if (!w || ov.hidden) return;
+      w.innerHTML = T("The words of this chapter could not load just now. ", "Nid oedd modd llwytho geiriau’r bennod hon ar hyn o bryd. ") + '<button type="button" class="btn ghost" data-more-retry>' + T("Try again", "Rhoi cynnig arall") + "</button>";
+      $("[data-more-retry]", w).onclick = function () { w.textContent = T("Loading…", "Wrthi’n llwytho…"); openChapter(id, false); };
+    });
     ov.innerHTML = '<div class="overlay" data-close="1"><div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sh-t" data-era="' + id + '">' +
       '<button type="button" class="icon-btn close" data-close="1" aria-label="' + T("Close", "Cau") + '"><svg><use href="#i-x"/></svg></button>' +
       '<div class="top"><svg class="ill" aria-hidden="true"><use href="#i-' + e.ill + '"/></svg><p class="eyebrow">' + T("Chapter", "Pennod") + " " + (i + 1) + " · " + T(e.spanEn, e.spanCy) + '</p><h2 id="sh-t">' + T(e.en, e.cy) + "</h2></div>" +
-      '<div class="body">' + story.map(function (p) { return "<p>" + esc(p) + "</p>"; }).join("") +
+      '<div class="body">' + (waiting ? '<p class="muted era-wait" role="status">' + T("Loading…", "Wrthi’n llwytho…") + "</p>" : "") + story.map(function (p) { return "<p>" + esc(p) + "</p>"; }).join("") +
       '<div class="keys"><p class="eyebrow">' + T("Turning points", "Trobwyntiau") + "</p><ul>" + keys.map(function (k) { return "<li><time>" + yearLabel(k) + "</time><span><b>" + esc(T(k[E_TEN], k[E_TCY])) + "</b>. " + esc(T(k[E_BEN], k[E_BCY])) + "</span></li>"; }).join("") + "</ul></div>" +
       '<p><a class="btn" href="era-' + id + '.html">' + T("Open the full chapter page", "Agor tudalen lawn y bennod") + " →</a></p></div>" +
       '<div class="foot">' + (prev ? '<button type="button" class="btn" data-open="' + prev.id + '">← ' + T(prev.en, prev.cy) + "</button>" : "<span></span>") +
@@ -764,7 +771,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
   /* ---------- Chips ---------- */
   function chips(el, cur, onPick, counts) {
     el.innerHTML = '<button type="button" class="chip" data-v="all" aria-pressed="' + (cur === "all") + '">' + T("All", "Y cyfan") + "</button>" +
-      ERAS.filter(function (e) { return !counts || counts[e.id]; }).map(function (e) { return '<button type="button" class="chip" data-era="' + e.id + '" data-v="' + e.id + '" aria-pressed="' + (cur === e.id) + '"><i></i>' + T(e.en, e.cy) + ' <span class="c-dates">' + T(e.spanEn, e.spanCy) + "</span>" + (counts ? ' <span style="opacity:.7">' + counts[e.id] + "</span>" : "") + "</button>"; }).join("");
+      ERAS.filter(function (e) { return !counts || counts[e.id] || e.id === cur; }).map(function (e) { return '<button type="button" class="chip" data-era="' + e.id + '" data-v="' + e.id + '" aria-pressed="' + (cur === e.id) + '"><i></i>' + T(e.en, e.cy) + ' <span class="c-dates">' + T(e.spanEn, e.spanCy) + "</span>" + (counts ? ' <span style="opacity:.7">' + (counts[e.id] || 0) + "</span>" : "") + "</button>"; }).join("");
     el.onclick = function (ev) { var b = ev.target.closest(".chip"); if (b) onPick(b.dataset.v); };
   }
 
@@ -798,7 +805,15 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
       if (OTD) { if (then) then(); return; }
       if (then) otdWant = then;
       if (loadOTD.busy) return; loadOTD.busy = 1;
-      fetch("onthisday.json").then(function (r) { if (!r.ok) throw r; return r.json(); }).then(function (d) { OTD = d; var w = otdWant; otdWant = null; if (w) w(); else if (otdStale) renderToday(); }).catch(function () { loadOTD.busy = 0; });
+      fetch("onthisday.json").then(function (r) { if (!r.ok) throw r; return r.json(); }).then(function (d) { OTD = d; var w = otdWant; otdWant = null; if (w) w(); else if (otdStale) renderToday(); }).catch(function () {
+        /* the year's list did not load: drop the waiting click, keep the panel as it is, and say so with Try again (review list 3, no. 50) */
+        loadOTD.busy = 0; otdWant = null;
+        var bx = $("#today-box"); if (!bx || bx.querySelector(".otd-fail")) return;
+        var m = document.createElement("p"); m.className = "otd-fail"; m.setAttribute("role", "status");
+        m.innerHTML = T("The other days could not load just now. ", "Nid oedd modd llwytho’r dyddiau eraill ar hyn o bryd. ") + '<button type="button" class="btn ghost">' + T("Try again", "Rhoi cynnig arall") + "</button>";
+        m.querySelector("button").onclick = function () { m.remove(); loadOTD(); };
+        bx.appendChild(m);
+      });
     };
     var otdStale = !(od0 && od0.dataset.md === mdOf(new Date()));
     if (otdStale) loadOTD();
@@ -851,7 +866,10 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     var m = +day.slice(0, 2) - 1, week = "";
     for (var i = -3; i <= 3; i++) {
       var dm = stepDay(day, i), dd = dateOf(dm), n = Math.min(at(dm).length, 3), dots = "";
-      dd.setFullYear(new Date().getFullYear());
+      /* the weekday of the nearest such date to today, so days across New Year get next (or last) year's weekday (review list 4, no. 42) */
+      var now0 = new Date(), best0 = null;
+      [-1, 0, 1].forEach(function (k) { var c = new Date(now0.getFullYear() + k, dd.getMonth(), dd.getDate()); if (c.getMonth() === dd.getMonth() && (!best0 || Math.abs(c - now0) < Math.abs(best0 - now0))) best0 = c; });
+      if (best0) dd = best0;
       for (var j = 0; j < n; j++) dots += "<b></b>";
       week += '<button type="button" class="otd-wd' + (i === 0 ? " on" : "") + (n ? " has" : "") + (dm === md ? " is-today" : "") + '" data-otd-day="' + dm + '" aria-pressed="' + (i === 0) + '" aria-label="' + T(WD[dd.getDay()][0], WD[dd.getDay()][1]) + " " + dayLabel(dm) + '">' + /* the label starts with the words on the button (WCAG 2.5.3) */
         '<span class="w">' + T(WD[dd.getDay()][0], WD[dd.getDay()][1]) + '</span> <span class="n">' + +dm.slice(3) + '</span><i aria-hidden="true">' + dots + "</i></button>";
@@ -934,7 +952,9 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
       if (tlEra === "all" && !tlTopic && !tlQ && $$("#events .ev").length === EVENTS.length) { tlAdopt(counts); return; }
     }
     var tf = $("#tl-filter"), tsl = tf.scrollLeft;
-    chips(tf, tlEra, setTlEra, counts);
+    /* the ages list counts only the events of the chosen subject, so an age with none of them is not offered (review list 3, no. 27) */
+    var kept = {}; EVENTS.forEach(function (e, i) { if (tlKeep(e, i)) kept[e[E_ERA]] = (kept[e[E_ERA]] || 0) + 1; });
+    chips(tf, tlEra, setTlEra, tlTopic ? kept : counts);
     chipRowKeep(tf, tsl);
     tlPick(tf);
     topicChips();
@@ -950,11 +970,13 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
         (D.EVS ? '<a class="wl" href="' + evHref(i) + '">' + esc(T(e[E_TEN], e[E_TCY])) + "</a>" : "") +
         (e[E_PLACE] ? '<button type="button" class="maplink" data-map="' + e[E_PLACE] + '"><svg aria-hidden="true"><use href="#i-pin"/></svg>' + T("See it on the map", "Gweld ar y map") + "</button>" : "") + "</div></li>";
     });
+    if (!n) html = '<li class="tl-empty"><p>' + T("No events in this age match the subject you chose.", "Does dim digwyddiad o’r oes hon yn y pwnc a ddewisoch.") +
+      '</p><button type="button" class="btn ghost" data-tlclear>' + T("Clear filters", "Clirio’r hidlwyr") + "</button></li>";
     $("#events").innerHTML = html;
     $("#tl-count").textContent = n + " " + T("events", "digwyddiad");
+    if (!n) { $("#dial-yr").textContent = "–"; $("#dial-now").textContent = ""; $("#dial-era").textContent = ""; }  /* the year box never shows an event that is not listed */
     evEls = $$("#events .ev"); active = -1;
     $("#dial-bar").innerHTML = ERAS.map(function (E) { return '<div data-era="' + E.id + '" style="--n:' + counts[E.id] + '" title="' + esc(T(E.en, E.cy)) + '"><i></i></div>'; }).join("");
-    var kept = {}; EVENTS.forEach(function (e, i) { if (tlKeep(e, i)) kept[e[E_ERA]] = (kept[e[E_ERA]] || 0) + 1; });
     renderAgesBar(tlTopic ? kept : counts);
     onScroll();
   }
@@ -1000,6 +1022,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     if (on && el.scrollWidth > el.clientWidth) { var li = on.parentNode, l = li.offsetLeft - el.offsetLeft, r = l + li.offsetWidth; if (l < el.scrollLeft || r > el.scrollLeft + el.clientWidth) el.scrollTo({ left: Math.max(0, l - 24), behavior: reduce ? "auto" : "smooth" }); }
   }
   if (HAS_TL) {
+    $("#events").addEventListener("click", function (ev) { if (ev.target.closest("[data-tlclear]")) { tlEra = "all"; tlTopic = ""; renderTimeline(); var f = $("#events li"); if (f) goTo(f); } });
     $("#tl-ages").addEventListener("click", function (ev) { var a = ev.target.closest("[data-age]"); if (!a) return; ev.preventDefault(); agesJump(a.dataset.age); });
     $("#dial-bar").addEventListener("click", function (ev) { var d = ev.target.closest("[data-era]"); if (d) agesJump(d.dataset.era); });
   }
@@ -1019,6 +1042,11 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     var q = tlQ.trim(), msg = $("#tl-msg"), list = $("#tl-hits"), hits = [], y = tlYear(q), MAX = window.matchMedia && matchMedia("(max-width: 860px)").matches ? 5 : 8;  /* five rows on phones, like the map */
     if (!q) { msg.textContent = ""; list.innerHTML = ""; return; }
     var y0 = EVENTS[0][E_Y], y1 = EVENTS[EVENTS.length - 1][E_Y], yl = function (v) { return v < 0 ? fmt(-v) + T(" BC", " CC") : v < 1000 ? T("AD " + v, v + " OC") : String(v); };
+    /* there is no year 0 between 1 BC and AD 1 (review list 6, no. 121) */
+    if (y === 0) {
+      msg.textContent = T("There is no year 0: the years go from 1 BC straight to AD 1. Try 1 BC or AD 1.", "Does dim blwyddyn 0: mae’r blynyddoedd yn mynd o 1 CC yn syth i 1 OC. Rhowch gynnig ar 1 CC neu 1 OC.");
+      list.innerHTML = ""; return;
+    }
     if (y !== null && (y < y0 || y > y1)) {
       /* a year outside the timeline: say so, rather than jump to the nearest event (outside recheck, 8 Dec 2026) */
       msg.textContent = T("The timeline runs from " + yl(y0) + " to " + yl(y1) + ", so " + yl(y) + " is outside it. Try a year in between.",
@@ -1217,7 +1245,9 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     card.querySelector(".kg-desc").textContent = T(K.nEn, K.nCy);
     card.querySelector(".kg-legend").innerHTML = K.groups.map(function (g) { var u = (D.KGLINK || {})[g[0]], n = esc(T(g[0], g[1])); return '<li style="--k:' + g[2] + '"><i></i>' + (u ? '<a href="' + u + '">' + n + "</a>" : n) + "</li>"; }).join("");
   }
-  function kgYear(k) { return k.id === "today" ? T("Now", "Nawr") : k.id.replace("c", ""); }
+  /* the slider shows the stage's own year: c1536 is the shires of the 1535 Act, as its title and Maps Through Time say (review list 6, no. 112) */
+  var KG_SHOW = { c1536: "1535" };
+  function kgYear(k) { return k.id === "today" ? T("Now", "Nawr") : KG_SHOW[k.id] || k.id.replace("c", ""); }
   function kgFill(v) { var w = document.querySelector(".kg-slide"); if (w) w.style.setProperty("--f", (v / (D.KINGDOMS.length - 1)).toFixed(4)); }
   function kgGo(n) {
     n = Math.max(0, Math.min(D.KINGDOMS.length - 1, n));
@@ -1274,6 +1304,10 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     });
     $("#kg-prev").onclick = function () { kgGo(kgStage - 1); };
     $("#kg-next").onclick = function () { kgGo(kgStage + 1); };
+    /* reaching into the legend (focus, a touch or a press on one of its links) pauses the playing map, so a link never
+       changes under the reader; Play starts it again (review list 6, no. 114) */
+    var leg = card.querySelector(".kg-legend");
+    if (leg) ["focusin", "pointerdown"].forEach(function (t) { leg.addEventListener(t, function () { if (kgTimer) { kgStop(); renderKg(); } }); });
     $("#kg-play").onclick = function () {
       if (kgTimer) { kgStop(); renderKg(); return; }
       kgStage = kgStage >= N - 1 ? 0 : kgStage + 1;
@@ -1313,8 +1347,8 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
   try { var qf = new URLSearchParams(location.search).get("field"); if (qf && (qf === "first" || (D.PFIELDS || []).some(function (f) { return f[0] === qf; }))) pField = qf; } catch (e) {}
   /* Search these people (outside review, 19 Nov 2026): part of a name, in English or Welsh, accents optional; kept in the
      address (?q=) so it is still there on coming back from a biography, and on the other language's page */
-  var pQ = "", fold = function (x) { return String(x || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase(); };
-  function nameOk(p) { if (!pQ) return true; var q = fold(pQ).trim(); return !q || (fold(p[3]) + " | " + fold(p[4])).indexOf(q) >= 0; }
+  var pQ = "", pFold = function (x) { return String(x || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[’'`]/g, ""); };
+  function nameOk(p) { if (!pQ) return true; var q = pFold(pQ).trim(); return !q || (pFold(p[3]) + " | " + pFold(p[4])).indexOf(q) >= 0; }
   (function () {
     var qi = document.getElementById("people-q"); if (!qi) return;
     try { pQ = new URLSearchParams(location.search).get("q") || ""; } catch (e) {}
@@ -1335,7 +1369,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
   function fieldOk(p) { return pField === "all" || (pField === "first" ? !!(D.PFIRST || {})[p[0]] : ((D.PFIELD || {})[p[0]] === pField || ((D.PEXTRA || {})[p[0]] || []).indexOf(pField) >= 0)); }
   function fieldChips() {
     var el = $("#people-field"); if (!el || !D.PFIELDS) return;
-    var fc = {}, nf = 0; PEOPLE.forEach(function (p) { if (pEra !== "all" && p[1] !== pEra) return; var f = D.PFIELD[p[0]]; fc[f] = (fc[f] || 0) + 1; ((D.PEXTRA || {})[p[0]] || []).forEach(function (x) { fc[x] = (fc[x] || 0) + 1; }); if (D.PFIRST[p[0]]) nf++; });
+    var fc = {}, nf = 0; PEOPLE.forEach(function (p) { if ((pEra !== "all" && p[1] !== pEra) || !nameOk(p)) return; var f = D.PFIELD[p[0]]; fc[f] = (fc[f] || 0) + 1; ((D.PEXTRA || {})[p[0]] || []).forEach(function (x) { fc[x] = (fc[x] || 0) + 1; }); if (D.PFIRST[p[0]]) nf++; });
     el.innerHTML = '<button type="button" class="chip" data-v="all" aria-pressed="' + (pField === "all") + '">' + T("Every field", "Pob maes") + "</button>" +
       '<button type="button" class="chip star" data-v="first" aria-pressed="' + (pField === "first") + '">★ ' + T("Firsts", "Y cyntaf") + ' <span style="opacity:.7">' + nf + "</span></button>" +
       D.PFIELDS.filter(function (f) { return fc[f[0]] || f[0] === pField; }).map(function (f) { return '<button type="button" class="chip" data-v="' + f[0] + '" aria-pressed="' + (pField === f[0]) + '">' + esc(T(f[1], f[2])) + ' <span style="opacity:.7">' + (fc[f[0]] || 0) + "</span></button>"; }).join("");
@@ -1343,9 +1377,13 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
   }
   function initials(n) { var w = n.replace(/\b(ap|ab|ferch|the|of|yr|y)\b/gi, " ").trim().split(/\s+/); return (w[0].charAt(0) + (w.length > 1 ? w[w.length - 1].charAt(0) : "")).toUpperCase(); }
   function renderPeople() {
-    var counts = {}; PEOPLE.forEach(function (p) { counts[p[1]] = (counts[p[1]] || 0) + 1; });
+    /* each count says how many the button would show with the other choices kept: the age counts follow the field and the
+       name typed, the field counts the age and the name (review list 7, no. 145); a chip that had the focus keeps it (no. 156) */
+    var fe = document.activeElement, fRow = fe && fe.classList && fe.classList.contains("chip") && fe.parentNode, fV = fRow && fe.dataset.v, fId = fRow && fRow.id;
+    var counts = {}; PEOPLE.forEach(function (p) { if (fieldOk(p) && nameOk(p)) counts[p[1]] = (counts[p[1]] || 0) + 1; });
     chips($("#people-filter"), pEra, function (v) { pEra = v; renderPeople(); }, counts);
     fieldChips();
+    if (fId === "people-filter" || fId === "people-field") { var back = document.querySelector("#" + fId + ' .chip[data-v="' + fV + '"]'); if (back) back.focus({ preventScroll: true }); }
     var list = PEOPLE.filter(function (p) { return (pEra === "all" || p[1] === pEra) && fieldOk(p) && nameOk(p); }), total = list.length;
     var short = pEra === "all" && pField === "all" && !pAll && !pQ.trim();
     var key = pEra + "|" + pField + "|" + pQ.trim(); if (key !== pKey) { pKey = key; pLimit = pStep; }
@@ -1368,7 +1406,15 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
       return '<article class="plaque wl-card" data-era="' + p[1] + '"><div class="top-row"><span class="ava" aria-hidden="true">' + initials(p[3]) + (ph ? '<img src="' + ph + '" alt="" width="96" height="96" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">' : "") + '</span><div><span class="dates">' + esc(T(p[2], (D.PDCY || {})[p[0]] || p[2])) + "</span><h3>" + esc(name) + '</h3></div></div><span class="epi">' + esc(T(p[5], p[6])) + (other !== name ? " · " + esc(other) : "") + "</span>" + ((D.PFIRST || {})[p[0]] ? '<span class="first-tag">★ ' + esc(T(D.PFIRST[p[0]][1], D.PFIRST[p[0]][2])) + "</span>" : "") + eviTag((D.PEVK || {})[p[0]] || "r", D.PSRC && D.PSRC[p[0]]) + "<p>" + esc(T(p[7], p[8])) + '</p><a class="wl" href="' + link + '">' + esc(name) + "</a></article>";
     }).join("");
   }
-  $("#people-more").onclick = function () { if (P_PAGE) { pLimit += pStep; renderPeople(); return; } pAll = !pAll; renderPeople(); if (!pAll) goTo($("#people")); };
+  $("#people-more").onclick = function () {
+    if (P_PAGE) {
+      /* the focus goes to the first person just added, and the count is read out, so keyboard users don't skip them (review list 3, no. 52) */
+      var n0 = $$("#people-grid article").length; pLimit += pStep; renderPeople();
+      var arts = $$("#people-grid article"), f = arts[n0] && arts[n0].querySelector("a[href]");
+      if (f) f.focus();
+      var c = $("#people-count"); if (c) { c.setAttribute("role", "status"); c.textContent = c.textContent + " · " + T((arts.length - n0) + " more shown", (arts.length - n0) + " arall yn y golwg"); }
+      return;
+    } pAll = !pAll; renderPeople(); if (!pAll) goTo($("#people")); };
 
   /* ---------- Did you know? + daily streak ---------- */
   var factI = dayNo() % D.FACTS.length;  /* a new fact each day; Another gives the next */
@@ -1446,7 +1492,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     html += r.words.map(function (w) {
       return '<div class="dec-word">' + w.map(function (p) {
         var l = P.label(p, cy), eng = l.kind === "e" || l.kind === "n";
-        return '<div class="part' + (l.kind === "u" ? " unk" : eng ? " eng" : "") + '" style="--i:' + (i++) + '"><b>' + esc(l.t) + "</b><span>" + (eng ? "<em>" + T("English", "Saesneg") + ":</em> " : "") + esc(l.mean) + "</span>" + (l.note ? "<small>" + esc(l.note) + "</small>" : "") + "</div>";
+        return '<div class="part' + (l.kind === "u" ? " unk" : eng ? " eng" : "") + '" style="--i:' + (i++) + '"><b>' + esc(l.t) + "</b><span>" + (l.kind === "e" ? "<em>" + T("English", "Saesneg") + ":</em> " : "") + esc(l.mean) + "</span>" + (l.note ? "<small>" + esc(l.note) + "</small>" : "") + "</div>";
       }).join("") + "</div>";
     }).join("");
     out.innerHTML = html || '<p style="color:var(--muted)">' + T("Type a Welsh place name above.", "Teipiwch enw lle uchod.") + "</p>";
@@ -1548,15 +1594,15 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
       var nm = [p[3], p[4]].filter(Boolean), stop = { saint: 1, sant: 1, king: 1, brenin: 1, prince: 1, tywysog: 1, lady: 1, lord: 1, the: 1, and: 1, ferch: 1, sir: 1, syr: 1, wales: 1, cymru: 1, great: 1, fawr: 1 };
       nm.forEach(function (n) { String(n).split(/[\s,()]+/).forEach(function (w) { w = w.replace(/[’'.]+$/, ""); if (w.length >= 4 && !stop[w.toLowerCase()] && nm.indexOf(w) < 0) nm.push(w); }); });
       var blankNm = function (t) { nm.sort(function (a, b) { return b.length - a.length; }).forEach(function (n) { t = t.replace(new RegExp("(^|[^\\p{L}])" + esc(n).replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "(?![\\p{L}])", "gu"), "$1____"); }); return t; };
-      ctx = blankNm(esc(T(p[2], (D.PDCY || {})[p[0]] || p[2]))) + " · " + esc(T(p[7], p[8]));   /* Welsh dates on the Welsh quiz (site check, 27 Nov 2026) */
+      ctx = esc(T(p[2], (D.PDCY || {})[p[0]] || p[2])) + " · " + blankNm(esc(T(p[7], p[8])));  /* the name is blanked in the description, where it was giving the answer away (review list 5, no. 62) */   /* Welsh dates on the Welsh quiz (site check, 27 Nov 2026) */
       labels = q.opts.map(function (i) { return T(PEOPLE[i][3], PEOPLE[i][4]); });
     }
-    box.innerHTML = '<div class="q-top"><span>' + T("Question", "Cwestiwn") + " " + (Q.i + 1) + " / " + Q.qs.length + "</span> <span>" + T("Score", "Sgôr") + " " + Q.score + '</span></div><div class="q-bar"><i style="width:' + (Q.i / Q.qs.length * 100) + '%"></i></div>' +
+    box.innerHTML = '<div class="q-top"><span>' + T("Question", "Cwestiwn") + " " + (Q.i + 1) + " / " + Q.qs.length + "</span> <span class=\"q-score\">" + T("Score", "Sgôr") + " " + Q.score + '</span></div><div class="q-bar"><i style="width:' + (Q.i / Q.qs.length * 100) + '%"></i></div>' +
       "<h2>" + head + '</h2><p class="q-ctx">' + ctx + '</p><div class="answers">' + labels.map(function (l, i) { return '<button type="button" data-a="' + i + '">' + esc(l) + "</button>"; }).join("") + '</div><p class="q-fb" id="q-fb" aria-live="polite"></p><p><button type="button" class="btn" id="q-next" hidden>' + (Q.i === Q.qs.length - 1 ? T("See my score", "Gweld fy sgôr") : T("Next question", "Cwestiwn nesaf")) + " →</button></p>";
     $$(".answers button", box).forEach(function (b) {
       b.onclick = function () {
         var a = +b.dataset.a, ok = a === q.ans;
-        if (ok) Q.score++;
+        if (ok) { Q.score++; var qs = $(".q-score", box); if (qs) qs.textContent = T("Score", "Sgôr") + " " + Q.score; }   /* the score shown goes up at once (review list 7, no. 158) */
         $$(".answers button", box).forEach(function (x, i) { x.disabled = true; if (i === q.ans) x.classList.add("right"); else if (i === a) x.classList.add("wrong"); });
         var right = labels[q.ans], learn;
         // a line to take away, and the page that tells the rest (site audit, November 2026)
@@ -1747,7 +1793,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     $$(".g-card", box).forEach(function (b) {
       b.onclick = function () {
         var i = +b.dataset.i, n = r.order.indexOf(i);
-        if (n >= 0) r.order = r.order.slice(0, n); else r.order.push(i);
+        if (n >= 0) r.order.splice(n, 1); else r.order.push(i);   /* tapping a picked card takes back only that one, the later picks move up (review list 4, no. 84) */
         renderGame(); var f = $('.g-card[data-i="' + i + '"]', box); if (f) f.focus();
       };
     });

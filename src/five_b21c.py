@@ -498,8 +498,7 @@ ADD["person:emlyn-williams"] = dict(
         "1951 and toured with it from the early 1950s, alone on the stage with the words of Dickens.[[cite:g54-nypl-emwi]] "
         "In 1983 the show was filmed as Emlyn Williams as Charles "
         "Dickens.[[cite:pm-emwi-nlw]]",
-        "His friends, his plays and his readings tied the theatres of London and New York together, and his papers are "
-        "kept today in the New York Public Library.[[cite:g54-nypl-emwi,pm-emwi-nlw]]",
+        "His friends, his plays and his readings tied the theatres of London and New York together.[[cite:g54-nypl-emwi,pm-emwi-nlw]]",
         "Yet the heart of his story stayed in Flintshire. The boy who spoke only Cymraeg when he first went to school, "
         "and whose teacher saw what he might become, gave the world The Corn Is Green, and in turn opened the stage to "
         "the young Burton and Baker. The road Miss Cooke opened for him, he opened for others.[[cite:pm-emwi-nlw,pm-rbur-dwb,pm-sbak-dwb]]",
@@ -507,7 +506,7 @@ ADD["person:emlyn-williams"] = dict(
     cy=[
         "## Comedi Gymreig a dau actor ifanc",
         "Adroddai dau lyfr atgofion Emlyn hanes y bachgen a gafodd ei ffordd allan o Fostyn, a thrwy ei oes cadwodd ei "
-        "lygad yn agored am eraill tebyg iddo. Daeth yr arwydd eglurach o hynny yn 1944, gyda’i gomedi The Druid’s Rest.[[cite:pm-sbak-dwb]]",
+        "lygad yn agored am eraill tebyg iddo. Daeth yr arwydd egluraf o hynny yn 1944, gyda’i gomedi The Druid’s Rest.[[cite:pm-sbak-dwb]]",
         "Roedd Emlyn Williams eisoes wedi sylwi ar Richard Burton, mab y glöwr o Bont-rhyd-y-fen, a rhoddodd ran iddo yn "
         "The Druid’s Rest. Dyna ymddangosiad cyntaf Burton ar lwyfan.[[cite:pm-rbur-dwb]] Rhoddodd yr un ddrama ran "
         "gyntaf ar lwyfan i fachgen arall o’r maes glo, Stanley Baker o Lynrhedynog. "
@@ -517,7 +516,7 @@ ADD["person:emlyn-williams"] = dict(
         "Dolwyn.[[cite:pm-rbur-dwb]]",
         "Wrth wneud y ffilm honno y cyfarfu Burton â’r actores ifanc o Gymru Sybil Williams, a briododd yn 1949, a dwy "
         "flynedd yn ddiweddarach, yn Stratford yn haf 1951, disgleiriodd fel y Tywysog Hal ac fel y Brenin Harri V.[[cite:pm-rbur-dwb]]",
-        "## Dramâu blynyddoedd y rhyfel a wedyn",
+        "## Dramâu blynyddoedd y rhyfel ac wedyn",
         "Dechreuodd ei yrfa ar y llwyfan gydag actio gymaint ag ysgrifennu, ac ymhlith ei rannau cynnar yn Llundain roedd "
         "rhan yn The Frightened Lady.[[cite:pm-emwi-nlw]] Ni orffwysodd ei ysgrifbin wedi The Corn Is Green. Ysgrifennodd a chynhyrchodd The Wind of Heaven yn 1945 ac "
         "Accolade yn 1951, a bu’n gweithio ar y llwyfan yn Llundain, Efrog Newydd a mannau eraill.[[cite:pm-emwi-nlw]]",
@@ -535,8 +534,7 @@ ADD["person:emlyn-williams"] = dict(
         "bu ar daith gyda hi o ddechrau’r 1950au, ar ei ben ei hun ar y llwyfan gyda geiriau Dickens.[[cite:g54-nypl-emwi]] "
         "Yn 1983 ffilmiwyd y sioe fel Emlyn Williams as Charles "
         "Dickens.[[cite:pm-emwi-nlw]]",
-        "Clymodd ei gyfeillion, ei ddramâu a’i ddarlleniadau theatrau Llundain ac Efrog Newydd ynghyd, a chedwir ei "
-        "bapurau heddiw yn Llyfrgell Gyhoeddus Efrog Newydd.[[cite:g54-nypl-emwi,pm-emwi-nlw]]",
+        "Clymodd ei gyfeillion, ei ddramâu a’i ddarlleniadau theatrau Llundain ac Efrog Newydd ynghyd.[[cite:g54-nypl-emwi,pm-emwi-nlw]]",
         "Ac eto arhosodd calon ei stori yn sir y Fflint. Rhoddodd y bachgen nad oedd ganddo ond Cymraeg pan aeth i’r "
         "ysgol gyntaf, ac y gwelodd ei athrawes beth y gallai fod, The Corn Is Green i’r byd, ac yn ei dro agorodd y "
         "llwyfan i’r Burton a’r Baker ifanc. Y ffordd a agorodd Miss Cooke iddo ef, fe’i hagorodd i eraill.[[cite:pm-emwi-nlw,pm-rbur-dwb,pm-sbak-dwb]]",

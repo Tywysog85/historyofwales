@@ -24,8 +24,17 @@
 
   /* ---------- this device: one go a week, the nickname, and a random code for the leaderboard ---------- */
   var KEY = "hc-weekly";
-  function load() { try { var s = JSON.parse(localStorage.getItem(KEY) || "{}"); s.w = s.w || {}; return s; } catch (e) { return { w: {} }; } }
-  function save(s) { try { localStorage.setItem(KEY, JSON.stringify(s)); } catch (e) {} }
+  /* when the browser won't keep anything (storage blocked or full), the go is kept in memory for this visit instead of being
+     wiped at each answer, the reader is told once, and the leaderboard is never sent a score without this device's code (review list 8, no. 169) */
+  var MEM = null, told = false;
+  function noStore() {
+    if (told) return; told = true;
+    var n = d.createElement("p"); n.className = "wq-sub wq-nostore"; n.setAttribute("role", "status");
+    n.textContent = T("This browser isn’t letting the site save anything, so your answers are kept only while this page is open.", "Dydy’r porwr hwn ddim yn gadael i’r wefan gadw dim, felly dim ond tra bo’r dudalen hon ar agor y cedwir eich atebion.");
+    root.parentNode.insertBefore(n, root);
+  }
+  function load() { if (MEM) return MEM; try { var s = JSON.parse(localStorage.getItem(KEY) || "{}"); s.w = s.w || {}; return s; } catch (e) { MEM = { w: {} }; noStore(); return MEM; } }
+  function save(s) { try { localStorage.setItem(KEY, JSON.stringify(s)); } catch (e) { MEM = s; noStore(); } }
   var S = load();
   if (!S.pid) { S.pid = (crypto && crypto.getRandomValues ? Array.prototype.map.call(crypto.getRandomValues(new Uint8Array(12)), function (b) { return ("0" + b.toString(16)).slice(-2); }).join("") : String(Math.random()).slice(2) + Date.now()); save(S); }
 
@@ -69,7 +78,12 @@
     var k = have[have.length - 1][0];
     if (k !== THIS) THIS = k;   /* a clock that is wrong, or a week not yet published: the newest there is */
     return get("quiz/" + k + ".json");
-  }).then(function (w) { WEEK = w; start(); renderPast(); }).catch(function () {
+  }).then(function (w) {
+    WEEK = w; start(); renderPast();
+    /* a shared practice link (#practice-2026-12-07) opens that week's quiz to practise (no. 118) */
+    var m = /^#practice-(\d{4}-\d{2}-\d{2})$/.exec(location.hash), pb = m && past.querySelector('button[data-wk="' + m[1] + '"]');
+    if (pb) { pb.click(); try { root.scrollIntoView({ block: "start" }); } catch (e) {} }
+  }).catch(function () {
     root.innerHTML = '<p class="wq-msg">' + T("The quiz could not be loaded. Check your connection and try again.", "Methwyd llwytho’r cwis. Gwiriwch eich cysylltiad a rhowch gynnig arall arni.") +
       ' <button type="button" class="btn wq-retry">' + T("Try again", "Rhoi cynnig arall") + "</button></p>";
     var rb = root.querySelector(".wq-retry"); if (rb) rb.onclick = init;
@@ -91,7 +105,7 @@
        the go is finished and kept, not lost and not started again */
     if (S.cur && S.cur.wk === WEEK.wk && S.cur.ans && S.cur.ans.length >= WEEK.qs.length) {
       var fa = S.cur.ans.slice(0, WEEK.qs.length), fsc = scoreOf(WEEK, fa);
-      S = load(); S.w[WEEK.wk] = { ans: fa, secs: Math.round(+S.cur.secs || 0), score: fsc, done: true }; delete S.cur; save(S);
+      S = load(); if (!(S.w[WEEK.wk] && S.w[WEEK.wk].done)) S.w[WEEK.wk] = { ans: fa, secs: Math.round(+((S.cur || {}).secs) || 0), score: fsc, done: true }; delete S.cur; save(S);   /* no. 135 */
       if (window.HC) { HC.flag("weekly"); if (fsc === 10) HC.flag("weekly10"); }
       count("weekly-score-" + fsc);
       return results();
@@ -130,7 +144,22 @@
       (q.t ? '<p class="wq-t">' + esc(L(q.t)) + "</p>" : "") + (q.c ? '<p class="wq-c">' + esc(L(q.c)) + "</p>" : "") +
       '<div class="answers wq-ans">' + q.o.map(function (o, i) { return '<button type="button" data-a="' + i + '">' + esc(L(o)) + "</button>"; }).join("") + "</div>" +
       '<div class="wq-fb" aria-live="polite"></div></div>';
+    /* a photo question's clock starts when the photo is on screen, not while it downloads; if it fails, its description
+       shows in words with Try again, and the clock starts then (review list 6, no. 95) */
     G.t0 = performance.now();
+    var im = root.querySelector(".wq-ph img");
+    if (im && !(im.complete && im.naturalWidth)) {
+      G.t0 = null;
+      var go = function () { if (G.t0 == null) G.t0 = performance.now(); };
+      im.addEventListener("load", go);
+      im.addEventListener("error", function () {
+        go();
+        var f = im.closest(".wq-ph"), m = document.createElement("p"); m.className = "wq-phfail"; m.setAttribute("role", "status");
+        m.innerHTML = T("The photo could not load. It shows: ", "Nid oedd modd llwytho’r llun. Mae’n dangos: ") + esc(im.alt) + ' <button type="button" class="btn ghost">' + T("Try again", "Rhoi cynnig arall") + "</button>";
+        m.querySelector("button").onclick = function () { m.remove(); var u = im.src; im.src = ""; im.src = u; };
+        f.insertBefore(m, f.firstChild);
+      });
+    }
     var bs = root.querySelectorAll(".wq-ans button");
     Array.prototype.forEach.call(bs, function (b) { b.onclick = function () { answer(+b.dataset.a); }; });
     /* the question first, then the choices: keyboard and screen-reader users hear it before the answers (audit, 11 Dec 2026) */
@@ -139,9 +168,11 @@
   }
   function answer(a) {
     var q = G.w.qs[G.i], ok = a === q.a;
-    G.secs += (performance.now() - G.t0) / 1000;
+    G.secs += G.t0 == null ? 0 : (performance.now() - G.t0) / 1000;
     G.ans.push(a);
-    if (!PRACTICE) { S = load(); S.cur = { wk: G.w.wk, ans: G.ans.slice(), secs: G.secs }; save(S); }   /* a reload or a closed tab loses nothing */
+    /* a reload or a closed tab loses nothing; and an older tab never overwrites a go that another tab finished or took further (review list 7, no. 135) */
+    if (!PRACTICE) { S = load(); var oc = S.cur && S.cur.wk === G.w.wk ? S.cur : null;
+      if (!(S.w[G.w.wk] && S.w[G.w.wk].done) && !(oc && oc.ans && oc.ans.length > G.ans.length)) { S.cur = { wk: G.w.wk, ans: G.ans.slice(), secs: G.secs }; save(S); } }
     Array.prototype.forEach.call(root.querySelectorAll(".wq-ans button"), function (x, i) { x.disabled = true; if (i === q.a) x.classList.add("right"); else if (i === a) x.classList.add("wrong"); });
     /* the running score moves as soon as the answer is marked, not on "Next question" (outside audit, 6 Dec 2026) */
     var sn = root.querySelector(".wq-sn"); if (sn) sn.textContent = scoreOf(G.w, G.ans);
@@ -165,15 +196,17 @@
     if (window.HC) { HC.flag("weekly"); if (score === 10) HC.flag("weekly10"); }
     count((PRACTICE ? "weekly-practice-" : "weekly-score-") + score);
     if (PRACTICE) return results(G.w, { ans: G.ans, secs: secs, score: score, done: true });
-    S = load(); S.w[G.w.wk] = { ans: G.ans, secs: secs, score: score, done: true }; delete S.cur; save(S);
+    S = load(); if (!(S.w[G.w.wk] && S.w[G.w.wk].done)) { S.w[G.w.wk] = { ans: G.ans, secs: secs, score: score, done: true }; if (S.cur && S.cur.wk === G.w.wk) delete S.cur; save(S); }   /* no. 135 */
     results();
   }
 
   /* ---------- the result, the share line and the leaderboard ---------- */
   function squares(w, ans) { return ans.map(function (a, i) { return a === w.qs[i].a ? "🟩" : "🟥"; }).join(""); }
   function untilMonday() {
-    var now = new Date(), next = parse(THIS); next.setDate(next.getDate() + 7);
-    var h = Math.max(1, Math.round((next - now) / 36e5));
+    /* midnight in the UK at the start of next Monday, whatever the reader's own time zone (GMT or BST; outside review, Ifan 22 Dec 2026) */
+    var p = THIS.split("-"), t = Date.UTC(+p[0], +p[1] - 1, +p[2] + 7);
+    try { var hr = +new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/London", hour: "2-digit", hourCycle: "h23" }).format(new Date(t)); if (hr) t -= hr * 36e5; } catch (e) {}
+    var h = Math.max(1, Math.round((t - Date.now()) / 36e5));
     return h >= 48 ? T("in " + Math.round(h / 24) + " days", "ymhen " + Math.round(h / 24) + " diwrnod") : T("in " + h + " hours", "ymhen " + h + " awr");
   }
   function results(w, st) {
@@ -189,21 +222,24 @@
       (practice ? ' <button type="button" class="btn wq-back">' + T("Back to this week", "Yn ôl i’r wythnos hon") + "</button>" : "") + "</p>" +
       (!practice ? '<p class="wq-next-week">' + T("A new quiz comes out every Monday morning, the next one ", "Daw cwis newydd bob bore Llun, a’r nesaf ") + untilMonday() + ".</p>" : "") +
       (!practice && LB ? '<div class="wq-join"></div>' : "") + "</div>" + review(w, st.ans);
-    root.querySelector(".wq-share").onclick = function () { share(w, st, this); };
+    root.querySelector(".wq-share").onclick = function () { share(w, st, this, practice); };
     var bk = root.querySelector(".wq-back"); if (bk) bk.onclick = function () { start(); renderPast(); };
     if (!practice && LB) { joinForm(w, st); showBoard(w.wk, st); } else if (!practice) board.hidden = true;
   }
   function review(w, ans) {
     return '<div class="wq-review"><h3 class="sub-h">' + T("Your answers", "Eich atebion") + '</h3><ol>' + w.qs.map(function (q, i) {
       var ok = ans[i] === q.a, label = L(q.t) || L(q.h);
-      return '<li class="' + (ok ? "ok" : "no") + (q.l ? " wl-card" : "") + '"><span class="m" aria-hidden="true">' + (ok ? "✓" : "✗") + '</span><div><p class="q">' + esc(label) + "</p><p>" +
-        (ok ? "" : T("You said ", "Dywedoch ") + "<s>" + esc(L(q.o[ans[i]])) + "</s> · ") + "<b>" + esc(L(q.o[q.a])) + "</b></p></div>" +
+      /* the review shows the photo question's picture and the explanation too, not only the question (review list 7, no. 159) */
+      var ph = q.ph ? '<img class="wq-rph" src="' + esc(q.ph) + '" alt="' + esc(q.alt ? L(q.alt) : T("The photograph in this question", "Y llun yn y cwestiwn hwn")) + '" loading="lazy" decoding="async">' : "";
+      return '<li class="' + (ok ? "ok" : "no") + (q.l ? " wl-card" : "") + '"><span class="m" aria-hidden="true">' + (ok ? "✓" : "✗") + '</span><div>' + ph + '<p class="q">' + esc(label) + "</p><p>" +
+        (ok ? "" : T("You said ", "Dywedoch ") + "<s>" + esc(L(q.o[ans[i]])) + "</s> · ") + "<b>" + esc(L(q.o[q.a])) + "</b></p>" + (q.x ? '<p class="wq-rx">' + esc(L(q.x)) + "</p>" : "") + "</div>" +
         (q.l ? '<a class="wl" href="' + esc(q.l) + '">' + esc(L(q.o[q.a])) + "</a>" : "") + "</li>";
     }).join("") + "</ol></div>";
   }
-  function share(w, st, btn) {
-    var url = location.origin + (window.hcRoute ? window.hcRoute("weekly-quiz.html") : "/weekly-quiz.html");
-    var txt = T("History of Wales weekly quiz, week ", "Cwis yr wythnos Hanes Cymru, wythnos ") + w.n + ": " + st.score + "/10 " + T("in ", "mewn ") + clock(st.secs) + "\n" + squares(w, st.ans) + "\n";
+  function share(w, st, btn, practice) {
+    /* a practice go says so, and its link opens that same past quiz (review list 6, no. 118) */
+    var url = location.origin + (window.hcRoute ? window.hcRoute("weekly-quiz.html") : "/weekly-quiz.html") + (practice ? "#practice-" + w.wk : "");
+    var txt = (practice ? T("History of Wales weekly quiz, practice on week ", "Cwis yr wythnos Hanes Cymru, ymarfer ar wythnos ") : T("History of Wales weekly quiz, week ", "Cwis yr wythnos Hanes Cymru, wythnos ")) + w.n + ": " + st.score + "/10 " + T("in ", "mewn ") + clock(st.secs) + "\n" + squares(w, st.ans) + "\n";
     var copy = function () {
       try {
         navigator.clipboard.writeText(txt + url).then(function () { var o = btn.textContent; btn.textContent = T("Copied, ready to paste", "Wedi copïo, yn barod i’w ludo"); setTimeout(function () { btn.textContent = o; }, 2200); },
@@ -229,6 +265,7 @@
       ev.preventDefault();
       var nick = f.nick.value.trim().replace(/\s+/g, " ");
       if (!nickOk(nick)) { err.textContent = T("Use 2 to 24 letters or numbers, with no web or email address.", "Defnyddiwch 2 i 24 llythyren neu rif, heb gyfeiriad gwe nac e-bost."); f.nick.focus(); return; }
+      if (!S.pid) { err.textContent = T("Your score can’t be added from this browser just now.", "Does dim modd ychwanegu eich sgôr o’r porwr hwn ar hyn o bryd."); return; }
       var btn = f.querySelector("button"); btn.disabled = true; err.textContent = "";
       fetch(LB + "/score", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ week: w.wk, pid: S.pid, nick: nick, ans: st.ans, secs: st.secs }) })
         .then(function (res) { return res.json().catch(function () { return {}; }).then(function (j) { return { ok: res.ok, j: j || {} }; }); }).then(function (o) {
@@ -249,7 +286,14 @@
   }
   function showBoard(wk, st) {
     if (!LB) { board.hidden = true; return; }
-    get(LB + "/board?week=" + encodeURIComponent(wk) + "&pid=" + encodeURIComponent(S.pid)).then(function (r) { drawBoard(wk, r, st); }).catch(function () { board.hidden = true; });
+    get(LB + "/board?week=" + encodeURIComponent(wk) + "&pid=" + encodeURIComponent(S.pid)).then(function (r) { drawBoard(wk, r, st); }).catch(function () {
+      /* the board could not be fetched: say so, with a button that only fetches it again (it never sends the score) (review list 7, no. 160) */
+      board.innerHTML = '<h2 class="sub-h">' + T("This week’s leaderboard", "Tabl yr wythnos hon") + '</h2><p class="wq-sub" role="status">' +
+        T("The leaderboard can’t be reached just now. Your result is safe on this device.", "Does dim modd cyrraedd y tabl ar hyn o bryd. Mae eich canlyniad yn ddiogel ar y ddyfais hon.") +
+        ' <button type="button" class="btn" data-lb-again>' + T("Reload leaderboard", "Ail-lwytho’r tabl") + "</button></p>";
+      board.hidden = false;
+      board.querySelector("[data-lb-again]").onclick = function () { this.disabled = true; showBoard(wk, st); };
+    });
   }
   function ordinal(n) { if (cy()) return String(n); var s = ["th", "st", "nd", "rd"], v = n % 100; return n + (s[(v - 20) % 10] || s[v] || s[0]); }
   function drawBoard(wk, r, st) {
@@ -272,6 +316,7 @@
   }
 
   /* ---------- past weeks, for practice ---------- */
+  var pastReq = 0;   // the latest past week asked for
   function renderPast() {
     var olds = INDEX.filter(function (w) { return w[0] < THIS; }).reverse();
     if (!olds.length) { past.hidden = true; return; }
@@ -279,7 +324,18 @@
       olds.map(function (w) { var st = S.w[w[0]]; return '<li><button type="button" data-wk="' + w[0] + '"><b>' + T("Week ", "Wythnos ") + w[1] + "</b><span>" + esc(weekLabel(w[0])) + "</span>" + (st && st.done ? "<i>" + st.score + "/10</i>" : "") + "</button></li>"; }).join("") + "</ul>";
     past.hidden = false;
     Array.prototype.forEach.call(past.querySelectorAll("button[data-wk]"), function (b) {
-      b.onclick = function () { get("quiz/" + b.dataset.wk + ".json").then(function (w) { begin(true, w); }); };
+      /* loading shows on the button; a failure says so with Try again; only the week picked last opens, however the downloads finish (outside review, Ifan 22 Dec 2026) */
+      b.onclick = function () {
+        var my = ++pastReq, msg = past.querySelector(".wq-past-msg"), done = function () { b.disabled = false; b.removeAttribute("aria-busy"); var l = b.querySelector(".wq-ld"); if (l) l.remove(); };
+        if (msg) msg.remove();
+        b.setAttribute("aria-busy", "true"); b.disabled = true; b.insertAdjacentHTML("beforeend", '<em class="wq-ld"> ' + T("Loading…", "Yn llwytho…") + "</em>");
+        get("quiz/" + b.dataset.wk + ".json").then(function (w) { done(); if (my === pastReq) begin(true, w); }, function () {
+          done(); if (my !== pastReq) return;
+          var p = document.createElement("p"); p.className = "wq-past-msg"; p.setAttribute("role", "alert");
+          p.innerHTML = T("That week’s quiz couldn’t load just now.", "Nid oedd cwis yr wythnos honno’n gallu llwytho ar hyn o bryd.") + ' <button type="button" class="btn">' + T("Try again", "Rhoi cynnig arall") + "</button>";
+          b.closest("li").appendChild(p); p.querySelector("button").onclick = function () { p.remove(); b.click(); };
+        });
+      };
     });
   }
 })();

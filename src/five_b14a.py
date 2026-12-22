@@ -336,7 +336,7 @@ ADD["person:gruffudd-ab-yr-ynad-coch"] = dict(
         "overwhelmed. Llywelyn refused an English estate worth £1,000 a year that was offered to end the war.[[cite:g05-lloyd-1282]] "
         "In November he went south to the highlands of Builth, to draw the king’s strength away from Gwynedd.[[cite:bt-irfon-lloyd]]",
         "## The Killing of the Eighteen",
-        "It seems likely that Llywelyn died with only a few men about him, some distance from the fighting, and Gruffudd’s "
+        "Betrayed near Builth, Llywelyn fell with only a few men about him, away from the main fighting, and Gruffudd’s "
         "elegy speaks of ‘the killing of the eighteen’. The earliest record of his death, sent to the king by Roger "
         "Lestrange, dates it to the Friday after the feast of St Nicholas, which was 11 December.[[cite:g05-stephenson]] His "
         "body was buried in the abbey of Cwm Hir.[[cite:bt-irfon-lloyd]] With no heir to carry on, Lloyd wrote, his followers "
@@ -375,7 +375,7 @@ ADD["person:gruffudd-ab-yr-ynad-coch"] = dict(
         "Gwrthododd Llywelyn ystad yn Lloegr gwerth £1,000 y flwyddyn a gynigiwyd i ddod â’r rhyfel i ben.[[cite:g05-lloyd-1282]] "
         "Ym mis Tachwedd aeth i’r de i ucheldir Buellt, i dynnu nerth y brenin oddi wrth Wynedd.[[cite:bt-irfon-lloyd]]",
         "## Lladd y deunaw",
-        "Mae’n debygol i Lywelyn farw a dim ond ychydig o wŷr o’i gwmpas, beth pellter o’r ymladd, ac mae marwnad Gruffudd "
+        "Wedi’i fradychu ger Llanfair-ym-Muallt, syrthiodd Llywelyn a dim ond ychydig o wŷr o’i gwmpas, draw o’r prif ymladd, ac mae marwnad Gruffudd "
         "yn sôn am ladd y deunaw. Mae’r cofnod cynharaf o’i farwolaeth, a anfonwyd at y brenin gan Roger Lestrange, yn ei "
         "dyddio i’r dydd Gwener wedi gŵyl Sant Nicolas, sef 11 Rhagfyr.[[cite:g05-stephenson]] Claddwyd ei gorff yn abaty Cwm "
         "Hir.[[cite:bt-irfon-lloyd]] Heb etifedd i gario ymlaen, ysgrifennodd Lloyd, teimlai ei ddilynwyr nad oedd dim ar ôl i "
@@ -1259,7 +1259,7 @@ ADD["person:emrys-ap-iwan"] = dict(
     ],
     cy=[
         "## Cymraeg ym mhob ysgol",
-        "Aeth brwydr Emrys ap Iwan dros y Gymraeg ymhellach na’r capeli. Un mlynedd ar hugain wedi ei farw, rhoddodd ymchwiliad y "
+        "Aeth brwydr Emrys ap Iwan dros y Gymraeg ymhellach na’r capeli. Un flynedd ar hugain wedi ei farw, rhoddodd ymchwiliad y "
         "llywodraeth ei hun y clod iddo am ei chychwyn. Ysgrifennodd y pwyllgor adrannol y daeth ei adroddiad, Welsh in "
         "Education and Life, allan yn 1927, mai gan Emrys ap Iwan y daeth y datganiad pendant cyntaf o bryder am esgeuluso’r "
         "Gymraeg. Roedd wedi gwrthwynebu sefydlu achosion Saesneg mewn trefi Cymraeg, ac wedi galw am ddysgu’r Gymraeg yn holl "

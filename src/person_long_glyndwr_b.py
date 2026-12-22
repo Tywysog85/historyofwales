@@ -217,7 +217,7 @@ LONG["gutun-owain"] = dict(
         "## The pupil of Dafydd ab Edmwnd",
         "Gutun was the bardic pupil of Dafydd ab Edmwnd, and he became, like his master, a pencerdd of great skill in the most demanding metres. The earliest copy of the bardic grammar holding the rules that Dafydd laid down at the Carmarthen eisteddfod is in Gutun’s own hand, and his grammar, with his ordering of the cynganeddion and the strict metres, became the basis of the books on Welsh prosody written in the following century.[[cite:pg-gutun-dwb,gl-edmwnd-dwb]]",
         "## The Black Book of Basingwerk",
-        "He was a tireless copyist, and he stayed for a time at the Cistercian abbey of Basingwerk. There he wrote his part of the book now called the Black Book of Basingwerk: a large part of the Welsh history of the kings of Britain and the whole of the chronicle Brenhinedd y Saeson down to 1461. The book is kept today at the National Library of Wales, and its medieval wooden boards still survive.[[cite:pg-gutun-dwb,nlw-basingwerk]]",
+        "He was a tireless copyist, and he stayed for a time at the Cistercian abbey of Basingwerk, the house that gave its name to the book that carries so much of his writing, the Black Book of Basingwerk. His share of it holds much of the Welsh history of the kings of Britain and the whole of the chronicle Brenhinedd y Saeson down to 1461. The book is kept today at the National Library of Wales, and its medieval wooden boards still survive.[[cite:pg-gutun-dwb,nlw-basingwerk]]",
         "## Keeper of all learning",
         "His manuscripts show how wide his learning was. In them are the lives and pedigrees of the saints, religious prose, medicine, astronomy and calendars, Welsh proverbs, the pedigrees of the noble families, and the earliest copy of the Welsh Book of Heraldry. Later genealogists took him as their authority on the families of Gwynedd, Powys and the March, and he was one of the main authorities used by the commission that traced the Welsh descent of King Henry VII.[[cite:pg-gutun-dwb]]",
         "## The poet of Valle Crucis",
@@ -238,7 +238,7 @@ LONG["gutun-owain"] = dict(
         "## Disgybl Dafydd ab Edmwnd",
         "Roedd Gutun yn ddisgybl barddol i Ddafydd ab Edmwnd, a daeth, fel ei athro, yn bencerdd medrus iawn yn y mesurau anoddaf. Mae’r copi cynharaf o’r gramadeg barddol sy’n cynnwys y rheolau a osododd Dafydd yn eisteddfod Caerfyrddin yn llaw Gutun ei hun, a daeth ei ramadeg, gyda’i drefn ar y cynganeddion a’r mesurau caeth, yn sail i’r llyfrau ar gerdd dafod a ysgrifennwyd yn y ganrif ddilynol.[[cite:pg-gutun-dwb,gl-edmwnd-dwb]]",
         "## Llyfr Du Basing",
-        "Roedd yn gopïydd diflino, ac arhosodd am gyfnod yn abaty Sistersaidd Dinas Basing. Yno ysgrifennodd ei ran o’r llyfr a elwir heddiw yn Llyfr Du Basing: rhan helaeth o hanes Cymraeg brenhinoedd Prydain a’r cyfan o’r cronicl Brenhinedd y Saeson hyd 1461. Cedwir y llyfr heddiw yn Llyfrgell Genedlaethol Cymru, ac mae ei gloriau pren canoloesol wedi goroesi o hyd.[[cite:pg-gutun-dwb,nlw-basingwerk]]",
+        "Roedd yn gopïydd diflino, ac arhosodd am gyfnod yn abaty Sistersaidd Dinas Basing, y tŷ a roddodd ei enw i’r llyfr sy’n cario cymaint o’i waith, Llyfr Du Basing. Mae ei gyfran ef yn cynnwys rhan helaeth o hanes Cymraeg brenhinoedd Prydain a’r cyfan o’r cronicl Brenhinedd y Saeson hyd 1461. Cedwir y llyfr heddiw yn Llyfrgell Genedlaethol Cymru, ac mae ei gloriau pren canoloesol wedi goroesi o hyd.[[cite:pg-gutun-dwb,nlw-basingwerk]]",
         "## Ceidwad pob dysg",
         "Mae ei lawysgrifau yn dangos mor eang oedd ei ddysg. Ynddynt ceir bucheddau ac achau’r saint, rhyddiaith grefyddol, meddygaeth, seryddiaeth a chalendrau, diarhebion Cymraeg, achau’r teuluoedd bonheddig, a’r copi cynharaf o’r Llyfr Arfau Cymraeg. Cymerai achwyr diweddarach ef yn awdurdod ar deuluoedd Gwynedd, Powys a’r Mers, ac roedd yn un o’r prif awdurdodau a ddefnyddiwyd gan y comisiwn a olrheiniodd dras Gymreig y Brenin Harri VII.[[cite:pg-gutun-dwb]]",
         "## Bardd Glyn y Groes",
@@ -311,7 +311,7 @@ CITES["pg-lewys-cy"] = src("Wicipedia", "Wicipedia", "Lewys Glyn Cothi", "Welsh 
 
 LONG["lewys-glyn-cothi"] = dict(
     en=[
-        "Lewys Glyn Cothi was one of the greatest poets of fifteenth-century Wales, and about 230 of his poems survive, many of them in his own hand. Few poets spread their praise so widely over Wales, he stood loyally by Jasper Tudor through the Wars of the Roses, and he lived to see Jasper’s nephew Henry Tudor take the crown.[[cite:pg-lewys-dwb]]",
+        "Lewys Glyn Cothi was one of the greatest poets of fifteenth-century Wales, and about 230 of his poems survive, many of them in his own hand. He sang to patrons in every part of Wales, stood loyally by Jasper Tudor through the Wars of the Roses, and he lived to see Jasper’s nephew Henry Tudor take the crown.[[cite:pg-lewys-dwb]]",
         "|| Born | In the forest of Glyn Cothi",
         "|| Also called | Llywelyn y Glyn",
         "|| Hero | Jasper Tudor, earl of Pembroke",
@@ -333,7 +333,7 @@ LONG["lewys-glyn-cothi"] = dict(
         "Towards the end of his life his zeal for Jasper came back to the fore, and prophecy grew stronger in his poetry: tradition says that the Yorkist citizens of Chester threw him out of their city for prophesying that Henry Tudor would take the throne. None of his poems can be dated much later than 1486 or 1487, so he lived to see the prophecy fulfilled, and he died before 1490; by tradition he was buried at Abergwili. In 1837 the Cymmrodorion printed 154 of his poems, and from 1953 the National Library of Wales and the University of Wales Press began to publish his complete works.[[cite:pg-lewys-dwb,g46-chester-lewys]]",
     ],
     cy=[
-        "Roedd Lewys Glyn Cothi yn un o feirdd mwyaf Cymru’r bymthegfed ganrif, ac mae tua 230 o’i gerddi wedi goroesi, llawer ohonynt yn ei law ei hun. Ychydig o feirdd a wasgarodd eu mawl mor eang dros Gymru, safodd yn ffyddlon gyda Siasbar Tudur drwy Ryfeloedd y Rhosynnau, a bu fyw i weld Harri Tudur, nai Siasbar, yn cipio’r goron.[[cite:pg-lewys-dwb]]",
+        "Roedd Lewys Glyn Cothi yn un o feirdd mwyaf Cymru’r bymthegfed ganrif, ac mae tua 230 o’i gerddi wedi goroesi, llawer ohonynt yn ei law ei hun. Canodd i noddwyr ym mhob rhan o Gymru, safodd yn ffyddlon gyda Siasbar Tudur drwy Ryfeloedd y Rhosynnau, a bu fyw i weld Harri Tudur, nai Siasbar, yn cipio’r goron.[[cite:pg-lewys-dwb]]",
         "|| Ganed | Yn fforest Glyn Cothi",
         "|| Enw arall | Llywelyn y Glyn",
         "|| Ei arwr | Siasbar Tudur, iarll Penfro",

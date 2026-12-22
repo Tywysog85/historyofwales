@@ -24,6 +24,7 @@ _COUNCILS = [("Isle of Anglesey", "Ynys Môn", [AN]), ("Gwynedd", "Gwynedd", [CA
              ("Vale of Glamorgan", "Bro Morgannwg", ["Vale of Glamorgan"]), ("Cardiff", "Caerdydd", ["Cardiff"]), ("Rhondda Cynon Taf", "Rhondda Cynon Taf", ["Rhondda Cynon Taf"]),
              ("Merthyr Tydfil", "Merthyr Tudful", ["Merthyr Tydfil"]), ("Caerphilly", "Caerffili", ["Caerphilly"]), ("Blaenau Gwent", "Blaenau Gwent", ["Blaenau Gwent"]),
              ("Torfaen", "Torfaen", ["Torfaen"]), ("Monmouthshire", "Sir Fynwy", ["Monmouthshire"]), ("Newport", "Casnewydd", ["Newport"])]
+MODERN[1]["numbered"] = True
 MODERN[1]["groups"] = [[en, cy, _C[i % len(_C)], blocks, ["", ""]] for i, (en, cy, blocks) in enumerate(_COUNCILS)]
 # the councils big enough to carry a name on the map
 for gr in MODERN[1]["groups"]:

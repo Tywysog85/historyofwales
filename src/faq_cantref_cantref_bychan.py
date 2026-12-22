@@ -1,0 +1,30 @@
+"""Questions People Ask for the Cantref Bychan (the Cantrefi of Wales section, 22 Dec 2026), from the page's own text."""
+
+FAQ = {
+    "place-cantref-bychan.html": [
+        ("Where was the Cantref Bychan?",
+         "The Cantref Bychan was the part of Ystrad Tywi on the south and east side of the Tywi. J. E. Lloyd wrote that it lined the south bank of the river for thirty miles, from Ystrad Ffin to a point not far above Carmarthen, and reached back to the Black Mountain. Across the river lay the Cantref Mawr, with Dinefwr.",
+         "Ble roedd y Cantref Bychan?",
+         "Y Cantref Bychan oedd y rhan o Ystrad Tywi ar ochr ddeheuol a dwyreiniol Tywi. Ysgrifennodd J. E. Lloyd ei fod yn ymestyn ar hyd glan ddeheuol yr afon am ddeng milltir ar hugain, o Ystrad Ffin hyd at fan heb fod ymhell uwchlaw Caerfyrddin, ac yn cyrraedd yn ôl hyd y Mynydd Du. Dros yr afon roedd y Cantref Mawr, gyda Dinefwr."),
+        ("Why was it called the little cantref?",
+         "Only by comparison with the Cantref Mawr, the great cantref across the Tywi. Lloyd pointed out that it was long, thirty miles along the river, but of no great breadth, a narrow strip cut at two points into three commotes.",
+         "Pam y’i gelwid yn gantref bychan?",
+         "Dim ond o’i gymharu â’r Cantref Mawr, y cantref mawr dros Dywi. Nododd Lloyd ei fod yn hir, deng milltir ar hugain ar hyd yr afon, ond heb fod yn llydan, yn llain gul wedi’i thorri mewn dau fan yn dri chwmwd."),
+        ("What were the commotes of the Cantref Bychan?",
+         "Three: Hirfryn in the north, between the Tywi and Buellt, with Llandovery; Perfedd, the Middle Commote, reaching back to the Black Mountain, with Myddfai; and Is Cennen in the west, on the seaward side of the river Cennen, with Carreg Cennen and the upper Llwchwr. The Red Book of Hergest lists them as ‘kymwt hirvryn’, ‘kymwt perued’ and ‘kymwt iskennen’.",
+         "Beth oedd cymydau’r Cantref Bychan?",
+         "Tri: Hirfryn yn y gogledd, rhwng Tywi a Buellt, gyda Llanymddyfri; Perfedd, y Cwmwd Canol, yn cyrraedd yn ôl hyd y Mynydd Du, gyda Myddfai; ac Is Cennen yn y gorllewin, ar ochr y môr i afon Cennen, gyda Charreg Cennen a blaenau Llwchwr. Mae Llyfr Coch Hergest yn eu rhestru fel ‘kymwt hirvryn’, ‘kymwt perued’ a ‘kymwt iskennen’."),
+        ("How did the Lord Rhys win the Cantref Bychan?",
+         "The Norman Richard fitz Pons held the cantref from before 1116 from his castle at Llandovery, and his family, the Cliffords, lost it in the rising of 1136 and won it back in 1158. In 1162 the Lord Rhys took the castle of Llandovery, by 1165 the Cliffords were gone for good, and in 1171 Henry II recognised Rhys at Pembroke as the rightful holder of the Cantref Bychan.",
+         "Sut yr enillodd yr Arglwydd Rhys y Cantref Bychan?",
+         "Daliai’r Norman Richard fitz Pons y cantref o’i gastell yn Llanymddyfri o cyn 1116, a chollodd ei deulu, y Cliffordiaid, ef yng ngwrthryfel 1136 a’i adennill yn 1158. Yn 1162 cipiodd yr Arglwydd Rhys gastell Llanymddyfri, erbyn 1165 roedd y Cliffordiaid wedi mynd am byth, ac yn 1171 cydnabu Harri II Rys ym Mhenfro yn ddeiliad cyfreithlon y Cantref Bychan."),
+        ("Who were the Physicians of Myddfai?",
+         "Rhiwallon the Physician and his sons Cadwgan, Gruffudd and Einion, physicians to Rhys Gryg, lord of Dinefwr, who gave them rank, lands and privileges at Myddfai. Their book of medicine was printed at Llandovery in 1861, and their descendants practised as physicians at Myddfai until the eighteenth century.",
+         "Pwy oedd Meddygon Myddfai?",
+         "Rhiwallon Feddyg a’i feibion Cadwgan, Gruffudd ac Einion, meddygon i Rys Gryg, arglwydd Dinefwr, a roddodd iddynt safle, tiroedd a breintiau ym Myddfai. Argraffwyd eu llyfr meddygaeth yn Llanymddyfri yn 1861, a bu eu disgynyddion yn feddygon ym Myddfai hyd y ddeunawfed ganrif."),
+        ("What happened at Llandovery in 1401?",
+         "Henry IV put to death Llywelyn ap Gruffudd Fychan of Caeo at Llandovery on 9 October 1401, in the presence of the king and his eldest son. Adam of Usk wrote that he was a man of gentle birth and bountiful, and that he died because he was well disposed to Owain Glyndŵr.",
+         "Beth a ddigwyddodd yn Llanymddyfri yn 1401?",
+         "Rhoddodd Harri IV Lywelyn ap Gruffudd Fychan o Gaeo i farwolaeth yn Llanymddyfri ar 9 Hydref 1401, gerbron y brenin a’i fab hynaf. Ysgrifennodd Adda o Frynbuga ei fod yn ŵr bonheddig a hael, ac iddo farw am ei fod yn bleidiol i Owain Glyndŵr."),
+    ],
+}

@@ -79,14 +79,10 @@ CITES["pxs-gwl-cy"] = cyw("Santes Gwladys",
     "Saif Capel Gwladys oddeutu 3 milltir ar hyd y ffordd Rufeinig, filltir o Fargod; i’r Oesoedd Canol y mae’r seiliau’n perthyn a gosodwyd wal fodern i ddangos eu hamlinell.")
 ADD["gwladys"] = dict(en=[
     "## Gladys of Gwent",
-    "Around Newport her name lies behind more places than one. She built a church at Pencarnou, probably Pencarn in Bassaleg, on a cliff above the Ebbw. In Tredegar Park a spring of very cold water, over which a bath-house was built in 1719, was always called the Lady’s Well, and C. O. S. Morgan took the name to come from Gwladys’ Well, and the ground nearby to be the site of her hermitage.[[cite:g63-lbs-gwladys,g63-lbs-ladywell,g63-wcd-gwladus]]",
-    "## On Gelli-gaer mountain",
-    "Eglwys Wladus, or Capel Gwladys, stands on Gelli-gaer mountain. A medieval slab carved with a ring cross was taken from it to the south porch of Gelligaer church.[[cite:g63-wcd-gwladus,g63-coflein-301370]]",
+    "Around Newport her name lies behind more places than one. Her church on a cliff above the Ebbw is named Pencarnou, probably Pencarn in Bassaleg. Of the Lady’s Well in Tredegar Park, C. O. S. Morgan took the name to come from Gwladys’ Well, and the ground nearby to be the site of her hermitage.[[cite:g63-lbs-gwladys,g63-lbs-ladywell,g63-wcd-gwladus]]",
 ], cy=[
     "## Gladys Gwent",
-    "O gwmpas Casnewydd mae ei henw y tu ôl i fwy nag un lle. Cododd eglwys ym Mhencarnou, Pencarn ym Masaleg yn ôl pob tebyg, ar glogwyn uwchben Ebwy. Ym Mharc Tredegar gelwid ffynnon o ddŵr oer iawn, y codwyd baddondy drosti yn 1719, erioed yn Lady’s Well, a chredai C. O. S. Morgan mai o Ffynnon Wladys y daw’r enw, ac mai’r tir gerllaw oedd safle ei meudwyfa.[[cite:g63-lbs-gwladys,g63-lbs-ladywell,g63-wcd-gwladus]]",
-    "## Ar fynydd Gelli-gaer",
-    "Saif Eglwys Wladus, neu Gapel Gwladys, ar fynydd Gelli-gaer. Aed â slab canoloesol wedi’i gerfio â chroes gylch oddi yno i borth deheuol eglwys Gelligaer.[[cite:g63-wcd-gwladus,g63-coflein-301370]]",
+    "O gwmpas Casnewydd mae ei henw y tu ôl i fwy nag un lle. Pencarnou yw enw ei heglwys ar glogwyn uwchben Ebwy, Pencarn ym Masaleg yn ôl pob tebyg. Am y Lady’s Well ym Mharc Tredegar, credai C. O. S. Morgan mai o Ffynnon Wladys y daw’r enw, ac mai’r tir gerllaw oedd safle ei meudwyfa.[[cite:g63-lbs-gwladys,g63-lbs-ladywell,g63-wcd-gwladus]]",
 ])
 
 # ---------------------------------------------------------------- Cyndeyrn
@@ -172,13 +168,9 @@ CITES["pxs-gwe-gun"] = wp("Gunwalloe", "Gunwalloe",
 ADD["gwenole"] = dict(en=[
     "## Landévennec today",
     "Landévennec was Gwenole’s abbey, and the abbey of Saint-Guénolé there is a living house still: a community of Benedictine monks keeps the daily round of Lauds, Mass and Vespers, so that monks pray again where Gwenole prayed.[[cite:g28-bg-fracan,g70-abbaye-landevennec]]",
-    "## Gunwalloe",
-    "In Cornwall he is patron of Gunwalloe, with its holy well on the beach, and of Landewednack, Tremaine, Towednack and Tresmere, and in Devon of Portlemouth. His day is 3 March, but at Gunwalloe and Towednack they keep 28 April, the day his relics were moved.[[cite:g63-lbs-winwaloe]]",
 ], cy=[
     "## Landévennec heddiw",
     "Landévennec oedd abaty Gwenole, ac mae abaty Saint-Guénolé yno yn dŷ byw o hyd: mae cymuned o fynaich Benedictaidd yn cadw cylch beunyddiol y Moliant, yr Offeren a’r Gosber, fel bod mynaich yn gweddïo eto lle gweddïodd Gwenole.[[cite:g28-bg-fracan,g70-abbaye-landevennec]]",
-    "## Gunwalloe",
-    "Yng Nghernyw ef yw nawddsant Gunwalloe, gyda’i ffynnon sanctaidd ar y traeth, a Landewednack, Tremaine, Towednack a Tresmere, ac yn Nyfnaint Portlemouth. Ei ddydd yw 3 Mawrth, ond yn Gunwalloe a Towednack cedwir 28 Ebrill, y dydd y symudwyd ei greiriau.[[cite:g63-lbs-winwaloe]]",
 ])
 
 # ---------------------------------------------------------------- Meurig ap Tewdrig

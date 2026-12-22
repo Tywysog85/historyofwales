@@ -637,8 +637,8 @@ ADD["person:john-frost"] = dict(
         "Sirhowy Enterprise Way was named the Chartist Bridge, for the area’s link with the rising. It opened to traffic on "
         "23 December 2005.[[cite:g09-coflein-chartistbridge]]",
         "## The Charter Lives On",
-        "The cause did not die at the Westgate. When Parliament rejected the Chartist petition there was rioting across "
-        "Britain, and at Llanidloes the Chartists held the town for about a week.[[cite:wl-hwb-chartism]] They brought their "
+        "The cause did not die at the Westgate. Earlier that year, in the spring of 1839, "
+        "the Chartists of Llanidloes had held their town for about a week.[[cite:wl-hwb-chartism]] They brought their "
         "petitions to Parliament in 1839, 1842 and 1848, the last said to carry six million names, and later in the century "
         "many Chartist ideas were taken into the Reform Acts of 1867 and 1884.[[cite:g47-tna-chartism]] The draper of Newport "
         "who was sent to the far side of the world for the Charter had asked for things that the law of the land would one "
@@ -673,8 +673,8 @@ ADD["person:john-frost"] = dict(
         "gan Arup ar gyfer Ffordd Fenter Sirhywi, yn Bont y Siartwyr, am gysylltiad yr ardal â’r gwrthryfel. Agorodd i "
         "draffig ar 23 Rhagfyr 2005.[[cite:g09-coflein-chartistbridge]]",
         "## Y Siarter yn fyw",
-        "Ni fu farw’r achos wrth y Westgate. Pan wrthododd y Senedd ddeiseb y Siartwyr bu terfysg ar draws Prydain, ac yn "
-        "Llanidloes daliodd y Siartwyr y dref am tua wythnos.[[cite:wl-hwb-chartism]] Dygasant eu deisebau i’r Senedd yn 1839, "
+        "Ni fu farw’r achos wrth y Westgate. Yn gynharach y flwyddyn honno, yng ngwanwyn 1839, "
+        "roedd Siartwyr Llanidloes wedi dal eu tref am tua wythnos.[[cite:wl-hwb-chartism]] Dygasant eu deisebau i’r Senedd yn 1839, "
         "1842 a 1848, a dywedir bod chwe miliwn o enwau ar yr olaf, ac yn ddiweddarach yn y ganrif cymerwyd llawer o syniadau’r "
         "Siartwyr i Ddeddfau Diwygio 1867 a 1884.[[cite:g47-tna-chartism]] Roedd y dilledydd o Gasnewydd a anfonwyd i ben "
         "draw’r byd dros y Siarter wedi gofyn am bethau y byddai cyfraith y wlad yn eu caniatáu ryw ddydd.",

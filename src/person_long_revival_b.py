@@ -43,7 +43,7 @@ LONG["goronwy-owen"] = dict(
         "## The voyage to Virginia",
         "In 1757 he sailed with his wife and their three young sons to Virginia, to become headmaster of the grammar school of William and Mary College at Williamsburg, and very probably its professor of Latin. From 1760 he was the parson of St Andrew’s in Brunswick County, Virginia, where he stayed for the rest of his life. He died there early in July 1769, with Môn still in his heart: the one poem he wrote in America, his elegy for Lewis Morris, is full of longing for his island.[[cite:pv-goronwy-dwb,g61-bbc-goronwy]]",
         "## Remembered on both sides of the ocean",
-        "His poems were gathered in Diddanwch Teuluaidd in 1763 and have been printed again and again ever since; his lament for Lewis Morris appeared in 1770. In Brunswick County, Virginia, visitors still come to his grave, where the Freemasons of America raised a memorial to him, and a plaque honours him in the library of William and Mary College. In his proud couplet he sings of his island:[[cite:pv-goronwy-dwb,g61-bbc-goronwy]]",
+        "His poems have been printed again and again since they first appeared. In Brunswick County, Virginia, visitors still come to his grave, where the Freemasons of America raised a memorial to him, and a plaque honours him in the library of William and Mary College. In his proud couplet he sings of his island:[[cite:pv-goronwy-dwb,g61-bbc-goronwy]]",
         "> Pwy a rif dywod llifon, / Pwy rydd i lawr wŷr mawr Môn? (Who can count the sands of the tides, who can set down the great men of Môn?) | Goronwy Owen",
     ],
     cy=[
@@ -68,7 +68,7 @@ LONG["goronwy-owen"] = dict(
         "## Y fordaith i Virginia",
         "Yn 1757 hwyliodd gyda’i wraig a’u tri mab bach i Virginia, i fod yn brifathro ysgol ramadeg Coleg William a Mary yn Williamsburg, ac yn fwy na thebyg yn athro Lladin y coleg. O 1760 bu’n berson San Andreas yn Swydd Brunswick, Virginia, lle bu weddill ei oes. Bu farw yno ddechrau Gorffennaf 1769, a Môn yn ei galon o hyd: mae’r unig gerdd a ganodd yn America, ei farwnad i Lewis Morris, yn llawn hiraeth am ei ynys.[[cite:pv-goronwy-dwb,g61-bbc-goronwy]]",
         "## Ei gofio ar ddwy ochr y môr",
-        "Casglwyd ei gerddi yn Diddanwch Teuluaidd yn 1763 a’u hargraffu dro ar ôl tro byth wedyn; ymddangosodd ei farwnad i Lewis Morris yn 1770. Yn Brunswick County, Virginia, daw ymwelwyr o hyd at ei fedd, lle cododd Seiri Rhyddion America gofeb iddo, ac mae coflech iddo yn llyfrgell Coleg William a Mary. Yn ei gwpled balch mae’n canu am ei ynys:[[cite:pv-goronwy-dwb,g61-bbc-goronwy]]",
+        "Mae ei gerddi wedi’u hargraffu dro ar ôl tro byth ers iddynt ymddangos gyntaf. Yn Brunswick County, Virginia, daw ymwelwyr o hyd at ei fedd, lle cododd Seiri Rhyddion America gofeb iddo, ac mae coflech iddo yn llyfrgell Coleg William a Mary. Yn ei gwpled balch mae’n canu am ei ynys:[[cite:pv-goronwy-dwb,g61-bbc-goronwy]]",
         "> Pwy a rif dywod llifon, / Pwy rydd i lawr wŷr mawr Môn? | Goronwy Owen",
     ],
     refs=[JOHN_DAVIES, ENCYC, PARRY, OXF_VERSE],

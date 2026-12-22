@@ -70,7 +70,14 @@
     body: ["Please write a message.", "Ysgrifennwch neges."], links: ["Please put no more than two links in a message.", "Dim mwy na dwy ddolen mewn neges."],
     busy: ["That is a lot of messages in one hour. Please try again later.", "Dyna lawer o negeseuon mewn awr. Rhowch gynnig arall yn nes ymlaen."]
   };
+  /* a message half written is kept in this tab only (sessionStorage, never sent), one for a new topic and one per reply,
+     and comes back when you return; it is cleared once the message is sent (review list 5, no. 64) */
   function wire(f, topic) {
+    var dk = "fm-draft-" + (topic || "new"), keep = function () {
+      try { var t = f.elements.title ? f.elements.title.value : "", b = f.elements.body.value; if (t.trim() || b.trim()) sessionStorage.setItem(dk, JSON.stringify({ t: t, b: b })); else sessionStorage.removeItem(dk); } catch (e) {}
+    };
+    try { var dr = JSON.parse(sessionStorage.getItem(dk) || "null"); if (dr) { if (f.elements.title && dr.t) f.elements.title.value = dr.t; if (dr.b) f.elements.body.value = dr.b; } } catch (e) {}
+    f.addEventListener("input", keep);
     f.addEventListener("submit", function (ev) {
       ev.preventDefault();
       var v = function (n) { return f.elements[n] ? f.elements[n].value : ""; }, msg = f.querySelector(".fm-msg"), btn = f.querySelector("button");
@@ -79,7 +86,7 @@
       fetch(API + "/forum/post", { method: "POST", headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ topic: topic || 0, cat: v("cat"), title: v("title"), name: v("name"), body: v("body"), hp: v("hp"), lang: v("lang") === "cy" ? "cy" : "en" }) })
         .then(function (r) { return r.json(); }).then(function (r) {
-          if (r.ok) { f.innerHTML = '<p class="fm-msg">' + T("Thank you. Your message has come to me, and it will be on the forum as soon as I have read it.", "Diolch. Mae eich neges wedi cyrraedd, a bydd ar y fforwm cyn gynted ag y byddaf wedi’i darllen.") + "</p>"; return; }
+          if (r.ok) { try { sessionStorage.removeItem(dk); } catch (e) {} f.innerHTML = '<p class="fm-msg">' + T("Thank you. Your message has come to me, and it will be on the forum as soon as I have read it.", "Diolch. Mae eich neges wedi cyrraedd, a bydd ar y fforwm cyn gynted ag y byddaf wedi’i darllen.") + "</p>"; return; }
           btn.disabled = false; msg.textContent = ERR[r.error] ? T(ERR[r.error][0], ERR[r.error][1]) : T("That did not work. Please try again.", "Ni weithiodd hynny. Rhowch gynnig arall.");
         }, function () { btn.disabled = false; msg.textContent = T("The forum could not be reached just now. Try again in a minute.", "Nid oedd modd cyrraedd y fforwm ar hyn o bryd. Rhowch gynnig arall mewn munud."); });
     });
@@ -95,7 +102,12 @@
         "<h3>" + T("Reply", "Ateb") + "</h3>" + form(id);
       wire(view.querySelector("form"), id);
       land();
-    }), fresh(g, failed));
+    }), fresh(g, function (x) {
+      /* a topic that was taken down says so, not "the forum could not be reached" (review list 3, no. 72) */
+      if (x && (x.status === 404 || x.status === 410)) {
+        view.innerHTML = '<p><a href="#">← ' + T("All topics", "Pob pwnc") + '</a></p><p class="fm-empty" role="alert">' + T("This topic is no longer on the forum.", "Nid yw’r pwnc hwn ar y fforwm bellach.") + "</p>";
+      } else failed();
+    }));
   }
 
   function route() {
@@ -117,6 +129,12 @@
       if (location.hash) history.pushState(null, "", location.pathname + location.search);
       jump = true; list();
     });
+  });
+  /* "← All topics" means every topic, not the topic chosen before (review list 3, no. 71) */
+  view.addEventListener("click", function (ev) {
+    if (!ev.target.closest('a[href="#"]')) return;
+    cat = "";
+    root.querySelectorAll(".fm-cat").forEach(function (x) { x.setAttribute("aria-pressed", (x.getAttribute("data-cat") || "") === "" ? "true" : "false"); });
   });
   window.addEventListener("hashchange", function () { jump = true; route(); });
   route();

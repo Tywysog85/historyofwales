@@ -179,7 +179,7 @@ GROW["gwydre"] = dict(en=[
     "## Y safiad yng Nghwm Cerwyn",
     "O Lyn Nyfer daeth yr helfa i Gwm Cerwyn. Yno trodd y twrch a lladd pedwar o hyrwyr Arthur: Gwarthegydd fab Caw, Tarawg o Allt Clwyd, Rheidwn fab Eli Adfer ac Iscofan Hael. Yna safodd eilwaith, ac yn yr ail safiad hwnnw y syrthiodd Gwydre, gyda Garselit Wyddel, Glew fab Ysgawd ac Iscawyn fab Panon. Ni ddihangodd y twrch yn ddianaf: fe’i clwyfwyd yno ei hun.[[cite:pw-cul-guest]]",
     "Fore trannoeth lladdodd Wlyddyn Saer, pen-saer Arthur, ac aeth yr helfa ymlaen drwy Belumyawg, Aberteifi a Glyn Ystu. Ar Fynydd Amanw lladdwyd y perchyll Twrch Llawin a Gwys, ac yn y diwedd dim ond Grugyn a Llwydawg oedd ar ôl o’i holl rai bach. Wrth Hafren, lle casglodd Arthur ei wŷr, cipiwyd yr ellyn a’r gwellau oddi ar y twrch, ac enillwyd y crib o’r diwedd yng Nghernyw: y tlysau a fynnodd y cawr Ysbaddaden.[[cite:pw-cul-guest,g45-mj-culhwch]]",
-    "Cofir Gwydre fab Arthur yn Culhwch ac Olwen fel un o’r rhai a laddodd y twrch yng Nghwm Cerwyn ger Preseleu, yn ei ail safiad yno, felly ei holl hanes yw hanes y diwrnod hwnnw ar fryniau’r Preseli.[[cite:g45-wcd-gwydre,pw-cul-guest]]",
+    "Cofir Gwydre fab Arthur yn Culhwch ac Olwen fel un o’r rhai a laddwyd gan y twrch yng Nghwm Cerwyn ger Preseleu, yn ei ail safiad yno, felly ei holl hanes yw hanes y diwrnod hwnnw ar fryniau’r Preseli.[[cite:g45-wcd-gwydre,pw-cul-guest]]",
     "## Bryniau Arthur",
     "Ar grib bryniau’r Preseli saif Bedd Arthur: trefniant o feini unionsyth a meini wedi syrthio o fewn clostir isel, islaw carnedd Carn Bica, y cymharwyd ei gynllun hirgrwn â threfniant hirgrwn cyntaf y cerrig gleision yng Nghôr y Cewri; mae’r ddau’n wynebu codiad haul canol haf.[[cite:g45-coflein-beddarthur]]",
 ])

@@ -418,7 +418,7 @@ ADD["person:julia-gillard"] = dict(
         "## Honours and New Work",
         "Long after Hughes, a girl born in Barry followed him to the head of the Australian government, and her work was honoured at home: in 2017 she was made a Companion of the Order of Australia.[[cite:g66-moad-gillard]]",
         "When she lost the leadership of her party in June 2013, Kevin Rudd praised her as a woman of extraordinary intelligence, with great strength and energy, who had achieved much in a minority government, and she said that leading the party and the country had been ‘a privilege’.[[cite:g66-bbc-gillard-2013]]",
-        "In May 2020 she was appointed to chair the Wellcome Trust from April 2021, succeeding Baroness Manningham-Buller, while she went on chairing the Global Partnership for Education, as she had done since February 2014.[[cite:g66-legalwales-gillard,g66-wellcome-gillard]]",
+        "At the Wellcome Trust, where her appointment was announced in May 2020, she succeeded Baroness Manningham-Buller.[[cite:g66-legalwales-gillard,g66-wellcome-gillard]]",
         "So the daughter of a bright boy from a mining family of Cwmgwrach, who shared her father’s hero Aneurin Bevan, stands beside the boy from Llandudno as one of the two Prime Ministers of Australia whom Wales can call its own.",
     ],
     cy=[
@@ -432,7 +432,7 @@ ADD["person:julia-gillard"] = dict(
         "## Anrhydeddau a gwaith newydd",
         "Ymhell ar ôl Hughes, dilynodd merch a aned yn y Barri ef i ben llywodraeth Awstralia, ac anrhydeddwyd ei gwaith gartref: yn 2017 fe’i gwnaed yn Gydymaith Urdd Awstralia.[[cite:g66-moad-gillard]]",
         "Pan gollodd arweinyddiaeth ei phlaid ym mis Mehefin 2013, canmolodd Kevin Rudd hi fel menyw o ddeallusrwydd eithriadol, â nerth ac egni mawr, a gyflawnodd lawer mewn llywodraeth leiafrifol, a dywedodd hithau i arwain y blaid a’r wlad fod yn ‘fraint’.[[cite:g66-bbc-gillard-2013]]",
-        "Ym mis Mai 2020 fe’i penodwyd i gadeirio Ymddiriedolaeth Wellcome o fis Ebrill 2021, yn olynydd i’r Farwnes Manningham-Buller, a daliodd ati i gadeirio’r Bartneriaeth Fyd-eang dros Addysg, fel y gwnaethai ers mis Chwefror 2014.[[cite:g66-legalwales-gillard,g66-wellcome-gillard]]",
+        "Yn Ymddiriedolaeth Wellcome, lle cyhoeddwyd ei phenodiad ym mis Mai 2020, olynodd y Farwnes Manningham-Buller.[[cite:g66-legalwales-gillard,g66-wellcome-gillard]]",
         "Felly saif merch y bachgen disglair o deulu glofaol Cwmgwrach, a rannai arwr ei thad, Aneurin Bevan, wrth ochr y bachgen o Landudno yn un o’r ddau Brif Weinidog ar Awstralia y gall Cymru eu galw’n eiddo iddi.",
     ],
 )

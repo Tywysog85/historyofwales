@@ -323,7 +323,7 @@ def news_lists():
     for d, te, _tc, _se, _sc, link in WN.NEWS:
         if d >= WN.CHECK_FROM and re.match(WN.COUNT_TITLE, te):
             k = f"{d}|{link}"
-            if len(WN.GROUPS.get(k) or WN.batch_pages(k) or WN.GROUPS.get(link, [])) < 2:
+            if len(WN.GROUPS.get(f"{k}|{te}") or WN.GROUPS.get(k) or WN.batch_pages(k) or WN.GROUPS.get(link, [])) < 2:
                 bad.append(f"What's New {d} '{te[:40]}': no list of its pages (GROUPS or WOVEN_BATCHES in src/whatsnew.py)")
     return bad
 
