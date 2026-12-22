@@ -313,6 +313,11 @@ CITES["g67-bbc-czj-tony"] = dict(short=("BBC News, 2010", "BBC News, 2010"), t="
     note=("Catherine Zeta Jones, 40, won the Tony Award for best actress in a musical for her role as Desirée Armfeldt in the Broadway revival of A Little Night Music.",
           "Enillodd Catherine Zeta Jones, 40, Wobr Tony am yr actores orau mewn sioe gerdd am ei rhan fel Desirée Armfeldt yn adfywiad Broadway o A Little Night Music."),
     url="https://www.bbc.co.uk/news/10306757", lang="en")
+CITES["g67-it-czj-dylan"] = dict(short=("The Irish Times, 2000", "The Irish Times, 2000"), t="Jones gives birth to son on cue",
+    by=("The Irish Times, August 2000", "The Irish Times, Awst 2000"),
+    note=("Catherine Zeta Jones gave birth to her baby, Dylan Michael Douglas, right on time: due on 8 August, he was born on the Tuesday at about 5.30 p.m. in a Los Angeles hospital; the first child for Catherine, then 30, and her fiancé Michael Douglas, who planned to wed that year.",
+          "Ganed babi Catherine Zeta Jones, Dylan Michael Douglas, ar yr union amser: roedd i fod ar 8 Awst, a chafodd ei eni ar y dydd Mawrth tua 5.30 y prynhawn mewn ysbyty yn Los Angeles; plentyn cyntaf Catherine, 30 oed ar y pryd, a’i dyweddi Michael Douglas, a fwriadai briodi y flwyddyn honno."),
+    url="https://www.irishtimes.com/news/jones-gives-birth-to-son-on-cue-1.301429", lang="en")
 CITES["g67-bbc-czj-2003"] = dict(short=("BBC News, 2003", "BBC News, 2003"), t="Zeta Jones’ many talents",
     by=("BBC News Online, 20 January 2003", "BBC News Ar-lein, 20 Ionawr 2003"),
     note=("Velma Kelly in Chicago is a role Zeta Jones, who grew up diligently attending dance classes in her home town of Swansea, says she was born for; she started out in Annie, toured in Bugsy Malone as a teenager, got her breakthrough as the second understudy who took the lead role of Peggy Sawyer in the UK revival of 42nd Street, and became a household name as Mariette Larkin in The Darling Buds of May.",

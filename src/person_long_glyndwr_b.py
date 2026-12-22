@@ -269,7 +269,7 @@ LONG["dafydd-ab-edmwnd"] = dict(
         "## The rules of cynghanedd",
         "He made the rules of cynghanedd stricter, required double rhymes in the Rhupunt Hir and Byr and the Tawddgyrch Cadwynog and regular cynghanedd in the awdl-gywydd, and so raised the test that a poet had to pass for his bardic degrees, to guard the craft against the rhymesters. In matters of language and metre the poets took him as the final authority, and his knowledge of the art had no equal.[[cite:gl-edmwnd-dwb]]",
         "## Poems of love and praise",
-        "Most of his poems are cywyddau of love, in the tradition of Dafydd ap Gwilym. He praised a lady’s golden hair and the colour of her cheeks with grace and great skill, and he made a few fine pictures of the leafy bower. He also sang in praise of a harpist’s skill, a soldier’s courage, a lord’s generosity and the learning of priest and abbot, and wrote poems to God and the Virgin Mary.[[cite:gl-edmwnd-dwb]]",
+        "Most of his poems are cywyddau of love, in the tradition of Dafydd ap Gwilym. He praised a lady’s golden hair and the colour of her cheeks with grace and great skill, and he made a few fine pictures of the leafy bower.[[cite:gl-edmwnd-dwb]]",
         "## Praise and love of country",
         "Beside his love poems, Dafydd sang as the bardic grammars bade a poet sing: in praise of a harpist’s skill and a soldier’s heroism, of a lord’s generosity and the learning of priest and abbot, and of God and the Virgin Mary. Though he lived through the Wars of the Roses he never speaks of their turmoil, yet his love of his own country shines through his work, and at his best he writes as a master, splendid in imagination and in full command of his craft.[[cite:g46-dwb-edmwnd]]",
         "## His legacy",
@@ -290,9 +290,9 @@ LONG["dafydd-ab-edmwnd"] = dict(
         "## Rheolau’r gynghanedd",
         "Caethiwodd reolau’r gynghanedd, mynnodd odlau dwbl yn y Rhupunt Hir a Byr a’r Tawddgyrch Cadwynog a chynghanedd reolaidd yn yr awdl-gywydd, a thrwy hynny cododd y prawf yr oedd rhaid i fardd ei basio am ei raddau, er mwyn diogelu’r grefft rhag y rhigymwyr. Ym materion iaith a mydr cymerai’r beirdd ef yn awdurdod terfynol, ac nid oedd neb yn gwybod mwy nag ef am y gelfyddyd.[[cite:gl-edmwnd-dwb]]",
         "## Cerddi serch a mawl",
-        "Cywyddau serch yw’r rhan fwyaf o’i gerddi, yn nhraddodiad Dafydd ap Gwilym. Canmolodd wallt euraid merch a gwrid ei gruddiau yn gain ac yn gywrain iawn, a chanodd rai disgrifiadau prydferth o’r deildy. Canodd hefyd i fedr telynor, i ddewrder milwr, i haelioni pennaeth ac i ddysg offeiriad ac abad, a chanodd gerddi i Dduw ac i’r Forwyn Fair.[[cite:gl-edmwnd-dwb]]",
+        "Cywyddau serch yw’r rhan fwyaf o’i gerddi, yn nhraddodiad Dafydd ap Gwilym. Canmolodd wallt euraid merch a gwrid ei gruddiau yn gain ac yn gywrain iawn, a chanodd rai disgrifiadau prydferth o’r deildy.[[cite:gl-edmwnd-dwb]]",
         "## Mawl a chariad at wlad",
-        "Heblaw ei gerddi serch, canodd Dafydd fel y gorchmynnai’r gramadegau i fardd ganu: i ganmol athrylith telynor ac orchest milwr, haelioni pendefig a dysg offeiriad ac abad, ac i glodfori Duw a Mair. Er iddo fyw drwy Ryfeloedd y Rhosynnau ni sonia am eu terfysg, ac eto mae ei gariad at ei wlad yn disgleirio drwy ei waith, ac ar ei orau cân fel meistr, godidog ei ddychymyg ac yn llwyr feistr ar ei gelfyddyd.[[cite:g46-dwb-edmwnd]]",
+        "Heblaw ei gerddi serch, canodd Dafydd fel y gorchmynnai’r gramadegau i fardd ganu: i ganmol athrylith telynor a gorchest milwr, haelioni pendefig a dysg offeiriad ac abad, ac i glodfori Duw a Mair. Er iddo fyw drwy Ryfeloedd y Rhosynnau ni sonia am eu terfysg, ac eto mae ei gariad at ei wlad yn disgleirio drwy ei waith, ac ar ei orau cân fel meistr, godidog ei ddychymyg ac yn llwyr feistr ar ei gelfyddyd.[[cite:g46-dwb-edmwnd]]",
         "## Ei etifeddiaeth",
         "Claddwyd Dafydd yn eglwys Hanmer. Mae’r copi hynaf o’i reolau yn llaw ei ddisgybl Gutun Owain, a daeth gramadeg Gutun, gyda’i drefn ar y cynganeddion a’r mesurau caeth, yn sylfaen i’r llyfrau ar gerdd dafod a ysgrifennwyd yn yr unfed ganrif ar bymtheg.[[cite:gl-edmwnd-dwb,pg-gutun-dwb]]",
     ],
@@ -311,7 +311,7 @@ CITES["pg-lewys-cy"] = src("Wicipedia", "Wicipedia", "Lewys Glyn Cothi", "Welsh 
 
 LONG["lewys-glyn-cothi"] = dict(
     en=[
-        "Lewys Glyn Cothi was one of the greatest poets of fifteenth-century Wales, and about 230 of his poems survive, many of them in his own hand. Few poets spread their praise so widely over Wales, he stood loyally by Jasper Tudor through the Wars of the Roses, and he lived to see Jasper’s nephew Henry Tudor take the crown.[[cite:pg-lewys-dwb]]",
+        "Lewys Glyn Cothi was one of the greatest poets of fifteenth-century Wales, and about 230 of his poems survive, many of them in his own hand. He sang to patrons in every part of Wales, stood loyally by Jasper Tudor through the Wars of the Roses, and he lived to see Jasper’s nephew Henry Tudor take the crown.[[cite:pg-lewys-dwb]]",
         "|| Born | In the forest of Glyn Cothi",
         "|| Also called | Llywelyn y Glyn",
         "|| Hero | Jasper Tudor, earl of Pembroke",
@@ -333,7 +333,7 @@ LONG["lewys-glyn-cothi"] = dict(
         "Towards the end of his life his zeal for Jasper came back to the fore, and prophecy grew stronger in his poetry: tradition says that the Yorkist citizens of Chester threw him out of their city for prophesying that Henry Tudor would take the throne. None of his poems can be dated much later than 1486 or 1487, so he lived to see the prophecy fulfilled, and he died before 1490; by tradition he was buried at Abergwili. In 1837 the Cymmrodorion printed 154 of his poems, and from 1953 the National Library of Wales and the University of Wales Press began to publish his complete works.[[cite:pg-lewys-dwb,g46-chester-lewys]]",
     ],
     cy=[
-        "Roedd Lewys Glyn Cothi yn un o feirdd mwyaf Cymru’r bymthegfed ganrif, ac mae tua 230 o’i gerddi wedi goroesi, llawer ohonynt yn ei law ei hun. Ychydig o feirdd a wasgarodd eu mawl mor eang dros Gymru, safodd yn ffyddlon gyda Siasbar Tudur drwy Ryfeloedd y Rhosynnau, a bu fyw i weld Harri Tudur, nai Siasbar, yn cipio’r goron.[[cite:pg-lewys-dwb]]",
+        "Roedd Lewys Glyn Cothi yn un o feirdd mwyaf Cymru’r bymthegfed ganrif, ac mae tua 230 o’i gerddi wedi goroesi, llawer ohonynt yn ei law ei hun. Canodd i noddwyr ym mhob rhan o Gymru, safodd yn ffyddlon gyda Siasbar Tudur drwy Ryfeloedd y Rhosynnau, a bu fyw i weld Harri Tudur, nai Siasbar, yn cipio’r goron.[[cite:pg-lewys-dwb]]",
         "|| Ganed | Yn fforest Glyn Cothi",
         "|| Enw arall | Llywelyn y Glyn",
         "|| Ei arwr | Siasbar Tudur, iarll Penfro",

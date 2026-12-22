@@ -91,8 +91,26 @@ def _read_snap():
                 if ln.startswith("#") or not ln.strip():
                     continue
                 p = ln.rstrip("\n").split("\t")
-                snap[p[0]] = tuple(int(x) for x in p[1:1 + len(FIELDS)])
+                row = tuple(int(x) for x in p[1:1 + len(FIELDS)])
+                # merge=union keeps both branches' rows for a page; the page on main holds both branches' work,
+                # so take the lower count of each field rather than whichever row happens to come last
+                # (two rows 328/320 citations stopped the 5 PM publish on 22 Dec 2026)
+                snap[p[0]] = tuple(map(min, snap[p[0]], row)) if p[0] in snap else row
     return snap
+
+
+def _doubled():
+    if not os.path.exists(SNAP):
+        return False
+    seen, twice = set(), False
+    with open(SNAP, encoding="utf-8") as fh:
+        for ln in fh:
+            if ln.startswith("#") or not ln.strip():
+                continue
+            k = ln.split("\t", 1)[0]
+            twice = twice or k in seen
+            seen.add(k)
+    return twice
 
 
 def _write_snap(snap):
@@ -166,7 +184,7 @@ def check(site, write=True):
             + "; ".join(bad[:30]) + (" …" if len(bad) > 30 else ""))
     changed = {k: v for k, v in now.items() if _moved(snap.get(k), v) or k in used}
     gone = [k for k in snap if k not in now]
-    if write and (changed or gone):
+    if write and (changed or gone or _doubled()):
         for k in gone:
             snap.pop(k)
         snap.update(changed)

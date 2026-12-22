@@ -472,8 +472,8 @@ ADD["person:john-dee"] = dict(
         "Ddu of Radnorshire back to Rhodri Mawr, and a genealogical roll of his descent, showing his kinship with the Tudor "
         "sovereigns, is kept today among the Cotton charters of the British Library.[[cite:lka-dwb-dee]] To Dee, the queen "
         "he served and the scholar who served her were both heirs of the old British kings.",
-        "He wrote seventy-nine works in all, and most of them have never been printed.[[cite:lka-dwb-dee]] They wait in the "
-        "libraries still, the papers of a Radnorshire family’s son who dreamed of a library for the nation, a navy for the "
+        "Most of those seventy-nine works still wait, unprinted, in the libraries,[[cite:lka-dwb-dee]]"
+        " the papers of a Radnorshire family’s son who dreamed of a library for the nation, a navy for the "
         "seas, and a British realm that reached back to Arthur.",
     ],
     cy=[
@@ -540,8 +540,8 @@ ADD["person:john-dee"] = dict(
         "Faesyfed yn ôl at Rodri Mawr, ac mae rhôl achau o’i dras, yn dangos ei berthynas â theyrnoedd Tuduraidd, yn cael ei "
         "chadw heddiw ymhlith siarteri Cotton yn y Llyfrgell Brydeinig.[[cite:lka-dwb-dee]] I Dee, roedd y frenhines a "
         "wasanaethai a’r ysgolhaig a’i gwasanaethai ill dau yn etifeddion yr hen frenhinoedd Brythonig.",
-        "Ysgrifennodd saith deg naw o weithiau i gyd, ac nid yw’r rhan fwyaf ohonynt erioed wedi’u hargraffu.[[cite:lka-dwb-dee]] "
-        "Maent yn aros yn y llyfrgelloedd o hyd, papurau mab i deulu o Sir Faesyfed a freuddwydiodd am lyfrgell i’r genedl, "
+        "Mae’r rhan fwyaf o’r saith deg naw o weithiau hynny’n aros, heb eu hargraffu, yn y llyfrgelloedd o hyd,[[cite:lka-dwb-dee]]"
+        " papurau mab i deulu o Sir Faesyfed a freuddwydiodd am lyfrgell i’r genedl, "
         "llynges i’r moroedd, a theyrnas Brydeinig a ymestynnai’n ôl at Arthur.",
     ],
 )

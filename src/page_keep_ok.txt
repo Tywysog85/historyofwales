@@ -18,3 +18,13 @@ en/people/dafydd-ap-llywelyn   d3 fact-check read-through: third telling of his 
 cy/pobl/dafydd-ap-llywelyn   d3 fact-check read-through: third telling cut (PR 1787)
 en/people/desmond-llewelyn   d4 fact-check read-through: repeats cut (PR 1791)
 cy/pobl/desmond-llewelyn   d4 fact-check read-through: repeats cut (PR 1791)
+en/people/hywel-ab-owain   read-through: cut repeated Lloyd verdict line (fact-check d9-02)
+cy/pobl/hywel-ab-owain   read-through: cut repeated Lloyd verdict line (fact-check d9-02)
+en/people/elen-luyddog   d5-02 read-through: cut repeated Arfon, Sulpicius and sons sentences
+cy/pobl/elen-luyddog   d5-02 read-through: cut repeated Arfon, Sulpicius and sons sentences
+en/people/eleri   d5-02 read-through: cut repeated Iolo/Llancarfan and Philip Leigh lines
+cy/pobl/eleri   d5-02 read-through: cut repeated Iolo/Llancarfan and Philip Leigh lines
+en/people/ednyfed-fychan   fact-check d5-01: repeated lines cut (Dafydd support, sons as stewards, Lloyd 'shade')
+cy/pobl/ednyfed-fychan   fact-check d5-01: repeated lines cut (Dafydd support, sons as stewards, Lloyd 'shade')
+en/people/edward-hughes-kinmel   fact-check d5-01: repeated Dinorben and Michael Hughes intros cut
+cy/pobl/edward-hughes-kinmel   fact-check d5-01: repeated Dinorben and Michael Hughes intros cut

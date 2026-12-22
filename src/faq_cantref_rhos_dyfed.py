@@ -1,0 +1,30 @@
+"""Questions People Ask for the cantref of Rhos in Dyfed (the Cantrefi of Wales section, 22 Dec 2026), from the page's own text."""
+
+FAQ = {
+    "place-cantref-rhos-dyfed.html": [
+        ("Where was the cantref of Rhos in Dyfed?",
+         "Rhos was one of the seven cantrefi of Dyfed. It lay between the Western Cleddau, Milford Haven and St Brides Bay, round Haverfordwest, with Deugleddyf across the river to the east, Penfro across the haven to the south and Pebidiog to the north. J. E. Lloyd thought it took its name from the promontory it pushed out into the sea. It is not the Rhos of Gwynedd, between the Conwy and the Clwyd, which had its own kings.",
+         "Ble roedd cantref Rhos yn Nyfed?",
+         "Roedd Rhos yn un o saith cantref Dyfed. Gorweddai rhwng Cleddau Wen, Aberdaugleddau a Bae Sain Ffraid, o gylch Hwlffordd, gyda Deugleddyf dros yr afon i’r dwyrain, Penfro dros yr hafan i’r de a Phebidiog i’r gogledd. Credai J. E. Lloyd iddo gael ei enw o’r penrhyn a wthiai allan i’r môr. Nid Rhos Gwynedd mohono, rhwng Conwy a Chlwyd, a oedd â’i brenhinoedd ei hun."),
+        ("What were the commotes of Rhos?",
+         "The list of cantrefi and commotes in the Red Book of Hergest, written about 1400, gives Rhos two commotes: Hwlffordd (Haverfordwest) and Castell Gwalchmai (Walwyn’s Castle). George Owen of Henllys, writing in 1603, gave three, adding y Garn, which is Roch.",
+         "Beth oedd cymydau Rhos?",
+         "Mae’r rhestr o gantrefi a chymydau yn Llyfr Coch Hergest, a ysgrifennwyd tua 1400, yn rhoi dau gwmwd i Ros: Hwlffordd a Chastell Gwalchmai. Rhoddodd George Owen o Henllys, yn ysgrifennu yn 1603, dri, gan ychwanegu’r Garn."),
+        ("Who were the Flemings of Rhos?",
+         "About 1108, by J. E. Lloyd’s reckoning, Henry I moved large numbers of Flemings into Rhos and Deugleddyf and gave them the land, to guard his castle at Pembroke. They were farmers, traders and woollen makers. In time English took the place of their Flemish, the district became known as Little England beyond Wales, and farms such as Lambston, Hubberston and Jordanston took the names of their new owners.",
+         "Pwy oedd Ffleminiaid Rhos?",
+         "Tua 1108, yn ôl cyfrif J. E. Lloyd, symudodd Harri I niferoedd mawr o Ffleminiaid i Ros a Deugleddyf a rhoi’r tir iddynt, i warchod ei gastell ym Mhenfro. Ffermwyr, masnachwyr a gwneuthurwyr gwlân oeddent. Ymhen amser daeth Saesneg yn lle eu Fflemineg, daeth y fro’n adnabyddus fel Little England beyond Wales, a chymerodd ffermydd fel Lambston, Hubberston a Jordanston enwau eu perchnogion newydd."),
+        ("Who was Caradog, the hermit of Rhos?",
+         "Caradog was a noble youth of Brycheiniog and a harper at the court of Rhys ap Tewdwr who gave up the court for the religious life. About 1105 he settled in Rhos, probably at Haroldston near Haverfordwest, and held his ground there against the Flemings and Tancard of Haverford until his death on 13 April 1124. He was buried in St Davids cathedral, and Gerald of Wales later put him forward for canonisation.",
+         "Pwy oedd Caradog, meudwy Rhos?",
+         "Llanc bonheddig o Frycheiniog a thelynor yn llys Rhys ap Tewdwr oedd Caradog, a adawodd y llys am y bywyd crefyddol. Tua 1105 ymsefydlodd yn Rhos, yn Haroldston ger Hwlffordd yn ôl pob tebyg, a safodd ei dir yno yn erbyn y Ffleminiaid a Thancard o Hwlffordd hyd ei farw ar 13 Ebrill 1124. Claddwyd ef yn eglwys gadeiriol Tyddewi, ac yn ddiweddarach cynigiodd Gerallt Gymro ef i’w ganoneiddio."),
+        ("What did Llywelyn ab Iorwerth do in Rhos?",
+         "In 1217 he forded the Western Cleddau at Wolfsdale and was ready to attack Haverford when the bishop of St Davids made peace, and the burgesses gave him twenty-four hostages. In the first days of September 1220 he came again, destroyed the castles of Narberth and Wiston, set fire to the town of Haverford on 5 September and swept through Rhos, until the men of Pembroke bought him off with a promise of £100.",
+         "Beth wnaeth Llywelyn ab Iorwerth yn Rhos?",
+         "Yn 1217 rhydiodd Gleddau Wen yn Wolfsdale ac roedd yn barod i ymosod ar Hwlffordd pan wnaeth esgob Tyddewi heddwch, a rhoddodd y bwrdeisiaid bedwar ar hugain o wystlon iddo. Yn nyddiau cyntaf Medi 1220 daeth eto, dinistriodd gestyll Arberth a Chas-wis, rhoddodd dref Hwlffordd ar dân ar 5 Medi ac ysgubo drwy Ros, nes i wŷr Penfro ei brynu ymaith ag addewid o £100."),
+        ("Where did Henry Tudor land in 1485?",
+         "Henry Tudor, born in Pembroke Castle in 1457, landed with about 2,000 men at Mill Bay, a quiet cove on the Dale peninsula at the mouth of Milford Haven, on 7 August 1485. He marched to Haverfordwest and on through Wales, and on 22 August he won the battle of Bosworth and was proclaimed king.",
+         "Ble glaniodd Harri Tudur yn 1485?",
+         "Glaniodd Harri Tudur, a aned yng Nghastell Penfro yn 1457, gyda thua 2,000 o wŷr ym Mill Bay, cilfach dawel ar benrhyn Dale wrth geg Aberdaugleddau, ar 7 Awst 1485. Ymdeithiodd i Hwlffordd ac ymlaen drwy Gymru, ac ar 22 Awst enillodd frwydr Bosworth a’i gyhoeddi’n frenin."),
+    ],
+}

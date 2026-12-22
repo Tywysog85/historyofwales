@@ -66,7 +66,10 @@
 
   /* the name -> { hit: a town in the list or null, words: [[part, ...], ...] } where part = { t, e, type, a, b } */
   function decode(raw) {
-    var whole = norm(raw || ""), words = [];
+    var whole = norm(raw || ""), words = [], hit = TOWN[whole] || null;
+    /* a town found by its full name is explained from its own Welsh name, so "Newport (Pembrokeshire)" breaks down as
+       Trefdraeth, never as Casnewydd plus the county (review list 7, no. 127) */
+    if (hit && hit[1] && norm(hit[1]) !== whole) raw = hit[1];
     (raw || "").split(/[\s\-‐-―\/,.;:]+/).forEach(function (w) {
       var map = [], s = "", ch, k;
       for (k = 0; k < w.length; k++) { ch = norm(w[k]); if (ch) { s += ch; map.push(k); } }
@@ -80,7 +83,7 @@
         return { t: piece(c[0], c[1]), e: h.e || null, type: h.type, a: h.a, b: h.b };
       }));
     });
-    return { hit: TOWN[whole] || null, words: words };
+    return { hit: hit, words: words };
   }
 
   function show(e) { return e.k === "r" || e.k === "s" ? cap(e.w) : e.w; }

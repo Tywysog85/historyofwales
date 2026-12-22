@@ -19,3 +19,16 @@ en/people/index.html /en/people/steve-jones
 en/people/index.html /en/people/steve-jones-runner
 en/long-reads/vaughans-of-corsygedol.html /en/people/william-herbert
 en/places/cantref-penweddig.html /en/people/sulien
+en/cantrefi.html /en/places/cantref-cemais-mon
+en/cantrefi.html /en/places/cantref-cemais-dyfed
+en/places/cantref-cemais-dyfed.html /en/places/cantref-cemais-mon
+en/places/cantref-cemais-dyfed.html /en/places/newport-castle-pembrokeshire
+en/places/cantref-uwch-aeron.html /en/people/ieuan-fardd
+en/places/cantref-pebidiog.html /en/places/cantref-cemais-dyfed
+en/places/cantref-pebidiog.html /en/people/sulien
+en/places/cantref-daugleddau.html /en/places/cantref-cemais-dyfed
+en/places/cantref-rhos-dyfed.html /en/places/cantref-cemais-dyfed
+en/places/cantref-talgarth.html /en/places/talgarth
+en/places/cantref-talgarth.html /en/towns/talgarth
+en/places/cantref-talgarth.html /en/people/william-herbert
+en/places/cantref-emlyn.html /en/places/cantref-cemais-dyfed

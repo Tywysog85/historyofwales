@@ -275,7 +275,7 @@ CITES["pm-dabs-cy"] = src("Wicipedia", "Wicipedia", "Dannie Abse", "Welsh Wikipe
                           url="https://cy.wikipedia.org/wiki/Dannie_Abse", lang="cy")
 LONG["dannie-abse"] = dict(
     en=[
-        "Dannie Abse of Cardiff was a doctor by profession and a poet always, one of the best-known Welsh writers of his time. For the rest of his working life he was in charge of a chest clinic in London, and his poems, rooted in his own life, told among much else of his experience as a young Jew in Wales.[[cite:g56-guardian-abse,g56-bbccy-abse,g56-poetryfoundation-abse]]",
+        "Dannie Abse of Cardiff was a doctor by profession and a poet always, one of the best-known Welsh writers of his time. For most of his working life, from 1954 to 1989, he was in charge of a chest clinic in London, and his poems, rooted in his own life, told among much else of his experience as a young Jew in Wales.[[cite:g56-guardian-abse,g56-bbccy-abse,g56-poetryfoundation-abse]]",
         "|| Born | 22 September 1923, 161 Whitchurch Road, Gabalfa, Cardiff",
         "|| Family | Youngest of four; brother of Leo Abse MP and Wilfred Abse",
         "|| Work | Physician in a chest clinic, until 1989",
@@ -299,8 +299,8 @@ LONG["dannie-abse"] = dict(
         "Dannie Abse died on 28 September 2014, aged ninety-one, and a last collection, Ask the Moon, was due to appear the following year. On 9 April 2015 a tree was dedicated to him in the memorial garden at Cardiff City Stadium, with a plaque honouring his lifelong support of the Bluebirds.[[cite:g56-guardian-abse,g56-walesonline-abse]]",
     ],
     cy=[
-        "Meddyg wrth ei alwedigaeth a bardd bob amser oedd Dannie Abse o Gaerdydd, un o awduron mwyaf adnabyddus Cymru yn ei ddydd. Am weddill ei oes waith bu â gofal clinig y frest yn Llundain, a’i gerddi, wedi’u gwreiddio yn ei fywyd ei hun, yn adrodd ymhlith llawer peth arall ei brofiad fel Iddew ifanc yng Nghymru.[[cite:g56-guardian-abse,g56-bbccy-abse,g56-poetryfoundation-abse]]",
-        "|| Ganed | 22 Medi 1923, 161 Ffordd yr Eglwyswen, Gabalfa, Caerdydd",
+        "Meddyg wrth ei alwedigaeth a bardd bob amser oedd Dannie Abse o Gaerdydd, un o awduron mwyaf adnabyddus Cymru yn ei ddydd. Am y rhan fwyaf o’i oes waith, o 1954 hyd 1989, bu â gofal clinig y frest yn Llundain, a’i gerddi, wedi’u gwreiddio yn ei fywyd ei hun, yn adrodd ymhlith llawer peth arall ei brofiad fel Iddew ifanc yng Nghymru.[[cite:g56-guardian-abse,g56-bbccy-abse,g56-poetryfoundation-abse]]",
+        "|| Ganed | 22 Medi 1923, 161 Heol yr Eglwys Newydd, Gabalfa, Caerdydd",
         "|| Teulu | Yr ifancaf o bedwar; brawd Leo Abse AS a Wilfred Abse",
         "|| Gwaith | Meddyg mewn clinig y frest, hyd 1989",
         "|| Cerddi cyntaf | After Every Green Thing, 1949",
@@ -316,7 +316,7 @@ LONG["dannie-abse"] = dict(
         "Daeth ei gyfrol gyntaf o gerddi, After Every Green Thing, allan yn 1949, ac yn 1954 daeth Ash on a Young Man’s Sleeve, nofel a dynnwyd o’i fywyd ei hun. Yn 1951 priododd Joan Mercer, hanesydd celf ac awdur y golygodd lyfrau gyda hi wedyn; cawsant ddwy ferch a mab.[[cite:g56-telegraph-abse,g56-guardian-abse,g56-indep-joanabse]]",
         "Mae ei farddoniaeth yn bersonol, wedi’i thynnu o’i fywyd gartref ac yn y clinig, a thrwyddi rhed chwilio am ffydd sy’n tynnu ar ddelweddau’r traddodiad Iddewig a’r traddodiad Cristnogol fel ei gilydd. Ysgrifennodd ddramâu hefyd, a lwyfannwyd gyntaf yn Theatr y Questors yn Ealing, Theatr Repertory Birmingham a’r Young Vic, ac a ddarlledwyd ar radio’r BBC.[[cite:g56-guardian-abse]]",
         "## Gwobrau",
-        "Enillodd ei Selected Poems (1970) Wobr Lenyddiaeth Cyngor Celfyddydau Cymru, a derbyniodd Wobr Cholmondeley. Roedd yn Gymrawd y Gymdeithas Lenyddiaeth Frenhinol ac Academi Gymreig, ac yn Gymrawd er Anrhydedd Coleg Meddygaeth Prifysgol Cymru.[[cite:g56-poetryfoundation-abse]]",
+        "Enillodd ei Selected Poems (1970) Wobr Lenyddiaeth Cyngor Celfyddydau Cymru, a derbyniodd Wobr Cholmondeley. Roedd yn Gymrawd y Gymdeithas Lenyddiaeth Frenhinol a’r Academi Gymreig, ac yn Gymrawd er Anrhydedd Coleg Meddygaeth Prifysgol Cymru.[[cite:g56-poetryfoundation-abse]]",
         "## The Presence",
         "Wedi i’w wraig Joan gael ei lladd mewn damwain car yn 2005 ysgrifennodd The Presence (2007), atgofion o’r flwyddyn a ddilynodd. Enillodd Lyfr y Flwyddyn Cymru yn 2008. Enillodd ei gasgliad Running Late wobr Roland Mathias, ac enwebwyd ei nofel olaf, The Strange Case of Dr Simmonds and Dr Glas, am Wobr Booker yn 2002.[[cite:g56-guardian-abse,g56-indep-joanabse,g56-bbccy-abse,g56-poetryfoundation-abse]]",
         "## Ei gofio",
@@ -467,7 +467,7 @@ LONG["laura-ashley"] = dict(
         "Laura Ashley of Dowlais began with £10 and some headscarves printed on a kitchen table, and built a fashion house with its factory in Montgomeryshire and, at its peak, some five hundred shops around the world. Her name became known in every home for its flowered fabrics with the feel of the old countryside.[[cite:g56-dwb-lashley,g56-laheritage,g56-bbc-lashley-plaque,g02-bbc-lauraashley]]",
         "|| Born | 7 September 1925, 31 Station Terrace, Dowlais, Merthyr Tydfil",
         "|| Chapel | Hebron, Dowlais, where she loved the Welsh singing",
-        "|| War | Women’s Royal Naval Service, from 1942",
+        "|| War | Women’s Royal Naval Service, from 1943",
         "|| Began | Printed headscarves, Pimlico, 1953",
         "|| First shop | 35 Maengwyn Street, Machynlleth, 1961",
         "|| Factory | The old railway station at Carno, from 1967",
@@ -490,7 +490,7 @@ LONG["laura-ashley"] = dict(
         "Dechreuodd Laura Ashley o Ddowlais gyda £10 ac ychydig o sgarffiau pen wedi’u hargraffu ar fwrdd y gegin, ac adeiladodd dŷ ffasiwn gyda’i ffatri ym Maldwyn ac, ar ei anterth, tua phum cant o siopau o gwmpas y byd. Daeth ei henw yn adnabyddus ym mhob aelwyd am ei defnyddiau blodeuog â naws hen gefn gwlad.[[cite:g56-dwb-lashley,g56-laheritage,g56-bbc-lashley-plaque,g02-bbc-lauraashley]]",
         "|| Ganed | 7 Medi 1925, 31 Station Terrace, Dowlais, Merthyr Tudful",
         "|| Capel | Hebron, Dowlais, lle carai’r canu Cymraeg",
-        "|| Rhyfel | Gwasanaeth Llynges Frenhinol y Merched, o 1942",
+        "|| Rhyfel | Gwasanaeth Llynges Frenhinol y Merched, o 1943",
         "|| Dechrau | Sgarffiau pen wedi’u hargraffu, Pimlico, 1953",
         "|| Siop gyntaf | 35 Stryd Maengwyn, Machynlleth, 1961",
         "|| Ffatri | Hen orsaf reilffordd Carno, o 1967",

@@ -1,0 +1,8 @@
+"""In Brief for the Cantref Bychan (the Cantrefi of Wales section, 22 Dec 2026), from the page's own text."""
+
+BRIEF = {
+    "place-cantref-bychan.html": dict(
+        en='The Cantref Bychan, ‘the little cantref’, was the part of Ystrad Tywi that ran for thirty miles along the south bank of the Tywi from Ystrad Ffin towards Carmarthen, with the three commotes of Hirfryn, Perfedd and Is Cennen and the Black Mountain, where the Usk rises, behind them. Richard fitz Pons built its castle at Llandovery, ‘the church amid the waters’, before 1116; the Lord Rhys took it in 1162, and Henry II recognised the cantref as his at Pembroke in 1171. Rhys Gryg kept Rhiwallon and the Physicians of Myddfai, Carreg Cennen stood on its crag in Is Cennen, Llywelyn ap Gruffudd Fychan was put to death at Llandovery in 1401 for standing by Owain Glyndŵr, and Rhys Prichard, the Vicar of Llandovery, wrote Canwyll y Cymry.',
+        cy='Y Cantref Bychan oedd y rhan o Ystrad Tywi a ymestynnai am ddeng milltir ar hugain ar hyd glan ddeheuol Tywi o Ystrad Ffin tua Chaerfyrddin, gyda thri chwmwd Hirfryn, Perfedd ac Is Cennen a’r Mynydd Du, lle mae Wysg yn tarddu, y tu ôl iddynt. Cododd Richard fitz Pons ei gastell yn Llanymddyfri, ‘yr eglwys ymysg y dyfroedd’, cyn 1116; cipiodd yr Arglwydd Rhys ef yn 1162, a chydnabu Harri II y cantref yn eiddo iddo ym Mhenfro yn 1171. Cynhaliodd Rhys Gryg Rhiwallon a Meddygon Myddfai, safai Carreg Cennen ar ei chlogwyn yn Is Cennen, rhoddwyd Llywelyn ap Gruffudd Fychan i farwolaeth yn Llanymddyfri yn 1401 am sefyll gydag Owain Glyndŵr, ac ysgrifennodd Rhys Prichard, Ficer Llanymddyfri, Ganwyll y Cymry.',
+        about=dict(jobTitle=None, events=[], alternateName=None, homeLocation=None)),
+}

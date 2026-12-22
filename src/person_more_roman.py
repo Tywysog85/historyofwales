@@ -50,11 +50,11 @@ CITES["pxr-jul"] = wp("Julius and Aaron", "Julius_and_Aaron",
     "Jeremy K. Knight believed Gildas’ information on Julius and Aaron should be taken seriously, for he was ‘a muddled, but honest, witness’; the record of about 1113 tells how the Norman landowner Robert of Chandos gave land including the church of Julius and Aaron to Bec; both churches are named again in confirmations of Goldcliff’s endowment of about 1154–58 and of 1204 by Hubert Walter, Archbishop of Canterbury; a lease of 1728 lists fields including Cae’r Fynwent, the field of the graveyard; the site is now a sloping field beside houses called Mount St Alban.",
     "Credai Jeremy K. Knight y dylid cymryd gwybodaeth Gildas am Julius ac Aaron o ddifrif, oherwydd ei fod yn ‘dyst dryslyd, ond gonest’; mae cofnod o tua 1113 yn dweud sut y rhoddodd y tirfeddiannwr Normanaidd Robert de Chandos dir yn cynnwys eglwys Julius ac Aaron i Bec; enwir y ddwy eglwys eto mewn cadarnhadau o waddol Goldcliff tua 1154–58 ac yn 1204 gan Hubert Walter, Archesgob Caergaint; mae prydles o 1728 yn rhestru caeau gan gynnwys Cae’r Fynwent; mae’r safle bellach yn gae ar lethr ger tai o’r enw Mount St Alban.")
 ADD["julius-and-aaron"] = dict(en=[
-    "## The city of the legions",
-    "When Gerald of Wales passed through Caerleon, the city of the legions, he described its Roman palaces and great tower, its hot baths, temples and theatres within fine walls, and he recorded that Julius and Aaron were buried there.[[cite:g09-gerald-caerleon]]",
+    "## Gerald at Caerleon",
+    "When Gerald of Wales passed through Caerleon, the city of the legions, he described its Roman palaces and great tower, its hot baths, temples and theatres within fine walls.[[cite:g09-gerald-caerleon]]",
 ], cy=[
-    "## Dinas y llengoedd",
-    "Pan aeth Gerallt Gymro drwy Gaerllion, dinas y llengoedd, disgrifiodd ei phalasau Rhufeinig a’i thŵr mawr, ei baddonau poeth, ei themlau a’i theatrau o fewn muriau gwych, a chofnododd fod Julius ac Aaron wedi’u claddu yno.[[cite:g09-gerald-caerleon]]",
+    "## Gerallt yng Nghaerllion",
+    "Pan aeth Gerallt Gymro drwy Gaerllion, dinas y llengoedd, disgrifiodd ei phalasau Rhufeinig a’i thŵr mawr, ei baddonau poeth, ei themlau a’i theatrau o fewn muriau gwych.[[cite:g09-gerald-caerleon]]",
 ])
 
 # ---------------------------------------------------------------- Cynan Meiriadog
@@ -92,10 +92,10 @@ CITES["pxr-elen"] = wp("Saint Elen", "Saint_Elen",
     "Elen yw nawddsant Llanelan yng ngorllewin Gŵyr ac eglwys Penisa’r-waun ger Caernarfon; ei gŵyl yw 22 Mai; mae dros ugain o ffynhonnau sanctaidd ym Mhrydain wedi’u cysegru i ‘Sant Helen’, a gymerir yn aml i anrhydeddu Helena; fe’i drysir yn aml â Helena o Gaergystennin, mam Cystennin, a fu fyw tua thrigain mlynedd ynghynt, ac felly fe’i gelwir weithiau yn Elen o Gaernarfon; ystyrir hi’n nawddsant adeiladwyr ffyrdd ac amddiffynnydd teithwyr, ac mae’r ffyrdd Sarn Helen a Llwybr Elen yn dwyn ei henw; mae Sulpicius Severus a Gregory o Tours yn cofnodi i Facsen a’i wraig gyfarfod â Martin o Tours yng Ngâl.")
 ADD["elen-luyddog"] = dict(en=[
     "## Saint of the roads",
-    "Wales keeps her as a saint as well as an empress. After her husband’s death in 388 she seems to have gone back to Arfon, where she was honoured as a saint: there was a Capel Elen and a Ffynnon Elen at Caernarfon, and Roman roads and old mountain tracks in Wales are still called Sarn Elen, Ffordd Elen or Llwybr Elen. Sulpicius Severus tells how the empress of Maximus, whom he does not name, hung upon the words of Saint Martin of Tours by day and by night.[[cite:g62-wcd-elen]]",
-    "Her story has often been tangled with that of Helena, mother of the emperor Constantine, for Henry of Huntingdon first made Helena the daughter of a Coel, king of Colchester, and Geoffrey of Monmouth followed him. The Welsh tradition remembers Elen’s own children: Bonedd y Saint makes her the mother of Saint Peblig by Macsen, and the tract of the Twenty-four Mightiest Kings gives them three sons, Peblig, Custennin and Owain Finddu.[[cite:g62-wcd-coel,g62-wcd-elen]]",
+    "Wales keeps her as a saint as well as an empress: there was a Capel Elen and a Ffynnon Elen at Caernarfon, and Roman roads and old mountain tracks in Wales are still called Sarn Elen, Ffordd Elen or Llwybr Elen.[[cite:g62-wcd-elen]]",
+    "Her story has often been tangled with that of Helena, mother of the emperor Constantine, for Henry of Huntingdon first made Helena the daughter of a Coel, king of Colchester, and Geoffrey of Monmouth followed him.[[cite:g62-wcd-coel,g62-wcd-elen]]",
 ], cy=[
     "## Santes y ffyrdd",
-    "Mae Cymru’n ei chadw’n santes yn ogystal ag ymerodres. Wedi marw ei gŵr yn 388 mae’n debyg iddi fynd yn ôl i Arfon, lle’i hanrhydeddwyd yn santes: roedd Capel Elen a Ffynnon Elen yng Nghaernarfon, a gelwir ffyrdd Rhufeinig a hen lwybrau mynydd yng Nghymru o hyd yn Sarn Elen, Ffordd Elen neu Lwybr Elen. Mae Sulpicius Severus yn adrodd sut y gwrandawai ymerodres Macsen, nas enwir ganddo, ar eiriau Sant Martin o Tours ddydd a nos.[[cite:g62-wcd-elen]]",
-    "Clymwyd ei hanes yn aml wrth hanes Helena, mam yr ymerawdwr Cystennin, oherwydd Henry o Huntingdon a wnaeth Helena gyntaf yn ferch i ryw Goel, brenin Colchester, a dilynodd Sieffre o Fynwy ef. Mae’r traddodiad Cymreig yn cofio plant Elen ei hun: mae Bonedd y Saint yn ei gwneud yn fam i Sant Peblig gan Facsen, ac mae traethawd y Pedwar Brenin ar Hugain Cadarnaf yn rhoi iddynt dri mab, Peblig, Custennin ac Owain Finddu.[[cite:g62-wcd-coel,g62-wcd-elen]]",
+    "Mae Cymru’n ei chadw’n santes yn ogystal ag ymerodres: roedd Capel Elen a Ffynnon Elen yng Nghaernarfon, a gelwir ffyrdd Rhufeinig a hen lwybrau mynydd yng Nghymru o hyd yn Sarn Elen, Ffordd Elen neu Lwybr Elen.[[cite:g62-wcd-elen]]",
+    "Clymwyd ei hanes yn aml wrth hanes Helena, mam yr ymerawdwr Cystennin, oherwydd Henry o Huntingdon a wnaeth Helena gyntaf yn ferch i ryw Goel, brenin Colchester, a dilynodd Sieffre o Fynwy ef.[[cite:g62-wcd-coel,g62-wcd-elen]]",
 ])

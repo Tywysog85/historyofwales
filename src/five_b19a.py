@@ -599,37 +599,19 @@ ADD["battle:shrewsbury1069"] = dict(
 # ---------------------------------------------------------------- Einion Frenin
 ADD["person:einion-frenin"] = dict(
     en=[
-        "## His Brother Seiriol",
-        "Of Einion’s brothers, the best remembered is Seiriol, the saint Einion set over Penmon. In Môn he was called Seiriol Wyn, Seiriol the Fair, and his well under a rock at Penmon was still visited when Baring-Gould and Fisher wrote.[[cite:g62-lbs-seiriol]]",
-        "Seiriol used to withdraw to Ynys Seiriol, Puffin Island, where the ruins of his church stand, and where Maelgwn Gwynedd was buried in AD 547. He and Cybi of Caergybi were close friends, and met at their wells at Clorach, midway between Penmon and Holyhead.[[cite:g62-lbs-seiriol]]",
-        "The côr that Einion founded became one of the great schools of Gwynedd. A manuscript in the Iolo collection says that Côr Seiriol and Côr Beuno were the most famous for learning in Gwynedd, and that even the men of Llychlyn, the Norse settlers, came to Côr Seiriol to gain knowledge.[[cite:f18b-lbs4-seiriol]] Llywelyn the Great refounded the priory at Penmon in 1221.[[cite:g62-lbs-seiriol]]",
-        "## Enlli, the Island of the Saints",
-        "Einion’s other great gift was Enlli. Cadfan, whom he called from Tywyn, had come into Wales from Armorica at the head of a large company of saints, among them Padarn, Tydecho, Tanwg, Tegai, Trillo, Baglan and many more.[[cite:g62-lbs-cadfan]]",
-        "Under Cadfan as its first abbot, Enlli became the isle of the saints, where twenty thousand saints are said to lie, and three pilgrimages there were held equal to one to Rome.[[cite:g62-lbs-cadfan]]",
         "## The Tower of 1534",
         "The church Einion founded at Llanengan stands today much as it was rebuilt in the sixteenth century. Cadw records that the old church, known from the thirteenth century, was remodelled between 1520 and 1534 as the nave of the present building, with a south aisle of the same size beside it, and that the west tower was added in 1534.[[cite:f19a-cadw-llanengan]]",
         "The worn Latin inscription across the tower is said to read that the tower was built in honour of Saint Einion, king of Wales and apostle of the Scots, in the year of the Lord 1534.[[cite:f19a-cadw-llanengan]]",
         "Inside are two superb screens of about 1530, one still with its rood loft, carved with water-leaf, fleur-de-lys, rose and vine, and six stalls with carved lions on their bench ends. F. H. Crossley saw likenesses between them and the screen at Llanegryn, and they are said to have come from Cymer Abbey.[[cite:f19a-cadw-llanengan]]",
-        "Leland, who came in the 1530s, found that it had lately been a great pilgrimage church, and Cadw lists it in the first grade as a complete medieval church of outstanding interest.[[cite:f19a-cadw-llanengan]]",
-        "## The Islands of Tudwal",
-        "Einion’s parish runs down to the sea. St Tudwal’s Islands, East and West, lie off the south coast of Llŷn in the parish of Llanengan, and on the eastern island stood a small chapel of Tudwal, named in the taxation of 1291 as the church of the prior of Ynys Tudwal. Ffynnon Dudwal, on Penrhyn in Llanengan, was a spring of crystal water.[[cite:g63-lbs-tudwal]]",
+        "Cadw lists it in the first grade as a complete medieval church of outstanding interest.[[cite:f19a-cadw-llanengan]]",
         "So from Penmon in the east of Môn to Enlli off the tip of Llŷn, the holy places of north-west Wales keep the memory of the king who gave them their beginning.[[cite:sp-einion-lbs]]",
     ],
     cy=[
-        "## Ei frawd Seiriol",
-        "O frodyr Einion, yr un a gofir orau yw Seiriol, y sant a osododd Einion dros Benmon. Ym Môn fe’i gelwid yn Seiriol Wyn, ac roedd pobl yn dal i gyrchu at ei ffynnon dan graig ym Mhenmon pan ysgrifennai Baring-Gould a Fisher.[[cite:g62-lbs-seiriol]]",
-        "Byddai Seiriol yn encilio i Ynys Seiriol, lle saif adfeilion ei eglwys, ac yno y claddwyd Maelgwn Gwynedd yn 547 OC. Roedd ef a Chybi o Gaergybi yn gyfeillion mynwesol, a byddent yn cwrdd wrth eu ffynhonnau yng Nghlorach, hanner ffordd rhwng Penmon a Chaergybi.[[cite:g62-lbs-seiriol]]",
-        "Daeth y côr a sefydlodd Einion yn un o ysgolion mawr Gwynedd. Dywed llawysgrif yng nghasgliad Iolo mai Côr Seiriol a Chôr Beuno oedd yr enwocaf am ddysg yng Ngwynedd, ac y deuai hyd yn oed gwŷr Llychlyn, y gwladychwyr o’r Gogledd, i Gôr Seiriol i ennill gwybodaeth.[[cite:f18b-lbs4-seiriol]] Ailsefydlodd Llywelyn Fawr y priordy ym Mhenmon yn 1221.[[cite:g62-lbs-seiriol]]",
-        "## Enlli, ynys y saint",
-        "Rhodd fawr arall Einion oedd Enlli. Daethai Cadfan, a alwodd ef o Dywyn, i Gymru o Lydaw ar ben cwmni mawr o saint, yn eu plith Padarn, Tydecho, Tanwg, Tegai, Trillo, Baglan a llawer mwy.[[cite:g62-lbs-cadfan]]",
-        "Dan Gadfan yn abad cyntaf, daeth Enlli yn ynys y saint, lle dywedir bod ugain mil o saint yn gorwedd, a chyfrifid tair pererindod yno yn gyfwerth ag un i Rufain.[[cite:g62-lbs-cadfan]]",
         "## Tŵr 1534",
         "Saif yr eglwys a sefydlodd Einion yn Llanengan heddiw yn debyg iawn i’r modd yr ailgodwyd hi yn yr unfed ganrif ar bymtheg. Mae Cadw yn cofnodi i’r hen eglwys, a adwaenir o’r drydedd ganrif ar ddeg, gael ei hailwampio rhwng 1520 a 1534 yn gorff i’r eglwys bresennol, ag eil ddeheuol o’r un maint wrth ei hochr, ac i’r tŵr gorllewinol gael ei ychwanegu yn 1534.[[cite:f19a-cadw-llanengan]]",
         "Dywedir bod yr arysgrif Ladin dreuliedig ar draws y tŵr yn dweud i’r tŵr gael ei godi er anrhydedd i Sant Einion, brenin Cymru ac apostol yr Albanwyr, ym mlwyddyn yr Arglwydd 1534.[[cite:f19a-cadw-llanengan]]",
         "Y tu mewn mae dwy sgrin wych o tua 1530, ac un ohonynt â’i llofft grog o hyd, wedi’u cerfio â dail dŵr, fleur-de-lys, rhosyn a gwinwydden, a chwe sedd gôr â llewod wedi’u cerfio ar bennau’r meinciau. Gwelai F. H. Crossley debygrwydd rhyngddynt a sgrin Llanegryn, a dywedir iddynt ddod o Abaty Cymer.[[cite:f19a-cadw-llanengan]]",
-        "Gwelodd Leland, a ddaeth yno yn y 1530au, iddi fod yn eglwys bererindod fawr yn ddiweddar, ac mae Cadw yn ei rhestru yn y radd gyntaf fel eglwys ganoloesol gyflawn o ddiddordeb eithriadol.[[cite:f19a-cadw-llanengan]]",
-        "## Ynysoedd Tudwal",
-        "Mae plwyf Einion yn ymestyn at y môr. Gorwedd Ynysoedd Tudwal, y Ddwyreiniol a’r Orllewinol, oddi ar arfordir deheuol Llŷn ym mhlwyf Llanengan, ac ar yr ynys ddwyreiniol safai capel bach i Dudwal, a enwir yn nhrethiad 1291 yn eglwys prior Ynys Tudwal. Ffynnon o ddŵr gloyw oedd Ffynnon Dudwal, ar y Penrhyn yn Llanengan.[[cite:g63-lbs-tudwal]]",
+        "Mae Cadw yn ei rhestru yn y radd gyntaf fel eglwys ganoloesol gyflawn o ddiddordeb eithriadol.[[cite:f19a-cadw-llanengan]]",
         "Felly o Benmon yn nwyrain Môn i Enlli oddi ar flaen Llŷn, mae mannau sanctaidd gogledd-orllewin Cymru yn cadw cof am y brenin a roddodd iddynt eu dechrau.[[cite:sp-einion-lbs]]",
     ],
 )
@@ -642,7 +624,7 @@ ADD["person:gwynog"] = dict(
         "At his own last request his body was laid in a boat and given to the waves. On 11 May a body came ashore at Crouesty, by Arzon in Brittany, and the monks of Rhuys buried it in their church. His day is 29 January.[[cite:g28-bg-gildas]]",
         "## Finnian and the Great Mortality",
         "Finnian, with whom Gwynog sailed to Ireland, had spent many years studying in Britain and made a friend of Cadog, who built a chapel in his honour near Llancarfan.[[cite:lr2-lbs-cadoc]]",
-        "The Annals of Ulster record that Finnian of Clonard died in the great mortality of AD 549, together with Colum of Terryglass.[[cite:dv-au]] By then his British pupil had his own foundation at Kilglin in Meath, where the Irish kept his day as Genoc and Mogenoc.[[cite:sp-gwynog-lbs]]",
+        "The Annals of Ulster record that Finnian of Clonard died in the great mortality of AD 549, together with Colum of Terryglass.[[cite:dv-au]]",
         "## The Church Under Allt Wnog",
         "Gwynog’s church at Llanwnog is old. It is named in the Norwich Taxation of 1254 as ‘capella de Lanwennic’, and its once round churchyard points to an early medieval beginning; it is said to have been founded in the sixth century as a daughter church of Llandinam.[[cite:f19a-cpat-llanwnog]]",
         "The building of today is mainly of the fifteenth century. It is one long cell of nave and chancel, restored in 1863 by R. K. Penson, with a timber bell turret over its west end, and some of its red sandstone is said to have been brought from the Roman site at Caersws.[[cite:f19a-cadw-llanwnog,f19a-cpat-llanwnog]]",
@@ -658,7 +640,7 @@ ADD["person:gwynog"] = dict(
         "Ar ei gais olaf ei hun gosodwyd ei gorff mewn cwch a’i roi i’r tonnau. Ar 11 Mai daeth corff i’r lan yn Crouesty, ger Arzon yn Llydaw, a chladdodd mynaich Rhuys ef yn eu heglwys. Ei ddydd yw 29 Ionawr.[[cite:g28-bg-gildas]]",
         "## Ffinian a’r Farwolaeth Fawr",
         "Roedd Ffinian, yr hwyliodd Gwynog gydag ef i Iwerddon, wedi treulio blynyddoedd lawer yn astudio ym Mhrydain ac wedi gwneud cyfaill o Gadog, a gododd gapel er anrhydedd iddo ger Llancarfan.[[cite:lr2-lbs-cadoc]]",
-        "Mae Annalau Ulster yn cofnodi i Ffinian o Clonard farw yn y farwolaeth fawr yn 549 OC, ynghyd â Colum o Terryglass.[[cite:dv-au]] Erbyn hynny roedd gan ei ddisgybl o Frython ei sefydliad ei hun yn Kilglin ym Meath, lle cadwai’r Gwyddelod ei ddydd fel Genoc a Mogenoc.[[cite:sp-gwynog-lbs]]",
+        "Mae Annalau Ulster yn cofnodi i Ffinian o Clonard farw yn y farwolaeth fawr yn 549 OC, ynghyd â Colum o Terryglass.[[cite:dv-au]]",
         "## Yr eglwys dan Allt Wnog",
         "Mae eglwys Gwynog yn Llanwnog yn hen. Fe’i henwir yn Nhrethiad Norwich 1254 fel ‘capella de Lanwennic’, ac mae ei mynwent a fu unwaith yn grwn yn awgrymu dechreuad yn yr Oesoedd Canol cynnar; dywedir iddi gael ei sefydlu yn y chweched ganrif yn ferch eglwys i Landinam.[[cite:f19a-cpat-llanwnog]]",
         "O’r bymthegfed ganrif yn bennaf y mae’r adeilad heddiw. Un gell hir ydyw, o gorff a changell, a adferwyd yn 1863 gan R. K. Penson, â thyred clychau pren dros ei phen gorllewinol, a dywedir i rai o’i cherrig tywodfaen coch ddod o’r safle Rhufeinig yng Nghaersŵs.[[cite:f19a-cadw-llanwnog,f19a-cpat-llanwnog]]",
@@ -989,12 +971,6 @@ _put("person:sian-phillips", "Her stage life has run",
 _put("battle:shrewsbury1069", "Shrewsbury was now to be a Norman stronghold",
      "The town that the rising had burnt was now in the keeping of a soldier whom Orderic plainly admired.[[cite:f19a-orderic-1069]]",
      "Roedd y dref a losgwyd yn y gwrthryfel bellach yng ngofal milwr yr oedd Orderic yn amlwg yn ei edmygu.[[cite:f19a-orderic-1069]]")
-
-_put("person:einion-frenin", "Einion’s parish runs down to the sea.",
-     "The name Tudweiliog in Llŷn means ‘Tudwal’s land’, and in Brittany Tudwal is remembered as the founder of the great "
-     "monastery of Tréguier and its patron saint.[[cite:g63-lbs-tudwal]]",
-     "Ystyr yr enw Tudweiliog yn Llŷn yw ‘tir Tudwal’, ac yn Llydaw cofir am Dudwal fel sylfaenydd mynachlog fawr Tréguier "
-     "a’i nawddsant.[[cite:g63-lbs-tudwal]]")
 
 _put("person:gwynog", "Its great treasure is a rood screen",
      "The Rev. J. Parker recorded the screen in 1828–32, and it is for this screen, of exceptional quality, that Cadw lists "

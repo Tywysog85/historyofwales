@@ -278,7 +278,7 @@ LONG["daniel-rowland"] = dict(
         "|| Ei eglwys | Llangeitho, Ceredigion",
         "|| Bu farw | 16 Hydref 1790",
         "## Mab o Nantcwnlle",
-        "Ganed Daniel yn 1713 ym Mhantybeudy ym mhlwyf Nantcwnlle, Ceredigion, mab Daniel a Janet Rowland; daliai ei dad fywiolaethau Nantcwnlle a Llangeitho. Yn ôl traddodiad cafodd ysgol yn Henffordd. Wedi ei urddo’n ddiacon yn 1734 ac yn offeiriad yn 1735, daeth yn gurad i’w frawd John yn y ddau blwyf hynny, ac yn 1734 priododd Eleanor Davies o Gaer-llugest.[[cite:pt-rowland-dwb,ag-dwb-rowland]]",
+        "Ganed Daniel yn 1713 ym Mhantybeudy ym mhlwyf Nantcwnlle, Ceredigion, mab Daniel a Janet Rowland; daliai ei dad fywoliaethau Nantcwnlle a Llangeitho. Yn ôl traddodiad cafodd ysgol yn Henffordd. Wedi ei urddo’n ddiacon yn 1734 ac yn offeiriad yn 1735, daeth yn gurad i’w frawd John yn y ddau blwyf hynny, ac yn 1734 priododd Eleanor Davies o Gaer-llugest.[[cite:pt-rowland-dwb,ag-dwb-rowland]]",
         "## Llais gras",
         "Tua 1735 clywodd y mawr Griffith Jones o Landdowror yn pregethu, a newidiwyd ei fywyd. Ar y dechrau taranai yn erbyn pechod, ond ar gyngor Philip Pugh daeth i bregethu gras yn hytrach na’r ddeddf. Yn 1737 cyfarfu â Howell Harris, a gyda’i gilydd gyrasant y diwygiad mawr yng Nghymru yn ei flaen.[[cite:pt-rowland-dwb,g36-bbc-hymnwriters]]",
         "## Llangeitho",

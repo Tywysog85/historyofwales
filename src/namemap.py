@@ -110,7 +110,7 @@ def page(have):
              f'<p><button type="button" class="btn" data-random>{bi("Show me a place", "Dangos lle i mi")}</button></p></div>')
     tool = (f'<div class="nm-chips" role="group" aria-label="Pick a word‖Dewis gair">{chips}</div>'
             f'<p class="nm-count" aria-live="polite" data-count></p>'
-            f'<div class="nm-top"><div class="nm-mapbox">{the_map(rs)}</div><div class="nm-side" aria-live="polite">{start}{cards}</div></div>'
+            f'<div class="nm-top"><div class="nm-mapbox">{the_map(rs)}</div><div class="nm-side" aria-live="polite">{start}{cards}<p class="nm-more" data-more hidden><button type="button" class="btn" data-random>{bi("Show me another place", "Dangos lle arall i mi")}</button></p></div></div>'
             f'<p class="more-row"><a class="btn" href="towns.html#tw-in">{bi("Decode any other Welsh place name", "Datgodio unrhyw enw lle arall")} →</a> '
             f'<a class="btn" href="towns.html">{bi("Every town and village, with its history", "Pob tref a phentref, gyda’i hanes")} →</a></p>')
     links = (f'<div class="pager"><a class="btn" href="story-welsh-names-return.html">{bi("The Welsh names come home", "Yr enwau Cymraeg yn dod adref")} →</a>'
@@ -161,10 +161,10 @@ CSS = """
 
 JS = r"""<script>(function(){var map=document.querySelector(".nm-map");if(!map)return;
 var dots=[].slice.call(map.querySelectorAll(".nm-dot")),chips=[].slice.call(document.querySelectorAll(".nm-chips .chip")),
-pin=map.querySelector(".nm-pin"),label=pin.querySelector("text"),start=document.querySelector("[data-start]"),count=document.querySelector("[data-count]"),cur=null,el="";
+pin=map.querySelector(".nm-pin"),label=pin.querySelector("text"),start=document.querySelector("[data-start]"),count=document.querySelector("[data-count]"),more=document.querySelector("[data-more]"),cur=null,el="";
 var cy=function(){return document.documentElement.classList.contains("cy")};
 function show(n,scroll){var c=document.getElementById("n-"+n),d=map.querySelector('.nm-dot[data-n="'+n+'"]');if(!c||!d)return;
-[].forEach.call(document.querySelectorAll("[data-card]"),function(x){x.hidden=x!==c});start.hidden=true;
+[].forEach.call(document.querySelectorAll("[data-card]"),function(x){x.hidden=x!==c});start.hidden=true;if(more)more.hidden=false;
 if(cur)cur.classList.remove("sel");cur=d;d.classList.add("sel");
 var x=+d.getAttribute("data-x"),y=+d.getAttribute("data-y");pin.setAttribute("transform","translate("+x+" "+y+")");pin.classList.add("on");
 label.textContent=c.querySelector("h2").textContent;var a=x<90?"start":x>510?"end":"middle";label.setAttribute("text-anchor",a);
@@ -173,11 +173,12 @@ try{history.replaceState(null,"","#n-"+n)}catch(err){}
 if(scroll){var r=c.getBoundingClientRect();if(r.top>innerHeight-80||r.bottom<0)c.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"start"})}}
 function pick(k){el=k;var on=0;chips.forEach(function(b){var s=b.getAttribute("data-el")===k;b.classList.toggle("on",s);b.setAttribute("aria-pressed",s?"true":"false")});
 dots.forEach(function(d){var hit=!k||(" "+d.getAttribute("data-t")+" ").indexOf(" "+k+" ")>=0;d.classList.toggle("off",!hit);if(hit)on++});
-if(cur&&cur.classList.contains("off")){cur.classList.remove("sel");pin.classList.remove("on");cur=null}
+if(cur&&cur.classList.contains("off")){cur.classList.remove("sel");pin.classList.remove("on");cur=null;[].forEach.call(document.querySelectorAll("[data-card]"),function(x){x.hidden=true});start.hidden=false;if(more)more.hidden=true;label.textContent="";try{history.replaceState(null,"",location.pathname+location.search)}catch(err){}}dots.forEach(function(d){var o=d.classList.contains("off");d.setAttribute("tabindex",o?"-1":"0");if(o)d.setAttribute("aria-hidden","true");else d.removeAttribute("aria-hidden")});
 count.textContent=k?(cy()?on+" o leoedd ag “"+chips.filter(function(b){return b.classList.contains("on")})[0].querySelector("b").textContent+"” yn yr enw":on+" places with “"+chips.filter(function(b){return b.classList.contains("on")})[0].querySelector("b").textContent+"” in the name"):""}
-dots.forEach(function(d){d.addEventListener("click",function(){show(d.getAttribute("data-n"),true)});d.addEventListener("keydown",function(ev){if(ev.key==="Enter"||ev.key===" "){ev.preventDefault();show(d.getAttribute("data-n"),true)}})});
+dots.forEach(function(d){d.addEventListener("click",function(){show(d.getAttribute("data-n"),true)});d.addEventListener("keydown",function(ev){if((ev.key==="Enter"||ev.key===" ")&&!d.classList.contains("off")){ev.preventDefault();show(d.getAttribute("data-n"),true)}})});
 chips.forEach(function(b){b.addEventListener("click",function(){pick(b.getAttribute("data-el"))})});
-var rnd=document.querySelector("[data-random]");if(rnd)rnd.addEventListener("click",function(){var live=dots.filter(function(d){return!d.classList.contains("off")});var d=live[Math.floor(Math.random()*live.length)];if(d)show(d.getAttribute("data-n"),true)});
+/* "Show me another place" stays once a place is open, keeps to the chosen word, and never picks the same place twice running (review list 6, no. 115) */
+[].forEach.call(document.querySelectorAll("[data-random]"),function(rnd){rnd.addEventListener("click",function(){var live=dots.filter(function(d){return!d.classList.contains("off")&&d!==cur});if(!live.length&&cur)live=[cur];var d=live[Math.floor(Math.random()*live.length)];if(d)show(d.getAttribute("data-n"),true)})});
 var h=(location.hash||"").match(/^#n-([a-z0-9-]+)$/);if(h)show(h[1],false)})();</script>
 """
 

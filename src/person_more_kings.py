@@ -48,12 +48,12 @@ CITES["pxg-cyn-wx"] = wp("Wroxeter", "Wroxeter",
     "Viroconium oedd y bedwaredd ddinas fwyaf ym Mhrydain Rufeinig, a chredir bod dros 15,000 o bobl yno ar ei hanterth; ymhlith ei hadeiladau cyhoeddus roedd baddonau a fforwm â cholofnau; ailddarganfuwyd y baddonau yn 1859 pan ddechreuodd gweithwyr gloddio; codwyd fila Rufeinig newydd yn 2010 ar gyfer rhaglen Channel 4 a’i hagor i’r cyhoedd ar 19 Chwefror 2011.")
 ADD["cyngen"] = dict(en=[
     "## The kingdom of Powys",
-    "Cyngen’s Powys was the kingdom of the line of Brochwel Ysgithrog, and he was the last of that ancient dynasty to rule it. In his day, about 829, the History of the Britons was gathered in Gwynedd, and among the ancient cities of the island of Britain it lists Cair Urnahc, which its translator takes to be Wroxeter, the Roman Viroconium. The pillar Cyngen raised for his great-grandfather was set up in the ninth century, in a valley of Iâl.[[cite:pk-cyngen-dwb,historia-brittonum,g70-hb-cities,g10-cadw-eliseg]]",
+    "Cyngen’s Powys was the kingdom of the line of Brochwel Ysgithrog, and he was the last of that ancient dynasty to rule it. In his day, about 829, the History of the Britons was gathered in Gwynedd, and among the ancient cities of the island of Britain it lists Cair Urnahc, which its translator takes to be Wroxeter, the Roman Viroconium.[[cite:pk-cyngen-dwb,historia-brittonum,g70-hb-cities,g10-cadw-eliseg]]",
     "## Caer Guricon",
     "Viroconium had been the fourth largest city of Roman Britain, home to about 15,000 people at its height, with a civic bath house, a market place and more than two hundred houses. In 2011 a Roman villa, built with the old tools and methods for a television series on the plan of a building dug up at Wroxeter, was opened to visitors, and in 2024 archaeologists found there a mosaic of dolphins and fish.[[cite:g70-bbc-wroxeter,g70-bbc-wroxeter-mosaic]]",
 ], cy=[
     "## Teyrnas Powys",
-    "Powys Cyngen oedd teyrnas llinach Brochwel Ysgithrog, ac ef oedd yr olaf o’r hen linach honno i’w llywodraethu. Yn ei ddydd ef, tua 829, casglwyd Hanes y Brythoniaid yng Ngwynedd, ac ymhlith hen ddinasoedd ynys Prydain mae’n rhestru Cair Urnahc, a gymerir gan ei gyfieithydd i fod yn Wroxeter, Viroconium y Rhufeiniaid. Codwyd y piler a gododd Cyngen i’w hen daid yn y nawfed ganrif, mewn dyffryn yn Iâl.[[cite:pk-cyngen-dwb,historia-brittonum,g70-hb-cities,g10-cadw-eliseg]]",
+    "Powys Cyngen oedd teyrnas llinach Brochwel Ysgithrog, ac ef oedd yr olaf o’r hen linach honno i’w llywodraethu. Yn ei ddydd ef, tua 829, casglwyd Hanes y Brythoniaid yng Ngwynedd, ac ymhlith hen ddinasoedd ynys Prydain mae’n rhestru Cair Urnahc, a gymerir gan ei gyfieithydd i fod yn Wroxeter, Viroconium y Rhufeiniaid.[[cite:pk-cyngen-dwb,historia-brittonum,g70-hb-cities,g10-cadw-eliseg]]",
     "## Caer Guricon",
     "Viroconium fu’r bedwaredd ddinas fwyaf ym Mhrydain Rufeinig, yn gartref i tua 15,000 o bobl ar ei hanterth, gyda baddondy dinesig, marchnadfa a thros ddau gant o dai. Yn 2011 agorwyd i ymwelwyr fila Rufeinig, a godwyd â’r hen offer a’r hen ddulliau ar gyfer cyfres deledu ar gynllun adeilad a gloddiwyd yn Wroxeter, ac yn 2024 cafodd archaeolegwyr yno fosaig o ddolffiniaid a physgod.[[cite:g70-bbc-wroxeter,g70-bbc-wroxeter-mosaic]]",
 ])
@@ -161,12 +161,12 @@ CITES["pxg-ieu-pd"] = wp("St Padarn’s Church, Llanbadarn Fawr", "St_Padarn%27s
     "Y tu mewn i’r eglwys mae dwy groes garreg: gall y gyntaf fod o ddiwedd y ddegfed ganrif; dyddir yr ail, maen hir main o granoffyr, a ddygwyd efallai o aber Mawddach yng Ngwynedd, yn ansicr rhwng y nawfed a’r unfed ganrif ar ddeg; sefydlwyd Llanbadarn Fawr ddechrau’r chweched ganrif.")
 ADD["ieuan-ap-sulien"] = dict(en=[
     "## Inside the Psalter",
-    "The Psalter that Ieuan painted is now manuscript 50 in Trinity College Dublin. Besides the Psalms, in Saint Jerome’s translation from the Hebrew, it holds a shortened form of the Martyrology of Jerome, and in verses on one of its last leaves his brother Rhygyfarch names himself as their author, Ieuan as the painter of the book and Ithael as its scribe.[[cite:k3-lawlor,k3-gameson,g11-lawlor-plates]]",
+    "The Psalter that Ieuan painted is now manuscript 50 in Trinity College Dublin. Its martyrology is a shortened form of the Martyrology of Jerome, and Rhygyfarch’s verses naming its makers stand on one of its last leaves.[[cite:k3-lawlor,k3-gameson,g11-lawlor-plates]]",
     "## The crosses of Llanbadarn",
     "Inside the church at Llanbadarn, which succeeds the monastery that Saint Padarn founded in the sixth century, stand two old stone crosses of the ninth to eleventh centuries, which once stood outside.[[cite:g02-cadw-llanbadarn,lp-llanbadarn-coflein]]",
 ], cy=[
     "## Y tu mewn i’r Sallwyr",
-    "Llawysgrif 50 yng Ngholeg y Drindod Dulyn yw’r Sallwyr a baentiodd Ieuan bellach. Heblaw’r Salmau, yng nghyfieithiad Sant Jerôm o’r Hebraeg, mae ynddo ffurf fyrrach ar Ferthyrdraeth Jerôm, ac mewn penillion ar un o’i ddail olaf mae ei frawd Rhygyfarch yn ei enwi ei hun yn awdur arnynt, Ieuan yn arlunydd y llyfr ac Ithael yn ysgrifydd iddo.[[cite:k3-lawlor,k3-gameson,g11-lawlor-plates]]",
+    "Llawysgrif 50 yng Ngholeg y Drindod Dulyn yw’r Sallwyr a baentiodd Ieuan bellach. Ffurf fyrrach ar Ferthyrdraeth Jerôm yw ei ferthyrdraeth, ac mae penillion Rhygyfarch sy’n enwi ei wneuthurwyr ar un o’i ddail olaf.[[cite:k3-lawlor,k3-gameson,g11-lawlor-plates]]",
     "## Croesau Llanbadarn",
     "Y tu mewn i’r eglwys yn Llanbadarn, olynydd y fynachlog a sefydlodd Padarn Sant yn y chweched ganrif, saif dwy hen groes garreg o’r nawfed i’r unfed ganrif ar ddeg, a fu unwaith yn sefyll y tu allan.[[cite:g02-cadw-llanbadarn,lp-llanbadarn-coflein]]",
 ])

@@ -796,7 +796,7 @@ ADD["person:hugh-owen"] = dict(
         "The college at Aberystwyth needed a leader too, and the man Hugh Owen helped to bring there was Thomas Charles Edwards. He was born at Bala on 22 September 1837, the son of Lewis Edwards, the founder of the college there. He took first-class honours at Lincoln College, Oxford, and was a minister in Liverpool from 1866 to 1872, when he was chosen as the first principal at Aberystwyth.[[cite:f26a-dwb-tcedwards]]",
         "The early years were hard. Money was short until 1888, fire struck the college in 1885, and new colleges opened at Bangor and Cardiff. The Dictionary of Welsh Biography gives the verdict of the historians of the University of Wales on the two men who carried it through: if it is no exaggeration to say that without Sir Hugh Owen the University College of Wales would never have been founded, it is even truer to say that it would never have reached its twentieth birthday but for Thomas Charles Edwards.[[cite:f26a-dwb-tcedwards]]",
         "## A Family of Public Servants",
-        "Through all these years Hugh Owen also kept his place in public service. He had joined the Poor Law Commission as a clerk on 22 February 1836 and became its chief clerk in 1853, and he kept that post when the Commission’s work passed to the new Local Government Board. His scholarship scheme for the boys of the north did valuable work until 1894.[[cite:f26a-dwb-howen]]",
+        "Through all these years Hugh Owen also kept his place in public service. He had joined the Poor Law Commission as a clerk on 22 February 1836, and he kept his post as chief clerk when the Commission’s work passed to the new Local Government Board. His scholarship scheme for the boys of the north did valuable work until 1894.[[cite:f26a-dwb-howen]]",
         "He married Ann Wade, and their eldest son followed him into the service of the state, becoming Sir Hugh Owen, K.C.B., permanent secretary of the Local Government Board. So the boy from Llangeinwen left behind him a son at the head of the office where he had worked, and in Wales the schools, colleges and university that he and his friends had built.[[cite:f26a-dwb-howen]]",
     ],
     cy=[
@@ -809,7 +809,7 @@ ADD["person:hugh-owen"] = dict(
         "Roedd ar y coleg yn Aberystwyth angen arweinydd hefyd, a’r gŵr y helpodd Hugh Owen i’w ddwyn yno oedd Thomas Charles Edwards. Fe’i ganed yn y Bala ar 22 Medi 1837, yn fab i Lewis Edwards, sefydlydd y coleg yno. Cafodd anrhydedd dosbarth cyntaf yng Ngholeg Lincoln, Rhydychen, a bu’n weinidog yn Lerpwl o 1866 hyd 1872, pan ddewiswyd ef yn brifathro cyntaf Aberystwyth.[[cite:f26a-dwb-tcedwards]]",
         "Caled fu’r blynyddoedd cynnar. Roedd arian yn brin hyd 1888, trawodd tân y coleg yn 1885, ac agorodd colegau newydd ym Mangor a Chaerdydd. Rhydd y Bywgraffiadur ddyfarniad haneswyr Prifysgol Cymru ar y ddau ŵr a’i dygodd drwodd: os nad gormodiaith yw dweud na fyddai Coleg Prifysgol Cymru wedi’i sefydlu heb Syr Hugh Owen, mwy gwir fyth yw dweud na fyddai wedi cyrraedd ei ugain oed oni bai am Thomas Charles Edwards.[[cite:f26a-dwb-tcedwards]]",
         "## Teulu o weision cyhoeddus",
-        "Drwy’r holl flynyddoedd hyn cadwodd Hugh Owen hefyd ei le yn y gwasanaeth cyhoeddus. Ymunodd â Chomisiwn Deddf y Tlodion yn glerc ar 22 Chwefror 1836 a daeth yn brif glerc iddo yn 1853, a chadwodd y swydd honno pan aeth gwaith y Comisiwn i Fwrdd newydd y Llywodraeth Leol. Gwnaeth ei gynllun ysgoloriaethau i fechgyn y gogledd waith gwerthfawr hyd 1894.[[cite:f26a-dwb-howen]]",
+        "Drwy’r holl flynyddoedd hyn cadwodd Hugh Owen hefyd ei le yn y gwasanaeth cyhoeddus. Ymunodd â Chomisiwn Deddf y Tlodion yn glerc ar 22 Chwefror 1836, a chadwodd ei swydd yn brif glerc pan aeth gwaith y Comisiwn i Fwrdd newydd y Llywodraeth Leol. Gwnaeth ei gynllun ysgoloriaethau i fechgyn y gogledd waith gwerthfawr hyd 1894.[[cite:f26a-dwb-howen]]",
         "Priododd Ann Wade, a dilynodd eu mab hynaf ef i wasanaeth y wladwriaeth, gan ddod yn Syr Hugh Owen, K.C.B., ysgrifennydd parhaol Bwrdd y Llywodraeth Leol. Felly gadawodd y bachgen o Langeinwen ar ei ôl fab ar ben y swyddfa lle bu’n gweithio, ac yng Nghymru yr ysgolion, y colegau a’r brifysgol a gododd ef a’i gyfeillion.[[cite:f26a-dwb-howen]]",
     ],
 )
@@ -1020,7 +1020,7 @@ ADD["person:david-brunt"] = dict(
         "In the same year he took the top entrance scholarship at Aberystwyth, worth £40 a year for the same three years. For the son of a farm worker who had gone down the pit, those two awards opened the way to the university, and to everything that followed.[[cite:f26a-dwb-brunt]]",
         "## From the Front to the Air Ministry",
         "When the war ended he did not go back to teaching. He entered the Meteorological Office, which in 1921 became part of the Air Ministry, and he went on with his own research there.[[cite:f26a-dwb-brunt]]",
-        "His study of the lowest layers of the air, the BBC says, had been spurred by the use of poison gas in that war. He was brilliant at mathematics, and he saw early how statistics could master great piles of data.[[cite:f26a-dwb-brunt]][[cite:g52-bbc-brunt]]",
+        "His study of the lowest layers of the air, the BBC says, had been spurred by the use of poison gas in that war.[[cite:f26a-dwb-brunt]][[cite:g52-bbc-brunt]]",
         "His first book, Combination of Observations, came out in 1917, while the war was still being fought. It was followed in 1928 by Meteorology, and then by the great Physical and Dynamical Meteorology of 1934 and the two books he wrote for everyone.[[cite:f26a-dwb-brunt]]",
         "## Leader of the Learned Societies",
         "His fellow scientists trusted him to lead them. He was president of the Royal Meteorological Society from 1942 to 1944, and that society gave him both its Buchan prize and its Symons gold medal.[[cite:f26a-dwb-brunt]]",
@@ -1036,7 +1036,7 @@ ADD["person:david-brunt"] = dict(
         "Yn yr un flwyddyn cipiodd brif ysgoloriaeth fynediad Aberystwyth, gwerth £40 y flwyddyn am yr un tair blynedd. I fab gwas fferm a aethai i lawr y pwll, agorodd y ddwy wobr honno’r ffordd i’r brifysgol, ac i bopeth a ddilynodd.[[cite:f26a-dwb-brunt]]",
         "## O’r ffrynt i’r Weinyddiaeth Awyr",
         "Wedi i’r rhyfel ddod i ben nid aeth yn ôl i ddysgu. Aeth i’r Swyddfa Dywydd, a ddaeth yn rhan o’r Weinyddiaeth Awyr yn 1921, a pharhaodd â’i ymchwil ei hun yno.[[cite:f26a-dwb-brunt]]",
-        "Ysgogwyd ei astudiaeth o haenau isaf yr awyr, medd y BBC, gan y defnydd o nwy gwenwynig yn y rhyfel hwnnw. Roedd yn ddisglair mewn mathemateg, a gwelodd yn gynnar sut y gallai ystadegaeth feistroli tomenni o ddata.[[cite:f26a-dwb-brunt]][[cite:g52-bbc-brunt]]",
+        "Ysgogwyd ei astudiaeth o haenau isaf yr awyr, medd y BBC, gan y defnydd o nwy gwenwynig yn y rhyfel hwnnw.[[cite:f26a-dwb-brunt]][[cite:g52-bbc-brunt]]",
         "Daeth ei lyfr cyntaf, Combination of Observations, allan yn 1917, a’r rhyfel yn dal i gael ei ymladd. Fe’i dilynwyd yn 1928 gan Meteorology, ac wedyn gan y gwaith mawr Physical and Dynamical Meteorology yn 1934 a’r ddau lyfr a ysgrifennodd i bawb.[[cite:f26a-dwb-brunt]]",
         "## Arweinydd y cymdeithasau dysgedig",
         "Roedd ei gyd-wyddonwyr yn ymddiried ynddo i’w harwain. Bu’n llywydd y Gymdeithas Feteorolegol Frenhinol o 1942 hyd 1944, a rhoddodd y gymdeithas honno iddo ei gwobr Buchan a’i medal aur Symons.[[cite:f26a-dwb-brunt]]",
@@ -1051,7 +1051,7 @@ ADD["person:david-brunt"] = dict(
 ADD["person:cynfarch-oer"] = dict(
     en=[
         "## Nyfain, Daughter of Brychan",
-        "The Britons of the North lived on in memory as well as in names, and Welsh tradition remembered the household of Cynfarch too. His wife, the genealogies say, was Nyfain, daughter of Brychan, and she was the mother of Urien and of his sister Efrddyl.[[cite:f26a-wcd-cynfarch]]",
+        "The Britons of the North lived on in memory as well as in names, and Welsh tradition remembered Cynfarch’s wife Nyfain, daughter of Brychan, too.[[cite:f26a-wcd-cynfarch]]",
         "A triad, one of the old groups of three in which Welsh learning was kept, names her among the ‘Three Fair Womb-Burdens’ of the Isle of Britain, for she bore twins, Urien and Efrddyl. That is the version in the manuscript Peniarth 50. The Peniarth 47 version makes it triplets, Urien, Llew and Arawn.[[cite:f26a-wcd-cynfarch]]",
         "## Four Sons in Hanesyn Hen",
         "Another old tract, Hanesyn Hen, gives Cynfarch four sons: Llew, Arawn, Urien and Anarawn, who is called ‘archesgob Llydaw’, archbishop of Brittany. Cynfarch was also the father of a daughter, Enynny.[[cite:f26a-wcd-cynfarch]]",
@@ -1066,7 +1066,7 @@ ADD["person:cynfarch-oer"] = dict(
     ],
     cy=[
         "## Nyfain ferch Brychan",
-        "Bu Brythoniaid y Gogledd fyw yn y cof yn ogystal â mewn enwau, a chofiai traddodiad Cymru deulu Cynfarch hefyd. Ei wraig, medd yr achau, oedd Nyfain ferch Brychan, a hi oedd mam Urien a’i chwaer Efrddyl.[[cite:f26a-wcd-cynfarch]]",
+        "Bu Brythoniaid y Gogledd fyw yn y cof yn ogystal â mewn enwau, a chofiai traddodiad Cymru wraig Cynfarch, Nyfain ferch Brychan, hefyd.[[cite:f26a-wcd-cynfarch]]",
         "Mae triawd, un o’r hen grwpiau o dri y cedwid dysg Cymru ynddynt, yn ei henwi ymhlith ‘Tri Gwyndorllwyth’ Ynys Prydain, gan iddi esgor ar efeilliaid, Urien ac Efrddyl. Dyna’r fersiwn yn llawysgrif Peniarth 50. Gwna fersiwn Peniarth 47 hwy’n dripledi, Urien, Llew ac Arawn.[[cite:f26a-wcd-cynfarch]]",
         "## Pedwar mab yn Hanesyn Hen",
         "Rhydd hen dract arall, Hanesyn Hen, bedwar mab i Gynfarch: Llew, Arawn, Urien ac Anarawn, a elwir yn ‘archesgob Llydaw’. Roedd Cynfarch hefyd yn dad i ferch, Enynny.[[cite:f26a-wcd-cynfarch]]",
