@@ -78,7 +78,7 @@ cy/brwydrau/caergybi-and-llyn-raided	3306	23	0	0	3	147	8	1
 cy/brwydrau/caernarfon-taken	7458	30	0	0	4	382	9	1
 cy/brwydrau/caerphilly	3829	24	0	0	3	223	8	1
 cy/brwydrau/camddwr	4205	20	1	0	3	180	6	1
-cy/brwydrau/camlan	5684	32	0	0	3	240	9	1
+cy/brwydrau/camlan	6360	36	0	0	3	275	9	1
 cy/brwydrau/campstone-hill	5547	36	1	0	3	225	9	1
 cy/brwydrau/caradogs-last-stand	3206	21	0	0	3	95	8	1
 cy/brwydrau/cardiff	7562	34	0	0	3	447	8	1
@@ -2711,8 +2711,9 @@ cy/pobl/gwynhoedl	3784	17	0	0	1	170	14	1
 cy/pobl/gwynin	3740	15	1	0	1	159	14	1
 cy/pobl/gwynio	3177	15	0	0	1	167	13	1
 cy/pobl/gwynllyw	8620	39	0	0	5	339	89	1
-cy/pobl/gwynog	7482	33	0	0	1	317	13	1
+cy/pobl/gwynog	7428	33	0	0	1	314	13	1
 cy/pobl/gwytherin	3461	17	2	0	1	133	5	1
+cy/pobl/gwythyr-ap-greidiol	8113	38	0	0	9	289	75	1
 cy/pobl/harri-tudur	8263	37	0	0	4	465	33	1
 cy/pobl/gwythyr-ap-greidiol	8113	38	0	0	9	289	75	1
 cy/pobl/harry-secombe	3651	22	1	0	1	255	16	1
@@ -2998,6 +2999,9 @@ cy/pobl/onbrawst	6315	27	0	0	13	185	84	1
 cy/pobl/owain-ab-urien	5962	45	1	0	4	94	183	1
 cy/pobl/owain-ap-beli	5953	32	0	0	7	281	46	1
 cy/pobl/owain-ap-cadwgan	12611	36	0	0	6	632	15	1
+cy/pobl/owain-ap-hywel	10217	30	0	0	7	379	53	1
+cy/pobl/owain-cyfeiliog	8441	41	1	0	10	317	71	1
+cy/pobl/owain-ddantgwyn	6434	25	0	0	9	344	12	1
 cy/pobl/owain-ap-hywel	10237	31	0	0	7	379	54	1
 cy/pobl/owain-cyfeiliog	8441	41	1	0	10	317	71	1
 cy/pobl/owain-foel	5886	32	0	0	2	216	48	1
@@ -4111,7 +4115,7 @@ en/battles/caergybi-and-llyn-raided	3593	23	0	0	3	147	8	1
 en/battles/caernarfon-taken	8094	30	0	0	4	382	9	1
 en/battles/caerphilly	4066	24	0	0	3	223	8	1
 en/battles/camddwr	4911	20	1	0	3	180	6	1
-en/battles/camlan	6112	32	0	0	3	240	9	1
+en/battles/camlan	6824	36	0	0	3	275	9	1
 en/battles/campstone-hill	5768	36	1	0	3	225	9	1
 en/battles/caradogs-last-stand	3403	21	0	0	3	95	8	1
 en/battles/cardiff	8006	34	0	0	3	447	8	1
@@ -6191,8 +6195,9 @@ en/people/gwynhoedl	4006	17	0	0	1	170	14	1
 en/people/gwynin	3923	15	1	0	1	159	14	1
 en/people/gwynio	3438	15	0	0	1	167	13	1
 en/people/gwynllyw	9261	39	0	0	5	339	89	1
-en/people/gwynog	7833	33	0	0	1	317	13	1
+en/people/gwynog	7778	33	0	0	1	314	13	1
 en/people/gwytherin	3722	17	2	0	1	133	5	1
+en/people/gwythyr-ap-greidiol	9096	38	0	0	9	289	75	1
 en/people/harri-tudur	8812	37	0	0	4	465	33	1
 en/people/gwythyr-ap-greidiol	9096	38	0	0	9	289	75	1
 en/people/harry-secombe	3743	22	1	0	1	255	16	1
@@ -6478,6 +6483,9 @@ en/people/onbrawst	6828	27	0	0	13	185	84	1
 en/people/owain-ab-urien	6504	45	1	0	4	94	183	1
 en/people/owain-ap-beli	6703	32	0	0	7	281	46	1
 en/people/owain-ap-cadwgan	13603	36	0	0	6	632	15	1
+en/people/owain-ap-hywel	10906	30	0	0	7	379	53	1
+en/people/owain-cyfeiliog	9077	41	1	0	10	317	71	1
+en/people/owain-ddantgwyn	6923	25	0	0	9	344	12	1
 en/people/owain-ap-hywel	10926	31	0	0	7	379	54	1
 en/people/owain-cyfeiliog	9077	41	1	0	10	317	71	1
 en/people/owain-foel	6818	32	0	0	2	216	48	1

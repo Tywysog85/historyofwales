@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-23", "Camlan, King Arthur’s Last Battle, Grown", "Camlan, Brwydr Olaf y Brenin Arthur, wedi Tyfu",
+     "How the strife began in the Triads, the warband that left its lord, the seven who came through in Mostyn manuscript 144, and Camlan foretold again.",
+     "Sut y dechreuodd y gynnen yn y Trioedd, yr osgordd a adawodd ei harglwydd, y saith a ddihangodd yn llawysgrif Mostyn 144, a Chamlan yn y broffwydoliaeth.",
+     "battle-camlan.html"),
     ("2026-12-22", "Tombs and Standing Stones of Llŷn and Anglesey", "Beddau a Meini Hirion Llŷn a Môn",
      "More Monuments of Wales: the Rhiw burial chambers, the great stone of Cilan Uchaf and the tall stones of Sarn Meyllteyrn and Llangwnadl in west Llŷn, the cromlech and standing stones of Four Crosses, and Pant-y-Saer and the Glyn chamber on the limestone above Benllech in Anglesey.",
      "Rhagor o Henebion Cymru: siambrau claddu’r Rhiw, maen mawr Cilan Uchaf a meini tal Sarn Meyllteyrn a Llangwnnadl yng ngorllewin Llŷn, cromlech a meini hirion y Ffôr, a Phant-y-Saer a siambr y Glyn ar y garreg galch uwchben Benllech ym Môn.",
