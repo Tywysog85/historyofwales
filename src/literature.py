@@ -149,7 +149,7 @@ CYNG_EN = [
 CYNG_CY = [
  "Cynghanedd yw cyfatebiaeth seiniau o fewn un llinell o farddoniaeth. Hi yw calon y mesurau caeth, ac nid oes gan unrhyw iaith arall ddim byd tebyg iddi. Mae pedwar prif fath:",
  "|| Cynghanedd groes | Mae cytseiniaid hanner cyntaf y llinell yn cael eu hailadrodd, yn yr un drefn, yn yr ail hanner.",
- "|| Cynghanedd draws | Yr un peth, ond mae ambell gytsain ar ddechrau’r ail hanner heb ei hateb, wedi’i ‘thraws’ neidio.",
+ "|| Cynghanedd draws | Yr un peth, ond mae ambell gytsain ar ddechrau’r ail hanner heb ei hateb.",
  "|| Cynghanedd sain | Mae’r llinell yn dair rhan: mae’r ddwy gyntaf yn odli, a’r ail a’r drydedd yn cyfateb yn eu cytseiniaid.",
  "|| Cynghanedd lusg | Mae diwedd y rhan gyntaf yn odli â’r goben, y sillaf acennog ychydig cyn diwedd y llinell.",
  "Dyma linell gan R. Williams Parry, o’i englynion er cof am Hedd Wyn. Mae seiniau b, r, dd, t, r yr hanner cyntaf yn dod yn ôl yn yr un drefn yn yr ail, ar ôl y gair ‘dan’ sydd heb ei ateb: cynghanedd draws.",
