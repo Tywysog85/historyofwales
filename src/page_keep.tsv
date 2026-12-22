@@ -2225,14 +2225,14 @@ cy/mabinogion/taliesin	5541	25	1	0	7	148	13	1
 cy/oesoedd/ancient	7720	42	0	0	6	284	57	1
 cy/oesoedd/britons	5609	66	0	0	7	19	104	1
 cy/oesoedd/glyndwr	16885	104	0	0	9	565	112	1
-cy/oesoedd/industrial	14791	219	0	0	6	132	258	1
+cy/oesoedd/industrial	14862	220	0	0	6	132	259	1
 cy/oesoedd/kings	5190	85	0	0	7	0	93	1
 cy/oesoedd/medieval	9072	105	0	0	10	9	263	1
-cy/oesoedd/modern	13549	241	0	0	7	9	279	1
+cy/oesoedd/modern	13631	242	0	0	7	9	280	1
 cy/oesoedd/revival	7137	113	0	0	4	0	129	1
 cy/oesoedd/roman	13894	80	1	0	5	459	75	1
 cy/oesoedd/saints	25836	378	0	0	7	0	392	1
-cy/oesoedd/today	6658	116	0	0	5	28	112	1
+cy/oesoedd/today	6922	120	0	0	5	28	116	1
 cy/oesoedd/tudor	6798	113	0	0	4	9	118	1
 cy/pobl/a-g-edwards	5262	20	0	0	3	261	16	1
 cy/pobl/abraham-matthews	4735	25	0	0	3	254	15	1
@@ -2267,6 +2267,7 @@ cy/pobl/arianrhod	4365	33	0	0	5	105	70	1
 cy/pobl/arthgal	4403	29	0	0	2	171	47	1
 cy/pobl/arthmael	5782	31	0	0	1	190	15	1
 cy/pobl/arthur	9144	85	5	0	7	85	130	1
+cy/pobl/arthur-gould	7717	30	2	0	1	473	19	1
 cy/pobl/arthur-linton	7869	29	3	0	1	481	19	1
 cy/pobl/arthur-machen	4318	22	0	0	4	220	16	1
 cy/pobl/arthur-prince-of-wales	6931	28	6	0	4	341	18	1
@@ -2543,6 +2544,7 @@ cy/pobl/freddie-welsh	4850	25	1	0	2	365	18	1
 cy/pobl/gareth-bale	7886	24	0	0	1	488	25	1
 cy/pobl/gareth-edwards	8042	36	0	0	1	388	27	1
 cy/pobl/gareth-jones	5238	29	4	0	7	292	17	1
+cy/pobl/gareth-thomas-rugby	7046	26	4	0	1	552	18	1
 cy/pobl/garmon	3652	23	1	0	4	125	22	1
 cy/pobl/gavin-rees	4161	25	2	0	1	176	17	1
 cy/pobl/geoffrey-of-monmouth	6101	65	0	0	13	9	120	1
@@ -2678,6 +2680,7 @@ cy/pobl/idwal-foel	10451	32	0	0	4	425	53	1
 cy/pobl/iestyn	5885	26	2	0	1	197	13	1
 cy/pobl/iestyn-ap-gwrgant	7808	46	0	0	4	216	59	1
 cy/pobl/ieuan-ap-sulien	4362	30	0	0	2	170	38	1
+cy/pobl/ieuan-evans	7039	30	1	0	1	554	19	1
 cy/pobl/ieuan-fardd	5203	31	2	0	5	161	16	1
 cy/pobl/ieuan-glan-geirionydd	5921	25	1	0	3	285	15	1
 cy/pobl/ieuan-gwas-padrig	6506	30	2	0	1	227	10	1
@@ -2749,6 +2752,7 @@ cy/pobl/john-williams-ab-ithel	6100	31	2	0	3	332	13	1
 cy/pobl/john-williams-archbishop	6596	28	0	0	4	364	20	1
 cy/pobl/john-wynn-gwydir	6060	33	5	0	4	258	20	1
 cy/pobl/johnny-owen	5856	25	0	0	3	441	18	1
+cy/pobl/jonathan-davies	6562	30	3	0	1	503	19	1
 cy/pobl/jonathan-roose	7155	36	0	0	2	343	21	1
 cy/pobl/joseph-harris-gomer	4568	25	0	0	3	256	17	1
 cy/pobl/joseph-parry	3804	25	0	0	1	218	22	1
@@ -2760,7 +2764,7 @@ cy/pobl/karl-jenkins	3615	22	0	0	1	221	17	1
 cy/pobl/kate-roberts	3859	28	1	0	1	161	39	1
 cy/pobl/katherine-jenkins	4069	22	0	0	1	244	26	1
 cy/pobl/keir-hardie	6384	26	0	0	4	277	20	1
-cy/pobl/kelly-jones	6461	21	0	0	1	375	15	1
+cy/pobl/kelly-jones	6478	21	0	0	1	375	16	1
 cy/pobl/ken-follett	6237	23	0	0	1	335	16	1
 cy/pobl/kyffin-williams	2984	26	0	0	1	109	17	1
 cy/pobl/lady-charlotte-guest	7131	48	0	0	5	153	87	1
@@ -2843,7 +2847,7 @@ cy/pobl/maria-jane-williams	5049	23	0	0	4	212	16	1
 cy/pobl/marina-diamandis	7422	29	2	0	5	505	19	1
 cy/pobl/mark-drakeford	6465	24	1	0	1	423	18	1
 cy/pobl/mark-hughes	3934	21	0	0	1	210	24	1
-cy/pobl/mark-williams-snooker	6570	34	0	0	1	399	17	1
+cy/pobl/mark-williams-snooker	6564	34	0	0	1	399	18	1
 cy/pobl/martin-evans	3656	19	0	0	1	192	26	1
 cy/pobl/martyn-lloyd-jones	3046	21	2	0	1	88	15	1
 cy/pobl/mary-dillwyn	3697	23	0	0	1	177	16	1
@@ -2868,6 +2872,7 @@ cy/pobl/meredith-lloyd	6925	28	0	0	4	373	15	1
 cy/pobl/mererid-hopwood	7013	24	0	0	1	497	18	1
 cy/pobl/merfyn-frych	7145	35	0	0	7	138	73	1
 cy/pobl/merin	3269	14	0	0	1	108	13	1
+cy/pobl/mervyn-davies	7010	29	3	0	1	549	17	1
 cy/pobl/meugan	6147	29	2	0	1	195	13	1
 cy/pobl/meurig-ap-tewdrig	9600	56	0	0	4	262	91	1
 cy/pobl/michael-d-jones	8359	31	1	0	8	495	27	1
@@ -2890,6 +2895,7 @@ cy/pobl/myrddin	8262	57	0	0	4	174	117	1
 cy/pobl/nansi-richards	5839	33	0	0	4	311	16	1
 cy/pobl/nathan-cleverly	4580	21	5	0	1	342	16	1
 cy/pobl/nefydd	3032	14	1	0	1	105	14	1
+cy/pobl/neil-jenkins	6481	28	8	0	1	517	18	1
 cy/pobl/neil-kinnock	3979	19	0	0	1	254	16	1
 cy/pobl/nennius	6537	52	0	0	13	75	94	1
 cy/pobl/nest	9022	42	0	0	6	318	69	1
@@ -3857,7 +3863,7 @@ cy/trefi/nevern	5727	32	0	0	4	262	16	1
 cy/trefi/new-quay	3231	26	0	0	4	155	10	1
 cy/trefi/newborough	7502	28	0	0	4	428	14	1
 cy/trefi/newcastle-emlyn	4005	30	0	0	4	163	17	1
-cy/trefi/newport	6282	38	0	0	4	299	26	1
+cy/trefi/newport	6353	39	0	0	4	299	27	1
 cy/trefi/newport-pembrokeshire	6719	34	0	0	4	319	19	1
 cy/trefi/newtown	3796	33	0	0	4	157	20	1
 cy/trefi/neyland	2486	24	0	0	4	82	13	1
@@ -3970,14 +3976,14 @@ en/3d/sycharth	370	1	0	0	0	0	2	1
 en/ages/ancient	7794	42	0	0	6	292	57	1
 en/ages/britons	5939	66	0	0	7	19	104	1
 en/ages/glyndwr	18142	104	0	0	9	574	112	1
-en/ages/industrial	15018	219	0	0	6	132	258	1
+en/ages/industrial	15091	220	0	0	6	132	259	1
 en/ages/kings	5411	85	0	0	7	0	93	1
 en/ages/medieval	9510	105	0	0	10	9	263	1
-en/ages/modern	13508	241	0	0	7	9	279	1
+en/ages/modern	13593	242	0	0	7	9	280	1
 en/ages/revival	7361	113	0	0	4	9	129	1
 en/ages/roman	14441	80	1	0	5	459	75	1
 en/ages/saints	27906	378	0	0	7	0	392	1
-en/ages/today	6472	116	0	0	5	28	112	1
+en/ages/today	6713	120	0	0	5	28	116	1
 en/ages/tudor	6949	113	0	0	4	9	118	1
 en/battles/aber-tywi	4886	22	1	0	3	163	8	1
 en/battles/aberafan-castle-stormed	3960	24	2	0	3	129	8	1
@@ -5677,6 +5683,7 @@ en/people/arianrhod	4748	33	0	0	5	105	70	1
 en/people/arthgal	4684	29	0	0	2	171	47	1
 en/people/arthmael	6215	31	0	0	1	190	15	1
 en/people/arthur	9961	85	5	0	7	85	130	1
+en/people/arthur-gould	7722	30	2	0	1	473	19	1
 en/people/arthur-linton	8080	29	3	0	1	481	19	1
 en/people/arthur-machen	4593	22	0	0	4	220	16	1
 en/people/arthur-prince-of-wales	7417	28	6	0	4	345	18	1
@@ -5953,6 +5960,7 @@ en/people/freddie-welsh	4937	25	1	0	2	365	18	1
 en/people/gareth-bale	7698	24	0	0	1	488	25	1
 en/people/gareth-edwards	7958	36	0	0	1	388	27	1
 en/people/gareth-jones	5449	29	4	0	7	292	17	1
+en/people/gareth-thomas-rugby	6816	26	4	0	1	552	18	1
 en/people/garmon	3914	23	1	0	4	125	22	1
 en/people/gavin-rees	4221	25	2	0	1	176	17	1
 en/people/geoffrey-of-monmouth	6600	65	0	0	13	9	120	1
@@ -6088,6 +6096,7 @@ en/people/idwal-foel	11209	32	0	0	4	425	53	1
 en/people/iestyn	6264	26	2	0	1	197	13	1
 en/people/iestyn-ap-gwrgant	8462	46	0	0	4	216	59	1
 en/people/ieuan-ap-sulien	4621	30	0	0	2	170	38	1
+en/people/ieuan-evans	7081	30	1	0	1	554	19	1
 en/people/ieuan-fardd	5767	31	2	0	5	161	16	1
 en/people/ieuan-glan-geirionydd	6513	25	1	0	3	285	15	1
 en/people/ieuan-gwas-padrig	6914	30	2	0	1	227	10	1
@@ -6159,6 +6168,7 @@ en/people/john-williams-ab-ithel	6762	31	2	0	3	332	13	1
 en/people/john-williams-archbishop	7239	28	0	0	4	364	20	1
 en/people/john-wynn-gwydir	6708	33	5	0	4	258	20	1
 en/people/johnny-owen	5917	25	0	0	3	441	18	1
+en/people/jonathan-davies	6819	30	3	0	1	503	19	1
 en/people/jonathan-roose	7332	36	0	0	2	343	21	1
 en/people/joseph-harris-gomer	4909	25	0	0	3	256	17	1
 en/people/joseph-parry	4118	25	0	0	1	218	22	1
@@ -6170,7 +6180,7 @@ en/people/karl-jenkins	3662	22	0	0	1	221	17	1
 en/people/kate-roberts	4094	28	1	0	1	161	39	1
 en/people/katherine-jenkins	4115	22	0	0	1	244	26	1
 en/people/keir-hardie	6704	26	0	0	4	277	20	1
-en/people/kelly-jones	6491	21	0	0	1	375	15	1
+en/people/kelly-jones	6509	21	0	0	1	375	16	1
 en/people/ken-follett	6397	23	0	0	1	335	16	1
 en/people/kyffin-williams	3328	26	0	0	1	109	17	1
 en/people/lady-charlotte-guest	7536	48	0	0	5	153	87	1
@@ -6253,7 +6263,7 @@ en/people/maria-jane-williams	5969	23	0	0	4	212	16	1
 en/people/marina-diamandis	7450	29	2	0	5	505	19	1
 en/people/mark-drakeford	6655	24	1	0	1	423	18	1
 en/people/mark-hughes	3931	21	0	0	1	210	24	1
-en/people/mark-williams-snooker	6456	34	0	0	1	399	17	1
+en/people/mark-williams-snooker	6466	34	0	0	1	399	18	1
 en/people/martin-evans	3792	19	0	0	1	192	26	1
 en/people/martyn-lloyd-jones	3223	21	2	0	1	88	15	1
 en/people/mary-dillwyn	3853	23	0	0	1	177	16	1
@@ -6278,6 +6288,7 @@ en/people/meredith-lloyd	7529	28	0	0	4	373	15	1
 en/people/mererid-hopwood	7415	24	0	0	1	497	18	1
 en/people/merfyn-frych	7849	35	0	0	7	138	73	1
 en/people/merin	3452	14	0	0	1	108	13	1
+en/people/mervyn-davies	6863	29	3	0	1	549	17	1
 en/people/meugan	6675	29	2	0	1	195	13	1
 en/people/meurig-ap-tewdrig	10450	56	0	0	4	262	91	1
 en/people/michael-d-jones	8784	31	1	0	8	495	27	1
@@ -6300,6 +6311,7 @@ en/people/myrddin	9098	57	0	0	4	174	117	1
 en/people/nansi-richards	6294	33	0	0	4	311	16	1
 en/people/nathan-cleverly	4513	21	5	0	1	342	16	1
 en/people/nefydd	3207	14	1	0	1	105	14	1
+en/people/neil-jenkins	7042	28	8	0	1	517	18	1
 en/people/neil-kinnock	4064	19	0	0	1	254	16	1
 en/people/nennius	7145	52	0	0	13	75	94	1
 en/people/nest	9742	42	0	0	6	318	69	1
@@ -7793,7 +7805,7 @@ en/towns/nevern	6011	32	0	0	4	262	16	1
 en/towns/new-quay	3322	26	0	0	4	155	10	1
 en/towns/newborough	7995	28	0	0	4	428	14	1
 en/towns/newcastle-emlyn	4238	30	0	0	4	163	17	1
-en/towns/newport	6804	38	0	0	4	299	26	1
+en/towns/newport	6877	39	0	0	4	299	27	1
 en/towns/newport-pembrokeshire	6897	34	0	0	4	319	19	1
 en/towns/newtown	3883	33	0	0	4	157	20	1
 en/towns/neyland	2589	24	0	0	4	82	13	1

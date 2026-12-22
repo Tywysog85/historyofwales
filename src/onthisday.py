@@ -1476,7 +1476,7 @@ OTD += [
  ("12-09", 1946, "born", "Mervyn Davies", "Mervyn Davies",
   "Mervyn Davies is born in Swansea. The great number eight captained Wales to the Grand Slam in 1976, and was probably the toughest number eight ever to come out of the British Isles.",
   "Ganed Mervyn Davies yn Abertawe. Arweiniodd yr wythwr mawr Gymru i’r Gamp Lawn yn 1976, ac efallai mai ef oedd yr wythwr caletaf a ddaeth erioed o Ynysoedd Prydain.",
-  "", "g84-tel-mervyn"),
+  "person-mervyn-davies.html", "g84-tel-mervyn"),
  ("08-10", 2008, "ev", "Nicole Cooke’s Olympic gold", "Aur Olympaidd Nicole Cooke",
   "Nicole Cooke of Wick in the Vale of Glamorgan wins the Olympic road race in Beijing: the 200th gold medal for Britain in the modern Games.",
   "Mae Nicole Cooke o Wick ym Mro Morgannwg yn ennill y ras ffordd Olympaidd yn Beijing: y 200fed medal aur i Brydain yn y Gemau modern.",
