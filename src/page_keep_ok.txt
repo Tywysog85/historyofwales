@@ -40,14 +40,10 @@ en/people/llywelyn-ap-seisyll   fact-check d11-01 read-through: Brut quote repea
 cy/pobl/llywelyn-ap-seisyll   fact-check d11-01 read-through: Brut quote repeated in intro and closing Lloyd line cut
 en/people/lucy-thomas   fact-check d11-01 read-through: intro sentence repeated word for word in 'The Widow Takes Charge' cut
 cy/pobl/lucy-thomas   fact-check d11-01 read-through: intro sentence repeated word for word in 'The Widow Takes Charge' cut
-en/people/maelgwn-ap-rhys   fact-check d11-03 read-through: repeated Maelgwn Fychan line cut, duplicate Strata Florida heading renamed
-cy/pobl/maelgwn-ap-rhys   fact-check d11-03 read-through: repeated Maelgwn Fychan line cut, duplicate Strata Florida heading renamed
 en/people/maelog   fact-check d11-03 read-through: repeated Pontlotyn and Capel Maelog lines cut
 cy/pobl/maelog   fact-check d11-03 read-through: repeated Pontlotyn and Capel Maelog lines cut
 en/people/malo   fact-check d11-03 read-through: repeated return-to-Aleth lines cut
 cy/pobl/malo   fact-check d11-03 read-through: repeated return-to-Aleth lines cut
-en/people/manawydan   fact-check d11-03 read-through: repeated shoemakers and Llwyd confession lines cut
-cy/pobl/manawydan   fact-check d11-03 read-through: repeated shoemakers and Llwyd confession lines cut
 en/people/maredudd-ab-owain   fact-check d11-04 read-through: repeated Gwynedd 986 and 'did again what his grandfather had done' lines cut
 cy/pobl/maredudd-ab-owain   fact-check d11-04 read-through: repeated Gwynedd 986 and 'did again what his grandfather had done' lines cut
 en/people/maredudd-ap-rhys-gryg   fact-check d11-04 read-through: repeated Montgomery 'one exception' line cut
@@ -60,3 +56,9 @@ en/people/mary-dillwyn   fact-check d11-04 read-through: repeated snowman and Fo
 cy/pobl/mary-dillwyn   fact-check d11-04 read-through: repeated snowman and Fox Talbot lines cut
 en/people/mary-hopkin   fact-check d11-04 read-through: repeated birth and Cambrian line cut
 cy/pobl/mary-hopkin   fact-check d11-04 read-through: repeated birth and Cambrian line cut
+en/towns/meifod   fact-check d21-05 read-through: repeated Cynddelw 'paradise most fair' quote cut (kept once)
+cy/trefi/meifod   fact-check d21-05 read-through: repeated Cynddelw 'paradwys decaf' quote cut (kept once)
+en/towns/maesteg   fact-check d21-05 read-through: repeated archives, scattered-farms, tramway and Tabor lines trimmed
+cy/trefi/maesteg   fact-check d21-05 read-through: repeated archives, scattered-farms, tramway and Tabor lines trimmed
+en/towns/machynlleth   fact-check d21-05 read-through: repeated 1404 parliament sentence cut (kept in intro)
+cy/trefi/machynlleth   fact-check d21-05 read-through: repeated 1404 parliament sentence cut (kept in intro)

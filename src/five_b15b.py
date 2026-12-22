@@ -279,9 +279,9 @@ _c("f15b-cadw-close", _CADW, "Bryn Ffawydd, 17 The Close, Llanfairfechan (listed
 
 ADD["town:town-llanfairfechan"] = dict(
     en=[
-        "## Herbert Luck North",
+        "## The Architect of the Village",
         "Centuries after Seiriol walked his paved way to Penmaenmawr, Llanfairfechan grew into a place of new building, and much of "
-        "its beauty is the work of the architect Herbert Luck North. Born at Leicester in 1871, the son of Thomas and Fanny North, he "
+        "its beauty is the work of the architect Herbert Luck North. The son of Thomas and Fanny North, he "
         "was educated at Uppingham School and at Jesus College, Cambridge. In 1897 he married Ida Maude Davies, and once he had "
         "settled in the village he gave his heart to the old buildings of Eryri. As early as 1906 he published at Bangor The Old "
         "Churches of Arllechwedd, a study of the churches of his own district, two years before his book on the old cottages.[[cite:f15b-dwb-north]]",
@@ -313,10 +313,10 @@ ADD["town:town-llanfairfechan"] = dict(
         "its Roman road, its great mountain fort on Penmaenmawr and Seiriol’s old highway through the rock.[[cite:f15b-dwb-north,f15b-cadw-wernisaf,f15b-cadw-close]]",
     ],
     cy=[
-        "## Herbert Luck North",
+        "## Pensaer y pentref",
         "Ganrifoedd wedi i Seiriol gerdded ei ffordd balmantog i Benmaenmawr, tyfodd Llanfairfechan yn lle o adeiladu newydd, ac mae "
-        "llawer o’i harddwch yn waith y pensaer Herbert Luck North. Fe’i ganwyd yng Nghaerlŷr yn 1871, yn fab i Thomas a Fanny North, "
-        "a chafodd ei addysg yn Ysgol Uppingham ac yng Ngholeg Iesu, Caergrawnt. Yn 1897 priododd Ida Maude Davies, ac wedi iddo "
+        "llawer o’i harddwch yn waith y pensaer Herbert Luck North. Yn fab i Thomas a Fanny North, "
+        "cafodd ei addysg yn Ysgol Uppingham ac yng Ngholeg Iesu, Caergrawnt. Yn 1897 priododd Ida Maude Davies, ac wedi iddo "
         "ymgartrefu yn y pentref rhoes ei galon i hen adeiladau Eryri. Mor gynnar â 1906 cyhoeddodd ym Mangor The Old Churches of "
         "Arllechwedd, astudiaeth o eglwysi ei ardal ei hun, ddwy flynedd cyn ei lyfr ar yr hen fythynnod.[[cite:f15b-dwb-north]]",
         "## Wern Isaf",
@@ -1605,7 +1605,7 @@ ADD["town:town-llanthony"] = dict(
         "careless form of the true one.[[cite:f15b-gerald-nanthodeni]]",
         "Gerald explains the name with care. Lan, he says, means a church place, so that it might be called Lanhodeni, the church "
         "on the Hodni. But its name in Cymraeg was Nanthodeni, from nant, a running stream, and the people of the valley still called "
-        "it Landewi Nanthodeni, the church of Saint David on the Hodni: the same Llanddewi Nant Hodni that it is called in Cymraeg "
+        "it Landewi Nanthodeni, the church of Saint David on the Hodni, the name it still bears in Cymraeg "
         "today.[[cite:f15b-gerald-nanthodeni]]",
         "He knew its weather too. The rain is frequent, he wrote, the winds are rough, and in winter the clouds hardly lift. Yet the "
         "air, though heavy, is healthy, and illness is so rare that canons worn out by long toil at the daughter house near "

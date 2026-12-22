@@ -118,31 +118,23 @@ GROW["caergybi"] = dict(en=[
 ])
 
 GROW["ygaer"] = dict(en=[
-    "## Aberhonddu",
-    "Y Gaer, a few miles above Brecon in the Usk valley, was a Roman fort of about 2.8 hectares, held in the late first and earlier second century by a unit of cavalry some 500 strong. Mortimer Wheeler dug much of it in 1924 and 1925.[[cite:g02-coflein-ygaer,g43-lloyd-roads]]",
     "## The kingdom of Brychan",
     "After the Romans the land became the kingdom of Brycheiniog, named after Brychan, who had succeeded to the kingdom of Garthmadryn; his home was at Benni, probably the Bannium near Brecon. In 1093 the Norman lord Bernard de Neufmarché founded the castle of Brecon. Brecon’s great church became a cathedral only in 1923, when the Diocese of Swansea and Brecon was formed.[[cite:g02-dwb-brychan,g02-cadw-breconcathedral]]",
-    "## Turf, timber and stone",
-    "Y Gaer was first built of turf and timber, and its wall, gates and central buildings were later rebuilt in stone. The Second Augustan Legion, which had come to Britain in the invasion of AD 43, made its standing camp at Caerllion, where the Romans built a fortress in AD 75.[[cite:g02-coflein-ygaer,g37-lloyd-conquest,g37-lloyd-occupation,g09-mw-legion]]",
+    "## The Second Legion",
+    "The Second Augustan Legion, which had come to Britain in the invasion of AD 43, made its standing camp at Caerllion, where the Romans built a fortress in AD 75.[[cite:g02-coflein-ygaer,g37-lloyd-conquest,g37-lloyd-occupation,g09-mw-legion]]",
     "## The road over the Beacons",
     "From the mouth of the Nedd a Roman road struck north-east across the hills, still clearly traceable for much of its course under the name Sarn Helen, to the fort in the Usk valley a few miles above Brecon.[[cite:g43-lloyd-roads]]",
     "## In the land of the Silures",
     "The fort stood in the country of the Silures, who held out long against Rome, until the governor Frontinus, who came in AD 74, conquered them in campaigns that ended about AD 78.[[cite:g37-lloyd-conquest]]",
-    "## Visiting",
-    "A large settlement lay outside the fort. Its west, south and east gates have been consolidated and can still be seen.[[cite:g02-coflein-ygaer]]",
 ], cy=[
-    "## Aberhonddu",
-    "Caer Rufeinig o ryw 2.8 hectar oedd Y Gaer, ychydig filltiroedd uwchlaw Aberhonddu yn nyffryn Wysg, a daliwyd hi yn niwedd y ganrif gyntaf a dechrau’r ail gan uned o wŷr meirch tua 500 o gryfder. Cloddiodd Mortimer Wheeler lawer ohoni yn 1924 a 1925.[[cite:g02-coflein-ygaer,g43-lloyd-roads]]",
     "## Teyrnas Brychan",
     "Wedi’r Rhufeiniaid daeth y wlad yn deyrnas Brycheiniog, a enwyd ar ôl Brychan, a oedd wedi etifeddu teyrnas Garthmadryn; roedd ei gartref yn Benni, sef Bannium ger Aberhonddu yn ôl pob tebyg. Yn 1093 sefydlodd yr arglwydd Normanaidd Bernard de Neufmarché gastell Aberhonddu. Dim ond yn 1923 y daeth eglwys fawr Aberhonddu yn eglwys gadeiriol, pan ffurfiwyd Esgobaeth Abertawe ac Aberhonddu.[[cite:g02-dwb-brychan,g02-cadw-breconcathedral]]",
-    "## Tywyrch, pren a charreg",
-    "Codwyd Y Gaer gyntaf o dywyrch a phren, ac yn ddiweddarach ailgodwyd ei mur, ei phyrth a’i hadeiladau canol mewn carreg. Gwnaeth yr Ail Leng Awgwstaidd, a oedd wedi dod i Brydain yng ngoresgyniad 43 OC, ei gwersyll sefydlog yng Nghaerllion, lle cododd y Rhufeiniaid gaer yn 75 OC.[[cite:g02-coflein-ygaer,g37-lloyd-conquest,g37-lloyd-occupation,g09-mw-legion]]",
+    "## Yr Ail Leng",
+    "Gwnaeth yr Ail Leng Awgwstaidd, a oedd wedi dod i Brydain yng ngoresgyniad 43 OC, ei gwersyll sefydlog yng Nghaerllion, lle cododd y Rhufeiniaid gaer yn 75 OC.[[cite:g02-coflein-ygaer,g37-lloyd-conquest,g37-lloyd-occupation,g09-mw-legion]]",
     "## Y ffordd dros y Bannau",
     "O aber afon Nedd rhedai ffordd Rufeinig i’r gogledd-ddwyrain dros y bryniau, a gellir ei dilyn yn eglur o hyd am lawer o’i hyd dan yr enw Sarn Helen, at y gaer yn nyffryn Wysg ychydig filltiroedd uwchlaw Aberhonddu.[[cite:g43-lloyd-roads]]",
     "## Yng ngwlad y Silwriaid",
     "Safai’r gaer yng ngwlad y Silwriaid, a ddaliodd allan yn hir yn erbyn Rhufain, nes i’r llywodraethwr Frontinus, a ddaeth yn 74 OC, eu gorchfygu mewn ymgyrchoedd a ddaeth i ben tua 78 OC.[[cite:g37-lloyd-conquest]]",
-    "## Ymweld",
-    "Roedd anheddiad mawr y tu allan i’r gaer. Mae ei phyrth gorllewinol, deheuol a dwyreiniol wedi’u cyfnerthu a gellir eu gweld o hyd.[[cite:g02-coflein-ygaer]]",
 ])
 
 GROW["moridunum"] = dict(en=[

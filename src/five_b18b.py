@@ -1425,8 +1425,7 @@ ADD["town:town-carew"] = dict(
         "on the other.[[cite:f18b-lewis-carew]]",
         "## The Carews and Sir Rhys",
         "It was Gerald’s son William who first took the name Carew, and the castle stayed with his family for generations, "
-        "until Sir Edmond Carew mortgaged it to Sir Rhys ap Thomas. Rhys, it is believed, added the noble suite of state "
-        "rooms, and he made Carew his home in the last part of his life.[[cite:f18b-lewis-carew]]",
+        "until Sir Edmond Carew mortgaged it to Sir Rhys ap Thomas. Rhys made Carew his home in the last part of his life.[[cite:f18b-lewis-carew]]",
         "Lewis tells how Rhys, a Knight of the Garter, too old to attend the king in London on St George’s Day, kept the "
         "feast at Carew with princely splendour instead, entertaining six hundred of the nobility and gentry of the "
         "country round for a whole week, with jousts, tournaments and other feats of chivalry.[[cite:f18b-lewis-carew]] "
@@ -1463,8 +1462,7 @@ ADD["town:town-carew"] = dict(
         "yr Hafan ar un ochr a’r wlad ar y llall.[[cite:f18b-lewis-carew]]",
         "## Teulu Carew a Syr Rhys",
         "Gwiliam, mab Gerallt, a gymerodd yr enw Carew gyntaf, ac arhosodd y castell gyda’i deulu am genedlaethau, nes i "
-        "Syr Edmond Carew ei wystlo i Syr Rhys ap Thomas. Credir mai Rhys a ychwanegodd y rhes urddasol o ystafelloedd "
-        "gwladol, a gwnaeth Gaeriw yn gartref iddo yn rhan olaf ei oes.[[cite:f18b-lewis-carew]]",
+        "Syr Edmond Carew ei wystlo i Syr Rhys ap Thomas. Gwnaeth Rhys Gaeriw yn gartref iddo yn rhan olaf ei oes.[[cite:f18b-lewis-carew]]",
         "Mae Lewis yn adrodd sut y cadwodd Rhys, yn Farchog y Gardas, yn rhy hen i fynd at y brenin yn Llundain ar Ddydd San "
         "Siôr, yr ŵyl yng Nghaeriw gyda gwychder tywysogaidd yn lle hynny, gan groesawu chwe chant o bendefigion a "
         "boneddigion y wlad o amgylch am wythnos gyfan, gyda thwrnameintiau a champau sifalri eraill.[[cite:f18b-lewis-carew]] "

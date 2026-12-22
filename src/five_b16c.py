@@ -1221,7 +1221,7 @@ _c("f16c-btc-lifeboat", ("Barmouth Town Council", "Cyngor Tref y Bermo"), "Lifeb
     "llywiwr John Jones, 22 oed, gyda’r deyrnged a ddyfynnir, a chodwyd dros £28; 1859 ei estyn a chwt newydd; 1867 yr Ellen "
     "gan Woolfe o Shadwell, 34 tr, deg rhwyf, rhodd gan wraig ddienw, a lansiwyd 25 gwaith gan achub 29 o fywydau; Humphrey "
     "Jones yn llywiwr 1866–1892, ei anerchiad goliwiedig, ysbienddrych a phwrs o £26; 1885 Jones-Gibb a llithrfa; 1928 "
-    "memrwn canmlwyddiant; 1939 y bad modur cyntaf, Laurence Ardern Stockport, a enwyd gan Arglwyddes Harlech; 1957 Gwobr "
+    "memrwn canmlwyddiant; 1939 y bad modur cyntaf, Laurence Ardern Stockport, a enwyd gan yr Arglwyddes Harlech; 1957 Gwobr "
     "Maud Smith i William Morris; 1968 lansio ar ddiwrnod priodas John Stockford; 1971 y Medalau Arian cyntaf erioed i griw "
     "bad glannau, i Stockford, Colin Pugh a’r Dr Robert Airdrie Haworth; 1978 memrwn 150 mlynedd ac ymweliad Dug Caint; 1979 "
     "Medal Efydd i’r Llywiwr Evan Jones; anrhydeddau’r orsaf: 8 memrwn, 1 fedal efydd a 4 medal arian."),
@@ -1289,7 +1289,7 @@ ADD["town:town-barmouth"] = dict(
         "hunan-unioni 37 troedfedd, y Jones-Gibb, i’r orsaf, gyda llithrfa newydd i hwyluso’r lansio.[[cite:f16c-btc-lifeboat]]",
         "## Medalau ar y Fawddach",
         "Parhaodd y dewrder i oes y peiriannau. Enillodd yr orsaf ei memrwn canmlwyddiant yn 1928, ac yn 1939 enwyd ei bad modur "
-        "cyntaf, y Laurence Ardern Stockport, gan Arglwyddes Harlech. Yn 1957 cafodd William Morris Wobr Maud Smith am weithred "
+        "cyntaf, y Laurence Ardern Stockport, gan yr Arglwyddes Harlech. Yn 1957 cafodd William Morris Wobr Maud Smith am weithred "
         "ddewraf y flwyddyn gan aelod o griw bad achub, ac yn 1978 daeth Dug Caint i nodi cant a hanner o flynyddoedd yr "
         "orsaf.[[cite:f16c-btc-lifeboat]]",
         "Ar 22 Mehefin 1968, diwrnod priodas John Stockford, taniwyd y rhybudd. Gadawodd ei wledd gyda’r llywiwr, y peiriannydd "
