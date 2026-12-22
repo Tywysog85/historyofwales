@@ -358,7 +358,7 @@ LONG = {
         "|| Gŵyl mabsant | Gŵyl yr Holl Saint, 1 Tachwedd",
         "|| Yn y fro | Cadair Dona, Bryn Dona, Mynydd y Crafgoed",
         "## Tywysog o Bowys",
-        "Adwaenid ei dad Selyf hefyd fel Selyf Sarffgadau. Ef oedd brenin Powys, a syrthiodd yn 613 ym mrwydr Caer. Ei daid oedd Cynan Garwyn, a’i hen daid Brochwel Ysgythrog, brenin Powys yr oedd ei fab Tysilio ymhlith seintiau mwyaf y deyrnas honno, felly roedd Tysilio yn hen ewythr i Dona. Gadawodd brawd Dona, Mael Myngan, etifeddion a fu’n dal gorsedd Powys am genedlaethau lawer.[[cite:sp-dona-lbs]]",
+        "Adwaenid ei dad Selyf hefyd fel Selyf Sarffgadau. Ef oedd brenin Powys, a syrthiodd yn 613 ym mrwydr Caer. Ei daid oedd Cynan Garwyn, a’i hen daid Brochwel Ysgythrog, brenin Powys yr oedd ei fab Tysilio ymhlith seintiau mwyaf y deyrnas honno, felly roedd Tysilio yn hen ewythr i Ddona. Gadawodd brawd Dona, Mael Myngan, etifeddion a fu’n dal gorsedd Powys am genedlaethau lawer.[[cite:sp-dona-lbs]]",
         "Mae Bonedd Saint Cymru yn ei roi mewn un llinell:[[cite:sp-dona-bonedd]]",
         "> Dona yn graff y hoed ym Mon, ap Selyf, ap Kynin gurwyn, ap Brochwel Yskithrog. | Bonedd Saint Cymru, rhif 37",
         "## O Fangor i lan Môn",

@@ -269,7 +269,7 @@ LONG["david-powel"] = dict(
         "## Mordaith Madog",
         "Yn nheyrnasiad Dafydd ab Owain Gwynedd, mae’r Historie yn adrodd sut y gadawodd Madog, un arall o feibion Owain Gwynedd, y wlad a’i frodyr yn ymryson amdani a hwylio tua’r gorllewin, nes dod i dir anhysbys. Roedd y wlad honno, medd y llyfr, ‘long before by Brytaines discouered, afore either Columbus or Americus Vespatius lead anie Spaniardes thither’.[[cite:dp-madoc,powel-1584]]",
         "Ychwanegodd Powel ei nodyn ei hun. Daeth Madog yno ‘in the yeare 1170’, gadawodd y rhan fwyaf o’i bobl, daeth adref, ac aeth yn ôl ‘with ten sailes, as I find noted by Gutyn Owen’. ‘I am of opinion’, ysgrifennodd Powel, ‘that the land wherevnto he came, was some part of Mexico.’ Cofnododd eiriau’r bobl yno mai o genedl ddieithr y daethai eu llywodraethwyr, ac enwau Cymraeg a gafodd yn y byd newydd: ‘Gwrando, which is, Hearken or listen’, yr aderyn penwyn a elwid ‘Pengwin’, a chraig wen Pengwyn.[[cite:dp-madoc]]",
-        "Ddwy ganrif yn ddiweddarach dywedodd John Williams, wrth astudio’r traddodiad, fod yr hanes hwn yn ‘bears the strongest Semblance of Truth, for it is plain, natural, and simple’.[[cite:jwm-powel]]",
+        "Ddwy ganrif yn ddiweddarach dywedodd John Williams, wrth astudio’r traddodiad, am yr hanes hwn ei fod yn dwyn ‘the strongest Semblance of Truth, for it is plain, natural, and simple’.[[cite:jwm-powel]]",
         "-> person-madog.html | Y Tywysog Madog",
         "-> event-madogs-voyage-in-print.html | Mordaith Madog mewn print, 1584",
         "-> person-gutun-owain.html | Gutun Owain",
