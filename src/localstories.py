@@ -81,7 +81,10 @@ CSS = """<style>
 JS = """<script>(function(){var r=document.querySelector(".ls-chips");if(!r)return;var cs=document.querySelectorAll(".ls-block");
 r.addEventListener("click",function(ev){var b=ev.target.closest(".chip");if(!b)return;var v=b.getAttribute("data-v");
 r.querySelectorAll(".chip").forEach(function(x){x.setAttribute("aria-pressed",x===b?"true":"false")});
-cs.forEach(function(c){c.hidden=!(v==="all"||c.getAttribute("data-k")===v)})})})()</script>"""
+cs.forEach(function(c){c.hidden=!(v==="all"||c.getAttribute("data-k")===v)});
+try{history.replaceState(null,"",location.pathname+location.search+(v==="all"?"":"#"+v))}catch(e){}});
+/* a story's "More local stories" button and the Back button open on that county, not the top of the list (review list 4, no. 74) */
+var h=location.hash.slice(1),b=h&&r.querySelector('.chip[data-v="'+h.replace(/[^a-z0-9-]/g,"")+'"]');if(b){b.click();var k=document.getElementById(h);if(k)setTimeout(function(){k.scrollIntoView({block:"start"})},50)}})()</script>"""
 
 
 def _stories():
@@ -129,12 +132,14 @@ def backlinks(pages):
     """A "More local stories" button at the end of every long read on the hub. Runs before the English and Welsh pages are
     split, so bi() works."""
     bi = g["bi"]
-    box = (f'<section class="tight locs-back"><div class="wrap"><p class="l-links"><a class="btn" href="local-stories.html">'
-           f'{bi("More local stories, county by county", "Rhagor o straeon lleol, sir wrth sir")} →</a></p></div></section>')
+    names = {k: (en, cy) for k, en, cy in COUNTIES}
     done = 0
-    for x, _ in _stories():
+    for x, k in _stories():
         href = f'story-{x["id"]}.html'
         t = pages.get(href)
+        box = (f'<section class="tight locs-back"><div class="wrap"><p class="l-links"><a class="btn" href="local-stories.html#{k}">'
+               f'{bi("More local stories from " + names[k][0], "Rhagor o straeon lleol: " + names[k][1])} →</a>'
+               f' <a class="btn" href="local-stories.html">{bi("Every county", "Pob sir")} →</a></p></div></section>')
         if isinstance(t, str) and t.count("</main>") == 1 and "locs-back" not in t:
             pages[href] = t.replace("</main>", box + "</main>")
             done += 1

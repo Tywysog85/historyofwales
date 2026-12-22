@@ -798,7 +798,15 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
       if (OTD) { if (then) then(); return; }
       if (then) otdWant = then;
       if (loadOTD.busy) return; loadOTD.busy = 1;
-      fetch("onthisday.json").then(function (r) { if (!r.ok) throw r; return r.json(); }).then(function (d) { OTD = d; var w = otdWant; otdWant = null; if (w) w(); else if (otdStale) renderToday(); }).catch(function () { loadOTD.busy = 0; });
+      fetch("onthisday.json").then(function (r) { if (!r.ok) throw r; return r.json(); }).then(function (d) { OTD = d; var w = otdWant; otdWant = null; if (w) w(); else if (otdStale) renderToday(); }).catch(function () {
+        /* the year's list did not load: drop the waiting click, keep the panel as it is, and say so with Try again (review list 3, no. 50) */
+        loadOTD.busy = 0; otdWant = null;
+        var bx = $("#today-box"); if (!bx || bx.querySelector(".otd-fail")) return;
+        var m = document.createElement("p"); m.className = "otd-fail"; m.setAttribute("role", "status");
+        m.innerHTML = T("The other days could not load just now. ", "Nid oedd modd llwytho’r dyddiau eraill ar hyn o bryd. ") + '<button type="button" class="btn ghost">' + T("Try again", "Rhoi cynnig arall") + "</button>";
+        m.querySelector("button").onclick = function () { m.remove(); loadOTD(); };
+        bx.appendChild(m);
+      });
     };
     var otdStale = !(od0 && od0.dataset.md === mdOf(new Date()));
     if (otdStale) loadOTD();
@@ -1378,7 +1386,15 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
       return '<article class="plaque wl-card" data-era="' + p[1] + '"><div class="top-row"><span class="ava" aria-hidden="true">' + initials(p[3]) + (ph ? '<img src="' + ph + '" alt="" width="96" height="96" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">' : "") + '</span><div><span class="dates">' + esc(T(p[2], (D.PDCY || {})[p[0]] || p[2])) + "</span><h3>" + esc(name) + '</h3></div></div><span class="epi">' + esc(T(p[5], p[6])) + (other !== name ? " · " + esc(other) : "") + "</span>" + ((D.PFIRST || {})[p[0]] ? '<span class="first-tag">★ ' + esc(T(D.PFIRST[p[0]][1], D.PFIRST[p[0]][2])) + "</span>" : "") + eviTag((D.PEVK || {})[p[0]] || "r", D.PSRC && D.PSRC[p[0]]) + "<p>" + esc(T(p[7], p[8])) + '</p><a class="wl" href="' + link + '">' + esc(name) + "</a></article>";
     }).join("");
   }
-  $("#people-more").onclick = function () { if (P_PAGE) { pLimit += pStep; renderPeople(); return; } pAll = !pAll; renderPeople(); if (!pAll) goTo($("#people")); };
+  $("#people-more").onclick = function () {
+    if (P_PAGE) {
+      /* the focus goes to the first person just added, and the count is read out, so keyboard users don't skip them (review list 3, no. 52) */
+      var n0 = $$("#people-grid article").length; pLimit += pStep; renderPeople();
+      var arts = $$("#people-grid article"), f = arts[n0] && arts[n0].querySelector("a[href]");
+      if (f) f.focus();
+      var c = $("#people-count"); if (c) { c.setAttribute("role", "status"); c.textContent = c.textContent + " · " + T((arts.length - n0) + " more shown", (arts.length - n0) + " arall yn y golwg"); }
+      return;
+    } pAll = !pAll; renderPeople(); if (!pAll) goTo($("#people")); };
 
   /* ---------- Did you know? + daily streak ---------- */
   var factI = dayNo() % D.FACTS.length;  /* a new fact each day; Another gives the next */
@@ -1757,7 +1773,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     $$(".g-card", box).forEach(function (b) {
       b.onclick = function () {
         var i = +b.dataset.i, n = r.order.indexOf(i);
-        if (n >= 0) r.order = r.order.slice(0, n); else r.order.push(i);
+        if (n >= 0) r.order.splice(n, 1); else r.order.push(i);   /* tapping a picked card takes back only that one, the later picks move up (review list 4, no. 84) */
         renderGame(); var f = $('.g-card[data-i="' + i + '"]', box); if (f) f.focus();
       };
     });

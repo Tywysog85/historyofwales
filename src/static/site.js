@@ -233,7 +233,12 @@ window.HCfoldOnPhones = function (els, query) {
     });
   }
   addEventListener("scroll", onScroll, { passive: true }); onScroll();
-  if (top) top.addEventListener("click", function () { window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" }); });
+  /* focus goes to the top of the page too, so keyboard and screen-reader users are not left on a button that has just hidden itself (review list 3, no. 88) */
+  if (top) top.addEventListener("click", function () {
+    window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" });
+    var h = d.querySelector("main h1") || d.querySelector("main") || d.body;
+    if (h && h !== d.body) { if (!h.hasAttribute("tabindex")) h.setAttribute("tabindex", "-1"); try { h.focus({ preventScroll: true }); } catch (e) {} }
+  });
 
   /* ---------- reveal on scroll ---------- */
   function reveal() {
@@ -274,7 +279,12 @@ window.HCfoldOnPhones = function (els, query) {
       (muted() ? T("Turn badge pop-ups back on", "Troi’r negeseuon bathodyn yn ôl ymlaen") : T("Turn off badge pop-ups", "Diffodd y negeseuon bathodyn")) + '</button><button type="button" class="btn" id="j-reset">' + T("Start again", "Dechrau eto") + "</button></p>";
     jr.innerHTML = h;
     var jc = $("#journey-chip"); if (jc) jc.classList.remove("has-new");
-    $("#j-quiet").onclick = function () { try { if (muted()) localStorage.removeItem("hc-quiet"); else localStorage.setItem("hc-quiet", "1"); } catch (e) {} renderJourney(); };
+    /* only the button changes: the open groups, the scroll and the focus stay as they were (review list 3, no. 58) */
+    $("#j-quiet").onclick = function () {
+      try { if (muted()) localStorage.removeItem("hc-quiet"); else localStorage.setItem("hc-quiet", "1"); } catch (e) {}
+      this.setAttribute("aria-pressed", String(muted()));
+      this.textContent = muted() ? T("Turn badge pop-ups back on", "Troi’r negeseuon bathodyn yn ôl ymlaen") : T("Turn off badge pop-ups", "Diffodd y negeseuon bathodyn");
+    };
     $("#j-reset").onclick = function () { if (confirm(T("Start again? This clears everything saved on this device: the pages you have visited, your collected cards and journey, your badges, and your daily challenge guesses, scores, current streak and best streak. It cannot be undone.", "Dechrau eto? Mae hyn yn clirio popeth a gadwyd ar y ddyfais hon: y tudalennau y buoch arnynt, eich cardiau a’ch taith, eich bathodynnau, a’ch cynigion, sgoriau, rhediad presennol a rhediad gorau yn her y dydd. Nid oes modd ei ddadwneud."))) { try { localStorage.removeItem(KEY); } catch (e) {} renderJourney(); paintChip(load()); } };
   }
   renderJourney();
@@ -469,7 +479,9 @@ window.HCfoldOnPhones = function (els, query) {
   var d = document, cy = function () { return d.documentElement.classList.contains("cy"); };
   var T = function (en, c) { return cy() ? c : en; };
   Array.prototype.forEach.call(d.querySelectorAll("form[data-signup]"), function (f) {
-    var msg = f.querySelector(".f-msg"), btn = f.querySelector("button"), busy = false;
+    var msg = f.querySelector(".f-msg"), btn = f.querySelector("button"), busy = false, box = f.querySelector("input[name=EMAIL]");
+    /* the address can't be changed while it is being sent, so what is sent is what the box shows (review list 3, no. 67) */
+    function lock(on) { busy = on; btn.disabled = on; if (box) box.readOnly = on; f.classList.toggle("f-busy", on); }
     function say(text, kind) { msg.textContent = text; msg.className = "f-msg" + (kind ? " " + kind : ""); }
     function done() {
       f.classList.add("f-done");
@@ -480,7 +492,7 @@ window.HCfoldOnPhones = function (els, query) {
     }
     function unsure() {
       /* sent, but no answer could be read: keep the address in the box so the reader can try again (outside review, 20 Nov 2026) */
-      busy = false; btn.disabled = false; f.classList.remove("f-busy");
+      lock(false);
       /* not "sent": a dropped connection may mean it never arrived (site check, 26 Nov 2026) */
       /* neutral, with the button ready: signing up twice with the same address does no harm (site check, 27 Nov 2026) */
       say(T("I couldn’t confirm your sign-up, so it may not have gone through. Your address is still in the box: press the button to try again now.",
@@ -488,7 +500,7 @@ window.HCfoldOnPhones = function (els, query) {
       try { btn.focus(); } catch (e) {}
     }
     function fail() {
-      busy = false; btn.disabled = false; f.classList.remove("f-busy");
+      lock(false);
       say(T("Sorry, that didn’t go through. Please check the address and try again.",
             "Mae’n ddrwg gen i, ni weithiodd hynny. Gwiriwch y cyfeiriad a rhowch gynnig arall arni."), "err");
     }
@@ -498,9 +510,9 @@ window.HCfoldOnPhones = function (els, query) {
       if (busy) return;
       var email = f.querySelector("input[name=EMAIL]");
       if (!email.value.trim()) { email.focus(); return; }
-      busy = true; btn.disabled = true; f.classList.add("f-busy");
+      var fd = new FormData(f); lock(true);
       say(T("Signing you up…", "Wrthi’n eich ychwanegu…"), "");
-      fetch(f.action + (f.action.indexOf("?") < 0 ? "?" : "&") + "isAjax=1", { method: "POST", body: new FormData(f) })
+      fetch(f.action + (f.action.indexOf("?") < 0 ? "?" : "&") + "isAjax=1", { method: "POST", body: fd })
         .then(function (r) { return r.json().catch(function () { return { unsure: r.ok }; }); })
         .then(function (j) { if (j && j.success) done(); else if (j && j.unsure) unsure(); else fail(); })
         /* the browser would not let us read Brevo's answer: the address was most likely sent, but I can't be sure, so say so */
@@ -679,7 +691,8 @@ window.HCfoldOnPhones = function (els, query) {
   var btn = box.querySelector(".ct-copy");
   btn.addEventListener("click", function () {
     var s = box.querySelector(".ct-txt > span:not([hidden])"), txt = (s ? s.textContent : box.querySelector(".ct-txt").textContent).trim();
-    function done() { var o = btn.innerHTML; btn.textContent = cy ? btn.dataset.doneCy : btn.dataset.doneEn; setTimeout(function () { btn.innerHTML = o; }, 1800); }
+    /* the button's own words are kept once, so a second click while it says "Copied" never leaves it stuck there (review list 3, no. 60) */
+    function done() { if (!btn._o) btn._o = btn.innerHTML; btn.textContent = cy ? btn.dataset.doneCy : btn.dataset.doneEn; clearTimeout(btn._t); btn._t = setTimeout(function () { btn.innerHTML = btn._o; }, 1800); }
     function pick() { var r = d.createRange(); r.selectNodeContents(box.querySelector(".ct-txt")); var sel = getSelection(); sel.removeAllRanges(); sel.addRange(r); }   /* copying refused: the text is selected, ready to copy */
     try { navigator.clipboard.writeText(txt).then(done, pick); } catch (e) { pick(); }
   });

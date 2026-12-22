@@ -1348,7 +1348,7 @@ def event_li(ev, k=0, title_link=False):
     sl = story_links("events", ev[5])
     # The whole card opens the event's own page, which links on to its place (and, for Hywel's laws, the big page).
     # No "The place →" button on the card: on a place's own page it pointed straight back at itself (audit, Nov 2026).
-    links = f'<a class="wl" href="{EP.href(ev)}">{bi(ev[5], ev[6])}</a>'
+    links = f'<a class="wl" href="{EP.href(ev)}"{' tabindex="-1" aria-hidden="true"' if title_link else ""}>{bi(ev[5], ev[6])}</a>'   # no. 55: one keyboard stop
     title = f'<a href="{EP.href(ev)}">{bi(ev[5], ev[6])}</a>' if title_link else bi(ev[5], ev[6])
     if ev[0] in EVID.EARLY:  # how we know: src/evidence.py
         title += EVID.tag(EVID.event_kind(ev), bi, EVID.event_src(ev))
@@ -1726,7 +1726,8 @@ function find(l){for(var f=0;f<4;f++){var k=F[f].indexOf(l);if(k>=0)return[f,k+1
 function list(t){t=t.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"");var o=[];for(var i=0;i<t.length;i++){var c=t[i];
 if(c==="n"&&t[i+1]==="g"){o.push("ng");i++;continue}if(/[\s\-]/.test(c)){if(o.length&&o[o.length-1]!==" ")o.push(" ");continue}
 c=M[c]||c;for(var j=0;j<c.length;j++)if(find(c[j]))o.push(c[j])}return o}
-function draw(box){var inp=box.querySelector(".og-in"),svg=box.querySelector(".og-out"),say=box.querySelector(".og-say"),l=list(inp.value).slice(0,30),x=14,y=48,s="",t="",said=[];
+/* every letter typed is drawn: X becomes two letters (CS), so a cut at 30 dropped the end of long names (review list 4, no. 83) */
+function draw(box){var inp=box.querySelector(".og-in"),svg=box.querySelector(".og-out"),say=box.querySelector(".og-say"),l=list(inp.value),x=14,y=48,s="",t="",said=[];
 l.forEach(function(L){if(L===" "){x+=16;said.push(" ");return}var p=find(L),f=p[0],k=p[1],w=(k-1)*7;
 for(var n=0;n<k;n++){var px=x+n*7,a=f===0?[px,y,px,y+22]:f===1?[px,y-22,px,y]:f===2?[px-6,y+22,px+6,y-22]:[px,y-6,px,y+6];
 s+='<line x1="'+a[0]+'" y1="'+a[1]+'" x2="'+a[2]+'" y2="'+a[3]+'"/>'}
@@ -2221,7 +2222,8 @@ def trail_stops(t):
 
 
 def _stop(era, date_en, date_cy, href, en, cy, text_en, text_cy, extra=""):
-    full = f'<a class="wl" href="{href}">{bi(en, cy)}</a>'
+    # the heading link is the one keyboard stop; the whole-card link stays for the mouse and touch only (review list 3, no. 55)
+    full = f'<a class="wl" href="{href}" tabindex="-1" aria-hidden="true">{bi(en, cy)}</a>'
     pic = row_pic(card_pic(href), ERA.get(era, ERA["medieval"])["ill"])
     return (f'<li class="wl-card has-pic" data-era="{era}"><time>{bi(date_en, date_cy)}</time><div><h3><a href="{href}">{bi(en, cy)}</a></h3>'
             f'<p>{bi(text_en, text_cy)}</p>{full}{f'<div class="links">{extra}</div>' if extra else ""}</div>{pic}</li>')
@@ -4797,10 +4799,13 @@ def today_page():
 
     def fig(lang, label):
         txt = _today_text(day, r, lang)
+        # each button names its language, so a screen reader's list of buttons tells the two apart (review list 3, no. 59)
+        _dl = ("Download the picture in English", "Lawrlwytho’r llun Saesneg") if lang == "en" else ("Download the picture in Cymraeg", "Lawrlwytho’r llun Cymraeg")
+        _cp = ("Copy the English words", "Copïo’r geiriau Saesneg") if lang == "en" else ("Copy the Cymraeg words", "Copïo’r geiriau Cymraeg")
         return (f'<figure class="today-fig"><img src="share/today-{lang}.jpg?d={stamp}" width="1080" height="1080" alt="{e(txt.split(chr(10))[0])}" loading="lazy">'
                 f'<figcaption><p class="eyebrow">{label}</p><textarea readonly rows="7" id="cap-{lang}" aria-label="{e(label)}" lang="{"en" if lang == "en" else "cy"}">{e(txt)}</textarea>'
-                f'<p class="more-row"><a class="btn solid" href="share/today-{lang}.jpg?d={stamp}" download="hanes-cymru-{day}-{lang}.jpg">{bi("Download the picture", "Lawrlwytho’r llun")}</a>'
-                f'<button type="button" class="btn" data-copytext="cap-{lang}">{bi("Copy the words", "Copïo’r geiriau")}</button></p></figcaption></figure>')
+                f'<p class="more-row"><a class="btn solid" href="share/today-{lang}.jpg?d={stamp}" download="hanes-cymru-{day}-{lang}.jpg" aria-label="{_dl[0]}‖{_dl[1]}">{bi("Download the picture", "Lawrlwytho’r llun")}</a>'
+                f'<button type="button" class="btn" data-copytext="cap-{lang}" aria-label="{_cp[0]}‖{_cp[1]}">{bi("Copy the words", "Copïo’r geiriau")}</button></p></figcaption></figure>')
     more = "".join(otd_item(x, 3) for x in todays[1:])
     tm, td = TODAY.month, TODAY.day
     note = ("" if day == TODAY.strftime("%m-%d") else section(f'<p class="today-note"><b>{bi(f"Nothing is recorded yet for {td} {MONTHS[tm - 1][0]}", f"Does dim wedi’i gofnodi eto ar gyfer {td} {MONTHS[tm - 1][1]}")}</b>, '

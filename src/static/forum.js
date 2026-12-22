@@ -102,7 +102,12 @@
         "<h3>" + T("Reply", "Ateb") + "</h3>" + form(id);
       wire(view.querySelector("form"), id);
       land();
-    }), fresh(g, failed));
+    }), fresh(g, function (x) {
+      /* a topic that was taken down says so, not "the forum could not be reached" (review list 3, no. 72) */
+      if (x && (x.status === 404 || x.status === 410)) {
+        view.innerHTML = '<p><a href="#">← ' + T("All topics", "Pob pwnc") + '</a></p><p class="fm-empty" role="alert">' + T("This topic is no longer on the forum.", "Nid yw’r pwnc hwn ar y fforwm bellach.") + "</p>";
+      } else failed();
+    }));
   }
 
   function route() {
@@ -124,6 +129,12 @@
       if (location.hash) history.pushState(null, "", location.pathname + location.search);
       jump = true; list();
     });
+  });
+  /* "← All topics" means every topic, not the topic chosen before (review list 3, no. 71) */
+  view.addEventListener("click", function (ev) {
+    if (!ev.target.closest('a[href="#"]')) return;
+    cat = "";
+    root.querySelectorAll(".fm-cat").forEach(function (x) { x.setAttribute("aria-pressed", (x.getAttribute("data-cat") || "") === "" ? "true" : "false"); });
   });
   window.addEventListener("hashchange", function () { jump = true; route(); });
   route();

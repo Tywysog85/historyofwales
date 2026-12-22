@@ -309,6 +309,8 @@
     /* the result the reader picked with the arrow keys stays picked, by its address, when the list is drawn again as
        more results or their descriptions arrive (outside audit, 11 Dec 2026); by data-u, as the page rewrites href afterwards */
     var was = keep ? box.querySelector(".sx-list a[role=option][aria-selected=true]") : null, wasH = was ? was.getAttribute("data-u") : "";
+    /* a result that had the keyboard focus (Tab) gets it back after the list is redrawn, or the box does if it has gone (review list 3, no. 51) */
+    var fe = keep && document.activeElement && list.contains(document.activeElement) ? document.activeElement.closest("a[data-u]") : null, feU = fe ? fe.getAttribute("data-u") : "", feY = list.scrollTop;
     say(""); active(-1);
     if (!q.trim()) { list.innerHTML = start(); sync(); return; }
     if (!data && loadFailed) { loadFailed(); return; }   // the index failed to load: keep the message and Try again until a real retry starts (outside review, Ifan 22 Dec 2026)
@@ -343,6 +345,11 @@
     else if (r.length && wasH) {
       var now = [].slice.call(list.querySelectorAll("a[role=option]")), j = now.findIndex(function (a) { return a.getAttribute("data-u") === wasH; });
       active(j >= 0 ? j : 0);
+    }
+    if (feU) {
+      var back = [].slice.call(list.querySelectorAll("a[data-u]")).filter(function (a) { return a.getAttribute("data-u") === feU; })[0];
+      list.scrollTop = feY;
+      try { (back || box.querySelector("input")).focus({ preventScroll: !!back }); } catch (e) {}
     }
     say((miss ? miss + ". " : "") + (all.length ? T(all.length === 1 ? "1 result" : all.length + " results" + (left > 0 ? ", showing " + r.length : ""), all.length === 1 ? "1 canlyniad" : all.length + " canlyniad" + (left > 0 ? ", yn dangos " + r.length : "")) : T("Nothing found", "Dim byd wedi’i ganfod")));
   }
