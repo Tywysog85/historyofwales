@@ -62,3 +62,5 @@ en/towns/maesteg   fact-check d21-05 read-through: repeated archives, scattered-
 cy/trefi/maesteg   fact-check d21-05 read-through: repeated archives, scattered-farms, tramway and Tabor lines trimmed
 en/towns/machynlleth   fact-check d21-05 read-through: repeated 1404 parliament sentence cut (kept in intro)
 cy/trefi/machynlleth   fact-check d21-05 read-through: repeated 1404 parliament sentence cut (kept in intro)
+en/people/gwynog   d9 fact-check read-through: repeated Pennant Gwytherin line cut (PR 1800)
+cy/pobl/gwynog   d9 fact-check read-through: repeat cut (PR 1800)

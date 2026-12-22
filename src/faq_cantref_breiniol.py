@@ -1,0 +1,30 @@
+"""Questions People Ask for the Cantref Breiniol (the Cantrefi of Wales section, 22 Dec 2026), from the page's own text."""
+
+FAQ = {
+    "place-cantref-breiniol.html": [
+        ("Where was the Cantref Breiniol?",
+         "It was the cantref of Morgannwg between two rivers. J. E. Lloyd wrote that the Taff and the Rhymney, flowing south from the mountains of Brycheiniog in parallel valleys a few miles apart, were its western and eastern bounds. It took in Cardiff, Caerphilly, Gelligaer and Merthyr Tydfil; Penychen lay west of the Taff and Gwynllŵg east of the Rhymney.",
+         "Ble roedd y Cantref Breiniol?",
+         "Cantref Morgannwg rhwng dwy afon oedd ef. Ysgrifennodd J. E. Lloyd mai Taf a Rhymni, yn llifo tua’r de o fynyddoedd Brycheiniog mewn dyffrynnoedd cyfochrog ychydig filltiroedd ar wahân, oedd ei derfynau gorllewinol a dwyreiniol. Roedd Caerdydd, Caerffili, Gelligaer a Merthyr Tudful ynddo; roedd Penychen i’r gorllewin o Daf a Gwynllŵg i’r dwyrain o Rymni."),
+        ("What does Breiniol mean?",
+         "Breiniol means ‘privileged’, and Lloyd gave the name in English as ‘The Privileged Cantref’. Tradition does not say what its privilege was. Lloyd pointed to signs that the older name of the whole cantref was Senghenydd, a name later kept for the hill country north of the ridge of Cefn On.",
+         "Beth yw ystyr Breiniol?",
+         "Ystyr breiniol yw ‘â braint’, a rhoddodd Lloyd yr enw yn Saesneg fel ‘The Privileged Cantref’. Nid yw traddodiad yn dweud beth oedd ei fraint. Tynnodd Lloyd sylw at arwyddion mai Senghennydd oedd enw hŷn y cantref cyfan, enw a gadwyd wedyn i’r wlad fryniog i’r gogledd o grib Cefn Onn."),
+        ("What were the commotes of the Cantref Breiniol?",
+         "The list in the Red Book of Hergest gives three: Is Caiach, Uwch Caiach and Cibwr. Cibwr was the plain round Cardiff. Is Caiach and Uwch Caiach, ‘below’ and ‘above the Caiach’, were the two halves of Senghenydd, which Lloyd wrote had once been a single commote.",
+         "Beth oedd cymydau’r Cantref Breiniol?",
+         "Mae’r rhestr yn Llyfr Coch Hergest yn rhoi tri: Is Caiach, Uwch Caiach a Chibwr. Cibwr oedd y gwastadedd o amgylch Caerdydd. Is Caiach ac Uwch Caiach, islaw ac uwchlaw Caiach, oedd dau hanner Senghennydd, a oedd, yn ôl Lloyd, yn un cwmwd ar un adeg."),
+        ("Who were the lords of Senghenydd?",
+         "They were the line of Ifor ap Meurig, Ifor Bach, whose wife Nest was a sister of the Lord Rhys. Ifor carried Earl William of Gloucester, his wife and son out of Cardiff Castle in 1158. His son Gruffudd stood with the Lord Rhys at Gloucester in 1175, his grandson Rhys helped Llywelyn ab Iorwerth take Neath castle in 1231, and Gruffudd ap Rhys, the last of the ruling house, was taken prisoner at Cardiff in 1267. Ifor’s great-grandson Llywelyn Bren led the rising of 1316.",
+         "Pwy oedd arglwyddi Senghennydd?",
+         "Llinach Ifor ap Meurig, Ifor Bach, oedden nhw, a’i wraig Nest yn chwaer i’r Arglwydd Rhys. Cipiodd Ifor yr Iarll Wiliam o Gaerloyw, ei wraig a’i fab o Gastell Caerdydd yn 1158. Safodd ei fab Gruffudd gyda’r Arglwydd Rhys yng Nghaerloyw yn 1175, helpodd ei ŵyr Rhys Lywelyn ab Iorwerth i gipio castell Castell-nedd yn 1231, a daliwyd Gruffudd ap Rhys, olaf y llinach lywodraethol, yng Nghaerdydd yn 1267. Gor-ŵyr Ifor, Llywelyn Bren, a arweiniodd wrthryfel 1316."),
+        ("Why was Caerphilly Castle built?",
+         "Gilbert de Clare began it early in 1268 to guard the entrance of the Rhymney valley and the lowlands round Cardiff against Llywelyn ap Gruffudd. Llywelyn destroyed the rising castle in 1270 and came against it again in 1271. Cadw calls it the biggest castle in Wales, second only to Windsor in Britain, covering 30 acres with its water defences.",
+         "Pam y codwyd Castell Caerffili?",
+         "Dechreuodd Gilbert de Clare ei godi yn gynnar yn 1268 i warchod mynedfa dyffryn Rhymni a bro Caerdydd rhag Llywelyn ap Gruffudd. Dinistriodd Llywelyn y castell ar ei hanner yn 1270 a daeth yn ei erbyn eto yn 1271. Mae Cadw yn ei alw’n gastell mwyaf Cymru, yn ail yn unig i Windsor ym Mhrydain, dros 30 erw gyda’i amddiffynfeydd dŵr."),
+        ("What became of the Cantref Breiniol?",
+         "The Laws in Wales Act 1535 fixed the bounds of Glamorganshire, and the old cantref fell within the hundreds of Kibbor, round Cardiff, and Caerphilly, in the hills; the name of the commote of Cibwr lives on in Kibbor. In the hills Merthyr Tydfil grew into the great iron town, with forty-six furnaces at work by 1847, and saw the Merthyr Rising of 1831.",
+         "Beth a ddaeth o’r Cantref Breiniol?",
+         "Pennodd Deddf Cyfreithiau yng Nghymru 1535 derfynau Sir Forgannwg, ac roedd yr hen gantref o fewn hwndrydau Cibwr, o amgylch Caerdydd, a Chaerffili, yn y bryniau; mae enw cwmwd Cibwr yn fyw o hyd yn hwndrwd Cibwr. Yn y bryniau tyfodd Merthyr Tudful yn dref haearn fawr, â 46 o ffwrneisi ar waith erbyn 1847, a gwelodd Wrthryfel Merthyr yn 1831."),
+    ],
+}

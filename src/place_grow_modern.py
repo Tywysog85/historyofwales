@@ -14,8 +14,8 @@ CITES["pg-capelcelyn-wiki"] = wp("Capel Celyn", "Capel_Celyn",
     "Capel Celyn, cymuned wledig i’r gogledd-orllewin o’r Bala yng nghwm Tryweryn; ystyr ‘capel’ yw capel a ‘celyn’ yw’r goeden gelyn; ffurfiodd y pentrefwyr Bwyllgor Amddiffyn Capel Celyn, a ymgyrchodd drwy’r papurau newydd, y radio a’r teledu, a gorymdeithio ddwywaith i Lerpwl yn 1956; ganed Elizabeth May Watkin Jones yng Nghapel Celyn, lle cadwai ei theulu’r swyddfa bost, ac arweiniodd y brotest ochr yn ochr â Dafydd Roberts.")
 
 GROW["celyn"] = dict(en=[
-    "## The holly chapel",
-    "Elizabeth Watkin Jones, the daughter of the village postmaster, was born at Capel Celyn in 1907 and became secretary of the Capel Celyn Defence Committee, speaking for the valley in letters, meetings and on television. On 21 November 1956 all but five members of the community marched through the streets of Liverpool carrying banners against the plan.[[cite:dwb-watkin-jones,mx-celyn-nlw2]]",
+    "## Speaking for the valley",
+    "As secretary of the Defence Committee, Elizabeth Watkin Jones spoke for the valley in letters, at meetings and on television. On 21 November 1956 all but five members of the community marched through the streets of Liverpool carrying banners against the plan.[[cite:dwb-watkin-jones,mx-celyn-nlw2]]",
     "## A lake with a Welsh name",
     "Llyn Celyn was built between 1960 and 1965 as part of the Bala Lake Scheme, to give the City of Liverpool a constant supply of water.[[cite:g17-coflein-celyn]]",
     "Some 320 hectares were drowned under 81 million cubic metres of water, taking the village of Capel Celyn and twelve farms, and nearly 70 people lost their homes.[[cite:g17-coflein-celyn,g15-dailypost-opening]]",
@@ -24,8 +24,8 @@ GROW["celyn"] = dict(en=[
     "## The water today",
     "The water let out below the dam passes through a hydroelectric plant, and the lake generates 4 megawatts of electricity. The River Tryweryn below it is used by the National White Water Centre.[[cite:g17-coflein-celyn,g17-pc-reservoirs]]",
 ], cy=[
-    "## Capel y celyn",
-    "Ganed Elizabeth Watkin Jones, merch postfeistr y pentref, yng Nghapel Celyn yn 1907, a daeth yn ysgrifennydd Pwyllgor Amddiffyn Capel Celyn, gan siarad dros y cwm mewn llythyrau, cyfarfodydd ac ar y teledu. Ar 21 Tachwedd 1956 gorymdeithiodd pawb ond pump o’r gymuned drwy strydoedd Lerpwl yn cario baneri yn erbyn y cynllun.[[cite:dwb-watkin-jones,mx-celyn-nlw2]]",
+    "## Siarad dros y cwm",
+    "Fel ysgrifennydd y Pwyllgor Amddiffyn, siaradodd Elizabeth Watkin Jones dros y cwm mewn llythyrau, cyfarfodydd ac ar y teledu. Ar 21 Tachwedd 1956 gorymdeithiodd pawb ond pump o’r gymuned drwy strydoedd Lerpwl yn cario baneri yn erbyn y cynllun.[[cite:dwb-watkin-jones,mx-celyn-nlw2]]",
     "## Llyn ag enw Cymraeg",
     "Codwyd Llyn Celyn rhwng 1960 a 1965 yn rhan o Gynllun Llyn Tegid, i roi cyflenwad cyson o ddŵr i Ddinas Lerpwl.[[cite:g17-coflein-celyn]]",
     "Boddwyd tua 320 hectar dan 81 miliwn metr ciwbig o ddŵr, gan gymryd pentref Capel Celyn a deuddeg fferm, a chollodd bron i 70 o bobl eu cartrefi.[[cite:g17-coflein-celyn,g15-dailypost-opening]]",
@@ -154,9 +154,7 @@ GROW["talacharn"] = dict(en=[
     "From 1949 until his death in 1953 Dylan Thomas lived at the Boat House, his ‘sea-shaken house on a breakneck of rocks’, and wrote in the shed on the cliff above the Taf estuary, where he worked on Under Milk Wood and Poem on His Birthday. Laugharne is said to have inspired the play, though others give the honour to New Quay.[[cite:g03-cadw-boathouse,g03-bbc-dylan-shed,g02-bbc-dylan-cy]]",
     "## Long before Dylan",
     "Neanderthals left handaxes in Coygan Cave nearby between 60,000 and 35,000 years ago. Brut y Tywysogion tells how Henry II, on his way home from Ireland in 1172, met the Lord Rhys on the road at Talacharn, and how in 1215 the Welsh princes with Llywelyn ab Iorwerth pulled down the castle.[[cite:pont-heneb,g03-brut-laugharne]]",
-    "The Elizabethan courtier Sir John Perrot turned the ruined thirteenth-century castle into a mansion, and Dylan Thomas wrote Portrait of the Artist as a Young Dog in its summerhouse. He lies in the churchyard of St Martin’s under a simple wooden cross.[[cite:g03-cadw-laugharne-castle,g55-cadw-laugharne]]",
-    "## The Corporation",
-    "Laugharne is generally held to have had its charter in 1290 from Sir Guy de Bryan. Under it the men of the town were free men who elected their own leader, the Portreeve, chose a committee called the jury, and as burgesses shared in the Corporation’s lands, and the Corporation has carried on without a break to the present day.[[cite:g03-laugharne-corp]]",
+    "The Elizabethan courtier Sir John Perrot turned the ruined thirteenth-century castle into a mansion, and Dylan Thomas wrote Portrait of the Artist as a Young Dog in its summerhouse.[[cite:g03-cadw-laugharne-castle,g55-cadw-laugharne]]",
     "## Preachers and writers",
     "Griffith Jones was curate of Laugharne from 1709, and thousands came from all over south Wales to hear him preach; he died in 1761 at Madam Bevan’s home in the town. The economist Josiah Tucker, dean of Gloucester, was born here in 1712.[[cite:pv-gjones-dwb,g36-dwb-gjones,g73-dwb-tucker]]",
 ], cy=[
@@ -164,9 +162,7 @@ GROW["talacharn"] = dict(en=[
     "O 1949 hyd ei farw yn 1953 bu Dylan Thomas yn byw yn y Boat House, ei ‘sea-shaken house on a breakneck of rocks’, ac ysgrifennai yn y sied ar y clogwyn uwchben aber Taf, lle bu’n gweithio ar Under Milk Wood a Poem on His Birthday. Dywedir mai Talacharn a ysbrydolodd y ddrama, er bod eraill yn rhoi’r clod i Gei Newydd.[[cite:g03-cadw-boathouse,g03-bbc-dylan-shed,g02-bbc-dylan-cy]]",
     "## Ymhell cyn Dylan",
     "Gadawodd Neanderthaliaid fwyeill llaw yn Ogof Coygan gerllaw rhwng 60,000 a 35,000 o flynyddoedd yn ôl. Mae Brut y Tywysogion yn adrodd sut y cyfarfu Harri II, ar ei ffordd adref o Iwerddon yn 1172, â’r Arglwydd Rhys ar y ffordd yn Nhalacharn, a sut y tynnodd tywysogion Cymru gyda Llywelyn ab Iorwerth y castell i lawr yn 1215.[[cite:pont-heneb,g03-brut-laugharne]]",
-    "Trodd y llyswr Elisabethaidd Syr John Perrot y castell adfeiliedig o’r drydedd ganrif ar ddeg yn blasty, ac ysgrifennodd Dylan Thomas Portrait of the Artist as a Young Dog yn ei dŷ haf. Gorwedd ym mynwent Sant Martin dan groes bren syml.[[cite:g03-cadw-laugharne-castle,g55-cadw-laugharne]]",
-    "## Y Gorfforaeth",
-    "Credir yn gyffredinol i Dalacharn gael ei siarter yn 1290 gan Syr Guy de Bryan. Oddi tani roedd dynion y dref yn ddynion rhydd a etholai eu harweinydd eu hunain, y Porthfaer, a ddewisai bwyllgor a elwid y rheithgor, ac a rannai fel bwrdeisiaid yn nhiroedd y Gorfforaeth, ac mae’r Gorfforaeth wedi parhau’n ddi-dor hyd heddiw.[[cite:g03-laugharne-corp]]",
+    "Trodd y llyswr Elisabethaidd Syr John Perrot y castell adfeiliedig o’r drydedd ganrif ar ddeg yn blasty, ac ysgrifennodd Dylan Thomas Portrait of the Artist as a Young Dog yn ei dŷ haf.[[cite:g03-cadw-laugharne-castle,g55-cadw-laugharne]]",
     "## Pregethwyr ac awduron",
     "Roedd Griffith Jones yn gurad Talacharn o 1709, a deuai miloedd o bob rhan o’r De i’w glywed yn pregethu; bu farw yn 1761 yng nghartref Madam Bevan yn y dref. Ganed yr economegydd Josiah Tucker, deon Caerloyw, yma yn 1712.[[cite:pv-gjones-dwb,g36-dwb-gjones,g73-dwb-tucker]]",
 ])
