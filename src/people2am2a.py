@@ -1,0 +1,27 @@
+# Arthur's circle, Arthurian night 2, part A (22 December 2026; /mnt/project-files/arthurian-mine/brief.md): the two
+# fathers of Gwenhwyfar named in the triad of Arthur's Three Great Queens. Gwythyr ap Greidiol, Gwyn ap Nudd's rival for
+# Creiddylad in Culhwch ac Olwen, whose fight every May Day Arthur set until Judgement Day; and Gogfran Gawr, the father
+# of Gwenhwyfar best known to the Welsh poets, remembered at Caer Ogyrfan (Old Oswestry) and Castell y Cnwclas
+# (Knucklas). Fuller pages in src/person_long_saints_h.py; In Brief in src/inbrief_am2a.py; questions in
+# src/faq_am2a.py. Same format and house voice as people2a.py and arthur_circle.py. Era "saints", date "Age of Arthur"
+# (story people, as Eigr and Gwenhwyfar).
+from people2a import P
+
+PEOPLE = [
+ P("gwythyr-ap-greidiol", "saints", "Age of Arthur", "Gwythyr ap Greidiol", "Gwythyr fab Greidiol",
+   "Warrior of Arthur’s court, rival of Gwyn ap Nudd", "Rhyfelwr yn llys Arthur, ymgeisydd yn erbyn Gwyn ap Nudd", "", "heroes",
+   "A warrior of Arthur’s court in Culhwch and Olwen, betrothed of Creiddylad, daughter of Lludd, for whom Arthur ruled that he and Gwyn ap Nudd should fight every May Day until Judgement Day. The Triads make him the father of one of Arthur’s three Gwenhwyfars.",
+   "Rhyfelwr yn llys Arthur yn Culhwch ac Olwen, dyweddi Creiddylad ferch Lludd, y barnodd Arthur y byddai ef a Gwyn ap Nudd yn ymladd amdani bob Calan Mai hyd Ddydd y Farn. Mae’r Trioedd yn ei wneud yn dad i un o dair Gwenhwyfar Arthur.",
+   ["Gwythyr son of Greidawl stands among Arthur’s champions in Culhwch and Olwen, named straight after Cai, Bedwyr and his father Greidawl Galldonyd. He was betrothed to Creiddylad, daughter of Lludd Llaw Ereint, the fairest maiden of the Island of Britain, until Gwyn ap Nudd carried her off and won the war that followed. Arthur went to the North, freed the prisoners and made peace: the maiden would stay in her father’s house, and Gwyn and Gwythyr would fight for her every first of May until Judgement Day.",
+    "Gwythyr saved an ant-hill from fire with his sword, and the grateful ants gathered the nine bushels of flax seed that the giant Ysbaddaden had asked of Culhwch. With Gwyn he counselled Arthur at the cave of the witch Orddu. The Black Book of Carmarthen names the grave of a Gwythur in the stanza on the grave of Arthur, and the Triads make his daughter Gwenhwyfar one of Arthur’s Three Great Queens."],
+   ["Saif Gwythyr fab Greidawl ymhlith pencampwyr Arthur yn Culhwch ac Olwen, wedi’i enwi’n syth ar ôl Cai, Bedwyr a’i dad Greidawl Galldonyd. Roedd wedi dyweddïo â Chreiddylad, merch Lludd Llaw Ereint, y forwyn decaf yn Ynys Prydain, nes i Wyn ap Nudd ei dwyn ac ennill y rhyfel a ddilynodd. Aeth Arthur i’r Gogledd, rhyddhau’r carcharorion a gwneud heddwch: arhosai’r forwyn yn nhŷ ei thad, ac ymladdai Gwyn a Gwythyr amdani bob Calan Mai hyd Ddydd y Farn.",
+    "Achubodd Gwythyr dwmpath morgrug rhag tân â’i gleddyf, a chasglodd y morgrug diolchgar y naw hestor o had llin a fynnodd y cawr Ysbaddaden gan Gulhwch. Gyda Gwyn cynghorodd Arthur wrth ogof y Widdon Orddu. Mae Llyfr Du Caerfyrddin yn enwi bedd rhyw Wythur yn y pennill am fedd Arthur, ac mae’r Trioedd yn gwneud ei ferch Gwenhwyfar yn un o Dair Prif Frenhines Arthur."]),
+ P("gogfran-gawr", "saints", "Age of Arthur", "Gogfran Gawr", "Gogfran Gawr",
+   "Father of Gwenhwyfar, King Arthur’s queen", "Tad Gwenhwyfar, brenhines y Brenin Arthur", "", "heroes",
+   "The giant whom the Triads and the Welsh poets make the father of Gwenhwyfar, Arthur’s queen. His name was given to Caer Ogyrfan, the hillfort of Old Oswestry, and to Castell y Cnwclas, Knucklas, where tradition told that Arthur married Gwenhwyfar.",
+   "Y cawr y mae’r Trioedd a’r beirdd Cymraeg yn ei wneud yn dad i Wenhwyfar, brenhines Arthur. Rhoddwyd ei enw i Gaer Ogyrfan, bryngaer yr Hen Ddinas ger Croesoswallt, ac i Gastell y Cnwclas, lle dywedid i Arthur briodi Gwenhwyfar.",
+   ["Gogfran Gawr, Ogrfan in the poems of the princes, is the father of the third Gwenhwyfar in the triad of Arthur’s Three Great Queens, and the Welsh poets always call Gwenhwyfar’s father Ogrfan or Gogfran Gawr. Hywel ab Owain Gwynedd sang of Llys Ogyrfan, and Dafydd ap Gwilym named Gwenhwyfar simply as the giant Ogrfan’s daughter.",
+    "Thomas Pennant recorded that the great hillfort of Old Oswestry, Hen Ddinas, was anciently called Caer Ogyrfan, ‘from Ogyrfan a hero co-existent with Arthur’. A charter of Cwm Hir Abbey names Kayrogheren, the old name of Knucklas Castle near Knighton, where Siôn Dafydd Rhys wrote that Arthur married Gwenhwyfar, ‘daughter and heiress of Cogfrann Gawr’, and a story tells how Arthur freed her brothers from the giants of Bron Wrgan and gave the Teme its Welsh name, Tefeidiad."],
+   ["Gogfran Gawr, Ogrfan yng ngherddi’r tywysogion, yw tad y drydedd Wenhwyfar yn nhriawd Tair Prif Frenhines Arthur, ac Ogrfan neu Gogfran Gawr y geilw’r beirdd Cymraeg dad Gwenhwyfar bob amser. Canodd Hywel ab Owain Gwynedd am Lys Ogyrfan, ac enwodd Dafydd ap Gwilym Wenhwyfar yn syml fel merch Ogrfan Gawr.",
+    "Cofnododd Thomas Pennant mai Caer Ogyrfan oedd hen enw bryngaer fawr yr Hen Ddinas ger Croesoswallt, ar ôl Ogyrfan, arwr a oedd yn byw yr un pryd ag Arthur. Mae siarter Abaty Cwm-hir yn enwi Kayrogheren, hen enw Castell y Cnwclas ger Trefyclawdd, lle ysgrifennodd Siôn Dafydd Rhys i Arthur briodi Gwenhwyfar, merch ac aeres Cogfrann Gawr, ac mae stori’n adrodd sut y rhyddhaodd Arthur ei brodyr rhag cewri Bron Wrgan a rhoi i afon Teme ei henw Cymraeg, Tefeidiad."]),
+]
