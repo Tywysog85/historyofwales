@@ -15,6 +15,7 @@ Each book's entry in BOOKS below names the editions the words come from; every p
 The pages use only the old printed editions, never a modern (copyright) one. EDITORIAL.md applies to everything
 written here (the introductions); the old texts themselves are printed as they were printed.
 """
+import html
 import json
 import os
 import re
@@ -890,6 +891,30 @@ BTN_LABEL = {"legend-tylwyth.html": ("More about the Tylwyth Teg in the Library 
                                      "Rhagor am y Tylwyth Teg yn y Llyfrgell — Traddodiadau Eryri hyd Mân-gofion, o’r gyfrol Cymru Fu")}
 
 
+# books whose card says that something of the printed volume (notes, readings, a part) is left out (review list 8, no. 185)
+READING_ED = {"liber-landavensis", "brut-tysilio", "cyfraith-hywel", "four-ancient-books", "iolo-manuscripts", "barddas"}
+DICTIONARIES = {"enwogion-cymru"}   # books made of named entries: each entry heading gets its own id (review list 8, no. 179)
+
+
+def _entry_slug(t):
+    import unicodedata
+    t = unicodedata.normalize("NFD", t.lower())
+    t = "".join(ch for ch in t if not unicodedata.combining(ch))
+    return re.sub(r"[^a-z0-9]+", "-", t).strip("-")[:60]
+
+
+def entry_anchor(b, c, page):
+    """'#e-<slug>' for the one entry heading in a dictionary part that names the page's person (the words of the page's
+    address together in it, such as person-hywel-ab-owain -> 'Hywel (ab Owain Gwynedd)'), or ''."""
+    if not c or b["id"] not in DICTIONARIES:
+        return ""
+    want = [w for w in re.sub(r"^(person|saint|poet)-|\.html$", "", page).split("-") if w]
+    heads = [p[3:] for p in c.get("english", []) if isinstance(p, str) and p.startswith("## ")]
+    key = "-".join(want)
+    hits = [h for h in heads if ("-" + _entry_slug(h) + "-").find("-" + key + "-") >= 0]   # the words together, in order
+    return f"#e-{_entry_slug(hits[0])}" if len(hits) == 1 else ""
+
+
 def read_btn(page):
     """The solid "Read it in full" button for a page of the site that tells of a book in the library ("" if none)."""
     hit = FOR_PAGE.get(page)
@@ -901,7 +926,7 @@ def read_btn(page):
         return f'<a class="btn solid lib-go" href="{ch_href(b, c)}">{bi(*BTN_LABEL[page])} →</a> '
     if c:
         o_cy = "o’r " + b["cy"][2:] if b["cy"].startswith("y ") else "o " + b["cy"]
-        return (f'<a class="btn solid lib-go" href="{ch_href(b, c)}">{bi("Read it in full in the library: " + c["en"] + ", from " + b["en"], "Darllen yn llawn yn y llyfrgell: " + c["cy"] + ", " + o_cy)} →</a> ')
+        return (f'<a class="btn solid lib-go" href="{ch_href(b, c)}{entry_anchor(b, c, page)}">{bi("Read it in full in the library: " + c["en"] + ", from " + b["en"], "Darllen yn llawn yn y llyfrgell: " + c["cy"] + ", " + o_cy)} →</a> ')
     href = f'library-{b["id"]}.html'
     o_en, o_cy = b.get("orig", ("Welsh", "Gymraeg"))
     if b.get("welshOnly"):
@@ -928,7 +953,7 @@ CSS = """
 .lib-start-card{display:grid;align-content:start;gap:.2rem;padding:.8rem .9rem;border:1px solid var(--line);border-radius:var(--r);text-decoration:none;color:inherit}.lib-start-card b{font-family:var(--f-display);font-size:1.15rem}
 .lib-start-card .d{color:var(--muted);font-size:.92rem}.lib-start-card .go{font-weight:600;font-size:.88rem;margin-top:.3rem;color:var(--gold,#c9a14a)}.lib-start-card:hover b{text-decoration:underline}
 .lib-toc{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.5rem}
-.lib-toc a{display:grid;grid-template-columns:2.4rem 1fr auto;gap:.8rem;align-items:baseline;padding:.7rem .9rem;border:1px solid var(--line);border-radius:var(--r);background:var(--card);text-decoration:none;color:inherit}
+ol.lib-toc a{display:grid;grid-template-columns:2.4rem 1fr auto;gap:.8rem;align-items:baseline;padding:.7rem .9rem;border:1px solid var(--line);border-radius:var(--r);background:var(--card);text-decoration:none;color:inherit}
 .lib-toc a:hover b{text-decoration:underline}
 .lib-toc .n{font-family:var(--f-mono);color:var(--gold);font-size:.85rem}
 .lib-toc b{font-family:var(--f-display);font-weight:600;font-size:1.08rem}.lib-toc small{display:block;color:var(--muted);font-style:italic}
@@ -951,10 +976,16 @@ CSS = """
 .lib-toc h2{font-size:1.2rem;margin:0 0 .4rem}.lib-toc ol{list-style:none;margin:.4rem 0 0;padding:0;columns:2 22rem;column-gap:2rem}
 .lib-toc li{break-inside:avoid;margin:0 0 .45rem}.lib-toc a{color:inherit}.lib-toc-en{display:block;font-size:.9rem;opacity:.85;padding-left:2.2rem}
 .lib-col h3[id]{scroll-margin-top:5rem}
-@media (max-width:900px){
+@media screen and (max-width:900px){
  .js .lib-switch{display:flex}
  .lib-cols{grid-template-columns:minmax(0,1fr);gap:1.6rem}
  .js .lib-cols[data-show="cy"] .lib-col.eng,.js .lib-cols[data-show="en"] .lib-col.cym{display:none}
+}
+/* paper shows both languages, one after the other, with no switch (review list 8, nos. 193-194) */
+@media print{
+ .lib-switch{display:none!important}
+ .lib-cols{grid-template-columns:minmax(0,1fr)!important}
+ .lib-col.eng,.lib-col.cym{display:block!important}
 }
 """
 
@@ -1221,7 +1252,8 @@ def hub_page():
         w = sum(words(c) for c in b["chapters"])
         cards += (f'<a class="lib-book" href="library-{b["id"]}.html"><span class="th">{img}</span><span class="tx"><h3>{bi(b["en"], b["cy"])}</h3>{lang_tags(b)}'
                   f'<p class="meta">{bi(b["date"], b["dateCy"])} · {bi(f"{n} part" if n == 1 else f"{n} parts", f"{n} rhan")} · {bi(f"{w:,} words", f"{w:,} o eiriau")}</p>'
-                  f'<p>{bi(b["sumEn"], b["sumCy"])}</p></span></a>')
+                  + (f'<p class="meta lib-ed">{bi("Reading edition: the old editor’s notes and extra matter are left out", "Argraffiad darllen: heb nodiadau a deunydd ychwanegol yr hen olygydd")}</p>' if b["id"] in READING_ED else "")
+                  + f'<p>{bi(b["sumEn"], b["sumCy"])}</p></span></a>')
     intro_en = ["Here the old books of Wales are printed in full: not a summary, not a few lines, but every word, the old Welsh beside the old English translation. They come from editions printed long ago, by the scholars of the nineteenth and early twentieth centuries who first set the manuscripts in type, so they are free for everyone to read.",
                 "Where no old English translation was ever printed, the original is given with a new English translation of my own where I have made one, as with the shorter histories of the Red Book of Hergest; each entry says which languages it has. A few are old books written in English about Wales, its history, its folklore and its poetry, and these are given in English alone. The poems of the old books have pages of their own, named one by one on the list of old Welsh texts."]
     intro_cy = ["Yma argreffir hen lyfrau Cymru yn llawn: nid crynodeb, nid ychydig linellau, ond pob gair, yr hen Gymraeg wrth ochr yr hen gyfieithiad Saesneg. Daw’r testunau o argraffiadau a gyhoeddwyd amser maith yn ôl, gan ysgolheigion y bedwaredd ganrif ar bymtheg a dechrau’r ugeinfed a osododd y llawysgrifau mewn teip gyntaf, felly maent yn rhydd i bawb eu darllen.",
@@ -1380,6 +1412,16 @@ def chapter_page(b, k):
     lab_en = c.get("labEn") or b.get("labEn") or ("The English of " + b.get("translator", "Lady Charlotte Guest"), "Saesneg " + b.get("translatorCy", "yr Arglwyddes Charlotte Guest"))
     cols = ""
     toc, cym_h, eng_h = poem_toc(_paras(cym, c.get("lang", "cy")) if cym else "", _paras(eng) if eng else "")
+    if b["id"] in DICTIONARIES:   # each entry can be linked to (no. 179); a repeated name keeps only its first id
+        _seen = set()
+
+        def _eid(m):
+            sl = _entry_slug(html.unescape(m.group(1)))
+            if not sl or sl in _seen:
+                return m.group(0)
+            _seen.add(sl)
+            return f'<h3 id="e-{sl}">{m.group(1)}</h3>'
+        eng_h = re.sub(r"<h3>([^<]+)</h3>", _eid, eng_h)
     if cym:
         cols += f'<div class="lib-col cym" lang="{c.get("lang", "cy")}"><h2>{bi(*lab_cy)}</h2>{cym_h}</div>'
     if eng:

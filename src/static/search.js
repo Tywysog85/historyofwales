@@ -224,12 +224,15 @@
     return full.map(function (r) { return r[1]; });
   }
   function hits(alts) { if (!data) return true; for (var i = 0; i < data.length; i++) if (score(data[i], alts) >= 0) return true; return false; }
+  var vague = false;  // the search held only joining words
   var fixed = null;  // the spelling search used instead of what was typed, shown above the results
   var missed = null;  // [words that matched nothing, words searched instead]
   function search(q) {
     fixed = null; missed = null;
     var words = plain(q).split(" ").filter(function (w, i, a) { return w && a.indexOf(w) === i; }); if (!words.length) return [];
-    if (words.length > 2) words = words.filter(function (w) { return w !== "and" && w !== "ac" && w !== "a"; });   /* "cybi and tudno" finds both saints: a joining word between names is not a word to find (19 Dec 2026) */   /* a word typed twice is one word to find */  /* "Glyndŵr?" and "\"Glyndŵr\"" find the same as Glyndŵr (site review, 4 Dec 2026) */
+    vague = false;
+    if (words.length > 2) words = words.filter(function (w) { return w !== "and" && w !== "ac" && w !== "a"; });
+    if (!words.length) { vague = true; return []; }   /* only joining words ("and ac a"): nothing to find, and the reader is told (review list 8, no. 175) */   /* "cybi and tudno" finds both saints: a joining word between names is not a word to find (19 Dec 2026) */   /* a word typed twice is one word to find */  /* "Glyndŵr?" and "\"Glyndŵr\"" find the same as Glyndŵr (site review, 4 Dec 2026) */
     var groups = words.map(function (w) { var a = [w]; if (ALIAS[w]) a = a.concat(ALIAS[w].split(" ")); return a; });
     var swapped = [], rep = words.slice();   /* the whole phrase as searched, each slip put right (review list 6, no. 104) */
     groups = groups.map(function (alts, gi) {
@@ -294,7 +297,7 @@
   var FILT = [["", "All", "Y cyfan"], ["over", "Overviews", "Trosolygon", ["topic", "story", "era", "page", "map", "trail", "term", "question"]], ["people", "People", "Pobl", ["person", "ruler"]],
     ["places", "Places", "Lleoedd", ["place", "town", "site"]], ["events", "Events", "Digwyddiadau", ["event", "battle", "doc"]], ["books", "Books", "Llyfrau", ["text", "book", "legend"]]];
   var kf = "";
-  function inF(x, f) { if (!f) return true; var g = FILT.filter(function (z) { return z[0] === f; })[0]; return !!g && g[3].indexOf(x.k) >= 0; }
+  function inF(x, f) { if (!f) return true; var g = FILT.filter(function (z) { return z[0] === f; })[0]; return !!g && (g[3].indexOf(x.k) >= 0 || (f === "books" && !!x.w && x.w[0] === "Books and authors")); }   /* writers are people, and under Books too (review list 8, no. 171) */
   /* "Start here" for a broad search (item 6): the topic guide and the best long read or age among the results, so "coal" leads with Industry and Work */
   function starters(all) {
     if (all[0] && all[0]._tb >= 40) return [];   // the title itself was typed ("Royal Palaces", "Museums"): that page stays first
@@ -337,7 +340,7 @@
       /* pages that miss one of the words come after the full matches, under their own heading (review list 6, no. 103) */
       if (x._part && i >= top.length && (i === top.length || !r[i - 1]._part) && q.trim().split(/\s+/).length > 1) h += '<li class="sx-start" role="presentation"><p class="sx-h">' + (i === 0 ? T("No page has every word. Related results", "Does dim tudalen â phob gair. Canlyniadau cysylltiedig") : T("Related results, without every word", "Canlyniadau cysylltiedig, heb bob gair")) + "</p></li>";
       return h + item(x, i);
-    }).join("") + "</ul>" : '<div class="sx-empty">' + T("Nothing found. Try a shorter word, or look in the <a href=\"a-z.html\">A–Z</a> or the <a href=\"questions.html\">quick answers</a>.", "Dim byd wedi’i ganfod. Rhowch gynnig ar air byrrach, neu edrychwch yn yr <a href=\"cy/a-z.html\">A–Y</a> neu’r <a href=\"cy/questions.html\">atebion cyflym</a>.") + "</div>") +
+    }).join("") + "</ul>" : vague ? '<div class="sx-empty">' + T("Try a more specific search: a name, a place or a year.", "Rhowch gynnig ar chwiliad mwy penodol: enw, lle neu flwyddyn.") + "</div>" : '<div class="sx-empty">' + T("Nothing found. Try a shorter word, or look in the <a href=\"a-z.html\">A–Z</a> or the <a href=\"questions.html\">quick answers</a>.", "Dim byd wedi’i ganfod. Rhowch gynnig ar air byrrach, neu edrychwch yn yr <a href=\"cy/a-z.html\">A–Y</a> neu’r <a href=\"cy/questions.html\">atebion cyflym</a>.") + "</div>") +
       (textFailed ? '<div class="sx-empty">' + T("Titles only: the descriptions couldn’t load.", "Teitlau’n unig: nid oedd y disgrifiadau’n gallu llwytho.") + ' <button type="button" class="btn sx-text">' + T("Try again", "Rhoi cynnig arall arni") + "</button></div>" : "") +
       (left > 0 ? '<div class="sx-empty"><button type="button" class="btn sx-more">' + T("Show " + Math.min(left, 40) + " more of " + all.length, "Dangos " + Math.min(left, 40) + " arall o " + all.length) + "</button></div>" : "");
     var tb = list.querySelector(".sx-text");

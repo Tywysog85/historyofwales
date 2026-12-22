@@ -24,8 +24,17 @@
 
   /* ---------- this device: one go a week, the nickname, and a random code for the leaderboard ---------- */
   var KEY = "hc-weekly";
-  function load() { try { var s = JSON.parse(localStorage.getItem(KEY) || "{}"); s.w = s.w || {}; return s; } catch (e) { return { w: {} }; } }
-  function save(s) { try { localStorage.setItem(KEY, JSON.stringify(s)); } catch (e) {} }
+  /* when the browser won't keep anything (storage blocked or full), the go is kept in memory for this visit instead of being
+     wiped at each answer, the reader is told once, and the leaderboard is never sent a score without this device's code (review list 8, no. 169) */
+  var MEM = null, told = false;
+  function noStore() {
+    if (told) return; told = true;
+    var n = d.createElement("p"); n.className = "wq-sub wq-nostore"; n.setAttribute("role", "status");
+    n.textContent = T("This browser isn’t letting the site save anything, so your answers are kept only while this page is open.", "Dydy’r porwr hwn ddim yn gadael i’r wefan gadw dim, felly dim ond tra bo’r dudalen hon ar agor y cedwir eich atebion.");
+    root.parentNode.insertBefore(n, root);
+  }
+  function load() { if (MEM) return MEM; try { var s = JSON.parse(localStorage.getItem(KEY) || "{}"); s.w = s.w || {}; return s; } catch (e) { MEM = { w: {} }; noStore(); return MEM; } }
+  function save(s) { try { localStorage.setItem(KEY, JSON.stringify(s)); } catch (e) { MEM = s; noStore(); } }
   var S = load();
   if (!S.pid) { S.pid = (crypto && crypto.getRandomValues ? Array.prototype.map.call(crypto.getRandomValues(new Uint8Array(12)), function (b) { return ("0" + b.toString(16)).slice(-2); }).join("") : String(Math.random()).slice(2) + Date.now()); save(S); }
 
@@ -256,6 +265,7 @@
       ev.preventDefault();
       var nick = f.nick.value.trim().replace(/\s+/g, " ");
       if (!nickOk(nick)) { err.textContent = T("Use 2 to 24 letters or numbers, with no web or email address.", "Defnyddiwch 2 i 24 llythyren neu rif, heb gyfeiriad gwe nac e-bost."); f.nick.focus(); return; }
+      if (!S.pid) { err.textContent = T("Your score can’t be added from this browser just now.", "Does dim modd ychwanegu eich sgôr o’r porwr hwn ar hyn o bryd."); return; }
       var btn = f.querySelector("button"); btn.disabled = true; err.textContent = "";
       fetch(LB + "/score", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ week: w.wk, pid: S.pid, nick: nick, ans: st.ans, secs: st.secs }) })
         .then(function (res) { return res.json().catch(function () { return {}; }).then(function (j) { return { ok: res.ok, j: j || {} }; }); }).then(function (o) {

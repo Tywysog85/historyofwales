@@ -138,16 +138,23 @@
     draw();
   });
   /* the last seven days, as a list (welsh.html) */
+  /* each day in the list carries its real date, and the list is drawn again just after midnight, so a page left open
+     overnight never shows a word against the wrong day (review list 8, no. 188) */
+  var dayNo = function (d) { return Math.round(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5); };
   [].forEach.call(document.querySelectorAll("[data-wotd-week]"), function (el) {
+    function week() {
     var h = "";
     for (var k = 1; k <= 7; k++) {
       var x = dayOf(k), w = W[x.i];
-      h += '<li><span class="eyebrow">' + dateLabel(x.d, k) + '</span><b lang="cy">' + (cards.length ? '<button type="button" class="wotd-pick" data-wotd-pick="' + k + '" aria-label="' + esc(w[1] + " · " + (document.documentElement.lang === "cy" ? "Dangos yn y cerdyn" : "Show in the card")) + '">' + esc(w[1]) + "</button>" : esc(w[1])) + '</b><span class="say">' + esc(w[2]) + hearBtn(w[1], w[2], false) + "</span><span>" + bi(esc(w[3]), "Saesneg: " + esc(w[3])) + "</span></li>";
+      h += '<li><span class="eyebrow">' + dateLabel(x.d, k) + '</span><b lang="cy">' + (cards.length ? '<button type="button" class="wotd-pick" data-wotd-pick="' + dayNo(x.d) + '" aria-label="' + esc(w[1] + " · " + (document.documentElement.lang === "cy" ? "Dangos yn y cerdyn" : "Show in the card")) + '">' + esc(w[1]) + "</button>" : esc(w[1])) + '</b><span class="say">' + esc(w[2]) + hearBtn(w[1], w[2], false) + "</span><span>" + bi(esc(w[3]), "Saesneg: " + esc(w[3])) + "</span></li>";
     }
     el.innerHTML = h;
+    }
+    week();
+    (function tick() { var n = new Date(), m = new Date(n.getFullYear(), n.getMonth(), n.getDate() + 1, 0, 0, 5); setTimeout(function () { week(); cards.forEach(function (go) { go(0); }); tick(); }, m - n); })();
     el.addEventListener("click", function (ev) {
       var b = ev.target.closest("[data-wotd-pick]"); if (!b) return;
-      var k = +b.getAttribute("data-wotd-pick");
+      var k = Math.max(0, Math.min(7, dayNo(new Date()) - +b.getAttribute("data-wotd-pick")));
       cards.forEach(function (go) { go(k); });
       var c = document.querySelector("[data-wotd]");
       if (c && c.scrollIntoView) c.scrollIntoView({ block: "nearest", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });

@@ -2221,6 +2221,18 @@ def trail_stops(t):
     return [it for it in t["items"] if (it[0] != "story" or it[1] in STORY_BY_ID) and (it[0] != "legend" or it[1] in LEGEND_BY_ID)]
 
 
+def trail_era(t):
+    """The age a trail belongs to: the age most of its stops are in (review list 8, no. 164; every trail used to be filed
+    under the Age of Princes). Ties go to the earliest such age, in the order of D.ERAS."""
+    import collections
+    seen = collections.Counter(re.findall(r'<li class="wl-card[^"]*" data-era="([a-z0-9-]+)"', "".join(trail_item(it) for it in trail_stops(t))))
+    if not seen:
+        return "medieval"
+    order = [x["id"] for x in D.ERAS]
+    top = max(seen.values())
+    return min((k for k, v in seen.items() if v == top), key=lambda k: order.index(k) if k in order else 99)
+
+
 def _stop(era, date_en, date_cy, href, en, cy, text_en, text_cy, extra=""):
     # the heading link is the one keyboard stop; the whole-card link stays for the mouse and touch only (review list 3, no. 55)
     full = f'<a class="wl" href="{href}" tabindex="-1" aria-hidden="true">{bi(en, cy)}</a>'
@@ -2255,12 +2267,13 @@ def trail_item(item):
 
 def trail_page(t, i):
     nxt = L.TRAILS[(i + 1) % len(L.TRAILS)]
-    main = (hero("medieval", f'<a href="index.html">{SITE}</a> / <a href="trails.html">{bi("Trails", "Llwybrau")}</a>', t["ill"], "Trail", "Llwybr", t["en"], t["cy"], art=TRAIL_ART.get(t["id"], "castle"))
+    te = trail_era(t)
+    main = (hero(te, f'<a href="index.html">{SITE}</a> / <a href="trails.html">{bi("Trails", "Llwybrau")}</a>', t["ill"], "Trail", "Llwybr", t["en"], t["cy"], art=TRAIL_ART.get(t["id"], "castle"))
             + section(paras(t["introEn"], t["introCy"])
                       + (prose_bi(TRR.ADD[t["id"]]["en"], TRR.ADD[t["id"]]["cy"], "story prose") if t["id"] in TRR.ADD else ""), top=True)
             + section(f'<ol class="era-events trail">{"".join(trail_item(it) for it in trail_stops(t))}</ol>', "Stops on the trail", "Arosfannau ar y llwybr")
             + section(f'<div class="pager"><a class="btn" href="trails.html">← {bi("All trails", "Pob llwybr")}</a><a class="btn solid" href="trail-{nxt["id"]}.html">{bi(nxt["en"], nxt["cy"])} →</a></div>'))
-    return page(f"trail-{t['id']}.html", f'{t["en"]}: a Welsh history trail · History of Wales', t["introEn"][0], main, era="medieval", active="trails.html",
+    return page(f"trail-{t['id']}.html", f'{t["en"]}: a Welsh history trail · History of Wales', t["introEn"][0], main, era=te, active="trails.html",
                 cy=(f'{t["cy"]}: llwybr drwy hanes Cymru · Hanes Cymru', t["introCy"][0]))
 
 
@@ -4168,11 +4181,14 @@ def gallery_page():
         tall = h > w * 1.05
         ratio = max(0.75, min(1.6, w / h))
         th = round(600 / ratio)
-        return (f'<a class="g-item{" tall" if tall else ""}" href="{it["link"] or "gallery/" + it["id"] + ".webp"}" data-full="gallery/{it["id"]}.webp"'
+        # the photo link opens the photo itself (a new tab, or no scripts); the story has its own link under it, which the
+        # viewer replaces once scripts run (review list 8, no. 190)
+        return (f'<div class="g-cell"><a class="g-item{" tall" if tall else ""}" href="gallery/{it["id"]}.webp" data-full="gallery/{it["id"]}.webp"'
                 f' data-go="{it["link"] or ""}" data-by="{e(by)}" data-lic="{e(lic)}" data-licu="{e(licu)}" data-file="{e(COMMONS + "File:" + _q(f, safe=""))}"'
                 f' data-wen="{e(wen)}" data-wcy="{e(wcy)}" style="--ar:{ratio:.3f}">'
                 f'<img src="gallery/{it["id"]}-s.webp" width="600" height="{th}" alt="{e(wen + "‖" + wcy)}" loading="lazy" decoding="async">'
-                f'<span class="cap"><b>{bi(it["en"], it["cy"])}</b>' + (f'<span>{bi(it["lab"][0] + ": " + it["sub"], it["lab"][1] + ": " + date_cy(it["sub"]))}</span>' if it["sub"] else "") + '</span></a>')
+                f'<span class="cap"><b>{bi(it["en"], it["cy"])}</b>' + (f'<span>{bi(it["lab"][0] + ": " + it["sub"], it["lab"][1] + ": " + date_cy(it["sub"]))}</span>' if it["sub"] else "") + '</span></a>'
+                + (f'<a class="g-go" href="{it["link"]}">{bi("Read the story", "Darllen yr hanes")} →</a>' if it["link"] else "") + '</div>')
 
     chips = (f'<button type="button" class="g-chip on" data-cat="all" aria-pressed="true">{bi("All", "Y cyfan")} <i>{total}</i></button>'
              + "".join(f'<button type="button" class="g-chip" data-cat="{c[0]}" aria-pressed="false">{bi(c[1], c[2])} <i>{len(items[c[0]])}</i></button>' for c in G.CATS if items[c[0]]))
@@ -4826,7 +4842,9 @@ def today_page():
         return (f'<figure class="today-fig"><img src="share/today-{lang}.jpg?d={stamp}" width="1080" height="1080" alt="{e(txt.split(chr(10))[0])}" loading="lazy">'
                 f'<figcaption><p class="eyebrow">{label}</p><textarea readonly rows="7" id="cap-{lang}" aria-label="{e(label)}" lang="{"en" if lang == "en" else "cy"}">{e(txt)}</textarea>'
                 f'<p class="more-row"><a class="btn solid" href="share/today-{lang}.jpg?d={stamp}" download="hanes-cymru-{day}-{lang}.jpg" aria-label="{_dl[0]}‖{_dl[1]}">{bi("Download the picture", "Lawrlwytho’r llun")}</a>'
-                f'<button type="button" class="btn" data-copytext="cap-{lang}" aria-label="{_cp[0]}‖{_cp[1]}">{bi("Copy the words", "Copïo’r geiriau")}</button></p></figcaption></figure>')
+                f'<button type="button" class="btn" data-copytext="cap-{lang}" aria-label="{_cp[0]}‖{_cp[1]}">{bi("Copy the words", "Copïo’r geiriau")}</button>'
+                + (f'<a class="btn" href="{e(r[7])}">{bi("Read the story", "Darllen yr hanes")} →</a>' if r[7] else "")   # review list 8, no. 189
+                + '</p></figcaption></figure>')
     more = "".join(otd_item(x, 3) for x in todays[1:])
     tm, td = TODAY.month, TODAY.day
     note = ("" if day == TODAY.strftime("%m-%d") else section(f'<p class="today-note"><b>{bi(f"Nothing is recorded yet for {td} {MONTHS[tm - 1][0]}", f"Does dim wedi’i gofnodi eto ar gyfer {td} {MONTHS[tm - 1][1]}")}</b>, '
@@ -5181,6 +5199,8 @@ def _ft_slug(s):
 # ---------- who ruled Wales when? (kings-chart.html, Ifan 19 Nov 2026) ----------
 # Every kingdom side by side: a bar chart of the kingdoms through time, then the centuries down the page with each
 # kingdom's rulers in that century. All the data is src/royal.py; nothing is typed in twice.
+# a word on the chart beside a name whose dates alone don't say why it is there (review list 8, no. 183)
+CHART_NOTE = {"Dafydd ap Llywelyn": ("Prince of Wales from 1244", "Tywysog Cymru o 1244")}
 CHART_TOP = dict(id="wales", en="Over Wales: great kings and Princes of Wales", cy="Dros Gymru: brenhinoedd mawr a Thywysogion Cymru")
 
 
@@ -5253,7 +5273,9 @@ def chart_page():
                 continue
             k = r.get("group") or r["id"]
             head = (f'<a href="kings-{r["id"]}.html">{bi(r["en"], r["cy"])}</a>' if r["id"] != "wales" else f'<a href="kings.html">{bi("Over Wales", "Dros Gymru")}</a>')
-            lis = "".join(f'<li{" class=key" if x["key"] else ""}><time>{bi(x["dates"], cy_dates(x["dates"]))}</time><a href="{h}">{e(x["name"])}</a></li>' for x, h in sorted(rows, key=lambda v: v[0]["y"]))
+            lis = "".join(f'<li{" class=key" if x["key"] else ""}><time>{bi(x["dates"], cy_dates(x["dates"]))}</time><a href="{h}">{e(x["name"])}</a>'
+                          + (f' <small>{bi(*CHART_NOTE[x["name"]])}</small>' if r["id"] == "wales" and x["name"] in CHART_NOTE else "") + '</li>'
+                          for x, h in sorted(rows, key=lambda v: v[0]["y"]))
             cards += f'<div class="rc-card" data-k="{k}" data-era="{r.get("era", "kings")}"><h4>{head}</h4><ol>{lis}</ol></div>'
         blocks += (f'<div class="rc-cent" id="c{n}" data-era="{era}"><h3><span>{bi(span_en, span_cy)} · {bi(ERA[era]["en"], ERA[era]["cy"])}</span>'
                    f'{bi(f"The {n}th century", f"Y {CY_ORD.get(n, str(n))} ganrif")}</h3><div class="rc-grid">{cards}</div></div>')
@@ -5641,7 +5663,9 @@ def welsh_page():
         lis = "".join(f'<li><b lang="cy">{e(cy)}</b><span class="say">{e(say)}</span><span class="mean" lang="en">{e(en)}</span>{hear_btn(cy, say)}</li>' for cy, say, en in items)
         secs += (f'<div class="cyw-sec" id="{sid}"><h3>{bi(ten, tcy)}</h3><p>{bi(ien, icy)}</p>'
                  f'<ul class="phr{" nums" if sid in ("numbers", "days") else ""}">{lis}</ul></div>')
-    letters = "".join(f'<div><b lang="cy">{e(l)}</b><p><span>{bi(en, cy)}</span><em>{bi("as in", "fel yn")} <i lang="cy">{e(ex)}</i></em></p></div>' for l, en, cy, ex in CYM.LETTERS)
+    # a Hear button beside each example word that has a real recording (review list 8, no. 186)
+    letters = "".join(f'<div><b lang="cy">{e(l)}</b><p><span>{bi(en, cy)}</span><em>{bi("as in", "fel yn")} <i lang="cy">{e(ex)}</i>'
+                      f'{hear_btn(ex, ex) if _audio_slug(ex) in AUDIO_FILES else ""}</em></p></div>' for l, en, cy, ex in CYM.LETTERS)
     credits = ""
     if CYM.AUDIO_CREDITS:
         credits = "<p>" + bi("Recordings:", "Recordiadau:") + " " + "; ".join(f'{e(f)}: <a href="{e(u)}">{e(who)}</a>, {e(lic)}' for f, (who, lic, u) in CYM.AUDIO_CREDITS.items()) + "</p>"
@@ -5673,7 +5697,9 @@ def welsh_page():
                  "Learn Welsh", "Dysgu Cymraeg",
                  "The language of Taliesin, Hywel Dda and Glyndŵr is spoken every day in Wales. Start with a word a day and the phrases every visitor needs.",
                  "Mae iaith Taliesin, Hywel Dda a Glyndŵr i’w chlywed bob dydd yng Nghymru. Dechreuwch gyda gair y dydd a’r ymadroddion y mae pob ymwelydd eu hangen.", art="book")
-            + section('<div class="wotd" data-wotd aria-live="polite"><noscript>Word of the day needs JavaScript.</noscript></div>', top=True)
+            # without scripts: the message in both languages, and eight words to begin with in place of the day's word (review list 8, no. 187)
+            + section('<div class="wotd" data-wotd aria-live="polite"><noscript><p>' + bi("The word of the day needs JavaScript. Here are eight words to begin with:", "Mae angen JavaScript ar gyfer gair y dydd. Dyma wyth gair i ddechrau:") + '</p><ul class="cyw-week">'
+                      + "".join(f'<li><b lang="cy">{e(w[0])}</b> <span class="say">{e(w[2])}</span> <span>{bi(w[3], w[3])}</span></li>' for w in CYM.WORDS[:8]) + '</ul></noscript></div>', top=True)
             + section(f'<ul class="cyw-week" data-wotd-week></ul>', "The last seven days", "Y saith diwrnod diwethaf")
             + section(f'<p class="lede" style="margin-bottom:1.4rem">{bi("Welsh is spelt the way it sounds. Learn these few letters and you can say any place name in Wales. The stress almost always falls on the last syllable but one.", "Mae’r Gymraeg yn cael ei sillafu fel y mae’n swnio. Dysgwch y llythrennau hyn a gallwch ddweud unrhyw enw lle yng Nghymru. Mae’r acen bron bob amser ar y sillaf olaf ond un.")}</p><div class="letters">{letters}</div>',
                       "How Welsh sounds", "Sut mae’r Gymraeg yn swnio")
@@ -5707,10 +5733,14 @@ def saint_href(sid):
 def ll_chip(name):
     lat, lon, en, away = SA.LL[name]
     sub = f'<small class="l-en" lang="en"> · {e(en)}</small>' if en else ""
-    inner = f'{e(name)}{sub}'
+    inner = f'<span class="keep-place" lang="cy">{e(name)}</span>{sub}'   # the Welsh name stays Welsh beside the English one (review list 8, no. 180)
     cls = "chip ll" + (" away" if away else "")
     if name in LL_PAGE:
         return f'<a class="{cls}" href="place-{LL_PAGE[name]}.html">{inner}</a>'
+    # no place page: a town history of the same town, matched by its Welsh or English name (review list 8, no. 181)
+    tw = next((r for r in TOWNP.pages_rows() if name in (r["cy"], r["en"]) or (en and r["en"] == en)), None)
+    if tw:
+        return f'<a class="{cls}" href="{TOWNP.href(tw)}">{inner}</a>'
     return f'<span class="{cls}">{inner}</span>'
 
 
@@ -5897,7 +5927,7 @@ def saints_page():
             f'<h2>{bi("Dewi Sant, Saint David", "Dewi Sant")}</h2>' + paras(SA.DEWI["en"], SA.DEWI["cy"]) +
             f'<p><a class="go" href="person-dewi-sant.html">{bi("Read his story", "Darllen ei hanes")} →</a> &nbsp; <a class="go" href="saints-dyfed.html">{bi("The saints of Dyfed", "Seintiau Dyfed")} →</a> &nbsp; <a class="go" href="place-stdavids.html">{bi("Visit St Davids", "Ymweld â Thyddewi")} →</a></p></div>')
     today = (f'<div class="today-card" id="today-saint"><p class="eyebrow">{bi("The saints’ calendar", "Calendr y saint")}</p>'
-             f'<h2 class="h3">{bi(dewi["en"], dewi["cy"])}</h2><p>{bi("Every saint on this page has a feast day. Their days are listed in the calendar at the foot of the page.", "Mae gan bob sant ar y dudalen hon ddydd gŵyl. Rhestrir eu dyddiau yn y calendr ar waelod y dudalen.")}</p></div>')
+             f'<h2 class="h3">{bi(dewi["en"], dewi["cy"])}</h2><p>{bi("The calendar at the foot of the page gives the saints’ feast days. Every saint of Wales, with their churches, is in the regions above.", "Mae’r calendr ar waelod y dudalen yn rhoi dyddiau gŵyl y saint. Mae pob un o saint Cymru, gyda’u heglwysi, yn y rhanbarthau uchod.")}</p></div>')
     n_all = len(SAINT)
     n_ll = len({n for r in SA.REGIONS for x in r["saints"] for n in x["places"] if not SA.LL[n][3]})
     main = (hero("saints", f'<a href="index.html">{SITE}</a>', "cross", "c. 400–700 · The Age of the Saints", "tua 400–700 · Oes y Saint", "Saints of Wales", "Seintiau Cymru",
@@ -6978,7 +7008,7 @@ def search_index():
     items += [dict(k="person", t=p[3], c=p[4], u=f"person-{p[0]}.html", y=[p[2], date_cy(p[2])], b=[_role_bio(p[5], p[7]), _role_bio(p[6], p[8])], e=p[1]) for p in D.PEOPLE]
     items += [dict(k="place", t=p["en"], c=p["cy"], u=f"place-{p['id']}.html", y=[p["year"], date_cy(p["year"])], b=[p["dEn"], p["dCy"]], e=p["era"]) for p in D.PLACES]
     items += EP.search_items()  # every event, each to its own page (src/eventpages.py)
-    items += [dict(k="trail", t=t["en"], c=t["cy"], u=f"trail-{t['id']}.html", y=["Trail", "Llwybr"], b=[t["introEn"][0], t["introCy"][0]], e="medieval") for t in L.TRAILS]
+    items += [dict(k="trail", t=t["en"], c=t["cy"], u=f"trail-{t['id']}.html", y=["Trail", "Llwybr"], b=[t["introEn"][0], t["introCy"][0]], e=trail_era(t)) for t in L.TRAILS]
     items += [dict(k="story", t=x["en"], c=x["cy"], u=f"story-{x['id']}.html", y=[f"{x['mins']} min", f"{x['mins']} mun"], b=[x["sumEn"], x["sumCy"]], e=x["era"]) for x in F.STORIES]
     items += [dict(k="legend", t=x["en"], c=x["cy"], u=f"legend-{x['id']}.html", y=[x["place"], x["place"]], b=[x["sumEn"], x["sumCy"]], e=x["era"]) for x in F.LEGENDS]
     items.append(dict(k="page", t="Accessibility statement", c="Datganiad hygyrchedd", u="accessibility.html", y=["Accessibility", "Hygyrchedd"],
@@ -6987,8 +7017,8 @@ def search_index():
                       b=["Who writes History of Wales, how it is written, and how to report a mistake or a correction.", "Pwy sy’n ysgrifennu Hanes Cymru, sut y caiff ei hysgrifennu, a sut i roi gwybod am gamgymeriad neu gywiriad."], e="today"))
     items.append(dict(k="page", t="The Mabinogion", c="Y Mabinogion", u="mabinogion.html", y=["Eleven stories", "Un chwedl ar ddeg"],
                       b=["The eleven great stories of medieval Wales, the White Book and the Red Book, and Lady Charlotte Guest.", "Un chwedl fawr ar ddeg Cymru’r Oesoedd Canol, y Llyfr Gwyn a’r Llyfr Coch, a’r Arglwyddes Charlotte Guest."], e="medieval"))
-    items += [dict(k="page", t=t["cy"], c=t["cy"], u="mabinogion.html#mab-" + str(k + 1), y=[t["en"], g["cy"]], b=[t["sumEn"], t["sumCy"]], e=g["era"]) for k, g in enumerate(MB.GROUPS) for t in g["tales"] if not t["link"] and t["cy"] not in MT_BY_CY]
-    items += [dict(k="page", t=t["cy"], c=t["cy"], u=f'mabinogi-{t["id"]}.html', y=[t["en"], t["n"][1]], b=[t["sumEn"], t["sumCy"]], e=t["era"]) for t in MT.TALES]
+    items += [dict(k="text", t=t["cy"], c=t["cy"], u="mabinogion.html#mab-" + str(k + 1), y=[t["en"], g["cy"]], b=[t["sumEn"], t["sumCy"]], e=g["era"]) for k, g in enumerate(MB.GROUPS) for t in g["tales"] if not t["link"] and t["cy"] not in MT_BY_CY]
+    items += [dict(k="text", t=t["cy"], c=t["cy"], u=f'mabinogi-{t["id"]}.html', y=[t["en"], t["n"][1]], b=[t["sumEn"], t["sumCy"]], e=t["era"]) for t in MT.TALES]
     items.append(dict(k="page", t="The Laws of Hywel Dda", c="Cyfreithiau Hywel Dda", u="laws.html", y=["Cyfraith Hywel", "Cyfraith Hywel"],
                       b=["The law of Wales for six hundred years: Whitland, the three lawbooks, galanas and sarhaed, women and marriage, land, the worth of everything, the manuscripts, and a quiz.",
                          "Cyfraith Cymru am chwe chan mlynedd: Hendy-gwyn, y tri llyfr cyfraith, galanas a sarhaed, menywod a phriodas, tir, gwerth pob peth, y llawysgrifau, a chwis."], e="kings"))
@@ -7001,7 +7031,8 @@ def search_index():
                       b=["The Four Ancient Books of Wales, the White Book of Rhydderch, the Hendregadredd Manuscript, the chronicles and the first printed books.", "Pedwar Llyfr Hynafol Cymru, Llyfr Gwyn Rhydderch, Llawysgrif Hendregadredd, y croniclau a’r llyfrau printiedig cyntaf."], e="medieval"))
     items.append(dict(k="page", t="The medieval manuscripts of Wales", c="Llawysgrifau canoloesol Cymru", u="manuscripts.html", y=["Manuscripts", "Llawysgrifau"],
                       b=["The great handwritten books of medieval Wales, oldest first, with where each is kept and where to read it online.", "Llyfrau mawr llawysgrif Cymru’r Oesoedd Canol, yr hynaf yn gyntaf, gyda ble y cedwir pob un a ble i’w ddarllen ar-lein."], e="medieval"))
-    items += [dict(k="page", t=b["en"], c=b["cy"], u=f"books.html#{b['id']}", y=[b["date"], b["dateCy"]], b=[b["en_t"], b["cy_t"]], e="medieval") for g in LT.BOOK_GROUPS for b in g["books"]]
+    _own_book = {b["id"] for b, _g in ALL_BOOKS}   # a book with its own page is found there once (review list 8, no. 173)
+    items += [dict(k="page", t=b["en"], c=b["cy"], u=f"books.html#{b['id']}", y=[b["date"], b["dateCy"]], b=[b["en_t"], b["cy_t"]], e="medieval") for g in LT.BOOK_GROUPS for b in g["books"] if b["id"] not in _own_book]
     items.append(dict(k="page", t="The Welsh Triads", c="Trioedd Ynys Prydain", u="triads.html", y=["Triads", "Trioedd"],
                       b=["The memory of the Island of Britain in threes: the Three Generous Men, the Three Faithful War Bands, the Three Fortunate Concealments and more.", "Cof Ynys Prydain fesul tri."], e="saints"))
     # each triad opens at its own card (id="tri-N", triad_card): numbered in the same order as triads_page()
@@ -7020,7 +7051,7 @@ def search_index():
     items.append(dict(k="page", t="Learn Welsh", c="Dysgu Cymraeg", u="welsh.html", y=["Language", "Iaith"], b=["A Welsh word of the day and beginner’s phrases with sound guides", "Gair Cymraeg y dydd ac ymadroddion i ddechreuwyr gyda chanllawiau sain"], e="modern"))
     items.append(dict(k="page", t="Saints of Wales", c="Seintiau Cymru", u="saints.html", y=["Saints", "Seintiau"], b=["The saints of Wales region by region, the llannau named after them, a map and a saints’ calendar", "Seintiau Cymru fesul rhanbarth, y llannau a enwyd ar eu hôl, map a chalendr y saint"], e="saints"))
     items += [dict(k="page", t=("Saints of " + r["en"]) if r["realm"] else "Saints across the sea", c=("Seintiau " + r["cy"]) if r["realm"] else "Saint dros y môr", u=f"saints-{r['id']}.html", y=["Saints", "Seintiau"], b=[r["subEn"] + " " + ", ".join(x["en"] for x in r["saints"]), r["subCy"]], e=r["era"]) for r in SA.REGIONS]
-    items += [dict(k="page", t=x["en"], c=x["cy"], u=saint_href(sid), y=[x["dates"], cy_dates(x["dates"])], b=[x["nEn"].split(". ")[0] + ". " + " ".join(x["places"]), x["nCy"].split(". ")[0] + "."], e=r["era"]) for sid, (x, r) in SAINT.items()]
+    items += [dict(k="person", t=x["en"], c=x["cy"], u=saint_href(sid), w=["Saint", "Sant"], y=[x["dates"], cy_dates(x["dates"])], b=[x["nEn"].split(". ")[0] + ". " + " ".join(x["places"]), x["nCy"].split(". ")[0] + "."], e=r["era"]) for sid, (x, r) in SAINT.items()]
     items.append(dict(k="page", t="On this day in Welsh history", c="Ar y dydd hwn yn hanes Cymru", u="onthisday.html", y=["Every day", "Bob dydd"], b=["What happened on each day of the year in Welsh history", "Beth ddigwyddodd ar bob diwrnod o’r flwyddyn yn hanes Cymru"], e="medieval"))
     items.append(dict(k="page", t="Famous Welsh people", c="Pobl enwog Cymru", u="people.html", y=["People", "Pobl"], b=[f"All {len(D.PEOPLE)} people who shaped Wales, from every age, with filters by age and field", f"Pob un o’r {len(D.PEOPLE)} o bobl a luniodd Gymru, o bob oes, gyda hidlwyr yn ôl oes a maes"], e="industrial"))
     items.append(dict(k="page", t="Plan a day out", c="Cynllunio diwrnod allan", u="visit.html", y=["Visit", "Ymweld"], b=["A day among the castles, courts, abbeys and museums of Wales you can visit: the best order, drive times, entry and a printable map", "Diwrnod ymhlith cestyll, llysoedd, abatai ac amgueddfeydd Cymru: y drefn orau, amseroedd gyrru, mynediad a map i’w argraffu"], e="medieval"))
@@ -7062,11 +7093,13 @@ def search_index():
     # Saints of Gwent, a castle on the castles map) names that page in its top line instead of a bare "Page" or "Place",
     # so two results with the same title can be told apart. search.js shows w in place of the kind.
     # every writer on Books and authors opens at their card (Ifan, 11 Dec 2026: site searches for "caleb howells" found nothing)
-    items += [dict(k="page", t=a["name"], c=a["name"], u=f'books-and-authors-{a["shelf"]}.html#a-{a["id"]}', y=[a["dates"] or "Author", a["dates"] or "Awdur"],
+    items += [dict(k="person", t=a["name"], c=a["name"], u=f'books-and-authors-{a["shelf"]}.html#a-{a["id"]}', y=[a["dates"] or "Author", a["dates"] or "Awdur"],
                    b=[a["en"], a["cy"]], e="modern", w=["Books and authors", "Llyfrau ac awduron"]) for a in AU.AUTHORS if a.get("shelf")]
     # "athrwys" opens the Arthur II long read first (site search, 11 Dec 2026), not the kings named ab Athrwys
     items.append(dict(k="person", t="Athrwys ap Meurig (Arthur II)", c="Athrwys ap Meurig (Arthur II)", u="story-arthur-ii.html", y=["Long read", "Darlleniad hir"],
                       b=["Athrwys son of Meurig, King of Gwent and Glamorgan, the second King Arthur.", "Athrwys fab Meurig, Brenin Gwent a Morgannwg, yr ail Frenin Arthur."], e="saints"))
+    # each archive card on Archives and Sources opens at its card (review list 8, no. 177)
+    items += [dict(k="page", t=c[3], c=c[4], u=f"archives.html#{c[0]}", y=[c[5], c[6]], b=[c[7][:220], c[8][:220]], e="modern") for c in ARCH.CARDS]
     items += menu_search_items(items)   # every page in the Menu is in search and Browse Everything too (second 30 Nov 2026 review)
     whole = {x["u"]: (x["t"], x["c"]) for x in items if "#" not in x["u"]}
     whole["castles.html"] = ("On the castles map", "Ar fap y cestyll")
@@ -7771,7 +7804,7 @@ NOT_FOUND_JS = r"""(function () {
       return r;
     }).then(function (r) {
       var T = S.T, esc = S.esc, had = {};
-      r = (r || []).filter(function (x) { var k = T(x.t, x.c).toLowerCase(); if (had[k]) return false; had[k] = 1; return true; }).slice(0, 8); if (!r.length) return;
+      r = (r || []).filter(function (x) { var k = String(x.u).split("#")[0]; if (had[k]) return false; had[k] = 1; return true; }).slice(0, 8);   /* one row per address, so the Aberfan event, place and village all stay (review list 8, no. 170) */ if (!r.length) return;
       box.innerHTML = '<p class="lede" style="margin-bottom:.4rem">' + T("Were you looking for one of these?", "Ai un o’r rhain oedd gennych mewn golwg?") + '</p>' +
         '<p class="nf-q">' + T("Pages that match the words in the address", "Tudalennau sy’n cyfateb i’r geiriau yn y cyfeiriad") + ': <b>' + esc(q) + '</b></p><ul class="nf-list">' +
         r.map(function (x) { return '<li><a href="' + esc(S.href(x.u)) + '" data-era="' + esc(x.e || "") + '"><span class="nf-k">' + esc(S.kind(x.k)) + (x.y && x.y[0] ? " · " + esc(T(x.y[0], x.y[1])) : "") + '</span><b>' + esc(T(x.t, x.c)) + '</b><span class="nf-b">' + esc(T(x.b[0], x.b[1])) + '</span></a></li>'; }).join("") +

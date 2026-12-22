@@ -13,7 +13,9 @@
     secs.forEach(function (s) { s.hidden = cat !== "all" && s.dataset.cat !== cat; });
     if (scroll) {
       var bar = document.querySelector(".g-secs");
-      if (bar) window.scrollTo({ top: bar.getBoundingClientRect().top + window.scrollY - 130, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+      /* the real height of the top bar, so the chips land just under it on every screen (review list 8, no. 191) */
+      var nav = document.querySelector(".nav, header.top, .topbar"), off = (nav ? nav.getBoundingClientRect().height : 64) + 12;
+      if (bar) window.scrollTo({ top: bar.getBoundingClientRect().top + window.scrollY - off, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
     }
   }
   chips.forEach(function (c) {

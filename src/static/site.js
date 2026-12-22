@@ -684,13 +684,15 @@ window.HCfoldOnPhones = function (els, query) {
   var cy = d.documentElement.classList.contains("cy");
   var can = d.querySelector('link[rel="canonical"]'), url = can ? can.href : location.href.split("#")[0];
   var h1 = d.querySelector("main h1") || d.querySelector("h1");
-  var t = (h1 ? h1.textContent.replace(/\s+/g, " ").trim() : "") || String(d.title || "").split(" · ")[0].trim();
+  /* the page's full title in its own language comes first; the big heading only when there is none (a letter page's heading
+     is just "A", which made a citation of one letter: review list 8, no. 166) */
+  var t = String(d.title || "").split(" · ")[0].trim() || (h1 ? h1.textContent.replace(/\s+/g, " ").trim() : "");
   var now = new Date(), M = cy ? ["Ionawr", "Chwefror", "Mawrth", "Ebrill", "Mai", "Mehefin", "Gorffennaf", "Awst", "Medi", "Hydref", "Tachwedd", "Rhagfyr"]
     : ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
   var day = now.getDate() + " " + M[now.getMonth()] + " " + now.getFullYear();
   Array.prototype.forEach.call(box.querySelectorAll(".ct-txt > span"), function (s) {
     var w = s.classList.contains("l-cy");
-    if (t) s.querySelector(".ct-t").textContent = t;
+    if (t && s.querySelector(".ct-t")) s.querySelector(".ct-t").textContent = t;
     s.querySelector(".ct-u").textContent = url;
     s.querySelector(".ct-a").textContent = w ? " (gwelwyd " + day + ")" : " (accessed " + day + ")";
   });

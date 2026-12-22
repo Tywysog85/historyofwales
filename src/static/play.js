@@ -61,10 +61,11 @@
         var gr = grade(g);
         rows += '<li style="--k:' + gr[0] + '"><b>' + g + "</b><span>" + gr[2] + (g === ANS ? "" : " · " + (g < ANS ? T("it was later", "roedd yn hwyrach") + " ↑" : T("it was earlier", "roedd yn gynharach") + " ↓")) + "</span><i>" + gr[1] + "</i></li>";
       }
-      var hint = st.g.length >= 3 && !st.done ? '<p class="g-note">' + T("Clue: it happened in ", "Cliw: digwyddodd yn ") + "<b>" + T((ERA_NAMES[ev[4]] || ["", ""])[0], (ERA_NAMES[ev[4]] || ["", ""])[1]) + "</b>.</p>" : "";
+      /* the clue has an id, the year box points to it, and it is read out with the guess that brings it (review list 8, no. 168) */
+      var hint = st.g.length >= 3 && !st.done ? '<p class="g-note" id="d-clue">' + T("Clue: it happened in ", "Cliw: digwyddodd yn ") + "<b>" + T((ERA_NAMES[ev[4]] || ["", ""])[0], (ERA_NAMES[ev[4]] || ["", ""])[1]) + "</b>.</p>" : "";
       var h = '<div class="q-top"><span>' + T("Challenge", "Her") + " #" + (dayN + 1) + "</span><span>" + T("Guess", "Cynnig") + " " + Math.min(st.g.length + (st.done ? 0 : 1), MAX) + " / " + MAX + "</span></div>" +
         "<h2>" + blank(T(ev[2], ev[3])) + '</h2><p class="g-ctx">' + blank(T(ev[5], ev[6])) + "</p>";
-      if (!st.done) h += '<form class="g-form" id="d-form" autocomplete="off"><label for="d-in" class="sr-only">' + T("Year", "Blwyddyn") + '</label><input class="g-in" id="d-in" inputmode="numeric" pattern="[0-9]*" maxlength="4" placeholder="' + T("Year", "Blwyddyn") + '" aria-describedby="d-range d-msg" required><button class="btn solid" type="submit">' + T("Guess", "Cynnig") + '</button><span class="g-range" id="d-range">' + T("A year from ", "Blwyddyn o ") + LO + T(" to ", " hyd ") + HI + '</span></form><p class="g-msg" id="d-msg" role="status" aria-live="polite"></p>' + hint;
+      if (!st.done) h += '<form class="g-form" id="d-form" autocomplete="off"><label for="d-in" class="sr-only">' + T("Year", "Blwyddyn") + '</label><input class="g-in" id="d-in" inputmode="numeric" pattern="[0-9]*" maxlength="4" placeholder="' + T("Year", "Blwyddyn") + '" aria-describedby="' + (hint ? "d-clue " : "") + 'd-range d-msg" required><button class="btn solid" type="submit">' + T("Guess", "Cynnig") + '</button><span class="g-range" id="d-range">' + T("A year from ", "Blwyddyn o ") + LO + T(" to ", " hyd ") + HI + '</span></form><p class="g-msg" id="d-msg" role="status" aria-live="polite"></p>' + hint;
       h += '<ol class="g-rows">' + rows + "</ol>";
       if (st.done) {
         var jj = HC() ? HC().load() : { d: {} }, squares = st.g.map(function (g) { return grade(g)[1]; }).join("");
@@ -95,7 +96,7 @@
         var live = d.getElementById("d-live");
         if (!live) { live = d.createElement("p"); live.id = "d-live"; live.className = "sr-only"; live.setAttribute("role", "status"); live.setAttribute("aria-live", "polite"); root.parentNode.insertBefore(live, root.nextSibling); }
         var left = MAX - st.g.length;
-        live.textContent = v + ": " + (v === ANS ? T("correct! Solved in " + st.g.length + (st.g.length === 1 ? " guess." : " guesses."), "cywir! Wedi’i datrys mewn " + st.g.length + " cynnig.") : (v < ANS ? T("it was later", "roedd yn hwyrach") : T("it was earlier", "roedd yn gynharach")) + ". " + (st.done ? T("No guesses left. The answer was ", "Dim cynigion ar ôl. Yr ateb oedd ") + ANS + "." : left + T(" guesses left.", " cynnig ar ôl.")));
+        live.textContent = v + ": " + (v === ANS ? T("correct! Solved in " + st.g.length + (st.g.length === 1 ? " guess." : " guesses."), "cywir! Wedi’i datrys mewn " + st.g.length + " cynnig.") : (v < ANS ? T("it was later", "roedd yn hwyrach") : T("it was earlier", "roedd yn gynharach")) + ". " + (st.done ? T("No guesses left. The answer was ", "Dim cynigion ar ôl. Yr ateb oedd ") + ANS + "." : left + T(" guesses left.", " cynnig ar ôl.") + (st.g.length >= 3 ? " " + T("Clue: it happened in ", "Cliw: digwyddodd yn ") + T((ERA_NAMES[ev[4]] || ["", ""])[0], (ERA_NAMES[ev[4]] || ["", ""])[1]) + "." : "")));
       };
       var sb = $("#d-share"); if (sb) sb.onclick = function () { copy(sb, share); };
       var tb = $("#d-today"); if (tb) tb.onclick = function () { location.reload(); };
@@ -188,6 +189,8 @@
   /* ================= Welsh names ================= */
   if (kind === "names") {
     var SN = {
+      morris: ["From Morys, the Welsh form of Maurice, with the ending -s.", "O Morys, y ffurf Gymraeg ar Maurice, gyda’r terfyniad -s."],   /* the two of Family History's twenty that were missing (review list 8, no. 161) */
+      harris: ["From Harri, the Welsh form of Harry, with the ending -s.", "O Harri, y ffurf Gymraeg ar Harry, gyda’r terfyniad -s."],
       jones: ["John’s child. Jones comes from Jon or Jone, forms of John, with the ending -s. The most common surname in Wales.", "Plentyn John. Daw Jones o Jon neu Jone, ffurfiau ar John, gyda’r terfyniad -s. Y cyfenw mwyaf cyffredin yng Nghymru."],
       williams: ["William’s child. ‘Gwilym’ in Welsh.", "Plentyn William, sef Gwilym."],
       davies: ["David’s child, from ‘Dafydd’ and its pet form ‘Dai’. The patron saint’s name.", "Plentyn Dafydd, a’i ffurf anwes ‘Dai’. Enw’r nawddsant."],
@@ -254,7 +257,15 @@
         '<div class="seg2" role="group" aria-label="' + T("Your parent is your", "Eich rhiant yw eich") + '"><button type="button" data-psex="m" aria-pressed="' + (psex === "m") + '">' + T("Parent is my father", "Fy nhad yw’r rhiant") + '</button><button type="button" data-psex="f" aria-pressed="' + (psex === "f") + '">' + T("Parent is my mother", "Fy mam yw’r rhiant") + "</button></div>" +
         '<div class="sn-out" id="n-out" aria-live="polite"></div>';
       var lookup = function () {
-        var raw = $("#sn-in").value; vals.sn = raw; var k = raw.trim().toLowerCase().replace(/[^a-zâêîôûŵŷ]/g, ""); var hit = SN[k] || SN[ALIAS[k]] || (k.slice(-1) === "s" ? SN[k.slice(0, -1)] : null) || SN[k + "s"];
+        var raw = $("#sn-in").value; vals.sn = raw; var k = raw.trim().toLowerCase().replace(/[^a-zâêîôûŵŷ]/g, "");
+        var find = function (k) { return SN[k] || SN[ALIAS[k]] || (k.slice(-1) === "s" ? SN[k.slice(0, -1)] : null) || SN[k + "s"]; };
+        var hit = find(k);
+        /* a double-barrelled name (Jones-Davies, Lloyd George): the whole name first, then each part, one origin to a line (review list 8, no. 195) */
+        var parts = raw.trim().toLowerCase().split(/[\s\-‐–]+/).map(function (w) { return w.replace(/[^a-zâêîôûŵŷ]/g, ""); }).filter(Boolean);
+        if (!hit && parts.length > 1) {
+          var got = parts.map(function (w) { var h = find(w); return h ? "<b>" + esc(cap(w)) + "</b><span>" + T(h[0], h[1]) + "</span>" : ""; }).filter(Boolean);
+          if (got.length) { $("#sn-out").innerHTML = "<b>" + esc(cap(raw)) + "</b><span>" + T("Each part of the name has its own origin:", "Mae tarddiad ei hun i bob rhan o’r enw:") + "</span>" + got.join(""); return; }
+        }
         $("#sn-out").innerHTML = !k ? "<span>" + T("Type a surname above, or choose one below.", "Teipiwch gyfenw uchod, neu dewiswch un isod.") + "</span>" : hit ? "<b>" + esc(cap(raw)) + "</b><span>" + T(hit[0], hit[1]) + "</span>" : "<b>" + esc(cap(raw)) + "</b><span>" + T("Not in our list of Welsh surnames yet. If it starts with P or B, try reading it as ‘ap’ plus a name: Probert is ap Robert.", "Nid yw yn ein rhestr o gyfenwau Cymreig eto. Os yw’n dechrau â P neu B, ceisiwch ei ddarllen fel ‘ap’ ac enw: ap Robert yw Probert.") + "</span>";
       };
       var make = function () {
