@@ -9,7 +9,7 @@ CITES["g10-coflein-aberffraw"] = dict(short=("Coflein", "Coflein"), t="Aberffraw
 
 CITES["g10-mj-pwyll"] = dict(short=("The First Branch of the Mabinogi", "Pedair Cainc y Mabinogi"), t="Pwyll Pendeuc Dyfed (the First Branch of the Mabinogi)",
     by=("translated by Lady Charlotte Guest; Mary Jones’s library of old texts (maryjones.us)", "cyfieithiad yr Arglwyddes Charlotte Guest; llyfrgell hen destunau Mary Jones (maryjones.us)"),
-    note=("At the end of the tale Pryderi, ruling the seven cantrefs of Dyfed, ‘added unto them the three Cantrevs of Ystrad Tywi, and the four Cantrevs of Cardigan; and these were called the Seven Cantrevs of Seissyllwch’.",
+    note=("At the end of the First Branch Pryderi, ruling the seven cantrefs of Dyfed, ‘added unto them the three Cantrevs of Ystrad Tywi, and the four Cantrevs of Cardigan; and these were called the Seven Cantrevs of Seissyllwch’.",
           "Ar ddiwedd y chwedl mae Pryderi, a deyrnasai ar saith cantref Dyfed, yn ychwanegu atynt dri chantref Ystrad Tywi a phedwar cantref Ceredigion, ‘a elwid saith cantref Seisyllwch’."),
     url="https://maryjones.us/ctexts/pwyll.html", lang="en")
 

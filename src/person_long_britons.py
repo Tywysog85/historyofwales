@@ -60,7 +60,7 @@ CITES = {
     "pb-caswallon": wp("Cassivellaunus", "Cassivellaunus", "Chosen to lead the Britons against Caesar in 54 BC; his chariots, his lands north of the Thames, the peace that ended the war; remembered as Caswallon in the Triads and in Branwen.",
                        "Fe’i dewiswyd i arwain y Brythoniaid yn erbyn Cesar yn 54 CC; ei gerbydau, ei diroedd i’r gogledd o Dafwys, yr heddwch a ddaeth â’r rhyfel i ben; Caswallon y Trioedd a Branwen."),
     "pb-cynfelyn": wp("Cunobelinus", "Cunobelinus", "King in south-east Britain from about AD 9 to about 40, ruling from Camulodunum; his coins; called ‘king of the Britons’ by Suetonius; father of Togodumnus and Caratacus; Shakespeare’s Cymbeline.",
-                      "Brenin yn ne-ddwyrain Prydain o tua OC 9 hyd tua 40, yn teyrnasu o Camulodunum; ei ddarnau arian; ‘brenin y Brythoniaid’ yn ôl Suetonius; tad Togodumnus a Charadog; Cymbeline Shakespeare."),
+                      "Brenin yn ne-ddwyrain Prydain o tua 9 OC hyd tua 40, yn teyrnasu o Camulodunum; ei ddarnau arian; ‘brenin y Brythoniaid’ yn ôl Suetonius; tad Togodumnus a Charadog; Cymbeline Shakespeare."),
     "pb-bran": wp("Brân the Blessed", "Br%C3%A2n_the_Blessed", "Bendigeidfran son of Llŷr, crowned king of the Island of the Mighty in the Second Branch: Harlech, the crossing to Ireland, ‘A fo ben, bid bont’, the head at Gwales and in the White Hill.",
                   "Bendigeidfran fab Llŷr, brenin coronog Ynys y Cedyrn yn yr Ail Gainc: Harlech, y daith i Iwerddon, ‘A fo ben, bid bont’, y pen yng Ngwales ac yn y Gwynfryn."),
     "wiki-tomenymur": wp("Tomen y Mur", "Tomen_y_Mur", "The Roman fort above Trawsfynydd, later topped by a Norman motte, and the palace of Ardudwy, Mur Castell, in the Fourth Branch of the Mabinogi.",

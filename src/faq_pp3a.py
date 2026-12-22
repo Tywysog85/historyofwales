@@ -12,7 +12,7 @@ FAQ = {
          "Pam y dywed Iolo fod ei gerdd yn werth mwy na march?",
          "Dadleua Iolo fod mawl yn para’n hwy na haearn neu farch: nid yw cerdd byth yn cloffi nac yn cael y gysb. I’w brofi adrodda sut y mae ei farch diwethaf, un wedi ei logi, yn gorwedd yn farw ar lethr bryn yn bwydo’r brain, ac yna gofyn i Ithel am hacnai sicr ei droed o’i re."),
         ("Who was Llywelyn Goch ap Meurig Hen?",
-         "Llywelyn Goch was a poet of Meirionnydd, one of the last of the Poets of the Princes, famous for his elegy for Lleucu Llwyd of Pennal. He was alive in 1382 and about 1390. Iolo calls him his teacher and says the two were like Amlyn and Amig, the sworn companions of the old tale.",
+         "Llywelyn Goch was a poet of Meirionnydd, one of the last of the Poets of the Princes, famous for his elegy for Lleucu Llwyd of Pennal. He was alive in 1382 and about 1390. Iolo calls him his teacher and says the two were like Amlyn and Amig, the sworn companions in the old text.",
          "Pwy oedd Llywelyn Goch ap Meurig Hen?",
          "Bardd o Feirionnydd oedd Llywelyn Goch, un o’r olaf o Feirdd y Tywysogion, yn enwog am ei farwnad i Leucu Llwyd o Bennal. Roedd yn fyw yn 1382 a thua 1390. Geilw Iolo ef yn athro iddo a dywed fod y ddau fel Amlyn ac Amig, cymdeithion llw yr hen chwedl."),
         ("How does Iolo’s elegy end?",

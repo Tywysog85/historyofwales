@@ -258,18 +258,40 @@
 "!! wf-amaethon"
 ],
 "cites": {
-"wt-myv-amaethon": "db71502aef819caa"
+"wt-myv-amaethon": "6a9d43b0a94d81f7"
 },
 "figs": {
-"wf-amaethon": "70c730693b32caa4"
+"wf-amaethon": "b3f9350d66529a0f"
 },
 "quotes": {
-"cy": [],
-"en": []
+"cy": [
+"Brân ith elwir briger loyw",
+"Yma y canlyn yr Englynion a ganwyd pan fu Cad goddeu",
+"dan fôn y tafod",
+"y gorfu Amathaon mad"
+],
+"en": [
+"Amathaon the good has prevailed",
+"Brân ith elwir briger loyw",
+"I have been in the battle of Godeu with Llew and Gwydion",
+"I was in the Battle of the Trees with Lleu and Gwydion",
+"The exaltation to the Brython, Which Gwydion made",
+"The high sprigs of alder were on thy shield, Bran art thou called of the glittering branches",
+"There is no tiller who can till that land or make it ready, so tangled is it, save Amaethon ap Dôn",
+"When Gwydion and Amaethon lived there was wisdom",
+"Yma y canlyn yr Englynion a ganwyd pan fu Cad goddeu",
+"at the root of the tongue",
+"brought about because of the bitch, the roebuck and the plover",
+"contains no description of a battle; but Godeu is repeatedly mentioned in other poems, and always in close connection with Reged",
+"in which seventy-one thousand men were slain",
+"the quickener, before whom heaven and earth tremble",
+"we may with some confidence regard these englynion as of genuinely medieval origin",
+"y gorfu Amathaon mad"
+]
 },
 "refs": [
-"04aa0be07ca2d0dc",
 "08bf9190efc6625f",
+"48c2e4979901d1b4",
 "4e3f2ac4ded203e8"
 ],
 "rows": [
@@ -322,8 +344,8 @@
 ]
 },
 "refs": [
+"38d81e50c2fe3278",
 "3adb4c3a3e773765",
-"6612557776b6ff9d",
 "a04aac78494e6ab8"
 ],
 "rows": [
@@ -445,7 +467,7 @@
 "wt-mj-animals": "f850c6569f79e264"
 },
 "figs": {
-"wf-animals": "d04547a125f0d548"
+"wf-animals": "f82bb77737cab6cd"
 },
 "quotes": {
 "cy": [
@@ -458,7 +480,11 @@
 "Do you see those two hills by the bog? I saw that place when it was flat ground.",
 "I saw this oak when it was an acorn,",
 "When I first knew this stone it was a load for a hundred oxen, and it is worn this small only by my wiping my beak on it each night.",
-"and it has worn away to nothing but for my rubbing against it each day, and I never saw the owl younger or older than she is today."
+"and it has worn away to nothing but for my rubbing against it each day, and I never saw the owl younger or older than she is today.",
+"and this wood is the third",
+"save the pecking of my beak every evening, and now there is not so much as the size of a nut remaining thereof",
+"the oldest animal in this world, and the one that has travelled most, the Eagle of Gwern Abwy",
+"which grew up to be an oak with an hundred branches"
 ]
 },
 "refs": [
@@ -1663,7 +1689,7 @@
 ],
 "cites": {
 "g3a-dwb-benfras": "63ac598cabd92a67",
-"g3a-dwb-bleddyn": "0a23f8689e463bda",
+"g3a-dwb-bleddyn": "e7d2f105eafbdb6e",
 "g3a-dwb-dafydd": "f148f44d54e0e582",
 "g3a-dwb-gruffudd": "f0890113ab1899e2",
 "g3a-lloyd-dafydd": "7e7ca25bdd52a443",
@@ -2061,11 +2087,11 @@
 ],
 "cites": {
 "g2a-dwb-hopcyn": "d68233ea335f33bb",
-"g2a-jackson": "3cfa4a6505a609cd",
+"g2a-jackson": "4d9992d93da3e9a4",
 "g2a-mj-redbook": "c6e78e85fcceaa5a",
 "g2a-rhyddiaith-redbook": "0a7fdb28d4c552e0",
 "wt-jackson-gnomic": "81b55c72033f4650",
-"wt-mj-bidiau": "af974fb820ec667e"
+"wt-mj-bidiau": "dd5055299317c1c5"
 },
 "figs": {
 "bidiau-poem": "36ea31716c917b9f",
@@ -2845,16 +2871,25 @@
 "bown": {
 "bangs": [],
 "cites": {
-"wt-mj-bown": "7ed1406f1140e0a8"
+"wt-mj-bown": "26341c05a01b60af"
 },
 "figs": {},
 "quotes": {
-"cy": [],
-"en": []
+"cy": [
+"What she also then did was…",
+"What the giant then did was…"
+],
+"en": [
+"I am called Bown, and in Hamtoun was I born",
+"What she also then did was…",
+"What the giant then did was…",
+"made a rule that he would not have a wife in his youth",
+"more than a hundred angels came to bear their souls to heaven to God"
+]
 },
 "refs": [
 "3adb4c3a3e773765",
-"8c192a9c816dd60d"
+"59929512e1c18eb1"
 ],
 "rows": [
 "|| Cedwir yn | Llyfr Gwyn Rhydderch a Llyfr Coch Hergest",
@@ -5172,7 +5207,7 @@
 "bangs": [],
 "cites": {
 "wt-mj-otuel": "f6f4c9f3ea1a35ef",
-"wt-mj-pilgrimage": "672a2b5857f0aa92",
+"wt-mj-pilgrimage": "1a73f1224082e656",
 "wt-mj-roland": "63cfa8f11301f552",
 "wt-mj-turpin": "df3537fa324a5e4e"
 },
@@ -5363,15 +5398,15 @@
 "4e3f2ac4ded203e8"
 ],
 "rows": [
-"|| Copied | in Jesus College MS 3, about 1350, and the Red Book of Talgarth, about 1400",
-"|| Copïwyd | yn Llawysgrif Coleg Iesu 3, tua 1350, ac yn Llyfr Coch Talgarth, tua 1400",
+"|| Copied | in Jesus College MS 20, about 1350, and the Red Book of Talgarth, about 1400",
+"|| Copïwyd | yn Llawysgrif Coleg Iesu 20, tua 1350, ac yn Llyfr Coch Talgarth, tua 1400",
 "|| Ffurf | saith deg tri o englynion, pob un yn gorffen â dihareb",
 "|| Form | seventy-three englynion, each ending in a proverb",
 "|| Lluniwyd | tua 1200, gan fardd anhysbys o’r De",
 "|| Made | about 1200, by an unknown poet of south Wales"
 ],
 "tail": "23af18d5eff67f05",
-"text": "49845ace885097ff"
+"text": "c6609211672f1615"
 },
 "collen": {
 "bangs": [],
@@ -8314,7 +8349,7 @@
 ],
 "cites": {
 "wt-mj-animals": "f850c6569f79e264",
-"wt-mj-eagle": "30366ff7628af697"
+"wt-mj-eagle": "8ef5eecfb281b3c4"
 },
 "figs": {
 "eagle-nephew": "2bde9f9767126bdc",
@@ -8347,15 +8382,15 @@
 "72421b367b900d56"
 ],
 "rows": [
-"|| Copied | about 1350, in Jesus College, Oxford, MS 3",
-"|| Copïwyd | tua 1350, yn Llawysgrif Coleg Iesu, Rhydychen, 3",
+"|| Copied | about 1350, in Jesus College, Oxford, MS 20",
+"|| Copïwyd | tua 1350, yn Llawysgrif Coleg Iesu, Rhydychen, 20",
 "|| Ffurf | ymddiddan mewn englynion, tair llinell yr un",
 "|| Form | a dialogue in englynion, three lines each",
 "|| People | Arthur, and the eagle who was his nephew Eliwlod son of Madog son of Uthr",
 "|| Pobl | Arthur, a’r eryr a oedd yn nai iddo, Eliwlod fab Madog fab Uthr"
 ],
 "tail": "8a98135db9acac62",
-"text": "7059d261a5f29c37"
+"text": "1314e89ce320570d"
 },
 "edmwnd-prys-salmau-can": {
 "bangs": [
@@ -9228,12 +9263,13 @@
 "!! wf-eiri"
 ],
 "cites": {
+"g2a-jackson": "4d9992d93da3e9a4",
 "wt-cowley-eiri": "a5a61146b715add4",
 "wt-mj-eiri": "614f7f32cffa1425"
 },
 "figs": {
 "eiri-poem": "c4e70cf4078edd27",
-"eiri-red": "1bae6e43e8b46c3b",
+"eiri-red": "f1f80d1d151acb72",
 "wf-eiri": "77ece34d8dc8b607"
 },
 "quotes": {
@@ -10741,9 +10777,9 @@
 "rb-evans": "c297941d27286498",
 "rb-skene1": "5c98b8cd3e014996",
 "th3011c-dwb-ifor": "88634dee2e03aac4",
-"th3011c-jackson": "c1a1e41c2c51080b",
+"th3011c-jackson": "a903d3de4425f88f",
 "th3011c-jackson-notes": "8c33f716041c73db",
-"th3011c-jackson-text": "4604f75c4de7cee0",
+"th3011c-jackson-text": "4f2c12187b66b656",
 "th3011c-jacobs": "1fe2c212c6f23d7b",
 "th3011c-law": "808b227bfecece94",
 "th3011c-skene": "2bfd005c41ecf251"
@@ -13330,7 +13366,7 @@
 "g3a-caradog": "77b0421650c332ce",
 "g3a-dwb-elis": "74f9593344c9047b",
 "g3a-unesco": "2fff77ba75d5c93c",
-"wt-mj-huail": "2e207ce52a7d725a",
+"wt-mj-huail": "34197388bddb7a2a",
 "wt-mj-pen54": "b13ad2b9833c12d7"
 },
 "figs": {
@@ -17677,7 +17713,7 @@
 "cites": {
 "gg-anwyl": "a9fd96a838df03d8",
 "gg-myv": "872873369d0a2fba",
-"mix5-owen-cadfan": "b519f9218dcf4f19",
+"mix5-owen-cadfan": "a392c424cea36725",
 "mix5-owen-cadfan-mss": "a6a212e9f6d199a3"
 },
 "figs": {
@@ -18051,7 +18087,7 @@
 "wt-mj-maelgwn": "1a56923eec4bd7c6"
 },
 "figs": {
-"wf-maelgwn": "0457ff9b5649f009"
+"wf-maelgwn": "efa88e1f39dd5191"
 },
 "quotes": {
 "cy": [
@@ -18097,7 +18133,7 @@
 "|| Place | Traeth Maelgwn, the sands at the mouth of the Dyfi below Aberdyfi",
 "|| Pobl | Maelgwn Gwynedd a Maeldaf Hynaf, arglwydd Penardd"
 ],
-"tail": "3b3afcee7e31e3af",
+"tail": "4d5ede7d555f92bd",
 "text": "7c6dcf6cd62b7e5f"
 },
 "mal-rhod-yn-troi": {
@@ -25311,8 +25347,12 @@
 "wf-trystan": "f2e3c679cab06518"
 },
 "quotes": {
-"cy": [],
-"en": []
+"cy": [
+"A Welsh Tristan Episode"
+],
+"en": [
+"A Welsh Tristan Episode"
+]
 },
 "refs": [
 "08bf9190efc6625f",
@@ -25328,7 +25368,7 @@
 "|| Written down | in the 1500s and 1600s, in several copies",
 "|| Ysgrifennwyd | yn y 1500au a’r 1600au, mewn sawl copi"
 ],
-"tail": "cbeb30c057baba47",
+"tail": "591863bc903337bc",
 "text": "ea5466ea6347baf5"
 },
 "tudur-aled-ial": {

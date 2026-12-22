@@ -21,7 +21,7 @@ FAQ = {
         ("Is Dafydd ap Gwilym buried at Strata Florida?",
          "There is a strong tradition that Dafydd ap Gwilym lies under one of the yew trees in the cemetery at Strata Florida, and his fellow poet Gruffudd Gryg addressed a poem to that yew. Samuel Lewis recorded that Leland counted thirty-nine yews in the old cemetery.",
          "A yw Dafydd ap Gwilym wedi’i gladdu yn Ystrad Fflur?",
-         "Mae traddodiad cryf fod Dafydd ap Gwilym yn gorwedd dan un o’r ywennod ym mynwent Ystrad Fflur, a chanodd ei gyd-fardd Gruffudd Gryg gerdd i’r ywen honno. Cofnododd Samuel Lewis i Leland gyfrif naw ywen ar hugain yn yr hen fynwent."),
+         "Mae traddodiad cryf fod Dafydd ap Gwilym yn gorwedd dan un o’r ywennod ym mynwent Ystrad Fflur, a chanodd ei gyd-fardd Gruffudd Gryg gerdd i’r ywen honno. Cofnododd Samuel Lewis i Leland gyfrif 39 o ywennod yn yr hen fynwent."),
         ("What happened to the castle of Ystrad Meurig?",
          "Ystrad Meurig was a Norman stronghold under Gilbert fitz Richard. Owain Gwynedd and Cadwaladr destroyed it in 1137, the sons of Gruffudd ap Rhys rebuilt it in 1151, Earl Roger garrisoned it in 1158, and the Lord Rhys won Ceredigion back in 1164 and 1165. In 1208 Maelgwn ap Rhys pulled it down. Its remains stand on a gravelly hill near the village.",
          "Beth ddigwyddodd i gastell Ystrad Meurig?",

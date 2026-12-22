@@ -338,7 +338,7 @@ CITES["g09-mw-legion"] = dict(
     short=_MW, t="National Roman Legion Museum", by=_MWBY,
     note=("“In AD 75, the Romans built a fortress at Caerleon.” The National Roman Legion Museum there tells what made the "
           "Romans a formidable force.",
-          "Yn OC 75 cododd y Rhufeiniaid gaer y lleng yng Nghaerllion. Mae Amgueddfa Lleng Rufeinig Cymru yno’n adrodd beth "
+          "Yn 75 OC cododd y Rhufeiniaid gaer y lleng yng Nghaerllion. Mae Amgueddfa Lleng Rufeinig Cymru yno’n adrodd beth "
           "a wnaeth y Rhufeiniaid yn llu mor nerthol."),
     url="https://web.archive.org/web/20120703003338/http://www.museumwales.ac.uk/en/roman", lang="en")
 
@@ -1191,7 +1191,7 @@ CITES["g09-coflein-usk"] = dict(
     short=("Coflein", "Coflein"), t="Usk Roman Site, ‘Burrium’ (NPRN 93470)",
     by=("John Wiles, Royal Commission on the Ancient and Historical Monuments of Wales (RCAHMW), 2007",
         "John Wiles, Comisiwn Brenhinol Henebion Cymru (CBHC), 2007"),
-    note=("A vast Roman fortress was established at Usk in the 50s AD, covering 19.5 hectares from the Priory to beyond the "
+    note=("A vast Roman fortress was established at Usk in the AD 50s, covering 19.5 hectares from the Priory to beyond the "
           "prison, the base for a legion of 5,000; a civil settlement grew up on its old streets and lasted until the end of "
           "Roman rule.",
           "Sefydlwyd caer Rufeinig enfawr ym Mrynbuga yn y 50au OC, yn 19.5 hectar o’r Priordy hyd y tu hwnt i’r carchar, "

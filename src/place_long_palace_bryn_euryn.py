@@ -487,7 +487,7 @@ LONG["bryn-euryn"] = dict(
         "yn dal i gario ei enw oddi ar benrhyn dwyreiniol Môn, o fewn golwg i Fryn Euryn ar draws y bae.",
         "Parhaodd ei linach. Olrheiniodd Lloyd ach brenin diweddarach, Hywel ap Caradog, yn ôl at Gynlas. Roedd Caradog, tad "
         "Hywel, yn frenin Gwynedd a lladdwyd ef yn ymladd yn erbyn y Saeson yn 798, ac ymddengys i’r teulu deyrnasu yn Arfon, "
-        "Llŷn ac Arllechwedd hyd y nawfed ganrif.[[cite:bre-lloyd-caradog]] Am fwy na dau can mlynedd ar ôl Cynlas, roedd ei "
+        "Llŷn ac Arllechwedd hyd y nawfed ganrif.[[cite:bre-lloyd-caradog]] Am fwy na dau gan mlynedd ar ôl Cynlas, roedd ei "
         "ddisgynyddion yn frenhinoedd o hyd.",
         "-> person-cunedda.html | Cunedda, sylfaenydd tŷ brenhinol Gwynedd",
         "-> person-seiriol.html | Sant Seiriol o Benmon, brawd Cynlas",

@@ -324,7 +324,7 @@ _c("f11a-lewis-caron", _SL, "Caron-Uwch-Clawdd, or Strata-Florida", _LEWIS,
     "y tu hwnt i’r gapelaeth roedd Pontrhydfendigaid, ar y Teifi, yn enwog fel man pysgota; codwyd capel y Santes Fair "
     "yn 1815; roedd porth Normanaidd yr abaty a rhan o’r transept gogleddol ar ôl; cafwyd cerrig cerfiedig, teils "
     "gwydrog, gwydr lliw a dwy sêl, un ag arfau’r abaty ac un â’r Forwyn a’r Plentyn; dywedid bod yr hen fynwent yn 120 "
-    "erw, a chyfrifodd Leland naw ywen ar hugain yno."),
+    "erw, a chyfrifodd Leland 39 o ywennod yno."),
    _BHO + "pp228-238")
 
 _c("f11a-dwb-tparry", ("DWB", "Y Bywgraffiadur"),
@@ -768,7 +768,7 @@ ADD["town:town-pontrhydfendigaid"] = dict(
         "Bu’r abaty’n gartref i wŷr dysgedig drwy’r oesoedd a ddilynodd. Yn eu plith roedd Gutun Owain, bardd, herodr a hanesydd o’r 1400au, a wnaeth ei brif gartref yno ac a ysgrifennodd rai o’i weithiau mwyaf yno, mae’n debyg. Cedwid cofnodion Cymru yn yr abaty, fel yng Nghonwy, ac yn eu plith roedd cronicl tywysogion Cymru, a barhawyd yn y ddau dŷ hyd 1270.[[cite:f11a-lewis-caron]]",
         "## Yr hyn a roddodd y ddaear yn ôl",
         "Yn 1849 safai’r abaty ymhlith bryniau moel ar dair ochr, yn edrych allan dros ddyffryn Teifi. Yr hyn oedd ar ôl oedd bwa porth o waith Normanaidd, yn wahanol i bob un arall o’r arddull ac yn hardd iawn, a rhan o’r transept gogleddol, yn uchel o hyd. Dros y blynyddoedd cloddiwyd cerrig nadd cerfiedig, teils gwydrog a gwydr lliw, ac yn yr hanner canrif cyn i Lewis ysgrifennu cafwyd dwy sêl yn y tir, un gron, tua maint coron, ag arfau’r abaty, ac un hirgrwn, yn dangos y Forwyn a’r Plentyn.[[cite:f11a-lewis-caron]]",
-        "Amgaewyd yr hen fynwent gan wal gerrig arw, a dywedid ei bod yn 120 erw. Cloddiwyd eirch plwm yno’n aml, a chyfrifodd Leland naw ywen ar hugain ynddi, er i eraill gyfrif pedair ar hugain; o dan un ohonynt, meddai pobl, y gorwedd Dafydd ap Gwilym.[[cite:f11a-lewis-caron]] Felly tyfodd y pentref ar y Teifi wrth ymyl lle y gorffwysai tywysogion, beirdd a chroniclwyr, ac roedd yn addas i Syr David James, a roddodd gymaint iddo, ddod i orffwys yno hefyd.[[cite:g06-dwb-djjames]]",
+        "Amgaewyd yr hen fynwent gan wal gerrig arw, a dywedid ei bod yn 120 erw. Cloddiwyd eirch plwm yno’n aml, a chyfrifodd Leland 39 o ywennod ynddi, er i eraill gyfrif pedair ar hugain; o dan un ohonynt, meddai pobl, y gorwedd Dafydd ap Gwilym.[[cite:f11a-lewis-caron]] Felly tyfodd y pentref ar y Teifi wrth ymyl lle y gorffwysai tywysogion, beirdd a chroniclwyr, ac roedd yn addas i Syr David James, a roddodd gymaint iddo, ddod i orffwys yno hefyd.[[cite:g06-dwb-djjames]]",
     ],
 )
 

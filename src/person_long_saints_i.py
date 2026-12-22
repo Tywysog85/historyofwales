@@ -132,7 +132,7 @@ LONG["cywryd-gwent"] = dict(
         "## Gwent, Gwlad ei Enw",
         "!! am2b-walls",
         "Gwent oedd y wlad rhwng Wysg a Gwy. Esbonia J. E. Lloyd, hanesydd Cymru gynnar, yr adwaenid hi fel Gwent ar ôl hen ganolfan llwyth Venta, Caer-went, ac i Feurig ap Tewdrig tua 630 ei dal ynghyd â Glywysing i’r gorllewin.[[cite:g37-lloyd-gwent]] Dengys yr enw Venta Silurum mai Caer-went oedd canolfan y Silwriaid cyn i Rufain ddod, ac roedd ei muriau cadarn yn cau 40 erw o fewn 10 milltir i Gaerllion.[[cite:g43-lloyd-caerwent]] Maent yn dal i sefyll hyd at 17 troedfedd o uchder.[[cite:g09-cadw-caerwent]]",
-        "Rhannai coedwig Gwent y deyrnas yn ddwy, Gwent Is Coed islaw’r coed a Gwent Uwch Coed uwch ei ben. Gwlad glan y môr Gwent Is Coed oedd y lleiaf ond y pwysicaf, yn enwog am ei ffrwythlondeb: aeth gwenith a gwenyn Maes Gwenith ar lan Troddi yn ddihareb drwy Gymru gyfan, ac yma y cadwai brenhinoedd Gwent eu llys. Daeth Caer-went ei hun yn ganolfan i’r eglwys, lle sefydlodd Sant Tathan, a berchid gan holl wŷr Gwent yn dad eu gwlad, ei ysgol fawr.[[cite:f26c-lloyd1-gwent]]",
+        "Rhannai coedwig Gwent y deyrnas yn ddwy, Gwent Is Coed islaw’r coed a Gwent Uwch Coed uwch ei ben. Gwlad glan y môr Gwent Is Coed oedd y lleiaf ond y pwysicaf, yn enwog am ei ffrwythlondeb: aeth gwenith a gwenyn Maes Gwenith ar lan y Troggy yn ddihareb drwy Gymru gyfan, ac yma y cadwai brenhinoedd Gwent eu llys. Daeth Caer-went ei hun yn ganolfan i’r eglwys, lle sefydlodd Sant Tathan, a berchid gan holl wŷr Gwent yn dad eu gwlad, ei ysgol fawr.[[cite:f26c-lloyd1-gwent]]",
         "-> place-caerwent.html | Caer-went, tref gaerog Gwent",
         "## Brenhinoedd Gwent",
         "!! am2b-bld",
