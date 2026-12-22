@@ -952,7 +952,7 @@ CSS = """
 .lib-start-row{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(14rem,100%),1fr));gap:.8rem}
 .lib-start-card{display:grid;align-content:start;gap:.2rem;padding:.8rem .9rem;border:1px solid var(--line);border-radius:var(--r);text-decoration:none;color:inherit}.lib-start-card b{font-family:var(--f-display);font-size:1.15rem}
 .lib-start-card .d{color:var(--muted);font-size:.92rem}.lib-start-card .go{font-weight:600;font-size:.88rem;margin-top:.3rem;color:var(--gold,#c9a14a)}.lib-start-card:hover b{text-decoration:underline}
-.lib-toc{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.5rem}
+.lib-toc{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.5rem}ol.lib-toc{grid-template-columns:minmax(0,1fr)}@media (max-width:640px){ol.lib-toc a{grid-template-columns:2.4rem minmax(0,1fr)}ol.lib-toc .w{grid-column:2;white-space:normal}}
 ol.lib-toc a{display:grid;grid-template-columns:2.4rem minmax(0,1fr) auto;gap:.8rem;align-items:baseline;padding:.7rem .9rem;border:1px solid var(--line);border-radius:var(--r);background:var(--card);text-decoration:none;color:inherit}
 .lib-toc a:hover b{text-decoration:underline}
 .lib-toc .n{font-family:var(--f-mono);color:var(--gold);font-size:.85rem}
