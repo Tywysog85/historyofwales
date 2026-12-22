@@ -164,8 +164,8 @@ CITES = {
     "mc-castles-unesco": dict(
         short=("UNESCO", "UNESCO"), t="Castles and Town Walls of King Edward in Gwynedd",
         by=("UNESCO World Heritage Centre", "Canolfan Treftadaeth y Byd UNESCO"),
-        note=("The site is made up of Beaumaris Castle, Harlech Castle, and the castles and town walls of Caernarfon and Conwy; they are the “finest examples of late 13th century and early 14th century military architecture in Europe”; they were the work of James of St George, “the greatest military architect of the age”.",
-              "Mae’r safle’n cynnwys Castell Biwmares, Castell Harlech, a chestyll a muriau tref Caernarfon a Chonwy; dyma’r enghreifftiau gorau o bensaernïaeth filwrol diwedd y 13eg ganrif a dechrau’r 14eg ganrif yn Ewrop; gwaith Iago o San Siôr oeddynt, pensaer milwrol mwyaf ei oes."),
+        note=("The site is made up of Beaumaris Castle, Harlech Castle, and the castles and town walls of Caernarfon and Conwy; they are the “finest examples of late 13th century and early 14th century military architecture in Europe”; they were the work of James of St George, “the greatest military engineer of his time”.",
+              "Mae’r safle’n cynnwys Castell Biwmares, Castell Harlech, a chestyll a muriau tref Caernarfon a Chonwy; dyma’r enghreifftiau gorau o bensaernïaeth filwrol diwedd y 13eg ganrif a dechrau’r 14eg ganrif yn Ewrop; gwaith Iago o San Siôr oeddynt, peiriannydd milwrol mwyaf ei gyfnod."),
         url="https://whc.unesco.org/en/list/374", lang="en"),
     "mc-era1988": dict(
         short=("legislation.gov.uk", "legislation.gov.uk"), t="Education Reform Act 1988, section 3",

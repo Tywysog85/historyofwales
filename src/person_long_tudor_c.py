@@ -468,7 +468,7 @@ CITES["pt-apjohn-cy"] = src("Wicipedia", "Wicipedia", "Siôn ap Siôn", "Welsh W
 
 LONG["john-ap-john"] = dict(
     en=[
-        "John ap John of Ruabon, called Siôn ap Siôn, was the apostle of the Quakers in Wales. For more than forty years he travelled the length of Wales preaching, suffered prison for his faith, built the meetings that kept the Welsh Friends together, and was among the leaders of the Welsh Friends who settled the Welsh Tract in Pennsylvania.[[cite:pt-apjohn-dwb,g27-glenn-merion]]",
+        "John ap John of Ruabon, called Siôn ap Siôn, was the apostle of the Quakers in Wales. For more than forty years he travelled the length of Wales preaching, suffered prison for his faith, built the meetings that kept the Welsh Friends together, and was among the leaders of the Welsh Friends who asked William Penn for the lands that became the Welsh Tract in Pennsylvania.[[cite:pt-apjohn-dwb,g27-glenn-merion]]",
         "|| Born | About 1625, Pen-y-cefn, Ruabon",
         "|| Also called | Siôn ap Siôn",
         "|| First teacher | Morgan Llwyd of Wrexham",
@@ -489,7 +489,7 @@ LONG["john-ap-john"] = dict(
         "His wife Katrin died in 1695, and he went to live with his daughter and her husband John Mellor near Stafford, and there he died on 16 November 1697, faithful to the end.[[cite:pt-apjohn-dwb]]",
     ],
     cy=[
-        "John ap John o Riwabon, a elwid yn Siôn ap Siôn, oedd apostol y Crynwyr yng Nghymru. Am fwy na deugain mlynedd teithiodd hyd a lled Cymru yn pregethu, dioddefodd garchar dros ei ffydd, adeiladodd y cyfarfodydd a gadwodd Grynwyr Cymru ynghyd, ac roedd ymhlith arweinwyr y Cyfeillion Cymreig a ymsefydlodd yn y Rhandir Cymreig ym Mhennsylvania.[[cite:pt-apjohn-dwb,g27-glenn-merion]]",
+        "John ap John o Riwabon, a elwid yn Siôn ap Siôn, oedd apostol y Crynwyr yng Nghymru. Am fwy na deugain mlynedd teithiodd hyd a lled Cymru yn pregethu, dioddefodd garchar dros ei ffydd, adeiladodd y cyfarfodydd a gadwodd Grynwyr Cymru ynghyd, ac roedd ymhlith arweinwyr y Cyfeillion Cymreig a ofynnodd i William Penn am y tiroedd a ddaeth yn Rhandir Cymreig ym Mhennsylvania.[[cite:pt-apjohn-dwb,g27-glenn-merion]]",
         "|| Ganed | Tua 1625, Pen-y-cefn, Rhiwabon",
         "|| Ei enw arall | Siôn ap Siôn",
         "|| Ei athro cyntaf | Morgan Llwyd o Wrecsam",

@@ -9,7 +9,7 @@ GROW = {}
 
 GROW["john-barnard-jenkins"] = dict(en=[
     "## A boy who loved the past of Wales",
-    "John Jenkins was born in 1933 and grew up at Penybryn, near Merthyr Tydfil. He was an inquisitive child who read a great deal. At fifteen he read that Christianity had been brought to this island by Augustine in 597, but on his travels he came upon a memorial on the site of an old chapel that read ‘This is the chapel of Saint Gladys, 428.’ The books he had been given said nothing of it, and so he learned for himself that the faith had come to Wales long before Augustine, and to question what he was told.[[cite:g16-dg-jenkins]]",
+    "At fifteen John Jenkins read that Christianity had been brought to this island by Augustine in 597, but on his travels he came upon a memorial on the site of an old chapel that read ‘This is the chapel of Saint Gladys, 428.’ The books he had been given said nothing of it, and so he learned for himself that the faith had come to Wales long before Augustine, and to question what he was told.[[cite:g16-dg-jenkins]]",
     "## Soldier and patriot",
     "In his twenties he joined the army to see the world, though he never felt British, and he served in Cyprus and Germany. Cyprus taught him something he never forgot. There he watched EOKA, the Cypriot national movement, and saw at first hand how a small but well-organised group could free a country from colonial rule. That lesson would shape the way he led MAC.[[cite:g16-dg-jenkins,g16-iwa-jenkins]]",
     "## Why Tryweryn mattered",
@@ -31,7 +31,7 @@ GROW["john-barnard-jenkins"] = dict(en=[
     "The Gwynedd councillor Craig ab Iago called him ‘an uncommon man’, one of ‘the short list of Welshmen that both lived by, and fought for, their principles’. His biographer’s words make a fitting last word: ‘A man of fierce principle, who suffered much for a cause he believed in, and for a country he loved dearly.’[[cite:g16-dp-jenkins2020]]",
 ], cy=[
     "## Bachgen a garai orffennol Cymru",
-    "Ganed John Jenkins yn 1933 a’i fagu ym Mhenybryn, ger Merthyr Tudful. Plentyn chwilfrydig ydoedd a ddarllenai lawer. Yn bymtheg oed darllenodd mai Awstin a ddaeth â Christnogaeth i’r ynys hon yn 597, ond ar ei grwydro daeth ar draws cofeb ar safle hen gapel a ddywedai ‘Dyma gapel Santes Gwladys, 428.’ Nid oedd gair am hynny yn y llyfrau a roddwyd iddo, ac felly dysgodd drosto’i hun fod y ffydd wedi cyrraedd Cymru ymhell cyn Awstin, a dysgodd holi’r hyn a ddywedid wrtho.[[cite:g16-dg-jenkins]]",
+    "Yn bymtheg oed darllenodd John Jenkins mai Awstin a ddaeth â Christnogaeth i’r ynys hon yn 597, ond ar ei grwydro daeth ar draws cofeb ar safle hen gapel a ddywedai ‘Dyma gapel Santes Gwladys, 428.’ Nid oedd gair am hynny yn y llyfrau a roddwyd iddo, ac felly dysgodd drosto’i hun fod y ffydd wedi cyrraedd Cymru ymhell cyn Awstin, a dysgodd holi’r hyn a ddywedid wrtho.[[cite:g16-dg-jenkins]]",
     "## Milwr a gwladgarwr",
     "Yn ei ugeiniau ymunodd â’r fyddin i weld y byd, er na theimlodd erioed yn Brydeiniwr, a gwasanaethodd yng Nghyprus a’r Almaen. Dysgodd Cyprus wers iddo nad anghofiodd fyth. Yno gwyliodd EOKA, mudiad cenedlaethol Cyprus, a gwelodd â’i lygaid ei hun sut y gallai criw bach ond trefnus ryddhau gwlad o afael ymerodraeth. Y wers honno a fyddai’n llywio’r ffordd yr arweiniodd MAC.[[cite:g16-dg-jenkins,g16-iwa-jenkins]]",
     "## Pam yr oedd Tryweryn yn bwysig",
