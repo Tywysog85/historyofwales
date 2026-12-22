@@ -697,3 +697,8 @@ Line numbers are fixed: the archive does not change except for entries added at 
 
 - 21 Dec audit fixes (car parks, barriers, battle WHERE/NEAR), stats from phone screenshots, Windows allow-lists, word sweep that skips quotes, same text in two files, 3D swap captions unchanged, Facebook picks, keeping "the Welsh", English poems, worktrees fill the disk, outside discovery lists, Commons when busy / credits / 429s, name-only titles, place-name rule and book titles, held pages, Myddfai index, ChatGPT findings (403 sites, Estyn), monastic history, National Archives Discovery API: lines 3719–3740
 - SKILLS.md short forms of 15 and 16 Dec (home description, live check, Commons from the cloud, blocked from the cloud, remedies, in-text pictures, money, redirects, pictures, page sets, night pace), moved 21 Dec: lines 3744–3755
+
+**New skills as of 22 December 2026, evening (word for word)**
+
+- New battle pages from a side file, audit fixes on English pages, reference-page filters, blank screenshots, Welsh A–Y order, photo_files.json after fetch_photos, leftover conflict lines, Wikimedia 429, two people with one name, Bartrum's dictionary, blocked sites with a browser header, Coflein blocked, Apollo PDFs, taken-over websites, third 21 Dec audit (check_shim), Monday search check, 22 Dec Facebook pages: lines 3759–3775
+- SKILLS.md short forms of 16–17 Dec (batches, 3D retiring and doubt words, Menu, audit fixes, cloud sources, redirects, photos split, outside audit), moved 22 Dec: lines 3779–3789
