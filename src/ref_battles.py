@@ -1461,6 +1461,12 @@ VS = {
     "tsingtao1914": "germany", "gheluvelt1914": "germany", "loos1915": "germany", "gaza1917": "abroad", "doiran1918": "abroad",
     "boulogne1940": "germany", "cassino1944": "germany", "korea1951": "abroad", "helmand2009": "abroad",
 }
+import battles_arthur_a as _AA  # four of Arthur's twelve battles, 23 Dec 2026 (src/battles_arthur_a.py)
+BATTLES += [B(**_r) for _r in _AA.ROWS]
+VS.update(_AA.VS)
+import battles_arthur_b as _AB  # Arthur's battles 8-11, 23 Dec 2026 (src/battles_arthur_b.py)
+BATTLES += [B(**_r) for _r in _AB.ROWS]
+VS.update(_AB.VS)
 VS.update(_RAID_VS)
 for _b in BATTLES:  # the Civil War battles point on to the Civil War long read (src/civilwar.py)
     if _b["id"] in ("montgomery1644", "colbymoor", "denbighgreen", "raglan1646", "harlech1647", "stfagans", "pembroke1648", "dalarhir", "redhill1648", "highnam1643"):

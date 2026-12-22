@@ -63,28 +63,6 @@ ADD["person:edeyrn"] = dict(
         "Christian community there of three hundred people. So the memory of the cor had come down to the nineteenth "
         "century in the parish itself. The living was joined to that of St Mellons, across the river in Monmouthshire, and "
         "the Chapter of Llandaf held its tithes.[[cite:f20a-lewis-llanedarn]]",
-        "## Edeyrn and Faustus",
-        "The son of Gwrtheyrn whom Garmon taught has a Latin name in the Historia Brittonum, Faustus, and some writers made "
-        "him the same man as Faustus, the famous bishop of Riez in Provence. Baring-Gould and Fisher, who wrote the Lives of "
-        "the British Saints, showed that the dates will not allow it.[[cite:f20a-lbs-edeyrn]]",
-        "Faustus of Riez was chosen abbot of Lérins in AD 434, and so he must have been born by about AD 400 at the latest. The "
-        "two authors thought that the writer of the Historia had taken Riez, the bishop’s city, for a river, and so called "
-        "it Renis.[[cite:f20a-lbs-edeyrn]]",
-        "They held too that the Garmon who met Gwrtheyrn was not the bishop of Auxerre, who died in AD 448, but Germanus the "
-        "Armorican, who died bishop of Man in AD 474, and they set that meeting about AD 462 or 463. On that reckoning Edeyrn "
-        "could have been taken up by Garmon as a boy, given a clerical education, and lived on to found his church on the "
-        "Rhymni, dying about AD 522.[[cite:f20a-lbs-edeyrn]]",
-        "Brittany gives its own answer. There Edern is never shown as a bishop, and the two authors took that as a strong "
-        "sign that the Bretons never thought of him as Faustus of Riez.[[cite:f20a-lbs-edeyrn]]",
-        "## Other Guesses",
-        "Other writers tried other names. The historian Lobineau thought that Edeyrn might be Eternus, a bishop of "
-        "Domnachmor in Ireland in the time of Saint Patrick, but the Lives of the British Saints notes that this rested on "
-        "the likeness of the names and on nothing else.[[cite:f20a-lbs-edeyrn]]",
-        "Nicolas Roscarrock, who gathered the lives of the saints, also kept his feast on 11 November, but he made him a son "
-        "of Caw and put his church in Anglesey. He was thinking of Bodedern, which was founded by Edern ab Beli, and there "
-        "was no son of Caw of that name.[[cite:f20a-lbs-edeyrn]]",
-        "These mix-ups show how easily the two names ran together, Edeyrn of the Rhymni and Edern of Môn and Llŷn, and why "
-        "the old spelling of the name matters so much.[[cite:sp-edeyrn-edern]]",
         "## Remembered on Both Shores",
         "So the saint of Llanedeyrn has been claimed by many writers and by more than one land. Yet the plainest witnesses "
         "are the places themselves: a small church on the Rhymni that kept his name and the memory of his three hundred, "
@@ -102,27 +80,6 @@ ADD["person:edeyrn"] = dict(
         "Gristnogol o dri chant o bobl. Felly roedd cof am y côr wedi para hyd y bedwaredd ganrif ar bymtheg yn y plwyf ei "
         "hun. Roedd y fywoliaeth ynghlwm wrth Lanfihangel Llaneirwg, dros yr afon yn sir Fynwy, a Chabidwl Llandaf oedd "
         "biau’r degwm.[[cite:f20a-lewis-llanedarn]]",
-        "## Edeyrn a Faustus",
-        "Mae gan y mab i Wrtheyrn a ddysgwyd gan Garmon enw Lladin yn yr Historia Brittonum, Faustus, a gwnaeth rhai "
-        "awduron ef yr un dyn â Faustus, esgob enwog Riez yn Provence. Dangosodd Baring-Gould a Fisher, awduron Lives of the "
-        "British Saints, nad yw’r dyddiadau’n caniatáu hynny.[[cite:f20a-lbs-edeyrn]]",
-        "Dewiswyd Faustus o Riez yn abad Lérins yn 434 OC, felly rhaid ei fod wedi’i eni erbyn tua 400 OC fan bellaf. Tybiai’r ddau "
-        "awdur fod awdur yr Historia wedi camgymryd Riez, dinas yr esgob, am afon, ac felly ei galw’n Renis.[[cite:f20a-lbs-edeyrn]]",
-        "Daliai’r ddau hefyd nad esgob Auxerre, a fu farw yn 448 OC, oedd y Garmon a gyfarfu â Gwrtheyrn, ond Garmon o Lydaw, a "
-        "fu farw’n esgob Manaw yn 474 OC, a rhoesant y cyfarfod hwnnw tua 462 neu 463 OC. Ar y cyfrif hwnnw gallai Garmon fod wedi "
-        "cymryd Edeyrn yn fachgen, rhoi addysg clerigwr iddo, ac yntau wedi byw i sefydlu ei eglwys ar Rymni, a marw tua "
-        "522 OC.[[cite:f20a-lbs-edeyrn]]",
-        "Mae gan Lydaw ei hateb ei hun. Yno ni ddangosir Edern byth yn esgob, a chymerodd y ddau awdur hynny’n arwydd cryf "
-        "na feddyliodd y Llydawiaid erioed amdano fel Faustus o Riez.[[cite:f20a-lbs-edeyrn]]",
-        "## Dyfaliadau eraill",
-        "Rhoddodd awduron eraill gynnig ar enwau eraill. Tybiodd yr hanesydd Lobineau mai Eternus, esgob Domnachmor yn "
-        "Iwerddon yn oes Sant Padrig, oedd Edeyrn, ond noda Lives of the British Saints mai ar debygrwydd yr enwau yn unig "
-        "y safai hynny, ac ar ddim arall.[[cite:f20a-lbs-edeyrn]]",
-        "Cadwai Nicolas Roscarrock, a gasglodd fucheddau’r saint, ei ŵyl ar 11 Tachwedd hefyd, ond gwnaeth ef yn fab i Gaw a "
-        "rhoi ei eglwys ym Môn. Meddwl am Fodedern yr oedd, a sefydlwyd gan Edern ab Beli, ac nid oedd mab i Gaw o’r enw "
-        "hwnnw.[[cite:f20a-lbs-edeyrn]]",
-        "Mae’r cymysgu hwn yn dangos mor hawdd y rhedai’r ddau enw i’w gilydd, Edeyrn Rhymni ac Edern Môn a Llŷn, a pham "
-        "mae hen sillafiad yr enw mor bwysig.[[cite:sp-edeyrn-edern]]",
         "## Ei gofio ar y ddwy lan",
         "Felly mae llawer o awduron a mwy nag un wlad wedi hawlio sant Llanedeyrn. Eto’r tystion plaenaf yw’r lleoedd eu "
         "hunain: eglwys fach ar Rymni a gadwodd ei enw a’r cof am ei dri chant, a’r plwyfi yn Llydaw lle mae’n marchogaeth "
@@ -434,14 +391,12 @@ ADD["person:ceiriog"] = dict(
         "added the name Derfel to his own, so that he became Robert Jones Derfel. Derfel begged John Hughes to do the same, "
         "and Hughes was content to set the name of his home valley, Ceiriog, between his first name and his "
         "surname.[[cite:f20a-dwb-ceiriog]]",
-        "Even before he left home he had not only written lyrics for Baner Cymru and Y Greal but edited the poetry column of "
-        "Y Greal. His prize poem of 1852, Paul o flaen Agrippa, was written in the Miltonic style of so many Welsh poems of the "
+        "At Y Greal he had also edited the poetry column. His prize poem of 1852, Paul o flaen Agrippa, was written in the Miltonic style of so many Welsh poems of the "
         "first half of the century, and it was Creuddynfab who taught him to leave that style behind.[[cite:f20a-dwb-ceiriog]]",
         "## The Craft of the Song",
         "In Y Bardd a’r Cerddor he wrote an essay of advice, Awgrymiadau Ynghylch Ysgrifenu Caneuon a Geiriau i "
-        "Gerddoriaeth, on the art of fitting words to a melody. He did not understand the technique of music, but he "
-        "searched out the history of the old tunes and of the harpists who played them, and he collected nursery rhymes as "
-        "well.[[cite:f20a-dwb-ceiriog]]",
+        "Gerddoriaeth, on the art of fitting words to a melody. He did not understand the technique of music, "
+        "and besides the old tunes he collected nursery rhymes as well.[[cite:f20a-dwb-ceiriog]]",
         "Besides his list of 1,195 airs, he held that there were between sixty and a hundred airs whose makers were unknown. "
         "The Dictionary of Welsh Biography says that it is quite impossible to understand his poetry without remembering his "
         "love of collecting old melodies.[[cite:f20a-dwb-ceiriog]]",
@@ -470,13 +425,12 @@ ADD["person:ceiriog"] = dict(
         "Cyn y caneuon, daeth yr enw. Daeth iddo drwy R. J. Derfel, a wrthwynebai gyfenwau Saesneg ac a ychwanegodd yr enw "
         "Derfel at ei enw ei hun, nes dod yn Robert Jones Derfel. Erfyniodd Derfel ar John Hughes i wneud yr un peth, a "
         "bodlonodd Hughes ar roi enw dyffryn ei gartref, Ceiriog, rhwng ei enw cyntaf a’i gyfenw.[[cite:f20a-dwb-ceiriog]]",
-        "Hyd yn oed cyn gadael cartref roedd wedi ysgrifennu telynegion i Baner Cymru a’r Greal a golygu colofn "
-        "farddoniaeth y Greal hefyd. Roedd ei gerdd fuddugol yn 1852, Paul o flaen Agrippa, yn null Milton fel cymaint o "
+        "Bu hefyd yn golygu colofn farddoniaeth y Greal. Roedd ei gerdd wobrwyedig yn 1852, Paul o flaen Agrippa, yn null Milton fel cymaint o "
         "gerddi Cymraeg hanner cyntaf y ganrif, a Chreuddynfab a’i dysgodd i adael yr arddull honno.[[cite:f20a-dwb-ceiriog]]",
         "## Crefft y gân",
         "Yn Y Bardd a’r Cerddor ysgrifennodd ysgrif o gyngor, Awgrymiadau Ynghylch Ysgrifenu Caneuon a Geiriau i "
-        "Gerddoriaeth, ar y grefft o roi geiriau ar alaw. Nid oedd yn deall techneg cerddoriaeth, ond chwiliodd hanes yr hen "
-        "alawon a’r telynorion a’u canai, a chasglodd hwiangerddi hefyd.[[cite:f20a-dwb-ceiriog]]",
+        "Gerddoriaeth, ar y grefft o roi geiriau ar alaw. Nid oedd yn deall techneg cerddoriaeth, "
+        "ac yn ogystal â’r hen alawon casglodd hwiangerddi hefyd.[[cite:f20a-dwb-ceiriog]]",
         "Heblaw ei restr o 1,195 o alawon, daliai fod rhwng trigain a chant o alawon nad oedd neb yn gwybod pwy a’u "
         "lluniodd. Dywed y Bywgraffiadur ei bod yn gwbl amhosibl deall ei farddoniaeth heb gofio ei gariad at gasglu hen "
         "alawon.[[cite:f20a-dwb-ceiriog]]",
@@ -1133,9 +1087,9 @@ ADD["battle:driefontein1900"] = dict(
 ADD["person:gwyneth-lewis"] = dict(
     en=[
         "## A Post for the Nation",
-        "Her appointment in 2005 was the beginning of something new for Wales. The post of National Poet of Wales was created "
-        "in May 2005, after a long campaign by Academi, the body that chooses the poets, and Gwyneth Lewis was the first to "
-        "hold it, from 2005 to 2006.[[cite:fin1-grd-gwynthomas]][[cite:g66-bbccy-glewis-coron]]",
+        "The post of National Poet of Wales was created "
+        "in May 2005, after a long campaign by Academi, the body that chooses the poets, and Gwyneth Lewis held it "
+        "from 2005 to 2006.[[cite:fin1-grd-gwynthomas]][[cite:g66-bbccy-glewis-coron]]",
         "Gwyn Thomas followed her a year later, then Gillian Clarke from 2008, and Ifor ap Glyn became the fourth.[[cite:g57-bbc-apglyn]] "
         "Gwyn Thomas, brought up in the quarrying town of Blaenau Ffestiniog, gave much of his life to spreading the old "
         "literature of Wales, with modern Cymraeg versions of the Mabinogi and of Culhwch and Olwen for "
@@ -1147,9 +1101,9 @@ ADD["person:gwyneth-lewis"] = dict(
         "Gwyneth Lewis belonged to a generation of poets who insisted that a writer could work with equal confidence in both "
         "languages of Wales.[[cite:g66-crew-glewis]] Her books in each language have won Wales Book of the Year, and she has "
         "also won the Aldeburgh prize and a Cholmondeley Award.[[cite:g66-glewis-own]]",
-        "Her road to poetry was a wide one. After winning the Urdd’s Literature Medal at Barry in 1977 and at Llanelwedd in "
-        "1978, she spent three years in the United States as a Harkness Fellow.[[cite:g66-bbccy-glewis-coron]] As a "
-        "freelance journalist she worked in New York and in the Philippines, and her second English collection, Zero "
+        "Her two Urdd Literature Medals were won at the Urdd Eisteddfod at Barry in 1977 and at Llanelwedd in "
+        "1978.[[cite:g66-bbccy-glewis-coron]] Besides New York, her work as a "
+        "freelance journalist took her to the Philippines, and her second English collection, Zero "
         "Gravity, followed Parables and Faxes in 1998.[[cite:g66-crew-glewis]] In 2002 she left the BBC to give her time to "
         "writing.[[cite:g66-bbccy-glewis-coron]]",
         "## Words for the Stones",
@@ -1170,8 +1124,8 @@ ADD["person:gwyneth-lewis"] = dict(
     ],
     cy=[
         "## Swydd i’r genedl",
-        "Roedd ei phenodi yn 2005 yn ddechrau rhywbeth newydd i Gymru. Crëwyd swydd Bardd Cenedlaethol Cymru ym Mai 2005, ar "
-        "ôl ymgyrch hir gan yr Academi, y corff sy’n dewis y beirdd, a Gwyneth Lewis oedd y gyntaf i’w dal, o 2005 hyd "
+        "Crëwyd swydd Bardd Cenedlaethol Cymru ym Mai 2005, ar "
+        "ôl ymgyrch hir gan yr Academi, y corff sy’n dewis y beirdd, a bu Gwyneth Lewis yn ei dal o 2005 hyd "
         "2006.[[cite:fin1-grd-gwynthomas]][[cite:g66-bbccy-glewis-coron]]",
         "Dilynodd Gwyn Thomas hi flwyddyn yn ddiweddarach, yna Gillian Clarke o 2008, a daeth Ifor ap Glyn yn bedwerydd.[[cite:g57-bbc-apglyn]] "
         "Rhoddodd Gwyn Thomas, a fagwyd yn nhref chwarelyddol Blaenau Ffestiniog, ran fawr o’i oes i ledaenu hen lenyddiaeth "
@@ -1183,9 +1137,9 @@ ADD["person:gwyneth-lewis"] = dict(
         "Perthynai Gwyneth Lewis i genhedlaeth o feirdd a fynnai y gallai awdur weithio’n llawn mor hyderus yn nwy iaith "
         "Cymru.[[cite:g66-crew-glewis]] Mae ei llyfrau yn y naill iaith a’r llall wedi ennill Llyfr y Flwyddyn, ac enillodd "
         "hefyd wobr Aldeburgh a Gwobr Cholmondeley.[[cite:g66-glewis-own]]",
-        "Roedd ei ffordd i farddoniaeth yn un lydan. Ar ôl ennill Medal Lenyddiaeth yr Urdd yn y Barri yn 1977 ac yn "
-        "Llanelwedd yn 1978, treuliodd dair blynedd yn yr Unol Daleithiau yn Gymrawd Harkness.[[cite:g66-bbccy-glewis-coron]] "
-        "Fel newyddiadurwraig ar ei liwt ei hun bu’n gweithio yn Efrog Newydd ac yn Ynysoedd y Philipinau, a daeth ei hail "
+        "Enillodd ei dwy Fedal Lenyddiaeth yn Eisteddfod yr Urdd yn y Barri yn 1977 ac yn "
+        "Llanelwedd yn 1978.[[cite:g66-bbccy-glewis-coron]] "
+        "Heblaw Efrog Newydd, aeth ei gwaith fel newyddiadurwraig ar ei liwt ei hun â hi i Ynysoedd y Philipinau, a daeth ei hail "
         "gasgliad Saesneg, Zero Gravity, ar ôl Parables and Faxes yn 1998.[[cite:g66-crew-glewis]] Yn 2002 gadawodd y BBC i "
         "roi ei hamser i ysgrifennu.[[cite:g66-bbccy-glewis-coron]]",
         "## Geiriau i’r meini",
@@ -1467,7 +1421,7 @@ ADD["person:cynan-garwyn"] = dict(
         "Saint Cadog, when Cynan camped on the Nedd and then, at the plea of Cadog’s clergy, left the land in "
         "peace.[[cite:f20a-wcd-cynan]][[cite:g64-wcd-cynangarwyn]]",
         "## His Children",
-        "Cynan’s family reached far beyond Powys. The earliest pedigrees give his sons as Selyf Sarffgadau and Eiludd, and a "
+        "Cynan’s family reached far beyond Powys. Besides Selyf and Eiludd, a "
         "triad names another son, Dinogad.[[cite:f20a-wcd-cynan]]",
         "Dinogad rode the horse Cethin Cyflym, Swift Roan, counted among the Three Coursing Horses of the Island of Britain, "
         "and another triad says that on it he alone overtook Cornan, the horse of the sons of Eliffer, when they rode to see "
@@ -1481,7 +1435,7 @@ ADD["person:cynan-garwyn"] = dict(
         "slain.[[cite:g29-lloyd-chester]]",
         "The victory cost the English king dear. Æthelfrith drew back from the district, and in AD 616 he fell by the river Idle, "
         "fighting Rædwald of East Anglia.[[cite:g29-lloyd-chester]]",
-        "A triad counts him among the heroes avenged from their graves. So the house of Brochwel and Cynan was remembered in "
+        "A triad counts Selyf among the heroes avenged from their graves. So the house of Brochwel and Cynan was remembered in "
         "Ireland as well as in Wales, and through Eiludd the line went on in Powys.[[cite:g29-lloyd-chester]][[cite:f20a-wcd-cynan]]",
     ],
     cy=[
@@ -1502,8 +1456,8 @@ ADD["person:cynan-garwyn"] = dict(
         "Tybiai Bartrum efallai i frwydr Brycheiniog ddod cyn y cyrch i Forgannwg a adroddir ym Muchedd Sant Cadog, pan "
         "wersyllodd Cynan ar lan Nedd ac yna, ar gais clerigwyr Cadog, adael y wlad mewn heddwch.[[cite:f20a-wcd-cynan]][[cite:g64-wcd-cynangarwyn]]",
         "## Ei blant",
-        "Cyrhaeddodd teulu Cynan ymhell y tu hwnt i Bowys. Mae’r achau cynharaf yn rhoi ei feibion yn Selyf Sarffgadau ac "
-        "Eiludd, ac mae triawd yn enwi mab arall, Dinogad.[[cite:f20a-wcd-cynan]]",
+        "Cyrhaeddodd teulu Cynan ymhell y tu hwnt i Bowys. Heblaw Selyf ac "
+        "Eiludd, mae triawd yn enwi mab arall, Dinogad.[[cite:f20a-wcd-cynan]]",
         "Marchogai Dinogad y march Cethin Cyflym, un o Dri Rhedegfarch Ynys Prydain, ac mae triawd arall yn adrodd mai ef yn "
         "unig a oddiweddodd Cornan, march meibion Eliffer, arno pan aethant i weld y mygedorth uwchben llu Gwenddoleu yn "
         "Arfderydd.[[cite:f20a-wcd-cynan]]",
@@ -1516,7 +1470,7 @@ ADD["person:cynan-garwyn"] = dict(
         "meirw.[[cite:g29-lloyd-chester]]",
         "Costiodd y fuddugoliaeth yn ddrud i’r brenin Seisnig. Ciliodd Æthelfrith o’r ardal, ac yn 616 OC syrthiodd ger afon "
         "Idle, yn ymladd yn erbyn Rædwald o East Anglia.[[cite:g29-lloyd-chester]]",
-        "Mae triawd yn ei gyfrif ymhlith yr arwyr a ddialwyd o’u beddau. Felly cofiwyd tŷ Brochwel a Chynan yn Iwerddon yn "
+        "Mae triawd yn cyfrif Selyf ymhlith yr arwyr a ddialwyd o’u beddau. Felly cofiwyd tŷ Brochwel a Chynan yn Iwerddon yn "
         "ogystal ag yng Nghymru, a thrwy Eiludd parhaodd y llinach ym Mhowys.[[cite:g29-lloyd-chester]][[cite:f20a-wcd-cynan]]",
     ],
 )

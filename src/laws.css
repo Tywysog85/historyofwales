@@ -60,3 +60,6 @@ a.lw-book { display: block; color: inherit; text-decoration: none; transition: b
 }
 .lw-quiz-sec { border-top: 1px solid var(--line); padding-top: clamp(3rem, 7vw, 5rem) !important }
 .lw-fig.lead { max-width: 30rem; margin-inline: auto }
+/* the judgement in words, not only colour (review list 6, no. 98) */
+.lw-lab { display: block; margin-top: .3rem; font: 500 .72rem var(--f-mono); letter-spacing: .06em; text-transform: uppercase; color: var(--ink) }
+.lw-quiz .lw-fb { margin: .8rem 0 0; font-weight: 600 } .lw-quiz .lw-fb:empty { display: none } .lw-quiz .lw-fb:focus { outline: 2px solid var(--gold); outline-offset: 4px }

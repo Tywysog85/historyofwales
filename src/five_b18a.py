@@ -315,11 +315,11 @@ ADD["person:dafydd-wigley"] = dict(
         "Dros ugain mlynedd yn ddiweddarach roedd yn dal i wylio’r un ffordd: yn Rhagfyr 1998 dywedodd Peter Hain wrtho fod y "
         "Swyddfa Gymreig yn trafod gydag Ymddiriedolaeth Rebecca, a oedd yn berchen ar y waliau bob ochr i’r Cob.[[cite:g41-hansard-cob-1998]] "
         "Daeth ei eiriau olaf a gofnodwyd yn Nhŷ’r Cyffredin ar 11 Mai 2001.[[cite:g58-hansard-wigley]]",
-        "## Y llechi a doodd y byd",
+        "## Y llechi a doeodd y byd",
         "Daeth y llechi y bu’n galaru am eu dirywiad yn 1974, yn y diwedd, yn waith balchaf iddo dros ei gornel ei hun o Gymru. "
         "Erbyn y 1890au roedd diwydiant llechi Cymru wedi cyflogi tua 17,000 o weithwyr a chynhyrchu bron i 500,000 tunnell y "
         "flwyddyn; yn 1830 roedd gan hanner adeiladau Efrog Newydd doeau o lechi Cymru, ac maent ar Neuadd San Steffan yn "
-        "Llundain, Adeilad yr Arddangosfa Frenhinol ym Melbourne a Neuadd y Ddinas yn Copenhagen.[[cite:tx-slt-museum]]",
+        "Llundain, Adeilad yr Arddangosfa Frenhinol ym Melbourne a Neuadd y Ddinas yng Nghopenhagen.[[cite:tx-slt-museum]]",
         "Am dros bum mlynedd bu’r Arglwydd Wigley’n cadeirio Grŵp Llywio Partneriaeth Llechi Cymru. Pan ddaeth tirwedd y llechi "
         "yn bedwerydd Safle Treftadaeth y Byd yng Nghymru, meddai: “Partners have worked tirelessly over more than a decade to "
         "reach this important milestone.”[[cite:tx-slt-museum]] Siaradodd â Phwyllgor Treftadaeth y Byd o’r Amgueddfa Lechi "
@@ -724,8 +724,6 @@ ADD["person:d-j-williams"] = dict(
         "at Stephens’ School in Llanybydder, and from 1908 to 1910 he was a pupil-teacher at Llandrillo in Edeyrnion, before "
         "going on to the Old College School in Carmarthen. After graduating at Aberystwyth he won a Meyricke Scholarship in "
         "1916 to Jesus College.[[cite:pm-djw-dwb]]",
-        "At Fishguard he taught English and physical education from 1919 to 1936, and from 1937 until he retired in 1945 he "
-        "taught Welsh.[[cite:pm-djw-dwb]]",
         "## The Parish of Llansawel",
         "The square mile of his stories lay in the old parish of Llansawel, where he was born. Samuel Lewis described it in "
         "1849: a parish eleven miles north of Llandeilo on the road to Lampeter, with 982 people (from the census of 1841) in the hamlets of Edwinsford, "
@@ -764,8 +762,6 @@ ADD["person:d-j-williams"] = dict(
         "Stephens yn Llanybydder, ac o 1908 i 1910 bu’n ddisgybl-athro yn Llandrillo yn Edeirnion, cyn mynd ymlaen i Ysgol yr "
         "Hen Goleg yng Nghaerfyrddin. Wedi graddio yn Aberystwyth enillodd Ysgoloriaeth Meyricke yn 1916 i Goleg yr "
         "Iesu.[[cite:pm-djw-dwb]]",
-        "Yn Abergwaun bu’n dysgu Saesneg ac addysg gorfforol o 1919 i 1936, ac o 1937 nes iddo ymddeol yn 1945 bu’n dysgu "
-        "Cymraeg.[[cite:pm-djw-dwb]]",
         "## Plwyf Llansawel",
         "Yn hen blwyf Llansawel, lle cafodd ei eni, yr oedd milltir sgwâr ei straeon. Disgrifiodd Samuel Lewis ef yn 1849: "
         "plwyf un filltir ar ddeg i’r gogledd o Landeilo ar y ffordd i Lanbedr Pont Steffan, gyda 982 o bobl (yn ôl cyfrifiad 1841) yn nhrefi "
@@ -971,8 +967,8 @@ ADD["person:owain-tudur"] = dict(
         "belonged to the forefathers of Owain ap Maredudd ap Tudur, and that Owain was born there.[[cite:g23-lewis-penmynydd]] "
         "The parish lay two miles east of Llangefni and six west of Beaumaris, on the old Holyhead road between the rivers "
         "Braint and Ceint.[[cite:f14b-lewis-penm]]",
-        "From Goronwy, who died in 1382, the estate passed from father to son for seven generations, and Goronwy’s grandson "
-        "Owain was the first of that branch to take the surname Tudor. The senior line of the family stayed among the squires "
+        "From Goronwy, who died in 1382, the estate passed from father to son for seven generations, and another Owain, Goronwy’s "
+        "grandson, was the first of that branch to take the surname Tudor. The senior line of the family stayed among the squires "
         "of Anglesey until the early eighteenth century.[[cite:g20-dwb-tudorpen]]",
         "## Plas Penmynydd",
         "Plas Penmynydd is known as the home of the Tudors. The house that stands today was built in 1576 for Richard Owen "
@@ -988,8 +984,8 @@ ADD["person:owain-tudur"] = dict(
         "late fourteenth century, with the figures of Gronw Fychan and his wife, thought to have come from the friary church "
         "at Llanfaes after the dissolution.[[cite:g23-cadw-penmynydd-church]]",
         "Lewis described the knight in armour and his lady, with angels at their heads and lions at their feet, and noted "
-        "that Queen Victoria gave £50 for the Tudor chapel.[[cite:f14b-lewis-penm]] Gronw was great-uncle of Henry "
-        "VII.[[cite:g80-bbc-gredifael]] The chapel window, of the early fifteenth century, shows a Tudor rose with a motto "
+        "that Queen Victoria gave £50 for the Tudor chapel.[[cite:f14b-lewis-penm]] Gronw was the uncle of Owain Tudur, and so a great-great-uncle of Henry "
+        "VII.[[cite:g80-bbc-gredifael,g20-dwb-tudorpen]] The chapel window, of the early fifteenth century, shows a Tudor rose with a motto "
         "that plays on the family name: ‘Undeb fel rhosyn yw ar lan afonydd ac fel tŷ dur ar ben y mynydd’, union is like a "
         "rose on a river bank and like a house of steel on a mountain top.[[cite:g23-cadw-penmynydd-church]]",
         "## The Poets and the Red Dragon",
@@ -1009,7 +1005,7 @@ ADD["person:owain-tudur"] = dict(
         "hynafiaid Owain ap Maredudd ap Tudur, ac mai yno y ganed Owain.[[cite:g23-lewis-penmynydd]] Gorweddai’r plwyf ddwy "
         "filltir i’r dwyrain o Langefni a chwech i’r gorllewin o Fiwmares, ar yr hen ffordd i Gaergybi rhwng afonydd Braint a "
         "Cheint.[[cite:f14b-lewis-penm]]",
-        "O Oronwy, a fu farw yn 1382, aeth yr ystad o dad i fab am saith cenhedlaeth, ac ŵyr Goronwy, Owain, oedd y cyntaf o’r "
+        "O Oronwy, a fu farw yn 1382, aeth yr ystad o dad i fab am saith cenhedlaeth, ac Owain arall, ŵyr Goronwy, oedd y cyntaf o’r "
         "gangen honno i gymryd y cyfenw Tudur. Arhosodd prif linach y teulu ymhlith sgweieriaid Môn tan ddechrau’r ddeunawfed "
         "ganrif.[[cite:g20-dwb-tudorpen]]",
         "## Plas Penmynydd",
@@ -1026,8 +1022,8 @@ ADD["person:owain-tudur"] = dict(
         "y bedwaredd ganrif ar ddeg, gyda delwau Gronw Fychan a’i wraig, y credir iddo ddod o eglwys y brodyr yn Llan-faes ar "
         "ôl y diddymu.[[cite:g23-cadw-penmynydd-church]]",
         "Disgrifiodd Lewis y marchog mewn arfwisg a’i arglwyddes, gydag angylion wrth eu pennau a llewod wrth eu traed, a nododd "
-        "i’r Frenhines Victoria roi £50 i gapel y Tuduriaid.[[cite:f14b-lewis-penm]] Roedd Gronw’n hen ewythr i Harri "
-        "VII.[[cite:g80-bbc-gredifael]] Mae ffenestr y capel, o ddechrau’r bymthegfed ganrif, yn dangos rhosyn Tuduraidd gydag "
+        "i’r Frenhines Victoria roi £50 i gapel y Tuduriaid.[[cite:f14b-lewis-penm]] Roedd Gronw’n ewythr i Owain Tudur, ac felly’n hen hen ewythr i Harri "
+        "VII.[[cite:g80-bbc-gredifael,g20-dwb-tudorpen]] Mae ffenestr y capel, o ddechrau’r bymthegfed ganrif, yn dangos rhosyn Tuduraidd gydag "
         "arwyddair sy’n chwarae ar enw’r teulu: ‘Undeb fel rhosyn yw ar lan afonydd ac fel tŷ dur ar ben y mynydd’.[[cite:g23-cadw-penmynydd-church]]",
         "## Y beirdd a’r ddraig goch",
         "Roedd Tuduriaid Penmynydd yn noddwyr i feirdd mwyaf Cymru. Canodd Iolo Goch farwnad i Dudur Fychan, a fu farw yn 1367, "

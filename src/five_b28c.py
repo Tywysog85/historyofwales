@@ -129,7 +129,7 @@ _c("f28c-dwb-meic", _DWB, "STEPHENS, MEIC (1938–2018), writer, editor and lite
 
 _c("f28c-lbs-cyndeyrn", _LBS, "vol. II (1908), pp. 231–232 and 240: S. Cyndeyrn (Kentigern)",
    ("S. Baring-Gould and J. Fisher, The Lives of the British Saints", "S. Baring-Gould a J. Fisher, The Lives of the British Saints"),
-   ("The materials for his Life: a fragment by an anonymous monk addressed to Hubert, bishop of Glasgow (1147–1164), breaking off "
+   ("The materials for his Life: a fragment by an anonymous monk addressed to Herbert, bishop of Glasgow (1147–1164), breaking off "
     "when Kentigern becomes a disciple of St Servan; a complete Life by Joscelyn of Furness, probably of 1180, addressed to Joscelyn, "
     "bishop of Glasgow, based on an earlier Glasgow Life and a document in Irish; a Life by John of Tynemouth based on Joscelyn; and "
     "a fragment of the early fourteenth century in the Red Book of St Asaph. Bishop Forbes makes him the contemporary of Columba, "
@@ -137,7 +137,7 @@ _c("f28c-lbs-cyndeyrn", _LBS, "vol. II (1908), pp. 231–232 and 240: S. Cyndeyr
     "of Arthur, ‘a Christian prince who combated in twelve battles Octa, the son, and Ebessa, the nephew of Hengest’. He died on a "
     "Sunday, in 603 according to some, 612 according to the Annales Cambriae; his day is 13 January, on which Sunday fell in 603 and "
     "614, and the first is preferred; he was buried where Glasgow cathedral now stands; in art he is shown with fish and ring.",
-    "Ffynonellau ei Fuchedd: darn gan fynach dienw i Hubert, esgob Glasgow (1147–1164); Buchedd gyflawn gan Joscelyn o Furness tua "
+    "Ffynonellau ei Fuchedd: darn gan fynach dienw i Herbert, esgob Glasgow (1147–1164); Buchedd gyflawn gan Joscelyn o Furness tua "
     "1180; Buchedd gan John o Tynemouth; a darn yn Llyfr Coch Llanelwy. Mae’r Esgob Forbes yn ei osod yn oes Dewi, Illtud, Samson a "
     "Theilo, ac oes Arthur, tywysog Cristnogol a ymladdodd ddeuddeg brwydr yn erbyn Octa ac Ebissa. Bu farw ar y Sul, yn 603 yn ôl "
     "rhai, 612 yn ôl Annales Cambriae; claddwyd ef lle mae eglwys gadeiriol Glasgow; fe’i darlunnir â physgodyn a modrwy."),
@@ -324,9 +324,9 @@ ADD["person:geraint-evans"] = dict(
         "His teachers came from far and wide. After Theo Herrmann in Hamburg he studied with Fernando Carpi in Geneva and with Walter Hyde at the Guildhall in London.[[cite:g56-cambrian-gevans]] He had gone to the Guildhall with the support, if a reluctant one, of his local authority, and it was there in 1948 that he made his very first appearance in opera, as Don Alfonso in Mozart’s Così fan tutte, shortly before his first small part at Covent Garden.[[cite:f28c-dwb-gev]]",
         "## An Honest Artist",
         "He was a perfectionist, and honest about his own gifts. His great parts reached from Figaro and Leporello to Beckmesser, Don Pizarro, Don Pasquale and Dulcamara,[[cite:g56-cambrian-gevans]] but he sang the title role of Verdi’s Rigoletto only once, and decided that it did not suit him.[[cite:f28c-dwb-gev]]",
-        "Jeremy Isaacs, general director of the Royal Opera House, called him one of the greatest artists ever to sing at Covent Garden: ‘He was perhaps the first great British singer of the postwar years to achieve success on the international stage.’[[cite:f28c-st-gev]]",
+        "Jeremy Isaacs, general director of the Royal Opera House, called him one of the greatest artists to sing at Covent Garden: ‘He was perhaps the first great British singer of the postwar years to achieve success on the international stage.’[[cite:f28c-st-gev]]",
         "## The Last Night at Covent Garden",
-        "When he said farewell to Covent Garden on 4 June 1984, the opera was Donizetti’s L’elisir d’amore, a comedy that suited the natural actor to the end.[[cite:f28c-dwb-gev]] It was at the close of that performance that the chorus, the soloists and the whole house sang Hen Wlad fy Nhadau together.",
+        "When he said farewell to Covent Garden on 4 June 1984, the opera was Donizetti’s L’elisir d’amore, a comedy that suited the natural actor to the end.[[cite:f28c-dwb-gev]]",
         "That same year he told the story of his life in A Knight at the Opera, and in it he praised his wife Brenda for her support and for the honest, helpful criticism she gave of his performances.[[cite:f28c-dwb-gev]]",
         "## A Pioneer for Wales",
         "The Dictionary of Welsh Biography gives him a special place among the singers of Wales, above all as a pioneer in the world of opera, and his life is told too by Patrick Hannan in Hymns and Arias: Great Welsh Voices, a book of the great singers of Wales published in 2001.[[cite:f28c-dwb-gev]] From a chapel choir in Cilfynydd to La Scala and San Francisco, the collier’s son had opened the road that the singers of Wales after him would follow, and at the last he came home to Aberaeron and the people among whom he was so much at home.",
@@ -337,9 +337,9 @@ ADD["person:geraint-evans"] = dict(
         "Daeth ei athrawon o bell ac agos. Ar ôl Theo Herrmann yn Hamburg astudiodd gyda Fernando Carpi yng Ngenefa a chyda Walter Hyde yn y Guildhall yn Llundain.[[cite:g56-cambrian-gevans]] Aeth i’r Guildhall gyda chefnogaeth ei awdurdod lleol, er mai cefnogaeth anfodlon oedd hi, ac yno yn 1948 y gwnaeth ei ymddangosiad cyntaf un mewn opera, fel Don Alfonso yn Così fan tutte Mozart, ychydig cyn ei ran fach gyntaf yn Covent Garden.[[cite:f28c-dwb-gev]]",
         "## Artist gonest",
         "Roedd yn berffeithydd, ac yn onest am ei ddoniau ei hun. Ymestynnai ei rannau mawr o Figaro a Leporello i Beckmesser, Don Pizarro, Don Pasquale a Dulcamara,[[cite:g56-cambrian-gevans]] ond canodd brif ran Rigoletto Verdi unwaith yn unig, a phenderfynu nad oedd yn gweddu iddo.[[cite:f28c-dwb-gev]]",
-        "Galwodd Jeremy Isaacs, cyfarwyddwr cyffredinol y Tŷ Opera Brenhinol, ef yn un o’r artistiaid mwyaf a ganodd erioed yn Covent Garden: ‘He was perhaps the first great British singer of the postwar years to achieve success on the international stage.’[[cite:f28c-st-gev]]",
+        "Galwodd Jeremy Isaacs, cyfarwyddwr cyffredinol y Tŷ Opera Brenhinol, ef yn un o’r artistiaid mwyaf a ganodd yn Covent Garden: ‘He was perhaps the first great British singer of the postwar years to achieve success on the international stage.’[[cite:f28c-st-gev]]",
         "## Y noson olaf yn Covent Garden",
-        "Pan ffarweliodd â Covent Garden ar 4 Mehefin 1984, yr opera oedd L’elisir d’amore Donizetti, comedi a weddai i’r actor naturiol hyd y diwedd.[[cite:f28c-dwb-gev]] Ar ddiwedd y perfformiad hwnnw y canodd y corws, yr unawdwyr a’r tŷ cyfan Hen Wlad fy Nhadau gyda’i gilydd.",
+        "Pan ffarweliodd â Covent Garden ar 4 Mehefin 1984, yr opera oedd L’elisir d’amore Donizetti, comedi a weddai i’r actor naturiol hyd y diwedd.[[cite:f28c-dwb-gev]]",
         "Yr un flwyddyn adroddodd hanes ei fywyd yn A Knight at the Opera, ac ynddo canmolodd ei wraig Brenda am ei chefnogaeth ac am y feirniadaeth onest a buddiol a roddai ar ei berfformiadau.[[cite:f28c-dwb-gev]]",
         "## Arloeswr dros Gymru",
         "Mae’r Bywgraffiadur Cymreig yn rhoi lle arbennig iddo ymhlith cantorion Cymru, yn enwedig fel arloeswr ym myd opera, ac adroddir ei hanes hefyd gan Patrick Hannan yn Hymns and Arias: Great Welsh Voices, llyfr am gantorion mawr Cymru a gyhoeddwyd yn 2001.[[cite:f28c-dwb-gev]] O gôr capel yng Nghilfynydd i La Scala a San Francisco, roedd mab y glöwr wedi agor y ffordd y byddai cantorion Cymru ar ei ôl yn ei dilyn, ac yn y diwedd daeth adref i Aberaeron ac at y bobl yr oedd mor gartrefol yn eu plith.",
@@ -581,16 +581,16 @@ ADD["place:cofiwch-dryweryn"] = dict(
 ADD["person:cyndeyrn"] = dict(
     en=[
         "## The Lives of the Saint",
-        "Almost all that is told of Cyndeyrn comes from the Lives written of him from the twelfth century on. The oldest is a fragment by an unnamed monk, addressed to Hubert, bishop of Glasgow from 1147 to 1164, which breaks off when the young saint becomes a disciple of Saint Serf. The only complete Life was written by Joscelyn of Furness, probably about 1180, for Joscelyn, bishop of Glasgow, and he says he based it on an older Glasgow Life and on a book written in Irish. Another Life, by John of Tynemouth, follows Joscelyn, and a fragment compiled early in the fourteenth century is kept in the Red Book of St Asaph.[[cite:f28c-lbs-cyndeyrn]]",
+        "Almost all that is told of Cyndeyrn comes from the Lives written of him from the twelfth century on. The oldest is a fragment by an unnamed monk, addressed to Herbert, bishop of Glasgow from 1147 to 1164, which breaks off when the young saint becomes a disciple of Saint Serf. The only complete Life was written by Joscelyn of Furness, probably about 1180, for Joscelyn, bishop of Glasgow, and he says he based it on an older Glasgow Life and on a book written in Irish. Another Life, by John of Tynemouth, follows Joscelyn, and a fragment compiled early in the fourteenth century is kept in the Red Book of St Asaph.[[cite:f28c-lbs-cyndeyrn]]",
         "Bishop Forbes set him in the great age of the saints, the contemporary of Columba and of Serf, closely bound to the saints of Wales in the century of David, Illtud, Samson and Teilo. It was the time, too, of Arthur, ‘a Christian prince who combated in twelve battles Octa, the son, and Ebessa, the nephew of Hengest’, in their attempt to seize the land between Forth and Clyde.[[cite:f28c-lbs-cyndeyrn]]",
         "## The Boar by the Elwy",
         "The Lives tell how he came to Llanelwy. Cadwallon Lawhir, the father of Maelgwn Gwynedd, invited him into his lands and bade him choose any place he wished, and when Cyndeyrn saw a wild boar tearing up the turf near the river Elwy, he settled there.[[cite:aib-lbs-cyndeyrn]]",
         "Joscelyn fills the monastery with its 965 monks in three bands: three hundred to till the fields and tend the cattle, three hundred for the work of the house, and three hundred and sixty-five to keep the holy offices by day and by night.[[cite:aib-lbs-cyndeyrn]]",
         "## The North Door of Llanelwy",
         "When Rhydderch Hael called him home, Cyndeyrn would gladly have stayed at Llanelwy, but he felt that duty called him north. He made Asaph abbot and bishop after him and left the church by its north door, and that door was ever afterwards kept shut, save on the feast of Saint Asaph.[[cite:aib-lbs-cyndeyrn]]",
-        "His mother is remembered in Glasgow as well as he. Her name, Denw, daughter of Lleuddun Luyddog of Dinas Eiddyn, lives on as Tenew in St Enoch’s church and station.[[cite:aib-lbs-cyndeyrn]]",
+        "His mother is remembered in Glasgow as well as he. Her name, Denw, daughter of Lleuddun Luyddog of Dinas Eiddyn, lives on in St Enoch’s church and station, for Enoch is a later form of Tenew.[[cite:aib-lbs-cyndeyrn]]",
         "## A Sunday in January",
-        "He died on a Sunday. Some give the year as 603 and the Welsh Annals give 612; his day is 13 January, and Sunday fell on that day in 603 and in 614, so that one of those two years is most likely, and the Lives of the British Saints prefer 603. He was buried where the cathedral of Glasgow now stands, and in art he is shown with a fish and a ring.[[cite:f28c-lbs-cyndeyrn]]",
+        "He died on a Sunday. Some give the year as 603 and the Welsh Annals give 612; his day is 13 January, and Sunday fell on that day in 603 and in 614, so that one of those two years is most likely, and the Lives of the British Saints prefer 603. In art he is shown with a fish and a ring.[[cite:f28c-lbs-cyndeyrn]]",
         "So the grandson of Urien Rheged, who settled where a boar turned the turf by the Elwy, is honoured to this day in two lands: in the cathedral of Llanelwy, which his pupil Asaph kept after him, and in the great city on the Clyde that grew around his cell.",
     ],
     cy=[
@@ -602,9 +602,9 @@ ADD["person:cyndeyrn"] = dict(
         "Mae Joscelyn yn llenwi’r fynachlog â’i 965 o fynachod mewn tair mintai: tri chant i drin y caeau a gofalu am y gwartheg, tri chant at waith y tŷ, a thri chant chwe deg a phump i gadw’r gwasanaethau sanctaidd ddydd a nos.[[cite:aib-lbs-cyndeyrn]]",
         "## Drws y gogledd yn Llanelwy",
         "Pan alwodd Rhydderch Hael ef adref, byddai Cyndeyrn wedi aros yn llawen yn Llanelwy, ond teimlai fod dyletswydd yn ei alw i’r gogledd. Gwnaeth Asaff yn abad ac yn esgob ar ei ôl a gadael yr eglwys trwy ei drws gogleddol, a chadwyd y drws hwnnw ar gau byth wedyn, ac eithrio ar ŵyl Sant Asaff.[[cite:aib-lbs-cyndeyrn]]",
-        "Cofir ei fam yn Glasgow yn ogystal ag ef. Mae ei henw, Denw, merch Lleuddun Luyddog o Ddinas Eiddyn, yn byw fel Tenew yn eglwys a gorsaf St Enoch.[[cite:aib-lbs-cyndeyrn]]",
+        "Cofir ei fam yn Glasgow yn ogystal ag ef. Mae ei henw, Denw, merch Lleuddun Luyddog o Ddinas Eiddyn, yn byw yn eglwys a gorsaf St Enoch, gan mai ffurf ddiweddarach ar Tenew yw Enoch.[[cite:aib-lbs-cyndeyrn]]",
         "## Sul yn Ionawr",
-        "Bu farw ar y Sul. Mae rhai yn rhoi’r flwyddyn fel 603 ac Annales Cambriae yn rhoi 612; ei ddydd yw 13 Ionawr, a syrthiai’r Sul ar y dydd hwnnw yn 603 ac yn 614, fel mai un o’r ddwy flwyddyn hynny sydd debycaf, ac mae’r Lives of the British Saints yn ffafrio 603. Claddwyd ef lle saif eglwys gadeiriol Glasgow heddiw, ac mewn celf fe’i dangosir â physgodyn a modrwy.[[cite:f28c-lbs-cyndeyrn]]",
+        "Bu farw ar y Sul. Mae rhai yn rhoi’r flwyddyn fel 603 ac Annales Cambriae yn rhoi 612; ei ddydd yw 13 Ionawr, a syrthiai’r Sul ar y dydd hwnnw yn 603 ac yn 614, fel mai un o’r ddwy flwyddyn hynny sydd debycaf, ac mae’r Lives of the British Saints yn ffafrio 603. Mewn celf fe’i dangosir â physgodyn a modrwy.[[cite:f28c-lbs-cyndeyrn]]",
         "Felly mae ŵyr Urien Rheged, a ymsefydlodd lle trodd baedd y dywarchen ger afon Elwy, yn cael ei anrhydeddu hyd heddiw mewn dwy wlad: yn eglwys gadeiriol Llanelwy, a gadwodd ei ddisgybl Asaff ar ei ôl, ac yn y ddinas fawr ar lan Clud a dyfodd o gwmpas ei gell.",
     ],
 )
@@ -676,7 +676,7 @@ ADD["person:cynan"] = dict(
         "He had a gift for the grand occasion long before he reshaped the Gorsedd. He wrote and produced great pageants: the historical pageant in Conwy Castle in 1927, and those in Caernarfon Castle in 1929 and 1930.[[cite:f28c-dwb-cynan]]",
         "His most valuable gift to drama in Wales, the Dictionary says, came through his lectures to extramural classes and drama festivals, the plays he directed, sometimes acting in them himself, and his judging at the National Eisteddfod, both of new plays and of their performance. He translated John Masefield’s Good Friday and Norman Nicholson’s The Old Man of the Mountain, and he was for a time a tutor on a course for young actors run by Cwmni Theatr Cymru.[[cite:f28c-dwb-cynan]]",
         "## Reader of Welsh Plays",
-        "In 1931 he was made reader of Welsh plays for the Lord Chamberlain, and he held that post until stage censorship ended in 1968.[[cite:f28c-dwb-cynan]] The same year began his long service to adult learning: he left his pastorate to become regional tutor for Anglesey in the extramural department at Bangor, and from 1936 until 1960 he was staff tutor, teaching drama and Welsh literature. In 1937 he became joint secretary of the National Eisteddfod Council.[[cite:f28c-dwb-cynan]]",
+        "In 1931 he was made reader of Welsh plays for the Lord Chamberlain, and he held that post until stage censorship ended in 1968.[[cite:f28c-dwb-cynan]] In 1937 he became joint secretary of the National Eisteddfod Council.[[cite:f28c-dwb-cynan]]",
         "## Home in Llŷn and Môn",
         "He married Ellen J. Jones of Pwllheli in 1921, and they had a son and a daughter. After her death in 1962 he married Menna Meirion Jones of Valley, in Môn, in 1963.[[cite:f28c-dwb-cynan]]",
         "So the boy from Pwllheli, who once dreamed of a quiet cottage by the rocks of Aberdaron, gave his life to the stage and the Eisteddfod of his nation, and came to rest at last on Ynys Tysilio in the Menai Strait, the poet of Llŷn among the waters of Môn.",
@@ -689,7 +689,7 @@ ADD["person:cynan"] = dict(
         "Roedd ganddo ddawn at yr achlysur mawreddog ymhell cyn iddo ail-lunio’r Orsedd. Ysgrifennodd a chynhyrchodd basiantau mawr: y pasiant hanesyddol yng Nghastell Conwy yn 1927, a’r rhai yng Nghastell Caernarfon yn 1929 ac 1930.[[cite:f28c-dwb-cynan]]",
         "Ei rodd fwyaf gwerthfawr i’r ddrama yng Nghymru, medd y Bywgraffiadur, oedd ei ddarlithiau i ddosbarthiadau allanol a gwyliau drama, y dramâu a gyfarwyddodd, gan actio ynddynt ei hun weithiau, a’i feirniadu yn yr Eisteddfod Genedlaethol, ar ddramâu newydd ac ar eu perfformio. Cyfieithodd Good Friday John Masefield a The Old Man of the Mountain Norman Nicholson, a bu am gyfnod yn diwtor ar gwrs i actorion ifanc gan Gwmni Theatr Cymru.[[cite:f28c-dwb-cynan]]",
         "## Darllenydd dramâu Cymraeg",
-        "Yn 1931 fe’i penodwyd yn ddarllenydd dramâu Cymraeg i’r Arglwydd Siambrlen, a daliodd y swydd honno nes i sensoriaeth y llwyfan ddod i ben yn 1968.[[cite:f28c-dwb-cynan]] Yr un flwyddyn dechreuodd ei wasanaeth hir i addysg oedolion: gadawodd ei ofalaeth i fod yn diwtor rhanbarthol Môn yn adran allanol Bangor, ac o 1936 hyd 1960 bu’n diwtor staff, yn dysgu drama a llenyddiaeth Gymraeg. Yn 1937 daeth yn gyd-ysgrifennydd Cyngor yr Eisteddfod Genedlaethol.[[cite:f28c-dwb-cynan]]",
+        "Yn 1931 fe’i penodwyd yn ddarllenydd dramâu Cymraeg i’r Arglwydd Siambrlen, a daliodd y swydd honno nes i sensoriaeth y llwyfan ddod i ben yn 1968.[[cite:f28c-dwb-cynan]] Yn 1937 daeth yn gyd-ysgrifennydd Cyngor yr Eisteddfod Genedlaethol.[[cite:f28c-dwb-cynan]]",
         "## Cartref yn Llŷn a Môn",
         "Priododd Ellen J. Jones o Bwllheli yn 1921, a bu iddynt fab a merch. Wedi ei marw hi yn 1962 priododd Menna Meirion Jones o’r Fali, Môn, yn 1963.[[cite:f28c-dwb-cynan]]",
         "Felly rhoddodd y bachgen o Bwllheli, a freuddwydiodd unwaith am fwthyn tawel ger creigiau Aberdaron, ei oes i lwyfan ac Eisteddfod ei genedl, a daeth i orffwys o’r diwedd ar Ynys Tysilio yn Afon Menai, bardd Llŷn ymhlith dyfroedd Môn.",
@@ -698,11 +698,6 @@ ADD["person:cynan"] = dict(
 
 ADD["person:gwyn-sant"] = dict(
     en=[
-        "## Who Was Cynyr?",
-        "Of the brothers’ father the old books say little, and the Lives of the British Saints admit that it is not certain who Cynyr was. There was a Cynyr son of Gwron ab Cunedda Wledig, and a Cynyr called Cynyr Ceinfarfog, the foster-father of King Arthur in Penllyn and the father of Cai Hir, who gave his name to Caer Gai near Bala.[[cite:f28c-lbs2-ceitho]] Which of them, if either, was the father of the five, the books do not say.",
-        "The calendars keep a curious slip of the pen. In one copy of the Demetian Calendar, made about 1780 in Panton MS 10, the words ‘er ynweth’, at one time, were misread as ‘i Erinwedd’, and so turned into a name for the brothers’ mother.[[cite:f28c-lbs3-pumsaint]] Another calendar, in Additional MS 14,886, sets ‘Pymsaint’ against 7 January.[[cite:f28c-lbs2-ceitho]]",
-        "## Ceitho’s Well",
-        "Of the five, only Ceitho has a church of his own, at Llangeitho in Ceredigion, and his holy well there, Ffynnon Geitho, flows from the rock and runs away as a stream. It was said to have a strange gift: its water was lukewarm in winter and cold in summer.[[cite:f28c-lbs2-ceitho]]",
         "## Gwynoro and Brittany",
         "Gwynoro has left no other record in Wales, beyond Llanpumsaint and the lost chapel of Pumsaint in Cynwyl Gaeo. In Brittany there is a saint called Gonery, a native of Britain who crossed to Armorica, and the Lives of the British Saints wonder whether he could be Gwynoro, though they say it is impossible to be sure.[[cite:f28c-lbs3-gonery]]",
         "## The Gold Beneath Pumsaint",
@@ -710,11 +705,6 @@ ADD["person:gwyn-sant"] = dict(
         "Mining came back in modern times, in two great phases, from 1888 to 1912 and in 1938 and 1939, and the mines are now cared for by the National Trust.[[cite:lp-dolaucothi-coflein]] The Roman gold, the saints’ stone and the village that bears their name lie side by side at Pumsaint, where Gwyn and his brothers are remembered still.",
     ],
     cy=[
-        "## Pwy oedd Cynyr?",
-        "Ychydig a ddywed yr hen lyfrau am dad y brodyr, ac mae’r Lives of the British Saints yn cyfaddef nad yw’n sicr pwy oedd Cynyr. Roedd Cynyr fab Gwron ap Cunedda Wledig, a Chynyr a elwid Cynyr Ceinfarfog, tad maeth y Brenin Arthur ym Mhenllyn a thad Cai Hir, a roddodd ei enw i Gaer Gai ger y Bala.[[cite:f28c-lbs2-ceitho]] Pa un ohonynt, os y naill neu’r llall, oedd tad y pump, nid yw’r llyfrau’n dweud.",
-        "Mae’r calendrau’n cadw llithriad pen rhyfedd. Mewn un copi o Galendr Dyfed, a wnaed tua 1780 yn llawysgrif Panton 10, camddarllenwyd y geiriau ‘er ynweth’, ar yr un pryd, fel ‘i Erinwedd’, a’u troi felly’n enw i fam y brodyr.[[cite:f28c-lbs3-pumsaint]] Mae calendr arall, yn Llawysgrif Ychwanegol 14,886, yn gosod ‘Pymsaint’ ar 7 Ionawr.[[cite:f28c-lbs2-ceitho]]",
-        "## Ffynnon Geitho",
-        "O’r pump, dim ond Ceitho sydd ag eglwys iddo’i hun, yn Llangeitho yng Ngheredigion, ac mae ei ffynnon sanctaidd yno, Ffynnon Geitho, yn tarddu o’r graig ac yn llifo ymaith yn nant. Dywedid bod iddi ddawn ryfedd: roedd ei dŵr yn llugoer yn y gaeaf ac yn oer yn yr haf.[[cite:f28c-lbs2-ceitho]]",
         "## Gwynoro a Llydaw",
         "Nid yw Gwynoro wedi gadael cofnod arall yng Nghymru, y tu hwnt i Lanpumsaint a chapel coll Pumsaint yng Nghynwyl Gaeo. Yn Llydaw mae sant o’r enw Gonery, brodor o Brydain a groesodd i Armorica, ac mae’r Lives of the British Saints yn holi ai Gwynoro ydoedd, er eu bod yn dweud ei bod yn amhosibl bod yn sicr.[[cite:f28c-lbs3-gonery]]",
         "## Yr aur dan Bumsaint",

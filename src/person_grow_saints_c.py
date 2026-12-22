@@ -179,7 +179,7 @@ GROW["gwydre"] = dict(en=[
     "## Y safiad yng Nghwm Cerwyn",
     "O Lyn Nyfer daeth yr helfa i Gwm Cerwyn. Yno trodd y twrch a lladd pedwar o hyrwyr Arthur: Gwarthegydd fab Caw, Tarawg o Allt Clwyd, Rheidwn fab Eli Adfer ac Iscofan Hael. Yna safodd eilwaith, ac yn yr ail safiad hwnnw y syrthiodd Gwydre, gyda Garselit Wyddel, Glew fab Ysgawd ac Iscawyn fab Panon. Ni ddihangodd y twrch yn ddianaf: fe’i clwyfwyd yno ei hun.[[cite:pw-cul-guest]]",
     "Fore trannoeth lladdodd Wlyddyn Saer, pen-saer Arthur, ac aeth yr helfa ymlaen drwy Belumyawg, Aberteifi a Glyn Ystu. Ar Fynydd Amanw lladdwyd y perchyll Twrch Llawin a Gwys, ac yn y diwedd dim ond Grugyn a Llwydawg oedd ar ôl o’i holl rai bach. Wrth Hafren, lle casglodd Arthur ei wŷr, cipiwyd yr ellyn a’r gwellau oddi ar y twrch, ac enillwyd y crib o’r diwedd yng Nghernyw: y tlysau a fynnodd y cawr Ysbaddaden.[[cite:pw-cul-guest,g45-mj-culhwch]]",
-    "Cofir Gwydre fab Arthur yn Culhwch ac Olwen fel un o’r rhai a laddodd y twrch yng Nghwm Cerwyn ger Preseleu, yn ei ail safiad yno, felly ei holl hanes yw hanes y diwrnod hwnnw ar fryniau’r Preseli.[[cite:g45-wcd-gwydre,pw-cul-guest]]",
+    "Cofir Gwydre fab Arthur yn Culhwch ac Olwen fel un o’r rhai a laddwyd gan y twrch yng Nghwm Cerwyn ger Preseleu, yn ei ail safiad yno, felly ei holl hanes yw hanes y diwrnod hwnnw ar fryniau’r Preseli.[[cite:g45-wcd-gwydre,pw-cul-guest]]",
     "## Bryniau Arthur",
     "Ar grib bryniau’r Preseli saif Bedd Arthur: trefniant o feini unionsyth a meini wedi syrthio o fewn clostir isel, islaw carnedd Carn Bica, y cymharwyd ei gynllun hirgrwn â threfniant hirgrwn cyntaf y cerrig gleision yng Nghôr y Cewri; mae’r ddau’n wynebu codiad haul canol haf.[[cite:g45-coflein-beddarthur]]",
 ])
@@ -213,27 +213,21 @@ GROW["gwrhyr"] = dict(en=[
 GROW["menw"] = dict(en=[
     "## Son of Three Cries",
     "His full name, Menw fab Teirgwaedd, was rendered by John Rhŷs as ‘Little, son of Three Cries’. The Triads count him one of the three Enchanter Knights of Arthur’s court, who could change their shape when hard pressed, and the text of Culhwch names his son Anynnog among the men of that court, which Culhwch sought out at Celliwig in Cornwall.[[cite:g45-wcd-menw,pw-knt-mj,g44-bbc-culhwch]]",
-    "The triads of Arthur’s knights name three enchanters of his court: Menw son of Teirgwaedd, Trystan son of Tallwch and Eiddilig the Dwarf, who could change their shape when they were hard pressed.[[cite:pw-knt-mj]]",
     "He was the sixth of the six warriors Arthur sent with Culhwch to find Olwen, chosen so that in a savage country he could cast a charm over them, so that none might see them while they saw everyone. At the fort of the giant Ysbaddaden, when the giant hurled his poisoned darts after Arthur’s men, it was Menw who caught the second of them and flung it straight back at him.[[cite:pw-cul-guest,g45-mj-culhwch]]",
     "## Into Ireland",
     "In the hunt of Twrch Trwyth, Menw went as a bird to Ireland and found the boar at Esgair Oerfel, and tried to snatch one of the treasures from his head, though the boar’s venom fell on him. When the chase came at last to the Severn, Menw rode into the river after the boar with Mabon son of Modron and Goreu son of Custennin.[[cite:g45-mj-culhwch,g45-wcd-menw]]",
     "The text that tells his deeds, Culhwch ac Olwen, is believed to be the earliest Arthurian tale of all, and it is one of the earliest prose texts in Welsh. It survives whole in the Red Book of Hergest and in part in the White Book of Rhydderch.[[cite:g44-bbc-culhwch,g44-bromwich-culhwch]]",
     "## A counsellor at Badon",
     "In the Dream of Rhonabwy, Rhonabwy, one of the men of Madog ap Maredudd of Powys, dreams of Arthur’s host gathered for the battle of Badon, and Menw is among the king’s counsellors there. In the dream Arthur plays gwyddbwyll with Owain son of Urien while Arthur’s men and Owain’s ravens fight, until Arthur crushes the golden pieces to dust and there is peace. It is said that no one knows that dream without a book.[[cite:g45-mj-rhonabwy-b,g45-wcd-menw]]",
-    "## In the poems of the bards",
-    "Menw’s fame lasted. The Triads count him one of the Three Enchanters of the Island of Britain, who learnt his magic from Uthr Pendragon, and the poets kept his name: Cynddelw in the twelfth century, and after him Dafydd ap Gwilym and Iolo Goch.[[cite:g45-wcd-menw,pm-cynddelw-dwb]]",
 ], cy=[
     "## Mab y Tair Gwaedd",
     "Trosodd John Rhŷs ei enw llawn, Menw fab Teirgwaedd, yn ‘Bychan, mab Tair Gwaedd’. Mae’r Trioedd yn ei gyfrif yn un o dri Marchog Lledrithiog llys Arthur, a allai newid eu llun pan fyddent mewn cyfyngder, ac mae chwedl Culhwch yn enwi ei fab Anynnog ymhlith gwŷr y llys hwnnw, y daeth Culhwch i’w geisio yng Nghelliwig yng Nghernyw.[[cite:g45-wcd-menw,pw-knt-mj,g44-bbc-culhwch]]",
-    "Mae trioedd marchogion Arthur yn enwi tri lledrithiwr yn ei lys: Menw fab Teirgwaedd, Trystan fab Tallwch ac Eiddilig Gor, a allai newid eu llun pan fyddent mewn cyfyngder.[[cite:pw-knt-mj]]",
     "Ef oedd y chweched o’r chwe rhyfelwr a anfonodd Arthur gyda Chulhwch i chwilio am Olwen, a ddewiswyd fel y gallai mewn gwlad wyllt fwrw hud drostynt, fel na welai neb hwy tra gwelent hwy bawb. Yng nghaer y cawr Ysbaddaden, pan daflodd y cawr ei bicellau gwenwynig ar ôl gwŷr Arthur, Menw a ddaliodd yr ail ohonynt a’i thaflu’n ôl ato.[[cite:pw-cul-guest,g45-mj-culhwch]]",
     "## I Iwerddon",
     "Yn helfa’r Twrch Trwyth, aeth Menw ar ffurf aderyn i Iwerddon a chael y twrch yn Esgair Oerfel, a cheisio cipio un o’r tlysau oddi ar ei ben, er i wenwyn y twrch syrthio arno. Pan ddaeth yr helfa o’r diwedd i Hafren, marchogodd Menw i’r afon ar ôl y twrch gyda Mabon fab Modron a Goreu fab Custennin.[[cite:g45-mj-culhwch,g45-wcd-menw]]",
     "Credir mai’r stori sy’n adrodd ei gampau, Culhwch ac Olwen, yw’r chwedl Arthuraidd gynharaf oll, ac mae’n un o’r testunau rhyddiaith cynharaf yn Gymraeg. Mae’n goroesi’n gyfan yn Llyfr Coch Hergest ac yn rhannol yn Llyfr Gwyn Rhydderch.[[cite:g44-bbc-culhwch,g44-bromwich-culhwch]]",
     "## Cynghorwr ym Maddon",
     "Ym Mreuddwyd Rhonabwy mae Rhonabwy, un o wŷr Madog ap Maredudd o Bowys, yn breuddwydio am lu Arthur wedi ymgasglu i frwydr Baddon, ac mae Menw ymhlith cynghorwyr y brenin yno. Yn y breuddwyd mae Arthur yn chwarae gwyddbwyll ag Owain fab Urien tra bo gwŷr Arthur a brain Owain yn ymladd, nes i Arthur wasgu’r werin aur yn llwch a daw heddwch. Dywedir na ŵyr neb y breuddwyd hwnnw heb lyfr.[[cite:g45-mj-rhonabwy-b,g45-wcd-menw]]",
-    "## Yng ngherddi’r beirdd",
-    "Parhaodd enwogrwydd Menw. Mae’r Trioedd yn ei gyfrif yn un o Dri Lledrithiog Ynys Prydain, a ddysgodd ei hud gan Uthr Pendragon, a chadwodd y beirdd ei enw: Cynddelw yn y ddeuddegfed ganrif, ac ar ei ôl Dafydd ap Gwilym ac Iolo Goch.[[cite:g45-wcd-menw,pm-cynddelw-dwb]]",
 ])
 
 GROW["onbrawst"] = dict(en=[
@@ -244,7 +238,7 @@ GROW["onbrawst"] = dict(en=[
     "After a long reign Meurig was followed by Onbrawst’s grandson, Morgan Mwynfawr, the son of Athrwys. Morgan held lands in Gower, Glywysing and Gwent, and his realm reached beyond the Wye into part of Ergyng, the land of his grandmother’s father, and westward as far as the Tywi.[[cite:g45-wcd-morgan,ps-morgan-mwynfawr,g45-wcd-meurig]]",
     "The old kingdom of Glamorgan, Morgannwg, which took in both Glywysing and Gwent, probably took its name from Morgan. So the grandson of Onbrawst may have given his name to a whole county of Wales.[[cite:ps-morgan-mwynfawr]]",
     "## Her father’s land",
-    "Gwrgan Fawr, whom the Book of Llandaf calls Gurcantus Magnus, was the last king of Ergyng, in south Herefordshire. Long before him Pebiau, the grandfather of Saint Dyfrig, had ruled there.[[cite:g45-wcd-gwrgan,ps-morgan-mwynfawr,g28-dyfrig-life]]",
+    "Gwrgan Fawr, whom the Book of Llandaf calls Gurcantus Magnus, was the last king of the old line of Ergyng, in south Herefordshire. Long before him Pebiau, the grandfather of Saint Dyfrig, had ruled there.[[cite:g45-wcd-gwrgan,ps-morgan-mwynfawr,g28-dyfrig-life]]",
     "Dyfrig, the saint of Ergyng, was the teacher of Teilo and of Samson. Worn by illness and old age, he went to Enlli to live as a hermit, and there he was buried. His feast is 14 November.[[cite:g38-life-dubricius,ps-dyfrig,g28-dyfrig-life]]",
     "## The Book of Llandaf",
     "The book that keeps her name was written at Llandaf between about 1120 and 1140, in the time of Bishop Urban, who spent his days contending with the bishops of Hereford and St Davids and gathered old charters to rest his claims on. It holds the Life of Dyfrig, the earliest of his Lives, and many ancient charters whose bounds are written in the old British tongue, and it is kept today in the National Library of Wales. A catalogue of the 1650s describes Teilo’s picture in brass on its lid.[[cite:llandav-nlw,g07-evans-llandav,ps-dyfrig,g04-evans-llandav-pref]]",
@@ -256,7 +250,7 @@ GROW["onbrawst"] = dict(en=[
     "Wedi teyrnasiad hir dilynwyd Meurig gan ŵyr Onbrawst, Morgan Mwynfawr, mab Athrwys. Roedd gan Forgan diroedd yng Ngŵyr, Glywysing a Gwent, ac ymestynnai ei deyrnas dros Wy i ran o Ergyng, gwlad tad ei nain, a thua’r gorllewin hyd at Dywi.[[cite:g45-wcd-morgan,ps-morgan-mwynfawr,g45-wcd-meurig]]",
     "Mae’n debyg mai o Forgan y cafodd hen deyrnas Morgannwg, a gynhwysai Glywysing a Gwent ill dwy, ei henw. Felly efallai mai ŵyr Onbrawst a roes ei enw i sir gyfan yng Nghymru.[[cite:ps-morgan-mwynfawr]]",
     "## Gwlad ei thad",
-    "Gwrgan Fawr, a eilw Llyfr Llandaf yn Gurcantus Magnus, oedd brenin olaf Ergyng, yn ne swydd Henffordd. Ymhell o’i flaen ef bu Pebiau, taid Sant Dyfrig, yn teyrnasu yno.[[cite:g45-wcd-gwrgan,ps-morgan-mwynfawr,g28-dyfrig-life]]",
+    "Gwrgan Fawr, a eilw Llyfr Llandaf yn Gurcantus Magnus, oedd brenin olaf hen linach Ergyng, yn ne swydd Henffordd. Ymhell o’i flaen ef bu Pebiau, taid Sant Dyfrig, yn teyrnasu yno.[[cite:g45-wcd-gwrgan,ps-morgan-mwynfawr,g28-dyfrig-life]]",
     "Dyfrig, sant Ergyng, oedd athro Teilo a Samson. Wedi’i lethu gan wendid a henaint, aeth i Enlli i fyw fel meudwy, ac yno y claddwyd ef. Ei ŵyl yw 14 Tachwedd.[[cite:g38-life-dubricius,ps-dyfrig,g28-dyfrig-life]]",
     "## Llyfr Llandaf",
     "Ysgrifennwyd y llyfr sy’n cadw ei henw yn Llandaf rhwng tua 1120 a 1140, yn amser yr Esgob Urban, a dreuliodd ei ddyddiau’n ymryson ag esgobion Henffordd a Thyddewi ac a gasglodd hen siarteri i seilio’i hawliau arnynt. Mae’n cynnwys Buchedd Dyfrig, y gynharaf o’i Fucheddau, a llawer o hen siarteri y mae eu ffiniau wedi’u hysgrifennu yn yr hen iaith Frythoneg, ac fe’i cedwir heddiw yn Llyfrgell Genedlaethol Cymru. Mae catalog o’r 1650au yn disgrifio llun Teilo mewn pres ar ei glawr.[[cite:llandav-nlw,g07-evans-llandav,ps-dyfrig,g04-evans-llandav-pref]]",
@@ -287,7 +281,7 @@ GROW["eilian"] = dict(en=[
     "Mae Eglwys Sant Eilian yn Llaneilian yn un o eglwysi mwyaf diddorol Môn. Yn y fynwent saif capel Sant Eilian, o tua dechrau’r bymthegfed ganrif, wedi’i gysylltu â’r gangell gan dramwyfa o 1614, ac ynddo mae sail dderw ei greirfa o hyd. Mae’r eglwys yn cadw ei chroglen o’r bymthegfed ganrif a Chyff Eilian, y gist elusen ddyddiedig 1667.[[cite:g45-lbs-elian]]",
     "## Llys Cadwallon",
     "Yn y plwyf mae Llys Caswallon, ar Fynydd Eilian ychydig i’r de-ddwyrain o’r eglwys, a enwyd mae’n debyg ar ôl Cadwallon Lawhir, y brenin a groesawodd Eilian. Sonia traddodiad o hyd am ei barch mawr at y sant, ac am y tiroedd a’r hawl nawdd a roddodd i’w eglwys.[[cite:g45-wcd-cadwallon,g45-lbs-elian]]",
-    "Roedd Cadwallon Lawhir yn fab i Einion Yrth ac yn ŵyr i Cunedda, ac yn dad i Faelgwn Gwynedd. Iddo ef y daeth y gwaith o ennill y rhan fwyaf o Fôn oddi ar y Gwyddyl, ac ym mrwydr fawr Cerrig y Gwyddyl clymodd ei osgordd hualau eu meirch wrth eu traed eu hunain, fel bod y Trioedd yn eu cyfrif yn un o Dair Gosgordd Hualog Ynys Prydain. Dywedodd y bardd Iolo Goch y gallai estyn carreg o’r llawr i ladd brân heb blygu ei gefn.[[cite:g45-wcd-cadwallon,ps-maelgwn]]",
+    "Roedd Cadwallon Lawhir yn fab i Einion Yrth ac yn ŵyr i Gunedda, ac yn dad i Faelgwn Gwynedd. Iddo ef y daeth y gwaith o ennill y rhan fwyaf o Fôn oddi ar y Gwyddyl, ac ym mrwydr fawr Cerrig y Gwyddyl clymodd ei osgordd hualau eu meirch wrth eu traed eu hunain, fel bod y Trioedd yn eu cyfrif yn un o Dair Gosgordd Hualog Ynys Prydain. Dywedodd y bardd Iolo Goch y gallai estyn carreg o’r llawr i ladd brân heb blygu ei gefn.[[cite:g45-wcd-cadwallon,ps-maelgwn]]",
     "## Mynydd Eilian",
     "Islaw Mynydd Eilian, ger yr eglwys, mae Porth Eilian a Phwynt y Leinws, y darllenwyd ei enw fel Pwynt Elianus, gydag Afon Eilian a Chors Eilian gerllaw: mae enw’r sant wedi’i ysgrifennu ar hyd glannau gogleddol Môn.[[cite:g45-lbs-elian]]",
 ])

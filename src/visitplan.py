@@ -282,12 +282,18 @@ WINTER_SHUT = {"castellhenllys": [1, 2], "tretower": [1, 2], "cricieth": [1, 2, 
 WEEK_SHUT = {"margam": [1, 2, 4, 5], "swansea-museum": [1], "national-museum-cardiff": [1], "rhondda-heritage-park": [0, 1]}
 
 
+# Places open only in some months (1 = January), from the same official pages as HOURS above: the planner's winter runs
+# November to February, so October and March need saying here (review list 4, no. 39, 22 Dec 2026). Margam Stones Museum:
+# April to September (Cadw); Penarth Fawr: 1 April to 30 September (Cadw).
+OPEN_MONTHS = {"margam": [4, 5, 6, 7, 8, 9], "penarth-fawr": [4, 5, 6, 7, 8, 9]}
+
+
 def hours(pid, who, entry):
     """(summer, winter) opening hours as (opens, last entry, closes), plus the winter closed weekdays where there are any,
     or None when the place has no set hours."""
     h = _hours(pid, who, entry)
-    if h and (pid in WINTER_SHUT or pid in WEEK_SHUT):   # [2] winter closed weekdays, [3] closed weekdays all year (visitplan.js)
-        return h + (WINTER_SHUT.get(pid, []), WEEK_SHUT.get(pid, []))
+    if h and (pid in WINTER_SHUT or pid in WEEK_SHUT or pid in OPEN_MONTHS):   # [2] winter closed weekdays, [3] closed weekdays all year, [4] open months (visitplan.js)
+        return h + (WINTER_SHUT.get(pid, []), WEEK_SHUT.get(pid, []), OPEN_MONTHS.get(pid, []))
     return h
 
 

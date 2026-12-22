@@ -130,7 +130,7 @@ ADD["person:caw-o-brydyn"] = dict(
         "choir at Llangennydd in Gower, and his son Ffili had a church near his father’s at Rhos Ffili, now Rhosili, and "
         "then went into Cornwall, where Philleigh church is under his patronage.[[cite:sp-ffili-cenydd,sp-ffili-lbs]]",
         "Gwynog’s chief church is Llanwnog, at the foot of Allt Wnog near Caersws, an old Roman town where three rivers "
-        "join to form the Severn; the church stands on the slope facing the sun, and glass of the fifteenth century there "
+        "meet; the church stands on the slope facing the sun, and glass of the fifteenth century there "
         "shows him as a bishop, with the words ‘Sancte Guinoce’. His uncle Gwrhai has Penstrowed, so uncle and nephew are "
         "both remembered in the upper valley of the Severn.[[cite:sp-gwynog-lbs]]",
         "He is probably the Genocus of the Latin Life of Finnian of Clonard. Finnian came to Llancarfan, was greeted by "
@@ -166,8 +166,8 @@ ADD["person:caw-o-brydyn"] = dict(
         "Maidoc neu Aidan, a Dolgan.[[cite:f21b-lbs-gildas]] Dywed Llawysgrifau Iolo i Genydd sefydlu eglwys a chôr yn "
         "Llangennydd ym Mro Gŵyr, ac roedd gan ei fab Ffili eglwys ger un ei dad yn Rhos Ffili, Rhosili heddiw, cyn mynd i "
         "Gernyw, lle mae eglwys Philleigh dan ei nawdd.[[cite:sp-ffili-cenydd,sp-ffili-lbs]]",
-        "Prif eglwys Gwynog yw Llanwnog, wrth droed Allt Wnog ger Caersŵs, hen dref Rufeinig lle mae tair afon yn uno i "
-        "ffurfio Hafren; saif yr eglwys ar y llethr sy’n wynebu’r haul, ac mae gwydr o’r bymthegfed ganrif yno yn ei "
+        "Prif eglwys Gwynog yw Llanwnog, wrth droed Allt Wnog ger Caersŵs, hen dref Rufeinig lle mae tair afon yn cwrdd; "
+        "saif yr eglwys ar y llethr sy’n wynebu’r haul, ac mae gwydr o’r bymthegfed ganrif yno yn ei "
         "ddangos fel esgob, gyda’r geiriau ‘Sancte Guinoce’. Mae Penystrywaid gan ei ewythr Gwrhai, felly cofir ewythr a "
         "nai ill dau yn nyffryn uchaf Hafren.[[cite:sp-gwynog-lbs]]",
         "Mae’n debyg mai ef yw Genocus Buchedd Ladin Finnian o Clonard. Daeth Finnian i Lancarfan, cafodd groeso gan Gildas "
@@ -208,7 +208,7 @@ ADD["person:dunod-fawr"] = dict(
         "## Bangor on the Dee",
         "The Lives of the British Saints, following the Latin Life of Deiniol, say that Pabo’s family, having lost their "
         "lands in North Britain, were given lands in Wales by Cyngen ap Cadell, king of Powys, and that Dunod founded "
-        "the monastery of Bangor Is-coed on the Dee. Late documents of Glamorgan make his three sons disciples of Cadog "
+        "the monastery of Bangor Is-coed. Late documents of Glamorgan make his three sons disciples of Cadog "
         "at Llancarfan.[[cite:g63-lbs-deiniol]]",
         "Bangor Is-coed became one of the great houses of the Britons. When Augustine came from Rome, seven British "
         "bishops and many learned men went to meet him, above all from Bangor on the Dee under its abbot, whom Bede calls "
@@ -221,8 +221,7 @@ ADD["person:dunod-fawr"] = dict(
         "The family of Pabo reached into the royal houses of Wales. Dunod’s brother Sawyl was the father of Saint Asa, "
         "or Asaph, and a daughter of Sawyl was the wife of Maelgwn Gwynedd.[[cite:g64-wcd-sawyl]] Their sister Arddun "
         "Benasgell married Brochwel Ysgithrog of Powys, and Pabo himself is commemorated as the saint of Llanbabo on "
-        "9 November.[[cite:g64-wcd-pabo]] The Welsh Annals record under 584 ‘the burial of Daniel of the Bangors’, "
-        "and under 595 the death of king Dunod son of Pabo.[[cite:g28-ac]]",
+        "9 November.[[cite:g64-wcd-pabo]] The Welsh Annals record under 584 ‘the burial of Daniel of the Bangors’.[[cite:g28-ac]]",
         "So from one king of the North came the patrons of Bangor and Llanelwy and the wives of the kings of Gwynedd "
         "and Powys, and the name of Dunod, who would not retreat, lives on in the churches of Wales."
         "[[cite:g64-wcd-pabo,g64-wcd-sawyl,ps-deiniol]]",
@@ -262,7 +261,7 @@ ADD["person:dunod-fawr"] = dict(
         "Estynnodd teulu Pabo i dai brenhinol Cymru. Sawyl, brawd Dunod, oedd tad Sant Asa, neu Asaff, ac roedd merch i "
         "Sawyl yn wraig i Faelgwn Gwynedd.[[cite:g64-wcd-sawyl]] Priododd eu chwaer Arddun Benasgell â Brochwel Ysgithrog "
         "o Bowys, a choffeir Pabo ei hun yn sant Llanbabo ar 9 Tachwedd.[[cite:g64-wcd-pabo]] Mae Annales Cambriae yn "
-        "cofnodi dan 584 ‘claddu Daniel y Bangorau’, a than 595 farw’r brenin Dunod fab Pabo.[[cite:g28-ac]]",
+        "cofnodi dan 584 ‘claddu Daniel y Bangorau’.[[cite:g28-ac]]",
         "Felly o un brenin o’r Gogledd y daeth nawddsaint Bangor a Llanelwy a gwragedd brenhinoedd Gwynedd a Phowys, ac "
         "mae enw Dunod, na chiliai, yn byw o hyd yn eglwysi Cymru."
         "[[cite:g64-wcd-pabo,g64-wcd-sawyl,ps-deiniol]]",
@@ -606,7 +605,7 @@ ADD["person:pedrog"] = dict(
         "[[cite:f34a-lewis-llanbedrog]]",
         "Lewis wrote that the church was dedicated to Saint Pedroc, son of Clement, Prince of Cornwall. It was a small, "
         "neat building, thoroughly repaired in 1827, with fragments of ancient stained glass in some of its windows."
-        "[[cite:f34a-lewis-llanbedrog]] Cadw lists it today for its medieval screen and glass, and it still bears the "
+        "[[cite:f34a-lewis-llanbedrog]] It still bears the "
         "name of the prince’s son who crossed the sea to Padstow and Bodmin.[[cite:g45-cadw-llanbedrog]]",
     ],
     cy=[
@@ -645,7 +644,7 @@ ADD["person:pedrog"] = dict(
         "[[cite:f34a-lewis-llanbedrog]]",
         "Ysgrifennodd Lewis fod yr eglwys wedi’i chysegru i Sant Pedrog, mab Clement, Tywysog Cernyw. Adeilad bach, twt "
         "ydoedd, a atgyweiriwyd yn llwyr yn 1827, gyda darnau o hen wydr lliw yn rhai o’i ffenestri."
-        "[[cite:f34a-lewis-llanbedrog]] Mae Cadw yn ei rhestru heddiw am ei chancell-sgrin a’i gwydr canoloesol, ac mae’n dal "
+        "[[cite:f34a-lewis-llanbedrog]] Mae’n dal "
         "i ddwyn enw mab y tywysog a groesodd y môr i Padstow a Bodmin.[[cite:g45-cadw-llanbedrog]]",
     ],
 )

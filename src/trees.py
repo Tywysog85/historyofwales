@@ -124,7 +124,7 @@ DEHEUBARTH = T("Cadell ap Rhodri", "d. 909", ("King of Seisyllwg", "Brenin Seisy
       T("Rhys ap Tewdwr", "d. 1093", ("King of Deheubarth", "Brenin Deheubarth"),
         ("Fought beside Gruffudd ap Cynan at Mynydd Carn in 1081. He fell near Brecon in 1093, the last to be called king of Deheubarth.",
          "Ymladdodd ochr yn ochr â Gruffudd ap Cynan ym Mynydd Carn yn 1081. Syrthiodd ger Aberhonddu yn 1093, yr olaf i’w alw’n frenin Deheubarth."), crown=True, kids=[
-       T("Nest ferch Rhys", "c. 1085–c. 1136", note=("Called ‘the Helen of Wales’. Her children were forebears of the FitzGeralds of Ireland and of Gerallt Gymro.",
+       T("Nest ferch Rhys", "c. 1085–after 1136", note=("Called ‘the Helen of Wales’. Her children were forebears of the FitzGeralds of Ireland and of Gerallt Gymro.",
                                                       "Fe’i gelwid yn ‘Helen Cymru’. Roedd ei phlant yn gyndeidiau i’r FitzGeraldiaid yn Iwerddon ac i Erallt Gymro."), link=P("nest"), kids=[
         T("Angharad ferch Nest", note=("Married William de Barri of Manorbier.", "Priododd William de Barri o Faenorbŷr."), kids=[
          T("Gerallt Gymro", "c. 1146–1223", ("Scholar and churchman", "Ysgolhaig ac eglwyswr"),
@@ -279,7 +279,7 @@ COELING = T("Coel Hen", "fl. c. 400", ("Forefather of the Men of the North", "Cy
    T("Lleënog", kids=[
     T("Gwallog ap Lleënog", "fl. late 6th century", ("King, probably of Elfed", "Brenin, Elfed yn ôl pob tebyg"), ("Fought beside Urien at Lindisfarne and was praised by Taliesin.", "Ymladdodd ochr yn ochr ag Urien yn Lindisfarne ac fe’i canmolwyd gan Daliesin."), P("gwallog"), crown=True)])]),
   T("Mar ap Ceneu", kids=[
-   T("Arthwys ap Mar", kids=[
+   T("Arthwys ap Mar", "fl. c. 500", ("King in the North", "Brenin yn y Gogledd"), ("Forefather of four royal lines in Bonedd Gwŷr y Gogledd.", "Cyndad pedair llinach frenhinol ym Monedd Gwŷr y Gogledd."), P("arthwys-ap-mar"), crown=True, kids=[
     T("Pabo Post Prydain", "fl. early 6th century", ("King, Pillar of Britain", "Brenin, Post Prydain"), ("Ended his days at Llanbabo in Môn, where his crowned figure is carved in stone.", "Diweddodd ei ddyddiau yn Llanbabo ym Môn, lle mae ei ddelw goronog wedi’i cherfio mewn carreg."), P("pabo-post-prydain"), crown=True, kids=[
      T("Dunod Fawr", "d. 595", ("King in the North", "Brenin yn y Gogledd"), ("One of the Three Pillars of Battle of the Island of Britain.", "Un o Dri Phost Cad Ynys Prydain."), P("dunod-fawr"), crown=True, kids=[
       T("Deiniol", "d. c. 584", ("Saint, first bishop of Bangor", "Sant, esgob cyntaf Bangor"), ("Founded the church of Bangor in Gwynedd.", "Sefydlodd eglwys Bangor yng Ngwynedd."), P("deiniol"))])]),

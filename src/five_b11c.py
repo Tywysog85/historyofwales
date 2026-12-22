@@ -1160,7 +1160,7 @@ ADD["person:dafydd-elis-thomas"] = dict(
         "gyhoeddus yn edrych i lawr ar yr aelodau.[[cite:f11c-senedd-landmark]] Dewiswyd llechi Cymru, dur Prydain a "
         "chedrwydd coch y Gorllewin ar ei gyfer, ac mae twndis mawr uwchben y Siambr yn tynnu golau dydd ac awyr iach "
         "i mewn.[[cite:f11c-senedd-landmark]]",
-        "Fe’i codwyd i bara ac i wastraffu ychydig. Mae waliau gwydr, arwynebau disglair a’r twndis drych yn lleihau’r "
+        "Fe’i codwyd i bara ac i wastraffu cyn lleied â phosibl. Mae waliau gwydr, arwynebau disglair a’r twndis drych yn lleihau’r "
         "angen am olau trydan, tra bo pwmp gwres o’r ddaear, boeler biomas a phwysau’r concrit a’r llechi yn cadw’r "
         "tymheredd yn gyson. Mae ffenestri sy’n agor ohonynt eu hunain a chwfl sy’n troi ar y to yn gadael i’r awyr "
         "symud drwyddo, a chesglir y glaw sy’n disgyn ar y to i lanhau ac i’r toiledau, fel bod y senedd gyfan, mewn mis "
@@ -1489,15 +1489,14 @@ _c("f11c-hek-edgar", ("Hektoen International", "Hektoen International"),
 ADD["person:edgar-evans"] = dict(
     en=[
         "## The Bay He Came From",
-        "The memorials stretch from Portsmouth to the ice, but the story begins on the cliffs of Gower. Edgar Evans "
-        "was born at Fernhill Top Cottage in Middleton, above Rhossili, the eldest of the four children of Charles Evans, "
-        "a mariner, and his wife Sarah, born a Beynon.[[cite:f11c-dwb-edgar]]",
+        "The memorials stretch from Portsmouth to the ice, but the story begins on the cliffs of Gower. His birthplace "
+        "was Fernhill Top Cottage in Middleton, above Rhossili, and he was the eldest of the four children of Charles Evans "
+        "and his wife Sarah, born a Beynon.[[cite:f11c-dwb-edgar]]",
         "It is a place of sea and sky. Below the village the great beach of Rhossili runs north, with the hillforts of "
         "the Iron Age above it, and out to the west lies Worm’s Head, about a mile long, whose name comes from the Old "
-        "English word for a dragon. In the old church of St Mary at Rhossili hangs the memorial to the boy from "
-        "Middleton who went to the Pole.[[cite:g08-bbc-wormswalk]]",
+        "English word for a dragon.[[cite:g08-bbc-wormswalk]]",
         "## Swansea and the Sea",
-        "When the family moved to Swansea, Edgar went to St Helen’s Boys School until he was thirteen. Then he went to "
+        "After his schooldays in Swansea he went to "
         "work, for a short while at the Castle Hotel and at the Swansea post office.[[cite:f11c-dwb-edgar]] But a "
         "mariner’s son wanted more than a hotel and a sorting office could give him. In 1891, at the age of fifteen, he "
         "ran away to join the Royal Navy, and the sea became his life.[[cite:f11c-dwb-edgar]]",
@@ -1532,15 +1531,14 @@ ADD["person:edgar-evans"] = dict(
     ],
     cy=[
         "## Y bae y daeth ohono",
-        "Mae’r cofebion yn ymestyn o Portsmouth i’r iâ, ond ar glogwyni Gŵyr y mae’r hanes yn dechrau. Ganwyd Edgar Evans "
-        "ym Mwthyn Fernhill Top yn Middleton, uwchben Rhosili, yr hynaf o bedwar plentyn Charles Evans, morwr, a’i wraig "
+        "Mae’r cofebion yn ymestyn o Portsmouth i’r iâ, ond ar glogwyni Gŵyr y mae’r hanes yn dechrau. Ei fan geni "
+        "oedd Bwthyn Fernhill Top yn Middleton, uwchben Rhosili, ac ef oedd yr hynaf o bedwar plentyn Charles Evans a’i wraig "
         "Sarah, Beynon o’i geni.[[cite:f11c-dwb-edgar]]",
         "Lle o fôr ac awyr ydyw. Islaw’r pentref mae traeth mawr Rhosili’n rhedeg tua’r gogledd, â bryngaerau Oes yr Haearn "
         "uwch ei ben, ac allan i’r gorllewin gorwedd Pen Pyrod, tua milltir o hyd, y daw ei enw Saesneg o’r hen air Saesneg "
-        "am ddraig. Yn hen eglwys y Santes Fair yn Rhosili mae’r gofeb i’r bachgen o Middleton a aeth i’r "
-        "Pegwn.[[cite:g08-bbc-wormswalk]]",
+        "am ddraig.[[cite:g08-bbc-wormswalk]]",
         "## Abertawe a’r môr",
-        "Pan symudodd y teulu i Abertawe, aeth Edgar i Ysgol Fechgyn St Helen hyd nes oedd yn dair ar ddeg. Yna aeth i "
+        "Wedi ei ddyddiau ysgol yn Abertawe aeth i "
         "weithio, am gyfnod byr yng Ngwesty’r Castell ac yn swyddfa bost Abertawe.[[cite:f11c-dwb-edgar]] Ond roedd mab "
         "morwr eisiau mwy nag y gallai gwesty a swyddfa ddidoli ei roi iddo. Yn 1891, yn bymtheg oed, rhedodd ymaith i "
         "ymuno â’r Llynges Frenhinol, a daeth y môr yn fywyd iddo.[[cite:f11c-dwb-edgar]]",

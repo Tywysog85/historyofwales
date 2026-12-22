@@ -71,7 +71,7 @@ ADD["person:prydydd-y-moch"] = dict(
         "poets sang the day. Cynddelw said that there fell of Llywelyn’s foes ‘seven times the number of the stars’. Prydydd "
         "y Moch, with what Lloyd calls poetical exaggeration, said that ‘at ten he was the bold darling of fortune — the "
         "terrible Llywelyn’.[[cite:f19c-lloyd2-poets]]",
-        "More fights followed. Llywelyn’s poet tells of the crossing of the Menai at Porthaethwy, where the riders took their "
+        "More fights followed. Llywelyn’s poet tells of the crossing of the Menai Strait, where the riders took their "
         "horses over the sounding surge as they swam, and there was a fight at Coedaneu, in the heart of Anglesey. Lloyd "
         "adds that the story of these deeds, though certainly a stirring one, can only be told in the barest outline.[[cite:f19c-lloyd2-poets]]",
         "## Elegies for the House of Gwynedd",
@@ -358,7 +358,7 @@ ADD["person:christmas-evans"] = dict(
         "llethol, y ddwy bregeth gyntaf yn drwm, a’r dyrfa fel petai hanner ynghwsg.[[cite:f19c-cross-cevans]]",
         "Yna cododd Christmas Evans. Cyn iddo siarad pymtheg munud roedd ugeiniau o bobl ar eu traed, rhai’n wylo, rhai’n "
         "moli, rhai’n curo dwylo mewn llawenydd. Drwy’r noson honno a thrwy’r nos clywyd sŵn gorfoledd a gweddi ar bob llaw. "
-        "O’r gymanfa honno ymlaen, barn y Bywgraffiadur yw mai ef efallai oedd y pregethwr mwyaf poblogaidd o holl "
+        "O’r gymanfa honno ymlaen, barn y Bywgraffiadur yw mai ef efallai oedd y pregethwr mwyaf poblogaidd o’r holl "
         "Fedyddwyr.[[cite:f19c-cross-cevans,f19c-dwb-cevans]]",
         "## Y dyn ymysg y beddau",
         "Lle bynnag y deuai yn y de wedi hynny, heidiai’r bobl wrth y miloedd i glywed ‘dyn unllygeidiog Môn’. Mewn un "

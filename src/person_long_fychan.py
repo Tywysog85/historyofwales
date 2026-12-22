@@ -224,7 +224,7 @@ LONG["llywelyn-ap-gruffudd-fychan"] = dict(
         "For the Cymry (the Welsh) an open table was a matter of honour. The poets measured a lord by his generosity, and a "
         "gentleman who kept such a house was a pillar of his whole district. That is the picture Adam leaves of Llywelyn: not a "
         "soldier or a rebel captain, but a generous and settled gentleman with everything to lose.[[cite:g46-usk-caeo,t2c-usk-1401]]",
-        "That is what makes the rest of his story so moving. When Owain’s rising came to the south, Llywelyn had a hall, lands, "
+        "When Owain’s rising came to the south, Llywelyn had a hall, lands, "
         "wine, sons and a good name. He put all of them in the scales for Owain, and he did not take them out again.[[cite:f20a-bradley-1401]]",
 
         "## Owain’s Rising Comes South",
@@ -472,7 +472,7 @@ LONG["llywelyn-ap-gruffudd-fychan"] = dict(
         "I’r Cymry roedd bwrdd agored yn fater o anrhydedd. Mesurai’r beirdd arglwydd wrth ei haelioni, ac roedd uchelwr a "
         "gadwai dŷ felly yn golofn i’w fro gyfan. Dyna’r darlun o Lywelyn a adawodd Adda: nid milwr na chapten gwrthryfel, ond "
         "uchelwr hael a sefydlog a chanddo bopeth i’w golli.[[cite:g46-usk-caeo,t2c-usk-1401]]",
-        "Dyna sy’n gwneud gweddill ei hanes mor deimladwy. Pan ddaeth gwrthryfel Owain i’r De, roedd gan Lywelyn neuadd, "
+        "Pan ddaeth gwrthryfel Owain i’r De, roedd gan Lywelyn neuadd, "
         "tiroedd, gwin, meibion ac enw da. Rhoddodd y cyfan yn y glorian dros Owain, ac ni thynnodd mohonynt yn ôl.[[cite:f20a-bradley-1401]]",
 
         "## Gwrthryfel Owain yn dod i’r De",

@@ -236,9 +236,9 @@ _laws("pb-laws-1485", "chapter XVII: Cambria Triumphans", (
     "gwaeddent, canmoliaeth haeddiannol i’r iarll."))
 _laws("pb-laws-1487", "chapter XVIII", (
     "Henry VII made his uncle Jasper duke of Bedford, and the earldom and palatinate of Pembroke passed to the Crown; in "
-    "1487, when Lord Lovell and Stafford raised a rebellion in the north, Rhys ap Thomas rode with five hundred horse to "
+    "1486, when Lord Lovell and Stafford raised a rebellion in the north, Rhys ap Thomas rode with five hundred horse to "
     "help the king, but before he came ‘peace had been restored by the politic leniency of Jasper Duke of Bedford’.",
-    "Gwnaeth Harri VII ei ewythr Siasbar yn ddug Bedford, ac aeth iarllaeth a phalatiniaeth Penfro i’r Goron; yn 1487, pan "
+    "Gwnaeth Harri VII ei ewythr Siasbar yn ddug Bedford, ac aeth iarllaeth a phalatiniaeth Penfro i’r Goron; yn 1486, pan "
     "gododd yr Arglwydd Lovell a Stafford wrthryfel yn y gogledd, marchogodd Rhys ap Tomas gyda phum cant o wŷr meirch i "
     "helpu’r brenin, ond cyn iddo gyrraedd roedd heddwch wedi’i adfer drwy dirionwch doeth Siasbar, dug Bedford."))
 

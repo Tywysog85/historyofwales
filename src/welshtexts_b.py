@@ -168,7 +168,7 @@ TEXTS = [
          sumCy="Cerdd broffwydol yn enw Taliesin, sy’n rhagweld mab coronog, gwaredwr, a llynges yn dod i Aberdaugleddau.",
          kept=("Peniarth 238, Mostyn 133, Llanstephan 41 and 136; printed in the Iolo Manuscripts, 1848",
                "Peniarth 238, Mostyn 133, Llansteffan 41 a 136; argraffwyd yn yr Iolo Manuscripts, 1848"), pic="g:person-owain-glyndwr"),
-    dict(id="duran", en="The death of Duran son of Arthur", cy="Marwnad Duran", date="Kept in a book of the fifteenth century", dateCy="Wedi’i chadw mewn llyfr o’r bymthegfed ganrif", era="saints",
+    dict(id="duran", en="The death of Duran son of Arthur", cy="Marwnad Duran", date="Kept in a book copied 1605–1618", dateCy="Wedi’i chadw mewn llyfr a gopïwyd 1605–1618", era="saints",
          sumEn="Three lines that Welsh tradition gives to Arthur himself, mourning his son Duran on the field of battle.",
          sumCy="Tair llinell y mae traddodiad Cymru yn eu rhoi i Arthur ei hun, yn galaru am ei fab Duran ar faes y gad.",
          kept=("Mostyn MS 131", "Llawysgrif Mostyn 131"), pic="story-arthur.html"),
@@ -279,11 +279,11 @@ PAGES["coronog"] = dict(pEn=[
     links=[("book-cwta-cyfarwydd.html", "Y Cwta Cyfarwydd, the book of prophecy", "Y Cwta Cyfarwydd, llyfr y daroganau"), ("story-iolo.html", "Iolo Morganwg", "Iolo Morganwg")])
 
 PAGES["duran"] = dict(pEn=[
-    "|| Kept in | Mostyn MS 131, page 770, fifteenth century",
+    "|| Kept in | Mostyn MS 131, page 770, copied 1605–1618",
     "|| Credited to | Arthur himself",
     "|| People | Arthur, his son Duran, and Sanddef Bryd Angel",
     "|| Form | a single englyn of three lines",
-    "Among the englynion of the old Welsh tradition there is a single stanza of three lines that the manuscript gives to Arthur. It is the lament of a father over his son. The fifteenth-century book that keeps it, Mostyn 131, notes simply at the end: Arthur.[[cite:wt-mj-duran,wt-rowland]]",
+    "Among the englynion of the old Welsh tradition there is a single stanza of three lines that the manuscript gives to Arthur. It is the lament of a father over his son. The book that keeps it, Mostyn 131, copied between 1605 and 1618, notes simply at the end: Arthur.[[cite:wt-mj-duran,wt-rowland]]",
     "!! duran-poem",
     "## The sons of Arthur",
     "Welsh tradition names several sons of Arthur, and every one of them dies young. Llacheu, the son praised in the Black Book of Carmarthen, fell in battle; Amr was buried beside the spring of Gamber in Ergyng, by a grave that Nennius says could never be measured the same twice. Duran is one more of them, slain in battle, with the crows gathering.",
@@ -292,11 +292,11 @@ PAGES["duran"] = dict(pEn=[
     "## Englynion of the stories",
     "Jenny Rowland, who edited all the old saga englynion, printed this stanza in her Early Welsh Saga Poetry. Like the stanzas of Llywarch Hen and Heledd, it is the voice of a character in a tale, spoken at the moment of grief, the kind of verse that the storytellers kept while the prose around it was told from memory.[[cite:wt-rowland]]",
 ], pCy=[
-    "|| Cedwir yn | Llawysgrif Mostyn 131, tudalen 770, y bymthegfed ganrif",
+    "|| Cedwir yn | Llawysgrif Mostyn 131, tudalen 770, a gopïwyd 1605–1618",
     "|| Priodolir i | Arthur ei hun",
     "|| Pobl | Arthur, ei fab Duran, a Sanddef Bryd Angel",
     "|| Ffurf | englyn unigol o dair llinell",
-    "Ymhlith englynion yr hen draddodiad Cymreig mae un pennill o dair llinell y mae’r llawysgrif yn ei roi i Arthur. Galarnad tad dros ei fab ydyw. Mae’r llyfr o’r bymthegfed ganrif sy’n ei gadw, Mostyn 131, yn nodi’n syml ar y diwedd: Arthur.[[cite:wt-mj-duran,wt-rowland]]",
+    "Ymhlith englynion yr hen draddodiad Cymreig mae un pennill o dair llinell y mae’r llawysgrif yn ei roi i Arthur. Galarnad tad dros ei fab ydyw. Mae’r llyfr sy’n ei gadw, Mostyn 131, a gopïwyd rhwng 1605 a 1618, yn nodi’n syml ar y diwedd: Arthur.[[cite:wt-mj-duran,wt-rowland]]",
     "!! duran-poem",
     "## Meibion Arthur",
     "Mae traddodiad Cymru yn enwi sawl mab i Arthur, ac mae pob un ohonynt yn marw’n ifanc. Syrthiodd Llacheu, y mab a folir yn Llyfr Du Caerfyrddin, mewn brwydr; claddwyd Amr wrth ffynnon Gamber yn Ergyng, mewn bedd na ellid byth, medd Nennius, ei fesur yr un fath ddwywaith. Un arall ohonynt yw Duran, a laddwyd mewn brwydr, a’r brain yn ymgasglu.",

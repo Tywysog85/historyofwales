@@ -1,0 +1,57 @@
+# -*- coding: utf-8 -*-
+"""Question-and-answer sets, batch v23j (22 December 2026): Freddie Welsh, Saint Teilo and the Saints of North
+Pembrokeshire, in English and Cymraeg. (Older sets for Teilo and the Saints of North Pembrokeshire, in faq_d22a.py
+and faq_d211.py, load first and win.)"""
+
+FAQ = {
+    "person-freddie-welsh.html": [
+        ("Why was he called Freddie Welsh?",
+         "He was born Frederick Hall Thomas in Pontypridd. When he began to box for money in America he took the surname Welsh, so that every crowd knew where he came from, and he carried the name of Wales into every ring he entered.",
+         "Pam y’i gelwid yn Freddie Welsh?",
+         "Fe’i ganed yn Frederick Hall Thomas ym Mhontypridd. Pan ddechreuodd focsio am arian yn America cymerodd y cyfenw Welsh, fel bod pob torf yn gwybod o ble y deuai, ac aeth ag enw Cymru i bob cylch y camodd iddo."),
+        ("When did Freddie Welsh become champion of the world?",
+         "On 7 July 1914, at Olympia in Kensington, London, he beat Willie Ritchie on points over twenty rounds to win the lightweight championship of the world. He held it for nearly three years, until Benny Leonard stopped him in New York on 28 May 1917.",
+         "Pryd y daeth Freddie Welsh yn bencampwr y byd?",
+         "Ar 7 Gorffennaf 1914, yn Olympia yn Kensington, Llundain, curodd Willie Ritchie ar bwyntiau dros ugain rownd i ennill pencampwriaeth pwysau ysgafn y byd. Daliodd hi am bron i dair blynedd, nes i Benny Leonard ei atal yn Efrog Newydd ar 28 Mai 1917."),
+        ("What was the Lonsdale Belt he won?",
+         "In 1909 he beat Johnny Summers for the lightweight championship of Britain and became the first holder of the gold challenge belt given by Lord Lonsdale. In 1912 he won a second belt against Hughie Mehegan and a third against Matt Wells.",
+         "Beth oedd y Gwregys Lonsdale a enillodd?",
+         "Yn 1909 curodd Johnny Summers am bencampwriaeth pwysau ysgafn Prydain a dod yn ddeiliad cyntaf y gwregys her aur a roddwyd gan yr Arglwydd Lonsdale. Yn 1912 enillodd ail wregys yn erbyn Hughie Mehegan a thrydydd yn erbyn Matt Wells."),
+        ("What did he do after boxing?",
+         "From 1917 to 1919 he was a captain in the United States Army, in charge of physical training for wounded soldiers at the Walter Reed Army Hospital. Then he ran a health farm, at Summit in New Jersey and at Bayside on Long Island, where champions such as Jack Dempsey and Jimmy Wilde trained.",
+         "Beth a wnaeth wedi bocsio?",
+         "O 1917 i 1919 bu’n gapten ym Myddin yr Unol Daleithiau, yng ngofal ymarfer corff milwyr clwyfedig yn Ysbyty’r Fyddin Walter Reed. Yna cadwodd fferm iechyd, yn Summit yn New Jersey ac yn Bayside ar Long Island, lle bu pencampwyr fel Jack Dempsey a Jimmy Wilde yn hyfforddi."),
+    ],
+    "person-teilo.html": [
+        ("Why was Teilo also called Eliud?",
+         "His Life in the Book of Llandaff says wise men named him Elios, the Greek word for the sun, because his learning shone like the sun. In everyday speech the name became Eliud, and then Teliau, the oldest written form, found in the Gospels of St Chad.",
+         "Pam y gelwid Teilo hefyd yn Eliud?",
+         "Dywed ei Fuchedd yn Llyfr Llandaf i ddoethion ei enwi’n Elios, gair Groeg am yr haul, am fod ei ddysg yn disgleirio fel yr haul. Mewn llafar bob dydd daeth yr enw’n Eliud, ac yna’n Teliau, y ffurf ysgrifenedig hynaf, a geir yn Efengylau Sant Chad."),
+        ("Why did Teilo go to Brittany?",
+         "About 547 the yellow plague swept Britain. Teilo led his monks and followers through Cornwall, where King Geraint made him his confessor, to his friend Samson at Dol. He stayed seven years and seven months and then brought his people home.",
+         "Pam yr aeth Teilo i Lydaw?",
+         "Tua 547 ysgubodd y Fad Felen drwy Brydain. Arweiniodd Teilo ei fynaich a’i ddilynwyr drwy Gernyw, lle gwnaeth y Brenin Geraint ef yn gyffeswr iddo, at ei gyfaill Samson yn Dol. Arhosodd saith mlynedd a saith mis ac yna dwyn ei bobl adref."),
+        ("How many churches carry Teilo’s name?",
+         "The Book of Llandaff lists thirty-seven Teilo churches in the lands of Carmarthen, Pembroke and Brecon, fourteen of them called Llandeilo. In Brittany he is the patron of Landeleau, Saint-Thélo and other parishes.",
+         "Sawl eglwys sy’n dwyn enw Teilo?",
+         "Mae Llyfr Llandaf yn rhestru dwy ar bymtheg ar hugain o eglwysi Teilo yn nhiroedd Caerfyrddin, Penfro a Brycheiniog, pedair ar ddeg ohonynt o’r enw Llandeilo. Yn Llydaw ef yw nawddsant Landeleau, Saint-Thélo a phlwyfi eraill."),
+        ("When is Saint Teilo’s day?",
+         "His feast falls on 9 February. His fair was long held at Llandeilo on 20 February, and the town now keeps the Two Saints Festival in the days before St David’s Day.",
+         "Pryd mae dydd Teilo Sant?",
+         "Mae ei ŵyl ar 9 Chwefror. Cynhelid ei ffair yn Llandeilo ar 20 Chwefror am amser hir, ac mae’r dref bellach yn cadw Gŵyl y Ddau Sant yn y dyddiau cyn Dydd Gŵyl Dewi."),
+    ],
+    "person-saints-of-north-pembrokeshire.html": [
+        ("Who was Saint Gwrw?",
+         "Gwrw is the holy woman whose name is in Eglwyswrw, Eglwys Wrw, the church of Gwrw, in Cemais. The Demetian Calendar keeps her feast on 21 October as Gŵyl Wrw Forwyn, the feast of Gwrw the Virgin.",
+         "Pwy oedd Santes Gwrw?",
+         "Gwrw yw’r santes y mae ei henw yn Eglwyswrw, Eglwys Wrw, eglwys Gwrw, yng Nghemais. Mae Calendr Dyfed yn cadw ei gŵyl ar 21 Hydref fel Gŵyl Wrw Forwyn, gŵyl Gwrw’r Forwyn."),
+        ("Who was Saint Edren?",
+         "Edren is the saint of St Edrins, Llanedrin, in Pebidiog. The Liber Communis of St Davids Cathedral names her church the church of Saint Edrina, and the farms of Carnedren Uchaf and Carnedren Isaf near St Davids keep her name.",
+         "Pwy oedd Santes Edren?",
+         "Edren yw santes Llanedrin ym Mhebidiog. Mae Liber Communis Eglwys Gadeiriol Tyddewi yn enwi ei heglwys yn eglwys Santes Edrina, ac mae ffermydd Carnedren Uchaf a Charnedren Isaf ger Tyddewi yn cadw ei henw."),
+        ("What happened to St Meugan’s chapel in Cemais?",
+         "It drew so many pilgrims that it was pulled down by order of the Privy Council in 1592. The order, sent out from Haverfordwest that July, commanded that not one stone be left upon another.",
+         "Beth a ddigwyddodd i gapel Sant Meugan yng Nghemais?",
+         "Tynnai gymaint o bererinion nes iddo gael ei dynnu i lawr ar orchymyn y Cyfrin Gyngor yn 1592. Gorchmynnai’r gorchymyn, a anfonwyd o Hwlffordd y mis Gorffennaf hwnnw, na adewid yr un garreg ar ben carreg arall."),
+    ],
+}

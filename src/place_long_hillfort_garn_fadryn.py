@@ -294,6 +294,7 @@ LONG["garn-fadryn"] = dict(
         "rock, and the princes of Gwynedd made it the sign of their rule. Garn Fadryn still stands over Llŷn, and its "
         "walls still carry the story of both.",
         "-> place-garn-boduan.html | Garn Boduan, the stone fort above Nefyn",
+        "-> place-tombs-and-stones-of-west-llyn.html | The tombs and standing stones of west Llŷn",
         "-> place-trerceiri.html | Tre’r Ceiri, the town of the fortresses on Yr Eifl",
         "-> place-castell-deudraeth.html | Castell Deudraeth, the castle of the sons of Cynan",
         "-> place-cantref-llyn.html | The cantref of Llŷn",
@@ -471,6 +472,7 @@ LONG["garn-fadryn"] = dict(
         "dwy fil o flynyddoedd edrychodd pobl y penrhyn i fyny at y graig hon, a gwnaeth tywysogion Gwynedd hi’n arwydd "
         "o’u rheolaeth. Mae Garn Fadryn yn dal i sefyll uwchben Llŷn, a’i muriau’n dal i gario stori’r ddau.",
         "-> place-garn-boduan.html | Garn Boduan, y gaer gerrig uwchben Nefyn",
+        "-> place-tombs-and-stones-of-west-llyn.html | Beddau a meini hirion gorllewin Llŷn",
         "-> place-trerceiri.html | Tre’r Ceiri, tref y caerau ar yr Eifl",
         "-> place-castell-deudraeth.html | Castell Deudraeth, castell meibion Cynan",
         "-> place-cantref-llyn.html | Cantref Llŷn",
