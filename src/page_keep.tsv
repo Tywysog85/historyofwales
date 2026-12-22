@@ -2583,7 +2583,7 @@ cy/pobl/ellis-wynne	2938	24	1	0	4	87	16	1
 cy/pobl/eluned-morgan	5799	23	1	0	1	385	17	1
 cy/pobl/emlyn-williams	4427	23	0	0	1	241	15	1
 cy/pobl/emrys-ap-iwan	5971	33	1	0	1	239	19	1
-cy/pobl/emrys-wledig	8226	41	1	0	4	219	80	1
+cy/pobl/emrys-wledig	8487	41	1	0	4	219	90	1
 cy/pobl/emyr-llydaw	4855	17	2	0	1	258	7	1
 cy/pobl/enid	5421	41	0	0	4	92	134	1
 cy/pobl/enzo-maccarinelli	5084	21	1	0	1	326	16	1
@@ -2662,7 +2662,7 @@ cy/pobl/gwallter-mechain	6382	27	0	0	3	312	18	1
 cy/pobl/gwen-john	5922	31	2	0	1	259	18	1
 cy/pobl/gwenallt	3032	20	0	0	1	134	15	1
 cy/pobl/gwenasedd	3324	15	0	0	1	161	13	1
-cy/pobl/gwenddolau	5155	32	0	0	5	154	60	1
+cy/pobl/gwenddolau	7728	35	0	0	5	288	60	1
 cy/pobl/gwendoline-margaret-davies	6777	37	0	0	1	387	18	1
 cy/pobl/gwenfaen	3306	16	0	0	1	150	13	1
 cy/pobl/gwenfrewi	4727	27	0	0	5	159	28	1
@@ -2676,10 +2676,10 @@ cy/pobl/gwerthefyr-fendigaid	3140	22	1	0	4	120	14	1
 cy/pobl/gwilym-davies	5168	27	3	0	7	243	16	1
 cy/pobl/gwilym-hiraethog	4928	28	0	0	4	219	15	1
 cy/pobl/gwladus-ddu	6119	32	4	0	10	253	21	1
-cy/pobl/gwladys	5104	32	0	0	3	139	79	1
+cy/pobl/gwladys	5365	32	0	0	3	139	89	1
 cy/pobl/gwrddelw	3460	14	1	0	1	149	13	1
 cy/pobl/gwrfoddw-hen	6583	34	1	0	10	175	64	1
-cy/pobl/gwrhyr	5131	28	0	0	13	140	62	1
+cy/pobl/gwrhyr	5369	28	0	0	13	140	72	1
 cy/pobl/gwrnerth	3941	14	2	0	1	160	12	1
 cy/pobl/gwrthefyr	4334	26	1	0	4	190	27	1
 cy/pobl/gwrtheyrn	7087	40	0	0	4	328	25	1
@@ -6070,7 +6070,7 @@ en/people/ellis-wynne	3119	24	1	0	4	87	16	1
 en/people/eluned-morgan	6045	23	1	0	1	385	17	1
 en/people/emlyn-williams	4517	23	0	0	1	241	15	1
 en/people/emrys-ap-iwan	6476	33	1	0	1	239	19	1
-en/people/emrys-wledig	9057	41	1	0	4	219	80	1
+en/people/emrys-wledig	9347	41	1	0	4	219	90	1
 en/people/emyr-llydaw	5229	17	2	0	1	258	7	1
 en/people/enid	5790	41	0	0	4	92	134	1
 en/people/enzo-maccarinelli	5110	21	1	0	1	326	16	1
@@ -6149,7 +6149,7 @@ en/people/gwallter-mechain	6963	27	0	0	3	312	18	1
 en/people/gwen-john	6105	31	2	0	1	259	18	1
 en/people/gwenallt	3202	20	0	0	1	134	15	1
 en/people/gwenasedd	3665	15	0	0	1	161	13	1
-en/people/gwenddolau	5643	32	0	0	5	154	60	1
+en/people/gwenddolau	8392	35	0	0	5	288	60	1
 en/people/gwendoline-margaret-davies	6904	37	0	0	1	387	18	1
 en/people/gwenfaen	3501	16	0	0	1	150	13	1
 en/people/gwenfrewi	4878	27	0	0	5	159	28	1
@@ -6163,10 +6163,10 @@ en/people/gwerthefyr-fendigaid	3495	22	1	0	4	120	14	1
 en/people/gwilym-davies	5483	27	3	0	7	243	16	1
 en/people/gwilym-hiraethog	5642	28	0	0	4	219	15	1
 en/people/gwladus-ddu	6645	32	4	0	10	253	21	1
-en/people/gwladys	5464	32	0	0	3	139	79	1
+en/people/gwladys	5754	32	0	0	3	139	89	1
 en/people/gwrddelw	3766	14	1	0	1	149	13	1
 en/people/gwrfoddw-hen	7273	34	2	0	10	172	64	1
-en/people/gwrhyr	5511	28	0	0	13	140	62	1
+en/people/gwrhyr	5783	28	0	0	13	140	72	1
 en/people/gwrnerth	4164	14	2	0	1	150	12	1
 en/people/gwrthefyr	4609	26	1	0	4	190	27	1
 en/people/gwrtheyrn	7511	40	0	0	4	328	25	1
