@@ -534,8 +534,8 @@ ADD["saints:ceredigion"] = dict(
         "O holl Fucheddau saint Cymru, ysgrifennwyd yr enwocaf gan un o feibion Ceredigion. Rhygyfarch oedd yr hynaf o "
         "bedwar mab Sulien, a dywedid mai ei dad oedd ei unig athro. Mae’n debyg ei fod yn offeiriad yn Nhyddewi. Mae i’w "
         "Fuchedd Ladin i Ddewi Sant, a ysgrifennwyd tua 1090, drigain ac wyth o benodau, a dynnodd, meddai, o "
-        "‘hen lawysgrifau’, a gafwyd yn bennaf yn Nhyddewi ei hun. Dywedir hefyd mai ef a luniodd gerdd fer Ladin, y "
-        "Galarnad.[[cite:k3-rhyg2-dwb]]",
+        "‘hen lawysgrifau’, a gafwyd yn bennaf yn Nhyddewi ei hun. Dywedir hefyd mai ef a luniodd gerdd fer Ladin, yr "
+        "Alarnad.[[cite:k3-rhyg2-dwb]]",
         "Bu Rhygyfarch farw yn ei drydedd flwyddyn a deugain, yn 1099. Magwyd ei fab, Sulien arall, gan glerigwyr Llanbadarn "
         "Fawr a daeth yn adnabyddus fel athro yno, fel bod dysg y tŷ wedi parhau i’r drydedd genhedlaeth.[[cite:k3-rhyg2-dwb]] "
         "Bu clas Padarn yn enwog er oes y saint, a pharhaodd ei fri hyd gyfnod y Normaniaid.[[cite:bk3-dwb-padarn]]",

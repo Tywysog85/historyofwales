@@ -8093,6 +8093,7 @@ def main():
     import mentions as MEN   # people and places named in a long read link to their pages (outside navigation review, Ifan 28 Nov 2026)
     MEN.setup(search_index(), pages)
     pages = {name: MEN.add(name, text, bi) for name, text in pages.items()}
+    MEN.PAGES.clear(); MEN._PAGE_TXT.clear()   # it kept a second copy of every page to the end of the build (memory, 22 Dec 2026)
     pages = {name: FORUM.news_box(name, text) for name, text in pages.items()}  # the latest YesCymru headlines on the Senedd and devolution pages (src/forum.py)
     if RP.MISSING:
         print("Reference pages: links left out because the page does not exist:", ", ".join(sorted(RP.MISSING)))
