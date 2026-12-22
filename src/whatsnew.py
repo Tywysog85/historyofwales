@@ -9,6 +9,8 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-22", "New Page: Steve Jones, Marathon Runner", "Tudalen Newydd: Steve Jones, Rhedwr Marathon", "A new page on Steve Jones, the boy from Hilltop in Ebbw Vale who broke the marathon world record in Chicago in 1984 in the first marathon he finished, won London, Chicago and New York, and won nine Welsh cross-country titles.", "Tudalen newydd am Steve Jones, y bachgen o Hilltop yng Nglynebwy a dorrodd record marathon y byd yn Chicago yn 1984 yn y marathon cyntaf iddo ei orffen, a enillodd Lundain, Chicago ac Efrog Newydd, ac a enillodd naw teitl traws gwlad Cymru.", "person-steve-jones-runner.html"),
+    ("2026-12-22", "New Page: Arthur Linton", "Tudalen Newydd: Arthur Linton", "The collier from Aberaman who was hailed in Paris as champion cyclist of the world and came home first in the 370-mile Bordeaux to Paris race of 1896.", "Y glöwr o Aberaman a gyfarchwyd ym Mharis yn bencampwr seiclo’r byd ac a ddaeth adref yn gyntaf yn ras 370 milltir Bordeaux i Baris yn 1896.", "person-arthur-linton.html"),
     ("2026-12-22", "Amlawdd Wledig, Grandfather of King Arthur", "Amlawdd Wledig, Taid y Brenin Arthur",
      "Amlawdd Wledig, father of Eigr in the Welsh Brut and pedigrees, whose daughters made Arthur cousin to Culhwch, Goreu and Saint Illtud and kinsman to a household of saints.",
      "Amlawdd Wledig, tad Eigr yn y Brut a’r achau Cymreig, y gwnaeth ei ferched Arthur yn gefnder i Gulhwch, Goreu a Sant Illtud ac yn berthynas i deulu o saint.",

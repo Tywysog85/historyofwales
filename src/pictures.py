@@ -1533,6 +1533,12 @@ EXTRA["Percy Jones 1914.png"] = ("Unknown photographer", "Public domain", "https
     "Percy Jones in 1914, the year he became world flyweight champion", "Percy Jones yn 1914, y flwyddyn y daeth yn bencampwr pwysau pry’r byd")
 PAGE["person-maurice-turnbull.html"] = "c:Cardiff, County Cricket at Sophia Gardens - geograph.org.uk - 7229076.jpg@50% 50%"
 PAGE["person-percy-jones.html"] = "c:Percy Jones 1914.png@50% 20%"
+EXTRA["Tredegar Clock and Former Town Hall - geograph.org.uk - 5487889.jpg"] = ("Chris Andrews", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+    "The town clock and old town hall in Tredegar, where Steve Jones was born in 1955", "Cloc y dref a’r hen neuadd yn Nhredegar, lle ganed Steve Jones yn 1955")
+EXTRA["Arthur Linton (vainqueur Bordeaux-Paris 1896).jpg"] = ("La Vie au Grand Air, 1898", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
+    "Arthur Linton, first home in the Bordeaux to Paris race of 1896", "Arthur Linton, y cyntaf adref yn ras Bordeaux i Baris 1896")
+PAGE["person-steve-jones-runner.html"] = "c:Tredegar Clock and Former Town Hall - geograph.org.uk - 5487889.jpg@50% 40%"
+PAGE["person-arthur-linton.html"] = "c:Arthur Linton (vainqueur Bordeaux-Paris 1896).jpg@50% 20%"
 PAGE["sport.html"] = "c:Cardiff Bay Rugby Codebreakers - geograph.org.uk - 8355595.jpg@50% 40%"
 PAGE["person-jay-harris.html"] = "g:buil-swansea-guildhall"
 PAGE["person-liam-williams.html"] = "g:place-tonypandy"
