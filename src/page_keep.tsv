@@ -2216,10 +2216,10 @@ cy/mabinogion/taliesin	5541	25	1	0	7	148	13	1
 cy/oesoedd/ancient	7636	42	0	0	6	284	54	1
 cy/oesoedd/britons	5609	66	0	0	7	19	104	1
 cy/oesoedd/glyndwr	16885	104	0	0	9	565	112	1
-cy/oesoedd/industrial	14716	218	0	0	6	132	257	1
+cy/oesoedd/industrial	14791	219	0	0	6	132	258	1
 cy/oesoedd/kings	5190	85	0	0	7	0	93	1
 cy/oesoedd/medieval	9005	105	0	0	10	9	260	1
-cy/oesoedd/modern	13466	240	0	0	7	9	278	1
+cy/oesoedd/modern	13549	241	0	0	7	9	279	1
 cy/oesoedd/revival	7137	113	0	0	4	0	129	1
 cy/oesoedd/roman	13894	80	1	0	5	459	75	1
 cy/oesoedd/saints	25579	374	0	0	7	0	388	1
@@ -2257,6 +2257,7 @@ cy/pobl/arianrhod	4365	33	0	0	5	105	70	1
 cy/pobl/arthgal	4403	29	0	0	2	171	47	1
 cy/pobl/arthmael	5782	31	0	0	1	190	15	1
 cy/pobl/arthur	9101	85	5	0	7	85	126	1
+cy/pobl/arthur-linton	7869	29	3	0	1	481	19	1
 cy/pobl/arthur-machen	4318	22	0	0	4	220	16	1
 cy/pobl/arthur-prince-of-wales	6931	28	6	0	4	341	18	1
 cy/pobl/arwystl	5516	27	0	0	1	225	16	1
@@ -3033,6 +3034,7 @@ cy/pobl/stanley-baker	2835	20	1	0	1	82	16	1
 cy/pobl/stepney-davies	5905	23	0	0	1	276	16	1
 cy/pobl/stereophonics	6437	30	0	0	7	468	15	1
 cy/pobl/steve-jones	3500	21	0	0	1	212	16	1
+cy/pobl/steve-jones-runner	5742	31	2	0	1	328	17	1
 cy/pobl/steve-robinson	4474	21	2	0	3	332	16	1
 cy/pobl/stinan	4982	27	1	0	1	160	14	1
 cy/pobl/stuart-burrows	7072	27	0	0	7	461	18	1
@@ -3903,7 +3905,7 @@ cy/trefi/tintern	6748	28	0	0	4	418	19	1
 cy/trefi/tongwynlais	4135	26	0	0	4	168	14	1
 cy/trefi/tonypandy	3953	27	0	0	4	157	15	1
 cy/trefi/trawsfynydd	8547	33	0	0	4	380	16	1
-cy/trefi/tredegar	3824	28	0	0	4	190	16	1
+cy/trefi/tredegar	3879	29	0	0	4	190	17	1
 cy/trefi/trefriw	6141	26	0	0	4	295	18	1
 cy/trefi/tregaron	3889	32	0	0	4	173	17	1
 cy/trefi/tregynon	3796	28	0	0	4	175	15	1
@@ -3955,10 +3957,10 @@ en/3d/sycharth	370	1	0	0	0	0	2	1
 en/ages/ancient	7702	42	0	0	6	292	54	1
 en/ages/britons	5939	66	0	0	7	19	104	1
 en/ages/glyndwr	18142	104	0	0	9	574	112	1
-en/ages/industrial	14943	218	0	0	6	132	257	1
+en/ages/industrial	15018	219	0	0	6	132	258	1
 en/ages/kings	5411	85	0	0	7	0	93	1
 en/ages/medieval	9429	105	0	0	10	9	260	1
-en/ages/modern	13424	240	0	0	7	9	278	1
+en/ages/modern	13508	241	0	0	7	9	279	1
 en/ages/revival	7361	113	0	0	4	9	129	1
 en/ages/roman	14441	80	1	0	5	459	75	1
 en/ages/saints	27625	374	0	0	7	0	388	1
@@ -5658,6 +5660,7 @@ en/people/arianrhod	4748	33	0	0	5	105	70	1
 en/people/arthgal	4684	29	0	0	2	171	47	1
 en/people/arthmael	6215	31	0	0	1	190	15	1
 en/people/arthur	9912	85	5	0	7	85	126	1
+en/people/arthur-linton	8080	29	3	0	1	481	19	1
 en/people/arthur-machen	4593	22	0	0	4	220	16	1
 en/people/arthur-prince-of-wales	7417	28	6	0	4	345	18	1
 en/people/arwystl	5970	27	0	0	1	225	16	1
@@ -6434,6 +6437,7 @@ en/people/stanley-baker	2875	20	1	0	1	82	16	1
 en/people/stepney-davies	6001	23	0	0	1	276	16	1
 en/people/stereophonics	6397	30	0	0	7	468	15	1
 en/people/steve-jones	3649	21	0	0	1	212	16	1
+en/people/steve-jones-runner	5740	31	2	0	1	328	17	1
 en/people/steve-robinson	4492	21	2	0	3	332	16	1
 en/people/stinan	5210	27	1	0	1	160	14	1
 en/people/stuart-burrows	7218	27	0	0	7	461	18	1
@@ -7824,7 +7828,7 @@ en/towns/tintern	7013	28	0	0	4	418	19	1
 en/towns/tongwynlais	4353	26	0	0	4	168	14	1
 en/towns/tonypandy	4033	27	0	0	4	157	15	1
 en/towns/trawsfynydd	8992	33	0	0	4	380	16	1
-en/towns/tredegar	3994	28	0	0	4	190	16	1
+en/towns/tredegar	4048	29	0	0	4	190	17	1
 en/towns/trefriw	6633	26	0	0	4	295	18	1
 en/towns/tregaron	4203	32	0	0	4	173	17	1
 en/towns/tregynon	4036	28	0	0	4	175	15	1
