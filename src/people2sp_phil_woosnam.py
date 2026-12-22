@@ -1,0 +1,13 @@
+# -*- coding: utf-8 -*-
+"""Phil Woosnam, Wales inside-forward and the commissioner who built the North American Soccer League (sport pages batch, 22 December 2026)."""
+from people2a import P
+
+PEOPLE = [
+ P("phil-woosnam", "modern", "1932–2013", "Phil Woosnam", "Phil Woosnam", "The schoolmaster from Caersws who taught America football", "Yr ysgolfeistr o Gaersŵs a ddysgodd bêl-droed i America", "Phil_Woosnam", "sport",
+   "Inside-forward from Caersws who won 17 caps for Wales, the last as an amateur among them, played for West Ham and Aston Villa, made the Atlanta Chiefs champions in 1968 and, as commissioner from 1969 to 1983, built the North American Soccer League of Pelé.",
+   "Mewnwr o Gaersŵs a enillodd 17 cap i Gymru, y chwaraewr olaf i ennill cap llawn fel amatur, a chwaraeodd i West Ham ac Aston Villa, a wnaeth yr Atlanta Chiefs yn bencampwyr yn 1968 ac, fel comisiynydd o 1969 hyd 1983, a adeiladodd Gynghrair Pêl-droed Gogledd America, cynghrair Pelé.",
+   ["Phil Woosnam was born in Caersws, Montgomeryshire, on 22 December 1932. He took a degree in Physics at Bangor, taught maths and physics in East London and played for Leyton Orient as an amateur, and in October 1958 became the last player to win a full Wales cap as an amateur. He went on to win 17 caps and score three goals for Wales, and played 151 games for West Ham United before moving to Aston Villa in 1962.",
+    "In 1966 he left for Atlanta, where as player-coach he made the Chiefs the first champions of the North American Soccer League in 1968 and was named Coach of the Year. He coached the United States, and as the league’s commissioner from 1969 to 1983 he saved it when it fell to five teams and built it to twenty-four, with Pelé, Beckenbauer and Cruyff. He entered the US National Soccer Hall of Fame in 1997 and died in Georgia in 2013."],
+   ["Ganed Phil Woosnam yng Nghaersŵs, Sir Drefaldwyn, ar 22 Rhagfyr 1932. Graddiodd mewn Ffiseg ym Mangor, dysgodd fathemateg a ffiseg yn nwyrain Llundain a chwaraeodd i Leyton Orient fel amatur, ac ym mis Hydref 1958 ef oedd y chwaraewr olaf i ennill cap llawn i Gymru fel amatur. Aeth ymlaen i ennill 17 cap a sgorio tair gôl i Gymru, a chwaraeodd 151 o gemau i West Ham United cyn symud i Aston Villa yn 1962.",
+    "Yn 1966 aeth i Atlanta, lle gwnaeth, fel chwaraewr-hyfforddwr, y Chiefs yn bencampwyr cyntaf Cynghrair Pêl-droed Gogledd America yn 1968 a’i enwi’n Hyfforddwr y Flwyddyn. Hyfforddodd yr Unol Daleithiau, ac fel comisiynydd y gynghrair o 1969 hyd 1983 achubodd hi pan ddisgynnodd i bum tîm a’i hadeiladu i bedwar ar hugain, gyda Pelé, Beckenbauer a Cruyff. Fe’i derbyniwyd i Oriel Anfarwolion Pêl-droed America yn 1997 a bu farw yn Georgia yn 2013."]),
+]
