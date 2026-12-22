@@ -459,7 +459,7 @@ def page():
                  art="horse")
     game = (f'<div class="rd-grid"><div class="rd-side"><div class="rd-mapbox">{_map()}</div>'
             f'<div class="rd-bar" aria-hidden="true"><span>1400</span><i><b id="rd-bar"></b></i><span>1415</span></div>'
-            f'<div class="rd-log-box"><h2 class="h3">{bi("Your chronicle", "Eich cronicl")}</h2><ol id="rd-log" class="rd-log"></ol></div></div>'
+            f'<details class="rd-log-box" open><summary><h2 class="h3">{bi("Your chronicle", "Eich cronicl")}</h2></summary><ol id="rd-log" class="rd-log"></ol></details></div>'
             f'<div class="rd-story" id="rd-story" aria-live="polite"><noscript><p>{bi("This story needs JavaScript. The real history is below.", "Mae angen JavaScript ar gyfer y stori hon. Mae’r hanes go iawn isod.")}</p></noscript></div></div>')
     ev = [x for x in D.EVENTS if 1400 <= x[1] <= 1415]
     real = (f'<p class="muted">{bi("These are the events the story follows. Each has its own page.", "Dyma’r digwyddiadau y mae’r stori’n eu dilyn. Mae gan bob un ei dudalen ei hun.")}</p>'
@@ -491,7 +491,8 @@ CSS = """
 .rd-here { transition: transform .9s var(--ease) }
 @keyframes rd-pulse { from { opacity: .9; r: 9 } to { opacity: 0; r: 26 } }
 @media (prefers-reduced-motion: reduce) { .rd-here { transition: none } .rd-here .rd-ring { animation: none } }
-@media (max-width: 899px) { .rd-map { max-height: 34vh } .rd-log-box { display: none } }
+@media (max-width: 899px) { .rd-map { max-height: 34vh } }
+.rd-log-box summary { cursor: pointer; list-style-position: inside } .rd-log-box summary h2 { display: inline }
 .rd-bar { display: flex; align-items: center; gap: .6rem; margin: .8rem 0; font: 500 .8rem var(--f-mono); color: var(--muted) }
 .rd-bar i { flex: 1; height: 6px; border-radius: 6px; background: var(--line); overflow: hidden }
 .rd-bar b { display: block; height: 100%; width: 0; background: linear-gradient(90deg, var(--gold), #d43c34); transition: width .8s var(--ease) }

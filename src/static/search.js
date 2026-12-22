@@ -68,6 +68,8 @@
     ".sx-sec{padding:.7rem .8rem .3rem}.sx-h{margin:0 0 .5rem;font:500 .72rem var(--f-mono);color:var(--muted);letter-spacing:.06em;text-transform:uppercase}" +
     ".sx-recent{display:grid;gap:.1rem}.sx-list .sx-recent a{display:block;padding:.5rem .7rem;border-left:3px solid var(--gold,#c9a14a);font-weight:500}" +
     ".sx-chips,.sx-browse{display:flex;flex-wrap:wrap;gap:.45rem}" +
+    ".sx-lang{margin-left:.4rem;font:500 .68rem var(--f-mono);color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:0 .3rem}" +
+    ".sx-clear{margin:.3rem 0 0;background:none;border:0;padding:.4rem 0;min-height:44px;color:var(--muted);font:inherit;font-size:.85rem;text-decoration:underline;cursor:pointer}.sx-clear:hover{color:var(--ink)}" +
     ".sx-chips button{font:inherit;font-size:.92rem;color:var(--ink);background:var(--slate-2);border:1px solid var(--line);border-radius:999px;padding:.4rem .85rem;cursor:pointer}" +
     ".sx-chips button:hover,.sx-chips button:focus-visible{border-color:var(--ink);outline:none}" +
     ".sx-list .sx-browse a{display:inline-block;padding:.35rem .1rem;border:0;border-radius:0;font-size:.95rem;color:var(--ink);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--line);margin-right:.6rem}" +
@@ -217,29 +219,33 @@
     var strong = function (r) { return !r[2]; };
     if (full.some(strong)) { full = full.filter(strong); part = part.filter(strong); }
     var by = function (a, b) { return b[0] - a[0]; };
-    full.sort(by); if (full.length < 12) { part.sort(by); full = full.concat(part); }
+    full.forEach(function (r) { r[1]._part = false; });
+    full.sort(by); if (full.length < 12) { part.sort(by); part.forEach(function (r) { r[1]._part = true; }); full = full.concat(part); }
     return full.map(function (r) { return r[1]; });
   }
   function hits(alts) { if (!data) return true; for (var i = 0; i < data.length; i++) if (score(data[i], alts) >= 0) return true; return false; }
+  var vague = false;  // the search held only joining words
   var fixed = null;  // the spelling search used instead of what was typed, shown above the results
   var missed = null;  // [words that matched nothing, words searched instead]
   function search(q) {
     fixed = null; missed = null;
     var words = plain(q).split(" ").filter(function (w, i, a) { return w && a.indexOf(w) === i; }); if (!words.length) return [];
-    if (words.length > 2) words = words.filter(function (w) { return w !== "and" && w !== "ac" && w !== "a"; });   /* "cybi and tudno" finds both saints: a joining word between names is not a word to find (19 Dec 2026) */   /* a word typed twice is one word to find */  /* "Glyndŵr?" and "\"Glyndŵr\"" find the same as Glyndŵr (site review, 4 Dec 2026) */
+    vague = false;
+    if (words.length > 2) words = words.filter(function (w) { return w !== "and" && w !== "ac" && w !== "a"; });
+    if (!words.length) { vague = true; return []; }   /* only joining words ("and ac a"): nothing to find, and the reader is told (review list 8, no. 175) */   /* "cybi and tudno" finds both saints: a joining word between names is not a word to find (19 Dec 2026) */   /* a word typed twice is one word to find */  /* "Glyndŵr?" and "\"Glyndŵr\"" find the same as Glyndŵr (site review, 4 Dec 2026) */
     var groups = words.map(function (w) { var a = [w]; if (ALIAS[w]) a = a.concat(ALIAS[w].split(" ")); return a; });
-    var swapped = [];
-    groups = groups.map(function (alts) {
+    var swapped = [], rep = words.slice();   /* the whole phrase as searched, each slip put right (review list 6, no. 104) */
+    groups = groups.map(function (alts, gi) {
       if (hits(alts)) return alts.concat(unmutate(alts[0]).filter(function (u) { return tv[u]; }));  // "Fangor" also finds Bangor
       var w = alts[0], um = unmutate(w).filter(function (u) { return hits([u]); });
-      if (um.length) { swapped.push(um[0]); return um; }
+      if (um.length) { swapped.push(um[0]); rep[gi] = um[0]; return um; }
       if (w.length < 4) { alts.dead = 1; return alts; }
       var max = w.length >= 6 ? 2 : 1, near = null, nd = max + 1;
       vocab.forEach(function (v) { var d = edits(w, v, max); if (d < nd) { nd = d; near = v; } });
-      if (near) { swapped.push(near); return [near]; }
+      if (near) { swapped.push(near); rep[gi] = near; return [near]; }
       alts.dead = 1; return alts;
     });
-    if (swapped.length) fixed = swapped.join(", ");
+    if (swapped.length) fixed = rep.filter(function (w, i) { return !groups[i].dead; }).join(" ");
     /* a word that matches nothing at all is left out, and the results say so (outside recheck, 8 Dec 2026: "abcdefxyz castle") */
     var live = groups.filter(function (a) { return !a.dead; });
     if (live.length && live.length < groups.length) {
@@ -274,7 +280,9 @@
   function start() {
     var here = location.pathname, out = "", r = recent().filter(function (x) { return x.p !== here; }).slice(0, 5);
     if (r.length) out += '<div class="sx-sec"><p class="sx-h" id="sx-rh">' + T("Pages you looked at recently", "Tudalennau a welsoch yn ddiweddar") + '</p><ul class="sx-recent" id="sx-res" role="listbox" aria-labelledby="sx-rh">' +
-      r.map(function (x, i) { return '<li role="none"><a href="' + esc(x.p) + '" id="sx-o' + i + '" role="option" aria-selected="false">' + esc(x.t) + "</a></li>"; }).join("") + "</ul></div>";
+      /* each says which language it is in, and the list can be cleared on a shared computer (review list 6, nos. 106 and 107) */
+      r.map(function (x, i) { var c = /^\/cy(\/|$)/.test(x.p); return '<li role="none"><a href="' + esc(x.p) + '" id="sx-o' + i + '" role="option" aria-selected="false" lang="' + (c ? "cy" : "en") + '">' + esc(x.t) + ' <small class="sx-lang" aria-label="' + (c ? T("in Cymraeg", "yn Gymraeg") : T("in English", "yn Saesneg")) + '">' + (c ? "CY" : "EN") + "</small></a></li>"; }).join("") + "</ul>" +
+      '<button type="button" class="sx-clear" data-clear-recent>' + T("Clear recent pages", "Clirio’r tudalennau diweddar") + "</button></div>";
     out += '<div class="sx-sec"><p class="sx-h">' + T("Try searching for", "Rhowch gynnig ar chwilio am") + '</p><div class="sx-chips">' +
       TRY.map(function (w) { var q = T(w[0], w[1]); return '<button type="button" data-q="' + esc(q) + '">' + esc(q) + "</button>"; }).join("") + "</div></div>";
     out += '<div class="sx-sec"><p class="sx-h">' + T("Or browse", "Neu bori") + '</p><div class="sx-browse">' +
@@ -289,12 +297,12 @@
   var FILT = [["", "All", "Y cyfan"], ["over", "Overviews", "Trosolygon", ["topic", "story", "era", "page", "map", "trail", "term", "question"]], ["people", "People", "Pobl", ["person", "ruler"]],
     ["places", "Places", "Lleoedd", ["place", "town", "site"]], ["events", "Events", "Digwyddiadau", ["event", "battle", "doc"]], ["books", "Books", "Llyfrau", ["text", "book", "legend"]]];
   var kf = "";
-  function inF(x, f) { if (!f) return true; var g = FILT.filter(function (z) { return z[0] === f; })[0]; return !!g && g[3].indexOf(x.k) >= 0; }
+  function inF(x, f) { if (!f) return true; var g = FILT.filter(function (z) { return z[0] === f; })[0]; return !!g && (g[3].indexOf(x.k) >= 0 || (f === "books" && !!x.w && x.w[0] === "Books and authors")); }   /* writers are people, and under Books too (review list 8, no. 171) */
   /* "Start here" for a broad search (item 6): the topic guide and the best long read or age among the results, so "coal" leads with Industry and Work */
   function starters(all) {
     if (all[0] && all[0]._tb >= 40) return [];   // the title itself was typed ("Royal Palaces", "Museums"): that page stays first
     if (all.length < 12 || ["person", "ruler", "place", "town", "battle", "site", "text", "book"].indexOf(all[0].k) >= 0) return [];   // a name was searched: it stays first
-    var out = [], take = function (ks) { for (var i = 0; i < all.length && i < 150; i++) if (ks.indexOf(all[i].k) >= 0 && out.indexOf(all[i]) < 0) { out.push(all[i]); return; } };
+    var out = [], take = function (ks) { for (var i = 0; i < all.length && i < 150; i++) if (!all[i]._part && ks.indexOf(all[i].k) >= 0 && out.indexOf(all[i]) < 0) { out.push(all[i]); return; } };   /* "Start here" only from pages with every word (no. 103) */
     take(["story"]); take(["topic"]); take(["era"]);
     return out.slice(0, 3);
   }
@@ -309,6 +317,8 @@
     /* the result the reader picked with the arrow keys stays picked, by its address, when the list is drawn again as
        more results or their descriptions arrive (outside audit, 11 Dec 2026); by data-u, as the page rewrites href afterwards */
     var was = keep ? box.querySelector(".sx-list a[role=option][aria-selected=true]") : null, wasH = was ? was.getAttribute("data-u") : "";
+    /* a result that had the keyboard focus (Tab) gets it back after the list is redrawn, or the box does if it has gone (review list 3, no. 51) */
+    var fe = keep && document.activeElement && list.contains(document.activeElement) ? document.activeElement.closest("a[data-u]") : null, feU = fe ? fe.getAttribute("data-u") : "", feY = list.scrollTop;
     say(""); active(-1);
     if (!q.trim()) { list.innerHTML = start(); sync(); return; }
     if (!data && loadFailed) { loadFailed(); return; }   // the index failed to load: keep the message and Try again until a real retry starts (outside review, Ifan 22 Dec 2026)
@@ -327,8 +337,10 @@
       var h = "";
       if (top.length && i === 0) h = '<li class="sx-start" role="presentation"><p class="sx-h">' + T("Start here", "Dechrau yma") + "</p></li>";
       if (top.length && i === top.length) h = '<li class="sx-start" role="presentation"><p class="sx-h">' + T("All results", "Pob canlyniad") + "</p></li>";
+      /* pages that miss one of the words come after the full matches, under their own heading (review list 6, no. 103) */
+      if (x._part && i >= top.length && (i === top.length || !r[i - 1]._part) && q.trim().split(/\s+/).length > 1) h += '<li class="sx-start" role="presentation"><p class="sx-h">' + (i === 0 ? T("No page has every word. Related results", "Does dim tudalen â phob gair. Canlyniadau cysylltiedig") : T("Related results, without every word", "Canlyniadau cysylltiedig, heb bob gair")) + "</p></li>";
       return h + item(x, i);
-    }).join("") + "</ul>" : '<div class="sx-empty">' + T("Nothing found. Try a shorter word, or look in the <a href=\"a-z.html\">A–Z</a> or the <a href=\"questions.html\">quick answers</a>.", "Dim byd wedi’i ganfod. Rhowch gynnig ar air byrrach, neu edrychwch yn yr <a href=\"cy/a-z.html\">A–Y</a> neu’r <a href=\"cy/questions.html\">atebion cyflym</a>.") + "</div>") +
+    }).join("") + "</ul>" : vague ? '<div class="sx-empty">' + T("Try a more specific search: a name, a place or a year.", "Rhowch gynnig ar chwiliad mwy penodol: enw, lle neu flwyddyn.") + "</div>" : '<div class="sx-empty">' + T("Nothing found. Try a shorter word, or look in the <a href=\"a-z.html\">A–Z</a> or the <a href=\"questions.html\">quick answers</a>.", "Dim byd wedi’i ganfod. Rhowch gynnig ar air byrrach, neu edrychwch yn yr <a href=\"cy/a-z.html\">A–Y</a> neu’r <a href=\"cy/questions.html\">atebion cyflym</a>.") + "</div>") +
       (textFailed ? '<div class="sx-empty">' + T("Titles only: the descriptions couldn’t load.", "Teitlau’n unig: nid oedd y disgrifiadau’n gallu llwytho.") + ' <button type="button" class="btn sx-text">' + T("Try again", "Rhoi cynnig arall arni") + "</button></div>" : "") +
       (left > 0 ? '<div class="sx-empty"><button type="button" class="btn sx-more">' + T("Show " + Math.min(left, 40) + " more of " + all.length, "Dangos " + Math.min(left, 40) + " arall o " + all.length) + "</button></div>" : "");
     var tb = list.querySelector(".sx-text");
@@ -343,6 +355,11 @@
     else if (r.length && wasH) {
       var now = [].slice.call(list.querySelectorAll("a[role=option]")), j = now.findIndex(function (a) { return a.getAttribute("data-u") === wasH; });
       active(j >= 0 ? j : 0);
+    }
+    if (feU) {
+      var back = [].slice.call(list.querySelectorAll("a[data-u]")).filter(function (a) { return a.getAttribute("data-u") === feU; })[0];
+      list.scrollTop = feY;
+      try { (back || box.querySelector("input")).focus({ preventScroll: !!back }); } catch (e) {}
     }
     say((miss ? miss + ". " : "") + (all.length ? T(all.length === 1 ? "1 result" : all.length + " results" + (left > 0 ? ", showing " + r.length : ""), all.length === 1 ? "1 canlyniad" : all.length + " canlyniad" + (left > 0 ? ", yn dangos " + r.length : "")) : T("Nothing found", "Dim byd wedi’i ganfod")));
   }
@@ -368,6 +385,9 @@
   function logQ() {
     clearTimeout(qT);
     var q = box ? box.querySelector("input").value.toLowerCase().replace(/\s+/g, " ").trim().slice(0, 60) : "";
+    /* never count anything personal (review list 5, no. 65): email addresses, phone numbers, postcodes and long numbers are
+       cut out before the words are counted; the rest of the search is kept */
+    q = q.replace(/\S+@\S+/g, "").replace(/\+?\d(?:[\s()-]?\d){9,}/g, "").replace(/\b[a-z]{1,2}\d[a-z\d]?\s*\d[a-z]{2}\b/g, "").replace(/\d{5,}/g, "").replace(/\s+/g, " ").trim();
     if (q.length < 2 || qSent[q]) return;
     qSent[q] = 1;
     try { if (window.goatcounter && goatcounter.count) goatcounter.count({ path: "search: " + q, title: "Site search" + (cy() ? " (CY)" : ""), event: true }); } catch (e) {}
@@ -385,7 +405,7 @@
       inp.addEventListener("input", function () { render(); clearTimeout(qT); qT = setTimeout(logQ, 1500); });
       inp.addEventListener("keydown", function (ev) {
         var links = [].slice.call(box.querySelectorAll(".sx-list a[role=option]")), i = links.findIndex(function (a) { return a.getAttribute("aria-selected") === "true"; });
-        if (ev.key === "ArrowDown" || ev.key === "ArrowUp") { ev.preventDefault(); if (!links.length) return; i = (i + (ev.key === "ArrowDown" ? 1 : -1) + links.length) % links.length; active(i); links[i].scrollIntoView({ block: "nearest" }); }
+        if (ev.key === "ArrowDown" || ev.key === "ArrowUp") { ev.preventDefault(); if (!links.length) return; i = i < 0 ? (ev.key === "ArrowDown" ? 0 : links.length - 1) : (i + (ev.key === "ArrowDown" ? 1 : -1) + links.length) % links.length;   /* first Up: the last one; first Down: the first (review list 6, no. 105) */ active(i); links[i].scrollIntoView({ block: "nearest" }); }
         if (ev.key === "Enter") logQ();
         if (ev.key === "Enter" && links.length && (inp.value.trim() || i >= 0)) { ev.preventDefault(); var to = links[Math.max(0, i)].href; close(); location.href = to; }
       });
@@ -396,6 +416,9 @@
         if (i < 0) return; ev.preventDefault();
         if (ev.key === "ArrowUp" && i === 0) { box.querySelector("input").focus(); return; }
         var n = links[Math.min(links.length - 1, i + (ev.key === "ArrowDown" ? 1 : -1))]; n.focus(); active(links.indexOf(n));
+      });
+      box.addEventListener("click", function (ev) {
+        if (ev.target.closest("[data-clear-recent]")) { try { localStorage.setItem(RECENT, "[]"); } catch (e) {} var sec = ev.target.closest(".sx-sec"); if (sec) sec.parentNode.removeChild(sec); inp.focus(); return; }
       });
       box.addEventListener("click", function (ev) { var kb = ev.target.closest("[data-kf]"); if (kb) { kf = kb.getAttribute("data-kf"); render(); inp.focus(); return; } var chip = ev.target.closest("[data-q]"); if (chip) { inp.value = chip.getAttribute("data-q"); inp.focus(); render(); return; } if (ev.target === box || ev.target.closest(".sx-close")) close(); else if (ev.target.closest(".sx-list a")) { logQ(); setTimeout(close, 0); } });
       /* Keep keyboard focus inside the search box while it is open: Tab and Shift+Tab go round its own controls. */

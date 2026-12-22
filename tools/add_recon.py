@@ -21,6 +21,14 @@ import sys
 PART = 20_000_000  # characters per piece: under Cloudflare's 25 MiB a file
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
+OLD_CATCH = """      var l = document.getElementById("loading"); if (l) l.textContent = "The 3D could not load. Please check your connection and try again.";
+      return;"""
+NEW_CATCH = """      var l = document.getElementById("loading");
+      if (l) { l.textContent = "The 3D could not load. Please check your connection and try again. ";
+        var b = document.createElement("button"); b.type = "button"; b.textContent = "Try again"; b.style.cssText = "margin-left:.5em;min-height:44px;padding:.4rem 1rem;border-radius:5px;border:0;background:#e4c18a;color:#221e17;font-weight:600;cursor:pointer";
+        b.onclick = function () { l.textContent = "Loading the 3D reconstruction…"; go(); }; l.appendChild(b); }
+      return;"""
+
 LOADER = """<script>
 /* History of Wales: the model and sky come in pieces (Cloudflare takes no file over 25 MiB); put them back, then start
    the viewer. tools/add_recon.py wrote this. Opened on its own (not in the place page's box, which already waited for a
@@ -36,7 +44,10 @@ LOADER = """<script>
         s.textContent = (await Promise.all(bits)).join("");
       }));
     } catch (err) {
-      var l = document.getElementById("loading"); if (l) l.textContent = "The 3D could not load. Please check your connection and try again.";
+      var l = document.getElementById("loading");
+      if (l) { l.textContent = "The 3D could not load. Please check your connection and try again. ";
+        var b = document.createElement("button"); b.type = "button"; b.textContent = "Try again"; b.style.cssText = "margin-left:.5em;min-height:44px;padding:.4rem 1rem;border-radius:5px;border:0;background:#e4c18a;color:#221e17;font-weight:600;cursor:pointer";
+        b.onclick = function () { l.textContent = "Loading the 3D reconstruction…"; go(); }; l.appendChild(b); }
       return;
     }
     var a = document.createElement("script"); a.src = "app.js?v=" + V; document.body.appendChild(a);
@@ -56,6 +67,20 @@ GATE = """<div id="hw-gate" style="position:fixed;inset:0;z-index:60;display:gri
 </div></div>"""
 
 
+# While the tap-to-start picture covers the viewer, the controls behind it are out of reach of the keyboard; once it
+# goes, they come back and the focus moves to the 3D (review list 5, no. 86). Always the newest copy, like hw-cy.
+INERT_JS = r"""<script id="hw-inert">(function () {
+  var g = document.getElementById("hw-gate"); if (!g) return;
+  var kids = [].filter.call(document.body.children, function (c) { return c !== g && c.tagName !== "SCRIPT" && !c.inert; });
+  kids.forEach(function (c) { c.inert = true; });
+  new MutationObserver(function (m, o) {
+    if (document.getElementById("hw-gate")) return;
+    o.disconnect(); kids.forEach(function (c) { c.inert = false; });
+    var cv = document.querySelector("canvas"); if (cv) { if (!cv.hasAttribute("tabindex")) cv.setAttribute("tabindex", "0"); try { cv.focus({ preventScroll: true }); } catch (e) {} }
+  }).observe(document.body, { childList: true });
+})();</script>"""
+
+
 # Welsh buttons in the viewer for readers who come from a Welsh page (seventh site check, 25 Nov 2026): when the page
 # that opened it is under /cy/ (or the address has #cy / ?cy), the gate, the buttons and the back link switch to
 # Cymraeg. A model's own notes, stop words and help switch too when tools/recon_cy/<id>.json gives their Welsh (27 Nov
@@ -68,7 +93,7 @@ CY_JS = r"""<script id="hw-cy">(function () {
     "Loading the 3D reconstruction…": "Yn llwytho’r ailgread 3D…", "Opening the 3D viewer…": "Yn agor y gwyliwr 3D…", "Reading the 3D model…": "Yn darllen y model 3D…", 
     "Building the scene and loading textures…": "Yn llwytho’r ailgread 3D…", "Applying materials and shadows…": "Yn llwytho’r ailgread 3D…", "Drawing the opening view…": "Yn llwytho’r ailgread 3D…", "Preparing sunlight and sea reflections…": "Yn llwytho’r ailgread 3D…", "Preparing lighting and reflections…": "Yn llwytho’r ailgread 3D…", "Unpacking the sky image…": "Yn llwytho’r ailgread 3D…", "Unpacking geometry and textures…": "Yn llwytho’r ailgread 3D…", "Setting up the sky and daylight…": "Yn llwytho’r ailgread 3D…", "Reading the sky image…": "Yn llwytho’r ailgread 3D…",
     "__TEN__": "__TCY__", "__TENS__": "__TCYS__",
-    "The 3D could not load. Please check your connection and try again.": "Methodd y 3D lwytho. Gwiriwch eich cysylltiad a rhowch gynnig arall arni."};
+    "The 3D could not load. Please check your connection and try again.": "Methodd y 3D lwytho. Gwiriwch eich cysylltiad a rhowch gynnig arall arni.", "Try again": "Rhoi cynnig arall"};
   var X = __CYX__;   // the model's own Welsh words (tools/recon_cy/<id>.json): stop words, notes, help, labels
   for (var k0 in (X.text || {})) T[k0] = X.text[k0];
   if (X.canvas) { var ft = CanvasRenderingContext2D.prototype.fillText;   // words drawn on the viewer's map (3 Dec 2026 site check)
@@ -83,6 +108,8 @@ CY_JS = r"""<script id="hw-cy">(function () {
   function go() {
     document.documentElement.lang = "cy";
     [].forEach.call(document.querySelectorAll('a[href*="/en/3d/"]'), function (a) { a.href = a.href.replace("/en/3d/", "/cy/3d/"); });
+    /* the home link goes to the Welsh home page (review list 5, no. 85) */
+    [].forEach.call(document.querySelectorAll('a[href="https://historyofwales.cymru/"]'), function (a) { a.href = "https://historyofwales.cymru/cy/"; });
     for (var id in (X.html || {})) { var e = document.getElementById(id); if (e) e.innerHTML = X.html[id]; }
     if (T[document.title]) document.title = T[document.title];
     function attrs() { ["aria-label", "title"].forEach(function (an) { [].forEach.call(document.querySelectorAll("[" + an + "]"), function (e) { var a = (X.attr || {})[e.getAttribute(an)]; if (a) e.setAttribute(an, a); }); }); }
@@ -139,6 +166,7 @@ def gate(s, rid, mb):
     html = (GATE.replace("__TITLE__", title).replace("__MB__", str(mb)).replace("__BACK__", back).replace("__BACKTXT__", back_txt))
     for old, new in TEXT_FIXES.get(rid, []):
         s = s.replace(old, new)
+    s = s.replace(OLD_CATCH, NEW_CATCH)   # a failed download offers Try again (review list 5, no. 66)
     s = s.replace('<head>\n<base target="_blank">', "<head>", 1)   # every outside link in the notes already opens a new tab
     # The bare viewer is noindex: search engines show its site page /en/3d/<id> (and the Welsh twin) instead (24 Nov 2026)
     s = re.sub(r'<link rel="canonical"[^>]*>\n?', "", s)
@@ -147,6 +175,10 @@ def gate(s, rid, mb):
     if 'id="hw-gate"' not in s:
         s = s.replace("<body>", "<body>\n" + html, 1)
     s = re.sub(r'<script id="hw-cy">.*?</script>\n?', "", s, flags=re.S)   # always the newest copy
+    s = re.sub(r'<script id="hw-inert">.*?</script>\n?', "", s, flags=re.S)
+    i = s.rfind("</body>")
+    if i > 0:
+        s = s[:i] + INERT_JS + "\n" + s[i:]
     s = re.sub(r'<style id="hw-narrow">.*?</style>\n?', "", s, flags=re.S)
     s = s.replace("</head>", NARROW + "\n</head>", 1)
     t_en, t_cy = (r.get("title") or (title, title))[:2]
