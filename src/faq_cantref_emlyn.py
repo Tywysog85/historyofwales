@@ -1,0 +1,30 @@
+"""Questions People Ask for the cantref of Emlyn (the Cantrefi of Wales section, 22 Dec 2026), from the page's own text."""
+
+FAQ = {
+    "place-cantref-emlyn.html": [
+        ("Where was the cantref of Emlyn?",
+         "Emlyn was the seventh cantref of Dyfed, on the south bank of the Teifi, facing Ceredigion across the river. It took in Cenarth, Cilgerran and the land round Newcastle Emlyn, and its western neighbour was Cemais. Upstream it bordered the Cantref Mawr of Ystrad Tywi.",
+         "Ble roedd cantref Emlyn?",
+         "Emlyn oedd seithfed cantref Dyfed, ar lan ddeheuol Teifi, gyferbyn â Cheredigion dros yr afon. Roedd yn cynnwys Cenarth, Cilgerran a’r tir o gwmpas Castellnewydd Emlyn, a Chemais oedd ei gymydog i’r gorllewin. I fyny’r afon ffiniai â Chantref Mawr Ystrad Tywi."),
+        ("What were the commotes of Emlyn?",
+         "Two: Uwch Cuch and Is Cuch, the lands above and below the river Cuch. The list of cantrefi and commotes in the Red Book of Hergest names them, and J. E. Lloyd describes the same division. Cenarth and Newcastle Emlyn lay in Uwch Cuch, and Cilgerran lay in Is Cuch.",
+         "Beth oedd cymydau Emlyn?",
+         "Dau: Uwch Cuch ac Is Cuch, y tiroedd uwchlaw ac islaw afon Cuch. Mae rhestr y cantrefi a’r cymydau yn Llyfr Coch Hergest yn eu henwi, ac mae J. E. Lloyd yn disgrifio’r un rhaniad. Roedd Cenarth a Chastellnewydd Emlyn yn Uwch Cuch, a Chilgerran yn Is Cuch."),
+        ("What happened at Glyn Cuch in the Mabinogi?",
+         "In the First Branch of the Mabinogi, Pwyll Prince of Dyfed went hunting in Glyn Cuch and met Arawn, king of Annwfn, whose white hounds with red ears had brought down a stag. The two kings changed places for a year and met again at Glyn Cuch, and Pwyll was called Pwyll Chief of Annwfn from then on.",
+         "Beth a ddigwyddodd yng Nglyn Cuch yn y Mabinogi?",
+         "Yng Nghainc Gyntaf y Mabinogi aeth Pwyll Pendefig Dyfed i hela yng Nglyn Cuch a chwrdd ag Arawn, brenin Annwfn, yr oedd ei gŵn claerwyn â chlustiau cochion wedi dal carw. Newidiodd y ddau frenin le am flwyddyn a chwrdd eto yng Nglyn Cuch, a galwyd Pwyll yn Bwyll Pen Annwn o hynny ymlaen."),
+        ("What did Gerald of Wales see at Cenarth?",
+         "In 1188 Gerald found the church of St Llawddog, a mill, a bridge, the salmon leap and an orchard with a garden all together on a small plot of ground at Cenarth Mawr. He wrote that the salmon leapt a rock about the height of the longest spear, and that the Teifi was the only river in Wales or England that had beavers.",
+         "Beth a welodd Gerallt Gymro yng Nghenarth?",
+         "Yn 1188 cafodd Gerallt eglwys Sant Llawddog, melin, pont, y naid eogiaid a pherllan gyda gardd i gyd gyda’i gilydd ar lain fechan o dir yng Nghenarth Mawr. Ysgrifennodd fod yr eogiaid yn llamu craig tua uchder y waywffon hwyaf, ac mai Teifi oedd yr unig afon yng Nghymru neu Loegr lle roedd afancod."),
+        ("Who built the castles of Emlyn?",
+         "Cilgerran, the ‘old’ castle of Emlyn, began as a Norman ringwork built by Gerald of Windsor in 1108; the Lord Rhys won it in 1165, and William Marshal rebuilt it in stone in 1223. Newcastle Emlyn, the new castle of Emlyn above the Cuch, was built about 1240 by Maredudd ap Rhys Gryg, and Sir Rhys ap Thomas built there again in the reign of Henry VII.",
+         "Pwy a gododd gestyll Emlyn?",
+         "Dechreuodd Cilgerran, ‘hen’ gastell Emlyn, fel cylchfur Normanaidd a gododd Gerallt o Windsor yn 1108; enillodd yr Arglwydd Rhys ef yn 1165, ac ailgododd William Marshal ef mewn carreg yn 1223. Codwyd Castellnewydd Emlyn, castell newydd Emlyn uwchlaw Cuch, tua 1240 gan Faredudd ap Rhys Gryg, ac adeiladodd Syr Rhys ap Thomas yno eto yn nheyrnasiad Harri VII."),
+        ("What did the cantref of Emlyn become?",
+         "When the shires of south Wales were divided into hundreds about the twenty-eighth year of Henry VIII, in the time of the Laws in Wales Acts of 1535 and 1542, Is Cuch became the hundred of Kilgerran in Pembrokeshire, which its people still called Emlyn Is Cuch. Uwch Cuch, with Newcastle Emlyn, went to Carmarthenshire, and the Cuch became the boundary between the two counties.",
+         "Beth a ddaeth o gantref Emlyn?",
+         "Pan rannwyd siroedd y de yn hwndrydau tua 28ain blwyddyn Harri VIII, yng nghyfnod Deddfau Cyfreithiau yng Nghymru 1535 a 1542, daeth Is Cuch yn hwndrwd Cilgerran yn Sir Benfro, a’i bobl yn dal i’w alw’n Emlyn Is Cuch. Aeth Uwch Cuch, gyda Chastellnewydd Emlyn, i Sir Gaerfyrddin, a daeth afon Cuch yn ffin rhwng y ddwy sir."),
+    ],
+}

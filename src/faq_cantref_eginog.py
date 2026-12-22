@@ -1,0 +1,30 @@
+"""Questions People Ask for the cantref of Eginog (the Cantrefi of Wales section, 22 Dec 2026), from the page's own text."""
+
+FAQ = {
+    "place-cantref-eginog.html": [
+        ("Where was Cantref Eginog?",
+         "Cantref Eginog was the third cantref of Ystrad Tywi, the land between the Tywi and the Tawe on Carmarthen Bay and Swansea Bay. The Loughor ran through the middle of it, with Cydweli and Carnwyllion to the west and Gower to the east. To the north lay the Cantref Mawr and the Cantref Bychan.",
+         "Ble roedd Cantref Eginog?",
+         "Cantref Eginog oedd trydydd cantref Ystrad Tywi, y wlad rhwng Tywi a Thawe ar Fae Caerfyrddin a Bae Abertawe. Rhedai Llwchwr drwy ei ganol, a Chydweli a Charnwyllion i’r gorllewin a Gŵyr i’r dwyrain. I’r gogledd roedd y Cantref Mawr a’r Cantref Bychan."),
+        ("What were the commotes of Cantref Eginog?",
+         "Three: Cydweli, Carnwyllion and Gŵyr. The list of cantrefi and commotes in the Red Book of Hergest names them under ‘Cantref eginawc’. J. E. Lloyd wrote that the name Eginog never caught on, and people knew the land by the names of its commotes; Gŵyr, which keeps its name as Gower, was the largest commote in all Wales.",
+         "Beth oedd cymydau Cantref Eginog?",
+         "Tri: Cydweli, Carnwyllion a Gŵyr. Mae rhestr y cantrefi a’r cymydau yn Llyfr Coch Hergest yn eu henwi dan ‘Cantref eginawc’. Ysgrifennodd J. E. Lloyd na ddaeth yr enw Eginog yn gyffredin, ac mai wrth enwau ei gymydau yr adwaenai pobl y wlad; Gŵyr oedd y cwmwd mwyaf yng Nghymru gyfan."),
+        ("What happened at Maes Gwenllian?",
+         "In 1136, at the start of the great rising in South Wales, Gwenllian, daughter of Gruffudd ap Cynan and wife of Gruffudd ap Rhys, led an army against the Norman castle and town of Kidwelly while her husband was in Gwynedd. A little north of the town she met Maurice of London and fell in the battle with her son Morgan. The field is still called Maes Gwenllian, and her monument stands near the castle gatehouse.",
+         "Beth a ddigwyddodd ym Maes Gwenllian?",
+         "Yn 1136, ar ddechrau’r gwrthryfel mawr yn y de, arweiniodd Gwenllian, merch Gruffudd ap Cynan a gwraig Gruffudd ap Rhys, fyddin yn erbyn castell a thref Normanaidd Cydweli tra oedd ei gŵr yng Ngwynedd. Ychydig i’r gogledd o’r dref cwrddodd â Maurice de Londres a syrthio yn y frwydr gyda’i mab Morgan. Gelwir y maes o hyd yn Faes Gwenllian, ac mae cofeb iddi ger porthdy’r castell."),
+        ("What did the Lord Rhys and Llywelyn ab Iorwerth do in Gower?",
+         "In 1189 the Lord Rhys overran Gower and Carnwyllion, and in 1190 he rebuilt the castle of Kidwelly; in 1192 he laid a long siege to Swansea. In 1217 Llywelyn ab Iorwerth marched down the valley of the Tawe, Reginald de Breos rode out with six other knights and gave up Swansea, and Llywelyn left Rhys Gryg to guard the mouth of the Tawe.",
+         "Beth a wnaeth yr Arglwydd Rhys a Llywelyn ab Iorwerth yng Ngŵyr?",
+         "Yn 1189 goresgynnodd yr Arglwydd Rhys Ŵyr a Charnwyllion, ac yn 1190 ailgododd gastell Cydweli; yn 1192 gosododd warchae hir ar Abertawe. Yn 1217 gorymdeithiodd Llywelyn ab Iorwerth i lawr dyffryn Tawe, marchogodd Reginald de Breos allan gyda chwe marchog arall ac ildio Abertawe, a gadawodd Llywelyn Rys Gryg i warchod aber Tawe."),
+        ("What was found at Paviland?",
+         "In January 1823 William Buckland dug in Goat’s Hole, a sea cave at Paviland on the Gower coast reached only at low water, and found a skeleton stained red, with shells and pieces of ivory rods beside it. He took it for a woman, the Red Lady of Paviland, but later work showed a man buried between 33,000 and 34,000 years ago.",
+         "Beth a gafwyd ym Mhaviland?",
+         "Ym mis Ionawr 1823 bu William Buckland yn cloddio yn Ogof yr Afr, ogof fôr ym Mhaviland ar arfordir Gŵyr na ellir ei chyrraedd ond ar drai, a chafodd sgerbwd wedi’i staenio’n goch, gyda chregyn a darnau o wiail ifori wrth ei ochr. Credai mai menyw ydoedd, Arglwyddes Goch Paviland, ond dangosodd gwaith diweddarach mai dyn a gladdwyd rhwng 33,000 a 34,000 o flynyddoedd yn ôl oedd ef."),
+        ("What became of Cantref Eginog?",
+         "Under the Laws in Wales Act 1535 Gower was joined to Glamorgan, where its parishes lay in the hundreds of Swansea and Llangyfelach. Cydweli and Carnwyllion went into Carmarthenshire as the hundreds of Kidwelly and Carnawllon, and the Loughor became the boundary between the two counties.",
+         "Beth a ddaeth o Gantref Eginog?",
+         "Dan Ddeddf Cyfreithiau yng Nghymru 1535 unwyd Gŵyr â Morgannwg, lle roedd ei phlwyfi yn hwndrydau Abertawe a Llangyfelach. Aeth Cydweli a Charnwyllion i Sir Gaerfyrddin yn hwndrydau Cydweli a Charnwallon, a daeth Llwchwr yn ffin rhwng y ddwy sir."),
+    ],
+}
