@@ -40,3 +40,4 @@ en/places/cantref-gwent-is-coed.html /en/towns/caerleon
 en/places/cantref-gwent-uwch-coed.html /en/people/william-herbert
 en/places/cantref-ewias.html /en/people/william-herbert
 en/places/cantref-ewias.html /en/people/gruffudd-ap-llywelyn
+en/places/cantref-gwynllwg.html /en/people/william-jones-chartist
