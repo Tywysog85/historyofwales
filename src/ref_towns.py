@@ -347,8 +347,8 @@ TOWNS = {
  ],
  "Vale of Glamorgan": [
   T("Llantwit Major", "Llanilltud Fawr", "Illtud’s great church", "llan fawr Illtud",
-    "Illtud founded here about AD 500 one of the oldest centres of learning in Britain, where Samson and Gildas studied.",
-    "Sefydlodd Illtud yma tua 500 OC un o’r canolfannau dysg hynaf ym Mhrydain, lle bu Samson a Gildas yn astudio.", ["place-llanilltud.html", "person-illtud.html"]),
+    "Illtud founded here about AD 500 the oldest centre of learning in Britain, where Samson and Gildas studied.",
+    "Sefydlodd Illtud yma tua 500 OC y ganolfan ddysg hynaf ym Mhrydain, lle bu Samson a Gildas yn astudio.", ["place-llanilltud.html", "person-illtud.html"]),
   T("Cowbridge", "Y Bont-faen", "the stone bridge", "y bont faen",
     "A Roman roadside town and medieval walled borough. Iolo Morganwg kept a bookshop here.",
     "Tref Rufeinig ar y ffordd a bwrdeistref gaerog ganoloesol. Cadwai Iolo Morganwg siop lyfrau yma.", ["person-iolo-morganwg.html"]),

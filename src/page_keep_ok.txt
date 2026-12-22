@@ -12,8 +12,6 @@ en/people/george-herbert   fact-check d6-02: repeated daily prayers, nieces and 
 cy/pobl/george-herbert   fact-check d6-02: repeated daily prayers, nieces and Salisbury lines cut (told again later)
 en/people/frances-hoggan   fact-check d6-02: BMA 1875 sentence given twice, first copy cut
 cy/pobl/frances-hoggan   fact-check d6-02: BMA 1875 sentence given twice, first copy cut
-en/people/gwenwynwyn   fact-check d8-00: unsourced line cut
-cy/pobl/gwenwynwyn   fact-check d8-00: unsourced line cut
 en/people/dafydd-ap-llywelyn   d3 fact-check read-through: third telling of his birth and Ednyfed cut (PR 1787)
 cy/pobl/dafydd-ap-llywelyn   d3 fact-check read-through: third telling cut (PR 1787)
 en/people/desmond-llewelyn   d4 fact-check read-through: repeats cut (PR 1791)
@@ -56,5 +54,11 @@ en/people/mary-dillwyn   fact-check d11-04 read-through: repeated snowman and Fo
 cy/pobl/mary-dillwyn   fact-check d11-04 read-through: repeated snowman and Fox Talbot lines cut
 en/people/mary-hopkin   fact-check d11-04 read-through: repeated birth and Cambrian line cut
 cy/pobl/mary-hopkin   fact-check d11-04 read-through: repeated birth and Cambrian line cut
+en/towns/meifod   fact-check d21-05 read-through: repeated Cynddelw 'paradise most fair' quote cut (kept once)
+cy/trefi/meifod   fact-check d21-05 read-through: repeated Cynddelw 'paradwys decaf' quote cut (kept once)
+en/towns/maesteg   fact-check d21-05 read-through: repeated archives, scattered-farms, tramway and Tabor lines trimmed
+cy/trefi/maesteg   fact-check d21-05 read-through: repeated archives, scattered-farms, tramway and Tabor lines trimmed
+en/towns/machynlleth   fact-check d21-05 read-through: repeated 1404 parliament sentence cut (kept in intro)
+cy/trefi/machynlleth   fact-check d21-05 read-through: repeated 1404 parliament sentence cut (kept in intro)
 en/people/gwynog   d9 fact-check read-through: repeated Pennant Gwytherin line cut (PR 1800)
 cy/pobl/gwynog   d9 fact-check read-through: repeat cut (PR 1800)
