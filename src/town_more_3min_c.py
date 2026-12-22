@@ -833,7 +833,7 @@ CITES["t3c-coflein-hirwaun"] = dict(short=COFLEIN, t="Hirwaun Ironworks", by=COF
 
 ADD["town-hirwaun"] = dict(en=[
     "## A village on the border",
-    "The ironworks were built on the north bank of the Cynon, in the parish of Penderyn in Breconshire, while the village grew on the south bank, in the parish of Aberdare, so that the river divided the two counties. In 1813 there were still only 64 houses near the works, with 5 at Penhow and 38 at Coedcae’rfelin. During the Merthyr Rising of 1831 a red flag was raised at Hirwaun, apparently the first time that banner was raised in Britain.[[cite:t3c-rct-hirwaun]]",
+    "The ironworks were built on the north bank of the Cynon, in the parish of Penderyn in Breconshire, while the village grew on the south bank, in the parish of Aberdare, so that the river divided the two counties. In 1813 there were still only 64 houses near the works, with 5 at Penhow and 38 at Coedcae’rfelin. During the Merthyr Rising of 1831 a red flag was raised at Hirwaun, the first time that banner was raised in Britain.[[cite:t3c-rct-hirwaun]]",
     "## Francis Crawshay",
     "Francis Crawshay, who ran the works in the 1830s and 1840s, was well respected by his workers. He is said to have learnt Welsh, and rather than live in Ty Mawr, the large house Anthony Bacon had built in 1784, he lived in a small cottage of his own at Tir Gwyn Bach. About 1848 he built Crawshay’s Tower on the hillside above the village, 30 feet high, with three floors and six round windows.[[cite:t3c-rct-hirwaun]]",
     "## Railway, bricks and war",
