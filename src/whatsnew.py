@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-22", 'Seventeen More Old Welsh Texts Told in Full', 'Dau ar Bymtheg yn Rhagor o Hen Destunau Cymraeg yn Llawn',
+     'Seventeen more old Welsh texts now have their full story: Llywelyn the Great’s letter of 1230, Saint Collen and Gwyn ap Nudd, the Stanzas of the Graves, Myrddin Wyllt, the oldest animals, Trystan, Cynddylan’s elegy, the Welsh Charlemagne and more.',
+     'Mae gan ddau ar bymtheg yn rhagor o hen destunau Cymraeg eu stori lawn: llythyr Llywelyn Fawr yn 1230, Sant Collen a Gwyn ap Nudd, Englynion y Beddau, Myrddin Wyllt, yr anifeiliaid hynaf, Trystan, marwnad Cynddylan, Siarlymaen Cymraeg a mwy.',
+     'text-collen.html'),
     ("2026-12-22", "New Page: Steve Jones, Marathon Runner", "Tudalen Newydd: Steve Jones, Rhedwr Marathon", "A new page on Steve Jones, the boy from Hilltop in Ebbw Vale who broke the marathon world record in Chicago in 1984 in the first marathon he finished, won London, Chicago and New York, and won nine Welsh cross-country titles.", "Tudalen newydd am Steve Jones, y bachgen o Hilltop yng Nglynebwy a dorrodd record marathon y byd yn Chicago yn 1984 yn y marathon cyntaf iddo ei orffen, a enillodd Lundain, Chicago ac Efrog Newydd, ac a enillodd naw teitl traws gwlad Cymru.", "person-steve-jones-runner.html"),
     ("2026-12-22", "New Page: Arthur Linton", "Tudalen Newydd: Arthur Linton", "The collier from Aberaman who was hailed in Paris as champion cyclist of the world and came home first in the 370-mile Bordeaux to Paris race of 1896.", "Y glöwr o Aberaman a gyfarchwyd ym Mharis yn bencampwr seiclo’r byd ac a ddaeth adref yn gyntaf yn ras 370 milltir Bordeaux i Baris yn 1896.", "person-arthur-linton.html"),
     ("2026-12-22", "Amlawdd Wledig, Grandfather of King Arthur", "Amlawdd Wledig, Taid y Brenin Arthur",
@@ -3916,6 +3920,7 @@ NEWS.sort(key=lambda n: n[0], reverse=True)
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "2026-12-22|text-collen.html": ['texts/vortigern', 'texts/bown', 'texts/charlemagne', 'texts/ystorie', 'texts/segrave', 'texts/burial', 'texts/dunod', 'texts/arfon', 'texts/collen', 'texts/modron', 'texts/myrddin-wyllt', 'texts/amaethon', 'texts/giants', 'texts/animals', 'texts/trystan', 'texts/addaon', 'texts/cynddylan'],
     "2026-12-22|person-melangell.html": ['people/melangell', 'people/gwynllyw'],
     '2026-12-21|person-iorwerth-drwyndwn.html': ['people/iorwerth-drwyndwn', 'people/rhodri-ab-owain-gwynedd', 'people/morgan-ab-owain', 'places/tudor-merchants-house-tenby', 'places/llanerchaeron'],
     "2026-12-21|text-padarn.html": ['texts/demensuris', 'texts/march', 'texts/padarn', 'texts/oil', 'texts/eiri', 'texts/crane', 'texts/bardic', 'texts/auguries', 'texts/braint', 'texts/mostyn', 'texts/branhorn', 'texts/peirian', 'texts/elaeth', 'texts/coronog', 'texts/bidiau', 'texts/amlyn', 'texts/troelus'],

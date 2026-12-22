@@ -5160,8 +5160,14 @@
 },
 "figs": {},
 "quotes": {
-"cy": [],
-"en": []
+"cy": [
+"Y llyuyr hwn amchweles Madawc ab Selyf",
+"o adolwyn a deissyf"
+],
+"en": [
+"Y llyuyr hwn amchweles Madawc ab Selyf",
+"o adolwyn a deissyf"
+]
 },
 "refs": [
 "0bf57cff6c2c1870",
@@ -5169,12 +5175,12 @@
 ],
 "rows": [
 "|| Cedwir yn | Llyfr Coch Hergest a llawysgrifau eraill",
-"|| Chwedlau | Cronicl Turpin, Otfel, Cân Rolant, Pererindod Siarlymaen",
 "|| Gelwir hwy ynghyd | Ystorya de Carolo Magno",
 "|| Kept in | the Red Book of Hergest and other manuscripts",
 "|| Lluniwyd | yn y drydedd ganrif ar ddeg",
 "|| Made | in the thirteenth century",
-"|| Tales | the Chronicle of Turpin, Otuel, the Song of Roland, the Pilgrimage of Charlemagne",
+"|| Stories | the Chronicle of Turpin, Otuel, the Song of Roland, the Pilgrimage of Charlemagne",
+"|| Storïau | Cronicl Turpin, Otfel, Cân Rolant, Pererindod Siarlymaen",
 "|| Together called | Ystorya de Carolo Magno"
 ],
 "tail": null,
@@ -5357,14 +5363,29 @@
 "figs": {},
 "quotes": {
 "cy": [
+"Ecclesia de Sancto Choulano",
 "Mae’r coch ar y naill ochr yn golygu llosgi,",
+"Myfi fy hun yn fy lladd fy hun",
 "Ni fwytâf ddail y coed,",
-"a’r glas ar y llall yn golygu oerni."
+"There is a building adjoining the tower, westward, called “the Old Church,” in which the tutelar saint Collen lies.",
+"a elwir yrowan Rwngkwc",
+"a’r glas ar y llall yn golygu oerni.",
+"oni ddoi kollen ti a vyddi waeth"
 ],
 "en": [
+"Ecclesia de Sancto Choulano",
 "I will not eat the leaves of the trees,",
+"Myfi fy hun yn fy lladd fy hun",
 "The red on the one side means burning,",
-"and the blue on the other means cold."
+"There is a building adjoining the tower, westward, called “the Old Church,” in which the tutelar saint Collen lies.",
+"a bishop in Glastonbury, where his church and cor are",
+"a elwir yrowan Rwngkwc",
+"and the blue on the other means cold.",
+"he rode it round his parish, and in the centre of the sanctuary made his cell",
+"heavier and harder than being abbot",
+"his sanctuary until Doomsday",
+"oni ddoi kollen ti a vyddi waeth",
+"the whole nation of the Greeks believed, and they were all baptized"
 ]
 },
 "refs": [
@@ -5373,8 +5394,8 @@
 "4e3f2ac4ded203e8"
 ],
 "rows": [
-"|| Copied | in 1536, in Hafod MS 19, and later printed in Y Greal, 1805",
-"|| Copïwyd | yn 1536, yn Llawysgrif Hafod 19, ac fe’i hargraffwyd wedyn yn Y Greal, 1805",
+"|| Copied | in 1536, in Hafod MS 19, and later printed in Y Greal, 1807",
+"|| Copïwyd | yn 1536, yn Llawysgrif Hafod 19, ac fe’i hargraffwyd wedyn yn Y Greal, 1807",
 "|| Lleoedd | Llangollen ar Ddyfrdwy, Glastonbury, Rhufain ac Orléans",
 "|| Places | Llangollen on the Dee, Glastonbury, Rome and Orléans",
 "|| Saint | Collen, who gave his name to Llangollen",
@@ -24272,22 +24293,30 @@
 },
 "figs": {},
 "quotes": {
-"cy": [],
-"en": []
+"cy": [
+"dywysog Aberffraw ac arglwydd Eryri",
+"the mischance which befell him"
+],
+"en": [
+"at a certain manor called “Crokein”, he was made “Crogyn”, i.e., hanged on a tree, and this not privily or in the night time, but openly and in broad daylight, in the presence of more than 800 men",
+"in no sense a declaration of war against England",
+"prince of Aberffraw and lord of Snowdon",
+"the mischance which befell him"
+]
 },
 "refs": [
 "32a59349860426f4",
 "4a0c3129a61fa57e"
 ],
 "rows": [
-"|| At | Stephen de Segrave, ustus Lloegr",
+"|| At | Stephen de Segrave, un o brif weinidogion Harri III",
 "|| Cedwir yn | yr Archifau Cenedlaethol, Kew, ymhlith llythyrau’r brenin",
 "|| Cyhoeddwyd | gan J. J. Crump yn Historical Research, 2000",
 "|| From | Llywelyn ab Iorwerth, Prince of Aberffraw and Lord of Snowdon",
 "|| Kept at | The National Archives, Kew, among the royal letters",
 "|| Oddi wrth | Llywelyn ab Iorwerth, Tywysog Aberffraw ac Arglwydd Eryri",
 "|| Published | by J. J. Crump in Historical Research, 2000",
-"|| To | Stephen de Segrave, justiciar of England",
+"|| To | Stephen de Segrave, one of Henry III’s chief ministers",
 "|| Written | 1230",
 "|| Ysgrifennwyd | 1230"
 ],
@@ -26302,17 +26331,23 @@
 "vortigern": {
 "bangs": [],
 "cites": {
+"g2a-dwb-cadwaladr": "2eda23bdc3ff3f77",
+"g2a-rhyddiaith-redbook": "0a7fdb28d4c552e0",
 "wt-mj-vortigern": "9e841dd8e0fc64b4"
 },
 "figs": {},
 "quotes": {
 "cy": [
 "O oes Gwrtheyrn Gwrthenau hyd waith Baddon…",
+"O weith badwn hyt gamlan, dwy vlyned arhugeint",
 "pan las Gwrgi a Pheredur",
 "yd ymladdodd Arthur a’i heniaid â’r Saeson, ac y gorfu Arthur a’i heniaid"
 ],
 "en": [
 "O oes Gwrtheyrn Gwrthenau hyd waith Baddon…",
+"O weith badwn hyt gamlan, dwy vlyned arhugeint",
+"from the age of Vortigern",
+"summer of the Irish",
 "when Arthur and his warriors fought the Saxons, and Arthur and his warriors won",
 "when Gwrgi and Peredur were slain"
 ]
@@ -26325,8 +26360,8 @@
 "|| Agor | ‘O oes Gwrtheyrn Gwrthenau hyd waith Baddon…’",
 "|| Argraffwyd | gan John Rhŷs a J. Gwenogvryn Evans, The Text of the Bruts, 1890",
 "|| Cedwir yn | Llyfr Coch Hergest, colofnau 1020–1022, tua 1400",
-"|| Covers | from Vortigern to 1211",
-"|| Cwmpasu | o Wrtheyrn hyd 1211",
+"|| Covers | from Vortigern to 1210",
+"|| Cwmpasu | o Wrtheyrn hyd 1210",
 "|| From Badon to Camlan | 22 years",
 "|| From Camlan to the death of Maelgwn | 10 years",
 "|| From Vortigern to Badon | 128 years: ‘when Arthur and his warriors fought the Saxons, and Arthur and his warriors won’",
