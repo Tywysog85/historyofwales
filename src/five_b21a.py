@@ -380,7 +380,7 @@ ADD["place:carregsamson"] = dict(
     en=[
         "## The Stone and Its Cairn",
         "Carreg Samson was not always the open table of stone that stands above the sea today. Coflein records slight traces of a covering cairn to the south of the tomb. The capstone itself is about 4.7 metres long, 2.7 metres wide and a metre thick, and it rests on three of six stones between 1.1 and 2.2 metres high.[[cite:lp-carregsamson-coflein]]",
-        "The tomb was raised over a pit at least 5.25 metres by 8 metres, filled with clay and stones, and the digging of 1968 found four more stone-holes, one for another stone of the chamber and the rest pointing to a passage that ran off to the north-west.[[cite:lp-carregsamson-coflein]]",
+        "The tomb was raised over a pit at least 5.25 metres by 8 metres, filled with clay and stones.[[cite:lp-carregsamson-coflein]]",
         "## Samson’s Stones Across Wales",
         "The cromlech by Abercastle is not the only stone that bears the saint’s name. Samson, as a disciple of Padarn, was with him at Llanbadarn Fawr, and was one of four whom Padarn set over the churches of Ceredigion. No church there bears his name, but a stone called Carreg Samson stands near the entrance to Llanbadarn church, and another of the same name on the mountain near Llanddewi Brefi.[[cite:f21a-lbs-samson]]",
         "The one at Llanbadarn is a very thin, tall cross of grey granite, about eight feet high, with panels of interlaced ribbon work and some figures; a second cross by the porch, about four feet high, is of local stone. The people of the parish said that the two together were once Samson’s flail: as he threshed corn on Pendinas across the valley the flail broke, the granite half flew towards the church, and Samson sent the other after it.[[cite:f21a-lbs-samson]]",
@@ -393,7 +393,7 @@ ADD["place:carregsamson"] = dict(
     cy=[
         "## Y maen a’i garnedd",
         "Nid bwrdd agored o garreg fel yr un sy’n sefyll uwchben y môr heddiw fu Carreg Samson erioed. Mae Coflein yn cofnodi olion bach o garnedd a’i gorchuddiai i’r de o’r beddrod. Mae’r maen capan ei hun tua 4.7 metr o hyd, 2.7 metr o led a metr o drwch, ac mae’n gorffwys ar dri o chwe maen rhwng 1.1 a 2.2 metr o uchder.[[cite:lp-carregsamson-coflein]]",
-        "Codwyd y beddrod dros bwll o leiaf 5.25 metr wrth 8 metr, wedi’i lenwi â chlai a cherrig, a chafodd cloddio 1968 bedwar twll maen arall, un i faen arall yn y siambr a’r lleill yn dangos cyntedd a redai tua’r gogledd-orllewin.[[cite:lp-carregsamson-coflein]]",
+        "Codwyd y beddrod dros bwll o leiaf 5.25 metr wrth 8 metr, wedi’i lenwi â chlai a cherrig.[[cite:lp-carregsamson-coflein]]",
         "## Meini Samson ar draws Cymru",
         "Nid y gromlech ger Abercastell yw’r unig faen sy’n dwyn enw’r sant. Roedd Samson, yn ddisgybl i Badarn, gydag ef yn Llanbadarn Fawr, ac yn un o bedwar a osododd Padarn dros eglwysi Ceredigion. Nid oes eglwys yno yn dwyn ei enw, ond saif maen o’r enw Carreg Samson ger mynedfa eglwys Llanbadarn, ac un arall o’r un enw ar y mynydd ger Llanddewi Brefi.[[cite:f21a-lbs-samson]]",
         "Croes denau, dal iawn o wenithfaen llwyd yw’r un yn Llanbadarn, tua wyth troedfedd o uchder, gyda phaneli o waith rhuban plethog a rhai ffigurau; mae ail groes ger y porth, tua phedair troedfedd o uchder, o garreg leol. Dywedai pobl y plwyf mai ffust Samson oedd y ddwy gynt: wrth iddo ddyrnu ŷd ar Bendinas yr ochr draw i’r dyffryn torrodd y ffust, hedfanodd yr hanner gwenithfaen tua’r eglwys, ac anfonodd Samson y llall ar ei ôl.[[cite:f21a-lbs-samson]]",

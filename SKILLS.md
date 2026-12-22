@@ -80,6 +80,8 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+
+- **Fact-check builds that stop only at the end checks (22 Dec 2026):** if `CARDS=0 python3 build.py` stops on keep_info (a page lost citations from an earlier deliberate cut) and the cut is right, add the page to `src/page_keep_ok.txt`, then rerun just the end checks on the finished `_site` instead of a 30-minute rebuild: `python3 -c "import sys;sys.path.insert(0,'src');import keep_info,audit_checks,release_checks,shared_names,titlecheck,site_checks as S;keep_info.check('_site');audit_checks.check('_site');release_checks.check('_site');shared_names.check('_site');titlecheck.check('_site');S.cache_urls('_site')"`. Not for text changes: those need the full build. The place-name rule keeps "Lady of Snowdon" and "Justice of Snowdon" (titles regex in `src/placename_rule.py`).
 - **Doubled rows in `src/page_keep.tsv`** (22 Dec 2026): it merges with `merge=union`, so two threads changing one page leave both rows and the last (often stale) one wins, stopping the build with a false "lost citations". Fix: for each doubled key keep the row that matches the built page (or has no loss against it), then `python3 src/keep_info.py _site --save`; script in the titles-sweep PRs (#1792, #1798).
 Added 21–22 Dec (full text archive lines 3759–3775):
 - Pages: new battles from a side file (`src/battles_arthur_a.py`, `FILES.append` in three loaders; `chieftain_rule` scans comments too); two people with one name get ids like `steve-jones-runner` plus `NOT_IF` in `src/mentions.py`; Facebook pictures `src/place_pics_fb22.py` / `src/person_pics_fb22.py`.

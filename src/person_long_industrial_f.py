@@ -246,8 +246,7 @@ LONG["tom-ellis"] = dict(
         "He gave much of his time to education in Wales, serving on the court of the University of Wales and the Central Welsh Board, and working for the growth of the University College of North Wales at Bangor. He was one of the pioneers of the movement for a National Library of Wales, and the founder and first president of the Old Students’ Association of Aberystwyth.[[cite:pi-tell-dwb]]",
         "A lover of Welsh literature, he edited the first volume of the works of the seventeenth-century Puritan writer Morgan Llwyd, which his brother-in-law J. H. Davies completed.[[cite:pi-tell-dwb]]",
         "## Mourned by Wales",
-        "He married Annie, daughter of R. J. Davies of Cwrt-mawr, Llangeitho. Tom Ellis died at Cannes on 5 April 1899, only forty years old, and was buried at Cefnddwysarn. His son, Thomas Iorwerth Ellis, was born that December and later wrote his life.[[cite:pi-tell-dwb,pm-ahg-dwb]]",
-        "Wales honoured his memory: statues of him stand in the High Street at Bala and in the quadrangle of the Old College at Aberystwyth, and his Speeches and Addresses were published in 1912.[[cite:pi-tell-dwb]]",
+        "Tom Ellis died at Cannes on 5 April 1899, only forty years old, and was buried at Cefnddwysarn. His son, Thomas Iorwerth Ellis, born after his death, later wrote his life.[[cite:pi-tell-dwb,pm-ahg-dwb]]",
     ],
     cy=[
         "Thomas Edward Ellis, Tom Ellis i bobl Cymru, oedd mab y tenant fferm o Gefnddwysarn a fu ymhlith sefydlwyr Cymru Fydd, y mudiad dros Gymru a fyddai’n llywodraethu ei materion ei hun. Wedi’i ethol yn aelod dros Feirionnydd yn saith ar hugain oed, galwodd yn y Bala yn 1890 am gynulliad deddfwriaethol i Gymru, gweithiodd dros ysgolion Cymreig, prifysgol Gymreig a Llyfrgell Genedlaethol, a chododd i fod yn Brif Chwip y Blaid Ryddfrydol. Bu farw yn ddim ond deugain oed, a saif cerfluniau ohono yn y Bala ac yn Aberystwyth.[[cite:pi-tell-dwb,g21-llgc-ymgyrchu]]",
@@ -271,8 +270,7 @@ LONG["tom-ellis"] = dict(
         "Rhoddodd lawer o’i amser i addysg yng Nghymru, gan wasanaethu ar lys Prifysgol Cymru a’r Bwrdd Canol, a gweithio dros dwf Coleg Prifysgol Gogledd Cymru ym Mangor. Roedd yn un o arloeswyr y mudiad dros Lyfrgell Genedlaethol i Gymru, ac yn sylfaenydd a llywydd cyntaf Cymdeithas Hen Fyfyrwyr Aberystwyth.[[cite:pi-tell-dwb]]",
         "Yn garwr llên Cymru, golygodd gyfrol gyntaf gweithiau’r awdur Piwritanaidd o’r ail ganrif ar bymtheg Morgan Llwyd, a gwblhawyd gan ei frawd-yng-nghyfraith J. H. Davies.[[cite:pi-tell-dwb]]",
         "## Galar Cymru",
-        "Priododd Annie, merch R. J. Davies, Cwrt-mawr, Llangeitho. Bu farw Tom Ellis yn Cannes ar 5 Ebrill 1899, yn ddim ond deugain oed, a’i gladdu yng Nghefnddwysarn. Ganed ei fab, Thomas Iorwerth Ellis, y mis Rhagfyr hwnnw, ac ysgrifennodd ef ei gofiant yn ddiweddarach.[[cite:pi-tell-dwb,pm-ahg-dwb]]",
-        "Anrhydeddodd Cymru ei goffadwriaeth: saif cerfluniau ohono yn Stryd Fawr y Bala ac ym mhedrongl yr Hen Goleg yn Aberystwyth, a chyhoeddwyd ei Speeches and Addresses yn 1912.[[cite:pi-tell-dwb]]",
+        "Bu farw Tom Ellis yn Cannes ar 5 Ebrill 1899, yn ddim ond deugain oed, a’i gladdu yng Nghefnddwysarn. Ysgrifennodd ei fab, Thomas Iorwerth Ellis, a aned wedi ei farw, ei gofiant yn ddiweddarach.[[cite:pi-tell-dwb,pm-ahg-dwb]]",
     ],
     refs=[ENCYC],
 )

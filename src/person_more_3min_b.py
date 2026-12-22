@@ -115,12 +115,12 @@ ADD["ken-follett"] = dict(en=[
 ADD["tori-james"] = dict(en=[
     "## Every small step",
     "When she was named a Learn Welsh ambassador in May 2026, at a time when the National Centre for Learning Welsh had more learners than ever, over 20,000 in a year, Tori spoke as a climber: ‘Learning a new skill can be a bit like climbing a mountain – it can be a challenge, but every small step is a success!’ It was, she said, a journey well worth taking.[[cite:p3b-tjam-learn]]",
-    "## Dinbych-y-pysgod",
+    "## An Old Royal Town",
     "Tenby, where she went to school, is an old royal place. A ninth-century Welsh poem, Etmic Dinbych, describes the fortress of the kings of Dyfed there and their feast at New Year, the only picture of a Welsh court of that age set in a hillfort. The town walls, rebuilt in 1457 for Jasper Tudor whose only surviving gate is the Five Arches, are listed Grade I as some of the most important medieval town walls in Britain. Tenby was also the birthplace of Robert Recorde, whose book The Whetstone of Witte of 1557 gave the world the equals sign.[[cite:g03-dark-etmic,g03-cadw-tenby-walls,dwb-recorde]]",
 ], cy=[
     "## Pob cam bach",
     "Pan gafodd ei henwi’n llysgennad Dysgu Cymraeg ym Mai 2026, a’r Ganolfan Dysgu Cymraeg Genedlaethol â mwy o ddysgwyr nag erioed, dros 20,000 mewn blwyddyn, siaradodd Tori fel dringwr: ‘Mae dysgu sgil newydd ychydig fel dringo mynydd – gall fod yn her, ond mae pob cam bach yn llwyddiant!’ Taith sy’n werth ei chymryd, meddai.[[cite:p3b-tjam-learn]]",
-    "## Dinbych-y-pysgod",
+    "## Hen Dref Frenhinol",
     "Mae Dinbych-y-pysgod, lle’r aeth i’r ysgol, yn hen le brenhinol. Mae cerdd Gymraeg o’r nawfed ganrif, Etmic Dinbych, yn disgrifio caer brenhinoedd Dyfed yno a’u gwledd ar y Calan, yr unig ddarlun o lys Cymreig yr oes honno mewn bryngaer. Mae muriau’r dref, a ailgodwyd yn 1457 i Siasbar Tudur a’u hunig borth sy’n dal i sefyll yw’r Pum Bwa, yn rhestredig Gradd I fel rhai o furiau trefol canoloesol pwysicaf Prydain. Yn Ninbych-y-pysgod hefyd y ganed Robert Recorde, a roddodd ei lyfr The Whetstone of Witte yn 1557 yr arwydd hafal i’r byd.[[cite:g03-dark-etmic,g03-cadw-tenby-walls,dwb-recorde]]",
 ])
 

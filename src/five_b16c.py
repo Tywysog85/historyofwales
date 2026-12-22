@@ -538,8 +538,8 @@ _c("f16c-cadw-dolauhirion", ("Cadw", "Cadw"), "Dolauhirion Bridge (partly in Lla
 ADD["person:william-edwards"] = dict(
     en=[
         "## Harri Smith and the Old Prophet",
-        "The bridge made his name, but the chapel at Groes-wen was his life’s work, and its story begins on his own farm. When "
-        "he began to preach at about twenty-two, two men had stirred him: Edmund Jones, the ‘Old Prophet’, and Harri Smith, his "
+        "The bridge made his name, but the chapel at Groes-wen was his life’s work, and its story begins on his own farm. Besides "
+        "Edmund Jones, a second man had stirred him to preach: Harri Smith, his "
         "labourer at Bryn-tail, whose eloquence had astonished the Old Prophet himself.[[cite:f16c-dwb-wedwards]]",
         "The meeting-house of 1743 stood beside a field called Waen-fach, near where the Independent chapel at Groes-wen stands "
         "today. The congregation had begun as a Methodist society. When it made itself an Independent church in 1745, it "
@@ -567,10 +567,10 @@ ADD["person:william-edwards"] = dict(
         "Cadw has listed it at Grade I as an outstanding example of the bold bridge designs of William Edwards and his sons, "
         "and it is also a scheduled ancient monument.[[cite:f16c-cadw-dolauhirion]]",
         "## A Family of Builders",
-        "The Dictionary lists bridges of his at Betws in Glamorgan and at Wychtree as well as at Usk, Pontardawe, Dolau-hirion, "
-        "Aberafan and Glasbury, some of them single arches less steep than Pontypridd. He did much bridge work in "
-        "Monmouthshire, and he took a contract to rebuild the bridge at Chepstow, though in the end he did not build it. Three "
-        "of his sons carried on the trade; the fourth, William, was killed at Gibraltar in time of war.[[cite:f16c-dwb-wedwards]]",
+        "The Dictionary adds a bridge of his at Wychtree, "
+        "and says that some of his bridges were single arches less steep than Pontypridd. He did much bridge work in "
+        "Monmouthshire, and he took a contract to rebuild the bridge at Chepstow, though in the end he did not build it. Besides "
+        "the three sons who carried on the trade, a fourth, William, was killed at Gibraltar in time of war.[[cite:f16c-dwb-wedwards]]",
         "His story is told in full in H. P. Richards’s book of 2006, William Edwards, Architect, Builder, Minister: A Builder "
         "for Both Worlds, published by Pontypridd Museum. The title says it well. On the hill at Groes-wen and over the Taff "
         "below, the farmer’s son of Eglwysilan built for both worlds.[[cite:f16c-dwb-wedwards]]",
@@ -578,7 +578,7 @@ ADD["person:william-edwards"] = dict(
     cy=[
         "## Harri Smith a’r Hen Broffwyd",
         "Y bont a wnaeth ei enw, ond capel y Groes-wen oedd gwaith ei fywyd, ac ar ei fferm ei hun y mae ei stori’n dechrau. "
-        "Pan ddechreuodd bregethu tua dwy ar hugain oed, roedd dau ddyn wedi ei gyffroi: Edmund Jones, yr ‘Hen Broffwyd’, a "
+        "Heblaw Edmund Jones, roedd ail ddyn wedi ei gyffroi i bregethu: "
         "Harri Smith, ei was ym Mryn-tail, y synnodd ei huodledd yr Hen Broffwyd ei hun.[[cite:f16c-dwb-wedwards]]",
         "Safai tŷ cwrdd 1743 wrth gae o’r enw Waen-fach, yn agos at y fan lle mae capel Annibynnol y Groes-wen heddiw. "
         "Cymdeithas Fethodistaidd oedd y gynulleidfa ar y dechrau. Pan wnaeth ei hun yn eglwys Annibynnol yn 1745, ordeiniodd "
@@ -605,10 +605,10 @@ ADD["person:william-edwards"] = dict(
         "rhestru yn Radd I fel enghraifft ragorol o gynlluniau pontydd beiddgar William Edwards a’i feibion, ac mae hefyd yn "
         "heneb gofrestredig.[[cite:f16c-cadw-dolauhirion]]",
         "## Teulu o adeiladwyr",
-        "Mae’r Bywgraffiadur yn rhestru pontydd o’i waith yn y Betws ym Morgannwg ac yn Wychtree yn ogystal ag ym Mrynbuga, "
-        "Pontardawe, Dolau-hirion, Aberafan a’r Clas-ar-Wy, rhai ohonynt yn fwâu sengl llai serth na Phontypridd. Gwnaeth "
+        "Mae’r Bywgraffiadur yn ychwanegu pont o’i waith yn Wychtree, "
+        "ac yn dweud bod rhai o’i bontydd yn fwâu sengl llai serth na Phontypridd. Gwnaeth "
         "lawer o waith ar bontydd yn Sir Fynwy, a chymerodd gontract i ailgodi’r bont yng Nghas-gwent, er na chododd hi yn y "
-        "diwedd. Aeth tri o’i feibion ymlaen â’r grefft; lladdwyd y pedwerydd, William, yn Gibraltar adeg "
+        "diwedd. Heblaw’r tri mab a aeth ymlaen â’r grefft, lladdwyd pedwerydd, William, yn Gibraltar adeg "
         "rhyfel.[[cite:f16c-dwb-wedwards]]",
         "Adroddir ei stori yn llawn yn llyfr H. P. Richards o 2006, William Edwards, Architect, Builder, Minister: A Builder "
         "for Both Worlds, a gyhoeddwyd gan Amgueddfa Pontypridd. Mae’r teitl yn ei dweud hi’n dda. Ar y bryn yn y Groes-wen a "

@@ -396,7 +396,7 @@ ADD["place:carewcross"] = dict(
         "Samuel Lewis, in 1849, thought the name of the parish might once have been written Caerau, from the old British forts on whose sites the castle was raised. Carew then held 1,056 people over 5,256 acres, and its chief produce was corn, cattle, butter and cheese. About eighty people worked in its limestone quarries, whose stone went by small craft of twelve or fifteen tons to the upper parts of the county and to Cardiganshire, and from the high ground called the Ridgeway there were fine views over the inlets of the Haven.[[cite:f29a-lewis-carew]]",
         "Lewis remembered too the great days of the castle beside the cross. Sir Rhys ap Thomas, a Knight of the Garter, kept St George’s day at Carew with princely magnificence, entertaining six hundred of the nobility and gentry of the country around, whom he feasted for a whole week with jousts, tournaments and other exercises of chivalry.[[cite:f29a-lewis-carew]]",
         "## A King’s Memorial",
-        "Through all these changes the stone has kept its witness. Cadw calls it a memorial to a fallen Welsh king, and its Latin words still name him: the cross of Margiteut son of Etguin, Maredudd, a descendant of Hywel Dda, who ruled Deheubarth and died in battle in 1035. Standing thirteen feet high, it inspired the sign of Cadw, which cares for the historic places of Wales.[[cite:g06-cadw-carewcross]]",
+        "Through all these changes the stone has kept its witness. Cadw calls it a memorial to a fallen Welsh king, and its Latin words still name him: the cross of Margiteut son of Etguin, Maredudd, a descendant of Hywel Dda, who ruled Deheubarth and died in battle in 1035.[[cite:g06-cadw-carewcross]]",
     ],
     cy=[
         "## Hywel, brawd y brenin",
@@ -407,7 +407,7 @@ ADD["place:carewcross"] = dict(
         "Tybiai Samuel Lewis, yn 1849, y gallai enw’r plwyf fod wedi’i ysgrifennu gynt yn Gaerau, o’r hen gaerau Brythonig y codwyd y castell ar eu safleoedd. Yr oedd yng Nghaeriw y pryd hwnnw 1,056 o bobl ar 5,256 erw, ac ŷd, gwartheg, menyn a chaws oedd ei brif gynnyrch. Gweithiai tua phedwar ugain o bobl yn ei chwareli calch, ac âi’r garreg mewn llongau bychain deuddeg neu bymtheg tunnell i rannau uchaf y sir ac i Geredigion, ac o’r tir uchel a elwir y Ridgeway ceid golygfeydd braf dros gilfachau’r Aberdaugleddau.[[cite:f29a-lewis-carew]]",
         "Cofiai Lewis hefyd ddyddiau mawr y castell wrth ymyl y groes. Cadwodd Syr Rhys ap Thomas, Marchog y Gardas, ddydd San Siôr yng Nghaeriw yn dywysogaidd ei ysblander, gan groesawu chwe chant o uchelwyr a bonedd y wlad o amgylch, a’u gwledda am wythnos gyfan gydag ymwan, twrnameintiau a champau marchogaeth eraill.[[cite:f29a-lewis-carew]]",
         "## Cofeb brenin",
-        "Trwy’r holl newidiadau hyn mae’r maen wedi cadw ei dystiolaeth. Geilw Cadw hi’n gofeb i frenin o Gymro a syrthiodd, ac mae ei geiriau Lladin yn ei enwi o hyd: croes Margiteut fab Etguin, Maredudd, un o ddisgynyddion Hywel Dda, a deyrnasodd ar Ddeheubarth ac a fu farw mewn brwydr yn 1035. Yn dair troedfedd ar ddeg o uchder, hi a ysbrydolodd arwydd Cadw, sy’n gofalu am leoedd hanesyddol Cymru.[[cite:g06-cadw-carewcross]]",
+        "Trwy’r holl newidiadau hyn mae’r maen wedi cadw ei dystiolaeth. Geilw Cadw hi’n gofeb i frenin o Gymro a syrthiodd, ac mae ei geiriau Lladin yn ei enwi o hyd: croes Margiteut fab Etguin, Maredudd, un o ddisgynyddion Hywel Dda, a deyrnasodd ar Ddeheubarth ac a fu farw mewn brwydr yn 1035.[[cite:g06-cadw-carewcross]]",
     ],
 )
 
