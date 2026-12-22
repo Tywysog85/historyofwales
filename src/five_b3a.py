@@ -320,7 +320,7 @@ ADD["event:Dafydd, Prince of Wales"] = dict(
         "For the first time since his father’s great days, the princes of Wales stood under one leader. That same year died Maredudd ap Robert, whom the chronicle calls ‘the chief counsellor of Wales’, after taking the habit of a monk at Strata Florida.[[cite:f3a-brut-1240s]]",
         "## Deganwy, 1245",
         "Then Henry came again. In 1245 he gathered the power of England and Ireland, says the Brut, meaning to bring all Wales under him, and came to Deganwy. He fortified the castle and left knights in it, but he went back to England leaving an immense number of his army dead and unburied, some slain and others drowned.[[cite:f3a-brut-1240s]]",
-        "The following year, which the chronicle remembers as ‘a rainy year’, Dafydd died at Aber in the month of March, and was buried with his father at Aberconwy. Because he left no child, his nephews Owain and Llywelyn, the sons of his brother Gruffudd, reigned after him and divided the land between them on the advice of good men.[[cite:f3a-brut-1240s]]",
+        "The following year, which the chronicle remembers as ‘a rainy year’, Dafydd died at Aber, and was buried with his father at Aberconwy. Because he left no child, his nephews Owain and Llywelyn, the sons of his brother Gruffudd, reigned after him and divided the land between them on the advice of good men.[[cite:f3a-brut-1240s]]",
         "His reign had lasted only six years, but in that time he had held the princes of Wales together and turned back the king’s army at Deganwy, and the nephew who would one day be recognised as Prince of Wales learned his craft in Dafydd’s Gwynedd.",
     ],
     cy=[
@@ -335,7 +335,7 @@ ADD["event:Dafydd, Prince of Wales"] = dict(
         "Am y tro cyntaf er dyddiau mawr ei dad, safai tywysogion Cymru dan un arweinydd. Y flwyddyn honno bu farw Maredudd ap Robert, a eilw’r brut yn ‘ben cynghorwr Cymru’, wedi cymryd abid mynach yn Ystrad Fflur.[[cite:f3a-brut-1240s]]",
         "## Degannwy, 1245",
         "Yna daeth Harri eto. Yn 1245 casglodd nerth Lloegr ac Iwerddon, medd y Brut, gan fwriadu dwyn Cymru gyfan dano, a daeth i Ddegannwy. Cadarnhaodd y castell a gadael marchogion ynddo, ond aeth yn ôl i Loegr gan adael aneirif o’i lu yn gelanedd heb eu claddu, rhai wedi’u lladd ac eraill wedi boddi.[[cite:f3a-brut-1240s]]",
-        "Y flwyddyn ganlynol, a gofia’r brut fel ‘blwyddyn lawog’, bu farw Dafydd yn Aber ym mis Mawrth, a’i gladdu gyda’i dad yn Aberconwy. Gan na adawodd blentyn, teyrnasodd ei neiaint Owain a Llywelyn, meibion ei frawd Gruffudd, ar ei ôl, a rhannu’r tir rhyngddynt ar gyngor gwyrda.[[cite:f3a-brut-1240s]]",
+        "Y flwyddyn ganlynol, a gofia’r brut fel ‘blwyddyn lawog’, bu farw Dafydd yn Aber, a’i gladdu gyda’i dad yn Aberconwy. Gan na adawodd blentyn, teyrnasodd ei neiaint Owain a Llywelyn, meibion ei frawd Gruffudd, ar ei ôl, a rhannu’r tir rhyngddynt ar gyngor gwyrda.[[cite:f3a-brut-1240s]]",
         "Chwe blynedd yn unig y parhaodd ei deyrnasiad, ond yn yr amser hwnnw daliodd dywysogion Cymru ynghyd a throi byddin y brenin yn ôl yn Negannwy, a dysgodd y nai a fyddai un dydd yn cael ei gydnabod yn Dywysog Cymru ei grefft yng Ngwynedd Dafydd.",
     ],
 )

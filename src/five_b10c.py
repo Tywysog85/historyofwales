@@ -1053,8 +1053,7 @@ ADD["town:town-pencader"] = dict(
         "means ‘the head chair’. It lay in a vale on the banks of the Tâfwili stream, which falls into the Teifi, and "
         "the road from Carmarthen to Lampeter ran through the village.[[cite:f10c-lewis-pencader]]",
         "The road was far older than the village. A Roman road from Carmarthen to Lampeter had passed through the "
-        "chapelry, so the way that brought Henry II and his army here had been trodden since Roman times.[[cite:f10c-lewis-pencader]]  Lewis also remembered that the king had come in 1163 against Rhys ap Gruffudd and, after the two came to "
-        "terms, went back to England taking nephews of Rhys as hostages.[[cite:f10c-lewis-pencader]]",
+        "chapelry, so the way that brought Henry II and his army here had been trodden since Roman times.[[cite:f10c-lewis-pencader]]",
         "The old chapel of Pencader had been in ruins for more than a century by Lewis’s day, but its graveyard was "
         "still kept with care. A British school was opened in the village in 1846.[[cite:f10c-lewis-pencader,f10c-lewis-llanfihangel]]",
         "## St Michael’s above the Teifi",
@@ -1092,9 +1091,7 @@ ADD["town:town-pencader"] = dict(
         "yw ‘pen y gadair’. Gorweddai mewn dyffryn ar lan nant Tâfwili, sy’n llifo i Deifi, ac âi’r ffordd o Gaerfyrddin "
         "i Lanbedr drwy’r pentref.[[cite:f10c-lewis-pencader]]",
         "Roedd y ffordd yn llawer hŷn na’r pentref. Aethai ffordd Rufeinig o Gaerfyrddin i Lanbedr drwy’r gapelwriaeth, "
-        "felly roedd y ffordd a ddaeth â Harri II a’i fyddin yma wedi’i throedio ers oes y Rhufeiniaid.[[cite:f10c-lewis-pencader]]  Cofiai "
-        "Lewis hefyd i’r brenin ddod yn 1163 yn erbyn Rhys ap Gruffudd ac, wedi i’r ddau gytuno, iddo fynd yn ôl i Loegr "
-        "gan fynd â neiaint Rhys yn wystlon.[[cite:f10c-lewis-pencader]]",
+        "felly roedd y ffordd a ddaeth â Harri II a’i fyddin yma wedi’i throedio ers oes y Rhufeiniaid.[[cite:f10c-lewis-pencader]]",
         "Roedd hen gapel Pencader yn adfail ers dros ganrif erbyn dydd Lewis, ond cedwid ei fynwent yn ofalus o hyd. "
         "Agorwyd ysgol Frutanaidd yn y pentref yn 1846.[[cite:f10c-lewis-pencader,f10c-lewis-llanfihangel]]",
         "## Eglwys Mihangel uwch Teifi",
