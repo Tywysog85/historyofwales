@@ -66,7 +66,7 @@ _P = {
     "kervit-vrten": (
         "A song for Aeddan", "Kervit vrten", _K_PRAISE,
         "A short praise poem that opens with the song of Cyridwen, like the poem before it, and praises a generous prince called Aeddan.",
-        "Cerdd fawl fer sy’n agor â chân Ceridwen, fel y gerdd o’i blaen, ac yn moli pennaeth hael o’r enw Aeddan.",
+        "Cerdd fawl fer sy’n agor â chân Ceridwen, fel y gerdd o’i blaen, ac yn moli arglwydd hael o’r enw Aeddan.",
         "Its first lines are almost the same as the opening of God the Lord, and the poet again names Cuhelyn the wise, so it is thought to be by the same hand. D. Silvan Evans took it to be made for a prince named Aeddan.[[cite:bb-skene1,bb-skene2]]",
         "Mae ei llinellau cyntaf bron yr un fath â dechrau Deus Rên, ac mae’r bardd eto’n enwi Cuhelyn ddoeth, felly credir mai’r un llaw a’i lluniodd. Credai D. Silvan Evans mai i bennaeth o’r enw Aeddan y canwyd hi.[[cite:bb-skene1,bb-skene2]]",
         "Aeddan is ‘the lion’. His horses are splendid and hundreds respect him; he is the nation’s refuge, a broad defence ‘like a ship to the suppliant, and a port to the minstrel’. The bards, says the note to the poem, vied with one another to sing his praise. It ends with a wish for peace from this day on.[[cite:bb-skene1,bb-skene2]]",

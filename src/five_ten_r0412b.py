@@ -542,7 +542,7 @@ ADD["town:town-trawsfynydd"] = dict(
         "Through all these changes one door in the parish stayed open. Gerald Williams, Hedd Wyn’s nephew, was born "
         "at Yr Ysgwrn in 1929, and he gave his life to welcoming the visitors who came to see the Black Chair and the "
         "poet’s home, keeping the door open just as his family had done since 1917.[[cite:r0412b-eryri-traws]] From the "
-        "stone of Porius to the chair in the farmhouse kitchen, I find that Trawsfynydd has always known how to keep its "
+        "stone of Porius to the chair in the farmhouse kitchen, Trawsfynydd has always known how to keep its "
         "memories, and how to share them with all who come across the mountain.",
     ],
     cy=[
@@ -636,7 +636,7 @@ ADD["town:town-trawsfynydd"] = dict(
         "Drwy’r holl newidiadau hyn arhosodd un drws yn y plwyf ar agor. Ganed Gerald Williams, nai Hedd Wyn, yn yr "
         "Ysgwrn yn 1929, a rhoddodd ei fywyd i groesawu’r ymwelwyr a ddeuai i weld y Gadair Ddu a chartref y bardd, gan "
         "gadw’r drws yn agored fel y gwnaethai ei deulu er 1917.[[cite:r0412b-eryri-traws]] O garreg Porius hyd at y "
-        "gadair yng nghegin y ffermdy, gwelaf fod Trawsfynydd wedi gwybod erioed sut i gadw ei hatgofion, a sut i’w "
+        "gadair yng nghegin y ffermdy, mae Trawsfynydd wedi gwybod erioed sut i gadw ei hatgofion, a sut i’w "
         "rhannu â phawb a ddaw dros y mynydd.",
     ],
 )

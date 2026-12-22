@@ -313,8 +313,8 @@ _c("t3e-hansard-tips-1968", ("Hansard, 1968", "Hansard, 1968"), "Mines and Quarr
    "https://api.parliament.uk/historic-hansard/commons/1968/nov/07/mines-and-quarries-tips-bill")
 _c("t3e-nation-dewinton", ("Nation.Cymru", "Nation.Cymru"), "Anti-fascist battle to be commemorated with new blue plaque",
    ("Nation.Cymru, 25 May 2026", "Nation.Cymru, 25 Mai 2026"),
-   "On 11 June 1936 some 6,000 people gathered at De Winton Field, Tonypandy, to oppose a rally of the British Union of Fascists, which was abandoned after about 30 minutes; a separate blue plaque to the miners’ leader A. J. Cook, who was also arrested after the Battle of De Winton Field, is displayed at the Rhondda Heritage Park Museum in Trehafod.",
-   "Ar 11 Mehefin 1936 ymgasglodd tua 6,000 o bobl ar Gae De Winton, Tonypandy, i wrthwynebu cyfarfod gan Undeb Ffasgwyr Prydain, a roddwyd heibio ar ôl tua 30 munud; mae plac glas ar wahân i arweinydd y glowyr A. J. Cook, a arestiwyd hefyd ar ôl Brwydr Cae De Winton, i’w weld yn Amgueddfa Parc Treftadaeth y Rhondda yn Nhrehafod.",
+   "On 11 June 1936 some 6,000 people gathered at De Winton Field, Tonypandy, to oppose a rally of the British Union of Fascists, which was abandoned after about 30 minutes; a separate blue plaque to the miners’ leader A. J. Cook is displayed at the Rhondda Heritage Park Museum in Trehafod.",
+   "Ar 11 Mehefin 1936 ymgasglodd tua 6,000 o bobl ar Gae De Winton, Tonypandy, i wrthwynebu cyfarfod gan Undeb Ffasgwyr Prydain, a roddwyd heibio ar ôl tua 30 munud; mae plac glas ar wahân i arweinydd y glowyr A. J. Cook i’w weld yn Amgueddfa Parc Treftadaeth y Rhondda yn Nhrehafod.",
    "https://nation.cymru/news/anti-fascist-battle-to-be-commemorated-with-new-blue-plaque/")
 
 ADD["town-trehafod"] = dict(en=[
@@ -326,7 +326,7 @@ ADD["town-trehafod"] = dict(en=[
     "## The tip moved",
     "After the Aberfan disaster the tips of Wales were looked at again. In 1968 the Secretary of State for Wales, George Thomas, told the House of Commons that the Lewis Merthyr tip at Trehafod was immense, on a steep slope above houses. It showed no sign of moving, but the shale was to be carried away to a flat site on the mountain top, out of sight of the village.[[cite:t3e-hansard-tips-1968]]",
     "## A.J. Cook",
-    "The Heritage Park keeps the memory of the miners’ own leaders too. A blue plaque at its museum honours A.J. Cook, leader of the miners, who was among those arrested after thousands stood against a fascist rally at De Winton Field, Tonypandy, in 1936.[[cite:t3e-nation-dewinton]]",
+    "The Heritage Park keeps the memory of the miners’ own leaders too. A blue plaque at its museum honours A.J. Cook, who came to work at the Lewis Merthyr Colliery at nineteen, chaired its lodge of the South Wales Miners’ Federation, and from 1924 until his death in 1931 was national secretary of the Miners’ Federation of Great Britain.[[cite:t3e-nation-dewinton]][[cite:sf21a7-dwb-cook]]",
 ], cy=[
     "## Y rheilffordd i’r Barri",
     "Daeth Trehafod, ym mhorth y Rhondda, yn yr 1880au yn ddechrau rheilffordd enwog. Wedi blino ar ddociau prysur a chostau uchel Caerdydd, enillodd David Davies a pherchnogion glo’r Rhondda Ddeddf Seneddol yn 1884 ar gyfer doc newydd yn y Barri. Dechreuodd y gwaith y mis Tachwedd hwnnw ar y doc ac ar 27 milltir o reilffordd a seidins yn cysylltu’r Barri â Threhafod, ac agorodd y doc a’r rheilffordd ar yr un diwrnod yn 1889.[[cite:t3e-barry-railway]]",
@@ -336,7 +336,7 @@ ADD["town-trehafod"] = dict(en=[
     "## Symud y domen",
     "Ar ôl trychineb Aberfan edrychwyd eto ar domennydd Cymru. Yn 1968 dywedodd Ysgrifennydd Gwladol Cymru, George Thomas, wrth Dŷ’r Cyffredin fod tomen Lewis Merthyr yn Nhrehafod yn anferth, ar lethr serth uwchben tai. Nid oedd arwydd ei bod yn symud, ond roedd y siâl i’w gludo i safle gwastad ar ben y mynydd, o olwg y pentref.[[cite:t3e-hansard-tips-1968]]",
     "## A.J. Cook",
-    "Mae’r Parc Treftadaeth yn cadw cof arweinwyr y glowyr eu hunain hefyd. Mae plac glas yn ei amgueddfa yn anrhydeddu A.J. Cook, arweinydd y glowyr, a oedd ymhlith y rhai a arestiwyd wedi i filoedd sefyll yn erbyn cyfarfod ffasgaidd ar Gae De Winton, Tonypandy, yn 1936.[[cite:t3e-nation-dewinton]]",
+    "Mae’r Parc Treftadaeth yn cadw cof arweinwyr y glowyr eu hunain hefyd. Mae plac glas yn ei amgueddfa yn anrhydeddu A.J. Cook, a ddaeth i weithio i Lofa’r Lewis Merthyr yn bedair ar bymtheg oed, a fu’n gadeirydd ei chyfrinfa o Ffederasiwn Glowyr De Cymru, ac a fu o 1924 hyd ei farw yn 1931 yn ysgrifennydd cenedlaethol Ffederasiwn Glowyr Prydain Fawr.[[cite:t3e-nation-dewinton]][[cite:sf21a7-dwb-cook]]",
 ])
 
 # ---------------------------------------------------------------- Penclawdd
@@ -456,7 +456,7 @@ ADD["town-trellech"] = dict(en=[
     "## A town of iron",
     "Trellech was most likely founded to work the iron ore and charcoal of the hills around it. Archaeologists have dug many times in the fields west of the church and south of the village, and the old town is linked with fishponds, a churchyard cross, a medieval park and the holy well. The great raid of 1291, which left the town largely destroyed, began with a quarrel over deer said to have been poached.[[cite:t3e-coflein-trellech-town]]",
     "## Tump Terret",
-    "The castle is first mentioned in 1231, but by 1306 it was only the ‘site of’ a castle. A survey beneath the grass has found the remains of buildings in the bailey to the north and north-east of the mound. In the 1800s a summer house was built on its top, and Court Farm, to the south, may stand within a further enclosure of the castle.[[cite:t3e-coflein-tumpterret]]",
+    "By 1306 only the ‘site of’ a castle was recorded. A survey beneath the grass has found the remains of buildings in the bailey to the north and north-east of the mound. In the 1800s a summer house was built on its top, and Court Farm, to the south, may stand within a further enclosure of the castle.[[cite:t3e-coflein-tumpterret]]",
 ], cy=[
     "## Ugain ffordd o sillafu enw",
     "Ychydig o leoedd yng Nghymru a ysgrifennwyd mewn cymaint o ffyrdd. Mae gan y cofnod hynaf, o 1132, Trylec; ddwy ganrif yn ddiweddarach Trillek ydyw; yn y 1400au Tryllek neu Trilleg; ac yn 1763 Trellage. Mae map John Speed o Sir Fynwy yn 1610 yn ei galw’n Trylegh. Mae lliain sychu llestri a werthir yn y pentref yn rhestru 22 sillafiad, ac mae rhai’n cyfrif dros 30. Siaredid Cymraeg, Saesneg ac, yn oes y Normaniaid, Ffrangeg yma, ac ysgrifennai pob clerc ei ddyfaliad gorau.[[cite:t3e-bbc-trellech-spellings]]",
@@ -464,7 +464,7 @@ ADD["town-trellech"] = dict(en=[
     "## Tref haearn",
     "Sefydlwyd Tryleg mae’n debyg i weithio mwyn haearn a siarcol y bryniau o’i chwmpas. Mae archaeolegwyr wedi cloddio sawl gwaith yn y caeau i’r gorllewin o’r eglwys ac i’r de o’r pentref, ac mae cysylltiad rhwng yr hen dref a phyllau pysgod, croes yn y fynwent, parc canoloesol a’r ffynnon sanctaidd. Dechreuodd cyrch mawr 1291, a adawodd y dref wedi’i dinistrio i raddau helaeth, gyda chweryl ynghylch ceirw y dywedid iddynt gael eu potsian.[[cite:t3e-coflein-trellech-town]]",
     "## Twmpath Terret",
-    "Sonnir am y castell gyntaf yn 1231, ond erbyn 1306 nid oedd ond ‘safle’ castell. Mae arolwg o dan y glaswellt wedi dod o hyd i olion adeiladau yn y beili i’r gogledd a’r gogledd-ddwyrain o’r twmpath. Yn yr 1800au codwyd tŷ haf ar ei ben, ac efallai fod Court Farm, i’r de, yn sefyll o fewn clostir arall o’r castell.[[cite:t3e-coflein-tumpterret]]",
+    "Erbyn 1306 dim ond ‘safle’ castell a gofnodwyd. Mae arolwg o dan y glaswellt wedi dod o hyd i olion adeiladau yn y beili i’r gogledd a’r gogledd-ddwyrain o’r twmpath. Yn yr 1800au codwyd tŷ haf ar ei ben, ac efallai fod Court Farm, i’r de, yn sefyll o fewn clostir arall o’r castell.[[cite:t3e-coflein-tumpterret]]",
 ])
 
 # ---------------------------------------------------------------- Llanthony

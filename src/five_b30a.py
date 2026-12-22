@@ -969,7 +969,7 @@ ADD["event:The Annals of Wales"] = dict(
         "## A Book That Travelled",
         "The manuscript that keeps them has had a long journey of its own. Lloyd notes that Harley 3859 once belonged to the "
         "abbey of Montauban in the south of France, and that it was copied from an older book in the Hiberno-Saxon hand of the "
-        "end of the tenth century, with the Welsh names all in their Old Welsh form. He called it ‘a tenth-century "
+        "end of the tenth century, with the Welsh names all spelled as they were written in that century. He called it ‘a tenth-century "
         "contribution to the history of Wales’, its annals and pedigrees ‘of high value’.[[cite:f21c-lloyd1-annals]] Dumville "
         "adds that from the fourteenth century to the early eighteenth it was in "
         "Italy.[[cite:td2711c-dumville]]",

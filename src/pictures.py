@@ -1147,21 +1147,31 @@ def dress(path, era, html):
         return html
     end = html.find("</header>", m.end())
     seg = html[m.start():end]
-    if 'class="scene photo"' in seg:  # a legend with its own photograph already
-        return html
+    if 'class="scene photo"' in seg:  # a legend with its own photograph already: only its details are added
+        own = re.search(r'src="legends/([\w-]+)\.webp"', seg)
+        if own and own.group(1) in A.LEGEND_PHOTOS and "hero-credit" not in seg:
+            k = seg.rfind("</div>")
+            seg = seg[:k] + credit("l:" + own.group(1)) + seg[k:]
+        return html[:m.start()] + seg + html[end:]
     ref = for_page(path, era)
     if not ref:
         MISSING.append(path)
         return html
     pic = hero_img(ref, frame=framed(path, ref))
-    pic = f'<div class="hero-art{" framed" if "hero-frame" in pic else ""}">{pic}</div>'
+    pic, cut, frame = pic.partition('<img class="hero-frame')
+    frame = cut + frame
+    pic = f'<div class="hero-art{" framed" if frame else ""}">{pic}</div>'
     if '<div class="hero-art">' in seg:
         seg = _ART.sub(lambda _: pic, seg, count=1)
     else:
         seg = _ILL.sub("", seg, count=1)
         seg = seg.replace(m.group(0), f'<header class="era-hero has-art{m.group(1)}"{m.group(2)}>{pic}', 1)
     k = seg.rfind("</div>")
-    seg = seg[:k] + credit(ref) + seg[k:]
+    if frame:   # the picture stands beside the words with its details straight under it (Ifan, 22 December 2026)
+        w = seg.index('<div class="wrap">') + len('<div class="wrap">')
+        seg = f'{seg[:w]}<div class="hero-words">{seg[w:k]}</div><div class="hero-fig">{frame}{credit(ref)}</div>{seg[k:]}'
+    else:
+        seg = seg[:k] + credit(ref) + seg[k:]
     return html[:m.start()] + seg + html[end:]
 
 

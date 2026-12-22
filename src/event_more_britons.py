@@ -67,26 +67,24 @@ ADD["The Mold gold cape"] = dict(en=[
 
 ADD["Copper at Parys Mountain"] = dict(en=[
     "## The mountain’s names",
-    "Mynydd Parys rises just south of Amlwch.[[cite:g12-bbc-parys-nw]] Its old name was Trysglwyn, and it is said to have taken its later name from Robert Parys the younger, one of the commissioners who, in the reign of Henry IV, fined the men of Anglesey who had risen with Owain Glyndŵr.[[cite:g23-lewis-amlwch]] Copper was mined here in the Bronze Age, in the first half of the second millennium BC, and the old workings found deep inside the mountain are among the earliest mining sites known in the UK.[[cite:parys-pps]]",
+    "Mynydd Parys rises just south of Amlwch.[[cite:g12-bbc-parys-nw]] Its old name was Trysglwyn, and it is said to have taken its later name from Robert Parys the younger, one of the commissioners who, in the reign of Henry IV, fined the men of Anglesey who had risen with Owain Glyndŵr.[[cite:g23-lewis-amlwch]]",
     "## The second age of copper",
     "On 2 March 1768 the men of the mine captain Jonathan Roose struck the ore in quantity, and the miner who found it, Rowland Pugh, was rewarded with a rent-free cottage for life.[[cite:cu-roose,g12-bbc-parys-nw]] Under Thomas Williams, the Anglesey lawyer the miners called Twm Chwarae Teg, the Amlwch mines became the world’s most important producers of copper. In the 1780s their copper dominated the markets of the world, and it sheathed the warships of the navy.[[cite:g12-bbc-parys-nw,g12-bbc-parys-hh]]",
 ], cy=[
     "## Enwau’r mynydd",
-    "Mae Mynydd Parys yn codi ychydig i’r de o Amlwch.[[cite:g12-bbc-parys-nw]] Trysglwyn oedd ei hen enw, a dywedir iddo gael ei enw diweddarach gan Robert Parys yr ieuengaf, un o’r comisiynwyr a fu, yn nheyrnasiad Harri IV, yn dirwyo gwŷr Môn a gododd gydag Owain Glyndŵr.[[cite:g23-lewis-amlwch]] Cloddiwyd copr yma yn Oes yr Efydd, yn hanner cyntaf yr ail fileniwm CC, ac mae’r hen weithfeydd a gafwyd yn ddwfn yn y mynydd ymhlith y safleoedd mwyngloddio cynharaf y gwyddys amdanynt yn y Deyrnas Unedig.[[cite:parys-pps]]",
+    "Mae Mynydd Parys yn codi ychydig i’r de o Amlwch.[[cite:g12-bbc-parys-nw]] Trysglwyn oedd ei hen enw, a dywedir iddo gael ei enw diweddarach gan Robert Parys yr ieuengaf, un o’r comisiynwyr a fu, yn nheyrnasiad Harri IV, yn dirwyo gwŷr Môn a gododd gydag Owain Glyndŵr.[[cite:g23-lewis-amlwch]]",
     "## Ail oes y copr",
     "Ar 2 Mawrth 1768 trawodd dynion capten y gwaith, Jonathan Roose, ar y mwyn mewn digonedd, a chafodd y mwynwr a’i darganfu, Rowland Pugh, fwthyn yn ddi-rent am oes yn wobr.[[cite:cu-roose,g12-bbc-parys-nw]] Dan Thomas Williams, y cyfreithiwr o Fôn a alwai’r mwynwyr yn Twm Chwarae Teg, daeth gweithfeydd Amlwch yn gynhyrchwyr copr pwysicaf y byd. Yn y 1780au roedd eu copr yn rheoli marchnadoedd y byd, ac yn gorchuddio llongau rhyfel y llynges.[[cite:g12-bbc-parys-nw,g12-bbc-parys-hh]]",
 ])
 
 ADD["The Caergwrle bowl"] = dict(en=[
-    "## A boat of gold",
-    "Why make a boat of shale and gold? Amgueddfa Cymru reads the bowl as a sea-going boat: the zigzags round the base are waves, the long triangles are oars, the eyes on the prow and the stern kept the sailors safe, and the circles below the gunwale are the shields of its voyagers, or perhaps discs of the sun.[[cite:g24-museum-caergwrle-bowl]] Its materials speak of far journeys too: shale from Dorset, tin from Cornwall and gold from Ireland or Wales.[[cite:g24-museum-caergwrle-bowl]]",
+    "## Gold before the bowl",
     "Gold had been worked in Wales long before the bowl was made. One of the earliest gold ornaments from Wales is a lunula, a crescent-shaped collar of the early Bronze Age, and its decoration is like that on a number of the Beaker pots of Wales.[[cite:g40-museum-lunula]]",
     "The bowl may be small, but it shows that the people of north-east Wales (Clwyd) shared in the greatest ideas of the Bronze Age world, and made one of its most beautiful things.",
     "## The castle hill",
     "The castle on the hill above the field was built between 1278 and 1282 by Dafydd ap Gruffudd, on lands given him by Edward I, and its ruins look far out over Cheshire.[[cite:g24-cadw-caergwrle,g24-bbc-caergwrle]] Cadw now uses its Welsh name, Castell Caergwrle, in English too.[[cite:g24-cadw-names]]",
 ], cy=[
-    "## Cwch o aur",
-    "Pam gwneud cwch o siâl ac aur? Mae Amgueddfa Cymru yn darllen y bowlen fel cwch môr: tonnau yw’r igam-ogamau o gwmpas y gwaelod, rhwyfau yw’r trionglau hir, cadwai’r llygaid ar y blaen a’r starn y morwyr yn ddiogel, a’r cylchoedd dan yr ymyl yw tarianau ei mordeithwyr, neu ddisgiau’r haul efallai.[[cite:g24-museum-caergwrle-bowl]] Mae ei defnyddiau’n sôn am deithiau pell hefyd: siâl o Ddorset, tun o Gernyw ac aur o Iwerddon neu Gymru.[[cite:g24-museum-caergwrle-bowl]]",
+    "## Aur cyn y bowlen",
     "Roedd aur yn cael ei weithio yng Nghymru ymhell cyn gwneud y bowlen. Un o addurniadau aur cynharaf Cymru yw lunula, coler ar ffurf cilgant o Oes yr Efydd gynnar, ac mae ei haddurn yn debyg i’r addurn ar nifer o botiau Biceri Cymru.[[cite:g40-museum-lunula]]",
     "Efallai fod y bowlen yn fach, ond mae’n dangos bod pobl gogledd-ddwyrain Cymru (Clwyd) yn rhannu syniadau mwyaf byd Oes yr Efydd, ac wedi gwneud un o’i bethau harddaf.",
     "## Bryn y castell",
@@ -129,26 +127,26 @@ ADD["Castell Henllys"] = dict(en=[
     "## Built by master craftsmen",
     "The great gateway was a long passage walled with stone between pairs of huge timber posts, which held a large gate and probably a bridge or tower above it, with two pairs of guard chambers. The archaeologists thought it was built by craftsmen who came from elsewhere to do the work.[[cite:lp-henllys-coflein]] The upright stones outside the gate, like those at the fort of Carn Alw, were replaced about 300 BC by a bank and ditch, and behind the rampart lay a store of several thousand sling stones.[[cite:lp-henllys-coflein]]",
     "## Building a house the old way",
-    "The roundhouses are rebuilt with the materials and methods of the Iron Age. The largest of them took 30 coppiced oaks, 90 coppiced hazels, 2,000 bundles of water reed and two miles of rope and twine of hemp.[[cite:lp-henllys-coflein]] Roundhouses and a granary now stand again on their original foundations, rebuilt with the materials and methods of prehistory.[[cite:lp-henllys-coflein,pl-pcnp-henllys]]",
+    "The roundhouses are rebuilt with the materials and methods of the Iron Age. The largest of them took 30 coppiced oaks, 90 coppiced hazels, 2,000 bundles of water reed and two miles of rope and twine of hemp.[[cite:lp-henllys-coflein]]",
     "## Lost and found",
     "Life inside the fort came to an end about the turn of the era, and in time the place was lost under trees and scrub, until it was named on an estate map late in the eighteenth century.[[cite:lp-henllys-coflein]] It stands on an inland promontory near Eglwyswrw, and today it is a centre for teaching and for training in archaeology, where the University of York has run digs year after year.[[cite:lp-henllys-coflein,henllys-ca]]",
 ], cy=[
     "## Gwaith meistri crefft",
     "Roedd y porth mawr yn gyntedd hir â muriau o gerrig rhwng parau o byst pren anferth, a ddaliai lidiart mawr a phont neu dŵr uwch ei ben yn ôl pob tebyg, gyda dau bâr o gelloedd gwarchod. Credai’r archaeolegwyr iddo gael ei godi gan grefftwyr a ddaeth o rywle arall i wneud y gwaith.[[cite:lp-henllys-coflein]] Disodlwyd y meini unionsyth y tu allan i’r porth, fel y rhai yng nghaer Carn Alw, tua 300 CC gan glawdd a ffos, a thu ôl i’r rhagfur roedd stôr o filoedd o gerrig tafl.[[cite:lp-henllys-coflein]]",
     "## Codi tŷ yn yr hen ffordd",
-    "Mae’r tai crwn wedi’u hailgodi â deunyddiau a dulliau Oes yr Haearn. Galwodd y mwyaf ohonynt am 30 o goed derw prysgoed, 90 o goed cyll prysgoed, 2,000 o sypiau o gyrs a dwy filltir o raff a llinyn cywarch.[[cite:lp-henllys-coflein]] Mae tai crwn ac ysgubor bellach yn sefyll eto ar eu sylfeini gwreiddiol, wedi’u hailgodi â deunyddiau a dulliau’r cynfyd.[[cite:lp-henllys-coflein,pl-pcnp-henllys]]",
+    "Mae’r tai crwn wedi’u hailgodi â deunyddiau a dulliau Oes yr Haearn. Galwodd y mwyaf ohonynt am 30 o goed derw prysgoed, 90 o goed cyll prysgoed, 2,000 o sypiau o gyrs a dwy filltir o raff a llinyn cywarch.[[cite:lp-henllys-coflein]]",
     "## Ar goll ac wedi’i chael",
     "Daeth bywyd y tu mewn i’r gaer i ben tua throad yr oes, ac ymhen amser collwyd y lle dan goed a phrysgwydd, nes iddo gael ei enwi ar fap ystad yn niwedd y ddeunawfed ganrif.[[cite:lp-henllys-coflein]] Saif ar bentir mewndirol ger Eglwyswrw, a heddiw mae’n ganolfan addysg a hyfforddiant mewn archaeoleg, lle mae Prifysgol Efrog wedi cynnal cloddiadau flwyddyn ar ôl blwyddyn.[[cite:lp-henllys-coflein,henllys-ca]]",
 ])
 
 ADD["Offerings at Llyn Cerrig Bach"] = dict(en=[
     "## The lake and the bog",
-    "Llyn Cerrig Bach lies on the edge of the airfield of RAF Valley. A few of the objects were found on the spot, after the peat had been dug from the boggy meadow at the margin of the lake; the rest turned up where that peat had been spread over the airfield. The gang chain alone is 3.1 metres long, with five neck rings.[[cite:g25-museum-gangchain]] Among the iron in the hoard were bars for trading.[[cite:g25-museum-cerrigbach]]",
-    "These were the treasures of the Britons themselves, offered to their gods. The hoard is now in the care of Amgueddfa Cymru, and its range and size make it of great importance for understanding the weapons, metalworking, tools and art of the Iron Age.[[cite:g25-museum-cerrigbach]]",
+    "Llyn Cerrig Bach lies on the edge of the airfield of RAF Valley.[[cite:g25-museum-gangchain]]",
+    "These were the treasures of the Britons themselves, offered to their gods, and the hoard is now in the care of Amgueddfa Cymru.[[cite:g25-museum-cerrigbach]]",
 ], cy=[
     "## Y llyn a’r gors",
-    "Mae Llyn Cerrig Bach ar ymyl maes awyr y Llu Awyr yn y Fali. Cafwyd ychydig o’r gwrthrychau yn y fan a’r lle, wedi i’r mawn gael ei gloddio o’r weirglodd gorsiog ar ymyl y llyn; daeth y gweddill i’r golwg lle taenwyd y mawn hwnnw dros y maes awyr. Mae’r gadwyn gaethion ei hun yn 3.1 metr o hyd, gyda phum coler gwddf.[[cite:g25-museum-gangchain]] Ymhlith yr haearn yn y celc roedd barrau ar gyfer masnachu.[[cite:g25-museum-cerrigbach]]",
-    "Trysorau’r Brythoniaid eu hunain oedd y rhain, a offrymwyd i’w duwiau. Mae’r celc bellach yng ngofal Amgueddfa Cymru, ac mae ei amrywiaeth a’i faint yn ei wneud yn bwysig iawn er mwyn deall arfau, gwaith metel, offer a chelfyddyd Oes yr Haearn.[[cite:g25-museum-cerrigbach]]",
+    "Mae Llyn Cerrig Bach ar ymyl maes awyr y Llu Awyr yn y Fali.[[cite:g25-museum-gangchain]]",
+    "Trysorau’r Brythoniaid eu hunain oedd y rhain, a offrymwyd i’w duwiau, ac mae’r celc bellach yng ngofal Amgueddfa Cymru.[[cite:g25-museum-cerrigbach]]",
 ])
 
 ADD["Tre’r Ceiri"] = dict(en=[
