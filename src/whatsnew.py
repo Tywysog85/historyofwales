@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-22", 'Twenty-Four More Old Welsh Texts Told in Full', 'Pedwar ar Hugain yn Rhagor o Hen Destunau Cymraeg yn Llawn',
+     'Twenty-four more old Welsh texts now have their full story: the Horses of the Heroes, Melwas and Gwenhwyfar, the Book of Teilo, the Welsh Holy Grail, the Harleian genealogies, the Annals of Owain Glyndŵr, Meilyr’s deathbed song, the elegy for Madog ap Maredudd, Hywel ab Owain’s boast and more.',
+     'Mae gan bedwar ar hugain yn rhagor o hen destunau Cymraeg eu stori lawn: Meirch yr Arwyr, Melwas a Gwenhwyfar, Llyfr Teilo, Y Greal Cymraeg, achau Harley, Annales Owain Glyndŵr, Marwysgafn Meilyr, marwnad Madog ap Maredudd, Gorhoffedd Hywel ab Owain a mwy.',
+     'text-greal.html'),
     ('2026-12-22', 'Freddie Welsh: the Page Has Grown', 'Freddie Welsh: Mae’r Dudalen wedi Tyfu', 'The page on Freddie Welsh has grown into a full story: the Pontypridd boy who crossed the Atlantic, the long chase for the title, Olympia in 1914 and the champion’s later years in America.', 'Mae’r dudalen am Freddie Welsh wedi tyfu’n stori lawn: y bachgen o Bontypridd a groesodd yr Iwerydd, yr ymgais hir am y bencampwriaeth, Olympia yn 1914 a blynyddoedd diweddarach y pencampwr yn America.', 'person-freddie-welsh.html'),
     ('2026-12-22', 'Teilo: the Page Has Grown', 'Teilo: Mae’r Dudalen wedi Tyfu', 'The page on Saint Teilo has grown into a full story: his birth at Penalun, Dewi and Padarn, seven years in Brittany, Llandeilo Fawr and Llandaff, the three bodies and the Gospels of his church.', 'Mae’r dudalen am Sant Teilo wedi tyfu’n stori lawn: ei eni ym Mhenalun, Dewi a Phadarn, saith mlynedd yn Llydaw, Llandeilo Fawr a Llandaf, y tri chorff ac Efengylau ei eglwys.', 'person-teilo.html'),
     ('2026-12-22', 'Saints of North Pembrokeshire: the Page Has Grown', 'Seintiau Gogledd Sir Benfro: Mae’r Dudalen wedi Tyfu', 'The page on the Saints of North Pembrokeshire has grown into a full story: Pebidiog and Cemais, the pilgrim road to St Davids, Saint Gwrw and Saint Edren, and George Owen’s country.', 'Mae’r dudalen am Seintiau Gogledd Sir Benfro wedi tyfu’n stori lawn: Pebidiog a Chemais, ffordd y pererinion i Dyddewi, Sant Gwrw a Sant Edren, a gwlad George Owen.', 'person-saints-of-north-pembrokeshire.html'),
@@ -4199,6 +4203,7 @@ NEWS.sort(key=lambda n: n[0], reverse=True)
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "2026-12-22|text-greal.html": ['texts/horses', 'texts/melwas', 'texts/knights', 'texts/treasures', 'texts/saints-descent', 'texts/prester', 'texts/teilo', 'texts/tysilio', 'texts/greal', 'texts/harleian', 'texts/bonedd', 'texts/cattwg', 'texts/iolo-poems', 'texts/annales-glyndwr', 'texts/owain-goch', 'texts/canu-llywelyn', 'texts/benfras', 'texts/marwysgafn-meilyr', 'texts/marwnad-madog', 'texts/gorhoffedd-hywel', 'texts/marwnad-llywelyn', 'texts/bleddyn', 'texts/troell-y-gwir', 'texts/ceiliog-bronfraith'],
     "2026-12-22|text-collen.html": ['texts/vortigern', 'texts/bown', 'texts/charlemagne', 'texts/ystorie', 'texts/segrave', 'texts/burial', 'texts/dunod', 'texts/arfon', 'texts/collen', 'texts/modron', 'texts/myrddin-wyllt', 'texts/amaethon', 'texts/giants', 'texts/animals', 'texts/trystan', 'texts/addaon', 'texts/cynddylan'],
     "2026-12-22|person-melangell.html": ['people/melangell', 'people/gwynllyw'],
     '2026-12-21|person-iorwerth-drwyndwn.html': ['people/iorwerth-drwyndwn', 'people/rhodri-ab-owain-gwynedd', 'people/morgan-ab-owain', 'places/tudor-merchants-house-tenby', 'places/llanerchaeron'],

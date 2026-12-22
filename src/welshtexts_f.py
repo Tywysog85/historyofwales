@@ -218,7 +218,7 @@ PAGES["harleian"] = dict(pEn=[
 ], people=["owain-ap-hywel", "hywel-dda", "cunedda"], links=[("book-historia.html", "The History of the Britons", "Historia Brittonum"), ("text-bonedd.html", "The descent of the men of the North", "Bonedd Gwŷr y Gogledd"), ("text-saints-descent.html", "The descent of the saints", "Bonedd y Saint")])
 
 PAGES["saints-descent"] = dict(pEn=[
-    "|| Oldest copy | Peniarth MS 16, early thirteenth century",
+    "|| Oldest copy | Peniarth MS 16, second half of the thirteenth century",
     "|| Other copies | Peniarth MS 45, the White Book of Rhydderch’s companion Peniarth 12, Hafod 2, and many more into the 1500s",
     "|| Perhaps first written | in Ceredigion about 1140",
     "Bonedd y Saint, the Descent of the Saints, sets out the family lines of the saints of Wales. Its oldest form is found in manuscripts of the thirteenth and fourteenth centuries, such as Peniarth 16 and 45, and it keeps what tradition handed down of the founders of the parish churches of Wales: their parentage, their churches and their feast days.[[cite:g83-lloyd-bonedd,nlw-pen16]]",
