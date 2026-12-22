@@ -80,6 +80,9 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **House names everywhere (22 Dec 2026 audit):** `src/house_names.py` runs after the sources are drawn: "north/south Wales" in lower case in notes, quotations and Google's hidden labels, and Eryri/Yr Wyddfa in the notes listed in `NOTES` (own words only, never inside quotes).
+- **Two buttons with one name:** `src/link_labels.py` adds "(town)", "(long read)" and so on when a button row has the same name twice for two pages; the build prints any pair it has no label for.
+- **Wrong person linked in a long read:** `STORY`, `PARA`, `ALSO` and `NOT_AFTER` in `src/mentions.py` settle one name in one story; `_NOT_THIS_PERSON` in `build.py` does the same for the "Meet a person" card.
 - **Welsh titles the place-name rule must not touch** (22 Dec 2026, cantrefi): `KEEP_BEFORE` in `src/placename_rule.py` lists words that stop a swap ("Edmyg Dinbych" praises Tenby, not Denbigh). Add the word there, not a span. Shared-name links between the two Cemais pages need a line each in `src/shared_names_ok.txt`; Wikimedia 429s: wait 30 s and rerun `tools/fetch_photos.py`.
 
 - **Fact-check builds that stop only at the end checks (22 Dec 2026):** if `CARDS=0 python3 build.py` stops on keep_info (a page lost citations from an earlier deliberate cut) and the cut is right, add the page to `src/page_keep_ok.txt`, then rerun just the end checks on the finished `_site` instead of a 30-minute rebuild: `python3 -c "import sys;sys.path.insert(0,'src');import keep_info,audit_checks,release_checks,shared_names,titlecheck,site_checks as S;keep_info.check('_site');audit_checks.check('_site');release_checks.check('_site');shared_names.check('_site');titlecheck.check('_site');S.cache_urls('_site')"`. Not for text changes: those need the full build. The place-name rule keeps "Lady of Snowdon" and "Justice of Snowdon" (titles regex in `src/placename_rule.py`).
