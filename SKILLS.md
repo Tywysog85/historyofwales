@@ -80,6 +80,8 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+
+- **Older In Brief/FAQ boxes win (22 Dec 2026):** inbrief_*.py and faq_*.py load in file-name order and keep the FIRST box for a page, so a regrown page's new box never shows while an older file (inbrief_top1, d211, d22a…) holds the key. Drop the old key with a small AST script (find the dict key, delete its lines from key to value end) and commit that file too.
 - **Build killed with no error (22 Dec 2026):** `build.py` peaks near 13.5 GB of the container's 15 GB, so running helpers or a second heavy job at the same time gets it OOM-killed silently (log just stops; `dmesg | tail` shows `oom-kill`). Run the build alone; start helpers after. A What's New title that starts with a number word ("Six Bells: …") trips `COUNT_TITLE` in the audit check: reword it ("The Village of Six Bells: …").
 - 3D viewer wrapper refresh (22 Dec 2026): `python3 tools/add_recon.py --cy <id>` rewrites only the tool-managed parts of a viewer (Welsh switch, `#hw-gate` Try again, `hw-inert`), never Ifan's model code; run it for every viewer when those parts change.
 - One-sided links in two languages (22 Dec 2026): for an outside site with a Welsh address, write two anchors `class="l-en"`/`class="l-cy"` (pairs in `data.py ONLINE`, uCy); `welshpages.split()` keeps the right one. Same trick for an alt title (`span.l-en lang="cy"` + `span.l-cy lang="en"`).
