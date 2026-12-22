@@ -533,6 +533,18 @@ EXTRA = {
     "Brecon Castle (geograph 4250259).jpg": ("Philip Pankhurst", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
            "Brecon Castle, raised by Bernard de Neufmarché after Bleddyn ap Maenarch, the last king of Brycheiniog, fell in 1093",
            "Castell Aberhonddu, a godwyd gan Bernard de Neufmarché wedi i Bleddyn ap Maenarch, brenin olaf Brycheiniog, syrthio yn 1093"),
+    # Archaeologia Cambrensis page of 22 Dec 2026 (/mnt/project-files/arch-camb/day6/newton-nottage-wire.txt)
+    "Porthcawl - Newton Church - geograph.org.uk - 6997951.jpg": ("Colin Smith", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "St John the Baptist’s church at Newton, with its saddle-backed tower, the old parish church of Newton Nottage",
+           "Eglwys Sant Ioan Fedyddiwr yn y Drenewydd, a’i thŵr talcennog, hen eglwys plwyf Drenewydd yn Notais"),
+    # Archaeologia Cambrensis page of 22 Dec 2026 (/mnt/project-files/arch-camb/day6/old-quay-house-wire.txt)
+    "The harbour, Tenby - geograph.org.uk - 1016019.jpg": ("Humphrey Bolton", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "The harbour at Tenby, the town at the seaward end of the Ritec marsh",
+           "Yr harbwr yn Ninbych-y-pysgod, y dref ym mhen môr cors y Ritec"),
+    # Archaeologia Cambrensis page of 22 Dec 2026 (/mnt/project-files/arch-camb/day6/roman-coins-wire.txt)
+    "Segontium Roman Fort - geograph.org.uk - 1287434.jpg": ("JThomas", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "The low stone walls of the buildings inside Segontium, the Roman fort on the hill above Caernarfon",
+           "Muriau cerrig isel yr adeiladau y tu mewn i Segontium, y gaer Rufeinig ar y bryn uwchben Caernarfon"),
     # Archaeologia Cambrensis page of 22 Dec 2026 (/mnt/project-files/arch-camb/day5/arvona-antiqua-wire.txt)
     "Bethesda winter.jpg": ("Maniac Pony", "CC BY 2.5", "https://creativecommons.org/licenses/by/2.5",
            "Bethesda in autumn, looking across the valley to the Penrhyn quarry and the mountains",

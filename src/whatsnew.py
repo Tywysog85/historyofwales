@@ -9,6 +9,18 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-22", "Newton Nottage: a Glamorgan Parish Between the Down and the Sea", "Drenewydd yn Notais: Plwyf ym Morgannwg rhwng y Waun a’r Môr",
+     "The old parish where Porthcawl now stands, from H. H. Knight’s account of 1853: the barrows and St David’s Well at Nottage, the church of St John with its carved stone pulpit, the well that rises with the tide, the heirs of the lords of Afan and the Welsh freehold of the manor.",
+     "Yr hen blwyf lle saif Porthcawl heddiw, o hanes H. H. Knight yn 1853: y crugiau a Ffynnon Dewi yn Notais, eglwys Sant Ioan a’i phulpud carreg cerfiedig, y ffynnon sy’n codi gyda’r llanw, etifeddion arglwyddi Afan a rhydd-ddaliad Cymreig y faenor.",
+     "story-newton-nottage.html"),
+    ("2026-12-22", "The Old Quay House, Penally", "Hen Dŷ’r Cei, Penalun",
+     "The stone cottage at the head of the Ritec marsh that Edward Laws drew in 1887, with its one great chimney and ‘old castle mortar’, and the Penally around it: Teilo’s Penalun, its carved crosses, its vaulted church and its old houses.",
+     "Y bwthyn carreg ym mhen uchaf cors y Ritec a luniodd Edward Laws yn 1887, â’i un simnai fawr a’i ‘morter hen gastell’, a Phenalun o’i gwmpas: Penalun Teilo, ei chroesau cerfiedig, ei heglwys gromennog a’i hen dai.",
+     "story-old-quay-house-penally.html"),
+    ("2026-12-22", "The Roman Coins of Caernarfonshire", "Darnau Arian Rhufeinig Sir Gaernarfon",
+     "Forty-six silver denarii found standing on their edges in a farmyard at Bryn Gwydion, near Glynllifon, from Claudius to Antoninus Pius, and the coins dug up at Llanbeblig that show Segontium was held until about AD 394, into the years of Macsen Wledig.",
+     "Chwech a deugain o ddenarii arian a gafwyd yn sefyll ar eu hymylon mewn buarth ym Mryn Gwydion, ger Glynllifon, o Clawdiws hyd Antoninus Pius, a’r darnau a godwyd yn Llanbeblig sy’n dangos i Segontium gael ei dal hyd tua 394 OC, hyd flynyddoedd Macsen Wledig.",
+     "story-roman-coins-of-caernarfonshire.html"),
     ("2026-12-22", "Arvona Antiqua: the Old Camps and Hut-Circles Above Bethesda", "Hynafiaethau Arfon: Hen Gaerau a Chytiau Uwchben Bethesda",
      "The schoolmaster of Llanllechid who mapped the round huts, camps, cairns and hafotai on the slopes of the Carneddau in 1866, dug the huts at Coed Uchaf in 1871, and the Penrhyn quarry weigher Hugh Derfel Hughes, whose book on the same hills was printed at Bethesda.",
      "Ysgolfeistr Llanllechid a fapiodd y cytiau crwn, y gwersylloedd, y carneddau a’r hafotai ar lethrau’r Carneddau yn 1866, a gloddiodd gytiau Coed Uchaf yn 1871, a phwyswr chwarel y Penrhyn Hugh Derfel Hughes, yr argraffwyd ei lyfr ar yr un bryniau ym Methesda.",
