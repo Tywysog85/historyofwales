@@ -881,6 +881,34 @@ def site_rows():
     return out
 
 
+_SITE_STOP = {"the", "of", "and", "at", "st", "saint", "y", "yr", "a", "ac", "near", "site", "remains", "ruins"}
+_SITE_KIND = {"castle": "castle", "castell": "castle", "abbey": "abbey", "abaty": "abbey", "priory": "priory", "priordy": "priory",
+              "cathedral": "cathedral", "eglwys": "church", "church": "church", "chapel": "chapel", "capel": "chapel", "palace": "palace", "palas": "palace",
+              "bridge": "bridge", "pont": "bridge", "cross": "cross", "croes": "cross", "well": "well", "ffynnon": "well", "mill": "mill", "melin": "mill",
+              "villa": "villa", "fort": "fort", "caer": "fort", "gaer": "fort", "hillfort": "hillfort", "bryngaer": "hillfort", "court": "court", "llys": "court",
+              "chamber": "chamber", "cromlech": "chamber", "siambr": "chamber", "stone": "stone", "maen": "stone", "circle": "circle", "cylch": "circle",
+              "gate": "gate", "porth": "gate", "walls": "walls", "muriau": "walls", "tower": "tower", "twr": "tower", "landscape": "landscape", "tirwedd": "landscape",
+              "village": "village", "pentref": "village", "house": "house", "hall": "house", "plas": "house"}
+
+
+def _site_words(*names):
+    import unicodedata
+    out = set()
+    for n in names:
+        n = unicodedata.normalize("NFD", (n or "").lower())
+        out |= {w for w in re.split(r"[^a-z]+", "".join(ch for ch in n if unicodedata.category(ch) != "Mn")) if len(w) > 1 and w not in _SITE_STOP}
+    return out
+
+
+def same_site(r, p):
+    """True when a Cadw site and a place page are the same thing: they share a name word, and if both say what kind
+    of site they are (castle, cathedral, burial chamber...), the kind agrees."""
+    a, b = _site_words(r["en"], r["cy"]), _site_words(p["en"], p.get("cy", ""))
+    ka, kb = {_SITE_KIND[w] for w in a if w in _SITE_KIND}, {_SITE_KIND[w] for w in b if w in _SITE_KIND}
+    na, nb = {w for w in a if w not in _SITE_KIND}, {w for w in b if w not in _SITE_KIND}
+    return bool(na & nb) and (not ka or not kb or bool(ka & kb))
+
+
 def sites_page(have):
     rows = site_rows()
     if not rows:
@@ -893,7 +921,8 @@ def sites_page(have):
     places = g["D"].PLACES
     det = {}
     for r in rows:
-        pl = next((p["id"] for p in places if abs(p["lat"] - r["lat"]) < .005 and abs(p["lon"] - r["lon"]) < .008), None)
+        # near AND the same name: nearness alone sent Plas Mawr to Conwy Castle and Brecon Castle to the cathedral (review list 7, no. 126)
+        pl = next((p["id"] for p in places if abs(p["lat"] - r["lat"]) < .005 and abs(p["lon"] - r["lon"]) < .008 and same_site(r, p)), None)
         if pl and exists(f"place-{pl}.html", have):
             det[r["q"]] = {"l": [[f"place-{pl}.html", *TITLES.get(f"place-{pl}.html", (pl, pl))]]}
     for r in rows:   # a Cadw site closed for now says so on its card
