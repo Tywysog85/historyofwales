@@ -1373,7 +1373,7 @@ ADD["event:Radio comes to Wales"] = dict(
         "Before 1977 programmes in Cymraeg had shared medium wave with programmes in English ever since the 1930s, "
         "fitted in where room could be found.[[cite:g16-bbc-rc30]] Then, at a quarter to seven on the morning of Monday 3 "
         "January 1977, Radio Cymru first went on the air on VHF, a whole station of its own.[[cite:g16-bbc-rc30]]",
-        "Gwyn Llywelyn read the news in its first hours, between seven and nine, with a fifteen-minute bulletin every "
+        "Gwyn Llewelyn read the news in its first hours, between seven and nine, with a fifteen-minute bulletin every "
         "hour inside Helo Bobol, the morning programme presented by Hywel Gwynfryn. The first match the new station "
         "broadcast was Wales against Scotland at Anfield.[[cite:g16-bbc-rc30]] At first Radio Cymru was on the air only "
         "in the mornings, but it grew year by year, and by 2007 programmes in Cymraeg ran from five in the morning until "
@@ -1415,7 +1415,7 @@ ADD["event:Radio comes to Wales"] = dict(
         "Cyn 1977 roedd rhaglenni Cymraeg wedi rhannu’r donfedd ganol â rhaglenni Saesneg byth ers y 1930au, wedi’u gwasgu i "
         "mewn lle ceid lle.[[cite:g16-bbc-rc30]] Yna, am chwarter i saith fore Llun 3 Ionawr 1977, aeth Radio Cymru ar yr "
         "awyr gyntaf ar VHF, gorsaf gyfan ei hun.[[cite:g16-bbc-rc30]]",
-        "Gwyn Llywelyn a ddarllenodd y newyddion yn ei horiau cyntaf, rhwng saith a naw, gyda bwletin chwarter awr bob awr "
+        "Gwyn Llewelyn a ddarllenodd y newyddion yn ei horiau cyntaf, rhwng saith a naw, gyda bwletin chwarter awr bob awr "
         "o fewn Helo Bobol, rhaglen y bore a gyflwynid gan Hywel Gwynfryn. Y gêm gyntaf a ddarlledodd yr orsaf newydd oedd "
         "Cymru yn erbyn yr Alban yn Anfield.[[cite:g16-bbc-rc30]] Ar y dechrau dim ond yn y boreau y darlledai Radio Cymru, "
         "ond tyfodd flwyddyn ar ôl blwyddyn, ac erbyn 2007 rhedai rhaglenni Cymraeg o bump y bore hyd un o’r gloch y bore "
