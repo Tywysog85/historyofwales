@@ -1306,7 +1306,7 @@ ADD["person:dwynwen"] = dict(
         "there was famous for many centuries. In it lived a sacred fish or eel, whose movements were thought to show "
         "what lay ahead for the lovers who came, and afterwards they made their offerings in Dwynwen’s cyff, her "
         "chest.[[cite:f13a-lbs-dwynwen]]",
-        "About 1800 William Williams of Llandegai wrote down how it was done. An old woman from Niwbwrch always kept the "
+        "About 1800 William Williams of Llandegai wrote down how it was done. An old woman from Newborough always kept the "
         "well. The lover’s handkerchief was spread on the water, and she foretold the lover’s fortune from the small "
         "eels that came out from the sides of the well. Williams remembered an old woman who said that, as a girl, she "
         "had asked about her future husband. One eel came out from the north side and another from the south, and they "
