@@ -1,0 +1,41 @@
+# -*- coding: utf-8 -*-
+"""In Brief boxes for the seven discoveries of 22 December 2026 (src/lr_rossett_villa.py, lr_mancot.py,
+lr_ceredigion_lead.py, lr_goodwick_wreck.py, lr_llanddulas_fish_trap.py, lr_llancadle_cemetery.py, lr_bryneglwys_ring_cairn.py)."""
+
+BRIEF = {
+    "story-rossett-roman-villa.html": dict(
+        en="In October 2019 Rob Jones found a Roman lead ingot of 63 kilograms near Rossett, north of Wrexham, cast between AD 63 and 69 and carrying the name of the governor Trebellius Maximus. The search for its story led to a second field, where a survey in 2020 and digging in 2021 and 2026 uncovered the first confirmed Roman villa in north Wales, with painted plaster, heated rooms and a bath house. The ingot is in Wrexham Museum.",
+        cy="Yn Hydref 2019 cafodd Rob Jones ingot plwm Rhufeinig 63 cilogram ger yr Orsedd, i’r gogledd o Wrecsam, a fwriwyd rhwng 63 a 69 OC ac sy’n dwyn enw’r llywodraethwr Trebellius Maximus. Arweiniodd y chwilio am ei stori at ail gae, lle datgelodd arolwg yn 2020 a chloddio yn 2021 a 2026 y fila Rufeinig gyntaf i’w chadarnhau yng ngogledd Cymru, gyda phlastr wedi’i baentio, ystafelloedd wedi’u gwresogi a baddondy. Mae’r ingot yn Amgueddfa Wrecsam.",
+        about=dict(jobTitle=None, events=[("The Rossett lead ingot found", "2019", "Rossett"), ("First excavation of the Rossett villa", "2021", "Rossett")],
+                   alternateName=["Burton Green Roman villa", "Fila Rufeinig yr Orsedd"], homeLocation=None)),
+    "story-mancot-roman-settlement.html": dict(
+        en="In December 2025 archaeologists from Heneb uncovered a Romano-British village at Gladstone Way, Mancot, near Hawarden in Flintshire, before new houses were built. Its people made brooches in bronze and enamel, for the moulds were found as well as the brooches, and they supplied both their neighbours and the fortress at Chester. The first houses may go back to the end of the Iron Age, and people were still building there in the third century AD.",
+        cy="Yn Rhagfyr 2025 dadorchuddiodd archaeolegwyr Heneb bentref Brythonig-Rufeinig yn Gladstone Way, Mancot, ger Penarlâg yn Sir y Fflint, cyn codi tai newydd. Gwnâi ei bobl dlysau o efydd ac enamel, oherwydd cafwyd y mowldiau yn ogystal â’r tlysau, a chyflenwent eu cymdogion a’r gaer yng Nghaer. Gall y tai cyntaf fynd yn ôl i ddiwedd Oes yr Haearn, ac roedd pobl yn dal i adeiladu yno yn y drydedd ganrif OC.",
+        about=dict(jobTitle=None, events=[("The Mancot settlement uncovered by Heneb", "2025", "Mancot")],
+                   alternateName=["Gladstone Way, Mancot", "Anheddiad Rhufeinig Mancot"], homeLocation=None)),
+    "story-ceredigion-lead-ingots.html": dict(
+        en="On 10 and 11 October 2024 Nick Yallope and Peter Nicolas found two Roman bars of lead at Llangynfelyn in the north of Ceredigion. The letters on them name the Emperor Domitian as consul for the thirteenth time, which dates them to AD 87. A Roman lead smelting site on the edge of Cors Fochno and the small fort of Erglodd lie close by. The bars were declared treasure in January 2026, and Ceredigion Museum hopes to show them in Aberystwyth.",
+        cy="Ar 10 ac 11 Hydref 2024 cafodd Nick Yallope a Peter Nicolas ddau far plwm Rhufeinig yn Llangynfelyn yng ngogledd Ceredigion. Mae’r llythrennau arnynt yn enwi’r Ymerawdwr Domitian yn gonswl am y drydedd waith ar ddeg, sy’n eu dyddio i 87 OC. Mae safle toddi plwm Rhufeinig ar ymyl Cors Fochno a chaer fach Erglodd gerllaw. Datganwyd y barrau’n drysor yn Ionawr 2026, ac mae Amgueddfa Ceredigion yn gobeithio eu dangos yn Aberystwyth.",
+        about=dict(jobTitle=None, events=[("The two lead ingots found", "2024", "Llangynfelyn")],
+                   alternateName=["Llangynfelyn lead ingots", "Ingotau plwm Llangynfelyn"], homeLocation=None)),
+    "story-goodwick-wreck.html": dict(
+        en="The Goodwick wreck is a small wooden trading ship lying on her side under the sand of Goodwick beach in Fishguard harbour, Pembrokeshire. Mr W. C. Philips reported her in May 2012, and the oxygen in the rings of her oak has since dated the felling of the tree to between 1588 and 1624. She is the only ship of her kind known in Wales, and on 19 August 2026 she became a scheduled monument.",
+        cy="Llong fasnach bren fechan yn gorwedd ar ei hochr o dan dywod traeth Wdig yn harbwr Abergwaun, Sir Benfro, yw llongddrylliad Wdig. Rhoddodd Mr W. C. Philips wybod amdani ym Mai 2012, ac ers hynny mae’r ocsigen ym modrwyau ei derw wedi dyddio torri’r goeden i rhwng 1588 a 1624. Hi yw’r unig long o’i bath y gwyddys amdani yng Nghymru, ac ar 19 Awst 2026 daeth yn heneb gofrestredig.",
+        about=dict(jobTitle=None, events=[("The wreck reported by W. C. Philips", "2012", "Goodwick"), ("The wreck becomes a scheduled monument", "2026", "Goodwick")],
+                   alternateName=["Goodwick Wreck 1", "Llongddrylliad Wdig"], homeLocation=None)),
+    "story-llanddulas-fish-trap.html": dict(
+        en="In February 2026 archaeologists checking the beach at Llanddulas, Conwy, for the landing of an electricity cable found a great fish trap that nobody had recorded. Its main arm is a wall of boulders 175 metres long, with a second arm of 35 metres, and 151 wooden posts still stand in it. One post is dated to between AD 1453 and 1631, the same age as the famous weir at Rhos Fynach along the coast. The trap is now protected.",
+        cy="Yn Chwefror 2026 cafodd archaeolegwyr a oedd yn archwilio traeth Llanddulas, Conwy, ar gyfer glanio cebl trydan gored bysgod fawr nad oedd neb wedi’i chofnodi. Wal o glogfeini 175 metr o hyd yw ei phrif fraich, gydag ail fraich o 35 metr, ac mae 151 o byst pren yn dal i sefyll ynddi. Dyddiwyd un postyn i rhwng 1453 a 1631, yr un oes â chored enwog Rhos Fynach ar hyd yr arfordir. Mae’r gored bellach wedi’i gwarchod.",
+        about=dict(jobTitle=None, events=[("The Llanddulas fish trap found", "2026", "Llanddulas")],
+                   alternateName=["Cored bysgod Llanddulas"], homeLocation=None)),
+    "story-llancadle-cemetery.html": dict(
+        en="On the Fonmon Castle estate in the Vale of Glamorgan, Cardiff University has been digging a cemetery of the sixth and seventh centuries since 2022. About 91 graves have been found and 58 people raised, all ages among them and so far more women than men. With them were pottery from France, glass that had come by sea and a brooch with enamelled ends, one of only two of its kind known. Both come from Wales.",
+        cy="Ar ystad Castell Ffwl-y-mwn ym Mro Morgannwg mae Prifysgol Caerdydd wedi bod yn cloddio mynwent o’r chweched a’r seithfed ganrif ers 2022. Cafwyd tua 91 o feddau a chodwyd 58 o bobl, o bob oed, a mwy o fenywod nag o ddynion hyd yma. Gyda hwy roedd crochenwaith o Ffrainc, gwydr a ddaethai dros y môr a thlws â phennau enamel, un o ddau yn unig o’i fath y gwyddys amdanynt. O Gymru y daw’r ddau.",
+        about=dict(jobTitle=None, events=[("Excavation of the Llancadle cemetery begins", "2022", "Fonmon")],
+                   alternateName=["Llancadle South", "Fonmon Castle cemetery", "Mynwent Llancatal"], homeLocation=None)),
+    "story-bryneglwys-ring-cairn.html": dict(
+        en="The Bryneglwys ring cairn is a ring of stones about seven metres across, built some 4,000 years ago on Llantysilio Mountain near Corwen, Denbighshire, to hold the ashes of the dead. A farmer asked about the stones in 2020, and volunteers of the Clwydian Range Archaeology Group dug it in 2022 and 2023. They found cremations, an upright pot, two flint arrowheads, a crystal and more than 150 pieces of white quartz.",
+        cy="Cylch o gerrig tua saith metr ar draws yw carnedd gylch Bryneglwys, a godwyd ryw 4,000 o flynyddoedd yn ôl ar Fynydd Llandysilio ger Corwen, Sir Ddinbych, i ddal lludw’r meirw. Holodd ffermwr am y cerrig yn 2020, a chloddiodd gwirfoddolwyr Grŵp Archaeoleg Bryniau Clwyd hi yn 2022 a 2023. Cawsant amlosgiadau, potyn ar ei draed, dau ben saeth callestr, grisial a dros 150 o ddarnau o gwarts gwyn.",
+        about=dict(jobTitle=None, events=[("First excavation of the Bryneglwys ring cairn", "2022", "Bryneglwys")],
+                   alternateName=["Hanes Mewn Harddwch", "Carnedd gylch Bryneglwys"], homeLocation=None)),
+}

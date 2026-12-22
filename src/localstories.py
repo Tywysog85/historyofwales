@@ -30,6 +30,9 @@ COUNTIES = [("powys", "Powys", "Powys"), ("anglesey", "Anglesey", "Ynys Môn"), 
 STORIES = [
     ("epynt", "powys"), ("tomen-castle-radnor-forest", "powys"), ("epynt-inns", "powys"), ("epynt-last-week", "powys"), ("ynys-hir", "powys"), ("radnorshire-cymraeg", "powys"), ("bleddyn-ap-maenarch", "powys"), ("llywel-stone", "powys"), ("ty-illtud", "powys"), ("penrhys", "rhondda"), ("ystafell-fach-stone", "powys"), ("llangurig", "powys"), ("llyfr-silin", "powys"), ("hiring-fairs", "powys"), ("brecknock-agricultural-society", "powys"), ("builth-longhouses", "powys"), ("llanwrtyd-wells", "powys"), ("llanafan-fawr", "powys"), ("abergwesyn", "powys"), ("erwood", "powys"), ("brecon-forest-tramroad", "powys"), ("red-kites", "powys"), ("mid-wales-railway", "powys"), ("maesyronnen", "powys"), ("radnor-forest-churches", "powys"), ("nansi-richards", "powys"), ("valleys-to-the-wells", "powys"), ("llanwddyn", "powys"), ("drowned-valleys", "powys"), ("drovers-roads", "powys"),
     ("timber-houses-powys", "powys"), ("wool-and-the-looms", "powys"),
+    # the seven discoveries of 22 December 2026
+    ("ceredigion-lead-ingots", "ceredigion"), ("goodwick-wreck", "pembrokeshire"), ("mancot-roman-settlement", "flintshire"), ("rossett-roman-villa", "wrexham"),
+    ("llanddulas-fish-trap", "conwy"), ("llancadle-cemetery", "vale"), ("bryneglwys-ring-cairn", "denbighshire"),
     ("silver-and-lead", "ceredigion"), ("soar-y-mynydd", "ceredigion"), ("hafod-uchtryd", "ceredigion"), ("vale-of-rheidol-railway", "ceredigion"),   # review list 8, no. 176
     ("black-ox-bank", "carmarthenshire"), ("menvendanus-stone", "carmarthenshire"), ("rebecca-riots", "carmarthenshire"),
     ("crymych-fort", "pembrokeshire"), ("pembrokeshire-cliff-castles", "pembrokeshire"), ("plague-at-haverfordwest", "pembrokeshire"), ("clegyr-boia", "pembrokeshire"), ("chariot-burial", "pembrokeshire"), ("star-map-of-west-wales", "pembrokeshire"), ("vaulted-halls-pembrokeshire", "pembrokeshire"),
