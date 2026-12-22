@@ -1071,13 +1071,9 @@ ADD["person:ceinwen"] = dict(
         "Her oldest church, in the fork of the rivers, stands in a hill parish of Glamorgan. Lewis wrote that the Ogmore and the "
         "Garw both run through the parish of Llangeinor, and that it held one of the old court-houses, which by his day were "
         "generally called church-houses.[[cite:f20c-lewis-llangeinwen]]",
-        "The name of the parish once led later writers astray. From the form Llangeinwr they made a male saint called Ceinwr, "
-        "and one late document even calls him a son of Cedig ap Dyfnwal Hen and a saint of Llanilltud. The historians of the "
-        "British saints showed that he owes his whole existence to the name of the parish, which is truly the church of Cain the "
-        "Virgin.[[cite:f20c-lbs-cain]]",
         "## Southey’s Ballad",
-        "Her Cornish well became known far beyond Cornwall. The belief that the husband or wife who first drinks its water after "
-        "the wedding will be master ever after is the subject of a ballad by Robert Southey, which ends with the husband’s "
+        "Her Cornish well became known far beyond Cornwall. Its old saying about the first to drink after "
+        "the wedding is the subject of a ballad by Robert Southey, which ends with the husband’s "
         "lament:[[cite:f20c-lbs-cain]]",
         "‘I hasten’d as soon as the wedding was done, / And left my wife in the porch; / But, i’ faith, she had been wiser than "
         "me, / For she took a bottle to church!’[[cite:f20c-lbs-cain]]",
@@ -1105,13 +1101,9 @@ ADD["person:ceinwen"] = dict(
         "## Llangeinor uwchben Ogwr",
         "Saif ei heglwys hynaf, yn fforch yr afonydd, mewn plwyf mynyddig ym Morgannwg. Ysgrifennodd Lewis fod Ogwr a Garw ill "
         "dwy’n rhedeg drwy blwyf Llangeinor, a bod ynddo un o’r hen dai llys, a elwid erbyn ei ddydd ef yn dai eglwys.[[cite:f20c-lewis-llangeinwen]]",
-        "Arweiniodd enw’r plwyf awduron diweddarach ar gyfeiliorn unwaith. O’r ffurf Llangeinwr gwnaethant sant gwryw o’r enw "
-        "Ceinwr, ac mae un ddogfen ddiweddar hyd yn oed yn ei alw’n fab i Gedig ap Dyfnwal Hen ac yn sant yn Llanilltud. Dangosodd "
-        "haneswyr saint Prydain mai i enw’r plwyf yn unig y mae’n ddyledus am ei fodolaeth, a mai eglwys Cain Wyryf yw hi mewn "
-        "gwirionedd.[[cite:f20c-lbs-cain]]",
         "## Baled Southey",
-        "Daeth ei ffynnon yng Nghernyw yn adnabyddus ymhell y tu hwnt i Gernyw. Mae’r gred mai’r gŵr neu’r wraig a yfo ei dŵr "
-        "gyntaf wedi’r briodas fydd y meistr am byth yn destun baled Saesneg gan Robert Southey, sy’n gorffen â chwyn y gŵr:[[cite:f20c-lbs-cain]]",
+        "Daeth ei ffynnon yng Nghernyw yn adnabyddus ymhell y tu hwnt i Gernyw. Mae ei hen ddywediad am y cyntaf i yfed "
+        "wedi’r briodas yn destun baled Saesneg gan Robert Southey, sy’n gorffen â chwyn y gŵr:[[cite:f20c-lbs-cain]]",
         "‘I hasten’d as soon as the wedding was done, / And left my wife in the porch; / But, i’ faith, she had been wiser than "
         "me, / For she took a bottle to church!’[[cite:f20c-lbs-cain]]",
         "Felly o fforch Ogwr i lan y Fenai a ffynhonnau Cernyw, cofir merch Brychan mewn carreg ac mewn dŵr, dan yr hen enw a "

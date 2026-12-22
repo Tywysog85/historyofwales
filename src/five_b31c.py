@@ -498,13 +498,13 @@ ADD["person:canna"] = dict(
     ],
     cy=[
         "## Mam a mab ger Ewenni",
-        "Ym Morgannwg mae ei heglwys yn dal lle mae ei hanes yn ei gosod, wrth ochr eglwys ei mab. Cafodd Samuel Lewis, yn 1849, blwyf Llangan, neu Langanna, dair milltir a hanner i’r gorllewin-ogledd-orllewin o’r Bont-faen, wedi’i wahanu ar y gogledd gan afon Ewenni oddi wrth Langrallo, ac ar y gogledd-ddwyrain gan nant o’r enw Canna oddi wrth Lanfair-y-mynydd. Roedd ei eglwys, adeilad bach twt, wedi’i chysegru i Sant Canna, mam Sant Crallo, sylfaenydd Llangrallo.[[cite:f31c-lewis-llangan]]",
+        "Ym Morgannwg mae ei heglwys yn dal lle mae ei hanes yn ei gosod, wrth ochr eglwys ei mab. Cafodd Samuel Lewis, yn 1849, blwyf Llangan, neu Langanna, dair milltir a hanner i’r gorllewin-ogledd-orllewin o’r Bont-faen, wedi’i wahanu ar y gogledd gan afon Ewenni oddi wrth Langrallo, ac ar y gogledd-ddwyrain gan nant o’r enw Canna oddi wrth Lanfair-y-mynydd. Roedd ei eglwys, adeilad bach twt, wedi’i chysegru i Santes Canna, mam Sant Crallo, sylfaenydd Llangrallo.[[cite:f31c-lewis-llangan]]",
         "Roedd gan y plwyf gyfoeth arall. Gweithid ei galchfaen, a buwyd yn cloddio mwyn plwm ynddo; gorweddai gwaith gwerthfawr Tewgoed, a oedd wedi darfod erbyn dydd Lewis, ar wythïen a elwid, o’i lliw, ‘y wythïen goch’.[[cite:f31c-lewis-llangan]]",
         "## Croesau Llangan",
         "Yn y fynwent mae pen croes garreg, wedi’i cherfio fel croesau Llangrallo a Llanilltud Fawr, a chredid yn nydd Lewis mai Samson, disgybl ac olynydd Illtud, a’i cododd er anrhydedd i’w athro. O flaen yr eglwys saif croes hardd ar bedwar gris, a’i phen wedi’i gerfio â Geni, Bedydd, Gweddnewidiad, Croeshoeliad, Atgyfodiad ac Esgyniad Crist. Daeth yn ddiogel drwy oes Cromwell, pan ddinistrid croesau o’r fath yn gyffredin.[[cite:f31c-lewis-llangan]]",
         "## Llangan a’r Tŷ Gwyn ar Daf",
         "Saif ei heglwys yn y gorllewin ar dir enwog. Ym mhlwyf Llangan yn Sir Gaerfyrddin, ar lan Taf, safai Tŷ Gwyn ar Daf, lle casglodd Hywel Dda ei gyngor mawr i roi trefn ar gyfreithiau Cymru. Tyfodd abaty Hendy-gwyn ger y safle, ac yn 1837, pan sychwyd pwll mewn buarth ar ran o safle’r abaty, daeth bonion colofnau clwm eglwys yr abaty i’r golwg.[[cite:f31c-lewis-llangan]]",
-        "Codwyd eglwys Sant Canna yno o’r newydd yn 1820, gyda chorff a changell.[[cite:f31c-lewis-llangan]] Felly rhoddodd y ferch o Lydaw a ddaeth drosodd gyda Chadfan ei henw i’r plwyf lle gwnaed cyfreithiau Hywel, i eglwys dawel wrth ochr eglwys ei mab yn y Fro, ac i strydoedd Caerdydd o Dreganna i Bontcanna.[[cite:f31c-lewis-llangan]]",
+        "Codwyd eglwys Santes Canna yno o’r newydd yn 1820, gyda chorff a changell.[[cite:f31c-lewis-llangan]] Felly rhoddodd y ferch o Lydaw a ddaeth drosodd gyda Chadfan ei henw i’r plwyf lle gwnaed cyfreithiau Hywel, i eglwys dawel wrth ochr eglwys ei mab yn y Fro, ac i strydoedd Caerdydd o Dreganna i Bontcanna.[[cite:f31c-lewis-llangan]]",
     ],
 )
 

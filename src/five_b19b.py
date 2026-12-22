@@ -533,7 +533,7 @@ ADD["person:cadwallon"] = dict(
         "Pan ddaeth Cadwallon yn ôl o Iwerddon, gwnaeth rywbeth newydd. Gwnaeth gynghrair â Phenda, arweinydd y Mersiaid, Saeson blaenau "
         "Trent. Erioed o’r blaen, hyd y gallai Lloyd weld, nid oedd Brython a Sais wedi gwneud achos cyffredin mewn unrhyw ffrae yn yr "
         "ynys.[[cite:f19b-lloyd1-cadwallon]]",
-        "Roedd gan Penda ei resymau ei hun, oherwydd fel Mersiad digiai at nerth Northumbria. Roedd Cadwallon wedi dysgu mewn blynyddoedd "
+        "Roedd gan Benda ei resymau ei hun, oherwydd fel Mersiad digiai at nerth Northumbria. Roedd Cadwallon wedi dysgu mewn blynyddoedd "
         "caled mai ei waith cyntaf oedd torri Edwin, ac nid oedd ganddo ddim i’w ofni gan Fersia, teyrnas ifanc o hyd. Dywed rhai achau "
         "Cymreig hyd yn oed i Gadwallon briodi chwaer Penda.[[cite:f19b-lloyd1-cadwallon]]",
         "## Ble roedd Meigen?",
@@ -541,7 +541,7 @@ ADD["person:cadwallon"] = dict(
         "agos ati, felly Hatfield ger Doncaster fu’r dewis poblogaidd ers tro. Geilw’r Achau Seisnig yn yr Historia Brittonum hi yn "
         "‘bellum Meicen’, brwydr Meigen, a rhydd cerddi Cymraeg diweddarach Feigen ger y Breiddin, ar ffin sir Drefaldwyn a swydd "
         "Amwythig.[[cite:f19b-lloyd1-cadwallon]]",
-        "Barn Lloyd oedd mai yn y gogledd yr ymladdwyd y frwydr yn fwyaf tebyg, mewn lle a alwai’r Cymry yn Meigen, a’i chymysgu wedyn yn "
+        "Barn Lloyd oedd mai yn y gogledd yr ymladdwyd y frwydr yn fwyaf tebyg, mewn lle a alwai’r Cymry yn Feigen, a’i chymysgu wedyn yn "
         "y farddoniaeth â’r Feigen fwy adnabyddus ar ffin Powys. Am y frwydr olaf mae llai o amheuaeth: cytuna Beda ac Adomnán i Oswald, â "
         "byddin lawer llai, ddod ar ymdaith nos a tharo ar wersyll Cadwallon gyda’r wawr, a gesyd Lloyd y gwersyll hwnnw tua deng milltir "
         "i’r de o Heavenfield, ar lan y nant a elwir heddiw Rowley Water.[[cite:f19b-lloyd1-cadwallon]]",
