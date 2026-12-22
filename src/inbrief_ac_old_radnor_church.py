@@ -1,0 +1,10 @@
+# -*- coding: utf-8 -*-
+"""In Brief summary, Archaeologia Cambrensis long read of 23 December 2026: St Stephen's church, Old Radnor (Pencraig),
+told from Ernest Hartland's notes of 1906, Jonathan Williams's History of Radnorshire and Cadw's records."""
+
+BRIEF = {
+    'story-old-radnor-church.html': dict(
+        en='St Stephen’s, Old Radnor, called Pencraig (‘top of the rock’) or Maesyfed Hen in Cymraeg, stands high on the western flank of Old Radnor Hill in Radnorshire, a little over a mile from the border. It began before the Normans, in a round churchyard, and holds a font hollowed out of a single boulder of dolerite. Owain Glyndŵr’s men burnt it in 1401, and it was rebuilt through the fifteenth century with a watch-tower and beacon turret, a screen across its whole width and the oldest surviving organ case in the British Isles. Beside it lies the moat of the old court. Ernest Hartland described it in Archaeologia Cambrensis in 1906; Cadw lists it at Grade I.',
+        cy='Saif Eglwys Sant Steffan, Pencraig (‘pen y graig’), a elwir hefyd yn Faesyfed Hen, yn uchel ar ystlys orllewinol y bryn uwchben Pencraig yn Sir Faesyfed, ychydig dros filltir o’r ffin. Dechreuodd cyn y Normaniaid, mewn mynwent gron, ac mae ynddi fedyddfaen wedi’i gafnu o un clogfaen o ddolerit. Llosgodd gwŷr Owain Glyndŵr hi yn 1401, ac fe’i hailgodwyd drwy’r bymthegfed ganrif gyda thŵr gwylio a thyred goelcerth, croglen ar draws ei holl led a’r cas organ hynaf sydd wedi goroesi yn Ynysoedd Prydain. Wrth ei hymyl gorwedd ffos yr hen lys. Disgrifiodd Ernest Hartland hi yn Archaeologia Cambrensis yn 1906; mae Cadw yn ei rhestru’n Radd I.',
+        about=dict(jobTitle=None, events=[('Glyndŵr’s men burn the church of Pencraig', '1401', 'Old Radnor'), ('New organ built in the early sixteenth-century case by T. W. Walker', '1872', 'Old Radnor'), ('Ernest Hartland’s notes on the church in Archaeologia Cambrensis', '1906', 'Old Radnor')], alternateName=['Pencraig', 'Pen-y-craig', 'Maesyfed Hen', 'Eglwys Sant Steffan, Pencraig'], homeLocation=None)),
+}
