@@ -1,0 +1,208 @@
+"""The Bryneglwys ring cairn: a long read (story-bryneglwys-ring-cairn.html, /en/long-reads/bryneglwys-ring-cairn, /cy/erthyglau/carnedd-gylch-bryneglwys).
+The Early Bronze Age monument that a farmer pointed out in 2020 and volunteers dug from 2022.
+
+Read for this page: Philip Culver for CRAG in CBA Wales Newsletters 64 (2022), 66 (2023) and 68 (2024), the diggers' own
+reports; the National Lottery Heritage Fund, 18 May 2026; Nation.Cymru, 18 May 2026; the Festival of Archaeology listing
+for 2026; the Based in Churton account of the open day, 9 August 2025; CPAT's guide to Brenig. The section on the Corwen
+page (src/five_ten_disc1214.py) links here.
+"""
+from lrkit import SA2, SA4, fig, sources
+
+_O, _B, _W = "p", "b", "w"
+_src, _own = sources("lr-bry-")
+_N64 = "https://cragnorthwales.wordpress.com/wp-content/uploads/2023/03/newsletter-report-in-publisher.pdf"
+_N66 = "https://cragnorthwales.wordpress.com/wp-content/uploads/2024/01/20231017-cba-wales-newsletter-66-autumn-2023.pdf"
+_N68 = "https://cbawales.org/wp-content/uploads/2025/10/CBA-Wales-Newsletter-68-Autumn-2024.pdf"
+_HF = "https://www.heritagefund.org.uk/projects/uncovering-prehistoric-ritual-landscape-bryneglwys-community-archaeology"
+_NC = "https://nation.cymru/news/funding-awarded-to-uncover-secrets-of-prehistoric-welsh-ritual-site/"
+_FEST = "https://www.archaeologyuk.org/festival/festival-event-listing/crag-bryneglwys-excavation.html"
+_OPEN = "https://basedinchurton.co.uk/2025/08/15/open-day-of-the-crag-excavations-at-bryneglwys-llantisilio-mountain/"
+_BREN = "https://heneb.org.uk/archive/cpat/wp-content/uploads/2018/12/Clwyd-Powys-Archaeological-Trust-Education-Guides-Llyn-Brenig.pdf"
+
+FIGS = {
+    "bry-mountain": fig("Llantysilio Mountain View - geograph.org.uk - 3049980.jpg", "Glynn Burhouse", SA2,
+        "Llantysilio Mountain, on whose lower slopes the ring cairn was built four thousand years ago",
+        "Mynydd Llandysilio, y codwyd y garnedd gylch ar ei lethrau isaf bedair mil o flynyddoedd yn ôl", 3968, 2232),
+    "bry-village": fig("Entering Bryneglwys - geograph.org.uk - 3392482.jpg", "Anthony Parkes", SA2,
+        "The road into Bryneglwys, the village below the cairn",
+        "Y ffordd i mewn i Fryneglwys, y pentref islaw’r garnedd", 3912, 2750),
+    "bry-brenig": fig("Ring cairn at Llyn Brenig - geograph.org.uk - 7693692.jpg", "Eirian Evans", SA2,
+        "The ring cairn at Llyn Brenig, restored after its excavation: the Bryneglwys ring was smaller, but of the same family",
+        "Y garnedd gylch yn Llyn Brenig, a adferwyd ar ôl ei chloddio: roedd cylch Bryneglwys yn llai, ond o’r un teulu", 3840, 2880),
+    "bry-arrow": fig("Neolithic Barbed and Tanged Arrowhead (FindID 225352).jpg", "Clwyd-Powys Archaeological Trust, Rod Trevaskus", SA4,
+        "A barbed and tanged arrowhead of flint: two of this shape were found in the cairn at Bryneglwys",
+        "Pen saeth callestr adfachog â choes: cafwyd dau o’r ffurf hon yn y garnedd ym Mryneglwys", 2131, 1415),
+}
+
+CITES = dict([
+    _src("n64", "CRAG, CBA Wales Newsletter 64 (2022)", "CRAG, Cylchlythyr CBA Cymru 64 (2022)",
+         "Excavation of a Ring Cairn at Bryneglwys, Denbighshire", "Philip Culver for the Clwydian Range Archaeology Group, CBA Wales Newsletter 64, autumn 2022", "Philip Culver dros Grŵp Archaeoleg Bryniau Clwyd, Cylchlythyr CBA Cymru 64, hydref 2022",
+         "The first season: the farmer’s call, the ring of stones, the cremation with the crystal and the arrowhead, the upright pot and the quartz.",
+         "Y tymor cyntaf: galwad y ffermwr, y cylch cerrig, yr amlosgiad â’r grisial a’r pen saeth, y potyn ar ei draed a’r cwarts.", _N64),
+    _src("n66", "CRAG, CBA Wales Newsletter 66 (2023)", "CRAG, Cylchlythyr CBA Cymru 66 (2023)",
+         "Excavation of a Ring Cairn at Bryneglwys, Denbighshire (Part 2)", "The Clwydian Range Archaeology Group, CBA Wales Newsletter 66, autumn 2023, pp. 13–15", "Grŵp Archaeoleg Bryniau Clwyd, Cylchlythyr CBA Cymru 66, hydref 2023, tt. 13–15",
+         "The second season: the stone circle that became a ring cairn, the clay pad, the forty sherds and the plan to bury the dead again.",
+         "Yr ail dymor: y cylch cerrig a ddaeth yn garnedd gylch, y pad clai, y deugain darn o grochenwaith a’r bwriad i ailgladdu’r meirw.", _N66),
+    _src("n68", "CRAG, CBA Wales Newsletter 68 (2024)", "CRAG, Cylchlythyr CBA Cymru 68 (2024)",
+         "Further Excavations at Bryneglwys", "Philip Culver for the Clwydian Range Archaeology Group, CBA Wales Newsletter 68, autumn 2024", "Philip Culver dros Grŵp Archaeoleg Bryniau Clwyd, Cylchlythyr CBA Cymru 68, hydref 2024",
+         "The third season: the horseshoe-shaped hollow and its cup-marked stone, the stony ring with its empty cist, and the old trackway.",
+         "Y trydydd tymor: y pant ar ffurf pedol a’i garreg â nod cwpan, y cylch caregog a’i gist wag, a’r hen lwybr.", _N68),
+    _src("hf", "Heritage Fund, Bryneglwys (2026)", "Cronfa Dreftadaeth, Bryneglwys (2026)",
+         "Uncovering the prehistoric ritual landscape of Bryneglwys with community archaeology", "The National Lottery Heritage Fund, 2026", "Cronfa Dreftadaeth y Loteri Genedlaethol, 2026",
+         "The grant of £90,738 for Hanes Mewn Harddwch, and what it is to do.",
+         "Y grant o £90,738 i Hanes Mewn Harddwch, a’r hyn y mae i’w wneud.", _HF),
+    _src("nc", "Nation.Cymru, Bryneglwys (2026)", "Nation.Cymru, Bryneglwys (2026)",
+         "Funding awarded to uncover secrets of prehistoric Welsh ritual site", "Nation.Cymru, 18 May 2026", "Nation.Cymru, 18 Mai 2026",
+         "The story of the group, its earlier dig on Moel Arthur, and the words of Dr Gary Robinson and Dr Toby Driver.",
+         "Hanes y grŵp, ei gloddio cynharach ar Foel Arthur, a geiriau Dr Gary Robinson a Dr Toby Driver.", _NC),
+    _src("fest", "Festival of Archaeology, Bryneglwys 2026", "Gŵyl Archaeoleg, Bryneglwys 2026",
+         "CRAG Bryneglwys Excavation 2026", "Archaeology UK, Festival of Archaeology listing, 2026", "Archaeology UK, rhestr Gŵyl Archaeoleg, 2026",
+         "The season of 20 July to 15 August 2026 and its open day.",
+         "Tymor 20 Gorffennaf hyd 15 Awst 2026 a’i ddiwrnod agored.", _FEST),
+    _src("open", "Based in Churton, the open day of 2025", "Based in Churton, diwrnod agored 2025",
+         "Open Day of the CRAG excavations at Bryneglwys, Llantysilio Mountain", "Based in Churton, 15 August 2025", "Based in Churton, 15 Awst 2025",
+         "A visitor’s full account of the guided tour given by Dr Ian Brooks on 9 August 2025.",
+         "Adroddiad llawn ymwelydd ar y daith dywys a roddodd Dr Ian Brooks ar 9 Awst 2025.", _OPEN),
+    _src("bren", "CPAT, guide to Llyn Brenig", "CPAT, canllaw Llyn Brenig",
+         "A short guide to archaeological remains at Brenig", "Clwyd-Powys Archaeological Trust (Heneb)", "Ymddiriedolaeth Archaeolegol Clwyd-Powys (Heneb)",
+         "The Bronze Age cemetery dug in the 1970s before the lake was filled, with its ring cairn in a circle of posts.",
+         "Y fynwent o Oes yr Efydd a gloddiwyd yn y 1970au cyn llenwi’r llyn, gyda’i charnedd gylch o fewn cylch o byst.", _BREN),
+])
+
+TITLE = "The Bryneglwys Ring Cairn: The Farmer, the Volunteers and the Bronze Age"
+TITLE_CY = "Carnedd Gylch Bryneglwys: Y Ffermwr, y Gwirfoddolwyr ac Oes yr Efydd"
+
+P_EN = _own([
+    "In the 1950s a farmer above Bryneglwys tried to plough away a stony lump in the middle of his field. The stones were too big, and he gave it up.[[n66]] Seventy years later another farmer on the same land looked at the boulders showing through the grass and wondered what they were.[[n64]] He asked, and because he asked, a monument that had stood on that hillside for four thousand years was given back to Wales.",
+    "It is a ring cairn of the Early Bronze Age, small enough to walk around in half a minute. Under its stones lay the ashes of the dead, a clear crystal, arrowheads, a pot set upright in the earth and more than 150 pieces of shining white quartz.[[n64,open]] And the people who uncovered it, on their knees through heatwave and rain, were volunteers from the country round about.",
+    "|| What | A ring cairn: a low ring of stones built to hold the ashes of the dead",
+    "|| When | Early Bronze Age, about 4,000 years ago",
+    "|| Where | A hillside of Llantysilio Mountain above Bryneglwys, near Corwen, Denbighshire",
+    "|| Found | Surveyed in 2020 and 2021 after the farmer’s call; dug in 2022 and 2023",
+    "|| Dug by | The Clwydian Range Archaeology Group (CRAG), led by Dr Ian Brooks",
+    "|| Size | About 7 metres by 6.5 metres, with a bank 1.5 metres wide",
+    "|| Can you visit? | It is on private land and has been covered over again; watch for the group’s open days and exhibitions",
+    "|| How we know | Archaeology: the diggers’ own reports of 2022, 2023 and 2024",
+    "!! bry-mountain",
+    "## A Farmer Who Asked",
+    "The call came just before the country closed down for the pandemic in the spring of 2020. The farmer had spoken to the local warden of the National Landscape, and the warden knew whom to tell.[[n64]] The Clwydian Range Archaeology Group had been going since 2011. It was started by people who had helped on the Heather and Hillforts project, and it had already dug a Bronze Age settlement on the slopes of Moel Arthur and won a national award for the work.[[nc]]",
+    "In 2020 and 2021 its members surveyed the land with instruments that can sense buried stones and ditches. Several places looked promising. The best was a slight mound with a few large boulders just breaking the turf.[[n64]]",
+    "It stood in a wide sheep field that had been open heather moor until the 1950s. From there you look west along the valley of the Afon Morwynion, and on a clear day as far as the mountains of Eryri. Behind rises Llantysilio Mountain.[[n64]] It is a place to see from, and a place to be seen. In May and July of 2022 the volunteers took off the turf.[[n64]]",
+    "!! bry-village",
+    "## The Ring under the Turf",
+    "The stones were just below the grass. They made a ring about seven metres across, and the bank of it was a metre and a half wide. On the northern side big boulders formed the core, packed round with smaller stones. On the south another line of boulders seemed to make a kerb. There was a gap in the ring on that side which someone had later closed with small stones, and beneath those stones the earth was dark with charcoal.[[n64]]",
+    "The team opened the ring a quarter at a time, two quarters in 2022 and the other two in August 2023, so that they could see how each layer lay upon the next. The eastern side was rougher and harder to follow. The plough of the 1950s may have dragged at it. It is possible too that the builders took less trouble there, for that side faces the mountain, and the cairn was made to be seen from the valley.[[n66]]",
+    "When all four quarters had been dug the order of things could be made out. The monument began as a small circle of upright stones, about seven metres wide. A few of the uprights are still there, and some had been shaped. Afterwards the circle was turned into a bank of stones. Beneath lay a round pad of clay, put down either at the start or later on.[[n66]] In the end a low cairn covered the middle.[[open]] It was not built in one summer and left. People came back to it, and each time they added something.",
+    "## The Crystal and the Arrow",
+    "What they brought were their dead. In those centuries bodies were often burnt on a pyre, and the ashes gathered afterwards. Inside the ring one such burial was packed tightly in its own little circle of stones. With the burnt bone and the charcoal lay a well-formed quartz crystal, and beneath them a large flint arrowhead which had itself been through the fire.[[n64]]",
+    "!! bry-arrow",
+    "It is a barbed and tanged arrowhead, the most beautiful kind that Bronze Age hands made in Wales, with two little wings and a stem between them to fit the shaft. A second was found the next year.[[n64,n66]] They are chipped from flint of high quality, and there is no such flint in these hills. It was probably brought from a distance.[[n64]] It is easy to picture an archer laid on the pyre with an arrow at the side, and someone afterwards setting the crystal over it like a small light.",
+    "There were other burials in and around the ring. In the first season at least four special deposits of burnt bone and charcoal were found outside the circle. In the second there was one just beyond the stones to the west, where two lots of ashes had been placed one above the other. The upper must have been in a bag of leather or some such stuff, which has rotted away. On the east side a pit had been cut through the clay into the shale, and in it, among large pieces of a broken pot, was a great quantity of burnt bone.[[n64,n66]]",
+    "## A Pot Set Upright",
+    "The prize of the first summer was a pot. It had been stood upright in the ground just outside the northern side of the ring, and there it had stayed for some forty centuries. It is about 12 centimetres across, plain and poorly fired, and so fragile that a conservator was called to lift it out whole in its block of earth.[[n64]] The rim had gone, most likely to the plough.[[open]]",
+    "The next year brought some forty pieces of other pots, mostly from within the ring. Some were decorated with lines cut into the clay.[[n66]] Others had been pressed with twisted cord while they were soft, which left a pattern like the weave of a basket.[[open]] Whoever wound that cord around a finger and pressed it into wet clay left the print of an ordinary afternoon.",
+    "There were tools as well: hammer stones, flakes of flint and chert, part of a fine knife, and three scrapers no larger than a thumbnail. There were also flat round discs of stone, between 10 and 16 centimetres wide. Nobody knows what they were for. The diggers called them the pot-lid collection.[[n64,n66]]",
+    "## White Stones on a Hillside",
+    "And everywhere there was quartz. More than 150 good-sized pieces were gathered from the ring and around it, some of them blocks set among the stones, others flakes that had been struck by hand.[[n64,n66]] Quartz breaks white and glitters in the sun. If two pieces are rubbed together hard in the dark they glow. The cairn when it was new would have shone against the heather, and people down in the valley could have seen it.",
+    "The love of white stones runs very deep in Wales. At Bryn Celli Ddu and Barclodiad y Gawres in Anglesey the tomb builders used quartz a thousand years before Bryneglwys, and more than two thousand years after it a white pebble was laid in a baby’s grave at Llancadle in the Vale of Glamorgan. What it meant to them they never wrote down. That it meant something is plain from the number of times they carried it uphill.",
+    "-> story-llancadle-cemetery.html | The Llancadle cemetery and its white pebble",
+    "## The Hill Around It",
+    "Ring cairns seldom stand alone, so in 2024 the group looked further. About 50 metres to the north-west they cut a trench through a round shape that had shown on the survey. It was what was left of a stony bank about five metres across, with a hollow like a stone box in the middle. The box was empty. It too may have been a burial place of the Early Bronze Age. Beside it was a broken blade from the last ages of the hunters, some two thousand years or more older than the cairn, for people had known this hill long before.[[n68]] Further shapes of the same kind lie in the next field, waiting to be dug, and to the south a trial trench has met the footings of another round cairn.[[n68,open]]",
+    "The strangest thing of all is in the south-west corner of the field. There somebody dug a hollow at least two metres deep and threw up the soil around it in a bank like a horseshoe. At the bottom, under a coil of rusty barbed wire from modern times, was a thick bed of earth burnt red, and in it a stone with a round cup carved into its face. It has been tested against every easy answer, a cooking mound, a shooting butt and an army trench among them, and it is none of these. Charcoal has been taken for dating.[[n68,open]]",
+    "A third trench followed an old sunken track that came down from the moor towards the village. A field boundary had been built across it and then on beside the cairn, as if those who marked out the fields had steered by the old ring of stones.[[n68]] Long after its meaning had gone, it was still a landmark.",
+    "## Brenig and Bryneglwys",
+    "Only one other group of monuments like this in north-east Wales has ever been dug in full. That is Brenig, on Mynydd Hiraethog, a dozen or so miles to the west.[[nc]] About fifty sites were examined there in the 1970s before the valley was filled with water. There was a Bronze Age cemetery with mounds on both sides of the stream, and among them a ring cairn, a low ring of stones inside a circle of tall posts, which was in use for the whole 400 years of the cemetery.[[bren]]",
+    "!! bry-brenig",
+    "-> place-brenig.html | Llyn Brenig and its Bronze Age cemetery",
+    "Brenig showed that a ring cairn was a place for the living as much as for the dead. Families met there, lit fires and kept faith with those who had gone before. The great burial mounds around it honoured a few people, but the ring belonged to everyone. Bryneglwys, with its many small deposits put in at different times, tells a story very like it.",
+    "It was the same world that made the Mold Gold Cape, found some fifteen miles to the north-east and beaten from a single piece of gold a few centuries after the ring at Bryneglwys was begun. The cape shows us how splendid the great ones of that society could be. The ring on Llantysilio Mountain shows us the people of an upland valley, with a plain pot, a good arrow and a piece of crystal, giving their dead the best that they had.",
+    "-> event-the-mold-gold-cape.html | The Mold Gold Cape",
+    "## History in Beauty",
+    "The National Lottery Heritage Fund has granted £90,738 to carry on the work. The project is called *Hanes Mewn Harddwch*, History in Beauty. It will dig the rest of the monuments and bring the story to schools, to the Young Archaeologists’ Club and to exhibitions across the county.[[hf]] The sixth year of work on the hill ran from 20 July to 15 August 2026, with a day when everybody was welcome to come and see.[[fest]]",
+    "‘The Royal Commission believes Hanes Mewn Harddwch to be one of the more significant community archaeology projects currently underway in Wales,’ said Dr Toby Driver.[[nc]] Volunteers need no experience at all. They learn on the spot from Dr Ian Brooks, a professional archaeologist.[[nc]] In 2023 there were a dozen of them, and about thirty people climbed the hill on the open day to see what their neighbours had found.[[n66]]",
+    "The finds have been on show at Llangollen Museum, and in Ruthin Library. The ring itself has been covered over again to keep it safe.[[open]]" ,
+    "One task remains, and it says a great deal about the people who are doing the work. When the laboratories have finished with the burnt bones, the group means to bury them again on the hill, at the cairn or close beside it, with the landowner’s consent.[[n66]] The families of Bryneglwys who built the ring chose that slope, looking down the valley to the west, as the place where their dead should lie. After four thousand years, a plough, a pandemic and six summers of digging, they will be brought home to it.",
+])
+
+P_CY = _own([
+    "Yn y 1950au ceisiodd ffermwr uwchben Bryneglwys aredig ymaith dwmpath caregog yng nghanol ei gae. Roedd y cerrig yn rhy fawr, a rhoddodd y gorau iddi.[[n66]] Saith deg mlynedd yn ddiweddarach edrychodd ffermwr arall ar yr un tir ar y clogfeini a ddangosai drwy’r glaswellt a meddwl tybed beth oeddent.[[n64]] Gofynnodd, ac am iddo ofyn, rhoddwyd yn ôl i Gymru heneb a safodd ar y llethr honno am bedair mil o flynyddoedd.",
+    "Carnedd gylch o Oes yr Efydd Gynnar ydyw, yn ddigon bach i gerdded o’i chwmpas mewn hanner munud. O dan ei cherrig gorweddai lludw’r meirw, grisial clir, pennau saethau, potyn wedi’i osod ar ei draed yn y pridd a thros 150 o ddarnau o gwarts gwyn disglair.[[n64,open]] A’r bobl a’i dadorchuddiodd, ar eu gliniau drwy wres mawr a glaw, oedd gwirfoddolwyr o’r wlad o amgylch.",
+    "|| Beth | Carnedd gylch: cylch isel o gerrig a godwyd i ddal lludw’r meirw",
+    "|| Pryd | Oes yr Efydd Gynnar, tua 4,000 o flynyddoedd yn ôl",
+    "|| Ble | Llethr ar Fynydd Llandysilio uwchben Bryneglwys, ger Corwen, Sir Ddinbych",
+    "|| Darganfod | Arolygwyd yn 2020 a 2021 ar ôl galwad y ffermwr; cloddiwyd yn 2022 a 2023",
+    "|| Cloddiwyd gan | Grŵp Archaeoleg Bryniau Clwyd (CRAG), dan arweiniad Dr Ian Brooks",
+    "|| Maint | Tua 7 metr wrth 6.5 metr, â chlawdd 1.5 metr o led",
+    "|| Allwch chi ymweld? | Mae ar dir preifat ac wedi’i gorchuddio eto; gwyliwch am ddiwrnodau agored ac arddangosfeydd y grŵp",
+    "|| Sut y gwyddom | Archaeoleg: adroddiadau’r cloddwyr eu hunain yn 2022, 2023 a 2024",
+    "!! bry-mountain",
+    "## Ffermwr a Ofynnodd",
+    "Daeth yr alwad ychydig cyn i’r wlad gau oherwydd y pandemig yng ngwanwyn 2020. Roedd y ffermwr wedi siarad â warden lleol y Dirwedd Genedlaethol, a gwyddai’r warden wrth bwy i ddweud.[[n64]] Roedd Grŵp Archaeoleg Bryniau Clwyd wedi bod wrthi ers 2011. Fe’i cychwynnwyd gan bobl a fu’n helpu ar y prosiect Grug a Bryngaerau, ac roedd eisoes wedi cloddio anheddiad o Oes yr Efydd ar lethrau Moel Arthur ac ennill gwobr genedlaethol am y gwaith.[[nc]]",
+    "Yn 2020 a 2021 arolygodd ei aelodau’r tir ag offer a all synhwyro cerrig a ffosydd claddedig. Edrychai sawl man yn addawol. Y gorau oedd twmpath bach ag ychydig o glogfeini mawr prin yn torri’r dywarchen.[[n64]]",
+    "Safai mewn cae defaid llydan a fu’n rhostir grugog agored hyd y 1950au. Oddi yno gwelir tua’r gorllewin ar hyd dyffryn afon Morwynion, ac ar ddiwrnod clir cyn belled â mynyddoedd Eryri. Y tu ôl cyfyd Mynydd Llandysilio.[[n64]] Mae’n lle i weld ohono, ac yn lle i gael ei weld. Ym Mai a Gorffennaf 2022 tynnodd y gwirfoddolwyr y dywarchen.[[n64]]",
+    "!! bry-village",
+    "## Y Cylch dan y Dywarchen",
+    "Roedd y cerrig ychydig o dan y glaswellt. Gwnaent gylch tua saith metr ar draws, ac roedd ei glawdd yn fetr a hanner o led. Ar yr ochr ogleddol clogfeini mawr oedd y craidd, â cherrig llai wedi’u pacio o’u hamgylch. Ar y de roedd llinell arall o glogfeini fel pe bai’n gwneud ymyl. Roedd bwlch yn y cylch ar yr ochr honno a gaewyd yn ddiweddarach gan rywun â cherrig bychain, ac o dan y cerrig hynny roedd y pridd yn dywyll gan olosg.[[n64]]",
+    "Agorodd y tîm y cylch fesul chwarter, dau chwarter yn 2022 a’r ddau arall yn Awst 2023, fel y gallent weld sut y gorweddai pob haen ar y nesaf. Roedd yr ochr ddwyreiniol yn fwy garw ac yn anos ei dilyn. Efallai i aradr y 1950au lusgo wrthi. Mae’n bosibl hefyd i’r adeiladwyr gymryd llai o drafferth yno, oherwydd mae’r ochr honno’n wynebu’r mynydd, a gwnaed y garnedd i gael ei gweld o’r dyffryn.[[n66]]",
+    "Wedi cloddio’r pedwar chwarter gellid gweld trefn pethau. Dechreuodd yr heneb fel cylch bach o feini ar eu sefyll, tua saith metr o led. Mae ambell un o’r meini yno o hyd, ac roedd rhai wedi’u naddu. Wedyn trowyd y cylch yn glawdd o gerrig. Oddi tano gorweddai pad crwn o glai, a osodwyd naill ai ar y dechrau neu’n ddiweddarach.[[n66]] Yn y diwedd gorchuddiodd carnedd isel y canol.[[open]] Nid mewn un haf y’i codwyd a’i gadael. Dôi pobl yn ôl ati, a phob tro ychwanegent rywbeth.",
+    "## Y Grisial a’r Saeth",
+    "Eu meirw oedd yr hyn a gludent. Yn y canrifoedd hynny llosgid cyrff yn aml ar goelcerth, a chasglu’r lludw wedyn. Y tu mewn i’r cylch roedd un gladdedigaeth felly wedi’i phacio’n dynn yn ei chylch bach ei hun o gerrig. Gyda’r esgyrn llosg a’r golosg gorweddai grisial cwarts da ei ffurf, ac oddi tanynt ben saeth callestr mawr a fuasai yntau drwy’r tân.[[n64]]",
+    "!! bry-arrow",
+    "Pen saeth adfachog â choes ydyw, y math harddaf a wnaeth dwylo Oes yr Efydd yng Nghymru, â dwy adain fach a choesyn rhyngddynt i ffitio’r paladr. Cafwyd ail un y flwyddyn wedyn.[[n64,n66]] Fe’u naddwyd o gallestr o ansawdd uchel, ac nid oes callestr felly yn y bryniau hyn. O bell y daethpwyd ag ef, mae’n debyg.[[n64]] Hawdd dychmygu saethydd wedi’i osod ar y goelcerth â saeth wrth ei ystlys, a rhywun wedyn yn gosod y grisial drosti fel golau bach.",
+    "Roedd claddedigaethau eraill yn y cylch ac o’i amgylch. Yn y tymor cyntaf cafwyd o leiaf bedwar dyddodyn arbennig o esgyrn llosg a golosg y tu allan i’r cylch. Yn yr ail roedd un ychydig y tu hwnt i’r cerrig i’r gorllewin, lle gosodwyd dau swp o ludw y naill uwchben y llall. Mae’n rhaid bod yr uchaf mewn cwdyn o ledr neu ryw ddeunydd tebyg, sydd wedi pydru. Ar yr ochr ddwyreiniol torrwyd pwll drwy’r clai i’r siâl, ac ynddo, ymhlith darnau mawr o botyn toredig, roedd llawer iawn o esgyrn llosg.[[n64,n66]]",
+    "## Potyn ar ei Draed",
+    "Potyn oedd trysor yr haf cyntaf. Fe’i gosodwyd ar ei draed yn y ddaear ychydig y tu allan i ochr ogleddol y cylch, ac yno yr arhosodd am ryw ddeugain canrif. Mae tua 12 centimetr ar draws, yn blaen ac wedi’i danio’n wael, ac mor frau nes galw ar gadwraethydd i’w godi’n gyfan yn ei floc o bridd.[[n64]] Roedd yr ymyl wedi mynd, i’r aradr yn fwyaf tebygol.[[open]]",
+    "Daeth y flwyddyn wedyn â rhyw ddeugain darn o botiau eraill, o’r tu mewn i’r cylch gan mwyaf. Roedd rhai wedi’u haddurno â llinellau wedi’u torri i’r clai.[[n66]] Roedd eraill wedi’u gwasgu â chortyn troellog tra oeddent yn feddal, a adawodd batrwm fel plethiad basged.[[open]] Gadawodd pwy bynnag a weindiodd y cortyn hwnnw am fys a’i wasgu i glai gwlyb ôl prynhawn cyffredin.",
+    "Roedd offer hefyd: morthwylion carreg, naddion callestr a siert, rhan o gyllell gain, a thri chrafwr nad oeddent yn fwy nag ewin bawd. Roedd disgiau carreg crwn a gwastad hefyd, rhwng 10 ac 16 centimetr o led. Ni ŵyr neb at beth yr oeddent. Galwodd y cloddwyr hwy’n gasgliad y caeadau potiau.[[n64,n66]]",
+    "## Cerrig Gwynion ar Lethr",
+    "Ac ym mhobman roedd cwarts. Casglwyd dros 150 o ddarnau o faint da o’r cylch ac o’i amgylch, rhai’n flociau wedi’u gosod ymhlith y cerrig, eraill yn naddion a drawyd â llaw.[[n64,n66]] Mae cwarts yn torri’n wyn ac yn pefrio yn yr haul. Os rhwbir dau ddarn yn galed yn ei gilydd yn y tywyllwch maent yn gloywi. Byddai’r garnedd pan oedd yn newydd wedi disgleirio yn erbyn y grug, a gallai pobl i lawr yn y dyffryn fod wedi’i gweld.",
+    "Mae cariad at gerrig gwynion yn rhedeg yn ddwfn iawn yng Nghymru. Ym Mryn Celli Ddu a Barclodiad y Gawres ym Môn defnyddiodd adeiladwyr y beddrodau gwarts fil o flynyddoedd cyn Bryneglwys, a thros ddwy fil o flynyddoedd ar ei ôl gosodwyd carreg fach wen ym medd baban yn Llancatal ym Mro Morgannwg. Yr hyn a olygai iddynt, nis ysgrifennwyd ganddynt. Mae’n amlwg ei fod yn golygu rhywbeth, o’r nifer o weithiau y cludwyd ef i fyny’r bryn.",
+    "-> story-llancadle-cemetery.html | Mynwent Llancatal a’i charreg wen",
+    "## Y Bryn o’i Chwmpas",
+    "Anaml y saif carneddau cylch ar eu pennau eu hunain, felly yn 2024 edrychodd y grŵp ymhellach. Tua 50 metr i’r gogledd-orllewin torasant ffos drwy ffurf gron a ddangosodd ar yr arolwg. Yr hyn oedd ar ôl o glawdd caregog tua phum metr ar draws ydoedd, â phant fel blwch cerrig yn y canol. Roedd y blwch yn wag. Gallai hwn hefyd fod yn fan claddu o Oes yr Efydd Gynnar. Wrth ei ymyl roedd llafn toredig o oesoedd olaf yr helwyr, ryw ddwy fil o flynyddoedd neu fwy yn hŷn na’r garnedd, oherwydd roedd pobl wedi adnabod y bryn hwn ymhell cyn hynny.[[n68]] Mae rhagor o ffurfiau o’r un math yn y cae nesaf, yn aros i’w cloddio, ac i’r de mae ffos brawf wedi taro ar sylfeini carnedd gron arall.[[n68,open]]",
+    "Mae’r peth rhyfeddaf oll yng nghornel dde-orllewinol y cae. Yno cloddiodd rhywun bant o leiaf ddau fetr o ddyfnder a thaflu’r pridd i fyny o’i amgylch yn glawdd fel pedol. Yn y gwaelod, o dan dorch o weiren bigog rydlyd o’r oes fodern, roedd gwely trwchus o bridd wedi’i losgi’n goch, ac ynddo garreg â chwpan crwn wedi’i gerfio i’w hwyneb. Fe’i profwyd yn erbyn pob ateb hawdd, twmpath coginio, cuddfan saethu a ffos filwrol yn eu plith, ac nid yw’n un o’r rhain. Cymerwyd golosg i’w ddyddio.[[n68,open]]",
+    "Dilynodd trydedd ffos hen lwybr suddedig a ddôi i lawr o’r rhos tua’r pentref. Roedd ffin cae wedi’i chodi ar ei draws ac yna ymlaen wrth ymyl y garnedd, fel pe bai’r rhai a farciodd y caeau wedi llywio wrth yr hen gylch cerrig.[[n68]] Ymhell ar ôl i’w ystyr ddiflannu, roedd yn dirnod o hyd.",
+    "## Brenig a Bryneglwys",
+    "Dim ond un casgliad arall o henebion fel hyn yng ngogledd-ddwyrain Cymru a gloddiwyd yn llawn erioed. Brenig yw hwnnw, ar Fynydd Hiraethog, ryw ddwsin o filltiroedd i’r gorllewin.[[nc]] Archwiliwyd tua hanner cant o safleoedd yno yn y 1970au cyn llenwi’r cwm â dŵr. Roedd mynwent o Oes yr Efydd â thwmpathau bob ochr i’r nant, ac yn eu plith garnedd gylch, cylch isel o gerrig y tu mewn i gylch o byst tal, a oedd mewn defnydd drwy 400 mlynedd cyfan y fynwent.[[bren]]",
+    "!! bry-brenig",
+    "-> place-brenig.html | Llyn Brenig a’i fynwent o Oes yr Efydd",
+    "Dangosodd Brenig fod carnedd gylch yn lle i’r byw yn gymaint ag i’r meirw. Cyfarfyddai teuluoedd yno, cynnau tanau a chadw ffydd â’r rhai a aethai o’u blaen. Anrhydeddai’r twmpathau claddu mawr o’i hamgylch ychydig o bobl, ond i bawb y perthynai’r cylch. Mae Bryneglwys, â’i lu o ddyddodion bychain a roddwyd i mewn ar wahanol adegau, yn adrodd stori debyg iawn.",
+    "Yr un byd a wnaeth Fantell Aur yr Wyddgrug, a gafwyd ryw bymtheng milltir i’r gogledd-ddwyrain ac a gurwyd o un darn o aur ychydig ganrifoedd ar ôl dechrau’r cylch ym Mryneglwys. Dengys y fantell mor ysblennydd y gallai mawrion y gymdeithas honno fod. Dengys y cylch ar Fynydd Llandysilio bobl dyffryn yn yr ucheldir, â photyn plaen, saeth dda a darn o risial, yn rhoi i’w meirw y gorau oedd ganddynt.",
+    "-> event-the-mold-gold-cape.html | Mantell Aur yr Wyddgrug",
+    "## Hanes Mewn Harddwch",
+    "Mae Cronfa Dreftadaeth y Loteri Genedlaethol wedi rhoi £90,738 i barhau â’r gwaith. *Hanes Mewn Harddwch* yw enw’r prosiect. Bydd yn cloddio gweddill yr henebion ac yn dod â’r stori i ysgolion, i Glwb yr Archaeolegwyr Ifanc ac i arddangosfeydd ar draws y sir.[[hf]] Rhedodd chweched flwyddyn y gwaith ar y bryn o 20 Gorffennaf hyd 15 Awst 2026, gyda diwrnod pan oedd croeso i bawb ddod i weld.[[fest]]",
+    "Dywedodd Dr Toby Driver fod y Comisiwn Brenhinol yn credu bod Hanes Mewn Harddwch yn un o’r prosiectau archaeoleg gymunedol mwyaf arwyddocaol sydd ar waith yng Nghymru ar hyn o bryd.[[nc]] Nid oes angen unrhyw brofiad ar wirfoddolwyr. Maent yn dysgu yn y fan a’r lle gan Dr Ian Brooks, archaeolegydd proffesiynol.[[nc]] Yn 2023 roedd dwsin ohonynt, a dringodd tua deg ar hugain o bobl y bryn ar y diwrnod agored i weld yr hyn a gafodd eu cymdogion.[[n66]]",
+    "Bu’r darganfyddiadau i’w gweld yn Amgueddfa Llangollen, ac yn Llyfrgell Rhuthun. Gorchuddiwyd y cylch ei hun eto i’w gadw’n ddiogel.[[open]]",
+    "Mae un gorchwyl ar ôl, ac mae’n dweud llawer am y bobl sy’n gwneud y gwaith. Pan fydd y labordai wedi gorffen â’r esgyrn llosg, bwriad y grŵp yw eu claddu eto ar y bryn, wrth y garnedd neu’n agos ati, gyda chaniatâd y tirfeddiannwr.[[n66]] Dewisodd teuluoedd Bryneglwys a gododd y cylch y llethr honno, yn edrych i lawr y dyffryn tua’r gorllewin, yn lle i’w meirw orwedd. Ar ôl pedair mil o flynyddoedd, aradr, pandemig a chwe haf o gloddio, fe’u dygir adref iddi.",
+])
+
+STORY = dict(id="bryneglwys-ring-cairn", era="ancient", art="dolmen", mins=13, figs=FIGS, people=[], places=["brenig"],
+  links=[("town-corwen.html", "Corwen", "Corwen"),
+         ("place-brenig.html", "Llyn Brenig", "Llyn Brenig"),
+         ("event-the-mold-gold-cape.html", "The Mold Gold Cape", "Mantell Aur yr Wyddgrug"),
+         ("place-moel-arthur.html", "Moel Arthur", "Moel Arthur")],
+  en=TITLE, cy=TITLE_CY,
+  sumEn="A farmer asked about some stones in his field above Bryneglwys, and volunteers found a ring cairn four thousand years old, with a crystal, arrowheads and the ashes of the dead.",
+  sumCy="Holodd ffermwr am gerrig yn ei gae uwchben Bryneglwys, a chafodd gwirfoddolwyr garnedd gylch bedair mil o flynyddoedd oed, gyda grisial, pennau saethau a lludw’r meirw.",
+  pEn=P_EN, pCy=P_CY)
+
+WIRE = {"bryneglwys-ring-cairn": dict(cy_slug="carnedd-gylch-bryneglwys", picture="c:Llantysilio Mountain View - geograph.org.uk - 3049980.jpg",
+    related=["llancadle-cemetery", "rossett-roman-villa"], subjects=["buildings"], dwb=[],
+    refs=[
+      (_W, "Philip Culver, Clwydian Range Archaeology Group", "Excavation of a Ring Cairn at Bryneglwys, Denbighshire", "CBA Wales Newsletter 64, autumn 2022 (PDF)",
+       "The diggers’ report on the first season.", "Adroddiad y cloddwyr ar y tymor cyntaf.", _N64),
+      (_W, "Clwydian Range Archaeology Group", "Excavation of a Ring Cairn at Bryneglwys, Denbighshire (Part 2)", "CBA Wales Newsletter 66, autumn 2023, pp. 13–15 (PDF)",
+       "The second season, and how the monument grew.", "Yr ail dymor, a sut y tyfodd yr heneb.", _N66),
+      (_W, "Philip Culver, Clwydian Range Archaeology Group", "Further Excavations at Bryneglwys", "CBA Wales Newsletter 68, autumn 2024 (PDF)",
+       "The land around the cairn.", "Y tir o amgylch y garnedd.", _N68),
+      (_W, "The National Lottery Heritage Fund", "Uncovering the prehistoric ritual landscape of Bryneglwys with community archaeology", "2026",
+       "The grant and the plans.", "Y grant a’r cynlluniau.", _HF),
+      (_W, "Nation.Cymru", "Funding awarded to uncover secrets of prehistoric Welsh ritual site", "18 May 2026",
+       "The group’s story and the experts’ words.", "Stori’r grŵp a geiriau’r arbenigwyr.", _NC),
+      (_W, "Based in Churton", "Open Day of the CRAG excavations at Bryneglwys, Llantysilio Mountain", "15 August 2025",
+       "A visitor’s account of the site and its finds.", "Adroddiad ymwelydd ar y safle a’i ddarganfyddiadau.", _OPEN),
+      (_W, "Archaeology UK", "CRAG Bryneglwys Excavation 2026", "Festival of Archaeology, 2026",
+       "The season of 2026.", "Tymor 2026.", _FEST),
+      (_W, "Clwyd-Powys Archaeological Trust", "A short guide to archaeological remains at Brenig", "Heneb (PDF)",
+       "The other ring cairn, dug in the 1970s.", "Y garnedd gylch arall, a gloddiwyd yn y 1970au.", _BREN),
+    ])}
