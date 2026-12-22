@@ -28,3 +28,21 @@ en/towns/caerleon | citations 210->201 | 2026-12-22 | fact-check d20-d21 read-th
 en/towns/caerwent | citations 167->164 | 2026-12-22 | fact-check d20-d21 read-through (b5954e9a, PR 1827): passages told twice cut; every removed source still cited on the page (fact-check thread)
 en/towns/dolgellau | citations 202->199 | 2026-12-22 | fact-check d20-d21 read-through (b5954e9a, PR 1827): passages told twice cut; every removed source still cited on the page (fact-check thread)
 en/towns/harlech | citations 292->287 | 2026-12-22 | fact-check d20-d21 (b5954e9a, PR 1827): its Pen Llech line was replaced by main's newer cited text, confirmed by the fact-check thread
+en/events/an-english-prince-of-wales   fact-check d23-01 read-through: second never-a-word-of-English quote and repeated 1301 creation line cut
+cy/digwyddiadau/an-english-prince-of-wales   fact-check d23-01 read-through: second never-a-word-of-English quote and repeated 1301 creation line cut
+en/events/copper-bolts-for-the-navy   fact-check d23-04 read-through: repeated largest-mines-in-the-world line cut
+cy/digwyddiadau/copper-bolts-for-the-navy   fact-check d23-04 read-through: repeated largest-mines-in-the-world line cut
+en/events/death-of-saint-david   fact-check d23-05 read-through: repeated Calixtus pilgrimage and Oengus feast lines cut
+cy/digwyddiadau/death-of-saint-david   fact-check d23-05 read-through: repeated Calixtus pilgrimage and Oengus feast lines cut
+en/events/dinorwig-quarry-closes   fact-check d23-05 read-through: repeated 1787 opening, Gilfach Ddu and World Heritage lines cut
+cy/digwyddiadau/dinorwig-quarry-closes   fact-check d23-05 read-through: repeated 1787 opening, Gilfach Ddu and World Heritage lines cut
+en/events/dafydd-ap-gwilym   fact-check d23-05 read-through: repeated Meredydd Evans launch line cut from closing paragraph
+cy/digwyddiadau/dafydd-ap-gwilym   fact-check d23-05 read-through: repeated Meredydd Evans launch line cut from closing paragraph
+en/events/macsen-wledig   fact-check d24-04: wrong Penmachno 'Maximus' line and repeated Eliseg line cut
+cy/digwyddiadau/macsen-wledig   fact-check d24-04: wrong Penmachno 'Maximus' line and repeated Eliseg line cut
+en/events/rebecca-rides   fact-check d25-01 read-through: Bolgoed gate night (6 July 1843) told twice, first telling cut
+cy/digwyddiadau/rebecca-rides   fact-check d25-01 read-through: Bolgoed repeat cut
+en/events/the-aberfan-tribunal-reports   fact-check d25-04 read-through: "terrifying tale of bungling ineptitude" quoted twice, short copy cut (full quote kept)
+cy/digwyddiadau/the-aberfan-tribunal-reports   fact-check d25-04 read-through: repeated quote cut
+en/events/the-annals-of-wales   fact-check d25-04 read-through: Badon cross quote given twice, short copy cut (full 516 quote kept)
+cy/digwyddiadau/the-annals-of-wales   fact-check d25-04 read-through: repeat trimmed

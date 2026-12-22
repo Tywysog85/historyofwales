@@ -336,7 +336,7 @@ LONG["town-tongwynlais"] = dict(rich=True, en=[
     "## Burges’s castle",
     "For the 3rd Marquess of Bute, William Burges rebuilt the castle on the remains of a castle of the 1200s, once a hunting lodge of the Marcher lord Gilbert de Clare, and its richly decorated rooms are a dazzling masterpiece of the High Victorian age.[[cite:g82-cadw-castellcoch]]",
     "## Christmas Evans",
-    "The great preacher Christmas Evans was the Baptist minister at nearby Caerphilly from 1826 to 1828, and then at Cardiff.[[cite:pv-cevans-dwb]] Its Welsh Baptist chapel was registered in 1832.[[cite:g82-genuki-tongwynlais]]",
+    "The great preacher Christmas Evans was the Baptist minister at nearby Caerphilly from 1826 to 1828, and then at Cardiff.[[cite:pv-cevans-dwb]] Tongwynlais’s own Welsh Baptist chapel was registered in 1832.[[cite:g82-genuki-tongwynlais]]",
 ], cy=[
     "Mae Tongwynlais, yng ngogledd Caerdydd, islaw Castell Coch, y castell coch yn y coed ar y llethr uwchben y pentref.[[cite:g82-tcc-tongwynlais,g82-genuki-tongwynlais]]",
     "|| Cyfarfod Burges a Bute | 1865[[cite:fin2-cadw-moreccoch]]",
@@ -347,7 +347,7 @@ LONG["town-tongwynlais"] = dict(rich=True, en=[
     "## Castell Burges",
     "I 3ydd Ardalydd Bute, ailgododd William Burges y castell ar olion castell o’r 1200au, a fu unwaith yn borthdy hela i arglwydd y Mers Gilbert de Clare, ac mae ei ystafelloedd cyfoethog eu haddurn yn gampwaith disglair o’r oes Uchel Fictoraidd.[[cite:g82-cadw-castellcoch]]",
     "## Christmas Evans",
-    "Roedd y pregethwr mawr Christmas Evans yn weinidog y Bedyddwyr yng Nghaerffili gerllaw o 1826 hyd 1828, ac yna yng Nghaerdydd.[[cite:pv-cevans-dwb]] Cofrestrwyd ei chapel, capel y Bedyddwyr Cymraeg, yn 1832.[[cite:g82-genuki-tongwynlais]]",
+    "Roedd y pregethwr mawr Christmas Evans yn weinidog y Bedyddwyr yng Nghaerffili gerllaw o 1826 hyd 1828, ac yna yng Nghaerdydd.[[cite:pv-cevans-dwb]] Cofrestrwyd capel y Bedyddwyr Cymraeg yn Nhongwynlais ei hun yn 1832.[[cite:g82-genuki-tongwynlais]]",
 ])
 
 LONG["town-trehafod"] = dict(rich=True, en=[
