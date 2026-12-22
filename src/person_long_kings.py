@@ -296,7 +296,7 @@ CITES["pk-morgan-wiki"] = wp("Morgan Hen ab Owain", "Morgan_Hen_ab_Owain",
 
 LONG["morgan-hen"] = dict(
     en=[
-        "Morgan Hen ab Owain, Morgan the Old, was king in the south-east from about 930 until his death in 974. He followed his father Owain, whom the English called king of Gwent, and when his brothers had died the whole land west of the Usk was his; in his day the kingdom of Morgannwg, Gwlad Morgan, once more took in Gwent. He reigned for more than forty years, and he lived so long that he was remembered as Morgan the Old.[[cite:pk-morgan-dwb,g50-lloyd1-morgan]]",
+        "Morgan Hen ab Owain, Morgan the Old, was king in the south-east from about 930 until his death in 974. He followed his father Owain, whom the English called king of Gwent, and when his brothers had died the whole land west of the Usk was his; in his day the kingdom of Morgannwg, Gwlad Morgan, once more took in Gwent.[[cite:pk-morgan-dwb,g50-lloyd1-morgan]]",
         "|| When | King about 930 to 974",
         "|| Kingdom | Gwent and Glywysing, made one as Morgannwg",
         "|| Father | Owain ap Hywel of Glywysing",
@@ -314,7 +314,7 @@ LONG["morgan-hen"] = dict(
         "Morgan was followed as king by his son Owain, whose sons Rhys and Hywel carried the line on into the eleventh century, and his descendants held Morgannwg until his great-great-grandson Meurig. The kingdom kept its name long after its kings were gone, in the lordship, the county and the Vale of Glamorgan.[[cite:g50-lloyd1-morgan,pk-morgan-dwb]]",
     ],
     cy=[
-        "Roedd Morgan Hen ab Owain yn frenin yn y de-ddwyrain o tua 930 hyd ei farw yn 974. Dilynodd ei dad Owain, a alwai’r Saeson yn frenin Gwent, a phan fu farw ei frodyr daeth yr holl wlad i’r gorllewin o Wysg yn eiddo iddo; yn ei ddydd ef daeth teyrnas Morgannwg, Gwlad Morgan, unwaith eto i gynnwys Gwent. Teyrnasodd am fwy na deugain mlynedd, a bu fyw mor hir nes ei gofio fel Morgan Hen.[[cite:pk-morgan-dwb,g50-lloyd1-morgan]]",
+        "Roedd Morgan Hen ab Owain yn frenin yn y de-ddwyrain o tua 930 hyd ei farw yn 974. Dilynodd ei dad Owain, a alwai’r Saeson yn frenin Gwent, a phan fu farw ei frodyr daeth yr holl wlad i’r gorllewin o Wysg yn eiddo iddo; yn ei ddydd ef daeth teyrnas Morgannwg, Gwlad Morgan, unwaith eto i gynnwys Gwent.[[cite:pk-morgan-dwb,g50-lloyd1-morgan]]",
         "|| Pryd | Brenin tua 930 i 974",
         "|| Teyrnas | Gwent a Glywysing, yn un fel Morgannwg",
         "|| Ei dad | Owain ap Hywel o Glywysing",

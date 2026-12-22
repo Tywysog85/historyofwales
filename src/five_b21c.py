@@ -254,8 +254,8 @@ ADD["person:mynyddog-mwynfawr"] = dict(
         "Traprain Law shows how old and rich the land of the Gododdin was, but the poem tells more of the king who "
         "ruled it in the age of Catraeth. Peter Bartrum, in his Welsh Classical Dictionary, gathers what can be known of "
         "Mynyddog himself.[[cite:f21c-wcd-myn]]",
-        "The Gododdin implies that he was lord of Eidyn, and the triad that calls him Mynyddog Eidyn makes it clear. He "
-        "probably followed Clydno Eidyn as lord there, and Bartrum notes that the succession seems to have been thought "
+        "He "
+        "probably followed Clydno Eidyn as lord of Eidyn, and Bartrum notes that the succession seems to have been thought "
         "rightful, for Cynon, the son of Clydno Eidyn, rode in Mynyddog’s own war band.[[cite:f21c-wcd-myn]]",
         "Of his family the poem says little. The great scholar Ifor Williams, comparing two verses of the Gododdin, "
         "suggested that Mynyddog was the son of a man named Ysgyrran. One verse praises ‘the stratagem of the son of "
@@ -293,8 +293,7 @@ ADD["person:mynyddog-mwynfawr"] = dict(
         "Mae Traprain Law yn dangos mor hen a chyfoethog oedd gwlad y Gododdin, ond mae’r gerdd yn dweud mwy "
         "am y brenin a’i rheolai yn oes Catraeth. Yn ei Welsh Classical Dictionary mae Peter Bartrum yn casglu’r hyn y "
         "gellir ei wybod am Fynyddog ei hun.[[cite:f21c-wcd-myn]]",
-        "Mae’r Gododdin yn awgrymu mai ef oedd arglwydd Eidyn, ac mae’r triawd sy’n ei alw’n Mynyddog Eidyn yn gwneud "
-        "hynny’n eglur. Mae’n debyg iddo ddilyn Clydno Eidyn yn arglwydd yno, a noda Bartrum fod yr olyniaeth i’w gweld "
+        "Mae’n debyg iddo ddilyn Clydno Eidyn yn arglwydd Eidyn, a noda Bartrum fod yr olyniaeth i’w gweld "
         "yn un gyfiawn, gan fod Cynon, mab Clydno Eidyn, yn marchogaeth yn osgordd Mynyddog ei hun.[[cite:f21c-wcd-myn]]",
         "Ychydig a ddywed y gerdd am ei deulu. Awgrymodd yr ysgolhaig mawr Ifor Williams, wrth gymharu dau bennill o’r "
         "Gododdin, mai mab gŵr o’r enw Ysgyrran oedd Mynyddog. Mae un pennill yn canmol ystryw mab Ysgyrran, a’r llall, "

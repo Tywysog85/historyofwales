@@ -1182,7 +1182,7 @@ ADD["person:mordeyrn"] = dict(
         "Cook’s death, and wrote an account of it.[[cite:f14a-lewis-nantglyn]] He was an early member of the Gwyneddigion "
         "in London, its secretary in 1788 and its president in 1797, and he supported the society’s eisteddfodau in "
         "Wales, and he was a passionate champion of Twm o’r Nant, whom he idolised.[[cite:g61-dwb-samwell]] So the parish whose saint rode over the sea to Bardsey sent its vicar’s son across "
-        "every ocean of the world, and its church, dedicated to St James, still marks the day it once kept as Mordeyrn’s feast.",
+        "every ocean of the world.",
     ],
     cy=[
         "## Edern ac Edeirnion",
@@ -1214,9 +1214,8 @@ ADD["person:mordeyrn"] = dict(
         "Rhoddodd Nantglyn un teithiwr enwog i’r byd. Hwyliodd David Samwell, mab ficer Nantglyn, gyda’r Capten James Cook yn "
         "ddirprwy lawfeddyg ar y Resolution a dod adref yn llawfeddyg y Discovery.[[cite:g61-dwb-samwell]] Gwelodd farwolaeth "
         "Cook, ac ysgrifennodd hanes amdani.[[cite:f14a-lewis-nantglyn]] Roedd yn un o aelodau cynnar y Gwyneddigion yn "
-        "Llundain, yn ysgrifennydd yn 1788 ac yn llywydd yn 1797, a chefnogodd eisteddfodau’r gymdeithas yng Nghymru, ac roedd yn hyrwyddwr brwd i Twm o’r Nant, a edmygai’n fawr.[[cite:g61-dwb-samwell]] "
-        "Felly anfonodd y plwyf y marchogodd ei sant dros y môr i Enlli fab ei ficer ar draws holl gefnforoedd y byd, ac mae ei heglwys, a gysegrwyd i Sant Iago, yn dal i nodi’r dydd a gadwai unwaith yn ŵyl "
-        "Mordeyrn.",
+        "Llundain, yn ysgrifennydd yn 1788 ac yn llywydd yn 1797, a chefnogodd eisteddfodau’r gymdeithas yng Nghymru, ac roedd yn hyrwyddwr brwd i Dwm o’r Nant, a edmygai’n fawr.[[cite:g61-dwb-samwell]] "
+        "Felly anfonodd y plwyf y marchogodd ei sant dros y môr i Enlli fab ei ficer ar draws holl gefnforoedd y byd.",
     ],
 )
 

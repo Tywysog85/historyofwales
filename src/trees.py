@@ -124,7 +124,7 @@ DEHEUBARTH = T("Cadell ap Rhodri", "d. 909", ("King of Seisyllwg", "Brenin Seisy
       T("Rhys ap Tewdwr", "d. 1093", ("King of Deheubarth", "Brenin Deheubarth"),
         ("Fought beside Gruffudd ap Cynan at Mynydd Carn in 1081. He fell near Brecon in 1093, the last to be called king of Deheubarth.",
          "Ymladdodd ochr yn ochr â Gruffudd ap Cynan ym Mynydd Carn yn 1081. Syrthiodd ger Aberhonddu yn 1093, yr olaf i’w alw’n frenin Deheubarth."), crown=True, kids=[
-       T("Nest ferch Rhys", "c. 1085–c. 1136", note=("Called ‘the Helen of Wales’. Her children were forebears of the FitzGeralds of Ireland and of Gerallt Gymro.",
+       T("Nest ferch Rhys", "c. 1085–after 1136", note=("Called ‘the Helen of Wales’. Her children were forebears of the FitzGeralds of Ireland and of Gerallt Gymro.",
                                                       "Fe’i gelwid yn ‘Helen Cymru’. Roedd ei phlant yn gyndeidiau i’r FitzGeraldiaid yn Iwerddon ac i Erallt Gymro."), link=P("nest"), kids=[
         T("Angharad ferch Nest", note=("Married William de Barri of Manorbier.", "Priododd William de Barri o Faenorbŷr."), kids=[
          T("Gerallt Gymro", "c. 1146–1223", ("Scholar and churchman", "Ysgolhaig ac eglwyswr"),
