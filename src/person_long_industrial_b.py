@@ -97,7 +97,7 @@ LONG["david-thomas-iron"] = dict(
         "## Father Thomas of Catasauqua",
         "In 1840 David Thomas founded the first Presbyterian church at Catasauqua, and he became a revered figure in his new home. In 1854 he built the first two furnaces of his own Thomas Iron Works at Hokendauqua, a mile from the town, and in time he also owned coal mines, ore beds and a rolling mill.[[cite:pi-dthomas-dwb,g47-pa-dthomas]]",
         "## Honoured in America",
-        "Thomas became one of the great ironmasters of the world: by the mid-1870s, said the New York Times, he ranked among the very foremost iron manufacturers in the world. He died at Catasauqua on 20 June 1882, aged eighty-eight, remembered as the father of the anthracite iron industry of the United States.[[cite:pi-dthomas-dwb,g47-pa-dthomas]]",
+        "Thomas became one of the great ironmasters of the world: by the mid-1870s, said the New York Times, he ranked among the very foremost iron manufacturers in the world. He died at Catasauqua on 20 June 1882, aged eighty-seven, remembered as the father of the anthracite iron industry of the United States.[[cite:pi-dthomas-dwb,g47-pa-dthomas]]",
     ],
     cy=[
         "Mab fferm o Gwm Nedd oedd David Thomas, a wnaeth haearn â glo carreg a’r chwyth poeth ar raddfa waith yn Ynyscedwyn yng Nghwm Tawe yn 1837. Yna aeth â’r dull dros yr Iwerydd, codi’r ffwrnais haearn glo carreg barhaol gyntaf yn yr Unol Daleithiau, a dod yn un o feistri haearn mawr y byd. Ym Mhennsylvania galwent ef yn Dad Thomas.[[cite:pi-dthomas-dwb,g47-pa-dthomas]]",
@@ -119,7 +119,7 @@ LONG["david-thomas-iron"] = dict(
         "## Tad Thomas o Catasauqua",
         "Yn 1840 sefydlodd David Thomas yr eglwys Bresbyteraidd gyntaf yn Catasauqua, a daeth yn ffigur parchedig yn ei gartref newydd. Yn 1854 cododd ddwy ffwrnais gyntaf ei Thomas Iron Works ei hun yn Hokendauqua, filltir o’r dref, ac ymhen amser roedd hefyd yn berchen ar byllau glo, gwelyau mwyn a melin rolio.[[cite:pi-dthomas-dwb,g47-pa-dthomas]]",
         "## Anrhydedd yn America",
-        "Daeth Thomas yn un o feistri haearn mawr y byd: erbyn canol y 1870au, meddai’r New York Times, roedd ymhlith y gwneuthurwyr haearn mwyaf blaenllaw yn y byd. Bu farw yn Catasauqua ar 20 Mehefin 1882, yn wyth a phedwar ugain oed, a chofir ef fel tad diwydiant haearn glo carreg yr Unol Daleithiau.[[cite:pi-dthomas-dwb,g47-pa-dthomas]]",
+        "Daeth Thomas yn un o feistri haearn mawr y byd: erbyn canol y 1870au, meddai’r New York Times, roedd ymhlith y gwneuthurwyr haearn mwyaf blaenllaw yn y byd. Bu farw yn Catasauqua ar 20 Mehefin 1882, yn saith a phedwar ugain oed, a chofir ef fel tad diwydiant haearn glo carreg yr Unol Daleithiau.[[cite:pi-dthomas-dwb,g47-pa-dthomas]]",
     ],
     refs=[JOHN_DAVIES, ENCYC],
 )

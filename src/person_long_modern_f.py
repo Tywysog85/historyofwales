@@ -668,7 +668,7 @@ LONG["dai-rees"] = dict(
         "## Pencampwr ar draws y byd",
         "Daeth yn arwr i dyrfaoedd golff ac enillodd dri deg naw o brif deitlau, yn eu plith Pencampwriaethau Agored Iwerddon, Gwlad Belg a’r Swistir, Pencampwriaeth PGA De Affrica, dau Feistri Prydain a phedair Gornest Match Play News of the World. Daeth yn ail deirgwaith yn y Bencampwriaeth Agored, i Ben Hogan yn 1953, Peter Thomson yn 1954 ac Arnold Palmer yn 1961.[[cite:pm-drees-dwb,g55-southherts-drees]]",
         "## Lindrick, 1957",
-        "Chwaraeodd Dai Rees dros Brydain Fawr mewn naw Cwpan Ryder rhwng 1937 ac 1961. Bu’n gapten bum gwaith, y tro olaf yn 1967 pan oedd yn gapten heb chwarae. Daeth uchafbwynt ei yrfa yn Lindrick yn Swydd Efrog yn 1957, pan gurodd ei dîm yr Unol Daleithiau o saith pwynt a hanner i bedwar a hanner, yr unig dro i’r Americanwyr golli Cwpan Ryder rhwng 1933 a 1985.[[cite:pm-drees-dwb,g55-wo-drees]]",
+        "Chwaraeodd Dai Rees dros Brydain Fawr mewn naw Cwpan Ryder rhwng 1937 a 1961. Bu’n gapten bum gwaith, y tro olaf yn 1967 pan oedd yn gapten heb chwarae. Daeth uchafbwynt ei yrfa yn Lindrick yn Swydd Efrog yn 1957, pan gurodd ei dîm yr Unol Daleithiau o saith pwynt a hanner i bedwar a hanner, yr unig dro i’r Americanwyr golli Cwpan Ryder rhwng 1933 a 1985.[[cite:pm-drees-dwb,g55-wo-drees]]",
         "Y flwyddyn honno pleidleisiwyd ef yn Bersonoliaeth Chwaraeon y Flwyddyn y BBC, dim ond y pedwerydd i ennill y wobr, ac yn 1958 gwnaed ef yn CBE, anrhydedd prin i chwaraewr bryd hynny.[[cite:pm-drees-dwb,g55-wo-drees]]",
         "## Capten a Chymro",
         "O 1967 hyd 1976 bu’n gapten tîm Cymdeithas y Golffwyr Proffesiynol. Roedd yn falch o’i wreiddiau Cymreig bob amser.[[cite:pm-drees-dwb,g55-wo-drees]]",
