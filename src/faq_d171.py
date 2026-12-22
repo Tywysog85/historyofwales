@@ -88,7 +88,7 @@ FAQ = {
     ],
     "event-a-fort-at-cardiff.html": [
         ("Is Cardiff Castle built on a Roman fort?",
-         "Yes. The Romans built four forts one after another beside the Taf, the first in the late 50s AD. The last, of stone, still sets the line of the outer walls of Cardiff Castle, which are largely a rebuilding of it made from 1889 into the early twentieth century. The Clock Tower stands on the site of a Roman bastion.",
+         "Yes. The Romans built four forts one after another beside the Taf, the first in the late AD 50s. The last, of stone, still sets the line of the outer walls of Cardiff Castle, which are largely a rebuilding of it made from 1889 into the early twentieth century. The Clock Tower stands on the site of a Roman bastion.",
          "A yw Castell Caerdydd wedi’i godi ar gaer Rufeinig?",
          "Ydy. Cododd y Rhufeiniaid bedair caer y naill ar ôl y llall ar lan Taf, y gyntaf yn niwedd y 50au OC. Mae’r olaf, o gerrig, yn dal i bennu llinell muriau allanol Castell Caerdydd, sydd i raddau helaeth yn ailadeiladu ohoni a wnaed o 1889 hyd ddechrau’r ugeinfed ganrif. Saif Tŵr y Cloc ar safle tŵr Rhufeinig."),
         ("What was the stone fort like?",

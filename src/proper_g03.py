@@ -337,7 +337,7 @@ CITES["g03-hymnology-guideme"] = dict(short=("Hymnology Archive", "Hymnology Arc
     url="https://www.hymnologyarchive.com/guide-me-o-thou-great-jehovah", lang="en")
 CITES["g03-coflein-llanfair-alabum"] = dict(short=("Coflein: St Mary’s, Llanfair-ar-y-bryn", "Coflein: Santes Fair, Llanfair-ar-y-bryn"), t="St Mary’s Church, Llanfair ar y Bryn (NPRN 103828)",
     by=("Royal Commission on the Ancient and Historical Monuments of Wales, Coflein", "Comisiwn Brenhinol Henebion Cymru, Coflein"),
-    note=("St Mary’s Church, Llanfair-ar-y-bryn, stands within a Roman site thought to be the auxiliary fort of Alabum, established in the 70s AD during the Flavian advance, a rectangular enclosure some 180 m by 140 m; the church walls hold fragments of Roman tile; the tomb and memorial of William Williams, Pantycelyn, are in the churchyard, and the vestry houses his desk.",
+    note=("St Mary’s Church, Llanfair-ar-y-bryn, stands within a Roman site thought to be the auxiliary fort of Alabum, established in the AD 70s during the Flavian advance, a rectangular enclosure some 180 m by 140 m; the church walls hold fragments of Roman tile; the tomb and memorial of William Williams, Pantycelyn, are in the churchyard, and the vestry houses his desk.",
           "Saif Eglwys Santes Fair, Llanfair-ar-y-bryn, o fewn safle Rhufeinig y credir mai caer ategol Alabum ydyw, a sefydlwyd yn y 70au OC yn ystod ymgyrch y Flaviaid, lloc petryal tua 180 m wrth 140 m; mae darnau o deils Rhufeinig ym muriau’r eglwys; mae bedd a chofeb William Williams, Pantycelyn, yn y fynwent, a’i ddesg yn y festri."),
     url="https://coflein.gov.uk/en/site/103828", lang="en")
 

@@ -43,7 +43,7 @@ The gap between home page sections is one setting, `--home-gap` near the end of 
 
 ## Pictures
 
-- **Real pictures on every page**: a photograph or old artwork at the top, with its credit under the title (`src/pictures.py`). Only freely licensed pictures (CC0, public domain, CC BY, CC BY-SA), each credited.
+- **Real pictures on every page**: a photograph or old artwork at the top, with its details (what it shows, who made it) straight under it: under the framed picture on a computer, at the foot of the picture band on a phone and on full-width pictures (Ifan, 22 Dec 2026; `src/pictures.py` `dress()`). Only freely licensed pictures (CC0, public domain, CC BY, CC BY-SA), each credited.
 - **Never draw dragons by hand.** The flag dragon is the real flag artwork (`DSVG` in `src/app.js`), and the red and white dragons elsewhere are pictures of the 3D dragon. Hand-drawn dragons were rejected as fake.
 - **When Commons has nothing**: a Geograph photo (through its copy on Commons, credit the photographer, CC BY-SA 2.0) or an engraving cut from one of the library's pre-1900 books (public domain, credit the book and year). How: SKILLS.md, "More picture sources when Commons has nothing".
 - **Pictures in the text sit beside the paragraph about their subject** (Ifan, 15 December 2026): a photo of a stadium goes by the paragraph about that match, never in a random chapter. The build places each one by its caption (`src/person_pics_sport.place()`) and warns "picture not tied" when it can't; fix with an `AT` phrase (SKILLS.md).

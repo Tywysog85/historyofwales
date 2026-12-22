@@ -195,8 +195,8 @@ ADD["person:goronwy-owen"] = dict(
 ADD["event:Radio Cymru"] = dict(
     en=[
         "## Long Overdue",
-        "The second station grew from the first, and the first had been a long time coming. Before 1977, Welsh programmes had been broadcast on medium wave side by side with English ones since the 1930s.[[cite:g16-bbc-rc30]] Betsan Powys, editor of the station at its fortieth birthday, wrote that Radio Cymru, ‘the one and only Welsh-language national radio station’, broke free from the world of opt-outs from Radio 4 Wales. ‘Creating a radio station that broadcast fully in Welsh was long overdue,’ she wrote, ‘said its fans.’[[cite:f21b-powys-rc40]]",
-        "Among those who were there from the beginning was Dei Tomos, who joined the station at the very start, one of the voices of its first days, and came back on its fortieth birthday to talk over the launch of 1977 with Aled Hughes.[[cite:f21b-powys-rc40]]",
+        "The second station grew from the first, and the first had been a long time coming. Betsan Powys, editor of the station at its fortieth birthday, wrote that Radio Cymru, ‘the one and only Welsh-language national radio station’, broke free from the world of opt-outs from Radio 4 Wales. ‘Creating a radio station that broadcast fully in Welsh was long overdue,’ she wrote, ‘said its fans.’[[cite:f21b-powys-rc40]]",
+        "Dei Tomos came back on its fortieth birthday to talk over the launch of 1977 with Aled Hughes.[[cite:f21b-powys-rc40]]",
         "## The Voice of the Match",
         "Sport was part of the station from its first season. The first match Radio Cymru broadcast was Wales against Scotland, played at Anfield.[[cite:g16-bbc-rc30]] Ever since that first broadcast, the station has carried the great days of Welsh sport to listeners in their own language. Betsan Powys remembered one of them: Dylan Griffiths’s commentary at the Stade de Bordeaux, where his words ran ‘Bale... Bordeaux... Bendigedig!’[[cite:f21b-powys-rc40]]",
         "## Poets in the Village Hall",
@@ -209,8 +209,8 @@ ADD["event:Radio Cymru"] = dict(
     ],
     cy=[
         "## Wedi hen ddod i’w hamser",
-        "Tyfodd yr ail orsaf o’r gyntaf, a bu’r gyntaf yn hir yn dod. Cyn 1977, darlledwyd rhaglenni Cymraeg ar donfedd ganol ochr yn ochr â rhai Saesneg ers y 1930au.[[cite:g16-bbc-rc30]] Ysgrifennodd Betsan Powys, golygydd yr orsaf ar ei phen-blwydd yn ddeugain, fod Radio Cymru, yr unig orsaf radio genedlaethol Gymraeg, wedi torri’n rhydd o fyd yr optio allan o Radio 4 Wales. Yn ôl ei chefnogwyr, meddai, roedd gorsaf a ddarlledai’n gyfan gwbl yn Gymraeg wedi hen ddod i’w hamser.[[cite:f21b-powys-rc40]]",
-        "Ymhlith y rhai a oedd yno o’r dechrau roedd Dei Tomos, a ymunodd â’r orsaf ar y cychwyn cyntaf, un o leisiau ei dyddiau cyntaf, ac a ddaeth yn ôl ar ei phen-blwydd yn ddeugain i sôn am lansio 1977 gydag Aled Hughes.[[cite:f21b-powys-rc40]]",
+        "Tyfodd yr ail orsaf o’r gyntaf, a bu’r gyntaf yn hir yn dod. Ysgrifennodd Betsan Powys, golygydd yr orsaf ar ei phen-blwydd yn ddeugain, fod Radio Cymru, yr unig orsaf radio genedlaethol Gymraeg, wedi torri’n rhydd o fyd yr optio allan o Radio 4 Wales. Yn ôl ei chefnogwyr, meddai, roedd gorsaf a ddarlledai’n gyfan gwbl yn Gymraeg wedi hen ddod i’w hamser.[[cite:f21b-powys-rc40]]",
+        "Daeth Dei Tomos yn ôl ar ei phen-blwydd yn ddeugain i sôn am lansio 1977 gydag Aled Hughes.[[cite:f21b-powys-rc40]]",
         "## Llais y gêm",
         "Roedd chwaraeon yn rhan o’r orsaf o’i thymor cyntaf. Y gêm gyntaf a ddarlledodd Radio Cymru oedd Cymru yn erbyn yr Alban, a chwaraewyd yn Anfield.[[cite:g16-bbc-rc30]] Byth oddi ar y darllediad cyntaf hwnnw mae’r orsaf wedi cario dyddiau mawr chwaraeon Cymru at wrandawyr yn eu hiaith eu hunain. Cofiodd Betsan Powys un ohonynt: sylwebaeth Dylan Griffiths yn Stade de Bordeaux, lle rhedai ei eiriau ‘Bale... Bordeaux... Bendigedig!’[[cite:f21b-powys-rc40]]",
         "## Beirdd yn neuadd y pentref",

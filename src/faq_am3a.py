@@ -35,7 +35,7 @@ FAQ = {
          "Ble roedd Caer Dathal?",
          "Mae Peter Bartrum yn cymryd mai Caer Dathyl yn Arfon yw Caer Dathal, llys Math fab Mathonwy ym Mhedwaredd Gainc y Mabinogi, lle daethpwyd â Lleu i’w iacháu gan feddygon Gwynedd."),
         ("How were the sons of Iaen related to Arthur?",
-         "The story says they were of Arthur’s kindred on his father’s side. Rachel Bromwich and D. Simon Evans note that the Welsh can also be read ‘on their father’s side’, so that the kinship came through Iaen.",
+         "The story says they were of Arthur’s kindred on his father’s side. Rachel Bromwich and D. Simon Evans note that the wording in Cymraeg can also be read ‘on their father’s side’, so that the kinship came through Iaen.",
          "Sut yr oedd meibion Iaen yn perthyn i Arthur?",
          "Dywed y stori eu bod o genedl Arthur o du ei dad. Mae Rachel Bromwich a D. Simon Evans yn nodi y gellir darllen y Gymraeg hefyd ‘o du eu tad’, fel y daeth y berthynas drwy Iaen."),
         ("Did Iaen have a daughter?",

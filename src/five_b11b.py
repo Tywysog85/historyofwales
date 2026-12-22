@@ -463,7 +463,7 @@ ADD["town:town-tenby"] = dict(
     ],
     cy=[
         "## Y tywysogion wrth y pyrth",
-        "Ymhell cyn i’r Tuduriaid ailgodi ei muriau, bu tywysogion Deheubarth yn ymladd dros Ddinbych-y-pysgod. Yn 1151 roedd Cadell ap Gruffudd yn hela, yng Nghoed Rhath fwy na thebyg, y fforest fawr a redai bryd hynny ar hyd Bae Saundersfoot, pan ymosododd marchogion a saethwyr bwa hir o Ddinbych-y-pysgod arno a’i adael yn farw. Bu fyw, a gwellhawyd ei glwyfau.[[cite:b3f-lloyd-1153]]",
+        "Ymhell cyn i’r Tuduriaid ailgodi ei muriau, bu tywysogion Deheubarth yn ymladd dros Ddinbych-y-pysgod. Yn 1151 roedd Cadell ap Gruffudd yn hela, yng Nghoed Rhath fwy na thebyg, y fforest fawr a redai bryd hynny ar hyd Bae Saundersfoot, pan ymosododd marchogion a saethwyr bwa hir o Ddinbych-y-pysgod arno a’i adael fel un marw. Bu fyw, a gwellhawyd ei glwyfau.[[cite:b3f-lloyd-1153]]",
         "Yn 1153 trawodd ei frodyr ifanc Maredudd a Rhys, arweinwyr gwŷr y de erbyn hynny, yn ôl. Mewn rhuthr nos cipiasant y pyrth a chymryd y dref, gwrhydri a ddychrynodd Benfro gyfan. Cofiai Gerallt Gymro, bachgen ym Maenorbŷr bum milltir i ffwrdd bryd hynny, ar hyd ei oes y braw sydyn yn y nos a’r rhuthr i’r arfau.[[cite:f3b-lloyd2-tenby]]",
         "Yn ddiweddarach, pan ddaliai’r Iarlles ifanc Isabel iarllaeth Penfro a’i chestyll wedi’u hesgeuluso, daeth Maelgwn a Hywel yn erbyn Dinbych-y-pysgod â llu mawr, dymchwel y castell a llosgi’r dref. Atgyweiriodd William Marshal, a briododd Isabel a dod yn iarll, y castell, ac yn 1250 ailgododd Warren de Mountchensy yr eglwys.[[cite:f11b-lewis-tenby]]",
         "## Eglwys y Santes Fair",

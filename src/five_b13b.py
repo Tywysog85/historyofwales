@@ -1083,12 +1083,12 @@ ADD["battle:meurig849"] = dict(
 ADD["town:town-penrhyndeudraeth"] = dict(
     en=[
         "## The Battle of Bron-yr-Erw",
-        "The headland between the two beaches has seen more than travellers crossing the sands. In 1073, Samuel Lewis "
-        "tells, at a place called Bron-yr-Erw, on the point of land that divides the estuaries of the Traeth Bach and "
-        "the Traeth Mawr, a battle was fought for the crown of Gwynedd.[[cite:f13b-lewis-traethau]]",
-        "On one side stood Trahaearn ap Caradog, who then ruled North Wales; on the other Gruffudd ap Cynan, who had come "
-        "over from Môn to claim the kingdom of his fathers and had pushed into the heart of Trahaearn’s land. That day "
-        "the fight went against Gruffudd, and he was forced to go back to Anglesey.[[cite:f13b-lewis-traethau]]",
+        "The headland between the two beaches has seen more than travellers crossing the sands. In 1075 a battle was "
+        "fought for the crown of Gwynedd at Bron-yr-Erw, near Clynnog, and Samuel Lewis, writing of this parish, set it "
+        "on the point of land that divides the estuaries of the Traeth Bach and the Traeth Mawr.[[cite:k3-gcynan-dwb,f13b-lewis-traethau]]",
+        "On one side stood Trahaearn ap Caradog, who then ruled Gwynedd; on the other Gruffudd ap Cynan, who had landed "
+        "at Abermenai to claim the kingdom of his fathers and had already beaten Trahaearn in Meirionnydd. That day "
+        "the fight went against Gruffudd, and he was forced to go back to Ireland.[[cite:k3-gcynan-dwb]]",
         "The headland was remembered, too, for the house of Gruffudd’s line. In that part of the parish called "
         "Penrhyndeudraeth, Lewis records, there was said to have stood a castle belonging to one of the sons of Owain "
         "Gwynedd, Gruffudd’s son, and in 1188 Gerald of Wales, as told above, found a new stone castle here in the hands "
@@ -1122,12 +1122,12 @@ ADD["town:town-penrhyndeudraeth"] = dict(
     ],
     cy=[
         "## Brwydr Bron-yr-Erw",
-        "Gwelodd y penrhyn rhwng y ddau draeth fwy na theithwyr yn croesi’r tywod. Yn 1073, medd Samuel Lewis, mewn lle o’r "
-        "enw Bron-yr-Erw, ar y trwyn o dir sy’n gwahanu aberoedd y Traeth Bach a’r Traeth Mawr, ymladdwyd brwydr am goron "
-        "Gwynedd.[[cite:f13b-lewis-traethau]]",
-        "Ar un ochr safai Trahaearn ap Caradog, a deyrnasai ar Wynedd ar y pryd; ar y llall Gruffudd ap Cynan, a ddaethai "
-        "drosodd o Fôn i hawlio teyrnas ei dadau ac a wthiodd i berfedd tir Trahaearn. Y diwrnod hwnnw aeth y frwydr yn "
-        "erbyn Gruffudd, a bu’n rhaid iddo ddychwelyd i Fôn.[[cite:f13b-lewis-traethau]]",
+        "Gwelodd y penrhyn rhwng y ddau draeth fwy na theithwyr yn croesi’r tywod. Yn 1075 ymladdwyd brwydr am goron "
+        "Gwynedd ym Mron-yr-Erw, ger Clynnog, a gosododd Samuel Lewis, wrth sôn am y plwyf hwn, hi ar y trwyn o dir sy’n "
+        "gwahanu aberoedd y Traeth Bach a’r Traeth Mawr.[[cite:k3-gcynan-dwb,f13b-lewis-traethau]]",
+        "Ar un ochr safai Trahaearn ap Caradog, a deyrnasai ar Wynedd ar y pryd; ar y llall Gruffudd ap Cynan, a laniasai "
+        "yn Abermenai i hawlio teyrnas ei dadau ac a drechasai Drahaearn ym Meirionnydd eisoes. Y diwrnod hwnnw aeth y "
+        "frwydr yn erbyn Gruffudd, a bu’n rhaid iddo ddychwelyd i Iwerddon.[[cite:k3-gcynan-dwb]]",
         "Cofid y penrhyn hefyd am dylwyth Gruffudd. Yn y rhan honno o’r plwyf a elwir Penrhyndeudraeth, medd Lewis, "
         "dywedid i gastell sefyll a berthynai i un o feibion Owain Gwynedd, mab Gruffudd, ac yn 1188 cafodd Gerallt "
         "Gymro, fel y dywedwyd uchod, gastell carreg newydd yma yn nwylo meibion Cynan.[[cite:f13b-lewis-traethau,g04-dwb-owaingwynedd]]",

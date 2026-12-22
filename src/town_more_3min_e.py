@@ -313,8 +313,8 @@ _c("t3e-hansard-tips-1968", ("Hansard, 1968", "Hansard, 1968"), "Mines and Quarr
    "https://api.parliament.uk/historic-hansard/commons/1968/nov/07/mines-and-quarries-tips-bill")
 _c("t3e-nation-dewinton", ("Nation.Cymru", "Nation.Cymru"), "Anti-fascist battle to be commemorated with new blue plaque",
    ("Nation.Cymru, 25 May 2026", "Nation.Cymru, 25 Mai 2026"),
-   "On 11 June 1936 some 6,000 people gathered at De Winton Field, Tonypandy, to oppose a rally of the British Union of Fascists, which was abandoned after about 30 minutes; a separate blue plaque to the miners’ leader A. J. Cook, who was also arrested after the Battle of De Winton Field, is displayed at the Rhondda Heritage Park Museum in Trehafod.",
-   "Ar 11 Mehefin 1936 ymgasglodd tua 6,000 o bobl ar Gae De Winton, Tonypandy, i wrthwynebu cyfarfod gan Undeb Ffasgwyr Prydain, a roddwyd heibio ar ôl tua 30 munud; mae plac glas ar wahân i arweinydd y glowyr A. J. Cook, a arestiwyd hefyd ar ôl Brwydr Cae De Winton, i’w weld yn Amgueddfa Parc Treftadaeth y Rhondda yn Nhrehafod.",
+   "On 11 June 1936 some 6,000 people gathered at De Winton Field, Tonypandy, to oppose a rally of the British Union of Fascists, which was abandoned after about 30 minutes; a separate blue plaque to the miners’ leader A. J. Cook is displayed at the Rhondda Heritage Park Museum in Trehafod.",
+   "Ar 11 Mehefin 1936 ymgasglodd tua 6,000 o bobl ar Gae De Winton, Tonypandy, i wrthwynebu cyfarfod gan Undeb Ffasgwyr Prydain, a roddwyd heibio ar ôl tua 30 munud; mae plac glas ar wahân i arweinydd y glowyr A. J. Cook i’w weld yn Amgueddfa Parc Treftadaeth y Rhondda yn Nhrehafod.",
    "https://nation.cymru/news/anti-fascist-battle-to-be-commemorated-with-new-blue-plaque/")
 
 ADD["town-trehafod"] = dict(en=[
@@ -326,7 +326,7 @@ ADD["town-trehafod"] = dict(en=[
     "## The tip moved",
     "After the Aberfan disaster the tips of Wales were looked at again. In 1968 the Secretary of State for Wales, George Thomas, told the House of Commons that the Lewis Merthyr tip at Trehafod was immense, on a steep slope above houses. It showed no sign of moving, but the shale was to be carried away to a flat site on the mountain top, out of sight of the village.[[cite:t3e-hansard-tips-1968]]",
     "## A.J. Cook",
-    "The Heritage Park keeps the memory of the miners’ own leaders too. A blue plaque at its museum honours A.J. Cook, leader of the miners, who was among those arrested after thousands stood against a fascist rally at De Winton Field, Tonypandy, in 1936.[[cite:t3e-nation-dewinton]]",
+    "The Heritage Park keeps the memory of the miners’ own leaders too. A blue plaque at its museum honours A.J. Cook, who came to work at the Lewis Merthyr Colliery at nineteen, chaired its lodge of the South Wales Miners’ Federation, and from 1924 until his death in 1931 was national secretary of the Miners’ Federation of Great Britain.[[cite:t3e-nation-dewinton]][[cite:sf21a7-dwb-cook]]",
 ], cy=[
     "## Y rheilffordd i’r Barri",
     "Daeth Trehafod, ym mhorth y Rhondda, yn yr 1880au yn ddechrau rheilffordd enwog. Wedi blino ar ddociau prysur a chostau uchel Caerdydd, enillodd David Davies a pherchnogion glo’r Rhondda Ddeddf Seneddol yn 1884 ar gyfer doc newydd yn y Barri. Dechreuodd y gwaith y mis Tachwedd hwnnw ar y doc ac ar 27 milltir o reilffordd a seidins yn cysylltu’r Barri â Threhafod, ac agorodd y doc a’r rheilffordd ar yr un diwrnod yn 1889.[[cite:t3e-barry-railway]]",
@@ -336,7 +336,7 @@ ADD["town-trehafod"] = dict(en=[
     "## Symud y domen",
     "Ar ôl trychineb Aberfan edrychwyd eto ar domennydd Cymru. Yn 1968 dywedodd Ysgrifennydd Gwladol Cymru, George Thomas, wrth Dŷ’r Cyffredin fod tomen Lewis Merthyr yn Nhrehafod yn anferth, ar lethr serth uwchben tai. Nid oedd arwydd ei bod yn symud, ond roedd y siâl i’w gludo i safle gwastad ar ben y mynydd, o olwg y pentref.[[cite:t3e-hansard-tips-1968]]",
     "## A.J. Cook",
-    "Mae’r Parc Treftadaeth yn cadw cof arweinwyr y glowyr eu hunain hefyd. Mae plac glas yn ei amgueddfa yn anrhydeddu A.J. Cook, arweinydd y glowyr, a oedd ymhlith y rhai a arestiwyd wedi i filoedd sefyll yn erbyn cyfarfod ffasgaidd ar Gae De Winton, Tonypandy, yn 1936.[[cite:t3e-nation-dewinton]]",
+    "Mae’r Parc Treftadaeth yn cadw cof arweinwyr y glowyr eu hunain hefyd. Mae plac glas yn ei amgueddfa yn anrhydeddu A.J. Cook, a ddaeth i weithio i Lofa’r Lewis Merthyr yn bedair ar bymtheg oed, a fu’n gadeirydd ei chyfrinfa o Ffederasiwn Glowyr De Cymru, ac a fu o 1924 hyd ei farw yn 1931 yn ysgrifennydd cenedlaethol Ffederasiwn Glowyr Prydain Fawr.[[cite:t3e-nation-dewinton]][[cite:sf21a7-dwb-cook]]",
 ])
 
 # ---------------------------------------------------------------- Penclawdd
@@ -456,7 +456,7 @@ ADD["town-trellech"] = dict(en=[
     "## A town of iron",
     "Trellech was most likely founded to work the iron ore and charcoal of the hills around it. Archaeologists have dug many times in the fields west of the church and south of the village, and the old town is linked with fishponds, a churchyard cross, a medieval park and the holy well. The great raid of 1291, which left the town largely destroyed, began with a quarrel over deer said to have been poached.[[cite:t3e-coflein-trellech-town]]",
     "## Tump Terret",
-    "The castle is first mentioned in 1231, but by 1306 it was only the ‘site of’ a castle. A survey beneath the grass has found the remains of buildings in the bailey to the north and north-east of the mound. In the 1800s a summer house was built on its top, and Court Farm, to the south, may stand within a further enclosure of the castle.[[cite:t3e-coflein-tumpterret]]",
+    "By 1306 only the ‘site of’ a castle was recorded. A survey beneath the grass has found the remains of buildings in the bailey to the north and north-east of the mound. In the 1800s a summer house was built on its top, and Court Farm, to the south, may stand within a further enclosure of the castle.[[cite:t3e-coflein-tumpterret]]",
 ], cy=[
     "## Ugain ffordd o sillafu enw",
     "Ychydig o leoedd yng Nghymru a ysgrifennwyd mewn cymaint o ffyrdd. Mae gan y cofnod hynaf, o 1132, Trylec; ddwy ganrif yn ddiweddarach Trillek ydyw; yn y 1400au Tryllek neu Trilleg; ac yn 1763 Trellage. Mae map John Speed o Sir Fynwy yn 1610 yn ei galw’n Trylegh. Mae lliain sychu llestri a werthir yn y pentref yn rhestru 22 sillafiad, ac mae rhai’n cyfrif dros 30. Siaredid Cymraeg, Saesneg ac, yn oes y Normaniaid, Ffrangeg yma, ac ysgrifennai pob clerc ei ddyfaliad gorau.[[cite:t3e-bbc-trellech-spellings]]",
@@ -464,7 +464,7 @@ ADD["town-trellech"] = dict(en=[
     "## Tref haearn",
     "Sefydlwyd Tryleg mae’n debyg i weithio mwyn haearn a siarcol y bryniau o’i chwmpas. Mae archaeolegwyr wedi cloddio sawl gwaith yn y caeau i’r gorllewin o’r eglwys ac i’r de o’r pentref, ac mae cysylltiad rhwng yr hen dref a phyllau pysgod, croes yn y fynwent, parc canoloesol a’r ffynnon sanctaidd. Dechreuodd cyrch mawr 1291, a adawodd y dref wedi’i dinistrio i raddau helaeth, gyda chweryl ynghylch ceirw y dywedid iddynt gael eu potsian.[[cite:t3e-coflein-trellech-town]]",
     "## Twmpath Terret",
-    "Sonnir am y castell gyntaf yn 1231, ond erbyn 1306 nid oedd ond ‘safle’ castell. Mae arolwg o dan y glaswellt wedi dod o hyd i olion adeiladau yn y beili i’r gogledd a’r gogledd-ddwyrain o’r twmpath. Yn yr 1800au codwyd tŷ haf ar ei ben, ac efallai fod Court Farm, i’r de, yn sefyll o fewn clostir arall o’r castell.[[cite:t3e-coflein-tumpterret]]",
+    "Erbyn 1306 dim ond ‘safle’ castell a gofnodwyd. Mae arolwg o dan y glaswellt wedi dod o hyd i olion adeiladau yn y beili i’r gogledd a’r gogledd-ddwyrain o’r twmpath. Yn yr 1800au codwyd tŷ haf ar ei ben, ac efallai fod Court Farm, i’r de, yn sefyll o fewn clostir arall o’r castell.[[cite:t3e-coflein-tumpterret]]",
 ])
 
 # ---------------------------------------------------------------- Llanthony
@@ -728,7 +728,7 @@ ADD["town-llanfihangel-yng-ngwynfa"] = dict(en=[
 _c("t3e-atlas-llanymynech", ("Atlas of Hillforts", "Atlas Bryngaerau"), "Llanymynech Hill, Montgomeryshire (WA0071)",
    ("Atlas of Hillforts of Britain and Ireland, University of Oxford", "Atlas of Hillforts of Britain and Ireland, Prifysgol Rhydychen"),
    "A very large contour hillfort of about 57 ha straddling the border where the Vyrnwy, Tanat and Cain reach the Severn plain; a pipe trench for a new reservoir in 1981 found a hearth, a pit and charcoal giving radiocarbon dates of 363–119 BC and 162 BC–AD 53, and copper alloy showed the fort existed before the late 2nd century BC; an inturned entrance near the middle of the north rampart; on the north and east about 300 m of double and in places triple ramparts; a spring on the site.",
-   "Bryngaer gyfuchlin fawr iawn o tua 57 ha yn pontio’r ffin lle mae’r Efyrnwy, y Tanad a’r Cain yn cyrraedd gwastadedd Hafren; yn 1981 cafwyd aelwyd, pydew a siarcol mewn ffos bibell ar gyfer cronfa ddŵr newydd, gyda dyddiadau radiocarbon o 363–119 CC a 162 CC–OC 53, a dangosodd aloi copr fod y gaer yn bod cyn diwedd yr 2il ganrif CC; mynedfa droëdig ger canol y rhagfur gogleddol; ar y gogledd a’r dwyrain tua 300 m o ragfuriau dwbl ac mewn mannau driphlyg; ffynnon ar y safle.",
+   "Bryngaer gyfuchlin fawr iawn o tua 57 ha yn pontio’r ffin lle mae’r Efyrnwy, y Tanad a’r Cain yn cyrraedd gwastadedd Hafren; yn 1981 cafwyd aelwyd, pydew a siarcol mewn ffos bibell ar gyfer cronfa ddŵr newydd, gyda dyddiadau radiocarbon o 363–119 CC a 162 CC–53 OC, a dangosodd aloi copr fod y gaer yn bod cyn diwedd yr 2il ganrif CC; mynedfa droëdig ger canol y rhagfur gogleddol; ar y gogledd a’r dwyrain tua 300 m o ragfuriau dwbl ac mewn mannau driphlyg; ffynnon ar y safle.",
    "https://hillforts.arch.ox.ac.uk/records/WA0071.html")
 _c("t3e-coflein-ogof", ("Coflein", "Coflein"), "Ogof, Llanymynech Hill, Roman copper mine (NPRN 307004)",
    ("RCAHMW, Coflein", "CBHC, Coflein"),
@@ -759,7 +759,7 @@ ADD["town-llanymynech"] = dict(en=[
 ], cy=[
     "## Lle mae tair afon yn cwrdd â’r gwastadedd",
     "Saif y bryn mawr lle daw’r Efyrnwy, y Tanad a’r Cain i lawr o fryniau Cymru i wastadedd Hafren. Mae ei ochrau mor serth fel mai prin bod angen eu hamddiffyn. Ar y gogledd a’r dwyrain gellir gweld o hyd tua 330 llath o ragfuriau dwbl, ac mewn mannau driphlyg, ac ar ganol yr ochr ogleddol roedd mynedfa wedi’i throi i mewn, yr hen ffordd i mewn i’r gaer. Mae ffynnon yn codi y tu mewn iddi.[[cite:t3e-atlas-llanymynech]]",
-    "Yn 1981 cafwyd aelwyd, pydew a siarcol mewn ffos a gloddiwyd ar gyfer cronfa ddŵr newydd ar y bryn. Rhoddodd y siarcol ddyddiadau rhwng tua 363 CC ac OC 53, a dangosodd metel o’r haenau fod y gaer eisoes yn sefyll cyn diwedd yr ail ganrif CC. Roedd metel yn cael ei weithio yma o gopr y bryn ei hun o tua 200 CC.[[cite:t3e-atlas-llanymynech,t3e-coflein-ogof]]",
+    "Yn 1981 cafwyd aelwyd, pydew a siarcol mewn ffos a gloddiwyd ar gyfer cronfa ddŵr newydd ar y bryn. Rhoddodd y siarcol ddyddiadau rhwng tua 363 CC a 53 OC, a dangosodd metel o’r haenau fod y gaer eisoes yn sefyll cyn diwedd yr ail ganrif CC. Roedd metel yn cael ei weithio yma o gopr y bryn ei hun o tua 200 CC.[[cite:t3e-atlas-llanymynech,t3e-coflein-ogof]]",
     "## Calch i’r caeau",
     "Calchfaen a wnaeth ffortiwn ddiweddarach Llanymynech. Cynlluniodd Deddf Camlas Ellesmere 1793 gangen i’r chwareli yma er mwyn taenu calch ar y tir ffermio, ac roedd cangen Llanymynech ymhlith rhannau cyntaf y gamlas i’w hadeiladu. Am flynyddoedd cludai’r cychod galchfaen o Lanymynech i’r odynau calch ar hyd y gamlas. Mae hen dramffyrdd carreg a thŷ weindio yn dal ar y bryn.[[cite:t3e-crt-llangollen,t3e-swt-rocks]]",
     "## Y dyfeisiwr o’r tollborth",
@@ -1012,7 +1012,7 @@ ADD["town-tregynon"] = dict(en=[
 _c("t3e-coflein-llanio", ("Coflein", "Coflein"), "Llanio Roman fort (NPRN 303530)",
    ("RCAHMW, Coflein", "CBHC, Coflein"),
    "Edward Lhuyd recorded coins, bricks and pottery at Cae’r Castell, east of Llanio-isaf, in the late 1600s; the fort stood on a low hillock at the edge of the Teifi floodplain, near square with rounded corners, about 130 m across, facing the river crossing; it would have held at least 500 soldiers, with a civil settlement of at least twice as many; it was set up about AD 73–77 and abandoned about 120–130; five inscribed stones have been found, two naming the Second Cohort of Asturians.",
-   "Cofnododd Edward Lhuyd ddarnau arian, brics a chrochenwaith yng Nghae’r Castell, i’r dwyrain o Lanio-isaf, yn niwedd y 1600au; safai’r gaer ar fryncyn isel ar ymyl gorlifdir Teifi, bron yn sgwâr â chorneli crwn, tua 130 m ar draws, yn wynebu’r groesfan; byddai’n dal o leiaf 500 o filwyr, gydag anheddiad sifil o o leiaf ddwywaith hynny; fe’i sefydlwyd tua OC 73–77 a’i gadael tua 120–130; cafwyd pum carreg arysgrifedig, dwy’n enwi Ail Gohort yr Astwriaid.",
+   "Cofnododd Edward Lhuyd ddarnau arian, brics a chrochenwaith yng Nghae’r Castell, i’r dwyrain o Lanio-isaf, yn niwedd y 1600au; safai’r gaer ar fryncyn isel ar ymyl gorlifdir Teifi, bron yn sgwâr â chorneli crwn, tua 130 m ar draws, yn wynebu’r groesfan; byddai’n dal o leiaf 500 o filwyr, gydag anheddiad sifil o o leiaf ddwywaith hynny; fe’i sefydlwyd tua 73–77 OC a’i gadael tua 120–130; cafwyd pum carreg arysgrifedig, dwy’n enwi Ail Gohort yr Astwriaid.",
    "https://coflein.gov.uk/en/site/303530")
 _c("t3e-rib-407", ("Roman Inscriptions of Britain", "Roman Inscriptions of Britain"), "RIB 407: building inscription of the Second Cohort of Asturians",
    ("Roman Inscriptions of Britain online", "Roman Inscriptions of Britain ar-lein"),
@@ -1042,7 +1042,7 @@ ADD["town-llanddewi-brefi"] = dict(en=[
     "Llanddewi was a gathering place for the drovers. Cattle were kept in pounds around the village and shod before the long walk over the mountains to market. Of its twelve inns only two are left, but the old names and the large yards remain.[[cite:t3e-discover-brefi]]",
 ], cy=[
     "## Yr Astwriaid yn Llanio",
-    "Yn niwedd y 1600au cofnododd yr ysgolhaig Edward Lhuyd ddarnau arian, brics a chrochenwaith Rhufeinig mewn cae o’r enw Cae’r Castell ger Llanio. Safai’r gaer yno ar godiad isel ar ymyl dolydd Teifi, bron yn sgwâr a thua 130 metr ar draws, yn wynebu’r groesfan. Byddai wedi dal o leiaf 500 o filwyr, gydag anheddiad o efallai ddwywaith cymaint o bobl o’i chwmpas, a’i gadael tua OC 120–130.[[cite:t3e-coflein-llanio]]",
+    "Yn niwedd y 1600au cofnododd yr ysgolhaig Edward Lhuyd ddarnau arian, brics a chrochenwaith Rhufeinig mewn cae o’r enw Cae’r Castell ger Llanio. Safai’r gaer yno ar godiad isel ar ymyl dolydd Teifi, bron yn sgwâr a thua 130 metr ar draws, yn wynebu’r groesfan. Byddai wedi dal o leiaf 500 o filwyr, gydag anheddiad o efallai ddwywaith cymaint o bobl o’i chwmpas, a’i gadael tua 120–130 OC.[[cite:t3e-coflein-llanio]]",
     "Mae dwy o’r pum carreg arysgrifedig a gafwyd yno yn enwi Ail Gohort yr Astwriaid, milwyr a godwyd yng ngogledd Sbaen. Cafwyd un wedi’i gosod mewn wal bwthyn ac yn ddiweddarach yn nrws ysgubor, wyneb i waered, ac mae hi bellach yn yr Amgueddfa Genedlaethol yng Nghaerdydd. Daeth yn ôl pob tebyg o faddondy’r gaer.[[cite:t3e-coflein-llanio,t3e-rib-407]]",
     "## Llyfr yr Ancr",
     "Yn 1287 gwnaeth Esgob Tyddewi yr eglwys yma yn galon coleg dysg, wedi’i gynllunio ar batrwm coleg yn Rhydychen, er na wireddwyd y cynllun yn llawn. Yn 1346 ysgrifennodd ancr, gŵr sanctaidd a fyw ar ei ben ei hun yn Llanddewi Brefi, lyfr i’w gyfaill Gruffudd ap Llywelyn o’r Cantref Mawr, ewythr efallai i Ifor Hael, noddwr Dafydd ap Gwilym. Fe’i gelwir yn Llyfr Ancr Llanddewi Brefi, ac mae’n cynnwys y cyfieithiad Cymraeg cynharaf y gwyddys amdano o Fuchedd Dewi gan Rygyfarch, ac mae’n eiddo heddiw i Goleg Iesu, Rhydychen.[[cite:t3e-discover-brefi,t3e-anchorite-1346]]",

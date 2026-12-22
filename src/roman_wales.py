@@ -160,7 +160,7 @@ GOLD_CY = [
 
 SEA_EN = [
     "## Walls Against the Sea Raiders",
-    "In the third century the danger to Wales came from the sea, and the forts that rose then were built to guard the Britons’ coast. At Cardiff, where Roman forts had stood beside the Taff since the late 50s AD, a new fort was raised from the middle of the third century with a stout wall, fourteen towers and two gateways with twin towers. The great outer walls of Cardiff Castle that people walk past today are a rebuilding of that late Roman fort on its own lines.[[cite:g08-coflein-cdfroman]]",
+    "In the third century the danger to Wales came from the sea, and the forts that rose then were built to guard the Britons’ coast. At Cardiff, where Roman forts had stood beside the Taff since the late AD 50s, a new fort was raised from the middle of the third century with a stout wall, fourteen towers and two gateways with twin towers. The great outer walls of Cardiff Castle that people walk past today are a rebuilding of that late Roman fort on its own lines.[[cite:g08-coflein-cdfroman]]",
     "At Holyhead, on low cliffs above the harbour of Ynys Môn, the fort of Caer Gybi was built in the same century as part of a chain of coastal defences, perhaps with a watchtower on the top of Holyhead Mountain. Its walls still stand up to 4 metres high and 1.5 metres thick, with towers at the corners.[[cite:g37-cadw-caergybi]] The town still carries the name of the fort, Caer Gybi.",
     "!! caergybi",
     "-> visit-eryri.html | Visit Eryri: Caernarfon, Segontium and the north-west",

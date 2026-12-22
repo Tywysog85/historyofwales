@@ -403,7 +403,7 @@ _s("dy-powel-reader", "Powel, Historie of Cambria", "Powel, Historie of Cambria"
     "Sidney, Lord President of Wales, had the copy by him and asked Powel to correct it for print; the book also has ‘A "
     "description of Cambria now called Wales: drawne first by Sir John Prise knight, and afterward augmented and made "
     "perfect by Humfrey Lhoyd’.",
-    "Yr wynebddalen: yr hanes ‘a ysgrifennwyd yn yr iaith Frythoneg dros ddau can mlynedd yn ôl: a gyfieithwyd i’r Saesneg "
+    "Yr wynebddalen: yr hanes ‘a ysgrifennwyd yn yr iaith Frythoneg dros ddau gan mlynedd yn ôl: a gyfieithwyd i’r Saesneg "
     "gan H. Lhoyd, gŵr bonheddig’, wedi’i gywiro a’i helaethu gan David Powel; y llythyr at y darllenydd: cadwyd hanes "
     "tywysogion y Brythoniaid wedi Cadwaladr yn abatai Conwy ac Ystrad Fflur, gan ychwanegu ato bob blwyddyn a’i gymharu bob "
     "trydedd flwyddyn pan ymwelai beirdd y ddau abaty â’i gilydd, hyd 1270; cyfieithodd Humffrey Lhoyd, ‘chwiliwr dyfal a "

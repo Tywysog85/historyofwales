@@ -172,7 +172,7 @@ LONG["thomas-jones-ch"] = dict(
         "From 1944 to 1948 he was chairman of the Royal Commission on Ancient Monuments for Wales.[[cite:d11a-tj]] When the Observer Trust was set up in 1946, he became one of its members.[[cite:d11a-tj]]",
         "-> place-library.html | The National Library of Wales",
         "## The Writer",
-        "He wrote and published many articles and pamphlets, and a long shelf of books. Among them are A Theme with Variations (1933), Rhymney Memories (1938), Leeks and Daffodils (1942), Cerrig Milltir (1942), The Native Never Returns (1946), a life of Lloyd George (1951), Welsh Broth (1951) and A Diary with Letters (1954).[[cite:d11a-tj]] He spoke and wrote Cymraeg, and Cerrig Milltir, ‘Milestones’, carries a Welsh title.[[cite:d11a-tj]]",
+        "He wrote and published many articles and pamphlets, and a long shelf of books. Among them are A Theme with Variations (1933), Rhymney Memories (1938), Leeks and Daffodils (1942), Cerrig Milltir (1942), The Native Never Returns (1946), a life of Lloyd George (1951), Welsh Broth (1951) and A Diary with Letters (1954).[[cite:d11a-tj]] He spoke and wrote Cymraeg, and Cerrig Milltir, ‘Milestones’, carries a Cymraeg title.[[cite:d11a-tj]]",
         "## Honours",
         "Four universities gave him the honorary degree of Doctor of Laws: Glasgow in 1922, the University of Wales in 1928, St Andrews in 1947 and Birmingham in 1950. In 1944 the Honourable Society of Cymmrodorion awarded him its medal.[[cite:d11a-tj]]",
         "## Family",

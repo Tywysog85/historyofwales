@@ -19,8 +19,8 @@ FAQ = {
          "Ai Cwm Rheidol oedd rheilffordd stêm olaf British Rail?",
          "Ie. Aeth i’r Rheilffyrdd Prydeinig yn 1948 a chadw ei hinjans stêm o Swindon wedi i stêm ddod i ben ym mhobman arall, gan aros yn rheilffordd stêm olaf British Rail nes ei gwerthu yn 1989 i gwmni Rheilffordd Mynydd Brycheiniog am £306,500."),
         ("How long is the train journey to Devil’s Bridge?",
-         "The journey of 11¾ miles takes about an hour each way and climbs about 700 feet. Trains wait an hour at Devil’s Bridge, and the falls of the Mynach are a four-minute walk from the station.",
+         "The journey of 11¾ miles takes about an hour each way and climbs about 700 feet. Trains normally wait an hour at Devil’s Bridge, and the falls of the Mynach are a four-minute walk from the station. If you’re coming back on the same train in 2027, you have 45 minutes at Devil’s Bridge, or just 30 minutes on the last train on the yellow timetable.",
          "Pa mor hir yw’r daith ar y trên i Bontarfynach?",
-         "Mae’r daith o 11¾ milltir yn cymryd tuag awr bob ffordd ac yn dringo tua 700 troedfedd. Mae’r trenau’n aros awr ym Mhontarfynach, ac mae rhaeadrau’r Mynach bedwar munud o gerdded o’r orsaf."),
+         "Mae’r daith o 11¾ milltir yn cymryd tuag awr bob ffordd ac yn dringo tua 700 troedfedd. Fel arfer mae’r trenau’n aros awr ym Mhontarfynach, ac mae rhaeadrau’r Mynach bedwar munud o gerdded o’r orsaf. Os ydych chi’n dychwelyd ar yr un trên yn 2027, mae gennych 45 munud ym Mhontarfynach, neu ddim ond 30 munud ar y trên olaf ar yr amserlen felen."),
     ],
 }

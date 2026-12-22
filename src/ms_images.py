@@ -113,6 +113,11 @@ def _evans2(ms, p, ms_p, en, cy):
                 note=(en, cy), url=_AR + "reportonmanuscri22grea", lang="en")
 
 
+CITES["ms-evans-mostyn158"] = dict(
+    CITES["ms-evans-mostyn148"], t="Mostyn MS 158: Ellis Griffith’s history",
+    short=("Evans, Report, 1898, Mostyn MS 158", "Evans, Report, 1898, Llsgr. Mostyn 158"),
+    note=("Extracts in the Welsh of the chronicle, with Owain Glyndŵr’s rising on p. 220 onwards; the introduction, pp. viii–x, gives passages on Wales under Henry VIII in English.",
+          "Darnau yng Nghymraeg y cronicl, gyda gwrthryfel Owain Glyndŵr o d. 220 ymlaen; mae’r rhagymadrodd, tt. viii–x, yn rhoi darnau am Gymru dan Harri VIII yn Saesneg."))
 CITES["ms-evans-llan7"] = _evans2(7, 439, "p. 293", "The opening and closing lines of the elegy for Siôn (p. 439).", "Llinellau cyntaf ac olaf y farwnad i Siôn (t. 439).")
 CITES["ms-evans-llan27"] = _evans2(27, 461, "f. 163v", "The first englyn of Addaon’s counsel and lines from its end (p. 461).", "Englyn cyntaf Cyngor Addaon a llinellau o’i ddiwedd (t. 461).")
 CITES["ms-evans-llan28"] = _evans2(28, 462, "p. 8", "The opening words of the list of the twenty-four knights (p. 462).", "Geiriau agoriadol rhestr y pedwar marchog ar hugain (t. 462).")
@@ -161,6 +166,15 @@ PRINTED = {
     "ceiliog-bronfraith": (
         "Ceiliog Bronfraith is an extract from a longer cywydd by Gruffudd Hiraethog asking Huw Pilstwn of Maelor for a song thrush on behalf of Mr Ifans. In 1898 J. Gwenogvryn Evans printed the opening and closing lines of the longer poem from Mostyn MS 148, now NLW MS 3051D.[[cite:ms-evans-mostyn148]]",
         "Darn o gywydd hwy gan Gruffudd Hiraethog yn gofyn i Huw Pilstwn o Faelor am geiliog bronfraith ar ran Mr Ifans yw Ceiliog Bronfraith. Yn 1898 argraffodd J. Gwenogvryn Evans linellau cyntaf ac olaf y cywydd hwy o Lawysgrif Mostyn 148, sef Llawysgrif LlGC 3051D erbyn hyn.[[cite:ms-evans-mostyn148]]"),
+    "huail": (
+        "The photographs show Elis Gruffydd’s sixteenth-century account. Another version of the story appeared in print in 1802 and again in 1842, through the manuscript tradition of John Jones of Gellilyfdy and Edward Lhuyd.[[cite:n16-jones-bardic,n16-guest-kaw]]",
+        "Dengys y ffotograffau hanes Elis Gruffydd o’r unfed ganrif ar bymtheg. Ymddangosodd fersiwn arall o’r stori mewn print yn 1802 ac eto yn 1842, drwy draddodiad llawysgrifol John Jones o Gellilyfdy ac Edward Lhuyd.[[cite:n16-jones-bardic,n16-guest-kaw]]"),
+    "six-ages": (
+        "In 1898 J. Gwenogvryn Evans published extracts from the second volume of Elis Gruffydd’s chronicle, then known as Mostyn MS 158 and now NLW MS 3054D. Among them was the Welsh account of Owain Glyndŵr’s uprising. Evans also translated passages describing events in the reign of Henry VIII, including the hardships suffered by the people of Wales.[[cite:ms-evans-mostyn158]] The photograph shows the first surviving leaf of the first volume, NLW MS 5276iD, which records the days of Creation.",
+        "Yn 1898 cyhoeddodd J. Gwenogvryn Evans ddarnau o ail gyfrol cronicl Elis Gruffydd, a elwid bryd hynny yn Llawysgrif Mostyn 158 ac a elwir bellach yn Llawysgrif LlGC 3054D. Yn eu plith yr oedd yr hanes Cymraeg am wrthryfel Owain Glyndŵr. Cyfieithodd Evans hefyd ddarnau yn disgrifio digwyddiadau yn ystod teyrnasiad Harri VIII, gan gynnwys y caledi a ddioddefodd pobl Cymru.[[cite:ms-evans-mostyn158]] Dengys y ffotograff y ddalen gyntaf sydd wedi goroesi o’r gyfrol gyntaf, Llawysgrif LlGC 5276iD, sy’n cofnodi dyddiau’r Creu."),
+    "braint": (
+        "The photograph shows page 440 of Peniarth MS 120, which preserves the final surviving line of Gofara Braint. The other four lines survive in Robert Vaughan’s notebook, NLW MS 9094A.[[cite:wt-gruffydd-cadwallon]]",
+        "Dengys y ffotograff dudalen 440 o Lawysgrif Peniarth 120, lle cedwir y llinell olaf sydd wedi goroesi o Gofara Braint. Cedwir y pedair llinell arall yn llyfr nodiadau Robert Vaughan, Llawysgrif LlGC 9094A.[[cite:wt-gruffydd-cadwallon]]"),
 }
 
 FIGS, EXTRA = {}, {}

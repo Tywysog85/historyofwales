@@ -21,9 +21,9 @@ FAQ = {
          "Pwy oedd gwraig Amlawdd Wledig?",
          "Mae’r achau yn Llawysgrif Coleg Iesu 20 a Bonedd yr Arwyr yn ei henwi’n Gwen, merch Cunedda Wledig, sylfaenydd tŷ Gwynedd."),
         ("Where did Amlawdd Wledig rule?",
-         "No old text names his kingdom. A. W. Wade-Evans placed him on the border with Herefordshire, and Peter Bartrum, because his son Gwrfoddw appears as a king of Ergyng, judged that Amlawdd was king in the same region.",
+         "The Life of Saint Illtud calls him Anblaud, king of Britain. A. W. Wade-Evans placed him on the border with Herefordshire, and Peter Bartrum, because his son Gwrfoddw appears as a king of Ergyng, judged that Amlawdd was king in the same region.",
          "Ble y teyrnasai Amlawdd Wledig?",
-         "Nid oes hen destun yn enwi ei deyrnas. Gosododd A. W. Wade-Evans ef ar y ffin â swydd Henffordd, a barnodd Peter Bartrum, am fod ei fab Gwrfoddw yn ymddangos yn frenin Ergyng, mai yn yr un ardal y teyrnasai Amlawdd."),
+         "Mae Buchedd Sant Illtud yn ei alw’n Anblaud, brenin Prydain. Gosododd A. W. Wade-Evans ef ar y ffin â swydd Henffordd, a barnodd Peter Bartrum, am fod ei fab Gwrfoddw yn ymddangos yn frenin Ergyng, mai yn yr un ardal y teyrnasai Amlawdd."),
     ],
     "person-gwrfoddw-hen.html": [
         ("Who was Gwrfoddw Hen?",
