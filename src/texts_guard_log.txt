@@ -20,3 +20,4 @@
 2026-12-22 segrave: Checker: Segrave became justiciar only in 1232 (Lloyd II pp. 669-670) | accepted: [rows] || At | Stephen de Segrave, ustus Lloegr; [rows] || To | Stephen de Segrave, justiciar of England
 2026-12-22 collen: Checker: Y Greal was 1807 (Lives of the British Saints II) | accepted: [rows] || Copied | in 1536, in Hafod MS 19, and later printed in Y Greal, 1805; [rows] || Copïwyd | yn 1536, yn Llawysgrif Hafod 19, ac fe’i hargraffwyd wedyn yn Y Greal, 1805
 2026-12-22 charlemagne: No-tales rule: row label Tales -> Stories | accepted: [rows] || Chwedlau | Cronicl Turpin, Otfel, Cân Rolant, Pererindod Siarlymaen; [rows] || Tales | the Chronicle of Turpin, Otuel, the Song of Roland, the Pilgrimage of Charlemag
+2026-12-22 saints-descent: Peniarth 16 dated second half of 13th c. (NLW catalogue via nlw-pen16), matching the Cymraeg row; second check 22 Dec | accepted: 
