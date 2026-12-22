@@ -557,8 +557,8 @@ CITES["g17-cadw-chirk-aq"] = dict(short=("Cadw", "Cadw"), t="Chirk Aqueduct, lis
     url="https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=618", lang="en")
 CITES["g17-cadw-chirk-via"] = dict(short=("Cadw", "Cadw"), t="Chirk Railway Viaduct, listed building 20210 (Grade II*)",
     by=("Cadw, full report for listed buildings", "Cadw, adroddiad llawn ar adeiladau rhestredig"),
-    note=("Built in 1846–48 to the design of Henry Robinson, chief engineer of the Shrewsbury to Chester Railway, parallel to Chirk Aqueduct; about 849 ft long, with 16 arches, ten forming the main span, rising 100 ft above the river.",
-          "Fe’i codwyd yn 1846–48 i gynllun Henry Robinson, prif beiriannydd Rheilffordd Amwythig i Gaer, yn gyfochrog â Thraphont Ddŵr y Waun; tua 849 troedfedd o hyd, gydag 16 bwa, deg yn ffurfio’r prif rychwant, yn codi 100 troedfedd uwchben yr afon."),
+    note=("Built in 1846–48 to the design of Henry Robertson, chief engineer of the Shrewsbury to Chester Railway, parallel to Chirk Aqueduct; about 849 ft long, with 16 arches, ten forming the main span, rising 100 ft above the river.",
+          "Fe’i codwyd yn 1846–48 i gynllun Henry Robertson, prif beiriannydd Rheilffordd Amwythig i Gaer, yn gyfochrog â Thraphont Ddŵr y Waun; tua 849 troedfedd o hyd, gydag 16 bwa, deg yn ffurfio’r prif rychwant, yn codi 100 troedfedd uwchben yr afon."),
     url="https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=20210", lang="en")
 CITES["g17-cadw-chirk-tun"] = dict(short=("Cadw", "Cadw"), t="Chirk Tunnel and Chirk Basin, listed building 20209",
     by=("Cadw, full report for listed buildings", "Cadw, adroddiad llawn ar adeiladau rhestredig"),

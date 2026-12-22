@@ -86,8 +86,8 @@ LONG["stdavids"] = dict(
         "of land upon the Irish ocean’, and he understood why: the holy men who settled here, he wrote, ‘chose purposely such "
         "a retired habitation’.[[cite:g02-gerald-menevia]] The cathedral does not stand on a hilltop, as you might expect, but "
         "down in the sheltered valley of the little river Alun, below the city, in a great walled close. Walking down the "
-        "steps from the city gate, I always feel that the whole church is hidden until the last moment, as if it were keeping "
-        "out of sight of raiders at sea.[[cite:sdc-cadw-full,lp-stdavids-coflein]]",
+        "steps from the city gate, the whole church stays hidden until the last moment, out of sight of "
+        "raiders at sea.[[cite:sdc-cadw-full,lp-stdavids-coflein]]",
         "## Dewi, Son of Non",
         "Much of what is known of Dewi comes from the Life written by Rhygyfarch, son of Bishop Sulien, here at St Davids "
         "about 1090. Dewi was born to Non, a holy woman, at the place now called Capel Non, just south of the city that bears "
@@ -133,8 +133,8 @@ LONG["stdavids"] = dict(
         "A church at the end of the land, facing the open sea, lay in the path of every raider. The early chronicle tells of "
         "the place being burned again and again. Lewis counted a burning by the West Saxons in 808 and a destruction by the "
         "Danes in 911, and towards the end of the tenth century Bishop Morgeneu was killed by raiders from the sea.[[cite:sdc-lewis-cathedral,f23c-lewis-stdavids]] "
-        "Coflein lists eleven Viking attacks between 907 and 1091.[[cite:lp-stdavids-coflein]] In 1078, the Brut says, ‘Menevia "
-        "was miserably devastated by the Pagans; and Abraham, bishop of Menevia, died’, and ten years later the shrine of Dewi "
+        "Coflein lists eleven Viking attacks between 907 and 1091.[[cite:lp-stdavids-coflein]] In 1080, in the Brut’s words, ‘Menevia "
+        "was miserably devastated by the Pagans; and Abraham, bishop of Menevia, died’, and before the decade was out the shrine of Dewi "
         "itself ‘was taken by stealth out of the church, and was completely despoiled’.[[cite:k3-brut-late11,g11-fasti-stdavids]]",
         "Each time, St Davids rose again. The people came back, the bishops rebuilt, and the pilgrims kept coming. That is the "
         "first great lesson of this place: no raider ever put out the light that Dewi lit here.",
@@ -205,7 +205,7 @@ LONG["stdavids"] = dict(
         "The last great builder was Bishop Edward Vaughan. Between 1509 and 1522 the open courtyard behind the high altar was "
         "roofed over to make the chapel of the Holy Trinity, Bishop Vaughan’s Chapel, under a beautiful fan vault of stone. "
         "He is also said to have built the chapel of St Justinian, Capel Stinan, on the cliffs about a mile from the city, "
-        "and he was laid to rest in his own chapel about 1521.[[cite:sdc-cadw-full,sdc-lewis-cathedral,f23c-lewis-stdavids]] "
+        "and when he died, about the end of 1522, he was laid to rest in his own chapel.[[cite:sdc-cadw-full,sdc-lewis-cathedral,f23c-lewis-stdavids]] "
         "In the same years the nave was given the splendid timber roof that still hangs over it, and the choir "
         "its carved stalls, sedilia and floor of patterned tiles.[[cite:sdc-cadw-full]]",
         "## Princes at Rest",
@@ -234,8 +234,8 @@ LONG["stdavids"] = dict(
         "Today the cathedral is listed Grade I, as the principal cathedral of Wales and the most important medieval church "
         "building in the country.[[cite:sdc-cadw-full]] More than 300,000 people come into the close each year,[[cite:g74-bbc-sdpalace]] "
         "and worship still goes on in the church where Dewi’s monks once worked the fields with their own hands.",
-        "When I go down the steps into the valley, past the old bell tower and the gate, and see the long grey "
-        "church lying in its hollow with the ruined palace beyond, I think of all who came this way before: Dewi and his "
+        "Down the steps into the valley, past the old bell tower and the gate, the long grey "
+        "church lies in its hollow with the ruined palace beyond, on the road that all of these travelled before: Dewi and his "
         "monks, Asser on his way to the court of Alfred, Sulien and Rhygyfarch at their books, the Lord Rhys carried to his "
         "rest, and the long lines of pilgrims walking to the shrine. Through raids and fire, a fallen tower and an "
         "earthquake, St Davids has kept faith. It still does the little things, as Dewi asked, and it still stands at the "
@@ -257,7 +257,7 @@ LONG["stdavids"] = dict(
         "bellennig iawn o dir ar fôr Iwerddon’, a deallai pam: dewisodd y gwŷr sanctaidd a ymsefydlodd yma, meddai, le mor "
         "ddiarffordd o fwriad.[[cite:g02-gerald-menevia]] Nid ar ben bryn y saif yr eglwys gadeiriol, fel y gellid disgwyl, "
         "ond i lawr yng nghwm cysgodol afon fechan Alun, islaw’r ddinas, mewn clos mawr â mur. Wrth gerdded i lawr y grisiau "
-        "o borth y ddinas, rwyf bob amser yn teimlo bod yr eglwys gyfan ynghudd tan yr eiliad olaf, fel petai’n cadw o "
+        "o borth y ddinas, mae’r eglwys gyfan ynghudd tan yr eiliad olaf, o "
         "olwg herwyr ar y môr.[[cite:sdc-cadw-full,lp-stdavids-coflein]]",
         "## Dewi, Mab Non",
         "Daw llawer o’r hyn a wyddys am Ddewi o’r Fuchedd a ysgrifennodd Rhygyfarch, mab yr Esgob Sulien, yma yn Nhyddewi tua "
@@ -303,9 +303,9 @@ LONG["stdavids"] = dict(
         "Roedd eglwys ym mhen draw’r tir, yn wynebu’r môr agored, yn llwybr pob herwr. Mae’r cronicl cynnar yn sôn am losgi’r "
         "lle dro ar ôl tro. Cyfrifodd Lewis losgi gan Sacsoniaid y Gorllewin yn 808 a dinistr gan y Daniaid yn 911, a thua "
         "diwedd y ddegfed ganrif lladdwyd yr Esgob Morgeneu gan herwyr o’r môr.[[cite:sdc-lewis-cathedral,f23c-lewis-stdavids]] "
-        "Mae Coflein yn rhestru un ar ddeg o ymosodiadau gan y Llychlynwyr rhwng 907 a 1091.[[cite:lp-stdavids-coflein]] Yn 1078, "
-        "medd y Brut, difrodwyd Mynyw yn druenus gan y Paganiaid, a bu farw Abraham, esgob Mynyw, a deng mlynedd yn "
-        "ddiweddarach dygwyd creirfa Dewi ei hun yn lladradaidd o’r eglwys a’i hysbeilio’n llwyr.[[cite:k3-brut-late11,g11-fasti-stdavids]]",
+        "Mae Coflein yn rhestru un ar ddeg o ymosodiadau gan y Llychlynwyr rhwng 907 a 1091.[[cite:lp-stdavids-coflein]] Yn 1080, "
+        "yng ngeiriau’r Brut, difrodwyd Mynyw yn druenus gan y Paganiaid, a bu farw Abraham, esgob Mynyw, a chyn diwedd y "
+        "degawd dygwyd creirfa Dewi ei hun yn lladradaidd o’r eglwys a’i hysbeilio’n llwyr.[[cite:k3-brut-late11,g11-fasti-stdavids]]",
         "Bob tro, cododd Tyddewi eto. Daeth y bobl yn ôl, ailadeiladodd yr esgobion, a daliodd y pererinion i ddod. Dyna wers "
         "fawr gyntaf y lle hwn: ni lwyddodd yr un herwr erioed i ddiffodd y goleuni a gyneuodd Dewi yma.",
         "## Brenhinoedd wrth y Greirfa",
@@ -374,7 +374,7 @@ LONG["stdavids"] = dict(
         "Blanche gymaint nes eu cyfrif yn sefydlwyr gydag ef.[[cite:f23c-lewis-stdavids]]",
         "Yr adeiladwr mawr olaf oedd yr Esgob Edward Vaughan. Rhwng 1509 a 1522 toiwyd y cwrt agored y tu ôl i’r allor fawr i "
         "wneud capel y Drindod, Capel yr Esgob Vaughan, dan ffan-gromen hardd o garreg. Dywedir hefyd iddo godi capel Sant "
-        "Stinan ar y clogwyni tua milltir o’r ddinas, a rhoddwyd ef i orffwys yn ei gapel ei hun tua 1521.[[cite:sdc-cadw-full,sdc-lewis-cathedral,f23c-lewis-stdavids]] "
+        "Stinan ar y clogwyni tua milltir o’r ddinas, a phan fu farw, tua diwedd 1522, rhoddwyd ef i orffwys yn ei gapel ei hun.[[cite:sdc-cadw-full,sdc-lewis-cathedral,f23c-lewis-stdavids]] "
         "Yn yr un blynyddoedd cafodd corff yr eglwys y to pren gwych sy’n dal uwch ei ben, a’r côr ei seddau "
         "cerfiedig, ei sedilia a’i lawr o deils patrymog.[[cite:sdc-cadw-full]]",
         "## Tywysogion yn Gorffwys",
@@ -403,8 +403,8 @@ LONG["stdavids"] = dict(
         "Heddiw mae’r eglwys gadeiriol yn rhestredig Gradd I, fel prif eglwys gadeiriol Cymru a’r adeilad eglwysig canoloesol "
         "pwysicaf yn y wlad.[[cite:sdc-cadw-full]] Daw mwy na 300,000 o bobl i’r clos bob blwyddyn,[[cite:g74-bbc-sdpalace]] "
         "ac mae’r addoli’n parhau yn yr eglwys lle bu mynachod Dewi gynt yn trin y caeau â’u dwylo eu hunain.",
-        "Pan af i lawr y grisiau i’r cwm, heibio i’r hen dŵr cloch a’r porth, a gweld yr eglwys hir lwyd yn gorwedd "
-        "yn ei phant a’r plas adfeiliedig y tu hwnt, meddyliaf am bawb a ddaeth y ffordd hon o’r blaen: Dewi a’i fynachod, "
+        "I lawr y grisiau i’r cwm, heibio i’r hen dŵr cloch a’r porth, mae’r eglwys hir lwyd yn gorwedd "
+        "yn ei phant a’r plas adfeiliedig y tu hwnt, ar y ffordd a deithiodd y rhain i gyd o’r blaen: Dewi a’i fynachod, "
         "Asser ar ei ffordd i lys Alfred, Sulien a Rhygyfarch wrth eu llyfrau, yr Arglwydd Rhys yn cael ei gludo i’w orffwys, "
         "a’r rhesi hir o bererinion yn cerdded at y greirfa. Drwy gyrchoedd a thân, tŵr a syrthiodd a daeargryn, cadwodd "
         "Tyddewi’r ffydd. Mae’n dal i wneud y pethau bychain, fel y gofynnodd Dewi, ac mae’n dal i sefyll wrth galon Cymru.",

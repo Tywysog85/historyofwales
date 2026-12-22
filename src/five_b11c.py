@@ -107,9 +107,7 @@ ADD["town:town-coedpoeth"] = dict(
         "middle of the century Taylor’s Shaft was the main centre of the work.[[cite:f11c-cpat-minera]] In 1857 an engine "
         "house was built at Meadow Shaft for a great Cornish pumping engine with a 42-inch cylinder, to lift out the "
         "water that had stopped the older workings.[[cite:f11c-coflein-meadow,g24-lewis-minera]]",
-        "That water had been the old enemy. Samuel Lewis wrote that the lead mines of Minera had been stopped by the "
-        "water flowing in, even though seven steam engines and a mill had been set to clear them, and that a branch of "
-        "the Chester and Shrewsbury railway had reached Minera in the summer of 1847.[[cite:g24-lewis-minera]] Even the "
+        "Even the "
         "name of the place spoke of its work: its old name was Mwyn-Glawdd, ‘the mine upon the dyke’, after the same "
         "Offa’s Dyke that gave Adwy’r Clawdd its name.[[cite:g24-lewis-minera]] The heart of the later workings can "
         "still be traced: in 1993, when the old ground was reclaimed, the foundations of the engine house and boiler "
@@ -152,9 +150,7 @@ ADD["town:town-coedpoeth"] = dict(
         "o ganol y ganrif Siafft Taylor oedd prif ganolfan y gwaith.[[cite:f11c-cpat-minera]] Yn 1857 codwyd tŷ injan yn "
         "Siafft y Ddôl ar gyfer injan bwmpio Gernywaidd fawr â silindr 42 modfedd, i godi’r dŵr a oedd wedi atal yr hen "
         "weithfeydd.[[cite:f11c-coflein-meadow,g24-lewis-minera]]",
-        "Y dŵr hwnnw fu’r hen elyn. Ysgrifennodd Samuel Lewis fod mwynfeydd plwm Mwynglawdd wedi’u hatal gan y dŵr a "
-        "lifai i mewn, er gosod saith peiriant ager a melin i’w clirio, a bod cangen o reilffordd Caer ac Amwythig "
-        "wedi cyrraedd Mwynglawdd yn haf 1847.[[cite:g24-lewis-minera]] Roedd hyd yn oed enw’r lle yn sôn am ei waith: "
+        "Roedd hyd yn oed enw’r lle yn sôn am ei waith: "
         "ei hen enw oedd Mwyn-Glawdd, ‘y mwyn ar y clawdd’, ar ôl yr un Clawdd Offa a roddodd ei enw i Adwy’r "
         "Clawdd.[[cite:g24-lewis-minera]] Gellir olrhain calon y gweithfeydd diweddarach o hyd: yn 1993, pan adferwyd yr "
         "hen dir, dadorchuddiwyd yn rhannol sylfeini’r tŷ injan a’r tŷ boeler yn Siafft Taylor.[[cite:f11c-cpat-minera]]",
