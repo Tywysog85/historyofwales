@@ -927,7 +927,7 @@ ADD["person:cynfelyn"] = dict(
         "## Cynfelyn’s son in Wales",
         "The fall of Camulodunum did not end the fight of Cynfelyn’s house. Caratacus went west, and for some three years he "
         "led the Silures and the Ordovices of Wales against Rome. The name Caer Caradog, borne by hill-forts in southern "
-        "Shropshire, may keep a faint memory of that struggle. In AD 47 Plautius went home, and Ostorius Scapula, who took his place, struck at the Decangi and came almost to the shores of the Irish Sea. In AD 51 he was beaten at a hill-fort of the Ordovices, "
+        "Shropshire, may keep a faint memory of that struggle. In AD 47 Plautius went home, and Ostorius Scapula, who took his place, struck at the Decangi and came almost to the shores of the Irish Sea. In AD 51 Caratacus was beaten at a hill-fort of the Ordovices, "
         "guarded by a river, whose place can no longer be known for certain: the Gaer Ditches near Clun, Coxwall Knoll, Cefn "
         "Carnedd near Llanidloes and the Breiddin have all been put forward.[[cite:g37-lloyd-conquest]]",
         "He was taken to Rome, and there Claudius pardoned him.[[cite:g62-er-caratacus]] The war did not end with him. The "
@@ -962,7 +962,7 @@ ADD["person:cynfelyn"] = dict(
         "## Mab Cynfelyn yng Nghymru",
         "Ni ddaeth cwymp Camulodunum â brwydr tŷ Cynfelyn i ben. Aeth Caratacus tua’r gorllewin, ac am ryw dair blynedd bu’n "
         "arwain Silwriaid ac Ordoficiaid Cymru yn erbyn Rhufain. Efallai fod yr enw Caer Caradog, a roddir i fryngaerau yn ne "
-        "Swydd Amwythig, yn cadw cof gwan am y frwydr honno. Yn 47 OC aeth Plautius adref, a tharodd Ostorius Scapula, a ddaeth yn ei le, ar y Decangi a dod bron hyd at lannau Môr Iwerddon. Yn 51 OC fe’i trechwyd mewn bryngaer o eiddo’r Ordoficiaid, wedi’i "
+        "Swydd Amwythig, yn cadw cof gwan am y frwydr honno. Yn 47 OC aeth Plautius adref, a tharodd Ostorius Scapula, a ddaeth yn ei le, ar y Decangi a dod bron hyd at lannau Môr Iwerddon. Yn 51 OC trechwyd Caratacus mewn bryngaer o eiddo’r Ordoficiaid, wedi’i "
         "gwarchod gan afon, na ellir bellach wybod ei lle i sicrwydd: cynigiwyd Gaer Ditches ger Clun, Coxwall Knoll, Cefn "
         "Carnedd ger Llanidloes a’r Breiddin i gyd.[[cite:g37-lloyd-conquest]]",
         "Aed ag ef i Rufain, ac yno rhoddodd Clawdiws bardwn iddo.[[cite:g62-er-caratacus]] Ni ddaeth y rhyfel i ben gydag "

@@ -1,0 +1,30 @@
+"""Questions People Ask for the cantref of Is Aeron (the Cantrefi of Wales section, 22 Dec 2026), from the page's own text."""
+
+FAQ = {
+    "place-cantref-is-aeron.html": [
+        ("Where was the cantref of Is Aeron?",
+         "Is Aeron, ‘Ceredigion below Aeron’, was the southern half of Ceredigion. It ran from the river Aeron in the north to the river Teifi in the south, and from the sea at Cardigan Bay up the Teifi valley to Lampeter. North of the Aeron lay its partner, Uwch Aeron.",
+         "Ble roedd cantref Is Aeron?",
+         "Is Aeron, ‘Ceredigion islaw Aeron’, oedd hanner deheuol Ceredigion. Ymestynnai o afon Aeron yn y gogledd hyd afon Teifi yn y de, ac o’r môr ym Mae Ceredigion i fyny dyffryn Teifi hyd Lanbedr Pont Steffan. I’r gogledd o Aeron roedd ei bartner, Uwch Aeron."),
+        ("What were the commotes of Is Aeron?",
+         "Four: Caerwedros, the coast commote reaching to Llangrannog, with its castle near Llwyndafydd; Mabwynion, from near Aberaeron to near Lampeter; and Gwinionydd and Is Coed along the northern bank of the Teifi, which J. E. Lloyd called ‘the two most desirable commotes of the land of Ceredig’. The court of Gwinionydd was later at Pen-coed-y-foel, near Llandysul.",
+         "Beth oedd cymydau Is Aeron?",
+         "Pedwar: Caerwedros, cwmwd y glannau hyd Langrannog, a’i gastell ger Llwyndafydd; Mabwynion, o gyffiniau Aberaeron hyd gyffiniau Llanbedr Pont Steffan; a Gwinionydd ac Is Coed ar hyd glan ogleddol Teifi, ‘y ddau gwmwd mwyaf dymunol yng ngwlad Ceredig’ yn ôl J. E. Lloyd. Roedd llys Gwinionydd yn ddiweddarach ym Mhen-coed-y-foel, ger Llandysul."),
+        ("What happened at Crug Mawr in 1136?",
+         "About Michaelmas 1136 Owain Gwynedd and Cadwaladr, with Gruffudd ap Rhys and the fighting men of Central Wales, marched on Cardigan and met a Norman army at Crug Mawr, two miles from the town. The Cymry won a great victory, chased their enemies to the Teifi, where the bridge broke, and burnt the town; only the castle held out.",
+         "Beth ddigwyddodd yng Nghrug Mawr yn 1136?",
+         "Tua Gŵyl Fihangel 1136 aeth Owain Gwynedd a Chadwaladr, gyda Gruffudd ap Rhys a gwŷr ymladd Canolbarth Cymru, am Aberteifi a chyfarfod â byddin Normanaidd yng Nghrug Mawr, ddwy filltir o’r dref. Enillodd y Cymry fuddugoliaeth fawr, ymlid eu gelynion hyd Deifi, lle torrodd y bont, a llosgi’r dref; dim ond y castell a safodd."),
+        ("Why is Cardigan called the home of the first eisteddfod?",
+         "The Lord Rhys took Cardigan castle in 1165 and rebuilt it in stone after 1171. At Christmas 1176 he held a great festival there, proclaimed a year ahead throughout Wales, England, Scotland and Ireland, with one contest for poets and one for musicians and a chair for each winner. A young man of his own court won for music and the men of Gwynedd for poetry. Lloyd called it the first eisteddfod of which there is trustworthy record.",
+         "Pam y gelwir Aberteifi’n gartref yr eisteddfod gyntaf?",
+         "Cipiodd yr Arglwydd Rhys gastell Aberteifi yn 1165 a’i ailgodi mewn carreg wedi 1171. Adeg y Nadolig 1176 cynhaliodd ŵyl fawr yno, a gyhoeddwyd flwyddyn ymlaen llaw drwy Gymru, Lloegr, yr Alban ac Iwerddon, gydag ymryson i’r beirdd ac un i’r cerddorion a chadair i bob buddugwr. Enillodd gŵr ifanc o’i lys ei hun am gerddoriaeth a gwŷr Gwynedd am farddoniaeth. Galwodd Lloyd hi’n eisteddfod gyntaf y mae cofnod dibynadwy ohoni."),
+        ("Which saints belong to Is Aeron?",
+         "Saint Carannog is remembered at Llangrannog, where his cave, his seat and his lodging are shown, and his feast is kept on 16 May. Llandysul bears the name of Saint Tysul, the church of Dewi at Bangor on the Teifi was the centre of a manor of the bishop of St Davids, and across the river Cenarth’s church is dedicated to Saint Llawddog.",
+         "Pa saint sy’n perthyn i Is Aeron?",
+         "Cofir Sant Carannog yn Llangrannog, lle dangosir ei ogof, ei sedd a’i lety, a chedwir ei ŵyl ar 16 Mai. Mae Llandysul yn dwyn enw Sant Tysul, roedd eglwys Dewi ym Mangor Teifi yn ganolfan maenor esgob Tyddewi, a dros yr afon mae eglwys Cenarth wedi’i chysegru i Sant Llawddog."),
+        ("What became of the cantref of Is Aeron?",
+         "After 1282 the land became part of the county of Cardigan. Its commotes became, in the main, the hundreds of Troedyraur and Moyddyn, with Cardigan as the county town, and the old name lived on in the Church as the deanery of Is Aeron.",
+         "Beth fu hanes cantref Is Aeron wedyn?",
+         "Wedi 1282 daeth y tir yn rhan o Sir Aberteifi. Daeth ei gymydau, gan mwyaf, yn hwndrwd Troedyraur a hwndrwd Moyddyn, gydag Aberteifi’n dref sirol, a bu’r hen enw fyw yn yr Eglwys fel deoniaeth Is Aeron."),
+    ],
+}

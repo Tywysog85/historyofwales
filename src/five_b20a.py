@@ -391,14 +391,12 @@ ADD["person:ceiriog"] = dict(
         "added the name Derfel to his own, so that he became Robert Jones Derfel. Derfel begged John Hughes to do the same, "
         "and Hughes was content to set the name of his home valley, Ceiriog, between his first name and his "
         "surname.[[cite:f20a-dwb-ceiriog]]",
-        "Even before he left home he had not only written lyrics for Baner Cymru and Y Greal but edited the poetry column of "
-        "Y Greal. His prize poem of 1852, Paul o flaen Agrippa, was written in the Miltonic style of so many Welsh poems of the "
+        "At Y Greal he had also edited the poetry column. His prize poem of 1852, Paul o flaen Agrippa, was written in the Miltonic style of so many Welsh poems of the "
         "first half of the century, and it was Creuddynfab who taught him to leave that style behind.[[cite:f20a-dwb-ceiriog]]",
         "## The Craft of the Song",
         "In Y Bardd a’r Cerddor he wrote an essay of advice, Awgrymiadau Ynghylch Ysgrifenu Caneuon a Geiriau i "
-        "Gerddoriaeth, on the art of fitting words to a melody. He did not understand the technique of music, but he "
-        "searched out the history of the old tunes and of the harpists who played them, and he collected nursery rhymes as "
-        "well.[[cite:f20a-dwb-ceiriog]]",
+        "Gerddoriaeth, on the art of fitting words to a melody. He did not understand the technique of music, "
+        "and besides the old tunes he collected nursery rhymes as well.[[cite:f20a-dwb-ceiriog]]",
         "Besides his list of 1,195 airs, he held that there were between sixty and a hundred airs whose makers were unknown. "
         "The Dictionary of Welsh Biography says that it is quite impossible to understand his poetry without remembering his "
         "love of collecting old melodies.[[cite:f20a-dwb-ceiriog]]",
@@ -427,13 +425,12 @@ ADD["person:ceiriog"] = dict(
         "Cyn y caneuon, daeth yr enw. Daeth iddo drwy R. J. Derfel, a wrthwynebai gyfenwau Saesneg ac a ychwanegodd yr enw "
         "Derfel at ei enw ei hun, nes dod yn Robert Jones Derfel. Erfyniodd Derfel ar John Hughes i wneud yr un peth, a "
         "bodlonodd Hughes ar roi enw dyffryn ei gartref, Ceiriog, rhwng ei enw cyntaf a’i gyfenw.[[cite:f20a-dwb-ceiriog]]",
-        "Hyd yn oed cyn gadael cartref roedd wedi ysgrifennu telynegion i Baner Cymru a’r Greal a golygu colofn "
-        "farddoniaeth y Greal hefyd. Roedd ei gerdd fuddugol yn 1852, Paul o flaen Agrippa, yn null Milton fel cymaint o "
+        "Bu hefyd yn golygu colofn farddoniaeth y Greal. Roedd ei gerdd wobrwyedig yn 1852, Paul o flaen Agrippa, yn null Milton fel cymaint o "
         "gerddi Cymraeg hanner cyntaf y ganrif, a Chreuddynfab a’i dysgodd i adael yr arddull honno.[[cite:f20a-dwb-ceiriog]]",
         "## Crefft y gân",
         "Yn Y Bardd a’r Cerddor ysgrifennodd ysgrif o gyngor, Awgrymiadau Ynghylch Ysgrifenu Caneuon a Geiriau i "
-        "Gerddoriaeth, ar y grefft o roi geiriau ar alaw. Nid oedd yn deall techneg cerddoriaeth, ond chwiliodd hanes yr hen "
-        "alawon a’r telynorion a’u canai, a chasglodd hwiangerddi hefyd.[[cite:f20a-dwb-ceiriog]]",
+        "Gerddoriaeth, ar y grefft o roi geiriau ar alaw. Nid oedd yn deall techneg cerddoriaeth, "
+        "ac yn ogystal â’r hen alawon casglodd hwiangerddi hefyd.[[cite:f20a-dwb-ceiriog]]",
         "Heblaw ei restr o 1,195 o alawon, daliai fod rhwng trigain a chant o alawon nad oedd neb yn gwybod pwy a’u "
         "lluniodd. Dywed y Bywgraffiadur ei bod yn gwbl amhosibl deall ei farddoniaeth heb gofio ei gariad at gasglu hen "
         "alawon.[[cite:f20a-dwb-ceiriog]]",

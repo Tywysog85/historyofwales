@@ -136,7 +136,7 @@ LONG["desmond-llewelyn"] = dict(
         "## Always have an escape plan",
         "His last Bond film, his seventeenth, was The World Is Not Enough in 1999, in which John Cleese joined him as Q’s assistant. He was still one of the great crowd-pullers of the series.[[cite:g55-bbc-dlle-crash,g55-bbc-dlle-funeral]]",
         "## Remembered",
-        "Desmond Llewelyn died in East Sussex on 19 December 1999, aged eighty-five, on his way home from signing copies of his biography. At his memorial service in London, Roger Moore and Christopher Lee paid tribute to him, and in 2026 two roads in Swindon, near a Bond filming place, were named after him.[[cite:pm-dlle-dwb,g55-guardian-swindon]]",
+        "Desmond Llewelyn died in East Sussex on 19 December 1999, aged eighty-five, on his way home from signing copies of his biography. In 2026 two roads in Swindon, near a Bond filming place, were named after him.[[cite:pm-dlle-dwb,g55-guardian-swindon]]",
     ],
     cy=[
         "Desmond Llewelyn o Gasnewydd oedd Q, meistr y teclynnau yn ffilmiau James Bond, mewn dwy ffilm ar bymtheg dros dri deg chwech o flynyddoedd, mwy nag unrhyw actor arall yn y gyfres. Cyn hynny roedd wedi ymladd yn Ffrainc gyda’r Ffiwsilwyr Cymreig a chloddio twnnel dianc yn garcharor rhyfel, a hyd y diwedd gwisgai dei rygbi Casnewydd ar y sgrin, yn Gasnewyddwr a Chymro balch.[[cite:pm-dlle-dwb]]",
@@ -167,7 +167,7 @@ LONG["desmond-llewelyn"] = dict(
         "## Bydd â chynllun dianc bob amser",
         "Ei ffilm Bond olaf, ei ail ar bymtheg, oedd The World Is Not Enough yn 1999, lle ymunodd John Cleese ag ef fel cynorthwyydd Q. Roedd yn dal yn un o atyniadau mawr y gyfres.[[cite:g55-bbc-dlle-crash,g55-bbc-dlle-funeral]]",
         "## Ei gofio",
-        "Bu farw Desmond Llewelyn yn Nwyrain Sussex ar 19 Rhagfyr 1999, yn wyth deg pump oed, ar ei ffordd adref o arwyddo copïau o’i gofiant. Yn ei wasanaeth coffa yn Llundain talodd Roger Moore a Christopher Lee deyrnged iddo, ac yn 2026 enwyd dwy ffordd yn Swindon, ger un o fannau ffilmio Bond, ar ei ôl.[[cite:pm-dlle-dwb,g55-guardian-swindon]]",
+        "Bu farw Desmond Llewelyn yn Nwyrain Sussex ar 19 Rhagfyr 1999, yn wyth deg pump oed, ar ei ffordd adref o arwyddo copïau o’i gofiant. Yn 2026 enwyd dwy ffordd yn Swindon, ger un o fannau ffilmio Bond, ar ei ôl.[[cite:pm-dlle-dwb,g55-guardian-swindon]]",
     ],
     refs=[ENCYC],
 )

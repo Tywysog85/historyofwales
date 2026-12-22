@@ -94,12 +94,12 @@ ADD["cadfan"] = dict(en=[
     "## The island of twenty thousand saints",
     "Cadfan’s island grew into the holiest ground in Wales. Llywelyn Fardd, in the twelfth century, tells of its founding by Cadfan and Lleuddad in the sixth; Beuno, Dyfrig and Padarn are said to lie there, and Gerald of Wales heard that Deiniol of Bangor did too, though Dyfrig’s remains were taken to Llandaf in May 1120. It was Gerald, in the 1180s, who first told of the vast number of holy men buried on the island, twenty thousand in later accounts. Early in the thirteenth century, under pressure from Llywelyn the Great, its church became a house of Augustinian canons, and it was confiscated in 1537.[[cite:g70-heneb-bardsey,ps-dyfrig]]",
     "## St Cadfan’s Church",
-    "The church at Tywyn still carries his name. It was a clas, and its nave arcades are Romanesque work of the twelfth century or earlier. In the chancel lie the stone figures of two men, one thought to be Cadfan himself and the other Gruffudd ab Adda of Dolgoch in his armour. Inside stands St Cadfan’s Stone, whose inscriptions are the earliest known writing in the Welsh language.[[cite:g70-itb-tywyn,g23-lewis-towyn,g23-coflein-cadfanstone]]",
+    "The church at Tywyn still carries his name. It was a clas, and its nave arcades are Romanesque work of the twelfth century or earlier. In the chancel lie the stone figures of two men, one thought to be Cadfan himself and the other Gruffudd ab Adda of Dolgoch in his armour. St Cadfan’s Stone, first noted in the churchyard in 1698, now stands in two pieces at the west end of the north aisle.[[cite:g70-itb-tywyn,g23-lewis-towyn,g23-coflein-cadfanstone]]",
 ], cy=[
     "## Ynys yr ugain mil o saint",
     "Tyfodd ynys Cadfan yn dir sancteiddiaf Cymru. Mae Llywelyn Fardd, yn y ddeuddegfed ganrif, yn sôn am ei sefydlu gan Gadfan a Lleuddad yn y chweched; dywedir bod Beuno, Dyfrig a Phadarn yn gorwedd yno, a chlywodd Gerallt Gymro fod Deiniol o Fangor hefyd, er i weddillion Dyfrig gael eu cludo i Landaf ym mis Mai 1120. Gerallt, yn yr 1180au, a soniodd gyntaf am y nifer enfawr o wŷr sanctaidd a gladdwyd ar yr ynys, ugain mil mewn hanesion diweddarach. Yn gynnar yn y drydedd ganrif ar ddeg, dan bwysau Llywelyn Fawr, daeth ei heglwys yn dŷ i ganoniaid Awstinaidd, a chafodd ei hatafaelu yn 1537.[[cite:g70-heneb-bardsey,ps-dyfrig]]",
     "## Eglwys Sant Cadfan",
-    "Mae’r eglwys yn Nhywyn yn dal i ddwyn ei enw. Clas ydoedd, ac mae arcedau corff yr eglwys yn waith Romanésg o’r ddeuddegfed ganrif neu’n gynharach. Yn y gangell gorwedd delwau carreg dau ddyn, un y credir mai Cadfan ei hun ydyw a’r llall Gruffudd ab Adda o Ddolgoch yn ei arfwisg. Y tu mewn saif Carreg Cadfan, y mae ei harysgrifau yn ysgrifen gynharaf hysbys yr iaith Gymraeg.[[cite:g70-itb-tywyn,g23-lewis-towyn,g23-coflein-cadfanstone]]",
+    "Mae’r eglwys yn Nhywyn yn dal i ddwyn ei enw. Clas ydoedd, ac mae arcedau corff yr eglwys yn waith Romanésg o’r ddeuddegfed ganrif neu’n gynharach. Yn y gangell gorwedd delwau carreg dau ddyn, un y credir mai Cadfan ei hun ydyw a’r llall Gruffudd ab Adda o Ddolgoch yn ei arfwisg. Mae Carreg Cadfan, a nodwyd gyntaf yn y fynwent yn 1698, yn sefyll heddiw mewn dau ddarn ym mhen gorllewinol yr eil ogleddol.[[cite:g70-itb-tywyn,g23-lewis-towyn,g23-coflein-cadfanstone]]",
 ])
 
 # ---------------------------------------------------------------- Pol
@@ -132,13 +132,13 @@ CITES["pxs-cad-dwb"] = dwb("cadog", "Cadog, saint", "Emrys George Bowen",
 ADD["cadog"] = dict(en=[
     "## By the Roman roads",
     "Many of the old churches that bear Cadog’s name stand beside the Roman roads or near a Roman villa or fort. At Caerleon, St Cadoc’s Church, a Norman foundation with two arches of a twelfth-century arcade, stands just north of the Roman Legionary Museum, the centrepiece of the town.[[cite:pxs-cad-dwb,g43-cadw-stcadoc]]",
-    "## Scotland and Brittany",
-    "In Scotland he built a monastery of stone near the mountain Bannauc, and Cambuslang is dedicated to him. In Brittany he planted a community on an islet in the sea of Belz, whose chapel holds the Lit de S. Cadou, his bed, joined to the shore by a granite causeway said to be his work, and before their famous fight of 1351 the Thirty prayed at his altar at Josselin.[[cite:g28-bg-cadog]]",
+    "## The Thirty at Josselin",
+    "In 1351, when the Thirty of the Franco-Breton side were ready to march out from Josselin to fight the Thirty of the Anglo-Breton side at the Mid-Way Oak, they first made their vows and prayers before the altar of Saint Cadog in the chief church of Josselin.[[cite:g28-bg-cadog]]",
 ], cy=[
     "## Ar fin y ffyrdd Rhufeinig",
     "Mae llawer o’r hen eglwysi sy’n dwyn enw Cadog yn sefyll ar fin y ffyrdd Rhufeinig neu’n agos at fila neu gaer Rufeinig. Yng Nghaerllion, saif Eglwys Sant Cadog, sefydliad Normanaidd â dau fwa o arcêd o’r ddeuddegfed ganrif, ychydig i’r gogledd o Amgueddfa’r Lleng Rufeinig, yn ganolbwynt y dref.[[cite:pxs-cad-dwb,g43-cadw-stcadoc]]",
-    "## Yr Alban a Llydaw",
-    "Yn yr Alban cododd fynachlog o garreg ger mynydd Bannauc, ac mae Cambuslang wedi’i chysegru iddo. Yn Llydaw plannodd gymuned ar ynysig ym môr Belz, y mae ei chapel yn cadw’r Lit de S. Cadou, ei wely, wedi’i chysylltu â’r lan gan sarn wenithfaen a briodolir iddo, a chyn eu hymladdfa enwog yn 1351 gweddïodd y Deg ar Hugain wrth ei allor yn Josselin.[[cite:g28-bg-cadog]]",
+    "## Y Deg ar Hugain yn Josselin",
+    "Yn 1351, pan oedd Deg ar Hugain y blaid Ffranco-Lydewig yn barod i ymdeithio o Josselin i ymladd â Deg ar Hugain y blaid Eingl-Lydewig wrth y Dderwen Hanner Ffordd, gwnaethant eu haddunedau a’u gweddïau yn gyntaf o flaen allor Sant Cadog ym mhrif eglwys Josselin.[[cite:g28-bg-cadog]]",
 ])
 
 # ---------------------------------------------------------------- Brynach

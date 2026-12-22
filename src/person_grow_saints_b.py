@@ -330,7 +330,7 @@ GROW["rhun-ab-urien"] = dict(en=[
 GROW["caw-o-brydyn"] = dict(en=[
     "## From Alt Clut to Ynys Môn",
     "The Life of Gildas by the monk of Rhuys says that Caw bore rule in Arecluta, the country on the Clyde. Welsh tradition says that he lost his lands in the North and came with his family to Wales, where Maelgwn Gwynedd gave him the lands of Twrcelyn in the north-east of Ynys Môn. His brothers Cyngar, Iestyn and Selyf were counted among the saints of Llancarfan.[[cite:g45-lbs-caw]]",
-    "Among the names the old lists give his children are Huail, Ceidio, Aeddan, Dirinig, Eigrawn, Peirio, Maelog, Meilig, Gwrddelw and Gwrhai, with daughters Cain, Peithien and Gwenafwy.[[cite:g45-lbs-caw]]",
+    "Among the names the old lists give his children are Huail, Ceidio, Aeddan, Dirinig, Eigrawn, Peirio, Maelog, Gwrddelw and Gwrhai, with daughters Cain, Peithien and Gwenafwy.[[cite:g45-lbs-caw]]",
     "## The churches of his children",
     "Two more of his sons are named in the Life written at Rhuys, Egreas and Alleccus, the Eugrad and Gallgo of the Welsh lists, and their names are kept at Llaneugrad and Llanallgo in Twrcelyn.[[cite:g45-lbs-caw,g41-coflein-llanallgo-memorial]]",
     "When the Royal Charter was wrecked off Moelfre on 26 October 1859, St Gallgo’s church at Llanallgo took in the dead, and 140 of them lie there, with an obelisk in the churchyard in their memory. Its rector, Mr Hughes, recorded the features and clothing of the bodies so that families could know them, and Charles Dickens came to north Wales to report on the aftermath.[[cite:g32-coflein-charter,g41-coflein-llanallgo-memorial,g25-telegraph-charter]]",
@@ -341,11 +341,11 @@ GROW["caw-o-brydyn"] = dict(en=[
 ], cy=[
     "## O Alt Clut i Ynys Môn",
     "Dywed Buchedd Gildas gan fynach o Ruys fod Caw yn rheoli yn Arecluta, y wlad ar afon Clud. Dywed traddodiad Cymreig iddo golli ei diroedd yn y Gogledd a dod gyda’i deulu i Gymru, lle rhoddodd Maelgwn Gwynedd iddo diroedd Twrcelyn yng ngogledd-ddwyrain Ynys Môn. Cyfrifid ei frodyr Cyngar, Iestyn a Selyf ymhlith saint Llancarfan.[[cite:g45-lbs-caw]]",
-    "Ymhlith yr enwau a rydd yr hen restrau i’w blant mae Huail, Ceidio, Aeddan, Dirinig, Eigrawn, Peirio, Maelog, Meilig, Gwrddelw a Gwrhai, gyda’r merched Cain, Peithien a Gwenafwy.[[cite:g45-lbs-caw]]",
+    "Ymhlith yr enwau a rydd yr hen restrau i’w blant mae Huail, Ceidio, Aeddan, Dirinig, Eigrawn, Peirio, Maelog, Gwrddelw a Gwrhai, gyda’r merched Cain, Peithien a Gwenafwy.[[cite:g45-lbs-caw]]",
     "## Eglwysi ei blant",
     "Enwir dau fab arall yn y Fuchedd a ysgrifennwyd yn Rhuys, Egreas ac Alleccus, Eugrad a Gallgo’r rhestrau Cymreig, ac mae eu henwau ar gof yn Llaneugrad a Llanallgo yn Nhwrcelyn.[[cite:g45-lbs-caw,g41-coflein-llanallgo-memorial]]",
     "Pan ddrylliwyd y Royal Charter oddi ar Foelfre ar 26 Hydref 1859, derbyniodd eglwys Sant Gallgo yn Llanallgo y meirw, ac mae 140 ohonynt yn gorwedd yno, gydag obelisg yn y fynwent er cof amdanynt. Cofnododd ei rheithor, Mr Hughes, wedd a dillad y cyrff er mwyn i deuluoedd eu hadnabod, a daeth Charles Dickens i’r gogledd i adrodd am yr hyn a ddilynodd.[[cite:g32-coflein-charter,g41-coflein-llanallgo-memorial,g25-telegraph-charter]]",
-    "Sefydlodd Cywyllog, merch Caw, eglwys Llangwyllog, yng nghanol yr ynys, a chedwid ei gŵyl yno ar 7 Ionawr.[[cite:g45-lbs-cywyllog]] Cofir mab arall, Cewydd, yn Llangewydd, eglwys y dywedir i Caw ei hun ei sefydlu.[[cite:g45-lbs-caw]]",
+    "Sefydlodd Cywyllog, merch Caw, eglwys Llangwyllog, yng nghanol yr ynys, a chedwid ei gŵyl yno ar 7 Ionawr.[[cite:g45-lbs-cywyllog]] Cofir mab arall, Cewydd, yn Llangewydd, eglwys y dywedir i Gaw ei hun ei sefydlu.[[cite:g45-lbs-caw]]",
     "## Gildas Ddoeth",
     "Gildas yw’r enwocaf o blant Caw. Dywed y Fuchedd a ysgrifennwyd gan fynach o Ruys iddo gael ei ddysgu gan Illtud gyda Samson a Pheulin, ac iddo ymsefydlu yn Rhuys yn Llydaw a bod yn abad yno; galwodd y Brenin Ainmire ef i Iwerddon i adfer ei heglwys.[[cite:g38-bg-gildas,g28-bg-gildas,ps-gildas]]",
     "Ar ei ddymuniad ei hun, pan fu farw rhoddwyd ei gorff mewn cwch a’i roi i’r tonnau. Dri mis yn ddiweddarach, ar 11 Mai, golchwyd corff i’r lan yn Crouesty ger Arzon, a chariodd mynachod Rhuys ef i’w heglwys a’i gladdu yno; mae penddelw arian yn nhrysorfa Rhuys yn cadw’r benglog. Ei ŵyl yw 29 Ionawr.[[cite:g45-lbs-gildas]]",

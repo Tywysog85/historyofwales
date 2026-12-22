@@ -1160,7 +1160,7 @@ ADD["person:dafydd-elis-thomas"] = dict(
         "gyhoeddus yn edrych i lawr ar yr aelodau.[[cite:f11c-senedd-landmark]] Dewiswyd llechi Cymru, dur Prydain a "
         "chedrwydd coch y Gorllewin ar ei gyfer, ac mae twndis mawr uwchben y Siambr yn tynnu golau dydd ac awyr iach "
         "i mewn.[[cite:f11c-senedd-landmark]]",
-        "Fe’i codwyd i bara ac i wastraffu ychydig. Mae waliau gwydr, arwynebau disglair a’r twndis drych yn lleihau’r "
+        "Fe’i codwyd i bara ac i wastraffu cyn lleied â phosibl. Mae waliau gwydr, arwynebau disglair a’r twndis drych yn lleihau’r "
         "angen am olau trydan, tra bo pwmp gwres o’r ddaear, boeler biomas a phwysau’r concrit a’r llechi yn cadw’r "
         "tymheredd yn gyson. Mae ffenestri sy’n agor ohonynt eu hunain a chwfl sy’n troi ar y to yn gadael i’r awyr "
         "symud drwyddo, a chesglir y glaw sy’n disgyn ar y to i lanhau ac i’r toiledau, fel bod y senedd gyfan, mewn mis "
