@@ -97,8 +97,10 @@ self.addEventListener("fetch", (e) => {
 function offlinePage(cy) {
   return caches.open(PAGES).then((c) => c.keys()).then((ks) => {
     const esc = (t) => t.replace(/[&<>"]/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[ch]);
-    const saved = ks.map((k) => new URL(k.url).pathname).filter((p) => !/\.(?:json|js|txt|xml)$/i.test(p) && p.startsWith(cy ? "/cy/" : "/") && (cy || !p.startsWith("/cy/")))
-      .slice(-40).reverse().map((p) => `<li><a href="${esc(p)}">${esc(decodeURIComponent(p))}</a></li>`).join("");
+    // the address as it was saved, with its ?filters, so a saved filtered list (/en/browse?kind=people) opens its own copy (outside review, Ifan 22 Dec 2026)
+    const saved = ks.map((k) => { const u = new URL(k.url); return { p: u.pathname, a: u.pathname + u.search }; })
+      .filter((x) => !/\.(?:json|js|txt|xml)$/i.test(x.p) && x.p.startsWith(cy ? "/cy/" : "/") && (cy || !x.p.startsWith("/cy/")))
+      .slice(-40).reverse().map((x) => `<li><a href="${esc(x.a)}">${esc(decodeURIComponent(x.a))}</a></li>`).join("");
     const T = cy
       ? { t: "Dydy’r dudalen hon ddim wedi’i chadw i’w darllen all-lein", p: "Rydych chi all-lein, a dydych chi ddim wedi agor y dudalen hon o’r blaen ar y ddyfais hon, felly dydy hi ddim wedi’i chadw. Mae’r tudalennau rydych wedi’u darllen o’r blaen yn dal i agor. Mae angen cysylltiad o hyd ar gyfer y sain, y fideos, y mapiau 3D a’r chwilio.", r: "Rhoi cynnig arall arni", h: "Yr hafan", s: "Tudalennau sydd wedi’u cadw", l: "cy", home: "/cy/" }
       : { t: "This page hasn’t been saved for offline reading", p: "You are offline, and this page has not been opened on this device before, so it was not saved. Pages you have read before still open. Audio, videos, the 3D tours and search still need a connection.", r: "Try again", h: "Home page", s: "Saved pages", l: "en", home: "/" };

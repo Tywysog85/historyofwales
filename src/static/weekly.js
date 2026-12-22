@@ -172,8 +172,10 @@
   /* ---------- the result, the share line and the leaderboard ---------- */
   function squares(w, ans) { return ans.map(function (a, i) { return a === w.qs[i].a ? "🟩" : "🟥"; }).join(""); }
   function untilMonday() {
-    var now = new Date(), next = parse(THIS); next.setDate(next.getDate() + 7);
-    var h = Math.max(1, Math.round((next - now) / 36e5));
+    /* midnight in the UK at the start of next Monday, whatever the reader's own time zone (GMT or BST; outside review, Ifan 22 Dec 2026) */
+    var p = THIS.split("-"), t = Date.UTC(+p[0], +p[1] - 1, +p[2] + 7);
+    try { var hr = +new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/London", hour: "2-digit", hourCycle: "h23" }).format(new Date(t)); if (hr) t -= hr * 36e5; } catch (e) {}
+    var h = Math.max(1, Math.round((t - Date.now()) / 36e5));
     return h >= 48 ? T("in " + Math.round(h / 24) + " days", "ymhen " + Math.round(h / 24) + " diwrnod") : T("in " + h + " hours", "ymhen " + h + " awr");
   }
   function results(w, st) {
@@ -272,6 +274,7 @@
   }
 
   /* ---------- past weeks, for practice ---------- */
+  var pastReq = 0;   // the latest past week asked for
   function renderPast() {
     var olds = INDEX.filter(function (w) { return w[0] < THIS; }).reverse();
     if (!olds.length) { past.hidden = true; return; }
@@ -279,7 +282,18 @@
       olds.map(function (w) { var st = S.w[w[0]]; return '<li><button type="button" data-wk="' + w[0] + '"><b>' + T("Week ", "Wythnos ") + w[1] + "</b><span>" + esc(weekLabel(w[0])) + "</span>" + (st && st.done ? "<i>" + st.score + "/10</i>" : "") + "</button></li>"; }).join("") + "</ul>";
     past.hidden = false;
     Array.prototype.forEach.call(past.querySelectorAll("button[data-wk]"), function (b) {
-      b.onclick = function () { get("quiz/" + b.dataset.wk + ".json").then(function (w) { begin(true, w); }); };
+      /* loading shows on the button; a failure says so with Try again; only the week picked last opens, however the downloads finish (outside review, Ifan 22 Dec 2026) */
+      b.onclick = function () {
+        var my = ++pastReq, msg = past.querySelector(".wq-past-msg"), done = function () { b.disabled = false; b.removeAttribute("aria-busy"); var l = b.querySelector(".wq-ld"); if (l) l.remove(); };
+        if (msg) msg.remove();
+        b.setAttribute("aria-busy", "true"); b.disabled = true; b.insertAdjacentHTML("beforeend", '<em class="wq-ld"> ' + T("Loading…", "Yn llwytho…") + "</em>");
+        get("quiz/" + b.dataset.wk + ".json").then(function (w) { done(); if (my === pastReq) begin(true, w); }, function () {
+          done(); if (my !== pastReq) return;
+          var p = document.createElement("p"); p.className = "wq-past-msg"; p.setAttribute("role", "alert");
+          p.innerHTML = T("That week’s quiz couldn’t load just now.", "Nid oedd cwis yr wythnos honno’n gallu llwytho ar hyn o bryd.") + ' <button type="button" class="btn">' + T("Try again", "Rhoi cynnig arall") + "</button>";
+          b.closest("li").appendChild(p); p.querySelector("button").onclick = function () { p.remove(); b.click(); };
+        });
+      };
     });
   }
 })();

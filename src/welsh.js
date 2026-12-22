@@ -40,11 +40,14 @@
   var current = null;
   function play(text, guide, btn) {
     var s = slug(text);
+    /* a new word stops the last one, recording and voice alike; a recording stopped on purpose never falls back to the voice,
+       and only the newest word may (review list 3, no. 29, 22 Dec 2026) */
     if (current) { try { current.pause(); } catch (e) {} current = null; }
+    if (canSpeak) { try { speechSynthesis.cancel(); } catch (e) {} }
     if (btn) { btn.classList.add("on"); setTimeout(function () { btn.classList.remove("on"); }, 1400); }
     if (AUDIO[s]) {
       var a = new Audio("audio/" + s + ".mp3"); current = a;
-      var p = a.play(); if (p && p.catch) p.catch(function () { speak(text, guide); });
+      var p = a.play(); if (p && p.catch) p.catch(function (err) { if (current === a && !(err && err.name === "AbortError")) speak(text, guide); });
       return;
     }
     speak(text, guide);

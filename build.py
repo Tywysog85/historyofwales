@@ -5720,7 +5720,10 @@ def saints_map_block(focus=None):
         f'<a class="chip" href="saints-{r["id"]}.html" style="--c:{r["col"]}"><i></i>{bi(r["en"], r["cy"])}</a>' for r in SA.REGIONS) + "</div>"
     return (f'<div class="sm-grid"><div class="sm-box">{saints_map(focus)}</div><div class="sm-side">'
             f'<label class="sm-pick"><span>{bi("Show the churches of", "Dangos eglwysi")}</span><select id="sm-saint"><option value="">{e("All the saints / Yr holl saint")}</option>{opts}</select></label>'
-            f'<div class="sm-card" id="sm-card" aria-live="polite"><p class="muted">{bi("Tap a dot to see whose llan it is.", "Tapiwch ddot i weld llan pwy yw hi.")}</p></div>{legend}</div></div>')
+            f'<div class="sm-card" id="sm-card" aria-live="polite"><p class="muted">{bi("Tap a dot to see whose llan it is.", "Tapiwch ddot i weld llan pwy yw hi.")}</p></div>{legend}</div></div>'
+            # a region's map also shows the other regions' llannau, dimmed: their saints' names and pages, so a tap on Tyddewi
+            # from Gwynedd names Dewi Sant and links to the Dyfed page (outside review, Ifan 22 Dec 2026)
+            + (f'<script>var SMALL={json.dumps({sid: [x["en"], x["cy"], saint_href(sid)] for sid, (x, r) in SAINT.items()}, ensure_ascii=False, separators=(",", ":"))};</script>' if focus else ""))
 
 
 def llan_decoder():

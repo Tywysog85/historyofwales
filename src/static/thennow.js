@@ -13,9 +13,11 @@
     if (!stage || !range) return;
     fig.classList.add("on");
     var pos = 50, drag = false;
+    /* "All then" / "All now" only when that picture fills the frame; anywhere else the real shares are read out (review list 3, no. 36) */
     function words(p) {
-      var en = p > 92 ? "All then" : p < 8 ? "All now" : Math.round(p) + "% then, " + Math.round(100 - p) + "% now";
-      var w = p > 92 ? "Y cyfan yn ddoe" : p < 8 ? "Y cyfan yn heddiw" : Math.round(p) + "% ddoe, " + Math.round(100 - p) + "% heddiw";
+      var r = Math.round(p);
+      var en = r >= 100 ? "All then" : r <= 0 ? "All now" : r + "% then, " + (100 - r) + "% now";
+      var w = r >= 100 ? "Y cyfan yn ddoe" : r <= 0 ? "Y cyfan yn heddiw" : r + "% ddoe, " + (100 - r) + "% heddiw";
       return cy() ? w : en;
     }
     function set(p, glide) {

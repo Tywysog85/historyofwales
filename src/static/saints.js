@@ -11,10 +11,10 @@
   var pick = document.getElementById("sm-saint");
   var NAMES = {};
   if (pick) [].forEach.call(pick.querySelectorAll("option"), function (o) { if (o.value) NAMES[o.value] = o.textContent.split(" / "); });
-  var LINKS = window.LLDEC ? window.LLDEC.s : null;
+  var LINKS = window.LLDEC ? window.LLDEC.s : (window.SMALL || null);   // a region's page: every saint's name and page (SMALL)
 
   function saintLink(id) {
-    var n = NAMES[id] || [id, id];
+    var n = NAMES[id] || (LINKS && LINKS[id] ? [LINKS[id][0], LINKS[id][1]] : [id, id]);
     var href = LINKS && LINKS[id] ? LINKS[id][2] : "#s-" + id;
     return '<a href="' + href + '">' + bi(n[0], n[1] || n[0]) + "</a>";
   }

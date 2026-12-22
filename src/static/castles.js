@@ -268,7 +268,20 @@
     });
     if (allChip) { allChip.classList.toggle("on", !any); allChip.setAttribute("aria-pressed", !any); }
     if (chipRow) chipRow.classList.toggle("is-all", !any);
+    selOutside();
     drawLabels();
+  }
+  /* a chosen castle whose kind is filtered off loses its ring, and its card says so, so it never looks part of the
+     new choice (review list 3, no. 25, 22 Dec 2026) */
+  function selOutside() {
+    if (sel < 0) return;
+    var off = !shown[rows[sel][5]], note = card.querySelector(".cm-outside");
+    selRing.setAttribute("opacity", off ? 0 : 1); selHalo.setAttribute("opacity", off ? 0 : 1);
+    if (off && !note) {
+      note = document.createElement("p"); note.className = "cm-outside muted";
+      note.innerHTML = bi("This castle is outside the kinds you chose, so its pin is hidden.", "Mae’r castell hwn y tu allan i’r mathau a ddewisoch, felly mae ei bin ynghudd.");
+      card.insertBefore(note, card.firstChild);
+    } else if (!off && note) note.remove();
   }
   Array.prototype.forEach.call(document.querySelectorAll(".cm-chip[data-g]"), function (b) {
     b.addEventListener("click", function () {
@@ -291,6 +304,7 @@
   stat.hidden = true;
   res.parentNode.insertBefore(stat, res.nextSibling);
   q.setAttribute("role", "combobox"); q.setAttribute("aria-autocomplete", "list"); q.setAttribute("aria-controls", "cm-res"); q.setAttribute("aria-expanded", "false");
+  function clearAct() { Array.prototype.forEach.call(res.children, function (li) { li.classList.remove("act"); li.setAttribute("aria-selected", "false"); }); q.removeAttribute("aria-activedescendant"); }
   function openRes(on) { res.hidden = !on; q.setAttribute("aria-expanded", on ? "true" : "false"); if (!on) q.removeAttribute("aria-activedescendant"); }
   function showRes() {
     res.setAttribute("aria-label", resLab());
@@ -301,7 +315,7 @@
       hits.sort(function (a, b) { return (rows[b][11] - rows[a][11]) || (keys[a].indexOf(t) - keys[b].indexOf(t)); });
       hits = hits.slice(0, 8);
     }
-    act = -1;
+    act = -1; q.removeAttribute("aria-activedescendant");
     if (!hits.length) { res.innerHTML = ""; openRes(false); stat.innerHTML = t.length >= 2 ? tx("none", "No castle by that name", "Dim castell o’r enw hwnnw") : ""; stat.hidden = t.length < 2; return; }
     stat.innerHTML = ""; stat.hidden = true;
     res.innerHTML = hits.map(function (i, k) { var r = rows[i]; return '<li role="option" id="cm-o' + k + '" data-i="' + i + '" style="--gc:' + D.g[r[5]][2] + '"><i></i>' + bi(r[1], r[2]) + "<small>" + bi(D.la[r[8]][0], D.la[r[8]][1]) + "</small></li>"; }).join("");
@@ -311,12 +325,15 @@
   q.addEventListener("keydown", function (ev) {
     if (ev.key === "ArrowDown" || ev.key === "ArrowUp") {
       if (!hits.length) return; ev.preventDefault();
+      if (res.hidden) { openRes(true); act = -1; }   // arrows reopen a dismissed list, starting fresh (no. 26)
       act = (act + (ev.key === "ArrowDown" ? 1 : -1) + hits.length) % hits.length;
       Array.prototype.forEach.call(res.children, function (li, k) { li.classList.toggle("act", k === act); li.setAttribute("aria-selected", k === act ? "true" : "false"); });
       q.setAttribute("aria-activedescendant", "cm-o" + act);
     } else if (ev.key === "Enter") {
-      ev.preventDefault(); var i = hits[act >= 0 ? act : 0]; if (i != null) pickHit(i);
-    } else if (ev.key === "Escape") { openRes(false); }
+      ev.preventDefault();
+      if (res.hidden) { if (hits.length) { openRes(true); act = -1; clearAct(); } return; }   // never pick from a dismissed list (no. 26)
+      var i = hits[act >= 0 ? act : 0]; if (i != null) pickHit(i);
+    } else if (ev.key === "Escape") { openRes(false); act = -1; clearAct(); }
   });
   res.addEventListener("click", function (ev) { var li = ev.target.closest("li[data-i]"); if (li) pickHit(+li.getAttribute("data-i")); });
   document.addEventListener("click", function (ev) { if (!ev.target.closest(".cm-search")) { openRes(false); stat.hidden = true; } });

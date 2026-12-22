@@ -1364,7 +1364,7 @@ a:hover > .card-ban img, .wl-card:hover > .card-ban img { transform: scale(1.04)
   .tabbar .tb { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .2rem; min-height: 44px; padding: .35rem .2rem; background: none; border: 0; color: #c9ccd4; font: 600 .72rem/1.1 var(--f-body); text-decoration: none; cursor: pointer; -webkit-tap-highlight-color: transparent }
   .tabbar .tb svg { width: 1.35rem; height: 1.35rem }
   .tabbar .tb > span:last-child { white-space: nowrap; max-width: 100%; overflow: hidden; text-overflow: ellipsis }
-  .tabbar .tb[aria-current="page"], .tabbar .tb[aria-expanded="true"] { color: var(--dragon) }
+  .tabbar .tb[aria-current="page"], .tabbar .tb[aria-current="true"], .tabbar .tb[aria-expanded="true"] { color: var(--dragon) }
   .tabbar .tb:active { background: rgba(255,255,255,.05) }
   .tabbar .bars { position: relative; display: block; width: 1.35rem; height: 1.35rem }
   .tabbar .bars i { position: absolute; left: .15rem; right: .15rem; height: 2px; border-radius: 2px; background: currentColor; transition: transform .25s var(--ease), top .25s var(--ease) }

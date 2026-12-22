@@ -764,7 +764,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
   /* ---------- Chips ---------- */
   function chips(el, cur, onPick, counts) {
     el.innerHTML = '<button type="button" class="chip" data-v="all" aria-pressed="' + (cur === "all") + '">' + T("All", "Y cyfan") + "</button>" +
-      ERAS.filter(function (e) { return !counts || counts[e.id]; }).map(function (e) { return '<button type="button" class="chip" data-era="' + e.id + '" data-v="' + e.id + '" aria-pressed="' + (cur === e.id) + '"><i></i>' + T(e.en, e.cy) + ' <span class="c-dates">' + T(e.spanEn, e.spanCy) + "</span>" + (counts ? ' <span style="opacity:.7">' + counts[e.id] + "</span>" : "") + "</button>"; }).join("");
+      ERAS.filter(function (e) { return !counts || counts[e.id] || e.id === cur; }).map(function (e) { return '<button type="button" class="chip" data-era="' + e.id + '" data-v="' + e.id + '" aria-pressed="' + (cur === e.id) + '"><i></i>' + T(e.en, e.cy) + ' <span class="c-dates">' + T(e.spanEn, e.spanCy) + "</span>" + (counts ? ' <span style="opacity:.7">' + counts[e.id] + "</span>" : "") + "</button>"; }).join("");
     el.onclick = function (ev) { var b = ev.target.closest(".chip"); if (b) onPick(b.dataset.v); };
   }
 
@@ -934,7 +934,9 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
       if (tlEra === "all" && !tlTopic && !tlQ && $$("#events .ev").length === EVENTS.length) { tlAdopt(counts); return; }
     }
     var tf = $("#tl-filter"), tsl = tf.scrollLeft;
-    chips(tf, tlEra, setTlEra, counts);
+    /* the ages list counts only the events of the chosen subject, so an age with none of them is not offered (review list 3, no. 27) */
+    var kept = {}; EVENTS.forEach(function (e, i) { if (tlKeep(e, i)) kept[e[E_ERA]] = (kept[e[E_ERA]] || 0) + 1; });
+    chips(tf, tlEra, setTlEra, tlTopic ? kept : counts);
     chipRowKeep(tf, tsl);
     tlPick(tf);
     topicChips();
@@ -950,11 +952,13 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
         (D.EVS ? '<a class="wl" href="' + evHref(i) + '">' + esc(T(e[E_TEN], e[E_TCY])) + "</a>" : "") +
         (e[E_PLACE] ? '<button type="button" class="maplink" data-map="' + e[E_PLACE] + '"><svg aria-hidden="true"><use href="#i-pin"/></svg>' + T("See it on the map", "Gweld ar y map") + "</button>" : "") + "</div></li>";
     });
+    if (!n) html = '<li class="tl-empty"><p>' + T("No events in this age match the subject you chose.", "Does dim digwyddiad o’r oes hon yn y pwnc a ddewisoch.") +
+      '</p><button type="button" class="btn ghost" data-tlclear>' + T("Clear filters", "Clirio’r hidlwyr") + "</button></li>";
     $("#events").innerHTML = html;
     $("#tl-count").textContent = n + " " + T("events", "digwyddiad");
+    if (!n) { $("#dial-yr").textContent = "–"; $("#dial-now").textContent = ""; $("#dial-era").textContent = ""; }  /* the year box never shows an event that is not listed */
     evEls = $$("#events .ev"); active = -1;
     $("#dial-bar").innerHTML = ERAS.map(function (E) { return '<div data-era="' + E.id + '" style="--n:' + counts[E.id] + '" title="' + esc(T(E.en, E.cy)) + '"><i></i></div>'; }).join("");
-    var kept = {}; EVENTS.forEach(function (e, i) { if (tlKeep(e, i)) kept[e[E_ERA]] = (kept[e[E_ERA]] || 0) + 1; });
     renderAgesBar(tlTopic ? kept : counts);
     onScroll();
   }
@@ -1000,6 +1004,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     if (on && el.scrollWidth > el.clientWidth) { var li = on.parentNode, l = li.offsetLeft - el.offsetLeft, r = l + li.offsetWidth; if (l < el.scrollLeft || r > el.scrollLeft + el.clientWidth) el.scrollTo({ left: Math.max(0, l - 24), behavior: reduce ? "auto" : "smooth" }); }
   }
   if (HAS_TL) {
+    $("#events").addEventListener("click", function (ev) { if (ev.target.closest("[data-tlclear]")) { tlEra = "all"; tlTopic = ""; renderTimeline(); var f = $("#events li"); if (f) goTo(f); } });
     $("#tl-ages").addEventListener("click", function (ev) { var a = ev.target.closest("[data-age]"); if (!a) return; ev.preventDefault(); agesJump(a.dataset.age); });
     $("#dial-bar").addEventListener("click", function (ev) { var d = ev.target.closest("[data-era]"); if (d) agesJump(d.dataset.era); });
   }
@@ -1313,8 +1318,8 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
   try { var qf = new URLSearchParams(location.search).get("field"); if (qf && (qf === "first" || (D.PFIELDS || []).some(function (f) { return f[0] === qf; }))) pField = qf; } catch (e) {}
   /* Search these people (outside review, 19 Nov 2026): part of a name, in English or Welsh, accents optional; kept in the
      address (?q=) so it is still there on coming back from a biography, and on the other language's page */
-  var pQ = "", fold = function (x) { return String(x || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase(); };
-  function nameOk(p) { if (!pQ) return true; var q = fold(pQ).trim(); return !q || (fold(p[3]) + " | " + fold(p[4])).indexOf(q) >= 0; }
+  var pQ = "", pFold = function (x) { return String(x || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[’'`]/g, ""); };
+  function nameOk(p) { if (!pQ) return true; var q = pFold(pQ).trim(); return !q || (pFold(p[3]) + " | " + pFold(p[4])).indexOf(q) >= 0; }
   (function () {
     var qi = document.getElementById("people-q"); if (!qi) return;
     try { pQ = new URLSearchParams(location.search).get("q") || ""; } catch (e) {}

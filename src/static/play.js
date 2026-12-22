@@ -43,7 +43,10 @@
     var blank = function (s) { return esc(s).replace(/\b(1[0-9]{3}|20[0-9]{2}|[5-9][0-9]{2})\b/g, "<b>____</b>"); };
     function grade(g) { var a = Math.abs(g - ANS); return a === 0 ? ["#7cc495", "🟩", T("Correct!", "Cywir!")] : a <= 5 ? ["#e8c65a", "🟨", T("So close", "Agos iawn")] : a <= 25 ? ["#f0975a", "🟧", T("Close", "Agos")] : a <= 100 ? ["#f26a62", "🟥", T("Within a century", "O fewn canrif")] : ["#6b7385", "⬛", T("Far off", "Ymhell")]; }
     function persist() {
-      if (!HC()) return; var jj = HC().load(); jj.daily = st;
+      if (!HC()) return; var jj = HC().load();
+      /* a day finished after midnight keeps today's attempt, if one was started in another tab, and never overwrites a newer state */
+      var keep = jj.daily && (jj.daily.date > st.date || (jj.daily.date === st.date && ((jj.daily.done && !st.done) || (jj.daily.g || []).length > st.g.length)));
+      if (!keep) jj.daily = st;
       if (st.done && jj.d.last !== key) {
         var yk = new Date(Date.parse(key) - 864e5).toISOString().slice(0, 10);
         jj.d.streak = jj.d.last === yk ? (jj.d.streak || 0) + 1 : 1; jj.d.best = Math.max(jj.d.best || 0, jj.d.streak); jj.d.played = (jj.d.played || 0) + 1; if (st.win) jj.d.wins = (jj.d.wins || 0) + 1; jj.d.last = key;
@@ -81,6 +84,10 @@
         e.preventDefault(); var raw = $("#d-in").value.trim(), v = parseInt(raw, 10), msg = $("#d-msg");
         var say = function (t) { if (msg) { msg.textContent = ""; setTimeout(function () { msg.textContent = t; }, 30); } var n = $("#d-in"); if (n) { n.select(); n.focus(); } };
         if (!/^[0-9]{1,4}$/.test(raw) || v < LO || v > HI) return say(T("Please enter a year from ", "Rhowch flwyddyn o ") + LO + T(" to ", " hyd ") + HI + ".");
+        /* another tab may have moved this day's attempt on: take the newer one first, so an old tab never undoes guesses
+           or reopens a finished day (outside review, Ifan 22 Dec 2026) */
+        var fresh = HC() && HC().load().daily;
+        if (fresh && fresh.date === key && (fresh.done || (fresh.g || []).length > st.g.length)) { st = fresh; if (st.ev && st.ev.length === 8) ev = st.ev; render(); return; }
         if (st.g.indexOf(v) >= 0) return say(T("You’ve already tried ", "Rydych wedi cynnig ") + v + T(".", " eisoes."));
         st.g.push(v); if (v === ANS) { st.done = true; st.win = true; } else if (st.g.length >= MAX) st.done = true;
         persist(); render(); var n = $("#d-in"); if (n) n.focus();
@@ -165,7 +172,13 @@
         if (mk) mk.setAttribute("transform", "translate(" + kx + " " + ky + ")");
         live.textContent = where();
       });
-      var nx = $("#m-next"); if (nx) nx.onclick = function () { G.r++; G.guess = null; kx = 300; ky = 336; render(); root.scrollIntoView({ block: "start", behavior: "auto" }); };
+      /* the next round puts focus on the new map, so the arrow keys work at once, and says which place to find; after the last
+         round the score is read out and focus goes to Play again (review list 3, no. 34) */
+      var nx = $("#m-next"); if (nx) nx.onclick = function () {
+        G.r++; G.guess = null; kx = 300; ky = 336; render(); root.scrollIntoView({ block: "start", behavior: "auto" });
+        if (G.r >= 5) { live.textContent = T("Final score ", "Sgôr terfynol ") + G.total + " / 500."; var ag = $("#m-again"); if (ag) ag.focus({ preventScroll: true }); }
+        else { var nq = G.qs[G.r]; live.textContent = T("Round ", "Rownd ") + (G.r + 1) + " / 5. " + T("Where is ", "Ble mae ") + T(nq[0], nq[1]) + "?"; var mp = $("#g-map"); if (mp) mp.focus({ preventScroll: true }); }
+      };
     };
   }
 
@@ -290,7 +303,7 @@
       var all = Object.keys(S.done).length === 8;
       root.innerHTML = '<div class="q-top"><span>' + T("Pairs found", "Parau a gafwyd") + " " + Object.keys(S.done).length + " / 8</span><span>" + T("Turns", "Troeon") + " " + S.moves + '</span></div><div class="pairs">' + S.cards.map(function (c, i) {
         var up = S.up.indexOf(i) >= 0 || S.done[c.p];
-        return '<button type="button" class="pair' + (up ? " up" : "") + (S.done[c.p] ? " done" : "") + '" data-i="' + i + '" aria-label="' + (up ? esc(lab(c)) : T("Card", "Cerdyn") + " " + (i + 1)) + '"><span class="bk">C</span><span class="ft' + (c.cy ? " cy" : "") + '">' + (c.cy ? esc(c.t) : "<span style=\"position:static;display:block;font-size:1.6em\">" + (PIC[c.t] || "") + "</span>" + (cy() ? "" : esc(c.t))) + "</span></button>";
+        return '<button type="button" class="pair' + (up ? " up" : "") + (S.done[c.p] ? " done\" aria-disabled=\"true\" tabindex=\"-1" : "") + '" data-i="' + i + '" aria-label="' + (up ? esc(lab(c)) : T("Card", "Cerdyn") + " " + (i + 1)) + '"><span class="bk">C</span><span class="ft' + (c.cy ? " cy" : "") + '">' + (c.cy ? esc(c.t) : "<span style=\"position:static;display:block;font-size:1.6em\">" + (PIC[c.t] || "") + "</span>" + (cy() ? "" : esc(c.t))) + "</span></button>";
       }).join("") + "</div>" + (all ? '<div class="g-result"><h2>' + T("Da iawn! All eight pairs in " + S.moves + " turns.", "Da iawn! Pob un o’r wyth pâr mewn " + S.moves + " tro.") + '</h2><div class="g-row"><button type="button" class="btn solid" id="p-again">' + T("Play again with new words", "Chwarae eto â geiriau newydd") + "</button></div></div>" : '<p class="g-note">' + T("Gold cards are Welsh words. Find the picture that matches each one.", "Geiriau Cymraeg yw’r cardiau aur. Dewch o hyd i’r llun sy’n cyfateb i bob un.") + "</p>");
       root.querySelectorAll(".pair").forEach(function (b) {
         b.onclick = function () {
