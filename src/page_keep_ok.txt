@@ -28,3 +28,35 @@ en/people/ednyfed-fychan   fact-check d5-01: repeated lines cut (Dafydd support,
 cy/pobl/ednyfed-fychan   fact-check d5-01: repeated lines cut (Dafydd support, sons as stewards, Lloyd 'shade')
 en/people/edward-hughes-kinmel   fact-check d5-01: repeated Dinorben and Michael Hughes intros cut
 cy/pobl/edward-hughes-kinmel   fact-check d5-01: repeated Dinorben and Michael Hughes intros cut
+en/people/lleuddad   fact-check d11-00 read-through: repeated Cilgerran fair and straight-line lines cut
+cy/pobl/lleuddad   fact-check d11-00 read-through: repeated Cilgerran fair and straight-line lines cut
+en/people/llonio   fact-check d11-00 read-through: repeated Llanstephan MS 53 line cut
+cy/pobl/llonio   fact-check d11-00 read-through: repeated Llanstephan MS 53 line cut
+en/people/llwchaiarn   fact-check d11-00 read-through: repeated hind and Saint George lines cut
+cy/pobl/llwchaiarn   fact-check d11-00 read-through: repeated hind and Saint George lines cut
+en/people/llwyd-ap-iwan   fact-check d11-00 read-through: repeated railway/Trelew line cut
+cy/pobl/llwyd-ap-iwan   fact-check d11-00 read-through: repeated railway/Trelew line cut
+en/people/llywelyn-ap-seisyll   fact-check d11-01 read-through: Brut quote repeated in intro and closing Lloyd line cut
+cy/pobl/llywelyn-ap-seisyll   fact-check d11-01 read-through: Brut quote repeated in intro and closing Lloyd line cut
+en/people/lucy-thomas   fact-check d11-01 read-through: intro sentence repeated word for word in 'The Widow Takes Charge' cut
+cy/pobl/lucy-thomas   fact-check d11-01 read-through: intro sentence repeated word for word in 'The Widow Takes Charge' cut
+en/people/maelgwn-ap-rhys   fact-check d11-03 read-through: repeated Maelgwn Fychan line cut, duplicate Strata Florida heading renamed
+cy/pobl/maelgwn-ap-rhys   fact-check d11-03 read-through: repeated Maelgwn Fychan line cut, duplicate Strata Florida heading renamed
+en/people/maelog   fact-check d11-03 read-through: repeated Pontlotyn and Capel Maelog lines cut
+cy/pobl/maelog   fact-check d11-03 read-through: repeated Pontlotyn and Capel Maelog lines cut
+en/people/malo   fact-check d11-03 read-through: repeated return-to-Aleth lines cut
+cy/pobl/malo   fact-check d11-03 read-through: repeated return-to-Aleth lines cut
+en/people/manawydan   fact-check d11-03 read-through: repeated shoemakers and Llwyd confession lines cut
+cy/pobl/manawydan   fact-check d11-03 read-through: repeated shoemakers and Llwyd confession lines cut
+en/people/maredudd-ab-owain   fact-check d11-04 read-through: repeated Gwynedd 986 and 'did again what his grandfather had done' lines cut
+cy/pobl/maredudd-ab-owain   fact-check d11-04 read-through: repeated Gwynedd 986 and 'did again what his grandfather had done' lines cut
+en/people/maredudd-ap-rhys-gryg   fact-check d11-04 read-through: repeated Montgomery 'one exception' line cut
+cy/pobl/maredudd-ap-rhys-gryg   fact-check d11-04 read-through: repeated Montgomery 'one exception' line cut
+en/people/margaret-price   fact-check d11-04 read-through: repeated Kleiber Isolde and Lockhart lines cut
+cy/pobl/margaret-price   fact-check d11-04 read-through: repeated Kleiber Isolde and Lockhart lines cut
+en/people/mark-hughes   fact-check d11-04 read-through: repeated Blackburn sixth, OBE and Chelsea cup lines cut
+cy/pobl/mark-hughes   fact-check d11-04 read-through: repeated Blackburn sixth, OBE and Chelsea cup lines cut
+en/people/mary-dillwyn   fact-check d11-04 read-through: repeated snowman and Fox Talbot lines cut
+cy/pobl/mary-dillwyn   fact-check d11-04 read-through: repeated snowman and Fox Talbot lines cut
+en/people/mary-hopkin   fact-check d11-04 read-through: repeated birth and Cambrian line cut
+cy/pobl/mary-hopkin   fact-check d11-04 read-through: repeated birth and Cambrian line cut

@@ -387,7 +387,7 @@ CITES["pk-llseisyll-wiki"] = wp("Llywelyn ap Seisyll", "Llywelyn_ap_Seisyll",
 
 LONG["llywelyn-ap-seisyll"] = dict(
     en=[
-        "Llywelyn ap Seisyll was king of Gwynedd, Powys and Deheubarth in the years after 1018, and the chroniclers remembered his short reign as a golden age. The Chronicle of the Princes calls him ‘the chief and most renowned king of all the Britons’, and says that in his days there was neither poor man nor empty hamlet in all his lands. His son was Gruffudd ap Llywelyn, the only king ever to rule the whole of Wales.[[cite:ki-brut-late,pk-llseisyll-dwb]]",
+        "Llywelyn ap Seisyll was king of Gwynedd, Powys and Deheubarth in the years after 1018, and the chroniclers remembered his short reign as a golden age. His son was Gruffudd ap Llywelyn, the only king ever to rule the whole of Wales.[[cite:ki-brut-late,pk-llseisyll-dwb]]",
         "|| When | Died 1023",
         "|| Kingdoms | Gwynedd, Powys and Deheubarth",
         "|| Mother | Prawst ferch Elisedd",
@@ -405,7 +405,7 @@ LONG["llywelyn-ap-seisyll"] = dict(
         "Llywelyn died in 1023, after only a few years of rule over a large part of Wales. His commanding place was long remembered, and his son Gruffudd grew up on the memory of his father’s kingdom; in time he did what his father had begun, and became king of all Wales from end to end. The Dictionary of Welsh Biography says that Gruffudd’s great career was made possible by his father’s example.[[cite:pk-llseisyll-dwb,g50-lloyd1-llseisyll,k3-gruffudd-dwb]]",
     ],
     cy=[
-        "Roedd Llywelyn ap Seisyll yn frenin Gwynedd, Powys a Deheubarth yn y blynyddoedd wedi 1018, a chofiai’r croniclwyr ei deyrnasiad byr fel oes aur. Mae Brut y Tywysogion yn ei alw’n ‘bennaf a chlotaf brenin y Brytaniaid oll’, ac yn dweud nad oedd yn ei ddyddiau na thlawd na threfgordd wag yn ei holl diroedd. Ei fab oedd Gruffudd ap Llywelyn, yr unig frenin erioed i reoli Cymru gyfan.[[cite:ki-brut-late,pk-llseisyll-dwb]]",
+        "Roedd Llywelyn ap Seisyll yn frenin Gwynedd, Powys a Deheubarth yn y blynyddoedd wedi 1018, a chofiai’r croniclwyr ei deyrnasiad byr fel oes aur. Ei fab oedd Gruffudd ap Llywelyn, yr unig frenin erioed i reoli Cymru gyfan.[[cite:ki-brut-late,pk-llseisyll-dwb]]",
         "|| Pryd | Bu farw 1023",
         "|| Teyrnasoedd | Gwynedd, Powys a Deheubarth",
         "|| Ei fam | Prawst ferch Elisedd",

@@ -871,7 +871,7 @@ LONG["malo"] = dict(
         "## Saint-Malo and the Malouines",
         "The isle of Aaron, where Malo made his home, is now covered by the walled city of Saint-Malo. In 1763 Louis Antoine de Bougainville sailed from Saint-Malo to found the first settlement on the Falkland Islands, and his chart of them was the ‘Carte des Isles Malouines’, the islands of the people of Saint-Malo. So the name of a monk of Llancarfan is spoken today in the South Atlantic.[[cite:g63-lbs-malo,g63-dfb-bougainville]]",
         "## Mechell of Anglesey",
-        "Many churches bear his name in Brittany and across northern France, in Normandy, Picardy, Artois, Champagne and the Île-de-France. In Scotland he is Mahago, and Lesmahagow in Lanarkshire is his church. In Wales the Book of Llandaff calls him Machumur, Malo the Great; he is the patron of St Maughans and Llanfaenor in Monmouthshire, and of Llanfechell in Anglesey, where he is known by his Welsh name, Mechell, and a cywydd to Mechell Sant has come down to us.[[cite:ps-malo,g63-lbs-malo,g63-wcd-malo]]",
+        "Many churches bear his name in Brittany and across northern France, in Normandy, Picardy, Artois, Champagne and the Île-de-France. In Scotland he is Mahago, and Lesmahagow in Lanarkshire is his church. In Wales the Book of Llandaff calls him Machumur, Malo the Great; he is the patron of St Maughans and Llanfaenor in Monmouthshire, and of Llanfechell in Anglesey, where he is known by his Welsh name, Mechell, and a cywydd to Mechell Sant survives.[[cite:ps-malo,g63-lbs-malo,g63-wcd-malo]]",
     ],
     cy=[
         "Mab i Lancarfan oedd Malo a roddodd ei enw i un o borthladdoedd mawr Ffrainc. Fe’i ganed ym mynachlog Bro Morgannwg ac roedd yn gefnder i Samson; cofir ef yn ei Fucheddau fel morwr gyda Brendan; croesodd i Lydaw a dod yn esgob cyntaf Aleth, ac mae dinas gaerog Saint-Malo, ar yr ynys lle gwnaeth ei gartref, yn dwyn ei enw o hyd. Yng Nghymru cofir ef fel Mechell, sant Llanfechell ym Môn.[[cite:ps-malo,g63-lbs-malo,g63-wcd-malo]]",
@@ -891,7 +891,7 @@ LONG["malo"] = dict(
         "## Saint-Malo a’r Malouines",
         "Mae dinas gaerog Saint-Malo bellach yn gorchuddio ynys Aaron, lle gwnaeth Malo ei gartref. Yn 1763 hwyliodd Louis Antoine de Bougainville o Saint-Malo i sefydlu’r wladfa gyntaf ar Ynysoedd y Falklands, a’i siart ohonynt oedd y ‘Carte des Isles Malouines’, ynysoedd pobl Saint-Malo. Felly mae enw mynach o Lancarfan i’w glywed heddiw yn Ne’r Iwerydd.[[cite:g63-lbs-malo,g63-dfb-bougainville]]",
         "## Mechell o Fôn",
-        "Mae llawer o eglwysi’n dwyn ei enw yn Llydaw a thrwy ogledd Ffrainc, yn Normandi, Picardi, Artois, Champagne ac Île-de-France. Yn yr Alban Mahago ydyw, a Lesmahagow yn Swydd Lanark yw ei eglwys. Yng Nghymru geilw Llyfr Llandaf ef yn Machumur, Malo Fawr; ef yw nawddsant Llanfocha a Llanfaenor yn Sir Fynwy, a Llanfechell ym Môn, lle’i hadwaenir wrth ei enw Cymraeg, Mechell, ac mae cywydd i Fechell Sant wedi dod i lawr atom.[[cite:ps-malo,g63-lbs-malo,g63-wcd-malo]]",
+        "Mae llawer o eglwysi’n dwyn ei enw yn Llydaw a thrwy ogledd Ffrainc, yn Normandi, Picardi, Artois, Champagne ac Île-de-France. Yn yr Alban Mahago ydyw, a Lesmahagow yn Swydd Lanark yw ei eglwys. Yng Nghymru geilw Llyfr Llandaf ef yn Machumur, Malo Fawr; ef yw nawddsant Llanfocha a Llanfaenor yn Sir Fynwy, a Llanfechell ym Môn, lle’i hadwaenir wrth ei enw Cymraeg, Mechell, ac mae cywydd i Fechell Sant wedi goroesi.[[cite:ps-malo,g63-lbs-malo,g63-wcd-malo]]",
     ],
     refs=[BARING, WADE_EVANS, HENKEN],
 )
