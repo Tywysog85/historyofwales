@@ -24,3 +24,8 @@
 :root :is(.menu-more, .foot-cols) a:is(.on, [aria-current]) .m-dates { opacity: 1 }
 /* The same on person pages: the dates on the highlighted card of the person you are reading, in "Living at the same time" */
 :root .same-time .st-row a[aria-current] .st-t :not(b) { color: #d7dae0 }
+
+/* The map's "Skip to the chosen place": out of sight until a keyboard reaches it, then a normal button above the map (outside review, Ifan 22 Dec 2026) */
+.map-skip:not(:focus):not(:focus-visible) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; padding: 0; border: 0; margin: 0 }
+.map-skip:focus, .map-skip:focus-visible { display: inline-flex; margin: 0 0 .6rem; outline: 3px solid var(--gold, #e8c65a); outline-offset: 2px }
+#place-card:focus, #kg-card:focus { outline: 3px solid var(--gold, #e8c65a); outline-offset: 2px }

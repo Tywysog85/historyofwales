@@ -31,6 +31,8 @@
       </div>
     </div>
     <div class="chips map-legend" id="map-filter" role="group" aria-label="Filter places by age‖Hidlo lleoedd yn ôl oes"></div>
+    <!-- Keyboard users jump past the hundreds of pins straight to the chosen place (or kingdom); hidden until a keyboard reaches it (outside review, Ifan 22 Dec 2026) -->
+    <a class="btn map-skip" id="map-skip" href="#place-card" data-cy="Neidio i’r lle a ddewiswyd">Skip to the chosen place</a>
     <div class="map-grid">
       <div class="map-box" id="map-box">
         <svg id="wales" viewBox="-40 -30 680 735" role="group" aria-label="Map of Wales‖Map o Gymru">
@@ -43,8 +45,8 @@
           <g id="pins">__PINS__</g>
         </svg>
       </div>
-      <article class="place-card wl-card" id="place-card" aria-live="polite">__PLACECARD__</article>
-      <article class="place-card kg-panel" id="kg-card" aria-live="polite" hidden></article>
+      <article class="place-card wl-card" id="place-card" tabindex="-1" aria-live="polite">__PLACECARD__</article>
+      <article class="place-card kg-panel" id="kg-card" tabindex="-1" aria-live="polite" hidden></article>
     </div>
   </div>
 </section>

@@ -1,3 +1,18 @@
+/* Groups that fold on phones (the Menu's groups, the footer lists): folded while the screen is narrow, all open when it is wide.
+   Turning a phone sideways past the width opens them all; turning it back restores what was open before (outside review, Ifan 22 Dec 2026). */
+window.HCfoldOnPhones = function (els, query) {
+  var mq = window.matchMedia && matchMedia(query), saved = null;
+  if (!mq || !els.length) return;
+  els.forEach(function (el) {
+    if (mq.matches) el.open = false;
+    el.addEventListener("toggle", function () { if (!el.open && !mq.matches) el.open = true; });
+  });
+  var turned = function () {
+    if (mq.matches) { els.forEach(function (el, i) { el.open = saved ? saved[i] : false; }); saved = null; }
+    else { saved = els.map(function (el) { return el.open; }); els.forEach(function (el) { el.open = true; }); }
+  };
+  if (mq.addEventListener) mq.addEventListener("change", turned); else if (mq.addListener) mq.addListener(turned);
+};
 /* Shared by every page: menu, scroll progress, reveal-on-scroll, back to top,
    and "Your journey" (what you have read and the badges you have earned, kept on this device only). */
 (function () {
@@ -159,12 +174,8 @@
   });
   /* the menu's groups are <details>, open in the HTML so wide screens and no-JavaScript readers see every link; on phones they start folded */
   if (menu) {
-    var narrow = window.matchMedia && matchMedia("(max-width: 760px)");
-    Array.prototype.forEach.call(menu.querySelectorAll("details.menu-group"), function (el) {
-      /* phones: the six headings (and the ages) start folded, one tap opens each (the mega menu plan, Ifan 21 Nov 2026) */
-      if (narrow && narrow.matches) el.open = false;
-      el.addEventListener("toggle", function () { if (!el.open && !(narrow && narrow.matches)) el.open = true; });
-    });
+    /* phones: the six headings (and the ages) start folded, one tap opens each (the mega menu plan, Ifan 21 Nov 2026) */
+    window.HCfoldOnPhones($$("details.menu-group", menu), "(max-width: 760px)");
   }
   if (menu) menu.addEventListener("click", function (e) { if (e.target.closest("a")) setMenu(false); });
   d.addEventListener("keydown", function (e) { if (e.key === "Escape" && menu && !menu.hidden) { var o = opener || mb; setMenu(false); o.focus(); } });
@@ -460,11 +471,8 @@
    The footer lists are <details>, open in the HTML; on phones they start closed, so the footer is four headings to tap.
    Long lists marked .clip-list show their first four items on phones, with a button for the rest (CSS in src/v6.css). */
 (function () {
-  var d = document, phone = window.matchMedia && matchMedia("(max-width: 700px)").matches;
-  Array.prototype.forEach.call(d.querySelectorAll(".site-foot details.fcol"), function (el) {
-    if (phone) el.open = false;
-    else el.addEventListener("toggle", function () { if (!el.open && !matchMedia("(max-width: 700px)").matches) el.open = true; });
-  });
+  var d = document;
+  window.HCfoldOnPhones(Array.prototype.slice.call(d.querySelectorAll(".site-foot details.fcol")), "(max-width: 700px)");
   Array.prototype.forEach.call(d.querySelectorAll(".clip-list"), function (ul) {
     var n = ul.children.length; if (n <= 4) return;
     var all = ul.getAttribute("data-all");   // a list with a page of its own (Further reading): Show all opens that page

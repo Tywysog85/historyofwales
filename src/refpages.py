@@ -188,6 +188,31 @@ def _letter(s):
     return c or "#"
 
 
+# The Welsh alphabet (A, B, C, Ch, D, Dd ... Th, U, W, Y), with the letters Welsh borrows put where English has them,
+# so the Cymraeg A–Y files Llythyr Pennal under Ll and Tywysog Cymru under T, not by their English names (outside review, Ifan 22 Dec 2026)
+CY_ABC = ["a", "b", "c", "ch", "d", "dd", "e", "f", "ff", "g", "ng", "h", "i", "j", "k", "l", "ll", "m", "n", "o", "p", "ph", "q", "r", "rh", "s", "t", "th", "u", "v", "w", "x", "y", "z"]
+_CY_PLAIN = str.maketrans("âêîôûŵŷáéíóúàèìòùäëïöüÿ", "aeiouwyaeiouaeiouaeiouy")
+
+
+def cy_letters(s):
+    """A Welsh word as its letters in Welsh order ("llythyr" -> ll, y, th, y, r); the article Y / Yr is left off, as "The" is in English."""
+    s = s.lower().replace("’", "'").translate(_CY_PLAIN)
+    s = re.sub(r"^(y|yr|y'r)\s+", "", s)
+    s = re.sub(r"[^a-z0-9]", "", s)
+    out, i = [], 0
+    while i < len(s):
+        two = s[i:i + 2]
+        if two in CY_ABC and len(two) == 2:
+            out.append(two); i += 2
+        else:
+            out.append(s[i]); i += 1
+    return out
+
+
+def cy_sort_key(s):
+    return [(-1, int(ch)) if ch.isdigit() else (CY_ABC.index(ch), 0) for ch in cy_letters(s)]
+
+
 def az_page(have):
     def key(t):
         s = t["en"][4:] if t["en"].lower().startswith("the ") else t["en"]
@@ -195,19 +220,33 @@ def az_page(have):
     terms = sorted(AZ.TERMS, key=key)
     ids = [t["id"] for t in terms]
     assert len(ids) == len(set(ids)), "two A–Z entries share an id"
+
+    def listing(groups, letters):
+        bar = '<ul class="ref-letters">' + "".join(f'<li><a href="#az-{c}">{c}</a></li>' for c in letters) + "</ul>"
+        body = ""
+        for c in letters:
+            items = ""
+            for t in groups[c]:
+                sub = f' <small class="l-en" lang="cy">{e(t["cy"])}</small>' if t["cy"] != t["en"] else ""  # the Welsh word, said in Welsh
+                items += (f'<div class="ref-item" id="az-{t["id"]}" data-ref-item><dt>{bi(t["en"], t["cy"])}{g["new_tag"]("az", t["id"])}{sub}</dt>'
+                          f'<dd>{bi(t["dEn"], t["dCy"])}{link_chips(t["see"], have)}</dd></div>')
+            body += f'<div class="ref-group" id="az-{c}" data-ref-group><h2>{c}</h2><dl class="ref-list">{items}</dl></div>'
+        return bar, body
+
     groups = {}
     for t in terms:
         groups.setdefault(_letter(key(t)), []).append(t)
-    letters = sorted(groups)
-    bar = '<ul class="ref-letters">' + "".join(f'<li><a href="#az-{c}">{c}</a></li>' for c in letters) + "</ul>"
-    body = ""
-    for c in letters:
-        items = ""
-        for t in groups[c]:
-            sub = f' <small class="l-en" lang="cy">{e(t["cy"])}</small>' if t["cy"] != t["en"] else ""  # the Welsh word, said in Welsh
-            items += (f'<div class="ref-item" id="az-{t["id"]}" data-ref-item><dt>{bi(t["en"], t["cy"])}{g["new_tag"]("az", t["id"])}{sub}</dt>'
-                      f'<dd>{bi(t["dEn"], t["dCy"])}{link_chips(t["see"], have)}</dd></div>')
-        body += f'<div class="ref-group" id="az-{c}" data-ref-group><h2>{c}</h2><dl class="ref-list">{items}</dl></div>'
+    bar_en, body_en = listing(groups, sorted(groups))
+    # the Cymraeg page: the same entries in Welsh order, under Welsh letters (A, B, C, Ch, D, Dd ...)
+    cy_terms = sorted(AZ.TERMS, key=lambda t: cy_sort_key(t["cy"]))
+    groups_cy = {}
+    for t in cy_terms:
+        first = (cy_letters(t["cy"]) or ["#"])[0]
+        groups_cy.setdefault(first if first.isalpha() else "#", []).append(t)
+    letters_cy = sorted(groups_cy, key=lambda c: CY_ABC.index(c) if c in CY_ABC else -1)
+    bar_cy, body_cy = listing({c.capitalize(): v for c, v in groups_cy.items()}, [c.capitalize() for c in letters_cy])
+    bar = f'<div class="l-en" lang="en">{bar_en}</div><div class="l-cy" lang="cy">{bar_cy}</div>'
+    body = f'<div class="l-en" lang="en">{body_en}</div><div class="l-cy" lang="cy">{body_cy}</div>'
     tools = (f'<div class="ref-tools"><input class="ref-filter" type="search" data-ref-filter placeholder="Find a word…‖Chwilio am air…" aria-label="Filter the A–Z‖Hidlo’r A–Y" autocomplete="off"></div>'
              + bar)
     tools = g["just_added"]("az", terms, lambda t: f'#az-{t["id"]}', lambda t: (t["en"], t["cy"])) + tools

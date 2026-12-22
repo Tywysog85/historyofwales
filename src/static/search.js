@@ -316,7 +316,8 @@
     var all = found.filter(function (x) { return inF(x, kf); }), top = kf ? [] : starters(all);
     all = top.concat(all.filter(function (x) { return top.indexOf(x) < 0; }));
     var r = all.slice(0, SHOW), left = all.length - r.length;
-    var chips = found.length > 5 ? '<div class="sx-f" role="group" aria-label="' + T("Show only", "Dangos dim ond") + '">' + FILT.map(function (f, j) {
+    var chips = (found.length > 5 || kf) ?   // a filter that is on keeps its buttons, so it can always go back to All
+      '<div class="sx-f" role="group" aria-label="' + T("Show only", "Dangos dim ond") + '">' + FILT.map(function (f, j) {
       return counts[j] || !f[0] ? '<button type="button" data-kf="' + f[0] + '" aria-pressed="' + (kf === f[0]) + '">' + T(f[1], f[2]) + '<span class="n">' + counts[j] + "</span></button>" : "";
     }).join("") + "</div>" : "";
     var miss = missed && r.length ? T("No match for “" + missed[0] + "”: showing results for “" + missed[1] + "”", "Dim canlyniad i “" + missed[0] + "”: yn dangos canlyniadau i “" + missed[1] + "”") : "";

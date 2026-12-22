@@ -1281,8 +1281,15 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
       renderKg();
     };
   }
+  /* "Skip to the chosen place": the place card, or the kingdom card in Kingdoms mode, takes the keyboard (outside review, Ifan 22 Dec 2026) */
+  var mapSkip = $("#map-skip");
+  if (mapSkip) mapSkip.addEventListener("click", function (ev) {
+    var c = $(mode === "kg" ? "#kg-card" : "#place-card"); if (!c) return;
+    ev.preventDefault(); c.focus({ preventScroll: true }); c.scrollIntoView({ block: "nearest" });
+  });
   function setMode(m) {
     mode = m;
+    if (mapSkip) mapSkip.textContent = m === "kg" ? T("Skip to the chosen kingdom", "Neidio i’r deyrnas a ddewiswyd") : T("Skip to the chosen place", "Neidio i’r lle a ddewiswyd");
     $("#mode-sites").setAttribute("aria-pressed", m === "sites"); $("#mode-kg").setAttribute("aria-pressed", m === "kg");
     /* SVG elements have no .hidden property in every browser, so set the attribute itself */
     $("#las").style.display = $("#kg-labels").style.display = m === "kg" ? "" : "none"; if (m !== "kg") kgStop(); $("#pins").style.display = m === "kg" ? "none" : ""; $("#map-filter").hidden = m === "kg"; if (document.getElementById("near")) $("#near").hidden = m === "kg";
