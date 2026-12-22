@@ -605,7 +605,7 @@ ADD["person:pedrog"] = dict(
         "[[cite:f34a-lewis-llanbedrog]]",
         "Lewis wrote that the church was dedicated to Saint Pedroc, son of Clement, Prince of Cornwall. It was a small, "
         "neat building, thoroughly repaired in 1827, with fragments of ancient stained glass in some of its windows."
-        "[[cite:f34a-lewis-llanbedrog]] Cadw lists it today for its medieval screen and glass, and it still bears the "
+        "[[cite:f34a-lewis-llanbedrog]] It still bears the "
         "name of the prince’s son who crossed the sea to Padstow and Bodmin.[[cite:g45-cadw-llanbedrog]]",
     ],
     cy=[
@@ -644,7 +644,7 @@ ADD["person:pedrog"] = dict(
         "[[cite:f34a-lewis-llanbedrog]]",
         "Ysgrifennodd Lewis fod yr eglwys wedi’i chysegru i Sant Pedrog, mab Clement, Tywysog Cernyw. Adeilad bach, twt "
         "ydoedd, a atgyweiriwyd yn llwyr yn 1827, gyda darnau o hen wydr lliw yn rhai o’i ffenestri."
-        "[[cite:f34a-lewis-llanbedrog]] Mae Cadw yn ei rhestru heddiw am ei chancell-sgrin a’i gwydr canoloesol, ac mae’n dal "
+        "[[cite:f34a-lewis-llanbedrog]] Mae’n dal "
         "i ddwyn enw mab y tywysog a groesodd y môr i Padstow a Bodmin.[[cite:g45-cadw-llanbedrog]]",
     ],
 )

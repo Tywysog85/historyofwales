@@ -249,7 +249,7 @@ LONG["pwyll"] = dict(
         "## Standing by Rhiannon",
         "Their son vanished on the night he was born, and the women set to watch him swore that Rhiannon had killed him. The men of Dyfed urged Pwyll to put her away. He would not. He let her take her penance, but he kept her as his wife, and when the boy came home years later, brought back by Teyrnon from Gwent, Pwyll’s faith was proved right. Pwyll lived out his years in Dyfed, and after his death his son Pryderi ruled the seven cantrefs with prosperity.[[cite:g01-parker-pwyll]]",
         "## The places of the text",
-        "The places of his story can still be named. Arberth has often been taken for Narberth in Pembrokeshire, though it may rather have stood near Nant Arberth, a few miles east of Cardigan, and Glyn Cuch lies a few miles up the Teifi valley from there.[[cite:g01-parker-pwyll]] The story of Pwyll’s faithful year in Annwn comes down to us in the White Book of Rhydderch, written in the middle of the fourteenth century.[[cite:g01-parker-pwyll,nlw-white]]",
+        "The places of his story can still be named. Arberth is Narberth in Pembrokeshire, and Glyn Cuch, where Pwyll hunted, is the valley of the river Cuch, which runs into the Teifi at Abercuch.[[cite:g01-parker-pwyll]] The story of Pwyll’s faithful year in Annwn comes down to us in the White Book of Rhydderch, written in the middle of the fourteenth century.[[cite:g01-parker-pwyll,nlw-white]]",
     ],
     cy=[
         "Pwyll Pendefig Dyfed yw arwr Cainc Gyntaf y Mabinogi. Ef oedd arglwydd saith cantref Dyfed, a’i brif lys yn Arberth, ac ystyr ei enw yw doethineb neu synnwyr da. Mae’r chwedl yn ei ddangos yn ei ennill: drwy gadw ffydd, drwy ddysgu cwrteisi, a thrwy sefyll gyda’i wraig.[[cite:g01-parker-pwyll]]",
@@ -270,7 +270,7 @@ LONG["pwyll"] = dict(
         "## Sefyll gyda Rhiannon",
         "Diflannodd eu mab ar y noson y ganed ef, a thyngodd y gwragedd a osodwyd i’w wylio fod Rhiannon wedi ei ladd. Anogodd gwŷr Dyfed Bwyll i’w hysgaru. Ni wnâi. Gadawodd iddi gymryd ei phenyd, ond cadwodd hi’n wraig iddo, a phan ddaeth y bachgen adref flynyddoedd yn ddiweddarach, wedi’i ddwyn yn ôl gan Teyrnon o Went, profwyd ffydd Pwyll yn gywir. Treuliodd Pwyll weddill ei flynyddoedd yn Nyfed, ac wedi ei farw teyrnasodd ei fab Pryderi ar y saith cantref yn llwyddiannus.[[cite:g01-parker-pwyll]]",
         "## Lleoedd y chwedl",
-        "Gellir enwi lleoedd ei stori o hyd. Tybiwyd yn aml mai Arberth yw’r dref yn Sir Benfro, ond efallai mai ger Nant Arberth, ychydig filltiroedd i’r dwyrain o Aberteifi, y safai, ac mae Glyn Cuch ychydig filltiroedd i fyny dyffryn Teifi oddi yno.[[cite:g01-parker-pwyll]] Daw stori blwyddyn ffyddlon Pwyll yn Annwn i lawr atom yn Llyfr Gwyn Rhydderch, a ysgrifennwyd yng nghanol y bedwaredd ganrif ar ddeg.[[cite:g01-parker-pwyll,nlw-white]]",
+        "Gellir enwi lleoedd ei stori o hyd. Arberth yw’r dref yn Sir Benfro, a Glyn Cuch, lle bu Pwyll yn hela, yw dyffryn afon Cuch, sy’n llifo i Deifi yn Abercuch.[[cite:g01-parker-pwyll]] Daw stori blwyddyn ffyddlon Pwyll yn Annwn i lawr atom yn Llyfr Gwyn Rhydderch, a ysgrifennwyd yng nghanol y bedwaredd ganrif ar ddeg.[[cite:g01-parker-pwyll,nlw-white]]",
     ],
     refs=FOUR + [SDAVIES_4B, GUIDE],
 )

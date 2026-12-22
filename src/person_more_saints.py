@@ -109,15 +109,11 @@ CITES["pxs-pol"] = wp("Saint-Pol-de-Léon Cathedral", "Saint-Pol-de-L%C3%A9on_Ca
 ADD["pol"] = dict(en=[
     "## The cathedral of Saint-Pol",
     "The cathedral of Saint-Pol-de-Léon is dedicated to him as the first bishop of Léon, the first of some sixty bishops down to the Revolution. Its nave of Caen stone, its west front and its south porch are of the thirteenth century, its choir of the early fifteenth; it was measured in 1698 at 238 feet long, and its spires rise to about fifty metres.[[cite:g70-ib-stpol]]",
-    "## From Wales to Léon",
-    "Pol was born in Wales about 490, the son of a count of Penychen in Glamorgan, and was a pupil at Illtud’s school with Dewi, Samson and Gildas. In 525 he sailed with twelve companions, landed on Ouessant and followed the coast to the town that bears his name, and he died very old on the Île de Batz.[[cite:g70-ib-stpol,ps-pol]]",
     "## The dragon of Batz",
     "In Léon they tell how Pol rid the Île de Batz of a terrible dragon.[[cite:g70-ib-stpol]]",
 ], cy=[
     "## Cadeirlan Saint-Pol",
     "Mae cadeirlan Saint-Pol-de-Léon wedi’i chysegru iddo fel esgob cyntaf Léon, y cyntaf o ryw drigain o esgobion hyd y Chwyldro. O’r drydedd ganrif ar ddeg y mae corff yr eglwys o garreg Caen, y ffrynt gorllewinol a’r porth deheuol, a’r gangell o ddechrau’r bymthegfed; mesurwyd hi yn 1698 yn 238 troedfedd o hyd, ac mae ei meindyrau’n codi i tua hanner can metr.[[cite:g70-ib-stpol]]",
-    "## O Gymru i Léon",
-    "Ganwyd Pol yng Nghymru tua 490, yn fab i iarll o Benychen ym Morgannwg, a bu’n ddisgybl yn ysgol Illtud gyda Dewi, Samson a Gildas. Yn 525 hwyliodd gyda deuddeg cydymaith, glanio ar Ouessant a dilyn yr arfordir i’r dref sy’n dwyn ei enw, a bu farw yn hen iawn ar Île de Batz.[[cite:g70-ib-stpol,ps-pol]]",
     "## Draig Batz",
     "Yn Léon maen nhw’n adrodd sut y gwaredodd Pol Île de Batz rhag draig ofnadwy.[[cite:g70-ib-stpol]]",
 ])

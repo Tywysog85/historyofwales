@@ -686,18 +686,13 @@ ADD["person:john-frost"] = dict(
 ADD["person:padarn"] = dict(
     en=[
         "## The Eagle and the Cloth",
-        "The churches that carry his name keep the memory of a man whose Life begins far away, in Armorica. It says that "
-        "Padarn was the son of Petran and Guean, of noble birth, and that Petran left his wife and child to take up the "
-        "religious life in Britain, and from there went on to Ireland.[[cite:f22a-lbs-padarn]]",
         "One day, the Life tells, his mother laid in the window the cloth meant for a garment for her boy, and an eagle swooped "
         "down, carried it off and lined its nest with it. A year later the cloth was found again, unharmed, and it was made "
         "into his garment after all.[[cite:f22a-lbs-padarn]]",
         "When he was grown, Padarn set out to find his father. He came to Britain with his company and became the head of a "
         "monastery of 847 monks, and then he crossed to Ireland, where he found his father and made peace between two kings "
         "who were at war.[[cite:f22a-lbs-padarn]]",
-        "## A Family of Saints",
-        "The Welsh genealogies give his father’s name as Pedrwn, the Petran of the Life. Pedrwn was a brother of Amwn Ddu and "
-        "of Umbrafel, and of Gwen Teirbron, the mother of Saint Cadfan, so that Padarn and Cadfan were cousins.[[cite:f22a-lbs-padarn]]",
+        "## His Disciples",
         "The Life names his own disciples too. To Samson, Guinnius, Guipper and Nimannauc he gave the churches he founded in "
         "Ceredigion, Ceretica in the Latin of the Life.[[cite:f22a-lbs-padarn]]",
         "## The Three Churches",
@@ -721,18 +716,13 @@ ADD["person:padarn"] = dict(
     ],
     cy=[
         "## Yr eryr a’r brethyn",
-        "Mae’r eglwysi sy’n dwyn ei enw yn cadw cof am ŵr y mae ei Fuchedd yn dechrau ymhell i ffwrdd, yn Armorica. Dywed mai "
-        "mab Petran a Guean oedd Padarn, o dras uchel, ac i Petran adael ei wraig a’i blentyn i ddilyn y bywyd crefyddol ym "
-        "Mhrydain, ac oddi yno fynd ymlaen i Iwerddon.[[cite:f22a-lbs-padarn]]",
         "Un diwrnod, medd y Fuchedd, gosododd ei fam yn y ffenestr y brethyn a fwriadwyd yn wisg i’w bachgen, a disgynnodd eryr, "
         "ei gipio a’i roi’n leinin i’w nyth. Flwyddyn yn ddiweddarach cafwyd y brethyn eto, yn ddianaf, a gwnaed ef yn wisg "
         "iddo wedi’r cyfan.[[cite:f22a-lbs-padarn]]",
         "Wedi iddo dyfu, aeth Padarn i chwilio am ei dad. Daeth i Brydain gyda’i fintai a dod yn ben ar fynachlog o 847 o "
         "fynachod, ac yna croesodd i Iwerddon, lle cafodd hyd i’w dad a gwneud heddwch rhwng dau frenin a oedd yn "
         "rhyfela.[[cite:f22a-lbs-padarn]]",
-        "## Teulu o saint",
-        "Mae’r achau Cymreig yn rhoi enw ei dad fel Pedrwn, Petran y Fuchedd. Brawd oedd Pedrwn i Amwn Ddu ac i Umbrafel, ac i "
-        "Wen Teirbron, mam Sant Cadfan, fel mai cefndryd oedd Padarn a Chadfan.[[cite:f22a-lbs-padarn]]",
+        "## Ei ddisgyblion",
         "Mae’r Fuchedd yn enwi ei ddisgyblion ei hun hefyd. I Samson, Guinnius, Guipper a Nimannauc y rhoddodd yr eglwysi a "
         "sefydlodd yng Ngheredigion, Ceretica yn Lladin y Fuchedd.[[cite:f22a-lbs-padarn]]",
         "## Y tair eglwys",
