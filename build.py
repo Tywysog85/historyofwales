@@ -4206,14 +4206,13 @@ def then_and_now_page():
             return f'place-{p["place"]}.html'
         return p.get("link") or ""
     n = len(TN.PAIRS)
-    intro_en = (f"{n} castles, abbeys and towns of Wales as the old artists and photographers saw them, beside a photograph taken from much the same spot today. "
-                "Drag across each picture to wipe from then to now.")
-    intro_cy = (f"{n} o gestyll, abatai a threfi Cymru fel y gwelodd yr hen artistiaid a ffotograffwyr hwy, ochr yn ochr â ffotograff o’r un fan, fwy neu lai, heddiw. "
-                "Llusgwch ar draws pob llun i symud o ddoe i heddiw.")
+    intro_en = (f"{n} castles, abbeys and towns of Wales as the old artists and photographers saw them, beside a photograph taken from much the same spot today.")
+    intro_cy = (f"{n} o gestyll, abatai a threfi Cymru fel y gwelodd yr hen artistiaid a ffotograffwyr hwy, ochr yn ochr â ffotograff o’r un fan, fwy neu lai, heddiw.")
     note = section(f'<p class="muted">{bi("The old pictures are the engravings of Samuel and Nathaniel Buck, who drew the castles and abbeys of Wales in the 1740s, prints of the late 1700s and early 1800s kept by the National Library of Wales, and the colour photochrom prints made of Wales around 1895, now in the Library of Congress. All are free to use, and every photograph of today is credited under its picture. The old artists did not always stand where a camera can, so some pairs line up more closely than others.", "Engrafiadau Samuel a Nathaniel Buck, a fu’n darlunio cestyll ac abatai Cymru yn y 1740au, yw’r hen luniau, ynghyd â phrintiau o ddiwedd y 1700au a dechrau’r 1800au sydd yng ngofal Llyfrgell Genedlaethol Cymru, a’r printiau lliw ‘photochrom’ a wnaed o Gymru tua 1895, sydd bellach yn Llyfrgell y Gyngres. Mae pob un yn rhydd i’w ddefnyddio, a rhoddir clod i bob ffotograff o heddiw o dan ei lun. Nid oedd yr hen artistiaid bob amser yn sefyll lle gall camera sefyll, felly mae rhai parau’n cyfateb yn well na’i gilydd.")}</p>')
     main = (hero("industrial", f'<a href="index.html">{SITE}</a> / <a href="gallery.html">{bi("Photo gallery", "Oriel luniau")}</a>', "castle", "Then and now", "Ddoe a heddiw",
                  "Wales then and now", "Cymru ddoe a heddiw", intro_en, intro_cy, art="castle")
-            + section(TN.page_main(link_of), top=True) + note)
+            # how to drag, and the kind buttons, show only once the slider script is running (review list 6, no. 124)
+            + section(f'<p class="thn-howto">{bi("Drag across each picture to wipe from then to now.", "Llusgwch ar draws pob llun i symud o ddoe i heddiw.")}</p>' + TN.page_main(link_of), top=True) + note)
     return page("then-and-now.html", "Then and now: Welsh castles and towns in old pictures and today · History of Wales",
                 f"{n} Welsh castles, abbeys and towns in old engravings and 1890s photographs, beside photographs of the same places today. Drag to compare.",
                 main, era="industrial", og_type="website", extra=TN_JS)

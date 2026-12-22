@@ -5,6 +5,7 @@
 // screen readers; arrow keys, Page Up/Down, Home and End move it.
 (function () {
   var d = document.documentElement;
+  d.classList.add("thn-js");   /* the drag help and the kind buttons appear only now (review list 6, no. 124) */
   var still = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
   function cy() { return d.classList.contains("cy"); }
 

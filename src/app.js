@@ -1304,6 +1304,10 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     });
     $("#kg-prev").onclick = function () { kgGo(kgStage - 1); };
     $("#kg-next").onclick = function () { kgGo(kgStage + 1); };
+    /* reaching into the legend (focus, a touch or a press on one of its links) pauses the playing map, so a link never
+       changes under the reader; Play starts it again (review list 6, no. 114) */
+    var leg = card.querySelector(".kg-legend");
+    if (leg) ["focusin", "pointerdown"].forEach(function (t) { leg.addEventListener(t, function () { if (kgTimer) { kgStop(); renderKg(); } }); });
     $("#kg-play").onclick = function () {
       if (kgTimer) { kgStop(); renderKg(); return; }
       kgStage = kgStage >= N - 1 ? 0 : kgStage + 1;

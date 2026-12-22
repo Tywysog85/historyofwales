@@ -69,7 +69,12 @@
     var k = have[have.length - 1][0];
     if (k !== THIS) THIS = k;   /* a clock that is wrong, or a week not yet published: the newest there is */
     return get("quiz/" + k + ".json");
-  }).then(function (w) { WEEK = w; start(); renderPast(); }).catch(function () {
+  }).then(function (w) {
+    WEEK = w; start(); renderPast();
+    /* a shared practice link (#practice-2026-12-07) opens that week's quiz to practise (no. 118) */
+    var m = /^#practice-(\d{4}-\d{2}-\d{2})$/.exec(location.hash), pb = m && past.querySelector('button[data-wk="' + m[1] + '"]');
+    if (pb) { pb.click(); try { root.scrollIntoView({ block: "start" }); } catch (e) {} }
+  }).catch(function () {
     root.innerHTML = '<p class="wq-msg">' + T("The quiz could not be loaded. Check your connection and try again.", "Methwyd llwytho’r cwis. Gwiriwch eich cysylltiad a rhowch gynnig arall arni.") +
       ' <button type="button" class="btn wq-retry">' + T("Try again", "Rhoi cynnig arall") + "</button></p>";
     var rb = root.querySelector(".wq-retry"); if (rb) rb.onclick = init;
@@ -208,7 +213,7 @@
       (practice ? ' <button type="button" class="btn wq-back">' + T("Back to this week", "Yn ôl i’r wythnos hon") + "</button>" : "") + "</p>" +
       (!practice ? '<p class="wq-next-week">' + T("A new quiz comes out every Monday morning, the next one ", "Daw cwis newydd bob bore Llun, a’r nesaf ") + untilMonday() + ".</p>" : "") +
       (!practice && LB ? '<div class="wq-join"></div>' : "") + "</div>" + review(w, st.ans);
-    root.querySelector(".wq-share").onclick = function () { share(w, st, this); };
+    root.querySelector(".wq-share").onclick = function () { share(w, st, this, practice); };
     var bk = root.querySelector(".wq-back"); if (bk) bk.onclick = function () { start(); renderPast(); };
     if (!practice && LB) { joinForm(w, st); showBoard(w.wk, st); } else if (!practice) board.hidden = true;
   }
@@ -222,9 +227,10 @@
         (q.l ? '<a class="wl" href="' + esc(q.l) + '">' + esc(L(q.o[q.a])) + "</a>" : "") + "</li>";
     }).join("") + "</ol></div>";
   }
-  function share(w, st, btn) {
-    var url = location.origin + (window.hcRoute ? window.hcRoute("weekly-quiz.html") : "/weekly-quiz.html");
-    var txt = T("History of Wales weekly quiz, week ", "Cwis yr wythnos Hanes Cymru, wythnos ") + w.n + ": " + st.score + "/10 " + T("in ", "mewn ") + clock(st.secs) + "\n" + squares(w, st.ans) + "\n";
+  function share(w, st, btn, practice) {
+    /* a practice go says so, and its link opens that same past quiz (review list 6, no. 118) */
+    var url = location.origin + (window.hcRoute ? window.hcRoute("weekly-quiz.html") : "/weekly-quiz.html") + (practice ? "#practice-" + w.wk : "");
+    var txt = (practice ? T("History of Wales weekly quiz, practice on week ", "Cwis yr wythnos Hanes Cymru, ymarfer ar wythnos ") : T("History of Wales weekly quiz, week ", "Cwis yr wythnos Hanes Cymru, wythnos ")) + w.n + ": " + st.score + "/10 " + T("in ", "mewn ") + clock(st.secs) + "\n" + squares(w, st.ans) + "\n";
     var copy = function () {
       try {
         navigator.clipboard.writeText(txt + url).then(function () { var o = btn.textContent; btn.textContent = T("Copied, ready to paste", "Wedi copïo, yn barod i’w ludo"); setTimeout(function () { btn.textContent = o; }, 2200); },
