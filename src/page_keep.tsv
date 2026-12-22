@@ -2317,7 +2317,7 @@ cy/pobl/brynach	3934	29	0	0	5	136	32	1
 cy/pobl/buddug	4862	30	0	0	5	179	23	1
 cy/pobl/bugi	3661	18	0	0	1	159	13	1
 cy/pobl/cadell-ap-rhodri	6751	26	0	0	3	197	53	1
-cy/pobl/cadfan	5035	32	0	0	5	139	33	1
+cy/pobl/cadfan	5122	32	0	0	5	151	33	1
 cy/pobl/cadfarch	4434	19	1	0	1	219	14	1
 cy/pobl/cado	3288	20	0	0	1	128	14	1
 cy/pobl/cadog	5333	43	0	0	6	109	105	1
@@ -2329,7 +2329,7 @@ cy/pobl/caemen	5448	21	1	0	1	177	11	1
 cy/pobl/caffo	3539	17	3	0	1	159	14	1
 cy/pobl/cai	6776	45	0	0	5	156	136	1
 cy/pobl/caleb-howells	4740	23	0	0	2	136	21	1
-cy/pobl/camber	6694	32	1	0	4	267	15	1
+cy/pobl/camber	6668	32	1	0	4	264	15	1
 cy/pobl/canna	5165	28	1	0	1	173	11	1
 cy/pobl/caradoc-evans	4839	23	0	0	5	279	14	1
 cy/pobl/caradog-freichfras	4827	31	0	0	5	117	74	1
@@ -2340,10 +2340,10 @@ cy/pobl/carannog	4083	28	0	0	4	107	76	1
 cy/pobl/caratacus	8644	55	1	0	5	287	97	1
 cy/pobl/carbery-pryse	3212	23	0	0	3	162	18	1
 cy/pobl/carnhuanawc	5583	38	0	0	4	97	79	1
-cy/pobl/carwyn-jones	4377	26	0	0	1	219	20	1
+cy/pobl/carwyn-jones	4344	25	0	0	1	211	20	1
 cy/pobl/caswallon	7984	48	1	0	5	279	78	1
 cy/pobl/cathan	3077	19	1	0	1	133	13	1
-cy/pobl/catherine-zeta-jones	8496	30	0	0	1	404	28	1
+cy/pobl/catherine-zeta-jones	8568	30	0	0	1	409	28	1
 cy/pobl/catrin-glyndwr	6420	40	0	0	4	256	24	1
 cy/pobl/catrin-o-ferain	6101	36	1	0	4	239	27	1
 cy/pobl/caw-o-brydyn	5558	25	0	0	7	178	42	1
@@ -2351,7 +2351,7 @@ cy/pobl/cawrdaf	6042	30	4	0	1	223	16	1
 cy/pobl/cayo-evans	6469	31	0	0	7	254	22	1
 cy/pobl/cedwyn	3272	15	0	0	1	156	13	1
 cy/pobl/ceidio	4673	14	0	0	1	248	7	1
-cy/pobl/ceinwen	5363	25	1	0	1	204	9	1
+cy/pobl/ceinwen	5274	25	1	0	1	201	9	1
 cy/pobl/ceiriog	2568	22	1	0	1	87	16	1
 cy/pobl/celer	2994	22	3	0	1	119	9	1
 cy/pobl/celynin	4457	20	1	0	1	211	11	1
@@ -5742,7 +5742,7 @@ en/people/brynach	4140	29	0	0	5	136	32	1
 en/people/buddug	5230	30	0	0	5	179	23	1
 en/people/bugi	4043	18	0	0	1	159	13	1
 en/people/cadell-ap-rhodri	7278	26	0	0	3	197	53	1
-en/people/cadfan	5265	32	0	0	5	139	33	1
+en/people/cadfan	5358	32	0	0	5	151	33	1
 en/people/cadfarch	4754	19	1	0	1	219	14	1
 en/people/cado	3477	20	0	0	1	128	14	1
 en/people/cadog	5693	43	0	0	6	109	105	1
@@ -5754,7 +5754,7 @@ en/people/caemen	5767	21	1	0	1	177	11	1
 en/people/caffo	3739	17	3	0	1	159	14	1
 en/people/cai	7347	45	0	0	5	156	136	1
 en/people/caleb-howells	4800	23	0	0	2	136	21	1
-en/people/camber	7167	32	1	0	4	267	15	1
+en/people/camber	7142	32	1	0	4	264	15	1
 en/people/canna	5841	28	1	0	1	173	11	1
 en/people/caradoc-evans	5152	23	0	0	5	279	14	1
 en/people/caradog-freichfras	5114	31	0	0	5	117	74	1
@@ -5765,10 +5765,10 @@ en/people/carannog	4354	28	0	0	4	107	76	1
 en/people/caratacus	9277	55	1	0	5	287	97	1
 en/people/carbery-pryse	3499	23	0	0	3	162	18	1
 en/people/carnhuanawc	5948	38	0	0	4	97	79	1
-en/people/carwyn-jones	4475	26	0	0	1	219	20	1
+en/people/carwyn-jones	4447	25	0	0	1	211	20	1
 en/people/caswallon	8484	48	1	0	5	279	78	1
 en/people/cathan	3295	19	1	0	1	133	13	1
-en/people/catherine-zeta-jones	8702	30	0	0	1	404	28	1
+en/people/catherine-zeta-jones	8771	30	0	0	1	409	28	1
 en/people/catrin-glyndwr	6796	40	0	0	4	256	24	1
 en/people/catrin-o-ferain	6394	36	1	0	4	239	27	1
 en/people/caw-o-brydyn	5923	25	0	0	7	178	42	1
@@ -5776,7 +5776,7 @@ en/people/cawrdaf	6501	30	4	0	1	223	16	1
 en/people/cayo-evans	6623	31	0	0	7	254	22	1
 en/people/cedwyn	3572	15	0	0	1	156	13	1
 en/people/ceidio	5046	14	0	0	1	248	7	1
-en/people/ceinwen	5580	25	1	0	1	204	9	1
+en/people/ceinwen	5477	25	1	0	1	201	9	1
 en/people/ceiriog	2839	22	1	0	1	87	16	1
 en/people/celer	3236	22	3	0	1	119	9	1
 en/people/celynin	4748	20	1	0	1	211	11	1
