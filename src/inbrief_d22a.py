@@ -2,10 +2,6 @@
 """In Brief summaries, batch d22a (20 pages)."""
 
 BRIEF = {
-    'person-teilo.html': dict(
-        en='Saint Teilo was one of the great saints of south Wales in the 6th century. Born, it seems, at Penalun, Penally, near Tenby, he was taught by Dyfrig and then by Paulinus at his school, where he became the close friend of Dewi Sant. He founded Llandeilo Fawr and the first church at Llandaff. When the yellow plague came he led his people to Brittany for seven years and seven months, and when he died three churches claimed his body.',
-        cy='Roedd Teilo yn un o saint mawr de Cymru yn y 6ed ganrif. Fe’i ganed, mae’n debyg, ym Mhenalun ger Dinbych-y-pysgod, a chafodd ei ddysgu gan Ddyfrig ac yna gan Beulin yn ei ysgol, lle daeth yn gyfaill agos i Ddewi Sant. Sefydlodd Landeilo Fawr a’r eglwys gyntaf yn Llandaf. Pan ddaeth y Fad Felen arweiniodd ei bobl i Lydaw am saith mlynedd a saith mis, a phan fu farw hawliodd tair eglwys ei gorff.',
-        about=dict(jobTitle='Saint, founder of Llandeilo Fawr', events=[], alternateName=['Eliud', 'Teliau'], homeLocation=['Llandeilo Fawr'])),
     'person-macsen-wledig.html': dict(
         en='Magnus Maximus, Macsen Wledig in Cymraeg, was the Spanish-born soldier whom the army of Britain raised to be emperor of Rome in 383. He defeated Gratian and ruled Britain, Gaul and Spain from Trier for five years, until Theodosius overthrew him at Aquileia and he was put to death in 388. Wales never forgot him: he is the husband of Elen of Arfon, the forefather of royal lines and, for many, the man with whom the Welsh nation began.',
         cy='Magnus Maximus, Macsen Wledig, oedd y milwr o Sbaen a godwyd yn ymerawdwr Rhufain gan fyddin Prydain yn 383. Trechodd Gratian a rheolodd Brydain, Gâl a Sbaen o Trier am bum mlynedd, nes i Theodosius ei drechu yn Aquileia a’i roi i farwolaeth yn 388. Nid anghofiodd Cymru mohono: ef yw gŵr Elen o Arfon, cyndad llinachau brenhinol ac, i lawer, y gŵr y dechreuodd cenedl y Cymry gydag ef.',
