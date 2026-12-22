@@ -36,8 +36,6 @@ en/people/llwchaiarn   fact-check d11-00 read-through: repeated hind and Saint G
 cy/pobl/llwchaiarn   fact-check d11-00 read-through: repeated hind and Saint George lines cut
 en/people/llwyd-ap-iwan   fact-check d11-00 read-through: repeated railway/Trelew line cut
 cy/pobl/llwyd-ap-iwan   fact-check d11-00 read-through: repeated railway/Trelew line cut
-en/people/llywelyn-ap-seisyll   fact-check d11-01 read-through: Brut quote repeated in intro and closing Lloyd line cut
-cy/pobl/llywelyn-ap-seisyll   fact-check d11-01 read-through: Brut quote repeated in intro and closing Lloyd line cut
 en/people/lucy-thomas   fact-check d11-01 read-through: intro sentence repeated word for word in 'The Widow Takes Charge' cut
 cy/pobl/lucy-thomas   fact-check d11-01 read-through: intro sentence repeated word for word in 'The Widow Takes Charge' cut
 en/people/maelog   fact-check d11-03 read-through: repeated Pontlotyn and Capel Maelog lines cut
@@ -54,8 +52,6 @@ en/people/mark-hughes   fact-check d11-04 read-through: repeated Blackburn sixth
 cy/pobl/mark-hughes   fact-check d11-04 read-through: repeated Blackburn sixth, OBE and Chelsea cup lines cut
 en/people/mary-dillwyn   fact-check d11-04 read-through: repeated snowman and Fox Talbot lines cut
 cy/pobl/mary-dillwyn   fact-check d11-04 read-through: repeated snowman and Fox Talbot lines cut
-en/people/mary-hopkin   fact-check d11-04 read-through: repeated birth and Cambrian line cut
-cy/pobl/mary-hopkin   fact-check d11-04 read-through: repeated birth and Cambrian line cut
 en/towns/meifod   fact-check d21-05 read-through: repeated Cynddelw 'paradise most fair' quote cut (kept once)
 cy/trefi/meifod   fact-check d21-05 read-through: repeated Cynddelw 'paradwys decaf' quote cut (kept once)
 en/towns/maesteg   fact-check d21-05 read-through: repeated archives, scattered-farms, tramway and Tabor lines trimmed
