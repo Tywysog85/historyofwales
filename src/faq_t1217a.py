@@ -5,7 +5,7 @@ Pontrhydyfen, grown to ten minutes, in English and Cymraeg. Every answer agrees 
 FAQ = {
     "town-aberdulais.html": [
         ("What does the name Aberdulais mean?",
-         "It is the mouth of the Dulais, where that brook runs into the Nedd. Du is black and glais a brook, so the Dulais is the dark stream that comes down through the gorge.",
+         "It is the mouth of the Dulais, where that brook runs into the Neath. Du is black and glais a brook, so the Dulais is the dark stream that comes down through the gorge.",
          "Beth yw ystyr yr enw Aberdulais?",
          "Aber y Dulais yw hi, lle mae’r nant honno’n llifo i’r Nedd. Du yw du a glais yw nant, felly’r Dulais yw’r nant dywyll sy’n dod i lawr drwy’r ceunant."),
         ("Why was copper smelted at Aberdulais in 1584?",
