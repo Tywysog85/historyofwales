@@ -1412,6 +1412,7 @@ cy/lleoedd/hawarden-old-castle	6581	26	0	0	10	332	9	1
 cy/lleoedd/hay-castle	6283	29	0	0	10	410	10	1
 cy/lleoedd/hay-tump	3680	23	0	0	10	192	10	1
 cy/lleoedd/hen-domen	5948	28	0	0	10	343	10	1
+cy/lleoedd/hendre-waelod-and-llety-r-filiast	6795	31	0	0	6	319	10	1
 cy/lleoedd/hendy-castle	6361	29	0	0	10	279	9	1
 cy/lleoedd/hendygwyn	4799	35	0	0	7	233	16	1
 cy/lleoedd/henllan-chapel	3026	26	0	0	7	196	11	1
@@ -1468,6 +1469,7 @@ cy/lleoedd/llywernog	5913	31	0	0	4	250	11	1
 cy/lleoedd/loughor-castle	3801	25	0	0	10	208	9	1
 cy/lleoedd/machynlleth	6235	40	0	0	9	285	13	1
 cy/lleoedd/maen-llia-standing-stone	6621	34	0	0	7	410	10	1
+cy/lleoedd/maen-y-bardd-and-the-stones-of-tal-y-fan	6943	34	0	0	6	358	11	1
 cy/lleoedd/maenachwyfan	3723	30	0	0	7	157	18	1
 cy/lleoedd/maenceti	3479	27	0	0	6	120	10	1
 cy/lleoedd/manorbier-castle	6431	30	0	0	10	312	12	1
@@ -1486,6 +1488,8 @@ cy/lleoedd/mold-castle	6153	28	0	0	10	378	9	1
 cy/lleoedd/monmouth-castle	12029	29	1	0	10	713	9	1
 cy/lleoedd/montgomery-castle	10607	37	1	0	10	688	11	1
 cy/lleoedd/monuments-of-llandovery-and-llangadog	7111	31	0	0	6	442	10	1
+cy/lleoedd/monuments-of-llandrillo	7257	31	0	0	7	361	10	1
+cy/lleoedd/monuments-of-the-upper-conwy	7599	37	0	0	6	358	10	1
 cy/lleoedd/morfa-bychan-burial-chambers	5952	30	0	0	6	265	10	1
 cy/lleoedd/morgraig-castle	4082	23	0	0	10	197	9	1
 cy/lleoedd/moridunum	4157	30	0	0	5	173	11	1
@@ -1611,6 +1615,7 @@ cy/lleoedd/tenby-castle	8205	26	0	0	10	450	9	1
 cy/lleoedd/tenby-museum	5688	28	0	0	6	418	8	1
 cy/lleoedd/tinkinswood	3611	32	0	0	6	158	12	1
 cy/lleoedd/tintern	8624	43	0	0	10	532	25	1
+cy/lleoedd/tombs-of-dyffryn-ardudwy-and-llanfair	8329	33	0	0	6	415	9	1
 cy/lleoedd/tomenymur	6536	33	0	0	5	350	9	1
 cy/lleoedd/tonypandy	7186	35	0	0	6	420	17	1
 cy/lleoedd/trawsfynydd	6736	38	0	0	7	481	8	1
@@ -1629,6 +1634,7 @@ cy/lleoedd/twmbarlwm	5856	34	0	0	7	265	11	1
 cy/lleoedd/twthill-castle	6164	30	0	0	10	342	9	1
 cy/lleoedd/ty-mawr-standing-stone	6094	25	0	0	7	378	10	1
 cy/lleoedd/ty-newydd-chambered-tomb	5811	23	0	0	6	317	10	1
+cy/lleoedd/tyddyn-bleiddyn-and-ffynnon-fair-cefn	6956	31	0	0	6	352	9	1
 cy/lleoedd/tymawr	3293	28	0	0	7	145	8	1
 cy/lleoedd/tymawrwybrnant	6871	44	0	0	4	383	11	1
 cy/lleoedd/university-of-south-wales	6348	24	1	0	7	359	9	1
@@ -2224,8 +2230,8 @@ cy/mabinogion/peredur	4948	26	1	0	6	132	12	1
 cy/mabinogion/pwyll	3686	29	1	0	8	33	12	1
 cy/mabinogion/rhonabwy	5417	25	1	0	6	205	11	1
 cy/mabinogion/taliesin	5541	25	1	0	7	148	13	1
-cy/oesoedd/ancient	7720	42	0	0	6	284	57	1
-cy/oesoedd/britons	5609	66	0	0	7	19	104	1
+cy/oesoedd/ancient	7877	42	0	0	6	284	62	1
+cy/oesoedd/britons	5637	66	0	0	7	19	105	1
 cy/oesoedd/glyndwr	16885	104	0	0	9	565	112	1
 cy/oesoedd/industrial	14862	220	0	0	6	132	259	1
 cy/oesoedd/kings	5190	85	0	0	7	0	93	1
@@ -3718,7 +3724,7 @@ cy/trefi/ammanford	5984	29	0	0	4	292	16	1
 cy/trefi/bala	4623	31	0	0	4	180	23	1
 cy/trefi/bangor	3855	34	0	0	4	140	24	1
 cy/trefi/bargoed	4989	28	0	0	4	184	18	1
-cy/trefi/barmouth	3362	23	0	0	4	138	12	1
+cy/trefi/barmouth	3417	23	0	0	4	138	13	1
 cy/trefi/barry	7071	35	0	0	4	368	21	1
 cy/trefi/beaumaris	7742	38	0	0	4	321	17	1
 cy/trefi/beddgelert	3461	26	1	0	4	131	15	1
@@ -3757,7 +3763,7 @@ cy/trefi/clynnog-fawr	3305	28	0	0	4	114	15	1
 cy/trefi/coedpoeth	3519	22	0	0	4	204	13	1
 cy/trefi/colwyn-bay	3749	27	0	0	4	167	15	1
 cy/trefi/connahs-quay	6598	26	0	0	4	348	14	1
-cy/trefi/conwy	5638	34	0	0	4	226	25	1
+cy/trefi/conwy	5649	35	0	0	4	226	25	1
 cy/trefi/corwen	6931	39	0	0	4	265	17	1
 cy/trefi/cowbridge	3727	27	0	0	4	166	15	1
 cy/trefi/criccieth	6336	34	0	0	4	297	17	1
@@ -3769,7 +3775,7 @@ cy/trefi/cwmgwili	6509	33	0	0	4	337	23	1
 cy/trefi/deganwy	5837	40	0	0	4	202	21	1
 cy/trefi/denbigh	4531	32	0	0	4	142	21	1
 cy/trefi/dinas-powys	3365	24	0	0	4	151	14	1
-cy/trefi/dolgellau	4752	30	0	0	4	202	10	1
+cy/trefi/dolgellau	4789	30	0	0	4	202	11	1
 cy/trefi/dolwyddelan	3998	25	0	0	4	198	15	1
 cy/trefi/dowlais	7431	37	0	0	4	252	20	1
 cy/trefi/dyffryn-ardudwy	3552	26	0	0	4	174	15	1
@@ -3829,7 +3835,7 @@ cy/trefi/llanidloes	5413	30	0	0	4	244	15	1
 cy/trefi/llanover	5067	30	0	0	4	244	15	1
 cy/trefi/llanrhaeadr-ym-mochnant	6159	34	0	0	4	352	17	1
 cy/trefi/llanrwst	5941	31	0	0	4	270	16	1
-cy/trefi/llansanffraid-glan-conwy	5606	26	0	0	4	260	16	1
+cy/trefi/llansanffraid-glan-conwy	5622	27	0	0	4	260	16	1
 cy/trefi/llansteffan	4931	31	0	0	4	184	15	1
 cy/trefi/llanthony	3633	26	0	0	4	137	15	1
 cy/trefi/llantrisant	6080	32	0	0	4	329	18	1
@@ -3977,8 +3983,8 @@ en/3d/harlech	305	1	0	0	0	0	2	1
 en/3d/pentre-ifan	304	1	0	0	0	0	2	1
 en/3d/strata-florida	321	1	0	0	0	0	2	1
 en/3d/sycharth	370	1	0	0	0	0	2	1
-en/ages/ancient	7794	42	0	0	6	292	57	1
-en/ages/britons	5939	66	0	0	7	19	104	1
+en/ages/ancient	7969	42	0	0	6	292	62	1
+en/ages/britons	5970	66	0	0	7	19	105	1
 en/ages/glyndwr	18142	104	0	0	9	574	112	1
 en/ages/industrial	15091	220	0	0	6	132	259	1
 en/ages/kings	5411	85	0	0	7	0	93	1
@@ -6851,6 +6857,7 @@ en/places/hawarden-old-castle	6873	26	0	0	10	332	9	1
 en/places/hay-castle	6418	29	0	0	10	410	10	1
 en/places/hay-tump	3807	23	0	0	10	192	10	1
 en/places/hen-domen	6269	28	0	0	10	343	10	1
+en/places/hendre-waelod-and-llety-r-filiast	6859	31	0	0	6	319	10	1
 en/places/hendy-castle	6833	29	0	0	10	279	9	1
 en/places/hendygwyn	5097	35	0	0	7	233	16	1
 en/places/henllan-chapel	3179	26	0	0	7	196	11	1
@@ -6907,6 +6914,7 @@ en/places/llywernog	5986	31	0	0	4	250	11	1
 en/places/loughor-castle	4151	25	0	0	10	208	9	1
 en/places/machynlleth	6645	40	0	0	9	285	13	1
 en/places/maen-llia-standing-stone	6863	34	0	0	7	410	10	1
+en/places/maen-y-bardd-and-the-stones-of-tal-y-fan	6978	34	0	0	6	358	11	1
 en/places/maenachwyfan	3827	30	0	0	7	157	18	1
 en/places/maenceti	3568	27	0	0	6	120	10	1
 en/places/manorbier-castle	6824	30	0	0	10	312	12	1
@@ -6925,6 +6933,8 @@ en/places/mold-castle	6395	28	0	0	10	378	9	1
 en/places/monmouth-castle	12941	29	1	0	10	713	9	1
 en/places/montgomery-castle	11419	37	1	0	10	688	11	1
 en/places/monuments-of-llandovery-and-llangadog	7149	31	0	0	6	442	10	1
+en/places/monuments-of-llandrillo	7270	31	0	0	7	361	10	1
+en/places/monuments-of-the-upper-conwy	7696	37	0	0	6	358	10	1
 en/places/morfa-bychan-burial-chambers	6060	30	0	0	6	265	10	1
 en/places/morgraig-castle	4286	23	0	0	10	197	9	1
 en/places/moridunum	4391	30	0	0	5	173	11	1
@@ -7050,6 +7060,7 @@ en/places/tenby-castle	8597	26	0	0	10	450	9	1
 en/places/tenby-museum	5817	28	0	0	6	418	8	1
 en/places/tinkinswood	3692	32	0	0	6	158	12	1
 en/places/tintern	9025	43	0	0	10	532	25	1
+en/places/tombs-of-dyffryn-ardudwy-and-llanfair	8502	33	0	0	6	415	9	1
 en/places/tomenymur	6875	33	0	0	5	350	9	1
 en/places/tonypandy	7296	35	0	0	6	420	17	1
 en/places/trawsfynydd	6926	38	0	0	7	481	8	1
@@ -7068,6 +7079,7 @@ en/places/twmbarlwm	6238	34	0	0	7	265	11	1
 en/places/twthill-castle	6551	30	0	0	10	342	9	1
 en/places/ty-mawr-standing-stone	6270	25	0	0	7	378	10	1
 en/places/ty-newydd-chambered-tomb	5905	23	0	0	6	317	10	1
+en/places/tyddyn-bleiddyn-and-ffynnon-fair-cefn	7199	31	0	0	6	352	9	1
 en/places/tymawr	3349	28	0	0	7	145	8	1
 en/places/tymawrwybrnant	7257	44	0	0	4	383	11	1
 en/places/university-of-south-wales	6604	24	1	0	7	359	9	1
@@ -7664,7 +7676,7 @@ en/towns/ammanford	6351	29	0	0	4	292	16	1
 en/towns/bala	4911	31	0	0	4	180	23	1
 en/towns/bangor	4097	34	0	0	4	140	24	1
 en/towns/bargoed	5409	28	0	0	4	184	18	1
-en/towns/barmouth	3457	23	0	0	4	138	12	1
+en/towns/barmouth	3523	23	0	0	4	138	13	1
 en/towns/barry	7264	35	0	0	4	368	21	1
 en/towns/beaumaris	8079	38	0	0	4	321	17	1
 en/towns/beddgelert	3703	26	1	0	4	131	15	1
@@ -7703,7 +7715,7 @@ en/towns/clynnog-fawr	3528	28	0	0	4	114	15	1
 en/towns/coedpoeth	3732	22	0	0	4	204	13	1
 en/towns/colwyn-bay	3910	27	0	0	4	167	15	1
 en/towns/connahs-quay	6858	26	0	0	4	348	14	1
-en/towns/conwy	5992	34	0	0	4	226	25	1
+en/towns/conwy	6010	35	0	0	4	226	25	1
 en/towns/corwen	7366	39	0	0	4	265	17	1
 en/towns/cowbridge	3783	27	0	0	4	166	15	1
 en/towns/criccieth	6635	34	0	0	4	297	17	1
@@ -7715,7 +7727,7 @@ en/towns/cwmgwili	6781	33	0	0	4	337	23	1
 en/towns/deganwy	6325	40	0	0	4	202	21	1
 en/towns/denbigh	4771	32	0	0	4	142	21	1
 en/towns/dinas-powys	3507	24	0	0	4	151	14	1
-en/towns/dolgellau	5191	30	0	0	4	202	10	1
+en/towns/dolgellau	5228	30	0	0	4	202	11	1
 en/towns/dolwyddelan	4200	25	0	0	4	198	15	1
 en/towns/dowlais	7625	37	0	0	4	252	20	1
 en/towns/dyffryn-ardudwy	3739	26	0	0	4	174	15	1
@@ -7775,7 +7787,7 @@ en/towns/llanidloes	5624	30	0	0	4	244	15	1
 en/towns/llanover	5524	30	0	0	4	244	15	1
 en/towns/llanrhaeadr-ym-mochnant	6475	34	0	0	4	352	17	1
 en/towns/llanrwst	6379	31	0	0	4	270	16	1
-en/towns/llansanffraid-glan-conwy	5926	26	0	0	4	260	16	1
+en/towns/llansanffraid-glan-conwy	5950	27	0	0	4	260	16	1
 en/towns/llansteffan	5128	31	0	0	4	184	15	1
 en/towns/llanthony	3814	26	0	0	4	137	15	1
 en/towns/llantrisant	6483	32	0	0	4	329	18	1

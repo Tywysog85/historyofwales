@@ -289,7 +289,7 @@ LONG["tombs-of-dyffryn-ardudwy-and-llanfair"] = _page([
 
 
 PLACES = [
-    ("tombs-of-dyffryn-ardudwy-and-llanfair", "The Burial Chambers and Stone Circle of Dyffryn Ardudwy and Llanfair",
+    ("tombs-of-dyffryn-ardudwy-and-llanfair", "Tombs and Stone Circle of Dyffryn Ardudwy and Llanfair",
      "Siambrau Claddu a Chylch Cerrig Dyffryn Ardudwy a Llanfair", "ancient", 52.78482, -4.07249, "Neolithic", "dolmen", "",
      "Four protected monuments on the slopes of Ardudwy above Cardigan Bay: the burial chambers of Bron-y-Foel West, Cors-y-gedol and Gwern Einion, and the stone circle of Llecheiddior.",
      "Pedair heneb warchodedig ar lethrau Ardudwy uwchben Bae Ceredigion: siambrau claddu Bron-y-foel Orllewinol, Cors-y-gedol a Gwern Einion, a chylch cerrig Llecheiddior."),
