@@ -5,6 +5,7 @@
 // screen readers; arrow keys, Page Up/Down, Home and End move it.
 (function () {
   var d = document.documentElement;
+  d.classList.add("thn-js");   /* the drag help and the kind buttons appear only now (review list 6, no. 124) */
   var still = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
   function cy() { return d.classList.contains("cy"); }
 
@@ -13,9 +14,11 @@
     if (!stage || !range) return;
     fig.classList.add("on");
     var pos = 50, drag = false;
+    /* "All then" / "All now" only when that picture fills the frame; anywhere else the real shares are read out (review list 3, no. 36) */
     function words(p) {
-      var en = p > 92 ? "All then" : p < 8 ? "All now" : Math.round(p) + "% then, " + Math.round(100 - p) + "% now";
-      var w = p > 92 ? "Y cyfan yn ddoe" : p < 8 ? "Y cyfan yn heddiw" : Math.round(p) + "% ddoe, " + Math.round(100 - p) + "% heddiw";
+      var r = Math.round(p);
+      var en = r >= 100 ? "All then" : r <= 0 ? "All now" : r + "% then, " + (100 - r) + "% now";
+      var w = r >= 100 ? "Y cyfan yn ddoe" : r <= 0 ? "Y cyfan yn heddiw" : r + "% ddoe, " + (100 - r) + "% heddiw";
       return cy() ? w : en;
     }
     function set(p, glide) {
@@ -31,14 +34,30 @@
       var r = stage.getBoundingClientRect();
       return ((x - r.left) / r.width) * 100;
     }
+    /* a finger on the photo waits: a sideways drag moves the divider, a tap jumps it there, and an up-or-down swipe
+       scrolls the page and leaves the divider alone (review list 6, no. 116); a mouse or pen moves it at once */
+    var t0 = null;
     stage.addEventListener("pointerdown", function (ev) {
       if (ev.button > 0) return;
+      if (ev.pointerType === "touch") { t0 = { x: ev.clientX, y: ev.clientY, id: ev.pointerId }; return; }
       drag = true;
       fig.classList.add("used");
       try { stage.setPointerCapture(ev.pointerId); } catch (e) {}
-      set(fromX(ev.clientX), ev.pointerType !== "touch");
+      set(fromX(ev.clientX), true);
     });
-    stage.addEventListener("pointermove", function (ev) { if (drag) set(fromX(ev.clientX), false); });
+    stage.addEventListener("pointermove", function (ev) {
+      if (t0 && ev.pointerId === t0.id && !drag) {
+        var dx = Math.abs(ev.clientX - t0.x), dy = Math.abs(ev.clientY - t0.y);
+        if (dy > 10 && dy > dx) { t0 = null; return; }
+        if (dx > 10 && dx > dy) { drag = true; fig.classList.add("used"); try { stage.setPointerCapture(ev.pointerId); } catch (e) {} }
+      }
+      if (drag) set(fromX(ev.clientX), false);
+    });
+    stage.addEventListener("pointerup", function (ev) {
+      if (t0 && !drag && ev.pointerId === t0.id) { fig.classList.add("used"); set(fromX(ev.clientX), true); }
+      t0 = null;
+    });
+    stage.addEventListener("pointercancel", function () { t0 = null; });
     function end() { drag = false; }
     stage.addEventListener("pointerup", end);
     stage.addEventListener("pointercancel", end);

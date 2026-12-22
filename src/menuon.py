@@ -12,15 +12,18 @@ import routes as ROUTES
 # big-list item (the Menu's first column) -> page names or prefixes ("person-") that belong to it
 BIG = {
     "index.html": ["index.html"],
+    "wales-in-10.html": ["wales-in-10"],
+    "topics.html": ["topics", "topic-"],
     "index.html#chapters": ["era-", "ages", "age-", "kings-chart"],
-    "timeline.html": ["timeline", "event-", "onthisday", "wales-in-10", "today.html", "whatsnew"],
-    "library.html": ["library", "text-", "texts", "manuscripts", "documents", "myvyrian", "lib-", "further-reading", "online-sources"],
-    "literature.html": ["literature", "poem-", "poems", "poets", "poet-", "books", "book-", "author", "writers", "bard", "triads"],
-    "stories.html": ["stories", "story-", "topic-", "topics", "long-read", "laws-of-wales"],
+    "timeline.html": ["timeline", "event-", "onthisday", "today.html", "whatsnew"],
+    "library.html": ["library", "text-", "texts", "manuscripts", "documents", "myvyrian", "lib-", "further-reading", "online-sources",
+                     "literature", "poem-", "poems", "poets", "poet-", "books", "book-", "author", "writers", "bard", "triads"],
+    "stories.html": ["stories", "story-", "long-read", "laws-of-wales"],
     "people.html": ["people", "person-", "kings", "saints", "sport", "family-", "princes", "figure-"],
-    "map.html": ["map.html", "maps", "place-", "places", "town-", "towns", "court-", "courts", "3d", "castle", "battle", "visit",
-                 "trail", "llys-", "then-and-now", "welsh-overseas", "dams-and-reservoirs", "monuments", "royal-palaces", "museums", "ride-", "kingdom", "region-"],
-    "sites.html": ["sites", "site-", "monument"],
+    # Places in the big list is explore-places.html since the Menu changed; map.html and the sites pages sit under it (review list 3, no. 30)
+    "explore-places.html": ["explore-places", "map.html", "maps", "place-", "places", "town-", "towns", "court-", "courts", "3d", "castle", "battle", "visit",
+                            "trail", "llys-", "then-and-now", "welsh-overseas", "dams-and-reservoirs", "monuments", "royal-palaces", "museums", "ride-",
+                            "kingdom", "region-", "sites", "site-", "monument"],
     "legends.html": ["legend", "mabinogi", "arthur"],
     "welsh.html": ["welsh.html", "welsh-", "names", "name-", "language", "placenames"],
     "play.html": ["play", "quiz", "daily", "map-game", "pairs", "game-", "journey", "hero.html", "weekly-quiz"],
@@ -58,7 +61,8 @@ def mark(name, text):
     m = _MENU.search(text)
     if not m:
         return text
-    block = m.group(1).replace(" class=on aria-current=page", "").replace(" aria-current=page", "")
+    block = (m.group(1).replace(" class=on aria-current=page", "").replace(" class=on aria-current=true", "")
+             .replace(" aria-current=page", "").replace(" aria-current=true", ""))
     n = name[3:] if name.startswith("cy/") else name
     big = big_for(name)
     cut = block.find('<div class="menu-side">')
@@ -69,16 +73,17 @@ def mark(name, text):
 
     def on_big(a):
         h = a.group(1)
-        return f'<a href="{h}" class=on aria-current=page' if h in (n, big) else a.group(0)
+        # aria-current=page only on the page's own link; its section is marked "true" (still red)
+        return f'<a href="{h}" class=on aria-current=page' if h == n else f'<a href="{h}" class=on aria-current=true' if h == big else a.group(0)
 
     def on_side(a):
         h = a.group(1)
         if h != own or done:
             return a.group(0)
         done.append(h)
-        return f'<a href="{h}" class=on aria-current=page'
+        return f'<a href="{h}" class=on aria-current={"page" if h == n else "true"}'
     head = _A.sub(on_big, head)
     side = _A.sub(on_side, side)
     # the phone bar's Ages and Timeline too
-    side = re.sub(r'<a class="tb" href="([^"]+)">', lambda a: f'<a class="tb" href="{a.group(1)}" aria-current=page>' if a.group(1) in (n, big) else a.group(0), side)
+    side = re.sub(r'<a class="tb" href="([^"]+)">', lambda a: f'<a class="tb" href="{a.group(1)}" aria-current={"page" if a.group(1) == n else "true"}>' if a.group(1) in (n, big) else a.group(0), side)
     return text[:m.start()] + head + side + text[m.end():]

@@ -136,7 +136,10 @@ SWITCH_JS = ('<script>(function(){var d=document,here=d.documentElement.lang==="
              'try{if(localStorage.getItem("hc-cyask"))ask=0;else if(ask)localStorage.setItem("hc-cyask","1")}catch(e){ask=0}if(ask)want="cy"}'
              'd.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[data-lang]");if(!a)return;'
              'try{localStorage.setItem("hc-lang",a.dataset.lang)}catch(x){}'
-             'var h=a.getAttribute("href");if(a.dataset.lang!==here&&h.search(/[?#]/)<0&&(location.search||location.hash))a.setAttribute("href",h+location.search+location.hash)});'
+             'var h=a.getAttribute("href"),hs=location.hash,m;'
+             'if(hs&&window.HCalt){var k=decodeURIComponent(hs.slice(1));if(HCalt[k])hs="#"+HCalt[k]}'
+             'if(hs&&(m=/^#bz-(en|cy)-(.+)$/.exec(hs)))hs="#bz-"+a.dataset.lang+"-"+(a.dataset.lang==="en"?m[2].charAt(0):m[2]);'
+             'if(a.dataset.lang!==here&&h.search(/[?#]/)<0&&(location.search||hs))a.setAttribute("href",h+location.search+hs)});'
              'var o=d.getElementById("lang-"+want);'
              'if(!o||want===here)return;try{if(sessionStorage.getItem("hc-hint"))return}catch(e){}'
              'var cy=want==="cy",b=d.createElement("div");b.className="lang-hint no-print";b.lang=want;'
@@ -154,7 +157,9 @@ def _with_switch_js(doc):
     return doc[:i] + SWITCH_JS + "\n" + doc[i:] if i >= 0 else doc + SWITCH_JS
 
 
-_LINK = re.compile(r'(\shref=")([^"]*)(")')
+# href and the Copy link buttons' data-copy, so a Welsh page copies its Welsh address (outside review, Ifan 22 Dec 2026)
+_HEAD_IDS = re.compile(r'<h[2-4]\b[^>]*\sid="([^"]+)"')
+_LINK = re.compile(r'(\s(?:href|data-copy)=")([^"]*)(")')
 
 
 def _cy_links(doc, name):
@@ -491,3 +496,24 @@ def _unique_titles(out, tidy_title):
                         new = f"{head} ({en_name})"
                 if new != head:
                     out[name] = _set_title(out[name], tidy_title(new + _SUFFIX_CY))
+
+
+def alt_ids(pages):
+    """18. Sections whose English and Welsh headings give them different ids (/en/ages/roman#roads-across-the-hills,
+    /cy/oesoedd/roman#ffyrdd-dros-y-bryniau): each page gets the other language's id for each, so the language switch keeps
+    the reader's place (outside review, Ifan 22 Dec 2026). Run late in the build, once every heading has its final id;
+    only when both pages have the same number of headings, paired in order."""
+    for name in [n for n in pages if n.endswith(".html") and not n.startswith("cy/")]:
+        en, cy = pages.get(name), pages.get("cy/" + name)
+        if not isinstance(en, str) or not isinstance(cy, str):
+            continue
+        ids_en, ids_cy = _HEAD_IDS.findall(en), _HEAD_IDS.findall(cy)
+        if not ids_en or len(ids_en) != len(ids_cy):
+            continue
+        pairs = [(a, b) for a, b in zip(ids_en, ids_cy) if a != b]
+        if not pairs:
+            continue
+        js = lambda m: "<script>window.HCalt=" + json.dumps(m, ensure_ascii=False, separators=(",", ":")) + "</script>\n</body>"
+        pages[name] = en.replace("</body>", js({a: b for a, b in pairs}), 1)
+        pages["cy/" + name] = cy.replace("</body>", js({b: a for a, b in pairs}), 1)
+    return pages

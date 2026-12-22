@@ -895,7 +895,16 @@
   "trea-red-book": "2026-11-11T21:26:19Z",
   "trea-seal-glyndwr": "2026-11-11T21:26:19Z",
   "trea-st-chad": "2026-11-11T21:26:19Z",
-  "trea-welsh-harp": "2026-11-11T21:26:19Z"
+  "trea-welsh-harp": "2026-11-11T21:26:19Z",
+  "mon-caer-dynni": "2026-12-22T18:01:23Z",
+  "mon-cerrig-arthur": "2026-12-22T18:01:23Z",
+  "mon-cilan-uchaf": "2026-12-22T18:01:23Z",
+  "mon-cist-cerrig": "2026-12-22T18:01:23Z",
+  "mon-ffynnon-beuno": "2026-12-22T18:01:23Z",
+  "mon-llangwnadl": "2026-12-22T18:01:23Z",
+  "mon-pant-y-saer": "2026-12-22T18:01:23Z",
+  "mon-penarth-clynnog": "2026-12-22T18:01:23Z",
+  "mon-sarn-meyllteyrn": "2026-12-22T18:01:23Z"
  },
  "game": {
   "court-aber.html": "2026-11-14T14:28:27Z",
@@ -2408,7 +2417,13 @@
   "ygaer": "2026-11-12T23:08:43Z",
   "yrysgwrn": "2026-11-11T19:49:30Z",
   "ystrad-meurig": "2026-12-07T10:49:34Z",
-  "ystumgwern": "2026-12-07T01:57:06Z"
+  "ystumgwern": "2026-12-07T01:57:06Z",
+  "bachwen-and-the-monuments-of-clynnog": "2026-12-22T18:01:23Z",
+  "carneddau-hengwm-and-the-circles-of-ardudwy": "2026-12-22T18:01:23Z",
+  "pant-y-saer-and-the-tombs-of-benllech": "2026-12-22T18:01:23Z",
+  "tombs-and-stones-of-four-crosses": "2026-12-22T18:01:23Z",
+  "tombs-and-stones-of-west-llyn": "2026-12-22T18:01:23Z",
+  "tombs-of-eifionydd": "2026-12-22T18:01:23Z"
  },
  "set": {
   "arthur-court": "2026-11-12T22:03:50Z",

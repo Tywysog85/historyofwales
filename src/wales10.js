@@ -69,9 +69,22 @@
   }
   show(0);
   if (!("IntersectionObserver" in window)) { steps.forEach(function (s) { s.classList.add("on"); }); return; }
-  var phone = matchMedia("(max-width: 900px)").matches;
-  var io = new IntersectionObserver(function (es) {
-    es.forEach(function (en) { if (en.isIntersecting) show(steps.indexOf(en.target)); });
-  }, { rootMargin: phone ? "-62% 0px -37% 0px" : "-50% 0px -49% 0px" });
-  steps.forEach(function (s) { io.observe(s); });
+  /* phone or computer is decided again whenever the layout crosses the 900px line (a tablet turned, a window resized):
+     the watcher, the label size and the step being read are all worked out afresh (review list 7, no. 140) */
+  var mq = matchMedia("(max-width: 900px)"), io = null;
+  function watch() {
+    if (io) io.disconnect();
+    io = new IntersectionObserver(function (es) {
+      es.forEach(function (en) { if (en.isIntersecting) show(steps.indexOf(en.target)); });
+    }, { rootMargin: mq.matches ? "-62% 0px -37% 0px" : "-50% 0px -49% 0px" });
+    steps.forEach(function (s) { io.observe(s); });
+  }
+  watch();
+  var relay = function () {
+    box = {}; watch();
+    var line = innerHeight * (mq.matches ? 0.62 : 0.5), best = curStep;
+    steps.forEach(function (s, k) { var r = s.getBoundingClientRect(); if (r.top <= line && r.bottom > line) best = k; });
+    var keep = curStage; curStage = null; curStep = -1; show(best < 0 ? 0 : best); if (curStage === null) { curStage = keep; paintStage(keep); }
+  };
+  if (mq.addEventListener) mq.addEventListener("change", relay); else if (mq.addListener) mq.addListener(relay);
 })();

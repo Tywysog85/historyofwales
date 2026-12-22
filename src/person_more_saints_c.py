@@ -131,12 +131,12 @@ ADD["gwrthefyr"] = dict(en=[
     "## Protector in two languages",
     "The Latin title on the stone, protector, was one the Romans in the last years of their Empire gave to notable leaders beyond their rule, and Voteporix no doubt bore it by inheritance. His name is cut in ogham too, VOTECORIGAS, for Irish settlers held land in Dyfed, and in the eighth century the Déisi of Waterford claimed its kings as kin.[[cite:g43-lloyd-deisi,st-voteporix]]",
     "## Castell Dwyran",
-    "The stone came from the churchyard of Castell Dwyran, on the border of Pembrokeshire and Carmarthenshire, perhaps the chapel of a manor of the rulers of Dyfed. Found in 1895, it was given to the Carmarthenshire Museum in 1921, and it is kept there still at Abergwili.[[cite:g43-lloyd-deisi,st-voteporix,st-cofgar]]",
+    "The stone came from the churchyard of Castell Dwyran, on the border of Pembrokeshire and Carmarthenshire, perhaps the chapel of a manor of the rulers of Dyfed.[[cite:g43-lloyd-deisi,st-voteporix,st-cofgar]]",
 ], cy=[
     "## Amddiffynnydd mewn dwy iaith",
     "Roedd y teitl Lladin ar y garreg, protector, yn un a roddai’r Rhufeiniaid ym mlynyddoedd olaf eu Hymerodraeth i arweinwyr nodedig y tu hwnt i’w rheolaeth, ac yn ddiau etifeddodd Voteporix ef. Mae ei enw wedi’i dorri mewn ogam hefyd, VOTECORIGAS, oherwydd daliai ymsefydlwyr Gwyddelig dir yn Nyfed, ac yn yr wythfed ganrif hawliai’r Déisi o Waterford ei brenhinoedd yn berthnasau.[[cite:g43-lloyd-deisi,st-voteporix]]",
     "## Castell Dwyran",
-    "Daeth y garreg o fynwent Castell Dwyran, ar y ffin rhwng Sir Benfro a Sir Gaerfyrddin, capel maenor rheolwyr Dyfed efallai. Fe’i cafwyd yn 1895, a’i rhoi i Amgueddfa Sir Gaerfyrddin yn 1921, ac yno yn Abergwili y’i cedwir o hyd.[[cite:g43-lloyd-deisi,st-voteporix,st-cofgar]]",
+    "Daeth y garreg o fynwent Castell Dwyran, ar y ffin rhwng Sir Benfro a Sir Gaerfyrddin, capel maenor rheolwyr Dyfed efallai.[[cite:g43-lloyd-deisi,st-voteporix,st-cofgar]]",
 ])
 
 # ---------------------------------------------------------------- Cadwaladr

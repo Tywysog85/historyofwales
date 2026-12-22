@@ -66,7 +66,7 @@ ADD["person:elizabeth-phillips-hughes"] = dict(
         "she was soon busy beyond her books. As a student she started an evening class for the working men of Cambridge, "
         "and a national association for assistant schoolmistresses.[[cite:teph-gedmartin]]",
         "Moral sciences at Cambridge took in a good deal of psychology, and from it she formed her belief that good "
-        "teaching starts from the child. Her first class in 1884 was the only one awarded in that tripos that year.[[cite:teph-gedmartin]]",
+        "teaching starts from the child.[[cite:teph-gedmartin]]",
         "## Fourteen Students and Infinite Faith",
         "The college itself was the plan of Frances Buss, headmistress of the North London Collegiate School, and her "
         "deputy, Sophie Bryant, who wanted educated women properly trained for teaching. Miss Buss chose Elizabeth Hughes to "
@@ -84,7 +84,7 @@ ADD["person:elizabeth-phillips-hughes"] = dict(
         "lecture-room,’ a student of 1891 recalled. She began each day with prayers ‘as unsectarian as I can make them’, and "
         "she allowed no distinction between members of the Church of England and those who were not.[[cite:teph-gedmartin]]",
         "## Building a College From Nothing",
-        "Everything had to be built from nothing. There was no library at first, so in 1886 she wrote to the leading "
+        "Everything had to be built from nothing. To build a library, in 1886 she wrote to the leading "
         "publishers and asked for books. They sent 250 titles, a second appeal in 1888 brought 150 more, and by 1891 the "
         "college had a working library of over 2,000 books.[[cite:teph-gedmartin]]",
         "The college soon outgrew its cottages. By December 1888 there were twenty-three students, and it moved to two "
@@ -121,8 +121,7 @@ ADD["person:elizabeth-phillips-hughes"] = dict(
         "## A Life Given to Teachers",
         "Her writing carried the same message to the end. In pamphlets and articles such as ‘The Education of the Majority’ "
         "and ‘The Training of Teachers’, the matter of greatest concern to her, she argued that the surest way to better "
-        "schools was better-trained teachers. In 1920 the University of Wales, whose charter she had helped to draft, made "
-        "her an honorary doctor of laws.[[cite:teph-dwb]]",
+        "schools was better-trained teachers.[[cite:teph-dwb]]",
         "Elizabeth Phillips Hughes died at Barry on 19 December 1925. Her story runs from a surgeon’s house in Carmarthen, "
         "where a girl brought up in Cymraeg came late to her books, to a first class at Cambridge, a college built from two "
         "cottages and infinite faith, the charter of the national university of Wales and a chair in Tokyo. Since 1949 her "
@@ -155,7 +154,7 @@ ADD["person:elizabeth-phillips-hughes"] = dict(
         "Ngholeg Newnham buan y bu’n brysur y tu hwnt i’w llyfrau. Yn fyfyrwraig dechreuodd ddosbarth nos i weithwyr "
         "Caergrawnt, a chymdeithas genedlaethol i athrawesau cynorthwyol.[[cite:teph-gedmartin]]",
         "Roedd llawer o seicoleg yn y gwyddorau moesol yng Nghaergrawnt, ac ohono y ffurfiodd ei chred fod addysgu da yn "
-        "dechrau o’r plentyn. Ei dosbarth cyntaf yn 1884 oedd yr unig un a ddyfarnwyd yn y tripos hwnnw y flwyddyn honno.[[cite:teph-gedmartin]]",
+        "dechrau o’r plentyn.[[cite:teph-gedmartin]]",
         "## Pedair ar ddeg o fyfyrwyr a ffydd ddiderfyn",
         "Cynllun Frances Buss, prifathrawes Ysgol Golegol Gogledd Llundain, a’i dirprwy, Sophie Bryant, oedd y coleg ei "
         "hun, gan eu bod am weld menywod addysgedig yn cael eu hyfforddi’n iawn i ddysgu. Dewisodd Miss Buss Elizabeth "
@@ -172,7 +171,7 @@ ADD["person:elizabeth-phillips-hughes"] = dict(
         "ddarlithio,’ cofiai myfyrwraig o 1891. Dechreuai bob dydd â gweddïau ‘mor anenwadol ag y gallaf eu gwneud’, ac ni "
         "chaniatâi unrhyw wahaniaeth rhwng aelodau Eglwys Loegr a’r rhai nad oeddent.[[cite:teph-gedmartin]]",
         "## Codi coleg o ddim",
-        "Roedd yn rhaid codi popeth o ddim. Nid oedd llyfrgell ar y dechrau, felly yn 1886 ysgrifennodd at y prif "
+        "Roedd yn rhaid codi popeth o ddim. I godi llyfrgell, yn 1886 ysgrifennodd at y prif "
         "gyhoeddwyr i ofyn am lyfrau. Anfonasant 250 o deitlau, daeth apêl arall yn 1888 â 150 yn rhagor, ac erbyn 1891 "
         "roedd gan y coleg lyfrgell waith o dros 2,000 o lyfrau.[[cite:teph-gedmartin]]",
         "Buan y tyfodd y coleg yn rhy fawr i’w fythynnod. Erbyn Rhagfyr 1888 roedd yno dair ar hugain o fyfyrwyr, a "
@@ -209,8 +208,7 @@ ADD["person:elizabeth-phillips-hughes"] = dict(
         "## Oes dros athrawon",
         "Cariodd ei hysgrifau yr un neges hyd y diwedd. Mewn pamffledi ac erthyglau fel ‘The Education of the Majority’ a "
         "‘The Training of Teachers’, y pwnc a oedd agosaf at ei chalon, dadleuodd mai’r ffordd sicraf at ysgolion gwell oedd "
-        "athrawon wedi’u hyfforddi’n well. Yn 1920 gwnaeth Prifysgol Cymru, y bu hi’n helpu i ddrafftio ei siarter, hi’n "
-        "ddoethur yn y gyfraith er anrhydedd.[[cite:teph-dwb]]",
+        "athrawon wedi’u hyfforddi’n well.[[cite:teph-dwb]]",
         "Bu farw Elizabeth Phillips Hughes yn y Barri ar 19 Rhagfyr 1925. Mae ei stori’n rhedeg o dŷ meddyg yng "
         "Nghaerfyrddin, lle daeth merch a fagwyd yn Gymraeg yn hwyr at ei llyfrau, i ddosbarth cyntaf yng Nghaergrawnt, "
         "coleg a godwyd o ddau fwthyn a ffydd ddiderfyn, siarter prifysgol genedlaethol Cymru a chadair yn Tokyo. Er 1949 "
