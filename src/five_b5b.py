@@ -673,7 +673,7 @@ ADD["event:Back at the World Cup"] = dict(
         "together,[[cite:p3c-tft-1958]] and Wales came through a door that had opened late. Israel had qualified as the "
         "only team from Africa and Asia, but FIFA would not let them go to the finals without winning a match; Belgium "
         "were asked first and declined, and Wales took their place.[[cite:mx-faw-israel]]",
-        "More than 55,000 watched the first leg in Ramat Gan, where goals by Len Allchurch and Dave Bowen won it "
+        "More than 55,000 watched the first leg in Ramat Gan, where goals by Ivor Allchurch and Dave Bowen won it "
         "2–0.[[cite:mx-faw-israel,p3c-tft-1958]] In the return at a packed Ninian Park, Israel’s goalkeeper Ya’akov "
         "Hodorov stopped nearly everything until Ivor Allchurch broke through in the 76th minute, and Cliff Jones added "
         "a second.[[cite:p3c-tft-1958]]",
@@ -707,7 +707,7 @@ ADD["event:Back at the World Cup"] = dict(
         "gyda’i gilydd,[[cite:p3c-tft-1958]] a daeth Cymru drwy ddrws a agorodd yn hwyr. Roedd Israel wedi cyrraedd fel "
         "yr unig dîm o Affrica ac Asia, ond ni fynnai FIFA iddynt fynd i’r rowndiau terfynol heb ennill gêm; gofynnwyd i "
         "Wlad Belg yn gyntaf a gwrthododd, a chymerodd Cymru eu lle.[[cite:mx-faw-israel]]",
-        "Gwyliodd mwy na 55,000 y cymal cyntaf yn Ramat Gan, lle enillodd goliau Len Allchurch a Dave Bowen y gêm "
+        "Gwyliodd mwy na 55,000 y cymal cyntaf yn Ramat Gan, lle enillodd goliau Ivor Allchurch a Dave Bowen y gêm "
         "2–0.[[cite:mx-faw-israel,p3c-tft-1958]] Yn yr ail gymal ar Barc Ninian dan ei sang, ataliodd gôl-geidwad Israel, "
         "Ya’akov Hodorov, bron bopeth nes i Ivor Allchurch dorri drwodd yn y 76ain munud, ac ychwanegodd Cliff Jones "
         "ail.[[cite:p3c-tft-1958]]",

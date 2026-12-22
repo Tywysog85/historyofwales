@@ -217,15 +217,11 @@ CITES["pxb-goe-cy"] = cyw("Goewin",
 ADD["goewin"] = dict(en=[
     "## First her, then himself",
     "Goewin told the king plainly that she had not kept silent: she had cried out, and there was no one in the court who did not know of it. The wrong had been done to her, she said, and the dishonour to him. Math’s answer put her first. ‘First I will see that you have amends,’ he said, ‘and then I will have amends made to myself.’ Only after her wrong had been put right did he turn to his own.[[cite:pxb-math-guest]]",
-    "## In her own words",
-    "Her words to the king are kept in the text, short and plain: ‘Lord, seek now another to hold thy feet, for I am now a wife.’[[cite:g69-guest-math]]",
     "## Another telling",
     "At the end of the fifteenth century the poets Tudur Aled and Lewys Môn, who knew the old stories well, wrote as if it were Arianrhod, and not Goewin, whose maidenhood Math jealously guarded. W. J. Gruffydd took this to mean that the poets of Wales knew another version of the story, which has since been lost.[[cite:g69-wcd-arianrhod]]",
 ], cy=[
     "## Hi yn gyntaf, yna ef ei hun",
-    "Dywedodd Goewin yn blaen wrth y brenin na thawodd hi: gwaeddodd, ac nid oedd neb yn y llys na wyddai amdano. I hi y gwnaed y cam, meddai, ac iddo ef y gwarth. Rhoddodd ateb Math hi yn gyntaf. ‘Yn gyntaf mi a wnaf i ti gael iawn,’ meddai, ‘ac yna y caf i iawn fy hun.’ Dim ond wedi i’w cham hi gael ei unioni y trodd at ei gam ei hun.[[cite:pxb-math-guest]]",
-    "## Yn ei geiriau ei hun",
-    "Cedwir ei geiriau wrth y brenin yn y stori, yn fyr ac yn blaen: ‘Arglwydd, cais yn awr un arall i ddal dy draed, oherwydd gwraig wyf fi bellach.’[[cite:g69-guest-math]]",
+    "Dywedodd Goewin yn blaen wrth y brenin na thawodd hi: gwaeddodd, ac nid oedd neb yn y llys na wyddai amdano. Iddi hi y gwnaed y cam, meddai, ac iddo ef y gwarth. Rhoddodd ateb Math hi yn gyntaf. ‘Yn gyntaf mi a wnaf i ti gael iawn,’ meddai, ‘ac yna y caf i iawn fy hun.’ Dim ond wedi i’w cham hi gael ei unioni y trodd at ei gam ei hun.[[cite:pxb-math-guest]]",
     "## Fersiwn arall",
     "Ddiwedd y bymthegfed ganrif ysgrifennodd y beirdd Tudur Aled a Lewys Môn, a adwaenai’r hen straeon yn dda, fel petai Math yn gwarchod morwyndod Arianrhod, ac nid Goewin, yn eiddigeddus. Credai W. J. Gruffydd fod hyn yn dangos bod beirdd Cymru yn gwybod am fersiwn arall o’r stori, sydd wedi mynd ar goll ers hynny.[[cite:g69-wcd-arianrhod]]",
 ])
@@ -291,12 +287,12 @@ CITES["pxb-gro-cy"] = cyw("Gronw Pebr",
     "Gronw Pebr, Cymraeg Canol Gronw Pebyr; mae Gronw yn ffurf gynnar ar yr enw personol G(o)ronwy; mae’r testun yn amrywio rhwng Pybyr, Pebyr a Pef(y)r: ystyr pybyr yw cryf, darbodus, ac ystyr pefr yw disglair, hardd, golau, efallai’r mwyaf addas i Ronw; dywedodd Lleu wrth Flodeuwedd fod rhaid iddo yn gyntaf ymolchi mewn cafn â tho arno ar lan afon; roedd y tri ar lan Afon Cynfal, ger Ffestiniog heddiw; yn fuan wedyn priodwyd Gronw a Blodeuwedd.")
 ADD["gronw-pebr"] = dict(en=[
     "## Strong or shining",
-    "Gronw is an early form of the name Goronwy. His second name, Pebr or Pefr, is harder. Rachel Bromwich translated pefr as ‘radiant’, though Peter Bartrum thought ‘handsome’ might be enough. The shining one may fit him best, and so he is Gronw the Radiant.[[cite:g69-wcd-gronwy]]",
+    "Gronw is an early form of the name Goronwy. His second name, Pebr or Pefr, is harder. Rachel Bromwich translated pefr as ‘radiant’, adding that ‘handsome’ might be enough. The shining one may fit him best, and so he is Gronw the Radiant.[[cite:g69-wcd-gronwy]]",
     "## Lord of Penllyn",
     "He was lord of Penllyn, the country around Bala, where a hill by Llyn Tegid once bore his name, and the text takes him west to the river Cynfal in Ardudwy. There, on the bank of the river, a bath was set with a roof over it, as Lleu himself had described, while Gronw lay in wait on the hill of Bryn Cyfergyr. After the spear was thrown, he went with Blodeuwedd to the palace and took Ardudwy, so that Ardudwy and Penllyn were both under his sway, until Lleu was restored and took his life in turn.[[cite:g69-guest-math,g69-wcd-gronwy]]",
 ], cy=[
     "## Cryf neu ddisglair",
-    "Mae Gronw yn ffurf gynnar ar yr enw Goronwy. Mae ei ail enw, Pebr neu Pefr, yn anos. Cyfieithodd Rachel Bromwich pefr yn ‘radiant’, disglair, er y credai Peter Bartrum y byddai ‘golygus’ yn ddigon. Efallai mai’r un disglair sy’n gweddu orau iddo, ac felly ef yw Gronw Pebr.[[cite:g69-wcd-gronwy]]",
+    "Mae Gronw yn ffurf gynnar ar yr enw Goronwy. Mae ei ail enw, Pebr neu Pefr, yn anos. Cyfieithodd Rachel Bromwich pefr yn ‘radiant’, disglair, gan ychwanegu y gallai ‘golygus’ fod yn ddigon. Efallai mai’r un disglair sy’n gweddu orau iddo, ac felly ef yw Gronw Pebr.[[cite:g69-wcd-gronwy]]",
     "## Arglwydd Penllyn",
     "Ef oedd arglwydd Penllyn, y wlad o gwmpas y Bala, lle bu bryn ger Llyn Tegid unwaith yn dwyn ei enw, ac mae’r stori’n mynd ag ef tua’r gorllewin at afon Cynfal yn Ardudwy. Yno, ar lan yr afon, gosodwyd baddon â tho arno, fel y disgrifiodd Lleu ei hun, tra gorweddai Gronw mewn cynllwyn ar Fryn Cyfergyr. Wedi taflu’r waywffon, aeth gyda Blodeuwedd i’r llys a meddiannu Ardudwy, fel bod Ardudwy a Phenllyn ill dwy dan ei lywodraeth, nes i Leu gael ei adfer a’i ladd yntau.[[cite:g69-guest-math,g69-wcd-gronwy]]",
 ])

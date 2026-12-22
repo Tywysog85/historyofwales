@@ -267,6 +267,8 @@ LONG["tombs-of-dyffryn-ardudwy-and-llanfair"] = _page([
      "-> place-harlech.html | Castell Harlech"),
     ("-> town-dyffryn-ardudwy.html | Dyffryn Ardudwy",
      "-> town-dyffryn-ardudwy.html | Dyffryn Ardudwy"),
+    ("-> place-carneddau-hengwm-and-the-circles-of-ardudwy.html | Carneddau Hengwm and the Stone Circles of Ardudwy",
+     "-> place-carneddau-hengwm-and-the-circles-of-ardudwy.html | Carneddau Hengwm a Chylchoedd Cerrig Ardudwy"),
     ("-> town-harlech.html | Harlech",
      "-> town-harlech.html | Harlech"),
     ("-> town-barmouth.html | Barmouth",

@@ -309,6 +309,10 @@ RECORDS = [
     (1858, 1950, "Wills after 1858", "Ewyllysiau ar ôl 1858",
      "Through the government’s probate search.", "Drwy chwiliad profiant y llywodraeth.",
      "https://probatesearch.service.gov.uk/"),
+    (1923, 1924, "The women’s peace petition", "Deiseb heddwch y menywod",
+     "390,296 women in Wales signed it, each with her name and address; searchable by name, address, county and ward.",
+     "Llofnododd 390,296 o fenywod yng Nghymru hi, pob un â’i henw a’i chyfeiriad; i’w chwilio fesul enw, cyfeiriad, sir a ward.",
+     "https://peacepetition.library.wales/"),   # review list 4, no. 44: the guide names it, the year finder now lists it too
     (1939, 1939, "The 1939 Register", "Cofrestr 1939",
      "Taken on 29 September 1939, weeks after the war began, in place of a census: every civilian in England and Wales, used for identity cards and rationing. Index free on FamilySearch.",
      "Fe’i cymerwyd ar 29 Medi 1939, wythnosau ar ôl dechrau’r rhyfel, yn lle cyfrifiad: pob sifiliad yng Nghymru a Lloegr, i drefnu cardiau adnabod a dogni. Mynegai am ddim ar FamilySearch.",
@@ -412,8 +416,8 @@ def page():
         f'<a href="{u}" rel="noopener" target="_blank"><b>{bi(t, tc)}</b><span>{bi(x, xc)}</span></a></li>'
         for a, b, t, tc, x, xc, u in RECORDS)
     finder = (f'<div class="fh-find" id="fh-find"><label for="fh-year" class="fh-q">{bi("When did your ancestor live?", "Pryd roedd eich hynafiad yn byw?")}</label>'
-              f'<div class="fh-slide"><input type="range" id="fh-year" min="1100" max="1950" step="1" value="1850" aria-describedby="fh-count">'
-              f'<input type="number" id="fh-out" class="fh-num" min="1100" max="1950" step="1" value="1850" inputmode="numeric" aria-label="Type an exact year‖Teipiwch union flwyddyn"></div>'
+              f'<div class="fh-slide"><input type="range" id="fh-year" min="300" max="1950" step="1" value="1850" aria-describedby="fh-count">'
+              f'<input type="number" id="fh-out" class="fh-num" min="300" max="1950" step="1" value="1850" inputmode="numeric" aria-label="Type an exact year‖Teipiwch union flwyddyn"></div>'
               f'<p class="fh-count" id="fh-count" aria-live="polite">{bi("Every kind of record is listed below. Move the slider or type a year to see which cover it.", "Mae pob math o gofnod wedi’i restru isod. Symudwch y llithrydd neu teipiwch flwyddyn i weld pa rai sy’n ei chwmpasu.")}</p>'
               f'<ul class="fh-recs" id="fh-recs">{recs}</ul>'
               f'<p class="fh-near-h" id="fh-near-h" hidden>{bi("Close to that year, but not covering it:", "Yn agos at y flwyddyn honno, ond heb ei chwmpasu:")}</p>'
@@ -460,8 +464,8 @@ if(y>=a&&y<=b&&(!ev||(y-a)%ev===0)){A.appendChild(x);n++}else if(y>=a-10&&y<=b+1
 nh.hidden=!m;
 c.textContent=n?(cy()?n+" math o gofnod sy’n cwmpasu "+y+":":n+(n===1?" kind of record covers ":" kinds of record cover ")+y+":"):(cy()?"Does dim un math o gofnod yn cwmpasu "+y+(m?". Dyma rai sy’n agos:":". Rhowch gynnig ar flwyddyn ddiweddarach."):"No kind of record covers "+y+(m?". These are close:":". Try a later year."))}
 function fromR(){o.value=r.value;show(+r.value)}
-function fromO(){var y=parseInt(o.value,10);if(isNaN(y)||y<1100||y>1950)return;r.value=y;show(y)}
-r.addEventListener("input",fromR);o.addEventListener("input",fromO);o.addEventListener("change",function(){var y=parseInt(o.value,10);if(isNaN(y))y=1850;y=Math.max(1100,Math.min(1950,y));o.value=y;r.value=y;show(y)});fromR()})()</script>
+function fromO(){var y=parseInt(o.value,10);if(isNaN(y)||y<300||y>1950)return;r.value=y;show(y)}
+r.addEventListener("input",fromR);o.addEventListener("input",fromO);o.addEventListener("change",function(){var y=parseInt(o.value,10);if(isNaN(y))y=1850;y=Math.max(300,Math.min(1950,y));o.value=y;r.value=y;show(y)});fromR()})()</script>
 """
 
 

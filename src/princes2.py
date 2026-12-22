@@ -20,7 +20,7 @@ LONG["gruffudd-ap-llywelyn"] = (
   "|| Court | Rhuddlan",
   "|| Died | 5 August 1063",
   "## The slow starter",
-  "Gruffudd was the son of Llywelyn ap Seisyll, who had ruled Gwynedd and Deheubarth in years the chronicle remembers for their plenty, and of Angharad, the daughter of the great king Maredudd ab Owain. Walter Map, a writer from the border in the next century, says that as a young man Gruffudd sat idle by the fire, until one New Year’s Eve he heard a cook say that a piece of meat kept rising to the top of the pot however often it was pushed down. Gruffudd took it as a sign that he too would rise, and from that night he was never idle again.",
+  "Gruffudd was the son of Llywelyn ap Seisyll, who had ruled Gwynedd and Deheubarth in years the chronicle remembers for their plenty, and of Angharad, the daughter of the great king Maredudd ab Owain. Walter Map, a writer from the border in the next century, says that as a young man Gruffudd sat idle by the fire, until one New Year’s Eve changed him for good, as told below.",
   "## Rhyd-y-groes",
   "In 1039 Gruffudd became king of Gwynedd and Powys. In the same year he met the Mercians at Rhyd-y-groes, a ford on the Severn near Welshpool, and destroyed their army. Edwin, the brother of Earl Leofric of Mercia, fell in the battle. For the next quarter of a century no English army could stand against him.[[cite:dwb-gruffudd-ap-llywelyn,brut-jones]]",
   "## King of all Wales",
@@ -32,7 +32,7 @@ LONG["gruffudd-ap-llywelyn"] = (
   "The Chronicle of the Princes gave him the most famous farewell in its pages. Gruffudd ap Llywelyn, it says, the head and shield and defender of the Britons, fell; the man who had been until then unbeaten, who had won countless spoils and victories, and who had been rich in gold and silver and jewels and purple robes.[[cite:dwb-gruffudd-ap-llywelyn,brut-jones]]",
   "> The head and shield and defender of the Britons. | Brut y Tywysogion, 1063",
   "## What he left",
-  "No king ever again ruled all of Wales. Three years after Gruffudd’s death Harold himself fell at Hastings, and the Normans came. But Gruffudd had shown what Wales could be: one land under one king, strong enough to stand against England. His half-brother Bleddyn ap Cynfyn founded the royal house of Powys, and his daughter Nest was the grandmother of Nest ferch Rhys, the princess of Deheubarth."],
+  "No king ever again ruled all of Wales. Three years after Gruffudd’s death Harold himself fell at Hastings, and the Normans came. But Gruffudd had shown what Wales could be: one land under one king, strong enough to stand against England. His half-brother Bleddyn ap Cynfyn founded the royal house of Powys, and his granddaughter Nest, the daughter of his own daughter Nest, married Bernard de Neufmarché, the conqueror of Brycheiniog."],
  ["Gruffudd ap Llywelyn yw’r unig frenin yn holl hanes Cymru a reolodd y cyfan ohoni. O 1055 hyd ei farw yn 1063 atebai pob teyrnas yng Nghymru, Gwynedd, Powys, Deheubarth, Morgannwg a Gwent, iddo ef. Trechodd y Saeson mewn brwydr ar ôl brwydr, gwthiodd ei ffin i’r dwyrain y tu hwnt i Ddyfrdwy a Gwy, a gwnaeth i frenhinoedd Lloegr ddelio ag ef fel un cydradd. Galwodd Brut y Tywysogion ef yn ben a tharian ac amddiffynnwr y Brytaniaid.",
   "|| Ganwyd | tua 1010",
   "|| Tad | Llywelyn ap Seisyll, brenin Gwynedd a Deheubarth",
@@ -44,7 +44,7 @@ LONG["gruffudd-ap-llywelyn"] = (
   "|| Llys | Rhuddlan",
   "|| Bu farw | 5 Awst 1063",
   "## Y dechreuwr araf",
-  "Mab Llywelyn ap Seisyll oedd Gruffudd, a fu’n rheoli Gwynedd a Deheubarth mewn blynyddoedd a gofia’r cronicl am eu llawnder, ac Angharad, merch y brenin mawr Maredudd ab Owain. Mae Walter Map, awdur o’r gororau yn y ganrif wedyn, yn adrodd bod Gruffudd yn ddyn ifanc yn eistedd yn segur wrth y tân, nes iddo glywed cogydd un Nos Galan yn dweud bod darn o gig yn codi i ben y crochan o hyd, waeth faint o weithiau y’i gwthid i lawr. Cymerodd Gruffudd hynny’n arwydd y codai yntau hefyd, ac o’r noson honno ni fu’n segur byth wedyn.",
+  "Mab Llywelyn ap Seisyll oedd Gruffudd, a fu’n rheoli Gwynedd a Deheubarth mewn blynyddoedd a gofia’r cronicl am eu llawnder, ac Angharad, merch y brenin mawr Maredudd ab Owain. Mae Walter Map, awdur o’r gororau yn y ganrif wedyn, yn adrodd bod Gruffudd yn ddyn ifanc yn eistedd yn segur wrth y tân, nes i un Nos Galan ei newid am byth, fel y gwelir isod.",
   "## Rhyd-y-groes",
   "Yn 1039 daeth Gruffudd yn frenin Gwynedd a Phowys. Yn yr un flwyddyn cyfarfu â’r Mersiaid yn Rhyd-y-groes, rhyd ar afon Hafren ger y Trallwng, a dinistrio’u byddin. Syrthiodd Edwin, brawd Iarll Leofric o Fersia, yn y frwydr. Am y chwarter canrif nesaf ni allai’r un fyddin Seisnig sefyll yn ei erbyn.[[cite:dwb-gruffudd-ap-llywelyn,brut-jones]]",
   "## Brenin Cymru gyfan",
@@ -56,7 +56,7 @@ LONG["gruffudd-ap-llywelyn"] = (
   "Rhoddodd Brut y Tywysogion iddo’r ffarwél enwocaf yn ei dudalennau. Syrthiodd Gruffudd ap Llywelyn, medd y Brut, pen a tharian ac amddiffynnwr y Brytaniaid; y gŵr a fu hyd hynny heb ei orchfygu, a enillodd ysbail a buddugoliaethau dirifedi, ac a fu’n gyfoethog mewn aur ac arian a gemau a gwisgoedd porffor.[[cite:dwb-gruffudd-ap-llywelyn,brut-jones]]",
   "> Pen a tharian ac amddiffynnwr y Brytaniaid. | Brut y Tywysogion, 1063",
   "## Yr hyn a adawodd",
-  "Ni reolodd yr un brenin Gymru gyfan byth wedyn. Dair blynedd wedi marw Gruffudd syrthiodd Harold ei hun yn Hastings, a daeth y Normaniaid. Ond roedd Gruffudd wedi dangos beth allai Cymru fod: un wlad dan un brenin, yn ddigon cryf i sefyll yn erbyn Lloegr. Sefydlodd ei hanner brawd Bleddyn ap Cynfyn dŷ brenhinol Powys, ac roedd ei ferch Nest yn nain i Nest ferch Rhys, tywysoges Deheubarth."])
+  "Ni reolodd yr un brenin Gymru gyfan byth wedyn. Dair blynedd wedi marw Gruffudd syrthiodd Harold ei hun yn Hastings, a daeth y Normaniaid. Ond roedd Gruffudd wedi dangos beth allai Cymru fod: un wlad dan un brenin, yn ddigon cryf i sefyll yn erbyn Lloegr. Sefydlodd ei hanner brawd Bleddyn ap Cynfyn dŷ brenhinol Powys, a phriododd ei wyres Nest, merch ei ferch Nest, â Bernard de Neufmarché, gorchfygwr Brycheiniog."])
 
 LONG["gruffudd-ap-cynan"] = (
  ["Gruffudd ap Cynan was born in exile in Ireland, won his kingdom at Mynydd Carn, spent years in a Norman prison, escaped, and came home to drive the Normans out of Gwynedd. He ruled it for almost forty years and left it strong, at peace and full of new churches. He is the only medieval king of Wales whose life was written as a book of its own, and he was the father of Owain Gwynedd and of Gwenllian, the heroine of Kidwelly.",

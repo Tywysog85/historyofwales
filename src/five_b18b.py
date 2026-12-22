@@ -225,13 +225,13 @@ ADD["person:iestyn"] = dict(
         "almost in the middle of the headland between Beaumaris Roads and the Irish Sea, with wide views over the Menai "
         "Strait to the south and the open sea to the north. Its name, Samuel Lewis wrote, comes from its church of St "
         "Iestyn, son of Geraint.[[cite:f18b-lewis-llaniestyn-mon]]",
-        "The church, Lewis records, was granted in 1243 by Prince Llywelyn to the priory he had lately founded at "
+        "The church, Lewis records, was granted by Prince Llywelyn to the friary he had founded at "
         "Llan-faes, and it belonged to that house until the Dissolution. The building that stands today is mostly of the "
         "fifteenth century, one of the plainest churches on the island, a single nave and nothing more. But it holds two "
         "treasures: Iestyn’s carved slab, and a remarkable font, probably of the twelfth "
         "century.[[cite:f18b-lewis-llaniestyn-mon]]",
         "## The Slab Through Antiquaries’ Eyes",
-        "Lewis saw the slab where it stands now, set upright in the wall to keep it safe. He describes the saint in a "
+        "Lewis describes the saint in a "
         "priest’s vestments, a staff in his right hand and an open scroll in his left, with a broad girdle round his "
         "waist, from which hangs a cord and tassel like those worn by the Franciscans. He thought few monumental figures "
         "in Wales were of greater worth to the student of the past.[[cite:f18b-lewis-llaniestyn-mon]]",
@@ -264,12 +264,12 @@ ADD["person:iestyn"] = dict(
         "Môn. Yn 1841 plwyf bach o 275 o bobl ydoedd, tair milltir a hanner o Fiwmares, bron yng nghanol y penrhyn rhwng "
         "Angorfa Biwmares a Môr Iwerddon, gyda golygfeydd eang dros Afon Menai i’r de a’r môr agored i’r gogledd. Daw ei "
         "enw, ysgrifennodd Samuel Lewis, o’i eglwys i Sant Iestyn, mab Geraint.[[cite:f18b-lewis-llaniestyn-mon]]",
-        "Rhoddwyd yr eglwys, medd Lewis, yn 1243 gan y Tywysog Llywelyn i’r priordy yr oedd newydd ei sefydlu yn "
+        "Rhoddwyd yr eglwys, medd Lewis, gan y Tywysog Llywelyn i’r brodordy a sefydlodd yn "
         "Llan-faes, ac roedd yn eiddo i’r tŷ hwnnw hyd y Diddymu. O’r bymthegfed ganrif yw’r rhan fwyaf o’r adeilad sy’n "
         "sefyll heddiw, un o eglwysi plaenaf yr ynys, un corff a dim mwy. Ond mae dau drysor ynddi: llech gerfiedig "
         "Iestyn, a bedyddfaen hynod, o’r ddeuddegfed ganrif mae’n debyg.[[cite:f18b-lewis-llaniestyn-mon]]",
         "## Y Llech yng Ngolwg yr Hynafiaethwyr",
-        "Gwelodd Lewis y llech lle mae’n sefyll heddiw, wedi’i gosod ar ei sefyll yn y wal i’w chadw’n ddiogel. Mae’n "
+        "Mae Lewis yn "
         "disgrifio’r sant mewn gwisg offeiriad, ffon yn ei law dde a sgrôl agored yn ei law chwith, gyda gwregys llydan am "
         "ei ganol, a chortyn a thasel yn hongian ohono fel y rhai a wisgai’r Ffransisiaid. Credai mai ychydig o ddelwau "
         "coffa yng Nghymru oedd o fwy o werth i fyfyriwr y gorffennol.[[cite:f18b-lewis-llaniestyn-mon]]",

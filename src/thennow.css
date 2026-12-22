@@ -52,3 +52,7 @@
   .thn.on .thn-handle::after { width: 2.6rem; height: 2.6rem; line-height: 2.6rem; font-size: 1rem }
   .thn-list { gap: 2.4rem }
 }
+
+/* without the script the pairs sit side by side: no drag help and no kind buttons that would do nothing (review list 6, no. 124) */
+html:not(.thn-js) .thn-chips, html:not(.thn-js) .thn-howto { display: none }
+.thn-howto { margin: 0 0 .8rem; color: var(--muted) }

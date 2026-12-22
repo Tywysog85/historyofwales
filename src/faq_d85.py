@@ -326,9 +326,9 @@ FAQ = {
     ],
     "person-james-of-st-george.html": [
         ("Who was James of St George?",
-         "Master James of St George was the master builder of the great castles of north Wales: Conwy, Caernarfon, Harlech and Beaumaris. UNESCO calls him ‘the greatest military architect of the age’. He was born about 1235 in Savoy, high in the Alps.",
+         "Master James of St George was the master builder of the great castles of north Wales: Conwy, Caernarfon, Harlech and Beaumaris. UNESCO calls him ‘the greatest military engineer of his time’. He was born about 1235 in Savoy, high in the Alps.",
          "Pwy oedd James o St George?",
-         "Meistr James o St George oedd prif adeiladydd cestyll mawr gogledd Cymru: Conwy, Caernarfon, Harlech a Biwmares. Mae UNESCO yn ei alw’r pensaer milwrol mwyaf yn ei oes. Fe’i ganed tua 1235 yn Safwy, yn uchel yn yr Alpau."),
+         "Meistr James o St George oedd prif adeiladydd cestyll mawr gogledd Cymru: Conwy, Caernarfon, Harlech a Biwmares. Mae UNESCO yn ei alw’r peiriannydd milwrol mwyaf yn ei oes. Fe’i ganed tua 1235 yn Safwy, yn uchel yn yr Alpau."),
         ("Where did the name St George come from?",
          "He took his name from the castle of St Georges-d’Espéranche, between Lyon and Grenoble, which he had built for the Counts of Savoy. Wales knows him by the name of his own work.",
          "O ble daeth yr enw St George?",
