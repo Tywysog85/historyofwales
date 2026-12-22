@@ -1174,8 +1174,6 @@ cy/erthyglau/yr-ymryson-am-yr-orsedd-wedi-arthur	6618	26	0	0	0	240	10	1
 cy/lleoedd/aber-castle-mound	4576	24	0	0	10	343	10	1
 cy/lleoedd/aberconwy-abbey	8891	39	0	0	10	543	9	1
 cy/lleoedd/aberconwy-house	9123	36	0	0	9	488	10	1
-cy/lleoedd/aberdulais-tin-works	6696	27	1	0	6	402	9	1
-cy/lleoedd/aberdyfi-castle	8222	26	0	0	10	454	9	1
 cy/lleoedd/aberdulais-tin-works	4076	22	1	0	6	263	9	1
 cy/lleoedd/aberdyfi-castle	8503	31	0	0	10	454	9	1
 cy/lleoedd/aberedw-castle	5395	22	0	0	9	316	9	1
@@ -1428,8 +1426,6 @@ cy/lleoedd/garn-fadryn	5113	34	0	0	7	217	9	1
 cy/lleoedd/garn-gilfach-pencaer	6523	33	0	0	6	322	9	1
 cy/lleoedd/garn-goch	5135	32	0	0	7	215	10	1
 cy/lleoedd/garthcelyn	6580	37	1	0	10	297	10	1
-cy/lleoedd/glyndyfrdwy	7253	30	0	0	9	420	10	1
-cy/lleoedd/golden-grove	5536	32	0	0	4	287	12	1
 cy/lleoedd/glyndyfrdwy	7514	35	0	0	9	420	10	1
 cy/lleoedd/golden-grove	3518	30	0	0	4	137	12	1
 cy/lleoedd/gors-fawr-stone-circle	6366	27	0	0	7	359	9	1
@@ -1465,9 +1461,6 @@ cy/lleoedd/lavernock	6615	32	0	0	6	380	11	1
 cy/lleoedd/library	10807	51	0	0	6	626	15	1
 cy/lleoedd/llan-faes	8783	34	0	0	10	401	9	1
 cy/lleoedd/llanbadarn	4946	38	0	0	7	202	16	1
-cy/lleoedd/llanbedr-mynydd	4985	31	0	0	7	242	13	1
-cy/lleoedd/llanbedrgoch	6807	30	0	0	7	277	11	1
-cy/lleoedd/llancaiach-fawr	6461	27	1	0	4	300	10	1
 cy/lleoedd/llanbedr-mynydd	5266	36	0	0	7	242	13	1
 cy/lleoedd/llanbedrgoch	7086	35	0	0	7	277	11	1
 cy/lleoedd/llancaiach-fawr	4566	25	1	0	4	235	10	1
@@ -2314,7 +2307,6 @@ cy/pobl/ann-griffiths	6502	41	1	0	5	287	29	1
 cy/pobl/annie-hughes-griffiths	3724	22	0	0	1	191	17	1
 cy/pobl/anthony-hopkins	4372	21	2	0	1	260	24	1
 cy/pobl/arafon	4338	24	0	0	3	251	20	1
-cy/pobl/arawn	6578	39	0	0	5	187	71	1
 cy/pobl/arawn	4364	38	0	0	5	99	72	1
 cy/pobl/arianell	3812	14	1	0	1	174	10	1
 cy/pobl/arianrhod	4365	33	0	0	5	105	70	1
@@ -2526,9 +2518,8 @@ cy/pobl/donna-lewis	6091	32	2	0	5	388	12	1
 cy/pobl/duffy	3744	22	0	0	1	203	25	1
 cy/pobl/dunod-fawr	5477	25	0	0	7	191	48	1
 cy/pobl/dunwyd	2862	17	1	0	1	112	13	1
-cy/pobl/dwynwen	6837	25	1	0	4	298	26	1
-cy/pobl/duran-ap-arthur	6668	35	0	0	9	215	74	1
 cy/pobl/dwynwen	3836	21	1	0	4	129	25	1
+cy/pobl/duran-ap-arthur	6668	35	0	0	9	215	74	1
 cy/pobl/dyfan	5692	30	2	0	7	260	9	1
 cy/pobl/dyfnog	2994	19	1	0	1	84	10	1
 cy/pobl/dyfnwal-hen	6185	30	0	0	7	275	46	1
@@ -2618,7 +2609,6 @@ cy/pobl/geraint-fab-erbin	7189	39	0	0	5	146	150	1
 cy/pobl/geraint-h-jenkins	4765	24	3	0	5	305	14	1
 cy/pobl/geraint-thomas	4175	26	0	0	1	232	28	1
 cy/pobl/gerald-davies	6179	32	1	0	1	489	16	1
-cy/pobl/gerallt-gymro	6277	60	3	0	10	39	79	1
 cy/pobl/gerallt-gymro	6132	59	3	0	10	39	78	1
 cy/pobl/gildas	7188	62	0	0	6	129	109	1
 cy/pobl/gilfaethwy	3790	35	0	0	5	60	70	1
@@ -2652,9 +2642,6 @@ cy/pobl/gruffudd-young	6923	33	1	0	6	369	19	1
 cy/pobl/gruffydd-robert	2954	25	0	0	4	96	16	1
 cy/pobl/guto-r-glyn	5024	29	1	0	3	192	29	1
 cy/pobl/gutun-owain	4601	32	0	0	3	138	38	1
-cy/pobl/gwalchmai	7344	41	0	0	5	205	77	1
-cy/pobl/gwalchmai-ap-meilyr	7663	27	3	0	8	378	19	1
-cy/pobl/gwallog	4450	30	0	0	7	144	59	1
 cy/pobl/gwalchmai	7641	41	0	0	5	205	87	1
 cy/pobl/gwalchmai-ap-meilyr	6508	27	3	0	8	331	19	1
 cy/pobl/gwallog	4488	30	0	0	7	144	60	1
@@ -2685,7 +2672,6 @@ cy/pobl/gwrthefyr	4334	26	1	0	4	190	27	1
 cy/pobl/gwrtheyrn	7087	40	0	0	4	328	25	1
 cy/pobl/gwyar	6779	36	0	0	9	223	75	1
 cy/pobl/gwyddalus	3402	19	0	0	1	135	9	1
-cy/pobl/gwyddelan	6829	21	0	0	1	292	12	1
 cy/pobl/gwyddelan	3984	16	0	0	1	156	11	1
 cy/pobl/gwyddfarch	5249	37	0	0	1	181	14	1
 cy/pobl/gwyddno-garanhir	5984	36	0	0	5	154	78	1
@@ -2693,7 +2679,6 @@ cy/pobl/gwyddyn	2609	18	0	0	1	93	10	1
 cy/pobl/gwydion	3939	37	1	0	5	51	79	1
 cy/pobl/gwydre	4613	25	1	0	13	114	72	1
 cy/pobl/gwyn-alf-williams	2757	21	1	0	1	72	16	1
-cy/pobl/gwyn-ap-nudd	6500	33	0	0	4	190	61	1
 cy/pobl/gwyn-ap-nudd	4937	29	0	0	4	121	71	1
 cy/pobl/gwyn-nicholls	7317	40	0	0	3	526	17	1
 cy/pobl/gwyn-sant	5452	28	1	0	1	179	15	1
@@ -2875,16 +2860,6 @@ cy/pobl/llygadrudd-emys	7375	37	0	0	8	240	74	1
 cy/pobl/llyr-merini	3544	17	3	0	1	204	7	1
 cy/pobl/llywarch-hen	5458	34	0	0	4	149	61	1
 cy/pobl/llywel	3587	17	1	0	1	163	14	1
-cy/pobl/llywelyn-ap-gruffudd	15235	68	3	0	8	537	134	1
-cy/pobl/llywelyn-ap-gruffudd-fychan	10096	30	0	0	5	523	17	1
-cy/pobl/llywelyn-ap-seisyll	4881	32	0	0	3	129	55	1
-cy/pobl/llywelyn-bren	9146	38	1	0	6	465	26	1
-cy/pobl/llywelyn-fawr	13455	62	1	0	7	486	122	1
-cy/pobl/llywelyn-ap-gruffudd	15023	67	3	0	8	537	132	1
-cy/pobl/llywelyn-ap-gruffudd-fychan	10096	30	0	0	5	523	17	1
-cy/pobl/llywelyn-ap-seisyll	4881	32	0	0	3	129	55	1
-cy/pobl/llywelyn-bren	9146	38	1	0	6	465	26	1
-cy/pobl/llywelyn-fawr	13401	62	1	0	7	486	119	1
 cy/pobl/llywelyn-ap-gruffudd	15045	67	3	0	8	537	133	1
 cy/pobl/llywelyn-ap-gruffudd-fychan	10096	30	0	0	5	523	17	1
 cy/pobl/llywelyn-ap-seisyll	4881	32	0	0	3	129	55	1
@@ -2898,8 +2873,6 @@ cy/pobl/lucy-thomas	6100	26	0	0	3	339	19	1
 cy/pobl/luke-evans	5167	22	0	0	1	309	26	1
 cy/pobl/luned	7093	38	0	0	4	234	71	1
 cy/pobl/lynette-roberts	5160	36	0	0	6	239	17	1
-cy/pobl/lynn-davies	3088	21	0	0	1	96	29	1
-cy/pobl/mabon	7219	46	0	0	4	181	135	1
 cy/pobl/lynn-davies	3130	20	0	0	1	102	29	1
 cy/pobl/mabon	5648	44	0	0	4	117	135	1
 cy/pobl/maches	3839	16	2	0	1	222	10	1
@@ -2950,10 +2923,6 @@ cy/pobl/meic-stephens	5640	26	0	0	5	354	14	1
 cy/pobl/meic-stevens	3680	19	0	0	1	273	15	1
 cy/pobl/meilyr-brydydd	7221	33	0	0	5	333	28	1
 cy/pobl/meirion	3698	15	1	0	1	187	13	1
-cy/pobl/melangell	4022	27	0	0	3	132	26	1
-cy/pobl/menw	4444	25	0	0	13	98	62	1
-cy/pobl/melangell	6639	28	1	0	3	291	26	1
-cy/pobl/menw	4873	26	0	0	13	119	62	1
 cy/pobl/melangell	4044	27	0	0	3	135	26	1
 cy/pobl/menw	5134	26	0	0	13	119	72	1
 cy/pobl/mered	3348	25	0	0	1	118	16	1
@@ -2968,8 +2937,6 @@ cy/pobl/michael-d-jones	8359	31	1	0	8	495	27	1
 cy/pobl/michael-moritz	3927	19	0	0	1	239	16	1
 cy/pobl/michael-sheen	7515	26	0	0	1	406	26	1
 cy/pobl/mike-peters	7194	22	0	0	1	512	16	1
-cy/pobl/mor	2967	17	0	0	1	96	5	1
-cy/pobl/mordaf-hael	6520	25	0	0	7	243	49	1
 cy/pobl/mor	2980	18	0	0	1	99	5	1
 cy/pobl/mordaf-hael	6558	25	0	0	7	243	50	1
 cy/pobl/mordeyrn	3135	17	2	0	1	108	6	1
@@ -3004,16 +2971,12 @@ cy/pobl/owain-ap-beli	5953	32	0	0	7	281	46	1
 cy/pobl/owain-ap-cadwgan	12611	36	0	0	6	632	15	1
 cy/pobl/owain-ap-hywel	10217	30	0	0	7	379	53	1
 cy/pobl/owain-cyfeiliog	8441	41	1	0	10	317	71	1
-cy/pobl/owain-foel	5836	32	0	0	2	216	47	1
-cy/pobl/owain-ddantgwyn	6434	25	0	0	9	344	12	1
 cy/pobl/owain-foel	5886	32	0	0	2	216	48	1
+cy/pobl/owain-ddantgwyn	6434	25	0	0	9	344	12	1
 cy/pobl/owain-glyndwr	9614	69	0	0	6	269	82	1
 cy/pobl/owain-gwynedd	5935	56	1	0	10	12	101	1
 cy/pobl/owain-lawgoch	6867	42	1	0	9	209	67	1
 cy/pobl/owain-myfyr	6031	32	1	0	3	229	23	1
-cy/pobl/owain-tudur	5693	28	1	0	4	216	27	1
-cy/pobl/pabo-post-prydain	4562	30	0	0	4	118	45	1
-cy/pobl/padarn	4572	34	0	0	5	133	39	1
 cy/pobl/owain-tudur	5666	28	1	0	4	212	27	1
 cy/pobl/pabo-post-prydain	4598	30	0	0	4	118	46	1
 cy/pobl/padarn	4677	34	0	0	5	139	39	1
@@ -3035,7 +2998,6 @@ cy/pobl/peredur	7821	44	0	0	4	180	144	1
 cy/pobl/peris	6043	29	2	0	1	195	13	1
 cy/pobl/peter-williams	4897	22	0	0	3	220	17	1
 cy/pobl/peulan	3325	15	0	0	1	133	13	1
-cy/pobl/peulin	5625	27	3	0	1	202	13	1
 cy/pobl/peulin	5844	29	3	0	1	211	14	1
 cy/pobl/phil-bennett	7290	34	0	0	1	547	25	1
 cy/pobl/phil-campbell	4573	20	0	0	1	265	16	1
@@ -3105,8 +3067,6 @@ cy/pobl/roger-williams	3793	21	0	0	4	145	16	1
 cy/pobl/ron-davies	4229	26	0	0	1	272	19	1
 cy/pobl/ross-lovegrove	3807	20	0	0	1	235	16	1
 cy/pobl/rowan-williams	3632	23	0	0	1	275	16	1
-cy/pobl/rowland-jones	5819	24	1	0	7	310	20	1
-cy/pobl/rowland-laugharne	4142	30	0	0	6	177	21	1
 cy/pobl/rowland-jones	3639	19	1	0	7	175	20	1
 cy/pobl/rowland-laugharne	4260	31	0	0	6	177	22	1
 cy/pobl/roy-jenkins	2868	23	0	0	1	112	16	1
@@ -3182,7 +3142,6 @@ cy/pobl/tegid	5158	34	0	0	5	132	76	1
 cy/pobl/tegiwg	3443	16	1	0	1	119	12	1
 cy/pobl/tegla	5166	29	1	0	1	132	14	1
 cy/pobl/tegwyn	2975	17	3	0	1	129	14	1
-cy/pobl/teilo	7834	44	0	0	6	264	44	1
 cy/pobl/teilo	6681	47	0	0	6	201	47	1
 cy/pobl/tenoi	7102	21	2	0	1	342	13	1
 cy/pobl/terry-matthews	7140	26	1	0	1	506	17	1
@@ -3234,7 +3193,6 @@ cy/pobl/tyrnog	5662	26	0	0	1	166	9	1
 cy/pobl/tysilio	6457	43	0	0	3	192	29	1
 cy/pobl/tysul	3729	23	0	0	3	143	17	1
 cy/pobl/ufelwy	5911	25	1	0	1	208	13	1
-cy/pobl/urien-rheged	7564	42	1	0	13	240	116	1
 cy/pobl/urien-rheged	6185	37	1	0	13	142	127	1
 cy/pobl/ursula	5486	26	1	0	1	194	11	1
 cy/pobl/usyllt	5525	22	1	0	1	241	9	1
@@ -3970,7 +3928,6 @@ cy/trefi/newcastle-emlyn	4005	30	0	0	4	163	17	1
 cy/trefi/newport	6353	39	0	0	4	299	27	1
 cy/trefi/newport-pembrokeshire	6719	34	0	0	4	319	19	1
 cy/trefi/newtown	3796	33	0	0	4	157	20	1
-cy/trefi/neyland	4956	24	0	0	4	250	16	1
 cy/trefi/neyland	2583	24	0	0	4	82	13	1
 cy/trefi/ogmore-by-sea	3372	24	0	0	4	157	14	1
 cy/trefi/overton-on-dee	6337	25	0	0	4	391	14	1
@@ -5801,7 +5758,6 @@ en/people/ann-griffiths	6670	41	1	0	5	287	29	1
 en/people/annie-hughes-griffiths	3871	22	0	0	1	191	17	1
 en/people/anthony-hopkins	4406	21	2	0	1	260	24	1
 en/people/arafon	4572	24	0	0	3	251	20	1
-en/people/arawn	7183	39	0	0	5	187	71	1
 en/people/arawn	4696	38	0	0	5	99	72	1
 en/people/arianell	4191	14	1	0	1	174	10	1
 en/people/arianrhod	4748	33	0	0	5	105	70	1
@@ -6013,9 +5969,8 @@ en/people/donna-lewis	6196	32	2	0	5	388	12	1
 en/people/duffy	3817	22	0	0	1	203	25	1
 en/people/dunod-fawr	5890	25	0	0	7	191	48	1
 en/people/dunwyd	3070	17	1	0	1	112	13	1
-en/people/dwynwen	7289	25	1	0	4	298	26	1
-en/people/duran-ap-arthur	7217	35	0	0	9	215	74	1
 en/people/dwynwen	4026	21	1	0	4	129	25	1
+en/people/duran-ap-arthur	7217	35	0	0	9	215	74	1
 en/people/dyfan	6901	30	2	0	7	260	9	1
 en/people/dyfnog	3149	19	1	0	1	84	10	1
 en/people/dyfnwal-hen	6803	30	0	0	7	275	46	1
@@ -6105,7 +6060,6 @@ en/people/geraint-fab-erbin	7579	39	0	0	5	146	150	1
 en/people/geraint-h-jenkins	5027	24	3	0	5	305	14	1
 en/people/geraint-thomas	4096	26	0	0	1	232	28	1
 en/people/gerald-davies	6323	32	1	0	1	489	16	1
-en/people/gerallt-gymro	6815	60	3	0	10	39	79	1
 en/people/gerallt-gymro	6651	59	3	0	10	39	78	1
 en/people/gildas	7718	62	0	0	6	129	109	1
 en/people/gilfaethwy	4055	35	0	0	5	60	70	1
@@ -6139,9 +6093,6 @@ en/people/gruffudd-young	7496	33	1	0	6	369	19	1
 en/people/gruffydd-robert	3122	25	0	0	4	96	16	1
 en/people/guto-r-glyn	5627	29	1	0	3	192	29	1
 en/people/gutun-owain	5156	32	0	0	3	138	38	1
-en/people/gwalchmai	7676	41	0	0	5	205	77	1
-en/people/gwalchmai-ap-meilyr	8441	27	3	0	8	378	19	1
-en/people/gwallog	4879	30	0	0	7	144	59	1
 en/people/gwalchmai	8015	41	0	0	5	205	87	1
 en/people/gwalchmai-ap-meilyr	7155	27	3	0	8	331	19	1
 en/people/gwallog	4918	30	0	0	7	144	60	1
@@ -6172,7 +6123,6 @@ en/people/gwrthefyr	4609	26	1	0	4	190	27	1
 en/people/gwrtheyrn	7511	40	0	0	4	328	25	1
 en/people/gwyar	7389	36	0	0	9	223	75	1
 en/people/gwyddalus	3584	19	0	0	1	135	9	1
-en/people/gwyddelan	7269	21	0	0	1	292	12	1
 en/people/gwyddelan	4233	16	0	0	1	156	11	1
 en/people/gwyddfarch	5770	37	0	0	1	181	14	1
 en/people/gwyddno-garanhir	6412	36	0	0	5	154	78	1
@@ -6180,7 +6130,6 @@ en/people/gwyddyn	2819	18	0	0	1	93	10	1
 en/people/gwydion	4291	37	1	0	5	51	79	1
 en/people/gwydre	5010	25	1	0	13	114	72	1
 en/people/gwyn-alf-williams	2877	21	1	0	1	72	16	1
-en/people/gwyn-ap-nudd	6979	33	0	0	4	190	61	1
 en/people/gwyn-ap-nudd	5359	29	0	0	4	121	71	1
 en/people/gwyn-nicholls	7532	40	0	0	3	526	17	1
 en/people/gwyn-sant	5831	28	1	0	1	179	15	1
@@ -6362,16 +6311,6 @@ en/people/llygadrudd-emys	8140	37	0	0	8	240	74	1
 en/people/llyr-merini	3860	17	3	0	1	204	7	1
 en/people/llywarch-hen	5965	34	0	0	4	149	61	1
 en/people/llywel	3775	17	1	0	1	163	14	1
-en/people/llywelyn-ap-gruffudd	16549	68	3	0	8	537	134	1
-en/people/llywelyn-ap-gruffudd-fychan	10566	30	0	0	5	523	17	1
-en/people/llywelyn-ap-seisyll	5252	32	0	0	3	129	55	1
-en/people/llywelyn-bren	9709	38	1	0	6	465	26	1
-en/people/llywelyn-fawr	14670	62	1	0	7	486	122	1
-en/people/llywelyn-ap-gruffudd	16294	67	3	0	8	537	132	1
-en/people/llywelyn-ap-gruffudd-fychan	10566	30	0	0	5	523	17	1
-en/people/llywelyn-ap-seisyll	5252	32	0	0	3	129	55	1
-en/people/llywelyn-bren	9709	38	1	0	6	465	26	1
-en/people/llywelyn-fawr	14602	62	1	0	7	486	119	1
 en/people/llywelyn-ap-gruffudd	16322	67	3	0	8	537	133	1
 en/people/llywelyn-ap-gruffudd-fychan	10566	30	0	0	5	523	17	1
 en/people/llywelyn-ap-seisyll	5252	32	0	0	3	129	55	1
@@ -6385,8 +6324,6 @@ en/people/lucy-thomas	6447	26	0	0	3	339	19	1
 en/people/luke-evans	5268	22	0	0	1	309	26	1
 en/people/luned	7784	38	0	0	4	234	71	1
 en/people/lynette-roberts	5400	36	0	0	6	239	17	1
-en/people/lynn-davies	3176	21	0	0	1	96	29	1
-en/people/mabon	7747	46	0	0	4	181	135	1
 en/people/lynn-davies	3208	20	0	0	1	102	29	1
 en/people/mabon	6033	44	0	0	4	117	135	1
 en/people/maches	4123	16	2	0	1	222	10	1
@@ -6437,10 +6374,6 @@ en/people/meic-stephens	5853	26	0	0	5	354	14	1
 en/people/meic-stevens	3756	19	0	0	1	273	15	1
 en/people/meilyr-brydydd	7861	33	0	0	5	333	28	1
 en/people/meirion	3938	15	1	0	1	187	13	1
-en/people/melangell	4277	27	0	0	3	132	26	1
-en/people/menw	4773	25	0	0	13	98	62	1
-en/people/melangell	7204	28	1	0	3	291	26	1
-en/people/menw	5243	26	0	0	13	119	62	1
 en/people/melangell	4301	27	0	0	3	135	26	1
 en/people/menw	5533	26	0	0	13	119	72	1
 en/people/mered	3558	25	0	0	1	118	16	1
@@ -6455,8 +6388,6 @@ en/people/michael-d-jones	8784	31	1	0	8	495	27	1
 en/people/michael-moritz	3906	19	0	0	1	239	16	1
 en/people/michael-sheen	7781	26	0	0	1	406	26	1
 en/people/mike-peters	7447	22	0	0	1	512	16	1
-en/people/mor	3157	17	0	0	1	96	5	1
-en/people/mordaf-hael	7176	25	0	0	7	243	49	1
 en/people/mor	3167	18	0	0	1	99	5	1
 en/people/mordaf-hael	7215	25	0	0	7	243	50	1
 en/people/mordeyrn	3296	17	2	0	1	108	6	1
@@ -6491,16 +6422,12 @@ en/people/owain-ap-beli	6703	32	0	0	7	281	46	1
 en/people/owain-ap-cadwgan	13603	36	0	0	6	632	15	1
 en/people/owain-ap-hywel	10906	30	0	0	7	379	53	1
 en/people/owain-cyfeiliog	9077	41	1	0	10	317	71	1
-en/people/owain-foel	6757	32	0	0	2	216	47	1
-en/people/owain-ddantgwyn	6923	25	0	0	9	344	12	1
 en/people/owain-foel	6818	32	0	0	2	216	48	1
+en/people/owain-ddantgwyn	6923	25	0	0	9	344	12	1
 en/people/owain-glyndwr	10220	69	0	0	6	269	82	1
 en/people/owain-gwynedd	6250	56	1	0	10	12	101	1
 en/people/owain-lawgoch	7354	42	1	0	9	209	67	1
 en/people/owain-myfyr	6461	32	1	0	3	229	23	1
-en/people/owain-tudur	6059	28	1	0	4	216	27	1
-en/people/pabo-post-prydain	4893	30	0	0	4	118	45	1
-en/people/padarn	4840	34	0	0	5	133	39	1
 en/people/owain-tudur	6028	28	1	0	4	212	27	1
 en/people/pabo-post-prydain	4930	30	0	0	4	118	46	1
 en/people/padarn	4952	34	0	0	5	139	39	1
@@ -6522,7 +6449,6 @@ en/people/peredur	8481	44	0	0	4	180	144	1
 en/people/peris	6417	29	2	0	1	195	13	1
 en/people/peter-williams	5343	22	0	0	3	220	17	1
 en/people/peulan	3570	15	0	0	1	133	13	1
-en/people/peulin	6040	27	3	0	1	202	13	1
 en/people/peulin	6275	29	3	0	1	211	14	1
 en/people/phil-bennett	7184	34	0	0	1	547	25	1
 en/people/phil-campbell	4614	20	0	0	1	265	16	1
@@ -6592,8 +6518,6 @@ en/people/roger-williams	4054	21	0	0	4	145	16	1
 en/people/ron-davies	4311	26	0	0	1	272	19	1
 en/people/ross-lovegrove	3917	20	0	0	1	235	16	1
 en/people/rowan-williams	3772	23	0	0	1	275	16	1
-en/people/rowland-jones	6176	24	1	0	7	310	20	1
-en/people/rowland-laugharne	4464	30	0	0	6	177	21	1
 en/people/rowland-jones	3847	19	1	0	7	175	20	1
 en/people/rowland-laugharne	4587	31	0	0	6	177	22	1
 en/people/roy-jenkins	3086	23	0	0	1	112	16	1
@@ -6669,7 +6593,6 @@ en/people/tegid	5505	34	0	0	5	132	76	1
 en/people/tegiwg	3642	16	1	0	1	119	12	1
 en/people/tegla	5260	29	1	0	1	132	14	1
 en/people/tegwyn	3118	17	3	0	1	129	14	1
-en/people/teilo	8262	44	0	0	6	264	44	1
 en/people/teilo	7071	47	0	0	6	201	47	1
 en/people/tenoi	7589	21	2	0	1	342	13	1
 en/people/terry-matthews	7265	26	1	0	1	506	17	1
@@ -6721,7 +6644,6 @@ en/people/tyrnog	6108	26	0	0	1	166	9	1
 en/people/tysilio	6972	43	0	0	3	192	29	1
 en/people/tysul	3896	23	0	0	3	143	17	1
 en/people/ufelwy	6406	25	1	0	1	208	13	1
-en/people/urien-rheged	8452	42	1	0	13	240	116	1
 en/people/urien-rheged	6704	37	1	0	13	142	127	1
 en/people/ursula	5767	26	1	0	1	194	11	1
 en/people/usyllt	5927	22	1	0	1	241	9	1
@@ -6763,8 +6685,6 @@ en/people/zephaniah-williams	5485	32	3	0	6	244	21	1
 en/places/aber-castle-mound	4841	24	0	0	10	343	10	1
 en/places/aberconwy-abbey	9537	39	0	0	10	543	9	1
 en/places/aberconwy-house	10054	36	0	0	9	488	10	1
-en/places/aberdulais-tin-works	6748	27	1	0	6	402	9	1
-en/places/aberdyfi-castle	9074	26	0	0	10	454	9	1
 en/places/aberdulais-tin-works	4101	22	1	0	6	263	9	1
 en/places/aberdyfi-castle	9392	31	0	0	10	454	9	1
 en/places/aberedw-castle	5727	22	0	0	9	316	9	1
@@ -7017,8 +6937,6 @@ en/places/garn-fadryn	5379	34	0	0	7	217	9	1
 en/places/garn-gilfach-pencaer	6544	33	0	0	6	322	9	1
 en/places/garn-goch	5243	32	0	0	7	215	10	1
 en/places/garthcelyn	6929	37	1	0	10	297	10	1
-en/places/glyndyfrdwy	7650	30	0	0	9	420	10	1
-en/places/golden-grove	6262	32	0	0	4	287	12	1
 en/places/glyndyfrdwy	7954	35	0	0	9	420	10	1
 en/places/golden-grove	3835	30	0	0	4	137	12	1
 en/places/gors-fawr-stone-circle	6528	27	0	0	7	359	9	1
@@ -7054,9 +6972,6 @@ en/places/lavernock	7291	32	0	0	6	380	11	1
 en/places/library	11328	51	0	0	6	626	15	1
 en/places/llan-faes	9338	34	0	0	10	401	9	1
 en/places/llanbadarn	5159	38	0	0	7	202	16	1
-en/places/llanbedr-mynydd	5649	31	0	0	7	242	13	1
-en/places/llanbedrgoch	7049	30	0	0	7	277	11	1
-en/places/llancaiach-fawr	6647	27	1	0	4	300	10	1
 en/places/llanbedr-mynydd	5954	36	0	0	7	242	13	1
 en/places/llanbedrgoch	7341	35	0	0	7	277	11	1
 en/places/llancaiach-fawr	4573	25	1	0	4	235	10	1
@@ -8016,7 +7931,6 @@ en/towns/newcastle-emlyn	4238	30	0	0	4	163	17	1
 en/towns/newport	6877	39	0	0	4	299	27	1
 en/towns/newport-pembrokeshire	6897	34	0	0	4	319	19	1
 en/towns/newtown	3883	33	0	0	4	157	20	1
-en/towns/neyland	5298	24	0	0	4	250	16	1
 en/towns/neyland	2686	24	0	0	4	82	13	1
 en/towns/ogmore-by-sea	3461	24	0	0	4	157	14	1
 en/towns/overton-on-dee	6564	25	0	0	4	391	14	1
