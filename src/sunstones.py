@@ -179,11 +179,13 @@ CITES = dict([
          "Links two groups of Early Bronze Age round mounds near Manorbier to the midwinter transit of the star Deneb, in the Swan, and offers it as a question for further study.",
          "Mae’n cysylltu dau grŵp o dwmpathau crwn o’r Oes Efydd Gynnar ger Maenorbŷr â thaith ganol gaeaf y seren Deneb, yn yr Alarch, ac yn ei gynnig fel cwestiwn i’w astudio ymhellach.",
          url="https://www.academia.edu/10830622/First_BA_Dissertation_The_Cygnus_Enigma_at_Manorbier_an_investigation_of_a_monument_complex_in_coastal_south_Wales"),
-    _src("sn-starmounds", "Star mounds of south-east Wales", "Twmpathau sêr de-ddwyrain Cymru", "Star mounds",
-         "A web page putting forward the theory", "Tudalen we sy’n cynnig y ddamcaniaeth",
-         "Puts forward the theory that the great earth mounds of south-east Wales (Gwent and Morgannwg), over about fifty miles east to west and thirty-five north to south, match the major stars, with three mounds on Garth Mountain standing for Orion’s Belt; no survey figures are given.",
-         "Mae’n cynnig y ddamcaniaeth fod twmpathau pridd mawr de-ddwyrain Cymru (Gwent a Morgannwg), dros tua hanner can milltir o’r dwyrain i’r gorllewin a thri deg pump o’r gogledd i’r de, yn cyfateb i’r prif sêr, gyda thri thwmpath ar Fynydd y Garth yn sefyll dros Wregys Orion; ni roddir ffigurau arolwg.",
-         url="https://treasure1.tripod.com/starmounds.html"),
+    # The Tripod page (treasure1.tripod.com/starmounds.html) is gone (no such website, audit 21 Dec 2026): the same theory
+    # in the proponents' own book-length PDF, section 15 (Ifan, 21 Dec 2026). Cited as their theory only.
+    _src("sn-starmounds", "Wilson and Blackett: the Star Map Mounds", "Wilson a Blackett: Twmpathau Map y Sêr", "Exposing the Falsification of British and Welsh History, section 15: The Star Map Mounds",
+         "Alan Wilson and Baram Blackett, putting forward their theory (PDF, rts.earth)", "Alan Wilson a Baram Blackett, yn cynnig eu damcaniaeth (PDF, rts.earth)",
+         "The authors put forward the theory that the great earth mounds of south-east Wales (Gwent and Morgannwg), over about fifty miles east to west and thirty-five north to south, match the major stars, with three mounds on Garth Mountain standing for Orion’s Belt; no survey figures are given.",
+         "Mae’r awduron yn cynnig y ddamcaniaeth fod twmpathau pridd mawr de-ddwyrain Cymru (Gwent a Morgannwg), dros tua hanner can milltir o’r dwyrain i’r gorllewin a thri deg pump o’r gogledd i’r de, yn cyfateb i’r prif sêr, gyda thri thwmpath ar Fynydd y Garth yn sefyll dros Wregys Orion; ni roddir ffigurau arolwg.",
+         url="https://www.rts.earth/wp-content/uploads/2020/02/Exposing-Falsification-British-Welsh-History.pdf#page=41"),
     _src("sn-ruggles-ba", "Ruggles, British Academy, 1997", "Ruggles, Yr Academi Brydeinig, 1997", "Astronomy and Stonehenge",
          "Clive Ruggles, Proceedings of the British Academy 92, pp. 203–229", "Clive Ruggles, Proceedings of the British Academy 92, tt. 203–229",
          "Meaningful results about the alignments of ancient monuments come only from studying a large group of monuments of similar design together and testing them with statistics, since among so many possible targets some lines will be found by chance.",

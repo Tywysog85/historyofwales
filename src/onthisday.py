@@ -1270,7 +1270,7 @@ OTD += [
  ("12-29", 1888, "ev", "Isaac Roberts photographs Andromeda", "Isaac Roberts yn tynnu llun Andromeda",
   "The astronomer Isaac Roberts photographs the great nebula in Andromeda and shows, for the first time, its spiral shape.",
   "Mae’r seryddwr Isaac Roberts yn tynnu llun nifwl mawr Andromeda ac yn dangos, am y tro cyntaf, ei siâp troellog.",
-  "person-isaac-roberts.html", "g84-astro-iroberts,g48-bbc-iroberts,g48-jonesbryn-iroberts"),
+  "person-isaac-roberts.html", "tk0112b-smg-m31,g48-bbc-iroberts,g48-jonesbryn-iroberts"),
 ]
 
 CITES.update({

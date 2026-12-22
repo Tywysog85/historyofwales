@@ -362,7 +362,7 @@ cy/digwyddiadau/a-welsh-king	4689	30	0	0	4	242	11	1
 cy/digwyddiadau/a-welsh-prime-minister	3776	32	0	0	4	199	13	1
 cy/digwyddiadau/a-world-record	6048	29	0	0	2	379	12	1
 cy/digwyddiadau/aberfan	9370	45	0	0	3	542	13	1
-cy/digwyddiadau/aberfans-money-returned	6548	34	0	0	2	392	14	1
+cy/digwyddiadau/aberfans-money-returned	6479	34	0	0	2	380	14	1
 cy/digwyddiadau/agricola-completes-the-conquest	4132	27	0	0	3	132	11	1
 cy/digwyddiadau/an-act-for-the-bible-in-welsh	3815	29	0	0	3	162	14	1
 cy/digwyddiadau/an-english-prince-of-wales	4663	30	0	0	4	229	11	1
@@ -453,7 +453,7 @@ cy/digwyddiadau/grand-slam	3927	27	0	0	2	228	11	1
 cy/digwyddiadau/grand-slam-2008	7670	30	0	0	2	505	11	1
 cy/digwyddiadau/green-and-white-at-crecy	3993	30	0	0	3	166	9	1
 cy/digwyddiadau/gresford	6068	28	0	0	4	347	11	1
-cy/digwyddiadau/gruffudd-ap-cynan-rebuilds-gwynedd	7172	35	1	0	3	366	14	1
+cy/digwyddiadau/gruffudd-ap-cynan-rebuilds-gwynedd	7261	35	1	0	3	371	14	1
 cy/digwyddiadau/gruffudd-ap-madog-and-powys-fadog	6628	37	4	0	3	343	12	1
 cy/digwyddiadau/gruffudd-ap-rhys-comes-home	4028	31	0	0	3	200	12	1
 cy/digwyddiadau/gwenfrewis-well	4406	28	0	0	4	236	11	1
@@ -537,7 +537,7 @@ cy/digwyddiadau/owain-writes-to-scotland-and-ireland	5638	37	0	0	3	270	12	1
 cy/digwyddiadau/padarn-at-llanbadarn-fawr	8260	33	0	0	4	431	13	1
 cy/digwyddiadau/pantycelyns-first-hymns	3415	25	0	0	3	215	12	1
 cy/digwyddiadau/parliament-at-machynlleth	6285	47	0	0	3	303	13	1
-cy/digwyddiadau/patrick-goes-to-ireland	6776	28	0	0	2	339	12	1
+cy/digwyddiadau/patrick-goes-to-ireland	6920	28	0	0	2	349	12	1
 cy/digwyddiadau/patrick-taken-by-irish-raiders	2703	23	1	0	2	85	11	1
 cy/digwyddiadau/pelagius	6686	29	1	0	2	321	13	1
 cy/digwyddiadau/pembroke-dock	7186	31	0	0	3	407	13	1
@@ -737,7 +737,7 @@ cy/digwyddiadau/the-red-book-of-hergest	5262	31	0	0	4	240	11	1
 cy/digwyddiadau/the-red-dragon-made-official	5711	26	0	0	2	256	11	1
 cy/digwyddiadau/the-red-lady-is-found	3351	29	0	0	3	197	13	1
 cy/digwyddiadau/the-red-lady-of-paviland	3639	28	0	0	5	171	13	1
-cy/digwyddiadau/the-ricemarch-psalter	6226	33	0	0	3	331	16	1
+cy/digwyddiadau/the-ricemarch-psalter	6424	33	0	0	3	345	16	1
 cy/digwyddiadau/the-rising-of-rhys-ap-maredudd	8050	34	0	0	4	575	13	1
 cy/digwyddiadau/the-royal-charter-storm	3693	28	0	0	3	200	13	1
 cy/digwyddiadau/the-ryder-cup-in-wales	6005	26	0	0	1	332	13	1
@@ -751,7 +751,7 @@ cy/digwyddiadau/the-slate-landscape-world-heritage	4548	29	0	0	2	262	13	1
 cy/digwyddiadau/the-slate-museum-opens-at-llanberis	3642	30	0	0	2	181	12	1
 cy/digwyddiadau/the-slate-tax-abolished	3987	30	0	0	2	192	13	1
 cy/digwyddiadau/the-songs-of-heledd	4750	29	1	0	3	205	10	1
-cy/digwyddiadau/the-swansea-blitz	5636	29	0	0	3	286	14	1
+cy/digwyddiadau/the-swansea-blitz	5759	29	0	0	3	299	14	1
 cy/digwyddiadau/the-synod-at-llanddewi-brefi	4150	26	0	0	4	195	12	1
 cy/digwyddiadau/the-taff-vale-railway	6389	41	0	0	4	302	13	1
 cy/digwyddiadau/the-tournament-at-carew	3777	28	0	0	3	175	12	1
@@ -880,7 +880,7 @@ cy/erthyglau/caer-rufeinig-pen-y-gaer	6435	26	0	0	0	205	8	1
 cy/erthyglau/calennig	4701	22	5	0	0	174	8	1
 cy/erthyglau/cambria-triumphans	6716	24	0	0	0	216	9	1
 cy/erthyglau/camlas-aberhonddu-a-r-fenni	6310	24	0	0	0	205	7	1
-cy/erthyglau/canllaw-deiseb-heddwch	5416	24	0	0	0	221	9	1
+cy/erthyglau/canllaw-deiseb-heddwch	5462	24	0	0	0	226	9	1
 cy/erthyglau/canu-penillion-a-cherdd-dant	7075	26	0	0	0	320	9	1
 cy/erthyglau/capeli	4901	24	0	0	0	246	12	1
 cy/erthyglau/caradog	4152	29	6	0	0	0	5	1
@@ -907,7 +907,7 @@ cy/erthyglau/coelbren	5056	25	3	0	0	182	9	1
 cy/erthyglau/coleg-brenhinol-y-cristnogion	5377	25	0	0	0	243	8	1
 cy/erthyglau/coleg-llanymddyfri	6644	28	0	0	0	361	5	1
 cy/erthyglau/copperopolis	5793	26	0	0	0	300	11	1
-cy/erthyglau/corau-meibion	4514	25	0	0	0	159	8	1
+cy/erthyglau/corau-meibion	4785	25	0	0	0	184	8	1
 cy/erthyglau/corris-ac-aberllefenni	6257	22	0	0	0	292	8	1
 cy/erthyglau/creiriau-beirdd-cymru	5393	24	0	0	0	211	10	1
 cy/erthyglau/croes-naid	5135	26	0	0	0	238	5	1
@@ -918,7 +918,7 @@ cy/erthyglau/cymraeg-a-sansgrit	6397	23	0	0	0	232	9	1
 cy/erthyglau/cymru-a-r-pabau	7017	26	0	0	0	231	8	1
 cy/erthyglau/cymru-fu-eryri-a-nant-gwrtheyrn	5181	25	0	0	0	153	9	1
 cy/erthyglau/cymru-yn-erbyn-rhufain	9954	26	1	0	0	470	17	1
-cy/erthyglau/cymru-yn-y-rhyfel	9476	24	0	0	0	569	13	1
+cy/erthyglau/cymru-yn-y-rhyfel	9630	24	0	0	0	581	13	1
 cy/erthyglau/cymry-a-newidiodd-y-byd	13160	26	1	0	0	586	16	1
 cy/erthyglau/cymry-gwersyll-stanley	6326	30	0	0	0	349	6	1
 cy/erthyglau/cynffig-dan-y-tywod	7885	26	0	0	0	349	6	1
@@ -937,7 +937,7 @@ cy/erthyglau/dull-y-cymry-o-ryfela	5886	24	0	0	0	138	7	1
 cy/erthyglau/dwr-a-phwer-cymru	5884	26	0	0	0	217	8	1
 cy/erthyglau/e-o-gordon-llundain-gynhanesyddol	4156	26	0	0	0	171	6	1
 cy/erthyglau/efrog-gadarn	6164	23	0	0	0	323	7	1
-cy/erthyglau/eglwysi-fforest-clud	7695	26	0	0	0	508	5	1
+cy/erthyglau/eglwysi-fforest-clud	7904	26	0	0	0	531	5	1
 cy/erthyglau/eisteddfod	11856	46	1	0	0	587	20	1
 cy/erthyglau/elen-a-r-wir-groes	5173	25	0	0	0	135	8	1
 cy/erthyglau/elidir-war	5415	24	0	0	0	248	7	1
@@ -995,7 +995,7 @@ cy/erthyglau/learning	7395	23	0	0	0	354	6	1
 cy/erthyglau/leys	11694	36	3	0	0	284	41	1
 cy/erthyglau/linus-fab-caradog	5129	23	0	0	0	172	8	1
 cy/erthyglau/llais-dros-heddwch	5649	25	0	0	0	340	9	1
-cy/erthyglau/llanafan-fawr	7493	27	0	0	0	484	5	1
+cy/erthyglau/llanafan-fawr	7569	27	0	0	0	494	5	1
 cy/erthyglau/llangurig	5966	23	0	0	0	273	9	1
 cy/erthyglau/llanwrtyd-wells	8025	26	0	0	0	591	6	1
 cy/erthyglau/llanwynno	9202	30	0	0	0	676	6	1
@@ -1123,7 +1123,7 @@ cy/erthyglau/y-delyn	4800	25	2	0	0	170	9	1
 cy/erthyglau/y-deyrnas-sanctaidd	5438	26	0	0	0	148	7	1
 cy/erthyglau/y-dreth-ffenestri	7419	26	0	0	0	277	5	1
 cy/erthyglau/y-ffordd-hir-i-r-senedd	5178	24	0	0	0	211	8	1
-cy/erthyglau/y-ffrynt-cartref	6784	28	0	0	0	335	11	1
+cy/erthyglau/y-ffrynt-cartref	6986	28	0	0	0	347	11	1
 cy/erthyglau/y-frenhines-marsia	4826	23	0	0	0	171	9	1
 cy/erthyglau/y-gaer-rufeinig-ger-crymych	6734	27	0	0	0	328	14	1
 cy/erthyglau/y-geiriaduron-cymraeg	7450	28	0	0	0	276	14	1
@@ -2419,7 +2419,7 @@ cy/pobl/dafydd-llwyd-mathafarn	7551	23	0	0	7	330	16	1
 cy/pobl/dafydd-nanmor	5326	25	1	0	7	221	18	1
 cy/pobl/dafydd-wigley	3947	21	0	0	1	270	17	1
 cy/pobl/dai-rees	3364	22	0	0	1	131	18	1
-cy/pobl/daniel-james-gwyrosydd	3281	22	0	0	1	181	17	1
+cy/pobl/daniel-james-gwyrosydd	3899	22	0	0	1	221	17	1
 cy/pobl/daniel-owen	3242	23	0	0	1	132	26	1
 cy/pobl/daniel-rowland	4878	27	0	0	4	213	21	1
 cy/pobl/dannie-abse	3401	22	0	0	1	180	16	1
@@ -2753,7 +2753,7 @@ cy/pobl/lady-charlotte-guest	7131	48	0	0	5	153	87	1
 cy/pobl/lady-llanover	6549	32	0	0	4	309	29	1
 cy/pobl/lady-rhondda	3575	23	0	0	1	140	25	1
 cy/pobl/laura-ashley	3481	19	0	0	1	184	16	1
-cy/pobl/lauren-price	6663	28	0	0	1	509	31	1
+cy/pobl/lauren-price	6742	28	0	0	1	518	31	1
 cy/pobl/lee-selby	4148	27	2	0	1	233	16	1
 cy/pobl/leoline-jenkins	4530	21	0	0	4	184	16	1
 cy/pobl/lewis-edwards	5183	22	0	0	3	252	16	1
@@ -3801,7 +3801,7 @@ cy/trefi/llangollen	5383	30	0	0	4	268	17	1
 cy/trefi/llangrannog	5940	29	0	0	4	315	18	1
 cy/trefi/llanidloes	3340	30	0	0	4	154	15	1
 cy/trefi/llanover	5067	30	0	0	4	244	15	1
-cy/trefi/llanrhaeadr-ym-mochnant	5888	34	0	0	4	327	17	1
+cy/trefi/llanrhaeadr-ym-mochnant	6159	34	0	0	4	352	17	1
 cy/trefi/llanrwst	5941	31	0	0	4	270	16	1
 cy/trefi/llansanffraid-glan-conwy	5606	26	0	0	4	260	16	1
 cy/trefi/llansteffan	4931	31	0	0	4	184	15	1
@@ -3865,7 +3865,7 @@ cy/trefi/pontrhydyfen	5898	27	0	0	4	293	17	1
 cy/trefi/pontyberem	3595	22	0	0	4	162	14	1
 cy/trefi/pontypool	5374	30	0	0	4	275	16	1
 cy/trefi/pontypridd	8569	37	0	0	4	417	23	1
-cy/trefi/port-eynon	6479	27	0	0	4	315	15	1
+cy/trefi/port-eynon	6602	27	0	0	4	320	15	1
 cy/trefi/port-talbot	6882	33	0	0	4	349	17	1
 cy/trefi/porth	6116	29	0	0	4	338	15	1
 cy/trefi/porthcawl	7121	31	0	0	4	346	15	1
@@ -3895,7 +3895,7 @@ cy/trefi/st-donats	6101	25	0	0	4	234	14	1
 cy/trefi/st-fagans	6497	33	0	0	4	315	16	1
 cy/trefi/swansea	4225	47	0	0	4	152	39	1
 cy/trefi/talgarth	5502	31	0	0	4	201	15	1
-cy/trefi/talley	5721	31	0	0	4	361	14	1
+cy/trefi/talley	5801	31	0	0	4	370	14	1
 cy/trefi/talysarn	5795	28	0	0	4	294	15	1
 cy/trefi/tenby	5156	34	0	0	4	187	22	1
 cy/trefi/tintern	6748	28	0	0	4	418	19	1
@@ -4304,7 +4304,7 @@ en/events/a-welsh-king	4904	30	0	0	4	242	11	1
 en/events/a-welsh-prime-minister	4190	32	0	0	4	199	13	1
 en/events/a-world-record	6329	29	0	0	2	379	12	1
 en/events/aberfan	9551	45	0	0	3	542	13	1
-en/events/aberfans-money-returned	6886	34	0	0	2	392	14	1
+en/events/aberfans-money-returned	6814	34	0	0	2	380	14	1
 en/events/agricola-completes-the-conquest	4327	27	0	0	3	132	11	1
 en/events/an-act-for-the-bible-in-welsh	4083	29	0	0	3	162	14	1
 en/events/an-english-prince-of-wales	5034	30	0	0	4	229	11	1
@@ -4395,7 +4395,7 @@ en/events/grand-slam	3779	27	0	0	2	228	11	1
 en/events/grand-slam-2008	7349	30	0	0	2	505	11	1
 en/events/green-and-white-at-crecy	4158	30	0	0	3	166	9	1
 en/events/gresford	6441	28	0	0	4	347	11	1
-en/events/gruffudd-ap-cynan-rebuilds-gwynedd	7590	35	1	0	3	366	14	1
+en/events/gruffudd-ap-cynan-rebuilds-gwynedd	7675	35	1	0	3	371	14	1
 en/events/gruffudd-ap-madog-and-powys-fadog	7227	37	4	0	3	343	12	1
 en/events/gruffudd-ap-rhys-comes-home	4385	31	0	0	3	200	12	1
 en/events/gwenfrewis-well	4550	28	0	0	4	236	11	1
@@ -4479,7 +4479,7 @@ en/events/owain-writes-to-scotland-and-ireland	5936	37	0	0	3	270	12	1
 en/events/padarn-at-llanbadarn-fawr	8853	33	0	0	4	431	13	1
 en/events/pantycelyns-first-hymns	3589	25	0	0	3	215	12	1
 en/events/parliament-at-machynlleth	6705	47	0	0	3	303	13	1
-en/events/patrick-goes-to-ireland	7130	28	0	0	2	339	12	1
+en/events/patrick-goes-to-ireland	7278	28	0	0	2	349	12	1
 en/events/patrick-taken-by-irish-raiders	2822	23	1	0	2	85	11	1
 en/events/pelagius	7048	29	1	0	2	321	13	1
 en/events/pembroke-dock	7212	31	0	0	3	407	13	1
@@ -4679,7 +4679,7 @@ en/events/the-red-book-of-hergest	5579	31	0	0	4	240	11	1
 en/events/the-red-dragon-made-official	6149	26	0	0	2	256	11	1
 en/events/the-red-lady-is-found	3474	29	0	0	3	197	13	1
 en/events/the-red-lady-of-paviland	3741	28	0	0	5	171	13	1
-en/events/the-ricemarch-psalter	6742	33	0	0	3	331	16	1
+en/events/the-ricemarch-psalter	6952	33	0	0	3	345	16	1
 en/events/the-rising-of-rhys-ap-maredudd	8485	34	0	0	4	575	13	1
 en/events/the-royal-charter-storm	3725	28	0	0	3	200	13	1
 en/events/the-ryder-cup-in-wales	6132	26	0	0	1	332	13	1
@@ -4693,7 +4693,7 @@ en/events/the-slate-landscape-world-heritage	4652	29	0	0	2	262	13	1
 en/events/the-slate-museum-opens-at-llanberis	3916	30	0	0	2	186	12	1
 en/events/the-slate-tax-abolished	4098	30	0	0	2	192	13	1
 en/events/the-songs-of-heledd	5398	29	1	0	3	205	10	1
-en/events/the-swansea-blitz	5697	29	0	0	3	286	14	1
+en/events/the-swansea-blitz	5815	29	0	0	3	299	14	1
 en/events/the-synod-at-llanddewi-brefi	4565	26	0	0	4	195	12	1
 en/events/the-taff-vale-railway	6674	41	0	0	4	302	13	1
 en/events/the-tournament-at-carew	4044	28	0	0	3	175	12	1
@@ -5423,7 +5423,7 @@ en/long-reads/henry-rowlands-mona-antiqua	5093	27	0	0	0	171	5	1
 en/long-reads/hillforts	10581	25	0	0	0	498	16	1
 en/long-reads/hiring-fairs	5968	22	0	0	0	174	9	1
 en/long-reads/history-of-gruffudd-ap-cynan	6193	27	0	0	0	193	9	1
-en/long-reads/home-front-wales	6839	28	0	0	0	335	11	1
+en/long-reads/home-front-wales	7034	28	0	0	0	347	11	1
 en/long-reads/hu-gadarn	5436	24	0	0	0	120	8	1
 en/long-reads/hywel	4389	27	1	0	0	41	8	1
 en/long-reads/independence-big-questions	5794	26	0	0	0	204	8	1
@@ -5447,7 +5447,7 @@ en/long-reads/learning	8053	23	0	0	0	354	6	1
 en/long-reads/leys	11890	36	3	0	0	284	41	1
 en/long-reads/lifeboat-rescues	7774	28	0	0	0	336	6	1
 en/long-reads/linus-son-of-caradog	5502	23	0	0	0	172	8	1
-en/long-reads/llanafan-fawr	7834	27	0	0	0	484	5	1
+en/long-reads/llanafan-fawr	7909	27	0	0	0	494	5	1
 en/long-reads/llandaff-charters	5827	24	0	0	0	167	9	1
 en/long-reads/llandovery-college	6867	28	0	0	0	361	5	1
 en/long-reads/llangurig	7131	23	0	0	0	273	9	1
@@ -5472,7 +5472,7 @@ en/long-reads/mac	7696	28	1	0	0	314	8	1
 en/long-reads/macsen	3668	27	2	0	0	0	5	1
 en/long-reads/madog	5177	27	2	0	0	82	5	1
 en/long-reads/maesyronnen	6591	27	0	0	0	427	6	1
-en/long-reads/male-voice-choirs	4768	25	0	0	0	159	8	1
+en/long-reads/male-voice-choirs	5040	25	0	0	0	184	8	1
 en/long-reads/mari-lwyd	5375	25	2	0	0	229	9	1
 en/long-reads/meredith-jones-mapmaker	5143	22	0	0	0	170	8	1
 en/long-reads/merthyr-and-dowlais-1849	6852	26	0	0	0	181	7	1
@@ -5493,7 +5493,7 @@ en/long-reads/odyssey-in-the-atlantic	6309	21	0	0	0	187	9	1
 en/long-reads/old-churches	6067	23	0	0	0	355	13	1
 en/long-reads/old-fields-of-north-wales	6434	23	0	0	0	153	8	1
 en/long-reads/patrick	3763	25	3	0	0	48	5	1
-en/long-reads/peace-petition-guide	5473	24	0	0	0	221	9	1
+en/long-reads/peace-petition-guide	5520	24	0	0	0	226	9	1
 en/long-reads/pen-gwyn	5117	23	2	0	0	155	7	1
 en/long-reads/pen-y-gaer-roman-fort	6507	26	0	0	0	205	8	1
 en/long-reads/peniarth-28-and-the-four-ancient-books	8551	29	0	0	0	375	6	1
@@ -5510,7 +5510,7 @@ en/long-reads/protest	8507	19	0	0	0	408	6	1
 en/long-reads/prydain-son-of-aedd	4948	23	0	0	0	99	8	1
 en/long-reads/pytheas	4836	26	4	0	0	132	9	1
 en/long-reads/queen-marsia	5174	23	0	0	0	171	9	1
-en/long-reads/radnor-forest-churches	7938	26	0	0	0	508	5	1
+en/long-reads/radnor-forest-churches	8135	26	0	0	0	531	5	1
 en/long-reads/radnorshire-cymraeg	4331	21	0	0	0	111	8	1
 en/long-reads/rebecca-riots	7447	26	2	0	0	395	12	1
 en/long-reads/red-kites	7320	24	1	0	0	506	6	1
@@ -5579,7 +5579,7 @@ en/long-reads/vaulted-halls-pembrokeshire	6646	26	0	0	0	213	8	1
 en/long-reads/voice-for-peace	6028	25	0	0	0	340	9	1
 en/long-reads/wales-against-rome	10215	26	1	0	0	470	17	1
 en/long-reads/wales-and-the-popes	7620	26	0	0	0	231	8	1
-en/long-reads/wales-at-war	9496	24	0	0	0	569	13	1
+en/long-reads/wales-at-war	9643	24	0	0	0	581	13	1
 en/long-reads/wales-water-and-power	5842	26	0	0	0	217	8	1
 en/long-reads/wallace	4631	24	1	0	0	115	6	1
 en/long-reads/war-in-the-valleys	8409	24	0	0	0	346	8	1
@@ -5819,7 +5819,7 @@ en/people/dafydd-llwyd-mathafarn	8570	23	0	0	7	330	16	1
 en/people/dafydd-nanmor	5684	25	1	0	7	221	18	1
 en/people/dafydd-wigley	4028	21	0	0	1	270	17	1
 en/people/dai-rees	3377	22	0	0	1	131	18	1
-en/people/daniel-james-gwyrosydd	3530	22	0	0	1	181	17	1
+en/people/daniel-james-gwyrosydd	4144	22	0	0	1	221	17	1
 en/people/daniel-owen	3429	23	0	0	1	132	26	1
 en/people/daniel-rowland	5156	27	0	0	4	213	21	1
 en/people/dannie-abse	3416	22	0	0	1	180	16	1
@@ -6153,7 +6153,7 @@ en/people/lady-charlotte-guest	7536	48	0	0	5	153	87	1
 en/people/lady-llanover	7040	32	0	0	4	309	29	1
 en/people/lady-rhondda	3751	23	0	0	1	140	25	1
 en/people/laura-ashley	3541	19	0	0	1	184	16	1
-en/people/lauren-price	6652	28	0	0	1	509	31	1
+en/people/lauren-price	6729	28	0	0	1	518	31	1
 en/people/lee-selby	4220	27	2	0	1	233	16	1
 en/people/leoline-jenkins	4965	21	0	0	4	184	16	1
 en/people/lewis-edwards	5643	22	0	0	3	252	16	1
@@ -7721,7 +7721,7 @@ en/towns/llangollen	5719	30	0	0	4	268	17	1
 en/towns/llangrannog	6382	29	0	0	4	315	18	1
 en/towns/llanidloes	3482	30	0	0	4	154	15	1
 en/towns/llanover	5524	30	0	0	4	244	15	1
-en/towns/llanrhaeadr-ym-mochnant	6212	34	0	0	4	327	17	1
+en/towns/llanrhaeadr-ym-mochnant	6475	34	0	0	4	352	17	1
 en/towns/llanrwst	6379	31	0	0	4	270	16	1
 en/towns/llansanffraid-glan-conwy	5926	26	0	0	4	260	16	1
 en/towns/llansteffan	5128	31	0	0	4	184	15	1
@@ -7785,7 +7785,7 @@ en/towns/pontrhydyfen	6290	27	0	0	4	293	17	1
 en/towns/pontyberem	3704	22	0	0	4	162	14	1
 en/towns/pontypool	5597	30	0	0	4	275	16	1
 en/towns/pontypridd	8871	37	0	0	4	417	23	1
-en/towns/port-eynon	6790	27	0	0	4	315	15	1
+en/towns/port-eynon	6905	27	0	0	4	320	15	1
 en/towns/port-talbot	7212	33	0	0	4	349	17	1
 en/towns/porth	6260	29	0	0	4	338	15	1
 en/towns/porthcawl	7278	31	0	0	4	346	15	1
@@ -7815,7 +7815,7 @@ en/towns/st-donats	6453	25	0	0	4	234	14	1
 en/towns/st-fagans	7020	33	0	0	4	315	16	1
 en/towns/swansea	4318	47	0	0	4	152	39	1
 en/towns/talgarth	5892	31	0	0	4	201	15	1
-en/towns/talley	6169	31	0	0	4	361	14	1
+en/towns/talley	6256	31	0	0	4	370	14	1
 en/towns/talysarn	6611	28	0	0	4	294	15	1
 en/towns/tenby	5340	34	0	0	4	187	22	1
 en/towns/tintern	7013	28	0	0	4	418	19	1

@@ -249,7 +249,7 @@ CITES = dict([
          "icWales (Western Mail), 8 April 2008, in The E-Sylum 11:15", "icWales (Western Mail), 8 Ebrill 2008, yn The E-Sylum 11:15",
          "The last Welsh banknotes were withdrawn in 1908 when the North & South Wales Bank was taken over by Midland Bank (now HSBC); the 1844 Act stopped new issues in England and Wales; Scotland still has notes from three banks.",
          "Tynnwyd y papurau arian Cymreig olaf yn ôl yn 1908 pan gymerwyd y North & South Wales Bank drosodd gan Fanc y Midland (HSBC heddiw); rhwystrodd Deddf 1844 gyhoeddiadau newydd yng Nghymru a Lloegr; mae gan yr Alban bapurau gan dri banc o hyd.",
-         url="https://coinbooks.org/esylum_v11n15a25.html"),
+         url="https://www.coinbooks.org/v11/esylum_v11n15a25.html"),
     _src("bx-union1707", "Union with Scotland Act 1706", "Deddf Uno â’r Alban 1706", "Union with Scotland Act 1706, Article XIX",
          "legislation.gov.uk", "legislation.gov.uk",
          "The Court of Session and the other courts of Scotland remain, and the laws of Scotland continue, after the Union of 1707.",

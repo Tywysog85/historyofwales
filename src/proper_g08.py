@@ -701,10 +701,10 @@ CITES["g08-senedd-siambr"] = dict(short=("Senedd Cymru", "Senedd Cymru"), t="Mem
     url="https://senedd.wales/senedd-now/news/members-return-to-the-siambr-after-redevelopment/", lang="en")
 
 CITES["g08-hansard-capital"] = dict(short=("Hansard", "Hansard"), t="Capital of Principality (Cardiff), HC Deb 20 December 1955 vol 547 cc310-1W",
-    by=("UK Parliament, Historic Hansard (archived page)", "Senedd y DU, Hansard Hanesyddol (tudalen wedi’i harchifo)"),
+    by=("UK Parliament, Historic Hansard", "Senedd y DU, Hansard Hanesyddol"),
     note=("Answering a written question on 20 December 1955 about the Association of Welsh Local Authorities’ call for Cardiff to be recognised as the capital of Wales, Major Lloyd-George said the Government had been impressed by the volume of support in Wales and were prepared to recognise Cardiff as the capital of the Principality, and that no formal measures were necessary.",
           "Wrth ateb cwestiwn ysgrifenedig ar 20 Rhagfyr 1955 am alwad Cymdeithas Awdurdodau Lleol Cymru i gydnabod Caerdydd yn brifddinas Cymru, dywedodd yr Uwchgapten Lloyd-George fod y Llywodraeth wedi’i tharo gan faint y gefnogaeth yng Nghymru a’i bod yn barod i gydnabod Caerdydd yn brifddinas y Dywysogaeth, ac nad oedd angen unrhyw gamau ffurfiol."),
-    url="https://web.archive.org/web/20170830234559/http://hansard.millbanksystems.com/written_answers/1955/dec/20/capital-of-principality-cardiff", lang="en")
+    url="https://api.parliament.uk/historic-hansard/written-answers/1955/dec/20/capital-of-principality-cardiff", lang="en")
 CITES["g08-visitcardiff"] = dict(short=("Visit Cardiff", "Croeso Caerdydd"), t="Cardiff History",
     by=("Visit Cardiff (archived page, 2018)", "Croeso Caerdydd (tudalen wedi’i harchifo, 2018)"),
     note=("The Romans set up a fort on the site of Cardiff Castle about AD 55–60; the medieval castle was begun by William the Conqueror in 1081, and in 1091 Robert Fitzhamon began work on the keep; in the fifteenth century the town was destroyed by Owain Glyndŵr’s army; the 2nd Marquess of Bute opened the West Bute Dock in 1839, and coal made Cardiff the biggest coal-exporting port in the world, leading Edward VII to grant it city status in 1905; the port reached its peak in 1913.",

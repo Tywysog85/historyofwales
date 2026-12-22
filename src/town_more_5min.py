@@ -23,7 +23,12 @@ _c("t5-nt-salthouse", ("National Trust", "Yr Ymddiriedolaeth Genedlaethol"), "Th
    ("National Trust, Historic Buildings, Sites and Monuments Record", "Yr Ymddiriedolaeth Genedlaethol, Cofnod Adeiladau, Safleoedd a Henebion Hanesyddol"),
    "A salt works of the 16th century; excavated by GGAT in 1986–8 and 1990–3, which found three stone-lined chambers with walls about a metre thick and flagged floors set into the beach; sea water was pumped to a pan house above and boiled; demolished and filled in about 1650.",
    "Gwaith halen o’r 16eg ganrif; fe’i cloddiwyd gan YAMG yn 1986–8 ac 1990–3, a gafodd hyd i dair siambr â leinin o gerrig, waliau tua metr o drwch a lloriau o lechfeini wedi’u gosod yn y traeth; pwmpiwyd dŵr y môr i dŷ padell uwchben a’i ferwi; fe’i dymchwelwyd a’i lenwi tua 1650.",
-   "https://heritagerecords.nationaltrust.org.uk/HBSMR/MonRecord.aspx?uid=MNA135108")
+   None)   # the National Trust record MNA135108 and its printer page are gone (404, audit 21 Dec 2026): kept as a plain reference
+_c("t5-her-salthouse", ("Archwilio: Port Eynon Salthouse", "Archwilio: Tŷ Halen Porth Einon"), "Port Eynon Salthouse (PRN 00192w)",
+   ("Historic Environment Record, Archwilio (Heneb, formerly the Glamorgan-Gwent Archaeological Trust)", "Cofnod Amgylchedd Hanesyddol, Archwilio (Heneb, Ymddiriedolaeth Archaeolegol Morgannwg-Gwent gynt)"),
+   "A scheduled monument: built in the mid 16th century for salt production; excavated by GGAT in 1986–8 and 1990–3 as the sea wore the site away; three stone-lined chambers on the beach with walls over a metre thick, the largest 20 by 3 metres; sea water entered at high tide, was pumped into large iron pans and heated, and the salt was dried in the main building; a ‘Saullt House’ at Port Eynon is named in 1598; salt-making ceased about the mid 17th century and some structures were then demolished.",
+   "Heneb gofrestredig: fe’i codwyd yng nghanol yr 16eg ganrif i wneud halen; fe’i cloddiwyd gan YAMG yn 1986–8 ac 1990–3 wrth i’r môr dreulio’r safle; tair siambr â leinin o gerrig ar y traeth, eu waliau dros fetr o drwch, a’r fwyaf yn 20 wrth 3 metr; deuai dŵr y môr i mewn gyda’r llanw, fe’i pwmpid i badellau haearn mawr a’i dwymo, a sychid yr halen yn y prif adeilad; enwir ‘Saullt House’ ym Mhorth Einon yn 1598; daeth y gwaith halen i ben tua chanol yr 17eg ganrif a thynnwyd rhai adeiladau i lawr wedyn.",
+   "https://archwilio.org.uk/her/chi3/report/page.php?watprn=GGAT00192w")
 _c("t5-ggat-pebay", ("GGAT: Gower", "YAMG: Gŵyr"), "Port Eynon Bay Sands (historic landscape area 050)", GGAT,
    "Oyster dredging was a large industry in the nineteenth century, many oyster skiffs crowding the bay, its heyday being the 1830s to the 1850s.",
    "Roedd dragio wystrys yn ddiwydiant mawr yn y bedwaredd ganrif ar bymtheg, a llawer o sgiffiau wystrys yn llenwi’r bae, a’i oes aur rhwng y 1830au a’r 1850au.",
@@ -60,11 +65,16 @@ _c("t5-coflein-talley", ("Coflein", "Coflein"), "Talley Abbey (Abbey of the Bles
    "Premonstratensian house founded 1184–9 and dissolved in 1536; endowed with much of the wealth of the old monastery of Llandeilo Fawr; the choir and presbytery served as the parish church until the present St Michael’s was built in 1772–3.",
    "Tŷ Premonstratensaidd a sefydlwyd 1184–9 ac a ddiddymwyd yn 1536; cafodd lawer o gyfoeth hen fynachlog Llandeilo Fawr; bu’r côr a’r presbyteri’n eglwys y plwyf nes codi eglwys bresennol San Mihangel yn 1772–3.",
    "https://coflein.gov.uk/en/site/92750/")
-_c("t5-dat-llansadwrn", ("Dyfed Archaeological Trust", "Ymddiriedolaeth Archaeolegol Dyfed"), "St Sadwrn, Llansadwrn, Carmarthenshire (PRN 1903)",
-   ("Dyfed Archaeological Trust, Historic Churches project", "Ymddiriedolaeth Archaeolegol Dyfed, prosiect yr Eglwysi Hanesyddol"),
-   "Rhys ap Gruffudd gave the chapelry of Llanwrda and the chapel of St Sadwrn at Llansadwrn to Talley; Llandeilo Fawr was appropriated to the abbey about 1215; at the dissolution its possessions passed to the crown.",
-   "Rhoddodd Rhys ap Gruffudd gapelyddiaeth Llanwrda a chapel Sant Sadwrn yn Llansadwrn i Dalyllychau; cyfeddiannwyd Llandeilo Fawr i’r abaty tua 1215; adeg y diddymu aeth ei eiddo i’r goron.",
-   "https://www.dyfedarchaeology.org.uk/wp/discovery/projects/churches/st-sadwrn-llansadwrn-carmarthenshire/")
+_c("t5-dat-llansadwrn", ("Heneb", "Heneb"), "St Sadwrn, Llansadwrn, Carmarthenshire (PRN 1903)",
+   ("Heneb (formerly Dyfed Archaeological Trust), Historic Churches record", "Heneb (Ymddiriedolaeth Archaeolegol Dyfed gynt), cofnod yr Eglwysi Hanesyddol"),
+   "St Sadwrn, Llansadwrn, was a chapelry of the medieval Deanery of Stradtowy; with the neighbouring chapelry of Llanwrda it was conferred upon the Premonstratensian Abbey at Talley by Rhys ap Gruffydd (the Lord Rhys) in 1176; at the dissolution the possessions of the abbey, including Llansadwrn and Llanwrda, fell to the crown.",
+   "Capelyddiaeth yn Neoniaeth ganoloesol Ystrad Tywi oedd Sant Sadwrn, Llansadwrn; gyda chapelyddiaeth gyfagos Llanwrda fe’i rhoddwyd i Abaty Premonstratensaidd Talyllychau gan Rys ap Gruffudd (yr Arglwydd Rhys) yn 1176; adeg y diddymu aeth eiddo’r abaty, gan gynnwys Llansadwrn a Llanwrda, i’r goron.",
+   "https://heneb.org.uk/church/st-sadwrn-llansadwrn-carmarthenshire-prn-1903/")
+_c("t5-heneb-llandeilo", ("Heneb", "Heneb"), "St Teilo, Llandeilo Fawr, Carmarthenshire (PRN 888)",
+   ("Heneb (formerly Dyfed Archaeological Trust), Historic Churches record", "Heneb (Ymddiriedolaeth Archaeolegol Dyfed gynt), cofnod yr Eglwysi Hanesyddol"),
+   "St Teilo, Llandeilo Fawr, was appropriated to the Premonstratensian Abbey at Talley by Rhys Grug, approved by Bishop Gervase of St Davids, previously Abbot of Talley, in about 1215; the grant was disputed, and in 1239 the abbot and convent were ordered to pay 10 marks a year for Llandeilo Fawr and Llanegwad churches.",
+   "Cyfeddiannwyd Sant Teilo, Llandeilo Fawr, i Abaty Premonstratensaidd Talyllychau gan Rys Gryg, gyda chymeradwyaeth yr Esgob Gervase o Dyddewi, cyn-abad Talyllychau, tua 1215; bu dadlau am y rhodd, ac yn 1239 gorchmynnwyd yr abad a’r confent i dalu 10 marc y flwyddyn am eglwysi Llandeilo Fawr a Llanegwad.",
+   "https://heneb.org.uk/church/st-teilo-llandeilo-fawr-carmarthenshire-prn-888/")
 _c("t5-coflein-talleychurch", ("Coflein", "Coflein"), "St Michael’s Church, Talley", COFLEIN,
    "Rebuilt in 1772 within the northern part of the abbey precinct with stone recovered from the demolished abbey church; box pews of 1773.",
    "Fe’i hailgodwyd yn 1772 yn rhan ogleddol clos yr abaty â cherrig o eglwys yr abaty a ddymchwelwyd; seddau bocs o 1773.",

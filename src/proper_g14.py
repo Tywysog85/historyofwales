@@ -100,7 +100,7 @@ CITES["g14-coflein-penyberth"] = dict(short=("Coflein", "Coflein"), t="Penyberth
     by=("Coflein, Royal Commission on the Ancient and Historical Monuments of Wales", "Coflein, Comisiwn Brenhinol Henebion Cymru"),
     note=("Penyberth was a farm of 250 acres on the Llŷn peninsula near Pwllheli; the farmhouse was destroyed in 1936 to build an RAF training camp and aerodrome, and on 8 September 1936 the training school building was set on fire in protest by Saunders Lewis, Lewis Valentine and D. J. Williams of Plaid Genedlaethol Cymru, who claimed responsibility.",
           "Fferm 250 erw ar benrhyn Llŷn ger Pwllheli oedd Penyberth; dinistriwyd y ffermdy yn 1936 i godi gwersyll hyfforddi a maes awyr i’r Awyrlu, ac ar 8 Medi 1936 rhoddwyd adeilad yr ysgol hyfforddi ar dân mewn protest gan Saunders Lewis, Lewis Valentine a D. J. Williams o Blaid Genedlaethol Cymru, a gymerodd y cyfrifoldeb."),
-    url="https://coflein.gov.uk/en/site/16699", url_cy="https://coflein.gov.uk/cy/site/16699")
+    url="https://coflein.gov.uk/en/site/16699", url_cy="https://coflein.gov.uk/cy/safleoedd/16699")
 CITES["g14-bbc-penyberth"] = dict(short=("BBC Cymru ar yr Awyr", "BBC Cymru ar yr Awyr"), t="Penyberth a’r ysgol fomio",
     by=("BBC Cymru ar yr Awyr (archived page, with Lewis Valentine’s own account from Cloddio’r Aur, first broadcast 14 May 1990)", "BBC Cymru ar yr Awyr (tudalen archif, gyda hanes Lewis Valentine ei hun o Cloddio’r Aur, darlledwyd gyntaf 14 Mai 1990)"),
     note=("In 1935 the government decided to set up an RAF bombing school at Penyberth; there was wide opposition in Wales but it was ignored, and in 1936 the historic farmhouse was demolished; on 8 September Saunders Lewis, D. J. Williams and Lewis Valentine set some of the building material on fire by night and then went to the authorities to confess their act of symbolic protest; after two trials ‘Y Tri’ were imprisoned; the night is called ‘Tân yn Llŷn’ and ‘llosgi’r Ysgol Fomio’.",
@@ -141,17 +141,17 @@ CITES["g14-coflein-twynypost"] = dict(short=("Coflein", "Coflein"), t="Twyn y Po
     by=("Coflein, Royal Commission on the Ancient and Historical Monuments of Wales", "Coflein, Comisiwn Brenhinol Henebion Cymru"),
     note=("Three probable Bronze Age funerary or ritual monuments at Twyn y Post, scheduled in 1993; Theophilus Jones first described them in his History of Brecknock (1809), calling the place Pen y Pebyll, ‘the summit of tents’; with the enclosure of Cornelau Uchaf nearby, the group has been called a prehistoric monument complex; it stands at a crossroads of important tracks across the Epynt common.",
           "Tair heneb angladdol neu ddefodol o’r Oes Efydd, mae’n debyg, yn Nhwyn y Post, a gofrestrwyd yn 1993; Theophilus Jones a’u disgrifiodd gyntaf yn ei History of Brecknock (1809), gan alw’r lle’n Ben y Pebyll; gyda chlostir Cornelau Uchaf gerllaw, galwyd y grŵp yn gyfadail o henebion cynhanesyddol; saif ar groesffordd llwybrau pwysig ar draws comin Epynt."),
-    url="https://coflein.gov.uk/en/site/307215", url_cy="https://coflein.gov.uk/cy/site/307215")
+    url="https://coflein.gov.uk/en/site/307215", url_cy="https://coflein.gov.uk/cy/safleoedd/307215")
 CITES["g14-coflein-drovers"] = dict(short=("Coflein", "Coflein"), t="Drover’s Arms, Mynydd Epynt (NPRN 307124)",
     by=("Coflein, Royal Commission on the Ancient and Historical Monuments of Wales", "Coflein, Comisiwn Brenhinol Henebion Cymru"),
     note=("A former inn, one of four droving inns on the northern side of Mynydd Epynt, with the Griffin, Tafarn y Mynydd and Spite Inn; it fell into disrepair when the Epynt was requisitioned for military training.",
           "Cyn-dafarn, un o bedair tafarn y porthmyn ar ochr ogleddol Mynydd Epynt, gyda’r Griffin, Tafarn y Mynydd a’r Spite; aeth yn adfail pan gymerwyd yr Epynt ar gyfer hyfforddiant milwrol."),
-    url="https://coflein.gov.uk/en/site/307124", url_cy="https://coflein.gov.uk/cy/site/307124")
+    url="https://coflein.gov.uk/en/site/307124", url_cy="https://coflein.gov.uk/cy/safleoedd/307124")
 CITES["g14-coflein-disgwylfa"] = dict(short=("Coflein", "Coflein"), t="Disgwylfa, Farmstead; Sennybridge Conservation Centre, Epynt Way Centre (NPRN 242006)",
     by=("Coflein, Royal Commission on the Ancient and Historical Monuments of Wales", "Coflein, Comisiwn Brenhinol Henebion Cymru"),
     note=("The farmstead of Disgwylfa is shown on the Ordnance Survey map of 1833; it is now the Epynt Way Centre, and one of its buildings is used by the Ministry of Defence as a conservation centre.",
           "Dangosir fferm Disgwylfa ar fap yr Arolwg Ordnans yn 1833; Canolfan Ffordd Epynt yw hi bellach, a defnyddir un o’i hadeiladau gan y Weinyddiaeth Amddiffyn yn ganolfan gadwraeth."),
-    url="https://coflein.gov.uk/en/site/242006", url_cy="https://coflein.gov.uk/cy/site/242006")
+    url="https://coflein.gov.uk/en/site/242006", url_cy="https://coflein.gov.uk/cy/safleoedd/242006")
 
 # ---------------------------------------------------------------- Llangrannog
 CITES["g14-davies-llangrannog"] = dict(short=("The Story of Llangrannog", "The Story of Llangrannog"), t="The Story of Llangrannog (extract)",
@@ -190,10 +190,11 @@ CITES["g14-gov-lloydgeorge"] = dict(short=("GOV.UK", "GOV.UK"), t="History of Da
           "Y Cymro cyntaf a’r unig un i fod yn Brif Weinidog, a’r unig un a siaradai Gymraeg yn iaith gyntaf; etholwyd dros Gaernarfon yn 1890 yn 27 oed; yn ystod y rhyfel taflodd ei hun i waith y Gweinidog Arfau, gan drefnu ac ysbrydoli’r ymdrech ryfel; ffurfiodd lywodraeth ym mis Rhagfyr 1916, a’i egni’n ei wneud y dyn iawn i roi hwb i ryfel Prydain, a chanoli peirianwaith y llywodraeth; ar Ddydd y Cadoediad dywedodd: ‘This is no time for words. Our hearts are too full of gratitude to which no tongue can give adequate expression’; fe’i canmolwyd fel y dyn a enillodd y rhyfel, ac enillodd ei glymblaid fwyafrif enfawr yn 1918, yr etholiad cyntaf y câi unrhyw fenywod bleidleisio ynddo; cododd Deddf Addysg 1918 oed gadael ysgol i 14."),
     url="https://www.gov.uk/government/history/past-prime-ministers/david-lloyd-george", lang="en")
 CITES["g14-nlw-lloydgeorge"] = dict(short=("National Library of Wales", "Llyfrgell Genedlaethol Cymru"), t="David Lloyd George Exhibition",
-    by=("The National Library of Wales (archived copy)", "Llyfrgell Genedlaethol Cymru (copi wedi’i archifo)"),
+    by=("The National Library of Wales, digital exhibitions", "Llyfrgell Genedlaethol Cymru, arddangosfeydd arlein"),
     note=("David Lloyd George (1863-1945) is probably the greatest international statesman to come from Wales, and his influence was very marked on the life of Wales, the United Kingdom and Europe; Liberal MP for fifty years, he was President of the Board of Trade, Chancellor of the Exchequer, Minister of Munitions and War Minister, and Prime Minister from December 1916 to 1922.",
           "Mae’n debyg mai David Lloyd George (1863-1945) yw’r gwladweinydd rhyngwladol mwyaf a ddaeth o Gymru, a bu ei ddylanwad yn amlwg iawn ar fywyd Cymru, y Deyrnas Unedig ac Ewrop; yn aelod seneddol Rhyddfrydol am hanner can mlynedd, bu’n Llywydd y Bwrdd Masnach, yn Ganghellor y Trysorlys, yn Weinidog Arfau ac yn Weinidog Rhyfel, ac yn Brif Weinidog o fis Rhagfyr 1916 hyd 1922."),
-    url="https://web.archive.org/web/20190507193824/https://www.library.wales/davidlloydgeorge/", lang="en")
+    url="https://www.library.wales/discover-learn/digital-exhibitions/david-lloyd-george?L=0",
+    url_cy="https://www.llyfrgell.cymru/darganfod-dysgu/arddangosfeydd-arlein/david-lloyd-george?L=1")
 
 # The black chair
 CITES["g14-dwb-heddwyn"] = dict(short=("Dictionary of Welsh Biography", "Y Bywgraffiadur"), t="EVANS, ELLIS HUMPHREY (Hedd Wyn; 1887 - 1917), poet",

@@ -26,6 +26,18 @@ def _bi(en, cy, tag="span", cls=""):
     return f'<{tag} class="l-en{c}" lang="en">{_e(en)}</{tag}><{tag} class="l-cy{c}" lang="cy">{_e(cy)}</{tag}>'
 
 
+def _srclink(url, where):
+    """The source line under a poem, linked. url is one address, or an (English, Welsh) pair: then the English page links
+    the English record and the Welsh page the Welsh one (welshpages.py drops l-en / l-cy on the other language)."""
+    if not url:
+        return _bi(where[0], where[1])
+    if isinstance(url, tuple):
+        u_en, u_cy = url
+        return (f'<a class="l-en" lang="en" href="{_e(u_en)}" target="_blank" rel="noopener">{_e(where[0])}</a>'
+                f'<a class="l-cy" lang="cy" href="{_e(u_cy or u_en)}" target="_blank" rel="noopener">{_e(where[1])}</a>')
+    return f'<a href="{_e(url)}" target="_blank" rel="noopener">{_bi(where[0], where[1])}</a>'
+
+
 def poem(title, lines, tr_en, tr_cy, where, url="", key=("The Welsh of the poem, then its meaning", "Cymraeg y gerdd, yna’r ystyr")):
     if not (len(lines) == len(tr_en) == len(tr_cy)):
         raise SystemExit(f"src/poembox.py: '{title[0]}' has {len(lines)} lines, {len(tr_en)} English and {len(tr_cy)} Welsh")
@@ -34,7 +46,7 @@ def poem(title, lines, tr_en, tr_cy, where, url="", key=("The Welsh of the poem,
          f'<span class="pb-l"><span class="pb-o" lang="cy">{_e(o)}</span>'
          f'<span class="pb-t l-en" lang="en">{_e(a)}</span><span class="pb-t l-cy" lang="cy">{_e(b)}</span></span>')
         for o, a, b in zip(lines, tr_en, tr_cy))
-    src = (f'<a href="{_e(url)}" target="_blank" rel="noopener">{_bi(where[0], where[1])}</a>' if url else _bi(where[0], where[1]))
+    src = _srclink(url, where)
     return (f'<figure class="pb">{_bi(title[0], title[1], "p", "pb-h")}'
             f'<p class="pb-key" aria-hidden="true">{_bi(key[0], key[1])}</p>'
             f'<div class="pb-lines">{rows}</div><figcaption class="pb-src">{src}</figcaption></figure>')
@@ -110,7 +122,7 @@ def _full(title, lines, tr, where, url="", key=("The whole poem: the Welsh, then
         key = ("The whole poem in Welsh", "Y gerdd gyfan yn Gymraeg")
     sw, st = _verses(lines), _verses(tr)
     if tr and len(sw) > 1 and len(sw) == len(st):  # the same number of verses: set each Welsh verse beside its English
-        src = (f'<a href="{_e(url)}" target="_blank" rel="noopener">{_bi(where[0], where[1])}</a>' if url else _bi(where[0], where[1]))
+        src = _srclink(url, where)
         rows = "".join(f'<div class="pf-cols pf-pair"><p class="pf-o" lang="{olang}">{"".join(f"<span>{_e(x)}</span>" for x in a)}</p>'
                        f'<p class="pf-t" lang="en">{"".join(f"<span>{_e(x)}</span>" for x in b)}</p></div>' for a, b in zip(sw, st))
         return (f'<figure class="pb pf">{_bi(title[0], title[1], "p", "pb-h")}'
@@ -119,7 +131,7 @@ def _full(title, lines, tr, where, url="", key=("The whole poem: the Welsh, then
                 f'{rows}<figcaption class="pb-src">{src}</figcaption></figure>')
     w = "".join(f"<span>{_e(x)}</span>" if x else '<span class="pf-gap"></span>' for x in lines)
     t = "".join(f"<span>{_e(x)}</span>" if x else '<span class="pf-gap"></span>' for x in tr)
-    src = (f'<a href="{_e(url)}" target="_blank" rel="noopener">{_bi(where[0], where[1])}</a>' if url else _bi(where[0], where[1]))
+    src = _srclink(url, where)
     second = (f'<div class="pf-col"><p class="pf-lab">{_bi(*labels[1])}</p><p class="pf-t" lang="en">{t}</p></div>' if tr else '')
     return (f'<figure class="pb pf">{_bi(title[0], title[1], "p", "pb-h")}'
             f'<p class="pb-key" aria-hidden="true">{_bi(key[0], key[1])}</p>'
