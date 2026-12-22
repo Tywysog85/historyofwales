@@ -18,12 +18,12 @@ CITES["pxk-pabo-ch"] = wp("St Pabo’s Church, Llanbabo", "St_Pabo%27s_Church,_L
     "Mae’r adeilad o’r 12fed ganrif yn bennaf; roedd eglwys yno cyn 1254, pan y’i cofnodir yn Nhrethiant Norwich; mae’n mesur 45 troedfedd wrth 14 troedfedd 6 modfedd; slab bedd petryal o dywodfaen sir y Fflint yw carreg Pabo, a ddyddir fel arfer i ddiwedd y 14eg ganrif, yn dangos gŵr barfog mewn coron yn dal teyrnwialen yn ei law dde, ei ben ar glustog dan fwa, a blodau yn y cefndir; fe’i dangosir ar ei sefyll ar y mur gogleddol y tu mewn i’r eglwys; mae tri phen carreg treuliedig, o’r 12fed ganrif mae’n debyg, uwchben y drws deheuol gyda cherrig cerfiedig igam-ogam; rhestredig Gradd II* er 12 Mai 1970; ger cronfa Llyn Alaw.")
 ADD["pabo-post-prydain"] = dict(en=[
     "## The king on the stone",
-    "The Pabo stone, of the fourteenth century, shows the king himself: a bearded man wearing a crown, a sceptre in his right hand, his head resting on a cushion beneath a cusped arch, on a ground of flowers. Its worn Latin inscription begins HIC IACET PABO POST PRIID, here lies Pabo Post Prydain. By Lewis Morris’s account, the sexton found it in the churchyard opposite the south door while digging a grave in the later seventeenth century, and today it stands against the north wall inside the church.[[cite:g70-cadw-llanbabo]]",
+    "The Pabo stone, of the fourteenth century, shows the king himself: a bearded man wearing a crown, a sceptre in his right hand, his head resting on a cushion beneath a cusped arch, on a ground of flowers. Its worn Latin inscription begins HIC IACET PABO POST PRIID, here lies Pabo Post Prydain. Today it stands against the north wall inside the church.[[cite:g70-cadw-llanbabo]]",
     "## St Pabo’s, Llanbabo",
     "The little church at Llanbabo keeps walls of the twelfth century, and it was already standing when the Norwich Valuation recorded it in 1254. Over its south doorway three weathered stone heads, probably of the twelfth century, look down beside stones carved in zigzags, and inside are a twelfth-century font and a medieval roof. It is listed at Grade II* as a church scarcely altered, a rare survivor in Anglesey, where twenty-seven of the old churches were rebuilt in the nineteenth century.[[cite:g70-cadw-llanbabo]]",
 ], cy=[
     "## Y brenin ar y garreg",
-    "Mae carreg Pabo, o’r bedwaredd ganrif ar ddeg, yn dangos y brenin ei hun: gŵr barfog yn gwisgo coron, teyrnwialen yn ei law dde, ei ben yn gorffwys ar glustog dan fwa, ar gefndir o flodau. Mae ei harysgrif Ladin dreuliedig yn dechrau HIC IACET PABO POST PRIID, yma y gorwedd Pabo Post Prydain. Yn ôl hanes Lewis Morris, cafodd y torrwr beddau hi yn y fynwent gyferbyn â’r drws deheuol wrth dorri bedd yn ail hanner yr ail ganrif ar bymtheg, a heddiw saif yn erbyn y mur gogleddol y tu mewn i’r eglwys.[[cite:g70-cadw-llanbabo]]",
+    "Mae carreg Pabo, o’r bedwaredd ganrif ar ddeg, yn dangos y brenin ei hun: gŵr barfog yn gwisgo coron, teyrnwialen yn ei law dde, ei ben yn gorffwys ar glustog dan fwa, ar gefndir o flodau. Mae ei harysgrif Ladin dreuliedig yn dechrau HIC IACET PABO POST PRIID, yma y gorwedd Pabo Post Prydain. Heddiw saif yn erbyn y mur gogleddol y tu mewn i’r eglwys.[[cite:g70-cadw-llanbabo]]",
     "## Eglwys Pabo, Llanbabo",
     "Mae’r eglwys fach yn Llanbabo yn cadw muriau o’r ddeuddegfed ganrif, ac roedd yn sefyll eisoes pan gofnododd Trethiant Norwich hi yn 1254. Uwchben ei drws deheuol mae tri phen carreg treuliedig, o’r ddeuddegfed ganrif mae’n debyg, yn edrych i lawr wrth ymyl cerrig wedi’u cerfio’n igam-ogam, a thu mewn mae bedyddfaen o’r ddeuddegfed ganrif a tho canoloesol. Mae’n rhestredig Gradd II* fel eglwys na newidiwyd fawr arni, goroeswr prin ym Môn, lle ailgodwyd saith ar hugain o’r hen eglwysi yn y bedwaredd ganrif ar bymtheg.[[cite:g70-cadw-llanbabo]]",
 ])
@@ -39,12 +39,12 @@ CITES["pxk-rhy-dwb"] = src("Dictionary of Welsh Biography", "Y Bywgraffiadur", "
     url="https://biography.wales/article/s-RHYD-HAE-0590")
 ADD["rhydderch-hael"] = dict(en=[
     "## The Rock of the Clyde",
-    "His fortress still rises above the Clyde. Its British name, Alt Clut, means the Rock of the Clyde, and Adomnán, in his Life of Columba, tells of King Roderc, son of Tothal, who reigned on the Rock of Cluaith. Riderch, king of Dumbarton, died about 612, and the rock stayed the heart of the British kingdom until the Vikings of Dublin took it in 870, after a siege of four months.[[cite:g64-adomnan-columba,g50-essh-strathclyde,g70-hes-dumbarton]]",
+    "His fortress still rises above the Clyde. Its British name, Alt Clut, means the Rock of the Clyde, and Adomnán, in his Life of Columba, tells of King Roderc, son of Tothal, who reigned on the Rock of Cluaith. Riderch, king of Dumbarton, died about 612, and the rock stayed the heart of the British kingdom for more than two and a half centuries after him.[[cite:g64-adomnan-columba,g50-essh-strathclyde,g70-hes-dumbarton]]",
     "## A grave in Llŷn",
     "Wales kept him as one of its own. The Stanzas of the Graves in the Black Book of Carmarthen place the grave of Rhydderch at Aber-erch, by Pwllheli in Llŷn.[[cite:pxk-rhy-dwb]]",
 ], cy=[
     "## Craig Clud",
-    "Mae ei gaer yn dal i godi uwchben afon Clud. Ystyr ei henw Brythoneg, Alt Clut, yw Craig Clud, ac mae Adomnán, yn ei Fuchedd Columba, yn sôn am y Brenin Roderc fab Tothal, a deyrnasai ar Graig Cluaith. Bu farw Riderch, brenin Dumbarton, tua 612, a pharhaodd y graig yn galon y deyrnas Frythonig nes i Lychlynwyr Dulyn ei chipio yn 870, wedi gwarchae o bedwar mis.[[cite:g64-adomnan-columba,g50-essh-strathclyde,g70-hes-dumbarton]]",
+    "Mae ei gaer yn dal i godi uwchben afon Clud. Ystyr ei henw Brythoneg, Alt Clut, yw Craig Clud, ac mae Adomnán, yn ei Fuchedd Columba, yn sôn am y Brenin Roderc fab Tothal, a deyrnasai ar Graig Cluaith. Bu farw Riderch, brenin Dumbarton, tua 612, a pharhaodd y graig yn galon y deyrnas Frythonig am fwy na dwy ganrif a hanner wedi ei amser ef.[[cite:g64-adomnan-columba,g50-essh-strathclyde,g70-hes-dumbarton]]",
     "## Bedd yn Llŷn",
     "Cadwodd Cymru ef yn un o’i phobl ei hun. Mae Englynion y Beddau yn Llyfr Du Caerfyrddin yn gosod bedd Rhydderch yn Aber-erch, ger Pwllheli yn Llŷn.[[cite:pxk-rhy-dwb]]",
 ])
@@ -131,12 +131,12 @@ ADD["gwrthefyr"] = dict(en=[
     "## Protector in two languages",
     "The Latin title on the stone, protector, was one the Romans in the last years of their Empire gave to notable leaders beyond their rule, and Voteporix no doubt bore it by inheritance. His name is cut in ogham too, VOTECORIGAS, for Irish settlers held land in Dyfed, and in the eighth century the Déisi of Waterford claimed its kings as kin.[[cite:g43-lloyd-deisi,st-voteporix]]",
     "## Castell Dwyran",
-    "The stone came from the churchyard of Castell Dwyran, on the border of Pembrokeshire and Carmarthenshire, perhaps the chapel of a manor of the rulers of Dyfed. Found in 1895, it was given to the Carmarthenshire Museum in 1921, and it is kept there still at Abergwili.[[cite:g43-lloyd-deisi,st-voteporix,st-cofgar]]",
+    "The stone came from the churchyard of Castell Dwyran, on the border of Pembrokeshire and Carmarthenshire, perhaps the chapel of a manor of the rulers of Dyfed.[[cite:g43-lloyd-deisi,st-voteporix,st-cofgar]]",
 ], cy=[
     "## Amddiffynnydd mewn dwy iaith",
     "Roedd y teitl Lladin ar y garreg, protector, yn un a roddai’r Rhufeiniaid ym mlynyddoedd olaf eu Hymerodraeth i arweinwyr nodedig y tu hwnt i’w rheolaeth, ac yn ddiau etifeddodd Voteporix ef. Mae ei enw wedi’i dorri mewn ogam hefyd, VOTECORIGAS, oherwydd daliai ymsefydlwyr Gwyddelig dir yn Nyfed, ac yn yr wythfed ganrif hawliai’r Déisi o Waterford ei brenhinoedd yn berthnasau.[[cite:g43-lloyd-deisi,st-voteporix]]",
     "## Castell Dwyran",
-    "Daeth y garreg o fynwent Castell Dwyran, ar y ffin rhwng Sir Benfro a Sir Gaerfyrddin, capel maenor rheolwyr Dyfed efallai. Fe’i cafwyd yn 1895, a’i rhoi i Amgueddfa Sir Gaerfyrddin yn 1921, ac yno yn Abergwili y’i cedwir o hyd.[[cite:g43-lloyd-deisi,st-voteporix,st-cofgar]]",
+    "Daeth y garreg o fynwent Castell Dwyran, ar y ffin rhwng Sir Benfro a Sir Gaerfyrddin, capel maenor rheolwyr Dyfed efallai.[[cite:g43-lloyd-deisi,st-voteporix,st-cofgar]]",
 ])
 
 # ---------------------------------------------------------------- Cadwaladr

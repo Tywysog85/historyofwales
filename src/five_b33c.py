@@ -36,7 +36,7 @@ _c("f33c-lewis-asaph", _LEWS, "Asaph, St., in A Topographical Dictionary of Wale
    _BHO + "pp25-52")
 _c("f33c-dwb-laugharne", _DWBS, "LAUGHARNE, ROWLAND (died 1676?), Parliamentary major-general", _DWB,
    ("His mother was Janet, daughter of Sir Hugh Owen of Orielton; he may have served with the Earl of Essex in the Low Countries, and Essex had an estate at Lamphey near Pembroke; in 1644 he took the town and castle of Laugharne, and Cardigan castle capitulated on 29 December 1644; in February 1646 he went to the relief of Cardiff castle, whose governor Edward Pritchard was threatened by a rising in the Vale of Glamorgan; he was given the forfeited estates of John Barlow of Slebech, and in June 1647 his prompt action put down a rising in the Vale.",
-    "Ei fam oedd Janet, merch Syr Hugh Owen o Orielton; efallai iddo wasanaethu gydag Iarll Essex yn yr Iseldiroedd, ac roedd gan Essex stad yn Llandyfái ger Penfro; yn 1644 cipiodd dref a chastell Talacharn, ac ildiodd castell Aberteifi ar 29 Rhagfyr 1644; ym Mawrth 1646 aeth i achub castell Caerdydd, y bygythid ei lywodraethwr Edward Pritchard gan wrthryfel ym Mro Morgannwg; cafodd stadau fforffed John Barlow o Slebets, ac ym Mehefin 1647 rhoddodd daw ar wrthryfel yn y Fro yn ddiymdroi."),
+    "Ei fam oedd Janet, merch Syr Hugh Owen o Orielton; efallai iddo wasanaethu gydag Iarll Essex yn yr Iseldiroedd, ac roedd gan Essex stad yn Llandyfái ger Penfro; yn 1644 cipiodd dref a chastell Talacharn, ac ildiodd castell Aberteifi ar 29 Rhagfyr 1644; ym mis Chwefror 1646 aeth i achub castell Caerdydd, y bygythid ei lywodraethwr Edward Pritchard gan wrthryfel ym Mro Morgannwg; cafodd stadau fforffed John Barlow o Slebets, ac ym Mehefin 1647 rhoddodd daw ar wrthryfel yn y Fro yn ddiymdroi."),
    "https://biography.wales/article/s-LAUG-ROW-1676")
 _c("f33c-dwb-janewilliams", _DWBS, "WILLIAMS, JANE (Ysgafell; 1806 - 1885), historian and writer", _DWB,
    ("Born in Chelsea in 1806 and descended from Henry Williams of Ysgafell near Newtown, she spent the first half of her life at Neuadd Felen near Talgarth, where she learnt Welsh and met Lady Llanover; in 1848 she published, anonymously, Artegall; or Remarks on the Reports of the Commissioners of Inquiry into the State of Education in Wales, examining the reliability of the witnesses and quoting the Reports to disprove their generalisations; her History of Wales (1869) was not superseded until the work of J. E. Lloyd.",
@@ -227,7 +227,7 @@ ADD["event:Llanelwy"] = dict(
 ADD["person:rowland-laugharne"] = dict(
     en=[
         "## His Mother’s People",
-        "Laugharne’s roots went deep in the county he fought for. His mother was Janet, daughter of Sir Hugh Owen of Orielton, one of the great houses of south Pembrokeshire. In his youth, as page to the Earl of Essex, he may have gone with him on campaign in the Low Countries, and Essex himself had an estate at Lamphey, close to Pembroke. When Essex became Parliament’s commander-in-chief in 1643, that old bond no doubt helped to bring Laugharne to Pembroke’s side.[[cite:f33c-dwb-laugharne]]",
+        "Laugharne’s roots went deep in the county he fought for. His mother was Janet, daughter of Sir Hugh Owen of Orielton, one of the great houses of south Pembrokeshire. In his youth, as page to the Earl of Essex, he may have gone with him on campaign in the Low Countries, and Essex himself had an estate at Lamphey, close to Pembroke. When Essex became Parliament’s commander-in-chief in 1642, that old bond no doubt helped to bring Laugharne to Pembroke’s side.[[cite:f33c-dwb-laugharne]]",
         "## Laugharne and Cardigan",
         "Between his two campaigns against Gerard, Laugharne pressed on with the help of seamen. He took the town and castle of Laugharne, the place from which his family took its name, and threatened the Royalist garrison at Carmarthen. Cardigan Castle was besieged and gave itself up on 29 December 1644.[[cite:f33c-dwb-laugharne]]",
         "## To the Help of Cardiff",
@@ -235,7 +235,7 @@ ADD["person:rowland-laugharne"] = dict(
     ],
     cy=[
         "## Pobl ei fam",
-        "Roedd gwreiddiau Laugharne yn ddwfn yn y sir yr ymladdai drosti. Ei fam oedd Janet, merch Syr Hugh Owen o Orielton, un o dai mawr de Penfro. Yn ei ieuenctid, fel macwy i Iarll Essex, efallai iddo fynd gydag ef i ryfela yn yr Iseldiroedd, ac roedd gan Essex ei hun stad yn Llandyfái, yn ymyl Penfro. Pan ddaeth Essex yn brif gadlywydd y Senedd yn 1643, diau i’r hen gwlwm hwnnw helpu i ddod â Laugharne i ochr Penfro.[[cite:f33c-dwb-laugharne]]",
+        "Roedd gwreiddiau Laugharne yn ddwfn yn y sir yr ymladdai drosti. Ei fam oedd Janet, merch Syr Hugh Owen o Orielton, un o dai mawr de Penfro. Yn ei ieuenctid, fel macwy i Iarll Essex, efallai iddo fynd gydag ef i ryfela yn yr Iseldiroedd, ac roedd gan Essex ei hun stad yn Llandyfái, yn ymyl Penfro. Pan ddaeth Essex yn brif gadlywydd y Senedd yn 1642, diau i’r hen gwlwm hwnnw helpu i ddod â Laugharne i ochr Penfro.[[cite:f33c-dwb-laugharne]]",
         "## Talacharn ac Aberteifi",
         "Rhwng ei ddau ymgyrch yn erbyn Gerard, gwthiodd Laugharne ymlaen gyda help morwyr. Cipiodd dref a chastell Talacharn, y lle y cymerodd ei deulu ei enw ohono, a bygwth garsiwn y Brenhinwyr yng Nghaerfyrddin. Gwarchaewyd ar gastell Aberteifi ac fe’i hildiwyd ar 29 Rhagfyr 1644.[[cite:f33c-dwb-laugharne]]",
         "## I helpu Caerdydd",
@@ -372,7 +372,7 @@ ADD["person:lleurwg"] = dict(
     ],
     cy=[
         "## Tri archesgob",
-        "Aeth Sieffre o Fynwy â hanes Lleurwg ymhellach nag neb o’i flaen, a gwnaeth Gymru’n rhan ohono. Wedi i Ffagan a Dyfan fedyddio’r brenin a’i bobl, ysgrifennodd, troesant offeiriadaeth baganaidd Prydain yn eglwys Gristnogol: lle bu wyth ar hugain o fflamyniaid gwnaethant esgobion, a lle bu tri archfflamyn, archesgobion. Y tair prif sedd oedd Llundain, Efrog a Dinas y Llengoedd ar afon Wysg, Caerllion. Dan Lundain roedd Lloegr a Chernyw, dan Efrog y gogledd, a dan Ddinas y Llengoedd roedd Cymru, a wahenir oddi wrth Loegr gan Hafren.[[cite:f33c-gm-lucius]]",
+        "Aeth Sieffre o Fynwy â hanes Lleurwg ymhellach na neb o’i flaen, a gwnaeth Gymru’n rhan ohono. Wedi i Ffagan a Dyfan fedyddio’r brenin a’i bobl, ysgrifennodd, troesant offeiriadaeth baganaidd Prydain yn eglwys Gristnogol: lle bu wyth ar hugain o fflamyniaid gwnaethant esgobion, a lle bu tri archfflamyn, archesgobion. Y tair prif sedd oedd Llundain, Efrog a Dinas y Llengoedd ar afon Wysg, Caerllion. Dan Lundain roedd Lloegr a Chernyw, dan Efrog y gogledd, a dan Ddinas y Llengoedd roedd Cymru, a wahenir oddi wrth Loegr gan Hafren.[[cite:f33c-gm-lucius]]",
         "## Cadarnhad yn Rhufain",
         "Wedi gorffen eu gwaith, medd Sieffre wedyn, aeth y ddau athro yn ôl i Rufain a gofyn i’r Pab gadarnhau’r hyn a wnaethent. Gyda’i gadarnhad daethant eto i Brydain, gan ddod â llawer eraill gyda hwy, a thrwy eu dysgeidiaeth hwy cryfhawyd cenedl y Brytaniaid yn y ffydd cyn pen dim.[[cite:f33c-gm-lucius]]",
         "## Rhoddion y brenin a’i fedd",
@@ -530,7 +530,7 @@ ADD["person:enid"] = dict(
     ],
     cy=[
         "## Pen y carw",
-        "Dechreuodd anrhydedd Enid yn llys Arthur gyda hela brenhinol. Roedd Gwenhwyfar wedi barnu na roddid pen y carw gwyn i neb nes dychwelyd Geraint, a phan ddaeth ef ag Enid i Gaerllion dywedodd y frenhines fod dyma achlysur addas i’w roi. Rhodder ef, meddai, yng nghyfieithiad Saesneg Arglwyddes Charlotte Guest, i Enid ferch Ynywl, y forwyn enwocaf, gan nad oedd rhyngddi hi a neb yno ddim ond cariad a chyfeillgarwch. Cymeradwyodd Arthur a’r holl lys, rhoddwyd y pen i Enid, ac o’r dydd hwnnw tyfodd ei bri ac roedd ei chyfeillion yn fwy na chynt.[[cite:f33c-guest-geraint]]",
+        "Dechreuodd anrhydedd Enid yn llys Arthur gyda hela brenhinol. Roedd Gwenhwyfar wedi barnu na roddid pen y carw gwyn i neb nes dychwelyd Geraint, a phan ddaeth ef ag Enid i Gaerllion dywedodd y frenhines mai dyma achlysur addas i’w roi. Rhodder ef, meddai, yng nghyfieithiad Saesneg yr Arglwyddes Charlotte Guest, i Enid ferch Ynywl, y forwyn enwocaf, gan nad oedd rhyngddi hi a neb yno ddim ond cariad a chyfeillgarwch. Cymeradwyodd Arthur a’r holl lys, rhoddwyd y pen i Enid, ac o’r dydd hwnnw tyfodd ei bri ac roedd ei chyfeillion yn fwy na chynt.[[cite:f33c-guest-geraint]]",
         "## Y Brenin Bychan",
         "Ar y ffordd hir daeth cyfaill i’w cynorthwyo. Marchogodd Gwiffred Petit, y Brenin Bychan, atynt pan glywodd fod Geraint mewn helynt, gosod Enid ar farch un o’i yswain, a mynd â’r ddau i lys perthynas iddo, lle croesawyd hwy’n llawen a daeth meddygon i iacháu clwyfau Geraint.[[cite:f33c-guest-geraint]]",
         "## Cae niwl",

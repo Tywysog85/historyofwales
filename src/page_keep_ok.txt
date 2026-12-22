@@ -2,6 +2,22 @@
 # Only for a deliberate change: a page moved or merged into another, a wrong reference or picture taken out by the fact-check.
 # One page a line, then why:   en/people/some-page   merged into en/people/other-page
 # The build takes the page's new counts into src/page_keep.tsv and removes its line by itself (commit both files).
+en/people/ffili   fact-check d6-01: repeated Life of Cenydd and Rhosili church lines cut
+cy/pobl/ffili   fact-check d6-01: repeated Life of Cenydd and Rhosili church lines cut
+en/people/ffagan   fact-check d6-01: Gerald quote given twice, in-text copy cut (block quote kept)
+cy/pobl/ffagan   fact-check d6-01: Gerald quote given twice, in-text copy cut (block quote kept)
+en/people/ffinan   fact-check d6-01: repeated Colman, Dromore and Midmar lines cut
+cy/pobl/ffinan   fact-check d6-01: repeated Colman, Dromore and Midmar lines cut
+en/people/george-herbert   fact-check d6-02: repeated daily prayers, nieces and Salisbury lines cut (told again later)
+cy/pobl/george-herbert   fact-check d6-02: repeated daily prayers, nieces and Salisbury lines cut (told again later)
+en/people/frances-hoggan   fact-check d6-02: BMA 1875 sentence given twice, first copy cut
+cy/pobl/frances-hoggan   fact-check d6-02: BMA 1875 sentence given twice, first copy cut
+en/people/gwenwynwyn   fact-check d8-00: unsourced line cut
+cy/pobl/gwenwynwyn   fact-check d8-00: unsourced line cut
+en/people/dafydd-ap-llywelyn   d3 fact-check read-through: third telling of his birth and Ednyfed cut (PR 1787)
+cy/pobl/dafydd-ap-llywelyn   d3 fact-check read-through: third telling cut (PR 1787)
+en/people/desmond-llewelyn   d4 fact-check read-through: repeats cut (PR 1791)
+cy/pobl/desmond-llewelyn   d4 fact-check read-through: repeats cut (PR 1791)
 en/people/hywel-ab-owain   read-through: cut repeated Lloyd verdict line (fact-check d9-02)
 cy/pobl/hywel-ab-owain   read-through: cut repeated Lloyd verdict line (fact-check d9-02)
 en/people/elen-luyddog   d5-02 read-through: cut repeated Arfon, Sulpicius and sons sentences

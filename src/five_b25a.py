@@ -425,7 +425,7 @@ ADD["person:maelgwn-ap-rhys"] = dict(
         "Maelgwn kept faith with Llywelyn through the years of struggle that followed. When the Earl Marshal won Cardigan and Carmarthen in 1223, Llywelyn made peace with the king at Montgomery, with his allies Rhys Gryg and Maelgwn beside him. Under the terms, the princes of the south who had stood with him were to have back the lands the Earl Marshal had taken from them. It was, Lloyd wrote, the only serious check Llywelyn suffered in the whole reign of Henry III, and Maelgwn stood with him through it.[[cite:f25a-lloyd2-maelgwn]]",
         "A document of the time shows how much Maelgwn still held in 1222: Llandovery, Emlyn, Cemais, Ystlwyf, Gwinionydd and Mabwnion, the lands given to him at Aberdyfi in 1216.[[cite:f25a-lloyd2-maelgwn]]",
         "## Last Years",
-        "Maelgwn appears in the records for the last time on 20 November 1230. He died at Llannerch Aeron, and he was laid in the chapter house of Strata Florida, among his kin. His lands lay chiefly in Ceredigion below the Aeron.[[cite:f25a-lloyd2-maelgwn]] Through more than thirty years of war he had held to the country of his father, and his son Maelgwn Fychan held his lands after him.",
+        "Maelgwn appears in the records for the last time on 20 November 1230. He died at Llannerch Aeron, and he was laid in the chapter house of Strata Florida, among his kin. His lands lay chiefly in Ceredigion below the Aeron.[[cite:f25a-lloyd2-maelgwn]] Through more than thirty years of war he had held to the country of his father.",
     ],
     cy=[
         "## Llosgi Aberystwyth",
@@ -438,7 +438,7 @@ ADD["person:maelgwn-ap-rhys"] = dict(
         "Cadwodd Maelgwn ffydd â Llywelyn drwy flynyddoedd yr ymdrech a ddilynodd. Pan gipiodd yr Iarll Marsial Aberteifi a Chaerfyrddin yn 1223, gwnaeth Llywelyn heddwch â’r brenin yn Nhrefaldwyn, a’i gynghreiriaid Rhys Gryg a Maelgwn wrth ei ochr. Dan y telerau, roedd tywysogion y De a safasai gydag ef i gael yn ôl y tiroedd a gymerasai’r Iarll Marsial oddi arnynt. Hon, meddai Lloyd, oedd yr unig rwystr difrifol a gafodd Llywelyn yn holl deyrnasiad Harri III, a safodd Maelgwn gydag ef drwyddi.[[cite:f25a-lloyd2-maelgwn]]",
         "Dengys dogfen o’r cyfnod faint a ddaliai Maelgwn o hyd yn 1222: Llanymddyfri, Emlyn, Cemais, Ystlwyf, Gwynionydd a Mabwnion, y tiroedd a roddwyd iddo yn Aberdyfi yn 1216.[[cite:f25a-lloyd2-maelgwn]]",
         "## Y blynyddoedd olaf",
-        "Ymddengys Maelgwn yn y cofnodion am y tro olaf ar 20 Tachwedd 1230. Bu farw yn Llannerch Aeron, a’i osod yng nghabidyldy Ystrad Fflur, ymhlith ei geraint. Yng Ngheredigion islaw Aeron yr oedd ei diroedd gan mwyaf.[[cite:f25a-lloyd2-maelgwn]] Drwy fwy na deng mlynedd ar hugain o ryfel daliasai at wlad ei dad, a daliodd ei fab Maelgwn Fychan ei diroedd ar ei ôl.",
+        "Ymddengys Maelgwn yn y cofnodion am y tro olaf ar 20 Tachwedd 1230. Bu farw yn Llannerch Aeron, a’i osod yng nghabidyldy Ystrad Fflur, ymhlith ei geraint. Yng Ngheredigion islaw Aeron yr oedd ei diroedd gan mwyaf.[[cite:f25a-lloyd2-maelgwn]] Drwy fwy na deng mlynedd ar hugain o ryfel daliasai at wlad ei dad.",
     ],
 )
 
@@ -640,7 +640,7 @@ ADD["person:melangell"] = dict(
         "The Latin life calls Melangell the daughter of a king of Ireland, but the Welsh pedigrees give her a family of the north. The earliest and most trustworthy of them make her a granddaughter of Tudwal Tudclud, and they agree that her mother was Ethni Wyddeles. Tudwal was also the father of Rhydderch Hael, who won the battle of Arfderydd in 573, so Melangell was most likely his niece.[[cite:f25a-lbs3-melangell]]",
         "## The Head of the Brook",
         "Her valley has kept its old shape. Pennant, Samuel Lewis explained in 1849, means ‘the head of the brook’, for it lies near the source of the Tanat, which runs down to join the Efyrnwy near Llanymynech. In his day the village was only the church and four or five houses, in a valley shut in by hills on every side but the entrance. Half a mile below the church the vale divides around the rugged spur of Moel Dimmor, and at times a torrent pours down each of the cliffs in a waterfall.[[cite:f25a-lewis-pennant]]",
-        "Lewis was told that Melangell had lived for fifteen years in a small cell among the rocks near the church.[[cite:f25a-lewis-pennant]] Across the valley, a quarter of a mile to the south, Gwely Melangell, her bed, is shown in a cleft of Craig y Gwely.[[cite:f25a-lbs3-melangell]]",
+        "Across the valley, a quarter of a mile to the south, Gwely Melangell, her bed, is shown in a cleft of Craig y Gwely.[[cite:f25a-lbs3-melangell]]",
         "## A Prince in Sanctuary",
         "The sanctuary that Brochwel gave her was kept by the princes of Powys after him.[[cite:f25a-lbs3-melangell]] Lewis records that Iorwerth Drwyndwn, eldest son of Owain Gwynedd, fled to Pennant for shelter, and that he was killed not long after at Bwlch Croes Iorwerth, not far away. Of the two old figures in the church, local tradition holds that one is Iorwerth and the other Melangell.[[cite:f25a-lewis-pennant]]",
         "## The Church and Its Screen",
@@ -654,7 +654,7 @@ ADD["person:melangell"] = dict(
         "Geilw’r fuchedd Ladin Felangell yn ferch i frenin Iwerddon, ond rhydd yr achau Cymreig deulu o’r Gogledd iddi. Gwna’r cynharaf a’r mwyaf dibynadwy ohonynt hi’n wyres i Dudwal Tudclud, ac maent yn cytuno mai Ethni Wyddeles oedd ei mam. Tudwal hefyd oedd tad Rhydderch Hael, a enillodd frwydr Arfderydd yn 573, felly yn ôl pob tebyg roedd Melangell yn nith iddo.[[cite:f25a-lbs3-melangell]]",
         "## Pen y nant",
         "Cadwodd ei chwm ei hen ffurf. Ystyr Pennant, eglurodd Samuel Lewis yn 1849, yw ‘pen y nant’, oherwydd gorwedd ger tarddiad Tanat, sy’n rhedeg i lawr i ymuno ag Efyrnwy ger Llanymynech. Yn ei ddydd ef nid oedd y pentref ond yr eglwys a phedwar neu bump o dai, mewn cwm a gaeid gan fryniau ar bob ochr ond y fynedfa. Hanner milltir islaw’r eglwys rhennir y cwm o boptu i esgair garw Moel Dimmor, ac ar adegau tywallt cenllif i lawr pob un o’r clogwyni yn rhaeadr.[[cite:f25a-lewis-pennant]]",
-        "Dywedwyd wrth Lewis i Felangell fyw am bymtheng mlynedd mewn cell fechan ymhlith y creigiau ger yr eglwys.[[cite:f25a-lewis-pennant]] Ar draws y cwm, chwarter milltir i’r de, dangosir Gwely Melangell mewn hollt yng Nghraig y Gwely.[[cite:f25a-lbs3-melangell]]",
+        "Ar draws y cwm, chwarter milltir i’r de, dangosir Gwely Melangell mewn hollt yng Nghraig y Gwely.[[cite:f25a-lbs3-melangell]]",
         "## Tywysog mewn nawdd",
         "Cadwyd y nawdd a roes Brochwel iddi gan dywysogion Powys ar ei ôl.[[cite:f25a-lbs3-melangell]] Cofnoda Lewis i Iorwerth Drwyndwn, mab hynaf Owain Gwynedd, ffoi i Bennant am loches, ac iddo gael ei ladd yn fuan wedyn ym Mwlch Croes Iorwerth, heb fod ymhell. O’r ddwy hen ddelw yn yr eglwys, dywed traddodiad lleol mai Iorwerth yw un a Melangell y llall.[[cite:f25a-lewis-pennant]]",
         "## Yr eglwys a’i sgrîn",

@@ -232,16 +232,8 @@ _P("person:gwydion", [
 
 # ================================================================ Peulin
 _P("person:peulin", [
-    ("## The Head of Tŷ Gwyn",
-     "## Pennaeth y Tŷ Gwyn"),
-    ("Where the old master kept his school has been asked for centuries. Baring-Gould and Fisher thought it most probable that Paulinus followed Maucan as head of Tŷ Gwyn. Rhygyfarch says only that he lived on a certain island; Gerald of Wales called it Vecta Insula, the Isle of Wight; and copies of the Life of David from the fourteenth and fifteenth centuries place him ‘in insula Withlandi’.[[cite:f27b-lbs-peulin]]",
-     "Holwyd ers canrifoedd ble cadwai’r hen athro ei ysgol. Credai Baring-Gould a Fisher mai’r tebycaf yw i Beulin ddilyn Mawgan yn bennaeth y Tŷ Gwyn. Dywed Rhygyfarch yn unig iddo fyw ar ryw ynys; galwodd Gerallt Gymro hi’n Vecta Insula, Ynys Wyth; ac mae copïau o Fuchedd Dewi o’r bedwaredd a’r bymthegfed ganrif yn ei osod ‘in insula Withlandi’.[[cite:f27b-lbs-peulin]]"),
-    ("The Laws of Hywel Dda tell how Tŷ Gwyn ar Daf in Dyfed came by its name. Hywel, they say, ordered a house to be built there of white rods, as a lodge for him when he came hunting in Dyfed, and so it was called the White House. In the Church the place is Eglwys Fair Glyn Taf, and Whitland is its English name.[[cite:f27b-lbs-peulin]]",
-     "Mae Cyfreithiau Hywel Dda yn adrodd sut y cafodd y Tŷ Gwyn ar Daf yn Nyfed ei enw. Gorchmynnodd Hywel, meddant, godi tŷ yno o wiail gwynion, yn llety iddo pan ddeuai i hela yn Nyfed, ac felly y’i galwyd y Tŷ Gwyn. Yn yr Eglwys Eglwys Fair Glyn Taf yw’r lle, a Whitland yw ei enw Saesneg.[[cite:f27b-lbs-peulin]]"),
     ("## The Land of Paulinus",
      "## Tir Peulin"),
-    ("The saint’s name is written in the land and on its stones. In Cantref Gwarthaf, across the old boundary of Pembrokeshire and Carmarthenshire, lay a commote called Peuliniog, ‘the land of Paulinus’. The name Paulinus is cut on two other early stones, at Port Talbot and at Llandysilio in Pembrokeshire, and Sir John Rhŷs wrote on the Caeo inscription in The Origin of the Welsh Englyn in 1905.[[cite:f27b-lbs-peulin]]",
-     "Mae enw’r sant wedi’i ysgrifennu ar y tir ac ar ei feini. Yng Nghantref Gwarthaf, ar draws hen ffin sir Benfro a sir Gaerfyrddin, roedd cwmwd o’r enw Peuliniog, ‘tir Peulin’. Mae’r enw Paulinus wedi’i dorri ar ddau faen cynnar arall, ym Mhort Talbot ac yn Llandysilio yn sir Benfro, ac ysgrifennodd Syr John Rhŷs ar arysgrif Caeo yn The Origin of the Welsh Englyn yn 1905.[[cite:f27b-lbs-peulin]]"),
     ("The Dictionary of Welsh Biography adds a pillar-stone in the parish of Llantrisant in Anglesey that may also name him. It notes too that in the old parish of Llandingad, by Llandovery, both Capel Peulin and the chapel of Nant-y-bai were dedicated to him, and that 22 November is probably the true day of his feast.[[cite:f27b-dwb-paulinus]]",
      "Mae’r Bywgraffiadur yn ychwanegu maen hir ym mhlwyf Llantrisant ym Môn a all ei enwi yntau. Mae’n nodi hefyd fod Capel Peulin a chapel Nant-y-bai ill dau, yn hen blwyf Llandingad ger Llanymddyfri, wedi’u cysegru iddo, a’i bod yn debyg mai 22 Tachwedd yw gwir ddydd ei ŵyl.[[cite:f27b-dwb-paulinus]]"),
     ("## Paulinus and Paul Aurelian",

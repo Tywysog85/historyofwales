@@ -186,19 +186,26 @@ html.menu-open { overflow: hidden }
    tools/make_marquee_pictures.py); a pale wash over the picture keeps the letters light enough to read on the dark band. */
 .marquee { position: relative; border-block: 1px solid var(--line); padding-block: 1rem .9rem; background: var(--night); -webkit-user-select: none; user-select: none }
 /* the fade at each end is on the moving words only, so the pause button over the band stays sharp (4 Dec 2026) */
-.marquee .mq-top { -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent) }
+/* the words fade out at both ends under two strips of the band's own colour, never with a mask: Firefox moves nothing inside a masked
+   box on the compositor, so the words froze whenever the page was busy (22 Dec 2026) */
+.marquee .mq-top { position: relative }
+.marquee .mq-top::before, .marquee .mq-top::after { content: ""; position: absolute; z-index: 1; top: 0; bottom: 0; left: 0; width: 8%; pointer-events: none; background: linear-gradient(90deg, var(--night), transparent) }
+.marquee .mq-top::after { left: auto; right: 0; background: linear-gradient(270deg, var(--night), transparent) }
 .mq-top { overflow: hidden; cursor: grab; touch-action: pan-y }
-.marquee .track { will-change: transform; backface-visibility: hidden }  /* moved by a GPU transform in app.js, so it glides without stutter */
+.marquee .mq-g { display: flex; align-items: center; gap: inherit; flex: none; will-change: transform; backface-visibility: hidden }  /* groups of three words, each moved by a GPU transform in app.js; the whole strip in one piece is too wide for Firefox to glide (22 Dec 2026) */
 /* the words wait, see-through but holding their place, until their font has arrived; app.js then adds .mq-on and they fade in
    already moving at the right width (Ifan, 18 Dec 2026). html.rv-all is the safety net if app.js never runs. */
 html.js .marquee .track { opacity: 0; transition: opacity .35s ease }
 html.js .marquee.mq-on .track, html.rv-all .marquee .track { opacity: 1 }
 .mq-top::-webkit-scrollbar { display: none }
+/* if the band never starts moving (no scripts, or app.js failed), its words wrap onto more lines so every one can be reached (review list 7, no. 151) */
+html:not(.js) .marquee .track, html.rv-all .marquee:not(.mq-on) .track { flex-wrap: wrap; width: auto; justify-content: center; row-gap: .8rem; font-size: clamp(1.6rem, 3.4vw, 2.6rem) }
+html:not(.js) .marquee .track [aria-hidden="true"], html.rv-all .marquee:not(.mq-on) .track [aria-hidden="true"] { display: none }
 .marquee .track { display: flex; align-items: center; gap: 1.6rem; width: max-content; padding-inline: 1.1rem; font-family: var(--f-display); font-size: clamp(2.35rem, 6vw, 4.3rem); line-height: 1; white-space: nowrap }
 .marquee.drag, .marquee.drag .mq-top { cursor: grabbing }
 .marquee a { color: var(--ink); text-decoration: none; -webkit-user-drag: none }
 .marquee.drag a { pointer-events: none }
-.marquee .track > i { display: flex; align-items: center; flex: none }
+.marquee .track i { display: flex; align-items: center; flex: none }
 .marquee .mq-drag { height: .62em; width: auto; display: block; filter: drop-shadow(0 1px 2px rgba(0, 0, 0, .5)) }
 .marquee .mq-daff { height: .58em; width: .58em; display: block }
 /* the words sit in boxes one line high, but the tails of g, y and p hang below that line. The padding makes the box (and the
@@ -493,6 +500,9 @@ a.sym { color: inherit; text-decoration: none; transition: border-color .2s } a.
 .g-cnt { font: 500 .78rem var(--f-mono); color: var(--gold) }
 .g-blurb { margin: .5rem 0 1.1rem }
 .gallery { columns: 3 17rem; column-gap: 1rem }
+.g-cell { break-inside: avoid }
+.g-go { display: block; margin: -.5rem 0 1rem; font: 500 .8rem var(--f-mono); color: var(--gold) }
+html.js .g-go { display: none }
 .g-item { position: relative; display: block; break-inside: avoid; margin-bottom: 1rem; border-radius: 16px; overflow: hidden; border: 1px solid var(--line); background: var(--card); text-decoration: none; color: #fff }
 .g-item img { display: block; width: 100%; height: auto; aspect-ratio: var(--ar, 4 / 3); object-fit: cover; transition: transform .8s var(--ease) }
 .g-item:hover img, .g-item:focus-visible img { transform: scale(1.04) }
@@ -927,6 +937,7 @@ section.page-top { padding-top: clamp(1.5rem, 4vw, 3rem) }
 .shelf { scroll-margin-top: 5rem } .shelf li { scroll-margin-top: 6rem }
 .shelf li:target { border-left-color: var(--gold); background: color-mix(in srgb, var(--gold) 8%, transparent) }
 .refs .ref-on { display: block; margin-top: .25rem; font-size: .82rem; color: #9aa0ad }
+.refs .ref-on .ref-more { display: inline } .refs .ref-on .ref-more[open] { display: block; margin-top: .2rem } .refs .ref-more summary { display: inline; cursor: pointer; color: var(--gold); text-decoration: underline }
 @media print { .author { border-color: #999; background: none; color: #000 } .shelf-chips { display: none } }
 .author h3 + p:not(.au-d) { margin-top: .5rem }
 .refs .refs-all { margin: 1.3rem 0 0; font-size: .92rem } .refs .refs-all a { color: var(--gold); text-decoration: none; font-weight: 600 }
@@ -990,13 +1001,14 @@ a.wl-go:focus-visible { outline: none }
   #tl-teaser .chip > i { position: absolute; left: .6rem; top: 50% }
   #tl-teaser .chip { position: relative; flex-direction: column; justify-content: center; gap: .1rem; text-align: center; white-space: normal; min-height: 48px; border-radius: 14px; padding: .5rem .6rem; font-size: .92rem; line-height: 1.25 }
   /* the words band under the hero: the six Menu headings two a row, standing still, instead of a sideways strip (Ifan, 23 Nov 2026) */
-  .marquee, .marquee .mq-top { -webkit-mask-image: none; mask-image: none }
+  .marquee .mq-top::before, .marquee .mq-top::after { display: none }
   .marquee { padding-block: .9rem }
   .mq-top { overflow: visible; cursor: auto }
   .marquee .mq-pause { display: none }
-  .marquee .track { transform: none !important; will-change: auto }
+  .marquee .track { transform: none !important }
   .marquee .track { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); width: auto; gap: .5rem 1rem; white-space: normal; font-size: clamp(1.45rem, 6.4vw, 1.9rem); line-height: 1.15; opacity: 1 }
-  .marquee .track > i, .marquee .track a[aria-hidden] { display: none }
+  .marquee .mq-g { display: contents }
+  .marquee .track i, .marquee .track a[aria-hidden] { display: none }
   .marquee .track a { padding: .35rem 0; border-bottom: 1px solid var(--line) }
   /* EN / CY: a bigger pair to tap on phones (Ifan, 23 Nov 2026) */
   .nav .lang button, .nav .lang a { min-height: 40px; min-width: 44px; padding: .3rem .65rem !important; font-size: .95rem; display: inline-flex; align-items: center; justify-content: center }
@@ -1364,7 +1376,7 @@ a:hover > .card-ban img, .wl-card:hover > .card-ban img { transform: scale(1.04)
   .tabbar .tb { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .2rem; min-height: 44px; padding: .35rem .2rem; background: none; border: 0; color: #c9ccd4; font: 600 .72rem/1.1 var(--f-body); text-decoration: none; cursor: pointer; -webkit-tap-highlight-color: transparent }
   .tabbar .tb svg { width: 1.35rem; height: 1.35rem }
   .tabbar .tb > span:last-child { white-space: nowrap; max-width: 100%; overflow: hidden; text-overflow: ellipsis }
-  .tabbar .tb[aria-current="page"], .tabbar .tb[aria-expanded="true"] { color: var(--dragon) }
+  .tabbar .tb[aria-current="page"], .tabbar .tb[aria-current="true"], .tabbar .tb[aria-expanded="true"] { color: var(--dragon) }
   .tabbar .tb:active { background: rgba(255,255,255,.05) }
   .tabbar .bars { position: relative; display: block; width: 1.35rem; height: 1.35rem }
   .tabbar .bars i { position: absolute; left: .15rem; right: .15rem; height: 2px; border-radius: 2px; background: currentColor; transition: transform .25s var(--ease), top .25s var(--ease) }

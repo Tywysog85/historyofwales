@@ -618,7 +618,7 @@ LONG["margaret-lloyd-george"] = dict(
         "|| Born | 4 November 1864[[cite:d8b-mlg-dwb]]",
         "|| Parents | Richard and Mary Owen, Mynydd Ednyfed, Cricieth[[cite:d8b-mlg-cy,pm-dlg-dwb]]",
         "|| Educated | Dr Williams’ School, Dolgellau[[cite:d8b-mlg-dwb]]",
-        "|| Chapel | Seion, Cricieth (Calvinistic Methodist), all her life[[cite:d8b-mlg-dwb]]",
+        "|| Chapel | Seion, Criccieth (Calvinistic Methodist), all her life[[cite:d8b-mlg-dwb]]",
         "|| Married | David Lloyd George, 24 January 1888[[cite:d8b-mlg-dwb,pm-dlg-dwb]]",
         "|| Children | Richard, Mair Eluned, Olwen, Gwilym and Megan[[cite:d8b-mlg-cy]]",
         "|| Home | Bryn Awelon, Cricieth, from 1908[[cite:d8b-mlg-dwb]]",

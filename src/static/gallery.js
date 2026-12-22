@@ -13,7 +13,9 @@
     secs.forEach(function (s) { s.hidden = cat !== "all" && s.dataset.cat !== cat; });
     if (scroll) {
       var bar = document.querySelector(".g-secs");
-      if (bar) window.scrollTo({ top: bar.getBoundingClientRect().top + window.scrollY - 130, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+      /* the real height of the top bar, so the chips land just under it on every screen (review list 8, no. 191) */
+      var nav = document.querySelector(".nav, header.top, .topbar"), off = (nav ? nav.getBoundingClientRect().height : 64) + 12;
+      if (bar) window.scrollTo({ top: bar.getBoundingClientRect().top + window.scrollY - off, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
     }
   }
   chips.forEach(function (c) {
@@ -55,7 +57,9 @@
     if (a.dataset.go) go.href = a.dataset.go;
     // load the next picture early so it shows at once
     var nx = list[(cur + 1) % list.length];
-    if (nx) (new Image()).src = nx.dataset.full;
+    /* the next photo is fetched ahead only when the reader hasn't asked to save data (review list 3, no. 90) */
+    var save = navigator.connection && (navigator.connection.saveData || /(^|-)2g$/.test(navigator.connection.effectiveType || ""));
+    if (nx && !save) (new Image()).src = nx.dataset.full;
   }
   document.addEventListener("click", function (ev) {
     var a = ev.target.closest && ev.target.closest(".g-item");
@@ -74,13 +78,17 @@
     if (ev.key === "ArrowRight") { ev.preventDefault(); open(cur + 1); }
     else if (ev.key === "ArrowLeft") { ev.preventDefault(); open(cur - 1); }
   });
-  box.addEventListener("close", function () { img.removeAttribute("src"); box.querySelector(".g-live").textContent = ""; var a = list[cur]; if (a) a.focus({ preventScroll: true }); });
+  /* back on the page, the photo last looked at is scrolled into view before it takes the focus (review list 3, no. 56) */
+  box.addEventListener("close", function () { img.removeAttribute("src"); box.querySelector(".g-live").textContent = ""; var a = list[cur]; if (a) { try { a.scrollIntoView({ block: "nearest" }); } catch (e) {} a.focus({ preventScroll: true }); } });
   // swipe on phones
   var x0 = null, y0 = 0;
   var stage = box.querySelector(".g-stage");
-  stage.addEventListener("touchstart", function (ev) { x0 = ev.touches[0].clientX; y0 = ev.touches[0].clientY; }, { passive: true });
+  /* one finger only: a second finger (pinch to zoom) cancels the swipe, so zooming never flips or closes the photo (review list 3, no. 57) */
+  stage.addEventListener("touchstart", function (ev) { if (ev.touches.length > 1) { x0 = null; return; } x0 = ev.touches[0].clientX; y0 = ev.touches[0].clientY; }, { passive: true });
+  stage.addEventListener("touchcancel", function () { x0 = null; }, { passive: true });
   stage.addEventListener("touchend", function (ev) {
-    if (x0 === null) return;
+    if (x0 === null || ev.touches.length) { x0 = null; return; }
+    if (window.visualViewport && visualViewport.scale > 1.05) { x0 = null; return; }   /* zoomed in: the finger pans the photo */
     var dx = ev.changedTouches[0].clientX - x0, dy = ev.changedTouches[0].clientY - y0;
     x0 = null;
     if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) open(cur + (dx < 0 ? 1 : -1));

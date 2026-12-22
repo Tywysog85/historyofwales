@@ -8245,7 +8245,7 @@
 "|| Priodolir i | Arthur ei hun"
 ],
 "tail": null,
-"text": "606ab33763e55561"
+"text": "4793ea4334dbed0d"
 },
 "duw-yn-cymorth": {
 "bangs": [
@@ -24263,11 +24263,22 @@
 },
 "saints-descent": {
 "bangs": [],
-"cites": {},
+"cites": {
+"g1a-seintiadur-cadog": "ad8e4db59d7a00dd"
+},
 "figs": {},
 "quotes": {
-"cy": [],
-"en": []
+"cy": [
+"Maelog ap Caw o Frydain. — Llanvaelog. Mon.",
+"a oresgynnodd môr eu tir",
+"yma y teruyna bonhed seint kymry"
+],
+"en": [
+"Maelog ap Caw o Frydain. — Llanvaelog. Mon.",
+"a cardinal of Rome",
+"whose land the sea overwhelmed",
+"yma y teruyna bonhed seint kymry"
+]
 },
 "refs": [
 "1070ba9d4c0667c7"

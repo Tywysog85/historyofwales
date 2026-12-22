@@ -1,0 +1,8 @@
+"""In Brief for the cantref of Eginog (the Cantrefi of Wales section, 22 Dec 2026), from the page's own text."""
+
+BRIEF = {
+    "place-cantref-eginog.html": dict(
+        en='Cantref Eginog was the third cantref of Ystrad Tywi, the land between the Tywi and the Tawe, and it held the commotes of Cydweli, Carnwyllion and Gŵyr; Cydweli and Gŵyr keep their names as Kidwelly and Gower, and Llanelli grew up in Carnwyllion. In it lie Goat’s Hole at Paviland, where the Red Lady, a man buried some 33,000 years ago, was found in 1823, and Arthur’s Stone on Cefn Bryn; in 1136 Gwenllian ferch Gruffudd led an army against the Norman castle of Kidwelly and fell at Maes Gwenllian. The Lord Rhys overran Gower and Carnwyllion in 1189 and rebuilt Kidwelly castle in 1190, Llywelyn ab Iorwerth won Swansea in 1217, and under the Laws in Wales Act 1535 Gower went to Glamorgan and Kidwelly and Carnwyllion to Carmarthenshire.',
+        cy='Cantref Eginog oedd trydydd cantref Ystrad Tywi, y wlad rhwng Tywi a Thawe, ac ynddo roedd cymydau Cydweli, Carnwyllion a Gŵyr, a Llanelli yng Ngharnwyllion. Ynddo mae Ogof yr Afr ym Mhaviland, lle cafwyd hyd i’r Arglwyddes Goch, dyn a gladdwyd tua 33,000 o flynyddoedd yn ôl, yn 1823, a Maen Ceti ar Gefn Bryn; yn 1136 arweiniodd Gwenllian ferch Gruffudd fyddin yn erbyn castell Normanaidd Cydweli a syrthio ym Maes Gwenllian. Goresgynnodd yr Arglwydd Rhys Ŵyr a Charnwyllion yn 1189 ac ailgodi castell Cydweli yn 1190, enillodd Llywelyn ab Iorwerth Abertawe yn 1217, a than Ddeddf Cyfreithiau yng Nghymru 1535 aeth Gŵyr i Forgannwg a Chydweli a Charnwyllion i Sir Gaerfyrddin.',
+        about=dict(jobTitle=None, events=[], alternateName=None, homeLocation=None)),
+}

@@ -655,7 +655,7 @@ LONG["gwen-john"] = dict(
         "## The brother of Gwen John",
         "Her brother Augustus, who called her pictures ‘simply staggering’, foresaw how the world would come to see them.[[cite:g51-tate-johns]]",
         "> In fifty years’ time I will be known as the brother of Gwen John. | Augustus John",
-        "He was right. Her reputation has risen steadily since her memorial exhibition of 1946, and she is now recognised in Britain and America as one of the best painters of the twentieth century. In 1976 the National Museum of Wales acquired the rest of her work from her nephew, including more than a thousand drawings, and her paintings are treasured today in Cardiff and at the Tate.[[cite:pm-gj-dwb,g51-bbc-gwenjohn2008]]",
+        "He was right. Her reputation has risen steadily since her memorial exhibition of 1946, and she is now recognised, in America as in Britain, as one of the best British painters of the twentieth century. In 1976 the National Museum of Wales acquired the rest of her work from her nephew, including more than a thousand drawings, and her paintings are treasured today in Cardiff and at the Tate.[[cite:pm-gj-dwb,g51-bbc-gwenjohn2008]]",
     ],
     cy=[
         "Treuliodd Gwen John o Hwlffordd a Dinbych-y-pysgod y rhan fwyaf o’i hoes yn peintio’n dawel yn Ffrainc, un llun bach, llonydd ar y tro. Yn ystod ei hoes taflodd ei brawd enwog Augustus gysgod drosti. Heddiw fe’i cydnabyddir yn un o beintwyr Prydeinig gorau’r ugeinfed ganrif, yn union fel y rhagwelodd Augustus.[[cite:pm-gj-dwb,g51-tate-johns,g51-bbcarts-gwenjohn]]",
@@ -683,7 +683,7 @@ LONG["gwen-john"] = dict(
         "## Brawd Gwen John",
         "Rhagwelodd ei brawd Augustus, a alwodd ei lluniau’n ‘simply staggering’, sut y deuai’r byd i’w gweld.[[cite:g51-tate-johns]]",
         "> Ymhen hanner can mlynedd byddaf yn cael fy adnabod fel brawd Gwen John. | Augustus John",
-        "Roedd yn iawn. Mae ei bri wedi codi’n gyson ers ei harddangosfa goffa yn 1946, ac fe’i cydnabyddir bellach ym Mhrydain ac America yn un o beintwyr gorau’r ugeinfed ganrif. Yn 1976 prynodd Amgueddfa Genedlaethol Cymru weddill ei gwaith gan ei nai, gan gynnwys dros fil o luniadau, ac mae ei pheintiadau’n drysorau heddiw yng Nghaerdydd ac yn y Tate.[[cite:pm-gj-dwb,g51-bbc-gwenjohn2008]]",
+        "Roedd yn iawn. Mae ei bri wedi codi’n gyson ers ei harddangosfa goffa yn 1946, ac fe’i cydnabyddir bellach, yn America fel ym Mhrydain, yn un o beintwyr Prydeinig gorau’r ugeinfed ganrif. Yn 1976 prynodd Amgueddfa Genedlaethol Cymru weddill ei gwaith gan ei nai, gan gynnwys dros fil o luniadau, ac mae ei pheintiadau’n drysorau heddiw yng Nghaerdydd ac yn y Tate.[[cite:pm-gj-dwb,g51-bbc-gwenjohn2008]]",
     ],
     refs=[ENCYC],
 )

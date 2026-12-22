@@ -26,7 +26,24 @@
     var vs = speechSynthesis.getVoices();
     return vs.filter(function (v) { return /^en-GB/i.test(v.lang); })[0] || vs.filter(function (v) { return /^en/i.test(v.lang); })[0] || null;
   }
-  function speak(text, guide) {
+  /* when no recording plays and the device has no Welsh voice, an English voice reads the sound guide: the word says so
+     beside the button, with a Try again for the recording (review list 6, no. 99) */
+  function note(btn, failed, text, guide) {
+    if (!btn || !btn.parentNode) return;
+    var old = btn.parentNode.querySelector(".cyw-approx"); if (old) old.remove();
+    var cyPage = document.documentElement.classList.contains("cy");
+    var m = document.createElement("small"); m.className = "cyw-approx"; m.setAttribute("role", "status");
+    m.textContent = cyPage ? " Sain fras, gan lais Saesneg." : " An approximate sound, read by an English voice.";
+    if (failed) {
+      var b = document.createElement("button"); b.type = "button"; b.className = "linkish";
+      b.textContent = cyPage ? "Rhoi cynnig arall ar y recordiad" : "Try the recording again";
+      b.onclick = function () { m.remove(); play(text, guide, btn); };
+      m.appendChild(document.createTextNode(" ")); m.appendChild(b);
+    }
+    btn.parentNode.insertBefore(m, btn.nextSibling);
+    setTimeout(function () { if (m.parentNode && !failed) m.remove(); }, 6000);
+  }
+  function speak(text, guide, btn, failed) {
     if (!canSpeak) return;
     var cy = welshVoice(), u;
     if (cy) { u = new SpeechSynthesisUtterance(text); u.voice = cy; u.lang = cy.lang; }
@@ -34,20 +51,24 @@
       /* no Welsh voice on this device: read the English sound guide instead */
       u = new SpeechSynthesisUtterance(guide.toLowerCase().replace(/…/g, "").replace(/-/g, " ").replace(/\bkh/g, "k").replace(/\bhl/g, "l"));
       var en = englishVoice(); if (en) { u.voice = en; u.lang = en.lang; }
+      note(btn, failed, text, guide);
     }
     u.rate = 0.8; speechSynthesis.cancel(); speechSynthesis.speak(u);
   }
   var current = null;
   function play(text, guide, btn) {
     var s = slug(text);
+    /* a new word stops the last one, recording and voice alike; a recording stopped on purpose never falls back to the voice,
+       and only the newest word may (review list 3, no. 29, 22 Dec 2026) */
     if (current) { try { current.pause(); } catch (e) {} current = null; }
+    if (canSpeak) { try { speechSynthesis.cancel(); } catch (e) {} }
     if (btn) { btn.classList.add("on"); setTimeout(function () { btn.classList.remove("on"); }, 1400); }
     if (AUDIO[s]) {
       var a = new Audio("audio/" + s + ".mp3"); current = a;
-      var p = a.play(); if (p && p.catch) p.catch(function () { speak(text, guide); });
+      var p = a.play(); if (p && p.catch) p.catch(function (err) { if (current === a && !(err && err.name === "AbortError")) speak(text, guide, btn, true); });
       return;
     }
-    speak(text, guide);
+    speak(text, guide, btn, false);
   }
   window.CYW_PLAY = play;
   if (canSpeak) { try { speechSynthesis.getVoices(); } catch (e) {} }
@@ -117,16 +138,23 @@
     draw();
   });
   /* the last seven days, as a list (welsh.html) */
+  /* each day in the list carries its real date, and the list is drawn again just after midnight, so a page left open
+     overnight never shows a word against the wrong day (review list 8, no. 188) */
+  var dayNo = function (d) { return Math.round(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5); };
   [].forEach.call(document.querySelectorAll("[data-wotd-week]"), function (el) {
+    function week() {
     var h = "";
     for (var k = 1; k <= 7; k++) {
       var x = dayOf(k), w = W[x.i];
-      h += '<li><span class="eyebrow">' + dateLabel(x.d, k) + '</span><b lang="cy">' + (cards.length ? '<button type="button" class="wotd-pick" data-wotd-pick="' + k + '" aria-label="' + esc(w[1] + " · " + (document.documentElement.lang === "cy" ? "Dangos yn y cerdyn" : "Show in the card")) + '">' + esc(w[1]) + "</button>" : esc(w[1])) + '</b><span class="say">' + esc(w[2]) + hearBtn(w[1], w[2], false) + "</span><span>" + bi(esc(w[3]), "Saesneg: " + esc(w[3])) + "</span></li>";
+      h += '<li><span class="eyebrow">' + dateLabel(x.d, k) + '</span><b lang="cy">' + (cards.length ? '<button type="button" class="wotd-pick" data-wotd-pick="' + dayNo(x.d) + '" aria-label="' + esc(w[1] + " · " + (document.documentElement.lang === "cy" ? "Dangos yn y cerdyn" : "Show in the card")) + '">' + esc(w[1]) + "</button>" : esc(w[1])) + '</b><span class="say">' + esc(w[2]) + hearBtn(w[1], w[2], false) + "</span><span>" + bi(esc(w[3]), "Saesneg: " + esc(w[3])) + "</span></li>";
     }
     el.innerHTML = h;
+    }
+    week();
+    (function tick() { var n = new Date(), m = new Date(n.getFullYear(), n.getMonth(), n.getDate() + 1, 0, 0, 5); setTimeout(function () { week(); cards.forEach(function (go) { go(0); }); tick(); }, m - n); })();
     el.addEventListener("click", function (ev) {
       var b = ev.target.closest("[data-wotd-pick]"); if (!b) return;
-      var k = +b.getAttribute("data-wotd-pick");
+      var k = Math.max(0, Math.min(7, dayNo(new Date()) - +b.getAttribute("data-wotd-pick")));
       cards.forEach(function (go) { go(k); });
       var c = document.querySelector("[data-wotd]");
       if (c && c.scrollIntoView) c.scrollIntoView({ block: "nearest", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });

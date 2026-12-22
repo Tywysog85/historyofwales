@@ -1,0 +1,30 @@
+"""Questions People Ask for the cantref of Gorfynydd (the Cantrefi of Wales section, 22 Dec 2026), from the page's own text."""
+
+FAQ = {
+    "place-cantref-gorfynydd.html": [
+        ("Where was Gorfynydd?",
+         "Gorfynydd was the western cantref of Morgannwg. J. E. Lloyd wrote that it stretched from the mouth of the Tawe to the mouth of the Thaw, so it took in Neath, Margam, Kenfig, Ogmore and Llantwit Major. Across the Thaw lay the cantref of Penychen, reaching to the Taff.",
+         "Ble roedd Gorfynydd?",
+         "Gorfynydd oedd cantref gorllewinol Morgannwg. Ysgrifennodd J. E. Lloyd ei fod yn ymestyn o aber Tawe i aber Ddawan, felly roedd Castell-nedd, Margam, Cynffig, Ogwr a Llanilltud Fawr ynddo. Dros Ddawan roedd cantref Penychen, yn cyrraedd hyd at Daf."),
+        ("What does the name Gorfynydd mean?",
+         "Gorfynydd is the form of the name in the Red Book of Hergest. Lloyd read it as ‘the land beyond the mountain’, as seen from Gower. Other old forms of the name are Gorenydd and Gorwennydd.",
+         "Beth yw ystyr yr enw Gorfynydd?",
+         "Gorfynydd yw ffurf yr enw yn Llyfr Coch Hergest. Darllenodd Lloyd ef fel ‘y tir y tu hwnt i’r mynydd’, o safbwynt Gŵyr. Ffurfiau hen eraill ar yr enw yw Gorenydd a Gorwennydd."),
+        ("What were the commotes of Gorfynydd?",
+         "The list in the Red Book of Hergest gives six: Rhwng Nedd a Thawe, Tir yr Hwndrwd, Rhwng Nedd ac Afan, Tir yr Iarll, Coety and Maenor Glyn Ogwr. Lloyd judged that these, as usually given, date from after the Norman conquest, as members of the lordship of Glamorgan. Tir yr Iarll, the Earl’s Land, was the country round Llangynwyd.",
+         "Beth oedd cymydau Gorfynydd?",
+         "Mae’r rhestr yn Llyfr Coch Hergest yn rhoi chwech: Rhwng Nedd a Thawe, Tir yr Hwndrwd, Rhwng Nedd ac Afan, Tir yr Iarll, Coety a Maenor Glyn Ogwr. Barnodd Lloyd fod y rhain, fel y’u rhoddir fel arfer, yn perthyn i’r cyfnod wedi’r goncwest Normanaidd, yn aelodau arglwyddiaeth Morgannwg. Tir yr Iarll oedd y wlad o amgylch Llangynwyd."),
+        ("Who were the lords of Afan?",
+         "They were the descendants of Iestyn ap Gwrgant, the last Welsh ruler of Morgannwg. After the Norman conquest his son Caradog became lord of Rhwng Nedd ac Afan, with its castle and borough of Aberavon. Caradog’s son Morgan ap Caradog stood with the Lord Rhys at Gloucester in 1175 and guided Gerald of Wales over the quicksands in 1188, and Morgan Gam helped Llywelyn ab Iorwerth take Neath castle in 1231.",
+         "Pwy oedd arglwyddi Afan?",
+         "Disgynyddion Iestyn ap Gwrgant, rheolwr Cymreig olaf Morgannwg, oedden nhw. Wedi’r goncwest Normanaidd daeth ei fab Caradog yn arglwydd Rhwng Nedd ac Afan, â’i chastell a’i bwrdeistref yn Aberafan. Safodd mab Caradog, Morgan ap Caradog, gyda’r Arglwydd Rhys yng Nghaerloyw yn 1175 a thywys Gerallt Gymro dros y tywod sugno yn 1188, a helpodd Morgan Gam Lywelyn ab Iorwerth i gipio castell Castell-nedd yn 1231."),
+        ("When were Neath Abbey and Margam Abbey founded?",
+         "Richard of Grainville gave the monks of Savigny land between the Neath and the Tawe for Neath Abbey in 1130, and it became Cistercian in 1147. Earl Robert of Gloucester founded Margam Abbey in 1147. Gerald of Wales wrote in 1188 that Margam was more famous for its charity than any other house of its order in Wales.",
+         "Pryd y sefydlwyd Abaty Nedd ac Abaty Margam?",
+         "Rhoddodd Richard de Grainville dir rhwng Nedd a Thawe i fynachod Savigny ar gyfer Abaty Nedd yn 1130, a daeth yn Sistersaidd yn 1147. Sefydlodd yr Iarll Robert o Gaerloyw Abaty Margam yn 1147. Ysgrifennodd Gerallt Gymro yn 1188 fod Margam yn enwocach am ei helusengarwch nag unrhyw dŷ arall o’i hurdd yng Nghymru."),
+        ("What became of Kenfig?",
+         "Kenfig was a borough with a castle near the mouth of the Kenfig river. The Welsh burned the town in 1167, 1185 and 1232, and the castle fell to Owain Glyndŵr. Then the sand came: John Leland saw the town and castle in ruins and almost choked with sand in 1538 or 1539, and an Act of Parliament of 1554 spoke of good ground in Glamorgan buried by sand.",
+         "Beth a ddaeth o Gynffig?",
+         "Bwrdeistref a chastell ger aber afon Cynffig oedd Cynffig. Llosgodd y Cymry’r dref yn 1167, 1185 ac 1232, a syrthiodd y castell i Owain Glyndŵr. Yna daeth y tywod: gwelodd John Leland y dref a’r castell yn adfeilion a bron wedi’u tagu gan dywod yn 1538 neu 1539, a soniodd Deddf Seneddol 1554 am dir da ym Morgannwg wedi’i gladdu dan dywod."),
+    ],
+}
