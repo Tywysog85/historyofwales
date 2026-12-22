@@ -9,6 +9,22 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-22", "Pumsaint: the Page Has Grown", "Pumsaint: Mae’r Dudalen wedi Tyfu",
+     "The page on Pumsaint has grown into a full story with new photos: the Roman fort and gold mines of Dolaucothi, the five saints, Lewys Glyn Cothi and the gold rush of the 1930s.",
+     "Mae’r dudalen am Pumsaint wedi tyfu’n stori lawn gyda lluniau newydd: y gaer Rufeinig a mwyngloddiau aur Dolaucothi, y pum sant, Lewys Glyn Cothi a rhuthr aur y 1930au.",
+     "town-pumsaint.html"),
+    ("2026-12-22", "Usk: the Page Has Grown", "Brynbuga: Mae’r Dudalen wedi Tyfu",
+     "The page on Usk has grown into a full story with new photos: the Roman fortress of Burrium, the castle and priory, Adam of Usk, Pwll Melyn and the japanners.",
+     "Mae’r dudalen am Brynbuga wedi tyfu’n stori lawn gyda lluniau newydd: caer Rufeinig Burrium, y castell a’r priordy, Adda o Frynbuga, Pwll Melyn a’r japanwyr.",
+     "town-usk.html"),
+    ("2026-12-22", "Pontarddulais: the Page Has Grown", "Pontarddulais: Mae’r Dudalen wedi Tyfu",
+     "The page on Pontarddulais has grown into a full story with new photos: St Teilo’s church on the marsh, Rebecca at the gate, tinplate, the famous choir and the birth of Cymdeithas yr Iaith.",
+     "Mae’r dudalen am Pontarddulais wedi tyfu’n stori lawn gyda lluniau newydd: eglwys Teilo ar y gors, Beca wrth y glwyd, tunplat, y côr enwog a geni Cymdeithas yr Iaith.",
+     "town-pontarddulais.html"),
+    ("2026-12-22", "Tredegar: the Page Has Grown", "Tredegar: Mae’r Dudalen wedi Tyfu",
+     "The page on Tredegar has grown into a full story with new photos: the Sirhowy ironworks, the great block of coal, the town clock, the Medical Aid Society and Aneurin Bevan.",
+     "Mae’r dudalen am Tredegar wedi tyfu’n stori lawn gyda lluniau newydd: gwaith haearn Sirhywi, y talp mawr o lo, cloc y dref, y Gymdeithas Cymorth Meddygol ac Aneurin Bevan.",
+     "town-tredegar.html"),
     ("2026-12-21", "Hywel ap Goronwy, the Welsh Prince of Ystrad Tywi", "Hywel ap Goronwy, Tywysog Cymreig Ystrad Tywi",
      "Hywel ap Goronwy of the house of Buellt, who besieged Pembroke in 1096, ruled Ystrad Tywi, Kidwelly and Gower, raised the country and won it back in 1105, and whose praise poem is kept in the Black Book of Carmarthen.",
      "Hywel ap Goronwy o dŷ Buellt, a warchaeodd ar Benfro yn 1096, a reolodd Ystrad Tywi, Cydweli a Gŵyr, a gododd y wlad a’i hennill yn ôl yn 1105, ac y cedwir ei gerdd fawl yn Llyfr Du Caerfyrddin.",
