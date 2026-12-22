@@ -39,12 +39,12 @@ CITES["pxk-rhy-dwb"] = src("Dictionary of Welsh Biography", "Y Bywgraffiadur", "
     url="https://biography.wales/article/s-RHYD-HAE-0590")
 ADD["rhydderch-hael"] = dict(en=[
     "## The Rock of the Clyde",
-    "His fortress still rises above the Clyde. Its British name, Alt Clut, means the Rock of the Clyde, and Adomnán, in his Life of Columba, tells of King Roderc, son of Tothal, who reigned on the Rock of Cluaith. Riderch, king of Dumbarton, died about 612, and the rock stayed the heart of the British kingdom until the Vikings of Dublin took it in 870, after a siege of four months.[[cite:g64-adomnan-columba,g50-essh-strathclyde,g70-hes-dumbarton]]",
+    "His fortress still rises above the Clyde. Its British name, Alt Clut, means the Rock of the Clyde, and Adomnán, in his Life of Columba, tells of King Roderc, son of Tothal, who reigned on the Rock of Cluaith. Riderch, king of Dumbarton, died about 612, and the rock stayed the heart of the British kingdom for more than two and a half centuries after him.[[cite:g64-adomnan-columba,g50-essh-strathclyde,g70-hes-dumbarton]]",
     "## A grave in Llŷn",
     "Wales kept him as one of its own. The Stanzas of the Graves in the Black Book of Carmarthen place the grave of Rhydderch at Aber-erch, by Pwllheli in Llŷn.[[cite:pxk-rhy-dwb]]",
 ], cy=[
     "## Craig Clud",
-    "Mae ei gaer yn dal i godi uwchben afon Clud. Ystyr ei henw Brythoneg, Alt Clut, yw Craig Clud, ac mae Adomnán, yn ei Fuchedd Columba, yn sôn am y Brenin Roderc fab Tothal, a deyrnasai ar Graig Cluaith. Bu farw Riderch, brenin Dumbarton, tua 612, a pharhaodd y graig yn galon y deyrnas Frythonig nes i Lychlynwyr Dulyn ei chipio yn 870, wedi gwarchae o bedwar mis.[[cite:g64-adomnan-columba,g50-essh-strathclyde,g70-hes-dumbarton]]",
+    "Mae ei gaer yn dal i godi uwchben afon Clud. Ystyr ei henw Brythoneg, Alt Clut, yw Craig Clud, ac mae Adomnán, yn ei Fuchedd Columba, yn sôn am y Brenin Roderc fab Tothal, a deyrnasai ar Graig Cluaith. Bu farw Riderch, brenin Dumbarton, tua 612, a pharhaodd y graig yn galon y deyrnas Frythonig am fwy na dwy ganrif a hanner wedi ei amser ef.[[cite:g64-adomnan-columba,g50-essh-strathclyde,g70-hes-dumbarton]]",
     "## Bedd yn Llŷn",
     "Cadwodd Cymru ef yn un o’i phobl ei hun. Mae Englynion y Beddau yn Llyfr Du Caerfyrddin yn gosod bedd Rhydderch yn Aber-erch, ger Pwllheli yn Llŷn.[[cite:pxk-rhy-dwb]]",
 ])

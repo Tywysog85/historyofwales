@@ -97,8 +97,7 @@ ADD["person:samuel-griffith"] = dict(
     en=[
         "## Sydney and the Road to Italy",
         "Samuel, too, made the most of the new country. The minister’s son took his first degree at the University of Sydney in 1863, with first-class honours in classics, mathematics and natural science.[[cite:f17b-ewb-griffith]] In 1865 he won the T. S. Mort travelling fellowship and went to Europe, where he was captivated by Italy and became skilled in Italian.[[cite:f17b-ewb-griffith]]",
-        "His father Edward had been minister of the English Independent church at Merthyr from 1842 to 1845, and Samuel’s mother Mary was the daughter of Peter Walker of Swansea, so the boy carried both of the great towns of south Wales in his family.[[cite:pi-sgrif-dwb]]",
-        "He came home to the law. He was admitted to the Queensland bar in 1867, and in 1870 he married Julia Janet Thomson.[[cite:f17b-ewb-griffith,pi-sgrif-dwb]]",
+        "He came home to the law, and in 1870 he married Julia Janet Thomson.[[cite:f17b-ewb-griffith,pi-sgrif-dwb]]",
         "Griffith was one of many Welsh people who sailed to new lands in those years. In 1865, the year he set out for Europe, the Mimosa sailed on 28 May with the first settlers for the Welsh colony in Patagonia, and took exactly two months, without touching land.[[cite:wl-howat]]",
         "Its passenger list, drawn up by Abraham Matthews, names families from Mountain Ash, Aberdare, Ffestiniog, Bangor, Bethesda, Rhosllannerchrugog, Bala, Liverpool and Birkenhead, about 164 people in all, and many of them had already moved once, to the coalfields or the English cities, for work. Like the Griffiths of Merthyr, they carried Wales with them across the ocean.[[cite:wl-howat]]",
         "## Two Terms as Premier",
@@ -116,8 +115,7 @@ ADD["person:samuel-griffith"] = dict(
     cy=[
         "## Sydney a’r ffordd i’r Eidal",
         "Gwnaeth Samuel yntau’n fawr o’r wlad newydd. Cymerodd mab y gweinidog ei radd gyntaf ym Mhrifysgol Sydney yn 1863, gydag anrhydedd dosbarth cyntaf mewn clasuron, mathemateg a gwyddor naturiol.[[cite:f17b-ewb-griffith]] Yn 1865 enillodd gymrodoriaeth deithio T. S. Mort ac aeth i Ewrop, lle cafodd ei swyno gan yr Eidal a dod yn hyddysg yn yr Eidaleg.[[cite:f17b-ewb-griffith]]",
-        "Bu ei dad Edward yn weinidog eglwys Annibynnol Saesneg Merthyr o 1842 hyd 1845, ac roedd Mary, mam Samuel, yn ferch i Peter Walker o Abertawe, felly cariai’r bachgen ddwy o drefi mawr de Cymru yn ei deulu.[[cite:pi-sgrif-dwb]]",
-        "Daeth adref at y gyfraith. Fe’i derbyniwyd i far Queensland yn 1867, ac yn 1870 priododd Julia Janet Thomson.[[cite:f17b-ewb-griffith,pi-sgrif-dwb]]",
+        "Daeth adref at y gyfraith, ac yn 1870 priododd Julia Janet Thomson.[[cite:f17b-ewb-griffith,pi-sgrif-dwb]]",
         "Roedd Griffith yn un o lawer o Gymry a hwyliodd i diroedd newydd yn y blynyddoedd hynny. Yn 1865, y flwyddyn y cychwynnodd am Ewrop, hwyliodd y Mimosa ar 28 Mai gyda’r ymsefydlwyr cyntaf i’r wladfa Gymreig ym Mhatagonia, a chymerodd ddeufis union heb gyffwrdd â thir.[[cite:wl-howat]]",
         "Mae rhestr ei theithwyr, a luniwyd gan Abraham Matthews, yn enwi teuluoedd o Aberpennar, Aberdâr, Ffestiniog, Bangor, Bethesda, Rhosllannerchrugog, y Bala, Lerpwl a Phenbedw, tua 164 o bobl i gyd, ac roedd llawer ohonynt eisoes wedi symud unwaith, i’r meysydd glo neu i ddinasoedd Lloegr, am waith. Fel teulu Griffith o Ferthyr, aethant â Chymru gyda hwy dros y cefnfor.[[cite:wl-howat]]",
         "## Dau dymor yn brif weinidog",

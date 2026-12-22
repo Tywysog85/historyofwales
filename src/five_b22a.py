@@ -1233,8 +1233,7 @@ ADD["person:rhain"] = dict(
         "that Rhain ruled a land called Rhieinwg, which perhaps took in Brycheiniog, Rhwng Gwy a Hafren, which is Radnorshire, "
         "and Buellt.[[cite:f22a-wcd-rhain]]",
         "## Regin on the Stone",
-        "His name is an old one. The early pedigrees in Harleian MS 3859 write it Regin, from the Latin Reginus, and "
-        "Baring-Gould and Fisher noted that the name seems to occur on an early inscribed stone at Conwyl Caio, in the hills "
+        "Baring-Gould and Fisher noted that the name Regin seems to occur on an early inscribed stone at Conwyl Caio, in the hills "
         "of Carmarthenshire.[[cite:f22a-lbs-rhain]] Nor was he the only Rhain of the old pedigrees: Bartrum sets him beside Rhain Hael and Rhain ap Cadwgon.[[cite:f22a-wcd-rhain]]",
         "His resting place, too, needs a careful eye. The Cognatio says he lies at Llandyfaelog, but there are three places of "
         "that name, two in Brycheiniog and one in Cydweli, in Ystrad Tywi. Another version names Llanfaelog, but Bartrum held "
@@ -1262,8 +1261,7 @@ ADD["person:rhain"] = dict(
         "mai Rhain a reolai wlad o’r enw Rhieinwg, a oedd efallai’n cynnwys Brycheiniog, Rhwng Gwy a Hafren, sef Sir Faesyfed, "
         "a Buellt.[[cite:f22a-wcd-rhain]]",
         "## Regin ar y garreg",
-        "Mae ei enw’n hen. Mae’r achau cynnar yn Llawysgrif Harley 3859 yn ei ysgrifennu’n Regin, o’r Lladin Reginus, a nododd "
-        "Baring-Gould a Fisher ei bod yn ymddangos fod yr enw ar garreg arysgrifedig gynnar yng Nghynwyl Gaeo, ym mryniau Sir "
+        "Nododd Baring-Gould a Fisher ei bod yn ymddangos fod yr enw Regin ar garreg arysgrifedig gynnar yng Nghynwyl Gaeo, ym mryniau Sir "
         "Gaerfyrddin.[[cite:f22a-lbs-rhain]] Ac nid ef oedd yr unig Rain yn yr hen achau: gesyd Bartrum ef ochr yn ochr â Rhain Hael a Rhain ap Cadwgon.[[cite:f22a-wcd-rhain]]",
         "Mae angen llygad gofalus ar fan ei orffwys hefyd. Dywed y Cognatio ei fod yn gorwedd yn Llandyfaelog, ond mae tri lle o’r "
         "enw hwnnw, dau ym Mrycheiniog ac un yng Nghydweli, yn Ystrad Tywi. Mae fersiwn arall yn enwi Llanfaelog, ond barnai "
