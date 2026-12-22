@@ -276,7 +276,7 @@ LONG["ystumgwern"] = dict(
         "-> person-gruffudd-ap-llywelyn-fawr.html | Gruffudd ap Llywelyn",
         "-> person-owain-gwynedd.html | Owain Gwynedd",
         "## 1283: The English Come to Ardudwy",
-        "In December 1282 Llywelyn ap Gruffudd, Prince of Wales, was killed near Builth, and in the spring of 1283 the "
+        "In December 1282 Llywelyn ap Gruffudd, Prince of Wales, was betrayed and killed near Builth, and in the spring of 1283 the "
         "armies of Edward I closed in on the last free lands of Gwynedd. After Castell y Bere surrendered in April, Sir Otto "
         "de Grandison led 560 foot soldiers north through Meirionnydd and Ardudwy, along the coast past Ystumgwern, to the "
         "rock of Harlech.[[cite:ha-tay-build]]",
@@ -450,7 +450,7 @@ LONG["ystumgwern"] = dict(
         "-> person-gruffudd-ap-llywelyn-fawr.html | Gruffudd ap Llywelyn",
         "-> person-owain-gwynedd.html | Owain Gwynedd",
         "## 1283: Y Saeson yn Dod i Ardudwy",
-        "Ym mis Rhagfyr 1282 lladdwyd Llywelyn ap Gruffudd, Tywysog Cymru, ger Llanfair-ym-Muallt, ac yng ngwanwyn 1283 caeodd "
+        "Ym mis Rhagfyr 1282 bradychwyd a lladdwyd Llywelyn ap Gruffudd, Tywysog Cymru, ger Llanfair-ym-Muallt, ac yng ngwanwyn 1283 caeodd "
         "byddinoedd Edward I am diroedd rhydd olaf Gwynedd. Wedi i Gastell y Bere ildio ym mis Ebrill, arweiniodd Syr Otto de "
         "Grandison 560 o wŷr traed i’r gogledd drwy Feirionnydd ac Ardudwy, ar hyd yr arfordir heibio i Ystumgwern, at graig "
         "Harlech.[[cite:ha-tay-build]]",

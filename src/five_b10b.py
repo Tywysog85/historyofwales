@@ -1022,7 +1022,7 @@ ADD["town:town-brynmawr"] = dict(
         "guest for Dewsbury, and he won five caps for Wales and one for Great Britain, the first black player chosen for "
         "any British international team. In 1949 he joined Hull, and as their coach he became the first black coach in "
         "British sport, winning the Championship in 1956 and 1958 and taking Hull to Wembley in 1959 and 1960. With "
-        "Leeds he won the famous ‘Watersplash’ Cup Final of 1968, and the Championship again in "
+        "Leeds he won the famous ‘Watersplash’ Cup Final of 1968, and the Premiership Trophy in "
         "1975.[[cite:f10b-bhs-francis]]",
         "He died in 1989, a proud Welshman who always thought of Brynmawr as home, and on 21 October 2023 a memorial to "
         "him was unveiled in the town.[[cite:f10b-bhs-francis]] The town that built its own swimming pool had given him "
@@ -1061,7 +1061,7 @@ ADD["town:town-brynmawr"] = dict(
         "fel gwestai adeg y rhyfel i Dewsbury, ac enillodd bum cap i Gymru ac un i Brydain Fawr, y chwaraewr du cyntaf a "
         "ddewiswyd i unrhyw dîm rhyngwladol Prydeinig. Yn 1949 ymunodd â Hull, ac fel eu hyfforddwr daeth yn hyfforddwr "
         "du cyntaf chwaraeon Prydain, gan ennill y Bencampwriaeth yn 1956 ac 1958 a mynd â Hull i Wembley yn 1959 ac 1960. "
-        "Gyda Leeds enillodd rownd derfynol enwog y Cwpan ‘Watersplash’ yn 1968, a’r Bencampwriaeth eto yn "
+        "Gyda Leeds enillodd rownd derfynol enwog y Cwpan ‘Watersplash’ yn 1968, a Thlws y Premiership yn "
         "1975.[[cite:f10b-bhs-francis]]",
         "Bu farw yn 1989, yn Gymro balch a ystyriai Frynmawr yn gartref bob amser, ac ar 21 Hydref 2023 dadorchuddiwyd "
         "cofeb iddo yn y dref.[[cite:f10b-bhs-francis]] Y dref a gododd ei phwll nofio ei hun a roddodd iddo ei gychwyn.",

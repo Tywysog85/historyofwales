@@ -1716,6 +1716,11 @@ cy/lleoedd/wrexham-rc-cathedral	6004	31	0	0	6	391	8	1
 cy/lleoedd/wrexham-university	6044	28	1	0	6	382	9	1
 cy/lleoedd/y-bwlwarcau	5064	35	0	0	7	239	9	1
 cy/lleoedd/ybala	8195	31	0	0	4	378	13	1
+cy/lleoedd/ybere	8370	31	0	0	10	427	16	1
+cy/lleoedd/ygaer	3670	30	0	0	5	150	9	1
+cy/lleoedd/yrysgwrn	4143	27	0	0	7	231	9	1
+cy/lleoedd/ystrad-meurig	5238	26	1	0	4	274	9	1
+cy/lleoedd/ystumgwern	6097	29	0	0	9	265	8	1
 cy/lleoedd/ybere	8721	36	0	0	10	427	16	1
 cy/lleoedd/ygaer	3858	32	0	0	5	165	9	1
 cy/lleoedd/yrysgwrn	4236	27	0	0	7	243	9	1
@@ -2688,6 +2693,7 @@ cy/pobl/gwerthefyr-fendigaid	3140	22	1	0	4	120	14	1
 cy/pobl/gwilym-davies	5168	27	3	0	7	243	16	1
 cy/pobl/gwilym-hiraethog	4928	28	0	0	4	219	15	1
 cy/pobl/gwladus-ddu	6119	32	4	0	10	253	21	1
+cy/pobl/gwladys	5365	32	0	0	3	139	89	1
 cy/pobl/gwladys	5368	32	0	0	3	139	90	1
 cy/pobl/gwrddelw	3460	14	1	0	1	149	13	1
 cy/pobl/gwrfoddw-hen	6850	34	1	0	10	175	74	1
@@ -2885,6 +2891,8 @@ cy/pobl/llygadrudd-emys	7375	37	0	0	8	240	74	1
 cy/pobl/llyr-merini	3544	17	3	0	1	204	7	1
 cy/pobl/llywarch-hen	5458	34	0	0	4	149	61	1
 cy/pobl/llywel	3618	18	1	0	1	163	15	1
+cy/pobl/llywelyn-ap-gruffudd	15438	68	3	0	8	537	143	1
+cy/pobl/llywelyn-ap-gruffudd-fychan	10121	31	0	0	5	523	18	1
 cy/pobl/llywelyn-ap-gruffudd	15500	68	3	0	8	537	147	1
 cy/pobl/llywelyn-ap-gruffudd-fychan	10121	31	0	0	5	523	18	1
 cy/pobl/llywelyn-ap-seisyll	4881	32	0	0	3	129	55	1
@@ -3802,6 +3810,11 @@ cy/testunau/yr-oianau	6580	17	0	428	3	126	10	1
 cy/testunau/yspeil-taliesin	3345	16	0	96	2	76	10	1
 cy/testunau/ystorie	4813	21	0	0	1	201	9	1
 cy/trefi/aberaeron	4743	26	0	0	4	250	10	1
+cy/trefi/abercarn	3753	28	0	0	4	141	18	1
+cy/trefi/abercynon	5193	26	0	0	4	243	16	1
+cy/trefi/aberdare	7584	36	0	0	4	391	17	1
+cy/trefi/aberdaron	8871	30	0	0	4	444	14	1
+cy/trefi/aberdulais	6034	26	0	0	4	345	17	1
 cy/trefi/abercarn	4074	33	0	0	4	141	18	1
 cy/trefi/abercynon	5211	26	0	0	4	246	16	1
 cy/trefi/aberdare	7892	42	0	0	4	391	17	1
@@ -3832,8 +3845,9 @@ cy/trefi/blaenau-ffestiniog	6852	32	0	0	4	373	15	1
 cy/trefi/blaenavon	6350	26	0	0	4	375	16	1
 cy/trefi/bodelwyddan	3363	25	0	0	4	149	15	1
 cy/trefi/borth	5665	25	1	0	4	241	13	1
-cy/trefi/brecon	5235	41	0	0	4	188	25	1
+cy/trefi/brecon	5215	41	0	0	4	185	25	1
 cy/trefi/bridgend	6672	33	0	0	4	358	18	1
+cy/trefi/briton-ferry	3195	24	0	0	4	134	14	1
 cy/trefi/briton-ferry	6220	25	0	0	4	291	17	1
 cy/trefi/brymbo	5663	23	0	0	4	325	14	1
 cy/trefi/brecon	5502	46	0	0	4	188	25	1
@@ -3844,6 +3858,12 @@ cy/trefi/brynamman	7034	32	0	0	4	373	22	1
 cy/trefi/brynmawr	4879	37	0	0	4	175	15	1
 cy/trefi/buckley	6393	29	0	0	4	331	14	1
 cy/trefi/builth-wells	5958	37	0	0	4	276	15	1
+cy/trefi/burry-port	4790	25	0	0	4	232	14	1
+cy/trefi/caergwrle	3844	29	0	0	4	208	15	1
+cy/trefi/caerleon	4333	38	0	0	4	201	21	1
+cy/trefi/caernarfon	6383	42	0	0	4	318	28	1
+cy/trefi/caerphilly	8215	38	0	0	4	356	21	1
+cy/trefi/caerwent	3780	28	0	0	4	164	17	1
 cy/trefi/burry-port	5083	30	0	0	4	232	14	1
 cy/trefi/caergwrle	3826	29	0	0	4	211	15	1
 cy/trefi/caerleon	4480	39	0	0	4	210	21	1
@@ -3861,7 +3881,7 @@ cy/trefi/chepstow	7210	35	0	0	4	373	16	1
 cy/trefi/chirk	6981	28	0	0	4	365	18	1
 cy/trefi/clydach	5921	26	0	0	4	350	16	1
 cy/trefi/clynnog-fawr	3305	28	0	0	4	114	15	1
-cy/trefi/coedpoeth	3519	22	0	0	4	204	13	1
+cy/trefi/coedpoeth	3450	22	0	0	4	201	13	1
 cy/trefi/colwyn-bay	3749	27	0	0	4	167	15	1
 cy/trefi/connahs-quay	6598	26	0	0	4	348	14	1
 cy/trefi/conwy	5649	35	0	0	4	226	25	1
@@ -3876,6 +3896,8 @@ cy/trefi/cwmgwili	6509	33	0	0	4	337	23	1
 cy/trefi/deganwy	6097	45	0	0	4	202	21	1
 cy/trefi/denbigh	4531	32	0	0	4	142	21	1
 cy/trefi/dinas-powys	3365	24	0	0	4	151	14	1
+cy/trefi/dolgellau	4802	30	0	0	4	199	12	1
+cy/trefi/dolwyddelan	3998	25	0	0	4	198	15	1
 cy/trefi/dolgellau	5105	35	0	0	4	202	12	1
 cy/trefi/dolgellau	4820	30	0	0	4	202	12	1
 cy/trefi/dolwyddelan	6909	27	0	0	4	422	18	1
@@ -3900,6 +3922,7 @@ cy/trefi/gorseinon	6834	37	0	0	4	292	17	1
 cy/trefi/greenfield	3458	26	0	0	4	138	15	1
 cy/trefi/gresford	4312	26	0	0	4	199	15	1
 cy/trefi/guilsfield	3329	23	0	0	4	139	14	1
+cy/trefi/harlech	7306	38	0	0	4	292	23	1
 cy/trefi/harlech	7591	44	0	0	4	287	23	1
 cy/trefi/haverfordwest	7083	30	0	0	4	287	16	1
 cy/trefi/hawarden	4736	27	0	0	4	186	14	1
@@ -3941,6 +3964,9 @@ cy/trefi/llangernyw	3087	26	0	0	4	105	14	1
 cy/trefi/llangollen	7448	32	0	0	4	411	17	1
 cy/trefi/llangrannog	5940	29	0	0	4	315	18	1
 cy/trefi/llanidloes	5413	30	0	0	4	244	15	1
+cy/trefi/llanover	5067	30	0	0	4	244	15	1
+cy/trefi/llanrhaeadr-ym-mochnant	6185	34	0	0	4	356	17	1
+cy/trefi/llanrwst	5941	31	0	0	4	270	16	1
 cy/trefi/llanover	5364	36	0	0	4	244	15	1
 cy/trefi/llanrhaeadr-ym-mochnant	6428	39	0	0	4	352	17	1
 cy/trefi/llanrwst	6242	37	0	0	4	270	16	1
@@ -3968,6 +3994,7 @@ cy/trefi/menai-bridge	3251	28	0	0	4	132	16	1
 cy/trefi/merthyr-tydfil	8161	51	0	0	4	321	31	1
 cy/trefi/milford-haven	6753	41	0	0	4	323	17	1
 cy/trefi/milford-haven	6558	35	0	0	4	323	17	1
+cy/trefi/moelfre	3818	25	0	0	4	165	15	1
 cy/trefi/moelfre	3810	25	0	0	4	165	15	1
 cy/trefi/mold	4186	28	0	0	4	159	20	1
 cy/trefi/monmouth	3365	30	0	0	4	166	16	1
@@ -3989,6 +4016,7 @@ cy/trefi/newport	6353	39	0	0	4	299	27	1
 cy/trefi/newport-pembrokeshire	6936	40	0	0	4	319	19	1
 cy/trefi/newtown	3796	33	0	0	4	157	20	1
 cy/trefi/neyland	4939	24	0	0	4	250	16	1
+cy/trefi/ogmore-by-sea	3372	24	0	0	4	157	14	1
 cy/trefi/ogmore-by-sea	6226	25	0	0	4	360	17	1
 cy/trefi/overton-on-dee	6337	25	0	0	4	391	14	1
 cy/trefi/pembroke	6295	36	0	0	4	393	19	1
@@ -6193,6 +6221,7 @@ en/people/gwerthefyr-fendigaid	3495	22	1	0	4	120	14	1
 en/people/gwilym-davies	5483	27	3	0	7	243	16	1
 en/people/gwilym-hiraethog	5642	28	0	0	4	219	15	1
 en/people/gwladus-ddu	6645	32	4	0	10	253	21	1
+en/people/gwladys	5754	32	0	0	3	139	89	1
 en/people/gwladys	5759	32	0	0	3	139	90	1
 en/people/gwrddelw	3766	14	1	0	1	149	13	1
 en/people/gwrfoddw-hen	7569	34	2	0	10	172	74	1
@@ -6390,6 +6419,8 @@ en/people/llygadrudd-emys	8140	37	0	0	8	240	74	1
 en/people/llyr-merini	3860	17	3	0	1	204	7	1
 en/people/llywarch-hen	5965	34	0	0	4	149	61	1
 en/people/llywel	3805	18	1	0	1	163	15	1
+en/people/llywelyn-ap-gruffudd	16778	68	3	0	8	537	143	1
+en/people/llywelyn-ap-gruffudd-fychan	10589	31	0	0	5	523	18	1
 en/people/llywelyn-ap-gruffudd	16854	68	3	0	8	537	147	1
 en/people/llywelyn-ap-gruffudd-fychan	10589	31	0	0	5	523	18	1
 en/people/llywelyn-ap-seisyll	5252	32	0	0	3	129	55	1
@@ -7323,6 +7354,11 @@ en/places/wrexham-rc-cathedral	6213	31	0	0	6	391	8	1
 en/places/wrexham-university	6225	28	1	0	6	382	9	1
 en/places/y-bwlwarcau	5225	35	0	0	7	239	9	1
 en/places/ybala	8641	31	0	0	4	378	13	1
+en/places/ybere	8621	31	0	0	10	427	16	1
+en/places/ygaer	3844	30	0	0	5	150	9	1
+en/places/yrysgwrn	4369	27	0	0	7	231	9	1
+en/places/ystrad-meurig	5495	26	1	0	4	274	9	1
+en/places/ystumgwern	6543	29	0	0	9	265	8	1
 en/places/ybere	8976	36	0	0	10	427	16	1
 en/places/ygaer	4039	32	0	0	5	165	9	1
 en/places/yrysgwrn	4463	27	0	0	7	243	9	1
@@ -7881,6 +7917,11 @@ en/topics/sport	7794	31	0	0	3	228	30	1
 en/topics/war	6835	31	0	0	9	123	24	1
 en/topics/women	4582	23	0	0	6	130	43	1
 en/towns/aberaeron	5254	26	0	0	4	250	10	1
+en/towns/abercarn	3951	28	0	0	4	141	18	1
+en/towns/abercynon	5464	26	0	0	4	243	16	1
+en/towns/aberdare	7909	36	0	0	4	391	17	1
+en/towns/aberdaron	9417	30	0	0	4	444	14	1
+en/towns/aberdulais	6285	26	0	0	4	345	17	1
 en/towns/abercarn	4284	33	0	0	4	141	18	1
 en/towns/abercynon	5480	26	0	0	4	246	16	1
 en/towns/aberdare	8230	42	0	0	4	391	17	1
@@ -7911,8 +7952,9 @@ en/towns/blaenau-ffestiniog	6985	32	0	0	4	373	15	1
 en/towns/blaenavon	6888	26	0	0	4	375	16	1
 en/towns/bodelwyddan	3540	25	0	0	4	149	15	1
 en/towns/borth	5944	25	1	0	4	241	13	1
-en/towns/brecon	5658	41	0	0	4	188	25	1
+en/towns/brecon	5634	41	0	0	4	185	25	1
 en/towns/bridgend	6797	33	0	0	4	358	18	1
+en/towns/briton-ferry	3312	24	0	0	4	134	14	1
 en/towns/briton-ferry	6614	25	0	0	4	291	17	1
 en/towns/brymbo	5923	23	0	0	4	325	14	1
 en/towns/brecon	5928	46	0	0	4	188	25	1
@@ -7923,6 +7965,12 @@ en/towns/brynamman	7383	32	0	0	4	373	22	1
 en/towns/brynmawr	5002	37	0	0	4	175	15	1
 en/towns/buckley	6641	29	0	0	4	331	14	1
 en/towns/builth-wells	6348	37	0	0	4	276	15	1
+en/towns/burry-port	4895	25	0	0	4	232	14	1
+en/towns/caergwrle	3935	29	0	0	4	208	15	1
+en/towns/caerleon	4541	38	0	0	4	201	21	1
+en/towns/caernarfon	6602	42	0	0	4	318	28	1
+en/towns/caerphilly	8723	38	0	0	4	356	21	1
+en/towns/caerwent	3945	28	0	0	4	164	17	1
 en/towns/burry-port	5206	30	0	0	4	232	14	1
 en/towns/caergwrle	3915	29	0	0	4	211	15	1
 en/towns/caerleon	4702	39	0	0	4	210	21	1
@@ -7940,7 +7988,7 @@ en/towns/chepstow	7537	35	0	0	4	373	16	1
 en/towns/chirk	7531	28	0	0	4	365	18	1
 en/towns/clydach	6158	26	0	0	4	350	16	1
 en/towns/clynnog-fawr	3528	28	0	0	4	114	15	1
-en/towns/coedpoeth	3732	22	0	0	4	204	13	1
+en/towns/coedpoeth	3650	22	0	0	4	201	13	1
 en/towns/colwyn-bay	3910	27	0	0	4	167	15	1
 en/towns/connahs-quay	6858	26	0	0	4	348	14	1
 en/towns/conwy	6010	35	0	0	4	226	25	1
@@ -7955,6 +8003,8 @@ en/towns/cwmgwili	6781	33	0	0	4	337	23	1
 en/towns/deganwy	6619	45	0	0	4	202	21	1
 en/towns/denbigh	4771	32	0	0	4	142	21	1
 en/towns/dinas-powys	3507	24	0	0	4	151	14	1
+en/towns/dolgellau	5242	30	0	0	4	199	12	1
+en/towns/dolwyddelan	4200	25	0	0	4	198	15	1
 en/towns/dolgellau	5577	35	0	0	4	202	12	1
 en/towns/dolgellau	5264	30	0	0	4	202	12	1
 en/towns/dolwyddelan	7463	27	0	0	4	422	18	1
@@ -7979,6 +8029,7 @@ en/towns/gorseinon	7204	37	0	0	4	292	17	1
 en/towns/greenfield	3642	26	0	0	4	138	15	1
 en/towns/gresford	4442	26	0	0	4	199	15	1
 en/towns/guilsfield	3568	23	0	0	4	139	14	1
+en/towns/harlech	7632	38	0	0	4	292	23	1
 en/towns/harlech	7913	44	0	0	4	287	23	1
 en/towns/haverfordwest	7373	30	0	0	4	287	16	1
 en/towns/hawarden	5002	27	0	0	4	186	14	1
@@ -8020,6 +8071,9 @@ en/towns/llangernyw	3280	26	0	0	4	105	14	1
 en/towns/llangollen	7842	32	0	0	4	411	17	1
 en/towns/llangrannog	6382	29	0	0	4	315	18	1
 en/towns/llanidloes	5624	30	0	0	4	244	15	1
+en/towns/llanover	5524	30	0	0	4	244	15	1
+en/towns/llanrhaeadr-ym-mochnant	6517	34	0	0	4	356	17	1
+en/towns/llanrwst	6379	31	0	0	4	270	16	1
 en/towns/llanover	5853	36	0	0	4	244	15	1
 en/towns/llanrhaeadr-ym-mochnant	6779	39	0	0	4	352	17	1
 en/towns/llanrwst	6717	37	0	0	4	270	16	1
@@ -8046,6 +8100,7 @@ en/towns/menai-bridge	3484	28	0	0	4	132	16	1
 en/towns/merthyr-tydfil	8555	51	0	0	4	321	31	1
 en/towns/milford-haven	7166	41	0	0	4	323	17	1
 en/towns/milford-haven	6939	35	0	0	4	323	17	1
+en/towns/moelfre	3989	25	0	0	4	165	15	1
 en/towns/moelfre	3979	25	0	0	4	165	15	1
 en/towns/mold	4326	28	0	0	4	159	20	1
 en/towns/monmouth	3498	30	0	0	4	166	16	1
@@ -8067,6 +8122,7 @@ en/towns/newport	6877	39	0	0	4	299	27	1
 en/towns/newport-pembrokeshire	7125	40	0	0	4	319	19	1
 en/towns/newtown	3883	33	0	0	4	157	20	1
 en/towns/neyland	5288	24	0	0	4	250	16	1
+en/towns/ogmore-by-sea	3461	24	0	0	4	157	14	1
 en/towns/ogmore-by-sea	6478	25	0	0	4	360	17	1
 en/towns/overton-on-dee	6564	25	0	0	4	391	14	1
 en/towns/pembroke	6507	36	0	0	4	393	19	1
