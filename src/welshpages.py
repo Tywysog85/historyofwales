@@ -407,15 +407,6 @@ def split(pages, base_url, lang_boot, lang_js, tidy_title, tidy_desc):
         # the English page; OWN_WELSH above was the first step, and the second 11 Dec audit asked for all of them).
         for k, v in CY_ANCHORS.items():   # a section whose Welsh heading gives it a Welsh id
             cy = cy.replace(f'#{k}"', f'#{v}"')
-        # 18. sections whose English and Welsh headings give them different ids (/en/ages/roman#roads-across-the-hills,
-        # /cy/oesoedd/roman#ffyrdd-dros-y-bryniau): each page gets the other language's id for each, so the switch keeps
-        # the reader's place (outside review, Ifan 22 Dec 2026). Only when both pages have the same headings in the same order.
-        ids_en, ids_cy = _HEAD_IDS.findall(out[name]), _HEAD_IDS.findall(cy)
-        if ids_en and len(ids_en) == len(ids_cy):
-            pairs = [(a, b) for a, b in zip(ids_en, ids_cy) if a != b]
-            if pairs:
-                out[name] = out[name].replace("</body>", "<script>window.HCalt=" + json.dumps({a: b for a, b in pairs}, ensure_ascii=False, separators=(",", ":")) + "</script>\n</body>", 1)
-                cy = cy.replace("</body>", "<script>window.HCalt=" + json.dumps({b: a for a, b in pairs}, ensure_ascii=False, separators=(",", ":")) + "</script>\n</body>", 1)
         out["cy/" + name] = cy
     _unique_titles(out, tidy_title)
     return out
@@ -505,3 +496,24 @@ def _unique_titles(out, tidy_title):
                         new = f"{head} ({en_name})"
                 if new != head:
                     out[name] = _set_title(out[name], tidy_title(new + _SUFFIX_CY))
+
+
+def alt_ids(pages):
+    """18. Sections whose English and Welsh headings give them different ids (/en/ages/roman#roads-across-the-hills,
+    /cy/oesoedd/roman#ffyrdd-dros-y-bryniau): each page gets the other language's id for each, so the language switch keeps
+    the reader's place (outside review, Ifan 22 Dec 2026). Run late in the build, once every heading has its final id;
+    only when both pages have the same number of headings, paired in order."""
+    for name in [n for n in pages if n.endswith(".html") and not n.startswith("cy/")]:
+        en, cy = pages.get(name), pages.get("cy/" + name)
+        if not isinstance(en, str) or not isinstance(cy, str):
+            continue
+        ids_en, ids_cy = _HEAD_IDS.findall(en), _HEAD_IDS.findall(cy)
+        if not ids_en or len(ids_en) != len(ids_cy):
+            continue
+        pairs = [(a, b) for a, b in zip(ids_en, ids_cy) if a != b]
+        if not pairs:
+            continue
+        js = lambda m: "<script>window.HCalt=" + json.dumps(m, ensure_ascii=False, separators=(",", ":")) + "</script>\n</body>"
+        pages[name] = en.replace("</body>", js({a: b for a, b in pairs}), 1)
+        pages["cy/" + name] = cy.replace("</body>", js({b: a for a, b in pairs}), 1)
+    return pages

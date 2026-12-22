@@ -280,7 +280,7 @@
     if (off && !note) {
       note = document.createElement("p"); note.className = "cm-outside muted";
       note.innerHTML = bi("This castle is outside the kinds you chose, so its pin is hidden.", "Mae’r castell hwn y tu allan i’r mathau a ddewisoch, felly mae ei bin ynghudd.");
-      card.insertBefore(note, card.firstChild);
+      var ph = card.querySelector(".cm-photo"); card.insertBefore(note, ph ? ph.nextSibling : card.firstChild);   // below the photo, which fills the card's top edge
     } else if (!off && note) note.remove();
   }
   Array.prototype.forEach.call(document.querySelectorAll(".cm-chip[data-g]"), function (b) {
@@ -311,8 +311,11 @@
     var t = norm(q.value.trim());
     hits = [];
     if (t.length >= 2) {
-      for (var i = 0; i < N && hits.length < 60; i++) if (keys[i].indexOf(t) >= 0) hits.push(i);
-      hits.sort(function (a, b) { return (rows[b][11] - rows[a][11]) || (keys[a].indexOf(t) - keys[b].indexOf(t)); });
+      /* every match first, then the best eight: the exact English or Welsh name, then names that start with the words,
+         then the rest (review list 7, no. 128; it used to stop at 60 and could miss the very place typed) */
+      for (var i = 0; i < N; i++) if (keys[i].indexOf(t) >= 0) hits.push(i);
+      var rank = function (i) { var en = norm(rows[i][1]), cyn = norm(rows[i][2]); return en === t || cyn === t ? 0 : en.indexOf(t) === 0 || cyn.indexOf(t) === 0 ? 1 : 2; };
+      hits.sort(function (a, b) { return (rank(a) - rank(b)) || (rows[b][11] - rows[a][11]) || (keys[a].indexOf(t) - keys[b].indexOf(t)); });
       hits = hits.slice(0, 8);
     }
     act = -1; q.removeAttribute("aria-activedescendant");
@@ -361,12 +364,16 @@
       /* a fix rougher than 3 km is only a guess from the internet connection: never pretend to know (24 Nov 2026) */
       if ((p.coords.accuracy || 0) > 3000) return nearMsg("Sorry, I couldn’t find where you really are. Your device only made a rough guess from your internet connection. Turn on Location in your device’s settings, or pick a castle on the map instead.", "Mae’n ddrwg gen i, methais â chanfod ble rydych chi go iawn. Dim ond amcan bras o’ch cysylltiad rhyngrwyd a roddodd eich dyfais. Trowch Leoliad ymlaen yng ngosodiadau’ch dyfais, neu dewiswch gastell ar y map yn lle hynny.");
       you = { lat: p.coords.latitude, lon: p.coords.longitude };
-      var list = rows.map(function (r, i) { return [kmFrom(you.lat, you.lon, r[9], r[10]), i]; }).sort(function (a, b) { return a[0] - b[0]; }).slice(0, 10);
+      /* only the kinds chosen with the chips, with a way to widen it to every kind (review list 7, no. 130) */
+      var picked = Object.keys(pick).length > 0;
+      var list = rows.map(function (r, i) { return [kmFrom(you.lat, you.lon, r[9], r[10]), i]; }).filter(function (x) { return shown[rows[x[1]][5]]; }).sort(function (a, b) { return a[0] - b[0]; }).slice(0, 10);
+      if (!list.length) return nearMsg("None of the kinds you chose is on the map.", "Does dim un o’r mathau a ddewisoch ar y map.");
       var pt = project(you.lat, you.lon);
       youG.setAttribute("transform", "translate(" + pt.x + " " + pt.y + ")"); youG.setAttribute("opacity", 1);
       var h = '<p class="eyebrow">' + bi("Near you", "Yn agos atoch") + "</p><h2>" + tx("near", "The ten castles nearest to you", "Y deg castell agosaf atoch") + '</h2><ol class="cm-near">';
       list.forEach(function (x) { var r = rows[x[1]]; h += '<li><button type="button" class="cm-show" data-i="' + x[1] + '" style="--gc:' + D.g[r[5]][2] + '"><i></i>' + bi(r[1], r[2]) + "<small>" + (x[0] < 16 ? (x[0] * 0.621371).toFixed(1) : Math.round(x[0] * 0.621371)) + " " + bi("miles", "milltir") + "</small></button></li>"; });
       h += "</ol>";
+      if (picked) h += '<p class="muted">' + bi("Only the kinds you chose are listed.", "Dim ond y mathau a ddewisoch a restrir.") + ' <button type="button" class="linkish" data-near-all>' + bi("Show every kind", "Dangos pob math") + "</button></p>";
       if (list[0][0] > 60) h += '<p class="muted">' + tx("far", "You look to be a long way from Wales. Here are the nearest castles all the same.", "Mae’n ymddangos eich bod ymhell o Gymru. Dyma’r cestyll agosaf er hynny.") + "</p>";
       card.innerHTML = h;
       toMapView();
@@ -378,6 +385,7 @@
       nearMsg("I could not get your location. Check that Location is turned on and allowed for this site.", "Methais gael eich lleoliad. Gwiriwch fod Lleoliad ymlaen ac wedi’i ganiatáu i’r wefan hon.");
     }, { enableHighAccuracy: true, timeout: 20000, maximumAge: 0 });   // a real fix, not a cached rough guess (23 Nov 2026)
   });
+  card.addEventListener("click", function (ev) { if (ev.target.closest("[data-near-all]") && allChip) { allChip.click(); nearBtn.click(); } });
   function nearMsg(en, c) { card.innerHTML = '<p class="eyebrow">' + bi("Near you", "Yn agos atoch") + "</p><p>" + bi(en, c) + "</p>"; }
 
   /* ---------- surprise me ---------- */
