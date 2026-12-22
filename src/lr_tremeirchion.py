@@ -46,6 +46,10 @@ FIGS = {
         "The cross-legged knight on the sill of the transept window at Tremeirchion, the effigy the parish gives to Sir Robert Pounderling of Dyserth Castle, under the stained glass of the Nativity",
         "Y marchog croesgoes ar sil ffenestr y transept yn Nhremeirchion, y ddelw a rydd y plwyf i Syr Robert Pounderling o Gastell Diserth, dan wydr lliw’r Geni",
         458, 640),
+    "tmc-cross": _f("Preaching cross, Tremeirchion Church - geograph.org.uk - 627724.jpg", "Eirian Evans", _SA2,
+        "A carved cross-head of niches and figures on a plain shaft and steps under a yew in Tremeirchion churchyard today, where the churchyard cross praised by Gruffydd ap Ieuan once stood",
+        "Pen croes cerfiedig o gilfachau a ffigurau ar goes a grisiau plaen dan ywen ym mynwent Tremeirchion heddiw, lle safai’r groes a folwyd gan Ruffudd ap Ieuan gynt",
+        480, 640),
 }
 
 STORY = dict(id="tremeirchion-and-dafydd-ddu", era="medieval", art="book", mins=15, figs=FIGS,
