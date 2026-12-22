@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Welsh titles the place-name rule must not touch** (22 Dec 2026, cantrefi): `KEEP_BEFORE` in `src/placename_rule.py` lists words that stop a swap ("Edmyg Dinbych" praises Tenby, not Denbigh). Add the word there, not a span. Shared-name links between the two Cemais pages need a line each in `src/shared_names_ok.txt`; Wikimedia 429s: wait 30 s and rerun `tools/fetch_photos.py`.
 - **Doubled rows in `src/page_keep.tsv`** (22 Dec 2026): it merges with `merge=union`, so two threads changing one page leave both rows and the last (often stale) one wins, stopping the build with a false "lost citations". Fix: for each doubled key keep the row that matches the built page (or has no loss against it), then `python3 src/keep_info.py _site --save`; script in the titles-sweep PRs (#1792, #1798).
 Added 21–22 Dec (full text archive lines 3759–3775):
 - Pages: new battles from a side file (`src/battles_arthur_a.py`, `FILES.append` in three loaders; `chieftain_rule` scans comments too); two people with one name get ids like `steve-jones-runner` plus `NOT_IF` in `src/mentions.py`; Facebook pictures `src/place_pics_fb22.py` / `src/person_pics_fb22.py`.
