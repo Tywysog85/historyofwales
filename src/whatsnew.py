@@ -9,6 +9,14 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-22", 'Twelve Old Welsh Texts: Taliesin and the Judges’ Book', 'Deuddeg Hen Destun Cymraeg: Taliesin a Llyfr Prawf',
+     'Twelve more old Welsh texts now have their full story: eleven poems of the Book of Taliesin, from the elegies for Ercwlf, Madog and Corroi to the Mead Song and the Plagues of Egypt, and the Judges’ Test Book of the Laws of Hywel Dda.',
+     'Mae gan ddeuddeg yn rhagor o hen destunau Cymraeg eu stori lawn: un gerdd ar ddeg o Lyfr Taliesin, o farwnadau Ercwlf, Madog a Chorroi i Ganu y Medd a Phlâu yr Aifft, a Llyfr Prawf Ynad o Gyfraith Hywel Dda.',
+     'text-canu-y-medd.html'),
+    ("2026-12-22", 'Twenty-Four Old Welsh Texts: Saints’ Lives, Laws and Poets', 'Pedwar ar Hugain o Hen Destunau Cymraeg: Bucheddau, Cyfreithiau a Beirdd',
+     'Twenty-four more old Welsh texts now have their full story: the Lives of Padarn, Cadog, Illtud, Gwenfrewi, Cybi, Brynach and Dewi, the Book of Colan and the laws of women, Iolo Goch’s elegy for Dafydd ap Gwilym, Lleucu Llwyd and more.',
+     'Mae gan bedwar ar hugain yn rhagor o hen destunau Cymraeg eu stori lawn: Bucheddau Padarn, Cadog, Illtud, Gwenfrewi, Cybi, Brynach a Dewi, Llyfr Colan a chyfraith y gwragedd, marwnad Iolo Goch i Ddafydd ap Gwilym, Lleucu Llwyd a mwy.',
+     'text-vita-illtud.html'),
     ("2026-12-22", "Greenfield: the Page Has Grown", "Maes-glas: Mae’r Dudalen wedi Tyfu",
      "The page on Greenfield has grown into a full story with new photos: Basingwerk Abbey, the poets and chronicles, the copper king's valley and the cotton mills.",
      "Mae’r dudalen am Maes-glas wedi tyfu’n stori lawn gyda lluniau newydd: Abaty Dinas Basing, y beirdd a’r croniclau, cwm brenin y copr a’r melinau cotwm.",
@@ -4295,6 +4303,8 @@ NEWS.sort(key=lambda n: n[0], reverse=True)
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "2026-12-22|text-canu-y-medd.html": ['texts/llyfr-prawf', 'texts/marwnad-ercwlf', 'texts/marwnad-madawg', 'texts/canu-y-byd-bychan', 'texts/ar-clawr-elfydd', 'texts/cein-gyfeddwch', 'texts/marwnad-corroi', 'texts/y-drindod-dragwyddol', 'texts/plaau-yr-aifft', 'texts/canu-y-medd', 'texts/rhydyrchafwy-duw', 'texts/glaswawd-taliesin'],
+    "2026-12-22|text-vita-illtud.html": ['texts/marwnad-dafydd', 'texts/gwallt-llio', 'texts/sion-y-glyn', 'texts/achau-owain', 'texts/sion-eos', 'texts/byd-a-bywyd', 'texts/claddu-ithel', 'texts/lleucu-llwyd', 'texts/vita-tathyw', 'texts/vita-gwynllyw', 'texts/vita-cybi', 'texts/vita-brynach', 'texts/vita-padarn', 'texts/vita-cadoci', 'texts/vita-gwenfrewi', 'texts/vita-carannog', 'texts/vita-illtud', 'texts/buchedd-dewi', 'texts/buchedd-beuno', 'texts/llyfr-colan', 'texts/cyfraith-y-gwragedd', 'texts/gwerth-gwyllt-a-dof', 'texts/leges-wallicae', 'texts/hen-gyfreithiau'],
     "2026-12-22|text-greal.html": ['texts/horses', 'texts/melwas', 'texts/knights', 'texts/treasures', 'texts/saints-descent', 'texts/prester', 'texts/teilo', 'texts/tysilio', 'texts/greal', 'texts/harleian', 'texts/bonedd', 'texts/cattwg', 'texts/iolo-poems', 'texts/annales-glyndwr', 'texts/owain-goch', 'texts/canu-llywelyn', 'texts/benfras', 'texts/marwysgafn-meilyr', 'texts/marwnad-madog', 'texts/gorhoffedd-hywel', 'texts/marwnad-llywelyn', 'texts/bleddyn', 'texts/troell-y-gwir', 'texts/ceiliog-bronfraith'],
     "2026-12-22|text-collen.html": ['texts/vortigern', 'texts/bown', 'texts/charlemagne', 'texts/ystorie', 'texts/segrave', 'texts/burial', 'texts/dunod', 'texts/arfon', 'texts/collen', 'texts/modron', 'texts/myrddin-wyllt', 'texts/amaethon', 'texts/giants', 'texts/animals', 'texts/trystan', 'texts/addaon', 'texts/cynddylan'],
     "2026-12-22|person-melangell.html": ['people/melangell', 'people/gwynllyw'],
