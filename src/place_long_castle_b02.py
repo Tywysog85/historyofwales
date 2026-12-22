@@ -206,12 +206,12 @@ _s("cb02-fenton-carew-late", "Fenton, 1811", "Fenton, 1811", "A Historical Tour 
    "Ninbych-y-pysgod ildiodd ar delerau.",
    _AO + "b22013179")
 _s("cb02-phil-1645", "Phillips, 1874", "Phillips, 1874", "Memoirs of the Civil War in Wales and the Marches, vol. I, pp. 334–335", *_PHIL,
-   "After Laugharne’s victory on Colby Moor on 25 August 1645, the Royalists had left only three garrisons in Pembrokeshire, "
+   "After Laugharne’s victory on Colby Moor on 1 August 1645, the Royalists had left only three garrisons in Pembrokeshire, "
    "Carew, Manorbier and Picton; Carew and Manorbier were taken about the beginning of September, with about 400 prisoners and "
    "arms; Picton held out nearly three weeks and yielded on 20 September; note: that Manorbier was besieged in the Civil War is "
    "clear from the newspapers and from finds by J. R. Cobb, who found before the old gatehouse an eight-foot bank of earth faced "
    "with a five-foot wall, ‘having all the appearance of a Vauban fortification for guns’, and lead slugs five inches long.",
-   "Wedi buddugoliaeth Laugharne ar Ros Colby ar 25 Awst 1645, dim ond tri garsiwn oedd gan y Brenhinwyr ar ôl yn Sir Benfro, "
+   "Wedi buddugoliaeth Laugharne ar Ros Colby ar 1 Awst 1645, dim ond tri garsiwn oedd gan y Brenhinwyr ar ôl yn Sir Benfro, "
    "Caeriw, Maenorbŷr a Phicton; cipiwyd Caeriw a Maenorbŷr tua dechrau Medi, gyda thua 400 o garcharorion ac arfau; daliodd "
    "Picton bron dair wythnos ac ildio ar 20 Medi; nodyn: mae’n amlwg o’r papurau newydd ac o ddarganfyddiadau J. R. Cobb fod "
    "gwarchae ar Faenorbŷr yn y Rhyfel Cartref: cafodd Cobb o flaen yr hen borthdy glawdd pridd wyth troedfedd â mur pum "
@@ -524,7 +524,7 @@ LONG["carew-castle"] = dict(
         "Fenton stood in the great room of this range in 1811. He wrote that its windows were so fine that ‘nothing more nobly magnificent is known in the kingdom’, lighting a state room 102 feet long and 20 feet wide. He believed that Sir Rhys had built it, though others gave it to Perrot, as Cadw does today.[[cite:cb02-fenton-carew,cb02-cadw-lb-carew]] Perrot retired to Carew when he first fell out of favour at court, but he was soon charged and died a prisoner in the Tower of London.[[cite:cb02-fenton-carew-late,g03-cadw-laugharne-castle]]",
         "## The Civil War",
         "In the Civil War Carew was held at first for the King, but it changed hands three times. The defenders built a ravelin, a pointed earthwork for guns, in the bailey, and the south wall of the inner ward was breached.[[cite:cb02-cadw-lb-carew]] Fenton wrote that in 1644 the castle, garrisoned for the King, held out a long siege, but surrendered on terms after the Royalists failed at Tenby.[[cite:cb02-fenton-carew-late]] Laws wrote that Carew yielded to John Poyer, mayor of Pembroke, soon after Tenby was taken in 1644, the officers marching out with their swords.[[cite:pb-laws-mayor]]",
-        "The war came back the next year. After Rowland Laugharne’s victory on Colby Moor on 25 August 1645, the Royalists had only three garrisons left in Pembrokeshire: Carew, Manorbier and Picton. Carew and Manorbier were taken about the beginning of September, with about four hundred prisoners and their arms.[[cite:cb02-phil-1645]]",
+        "The war came back the next year. After Rowland Laugharne’s victory on Colby Moor on 1 August 1645, the Royalists had only three garrisons left in Pembrokeshire: Carew, Manorbier and Picton. Carew and Manorbier were taken about the beginning of September, with about four hundred prisoners and their arms.[[cite:cb02-phil-1645]]",
         "-> person-john-poyer.html | John Poyer, mayor of Pembroke",
         "-> person-rowland-laugharne.html | Rowland Laugharne",
         "## After the Wars",
@@ -581,7 +581,7 @@ LONG["carew-castle"] = dict(
         "Safodd Fenton yn ystafell fawr y rhes hon yn 1811. Ysgrifennodd fod ei ffenestri mor wych ‘na wyddys am ddim mwy urddasol yn y deyrnas’, yn goleuo ystafell 102 troedfedd o hyd ac 20 troedfedd o led. Credai mai Syr Rhys a’i cododd, er bod eraill yn ei rhoi i Perrot, fel y gwna Cadw heddiw.[[cite:cb02-fenton-carew,cb02-cadw-lb-carew]] Ciliodd Perrot i Gaeriw pan gollodd ffafr yn y llys gyntaf, ond fe’i cyhuddwyd yn fuan a bu farw’n garcharor yn Nhŵr Llundain.[[cite:cb02-fenton-carew-late,g03-cadw-laugharne-castle]]",
         "## Y Rhyfel Cartref",
         "Yn y Rhyfel Cartref daliwyd Caeriw i ddechrau dros y Brenin, ond newidiodd ddwylo dair gwaith. Cododd yr amddiffynwyr ravelin, gwrthglawdd pigfain i ynnau, yn y beili, a thorrwyd drwy fur deheuol y ward fewnol.[[cite:cb02-cadw-lb-carew]] Ysgrifennodd Fenton i’r castell, a garsiwn ynddo dros y Brenin, ddal gwarchae hir yn 1644, ond ildio ar delerau wedi i’r Brenhinwyr fethu yn Ninbych-y-pysgod.[[cite:cb02-fenton-carew-late]] Ysgrifennodd Laws i Gaeriw ildio i John Poyer, maer Penfro, yn fuan wedi cipio Dinbych-y-pysgod yn 1644, a’r swyddogion yn ymdeithio allan â’u cleddyfau.[[cite:pb-laws-mayor]]",
-        "Daeth y rhyfel yn ôl y flwyddyn wedyn. Wedi buddugoliaeth Rowland Laugharne ar Ros Colby ar 25 Awst 1645, dim ond tri garsiwn oedd gan y Brenhinwyr ar ôl yn Sir Benfro: Caeriw, Maenorbŷr a Phicton. Cipiwyd Caeriw a Maenorbŷr tua dechrau Medi, gyda thua phedwar cant o garcharorion a’u harfau.[[cite:cb02-phil-1645]]",
+        "Daeth y rhyfel yn ôl y flwyddyn wedyn. Wedi buddugoliaeth Rowland Laugharne ar Ros Colby ar 1 Awst 1645, dim ond tri garsiwn oedd gan y Brenhinwyr ar ôl yn Sir Benfro: Caeriw, Maenorbŷr a Phicton. Cipiwyd Caeriw a Maenorbŷr tua dechrau Medi, gyda thua phedwar cant o garcharorion a’u harfau.[[cite:cb02-phil-1645]]",
         "-> person-john-poyer.html | John Poyer, maer Penfro",
         "-> person-rowland-laugharne.html | Rowland Laugharne",
         "## Wedi’r rhyfeloedd",

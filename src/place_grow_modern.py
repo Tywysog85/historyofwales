@@ -14,8 +14,8 @@ CITES["pg-capelcelyn-wiki"] = wp("Capel Celyn", "Capel_Celyn",
     "Capel Celyn, cymuned wledig i’r gogledd-orllewin o’r Bala yng nghwm Tryweryn; ystyr ‘capel’ yw capel a ‘celyn’ yw’r goeden gelyn; ffurfiodd y pentrefwyr Bwyllgor Amddiffyn Capel Celyn, a ymgyrchodd drwy’r papurau newydd, y radio a’r teledu, a gorymdeithio ddwywaith i Lerpwl yn 1956; ganed Elizabeth May Watkin Jones yng Nghapel Celyn, lle cadwai ei theulu’r swyddfa bost, ac arweiniodd y brotest ochr yn ochr â Dafydd Roberts.")
 
 GROW["celyn"] = dict(en=[
-    "## The holly chapel",
-    "Elizabeth Watkin Jones, the daughter of the village postmaster, was born at Capel Celyn in 1907 and became secretary of the Capel Celyn Defence Committee, speaking for the valley in letters, meetings and on television. On 21 November 1956 all but five members of the community marched through the streets of Liverpool carrying banners against the plan.[[cite:dwb-watkin-jones,mx-celyn-nlw2]]",
+    "## Speaking for the valley",
+    "As secretary of the Defence Committee, Elizabeth Watkin Jones spoke for the valley in letters, at meetings and on television. On 21 November 1956 all but five members of the community marched through the streets of Liverpool carrying banners against the plan.[[cite:dwb-watkin-jones,mx-celyn-nlw2]]",
     "## A lake with a Welsh name",
     "Llyn Celyn was built between 1960 and 1965 as part of the Bala Lake Scheme, to give the City of Liverpool a constant supply of water.[[cite:g17-coflein-celyn]]",
     "Some 320 hectares were drowned under 81 million cubic metres of water, taking the village of Capel Celyn and twelve farms, and nearly 70 people lost their homes.[[cite:g17-coflein-celyn,g15-dailypost-opening]]",
@@ -24,8 +24,8 @@ GROW["celyn"] = dict(en=[
     "## The water today",
     "The water let out below the dam passes through a hydroelectric plant, and the lake generates 4 megawatts of electricity. The River Tryweryn below it is used by the National White Water Centre.[[cite:g17-coflein-celyn,g17-pc-reservoirs]]",
 ], cy=[
-    "## Capel y celyn",
-    "Ganed Elizabeth Watkin Jones, merch postfeistr y pentref, yng Nghapel Celyn yn 1907, a daeth yn ysgrifennydd Pwyllgor Amddiffyn Capel Celyn, gan siarad dros y cwm mewn llythyrau, cyfarfodydd ac ar y teledu. Ar 21 Tachwedd 1956 gorymdeithiodd pawb ond pump o’r gymuned drwy strydoedd Lerpwl yn cario baneri yn erbyn y cynllun.[[cite:dwb-watkin-jones,mx-celyn-nlw2]]",
+    "## Siarad dros y cwm",
+    "Fel ysgrifennydd y Pwyllgor Amddiffyn, siaradodd Elizabeth Watkin Jones dros y cwm mewn llythyrau, cyfarfodydd ac ar y teledu. Ar 21 Tachwedd 1956 gorymdeithiodd pawb ond pump o’r gymuned drwy strydoedd Lerpwl yn cario baneri yn erbyn y cynllun.[[cite:dwb-watkin-jones,mx-celyn-nlw2]]",
     "## Llyn ag enw Cymraeg",
     "Codwyd Llyn Celyn rhwng 1960 a 1965 yn rhan o Gynllun Llyn Tegid, i roi cyflenwad cyson o ddŵr i Ddinas Lerpwl.[[cite:g17-coflein-celyn]]",
     "Boddwyd tua 320 hectar dan 81 miliwn metr ciwbig o ddŵr, gan gymryd pentref Capel Celyn a deuddeg fferm, a chollodd bron i 70 o bobl eu cartrefi.[[cite:g17-coflein-celyn,g15-dailypost-opening]]",

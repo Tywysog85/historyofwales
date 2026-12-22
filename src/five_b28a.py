@@ -877,7 +877,7 @@ ADD["event:The Royal Charter storm"] = dict(
 ADD["person:rhys-prichard"] = dict(
     en=[
         "## Chancellor of the Cathedral",
-        "From Llanymddyfri the Old Vicar’s work reached out across the whole diocese. Archbishop Laud required him to take his master’s degree, and when Richard Baylie of St John’s College resigned on 14 September 1626, Rhys became chancellor of St Davids, with the living of Llawhaden joined to the post.[[cite:f28a-dwb-prichard]]",
+        "From Llanymddyfri the Old Vicar’s work reached out across the whole diocese. Archbishop Laud required him to take his master’s degree, and when Richard Baylie of St John’s College resigned on 14 September 1626, Rhys became chancellor of St Davids, with the living of Llawhaden joined to the post, and later a canon there.[[cite:f28a-dwb-prichard]]",
         "He died about December 1644 and was buried in the cathedral churchyard at St Davids. His son Samuel had a daughter, Elizabeth, who married Thomas, the son of Roger Mainwaring, bishop of St Davids.[[cite:f28a-dwb-prichard]]",
         "## Stephen Hughes of Meidrim",
         "The verses might have been lost without one devoted man. Stephen Hughes, son of John Hughes, a mercer of Carmarthen, received the living of Meidrim in 1654 and was a man of influence in the days of Cromwell. About 1658 he began the great work of his life, the publishing of Welsh books for the country people, and in 1659 he issued the first part of the Vicar’s work.[[cite:f28a-dwb-shughes]]",
@@ -889,7 +889,7 @@ ADD["person:rhys-prichard"] = dict(
     ],
     cy=[
         "## Canghellor yr eglwys gadeiriol",
-        "O Lanymddyfri estynnodd gwaith yr Hen Ficer ar draws yr holl esgobaeth. Mynnodd yr Archesgob Laud iddo gymryd ei radd meistr, a phan ymddiswyddodd Richard Baylie o Goleg Sant Ioan ar 14 Medi 1626, daeth Rhys yn ganghellor Tyddewi, a bywoliaeth Llanhuadain ynghlwm wrth y swydd.[[cite:f28a-dwb-prichard]]",
+        "O Lanymddyfri estynnodd gwaith yr Hen Ficer ar draws yr holl esgobaeth. Mynnodd yr Archesgob Laud iddo gymryd ei radd meistr, a phan ymddiswyddodd Richard Baylie o Goleg Sant Ioan ar 14 Medi 1626, daeth Rhys yn ganghellor Tyddewi, a bywoliaeth Llanhuadain ynghlwm wrth y swydd, ac yn ddiweddarach yn ganon yno.[[cite:f28a-dwb-prichard]]",
         "Bu farw tua Rhagfyr 1644 a’i gladdu ym mynwent yr eglwys gadeiriol yn Nhyddewi. Roedd gan ei fab Samuel ferch, Elizabeth, a briododd Thomas, mab Roger Mainwaring, esgob Tyddewi.[[cite:f28a-dwb-prichard]]",
         "## Stephen Hughes o Feidrim",
         "Gallai’r penillion fod wedi mynd ar goll heb un gŵr ymroddgar. Cafodd Stephen Hughes, mab John Hughes, masnachwr o Gaerfyrddin, fywoliaeth Meidrim yn 1654 ac roedd yn ŵr dylanwadol yn nyddiau Cromwell. Tua 1658 dechreuodd waith mawr ei fywyd, cyhoeddi llyfrau Cymraeg i bobl y wlad, ac yn 1659 cyhoeddodd ran gyntaf gwaith y Ficer.[[cite:f28a-dwb-shughes]]",

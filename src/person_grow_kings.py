@@ -77,7 +77,7 @@ GROW["rhygyfarch"] = dict(en=[
     "His only teacher, it was said, was his own father. Rhygyfarch left a son, named Sulien after his grandfather, who was brought up by the clergy of Llanbadarn Fawr and became known there as a teacher in his own right. The younger Sulien died in 1146.[[cite:k3-rhyg2-dwb]]",
 ], cy=[
     "## Eglwys nad oedd yn ddyledus i Gaergaint",
-    "Roedd y Fuchedd yn fwy na stori. Ysgrifennodd Rhygyfarch hi mewn chwe phennod a thrigain, wedi’u codi, meddai, o lawysgrifau hen iawn a gafwyd yn Nhyddewi gan mwyaf, a thrwyddi dadleuodd mai Tyddewi oedd mam-eglwys Cymru ac nad oedd yn ddyledus i Gaergaint mewn dim. Mae’r daith i Jerwsalem, lle dyrchafodd y patriarch Ddewi’n archesgob, yn rhan o’r ddadl honno.[[cite:k3-rhyg2-dwb,ki-rhyg-dwb,g45-rees-dewi]]",
+    "Roedd y Fuchedd yn fwy na stori. Ysgrifennodd Rhygyfarch hi mewn wyth pennod a thrigain, wedi’u codi, meddai, o lawysgrifau hen iawn a gafwyd yn Nhyddewi gan mwyaf, a thrwyddi dadleuodd mai Tyddewi oedd mam-eglwys Cymru ac nad oedd yn ddyledus i Gaergaint mewn dim. Mae’r daith i Jerwsalem, lle dyrchafodd y patriarch Ddewi’n archesgob, yn rhan o’r ddadl honno.[[cite:k3-rhyg2-dwb,ki-rhyg-dwb,g45-rees-dewi]]",
     "Darluniodd fynachod Dewi fel dynion dan reol haearn: gweithio â’u dwylo eu hunain heb ddefnyddio ychen i aredig, bwyta dim ond bara a llysiau wedi’u blasu â halen, yfed dim ond diod gymedrol a gwrthod pob meddiant.[[cite:g45-rees-dewi,g11-wade-dewi]]",
     "## Ei fab Sulien",
     "Ei unig athro, meddid, oedd ei dad ei hun. Gadawodd Rhygyfarch fab, a enwyd yn Sulien ar ôl ei daid, a fagwyd gan glerigwyr Llanbadarn Fawr ac a ddaeth yn adnabyddus yno fel athro yn ei hawl ei hun. Bu farw’r Sulien iau yn 1146.[[cite:k3-rhyg2-dwb]]",

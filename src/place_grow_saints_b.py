@@ -127,7 +127,7 @@ GROW["clynnog"] = dict(en=[
     "## The North Wales Pilgrim’s Way",
     "Today the North Wales Pilgrim’s Way links them, a waymarked trail of about 130 miles from Basingwerk Abbey on the Dee estuary to Aberdaron, where boats cross Bardsey Sound to the island.[[cite:g74-dp-pilgrims]] Its patron is Rowan Williams, the former Archbishop of Canterbury, and walkers can carry a pilgrim passport along the way.[[cite:fin3-nwpw-site]]",
     "## Tower, chapel and vestry",
-    "The west tower and a vestry of two storeys were added early in the sixteenth century, and St Beuno’s Chapel was rebuilt as a shrine chapel about 1500–10, to be joined to the church by a vaulted passage in the early seventeenth century. The church was restored at various times between 1848 and 1940.[[cite:lp-clynnog-coflein,g25-lb-clynnog]]",
+    "A vestry of two storeys was added with the tower, and the vaulted passage that joins St Beuno’s Chapel to the church was built in the early seventeenth century. The church was restored at various times between 1848 and 1940.[[cite:lp-clynnog-coflein,g25-lb-clynnog]]",
 ], cy=[
     "## Beuno, a elwid Bonus",
     "Ganed Beuno, medd ei Fuchedd, ar lan Hafren ym Mhowys, ac ymsefydlodd gyntaf yn Aberriw, ymhell o lan Arfon lle y’i rhoddwyd i orffwys. Ymhlith y saith y dywedir iddo eu codi’n fyw roedd Gwenffrewi a’i ddilynwr Aelhaearn. Bu farw, medd yr hen hanes, ar y seithfed dydd wedi’r Pasg. Heddiw mae Sant Beuno yn Nhremeirchion, lle mae Ffynnon Feuno, yn ganolfan weddi’r Jeswitiaid sy’n cadw ei enw.[[cite:ps-beuno,g63-lbs-beuno,g29-lbs-beuno-raised,g06-dwb-aelhaearn,g63-beunos]]",
@@ -136,7 +136,7 @@ GROW["clynnog"] = dict(en=[
     "## Taith Pererin Gogledd Cymru",
     "Heddiw mae Taith Pererin Gogledd Cymru yn eu cysylltu, llwybr ag arwyddion o tua 130 milltir o Abaty Dinas Basing ar aber Dyfrdwy i Aberdaron, lle mae cychod yn croesi’r Swnt i’r ynys.[[cite:g74-dp-pilgrims]] Ei noddwr yw Rowan Williams, cyn-Archesgob Caergaint, a gall cerddwyr gario pasbort pererin ar hyd y ffordd.[[cite:fin3-nwpw-site]]",
     "## Tŵr, capel a festri",
-    "Ychwanegwyd y tŵr gorllewinol a festri ddeulawr ddechrau’r unfed ganrif ar bymtheg, ac ailgodwyd Capel Beuno’n gapel creirfa tua 1500–10, i’w gysylltu â’r eglwys gan dramwyfa gromennog ddechrau’r ail ganrif ar bymtheg. Adferwyd yr eglwys ar wahanol adegau rhwng 1848 a 1940.[[cite:lp-clynnog-coflein,g25-lb-clynnog]]",
+    "Ychwanegwyd festri ddeulawr gyda’r tŵr, a chodwyd y dramwyfa gromennog sy’n cysylltu Capel Beuno â’r eglwys ddechrau’r ail ganrif ar bymtheg. Adferwyd yr eglwys ar wahanol adegau rhwng 1848 a 1940.[[cite:lp-clynnog-coflein,g25-lb-clynnog]]",
 ])
 
 GROW["pennantmelangell"] = dict(en=[
@@ -194,7 +194,7 @@ GROW["llanbadarn"] = dict(en=[
     "The Psalter made here is known as the Psalter of Ricemarch, one of two books known to come from the school of Llanbadarn. Ithael was its scribe, Rhygyfarch wrote its Latin verses, and his brother Ieuan painted it. Its leaves, which also hold a martyrology, are now in Trinity College Dublin.[[cite:k3-gameson,g50-lloyd2-sulien,k3-lawlor]]",
     "## Sulien the bishop",
     "Sulien was twice bishop of St Davids, from 1072 or 1073 to 1078, and again from 1080 to 1085, called back after Bishop Abraham was killed by the Norsemen. His son Rhygyfarch, who died in 1099 in his forty-third year, wrote the Life of Saint David.[[cite:ki-sulien-dwb,g50-lloyd2-sulien,ki-rhyg-dwb]]",
-    "## On Sarn Helen",
+    "## The Great Parish",
     "Its parish, of 240 square miles, was the largest in Wales and took in Aberystwyth until the nineteenth century. From the middle of the thirteenth century the church was under royal control, and later it belonged to the abbey of Vale Royal, whose abbot William Stafford rebuilt the chancel under a roof of timber felled in 1491. Dafydd ap Gwilym wrote his poem on the girls of Llanbadarn here, and William Morgan, who translated the Bible into Welsh, was once its vicar.[[cite:g11-cadw-llanbadarn,lp-llanbadarn-coflein]]",
 ], cy=[
     "## Padarn a’i gefnder",
@@ -203,7 +203,7 @@ GROW["llanbadarn"] = dict(en=[
     "Gelwir y Sallwyr a wnaed yma yn Sallwyr Rhygyfarch, un o ddau lyfr y gwyddys eu bod yn dod o ysgol Llanbadarn. Ithael oedd ei ysgrifydd, Rhygyfarch a ysgrifennodd ei benillion Lladin, a’i frawd Ieuan a’i haddurnodd. Mae ei ddalennau, sydd hefyd yn cynnwys merthyrdraeth, heddiw yng Ngholeg y Drindod Dulyn.[[cite:k3-gameson,g50-lloyd2-sulien,k3-lawlor]]",
     "## Sulien yr esgob",
     "Bu Sulien ddwywaith yn esgob Tyddewi, o 1072 neu 1073 hyd 1078, ac eto o 1080 hyd 1085, wedi’i alw’n ôl ar ôl i’r Llychlynwyr ladd yr Esgob Abraham. Ysgrifennodd ei fab Rhygyfarch, a fu farw yn 1099 yn ei dair a deugeinfed flwyddyn, Fuchedd Dewi Sant.[[cite:ki-sulien-dwb,g50-lloyd2-sulien,ki-rhyg-dwb]]",
-    "## Ar Sarn Helen",
+    "## Y Plwyf Mawr",
     "Ei blwyf, o 240 milltir sgwâr, oedd y mwyaf yng Nghymru, ac roedd yn cynnwys Aberystwyth hyd y bedwaredd ganrif ar bymtheg. O ganol y drydedd ganrif ar ddeg roedd yr eglwys dan reolaeth y brenin, ac yn ddiweddarach perthynai i abaty Vale Royal, a’i abad William Stafford a ailgododd y gangell dan do o goed a gwympwyd yn 1491. Ysgrifennodd Dafydd ap Gwilym ei gerdd i ferched Llanbadarn yma, a bu William Morgan, a gyfieithodd y Beibl i’r Gymraeg, yn ficer yma.[[cite:g11-cadw-llanbadarn,lp-llanbadarn-coflein]]",
 ])
 

@@ -83,7 +83,7 @@ GROW["pentreifan"] = dict(en=[
 
 GROW["brynceliddu"] = dict(en=[
     "## A tomb of the Irish Sea",
-    "Bryn Celli Ddu is a passage tomb, of a common culture of the Atlantic coast that linked Brittany, Cornwall, Wales, southern Scotland and Ireland some 5,500 years ago, and in Wales such tombs are best seen on Môn. Before the tomb there was a henge here, about 5,000 years ago: a bank, a ditch about 21 metres across and a circle of stones.[[cite:g40-nmw-tombs,bcd-cadw]]",
+    "Bryn Celli Ddu is a passage tomb, of a common culture of the Atlantic coast that linked Brittany, Cornwall, Wales, southern Scotland and Ireland some 5,500 years ago, and in Wales such tombs are best seen on Môn.[[cite:g40-nmw-tombs,bcd-cadw]]",
     "## The hill of the old people",
     "Bryn Celli Ddu has a neighbour of its own. In the park of Plas Newydd stands Bryn yr Hen Bobl, the hill of the old people, a great kidney-shaped mound some forty metres by thirty and up to five metres high. Inside it a small chamber lies behind a wide forecourt that opens to the east, looking out across the Menai Strait. Bones were found in the chamber about 1754, and the digging of 1929 to 1935 brought up sherds of New Stone Age pottery. A long terrace walled with dry stone runs south from the mound for about 108 metres, and it was the first part of the whole place to be built.[[cite:g71-coflein-brynhenbobl]]",
     "## The Plas Newydd cromlech",
@@ -92,7 +92,7 @@ GROW["brynceliddu"] = dict(en=[
     "Môn is rich in such places. At Trefignath, on a long and almost bare rocky ridge, three tombs were raised one after another, from about 3750 BC onwards, and the place was still in use around 2250 BC, perhaps for as long as 1,500 years. It was badly damaged in the 1790s and its cairn was carried off in 1870, but after the digging of 1977 to 1979 it was restored, and its last chamber still has its capstones and two tall portal stones at its entrance.[[cite:g71-coflein-trefignath,g71-cadw-trefignath]]",
 ], cy=[
     "## Beddrod Môr Iwerddon",
-    "Bedd cyntedd yw Bryn Celli Ddu, o ddiwylliant cyffredin arfordir yr Iwerydd a gysylltai Lydaw, Cernyw, Cymru, de’r Alban ac Iwerddon tua 5,500 o flynyddoedd yn ôl, ac yng Nghymru ym Môn y gwelir beddau o’r fath orau. Cyn y beddrod roedd yma gylch henge, tua 5,000 o flynyddoedd yn ôl: clawdd, ffos tua 21 metr ar draws a chylch o gerrig.[[cite:g40-nmw-tombs,bcd-cadw]]",
+    "Bedd cyntedd yw Bryn Celli Ddu, o ddiwylliant cyffredin arfordir yr Iwerydd a gysylltai Lydaw, Cernyw, Cymru, de’r Alban ac Iwerddon tua 5,500 o flynyddoedd yn ôl, ac yng Nghymru ym Môn y gwelir beddau o’r fath orau.[[cite:g40-nmw-tombs,bcd-cadw]]",
     "## Bryn yr hen bobl",
     "Mae gan Fryn Celli Ddu gymydog ei hun. Ym mharc Plas Newydd saif Bryn yr Hen Bobl, twmpath mawr siâp aren tua deugain metr wrth ddeg ar hugain a hyd at bum metr o uchder. Ynddo mae siambr fechan y tu ôl i flaengwrt llydan sy’n agor i’r dwyrain, gan edrych dros Afon Menai. Cafwyd esgyrn yn y siambr tua 1754, a daeth cloddio 1929 i 1935 o hyd i deilchion o grochenwaith Oes Newydd y Cerrig. Mae teras hir â muriau cerrig sychion yn rhedeg i’r de o’r twmpath am tua 108 metr, a dyma’r rhan gyntaf o’r holl le i’w chodi.[[cite:g71-coflein-brynhenbobl]]",
     "## Cromlech Plas Newydd",
@@ -104,15 +104,15 @@ GROW["brynceliddu"] = dict(en=[
 GROW["barclodiad"] = dict(en=[
     "## Before the farmers",
     "Long before the tomb was built, people were living on this stretch of coast. At Trwyn Du, near Aberffraw, hunters of the Middle Stone Age left a layer full of worked flint microliths, dated by burnt hazelnut shells to the seventh millennium BC. Much later a cairn ringed with kerbstones, probably of the Bronze Age, was raised over the spot, and today it is almost buried by blown sand. Farming came to Wales about 6,000 years ago, and with it came the builders of the great tombs.[[cite:g23-coflein-trwyndu,mw-afterice]]",
-    "## Above Cable Bay",
-    "The tomb stands on the crag of Mynydd Cnwc, looking out over the sands of Porth Trecastell. Five of its stones carry zigzags, lozenges and spirals, not cut with a blade but pecked into the rock, and more carving was found on another stone in 2005–06. Its style is shared with many tombs in Ireland across the water.[[cite:barc-coflein,g40-nmw-tombs]]",
+    "## Pecked Into the Rock",
+    "Its carvings were not cut with a blade but pecked into the rock, stroke by stroke, and their style is shared with many tombs in Ireland across the water.[[cite:barc-coflein,g40-nmw-tombs]]",
     "## Neighbours on Môn",
     "Other tombs of the same age stand in this part of Môn. At Tŷ Newydd a great cracked capstone, about four metres long, rests on three of its four remaining uprights, and brick supports now help to hold it up. When the tomb was dug in 1936, Beaker pottery and an arrowhead showed that it was used again in the Bronze Age, and more recently cup marks, the art of prehistoric people, have been found on its capstone.[[cite:g71-coflein-tynewydd,g71-cadw-tynewydd]]",
 ], cy=[
     "## Cyn y ffermwyr",
     "Ymhell cyn codi’r beddrod, roedd pobl yn byw ar y darn hwn o’r arfordir. Yn Nhrwyn Du, ger Aberffraw, gadawodd helwyr Oes Ganol y Cerrig haen yn llawn o ficrolithau gallestr, a ddyddiwyd gan blisg cnau cyll wedi’u llosgi i’r seithfed mileniwm CC. Yn llawer diweddarach codwyd carnedd â chylch o gerrig ymyl, o’r Oes Efydd yn ôl pob tebyg, dros y fan, a heddiw mae bron wedi’i chladdu gan dywod. Daeth ffermio i Gymru tua 6,000 o flynyddoedd yn ôl, a chydag ef daeth adeiladwyr y beddrodau mawr.[[cite:g23-coflein-trwyndu,mw-afterice]]",
-    "## Uwchben Porth Trecastell",
-    "Saif y beddrod ar graig Mynydd Cnwc, yn edrych allan dros dywod Porth Trecastell. Mae pump o’i feini’n dwyn igam-ogamau, rhombysau a throellau, heb eu torri â llafn ond wedi’u pigo i’r graig, a chafwyd rhagor o gerfio ar faen arall yn 2005–06. Mae ei arddull yn gyffredin i lawer o feddrodau yn Iwerddon dros y dŵr.[[cite:barc-coflein,g40-nmw-tombs]]",
+    "## Wedi’u pigo i’r graig",
+    "Ni thorrwyd ei gerfiadau â llafn ond fe’u pigwyd i’r graig, ergyd wrth ergyd, ac mae eu harddull yn gyffredin i lawer o feddrodau yn Iwerddon dros y dŵr.[[cite:barc-coflein,g40-nmw-tombs]]",
     "## Cymdogion ym Môn",
     "Saif beddrodau eraill o’r un oes yn y rhan hon o Fôn. Yn Nhŷ Newydd mae maen capan mawr wedi hollti, tua phedwar metr o hyd, yn gorffwys ar dri o’i bedwar maen unionsyth sy’n weddill, a chynhalwyr brics yn helpu i’w ddal bellach. Pan gloddiwyd y beddrod yn 1936, dangosodd crochenwaith Biceri a phen saeth iddo gael ei ddefnyddio eto yn yr Oes Efydd, ac yn fwy diweddar cafwyd nodau cwpan, celfyddyd pobl cynhanes, ar ei faen capan.[[cite:g71-coflein-tynewydd,g71-cadw-tynewydd]]",
 ])
