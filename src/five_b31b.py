@@ -232,7 +232,7 @@ ADD["person:lewis-valentine"] = dict(
 ADD["person:caradog-prichard"] = dict(
     en=[
         "## Y Faner and the Conwy Valley",
-        "While he was a reporter for Yr Herald Cymraeg in the Conwy valley, Caradog later joined the staff of another weekly, Y Faner, and all the time he was writing the poems that would make his name.[[cite:f31b-dwb-caradog]] Even the spelling of his surname was his own choice: his father was John Pritchard, and the form Prichard was, as the Dictionary of Welsh Biography puts it, Caradog’s whim.[[cite:f31b-dwb-caradog]]",
+        "In the Conwy valley, where he reported for Yr Herald Cymraeg, Caradog later joined the staff of another weekly, Y Faner, and all the time he was writing the poems that would make his name.[[cite:f31b-dwb-caradog]] Even the spelling of his surname was his own choice: his father was John Pritchard, and the form Prichard was, as the Dictionary of Welsh Biography puts it, Caradog’s whim.[[cite:f31b-dwb-caradog]]",
         "## Tantalus and the Near Fourth Crown",
         "He never lost his love of the eisteddfod contest. At the Denbigh National Eisteddfod of 1939 the adjudicators placed his poem for the crown, on the subject Terfysgoedd Daear, ‘Earth’s tumults’, highest of all, but concluded that it was not on the given subject, so a fourth crown slipped away. The poem went into his second collection, Tantalus, in 1957, beside poems drawn from his childhood, from the war and from people he knew.[[cite:f31b-dwb-caradog]]",
         "His Chair poem of 1962, Llef un yn Llefain, gave a voice to a priest who feels he has failed in his calling, a calling that Caradog himself had once thought of following. In 1964 he published a book of short stories, Y Genod yn ein Bywyd, ‘the girls in our life’.[[cite:f31b-dwb-caradog]]",
@@ -243,7 +243,7 @@ ADD["person:caradog-prichard"] = dict(
     ],
     cy=[
         "## Y Faner a Dyffryn Conwy",
-        "Tra oedd yn ohebydd i’r Herald Cymraeg yn Nyffryn Conwy, ymunodd Caradog yn ddiweddarach â staff wythnosolyn arall, Y Faner, a thrwy’r amser roedd yn ysgrifennu’r cerddi a fyddai’n gwneud ei enw.[[cite:f31b-dwb-caradog]] Ei ddewis ef ei hun oedd hyd yn oed sillafiad ei gyfenw: John Pritchard oedd ei dad, a mympwy Caradog, fel y dywed y Bywgraffiadur, oedd y ffurf Prichard.[[cite:f31b-dwb-caradog]]",
+        "Yn Nyffryn Conwy, lle bu’n ohebydd i’r Herald Cymraeg, ymunodd Caradog yn ddiweddarach â staff wythnosolyn arall, Y Faner, a thrwy’r amser roedd yn ysgrifennu’r cerddi a fyddai’n gwneud ei enw.[[cite:f31b-dwb-caradog]] Ei ddewis ef ei hun oedd hyd yn oed sillafiad ei gyfenw: John Pritchard oedd ei dad, a mympwy Caradog, fel y dywed y Bywgraffiadur, oedd y ffurf Prichard.[[cite:f31b-dwb-caradog]]",
         "## Tantalus a’r bedwaredd goron a fu bron",
         "Ni chollodd erioed ei hoffter o gystadlu yn yr eisteddfod. Yn Eisteddfod Genedlaethol Dinbych yn 1939 gosododd y beirniaid ei bryddest ar y testun ‘Terfysgoedd Daear’ yn uchaf oll, ond barnu nad oedd ar y testun, felly llithrodd pedwaredd goron o’i afael. Aeth y gerdd i’w ail gasgliad, Tantalus, yn 1957, ochr yn ochr â cherddi o’i blentyndod, o’r rhyfel ac am bobl a adwaenai.[[cite:f31b-dwb-caradog]]",
         "Rhoddodd cerdd y Gadair yn 1962, ‘Llef un yn Llefain’, lais i offeiriad sy’n teimlo iddo fethu yn ei alwedigaeth, galwedigaeth y bu Caradog ei hun unwaith yn ystyried ei dilyn. Yn 1964 cyhoeddodd gyfrol o straeon byrion, Y Genod yn ein Bywyd.[[cite:f31b-dwb-caradog]]",
