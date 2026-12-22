@@ -159,7 +159,7 @@ LONG["ieuan-gwynedd"] = dict(
 # ---------------------------------------------------------------- Jane Williams (Ysgafell)
 LONG["jane-williams-ysgafell"] = dict(
     en=[
-        "Jane Williams wrote under the name of her family’s old home, Ysgafell, near Newtown. A Londoner by birth and a Welshwoman by choice, she learnt the language, wrote a history of Wales, answered the Blue Books in a whole book of her own, and wrote down the life of Betsi Cadwaladr, the nurse of Balaclava, in Betsi’s own words. Without her, most of what we know of Betsi would be lost.",
+        "Jane Williams wrote under the name of her family’s old home, Ysgafell, near Newtown. A Londoner by birth and a Welshwoman by choice, she learnt the language, wrote a history of Wales, answered the Blue Books in a whole book of her own, and wrote down the life of Betsi Cadwaladr, the nurse of Balaclava, in Betsi’s own words. Without her, most of what is known of Betsi would be lost.",
         "|| Born | 1 February 1806, Chelsea[[cite:bb-dwb-jane]]",
         "|| Family home | Ysgafell, near Newtown, Montgomeryshire[[cite:bb-dwb-jane]]",
         "|| Grew up | Neuadd Felen, near Talgarth[[cite:bb-dwb-jane]]",
@@ -190,7 +190,7 @@ LONG["jane-williams-ysgafell"] = dict(
         "Her part in answering the Blue Books is told in my long read on them, alongside Ieuan Gwynedd, Thomas Phillips and R. J. Derfel. A woman born in Chelsea who chose Wales, learnt its language and wrote its history: I think she deserves to be far better known.",
     ],
     cy=[
-        "Ysgrifennai Jane Williams dan enw hen gartref ei theulu, Ysgafell, ger y Drenewydd. Yn Llundeinwraig o ran ei geni ac yn Gymraes o ddewis, dysgodd yr iaith, ysgrifennodd hanes Cymru, atebodd y Llyfrau Gleision mewn llyfr cyfan o’i heiddo ei hun, a chofnododd fywyd Betsi Cadwaladr, nyrs Balaclava, yng ngeiriau Betsi ei hun. Hebddi hi, collid y rhan fwyaf o’r hyn a wyddom am Betsi.",
+        "Ysgrifennai Jane Williams dan enw hen gartref ei theulu, Ysgafell, ger y Drenewydd. Yn Llundeinwraig o ran ei geni ac yn Gymraes o ddewis, dysgodd yr iaith, ysgrifennodd hanes Cymru, atebodd y Llyfrau Gleision mewn llyfr cyfan o’i heiddo ei hun, a chofnododd fywyd Betsi Cadwaladr, nyrs Balaclava, yng ngeiriau Betsi ei hun. Hebddi hi, collid y rhan fwyaf o’r hyn a wyddys am Betsi.",
         "|| Ganed | 1 Chwefror 1806, Chelsea[[cite:bb-dwb-jane]]",
         "|| Cartref y teulu | Ysgafell, ger y Drenewydd, Sir Drefaldwyn[[cite:bb-dwb-jane]]",
         "|| Magwyd | Neuadd Felen, ger Talgarth[[cite:bb-dwb-jane]]",

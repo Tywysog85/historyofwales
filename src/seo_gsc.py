@@ -2240,6 +2240,19 @@ TCSW3 = {"story-writers.html": "Yr awduron a gofnododd Gymru gynnar: o Gildas hy
         "person-marcan.html": "Marcan Sant o Geredigion a Saint-Marcan yn Llydaw"}
 assert all(len(v) <= 65 for v in list(TSW3.values()) + list(TCSW3.values()))
 T.update(TSW3); TC.update(TCSW3)
+# T55V: visited and searched pages of 22 Dec 2026 (Cloudflare AI paths, Bing, Google 24h), grown pages with weak titles
+T55V = {"event-an-english-prince-of-wales.html": "1301: Edward of Caernarfon, the First English Prince of Wales",
+        "event-the-first-old-age-pensions.html": "Five Shillings at Seventy: The First Old-Age Pensions, 1909",
+        "battle-crogen.html": "Battle of Crogen, 1165: Owain Gwynedd Turns Back Henry II",
+        "place-llanerchaeron.html": "Llanerchaeron: John Nash’s Villa in the Aeron Valley",
+        "place-tudor-merchants-house-tenby.html": "The Tudor Merchant’s House, Tenby: A Home on Quay Hill"}
+TC55V = {"event-an-english-prince-of-wales.html": "1301: Edward o Gaernarfon, Tywysog Cymru cyntaf o Sais",
+         "event-the-first-old-age-pensions.html": "Pum swllt yn saith deg: y pensiynau henoed cyntaf, 1909",
+         "battle-crogen.html": "Brwydr Crogen, 1165: Owain Gwynedd yn troi Harri II yn ôl",
+         "place-llanerchaeron.html": "Llanerchaeron: fila John Nash yn Nyffryn Aeron",
+         "place-tudor-merchants-house-tenby.html": "Tŷ’r Masnachwr Tuduraidd, Dinbych-y-pysgod: cartref ar Quay Hill"}
+assert all(len(v) <= 65 for v in list(T55V.values()) + list(TC55V.values()))
+T.update(T55V); TC.update(TC55V)
 
 # Titles sweep batch 4 (22 Dec daytime, OVERRIDE 7; /mnt/project-files/titles-sweep/brief.md)
 TSW4 = {"person-marchell.html": "Saint Marchell, Patron of Eglwys Wen (Llanfarchell), Denbigh",

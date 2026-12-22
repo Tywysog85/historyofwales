@@ -362,22 +362,27 @@ LIBS = [  # key, English, Welsh, town EN, town CY
  ("bl", "British Library", "y Llyfrgell Brydeinig", "London", "Llundain"),
  ("tna", "The National Archives", "yr Archifau Gwladol", "Kew, London", "Kew, Llundain"),
  ("ox", "Bodleian Libraries and Jesus College", "Llyfrgelloedd Bodley a Choleg Iesu", "Oxford", "Rhydychen"),
- ("cam", "Cambridge University Library and Corpus Christi College", "Llyfrgell Prifysgol Caergrawnt a Choleg Corpus Christi", "Cambridge", "Caergrawnt"),
+ # two libraries, not one (review list 7, no. 133): the Parker Library of Corpus Christi College holds MSS 153 and 199
+ ("cul", "Cambridge University Library", "Llyfrgell Prifysgol Caergrawnt", "Cambridge", "Caergrawnt"),
+ ("ccc", "Corpus Christi College (the Parker Library)", "Coleg Corpus Christi (Llyfrgell Parker)", "Cambridge", "Caergrawnt"),
  ("tcd", "Trinity College Dublin", "Coleg y Drindod, Dulyn", "Dublin", "Dulyn"),
  ("lich", "Lichfield Cathedral", "Eglwys Gadeiriol Caerlwytgoed", "Lichfield", "Caerlwytgoed"),
  ("lost", "Lost", "Ar goll", "", ""),
 ]
 _G = "https://www.library.wales/discover/digital-gallery/manuscripts/the-middle-ages/"
 _H = "https://hdl.handle.net/10107/"
+# A "record" link that is not the holding library's own record says what it is (review list 7, no. 147): id -> (EN, CY)
+REC_LABEL = {"vespasian": ("Manuscript guide, Part I (PDF, 7 pages)", "Canllaw i’r llawysgrif, Rhan I (PDF, 7 tudalen)"),
+             "computus": ("Its entry in the CLASP database", "Ei gofnod yng nghronfa ddata CLASP")}
 # id: (year to sort by, libraries, shelf mark, online link, "pages" or "record")
 HUB = {
  "llandeilo": (750, ["lich"], "St Chad Gospels", None, None),
  "classbook": (817, ["ox"], "MS. Auct. F. 4. 32", "https://medieval.bodleian.ox.ac.uk/catalog/manuscript_675", "record"),
- "juvencus": (850, ["cam"], "MS Ff.4.42", "https://cudl.lib.cam.ac.uk/view/MS-FF-00004-00042/1", "pages"),
- "martianus": (860, ["cam"], "Corpus Christi College MS 153", "https://purl.stanford.edu/wb769ft6889", "pages"),
- "computus": (910, ["cam"], "Add. MS 4543", "https://clasp.ell.ox.ac.uk/db-latest/apmo/entry/30.5", "record"),
+ "juvencus": (850, ["cul"], "MS Ff.4.42", "https://cudl.lib.cam.ac.uk/view/MS-FF-00004-00042/1", "pages"),
+ "martianus": (860, ["ccc"], "Corpus Christi College MS 153", "https://purl.stanford.edu/wb769ft6889", "pages"),
+ "computus": (910, ["cul"], "Add. MS 4543", "https://clasp.ell.ox.ac.uk/db-latest/apmo/entry/30.5", "record"),
  "ricemarch-psalter": (1080, ["tcd"], "MS 50", None, None),
- "de-trinitate": (1090, ["cam"], "Corpus Christi College MS 199", "https://purl.stanford.edu/sk095st1718", "pages"),
+ "de-trinitate": (1090, ["ccc"], "Corpus Christi College MS 199", "https://purl.stanford.edu/sk095st1718", "pages"),
  "historia": (1100, ["bl"], "Harley MS 3859", None, None),
  "annales": (1100.5, ["bl", "tna"], "Harley 3859; E 164/1; Cotton Domitian A. i", None, None),
  "llandaf": (1125, ["nlw"], "NLW MS 17110E", _G + "the-book-of-llandaff/", "pages"),
