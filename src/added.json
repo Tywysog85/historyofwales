@@ -1957,9 +1957,15 @@
   "cantref-mawr": "2026-12-14T03:26:18Z",
   "cantref-mechain": "2026-12-15T13:03:08Z",
   "cantref-penllyn": "2026-12-15T13:03:08Z",
+<<<<<<< HEAD
   "cantref-penweddig": "2026-12-22T10:29:44Z",
   "cantref-powys-fadog": "2026-12-22T10:29:44Z",
   "cantref-powys-wenwynwyn": "2026-12-22T10:29:44Z",
+=======
+  "cantref-penweddig": "2026-12-22T09:30:37Z",
+  "cantref-powys-fadog": "2026-12-22T09:30:37Z",
+  "cantref-powys-wenwynwyn": "2026-12-22T09:30:37Z",
+>>>>>>> origin/main
   "cantref-rhosyr": "2026-12-14T03:26:18Z",
   "cantref-rhufoniog": "2026-12-15T13:03:08Z",
   "cantref-tegeingl": "2026-12-14T03:26:18Z",
