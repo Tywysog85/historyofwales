@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-22", "Burial Chambers and Standing Stones of Anglesey", "Siambrau Claddu a Meini Hirion Môn",
+     "More Monuments of Wales from Anglesey: the great mound of Bryn yr Hen Bobl and the Plas Newydd tombs by the Menai, the Hendrefor chambers and Cremlyn stones of Cwm Cadnant, and Maen Chwyf, the thief stone of Llandyfrydog and Maen Addwyn near Rhosybol.",
+     "Rhagor o Henebion Cymru o Fôn: twmpath mawr Bryn yr Hen Bobl a beddau Plas Newydd ger y Fenai, siambrau Hendrefor a meini Cremlyn yng Nghwm Cadnant, a Maen Chwyf, Carreg Leidr Llandyfrydog a Maen Addwyn ger Rhos-y-bol.",
+     "place-bryn-yr-hen-bobl-and-the-tombs-of-plas-newydd.html"),
     ("2026-12-22", 'Twenty-Four More Old Welsh Texts Told in Full', 'Pedwar ar Hugain yn Rhagor o Hen Destunau Cymraeg yn Llawn',
      'Twenty-four more old Welsh texts now have their full story: the Horses of the Heroes, Melwas and Gwenhwyfar, the Book of Teilo, the Welsh Holy Grail, the Harleian genealogies, the Annals of Owain Glyndŵr, Meilyr’s deathbed song, the elegy for Madog ap Maredudd, Hywel ab Owain’s boast and more.',
      'Mae gan bedwar ar hugain yn rhagor o hen destunau Cymraeg eu stori lawn: Meirch yr Arwyr, Melwas a Gwenhwyfar, Llyfr Teilo, Y Greal Cymraeg, achau Harley, Annales Owain Glyndŵr, Marwysgafn Meilyr, marwnad Madog ap Maredudd, Gorhoffedd Hywel ab Owain a mwy.',

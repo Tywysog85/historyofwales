@@ -94,6 +94,8 @@ LONG["plas-newydd-anglesey"] = _page([
      "Ychydig i’r gogledd, wrth ymyl cae criced, saif dwy siambr arall o Oes Newydd y Cerrig. Mae’r ddwy’n dal i gynnal eu meini capan, er nad oes olion o’r twmpath na’r garnedd a fu drostynt, ac fe’u cadwyd ers tro byd yn rhan o barc Plas Newydd.[[cite:g71-coflein-plasnewydd]]"),
     ("-> place-brynceliddu.html | Bryn Celli Ddu, the great passage tomb of Anglesey",
      "-> place-brynceliddu.html | Bryn Celli Ddu, beddrod cyntedd mawr Môn"),
+    ("-> place-bryn-yr-hen-bobl-and-the-tombs-of-plas-newydd.html | Bryn yr Hen Bobl and the burial chambers of Plas Newydd",
+     "-> place-bryn-yr-hen-bobl-and-the-tombs-of-plas-newydd.html | Bryn yr Hen Bobl a siambrau claddu Plas Newydd"),
     ("## The Griffiths of Penrhyn",
      "## Gruffyddiaid y Penrhyn"),
     ("The written story of the place goes back to about 1300, in the documents that Cadw has traced, but the first house recorded on the site was a hall-house built early in the sixteenth century.[[cite:d12s-cadw-plasnewydd]] The Royal Commission records that this medieval house was one of the houses of the Griffiths of Penrhyn.[[cite:d12s-coflein-plasnewydd]]",
