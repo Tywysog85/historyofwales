@@ -1042,6 +1042,11 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     var q = tlQ.trim(), msg = $("#tl-msg"), list = $("#tl-hits"), hits = [], y = tlYear(q), MAX = window.matchMedia && matchMedia("(max-width: 860px)").matches ? 5 : 8;  /* five rows on phones, like the map */
     if (!q) { msg.textContent = ""; list.innerHTML = ""; return; }
     var y0 = EVENTS[0][E_Y], y1 = EVENTS[EVENTS.length - 1][E_Y], yl = function (v) { return v < 0 ? fmt(-v) + T(" BC", " CC") : v < 1000 ? T("AD " + v, v + " OC") : String(v); };
+    /* there is no year 0 between 1 BC and AD 1 (review list 6, no. 121) */
+    if (y === 0) {
+      msg.textContent = T("There is no year 0: the years go from 1 BC straight to AD 1. Try 1 BC or AD 1.", "Does dim blwyddyn 0: mae’r blynyddoedd yn mynd o 1 CC yn syth i 1 OC. Rhowch gynnig ar 1 CC neu 1 OC.");
+      list.innerHTML = ""; return;
+    }
     if (y !== null && (y < y0 || y > y1)) {
       /* a year outside the timeline: say so, rather than jump to the nearest event (outside recheck, 8 Dec 2026) */
       msg.textContent = T("The timeline runs from " + yl(y0) + " to " + yl(y1) + ", so " + yl(y) + " is outside it. Try a year in between.",

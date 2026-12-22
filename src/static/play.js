@@ -122,16 +122,17 @@
     var proj = function (lat, lon) { return [(lon - M.minx) * M.k * M.sc, (M.maxy - lat) * M.sc]; };
     var unproj = function (x, y) { return [M.maxy - y / M.sc, M.minx + x / (M.k * M.sc)]; };
     var km = function (a, b, c, e) { var R = 6371, r = Math.PI / 180, x = Math.sin((c - a) * r / 2), y = Math.sin((e - b) * r / 2); return 2 * R * Math.asin(Math.sqrt(x * x + Math.cos(a * r) * Math.cos(c * r) * y * y)); };
-    var all = P.PL.map(function (p) { return [p[1], p[2], p[3], p[4], "place-" + p[0] + ".html"]; }).concat(P.TW.map(function (t) { return [t[0], t[1], t[2], t[3], ""]; }));
+    var all = P.PL.map(function (p) { return [p[1], p[2], p[3], p[4], "place-" + p[0] + ".html"]; }).concat(P.TW.map(function (t) { return [t[0], t[1], t[2], t[3], (P.TWL || {})[t[0]] || ""]; }));
     var newGame = function () { G = { r: 0, total: 0, qs: shuffle(all).slice(0, 5), guess: null, pts: 0, km: 0 }; };
     newGame();
     /* keyboard play (outside review, 19 Nov 2026): Tab to the map, arrow keys move a marker, Enter guesses; the result is read out */
     /* where the keyboard marker is, read out after each arrow key (follow-up audit, 29 Nov 2026): a square on a grid of A to F across and 1 to 7 down, and a compass part of Wales */
-    var where = function () {
-      var c = Math.max(0, Math.min(5, Math.floor(kx / 100))), r = Math.max(0, Math.min(6, Math.floor(ky / 96))), a = ky < 224 ? 0 : ky < 448 ? 1 : 2, b = kx < 200 ? 0 : kx < 400 ? 1 : 2;
+    var square = function (x, y) {
+      var c = Math.max(0, Math.min(5, Math.floor(x / 100))), r = Math.max(0, Math.min(6, Math.floor(y / 96))), a = y < 224 ? 0 : y < 448 ? 1 : 2, b = x < 200 ? 0 : x < 400 ? 1 : 2;
       var en = [["north-west", "north", "north-east"], ["west", "middle", "east"], ["south-west", "south", "south-east"]][a][b], cyw = [["gogledd-orllewin", "gogledd", "gogledd-ddwyrain"], ["gorllewin", "canol", "dwyrain"], ["de-orllewin", "de", "de-ddwyrain"]][a][b];
-      return T("Marker in square ", "Marciwr yn sgwâr ") + "ABCDEF"[c] + (r + 1) + ", " + T("the " + en + " of the map", cyw + " y map") + ".";
+      return "ABCDEF"[c] + (r + 1) + ", " + T("the " + en + " of the map", cyw + " y map");
     };
+    var where = function () { return T("Marker in square ", "Marciwr yn sgwâr ") + square(kx, ky) + "."; };
     var kx = 300, ky = 336, live = document.createElement("p");
     live.className = "sr-only"; live.setAttribute("role", "status"); live.setAttribute("aria-live", "polite");
     root.parentNode.insertBefore(live, root.nextSibling);
@@ -158,7 +159,9 @@
       var svg = $("#g-map");
       var guess = function (ll) {
         G.guess = ll; G.km = km(ll[0], ll[1], q[2], q[3]); G.pts = Math.round(100 * Math.exp(-G.km / 45)); G.total += G.pts; render(); var n = $("#m-next"); if (n) n.focus({ preventScroll: true });
-        live.textContent = (G.km < 1 ? T("Spot on", "Yn union") : Math.round(G.km * 0.621371) + " " + T(Math.round(G.km * 0.621371) === 1 ? "mile away" : "miles away", "milltir i ffwrdd")) + ". +" + G.pts + " " + T("points", "pwynt") + ". " + T("Score", "Sgôr") + " " + G.total + ".";
+        live.textContent = (G.km < 1 ? T("Spot on", "Yn union") : Math.round(G.km * 0.621371) + " " + T(Math.round(G.km * 0.621371) === 1 ? "mile away" : "miles away", "milltir i ffwrdd")) + ". +" + G.pts + " " + T("points", "pwynt") + ". " + T("Score", "Sgôr") + " " + G.total + "." +
+          /* where it really is, read out too, on the same grid as the keyboard marker (review list 6, no. 100) */
+          (function () { var pq = proj(q[2], q[3]); return " " + T("It is in square ", "Mae yn sgwâr ") + square(pq[0], pq[1]) + "."; })();
       };
       if (!done) svg.addEventListener("click", function (e) {
         var pt = svg.createSVGPoint(); pt.x = e.clientX; pt.y = e.clientY; var p = pt.matrixTransform(svg.getScreenCTM().inverse());

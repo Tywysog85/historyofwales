@@ -2803,6 +2803,16 @@ def bookshelf_page():
         url = (it[6] if len(it) > 6 else "") or BL.link(who, title)
         t = f'<a href="{e(url)}" target="_blank" rel="noopener"><cite>{e(title)}</cite> ↗</a>' if url else f"<cite>{e(title)}</cite>"
         on = where.get((who, title), [])
+        # two links with the same name say what each is: "Women of Wales (topic guide)", "Women of Wales (trail)" (review list 6, no. 108)
+        _kinds = {"topic-": ("topic guide", "canllaw pwnc"), "trail-": ("trail", "llwybr"), "story-": ("long read", "darlleniad hir"), "era-": ("age", "oes"),
+                  "person-": ("person", "person"), "place-": ("place", "lle"), "event-": ("event", "digwyddiad"), "book-": ("book", "llyfr"), "library-": ("Library", "Llyfrgell")}
+        _dup = {en for _, en, _ in on if sum(1 for _, x, _ in on if x == en) > 1}
+        def _k(h, en):
+            if en not in _dup:
+                return ("", "")
+            k = next((v for p, v in _kinds.items() if h.startswith(p)), ("page", "tudalen"))
+            return (f" ({k[0]})", f" ({k[1]})")
+        on = [(h, en + _k(h, en)[0], cy + _k(h, en)[1]) for h, en, cy in on]
         more = (f'<span class="ref-on">{bi("On this site:", "Ar y wefan hon:")} ' + ", ".join(f'<a href="{h}">{bi(en, cy)}</a>' for h, en, cy in on[:4])
                 # the rest open from a small "Show N more" under the book, not left as plain words (review list 6, no. 97)
                 + (f' <details class="ref-more"><summary>{bi(f"Show {len(on) - 4} more", f"Dangos {len(on) - 4} arall")}</summary>'
@@ -3463,7 +3473,7 @@ def laws_page():
         for k, (qen, qcy, ans, ok, wen, wcy) in enumerate(LW.QUIZ):
             btns = "".join(f'<button type="button" class="lw-a" data-ok="{1 if j == ok else 0}">{bi(a, b)}</button>' for j, (a, b) in enumerate(ans))
             qs += (f'<div class="lw-q" data-q="{k}"{"" if k == 0 else " hidden"}><p class="eyebrow">{bi(f"Case {k + 1} of {len(LW.QUIZ)}", f"Achos {k + 1} o {len(LW.QUIZ)}")}</p>'
-                   f'<h3>{bi(qen, qcy)}</h3><div class="lw-as">{btns}</div><p class="lw-why" hidden>{bi(wen, wcy)}</p>'
+                   f'<h3>{bi(qen, qcy)}</h3><div class="lw-as">{btns}</div><p class="lw-fb" role="status" tabindex="-1"></p><p class="lw-why" hidden>{bi(wen, wcy)}</p>'
                    f'<button type="button" class="btn solid lw-next" hidden>{bi("Next case", "Yr achos nesaf")} →</button></div>')
         end = (f'<div class="lw-end" hidden><p class="eyebrow">{bi("Your verdict", "Eich dyfarniad")}</p><p class="lw-score"><span class="lw-s">0</span> / {len(LW.QUIZ)}</p>'
                f'<p class="lw-rank"></p><button type="button" class="btn lw-again">{bi("Judge again", "Barnu eto")}</button></div>')
@@ -3514,12 +3524,19 @@ function cy(){return document.documentElement.classList.contains("cy")}
 box.onclick=function(ev){var a=ev.target.closest(".lw-a"),q=ev.target.closest(".lw-q");
 if(a&&q&&!q.dataset.done){q.dataset.done=1;var ok=a.dataset.ok==="1";if(ok)score++;a.classList.add(ok?"right":"wrong");
 [].forEach.call(q.querySelectorAll(".lw-a"),function(x){x.disabled=true;if(x.dataset.ok==="1")x.classList.add("right")});
-q.querySelector(".lw-why").hidden=false;q.querySelector(".lw-next").hidden=false;q.querySelector(".lw-next").focus();return}
+/* the judgement in words as well as colour, read out with the reason before the next case (review list 6, no. 98) */
+var cyq=document.documentElement.classList.contains("cy"),txt=function(b){var l=b.querySelector(cyq?".l-cy":".l-en");return(l||b).textContent.trim()},good=q.querySelector('.lw-a[data-ok="1"]');
+var lab=function(b,en,c){var s=document.createElement("span");s.className="lw-lab";s.textContent=cyq?c:en;b.appendChild(s)};
+var ta=txt(a),tg=txt(good),fb=q.querySelector(".lw-fb");
+lab(a,"Your answer","Eich ateb");if(!ok)lab(good,"Correct judgement","Y dyfarniad cywir");
+if(fb){fb.textContent=ok?(cyq?"Cywir. ":"Right. ")+(cyq?"Eich ateb: ":"Your answer: ")+ta+".":(cyq?"Dim cweit. Eich ateb: ":"Not quite. Your answer: ")+ta+". "+(cyq?"Y dyfarniad cywir: ":"The correct judgement: ")+tg+".";}
+q.querySelector(".lw-why").hidden=false;q.querySelector(".lw-next").hidden=false;if(fb)fb.focus();else q.querySelector(".lw-next").focus();return}
 if(ev.target.closest(".lw-next")&&q){q.hidden=true;var n=q.nextElementSibling;if(n&&n.classList.contains("lw-q")){n.hidden=false;n.querySelector(".lw-a").focus()}else{
 end.hidden=false;end.querySelector(".lw-s").textContent=score;var r=score>=11?["A master of law, worthy of Blegywryd himself.","Athro yn y gyfraith, yn deilwng o Flegywryd ei hun."]:score>=8?["A judge of the king’s court. Hywel would give you the gaming board.","Ynad llys y brenin. Byddai Hywel yn rhoi’r bwrdd chwarae i chi."]:score>=5?["A good landowner of the south: you may sit with the judges.","Tirfeddiannwr da o’r de: cewch eistedd gyda’r ynadon."]:["Keep studying the Test Book before you judge again!","Daliwch ati i astudio Llyfr Prawf Ynad cyn barnu eto!"];
 end.querySelector(".lw-rank").innerHTML='<span class="l-en" lang="en">'+r[0]+'</span><span class="l-cy" lang="cy">'+r[1]+'</span>';end.querySelector(".lw-again").focus();
 try{if(window.goatcounter&&goatcounter.count)goatcounter.count({path:"quiz-laws-"+score,title:"Laws quiz score",event:true})}catch(e){}}return}
-if(ev.target.closest(".lw-again")){score=0;end.hidden=true;[].forEach.call(qs,function(x,k){x.hidden=k>0;delete x.dataset.done;x.querySelector(".lw-why").hidden=true;x.querySelector(".lw-next").hidden=true;
+if(ev.target.closest(".lw-again")){score=0;end.hidden=true;[].forEach.call(qs,function(x,k){x.hidden=k>0;delete x.dataset.done;x.querySelector(".lw-why").hidden=true;x.querySelector(".lw-next").hidden=true;var f0=x.querySelector(".lw-fb");if(f0)f0.textContent="";
+[].forEach.call(x.querySelectorAll(".lw-lab"),function(l){l.remove()});
 [].forEach.call(x.querySelectorAll(".lw-a"),function(b){b.disabled=false;b.classList.remove("right","wrong")})});qs[0].querySelector(".lw-a").focus()}}})()</script>
 """
 
@@ -4071,7 +4088,7 @@ def triads_page():
         groups += f'<section class="tight"><div class="wrap"><h2 class="sub-h">{bi(g["en"], g["cy"])}</h2><div class="tri-grid">{cards}</div></div></section>'
     today = (f'<div class="tri-today no-print" id="tri-today" hidden><p class="eyebrow">{bi("Triad of the day", "Triawd y dydd")}</p><div class="tri-slot"></div></div>')
     js = ("<script>(function(){var c=document.querySelectorAll('details.tri');var box=document.getElementById('tri-today');if(!c.length||!box)return;"
-          "var d=new Date(),n=Math.floor((d-new Date(d.getFullYear(),0,0))/864e5);var t=c[n%c.length].cloneNode(true);t.removeAttribute('id');t.open=false;"
+          "var d=new Date(),n=Math.round((Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())-Date.UTC(d.getFullYear(),0,0))/864e5);var t=c[n%c.length].cloneNode(true);t.removeAttribute('id');t.open=false;"
           "box.querySelector('.tri-slot').appendChild(t);box.hidden=false;})();</script>")
     main = (hero("saints", f'<a href="index.html">{SITE}</a> / <a href="literature.html">{bi("Literature", "Llenyddiaeth")}</a>', "book", "Trioedd Ynys Prydain", "Trioedd Ynys Prydain",
                  "The Welsh Triads", "Trioedd Ynys Prydain",
@@ -4266,6 +4283,8 @@ def game_page(path, kind, era, title_en, title_cy, sub_en, sub_cy, art, desc, wi
             sys.exit(f"Daily challenge: the fixed puzzles run out in {_ahead} days (src/dailyfix.py, src/daily_schedule.json)")
     if with_map:
         data["OUT"] = geo["outline"]
+    if kind == "map":   # a town with a history page of its own gets "Read about it" too (review list 6, no. 119)
+        data["TWL"] = {r["en"]: TOWNP.href(r) for r in TOWNP.pages_rows()}
     main = (hero(era, f'<a href="index.html">{SITE}</a> / <a href="play.html">{bi("Play", "Chwarae")}</a>', "book", "Play", "Chwarae", title_en, title_cy, sub_en, sub_cy, art=art)
             + f'<section class="game-sec"><div class="wrap narrow"><div class="g-root" id="g-root" data-game="{kind}"><noscript>This game needs JavaScript.</noscript></div>'
               f'<p class="more-row"><a class="btn" href="play.html">← {bi("All games", "Pob gêm")}</a>'
