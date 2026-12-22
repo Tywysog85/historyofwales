@@ -78,12 +78,12 @@ ADD["samuel-griffith"] = dict(en=[
 ADD["richard-roberts-engineer"] = dict(en=[
     "## Llanymynech, a village of two countries",
     "Richard’s birthplace sits right on the border: Llanymynech is split between Powys and Shropshire, and today its church of St Agatha is in England while its war memorial is in Wales.[[cite:g06-bbc-llanymynech]]",
-    "Above the village rises Llanymynech Hill, crowned by a contour hillfort of about 57 hectares, one of the largest in Britain. It was an important source of copper from the Iron Age to the Roman period, and ores were probably mined there from the later Bronze Age. The cave called the Ogof, inside the fort, was probably a Roman mine, and a hoard of 33 coins dating from 30 BC to AD 161 came from it. The fort’s rampart on the south and west was later taken into Offa’s Dyke.[[cite:g06-atlas-llanymynech,g06-coflein-ogof]]",
+    "Above the village rises Llanymynech Hill, crowned by a contour hillfort of about 140 acres, one of the largest in Britain. It was an important source of copper from the Iron Age to the Roman period, and ores were probably mined there from the later Bronze Age. The cave called the Ogof, inside the fort, was probably a Roman mine, and a hoard of 33 coins dating from 30 BC to AD 161 came from it. The fort’s rampart on the south and west was later taken into Offa’s Dyke.[[cite:g06-atlas-llanymynech,g06-coflein-ogof]]",
     "The limestone quarries where the young Richard worked had been mined and quarried on a small scale for more than 2,000 years, and they went on until the First World War. Canal boats carried Llanymynech limestone to the limekilns along the waterway, and since 1972 the old quarries have been a nature reserve, where bee orchids, rock rose and thyme grow beneath the cliff.[[cite:g06-swt-llanymynech,g13-crt-llangollen]]",
 ], cy=[
     "## Llanymynech, pentref dwy wlad",
     "Mae man geni Richard ar y ffin ei hun: rhennir Llanymynech rhwng Powys a Swydd Amwythig, a heddiw mae eglwys Sant Agatha yn Lloegr a’r gofeb ryfel yng Nghymru.[[cite:g06-bbc-llanymynech]]",
-    "Uwchben y pentref cyfyd Mynydd Llanymynech, a bryngaer gyfuchlin o tua 57 hectar ar ei gopa, un o’r mwyaf ym Mhrydain. Bu’n ffynhonnell bwysig o gopr o Oes yr Haearn hyd gyfnod y Rhufeiniaid, a chloddiwyd mwyn yno, mae’n debyg, o ddiwedd Oes yr Efydd. Mwynglawdd Rhufeinig, mae’n debyg, oedd yr ogof a elwir yr Ogof, y tu mewn i’r gaer, a daeth celc o 33 o ddarnau arian o 30 CC hyd 161 OC ohoni. Yn ddiweddarach cymerwyd rhagfur y gaer ar yr ochr ddeheuol a gorllewinol i mewn i Glawdd Offa.[[cite:g06-atlas-llanymynech,g06-coflein-ogof]]",
+    "Uwchben y pentref cyfyd Mynydd Llanymynech, a bryngaer gyfuchlin o tua 140 erw ar ei gopa, un o’r mwyaf ym Mhrydain. Bu’n ffynhonnell bwysig o gopr o Oes yr Haearn hyd gyfnod y Rhufeiniaid, a chloddiwyd mwyn yno, mae’n debyg, o ddiwedd Oes yr Efydd. Mwynglawdd Rhufeinig, mae’n debyg, oedd yr ogof a elwir yr Ogof, y tu mewn i’r gaer, a daeth celc o 33 o ddarnau arian o 30 CC hyd 161 OC ohoni. Yn ddiweddarach cymerwyd rhagfur y gaer ar yr ochr ddeheuol a gorllewinol i mewn i Glawdd Offa.[[cite:g06-atlas-llanymynech,g06-coflein-ogof]]",
     "Bu cloddio a chwarela ar raddfa fach am fwy na 2,000 o flynyddoedd yn y chwareli calchfaen lle gweithiai’r Richard ifanc, a pharhaodd y gwaith hyd y Rhyfel Byd Cyntaf. Cludai cychod y gamlas galchfaen Llanymynech i’r odynau calch ar hyd y ddyfrffordd, ac er 1972 bu’r hen chwareli’n warchodfa natur, lle tyf tegeirian y gwenyn, cor-rosyn a theim dan y clogwyn.[[cite:g06-swt-llanymynech,g13-crt-llangollen]]",
 ])
 
@@ -115,12 +115,12 @@ ADD["ken-follett"] = dict(en=[
 ADD["tori-james"] = dict(en=[
     "## Every small step",
     "When she was named a Learn Welsh ambassador in May 2026, at a time when the National Centre for Learning Welsh had more learners than ever, over 20,000 in a year, Tori spoke as a climber: ‘Learning a new skill can be a bit like climbing a mountain – it can be a challenge, but every small step is a success!’ It was, she said, a journey well worth taking.[[cite:p3b-tjam-learn]]",
-    "## Dinbych-y-pysgod",
+    "## An Old Royal Town",
     "Tenby, where she went to school, is an old royal place. A ninth-century Welsh poem, Etmic Dinbych, describes the fortress of the kings of Dyfed there and their feast at New Year, the only picture of a Welsh court of that age set in a hillfort. The town walls, rebuilt in 1457 for Jasper Tudor whose only surviving gate is the Five Arches, are listed Grade I as some of the most important medieval town walls in Britain. Tenby was also the birthplace of Robert Recorde, whose book The Whetstone of Witte of 1557 gave the world the equals sign.[[cite:g03-dark-etmic,g03-cadw-tenby-walls,dwb-recorde]]",
 ], cy=[
     "## Pob cam bach",
     "Pan gafodd ei henwi’n llysgennad Dysgu Cymraeg ym Mai 2026, a’r Ganolfan Dysgu Cymraeg Genedlaethol â mwy o ddysgwyr nag erioed, dros 20,000 mewn blwyddyn, siaradodd Tori fel dringwr: ‘Mae dysgu sgil newydd ychydig fel dringo mynydd – gall fod yn her, ond mae pob cam bach yn llwyddiant!’ Taith sy’n werth ei chymryd, meddai.[[cite:p3b-tjam-learn]]",
-    "## Dinbych-y-pysgod",
+    "## Hen Dref Frenhinol",
     "Mae Dinbych-y-pysgod, lle’r aeth i’r ysgol, yn hen le brenhinol. Mae cerdd Gymraeg o’r nawfed ganrif, Etmic Dinbych, yn disgrifio caer brenhinoedd Dyfed yno a’u gwledd ar y Calan, yr unig ddarlun o lys Cymreig yr oes honno mewn bryngaer. Mae muriau’r dref, a ailgodwyd yn 1457 i Siasbar Tudur a’u hunig borth sy’n dal i sefyll yw’r Pum Bwa, yn rhestredig Gradd I fel rhai o furiau trefol canoloesol pwysicaf Prydain. Yn Ninbych-y-pysgod hefyd y ganed Robert Recorde, a roddodd ei lyfr The Whetstone of Witte yn 1557 yr arwydd hafal i’r byd.[[cite:g03-dark-etmic,g03-cadw-tenby-walls,dwb-recorde]]",
 ])
 

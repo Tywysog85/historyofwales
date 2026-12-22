@@ -1,0 +1,8 @@
+"""In Brief for the Cantref Breiniol (the Cantrefi of Wales section, 22 Dec 2026), from the page's own text."""
+
+BRIEF = {
+    "place-cantref-breiniol.html": dict(
+        en='The Cantref Breiniol, ‘the Privileged Cantref’, was the cantref of Morgannwg between the Taff and the Rhymney, and the Red Book of Hergest gives it three commotes: Cibwr, the plain round Cardiff, and Is Caiach and Uwch Caiach, the two halves of Senghenydd in the hills. Robert Fitz Hamon made Cardiff Castle, on the walls of a Roman fort, the head of his lordship, and from 1268 Gilbert de Clare built Caerphilly Castle against Llywelyn ap Gruffudd. In the hills the line of Ifor Bach held Senghenydd: Ifor carried the earl of Gloucester out of Cardiff Castle in 1158, and his great-grandson Llywelyn Bren rose in 1316; later, at the head of the Taff valley, Merthyr Tydfil became the town of the ironworks and of the Rising of 1831.',
+        cy='Y Cantref Breiniol oedd cantref Morgannwg rhwng Taf a Rhymni, ac mae Llyfr Coch Hergest yn rhoi iddo dri chwmwd: Cibwr, y gwastadedd o amgylch Caerdydd, ac Is Caiach ac Uwch Caiach, dau hanner Senghennydd yn y bryniau. Gwnaeth Robert fitz Hamon Gastell Caerdydd, ar furiau caer Rufeinig, yn ben ar ei arglwyddiaeth, ac o 1268 cododd Gilbert de Clare Gastell Caerffili yn erbyn Llywelyn ap Gruffudd. Yn y bryniau daliodd llinach Ifor Bach Senghennydd: cipiodd Ifor iarll Caerloyw o Gastell Caerdydd yn 1158, a chododd ei or-ŵyr Llywelyn Bren yn 1316; yn ddiweddarach, ym mlaen Cwm Taf, daeth Merthyr Tudful yn dref y gweithfeydd haearn a Gwrthryfel 1831.',
+        about=dict(jobTitle=None, events=[], alternateName=None, homeLocation=None)),
+}

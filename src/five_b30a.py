@@ -492,16 +492,15 @@ ADD["person:manawydan"] = dict(
         "alone with Cigfa, the wife of Pryderi. Cigfa grieved so much that she cared not whether she lived or died. Manawydan "
         "told her she was wrong to fear him, and she answered, in Lady Charlotte Guest’s English, ‘Heaven reward thee, and "
         "that is what I deemed of thee’, and took courage. She went gladly with him into Lloegr, but she told him that "
-        "shoemaking did not become a man so nobly born. When the shoemakers of the town plotted against him he would not fight "
-        "them, and they moved on again.[[cite:pxb-man-guest]]",
+        "shoemaking did not become a man so nobly born.[[cite:pxb-man-guest]]",
         "When he caught the mouse, Cigfa asked what kind of thief he could put in his glove, and said it was unseemly for a "
         "man of his dignity to hang such a creature. He held to his purpose. The scholar offered a pound he had received as "
         "alms, the priest three pounds, the bishop seven, then twenty-four pounds of ready money, then all the horses on the "
-        "plain. Only then did Llwyd son of Cil Coed confess that he had cast the charm over the seven cantrefs of Dyfed. The "
+        "plain. The "
         "white boar that had led Pryderi’s dogs to the castle, where his hands stuck to the bowl and his feet to the slab, gave "
         "the Branch another name: the Mabinogi of Mynnweir and Mynord, for that bondage.[[cite:pxb-man-guest]]",
         "## The Oldest Pages",
-        "The story has come down to us through the great books of medieval Wales. The earliest full texts of the Four Branches "
+        "The story has survived in the great books of medieval Wales. The earliest full texts of the Four Branches "
         "are in the White Book of Rhydderch and the Red Book of Hergest, and Lady Charlotte Guest made the first complete "
         "English translation.[[cite:g34-mabinogi-net]] Older still is a fragment: Peniarth MS 6, of the second half of the "
         "thirteenth century, keeps the earliest pieces of Branwen and of Manawydan.[[cite:nlw-pen6]]",
@@ -522,16 +521,14 @@ ADD["person:manawydan"] = dict(
         "hun gyda Chigfa, gwraig Pryderi. Galarodd Cigfa gymaint fel nad oedd ots ganddi a fyddai fyw neu farw. Dywedodd "
         "Manawydan wrthi ei bod yn anghywir i’w ofni ef, ac atebodd hithau, yn Saesneg Lady Charlotte Guest, ‘Heaven reward "
         "thee, and that is what I deemed of thee’, a chymryd calon. Aeth gydag ef yn llawen i Loegr, ond dywedodd wrtho nad oedd "
-        "gwneud esgidiau’n gweddu i ŵr mor fonheddig ei dras. Pan gynllwyniodd cryddion y dref yn ei erbyn ni fynnai ymladd â "
-        "hwy, a symudasant ymlaen eto.[[cite:pxb-man-guest]]",
+        "gwneud esgidiau’n gweddu i ŵr mor fonheddig ei dras.[[cite:pxb-man-guest]]",
         "Pan ddaliodd y llygoden, gofynnodd Cigfa pa fath o leidr y gallai ei roi yn ei faneg, a dweud ei bod yn anweddus i ŵr "
         "o’i urddas grogi creadur o’r fath. Daliodd at ei fwriad. Cynigiodd yr ysgolhaig bunt a gafodd yn elusen, yr offeiriad "
-        "dair punt, yr esgob saith, yna pedair punt ar hugain o arian parod, yna’r holl feirch ar y gwastad. Dim ond wedyn y "
-        "cyfaddefodd Llwyd fab Cil Coed mai ef a fwriodd yr hud ar saith cantref Dyfed. Rhoddodd y baedd gwyn a arweiniodd gŵn "
+        "dair punt, yr esgob saith, yna pedair punt ar hugain o arian parod, yna’r holl feirch ar y gwastad. Rhoddodd y baedd gwyn a arweiniodd gŵn "
         "Pryderi i’r gaer, lle glynodd ei ddwylo wrth y ffiol a’i draed wrth y llech, enw arall i’r Gainc: Mabinogi Mynweir a "
         "Mynord, oherwydd y caethiwed hwnnw.[[cite:pxb-man-guest]]",
         "## Y tudalennau hynaf",
-        "Mae’r hanes wedi dod i lawr atom drwy lyfrau mawr Cymru’r Oesoedd Canol. Mae’r testunau llawn cynharaf o’r Pedair Cainc "
+        "Mae’r hanes wedi goroesi yn llyfrau mawr Cymru’r Oesoedd Canol. Mae’r testunau llawn cynharaf o’r Pedair Cainc "
         "yn Llyfr Gwyn Rhydderch a Llyfr Coch Hergest, a Lady Charlotte Guest a wnaeth y cyfieithiad Saesneg cyflawn "
         "cyntaf.[[cite:g34-mabinogi-net]] Hŷn eto yw dryll: mae Peniarth MS 6, o ail hanner y drydedd ganrif ar ddeg, yn cadw’r "
         "darnau cynharaf o Branwen ac o Manawydan.[[cite:nlw-pen6]]",

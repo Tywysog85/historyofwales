@@ -296,7 +296,7 @@ CITES["pk-morgan-wiki"] = wp("Morgan Hen ab Owain", "Morgan_Hen_ab_Owain",
 
 LONG["morgan-hen"] = dict(
     en=[
-        "Morgan Hen ab Owain, Morgan the Old, was king in the south-east from about 930 until his death in 974. He followed his father Owain, whom the English called king of Gwent, and when his brothers had died the whole land west of the Usk was his; in his day the kingdom of Morgannwg, Gwlad Morgan, once more took in Gwent. He reigned for more than forty years, and he lived so long that he was remembered as Morgan the Old.[[cite:pk-morgan-dwb,g50-lloyd1-morgan]]",
+        "Morgan Hen ab Owain, Morgan the Old, was king in the south-east from about 930 until his death in 974. He followed his father Owain, whom the English called king of Gwent, and when his brothers had died the whole land west of the Usk was his; in his day the kingdom of Morgannwg, Gwlad Morgan, once more took in Gwent.[[cite:pk-morgan-dwb,g50-lloyd1-morgan]]",
         "|| When | King about 930 to 974",
         "|| Kingdom | Gwent and Glywysing, made one as Morgannwg",
         "|| Father | Owain ap Hywel of Glywysing",
@@ -314,7 +314,7 @@ LONG["morgan-hen"] = dict(
         "Morgan was followed as king by his son Owain, whose sons Rhys and Hywel carried the line on into the eleventh century, and his descendants held Morgannwg until his great-great-grandson Meurig. The kingdom kept its name long after its kings were gone, in the lordship, the county and the Vale of Glamorgan.[[cite:g50-lloyd1-morgan,pk-morgan-dwb]]",
     ],
     cy=[
-        "Roedd Morgan Hen ab Owain yn frenin yn y de-ddwyrain o tua 930 hyd ei farw yn 974. Dilynodd ei dad Owain, a alwai’r Saeson yn frenin Gwent, a phan fu farw ei frodyr daeth yr holl wlad i’r gorllewin o Wysg yn eiddo iddo; yn ei ddydd ef daeth teyrnas Morgannwg, Gwlad Morgan, unwaith eto i gynnwys Gwent. Teyrnasodd am fwy na deugain mlynedd, a bu fyw mor hir nes ei gofio fel Morgan Hen.[[cite:pk-morgan-dwb,g50-lloyd1-morgan]]",
+        "Roedd Morgan Hen ab Owain yn frenin yn y de-ddwyrain o tua 930 hyd ei farw yn 974. Dilynodd ei dad Owain, a alwai’r Saeson yn frenin Gwent, a phan fu farw ei frodyr daeth yr holl wlad i’r gorllewin o Wysg yn eiddo iddo; yn ei ddydd ef daeth teyrnas Morgannwg, Gwlad Morgan, unwaith eto i gynnwys Gwent.[[cite:pk-morgan-dwb,g50-lloyd1-morgan]]",
         "|| Pryd | Brenin tua 930 i 974",
         "|| Teyrnas | Gwent a Glywysing, yn un fel Morgannwg",
         "|| Ei dad | Owain ap Hywel o Glywysing",
@@ -387,7 +387,7 @@ CITES["pk-llseisyll-wiki"] = wp("Llywelyn ap Seisyll", "Llywelyn_ap_Seisyll",
 
 LONG["llywelyn-ap-seisyll"] = dict(
     en=[
-        "Llywelyn ap Seisyll was king of Gwynedd, Powys and Deheubarth in the years after 1018, and the chroniclers remembered his short reign as a golden age. The Chronicle of the Princes calls him ‘the chief and most renowned king of all the Britons’, and says that in his days there was neither poor man nor empty hamlet in all his lands. His son was Gruffudd ap Llywelyn, the only king ever to rule the whole of Wales.[[cite:ki-brut-late,pk-llseisyll-dwb]]",
+        "Llywelyn ap Seisyll was king of Gwynedd, Powys and Deheubarth in the years after 1018, and the chroniclers remembered his short reign as a golden age. His son was Gruffudd ap Llywelyn, the only king ever to rule the whole of Wales.[[cite:ki-brut-late,pk-llseisyll-dwb]]",
         "|| When | Died 1023",
         "|| Kingdoms | Gwynedd, Powys and Deheubarth",
         "|| Mother | Prawst ferch Elisedd",
@@ -405,7 +405,7 @@ LONG["llywelyn-ap-seisyll"] = dict(
         "Llywelyn died in 1023, after only a few years of rule over a large part of Wales. His commanding place was long remembered, and his son Gruffudd grew up on the memory of his father’s kingdom; in time he did what his father had begun, and became king of all Wales from end to end. The Dictionary of Welsh Biography says that Gruffudd’s great career was made possible by his father’s example.[[cite:pk-llseisyll-dwb,g50-lloyd1-llseisyll,k3-gruffudd-dwb]]",
     ],
     cy=[
-        "Roedd Llywelyn ap Seisyll yn frenin Gwynedd, Powys a Deheubarth yn y blynyddoedd wedi 1018, a chofiai’r croniclwyr ei deyrnasiad byr fel oes aur. Mae Brut y Tywysogion yn ei alw’n ‘bennaf a chlotaf brenin y Brytaniaid oll’, ac yn dweud nad oedd yn ei ddyddiau na thlawd na threfgordd wag yn ei holl diroedd. Ei fab oedd Gruffudd ap Llywelyn, yr unig frenin erioed i reoli Cymru gyfan.[[cite:ki-brut-late,pk-llseisyll-dwb]]",
+        "Roedd Llywelyn ap Seisyll yn frenin Gwynedd, Powys a Deheubarth yn y blynyddoedd wedi 1018, a chofiai’r croniclwyr ei deyrnasiad byr fel oes aur. Ei fab oedd Gruffudd ap Llywelyn, yr unig frenin erioed i reoli Cymru gyfan.[[cite:ki-brut-late,pk-llseisyll-dwb]]",
         "|| Pryd | Bu farw 1023",
         "|| Teyrnasoedd | Gwynedd, Powys a Deheubarth",
         "|| Ei fam | Prawst ferch Elisedd",
@@ -661,7 +661,7 @@ LONG["rhys-ap-tewdwr"] = dict(
         "## Mynydd Carn",
         "They marched out from St Davids with the blessing of Bishop Sulien, and at the close of the day they came upon the camp of their enemies, Caradog ap Gruffudd of Gwent, Trahaearn ap Caradog of Gwynedd and Meilyr ap Rhiwallon, and beat them; all three fell. The battle of Mynydd Carn, told in the History of Gruffudd ap Cynan, left its mark for ever on the history of Gwynedd and Deheubarth: it gave Gwynedd back to the line of Rhodri and set Rhys firmly on his throne in the south.[[cite:g34-lloyd-carn,g11-dwb-rhys,g11-brut-rhys]]",
         "## Rhys and the Conqueror",
-        "In the same year William the Conqueror himself came to St Davids, as a pilgrim in the Welsh telling, but at the head of an armed force, crossing the width of south Wales. Rhys almost certainly met him and made peace with him, and Domesday Book records that he paid William forty pounds a year. It was a wise bargain: the peace held for as long as William lived. When the sons of Bleddyn drove Rhys out in 1088, he came back the same year with a fleet from Ireland and won his kingdom again.[[cite:g34-lloyd-carn,g11-dwb-rhys1959,g11-dwb-rhys,g11-brut-rhys]]",
+        "In the same year William the Conqueror himself came to St Davids, as a pilgrim in the Welsh telling, but at the head of an armed force, crossing the width of south Wales. Rhys almost certainly met him and made peace with him, and Domesday Book records that he paid William forty pounds a year. It was a wise bargain: the peace held for as long as William lived.[[cite:g34-lloyd-carn,g11-dwb-rhys1959,g11-dwb-rhys,g11-brut-rhys]]",
         "## The fall of the kingdom of the Britons",
         "After William died the Norman lords pushed into Wales, and Bernard de Neufmarché led the conquest of Brycheiniog. In Easter week 1093 Rhys went to meet them, and he fell not far from their new castle at Brecon. The Chronicle of the Princes records that he ‘was killed by the French, who inhabited Brecheiniog’, and adds: ‘and then fell the kingdom of the Britons’. A Glamorgan story at least as old as the fifteenth century sets his death at Penrhys in the Rhondda.[[cite:g11-lloyd-rhys,g11-dwb-rhys,g11-brut-rhys,g50-dwb-iestyn]]",
         "## Forefather of the Tudors",
@@ -681,7 +681,7 @@ LONG["rhys-ap-tewdwr"] = dict(
         "## Mynydd Carn",
         "Gorymdeithiasant allan o Dyddewi gyda bendith yr Esgob Sulien, ac ar derfyn y dydd daethant ar wersyll eu gelynion, Caradog ap Gruffudd o Went, Trahaearn ap Caradog o Wynedd a Meilyr ap Rhiwallon, a’u trechu; syrthiodd y tri. Gadawodd brwydr Mynydd Carn, a adroddir yn Hanes Gruffudd ap Cynan, ei hôl am byth ar hanes Gwynedd a Deheubarth: rhoddodd Wynedd yn ôl i linach Rhodri a gosododd Rhys yn gadarn ar ei orsedd yn y de.[[cite:g34-lloyd-carn,g11-dwb-rhys,g11-brut-rhys]]",
         "## Rhys a’r Concwerwr",
-        "Yr un flwyddyn daeth Gwilym Goncwerwr ei hun i Dyddewi, fel pererin yn ôl yr hanes Cymreig, ond ar ben llu arfog, gan groesi de Cymru o un pen i’r llall. Bron yn sicr cyfarfu Rhys ag ef a gwneud heddwch ag ef, ac mae Llyfr Domesday yn cofnodi iddo dalu deugain punt y flwyddyn i Wilym. Bargen ddoeth ydoedd: parhaodd yr heddwch tra bu Gwilym fyw. Pan yrrodd meibion Bleddyn Rhys allan yn 1088, daeth yn ôl yr un flwyddyn gyda llynges o Iwerddon ac ennill ei deyrnas eto.[[cite:g34-lloyd-carn,g11-dwb-rhys1959,g11-dwb-rhys,g11-brut-rhys]]",
+        "Yr un flwyddyn daeth Gwilym Goncwerwr ei hun i Dyddewi, fel pererin yn ôl yr hanes Cymreig, ond ar ben llu arfog, gan groesi de Cymru o un pen i’r llall. Bron yn sicr cyfarfu Rhys ag ef a gwneud heddwch ag ef, ac mae Llyfr Domesday yn cofnodi iddo dalu deugain punt y flwyddyn i Wilym. Bargen ddoeth ydoedd: parhaodd yr heddwch tra bu Gwilym fyw.[[cite:g34-lloyd-carn,g11-dwb-rhys1959,g11-dwb-rhys,g11-brut-rhys]]",
         "## Cwymp teyrnas y Brytaniaid",
         "Wedi marw Gwilym gwthiodd yr arglwyddi Normanaidd i mewn i Gymru, ac arweiniodd Bernard de Neufmarché oresgyniad Brycheiniog. Yn wythnos y Pasg 1093 aeth Rhys i’w cyfarfod, a syrthiodd heb fod ymhell o’u castell newydd yn Aberhonddu. Mae Brut y Tywysogion yn cofnodi iddo gael ei ladd ‘gan y Ffrancod a oedd yn trigo ym Mrycheiniog’, ac yn ychwanegu: ‘ac yna y syrthiodd teyrnas y Brytaniaid’. Mae stori o Forgannwg sydd o leiaf mor hen â’r bymthegfed ganrif yn gosod ei farwolaeth ym Mhenrhys yn y Rhondda.[[cite:g11-lloyd-rhys,g11-dwb-rhys,g11-brut-rhys,g50-dwb-iestyn]]",
         "## Cyndad y Tuduriaid",

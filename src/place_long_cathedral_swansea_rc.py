@@ -142,8 +142,7 @@ LONG["swansea-rc-cathedral"] = dict(
         "whose bleak and bare hillside, where roads and streets had yet to be made, had been dumped down by Fr Lewis, Catholic "
         "buildings consisting of church, convent and schools’.[[cite:sjc-ts]]",
         "The church, he went on, was plain, with rubble walls, with no sanctuary or sacristy, ‘and with nothing distinctive of a "
-        "church but the cross that crowned it’.[[cite:sjc-ts]] I think he was a little hard on Father Lewis, who had done so "
-        "much with so little. But Canon Richards wanted something greater for his people, and he set out to raise the money "
+        "church but the cross that crowned it’.[[cite:sjc-ts]] Canon Richards wanted something greater for his people, and he set out to raise the money "
         "for it.",
         "## Peter Paul Pugin",
         "For his architect he chose Peter Paul Pugin, of the London firm of Pugin and Pugin, who was then also working for the "
@@ -163,8 +162,8 @@ LONG["swansea-rc-cathedral"] = dict(
         "same year.[[cite:sjc-ts]] Most of the painting has gone now, but the ceiling of the sanctuary still keeps its rich "
         "colours.[[cite:sjc-ts]]",
         "## One Bishop, Two Churches",
-        "St Joseph’s has a twin in Cardiff. The same architects, Pugin and Pugin, designed the new church of St David in Charles Street, and the same bishop, John Cuthbert Hedley, opened it on 24 May 1887, eighteen months before he came to Greenhill.[[cite:crc-ts,sjc-ts]] Cardiff’s church cost a little over £11,000, and St Joseph’s about £10,000.[[cite:crc-ts,sjc-cadw]] Peter Paul Pugin was working at the same time for the Benedictines at Belmont, near Hereford, so the monks of Swansea already knew his work.[[cite:sjc-ts]]",
-        "Today the two churches are partners once more. They have shared one bishop since April 2022, and since 12 September 2024 St David’s in Cardiff and St Joseph’s in Swansea have been the two cathedrals of one united archdiocese, Cardiff-Menevia, built by the same hands within a year and a half of each other.[[cite:vat-cm,sjc-ts]] I find that a happy ending to the story that Lady Eyre began with her gift to both towns.",
+        "St Joseph’s has a twin in Cardiff. The same architects, Pugin and Pugin, designed the new church of St David in Charles Street, and the same bishop, John Cuthbert Hedley, opened it on 24 May 1887, eighteen months before he came to Greenhill.[[cite:crc-ts,sjc-ts]] Cardiff’s church cost a little over £11,000, and St Joseph’s about £10,000.[[cite:crc-ts,sjc-cadw]]",
+        "Today the two churches, built by the same hands within a year and a half of each other, are partners once more, as told below.[[cite:vat-cm,sjc-ts]]",
         "## Consecrated in 1919",
         "On 7 December 1919 the church was consecrated. On the same day a memorial cross was unveiled to the men of the parish "
         "who had died in the First World War, the gift of the sisters of St Mary’s Convent in Greenhill.[[cite:sjc-ts]] It "
@@ -204,7 +203,7 @@ LONG["swansea-rc-cathedral"] = dict(
         "## The Glass",
         "Most of the windows are of clear glass, which is why the church is so full of light. But the windows of the sanctuary "
         "have figures in stained glass of the late nineteenth century, said to be by Hardman of Birmingham.[[cite:sjc-ts]] In "
-        "the south aisle is a newer treasure, a window of three lights showing the Last Supper, made in 1988 by Catrin Jones.[[cite:sjc-ts]] It is good to find glass of our own time among the Victorian work of the old masters.",
+        "the south aisle is a newer treasure, a window of three lights showing the Last Supper, made in 1988 by Catrin Jones.[[cite:sjc-ts]]",
         "## Visiting the Cathedral",
         "The cathedral stands in Convent Street, Greenhill, with its walled churchyard and its war memorial cross at the west "
         "end.[[cite:sjc-cadw]] Stand first in the street and look across the valley to the Hafod, as Canon Richards must have "
@@ -256,7 +255,7 @@ LONG["swansea-rc-cathedral"] = dict(
         "llwm a moel, lle nad oedd ffyrdd a strydoedd wedi’u gwneud eto, roedd y Tad Lewis wedi gollwng adeiladau Catholig, sef "
         "eglwys, cwfaint ac ysgolion’.[[cite:sjc-ts]]",
         "Roedd yr eglwys, meddai, yn blaen, gyda muriau rwbel, heb gysegr na festri, ‘a heb ddim i ddangos ei bod yn eglwys ond y "
-        "groes a’i coronai’.[[cite:sjc-ts]] Credaf ei fod braidd yn llym ar y Tad Lewis, a wnaeth gymaint â chyn lleied. Ond roedd y "
+        "groes a’i coronai’.[[cite:sjc-ts]] Roedd y "
         "Canon Richards am gael rhywbeth mwy i’w bobl, ac aeth ati i godi’r arian.",
         "## Peter Paul Pugin",
         "Yn bensaer dewisodd Peter Paul Pugin, o gwmni Pugin a Pugin yn Llundain, a oedd hefyd yn gweithio bryd hynny i’r Benedictiaid "
@@ -273,8 +272,8 @@ LONG["swansea-rc-cathedral"] = dict(
         "Yn 1907 paentiodd Hardman a Pippet gynllun addurno cywrain, a gosodwyd y pulpud carreg a marmor yr un flwyddyn.[[cite:sjc-ts]] "
         "Mae’r rhan fwyaf o’r paentio wedi mynd erbyn hyn, ond mae nenfwd y cysegr yn dal i gadw’i liwiau cyfoethog.[[cite:sjc-ts]]",
         "## Un Esgob, Dwy Eglwys",
-        "Mae gan Sant Joseff efaill yng Nghaerdydd. Yr un penseiri, Pugin a Pugin, a gynlluniodd eglwys newydd Dewi Sant yn Stryd Charles, a’r un esgob, John Cuthbert Hedley, a’i hagorodd ar 24 Mai 1887, ddeunaw mis cyn iddo ddod i Greenhill.[[cite:crc-ts,sjc-ts]] Costiodd eglwys Caerdydd ychydig dros £11,000, a Sant Joseff tua £10,000.[[cite:crc-ts,sjc-cadw]] Roedd Peter Paul Pugin yn gweithio ar yr un pryd i’r Benedictiaid ym Melmont, ger Henffordd, felly roedd mynaich Abertawe eisoes yn adnabod ei waith.[[cite:sjc-ts]]",
-        "Heddiw mae’r ddwy eglwys yn bartneriaid unwaith eto. Maen nhw wedi rhannu un esgob ers Ebrill 2022, ac ers 12 Medi 2024 Dewi Sant yng Nghaerdydd a Sant Joseff yn Abertawe yw dwy eglwys gadeiriol un archesgobaeth unedig, Caerdydd-Mynyw, wedi’u codi gan yr un dwylo o fewn blwyddyn a hanner i’w gilydd.[[cite:vat-cm,sjc-ts]] Rwy’n gweld hynny’n ddiweddglo hapus i’r stori a ddechreuodd y Fonesig Eyre gyda’i rhodd i’r ddwy dref.",
+        "Mae gan Sant Joseff efaill yng Nghaerdydd. Yr un penseiri, Pugin a Pugin, a gynlluniodd eglwys newydd Dewi Sant yn Stryd Charles, a’r un esgob, John Cuthbert Hedley, a’i hagorodd ar 24 Mai 1887, ddeunaw mis cyn iddo ddod i Greenhill.[[cite:crc-ts,sjc-ts]] Costiodd eglwys Caerdydd ychydig dros £11,000, a Sant Joseff tua £10,000.[[cite:crc-ts,sjc-cadw]]",
+        "Heddiw mae’r ddwy eglwys, a godwyd gan yr un dwylo o fewn blwyddyn a hanner i’w gilydd, yn bartneriaid unwaith eto, fel y dywedir isod.[[cite:vat-cm,sjc-ts]]",
         "## Ei Chysegru yn 1919",
         "Ar 7 Rhagfyr 1919 cysegrwyd yr eglwys. Ar yr un dydd dadorchuddiwyd croes goffa i ddynion y plwyf a fu farw yn y Rhyfel Byd "
         "Cyntaf, rhodd chwiorydd Cwfaint y Santes Fair yn Greenhill.[[cite:sjc-ts]] Mae’n dal i sefyll, yn uchel a llwyd, ym mhen "
@@ -312,8 +311,7 @@ LONG["swansea-rc-cathedral"] = dict(
         "## Y Gwydr",
         "Gwydr clir sydd yn y rhan fwyaf o’r ffenestri, a dyna pam mae’r eglwys mor llawn o oleuni. Ond mae gan ffenestri’r cysegr "
         "ffigurau mewn gwydr lliw o ddiwedd y bedwaredd ganrif ar bymtheg, y dywedir eu bod gan Hardman o Birmingham.[[cite:sjc-ts]] "
-        "Yn yr eil ddeheuol mae trysor mwy newydd, ffenestr o dri chwarel yn dangos y Swper Olaf, a wnaed yn 1988 gan Catrin Jones.[[cite:sjc-ts]] "
-        "Mae’n dda cael gwydr o’n hoes ni ymhlith gwaith Fictoraidd yr hen feistri.",
+        "Yn yr eil ddeheuol mae trysor mwy newydd, ffenestr o dri chwarel yn dangos y Swper Olaf, a wnaed yn 1988 gan Catrin Jones.[[cite:sjc-ts]]",
         "## Ymweld â’r Eglwys Gadeiriol",
         "Saif yr eglwys gadeiriol yn Convent Street, Greenhill, gyda’i mynwent gaerog a’i chroes goffa ryfel yn y pen gorllewinol.[[cite:sjc-cadw]] "
         "Safwch yn gyntaf yn y stryd ac edrych dros y cwm at yr Hafod, fel y mae’n rhaid bod y Canon Richards wedi’i wneud pan "

@@ -1153,8 +1153,8 @@ ADD["person:richard-wilson"] = dict(
     en=[
         "## A Family of Arwystli",
         "Wilson’s roots ran deep in the uplands of Montgomeryshire. His grandfather Hugh Wilson was rector of Trefeglwys and of Llangurig, the son of Richard and Joanna Wilson of Bwlch-y-llyn in Trefeglwys. His father, John, was ordained in 1703 and was rector of Penegoes from 1711 until he died on 31 August 1728, when he was carried home to be buried at Trefeglwys. John and Alice Wilson had five sons and a daughter, and Richard was the third son.[[cite:f10b-dwb-wilson]]",
-        "Even in his London years as a portrait painter he was drawn to the view: he painted a View of Dover, engraved in 1747, and a View of Westminster Bridge, signed and dated 1746, which is now in Philadelphia. From 1760 to 1768 he showed his landscapes at the Society of Artists, and today his work hangs in most of the chief public collections of Europe and America.[[cite:f10b-dwb-wilson]] But it was the country of his fathers that gave him his greatest subjects.",
-        "## Snowdon from Llyn Nantlle",
+        "Even in his London years as a portrait painter he was drawn to the view: he painted a View of Dover, engraved in 1747, and a View of Westminster Bridge, signed and dated 1746, which is now in Philadelphia. From 1760 to 1768 he showed his landscapes at the Society of Artists.[[cite:f10b-dwb-wilson]] But it was the country of his fathers that gave him his greatest subjects.",
+        "## The View from Llyn Nantlle",
         "Among the Welsh scenes that made his name, few became better known than his view of Snowdon from the lakes of "
         "Nantlle. Wilson painted two versions of it in the middle of the 1760s, one now in the Walker Art Gallery in "
         "Liverpool and the other in Nottingham Castle Museum and Art Gallery. He made the view so famous that the young "
@@ -1192,7 +1192,7 @@ ADD["person:richard-wilson"] = dict(
     cy=[
         "## Teulu o Arwystli",
         "Roedd gwreiddiau Wilson yn ddwfn yn ucheldir sir Drefaldwyn. Roedd ei daid Hugh Wilson yn rheithor Trefeglwys a Llangurig, yn fab i Richard a Joanna Wilson o Fwlch-y-llyn yn Nhrefeglwys. Ordeiniwyd ei dad, John, yn 1703 a bu ef yn rheithor Penegoes o 1711 hyd ei farw ar 31 Awst 1728, pan gludwyd ef adref i’w gladdu yn Nhrefeglwys. Bu i John ac Alice Wilson bum mab a merch, a Richard oedd y trydydd mab.[[cite:f10b-dwb-wilson]]",
-        "Hyd yn oed yn ei flynyddoedd yn Llundain fel peintiwr portreadau fe’i denid gan yr olygfa: peintiodd View of Dover, a engrafwyd yn 1747, a View of Westminster Bridge, wedi’i lofnodi a’i ddyddio 1746, sydd bellach yn Philadelphia. O 1760 hyd 1768 dangosodd ei dirluniau gyda’r Society of Artists, a heddiw mae ei waith ym mhrif gasgliadau cyhoeddus Ewrop ac America.[[cite:f10b-dwb-wilson]] Ond gwlad ei dadau a roddodd iddo ei bynciau mwyaf.",
+        "Hyd yn oed yn ei flynyddoedd yn Llundain fel peintiwr portreadau fe’i denid gan yr olygfa: peintiodd View of Dover, a engrafwyd yn 1747, a View of Westminster Bridge, wedi’i lofnodi a’i ddyddio 1746, sydd bellach yn Philadelphia. O 1760 hyd 1768 dangosodd ei dirluniau gyda’r Society of Artists.[[cite:f10b-dwb-wilson]] Ond gwlad ei dadau a roddodd iddo ei bynciau mwyaf.",
         "## Yr Wyddfa o Lyn Nantlle",
         "Ymhlith y golygfeydd Cymreig a wnaeth ei enw, ychydig a ddaeth yn fwy adnabyddus na’i olwg ar yr Wyddfa o lynnoedd "
         "Nantlle. Peintiodd Wilson ddau fersiwn ohoni yng nghanol y 1760au, un bellach yn Oriel Gelf Walker yn Lerpwl a’r "
@@ -1473,9 +1473,8 @@ ADD["person:twm-sion-cati"] = dict(
         "Norroy, to work, in his own words, ‘as debyt Herawt at Arms for the three provinces of Kymry’. He went on "
         "gathering the pedigrees of the families of Wales until 1614, and the whole of his great work was printed at "
         "Llandovery in two volumes in 1846.[[cite:f10b-dwb-dwnn]] He was a poet too, with poems dated from 1568 to 1616 addressed to leading men in every part of Wales, among them a poem in praise of Cardiff in 1601 and cywyddau of 1600 to Dr John Davies of Mallwyd and to Bishop William Morgan, the translator of the Bible.[[cite:f10b-dwb-dwnn]]",
-        "Thomas Jones helped both Owen and Dwnn, and the officers of the College of Arms as well.[[cite:pt-twm-dwb]] It "
-        "was through the labour of such men that the family trees of Wales, and with them so much of its history, were "
-        "kept for later ages.",
+        "It was through the labour of such men as Owen, Dwnn and Thomas Jones that the family trees of Wales, and with them so much of its history, were "
+        "kept for later ages.[[cite:pt-twm-dwb]]",
         "## Sir John Price of Brecon",
         "In 1607 Thomas married Joan, daughter of Sir John Price of Brecon Priory, and so joined one of the most learned "
         "families in Wales. Price had been a notary and the king’s principal registrar in church causes, and later "
@@ -1512,8 +1511,7 @@ ADD["person:twm-sion-cati"] = dict(
         "weithio, yn ei eiriau ei hun, ‘as debyt Herawt at Arms for the three provinces of Kymry’. Parhaodd i gasglu achau "
         "teuluoedd Cymru hyd 1614, ac argraffwyd ei waith mawr i gyd yn Llanymddyfri mewn dwy gyfrol yn "
         "1846.[[cite:f10b-dwb-dwnn]] Bardd oedd ef hefyd, gyda cherddi wedi’u dyddio o 1568 hyd 1616 i wŷr blaenllaw ym mhob rhan o Gymru, yn eu plith gerdd i foli Caerdydd yn 1601 a chywyddau o 1600 i Dr John Davies o Fallwyd ac i’r Esgob William Morgan, cyfieithydd y Beibl.[[cite:f10b-dwb-dwnn]]",
-        "Cynorthwyodd Thomas Jones Owen a Dwnn ill dau, a swyddogion Coleg yr Arfau hefyd.[[cite:pt-twm-dwb]] Drwy lafur "
-        "gwŷr fel hyn y cadwyd achau Cymru, a chymaint o’i hanes gyda hwy, i’r oesoedd a ddilynodd.",
+        "Drwy lafur gwŷr fel Owen, Dwnn a Thomas Jones y cadwyd achau Cymru, a chymaint o’i hanes gyda hwy, i’r oesoedd a ddilynodd.[[cite:pt-twm-dwb]]",
         "## Syr John Price o Aberhonddu",
         "Yn 1607 priododd Thomas â Joan, merch Syr John Price o Briordy Aberhonddu, a thrwy hynny ymuno ag un o deuluoedd "
         "mwyaf dysgedig Cymru. Bu Price yn notari ac yn brif gofrestrydd y brenin mewn achosion eglwysig, ac wedyn yn "

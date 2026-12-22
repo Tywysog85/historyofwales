@@ -339,7 +339,7 @@ LONG["llan-faes"] = dict(
         "In June 1282, in the middle of the last war for the freedom of Gwynedd, Eleanor died giving birth to their daughter "
         "Gwenllian. The chronicle tells us that she ‘was buried in the chapter house of the barefooted friars at Llanvaes in "
         "Mona’.[[cite:lfs-brut,lfs-lloyd-eleanor]] So the wife of the last prince lay in the house that the first Llywelyn had "
-        "built for his own wife. Six months later Llywelyn himself was killed near Builth, and the little Gwenllian was "
+        "built for his own wife. Six months later Llywelyn himself was betrayed and killed near Builth, and the little Gwenllian was "
         "taken away to spend her life as a nun at Sempringham.[[cite:lfs-lloyd-eleanor,g05-dwb-llew2]]",
         "-> person-eleanor-de-montfort.html | Eleanor de Montfort, Princess of Wales",
         "-> person-llywelyn-ap-gruffudd.html | Llywelyn ap Gruffudd, Prince of Wales",
@@ -520,7 +520,7 @@ LONG["llan-faes"] = dict(
         "Ym Mehefin 1282, ynghanol y rhyfel olaf dros ryddid Gwynedd, bu farw Elinor wrth eni eu merch Gwenllian. Dywed y "
         "cronicl iddi gael ei ‘chladdu yng nghabidyldy’r brodyr troednoeth yn Llan-faes ym Môn’.[[cite:lfs-brut,lfs-lloyd-eleanor]] "
         "Felly gorweddai gwraig y tywysog olaf yn y tŷ a gododd y Llywelyn cyntaf i’w wraig ei hun. Chwe mis yn ddiweddarach "
-        "lladdwyd Llywelyn ei hun ger Llanfair-ym-Muallt, ac aed â Gwenllian fach ymaith i dreulio’i hoes yn lleian yn "
+        "bradychwyd a lladdwyd Llywelyn ei hun ger Llanfair-ym-Muallt, ac aed â Gwenllian fach ymaith i dreulio’i hoes yn lleian yn "
         "Sempringham.[[cite:lfs-lloyd-eleanor,g05-dwb-llew2]]",
         "-> person-eleanor-de-montfort.html | Elinor de Montfort, Tywysoges Cymru",
         "-> person-llywelyn-ap-gruffudd.html | Llywelyn ap Gruffudd, Tywysog Cymru",

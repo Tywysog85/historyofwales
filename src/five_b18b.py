@@ -1072,7 +1072,7 @@ ADD["person:lynn-davies"] = dict(
         "He wasted his first jump with a check mark two feet out, measured again, and with his third jump reached 7.78 "
         "metres, the third best in qualifying. In the final he watched the rain tell on his rivals: ‘I could see Igor and "
         "Ralph were badly effected by the rain. This was my opportunity so I grabbed it with both hands.’ He won with "
-        "8.07, from Ralph Boston’s 8.05 and Igor Ter-Ovanesyan’s 7.99.[[cite:f18b-highgate-davies]]",
+        "8.07, from Ralph Boston’s 8.03 and Igor Ter-Ovanesyan’s 7.99.[[cite:f18b-highgate-davies]]",
         "He was the first British athlete to win an Olympic field event since Timothy Ahearne’s triple jump in 1908, and "
         "he was a sprinter too: in Tokyo he also ran the 100 metres, and he was in the relay team that reached the "
         "final.[[cite:f18b-olympedia-davies]]",
@@ -1108,7 +1108,7 @@ ADD["person:lynn-davies"] = dict(
         "Gwastraffodd ei naid gyntaf gyda marc dwy droedfedd allan, mesurodd eto, a chyda’i drydedd naid cyrhaeddodd 7.78 "
         "metr, y trydydd gorau yn y rhagbrofion. Yn y rownd derfynol gwelodd y glaw yn effeithio ar ei wrthwynebwyr: ‘I "
         "could see Igor and Ralph were badly effected by the rain. This was my opportunity so I grabbed it with both "
-        "hands.’ Enillodd gydag 8.07, o flaen 8.05 Ralph Boston a 7.99 Igor Ter-Ovanesyan.[[cite:f18b-highgate-davies]]",
+        "hands.’ Enillodd gydag 8.07, o flaen 8.03 Ralph Boston a 7.99 Igor Ter-Ovanesyan.[[cite:f18b-highgate-davies]]",
         "Ef oedd yr athletwr Prydeinig cyntaf i ennill cystadleuaeth maes Olympaidd ers naid driphlyg Timothy Ahearne yn "
         "1908, ac roedd yn wibiwr hefyd: yn Tokyo rhedodd y 100 metr yn ogystal, ac roedd yn y tîm ras gyfnewid a "
         "gyrhaeddodd y rownd derfynol.[[cite:f18b-olympedia-davies]]",
@@ -1200,8 +1200,7 @@ ADD["person:seiriol"] = dict(
         "Seiriol’s headland gave more than prayer to the world. Its quarries held a fine grey marble, clouded in endless "
         "shades and taking a high polish, and in Lewis’s time it was chosen for the piers of the great suspension bridge over "
         "the Menai, and used for harbour works at Holyhead, the piers of the bridge at Conwy, Penrhyn Castle and the Town Hall "
-        "of Birmingham.[[cite:f18b-lewis-penmon]] So the stone of the saint’s own shore carries the roads of Gwynedd over "
-        "the water, as his causeway once carried him.",
+        "of Birmingham.[[cite:f18b-lewis-penmon]]",
     ],
     cy=[
         "## Côr Seiriol, Ysgol i Wynedd",
@@ -1238,8 +1237,7 @@ ADD["person:seiriol"] = dict(
         "Rhoddodd pentir Seiriol fwy na gweddi i’r byd. Daliai ei chwareli farmor llwyd cain, cymylog mewn arlliwiau "
         "di-ben-draw ac yn cymryd caboliad uchel, ac yn amser Lewis fe’i dewiswyd ar gyfer pileri’r bont grog fawr dros y "
         "Fenai, a’i ddefnyddio ar gyfer gwaith harbwr Caergybi, pileri’r bont yng Nghonwy, Castell Penrhyn a Neuadd y Dref "
-        "Birmingham.[[cite:f18b-lewis-penmon]] Felly mae carreg glannau’r sant ei hun yn cario ffyrdd Gwynedd dros y dŵr, "
-        "fel y cariai ei sarn ef gynt.",
+        "Birmingham.[[cite:f18b-lewis-penmon]]",
     ],
 )
 

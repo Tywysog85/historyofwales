@@ -212,7 +212,7 @@ WOVEN["person:ryan-davies"] = _w([
      "Treuliai ei hafau gyda’i fam-gu ar gwr y Mynydd Du. Mewn blynyddoedd wedyn cellweiriai fod gan ei fam-gu ranch yno, cyn cyfaddef mai tyddyn ydoedd, gyda ‘buwch a hwch’.[[cite:f22c-tdf-ryan]]"),
     ("Ryan sang in the Llanfyllin children’s choir, learned to play the harp, and sang to the harp of the famous harpist Nansi Richards. Even as a small boy he wrote tunes at the family piano. The Welsh have a phrase for the upbringing that shaped him, y pethe, ‘the things’: the poetry, music, recitation and performing at the heart of a cultured childhood in a Welsh-speaking community, and they fired his wish to entertain.[[cite:g02-bbc-ryan,g57-tdf-ryan,v17f7-tdf-ryan]]",
      "Canai Ryan yng nghôr plant Llanfyllin, dysgodd ganu’r delyn, a chanodd i gyfeiliant telyn y delynores enwog Nansi Richards. Hyd yn oed yn fachgen bach cyfansoddai alawon wrth biano’r teulu. Mae gan y Cymry ymadrodd am y fagwraeth a’i lluniodd, y pethe: y farddoniaeth, y gerddoriaeth, yr adrodd a’r perfformio sy’n galon i blentyndod diwylliedig mewn cymuned Gymraeg, a hwy a daniodd ei awydd i ddiddanu.[[cite:g02-bbc-ryan,g57-tdf-ryan,v17f7-tdf-ryan]]"),
-    ("He entertained even as a small boy in the lounge of the Angel at Glanaman, and a childhood friend remembered him acting out Charlie Chaplin routines.[[cite:f22c-tdf-ryan]]",
+    ("He entertained even as a small boy in the lounge of the Angel at Glanamman, and a childhood friend remembered him acting out Charlie Chaplin routines.[[cite:f22c-tdf-ryan]]",
      "Diddanai hyd yn oed yn fachgen bach yn lolfa’r Angel yng Nglanaman, a chofiai ffrind bore oes amdano’n actio campau Charlie Chaplin.[[cite:f22c-tdf-ryan]]"),
     ("## Teacher to Entertainer",
      "## O Athro i Ddiddanwr"),

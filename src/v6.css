@@ -186,9 +186,13 @@ html.menu-open { overflow: hidden }
    tools/make_marquee_pictures.py); a pale wash over the picture keeps the letters light enough to read on the dark band. */
 .marquee { position: relative; border-block: 1px solid var(--line); padding-block: 1rem .9rem; background: var(--night); -webkit-user-select: none; user-select: none }
 /* the fade at each end is on the moving words only, so the pause button over the band stays sharp (4 Dec 2026) */
-.marquee .mq-top { -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent) }
+/* the words fade out at both ends under two strips of the band's own colour, never with a mask: Firefox moves nothing inside a masked
+   box on the compositor, so the words froze whenever the page was busy (22 Dec 2026) */
+.marquee .mq-top { position: relative }
+.marquee .mq-top::before, .marquee .mq-top::after { content: ""; position: absolute; z-index: 1; top: 0; bottom: 0; left: 0; width: 8%; pointer-events: none; background: linear-gradient(90deg, var(--night), transparent) }
+.marquee .mq-top::after { left: auto; right: 0; background: linear-gradient(270deg, var(--night), transparent) }
 .mq-top { overflow: hidden; cursor: grab; touch-action: pan-y }
-.marquee .track { will-change: transform; backface-visibility: hidden }  /* moved by a GPU transform in app.js, so it glides without stutter */
+.marquee .mq-g { display: flex; align-items: center; gap: inherit; flex: none; will-change: transform; backface-visibility: hidden }  /* groups of three words, each moved by a GPU transform in app.js; the whole strip in one piece is too wide for Firefox to glide (22 Dec 2026) */
 /* the words wait, see-through but holding their place, until their font has arrived; app.js then adds .mq-on and they fade in
    already moving at the right width (Ifan, 18 Dec 2026). html.rv-all is the safety net if app.js never runs. */
 html.js .marquee .track { opacity: 0; transition: opacity .35s ease }
@@ -201,7 +205,7 @@ html:not(.js) .marquee .track [aria-hidden="true"], html.rv-all .marquee:not(.mq
 .marquee.drag, .marquee.drag .mq-top { cursor: grabbing }
 .marquee a { color: var(--ink); text-decoration: none; -webkit-user-drag: none }
 .marquee.drag a { pointer-events: none }
-.marquee .track > i { display: flex; align-items: center; flex: none }
+.marquee .track i { display: flex; align-items: center; flex: none }
 .marquee .mq-drag { height: .62em; width: auto; display: block; filter: drop-shadow(0 1px 2px rgba(0, 0, 0, .5)) }
 .marquee .mq-daff { height: .58em; width: .58em; display: block }
 /* the words sit in boxes one line high, but the tails of g, y and p hang below that line. The padding makes the box (and the
@@ -997,13 +1001,14 @@ a.wl-go:focus-visible { outline: none }
   #tl-teaser .chip > i { position: absolute; left: .6rem; top: 50% }
   #tl-teaser .chip { position: relative; flex-direction: column; justify-content: center; gap: .1rem; text-align: center; white-space: normal; min-height: 48px; border-radius: 14px; padding: .5rem .6rem; font-size: .92rem; line-height: 1.25 }
   /* the words band under the hero: the six Menu headings two a row, standing still, instead of a sideways strip (Ifan, 23 Nov 2026) */
-  .marquee, .marquee .mq-top { -webkit-mask-image: none; mask-image: none }
+  .marquee .mq-top::before, .marquee .mq-top::after { display: none }
   .marquee { padding-block: .9rem }
   .mq-top { overflow: visible; cursor: auto }
   .marquee .mq-pause { display: none }
-  .marquee .track { transform: none !important; will-change: auto }
+  .marquee .track { transform: none !important }
   .marquee .track { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); width: auto; gap: .5rem 1rem; white-space: normal; font-size: clamp(1.45rem, 6.4vw, 1.9rem); line-height: 1.15; opacity: 1 }
-  .marquee .track > i, .marquee .track a[aria-hidden] { display: none }
+  .marquee .mq-g { display: contents }
+  .marquee .track i, .marquee .track a[aria-hidden] { display: none }
   .marquee .track a { padding: .35rem 0; border-bottom: 1px solid var(--line) }
   /* EN / CY: a bigger pair to tap on phones (Ifan, 23 Nov 2026) */
   .nav .lang button, .nav .lang a { min-height: 40px; min-width: 44px; padding: .3rem .65rem !important; font-size: .95rem; display: inline-flex; align-items: center; justify-content: center }

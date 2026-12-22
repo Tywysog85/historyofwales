@@ -13,7 +13,7 @@ LONG["rhys-gwilym-ap-tudur"] = dict(
     refs=[ADAM_USK, WYLIE, BRADLEY, REVOLT, GRIFFITHS_TUDOR, GLANMOR, JOHN_DAVIES],
     dwb=["owain-tudur", "owain-glyndwr", "harri-tudur"],
     en=[
-        "Rhys and Gwilym ap Tudur were two brothers of Penmynydd in Anglesey who, on Good Friday 1401, took Conwy Castle, the greatest fortress of the English crown in north Wales, with about forty men and without a siege. They were captains of Owain Glyndŵr, gentlemen of the oldest family in Welsh Gwynedd, and the uncles of Owain Tudur, from whom the Tudor kings and queens of England descend.[[cite:b3h-usk-conwy,g19-dwb-ednyfed,cw-wylie-conwy]]",
+        "Rhys and Gwilym ap Tudur were two brothers of Penmynydd in Anglesey who, on Good Friday 1401, took Conwy Castle, the greatest fortress of the English crown in north Wales, with about forty men and without a siege. They were captains of Owain Glyndŵr, gentlemen of the most powerful family of Gwynedd after the princes, and the uncles of Owain Tudur, from whom the Tudor kings and queens of England descend.[[cite:b3h-usk-conwy,g19-dwb-ednyfed,cw-wylie-conwy]]",
         "This is their story: where they came from, whom they served, how they took Conwy, and what became of them and of the family that went on from Penmynydd to the throne of England.[[cite:g19-dwb-ednyfed,g46-usk-exile]]",
         "## The line of Ednyfed Fychan",
         "The brothers were born into the most powerful family of Gwynedd after the princes themselves. Their forefather was Ednyfed Fychan, seneschal of Gwynedd from about 1215 to 1246, the chief minister of Llywelyn Fawr.[[cite:pm-ednyfed-dwb,g19-dwb-ednyfed]]",
@@ -77,7 +77,7 @@ LONG["rhys-gwilym-ap-tudur"] = dict(
         "-> person-owain-tudur.html | Owain Tudur, their nephew",
     ],
     cy=[
-        "Dau frawd o Benmynydd ym Môn oedd Rhys a Gwilym ap Tudur a gipiodd, ar Ddydd Gwener y Groglith 1401, Gastell Conwy, caer fwyaf coron Lloegr yng ngogledd Cymru, gyda thua deugain o wŷr a heb warchae. Roeddent yn gapteiniaid i Owain Glyndŵr, yn fonheddwyr o deulu hynaf Gwynedd Gymreig, ac yn ewythrod i Owain Tudur, y mae brenhinoedd a breninesau Tuduraidd Lloegr yn disgyn ohono.[[cite:b3h-usk-conwy,g19-dwb-ednyfed,cw-wylie-conwy]]",
+        "Dau frawd o Benmynydd ym Môn oedd Rhys a Gwilym ap Tudur a gipiodd, ar Ddydd Gwener y Groglith 1401, Gastell Conwy, caer fwyaf coron Lloegr yng ngogledd Cymru, gyda thua deugain o wŷr a heb warchae. Roeddent yn gapteiniaid i Owain Glyndŵr, yn fonheddwyr o’r teulu grymusaf yng Ngwynedd ar ôl y tywysogion, ac yn ewythrod i Owain Tudur, y mae brenhinoedd a breninesau Tuduraidd Lloegr yn disgyn ohono.[[cite:b3h-usk-conwy,g19-dwb-ednyfed,cw-wylie-conwy]]",
         "Dyma eu hanes: o ble y daethant, pwy a wasanaethasant, sut y cipiasant Gonwy, a beth a ddaeth ohonynt hwy a’r teulu a aeth o Benmynydd i orsedd Lloegr.[[cite:g19-dwb-ednyfed,g46-usk-exile]]",
         "## Llinach Ednyfed Fychan",
         "Ganwyd y brodyr i deulu mwyaf pwerus Gwynedd ar ôl y tywysogion eu hunain. Eu hynafiad oedd Ednyfed Fychan, distain Gwynedd o tua 1215 hyd 1246, prif weinidog Llywelyn Fawr.[[cite:pm-ednyfed-dwb,g19-dwb-ednyfed]]",

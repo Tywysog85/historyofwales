@@ -32,3 +32,12 @@ en/places/cantref-talgarth.html /en/places/talgarth
 en/places/cantref-talgarth.html /en/towns/talgarth
 en/places/cantref-talgarth.html /en/people/william-herbert
 en/places/cantref-emlyn.html /en/places/cantref-cemais-dyfed
+en/places/cantref-gwynllwg.html /en/places/newport-castle-gwent
+en/places/cantref-gwynllwg.html /en/towns/caerleon
+en/places/cantref-breiniol.html /en/places/castell-coch
+en/places/cantref-gwent-is-coed.html /en/places/caerwent
+en/places/cantref-gwent-is-coed.html /en/towns/caerleon
+en/places/cantref-gwent-uwch-coed.html /en/people/william-herbert
+en/places/cantref-ewias.html /en/people/william-herbert
+en/places/cantref-ewias.html /en/people/gruffudd-ap-llywelyn
+en/places/cantref-gwynllwg.html /en/people/william-jones-chartist

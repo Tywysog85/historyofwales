@@ -1,0 +1,24 @@
+# -*- coding: utf-8 -*-
+"""In Brief boxes for three pages grown to ten minutes on 22 December 2026 (batch v23j): Freddie Welsh, Saint Teilo
+and the Saints of North Pembrokeshire. (Older boxes for Teilo and the Saints of North Pembrokeshire, in
+inbrief_d22a.py and inbrief_d211.py, load first and win.)"""
+
+BRIEF = {
+    "person-freddie-welsh.html": dict(
+        en="Freddie Welsh, born Frederick Hall Thomas in Pontypridd on 5 March 1886, boxed all over the world under a surname that named his country. He crossed to North America at sixteen and fought his first professional bout in Philadelphia in December 1905. In 1909 he beat Johnny Summers to become lightweight champion of Britain and the first holder of the Lonsdale Belt, and on 7 July 1914, at Olympia in London, he outpointed Willie Ritchie over twenty rounds to become lightweight champion of the world. He held the title until 28 May 1917, served as a captain in the United States Army, and died in New York on 28 July 1927.",
+        cy="Bocsiodd Freddie Welsh, a aned yn Frederick Hall Thomas ym Mhontypridd ar 5 Mawrth 1886, ledled y byd dan gyfenw a enwai ei wlad. Croesodd i Ogledd America yn un ar bymtheg oed ac ymladdodd ei ornest broffesiynol gyntaf yn Philadelphia ym mis Rhagfyr 1905. Yn 1909 curodd Johnny Summers i ddod yn bencampwr pwysau ysgafn Prydain ac yn ddeiliad cyntaf Gwregys Lonsdale, ac ar 7 Gorffennaf 1914, yn Olympia yn Llundain, curodd Willie Ritchie ar bwyntiau dros ugain rownd i ddod yn bencampwr pwysau ysgafn y byd. Daliodd y teitl hyd 28 Mai 1917, gwasanaethodd fel capten ym Myddin yr Unol Daleithiau, a bu farw yn Efrog Newydd ar 28 Gorffennaf 1927.",
+        about=dict(jobTitle="Lightweight boxing champion of the world",
+                   events=[("Wins the British lightweight title and the first Lonsdale Belt", "1909", "London"),
+                           ("Wins the world lightweight title against Willie Ritchie", "1914-07-07", "Olympia, London"),
+                           ("Death of Freddie Welsh", "1927-07-28", "New York")],
+                   alternateName=["Frederick Hall Thomas", "The Welsh Wizard"], homeLocation=["Pontypridd"])),
+    "person-teilo.html": dict(
+        en="Saint Teilo, also called Eliud, was born at Penalun near Tenby and taught by Dyfrig and then at the school of Paulinus, where he became the close friend of Dewi Sant. His Life in the Book of Llandaff tells how he went with Dewi and Padarn to Jerusalem and was given a sweet-sounding bell. He founded the clas of Llandeilo Fawr and the first church at Llandaf. When the yellow plague came about 547 he led his people through Cornwall to Brittany for seven years and seven months, and brought them home. He died at Llandeilo Fawr, and Llandaf, Llandeilo Fawr and Penalun each claimed his body. His feast is 9 February.",
+        cy="Ganed Teilo Sant, a elwir hefyd Eliud, ym Mhenalun ger Dinbych-y-pysgod a’i ddysgu gan Ddyfrig ac yna yn ysgol Peulin, lle daeth yn gyfaill agos i Ddewi Sant. Mae ei Fuchedd yn Llyfr Llandaf yn adrodd iddo fynd gyda Dewi a Phadarn i Gaersalem a chael cloch o sain felys. Sefydlodd glas Llandeilo Fawr a’r eglwys gyntaf yn Llandaf. Pan ddaeth y Fad Felen tua 547 arweiniodd ei bobl drwy Gernyw i Lydaw am saith mlynedd a saith mis, a’u dwyn adref. Bu farw yn Llandeilo Fawr, a hawliodd Llandaf, Llandeilo Fawr a Phenalun ei gorff. Mae ei ŵyl ar 9 Chwefror.",
+        about=dict(jobTitle="Saint, founder of Llandeilo Fawr", events=[("The yellow plague; Teilo goes to Brittany", "0547", "Dol")],
+                   alternateName=["Eliud", "Teliau"], homeLocation=["Llandeilo Fawr"])),
+    "person-saints-of-north-pembrokeshire.html": dict(
+        en="Two churches in the north of old Dyfed keep the names of two holy women. Gwrw is the saint of Eglwyswrw in Cemais, and the calendar of Dyfed keeps her feast on 21 October as Gŵyl Wrw Forwyn; her tomb was shown in the churchyard in the reign of Queen Elizabeth. Edren, named Edrina in the book of St Davids Cathedral, is the saint of St Edrins in Pebidiog, where the churchyard grass was eaten as a cure for the bite of a mad dog. Around them lie Brynach’s Nevern, Meugan’s chapel and fairs, and the pilgrim road to St Davids.",
+        cy="Mae dwy eglwys yng ngogledd yr hen Ddyfed yn cadw enwau dwy santes. Gwrw yw santes Eglwyswrw yng Nghemais, ac mae calendr Dyfed yn cadw ei gŵyl ar 21 Hydref fel Gŵyl Wrw Forwyn; dangosid ei bedd yn y fynwent yn nheyrnasiad y Frenhines Elisabeth. Edren, a enwir Edrina yn llyfr Eglwys Gadeiriol Tyddewi, yw santes Llanedrin ym Mhebidiog, lle bwyteid glaswellt y fynwent i wella brathiad ci cynddeiriog. O’u hamgylch mae Nanhyfer Brynach, capel a ffeiriau Meugan, a ffordd y pererinion i Dyddewi.",
+        about=dict(jobTitle=None, events=[], alternateName=["Edrina"], homeLocation=["Eglwyswrw", "St Edrins"])),
+}

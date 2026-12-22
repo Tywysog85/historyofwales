@@ -25,9 +25,8 @@ ADD["place:llechwedd"] = dict(
         "What made Llechwedd and its neighbours different was that their slate lay deep. The slate of Ffestiniog was "
         "mostly worked underground, and in time the miners cut more than 62 miles of levels and tunnels into the "
         "mountains around the town.[[cite:g76-llechi-ffestiniog]]",
-        "Those tunnels needed power. In 1890 hydro-electricity was first used at Llechwedd, and the Pant yr Afon power "
-        "station that later drove its machines, opened in 1904, was one of the first of its kind. Its original "
-        "machinery is still in place, and its power is now sold to the National Grid.[[cite:g13-mw-slatetimeline,g76-llechi-ffestiniog]]",
+        "Those tunnels needed power, and the Pant yr Afon power station that drove their machines was one of the first "
+        "of its kind. Its original machinery is still in place.[[cite:g13-mw-slatetimeline,g76-llechi-ffestiniog]]",
         "Visitors who go down into the caverns today see only a small part of that hidden world, but it is the same "
         "world, worked by the same company that John Whitehead Greaves founded in 1846.[[cite:g76-dp-llechhydro,fin2-pcw-llechwedd]]",
         "## Roofs Across the World",
@@ -66,9 +65,8 @@ ADD["place:llechwedd"] = dict(
         "Yr hyn a wnâi Llechwedd a’i chymdogion yn wahanol oedd bod eu llechi yn gorwedd yn ddwfn. Dan ddaear y "
         "gweithid llechi Ffestiniog gan amlaf, a thros amser torrodd y mwynwyr fwy na 62 milltir o lefelau a thwneli i’r "
         "mynyddoedd o gwmpas y dref.[[cite:g76-llechi-ffestiniog]]",
-        "Roedd angen pŵer ar y twneli hynny. Yn 1890 y defnyddiwyd trydan dŵr gyntaf yn Llechwedd, ac roedd gorsaf bŵer "
-        "Pant yr Afon a yrrai ei pheiriannau yn ddiweddarach, a agorwyd yn 1904, ymhlith y cyntaf o’i bath. Mae ei "
-        "pheiriannau gwreiddiol yno o hyd, a gwerthir ei phŵer bellach i’r Grid Cenedlaethol.[[cite:g13-mw-slatetimeline,g76-llechi-ffestiniog]]",
+        "Roedd angen pŵer ar y twneli hynny, ac roedd gorsaf bŵer Pant yr Afon a yrrai eu peiriannau ymhlith y cyntaf "
+        "o’i bath. Mae ei pheiriannau gwreiddiol yno o hyd.[[cite:g13-mw-slatetimeline,g76-llechi-ffestiniog]]",
         "Dim ond rhan fach o’r byd cudd hwnnw a wêl ymwelwyr sy’n mynd i lawr i’r ceudyllau heddiw, ond yr un byd ydyw, "
         "a weithir gan yr un cwmni ag a sefydlodd John Whitehead Greaves yn 1846.[[cite:g76-dp-llechhydro,fin2-pcw-llechwedd]]",
         "## Toeau ar draws y byd",
@@ -254,8 +252,8 @@ ADD["person:mynyddog-mwynfawr"] = dict(
         "Traprain Law shows how old and rich the land of the Gododdin was, but the poem tells more of the king who "
         "ruled it in the age of Catraeth. Peter Bartrum, in his Welsh Classical Dictionary, gathers what can be known of "
         "Mynyddog himself.[[cite:f21c-wcd-myn]]",
-        "The Gododdin implies that he was lord of Eidyn, and the triad that calls him Mynyddog Eidyn makes it clear. He "
-        "probably followed Clydno Eidyn as lord there, and Bartrum notes that the succession seems to have been thought "
+        "He "
+        "probably followed Clydno Eidyn as lord of Eidyn, and Bartrum notes that the succession seems to have been thought "
         "rightful, for Cynon, the son of Clydno Eidyn, rode in Mynyddog’s own war band.[[cite:f21c-wcd-myn]]",
         "Of his family the poem says little. The great scholar Ifor Williams, comparing two verses of the Gododdin, "
         "suggested that Mynyddog was the son of a man named Ysgyrran. One verse praises ‘the stratagem of the son of "
@@ -293,8 +291,7 @@ ADD["person:mynyddog-mwynfawr"] = dict(
         "Mae Traprain Law yn dangos mor hen a chyfoethog oedd gwlad y Gododdin, ond mae’r gerdd yn dweud mwy "
         "am y brenin a’i rheolai yn oes Catraeth. Yn ei Welsh Classical Dictionary mae Peter Bartrum yn casglu’r hyn y "
         "gellir ei wybod am Fynyddog ei hun.[[cite:f21c-wcd-myn]]",
-        "Mae’r Gododdin yn awgrymu mai ef oedd arglwydd Eidyn, ac mae’r triawd sy’n ei alw’n Mynyddog Eidyn yn gwneud "
-        "hynny’n eglur. Mae’n debyg iddo ddilyn Clydno Eidyn yn arglwydd yno, a noda Bartrum fod yr olyniaeth i’w gweld "
+        "Mae’n debyg iddo ddilyn Clydno Eidyn yn arglwydd Eidyn, a noda Bartrum fod yr olyniaeth i’w gweld "
         "yn un gyfiawn, gan fod Cynon, mab Clydno Eidyn, yn marchogaeth yn osgordd Mynyddog ei hun.[[cite:f21c-wcd-myn]]",
         "Ychydig a ddywed y gerdd am ei deulu. Awgrymodd yr ysgolhaig mawr Ifor Williams, wrth gymharu dau bennill o’r "
         "Gododdin, mai mab gŵr o’r enw Ysgyrran oedd Mynyddog. Mae un pennill yn canmol ystryw mab Ysgyrran, a’r llall, "

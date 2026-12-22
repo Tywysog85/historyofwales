@@ -120,13 +120,13 @@ ADD["teyrnon"] = dict(en=[
     "It was Teyrnon’s wife who first saw what the child was. The mantle of satin round him, she said, showed he was of gentle birth, and she told her women she had been with child so that he could be raised as her own. He walked before he was a year old, at two he was as big as a child of six, and before the end of his fourth year he was bribing the grooms to let him take the horses down to water.[[cite:pxb-pwyll-guest]]",
     "## Three gains",
     "When Teyrnon said they must give the boy back, his wife agreed at once, and saw three good things in it: thanks and gifts for freeing Rhiannon, thanks from Pwyll for raising his son, and a foster-son who would do them all the good he could. At Arberth Rhiannon offered to carry him on her back, as her penance demanded, and Teyrnon would not let her. At the feast he gave the praise to his wife: it was she who had nursed the boy, he said, and no one in the world grieved more to part with him.[[cite:pxb-pwyll-guest]]",
-    "Pwyll promised to uphold Teyrnon and his lands for as long as he lived, and made him and Pendaran Dyfed foster-fathers to the boy together. Teyrnon was offered the finest jewels, horses and hounds of the court before he rode home, and he would take none of them.[[cite:pxb-pwyll-guest]]",
+    "Pwyll made Teyrnon and Pendaran Dyfed foster-fathers to the boy together.[[cite:pxb-pwyll-guest]]",
 ], cy=[
     "## Bachgen o waed bonheddig",
     "Gwraig Teyrnon a welodd gyntaf beth oedd y plentyn. Roedd y fantell sidan amdano, meddai hi, yn dangos ei fod o waed bonheddig, a dywedodd wrth ei gwragedd ei bod wedi bod yn feichiog fel y gellid ei fagu’n fab iddi hi. Cerddodd cyn ei fod yn flwydd oed, yn ddwy roedd mor fawr â phlentyn chwech oed, a chyn diwedd ei bedwaredd flwyddyn roedd yn llwgrwobrwyo’r gweision i gael mynd â’r meirch i lawr i’r dŵr.[[cite:pxb-pwyll-guest]]",
     "## Tri pheth i’w hennill",
     "Pan ddywedodd Teyrnon fod rhaid rhoi’r bachgen yn ôl, cytunodd ei wraig ar unwaith, a gwelodd dri pheth da yn hynny: diolch a rhoddion am ryddhau Rhiannon, diolch gan Bwyll am fagu ei fab, a mab maeth a wnâi bob daioni a allai iddynt. Yn Arberth cynigiodd Rhiannon ei gario ar ei chefn, fel y mynnai ei phenyd, ac ni adawai Teyrnon iddi. Yn y wledd rhoddodd y clod i’w wraig: hi a fagodd y bachgen, meddai, ac nid oedd neb yn y byd yn fwy trist o’i golli.[[cite:pxb-pwyll-guest]]",
-    "Addawodd Pwyll gynnal Teyrnon a’i diroedd tra byddai byw, a’i wneud ef a Phendaran Dyfed yn dadau maeth i’r bachgen gyda’i gilydd. Cynigiwyd i Deyrnon dlysau, meirch a chŵn gorau’r llys cyn iddo farchogaeth adref, ac ni chymerai yr un ohonynt.[[cite:pxb-pwyll-guest]]",
+    "Gwnaeth Pwyll Deyrnon a Phendaran Dyfed yn dadau maeth i’r bachgen gyda’i gilydd.[[cite:pxb-pwyll-guest]]",
 ])
 
 # ---------------------------------------------------------------- Cigfa
@@ -184,11 +184,11 @@ CITES["pxb-math"] = wp("Math fab Mathonwy", "Math_fab_Mathonwy",
 ADD["math"] = dict(en=[
     "## North and south",
     "The Fourth Branch opens with Wales divided between two lords. Math ruled Gwynedd, and Pryderi son of Pwyll ruled the twenty-one cantrefs of the south: the seven of Dyfed, the seven of Morgannwg, the four of Ceredigion and the three of Ystrad Tywi.[[cite:pxb-math-guest]]",
-    "A triad counts the enchantment of Math son of Mathonwy one of the Three Great Enchantments of the Island of Britain, and says that he taught it to Gwydion. His father’s name is found in a poem of the Book of Taliesin, which speaks of the magic wand of Mathonwy, and in 1928 W. J. Gruffydd gave a whole book to the king and his text, Math vab Mathonwy.[[cite:g69-wcd-math]]",
+    "His father’s name is found in a poem of the Book of Taliesin, which speaks of the magic wand of Mathonwy, and in 1928 W. J. Gruffydd gave a whole book to the king and his text, Math vab Mathonwy.[[cite:g69-wcd-math]]",
 ], cy=[
     "## Gogledd a de",
     "Mae’r Bedwaredd Gainc yn agor â Chymru wedi’i rhannu rhwng dau arglwydd. Math a lywodraethai Wynedd, a Phryderi fab Pwyll a lywodraethai un cantref ar hugain y de: saith Dyfed, saith Morgannwg, pedwar Ceredigion a thri Ystrad Tywi.[[cite:pxb-math-guest]]",
-    "Mae triawd yn cyfrif hud Math fab Mathonwy yn un o Dair Prif Hud Ynys Prydain, ac yn dweud iddo’i ddysgu i Wydion. Ceir enw ei dad mewn cerdd yn Llyfr Taliesin, sy’n sôn am hudlath Mathonwy, ac yn 1928 rhoddodd W. J. Gruffydd lyfr cyfan i’r brenin a’i stori, Math vab Mathonwy.[[cite:g69-wcd-math]]",
+    "Ceir enw ei dad mewn cerdd yn Llyfr Taliesin, sy’n sôn am hudlath Mathonwy, ac yn 1928 rhoddodd W. J. Gruffydd lyfr cyfan i’r brenin a’i stori, Math vab Mathonwy.[[cite:g69-wcd-math]]",
 ])
 
 # ---------------------------------------------------------------- Gilfaethwy

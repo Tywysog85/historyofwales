@@ -75,20 +75,16 @@ GROW["ybala"] = dict(en=[
 
 GROW["parys"] = dict(en=[
     "## The Copper King",
-    "After a rich lode was found in 1768, Thomas Williams, the first ‘Copper King’, made the Parys Mountain mines the largest in the world by the 1780s. The ore went from Amlwch to be smelted at Swansea, and the copper became famous for sheathing the hulls of Nelson’s ships. In Anglesey Williams was known as ‘Twm Chwarae Teg’, Tom Fairplay.[[cite:cx-parys-coflein,pv-twll-dwb]]",
+    "After a rich lode was found in 1768, Thomas Williams, the first ‘Copper King’, made the Parys Mountain mines the largest in the world by the 1780s. The ore went from Amlwch to be smelted at Swansea, and the copper became famous for sheathing the hulls of Nelson’s ships.[[cite:cx-parys-coflein,pv-twll-dwb]]",
     "## Porth Amlwch",
     "Williams had smelting furnaces at Amlwch and a fleet of coasters sailing from Amlwch port. The industry declined quickly in the early nineteenth century, and by 1808 only 120 men worked at the Parys and Mona mines.[[cite:pv-twll-dwb,cx-parys-coflein,cu-graces]]",
-    "## Bronze Age miners",
-    "The miners of the early 1800s broke into far older workings, full of stone hammers, wood and charcoal. Radiocarbon dates put that work in the first half of the second millennium BC, among the earliest mining in Britain; the miners lit fires against the rock and threw water on it to crack it.[[cite:parys-pps,parys-amlwch]]",
     "## The port today",
     "For more than a decade the Copper Kingdom museum filled the Copper Bin and the Sail Loft at Amlwch Port. It closed in late 2022, and its trust is planning a new centre on Parys Mountain itself.[[cite:cu-copperkingdom]]",
 ], cy=[
     "## Brenin y Copr",
-    "Wedi cael gwythïen gyfoethog yn 1768, gwnaeth Thomas Williams, y ‘Brenin Copr’ cyntaf, fwyngloddiau Mynydd Parys y mwyaf yn y byd erbyn y 1780au. Âi’r mwyn o Amlwch i’w doddi yn Abertawe, a daeth y copr yn enwog am orchuddio gwaelodion llongau Nelson. Ym Môn adwaenid Williams fel ‘Twm Chwarae Teg’.[[cite:cx-parys-coflein,pv-twll-dwb]]",
+    "Wedi cael gwythïen gyfoethog yn 1768, gwnaeth Thomas Williams, y ‘Brenin Copr’ cyntaf, fwyngloddiau Mynydd Parys y mwyaf yn y byd erbyn y 1780au. Âi’r mwyn o Amlwch i’w doddi yn Abertawe, a daeth y copr yn enwog am orchuddio gwaelodion llongau Nelson.[[cite:cx-parys-coflein,pv-twll-dwb]]",
     "## Porth Amlwch",
     "Roedd gan Williams ffwrneisi toddi yn Amlwch a llynges o longau arfordirol yn hwylio o borthladd Amlwch. Dirywiodd y diwydiant yn gyflym yn nechrau’r bedwaredd ganrif ar bymtheg, ac erbyn 1808 dim ond 120 o ddynion a weithiai ym mwyngloddiau Parys a Mona.[[cite:pv-twll-dwb,cx-parys-coflein,cu-graces]]",
-    "## Mwynwyr Oes yr Efydd",
-    "Torrodd mwynwyr dechrau’r 1800au i mewn i weithfeydd llawer hŷn, yn llawn morthwylion carreg, pren a golosg. Mae dyddiadau radiocarbon yn rhoi’r gwaith hwnnw yn hanner cyntaf yr ail fileniwm CC, ymhlith y cloddio cynharaf ym Mhrydain; cyneuai’r mwynwyr danau yn erbyn y graig a thaflu dŵr arni i’w hollti.[[cite:parys-pps,parys-amlwch]]",
     "## Y porthladd heddiw",
     "Am dros ddegawd bu amgueddfa Copper Kingdom yn y Bin Copr a’r Llofft Hwyliau ym Mhorthladd Amlwch. Caeodd ddiwedd 2022, ac mae ei hymddiriedolaeth yn cynllunio canolfan newydd ar Fynydd Parys ei hun.[[cite:cu-copperkingdom]]",
 ])
@@ -100,10 +96,6 @@ GROW["trefflemin"] = dict(en=[
     "In 1794 he published two volumes of English poems, Poems, Lyric and Pastoral. With Owen Jones and William Owen Pughe he compiled The Myvyrian Archaiology of Wales, which first appeared in three volumes between 1801 and 1807.[[cite:lp-trefflemin-dwb,g61-ia-myv]]",
     "## A Unitarian of the Vale",
     "By 1802 Iolo had become a Unitarian, and he was the leading spirit when the Unitarian Association of South Wales was formed that year; he drew up its rules, the Rheolau a Threfniadau.[[cite:lp-trefflemin-dwb]]",
-    "## The papers of Iolo",
-    "His son Taliesin bound his father’s papers into volumes, now in the National Library of Wales. Iolo opposed slavery from the 1790s, and at his short-lived shop in Cowbridge he sold East Indian sugar instead of the West Indian sugar grown by enslaved people.[[cite:lp-trefflemin-dwb]]",
-    "## The Bardic Lodge",
-    "Trefflemin was Iolo’s home for most of his life, where he raised his children and wrote many of his letters and poems, and letters reached him addressed to ‘Bardic Lodge, Flimston’. His cottage stood where Gregory Farm is now, he died in the village on 18 December 1826 and was buried inside the church, where a memorial to him and to Taliesin is on the wall.[[cite:lp-trefflemin-iolo,lp-trefflemin-dwb]]",
 ], cy=[
     "## Llundain a’r Gwyneddigion",
     "Yn 1773 aeth Iolo a’i frodyr i Lundain, lle cyfarfu ag Owain Myfyr ac aelodau eraill o Gymdeithas y Gwyneddigion. Wedi Gorsedd ar Fryn y Briallu ar 21 Mehefin 1792, cynhaliodd yr Orsedd gyntaf yng Nghymru ar Fryn Owain ger y Bont-faen ar 21 Mawrth 1795, a chynhaliwyd un arall yno yn 1995 i nodi’r daucanmlwyddiant.[[cite:lp-trefflemin-dwb,g08-pcw-iolo]]",
@@ -111,10 +103,6 @@ GROW["trefflemin"] = dict(en=[
     "Yn 1794 cyhoeddodd ddwy gyfrol o gerddi Saesneg, Poems, Lyric and Pastoral. Gydag Owen Jones a William Owen Pughe lluniodd The Myvyrian Archaiology of Wales, a ymddangosodd gyntaf mewn tair cyfrol rhwng 1801 a 1807.[[cite:lp-trefflemin-dwb,g61-ia-myv]]",
     "## Undodwr o’r Fro",
     "Erbyn 1802 roedd Iolo wedi dod yn Undodwr, a fe oedd y prif ysgogydd pan ffurfiwyd Cymdeithas Undodaidd De Cymru y flwyddyn honno; ef a luniodd ei Rheolau a Threfniadau.[[cite:lp-trefflemin-dwb]]",
-    "## Papurau Iolo",
-    "Rhwymodd ei fab Taliesin bapurau ei dad yn gyfrolau, sydd bellach yn y Llyfrgell Genedlaethol. Gwrthwynebai Iolo gaethwasiaeth o’r 1790au, ac yn ei siop fyrhoedlog yn y Bont-faen gwerthai siwgr o India’r Dwyrain yn lle’r siwgr o India’r Gorllewin a dyfid gan gaethweision.[[cite:lp-trefflemin-dwb]]",
-    "## Y Bardic Lodge",
-    "Trefflemin oedd cartref Iolo am y rhan fwyaf o’i oes, lle magodd ei blant ac ysgrifennu llawer o’i lythyrau a’i gerddi, a chyrhaeddai llythyrau ef wedi eu cyfeirio at ‘Bardic Lodge, Flimston’. Safai ei fwthyn lle mae Gregory Farm heddiw, bu farw yn y pentref ar 18 Rhagfyr 1826 a’i gladdu y tu mewn i’r eglwys, lle mae cofeb iddo ef ac i Daliesin ar y mur.[[cite:lp-trefflemin-iolo,lp-trefflemin-dwb]]",
 ])
 
 GROW["trefeca"] = dict(en=[
@@ -141,9 +129,9 @@ GROW["llangeitho"] = dict(en=[
     "## Born at Nantcwnlle",
     "Daniel Rowland was born in 1713 at Pantybeudy in Nantcwnlle, the neighbouring parish, where his father held the living of Nantcwnlle and Llangeitho. He died on 16 October 1790 and was buried at Llangeitho four days later.[[cite:pt-rowland-dwb]]",
     "## The preacher of the Cross",
-    "Stirred by Griffith Jones about 1735, Rowland at first thundered against sin, until on the advice of Philip Pugh he preached grace rather than the law. Above all a preacher, he made Llangeitho for a long time the Mecca of Welsh Methodists, and books of his sermons appeared in 1739, 1762, 1772 and 1775.[[cite:pt-rowland-dwb]]",
+    "Rowland at first thundered against sin, until on the advice of Philip Pugh he preached grace rather than the law. Above all a preacher, he saw books of his sermons appear in 1739, 1762, 1772 and 1775.[[cite:pt-rowland-dwb]]",
     "## Rowland’s chapels",
-    "Rowland built his first chapel at Llangeitho, said to be of clom and thatch, in 1760 while still curate, and a second, 45 feet square, in 1764 after he lost his curacy. The present Capel Gwynfil dates from 1813–15, and a marble statue of Rowland by Edward Griffiths of Chester, of 1883, stands before it.[[cite:g06-cadw-lb-gwynfil,ag-lb-rowland]]",
+    "Rowland’s first chapel was built while he was still curate, and the second, of 1764, was 45 feet square.[[cite:g06-cadw-lb-gwynfil,ag-lb-rowland]]",
     "## Allen Raine",
     "One of Rowland’s great-grandchildren was the novelist Allen Raine, born Anne Adalisa Evans at Newcastle Emlyn in 1836; her mother was his granddaughter. In 1894 she shared a prize at the National Eisteddfod in Caernarfon for her story Ynysoer, and her novel A Welsh Singer, finished in 1896, was followed by many more.[[cite:g03-dwb-allenraine]]",
     "## Tresaith",
@@ -152,9 +140,9 @@ GROW["llangeitho"] = dict(en=[
     "## Ganed yn Nantcwnlle",
     "Ganed Daniel Rowland yn 1713 ym Mhantybeudy yn Nantcwnlle, y plwyf cyfagos, lle daliai ei dad fywoliaeth Nantcwnlle a Llangeitho. Bu farw ar 16 Hydref 1790 a’i gladdu yn Llangeitho bedwar diwrnod wedyn.[[cite:pt-rowland-dwb]]",
     "## Pregethwr y Groes",
-    "Wedi ei gyffroi gan Griffith Jones tua 1735, taranai Rowland ar y dechrau yn erbyn pechod, nes iddo bregethu gras yn hytrach na’r ddeddf ar gyngor Philip Pugh. Yn bregethwr yn anad dim, gwnaeth Langeitho am amser hir yn Fecca’r Methodistiaid Cymreig, ac ymddangosodd llyfrau o’i bregethau yn 1739, 1762, 1772 a 1775.[[cite:pt-rowland-dwb]]",
+    "Taranai Rowland ar y dechrau yn erbyn pechod, nes iddo bregethu gras yn hytrach na’r ddeddf ar gyngor Philip Pugh. Yn bregethwr yn anad dim, gwelodd lyfrau o’i bregethau’n ymddangos yn 1739, 1762, 1772 a 1775.[[cite:pt-rowland-dwb]]",
     "## Capeli Rowland",
-    "Cododd Rowland ei gapel cyntaf yn Llangeitho, o glom a gwellt yn ôl y sôn, yn 1760 tra oedd yn gurad o hyd, ac ail, 45 troedfedd sgwâr, yn 1764 wedi iddo golli ei guradiaeth. Mae Capel Gwynfil presennol o 1813–15, ac mae cerflun marmor o Rowland gan Edward Griffiths o Gaer, o 1883, yn sefyll o’i flaen.[[cite:g06-cadw-lb-gwynfil,ag-lb-rowland]]",
+    "Codwyd capel cyntaf Rowland tra oedd yn gurad o hyd, ac roedd yr ail, o 1764, yn 45 troedfedd sgwâr.[[cite:g06-cadw-lb-gwynfil,ag-lb-rowland]]",
     "## Allen Raine",
     "Un o orwyrion Rowland oedd y nofelydd Allen Raine, a aned yn Anne Adalisa Evans yng Nghastellnewydd Emlyn yn 1836; roedd ei mam yn wyres iddo. Yn 1894 rhannodd wobr yn yr Eisteddfod Genedlaethol yng Nghaernarfon am ei stori Ynysoer, a dilynwyd ei nofel A Welsh Singer, a orffennwyd yn 1896, gan lawer mwy.[[cite:g03-dwb-allenraine]]",
     "## Tresaith",

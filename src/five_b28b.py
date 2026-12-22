@@ -922,7 +922,7 @@ ADD["event:Half and half"] = dict(
 ADD["person:morgan-llwyd"] = dict(
     en=[
         "## Brampton Bryan",
-        "From the house of Huw Llwyd, Morgan’s schooling took him over the border. The Dictionary of Welsh Biography writes that after his time at school in Wrexham, in 1634 and 1635, he spent a while at Brampton Bryan, by Llanfair Waterdine on the Shropshire border, a house well known as a home of learning. It was Walter Cradock’s preaching that woke his faith, and in the years of the wars, Evan Lewis Evans adds, he was deeply influenced by the teachings of the Fifth Monarchy men.[[cite:f28b-dwb-mllwyd]]",
+        "From the house of Huw Llwyd, Morgan’s schooling took him over the border. The Dictionary of Welsh Biography writes that after his time at school in Wrexham, in 1634 and 1635, he spent a while at Brampton Bryan, by Llanfair Waterdine on the Shropshire border, a house well known as a home of learning. In the years of the wars, Evan Lewis Evans adds, he was deeply influenced by the teachings of the Fifth Monarchy men.[[cite:f28b-dwb-mllwyd]]",
         "## The Eagle, the Dove and the Raven",
         "His most famous book came out in 1653, and its title page tells what it is: Dirgelwch i rai i’w ddeall ac i eraill i’w watwar, sef Tri aderyn yn ymddiddan, yr Eryr, a’r Golomen, a’r Gigfran, ‘a mystery for some to understand and for others to mock, that is, three birds talking, the Eagle, the Dove and the Raven’. It calls itself ‘arwydd i annerch y Cymry’, a sign to greet the Cymry, in the year 1653, and it carries the number 666.[[cite:f28b-tri-1653]]",
         "The book opens with the Eagle asking the black Raven where it is flying. The Eagle reminds the Raven that it was the bird Noah sent out from the ark, which never came back, while the dove returned with a green leaf in its beak. Then the Eagle calls on the Dove, for her counsel is needed: let all be heard, and the best be chosen. The Dove answers that she wishes to show the mystery of the waters of the flood, of the old world and the new, and to bring the green leaf and good news to those who will be saved.[[cite:f28b-tri-1653]]",
@@ -933,7 +933,7 @@ ADD["person:morgan-llwyd"] = dict(
     ],
     cy=[
         "## Brampton Bryan",
-        "O dŷ Huw Llwyd aeth addysg Morgan ag ef dros y ffin. Dywed y Bywgraffiadur Cymreig iddo, wedi’i gyfnod yn yr ysgol yn Wrecsam, yn 1634 a 1635, dreulio amser yn Brampton Bryan, ger Llanfair Waterdine ar ffin Swydd Amwythig, tŷ a oedd yn enwog fel cartref dysg. Pregethu Walter Cradoc a ddeffrodd ei ffydd, ac ym mlynyddoedd y rhyfeloedd, ychwanega Evan Lewis Evans, cafodd dysgeidiaeth dynion y Bumed Frenhiniaeth ddylanwad dwfn arno.[[cite:f28b-dwb-mllwyd]]",
+        "O dŷ Huw Llwyd aeth addysg Morgan ag ef dros y ffin. Dywed y Bywgraffiadur Cymreig iddo, wedi’i gyfnod yn yr ysgol yn Wrecsam, yn 1634 a 1635, dreulio amser yn Brampton Bryan, ger Llanfair Waterdine ar ffin Swydd Amwythig, tŷ a oedd yn enwog fel cartref dysg. Ym mlynyddoedd y rhyfeloedd, ychwanega Evan Lewis Evans, cafodd dysgeidiaeth dynion y Bumed Frenhiniaeth ddylanwad dwfn arno.[[cite:f28b-dwb-mllwyd]]",
         "## Yr Eryr, y Golomen a’r Gigfran",
         "Daeth ei lyfr enwocaf allan yn 1653, ac mae ei wyneb-ddalen yn dweud beth ydyw: Dirgelwch i rai i’w ddeall ac i eraill i’w watwar, sef Tri aderyn yn ymddiddan, yr Eryr, a’r Golomen, a’r Gigfran. Geilw’i hun yn ‘arwydd i annerch y Cymry’, yn y flwyddyn 1653, ac mae’n dwyn y rhif 666.[[cite:f28b-tri-1653]]",
         "Mae’r llyfr yn agor â’r Eryr yn gofyn i’r Gigfran ddu i ble mae’n hedfan. Mae’r Eryr yn atgoffa’r Gigfran mai hi oedd yr aderyn a anfonodd Noa allan o’r arch, na ddaeth byth yn ôl, tra dychwelodd y golomen â deilen werdd yn ei phig. Yna mae’r Eryr yn galw ar y Golomen, gan fod angen ei chyngor: ‘Gwrandawn ar bawb, a dewiswn y gorau.’ Etyb y Golomen ei bod am ddangos dirgelwch dyfroedd y dilyw, yr hen fyd a’r newydd, a dwyn y ddeilen las a newydd da i’r rhai a achubir.[[cite:f28b-tri-1653]]",
@@ -1074,7 +1074,7 @@ ADD["place:talacharn"] = dict(
         "## Laugharne in 1849",
         "Lewis also described the town as it stood in the years after Griffith Jones. It had 2,010 people in the parish, 1,389 of them in the township. It lay on level ground, closed in on every side but the sea by high wooded hills, and was made up chiefly of one long, wide street, crossed by a shorter one that led down to the Cors.[[cite:f28b-lewis-laugharne]]",
         "He counted it one of the cleanest and best built towns in south Wales, with a reading-room for its people. Its little port was a creek of Llanelli, sending out butter and corn. The market was held on Friday, and fairs on 6 May and 28 September.[[cite:f28b-lewis-laugharne]]",
-        "So the Laugharne that Dylan Thomas found in 1938 was a town that had kept its old ways. The burgesses still met under the charter, and the Corporation that Sir Guy’s grant began has carried on without a break to the present day.[[cite:f28b-lewis-laugharne,g03-laugharne-corp]]",
+        "So the Laugharne that Dylan Thomas found in 1938 was a town that had kept its old ways, and its burgesses still met under Sir Guy’s charter.[[cite:f28b-lewis-laugharne,g03-laugharne-corp]]",
     ],
     cy=[
         "## Y dref uwchben y Coran",
@@ -1086,7 +1086,7 @@ ADD["place:talacharn"] = dict(
         "## Talacharn yn 1849",
         "Disgrifiodd Lewis y dref hefyd fel yr oedd yn y blynyddoedd wedi Griffith Jones. Roedd 2,010 o bobl yn y plwyf, 1,389 ohonynt yn y drefgordd. Gorweddai ar dir gwastad, wedi’i chau i mewn ar bob ochr ond y môr gan fryniau uchel coediog, a’i gwneud gan mwyaf o un stryd hir, lydan, a stryd fyrrach ar ei thraws a arweiniai i lawr at y Cors.[[cite:f28b-lewis-laugharne]]",
         "Fe’i cyfrifai’n un o drefi glanaf a gorau eu hadeiladwaith yn ne Cymru, gydag ystafell ddarllen i’w phobl. Cilfach o borthladd Llanelli oedd ei phorthladd bach, yn anfon menyn ac ŷd allan. Cynhelid y farchnad ar ddydd Gwener, a ffeiriau ar 6 Mai a 28 Medi.[[cite:f28b-lewis-laugharne]]",
-        "Felly roedd y Talacharn a gafodd Dylan Thomas yn 1938 yn dref a gadwodd ei hen ffyrdd. Cyfarfyddai’r bwrdeisiaid dan y siarter o hyd, ac mae’r Gorfforaeth a ddechreuodd gyda rhodd Syr Guy wedi parhau’n ddi-dor hyd heddiw.[[cite:f28b-lewis-laugharne,g03-laugharne-corp]]",
+        "Felly roedd y Talacharn a gafodd Dylan Thomas yn 1938 yn dref a gadwodd ei hen ffyrdd, a’i bwrdeisiaid yn dal i gyfarfod dan siarter Syr Guy.[[cite:f28b-lewis-laugharne,g03-laugharne-corp]]",
     ],
 )
 
