@@ -625,7 +625,7 @@ LONG["cynon-ap-clydno"] = dict(
         "> A Chynon, fel brwyn y syrthient o flaen ei law. O fab Clydno, cân o fawl parhaus a ganaf i ti. | Aneirin, Y Gododdin",
         "Drwy’r gân honno mae ei enw wedi byw am bedair canrif ar ddeg.[[cite:g64-wcd-cynon,g43-gododdin-xxi]]",
         "## Cynon a Morfudd",
-        "Cofiai traddodiad Cymru wedyn gariad mawr Cynon at Forfudd, merch Urien Rheged a gefeilles Owain. Am y cariad hwnnw mae’r Trioedd yn ei gyfrif yn un o Dri Serchog Ynys Prydain. Enwai beirdd yr Oesoedd Canol ef yn aml, a soniodd y bardd Gruffudd ap Maredudd o’r bedwaredd ganrif ar ddeg am ‘ochenaid Cynon’, cariad merch deg Urien.[[cite:g64-wcd-cynon,g64-wcd-owain]]",
+        "Cofiai traddodiad Cymru wedyn gariad mawr Cynon at Forfudd, merch Urien Rheged a chefeilles Owain. Am y cariad hwnnw mae’r Trioedd yn ei gyfrif yn un o Dri Serchog Ynys Prydain. Enwai beirdd yr Oesoedd Canol ef yn aml, a soniodd y bardd Gruffudd ap Maredudd o’r bedwaredd ganrif ar ddeg am ‘ochenaid Cynon’, cariad merch deg Urien.[[cite:g64-wcd-cynon,g64-wcd-owain]]",
         "## Cynghorwr Arthur",
         "Yn llys Arthur, medd y Trioedd, roedd Cynon yn un o’r Tri Chyngorfarchog, gydag Aron fab Cynfarch a Llywarch Hen fab Elidir Lydanwyn: pa galedi bynnag a ddôi ar Arthur, cynghorent ef, fel na allai neb ei orchfygu.[[cite:g65-knights,g64-wcd-cynon]]",
         "## Y stori a ddechreuodd antur Owain",

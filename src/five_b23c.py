@@ -534,8 +534,8 @@ ADD["person:doged"] = dict(
         "of the north nave.[[cite:f23c-cadw-llanddoged]]",
         "Behind the pulpit hang a painting of Jesus and the Royal Arms, with inscriptions in Cymraeg, one of them bidding the people "
         "to honour the king. Cadw calls the whole arrangement a fine North Walian example of a church from before the Oxford Movement, "
-        "and it was listed for its medieval origins and its rare interior.[[cite:f23c-cadw-llanddoged]] In the church that grew, it "
-        "may be, over the place where King Doged fell, and where the poet came to be healed, the people of the parish still gather.",
+        "and it was listed for its medieval origins and its rare interior.[[cite:f23c-cadw-llanddoged]] In the church that Baring-Gould "
+        "and Fisher took for a martyrium over the place where King Doged fell, and where the poet came to be healed, the people of the parish still gather.",
     ],
     cy=[
         "## Câr i seintiau Ceredigion",
@@ -563,7 +563,7 @@ ADD["person:doged"] = dict(
         "yng nghanol y corff gogleddol.[[cite:f23c-cadw-llanddoged]]",
         "Y tu ôl i’r pulpud mae llun o Iesu a’r Arfbais Frenhinol, gydag arysgrifau Cymraeg, un ohonynt yn galw’r bobl i anrhydeddu’r "
         "brenin. Geilw Cadw’r cyfan yn enghraifft gain o eglwys yn y gogledd o’r cyfnod cyn Mudiad Rhydychen, ac fe’i rhestrwyd am ei "
-        "gwreiddiau canoloesol a’i thu mewn prin.[[cite:f23c-cadw-llanddoged]] Yn yr eglwys a dyfodd, efallai, dros y fan lle syrthiodd "
+        "gwreiddiau canoloesol a’i thu mewn prin.[[cite:f23c-cadw-llanddoged]] Yn yr eglwys a gymerodd Baring-Gould a Fisher yn ferthyrfa dros y fan lle syrthiodd "
         "y Brenin Doged, a lle daeth y bardd i gael iachâd, mae pobl y plwyf yn dal i ymgynnull.",
     ],
 )

@@ -243,7 +243,7 @@ ADD["person:daniel-owen"] = dict(
     en=[
         "## For the Common Man",
         "Four years after his death, the Reverend John Owen of Mold published a full life of him, Cofiant Daniel Owen, at Wrexham in 1899. At the front of the book stands a picture of a sculpture of the novelist, and beneath it are his own words: ‘Nid i’r doeth a’r deallus yr ysgrifenais, ond i’r dyn cyffredin’, ‘I did not write for the wise and the learned, but for the common man.’[[cite:f9b-cofiant]]",
-        "That was the heart of his work. He wrote of the Welsh life that turned around the chapel, and of the people who lived it, and he drew them faithfully as they were.[[cite:pi-dowen-dwb]]",
+        "That was the heart of his work: the people he wrote for were the people he wrote about, the ordinary men and women of a Welsh chapel town.[[cite:pi-dowen-dwb]]",
         "## Mari Lewis and the Chapel",
         "The people closest to him went into his books. John Owen recorded that, as Daniel Owen himself said, his mother was the Mari Lewis of Rhys Lewis, and that her life had a very great effect upon him.[[cite:f9b-cofiant]]",
         "The chapel shaped him as much as the shop. In his apprentice years Angell Jones made him go to the services three times every Sunday and to every meeting in the week, and he feasted on good sermons. Later he took such delight in the sermons of Robertson of Brighton that he could recite them with great force.[[cite:f9b-cofiant]]",
@@ -260,7 +260,7 @@ ADD["person:daniel-owen"] = dict(
     cy=[
         "## I’r dyn cyffredin",
         "Bedair blynedd wedi ei farw, cyhoeddodd y Parchedig John Owen o’r Wyddgrug gofiant llawn iddo, Cofiant Daniel Owen, yn Wrecsam yn 1899. Ar flaen y llyfr mae llun o gerflun o’r nofelydd, ac oddi tano ei eiriau ei hun: ‘Nid i’r doeth a’r deallus yr ysgrifenais, ond i’r dyn cyffredin.’[[cite:f9b-cofiant]]",
-        "Dyna galon ei waith. Ysgrifennodd am y bywyd Cymreig a droai o amgylch y capel, ac am y bobl a’i byw, a’u darlunio’n ffyddlon fel yr oeddent.[[cite:pi-dowen-dwb]]",
+        "Dyna galon ei waith: yr un bobl yr ysgrifennai iddynt oedd y bobl yr ysgrifennai amdanynt, gwŷr a gwragedd cyffredin tref gapel Gymreig.[[cite:pi-dowen-dwb]]",
         "## Mari Lewis a’r capel",
         "Aeth y bobl agosaf ato i’w lyfrau. Cofnododd John Owen mai ei fam, fel y dywedodd Daniel Owen ei hun, oedd Mari Lewis yn Rhys Lewis, a bod effaith ei bywyd arno yn fawr iawn.[[cite:f9b-cofiant]]",
         "Lluniodd y capel ef gymaint â’r siop. Yn ei flynyddoedd fel prentis gorfodai Angell Jones ef i fynd i’r moddion deirgwaith bob Sul ac i bob cyfarfod yn yr wythnos, a gwleddai ar bregethau da. Yn ddiweddarach mwynhâi bregethau Robertson o Brighton gymaint nes y gallai eu hadrodd gyda grym mawr.[[cite:f9b-cofiant]]",

@@ -9,6 +9,14 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-22", "Stone Circles and Tombs from the Berwyn to Ardudwy", "Cylchoedd Cerrig a Beddau o’r Berwyn i Ardudwy",
+     "More Monuments of Wales: the circles of Tyfos and Moel Ty-uchaf and the Branas and Tan-y-coed tombs at Llandrillo, the long cairn of Tyddyn Bleiddyn above the Elwy beside Ffynnon Fair, and the Cors-y-gedol, Bron-y-foel and Gwern Einion tombs of Ardudwy.",
+     "Rhagor o Henebion Cymru: cylchoedd Tyfos a Moel Ty-uchaf a beddau Branas a Than-y-coed yn Llandrillo, carnedd hir Tyddyn Bleiddyn uwchben Elwy ger Ffynnon Fair, a beddau Cors-y-gedol, Bron-y-foel a Gwern Einion yn Ardudwy.",
+     "place-monuments-of-llandrillo.html"),
+    ("2026-12-22", "Tombs and Stone Circles of the Conwy Valley", "Beddau a Chylchoedd Cerrig Dyffryn Conwy",
+     "More Monuments of Wales: Maen y Bardd and the four stone circles on the old road over Tal y Fan, Allor Moloch at Glan Conwy and Llety’r Filiast on the Great Orme, and Maen Pebyll, the stone rows of Pentrefoelas and the cairn by Afon Bedol above Capel Curig.",
+     "Rhagor o Henebion Cymru: Maen y Bardd a’r pedwar cylch cerrig ar yr hen ffordd dros Dal y Fan, Allor Moloch yn Llansanffraid Glan Conwy a Llety’r Filiast ar y Gogarth, a Maen Pebyll, rhesi cerrig Pentrefoelas a’r garnedd ger Afon Bedol uwchben Capel Curig.",
+     "place-maen-y-bardd-and-the-stones-of-tal-y-fan.html"),
     ("2026-12-22", "The Civil War in North Wales, Told in Its Own Letters", "Y Rhyfel Cartref yng Ngogledd Cymru, yn ei Lythyrau ei Hun",
      "A Llansilin squire's notebook and Sir John Owen of Clenennau's letters: Denbighshire's regiment for the king, the colonel shot before Bristol, Conwy's garrison, the archbishop's letters, and what the siege of Harlech cost the people of Ardudwy.",
      "Llyfr nodiadau sgweier o Lansilin a llythyrau Syr John Owen o Glenennau: catrawd Sir Ddinbych dros y brenin, y cyrnol a saethwyd o flaen Bryste, garsiwn Conwy, llythyrau’r archesgob, a’r hyn a gostiodd gwarchae Harlech i bobl Ardudwy.",
@@ -1174,6 +1182,10 @@ NEWS = [
      "The first pages of the new Monuments of Wales: Gwal y Filiast, Arthur’s Table above the Taf at Llanglydwen, Twlc y Filiast at Llangynog, King’s Quoit on the cliff at Manorbier, and the two Coetan Arthur tombs on St Davids Head and at Cefnamwlch in Llŷn.",
      "Tudalennau cyntaf Henebion Cymru: Gwâl y Filiast, Bwrdd Arthur uwchben afon Taf yn Llanglydwen, Twlc y Filiast yn Llangynog, Coetan y Brenin ar y clogwyn ym Maenorbŷr, a dau feddrod Coetan Arthur ar Benmaen Dewi ac yng Nghefnamwlch yn Llŷn.",
      "place-gwal-y-filiast-llanglydwen.html"),
+    ("2026-12-23", "Three Cantrefi of Western Dyfed", "Tri Chantref yng Ngorllewin Dyfed",
+     "Three more full pages for the Cantrefi of Wales, in English and Cymraeg: Pebidiog, the bishop’s cantref round St Davids, with Dewi’s Mynyw, St Non’s Chapel, Twrch Trwyth at Porth Clais, Gerald’s fight for St Davids and Jemima Nicholas at Carreg Wastad in 1797; Rhos in Dyfed, with Haverfordwest and Roch, Saint Ismael and Caradog the hermit, Llywelyn ab Iorwerth’s march of 1220 and Henry Tudor’s landing at Mill Bay in 1485; and Daugleddau, the land between the two Cleddau rivers, with the bishops’ Llawhaden, Wiston, the Knights of St John at Slebech and Picton.",
+     "Tair tudalen lawn arall i Gantrefi Cymru, yn Saesneg a Chymraeg: Pebidiog, cantref yr esgob o amgylch Tyddewi, gyda Mynyw Dewi, Capel Non, y Twrch Trwyth ym Mhorth Clais, brwydr Gerallt dros Dyddewi a Jemima Nicholas yng Ngharreg Wastad yn 1797; Rhos yn Nyfed, gyda Hwlffordd a’r Garn, Sant Ismael a Charadog y meudwy, ymgyrch Llywelyn ab Iorwerth yn 1220 a glaniad Harri Tudur ym Mill Bay yn 1485; a Daugleddau, y wlad rhwng y ddwy afon Cleddau, gyda Llanhuadain yr esgobion, Castell Gwis, Marchogion Sant Ioan yn Slebets a Phictwn.",
+     "place-cantref-pebidiog.html"),
     ("2026-12-22", "Three Cantrefi of Ceredigion and Dyfed", "Tri Chantref yng Ngheredigion a Dyfed",
      "Three more full pages for the Cantrefi of Wales, in English and Cymraeg: Uwch Aeron, the heart of Ceredigion, with Llanddewi Brefi, Ystrad Meurig and Strata Florida, where the princes of Wales swore fealty to Dafydd ap Llywelyn in 1238; Is Aeron, from the Aeron to the Teifi, with Cardigan castle and the Lord Rhys’s eisteddfod of 1176, the victory of Crug Mawr and Saint Carannog’s Llangrannog; and Cemais in Dyfed, with Preseli and its bluestones, Pentre Ifan, Saint Brynach’s Nevern and St Dogmaels.",
      "Tair tudalen lawn arall i Gantrefi Cymru, yn Saesneg a Chymraeg: Uwch Aeron, calon Ceredigion, gyda Llanddewi Brefi, Ystrad Meurig ac Ystrad Fflur, lle tyngodd tywysogion Cymru ffyddlondeb i Ddafydd ap Llywelyn yn 1238; Is Aeron, o Aeron hyd Deifi, gyda chastell Aberteifi ac eisteddfod yr Arglwydd Rhys yn 1176, buddugoliaeth Crug Mawr a Llangrannog Sant Carannog; a Chemais yn Nyfed, gyda Phreseli a’i cherrig gleision, Pentre Ifan, Nanhyfer Sant Brynach a Llandudoch.",
@@ -3977,6 +3989,7 @@ GROUPS = {
     "place-nevern-castle.html": ['places/nevern-castle', 'places/painscastle-castle', 'places/pencoed-castle'],
     "2026-12-15|person-saints-of-anglesey.html": ['people/saints-of-anglesey', 'people/saints-of-ceredigion', 'people/saints-of-gower-and-glamorgan'],
     '2026-12-14|person-thomas-parry.html': ['people/thomas-jones-ch', 'people/thomas-parry', 'people/r-t-jenkins', 'people/percy-thomas', 'places/canovium-roman-fort', 'places/nidum-roman-fort', 'places/caersws-roman-fort'],
+    "2026-12-23|place-cantref-pebidiog.html": ['places/cantref-pebidiog', 'places/cantref-rhos-dyfed', 'places/cantref-daugleddau'],
     "2026-12-22|place-cantref-is-aeron.html": ['places/cantref-uwch-aeron', 'places/cantref-is-aeron', 'places/cantref-cemais-dyfed'],
     "2026-12-22|place-cantref-powys-fadog.html": ['places/cantref-powys-fadog', 'places/cantref-powys-wenwynwyn', 'places/cantref-penweddig'],
     "2026-12-17|place-cantref-maelienydd.html": ['places/cantref-elfael', 'places/cantref-maelienydd', 'places/cantref-gwerthrynion-ceri'],
