@@ -53,7 +53,6 @@ CITES["p3-geo-vortimer"] = dict(short=("Geoffrey of Monmouth", "Sieffre o Fynwy"
 ADD["gwerthefyr-fendigaid"] = dict(en=[
     "## The siege of Thanet",
     "Geoffrey of Monmouth tells the war in his own way. When the Saxons fled to their ships and took refuge in the Isle of Thanet, Gwerthefyr did not let them rest. He shut them in and attacked them from his own ships day after day, until they could hold out no longer and begged leave to go home. They sailed back to Germany, and Britain was free of them.[[cite:p3-geo-vortimer]]",
-    "Then he turned to his people. He gave back their lands and goods to those who had been robbed, treated them with affection and honour, and, as Saint Garmon asked, mended their churches.[[cite:p3-geo-vortimer]]",
     "## A king’s farewell",
     "When he knew that he was dying, Gwerthefyr called all his soldiers to him. He shared among them his gold and silver and all the treasure his forefathers had gathered, and comforted those who stood weeping round him, telling them that the road he was about to take was the road of all flesh.[[cite:p3-geo-vortimer]]",
     "To the young warriors who had fought at his side in every battle he gave a last command: to fight for their country and to defend it against every enemy.[[cite:p3-geo-vortimer]] He asked to be laid on a pyramid of bronze in the harbour where the Saxons used to land, so that the sight of him would turn their ships away. Geoffrey cried out at ‘the passing great hardihood of the man’, who wished to be feared in death by those who had feared him in life. The Britons laid him instead in the city of Trinovantum, London.[[cite:p3-geo-vortimer]]",
@@ -62,7 +61,6 @@ ADD["gwerthefyr-fendigaid"] = dict(en=[
 ], cy=[
     "## Gwarchae Thanet",
     "Mae Sieffre o Fynwy yn adrodd y rhyfel yn ei ffordd ei hun. Pan ffodd y Saeson i’w llongau a llochesu yn ynys Thanet, ni roddodd Gwerthefyr lonydd iddynt. Caeodd hwy i mewn ac ymosod arnynt o’i longau ei hun ddydd ar ôl dydd, nes na allent ddal dim mwy ac erfyn am gael mynd adref. Hwyliasant yn ôl i’r Almaen, ac roedd Prydain yn rhydd ohonynt.[[cite:p3-geo-vortimer]]",
-    "Yna trodd at ei bobl. Rhoddodd eu tiroedd a’u heiddo yn ôl i’r rhai a ysbeiliwyd, eu trin â chariad ac anrhydedd, ac, fel y gofynnodd Sant Garmon, atgyweirio eu heglwysi.[[cite:p3-geo-vortimer]]",
     "## Ffarwél brenin",
     "Pan wyddai ei fod yn marw, galwodd Gwerthefyr ei filwyr i gyd ato. Rhannodd rhyngddynt ei aur a’i arian a’r holl drysor a gasglodd ei hynafiaid, a chysuro’r rhai a safai’n wylo o’i gwmpas, gan ddweud mai’r ffordd yr oedd ar fin ei cherdded oedd ffordd pob cnawd.[[cite:p3-geo-vortimer]]",
     "I’r rhyfelwyr ifanc a ymladdodd wrth ei ochr ym mhob brwydr rhoddodd orchymyn olaf: ymladd dros eu gwlad a’i hamddiffyn rhag pob gelyn.[[cite:p3-geo-vortimer]] Gofynnodd am gael ei osod ar byramid pres yn yr harbwr lle glaniai’r Saeson, fel y byddai’r olwg arno’n troi eu llongau ymaith. Rhyfeddodd Sieffre at ddewrder mawr y gŵr, a fynnai gael ei ofni wedi marw gan y rhai a’i hofnai yn ei fywyd. Claddodd y Brythoniaid ef yn hytrach yn ninas Trinovantum, Llundain.[[cite:p3-geo-vortimer]]",

@@ -72,7 +72,7 @@ ADD["person:gareth-edwards"] = dict(
         "They finished together too. On 18 March 1978 at Cardiff, Wales beat France 16–7 to win the Grand Slam, with Phil, the captain, scoring two tries. It was the last Wales match for both men, and Gareth left the field with 53 caps in a row and a Welsh record of twenty tries.[[cite:otd-1978-slam,g59-bbc-pbennett-obit]]",
         "## The Footballer of Colbren Rovers",
         "Gareth never quite let go of the round-ball game. As a boy he once scored seven goals in a game for Colbren Rovers, the Neath League side of Gwaun-Cae-Gurwen, and the Swans had all but signed him on a professional contract as a schoolboy before he chose the scholarship to Millfield.[[cite:g16-swans-edwards]]",
-        "In 1978, the year he finished with rugby, he signed for Swansea under John Toshack and turned out regularly in reserve games and testimonials, among them one for Liverpool’s Chris Lawler at Anfield, where he scored a penalty.[[cite:g16-swans-edwards]] When he was knighted in 2015 the Swans presented him to the crowd at the Liberty Stadium, the miner’s son from Y Waun honoured by the club that had wanted him first.[[cite:g16-swans-edwards]]",
+        "In 1978, the year he finished with rugby, he signed for Swansea under John Toshack and turned out regularly in reserve games and testimonials, among them one for Liverpool’s Chris Lawler at Anfield, where he scored a penalty.[[cite:g16-swans-edwards]] When he was knighted in 2015 the Swans presented him to the crowd at the Liberty Stadium, the miner’s son from Gwaun-Cae-Gurwen honoured by the club that had wanted him first.[[cite:g16-swans-edwards]]",
     ],
     cy=[
         "## Gareth a Barry",

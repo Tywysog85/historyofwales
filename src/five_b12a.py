@@ -345,7 +345,7 @@ ADD["person:gofan"] = dict(
         "The healing did not come only from the well. A deposit of red clay lay in an angle of the cliff, made as the "
         "rock slowly broke down. Lame and blind pilgrims were carried by their friends down the steps cut by the holy "
         "man, anointed with a poultice of the moist clay, and left there for several hours in the summer sun.[[cite:f12a-lbs-govan2]]",
-        "Samuel Lewis, visiting a few years later, saw the same holy places: the steps cut roughly in the rock, the "
+        "Samuel Lewis, writing in 1849, described the same holy places: the steps cut roughly in the rock, the "
         "little chapel about twenty feet by twelve with its altar of a rough stone slab, and a door from it into a "
         "small cell cut in the rock in the shape of a human body, said to have been the saint’s own "
         "retreat.[[cite:f12a-lewis-bosherston]]",
@@ -387,7 +387,7 @@ ADD["person:gofan"] = dict(
         "wrth i’r graig ddadfeilio’n araf. Câi pererinion cloff a dall eu cario gan eu ffrindiau i lawr y grisiau a "
         "dorrodd y gŵr sanctaidd, eu heneinio â phowltis o’r clai llaith, a’u gadael yno am oriau yn haul yr "
         "haf.[[cite:f12a-lbs-govan2]]",
-        "Gwelodd Samuel Lewis, a ymwelodd ychydig flynyddoedd wedyn, yr un lleoedd sanctaidd: y grisiau wedi’u torri’n "
+        "Disgrifiodd Samuel Lewis, yn ysgrifennu yn 1849, yr un lleoedd sanctaidd: y grisiau wedi’u torri’n "
         "arw yn y graig, y capel bach tua ugain troedfedd wrth ddeuddeg a’i allor o lechfaen garw, a drws ohono i gell "
         "fach wedi’i thorri yn y graig ar lun corff dyn, y dywedid mai encilfa’r sant ei hun "
         "ydoedd.[[cite:f12a-lewis-bosherston]]",
