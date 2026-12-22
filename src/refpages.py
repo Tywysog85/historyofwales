@@ -133,9 +133,19 @@ def crumbs(here_en=None, here_cy=None):
 FILTER_JS = r"""<script>(function(){var box=document.querySelector("[data-ref-filter]");if(!box)return;
 var items=[].slice.call(document.querySelectorAll("[data-ref-item]")),groups=[].slice.call(document.querySelectorAll("[data-ref-group]")),
 none=document.querySelector("[data-ref-none]"),norm=function(s){return s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/[’']/g,"")};
+/* the letter, topic and county links and the map dots that lead to an entry; while a search hides that entry they are dimmed and
+   switched off, and they come back when the search is cleared (outside review, Ifan 22 Dec 2026) */
+var navs=[].slice.call(document.querySelectorAll('.ref-letters a[href*="#"],.ref-jump a[href*="#"],.tw-map a.tw-dot[href*="#"],.tw-map a[data-for]'));
+function tgt(a){var h=a.getAttribute("href")||"",id=a.getAttribute("data-for")||decodeURIComponent(h.slice(h.indexOf("#")+1));return document.getElementById(id)}
+function shown(x){return x&&!x.hidden&&!x.classList.contains("bt-off")&&!(x.closest("[data-ref-group]")||{}).hidden}
 items.forEach(function(x){x._t=norm(x.textContent)});
-box.addEventListener("input",function(){var q=norm(box.value.trim()),n=0;items.forEach(function(x){var on=!q||x._t.indexOf(q)>=0;x.hidden=!on;if(on)n++});
-groups.forEach(function(gr){gr.hidden=!gr.querySelector("[data-ref-item]:not([hidden])")});if(none)none.hidden=n>0});
+function apply(){var q=norm(box.value.trim()),n=0;items.forEach(function(x){var on=!q||x._t.indexOf(q)>=0;x.hidden=!on;if(on&&!x.classList.contains("bt-off"))n++});
+groups.forEach(function(gr){gr.hidden=!gr.querySelector("[data-ref-item]:not([hidden]):not(.bt-off)")&&!!gr.querySelector("[data-ref-item]")});if(none)none.hidden=n>0;
+navs.forEach(function(a){var off=!shown(tgt(a));a.classList.toggle("ref-off",off);if(off){a.setAttribute("aria-disabled","true");a.setAttribute("tabindex","-1")}else{a.removeAttribute("aria-disabled");a.removeAttribute("tabindex")}});
+document.dispatchEvent(new CustomEvent("hc-ref-filtered"))}
+window.HCrefFilter=apply;box.addEventListener("input",apply);
+navs.forEach(function(a){a.addEventListener("click",function(e){if(a.classList.contains("ref-off"))e.preventDefault()})});
+var clr=document.querySelector("[data-ref-clear]");if(clr)clr.addEventListener("click",function(){box.value="";var all=document.querySelector('.bt-chips button[data-vs=""]');if(all)all.click();apply();box.focus()});
 function op(){if(!location.hash)return;var t=document.getElementById(location.hash.slice(1));if(t&&t.tagName==="DETAILS")t.open=true}op();addEventListener("hashchange",op)})();</script>
 """
 
@@ -158,6 +168,7 @@ REF_CSS = """
 .ref-see a{font:500 .8rem var(--f-body);border:1px solid var(--line);border-radius:999px;padding:.25rem .75rem;text-decoration:none;color:var(--muted)}
 .ref-see a:hover{border-color:var(--gold,#e8c65a);color:var(--ink)}
 .ref-none{color:var(--muted);padding:1rem 0}
+.ref-off{opacity:.3;pointer-events:none}
 .ref-desk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1rem}
 .ref-desk a{display:grid;gap:.4rem;align-content:start;background:var(--slate);border:1px solid var(--edge);border-left:3px solid var(--c,var(--gold,#e8c65a));border-radius:12px;padding:1.1rem 1.2rem 1.2rem;text-decoration:none;color:var(--ink);transition:border-color .2s,transform .2s}
 .ref-desk a:hover{transform:translateY(-2px);border-color:var(--gold,#e8c65a)}
@@ -288,7 +299,13 @@ def questions_page(have):
                      main, era="today", ld=ld, active="reference.html", track="page:questions", extra=FILTER_JS + OPEN_JS)
 
 
-OPEN_JS = r"""<script>(function(){var b=document.querySelector("[data-ref-open]");if(!b)return;b.addEventListener("click",function(){var d=[].slice.call(document.querySelectorAll("details.ref-q")),o=d.some(function(x){return !x.open});d.forEach(function(x){x.open=o})})})();</script>
+OPEN_JS = r"""<script>(function(){var b=document.querySelector("[data-ref-open]");if(!b)return;
+/* only the questions on show after a search; the button reads Close all once they are all open (outside review, Ifan 22 Dec 2026) */
+var cy=document.documentElement.classList.contains("cy"),all=[].slice.call(document.querySelectorAll("details.ref-q"));
+function vis(){return all.filter(function(x){return !x.hidden&&!(x.closest("[data-ref-group]")||{}).hidden})}
+function label(){var v=vis(),o=v.length&&v.every(function(x){return x.open});b.textContent=o?(cy?"Cau’r cyfan":"Close all"):(cy?"Agor y cyfan":"Open all");b.setAttribute("aria-expanded",o?"true":"false")}
+b.addEventListener("click",function(){var v=vis(),o=v.some(function(x){return !x.open});v.forEach(function(x){x.open=o});label()});
+all.forEach(function(x){x.addEventListener("toggle",label)});document.addEventListener("hc-ref-filtered",label);label()})();</script>
 """
 
 
@@ -449,7 +466,7 @@ def battles_map(rows):
         if not b["geo"]:
             continue
         x, y = wales_xy(*b["geo"])
-        dots += (f'<a href="{BP.href(b["id"])}" class="bt-dot bt-{b["win"]}" data-vs="{" ".join(b["vs"])}" aria-label="{e(b["en"])}, {e(b["dEn"])}‖{e(b["cy"])}, {e(b["dCy"])}"><g transform="translate({x:.1f} {y:.1f})"><circle class="h" r="14"/>'
+        dots += (f'<a href="{BP.href(b["id"])}" class="bt-dot bt-{b["win"]}" data-for="b-{b["id"]}" data-vs="{" ".join(b["vs"])}" aria-label="{e(b["en"])}, {e(b["dEn"])}‖{e(b["cy"])}, {e(b["dCy"])}"><g transform="translate({x:.1f} {y:.1f})"><circle class="h" r="14"/>'
                  f'<path class="d" d="M-6 -6L6 6M6 -6L-6 6"/></g><title data-cy="{e(b["cy"])} · {e(b["dCy"])}">{e(b["en"])} · {e(b["dEn"])}</title></a>')
     return (f'<svg class="tw-map bt-map" viewBox="-20 -20 640 711" role="group" aria-label="Map of the battles of Wales‖Map o frwydrau Cymru">'
             f'<path class="land" d="{g["geo"]["outline"]}"/>{dots}</svg>')
@@ -481,7 +498,7 @@ def battles_page(have):
                            f'<input class="ref-filter" type="search" data-ref-filter placeholder="Find a battle, a leader or a year…‖Chwilio am frwydr, arweinydd neu flwyddyn…" aria-label="Filter the battles‖Hidlo’r brwydrau" autocomplete="off">'
                            f'<p style="margin-top:1rem"><a class="btn" href="castles.html">{bi("The castles map", "Map y cestyll")} →</a> <a class="btn" href="story-longbow.html">{bi("The Welsh longbow", "Y bwa hir Cymreig")} →</a></p></div></div>'
                            f'<h2 class="bt-h">{bi("Who the battles were against", "Yn erbyn pwy y bu’r brwydrau")}</h2><nav class="bt-chips" aria-label="Who the battles were against‖Yn erbyn pwy">{chips}</nav>'
-                           f'<div class="bt-list" data-ref-group>{cards}</div><p class="ref-none" data-ref-none hidden>{bi("No battle matches that.", "Does dim brwydr yn cyfateb.")}</p>', top=True))
+                           f'<div class="bt-list" data-ref-group>{cards}</div><p class="ref-none" data-ref-none hidden role="status">{bi("No battle matches both the search and the side chosen.", "Does dim brwydr yn cyfateb i’r chwilio a’r ochr a ddewiswyd.")} <button type="button" class="btn" data-ref-clear>{bi("Clear all filters", "Clirio pob hidlydd")}</button></p>', top=True))
     return g["page"]("battles.html", "Battles of Wales: a map and list · History of Wales",
                      f"{n} battles of Welsh history on a map, and who each was against: Romans, Saxons, Vikings, Normans, English kings and more. Catraeth, Crug Mawr, Crogen, Cymerau, Cilmeri, Mynydd Hyddgen, Bryn Glas, Bosworth, Fishguard and the Merthyr and Newport risings.",
                      main, era="medieval", ld=ld_article("Battles of Wales", "The battles of Welsh history on a map"), active="reference.html", track="page:battles", extra=FILTER_JS + VS_JS)
@@ -515,7 +532,10 @@ VS_JS = r"""<script>(function(){var bs=[].slice.call(document.querySelectorAll("
 var cards=[].slice.call(document.querySelectorAll(".bt-card")),dots=[].slice.call(document.querySelectorAll(".bt-dot"));
 function has(x,v){return !v||(" "+x.getAttribute("data-vs")+" ").indexOf(" "+v+" ")>=0}
 bs.forEach(function(b){b.addEventListener("click",function(){var v=b.getAttribute("data-vs");bs.forEach(function(o){o.setAttribute("aria-pressed",o===b?"true":"false")});
-cards.forEach(function(c){c.classList.toggle("bt-off",!has(c,v))});dots.forEach(function(d){d.classList.toggle("bt-dim",!has(d,v))})})})})();</script>
+cards.forEach(function(c){c.classList.toggle("bt-off",!has(c,v))});if(window.HCrefFilter)HCrefFilter()})});
+/* the map shows only the battles in the list below: the "Against" button and the search together (outside review, Ifan 22 Dec 2026) */
+function dotsSync(){dots.forEach(function(d){var c=document.getElementById(d.getAttribute("data-for"));d.classList.toggle("bt-dim",!!c&&(c.hidden||c.classList.contains("bt-off")))})}
+document.addEventListener("hc-ref-filtered",dotsSync)})();</script>
 """
 
 

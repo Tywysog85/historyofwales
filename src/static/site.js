@@ -166,7 +166,7 @@ window.HCfoldOnPhones = function (els, query) {
   /* it is a link to Browse everything for phones without scripts: Space opens it like a button */
   if (tbm) tbm.addEventListener("keydown", function (e) { if (e.key === " ") { e.preventDefault(); setMenu(menu.hidden, tbm); } });
   d.addEventListener("keydown", function (e) {
-    if (e.key !== "Tab" || !menu || menu.hidden) return;
+    if (e.key !== "Tab" || !menu || menu.hidden || searchOnTop()) return;
     var a = trapList(); if (!a.length) return;
     var i = a.indexOf(d.activeElement), n = e.shiftKey ? i - 1 : i + 1;
     if (i < 0) n = e.shiftKey ? a.length - 1 : 0;
@@ -178,7 +178,9 @@ window.HCfoldOnPhones = function (els, query) {
     window.HCfoldOnPhones($$("details.menu-group", menu), "(max-width: 760px)");
   }
   if (menu) menu.addEventListener("click", function (e) { if (e.target.closest("a")) setMenu(false); });
-  d.addEventListener("keydown", function (e) { if (e.key === "Escape" && menu && !menu.hidden) { var o = opener || mb; setMenu(false); o.focus(); } });
+  /* Search opened over the Menu ("/" pressed) is on top: it keeps Tab and Escape until it closes, then the Menu has them again (outside review, Ifan 22 Dec 2026) */
+  var searchOnTop = function () { var x = d.querySelector(".sx"); return !!(x && !x.hidden); };
+  d.addEventListener("keydown", function (e) { if (e.key === "Escape" && menu && !menu.hidden && !e.defaultPrevented && !searchOnTop()) { var o = opener || mb; setMenu(false); o.focus(); } });
 
   /* "Spotted a mistake?": the email names the address the reader is really on, with its language, filters or planned day */
   d.addEventListener("click", function (e) {
@@ -346,7 +348,8 @@ window.HCfoldOnPhones = function (els, query) {
     var b = e.target.closest("[data-share]");
     if (!b) { if (pop && !e.target.closest(".share-pop")) close(); return; }
     var can = d.querySelector('link[rel="canonical"]'), url = can ? can.href : location.href.split("#")[0];
-    var title = d.title.replace(/ · History of Wales$/, ""), text = b.dataset.shareText || title + " · History of Wales";
+    /* the page's own title once, with the site's name in the page's language: Welsh titles end "· Hanes Cymru" already (outside review, Ifan 22 Dec 2026) */
+    var cyPage = d.documentElement.classList.contains("cy"), title = d.title.replace(/ · (History of Wales|Hanes Cymru)$/, ""), text = b.dataset.shareText || title + (cyPage ? " · Hanes Cymru" : " · History of Wales");
     /* a share sheet that fails (not one the reader closed) falls back to the menu below, with its Copy button (site check 27 Nov 2026) */
     if (navigator.share && !noShare) { navigator.share(b.dataset.shareText ? { title: title, text: text, url: url } : { title: text, url: url }).catch(function (er) { if (er && er.name === "AbortError") return; noShare = true; b.click(); }); return; }
     if (pop) { close(); return; }

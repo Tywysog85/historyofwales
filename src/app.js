@@ -1296,8 +1296,15 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     $("#place-card").hidden = m === "kg"; $("#kg-card").hidden = m !== "kg";
     if (m === "kg") renderKg();
   }
-  $("#mode-sites").onclick = function () { setMode("sites"); };
-  $("#mode-kg").onclick = function () { setMode("kg"); };
+  /* the address says which map is on show, so a refresh, a copied link or the EN / CY switch opens the same one (outside review, Ifan 22 Dec 2026) */
+  function modeUrl(m) {
+    if (!HAS_MAP || !history.replaceState) return;
+    var h = m === "kg" ? (lang === "cy" ? "#teyrnasoedd" : "#kingdoms") : (sel ? "#lle-" + sel : "");
+    if (location.hash === h) return;
+    try { history.replaceState(history.state, "", location.pathname + location.search + h); } catch (e) {}
+  }
+  $("#mode-sites").onclick = function () { setMode("sites"); modeUrl("sites"); };
+  $("#mode-kg").onclick = function () { setMode("kg"); modeUrl("kg"); };
 
   /* ---------- People ---------- */
   var P_PAGE = !!(document.getElementById("people-grid") && document.getElementById("people-grid").dataset.all);  /* people.html: show everyone */
@@ -1314,16 +1321,24 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     qi.value = pQ; qi.placeholder = T("Part of a name, like Llywelyn or Gwen", "Rhan o enw, fel Llywelyn neu Gwen");
     qi.addEventListener("input", function () {
       pQ = qi.value; renderPeople();
-      try { var u = new URL(location.href); if (pQ.trim()) u.searchParams.set("q", pQ.trim()); else u.searchParams.delete("q"); history.replaceState(history.state, "", u.pathname + u.search + u.hash); } catch (e) {}
     });
   })();
+  /* The address keeps the name, the age and the field together (?q=, ?era=, ?field=), so a copied link, the way back from a
+     biography and the EN / CY switch all keep every choice; a choice set back to "every" leaves the address (outside review, Ifan 22 Dec 2026) */
+  function peopleUrl() {
+    try {
+      var u = new URL(location.href), set = function (k, v) { if (v) u.searchParams.set(k, v); else u.searchParams.delete(k); };
+      set("q", pQ.trim()); set("era", pEra !== "all" ? pEra : ""); set("field", pField !== "all" ? pField : "");
+      var to = u.pathname + u.search + u.hash; if (to !== location.pathname + location.search + location.hash) history.replaceState(history.state, "", to);
+    } catch (e) {}
+  }
   function fieldOk(p) { return pField === "all" || (pField === "first" ? !!(D.PFIRST || {})[p[0]] : ((D.PFIELD || {})[p[0]] === pField || ((D.PEXTRA || {})[p[0]] || []).indexOf(pField) >= 0)); }
   function fieldChips() {
     var el = $("#people-field"); if (!el || !D.PFIELDS) return;
     var fc = {}, nf = 0; PEOPLE.forEach(function (p) { if (pEra !== "all" && p[1] !== pEra) return; var f = D.PFIELD[p[0]]; fc[f] = (fc[f] || 0) + 1; ((D.PEXTRA || {})[p[0]] || []).forEach(function (x) { fc[x] = (fc[x] || 0) + 1; }); if (D.PFIRST[p[0]]) nf++; });
     el.innerHTML = '<button type="button" class="chip" data-v="all" aria-pressed="' + (pField === "all") + '">' + T("Every field", "Pob maes") + "</button>" +
       '<button type="button" class="chip star" data-v="first" aria-pressed="' + (pField === "first") + '">★ ' + T("Firsts", "Y cyntaf") + ' <span style="opacity:.7">' + nf + "</span></button>" +
-      D.PFIELDS.filter(function (f) { return fc[f[0]]; }).map(function (f) { return '<button type="button" class="chip" data-v="' + f[0] + '" aria-pressed="' + (pField === f[0]) + '">' + esc(T(f[1], f[2])) + ' <span style="opacity:.7">' + fc[f[0]] + "</span></button>"; }).join("");
+      D.PFIELDS.filter(function (f) { return fc[f[0]] || f[0] === pField; }).map(function (f) { return '<button type="button" class="chip" data-v="' + f[0] + '" aria-pressed="' + (pField === f[0]) + '">' + esc(T(f[1], f[2])) + ' <span style="opacity:.7">' + (fc[f[0]] || 0) + "</span></button>"; }).join("");
     el.onclick = function (ev) { var b = ev.target.closest(".chip"); if (b) { pField = b.dataset.v; renderPeople(); } };
   }
   function initials(n) { var w = n.replace(/\b(ap|ab|ferch|the|of|yr|y)\b/gi, " ").trim().split(/\s+/); return (w[0].charAt(0) + (w.length > 1 ? w[w.length - 1].charAt(0) : "")).toUpperCase(); }
@@ -1340,7 +1355,14 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     var more = $("#people-more"), left = total - list.length;
     if (P_PAGE) { more.hidden = !paged; more.textContent = T("Show " + Math.min(pStep, left) + " more (" + left + " still to see)", "Dangos " + Math.min(pStep, left) + " arall (" + left + " ar ôl)"); }
     else { more.hidden = pEra !== "all" || pField !== "all"; more.textContent = pAll ? T("Show fewer", "Dangos llai") : T("Show all " + PEOPLE.length + " people", "Dangos pob un o’r " + PEOPLE.length); }
-    if (!list.length && pQ.trim()) { $("#people-grid").innerHTML = '<p class="muted">' + esc(T("No one here matches “" + pQ.trim() + "”. Try fewer letters, or choose Every age and Every field.", "Does neb yma’n cyfateb i “" + pQ.trim() + "”. Rhowch gynnig ar lai o lythrennau, neu dewiswch Pob oes a Pob maes.")) + "</p>"; return; }
+    peopleUrl();
+    if (!list.length) {
+      var why = pQ.trim() ? T("No one here matches “" + pQ.trim() + "”. Try fewer letters, or choose Every age and Every field.", "Does neb yma’n cyfateb i “" + pQ.trim() + "”. Rhowch gynnig ar lai o lythrennau, neu dewiswch Pob oes a Pob maes.")
+        : T("No one in this age matches the field you chose.", "Does neb o’r oes hon yn y maes a ddewisoch.");
+      $("#people-grid").innerHTML = '<p class="muted" role="status">' + esc(why) + ' <button type="button" class="btn" data-pclear>' + T("Clear filters", "Clirio’r hidlwyr") + "</button></p>";
+      $("#people-grid [data-pclear]").onclick = function () { pEra = "all"; pField = "all"; pQ = ""; var qi = document.getElementById("people-q"); if (qi) qi.value = ""; renderPeople(); if (qi) qi.focus(); };
+      return;
+    }
     $("#people-grid").innerHTML = list.map(function (p) {
       var name = T(p[3], p[4]), other = lang === "en" ? p[4] : p[3], link = "person-" + p[0] + ".html", ph = D.PPH[p[0]];
       return '<article class="plaque wl-card" data-era="' + p[1] + '"><div class="top-row"><span class="ava" aria-hidden="true">' + initials(p[3]) + (ph ? '<img src="' + ph + '" alt="" width="96" height="96" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">' : "") + '</span><div><span class="dates">' + esc(T(p[2], (D.PDCY || {})[p[0]] || p[2])) + "</span><h3>" + esc(name) + '</h3></div></div><span class="epi">' + esc(T(p[5], p[6])) + (other !== name ? " · " + esc(other) : "") + "</span>" + ((D.PFIRST || {})[p[0]] ? '<span class="first-tag">★ ' + esc(T(D.PFIRST[p[0]][1], D.PFIRST[p[0]][2])) + "</span>" : "") + eviTag((D.PEVK || {})[p[0]] || "r", D.PSRC && D.PSRC[p[0]]) + "<p>" + esc(T(p[7], p[8])) + '</p><a class="wl" href="' + link + '">' + esc(name) + "</a></article>";
