@@ -645,7 +645,7 @@ cy/digwyddiadau/the-equals-sign	5617	31	0	0	3	347	15	1
 cy/digwyddiadau/the-evacuees-arrive	2968	26	0	0	3	122	15	1
 cy/digwyddiadau/the-faith-of-christ-reaches-britain	3158	23	1	0	2	122	12	1
 cy/digwyddiadau/the-family-at-trefeca	5059	36	0	0	4	222	13	1
-cy/digwyddiadau/the-fed	3701	25	0	0	5	209	11	1
+cy/digwyddiadau/the-fed	7030	27	0	0	5	432	11	1
 cy/digwyddiadau/the-ffestiniog-railway-carries-passengers	7735	27	0	0	3	476	13	1
 cy/digwyddiadau/the-ffestiniog-railway-opens	6588	31	0	0	2	326	14	1
 cy/digwyddiadau/the-first-assembly-election	7486	32	0	0	3	457	13	1
@@ -1156,7 +1156,7 @@ cy/lleoedd/aberdulais-tin-works	4076	22	1	0	6	263	9	1
 cy/lleoedd/aberdyfi-castle	8222	26	0	0	10	454	9	1
 cy/lleoedd/aberedw-castle	5395	22	0	0	9	316	9	1
 cy/lleoedd/aberfan	6876	33	0	0	7	423	14	1
-cy/lleoedd/aberffraw	6692	40	1	0	7	237	27	1
+cy/lleoedd/aberffraw	9173	42	2	0	7	417	27	1
 cy/lleoedd/abergavenny-academy	6964	24	1	0	4	384	9	1
 cy/lleoedd/abergavenny-castle	7311	30	0	0	10	421	10	1
 cy/lleoedd/aberlleiniog-castle	8447	26	0	0	7	427	10	1
@@ -1455,7 +1455,7 @@ cy/lleoedd/lligwy-burial-chamber	4135	22	0	0	6	224	9	1
 cy/lleoedd/llys-gwenllian	6069	29	0	0	10	355	9	1
 cy/lleoedd/llys-nefyn	5236	26	0	0	10	234	9	1
 cy/lleoedd/llys-y-fran	5498	32	0	0	7	418	8	1
-cy/lleoedd/llysrhosyr	4296	28	0	0	10	211	8	1
+cy/lleoedd/llysrhosyr	7624	28	0	0	10	452	8	1
 cy/lleoedd/llywernog	5913	31	0	0	4	250	11	1
 cy/lleoedd/loughor-castle	3801	25	0	0	10	208	9	1
 cy/lleoedd/machynlleth	6235	40	0	0	9	285	13	1
@@ -2362,7 +2362,7 @@ cy/pobl/clydno-eidyn	4865	31	0	0	4	144	46	1
 cy/pobl/clydog	3218	17	1	0	1	104	13	1
 cy/pobl/clydwyn	3140	19	2	0	1	149	11	1
 cy/pobl/coel-hen	6505	42	0	0	5	218	56	1
-cy/pobl/colin-jackson	4053	23	0	0	1	200	29	1
+cy/pobl/colin-jackson	6087	26	0	0	1	352	31	1
 cy/pobl/colin-jones	4626	26	6	0	1	390	17	1
 cy/pobl/collen	5868	25	1	0	1	228	13	1
 cy/pobl/constantine-the-great	6493	37	0	0	7	256	18	1
@@ -2419,7 +2419,7 @@ cy/pobl/dafydd-llwyd-mathafarn	7551	23	0	0	7	330	16	1
 cy/pobl/dafydd-nanmor	5326	25	1	0	7	221	18	1
 cy/pobl/dafydd-wigley	3947	21	0	0	1	270	17	1
 cy/pobl/dai-rees	3364	22	0	0	1	131	18	1
-cy/pobl/daniel-james-gwyrosydd	3899	22	0	0	1	221	17	1
+cy/pobl/daniel-james-gwyrosydd	7076	24	1	0	1	441	17	1
 cy/pobl/daniel-owen	3242	23	0	0	1	132	26	1
 cy/pobl/daniel-rowland	4878	27	0	0	4	213	21	1
 cy/pobl/dannie-abse	3401	22	0	0	1	180	16	1
@@ -2482,7 +2482,7 @@ cy/pobl/egwad	3312	18	0	0	1	167	9	1
 cy/pobl/eigen	3636	16	2	0	1	171	9	1
 cy/pobl/eigion	2871	14	1	0	1	102	13	1
 cy/pobl/eigr	5387	31	0	0	5	143	70	1
-cy/pobl/eileen-beasley	3857	23	1	0	1	197	16	1
+cy/pobl/eileen-beasley	7526	23	1	0	1	499	16	1
 cy/pobl/eilian	3651	18	0	0	7	120	16	1
 cy/pobl/einion-frenin	6533	36	2	0	1	229	17	1
 cy/pobl/elaeth	2982	15	3	0	1	99	13	1
@@ -2753,7 +2753,7 @@ cy/pobl/lady-charlotte-guest	7131	48	0	0	5	153	87	1
 cy/pobl/lady-llanover	6549	32	0	0	4	309	29	1
 cy/pobl/lady-rhondda	3575	23	0	0	1	140	25	1
 cy/pobl/laura-ashley	3481	19	0	0	1	184	16	1
-cy/pobl/lauren-price	6742	28	0	0	1	518	31	1
+cy/pobl/lauren-price	8313	24	0	0	1	602	31	1
 cy/pobl/lee-selby	4148	27	2	0	1	233	16	1
 cy/pobl/leoline-jenkins	4530	21	0	0	4	184	16	1
 cy/pobl/lewis-edwards	5183	22	0	0	3	252	16	1
@@ -2935,7 +2935,7 @@ cy/pobl/r-williams-parry	2873	22	0	0	1	101	15	1
 cy/pobl/rachel-barrett	2974	19	1	0	1	112	15	1
 cy/pobl/rachel-jenkins	7705	25	0	0	2	485	17	1
 cy/pobl/ralph-steadman	6428	22	0	0	1	479	13	1
-cy/pobl/ray-gravell	4024	22	0	0	1	271	18	1
+cy/pobl/ray-gravell	7645	24	0	0	1	483	19	1
 cy/pobl/ray-milland	5747	36	0	0	1	331	26	1
 cy/pobl/ray-reardon	6303	23	0	0	1	357	25	1
 cy/pobl/raymond-williams	3127	21	0	0	1	146	16	1
@@ -2976,7 +2976,7 @@ cy/pobl/richey-edwards	4159	22	0	0	1	229	16	1
 cy/pobl/riothamus	3229	23	0	0	1	138	12	1
 cy/pobl/roald-dahl	6569	38	0	0	1	272	28	1
 cy/pobl/rob-brydon	7323	23	0	0	1	507	17	1
-cy/pobl/robbie-regan	4732	22	6	0	1	338	17	1
+cy/pobl/robbie-regan	5677	22	6	0	1	389	17	1
 cy/pobl/robert-ap-gwilym-ddu	6039	25	0	0	3	235	16	1
 cy/pobl/robert-jones-surgeon	6299	35	0	0	1	292	18	1
 cy/pobl/robert-owen	6593	29	0	0	4	358	21	1
@@ -3015,10 +3015,10 @@ cy/pobl/seiriol	4245	25	0	0	5	131	31	1
 cy/pobl/selyf	6592	26	2	0	1	223	9	1
 cy/pobl/serigi	4439	16	1	0	1	206	8	1
 cy/pobl/shakin-stevens	6070	30	1	0	1	426	16	1
-cy/pobl/shane-williams	4529	23	0	0	1	282	25	1
+cy/pobl/shane-williams	7955	24	0	0	1	517	27	1
 cy/pobl/sharon-turner	5181	32	2	0	2	205	17	1
 cy/pobl/shirley-bassey	7710	24	0	0	1	599	23	1
-cy/pobl/sian-phillips	3667	22	0	0	1	222	24	1
+cy/pobl/sian-phillips	5928	24	0	0	1	416	24	1
 cy/pobl/simon-james	2867	21	0	0	2	127	16	1
 cy/pobl/simon-weston	4385	21	0	0	1	268	16	1
 cy/pobl/sion-cent	6148	35	3	0	7	295	16	1
@@ -3839,7 +3839,7 @@ cy/trefi/nefyn	7957	27	0	0	4	400	16	1
 cy/trefi/nelson	3445	31	0	0	4	149	16	1
 cy/trefi/nevern	5727	32	0	0	4	262	16	1
 cy/trefi/new-quay	3231	26	0	0	4	155	10	1
-cy/trefi/newborough	3651	25	0	0	4	202	14	1
+cy/trefi/newborough	7502	28	0	0	4	428	14	1
 cy/trefi/newcastle-emlyn	4005	30	0	0	4	163	17	1
 cy/trefi/newport	6282	38	0	0	4	299	26	1
 cy/trefi/newport-pembrokeshire	6719	34	0	0	4	319	19	1
@@ -4587,7 +4587,7 @@ en/events/the-equals-sign	5883	31	0	0	3	347	15	1
 en/events/the-evacuees-arrive	3148	26	0	0	3	122	15	1
 en/events/the-faith-of-christ-reaches-britain	3847	23	1	0	2	122	12	1
 en/events/the-family-at-trefeca	5338	36	0	0	4	222	13	1
-en/events/the-fed	3863	25	0	0	5	209	11	1
+en/events/the-fed	7279	27	0	0	5	432	11	1
 en/events/the-ffestiniog-railway-carries-passengers	7833	27	0	0	3	476	13	1
 en/events/the-ffestiniog-railway-opens	6743	31	0	0	2	326	14	1
 en/events/the-first-assembly-election	7601	32	0	0	3	457	13	1
@@ -5762,7 +5762,7 @@ en/people/clydno-eidyn	5337	31	0	0	4	144	46	1
 en/people/clydog	3398	17	1	0	1	104	13	1
 en/people/clydwyn	3365	19	2	0	1	149	11	1
 en/people/coel-hen	7025	42	0	0	5	218	56	1
-en/people/colin-jackson	4018	23	0	0	1	200	29	1
+en/people/colin-jackson	6038	26	0	0	1	352	31	1
 en/people/colin-jones	4621	26	6	0	1	390	17	1
 en/people/collen	6123	25	1	0	1	228	13	1
 en/people/constantine-the-great	6687	37	0	0	7	256	18	1
@@ -5819,7 +5819,7 @@ en/people/dafydd-llwyd-mathafarn	8570	23	0	0	7	330	16	1
 en/people/dafydd-nanmor	5684	25	1	0	7	221	18	1
 en/people/dafydd-wigley	4028	21	0	0	1	270	17	1
 en/people/dai-rees	3377	22	0	0	1	131	18	1
-en/people/daniel-james-gwyrosydd	4144	22	0	0	1	221	17	1
+en/people/daniel-james-gwyrosydd	7512	24	1	0	1	441	17	1
 en/people/daniel-owen	3429	23	0	0	1	132	26	1
 en/people/daniel-rowland	5156	27	0	0	4	213	21	1
 en/people/dannie-abse	3416	22	0	0	1	180	16	1
@@ -5882,7 +5882,7 @@ en/people/egwad	3580	18	0	0	1	167	9	1
 en/people/eigen	3863	16	2	0	1	171	9	1
 en/people/eigion	3003	14	1	0	1	102	13	1
 en/people/eigr	5752	31	0	0	5	143	70	1
-en/people/eileen-beasley	3999	23	1	0	1	197	16	1
+en/people/eileen-beasley	7748	23	1	0	1	499	16	1
 en/people/eilian	3879	18	0	0	7	120	16	1
 en/people/einion-frenin	6962	36	2	0	1	229	17	1
 en/people/elaeth	3245	15	3	0	1	99	13	1
@@ -6153,7 +6153,7 @@ en/people/lady-charlotte-guest	7536	48	0	0	5	153	87	1
 en/people/lady-llanover	7040	32	0	0	4	309	29	1
 en/people/lady-rhondda	3751	23	0	0	1	140	25	1
 en/people/laura-ashley	3541	19	0	0	1	184	16	1
-en/people/lauren-price	6729	28	0	0	1	518	31	1
+en/people/lauren-price	8327	24	0	0	1	602	31	1
 en/people/lee-selby	4220	27	2	0	1	233	16	1
 en/people/leoline-jenkins	4965	21	0	0	4	184	16	1
 en/people/lewis-edwards	5643	22	0	0	3	252	16	1
@@ -6335,7 +6335,7 @@ en/people/r-williams-parry	3043	22	0	0	1	101	15	1
 en/people/rachel-barrett	3117	19	1	0	1	112	15	1
 en/people/rachel-jenkins	7986	25	0	0	2	485	17	1
 en/people/ralph-steadman	6642	22	0	0	1	479	13	1
-en/people/ray-gravell	3970	22	0	0	1	271	18	1
+en/people/ray-gravell	7588	24	0	0	1	483	19	1
 en/people/ray-milland	5805	36	0	0	1	331	26	1
 en/people/ray-reardon	6471	23	0	0	1	357	25	1
 en/people/raymond-williams	3242	21	0	0	1	146	16	1
@@ -6376,7 +6376,7 @@ en/people/richey-edwards	4231	22	0	0	1	229	16	1
 en/people/riothamus	3428	23	0	0	1	138	12	1
 en/people/roald-dahl	6614	38	0	0	1	272	28	1
 en/people/rob-brydon	7601	23	0	0	1	507	17	1
-en/people/robbie-regan	4794	22	6	0	1	338	17	1
+en/people/robbie-regan	5758	22	6	0	1	389	17	1
 en/people/robert-ap-gwilym-ddu	6504	25	0	0	3	235	16	1
 en/people/robert-jones-surgeon	6603	35	0	0	1	292	18	1
 en/people/robert-owen	7161	29	0	0	4	358	21	1
@@ -6415,10 +6415,10 @@ en/people/seiriol	4468	25	0	0	5	131	31	1
 en/people/selyf	7129	26	2	0	1	223	9	1
 en/people/serigi	4712	16	1	0	1	206	8	1
 en/people/shakin-stevens	6026	30	1	0	1	426	16	1
-en/people/shane-williams	4401	23	0	0	1	282	25	1
+en/people/shane-williams	7785	24	0	0	1	517	27	1
 en/people/sharon-turner	5831	32	2	0	2	205	17	1
 en/people/shirley-bassey	7928	24	0	0	1	599	23	1
-en/people/sian-phillips	3717	22	0	0	1	222	24	1
+en/people/sian-phillips	6034	24	0	0	1	416	24	1
 en/people/simon-james	2909	21	0	0	2	127	16	1
 en/people/simon-weston	4486	21	0	0	1	268	16	1
 en/people/sion-cent	6588	35	3	0	7	295	16	1
@@ -6554,7 +6554,7 @@ en/places/aberdulais-tin-works	4101	22	1	0	6	263	9	1
 en/places/aberdyfi-castle	9074	26	0	0	10	454	9	1
 en/places/aberedw-castle	5727	22	0	0	9	316	9	1
 en/places/aberfan	7063	33	0	0	7	423	14	1
-en/places/aberffraw	7308	40	1	0	7	237	27	1
+en/places/aberffraw	9970	42	2	0	7	417	27	1
 en/places/abergavenny-academy	7155	24	1	0	4	384	9	1
 en/places/abergavenny-castle	7769	30	0	0	10	421	10	1
 en/places/aberlleiniog-castle	9031	26	0	0	7	427	10	1
@@ -6853,7 +6853,7 @@ en/places/lligwy-burial-chamber	4231	22	0	0	6	224	9	1
 en/places/llys-gwenllian	6555	29	0	0	10	355	9	1
 en/places/llys-nefyn	5565	26	0	0	10	234	9	1
 en/places/llys-y-fran	5631	32	0	0	7	418	8	1
-en/places/llysrhosyr	4483	28	0	0	10	211	8	1
+en/places/llysrhosyr	8159	28	0	0	10	452	8	1
 en/places/llywernog	5986	31	0	0	4	250	11	1
 en/places/loughor-castle	4151	25	0	0	10	208	9	1
 en/places/machynlleth	6645	40	0	0	9	285	13	1
@@ -7758,7 +7758,7 @@ en/towns/nefyn	8282	27	0	0	4	400	16	1
 en/towns/nelson	3610	31	0	0	4	149	16	1
 en/towns/nevern	6011	32	0	0	4	262	16	1
 en/towns/new-quay	3322	26	0	0	4	155	10	1
-en/towns/newborough	3859	25	0	0	4	202	14	1
+en/towns/newborough	7995	28	0	0	4	428	14	1
 en/towns/newcastle-emlyn	4238	30	0	0	4	163	17	1
 en/towns/newport	6804	38	0	0	4	299	26	1
 en/towns/newport-pembrokeshire	6897	34	0	0	4	319	19	1
