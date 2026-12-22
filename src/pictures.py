@@ -532,6 +532,14 @@ EXTRA = {
     "Brecon Castle (geograph 4250259).jpg": ("Philip Pankhurst", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
            "Brecon Castle, raised by Bernard de Neufmarché after Bleddyn ap Maenarch, the last king of Brycheiniog, fell in 1093",
            "Castell Aberhonddu, a godwyd gan Bernard de Neufmarché wedi i Bleddyn ap Maenarch, brenin olaf Brycheiniog, syrthio yn 1093"),
+    # Archaeologia Cambrensis page of 22 Dec 2026: the Vaughans of Corsygedol (src/lr_vaughans_corsygedol.py)
+    "Cors y Gedol 02360.jpg": ("Thomas Pennant’s Tour in Wales, National Library of Wales", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
+           "Corsygedol in a watercolour from Thomas Pennant’s own copy of his Tour in Wales: the gatehouse and the hall of the Vaughans",
+           "Corsygedol mewn dyfrlliw o gopi Thomas Pennant ei hun o’i Daith yng Nghymru: porthdy a neuadd y Fychaniaid"),
+    # Archaeologia Cambrensis page of 22 Dec 2026: Llyfr Silin (src/lr_llyfr_silin.py)
+    "Church of St Silin, Llansilin - geograph.org.uk - 3671458.jpg": ("Stuart Logan", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "The church of St Silin at Llansilin, behind its churchyard gates: the parish that gave Llyfr Silin its name",
+           "Eglwys Sant Silin yn Llansilin, y tu ôl i gatiau’r fynwent: y plwyf a roddodd ei enw i Lyfr Silin"),
     # Archaeologia Cambrensis page of 17 Dec 2026: Clegyr Boia (src/lr_clegyr_boia.py)
     "Clegyr Boia - geograph.org.uk - 4787143.jpg": ("Alan Hughes", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
            "The rocky top of Clegyr Boia, with the grassy hollow inside the old stone rampart and the hills of the St Davids peninsula beyond",

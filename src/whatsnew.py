@@ -9,6 +9,14 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-22", "The Vaughans of Corsygedol", "Fychaniaid Corsygedol",
+     "Five hundred years of a great house of Ardudwy, from the family history William Vaughan wrote in 1770: Osbwrn Wyddel and his grey horses, Gruffudd Fychan at the siege of Harlech, the secret marriage in the garden-house, the gatehouse of 1630, the household bards, and the first Chief President of the Cymmrodorion.",
+     "Pum can mlynedd o un o dai mawr Ardudwy, o’r hanes teulu a ysgrifennodd William Fychan yn 1770: Osbwrn Wyddel a’i feirch llwydion, Gruffudd Fychan yng ngwarchae Harlech, y briodas gudd yn nhŷ’r ardd, porthdy 1630, y beirdd teulu, a Phenllywydd cyntaf y Cymmrodorion.",
+     "story-vaughans-of-corsygedol.html"),
+    ("2026-12-22", "Llyfr Silin: The Book of Pedigrees From Llansilin", "Llyfr Silin: Llyfr Achau Llansilin",
+     "The book of the pedigrees of the uchelwyr of Gwynedd and Powys, kept in the parish of Llansilin between 1645 and 1728, from Gogerddan and Llwydiarth to Caer Gai: burnt in the Wynnstay fire of 1858, saved by the copy Ifor Ceri made at Kerry in 1828.",
+     "Llyfr achau uchelwyr Gwynedd a Phowys, a gadwyd ym mhlwyf Llansilin rhwng 1645 a 1728, o Gogerddan a Llwydiarth i Gaer Gai: llosgwyd yn nhân Wynnstay yn 1858, ac fe’i hachubwyd gan y copi a wnaeth Ifor Ceri yng Ngheri yn 1828.",
+     "story-llyfr-silin.html"),
     ("2026-12-22", "Two more early saints: Gwyddlew and Illog", "Dau sant cynnar arall: Gwyddlew ac Illog",
      "Two more early saints are now told on their family pages: Gwyddlew, son of Gwynllyw and a saint of his brother Cadog’s côr at Llancarfan, on the Gwynllyw page; and Illog of Hirnant, with his holy well and his feast on 8 August, on the Melangell page.",
      "Mae dau sant cynnar arall bellach ar dudalennau eu teuluoedd: Gwyddlew, mab Gwynllyw a sant yng nghôr ei frawd Cadog yn Llancarfan, ar dudalen Gwynllyw; ac Illog Hirnant, gyda’i ffynnon sanctaidd a’i ŵyl ar 8 Awst, ar dudalen Melangell.",
