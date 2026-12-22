@@ -3087,13 +3087,17 @@ _COMMON_FIRST = {"John", "William", "David", "Thomas", "Richard", "Robert", "Edw
 # Names a checker read in the story itself: someone else of that name (outside audit, 22 Dec 2026, F010)
 _NOT_THIS_PERSON = {
     "shoni-and-dai": ("john-jones-seryddwr", "david-davies-llandinam"), "llyfr-silin": ("john-barnard-jenkins",),
-    "remedies-eyes": ("john-jones-seryddwr",), "soar-y-mynydd": ("john-jones-seryddwr",), "prisoners-of-war-in-wales": ("william-jones", "e-j-williams"),
+    "remedies-eyes": ("john-jones-seryddwr",), "soar-y-mynydd": ("john-jones-seryddwr", "henry-richard"), "prisoners-of-war-in-wales": ("william-jones", "evan-james-williams"),
     "gilwern-llanelly-hill": ("lewis-jones-patagonia",), "breconshire-commons-enclosure": ("william-jones",), "deiniol-williams": ("ieuan-evans",),
     "lifeboat-rescues": ("owain-myfyr",), "window-tax": ("david-jones-artist",), "dolgarrog-1925": ("richard-roberts-engineer", "goronwy-owen"),
     "revolution-1688-william-lloyd": ("richard-davies",), "corris-railway": ("edward-thomas",), "great-forest-of-brecknock": ("william-jones",),
     "red-kites": ("william-jones",), "ynys-hir": ("mary-jones", "jonathan-davies"), "blue-books": ("henry-vaughan",), "wool-and-the-looms": ("thomas-williams-llanidan",),
     "old-churches": ("william-salesbury",), "newport-ship": ("dewi-sant",),
 }
+
+
+# ...and the right person where the story gives no year beside a name many people bore
+_THIS_PERSON = {"llanwddyn": "william-morgan", "gwenllian-morgan": "henry-vaughan"}
 
 
 def _names_person(p, x):
@@ -3135,6 +3139,8 @@ def story_person(x):
     best = None
     # The story's own people come first when a namesake matches the short form of their name: "David Jones" in the
     # drovers' pages is David Jones of Llandovery, not the painter (outside review, 7 Dec 2026).
+    if x["id"] in _THIS_PERSON:
+        return next((q for q in D.PEOPLE if q[0] == _THIS_PERSON[x["id"]]), None)
     named = set(x.get("people") or [])
     listed = [q for q in D.PEOPLE if q[0] in named]
     for q in listed:

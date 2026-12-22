@@ -329,8 +329,8 @@ REGIONS = [
   ]),
 
  dict(id="rhos", en="Rhos and the Perfeddwlad", cy="Rhos a’r Berfeddwlad", era="saints", art="fort", realm="rhos", col="#d39a62", span="c. 550–700",
-  subEn="Between the Conwy and the Dee: the cathedral of Llanelwy, and Gwenffrewi’s well, a place of pilgrimage for thirteen hundred years.",
-  subCy="Rhwng Conwy a Dyfrdwy: eglwys gadeiriol Llanelwy, a ffynnon Gwenffrewi, cyrchfan pererinion ers mil a thri chant o flynyddoedd.",
+  subEn="Between the Conwy and the Dee: the cathedral of Llanelwy, and Gwenffrewi’s well, a place of pilgrimage for almost fourteen hundred years.",
+  subCy="Rhwng Conwy a Dyfrdwy: eglwys gadeiriol Llanelwy, a ffynnon Gwenffrewi, cyrchfan pererinion ers bron i fil a phedwar cant o flynyddoedd.",
   introEn=["The Perfeddwlad, the Middle Country between the rivers Conwy and Dee, was a land of saints as well as a land fought over. Here Cyndeyrn, a Briton of the Old North, founded the monastery of Llanelwy, and Asaph after him gave the cathedral city its English name.",
            "At Holywell, Gwenffrewi’s spring has drawn pilgrims for thirteen centuries without a break, through the Reformation and after. It is often called the Lourdes of Wales, and it is one of the Seven Wonders of Wales."],
   introCy=["Roedd y Berfeddwlad, rhwng afonydd Conwy a Dyfrdwy, yn wlad o saint yn ogystal â gwlad yr ymladdwyd drosti. Yma sefydlodd Cyndeyrn, Brython o’r Hen Ogledd, fynachlog Llanelwy, a rhoddodd Asa ar ei ôl ei enw Saesneg i’r ddinas gadeiriol.",

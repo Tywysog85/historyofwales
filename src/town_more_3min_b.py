@@ -179,7 +179,7 @@ _lloyd("t3b-lloyd-mochnant", "II",
 
 ADD["town-llanrhaeadr-ym-mochnant"] = dict(en=[
     "## The name",
-    "Rhaeadr is a waterfall. Mochnant has been read as the swift brook, but T. Morgan preferred the valley of swine, from the old belief that wild hogs once filled the place.[[cite:t3b-morgan-llanrhaeadr]]",
+    "The word rhaeadr means a waterfall. Mochnant has been read as the swift brook, but T. Morgan preferred the valley of swine, from the old belief that wild hogs once filled the place.[[cite:t3b-morgan-llanrhaeadr]]",
     "## Doewan",
     "The saint of the church is Dogfan, whose name is found in the old calendars as Doewan. He is remembered on 13 July, and he first appears as a son of Brychan in a manuscript of about 1510. The poet Tudur Aled named him often in his verse, and the cloudberry that grows on the Berwyn is sometimes called mwyar Doewan, Doewan’s berries.[[cite:t3b-wcd-doewan]]",
     "## Above and below the waterfall",
@@ -854,7 +854,7 @@ ADD["town-llanfyllin"] = dict(en=[
     "Hen air Cymraeg am fioled yw myllin, nododd T. Morgan. Mae Lives of the British Saints yn ystyried mai Moling yw sant y dref, a’i ddydd, 17 Mehefin, wedi’i gadw yng nghalendrau Iwerddon a Chymru, a dywed Annales Tigernach iddo farw ‘ymhlith y Brythoniaid’ tua 695. Tyngodd Dafydd ap Gwilym iddo yn y bedwaredd ganrif ar ddeg, ‘Myn Myllin nef!’, a chynhelid ei ffair yn y dref ar ddydd ei ŵyl. Mae ei ffynnon, Ffynnon Fyllin, wrth y lôn o’r Rheithordy i ben Coed Llan.[[cite:t3b-morgan-llanfyllin,t3b-lbs-moling,t3b-wcd-myllin]]",
     "## Llys Mechain",
     "Roedd Llanfyllin ym Mechain, un o rannau cyfoethocaf Powys, gyda thir da i’r aradr a digon o bysgod a helwriaeth. Safai Llys Fechain, llys y cantref, ar lannau’r Cain i’r dwyrain o’r dref, lle mae’r domen a elwir Tomen Gastell yn ei nodi, mae’n debyg.[[cite:t3b-lloyd-mechain]]",
-    "Ym mis Mai 1257 cymerodd Llywelyn ap Gruffudd gastell Bodyddon yn y plwyf, a gall mai Tomen yr Allt ger Abernaint yw ei domen.[[cite:t3b-lloyd-bodyddon]]",
+    "Ym mis Mai 1257 cymerodd Llywelyn ap Gruffudd gastell Bodyddon yn y plwyf, ac efallai mai Tomen yr Allt ger Abernaint yw ei domen.[[cite:t3b-lloyd-bodyddon]]",
     "## Brag, marchnad ac emynau",
     "Brag oedd prif fasnach Llanfyllin am lawer o’i hanes, ac mae odynau brag yn dal i sefyll o gwmpas y dref, gyda thanerdai, melinau ŷd a melin wlân wrth eu hymyl. Cynhelid y farchnad wythnosol o dan Neuadd y Dref, a oedd hefyd yn Ysgol Genedlaethol. Yn 1820 argraffodd Thomas Owen o Lanfyllin lyfr emynau sy’n cynnwys y print cyntaf hysbys o’r pennill ‘Dyma Feibl annwyl Iesu’.[[cite:t3b-coflein-llanfyllin,t3b-ewj-llanfyllin]]",
 ])

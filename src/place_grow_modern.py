@@ -92,24 +92,22 @@ CITES["pg-heddwynfilm-wiki"] = wp("Hedd Wyn (film)", "Hedd_Wyn_(film)",
 
 GROW["yrysgwrn"] = dict(en=[
     "## Trawsfynydd",
-    "Yr Ysgwrn lies outside Trawsfynydd, where Hedd Wyn was born on 13 January 1887. The village stands on a rise in a large and mountainous parish, on the road from Dolgellau to Tan-y-bwlch.[[cite:g14-conv-heddwyn,g52-visitwales-heddwyn,g23-lewis-trawsfynydd]]",
+    "Yr Ysgwrn lies outside Trawsfynydd, where Hedd Wyn was born. The village stands on a rise in a large and mountainous parish, on the road from Dolgellau to Tan-y-bwlch.[[cite:g14-conv-heddwyn,g52-visitwales-heddwyn,g23-lewis-trawsfynydd]]",
     "## Romans and saints",
     "Near the village stands Tomen y Mur, a Roman fort where four Roman roads meet, probably built in AD 77 or 78 and abandoned by about the middle of the second century. The parish church is dedicated to St Madryn.[[cite:g01-heneb-tomen,g23-lewis-trawsfynydd]]",
     "## The lake",
-    "Below the hills lies Llyn Trawsfynydd, made in the 1920s for the Maentwrog hydro-electric scheme by four dams. The main dam, across the Prysor at the northern end of the lake, was in its day the largest arch dam built in Britain, and the new dam that replaced it bears the name of Nuclear Electric. On the shore stands Trawsfynydd nuclear power station, begun in 1959 and opened in 1965, the first inland power station built in the UK; at its peak it employed some 600 people, and its reactors stopped generating electricity in 1991.[[cite:g73-coflein-maentwrogdam,g73-wo-trawsnuclear]]",
+    "Below the hills lies Llyn Trawsfynydd, made in the 1920s for the Maentwrog hydro-electric scheme by four dams. The main dam, across the Prysor at the northern end of the lake, was in its day the largest arch dam built in Britain, and the new dam that replaced it bears the name of Nuclear Electric. On the shore stands Trawsfynydd nuclear power station, begun in 1959 and opened in 1965, the first inland nuclear power station built in the UK; at its peak it employed some 600 people, and its reactors stopped generating electricity in 1991.[[cite:g73-coflein-maentwrogdam,g73-wo-trawsnuclear]]",
     "## Hedd Wyn on the screen",
     "The shepherd poet’s story came to the screen in the film Hedd Wyn, which in 1994 became the first Welsh film nominated for the Academy Award for Foreign Language Film. Directed by Paul Turner and written by Alan Llwyd, it won the Royal Television Society’s prize for the best TV drama and a clutch of BAFTA Cymru awards.[[cite:g14-conv-heddwyn,g73-bbc-welshfilm90s]]",
-    "In 1923 his mother unveiled L. S. Merrifield’s statue of Hedd Wyn as a shepherd in Trawsfynydd. In 2012 Yr Ysgwrn was bought for the nation, and the Eryri National Park restored the house and the Black Chair, work that won a European Heritage Award in 2019.[[cite:g14-conv-heddwyn,lp-yrysgwrn-europa]]",
 ], cy=[
     "## Trawsfynydd",
-    "Saif yr Ysgwrn y tu allan i Drawsfynydd, lle ganed Hedd Wyn ar 13 Ionawr 1887. Saif y pentref ar godiad tir mewn plwyf mawr a mynyddig, ar y ffordd o Ddolgellau i Dan-y-bwlch.[[cite:g14-conv-heddwyn,g52-visitwales-heddwyn,g23-lewis-trawsfynydd]]",
+    "Saif yr Ysgwrn y tu allan i Drawsfynydd, lle ganed Hedd Wyn. Saif y pentref ar godiad tir mewn plwyf mawr a mynyddig, ar y ffordd o Ddolgellau i Dan-y-bwlch.[[cite:g14-conv-heddwyn,g52-visitwales-heddwyn,g23-lewis-trawsfynydd]]",
     "## Rhufeiniaid a seintiau",
     "Ger y pentref saif Tomen y Mur, caer Rufeinig lle cyfarfydd pedair ffordd Rufeinig, a godwyd yn 77 neu 78 OC mae’n debyg ac a adawyd erbyn tua chanol yr ail ganrif. Cysegrwyd eglwys y plwyf i Fadryn.[[cite:g01-heneb-tomen,g23-lewis-trawsfynydd]]",
     "## Y llyn",
-    "Islaw’r bryniau mae Llyn Trawsfynydd, a wnaed yn y 1920au ar gyfer cynllun trydan dŵr Maentwrog gan bedwar argae. Y prif argae, ar draws afon Prysor ym mhen gogleddol y llyn, oedd yr argae bwa mwyaf a godwyd ym Mhrydain yn ei ddydd, ac mae’r argae newydd a ddaeth yn ei le’n dwyn enw Trydan Niwclear. Ar y lan saif atomfa Trawsfynydd, a ddechreuwyd yn 1959 ac a agorodd yn 1965, yr orsaf bŵer fewndirol gyntaf a godwyd yn y DU; ar ei hanterth cyflogai tua 600 o bobl, a pheidiodd ei hadweithyddion â chynhyrchu trydan yn 1991.[[cite:g73-coflein-maentwrogdam,g73-wo-trawsnuclear]]",
+    "Islaw’r bryniau mae Llyn Trawsfynydd, a wnaed yn y 1920au ar gyfer cynllun trydan dŵr Maentwrog gan bedwar argae. Y prif argae, ar draws afon Prysor ym mhen gogleddol y llyn, oedd yr argae bwa mwyaf a godwyd ym Mhrydain yn ei ddydd, ac mae’r argae newydd a ddaeth yn ei le’n dwyn enw Trydan Niwclear. Ar y lan saif atomfa Trawsfynydd, a ddechreuwyd yn 1959 ac a agorodd yn 1965, yr atomfa fewndirol gyntaf a godwyd yn y DU; ar ei hanterth cyflogai tua 600 o bobl, a pheidiodd ei hadweithyddion â chynhyrchu trydan yn 1991.[[cite:g73-coflein-maentwrogdam,g73-wo-trawsnuclear]]",
     "## Hedd Wyn ar y sgrin",
     "Daeth hanes y bardd bugail i’r sgrin yn y ffilm Hedd Wyn, a ddaeth yn 1994 y ffilm Gymraeg gyntaf i’w henwebu am Wobr yr Academi am y Ffilm Iaith Dramor. Paul Turner a’i cyfarwyddodd ac Alan Llwyd a’i hysgrifennodd, ac enillodd wobr y Gymdeithas Deledu Frenhinol am y ddrama deledu orau a llond llaw o wobrau BAFTA Cymru.[[cite:g14-conv-heddwyn,g73-bbc-welshfilm90s]]",
-    "Yn 1923 dadorchuddiodd ei fam gerflun L. S. Merrifield o Hedd Wyn yn fugail yn Nhrawsfynydd. Yn 2012 prynwyd yr Ysgwrn i’r genedl, ac adferodd Parc Cenedlaethol Eryri’r tŷ a’r Gadair Ddu, gwaith a enillodd Wobr Treftadaeth Ewropeaidd yn 2019.[[cite:g14-conv-heddwyn,lp-yrysgwrn-europa]]",
 ])
 
 CITES["pg-penyberth2-wiki"] = wp("Penyberth", "Penyberth",

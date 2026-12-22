@@ -870,8 +870,8 @@ CITES.update(dict([
 NEW += [
  # ---------- Roman Wales ----------
  P("ygaer", "Y Gaer, Brecon", "Y Gaer, Aberhonddu", "roman", 51.95647, -3.45170, "c. AD 75", "arches", "Y_Gaer",
-   "One of the largest Roman forts inland in Wales, at a crossroads of Roman roads in the Usk valley west of Brecon. Its stone walls still stand up to three metres high.",
-   "Un o gaerau Rhufeinig mwyaf mewndirol Cymru, ar groesffordd ffyrdd Rhufeinig yn nyffryn Wysg i’r gorllewin o Aberhonddu. Mae ei muriau cerrig yn dal i sefyll hyd at dri metr o uchder."),
+   "One of the largest Roman forts inland in Wales, at a crossroads of Roman roads in the Usk valley west of Brecon. Its stone walls still stand up to 2.4 metres high.",
+   "Un o gaerau Rhufeinig mwyaf mewndirol Cymru, ar groesffordd ffyrdd Rhufeinig yn nyffryn Wysg i’r gorllewin o Aberhonddu. Mae ei muriau cerrig yn dal i sefyll hyd at 2.4 metr o uchder."),
  P("tomenymur", "Tomen y Mur", "Tomen y Mur", "roman", 52.948, -3.930, "AD 78", "arches", "Tomen_y_Mur",
    "A Roman fort high on the moors above Trawsfynydd, with its own small amphitheatre and parade ground. In the Fourth Branch of the Mabinogi it is Mur Castell, the court of Ardudwy.",
    "Caer Rufeinig yn uchel ar y rhostir uwchben Trawsfynydd, gyda’i hamffitheatr fach ei hun a’i maes parêd. Ym Mhedwaredd Gainc y Mabinogi hi yw Mur Castell, llys Ardudwy."),
@@ -978,7 +978,7 @@ LONG.update({
  "ygaer": (
   ["## A fort at the crossroads",
    "Y Gaer was built around AD 75 where two great Roman roads met in the Usk valley, and it was one of the largest Roman forts inland in Wales.[[cite:pl-cadw-ygaer]] Its garrison was a cavalry regiment raised among the Vettones of Spain, up to 500 horsemen. The Second Legion from Caerleon rebuilt it in stone in the 100s.",
-   "Its walls still stand nearly three metres high in places, with gateways, corner towers, a guardhouse, a granary and a heated bathhouse.[[cite:pl-cadw-ygaer]] Mortimer Wheeler dug here in the 1920s, and some of its stone may have gone into Brecon Castle after 1093.",
+   "Its walls still stand 2.4 metres high in places, with gateways, corner towers, a guardhouse, a granary and a heated bathhouse.[[cite:pl-cadw-ygaer]] Mortimer Wheeler dug here in the 1920s, and some of its stone may have gone into Brecon Castle after 1093.",
    "## Visiting",
    "Cadw cares for the fort, which lies on a working farm west of Brecon. There is no car park; reach it on foot along the lane."],
   ["## Caer ar y groesffordd",

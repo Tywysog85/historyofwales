@@ -288,7 +288,7 @@ PAGES = {
     "legend-dragons": L(NENNIUS, GEOFFREY, MABINOGION, LOFMARK),
     "legend-lludd": L(MABINOGION,
                       (P, "Brynley F. Roberts (ed.)", "Cyfranc Lludd a Llefelys", "Dublin Institute for Advanced Studies",
-                       "The Welsh text of the tale, with notes.", "Testun Cymraeg y chwedl, gyda nodiadau."),
+                       "The Welsh text, with notes.", "Testun Cymraeg y chwedl, gyda nodiadau."),
                       GEOFFREY, LOFMARK),
     "legend-macsen": L(MABINOGION,
                        (P, "Brynley F. Roberts (ed.)", "Breudwyt Maxen Wledic", "Dublin Institute for Advanced Studies, 2005",

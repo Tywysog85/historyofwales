@@ -841,7 +841,7 @@ ADD["town:town-goodwick"] = dict(
         "## Asser and Gerald",
         "Two great scholars are tied to this parish. Trefasser was said to be the birthplace of Asser, the friend and biographer of Alfred the Great. And Giraldus Cambrensis, Gerald of Wales, who rode with Archbishop Baldwin round Wales preaching the crusade and is remembered for his books, was for a time the incumbent of Llanwnda.[[cite:f11a-lewis-llanwnda]] The parish church is dedicated to St Gwyndaf.[[cite:f11a-lewis-llanwnda]]",
         "## Pwllgwdig and the French Encampment",
-        "The headland saw war more than once. About 1076, as Lewis gives it, Trahaearn ap Caradog, king of Gwynedd, led his forces into the south and met Rhys ab Owain, the reigning king of Deheubarth, at Pwllgwdig in this parish, and after a long and hard battle Rhys was defeated.[[cite:f11a-lewis-llanwnda]]",
+        "The headland saw war more than once. In 1078 Trahaearn ap Caradog, king of Gwynedd, led his forces into the south and met Rhys ab Owain, the reigning king of Deheubarth, at Pwllgwdig in this parish, and after a long and hard battle Rhys was defeated.[[cite:f11a-lewis-llanwnda]]",
         "Seven centuries later the invaders came by sea. When the French landed on this coast in 1797, the place where their soldiers made camp was remembered, and in Lewis’s time it was still called ‘The French Encampment’.[[cite:f11a-lewis-llanwnda]] So the hill above the harbour holds the whole story of Goodwick: the stones of the first farmers, the forts of the Britons, the scholars and kings of the Middle Ages, the French landing of 1797, and below them all the pier where the liners and the ferries came in.[[cite:f11a-lewis-llanwnda,g03-coflein-fg-breakwater]]",
     ],
     cy=[
@@ -854,7 +854,7 @@ ADD["town:town-goodwick"] = dict(
         "## Asser a Gerallt",
         "Mae dau ysgolhaig mawr ynghlwm wrth y plwyf hwn. Dywedid mai Trefasser oedd man geni Asser, cyfaill a chofiannydd Alffred Fawr. A bu Giraldus Cambrensis, Gerallt Gymro, a farchogodd gyda’r Archesgob Baldwin o amgylch Cymru yn pregethu’r groesgad ac a gofir am ei lyfrau, am gyfnod yn beriglor Llanwnda.[[cite:f11a-lewis-llanwnda]] Cysegrwyd eglwys y plwyf i Sant Gwyndaf.[[cite:f11a-lewis-llanwnda]]",
         "## Pwllgwdig a’r gwersyll Ffrengig",
-        "Gwelodd y penrhyn ryfel fwy nag unwaith. Tua 1076, fel y rhydd Lewis ef, arweiniodd Trahaearn ap Caradog, brenin Gwynedd, ei luoedd i’r de a chyfarfod â Rhys ab Owain, brenin Deheubarth ar y pryd, ym Mhwllgwdig yn y plwyf hwn, ac wedi brwydr hir a chaled gorchfygwyd Rhys.[[cite:f11a-lewis-llanwnda]]",
+        "Gwelodd y penrhyn ryfel fwy nag unwaith. Yn 1078 arweiniodd Trahaearn ap Caradog, brenin Gwynedd, ei luoedd i’r de a chyfarfod â Rhys ab Owain, brenin Deheubarth ar y pryd, ym Mhwllgwdig yn y plwyf hwn, ac wedi brwydr hir a chaled gorchfygwyd Rhys.[[cite:f11a-lewis-llanwnda]]",
         "Saith canrif yn ddiweddarach daeth y goresgynwyr dros y môr. Pan laniodd y Ffrancod ar yr arfordir hwn yn 1797, cofiwyd y lle y gwersyllodd eu milwyr, ac yn oes Lewis fe’i gelwid o hyd yn ‘The French Encampment’.[[cite:f11a-lewis-llanwnda]] Felly mae’r bryn uwchben yr harbwr yn dal holl hanes Wdig: cerrig y ffermwyr cyntaf, caerau’r Brythoniaid, ysgolheigion a brenhinoedd yr Oesoedd Canol, glaniad y Ffrancod yn 1797, ac islaw’r cyfan y pier lle deuai’r llongau mawr a’r fferïau i mewn.[[cite:f11a-lewis-llanwnda,g03-coflein-fg-breakwater]]",
     ],
 )

@@ -29,7 +29,7 @@ g = {}
 # book or tale, if any. pic: the page whose picture the book's pages share. era: the age the book belongs to.
 BOOKS = [
     dict(id="mabinogion", en="The Mabinogion", cy="Y Mabinogion", era="medieval", date="c. 1050–1400", dateCy="tua 1050–1400",
-         about="mabinogion.html", pic="book-red.html", partEn="the whole tale", partCy="y chwedl gyfan",
+         about="mabinogion.html", pic="book-red.html", partEn="the whole text", partCy="y chwedl gyfan",
          sumEn="The eleven stories of the Mabinogion and the Tale of Taliesin, in full: the Welsh of the White Book of Rhydderch and the Red Book of Hergest beside Lady Charlotte Guest’s English.",
          sumCy="Un chwedl ar ddeg y Mabinogion a Hanes Taliesin yn llawn: Cymraeg Llyfr Gwyn Rhydderch a Llyfr Coch Hergest wrth ochr Saesneg yr Arglwyddes Charlotte Guest.",
          introEn=["These are the stories of the Mabinogion, every word of them, as the old books keep them. The Welsh is the Welsh of the medieval manuscripts, mostly the Red Book of Hergest, written down about 1400, as Lady Charlotte Guest printed it beside her translation between 1838 and 1849. The English is her translation, the first in English, which brought the stories to the whole world.",
@@ -279,7 +279,7 @@ BOOKS = [
              ("English", "The translation of Robert Williams, continued from the middle of chapter VIII of Patrick’s Purgatory by the Rev. G. Hartwell Jones, in the same volume (1892), pp. 565–646 and 662–679",
               "Cyfieithiad Robert Williams, wedi’i barhau o ganol pennod VIII Purdan Padric gan y Parch. G. Hartwell Jones, yn yr un gyfrol (1892), tt. 565–646 a 662–679")]),
     dict(id="seith-doethion", en="The Seven Sages of Rome", cy="Chwedleu Seith Doethon Rufein", era="medieval", date="14th century", dateCy="y 14eg ganrif",
-         about="text-sages.html", pic="book-jesus-20.html", also=[], partEn="the whole tale", partCy="y chwedl gyfan",
+         about="text-sages.html", pic="book-jesus-20.html", also=[], partEn="the whole text", partCy="y chwedl gyfan",
          translator="G. Hartwell Jones", translatorCy="G. Hartwell Jones",
          sumEn="The whole Welsh text of the Seven Sages, ‘from the work of Llewelyn the Priest’: the emperor’s son bound to silence, the empress’s stories and the wise men’s answers, the Welsh beside the English of 1892.",
          sumCy="Chwedl Gymraeg y Saith Doethion yn gyfan, ‘o waith Llewelyn Offeiriad’: mab yr ymerawdwr dan rwymyn tawelwch, storïau’r ymerodres ac atebion y doethion, y Gymraeg wrth ochr y Saesneg o 1892.",

@@ -69,6 +69,15 @@ def near_places(r, within):
     return sorted([x for x in out if x[0] <= within], key=lambda x: x[0])
 
 
+def _when(c):
+    """" · c. 1110": the castle's own date from the castles map, as its record there says it (src/castles.py), else the date in
+    the data file (Wiston read 1050 here and c. 1110 on the map; outside audit, 22 Dec 2026, T003)."""
+    import castles as CS
+    own = CS.C.get(c["q"])
+    d = own[3] if own else c.get("y")
+    return " · " + g["bi"](d, g["date_cy"](d)) if d else ""
+
+
 def near_castles(r, within, places):
     """Castles from the castles map (src/castles_data.json) near the town, leaving out any that have a place page shown already."""
     out = []
@@ -199,7 +208,7 @@ def town_page(r, i, rows):
     castles = near_castles(r, 10, places)[:8]
     if castles:
         main += section('<ul class="tn-list">' + "".join(
-            f'<li><a href="castles.html#castle-{c["q"]}"><b>{bi(c["en"], c["cy"] or c["en"])}</b><small>{_dist(d)}{(" · " + e(c["y"])) if c.get("y") else ""}</small></a></li>'
+            f'<li><a href="castles.html#castle-{c["q"]}"><b>{bi(c["en"], c["cy"] or c["en"])}</b><small>{_dist(d)}{_when(c)}</small></a></li>'
             for d, c in castles) + "</ul>", "Castles nearby", "Cestyll gerllaw")
 
     ppl = town_people(r)
@@ -306,7 +315,7 @@ def around(lat, lon, place=None, map_link=None):
     castles = near_castles(spot, 10, [(0, place)] if place else [])[:6]
     if castles:
         out += (f'<h3 class="sub-h">{bi("Castles nearby", "Cestyll gerllaw")}</h3><ul class="tn-list">' + "".join(
-            f'<li><a href="castles.html#castle-{c["q"]}"><b>{bi(c["en"], c["cy"] or c["en"])}</b><small>{_km(d)}{(" · " + e(c["y"])) if c.get("y") else ""}</small></a></li>'
+            f'<li><a href="castles.html#castle-{c["q"]}"><b>{bi(c["en"], c["cy"] or c["en"])}</b><small>{_km(d)}{_when(c)}</small></a></li>'
             for d, c in castles) + "</ul>")
     bts = near_battles(spot, 12)[:4]
     if bts:
