@@ -47,7 +47,7 @@ FIGS = {
         "Nottage Court tua 1900–1910, tŷ Elisabethaidd y Loughereaid lle bu H. H. Knight yn byw ac yn ysgrifennu", 1200, 905),
 }
 
-STORY = dict(id="newton-nottage", era="medieval", art="church", mins=17, figs=FIGS,
+STORY = dict(id="newton-nottage", era="medieval", art="cross", mins=17, figs=FIGS,
   people=["iestyn-ap-gwrgant", "jasper-tudor", "lewys-glyn-cothi"],
   places=[],
   links=[("town-porthcawl.html", "Porthcawl", "Porthcawl"),

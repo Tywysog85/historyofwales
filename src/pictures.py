@@ -533,6 +533,54 @@ EXTRA = {
     "Brecon Castle (geograph 4250259).jpg": ("Philip Pankhurst", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
            "Brecon Castle, raised by Bernard de Neufmarché after Bleddyn ap Maenarch, the last king of Brycheiniog, fell in 1093",
            "Castell Aberhonddu, a godwyd gan Bernard de Neufmarché wedi i Bleddyn ap Maenarch, brenin olaf Brycheiniog, syrthio yn 1093"),
+    # Archaeologia Cambrensis page of 23 Dec 2026 (/mnt/project-files/arch-camb/day10/eliz-pembs-wire.txt)
+    "Haverfordwest - St Mary's Church - geograph.org.uk - 7012050.jpg": ("Colin Smith", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+           "St Mary’s Church at the top of High Street, Haverfordwest, whose chalice and old copes were sold in the 1560s",
+           "Eglwys y Santes Fair ar ben y Stryd Fawr, Hwlffordd, y gwerthwyd ei chwpan cymun a’i hen gapiau yn yr 1560au"),
+    # Archaeologia Cambrensis page of 23 Dec 2026 (/mnt/project-files/arch-camb/day10/llanegryn-wire.txt)
+    "Hugh Owen Bronyclydwr Apostol y Gogledd (Eglwys Llanegryn oddimewn).jpg": ("From Zachary Mather’s book on Hugh Owen of Bronyclydwr, 1899", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
+           "Inside Llanegryn church, looking east to the carved screen and rood loft, as pictured in a book on Hugh Owen of Bronyclydwr printed in 1899",
+           "Y tu mewn i eglwys Llanegryn, yn edrych tua’r dwyrain at y sgrin a’r groglofft gerfiedig, fel y’u darluniwyd mewn llyfr ar Hugh Owen o Fronyclydwr a argraffwyd yn 1899"),
+    # Archaeologia Cambrensis page of 23 Dec 2026 (/mnt/project-files/arch-camb/day10/old-radnor-wire.txt)
+    "Church of St Stephen, Old Radnor - geograph.org.uk - 4933318.jpg": ("Alan Murray-Rust", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "St Stephen’s church, Old Radnor, from the south-west: the fifteenth-century tower on the rock of Pencraig",
+           "Eglwys Sant Steffan, Pencraig, o’r de-orllewin: tŵr y bymthegfed ganrif ar graig Pencraig"),
+    # Archaeologia Cambrensis page of 23 Dec 2026 (/mnt/project-files/arch-camb/day9/blackfriars-wire.txt)
+    "Aerial view of Cardiff Castle.jpg": ("Clint Budd", "CC BY 2.0", "https://creativecommons.org/licenses/by/2.0",
+           "Cardiff Castle from the air, with the trees of Bute Park along its west wall, where the Black Friars stood",
+           "Castell Caerdydd o’r awyr, gyda choed Parc Bute ar hyd ei fur gorllewinol, lle safai’r Brodyr Duon"),
+    # Archaeologia Cambrensis page of 23 Dec 2026 (/mnt/project-files/arch-camb/day9/mansell-wire.txt)
+    "Margam Abbey (St. Mary the Virgin) (18924987732).jpg": ("Hugh Llewelyn", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "Margam Abbey church, where Sir Robert Mansell’s father and mother were buried",
+           "Eglwys Abaty Margam, lle claddwyd tad a mam Syr Robert Mansel"),
+    # Archaeologia Cambrensis page of 23 Dec 2026 (/mnt/project-files/arch-camb/day9/tremeirchion-wire.txt)
+    "Tomb of Dafydd Ddu Athro o Hiraddug - geograph.org.uk - 627722.jpg": ("Eirian Evans", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "The canopied tomb of the priest David in Tremeirchion church, held in the parish to be the tomb of Dafydd Ddu Hiraddug",
+           "Beddrod canopi yr offeiriad Dafydd yn eglwys Tremeirchion, a gedwir yn y plwyf yn feddrod Dafydd Ddu Hiraddug"),
+    # Archaeologia Cambrensis page of 23 Dec 2026 (/mnt/project-files/arch-camb/day8/hen-dre-wire.txt)
+    "View of the Rhondda from Penrhys, Rhondda Cynon Taf, Wales.jpg": ("Rosser1954", "CC BY 4.0", "https://creativecommons.org/licenses/by/4.0",
+           "The Rhondda Fawr from Penrhys, the valley of steep sides and high flat-topped hills where Hen Dre’r Gelli lies",
+           "Y Rhondda Fawr o Benrhys, cwm y llethrau serth a’r bryniau uchel gwastad lle gorwedd Hen Dre’r Gelli"),
+    # Archaeologia Cambrensis page of 23 Dec 2026 (/mnt/project-files/arch-camb/day8/holy-wells-wire.txt)
+    "St Winefride's Well, Wales - Ffynnon Gwenffrewi, Treffynnon, Sir y Fflint 52.jpg": ("Llywelyn2000", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0",
+           "St Winefride’s Well at Holywell, the well chapel and bathing pool below the parish church",
+           "Ffynnon Gwenfrewi yn Nhreffynnon, capel y ffynnon a’r pwll ymdrochi islaw eglwys y plwyf"),
+    # Archaeologia Cambrensis page of 23 Dec 2026 (/mnt/project-files/arch-camb/day8/slebech-wire.txt)
+    "Dedicated To The Knights Hospitaller At Slebech - geograph.org.uk - 4485617.jpg": ("Deborah Tilley", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "The roofless old church of St John the Baptist at Slebech, church of the Knights of St John, with its tower",
+           "Hen eglwys ddi-do Sant Ioan Fedyddiwr yn Slebets, eglwys Marchogion Sant Ioan, a’i thŵr"),
+    # Archaeologia Cambrensis page of 22 Dec 2026 (/mnt/project-files/arch-camb/day7/glyndwr-arms-wire.txt)
+    "Sceau de majesté de Owain Glyndŵr- Archives nationales - SC-D10136.jpg": ("Archives nationales (France)", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0",
+           "Owain Glyndŵr’s great seal, the face of majesty: the Prince of Wales enthroned, sceptre in hand, a cast in the national archives of France",
+           "Sêl fawr Owain Glyndŵr, wyneb y mawredd: Tywysog Cymru ar ei orsedd, teyrnwialen yn ei law, cast yn archifau cenedlaethol Ffrainc"),
+    # Archaeologia Cambrensis page of 22 Dec 2026 (/mnt/project-files/arch-camb/day7/radnor-bronze-wire.txt)
+    "Bronze Age rapier (incomplete) (FindID 745015).jpg": ("St Albans District Council, Julian Watters (Portable Antiquities Scheme)", "CC BY 2.0", "https://creativecommons.org/licenses/by/2.0",
+           "A Bronze Age rapier blade, from the front, the side and the back, with the two round notches at its butt that took the rivets of the handle",
+           "Llafn cleddyf main o Oes yr Efydd, o’r blaen, o’r ochr ac o’r cefn, gyda’r ddau hicyn crwn ar ei fôn a ddaliai hoelion y carn"),
+    # Archaeologia Cambrensis page of 22 Dec 2026 (/mnt/project-files/arch-camb/day7/tenby-mayors-wire.txt)
+    "Tenby Castle (6410).jpg": ("Nilfanion", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0",
+           "The ruins of Tenby Castle on Castle Hill, above the walled town the mayors and bailiffs governed",
+           "Adfeilion Castell Dinbych-y-pysgod ar Fryn y Castell, uwchben y dref gaerog a lywodraethai’r meiri a’r beilïaid"),
     # Archaeologia Cambrensis page of 22 Dec 2026 (/mnt/project-files/arch-camb/day6/newton-nottage-wire.txt)
     "Porthcawl - Newton Church - geograph.org.uk - 6997951.jpg": ("Colin Smith", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
            "St John the Baptist’s church at Newton, with its saddle-backed tower, the old parish church of Newton Nottage",
