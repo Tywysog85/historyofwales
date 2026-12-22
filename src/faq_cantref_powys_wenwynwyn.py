@@ -1,0 +1,30 @@
+"""Questions People Ask for the Commotes of Southern Powys (the Cantrefi of Wales section, 22 Dec 2026), from the page's own text."""
+
+FAQ = {
+    "place-cantref-powys-wenwynwyn.html": [
+        ("What was Powys Wenwynwyn?",
+         "The southern half of Powys after the kingdom was divided on the death of Madog ap Maredudd in 1160. When Gwenwynwyn son of Owain Cyfeiliog added Arwystli in 1197, almost all the land between the Tanat and the Severn was under him, and it took his name, Powys Wenwynwyn, broadly the later county of Montgomery. The northern half was Powys Fadog.",
+         "Beth oedd Powys Wenwynwyn?",
+         "Hanner deheuol Powys wedi rhannu’r deyrnas ar farwolaeth Madog ap Maredudd yn 1160. Pan ychwanegodd Gwenwynwyn fab Owain Cyfeiliog Arwystli yn 1197, roedd bron yr holl wlad rhwng Tanad a Hafren dano, a chymerodd ei enw, Powys Wenwynwyn, yn fras sir Drefaldwyn yn ddiweddarach. Powys Fadog oedd yr hanner gogleddol."),
+        ("Which commotes made up Southern Powys?",
+         "Caereinion, the heart of the land, with the royal court of Mathrafal at its edge; Cyfeiliog and Mawddwy in the west; Mochnant Uwch Rhaeadr under the Berwyn; and three small commotes along the Severn round Welshpool, Ystrad Marchell, Deuddwr and Llannerch Hudol, known together as Y Tair Swydd. Arwystli was added in 1197 and the Gorddwr, beyond the Severn, in 1263.",
+         "Pa gymydau oedd yn Ne Powys?",
+         "Caereinion, calon y wlad, a llys brenhinol Mathrafal ar ei ymyl; Cyfeiliog a Mawddwy yn y gorllewin; Mochnant Uwch Rhaeadr dan y Berwyn; a thri chwmwd bychan ar hyd Hafren o gwmpas y Trallwng, Ystrad Marchell, Deuddwr a Llannerch Hudol, a elwid gyda’i gilydd yn y Tair Swydd. Ychwanegwyd Arwystli yn 1197 a’r Gorddwr, dros Hafren, yn 1263."),
+        ("Who was Owain Cyfeiliog?",
+         "A prince of Powys, nephew of Madog ap Maredudd, who was given the commote of Cyfeiliog in 1149 and took his name from it. Gerald of Wales praised the justice, wisdom and moderation of his rule. He was also a fine poet: his Hirlas Owain, ‘The Drinking-horn of Owain’, pictures a prince and his war-band. He founded Strata Marcella in 1170 and died there in 1197.",
+         "Pwy oedd Owain Cyfeiliog?",
+         "Tywysog o Bowys, nai Madog ap Maredudd, a gafodd gwmwd Cyfeiliog yn 1149 a chymryd ei enw ohono. Canmolodd Gerallt Gymro gyfiawnder, doethineb a chymedroldeb ei lywodraeth. Roedd hefyd yn fardd gwych: mae ei Hirlas Owain yn darlunio tywysog a’i osgordd. Sefydlodd Ystrad Marchell yn 1170 a bu farw yno yn 1197."),
+        ("Where did the rulers of Southern Powys live?",
+         "The old royal court was Mathrafal, on a stream above Meifod at the edge of Caereinion, named by the medieval poets and lawyers as the principal seat of Powys. From Gwenwynwyn’s time the princes held the castle at Pool, now Welshpool, which Gwenwynwyn won back in 1196. Castell Coch, the red castle, later became Powis Castle.",
+         "Ble roedd llywodraethwyr De Powys yn byw?",
+         "Yr hen lys brenhinol oedd Mathrafal, ar nant uwchlaw Meifod ar ymyl Caereinion, a enwid gan feirdd a chyfreithwyr yr Oesoedd Canol yn brif lys Powys. O amser Gwenwynwyn daliai’r tywysogion y castell yn y Trallwng, a enillodd Gwenwynwyn yn ôl yn 1196. Daeth Castell Coch yn ddiweddarach yn Gastell Powys."),
+        ("Was Machynlleth part of Southern Powys?",
+         "Yes. Machynlleth stands on the Dovey in Cyfeiliog, the westernmost commote of Powys. There Owain Glyndŵr held his first parliament on 21 June 1404, and under the Act of 1535 the shire court of Montgomeryshire sat by turns at Montgomery and Machynlleth.",
+         "A oedd Machynlleth yn rhan o Dde Powys?",
+         "Oedd. Saif Machynlleth ar lan y Ddyfi yng Nghyfeiliog, cwmwd mwyaf gorllewinol Powys. Yno cynhaliodd Owain Glyndŵr ei senedd gyntaf ar 21 Mehefin 1404, a than Ddeddf 1535 eisteddai llys sir Drefaldwyn bob yn ail yn Nhrefaldwyn a Machynlleth."),
+        ("What became of the commotes?",
+         "After 1283 the house of Gwenwynwyn kept them as the barony of Powys, which passed in 1309 to John Charlton, husband of Hawys, Gruffudd ap Gwenwynwyn’s granddaughter. The Act of 1535 made Cyfeiliog, Deuddwr, Arwystli and the lordship of Powys part of the shire of Montgomery, and joined Mawddwy to Merioneth.",
+         "Beth a ddaeth o’r cymydau?",
+         "Wedi 1283 cadwodd tŷ Gwenwynwyn hwy fel barwniaeth Powys, a aeth yn 1309 i John Charlton, gŵr Hawys, wyres Gruffudd ap Gwenwynwyn. Gwnaeth Deddf 1535 Gyfeiliog, Deuddwr, Arwystli ac arglwyddiaeth Powys yn rhan o sir Drefaldwyn, ac unodd Fawddwy â Meirionnydd."),
+    ],
+}
