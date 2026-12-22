@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-21", "Hywel ap Goronwy, the Welsh Prince of Ystrad Tywi", "Hywel ap Goronwy, Tywysog Cymreig Ystrad Tywi",
+     "Hywel ap Goronwy of the house of Buellt, who besieged Pembroke in 1096, ruled Ystrad Tywi, Kidwelly and Gower, raised the country and won it back in 1105, and whose praise poem is kept in the Black Book of Carmarthen.",
+     "Hywel ap Goronwy o dŷ Buellt, a warchaeodd ar Benfro yn 1096, a reolodd Ystrad Tywi, Cydweli a Gŵyr, a gododd y wlad a’i hennill yn ôl yn 1105, ac y cedwir ei gerdd fawl yn Llyfr Du Caerfyrddin.",
+     "person-hywel-ap-goronwy.html"),
     ('2026-12-21', 'Rudbaxton Rath: the Page Has Grown', 'Rhath Rudbaxton: Mae’r Dudalen wedi Tyfu', 'The page on Rudbaxton Rath has grown into a full story: the Iron Age hillfort above the Cleddau, Simon’s Castle, St Leonard’s chapel and well, and the Owens of Poyston.', 'Mae’r dudalen am Rath Rudbaxton wedi tyfu’n stori lawn: bryngaer Oes yr Haearn uwchben Cleddau, Castell Simon, capel a ffynnon Sant Lleonard, a theulu Owen o Poyston.', 'place-rudbaxton-rath.html'),
     ('2026-12-21', 'Plas Baglan: the Page Has Grown', 'Plas Baglan: Mae’r Dudalen wedi Tyfu', 'The page on Plas Baglan has grown into a full story: the castle of the lords of Afan, heirs of Iestyn ap Gwrgant, Morgan Gam and the wars of the princes, and the poet Ieuan Gethin.', 'Mae’r dudalen am Blas Baglan wedi tyfu’n stori lawn: castell arglwyddi Afan, etifeddion Iestyn ap Gwrgant, Morgan Gam a rhyfeloedd y tywysogion, a’r bardd Ieuan Gethin.', 'place-plas-baglan.html'),
     ('2026-12-21', 'Copper at Aberdulais: the Page Has Grown', 'Copr yn Aberdulais: Mae’r Dudalen wedi Tyfu', 'The page on Copper at Aberdulais has grown into a full story: Ulrich Frosse and the furnaces of 1584, the mills by the falls, Turner’s drawing, the canals, the tinplate works and the great wheel.', 'Mae’r dudalen am Gopr yn Aberdulais wedi tyfu’n stori lawn: Ulrich Frosse a ffwrneisi 1584, y melinau wrth y rhaeadr, llun Turner, y camlesi, y gwaith tun a’r olwyn fawr.', 'event-copper-at-aberdulais.html'),
