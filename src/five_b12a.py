@@ -1725,7 +1725,7 @@ ADD["person:ross-lovegrove"] = dict(
 ADD["town:town-rhosllannerchrugog"] = dict(
     en=[
         "## A Penny on Every Ton",
-        "The Stiwt stage still draws the nation, and the story of how the hall was built shows what kind of place Rhos "
+        "The story of how the hall was built shows what kind of place Rhos "
         "is. It was paid for by the Miners’ Welfare Organisation, which raised a penny on every ton of coal dug, and the "
         "miners of Rhos, though their own wages were small, gave two pence a week of their own towards it from 1924 to "
         "1926.[[cite:f12a-nation-stiwt]]",
@@ -1766,7 +1766,7 @@ ADD["town:town-rhosllannerchrugog"] = dict(
     ],
     cy=[
         "## Ceiniog ar bob tunnell",
-        "Mae llwyfan y Stiwt yn dal i ddenu’r genedl, ac mae hanes codi’r neuadd yn dangos pa fath o le yw Rhos. Talwyd "
+        "Mae hanes codi’r neuadd yn dangos pa fath o le yw Rhos. Talwyd "
         "amdani gan Gymdeithas Les y Glowyr, a godai geiniog ar bob tunnell o lo a gloddid, a rhoddai glowyr Rhos, er mor "
         "fach oedd eu cyflogau eu hunain, ddwy geiniog yr wythnos o’u poced eu hunain tuag ati o 1924 i "
         "1926.[[cite:f12a-nation-stiwt]]",

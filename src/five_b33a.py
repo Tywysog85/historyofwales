@@ -465,7 +465,7 @@ ADD["event:Cyfarthfa"] = dict(
         "## The Great Wheel",
         "Under Richard Crawshay the works grew quickly. In 1800 he built an overshot water-wheel of cast iron, fifty feet across, at a cost of £4,000, driven by water brought from a distance along an aqueduct eighty feet above the bed of the river. It served with great effect for some years before steam-engines took its place.[[cite:f33a-lewis-merthyr]]",
         "## Nine Furnaces and Three Thousand Men",
-        "By 1830 Cyfarthfa had nine furnaces in blast and gave work to 3,000 men in the works and in its mines and quarries. In the twelve months to 31 January 1840 it sent 35,507 tons of iron down the Glamorganshire Canal, and by 1846–47 it had thirteen furnaces.[[cite:f33a-lewis-merthyr]] The remains of its blast furnaces still stand at Merthyr today.",
+        "By 1830 Cyfarthfa had nine furnaces in blast and gave work to 3,000 men in the works and in its mines and quarries. In the twelve months to 31 January 1840 it sent 35,507 tons of iron down the Glamorganshire Canal, and by 1846–47 it had thirteen furnaces.[[cite:f33a-lewis-merthyr]]",
     ],
     cy=[
         "## Prydles naw deg naw mlynedd",
@@ -474,7 +474,7 @@ ADD["event:Cyfarthfa"] = dict(
         "## Yr olwyn fawr",
         "Dan Richard Crawshay tyfodd y gwaith yn gyflym. Yn 1800 cododd olwyn ddŵr haearn bwrw hanner can troedfedd ar draws, am £4,000, a yrrid gan ddŵr a ddygid o bell ar hyd traphont ddŵr wyth deg troedfedd uwchben gwely’r afon. Bu’n gwasanaethu’n effeithiol iawn am rai blynyddoedd cyn i beiriannau ager gymryd ei lle.[[cite:f33a-lewis-merthyr]]",
         "## Naw ffwrnais a thair mil o ddynion",
-        "Erbyn 1830 roedd naw ffwrnais ar waith yng Nghyfarthfa, a rhoddai waith i 3,000 o ddynion yn y gwaith ac yn ei byllau a’i chwareli. Yn y deuddeg mis hyd 31 Ionawr 1840 anfonodd 35,507 tunnell o haearn i lawr Camlas Morgannwg, ac erbyn 1846–47 roedd ganddi dair ffwrnais ar ddeg.[[cite:f33a-lewis-merthyr]] Saif gweddillion ei ffwrneisi chwyth ym Merthyr hyd heddiw.",
+        "Erbyn 1830 roedd naw ffwrnais ar waith yng Nghyfarthfa, a rhoddai waith i 3,000 o ddynion yn y gwaith ac yn ei byllau a’i chwareli. Yn y deuddeg mis hyd 31 Ionawr 1840 anfonodd 35,507 tunnell o haearn i lawr Camlas Morgannwg, ac erbyn 1846–47 roedd ganddi dair ffwrnais ar ddeg.[[cite:f33a-lewis-merthyr]]",
     ],
 )
 

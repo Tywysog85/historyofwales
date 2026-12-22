@@ -44,7 +44,7 @@ LONG["Copper bolts for the navy"] = dict(
         "Orders also came from the builders of merchant ships and from the navies of other countries. In 1784 a party of French metal experts came to see the Greenfield rolling works for themselves.[[cite:cu-leeds]]",
         "## Copper at Trafalgar",
         "Nelson’s flagship, HMS Victory, was one of the ships sheathed with copper, and when the fleet sailed into the Battle of Trafalgar in 1805, its hulls were held together and covered underneath with copper, much of it from Anglesey.[[cite:cu-bolts,cx-parys-coflein]]",
-        "In the 1780s the mines of Mynydd Parys were the largest in the world, and their copper ruled the markets of the world. The bolts of Westwood and Collins helped make Thomas Williams the first ‘Copper King’.[[cite:cx-parys-coflein,g12-bbc-parys-hh]]",
+        "The bolts of Westwood and Collins helped make Thomas Williams the first ‘Copper King’.[[cite:cx-parys-coflein,g12-bbc-parys-hh]]",
     ],
     cy=[
         "Yn 1783 patentodd dau ddyn a weithiai i Thomas Williams o Lanidan, Westwood a Collins, ffordd o wneud bolltau copr digon caled i ddal llong ynghyd. Wedi profion a ddechreuodd ym mis Awst 1783, gorchmynnodd y Morlys yn 1784 fod pob llong newydd yn y llynges i’w hadeiladu â hwy.[[cite:cu-leeds,cu-bolts]]",
@@ -70,7 +70,7 @@ LONG["Copper bolts for the navy"] = dict(
         "Daeth archebion hefyd gan adeiladwyr llongau masnach a chan lyngesau gwledydd eraill. Yn 1784 daeth criw o arbenigwyr metel o Ffrainc i weld gwaith rholio Greenfield drostynt eu hunain.[[cite:cu-leeds]]",
         "## Copr yn Trafalgar",
         "Roedd llong Nelson, HMS Victory, yn un o’r llongau a orchuddiwyd â chopr, a phan hwyliodd y llynges i Frwydr Trafalgar yn 1805, roedd ei chyrff wedi’u dal ynghyd a’u gorchuddio oddi tanynt â chopr, llawer ohono o Fôn.[[cite:cu-bolts,cx-parys-coflein]]",
-        "Yn y 1780au mwyngloddiau Mynydd Parys oedd y mwyaf yn y byd, a’u copr oedd yn rheoli marchnadoedd y byd. Helpodd bolltau Westwood a Collins i wneud Thomas Williams yn ‘Frenin y Copr’ cyntaf.[[cite:cx-parys-coflein,g12-bbc-parys-hh]]",
+        "Helpodd bolltau Westwood a Collins i wneud Thomas Williams yn ‘Frenin y Copr’ cyntaf.[[cite:cx-parys-coflein,g12-bbc-parys-hh]]",
     ],
     refs=[HARRIS, DWB, ENCYC],
 )

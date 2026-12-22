@@ -493,7 +493,7 @@ ADD["town-raglan"] = dict(en=[
     "## A house of poets",
     "Raglan was a home of Welsh poetry. Guto’r Glyn sang to Sir William ap Thomas, to William Herbert, to his brother Sir Richard Herbert of Coldbrook and to his sons, and Lewis Glyn Cothi, who knew every Welshman of note in his day, was a friend of the Herberts of Raglan.[[cite:t3c-guto-wars,t3c-evans-raglan]]",
     "## Harri and Jasper",
-    "Harri Tudur spent his boyhood at Raglan, and the chronicler Stowe writes that it was at Raglan that his uncle Jasper Tudor found him when the wheel of war turned in 1470.[[cite:t3c-evans-raglan]]",
+    "The chronicler Stowe writes that it was at Raglan that Harri’s uncle, Jasper Tudor, found him when the wheel of war turned in 1470.[[cite:t3c-evans-raglan]]",
     "## Church and crosses",
     "St Cadoc’s church stands by the main crossroads of the village, entered through a lychgate of the 1800s, and a medieval cross stands in its churchyard beneath a great yew. Castle Street runs north from Beaufort Square up towards the castle. Out on Broom Lane, in a cottage garden at Croes Lwyd, stands a stone cross carved from a single piece of stone, one of the few medieval crosses in south-east Wales (Gwent and Morgannwg) to have come through the Reformation.[[cite:g74-blb-raglan,g74-cadw-croeslwyd]]",
 ], cy=[
@@ -502,7 +502,7 @@ ADD["town-raglan"] = dict(en=[
     "## Tŷ’r beirdd",
     "Roedd Rhaglan yn gartref i farddoniaeth Gymraeg. Canodd Guto’r Glyn i Syr William ap Thomas, i William Herbert, i’w frawd Syr Richard Herbert o Goldbrook ac i’w feibion, ac roedd Lewys Glyn Cothi, a adwaenai bob Cymro o bwys yn ei ddydd, yn gyfaill i Herbertiaid Rhaglan.[[cite:t3c-guto-wars,t3c-evans-raglan]]",
     "## Harri a Siasbar",
-    "Treuliodd Harri Tudur ei blentyndod yn Rhaglan, a dywed y croniclwr Stowe mai yn Rhaglan y cafodd ei ewythr Siasbar Tudur ef pan drodd olwyn y rhyfel yn 1470.[[cite:t3c-evans-raglan]]",
+    "Dywed y croniclwr Stowe mai yn Rhaglan y cafodd Siasbar Tudur, ewythr Harri, ef pan drodd olwyn y rhyfel yn 1470.[[cite:t3c-evans-raglan]]",
     "## Eglwys a chroesau",
     "Saif Eglwys Sant Cadog wrth brif groesffordd y pentref, a cheir mynediad iddi trwy borth mynwent o’r 1800au, ac mae croes ganoloesol yn sefyll yn ei mynwent dan ywen fawr. Mae Castle Street yn rhedeg tua’r gogledd o Sgwâr Beaufort i fyny at y castell. Allan ar Broom Lane, mewn gardd bwthyn yn Croes Lwyd, saif croes garreg wedi’i cherfio o un darn o garreg, un o’r ychydig groesau canoloesol yn ne-ddwyrain Cymru (Gwent a Morgannwg) i oroesi’r Diwygiad.[[cite:g74-blb-raglan,g74-cadw-croeslwyd]]",
 ])

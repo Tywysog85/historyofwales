@@ -58,3 +58,21 @@ en/people/mary-hopkin   fact-check d11-04 read-through: repeated birth and Cambr
 cy/pobl/mary-hopkin   fact-check d11-04 read-through: repeated birth and Cambrian line cut
 en/people/gwynog   d9 fact-check read-through: repeated Pennant Gwytherin line cut (PR 1800)
 cy/pobl/gwynog   d9 fact-check read-through: repeat cut (PR 1800)
+en/events/an-english-prince-of-wales   fact-check d23-01 read-through: second never-a-word-of-English quote and repeated 1301 creation line cut
+cy/digwyddiadau/an-english-prince-of-wales   fact-check d23-01 read-through: second never-a-word-of-English quote and repeated 1301 creation line cut
+en/events/copper-bolts-for-the-navy   fact-check d23-04 read-through: repeated largest-mines-in-the-world line cut
+cy/digwyddiadau/copper-bolts-for-the-navy   fact-check d23-04 read-through: repeated largest-mines-in-the-world line cut
+en/events/death-of-saint-david   fact-check d23-05 read-through: repeated Calixtus pilgrimage and Oengus feast lines cut
+cy/digwyddiadau/death-of-saint-david   fact-check d23-05 read-through: repeated Calixtus pilgrimage and Oengus feast lines cut
+en/events/dinorwig-quarry-closes   fact-check d23-05 read-through: repeated 1787 opening, Gilfach Ddu and World Heritage lines cut
+cy/digwyddiadau/dinorwig-quarry-closes   fact-check d23-05 read-through: repeated 1787 opening, Gilfach Ddu and World Heritage lines cut
+en/events/dafydd-ap-gwilym   fact-check d23-05 read-through: repeated Meredydd Evans launch line cut from closing paragraph
+cy/digwyddiadau/dafydd-ap-gwilym   fact-check d23-05 read-through: repeated Meredydd Evans launch line cut from closing paragraph
+en/events/macsen-wledig   fact-check d24-04: wrong Penmachno 'Maximus' line and repeated Eliseg line cut
+cy/digwyddiadau/macsen-wledig   fact-check d24-04: wrong Penmachno 'Maximus' line and repeated Eliseg line cut
+en/events/rebecca-rides   fact-check d25-01 read-through: Bolgoed gate night (6 July 1843) told twice, first telling cut
+cy/digwyddiadau/rebecca-rides   fact-check d25-01 read-through: Bolgoed repeat cut
+en/events/the-aberfan-tribunal-reports   fact-check d25-04 read-through: "terrifying tale of bungling ineptitude" quoted twice, short copy cut (full quote kept)
+cy/digwyddiadau/the-aberfan-tribunal-reports   fact-check d25-04 read-through: repeated quote cut
+en/events/the-annals-of-wales   fact-check d25-04 read-through: Badon cross quote given twice, short copy cut (full 516 quote kept)
+cy/digwyddiadau/the-annals-of-wales   fact-check d25-04 read-through: repeat trimmed

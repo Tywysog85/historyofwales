@@ -432,7 +432,7 @@ LONG["town-pwllheli"] = dict(rich=True, en=[
     "## Cynan",
     "The poet Cynan was born in Pwllheli on 14 April 1895 and went to school in the town. He served in Salonika and France in the First World War, and his crown poem ‘Mab y Bwthyn’ (Caernarfon, 1921), the story of a young Welshman in that war, won immediate popularity. He was twice Archdruid, and in 1963 his native town made him an honorary freeman.[[cite:pm-cyna-dwb]]",
     "## Visiting",
-    "In the 1890s Solomon Andrews of Cardiff built the promenade, the roads and houses of the West End and a tramway to Llanbedrog, whose trams ran until a storm wrecked the track in 1927.[[cite:g23-coflein-pwllheli]] The market is still held each Wednesday, and the National Eisteddfod of 1925, the year Plaid was founded here, was held in the town.[[cite:g23-coflein-pwllheli,g23-canrif-1925]] Hafan Pwllheli, on the south side of Llŷn, is one of the finest marinas in Wales, with some of the best sailing waters in the UK.[[cite:g23-hafan]]",
+    "In the 1890s Solomon Andrews of Cardiff built the promenade, the roads and houses of the West End and a tramway to Llanbedrog, whose trams ran until a storm wrecked the track in 1927.[[cite:g23-coflein-pwllheli]] Hafan Pwllheli, on the south side of Llŷn, is one of the finest marinas in Wales, with some of the best sailing waters in the UK.[[cite:g23-hafan]]",
 ], cy=[
     "Pwllheli, y ‘pwll heli’, yw tref farchnad Llŷn. Mae wedi dal ei siarter ers 1355, ac yn 1925 gwelodd lansio Plaid Cymru.[[cite:g23-coflein-pwllheli,g14-dwb-valentine]]",
     "|| Siarter bwrdeistref | 1355[[cite:g23-coflein-pwllheli]]",
@@ -445,7 +445,7 @@ LONG["town-pwllheli"] = dict(rich=True, en=[
     "## Cynan",
     "Ganed y bardd Cynan ym Mhwllheli ar 14 Ebrill 1895 ac aeth i’r ysgol yn y dref. Gwasanaethodd yn Salonica ac yn Ffrainc yn y Rhyfel Byd Cyntaf, a daeth ei bryddest goronog ‘Mab y Bwthyn’ (Caernarfon, 1921), hanes llanc o Gymro yn y rhyfel hwnnw, yn boblogaidd ar unwaith. Bu’n Archdderwydd ddwywaith, ac yn 1963 gwnaeth ei dref enedigol ef yn rhyddfreiniwr.[[cite:pm-cyna-dwb]]",
     "## Ymweld",
-    "Yn yr 1890au cododd Solomon Andrews o Gaerdydd y promenâd, ffyrdd a thai’r West End a thramffordd i Lanbedrog, a redodd nes i storm ddryllio’r cledrau yn 1927.[[cite:g23-coflein-pwllheli]] Cynhelir y farchnad o hyd bob dydd Mercher, ac yn y dref y cynhaliwyd Eisteddfod Genedlaethol 1925, y flwyddyn y sefydlwyd Plaid yma.[[cite:g23-coflein-pwllheli,g23-canrif-1925]] Mae Hafan Pwllheli, ar ochr ddeheuol Llŷn, yn un o farinas gorau Cymru, gyda rhai o’r dyfroedd hwylio gorau yn y Deyrnas Unedig.[[cite:g23-hafan]]",
+    "Yn yr 1890au cododd Solomon Andrews o Gaerdydd y promenâd, ffyrdd a thai’r West End a thramffordd i Lanbedrog, a redodd nes i storm ddryllio’r cledrau yn 1927.[[cite:g23-coflein-pwllheli]] Mae Hafan Pwllheli, ar ochr ddeheuol Llŷn, yn un o farinas gorau Cymru, gyda rhai o’r dyfroedd hwylio gorau yn y Deyrnas Unedig.[[cite:g23-hafan]]",
 ])
 
 LONG["town-porthmadog"] = dict(rich=True, en=[
@@ -454,7 +454,7 @@ LONG["town-porthmadog"] = dict(rich=True, en=[
     "|| Slate shipped a year, 1840s | About 30,000 tons[[cite:g23-lewis-tremadog]]",
     "|| Harbour act | 1821[[cite:g23-lewis-tremadog]]",
     "## Madocks and the Cob",
-    "Madocks bought Tan-yr-Allt in 1798 and by 1800 had won nearly two thousand acres of Penmorfa marsh. Under an act of 1808 he built the Cob, almost a mile long and a hundred feet or more broad at its base, across the mouth of the Traeth Mawr; finished in 1811 at a cost of more than £100,000, it won over 2,700 acres from the sea. An act of 1821 let him make a harbour for ships of 300 tons, and Port Madoc grew up beside it. Tremadog takes its name from Ynys Madog, a rock by the town, though many link it with Madocks himself.[[cite:g23-lewis-tremadog]] Madocks, born in 1773, a Fellow of All Souls and a Radical member of Parliament, had read in Pennant’s Tours of the plans of Sir John Wynn of Gwydir to enclose Traeth Mawr; he planned a railway along the embankment to carry Ffestiniog slate to the port, a plan carried out by Samuel Holland, and he died in Paris in 1828.[[cite:g23-dwb-madocks]]",
+    "Madocks bought Tan-yr-Allt in 1798 and by 1800 had won nearly two thousand acres of Penmorfa marsh. Under an act of 1807 he built the Cob, almost a mile long and a hundred feet or more broad at its base, across the mouth of the Traeth Mawr; finished in 1811 at a cost of more than £100,000, it won over 2,700 acres from the sea. An act of 1821 let him make a harbour for ships of 300 tons, and Port Madoc grew up beside it. Tremadog takes its name from Ynys Madog, a rock by the town, though many link it with Madocks himself.[[cite:g23-lewis-tremadog]] Madocks, born in 1773, a Fellow of All Souls and a Radical member of Parliament, had read in Pennant’s Tours of the plans of Sir John Wynn of Gwydir to enclose Traeth Mawr; he planned a railway along the embankment to carry Ffestiniog slate to the port, a plan carried out by Samuel Holland, and he died in Paris in 1828.[[cite:g23-dwb-madocks]]",
     "## The Ffestiniog Railway",
     "The Ffestiniog Railway, the oldest independent railway company in the world, was authorised by Act of Parliament in 1832, and its loaded slate wagons ran down by gravity from the quarries round Blaenau to the harbour, the empty ones hauled back up by horses. Its first steam engines, Princess and Mountaineer, arrived in 1863. In 1864 it became the first narrow-gauge railway in Britain to receive permission to carry passengers, and its passenger trains began running in January 1865.[[cite:g23-coflein-ffrly,festrail-history]]",
     "## The port",
@@ -467,7 +467,7 @@ LONG["town-porthmadog"] = dict(rich=True, en=[
     "|| Llechi a allforid bob blwyddyn, 1840au | Tua 30,000 tunnell[[cite:g23-lewis-tremadog]]",
     "|| Deddf yr harbwr | 1821[[cite:g23-lewis-tremadog]]",
     "## Madocks a’r Cob",
-    "Prynodd Madocks Dan-yr-Allt yn 1798 ac erbyn 1800 roedd wedi ennill bron i ddwy fil o erwau o forfa Penmorfa. Dan ddeddf 1808 cododd y Cob, bron i filltir o hyd a chan troedfedd neu fwy o led wrth ei waelod, ar draws ceg y Traeth Mawr; fe’i gorffennwyd yn 1811 am fwy na £100,000, ac enillodd dros 2,700 o erwau o’r môr. Trwy ddeddf 1821 cafodd wneud harbwr i longau 300 tunnell, a thyfodd Port Madoc wrth ei ochr. Mae Tremadog yn cymryd ei henw o Ynys Madog, craig ger y dref, er bod llawer yn ei gysylltu â Madocks ei hun.[[cite:g23-lewis-tremadog]] Roedd Madocks, a aned yn 1773, yn Gymrawd All Souls ac yn Aelod Seneddol Radicalaidd, wedi darllen yn Nheithiau Pennant am gynlluniau Syr John Wynn o Wydir i gau’r Traeth Mawr; cynlluniodd reilffordd ar hyd y morglawdd i gario llechi Ffestiniog i’r porthladd, cynllun a wireddwyd gan Samuel Holland, a bu farw ym Mharis yn 1828.[[cite:g23-dwb-madocks]]",
+    "Prynodd Madocks Dan-yr-Allt yn 1798 ac erbyn 1800 roedd wedi ennill bron i ddwy fil o erwau o forfa Penmorfa. Dan ddeddf 1807 cododd y Cob, bron i filltir o hyd a chan troedfedd neu fwy o led wrth ei waelod, ar draws ceg y Traeth Mawr; fe’i gorffennwyd yn 1811 am fwy na £100,000, ac enillodd dros 2,700 o erwau o’r môr. Trwy ddeddf 1821 cafodd wneud harbwr i longau 300 tunnell, a thyfodd Port Madoc wrth ei ochr. Mae Tremadog yn cymryd ei henw o Ynys Madog, craig ger y dref, er bod llawer yn ei gysylltu â Madocks ei hun.[[cite:g23-lewis-tremadog]] Roedd Madocks, a aned yn 1773, yn Gymrawd All Souls ac yn Aelod Seneddol Radicalaidd, wedi darllen yn Nheithiau Pennant am gynlluniau Syr John Wynn o Wydir i gau’r Traeth Mawr; cynlluniodd reilffordd ar hyd y morglawdd i gario llechi Ffestiniog i’r porthladd, cynllun a wireddwyd gan Samuel Holland, a bu farw ym Mharis yn 1828.[[cite:g23-dwb-madocks]]",
     "## Rheilffordd Ffestiniog",
     "Awdurdodwyd Rheilffordd Ffestiniog, y cwmni rheilffordd annibynnol hynaf yn y byd, gan Ddeddf Seneddol yn 1832, a rholiai ei wagenni llawn llechi i lawr drwy ddisgyrchiant o’r chwareli o amgylch Blaenau i’r harbwr, a cheffylau’n tynnu’r rhai gwag yn ôl i fyny. Cyrhaeddodd ei pheiriannau stêm cyntaf, Princess a Mountaineer, yn 1863. Yn 1864 hi oedd y rheilffordd gul gyntaf ym Mhrydain i gael caniatâd i gario teithwyr, a dechreuodd ei threnau teithwyr redeg ym mis Ionawr 1865.[[cite:g23-coflein-ffrly,festrail-history]]",
     "## Y porthladd",
@@ -1920,7 +1920,7 @@ LONG["town-rhosllannerchrugog"] = dict(rich=True, en=[
     "## The Stiwt",
     "The miners built their Institute, the Stiwt, in 1924–26, a hall of red brick and pale stone with a fine galleried auditorium. It closed in 1977 but was opened again, and today it is a theatre.[[cite:g24-coflein-stiwt]]",
     "## The Eisteddfod",
-    "The National Eisteddfod came to Rhos in 1945, and again in 1961 as the Eisteddfod of Dyffryn Maelor. The Stiwt, closed in 1977, has opened again as a theatre.[[cite:g24-eisteddfod-places,g24-coflein-stiwt]]",
+    "The National Eisteddfod came to Rhos in 1945, and again in 1961 as the Eisteddfod of Dyffryn Maelor.[[cite:g24-eisteddfod-places,g24-coflein-stiwt]]",
 ], cy=[
     "Pentref glowyr a chapeli uwchben Wrecsam yw Rhosllannerchrugog, neu Rhos i bawb. Cododd ei glowyr eu neuadd fawr eu hunain, y Stiwt, a daeth yr Eisteddfod Genedlaethol yma ddwywaith.[[cite:g24-coflein-stiwt,g24-coflein-rhos-chapels,g24-eisteddfod-places]]",
     "|| Y Stiwt | Sefydliad y Glowyr, codwyd 1924–26[[cite:g24-coflein-stiwt]]",
@@ -1935,7 +1935,7 @@ LONG["town-rhosllannerchrugog"] = dict(rich=True, en=[
     "## Y Stiwt",
     "Cododd y glowyr eu Sefydliad, y Stiwt, yn 1924–26, neuadd o frics coch a cherrig golau ag awditoriwm galerïog gwych. Caeodd yn 1977 ond fe’i hailagorwyd, a heddiw mae’n theatr.[[cite:g24-coflein-stiwt]]",
     "## Yr Eisteddfod",
-    "Daeth yr Eisteddfod Genedlaethol i Rosllannerchrugog yn 1945, ac eto yn 1961 fel Eisteddfod Dyffryn Maelor. Mae’r Stiwt, a gaeodd yn 1977, wedi ailagor yn theatr.[[cite:g24-eisteddfod-places,g24-coflein-stiwt]]",
+    "Daeth yr Eisteddfod Genedlaethol i Rosllannerchrugog yn 1945, ac eto yn 1961 fel Eisteddfod Dyffryn Maelor.[[cite:g24-eisteddfod-places,g24-coflein-stiwt]]",
 ])
 LONG["town-ruabon"] = dict(rich=True, en=[
     "Ruabon, Rhiwabon, takes its name from ‘Mabon’s hill’, and lies between Offa’s Dyke on its west and Wat’s Dyke on its east. A warrior-poet, a harper, a preacher and a historian have all made their name here.[[cite:g24-cpat-ruabon,pv-parry-dwb,pt-apjohn-dwb,g24-dwb-powel]]",

@@ -95,7 +95,7 @@ ADD["book:peniarth-28"] = dict(
 ADD["town:town-ruabon"] = dict(
     en=[
         "## Between Two Dykes",
-        "The story of Ruabon begins long before Wynnstay and the Football Association, with two great earthworks. The village grew up between the dykes of the old English kings, Offa’s Dyke about 600 metres to its west and Wat’s Dyke less than a mile to its east, and Samuel Lewis noted that near the village the two come within a quarter of a mile of each other.[[cite:g24-cpat-ruabon,g24-lewis-ruabon]]",
+        "The story of Ruabon begins long before Wynnstay and the Football Association, with two great earthworks. The village grew up between the dykes of the old English kings, Offa’s Dyke about a third of a mile to its west and Wat’s Dyke less than a mile to its east, and Samuel Lewis noted that near the village the two come within a quarter of a mile of each other.[[cite:g24-cpat-ruabon,g24-lewis-ruabon]]",
         "Offa was king of Mercia from AD 757 to 796, one of the most powerful of the early English kings. J. E. Lloyd traced his dyke from Treuddyn by Adwy’r Clawdd, ‘the Gap in the Dyke’, past Ruabon and through Chirk Castle Park, and on to Knighton, whose Welsh name, Tref-y-clawdd, means the town on the dyke. In AD 796, the year Offa died, a battle was fought at Rhuddlan.[[cite:f5c-lloyd1-offa]]",
         "The dyke did not hold the Cymry back for ever. In Flintshire, Lloyd showed, the Cymry won back the land, and English names were made Welsh: Preston became Prestatyn, Westbury became Gwespyr and Bishopstree became Bistre.[[cite:f5c-lloyd1-offa]]",
         "## Wynnstay and Its Park",
@@ -112,7 +112,7 @@ ADD["town:town-ruabon"] = dict(
     ],
     cy=[
         "## Rhwng dau glawdd",
-        "Mae stori Rhiwabon yn dechrau ymhell cyn Wynnstay a’r Gymdeithas Bêl-droed, gyda dau glawdd mawr. Tyfodd y pentref rhwng cloddiau hen frenhinoedd Lloegr, Clawdd Offa tua 600 metr i’r gorllewin a Chlawdd Wat lai na milltir i’r dwyrain, a nododd Samuel Lewis fod y ddau, ger y pentref, yn dod o fewn chwarter milltir i’w gilydd.[[cite:g24-cpat-ruabon,g24-lewis-ruabon]]",
+        "Mae stori Rhiwabon yn dechrau ymhell cyn Wynnstay a’r Gymdeithas Bêl-droed, gyda dau glawdd mawr. Tyfodd y pentref rhwng cloddiau hen frenhinoedd Lloegr, Clawdd Offa tua thraean milltir i’r gorllewin a Chlawdd Wat lai na milltir i’r dwyrain, a nododd Samuel Lewis fod y ddau, ger y pentref, yn dod o fewn chwarter milltir i’w gilydd.[[cite:g24-cpat-ruabon,g24-lewis-ruabon]]",
         "Roedd Offa yn frenin Mersia o 757 hyd 796 OC, un o’r grymusaf o frenhinoedd cynnar Lloegr. Olrheiniodd J. E. Lloyd ei glawdd o Dreuddyn heibio i Adwy’r Clawdd, heibio i Riwabon a thrwy Barc Castell y Waun, ac ymlaen i Drefyclawdd, y dref ar y clawdd. Yn 796 OC, y flwyddyn y bu farw Offa, ymladdwyd brwydr yn Rhuddlan.[[cite:f5c-lloyd1-offa]]",
         "Ni ddaliodd y clawdd y Cymry yn ôl am byth. Yn sir y Fflint, dangosodd Lloyd, enillodd y Cymry’r tir yn ôl, a throwyd enwau Saesneg yn Gymraeg: aeth Preston yn Brestatyn, Westbury yn Wespyr a Bishopstree yn Fistre.[[cite:f5c-lloyd1-offa]]",
         "## Wynnstay a’i barc",
