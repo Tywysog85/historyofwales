@@ -111,8 +111,9 @@ import treasures_text as _TT  # noqa: E402  the fuller page on the Thirteen Trea
 FIGS = {**FIGS, **_TT.FIGS}
 CITES = {**CITES, **_TT.CITES}
 REFS["text-treasures"] = dict(items=_TT.REFS + [i for i in REFS["text-treasures"]["items"] if i not in _TT.REFS])
-import ms_images as _MS  # noqa: E402  the manuscript pages themselves, for texts never printed before 1925
+import ms_images as _MS  # noqa: E402  photographs of the manuscript pages that hold the texts
 FIGS = {**FIGS, **_MS.FIGS}
+CITES = {**CITES, **_MS.CITES}
 for _k, (_en, _cy) in _MS.EXTRA.items():
     if _k == "treasures":  # printed in 1802; the page shows the manuscript in its own words (src/treasures_text.py)
         continue
