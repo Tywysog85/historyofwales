@@ -18,7 +18,7 @@ CITES["pm-bjos-cy"] = src("Wicipedia", "Wicipedia", "Brian David Josephson", "We
                           url="https://cy.wikipedia.org/wiki/Brian_David_Josephson", lang="cy")
 LONG["brian-josephson"] = dict(
     en=[
-        "Brian Josephson predicted the effect that bears his name in 1962, when he was a 22-year-old student. He shared the 1973 Nobel Prize in Physics for that work. The Josephson effect, which carries his name, underpins technologies such as the SQUID and the most precise standards of voltage.[[cite:g58-nobel-josephson-facts,g58-cam-josephson]]",
+        "Brian Josephson predicted the effect that bears his name in 1962, when he was a 22-year-old student. He shared the 1973 Nobel Prize in Physics for that work. The Josephson effect underpins technologies such as the SQUID and the most precise standards of voltage.[[cite:g58-nobel-josephson-facts,g58-cam-josephson]]",
         "|| Born | 4 January 1940, Cardiff[[cite:g58-nobel-josephson-bio,g58-nobel-josephson-facts]]",
         "|| School | Cardiff High School[[cite:g58-nobel-josephson-bio]]",
         "|| Discovery | The Josephson effect, 1962[[cite:g58-cam-josephson,g58-nobel-josephson-facts]]",
