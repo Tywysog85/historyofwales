@@ -460,7 +460,7 @@ LONG["Dafydd ap Gwilym"] = dict(
         "Dafydd knew the fashions of Europe. Dyddgu is the distant beauty of the literature of courtly love, Morfudd is like the wives of the French fabliaux, and the creative use he made of the conventions of Europe shows how well they were known in Wales by his day.[[cite:pg-dafydd-dwb]]",
         "But as Thomas Parry put it, “Dafydd soars far above all influences”. In poems of nature and love he far exceeded the poets of his day, “not only in amount but also in inspiration”, and Parry wrote that his idea of the poem as the ordered work of a single mood “is not matched in the works of any other Welsh poet until the present time”.[[cite:dg-dwb-parry]]",
         "!! harper",
-        "Six and a half centuries on, he is regarded by many as Wales’s greatest poet of any age, and his poems are still read and sung: at the launch of the Swansea edition in 2007, Meredydd Evans sang three of them to the harp.[[cite:pg-dafydd-dwb,dg-net-team]]",
+        "Six and a half centuries on, he is regarded by many as Wales’s greatest poet of any age, and his poems are still read and sung.[[cite:pg-dafydd-dwb,dg-net-team]]",
         "!! links",
     ],
     cy=[
@@ -567,7 +567,7 @@ LONG["Dafydd ap Gwilym"] = dict(
         "Roedd Dafydd yn adnabod ffasiynau Ewrop. Dyddgu yw harddwch pell llenyddiaeth y serch cwrtais, mae Morfudd yn debyg i wragedd fabliaux Ffrainc, ac mae’r defnydd creadigol a wnaeth o gonfensiynau Ewrop yn dangos mor dda yr oeddent yn hysbys yng Nghymru erbyn ei ddydd ef.[[cite:pg-dafydd-dwb]]",
         "Ond fel y dywedodd Thomas Parry, mae Dafydd yn esgyn ymhell uwchlaw pob dylanwad. Mewn cerddi natur a serch rhagorodd ymhell ar feirdd ei oes, nid yn unig o ran nifer ond hefyd o ran ysbrydoliaeth, ac ysgrifennodd Parry nad oes bardd Cymraeg arall hyd heddiw wedi cyrraedd ei syniad am y gerdd fel gwaith trefnus un naws.[[cite:dg-dwb-parry]]",
         "!! harper",
-        "Chwe chanrif a hanner yn ddiweddarach mae llawer yn ei ystyried yn fardd mwyaf Cymru o unrhyw oes, ac mae ei gerddi’n dal i gael eu darllen a’u canu: yn lansiad argraffiad Abertawe yn 2007, canodd Meredydd Evans dair ohonynt i gyfeiliant y delyn.[[cite:pg-dafydd-dwb,dg-net-team]]",
+        "Chwe chanrif a hanner yn ddiweddarach mae llawer yn ei ystyried yn fardd mwyaf Cymru o unrhyw oes, ac mae ei gerddi’n dal i gael eu darllen a’u canu.[[cite:pg-dafydd-dwb,dg-net-team]]",
         "!! links",
     ],
     refs=[DAFYDD_NET, CERDDI, PARRY_GDG, GWYNETH_THOMAS, BROMWICH, FULTON, GRUFFYDD, CERDD_DAFOD, HOPWOOD, PARRY, JOHNSTON],

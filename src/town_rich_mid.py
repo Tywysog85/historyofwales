@@ -1445,7 +1445,7 @@ LONG["town-narberth"] = dict(rich=True, en=[
     "## The Mortimers",
     "The castle came to the Mortimers through Maud de Braose, wife of Roger Mortimer, and was taken out of their hands in 1402, when Edmund Mortimer joined Owain Glyndŵr. Centuries later the poet Waldo Williams went to school at Narberth County School.[[cite:g03-mortimer-narberth,pm-wald-dwb]]",
     "## Tudor times",
-    "In 1516 the castle was granted to Sir Rhys ap Thomas. It went back to the Crown in 1531 and was said then to be in decay, but people were still living in it as late as 1657.[[cite:g03-cadw-narberth-castle]]",
+    "In 1516 the castle was granted to Sir Rhys ap Thomas. It went back to the Crown in 1531 and was said then to be in decay.[[cite:g03-cadw-narberth-castle]]",
 ], cy=[
     "Mae Arberth yn dwyn enw prif lys Pwyll, Pendefig Dyfed, yn y Mabinogi, a bu amddiffynfa yma ers yr hen amser.[[cite:g01-parker-pwyll,g03-mortimer-narberth]]",
     "|| Mabinogi | y Gainc Gyntaf a’r Drydedd Gainc[[cite:g01-parker-pwyll,g01-parker-manawydan]]",
@@ -1460,7 +1460,7 @@ LONG["town-narberth"] = dict(rich=True, en=[
     "## Y Mortimeriaid",
     "Daeth y castell i’r Mortimeriaid drwy Maud de Braose, gwraig Roger Mortimer, ac fe’i cymerwyd o’u dwylo yn 1402, pan ymunodd Edmund Mortimer ag Owain Glyndŵr. Ganrifoedd yn ddiweddarach aeth y bardd Waldo Williams i Ysgol Sir Arberth.[[cite:g03-mortimer-narberth,pm-wald-dwb]]",
     "## Oes y Tuduriaid",
-    "Yn 1516 rhoddwyd y castell i Syr Rhys ap Thomas. Aeth yn ôl i’r Goron yn 1531, a dywedid bryd hynny ei fod yn dadfeilio, ond roedd pobl yn dal i fyw ynddo mor ddiweddar â 1657.[[cite:g03-cadw-narberth-castle]]",
+    "Yn 1516 rhoddwyd y castell i Syr Rhys ap Thomas. Aeth yn ôl i’r Goron yn 1531, a dywedid bryd hynny ei fod yn dadfeilio.[[cite:g03-cadw-narberth-castle]]",
 ])
 LONG["town-crymych"] = dict(rich=True, en=[
     "Crymych, in the Preseli hills, is one of the few communities in Pembrokeshire where most people speak Welsh: 60% in 2011, against under 14% in the county as a whole.[[cite:g03-bbc-crymych-welsh]]",
@@ -2009,7 +2009,7 @@ LONG["town-newcastle-emlyn"] = dict(rich=True, en=[
     "|| Isaac Carter’s press at Adpar | 1718[[cite:pt-carter-dwb]]",
     "|| Allen Raine born | 6 October 1836[[cite:g03-dwb-allenraine]]",
     "## The castle",
-    "The new castle was built by Maredudd ap Rhys Gryg, who was given Emlyn by Earl Gilbert Marshal between 1234 and 1241. In 1285 his son Rhys ap Maredudd received the castle with his wife Ada de Hastings; he rose against Edward I on 8 June 1287 and held it until 20 January 1288. In July 1403 Owain Glyndŵr took it.[[cite:g03-gatehouse-emlyn,g03-dwb-rhysapm,gl-ogs-1403]]",
+    "The new castle was built by Maredudd ap Rhys Gryg, who was given Emlyn by Earl Gilbert Marshal between 1234 and 1241. In 1285 his son Rhys ap Maredudd received the castle with his wife Ada de Hastings; he rose against Edward I on 8 June 1287, seized the castle again that November and held it until 20 January 1288. In July 1403 Owain Glyndŵr took it.[[cite:g03-gatehouse-emlyn,g03-dwb-rhysapm,gl-ogs-1403]]",
     "## The first press",
     "In 1718 Isaac Carter set up the first permanent printing press in Wales at Adpar, also called Trefhedyn, across the Teifi. Its first known works were two Welsh songs, among them Alban Thomas’s Cân o Senn i’w hen Feistr Tobacco, and about 1725 the press moved to Carmarthen.[[cite:pt-carter-dwb]]",
     "## Evan Roberts",
@@ -2017,12 +2017,12 @@ LONG["town-newcastle-emlyn"] = dict(rich=True, en=[
     "## The town",
     "The Town Hall and market hall, dated 1892 and designed by David Jenkins of Llandeilo, stands with its clock tower on the old market place. The novelist Allen Raine was born in Bridge Street in 1836, and her first venture, the little magazine Home Sunshine, was printed in the town.[[cite:g03-cadw-nce-townhall,g03-dwb-allenraine]]",
 ], cy=[
-    "Tyfodd Castellnewydd Emlyn o amgylch ei gastell, a dros y Teifi yn Adpar dechreuodd y wasg argraffu barhaol gyntaf yng Nghymru weithio yn 1718.[[cite:g03-dwb-rhysapm,pt-carter-dwb]]",
+    "Tyfodd Castellnewydd Emlyn o amgylch ei gastell, a thros y Teifi yn Adpar dechreuodd y wasg argraffu barhaol gyntaf yng Nghymru weithio yn 1718.[[cite:g03-dwb-rhysapm,pt-carter-dwb]]",
     "|| Codwyd y castell gan | Faredudd ap Rhys Gryg[[cite:g03-gatehouse-emlyn]]",
     "|| Gwasg Isaac Carter yn Adpar | 1718[[cite:pt-carter-dwb]]",
     "|| Geni Allen Raine | 6 Hydref 1836[[cite:g03-dwb-allenraine]]",
     "## Y castell",
-    "Codwyd y castell newydd gan Faredudd ap Rhys Gryg, a gafodd Emlyn gan yr Iarll Gilbert Marshal rhwng 1234 a 1241. Yn 1285 cafodd ei fab Rhys ap Maredudd y castell gyda’i wraig Ada de Hastings; cododd yn erbyn Edward I ar 8 Mehefin 1287 a’i ddal hyd 20 Ionawr 1288. Ym mis Gorffennaf 1403 cipiodd Owain Glyndŵr ef.[[cite:g03-gatehouse-emlyn,g03-dwb-rhysapm,gl-ogs-1403]]",
+    "Codwyd y castell newydd gan Faredudd ap Rhys Gryg, a gafodd Emlyn gan yr Iarll Gilbert Marshal rhwng 1234 a 1241. Yn 1285 cafodd ei fab Rhys ap Maredudd y castell gyda’i wraig Ada de Hastings; cododd yn erbyn Edward I ar 8 Mehefin 1287, cipiodd y castell eto’r mis Tachwedd hwnnw a’i ddal hyd 20 Ionawr 1288. Ym mis Gorffennaf 1403 cipiodd Owain Glyndŵr ef.[[cite:g03-gatehouse-emlyn,g03-dwb-rhysapm,gl-ogs-1403]]",
     "## Y wasg gyntaf",
     "Yn 1718 sefydlodd Isaac Carter y wasg argraffu barhaol gyntaf yng Nghymru yn Adpar, a elwir hefyd yn Drefhedyn, dros y Teifi. Ei gweithiau cyntaf hysbys oedd dwy gân Gymraeg, yn eu plith Cân o Senn i’w hen Feistr Tobacco gan Alban Thomas, a thua 1725 symudodd y wasg i Gaerfyrddin.[[cite:pt-carter-dwb]]",
     "## Evan Roberts",
