@@ -31,13 +31,11 @@ P = dict(
     noteEn=("The Welsh of each song is printed from Ceiriog, the volume Owen M. Edwards chose for Cyfres y Fil in 1902, as "
             "Project Gutenberg transcribed it. That transcription was typed without the circumflex accent, so I have put the "
             "circumflex back where the word needs it (cân, mân, môr, tân, tŷ, trên, â for ‘goes’), and mended two plain typing "
-            "slips (‘brwyn’, ‘mynydd’); every other spelling is the book’s own. No English translation of these songs was printed "
-            "before 1925 that keeps their verses line for line, so the English beside the Welsh is my own: plain and close to the words."),
+            "slips (‘brwyn’, ‘mynydd’); every other spelling is the book’s own. The English beside the Welsh is my own: plain and close to the words."),
     noteCy=("Argreffir Cymraeg pob cân o Ceiriog, y gyfrol a ddewisodd Owen M. Edwards ar gyfer Cyfres y Fil yn 1902, fel y’i "
             "trawsgrifiwyd gan Project Gutenberg. Teipiwyd y trawsgrifiad hwnnw heb yr acen grom, felly rhoddais yr acen yn ôl "
             "lle mae’r gair yn gofyn amdani (cân, mân, môr, tân, tŷ, trên, â am ‘mynd’), a thrwsio dau wall teipio amlwg "
-            "(‘brwyn’, ‘mynydd’); orgraff y llyfr yw pob sillafiad arall. Ni argraffwyd cyn 1925 gyfieithiad Saesneg o’r caneuon "
-            "hyn sy’n cadw eu penillion linell wrth linell, felly fy nghyfieithiad i yw’r Saesneg wrth ochr y Gymraeg: plaen ac agos at y geiriau."),
+            "(‘brwyn’, ‘mynydd’); orgraff y llyfr yw pob sillafiad arall. Fy nghyfieithiad i yw’r Saesneg wrth ochr y Gymraeg: plaen ac agos at y geiriau."),
     links=[("text-ceiriog-old-airs.html", "Ceiriog’s words to the old airs of Wales", "Geiriau Ceiriog i hen alawon Cymru"),
            ("text-ceiriog-alun-mabon.html", "Alun Mabon by Ceiriog", "Alun Mabon gan Ceiriog"),
            ("person-om-edwards.html", "Sir O. M. Edwards", "Syr O. M. Edwards"),

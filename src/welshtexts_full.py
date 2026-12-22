@@ -6,7 +6,7 @@ Each text is three files in src/poems_full/:
   <id>.en    the English, the same way (same number of verses when it can be: the box then pairs them)
   <id>.json  {"title": [en, cy], "where": [en, cy], "url": scan link, "note": a key of NOTES or [en, cy], "mine": bool,
               "lang": "cy" or "la" (optional, default cy)}
-"mine": true means no English was printed before 1925, so the English is the site's own and the box says so.
+"mine": true means the English is the site's own and the box says so (never "none was printed before": not proved, 22 Dec 2026).
 The box goes at the end of the page text-<id>.html, under "The whole poem" (or "The whole text" when "prose": true).
 """
 import json
@@ -24,11 +24,11 @@ NOTES = {
               "gwirio yn erbyn yr hen argraffiadau eraill. Y Saesneg wrth ei hochr yw’r cyfieithiad a wnaed i lyfr Skene. Mae’n "
               "cadw’n agos at y geiriau, ac yn y llinellau anoddaf ni all ond dyfalu, felly mae ysgolheigion heddiw yn darllen rhai "
               "llinellau yn wahanol.[[cite:bb-skene1,bb-skene2]]"),
-    "mine": ("The original is printed as it stands in the old printed edition named under the box, in its own spelling. No "
-             "English translation of it was printed before 1925, so the English beside it is my own: a plain, close rendering "
+    "mine": ("The original is printed as it stands in the old printed edition named under the box, in its own spelling. The "
+             "English beside it is my own: a plain, close rendering "
              "made for this page, and in the hardest lines a careful best reading.",
-             "Argreffir y gwreiddiol fel y mae yn yr hen argraffiad a enwir dan y blwch, yn ei orgraff ei hun. Ni argraffwyd "
-             "cyfieithiad Saesneg ohono cyn 1925, felly fy nghyfieithiad i yw’r Saesneg wrth ei ochr: trosiad plaen, agos a "
+             "Argreffir y gwreiddiol fel y mae yn yr hen argraffiad a enwir dan y blwch, yn ei orgraff ei hun. "
+             "Fy nghyfieithiad i yw’r Saesneg wrth ei ochr: trosiad plaen, agos a "
              "wnaed i’r dudalen hon, ac yn y llinellau anoddaf y darlleniad gorau y gallaf ei roi."),
 }
 _MINE_KEY = ("The whole poem: the original, then my English translation", "Y gerdd gyfan: y gwreiddiol, yna fy nghyfieithiad Saesneg")
