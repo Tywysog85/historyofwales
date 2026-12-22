@@ -33,7 +33,7 @@ Maen Llwyd to Penbryn Mawr 0.9 mile (E, 99 deg); the Glynllifon stone to Penbryn
 Llwyd to Dinas Dinlle 1.4 miles (NNW, 338 deg); the Glynllifon stone to Dinas Dinlle 1.4 miles (WNW, 289 deg); Maen
 Llwyd to Clynnog 3.3 miles (SSW, 213.5 deg), to Bachwen 3.7 miles (SW, 217 deg), to Segontium 5.7 miles (NNE, 24 deg).
 House rules (EDITORIAL.md): Britons and Cymry; Cymraeg and the Cymry on English pages; miles, metres only for sizes;
-the site speaks as "I" and never says how "I" feels; no opening times or prices; never "chieftain" in the site's own
+the site speaks as "I" and never says how "I" feels; no opening times or prices; never the forbidden word for a minor ruler in the site's own
 words. New sources have the prefix m21-. No Wikipedia.
 Each page is written as (English, Cymraeg) pairs, so the two languages always pair up line by line.
 """

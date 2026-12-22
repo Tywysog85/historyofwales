@@ -34,7 +34,7 @@ miles (NNE), to Hafotty 2.9 miles (NE), to Canovium 3.9 miles (ESE), to Segontiu
 Hafotty 1.0 mile (NNE), to Maen Crwn 1.0 mile (NNW), to Maen y Bardd 1.1 miles (S), to the Druids' Circle 1.2 miles
 (WNW); Hafotty to Maen Crwn 1.0 mile (W), to Canovium 3.4 miles (SSE); Maen Crwn to the Druids' Circle 0.6 mile (WSW).
 House rules (EDITORIAL.md): Britons and Cymry; Cymraeg and the Cymry on English pages; miles, metres only for sizes;
-the site speaks as "I" and never says how "I" feels; no opening times or prices; never "chieftain". New sources have
+the site speaks as "I" and never says how "I" feels; no opening times or prices; never the word for a minor ruler that the house rules forbid. New sources have
 the prefix m20-. No Wikipedia.
 Each page is written as (English, Cymraeg) pairs, so the two languages always pair up line by line.
 """
