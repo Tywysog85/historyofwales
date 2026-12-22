@@ -428,7 +428,7 @@ _cc("ct-cc-chair", "The Eisteddfod Chair",
 
 LONG["cardigan"] = dict(
     en=[
-        "Castell Aberteifi stands on a low hill above the Teifi, just where the old stone bridge crosses from Ceredigion into "
+        "Cardigan Castle, Castell Aberteifi in Welsh, stands on a low hill above the Teifi, just where the old stone bridge crosses from Ceredigion into "
         "Pembrokeshire. Here the Lord Rhys built a castle of stone and mortar in 1171, the first stone castle believed to have "
         "been built by a Welshman, and here at Christmas 1176 he held the first eisteddfod of which there is trustworthy record. "
         "Few castles in Wales have seen so many sieges, and none has given the nation a greater gift.[[cite:ct-lloyd-1110,ct-cc-timeline,ct-lloyd-1176]]",

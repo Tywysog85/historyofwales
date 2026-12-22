@@ -43,7 +43,7 @@ GROW["cilmeri"] = dict(en=[
     "## Cefn-y-Bedd",
     "The place where he fell, on 11 December 1282, is also called Cefn-y-Bedd, the ridge of the grave. His head was sent to London, and his body was buried by the Cistercians of Cwm Hir, an order he held dear.[[cite:bt-cilmeri-org,g07-dwb-llywg,bt-irfon-lloyd]]",
     "## Around Cilmeri",
-    "Cilmeri lies some 2 miles west of Builth Wells. The spot where Llywelyn is said to have fallen was marked in 1902 by a stone obelisk, replaced in 1956 by a block of granite from Trefor Quarry in his native Caernarfonshire.[[cite:g02-coflein-cilmeri,g02-cadw-cilmeri]]",
+    "Cilmeri lies some 2 miles west of Builth Wells.[[cite:g02-coflein-cilmeri,g02-cadw-cilmeri]]",
 ], cy=[
     "## Tywysog Cymru trwy gytundeb",
     "Roedd Llywelyn yn ŵyr i Lywelyn Fawr, yn fab i Ruffudd ac i Senena. Yn 1257 trechodd y Cymry fyddin Seisnig yng Nghoed Llathen a Chymerau, ac yn 1258 talodd y tywysogion eraill wrogaeth iddo a chymerodd y teitl Tywysog Cymru. Trwy Gytundeb Trefaldwyn yn 1267 cydnabu Harri III ef yn Dywysog Cymru; yn gyfnewid cytunodd Llywelyn i dalu 25,000 o forciau i’r Goron fesul rhandaliad blynyddol.[[cite:g05-dwb-llew2,g07-coflein-llathen,g07-lloyd-montgomery,g72-lloyd-montgomery]]",
@@ -54,7 +54,7 @@ GROW["cilmeri"] = dict(en=[
     "## Cefn-y-Bedd",
     "Gelwir y fan lle syrthiodd, ar 11 Rhagfyr 1282, hefyd yn Gefn-y-Bedd. Anfonwyd ei ben i Lundain, a chladdwyd ei gorff gan Sistersiaid Cwm Hir, urdd a oedd yn annwyl iddo.[[cite:bt-cilmeri-org,g07-dwb-llywg,bt-irfon-lloyd]]",
     "## O gwmpas Cilmeri",
-    "Mae Cilmeri ryw 2 filltir i’r gorllewin o Lanfair-ym-Muallt. Nodwyd y fan lle dywedir i Lywelyn syrthio yn 1902 gan obelisg carreg, a ddisodlwyd yn 1956 gan floc o wenithfaen o Chwarel Trefor yn ei sir enedigol, Sir Gaernarfon.[[cite:g02-coflein-cilmeri,g02-cadw-cilmeri]]",
+    "Mae Cilmeri ryw 2 filltir i’r gorllewin o Lanfair-ym-Muallt.[[cite:g02-coflein-cilmeri,g02-cadw-cilmeri]]",
 ])
 
 
@@ -66,7 +66,7 @@ GROW["strataflorida"] = dict(en=[
     "## The Lord Rhys and his abbeys",
     "Ystrad Fflur was seen as the Lord Rhys’s own foundation, and he confirmed its lands in a charter of 1184; he also founded Talley for the Premonstratensian canons. He died on 28 April 1197, and the chronicle of the princes called him the head and shield and strength of the South and of all Wales.[[cite:g07-cadw-strata,g04-cadw-talley,pm-rhys-dwb,g04-bj-1197]]",
     "## Faithful to the end",
-    "Through the thirteenth century the abbey stood firmly for the Welsh cause: in 1238 Llywelyn the Great summoned the princes here to swear fealty to his son Dafydd, and the Chronicle of the Princes was written here. Dafydd ap Gwilym is buried here, and in October 1401 Henry IV came to Ystrad Fflur on his march against Owain Glyndŵr.[[cite:lp-strataflorida-coflein,g07-cadw-strata,g07-dhi-strata,g06-cadw-lb-strata,gl-ogs-1401]]",
+    "The abbey stood by the Welsh cause into the age of Owain Glyndŵr: in October 1401 Henry IV came to Ystrad Fflur on his march against Owain Glyndŵr.[[cite:lp-strataflorida-coflein,g07-cadw-strata,g07-dhi-strata,g06-cadw-lb-strata,gl-ogs-1401]]",
 ], cy=[
     "## Yr Abad Seisyll a Gerallt",
     "Yng ngwanwyn 1188 daeth Gerallt Gymro a’r Archesgob Baldwin yma o Bont Steffan, sef Llanbedr, a threulio’r nos yn Ystrad Fflur. Teithiodd yr Abad Seisyll, a fu’n pregethu’r Groesgad gyda hwy, ymlaen gyda hwy hyd at Ogledd Cymru.[[cite:g04-gerald-north,g02-gerald-pontstephen]]",
@@ -75,7 +75,7 @@ GROW["strataflorida"] = dict(en=[
     "## Yr Arglwydd Rhys a’i abatai",
     "Ystyrid Ystrad Fflur yn sefydliad yr Arglwydd Rhys ei hun, a chadarnhaodd ei thiroedd mewn siarter yn 1184; sefydlodd hefyd Dalyllychau i’r canoniaid Premonstratensaidd. Bu farw ar 28 Ebrill 1197, a galwodd cronicl y tywysogion ef yn ben a tharian a nerth y De a holl Gymru.[[cite:g07-cadw-strata,g04-cadw-talley,pm-rhys-dwb,g04-bj-1197]]",
     "## Ffyddlon hyd y diwedd",
-    "Drwy’r drydedd ganrif ar ddeg safai’r abaty’n gadarn dros achos y Cymry: yn 1238 galwodd Llywelyn Fawr y tywysogion yma i dyngu llw o ffyddlondeb i’w fab Dafydd, ac yma yr ysgrifennwyd Brut y Tywysogion. Claddwyd Dafydd ap Gwilym yma, ac ym mis Hydref 1401 daeth Harri IV i Ystrad Fflur ar ei ymgyrch yn erbyn Owain Glyndŵr.[[cite:lp-strataflorida-coflein,g07-cadw-strata,g07-dhi-strata,g06-cadw-lb-strata,gl-ogs-1401]]",
+    "Safodd yr abaty dros achos y Cymry hyd oes Owain Glyndŵr: ym mis Hydref 1401 daeth Harri IV i Ystrad Fflur ar ei ymgyrch yn erbyn Owain Glyndŵr.[[cite:lp-strataflorida-coflein,g07-cadw-strata,g07-dhi-strata,g06-cadw-lb-strata,gl-ogs-1401]]",
 ])
 
 

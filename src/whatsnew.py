@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-22", "Burial Chambers and Standing Stones of Anglesey", "Siambrau Claddu a Meini Hirion Môn",
+     "More Monuments of Wales from Anglesey: the great mound of Bryn yr Hen Bobl and the Plas Newydd tombs by the Menai, the Hendrefor chambers and Cremlyn stones of Cwm Cadnant, and Maen Chwyf, the thief stone of Llandyfrydog and Maen Addwyn near Rhosybol.",
+     "Rhagor o Henebion Cymru o Fôn: twmpath mawr Bryn yr Hen Bobl a beddau Plas Newydd ger y Fenai, siambrau Hendrefor a meini Cremlyn yng Nghwm Cadnant, a Maen Chwyf, Carreg Leidr Llandyfrydog a Maen Addwyn ger Rhos-y-bol.",
+     "place-bryn-yr-hen-bobl-and-the-tombs-of-plas-newydd.html"),
     ("2026-12-22", 'Twenty-Four More Old Welsh Texts Told in Full', 'Pedwar ar Hugain yn Rhagor o Hen Destunau Cymraeg yn Llawn',
      'Twenty-four more old Welsh texts now have their full story: the Horses of the Heroes, Melwas and Gwenhwyfar, the Book of Teilo, the Welsh Holy Grail, the Harleian genealogies, the Annals of Owain Glyndŵr, Meilyr’s deathbed song, the elegy for Madog ap Maredudd, Hywel ab Owain’s boast and more.',
      'Mae gan bedwar ar hugain yn rhagor o hen destunau Cymraeg eu stori lawn: Meirch yr Arwyr, Melwas a Gwenhwyfar, Llyfr Teilo, Y Greal Cymraeg, achau Harley, Annales Owain Glyndŵr, Marwysgafn Meilyr, marwnad Madog ap Maredudd, Gorhoffedd Hywel ab Owain a mwy.',
@@ -1405,6 +1409,10 @@ NEWS = [
      "The first pages of the new Monuments of Wales: Gwal y Filiast, Arthur’s Table above the Taf at Llanglydwen, Twlc y Filiast at Llangynog, King’s Quoit on the cliff at Manorbier, and the two Coetan Arthur tombs on St Davids Head and at Cefnamwlch in Llŷn.",
      "Tudalennau cyntaf Henebion Cymru: Gwâl y Filiast, Bwrdd Arthur uwchben afon Taf yn Llanglydwen, Twlc y Filiast yn Llangynog, Coetan y Brenin ar y clogwyn ym Maenorbŷr, a dau feddrod Coetan Arthur ar Benmaen Dewi ac yng Nghefnamwlch yn Llŷn.",
      "place-gwal-y-filiast-llanglydwen.html"),
+    ("2026-12-23", "Six Cantrefi of Morgannwg, Gwent and Ewias", "Chwe Chantref ym Morgannwg, Gwent ac Ewias",
+     "Six more full pages for the Cantrefi of Wales, in English and Cymraeg, completing the south-east: Penychen, from the Thaw to the Taff, with St Cadog’s Llancarfan, Llandaff and the Welsh lords of Meisgyn and Glyn Rhondda; the Cantref Breiniol, with Cardiff, Ifor Bach’s night raid of 1158, Caerphilly and Llywelyn Bren; Gwynllŵg, the land of Gwynllyw, from St Woolos to Ifor Hael and the Chartists of 1839; Gwent Is Coed, with Llanmelin, Caerwent and Caradog ap Gruffudd at Portskewett; Gwent Uwch Coed, with Abergavenny, Raglan, Geoffrey of Monmouth and Glyndŵr at Pwll Melyn; and Ewias, with Saint Clydog, Llanthony and the Black Mountains.",
+     "Chwe thudalen lawn arall i Gantrefi Cymru, yn Saesneg a Chymraeg, sy’n cwblhau’r de-ddwyrain: Penychen, o Ddawan hyd Daf, gyda Llancarfan Sant Cadog, Llandaf ac arglwyddi Cymreig Meisgyn a Glyn Rhondda; y Cantref Breiniol, gyda Chaerdydd, cyrch nos Ifor Bach yn 1158, Caerffili a Llywelyn Bren; Gwynllŵg, tir Gwynllyw, o eglwys Gwynllyw hyd Ifor Hael a Siartwyr 1839; Gwent Is Coed, gyda Llanmelin, Caer-went a Charadog ap Gruffudd ym Mhorth Ysgewin; Gwent Uwch Coed, gyda’r Fenni, Rhaglan, Sieffre o Fynwy a Glyndŵr ym Mhwll Melyn; ac Ewias, gyda Sant Clydog, Llanddewi Nant Hodni a’r Mynyddoedd Duon.",
+     "place-cantref-breiniol.html"),
     ("2026-12-23", "Three Cantrefi of Brycheiniog and Morgannwg", "Tri Chantref ym Mrycheiniog a Morgannwg",
      "Three more full pages for the Cantrefi of Wales, in English and Cymraeg: Cantref Tewdos, from the source of the Usk past Trecastle, Llywel and Y Gaer to Brecon; Cantref Talgarth, round Brychan’s royal seat and Llangorse Lake, where Gerald of Wales records the birds proclaiming Gruffudd ap Rhys the rightful prince; and Gorfynydd in Morgannwg, with the carved crosses and abbey of Margam, Neath Abbey, the lords of Afan, Kenfig under the sand and Llangynwyd of the Mari Lwyd.",
      "Tair tudalen lawn arall i Gantrefi Cymru, yn Saesneg a Chymraeg: Cantref Tewdos, o darddiad Wysg heibio i Drecastell, Llywel a’r Gaer hyd Aberhonddu; Cantref Talgarth, o gwmpas llys brenhinol Brychan a Llyn Syfaddan, lle cofnoda Gerallt Gymro i’r adar gyhoeddi Gruffudd ap Rhys yn dywysog naturiol; a Gorfynydd ym Morgannwg, gyda chroesau cerfiedig ac abaty Margam, Abaty Nedd, arglwyddi Afan, Cynffig dan y tywod a Llangynwyd y Fari Lwyd.",
@@ -4221,6 +4229,7 @@ GROUPS = {
     "place-nevern-castle.html": ['places/nevern-castle', 'places/painscastle-castle', 'places/pencoed-castle'],
     "2026-12-15|person-saints-of-anglesey.html": ['people/saints-of-anglesey', 'people/saints-of-ceredigion', 'people/saints-of-gower-and-glamorgan'],
     '2026-12-14|person-thomas-parry.html': ['people/thomas-jones-ch', 'people/thomas-parry', 'people/r-t-jenkins', 'people/percy-thomas', 'places/canovium-roman-fort', 'places/nidum-roman-fort', 'places/caersws-roman-fort'],
+    "2026-12-23|place-cantref-breiniol.html": ['places/cantref-penychen', 'places/cantref-breiniol', 'places/cantref-gwynllwg', 'places/cantref-gwent-is-coed', 'places/cantref-gwent-uwch-coed', 'places/cantref-ewias'],
     "2026-12-23|place-cantref-talgarth.html": ['places/cantref-tewdos', 'places/cantref-talgarth', 'places/cantref-gorfynydd'],
     "2026-12-23|place-cantref-penfro.html": ['places/cantref-penfro', 'places/cantref-gwarthaf', 'places/cantref-emlyn', 'places/cantref-bychan', 'places/cantref-eginog', 'places/cantref-selyf'],
     "2026-12-23|place-cantref-pebidiog.html": ['places/cantref-pebidiog', 'places/cantref-rhos-dyfed', 'places/cantref-daugleddau'],

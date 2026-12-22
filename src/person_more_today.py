@@ -356,23 +356,15 @@ CITES["pxd-tgt-at"] = wp("2004 Summer Paralympics", "2004_Summer_Paralympics",
     "The 2004 Summer Paralympics were held in Athens from 17 to 28 September, with 135 countries taking part in 517 events across 19 sports; the flame was lit at the Temple of Hephaestus and carried 255 miles through 54 municipalities; at the centre of the opening ceremony in the Olympic Stadium stood a 26-metre plane tree, the 'Tree of Life'; Great Britain came second in the medal table with 35 gold medals; the Games were handed over to Beijing for 2008.",
     "Cynhaliwyd Gemau Paralympaidd yr Haf 2004 yn Athen rhwng 17 a 28 Medi, gyda 135 o wledydd yn cystadlu mewn 517 o gystadlaethau mewn 19 camp; cyneuwyd y fflam yn Nheml Hephaestus a’i chario 255 milltir drwy 54 o fwrdeistrefi; yng nghanol y seremoni agoriadol yn y Stadiwm Olympaidd safai coeden blanwydden 26 metr, ‘Pren y Bywyd’; daeth Prydain yn ail yn y tabl medalau gyda 35 medal aur; trosglwyddwyd y Gemau i Beijing ar gyfer 2008.")
 ADD["tanni-grey-thompson"] = dict(en=[
-    "## Seoul, 1988",
-    "Tanni first competed for Wales in 1984, winning the 100 metres at fifteen at the Junior National Games, and at her first Paralympics, at Seoul in 1988, she won a bronze in the 400 metres.[[cite:g67-bbc-tanni-lastlap,g67-lboro-tanni]]",
     "## Loughborough",
     "She graduated from Loughborough University in 1991 in Politics and Social Administration, and the university gave her an honorary doctorate in 2001. She chaired the Wheelchair Racing Association and lobbied for disability sport.[[cite:g67-lboro-tanni]]",
-    "## The London Marathon",
-    "Tanni won the London Marathon six times, and over her career she set more than thirty world records.[[cite:g67-bbc-tanni-lastlap]]",
-    "## Athens, 2004",
-    "Her last Games were at Athens in 2004, where she won gold in both the 100 and the 400 metres. When she ran her last race in 2007 she had won sixteen Paralympic medals, eleven of them gold, and Lord Coe said that she had dominated her sport for twenty years and gone beyond disability sport.[[cite:g67-bbc-tanni-lastlap]]",
+    "## Last Race, 2007",
+    "Her last Games were at Athens in 2004. When she ran her last race in 2007, Lord Coe said that she had dominated her sport for twenty years and gone beyond disability sport.[[cite:g67-bbc-tanni-lastlap]]",
 ], cy=[
-    "## Seoul, 1988",
-    "Cystadlodd Tanni dros Gymru gyntaf yn 1984, gan ennill y 100 metr yn bymtheg oed yn y Gemau Cenedlaethol Iau, ac yn ei Gemau Paralympaidd cyntaf, yn Seoul yn 1988, enillodd fedal efydd yn y 400 metr.[[cite:g67-bbc-tanni-lastlap,g67-lboro-tanni]]",
     "## Loughborough",
     "Graddiodd o Brifysgol Loughborough yn 1991 mewn Gwleidyddiaeth a Gweinyddiaeth Gymdeithasol, a rhoddodd y brifysgol ddoethuriaeth er anrhydedd iddi yn 2001. Bu’n gadeirydd Cymdeithas Rasio Cadeiriau Olwyn a bu’n lobïo dros chwaraeon anabledd.[[cite:g67-lboro-tanni]]",
-    "## Marathon Llundain",
-    "Enillodd Tanni Farathon Llundain chwe gwaith, a thros ei gyrfa gosododd fwy na deg ar hugain o recordiau byd.[[cite:g67-bbc-tanni-lastlap]]",
-    "## Athen, 2004",
-    "Ei Gemau olaf oedd Athen yn 2004, lle enillodd aur yn y 100 a’r 400 metr. Pan redodd ei ras olaf yn 2007 roedd wedi ennill un ar bymtheg o fedalau Paralympaidd, un ar ddeg ohonynt yn aur, a dywedodd yr Arglwydd Coe ei bod wedi teyrnasu yn ei champ am ugain mlynedd a mynd y tu hwnt i chwaraeon anabledd.[[cite:g67-bbc-tanni-lastlap]]",
+    "## Y Ras Olaf, 2007",
+    "Ei Gemau olaf oedd Athen yn 2004. Pan redodd ei ras olaf yn 2007, dywedodd yr Arglwydd Coe ei bod wedi teyrnasu yn ei champ am ugain mlynedd a mynd y tu hwnt i chwaraeon anabledd.[[cite:g67-bbc-tanni-lastlap]]",
 ])
 
 # ---- Cerys Matthews
@@ -824,13 +816,13 @@ ADD["tori-james"] = dict(en=[
     "## Tenby",
     "Tenby was attacked in August 1405 by the French army that had landed at Milford Haven to join Owain Glyndŵr, after it had struck at Haverfordwest.[[cite:gl-ogs-1405,g03-ogs-1405]]",
     "The town became a resort thanks to Sir William Paxton, who built a public bath house there in 1806–09, with hot and cold baths and a reservoir filled from the sea; over its porch runs a line of Euripides in Greek, ‘The sea cleanses all the evils of men’.[[cite:g03-cadw-paxton-baths]]",
-    "## A mountain with a Welsh name",
+    "## Everest and Crickhowell",
     "The mountain Tori climbed bears the name of George Everest, who was born in 1790, of the Everest family of Gwernvale, near Crickhowell, and went on to be Surveyor General of India; the great Himalayan peak was later named after him. Gwernvale is now a hotel whose restaurant has been renamed the Everest room.[[cite:g02-bbc-everest]]",
 ], cy=[
     "## Dinbych-y-pysgod",
     "Ymosodwyd ar Ddinbych-y-pysgod ym mis Awst 1405 gan y fyddin Ffrengig a laniodd yn Aberdaugleddau i ymuno ag Owain Glyndŵr, wedi iddi daro Hwlffordd.[[cite:gl-ogs-1405,g03-ogs-1405]]",
     "Daeth y dref yn gyrchfan diolch i Syr William Paxton, a gododd faddondy cyhoeddus yno yn 1806–09, â baddonau poeth ac oer a chronfa a lenwid o’r môr; dros ei gyntedd mae llinell o waith Euripides mewn Groeg, ‘Mae’r môr yn glanhau holl ddrygau dynion’.[[cite:g03-cadw-paxton-baths]]",
-    "## Mynydd ag enw Cymreig",
+    "## Everest a Chrucywel",
     "Mae’r mynydd a ddringodd Tori yn dwyn enw George Everest, a aned yn 1790, o deulu Everest Gwernvale, ger Crucywel, ac a aeth yn Brif Syrfëwr India; enwyd y copa mawr yn yr Himalaya ar ei ôl wedyn. Mae Gwernvale bellach yn westy a’i dŷ bwyta wedi’i ailenwi’n ystafell Everest.[[cite:g02-bbc-everest]]",
 ])
 
@@ -867,10 +859,10 @@ ADD["taron-egerton"] = dict(en=[
     "## Aberystwyth",
     "Aberystwyth’s castle was taken by Owain Glyndŵr in the spring of 1404, together with Cricieth and Harlech. The town is home to the National Library of Wales, where in 2023 the peace petition signed by 390,296 women of Wales in 1923 came home from Washington.[[cite:gl-ogs-1404,ma-petition-nlw]]",
     "## The Arts Centre",
-    "Growing up in Aberystwyth, Taron was talked by his friends into joining a youth theatre group at sixteen, and from there he went on to train at RADA. The town’s Arts Centre stands on the university’s Penglais campus. Its Great Hall, opened in 1970 to hold up to 1,500 people at a cost of £278,000, was designed by Dale Owen of Sir Percy Thomas and Son, and the Welsh artist David Tinker made the cast aluminium sculpture on its screen wall. With its concourse and the Bell Tower beside it, the hall won the RIBA Gold Medal for Architecture in Wales in 1972, and it is now listed at Grade II*, with the tower at Grade II.[[cite:g68-wo-tege-variety,g71-c20-aberarts]]",
+    "Aberystwyth’s Arts Centre stands on the university’s Penglais campus. Its Great Hall, opened in 1970 to hold up to 1,500 people at a cost of £278,000, was designed by Dale Owen of Sir Percy Thomas and Son, and the Welsh artist David Tinker made the cast aluminium sculpture on its screen wall. With its concourse and the Bell Tower beside it, the hall won the RIBA Gold Medal for Architecture in Wales in 1972, and it is now listed at Grade II*, with the tower at Grade II.[[cite:g68-wo-tege-variety,g71-c20-aberarts]]",
 ], cy=[
     "## Aberystwyth",
     "Cipiwyd castell Aberystwyth gan Owain Glyndŵr yng ngwanwyn 1404, ynghyd â Chricieth a Harlech. Yn y dref mae Llyfrgell Genedlaethol Cymru, lle daeth deiseb heddwch 390,296 o fenywod Cymru, a lofnodwyd yn 1923, adref o Washington yn 2023.[[cite:gl-ogs-1404,ma-petition-nlw]]",
     "## Canolfan y Celfyddydau",
-    "Wrth dyfu i fyny yn Aberystwyth, cafodd Taron ei berswadio gan ei ffrindiau i ymuno â grŵp theatr ieuenctid yn un ar bymtheg oed, ac oddi yno aeth ymlaen i hyfforddi yn RADA. Saif Canolfan y Celfyddydau’r dref ar gampws Penglais y brifysgol. Agorwyd ei Neuadd Fawr yn 1970 i ddal hyd at 1,500 o bobl am £278,000, i gynlluniau Dale Owen o Sir Percy Thomas and Son, a gwnaeth yr arlunydd Cymreig David Tinker y cerflun alwminiwm bwrw ar ei wal sgrin. Gyda’i chyntedd a Thŵr y Gloch wrth ei hymyl, enillodd y neuadd Fedal Aur RIBA am Bensaernïaeth yng Nghymru yn 1972, ac mae bellach wedi’i rhestru’n Radd II*, a’r tŵr yn Radd II.[[cite:g68-wo-tege-variety,g71-c20-aberarts]]",
+    "Saif Canolfan y Celfyddydau Aberystwyth ar gampws Penglais y brifysgol. Agorwyd ei Neuadd Fawr yn 1970 i ddal hyd at 1,500 o bobl am £278,000, i gynlluniau Dale Owen o Sir Percy Thomas and Son, a gwnaeth yr arlunydd Cymreig David Tinker y cerflun alwminiwm bwrw ar ei wal sgrin. Gyda’i chyntedd a Thŵr y Gloch wrth ei hymyl, enillodd y neuadd Fedal Aur RIBA am Bensaernïaeth yng Nghymru yn 1972, ac mae bellach wedi’i rhestru’n Radd II*, a’r tŵr yn Radd II.[[cite:g68-wo-tege-variety,g71-c20-aberarts]]",
 ])

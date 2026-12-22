@@ -61,7 +61,7 @@ GROW["llysrhosyr"] = dict(en=[
     "## Niwbwrch, the new borough",
     "In English the village is Newborough, and the place was once called Rhosyr. In 1294 Edward I moved the people of Llan-faes, in the east of Môn, to make way for his new castle and town of Beaumaris, and they founded the new borough here, which gained its charter in 1303. In the sixteenth century Niwbwrch was the county town of Anglesey.[[cite:g73-coflein-newborough,g05-gat-llanfaes]]",
     "## Dafydd ap Gwilym’s welcome",
-    "In the fourteenth century the town of Niwbwrch was among the patrons of Dafydd ap Gwilym. St Peter’s Church has a chancel of the early 1300s and a nave lengthened in the late 1400s or early 1500s, and the Prichard Jones Institute, finished in 1905 with its clock tower, was the gift of Sir John Prichard-Jones, who was born in the village.[[cite:pg-dafydd-dwb,g25-lb-stpeter-newborough,g73-coflein-newborough]]",
+    "In the fourteenth century the town of Newborough was among the patrons of Dafydd ap Gwilym. St Peter’s Church has a chancel of the early 1300s and a nave lengthened in the late 1400s or early 1500s, and the Prichard Jones Institute, finished in 1905 with its clock tower, was the gift of Sir John Prichard-Jones, who was born in the village.[[cite:pg-dafydd-dwb,g25-lb-stpeter-newborough,g73-coflein-newborough]]",
     "## Warren, forest and Llanddwyn",
     "Newborough Warren is one of the largest areas of sand dunes in Britain, and its marram grass once made mats, nets and rope. Beyond Newborough Forest lies Ynys Llanddwyn, with the ruins of a church of the sixteenth century in honour of Dwynwen, patron saint of Welsh lovers.[[cite:g73-coflein-newborough,g25-lewis-newborough,g44-coflein-llanddwyn]]",
 ], cy=[

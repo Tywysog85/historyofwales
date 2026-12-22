@@ -25,9 +25,8 @@ ADD["place:llechwedd"] = dict(
         "What made Llechwedd and its neighbours different was that their slate lay deep. The slate of Ffestiniog was "
         "mostly worked underground, and in time the miners cut more than 62 miles of levels and tunnels into the "
         "mountains around the town.[[cite:g76-llechi-ffestiniog]]",
-        "Those tunnels needed power. In 1890 hydro-electricity was first used at Llechwedd, and the Pant yr Afon power "
-        "station that later drove its machines, opened in 1904, was one of the first of its kind. Its original "
-        "machinery is still in place, and its power is now sold to the National Grid.[[cite:g13-mw-slatetimeline,g76-llechi-ffestiniog]]",
+        "Those tunnels needed power, and the Pant yr Afon power station that drove their machines was one of the first "
+        "of its kind. Its original machinery is still in place.[[cite:g13-mw-slatetimeline,g76-llechi-ffestiniog]]",
         "Visitors who go down into the caverns today see only a small part of that hidden world, but it is the same "
         "world, worked by the same company that John Whitehead Greaves founded in 1846.[[cite:g76-dp-llechhydro,fin2-pcw-llechwedd]]",
         "## Roofs Across the World",
@@ -66,9 +65,8 @@ ADD["place:llechwedd"] = dict(
         "Yr hyn a wnâi Llechwedd a’i chymdogion yn wahanol oedd bod eu llechi yn gorwedd yn ddwfn. Dan ddaear y "
         "gweithid llechi Ffestiniog gan amlaf, a thros amser torrodd y mwynwyr fwy na 62 milltir o lefelau a thwneli i’r "
         "mynyddoedd o gwmpas y dref.[[cite:g76-llechi-ffestiniog]]",
-        "Roedd angen pŵer ar y twneli hynny. Yn 1890 y defnyddiwyd trydan dŵr gyntaf yn Llechwedd, ac roedd gorsaf bŵer "
-        "Pant yr Afon a yrrai ei pheiriannau yn ddiweddarach, a agorwyd yn 1904, ymhlith y cyntaf o’i bath. Mae ei "
-        "pheiriannau gwreiddiol yno o hyd, a gwerthir ei phŵer bellach i’r Grid Cenedlaethol.[[cite:g13-mw-slatetimeline,g76-llechi-ffestiniog]]",
+        "Roedd angen pŵer ar y twneli hynny, ac roedd gorsaf bŵer Pant yr Afon a yrrai eu peiriannau ymhlith y cyntaf "
+        "o’i bath. Mae ei pheiriannau gwreiddiol yno o hyd.[[cite:g13-mw-slatetimeline,g76-llechi-ffestiniog]]",
         "Dim ond rhan fach o’r byd cudd hwnnw a wêl ymwelwyr sy’n mynd i lawr i’r ceudyllau heddiw, ond yr un byd ydyw, "
         "a weithir gan yr un cwmni ag a sefydlodd John Whitehead Greaves yn 1846.[[cite:g76-dp-llechhydro,fin2-pcw-llechwedd]]",
         "## Toeau ar draws y byd",

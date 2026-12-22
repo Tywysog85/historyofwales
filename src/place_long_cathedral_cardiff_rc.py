@@ -96,7 +96,7 @@ LONG["cardiff-rc-cathedral"] = dict(
         "standing under canopies on either side.[[cite:crc-ts]] So the city’s Catholic cathedral keeps the memory of two sons "
         "of Wales who died within a mile or two of it.",
         "## The Docks and the Town",
-        "The Catholics of Cardiff grew with the port. In 1839 the second Marquess of Bute built the West Bute Dock and began the coal trade that made Cardiff one of the great ports of the world.[[cite:g08-visitcardiff,cf-cc-butes]] Ships came in from every coast, and the town filled with people who came to work on the docks and the coal. That same year, in a street named after the Marquess, Cardiff had its first resident Catholic priest.",
+        "The Catholics of Cardiff grew with the port. In 1839 the second Marquess of Bute built the West Bute Dock and began the coal trade that made Cardiff one of the great ports of the world.[[cite:g08-visitcardiff,cf-cc-butes]] Ships came in from every coast, and the town filled with people who came to work on the docks and the coal.",
         "## A Chapel in Bute Street",
         "In the eighteenth century the few Catholics of Cardiff were served from Pyle, then from Bristol, and from 1804 from Usk.[[cite:crc-ts]] "
         "Then the town began to grow. The coal of the valleys poured down to the new docks, and with the work came people from "
@@ -157,7 +157,7 @@ LONG["cardiff-rc-cathedral"] = dict(
         "almost exactly eighteen years after the bombing.[[cite:crc-ts,crc-cadw]]",
         "## The Cathedral of 1959",
         "The new high altar, like the old one, was made by Boultons of Cheltenham, but it was far simpler, with a tall reredos of geometric patterns, and above it hung a vast corona shaped like an upturned cone. A carved oak bishop’s throne was brought from Belmont Abbey, and wrought-iron screens divided the sanctuary from the side altars, which were given statues by David John.[[cite:crc-ts]]",
-        "In the nave stood a pulpit that looked like something from the future, an organ by the John Compton Organ Company was set up at the far end, and an electronic carillon rang from the new bell tower.[[cite:crc-ts]] Many of those furnishings were taken away in later changes, when a forward altar and a new sanctuary floor were put in, but the geometric reredos of the 1950s still stands against the east wall, with the tabernacle before it.[[cite:crc-ts]]",
+        "In the nave stood a pulpit that looked like something from the future, an organ by the John Compton Organ Company was set up at the far end, and an electronic carillon rang from the new bell tower.[[cite:crc-ts]] Many of those furnishings were taken away in later changes, when a forward altar and a new sanctuary floor were put in, but the geometric reredos of the 1950s still stands against the sanctuary wall, with the tabernacle before it.[[cite:crc-ts]]",
         "In 1979 to 1981 a new clergy house was built on Charles Street by the same architects, joined to the cathedral by a cloistered walk.[[cite:crc-ts]] And when Pope John Paul II came to Cardiff in 1982, the apprentices of Wimpey Construction in south Wales made a statue of him, which now stands in one of the old confessional bays, and they made the ambo in the sanctuary too.[[cite:crc-ts]]",
         "## Our Lady of Penrhys",
         "Walk down the north side of the nave and you come to the altar of Our Lady of Penrhys. In 1992 an oak statue of Our Lady of Penrhys, carved by "
@@ -215,7 +215,7 @@ LONG["cardiff-rc-cathedral"] = dict(
         "cerfluniau’n sefyll dan ganopïau o boptu.[[cite:crc-ts]] Felly mae eglwys gadeiriol Gatholig y ddinas yn cadw cof dau o "
         "feibion Cymru a fu farw o fewn milltir neu ddwy iddi.",
         "## Y Dociau a’r Dref",
-        "Tyfodd Catholigion Caerdydd gyda’r porthladd. Yn 1839 adeiladodd ail Ardalydd Bute Ddoc Gorllewinol Bute a dechrau’r fasnach lo a wnaeth Gaerdydd yn un o borthladdoedd mawr y byd.[[cite:g08-visitcardiff,cf-cc-butes]] Daeth llongau o bob arfordir, a llanwodd y dref â phobl a ddaeth i weithio ar y dociau a’r glo. Yr un flwyddyn, mewn stryd a enwyd ar ôl yr Ardalydd, cafodd Caerdydd ei hoffeiriad Catholig preswyl cyntaf.",
+        "Tyfodd Catholigion Caerdydd gyda’r porthladd. Yn 1839 adeiladodd ail Ardalydd Bute Ddoc Gorllewinol Bute a dechrau’r fasnach lo a wnaeth Gaerdydd yn un o borthladdoedd mawr y byd.[[cite:g08-visitcardiff,cf-cc-butes]] Daeth llongau o bob arfordir, a llanwodd y dref â phobl a ddaeth i weithio ar y dociau a’r glo.",
         "## Capel yn Stryd Bute",
         "Yn y ddeunawfed ganrif gwasanaethid ychydig Gatholigion Caerdydd o’r Pîl, yna o Fryste, ac o 1804 o Frynbuga.[[cite:crc-ts]] "
         "Yna dechreuodd y dref dyfu. Llifodd glo’r cymoedd i lawr i’r dociau newydd, a chyda’r gwaith daeth pobl o bob rhan o "
@@ -274,7 +274,7 @@ LONG["cardiff-rc-cathedral"] = dict(
         "bomio.[[cite:crc-ts,crc-cadw]]",
         "## Eglwys Gadeiriol 1959",
         "Gwnaed yr allor fawr newydd, fel yr hen un, gan Boultons o Cheltenham, ond roedd yn llawer symlach, gyda reredos uchel o batrymau geometrig, ac uwch ei phen crogai corona enfawr ar ffurf côn wyneb i waered. Dygwyd gorsedd esgob o dderw cerfiedig o Abaty Belmont, a rhannai sgriniau haearn gyr y cysegr oddi wrth yr allorau ochr, a gafodd gerfluniau gan David John.[[cite:crc-ts]]",
-        "Yng nghorff yr eglwys safai pulpud a edrychai fel rhywbeth o’r dyfodol, gosodwyd organ gan Gwmni Organau John Compton yn y pen pellaf, a chanai carilon trydan o’r tŵr clychau newydd.[[cite:crc-ts]] Symudwyd llawer o’r celfi hynny mewn newidiadau diweddarach, pan osodwyd allor flaen a llawr cysegr newydd, ond mae reredos geometrig y 1950au yn dal i sefyll yn erbyn y mur dwyreiniol, gyda’r tabernacl o’i flaen.[[cite:crc-ts]]",
+        "Yng nghorff yr eglwys safai pulpud a edrychai fel rhywbeth o’r dyfodol, gosodwyd organ gan Gwmni Organau John Compton yn y pen pellaf, a chanai carilon trydan o’r tŵr clychau newydd.[[cite:crc-ts]] Symudwyd llawer o’r celfi hynny mewn newidiadau diweddarach, pan osodwyd allor flaen a llawr cysegr newydd, ond mae reredos geometrig y 1950au yn dal i sefyll yn erbyn mur y cysegr, gyda’r tabernacl o’i flaen.[[cite:crc-ts]]",
         "Yn 1979 i 1981 codwyd tŷ clerigwyr newydd ar Stryd Charles gan yr un penseiri, wedi’i gysylltu â’r eglwys gadeiriol gan rodfa glwystrog.[[cite:crc-ts]] A phan ddaeth y Pab Ioan Pawl II i Gaerdydd yn 1982, gwnaeth prentisiaid Wimpey Construction yn ne Cymru gerflun ohono, sy’n sefyll yn awr yn un o’r hen gilfachau cyffes, a gwnaethant yr ambo yn y cysegr hefyd.[[cite:crc-ts]]",
         "## Mair o Ben-rhys",
         "Cerddwch i lawr ochr ogleddol corff yr eglwys a dewch at allor Mair o Ben-rhys. Yn 1992 gosodwyd cerflun derw o Fair o Ben-rhys, a gerfiwyd gan y Fam "
