@@ -75,10 +75,10 @@ CITES["pxr-pel"] = wp("Pelagius", "Pelagius",
     "Galwodd yr Esgob Ioan o Jerwsalem, cyfaill personol i Pelagius, gyngor ym mis Gorffennaf 415; dywed y diwinydd Carol Harrison i Pelagius gyflwyno ‘dewis radical wahanol i ddealltwriaeth y Gorllewin o’r person dynol, cyfrifoldeb a rhyddid dynol, moeseg a natur iachawdwriaeth’, a bod Pelagiaeth yn ymgais i ddiogelu cyfiawnder Duw a chadw cyfanrwydd y natur ddynol fel y’i crëwyd gan Dduw; awgryma ysgolheictod modern na chymerodd Pelagius y safbwyntiau mwy eithafol a gysylltwyd wedyn â’i ddilynwyr.")
 ADD["pelagius"] = dict(en=[
     "## A friend in Jerusalem",
-    "In Palestine Pelagius had friends as well as critics. Bishop John of Jerusalem dearly loved him and called a diocesan council in July 415, months before the synod at Diospolis, where Pelagius defended himself in Greek and the matter was left to Pope Innocent I. Pelagius held that mankind was not by nature depraved, and in Rome he had been revered for his learning and his ascetic life; after him his teaching lived on most of all in Gaul and in Britain, and in Ireland his Commentary on Saint Paul was long in use.[[cite:g28-ce-pelagius,g38-bbc-pelagius]]",
+    "In Palestine Pelagius had friends as well as critics. Bishop John of Jerusalem dearly loved him and called a diocesan council in July 415, months before the synod at Diospolis, where Pelagius defended himself in Greek and the matter was left to Pope Innocent I.[[cite:g28-ce-pelagius,g38-bbc-pelagius]]",
 ], cy=[
     "## Cyfaill yn Jerwsalem",
-    "Ym Mhalesteina roedd gan Pelagius gyfeillion yn ogystal â beirniaid. Roedd yr Esgob Ioan o Jerwsalem yn ei garu’n fawr a galwodd gyngor esgobaethol ym mis Gorffennaf 415, fisoedd cyn y synod yn Diospolis, lle amddiffynnodd Pelagius ei hun mewn Groeg a gadawyd y mater i’r Pab Innocent I. Daliai Pelagius nad oedd dynolryw yn llygredig o’i natur, ac yn Rhufain fe’i parchwyd am ei ddysg a’i fuchedd lem; ar ei ôl bu ei ddysgeidiaeth fyw yn bennaf yng Ngâl ac ym Mhrydain, ac yn Iwerddon bu ei Esboniad ar Sant Paul mewn bri am amser maith.[[cite:g28-ce-pelagius,g38-bbc-pelagius]]",
+    "Ym Mhalesteina roedd gan Pelagius gyfeillion yn ogystal â beirniaid. Roedd yr Esgob Ioan o Jerwsalem yn ei garu’n fawr a galwodd gyngor esgobaethol ym mis Gorffennaf 415, fisoedd cyn y synod yn Diospolis, lle amddiffynnodd Pelagius ei hun mewn Groeg a gadawyd y mater i’r Pab Innocent I.[[cite:g28-ce-pelagius,g38-bbc-pelagius]]",
 ])
 
 # ---------------------------------------------------------------- Coel Hen

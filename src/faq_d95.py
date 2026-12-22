@@ -176,7 +176,7 @@ FAQ = {
         ("Whom did Nest marry?",
          "About 1100 she married Gerald of Windsor, the constable of Pembroke Castle, and lived as its lady, with Carew as the family seat; Gerald was given the site of Carew as her dowry. They had at least three sons, William, Maurice and David, and at least one daughter, Angharad.",
          "Â phwy y priododd Nest?",
-         "Tua 1100 priododd Gerallt o Windsor, cwnstabl Castell Penfro, a bu’n arglwyddes yno, gyda Chaeriw yn gartref i’r teulu; rhoddwyd safle Caeriw i Gerallt yn waddol iddi. Cawsant o leiaf dri mab, William, Maurice a David, ac o leiaf un ferch, Angharad."),
+         "Tua 1100 priododd Gerallt o Windsor, cwnstabl Castell Penfro, a bu’n arglwyddes yno, gyda Chaeriw yn gartref i’r teulu; rhoddwyd safle Caeriw i Erallt yn waddol iddi. Cawsant o leiaf dri mab, William, Maurice a David, ac o leiaf un ferch, Angharad."),
         ("What happened at Cenarth Bychan in 1109?",
          "At Christmas 1109 Owain, son of Cadwgan ap Bleddyn, came by night with about fourteen men to the castle of Cenarth Bychan and carried away Nest and her children. Nest saved Gerald by showing him a way out, and later won her children their freedom.",
          "Beth ddigwyddodd yng Nghenarth Bychan yn 1109?",
