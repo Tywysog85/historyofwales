@@ -144,16 +144,16 @@ _c("f19c-hansard-1961c", ("Hansard", "Hansard"),
     "that related only to Wales and Monmouthshire; Clause 6 repealed the Wales (Sunday Closing) Act 1881, later consolidated "
     "in the Licensing Act 1953; Welsh members had been denied the chance to consider it in a committee of their own; the Government could have brought forward a separate Bill dealing with the separate Welsh issue; the "
     "polls were to be held on the same day in all areas, in effect a national referendum, confined to Wales and Monmouthshire, "
-    "with an initial poll and others at intervals of ten years; Goronwy Roberts (Caernarvon) said only seven of the 46 Welsh "
-    "members had served on the Standing Committee; Clement Davies (Montgomery) said ‘This is a Clause dealing with a nation, "
+    "with an initial poll and others at intervals of ten years; Goronwy Roberts (Caernarvon) said only seven of the 46 members "
+    "of the Standing Committee were Welsh; Clement Davies (Montgomery) said ‘This is a Clause dealing with a nation, "
     "with its habits and customs, which has a separate philosophy, a separate language, a separate heritage’; the Speaker did "
     "not select the amendment to leave out the clause.",
     "Dywedodd James Griffiths (Llanelli) mai Cymal 6 a’r Ail Atodlen oedd yr unig rannau o’r Mesur Trwyddedu cyffredinol a "
     "ymwnâi â Chymru a Sir Fynwy yn unig; diddymai Cymal 6 Ddeddf Cau ar y Sul (Cymru) 1881, a gyfunwyd wedyn yn Neddf "
     "Trwyddedu 1953; gwrthodwyd i aelodau Cymru gyfle i’w ystyried mewn pwyllgor eu hunain; gallai’r Llywodraeth fod wedi dwyn Mesur ar wahân i ymdrin â’r mater Cymreig ar wahân; roedd y polau i’w cynnal ar yr un "
     "diwrnod ym mhob ardal, i bob pwrpas yn refferendwm cenedlaethol, wedi’u cyfyngu i Gymru a Sir Fynwy, gyda phôl cyntaf ac "
-    "eraill bob deng mlynedd; dywedodd Goronwy Roberts (Caernarfon) mai dim ond saith o’r 46 aelod Cymreig a fu ar y Pwyllgor "
-    "Sefydlog; dywedodd Clement Davies (Maldwyn) mai cymal yn ymdrin â chenedl oedd hwn, â’i harferion a’i defodau, ag "
+    "eraill bob deng mlynedd; dywedodd Goronwy Roberts (Caernarfon) mai dim ond saith o’r 46 aelod a fu ar y Pwyllgor "
+    "Sefydlog oedd yn Gymry; dywedodd Clement Davies (Maldwyn) mai cymal yn ymdrin â chenedl oedd hwn, â’i harferion a’i defodau, ag "
     "athroniaeth, iaith a threftadaeth ar wahân; ni ddewisodd y Llefarydd y gwelliant i hepgor y cymal."),
    "https://api.parliament.uk/historic-hansard/commons/1961/jun/06/clause-6-sunday-closing-in-wales-and")
 
@@ -198,8 +198,8 @@ ADD["event:Sunday Closing Act"] = dict(
         "the only parts of the whole Bill that touched Wales and Monmouthshire alone, and that Welsh members had been denied "
         "the chance to weigh them in a committee of their own. The Government, he said, could have brought in a separate Bill "
         "for what was a separate Welsh issue.[[cite:f19c-hansard-1961c]]",
-        "Goronwy Roberts of Caernarvon pointed out that only seven of the forty-six Welsh members had sat on the committee "
-        "that went through the Bill. Clement Davies of Montgomery put the Welsh case in a single sentence: ‘This is a Clause "
+        "Goronwy Roberts of Caernarvon pointed out that only seven of the forty-six members of the committee "
+        "that went through the Bill were Welsh. Clement Davies of Montgomery put the Welsh case in a single sentence: ‘This is a Clause "
         "dealing with a nation, with its habits and customs, which has a separate philosophy, a separate language, a "
         "separate heritage’. The Speaker heard them out, but he did not call the amendment to leave the clause "
         "out.[[cite:f19c-hansard-1961c]]",
@@ -235,8 +235,8 @@ ADD["event:Sunday Closing Act"] = dict(
         "rannau o’r Mesur cyfan a gyffyrddai â Chymru a Sir Fynwy yn unig, ac na chafodd aelodau Cymru gyfle i’w pwyso mewn "
         "pwyllgor eu hunain. Gallai’r Llywodraeth, meddai, fod wedi dwyn Mesur ar wahân ar gyfer "
         "yr hyn a oedd yn fater Cymreig ar wahân.[[cite:f19c-hansard-1961c]]",
-        "Nododd Goronwy Roberts, Caernarfon, mai dim ond saith o’r chwe aelod a deugain o Gymru a eisteddodd ar y pwyllgor a "
-        "aeth drwy’r Mesur. Rhoddodd Clement Davies, Maldwyn, achos Cymru mewn un frawddeg: cymal oedd hwn yn ymdrin â "
+        "Nododd Goronwy Roberts, Caernarfon, mai dim ond saith o’r chwe aelod a deugain ar y pwyllgor a "
+        "aeth drwy’r Mesur oedd yn Gymry. Rhoddodd Clement Davies, Maldwyn, achos Cymru mewn un frawddeg: cymal oedd hwn yn ymdrin â "
         "chenedl, â’i harferion a’i defodau, a chanddi athroniaeth ar wahân, iaith ar wahân a threftadaeth ar wahân. "
         "Gwrandawodd y Llefarydd arnynt, ond ni alwodd y gwelliant i hepgor y cymal.[[cite:f19c-hansard-1961c]]",
         "Roedd y teimlad yn mynd ymhell y tu hwnt i’r Tŷ. Dywedodd y Gweinidog dros Faterion Cymreig, Henry Brooke, iddo "

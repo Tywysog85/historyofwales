@@ -56,7 +56,7 @@ ROMAN_FR = (B, "Barry C. Burnham and Jeffrey L. Davies (eds)", "Roman Frontiers 
 TACITUS_ANN = (P, "Tacitus", "The Annals of Imperial Rome", "translated by Michael Grant, Penguin Classics",
                "Caratacus before Claudius (Book 12) and the attack on Môn (Book 14).", "Caradog gerbron Clawdiws (Llyfr 12) a’r ymosodiad ar Fôn (Llyfr 14).")
 TACITUS_AGR = (P, "Tacitus", "Agricola", "translated by H. Mattingly, Penguin Classics",
-               "The Roman governor who conquered the Ordovices and took Môn in AD 77.", "Y llywodraethwr Rhufeinig a orchfygodd yr Ordofigiaid ac a gipiodd Fôn yn OC 77.")
+               "The Roman governor who conquered the Ordovices and took Môn in AD 77.", "Y llywodraethwr Rhufeinig a orchfygodd yr Ordofigiaid ac a gipiodd Fôn yn 77 OC.")
 GILDAS = (P, "Michael Winterbottom (ed. and trans.)", "Gildas: The Ruin of Britain and Other Works", "Phillimore, 1978",
           "The oldest book by a Briton, written in the sixth century.", "Y llyfr hynaf gan Frython, a ysgrifennwyd yn y chweched ganrif.")
 HENKEN = (B, "Elissa R. Henken", "Traditions of the Welsh Saints", "D. S. Brewer, 1987",
@@ -288,7 +288,7 @@ PAGES = {
     "legend-dragons": L(NENNIUS, GEOFFREY, MABINOGION, LOFMARK),
     "legend-lludd": L(MABINOGION,
                       (P, "Brynley F. Roberts (ed.)", "Cyfranc Lludd a Llefelys", "Dublin Institute for Advanced Studies",
-                       "The Welsh text of the tale, with notes.", "Testun Cymraeg y chwedl, gyda nodiadau."),
+                       "The Welsh text, with notes.", "Testun Cymraeg y chwedl, gyda nodiadau."),
                       GEOFFREY, LOFMARK),
     "legend-macsen": L(MABINOGION,
                        (P, "Brynley F. Roberts (ed.)", "Breudwyt Maxen Wledic", "Dublin Institute for Advanced Studies, 2005",
@@ -594,10 +594,10 @@ PAGES["mabinogi-macsen"] = L(*_MBT,
     (B, "Ifor Williams", "Breuddwyd Maxen", "Jarvis a Foster, Bangor, 1908",
      "The Welsh text of the Dream, edited by Ifor Williams.", "Testun Cymraeg y Breuddwyd, wedi’i olygu gan Ifor Williams."),
     (B, "Brynley F. Roberts", "Breuddwyd Maxen Wledig", "Dublin Institute for Advanced Studies, 2005",
-     "A modern edition with a study of the tale and its history.", "Argraffiad diweddar gydag astudiaeth o’r chwedl a’i hanes."))
+     "A modern edition with a study of the text and its history.", "Argraffiad diweddar gydag astudiaeth o’r chwedl a’i hanes."))
 PAGES["mabinogi-lludd"] = L(*_MBT,
     (B, "Brynley F. Roberts", "Cyfranc Lludd a Llefelys", "Dublin Institute for Advanced Studies, 1975",
-     "The standard edition of the tale, with its place in the Welsh Brut.", "Argraffiad safonol y chwedl, a’i lle yn y Brut Cymraeg."))
+     "The standard edition of the text, with its place in the Welsh Brut.", "Argraffiad safonol y chwedl, a’i lle yn y Brut Cymraeg."))
 PAGES["mabinogi-rhonabwy"] = L(*_MBT,
     (B, "Melville Richards", "Breudwyt Ronabwy", "Gwasg Prifysgol Cymru, 1948",
      "The Welsh text of the Dream from the Red Book of Hergest, with notes on its places in Powys.", "Testun Cymraeg y Breuddwyd o Lyfr Coch Hergest, gyda nodiadau ar ei leoedd ym Mhowys."))
@@ -612,7 +612,7 @@ PAGES["mabinogi-geraint"] = L(*_MBT,
      "The standard edition of the romance.", "Argraffiad safonol y rhamant."))
 PAGES["mabinogi-taliesin"] = L(*_MBT,
     (B, "Patrick K. Ford", "Ystoria Taliesin", "University of Wales Press, 1992",
-     "The tale as Elis Gruffydd wrote it, edited with a study of its poems.", "Y chwedl fel yr ysgrifennodd Elis Gruffydd hi, wedi’i golygu gydag astudiaeth o’i cherddi."),
+     "The text as Elis Gruffydd wrote it, edited with a study of its poems.", "Y chwedl fel yr ysgrifennodd Elis Gruffydd hi, wedi’i golygu gydag astudiaeth o’i cherddi."),
     _R.BOOK_TALIESIN if hasattr(_R, "BOOK_TALIESIN") else _R.TRIADS)
 
 

@@ -29,7 +29,7 @@ FAQ = {
         ("What is special about Bryn Celli Ddu and Barclodiad y Gawres?",
          "They are passage tombs of the later Neolithic in Anglesey, with a chamber at the end of a stone-lined passage under a round mound. Five stones at Barclodiad y Gawres are carved with zig-zags and spirals, and the two are the only tombs in the United Kingdom with such art.",
          "Beth sy’n arbennig am Fryn Celli Ddu a Barclodiad y Gawres?",
-         "Beddrodau cyntedd o’r Oes Neolithig ddiweddarach ym Môn ydynt, gyda siambr ym mhen cyntedd wedi’i leinio â cherrig dan dwmpath crwn. Mae pump o feini Barclodiad y Gawres wedi’u cerfio â igam-ogamau a throellau, a’r ddau yw’r unig feddrodau yn y Deyrnas Unedig â chelf o’r fath."),
+         "Beddrodau cyntedd o’r Oes Neolithig ddiweddarach ym Môn ydynt, gyda siambr ym mhen cyntedd wedi’i leinio â cherrig dan dwmpath crwn. Mae pump o feini Barclodiad y Gawres wedi’u cerfio ag igam-ogamau a throellau, a’r ddau yw’r unig feddrodau yn y Deyrnas Unedig â chelf o’r fath."),
     ],
     "person-john-henry-vivian.html": [
         ("Why was copper smelted in Swansea?",

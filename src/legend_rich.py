@@ -490,7 +490,7 @@ RICH["macsen"] = dict(hEn=[
     "Macsen Wledig yw Magnus Maximus, a godwyd yn ymerawdwr gan y fyddin anfodlon ym Mhrydain, ac a groesodd i Âl, a pheri lladd Gratian yn 383, a llywodraethu Prydain, Gâl a Sbaen.[[cite:g37-lloyd-maximus,g28-lloyd-rome]]",
     "|| Lladd Gratian | 25 Awst 383[[cite:g37-lloyd-maximus]]",
     "|| Ei drechu yn Aquileia | 388[[cite:g37-lloyd-maximus]]",
-    "|| Sefydlu Segontium | OC 77[[cite:g37-museum-segontium,sl-cadw-segontium]]",
+    "|| Sefydlu Segontium | 77 OC[[cite:g37-museum-segontium,sl-cadw-segontium]]",
     "## I’r Eidal",
     "Mae hanes a chwedl fel ei gilydd yn ei gofio fel un a gasglodd ieuenctid Prydain i’w ryfeloedd. Yn 387 arweiniodd fyddin fawr o wŷr Prydain a Gâl i’r Eidal, ac yn 388 fe’i trechwyd gan Theodosius yn Aquileia.[[cite:g37-lloyd-maximus,g28-lloyd-rome]]",
     "## Tad y llinachau brenhinol",

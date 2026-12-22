@@ -63,11 +63,14 @@ BARRIERS = [
     ((51.695, -5.160), (51.708, -4.945), [(51.709, -4.943)]),                      # Milford Haven: the Cleddau Bridge
     ((52.115, -4.700), (52.084, -4.663), [(52.083, -4.660)]),                      # Teifi: Cardigan
     ((53.300, -3.850), (53.226, -3.817), [(53.281, -3.827), (53.226, -3.812)]),    # Conwy: Conwy or Tal-y-cafn
+    ((53.300, -3.850), (53.336, -3.870), [(53.281, -3.827), (53.226, -3.812)]),    # and west of the Great Orme: Llandudno from the west goes by Conwy too
     # Menai: the two bridges. In three pieces, so Beaumaris and Penmon are on the Anglesey side (site check, 27 Nov 2026:
     # one straight line put Beaumaris on the mainland side and sent the 4-mile trip to Penmon round by the bridges)
     ((53.130, -4.330), (53.222, -4.163), [(53.222, -4.163), (53.216, -4.186)]),
     ((53.222, -4.163), (53.252, -4.090), [(53.222, -4.163), (53.216, -4.186)]),
     ((53.252, -4.090), (53.285, -3.930), [(53.222, -4.163), (53.216, -4.186)]),
+    # and on out to sea past Puffin Island, or Conwy and Llandudno to Penmon and Beaumaris went over the open water (audit 22 Dec 2026, F001)
+    ((53.285, -3.930), (53.420, -3.950), [(53.222, -4.163), (53.216, -4.186)]),
     # Uplands with no road across (outside audit, 21 Dec 2026, D02: Strata Florida to Claerwen was "25 min, 10 miles"; the
     # road is about 34 miles and 92 minutes, round by Rhayader). An upland line also carries a mountain-road factor on the
     # distance and extra minutes for slow single-track roads: (mouth, head, bridges, factor, extra minutes).
@@ -75,16 +78,22 @@ BARRIERS = [
     # The Black Mountains ridge between the Grwyne Fawr and the Vale of Ewyas (audit 21 Dec 2026, E01: Blaen-y-Cwm car park to
     # Llanthony is about 12.4 miles by road, round by Forest Coal Pit and the Gaer, not 5 miles over the hill)
     ((51.910, -3.058), (51.995, -3.075), [(51.893, -3.055)], 1.2, 0),
+    # The Sugar Loaf: the Grwyne Fawr road comes out east of it, so the way south is round by Abergavenny (audit 22 Dec 2026, F001:
+    # Blaen-y-Cwm car park to Big Pit is about 22 miles by road, not 16)
+    ((51.870, -3.120), (51.862, -3.078), [(51.818, -3.025)], 1.2, 0),
 ]
 
 
-def _via(a, b):
-    """The straight-line distance a journey must cover (round any barrier) and the extra minutes for slow mountain roads."""
-    d = _km(a, b)
+def _via(a, b, done=()):
+    """The straight-line distance a journey must cover (round every barrier it meets) and the extra minutes for slow mountain roads.
+    Each part of the way round one barrier is checked against the others (audit 22 Dec 2026, F001: Conwy to Penmon went round by
+    Conwy bridge, then straight over the Menai Strait: 16 miles for a road of 29)."""
     for br in BARRIERS:
-        if _cross(a, b, br[0], br[1]):
-            return min(_km(a, x) + _km(x, b) for x in br[2]) * (br[3] if len(br) > 3 else 1.0), (br[4] if len(br) > 4 else 0)
-    return d, 0
+        if br[2] not in done and _cross(a, b, br[0], br[1]):   # pieces of one strait share their bridges
+            legs = [(_via(a, x, (*done, br[2])), _via(x, b, (*done, br[2]))) for x in br[2]]
+            (d1, m1), (d2, m2) = min(legs, key=lambda q: q[0][0] + q[1][0])
+            return (d1 + d2) * (br[3] if len(br) > 3 else 1.0), m1 + m2 + (br[4] if len(br) > 4 else 0)
+    return _km(a, b), 0
 
 
 # ---------- the Cadw sites with no place page yet: Cadw's own page for each ----------

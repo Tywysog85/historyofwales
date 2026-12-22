@@ -103,7 +103,7 @@ GROW["yrysgwrn"] = dict(en=[
     "## Trawsfynydd",
     "Saif yr Ysgwrn y tu allan i Drawsfynydd, lle ganed Hedd Wyn. Saif y pentref ar godiad tir mewn plwyf mawr a mynyddig, ar y ffordd o Ddolgellau i Dan-y-bwlch.[[cite:g14-conv-heddwyn,g52-visitwales-heddwyn,g23-lewis-trawsfynydd]]",
     "## Rhufeiniaid a seintiau",
-    "Ger y pentref saif Tomen y Mur, caer Rufeinig lle cyfarfydd pedair ffordd Rufeinig, a godwyd yn OC 77 neu 78 mae’n debyg ac a adawyd erbyn tua chanol yr ail ganrif. Cysegrwyd eglwys y plwyf i Fadryn.[[cite:g01-heneb-tomen,g23-lewis-trawsfynydd]]",
+    "Ger y pentref saif Tomen y Mur, caer Rufeinig lle cyfarfydd pedair ffordd Rufeinig, a godwyd yn 77 neu 78 OC mae’n debyg ac a adawyd erbyn tua chanol yr ail ganrif. Cysegrwyd eglwys y plwyf i Fadryn.[[cite:g01-heneb-tomen,g23-lewis-trawsfynydd]]",
     "## Y llyn",
     "Islaw’r bryniau mae Llyn Trawsfynydd, a wnaed yn y 1920au ar gyfer cynllun trydan dŵr Maentwrog gan bedwar argae. Y prif argae, ar draws afon Prysor ym mhen gogleddol y llyn, oedd yr argae bwa mwyaf a godwyd ym Mhrydain yn ei ddydd, ac mae’r argae newydd a ddaeth yn ei le’n dwyn enw Trydan Niwclear. Ar y lan saif atomfa Trawsfynydd, a ddechreuwyd yn 1959 ac a agorodd yn 1965, yr atomfa fewndirol gyntaf a godwyd yn y DU; ar ei hanterth cyflogai tua 600 o bobl, a pheidiodd ei hadweithyddion â chynhyrchu trydan yn 1991.[[cite:g73-coflein-maentwrogdam,g73-wo-trawsnuclear]]",
     "## Hedd Wyn ar y sgrin",

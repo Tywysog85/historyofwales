@@ -203,7 +203,7 @@ P_EN = [
 
 P_CY = [
     "Gofynnwch ble ymladdodd y Brenin Arthur ac fe gwyd y rhan fwyaf o lyfrau eu hysgwyddau. Collwyd y brwydrau, meddant, mae’r enwau’n rhy hen i’w darllen, a’r meysydd wedi’u haredig a’u codi drostynt ers tro. Ni chododd Alan Wilson a Baram Blackett eu hysgwyddau erioed. Cymerasant yr hen gofnodion Cymreig ar eu gair, prynu mapiau’r Arolwg Ordnans, a mynd i gerdded. Yr hyn a gawsant oedd brenin Gwent a Morgannwg y gellir olrhain ei ryfeloedd hyd heddiw ar dir Cymru, a’r enwau ffermydd, enwau caeau a thwmpathau beddau yno’n dyst.",
-    "Eu Harthur hwy yw Arthur II, Athrwys fab Meurig fab Tewdrig, brenin siarteri Llandaf, y chweched yn nisgynyddiaeth yr Arthur cyntaf, mab Macsen Wledig.[[cite:a2-wbh]] Ar y dudalen hon dilynaf ei ryfeloedd fel y darllenasant hwy hwy: deuddeg brwydr yr Historia Brittonum, y fuddugoliaeth fawr ym Maddon, y glanio yn Llongborth a’r frwydr olaf yng nghwm Camlan. Cyn y brwydrau daw’r allwedd sy’n datgloi eu dyddiadau, y tair blynedd ar ddeg ar hugain.",
+    "Eu Harthur hwy yw Arthur II, Athrwys fab Meurig fab Tewdrig, brenin siarteri Llandaf, y chweched yn nisgynyddiaeth yr Arthur cyntaf, mab Macsen Wledig.[[cite:a2-wbh]] Ar y dudalen hon dilynaf ei ryfeloedd fel y darllenasant hwy: deuddeg brwydr yr Historia Brittonum, y fuddugoliaeth fawr ym Maddon, y glanio yn Llongborth a’r frwydr olaf yng nghwm Camlan. Cyn y brwydrau daw’r allwedd sy’n datgloi eu dyddiadau, y tair blynedd ar ddeg ar hugain.",
     "|| Baddon | Mynydd Baedan, uwchben cwm Llynfi rhwng Maesteg a Phen-y-bont ar Ogwr, tua 550 OC",
     "|| Llongborth | Y traeth islaw fferm Llanborth ym Mhenbryn, ar Fae Ceredigion, tua 569 OC",
     "|| Camlan | Cwm Camlan dan Fynydd Camlan, yn y bryniau rhwng Dolgellau a Mallwyd, tua 570 OC",
@@ -297,8 +297,8 @@ STORY = dict(id="arthurs-battles", era="saints", art="book", mins=11, figs=FIGS,
          ("library-giles-documents-nennius-1.html", "The History of the Britons, in Giles’s English", "Yr Historia Brittonum, yn Saesneg Giles")],
   en="Where Were King Arthur’s Battles? Badon, Llongborth and Camlann in Wales",
   cy="Ble Bu Brwydrau’r Brenin Arthur? Baddon, Llongborth a Chamlan yng Nghymru",
-  sumEn="Where Alan Wilson and Baram Blackett place the battles of Arthur II, son of Meurig: Badon at Mynydd Baedan above Maesteg, the landing at Llongborth on Cardigan Bay, Camlann in the hills by Mallwyd, the twelve battles in the North, and the thirty-three years that put the dates right.",
-  sumCy="Ble mae Alan Wilson a Baram Blackett yn gosod brwydrau Arthur II, mab Meurig: Baddon ar Fynydd Baedan uwchben Maesteg, y glanio yn Llongborth ar Fae Ceredigion, Camlan yn y bryniau ger Mallwyd, y deuddeg brwydr yn y Gogledd, a’r tair blynedd ar ddeg ar hugain sy’n cywiro’r dyddiadau.",
+  sumEn="Where Alan Wilson and Baram Blackett place the battles of Arthur II, son of Meurig: Badon at Mynydd Baedan above Maesteg, the landing at Llongborth on Cardigan Bay, Camlann in the hills by Mallwyd, the eleven northern battles before Badon, and the thirty-three years that put the dates right.",
+  sumCy="Ble mae Alan Wilson a Baram Blackett yn gosod brwydrau Arthur II, mab Meurig: Baddon ar Fynydd Baedan uwchben Maesteg, y glanio yn Llongborth ar Fae Ceredigion, Camlan yn y bryniau ger Mallwyd, yr un frwydr ar ddeg yn y Gogledd cyn Baddon, a’r tair blynedd ar ddeg ar hugain sy’n cywiro’r dyddiadau.",
   pEn=P_EN, pCy=P_CY)
 
 REFS = {
