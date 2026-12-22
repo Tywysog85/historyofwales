@@ -60,7 +60,7 @@ FIGS = {
 STORY = dict(id="slebech-commandery", era="medieval", art="sword", mins=14, figs=FIGS,
   people=["yr-arglwydd-rhys"],
   places=[],
-  links=[("cantref-daugleddau.html", "Daugleddau", "Daugleddau"),
+  links=[("place-cantref-daugleddau.html", "Daugleddau", "Daugleddau"),
          ("place-wiston-castle.html", "Wiston Castle", "Castell Gwis"),
          ("place-picton-castle.html", "Picton Castle", "Castell Pictwn"),
          ("person-yr-arglwydd-rhys.html", "The Lord Rhys", "Yr Arglwydd Rhys"),

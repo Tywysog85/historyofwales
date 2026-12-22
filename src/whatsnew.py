@@ -9,6 +9,22 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-23", "Ednowain Bendew and the Houses of Tegeingl", "Ednywain Bendew a Thai Tegeingl",
+     "The lord of Tegeingl in the eleventh century and head of one of the Fifteen Tribes: his court at Coed y Mynydd, his shield of three boars’ heads, and the houses of his descendants, from Bychton and Basingwerk to Downing, the house that took its name from his township.",
+     "Arglwydd Tegeingl yn yr unfed ganrif ar ddeg a phen un o’r Pymtheg Llwyth: ei lys yng Nghoed y Mynydd, ei darian o dri phen baedd, a thai ei ddisgynyddion, o Bychton a Dinas Basing i Downing, y tŷ a gafodd ei enw o’i dreflan ef.",
+     "story-ednowain-bendew.html"),
+    ("2026-12-23", "The Bulkeley Papers of Baron Hill", "Papurau Bulkeley, Baron Hill",
+     "A widow of eighty-two whose sworn memory answered a quarrel over the Menai ferries in 1707, a French privateer wrecked at Holyhead in the storm of December 1710, and the wages of every servant at Baron Hill, the harper among them, from the Bulkeley papers printed in 1851.",
+     "Gweddw ddwy a phedwar ugain oed yr atebodd ei chof ar lw ffrae dros fferïau’r Fenai yn 1707, llong herw Ffrengig a ddrylliwyd yng Nghaergybi yn storm Rhagfyr 1710, a chyflog pob gwas yn Baron Hill, y telynor yn eu plith, o bapurau Bulkeley a argraffwyd yn 1851.",
+     "story-bulkeley-papers-baron-hill.html"),
+    ("2026-12-23", "The Burnt Mounds of South Wales", "Twmpathau Llosg De Cymru",
+     "The heaps of fire-cracked stone beside the springs of south Wales, the 85 Bronze Age cooking places that the geologists T. C. Cantrill and O. T. Jones listed in 1906, from the head of the Tawe to the Teifi.",
+     "Y tomenni o gerrig wedi’u hollti gan dân wrth ffynhonnau de Cymru, yr 85 o leoedd coginio o Oes yr Efydd a restrodd y daearegwyr T. C. Cantrill ac O. T. Jones yn 1906, o flaenau Tawe hyd at Deifi.",
+     "story-burnt-mounds-of-south-wales.html"),
+    ("2026-12-23", "The Caernarfon Gold Talisman", "Swynoglys Aur Caernarfon",
+     "A strip of gold found beside Segontium about 1828, scratched with Hebrew names of God in Greek letters and magic signs, read by Westwood in 1848, lost from Caernarfon Castle by 1906, and now read in full: ‘Protect me, Alfianos’.",
+     "Stribed o aur a gafwyd ger Segontium tua 1828, wedi’i grafu ag enwau Hebraeg ar Dduw mewn llythrennau Groeg ac arwyddion hud, a ddarllenwyd gan Westwood yn 1848, a gollwyd o Gastell Caernarfon erbyn 1906, ac a ddarllenwyd yn llawn bellach: ‘Gwarchod fi, Alfianos’.",
+     "story-caernarfon-gold-talisman.html"),
     ("2026-12-23", "Glimpses of Elizabethan Pembrokeshire", "Cipolwg ar Sir Benfro yn Oes Elisabeth",
      "The jury of Haverfordwest that walked the old priory’s fields in 1559, the Königsberg ship whose corn was sold in Milford Haven in 1577, and the town’s oldest accounts, from James Phillips’s papers of 1897–99.",
      "Rheithgor Hwlffordd a gerddodd gaeau’r hen briordy yn 1559, y llong o Königsberg y gwerthwyd ei hŷd yn Aberdaugleddau yn 1577, a chyfrifon hynaf y dref, o bapurau James Phillips 1897–99.",

@@ -533,6 +533,21 @@ EXTRA = {
     "Brecon Castle (geograph 4250259).jpg": ("Philip Pankhurst", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
            "Brecon Castle, raised by Bernard de Neufmarché after Bleddyn ap Maenarch, the last king of Brycheiniog, fell in 1093",
            "Castell Aberhonddu, a godwyd gan Bernard de Neufmarché wedi i Bleddyn ap Maenarch, brenin olaf Brycheiniog, syrthio yn 1093"),
+    # Archaeologia Cambrensis page of 23 Dec 2026 (/mnt/project-files/arch-camb/day12/ednowain-wire.txt)
+    "Caerwys Sir y Fflint o'r awyr - Caerwys, Flintshire, Wales, from the air - July 2026 02.jpg": ("Llywelyn2000", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0",
+           "Caerwys from the air, below the Clwydian Hills where Ednowain Bendew’s court of Coed y Mynydd was remembered",
+           "Caerwys o’r awyr, islaw Bryniau Clwyd lle cofid llys Ednywain Bendew yng Nghoed y Mynydd"),
+    # Archaeologia Cambrensis page of 23 Dec 2026 (/mnt/project-files/arch-camb/day11/bulkeley-wire.txt)
+    "Beaumaris Courthouse.jpg": ("Necrothesp", "CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0/",
+           "The courthouse at Beaumaris, built in 1614, where the assizes and quarter sessions of Anglesey met",
+           "Llys Biwmares, a godwyd yn 1614, lle cyfarfu brawdlys a sesiwn chwarter Môn"),
+    # Archaeologia Cambrensis page of 23 Dec 2026 (/mnt/project-files/arch-camb/day11/burnt-mounds-wire.txt)
+    "Defences on Garn Goch - geograph.org.uk - 2958957.jpg": ("Philip Halling", "CC BY-SA 2.0", _BYSA + "2.0",
+        "The stone defences of Y Gaer Fawr on Garn Goch", "Amddiffynfeydd cerrig Y Gaer Fawr ar Garn Goch"),
+    # Archaeologia Cambrensis page of 23 Dec 2026 (/mnt/project-files/arch-camb/day11/talisman-wire.txt)
+    "Caernarfon Castle 1994.jpg": ("Herbert Ortner", "CC BY 4.0", "https://creativecommons.org/licenses/by/4.0",
+           "Caernarfon Castle seen across the harbour at the mouth of the River Seiont",
+           "Castell Caernarfon dros yr harbwr wrth geg afon Seiont"),
     # Archaeologia Cambrensis page of 23 Dec 2026 (/mnt/project-files/arch-camb/day10/eliz-pembs-wire.txt)
     "Haverfordwest - St Mary's Church - geograph.org.uk - 7012050.jpg": ("Colin Smith", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
            "St Mary’s Church at the top of High Street, Haverfordwest, whose chalice and old copes were sold in the 1560s",
