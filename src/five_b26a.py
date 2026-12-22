@@ -1053,7 +1053,7 @@ ADD["person:david-brunt"] = dict(
 ADD["person:cynfarch-oer"] = dict(
     en=[
         "## Nyfain, Daughter of Brychan",
-        "The Britons of the North lived on in memory as well as in names, and Welsh tradition remembered the household of Cynfarch too. His wife, the genealogies say, was Nyfain, daughter of Brychan, and she was the mother of Urien and of his sister Efrddyl.[[cite:f26a-wcd-cynfarch]]",
+        "The Britons of the North lived on in memory as well as in names, and Welsh tradition remembered Cynfarch’s wife Nyfain, daughter of Brychan, too.[[cite:f26a-wcd-cynfarch]]",
         "A triad, one of the old groups of three in which Welsh learning was kept, names her among the ‘Three Fair Womb-Burdens’ of the Isle of Britain, for she bore twins, Urien and Efrddyl. That is the version in the manuscript Peniarth 50. The Peniarth 47 version makes it triplets, Urien, Llew and Arawn.[[cite:f26a-wcd-cynfarch]]",
         "## Four Sons in Hanesyn Hen",
         "Another old tract, Hanesyn Hen, gives Cynfarch four sons: Llew, Arawn, Urien and Anarawn, who is called ‘archesgob Llydaw’, archbishop of Brittany. Cynfarch was also the father of a daughter, Enynny.[[cite:f26a-wcd-cynfarch]]",
@@ -1068,7 +1068,7 @@ ADD["person:cynfarch-oer"] = dict(
     ],
     cy=[
         "## Nyfain ferch Brychan",
-        "Bu Brythoniaid y Gogledd fyw yn y cof yn ogystal â mewn enwau, a chofiai traddodiad Cymru deulu Cynfarch hefyd. Ei wraig, medd yr achau, oedd Nyfain ferch Brychan, a hi oedd mam Urien a’i chwaer Efrddyl.[[cite:f26a-wcd-cynfarch]]",
+        "Bu Brythoniaid y Gogledd fyw yn y cof yn ogystal â mewn enwau, a chofiai traddodiad Cymru wraig Cynfarch, Nyfain ferch Brychan, hefyd.[[cite:f26a-wcd-cynfarch]]",
         "Mae triawd, un o’r hen grwpiau o dri y cedwid dysg Cymru ynddynt, yn ei henwi ymhlith ‘Tri Gwyndorllwyth’ Ynys Prydain, gan iddi esgor ar efeilliaid, Urien ac Efrddyl. Dyna’r fersiwn yn llawysgrif Peniarth 50. Gwna fersiwn Peniarth 47 hwy’n dripledi, Urien, Llew ac Arawn.[[cite:f26a-wcd-cynfarch]]",
         "## Pedwar mab yn Hanesyn Hen",
         "Rhydd hen dract arall, Hanesyn Hen, bedwar mab i Gynfarch: Llew, Arawn, Urien ac Anarawn, a elwir yn ‘archesgob Llydaw’. Roedd Cynfarch hefyd yn dad i ferch, Enynny.[[cite:f26a-wcd-cynfarch]]",

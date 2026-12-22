@@ -1,0 +1,30 @@
+"""Questions People Ask for the cantref of Uwch Aeron (the Cantrefi of Wales section, 22 Dec 2026), from the page's own text."""
+
+FAQ = {
+    "place-cantref-uwch-aeron.html": [
+        ("Where was the cantref of Uwch Aeron?",
+         "Uwch Aeron, ‘above the Aeron’, was the part of Ceredigion between the Ystwyth and the Aeron, south of Penweddig, running from the shore of Cardigan Bay east to the moors above the Tywi. J. E. Lloyd records that its three commotes were sometimes grouped with Penweddig under the name Uch Aeron, and the name lived on in the deanery of Uwch Aeron in the archdeaconry of Cardigan.",
+         "Ble roedd cantref Uwch Aeron?",
+         "Uwch Aeron oedd y rhan o Geredigion rhwng Ystwyth ac Aeron, i’r de o Benweddig, yn ymestyn o lan Bae Ceredigion tua’r dwyrain hyd at y rhostiroedd uwchben Tywi. Cofnoda J. E. Lloyd y rhoddid ei dri chwmwd weithiau ynghyd â Phenweddig dan yr enw Uch Aeron, a goroesodd yr enw yn neoniaeth Uwch Aeron yn archddiaconiaeth Aberteifi."),
+        ("What were the commotes of Uwch Aeron?",
+         "Three: Mefenydd, along the southern bank of the Ystwyth from the sea to Cwmwd Deuddwr; Anhuniog, a little commote named from an Annun or Antonius who once ruled it, reaching to the Aeron; and Pennardd, a wide country in the south-east that took in Tregaron, Llanddewi Brefi and Strata Florida. The line between Anhuniog and Mefenydd ran through the parish of Llanrhystud.",
+         "Beth oedd cymydau Uwch Aeron?",
+         "Tri: Mefenydd, ar hyd glan ddeheuol Ystwyth o’r môr hyd at Gwmwd Deuddwr; Anhuniog, cwmwd bach a enwyd ar ôl rhyw Annun neu Antonius a fu’n ei reoli, yn cyrraedd hyd Aeron; a Phennardd, gwlad eang yn y de-ddwyrain a gynhwysai Dregaron, Llanddewi Brefi ac Ystrad Fflur. Rhedai’r ffin rhwng Anhuniog a Mefenydd drwy blwyf Llanrhystud."),
+        ("Who founded Strata Florida Abbey?",
+         "Strata Florida, Ystrad Fflur, was founded on 1 June 1164 by white monks from Whitland on land given by Robert fitz Stephen. When Robert fell into the hands of the Lord Rhys in 1165, the prince of Deheubarth took the abbey as his own and gave it a far larger endowment, reaching across the hills of Plynlimon to the Wye. The site moved to the banks of the Teifi, and the new church was ready for use on 12 May 1201.",
+         "Pwy a sefydlodd Abaty Ystrad Fflur?",
+         "Sefydlwyd Ystrad Fflur ar 1 Mehefin 1164 gan fynaich gwynion o’r Hendy-gwyn ar dir a roddodd Robert fab Stephen. Pan syrthiodd Robert i ddwylo’r Arglwydd Rhys yn 1165, cymerodd tywysog Deheubarth yr abaty yn eiddo iddo’i hun a rhoi gwaddol llawer helaethach iddo, yn ymestyn dros fryniau Pumlumon hyd Gwy. Symudodd y safle at lannau Teifi, ac roedd yr eglwys newydd yn barod ar 12 Mai 1201."),
+        ("What happened at Strata Florida in 1238?",
+         "On 19 October 1238 an assembly of all the princes of Wales met at Strata Florida Abbey, and each of them swore fealty to Dafydd ap Llywelyn, son of Llywelyn the Great and Joan, as next heir. Llywelyn died on 11 April 1240 with his succession made sure.",
+         "Beth ddigwyddodd yn Ystrad Fflur yn 1238?",
+         "Ar 19 Hydref 1238 cyfarfu cynulliad o holl dywysogion Cymru yn Abaty Ystrad Fflur, a thyngodd pob un ohonynt ffyddlondeb i Ddafydd ap Llywelyn, mab Llywelyn Fawr a Siwan, fel etifedd. Bu farw Llywelyn ar 11 Ebrill 1240 a’i olyniaeth yn ddiogel."),
+        ("Is Dafydd ap Gwilym buried at Strata Florida?",
+         "There is a strong tradition that Dafydd ap Gwilym lies under one of the yew trees in the cemetery at Strata Florida, and his fellow poet Gruffudd Gryg addressed a poem to that yew. Samuel Lewis recorded that Leland counted thirty-nine yews in the old cemetery.",
+         "A yw Dafydd ap Gwilym wedi’i gladdu yn Ystrad Fflur?",
+         "Mae traddodiad cryf fod Dafydd ap Gwilym yn gorwedd dan un o’r ywennod ym mynwent Ystrad Fflur, a chanodd ei gyd-fardd Gruffudd Gryg gerdd i’r ywen honno. Cofnododd Samuel Lewis i Leland gyfrif naw ywen ar hugain yn yr hen fynwent."),
+        ("What happened to the castle of Ystrad Meurig?",
+         "Ystrad Meurig was a Norman stronghold under Gilbert fitz Richard. Owain Gwynedd and Cadwaladr destroyed it in 1137, the sons of Gruffudd ap Rhys rebuilt it in 1151, Earl Roger garrisoned it in 1158, and the Lord Rhys won Ceredigion back in 1164 and 1165. In 1208 Maelgwn ap Rhys pulled it down. Its remains stand on a gravelly hill near the village.",
+         "Beth ddigwyddodd i gastell Ystrad Meurig?",
+         "Roedd Ystrad Meurig yn amddiffynfa Normanaidd dan Gilbert fab Richard. Dinistriodd Owain Gwynedd a Chadwaladr ef yn 1137, ailgododd meibion Gruffudd ap Rhys ef yn 1151, gosododd yr Iarll Roger wŷr ynddo yn 1158, ac enillodd yr Arglwydd Rhys Geredigion yn ôl yn 1164 a 1165. Yn 1208 tynnodd Maelgwn ap Rhys ef i lawr. Saif ei olion ar fryn graeanog ger y pentref."),
+    ],
+}

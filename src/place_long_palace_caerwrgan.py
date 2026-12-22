@@ -126,14 +126,14 @@ CITES["cwg-pcw-ely"] = src(
     "Ely Roman villa",
     "People’s Collection Wales; uploaded by the CAER Heritage Project, record by RCAHMW",
     "Casgliad y Werin Cymru; uwchlwythwyd gan Brosiect Treftadaeth CAER, cofnod gan CBHC",
-    "In the 1890s John Storrie, Curator of Cardiff Museum, led a small excavation for the Cardiff Naturalists’ Society "
+    "In 1887–88 John Storrie, Curator of Cardiff Museum, led a small excavation for the Cardiff Naturalists’ Society "
     "and found wall foundations some 2 m deep, mosaic floors and coloured wall plaster, and concluded that this was a "
     "large, richly furnished Roman house or villa; in the 1920s Mortimer Wheeler dug the site more thoroughly, finding "
     "a bath house added to the villa, traces of iron working, a burial, amphorae, fine pottery and window glass; he "
     "dated the building to about AD 120 and its use to about AD 325; a Cardiff University geophysical survey later "
     "found banks and ditches, perhaps of an earlier Iron Age settlement, and a line that may be a Roman road towards "
     "Ely Bridge.",
-    "Yn yr 1890au arweiniodd John Storrie, Curadur Amgueddfa Caerdydd, gloddiad bychan ar ran Cymdeithas Naturiaethwyr "
+    "Yn 1887–88 arweiniodd John Storrie, Curadur Amgueddfa Caerdydd, gloddiad bychan ar ran Cymdeithas Naturiaethwyr "
     "Caerdydd a chafodd sylfeini muriau tua 2 m o ddyfnder, lloriau mosaig a phlastr lliw ar y muriau, a daeth i’r "
     "casgliad mai tŷ neu fila Rufeinig fawr, wedi’i dodrefnu’n gyfoethog, oedd yma; yn yr 1920au cloddiodd Mortimer "
     "Wheeler y safle’n llawnach, a chael baddondy a ychwanegwyd at y fila, olion gwaith haearn, claddedigaeth, amfforâu, "
@@ -225,7 +225,7 @@ LONG["caerwrgan"] = dict(
         "traced towards camps near the village.[[cite:cwg-lewis-lantwit]]",
         "## Ely, the Villa by the River",
         "The second great stone house of the Vale stood in what is now Trelai Park, in Ely, on the western side of "
-        "Cardiff. In the 1890s John Storrie, curator of Cardiff Museum, dug there for the Cardiff Naturalists’ Society and "
+        "Cardiff. In 1887–88 John Storrie, curator of Cardiff Museum, dug there for the Cardiff Naturalists’ Society and "
         "found wall foundations some two metres deep, mosaic floors and coloured wall plaster, and he judged it ‘a large, "
         "richly furnished Roman house’.[[cite:cwg-pcw-ely]] In the 1920s Mortimer Wheeler, then of the National Museum, "
         "dug it more thoroughly. He found that a bath house had been added, with traces of iron working, wine jars, fine "
@@ -388,7 +388,7 @@ LONG["caerwrgan"] = dict(
         "gorsaf Rufeinig Bovium, ar y ffordd o Gaerllion i Gastell-nedd, a chyfeirient at ffordd Rufeinig a olrheiniwyd tua "
         "gwersylloedd ger y pentref.[[cite:cwg-lewis-lantwit]]",
         "## Trelái, y fila ger yr afon",
-        "Safai ail dŷ carreg mawr y Fro yn yr hyn sydd heddiw’n Barc Trelái, ar ochr orllewinol Caerdydd. Yn yr 1890au "
+        "Safai ail dŷ carreg mawr y Fro yn yr hyn sydd heddiw’n Barc Trelái, ar ochr orllewinol Caerdydd. Yn 1887–88 "
         "cloddiodd John Storrie, curadur Amgueddfa Caerdydd, yno ar ran Cymdeithas Naturiaethwyr Caerdydd a chafodd sylfeini "
         "muriau tua dau fetr o ddyfnder, lloriau mosaig a phlastr lliw, a barnodd mai ‘tŷ Rhufeinig mawr, wedi’i ddodrefnu’n "
         "gyfoethog’ ydoedd.[[cite:cwg-pcw-ely]] Yn yr 1920au cloddiodd Mortimer Wheeler, o’r Amgueddfa Genedlaethol ar y pryd, "
