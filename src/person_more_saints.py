@@ -94,12 +94,12 @@ ADD["cadfan"] = dict(en=[
     "## The island of twenty thousand saints",
     "Cadfan’s island grew into the holiest ground in Wales. Llywelyn Fardd, in the twelfth century, tells of its founding by Cadfan and Lleuddad in the sixth; Beuno, Dyfrig and Padarn are said to lie there, and Gerald of Wales heard that Deiniol of Bangor did too, though Dyfrig’s remains were taken to Llandaf in May 1120. It was Gerald, in the 1180s, who first told of the vast number of holy men buried on the island, twenty thousand in later accounts. Early in the thirteenth century, under pressure from Llywelyn the Great, its church became a house of Augustinian canons, and it was confiscated in 1537.[[cite:g70-heneb-bardsey,ps-dyfrig]]",
     "## St Cadfan’s Church",
-    "The church at Tywyn still carries his name. It was a clas, and its nave arcades are Romanesque work of the twelfth century or earlier. In the chancel lie the stone figures of two men, one thought to be Cadfan himself and the other Gruffudd ab Adda of Dolgoch in his armour. Inside stands St Cadfan’s Stone, whose inscriptions are the earliest known writing in the Welsh language.[[cite:g70-itb-tywyn,g23-lewis-towyn,g23-coflein-cadfanstone]]",
+    "The church at Tywyn still carries his name. It was a clas, and its nave arcades are Romanesque work of the twelfth century or earlier. In the chancel lie the stone figures of two men, one thought to be Cadfan himself and the other Gruffudd ab Adda of Dolgoch in his armour. St Cadfan’s Stone, first noted in the churchyard in 1698, now stands in two pieces at the west end of the north aisle.[[cite:g70-itb-tywyn,g23-lewis-towyn,g23-coflein-cadfanstone]]",
 ], cy=[
     "## Ynys yr ugain mil o saint",
     "Tyfodd ynys Cadfan yn dir sancteiddiaf Cymru. Mae Llywelyn Fardd, yn y ddeuddegfed ganrif, yn sôn am ei sefydlu gan Gadfan a Lleuddad yn y chweched; dywedir bod Beuno, Dyfrig a Phadarn yn gorwedd yno, a chlywodd Gerallt Gymro fod Deiniol o Fangor hefyd, er i weddillion Dyfrig gael eu cludo i Landaf ym mis Mai 1120. Gerallt, yn yr 1180au, a soniodd gyntaf am y nifer enfawr o wŷr sanctaidd a gladdwyd ar yr ynys, ugain mil mewn hanesion diweddarach. Yn gynnar yn y drydedd ganrif ar ddeg, dan bwysau Llywelyn Fawr, daeth ei heglwys yn dŷ i ganoniaid Awstinaidd, a chafodd ei hatafaelu yn 1537.[[cite:g70-heneb-bardsey,ps-dyfrig]]",
     "## Eglwys Sant Cadfan",
-    "Mae’r eglwys yn Nhywyn yn dal i ddwyn ei enw. Clas ydoedd, ac mae arcedau corff yr eglwys yn waith Romanésg o’r ddeuddegfed ganrif neu’n gynharach. Yn y gangell gorwedd delwau carreg dau ddyn, un y credir mai Cadfan ei hun ydyw a’r llall Gruffudd ab Adda o Ddolgoch yn ei arfwisg. Y tu mewn saif Carreg Cadfan, y mae ei harysgrifau yn ysgrifen gynharaf hysbys yr iaith Gymraeg.[[cite:g70-itb-tywyn,g23-lewis-towyn,g23-coflein-cadfanstone]]",
+    "Mae’r eglwys yn Nhywyn yn dal i ddwyn ei enw. Clas ydoedd, ac mae arcedau corff yr eglwys yn waith Romanésg o’r ddeuddegfed ganrif neu’n gynharach. Yn y gangell gorwedd delwau carreg dau ddyn, un y credir mai Cadfan ei hun ydyw a’r llall Gruffudd ab Adda o Ddolgoch yn ei arfwisg. Mae Carreg Cadfan, a nodwyd gyntaf yn y fynwent yn 1698, yn sefyll heddiw mewn dau ddarn ym mhen gorllewinol yr eil ogleddol.[[cite:g70-itb-tywyn,g23-lewis-towyn,g23-coflein-cadfanstone]]",
 ])
 
 # ---------------------------------------------------------------- Pol
@@ -132,13 +132,13 @@ CITES["pxs-cad-dwb"] = dwb("cadog", "Cadog, saint", "Emrys George Bowen",
 ADD["cadog"] = dict(en=[
     "## By the Roman roads",
     "Many of the old churches that bear Cadog’s name stand beside the Roman roads or near a Roman villa or fort. At Caerleon, St Cadoc’s Church, a Norman foundation with two arches of a twelfth-century arcade, stands just north of the Roman Legionary Museum, the centrepiece of the town.[[cite:pxs-cad-dwb,g43-cadw-stcadoc]]",
-    "## Scotland and Brittany",
-    "In Scotland he built a monastery of stone near the mountain Bannauc, and Cambuslang is dedicated to him. In Brittany he planted a community on an islet in the sea of Belz, whose chapel holds the Lit de S. Cadou, his bed, joined to the shore by a granite causeway said to be his work, and before their famous fight of 1351 the Thirty prayed at his altar at Josselin.[[cite:g28-bg-cadog]]",
+    "## The Thirty at Josselin",
+    "In 1351, when the Thirty of the Franco-Breton side were ready to march out from Josselin to fight the Thirty of the Anglo-Breton side at the Mid-Way Oak, they first made their vows and prayers before the altar of Saint Cadog in the chief church of Josselin.[[cite:g28-bg-cadog]]",
 ], cy=[
     "## Ar fin y ffyrdd Rhufeinig",
     "Mae llawer o’r hen eglwysi sy’n dwyn enw Cadog yn sefyll ar fin y ffyrdd Rhufeinig neu’n agos at fila neu gaer Rufeinig. Yng Nghaerllion, saif Eglwys Sant Cadog, sefydliad Normanaidd â dau fwa o arcêd o’r ddeuddegfed ganrif, ychydig i’r gogledd o Amgueddfa’r Lleng Rufeinig, yn ganolbwynt y dref.[[cite:pxs-cad-dwb,g43-cadw-stcadoc]]",
-    "## Yr Alban a Llydaw",
-    "Yn yr Alban cododd fynachlog o garreg ger mynydd Bannauc, ac mae Cambuslang wedi’i chysegru iddo. Yn Llydaw plannodd gymuned ar ynysig ym môr Belz, y mae ei chapel yn cadw’r Lit de S. Cadou, ei wely, wedi’i chysylltu â’r lan gan sarn wenithfaen a briodolir iddo, a chyn eu hymladdfa enwog yn 1351 gweddïodd y Deg ar Hugain wrth ei allor yn Josselin.[[cite:g28-bg-cadog]]",
+    "## Y Deg ar Hugain yn Josselin",
+    "Yn 1351, pan oedd Deg ar Hugain y blaid Ffranco-Lydewig yn barod i ymdeithio o Josselin i ymladd â Deg ar Hugain y blaid Eingl-Lydewig wrth y Dderwen Hanner Ffordd, gwnaethant eu haddunedau a’u gweddïau yn gyntaf o flaen allor Sant Cadog ym mhrif eglwys Josselin.[[cite:g28-bg-cadog]]",
 ])
 
 # ---------------------------------------------------------------- Brynach
@@ -203,12 +203,12 @@ ADD["gofan"] = dict(en=[
     "## Gofan’s parish",
     "The parish above the chapel is Bosherston. Its church of St Michael and All Angels, perhaps of the twelfth century, is cross-shaped, with transepts to north and south, a west tower and a porch, and it is listed at Grade II*. Lord Cawdor restored it in 1855, and the chancel floor bears his arms in Minton tiles. It keeps a square Norman font, and in its transepts lie tomb figures of the fourteenth century.[[cite:g70-cadw-bosherston]]",
     "## On the screen",
-    "The chapel is built of limestone straight off the rock, part of its west wall being the cliff itself, under a modern slate roof, and it was listed at Grade I on 8 February 1996 as an important medieval pilgrimage chapel. Its setting, steeped in legend, was a fitting backdrop for the screen version of Philip Pullman’s His Dark Materials.[[cite:g70-cadw-lb-stgovan,g70-bbc-stgovan]]",
+    "Cadw lists it at Grade I as an important medieval pilgrimage chapel, and its setting, steeped in legend, was a fitting backdrop for the screen version of Philip Pullman’s His Dark Materials.[[cite:g70-cadw-lb-stgovan,g70-bbc-stgovan]]",
 ], cy=[
     "## Plwyf Gofan",
     "Bosherston yw’r plwyf uwchben y capel. Mae ei eglwys, eglwys Mihangel a’r Holl Angylion, o’r ddeuddegfed ganrif efallai, ar ffurf croes, gyda chroesfeydd i’r gogledd a’r de, tŵr gorllewinol a chyntedd, ac mae’n rhestredig Gradd II*. Adferodd yr Arglwydd Cawdor hi yn 1855, ac mae llawr y gangell yn dwyn ei arfau mewn teils Minton. Mae’n cadw bedyddfaen Normanaidd sgwâr, ac yn ei chroesfeydd gorwedd delwau beddau o’r bedwaredd ganrif ar ddeg.[[cite:g70-cadw-bosherston]]",
     "## Ar y sgrin",
-    "Mae’r capel wedi’i godi o galchfaen yn syth oddi ar y graig, a rhan o’i fur gorllewinol yn glogwyn ei hun, dan do llechi modern, a rhestrwyd ef yn Radd I ar 8 Chwefror 1996 fel capel pererindod canoloesol pwysig. Roedd ei leoliad, yn llawn chwedlau, yn gefndir addas i’r addasiad sgrin o His Dark Materials gan Philip Pullman.[[cite:g70-cadw-lb-stgovan,g70-bbc-stgovan]]",
+    "Mae Cadw yn ei restru’n Radd I fel capel pererindod canoloesol pwysig, ac roedd ei leoliad, yn llawn chwedlau, yn gefndir addas i’r addasiad sgrin o His Dark Materials gan Philip Pullman.[[cite:g70-cadw-lb-stgovan,g70-bbc-stgovan]]",
 ])
 
 # ---------------------------------------------------------------- Elli
@@ -226,15 +226,15 @@ ADD["elli"] = dict(en=[
     "The church of St Elli stands on Bridge Street in Llanelli, facing Llanelly House, and it is the oldest church in the town. First a monastic site, it is named in the Book of Llandaf. Its fine Norman tower is the oldest part, and the rest was last restored in 1906 in a Gothic style. Inside are twenty-eight exceptional memorials, among them those of Walter Vaughan of Gelli Aur, Sir Thomas Stepney and the Mansels of Stradey, and stained glass designed by Sir Edward Burne-Jones.[[cite:g70-brolliedi-stelli]]",
     "## Llanelieu",
     "Ellyw’s church is Llanelieu, near Talgarth, set in a raised oval churchyard at the head of Cwm Rhyd-Ellywe. It is of the thirteenth and fifteenth centuries, carefully restored in 1905, and it is listed at Grade I, for it keeps much of its medieval interior: wall paintings and an exceptional rood screen, painted red with white roses. By its porch stand two grave markers of the seventh to ninth centuries, carved with ring crosses.[[cite:g70-cadw-llanelieu]]",
-    "## Llancarfan",
+    "## The Clas of Llancarfan",
     "Llancarfan, where Elli followed Cadog as abbot, was the chief clas of Cadog, its abbot ruling thirty-six canons, and in the twelfth century it gave its name to the writer Caradog of Llancarfan. In 988 the sea-rovers raided it with Llanbadarn, Llandudoch and Llanilltud. In its church of St Cadoc, rare wall paintings of the fifteenth century were found under the whitewash, among them a huge St George and the Dragon and the Seven Deadly Sins, and they were unveiled to the public in 2013.[[cite:g03-dwb-elli,g45-lloyd1-carfan,pm-caradog-dwb,g38-bbc-llancarfan]]",
 ], cy=[
     "## Eglwys Elli, Llanelli",
     "Saif eglwys Sant Elli ar Stryd y Bont yn Llanelli, gyferbyn â Phlas Llanelly, a hi yw eglwys hynaf y dref. Safle mynachaidd ydoedd i ddechrau, ac fe’i henwir yn Llyfr Llandaf. Ei thŵr Normanaidd gwych yw’r rhan hynaf, ac adferwyd y gweddill ddiwethaf yn 1906 yn null Gothig. Ynddi mae wyth ar hugain o gofebion eithriadol, yn eu plith rhai Walter Vaughan o’r Gelli Aur, Syr Thomas Stepney a Mansels Stradey, a gwydr lliw a gynlluniwyd gan Syr Edward Burne-Jones.[[cite:g70-brolliedi-stelli]]",
     "## Llanelieu",
     "Eglwys Ellyw yw Llanelieu, ger Talgarth, mewn mynwent hirgrwn uchel ym mhen Cwm Rhyd-Ellywe. O’r drydedd a’r bymthegfed ganrif y mae, a adferwyd yn ofalus yn 1905, ac mae’n rhestredig Gradd I, oherwydd ei bod yn cadw llawer o’i thu mewn canoloesol: paentiadau mur a chroglen eithriadol, wedi’i phaentio’n goch â rhosynnau gwyn. Wrth ei chyntedd saif dwy garreg fedd o’r seithfed hyd y nawfed ganrif, wedi’u cerfio â chroesau cylch.[[cite:g70-cadw-llanelieu]]",
-    "## Llancarfan",
-    "Llancarfan, lle dilynodd Elli Gadog yn abad, oedd prif glas Cadog, a’i abad yn llywodraethu ar dri ar ddeg ar hugain o ganoniaid, ac yn y ddeuddegfed ganrif rhoddodd ei enw i’r awdur Caradog o Lancarfan. Yn 988 ysbeiliwyd hi gan y môr-ladron gyda Llanbadarn, Llandudoch a Llanilltud. Yn ei heglwys, eglwys Sant Cadog, cafwyd paentiadau mur prin o’r bymthegfed ganrif dan y gwyngalch, yn eu plith San Siôr a’r Ddraig enfawr a’r Saith Pechod Marwol, a dadorchuddiwyd hwy i’r cyhoedd yn 2013.[[cite:g03-dwb-elli,g45-lloyd1-carfan,pm-caradog-dwb,g38-bbc-llancarfan]]",
+    "## Clas Llancarfan",
+    "Llancarfan, lle dilynodd Elli Gadog yn abad, oedd prif glas Cadog, a’i abad yn llywodraethu ar un ar bymtheg ar hugain o ganoniaid, ac yn y ddeuddegfed ganrif rhoddodd ei enw i’r awdur Caradog o Lancarfan. Yn 988 ysbeiliwyd hi gan y môr-ladron gyda Llanbadarn, Llandudoch a Llanilltud. Yn ei heglwys, eglwys Sant Cadog, cafwyd paentiadau mur prin o’r bymthegfed ganrif dan y gwyngalch, yn eu plith San Siôr a’r Ddraig enfawr a’r Saith Pechod Marwol, a dadorchuddiwyd hwy i’r cyhoedd yn 2013.[[cite:g03-dwb-elli,g45-lloyd1-carfan,pm-caradog-dwb,g38-bbc-llancarfan]]",
 ])
 
 # ---------------------------------------------------------------- Tysul

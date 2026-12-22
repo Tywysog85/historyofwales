@@ -178,7 +178,7 @@ _FOUR = ("pwyll rhiannon pryderi arawn teyrnon cigfa branwen manawydan matholwch
 _CULHWCH = "gwenhwyfar gwydre gwalchmai culhwch olwen cai bedwyr glewlwyd mabon gwrhyr menw gwyn-ap-nudd ysbaddaden caw-o-brydyn".split()
 PERSON_SRC = dict({s: "fourbr" for s in _FOUR}, **{s: "culhwch" for s in _CULHWCH}, **{
     "beli-mawr": "gen", "lludd": "lludd", "llefelys": "lludd", "bran-fendigaid": ("fourbr", "myv"),
-    "lleurwg": "libpont", "julius-and-aaron": "gildas", "cynan-meiriadog": "macsen", "coel-hen": "gen", "elen-luyddog": "macsen",
+    "lleurwg": "libpont", "julius-and-aaron": "gildas", "cynan-meiriadog": "macsen", "coel-hen": "gen", "arthwys-ap-mar": "gen", "arthur-ap-pedr": "gen", "owain-ddantgwyn": "gen", "cynlas-goch": "gen", "elen-luyddog": "macsen",
     "cunedda": "hb", "brychan": "brychan", "dwynwen": "brychan", "emrys-wledig": ("gildas", "hb"),
     "gwynllyw": "gwynllyw", "gwladys": "gwynllyw", "tathan": "tathan", "briog": "brioc", "gwenole": "gwenole",
     "carannog": "carannog", "pol": "paul", "cadog": "cadog", "brynach": "brynach", "dyfrig": "llandaf",

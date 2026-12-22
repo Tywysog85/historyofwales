@@ -53,13 +53,6 @@ ADD["edmwnd-prys"] = dict(en=[
 CITES["pxt-myd-nr"] = wp("New River (England)", "New_River_(England)",
     "The New River was opened on 29 September 1613; its water comes from the Chadwell and Amwell springs near Ware; it falls only about 5 inches per mile; in 1612 King James I took a half share in the venture; today it carries about 220 million litres of water a day, around 8 per cent of London’s use; the New River Path follows it for 28 miles.",
     "Agorwyd yr Afon Newydd ar 29 Medi 1613; daw ei dŵr o ffynhonnau Chadwell ac Amwell ger Ware; mae’n disgyn tua 5 modfedd y filltir yn unig; yn 1612 cymerodd y Brenin Iago I hanner y cyfranddaliadau yn y fenter; heddiw mae’n cario tua 220 miliwn litr o ddŵr y dydd, tua 8 y cant o’r hyn a ddefnyddia Llundain; mae Llwybr yr Afon Newydd yn ei dilyn am 28 milltir.")
-ADD["hugh-myddelton"] = dict(en=[
-    "## The New River today",
-    "The New River still flows. It was first planned about 1600 by Captain Edmund Colthurst, who could not pay for it, and Hugh built it between 1609 and 1613. It carries fresh water by gravity from the Chadwell and Amwell springs near Ware, on a route surveyed to follow the contours with a shallow, steady fall, over some 38 to 42 miles to New River Head in Clerkenwell. The New River Company, one of the first joint-stock utility companies, was founded in 1619, and the river is still an important part of London’s water supply, with stretches open to walkers and cyclists.[[cite:g27-tla-newriver]]",
-], cy=[
-    "## Yr Afon Newydd heddiw",
-    "Mae’r Afon Newydd yn dal i lifo. Fe’i cynlluniwyd gyntaf tua 1600 gan y Capten Edmund Colthurst, na allai dalu amdani, ac adeiladodd Hugh hi rhwng 1609 a 1613. Mae’n cario dŵr croyw drwy ddisgyrchiant o ffynhonnau Chadwell ac Amwell ger Ware, ar hyd llwybr a fesurwyd i ddilyn y cyfuchliniau gyda chwymp bas, cyson, dros ryw 38 i 42 milltir i New River Head yn Clerkenwell. Sefydlwyd y New River Company, un o’r cwmnïau cyfleustod cyd-stoc cyntaf, yn 1619, ac mae’r afon yn dal yn rhan bwysig o gyflenwad dŵr Llundain, a rhannau ohoni ar agor i gerddwyr a beicwyr.[[cite:g27-tla-newriver]]",
-])
 
 # ---------------------------------------------------------------- John Penry
 CITES["pxt-pen-ep"] = wp("Mynydd Epynt", "Mynydd_Epynt",
@@ -67,10 +60,10 @@ CITES["pxt-pen-ep"] = wp("Mynydd Epynt", "Mynydd_Epynt",
     "Llwyfandir uchel tua 400–450 metr yw Mynydd Epynt, a’i fan uchaf yn 478 metr, rhwng dyffrynnoedd Wysg, Irfon a Gwy; croesai ffyrdd y porthmyn ef, gyda phedair tafarn i’r porthmyn; cyn 1940 roedd yno gymuned Gymraeg fywiog gydag ysgol, eglwys a chapeli; er 1940 bu’n rhan o Faes Hyfforddi Pontsenni.")
 ADD["john-penry"] = dict(en=[
     "## Mynydd Epynt",
-    "The hill country of John’s birth is Mynydd Epynt. Drovers crossed it, and four droving inns stood on its northern side: the Drover’s Arms, the Griffin, Tafarn y Mynydd and the Spite. Until 1940 a Welsh-speaking community of 219 people lived and farmed there on 54 farms, with its own school, chapel and church, until the land was taken for the Sennybridge army training area. The last family left on 30 June 1940, and the guns began the next day.[[cite:ep-coflein-drovers,ep-nfu,ep-llangammarch]]",
+    "The hill country of John’s birth is Mynydd Epynt. Drovers crossed it, and four droving inns stood on its northern side: the Drover’s Arms, the Griffin, Tafarn y Mynydd and the Spite. A Welsh-speaking community of 219 people lived and farmed there on 54 farms, with its own school, chapel and church, until in 1940 the land was taken for the Sennybridge army training area. The last family left on 30 June 1940, and the guns began the next day.[[cite:ep-coflein-drovers,ep-nfu,ep-llangammarch]]",
 ], cy=[
     "## Mynydd Epynt",
-    "Mynydd Epynt yw bro fynyddig geni John. Croesai’r porthmyn drosto, ac roedd pedair tafarn y porthmyn ar ei ochr ogleddol: y Drover’s Arms, y Griffin, Tafarn y Mynydd a’r Spite. Hyd 1940 roedd cymuned Gymraeg o 219 o bobl yn byw ac yn ffermio yno ar 54 o ffermydd, gyda’i hysgol, ei chapel a’i heglwys ei hun, nes cymryd y tir ar gyfer maes hyfforddi’r fyddin yn Sennybridge. Gadawodd y teulu olaf ar 30 Mehefin 1940, a dechreuodd y gynnau tanio drannoeth.[[cite:ep-coflein-drovers,ep-nfu,ep-llangammarch]]",
+    "Mynydd Epynt yw bro fynyddig geni John. Croesai’r porthmyn drosto, ac roedd pedair tafarn y porthmyn ar ei ochr ogleddol: y Drover’s Arms, y Griffin, Tafarn y Mynydd a’r Spite. Roedd cymuned Gymraeg o 219 o bobl yn byw ac yn ffermio yno ar 54 o ffermydd, gyda’i hysgol, ei chapel a’i heglwys ei hun, nes cymryd y tir yn 1940 ar gyfer maes hyfforddi’r fyddin yn Sennybridge. Gadawodd y teulu olaf ar 30 Mehefin 1940, a dechreuodd y gynnau tanio drannoeth.[[cite:ep-coflein-drovers,ep-nfu,ep-llangammarch]]",
 ])
 
 # ---------------------------------------------------------------- William Wroth
@@ -107,10 +100,10 @@ CITES["pxt-jdm-ma"] = wp("Mallwyd", "Mallwyd",
     "Saif Mallwyd yn nyffryn Dyfi ar yr A470, hanner ffordd rhwng Dolgellau a Machynlleth, lle mae’r A458 yn ymuno; yn ôl traddodiad sefydlwyd eglwys Sant Tydecho yn y 6ed ganrif, ac mae’r adeilad presennol o’r 14eg ganrif; ar ei chlochdy pren mae’r arysgrif SOLI DEO SACRUM ANNI CHRISTI MDCXL (1640); mae esgyrn ffosil mamaliaid mawr cynhanesyddol yn hongian uwchben ei drysau; John Davies oedd y rheithor o 1604 hyd 1644 ac mae cofeb iddo yn yr eglwys.")
 ADD["john-davies-mallwyd"] = dict(en=[
     "## The church at Mallwyd",
-    "John Davies was rector of Mallwyd from about 1604, and of Llan-ym-Mawddwy as well from 1614. He lived at Mallwyd, seldom leaving it in forty years, and there he made his grammar of 1621 and his great dictionary of 1632, its Welsh–Latin part his own work, begun in 1593. He died on 15 May 1644 and was buried at Mallwyd four days later.[[cite:pt-jdm-dwb]]",
+    "From 1614 John Davies held the neighbouring parish of Llan-ym-Mawddwy as well as Mallwyd, but he lived at Mallwyd, and it was there, in his mountain parish, that both the grammar and the dictionary were made, and there that he was buried.[[cite:pt-jdm-dwb]]",
 ], cy=[
     "## Yr eglwys ym Mallwyd",
-    "Roedd John Davies yn rheithor Mallwyd o tua 1604, a Llan-ym-Mawddwy hefyd o 1614. Bu’n byw ym Mallwyd, heb ei gadael ond anaml mewn deugain mlynedd, ac yno y lluniodd ei ramadeg yn 1621 a’i eiriadur mawr yn 1632, a’r rhan Gymraeg–Lladin yn waith iddo ef ei hun, a ddechreuwyd yn 1593. Bu farw ar 15 Mai 1644 a’i gladdu ym Mallwyd bedwar diwrnod yn ddiweddarach.[[cite:pt-jdm-dwb]]",
+    "O 1614 ymlaen daliai John Davies blwyf cyfagos Llan-ym-Mawddwy yn ogystal â Mallwyd, ond ym Mallwyd y bu’n byw, ac yno, yn ei blwyf mynyddig, y lluniwyd y gramadeg a’r geiriadur ill dau, ac yno y’i claddwyd.[[cite:pt-jdm-dwb]]",
 ])
 
 # ---------------------------------------------------------------- Thomas Button
@@ -207,21 +200,6 @@ CITES["pxt-wyn-ta"] = wp("Talsarnau", "Talsarnau",
 CITES["pxt-wyn-lf"] = wp("Llanfair, Gwynedd", "Llanfair,_Gwynedd",
     "Llanfair lies in Ardudwy, east of the A496 between Llanbedr and Harlech, and the community includes Llandanwg and Pensarn; its parish church of St Mary dates from the 12th century, was restored in the 19th century and is Grade II* listed; the Chwarel Hen slate quarry, worked in the 19th and early 20th centuries, is close to the village and open to the public.",
     "Saif Llanfair yn Ardudwy, i’r dwyrain o’r A496 rhwng Llanbedr a Harlech, ac mae’r gymuned yn cynnwys Llandanwg a Phensarn; mae eglwys y plwyf, eglwys y Santes Fair, yn dyddio o’r 12fed ganrif, fe’i hadferwyd yn y 19eg ganrif ac mae’n rhestredig Gradd II*; mae chwarel lechi Chwarel Hen, a weithiwyd yn y 19eg ganrif a dechrau’r 20fed, yn agos at y pentref ac yn agored i’r cyhoedd.")
-ADD["ellis-wynne"] = dict(en=[
-    "## Glyn Cywarch",
-    "The Lasynys lies near Harlech, in the parish of Llandanwg. Ellis’s father, Edward Wynne, came of the well-known family of Glyn Cywarch, and it was his mother who had inherited the Lasynys itself. Ellis married twice, and with his second wife, Lowry Lloyd of Hafod Lwyfog in Beddgelert, he had nine children.[[cite:pt-wynne-dwb,g12-dwb-wynne]]",
-    "## A copyist",
-    "Ellis was a man of learning as well as a writer of genius. In 1701 he published Rheol Buchedd Sanctaidd, a Welsh translation of Jeremy Taylor’s Holy Living, and in 1710 he edited the Welsh Book of Common Prayer, in which appeared his best-known hymn, ‘Myfi yw’r Adgyfodiad Mawr’. More of his hymns, and two carols for the plygain, were published by his son Edward in 1755.[[cite:pt-wynne-dwb]]",
-    "## St Mary’s, Llanfair",
-    "Ellis served first as incumbent of Llandanwg with Llanbedr, from 1 January 1705, and in 1706 he wrote that he and his parishioners were ‘extreamly desirous of a Chappell again at Harlech’. From July 1711 until his death he was incumbent of Llanfair, near Harlech, and when he died on 13 July 1734 he was buried under the altar of its church.[[cite:pt-wynne-dwb,g12-dwb-wynne]]",
-], cy=[
-    "## Glyn Cywarch",
-    "Mae’r Lasynys ger Harlech, ym mhlwyf Llandanwg. Roedd Edward Wynne, tad Ellis, o deulu adnabyddus Glyn Cywarch, a’i fam oedd wedi etifeddu’r Lasynys ei hun. Priododd Ellis ddwywaith, a chyda’i ail wraig, Lowri Llwyd o Hafod Lwyfog ym Meddgelert, cafodd naw o blant.[[cite:pt-wynne-dwb,g12-dwb-wynne]]",
-    "## Copïwr",
-    "Roedd Ellis yn ŵr dysgedig yn ogystal ag yn awdur athrylithgar. Yn 1701 cyhoeddodd Rheol Buchedd Sanctaidd, cyfieithiad Cymraeg o Holy Living Jeremy Taylor, ac yn 1710 golygodd y Llyfr Gweddi Gyffredin Cymraeg, lle yr ymddangosodd ei emyn enwocaf, ‘Myfi yw’r Adgyfodiad Mawr’. Cyhoeddwyd rhagor o’i emynau, a dwy garol blygain, gan ei fab Edward yn 1755.[[cite:pt-wynne-dwb]]",
-    "## Eglwys y Santes Fair, Llanfair",
-    "Gwasanaethodd Ellis yn gyntaf yn beriglor Llandanwg gyda Llanbedr, o 1 Ionawr 1705, ac yn 1706 ysgrifennodd fod ei blwyfolion ac yntau’n ‘extreamly desirous of a Chappell again at Harlech’. O fis Gorffennaf 1711 hyd ei farw bu’n beriglor Llanfair, ger Harlech, a phan fu farw ar 13 Gorffennaf 1734 fe’i claddwyd dan allor ei heglwys.[[cite:pt-wynne-dwb,g12-dwb-wynne]]",
-])
 
 # ---------------------------------------------------------------- Barti Ddu
 CITES["pxt-bar-ln"] = wp("Little Newcastle", "Little_Newcastle",
@@ -257,13 +235,18 @@ CITES["pxt-row-lg"] = wp("Llangeitho", "Llangeitho",
     "Llangeitho lies on the upper River Aeron, about four miles west of Tregaron; the church of St Ceitho stands across the river to the north of the village on an ancient site and was wholly rebuilt in 1821; St Ceitho’s Spring is said to be cool in summer and tepid in winter; Daniel Rowland is buried in the village, where a memorial column to him remains; a Calvinistic Methodist school was founded in the village in 1821; Cwrt Mawr, about 1.5 miles north, was the home of J. H. Davies (1871–1926), who built the Cwrtmawr manuscripts collection, now in the National Library of Wales.",
     "Saif Llangeitho ar afon Aeron uchaf, tua phedair milltir i’r gorllewin o Dregaron; mae eglwys Sant Ceitho dros yr afon i’r gogledd o’r pentref ar safle hynafol ac fe’i hailadeiladwyd yn llwyr yn 1821; dywedir bod Ffynnon Geitho yn oer yn yr haf ac yn llugoer yn y gaeaf; claddwyd Daniel Rowland yn y pentref, lle mae colofn goffa iddo o hyd; sefydlwyd ysgol gan y Methodistiaid Calfinaidd yn y pentref yn 1821; Cwrt Mawr, tua milltir a hanner i’r gogledd, oedd cartref J. H. Davies (1871–1926), a gasglodd lawysgrifau Cwrtmawr, sydd yn awr yn y Llyfrgell Genedlaethol.")
 ADD["daniel-rowland"] = dict(en=[
-    "## Llangeitho today",
-    "Daniel’s father held the living of Nantcwnlle and Llangeitho, and Daniel became curate there to his brother John. Under him Llangeitho became the centre of Welsh Methodism, with thousands gathering on communion Sundays. He was put out of his curacy about 1763, but the people still came, and when he died on 16 October 1790 he was buried at Llangeitho.[[cite:pt-rowland-dwb,ag-dwb-rowland]]",
     "## Cwrt Mawr",
     "Cwrt Mawr, near Llangeitho, was the birthplace in 1873 of Annie Jane Hughes Griffiths, one of ten children. In 1924 she and three companions carried to America, in an oak chest, the peace petition of 390,296 women of Wales, calling on the women of America to press their country to join the League of Nations, and they met President Calvin Coolidge at the White House.[[cite:pm-ahg-dwb,ma-petition-dwb]]",
 ], cy=[
-    "## Llangeitho heddiw",
-    "Daliai tad Daniel fywoliaeth Nantcwnlle a Llangeitho, a daeth Daniel yn gurad yno i’w frawd John. Dan ei weinidogaeth daeth Llangeitho yn ganolfan Methodistiaeth Cymru, gyda miloedd yn ymgynnull ar Suliau cymun. Fe’i bwriwyd o’i guradiaeth tua 1763, ond daliodd y bobl i ddod, a phan fu farw ar 16 Hydref 1790 fe’i claddwyd yn Llangeitho.[[cite:pt-rowland-dwb,ag-dwb-rowland]]",
     "## Cwrt Mawr",
     "Yng Nghwrt Mawr, ger Llangeitho, y ganed Annie Jane Hughes Griffiths yn 1873, un o ddeg o blant. Yn 1924 cariodd hi a thri chydymaith i America, mewn cist dderw, ddeiseb heddwch 390,296 o fenywod Cymru, yn galw ar fenywod America i bwyso ar eu gwlad i ymuno â Chynghrair y Cenhedloedd, a chawsant gwrdd â’r Arlywydd Calvin Coolidge yn y Tŷ Gwyn.[[cite:pm-ahg-dwb,ma-petition-dwb]]",
+])
+
+# Glyn Cywarch kept (fact-check 22 Dec: page must stay a five-minute read)
+ADD["ellis-wynne"] = dict(en=[
+    "## Glyn Cywarch",
+    "The Lasynys lies near Harlech, in the parish of Llandanwg. Ellis’s father, Edward Wynne, came of the well-known family of Glyn Cywarch, and it was his mother who had inherited the Lasynys itself. Ellis married twice, and with his second wife, Lowry Lloyd of Hafod Lwyfog in Beddgelert, he had nine children.[[cite:pt-wynne-dwb,g12-dwb-wynne]]",
+], cy=[
+    "## Glyn Cywarch",
+    "Mae’r Lasynys ger Harlech, ym mhlwyf Llandanwg. Roedd Edward Wynne, tad Ellis, o deulu adnabyddus Glyn Cywarch, a’i fam oedd wedi etifeddu’r Lasynys ei hun. Priododd Ellis ddwywaith, a chyda’i ail wraig, Lowri Llwyd o Hafod Lwyfog ym Meddgelert, cafodd naw o blant.[[cite:pt-wynne-dwb,g12-dwb-wynne]]",
 ])

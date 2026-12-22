@@ -1,0 +1,30 @@
+"""Questions People Ask for the cantref of Penfro (the Cantrefi of Wales section, 22 Dec 2026), from the page's own text."""
+
+FAQ = {
+    "place-cantref-penfro.html": [
+        ("What does the name Penfro mean?",
+         "J. E. Lloyd called Penfro the “land’s end” of Dyfed, and George Owen’s editor in 1892 wrote that Penvro practically means Land’s End. Gerald of Wales read it as the head of the estuary, and George Owen as the chief vale of Wales, fit for corn. The name of the cantref passed to Pembroke Castle, then to the town and the whole county.",
+         "Beth yw ystyr yr enw Penfro?",
+         "Galwodd J. E. Lloyd Benfro yn “ben draw’r tir” yn Nyfed, ac ysgrifennodd golygydd George Owen yn 1892 mai Land’s End yw ystyr Penvro i bob pwrpas. Darllenodd Gerallt Gymro ef fel pen yr aber, a George Owen fel y fro bennaf yng Nghymru, sy’n addas i ŷd. Aeth enw’r cantref i Gastell Penfro, yna i’r dref ac i’r sir gyfan."),
+        ("What were the commotes of Penfro?",
+         "Three: Coed Rhath, Maenor Bŷr (Manorbier) and Penfro. The list in the Red Book of Hergest names them Coet Raff, Maenawr Bir and Pennbrwc, and George Owen gave them as Coed yr Haf, Maenor Bŷr and Penfro; his editor showed that Coed yr Haf is a form of Coed Rhath, named from the brook that gave Amroth its name.",
+         "Beth oedd cymydau Penfro?",
+         "Tri: Coed Rhath, Maenor Bŷr (Maenorbŷr) a Phenfro. Mae rhestr Llyfr Coch Hergest yn eu henwi’n Coet Raff, Maenawr Bir a Phennbrwc, a rhoddodd George Owen hwy fel Coed yr Haf, Maenor Bŷr a Phenfro; dangosodd ei olygydd mai ffurf ar Goed Rhath yw Coed yr Haf, a gafodd ei enw o’r nant a roddodd ei henw i Amroth."),
+        ("Who built Pembroke Castle?",
+         "Arnulf of Montgomery, son of Earl Roger, made Pembroke his capital in 1093 after the fall of Rhys ap Tewdwr. His first castle was a stockade of stakes and turf, kept for him by Gerald of Windsor, who held it through the siege of 1096 and later married Nest, daughter of Rhys ap Tewdwr.",
+         "Pwy a gododd Gastell Penfro?",
+         "Gwnaeth Arnulf de Montgomery, mab yr Iarll Roger, Benfro yn brifddinas iddo yn 1093 wedi cwymp Rhys ap Tewdwr. Ffens o byst a thywyrch oedd ei gastell cyntaf, a gadwyd iddo gan Gerallt o Windsor, a’i daliodd drwy warchae 1096 ac a briododd Nest ferch Rhys ap Tewdwr wedyn."),
+        ("Why did Gerald of Wales praise Manorbier?",
+         "Gerald was born at Manorbier between 1145 and 1147, a grandson of Gerald of Windsor and Nest. In his account of the journey of 1188 he described its castle, fish-pond, orchard and vineyard, and wrote that Dyfed was the most beautiful district of Wales, Penfro the finest part of Dyfed, and Manorbier the pleasantest spot in Wales.",
+         "Pam y canmolodd Gerallt Gymro Faenorbŷr?",
+         "Ganed Gerallt ym Maenorbŷr rhwng 1145 a 1147, yn ŵyr i Gerallt o Windsor a Nest. Yn ei hanes am daith 1188 disgrifiodd ei gastell, ei bysgodlyn, ei berllan a’i winllan, ac ysgrifennodd mai Dyfed oedd ardal harddaf Cymru, Penfro rhan orau Dyfed, a Maenorbŷr y lle mwyaf dymunol yng Nghymru."),
+        ("Was Henry VII born in Penfro?",
+         "Yes. Henry Tudor was born in Pembroke Castle on 28 January 1457, the son of Edmund Tudor and Margaret Beaufort, while his uncle Jasper Tudor, earl of Pembroke, lived there. In 1471 Jasper and Henry left from Tenby for Brittany, and on 7 August 1485 Henry landed at Milford Haven on his way to Bosworth.",
+         "A aned Harri VII ym Mhenfro?",
+         "Do. Ganed Harri Tudur yng Nghastell Penfro ar 28 Ionawr 1457, yn fab i Edmund Tudur a Margaret Beaufort, pan oedd ei ewythr Siasbar Tudur, iarll Penfro, yn byw yno. Yn 1471 hwyliodd Siasbar a Harri o Ddinbych-y-pysgod i Lydaw, ac ar 7 Awst 1485 glaniodd Harri yn Aberdaugleddau ar ei ffordd i Bosworth."),
+        ("What did the cantref of Penfro become?",
+         "When Pembrokeshire was divided into hundreds in the time of the Laws in Wales Acts of 1535 and 1542, two of its commotes, Maenor Bŷr and Penfro, became the hundred of Castlemartin, and the third, Coed Rhath, went into the hundred of Narberth. Lloyd also saw the old cantref in the deanery of Pembroke or Castlemartin.",
+         "Beth a ddaeth o gantref Penfro?",
+         "Pan rannwyd Sir Benfro yn hwndrydau yng nghyfnod Deddfau Cyfreithiau yng Nghymru 1535 a 1542, daeth dau o’i gymydau, Maenor Bŷr a Phenfro, yn hwndrwd Castell Martin, ac aeth y trydydd, Coed Rhath, i hwndrwd Arberth. Gwelodd Lloyd yr hen gantref hefyd yn neoniaeth Penfro neu Gastell Martin."),
+    ],
+}

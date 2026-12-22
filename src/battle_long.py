@@ -27,6 +27,10 @@ import battle_long_chron2 as _ch2
 import battle_long_chron3 as _ch3
 
 FILES = [_a, _b, _c, _d, _e, _ch1, _ch2, _ch3]
+import battle_long_arthur_a as _ar1  # noqa: E402  (Arthur's battles: Glein, Dubglas, Bassas, Celidon, 23 Dec 2026)
+FILES.append(_ar1)
+import battle_long_arthur_b as _ar2  # noqa: E402  (Arthur's battles: Guinnion, Legion, Tribruit, Agned, 23 Dec 2026)
+FILES.append(_ar2)
 # three-minute write-ups for the battles that had only their short line (Ifan, 18 November 2026: "all pages are meant to
 # be at least a 3 minute read"): battle_long_3min_<a..l>.py, same format
 import importlib as _il  # noqa: E402

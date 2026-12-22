@@ -194,6 +194,9 @@ html.menu-open { overflow: hidden }
 html.js .marquee .track { opacity: 0; transition: opacity .35s ease }
 html.js .marquee.mq-on .track, html.rv-all .marquee .track { opacity: 1 }
 .mq-top::-webkit-scrollbar { display: none }
+/* if the band never starts moving (no scripts, or app.js failed), its words wrap onto more lines so every one can be reached (review list 7, no. 151) */
+html:not(.js) .marquee .track, html.rv-all .marquee:not(.mq-on) .track { flex-wrap: wrap; width: auto; justify-content: center; row-gap: .8rem; font-size: clamp(1.6rem, 3.4vw, 2.6rem) }
+html:not(.js) .marquee .track [aria-hidden="true"], html.rv-all .marquee:not(.mq-on) .track [aria-hidden="true"] { display: none }
 .marquee .track { display: flex; align-items: center; gap: 1.6rem; width: max-content; padding-inline: 1.1rem; font-family: var(--f-display); font-size: clamp(2.35rem, 6vw, 4.3rem); line-height: 1; white-space: nowrap }
 .marquee.drag, .marquee.drag .mq-top { cursor: grabbing }
 .marquee a { color: var(--ink); text-decoration: none; -webkit-user-drag: none }
@@ -493,6 +496,9 @@ a.sym { color: inherit; text-decoration: none; transition: border-color .2s } a.
 .g-cnt { font: 500 .78rem var(--f-mono); color: var(--gold) }
 .g-blurb { margin: .5rem 0 1.1rem }
 .gallery { columns: 3 17rem; column-gap: 1rem }
+.g-cell { break-inside: avoid }
+.g-go { display: block; margin: -.5rem 0 1rem; font: 500 .8rem var(--f-mono); color: var(--gold) }
+html.js .g-go { display: none }
 .g-item { position: relative; display: block; break-inside: avoid; margin-bottom: 1rem; border-radius: 16px; overflow: hidden; border: 1px solid var(--line); background: var(--card); text-decoration: none; color: #fff }
 .g-item img { display: block; width: 100%; height: auto; aspect-ratio: var(--ar, 4 / 3); object-fit: cover; transition: transform .8s var(--ease) }
 .g-item:hover img, .g-item:focus-visible img { transform: scale(1.04) }
@@ -927,6 +933,7 @@ section.page-top { padding-top: clamp(1.5rem, 4vw, 3rem) }
 .shelf { scroll-margin-top: 5rem } .shelf li { scroll-margin-top: 6rem }
 .shelf li:target { border-left-color: var(--gold); background: color-mix(in srgb, var(--gold) 8%, transparent) }
 .refs .ref-on { display: block; margin-top: .25rem; font-size: .82rem; color: #9aa0ad }
+.refs .ref-on .ref-more { display: inline } .refs .ref-on .ref-more[open] { display: block; margin-top: .2rem } .refs .ref-more summary { display: inline; cursor: pointer; color: var(--gold); text-decoration: underline }
 @media print { .author { border-color: #999; background: none; color: #000 } .shelf-chips { display: none } }
 .author h3 + p:not(.au-d) { margin-top: .5rem }
 .refs .refs-all { margin: 1.3rem 0 0; font-size: .92rem } .refs .refs-all a { color: var(--gold); text-decoration: none; font-weight: 600 }
@@ -1364,7 +1371,7 @@ a:hover > .card-ban img, .wl-card:hover > .card-ban img { transform: scale(1.04)
   .tabbar .tb { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .2rem; min-height: 44px; padding: .35rem .2rem; background: none; border: 0; color: #c9ccd4; font: 600 .72rem/1.1 var(--f-body); text-decoration: none; cursor: pointer; -webkit-tap-highlight-color: transparent }
   .tabbar .tb svg { width: 1.35rem; height: 1.35rem }
   .tabbar .tb > span:last-child { white-space: nowrap; max-width: 100%; overflow: hidden; text-overflow: ellipsis }
-  .tabbar .tb[aria-current="page"], .tabbar .tb[aria-expanded="true"] { color: var(--dragon) }
+  .tabbar .tb[aria-current="page"], .tabbar .tb[aria-current="true"], .tabbar .tb[aria-expanded="true"] { color: var(--dragon) }
   .tabbar .tb:active { background: rgba(255,255,255,.05) }
   .tabbar .bars { position: relative; display: block; width: 1.35rem; height: 1.35rem }
   .tabbar .bars i { position: absolute; left: .15rem; right: .15rem; height: 2px; border-radius: 2px; background: currentColor; transition: transform .25s var(--ease), top .25s var(--ease) }

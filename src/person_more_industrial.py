@@ -69,12 +69,12 @@ CITES["pxi-mdi-pe"] = wp("Penllergare Valley Woods", "Penllergare_Valley_Woods",
     "Gwaith John Dillwyn Llewelyn (1810–1882), arloeswr ffotograffiaeth, oedd Penllergaer yn bennaf, ar gyrion gogledd-orllewin Abertawe; codwyd tŷ tegeirian, un o’r tai cyntaf a godwyd yn unswydd i degeirian, o 1836 ymlaen yn yr ardd lysiau; cynhaliwyd arbrofion â chwch a yrrid gan drydan, a adeiladwyd cyn 1848 gan John ei hun, ar y Llyn Isaf; codwyd arsyllfa tua 1851–52 ger y plasty ac fe’i hatgyweiriwyd a’i hailddefnyddio; mae llynnoedd a rhaeadrau ar yr ystad; ffurfiwyd Ymddiriedolaeth Penllergaer yn 2000, a rhoddodd Cronfa Dreftadaeth y Loteri £2.4 miliwn tuag at adfer y cwm uchaf; codwyd Pont Llewelyn yn 2013.")
 ADD["mary-dillwyn"] = dict(en=[
     "## The gardens of Penllergaer",
-    "Mary’s home was a place of science and wonder. Her album opens at Penllergare mansion, the family home, and her brother John Dillwyn Llewelyn, who knew of Fox Talbot’s experiments in 1839, was, like her, a pioneer of photography. Two of her photographs show a snowman being built at Penllergare, perhaps the first photographs of a snowman ever taken.[[cite:g48-bohata-dillwyn,g48-nlw-dillwyn-album,pi-adill-dwb]]",
+    "Mary’s home was a place of science and wonder. Her album opens at Penllergare mansion, the family home, and her brother John Dillwyn Llewelyn laid out its gardens and woods.[[cite:g48-bohata-dillwyn,g48-nlw-dillwyn-album,pi-adill-dwb]]",
     "## The woods today",
     "Penllergare is now a registered historic park and garden. Much of the exotic planting has gone, and the house was pulled down in 1961, but the shape of John Dillwyn Llewelyn’s landscape remains: the lakes, the rockwork dam and waterfalls finished in 1839, the ruins of his orchid house, and the observatory of 1846 from which one of the first photographs of the moon was taken.[[cite:fin1-cadw-penllergare]]",
 ], cy=[
     "## Gerddi Penllergaer",
-    "Lle o wyddoniaeth a rhyfeddod oedd cartref Mary. Mae ei halbwm yn agor ym mhlasty Penllergaer, cartref y teulu, ac roedd ei brawd John Dillwyn Llewelyn, a wyddai am arbrofion Fox Talbot yn 1839, fel hithau yn arloeswr ffotograffiaeth. Mae dau o’i ffotograffau yn dangos dyn eira yn cael ei godi ym Mhenllergaer, efallai’r ffotograffau cyntaf erioed o ddyn eira.[[cite:g48-bohata-dillwyn,g48-nlw-dillwyn-album,pi-adill-dwb]]",
+    "Lle o wyddoniaeth a rhyfeddod oedd cartref Mary. Mae ei halbwm yn agor ym mhlasty Penllergaer, cartref y teulu, a’i brawd John Dillwyn Llewelyn a gynlluniodd ei erddi a’i goed.[[cite:g48-bohata-dillwyn,g48-nlw-dillwyn-album,pi-adill-dwb]]",
     "## Y coed heddiw",
     "Mae Penllergaer bellach yn barc a gardd hanesyddol gofrestredig. Mae llawer o’r planhigion egsotig wedi mynd, a thynnwyd y plasty i lawr yn 1961, ond mae siâp tirwedd John Dillwyn Llewelyn yn aros: y llynnoedd, yr argae creigwaith a’r rhaeadrau a orffennwyd yn 1839, adfeilion ei dŷ tegeirian, a’r arsyllfa o 1846 lle tynnwyd un o’r ffotograffau cyntaf o’r lleuad.[[cite:fin1-cadw-penllergare]]",
 ])
@@ -173,10 +173,10 @@ CITES["pxi-cnd-wc"] = wp("World’s Columbian Exposition", "World%27s_Columbian_
     "Cynhaliwyd y ffair yn Chicago o 1 Mai hyd 30 Hydref 1893 i ddathlu pedwar can mlwyddiant glaniad Columbus yn y Byd Newydd; daeth dros 27 miliwn o bobl iddi; rhoddodd y plastr gwyn ar ei hadeiladau’r llysenw y Ddinas Wen i’r ffair; codwyd yr olwyn Ferris gyntaf, 264 troedfedd o uchder gyda 36 o gerbydau, ar ei chyfer; cymerodd chwe gwlad a deugain ran; roedd ei chanolbwynt ym Mharc Jackson, a chynlluniwyd hi gan John Wellborn Root, Daniel Burnham, Frederick Law Olmsted a Charles B. Atwood; cynhaliwyd eisteddfod yn yr arddangosfa.")
 ADD["clara-novello-davies"] = dict(en=[
     "## Chicago, 1893",
-    "Her choir’s great day came at the World’s Fair in Chicago in 1893. There her Welsh Ladies’ Choir won the first prize, a gold medal, singing Schubert’s ‘The Lord is my Shepherd’ and ‘The Spanish Gypsy’; they went on to tour part of the United States, and Clara was asked to train singers for the Metropolitan Opera in New York.[[cite:pi-cnd-dwb,g49-wwh-cnd]]",
+    "Her choir’s great day came at the World’s Fair in Chicago in 1893. The prize her Welsh Ladies’ Choir carried home was the first prize, and with it a gold medal.[[cite:pi-cnd-dwb,g49-wwh-cnd]]",
 ], cy=[
     "## Chicago, 1893",
-    "Daeth diwrnod mawr ei chôr yn Ffair y Byd yn Chicago yn 1893. Yno enillodd ei Chôr Merched Cymreig y wobr gyntaf, medal aur, gan ganu ‘The Lord is my Shepherd’ Schubert a ‘The Spanish Gypsy’; aethant ymlaen ar daith drwy ran o’r Unol Daleithiau, a gofynnwyd i Clara hyfforddi cantorion i’r Metropolitan Opera yn Efrog Newydd.[[cite:pi-cnd-dwb,g49-wwh-cnd]]",
+    "Daeth diwrnod mawr ei chôr yn Ffair y Byd yn Chicago yn 1893. Enillodd ei Chôr Merched Cymreig y wobr gyntaf yno, a medal aur gyda hi.[[cite:pi-cnd-dwb,g49-wwh-cnd]]",
 ])
 
 # ---------------------------------------------------------------- the Stepney brothers

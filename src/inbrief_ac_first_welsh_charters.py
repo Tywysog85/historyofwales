@@ -1,0 +1,9 @@
+# -*- coding: utf-8 -*-
+"""In Brief summary, Archaeologia Cambrensis day 1 (22 December 2026): The First Welsh Town Charters."""
+
+BRIEF = {
+    'story-first-welsh-town-charters.html': dict(
+        en='On 8 September 1284, at Flint, Edward I gave charters making Caernarfon, Conwy, Rhuddlan and Flint free boroughs, each with the castle’s constable as mayor, two bailiffs chosen every Michaelmas, a merchant gild, its own prison and courts, and freedom from tolls across the king’s lands. Henry Taylor, town clerk of Flint, called them the first true royal town charters in Wales in Archaeologia Cambrensis in 1892. The Cymry had towns already: Rhuddlan was Gruffudd ap Llywelyn’s seat in 1063, Llanfaes the princes’ port, and Gruffudd ap Gwenwynwyn, lord of Powys, chartered the free borough of Welshpool on the model of Hereford before 1284.',
+        cy='Ar 8 Medi 1284, yn y Fflint, rhoddodd Edward I siarteri a wnaeth Gaernarfon, Conwy, Rhuddlan a’r Fflint yn fwrdeistrefi rhydd, pob un â chwnstabl y castell yn faer, dau feili a ddewisid bob Gŵyl Fihangel, urdd masnachwyr, ei charchar a’i llysoedd ei hun, a rhyddid rhag tollau drwy diroedd y brenin. Galwodd Henry Taylor, clerc tref y Fflint, hwy yn siarteri trefol brenhinol gwir cyntaf Cymru yn Archaeologia Cambrensis yn 1892. Roedd gan y Cymry drefi eisoes: Rhuddlan oedd llys Gruffudd ap Llywelyn yn 1063, Llan-faes oedd porthladd y tywysogion, a rhoddodd Gruffudd ap Gwenwynwyn, arglwydd Powys, siarter bwrdeistref rydd i’r Trallwng ar batrwm Henffordd cyn 1284.',
+        about=dict(jobTitle=None, events=[('Rhuddlan given a merchant gild', '1278-11-12', 'Rhuddlan'), ('Charters to Caernarfon, Conwy, Rhuddlan and Flint given at Flint', '1284-09-08', 'Flint'), ('Henry Taylor reads The First Welsh Municipal Charters at Holywell', '1890-08', 'Holywell')], alternateName=['Siarteri Cyntaf Trefi Cymru', 'The First Welsh Municipal Charters'], homeLocation=None)),
+}

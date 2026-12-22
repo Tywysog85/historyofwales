@@ -24,7 +24,7 @@ CITES["pk-elisedd-wiki"] = wp("Elisedd ap Gwylog", "Elisedd_ap_Gwylog",
 LONG["elisedd"] = dict(
     en=[
         "Elisedd ap Gwylog was a king of Powys in the eighth century who fought the English and won his kingdom back from them. A hundred years after him his great-grandson Cyngen raised a great stone cross in his honour near Llangollen, and Edward Lhuyd’s copy of the inscription on the Pillar of Eliseg, still standing on its mound in the valley of Valle Crucis, has been fundamental to all understanding of the early history of the kingdom of Powys.[[cite:g50-lloyd1-powys,pk-cyngen-dwb,g12-cadw-eliseg]]",
-        "|| When | Died about 755",
+        "|| When | Eighth century",
         "|| Kingdom | Powys",
         "|| Father | Gwylog ap Beli",
         "|| Son | Brochfael",
@@ -38,11 +38,11 @@ LONG["elisedd"] = dict(
         "## The Pillar of Eliseg",
         "In the ninth century Cyngen raised a tall round-shafted cross in a valley of Iâl in his great-grandfather’s memory, and carved on it a long Latin inscription. It begins: ‘Concenn son of Cattell, Cattell son of Brohcmail, Brohcmail son of Eliseg, Eliseg son of Guoillauc. Concenn therefore being great-grandson of Eliseg erected this stone to his great-grandfather Eliseg.’ It traces the line of Powys back to Gwrtheyrn and to Macsen Wledig, and it asks: ‘Whoever repeats the writing let him give a blessing over the soul of Eliseg.’[[cite:g50-cisp-eliseg,g12-cadw-eliseg]]",
         "## A cross that gave its name",
-        "The cross gave its name to the valley, Pant y Groes, and to the abbey that Madog ap Gruffudd Maelor, prince of Powys, founded there in 1201, Valle Crucis, the valley of the cross. It was thrown down in the Civil War, but Edward Lhuyd had copied the inscription in 1696, and it was set up again in 1779. Digging beneath it between 2010 and 2012, archaeologists from Bangor and Chester found that it stands on a cairn of stones of the Early Bronze Age, so that Cyngen set his forefather’s memorial on a place that was already ancient.[[cite:pk-cyngen-dwb,lp-eliseg-coflein,lp-vallecrucis-coflein,g10-bangor-eliseg]]",
+        "The cross gave its name to the valley, Pant y Groes, and to the abbey beside it, Valle Crucis, the valley of the cross. It was thrown down in the Civil War, but Edward Lhuyd had copied the inscription in 1696, and it was set up again in 1779. Digging beneath it between 2010 and 2012, archaeologists from Bangor and Chester found that it stands on a cairn of stones of the Early Bronze Age, so that Cyngen set his forefather’s memorial on a place that was already ancient.[[cite:pk-cyngen-dwb,lp-eliseg-coflein,lp-vallecrucis-coflein,g10-bangor-eliseg]]",
     ],
     cy=[
         "Roedd Elisedd ap Gwylog yn frenin Powys yn yr wythfed ganrif a ymladdodd yn erbyn y Saeson ac adennill ei deyrnas oddi arnynt. Gan mlynedd ar ei ôl cododd ei or-ŵyr Cyngen groes garreg fawr er anrhydedd iddo ger Llangollen, ac mae copi Edward Lhuyd o’r arysgrif ar Biler Eliseg, sy’n dal i sefyll ar ei dwmpath yn nyffryn Glyn y Groes, wedi bod yn sylfaen i bob dealltwriaeth o hanes cynnar teyrnas Powys.[[cite:g50-lloyd1-powys,pk-cyngen-dwb,g12-cadw-eliseg]]",
-        "|| Pryd | Bu farw tua 755",
+        "|| Pryd | Yr wythfed ganrif",
         "|| Teyrnas | Powys",
         "|| Ei dad | Gwylog ap Beli",
         "|| Ei fab | Brochfael",
@@ -56,7 +56,7 @@ LONG["elisedd"] = dict(
         "## Piler Eliseg",
         "Yn y nawfed ganrif cododd Cyngen groes dal â choes gron mewn dyffryn yn Iâl er cof am ei hen daid, a cherfio arni arysgrif Ladin hir. Mae’n dechrau: ‘Concenn fab Cattell, Cattell fab Brohcmail, Brohcmail fab Eliseg, Eliseg fab Guoillauc. Concenn felly, gor-ŵyr Eliseg, a gododd y maen hwn i’w hen daid Eliseg.’ Mae’n olrhain llinach Powys yn ôl at Wrtheyrn ac at Facsen Wledig, ac mae’n gofyn: ‘Pwy bynnag a ailadrodda’r ysgrifen, rhodded fendith ar enaid Eliseg.’[[cite:g50-cisp-eliseg,g12-cadw-eliseg]]",
         "## Croes a roddodd ei henw",
-        "Rhoddodd y groes ei henw i’r dyffryn, Pant y Groes, ac i’r abaty a sefydlodd Madog ap Gruffudd Maelor, tywysog Powys, yno yn 1201, Glyn y Groes. Fe’i bwriwyd i lawr yn y Rhyfel Cartref, ond roedd Edward Lhuyd wedi copïo’r arysgrif yn 1696, a chodwyd hi eto yn 1779. Wrth gloddio oddi tani rhwng 2010 a 2012, canfu archaeolegwyr o Fangor a Chaer ei bod yn sefyll ar garnedd o gerrig o’r Oes Efydd Gynnar, fel bod Cyngen wedi gosod cofeb ei gyndad ar le a oedd eisoes yn hynafol.[[cite:pk-cyngen-dwb,lp-eliseg-coflein,lp-vallecrucis-coflein,g10-bangor-eliseg]]",
+        "Rhoddodd y groes ei henw i’r dyffryn, Pant y Groes, ac i’r abaty gerllaw, Glyn y Groes. Fe’i bwriwyd i lawr yn y Rhyfel Cartref, ond roedd Edward Lhuyd wedi copïo’r arysgrif yn 1696, a chodwyd hi eto yn 1779. Wrth gloddio oddi tani rhwng 2010 a 2012, canfu archaeolegwyr o Fangor a Chaer ei bod yn sefyll ar garnedd o gerrig o’r Oes Efydd Gynnar, fel bod Cyngen wedi gosod cofeb ei gyndad ar le a oedd eisoes yn hynafol.[[cite:pk-cyngen-dwb,lp-eliseg-coflein,lp-vallecrucis-coflein,g10-bangor-eliseg]]",
     ],
     refs=[LLOYD, CHARLES_EDWARDS, BARTRUM_EWGT],
 )
@@ -387,7 +387,7 @@ CITES["pk-llseisyll-wiki"] = wp("Llywelyn ap Seisyll", "Llywelyn_ap_Seisyll",
 
 LONG["llywelyn-ap-seisyll"] = dict(
     en=[
-        "Llywelyn ap Seisyll was king of Gwynedd, Powys and Deheubarth in the years after 1018, and the chroniclers remembered his short reign as a golden age. The Chronicle of the Princes calls him ‘the chief and most renowned king of all the Britons’, and says that in his days there was neither poor man nor empty hamlet in all his lands. His son was Gruffudd ap Llywelyn, the only king ever to rule the whole of Wales.[[cite:ki-brut-late,pk-llseisyll-dwb]]",
+        "Llywelyn ap Seisyll was king of Gwynedd, Powys and Deheubarth in the years after 1018, and the chroniclers remembered his short reign as a golden age. His son was Gruffudd ap Llywelyn, the only king ever to rule the whole of Wales.[[cite:ki-brut-late,pk-llseisyll-dwb]]",
         "|| When | Died 1023",
         "|| Kingdoms | Gwynedd, Powys and Deheubarth",
         "|| Mother | Prawst ferch Elisedd",
@@ -405,7 +405,7 @@ LONG["llywelyn-ap-seisyll"] = dict(
         "Llywelyn died in 1023, after only a few years of rule over a large part of Wales. His commanding place was long remembered, and his son Gruffudd grew up on the memory of his father’s kingdom; in time he did what his father had begun, and became king of all Wales from end to end. The Dictionary of Welsh Biography says that Gruffudd’s great career was made possible by his father’s example.[[cite:pk-llseisyll-dwb,g50-lloyd1-llseisyll,k3-gruffudd-dwb]]",
     ],
     cy=[
-        "Roedd Llywelyn ap Seisyll yn frenin Gwynedd, Powys a Deheubarth yn y blynyddoedd wedi 1018, a chofiai’r croniclwyr ei deyrnasiad byr fel oes aur. Mae Brut y Tywysogion yn ei alw’n ‘bennaf a chlotaf brenin y Brytaniaid oll’, ac yn dweud nad oedd yn ei ddyddiau na thlawd na threfgordd wag yn ei holl diroedd. Ei fab oedd Gruffudd ap Llywelyn, yr unig frenin erioed i reoli Cymru gyfan.[[cite:ki-brut-late,pk-llseisyll-dwb]]",
+        "Roedd Llywelyn ap Seisyll yn frenin Gwynedd, Powys a Deheubarth yn y blynyddoedd wedi 1018, a chofiai’r croniclwyr ei deyrnasiad byr fel oes aur. Ei fab oedd Gruffudd ap Llywelyn, yr unig frenin erioed i reoli Cymru gyfan.[[cite:ki-brut-late,pk-llseisyll-dwb]]",
         "|| Pryd | Bu farw 1023",
         "|| Teyrnasoedd | Gwynedd, Powys a Deheubarth",
         "|| Ei fam | Prawst ferch Elisedd",
@@ -568,7 +568,7 @@ LONG["ieuan-ap-sulien"] = dict(
         "## The book of Augustine",
         "Ieuan also copied in his own hand Saint Augustine’s great book On the Trinity, and that very copy survives. He also left painted decorations in a manuscript of Saint Jerome. A book written and signed by a Welsh scholar of the eleventh century is a rare treasure, and it shows how Llanbadarn read the greatest writers of the Church.[[cite:pk-sulien-dwb]]",
         "## The poem for his father",
-        "On the fly-leaves of his Augustine, which he copied at his father’s request, Ieuan wrote between 1085 and 1091 a Latin poem about his father Sulien and his family. Much of what we know of Sulien’s life comes from it: that he came of a learned family, that he set out for Ireland but was driven by contrary winds to Scotland, where he studied for five years, that he then studied for years in Ireland, that he came home to teach, and that he was twice called to be bishop of St Davids. It is the life of a Welsh scholar written by his own son.[[cite:pk-sulien-dwb,g50-lloyd2-sulien,parker-199,k3-gameson]]",
+        "On the fly-leaves of his Augustine, which he copied at his father’s request, Ieuan wrote between 1085 and 1091 a Latin poem about his father Sulien and his family. Much of what is known of Sulien’s life comes from it: that he came of a learned family, that he set out for Ireland but was driven by contrary winds to Scotland, where he studied for five years, that he then studied for years in Ireland, that he came home to teach, and that he was twice called to be bishop of St Davids. It is the life of a Welsh scholar written by his own son.[[cite:pk-sulien-dwb,g50-lloyd2-sulien,parker-199,k3-gameson]]",
         "## Archpriest of Llanbadarn",
         "Ieuan became archpriest of Llanbadarn, the head of its clas, and led the old community of Saint Padarn into the twelfth century, as the Normans built their castles in Ceredigion and the princes of Wales fought to win it back. He died at Llanbadarn in 1137, in the years when Owain Gwynedd and his brother Cadwaladr were winning Ceredigion back for the Welsh.[[cite:pk-sulien-dwb]]",
     ],
@@ -586,7 +586,7 @@ LONG["ieuan-ap-sulien"] = dict(
         "## Llyfr Awstin",
         "Copïodd Ieuan hefyd yn ei law ei hun lyfr mawr Awstin Sant Ar y Drindod, ac mae’r union gopi hwnnw wedi goroesi. Gadawodd hefyd addurniadau wedi eu peintio mewn llawysgrif o waith Sant Jerôm. Mae llyfr a ysgrifennwyd ac a lofnodwyd gan ysgolhaig o Gymro yn yr unfed ganrif ar ddeg yn drysor prin, ac mae’n dangos sut y darllenai Llanbadarn awduron mwyaf yr Eglwys.[[cite:pk-sulien-dwb]]",
         "## Y gerdd i’w dad",
-        "Ar ddail rhydd ei Awstin, a gopïodd ar gais ei dad, ysgrifennodd Ieuan rhwng 1085 a 1091 gerdd Ladin am ei dad Sulien a’i deulu. Daw llawer o’r hyn a wyddom am fywyd Sulien ohoni: ei fod o deulu dysgedig, iddo gychwyn am Iwerddon ond cael ei yrru gan wyntoedd croes i’r Alban, lle bu’n astudio am bum mlynedd, iddo wedyn astudio am flynyddoedd yn Iwerddon, iddo ddod adref i ddysgu, ac iddo gael ei alw ddwywaith yn esgob Tyddewi. Dyma fuchedd ysgolhaig o Gymro a ysgrifennwyd gan ei fab ei hun.[[cite:pk-sulien-dwb,g50-lloyd2-sulien,parker-199,k3-gameson]]",
+        "Ar ddail rhydd ei Awstin, a gopïodd ar gais ei dad, ysgrifennodd Ieuan rhwng 1085 a 1091 gerdd Ladin am ei dad Sulien a’i deulu. Daw llawer o’r hyn a wyddys am fywyd Sulien ohoni: ei fod o deulu dysgedig, iddo gychwyn am Iwerddon ond cael ei yrru gan wyntoedd croes i’r Alban, lle bu’n astudio am bum mlynedd, iddo wedyn astudio am flynyddoedd yn Iwerddon, iddo ddod adref i ddysgu, ac iddo gael ei alw ddwywaith yn esgob Tyddewi. Dyma fuchedd ysgolhaig o Gymro a ysgrifennwyd gan ei fab ei hun.[[cite:pk-sulien-dwb,g50-lloyd2-sulien,parker-199,k3-gameson]]",
         "## Archoffeiriad Llanbadarn",
         "Daeth Ieuan yn archoffeiriad Llanbadarn, pennaeth ei chlas, ac arweiniodd hen gymuned Sant Padarn i’r ddeuddegfed ganrif, wrth i’r Normaniaid godi eu cestyll yng Ngheredigion ac i dywysogion Cymru ymladd i’w hennill yn ôl. Bu farw yn Llanbadarn yn 1137, yn y blynyddoedd pan oedd Owain Gwynedd a’i frawd Cadwaladr yn ennill Ceredigion yn ôl i’r Cymry.[[cite:pk-sulien-dwb]]",
     ],
@@ -714,7 +714,7 @@ LONG["iestyn-ap-gwrgant"] = dict(
         "## Iestyn and the Normans",
         "Iestyn did not bring the Normans into Glamorgan. A Glamorgan story, at least six hundred years old, told how he called in Robert Fitzhamon and his twelve knights to fight Rhys ap Tewdwr, quarrelled with them, and lost his kingdom, but the Dictionary of Welsh Biography sets out the facts that clear his name. Rhys ap Tewdwr fell near Brecon, not in Glamorgan, and the abbey of Keynsham, where Iestyn was said to have died, was not founded until 1169.[[cite:pk-iestyn-dwb]]",
         "## The fifth royal tribe",
-        "Iestyn founded the fifth of the royal tribes of Wales, and most of the old gentry families of Glamorgan were proud to trace their descent from him. His son Caradog’s line held Afan for generations, and his great-grandson Morgan Gam, lord of Afan, served Llywelyn the Great against the Norman lords of Glamorgan.[[cite:g50-dwb-iestyn,g08-dwb-morgangam]]",
+        "Iestyn founded the fifth of the royal tribes of Wales, and most of the old gentry families of Glamorgan were proud to trace their descent from him.[[cite:g50-dwb-iestyn,g08-dwb-morgangam]]",
     ],
     cy=[
         "Iestyn ap Gwrgant oedd brenin Cymreig olaf Morgannwg, hen deyrnas Morgannwg, ac yn ôl traddodiad Morgannwg etifedd llinach frenhinol a âi’n ôl at Forgan, y tywysog a roddodd ei enw i Forgannwg. Teyrnasodd o tua 1081 nes i’r Normaniaid dan Robert Fitzhamon oresgyn iseldir Morgannwg yn y 1090au. Sefydlodd bumed llwyth brenhinol Cymru, ac roedd hen deuluoedd Morgannwg yn falch o hawlio tras ohono.[[cite:g50-lloyd2-iestyn,g50-cardiff-mansel,g50-dwb-iestyn]]",
@@ -732,7 +732,7 @@ LONG["iestyn-ap-gwrgant"] = dict(
         "## Iestyn a’r Normaniaid",
         "Nid Iestyn a ddaeth â’r Normaniaid i Forgannwg. Adroddai stori o Forgannwg, o leiaf chwe chan mlwydd oed, sut y galwodd ar Robert Fitzhamon a’i ddeuddeg marchog i ymladd Rhys ap Tewdwr, ffraeo â hwy, a cholli ei deyrnas, ond mae’r Bywgraffiadur Cymreig yn gosod allan y ffeithiau sy’n clirio ei enw. Syrthiodd Rhys ap Tewdwr ger Aberhonddu, nid ym Morgannwg, ac ni sefydlwyd abaty Keynsham, lle dywedid i Iestyn farw, tan 1169.[[cite:pk-iestyn-dwb]]",
         "## Y pumed llwyth brenhinol",
-        "Sefydlodd Iestyn y pumed o lwythau brenhinol Cymru, ac roedd y rhan fwyaf o hen deuluoedd bonheddig Morgannwg yn falch o olrhain eu tras ohono. Daliodd llinach ei fab Caradog Afan am genedlaethau, a gwasanaethodd ei orwyr Morgan Gam, arglwydd Afan, Lywelyn Fawr yn erbyn arglwyddi Normanaidd Morgannwg.[[cite:g50-dwb-iestyn,g08-dwb-morgangam]]",
+        "Sefydlodd Iestyn y pumed o lwythau brenhinol Cymru, ac roedd y rhan fwyaf o hen deuluoedd bonheddig Morgannwg yn falch o olrhain eu tras ohono.[[cite:g50-dwb-iestyn,g08-dwb-morgangam]]",
     ],
     refs=[LLANDAFF, LLOYD, MAUND, BRUT_Y_TYWYSOGYON],
 )

@@ -107,9 +107,9 @@ PEOPLE = [
     "The squire of Gogerddan, near Aberystwyth, who found a great vein of lead on Esgair Hir in 1690, fought the Crown’s mining monopoly and won the Act of 1693 that let the landowners of Wales work their own mines.",
     "Sgweier Gogerddan, ger Aberystwyth, a ddaeth o hyd i wythïen fawr o blwm ar Esgair Hir yn 1690, a ymladdodd fonopoli mwyngloddio’r Goron ac a enillodd Ddeddf 1693 a ganiataodd i dirfeddianwyr Cymru weithio eu mwynfeydd eu hunain.",
     ["Sir Carbery Pryse, fourth baronet, inherited Gogerddan in 1682 and sat in Parliament for Cardiganshire. In 1690 a rich vein of lead was found on his land at Esgair Hir, and he formed a company to work it, the mines that came to be called the Welsh Potosi.",
-     "When the Society of Mines Royal claimed the mine for the Crown, he fought them at law, and the Act of 1693 ended their hold on the lead mines of Wales. He died in 1694, the last of the Pryse baronets."],
+     "When the Society of Mines Royal claimed the mine for the Crown, he fought them at law, and the Act of 1693 ended their hold on the lead mines of Wales. He died in 1694, the last of the first line of Pryse baronets."],
     ["Etifeddodd Syr Carbery Pryse, y pedwerydd barwnig, Ogerddan yn 1682 ac eisteddodd yn y Senedd dros Sir Aberteifi. Yn 1690 cafwyd gwythïen gyfoethog o blwm ar ei dir yn Esgair Hir, a ffurfiodd gwmni i’w gweithio, y mwynfeydd a ddaeth i’w galw’n Botosí Cymru.",
-     "Pan hawliodd Cymdeithas y Mwynfeydd Brenhinol y fwynfa i’r Goron, ymladdodd yn eu herbyn yn y llys, a rhoddodd Deddf 1693 ddiwedd ar eu gafael ar fwynfeydd plwm Cymru. Bu farw yn 1694, yr olaf o farwnigion Pryse."]),
+     "Pan hawliodd Cymdeithas y Mwynfeydd Brenhinol y fwynfa i’r Goron, ymladdodd yn eu herbyn yn y llys, a rhoddodd Deddf 1693 ddiwedd ar eu gafael ar fwynfeydd plwm Cymru. Bu farw yn 1694, yr olaf o linach gyntaf barwnigion Pryse."]),
 ]
 
 # ---------------------------------------------------------------- the map (places3.py adds these with its P())
