@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-22", "Stones of Arfon and the Old Road over Bwlch y Ddeufaen", "Meini Arfon a’r Hen Ffordd dros Fwlch y Ddeufaen",
+     "More Monuments of Wales: the Sling burial chamber above Llandygai and the standing stones of Pentir and Llanrug, the two stones of Bwlch y Ddeufaen with Maen Penddu, Hafotty and Maen Crwn along the old road, and the standing stones of Glynllifon and Llanllyfni.",
+     "Rhagor o Henebion Cymru: siambr gladdu Sling uwchben Llandygái a meini hirion Pentir a Llanrug, dau faen Bwlch y Ddeufaen gyda Maen Penddu, Hafotty a Maen Crwn ar hyd yr hen ffordd, a meini hirion Glynllifon a Llanllyfni.",
+     "place-bwlch-y-ddeufaen-and-the-old-road.html"),
     ("2026-12-22", "Greenfield: the Page Has Grown", "Maes-glas: Mae’r Dudalen wedi Tyfu",
      "The page on Greenfield has grown into a full story with new photos: Basingwerk Abbey, the poets and chronicles, the copper king's valley and the cotton mills.",
      "Mae’r dudalen am Maes-glas wedi tyfu’n stori lawn gyda lluniau newydd: Abaty Dinas Basing, y beirdd a’r croniclau, cwm brenin y copr a’r melinau cotwm.",
