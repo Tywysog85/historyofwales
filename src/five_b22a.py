@@ -1310,10 +1310,10 @@ ADD["event:Dr William Price and cremation"] = dict(
         "Glamorgan, ‘my learned counsel’. As a result of the trial, the legality of cremation was "
         "established.[[cite:f22a-dwb-price]]",
         "## The Last Fire on Caerlan",
-        "The heritage trail of Rhondda Cynon Taf remembers him as a Chartist, an arch druid and the pioneer of the legalisation of cremation. Price died at Llantrisant on 23 January 1893, and 20,000 people gathered on the same hilltop for his "
+        "The heritage trail of Rhondda Cynon Taf remembers him as a Chartist, an arch druid and the pioneer of the legalisation of cremation. When he died, 20,000 people gathered on the same hilltop for his "
         "cremation.[[cite:g47-rct-wprice]] His body was burned, though not exactly as he had set out in the explicit and "
         "detailed instructions of his will.[[cite:f22a-dwb-price]] The doctor who had stood trial for a fire on that hill was "
-        "given one there himself, in the sight of twenty thousand people, and the cremation he had fought for became, by the "
+        "given one there himself, and the cremation he had fought for became, by the "
         "Act of 1902, the right of all.",
     ],
     cy=[
@@ -1337,12 +1337,11 @@ ADD["event:Dr William Price and cremation"] = dict(
         "ar gyhuddiad deublyg: o geisio amlosgi’r corff yn lle ei gladdu, ac o geisio’i amlosgi er mwyn rhwystro "
         "cwest.[[cite:f22a-dwb-price]] Yn ei achos yng Nghaerdydd ym mis Chwefror 1884, "
         "amddiffynnodd Price ei hun a’i gael yn ddieuog.[[cite:g47-rct-wprice]]",
-        "Yn y llys, meddir, galwai ei ferch fach, a alwai’n ‘Iarlles Morganwg’, yn ‘my learned counsel’, ei gwnsler dysgedig. O "
+        "Yn y llys, meddir, galwai ei ferch fach, a enwai’n ‘Iarlles Morganwg’, yn ‘my learned counsel’, ei gwnsler dysgedig. O "
         "ganlyniad i’r achos sefydlwyd fod amlosgi’n gyfreithlon.[[cite:f22a-dwb-price]]",
         "## Y tân olaf ar Gaerlan",
-        "Mae llwybr treftadaeth Rhondda Cynon Taf yn ei gofio fel Siartydd, archdderwydd ac arloeswr y frwydr i wneud amlosgi’n gyfreithlon. Bu farw Price yn Llantrisant ar 23 Ionawr 1893, a daeth 20,000 o bobl ynghyd ar yr un bryn ar gyfer ei "
+        "Mae llwybr treftadaeth Rhondda Cynon Taf yn ei gofio fel Siartydd, archdderwydd ac arloeswr y frwydr i wneud amlosgi’n gyfreithlon. Pan fu farw, daeth 20,000 o bobl ynghyd ar yr un bryn ar gyfer ei "
         "amlosgi.[[cite:g47-rct-wprice]] Llosgwyd ei gorff, er nad yn union fel y gosododd allan yng nghyfarwyddiadau pendant a "
-        "manwl ei ewyllys.[[cite:f22a-dwb-price]] Cafodd y meddyg a safodd ei brawf am dân ar y bryn hwnnw dân yno ei hun, yng "
-        "ngŵydd ugain mil o bobl, a daeth yr amlosgi y bu’n ymladd drosto, drwy Ddeddf 1902, yn hawl i bawb.",
+        "manwl ei ewyllys.[[cite:f22a-dwb-price]] Cafodd y meddyg a safodd ei brawf am dân ar y bryn hwnnw dân yno ei hun, a daeth yr amlosgi y bu’n ymladd drosto, drwy Ddeddf 1902, yn hawl i bawb.",
     ],
 )

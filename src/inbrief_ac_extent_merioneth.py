@@ -1,0 +1,9 @@
+# -*- coding: utf-8 -*-
+"""In Brief summary, Archaeologia Cambrensis day 5 (22 December 2026): the Extent of Merioneth."""
+
+BRIEF = {
+    'story-extent-of-merioneth.html': dict(
+        en='The Extent of Merioneth is a Latin survey of the four commotes of Talybont, Ystumanner, Penllyn and Ardudwy, made for the crown by Sir John de Havering and Master Richard de Abingdon after the fall of Llywelyn ap Gruffudd and dated to the reign of Edward I. Found among the Exchequer papers from the Chapter House, Westminster, it was printed in Archaeologia Cambrensis in 1867 by "M. C. J.". It records what the people used to give their prince: the bondmen\u2019s works and the litter at his coming, the tunc, the feeding of his huntsmen, grooms and hawk boys, his vaccaries, and the courts at Ystumgwern and Bala. The four commotes came to \u00a3265 14s 10d a year.',
+        cy='Arolwg Lladin o bedwar cwmwd Talybont, Ystumanner, Penllyn ac Ardudwy yw Stent Meirionnydd, a wnaed i\u2019r goron gan Syr John de Havering a Meistr Richard de Abingdon wedi cwymp Llywelyn ap Gruffudd ac a ddyddir i deyrnasiad Edward I. Fe\u2019i cafwyd ymhlith papurau\u2019r Trysorlys o D\u0177\u2019r Siapter, San Steffan, a\u2019i hargraffu yn Archaeologia Cambrensis yn 1867 gan "M. C. J.". Mae\u2019n cofnodi\u2019r hyn yr arferai\u2019r bobl ei roi i\u2019w tywysog: gweithiau\u2019r taeogion a\u2019r gwellt erbyn ei ddyfodiad, y twnc, bwydo ei helwyr, ei weision a\u2019i fechgyn hebogiaid, ei fuarthau gwartheg, a\u2019r llysoedd yn Ystumgwern a\u2019r Bala. Daeth y pedwar cwmwd i \u00a3265 14s 10c y flwyddyn.',
+        about=dict(jobTitle=None, events=[('The Extent of Merioneth printed in Archaeologia Cambrensis', '1867', 'Merioneth')], alternateName=['Stent Meirionnydd', 'Extent of Merionethshire'], homeLocation=None)),
+}

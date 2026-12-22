@@ -38,7 +38,7 @@
 "|| Subject | Owain’s lineage, from the kings of Powys and Deheubarth",
 "|| Testun | achau Owain, o frenhinoedd Powys a’r Deheubarth"
 ],
-"tail": "1d8eb39088f0fbac",
+"tail": "6430ceaa7ce14cd7",
 "text": "eadb76d6d5a08761"
 },
 "ad-duw-meiddad": {
@@ -117,7 +117,7 @@
 "|| Named for | Addaon, or Afaon, son of Taliesin",
 "|| Yn enw | Addaon, neu Afaon, fab Taliesin"
 ],
-"tail": "a6c59f5d095b44f0",
+"tail": "f33cfa76381e732d",
 "text": "c35aaa2407bc1329"
 },
 "addfwynau-taliesin": {
@@ -280,7 +280,7 @@
 "|| People | Amaethon and Gwydion, sons of Dôn, Arawn king of Annwfn, and Brân",
 "|| Pobl | Amaethon a Gwydion, meibion Dôn, Arawn brenin Annwfn, a Brân"
 ],
-"tail": "2da8895a488861a9",
+"tail": "2dcc468bc8b55e7e",
 "text": "8c9112cfe59e5222"
 },
 "amlyn": {
@@ -472,7 +472,7 @@
 "|| Creatures | the eagle of Gwernabwy, the stag of Rhedynfre, the salmon of Glyn Llifon, the blackbird of Cilgwri, the toad of Cors Fochno and the owl of Cwm Cawlwyd",
 "|| Told | from the Middle Ages; this telling written down in the 1500s and printed in Cymru Fu, 1862"
 ],
-"tail": "7b8a9d47f02895e0",
+"tail": "a81bcc9b7c1cca91",
 "text": "9141964519cdfc64"
 },
 "ann-griffiths-myrtles": {
@@ -606,7 +606,7 @@
 "|| Poems | 5 poems, 168 lines in Welsh",
 "|| Poet | Ann Griffiths, of Dolwar Fach in the parish of Llanfihangel-yng-Ngwynfa, Montgomeryshire"
 ],
-"tail": "b2b97d1e41d8fca6",
+"tail": "fc207b02a883e062",
 "text": "9a7ea47247208cf2"
 },
 "ann-griffiths-pilgrim": {
@@ -743,7 +743,7 @@
 "|| Poems | 5 poems, 192 lines in Welsh",
 "|| Poet | Ann Griffiths, of Dolwar Fach in the parish of Llanfihangel-yng-Ngwynfa, Montgomeryshire"
 ],
-"tail": "b2b97d1e41d8fca6",
+"tail": "fc207b02a883e062",
 "text": "9299acdd11612959"
 },
 "annales-glyndwr": {
@@ -1218,7 +1218,7 @@
 "|| Tuesday | a showery winter, a windy spring, a rainy summer; ships in peril on the sea, but a rich harvest of the vines",
 "|| Wednesday | a hard wild winter, a bad spring, a good summer; good vineyards and honey"
 ],
-"tail": "71403abc4cc6b963",
+"tail": "d1d278a5bbdb7065",
 "text": "d975ab24bf63004b"
 },
 "awdl-cymryd-crefydd": {
@@ -2095,7 +2095,7 @@
 "|| Kept in | the Red Book of Hergest, column 1030, about 1400",
 "|| Llinellau cyntaf | Bit goch crib keilyawc; Bid gogor gan iar"
 ],
-"tail": "8a68c0346e0300c1",
+"tail": "c0ed169e98d12427",
 "text": "c4d149d4534615bf"
 },
 "bleddyn": {
@@ -2880,7 +2880,7 @@
 "wt-mj-braint": "9d25ba96d5df6118"
 },
 "figs": {
-"braint-poem": "66b4938a35324719",
+"braint-poem": "1a6fdb05135cd254",
 "ms-braint": "541095f49bd99731"
 },
 "quotes": {
@@ -2914,17 +2914,17 @@
 "3adb4c3a3e773765"
 ],
 "rows": [
-"|| Cedwir yn | llyfr nodiadau Robert Vaughan (LlGC MS 9094), a gopïwyd gan Edward Lhuyd (Llawysgrif Peniarth 120)",
+"|| Cedwir yn | Llyfr nodiadau Robert Vaughan, Llawysgrif LlGC 9094A, a Llawysgrif Peniarth 120, mewn copi a wnaed gan un o ddisgyblion Edward Lhuyd",
 "|| Hyd | pum llinell o gerdd hwy a gollwyd",
-"|| Kept in | Robert Vaughan’s notebook (NLW MS 9094), copied by Edward Lhuyd (Peniarth MS 120)",
+"|| Kept in | Robert Vaughan’s notebook, NLW MS 9094A, and Peniarth MS 120, in a copy made by a pupil of Edward Lhuyd",
 "|| Length | five lines of a longer, lost poem",
 "|| Lle | afon Braint a llys Aberffraw, Ynys Môn",
 "|| Place | the river Braint and the court of Aberffraw, Ynys Môn",
 "|| Subject | Cadwallon ap Cadfan, king of Gwynedd",
 "|| Testun | Cadwallon ap Cadfan, brenin Gwynedd"
 ],
-"tail": "ab6c07a2dd898d2e",
-"text": "f0511b9100120225"
+"tail": "d64d798818d77255",
+"text": "dd897d33a07a19cb"
 },
 "branhorn": {
 "bangs": [
@@ -3318,7 +3318,7 @@
 "|| Subject | the shortness of life, and the great men of the past",
 "|| Testun | byrder bywyd, a gwŷr mawr y gorffennol"
 ],
-"tail": "094ab9ff80033bcd",
+"tail": "a1aa8b8574b652ca",
 "text": "f665031b7e3f7175"
 },
 "cad-goddau": {
@@ -4674,7 +4674,7 @@
 "|| Printed | in the Myvyrian Archaiology, volume III, 1807, and in the Iolo Manuscripts, 1848",
 "|| Yn enw | Cadog, sant mawr Llancarfan, a elwid Catwg Ddoeth"
 ],
-"tail": "101ca1f0a5fcd069",
+"tail": "dc02d433674d8bdb",
 "text": "e51000771e2ae30c"
 },
 "ceiliog-bronfraith": {
@@ -4691,14 +4691,16 @@
 "!! wf-ceiliog-bronfraith"
 ],
 "cites": {
-"cw-ceiliog-ws": "e53f5ff2758727e1"
+"cw-ceiliog-ws": "cd84dc81986085d0",
+"gp-hywel-ws": "711c0a077390cc52",
+"ms-evans-mostyn148": "c762b1e4ba39be98"
 },
 "figs": {
 "cw-ceiliog-name": "b38b5d97ce8f5911",
-"cw-ceiliog-pulpit": "4678e0417f5727b3",
-"cw-ceiliog-singer": "9ffa1b67471532ae",
+"cw-ceiliog-pulpit": "3a6627f76d0ea255",
+"cw-ceiliog-singer": "aab4627f81612ae2",
 "ms-ceiliog-bronfraith": "2b05b3703e0f38fe",
-"wf-ceiliog-bronfraith": "91bc7dc6077f978a"
+"wf-ceiliog-bronfraith": "ee588316ea6e5965"
 },
 "quotes": {
 "cy": [],
@@ -4717,7 +4719,7 @@
 "|| Subject | the song thrush",
 "|| Testun | y fronfraith"
 ],
-"tail": "11d1af065afab707",
+"tail": "3f923343120df521",
 "text": "4e9c7eb1d098dbdb"
 },
 "cein-gyfeddwch": {
@@ -4973,7 +4975,7 @@
 "|| Poems | 5 poems, 109 lines in Welsh",
 "|| Poet | John Ceiriog Hughes, Ceiriog, of Pen-y-bryn, Llanarmon Dyffryn Ceiriog"
 ],
-"tail": "cd02f15edd1e319c",
+"tail": "0639dabf4505ad2e",
 "text": "52b63f39ac63ab89"
 },
 "ceiriog-old-airs": {
@@ -5237,7 +5239,7 @@
 "|| Place | from Coed y Mynydd, near Caerwys, to the church",
 "|| Poet | Iolo Goch"
 ],
-"tail": "551c39805a098117",
+"tail": "d452367c7f3c543c",
 "text": "0b18f0121d372dfb"
 },
 "claf-abercuawg": {
@@ -5368,7 +5370,7 @@
 "|| Lluniwyd | tua 1200, gan fardd anhysbys o’r De",
 "|| Made | about 1200, by an unknown poet of south Wales"
 ],
-"tail": "f1a0785e8aba2a88",
+"tail": "23af18d5eff67f05",
 "text": "49845ace885097ff"
 },
 "collen": {
@@ -7521,7 +7523,7 @@
 "|| Lluniwyd | tua 655, yn fuan ar ôl marw Cynddylan",
 "|| Made | about 655, soon after the death of Cynddylan"
 ],
-"tail": "b60b67ca0e792833",
+"tail": "fefdd56eebcff46b",
 "text": "e587234ab623b809"
 },
 "cyntaf-gair": {
@@ -7725,7 +7727,7 @@
 "|| Poems | 4 poems, 192 lines in Welsh",
 "|| Poet | Dafydd Nanmor, of Nanmor near Beddgelert in Eryri"
 ],
-"tail": "b2b97d1e41d8fca6",
+"tail": "fc207b02a883e062",
 "text": "a59a95025db54450"
 },
 "daniel-marwnad-owain": {
@@ -7891,7 +7893,7 @@
 "|| teir petguared part | tair pedwaredd ran",
 "|| teir petguared part | tair pedwaredd ran, three quarters"
 ],
-"tail": "07d5a9407c1a9f09",
+"tail": "3c6f7182c814665c",
 "text": "c170ecef0ba662c5"
 },
 "deus-duw": {
@@ -8352,7 +8354,7 @@
 "|| People | Arthur, and the eagle who was his nephew Eliwlod son of Madog son of Uthr",
 "|| Pobl | Arthur, a’r eryr a oedd yn nai iddo, Eliwlod fab Madog fab Uthr"
 ],
-"tail": "0a0da2e0cd351ba9",
+"tail": "8a98135db9acac62",
 "text": "7059d261a5f29c37"
 },
 "edmwnd-prys-salmau-can": {
@@ -8468,7 +8470,7 @@
 "|| Poems | 5 poems, 96 lines in Welsh",
 "|| Poet | Edmwnd Prys (1544–1623), archdeacon of Merioneth, of Tyddyn-du, Maentwrog"
 ],
-"tail": "b2b97d1e41d8fca6",
+"tail": "fc207b02a883e062",
 "text": "830c51231eb0825c"
 },
 "edmyg-dinbych": {
@@ -10011,7 +10013,7 @@
 "|| Poet | Brother Madog ap Gwallter, a friar",
 "|| Yr enw | Geni Crist, neu wrth ei eiriau cyntaf, Mab a’n rhodded"
 ],
-"tail": "50de7bf5206c87aa",
+"tail": "b97fdf944e627250",
 "text": "f436ba5ca0eb8f34"
 },
 "geraint-fab-erbin": {
@@ -10555,7 +10557,7 @@
 "|| Poems | 4 poems, 364 lines in Welsh",
 "|| Poet | Goronwy Owen (1723–1769), of Llanfair Mathafarn Eithaf in Anglesey"
 ],
-"tail": "b2b97d1e41d8fca6",
+"tail": "fc207b02a883e062",
 "text": "bfb4a93a31c6ab86"
 },
 "goronwy-owen-farn-fawr": {
@@ -10638,7 +10640,7 @@
 "|| Poems | 4 poems, 462 lines in Welsh",
 "|| Poet | Goronwy Owen (1723–1769), of Llanfair Mathafarn Eithaf in Anglesey"
 ],
-"tail": "b2b97d1e41d8fca6",
+"tail": "fc207b02a883e062",
 "text": "7f463447920837c2"
 },
 "goronwy-owen-mon": {
@@ -10727,7 +10729,7 @@
 "|| Poems | 4 poems, 246 lines in Welsh",
 "|| Poet | Goronwy Owen (1723–1769), of Llanfair Mathafarn Eithaf in Anglesey"
 ],
-"tail": "b2b97d1e41d8fca6",
+"tail": "fc207b02a883e062",
 "text": "99b7cb57e706de92"
 },
 "gorwyn-blaen-onn": {
@@ -11376,7 +11378,7 @@
 "|| Subject | the vanity of riches and the end of every man",
 "|| Testun | gwagedd cyfoeth a diwedd pob dyn"
 ],
-"tail": "9f9eff062bf7407e",
+"tail": "f0177b01b061d560",
 "text": "8aa98751217dfb29"
 },
 "gwaith-argoed-llwyfain": {
@@ -11979,7 +11981,7 @@
 "|| I | Llio, merch Rhydderch",
 "|| Poet | Dafydd Nanmor"
 ],
-"tail": "07a3b7238b4b750b",
+"tail": "93300eb73425550f",
 "text": "2cacc032ec27f80d"
 },
 "gwarchan-adebon": {
@@ -13188,7 +13190,7 @@
 "|| Gathered | probably in the reign of Owain son of Hywel Dda, who died in 988",
 "|| Kept | in British Library, Harley MS 3859, with the History of the Britons and the Annales Cambriae"
 ],
-"tail": "9095b68853d782e7",
+"tail": "5bb367ffdc742172",
 "text": "82b3dd261f77fe94"
 },
 "hen-gyfreithiau": {
@@ -13381,7 +13383,7 @@
 "|| Written | about 1530–1552, in the chronicle of Elis Gruffydd",
 "|| Ysgrifennwyd | tua 1530–1552, yng nghronicl Elis Gruffydd"
 ],
-"tail": "051afda044c811a2",
+"tail": "114e8787df8605f5",
 "text": "0d9cbd1e53adeb0e"
 },
 "huan": {
@@ -13435,7 +13437,7 @@
 "|| People | Gwydion, king of Gwynedd, and his son Huan",
 "|| Pobl | Gwydion, brenin Gwynedd, a’i fab Huan"
 ],
-"tail": "2b1cf496643b5109",
+"tail": "86c4ed83f7768ed2",
 "text": "c92eb9a532394ee3"
 },
 "huw-morys-crown": {
@@ -13541,7 +13543,7 @@
 "|| Poems | 3 poems, 316 lines in Welsh",
 "|| Poet | Huw Morys, Eos Ceiriog (1622–1709), of Pontymeibion in the parish of Llansilin"
 ],
-"tail": "b2b97d1e41d8fca6",
+"tail": "fc207b02a883e062",
 "text": "53816486d61da465"
 },
 "huw-morys-love": {
@@ -13625,7 +13627,7 @@
 "|| Poems | 4 poems, 252 lines in Welsh",
 "|| Poet | Huw Morys, Eos Ceiriog (1622–1709), of Pontymeibion in the parish of Llansilin"
 ],
-"tail": "b2b97d1e41d8fca6",
+"tail": "fc207b02a883e062",
 "text": "dedfb41d9f37c70e"
 },
 "hywel-asswynaf": {
@@ -13941,7 +13943,7 @@
 "|| Made | about 1376",
 "|| Poet | Iolo Goch"
 ],
-"tail": "c5ee5ec1dd95df04",
+"tail": "34d67f29d279f706",
 "text": "350d261599c1e5a8"
 },
 "hywel-fy-newis": {
@@ -14147,7 +14149,7 @@
 "|| Poems | 4 poems, 212 lines in Welsh",
 "|| Poet | Iolo Goch, of Lleweni in the Vale of Clwyd"
 ],
-"tail": "b2b97d1e41d8fca6",
+"tail": "fc207b02a883e062",
 "text": "b642797eb8582d6f"
 },
 "iolo-goch-ithel-llywelyn-goch": {
@@ -14238,7 +14240,7 @@
 "|| Poems | 2 poems, 192 lines in Welsh",
 "|| Poet | Iolo Goch, of Lleweni and Llechryd in the Vale of Clwyd"
 ],
-"tail": "b2b97d1e41d8fca6",
+"tail": "fc207b02a883e062",
 "text": "d94524b8ea9b6eb1"
 },
 "iolo-goch-kings-captains": {
@@ -14363,7 +14365,7 @@
 "|| Poems | 4 poems, 334 lines in Welsh",
 "|| Poet | Iolo Goch, of Lleweni in the Vale of Clwyd"
 ],
-"tail": "b2b97d1e41d8fca6",
+"tail": "fc207b02a883e062",
 "text": "ffcd05b40c0e10a7"
 },
 "iolo-goch-owain-tudur": {
@@ -14506,7 +14508,7 @@
 "|| Poems | 4 poems, 282 lines in Welsh",
 "|| Poet | Iolo Goch, of Lleweni in the Vale of Clwyd"
 ],
-"tail": "b2b97d1e41d8fca6",
+"tail": "fc207b02a883e062",
 "text": "183e2c7a4f9318a4"
 },
 "iolo-goch-prayers": {
@@ -14606,7 +14608,7 @@
 "|| Poems | 4 poems, 297 lines in Welsh",
 "|| Poet | Iolo Goch, of Lleweni in the Vale of Clwyd"
 ],
-"tail": "b2b97d1e41d8fca6",
+"tail": "fc207b02a883e062",
 "text": "a9c121a46724accb"
 },
 "iolo-goch-st-anne-lineage": {
@@ -14689,7 +14691,7 @@
 "|| Poems | 2 poems, 160 lines in Welsh",
 "|| Poet | Iolo Goch, of Lleweni and Llechryd in the Vale of Clwyd"
 ],
-"tail": "b2b97d1e41d8fca6",
+"tail": "fc207b02a883e062",
 "text": "75f0e55aa556c1bb"
 },
 "iolo-goch-st-asaph": {
@@ -14789,7 +14791,7 @@
 "|| Poems | 3 poems, 221 lines in Welsh",
 "|| Poet | Iolo Goch, of Lleweni in the Vale of Clwyd"
 ],
-"tail": "b2b97d1e41d8fca6",
+"tail": "fc207b02a883e062",
 "text": "d2111992fff35878"
 },
 "iolo-poems": {
@@ -15241,7 +15243,7 @@
 "|| Y tafodau aur | Gwalchmai fab Llew fab Cynfarch, Drudwas fab Tryffin ac Eliwlod fab Madog fab Uthr: ni allai na brenin nac arglwydd eu gwrthod",
 "|| Ysgrifennwyd | tua 1455 gan y bardd Gutun Owain, a chopïwyd lawer gwaith wedyn"
 ],
-"tail": "25d839eb3fb9654c",
+"tail": "94280494a64480c4",
 "text": "ad28cfd23703ce9c"
 },
 "kyd-karhwine-morva": {
@@ -15488,7 +15490,7 @@
 "|| Poems | 4 poems, 222 lines in Welsh",
 "|| Poet | Lewys Glyn Cothi (fl. 1447–1486), of the forest of Glyn Cothi in Carmarthenshire"
 ],
-"tail": "b2b97d1e41d8fca6",
+"tail": "fc207b02a883e062",
 "text": "7822013a14596588"
 },
 "lewys-glyn-cothi-chester-outlaw": {
@@ -15596,7 +15598,7 @@
 "|| Poems | 4 poems, 280 lines in Welsh",
 "|| Poet | Lewys Glyn Cothi (fl. 1447–1486), of the forest of Glyn Cothi in Carmarthenshire"
 ],
-"tail": "b2b97d1e41d8fca6",
+"tail": "fc207b02a883e062",
 "text": "2fdce01fabdbd9f4"
 },
 "lewys-glyn-cothi-dafydd-gam": {
@@ -15743,7 +15745,7 @@
 "|| Poems | 4 poems, 222 lines in Welsh",
 "|| Poet | Lewys Glyn Cothi (fl. 1447–1486), of the forest of Glyn Cothi in Carmarthenshire"
 ],
-"tail": "b2b97d1e41d8fca6",
+"tail": "fc207b02a883e062",
 "text": "db5fc65e4c672d98"
 },
 "lewys-glyn-cothi-dinefwr": {
@@ -15858,7 +15860,7 @@
 "|| Poems | 4 poems, 254 lines in Welsh",
 "|| Poet | Lewys Glyn Cothi (fl. 1447–1486), of the forest of Glyn Cothi in Carmarthenshire"
 ],
-"tail": "b2b97d1e41d8fca6",
+"tail": "fc207b02a883e062",
 "text": "4bf56bc248f327e6"
 },
 "lewys-glyn-cothi-elegies": {
@@ -15976,7 +15978,7 @@
 "|| Poems | 4 poems, 234 lines in Welsh",
 "|| Poet | Lewys Glyn Cothi (fl. 1447–1486), of the forest of Glyn Cothi in Carmarthenshire"
 ],
-"tail": "b2b97d1e41d8fca6",
+"tail": "fc207b02a883e062",
 "text": "0e4b26a8d382a079"
 },
 "lewys-glyn-cothi-gwynedd": {
@@ -16086,7 +16088,7 @@
 "|| Poems | 4 poems, 264 lines in Welsh",
 "|| Poet | Lewys Glyn Cothi (fl. 1447–1486), of the forest of Glyn Cothi in Carmarthenshire"
 ],
-"tail": "b2b97d1e41d8fca6",
+"tail": "fc207b02a883e062",
 "text": "fdf2706840654839"
 },
 "lewys-glyn-cothi-horses-gifts": {
@@ -16198,7 +16200,7 @@
 "|| Poems | 4 poems, 240 lines in Welsh",
 "|| Poet | Lewys Glyn Cothi (fl. 1447–1486), of the forest of Glyn Cothi in Carmarthenshire"
 ],
-"tail": "b2b97d1e41d8fca6",
+"tail": "fc207b02a883e062",
 "text": "9df1919f0aa8c00f"
 },
 "lewys-glyn-cothi-jasper-tudor": {
@@ -16320,7 +16322,7 @@
 "|| Poems | 4 poems, 309 lines in Welsh",
 "|| Poet | Lewys Glyn Cothi (fl. 1447–1486), of the forest of Glyn Cothi in Carmarthenshire"
 ],
-"tail": "b2b97d1e41d8fca6",
+"tail": "fc207b02a883e062",
 "text": "8f800cba549b5728"
 },
 "lewys-glyn-cothi-powys": {
@@ -16422,7 +16424,7 @@
 "|| Poems | 4 poems, 264 lines in Welsh",
 "|| Poet | Lewys Glyn Cothi (fl. 1447–1486), of the forest of Glyn Cothi in Carmarthenshire"
 ],
-"tail": "b2b97d1e41d8fca6",
+"tail": "fc207b02a883e062",
 "text": "e7c62e31fb6e19bd"
 },
 "lewys-glyn-cothi-women-patrons": {
@@ -16523,7 +16525,7 @@
 "|| Poems | 4 poems, 258 lines in Welsh",
 "|| Poet | Lewys Glyn Cothi (fl. 1447–1486), of the forest of Glyn Cothi in Carmarthenshire"
 ],
-"tail": "b2b97d1e41d8fca6",
+"tail": "fc207b02a883e062",
 "text": "e0ca96b234847b57"
 },
 "lhuyd": {
@@ -16561,7 +16563,7 @@
 "|| Written | 1693",
 "|| Ysgrifennwyd | 1693"
 ],
-"tail": "4bf751677fea44ee",
+"tail": "66d325d9653962b7",
 "text": "c04f596bc939e100"
 },
 "llafurwr": {
@@ -16602,7 +16604,7 @@
 "|| I | y llafurwr, y gŵr sy’n trin y tir",
 "|| Poet | Iolo Goch"
 ],
-"tail": "e0df5f51c9d521d5",
+"tail": "651f1fedcbbd56e6",
 "text": "6449cf6b121bde6e"
 },
 "llath-moesen": {
@@ -16692,7 +16694,7 @@
 "|| I | Lleucu Llwyd o Bennal, ger Machynlleth",
 "|| Poet | Llywelyn Goch ap Meurig Hen, of Meirionnydd"
 ],
-"tail": "786bf126ef8abd81",
+"tail": "084ecb085f875239",
 "text": "c9f4d02b2a5f8315"
 },
 "lluest-cadwallon": {
@@ -18189,7 +18191,7 @@
 "|| Y jôc | march yw’r gair Cymraeg am geffyl",
 "|| Ysgrifennwyd | tua 1550–1562, yn Llawysgrif Peniarth 134"
 ],
-"tail": "dd02932f342af833",
+"tail": "6d082d7bf01d50cb",
 "text": "4539740215d7fc25"
 },
 "marwnad-aeddon": {
@@ -18393,7 +18395,7 @@
 "|| I | Dafydd ap Gwilym, bardd mwyaf yr oes",
 "|| Poet | Iolo Goch"
 ],
-"tail": "57017c37bd66c9b3",
+"tail": "3708eaf200dd4a6d",
 "text": "99cbbeef14e7a967"
 },
 "marwnad-dylan": {
@@ -19356,7 +19358,7 @@
 "|| People | Gwenhwyfar, a proud young horseman who names himself Melwas, and Cai the Tall",
 "|| Pobl | Gwenhwyfar, marchog ifanc balch sy’n ei alw ei hun yn Felwas, a Chai Hir"
 ],
-"tail": "c3dcff68aab63c5b",
+"tail": "f0016797d41456a3",
 "text": "e08419e7f2de6b71"
 },
 "mic-dinbych": {
@@ -19497,7 +19499,7 @@
 "|| Written down | in the 1500s, in Peniarth MS 147",
 "|| Ysgrifennwyd | yn y 1500au, yn Llawysgrif Peniarth 147"
 ],
-"tail": "762408dcc05d3443",
+"tail": "20c647888fd8ec7c",
 "text": "f0eef557266e9ecb"
 },
 "moli-duw": {
@@ -19729,7 +19731,7 @@
 "|| Written | about 1530–1550, by Elis Gruffydd, a soldier of Calais from Gronant in Flintshire",
 "|| Ysgrifennwyd | tua 1530–1550, gan Elis Gruffydd, milwr yng Nghalais o Ronant yn Sir y Fflint"
 ],
-"tail": "7dceaa43a29bc5b4",
+"tail": "79d6416627f79267",
 "text": "d5166eb112042bb6"
 },
 "nac-im-adneirun": {
@@ -20193,7 +20195,7 @@
 "|| Poems | 4 poems, 172 lines in Welsh",
 "|| Poet | William Williams Pantycelyn, of Pantycelyn in the parish of Llanfair-ar-y-bryn, near Llandovery"
 ],
-"tail": "b2b97d1e41d8fca6",
+"tail": "fc207b02a883e062",
 "text": "c54ea4cbda566937"
 },
 "pantycelyn-pilgrim": {
@@ -20305,7 +20307,7 @@
 "|| Poems | 5 poems, 144 lines in Welsh",
 "|| Poet | William Williams Pantycelyn, of Pantycelyn in the parish of Llanfair-ar-y-bryn, near Llandovery"
 ],
-"tail": "b2b97d1e41d8fca6",
+"tail": "fc207b02a883e062",
 "text": "b65a4519a607d611"
 },
 "pantycelyn-saviour": {
@@ -20420,7 +20422,7 @@
 "|| Poems | 5 poems, 138 lines in Welsh",
 "|| Poet | William Williams Pantycelyn, of Pantycelyn in the parish of Llanfair-ar-y-bryn, near Llandovery"
 ],
-"tail": "b2b97d1e41d8fca6",
+"tail": "fc207b02a883e062",
 "text": "378c252d32ae1ba8"
 },
 "pb-maredudd-aestromrut": {
@@ -21416,7 +21418,9 @@
 "!! peirian-poem"
 ],
 "cites": {
-"wt-jarman-peirian": "1e91c52a628f2458",
+"g3a-dwb-rhydderch": "9e6e9ca560509744",
+"td2611j-dwb-jarman": "3b6c2923f321d501",
+"wt-jarman-peirian": "659e1fef94bbec65",
 "wt-mj-peirian": "ee3ef831c75628e1"
 },
 "figs": {
@@ -21430,21 +21434,21 @@
 ]
 },
 "refs": [
-"193e487ac7c57fdf",
 "3adb4c3a3e773765",
+"55a98d7c95bcf9e7",
 "df04e81aafe54bbf"
 ],
 "rows": [
 "|| Cedwir yn | Llawysgrif Peniarth 50, Y Cwta Cyfarwydd, a ysgrifennwyd tua 1445",
-"|| Edited by | A. O. H. Jarman, 1952",
-"|| Golygwyd gan | A. O. H. Jarman, 1952",
+"|| Edited by | A. O. H. Jarman, 1951",
+"|| Golygwyd gan | A. O. H. Jarman, 1951",
 "|| Kept in | Peniarth MS 50, Y Cwta Cyfarwydd, written about 1445",
 "|| Llais | Myrddin fab Morfryn",
 "|| People | Aedan of Dál Riata, Rhydderch Hael, Gwenddolau, Gwenddydd",
 "|| Pobl | Aedan o Ddál Riata, Rhydderch Hael, Gwenddolau, Gwenddydd",
 "|| Voice | Myrddin son of Morfryn"
 ],
-"tail": "0c1e81fb753c688b",
+"tail": "690c2ac779dd9163",
 "text": "9512bd8651403a71"
 },
 "pen-urien": {
@@ -24666,7 +24670,7 @@
 "|| I | Siôn Eos, telynor, a grogwyd yn y Waun",
 "|| Poet | Dafydd ab Edmwnd, of Hanmer"
 ],
-"tail": "003be167f72b2825",
+"tail": "8e4a66a94f041b08",
 "text": "c6c46a83074dc851"
 },
 "sion-y-glyn": {
@@ -24709,7 +24713,7 @@
 "|| I | ei fab Siôn, a fu farw’n bump oed",
 "|| Poet | Lewys Glyn Cothi"
 ],
-"tail": "857ca5e9d920660a",
+"tail": "3a1cf05e10fabfd7",
 "text": "6f006b5e9360a79d"
 },
 "six-ages": {
@@ -24769,7 +24773,7 @@
 "|| Written | about 1530–1552, in Calais, by Elis Gruffydd, ‘the soldier of Calais’",
 "|| Ysgrifennwyd | tua 1530–1552, yng Nghalais, gan Elis Gruffydd, ‘y milwr o Galais’"
 ],
-"tail": "e561a687e50f6503",
+"tail": "b77bd0df12f6c614",
 "text": "c611f3fedb74b137"
 },
 "sycharth": {
@@ -24816,7 +24820,7 @@
 "|| I | Owain Glyndŵr, arglwydd Glyndyfrdwy a Chynllaith",
 "|| Poet | Iolo Goch, of Lleweni in the Vale of Clwyd"
 ],
-"tail": "0f24e4e4672b9c22",
+"tail": "6fdadac96c42dd47",
 "text": "46b48a42df26b7e6"
 },
 "taliesin-ac-ugnach": {
@@ -24958,7 +24962,7 @@
 "|| O | lawysgrifau Iolo Morganwg",
 "|| Printed | in the Myvyrian Archaiology of Wales, volume II, 1801"
 ],
-"tail": "0237da21e1b5b362",
+"tail": "1778e46988f05e91",
 "text": "503b3491f4ca4a79"
 },
 "tra-vom-kyd-keredd": {
@@ -25254,7 +25258,7 @@
 "|| Subject | the wheel of fortune",
 "|| Testun | olwyn ffawd"
 ],
-"tail": "c0fdf2c02696a46c",
+"tail": "7a89ba24281e0466",
 "text": "53e4fef736876638"
 },
 "troelus": {
@@ -25285,7 +25289,7 @@
 "|| Written | about 1600",
 "|| Ysgrifennwyd | tua 1600"
 ],
-"tail": "6959cfe95ba51cc9",
+"tail": "3659f7853f82ad64",
 "text": "c7a40f65201d0bc8"
 },
 "trystan": {
@@ -25324,7 +25328,7 @@
 "|| Written down | in the 1500s and 1600s, in several copies",
 "|| Ysgrifennwyd | yn y 1500au a’r 1600au, mewn sawl copi"
 ],
-"tail": "2afc8f3aee8d970d",
+"tail": "cbeb30c057baba47",
 "text": "ea5466ea6347baf5"
 },
 "tudur-aled-ial": {
@@ -25474,7 +25478,7 @@
 "|| Poems | 4 poems, 348 lines in Welsh",
 "|| Poet | Tudur Aled, of the parish of Llansannan in the valley of the Aled"
 ],
-"tail": "b2b97d1e41d8fca6",
+"tail": "fc207b02a883e062",
 "text": "d4a11ccb97d29637"
 },
 "tudur-aled-marwnadau": {
@@ -25579,7 +25583,7 @@
 "|| Poems | 4 poems, 368 lines in Welsh",
 "|| Poet | Tudur Aled, of the parish of Llansannan in the valley of the Aled"
 ],
-"tail": "b2b97d1e41d8fca6",
+"tail": "fc207b02a883e062",
 "text": "280e1f1a5398cd95"
 },
 "tudur-aled-rhoddion": {
@@ -25708,7 +25712,7 @@
 "|| Poems | 4 poems, 296 lines in Welsh",
 "|| Poet | Tudur Aled, of the parish of Llansannan in the valley of the Aled"
 ],
-"tail": "b2b97d1e41d8fca6",
+"tail": "fc207b02a883e062",
 "text": "49128eee794404c9"
 },
 "twm-or-nant-four-pillars": {
@@ -25804,7 +25808,7 @@
 "|| Poems | 4 poems, 151 lines in Welsh",
 "|| Poet | Twm o’r Nant, Thomas Edwards (1739–1810), poet and writer of interludes, of the Nant near Nantglyn and of Denbigh"
 ],
-"tail": "b2b97d1e41d8fca6",
+"tail": "fc207b02a883e062",
 "text": "96bfe4286e62c426"
 },
 "twm-or-nant-life": {
@@ -25879,7 +25883,7 @@
 "|| Poems | 3 poems, 384 lines in Welsh",
 "|| Poet | Twm o’r Nant, Thomas Edwards (1739–1810), poet and writer of interludes, of the Nant near Nantglyn and of Denbigh"
 ],
-"tail": "b2b97d1e41d8fca6",
+"tail": "fc207b02a883e062",
 "text": "7190c7fa1dde4eff"
 },
 "tysilio": {
