@@ -255,7 +255,7 @@ PAGES["jesus-20"] = dict(people=["llywelyn-fawr", "rhys-gryg", "cunedda", "brych
   "|| Kept at | Jesus College, Oxford (MS 20)",
   "|| Treasure | the only copy of the Jesus College genealogies of the Welsh kings",
   "## A little book of the past of Wales",
-  "Jesus College 20 is a small book written in Welsh about the year 1400. Into it its makers gathered what a learned Welshman of the age of Owain Glyndŵr wished to know about his country’s past: englynion and proverbs, a map of the world, lists of kings, the opening of the History of the Kings, and the Welsh tale of the Seven Sages of Rome.[[cite:sevensages-j20]]",
+  "Jesus College 20 is a small book written in Welsh about the year 1400. Into it its makers gathered what a learned Welshman of the age of Owain Glyndŵr wished to know about his country’s past: englynion and proverbs, a map of the world, lists of kings, the opening of the History of the Kings, and the Welsh text of the Seven Sages of Rome.[[cite:sevensages-j20]]",
   "## The genealogies",
   "!! urbgen",
   "Its greatest treasure is a collection of the family trees of the saints and of the kings of Wales. It opens with Saint Cynog and the many sons and daughters of Brychan Brycheiniog, and it keeps names that the old chronicles leave out: Rhodri Mawr left six sons, and where the chronicles of the time name only Anarawd, Cadell and Merfyn, this book names the other three, Aidan, Meurig and Morgan.[[cite:sevensages-j20,g44-mj-j20gen,g10-lloyd-sea]]",

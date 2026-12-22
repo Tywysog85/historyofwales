@@ -51,7 +51,7 @@ FAQ = {
         ("Why did Rome want the land of the Deceangli?",
          "For its lead, which carries silver. Pigs of lead stamped DECEANGL were cast in AD 74 and AD 76, and the lead was smelted at Pentre Ffwrndan on the Flintshire coast, beside the Roman road from Chester to Caernarfon.",
          "Pam yr oedd Rhufain am gael tir y Deceangli?",
-         "Am ei blwm, sy’n cario arian. Bwriwyd moch plwm wedi’u stampio DECEANGL yn OC 74 ac OC 76, a thoddid y plwm ym Mhentre Ffwrndan ar arfordir Sir y Fflint, wrth y ffordd Rufeinig o Gaer i Gaernarfon."),
+         "Am ei blwm, sy’n cario arian. Bwriwyd moch plwm wedi’u stampio DECEANGL yn 74 OC a 76 OC, a thoddid y plwm ym Mhentre Ffwrndan ar arfordir Sir y Fflint, wrth y ffordd Rufeinig o Gaer i Gaernarfon."),
     ],
     "event-cwmbran.html": [
         ("When did Cwmbrân become a new town?",

@@ -84,7 +84,7 @@ FAQ = {
          "A enillai’r Cymry frwydrau agored?",
          "Gwnaent, yn llawer amlach nag y collent. Cyfrif Sean Davies wir frwydrau 1066 hyd 1277 yn erbyn yr Eingl-Normaniaid: chwe buddugoliaeth i’r Cymry, tair colled ac un gyfartal; o ychwanegu mân frwydrau a brwydrau y bu Normaniaid ynddynt ochr yn ochr â chystadleuwyr Cymreig, un fuddugoliaeth ar ddeg, saith colled ac un gyfartal."),
         ("What did Matthew Paris say about the Welsh?",
-         "Describing 1257, he told how the Welsh sent their families and flocks into the country around Snowdon, broke bridges and dug holes in the fords, and he called these measures prudent, blaming the English, not the Welsh, for burning the harvest around Chester.",
+         "Describing 1257, he told how the Welsh sent their families and flocks into the country around Yr Wyddfa, broke bridges and dug holes in the fords, and he called these measures prudent, blaming the English, not the Welsh, for burning the harvest around Chester.",
          "Beth a ddywedodd Matthew Paris am y Cymry?",
          "Wrth ddisgrifio 1257, adroddodd sut yr anfonodd y Cymry eu teuluoedd a’u preiddiau i’r wlad o gwmpas Eryri, torri pontydd a chloddio tyllau yn y rhydau, a galwodd y mesurau hyn yn ddoeth, gan feio’r Saeson, nid y Cymry, am losgi’r cynhaeaf o gwmpas Caer."),
         ("Which book is this page based on?",

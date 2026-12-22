@@ -76,7 +76,7 @@ LONG["town-llanymynech"] = dict(rich=True, en=[
     "## Y fryngaer a’r Ogof",
     "Mae’r fryngaer yn tua 57 hectar, a chloddiwyd copr ar y bryn o ddiwedd Oes yr Efydd hyd gyfnod y Rhufeiniaid; mwynglawdd Rhufeinig oedd yr Ogof y tu mewn i’r gaer mae’n debyg, ac ymgorfforwyd y rhagfur ar y de a’r gorllewin yn ddiweddarach yng Nghlawdd Offa.[[cite:g06-atlas-llanymynech,g06-coflein-ogof]]",
     "## Arian Rhufeinig",
-    "Cafwyd celc o 33 o ddarnau arian, o 30 CC hyd OC 161, yn yr Ogof, a daeth rhagor o gelciau a chladdedigaethau o’r 2il i’r 4edd ganrif o’r hen weithfeydd copr.[[cite:g06-atlas-llanymynech,g06-coflein-ogof]]",
+    "Cafwyd celc o 33 o ddarnau arian, o 30 CC hyd 161 OC, yn yr Ogof, a daeth rhagor o gelciau a chladdedigaethau o’r 2il i’r 4edd ganrif o’r hen weithfeydd copr.[[cite:g06-atlas-llanymynech,g06-coflein-ogof]]",
     "## Y Creigiau",
     "Bu mwyngloddio a chwarela yma am fwy na 2,000 o flynyddoedd, hyd y Rhyfel Byd Cyntaf, ac yn 1972 daeth yr hen chwareli’n warchodfa natur Creigiau Llanymynech, lle mae tegeirianau, cor-rosyn a theim gwyllt yn tyfu dan y clogwyn.[[cite:g06-swt-llanymynech]]",
 ])

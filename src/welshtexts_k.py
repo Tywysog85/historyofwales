@@ -161,7 +161,7 @@ _P = {
         "Cerdd fawl i Grist, a aned o Fair o wialen Jesse, sy’n enwi Solomon, Herod ac afonydd Paradwys.",
         "The poem praises Christ the Ruler, who sits on the lap of Mary, and the rods of Jesse from which he came. It remembers the temple of Solomon and the prophets who foretold the birth of Jesus.[[cite:tl-skene1]]",
         "Mae’r gerdd yn moli Crist y Rhwyf, sy’n eistedd ar lin Mair, a gwiail Jesse y daeth ohonynt. Mae’n cofio teml Solomon a’r proffwydi a ragfynegodd enedigaeth Iesu.[[cite:tl-skene1]]",
-        "It names Herod and Nazareth, Ethiopia and the Nile, and the rod of Moses that gives the poem its name. The Welsh of the second half is among the hardest in the book, and the old translation often has to guess.[[cite:tl-skene1,tl-skene2]]",
+        "It names Herod and Nazareth, Ethiopia and the Nile, and the rod of Moses that gives the poem its name. The Cymraeg of the second half is among the hardest in the book, and the old translation often has to guess.[[cite:tl-skene1,tl-skene2]]",
         "Mae’n enwi Herod a Nasareth, Ethiopia a’r Neil, a gwialen Moses sy’n rhoi ei henw i’r gerdd. Mae Cymraeg yr ail hanner ymhlith y caletaf yn y llyfr, ac mae’r hen gyfieithiad yn aml yn gorfod dyfalu.[[cite:tl-skene1,tl-skene2]]"),
     "canu-y-meirch": (
         "The song of the horses", "Canu y Meirch", "a poem of wonders", "cerdd o ryfeddodau",

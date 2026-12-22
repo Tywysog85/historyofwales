@@ -1742,11 +1742,11 @@ LONG["town-llandeilo"] = dict(rich=True, en=[
 ])
 LONG["town-llandovery"] = dict(rich=True, en=[
     "Llandovery, Llanymddyfri, is a drovers’ town remembered with two great voices of Welsh faith, the Old Vicar and Pantycelyn.[[cite:g03-cadw-kingshead,tu-prichard-dwb,g03-cadw-pantycelyn-chapel]]",
-    "|| Roman fort of Alabum | 70s AD[[cite:g03-coflein-llanfair-alabum]]",
+    "|| Roman fort of Alabum | AD 70s[[cite:g03-coflein-llanfair-alabum]]",
     "|| Bank of the Black Ox | 1799[[cite:g03-cadw-kingshead]]",
     "|| Statue of Llywelyn ap Gruffudd Fychan | 2001[[cite:g03-bbc-caeo-memorial,g03-tel-caeo]]",
     "## Alabum",
-    "The Romans built a fort, thought to be Alabum, in the 70s AD, where St Mary’s church of Llanfair-ar-y-bryn now stands, and Roman tile is still in the church walls. The first Norman castle, a motte and bailey on the rock, was probably raised for Richard fitz Pons, given the lordship of Cantref Bychan in 1116.[[cite:g03-coflein-llanfair-alabum,lp-llanymddyfri-cadw]]",
+    "The Romans built a fort, thought to be Alabum, in the AD 70s, where St Mary’s church of Llanfair-ar-y-bryn now stands, and Roman tile is still in the church walls. The first Norman castle, a motte and bailey on the rock, was probably raised for Richard fitz Pons, given the lordship of Cantref Bychan in 1116.[[cite:g03-coflein-llanfair-alabum,lp-llanymddyfri-cadw]]",
     "## Llywelyn of Caeo",
     "Llywelyn ap Gruffudd Fychan of Caeo was, in the words of Adam of Usk, ‘a man very noble and bountiful’, who spent sixteen tuns of wine in his household every year. Because he stood by Owain Glyndŵr, he was put to death at Llandovery on 9 October 1401, in the king’s presence. In 2001 a helmeted figure of him in stainless steel, on a great boulder, was unveiled on the castle mound.[[cite:g03-adam-usk-1401,g03-ogs-1401,g03-tel-caeo,g03-bbc-caeo-memorial]]",
     "## The Black Ox",

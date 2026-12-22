@@ -271,7 +271,7 @@ LONG["carmarthen1233"] = dict(
     cy=[
         "Yn 1233 ymunodd tywysogion Deheubarth, Maelgwn Fychan, Owain ap Gruffudd a Rhys Gryg gyda’u meibion, â byddinoedd Llywelyn ab Iorwerth ac iarll Penfro yn erbyn Caerfyrddin. Buont yn gwarchae arni am dri mis a chodi pont dros Dywi, nes i’r llongwyr ddod yn arfog gyda’r llanw i’w thorri.[[cite:ch3-brut-1233]]",
         "## Caerfyrddin",
-        "Mae gwreiddiau Caerfyrddin ar Dywi yng nghaer Rufeinig Moridunum, a godwyd yn OC 75, ac mae ei henw Cymraeg yn cadw enw Myrddin.[[cite:g03-coflein-carmarthen]] Drwy’r Oesoedd Canol hi oedd tref a phorthladd mwyaf a phwysicaf Cymru.[[cite:g05-dat-carmarthen]]",
+        "Mae gwreiddiau Caerfyrddin ar Dywi yng nghaer Rufeinig Moridunum, a godwyd yn 75 OC, ac mae ei henw Cymraeg yn cadw enw Myrddin.[[cite:g03-coflein-carmarthen]] Drwy’r Oesoedd Canol hi oedd tref a phorthladd mwyaf a phwysicaf Cymru.[[cite:g05-dat-carmarthen]]",
         "Sefydlodd Harri I y castell tua 1106. Ymosododd y Cymry ar y dref yn 1116, 1137, 1146, 1159, 1196 a 1214, ac yn 1233 cafodd y dref hawl i godi mur.[[cite:g05-dat-carmarthen]]",
         "Yn 1215 roedd Llywelyn a thywysogion Cymru wedi cipio Caerfyrddin mewn pum diwrnod a bwrw’r castell i’r llawr.[[cite:g03-brut-carmarthen]] Collodd hi yn 1223, pan adenillodd William Marshal Aberteifi a Chaerfyrddin, ac mae gan yr ymladd hwnnw ei dudalen ei hun.[[cite:g05-dwb-llew1]]",
         "## Tywysogion y de",

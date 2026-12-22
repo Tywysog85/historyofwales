@@ -11,7 +11,7 @@ from welshtexts_d import _mj, _MJ, _ARTHUR_W
 CITES = {
     "wt-mj-eagle": _mj("Mary Jones, Arthur and the eagle", "Mary Jones, Arthur a’r eryr", "Ymddiddan Arthur a’r Eryr", "eagle-w",
                        "from Jesus College MS 3, after Ifor Williams, 1925", "o Lawysgrif Coleg Iesu 3, ar ôl Ifor Williams, 1925",
-                       "The Welsh of the dialogue, stanza by stanza.", "Cymraeg yr ymddiddan, fesul englyn."),
+                       "The Cymraeg text of the dialogue, stanza by stanza.", "Cymraeg yr ymddiddan, fesul englyn."),
     "wt-eliwlod-wiki": wp("Eliwlod", "Eliwlod", "Eliwlod son of Madog son of Uthr, nephew of Arthur, in the triads and the poems.",
                           "Eliwlod fab Madog fab Uthr, nai Arthur, yn y trioedd a’r cerddi."),
     "wt-mj-melwas": _mj("Mary Jones, Melwas", "Mary Jones, Melwas", "Ymddiddan Melwas a Gwenhwyfar", "melwas-w",

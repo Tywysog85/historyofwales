@@ -23,7 +23,7 @@ KINDS = ("people", "places", "towns")
 # Longer names that hold a shorter page name but are somewhere else, and have no page of their own. Add one whenever
 # a link turns up that went to the short name's page by mistake.
 LONGER = [
-    "John David Jones", "Tafarn Talgarth", "Llandeilo'r Fan", "Llandeilo Graban", "Llandeilo Abercywyn", "Llandeilo Ferwallt",
+    "John David Jones", "Coetan Arthur", "Goetan Arthur", "Choetan Arthur", "Port Arthur", "Tafarn Talgarth", "Llandeilo'r Fan", "Llandeilo Graban", "Llandeilo Abercywyn", "Llandeilo Ferwallt",
     "Llandeilo Tal-y-bont", "Llanfihangel Abergwesyn", "Llanfihangel Nant Bran", "Llanfihangel Talyllyn",
     "Llanddewi Abergwesyn", "Llanfair-ym-Muallt", "Merthyr Cynog", "Llanafan Fawr", "Llanafan Fechan",
 ]

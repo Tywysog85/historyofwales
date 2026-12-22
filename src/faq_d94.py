@@ -290,7 +290,7 @@ FAQ = {
     ],
     'place-cardiff-castle.html': [
         ("How old is Cardiff Castle?",
-         "The Romans first built a fort on the spot at the end of the 50s AD, and four forts stood there in turn, the last a great stone fort of the late third century. The castle may have been founded about 1081, and the line of its walls today is the line of the Roman fort, found again in 1889.",
+         "The Romans first built a fort on the spot at the end of the AD 50s, and four forts stood there in turn, the last a great stone fort of the late third century. The castle may have been founded about 1081, and the line of its walls today is the line of the Roman fort, found again in 1889.",
          "Pa mor hen yw Castell Caerdydd?",
          "Cododd y Rhufeiniaid gaer gyntaf ar y safle ar ddiwedd y 50au OC, a safodd pedair caer yno yn eu tro, yr olaf yn gaer gerrig fawr o ddiwedd y drydedd ganrif. Efallai i’r castell gael ei sefydlu tua 1081, a llinell ei furiau heddiw yw llinell y gaer Rufeinig, a ailddarganfuwyd yn 1889."),
         ("Who built the keep of Cardiff Castle?",

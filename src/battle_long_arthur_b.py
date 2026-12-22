@@ -168,7 +168,7 @@ _wcd("am7-wcd-garwlwyd", "Gwrgi Garwlwyd",
      "Gwrgi Garwlwyd (‘G. Rough-grey’) in a triad (TYP no. 32). A person named Garwlwyd is mentioned in ‘Who is the Porter’ in the Black Book of Carmarthen as being present at the battle of Tryfrwyd in opposition to Arthur: ‘They fell by the hundred, by the hundred they fell before Bedwyr Bedrydant on the banks of Tryfrwyd fighting with Garwlwyd.’ Immediately before this Arthur has been described as fighting with the Cynbyn, ‘Dog-heads’, on the mountains of Eidyn.",
      "Gwrgi Garwlwyd mewn triawd (TYP rhif 32). Enwir un o’r enw Garwlwyd yn ‘Pa gur’ yn Llyfr Du Caerfyrddin yn bresennol ym mrwydr Tryfrwyd yn erbyn Arthur: wrth y cant y syrthient o flaen Bedwyr Bedrydant ar lannau Tryfrwyd yn ymladd â Garwlwyd. Yn union cyn hynny disgrifir Arthur yn ymladd â’r Cynbyn, y ‘Pennau Cŵn’, ar fynyddoedd Eidyn.")
 _wcd("am7-wcd-glewlwyd", "Glewlwyd Gafaelfawr",
-     "‘Glewlwyd Mighty-grasp’. According to the tale of ‘Culhwch and Olwen’ he was Arthur’s chief porter, keeper of the gate every first day of January. In ‘Owain and Luned’ he was there with the rank of porter, to receive guests and far-comers.",
+     "‘Glewlwyd Mighty-grasp’. According to ‘Culhwch and Olwen’ he was Arthur’s chief porter, keeper of the gate every first day of January. In ‘Owain and Luned’ he was there with the rank of porter, to receive guests and far-comers.",
      "Glewlwyd Gafaelfawr. Yn ôl stori Culhwch ac Olwen ef oedd prif borthor Arthur, ceidwad y porth bob dydd cyntaf o Ionawr. Yn ‘Owain a Luned’ ef yw’r porthor sy’n derbyn gwesteion a phell-deithwyr.")
 
 # ---------------------------------------------------------------- the Annals, Bede, Historic Environment Scotland

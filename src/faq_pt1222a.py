@@ -40,9 +40,9 @@ FAQ = {
          "Pwy a’i cyfieithodd i’r Gymraeg?",
          "Mae nodyn Cymraeg ar ddiwedd Cronicl Turpin yn enwi Madawc ab Selyf, a drodd y llyfr o Ladin i Gymraeg ar gais Gruffudd fab Maredudd fab Owain fab Gruffudd fab Rhys, gor-or-ŵyr i’r Arglwydd Rhys."),
         ("When was it written down?",
-         "One copy was written by Ieuan the scholar in 1336, and the Red Book of Hergest keeps the stories about 1400. Robert Williams and G. Hartwell Jones printed the Welsh with an English translation in 1892.",
+         "One copy was written by Ieuan the scholar in 1336, and the Red Book of Hergest keeps the stories about 1400. The text in Cymraeg and Robert Williams’s English translation appeared in 1892 in the volume completed by G. Hartwell Jones.",
          "Pryd yr ysgrifennwyd hi?",
-         "Ysgrifennwyd un copi gan Ieuan ysgolhaig yn 1336, a cheidw Llyfr Coch Hergest y storïau tua 1400. Argraffodd Robert Williams a G. Hartwell Jones y Gymraeg gyda chyfieithiad Saesneg yn 1892."),
+         "Ysgrifennwyd un copi gan Ieuan ysgolhaig yn 1336, a cheidw Llyfr Coch Hergest y storïau tua 1400. Cyhoeddwyd y testun Cymraeg a chyfieithiad Saesneg Robert Williams yn 1892 yn y gyfrol a gwblhawyd gan G. Hartwell Jones."),
     ],
     "text-ystorie.html": [
         ("Who wrote Ystorie Kymru?",

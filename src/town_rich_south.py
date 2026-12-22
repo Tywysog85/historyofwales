@@ -1054,7 +1054,7 @@ LONG["town-cardiff"] = dict(rich=True, en=[
     "|| Capital of Wales | 20 December 1955[[cite:g08-hansard-capital]]",
     "|| Senedd building | opened 1 March 2006[[cite:g08-senedd-siambr]]",
     "## The fort on the Taff",
-    "A series of Roman forts stood beside the Taff from the late 50s AD until the late fourth century. The last of them, built from the middle of the third century, had a stout wall with fourteen towers around some 3.4 hectares. Its walls were examined as they were rebuilt from 1889 onwards, and they still frame the castle today.[[cite:g08-coflein-cdfroman]]",
+    "A series of Roman forts stood beside the Taff from the late AD 50s until the late fourth century. The last of them, built from the middle of the third century, had a stout wall with fourteen towers around some 3.4 hectares. Its walls were examined as they were rebuilt from 1889 onwards, and they still frame the castle today.[[cite:g08-coflein-cdfroman]]",
     "## Ifor Bach and Owain",
     "William I founded the castle inside the walls of the Roman fort in about 1081, with a great mound and shell keep in its north-west corner. Gerald of Wales tells how Ifor Bach, a man short in stature but great in courage, scaled its high walls by night and carried off William, earl of Gloucester, with his countess and their son, until all that had been taken from him was given back. In June 1404 Owain Glyndŵr attacked the castles and towns of the Vale of Glamorgan, Cardiff Castle among them, and his army destroyed the town.[[cite:g08-coflein-cdfcastle,g08-gerald-cardiff,k5-ogs-1404,g08-visitcardiff]]",
     "## Coal metropolis",

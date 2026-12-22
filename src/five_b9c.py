@@ -374,7 +374,7 @@ _c("f9c-dwb-ifor", ("DWB", "Y Bywgraffiadur"), "Williams, Sir Ifor (1881–1965)
    "https://biography.wales/article/s2-WILL-IFO-1881")
 
 ADD["person:ifor-williams"] = dict(
-    en=["## The Welsh of Everyday Speech",
+    en=["## Everyday Cymraeg",
         "Behind those honours lay a love of Welsh that began not in old books but in the speech of his own people. At the National Eisteddfod at Caernarfon in 1906, the year he took his degree in Welsh, he won the prize for an essay on spoken Welsh, and for many years afterwards he lectured on it to Welsh societies. In 1907 he wrote notes on the place-names of his home district for Y Gwyliwr, the paper of Tre-garth and Bethesda, and long after, in 1949, the scholars I. A. Richards and O. G. S. Crawford asked him to write on the 118 names of Britain found in the Ravenna Cosmography.[[cite:f9c-dwb-ifor]]",
         "## The World of Dafydd ap Gwilym",
         "His work on Dafydd ap Gwilym led him on into the age of the great poets. In 1909 he wrote on the dates of Dafydd’s life, and his search for Dafydd’s kinsman and friend, Sir Rhys ap Gruffudd, brought him to Einion Offeiriad, the poet who sang Sir Rhys’s praise and wrote the first treatise on Welsh grammar and the art of verse. For his students he edited Cywyddau Iolo Goch ac Eraill in 1925, with Thomas Roberts and Henry Lewis, and he saw into print the poems of Dafydd Nanmor in 1923 and of Guto’r Glyn in 1939.[[cite:f9c-dwb-ifor]]",
