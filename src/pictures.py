@@ -533,6 +533,42 @@ EXTRA = {
     "Brecon Castle (geograph 4250259).jpg": ("Philip Pankhurst", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
            "Brecon Castle, raised by Bernard de Neufmarché after Bleddyn ap Maenarch, the last king of Brycheiniog, fell in 1093",
            "Castell Aberhonddu, a godwyd gan Bernard de Neufmarché wedi i Bleddyn ap Maenarch, brenin olaf Brycheiniog, syrthio yn 1093"),
+    # Archaeologia Cambrensis page of 22 Dec 2026 (src/lr_pembs_cliff_castles.py)
+    "Deer Park Iron Age Promontory Fort - geograph.org.uk - 7038088.jpg": ("Sandy Gerrard", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "The great bank of the Deer Park promontory fort at Marloes, cut across the headland from the land",
+           "Clawdd mawr caer bentir y Deer Park ym Marloes, wedi’i dorri ar draws y pentir oddi wrth y tir"),
+    # Archaeologia Cambrensis page of 22 Dec 2026 (src/lr_tomen_castle_radnor.py)
+    "Castell Crugerydd - geograph.org.uk - 3140009.jpg": ("Bill Nicholls", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "Crug Eryr, the castle mound on the summit of the pass over Radnor Forest, the ‘Tomen’ R. W. Banks described in 1875",
+           "Crug Eryr, tomen y castell ar ben y bwlch dros Fforest Clud, y ‘Domen’ a ddisgrifiodd R. W. Banks yn 1875"),
+    # Archaeologia Cambrensis page of 22 Dec 2026 (src/lr_hengwrt_library.py)
+    "Hengwrt Chaucer (f.2.r) title page.jpg": ("National Library of Wales", "CC0", "https://creativecommons.org/publicdomain/zero/1.0/",
+        "The first page of the Hengwrt Chaucer, the Canterbury Tales written in London about 1400, once in Robert Vaughan’s library at Hengwrt",
+        "Tudalen gyntaf Chaucer Hengwrt, y Canterbury Tales a ysgrifennwyd yn Llundain tua 1400, gynt yn llyfrgell Robert Vaughan yn Hengwrt"),
+    # Archaeologia Cambrensis page of 22 Dec 2026 (/mnt/project-files/arch-camb/day3/menvendanus-wire.txt)
+    "Carreg Qvenvendani Stone - geograph.org.uk - 4375572.jpg": ("Alan Richards", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "The Menvendanus stone standing in its field at Parcau, near Whitland: MENVENDANI FILI BARCUNI, the stone of a son and his father of sixth-century Dyfed",
+           "Carreg Menvendanus yn sefyll yn ei chae ym Mharciau, ger Hendy-gwyn: MENVENDANI FILI BARCUNI, carreg mab a’i dad o Ddyfed y chweched ganrif"),
+    # Archaeologia Cambrensis page of 22 Dec 2026 (/mnt/project-files/arch-camb/day3/rhosnesni-wire.txt)
+    "Bronze age palstave axe (FindID 491854).jpg": ("National Museums Liverpool, Vanessa Oakden (Portable Antiquities Scheme)", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "A Middle Bronze Age shield-pattern palstave found in Powys, of the Acton Park tradition, from the front, the side and the back",
+           "Palstaf patrwm tarian o Ganol Oes yr Efydd a gafwyd ym Mhowys, o draddodiad Acton Park, o’r blaen, o’r ochr ac o’r cefn"),
+    # Archaeologia Cambrensis page of 22 Dec 2026 (/mnt/project-files/arch-camb/day3/anglesey-urns-wire.txt)
+    "Bodowyr Burial Chamber 20171019 from northwest.jpg": ("Otter", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0",
+           "Bodowyr chambered tomb near Llangaffo, about seven hundred yards from the field at Cae Mickney where thirty-two Bronze Age burials were found in 1882",
+           "Beddrod siambr Bodowyr ger Llangaffo, tua saith can llath o’r cae yng Nghae Mickney lle cafwyd deuddeg ar hugain o gladdedigaethau o Oes yr Efydd yn 1882"),
+    # Archaeologia Cambrensis page of 22 Dec 2026 (src/lr_civil_war_north_wales.py)
+    "Conwy Castle (7989).jpg": ("Nilfanion", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0",
+           "Conwy Castle, held for the king by Sir John Owen of Clenennau until November 1646",
+           "Castell Conwy, a ddaliwyd dros y brenin gan Syr John Owen o Glenennau hyd Dachwedd 1646"),
+    # Archaeologia Cambrensis page of 22 Dec 2026 (src/lr_plague_haverfordwest.py)
+    "Haverford West castle, (with the Priory) Pembrokeshire Octr 1 1824.jpeg": ("William Woolnoth, after Henry Gastineau (National Library of Wales)", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
+           "Haverfordwest from the Cleddau in 1824: the ruined priory, the town on the hill and the castle keep",
+           "Hwlffordd o’r Cleddau yn 1824: y priordy adfeiliedig, y dref ar y bryn a gorthwr y castell"),
+    # Archaeologia Cambrensis page of 22 Dec 2026 (src/lr_first_welsh_charters.py)
+    "Flint - Flint Castle - 20220322133345.jpg": ("Gary Bealr", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0",
+           "Flint Castle beside the Dee estuary, where the four charters for Caernarfon, Conwy, Rhuddlan and Flint were given on 8 September 1284",
+           "Castell y Fflint ger aber Dyfrdwy, lle rhoddwyd y pedair siarter i Gaernarfon, Conwy, Rhuddlan a’r Fflint ar 8 Medi 1284"),
     # Archaeologia Cambrensis page of 22 Dec 2026: the Vaughans of Corsygedol (src/lr_vaughans_corsygedol.py)
     "Cors y Gedol 02360.jpg": ("Thomas Pennant’s Tour in Wales, National Library of Wales", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
            "Corsygedol in a watercolour from Thomas Pennant’s own copy of his Tour in Wales: the gatehouse and the hall of the Vaughans",

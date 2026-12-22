@@ -1,0 +1,30 @@
+"""Questions People Ask for the cantref of Cemais in Dyfed (the Cantrefi of Wales section, 22 Dec 2026), from the page's own text."""
+
+FAQ = {
+    "place-cantref-cemais-dyfed.html": [
+        ("Where was the cantref of Cemais in Dyfed?",
+         "Cemais was the northernmost of the seven cantrefi of Dyfed. It stretched along the coast of north Pembrokeshire from the river Teifi at St Dogmaels to the river Gwaun at Fishguard, and south across the Preseli range to the moors on its southern slopes. It held the only mountain country in Dyfed. It is not the Cemais of Anglesey, which shares its name.",
+         "Ble roedd cantref Cemais yn Nyfed?",
+         "Cemais oedd y mwyaf gogleddol o saith cantref Dyfed. Ymestynnai ar hyd arfordir gogledd Sir Benfro o afon Teifi yn Llandudoch hyd afon Gwaun yn Abergwaun, ac i’r de dros fynydd Preseli hyd at y rhosydd ar ei lethrau deheuol. Ynddo yr oedd yr unig dir mynyddig yn Nyfed. Nid Cemais Môn mohono, sy’n rhannu’r un enw."),
+        ("What were the commotes of Cemais?",
+         "Two, divided by the river Nyfer: Uwch Nyfer and Is Nyfer (J. E. Lloyd’s Uch Nyfer and Is Nyfer). Each commote had its own llys, the royal court where the lord received the renders of its people, but no record has come down to show where the two courts of Cemais stood.",
+         "Beth oedd cymydau Cemais?",
+         "Dau, a rennid gan afon Nyfer: Uwch Nyfer ac Is Nyfer (‘Uch Nyfer ac Is Nyfer’ J. E. Lloyd). Roedd gan bob cwmwd ei lys, lle derbyniai’r arglwydd renti ei bobl, ond ni ddaeth unrhyw gofnod i lawr i ddangos ble safai dau lys Cemais."),
+        ("What does the Mabinogion say about Preseli?",
+         "In the First Branch the nobles of Dyfed met Pwyll at Preseli to ask him for an heir, and a son was born to him at Narberth within the year. In Culhwch and Olwen the boar Twrch Trwyth went on to Preseli with Arthur’s men after him; the warriors ranged themselves along the Nyfer, and at Cwm Cerwyn the boar killed eight of Arthur’s champions, Gwydre son of Arthur among them.",
+         "Beth mae’r Mabinogion yn ei ddweud am Breseli?",
+         "Yn y Gainc Gyntaf cyfarfu gwŷrda Dyfed â Phwyll ym Mhreseli i ofyn iddo am etifedd, a ganed mab iddo yn Arberth o fewn y flwyddyn. Yn Culhwch ac Olwen aeth y Twrch Trwyth hyd Breseli a gwŷr Arthur ar ei ôl; safodd y rhyfelwyr ar hyd Nyfer, ac yng Nghwm Cerwyn lladdodd y baedd wyth o bencampwyr Arthur, Gwydre fab Arthur yn eu plith."),
+        ("Who was Saint Brynach of Nevern?",
+         "Brynach Wyddel, Brynach the Irishman, was the saint of Cemais. His Life, written probably in the twelfth century by a native of Cemais, tells that he went to Rome and Brittany, landed at Milford and settled at last at Nevern, where the lord Clechre gave him land. His church at Nevern was for centuries the most important in Cemais, and its great carved cross, more than twelve feet high, is known as Saint Brynach’s Cross.",
+         "Pwy oedd Sant Brynach o Nanhyfer?",
+         "Brynach Wyddel oedd sant Cemais. Mae ei Fuchedd, a ysgrifennwyd yn y ddeuddegfed ganrif, mae’n debyg, gan frodor o Gemais, yn adrodd iddo fynd i Rufain a Llydaw, glanio yn Aberdaugleddau ac ymgartrefu o’r diwedd yn Nanhyfer, lle rhoddodd yr arglwydd Clechre dir iddo. Am ganrifoedd ei eglwys yn Nanhyfer oedd y bwysicaf yng Nghemais, a gelwir ei chroes gerfiedig fawr, dros ddeuddeg troedfedd o uchder, yn Groes Brynach."),
+        ("Who held Nevern and Newport castles?",
+         "Robert fitz Martin held Cemais about 1115, with his stronghold at Nevern. The Lord Rhys took Nevern from his son-in-law William fitz Martin in 1191 and gave it to his son Gruffudd, and in 1195 Hywel Sais pulled down its defences. From 1195 William fitz Martin’s new borough of Newport was the seat of the lords of Cemais. Llywelyn the Great took Newport in 1215, and Llywelyn ap Gruffudd took it again in 1257.",
+         "Pwy a ddaliodd gestyll Nanhyfer a Threfdraeth?",
+         "Daliai Robert fab Martin Gemais tua 1115, a’i amddiffynfa yn Nanhyfer. Cipiodd yr Arglwydd Rhys Nanhyfer oddi ar ei fab-yng-nghyfraith William fab Martin yn 1191 a’i roi i’w fab Gruffudd, ac yn 1195 tynnodd Hywel Sais ei amddiffynfeydd i lawr. O 1195 ymlaen bwrdeistref newydd William fab Martin yn Nhrefdraeth oedd sedd arglwyddi Cemais. Cipiodd Llywelyn Fawr Drefdraeth yn 1215, a’i chipio eto a wnaeth Llywelyn ap Gruffudd yn 1257."),
+        ("What became of the cantref of Cemais?",
+         "It became the barony of Kemes, held by the fitz Martins and then the Audleys, until William Owen of Henllys won it back in 1543. After the Laws in Wales Acts of 1535 and 1542 it was the hundred of Kemes, one of the seven hundreds of Pembrokeshire. The barony lived on at Newport: in 1892 the burgesses still brought three names to the lord of Kemes, who chose the mayor.",
+         "Beth fu hanes cantref Cemais wedyn?",
+         "Daeth yn farwniaeth Cemais, a ddaliwyd gan deulu fab Martin ac yna gan deulu Audley, nes i William Owen o Henllys ei hennill yn ôl yn 1543. Wedi Deddfau Cyfreithiau yng Nghymru 1535 a 1542 daeth yn hwndrwd Cemais, un o saith hwndrwd Sir Benfro. Parhaodd y farwniaeth yn Nhrefdraeth: yn 1892 roedd y bwrdeisiaid yn dal i ddod â thri enw at arglwydd Cemais, a ddewisai’r maer."),
+    ],
+}

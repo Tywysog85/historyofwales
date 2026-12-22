@@ -2,6 +2,9 @@
 # (Welsh captions: tools/gallery_cy.json; left out: tools/gallery_skip.json).
 # id -> (Commons file name, author, licence, licence link, what it shows EN, CY, width, height)
 GALLERY = {
+ # Monuments of Wales, batch 6: pictures in the text (src/place_long_monuments_10.py), 22 December 2026
+ 'mon-bryn-derwydd': ('Stone Circle, Bryn Derwydd - geograph.org.uk - 5493778.jpg', 'Chris Andrews', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'Stones of the Bryn Derwydd circle in the pasture above Penmaenmawr', 'Meini cylch Bryn Derwydd yn y borfa uwchben Penmaen-mawr', 1600, 1200),
+ 'mon-llety-filiast': ('Llety\'r Filiast Dolmen - geograph.org.uk - 8210190.jpg', 'David Bremner', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'Llety’r Filiast on the Great Orme, its uprights still holding part of the capstone', 'Llety’r Filiast ar y Gogarth, ei feini unionsyth yn dal rhan o’r maen capan o hyd', 1024, 768),
  # Nant-y-moch, pictures in the text (src/place_pics_fb22.py), 22 December 2026
  'nym-pumlumon': ('Pumlumon Fawr.jpg', 'Richard Webb', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The northern slopes of Pen Pumlumon Fawr, the high moorland that rises above Nant-y-moch', 'Llethrau gogleddol Pen Pumlumon Fawr, y rhostir uchel sy’n codi uwchben Nant-y-moch', 640, 386),
  'nym-hyddgen': ('Hyddgen.jpg', 'Lyn Léwis Dafis', 'CC BY 2.5', 'https://creativecommons.org/licenses/by/2.5', 'The memorial to Owain Glyndŵr’s victory at Mynydd Hyddgen in 1401, by the Nant-y-moch dam on Pumlumon', 'Y gofeb i fuddugoliaeth Owain Glyndŵr ar Fynydd Hyddgen yn 1401, wrth argae Nant-y-moch ar Bumlumon', 2048, 1536),

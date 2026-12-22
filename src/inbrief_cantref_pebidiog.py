@@ -1,0 +1,8 @@
+"""In Brief for the cantref of Pebidiog (the Cantrefi of Wales section, 22 Dec 2026), from the page's own text."""
+
+BRIEF = {
+    "place-cantref-pebidiog.html": dict(
+        en='Pebidiog, called Dewisland by the English, was the westernmost of the seven cantrefi of Dyfed, the land west of the river Gwaun to St Davids Head, with the two commotes of Pencaer and Mynyw. At Mynyw stood the mother church of all the churches of Dewi, with St Non’s Chapel by the sea and the cathedral and Henry Gower’s palace in Glyn Rhosyn; the bishops of St Davids were lords of the whole cantref, Twrch Trwyth landed at Porth Clais in Culhwch and Olwen, and Gerald of Wales fought from 1198 to 1203 to make St Davids the archbishopric of Wales. The Act of 1535 made it the hundred of Dewisland in Pembrokeshire, and in 1797 the French landed at Carreg Wastad on Pencaer, where Jemima Nicholas rounded up twelve of them with a pitchfork.',
+        cy='Pebidiog, a elwid Dewisland gan y Saeson, oedd y mwyaf gorllewinol o saith cantref Dyfed, y wlad i’r gorllewin o afon Gwaun hyd Ben Dewi, gyda dau gwmwd, Pencaer a Mynyw. Ym Mynyw safai mam-eglwys holl eglwysi Dewi, gyda Chapel Non ar lan y môr a’r eglwys gadeiriol a phlas Henry Gower yng Nglyn Rhosyn; esgobion Tyddewi oedd arglwyddi’r cantref cyfan, glaniodd y Twrch Trwyth ym Mhorth Clais yn Culhwch ac Olwen, ac ymladdodd Gerallt Gymro o 1198 hyd 1203 i wneud Tyddewi’n archesgobaeth Cymru. Gwnaeth Deddf 1535 ef yn hwndrwd Pebidiog yn Sir Benfro, ac yn 1797 glaniodd y Ffrancod yng Ngharreg Wastad ar Bencaer, lle corlannodd Jemima Nicholas ddeuddeg ohonynt â phicfforch.',
+        about=dict(jobTitle=None, events=[], alternateName=None, homeLocation=None)),
+}

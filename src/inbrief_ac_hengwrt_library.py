@@ -1,0 +1,9 @@
+# -*- coding: utf-8 -*-
+"""In Brief summary, Archaeologia Cambrensis long read of 22 December 2026: the Hengwrt library (src/lr_hengwrt_library.py)."""
+
+BRIEF = {
+    'story-hengwrt-library.html': dict(
+        en='The Hengwrt manuscripts are the greatest library of old Welsh books ever gathered by one man, Robert Vaughan (about 1592–1667), at Hengwrt in Llanelltyd, near Dolgellau. They include the Black Book of Carmarthen, the Book of Taliesin, the White Book of Rhydderch, many copies of the laws of Hywel Dda and the Hengwrt Chaucer. William Maurice of Llansilin listed them in 1658. In 1859 they passed by will to W. W. E. Wynne of Peniarth, who printed their catalogue in Archaeologia Cambrensis in 1869–71. Sir John Williams bought the right to them, and in 1909 they came to the National Library of Wales in Aberystwyth.',
+        cy='Llawysgrifau Hengwrt yw’r llyfrgell fwyaf o hen lyfrau Cymraeg a gasglwyd erioed gan un dyn, Robert Vaughan (tua 1592–1667), yn Hengwrt, Llanelltyd, ger Dolgellau. Yn eu plith mae Llyfr Du Caerfyrddin, Llyfr Taliesin, Llyfr Gwyn Rhydderch, llawer copi o gyfreithiau Hywel Dda a Chaucer Hengwrt. Rhestrodd William Maurice o Lansilin hwy yn 1658. Yn 1859 aethant trwy ewyllys i W. W. E. Wynne o Beniarth, a argraffodd eu catalog yn Archaeologia Cambrensis yn 1869–71. Prynodd Syr John Williams yr hawl iddynt, ac yn 1909 daethant i Lyfrgell Genedlaethol Cymru yn Aberystwyth.',
+        about=dict(jobTitle=None, events=[('William Maurice catalogues the Hengwrt manuscripts', '1658', 'Hengwrt, Llanelltyd'), ('The Hengwrt library passes to W. W. E. Wynne of Peniarth', '1859', 'Peniarth, Llanegryn'), ('The Peniarth manuscripts come to the National Library of Wales', '1909', 'Aberystwyth')], alternateName=['Llyfrgell Hengwrt', 'Hengwrt–Peniarth manuscripts'], homeLocation=None)),
+}

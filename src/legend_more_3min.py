@@ -92,7 +92,7 @@ ADD["dwynwen"] = dict(en=[
     "## Sir Dafydd Trefor’s poem",
     "In the late fifteenth century Sir Dafydd Trefor wrote a cywydd to ‘the holy maid of Brycheiniog’. He describes her church, her image and the wonders at her wells, and the young men and maidens and the sick who came in great numbers, bearing candles and offerings. By the time of Henry VIII, Llanddwyn was one of the richest prebends in Wales.[[cite:lg3-lbs-dwynwen]]",
     "## Her cave in Glamorgan",
-    "Dwynwen was honoured in the south too. In the Tresilian dingle, between Llanilltud Fawr and Sain Dunwyd, a great sea cave bears her name, where people once threw a pebble over its natural arch, her Bow of Destiny, to learn when they would marry. In 1903 a cross some fourteen feet high was raised on Llanddwyn in her memory.[[cite:lg3-lbs-dwynwen]]",
+    "Dwynwen was honoured in the south too. In the Tresilian dingle, between Llantwit Major and St Donats, a great sea cave bears her name, where people once threw a pebble over its natural arch, her Bow of Destiny, to learn when they would marry. In 1903 a cross some fourteen feet high was raised on Llanddwyn in her memory.[[cite:lg3-lbs-dwynwen]]",
 ], cy=[
     "## Dwyn Wen",
     "Yn y rhestr hynaf o blant Brychan, y Cognatio, ei henw yw Dwyn, fel y mae o hyd yn Llanddwyn a Phorthddwyn, ei heglwys a’i phorthladd. Dwynwen yw Dwyn Wen, ‘y fendigaid Dwyn’. Yn Lladin Donwenna oedd hi, a bu ffenestr yng nghôr Eglwys Gadeiriol Bangor unwaith yn ei dangos dan yr enw hwnnw.[[cite:lg3-lbs-dwynwen]]",

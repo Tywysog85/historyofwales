@@ -284,7 +284,7 @@ FAQ = {
         ("What was the battle of Meigen?",
          "Cadwallon made an alliance with Penda of Mercia, and in AD 633, at the battle of Hatfield Chase, which Welsh tradition calls Meigen, they defeated and killed Edwin. Cadwallon then slew Osric of Deira and Eanfrith of Bernicia, and for a year all Northumbria lay at his feet.",
          "Beth oedd brwydr Meigen?",
-         "Gwnaeth Cadwallon gynghrair â Phenda o Fersia, ac yn 633 OC, ym mrwydr Hatfield Chase, a elwir ym Meigen yn nhraddodiad Cymru, trechwyd a lladdwyd Edwin ganddynt. Lladdodd Cadwallon wedyn Osric o Deira ac Eanfrith o Bernicia, ac am flwyddyn bu Northumbria gyfan wrth ei draed."),
+         "Gwnaeth Cadwallon gynghrair â Phenda o Fersia, ac yn 633 OC, ym mrwydr Hatfield Chase, sef brwydr Meigen yn nhraddodiad Cymru, trechwyd a lladdwyd Edwin ganddynt. Lladdodd Cadwallon wedyn Osric o Deira ac Eanfrith o Bernicia, ac am flwyddyn bu Northumbria gyfan wrth ei draed."),
         ("How did Cadwallon die?",
          "In AD 634 Oswald of Bernicia, Eanfrith’s brother, came by a night march and fell on Cadwallon’s camp at dawn. Cadwallon fell in battle at Heavenfield near Hexham, by a stream the English called Denis’s brook; the Cymry called the place Cantscaul.",
          "Sut y bu farw Cadwallon?",
