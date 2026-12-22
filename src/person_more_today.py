@@ -786,14 +786,14 @@ ADD["charlotte-church"] = dict(en=[
     "## Howell’s",
     "Howell’s School in Llandaff, where she was a pupil until she left at sixteen, bears the name of Thomas Howell (about 1480–1537), a cloth merchant and London draper who traded from Bristol and Seville, and whose ledger of 1522–28 still survives. Among its old girls is the painter Joan Baker, who won a scholarship to Cardiff School of Art at sixteen and became the first woman to run a major art department in Wales.[[cite:g68-bbc-cchu-gcse,fin1-brs-howell,fin1-grd-joanbaker]]",
     "## The Royal Albert Hall",
-    "After she sang Pie Jesu on television in 1997, Charlotte was soon singing at the Royal Albert Hall. Queen Victoria had opened the hall on 29 March 1871, having laid its foundation stone in 1867 and named it after Prince Albert; it grew out of the Great Exhibition of 1851, and today it stages almost four hundred events a year in its main hall.[[cite:g68-bbcw-cchu-bio,fin1-lords-rah]]",
+    "The Royal Albert Hall was a great stage for a girl of eleven. Queen Victoria had opened the hall on 29 March 1871, having laid its foundation stone in 1867 and named it after Prince Albert; it grew out of the Great Exhibition of 1851, and today it stages almost four hundred events a year in its main hall.[[cite:g68-bbcw-cchu-bio,fin1-lords-rah]]",
 ], cy=[
     "## Llandaf",
     "Saif eglwys gadeiriol Llandaf ar safle eglwys fynachaidd sy’n hŷn na’r Normaniaid. Dechreuodd yr Esgob Urban ei hailgodi ar raddfa fwy yn 1120; mae’r gangell, corff yr eglwys a’r ffrynt gorllewinol o’r drydedd ganrif ar ddeg, a Thŵr Jasper o ddiwedd y bymthegfed. Gwnaeth Storm Fawr 1703 lawer o niwed a syrthiodd y to yn 1723. Ym mis Ionawr 1941 ffrwydrodd ffrwydryn tir ychydig y tu allan i’r ffrynt deheuol, ac adferwyd yr eglwys gadeiriol gan Syr Charles Nicholson a George Pace erbyn 1960.[[cite:g04-cadw-llandaf,lp-llandaf-coflein]]",
     "## Ysgol Howell",
     "Mae Ysgol Howell’s yn Llandaf, lle bu’n ddisgybl nes iddi adael yn un ar bymtheg, yn dwyn enw Thomas Howell (tua 1480–1537), masnachwr brethyn a dilledydd o Lundain a fasnachai o Fryste a Sevilla, ac y mae ei gyfriflyfr o 1522–28 yn dal i oroesi. Ymhlith ei chyn-ddisgyblion mae’r arlunydd Joan Baker, a enillodd ysgoloriaeth i Ysgol Gelf Caerdydd yn un ar bymtheg ac a ddaeth y fenyw gyntaf i redeg adran gelf fawr yng Nghymru.[[cite:g68-bbc-cchu-gcse,fin1-brs-howell,fin1-grd-joanbaker]]",
     "## Neuadd Frenhinol Albert",
-    "Ar ôl iddi ganu Pie Jesu ar y teledu yn 1997, roedd Charlotte yn canu yn Neuadd Albert Frenhinol cyn hir. Roedd y Frenhines Victoria wedi agor y neuadd ar 29 Mawrth 1871, wedi gosod ei charreg sylfaen yn 1867 a’i henwi ar ôl y Tywysog Albert; tyfodd o’r Arddangosfa Fawr yn 1851, a heddiw mae’n llwyfannu bron i bedwar cant o ddigwyddiadau’r flwyddyn yn ei phrif neuadd.[[cite:g68-bbcw-cchu-bio,fin1-lords-rah]]",
+    "Roedd Neuadd Albert Frenhinol yn llwyfan mawr i ferch un ar ddeg oed. Roedd y Frenhines Victoria wedi agor y neuadd ar 29 Mawrth 1871, wedi gosod ei charreg sylfaen yn 1867 a’i henwi ar ôl y Tywysog Albert; tyfodd o’r Arddangosfa Fawr yn 1851, a heddiw mae’n llwyfannu bron i bedwar cant o ddigwyddiadau’r flwyddyn yn ei phrif neuadd.[[cite:g68-bbcw-cchu-bio,fin1-lords-rah]]",
 ])
 
 # ---- Lauren Price
