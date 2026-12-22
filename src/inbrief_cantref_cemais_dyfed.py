@@ -1,0 +1,8 @@
+"""In Brief for the cantref of Cemais in Dyfed (the Cantrefi of Wales section, 22 Dec 2026), from the page's own text."""
+
+BRIEF = {
+    "place-cantref-cemais-dyfed.html": dict(
+        en='Cemais was the northernmost of the seven cantrefi of Dyfed, running along the coast of north Pembrokeshire from the Teifi to the Gwaun and south over the Preseli hills, with the two commotes of Uwch Nyfer and Is Nyfer on either side of the river Nyfer. It held the only mountains in Dyfed, source of the bluestones of Stonehenge, the tomb of Pentre Ifan, Saint Brynach’s church and great carved cross at Nevern, and the abbey of St Dogmaels, founded about 1120; in the Mabinogion the nobles of Pwyll met at Preseli and Twrch Trwyth killed eight of Arthur’s men there. Robert fitz Martin held it about 1115, the Lord Rhys took Nevern castle in 1191, and from 1195 Newport was the seat of the barony of Kemes, which became a hundred of Pembrokeshire.',
+        cy='Cemais oedd y mwyaf gogleddol o saith cantref Dyfed, yn rhedeg ar hyd arfordir gogledd Sir Benfro o Deifi hyd Waun ac i’r de dros fryniau Preseli, gyda dau gwmwd, Uwch Nyfer ac Is Nyfer, o boptu afon Nyfer. Ynddo yr oedd yr unig fynyddoedd yn Nyfed, ffynhonnell cerrig gleision Côr y Cewri, siambr gladdu Pentre Ifan, eglwys Sant Brynach a’i groes gerfiedig fawr yn Nanhyfer, ac abaty Llandudoch, a sefydlwyd tua 1120; yn y Mabinogion cyfarfu gwŷrda Pwyll ym Mhreseli, ac yno y lladdodd y Twrch Trwyth wyth o wŷr Arthur. Daliai Robert fab Martin ef tua 1115, cipiodd yr Arglwydd Rhys gastell Nanhyfer yn 1191, ac o 1195 ymlaen Trefdraeth oedd sedd barwniaeth Cemais, a ddaeth yn hwndrwd yn Sir Benfro.',
+        about=dict(jobTitle=None, events=[], alternateName=None, homeLocation=None)),
+}
