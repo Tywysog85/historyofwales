@@ -1,0 +1,17 @@
+# -*- coding: utf-8 -*-
+"""In Brief summary, Archaeologia Cambrensis day pages (23 December 2026): The Bulkeley Papers of Baron Hill
+(src/lr_bulkeley_papers.py), in English and Cymraeg."""
+
+BRIEF = {
+    'story-bulkeley-papers-baron-hill.html': dict(
+        en='In 1851 Archaeologia Cambrensis printed nine papers from Baron Hill, the house above Beaumaris built in 1618 by Sir Richard Bulkeley, the seat of one of the most powerful families in north Wales. They run from 1681 to about 1712. William Lloyd, Bishop of St Asaph and grandson of an Anglesey poet, wrote in 1681 about a chaplain; in 1682 Sir Leoline Jenkins of Llantrisant, Secretary of State, sent Charles II’s words that the family ‘hath deserv’d well of the Crowne’. A deed of 1697 sold the rectory of Penmon for £260. In 1707 the surveyor general Travers reported on the Menai ferries of Moel-y-don, Tal-y-foel and Abermenai, where a widow of eighty-two swore that Tal-y-foel had carried every kind of carriage ‘time out of mind’; he advised a lease of thirty-one years and a fine of £50. The gentlemen of Anglesey and the burgesses of Beaumaris addressed Queen Anne on Blenheim and on the peace, and in 1710 the burgesses thanked their member for guarding their ancient charter. A letter from Llanidan of 12 December 1710 tells of a French privateer in Holyhead Bay, 150 men brought ashore, and a storm that sank the Moel-y-don ferry boat with fifteen men and ten horses. The servants’ list of 1706 names a harper, John Rowlands, and gives every wage, from Mr Cadwaladr Williams’s £20 a year to 11s for the poultry maid’s half-year.',
+        cy='Yn 1851 argraffodd Archaeologia Cambrensis naw papur o Baron Hill, y tŷ uwchben Biwmares a godwyd yn 1618 gan Syr Richard Bulkeley, cartref un o deuluoedd grymusaf gogledd Cymru. Rhedant o 1681 hyd tua 1712. Ysgrifennodd William Lloyd, Esgob Llanelwy ac ŵyr i un o feirdd Môn, yn 1681 am gaplan; yn 1682 anfonodd Syr Leoline Jenkins o Lantrisant, yr Ysgrifennydd Gwladol, eiriau Siarl II fod y teulu wedi haeddu’n dda gan y Goron. Gwerthodd gweithred o 1697 reithoriaeth Penmon am £260. Yn 1707 adroddodd y syrfëwr cyffredinol Travers ar fferïau’r Fenai, Moel-y-don, Tal-y-foel ac Abermenai, lle tyngodd gweddw ddwy a phedwar ugain oed fod Tal-y-foel wedi cludo pob math o gerbyd er cyn cof; cynghorodd les am un mlynedd ar ddeg ar hugain a dirwy o £50. Anerchodd boneddigion Môn a bwrdeisiaid Biwmares y Frenhines Anne ar Blenheim ac ar yr heddwch, ac yn 1710 diolchodd y bwrdeisiaid i’w haelod am warchod eu siarter hynafol. Mae llythyr o Lanidan, 12 Rhagfyr 1710, yn sôn am long herw Ffrengig ym Mae Caergybi, 150 o ddynion a ddygwyd i’r lan, a storm a suddodd gwch fferi Moel-y-don a phymtheg dyn a deg ceffyl ynddo. Mae rhestr gweision 1706 yn enwi telynor, John Rowlands, ac yn rhoi pob cyflog, o £20 y flwyddyn i Mr Cadwaladr Williams hyd 11s am hanner blwyddyn y forwyn ddofednod.',
+        about=dict(jobTitle=None, events=[
+            ('Baron Hill built by Sir Richard Bulkeley', '1618', 'Beaumaris, Anglesey'),
+            ('Report of the surveyor general on the Menai ferries', '1707-06-28', 'Menai Strait, Anglesey'),
+            ('A French privateer wrecked in Holyhead Bay', '1710-12', 'Holyhead, Anglesey'),
+            ('The Bulkeley Manuscripts printed in Archaeologia Cambrensis', '1851', 'Wales')],
+            alternateName=['Papurau Bulkeley, Baron Hill', 'Bulkeley Manuscripts', 'Anglesey life around 1700'],
+            homeLocation=None),
+    ),
+}

@@ -1,7 +1,19 @@
 {
  "title": [
-  "The song thrush, the whole poem",
-  "Ceiliog Bronfraith, y gerdd gyfan"
+  "The song thrush, an extract from the longer cywydd",
+  "Ceiliog Bronfraith, darn o’r cywydd hwy"
+ ],
+ "heading": [
+  "The text of the extract",
+  "Testun y darn"
+ ],
+ "button": [
+  "Read the extract",
+  "Darllen y darn"
+ ],
+ "key": [
+  "The extract: the original, then my English translation",
+  "Y darn: y gwreiddiol, yna fy nghyfieithiad Saesneg"
  ],
  "where": [
   "Welsh text: Y Cywyddwyr, ed. John Eilian (Llyfrau’r Ford Gron), as given on Welsh Wikisource. Welsh edition: Gwaith Gruffudd Hiraethog, ed. D. J. Bowen (University of Wales Press, 1990). English translation my own",
