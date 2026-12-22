@@ -157,6 +157,7 @@ def grow(short):
     import person_pics_fb19 as _ppf; _ppf.place(LONG)  # pictures in the text, Facebook pages (19 Dec 2026): Desmond Llewelyn, John Dee
     import person_pics_ct19 as _ppc; _ppc.place(LONG)  # pictures in the text, Cybi and Tudno (19 Dec 2026)
     import person_pics_n03 as _pp3; _pp3.place(LONG)  # pictures in the text, night 3 (21 Dec 2026): 15 more people
+    import person_pics_fb22 as _ppf22; _ppf22.place(LONG)  # pictures in the text, Richey Edwards (22 Dec 2026)
     for _u in _pps.UNTIED:  # a picture whose caption ties to nothing in the story: give it an AT phrase (Ifan, 15 Dec 2026)
         print(f"WARNING {_u[0]}: '{_u[1]}' picture not tied to the text, add an AT phrase: {_u[2][:80]}")
 

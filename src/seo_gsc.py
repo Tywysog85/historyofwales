@@ -2100,3 +2100,11 @@ TCSW2 = {"library-iolo-poems-1794-part-6.html": "O ‘Institutional Triades’ h
         "story-unconquered.html": "Y wlad na ellid ei choncro: Cymru, y Llychlynwyr a’r Normaniaid"}
 assert all(len(v) <= 65 for v in list(TSW2.values()) + list(TCSW2.values()))
 T.update(TSW2); TC.update(TCSW2)
+
+# 22 Dec (Ifan's Facebook picks from the on-this-day list)
+T52S = {"person-richey-edwards.html": "Richey Edwards: Blackwood’s Poet of the Manic Street Preachers",
+        "place-nant-y-moch.html": "Nant-y-moch: Hyddgen, the Rheidol Railway and the Pumlumon Dam"}
+TC52S = {"person-richey-edwards.html": "Richey Edwards: bardd y Manic Street Preachers o’r Coed-duon",
+         "place-nant-y-moch.html": "Nant-y-moch: Hyddgen, Rheilffordd Rheidol ac argae Pumlumon"}
+assert all(len(v) <= 65 for v in list(T52S.values()) + list(TC52S.values()))
+T.update(T52S); TC.update(TC52S)

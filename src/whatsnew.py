@@ -9,6 +9,7 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ('2026-12-22', 'Richey Edwards: the Page Has Grown', 'Richey Edwards: Mae’r Dudalen wedi Tyfu', 'The page on Richey Edwards of Blackwood, born on 22 December 1967, has grown into a full story: Oakdale and Swansea, Motown Junk and Generation Terrorists, The Holy Bible made in Cardiff, the last day of 1 February 1995 and the lyrics his friends set to music in 2009.', 'Mae’r dudalen am Richey Edwards o’r Coed-duon, a aned ar 22 Rhagfyr 1967, wedi tyfu’n stori lawn: Oakdale ac Abertawe, Motown Junk a Generation Terrorists, The Holy Bible a wnaed yng Nghaerdydd, diwrnod olaf 1 Chwefror 1995 a’r geiriau a roddodd ei ffrindiau ar gân yn 2009.', 'person-richey-edwards.html'),
     ("2026-12-22", 'Seventeen More Old Welsh Texts Told in Full', 'Dau ar Bymtheg yn Rhagor o Hen Destunau Cymraeg yn Llawn',
      'Seventeen more old Welsh texts now have their full story: Llywelyn the Great’s letter of 1230, Saint Collen and Gwyn ap Nudd, the Stanzas of the Graves, Myrddin Wyllt, the oldest animals, Trystan, Cynddylan’s elegy, the Welsh Charlemagne and more.',
      'Mae gan ddau ar bymtheg yn rhagor o hen destunau Cymraeg eu stori lawn: llythyr Llywelyn Fawr yn 1230, Sant Collen a Gwyn ap Nudd, Englynion y Beddau, Myrddin Wyllt, yr anifeiliaid hynaf, Trystan, marwnad Cynddylan, Siarlymaen Cymraeg a mwy.',
