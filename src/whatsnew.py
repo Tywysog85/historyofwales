@@ -41,7 +41,6 @@ NEWS = [
      "The earthworks that close the hills of Ceri from one steep valley to the next: Wanten Dyke, traced in 1901 with the farmers of Kerry, and the Short Ditches across the Kerry Ridgeway, the Upper one now dated by Cadw to the early medieval centuries.",
      "Y gwrthgloddiau sy’n cau bryniau Ceri o un cwm serth i’r llall: Clawdd Wanten, a ddilynwyd yn 1901 gyda ffermwyr Ceri, a’r Ffosydd Byr ar draws Cefnffordd Ceri, a’r Uchaf ohonynt wedi ei dyddio bellach gan Cadw i’r canrifoedd canoloesol cynnar.",
      "story-kerry-hill-dykes.html"),
-    ("2026-12-23", "Ednowain Bendew and the Houses of Tegeingl", "Ednywain Bendew a Thai Tegeingl",
     ("2026-12-22", "Henblas and the Standing Stones of North Anglesey", "Henblas a Meini Hirion Gogledd Môn",
      "More Monuments of Wales: the great stones of the Henblas burial chamber above the Cefni and the Malltraeth standing stone, the Llanfechell triangle with Bodewryd, Werthyr and Pen-yr-Orsedd, and the standing stones of the Alaw valley, Tregwehelydd, Glan Alaw and Capel Soar.",
      "Rhagor o Henebion Cymru: meini mawr siambr gladdu Henblas uwchben afon Cefni a maen hir Malltraeth, triongl Llanfechell gyda Bodewryd, Werthyr a Phen-yr-Orsedd, a meini hirion dyffryn Alaw, Tregwehelydd, Glan Alaw a Chapel Soar.",
