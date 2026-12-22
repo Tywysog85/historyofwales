@@ -1228,7 +1228,7 @@ ADD["person:richard-amerike"] = dict(
         "## Oaks of the Wye",
         "Richard gave more than money. Because no good timber was close at hand, oaks from his family’s estate were floated "
         "down the Wye from Ross to Chepstow, across the Severn and up the Avon to the Bristol dockyard, to build the "
-        "Matthew.[[cite:g26-bbc-macdonald]] He held land in Wales, served twice as sheriff of Bristol and twice as the king’s "
+        "Matthew.[[cite:g26-bbc-macdonald]] He held land in Wales, served twice as sheriff of Bristol and as the king’s "
         "customs officer, and the Bristol historians Hudd and Broome both name him as a chief backer of the voyage, giving the "
         "largest share of the money.[[cite:g68-beacon-amerike]]",
         "## The Map of 1507",
@@ -1265,7 +1265,7 @@ ADD["person:richard-amerike"] = dict(
         "## Derw Gwy",
         "Rhoddodd Richard fwy nag arian. Gan nad oedd coed da wrth law, arnofiwyd derw o ystad ei deulu i lawr afon Gwy o Ross "
         "i Gas-gwent, ar draws Hafren ac i fyny’r Afon i iard longau Bryste, i adeiladu’r Matthew.[[cite:g26-bbc-macdonald]] "
-        "Daliai dir yng Nghymru, bu’n siryf Bryste ddwywaith ac yn swyddog tollau’r brenin ddwywaith, ac mae haneswyr Bryste "
+        "Daliai dir yng Nghymru, bu’n siryf Bryste ddwywaith ac yn swyddog tollau’r brenin, ac mae haneswyr Bryste "
         "Hudd a Broome ill dau’n ei enwi’n un o brif gefnogwyr y fordaith, a roddodd y gyfran fwyaf o’r arian.[[cite:g68-beacon-amerike]]",
         "## Map 1507",
         "Mae’r enw ei hun yn ymddangos gyntaf ar fap yn 1507, ar fap y byd Waldseemüller; nid oes map cynharach yn ei ddangos, "

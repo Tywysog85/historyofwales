@@ -10,7 +10,6 @@ texts/asswynaf
 texts/awdl-cymryd-crefydd
 texts/baglawg-byddin
 texts/bendith-y-wenwas
-texts/benfras
 texts/benfras-cynnydd-llywelyn
 texts/benfras-englynion-angau
 texts/benfras-gwr-a-wnaeth
@@ -36,7 +35,6 @@ texts/bleddyn-owain-ap-gruffudd
 texts/bleddyn-owain-goch
 texts/bleddyn-rhys-ap-maredudd
 texts/bleddyn-tri-meib-gruffudd
-texts/bonedd
 texts/breiniau-gwyr-powys
 texts/brenhin-guirthvin
 texts/breuddwyd-gwalchmai
@@ -49,7 +47,6 @@ texts/calan-gaeaf
 texts/calchfynydd
 texts/canu-dewi
 texts/canu-gwallawg
-texts/canu-llywelyn
 texts/canu-tysilio
 texts/canu-y-byd-bychan
 texts/canu-y-byd-mawr
@@ -57,8 +54,6 @@ texts/canu-y-cwrw
 texts/canu-y-gwynt
 texts/canu-y-medd
 texts/canu-y-meirch
-texts/cattwg
-texts/ceiliog-bronfraith
 texts/cein-gyfeddwch
 texts/claddu-ithel
 texts/clywaid
@@ -135,10 +130,8 @@ texts/glaswawd-taliesin
 texts/glasynys
 texts/gnawd-gwynt
 texts/gogoneddog-arglwydd
-texts/gorhoffedd-hywel
 texts/gosymddaith-llefoed
 texts/graves
-texts/greal
 texts/gruffudd-ap-gwrgenau-englynion
 texts/gruffudd-ap-gwrgenau-gruffudd-ap-cynan
 texts/gwalchmai-arwyrain-madog
@@ -161,10 +154,8 @@ texts/gwledig-ar-bennic
 texts/gwynfardd-rhys
 texts/gyc-moli-duw
 texts/gyc-yn-enw-domini
-texts/harleian
 texts/hen-gyfreithiau
 texts/hirlas
-texts/horses
 texts/hywel-asswynaf
 texts/hywel-caraf-amser-haf
 texts/hywel-caraf-gaer-falch
@@ -197,10 +188,8 @@ texts/marwnad-dafydd
 texts/marwnad-ercwlf
 texts/marwnad-llywelyn
 texts/marwnad-madawg
-texts/marwnad-madog
 texts/marwnad-y-milfeib
 texts/marwysgafn-cynddelw
-texts/marwysgafn-meilyr
 texts/meigant
 texts/meilir-awdl-i-dduw
 texts/meilir-awdl-weddi
@@ -211,13 +200,11 @@ texts/meilir-oedaf-oed
 texts/meilir-reen-riedauc
 texts/meilyr-gruffudd
 texts/meilyr-mynydd-carn
-texts/melwas
 texts/mochdaw-byd
 texts/moli-duw
 texts/mor-yw-gwael-gweled
 texts/nac-im-adneirun
 texts/owain-cyfeiliog-cylch
-texts/owain-goch
 texts/pb-maredudd-aestromrut
 texts/pb-maredudd-fragment
 texts/pb-maredudd-gwalch
@@ -245,7 +232,6 @@ texts/phylip-llanbadarn
 texts/phylip-marwnad-rhys-ieuanc
 texts/phylip-rhys-gryg
 texts/plaau-yr-aifft
-texts/prester
 texts/prydydd-moch-arwyrain-rhodri
 texts/prydydd-moch-arwyrain-rhodri-2
 texts/prydydd-moch-awdl-rhodri
@@ -290,16 +276,12 @@ texts/red-tri-dyn
 texts/rhagoriaeth-gwallawg
 texts/rhydyrchafwy-duw
 texts/romani-kar
-texts/saints-descent
 texts/seisyll-arglwydd-rhys
 texts/seisyll-marwnad-iorwerth
 texts/seisyll-marwnad-owain
 texts/sion-eos
 texts/sion-y-glyn
-texts/teilo
 texts/tra-vom-kyd-keredd
-texts/troell-y-gwir
-texts/tysilio
 texts/vita-brynach
 texts/vita-cadoci
 texts/vita-carannog

@@ -551,11 +551,10 @@ ADD["person:robert-recorde"] = dict(
     en=[
         "## A Boy of Tenby",
         "Recorde’s story begins by the walls of a busy Pembrokeshire port. His family seems to have lived in the Maudlins, "
-        "an old medieval house for the sick that stood just outside the town walls of Tenby, and his mother, Rose, was a "
-        "daughter of Thomas Jones of Machynlleth.[[cite:lka-dwb-recorde]] His grandfather had founded a merchant business in the town, and so the boy "
+        "an old medieval house for the sick that stood just outside the town walls of Tenby.[[cite:lka-dwb-recorde]] So the merchant’s son "
         "grew up among the weights, measures and money that his books would one day teach the world to reckon.",
         "!! buil-tenby",
-        "## A Teacher for Everyone",
+        "## How He Taught",
         "What made Recorde great was not only what he knew but how he taught it. He wrote every one of his books in English, "
         "in clear and simple words, so that his learning would be open to everyone and not only to the few who could read "
         "Latin or Greek. He planned them as one complete course, to be read in order, and in his pages ideas grow step by "
@@ -644,11 +643,10 @@ ADD["person:robert-recorde"] = dict(
     cy=[
         "## Bachgen o Ddinbych-y-pysgod",
         "Mae hanes Recorde yn dechrau wrth furiau porthladd prysur yn sir Benfro. Roedd ei deulu, mae’n debyg, yn byw yn y "
-        "Maudlins, hen dŷ canoloesol i’r cleifion a safai ychydig y tu allan i furiau tref Dinbych-y-pysgod, ac roedd ei fam, "
-        "Rose, yn ferch i Thomas Jones o Fachynlleth.[[cite:lka-dwb-recorde]] Roedd ei daid wedi sefydlu busnes masnach yn y dref, "
-        "ac felly tyfodd y bachgen ymhlith y pwysau, y mesurau a’r arian y byddai ei lyfrau un dydd yn dysgu’r byd i’w cyfrif.",
+        "Maudlins, hen dŷ canoloesol i’r cleifion a safai ychydig y tu allan i furiau tref Dinbych-y-pysgod.[[cite:lka-dwb-recorde]] Felly tyfodd mab y masnachwr "
+        "ymhlith y pwysau, y mesurau a’r arian y byddai ei lyfrau un dydd yn dysgu’r byd i’w cyfrif.",
         "!! buil-tenby",
-        "## Athro i Bawb",
+        "## Sut y Dysgai",
         "Yr hyn a wnaeth Recorde yn fawr oedd nid yn unig yr hyn a wyddai ond y ffordd y dysgai. Ysgrifennodd bob un o’i lyfrau "
         "yn Saesneg, mewn geiriau clir a syml, er mwyn i’w ddysg fod yn agored i bawb ac nid yn unig i’r ychydig a fedrai "
         "ddarllen Lladin neu Roeg. Cynlluniodd hwy fel un cwrs cyflawn, i’w darllen yn eu trefn, ac yn ei dudalennau mae’r "
