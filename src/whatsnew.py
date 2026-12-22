@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-23", "Camlan, King Arthur’s Last Battle, Grown", "Camlan, Brwydr Olaf y Brenin Arthur, wedi Tyfu",
+     "How the strife began in the Triads, the warband that left its lord, the seven who came through in Mostyn manuscript 144, and Camlan foretold again.",
+     "Sut y dechreuodd y gynnen yn y Trioedd, yr osgordd a adawodd ei harglwydd, y saith a ddihangodd yn llawysgrif Mostyn 144, a Chamlan yn y broffwydoliaeth.",
+     "battle-camlan.html"),
     ("2026-12-23", "Castellum Guinnion, King Arthur’s Battle Under Mary’s Image", "Castell Guinnion, Brwydr y Brenin Arthur dan Ddelw Mair",
      "Arthur’s eighth battle, where he carried the image of St Mary on his shoulders: Skene’s White Fort at Stow in Wedale, the dale of woe, whose church kept fragments of the image.",
      "Wythfed frwydr Arthur, lle cariodd ddelw Sant Mair ar ei ysgwyddau: Caer Wen Skene yn Stow yn Wedale, cwm y gwae, a’i heglwys yn cadw darnau’r ddelw.",
