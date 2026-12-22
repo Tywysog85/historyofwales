@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-22", "Cairns, Circles and Cromlechs from Ardudwy to Eifionydd", "Carneddau, Cylchoedd a Chromlechi o Ardudwy i Eifionydd",
+     "More Monuments of Wales: the long cairns of Carneddau Hengwm and the stones of Cerrig Arthur above Barmouth, Bachwen’s cup-marked capstone and St Beuno’s Well at Clynnog Fawr, and the burial chambers of Eifionydd from Ystum Cegid to Caer-Dynni by Criccieth.",
+     "Rhagor o Henebion Cymru: carneddau hir Carneddau Hengwm a meini Cerrig Arthur uwchben Abermaw, maen capan Bachwen â’i bantiau a Ffynnon Beuno yng Nghlynnog Fawr, a siambrau claddu Eifionydd o Ystum Cegid i Gaer-Dynni ger Cricieth.",
+     "place-carneddau-hengwm-and-the-circles-of-ardudwy.html"),
     ("2026-12-22", "Stone Circles and Tombs from the Berwyn to Ardudwy", "Cylchoedd Cerrig a Beddau o’r Berwyn i Ardudwy",
      "More Monuments of Wales: the circles of Tyfos and Moel Ty-uchaf and the Branas and Tan-y-coed tombs at Llandrillo, the long cairn of Tyddyn Bleiddyn above the Elwy beside Ffynnon Fair, and the Cors-y-gedol, Bron-y-foel and Gwern Einion tombs of Ardudwy.",
      "Rhagor o Henebion Cymru: cylchoedd Tyfos a Moel Ty-uchaf a beddau Branas a Than-y-coed yn Llandrillo, carnedd hir Tyddyn Bleiddyn uwchben Elwy ger Ffynnon Fair, a beddau Cors-y-gedol, Bron-y-foel a Gwern Einion yn Ardudwy.",
