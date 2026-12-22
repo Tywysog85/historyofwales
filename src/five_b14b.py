@@ -866,7 +866,7 @@ ADD["battle:aberllech"] = dict(
 ADD["person:cynin"] = dict(
     en=[
         "## The Church in the Fields",
-        "Cynin’s own church stands apart from the village that bears his name, in a lonely spot on a minor road some a mile to the south of Llangynin, and Cadw lists it at Grade II* as a church that is still largely medieval.[[cite:f14b-coflein-llangynin,f14b-cadw-llangynin]]",
+        "Cynin’s own church stands apart from the village that bears his name, in a lonely spot on a minor road about a mile to the south of Llangynin, and Cadw lists it at Grade II* as a church that is still largely medieval.[[cite:f14b-coflein-llangynin,f14b-cadw-llangynin]]",
         "Its nave may be the oldest part. A great west tower of large squared stones was raised in the fifteenth century, with an embattled parapet on corbels and a stair turret, and a south aisle was added beside the nave, perhaps in the same century, opening to it through an arcade of three bays on eight-sided piers.[[cite:f14b-cadw-llangynin]]",
         "The north transept has a vault of stone, and on one of the corner stones outside are old sword cuts. The church was restored in 1842–3 and again in 1874–5 by John Prichard of Llandaf, who gave it new roofs and windows, a floor of Glogue slate and pine pews, all for £600.[[cite:f14b-cadw-llangynin]]",
         "## A Chapel of St Clears",
@@ -893,7 +893,7 @@ ADD["person:cynin"] = dict(
         "## Cofebion Llwyncrwn",
         "Mae’r muriau’n cadw cof teuluoedd y plwyf. Mae cofebion marmor i deulu Philipps o Lwyncrwn, yn eu plith yr Is-gyrnol John Lewes Philipps, a fu farw yn 1858, a’r Parchedig John Lewes Philipps, a fu farw yn 1795, a llechen i John Phillips o Lwyncrwn, a fu farw yn 1723.[[cite:f14b-cadw-llangynin]]",
         "Mae un arall yn cofio Rice Thomas o Gastell Gorfod, a fu farw yn 1704, ac un arall Ann Elizabeth Carver, a fu farw yn 1898 ac a fu’n gynorthwyydd cenhadol yn yr Aifft. Y tu allan, mae llechen hir ag arysgrif i David Thomas, a fu farw yn 1784, wedi’i gosod ym mur y gangell, ac mae rheiliau haearn yn amgylchynu cist-fedd Elizabeth Powell o Benycoed.[[cite:f14b-cadw-llangynin]]",
-        "Yn nyddiau Samuel Lewis J. Lewes Philipps oedd noddwr y bywoliaeth, a thelid y degwm i Goleg yr Holl Eneidiau, Rhydychen.[[cite:f14b-lewis-llangin]]",
+        "Yn nyddiau Samuel Lewis J. Lewes Philipps oedd noddwr y fywoliaeth, a thelid y degwm i Goleg yr Holl Eneidiau, Rhydychen.[[cite:f14b-lewis-llangin]]",
         "## Y plwyf ar lan afon Cynin",
         "Dywedodd Lewis, gan ysgrifennu yn 1849, fod y plwyf wedi cael ei enw naill ai o’i eglwys i Sant Cynin neu o afon Cynin, sy’n ffin iddo ar y dwyrain, fel bod y sant a’r afon yn rhannu’r un enw. Roedd ddwy filltir a hanner i’r gorllewin-ogledd-orllewin o Sanclêr, a chanddo 405 o bobl.[[cite:f14b-lewis-llangin]]",
         "Roedd bron y cyfan wedi’i gau a’i ffermio’n dda. Cynhelid ffair ar 18 Ionawr, ac wrth ymyl yr eglwys roedd capel yr Annibynwyr, gydag ysgol Eglwys ac ysgol Sul. Ymhell wedi dyddiau ŵyr Brychan, roedd ei enw’n dal i nodi’r eglwys, yr afon a bywyd y plwyf.[[cite:f14b-lewis-llangin]]",
