@@ -341,15 +341,15 @@ CITES["pxn-bjn-tc"] = wp("Trinity University College", "Trinity_University_Colle
 ADD["barry-john"] = dict(en=[
     "## The village on the coalfield",
     "Close to Barry’s village, near Cross Hands, stood Blaenhirwaun Colliery, sunk from 1908, which in 1913 was the only deep mine working the anthracite Big Vein in the Gwendraeth valley; by 1927 it employed 620 men. Barry’s own father was a miner at the Great Mountain colliery at Tumble. Today Cefneithin is home to Ysgol Maes y Gwendraeth, a school of a thousand pupils rebuilt at a cost of £18.4 million.[[cite:fin1-nmrs-blaenhirwaun,g16-guardian-barryjohn,fin1-bbc-maesygwendraeth]]",
-    "## The village club",
-    "Barry grew up in a Welsh-speaking home, and all three of his brothers played rugby. He played first for the Cefneithin village club and joined Llanelli as a schoolboy. Carwyn James, also of Cefneithin and himself a Wales fly-half with two caps, became his mentor, and in 1971 Barry was so good on the Lions tour of New Zealand that the local press named him The King.[[cite:g16-guardian-barryjohn,g59-wshof-bjohn]]",
+    "## His Mentor",
+    "Carwyn James, also of Cefneithin and himself a Wales fly-half with two caps, became his mentor.[[cite:g16-guardian-barryjohn,g59-wshof-bjohn]]",
     "## Trinity College, Carmarthen",
     "The college where he trained as a teacher was Trinity College in Carmarthen. In April 2009 it was decided to join it with the old university at Lampeter, and on 18 November 2010 the two became the University of Wales Trinity Saint David, under Lampeter’s royal charter of 1828, the oldest in Wales.[[cite:g16-guardian-barryjohn,fin1-bbc-uwtsd2009,g02-uwtsd-history]]",
 ], cy=[
     "## Y pentref ar y maes glo",
     "Yn agos at bentref Barry, ger Cross Hands, safai Glofa Blaenhirwaun, a suddwyd o 1908 ymlaen, ac yn 1913 hi oedd yr unig bwll dwfn yn gweithio gwythïen glo carreg y Big Vein yng Nghwm Gwendraeth; erbyn 1927 roedd yn cyflogi 620 o ddynion. Glöwr ym mhwll y Mynydd Mawr yn y Tymbl oedd tad Barry ei hun. Heddiw mae Cefneithin yn gartref i Ysgol Maes y Gwendraeth, ysgol o fil o ddisgyblion a ailadeiladwyd am £18.4 miliwn.[[cite:fin1-nmrs-blaenhirwaun,g16-guardian-barryjohn,fin1-bbc-maesygwendraeth]]",
-    "## Clwb y pentref",
-    "Magwyd Barry ar aelwyd Gymraeg, a chwaraeodd ei dri brawd rygbi i gyd. Chwaraeodd gyntaf i glwb pentref Cefneithin ac ymuno â Llanelli yn fachgen ysgol. Daeth Carwyn James, hefyd o Gefneithin ac yn faswr dros Gymru ei hun gyda dau gap, yn fentor iddo, ac yn 1971 roedd Barry mor wych ar daith y Llewod yn Seland Newydd nes i’r wasg yno ei alw’n Frenin.[[cite:g16-guardian-barryjohn,g59-wshof-bjohn]]",
+    "## Ei fentor",
+    "Daeth Carwyn James, hefyd o Gefneithin ac yn faswr dros Gymru ei hun gyda dau gap, yn fentor iddo.[[cite:g16-guardian-barryjohn,g59-wshof-bjohn]]",
     "## Coleg y Drindod, Caerfyrddin",
     "Coleg y Drindod yng Nghaerfyrddin oedd y coleg lle hyfforddodd yn athro. Ym mis Ebrill 2009 penderfynwyd ei uno â’r hen brifysgol yn Llanbedr Pont Steffan, ac ar 18 Tachwedd 2010 daeth y ddau yn Brifysgol Cymru y Drindod Dewi Sant, dan siarter frenhinol Llanbedr o 1828, yr hynaf yng Nghymru.[[cite:g16-guardian-barryjohn,fin1-bbc-uwtsd2009,g02-uwtsd-history]]",
 ])
@@ -644,12 +644,12 @@ CITES["pxn-bte-fa"] = wp("Vaynol", "Vaynol",
     "Y Faenol, ger Y Felinheli yng Ngwynedd, ystad wledig o gyfnod y Tuduriaid; mae Hen Neuadd y Faenol, Plas y Faenol (a godwyd yn 1793) a’r capel yn rhestredig Gradd I; teulu Assheton Smith oedd perchnogion Chwarel Dinorwig; cynhaliwyd Gŵyl y Faenol Bryn Terfel yn y parc er 2000; cynhaliodd y parc yr Eisteddfod Genedlaethol yn 2005.")
 ADD["bryn-terfel"] = dict(en=[
     "## The green hollow",
-    "Pant Glas means the green hollow, and Bryn was born there on 9 November 1965. He showed a talent for music from a very young age, beginning with the traditional songs of Wales, and after winning numerous competitions he left the village for London in 1984 to study at the Guildhall School of Music and Drama.[[cite:g16-gov-terfel,g16-operawire-terfel]]",
+    "Pant Glas means the green hollow, and Bryn was born there on 9 November 1965. He showed a talent for music from a very young age.[[cite:g16-gov-terfel,g16-operawire-terfel]]",
     "## Y Faenol",
     "Y Faenol, the manor, where Bryn founded his Faenol Festival in 2000, is an estate near Y Felinheli. In the Middle Ages it belonged to the bishops of Bangor; in 1533 it passed to the Cochwillan family, and so to the Williams family, baronets from 1608. Its Old Hall, begun in the sixteenth century, and Vaynol Hall, of the eighteenth, are both listed Grade I. From 1764 the estate belonged to the Assheton Smiths, and the Vaynol estate worked the great Dinorwic slate quarry until its sudden closure in 1969.[[cite:g16-operawire-terfel,g70-cadw-vaynoloh,g70-cadw-vaynolhall,g16-coflein-dinorwic]]",
 ], cy=[
     "## Y pant glas",
-    "Ystyr Pant Glas yw’r pant gwyrdd, ac yno y ganwyd Bryn ar 9 Tachwedd 1965. Dangosodd ddawn gerddorol o oedran ifanc iawn, gan ddechrau gyda chaneuon traddodiadol Cymru, ac ar ôl ennill cystadlaethau lawer gadawodd y pentref am Lundain yn 1984 i astudio yn Ysgol Gerdd a Drama’r Guildhall.[[cite:g16-gov-terfel,g16-operawire-terfel]]",
+    "Ystyr Pant Glas yw’r pant gwyrdd, ac yno y ganwyd Bryn ar 9 Tachwedd 1965. Dangosodd ddawn gerddorol o oedran ifanc iawn.[[cite:g16-gov-terfel,g16-operawire-terfel]]",
     "## Y Faenol",
     "Mae’r Faenol, lle sefydlodd Bryn Ŵyl y Faenol yn 2000, yn ystad ger Y Felinheli. Yn yr Oesoedd Canol eiddo esgobion Bangor ydoedd; yn 1533 aeth i deulu Cochwillan, ac felly i deulu Williams, barwniaid o 1608. Mae ei Hen Neuadd, a ddechreuwyd yn yr unfed ganrif ar bymtheg, a Phlas y Faenol, o’r ddeunawfed, ill dwy’n rhestredig Gradd I. O 1764 roedd yr ystad yn eiddo i deulu Assheton Smith, a bu ystad y Faenol yn gweithio chwarel lechi fawr Dinorwig nes iddi gau’n sydyn yn 1969.[[cite:g16-operawire-terfel,g70-cadw-vaynoloh,g70-cadw-vaynolhall,g16-coflein-dinorwic]]",
 ])
