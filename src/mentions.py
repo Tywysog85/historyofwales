@@ -35,6 +35,8 @@ GENERIC = {"town-bridgend.html": r"Ogmore|Ogwr|Glamorgan|Morgannwg|Coity|Coety|P
 # ...and towns not to link when the story is plainly about their namesake (whole-site audit, 16 Dec 2026, H04): Llanelli
 # (Llanelly) parish by Gilwern in Breconshire; Clydach by Gilwern or Clydach Vale in the Rhondda, not Clydach on the Tawe
 NOT_IF = {"town-llanelli.html": r"Gilwern|Llanelly|Clydach Gorge|Ceunant Clydach",
+          # John Jones the astronomer is not John Jones, Shoni Sguborfawr of the Rebecca Riots (story-shoni-and-dai.html, 22 Dec 2026)
+          "person-john-jones-seryddwr.html": r"Sguborfawr|Rebecca|Beca",
           # Steve Jones the geneticist is not Steve Jones the marathon runner (person-steve-jones-runner.html, 22 Dec 2026)
           "person-steve-jones.html": r"[Mm]arathon|[Aa]thlet|Nos Galan|[Rr]unner|[Rr]hedwr|[Rr]as ",
           # Sulien the Corwen saint is not Bishop Sulien of Llanbadarn, Rhygyfarch's father (17 Dec 2026)
