@@ -782,6 +782,17 @@ def stage_svg(k, ids, cen):
         x = sum(cen[n][0] * cen[n][1] for n in blocks) / sa
         y = sum(cen[n][0] * cen[n][2] for n in blocks) / sa
         labels += f'<text class="kg-label" x="{x:.0f}" y="{y:.0f}"><tspan class="l-en">{g["e"](lab[0])}</tspan><tspan class="l-cy">{g["e"](lab[1])}</tspan></text>'
+    # councils too small to carry a name get a numbered marker that matches the numbered legend (review list 6, no. 113)
+    for i, gr in enumerate(k["groups"]):
+        lab = gr[4] if len(gr) > 4 else [gr[0], gr[1]]
+        if k.get("numbered") and not lab[0] and gr[3] != "*":
+            bl = [n for n in gr[3] if n in cen]
+            sa = sum(cen[n][0] for n in bl)
+            if sa:
+                x = sum(cen[n][0] * cen[n][1] for n in bl) / sa
+                y = sum(cen[n][0] * cen[n][2] for n in bl) / sa
+                labels += (f'<g class="mp-num" aria-hidden="true"><circle cx="{x:.0f}" cy="{y:.0f}" r="11"/>'
+                           f'<text x="{x:.0f}" y="{y:.0f}">{i + 1}</text></g>')
     return f'<svg class="mp-map" viewBox="-10 -10 620 691" role="img" aria-label="{g["e"](k["en"])}‖{g["e"](k["cy"])}"><g class="mp-la">{uses}</g>{labels}</svg>'
 
 
@@ -794,7 +805,7 @@ def maps_page(have):
     jump = "".join(f'<a href="#map-{k["id"]}">{bi(k["en"].split(":")[0], k["cy"].split(":")[0])}</a>' for k in stages)
     cards = ""
     for n, k in enumerate(stages):
-        legend = "".join(f'<li style="--k:{gr[2]}"><i></i>{bi(gr[0], gr[1])}</li>' for gr in k["groups"])
+        legend = "".join(f'<li style="--k:{gr[2]}"><i></i>' + (f'<b class="mp-n">{i + 1}</b> ' if k.get("numbered") else "") + f'{bi(gr[0], gr[1])}</li>' for i, gr in enumerate(k["groups"]))
         nav = ((f'<a href="#map-{stages[n - 1]["id"]}">← {bi("Earlier", "Cynharach")}</a>' if n else "")
                + (f'<a href="#map-{stages[n + 1]["id"]}">{bi("Later", "Diweddarach")} →</a>' if n + 1 < len(stages) else ""))
         cards += (f'<article class="mp-stage" id="map-{k["id"]}">{stage_svg(k, ids, cen)}<div class="mp-text">'
@@ -820,6 +831,8 @@ MAP_CSS = """
 .mp-map{width:100%;height:auto;display:block}
 .mp-la use{stroke-width:1.2;stroke-opacity:.9;fill-opacity:.85;stroke-linejoin:round}
 .mp-map .kg-label{font-size:22px}
+.mp-num circle{fill:#11151f;fill-opacity:.82;stroke:#fff;stroke-width:1.2}.mp-num text{fill:#fff;font:700 13px/1 system-ui,sans-serif;text-anchor:middle;dominant-baseline:central}
+.mp-legend .mp-n{display:inline-block;min-width:1.4em;font-variant-numeric:tabular-nums;color:var(--muted)}
 .mp-legend{margin:1rem 0 .4rem;grid-template-columns:repeat(auto-fill,minmax(12rem,1fr))}
 .mp-nav{display:flex;gap:1.2rem;font-size:.9rem;margin-top:.8rem}.mp-nav a{color:var(--muted)}
 @media (max-width:760px){.mp-stage{grid-template-columns:1fr}.mp-map{max-width:22rem;margin:0 auto}}
@@ -929,7 +942,7 @@ def sites_page(have):
         cs = closed_status(r["en"]) if r["visit"] else None
         if cs:
             det.setdefault(r["q"], {}).update(n=cs[0] + ".", nc=cs[1] + ".")
-    data_rows = [[r["q"], r["en"], r["cy"], r["x"], r["y"], ST.CAT_IX[r["cat"]], r["typ"], r["per"], lai[r["la"]], r["lat"], r["lon"], r["visit"]] for r in rows]
+    data_rows = [[r["q"], r["en"], r["cy"], r["x"], r["y"], ST.CAT_IX[r["cat"]], r["typ"], r["per"], lai[r["la"]], r["lat"], r["lon"], r["visit"], r["num"], r["comm"]] for r in rows]   # Cadw number and community: searchable, and they tell same-name places apart (review list 7, nos. 136-137)
     payload = dict(c=data_rows, d=det, k=kinds, g=[[c[1], c[2], c[3]] for c in ST.CATS], la=[list(a) for a in las], counties=g["county_lines"](),
                    W=g["geo"]["W"], H=g["geo"]["H"], P=[g["geo"]["minx"], g["geo"]["maxy"], g["geo"]["k"], g["geo"]["sc"]],
                    dc=ST.PERIOD_CY, order=list(range(len(ST.CATS) - 1, -1, -1)), hi0=False, hp="site-", aria="Map of Wales with its historic sites",

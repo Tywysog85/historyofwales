@@ -468,6 +468,8 @@ window.HCfoldOnPhones = function (els, query) {
     if (open && !e.target.closest(".cite-pop")) shut();
   });
   d.addEventListener("keydown", function (e) { if (e.key === "Escape" && open) shut(true); });
+  /* the card closes once the keyboard moves on past both the chip and the card, so it never covers what comes next (review list 7, no. 155) */
+  d.addEventListener("focusin", function (e) { if (open && !open.chip.contains(e.target) && !open.pop.contains(e.target)) shut(); });
   document.documentElement.classList.add("cite-on");   /* the source buttons work now: show them, hide the plain links (cites.py) */
 })();
 
@@ -562,9 +564,13 @@ window.HCfoldOnPhones = function (els, query) {
   d.addEventListener("click", function (e) {
     var a = e.target.closest(".h-link"); if (!a) return;
     var url = location.origin + location.pathname + location.search + a.getAttribute("href").replace(/^[^#]*/, "");
-    function done() { a.setAttribute("data-done", T("Link copied", "Wedi copïo")); a.classList.add("done"); setTimeout(function () { a.classList.remove("done"); }, 1800); }
+    /* the same words go to screen readers through a quiet status line (review list 7, no. 154) */
+    var st = d.getElementById("h-link-status");
+    if (!st) { st = d.createElement("p"); st.id = "h-link-status"; st.className = "sr-only"; st.setAttribute("role", "status"); d.body.appendChild(st); }
+    var say = function (m) { st.textContent = ""; setTimeout(function () { st.textContent = m; }, 60); };
+    function done() { say(T("Link copied", "Wedi copïo’r ddolen")); a.setAttribute("data-done", T("Link copied", "Wedi copïo")); a.classList.add("done"); setTimeout(function () { a.classList.remove("done"); }, 1800); }
     /* copying refused: the link goes in the address bar instead, and the reader is told (site check 27 Nov 2026) */
-    function manual() { try { history.replaceState(null, "", url); } catch (er) {} a.setAttribute("data-done", T("Link in the address bar", "Dolen ym mar y cyfeiriad")); a.classList.add("done"); setTimeout(function () { a.classList.remove("done"); }, 2600); }
+    function manual() { try { history.replaceState(null, "", url); } catch (er) {} say(T("The link to this section is now in the address bar", "Mae’r ddolen i’r adran hon ym mar y cyfeiriad nawr")); a.setAttribute("data-done", T("Link in the address bar", "Dolen ym mar y cyfeiriad")); a.classList.add("done"); setTimeout(function () { a.classList.remove("done"); }, 2600); }
     try { if (navigator.clipboard) navigator.clipboard.writeText(url).then(done, manual); else manual(); } catch (err) { manual(); }
   });
   if (!toc) return;

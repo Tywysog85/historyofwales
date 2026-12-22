@@ -276,7 +276,14 @@
   }
   function showBoard(wk, st) {
     if (!LB) { board.hidden = true; return; }
-    get(LB + "/board?week=" + encodeURIComponent(wk) + "&pid=" + encodeURIComponent(S.pid)).then(function (r) { drawBoard(wk, r, st); }).catch(function () { board.hidden = true; });
+    get(LB + "/board?week=" + encodeURIComponent(wk) + "&pid=" + encodeURIComponent(S.pid)).then(function (r) { drawBoard(wk, r, st); }).catch(function () {
+      /* the board could not be fetched: say so, with a button that only fetches it again (it never sends the score) (review list 7, no. 160) */
+      board.innerHTML = '<h2 class="sub-h">' + T("This week’s leaderboard", "Tabl yr wythnos hon") + '</h2><p class="wq-sub" role="status">' +
+        T("The leaderboard can’t be reached just now. Your result is safe on this device.", "Does dim modd cyrraedd y tabl ar hyn o bryd. Mae eich canlyniad yn ddiogel ar y ddyfais hon.") +
+        ' <button type="button" class="btn" data-lb-again>' + T("Reload leaderboard", "Ail-lwytho’r tabl") + "</button></p>";
+      board.hidden = false;
+      board.querySelector("[data-lb-again]").onclick = function () { this.disabled = true; showBoard(wk, st); };
+    });
   }
   function ordinal(n) { if (cy()) return String(n); var s = ["th", "st", "nd", "rd"], v = n % 100; return n + (s[(v - 20) % 10] || s[v] || s[0]); }
   function drawBoard(wk, r, st) {

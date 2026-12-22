@@ -2462,8 +2462,8 @@ def prose(pars, cls="prose", figs=None, hids=None, cy=False):
             out += photo_fig(None, "in-text portrait" if g[7] > g[6] else "in-text", a[3:].strip())  # tall pictures keep their faces
         elif a.startswith("## ") and hids:
             h = hids.pop(0)
-            lab = "Dolen i’r adran hon" if cy else "Link to this section"
-            out += f'<h2 id="{h}">{e(a[3:])}<a class="h-link" href="#{h}" aria-label="{lab}" title="{lab}">#</a></h2>'
+            lab = ("Copïo dolen i: " if cy else "Copy link to: ") + a[3:].strip()   # names its own heading (review list 7, no. 154)
+            out += f'<h2 id="{h}">{e(a[3:])}<a class="h-link" href="#{h}" aria-label="{e(lab)}" title="{e(lab)}">#</a></h2>'
         elif a.startswith("## "):
             out += f"<h2>{e(a[3:])}</h2>"
         elif a.startswith("### "):  # a smaller heading inside a section, "### Heading {#anchor}": a deep link, not in the contents list
@@ -3767,7 +3767,9 @@ def book_page(i):
     crumbs = (f'<a href="index.html">{SITE}</a> / <a href="literature.html">{bi("Literature", "Llenyddiaeth")}</a> / '
               f'<a href="books.html">{bi("The old books of Wales", "Hen lyfrau Cymru")}</a>')
     first = lambda t: t.split(". ")[0].rstrip(".") + "."
-    alt = f'<p class="byline"><span lang="cy">{e(b["cy"])}</span></p>' if b["cy"] != b["en"] else ""
+    # the other language's title under the heading: Welsh on the English page, English on the Welsh page (review list 7, no. 149)
+    alt = (f'<p class="byline"><span class="l-en" lang="cy">{e(b["cy"])}</span><span class="l-cy" lang="en">{e(b["en"])}</span></p>'
+           if b["cy"] != b["en"] else "")
     where = f'<p class="byline"><span>{bi(g["en"], g["cy"])}</span>' + (f'<span>{bi(b["whereEn"], b["whereCy"])}</span>' if b["whereEn"] else "") + '</p>'
     links = [(f'{u}', a, c) for u, a, c in pg.get("links", [])]
     if b.get("link") and b["link"][0] not in {u for u, _, _ in links}:
@@ -3916,7 +3918,8 @@ def text_page(i):
     next_t = WT.TEXTS[i + 1] if i + 1 < len(WT.TEXTS) else None
     crumbs = (f'<a href="index.html">{SITE}</a> / <a href="literature.html">{bi("Literature", "Llenyddiaeth")}</a> / '
               f'<a href="texts.html">{bi("The old Welsh texts", "Yr hen destunau Cymraeg")}</a>')
-    alt = f'<p class="byline"><span lang="cy">{e(t["cy"])}</span></p>' if t["cy"] != t["en"] else ""
+    alt = (f'<p class="byline"><span class="l-en" lang="cy">{e(t["cy"])}</span><span class="l-cy" lang="en">{e(t["en"])}</span></p>'
+           if t["cy"] != t["en"] else "")   # no. 149: the other language's title
     where = (f'<p class="byline"><span>{bi("Kept in", "Fe’i cedwir yn")}: {bi(*t["kept"])}</span>'
              + (f'<span><a href="texts.html#{g["id"]}">{bi(g["en"], g["cy"])}</a></span>' if g and g["en"] != t["en"] else "") + '</p>')
     ids = list(pg.get("hids", []))

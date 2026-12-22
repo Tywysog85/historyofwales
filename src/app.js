@@ -595,12 +595,12 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
      On phones the words stand still, two a row (v6.css), and nothing moves. */
   (function () {
     var m = document.getElementById("marquee"); if (!m) return;
-    var nav = m.parentNode, tr = m.firstElementChild, off = 0, hold = false, idle = 0, down = null, moved = false, H = 0, an = null, paused = false, SP = 0.04, idleT = 0; /* SP: pixels a millisecond */
+    var nav = m.parentNode, tr = m.firstElementChild, off = 0, hov = false, foc = false, idle = 0, down = null, moved = false, H = 0, an = null, paused = false, SP = 0.04, idleT = 0; /* SP: pixels a millisecond */
     function half() { var k = tr.children[tr.children.length / 2]; return k && k.offsetParent ? k.offsetLeft - tr.children[0].offsetLeft : 0; }
     function still() { return tr.scrollWidth <= m.clientWidth + 2 || half() <= 0; }
     function cur() { if (an && H) off = (an.currentTime || 0) * SP; return off; }
     function put() { if (H > 0) off = ((off % H) + H) % H; if (an) an.currentTime = off / SP; else tr.style.transform = "translate3d(" + (-off).toFixed(2) + "px,0,0)"; }
-    function sync() { if (!an) return; var go = !hold && !down && !paused && performance.now() >= idle; if (go && an.playState !== "running") an.play(); else if (!go && an.playState === "running") an.pause(); }
+    function sync() { if (!an) return; var go = !hov && !foc && !down && !paused && performance.now() >= idle; if (go && an.playState !== "running") an.play(); else if (!go && an.playState === "running") an.pause(); }
     function rest(ms) { idle = performance.now() + (ms || 2500); clearTimeout(idleT); idleT = setTimeout(sync, (ms || 2500) + 20); sync(); }
     function measure() {
       cur(); var h = half(); if (h === H && (an || reduce || !h)) return;
@@ -623,12 +623,12 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
       var cs = getComputedStyle(tr), fT = setTimeout(function () { startStrip(); document.fonts.ready.then(measure); }, 3000);
       document.fonts.load(cs.fontSize + " " + cs.fontFamily, tr.textContent).then(function () { clearTimeout(fT); startStrip(); }, function () { clearTimeout(fT); startStrip(); });
     } else startStrip();
-    nav.addEventListener("pointerenter", function (e) { if (e.pointerType === "mouse") { hold = true; sync(); } });
-    nav.addEventListener("pointerleave", function () { hold = false; rest(600); });
+    nav.addEventListener("pointerenter", function (e) { if (e.pointerType === "mouse") { hov = true; sync(); } });   /* the mouse and the keyboard each hold the band on their own (review list 7, no. 152) */
+    nav.addEventListener("pointerleave", function () { hov = false; rest(600); });
     /* only the Tab key brings a word into view: a mouse or finger press also focuses the word, and moving the strip then made
        the click land on a different word (Ifan, 28 Nov 2026: "it jumps to another word when i click") */
-    nav.addEventListener("focusin", function (e) { hold = true; sync(); if (!H || down || !(e.target.matches && e.target.matches(":focus-visible"))) return; var a = e.target.closest && e.target.closest("a"); if (a) { off = a.offsetLeft - 40; put(); } });
-    nav.addEventListener("focusout", function () { hold = false; rest(); });
+    nav.addEventListener("focusin", function (e) { foc = true; sync(); if (!H || down || !(e.target.matches && e.target.matches(":focus-visible"))) return; var a = e.target.closest && e.target.closest("a"); if (a) { off = a.offsetLeft - 40; put(); } });
+    nav.addEventListener("focusout", function (e) { if (e.relatedTarget && nav.contains(e.relatedTarget)) return; foc = false; rest(); });
     m.addEventListener("wheel", function (e) { if (!H || Math.abs(e.deltaX) <= Math.abs(e.deltaY)) return; e.preventDefault(); off = cur() + e.deltaX; put(); rest(); }, { passive: false });
     /* drag with a mouse or a finger; a finger moving up or down still scrolls the page (touch-action: pan-y in v6.css) */
     nav.addEventListener("pointerdown", function (e) { if (!H || (e.pointerType === "mouse" && e.button)) return; down = { x: e.clientX, o: cur() }; moved = false; rest(4000); });
@@ -771,7 +771,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
   /* ---------- Chips ---------- */
   function chips(el, cur, onPick, counts) {
     el.innerHTML = '<button type="button" class="chip" data-v="all" aria-pressed="' + (cur === "all") + '">' + T("All", "Y cyfan") + "</button>" +
-      ERAS.filter(function (e) { return !counts || counts[e.id] || e.id === cur; }).map(function (e) { return '<button type="button" class="chip" data-era="' + e.id + '" data-v="' + e.id + '" aria-pressed="' + (cur === e.id) + '"><i></i>' + T(e.en, e.cy) + ' <span class="c-dates">' + T(e.spanEn, e.spanCy) + "</span>" + (counts ? ' <span style="opacity:.7">' + counts[e.id] + "</span>" : "") + "</button>"; }).join("");
+      ERAS.filter(function (e) { return !counts || counts[e.id] || e.id === cur; }).map(function (e) { return '<button type="button" class="chip" data-era="' + e.id + '" data-v="' + e.id + '" aria-pressed="' + (cur === e.id) + '"><i></i>' + T(e.en, e.cy) + ' <span class="c-dates">' + T(e.spanEn, e.spanCy) + "</span>" + (counts ? ' <span style="opacity:.7">' + (counts[e.id] || 0) + "</span>" : "") + "</button>"; }).join("");
     el.onclick = function (ev) { var b = ev.target.closest(".chip"); if (b) onPick(b.dataset.v); };
   }
 
@@ -1369,7 +1369,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
   function fieldOk(p) { return pField === "all" || (pField === "first" ? !!(D.PFIRST || {})[p[0]] : ((D.PFIELD || {})[p[0]] === pField || ((D.PEXTRA || {})[p[0]] || []).indexOf(pField) >= 0)); }
   function fieldChips() {
     var el = $("#people-field"); if (!el || !D.PFIELDS) return;
-    var fc = {}, nf = 0; PEOPLE.forEach(function (p) { if (pEra !== "all" && p[1] !== pEra) return; var f = D.PFIELD[p[0]]; fc[f] = (fc[f] || 0) + 1; ((D.PEXTRA || {})[p[0]] || []).forEach(function (x) { fc[x] = (fc[x] || 0) + 1; }); if (D.PFIRST[p[0]]) nf++; });
+    var fc = {}, nf = 0; PEOPLE.forEach(function (p) { if ((pEra !== "all" && p[1] !== pEra) || !nameOk(p)) return; var f = D.PFIELD[p[0]]; fc[f] = (fc[f] || 0) + 1; ((D.PEXTRA || {})[p[0]] || []).forEach(function (x) { fc[x] = (fc[x] || 0) + 1; }); if (D.PFIRST[p[0]]) nf++; });
     el.innerHTML = '<button type="button" class="chip" data-v="all" aria-pressed="' + (pField === "all") + '">' + T("Every field", "Pob maes") + "</button>" +
       '<button type="button" class="chip star" data-v="first" aria-pressed="' + (pField === "first") + '">★ ' + T("Firsts", "Y cyntaf") + ' <span style="opacity:.7">' + nf + "</span></button>" +
       D.PFIELDS.filter(function (f) { return fc[f[0]] || f[0] === pField; }).map(function (f) { return '<button type="button" class="chip" data-v="' + f[0] + '" aria-pressed="' + (pField === f[0]) + '">' + esc(T(f[1], f[2])) + ' <span style="opacity:.7">' + (fc[f[0]] || 0) + "</span></button>"; }).join("");
@@ -1377,9 +1377,13 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
   }
   function initials(n) { var w = n.replace(/\b(ap|ab|ferch|the|of|yr|y)\b/gi, " ").trim().split(/\s+/); return (w[0].charAt(0) + (w.length > 1 ? w[w.length - 1].charAt(0) : "")).toUpperCase(); }
   function renderPeople() {
-    var counts = {}; PEOPLE.forEach(function (p) { counts[p[1]] = (counts[p[1]] || 0) + 1; });
+    /* each count says how many the button would show with the other choices kept: the age counts follow the field and the
+       name typed, the field counts the age and the name (review list 7, no. 145); a chip that had the focus keeps it (no. 156) */
+    var fe = document.activeElement, fRow = fe && fe.classList && fe.classList.contains("chip") && fe.parentNode, fV = fRow && fe.dataset.v, fId = fRow && fRow.id;
+    var counts = {}; PEOPLE.forEach(function (p) { if (fieldOk(p) && nameOk(p)) counts[p[1]] = (counts[p[1]] || 0) + 1; });
     chips($("#people-filter"), pEra, function (v) { pEra = v; renderPeople(); }, counts);
     fieldChips();
+    if (fId === "people-filter" || fId === "people-field") { var back = document.querySelector("#" + fId + ' .chip[data-v="' + fV + '"]'); if (back) back.focus({ preventScroll: true }); }
     var list = PEOPLE.filter(function (p) { return (pEra === "all" || p[1] === pEra) && fieldOk(p) && nameOk(p); }), total = list.length;
     var short = pEra === "all" && pField === "all" && !pAll && !pQ.trim();
     var key = pEra + "|" + pField + "|" + pQ.trim(); if (key !== pKey) { pKey = key; pLimit = pStep; }
@@ -1593,12 +1597,12 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
       ctx = esc(T(p[2], (D.PDCY || {})[p[0]] || p[2])) + " · " + blankNm(esc(T(p[7], p[8])));  /* the name is blanked in the description, where it was giving the answer away (review list 5, no. 62) */   /* Welsh dates on the Welsh quiz (site check, 27 Nov 2026) */
       labels = q.opts.map(function (i) { return T(PEOPLE[i][3], PEOPLE[i][4]); });
     }
-    box.innerHTML = '<div class="q-top"><span>' + T("Question", "Cwestiwn") + " " + (Q.i + 1) + " / " + Q.qs.length + "</span> <span>" + T("Score", "Sgôr") + " " + Q.score + '</span></div><div class="q-bar"><i style="width:' + (Q.i / Q.qs.length * 100) + '%"></i></div>' +
+    box.innerHTML = '<div class="q-top"><span>' + T("Question", "Cwestiwn") + " " + (Q.i + 1) + " / " + Q.qs.length + "</span> <span class=\"q-score\">" + T("Score", "Sgôr") + " " + Q.score + '</span></div><div class="q-bar"><i style="width:' + (Q.i / Q.qs.length * 100) + '%"></i></div>' +
       "<h2>" + head + '</h2><p class="q-ctx">' + ctx + '</p><div class="answers">' + labels.map(function (l, i) { return '<button type="button" data-a="' + i + '">' + esc(l) + "</button>"; }).join("") + '</div><p class="q-fb" id="q-fb" aria-live="polite"></p><p><button type="button" class="btn" id="q-next" hidden>' + (Q.i === Q.qs.length - 1 ? T("See my score", "Gweld fy sgôr") : T("Next question", "Cwestiwn nesaf")) + " →</button></p>";
     $$(".answers button", box).forEach(function (b) {
       b.onclick = function () {
         var a = +b.dataset.a, ok = a === q.ans;
-        if (ok) Q.score++;
+        if (ok) { Q.score++; var qs = $(".q-score", box); if (qs) qs.textContent = T("Score", "Sgôr") + " " + Q.score; }   /* the score shown goes up at once (review list 7, no. 158) */
         $$(".answers button", box).forEach(function (x, i) { x.disabled = true; if (i === q.ans) x.classList.add("right"); else if (i === a) x.classList.add("wrong"); });
         var right = labels[q.ans], learn;
         // a line to take away, and the page that tells the rest (site audit, November 2026)

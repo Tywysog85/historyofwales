@@ -232,7 +232,8 @@
     if (d.b) h += "<dt>" + bi("Built by", "Codwyd gan") + "</dt><dd>" + bi(d.b, d.bc) + "</dd>";
     if (r[7]) h += "<dt>" + bi("When", "Pryd") + "</dt><dd>" + bi(r[7], cyDate(r[7])) + "</dd>";
     h += "<dt>" + bi("What it is", "Beth yw e") + "</dt><dd>" + bi(k[0], k[1]) + "</dd>";
-    h += "<dt>" + bi("Where", "Ble") + "</dt><dd>" + bi(D.la[r[8]][0], D.la[r[8]][1]) + "</dd>";
+    h += "<dt>" + bi("Where", "Ble") + "</dt><dd>" + (r[13] ? esc(r[13]) + ", " : "") + bi(D.la[r[8]][0], D.la[r[8]][1]) + "</dd>";
+    if (r[12]) h += "<dt>" + bi("Cadw number", "Rhif Cadw") + "</dt><dd>" + esc(r[12]) + "</dd>";
     if (you) h += "<dt>" + bi("From you", "O’ch lle chi") + "</dt><dd>" + Math.round(kmFrom(you.lat, you.lon, r[9], r[10]) * 0.621371) + " " + bi("miles", "milltir") + "</dd>";
     h += "</dl>";
     if (d.n) h += '<p class="cm-note">' + bi(d.n, d.nc) + "</p>";
@@ -295,7 +296,8 @@
   /* ---------- search ---------- */
   var q = document.getElementById("cm-q"), res = document.getElementById("cm-res");
   function norm(s) { return String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[’'`]/g, ""); }
-  var keys = rows.map(function (r) { return norm(r[1] + " " + r[2]); });
+  /* the monuments map also sends each Cadw number (r[12]) and community (r[13]): a number such as MG006 finds its place (no. 137) */
+  var keys = rows.map(function (r) { return norm(r[1] + " " + r[2] + (r[12] ? " " + r[12] : "")); });
   var hits = [], act = -1;
   // the results list has a name, the box says it opens it, and "no match" is a separate status message (outside audit, 28 Nov 2026)
   var resLab = function () { return cy() ? "Lleoedd sy’n cyfateb" : "Matching places"; };
@@ -321,7 +323,7 @@
     act = -1; q.removeAttribute("aria-activedescendant");
     if (!hits.length) { res.innerHTML = ""; openRes(false); stat.innerHTML = t.length >= 2 ? tx("none", "No castle by that name", "Dim castell o’r enw hwnnw") : ""; stat.hidden = t.length < 2; return; }
     stat.innerHTML = ""; stat.hidden = true;
-    res.innerHTML = hits.map(function (i, k) { var r = rows[i]; return '<li role="option" id="cm-o' + k + '" data-i="' + i + '" style="--gc:' + D.g[r[5]][2] + '"><i></i>' + bi(r[1], r[2]) + "<small>" + bi(D.la[r[8]][0], D.la[r[8]][1]) + "</small></li>"; }).join("");
+    res.innerHTML = hits.map(function (i, k) { var r = rows[i]; return '<li role="option" id="cm-o' + k + '" data-i="' + i + '" style="--gc:' + D.g[r[5]][2] + '"><i></i>' + bi(r[1], r[2]) + "<small>" + (r[13] ? esc(r[13]) + ", " : "") + bi(D.la[r[8]][0], D.la[r[8]][1]) + (r[12] ? " · " + esc(r[12]) : "") + "</small></li>"; }).join("");
     openRes(true);
   }
   q.addEventListener("input", showRes);

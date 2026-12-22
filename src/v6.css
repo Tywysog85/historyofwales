@@ -194,6 +194,9 @@ html.menu-open { overflow: hidden }
 html.js .marquee .track { opacity: 0; transition: opacity .35s ease }
 html.js .marquee.mq-on .track, html.rv-all .marquee .track { opacity: 1 }
 .mq-top::-webkit-scrollbar { display: none }
+/* if the band never starts moving (no scripts, or app.js failed), its words wrap onto more lines so every one can be reached (review list 7, no. 151) */
+html:not(.js) .marquee .track, html.rv-all .marquee:not(.mq-on) .track { flex-wrap: wrap; width: auto; justify-content: center; row-gap: .8rem; font-size: clamp(1.6rem, 3.4vw, 2.6rem) }
+html:not(.js) .marquee .track [aria-hidden="true"], html.rv-all .marquee:not(.mq-on) .track [aria-hidden="true"] { display: none }
 .marquee .track { display: flex; align-items: center; gap: 1.6rem; width: max-content; padding-inline: 1.1rem; font-family: var(--f-display); font-size: clamp(2.35rem, 6vw, 4.3rem); line-height: 1; white-space: nowrap }
 .marquee.drag, .marquee.drag .mq-top { cursor: grabbing }
 .marquee a { color: var(--ink); text-decoration: none; -webkit-user-drag: none }
