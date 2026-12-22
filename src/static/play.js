@@ -189,8 +189,8 @@
   /* ================= Welsh names ================= */
   if (kind === "names") {
     var SN = {
-      morris: ["From Morys, the Welsh form of Maurice, with the ending -s.", "O Morys, y ffurf Gymraeg ar Maurice, gyda’r terfyniad -s."],   /* the two of Family History's twenty that were missing (review list 8, no. 161) */
-      harris: ["From Harri, the Welsh form of Harry, with the ending -s.", "O Harri, y ffurf Gymraeg ar Harry, gyda’r terfyniad -s."],
+      morris: ["From Morys (Maurice), with the ending -s.", "O Morys, y ffurf Gymraeg ar Maurice, gyda’r terfyniad -s."],   /* the two of Family History's twenty that were missing (review list 8, no. 161) */
+      harris: ["From Harri (Harry), with the ending -s.", "O Harri, y ffurf Gymraeg ar Harry, gyda’r terfyniad -s."],
       jones: ["John’s child. Jones comes from Jon or Jone, forms of John, with the ending -s. The most common surname in Wales.", "Plentyn John. Daw Jones o Jon neu Jone, ffurfiau ar John, gyda’r terfyniad -s. Y cyfenw mwyaf cyffredin yng Nghymru."],
       williams: ["William’s child. ‘Gwilym’ in Welsh.", "Plentyn William, sef Gwilym."],
       davies: ["David’s child, from ‘Dafydd’ and its pet form ‘Dai’. The patron saint’s name.", "Plentyn Dafydd, a’i ffurf anwes ‘Dai’. Enw’r nawddsant."],
