@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-22", "The Folly, Pontypool", "Ffoli Pont-y-pŵl",
+     "A new long read on the Hanburys’ tower on the ridge above Pontypool, pulled down in 1940 to hide the Glascoed munitions factory from German bombers, and rebuilt by the people of Pontypool, stone by sponsored stone, in 1994.",
+     "Erthygl hir newydd am dŵr yr Hanburys ar y grib uwchben Pont-y-pŵl, a dynnwyd i lawr yn 1940 i guddio ffatri arfau Glasgoed rhag awyrennau bomio’r Almaen, ac a ailgodwyd gan bobl Pont-y-pŵl, garreg noddedig wrth garreg, yn 1994.",
+     "story-pontypool-folly.html"),
     ("2026-12-22", "Two more early saints: Gwyddlew and Illog", "Dau sant cynnar arall: Gwyddlew ac Illog",
      "Two more early saints are now told on their family pages: Gwyddlew, son of Gwynllyw and a saint of his brother Cadog’s côr at Llancarfan, on the Gwynllyw page; and Illog of Hirnant, with his holy well and his feast on 8 August, on the Melangell page.",
      "Mae dau sant cynnar arall bellach ar dudalennau eu teuluoedd: Gwyddlew, mab Gwynllyw a sant yng nghôr ei frawd Cadog yn Llancarfan, ar dudalen Gwynllyw; ac Illog Hirnant, gyda’i ffynnon sanctaidd a’i ŵyl ar 8 Awst, ar dudalen Melangell.",
