@@ -11,10 +11,12 @@ titles of books, articles and pictures, headings in Title Case, verse and its tr
 """
 import re
 
+import cymraeg_rule as CYR
 import placename_rule as PLN
 
 # (words in the note, words to use, the notes)
 NOTES = [
+    ("the summit of Snowdon", "the summit of Yr Wyddfa", "f13a-lewis-beddgelert"),
     ("Snowdonia (1951) and the Brecon Beacons (1957)", "Eryri (1951) and Bannau Brycheiniog (1957)", "g84-pcnpa-about"),
     ("the highest rocks of Snowdon (Eryri)", "the highest rocks of Eryri", "g36-rbge-lloydia"),
     ("the Brecon Beacons National Park", "Bannau Brycheiniog National Park", "d1s-brecon-official erw-nce g73-indep-bethlehem"),
@@ -114,7 +116,8 @@ def fix_notes(S):
         for a, b in _NOTE_MAP.get(k, ()):
             if isinstance(new[0], str) and a in new[0]:
                 COUNT["notes"] += 1
-                new[0] = re.sub(re.escape(a) + r"(?!\w)", b, new[0])
+                bits, _ = CYR._split_quotes(new[0], 0)   # the note's own words only: a quotation keeps its Snowdon
+                new[0] = "".join(re.sub(re.escape(a) + r"(?!\w)", b, t) if ok else t for t, ok in bits)
         new = new[0] if isinstance(note, str) else tuple(new)
         if new != note:
             c["note"] = new

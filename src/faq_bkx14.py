@@ -75,7 +75,7 @@ FAQ = {
          "Pa flynyddoedd y mae oes y Normaniaid Morgan yn eu cwmpasu?",
          "Tua phedwar can mlynedd, o ddyfodiad y Normaniaid hyd frwydr Bosworth yn 1485, mewn tair rhan yn Llyfrgell y wefan."),
         ("What did the council answer Archbishop Peckham in 1282?",
-         "That the four cantrefs had been the inheritance of the princes since Brutus, that Yr Wyddfa had always been part of Wales, and that its people would never do homage to strangers who knew nothing of their language, laws and customs.",
+         "That the four cantrefs had been the inheritance of the princes since Brutus, that Eryri had always been part of Wales, and that its people would never do homage to strangers who knew nothing of their language, laws and customs.",
          "Beth a atebodd y cyngor i’r Archesgob Peckham yn 1282?",
          "Mai etifeddiaeth y tywysogion er Brutus oedd y pedwar cantref, i Eryri fod yn rhan o Gymru erioed, ac na wnâi ei phobl fyth wrogaeth i ddieithriaid na wyddent ddim am eu hiaith, eu cyfreithiau na’u harferion."),
         ("What was ‘the lamp in darkness’?",

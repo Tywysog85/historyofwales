@@ -193,7 +193,7 @@ ADD["legend:cantre"] = dict(
         "wedi bod rhwng y tir a’r môr, a bod y llifddorau wedi’u gadael ar agor drwy feddwdod. Gosododd Gaer Wyddno ar "
         "ddarn o dir garw saith milltir i’r gorllewin-ogledd-orllewin o Aberystwyth, ar ben Sarn Gynfelyn.[[cite:g65-wcd-gwyddno]]",
         "Rhoddodd Iolo Morganwg y bai ar Seithennin, ac yn 1803 William Owen Pughe oedd y cyntaf i wneud Seithennin yn "
-        "geidwad y morgloddiau a’r llifddorau. Felly dim ond tua dau can mlynedd yn ôl y setlwyd y ffurf y dywedir yr "
+        "geidwad y morgloddiau a’r llifddorau. Felly dim ond tua dau gan mlynedd yn ôl y setlwyd y ffurf y dywedir yr "
         "hanes ynddi ar frig y dudalen hon, y mur, y dorau a’r ceidwad yn y wledd, ar ben y gerdd lawer hŷn am y forwyn "
         "a’r ffynnon.[[cite:g65-wcd-gwyddno]]",
         "Erbyn hynny yr oedd gan y tir a foddwyd le yn y geiriaduron daearyddol hefyd. Disgrifiodd Samuel Lewis dir o "
