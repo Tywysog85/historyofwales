@@ -175,7 +175,7 @@ REFS = {
    (_W, "The Silver Mountain Experience", "Llywernog mine", "silvermountainexperience.co.uk",
     "The silver-lead mine near Ponterwyd, kept as a visitor attraction; temporarily closed in December 2026, so check the operator’s website for reopening news.",
     "Y fwynfa arian a phlwm ger Ponterwyd, a gedwir yn atyniad i ymwelwyr; ar gau dros dro ym mis Rhagfyr 2026, felly gwiriwch wefan y gweithredwr am newyddion am ailagor.",
-    "https://www.silvermountainexperience.co.uk/"),
+    None),   # 21 Dec 2026: the site's certificate is for another host, so it is not linked
  ]),
 }
 

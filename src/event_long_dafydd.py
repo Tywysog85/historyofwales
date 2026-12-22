@@ -14,6 +14,7 @@ from event_long_glyndwr import DAFYDD_NET, GWYNETH_THOMAS, fig, PD, SA2, SA4, _w
 from poembox import poem, cyng, links
 
 NET = "https://dafyddapgwilym.net/AnaServer?dafydd+{0}+poemEng.anv+topEl={0}"
+NET_CY = "https://dafyddapgwilym.net/AnaServer?dafydd+{0}+poem.anv+topEl={0}"   # the same poem, Welsh page
 # the Swansea edition's own number for each poem, and its address on the website
 POEMS = {14: 34252, 17: 41214, 22: 49530, 32: 73772, 34: 76555, 39: 86895, 45: 93523, 47: 96308, 57: 115316,
          73: 145738, 89: 173513, 91: 176891, 137: 252849}
@@ -25,7 +26,7 @@ def _src(n):
 
 
 def _box(n, t_en, t_cy, lines, en, cy):
-    return poem((t_en, t_cy), lines, en, cy, _src(n), NET.format(POEMS[n]))
+    return poem((t_en, t_cy), lines, en, cy, _src(n), (NET.format(POEMS[n]), NET_CY.format(POEMS[n])))
 
 
 def _line(n, line_no, t_en, t_cy):
@@ -35,7 +36,7 @@ def _line(n, line_no, t_en, t_cy):
 def _net(n, cy_title, en_title, note_en, note_cy):
     return dict(short=("Dafydd ap Gwilym.net", "Dafydd ap Gwilym.net"), t=f"{n}. {cy_title} ({en_title})",
                 by=("Dafydd Johnston and others (eds), Swansea University", "Dafydd Johnston ac eraill (gol.), Prifysgol Abertawe"),
-                note=(note_en, note_cy), url=NET.format(POEMS[n]))
+                note=(note_en, note_cy), url=NET.format(POEMS[n]), url_cy=NET_CY.format(POEMS[n]))
 
 
 def _cywiki(t, note_en, note_cy, slug):

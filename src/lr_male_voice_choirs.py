@@ -22,7 +22,7 @@ _ELE = "https://biography.wales/article/s-ROBE-ELE-1825"
 _IEU = "https://biography.wales/article/s-ROBE-JOH-1822"
 _DJ = "https://biography.wales/article/s-JAME-DAN-1847"
 _JH = "https://biography.wales/article/s1-HUGH-JOH-1873"
-_ORPH = "https://morristonorpheus.com/the-story-of-the-choir-1935-85"
+_ORPH = "https://www.morristonorpheus.com/about/"
 
 _K = "lr-choir-"
 
@@ -79,11 +79,26 @@ CITES = dict([
          "Born at Dowlais in 1873; went into the pit at twelve and rose to be an official of the Great Western colliery, Pontypridd; deacon and precentor at Salem; wrote ‘Cwm Rhondda’ for the anniversary services at Capel Rhondda, Pontypridd, in 1907.",
          "Ganed yn Nowlais yn 1873; aeth i’r pwll yn ddeuddeg oed a chodi’n swyddog yng nglofa’r Great Western, Pontypridd; diacon a chodwr canu yn Salem; ysgrifennodd ‘Cwm Rhondda’ ar gyfer cyrddau blynyddol Capel Rhondda, Pontypridd, yn 1907.",
          _JH),
-    _src("orph", "Morriston Orpheus Choir, history", "Côr Orffews Treforys, hanes",
+    _src("orph", "Morriston Orpheus Choir, about", "Côr Orffews Treforys, amdanom",
+         "About – The Morriston Orpheus", "Morriston Orpheus Choir", "Côr Orffews Treforys",
+         "Since its beginning in April 1935, under the baton and guidance of Ivor E. Sims, the Morriston Orpheus Male Choir has kept to its ethos of ‘making music joyously’; it has an international reputation and is known as the Ambassadors of Song.",
+         "Ers ei ddechrau ym mis Ebrill 1935, dan faton ac arweiniad Ivor E. Sims, mae Côr Meibion Orffews Treforys wedi cadw at ei arwyddair ‘making music joyously’ (gwneud miwsig yn llawen); mae ganddo enw da rhyngwladol ac fe’i gelwir yn Llysgenhadon y Gân.",
+         _ORPH),
+    _src("orph-hist", "Morriston Orpheus Choir, history", "Côr Orffews Treforys, hanes",
          "The Choir 1935–1985", "Morriston Orpheus Choir", "Côr Orffews Treforys",
          "The choir held its first rehearsal in Morriston in April 1935 under its founder conductor Ivor E. Sims; it won its first National Eisteddfod in 1937; in 1963 it bought Nazareth chapel and made it its home, the Ivor E. Sims Memorial Hall.",
          "Cynhaliodd y côr ei ymarfer cyntaf yn Nhreforys ym mis Ebrill 1935 dan ei arweinydd a’i sylfaenydd Ivor E. Sims; enillodd ei Eisteddfod Genedlaethol gyntaf yn 1937; yn 1963 prynodd gapel Nasareth a’i wneud yn gartref, Neuadd Goffa Ivor E. Sims.",
-         _ORPH),
+         None),   # the choir's old history page (morristonorpheus.com/the-story-of-the-choir-1935-85) is gone (404); kept without a link (21 Dec 2026)
+    _src("orph-naz", "People’s Collection Wales, Nazareth Chapel, Morriston", "Casgliad y Werin Cymru, Capel Nasareth, Treforys",
+         "Nazareth Chapel, Cwm Bath Road / Horeb Road, Morriston, Swansea, Glamorgan", "John Ball, People’s Collection Wales", "John Ball, Casgliad y Werin Cymru",
+         "Nazareth Calvinistic Methodist chapel was built in 1892–99 by the architect William Williams of Swansea; in 1963 the Morriston Orpheus Choir bought the chapel and turned it into its permanent home, named by unanimous decision the Ivor E. Sims Memorial Hall; craftsmen from the choir’s own ranks redecorated and partly rebuilt it, and it was the choir’s home until the building burnt down in 1980.",
+         "Codwyd capel Methodistiaid Calfinaidd Nasareth yn 1892–99 gan y pensaer William Williams o Abertawe; yn 1963 prynodd Côr Orffews Treforys y capel a’i droi’n gartref parhaol iddo, a’i enwi’n unfrydol yn Neuadd Goffa Ivor E. Sims; crefftwyr o rengoedd y côr ei hun a’i hailaddurnodd a’i ailgodi’n rhannol, a bu’n gartref i’r côr nes i’r adeilad losgi yn 1980.",
+         "https://www.peoplescollection.wales/items/1602661"),
+    _src("orph-mmvc", "Mansfield Male Voice Choir, 2026", "Côr Meibion Mansfield, 2026",
+         "Mansfield and Morriston – Magnificent!", "Mansfield Male Voice Choir", "Côr Meibion Mansfield",
+         "On a joint concert with the Morriston Orpheus Choir: in its early days the choir concentrated on competitions and local concerts; in 1937 it had its first success at the Royal National Eisteddfod in Machynlleth, and went on to win at the National on six further occasions; it broadcasts regularly on radio and television and has made over fifty recordings.",
+         "Am gyngerdd ar y cyd â Chôr Orffews Treforys: yn ei ddyddiau cynnar canolbwyntiai’r côr ar gystadlaethau a chyngherddau lleol; yn 1937 cafodd ei lwyddiant cyntaf yn yr Eisteddfod Genedlaethol ym Machynlleth, ac aeth ymlaen i ennill yn y Genedlaethol chwe gwaith arall; mae’n darlledu’n gyson ar radio a theledu ac wedi gwneud dros hanner cant o recordiau.",
+         "https://www.mansfieldmvc.co.uk/mansfield-and-morriston-magnificent/"),
     _src("vos", "Gareth Williams, Valleys of Song", "Gareth Williams, Valleys of Song",
          "Valleys of Song: Music and Society in Wales, 1840–1914", "Gareth Williams, University of Wales Press, 1998 (in my own words)",
          "Gareth Williams, Gwasg Prifysgol Cymru, 1998 (yn fy ngeiriau fy hun)",
@@ -135,9 +150,9 @@ P_EN = [
     "The second is the tune ‘Cwm Rhondda’, written by John Hughes, the colliery official and chapel precentor, for the anniversary services at Capel Rhondda, Pontypridd, in 1907.[[cite:" + _K + "jh]] Sung to William Williams Pantycelyn’s great hymn ‘Arglwydd, arwain trwy’r anialwch’, or in English as ‘Guide me, O thou great Jehovah’, it has gone round the world, and its rising ‘Bread of heaven’ is known in places that have never heard of the Rhondda.",
     "Alongside the hymns came the songs: ‘Myfanwy’, which Treorchy sang to win its first prize in 1883, the anthem ‘Hen Wlad fy Nhadau’, the folk songs, the operatic choruses and the great test pieces of the eisteddfod. A male choir’s concert is a whole history of Welsh music in an evening.",
     "## Morriston and the Orpheus",
-    "Some of the most famous choirs of all came later. In April 1935, at Morriston near Swansea, the conductor Ivor E. Sims held the first rehearsal of a new choir, the Morriston Orpheus.[[cite:" + _K + "orph]] It won its first National Eisteddfod in 1937 and went on to become one of the best-known choirs in the world, recording, broadcasting and touring far and wide.[[cite:" + _K + "orph]]",
+    "Some of the most famous choirs of all came later. In April 1935, at Morriston near Swansea, the conductor Ivor E. Sims held the first rehearsal of a new choir, the Morriston Orpheus.[[cite:" + _K + "orph]] It won its first National Eisteddfod in 1937 and went on to become one of the best-known choirs in the world, recording, broadcasting and touring far and wide.[[cite:" + _K + "orph-hist," + _K + "orph-mmvc," + _K + "orph]]",
     "!! holy-tabernacl",
-    "Morriston was a fitting home. It was the town where Daniel James had worked in the ironworks and where he died in 1920,[[cite:" + _K + "dj]] and it is the home of the Tabernacl, the great chapel often called the cathedral of Welsh Nonconformity. In 1963 the Orpheus bought the old Nazareth chapel in the town and made it the choir’s own home, the Ivor E. Sims Memorial Hall.[[cite:" + _K + "orph]] So the story came full circle: the choirs born in the chapels made their home in a chapel once more.",
+    "Morriston was a fitting home. It was the town where Daniel James had worked in the ironworks and where he died in 1920,[[cite:" + _K + "dj]] and it is the home of the Tabernacl, the great chapel often called the cathedral of Welsh Nonconformity. In 1963 the Orpheus bought the old Nazareth chapel in the town and made it the choir’s own home, the Ivor E. Sims Memorial Hall.[[cite:" + _K + "orph-hist," + _K + "orph-naz]] So the story came full circle: the choirs born in the chapels made their home in a chapel once more.",
     "## The Choirs Today",
     "The world has changed around the choirs. The pits have closed, the ironworks and tinplate works have gone, and many chapels have shut their doors. Yet the male voice choirs of Wales are still here. Treorchy, Morriston and scores of other choirs still rehearse two nights a week, still compete at the National Eisteddfod, and still travel to sing wherever they are asked.",
     "!! place-stadiwm",
@@ -188,9 +203,9 @@ P_CY = [
     "Yr ail yw’r dôn ‘Cwm Rhondda’, a ysgrifennwyd gan John Hughes, y swyddog glofa a’r codwr canu, ar gyfer cyrddau blynyddol Capel Rhondda, Pontypridd, yn 1907.[[cite:" + _K + "jh]] Wedi’i chanu ar emyn mawr William Williams Pantycelyn, ‘Arglwydd, arwain trwy’r anialwch’, neu yn Saesneg fel ‘Guide me, O thou great Jehovah’, mae wedi mynd o amgylch y byd, ac adwaenir ei ‘Bread of heaven’ esgynnol mewn lleoedd na chlywsant erioed am y Rhondda.",
     "Ochr yn ochr â’r emynau daeth y caneuon: ‘Myfanwy’, a ganodd Treorci i ennill ei wobr gyntaf yn 1883, yr anthem ‘Hen Wlad fy Nhadau’, y caneuon gwerin, y corawdau opera a darnau prawf mawr yr eisteddfod. Mae cyngerdd côr meibion yn hanes cyfan o gerddoriaeth Cymru mewn noson.",
     "## Treforys a’r Orffews",
-    "Daeth rhai o’r corau enwocaf oll yn ddiweddarach. Ym mis Ebrill 1935, yn Nhreforys ger Abertawe, cynhaliodd yr arweinydd Ivor E. Sims ymarfer cyntaf côr newydd, Côr Orffews Treforys.[[cite:" + _K + "orph]] Enillodd ei Eisteddfod Genedlaethol gyntaf yn 1937 ac aeth ymlaen i fod yn un o gorau mwyaf adnabyddus y byd, yn recordio, yn darlledu ac yn teithio ymhell ac agos.[[cite:" + _K + "orph]]",
+    "Daeth rhai o’r corau enwocaf oll yn ddiweddarach. Ym mis Ebrill 1935, yn Nhreforys ger Abertawe, cynhaliodd yr arweinydd Ivor E. Sims ymarfer cyntaf côr newydd, Côr Orffews Treforys.[[cite:" + _K + "orph]] Enillodd ei Eisteddfod Genedlaethol gyntaf yn 1937 ac aeth ymlaen i fod yn un o gorau mwyaf adnabyddus y byd, yn recordio, yn darlledu ac yn teithio ymhell ac agos.[[cite:" + _K + "orph-hist," + _K + "orph-mmvc," + _K + "orph]]",
     "!! holy-tabernacl",
-    "Roedd Treforys yn gartref addas. Dyma’r dref lle bu Daniel James yn gweithio yn y gwaith haearn a lle bu farw yn 1920,[[cite:" + _K + "dj]] ac yma mae’r Tabernacl, y capel mawr a elwir yn aml yn eglwys gadeiriol Anghydffurfiaeth Cymru. Yn 1963 prynodd yr Orffews hen gapel Nasareth yn y dref a’i wneud yn gartref i’r côr, Neuadd Goffa Ivor E. Sims.[[cite:" + _K + "orph]] Felly daeth y stori’n gylch cyfan: gwnaeth y corau a aned yn y capeli eu cartref mewn capel unwaith eto.",
+    "Roedd Treforys yn gartref addas. Dyma’r dref lle bu Daniel James yn gweithio yn y gwaith haearn a lle bu farw yn 1920,[[cite:" + _K + "dj]] ac yma mae’r Tabernacl, y capel mawr a elwir yn aml yn eglwys gadeiriol Anghydffurfiaeth Cymru. Yn 1963 prynodd yr Orffews hen gapel Nasareth yn y dref a’i wneud yn gartref i’r côr, Neuadd Goffa Ivor E. Sims.[[cite:" + _K + "orph-hist," + _K + "orph-naz]] Felly daeth y stori’n gylch cyfan: gwnaeth y corau a aned yn y capeli eu cartref mewn capel unwaith eto.",
     "## Y Corau Heddiw",
     "Mae’r byd wedi newid o gwmpas y corau. Caeodd y pyllau, aeth y gweithfeydd haearn a thun, a chaeodd llawer capel ei ddrysau. Eto mae corau meibion Cymru yma o hyd. Mae Treorci, Treforys a sgoriau o gorau eraill yn dal i ymarfer ddwy noson yr wythnos, yn dal i gystadlu yn yr Eisteddfod Genedlaethol, ac yn dal i deithio i ganu lle bynnag y gofynnir iddynt.",
     "!! place-stadiwm",
@@ -230,7 +245,10 @@ WIRE = {
               (_W, "Treorchy Male Choir", "History, 1883–1943", "online",
                "Myfanwy in 1883, Llanelli and Windsor in 1895, and the Royal Welsh Male Choir.",
                "Myfanwy yn 1883, Llanelli a Windsor yn 1895, a’r Côr Meibion Cymreig Brenhinol.", _TRE),
-              (_W, "Morriston Orpheus Choir", "The Choir 1935–1985", "online",
-               "The founding of the Orpheus under Ivor Sims and its home in Nazareth chapel.",
-               "Sefydlu’r Orffews dan Ivor Sims a’i gartref yng nghapel Nasareth.", _ORPH)]),
+              (_W, "Morriston Orpheus Choir", "About – The Morriston Orpheus", "online",
+               "The founding of the Orpheus in April 1935 under Ivor E. Sims, and the choir today.",
+               "Sefydlu’r Orffews ym mis Ebrill 1935 dan Ivor E. Sims, a’r côr heddiw.", _ORPH),
+              (_W, "John Ball", "Nazareth Chapel, Morriston", "People’s Collection Wales",
+               "The chapel the Orpheus bought in 1963 and made its home, the Ivor E. Sims Memorial Hall.",
+               "Y capel a brynodd yr Orffews yn 1963 a’i wneud yn gartref, Neuadd Goffa Ivor E. Sims.", "https://www.peoplescollection.wales/items/1602661")]),
 }

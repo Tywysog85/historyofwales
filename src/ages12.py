@@ -317,14 +317,14 @@ LONG = {
    "His great work was the Welsh circulating schools. A teacher would stay in a parish for three months or so, usually in winter when farm work was light, teaching children and grown men and women to read the Bible in Welsh, and then move on to the next parish. By 1737 there were 37 schools with 2,400 scholars. Each year he reported their progress in Welch Piety, and by his death the schools had numbered 3,495 and taught more than 158,000 scholars.[[cite:ag-dwb-gjones]] With his friend and patron Bridget Bevan of Laugharne, who carried the schools on after him until 1779, he made the Welsh a nation of readers.[[cite:ag-dwb-gjones,ag-ciw-llanddowror]]",
    "He died at Madam Bevan’s home in Laugharne on 8 April 1761 and was buried at Llanddowror church.[[cite:ag-dwb-gjones]]",
    "## Llanddowror today",
-   "The church of St Teilo stands beside the A477, about two miles south-west of St Clears. Its west tower is late medieval and its font of the fifteenth century; the rest was rebuilt in 1865.[[cite:ag-ciw-llanddowror]]"],
+   "The church of St Teilo stands beside the A477, about two miles south-west of St Clears. Its west tower is late medieval and its font of the fifteenth century; the rest was rebuilt in 1865.[[cite:ag-ciw-llanddowror,ag-cadw-llanddowror]]"],
   ["## Rheithor Llanddowror",
    "Ganed Griffith Jones yn 1683 ym mhlwyf Penboyr yn Sir Gaerfyrddin. Fe’i hordeiniwyd yn 1708, a daeth yn rheithor Llanddowror yn 1716, wedi’i benodi gan ei noddwr Syr John Philipps o Gastell Pictwn.[[cite:ag-dwb-gjones]]",
    "## Yr ysgolion cylchynol",
    "Ei waith mawr oedd ysgolion cylchynol Cymru. Arhosai athro mewn plwyf am ryw dri mis, fel arfer yn y gaeaf pan oedd gwaith y fferm yn ysgafn, gan ddysgu plant a dynion a merched mewn oed i ddarllen y Beibl yn Gymraeg, ac yna symud ymlaen i’r plwyf nesaf. Erbyn 1737 roedd 37 o ysgolion a 2,400 o ddisgyblion. Bob blwyddyn adroddai eu hynt yn Welch Piety, ac erbyn ei farw roedd 3,495 o ysgolion wedi bod, ac roeddent wedi dysgu dros 158,000 o ddisgyblion.[[cite:ag-dwb-gjones]] Gyda’i gyfaill a’i noddwr Bridget Bevan o Dalacharn, a gariodd yr ysgolion ymlaen ar ei ôl hyd 1779, gwnaeth y Cymry yn genedl o ddarllenwyr.[[cite:ag-dwb-gjones,ag-ciw-llanddowror]]",
    "Bu farw yng nghartref Madam Bevan yn Nhalacharn ar 8 Ebrill 1761, a’i gladdu yn eglwys Llanddowror.[[cite:ag-dwb-gjones]]",
    "## Llanddowror heddiw",
-   "Saif eglwys Teilo Sant wrth ymyl yr A477, tua dwy filltir i’r de-orllewin o Sanclêr. Mae ei thŵr gorllewinol o ddiwedd yr Oesoedd Canol a’i bedyddfaen o’r bymthegfed ganrif; ailadeiladwyd y gweddill yn 1865.[[cite:ag-ciw-llanddowror]]"]),
+   "Saif eglwys Teilo Sant wrth ymyl yr A477, tua dwy filltir i’r de-orllewin o Sanclêr. Mae ei thŵr gorllewinol o ddiwedd yr Oesoedd Canol a’i bedyddfaen o’r bymthegfed ganrif; ailadeiladwyd y gweddill yn 1865.[[cite:ag-ciw-llanddowror,ag-cadw-llanddowror]]"]),
  "pantycelyn": (
   ["## The hymn writer’s home",
    "Pantycelyn is a farmhouse down a lane near Pentre-tŷ-gwyn, a few miles from Llandovery. It was the family home of Dorothy Williams, mother of William Williams, and he lived here from his marriage in 1748 or 1749 until his death in 1791. The house may go back to the late sixteenth century, and it has stayed in the family ever since.[[cite:ag-lb-pantycelyn]]",
@@ -381,6 +381,11 @@ CITES = {
      note=("Late medieval west tower, the rest rebuilt in 1865 by Thomas David of Laugharne; a 15th-century font; on the A477 about 2 miles south-west of St Clears; Griffith Jones and Bridget Bevan began the circulating schools.",
            "Tŵr gorllewinol o ddiwedd yr Oesoedd Canol, y gweddill wedi’i ailgodi yn 1865 gan Thomas David o Dalacharn; bedyddfaen o’r 15fed ganrif; ar yr A477 tua 2 filltir i’r de-orllewin o Sanclêr; dechreuodd Griffith Jones a Bridget Bevan yr ysgolion cylchynol."),
      url=None, lang="en"),   # the old Church Heritage Record system is gone (404, no copy found); kept as a reference without a link (audit 21 Dec 2026)
+ # Cadw's own record for the same church (audit 21 Dec 2026); its note holds only what the Cadw report says.
+ "ag-cadw-llanddowror": dict(short=("Cadw", "Cadw"), t="Listed building 9396: Church of Saint Teilo, Llanddowror", by=("Cadw, full report for listed buildings", "Cadw, adroddiad llawn ar adeiladau rhestredig"),
+     note=("Grade II, listed 30 November 1966; on the west side of the A477 near the centre of Llanddowror village; a late medieval west tower, the rest entirely rebuilt in 1865 to designs of Thomas David of Laugharne, keeping the tomb slab and wall monument of Griffith Jones and the wall monument of Bridget Bevan; a 15th-century octagonal font.",
+           "Gradd II, rhestrwyd 30 Tachwedd 1966; ar ochr orllewinol yr A477 ger canol pentref Llanddowror; tŵr gorllewinol o ddiwedd yr Oesoedd Canol, a’r gweddill wedi’i ailgodi’n llwyr yn 1865 i gynllun Thomas David o Dalacharn, gan gadw carreg fedd a chofeb Griffith Jones a chofeb Bridget Bevan; bedyddfaen wythonglog o’r 15fed ganrif."),
+     url="https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=9396", lang="en"),
  "ag-lb-pantycelyn": dict(short=("British Listed Buildings", "British Listed Buildings"), t="Pantycelyn Farmhouse, Llanfair-ar-y-bryn",
      by=("British Listed Buildings, from the Cadw listing (10905)", "British Listed Buildings, o restriad Cadw (10905)"),
      note=("Grade II*; down a lane east of Pentre-tŷ-gwyn; the family home of Dorothy Williams, mother of William Williams; he lived there from his marriage in 1748 or 1749 until his death; possibly late 16th-century; still in the family.",

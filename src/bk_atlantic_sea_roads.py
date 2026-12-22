@@ -132,10 +132,10 @@ CITES = dict([
          "Un o grŵp o gromlechi porth a godwyd o gwmpas y nentydd sy’n bwydo Nyfer tua 6,000 o flynyddoedd yn ôl; mae ei faen capan o tua 16 tunnell yn gorffwys ar dri maen unionsyth tua 2.5 metr o uchder.",
          "https://coflein.gov.uk/en/site/101450"),
     _src("barnenez", "Centre des monuments nationaux: Barnenez", "Centre des monuments nationaux: Barnenez",
-         "Cairn de Barnenez", "Ministère de la Culture, Centre des monuments nationaux", "Gweinyddiaeth Diwylliant Ffrainc, Centre des monuments nationaux",
+         "Monumental architecture: the great cairn of Barnenez", "Centre des monuments nationaux", "Centre des monuments nationaux",
          "The great cairn of Barnenez in Finistère, built in the New Stone Age, among the oldest monuments of Europe, with eleven passage graves under one long cairn, each with its own passage.",
          "Carnedd fawr Barnenez yn Finistère, a godwyd yn Oes Newydd y Cerrig, ymhlith henebion hynaf Ewrop, ag un ar ddeg o feddau cyntedd dan un garnedd hir, pob un â’i gyntedd ei hun.",
-         "https://www.barnenez.fr/en/discover/history-of-the-barnenez-cairn"),   # the monument's own Centre des monuments nationaux site; the culture.gouv.fr page went (404, audit 21 Dec 2026)
+         "https://www.barnenez.fr/en/discover/monumental-architecture"),   # the monument's own Centre des monuments nationaux site; the culture.gouv.fr page went (404, audit 21 Dec 2026)
     _src("gavrinis", "Ministère de la Culture: the megaliths of Morbihan", "Gweinyddiaeth Diwylliant Ffrainc: meini mawr Morbihan",
          "Gavrinis: an exceptional monument", "Ministère de la Culture, Mégalithes du Morbihan", "Gweinyddiaeth Diwylliant Ffrainc, Mégalithes du Morbihan",
          "The passage grave on the island of Gavrinis in the Gulf of Morbihan, its passage and chamber lined with slabs carved over almost every face with curving lines, among the richest megalithic art in Europe.",

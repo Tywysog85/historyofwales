@@ -128,6 +128,18 @@ CITES = dict([
         "Corff yr eglwys yw’r rhan gynharaf, o tua 1140, yn gynnar yn nheyrnasiad Owain Gwynedd; ychwanegwyd y tŵr canol a’r "
         "croesfreichiau yn 1160–70; mae bwa dwyreiniol y groesfa’n isel a phlaen, a’r bwa gorllewinol wedi’i gerfio’n gyfoethog."),
        None),   # the old Church Heritage Record system is gone (404, no copy found); kept as a reference without a link (audit 21 Dec 2026)
+    # Cadw's own listed-building record for the same church (audit 21 Dec 2026); its note holds only what the Cadw report says.
+    _c("g5c7-cadw-penmon-church",
+       ("Cadw", "Cadw"),
+       "Listed building 5525: Priory Church of St Seiriol, Penmon",
+       ("Cadw, full report for listed buildings", "Cadw, adroddiad llawn ar adeiladau rhestredig"),
+       ("Grade I, listed 30 January 1968; the oldest part of the present building is the nave, built early in the reign of Owain "
+        "Gwynedd, about 1140, and the central tower and transepts were added in 1160–70; of the crossing arches the eastern has square jambs "
+        "and a plain impost, while the western has carved capitals and imposts enriched with semicircles, triangles and zigzags.",
+        "Gradd I, rhestrwyd 30 Ionawr 1968; y rhan hynaf o’r adeilad presennol yw’r corff, a godwyd yn gynnar yn nheyrnasiad Owain "
+        "Gwynedd, tua 1140, ac ychwanegwyd y tŵr canol a’r croesfreichiau yn 1160–70; o fwâu’r groesfa mae gan yr un dwyreiniol ystlysbyst sgwâr "
+        "a maen cynnal plaen, a chapanau cerfiedig gan yr un gorllewinol, a’i feini cynnal wedi’u haddurno â hanner cylchoedd, trionglau a phatrwm igam-ogam."),
+       "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=5525"),
     # Jesus College
     _c("g5c7-vch-jesus",
        ("Victoria County History, Oxford", "Victoria County History, Rhydychen"),
@@ -557,7 +569,7 @@ WOVEN["event:Gruffudd ap Cynan rebuilds Gwynedd"] = dict(en=[
     "## Penmon, Aberdaron and Tywyn",
     "His example may also have stirred the old religious communities of Gwynedd to renew their own ancient sanctuaries, and so to give the land the Norman churches of Penmon, Aberdaron and Tywyn, which still stand in large measure as they were built.[[cite:g2c-lloyd-churches]]",
     "!! holy-penmon",
-    "Penmon’s own story was already old. St Seiriol founded a monastery there in the sixth century, and his holy well beside it is thought to go back to his time. Inside the church, which still serves its parish, stands a great carved stone cross of the tenth century, its shaft cut with frets and plaits.[[cite:g5c7-cadw-penmon]] The nave of the church is dated to about 1140 and its central tower and transepts to 1160–70, so the building rose in the years of Gruffudd’s sons, with a richly carved arch on the western side of the crossing.[[cite:g5c7-ciw-penmon]] In the thirteenth century Penmon became a priory of Augustinian canons, and most of the priory buildings beside the church date from then, with a dovecote of the fifteenth century close by.[[cite:g5c7-cadw-penmon]]",
+    "Penmon’s own story was already old. St Seiriol founded a monastery there in the sixth century, and his holy well beside it is thought to go back to his time. Inside the church, which still serves its parish, stands a great carved stone cross of the tenth century, its shaft cut with frets and plaits.[[cite:g5c7-cadw-penmon]] The nave of the church is dated to about 1140 and its central tower and transepts to 1160–70, so the building rose in the years of Gruffudd’s sons, with a richly carved arch on the western side of the crossing.[[cite:g5c7-ciw-penmon,g5c7-cadw-penmon-church]] In the thirteenth century Penmon became a priory of Augustinian canons, and most of the priory buildings beside the church date from then, with a dovecote of the fifteenth century close by.[[cite:g5c7-cadw-penmon]]",
     "Anyone who visits Penmon today, at the eastern tip of Anglesey, or the church on the shore at Aberdaron, stands in the kind of building that the Life’s writer saw rising across Gwynedd.",
     "## The Poet of Aberffraw",
     "A court at peace was a court full of song. Meilyr Brydydd was the pencerdd, the chief poet, of Gruffudd’s court at Aberffraw, and he is counted the first of the Poets of the Princes. In his elegy for Gruffudd, J. E. Lloyd heard the first voice in Welsh poetry of the reawakening that came with the rise of the princes of Gwynedd. In his own death-bed poem Meilyr asks to be buried on Bardsey.[[cite:pm-meilyr-dwb]]",
@@ -606,7 +618,7 @@ WOVEN["event:Gruffudd ap Cynan rebuilds Gwynedd"] = dict(en=[
     "## Penmon, Aberdaron a Thywyn",
     "Efallai hefyd i’w esiampl symbylu hen gymunedau crefyddol Gwynedd i adnewyddu eu llannau hynafol eu hunain, a rhoi felly i’r wlad eglwysi Normanaidd Penmon, Aberdaron a Thywyn, sy’n sefyll o hyd i raddau helaeth fel y’u codwyd.[[cite:g2c-lloyd-churches]]",
     "!! holy-penmon",
-    "Roedd hanes Penmon ei hun eisoes yn hen. Sefydlodd Sant Seiriol fynachlog yno yn y chweched ganrif, a chredir bod ei ffynnon sanctaidd gerllaw yn mynd yn ôl i’w amser ef. Yn yr eglwys, sy’n dal i wasanaethu ei phlwyf, saif croes garreg gerfiedig fawr o’r ddegfed ganrif, a’i choes wedi’i thorri â phlethau.[[cite:g5c7-cadw-penmon]] Dyddir corff yr eglwys i tua 1140 a’r tŵr canol a’r croesfreichiau i 1160–70, felly cododd yr adeilad ym mlynyddoedd meibion Gruffudd, gyda bwa wedi’i gerfio’n gyfoethog ar ochr orllewinol y groesfa.[[cite:g5c7-ciw-penmon]] Yn y drydedd ganrif ar ddeg daeth Penmon yn briordy i ganoniaid Awstinaidd, a daw’r rhan fwyaf o adeiladau’r priordy wrth yr eglwys o’r cyfnod hwnnw, gyda cholomendy o’r bymthegfed ganrif gerllaw.[[cite:g5c7-cadw-penmon]]",
+    "Roedd hanes Penmon ei hun eisoes yn hen. Sefydlodd Sant Seiriol fynachlog yno yn y chweched ganrif, a chredir bod ei ffynnon sanctaidd gerllaw yn mynd yn ôl i’w amser ef. Yn yr eglwys, sy’n dal i wasanaethu ei phlwyf, saif croes garreg gerfiedig fawr o’r ddegfed ganrif, a’i choes wedi’i thorri â phlethau.[[cite:g5c7-cadw-penmon]] Dyddir corff yr eglwys i tua 1140 a’r tŵr canol a’r croesfreichiau i 1160–70, felly cododd yr adeilad ym mlynyddoedd meibion Gruffudd, gyda bwa wedi’i gerfio’n gyfoethog ar ochr orllewinol y groesfa.[[cite:g5c7-ciw-penmon,g5c7-cadw-penmon-church]] Yn y drydedd ganrif ar ddeg daeth Penmon yn briordy i ganoniaid Awstinaidd, a daw’r rhan fwyaf o adeiladau’r priordy wrth yr eglwys o’r cyfnod hwnnw, gyda cholomendy o’r bymthegfed ganrif gerllaw.[[cite:g5c7-cadw-penmon]]",
     "Mae pwy bynnag sy’n ymweld â Phenmon heddiw, ar benrhyn dwyreiniol Môn, neu â’r eglwys ar lan y môr yn Aberdaron, yn sefyll yn yr union fath o adeilad a welodd awdur y Fuchedd yn codi ar draws Gwynedd.",
     "## Bardd Aberffraw",
     "Llys llawn cân oedd llys mewn heddwch. Meilyr Brydydd oedd pencerdd llys Gruffudd yn Aberffraw, ac fe’i hystyrir y cyntaf o Feirdd y Tywysogion. Yn ei farwnad i Ruffudd, clywodd J. E. Lloyd y llais cyntaf mewn barddoniaeth Gymraeg i’r adfywiad a ddaeth gyda thwf tywysogion Gwynedd. Yn ei farwysgafn ei hun mae Meilyr yn gofyn am gael ei gladdu yn Enlli.[[cite:pm-meilyr-dwb]]",

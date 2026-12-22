@@ -70,10 +70,14 @@ REFS = {
     "Her life, the conferences of 1923, the local organisers and the deputation to America.",
     "Ei bywyd, cynadleddau 1923, y trefnwyr lleol a’r ddirprwyaeth i America.",
     "https://biography.wales/article/s14-ELLI-JAN-1873"),
-   (_W, "The National Archives", "How Findmypast is helping us provide access to the 1921 Census", "blog.nationalarchives.gov.uk",
-    "The census of 19 June 1921, online since 6 January 2022, and free to view at Aberystwyth.",
-    "Cyfrifiad 19 Mehefin 1921, ar-lein ers 6 Ionawr 2022, ac am ddim i’w weld yn Aberystwyth.",
-    "https://blog.nationalarchives.gov.uk/how-findmypast-is-helping-us-provide-access-to-the-1921-census/"),
+   (_W, "UK Parliament", "Census: written question 116026 (2022)", "questions-statements.parliament.uk",
+    "The 1921 census online since 6 January 2022 with Findmypast, and free to view at Aberystwyth.",
+    "Cyfrifiad 1921 ar-lein ers 6 Ionawr 2022 gyda Findmypast, ac am ddim i’w weld yn Aberystwyth.",
+    "https://questions-statements.parliament.uk/written-questions/detail/2022-02-01/116026/"),
+   (_W, "National Records of Scotland", "Census 1921", "nrscotland.gov.uk",
+    "Why the 1921 census was taken on Sunday 19 June.",
+    "Pam y cymerwyd cyfrifiad 1921 ddydd Sul 19 Mehefin.",
+    "https://nrscotland.gov.uk/learning-and-events/research-guides/census-1921/"),
  ]),
 }
 
@@ -83,11 +87,18 @@ def _src(key, short_en, short_cy, t, by_en, by_cy, en, cy, url=None, lang="en"):
 
 
 CITES = dict([
-    _src("pg-tna-1921", "The National Archives", "Yr Archifau Gwladol",
-         "How Findmypast is helping us provide access to the 1921 Census", "The National Archives blog", "Blog yr Archifau Gwladol",
-         "The census of England and Wales was taken on 19 June 1921 and put online with Findmypast on 6 January 2022; it can be seen free at The National Archives, the National Library of Wales in Aberystwyth and Manchester Central Library.",
-         "Cymerwyd cyfrifiad Cymru a Lloegr ar 19 Mehefin 1921 a’i roi ar-lein gyda Findmypast ar 6 Ionawr 2022; gellir ei weld am ddim yn yr Archifau Gwladol, yn Llyfrgell Genedlaethol Cymru yn Aberystwyth ac yn Llyfrgell Ganolog Manceinion.",
-         "https://blog.nationalarchives.gov.uk/how-findmypast-is-helping-us-provide-access-to-the-1921-census/"),
+    # The National Archives blog post went (410, audit 21 Dec 2026): a written answer in Parliament for the release, the
+    # Findmypast partnership and free viewing, and National Records of Scotland for the census day itself.
+    _src("pg-tna-1921", "UK Parliament, 2022", "Senedd y DU, 2022",
+         "Census: written question 116026, answered February 2022", "UK Parliament, written questions and answers", "Senedd y DU, cwestiynau ac atebion ysgrifenedig",
+         "The 1921 Census for England and Wales was released on 6 January 2022 by The National Archives and its partner Findmypast; it is free to view at The National Archives in Kew, Manchester Central Library and the National Library of Wales in Aberystwyth.",
+         "Rhyddhawyd Cyfrifiad 1921 Cymru a Lloegr ar 6 Ionawr 2022 gan yr Archifau Gwladol a’u partner Findmypast; mae am ddim i’w weld yn yr Archifau Gwladol yn Kew, Llyfrgell Ganolog Manceinion a Llyfrgell Genedlaethol Cymru yn Aberystwyth.",
+         "https://questions-statements.parliament.uk/written-questions/detail/2022-02-01/116026/"),
+    _src("pg-nrs-1921", "National Records of Scotland", "Cofnodion Cenedlaethol yr Alban",
+         "Census 1921 (research guide)", "National Records of Scotland", "Cofnodion Cenedlaethol yr Alban",
+         "The 1921 census was due to be taken on 24 April but, because of industrial unrest, was postponed until Sunday 19 June.",
+         "Roedd cyfrifiad 1921 i fod i’w gymryd ar 24 Ebrill ond, oherwydd anghydfod diwydiannol, fe’i gohiriwyd tan ddydd Sul 19 Mehefin.",
+         "https://nrscotland.gov.uk/learning-and-events/research-guides/census-1921/"),
     _src("pg-parl-1918", "UK Parliament", "Senedd y DU",
          "Representation of the People Act 1918", "UK Parliament, Living Heritage", "Senedd y DU, Living Heritage",
          "The Act gave the vote to women over the age of 30 who met a property qualification, and to almost all men over 21.",

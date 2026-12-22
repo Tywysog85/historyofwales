@@ -255,7 +255,7 @@ _c("u0712b-gg-davies", ("Grace’s Guide", "Grace’s Guide"), "Davies Brothers 
     "(South Wales Daily News, 10 April 1900); in 1906 the firm was acquired by Stepney Spare Motor Wheel Ltd.",
     "Davies Brothers, Stepney Works, Llanelli; yn 1900 roeddent yn hysbysebu beiciau Sunbeam, teiars Clipper a’u beiciau Stepney eu "
     "hunain (South Wales Daily News, 10 Ebrill 1900); yn 1906 prynwyd y cwmni gan Stepney Spare Motor Wheel Ltd."),
-   "https://gracesguide.co.uk/Davies_Brothers_(of_Llanelly)")
+   "https://www.gracesguide.co.uk/Davies_Brothers_(of_Llanelly)")
 
 
 # ================================================================ Pencader, 1041 (battle)

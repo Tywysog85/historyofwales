@@ -546,6 +546,55 @@ _c("f10c-cl-james", ("Calon Lân Society", "Cymdeithas Calon Lân"), "History of
     "y dôn a genir drwy’r byd; yn 1936 dadorchuddiwyd plac efydd iddo yn Neuadd Gyhoeddus Treboeth; yn 1953 agorwyd "
     "Ysgol Gynradd Gwyrosydd i 520 o blant babanod ac iau."),
    None)   # calonlan.wales no longer has a website (404, domain not connected); kept without a link (audit 21 Dec 2026)
+_c("f10c-pcw-calonlan", ("People’s Collection Wales", "Casgliad y Werin Cymru"),
+   "Biography of Daniel James (Gwyrosydd) 1848–1920 (illustrated document)",
+   ("Garw Valley Heritage Society, People’s Collection Wales", "Cymdeithas Treftadaeth Cwm Garw, Casgliad y Werin Cymru"),
+   ("Daniel James’s formal schooling was minimal, at a nearby ‘dame’ school, and it was cut short by the death of his "
+    "father, when he had to become the family breadwinner; he married Ann Hopkin in 1871 and, after her death on "
+    "Christmas Eve 1887, married Gwenllian Parry in 1888; the words of Calon Lân were first set to music by Tom "
+    "Bedford-Richards, organist of Bethania chapel, Blaengarw, while James lived at 8 Herbert Street, but the tune now "
+    "linked with the song is by his friend John Hughes, which very quickly swept into favour; John Hughes was born on 13 "
+    "February 1872 in a small cottage at Penybryn, Pembrokeshire, moved with his parents to Landore in 1874, and at twelve "
+    "became office boy at the Dyffryn Steel and Tinplate Works in Morriston, walking to work every day from his home at "
+    "3 Stockwell Villas, Mount Pleasant; in 1895 he married Mary Ann Rees, and they had three daughters, Elizabeth, May "
+    "and Margaret; he became commercial manager of the Dyffryn works and precentor at Philadelphia Chapel, Hafod, and "
+    "composed many hymn tunes and anthems sung at music festivals in England and Wales; on 15 June 1914 he drove a "
+    "wounded workman to Swansea General Hospital, died at 6.45 the next morning aged forty-two, and was buried at "
+    "Caesalem Newydd Welsh Baptist chapel, Treboeth; in 1936 a bronze plaque to Daniel James was put up on Treboeth "
+    "Public Hall, and in 1953 Gwyrosydd Primary School was opened for 520 infant and junior pupils.",
+    "Ychydig iawn o ysgol a gafodd Daniel James, mewn ysgol ‘dame’ gerllaw, a daeth i ben pan fu farw ei dad a bu’n rhaid "
+    "iddo ennill bara’r teulu; priododd Ann Hopkin yn 1871 ac, wedi iddi farw noswyl Nadolig 1887, priododd Gwenllian "
+    "Parry yn 1888; gosodwyd geiriau Calon Lân ar gân gyntaf gan Tom Bedford-Richards, organydd capel Bethania, "
+    "Blaengarw, pan oedd James yn byw yn 8 Herbert Street, ond tôn ei gyfaill John Hughes yw’r dôn a gysylltir â’r gân "
+    "heddiw, a daeth hi’n boblogaidd yn gyflym iawn; ganed John Hughes ar 13 Chwefror 1872 mewn bwthyn bach ym "
+    "Mhenybryn, Sir Benfro, symudodd gyda’i rieni i Lan-dŵr yn 1874, ac yn ddeuddeg oed aeth yn fachgen swyddfa yng "
+    "Ngwaith Dur a Thun y Dyffryn, Treforys, gan gerdded i’r gwaith bob dydd o’i gartref yn 3 Stockwell Villas, Mount "
+    "Pleasant; yn 1895 priododd Mary Ann Rees, a chawsant dair merch, Elizabeth, May a Margaret; daeth yn rheolwr "
+    "masnachol gwaith y Dyffryn ac yn arweinydd y gân yng Nghapel Philadelphia, yr Hafod, a chyfansoddodd lawer o donau "
+    "emyn ac anthemau a genid mewn gwyliau cerdd yng Nghymru a Lloegr; ar 15 Mehefin 1914 aeth â gweithiwr clwyfedig i "
+    "Ysbyty Cyffredinol Abertawe, bu farw am 6.45 fore trannoeth yn ddeugain a dwy oed, a’i gladdu yng Nghaersalem "
+    "Newydd, capel y Bedyddwyr Cymraeg, Treboeth; yn 1936 gosodwyd plac efydd i Daniel James ar Neuadd Gyhoeddus "
+    "Treboeth, ac yn 1953 agorwyd Ysgol Gynradd Gwyrosydd i 520 o blant babanod ac iau."),
+   "https://www.peoplescollection.wales/sites/default/files/documents/Daniel%20James%20FINAL%20-%20All%20Sections_compressed.pdf")
+   # item page: https://www.peoplescollection.wales/items/2021661 (Garw Valley Heritage Society, uploaded 15 July 2023)
+_c("f10c-clc-pike", ("Calon Lân Centre", "Canolfan Calon Lân"), "Calon Lân: Welsh Anthem and Revival Hymn",
+   ("David Pike (first published on his Welldigger website, 14 August 2012), Calon Lân Centre, Mynyddbach Chapel, Treboeth",
+    "David Pike (cyhoeddwyd gyntaf ar ei wefan Welldigger, 14 Awst 2012), Canolfan Calon Lân, Capel Mynyddbach, Treboeth"),
+   ("Daniel James attended the local school in Treboeth for a while; at Mynyddbach chapel he studied Welsh prosody from "
+    "the book David Watkin Jones published in 1869, and Jones suggested his bardic name, Gwyrosydd; he wrote the words of "
+    "Calon Lân at Blaengarw, probably in 1891, and they were first sung to a tune by Thomas Bedford Richards at Bethania, "
+    "Blaengarw, in 1892; the tune most closely linked with the words today is by John Hughes, born on 13 February 1872 "
+    "at Pen-y-bryn in the parish of Bridell in north Pembrokeshire; the family moved to Landore in 1874, and after "
+    "leaving school at Brynhyfryd in 1884 John started work as an office boy at the Duffryn tinplate works in Morriston; "
+    "in 1936 a bronze memorial plaque to Daniel James was set up on Treboeth Public Hall.",
+    "Bu Daniel James yn yr ysgol leol yn Nhreboeth am gyfnod; yng nghapel Mynyddbach astudiodd gerdd dafod o’r llyfr a "
+    "gyhoeddodd David Watkin Jones yn 1869, ac awgrymodd Jones ei enw barddol, Gwyrosydd; ysgrifennodd eiriau Calon Lân "
+    "ym Mlaengarw, yn 1891 yn ôl pob tebyg, a’u canu gyntaf ar dôn gan Thomas Bedford Richards ym Methania, Blaengarw, yn "
+    "1892; tôn John Hughes yw’r un a gysylltir agosaf â’r geiriau heddiw, a aned ar 13 Chwefror 1872 ym Mhen-y-bryn ym "
+    "mhlwyf Bridell yng ngogledd Sir Benfro; symudodd y teulu i Lan-dŵr yn 1874, ac wedi gadael yr ysgol ym Mrynhyfryd yn "
+    "1884 dechreuodd John weithio’n fachgen swyddfa yng ngwaith tun y Dyffryn yn Nhreforys; yn 1936 gosodwyd plac coffa "
+    "efydd i Daniel James ar Neuadd Gyhoeddus Treboeth."),
+   "https://calonlancentre.info/calon-lan-welsh-anthem-and-revival-hymn/")
 _c("f10c-coflein-gaer", ("Coflein", "Coflein"), "Gaer Fawr, Guilsfield (NPRN 306997)",
    ("Coflein, Royal Commission on the Ancient and Historical Monuments of Wales",
     "Coflein, Comisiwn Brenhinol Henebion Cymru"),
@@ -1321,7 +1370,7 @@ ADD["person:daniel-james-gwyrosydd"] = dict(
         "The young puddler of Treboeth learned his craft from a book, and the man who wrote it had started life "
         "underground as he had. Daniel James had very little schooling, at a local circulating school, and it came to "
         "an end when his father died; the strict metres of Welsh poetry he mastered for himself from the textbook of "
-        "Dafydd Morgannwg.[[cite:f10c-cl-james,pi-gwyr-dwb]]",
+        "Dafydd Morgannwg.[[cite:f10c-cl-james,pi-gwyr-dwb,f10c-pcw-calonlan,f10c-clc-pike]]",
         "Dafydd Morgannwg was David Watkin Jones, born at Merthyr Tydfil on 14 February 1832. He was at work under the "
         "ground before he was ten, and by 1859 he had risen to be an underground fireman, the same year that he won his "
         "first eisteddfod prize. For thirty years he was coal inspector for the French shipping line, the Compagnie "
@@ -1335,29 +1384,29 @@ ADD["person:daniel-james-gwyrosydd"] = dict(
         "The tune that carried Calon Lân round the world was the work of another working man of Swansea. John Hughes "
         "was born on 13 February 1872 in a small cottage at Penybryn in Pembrokeshire, and in 1874 his parents brought "
         "him to Landore. He went to Brynhyfryd School until 1884, when, at twelve years old, he went to work as an "
-        "office boy at the Dyffryn Steel and Tinplate Works in Morriston.[[cite:f10c-cl-hughes]]",
+        "office boy at the Dyffryn Steel and Tinplate Works in Morriston.[[cite:f10c-cl-hughes,f10c-pcw-calonlan,f10c-clc-pike]]",
         "He rose to be commercial manager of the Dyffryn works, and every day he walked to Morriston and home again to his modest house at 3 Stockwell Villas, Mount Pleasant. "
         "In 1895 he married Mary Ann Rees, and they had three daughters, Elizabeth, May and Margaret. On Sundays he led "
         "the singing as precentor of Philadelphia Chapel in the Hafod, and he wrote many hymn tunes and anthems that "
-        "were sung at music festivals in Wales and England.[[cite:f10c-cl-hughes]]",
+        "were sung at music festivals in Wales and England.[[cite:f10c-cl-hughes,f10c-pcw-calonlan]]",
         "His kindness was remembered as well as his music. On 15 June 1914, instead of walking home, he drove a workman "
         "who had been hurt at the works to Swansea General Hospital. He died the next morning, aged only forty-two, and "
         "was buried at Caersalem Newydd, the Welsh Baptist chapel at Treboeth, where the poet whose words he had "
-        "set had been born.[[cite:pi-gwyr-dwb]] [[cite:f10c-cl-hughes]]",
+        "set had been born.[[cite:pi-gwyr-dwb]] [[cite:f10c-cl-hughes,f10c-pcw-calonlan]]",
         "## Two Tunes and a School",
         "Calon Lân did not find its music all at once. Daniel James wrote the words in 1891 while he lived at "
         "Blaengarw, and they were first set to a tune by Thomas Bedford Richards. It was the tune by John Hughes, "
-        "the boy from Penybryn, though, that the people took to their hearts, and it is his tune that is sung across the world.[[cite:f10c-cl-james,f10c-cl-hughes]]",
+        "the boy from Penybryn, though, that the people took to their hearts, and it is his tune that is sung across the world.[[cite:f10c-cl-james,f10c-cl-hughes,f10c-pcw-calonlan,f10c-clc-pike]]",
         "Treboeth went on honouring its poet. In 1936 a bronze plaque to him was unveiled at the Treboeth Public Hall, "
         "and in 1953 Gwyrosydd Primary School was opened, with room for 520 infant and junior pupils. So the children "
         "of the place where he was born learn in a school that bears his bardic name, and sing the hymn of the pure "
-        "heart that he gave to Wales.[[cite:f10c-cl-james]]",
+        "heart that he gave to Wales.[[cite:f10c-cl-james,f10c-pcw-calonlan]]",
     ],
     cy=[
         "## Meistr yr Ysgol Farddol",
         "O lyfr y dysgodd pwdlwr ifanc Treboeth ei grefft, ac roedd y gŵr a’i hysgrifennodd wedi dechrau ei fywyd dan "
         "ddaear fel yntau. Ychydig iawn o ysgol a gafodd Daniel James, mewn ysgol gylchynol leol, a daeth i ben pan fu "
-        "farw ei dad; meistrolodd fesurau caeth barddoniaeth Gymraeg ei hun o werslyfr Dafydd Morgannwg.[[cite:f10c-cl-james,pi-gwyr-dwb]]",
+        "farw ei dad; meistrolodd fesurau caeth barddoniaeth Gymraeg ei hun o werslyfr Dafydd Morgannwg.[[cite:f10c-cl-james,pi-gwyr-dwb,f10c-pcw-calonlan,f10c-clc-pike]]",
         "Dafydd Morgannwg oedd David Watkin Jones, a aned ym Merthyr Tudful ar 14 Chwefror 1832. Roedd yn gweithio dan "
         "ddaear cyn ei fod yn ddeg oed, ac erbyn 1859 roedd wedi codi’n daniwr dan ddaear, yr un flwyddyn ag yr enillodd "
         "ei wobr eisteddfodol gyntaf. Am ddeng mlynedd ar hugain bu’n arolygydd glo i’r cwmni llongau Ffrengig, y "
@@ -1371,22 +1420,22 @@ ADD["person:daniel-james-gwyrosydd"] = dict(
         "Gwaith gŵr arall o weithiwr o Abertawe oedd y dôn a gariodd Calon Lân o gwmpas y byd. Ganed John Hughes ar 13 "
         "Chwefror 1872 mewn bwthyn bach ym Mhenybryn yn Sir Benfro, ac yn 1874 daeth ei rieni ag ef i Lan-dŵr. Bu yn "
         "Ysgol Brynhyfryd hyd 1884, pan aeth, yn ddeuddeg oed, i weithio’n fachgen swyddfa yng Ngwaith Dur a Thun y "
-        "Dyffryn yn Nhreforys.[[cite:f10c-cl-hughes]]",
+        "Dyffryn yn Nhreforys.[[cite:f10c-cl-hughes,f10c-pcw-calonlan,f10c-clc-pike]]",
         "Cododd yn rheolwr masnachol gwaith y Dyffryn, a bob dydd cerddai i Dreforys ac adref eto i’w dŷ diymhongar yn 3 Stockwell Villas, Mount Pleasant. Yn 1895 priododd Mary "
         "Ann Rees, a chawsant dair merch, Elizabeth, May a Margaret. Ar y Sul arweiniai’r canu yng Nghapel Philadelphia "
         "yn yr Hafod, ac ysgrifennodd lawer o donau emyn ac anthemau a genid mewn gwyliau cerdd yng Nghymru a "
-        "Lloegr.[[cite:f10c-cl-hughes]]",
+        "Lloegr.[[cite:f10c-cl-hughes,f10c-pcw-calonlan]]",
         "Cofid ei garedigrwydd yn ogystal â’i gerddoriaeth. Ar 15 Mehefin 1914, yn lle cerdded adref, aeth â gweithiwr a "
         "anafwyd yn y gwaith i Ysbyty Cyffredinol Abertawe. Bu farw fore trannoeth, yn ddim ond deugain a dwy oed, a’i "
         "gladdu yng Nghaersalem Newydd, capel y Bedyddwyr Cymraeg yn Nhreboeth, lle y ganed y bardd y rhoddodd ei "
-        "eiriau ar gân.[[cite:pi-gwyr-dwb]] [[cite:f10c-cl-hughes]]",
+        "eiriau ar gân.[[cite:pi-gwyr-dwb]] [[cite:f10c-cl-hughes,f10c-pcw-calonlan]]",
         "## Dwy dôn ac ysgol",
         "Ni chafodd Calon Lân ei miwsig ar unwaith. Ysgrifennodd Daniel James y geiriau yn 1891 pan oedd yn byw ym "
         "Mlaengarw, ac fe’u gosodwyd gyntaf ar dôn gan Thomas Bedford Richards. Ond tôn John Hughes a gymerodd y bobl at "
-        "eu calon, a’i dôn ef a genir drwy’r byd.[[cite:f10c-cl-james,f10c-cl-hughes]]",
+        "eu calon, a’i dôn ef a genir drwy’r byd.[[cite:f10c-cl-james,f10c-cl-hughes,f10c-pcw-calonlan,f10c-clc-pike]]",
         "Aeth Treboeth ymlaen i anrhydeddu ei bardd. Yn 1936 dadorchuddiwyd plac efydd iddo yn Neuadd Gyhoeddus Treboeth, "
         "ac yn 1953 agorwyd Ysgol Gynradd Gwyrosydd, â lle i 520 o blant babanod ac iau. Felly mae plant y fro lle y’i "
-        "ganed yn dysgu mewn ysgol sy’n dwyn ei enw barddol, ac yn canu emyn y galon lân a roddodd i Gymru.[[cite:f10c-cl-james]]",
+        "ganed yn dysgu mewn ysgol sy’n dwyn ei enw barddol, ac yn canu emyn y galon lân a roddodd i Gymru.[[cite:f10c-cl-james,f10c-pcw-calonlan]]",
     ],
 )
 

@@ -1264,7 +1264,10 @@ def _paras(ps, lang=None):
             continue
         if p.startswith("@@modern "):   # the same poem in a modern edition (link_dafydd.py)
             n, en, cy = p[9:].split("|")
-            out += (f'<p class="lib-mod"><a href="{e(en)}" target="_blank" rel="noopener">{bi(f"The modern Swansea edition: poem {n}", f"Golygiad modern Abertawe: cerdd {n}")} ↗</a></p>')
+            # one link per language: the English page keeps the English record, the Welsh page the Welsh one
+            # (welshpages.py drops class l-en / l-cy on the other language)
+            out += (f'<p class="lib-mod"><a class="l-en" lang="en" href="{e(en)}" target="_blank" rel="noopener">The modern Swansea edition: poem {n} ↗</a>'
+                    f'<a class="l-cy" lang="cy" href="{e(cy or en)}" target="_blank" rel="noopener">Golygiad modern Abertawe: cerdd {n} ↗</a></p>')
         elif p == "@@notmodern":
             out += f'<p class="lib-mod">{bi("Not among the poems of the modern Swansea edition.", "Nid yw ymhlith cerddi golygiad modern Abertawe.")}</p>'
         elif p.startswith("## "):

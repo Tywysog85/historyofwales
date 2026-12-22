@@ -2785,13 +2785,14 @@ def bookshelf_page():
         print("WARNING: bookshelf leaves out", sorted(set(missing))[:5], "- add their list to SHELF in build.py")
 
     def li(it):
-        _, who, title, det, nen, ncy = it[:6]
+        kind, who, title, det, nen, ncy = it[:6]
+        shop = "" if kind == "w" else buyl(who, title, det)   # no shop links on online sources (laws, Hansard, websites)
         url = (it[6] if len(it) > 6 else "") or BL.link(who, title)
         t = f'<a href="{e(url)}" target="_blank" rel="noopener"><cite>{e(title)}</cite> ↗</a>' if url else f"<cite>{e(title)}</cite>"
         on = where.get((who, title), [])
         more = (f'<span class="ref-on">{bi("On this site:", "Ar y wefan hon:")} ' + ", ".join(f'<a href="{h}">{bi(en, cy)}</a>' for h, en, cy in on[:4])
                 + (f' {bi(f"and {len(on) - 4} more", f"a {len(on) - 4} arall")}' if len(on) > 4 else "") + "</span>") if on else ""
-        return f'<li id="{bid(it)}"><span class="ref-w">{e(who)}</span>, {t} {refd(det)}<span class="ref-n">{bi(nen, ncy)}</span>{buyl(who, title, det)}{more}</li>'
+        return f'<li id="{bid(it)}"><span class="ref-w">{e(who)}</span>, {t} {refd(det)}<span class="ref-n">{bi(nen, ncy)}</span>{shop}{more}</li>'
 
     def slug(x, n):
         return re.sub(r"[^a-z0-9]+", "-", x.lower())[:n].strip("-")
