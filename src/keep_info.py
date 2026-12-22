@@ -31,7 +31,7 @@ page give no permission any more (the build lists them).
 When a build passes, the snapshot takes the new counts of pages that changed or are new (commit src/page_keep.tsv
 with the work, like src/added.json). So a page may grow freely; it can only lose information through an approval.
 A failed check changes neither file. Git conflict in src/page_keep.tsv: keep both sides' rows (delete only the
-<<<<<<< ======= >>>>>>> lines) and build again; the build stops on leftover conflict lines.
+git conflict marker lines) and build again; the build stops on leftover conflict lines.
 KEEP_INFO=rebase rebuilds the whole snapshot from this build (only when Ifan asks; it forgets the old counts).
 Run on a built site without building: python3 src/keep_info.py _site   (add --save to write the files)
 Tests: python3 tools/test_keep_info.py
