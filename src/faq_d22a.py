@@ -2,28 +2,6 @@
 """Question-and-answer sets, batch d22a (25 pages, English and Cymraeg)."""
 
 FAQ = {
-    "person-teilo.html": [
-        ("Who was Saint Teilo?",
-         "Teilo was one of the great saints of south Wales in the 6th century, the friend and companion of Dewi Sant, founder of Llandeilo Fawr and of the first church at Llandaff. In the margins of the gospel book kept at his church is the oldest written Welsh prose to survive.",
-         "Pwy oedd Sant Teilo?",
-         "Roedd Teilo yn un o saint mawr de Cymru yn y 6ed ganrif, cyfaill a chydymaith Dewi Sant, sylfaenydd Llandeilo Fawr a’r eglwys gyntaf yn Llandaf. Ar ymyl tudalennau llyfr yr efengylau a gadwyd yn ei eglwys y mae’r rhyddiaith Gymraeg ysgrifenedig hynaf sydd wedi goroesi."),
-        ("Where was Teilo born?",
-         "Teilo was born, it seems, at Penalun, Penally, near Tenby in south Pembrokeshire. His father is usually named as Ensig ap Hydwn of Ceredigion. He was taught first by Dyfrig and then by Paulinus, Peulin, at his school in west Wales, where he met Dewi and became his close friend.",
-         "Ble cafodd Teilo ei eni?",
-         "Fe’i ganed, mae’n debyg, ym Mhenalun ger Dinbych-y-pysgod yn ne Sir Benfro. Enwir ei dad fel arfer yn Ensig ap Hydwn o Geredigion. Cafodd ei ddysgu yn gyntaf gan Ddyfrig ac yna gan Beulin yn ei ysgol yng ngorllewin Cymru, lle cyfarfu â Dewi a dod yn gyfaill agos iddo."),
-        ("Why did Teilo go to Brittany?",
-         "When the yellow plague came, Teilo led his people through Cornwall to Brittany. They stayed there seven years and seven months before he brought them home again. Places in Brittany still bear his name, and relics of him are shown at Landeleau.",
-         "Pam yr aeth Teilo i Lydaw?",
-         "Pan ddaeth y Fad Felen, arweiniodd Teilo ei bobl drwy Gernyw i Lydaw. Arhoson nhw yno saith mlynedd a saith mis cyn iddo ddod â hwy adref eto. Mae lleoedd yn Llydaw yn dal i gario’i enw, a dangosir creiriau ohono yn Landeleau."),
-        ("Why did three churches claim Teilo’s body?",
-         "His Life says that on the night of his burial the clergy of Penally, Llandeilo Fawr and Llandaff each claimed his body. After fasting and prayer they found in the morning three bodies, alike in size and in the beauty of the face, and each church buried one.",
-         "Pam yr hawliodd tair eglwys gorff Teilo?",
-         "Yn ôl ei Fuchedd, ar noson ei gladdu hawliodd clerigwyr Penalun, Llandeilo Fawr a Llandaf ei gorff. Ar ôl ympryd a gweddi cawsant yn y bore dri chorff, yr un faint a’r un mor hardd eu hwynebau, a chladdodd pob eglwys un ohonynt."),
-        ("When is Saint Teilo’s day?",
-         "His day is 9 February. The fair called Ffair Wyl Deilo was held on it at Llandaff and at Llandeilo Fawr, and it is still held at Llandeilo on 20 February.",
-         "Pryd mae dydd gŵyl Sant Teilo?",
-         "Ei ddydd gŵyl yw 9 Chwefror. Cynhelid Ffair Wyl Deilo arno yn Llandaf ac yn Llandeilo Fawr, ac mae’n dal i gael ei chynnal yn Llandeilo ar 20 Chwefror."),
-    ],
     "person-macsen-wledig.html": [
         ("Who was Macsen Wledig?",
          "Macsen Wledig is Magnus Maximus, a soldier born in Spain who served under Count Theodosius and rose to be a leading figure in Britain, holding back a great raid of the Picts in 381. Welsh tradition remembers him as the husband of Elen of Arfon and forefather of royal lines.",
