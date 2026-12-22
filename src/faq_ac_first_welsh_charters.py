@@ -3,10 +3,10 @@
 
 FAQ = {
     "story-first-welsh-town-charters.html": [
-        ("Which were the first royal town charters in Wales?",
-         "The charters Edward I gave at Flint on 8 September 1284 to Caernarfon, Conwy, Rhuddlan and Flint. Rhuddlan had received a merchant gild on 12 November 1278, but these four were the first to give towns in Wales a mayor and the full liberties of a free borough, as Henry Taylor showed in 1892.",
-         "Pa rai oedd y siarteri trefol brenhinol cyntaf yng Nghymru?",
-         "Y siarteri a roddodd Edward I yn y Fflint ar 8 Medi 1284 i Gaernarfon, Conwy, Rhuddlan a’r Fflint. Roedd Rhuddlan wedi cael urdd masnachwyr ar 12 Tachwedd 1278, ond y pedair hyn oedd y cyntaf i roi maer a holl ryddfreiniau bwrdeistref rydd i drefi yng Nghymru, fel y dangosodd Henry Taylor yn 1892."),
+        ("Why did Henry Taylor call the charters of 1284 the first real royal town charters in Wales?",
+         "Because the charters Edward I gave at Flint on 8 September 1284 to Caernarfon, Conwy, Rhuddlan and Flint each gave a town a mayor, two bailiffs and the full liberties of a free borough. Rhuddlan had received a merchant gild on 12 November 1278, but no mayor or other borough officer. Kings had chartered Montgomery in 1227 and Deganwy in 1252; Taylor set out the case for the Flint four in Archaeologia Cambrensis in 1892.",
+         "Pam y galwodd Henry Taylor siarteri 1284 yn siarteri trefol brenhinol gwir cyntaf Cymru?",
+         "Am fod y siarteri a roddodd Edward I yn y Fflint ar 8 Medi 1284 i Gaernarfon, Conwy, Rhuddlan a’r Fflint bob un yn rhoi maer, dau feili a holl ryddfreiniau bwrdeistref rydd i dref. Roedd Rhuddlan wedi cael urdd masnachwyr ar 12 Tachwedd 1278, ond dim maer na swyddog bwrdeistref arall. Roedd brenhinoedd wedi rhoi siarter i Drefaldwyn yn 1227 ac i Ddeganwy yn 1252; gosododd Taylor yr achos dros bedair siarter y Fflint yn Archaeologia Cambrensis yn 1892."),
         ("What liberties did the charters of 1284 give?",
          "A free borough with free burgesses; the castle’s constable as mayor and two bailiffs elected every Michaelmas; a free prison and bail; land freed from the forest laws; no sheriff in their pleas; a merchant gild with hanse; freedom for a bondman after a year and a day; freedom from tolls across the king’s lands; and trial only by fellow burgesses, on the model of Hereford.",
          "Pa ryddfreiniau a roddodd siarteri 1284?",

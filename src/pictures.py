@@ -533,6 +533,18 @@ EXTRA = {
     "Brecon Castle (geograph 4250259).jpg": ("Philip Pankhurst", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
            "Brecon Castle, raised by Bernard de Neufmarché after Bleddyn ap Maenarch, the last king of Brycheiniog, fell in 1093",
            "Castell Aberhonddu, a godwyd gan Bernard de Neufmarché wedi i Bleddyn ap Maenarch, brenin olaf Brycheiniog, syrthio yn 1093"),
+    # Archaeologia Cambrensis page of 22 Dec 2026 (src/lr_civil_war_north_wales.py)
+    "Conwy Castle (7989).jpg": ("Nilfanion", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0",
+           "Conwy Castle, held for the king by Sir John Owen of Clenennau until November 1646",
+           "Castell Conwy, a ddaliwyd dros y brenin gan Syr John Owen o Glenennau hyd Dachwedd 1646"),
+    # Archaeologia Cambrensis page of 22 Dec 2026 (src/lr_plague_haverfordwest.py)
+    "Haverford West castle, (with the Priory) Pembrokeshire Octr 1 1824.jpeg": ("William Woolnoth, after Henry Gastineau (National Library of Wales)", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
+           "Haverfordwest from the Cleddau in 1824: the ruined priory, the town on the hill and the castle keep",
+           "Hwlffordd o’r Cleddau yn 1824: y priordy adfeiliedig, y dref ar y bryn a gorthwr y castell"),
+    # Archaeologia Cambrensis page of 22 Dec 2026 (src/lr_first_welsh_charters.py)
+    "Flint - Flint Castle - 20220322133345.jpg": ("Gary Bealr", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0",
+           "Flint Castle beside the Dee estuary, where the four charters for Caernarfon, Conwy, Rhuddlan and Flint were given on 8 September 1284",
+           "Castell y Fflint ger aber Dyfrdwy, lle rhoddwyd y pedair siarter i Gaernarfon, Conwy, Rhuddlan a’r Fflint ar 8 Medi 1284"),
     # Archaeologia Cambrensis page of 22 Dec 2026: the Vaughans of Corsygedol (src/lr_vaughans_corsygedol.py)
     "Cors y Gedol 02360.jpg": ("Thomas Pennant’s Tour in Wales, National Library of Wales", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
            "Corsygedol in a watercolour from Thomas Pennant’s own copy of his Tour in Wales: the gatehouse and the hall of the Vaughans",
