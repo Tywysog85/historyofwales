@@ -651,7 +651,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     /* only the Tab key brings a word into view: a mouse or finger press also focuses the word, and moving the strip then made
        the click land on a different word (Ifan, 28 Nov 2026: "it jumps to another word when i click") */
     /* a mouse press or a drag focuses a word too, and so does the pause button; neither may hold the band, or it never starts again (22 Dec 2026) */
-    nav.addEventListener("focusin", function (e) { var key = !!(e.target.matches && e.target.matches(":focus-visible")); foc = key && !e.target.closest(".mq-pause"); sync(); if (!H || down || !key) return; var a = e.target.closest && e.target.closest("a"); if (a) { off = a.getBoundingClientRect().left - tr.children[0].getBoundingClientRect().left - 40; put(); } });
+    nav.addEventListener("focusin", function (e) { var key = !!(e.target.matches && e.target.matches(":focus-visible")); foc = key && !e.target.closest(".mq-pause"); sync(); if (!H || down || !key) return; var a = e.target.closest && e.target.closest("a"); if (a) { off = Math.max(0, a.getBoundingClientRect().left - tr.children[0].getBoundingClientRect().left - 40); put(); } });
     nav.addEventListener("focusout", function (e) { if (e.relatedTarget && nav.contains(e.relatedTarget)) return; foc = false; rest(); });
     m.addEventListener("wheel", function (e) { if (!H || Math.abs(e.deltaX) <= Math.abs(e.deltaY)) return; e.preventDefault(); off = cur() + e.deltaX; put(); rest(); }, { passive: false });
     /* drag with a mouse or a finger; a finger moving up or down still scrolls the page (touch-action: pan-y in v6.css) */
