@@ -2428,6 +2428,7 @@ cy/pobl/colin-jones	4526	25	6	0	1	367	17	1
 cy/pobl/collen	5828	25	1	0	1	225	13	1
 cy/pobl/constantine-the-great	6343	37	0	0	7	250	18	1
 cy/pobl/cranogwen	3528	27	0	0	1	151	29	1
+cy/pobl/culhwch	6459	42	0	0	4	185	135	1
 cy/pobl/culhwch	6492	42	0	0	4	185	137	1
 cy/pobl/cunedda	7549	44	1	0	4	267	62	1
 cy/pobl/curig	5802	27	1	0	1	189	20	1
@@ -2860,6 +2861,11 @@ cy/pobl/llygadrudd-emys	7375	37	0	0	8	240	74	1
 cy/pobl/llyr-merini	3544	17	3	0	1	204	7	1
 cy/pobl/llywarch-hen	5458	34	0	0	4	149	61	1
 cy/pobl/llywel	3587	17	1	0	1	163	14	1
+cy/pobl/llywelyn-ap-gruffudd	15023	67	3	0	8	537	132	1
+cy/pobl/llywelyn-ap-gruffudd-fychan	10096	30	0	0	5	523	17	1
+cy/pobl/llywelyn-ap-seisyll	4881	32	0	0	3	129	55	1
+cy/pobl/llywelyn-bren	9146	38	1	0	6	465	26	1
+cy/pobl/llywelyn-fawr	13401	62	1	0	7	486	119	1
 cy/pobl/llywelyn-ap-gruffudd	15045	67	3	0	8	537	133	1
 cy/pobl/llywelyn-ap-gruffudd-fychan	10096	30	0	0	5	523	17	1
 cy/pobl/llywelyn-ap-seisyll	4881	32	0	0	3	129	55	1
@@ -3781,10 +3787,10 @@ cy/trefi/barry	7071	35	0	0	4	368	21	1
 cy/trefi/beaumaris	7742	38	0	0	4	321	17	1
 cy/trefi/beddgelert	3461	26	1	0	4	131	15	1
 cy/trefi/bethesda	4498	32	0	0	4	255	22	1
-cy/trefi/betws-y-coed	3578	24	0	0	4	171	15	1
+cy/trefi/betws-y-coed	6382	27	0	0	4	331	18	1
 cy/trefi/blackwood	6113	30	0	0	4	250	18	1
 cy/trefi/blaenau-ffestiniog	6651	27	0	0	4	373	15	1
-cy/trefi/blaenavon	3784	25	0	0	4	222	13	1
+cy/trefi/blaenavon	6350	26	0	0	4	375	16	1
 cy/trefi/bodelwyddan	3363	25	0	0	4	149	15	1
 cy/trefi/borth	3324	25	1	0	4	138	13	1
 cy/trefi/brecon	5235	41	0	0	4	188	25	1
@@ -3805,7 +3811,7 @@ cy/trefi/caerwys	3356	27	0	0	4	135	16	1
 cy/trefi/caldicot	4168	25	0	0	4	223	13	1
 cy/trefi/cardiff	9060	59	0	0	4	380	37	1
 cy/trefi/cardigan	6077	40	0	0	4	260	17	1
-cy/trefi/carew	3714	28	0	0	4	156	15	1
+cy/trefi/carew	6661	30	0	0	4	388	18	1
 cy/trefi/carmarthen	4280	37	0	0	4	168	25	1
 cy/trefi/cemaes	5366	27	0	0	4	250	13	1
 cy/trefi/chepstow	7210	35	0	0	4	373	16	1
@@ -3838,7 +3844,7 @@ cy/trefi/fishguard	4451	31	0	0	4	210	16	1
 cy/trefi/flemingston	7338	41	0	0	4	372	15	1
 cy/trefi/flint	3712	29	0	0	4	141	17	1
 cy/trefi/gelligaer	5484	28	0	0	4	233	19	1
-cy/trefi/goodwick	3449	27	0	0	4	165	15	1
+cy/trefi/goodwick	6292	28	0	0	4	355	18	1
 cy/trefi/gorseinon	6492	31	0	0	4	292	17	1
 cy/trefi/greenfield	3458	26	0	0	4	138	15	1
 cy/trefi/gresford	4312	26	0	0	4	199	15	1
@@ -3862,7 +3868,7 @@ cy/trefi/llanberis	3975	33	0	0	4	177	22	1
 cy/trefi/llancarfan	4238	30	0	0	4	159	17	1
 cy/trefi/llandaff	6631	33	0	0	4	362	18	1
 cy/trefi/llanddewi-brefi	3466	28	0	0	4	200	16	1
-cy/trefi/llanddowror	3426	26	0	0	4	172	15	1
+cy/trefi/llanddowror	6411	27	0	0	4	378	18	1
 cy/trefi/llandeilo	3977	31	0	0	4	159	19	1
 cy/trefi/llandovery	7891	34	0	0	4	411	21	1
 cy/trefi/llandrindod-wells	2772	27	0	0	4	114	14	1
@@ -3879,7 +3885,7 @@ cy/trefi/llanfihangel-yng-ngwynfa	4861	30	0	0	4	223	14	1
 cy/trefi/llanfyllin	4066	29	0	0	4	181	17	1
 cy/trefi/llangammarch-wells	9259	32	0	0	4	484	20	1
 cy/trefi/llangefni	3747	27	0	0	4	137	17	1
-cy/trefi/llangeitho	3642	26	0	0	4	167	16	1
+cy/trefi/llangeitho	6203	27	0	0	4	350	19	1
 cy/trefi/llangernyw	3087	26	0	0	4	105	14	1
 cy/trefi/llangollen	7448	32	0	0	4	411	17	1
 cy/trefi/llangrannog	5940	29	0	0	4	315	18	1
@@ -3891,7 +3897,7 @@ cy/trefi/llansanffraid-glan-conwy	5622	27	0	0	4	260	16	1
 cy/trefi/llansteffan	4931	31	0	0	4	184	15	1
 cy/trefi/llanthony	3633	26	0	0	4	137	15	1
 cy/trefi/llantrisant	6080	32	0	0	4	329	18	1
-cy/trefi/llantwit-major	3249	26	0	0	4	157	17	1
+cy/trefi/llantwit-major	6298	31	0	0	4	369	20	1
 cy/trefi/llanuwchllyn	4713	29	0	0	4	257	18	1
 cy/trefi/llanwddyn	3391	25	0	0	4	178	12	1
 cy/trefi/llanwrtyd-wells	5498	30	0	0	4	251	13	1
@@ -3922,12 +3928,13 @@ cy/trefi/neath	7283	41	0	0	4	327	22	1
 cy/trefi/nefyn	7957	27	0	0	4	400	16	1
 cy/trefi/nelson	3445	31	0	0	4	149	16	1
 cy/trefi/nevern	5727	32	0	0	4	262	16	1
-cy/trefi/new-quay	3257	26	0	0	4	155	11	1
+cy/trefi/new-quay	5537	26	0	0	4	312	14	1
 cy/trefi/newborough	7502	28	0	0	4	428	14	1
 cy/trefi/newcastle-emlyn	4005	30	0	0	4	163	17	1
 cy/trefi/newport	6353	39	0	0	4	299	27	1
 cy/trefi/newport-pembrokeshire	6719	34	0	0	4	319	19	1
 cy/trefi/newtown	3796	33	0	0	4	157	20	1
+cy/trefi/neyland	4956	24	0	0	4	250	16	1
 cy/trefi/neyland	2583	24	0	0	4	82	13	1
 cy/trefi/ogmore-by-sea	3372	24	0	0	4	157	14	1
 cy/trefi/overton-on-dee	6337	25	0	0	4	391	14	1
@@ -3941,8 +3948,8 @@ cy/trefi/penmaenmawr	3559	30	0	0	4	146	17	1
 cy/trefi/penmynydd	3640	31	0	0	4	174	18	1
 cy/trefi/pennal	5524	31	0	0	4	256	13	1
 cy/trefi/penrhyndeudraeth	3681	27	0	0	4	166	17	1
-cy/trefi/penygroes	3660	26	0	0	4	145	16	1
-cy/trefi/pontardawe	4004	28	0	0	4	192	16	1
+cy/trefi/penygroes	6060	27	0	0	4	306	19	1
+cy/trefi/pontardawe	6469	28	0	0	4	379	19	1
 cy/trefi/pontarddulais	5064	26	0	0	4	232	17	1
 cy/trefi/pontrhydfendigaid	3228	31	0	0	4	133	19	1
 cy/trefi/pontrhydyfen	5898	27	0	0	4	293	17	1
@@ -3970,7 +3977,7 @@ cy/trefi/ruthin	5316	33	0	0	4	252	15	1
 cy/trefi/saundersfoot	5557	27	0	0	4	267	14	1
 cy/trefi/senghenydd	7845	30	0	0	4	365	17	1
 cy/trefi/shotton	3486	23	0	0	4	169	14	1
-cy/trefi/six-bells	3536	21	1	0	4	165	14	1
+cy/trefi/six-bells	5726	25	1	0	4	251	17	1
 cy/trefi/st-asaph	7078	34	0	0	4	328	18	1
 cy/trefi/st-clears	5656	31	0	0	4	256	16	1
 cy/trefi/st-davids	3784	36	0	0	4	153	24	1
@@ -5879,6 +5886,7 @@ en/people/colin-jones	4522	25	6	0	1	367	17	1
 en/people/collen	6084	25	1	0	1	225	13	1
 en/people/constantine-the-great	6544	37	0	0	7	250	18	1
 en/people/cranogwen	3767	27	0	0	1	151	29	1
+en/people/culhwch	6872	42	0	0	4	185	135	1
 en/people/culhwch	6913	42	0	0	4	185	137	1
 en/people/cunedda	8194	44	1	0	4	267	62	1
 en/people/curig	6156	27	1	0	1	189	20	1
@@ -6311,6 +6319,11 @@ en/people/llygadrudd-emys	8140	37	0	0	8	240	74	1
 en/people/llyr-merini	3860	17	3	0	1	204	7	1
 en/people/llywarch-hen	5965	34	0	0	4	149	61	1
 en/people/llywel	3775	17	1	0	1	163	14	1
+en/people/llywelyn-ap-gruffudd	16294	67	3	0	8	537	132	1
+en/people/llywelyn-ap-gruffudd-fychan	10566	30	0	0	5	523	17	1
+en/people/llywelyn-ap-seisyll	5252	32	0	0	3	129	55	1
+en/people/llywelyn-bren	9709	38	1	0	6	465	26	1
+en/people/llywelyn-fawr	14602	62	1	0	7	486	119	1
 en/people/llywelyn-ap-gruffudd	16322	67	3	0	8	537	133	1
 en/people/llywelyn-ap-gruffudd-fychan	10566	30	0	0	5	523	17	1
 en/people/llywelyn-ap-seisyll	5252	32	0	0	3	129	55	1
@@ -7785,10 +7798,10 @@ en/towns/barry	7264	35	0	0	4	368	21	1
 en/towns/beaumaris	8079	38	0	0	4	321	17	1
 en/towns/beddgelert	3703	26	1	0	4	131	15	1
 en/towns/bethesda	4658	32	0	0	4	255	22	1
-en/towns/betws-y-coed	3769	24	0	0	4	171	15	1
+en/towns/betws-y-coed	6848	27	0	0	4	331	18	1
 en/towns/blackwood	6388	30	0	0	4	250	18	1
 en/towns/blaenau-ffestiniog	6781	27	0	0	4	373	15	1
-en/towns/blaenavon	4117	25	0	0	4	222	13	1
+en/towns/blaenavon	6888	26	0	0	4	375	16	1
 en/towns/bodelwyddan	3540	25	0	0	4	149	15	1
 en/towns/borth	3502	25	1	0	4	138	13	1
 en/towns/brecon	5658	41	0	0	4	188	25	1
@@ -7809,7 +7822,7 @@ en/towns/caerwys	3564	27	0	0	4	135	16	1
 en/towns/caldicot	4314	25	0	0	4	223	13	1
 en/towns/cardiff	9366	59	0	0	4	380	37	1
 en/towns/cardigan	6554	40	0	0	4	260	17	1
-en/towns/carew	3877	28	0	0	4	156	15	1
+en/towns/carew	7410	30	0	0	4	388	18	1
 en/towns/carmarthen	4503	37	0	0	4	168	25	1
 en/towns/cemaes	5668	27	0	0	4	250	13	1
 en/towns/chepstow	7537	35	0	0	4	373	16	1
@@ -7842,7 +7855,7 @@ en/towns/fishguard	4606	31	0	0	4	210	16	1
 en/towns/flemingston	7666	41	0	0	4	372	15	1
 en/towns/flint	3952	29	0	0	4	141	17	1
 en/towns/gelligaer	5753	28	0	0	4	233	19	1
-en/towns/goodwick	3587	27	0	0	4	165	15	1
+en/towns/goodwick	6669	28	0	0	4	355	18	1
 en/towns/gorseinon	6849	31	0	0	4	292	17	1
 en/towns/greenfield	3642	26	0	0	4	138	15	1
 en/towns/gresford	4442	26	0	0	4	199	15	1
@@ -7866,7 +7879,7 @@ en/towns/llanberis	4146	33	0	0	4	177	22	1
 en/towns/llancarfan	4523	30	0	0	4	159	17	1
 en/towns/llandaff	6867	33	0	0	4	362	18	1
 en/towns/llanddewi-brefi	3873	28	0	0	4	200	16	1
-en/towns/llanddowror	3532	26	0	0	4	172	15	1
+en/towns/llanddowror	7310	27	0	0	4	378	18	1
 en/towns/llandeilo	4260	31	0	0	4	159	19	1
 en/towns/llandovery	8229	34	0	0	4	411	21	1
 en/towns/llandrindod-wells	2953	27	0	0	4	114	14	1
@@ -7883,7 +7896,7 @@ en/towns/llanfihangel-yng-ngwynfa	5226	30	0	0	4	223	14	1
 en/towns/llanfyllin	4238	29	0	0	4	181	17	1
 en/towns/llangammarch-wells	9750	32	0	0	4	484	20	1
 en/towns/llangefni	3955	27	0	0	4	137	17	1
-en/towns/llangeitho	3808	26	0	0	4	167	16	1
+en/towns/llangeitho	6737	27	0	0	4	350	19	1
 en/towns/llangernyw	3280	26	0	0	4	105	14	1
 en/towns/llangollen	7842	32	0	0	4	411	17	1
 en/towns/llangrannog	6382	29	0	0	4	315	18	1
@@ -7895,7 +7908,7 @@ en/towns/llansanffraid-glan-conwy	5950	27	0	0	4	260	16	1
 en/towns/llansteffan	5128	31	0	0	4	184	15	1
 en/towns/llanthony	3814	26	0	0	4	137	15	1
 en/towns/llantrisant	6483	32	0	0	4	329	18	1
-en/towns/llantwit-major	3458	26	0	0	4	157	17	1
+en/towns/llantwit-major	6821	31	0	0	4	369	20	1
 en/towns/llanuwchllyn	4940	29	0	0	4	257	18	1
 en/towns/llanwddyn	3484	25	0	0	4	178	12	1
 en/towns/llanwrtyd-wells	5754	30	0	0	4	251	13	1
@@ -7925,12 +7938,13 @@ en/towns/neath	7661	41	0	0	4	327	22	1
 en/towns/nefyn	8282	27	0	0	4	400	16	1
 en/towns/nelson	3610	31	0	0	4	149	16	1
 en/towns/nevern	6011	32	0	0	4	262	16	1
-en/towns/new-quay	3353	26	0	0	4	155	11	1
+en/towns/new-quay	5869	26	0	0	4	312	14	1
 en/towns/newborough	7995	28	0	0	4	428	14	1
 en/towns/newcastle-emlyn	4238	30	0	0	4	163	17	1
 en/towns/newport	6877	39	0	0	4	299	27	1
 en/towns/newport-pembrokeshire	6897	34	0	0	4	319	19	1
 en/towns/newtown	3883	33	0	0	4	157	20	1
+en/towns/neyland	5298	24	0	0	4	250	16	1
 en/towns/neyland	2686	24	0	0	4	82	13	1
 en/towns/ogmore-by-sea	3461	24	0	0	4	157	14	1
 en/towns/overton-on-dee	6564	25	0	0	4	391	14	1
@@ -7944,9 +7958,9 @@ en/towns/penmaenmawr	3696	30	0	0	4	146	17	1
 en/towns/penmynydd	3920	31	0	0	4	174	18	1
 en/towns/pennal	5898	31	0	0	4	256	13	1
 en/towns/penrhyndeudraeth	3965	27	0	0	4	166	17	1
-en/towns/penygroes	3929	26	0	0	4	145	16	1
+en/towns/penygroes	6609	27	0	0	4	306	19	1
 en/towns/place-name-map	12853	272	0	0	6	278	9	1
-en/towns/pontardawe	4139	28	0	0	4	192	16	1
+en/towns/pontardawe	7185	28	0	0	4	379	19	1
 en/towns/pontarddulais	5462	26	0	0	4	232	17	1
 en/towns/pontrhydfendigaid	3480	31	0	0	4	133	19	1
 en/towns/pontrhydyfen	6290	27	0	0	4	293	17	1
@@ -7974,7 +7988,7 @@ en/towns/ruthin	5537	33	0	0	4	252	15	1
 en/towns/saundersfoot	5877	27	0	0	4	267	14	1
 en/towns/senghenydd	8316	30	0	0	4	365	17	1
 en/towns/shotton	3531	23	0	0	4	169	14	1
-en/towns/six-bells	3566	21	1	0	4	165	14	1
+en/towns/six-bells	6330	25	1	0	4	251	17	1
 en/towns/st-asaph	7512	34	0	0	4	328	18	1
 en/towns/st-clears	5906	31	0	0	4	256	16	1
 en/towns/st-davids	4088	36	0	0	4	153	24	1

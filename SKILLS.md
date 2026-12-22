@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Build killed with no error (22 Dec 2026):** `build.py` peaks near 13.5 GB of the container's 15 GB, so running helpers or a second heavy job at the same time gets it OOM-killed silently (log just stops; `dmesg | tail` shows `oom-kill`). Run the build alone; start helpers after. A What's New title that starts with a number word ("Six Bells: …") trips `COUNT_TITLE` in the audit check: reword it ("The Village of Six Bells: …").
 - 3D viewer wrapper refresh (22 Dec 2026): `python3 tools/add_recon.py --cy <id>` rewrites only the tool-managed parts of a viewer (Welsh switch, `#hw-gate` Try again, `hw-inert`), never Ifan's model code; run it for every viewer when those parts change.
 - One-sided links in two languages (22 Dec 2026): for an outside site with a Welsh address, write two anchors `class="l-en"`/`class="l-cy"` (pairs in `data.py ONLINE`, uCy); `welshpages.split()` keeps the right one. Same trick for an alt title (`span.l-en lang="cy"` + `span.l-cy lang="en"`).
 - Library dictionary entries (22 Dec 2026): books in `library.DICTIONARIES` give each `## ` entry `id="e-<slug>"`; `entry_anchor()` points a page's Read button at its entry when the page's slug words appear together in one heading.
