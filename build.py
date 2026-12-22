@@ -2106,7 +2106,10 @@ def status_line(pid):
     st = VS.STATUS.get(pid)
     if not st:
         return ""
-    return (f'<span class="visit-status"><b>{bi(*st["status"])}</b> <a href="{e(st["url"])}" target="_blank" rel="noopener">{bi(*st.get("by", ("Museum Wales", "Amgueddfa Cymru")))} ↗</a>'
+    who = bi(*st.get("by", ("Museum Wales", "Amgueddfa Cymru")))
+    src = (f'<a href="{e(st["url"])}" target="_blank" rel="noopener">{who} ↗</a>' if st.get("url")
+           else f'<span class="visit-src">{who}</span>')   # a source with a broken site stays as plain text (22 Dec 2026)
+    return (f'<span class="visit-status"><b>{bi(*st["status"])}</b> {src}'
             f' <small>({bi("checked " + st["checked"][0], "gwiriwyd " + st["checked"][1])})</small></span>')
 
 

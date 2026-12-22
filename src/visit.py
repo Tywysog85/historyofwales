@@ -59,10 +59,11 @@ STATUS = {
                               "Ar gau i newid y bont o 30 Tachwedd 2026; bwriedir ailagor erbyn y Pasg 2027. Gwiriwch Cadw am y dyddiad pendant"),
                       url="https://cadw.gov.wales/visit/places-to-visit/caerphilly-castle", by=("Cadw", "Cadw"), checked=("3 December 2026", "3 Rhagfyr 2026")),
     # audit, 12 Dec 2026, item 1: mothballed by the council in 2024; talks on its future still under way in November 2026
+    # 22 Dec 2026 (Ifan): its site has a certificate for another host, so the notice names it without a link.
     # second audit, 14 Dec 2026: the Silver Mountain Experience at Llywernog has closed for now (operator's site; Visit Mid Wales listing)
     "llywernog": dict(status=("The Silver Mountain Experience is temporarily closed. Check the operator’s website for reopening news",
                               "Mae Profiad y Mynydd Arian ar gau dros dro. Gwiriwch wefan y gweithredwr am newyddion am ailagor"),
-                      url="https://www.silvermountainexperience.co.uk/", by=("The Silver Mountain Experience", "Profiad y Mynydd Arian"), checked=("14 December 2026", "14 Rhagfyr 2026")),
+                      url=None, by=("The Silver Mountain Experience", "Profiad y Mynydd Arian"), checked=("14 December 2026", "14 Rhagfyr 2026")),
     # 21 Dec 2026: silvermountainexperience.co.uk serves a certificate for another host (*.stackcp.com), so it is no longer
     # a booking link in VISIT below; this STATUS link still needs a working page (build.py status_line needs one).
     # 21 Dec 2026 (Ifan): the old llancaiachfawr.co.uk domain now carries gambling adverts, so it is never linked again
