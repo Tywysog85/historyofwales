@@ -29,3 +29,6 @@
 .map-skip:not(:focus):not(:focus-visible) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; padding: 0; border: 0; margin: 0 }
 .map-skip:focus, .map-skip:focus-visible { display: inline-flex; margin: 0 0 .6rem; outline: 3px solid var(--gold, #e8c65a); outline-offset: 2px }
 #place-card:focus, #kg-card:focus { outline: 3px solid var(--gold, #e8c65a); outline-offset: 2px }
+/* Touch screens wider than 700 px (a phone turned sideways, a tablet): the footer's age dates go under the age's name,
+   so "The Stone Age" is not squeezed into "Ston / e" beside its dates (outside review fixes, Ifan 22 Dec 2026) */
+@media (pointer: coarse) and (min-width: 701px) { :root .site-foot .fcol li > a { flex-wrap: wrap; align-content: center } :root .site-foot .fcol li > a .m-dates { flex-basis: 100% } }
