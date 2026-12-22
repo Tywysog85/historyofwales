@@ -109,15 +109,11 @@ CITES["pxs-pol"] = wp("Saint-Pol-de-Léon Cathedral", "Saint-Pol-de-L%C3%A9on_Ca
 ADD["pol"] = dict(en=[
     "## The cathedral of Saint-Pol",
     "The cathedral of Saint-Pol-de-Léon is dedicated to him as the first bishop of Léon, the first of some sixty bishops down to the Revolution. Its nave of Caen stone, its west front and its south porch are of the thirteenth century, its choir of the early fifteenth; it was measured in 1698 at 238 feet long, and its spires rise to about fifty metres.[[cite:g70-ib-stpol]]",
-    "## From Wales to Léon",
-    "Pol was born in Wales about 490, the son of a count of Penychen in Glamorgan, and was a pupil at Illtud’s school with Dewi, Samson and Gildas. In 525 he sailed with twelve companions, landed on Ouessant and followed the coast to the town that bears his name, and he died very old on the Île de Batz.[[cite:g70-ib-stpol,ps-pol]]",
     "## The dragon of Batz",
     "In Léon they tell how Pol rid the Île de Batz of a terrible dragon.[[cite:g70-ib-stpol]]",
 ], cy=[
     "## Cadeirlan Saint-Pol",
     "Mae cadeirlan Saint-Pol-de-Léon wedi’i chysegru iddo fel esgob cyntaf Léon, y cyntaf o ryw drigain o esgobion hyd y Chwyldro. O’r drydedd ganrif ar ddeg y mae corff yr eglwys o garreg Caen, y ffrynt gorllewinol a’r porth deheuol, a’r gangell o ddechrau’r bymthegfed; mesurwyd hi yn 1698 yn 238 troedfedd o hyd, ac mae ei meindyrau’n codi i tua hanner can metr.[[cite:g70-ib-stpol]]",
-    "## O Gymru i Léon",
-    "Ganwyd Pol yng Nghymru tua 490, yn fab i iarll o Benychen ym Morgannwg, a bu’n ddisgybl yn ysgol Illtud gyda Dewi, Samson a Gildas. Yn 525 hwyliodd gyda deuddeg cydymaith, glanio ar Ouessant a dilyn yr arfordir i’r dref sy’n dwyn ei enw, a bu farw yn hen iawn ar Île de Batz.[[cite:g70-ib-stpol,ps-pol]]",
     "## Draig Batz",
     "Yn Léon maen nhw’n adrodd sut y gwaredodd Pol Île de Batz rhag draig ofnadwy.[[cite:g70-ib-stpol]]",
 ])
@@ -203,12 +199,12 @@ ADD["gofan"] = dict(en=[
     "## Gofan’s parish",
     "The parish above the chapel is Bosherston. Its church of St Michael and All Angels, perhaps of the twelfth century, is cross-shaped, with transepts to north and south, a west tower and a porch, and it is listed at Grade II*. Lord Cawdor restored it in 1855, and the chancel floor bears his arms in Minton tiles. It keeps a square Norman font, and in its transepts lie tomb figures of the fourteenth century.[[cite:g70-cadw-bosherston]]",
     "## On the screen",
-    "The chapel is built of limestone straight off the rock, part of its west wall being the cliff itself, under a modern slate roof, and it was listed at Grade I on 8 February 1996 as an important medieval pilgrimage chapel. Its setting, steeped in legend, was a fitting backdrop for the screen version of Philip Pullman’s His Dark Materials.[[cite:g70-cadw-lb-stgovan,g70-bbc-stgovan]]",
+    "Cadw lists it at Grade I as an important medieval pilgrimage chapel, and its setting, steeped in legend, was a fitting backdrop for the screen version of Philip Pullman’s His Dark Materials.[[cite:g70-cadw-lb-stgovan,g70-bbc-stgovan]]",
 ], cy=[
     "## Plwyf Gofan",
     "Bosherston yw’r plwyf uwchben y capel. Mae ei eglwys, eglwys Mihangel a’r Holl Angylion, o’r ddeuddegfed ganrif efallai, ar ffurf croes, gyda chroesfeydd i’r gogledd a’r de, tŵr gorllewinol a chyntedd, ac mae’n rhestredig Gradd II*. Adferodd yr Arglwydd Cawdor hi yn 1855, ac mae llawr y gangell yn dwyn ei arfau mewn teils Minton. Mae’n cadw bedyddfaen Normanaidd sgwâr, ac yn ei chroesfeydd gorwedd delwau beddau o’r bedwaredd ganrif ar ddeg.[[cite:g70-cadw-bosherston]]",
     "## Ar y sgrin",
-    "Mae’r capel wedi’i godi o galchfaen yn syth oddi ar y graig, a rhan o’i fur gorllewinol yn glogwyn ei hun, dan do llechi modern, a rhestrwyd ef yn Radd I ar 8 Chwefror 1996 fel capel pererindod canoloesol pwysig. Roedd ei leoliad, yn llawn chwedlau, yn gefndir addas i’r addasiad sgrin o His Dark Materials gan Philip Pullman.[[cite:g70-cadw-lb-stgovan,g70-bbc-stgovan]]",
+    "Mae Cadw yn ei restru’n Radd I fel capel pererindod canoloesol pwysig, ac roedd ei leoliad, yn llawn chwedlau, yn gefndir addas i’r addasiad sgrin o His Dark Materials gan Philip Pullman.[[cite:g70-cadw-lb-stgovan,g70-bbc-stgovan]]",
 ])
 
 # ---------------------------------------------------------------- Elli
@@ -226,15 +222,15 @@ ADD["elli"] = dict(en=[
     "The church of St Elli stands on Bridge Street in Llanelli, facing Llanelly House, and it is the oldest church in the town. First a monastic site, it is named in the Book of Llandaf. Its fine Norman tower is the oldest part, and the rest was last restored in 1906 in a Gothic style. Inside are twenty-eight exceptional memorials, among them those of Walter Vaughan of Gelli Aur, Sir Thomas Stepney and the Mansels of Stradey, and stained glass designed by Sir Edward Burne-Jones.[[cite:g70-brolliedi-stelli]]",
     "## Llanelieu",
     "Ellyw’s church is Llanelieu, near Talgarth, set in a raised oval churchyard at the head of Cwm Rhyd-Ellywe. It is of the thirteenth and fifteenth centuries, carefully restored in 1905, and it is listed at Grade I, for it keeps much of its medieval interior: wall paintings and an exceptional rood screen, painted red with white roses. By its porch stand two grave markers of the seventh to ninth centuries, carved with ring crosses.[[cite:g70-cadw-llanelieu]]",
-    "## Llancarfan",
+    "## The Clas of Llancarfan",
     "Llancarfan, where Elli followed Cadog as abbot, was the chief clas of Cadog, its abbot ruling thirty-six canons, and in the twelfth century it gave its name to the writer Caradog of Llancarfan. In 988 the sea-rovers raided it with Llanbadarn, Llandudoch and Llanilltud. In its church of St Cadoc, rare wall paintings of the fifteenth century were found under the whitewash, among them a huge St George and the Dragon and the Seven Deadly Sins, and they were unveiled to the public in 2013.[[cite:g03-dwb-elli,g45-lloyd1-carfan,pm-caradog-dwb,g38-bbc-llancarfan]]",
 ], cy=[
     "## Eglwys Elli, Llanelli",
     "Saif eglwys Sant Elli ar Stryd y Bont yn Llanelli, gyferbyn â Phlas Llanelly, a hi yw eglwys hynaf y dref. Safle mynachaidd ydoedd i ddechrau, ac fe’i henwir yn Llyfr Llandaf. Ei thŵr Normanaidd gwych yw’r rhan hynaf, ac adferwyd y gweddill ddiwethaf yn 1906 yn null Gothig. Ynddi mae wyth ar hugain o gofebion eithriadol, yn eu plith rhai Walter Vaughan o’r Gelli Aur, Syr Thomas Stepney a Mansels Stradey, a gwydr lliw a gynlluniwyd gan Syr Edward Burne-Jones.[[cite:g70-brolliedi-stelli]]",
     "## Llanelieu",
     "Eglwys Ellyw yw Llanelieu, ger Talgarth, mewn mynwent hirgrwn uchel ym mhen Cwm Rhyd-Ellywe. O’r drydedd a’r bymthegfed ganrif y mae, a adferwyd yn ofalus yn 1905, ac mae’n rhestredig Gradd I, oherwydd ei bod yn cadw llawer o’i thu mewn canoloesol: paentiadau mur a chroglen eithriadol, wedi’i phaentio’n goch â rhosynnau gwyn. Wrth ei chyntedd saif dwy garreg fedd o’r seithfed hyd y nawfed ganrif, wedi’u cerfio â chroesau cylch.[[cite:g70-cadw-llanelieu]]",
-    "## Llancarfan",
-    "Llancarfan, lle dilynodd Elli Gadog yn abad, oedd prif glas Cadog, a’i abad yn llywodraethu ar dri ar ddeg ar hugain o ganoniaid, ac yn y ddeuddegfed ganrif rhoddodd ei enw i’r awdur Caradog o Lancarfan. Yn 988 ysbeiliwyd hi gan y môr-ladron gyda Llanbadarn, Llandudoch a Llanilltud. Yn ei heglwys, eglwys Sant Cadog, cafwyd paentiadau mur prin o’r bymthegfed ganrif dan y gwyngalch, yn eu plith San Siôr a’r Ddraig enfawr a’r Saith Pechod Marwol, a dadorchuddiwyd hwy i’r cyhoedd yn 2013.[[cite:g03-dwb-elli,g45-lloyd1-carfan,pm-caradog-dwb,g38-bbc-llancarfan]]",
+    "## Clas Llancarfan",
+    "Llancarfan, lle dilynodd Elli Gadog yn abad, oedd prif glas Cadog, a’i abad yn llywodraethu ar un ar bymtheg ar hugain o ganoniaid, ac yn y ddeuddegfed ganrif rhoddodd ei enw i’r awdur Caradog o Lancarfan. Yn 988 ysbeiliwyd hi gan y môr-ladron gyda Llanbadarn, Llandudoch a Llanilltud. Yn ei heglwys, eglwys Sant Cadog, cafwyd paentiadau mur prin o’r bymthegfed ganrif dan y gwyngalch, yn eu plith San Siôr a’r Ddraig enfawr a’r Saith Pechod Marwol, a dadorchuddiwyd hwy i’r cyhoedd yn 2013.[[cite:g03-dwb-elli,g45-lloyd1-carfan,pm-caradog-dwb,g38-bbc-llancarfan]]",
 ])
 
 # ---------------------------------------------------------------- Tysul

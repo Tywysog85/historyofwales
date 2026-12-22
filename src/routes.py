@@ -228,7 +228,7 @@ def shim():
     index = {k: v for k, v in INDEX.items()}
     return ('<script>(function(){var d=document,P=location.pathname,S=location.search,H=history,rs=H.replaceState,ps=H.pushState,'
             'L=d.documentElement.lang==="cy"?"cy":"en",T=' + json.dumps(table, separators=(",", ":")) + ',I=' + json.dumps(index, separators=(",", ":")) + ',W=' + json.dumps(CY_NAMES, separators=(",", ":")) + ',Y=' + json.dumps(CY_TOP, separators=(",", ":")) + ';'   # Y: /cy/siop (audit 21 Dec 2026)
-            'function fx(u){return typeof u==="string"&&u.charAt(0)==="#"?P+S+u:u}'
+            'function fx(u){return typeof u==="string"&&u.charAt(0)==="#"?P+location.search+u:u}'
             'H.replaceState=function(s,t,u){return rs.call(H,s,t,fx(u))};H.pushState=function(s,t,u){return ps.call(H,s,t,fx(u))};'
             # R("person-x.html#y") -> "/en/people/x#y"; anything that is not an old page name comes back unchanged
             'function R(h,l){var m=/^(?:\\.\\/|\\/)?(cy\\/)?([a-z0-9-]+\\.html)?([?#].*)?$/.exec(h||"");if(!m||(!m[1]&&!m[2]&&!/^\\.\\//.test(h)))return h;'
@@ -236,14 +236,14 @@ def shim():
             'if(b==="index")p=g==="cy"?"/cy/":"/";else if(I[b])p="/"+g+"/"+T[I[b]][k]+"/";'
             'else{var i=b.indexOf("-"),x=i>0?b.slice(0,i):"";p=T[x]?"/"+g+"/"+T[x][k]+"/"+(k&&W[b]?W[b]:b.slice(i+1)):"/"+g+"/"+(k&&Y[b]?Y[b]:b)}return p+r}'
             'window.hcRoute=R;'
-            'function fa(a){if(a.hasAttribute("hreflang"))return;var h=a.getAttribute("href");if(h==null||h==="#")return;var n=h.charAt(0)==="#"?P+S+h:R(h);if(n!==h)a.setAttribute("href",n)}'
+            'function fa(a){if(a.hasAttribute("hreflang"))return;var h=a.getAttribute("href");if(h==null||h==="#")return;var hh=h.charAt(0)==="#",n=hh?P+location.search+h:R(h);if(hh)a.setAttribute("data-hh","");if(n!==h)a.setAttribute("href",n)}'
             'function sc(n){if(n.nodeType!==1)return;if(n.tagName==="A"&&n.hasAttribute("href"))fa(n);if(n.querySelectorAll)[].forEach.call(n.querySelectorAll("a[href]"),fa)}'
             'try{new MutationObserver(function(ms){ms.forEach(function(m){if(m.type==="attributes")sc(m.target);else[].forEach.call(m.addedNodes,sc)})})'
             '.observe(d.documentElement,{childList:true,subtree:true,attributes:true,attributeFilter:["href"]})}catch(e){}'
             'd.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href]");if(!a)return;fa(a);var h=a.getAttribute("href")||"";'
-            'if(h.charAt(0)==="#"){a.setAttribute("href",P+S+h);return}'
+            'if(h.charAt(0)==="#"){a.setAttribute("href",P+location.search+h);return}'   # the address as it is now, so filters chosen since the page opened stay (review list 3, no. 40)
             'var L;try{L=new URL(h,document.baseURI)}catch(x){return}var u=L.href.split("#"),N=function(x){return x.split("#")[0]};'   # an SVG map pin's a.href is not a string (audit, 14 Dec 2026)
-            'if(u.length>1&&(N(u[0])===N(location.href)||(L.origin===location.origin&&L.pathname===P&&!L.search)))a.setAttribute("href",P+S+"#"+u.slice(1).join("#"))},true)})()</script>\n')
+            'if(u.length>1&&(a.hasAttribute("data-hh")||N(u[0])===N(location.href)||(L.origin===location.origin&&L.pathname===P&&!L.search)))a.setAttribute("href",P+location.search+"#"+u.slice(1).join("#"))},true)})()</script>\n')
 
 
 HEAD = '<base href="/">\n' + shim()

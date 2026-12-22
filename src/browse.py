@@ -227,8 +227,10 @@ JS = """<script>
   var want = { kind: "", age: "" }, agenote = d.getElementById("bz-agenote");
   var fold = function (s) { return String(s).toLowerCase().normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").replace(/[’']/g, ""); };
   var params = new URLSearchParams(location.search);
-  if (params.get("kind")) want.kind = params.get("kind");
-  if (params.get("age")) want.age = params.get("age");
+  /* only a kind or age that one of the chips offers is taken from the address; anything else is ignored (review list 8, no. 174) */
+  var okChip = function (f, v) { return !!v && [].some.call(d.querySelectorAll(".bz-f .chip"), function (b) { return b.dataset.f === f && b.dataset.v === v; }); };
+  if (okChip("kind", params.get("kind"))) want.kind = params.get("kind");
+  if (okChip("age", params.get("age"))) want.age = params.get("age");
   /* the typed words live in the address too, so Back, a refresh or a shared link show the same results (outside review, 28 Nov 2026, item 5) */
   if (params.get("q")) q.value = params.get("q");
   function press() {
@@ -248,12 +250,16 @@ JS = """<script>
     if (list) shown = list.querySelectorAll(".bz-list li:not([hidden])").length;
     /* each chip's number: how many pages it would show, with the other filter and the typed words as they are */
     if (list) {
-      var lis = [].slice.call(list.querySelectorAll(".bz-list li"));
+      /* every chip counted in one pass over the list (review list 8, no. 192) */
+      var cnt = { kind: { "": 0 }, age: { "": 0 } };
+      [].forEach.call(list.querySelectorAll(".bz-list li"), function (li) {
+        if (!words.every(function (w) { return li.dataset.t.indexOf(w) >= 0; })) return;
+        var k = li.dataset.k, a = li.dataset.e;
+        if (!want.age || a === want.age) { cnt.kind[""]++; cnt.kind[k] = (cnt.kind[k] || 0) + 1; }
+        if (!want.kind || k === want.kind) { cnt.age[""]++; cnt.age[a] = (cnt.age[a] || 0) + 1; }
+      });
       [].forEach.call(d.querySelectorAll(".bz-f .chip"), function (b) {
-        var f = b.dataset.f, v = b.dataset.v, other = f === "kind" ? "age" : "kind", n = 0;
-        lis.forEach(function (li) {
-          if ((!v || li.dataset[f === "kind" ? "k" : "e"] === v) && (!want[other] || li.dataset[other === "kind" ? "k" : "e"] === want[other]) && words.every(function (w) { return li.dataset.t.indexOf(w) >= 0; })) n++;
-        });
+        var f = b.dataset.f, v = b.dataset.v || "", n = (cnt[f] && cnt[f][v]) || 0;
         var s = b.querySelector(".n"); if (s) s.textContent = n;
         b.classList.toggle("zero", n === 0);
         /* a choice that would show nothing can't be picked (outside audit, 6 Dec 2026); one already chosen stays, so it can be undone */
@@ -290,7 +296,9 @@ JS = """<script>
   });
   /* a page brought back from the browser's memory, or a box the browser refilled: show what the box says */
   addEventListener("pageshow", function () { run(); });
-  new MutationObserver(run).observe(d.documentElement, { attributes: true, attributeFilter: ["class"] });
+  /* the list is drawn again only when the language changes, not on every class change such as the Menu opening (review list 8, no. 192) */
+  var wasCy = cy();
+  new MutationObserver(function () { if (cy() !== wasCy) { wasCy = cy(); run(); } }).observe(d.documentElement, { attributes: true, attributeFilter: ["class"] });
   press(); run();
 })();
 </script>

@@ -89,14 +89,14 @@ CITES["pxd-kje-pe"] = wp("Penclawdd", "Penclawdd",
     "Mae Pen-clawdd, ar Benrhyn Gŵyr, yn enwog am gasglu cocos, rhan o fywyd lleol er o leiaf y cyfnod Rhufeinig; tan yr 1970au gwaith menywod oedd y casglu’n bennaf, gyda chribiniau llaw, rhidyllau a cheirt asynnod, a heddiw dynion sy’n cynaeafu gan amlaf gyda thractorau neu Land Rovers; tua 1800 daeth John Vivian o Truro yn bartner rheoli’r gwaith copr ym Mhen-clawdd; roedd y pentref yn enwog am ei weithfeydd tunplat, copr a phres ac am gloddio glo; cysylltai Camlas Pen-clawdd y pentref ag afon Llwchwr; codwyd Capel Hermon yn 1807 i helpu llongau i lywio’r aber; mae cig oen y morfa heli yn ddanteithfwyd lleol; chwaraeodd Haydn Tanner rygbi dros Gymru a’r Llewod yn 1938; ganwyd a magwyd Karl Jenkins ym Mhen-clawdd.")
 ADD["karl-jenkins"] = dict(en=[
     "## The cockle village",
-    "Penclawdd, on the northern edge of Gower, was the most famous cockling place in Wales. The women raked the cockles from just under the sand, shook them clean in a sieve, and carried them to and from the sands in panniers on their donkeys. Karl’s own grandfather, a Swedish sailor, married one of the village’s cockle pickers.[[cite:fin2-nation-cocklewomen,g66-tel-kjenkins]]",
+    "Penclawdd, on the northern edge of Gower, was the most famous cockling place in Wales. The women raked the cockles from just under the sand, shook them clean in a sieve, and carried them to and from the sands in panniers on their donkeys.[[cite:fin2-nation-cocklewomen,g66-tel-kjenkins]]",
     "## Copper and rugby",
-    "Penclawdd had a copperworks too, one of the Welsh works whose copper and brass went out on the Atlantic trade. The village also gave Wales the rugby players Willie Davies and his cousin Haydn Tanner, who as sixth-formers at Gowerton County School played for Swansea when they beat the New Zealand tourists of 1935, and both went on to play for Wales. Karl himself went to Gowerton Grammar School, where he played the oboe in the National Youth Orchestra of Wales.[[cite:op-chains,fin2-wru-wdavies,g66-bbc-kjenkins-music]]",
+    "Penclawdd had a copperworks too, one of the Welsh works whose copper and brass went out on the Atlantic trade. The village also gave Wales the rugby players Willie Davies and his cousin Haydn Tanner, who as sixth-formers at Gowerton County School played for Swansea when they beat the New Zealand tourists of 1935, and both went on to play for Wales.[[cite:op-chains,fin2-wru-wdavies,g66-bbc-kjenkins-music]]",
 ], cy=[
     "## Pentref y cocos",
-    "Pen-clawdd, ar ymyl ogleddol Gŵyr, oedd y lle casglu cocos enwocaf yng Nghymru. Cribiniai’r menywod y cocos o dan wyneb y tywod, eu hysgwyd yn lân mewn rhidyll, a’u cario ôl a blaen o’r traeth mewn pyrsiau ar eu hasynnod. Priododd tad-cu Karl ei hun, morwr o Sweden, ag un o gasglwyr cocos y pentref.[[cite:fin2-nation-cocklewomen,g66-tel-kjenkins]]",
+    "Pen-clawdd, ar ymyl ogleddol Gŵyr, oedd y lle casglu cocos enwocaf yng Nghymru. Cribiniai’r menywod y cocos o dan wyneb y tywod, eu hysgwyd yn lân mewn rhidyll, a’u cario ôl a blaen o’r traeth mewn pyrsiau ar eu hasynnod.[[cite:fin2-nation-cocklewomen,g66-tel-kjenkins]]",
     "## Copr a rygbi",
-    "Roedd gwaith copr ym Mhen-clawdd hefyd, un o’r gweithfeydd Cymreig yr âi eu copr a’u pres allan ar fasnach yr Iwerydd. Rhoddodd y pentref hefyd i Gymru y chwaraewyr rygbi Willie Davies a’i gefnder Haydn Tanner, a chwaraeodd dros Abertawe, yn ddisgyblion y chweched dosbarth yn Ysgol Sir Tre-gŵyr, pan gurwyd tîm Seland Newydd yn 1935, ac aeth y ddau ymlaen i chwarae dros Gymru. Aeth Karl ei hun i Ysgol Ramadeg Tre-gŵyr, lle chwaraeai’r obo yng Ngherddorfa Ieuenctid Genedlaethol Cymru.[[cite:op-chains,fin2-wru-wdavies,g66-bbc-kjenkins-music]]",
+    "Roedd gwaith copr ym Mhen-clawdd hefyd, un o’r gweithfeydd Cymreig yr âi eu copr a’u pres allan ar fasnach yr Iwerydd. Rhoddodd y pentref hefyd i Gymru y chwaraewyr rygbi Willie Davies a’i gefnder Haydn Tanner, a chwaraeodd dros Abertawe, yn ddisgyblion y chweched dosbarth yn Ysgol Sir Tre-gŵyr, pan gurwyd tîm Seland Newydd yn 1935, ac aeth y ddau ymlaen i chwarae dros Gymru.[[cite:op-chains,fin2-wru-wdavies,g66-bbc-kjenkins-music]]",
 ])
 
 # ---------------------------------------------------------------- Dafydd Elis-Thomas
@@ -158,15 +158,11 @@ CITES["pxd-mmo-wh"] = wp("Wharton School", "Wharton_School",
     "The Wharton School, Pennsylvania, was founded in 1881 with a pledge of about £20,700 (100,000 dollars) from Joseph Wharton, a Bethlehem Steel co-founder; it was the first business school established in the United States; the first five students received degrees in 1884; it began awarding MBA degrees in 1921.",
     "Sefydlwyd Ysgol Wharton, Pennsylvania, yn 1881 gydag addewid o dua £20,700 (100,000 o ddoleri) gan Joseph Wharton, un o sylfaenwyr Bethlehem Steel; hi oedd yr ysgol fusnes gyntaf a sefydlwyd yn yr Unol Daleithiau; graddiodd y pum myfyriwr cyntaf yn 1884; dechreuodd ddyfarnu graddau MBA yn 1921.")
 ADD["michael-moritz"] = dict(en=[
-    "## Christ Church",
-    "Michael read history at Christ Church, Oxford, where he edited the student magazine Isis. In 2012 he and his wife Harriet Heyman gave Oxford £75 million to found the Moritz-Heyman Scholarship for students from families on low incomes, called the biggest gift for undergraduate financial support in European history.[[cite:g66-cherwell-moritz-2012,g66-jta-moritz-2012]]",
     "## Wharton",
-    "Like his father before him he did well enough to win a Thouron Scholarship to the Wharton School of the University of Pennsylvania, where he took his MBA. It was the first business school of its kind in the world: in 1881 the industrialist Joseph Wharton founded it as the world’s first collegiate school of business, and in 1973, fitting for a man who would back so many young companies, Wharton opened the first collegiate centre for entrepreneurship in the United States.[[cite:g66-aber-moritz-2014,g71-wharton]]",
+    "Like his father, who had studied on scholarships, he won one himself: a Thouron Scholarship to the Wharton School of the University of Pennsylvania, where he took his MBA. In 1881 the industrialist Joseph Wharton founded it as the world’s first collegiate school of business, and in 1973, fitting for a man who would back so many young companies, Wharton opened the first collegiate centre for entrepreneurship in the United States.[[cite:g66-aber-moritz-2014,g71-wharton]]",
 ], cy=[
-    "## Christ Church",
-    "Astudiodd Michael hanes yn Christ Church, Rhydychen, lle bu’n golygu cylchgrawn y myfyrwyr, Isis. Yn 2012 rhoddodd ef a’i wraig Harriet Heyman £75 miliwn i Rydychen i sefydlu Ysgoloriaeth Moritz-Heyman ar gyfer myfyrwyr o deuluoedd ar incwm isel, a alwyd y rhodd fwyaf at gymorth ariannol i israddedigion yn hanes Ewrop.[[cite:g66-cherwell-moritz-2012,g66-jta-moritz-2012]]",
     "## Wharton",
-    "Fel ei dad o’i flaen, gwnaeth yn ddigon da i ennill Ysgoloriaeth Thouron i Ysgol Wharton Prifysgol Pennsylvania, lle cafodd ei MBA. Hon oedd yr ysgol fusnes gyntaf o’i bath yn y byd: yn 1881 sefydlodd y diwydiannwr Joseph Wharton hi fel ysgol fusnes golegol gyntaf y byd, ac yn 1973, yn addas i ddyn a fyddai’n cefnogi cymaint o gwmnïau ifanc, agorodd Wharton y ganolfan golegol gyntaf ar gyfer entrepreneuriaeth yn yr Unol Daleithiau.[[cite:g66-aber-moritz-2014,g71-wharton]]",
+    "Fel ei dad, a fu’n astudio ar ysgoloriaethau, enillodd yntau un: Ysgoloriaeth Thouron i Ysgol Wharton Prifysgol Pennsylvania, lle cafodd ei MBA. Yn 1881 sefydlodd y diwydiannwr Joseph Wharton hi fel ysgol fusnes golegol gyntaf y byd, ac yn 1973, yn addas i ddyn a fyddai’n cefnogi cymaint o gwmnïau ifanc, agorodd Wharton y ganolfan golegol gyntaf ar gyfer entrepreneuriaeth yn yr Unol Daleithiau.[[cite:g66-aber-moritz-2014,g71-wharton]]",
 ])
 
 # ---------------------------------------------------------------- Ross Lovegrove
@@ -576,16 +572,12 @@ ADD["luke-evans"] = dict(en=[
     "The colliery closed on 4 June 1977. Its site has been cleared and landscaped, and the great tip has been turned into a nature park.[[cite:g09-coflein-bargoed]]",
     "## Pontypool",
     "Pontypool has been a place of iron mining since Roman times. Richard Hanbury acquired a small ironworks there in 1578, the world’s first water-powered rolling mill was built in 1700, and by the middle of the eighteenth century, with tinplating, the works was one of the most important in Europe. Major John Hanbury is commonly known as the father of the British tinplate industry, and the Allgood family brought in japanning, so that Pontypool japan ware was made from 1730 to 1820.[[cite:g09-coflein-pontypool,g09-mw-hanbury]]",
-    "## The Donmar",
-    "His acting career was made at the Donmar Warehouse, the small theatre in London’s Covent Garden. After the original West End cast of Taboo and years in shows such as Rent and Miss Saigon, he played in Small Change and Piaf at the Donmar, where casting directors spotted him, and the offer of Clash of the Titans followed.[[cite:g67-wo-levn-2010,g67-bbcw-levn,g67-guardian-levn]]",
 ], cy=[
     "## Aberbargoed",
     "Glo yw stori Aberbargod. Dechreuodd y Powell Duffryn Steam Coal Company suddo Glofa Bargod yn 1897, cafodd y wythïen naw troedfedd ar 625 llath yn 1901, a gorffen ei siafftiau ym mis Tachwedd 1903. Erbyn 1910 roedd y pwll yn cyflogi 1,943 o lowyr a hi oedd glofa fwyaf Cwm Rhymni.[[cite:g09-coflein-bargoed]]",
     "Caeodd y lofa ar 4 Mehefin 1977. Mae ei safle wedi’i glirio a’i dirlunio, a’r domen fawr wedi’i throi’n barc natur.[[cite:g09-coflein-bargoed]]",
     "## Pont-y-pŵl",
     "Bu Pont-y-pŵl yn fan cloddio haearn ers cyfnod y Rhufeiniaid. Cafodd Richard Hanbury waith haearn bach yno yn 1578, codwyd melin rolio gyntaf y byd a weithid gan ddŵr yn 1700, ac erbyn canol y ddeunawfed ganrif, gyda thunplatio, roedd y gwaith yn un o’r pwysicaf yn Ewrop. Adwaenir yr Uwchgapten John Hanbury yn gyffredin fel tad diwydiant tunplat Prydain, a daeth teulu Allgood â’r grefft o japanio, fel y gwnaed nwyddau japan Pont-y-pŵl o 1730 hyd 1820.[[cite:g09-coflein-pontypool,g09-mw-hanbury]]",
-    "## Y Donmar",
-    "Yn y Donmar Warehouse, y theatr fach yn Covent Garden, Llundain, y gwnaed ei yrfa fel actor. Ar ôl cast gwreiddiol Taboo yn y West End a blynyddoedd mewn sioeau fel Rent a Miss Saigon, chwaraeodd yn Small Change a Piaf yn y Donmar, lle sylwodd cyfarwyddwyr castio arno, a daeth cynnig Clash of the Titans wedyn.[[cite:g67-wo-levn-2010,g67-bbcw-levn,g67-guardian-levn]]",
 ])
 
 # ---- Katherine Jenkins
@@ -599,13 +591,13 @@ ADD["katherine-jenkins"] = dict(en=[
     "## Neath",
     "Neath, where Katherine grew up, keeps the ruins of Neath Abbey, founded in 1130 for Savigniac monks and part of the Cistercian order from 1147, until it was suppressed in 1539. The naturalist Alfred Russel Wallace worked in the town as a surveyor in the 1840s, and with his brother John he planned its Mechanics Institution, built in 1847.[[cite:lp-neathabbey-coflein,g32-cadw-neathmi]]",
     "On 12 March 1881 the Welsh Rugby Union was founded at a meeting in the Castle Hotel in Neath, where a plaque marks it today. The actor Ray Milland, the first Welsh actor to win the Oscar for Best Actor, was a Neath man too, and proud of it.[[cite:g08-castlehotel-wru,g21-neathrfc,g55-bbcarts-rmil,g55-npt-rmil-exhib]]",
-    "## The Royal Academy",
+    "## A Conservatoire Since 1822",
     "The Royal Academy of Music, where she studied, was founded in 1822 in Tenterden Street, Hanover Square, as the first conservatoire in Britain. Carl Maria von Weber conducted its first orchestral concert in 1826, George IV gave it a royal charter in 1830, and Franz Liszt came to visit in 1886. It moved to Marylebone Road in 1911, and Arthur Sullivan, Henry Wood, Simon Rattle and Evelyn Glennie all studied there before her.[[cite:g71-ram,g67-guardian-kjnk]]",
 ], cy=[
     "## Castell-nedd",
     "Mae Castell-nedd, lle magwyd Katherine, yn cadw adfeilion Abaty Nedd, a sefydlwyd yn 1130 ar gyfer mynachod Savigny ac a fu’n rhan o urdd y Sistersiaid o 1147, nes ei ddiddymu yn 1539. Bu’r naturiaethwr Alfred Russel Wallace yn gweithio yn y dref fel syrfëwr yn yr 1840au, a chyda’i frawd John lluniodd gynlluniau ei Sefydliad y Mecanyddion, a godwyd yn 1847.[[cite:lp-neathabbey-coflein,g32-cadw-neathmi]]",
     "Ar 12 Mawrth 1881 sefydlwyd Undeb Rygbi Cymru mewn cyfarfod yng Ngwesty’r Castell yng Nghastell-nedd, lle mae plac yn ei nodi heddiw. Un o fechgyn Castell-nedd oedd yr actor Ray Milland hefyd, yr actor Cymreig cyntaf i ennill Oscar yr Actor Gorau, ac roedd yn falch o hynny.[[cite:g08-castlehotel-wru,g21-neathrfc,g55-bbcarts-rmil,g55-npt-rmil-exhib]]",
-    "## Yr Academi Frenhinol",
+    "## Coleg cerdd ers 1822",
     "Sefydlwyd yr Academi Gerdd Frenhinol, lle bu’n astudio, yn 1822 yn Tenterden Street, Hanover Square, fel conservatoire cyntaf Prydain. Arweiniodd Carl Maria von Weber ei chyngerdd cerddorfaol cyntaf yn 1826, rhoddodd Siôr IV siarter frenhinol iddi yn 1830, a daeth Franz Liszt i ymweld yn 1886. Symudodd i Marylebone Road yn 1911, a bu Arthur Sullivan, Henry Wood, Simon Rattle ac Evelyn Glennie i gyd yn astudio yno o’i blaen.[[cite:g71-ram,g67-guardian-kjnk]]",
 ])
 
@@ -624,15 +616,11 @@ ADD["julien-macdonald"] = dict(en=[
     "Merthyr Tydfil was a town of iron. Dowlais became the largest ironworks in the world in the nineteenth century, and its rails went to the Stockton and Darlington Railway. Long before, the Romans had a fort at Penydarren, on a steep ridge above the Taf, with a garrison of at least 500.[[cite:cadw-dowlais,g09-coflein-penydarren]]",
     "The first steam locomotive ever to run on rails was Richard Trevithick’s, built at the Penydarren ironworks, and it first ran on 21 February 1804.[[cite:guinness-loco]]",
     "Julien stands in a long line of Merthyr people. The composer Joseph Parry was born there on 21 May 1841, a pit-boy at nine and an ironworker at twelve, who sang alto in Rosser Beynon’s choir before his family left for Pennsylvania.[[cite:pi-jpar-dwb]]",
-    "## Chanel and Givenchy",
-    "After his MA at the Royal College of Art, Karl Lagerfeld made him head designer of knitwear for Chanel, and he went on to work for the Paris house of Givenchy. He redesigned the uniforms of British Airways and dressed Wales for the opening ceremony of the 2022 Commonwealth Games, and Beyoncé, Jennifer Lopez, Kylie Minogue and Taylor Swift have all worn his clothes.[[cite:g67-bbc-jmac-2023,g67-bbc-jmac-2026]]",
 ], cy=[
     "## Merthyr",
     "Tref haearn oedd Merthyr Tudful. Daeth Dowlais yn waith haearn mwyaf y byd yn y bedwaredd ganrif ar bymtheg, ac aeth ei gledrau i Reilffordd Stockton a Darlington. Ymhell cyn hynny roedd gan y Rhufeiniaid gaer ym Mhenydarren, ar gefnen serth uwchben afon Taf, â garsiwn o 500 o leiaf.[[cite:cadw-dowlais,g09-coflein-penydarren]]",
     "Locomotif ager Richard Trevithick, a adeiladwyd yng ngwaith haearn Penydarren, oedd y cyntaf erioed i redeg ar gledrau, a rhedodd gyntaf ar 21 Chwefror 1804.[[cite:guinness-loco]]",
     "Saif Julien mewn llinach hir o bobl Merthyr. Ganed y cyfansoddwr Joseph Parry yno ar 21 Mai 1841, yn fachgen pwll yn naw oed ac yn weithiwr haearn yn ddeuddeg, a ganai alto yng nghôr Rosser Beynon cyn i’w deulu ymfudo i Pennsylvania.[[cite:pi-jpar-dwb]]",
-    "## Chanel a Givenchy",
-    "Ar ôl ei MA yn y Coleg Celf Brenhinol, gwnaeth Karl Lagerfeld ef yn brif ddylunydd gweu Chanel, ac aeth ymlaen i weithio i dŷ Givenchy ym Mharis. Ailgynlluniodd wisgoedd British Airways a dilladu Cymru ar gyfer seremoni agoriadol Gemau’r Gymanwlad 2022, ac mae Beyoncé, Jennifer Lopez, Kylie Minogue a Taylor Swift i gyd wedi gwisgo’i ddillad.[[cite:g67-bbc-jmac-2023,g67-bbc-jmac-2026]]",
 ])
 
 # ---- Jade Jones
@@ -679,12 +667,12 @@ CITES["pxd-gth-bf"] = wp("Bancyfelin", "Bancyfelin",
     "Pentref o tua 300 o bobl tua 5 milltir i’r gorllewin o Gaerfyrddin yw Bancyfelin; ystyr yr enw yw llethr y felin; hyd nes i ffordd osgoi’r A40 agor yn y 1980au, âi traffig yr haf am arfordir gorllewin Cymru drwyddo; mae Popty’r Hafod wedi pobi bara yno ers 60 mlynedd; daw tri Llew Prydain ac Iwerddon o Bancyfelin, Delme Thomas, Mike Phillips a Jonathan Davies, ac ar daith y Llewod yn 2013 roedd mwy o chwaraewyr o Bancyfelin nag o’r Alban ym mhob carfan Brawf.")
 ADD["geraint-thomas"] = dict(en=[
     "## The Maindy track",
-    "Geraint began cycling at the age of ten with the Maindy Flyers, the youth club that rides the open-air track at Maindy Stadium in Cardiff, and there he first met his future teammate Luke Rowe. The track had carried the cycling of the Empire and Commonwealth Games when they came to Cardiff in 1958, and in September 2025 his last race as a professional brought him back to where it all began, at the Maindy velodrome.[[cite:g18-cw-gt21,g35-mw-games58,g67-velo-gtho]]",
+    "The Maindy Flyers, the youth club where Geraint began, ride the open-air track at Maindy Stadium in Cardiff. That track had carried the cycling of the Empire and Commonwealth Games when they came to Cardiff in 1958.[[cite:g18-cw-gt21,g35-mw-games58,g67-velo-gtho]]",
     "## Bancyfelin",
     "Bancyfelin, between Carmarthen and St Clears, has fewer than three hundred people, with a chapel, a pub, a post office and a primary school, yet it counts Geraint among its famous sons. Small as it is, it has given Wales five rugby internationals, among them Delme Thomas, Mike Phillips and Jonathan Davies, who grew up in the Fox and Hounds that his parents kept and so was nicknamed Jonny Fox.[[cite:fin1-wo-bancyfelin]]",
 ], cy=[
     "## Trac Maindy",
-    "Dechreuodd Geraint seiclo yn ddeg oed gyda’r Maindy Flyers, y clwb ieuenctid sy’n reidio’r trac awyr agored yn Stadiwm Maindy yng Nghaerdydd, ac yno y cyfarfu gyntaf â’i gyd-aelod tîm Luke Rowe yn y dyfodol. Roedd y trac wedi cynnal seiclo Gemau’r Ymerodraeth a’r Gymanwlad pan ddaethant i Gaerdydd yn 1958, ac ym mis Medi 2025 daeth ei ras olaf fel seiclwr proffesiynol ag ef yn ôl i’r man lle dechreuodd y cyfan, yn felodrom Maindy.[[cite:g18-cw-gt21,g35-mw-games58,g67-velo-gtho]]",
+    "Mae’r Maindy Flyers, y clwb ieuenctid lle dechreuodd Geraint, yn reidio’r trac awyr agored yn Stadiwm Maindy yng Nghaerdydd. Roedd y trac hwnnw wedi cynnal seiclo Gemau’r Ymerodraeth a’r Gymanwlad pan ddaethant i Gaerdydd yn 1958.[[cite:g18-cw-gt21,g35-mw-games58,g67-velo-gtho]]",
     "## Bancyfelin",
     "Mae gan Fancyfelin, rhwng Caerfyrddin a Sanclêr, lai na thri chant o bobl, gyda chapel, tafarn, swyddfa bost ac ysgol gynradd, ac eto mae’n cyfrif Geraint ymhlith ei meibion enwog. Er mor fach yw, mae wedi rhoi pump o chwaraewyr rygbi rhyngwladol i Gymru, yn eu plith Delme Thomas, Mike Phillips a Jonathan Davies, a fagwyd yn y Fox and Hounds a gadwai ei rieni, ac felly a gafodd y llysenw Jonny Fox.[[cite:fin1-wo-bancyfelin]]",
 ])

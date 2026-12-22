@@ -50,11 +50,11 @@ CITES["pxr-jul"] = wp("Julius and Aaron", "Julius_and_Aaron",
     "Jeremy K. Knight believed Gildas’ information on Julius and Aaron should be taken seriously, for he was ‘a muddled, but honest, witness’; the record of about 1113 tells how the Norman landowner Robert of Chandos gave land including the church of Julius and Aaron to Bec; both churches are named again in confirmations of Goldcliff’s endowment of about 1154–58 and of 1204 by Hubert Walter, Archbishop of Canterbury; a lease of 1728 lists fields including Cae’r Fynwent, the field of the graveyard; the site is now a sloping field beside houses called Mount St Alban.",
     "Credai Jeremy K. Knight y dylid cymryd gwybodaeth Gildas am Julius ac Aaron o ddifrif, oherwydd ei fod yn ‘dyst dryslyd, ond gonest’; mae cofnod o tua 1113 yn dweud sut y rhoddodd y tirfeddiannwr Normanaidd Robert de Chandos dir yn cynnwys eglwys Julius ac Aaron i Bec; enwir y ddwy eglwys eto mewn cadarnhadau o waddol Goldcliff tua 1154–58 ac yn 1204 gan Hubert Walter, Archesgob Caergaint; mae prydles o 1728 yn rhestru caeau gan gynnwys Cae’r Fynwent; mae’r safle bellach yn gae ar lethr ger tai o’r enw Mount St Alban.")
 ADD["julius-and-aaron"] = dict(en=[
-    "## The city of the legions",
-    "When Gerald of Wales passed through Caerleon, the city of the legions, he described its Roman palaces and great tower, its hot baths, temples and theatres within fine walls, and he recorded that Julius and Aaron were buried there.[[cite:g09-gerald-caerleon]]",
+    "## Gerald at Caerleon",
+    "When Gerald of Wales passed through Caerleon, the city of the legions, he described its Roman palaces and great tower, its hot baths, temples and theatres within fine walls.[[cite:g09-gerald-caerleon]]",
 ], cy=[
-    "## Dinas y llengoedd",
-    "Pan aeth Gerallt Gymro drwy Gaerllion, dinas y llengoedd, disgrifiodd ei phalasau Rhufeinig a’i thŵr mawr, ei baddonau poeth, ei themlau a’i theatrau o fewn muriau gwych, a chofnododd fod Julius ac Aaron wedi’u claddu yno.[[cite:g09-gerald-caerleon]]",
+    "## Gerallt yng Nghaerllion",
+    "Pan aeth Gerallt Gymro drwy Gaerllion, dinas y llengoedd, disgrifiodd ei phalasau Rhufeinig a’i thŵr mawr, ei baddonau poeth, ei themlau a’i theatrau o fewn muriau gwych.[[cite:g09-gerald-caerleon]]",
 ])
 
 # ---------------------------------------------------------------- Cynan Meiriadog
@@ -75,10 +75,10 @@ CITES["pxr-pel"] = wp("Pelagius", "Pelagius",
     "Galwodd yr Esgob Ioan o Jerwsalem, cyfaill personol i Pelagius, gyngor ym mis Gorffennaf 415; dywed y diwinydd Carol Harrison i Pelagius gyflwyno ‘dewis radical wahanol i ddealltwriaeth y Gorllewin o’r person dynol, cyfrifoldeb a rhyddid dynol, moeseg a natur iachawdwriaeth’, a bod Pelagiaeth yn ymgais i ddiogelu cyfiawnder Duw a chadw cyfanrwydd y natur ddynol fel y’i crëwyd gan Dduw; awgryma ysgolheictod modern na chymerodd Pelagius y safbwyntiau mwy eithafol a gysylltwyd wedyn â’i ddilynwyr.")
 ADD["pelagius"] = dict(en=[
     "## A friend in Jerusalem",
-    "In Palestine Pelagius had friends as well as critics. Bishop John of Jerusalem dearly loved him and called a diocesan council in July 415, months before the synod at Diospolis, where Pelagius defended himself in Greek and the matter was left to Pope Innocent I. Pelagius held that mankind was not by nature depraved, and in Rome he had been revered for his learning and his ascetic life; after him his teaching lived on most of all in Gaul and in Britain, and in Ireland his Commentary on Saint Paul was long in use.[[cite:g28-ce-pelagius,g38-bbc-pelagius]]",
+    "In Palestine Pelagius had friends as well as critics. Bishop John of Jerusalem dearly loved him and called a diocesan council in July 415, months before the synod at Diospolis, where Pelagius defended himself in Greek and the matter was left to Pope Innocent I.[[cite:g28-ce-pelagius,g38-bbc-pelagius]]",
 ], cy=[
     "## Cyfaill yn Jerwsalem",
-    "Ym Mhalesteina roedd gan Pelagius gyfeillion yn ogystal â beirniaid. Roedd yr Esgob Ioan o Jerwsalem yn ei garu’n fawr a galwodd gyngor esgobaethol ym mis Gorffennaf 415, fisoedd cyn y synod yn Diospolis, lle amddiffynnodd Pelagius ei hun mewn Groeg a gadawyd y mater i’r Pab Innocent I. Daliai Pelagius nad oedd dynolryw yn llygredig o’i natur, ac yn Rhufain fe’i parchwyd am ei ddysg a’i fuchedd lem; ar ei ôl bu ei ddysgeidiaeth fyw yn bennaf yng Ngâl ac ym Mhrydain, ac yn Iwerddon bu ei Esboniad ar Sant Paul mewn bri am amser maith.[[cite:g28-ce-pelagius,g38-bbc-pelagius]]",
+    "Ym Mhalesteina roedd gan Pelagius gyfeillion yn ogystal â beirniaid. Roedd yr Esgob Ioan o Jerwsalem yn ei garu’n fawr a galwodd gyngor esgobaethol ym mis Gorffennaf 415, fisoedd cyn y synod yn Diospolis, lle amddiffynnodd Pelagius ei hun mewn Groeg a gadawyd y mater i’r Pab Innocent I.[[cite:g28-ce-pelagius,g38-bbc-pelagius]]",
 ])
 
 # ---------------------------------------------------------------- Coel Hen

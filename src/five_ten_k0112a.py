@@ -155,11 +155,11 @@ _P("person:gwendoline-margaret-davies", [
      "Alley gan James Pryde yn 1914. Ymunodd ail gynghorydd, John Witcombe, â Blaker, a helpodd y delwyr yr ymddiriedent "
      "ynddynt hwy i ddewis. Flwyddyn ar ôl blwyddyn dysgodd y chwiorydd ymddiried yn eu llygaid eu hunain hefyd, ac edrychai "
      "Margaret, a oedd yn arlunydd ei hun, ar luniau fel un a wyddai sut y’u gwnaed.[[cite:tk0112a-greg-art,tk0112a-mw-coll]]"),
-    ("Their giving had begun before the war, too. With their brother David the sisters gave large sums to the University "
+    ("Their giving reached well beyond art. With their brother David the sisters gave large sums to the University "
      "of Wales, founding at Aberystwyth the first Chair of International Politics, and they "
      "paid for hospitals and sanatoria for people suffering from tuberculosis, the disease that then haunted so many "
      "homes in Wales.[[cite:tk0112a-greg-sisters]]",
-     "Roedd eu rhoi wedi dechrau cyn y rhyfel hefyd. Gyda’u brawd David rhoddodd y chwiorydd symiau mawr i Brifysgol "
+     "Aeth eu rhoi ymhell y tu hwnt i gelf. Gyda’u brawd David rhoddodd y chwiorydd symiau mawr i Brifysgol "
      "Cymru, gan sefydlu yn Aberystwyth y Gadair gyntaf mewn Gwleidyddiaeth Ryngwladol, a thalu am ysbytai a "
      "sanatoria i bobl a ddioddefai o’r diciâu, yr afiechyd a flinai gynifer o gartrefi Cymru bryd hynny."
      "[[cite:tk0112a-greg-sisters]]"),

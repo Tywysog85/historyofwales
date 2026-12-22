@@ -1,0 +1,8 @@
+"""In Brief for Cantref Tewdos (the Cantrefi of Wales section, 22 Dec 2026), from the page's own text."""
+
+BRIEF = {
+    "place-cantref-tewdos.html": dict(
+        en='Cantref Tewdos, the cantref of Tewdos or Theodosius, was one of the three cantrefi of Brycheiniog, and the Red Book of Hergest gave it the commotes of Dyffryn Honddu, Llywel and Tir Rawlf: the upper valley of the Usk from its source under Bannau Brycheiniog to Brecon, with the Roman fort of Y Gaer, Trecastle near Llywel church, Defynnog and Castell Du. Rhys ap Tewdwr fell near Brecon in 1093, and Bernard de Neufmarché built his castle, borough and priory where the Honddu meets the Usk; the priory church is now Brecon Cathedral. Llywelyn ap Gruffudd held Brecon until 1277, Trecastle stayed a ward of the borough for centuries, and Brecon gave Wales Hugh Price, founder of Jesus College, Oxford, and the historian Theophilus Jones.',
+        cy='Cantref Tewdos, cantref Tewdos neu Theodosius, oedd un o dri chantref Brycheiniog, a rhoddodd Llyfr Coch Hergest iddo gymydau Dyffryn Honddu, Llywel a Thir Rawlf: dyffryn uchaf Wysg o’i tharddiad dan Fannau Brycheiniog hyd Aberhonddu, gyda’r gaer Rufeinig yn y Gaer, Trecastell ger eglwys Llywel, Defynnog a Chastell Du. Syrthiodd Rhys ap Tewdwr ger Aberhonddu yn 1093, a chododd Bernard de Neufmarché ei gastell, ei fwrdeistref a’i briordy lle mae Honddu’n cwrdd ag Wysg; eglwys y priordy yw Eglwys Gadeiriol Aberhonddu heddiw. Daliodd Llywelyn ap Gruffudd Aberhonddu hyd 1277, arhosodd Trecastell yn un o wardiau’r fwrdeistref am ganrifoedd, a rhoddodd Aberhonddu i Gymru Hugh Price, sylfaenydd Coleg Iesu, Rhydychen, a’r hanesydd Theophilus Jones.',
+        about=dict(jobTitle=None, events=[], alternateName=None, homeLocation=None)),
+}

@@ -116,21 +116,23 @@ TOPICS = [
    az=["hafod", "longhouse", "drovers", "maerdref", "uchelwyr", "noson-lawen", "plygain", "mari-lwyd", "calennig", "lovespoon", "welsh-costume", "ceffyl-pren", "rebecca-riots", "tryweryn"],
    faq=["tryweryn", "place-name"],
    places=["stfagans", "hafod", "epynt", "celyn", "yrysgwrn", "talacharn"],
-   ev=r"\bfarm|drover|Rebecca|enclosure|Tryweryn|Epynt|Royal Welsh|\bwool|sheep|cattle|rural|harvest|tollgate|drovers|Black Ox|St Fagans|hafod"),
+   ev=r"\bfarm|drover|Rebecca|enclosure|Tryweryn|Epynt|Royal Welsh|\bwool|sheep|cattle|rural|harvest|tollgate|drovers|Black Ox|St Fagans|hafod", xev=r"[Bb]attle of St Fagans"),   # the 1648 battle is not farming (review list 7, no. 141)
 
  T("buildings", "Houses and buildings", "Tai ac adeiladau", "medieval", "castle",
    "Longhouses, gentry halls and mansions, cottages, churches, chapels and terraces: how the Welsh built.", "Tai hir, neuaddau a phlastai’r uchelwyr, bythynnod, eglwysi, capeli a thai teras: sut y cododd y Cymry.",
    ["The buildings of Wales tell the story of the people who lived in them. In the uplands the farmer and his cattle lived under one roof in the tŷ hir, the longhouse. After Owain Glyndŵr’s rising the uchelwyr, the Welsh gentry, built great open halls such as Llwyn Celyn, Bryndraenog and Tretower Court, where the poets came to sing.",
     "Most people lived in far smaller homes: the cottages of the quarrymen, shepherds and farmhands, with one room and a half-loft, walls of mountain boulders or clay, and sometimes a tŷ unnos raised on the common in a single night. Tree rings now date many of these houses to the very year their oak was felled.",
+    "In the nineteenth century the Nonconformist chapels rose in every town and village, many of them built and paid for by their own congregations, and in the iron and coal valleys long terraces of stone and brick workers’ houses climbed the hillsides.",
     "You can walk into many of them today. St Fagans has rebuilt farmhouses, cottages, a chapel and a terrace from every part of Wales, Cadw cares for Tretower Court and the great castles, and the Landmark Trust lets you stay in Llwyn Celyn. This guide gathers every page on the site about Welsh houses and buildings."],
    ["Mae adeiladau Cymru’n adrodd hanes y bobl a fu’n byw ynddynt. Yn yr ucheldir roedd y ffermwr a’i wartheg yn byw dan yr un to yn y tŷ hir. Wedi gwrthryfel Owain Glyndŵr cododd yr uchelwyr neuaddau agored mawr megis Llwyn Celyn, Bryndraenog a Llys Tretŵr, lle deuai’r beirdd i ganu.",
     "Mewn cartrefi llawer llai y trigai’r rhan fwyaf o bobl: bythynnod y chwarelwyr, y bugeiliaid a’r gweision fferm, ag un ystafell a hanner llofft, waliau o gerrig mawr y mynydd neu o glai, ac weithiau dŷ unnos a godwyd ar y comin mewn un noson. Erbyn hyn mae cylchoedd coed yn dyddio llawer o’r tai hyn i’r union flwyddyn y cwympwyd eu derw.",
+    "Yn y bedwaredd ganrif ar bymtheg cododd capeli’r Anghydffurfwyr ym mhob tref a phentref, llawer ohonynt wedi’u codi a’u talu gan eu cynulleidfaoedd eu hunain, ac yng nghymoedd yr haearn a’r glo dringai rhesi hir o dai gweithwyr o garreg a brics i fyny’r llethrau.",
     "Gallwch gerdded i mewn i lawer ohonynt heddiw. Mae Sain Ffagan wedi ailgodi ffermdai, bythynnod, capel a theras o bob rhan o Gymru, mae Cadw yn gofalu am Lys Tretŵr a’r cestyll mawr, ac mae Ymddiriedolaeth Landmark yn gadael i chi aros yn Llwyn Celyn. Mae’r canllaw hwn yn casglu pob tudalen ar y wefan am dai ac adeiladau Cymru."],
    people=["iorwerth-peate", "william-herbert", "lewys-glyn-cothi", "william-crawshay-ii", "william-wroth", "joseph-parry", "catrin-o-ferain", "melangell"],
    reads=["story-welsh-longhouse.html", "story-hall-houses.html", "story-cottages.html", "story-chapels.html", "story-terraces.html", "story-gentry-houses.html", "story-old-churches.html", "story-castles.html", "courts.html", "story-slate-roofing-the-world.html"],
    az=["longhouse", "hall-house", "cruck", "croglofft", "ty-unnos", "set-fawr", "catslide", "cross-passage", "beudy", "louvre", "crow-stepped-gable", "rood-screen", "nonconformity", "uchelwyr", "hafod"],
    places=["stfagans", "tretower", "llanthony", "plasmawr", "tymawr", "erddig", "penrhyn", "blaenavon", "sycharth", "llysrhosyr", "pennantmelangell"],
-   ev=r"St Fagans|longhouse|hall-house|Tretower|Plas Mawr|cottage|chapel at Llanfaches|Cyfarthfa|Melangell at Pennant"),
+   ev=r"St Fagans|longhouse|hall-house|Tretower|Plas Mawr|cottage|chapel at Llanfaches|Cyfarthfa|Melangell at Pennant", xev=r"[Bb]attle of St Fagans"),   # no. 141
 
  T("women", "Women of Wales", "Menywod Cymru", "today", "lady",
    "Princesses, saints, poets, doctors, campaigners and champions.", "Tywysogesau, seintiau, beirdd, meddygon, ymgyrchwyr a phencampwyr.",

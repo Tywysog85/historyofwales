@@ -288,12 +288,12 @@ ADD["person:elihu-yale"] = dict(
         "as the family’s home, as it remained until 1721.[[cite:lka-dwb-yale]] So the Yales came down from the hills of Iâl "
         "to the edge of Wrexham, and it was to Plas Grono that Elihu would one day come home.",
         "## A Grandmother Who Crossed the Sea",
-        "The road from Wales to New Haven ran through one remarkable woman. Anne Yale, widow of a David Yale of the old "
+        "The road from Wales to New Haven ran through one remarkable woman. Anne Yale, widow of Thomas Yale of the old "
         "Denbighshire family, was a daughter of George Lloyd, Bishop of Chester, whom the historian Franklin Dexter called "
         "‘a Welshman’. As her second husband she married the London merchant Theophilus Eaton, who led a company of settlers "
         "across the Atlantic and became governor of New Haven. Her Yale sons went with them, and the name of the "
         "young David Yale stands near the top of the first list of New Haven landholders in 1640. That David later moved to "
-        "Boston as a merchant, and it was there that his son Elihu was born.[[cite:lka-dexter]]",
+        "Boston as a merchant, and it was there that his son Elihu was born.[[cite:lka-dexter,lka-dwb-yale]]",
         "When the old man in London sent his gift to New Haven, then, he was giving to the very town his grandmother and her "
         "husband had helped to found.",
         "## The Ship to Boston",
@@ -357,12 +357,12 @@ ADD["person:elihu-yale"] = dict(
         "fel y bu hyd 1721.[[cite:lka-dwb-yale]] Felly daeth teulu Iâl i lawr o fryniau Iâl i gyrion Wrecsam, ac i Blas Grono "
         "y byddai Elihu yn dod adref ryw ddydd.",
         "## Nain a Groesodd y Môr",
-        "Rhedai’r ffordd o Gymru i New Haven trwy un wraig ryfeddol. Roedd Anne Yale, gweddw David Yale o’r hen deulu o sir "
+        "Rhedai’r ffordd o Gymru i New Haven trwy un wraig ryfeddol. Roedd Anne Yale, gweddw Thomas Yale o’r hen deulu o sir "
         "Ddinbych, yn ferch i George Lloyd, Esgob Caer, a alwyd yn Gymro gan yr hanesydd Franklin Dexter. Yn ail ŵr priododd y "
         "masnachwr o Lundain Theophilus Eaton, a arweiniodd gwmni o wladfawyr dros yr Iwerydd ac a ddaeth yn llywodraethwr "
         "New Haven. Aeth ei meibion o deulu Iâl gyda hwy, ac mae enw’r David Yale ifanc yn agos at frig y rhestr gyntaf "
         "o dirfeddianwyr New Haven yn 1640. Symudodd y David hwnnw wedyn i Boston yn fasnachwr, ac yno y ganed ei fab "
-        "Elihu.[[cite:lka-dexter]]",
+        "Elihu.[[cite:lka-dexter,lka-dwb-yale]]",
         "Pan anfonodd yr hen ŵr yn Llundain ei rodd i New Haven, felly, roedd yn rhoi i’r union dref y bu ei nain a’i gŵr yn "
         "helpu i’w sefydlu.",
         "## Y Llong i Boston",
@@ -472,8 +472,8 @@ ADD["person:john-dee"] = dict(
         "Ddu of Radnorshire back to Rhodri Mawr, and a genealogical roll of his descent, showing his kinship with the Tudor "
         "sovereigns, is kept today among the Cotton charters of the British Library.[[cite:lka-dwb-dee]] To Dee, the queen "
         "he served and the scholar who served her were both heirs of the old British kings.",
-        "He wrote seventy-nine works in all, and most of them have never been printed.[[cite:lka-dwb-dee]] They wait in the "
-        "libraries still, the papers of a Radnorshire family’s son who dreamed of a library for the nation, a navy for the "
+        "Most of those seventy-nine works still wait, unprinted, in the libraries,[[cite:lka-dwb-dee]]"
+        " the papers of a Radnorshire family’s son who dreamed of a library for the nation, a navy for the "
         "seas, and a British realm that reached back to Arthur.",
     ],
     cy=[
@@ -540,8 +540,8 @@ ADD["person:john-dee"] = dict(
         "Faesyfed yn ôl at Rodri Mawr, ac mae rhôl achau o’i dras, yn dangos ei berthynas â theyrnoedd Tuduraidd, yn cael ei "
         "chadw heddiw ymhlith siarteri Cotton yn y Llyfrgell Brydeinig.[[cite:lka-dwb-dee]] I Dee, roedd y frenhines a "
         "wasanaethai a’r ysgolhaig a’i gwasanaethai ill dau yn etifeddion yr hen frenhinoedd Brythonig.",
-        "Ysgrifennodd saith deg naw o weithiau i gyd, ac nid yw’r rhan fwyaf ohonynt erioed wedi’u hargraffu.[[cite:lka-dwb-dee]] "
-        "Maent yn aros yn y llyfrgelloedd o hyd, papurau mab i deulu o Sir Faesyfed a freuddwydiodd am lyfrgell i’r genedl, "
+        "Mae’r rhan fwyaf o’r saith deg naw o weithiau hynny’n aros, heb eu hargraffu, yn y llyfrgelloedd o hyd,[[cite:lka-dwb-dee]]"
+        " papurau mab i deulu o Sir Faesyfed a freuddwydiodd am lyfrgell i’r genedl, "
         "llynges i’r moroedd, a theyrnas Brydeinig a ymestynnai’n ôl at Arthur.",
     ],
 )

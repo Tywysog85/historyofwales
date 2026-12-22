@@ -87,17 +87,17 @@ GROW["nudd-hael"] = dict(en=[
 GROW["mordaf-hael"] = dict(en=[
     "## The book that keeps his story",
     "The story of Mordaf and the kings of the North is kept in the law books of Gwynedd. The oldest copy is the Black Book of Chirk, Llyfr Du’r Waun, a manuscript of the Welsh laws written in the thirteenth century, on whose blank spaces an elegy to Llywelyn ab Iorwerth by the poet Bleddyn was later written. It was in Robert Vaughan’s collection at Hengwrt, and it is now Peniarth 29 in the National Library of Wales. Aneurin Owen called it Manuscript A of the law of Gwynedd, and J. Gwenogvryn Evans published an edition of it in 1909.[[cite:g45-owen-laws,grant-chirk,g24-mj-chirk]]",
-    "The tale tells how, when Elidir Mwynfawr was killed at Aber Mewydus in Arfon, Mordaf and the other kings of the North burned the land, and how Rhun son of Maelgwn led the men of Gwynedd north to the banks of the Gweryd, the Forth, in answer. For their valour in that war, the law says, the men of Arfon won the right to march in the van of Gwynedd’s army.[[cite:g45-owen-laws,ps-rhun]]",
+    "The tale tells how, when Elidir Mwynfawr was killed at Aber Mewydus in Arfon, Mordaf and the other kings of the North came to avenge him and burned the land.[[cite:g45-owen-laws,ps-rhun]]",
     "## His cousin of the Clyde",
     "Mordaf’s cousin Rhydderch Hael was king of Alt Clut, Dumbarton: Bonedd Gwŷr y Gogledd makes them both grandsons of Cedig.[[cite:ho-bonedd,ps-rhydderch]] Adomnán’s Life of Saint Columba says he was king of Alt Clut and a friend of the saint; by Jocelin’s Life of Kentigern, the king and Saint Kentigern died in the same year; and the Myrddin poems of the Black Book of Carmarthen name him as the victor of Arfderydd.[[cite:ps-rhydderch]]",
     "## The Three Generous Men",
     "The oldest copies of the Triads of the Island of Britain, among them those in Peniarth 16, come from the second half of the thirteenth century. In the Triad of the Three Generous Men, Mordaf stands beside Nudd and Rhydderch, and Rhydderch’s sword Dyrnwyn, which burst into flame when a well-born man drew it, was given to all who asked for it.[[cite:nlw-pen16,g31-triads-hael,g45-mj-treasures]]",
-    "The poets never forgot them. Ifor ap Llywelyn of Basaleg, the most famous patron of Dafydd ap Gwilym, was given by him the name Ifor Hael, and came to stand for the ideal patron for the poets who came after. Dafydd made an elegy for Ifor and his wife Nest together.[[cite:g45-dwb-dafydd-ifor,dg-p17]]",
+    "The poets never forgot them. Dafydd ap Gwilym gave his most famous patron, Ifor ap Llywelyn of Basaleg, the name Ifor Hael, and Ifor came to stand for the ideal patron for the poets who came after. Dafydd made an elegy for Ifor and his wife Nest together.[[cite:g45-dwb-dafydd-ifor,dg-p17]]",
     "The kingdoms of the Men of the North reached from Alt Clut on the Clyde to Elfed around Leeds.[[cite:ps-rhydderch,bt3-lloyd-digoll]] ‘The Welsh esteem noble birth and generous descent above all things,’ wrote Gerald of Wales six centuries later, and the names of Mordaf, Nudd and Rhydderch were the proof.[[cite:gerald-desc-1]]",
 ], cy=[
     "## Y llyfr sy’n cadw’i stori",
     "Cedwir stori Mordaf a brenhinoedd y Gogledd yng nghyfreithiau Gwynedd. Y copi hynaf yw Llyfr Du’r Waun, llawysgrif o Gyfraith Hywel a ysgrifennwyd yn y drydedd ganrif ar ddeg, ac ar ei lleoedd gwag ysgrifennwyd wedyn farwnad i Lywelyn ab Iorwerth gan y bardd Bleddyn. Bu yng nghasgliad Robert Vaughan yn Hengwrt, a Peniarth 29 yn Llyfrgell Genedlaethol Cymru yw hi heddiw. Galwodd Aneurin Owen hi’n Llawysgrif A o gyfraith Gwynedd, a chyhoeddodd J. Gwenogvryn Evans argraffiad ohoni yn 1909.[[cite:g45-owen-laws,grant-chirk,g24-mj-chirk]]",
-    "Mae’r stori’n adrodd sut, pan laddwyd Elidir Mwynfawr yn Aber Mewydus yn Arfon, y llosgodd Mordaf a brenhinoedd eraill y Gogledd y wlad, a sut yr arweiniodd Rhun fab Maelgwn wŷr Gwynedd i’r gogledd at lannau’r Gweryd, afon Forth, i’w hateb. Am eu gwroldeb yn y rhyfel hwnnw, medd y gyfraith, enillodd gwŷr Arfon yr hawl i fynd ym mlaen byddin Gwynedd.[[cite:g45-owen-laws,ps-rhun]]",
+    "Mae’r stori’n adrodd sut, pan laddwyd Elidir Mwynfawr yn Aber Mewydus yn Arfon, y daeth Mordaf a brenhinoedd eraill y Gogledd i ddial amdano a llosgi’r wlad.[[cite:g45-owen-laws,ps-rhun]]",
     "## Ei gefnder o Glud",
     "Roedd Rhydderch Hael, cefnder Mordaf, yn frenin Alt Clut, Dumbarton: mae Bonedd Gwŷr y Gogledd yn gwneud y ddau’n wyrion i Gedig.[[cite:ho-bonedd,ps-rhydderch]] Dywed Buchedd Sant Columba gan Adomnán ei fod yn frenin Alt Clut ac yn gyfaill i’r sant; yn ôl Buchedd Cyndeyrn gan Jocelin, bu farw’r brenin a Sant Cyndeyrn yn yr un flwyddyn; ac mae cerddi Myrddin yn Llyfr Du Caerfyrddin yn ei enwi’n fuddugwr Arfderydd.[[cite:ps-rhydderch]]",
     "## Tri Hael Ynys Prydain",
@@ -116,7 +116,7 @@ GROW["elidir-mwynfawr"] = dict(en=[
     "Clydno owned one of the Thirteen Treasures of the Island of Britain too, a halter: when he fixed it to a staple at the foot of his bed, he would find in it whatever horse he wished.[[cite:g45-mj-treasures]]",
     "## Where the story is kept",
     "The story of Elidir’s death is told in the Gwynedd version of the Welsh laws, as the reason for the privileges of the men of Arfon. The oldest copy is the Black Book of Chirk, a manuscript of the laws written in Welsh in the thirteenth century, once in Robert Vaughan’s collection at Hengwrt and kept today as Peniarth 29 in the National Library of Wales.[[cite:g45-owen-laws,grant-chirk,g24-mj-chirk]]",
-    "The Triads remember his horse, which carried seven and a half people, Eurgain his wife among them. They survive in the same age of manuscripts: the oldest copies, among them those in Peniarth 16, come from the second half of the thirteenth century.[[cite:g28-triads-maelgwn,nlw-pen16]]",
+    "The Triads that tell of his horse survive from the same age of manuscripts: the oldest copies, among them those in Peniarth 16, come from the second half of the thirteenth century.[[cite:g28-triads-maelgwn,nlw-pen16]]",
 ], cy=[
     "## Merch Maelgwn",
     "Roedd Eurgain, gwraig Elidir, yn ferch i Faelgwn Gwynedd,[[cite:g28-triads-maelgwn]] y brenin a alwodd Gildas yn Maglocunus, draig yr ynys, ac y mae Hanes y Brythoniaid yn ei alw’n frenin mawr Mailcun. Rheolai Maelgwn y rhan fwyaf o ogledd-orllewin Cymru gydag Ynys Môn, ac mae traddodiad yn rhoi iddo hoff gaer yn Negannwy. Mae traddodiadau’n sôn am y breintiau lawer a roddodd i dai’r saint, a bu farw mewn pla mawr tua 547.[[cite:ps-maelgwn,g28-hb]]",
@@ -127,7 +127,7 @@ GROW["elidir-mwynfawr"] = dict(en=[
     "Roedd gan Glydno hefyd un o Dri Thlws ar Ddeg Ynys Prydain, cebystr: pan glymai ef wrth stwffwl wrth droed ei wely, câi ynddo unrhyw farch a ddymunai.[[cite:g45-mj-treasures]]",
     "## Ble cedwir y stori",
     "Adroddir hanes marw Elidir yn fersiwn Gwynedd o Gyfraith Hywel, fel y rheswm am freintiau gwŷr Arfon. Y copi hynaf yw Llyfr Du’r Waun, llawysgrif o’r cyfreithiau a ysgrifennwyd yn Gymraeg yn y drydedd ganrif ar ddeg, a fu unwaith yng nghasgliad Robert Vaughan yn Hengwrt ac a gedwir heddiw fel Peniarth 29 yn Llyfrgell Genedlaethol Cymru.[[cite:g45-owen-laws,grant-chirk,g24-mj-chirk]]",
-    "Mae’r Trioedd yn cofio’i farch, a gariai saith person a hanner, Eurgain ei wraig yn eu plith. Maent ar glawr yn yr un oes o lawysgrifau: o ail hanner y drydedd ganrif ar ddeg y daw’r copïau hynaf, yn eu plith y rhai yn Peniarth 16.[[cite:g28-triads-maelgwn,nlw-pen16]]",
+    "Mae’r Trioedd sy’n sôn am ei farch ar glawr o’r un oes o lawysgrifau: o ail hanner y drydedd ganrif ar ddeg y daw’r copïau hynaf, yn eu plith y rhai yn Peniarth 16.[[cite:g28-triads-maelgwn,nlw-pen16]]",
 ])
 
 GROW["dunod-fawr"] = dict(en=[
@@ -228,7 +228,7 @@ GROW["gwallog"] = dict(en=[
     "The older genealogies name his sister Dwywai daughter of Lleenog, the later ones make her his daughter, and all agree that she was the mother of Deiniol, the first bishop of Bangor.[[cite:g45-lbs-dwywai]]",
     "## The war against Hussa",
     "The History of the Britons sets the four kings, Urien, Rhydderch, Gwallog and Morgan, against Hussa, king of Bernicia, and the Dictionary of Welsh Biography puts that war at about 590.[[cite:ho-hb,ps-rhydderch]]",
-    "## Among Arthur’s best men",
+    "## The end of Elfed",
     "His kingdom of Elfed lasted until Edwin of Northumbria seized it and drove out its king, Ceredig.[[cite:ho-hb,bt3-lloyd-digoll]]",
     "## The Men of the North",
     "Sir John Edward Lloyd dates the reign of Hussa, the king of Bernicia whom the four kings fought, from 585 to 592. Gwallog, Urien, Rhydderch and Morgan were leaders of the men remembered in Welsh as Gwŷr y Gogledd, the Men of the North, and Lloyd judged that they seem to be real historical people.[[cite:p3c-lloyd-north]]",
@@ -242,7 +242,7 @@ GROW["gwallog"] = dict(en=[
     "Mae’r achau hŷn yn enwi ei chwaer Dwywai ferch Lleenog, mae’r rhai diweddarach yn ei gwneud yn ferch iddo, ac mae pob un yn cytuno mai hi oedd mam Deiniol, esgob cyntaf Bangor.[[cite:g45-lbs-dwywai]]",
     "## Y rhyfel yn erbyn Hussa",
     "Mae Hanes y Brythoniaid yn gosod y pedwar brenin, Urien, Rhydderch, Gwallog a Morgan, yn erbyn Hussa, brenin Bernicia, ac mae’r Bywgraffiadur yn gosod y rhyfel hwnnw tua 590.[[cite:ho-hb,ps-rhydderch]]",
-    "## Ymhlith gwŷr gorau Arthur",
+    "## Diwedd Elfed",
     "Parhaodd ei deyrnas, Elfed, nes i Edwin o Northumbria ei chipio a gyrru allan ei brenin, Ceredig.[[cite:ho-hb,bt3-lloyd-digoll]]",
     "## Gwŷr y Gogledd",
     "Mae Syr John Edward Lloyd yn dyddio teyrnasiad Hussa, brenin Bernicia y bu’r pedwar brenin yn ymladd yn ei erbyn, o 585 i 592. Roedd Gwallog, Urien, Rhydderch a Morgan yn arweinwyr ar y gwŷr a gofir yn Gymraeg fel Gwŷr y Gogledd, a barnai Lloyd eu bod yn ymddangos yn bobl hanesyddol go iawn.[[cite:p3c-lloyd-north]]",

@@ -61,7 +61,7 @@ CITES["pm-grhys-wiki"] = wp("Gruffudd ap Rhys", "Gruffydd_ap_Rhys",
 LONG["gruffudd-ap-rhys"] = dict(
     en=[
         "Gruffudd ap Rhys was the son of Rhys ap Tewdwr, the last of the old kings of Deheubarth, and the heir who kept the royal line of the south alive. He grew up in exile in Ireland, came home to fight for his father’s kingdom, married Gwenllian of Gwynedd, and in 1136 shared in the great Welsh victory of Crug Mawr. Through his sons, and above all the Lord Rhys, Deheubarth rose again.[[cite:g04-dwb-grhys,g50-lloyd2-grhys,pm-rhys-dwb]]",
-        "|| Born | About 1090, at Llandeilo",
+        "|| Born | About 1090, in Deheubarth",
         "|| Died | 1137",
         "|| Father | Rhys ap Tewdwr, king of Deheubarth",
         "|| Wife | Gwenllian, daughter of Gruffudd ap Cynan",
@@ -81,7 +81,7 @@ LONG["gruffudd-ap-rhys"] = dict(
     ],
     cy=[
         "Gruffudd ap Rhys oedd mab Rhys ap Tewdwr, yr olaf o hen frenhinoedd Deheubarth, a’r etifedd a gadwodd linach frenhinol y de yn fyw. Cafodd ei fagu’n alltud yn Iwerddon, daeth adref i ymladd dros deyrnas ei dad, priododd Wenllian o Wynedd, ac yn 1136 rhannodd ym muddugoliaeth fawr y Cymry yng Nghrug Mawr. Drwy ei feibion, ac yn anad dim yr Arglwydd Rhys, cododd Deheubarth eto.[[cite:g04-dwb-grhys,g50-lloyd2-grhys,pm-rhys-dwb]]",
-        "|| Ganwyd | Tua 1090, yn Llandeilo",
+        "|| Ganwyd | Tua 1090, yn Neheubarth",
         "|| Bu farw | 1137",
         "|| Ei dad | Rhys ap Tewdwr, brenin Deheubarth",
         "|| Ei wraig | Gwenllian, merch Gruffudd ap Cynan",
@@ -106,8 +106,8 @@ CITES["pm-nest-dwb"] = dwb("nest", "Nest (fl. 1120), a princess of Deheubarth", 
                           "Nest, daughter of Rhys ap Tewdwr by Gwladus, daughter of Rhiwallon ap Cynfyn; about 1100 she married Gerald of Pembroke, and they had at least three sons, William, Maurice and David Fitz-Gerald, and a daughter, Angharad, wife of William of Manorbier and mother of Giraldus Cambrensis; clearly a woman of great charm and beauty; carried off by her kinsman Owain ap Cadwgan in 1109, which earned her the name ‘Helen of Wales’; her children also included Robert Fitz-Stephen; the date of her death is unknown, but she lived until well after 1136.",
                           "Nest, merch Rhys ap Tewdwr a Gwladus, merch Rhiwallon ap Cynfyn; tua 1100 priododd â Gerallt o Benfro, a chawsant o leiaf dri mab, William, Maurice a David Fitz-Gerald, a merch, Angharad, gwraig William o Faenorbŷr a mam Gerallt Gymro; yn amlwg yn wraig o swyn a harddwch mawr; fe’i cipiwyd gan ei pherthynas Owain ap Cadwgan yn 1109, a enillodd iddi’r enw ‘Helen Cymru’; roedd ei phlant hefyd yn cynnwys Robert Fitz-Stephen; ni wyddys pryd y bu farw, ond bu fyw hyd ymhell wedi 1136.")
 CITES["pm-nest-cy"] = src("Wicipedia", "Wicipedia", "Nest ferch Rhys ap Tewdwr", "Welsh Wikipedia", "Wicipedia Cymraeg",
-                         "Princess Nest, daughter of Rhys ap Tewdwr, last king of Deheubarth (c. 1085 – before 1136; fl. 1100–1120); known as Helen of Wales because Owain ap Cadwgan carried her off in 1109, perhaps from Cilgerran castle; she was exceptionally beautiful; about 1100 she married Gerald of Windsor, and their daughter Angharad married William de Barri, lord of Manorbier, and was the mother of the famous writer Gerallt Gymro; with Stephen, constable of Cardigan castle, she had Robert Fitz-Stephen, leader of the first Norman army to cross to Ireland; Geraint Dyfnallt Owen wrote two novels about her life, Nest (1949) and Dyddiau’r Gofid (1950).",
-                         "Y Dywysoges Nest, merch Rhys ap Tewdwr, brenin olaf Deheubarth (c. 1085 – cyn 1136; fl. 1100–1120); adwaenir hi fel Helen Cymru oherwydd iddi gael ei chipio gan Owain ap Cadwgan yn 1109, efallai yng nghastell Cilgerran; roedd hi’n hardd eithriadol; tua 1100 priododd â Gerallt o Windsor, a phriododd eu merch Angharad â William de Barri, arglwydd Maenorbŷr, a hi oedd mam y llenor enwog Gerallt Gymro; gyda Stephen, cwnstabl castell Aberteifi, cafodd Robert Fitz-Stephen, arweinydd y fyddin Normanaidd gyntaf i groesi i Iwerddon; ysgrifennodd Geraint Dyfnallt Owen ddwy nofel am ei bywyd, Nest (1949) a Dyddiau’r Gofid (1950).",
+                         "Princess Nest, daughter of Rhys ap Tewdwr, last king of Deheubarth (c. 1085 – after 1136; fl. 1100–1120); known as Helen of Wales because Owain ap Cadwgan carried her off in 1109, perhaps from Cilgerran castle; she was exceptionally beautiful; about 1100 she married Gerald of Windsor, and their daughter Angharad married William de Barri, lord of Manorbier, and was the mother of the famous writer Gerallt Gymro; with Stephen, constable of Cardigan castle, she had Robert Fitz-Stephen, leader of the first Norman army to cross to Ireland; Geraint Dyfnallt Owen wrote two novels about her life, Nest (1949) and Dyddiau’r Gofid (1950).",
+                         "Y Dywysoges Nest, merch Rhys ap Tewdwr, brenin olaf Deheubarth (c. 1085 – wedi 1136; fl. 1100–1120); adwaenir hi fel Helen Cymru oherwydd iddi gael ei chipio gan Owain ap Cadwgan yn 1109, efallai yng nghastell Cilgerran; roedd hi’n hardd eithriadol; tua 1100 priododd â Gerallt o Windsor, a phriododd eu merch Angharad â William de Barri, arglwydd Maenorbŷr, a hi oedd mam y llenor enwog Gerallt Gymro; gyda Stephen, cwnstabl castell Aberteifi, cafodd Robert Fitz-Stephen, arweinydd y fyddin Normanaidd gyntaf i groesi i Iwerddon; ysgrifennodd Geraint Dyfnallt Owen ddwy nofel am ei bywyd, Nest (1949) a Dyddiau’r Gofid (1950).",
                          url="https://cy.wikipedia.org/wiki/Nest_ferch_Rhys_ap_Tewdwr", lang="cy")
 
 LONG["nest"] = dict(

@@ -218,7 +218,7 @@ def pages(g):
             '<p class="pc-n" id="pc-n" role="status" aria-live="polite"></p></div>')
     js = ('<script>(function(){var b=document.getElementById("pc-find"),q=document.getElementById("pc-q"),n=document.getElementById("pc-n");if(!b)return;b.hidden=false;'
           'var li=[].slice.call(document.querySelectorAll(".pc-g li")),t=0,cy=function(){return document.documentElement.classList.contains("cy")};'
-          'li.forEach(function(x){x._t=x.textContent.toLowerCase()});'
+          'li.forEach(function(x){x._t=x.textContent.toLowerCase()+" "+(x.getAttribute("data-s")||"")});'
           'function go(){var v=q.value.trim().toLowerCase(),c=0;li.forEach(function(x){var ok=!v||x._t.indexOf(v)>=0;x.hidden=!ok;if(ok)c++});'
           'n.textContent=v?(cy()?c+" llun yn cyfateb":c+(c===1?" picture matches":" pictures match")):""}'
           'q.addEventListener("input",function(){clearTimeout(t);t=setTimeout(go,150)})})()</script>')
@@ -260,7 +260,8 @@ def pages(g):
     out["picture-credits.html"] = page("picture-credits.html", "Picture credits", desc, main, era="modern")
     for i, k in enumerate(keys):
         rows = (f'<section class="pc-g" id="pc-{slug(k)}" aria-labelledby="pc-{slug(k)}-h"><h2 id="pc-{slug(k)}-h">{k}</h2><ul class="pc-list">'
-                + "".join(f'<li><span class="l-en" lang="en">{line(f)}</span><span class="l-cy" lang="cy">{line(f, True)}</span></li>' for f in groups[k])
+                # the file's own name rides along for the finder, so a Geograph number or file name finds it too (review list 6, no. 109)
+                + "".join(f'<li data-s="{html.escape(f.lower())}"><span class="l-en" lang="en">{line(f)}</span><span class="l-cy" lang="cy">{line(f, True)}</span></li>' for f in groups[k])
                 + "</ul></section>")
         lab = "another character" if k == "#" else k
         pager = ('<div class="pager">' + (f'<a class="btn" href="{name(keys[i - 1])}">← {keys[i - 1]}</a>' if i else "")

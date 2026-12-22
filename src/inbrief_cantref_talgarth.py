@@ -1,0 +1,8 @@
+"""In Brief for Cantref Talgarth (the Cantrefi of Wales section, 22 Dec 2026), from the page's own text."""
+
+BRIEF = {
+    "place-cantref-talgarth.html": dict(
+        en='Cantref Talgarth was the eastern cantref of Brycheiniog, named after Talgarth, the chief royal seat of the kingdom, where Brychan held kingly state; an old note says Einon had the cantref of Talgarth when the kingdom was shared between three brothers, and the Book of Llandaff names Llangoed ‘in Cantref Talacharn’. Beside it lay Llangorse Lake, with the royal island stormed in AD 916 and the clas of St Paulinus at Llangors, and there, Gerald of Wales records, the birds proclaimed Gruffudd ap Rhys as the natural prince of Wales. Some lists join it to Ystrad Yw, Crug Hywel and Ewias in the south-east; its heart became the lordship of Blaenllyfni, and in the eighteenth century Howell Harris made Trefeca a centre of the Methodist revival.',
+        cy='Cantref Talgarth oedd cantref dwyreiniol Brycheiniog, a enwyd ar ôl Talgarth, prif lys brenhinol y deyrnas, lle cadwai Brychan lys brenhinol; dywed hen nodyn mai Einon a gafodd gantref Talgarth pan rannwyd y deyrnas rhwng tri brawd, ac mae Llyfr Llandaf yn gosod Llangoed ‘in Cantref Talacharn’. Yn ei ymyl gorweddai Llyn Syfaddan, gyda’r ynys frenhinol yr ymosodwyd arni yn 916 OC a chlas Sant Peulin yn Llan-gors, ac yno, yn ôl Gerallt Gymro, y cyhoeddodd yr adar Ruffudd ap Rhys yn dywysog naturiol Cymru. Mae rhai rhestrau’n ei gysylltu ag Ystradyw, Crug Hywel ac Ewias yn y de-ddwyrain; daeth ei galon yn arglwyddiaeth Blaenllyfni, ac yn y ddeunawfed ganrif gwnaeth Howell Harris Drefeca yn ganolfan i’r diwygiad Methodistaidd.',
+        about=dict(jobTitle=None, events=[], alternateName=None, homeLocation=None)),
+}

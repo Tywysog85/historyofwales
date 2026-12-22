@@ -757,8 +757,7 @@ ADD["person:elizabeth-phillips-hughes"] = dict(
         "the Cambridge Training College for Women Teachers, where she was deeply influenced by Elizabeth Hughes.[[cite:f10a-cup-yasui]]",
         "After three years of study in England, Yasui went home to teach in Tokyo, and later spent a further year studying "
         "in Wales. Back in Japan she helped Nitobe Inazō to found Tokyo Woman’s Christian University, and she gave the rest "
-        "of her life to it until her death in 1945.[[cite:f10a-cup-yasui]] The links ran both ways, for Elizabeth Hughes "
-        "herself built firm friendships with Japan on her visit of 1901 and 1902.[[cite:f10a-hh-history]]",
+        "of her life to it until her death in 1945.[[cite:f10a-cup-yasui]]",
         "## The House on the Cricket Field",
         "In Cambridge her work can still be seen in stone. The fine building that her college moved into in 1895 was "
         "designed by William Fawcett, one of the most distinguished architects of the city, and it was built largely "
@@ -798,8 +797,7 @@ ADD["person:elizabeth-phillips-hughes"] = dict(
         "Caergrawnt, lle cafodd Elizabeth Hughes ddylanwad dwfn arni.[[cite:f10a-cup-yasui]]",
         "Wedi tair blynedd o astudio yn Lloegr, aeth Yasui adref i ddysgu yn Tokyo, ac yn ddiweddarach treuliodd flwyddyn "
         "arall yn astudio yng Nghymru. Yn ôl yn Japan helpodd Nitobe Inazō i sefydlu Prifysgol Gristnogol y Menywod yn "
-        "Tokyo, a rhoddodd weddill ei hoes iddi hyd ei marw yn 1945.[[cite:f10a-cup-yasui]] Rhedai’r cysylltiad y ddwy "
-        "ffordd, oherwydd meithrinodd Elizabeth Hughes ei hun gyfeillgarwch cadarn â Japan ar ei hymweliad yn 1901 a 1902.[[cite:f10a-hh-history]]",
+        "Tokyo, a rhoddodd weddill ei hoes iddi hyd ei marw yn 1945.[[cite:f10a-cup-yasui]]",
         "## Y tŷ ar y maes criced",
         "Yng Nghaergrawnt gellir gweld ei gwaith mewn carreg o hyd. Cynlluniwyd yr adeilad hardd y symudodd ei choleg iddo "
         "yn 1895 gan William Fawcett, un o benseiri mwyaf nodedig y ddinas, a chodwyd ef yn bennaf diolch i gymynrodd gan "

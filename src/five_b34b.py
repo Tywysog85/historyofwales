@@ -432,7 +432,7 @@ ADD["person:llacheu"] = dict(
 ADD["person:menw"] = dict(
     en=[
         "## The Spell at the Herdsman’s Mound",
-        "Long before those poets, Culhwch ac Olwen had already shown his gift at work. When the six companions came near the fort of Ysbaddaden, they saw a flock of sheep without end, and on a mound a herdsman with a shaggy mastiff beside him, larger than a horse nine winters old, which burnt the dead trees and bushes with its breath.[[cite:f34b-guest-cul2]]",
+        "Culhwch ac Olwen shows his gift at work. When the six companions came near the fort of Ysbaddaden, they saw a flock of sheep without end, and on a mound a herdsman with a shaggy mastiff beside him, larger than a horse nine winters old, which burnt the dead trees and bushes with its breath.[[cite:f34b-guest-cul2]]",
         "Cai asked Gwrhyr, the interpreter of tongues, to go and greet the man. Then Menw son of Teirgwaedd spoke: ‘Fear not to go thither, for I will cast a spell upon the dog, so that he shall injure no one.’ The herdsman was Custennin son of Dyfnedig, the brother of Ysbaddaden himself, and so the way to Olwen was opened.[[cite:f34b-guest-cul2]]",
         "## Menwaedd of Arllechwedd",
         "Menw’s name has an echo elsewhere in the Triads. They name a Menwaedd of Arllechwedd, one of the Three Battle-Horsemen of the Island of Britain, called in another version Menedd, one of the Three Favourites of Arthur’s Court. The two names are so alike that Rachel Bromwich, the editor of the Triads, thought they were in the end one, and after John Rhŷs the name Menwaedd can be rendered ‘Little-Cry’.[[cite:f34b-wcd-menw]]",
@@ -443,7 +443,7 @@ ADD["person:menw"] = dict(
     ],
     cy=[
         "## Yr hud wrth dwmpath y bugail",
-        "Ymhell cyn y beirdd hynny, roedd Culhwch ac Olwen eisoes wedi dangos ei ddawn ar waith. Pan ddaeth y chwe chydymaith yn agos at gaer Ysbaddaden, gwelsant braidd o ddefaid heb ddiwedd iddo, ac ar dwmpath fugail a gafaelgi blewog wrth ei ochr, mwy na march naw gaeaf oed, a losgai’r coed a’r prysgwydd crin â’i anadl.[[cite:f34b-guest-cul2]]",
+        "Mae Culhwch ac Olwen yn dangos ei ddawn ar waith. Pan ddaeth y chwe chydymaith yn agos at gaer Ysbaddaden, gwelsant braidd o ddefaid heb ddiwedd iddo, ac ar dwmpath fugail a gafaelgi blewog wrth ei ochr, mwy na march naw gaeaf oed, a losgai’r coed a’r prysgwydd crin â’i anadl.[[cite:f34b-guest-cul2]]",
         "Gofynnodd Cai i Wrhyr, dehonglwr yr ieithoedd, fynd i gyfarch y gŵr. Yna llefarodd Menw fab Teirgwaedd: ‘Paid ag ofni mynd yno, oherwydd bwriaf hud ar y ci fel na wnaiff niwed i neb.’ Y bugail oedd Custennin fab Dyfnedig, brawd Ysbaddaden ei hun, ac felly yr agorwyd y ffordd at Olwen.[[cite:f34b-guest-cul2]]",
         "## Menwaedd o Arllechwedd",
         "Mae adlais o enw Menw mewn man arall yn y Trioedd. Enwant Fenwaedd o Arllechwedd, un o Dri Chadfarchog Ynys Prydain, a elwir mewn fersiwn arall yn Fenedd, un o Dri Thlws Llys Arthur. Mae’r ddau enw mor debyg nes i Rachel Bromwich, golygydd y Trioedd, gredu mai’r un ydynt yn y bôn, ac yn ôl John Rhŷs gellir trosi’r enw Menwaedd yn ‘Bychan-Waedd’.[[cite:f34b-wcd-menw]]",
@@ -466,7 +466,7 @@ ADD["person:owain-cyfeiliog"] = dict(
         "In 1177 nearly every Welsh prince then ruling met King Henry at a council at Oxford. From Powys came Owain Cyfeiliog, well known at the English court for his ready wit, and highly esteemed by his own people as a just and enlightened ruler.[[cite:f34b-lloyd2-cyfeiliog]] Those words of Lloyd agree with Gerald, who named Owain among the three princes of Wales most famous for justice, wisdom and moderation.[[cite:dwb-owain-cyfeiliog]]",
         "## The Lands of Ystrad Marchell",
         "His abbey of Ystrad Marchell began on 22 July 1170, when a colony of monks came from Whitland to a site that Owain gave in the commote of Ystrad Marchell. The new house received lands in Penllyn, in Edeirnion and in Cyfeiliog, where the grange of Talerddig lay among the broad grazing grounds around the head waters of the Severn.[[cite:f34b-lloyd2-cyfeiliog]]",
-        "So the prince who had ruled southern Powys with justice and sung of his war band in Hirlas Owain left behind him a house of prayer and learning, set among the hills of his own land, where at last he chose to end his days.",
+        "So the prince who had ruled southern Powys with justice and sung of his war band in Hirlas Owain left behind him a house of prayer and learning, set in the Severn meadows of his own land, where at last he chose to end his days.",
     ],
     cy=[
         "## Castell Tafolwern",
@@ -479,6 +479,6 @@ ADD["person:owain-cyfeiliog"] = dict(
         "Yn 1177 cyfarfu bron pob tywysog Cymreig a oedd yn teyrnasu ar y pryd â’r Brenin Harri mewn cyngor yn Rhydychen. O Bowys daeth Owain Cyfeiliog, yn adnabyddus yn y llys Seisnig am ei ffraethineb parod, ac yn uchel ei barch gan ei bobl ei hun fel rheolwr cyfiawn a goleuedig.[[cite:f34b-lloyd2-cyfeiliog]] Mae geiriau Lloyd yn cytuno â Gerallt, a enwodd Owain ymhlith tri thywysog Cymru enwocaf am gyfiawnder, doethineb a chymedroldeb.[[cite:dwb-owain-cyfeiliog]]",
         "## Tiroedd Ystrad Marchell",
         "Dechreuodd ei abaty yn Ystrad Marchell ar 22 Gorffennaf 1170, pan ddaeth cangen o fynachod o Hendy-gwyn i safle a roddodd Owain yng nghwmwd Ystrad Marchell. Cafodd y tŷ newydd diroedd ym Mhenllyn, yn Edeirnion ac yng Nghyfeiliog, lle safai grange Talerddig ymysg y porfeydd eang o gylch blaenau Hafren.[[cite:f34b-lloyd2-cyfeiliog]]",
-        "Felly gadawodd y tywysog a reolodd dde Powys yn gyfiawn ac a ganodd i’w osgordd yn Hirlas Owain dŷ gweddi a dysg ar ei ôl, ymysg bryniau ei wlad ei hun, lle y dewisodd o’r diwedd ddiweddu ei ddyddiau.",
+        "Felly gadawodd y tywysog a reolodd dde Powys yn gyfiawn ac a ganodd i’w osgordd yn Hirlas Owain dŷ gweddi a dysg ar ei ôl, yn nolydd Hafren yn ei wlad ei hun, lle y dewisodd o’r diwedd ddiweddu ei ddyddiau.",
     ],
 )

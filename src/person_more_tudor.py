@@ -60,10 +60,10 @@ CITES["pxt-pen-ep"] = wp("Mynydd Epynt", "Mynydd_Epynt",
     "Llwyfandir uchel tua 400–450 metr yw Mynydd Epynt, a’i fan uchaf yn 478 metr, rhwng dyffrynnoedd Wysg, Irfon a Gwy; croesai ffyrdd y porthmyn ef, gyda phedair tafarn i’r porthmyn; cyn 1940 roedd yno gymuned Gymraeg fywiog gydag ysgol, eglwys a chapeli; er 1940 bu’n rhan o Faes Hyfforddi Pontsenni.")
 ADD["john-penry"] = dict(en=[
     "## Mynydd Epynt",
-    "The hill country of John’s birth is Mynydd Epynt. Drovers crossed it, and four droving inns stood on its northern side: the Drover’s Arms, the Griffin, Tafarn y Mynydd and the Spite. Until 1940 a Welsh-speaking community of 219 people lived and farmed there on 54 farms, with its own school, chapel and church, until the land was taken for the Sennybridge army training area. The last family left on 30 June 1940, and the guns began the next day.[[cite:ep-coflein-drovers,ep-nfu,ep-llangammarch]]",
+    "The hill country of John’s birth is Mynydd Epynt. Drovers crossed it, and four droving inns stood on its northern side: the Drover’s Arms, the Griffin, Tafarn y Mynydd and the Spite. A Welsh-speaking community of 219 people lived and farmed there on 54 farms, with its own school, chapel and church, until in 1940 the land was taken for the Sennybridge army training area. The last family left on 30 June 1940, and the guns began the next day.[[cite:ep-coflein-drovers,ep-nfu,ep-llangammarch]]",
 ], cy=[
     "## Mynydd Epynt",
-    "Mynydd Epynt yw bro fynyddig geni John. Croesai’r porthmyn drosto, ac roedd pedair tafarn y porthmyn ar ei ochr ogleddol: y Drover’s Arms, y Griffin, Tafarn y Mynydd a’r Spite. Hyd 1940 roedd cymuned Gymraeg o 219 o bobl yn byw ac yn ffermio yno ar 54 o ffermydd, gyda’i hysgol, ei chapel a’i heglwys ei hun, nes cymryd y tir ar gyfer maes hyfforddi’r fyddin yn Sennybridge. Gadawodd y teulu olaf ar 30 Mehefin 1940, a dechreuodd y gynnau tanio drannoeth.[[cite:ep-coflein-drovers,ep-nfu,ep-llangammarch]]",
+    "Mynydd Epynt yw bro fynyddig geni John. Croesai’r porthmyn drosto, ac roedd pedair tafarn y porthmyn ar ei ochr ogleddol: y Drover’s Arms, y Griffin, Tafarn y Mynydd a’r Spite. Roedd cymuned Gymraeg o 219 o bobl yn byw ac yn ffermio yno ar 54 o ffermydd, gyda’i hysgol, ei chapel a’i heglwys ei hun, nes cymryd y tir yn 1940 ar gyfer maes hyfforddi’r fyddin yn Sennybridge. Gadawodd y teulu olaf ar 30 Mehefin 1940, a dechreuodd y gynnau tanio drannoeth.[[cite:ep-coflein-drovers,ep-nfu,ep-llangammarch]]",
 ])
 
 # ---------------------------------------------------------------- William Wroth
@@ -100,10 +100,10 @@ CITES["pxt-jdm-ma"] = wp("Mallwyd", "Mallwyd",
     "Saif Mallwyd yn nyffryn Dyfi ar yr A470, hanner ffordd rhwng Dolgellau a Machynlleth, lle mae’r A458 yn ymuno; yn ôl traddodiad sefydlwyd eglwys Sant Tydecho yn y 6ed ganrif, ac mae’r adeilad presennol o’r 14eg ganrif; ar ei chlochdy pren mae’r arysgrif SOLI DEO SACRUM ANNI CHRISTI MDCXL (1640); mae esgyrn ffosil mamaliaid mawr cynhanesyddol yn hongian uwchben ei drysau; John Davies oedd y rheithor o 1604 hyd 1644 ac mae cofeb iddo yn yr eglwys.")
 ADD["john-davies-mallwyd"] = dict(en=[
     "## The church at Mallwyd",
-    "John Davies was rector of Mallwyd from about 1604, and of Llan-ym-Mawddwy as well from 1614. He lived at Mallwyd, seldom leaving it in forty years, and there he made his grammar of 1621 and his great dictionary of 1632, its Welsh–Latin part his own work, begun in 1593. He died on 15 May 1644 and was buried at Mallwyd four days later.[[cite:pt-jdm-dwb]]",
+    "From 1614 John Davies held the neighbouring parish of Llan-ym-Mawddwy as well as Mallwyd, but he lived at Mallwyd, and it was there, in his mountain parish, that both the grammar and the dictionary were made, and there that he was buried.[[cite:pt-jdm-dwb]]",
 ], cy=[
     "## Yr eglwys ym Mallwyd",
-    "Roedd John Davies yn rheithor Mallwyd o tua 1604, a Llan-ym-Mawddwy hefyd o 1614. Bu’n byw ym Mallwyd, heb ei gadael ond anaml mewn deugain mlynedd, ac yno y lluniodd ei ramadeg yn 1621 a’i eiriadur mawr yn 1632, a’r rhan Gymraeg–Lladin yn waith iddo ef ei hun, a ddechreuwyd yn 1593. Bu farw ar 15 Mai 1644 a’i gladdu ym Mallwyd bedwar diwrnod yn ddiweddarach.[[cite:pt-jdm-dwb]]",
+    "O 1614 ymlaen daliai John Davies blwyf cyfagos Llan-ym-Mawddwy yn ogystal â Mallwyd, ond ym Mallwyd y bu’n byw, ac yno, yn ei blwyf mynyddig, y lluniwyd y gramadeg a’r geiriadur ill dau, ac yno y’i claddwyd.[[cite:pt-jdm-dwb]]",
 ])
 
 # ---------------------------------------------------------------- Thomas Button
@@ -133,10 +133,10 @@ ADD["george-herbert"] = dict(en=[
 # ---------------------------------------------------------------- Morgan Llwyd
 ADD["morgan-llwyd"] = dict(en=[
     "## Cynfal Fawr",
-    "Morgan was born at Cynfal, in the parish of Maentwrog, the home of the soldier and bard Huw Llwyd, who is thought to have built the present house of Cynfal Fawr. Huw had fought in France and Holland in a Welsh regiment raised against the armies of Spain, and he wrote poems in both the strict and the free metres.[[cite:g27-dwb-huwllwyd,pt-mllwyd-dwb]]",
+    "The soldier and bard Huw Llwyd is thought to have built the present house of Cynfal Fawr. Huw had fought in France and Holland in a Welsh regiment raised against the armies of Spain.[[cite:g27-dwb-huwllwyd,pt-mllwyd-dwb]]",
 ], cy=[
     "## Cynfal Fawr",
-    "Ganed Morgan yng Nghynfal, ym mhlwyf Maentwrog, cartref y milwr a’r bardd Huw Llwyd, y credir iddo godi tŷ presennol Cynfal Fawr. Roedd Huw wedi ymladd yn Ffrainc a’r Iseldiroedd mewn catrawd Gymreig a godwyd yn erbyn byddinoedd Sbaen, ac ysgrifennodd gerddi yn y mesurau caeth a rhydd.[[cite:g27-dwb-huwllwyd,pt-mllwyd-dwb]]",
+    "Credir mai’r milwr a’r bardd Huw Llwyd a gododd dŷ presennol Cynfal Fawr. Roedd Huw wedi ymladd yn Ffrainc a’r Iseldiroedd mewn catrawd Gymreig a godwyd yn erbyn byddinoedd Sbaen.[[cite:g27-dwb-huwllwyd,pt-mllwyd-dwb]]",
 ])
 
 # ---------------------------------------------------------------- Henry Vaughan
@@ -200,21 +200,6 @@ CITES["pxt-wyn-ta"] = wp("Talsarnau", "Talsarnau",
 CITES["pxt-wyn-lf"] = wp("Llanfair, Gwynedd", "Llanfair,_Gwynedd",
     "Llanfair lies in Ardudwy, east of the A496 between Llanbedr and Harlech, and the community includes Llandanwg and Pensarn; its parish church of St Mary dates from the 12th century, was restored in the 19th century and is Grade II* listed; the Chwarel Hen slate quarry, worked in the 19th and early 20th centuries, is close to the village and open to the public.",
     "Saif Llanfair yn Ardudwy, i’r dwyrain o’r A496 rhwng Llanbedr a Harlech, ac mae’r gymuned yn cynnwys Llandanwg a Phensarn; mae eglwys y plwyf, eglwys y Santes Fair, yn dyddio o’r 12fed ganrif, fe’i hadferwyd yn y 19eg ganrif ac mae’n rhestredig Gradd II*; mae chwarel lechi Chwarel Hen, a weithiwyd yn y 19eg ganrif a dechrau’r 20fed, yn agos at y pentref ac yn agored i’r cyhoedd.")
-ADD["ellis-wynne"] = dict(en=[
-    "## Glyn Cywarch",
-    "The Lasynys lies near Harlech, in the parish of Llandanwg. Ellis’s father, Edward Wynne, came of the well-known family of Glyn Cywarch, and it was his mother who had inherited the Lasynys itself. Ellis married twice, and with his second wife, Lowry Lloyd of Hafod Lwyfog in Beddgelert, he had nine children.[[cite:pt-wynne-dwb,g12-dwb-wynne]]",
-    "## A copyist",
-    "Ellis was a man of learning as well as a writer of genius. In 1701 he published Rheol Buchedd Sanctaidd, a Welsh translation of Jeremy Taylor’s Holy Living, and in 1710 he edited the Welsh Book of Common Prayer, in which appeared his best-known hymn, ‘Myfi yw’r Adgyfodiad Mawr’. More of his hymns, and two carols for the plygain, were published by his son Edward in 1755.[[cite:pt-wynne-dwb]]",
-    "## St Mary’s, Llanfair",
-    "Ellis served first as incumbent of Llandanwg with Llanbedr, from 1 January 1705, and in 1706 he wrote that he and his parishioners were ‘extreamly desirous of a Chappell again at Harlech’. From July 1711 until his death he was incumbent of Llanfair, near Harlech, and when he died on 13 July 1734 he was buried under the altar of its church.[[cite:pt-wynne-dwb,g12-dwb-wynne]]",
-], cy=[
-    "## Glyn Cywarch",
-    "Mae’r Lasynys ger Harlech, ym mhlwyf Llandanwg. Roedd Edward Wynne, tad Ellis, o deulu adnabyddus Glyn Cywarch, a’i fam oedd wedi etifeddu’r Lasynys ei hun. Priododd Ellis ddwywaith, a chyda’i ail wraig, Lowri Llwyd o Hafod Lwyfog ym Meddgelert, cafodd naw o blant.[[cite:pt-wynne-dwb,g12-dwb-wynne]]",
-    "## Copïwr",
-    "Roedd Ellis yn ŵr dysgedig yn ogystal ag yn awdur athrylithgar. Yn 1701 cyhoeddodd Rheol Buchedd Sanctaidd, cyfieithiad Cymraeg o Holy Living Jeremy Taylor, ac yn 1710 golygodd y Llyfr Gweddi Gyffredin Cymraeg, lle yr ymddangosodd ei emyn enwocaf, ‘Myfi yw’r Adgyfodiad Mawr’. Cyhoeddwyd rhagor o’i emynau, a dwy garol blygain, gan ei fab Edward yn 1755.[[cite:pt-wynne-dwb]]",
-    "## Eglwys y Santes Fair, Llanfair",
-    "Gwasanaethodd Ellis yn gyntaf yn beriglor Llandanwg gyda Llanbedr, o 1 Ionawr 1705, ac yn 1706 ysgrifennodd fod ei blwyfolion ac yntau’n ‘extreamly desirous of a Chappell again at Harlech’. O fis Gorffennaf 1711 hyd ei farw bu’n beriglor Llanfair, ger Harlech, a phan fu farw ar 13 Gorffennaf 1734 fe’i claddwyd dan allor ei heglwys.[[cite:pt-wynne-dwb,g12-dwb-wynne]]",
-])
 
 # ---------------------------------------------------------------- Barti Ddu
 CITES["pxt-bar-ln"] = wp("Little Newcastle", "Little_Newcastle",
@@ -255,4 +240,13 @@ ADD["daniel-rowland"] = dict(en=[
 ], cy=[
     "## Cwrt Mawr",
     "Yng Nghwrt Mawr, ger Llangeitho, y ganed Annie Jane Hughes Griffiths yn 1873, un o ddeg o blant. Yn 1924 cariodd hi a thri chydymaith i America, mewn cist dderw, ddeiseb heddwch 390,296 o fenywod Cymru, yn galw ar fenywod America i bwyso ar eu gwlad i ymuno â Chynghrair y Cenhedloedd, a chawsant gwrdd â’r Arlywydd Calvin Coolidge yn y Tŷ Gwyn.[[cite:pm-ahg-dwb,ma-petition-dwb]]",
+])
+
+# Glyn Cywarch kept (fact-check 22 Dec: page must stay a five-minute read)
+ADD["ellis-wynne"] = dict(en=[
+    "## Glyn Cywarch",
+    "The Lasynys lies near Harlech, in the parish of Llandanwg. Ellis’s father, Edward Wynne, came of the well-known family of Glyn Cywarch, and it was his mother who had inherited the Lasynys itself. Ellis married twice, and with his second wife, Lowry Lloyd of Hafod Lwyfog in Beddgelert, he had nine children.[[cite:pt-wynne-dwb,g12-dwb-wynne]]",
+], cy=[
+    "## Glyn Cywarch",
+    "Mae’r Lasynys ger Harlech, ym mhlwyf Llandanwg. Roedd Edward Wynne, tad Ellis, o deulu adnabyddus Glyn Cywarch, a’i fam oedd wedi etifeddu’r Lasynys ei hun. Priododd Ellis ddwywaith, a chyda’i ail wraig, Lowri Llwyd o Hafod Lwyfog ym Meddgelert, cafodd naw o blant.[[cite:pt-wynne-dwb,g12-dwb-wynne]]",
 ])
