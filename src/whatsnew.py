@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-22", "Burial Chambers and Standing Stones from Pendine to Llandovery", "Siambrau Claddu a Meini Hirion o Bentywyn i Lanymddyfri",
+     "More Monuments of Wales: the four chambered tombs of Morfa Bychan above the sea at Pendine, Bwrdd Arthur and Gwal y Filiast on Mynydd Llangyndeyrn, and the long barrow, stone circle, cairns and tall stones of the upper Tywi around Llandovery and Llangadog.",
+     "Rhagor o Henebion Cymru: pedwar beddrod siambr Morfa Bychan uwchben y môr ym Mhentywyn, Bwrdd Arthur a Gwal y Filiast ar Fynydd Llangyndeyrn, a’r crug hir, y cylch cerrig, y carneddau a’r meini tal yn nyffryn Tywi uchaf o gwmpas Llanymddyfri a Llangadog.",
+     "place-morfa-bychan-burial-chambers.html"),
     ("2026-12-22", "The Folly, Pontypool", "Ffoli Pont-y-pŵl",
      "A new long read on the Hanburys’ tower on the ridge above Pontypool, pulled down in 1940 to hide the Glascoed munitions factory from German bombers, and rebuilt by the people of Pontypool, stone by sponsored stone, in 1994.",
      "Erthygl hir newydd am dŵr yr Hanburys ar y grib uwchben Pont-y-pŵl, a dynnwyd i lawr yn 1940 i guddio ffatri arfau Glasgoed rhag awyrennau bomio’r Almaen, ac a ailgodwyd gan bobl Pont-y-pŵl, garreg noddedig wrth garreg, yn 1994.",
