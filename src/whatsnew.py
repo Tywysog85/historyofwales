@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-22", 'Seventeen More Old Welsh Texts Told in Full', 'Dau ar Bymtheg yn Rhagor o Hen Destunau Cymraeg yn Llawn',
+     'Seventeen more old Welsh texts now have their full story: Llywelyn the Great’s letter of 1230, Saint Collen and Gwyn ap Nudd, the Stanzas of the Graves, Myrddin Wyllt, the oldest animals, Trystan, Cynddylan’s elegy, the Welsh Charlemagne and more.',
+     'Mae gan ddau ar bymtheg yn rhagor o hen destunau Cymraeg eu stori lawn: llythyr Llywelyn Fawr yn 1230, Sant Collen a Gwyn ap Nudd, Englynion y Beddau, Myrddin Wyllt, yr anifeiliaid hynaf, Trystan, marwnad Cynddylan, Siarlymaen Cymraeg a mwy.',
+     'text-collen.html'),
     ("2026-12-21", "Hywel ap Goronwy, the Welsh Prince of Ystrad Tywi", "Hywel ap Goronwy, Tywysog Cymreig Ystrad Tywi",
      "Hywel ap Goronwy of the house of Buellt, who besieged Pembroke in 1096, ruled Ystrad Tywi, Kidwelly and Gower, raised the country and won it back in 1105, and whose praise poem is kept in the Black Book of Carmarthen.",
      "Hywel ap Goronwy o dŷ Buellt, a warchaeodd ar Benfro yn 1096, a reolodd Ystrad Tywi, Cydweli a Gŵyr, a gododd y wlad a’i hennill yn ôl yn 1105, ac y cedwir ei gerdd fawl yn Llyfr Du Caerfyrddin.",
@@ -3843,6 +3847,7 @@ NEWS.sort(key=lambda n: n[0], reverse=True)
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "2026-12-22|text-collen.html": ['texts/vortigern', 'texts/bown', 'texts/charlemagne', 'texts/ystorie', 'texts/segrave', 'texts/burial', 'texts/dunod', 'texts/arfon', 'texts/collen', 'texts/modron', 'texts/myrddin-wyllt', 'texts/amaethon', 'texts/giants', 'texts/animals', 'texts/trystan', 'texts/addaon', 'texts/cynddylan'],
     '2026-12-21|person-iorwerth-drwyndwn.html': ['people/iorwerth-drwyndwn', 'people/rhodri-ab-owain-gwynedd', 'people/morgan-ab-owain', 'places/tudor-merchants-house-tenby', 'places/llanerchaeron'],
     "2026-12-21|text-padarn.html": ['texts/demensuris', 'texts/march', 'texts/padarn', 'texts/oil', 'texts/eiri', 'texts/crane', 'texts/bardic', 'texts/auguries', 'texts/braint', 'texts/mostyn', 'texts/branhorn', 'texts/peirian', 'texts/elaeth', 'texts/coronog', 'texts/bidiau', 'texts/amlyn', 'texts/troelus'],
     "place-plas-baglan.html": ['places/plas-baglan', 'places/prestatyn-castle', 'places/rudbaxton-rath'],

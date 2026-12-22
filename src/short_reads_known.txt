@@ -3,13 +3,9 @@
 books/myvyrian
 texts/achau-owain
 texts/ad-duw-meiddad
-texts/addaon
 texts/addfwynau-taliesin
-texts/amaethon
-texts/animals
 texts/ar-clawr-elfydd
 texts/ardwyreaf
-texts/arfon
 texts/asswynaf
 texts/awdl-cymryd-crefydd
 texts/baglawg-byddin
@@ -41,13 +37,11 @@ texts/bleddyn-owain-goch
 texts/bleddyn-rhys-ap-maredudd
 texts/bleddyn-tri-meib-gruffudd
 texts/bonedd
-texts/bown
 texts/breiniau-gwyr-powys
 texts/brenhin-guirthvin
 texts/breuddwyd-gwalchmai
 texts/buchedd-beuno
 texts/buchedd-dewi
-texts/burial
 texts/byd-a-bywyd
 texts/cadair-taliesin
 texts/cadau-gwallawg
@@ -66,10 +60,8 @@ texts/canu-y-meirch
 texts/cattwg
 texts/ceiliog-bronfraith
 texts/cein-gyfeddwch
-texts/charlemagne
 texts/claddu-ithel
 texts/clywaid
-texts/collen
 texts/cyfraith-y-gwragedd
 texts/cynddelw-amryson
 texts/cynddelw-arwyrain-madog
@@ -109,7 +101,6 @@ texts/cynddelw-teulu-madog
 texts/cynddelw-teulu-owain-gwynedd
 texts/cynddelw-tri-englyn-madog
 texts/cynddelw-un-arglwydd
-texts/cynddylan
 texts/cyntaf-gair
 texts/daniel-marwnad-owain
 texts/daronwy
@@ -117,7 +108,6 @@ texts/deus-duw
 texts/deus-ren
 texts/dinas-maon
 texts/du-dy-farch
-texts/dunod
 texts/duw-yn-cymorth
 texts/einion-ap-gwgon-llywelyn
 texts/einion-ap-madog-gruffudd
@@ -223,10 +213,8 @@ texts/meilyr-gruffudd
 texts/meilyr-mynydd-carn
 texts/melwas
 texts/mochdaw-byd
-texts/modron
 texts/moli-duw
 texts/mor-yw-gwael-gweled
-texts/myrddin-wyllt
 texts/nac-im-adneirun
 texts/owain-cyfeiliog-cylch
 texts/owain-goch
@@ -311,7 +299,6 @@ texts/sion-y-glyn
 texts/teilo
 texts/tra-vom-kyd-keredd
 texts/troell-y-gwir
-texts/trystan
 texts/tysilio
 texts/vita-brynach
 texts/vita-cadoci
@@ -322,7 +309,6 @@ texts/vita-gwynllyw
 texts/vita-illtud
 texts/vita-padarn
 texts/vita-tathyw
-texts/vortigern
 texts/walter-map
 texts/y-drindod-dragwyddol
 visit/brecon
