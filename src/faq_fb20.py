@@ -48,9 +48,9 @@ FAQ = {
     ],
     "town-builth-wells.html": [
         ("What happened at Builth Wells in 1282?",
-         "In November 1282 Llywelyn ap Gruffudd came south into the highlands of Builth and sought to take its castle. On 11 December, while he was away from his army, he was struck down near Cilmeri, about two miles west of the town, by a soldier who did not know who he was.",
+         "In November 1282 Llywelyn ap Gruffudd came south into the highlands of Builth and sought to take its castle. On 11 December, while he was away from his army, he was betrayed and killed near Cilmeri, about two miles west of the town.",
          "Beth ddigwyddodd yn Llanfair-ym-Muallt yn 1282?",
-         "Ym mis Tachwedd 1282 daeth Llywelyn ap Gruffudd i’r de i ucheldir Buellt a cheisio cipio’i gastell. Ar 11 Rhagfyr, ac yntau i ffwrdd o’i fyddin, cafodd ei daro i lawr ger Cilmeri, tua dwy filltir i’r gorllewin o’r dref, gan filwr nad oedd yn gwybod pwy ydoedd."),
+         "Ym mis Tachwedd 1282 daeth Llywelyn ap Gruffudd i’r de i ucheldir Buellt a cheisio cipio’i gastell. Ar 11 Rhagfyr, ac yntau i ffwrdd o’i fyddin, cafodd ei fradychu a’i ladd ger Cilmeri, tua dwy filltir i’r gorllewin o’r dref."),
         ("When was the great fire of Builth?",
          "Most sources date it to 27 December 1690, while Theophilus Jones, the historian of Breconshire, gives 20 December 1691. The fire raged for five hours and burned the homes of forty-one families, with all their corn, furniture and goods.",
          "Pryd oedd tân mawr Llanfair-ym-Muallt?",

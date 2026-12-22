@@ -1992,7 +1992,11 @@
   "cantref-arfon": "2026-12-14T03:26:18Z",
   "cantref-arllechwedd": "2026-12-14T03:26:18Z",
   "cantref-arwystli": "2026-12-15T13:03:08Z",
+<<<<<<< HEAD
   "cantref-breiniol": "2026-12-22T21:31:10Z",
+=======
+  "cantref-breiniol": "2026-12-22T20:55:05Z",
+>>>>>>> origin/main
   "cantref-buellt": "2026-12-15T13:03:08Z",
   "cantref-bychan": "2026-12-22T20:10:24Z",
   "cantref-cemais-dyfed": "2026-12-22T16:46:49Z",
@@ -2004,6 +2008,7 @@
   "cantref-eginog": "2026-12-22T20:10:24Z",
   "cantref-elfael": "2026-12-17T02:21:35Z",
   "cantref-emlyn": "2026-12-22T20:10:24Z",
+<<<<<<< HEAD
   "cantref-ewias": "2026-12-22T21:31:10Z",
   "cantref-gorfynydd": "2026-12-22T20:10:24Z",
   "cantref-gwarthaf": "2026-12-22T20:10:24Z",
@@ -2011,6 +2016,15 @@
   "cantref-gwent-uwch-coed": "2026-12-22T21:31:10Z",
   "cantref-gwerthrynion-ceri": "2026-12-17T02:21:35Z",
   "cantref-gwynllwg": "2026-12-22T21:31:10Z",
+=======
+  "cantref-ewias": "2026-12-22T20:55:05Z",
+  "cantref-gorfynydd": "2026-12-22T20:10:24Z",
+  "cantref-gwarthaf": "2026-12-22T20:10:24Z",
+  "cantref-gwent-is-coed": "2026-12-22T20:55:05Z",
+  "cantref-gwent-uwch-coed": "2026-12-22T20:55:05Z",
+  "cantref-gwerthrynion-ceri": "2026-12-17T02:21:35Z",
+  "cantref-gwynllwg": "2026-12-22T20:55:05Z",
+>>>>>>> origin/main
   "cantref-is-aeron": "2026-12-22T16:46:49Z",
   "cantref-llyn": "2026-12-14T03:26:18Z",
   "cantref-maelienydd": "2026-12-17T02:21:35Z",
@@ -2020,7 +2034,11 @@
   "cantref-penfro": "2026-12-22T20:10:24Z",
   "cantref-penllyn": "2026-12-15T13:03:08Z",
   "cantref-penweddig": "2026-12-22T09:30:37Z",
+<<<<<<< HEAD
   "cantref-penychen": "2026-12-22T21:31:10Z",
+=======
+  "cantref-penychen": "2026-12-22T20:55:05Z",
+>>>>>>> origin/main
   "cantref-powys-fadog": "2026-12-22T09:30:37Z",
   "cantref-powys-wenwynwyn": "2026-12-22T09:30:37Z",
   "cantref-rhos-dyfed": "2026-12-22T17:22:18Z",

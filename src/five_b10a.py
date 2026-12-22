@@ -1635,7 +1635,7 @@ _c("f10a-dwb-tllew", ("DWB", "Y Bywgraffiadur"), "Jones, Thomas Llewelyn (T. Lle
 ADD["town:town-llandysul"] = dict(
     en=[
         "## The School at Castell Hywel",
-        "Centuries after Hywel ab Owain Gwynedd strengthened his fort, a house in the vale of the Cletwr bearing the same "
+        "Centuries after Hywel ab Owain Gwynedd strengthened his fort, a house in the vale of the Clettwr bearing the same "
         "name, Castellhywel, became the home of one of the most famous schools in Wales. Its master had been trained at the "
         "Carmarthen Academy, where he taught for a time as an assistant master.[[cite:f10a-dwb-dafis]] About 1782 the minister David Davis "
         "moved there, and from then on all Wales knew him as Dafis Castellhywel.[[cite:f10a-dwb-dafis]]",
@@ -1672,7 +1672,7 @@ ADD["town:town-llandysul"] = dict(
     ],
     cy=[
         "## Yr ysgol yng Nghastellhywel",
-        "Ganrifoedd wedi i Hywel ab Owain Gwynedd gryfhau ei gaer, daeth tŷ yn nyffryn Cletwr a ddygai’r un enw, "
+        "Ganrifoedd wedi i Hywel ab Owain Gwynedd gryfhau ei gaer, daeth tŷ yn nyffryn Clettwr a ddygai’r un enw, "
         "Castellhywel, yn gartref i un o ysgolion enwocaf Cymru. Cafodd ei feistr ei hyfforddi yn Academi Caerfyrddin, lle "
         "bu’n dysgu am gyfnod yn is-athro.[[cite:f10a-dwb-dafis]] Tua 1782 symudodd y gweinidog David Davis yno, ac o hynny ymlaen "
         "adwaenai Cymru gyfan ef fel Dafis Castellhywel.[[cite:f10a-dwb-dafis]]",
@@ -1685,11 +1685,11 @@ ADD["town:town-llandysul"] = dict(
         "## Christmas Evans o Esgair-waen",
         "Daeth un o’r bechgyn a weithiai ar fferm Castellhywel yn enwocaf ohonynt i gyd. Ganed Christmas Evans yn Esgair-waen, "
         "Llandysul, ar ddydd Nadolig 1766, mab Samuel Evans, crydd, a’i wraig Joanna. Yn llanc bu’n was ar y ffermydd o "
-        "gwmpas, yn eu plith gartref David Davis. Tua deunaw oed ymunodd ag un o eglwysi Davis, dysgodd ddarllen Cymraeg ac, "
+        "gwmpas, yn eu plith cartref David Davis. Tua deunaw oed ymunodd ag un o eglwysi Davis, dysgodd ddarllen Cymraeg ac, "
         "yn ysgol ei feistr am ychydig, ychydig o Saesneg a Lladin.[[cite:f10a-dwb-christmas]]",
         "Ymunodd â’r Bedyddwyr yn Aberduar, ac yn fuan roedd yn pregethu yn Llŷn. Ar ddydd Nadolig 1791 marchogodd i Fôn, "
         "gyda’i wraig Catherine yn marchogaeth y tu ôl iddo, i arwain Bedyddwyr yr ynys, a hoffai alw’i hun yn ‘esgob Môn’. "
-        "O 1794 ef efallai oedd y pregethwr mwyaf poblogaidd o holl Fedyddwyr.[[cite:f10a-dwb-christmas]]",
+        "O 1794 ef efallai oedd y pregethwr mwyaf poblogaidd o’r holl Fedyddwyr.[[cite:f10a-dwb-christmas]]",
         "Roedd yn un o dri chawr pulpud Cymru yn ei oes aur, meistr y darlun byw a allai droi pregeth yn ddrama. Carai "
         "farddoniaeth Gymraeg a rhoi cynnig ar englyn ei hun. Bu farw yn Abertawe ar 19 Gorffennaf 1838, ar daith bregethu, "
         "a’i gladdu wrth gapel Bethesda yno.[[cite:f10a-dwb-christmas]]",
@@ -1792,7 +1792,7 @@ ADD["town:town-llanarthne"] = dict(
         "Inside grow some of the most endangered plants on earth, from six parts of the world that share a Mediterranean "
         "climate: California, Australia, the Canary Islands, Chile, South Africa and the lands around the Mediterranean "
         "itself. Those regions cover less than two in every hundred parts of the earth’s surface, yet they hold more than a "
-        "fifth of all the flowering plants known. Kathryn Gustafson shaped the land beneath the glass, 3,500 square metres of "
+        "fifth of all the flowering plants known. Kathryn Gustafson shaped the land beneath the glass, nearly an acre of "
         "rocky terraces, sandstone cliffs and slopes of gravel scree, so that each plant finds the light, shade and water it "
         "needs.[[cite:f10a-nbgw-glasshouse]]",
         "So the vale that Lewis praised for its rich soil and its noble views is still, as it was in his day, a place of growing things, watched "
@@ -1830,7 +1830,7 @@ ADD["town:town-llanarthne"] = dict(
         "Y tu mewn tyf rhai o blanhigion mwyaf dan fygythiad y ddaear, o chwe rhan o’r byd sy’n rhannu hinsawdd Môr y "
         "Canoldir: Califfornia, Awstralia, yr Ynysoedd Dedwydd, Chile, De Affrica a’r tiroedd o gwmpas Môr y Canoldir ei hun. "
         "Mae’r ardaloedd hynny’n llai na dwy ran o bob cant o arwyneb y ddaear, ac eto maent yn dal mwy na phumed ran o’r "
-        "holl blanhigion blodeuol hysbys. Lluniodd Kathryn Gustafson y tir dan y gwydr, 3,500 metr sgwâr o derasau creigiog, "
+        "holl blanhigion blodeuol hysbys. Lluniodd Kathryn Gustafson y tir dan y gwydr, bron i erw o derasau creigiog, "
         "clogwyni tywodfaen a llethrau o sgri graean, fel bod pob planhigyn yn cael y golau, y cysgod a’r dŵr sydd eu hangen "
         "arno.[[cite:f10a-nbgw-glasshouse]]",
         "Felly mae’r dyffryn a ganmolodd Lewis am ei bridd bras a’i olygfeydd urddasol yn dal, fel yn ei ddydd ef, yn lle i bethau dyfu, a Thŵr "
