@@ -106,6 +106,8 @@ import people2zi as _ZI
 ALL = ALL + _ZI.PEOPLE  # Meredith Lloyd of Welshpool, 21 December 2026 (src/people2zi.py)
 import people2zj as _ZJ
 ALL = ALL + _ZJ.PEOPLE  # Iorwerth Drwyndwn, Rhodri ab Owain Gwynedd, Morgan ab Owain, 21 December 2026 (src/people2zj.py)
+import people2zk as _ZK
+ALL = ALL + _ZK.PEOPLE  # Hywel ap Goronwy, 21 December 2026 (src/people2zk.py)
 import people2z as _Z
 ALL = ALL + _Z.PEOPLE  # Thomas Stephens, Ieuan Gwyllt, Talhaiarn, Allen Raine, Abraham Matthews, David Jones, Dictionary research of 7 December 2026 (src/people2z.py)
 import people2t as _T

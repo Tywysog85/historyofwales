@@ -1011,7 +1011,7 @@ LONG["anglesey1098"] = dict(
 
 # ---------------------------------------------------------------- Rhydygors and Hywel ap Goronwy, 1105
 LONG["rhydygors1105"] = dict(
-    people=[],
+    people=["hywel-ap-goronwy"],
     refs=REFS,
     en=[
         "In 1105 Richard fitz Baldwin rebuilt and stored the castle of Rhydygors on the Tywi. Hywel ap Goronwy, the Welsh lord of Ystrad Tywi, Gower and Kidwelly, was driven from his lands. He answered by raising the whole country and winning it back, until the castle and its garrison stood alone in a land that was his again.[[cite:b3e-brut-1102,b3e-lloyd-415]]",
@@ -1021,6 +1021,7 @@ LONG["rhydygors1105"] = dict(
         "## Hywel ap Goronwy",
         "Hywel came of a great house of the middle March. His father Goronwy, who died in 1101, was a son of Cadwgan ab Elystan Glodrydd, and the family’s lands were Buellt and Rhwng Gwy a Hafren, the country between the Wye and the Severn. From the same house came the later princes of Maelienydd and Elfael.[[cite:b3e-lloyd-406n]]",
         "In 1096 Hywel and Uchtryd ab Edwin, with the war band of Cadwgan ap Bleddyn, laid siege to Pembroke and came home with immense booty.[[cite:b3e-brut-1094]] When Henry I brought down Robert of Bellême in 1102, he gave Pembroke to a knight named Saer, ‘while Hywel ap Gronw was to be lord of Ystrad Tywi, Gower and Kidwelly’.[[cite:b3e-lloyd-415]] The Brut calls him ‘the man to whom king Henry had deputed the conservancy of the Vale of Tywi and Rhyd y Gors’.[[cite:b3e-brut-1102]]",
+        "-> person-hywel-ap-goronwy.html | Hywel ap Goronwy, the prince and his praise poem",
         "## The rising of 1105",
         "Then Richard fitz Baldwin, William’s brother, came to claim his rights in eastern Dyfed, and rebuilt and stored Rhydygors. Only the river Tywi parted the castle from Hywel’s lands in Kidwelly, and, as Lloyd wrote, hostilities were inevitable.[[cite:b3e-lloyd-415]]",
         "Hywel was driven from his lordship. He gathered spoils, burning houses and laying waste nearly all the districts, and killed many of the French who were going home.[[cite:b3e-brut-1102]]",
@@ -1039,6 +1040,7 @@ LONG["rhydygors1105"] = dict(
         "## Hywel ap Goronwy",
         "Deuai Hywel o dŷ mawr yn y Mers canol. Roedd ei dad Goronwy, a fu farw yn 1101, yn fab i Gadwgan ab Elystan Glodrydd, a thiroedd y teulu oedd Buellt a Rhwng Gwy a Hafren. O’r un tŷ y daeth tywysogion diweddarach Maelienydd ac Elfael.[[cite:b3e-lloyd-406n]]",
         "Yn 1096 gwarchaeodd Hywel ac Uchdryd ab Edwin, gyda theulu Cadwgan ap Bleddyn, ar Benfro a dod adref ag anrhaith fawr.[[cite:b3e-brut-1094]] Pan ddymchwelodd Harri I Robert o Bellême yn 1102, rhoddodd Benfro i farchog o’r enw Saer, a Hywel ap Goronwy i fod yn arglwydd Ystrad Tywi, Gŵyr a Chydweli.[[cite:b3e-lloyd-415]] Mae’r Brut yn ei alw’r gŵr y gorchmynasai’r Brenin Harri iddo geidwadaeth Ystrad Tywi a Rhyd y Gors.[[cite:b3e-brut-1102]]",
+        "-> person-hywel-ap-goronwy.html | Hywel ap Goronwy, y tywysog a’i gerdd fawl",
         "## Gwrthryfel 1105",
         "Yna daeth Richard fitz Baldwin, brawd William, i hawlio’i hawliau yn nwyrain Dyfed, ac ailgodi a chyflenwi Rhyd-y-gors. Dim ond afon Tywi a wahanai’r castell oddi wrth diroedd Hywel yng Nghydweli, ac, fel yr ysgrifennodd Lloyd, roedd rhyfel yn anochel.[[cite:b3e-lloyd-415]]",
         "Gyrrwyd Hywel o’i arglwyddiaeth. Casglodd anrheithiau, gan losgi tai a diffeithio bron yr holl ardaloedd, a lladd llawer o’r Ffrancod a oedd yn mynd adref.[[cite:b3e-brut-1102]]",

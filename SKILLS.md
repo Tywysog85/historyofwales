@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- Cambridge repository (Apollo) PDFs: the cloud gets 503 on item pages, but `https://www.repository.cam.ac.uk/bitstreams/<uuid>/download` downloads with curl; find the uuid by opening the handle page in the PC's built-in browser and listing links with `/bitstreams/`. Lloyd vol. II p. 415 note: Ab Ithel's Brut dates from 1102 run three years behind (1102 = 1105).
 Added 21 Dec (full text archive lines 3719–3740):
 - Third 21 Dec audit: `routes.check_shim()` runs the page script's router in node against `url_for()` for every page (build stops on a difference; CY_TOP is `Y` in the shim); `routes.RETIRED` + `COURT_FINAL` prove old 3D/court addresses (.html and short) reach a real page in one hop. A source with no address (`url=None`) shows "short: title" as plain text without scripts (`cite-nt`). Tests: `python3 tools/live_check_test.py`, `tools/check_links_test.py`, `tools/hreflang_test.py`. PC publish lock is a named mutex `Global\HistoryOfWalesPublish` (frees itself; never kill a long run); failed share pictures leave `cards-pending.txt` and retry hourly. Guarded old-text pages (`src/welshtexts_*.py`) fail `texts_guard` even for an http→https change: leave them or ask Ifan.
 - Audit fixes: car-park walks `PARK_AT`/`PARK_NAME`, uplands `BARRIERS` (`src/visitplan.py`, `via()` in visitplan.js); battle location `WHERE` and `NEAR` (~5 miles) in `src/battlepages.py`; "north/south Wales" lower case by `_lower_ns` (`src/region_rule.py`).

@@ -1973,3 +1973,10 @@ T52W = {"battle-mynydd-carn.html": "Mynydd Carn, 1081: Gruffudd ap Cynan and Rhy
         "battle-the-fall-of-degannwy.html": "The Fall of Degannwy, AD 822: the Saxons Destroy the Fortress",
         "book-peniarth.html": "The Peniarth Manuscripts: Robert Vaughan’s Great Welsh Library"}
 T.update(T52W)
+
+# Hywel ap Goronwy (Ifan's own draft, 21 Dec 2026): his search titles and descriptions as he wrote them
+THYWG = {"person-hywel-ap-goronwy.html": "Hywel ap Goronwy: Welsh Prince of Ystrad Tywi"}
+TCHYWG = {"person-hywel-ap-goronwy.html": "Hywel ap Goronwy: Tywysog Ystrad Tywi"}
+DHYWG = {"person-hywel-ap-goronwy.html": "Discover Hywel ap Goronwy, the Welsh prince who fought in 1096, ruled Ystrad Tywi, Kidwelly and Gower, and inspired early medieval Welsh poetry."}
+DCHYWG = {"person-hywel-ap-goronwy.html": "Hanes Hywel ap Goronwy, y tywysog Cymreig a ymladdodd yn 1096, a fu’n arglwydd Ystrad Tywi, Cydweli a Gŵyr ac a folwyd mewn cerdd lys gynnar."}
+T.update(THYWG); TC.update(TCHYWG); D.update(DHYWG); DC.update(DCHYWG)
