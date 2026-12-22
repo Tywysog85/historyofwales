@@ -288,11 +288,11 @@ RECONS = [
          card=("Cross the bridge into Owain Glyndŵr’s court on its green mound, with its hall, mill and fishpond, in the summer of 1400.",
                "Croeswch y bont i lys Owain Glyndŵr ar ei domen werdd, gyda’i neuadd, ei felin a’i bysgodlyn, yn haf 1400."),
          about=[
-             ("I made this 3D reconstruction of Sycharth myself. It shows the court of Owain Glyndŵr and Marred, his wife, in the "
+             ("I made this 3D reconstruction of Sycharth myself. It shows the court of Owain Glyndŵr and Marged, his wife, in the "
               "summer of 1400, in the Cynllaith valley: the bridge and the gate, the great hall in the lower court, the upper chambers "
               "and the lodging on the mound, the kitchen and bakehouse, the barn, the corn mill and the wider estate. Iolo Goch had "
               "praised its welcome some ten years before, and the court was burned in 1403.",
-              "Gwnes i’r ailgread 3D hwn o Sycharth fy hun. Mae’n dangos llys Owain Glyndŵr a Marred ei wraig yn haf 1400, yn "
+              "Gwnes i’r ailgread 3D hwn o Sycharth fy hun. Mae’n dangos llys Owain Glyndŵr a Marged ei wraig yn haf 1400, yn "
               "nyffryn Cynllaith: y bont a’r porth, y neuadd fawr yn y llys isaf, yr ystafelloedd uchaf a’r llety ar y domen, y gegin "
               "a’r popty, yr ysgubor, y felin ŷd a’r ystad ehangach. Roedd Iolo Goch wedi canmol ei chroeso ryw ddeng mlynedd "
               "ynghynt, a llosgwyd y llys yn 1403."),

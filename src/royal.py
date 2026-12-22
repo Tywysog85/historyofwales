@@ -471,9 +471,9 @@ NORTH = [
  dict(id="rheged", en="Rheged", cy="Rheged", era="saints", art="torch", span="c. 420–638", group="north",
   subEn="The kingdom of Urien, hero of Taliesin, around the Solway and Caerliwelydd.",
   subCy="Teyrnas Urien, arwr Taliesin, o gwmpas y Solway a Chaerliwelydd.",
-  introEn=["Rheged was a kingdom of the Britons in the north, around the Solway Firth and Caerliwelydd (Carlisle), reaching perhaps into Galloway and south towards Lancashire. Its people spoke Brittonic, the language of the ancient Britons, which became Cymraeg.",
+  introEn=["Rheged was a kingdom of the Britons in the north, around the Solway Firth and Caerliwelydd (Carlisle), reaching into Galloway and south towards Lancashire. Its people spoke Brittonic, the language of the ancient Britons, which became Cymraeg.",
            "Its king Urien is the hero of Taliesin’s poems, and his son Owain was mourned by the same poet. Those poems came south to Wales and were kept here, so that the memory of Rheged lives on in Welsh."],
-  introCy=["Teyrnas y Brythoniaid yn y gogledd oedd Rheged, o gwmpas Moryd Solway a Chaerliwelydd (Carlisle), gan ymestyn efallai i Galloway ac i’r de tuag at Swydd Gaerhirfryn. Siaradai ei phobl yr iaith a drodd yn Gymraeg.",
+  introCy=["Teyrnas y Brythoniaid yn y gogledd oedd Rheged, o gwmpas Moryd Solway a Chaerliwelydd (Carlisle), gan ymestyn i Galloway ac i’r de tuag at Swydd Gaerhirfryn. Siaradai ei phobl yr iaith a drodd yn Gymraeg.",
            "Ei brenin Urien yw arwr cerddi Taliesin, a galarodd yr un bardd am ei fab Owain. Daeth y cerddi hynny i’r de i Gymru a’u cadw yma, fel bod cof Rheged yn byw yn Gymraeg."],
   places=[],
   rulers=[

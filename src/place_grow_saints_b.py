@@ -107,7 +107,7 @@ GROW["nanhyfer"] = dict(en=[
     "## The tower and the Braided Cross",
     "The broad, battlemented tower of St Brynach’s Church goes back to the twelfth century. In the Trewern chapel, set in a window sill beside the Maglocunus Stone, is a second carved stone, a cross with unusual knotwork.[[cite:g06-coflein-nevernchurch,g06-cadw-lb-nevern,st-maglocunus]]",
     "## The lords of Cemais",
-    "After the Normans came, Robert FitzMartin made Nanhyfer the head of his barony of Cemais, raising a great castle on the site of the court of Cuhelyn. From 1155 it passed back and forth between the Lord Rhys and William FitzMartin, and once rebuilt in stone it may have been one of the earliest stone castles in Wales. In 1195 Hywel Sais, the Lord Rhys’s son, destroyed it to keep it from the Normans, and after Rhys died in 1197 William FitzMartin built a new castle and town at Newport instead.[[cite:g74-coflein-nevcastle,g03-heneb-newport]]",
+    "After the Lord Rhys died in 1197, William FitzMartin did not rebuild the castle of Nanhyfer: he built a new castle and town at Newport instead.[[cite:g74-coflein-nevcastle,g03-heneb-newport]]",
 ], cy=[
     "## Y plwyf mawr",
     "Mae Nanhyfer ychydig i’r dwyrain o Drefdraeth, a bu pobl yn byw o gwmpas ers Oes Newydd y Cerrig: saif siambr gladdu fawr Pentre Ifan, a godwyd tua chwe mil o flynyddoedd yn ôl, ymhlith bryniau dyffryn Nyfer.[[cite:g03-coflein-pentreifan]]",
@@ -116,7 +116,7 @@ GROW["nanhyfer"] = dict(en=[
     "## Y tŵr a’r Groes Blethedig",
     "Mae tŵr llydan, castellog Eglwys Sant Brynach yn mynd yn ôl i’r ddeuddegfed ganrif. Yng nghapel Trewern, wedi’i osod yn sil ffenestr wrth ymyl Carreg Maglocunus, mae ail faen cerfiedig, croes â chlymwaith anarferol.[[cite:g06-coflein-nevernchurch,g06-cadw-lb-nevern,st-maglocunus]]",
     "## Arglwyddi Cemais",
-    "Wedi dyfodiad y Normaniaid, gwnaeth Robert FitzMartin Nanhyfer yn ben ar ei farwniaeth Cemais, gan godi castell mawr ar safle llys Cuhelyn. O 1155 bu’n newid dwylo rhwng yr Arglwydd Rhys a William FitzMartin, ac wedi’i ailgodi mewn carreg efallai ei fod yn un o’r cestyll cerrig cynharaf yng Nghymru. Yn 1195 dinistriodd Hywel Sais, mab yr Arglwydd Rhys, y castell i’w gadw rhag y Normaniaid, ac wedi marw Rhys yn 1197 cododd William FitzMartin gastell a thref newydd yn Nhrefdraeth yn ei le.[[cite:g74-coflein-nevcastle,g03-heneb-newport]]",
+    "Wedi marw’r Arglwydd Rhys yn 1197, nid ailgododd William FitzMartin gastell Nanhyfer: cododd gastell a thref newydd yn Nhrefdraeth yn ei le.[[cite:g74-coflein-nevcastle,g03-heneb-newport]]",
 ])
 
 GROW["clynnog"] = dict(en=[
