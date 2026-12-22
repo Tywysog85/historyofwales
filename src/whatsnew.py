@@ -9,6 +9,14 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-22", "Stone Circles and Tombs from the Berwyn to Ardudwy", "Cylchoedd Cerrig a Beddau o’r Berwyn i Ardudwy",
+     "More Monuments of Wales: the circles of Tyfos and Moel Ty-uchaf and the Branas and Tan-y-coed tombs at Llandrillo, the long cairn of Tyddyn Bleiddyn above the Elwy beside Ffynnon Fair, and the Cors-y-gedol, Bron-y-foel and Gwern Einion tombs of Ardudwy.",
+     "Rhagor o Henebion Cymru: cylchoedd Tyfos a Moel Ty-uchaf a beddau Branas a Than-y-coed yn Llandrillo, carnedd hir Tyddyn Bleiddyn uwchben Elwy ger Ffynnon Fair, a beddau Cors-y-gedol, Bron-y-foel a Gwern Einion yn Ardudwy.",
+     "place-monuments-of-llandrillo.html"),
+    ("2026-12-22", "Tombs and Stone Circles of the Conwy Valley", "Beddau a Chylchoedd Cerrig Dyffryn Conwy",
+     "More Monuments of Wales: Maen y Bardd and the four stone circles on the old road over Tal y Fan, Allor Moloch at Glan Conwy and Llety’r Filiast on the Great Orme, and Maen Pebyll, the stone rows of Pentrefoelas and the cairn by Afon Bedol above Capel Curig.",
+     "Rhagor o Henebion Cymru: Maen y Bardd a’r pedwar cylch cerrig ar yr hen ffordd dros Dal y Fan, Allor Moloch yn Llansanffraid Glan Conwy a Llety’r Filiast ar y Gogarth, a Maen Pebyll, rhesi cerrig Pentrefoelas a’r garnedd ger Afon Bedol uwchben Capel Curig.",
+     "place-maen-y-bardd-and-the-stones-of-tal-y-fan.html"),
     ("2026-12-22", "New Long Read: The Vale of Rheidol Railway", "Erthygl Newydd: Rheilffordd Cwm Rheidol", "On 22 December 1902 the first passenger train climbed from Aberystwyth to Devil’s Bridge: the story of the lead-mine line, its engines named for Welsh princes, and British Rail’s last steam railway.", "Ar 22 Rhagfyr 1902 dringodd y trên teithwyr cyntaf o Aberystwyth i Bontarfynach: hanes lein y mwynfeydd plwm, ei hinjans a enwyd ar ôl tywysogion Cymru, a rheilffordd stêm olaf British Rail.", "story-vale-of-rheidol-railway.html"),
     ("2026-12-22", "New Long Read: Shoni Sguborfawr and Dai’r Cantwr", "Erthygl Newydd: Shoni Sguborfawr a Dai’r Cantwr", "The prize-fighter and the ballad singer of the Rebecca Riots, sentenced at Carmarthen on 22 December 1843 and sent to Van Diemen’s Land, and the lament Dai wrote in his cell.", "Yr ymladdwr a’r baledwr o Derfysgoedd Beca, a ddedfrydwyd yng Nghaerfyrddin ar 22 Rhagfyr 1843 a’u hanfon i Dir Van Diemen, a’r gân a ysgrifennodd Dai yn ei gell.", "story-shoni-and-dai.html"),
     ("2026-12-22", "New Page: Leigh Halfpenny", "Tudalen Newydd: Leigh Halfpenny", "The full-back from Gorseinon who won 101 caps for Wales and kicked the Lions to their 2013 series win in Australia.", "Y cefnwr o Orseinon a enillodd 101 o gapiau i Gymru ac a giciodd y Llewod i fuddugoliaeth yn y gyfres yn Awstralia yn 2013.", "person-leigh-halfpenny.html"),

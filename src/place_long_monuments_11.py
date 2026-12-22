@@ -258,4 +258,6 @@ PLACES = [
      "Tair heneb warchodedig ym mlaenau Dyffryn Conwy: carnedd hir Maen Pebyll ger Nebo, rhesi cerrig a chistiau Cefn y Gadfa ger Pentrefoelas, a’r garnedd a’r maen hir wrth Afon Bedol ger Capel Curig."),
 ]
 
-PHOTOS = {}
+PHOTOS = {
+ "monuments-of-the-upper-conwy": ("Maen Pebyll long barrow - geograph.org.uk - 6418937.jpg", "The great stones at the east end of the Maen Pebyll long cairn on the slopes above Nant Cerrig-nadd", "Y meini mawr ym mhen dwyreiniol carnedd hir Maen Pebyll ar y llethrau uwchben Nant Cerrig-nadd", "Jonathan Wilkins, CC BY-SA 2.0"),
+}
