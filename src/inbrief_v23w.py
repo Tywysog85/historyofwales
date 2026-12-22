@@ -1,0 +1,22 @@
+# -*- coding: utf-8 -*-
+"""In Brief boxes for three pages grown to ten minutes on 22 December 2026 (batch v23w): Saint Beuno, Bedwyr and
+Brân Fendigaid. Every fact agrees with the woven text in src/woven_v23w.py."""
+
+BRIEF = {
+    "person-beuno.html": dict(
+        en="Saint Beuno, who died about 640 to 642, was the great saint of north-west Wales. His Life of about 1350 makes him a man of royal blood born by the Severn in Powys and taught at Caerwent. Around 630 Gwyddaint, a cousin of King Cadwallon of Gwynedd, gave him Clynnog Fawr, where his clas became one of the richest churches of north-west Wales. Tradition holds that he raised his niece Gwenfrewi to life at Holywell. His well, his grave chapel and his oak chest, Cyff Beuno, are still at Clynnog, and his feast is 21 April.",
+        cy="Sant Beuno, a fu farw tua 640 i 642, oedd sant mawr gogledd-orllewin Cymru. Mae ei Fuchedd o tua 1350 yn ei wneud yn ŵr o waed brenhinol a aned ar lan Hafren ym Mhowys ac a ddysgwyd yng Nghaer-went. Tua 630 rhoddodd Gwyddaint, cefnder i’r Brenin Cadwallon o Wynedd, Glynnog Fawr iddo, lle daeth ei glas yn un o eglwysi cyfoethocaf gogledd-orllewin Cymru. Yn ôl y traddodiad atgyfododd ei nith Gwenfrewi yn Nhreffynnon. Mae ei ffynnon, capel ei fedd a’i gist dderw, Cyff Beuno, yng Nghlynnog o hyd, a’i ŵyl yw 21 Ebrill.",
+        about=dict(jobTitle="Saint; founder of the clas at Clynnog Fawr", alternateName=["Beuno Sant", "Beuno Casulsych", "St Beuno"],
+                   events=[("Gwyddaint gives Clynnog Fawr to Beuno", "0630", "Clynnog Fawr"), ("Clynnog raided from the sea", "0978", "Clynnog Fawr"), ("Cyff Beuno opened, holding £15 8s 3d", "1688-12", "Clynnog Fawr")],
+                   homeLocation=["Berriew", "Clynnog Fawr"])),
+    "person-bedwyr.html": dict(
+        en="Bedwyr Bedrydant, Bedwyr of the Perfect Sinew, son of Pedrawd, was Arthur’s great one-handed warrior and Cai’s companion in every deed. The Black Book of Carmarthen says they fell by the hundred before him and places his grave on Tryfan, and the Triads set him above the three battle-diademed men of the Island of Britain. In Culhwch and Olwen his spear draws blood from the wind. Geoffrey of Monmouth made him Arthur’s butler and lord of Normandy, buried at Bayeux; the English stories made him Sir Bedivere, who threw Excalibur back into the lake.",
+        cy="Bedwyr Bedrydant fab Pedrawd oedd rhyfelwr unllaw mawr Arthur a chydymaith Cai ym mhob camp. Dywed Llyfr Du Caerfyrddin i elynion syrthio’n gannoedd o’i flaen ac mae’n gosod ei fedd ar Dryfan, ac mae’r Trioedd yn ei osod uwchlaw tri thaleithiog cad Ynys Prydain. Yn Culhwch ac Olwen mae ei waywffon yn tynnu gwaed o’r gwynt. Gwnaeth Sieffre o Fynwy ef yn drulliad Arthur ac yn arglwydd Normandi, a gladdwyd yn Bayeux; gwnaeth y straeon Saesneg ef yn Sir Bedivere, a daflodd Excalibur yn ôl i’r llyn.",
+        about=dict(jobTitle="Warrior of Arthur’s court; Arthur’s butler in Geoffrey of Monmouth", alternateName=["Bedwyr Bedrydant", "Bedwyr fab Pedrawd", "Sir Bedivere", "Bedver"],
+                   events=[], homeLocation=["Tryfan"])),
+    "person-bran-fendigaid.html": dict(
+        en="Bendigeidfran son of Llŷr, Brân the Blessed, is the crowned king of the Island of the Mighty in the Second Branch of the Mabinogi, with his court at Harlech. He gave his sister Branwen to Matholwch, king of Ireland, at Aberffraw, then waded the sea to Ireland to save her, lying across the river Llinon as a bridge for his army: ‘A fo ben, bid bont’. Wounded by a poisoned spear, he had his head carried to Harlech, to Gwales and at last to the White Hill in London, where it guarded the island. Later tradition says he brought the faith of Christ to the Cymry.",
+        cy="Bendigeidfran fab Llŷr yw brenin coronog Ynys y Cedyrn yn Ail Gainc y Mabinogi, a’i lys yn Harlech. Rhoddodd ei chwaer Branwen i Fatholwch, brenin Iwerddon, yn Aberffraw, yna cerddodd drwy’r môr i Iwerddon i’w hachub, gan orwedd ar draws afon Llinon yn bont i’w fyddin: ‘A fo ben, bid bont’. Wedi’i glwyfo gan waywffon wenwynig, cariwyd ei ben i Harlech, i Wales ac o’r diwedd i’r Gwynfryn yn Llundain, lle gwarchodai’r ynys. Dywed traddodiad diweddarach iddo ddod â ffydd Crist i’r Cymry.",
+        about=dict(jobTitle="King of the Island of the Mighty in the Second Branch of the Mabinogi", alternateName=["Bendigeidfran", "Brân the Blessed", "Bendigeid Vran", "Brân fab Llŷr"],
+                   events=[("The Two Kings statue unveiled at Harlech", "1984", "Harlech")], homeLocation=["Harlech"])),
+}
