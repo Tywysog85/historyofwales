@@ -219,7 +219,8 @@
     var strong = function (r) { return !r[2]; };
     if (full.some(strong)) { full = full.filter(strong); part = part.filter(strong); }
     var by = function (a, b) { return b[0] - a[0]; };
-    full.sort(by); if (full.length < 12) { part.sort(by); full = full.concat(part); }
+    full.forEach(function (r) { r[1]._part = false; });
+    full.sort(by); if (full.length < 12) { part.sort(by); part.forEach(function (r) { r[1]._part = true; }); full = full.concat(part); }
     return full.map(function (r) { return r[1]; });
   }
   function hits(alts) { if (!data) return true; for (var i = 0; i < data.length; i++) if (score(data[i], alts) >= 0) return true; return false; }
@@ -298,7 +299,7 @@
   function starters(all) {
     if (all[0] && all[0]._tb >= 40) return [];   // the title itself was typed ("Royal Palaces", "Museums"): that page stays first
     if (all.length < 12 || ["person", "ruler", "place", "town", "battle", "site", "text", "book"].indexOf(all[0].k) >= 0) return [];   // a name was searched: it stays first
-    var out = [], take = function (ks) { for (var i = 0; i < all.length && i < 150; i++) if (ks.indexOf(all[i].k) >= 0 && out.indexOf(all[i]) < 0) { out.push(all[i]); return; } };
+    var out = [], take = function (ks) { for (var i = 0; i < all.length && i < 150; i++) if (!all[i]._part && ks.indexOf(all[i].k) >= 0 && out.indexOf(all[i]) < 0) { out.push(all[i]); return; } };   /* "Start here" only from pages with every word (no. 103) */
     take(["story"]); take(["topic"]); take(["era"]);
     return out.slice(0, 3);
   }
@@ -333,6 +334,8 @@
       var h = "";
       if (top.length && i === 0) h = '<li class="sx-start" role="presentation"><p class="sx-h">' + T("Start here", "Dechrau yma") + "</p></li>";
       if (top.length && i === top.length) h = '<li class="sx-start" role="presentation"><p class="sx-h">' + T("All results", "Pob canlyniad") + "</p></li>";
+      /* pages that miss one of the words come after the full matches, under their own heading (review list 6, no. 103) */
+      if (x._part && i >= top.length && (i === top.length || !r[i - 1]._part) && q.trim().split(/\s+/).length > 1) h += '<li class="sx-start" role="presentation"><p class="sx-h">' + (i === 0 ? T("No page has every word. Related results", "Does dim tudalen â phob gair. Canlyniadau cysylltiedig") : T("Related results, without every word", "Canlyniadau cysylltiedig, heb bob gair")) + "</p></li>";
       return h + item(x, i);
     }).join("") + "</ul>" : '<div class="sx-empty">' + T("Nothing found. Try a shorter word, or look in the <a href=\"a-z.html\">A–Z</a> or the <a href=\"questions.html\">quick answers</a>.", "Dim byd wedi’i ganfod. Rhowch gynnig ar air byrrach, neu edrychwch yn yr <a href=\"cy/a-z.html\">A–Y</a> neu’r <a href=\"cy/questions.html\">atebion cyflym</a>.") + "</div>") +
       (textFailed ? '<div class="sx-empty">' + T("Titles only: the descriptions couldn’t load.", "Teitlau’n unig: nid oedd y disgrifiadau’n gallu llwytho.") + ' <button type="button" class="btn sx-text">' + T("Try again", "Rhoi cynnig arall arni") + "</button></div>" : "") +

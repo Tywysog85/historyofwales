@@ -5484,10 +5484,12 @@ function trace(c,quiet){clear();var t=c.closest(".ft-tree");if(!t)return;var li=
 while(li&&li.classList.contains("ft-n")){var k=li.firstElementChild;k.classList.add("lit");root=k;if(k!==c){var g=+k.dataset.g;if(!g)known=false;n+=g}li=li.parentElement.closest(".ft-n")}
 t.classList.add("tracing");cur=c;var w=cy(),nm=c.dataset[w?"cy":"en"],rn=root.dataset[w?"cy":"en"];
 msg.textContent=c===root?(w?nm+": sylfaenydd y llinach hon.":nm+": the founder of this line."):(known?(w?nm+": "+n+" cenhedlaeth ar ôl "+rn+".":nm+": "+n+(n===1?" generation":" generations")+" from "+rn+"."):(w?nm+", o linach "+rn+".":nm+", of the line of "+rn+"."));
-bar.hidden=false}
-document.addEventListener("click",function(ev){var tg=ev.target.closest("#ft-compact");if(tg){var on=document.body.classList.toggle("ft-compact");tg.setAttribute("aria-pressed",on);return}if(ev.target.closest("#ft-clear")){clear();return}if(ev.target.closest("a"))return;var c=ev.target.closest(".ft-card");if(c){if(c===cur){clear()}else trace(c)}});
-document.addEventListener("keydown",function(ev){if(ev.key==="Escape"&&cur)clear()});
-function fromHash(){var h=location.hash.slice(1);if(!h)return;var c=document.getElementById(h);if(c&&c.classList.contains("ft-card"))trace(c)}
+bar.hidden=false;if(c.id)setH(c.id)}
+document.addEventListener("click",function(ev){var tg=ev.target.closest("#ft-compact");if(tg){var on=document.body.classList.toggle("ft-compact");tg.setAttribute("aria-pressed",on);return}if(ev.target.closest("#ft-clear")){clear();setH("");return}if(ev.target.closest("a"))return;var c=ev.target.closest(".ft-card");if(c){if(c===cur){clear()}else trace(c)}});
+document.addEventListener("keydown",function(ev){if(ev.key==="Escape"&&cur){clear();setH("")}});
+/* the person picked is kept in the address (#id), and Clear, Escape and Back keep it in step (review list 6, no. 111) */
+function setH(id){var now=location.hash.slice(1);if(now===id)return;var o=now&&document.getElementById(now);if(!id&&now&&!(o&&o.classList.contains("ft-card")))return;try{history.replaceState(null,"",location.pathname+location.search+(id?"#"+id:""))}catch(e){}}
+function fromHash(){var h=location.hash.slice(1);if(!h){if(cur)clear();return}var c=document.getElementById(h);if(c&&c.classList.contains("ft-card"))trace(c)}
 addEventListener("hashchange",fromHash);fromHash();
 var lb=document.getElementById("lang-cy"),le=document.getElementById("lang-en");[lb,le].forEach(function(b){b&&b.addEventListener("click",function(){if(cur)trace(cur)})});})();</script>
 """
