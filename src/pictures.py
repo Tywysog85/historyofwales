@@ -429,6 +429,7 @@ _BY = "https://creativecommons.org/licenses/by/"
 _BYSA = "https://creativecommons.org/licenses/by-sa/"
 _PD = "https://creativecommons.org/publicdomain/mark/1.0/"
 EXTRA = {
+    "Trees and Folly Tower - geograph.org.uk - 1997643.jpg": ("David Roberts", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/", "The Folly Tower on the ridge above Pontypool, rebuilt by the people of the town and opened in 1994", "Tŵr y Ffoli ar y grib uwchben Pont-y-pŵl, a ailgodwyd gan bobl y dref ac a agorwyd yn 1994"),
     "A path through Cosmeston Medieval Village - geograph.org.uk - 3273508.jpg": ("Jaggery", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/", "A path through the rebuilt village at Cosmeston, near Penarth, set in the year 1350", "Llwybr drwy’r pentref a ailgodwyd yn Cosmeston, ger Penarth, wedi’i osod yn y flwyddyn 1350"),
     "Capel Ffynnon Fair (St. Mary's Well Chapel) - geograph.org.uk - 1949437.jpg": ("Joseph Jones", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/", "The ivy-grown gable of the ruined well chapel at Ffynnon Fair, Cefn Meiriadog, among the trees by the river Elwy", "Talcen eiddewog capel adfeiliedig y ffynnon yn Ffynnon Fair, Cefn Meiriadog, ymhlith y coed ar lan afon Elwy"),
     "Llanwonno Church - geograph.org.uk - 6743894.jpg": ("Alan Hughes", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0", "St Gwynno’s church, Llanwonno, on the hill between the Rhondda Fach and the Cynon, where Guto Nyth Brân and Glanffrwd are buried", "Eglwys Sant Gwynno, Llanwynno, ar y bryn rhwng y Rhondda Fach a Chwm Cynon, lle claddwyd Guto Nyth Brân a Glanffrwd"),
@@ -532,6 +533,14 @@ EXTRA = {
     "Brecon Castle (geograph 4250259).jpg": ("Philip Pankhurst", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
            "Brecon Castle, raised by Bernard de Neufmarché after Bleddyn ap Maenarch, the last king of Brycheiniog, fell in 1093",
            "Castell Aberhonddu, a godwyd gan Bernard de Neufmarché wedi i Bleddyn ap Maenarch, brenin olaf Brycheiniog, syrthio yn 1093"),
+    # Archaeologia Cambrensis page of 22 Dec 2026: the Vaughans of Corsygedol (src/lr_vaughans_corsygedol.py)
+    "Cors y Gedol 02360.jpg": ("Thomas Pennant’s Tour in Wales, National Library of Wales", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
+           "Corsygedol in a watercolour from Thomas Pennant’s own copy of his Tour in Wales: the gatehouse and the hall of the Vaughans",
+           "Corsygedol mewn dyfrlliw o gopi Thomas Pennant ei hun o’i Daith yng Nghymru: porthdy a neuadd y Fychaniaid"),
+    # Archaeologia Cambrensis page of 22 Dec 2026: Llyfr Silin (src/lr_llyfr_silin.py)
+    "Church of St Silin, Llansilin - geograph.org.uk - 3671458.jpg": ("Stuart Logan", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "The church of St Silin at Llansilin, behind its churchyard gates: the parish that gave Llyfr Silin its name",
+           "Eglwys Sant Silin yn Llansilin, y tu ôl i gatiau’r fynwent: y plwyf a roddodd ei enw i Lyfr Silin"),
     # Archaeologia Cambrensis page of 17 Dec 2026: Clegyr Boia (src/lr_clegyr_boia.py)
     "Clegyr Boia - geograph.org.uk - 4787143.jpg": ("Alan Hughes", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
            "The rocky top of Clegyr Boia, with the grassy hollow inside the old stone rampart and the hills of the St Davids peninsula beyond",
@@ -1524,6 +1533,12 @@ EXTRA["Percy Jones 1914.png"] = ("Unknown photographer", "Public domain", "https
     "Percy Jones in 1914, the year he became world flyweight champion", "Percy Jones yn 1914, y flwyddyn y daeth yn bencampwr pwysau pry’r byd")
 PAGE["person-maurice-turnbull.html"] = "c:Cardiff, County Cricket at Sophia Gardens - geograph.org.uk - 7229076.jpg@50% 50%"
 PAGE["person-percy-jones.html"] = "c:Percy Jones 1914.png@50% 20%"
+EXTRA["Tredegar Clock and Former Town Hall - geograph.org.uk - 5487889.jpg"] = ("Chris Andrews", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+    "The town clock and old town hall in Tredegar, where Steve Jones was born in 1955", "Cloc y dref a’r hen neuadd yn Nhredegar, lle ganed Steve Jones yn 1955")
+EXTRA["Arthur Linton (vainqueur Bordeaux-Paris 1896).jpg"] = ("La Vie au Grand Air, 1898", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
+    "Arthur Linton, first home in the Bordeaux to Paris race of 1896", "Arthur Linton, y cyntaf adref yn ras Bordeaux i Baris 1896")
+PAGE["person-steve-jones-runner.html"] = "c:Tredegar Clock and Former Town Hall - geograph.org.uk - 5487889.jpg@50% 40%"
+PAGE["person-arthur-linton.html"] = "c:Arthur Linton (vainqueur Bordeaux-Paris 1896).jpg@50% 20%"
 PAGE["sport.html"] = "c:Cardiff Bay Rugby Codebreakers - geograph.org.uk - 8355595.jpg@50% 40%"
 PAGE["person-jay-harris.html"] = "g:buil-swansea-guildhall"
 PAGE["person-liam-williams.html"] = "g:place-tonypandy"

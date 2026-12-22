@@ -346,7 +346,7 @@ GROUPS = [
  ("Arthur’s line: the house of Gwent and Glywysing", "Llinach Arthur: tŷ Gwent a Glywysing",
   ["tewdrig", "meurig-ap-tewdrig", "onbrawst", "arthur", "morgan-mwynfawr"]),
  ("Arthur’s family in the Welsh stories", "Teulu Arthur yn y chwedlau Cymraeg",
-  ["uthr-bendragon", "eigr", "emrys-wledig", "gwenhwyfar", "madog-ap-uthr", "eliwlod", "llacheu", "amr", "gwydre", "gwalchmai", "medrawd", "culhwch", "olwen"]),
+  ["amlawdd-wledig", "uthr-bendragon", "eigr", "gwrfoddw-hen", "llygadrudd-emys", "emrys-wledig", "gwenhwyfar", "madog-ap-uthr", "eliwlod", "llacheu", "amr", "gwydre", "gwyar", "gwalchmai", "medrawd", "culhwch", "olwen"]),
  ("Arthur’s warriors and court", "Rhyfelwyr a llys Arthur",
   ["cai", "bedwyr", "glewlwyd", "caradog-freichfras", "tegau-eurfron", "mabon", "gwrhyr", "menw", "owain-ab-urien", "peredur", "geraint-fab-erbin", "enid", "gwyn-ap-nudd"]),
  ("Saints, bards and seers of Arthur’s story", "Saint, beirdd a phroffwydi hanes Arthur",

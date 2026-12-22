@@ -572,6 +572,7 @@ LONG["kidwelly"] = dict(
         "-> battle-kidwelly.html | Glyndŵr’s siege of Kidwelly, 1403",
         "-> town-kidwelly.html | The town of Kidwelly",
         "-> place-kidwelly-tinplate.html | The Kidwelly tinplate works",
+        "-> place-stones-of-mynydd-llangyndeyrn.html | The cromlechs and standing stones of Mynydd Llangyndeyrn",
     ],
     cy=[
         "Mae Castell Cydweli yn codi ar glogwyn creigiog uwchben y Wendraeth Fach, lle mae’r afon fach yn cwrdd â’r llanw ar ei ffordd i Fae Caerfyrddin. Mae Cadw yn ei restru yn un o gestyll gorau Cymru, ac ychydig o gestyll yn unman sy’n cario cymaint o stori’r Cymry. Esgob Normanaidd a’i cododd, tywysoges Gymreig a orymdeithiodd yn ei erbyn, ac enillodd tywysogion Cymru ef yn ôl dro ar ôl tro dros ddau gan mlynedd. Gwarchaeodd gwŷr Owain Glyndŵr arno, ac ar eu hôl daeth i arwr y Tuduriaid, Syr Rhys ap Thomas. Rwyf wedi ceisio adrodd yr holl hanes yma, o’r gwrthglawdd cyntaf hyd at y castell y gallwch gerdded drwyddo heddiw.[[cite:kw-cadw-lb,lp-kidwelly-coflein]]",
@@ -621,5 +622,6 @@ LONG["kidwelly"] = dict(
         "-> battle-kidwelly.html | Gwarchae Glyndŵr ar Gydweli, 1403",
         "-> town-kidwelly.html | Tref Cydweli",
         "-> place-kidwelly-tinplate.html | Gwaith tunplat Cydweli",
+        "-> place-stones-of-mynydd-llangyndeyrn.html | Cromlechi a meini hirion Mynydd Llangyndeyrn",
     ],
 )

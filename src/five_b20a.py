@@ -841,7 +841,7 @@ ADD["person:bertrand-russell"] = dict(
         "figure until his death at the age of 97.[[cite:f20a-mactutor-russell]]",
         "His Autobiography came out in three volumes between 1967 and 1969, while his home was Plas Penrhyn above the "
         "estuary at Penrhyndeudraeth.[[cite:f20a-mactutor-russell]][[cite:g51-cadw-plaspenrhyn]] So the child born at "
-        "Trellech ended his long life in Meirionnydd, and his ashes were scattered over the mountains of Wales.[[cite:g51-bbcarts-russell]]",
+        "Trellech ended his long life in Meirionnydd.[[cite:g51-bbcarts-russell]]",
     ],
     cy=[
         "## Y paradocs",
@@ -877,7 +877,7 @@ ADD["person:bertrand-russell"] = dict(
         "oed.[[cite:f20a-mactutor-russell]]",
         "Ymddangosodd ei Hunangofiant mewn tair cyfrol rhwng 1967 a 1969, pan oedd ei gartref ym Mhlas Penrhyn uwchben yr "
         "aber ym Mhenrhyndeudraeth.[[cite:f20a-mactutor-russell]][[cite:g51-cadw-plaspenrhyn]] Felly gorffennodd y plentyn a "
-        "aned yn Nhryleg ei oes hir ym Meirionnydd, a gwasgarwyd ei lwch dros fynyddoedd Cymru.[[cite:g51-bbcarts-russell]]",
+        "aned yn Nhryleg ei oes hir ym Meirionnydd.[[cite:g51-bbcarts-russell]]",
     ],
 )
 
