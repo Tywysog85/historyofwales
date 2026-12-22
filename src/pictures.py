@@ -1132,6 +1132,10 @@ def dress(path, era, html):
         return html
     end = html.find("</header>", m.end())
     seg = html[m.start():end]
+    h1 = re.search(r"<h1[^>]*>(.*?)</h1>", seg, re.S)
+    word = max((len(w) for w in re.split(r"\s+|(?<=[-–])", re.sub(r"<[^>]+>|&\w+;", " ", h1.group(1)))), default=0) if h1 else 0
+    if word > 14:   # a very long word in the title: the phone title is sized to hold it whole (src/v6.css)
+        seg = seg.replace("<h1", f'<h1 style="--word:{word}"', 1)
     if 'class="scene photo"' in seg:  # a legend with its own photograph already: only its details are added
         own = re.search(r'src="legends/([\w-]+)\.webp"', seg)
         if own and own.group(1) in A.LEGEND_PHOTOS and "hero-credit" not in seg:
