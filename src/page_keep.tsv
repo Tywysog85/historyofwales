@@ -1486,7 +1486,7 @@ cy/lleoedd/llangibby-castle	6462	28	0	0	10	357	10	1
 cy/lleoedd/llangollen	7823	35	1	0	7	438	13	1
 cy/lleoedd/llangorse-crannog	7796	40	0	0	7	396	14	1
 cy/lleoedd/llangynwyd-castle	6259	31	0	0	10	302	9	1
-cy/lleoedd/llanilltud	6776	56	0	0	7	269	37	1
+cy/lleoedd/llanilltud	6701	56	0	0	7	266	37	1
 cy/lleoedd/llanllugan-llanllyr	6075	33	1	0	10	371	9	1
 cy/lleoedd/llanmelin	6934	40	0	0	7	307	13	1
 cy/lleoedd/llanrhaeadr	7559	32	0	0	4	398	19	1
@@ -1500,7 +1500,7 @@ cy/lleoedd/llanystumdwy	5208	31	0	0	7	267	10	1
 cy/lleoedd/llawhaden-castle	5129	34	0	0	10	283	10	1
 cy/lleoedd/llech-y-drybedd-nevern	8430	36	0	0	6	387	9	1
 cy/lleoedd/llechwedd	4119	29	0	0	6	217	10	1
-cy/lleoedd/lligwy-burial-chamber	4135	22	0	0	6	224	9	1
+cy/lleoedd/lligwy-burial-chamber	4189	22	0	0	6	227	9	1
 cy/lleoedd/llys-gwenllian	6069	29	0	0	10	355	9	1
 cy/lleoedd/llys-nefyn	5610	32	0	0	10	234	9	1
 cy/lleoedd/llys-y-fran	5498	32	0	0	7	418	8	1
@@ -1565,7 +1565,7 @@ cy/lleoedd/painscastle-castle	5088	26	0	0	10	243	10	1
 cy/lleoedd/pant-y-saer-and-the-tombs-of-benllech	7607	34	0	0	6	351	11	1
 cy/lleoedd/pantycelyn	7008	40	1	0	4	418	12	1
 cy/lleoedd/parclebreos	5392	39	0	0	6	216	9	1
-cy/lleoedd/parys	4792	39	0	0	4	250	22	1
+cy/lleoedd/parys	4678	38	0	0	4	238	22	1
 cy/lleoedd/paviland	5280	33	0	0	6	266	21	1
 cy/lleoedd/pen-dinas	5225	34	0	0	7	224	9	1
 cy/lleoedd/pen-y-corddyn	6198	33	0	0	7	516	9	1
@@ -1578,7 +1578,7 @@ cy/lleoedd/pengwern	5396	30	2	0	7	300	8	1
 cy/lleoedd/penhow-castle	4634	26	0	0	10	259	9	1
 cy/lleoedd/penmon	4757	28	0	0	7	258	8	1
 cy/lleoedd/penmynydd	8963	47	0	0	4	474	13	1
-cy/lleoedd/pennal	5698	42	0	0	9	275	10	1
+cy/lleoedd/pennal	5255	40	0	0	9	246	10	1
 cy/lleoedd/pennantmelangell	4624	30	0	0	7	241	10	1
 cy/lleoedd/pennard-castle	8591	36	0	0	10	430	12	1
 cy/lleoedd/penrhosfeilw-standing-stones	4469	25	0	0	7	251	9	1
@@ -1588,7 +1588,7 @@ cy/lleoedd/penrice-castle	6092	34	0	0	10	338	10	1
 cy/lleoedd/pentreifan	7447	48	0	0	6	287	28	1
 cy/lleoedd/penyberth	7040	30	0	0	7	449	11	1
 cy/lleoedd/penycloddiau	6192	32	0	0	7	473	10	1
-cy/lleoedd/penygwryd	3247	25	0	0	5	196	9	1
+cy/lleoedd/penygwryd	3116	23	0	0	5	181	9	1
 cy/lleoedd/picton-castle	5801	32	1	0	9	259	8	1
 cy/lleoedd/pilleth	6552	43	1	0	9	383	10	1
 cy/lleoedd/plas-baglan	7797	30	0	0	10	463	9	1
@@ -1602,7 +1602,7 @@ cy/lleoedd/portskewett	6200	30	2	0	7	324	8	1
 cy/lleoedd/powis	7005	36	0	0	10	438	10	1
 cy/lleoedd/presaddfed-chambered-tomb	5191	22	0	0	6	254	10	1
 cy/lleoedd/prestatyn-castle	4394	22	0	0	10	263	9	1
-cy/lleoedd/rhaglan	10166	46	2	0	4	567	26	1
+cy/lleoedd/rhaglan	10138	45	2	0	4	567	26	1
 cy/lleoedd/rhayader-castle	4122	23	0	0	10	251	10	1
 cy/lleoedd/rhondda-heritage-park	8150	25	0	0	6	465	12	1
 cy/lleoedd/rhuddlan	16009	46	0	0	9	751	25	1
@@ -1642,13 +1642,13 @@ cy/lleoedd/strataflorida	8052	56	0	0	10	323	33	1
 cy/lleoedd/sudbrook	5980	33	0	0	7	309	9	1
 cy/lleoedd/swansea-castle	5502	29	0	0	10	335	9	1
 cy/lleoedd/swansea-museum	5235	28	0	0	6	408	8	1
-cy/lleoedd/swansea-rc-cathedral	5204	29	0	0	6	322	8	1
+cy/lleoedd/swansea-rc-cathedral	5102	29	0	0	6	319	8	1
 cy/lleoedd/swansea-training-college	6213	26	0	0	6	395	9	1
 cy/lleoedd/swansea-university	6106	24	0	0	7	374	9	1
 cy/lleoedd/sycharth	8205	36	7	0	9	487	20	1
 cy/lleoedd/taf-fawr	6171	32	0	0	7	364	8	1
 cy/lleoedd/taf-fechan	5323	32	0	0	7	345	8	1
-cy/lleoedd/talacharn	4594	31	0	0	7	222	11	1
+cy/lleoedd/talacharn	4559	30	0	0	7	219	11	1
 cy/lleoedd/talgarth	6325	28	0	0	7	369	9	1
 cy/lleoedd/talley	7508	40	0	0	10	576	9	1
 cy/lleoedd/talybont-reservoir	4907	32	0	0	7	280	8	1
@@ -1660,16 +1660,16 @@ cy/lleoedd/tombs-and-stones-of-four-crosses	7902	33	0	0	6	407	10	1
 cy/lleoedd/tombs-and-stones-of-west-llyn	7720	32	0	0	6	454	12	1
 cy/lleoedd/tombs-of-dyffryn-ardudwy-and-llanfair	8329	33	0	0	6	415	9	1
 cy/lleoedd/tombs-of-eifionydd	8583	33	0	0	6	464	12	1
-cy/lleoedd/tomenymur	6536	33	0	0	5	350	9	1
+cy/lleoedd/tomenymur	6532	33	0	0	5	351	9	1
 cy/lleoedd/tonypandy	7186	35	0	0	6	420	17	1
 cy/lleoedd/trawsfynydd	6736	38	0	0	7	481	8	1
 cy/lleoedd/tredegar-house	5488	27	0	0	4	241	11	1
 cy/lleoedd/trefeca	6861	32	1	0	4	451	11	1
 cy/lleoedd/trefeca-college	5638	27	1	0	4	328	8	1
-cy/lleoedd/trefflemin	3343	32	0	0	4	189	10	1
+cy/lleoedd/trefflemin	3223	30	0	0	4	182	10	1
 cy/lleoedd/treffynnon	5187	31	0	0	7	261	19	1
 cy/lleoedd/trefignath-chambered-tomb	4537	26	0	0	7	213	9	1
-cy/lleoedd/trerceiri	5417	46	1	0	7	240	23	1
+cy/lleoedd/trerceiri	5656	46	1	0	7	250	23	1
 cy/lleoedd/tretower	6819	37	0	0	9	399	12	1
 cy/lleoedd/trinity-college-carmarthen	5481	25	0	0	6	290	9	1
 cy/lleoedd/tudor-merchants-house-tenby	5940	30	0	0	4	307	11	1
@@ -2512,6 +2512,7 @@ cy/pobl/deiniol-the-younger	3922	17	1	0	1	219	8	1
 cy/pobl/dennis-coslett	5727	26	1	0	7	292	17	1
 cy/pobl/derfel	5464	32	1	0	1	170	17	1
 cy/pobl/desmond-llewelyn	5944	35	0	0	1	333	18	1
+cy/pobl/dewi-sant	9021	64	1	0	13	102	134	1
 cy/pobl/dewi-sant	9038	64	1	0	13	102	135	1
 cy/pobl/dewi-wyn-o-eifion	7487	23	0	0	3	280	16	1
 cy/pobl/dic-aberdaron	3677	23	0	0	3	141	16	1
@@ -2672,6 +2673,7 @@ cy/pobl/gwerthefyr-fendigaid	3140	22	1	0	4	120	14	1
 cy/pobl/gwilym-davies	5168	27	3	0	7	243	16	1
 cy/pobl/gwilym-hiraethog	4928	28	0	0	4	219	15	1
 cy/pobl/gwladus-ddu	6119	32	4	0	10	253	21	1
+cy/pobl/gwladys	5365	32	0	0	3	139	89	1
 cy/pobl/gwladys	5368	32	0	0	3	139	90	1
 cy/pobl/gwrddelw	3460	14	1	0	1	149	13	1
 cy/pobl/gwrfoddw-hen	6850	34	1	0	10	175	74	1
@@ -2869,6 +2871,8 @@ cy/pobl/llygadrudd-emys	7375	37	0	0	8	240	74	1
 cy/pobl/llyr-merini	3544	17	3	0	1	204	7	1
 cy/pobl/llywarch-hen	5458	34	0	0	4	149	61	1
 cy/pobl/llywel	3618	18	1	0	1	163	15	1
+cy/pobl/llywelyn-ap-gruffudd	15438	68	3	0	8	537	143	1
+cy/pobl/llywelyn-ap-gruffudd-fychan	10121	31	0	0	5	523	18	1
 cy/pobl/llywelyn-ap-gruffudd	15500	68	3	0	8	537	147	1
 cy/pobl/llywelyn-ap-gruffudd-fychan	10121	31	0	0	5	523	18	1
 cy/pobl/llywelyn-ap-seisyll	4881	32	0	0	3	129	55	1
@@ -3054,6 +3058,7 @@ cy/pobl/raymond-williams	3127	21	0	0	1	146	16	1
 cy/pobl/red-lady-of-paviland	6840	34	1	0	2	264	9	1
 cy/pobl/rhain	3226	17	1	0	1	135	11	1
 cy/pobl/rhiainfellt	3981	26	0	0	7	116	44	1
+cy/pobl/rhiannon	4246	37	0	0	5	84	73	1
 cy/pobl/rhiannon	4237	37	0	0	5	84	73	1
 cy/pobl/rhodri-ab-owain-gwynedd	9593	24	0	0	8	531	16	1
 cy/pobl/rhodri-mawr	7994	56	1	0	7	173	87	1
@@ -3099,6 +3104,7 @@ cy/pobl/ron-davies	4229	26	0	0	1	272	19	1
 cy/pobl/ross-lovegrove	3807	20	0	0	1	235	16	1
 cy/pobl/rowan-williams	3632	23	0	0	1	275	16	1
 cy/pobl/rowland-jones	5819	24	1	0	7	310	20	1
+cy/pobl/rowland-laugharne	4259	31	0	0	6	177	22	1
 cy/pobl/rowland-laugharne	4260	31	0	0	6	177	22	1
 cy/pobl/roy-jenkins	2868	23	0	0	1	112	16	1
 cy/pobl/ruth-jones	4576	21	1	0	1	276	17	1
@@ -3948,7 +3954,7 @@ cy/trefi/meifod	6851	29	0	0	4	310	16	1
 cy/trefi/menai-bridge	3251	28	0	0	4	132	16	1
 cy/trefi/merthyr-tydfil	8161	51	0	0	4	321	31	1
 cy/trefi/milford-haven	6558	35	0	0	4	323	17	1
-cy/trefi/moelfre	3755	25	0	0	4	156	15	1
+cy/trefi/moelfre	3810	25	0	0	4	165	15	1
 cy/trefi/mold	4186	28	0	0	4	159	20	1
 cy/trefi/monmouth	3365	30	0	0	4	166	16	1
 cy/trefi/montgomery	6538	44	0	0	4	288	17	1
@@ -5997,6 +6003,7 @@ en/people/deiniol-the-younger	4156	17	1	0	1	219	8	1
 en/people/dennis-coslett	5865	26	1	0	7	292	17	1
 en/people/derfel	5849	32	1	0	1	170	17	1
 en/people/desmond-llewelyn	6073	35	0	0	1	333	18	1
+en/people/dewi-sant	9632	64	1	0	13	102	134	1
 en/people/dewi-sant	9655	64	1	0	13	102	135	1
 en/people/dewi-wyn-o-eifion	8022	23	0	0	3	280	16	1
 en/people/dic-aberdaron	3899	23	0	0	3	141	16	1
@@ -6157,6 +6164,7 @@ en/people/gwerthefyr-fendigaid	3495	22	1	0	4	120	14	1
 en/people/gwilym-davies	5483	27	3	0	7	243	16	1
 en/people/gwilym-hiraethog	5642	28	0	0	4	219	15	1
 en/people/gwladus-ddu	6645	32	4	0	10	253	21	1
+en/people/gwladys	5754	32	0	0	3	139	89	1
 en/people/gwladys	5759	32	0	0	3	139	90	1
 en/people/gwrddelw	3766	14	1	0	1	149	13	1
 en/people/gwrfoddw-hen	7569	34	2	0	10	172	74	1
@@ -6354,6 +6362,8 @@ en/people/llygadrudd-emys	8140	37	0	0	8	240	74	1
 en/people/llyr-merini	3860	17	3	0	1	204	7	1
 en/people/llywarch-hen	5965	34	0	0	4	149	61	1
 en/people/llywel	3805	18	1	0	1	163	15	1
+en/people/llywelyn-ap-gruffudd	16778	68	3	0	8	537	143	1
+en/people/llywelyn-ap-gruffudd-fychan	10589	31	0	0	5	523	18	1
 en/people/llywelyn-ap-gruffudd	16854	68	3	0	8	537	147	1
 en/people/llywelyn-ap-gruffudd-fychan	10589	31	0	0	5	523	18	1
 en/people/llywelyn-ap-seisyll	5252	32	0	0	3	129	55	1
@@ -6539,6 +6549,7 @@ en/people/raymond-williams	3242	21	0	0	1	146	16	1
 en/people/red-lady-of-paviland	6949	34	1	0	2	264	9	1
 en/people/rhain	3398	17	1	0	1	135	11	1
 en/people/rhiainfellt	4328	26	0	0	7	116	44	1
+en/people/rhiannon	4574	37	0	0	5	84	73	1
 en/people/rhiannon	4566	37	0	0	5	84	73	1
 en/people/rhodri-ab-owain-gwynedd	10631	24	0	0	8	531	16	1
 en/people/rhodri-mawr	8526	56	1	0	7	173	87	1
@@ -7071,7 +7082,7 @@ en/places/llangibby-castle	6771	28	0	0	10	357	10	1
 en/places/llangollen	8197	35	1	0	7	438	13	1
 en/places/llangorse-crannog	8316	40	0	0	7	396	14	1
 en/places/llangynwyd-castle	6737	31	0	0	10	302	9	1
-en/places/llanilltud	7276	56	0	0	7	269	37	1
+en/places/llanilltud	7204	56	0	0	7	266	37	1
 en/places/llanllugan-llanllyr	6387	33	1	0	10	375	9	1
 en/places/llanmelin	7282	40	0	0	7	307	13	1
 en/places/llanrhaeadr	7958	32	0	0	4	398	19	1
@@ -7085,7 +7096,7 @@ en/places/llanystumdwy	5440	31	0	0	7	267	10	1
 en/places/llawhaden-castle	5397	34	0	0	10	283	10	1
 en/places/llech-y-drybedd-nevern	8548	36	0	0	6	387	9	1
 en/places/llechwedd	4157	29	0	0	6	217	10	1
-en/places/lligwy-burial-chamber	4231	22	0	0	6	224	9	1
+en/places/lligwy-burial-chamber	4291	22	0	0	6	227	9	1
 en/places/llys-gwenllian	6555	29	0	0	10	355	9	1
 en/places/llys-nefyn	6003	32	0	0	10	234	9	1
 en/places/llys-y-fran	5631	32	0	0	7	418	8	1
@@ -7150,7 +7161,7 @@ en/places/painscastle-castle	5379	26	0	0	10	243	10	1
 en/places/pant-y-saer-and-the-tombs-of-benllech	7497	34	0	0	6	351	11	1
 en/places/pantycelyn	7327	40	1	0	4	418	12	1
 en/places/parclebreos	5528	39	0	0	6	216	9	1
-en/places/parys	4937	39	0	0	4	250	22	1
+en/places/parys	4821	38	0	0	4	238	22	1
 en/places/paviland	5413	33	0	0	6	266	21	1
 en/places/pen-dinas	5387	34	0	0	7	224	9	1
 en/places/pen-y-corddyn	6569	33	0	0	7	516	9	1
@@ -7163,7 +7174,7 @@ en/places/pengwern	5829	30	2	0	7	300	8	1
 en/places/penhow-castle	4744	26	0	0	10	259	9	1
 en/places/penmon	4986	28	0	0	7	258	8	1
 en/places/penmynydd	9647	47	0	0	4	474	13	1
-en/places/pennal	6148	42	0	0	9	275	10	1
+en/places/pennal	5651	40	0	0	9	246	10	1
 en/places/pennantmelangell	4965	30	0	0	7	241	10	1
 en/places/pennard-castle	9020	36	0	0	10	430	12	1
 en/places/penrhosfeilw-standing-stones	4522	25	0	0	7	251	9	1
@@ -7173,7 +7184,7 @@ en/places/penrice-castle	6882	34	0	0	10	338	10	1
 en/places/pentreifan	7561	48	0	0	6	287	28	1
 en/places/penyberth	7517	30	0	0	7	449	11	1
 en/places/penycloddiau	6420	32	0	0	7	473	10	1
-en/places/penygwryd	3372	25	0	0	5	196	9	1
+en/places/penygwryd	3233	23	0	0	5	181	9	1
 en/places/picton-castle	5997	32	1	0	9	259	8	1
 en/places/pilleth	6966	43	1	0	9	383	10	1
 en/places/plas-baglan	9517	30	0	0	10	463	9	1
@@ -7187,7 +7198,7 @@ en/places/portskewett	6496	30	2	0	7	324	8	1
 en/places/powis	7346	36	0	0	10	438	10	1
 en/places/presaddfed-chambered-tomb	5331	22	0	0	6	254	10	1
 en/places/prestatyn-castle	4835	22	0	0	10	263	9	1
-en/places/rhaglan	11062	46	2	0	4	567	26	1
+en/places/rhaglan	11028	45	2	0	4	567	26	1
 en/places/rhayader-castle	4393	23	0	0	10	251	10	1
 en/places/rhondda-heritage-park	8401	25	0	0	6	465	12	1
 en/places/rhuddlan	16735	46	0	0	9	751	25	1
@@ -7227,13 +7238,13 @@ en/places/strataflorida	8783	56	0	0	10	323	33	1
 en/places/sudbrook	6118	33	0	0	7	309	9	1
 en/places/swansea-castle	5843	29	0	0	10	335	9	1
 en/places/swansea-museum	5478	28	0	0	6	408	8	1
-en/places/swansea-rc-cathedral	5332	29	0	0	6	322	8	1
+en/places/swansea-rc-cathedral	5219	29	0	0	6	319	8	1
 en/places/swansea-training-college	6342	26	0	0	6	395	9	1
 en/places/swansea-university	6327	24	0	0	7	374	9	1
 en/places/sycharth	8868	36	7	0	9	487	20	1
 en/places/taf-fawr	6188	32	0	0	7	364	8	1
 en/places/taf-fechan	5436	32	0	0	7	345	8	1
-en/places/talacharn	4688	31	0	0	7	222	11	1
+en/places/talacharn	4640	30	0	0	7	219	11	1
 en/places/talgarth	6794	28	0	0	7	369	9	1
 en/places/talley	7848	40	0	0	10	576	9	1
 en/places/talybont-reservoir	5071	32	0	0	7	280	8	1
@@ -7245,16 +7256,16 @@ en/places/tombs-and-stones-of-four-crosses	7890	33	0	0	6	407	10	1
 en/places/tombs-and-stones-of-west-llyn	7756	32	0	0	6	454	12	1
 en/places/tombs-of-dyffryn-ardudwy-and-llanfair	8502	33	0	0	6	415	9	1
 en/places/tombs-of-eifionydd	8590	33	0	0	6	464	12	1
-en/places/tomenymur	6875	33	0	0	5	350	9	1
+en/places/tomenymur	6862	33	0	0	5	351	9	1
 en/places/tonypandy	7296	35	0	0	6	420	17	1
 en/places/trawsfynydd	6926	38	0	0	7	481	8	1
 en/places/tredegar-house	5721	27	0	0	4	241	11	1
 en/places/trefeca	7313	32	1	0	4	451	11	1
 en/places/trefeca-college	5871	27	1	0	4	328	8	1
-en/places/trefflemin	3448	32	0	0	4	189	10	1
+en/places/trefflemin	3325	30	0	0	4	182	10	1
 en/places/treffynnon	5476	31	0	0	7	261	19	1
 en/places/trefignath-chambered-tomb	4637	26	0	0	7	213	9	1
-en/places/trerceiri	5506	46	1	0	7	240	23	1
+en/places/trerceiri	5907	46	1	0	7	250	23	1
 en/places/tretower	7263	37	0	0	9	399	12	1
 en/places/trinity-college-carmarthen	5573	25	0	0	6	290	9	1
 en/places/tudor-merchants-house-tenby	6093	30	0	0	4	307	11	1
@@ -7991,7 +8002,7 @@ en/towns/meifod	7813	29	0	0	4	318	16	1
 en/towns/menai-bridge	3484	28	0	0	4	132	16	1
 en/towns/merthyr-tydfil	8555	51	0	0	4	321	31	1
 en/towns/milford-haven	6939	35	0	0	4	323	17	1
-en/towns/moelfre	3930	25	0	0	4	156	15	1
+en/towns/moelfre	3979	25	0	0	4	165	15	1
 en/towns/mold	4326	28	0	0	4	159	20	1
 en/towns/monmouth	3498	30	0	0	4	166	16	1
 en/towns/montgomery	7223	44	0	0	4	288	17	1

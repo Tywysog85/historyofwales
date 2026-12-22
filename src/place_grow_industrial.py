@@ -35,14 +35,14 @@ CITES["pg-merthyrtown-wiki"] = wp("Merthyr Tydfil", "Merthyr_Tydfil",
     "Merthyr Tudful; cyrhaeddodd y boblogaeth 51,949 yn 1861; yng nghyfrifiad 1891 roedd 68.4 y cant o’r 110,569 o drigolion yn siarad Cymraeg fel arfer; agorodd cwmni Hoover ei ffatri peiriannau golchi ym Mhentre-bach yn Hydref 1948, gan gyflogi 350 o bobl ar y dechrau a bron 5,000 erbyn canol y 1970au; mae traphont Cefn Coed, y drydedd fwyaf yng Nghymru, yn adeilad rhestredig Gradd II ar Lwybr Taf, sy’n cysylltu Caerdydd ag Aberhonddu; mae Clwb Pêl-droed Tref Merthyr, ‘y Merthyron’, yn chwarae ar Barc Penydarren; ymhlith ei phobl nodedig mae’r paffwyr Johnny Owen (1956–1980) a Howard Winstone, a’r dylunydd Laura Ashley, a aned ym Merthyr.")
 
 GROW["merthyr"] = dict(en=[
-    "## A Welsh-speaking town",
+    "## The largest town in Wales",
     "In 1801 Merthyr, with some 7,000 people, was the largest town in Wales, and it stayed the largest until about 1860, though it lacked even piped water and toilets.[[cite:te-rhyd-museum,g09-mw-rhydycar]]",
     "## After the iron",
     "On 12 October 1948 Hoover opened its washing machine factory at Pentrebach, a great step towards new kinds of work in the valley after the long unemployment that followed the fall of the iron industry.[[cite:g72-pcw-hoover]]",
     "## Viaducts, boxers and the Martyrs",
     "The Cefn Coed viaduct, fifteen arches on a curve, 235 metres long and built in 1866, now carries the Taff Trail. Among the people of Merthyr are the boxers Howard Winstone and Johnny Owen, and the designer Laura Ashley was born in Dowlais.[[cite:g72-coflein-cefnviaduct,g72-cadw-cefnviaduct,g15-bbc-winstone,g72-dwb-johnnyowen,g56-dwb-lashley]]",
 ], cy=[
-    "## Tref Gymraeg ei hiaith",
+    "## Tref fwyaf Cymru",
     "Yn 1801 Merthyr, gyda rhyw 7,000 o bobl, oedd y dref fwyaf yng Nghymru, ac arhosodd felly hyd tua 1860, er nad oedd ganddi hyd yn oed ddŵr pibell na thoiledau.[[cite:te-rhyd-museum,g09-mw-rhydycar]]",
     "## Wedi’r haearn",
     "Ar 12 Hydref 1948 agorodd Hoover ei ffatri peiriannau golchi ym Mhentre-bach, cam mawr tuag at waith o fathau newydd yn y cwm wedi’r diweithdra hir a ddilynodd gwymp y diwydiant haearn.[[cite:g72-pcw-hoover]]",

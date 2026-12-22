@@ -34,7 +34,7 @@ GROW["pilleth"] = dict(en=[
     "## A great Welsh victory",
     "The chroniclers could not agree on the slaughter: the Evesham writer counted about four hundred English dead, among them four knights, one of them Kynard de la Bere, while Adam of Usk spoke of eight thousand souls. Many of Mortimer’s own Welsh tenants turned their arms against their English companions, and Mortimer himself was taken.[[cite:bt-coflein-brynglas,bt-brynglas-usk,bt-wylie1-pilleth]]",
     "## Wales rises",
-    "The victory stirred great enthusiasm in Wales, and hundreds of Welshmen who had held back now joined Owain. The news was carried in all haste to England, and the sheriffs of twenty-one counties were ordered to meet the king at Lichfield. Before the year was out Mortimer had married Owain’s daughter Catrin and declared for Owain.[[cite:g19-bradley-pilleth,bt-wylie1-pilleth,k5-ogs-1402]]",
+    "The victory stirred great enthusiasm in Wales, and hundreds of Welshmen who had held back now joined Owain. The news was carried in all haste to England, and the sheriffs of twenty-one counties were ordered to meet the king at Lichfield.[[cite:g19-bradley-pilleth,bt-wylie1-pilleth,k5-ogs-1402]]",
     "## In plays and novels",
     "Shakespeare brought the news of Mortimer’s capture at Pilleth into Henry IV, Part 1, though he has it reach the king on the same day as Hotspur’s victory over the Scots at Homildon. John Cowper Powys, who had settled at Corwen, told the story of the rising again in his novel Owen Glendower of 1940.[[cite:g19-bradley-pilleth,g72-dwb-powys]]",
     "## Knighton and the dyke path",
@@ -45,7 +45,7 @@ GROW["pilleth"] = dict(en=[
     "## Buddugoliaeth fawr i’r Cymry",
     "Ni allai’r croniclwyr gytuno ar y lladdfa: cyfrifodd awdur Evesham tua phedwar cant o Saeson yn farw, yn eu plith bedwar marchog, ac un ohonynt Kynard de la Bere, tra soniodd Adda o Frynbuga am wyth mil o eneidiau. Trodd llawer o denantiaid Cymreig Mortimer ei hun eu harfau yn erbyn eu cymdeithion Seisnig, a daliwyd Mortimer ei hun.[[cite:bt-coflein-brynglas,bt-brynglas-usk,bt-wylie1-pilleth]]",
     "## Cymru’n codi",
-    "Cododd y fuddugoliaeth frwdfrydedd mawr yng Nghymru, ac ymunodd cannoedd o Gymry a fu’n dal yn ôl ag Owain. Cludwyd y newyddion ar frys i Loegr, a gorchmynnwyd siryfion un sir ar hugain i gyfarfod â’r brenin yn Lichfield. Cyn diwedd y flwyddyn roedd Mortimer wedi priodi Catrin, merch Owain, ac wedi datgan o blaid Owain.[[cite:g19-bradley-pilleth,bt-wylie1-pilleth,k5-ogs-1402]]",
+    "Cododd y fuddugoliaeth frwdfrydedd mawr yng Nghymru, ac ymunodd cannoedd o Gymry a fu’n dal yn ôl ag Owain. Cludwyd y newyddion ar frys i Loegr, a gorchmynnwyd siryfion un sir ar hugain i gyfarfod â’r brenin yn Lichfield.[[cite:g19-bradley-pilleth,bt-wylie1-pilleth,k5-ogs-1402]]",
     "## Mewn dramâu a nofelau",
     "Daeth Shakespeare â’r newyddion am ddal Mortimer ym Mhilalau i Henry IV, Rhan 1, er iddo wneud iddynt gyrraedd y brenin ar yr un diwrnod â buddugoliaeth Hotspur dros yr Albanwyr yn Homildon. Adroddodd John Cowper Powys, a ymgartrefodd yng Nghorwen, stori’r gwrthryfel eto yn ei nofel Owen Glendower yn 1940.[[cite:g19-bradley-pilleth,g72-dwb-powys]]",
     "## Tref-y-clawdd a llwybr y clawdd",
@@ -54,22 +54,18 @@ GROW["pilleth"] = dict(en=[
 
 GROW["pennal"] = dict(en=[
     "## What Owain asked",
-    "In the letter Owain offered to recognise Benedict XIII, the pope at Avignon, in return for the help of the King of France. He asked for a Welsh church free of Canterbury, with its archbishop at St Davids and clergy who could speak Welsh, and for two universities, one in the north and one in the south. Of the English he wrote that his nation had long been ‘oppressed by the fury of the barbarous Saxons’.[[cite:k5-ogs-pennal,g25-guardian-pennal,g25-canolfan-pennal]]",
+    "In the letter Owain offered to recognise Benedict XIII, the pope at Avignon, in return for the help of the King of France. Of the English he wrote that his nation had long been ‘oppressed by the fury of the barbarous Saxons’.[[cite:k5-ogs-pennal,g25-guardian-pennal,g25-canolfan-pennal]]",
     "## Bringing it home",
     "In 2009 the National Library of Wales made exact copies on aged parchment, sealed with casts from moulds of Owain’s own seal, for six Welsh institutions, among them the church at Pennal. As long ago as 1999 the Newport MP Paul Flynn tabled a Commons motion calling for the letter and seal to come back from France; in 2022 the singer Gwilym Bowen Rhys called for its return, and in 2023 First Minister Mark Drakeford was shown the letter on a visit to Paris.[[cite:k5-ogs-pennal,g25-golwg-pennal,g20-bbc-pennal-2000,g25-guardian-pennal]]",
     "## The fort at Cefn Caer",
     "The Roman fort at Cefn Caer, a little south-east of the village, was built of stone brought from a distance, plainly to guard the crossing of the Dyfi, and a paved way leads down to the river bank. It has yielded coins and, in 1866, the remains of a hypocaust, and a road ran south from it into Ceredigion.[[cite:g25-lloyd1-cefncaer]]",
-    "## The poet of Lleucu Llwyd",
-    "Llywelyn Goch ap Meurig Hen, who sang Lleucu’s elegy, came of the gentry family linked with Nannau in Meirionnydd, and his poems run from about 1350 into the 1380s. He was a close friend of Iolo Goch, who sang his elegy, and it seems the two of them led the way with the new cywydd in north Wales. His work was edited by Dafydd Johnston in 1998.[[cite:g72-gllg,g46-dwb-iolo]]",
 ], cy=[
     "## Yr hyn a ofynnodd Owain",
-    "Yn y llythyr cynigiodd Owain gydnabod Benedict XIII, y pab yn Avignon, yn gyfnewid am gymorth Brenin Ffrainc. Gofynnodd am eglwys Gymreig yn rhydd o Gaergaint, gyda’i harchesgob yn Nhyddewi a chlerigwyr a fedrai siarad Cymraeg, ac am ddwy brifysgol, un yn y gogledd ac un yn y de. Am y Saeson ysgrifennodd fod ei genedl ers tro wedi’i ‘gorthrymu gan gynddaredd y Sacsoniaid barbaraidd’.[[cite:k5-ogs-pennal,g25-guardian-pennal,g25-canolfan-pennal]]",
+    "Yn y llythyr cynigiodd Owain gydnabod Benedict XIII, y pab yn Avignon, yn gyfnewid am gymorth Brenin Ffrainc. Am y Saeson ysgrifennodd fod ei genedl ers tro wedi’i ‘gorthrymu gan gynddaredd y Sacsoniaid barbaraidd’.[[cite:k5-ogs-pennal,g25-guardian-pennal,g25-canolfan-pennal]]",
     "## Dod ag ef adref",
     "Yn 2009 gwnaeth Llyfrgell Genedlaethol Cymru gopïau union ar femrwn oedrannus, wedi’u selio â chastiau o fowldiau o sêl Owain ei hun, i chwe sefydliad yng Nghymru, yn eu plith yr eglwys ym Mhennal. Mor bell yn ôl â 1999 cyflwynodd Paul Flynn, AS Casnewydd, gynnig yn Nhŷ’r Cyffredin yn galw am i’r llythyr a’r sêl ddod yn ôl o Ffrainc; yn 2022 galwodd y canwr Gwilym Bowen Rhys am ei ddychwelyd, ac yn 2023 dangoswyd y llythyr i’r Prif Weinidog Mark Drakeford ar ymweliad â Pharis.[[cite:k5-ogs-pennal,g25-golwg-pennal,g20-bbc-pennal-2000,g25-guardian-pennal]]",
     "## Y gaer yng Nghefn Caer",
     "Codwyd y gaer Rufeinig yng Nghefn Caer, ychydig i’r de-ddwyrain o’r pentref, o gerrig a ddygwyd o bell, yn amlwg i warchod croesfan y Ddyfi, ac mae sarn yn arwain i lan yr afon. Cafwyd ynddi ddarnau arian ac, yn 1866, olion hypocost, a rhedai ffordd tua’r de ohoni i Geredigion.[[cite:g25-lloyd1-cefncaer]]",
-    "## Bardd Lleucu Llwyd",
-    "Hanai Llywelyn Goch ap Meurig Hen, a ganodd farwnad Lleucu, o’r teulu uchelwrol a gysylltir â Nannau ym Meirionnydd, ac mae ei gerddi’n rhedeg o tua 1350 i’r wythdegau. Roedd yn gyfaill agos i Iolo Goch, a ganodd ei farwnad, ac ymddengys mai’r ddau ohonynt a arloesodd y cywydd newydd yng ngogledd Cymru. Golygwyd ei waith gan Dafydd Johnston yn 1998.[[cite:g72-gllg,g46-dwb-iolo]]",
 ])
 
 

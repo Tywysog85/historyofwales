@@ -546,11 +546,6 @@ LONG["rhaglan"] = dict(
         "William Coxe came here in 1801 and found the ruins ‘highly beautiful and grand’, faced with smooth grey stone that still looked as if it had been polished.[[cite:rg-coxe-castle]] Raglan was listed at Grade I in 1953, and Cadw cares for it.[[cite:g80-cadw-raglan-lb]] Visitors cross the moat to the Great Tower, walk through William Herbert’s gatehouse into the Pitched Stone Court, see the great hall, the kitchens and the wine cellars, and look down on the old garden terraces.[[cite:g80-cadw-raglan-visit,lp-rhaglan-coflein]]",
         "The village below has its own story. In a cottage garden on Broom Lane stands Croes Lwyd, a medieval cross whose shaft and head came through the Reformation, a scheduled monument since 1962. Raglan’s first railway station opened in 1857 for visitors coming to see the castle; it closed in 1955, and its building was taken down and kept at St Fagans.[[cite:fin3-cadw-croeslwyd,g20-bbc-raglanstation]]",
         "-> town-raglan.html | The village of Raglan",
-        "## More on Raglan",
-        "-> person-william-ap-thomas.html | Sir William ap Thomas, the blue knight of Gwent",
-        "-> person-william-herbert.html | William Herbert, Earl of Pembroke",
-        "-> person-henry-somerset-worcester.html | Henry Somerset, Marquess of Worcester",
-        "-> battle-the-siege-of-raglan.html | The siege of Raglan, 1646",
         "-> place-tintern.html | Tintern Abbey, where William Herbert lies",
     ],
     cy=[
@@ -612,11 +607,6 @@ LONG["rhaglan"] = dict(
         "Daeth William Coxe yma yn 1801 a chael yr adfeilion yn hardd a mawreddog dros ben, wedi’u hwynebu â cherrig llwyd llyfn a edrychai o hyd fel petaent wedi’u caboli.[[cite:rg-coxe-castle]] Rhestrwyd Rhaglan yn Radd I yn 1953, a Cadw sy’n gofalu amdano.[[cite:g80-cadw-raglan-lb]] Mae ymwelwyr yn croesi’r ffos i’r Tŵr Mawr, yn cerdded drwy borthdy William Herbert i Gwrt y Cerrig Palmant, yn gweld y neuadd fawr, y ceginau a’r selerydd gwin, ac yn edrych i lawr ar hen derasau’r ardd.[[cite:g80-cadw-raglan-visit,lp-rhaglan-coflein]]",
         "Mae gan y pentref islaw ei hanes ei hun. Mewn gardd bwthyn ar Broom Lane saif Croes Lwyd, croes ganoloesol y daeth ei choes a’i phen drwy’r Diwygiad, yn heneb gofrestredig ers 1962. Agorodd gorsaf reilffordd gyntaf Rhaglan yn 1857 ar gyfer ymwelwyr a ddeuai i weld y castell; caeodd yn 1955, a datgymalwyd yr adeilad a’i gadw yn Sain Ffagan.[[cite:fin3-cadw-croeslwyd,g20-bbc-raglanstation]]",
         "-> town-raglan.html | Pentref Rhaglan",
-        "## Rhagor am Raglan",
-        "-> person-william-ap-thomas.html | Syr Wiliam ap Thomas, marchog glas Gwent",
-        "-> person-william-herbert.html | Wiliam Herbert, Iarll Penfro",
-        "-> person-henry-somerset-worcester.html | Henry Somerset, Ardalydd Caerwrangon",
-        "-> battle-the-siege-of-raglan.html | Gwarchae Rhaglan, 1646",
         "-> place-tintern.html | Abaty Tyndyrn, lle gorwedd William Herbert",
     ],
 )
