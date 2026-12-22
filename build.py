@@ -7206,8 +7206,17 @@ def _link_label(h):
     return None
 
 
+_CASTLE_CY = {   # dates the rule below would leave half in English (second check, 22 Dec 2026)
+    "late 12th–13th century": "diwedd y 12fed ganrif–y 13eg ganrif", "by 1246; gatehouse c. 1262": "erbyn 1246; porthdy tua 1262",
+    "12th century and later": "y 12fed ganrif ac wedyn", "before 1136; by 1199, completed 1203": "cyn 1136; erbyn 1199, cwblhawyd 1203",
+    "late 11th century; named 1161": "diwedd yr 11eg ganrif; enwyd 1161", "late 11th or early 12th century": "diwedd yr 11eg ganrif neu ddechrau’r 12fed ganrif",
+    "11th century": "yr 11eg ganrif", "late 1100s": "diwedd y 1100au", "rebuilt 1830s": "ailgodwyd yn y 1830au"}
+
+
 def castle_date_cy(s):
     """A castle date such as 'late 12th–13th century' or '1093; keep c. 1200' in Welsh."""
+    if s in _CASTLE_CY:
+        return _CASTLE_CY[s]
     def part(t):
         t = t.strip()
         t = re.sub(r"(\d+)(?:st|nd|rd|th)", lambda m: CY_ORD.get(int(m.group(1)), m.group(1)), t)

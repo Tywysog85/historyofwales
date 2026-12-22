@@ -75,7 +75,7 @@ def _when(c):
     import castles as CS
     own = CS.C.get(c["q"])
     d = own[3] if own else c.get("y")
-    return " · " + g["bi"](d, g["date_cy"](d)) if d else ""
+    return " · " + g["bi"](d, g["castle_date_cy"](d)) if d else ""
 
 
 def near_castles(r, within, places):
