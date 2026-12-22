@@ -954,7 +954,7 @@ ADD["person:ieuan-ap-sulien"] = dict(
         "The stone crosses have stood at Llanbadarn for a thousand years, and Ieuan’s own book has lasted almost as long. His copy of "
         "Saint Augustine’s On the Trinity, with his Latin poem on its fly-leaves, is now manuscript 199 at Corpus Christi College, "
         "Cambridge.[[cite:f26c-lloyd2-sulien]]",
-        "He wrote the poem between 1085 and 1091, while he was copying the book at his father’s request. J. E. Lloyd valued the "
+        "J. E. Lloyd valued the "
         "manuscript twice over: it shows the range of what was studied in Sulien’s school, and it is a fine example of the old Welsh "
         "hand just before Norman ways of writing changed it.[[cite:f26c-lloyd2-sulien]]",
         "In that same copy of Augustine, Ieuan wrote out all his verses, in Latin and in Cymraeg, in his own hand.[[cite:k3-gameson]]",
@@ -984,7 +984,7 @@ ADD["person:ieuan-ap-sulien"] = dict(
         "Mae’r croesau carreg wedi sefyll yn Llanbadarn ers mil o flynyddoedd, a pharhaodd llyfr Ieuan ei hun bron cyhyd. Mae ei gopi o "
         "Ar y Drindod gan Sant Awstin, a’i gerdd Ladin ar ei ddail rhydd, bellach yn llawysgrif 199 yng Ngholeg Corpus Christi, "
         "Caergrawnt.[[cite:f26c-lloyd2-sulien]]",
-        "Ysgrifennodd y gerdd rhwng 1085 a 1091, pan oedd yn copïo’r llyfr ar gais ei dad. Gwerthfawrogai J. E. Lloyd y llawysgrif "
+        "Gwerthfawrogai J. E. Lloyd y llawysgrif "
         "ddwywaith drosodd: dengys ehangder yr hyn a astudid yn ysgol Sulien, ac mae’n enghraifft wych o’r hen law Gymreig ychydig cyn "
         "i ddulliau ysgrifennu’r Normaniaid ei newid.[[cite:f26c-lloyd2-sulien]]",
         "Yn yr un copi o Awstin ysgrifennodd Ieuan ei holl benillion, yn Lladin ac yn Gymraeg, yn ei law ei hun.[[cite:k3-gameson]]",
