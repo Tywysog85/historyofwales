@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-22", "Burial Chambers and Standing Stones from Pendine to Llandovery", "Siambrau Claddu a Meini Hirion o Bentywyn i Lanymddyfri",
+     "More Monuments of Wales: the four chambered tombs of Morfa Bychan above the sea at Pendine, Bwrdd Arthur and Gwal y Filiast on Mynydd Llangyndeyrn, and the long barrow, stone circle, cairns and tall stones of the upper Tywi around Llandovery and Llangadog.",
+     "Rhagor o Henebion Cymru: pedwar beddrod siambr Morfa Bychan uwchben y môr ym Mhentywyn, Bwrdd Arthur a Gwal y Filiast ar Fynydd Llangyndeyrn, a’r crug hir, y cylch cerrig, y carneddau a’r meini tal yn nyffryn Tywi uchaf o gwmpas Llanymddyfri a Llangadog.",
+     "place-morfa-bychan-burial-chambers.html"),
     ("2026-12-21", "Hywel ap Goronwy, the Welsh Prince of Ystrad Tywi", "Hywel ap Goronwy, Tywysog Cymreig Ystrad Tywi",
      "Hywel ap Goronwy of the house of Buellt, who besieged Pembroke in 1096, ruled Ystrad Tywi, Kidwelly and Gower, raised the country and won it back in 1105, and whose praise poem is kept in the Black Book of Carmarthen.",
      "Hywel ap Goronwy o dŷ Buellt, a warchaeodd ar Benfro yn 1096, a reolodd Ystrad Tywi, Cydweli a Gŵyr, a gododd y wlad a’i hennill yn ôl yn 1105, ac y cedwir ei gerdd fawl yn Llyfr Du Caerfyrddin.",

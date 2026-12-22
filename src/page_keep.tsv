@@ -1477,6 +1477,8 @@ cy/lleoedd/mold	8235	36	0	0	7	451	21	1
 cy/lleoedd/mold-castle	6153	28	0	0	10	378	9	1
 cy/lleoedd/monmouth-castle	12029	29	1	0	10	713	9	1
 cy/lleoedd/montgomery-castle	10607	37	1	0	10	688	11	1
+cy/lleoedd/monuments-of-llandovery-and-llangadog	7111	31	0	0	6	442	10	1
+cy/lleoedd/morfa-bychan-burial-chambers	5952	30	0	0	6	265	10	1
 cy/lleoedd/morgraig-castle	4082	23	0	0	10	197	9	1
 cy/lleoedd/moridunum	4157	30	0	0	5	173	11	1
 cy/lleoedd/morlais-castle	5743	26	0	0	9	290	10	1
@@ -1581,6 +1583,7 @@ cy/lleoedd/stnons	4113	29	0	0	7	224	9	1
 cy/lleoedd/stones-of-cynwyl-elfed-and-llangeler	8010	33	0	0	6	416	10	1
 cy/lleoedd/stones-of-efailwen-and-the-taf	8291	35	0	0	6	451	10	1
 cy/lleoedd/stones-of-llansteffan-and-llangain	9889	38	0	0	6	597	12	1
+cy/lleoedd/stones-of-mynydd-llangyndeyrn	7067	29	0	0	6	378	10	1
 cy/lleoedd/strata-marcella	8279	36	0	0	10	463	9	1
 cy/lleoedd/strataflorida	8052	56	0	0	10	323	33	1
 cy/lleoedd/sudbrook	5980	33	0	0	7	309	9	1
@@ -2213,7 +2216,7 @@ cy/mabinogion/peredur	4948	26	1	0	6	132	12	1
 cy/mabinogion/pwyll	3686	29	1	0	8	33	12	1
 cy/mabinogion/rhonabwy	5417	25	1	0	6	205	11	1
 cy/mabinogion/taliesin	5541	25	1	0	7	148	13	1
-cy/oesoedd/ancient	7636	42	0	0	6	284	54	1
+cy/oesoedd/ancient	7720	42	0	0	6	284	57	1
 cy/oesoedd/britons	5609	66	0	0	7	19	104	1
 cy/oesoedd/glyndwr	16885	104	0	0	9	565	112	1
 cy/oesoedd/industrial	14716	218	0	0	6	132	257	1
@@ -3952,7 +3955,7 @@ en/3d/harlech	305	1	0	0	0	0	2	1
 en/3d/pentre-ifan	304	1	0	0	0	0	2	1
 en/3d/strata-florida	321	1	0	0	0	0	2	1
 en/3d/sycharth	370	1	0	0	0	0	2	1
-en/ages/ancient	7702	42	0	0	6	292	54	1
+en/ages/ancient	7794	42	0	0	6	292	57	1
 en/ages/britons	5939	66	0	0	7	19	104	1
 en/ages/glyndwr	18142	104	0	0	9	574	112	1
 en/ages/industrial	14943	218	0	0	6	132	257	1
@@ -6877,6 +6880,8 @@ en/places/mold	8465	36	0	0	7	451	21	1
 en/places/mold-castle	6395	28	0	0	10	378	9	1
 en/places/monmouth-castle	12941	29	1	0	10	713	9	1
 en/places/montgomery-castle	11419	37	1	0	10	688	11	1
+en/places/monuments-of-llandovery-and-llangadog	7149	31	0	0	6	442	10	1
+en/places/morfa-bychan-burial-chambers	6060	30	0	0	6	265	10	1
 en/places/morgraig-castle	4286	23	0	0	10	197	9	1
 en/places/moridunum	4391	30	0	0	5	173	11	1
 en/places/morlais-castle	5979	26	0	0	9	290	10	1
@@ -6981,6 +6986,7 @@ en/places/stnons	4328	29	0	0	7	224	9	1
 en/places/stones-of-cynwyl-elfed-and-llangeler	8083	33	0	0	6	416	10	1
 en/places/stones-of-efailwen-and-the-taf	8333	35	0	0	6	451	10	1
 en/places/stones-of-llansteffan-and-llangain	9752	38	0	0	6	597	12	1
+en/places/stones-of-mynydd-llangyndeyrn	7139	29	0	0	6	378	10	1
 en/places/strata-marcella	8808	36	0	0	10	463	9	1
 en/places/strataflorida	8783	56	0	0	10	323	33	1
 en/places/sudbrook	6118	33	0	0	7	309	9	1
