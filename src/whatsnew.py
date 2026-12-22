@@ -9,6 +9,14 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-22", "The Folly, Pontypool", "Ffoli Pont-y-pŵl",
+     "A new long read on the Hanburys’ tower on the ridge above Pontypool, pulled down in 1940 to hide the Glascoed munitions factory from German bombers, and rebuilt by the people of Pontypool, stone by sponsored stone, in 1994.",
+     "Erthygl hir newydd am dŵr yr Hanburys ar y grib uwchben Pont-y-pŵl, a dynnwyd i lawr yn 1940 i guddio ffatri arfau Glasgoed rhag awyrennau bomio’r Almaen, ac a ailgodwyd gan bobl Pont-y-pŵl, garreg noddedig wrth garreg, yn 1994.",
+     "story-pontypool-folly.html"),
+    ("2026-12-22", "Two more early saints: Gwyddlew and Illog", "Dau sant cynnar arall: Gwyddlew ac Illog",
+     "Two more early saints are now told on their family pages: Gwyddlew, son of Gwynllyw and a saint of his brother Cadog’s côr at Llancarfan, on the Gwynllyw page; and Illog of Hirnant, with his holy well and his feast on 8 August, on the Melangell page.",
+     "Mae dau sant cynnar arall bellach ar dudalennau eu teuluoedd: Gwyddlew, mab Gwynllyw a sant yng nghôr ei frawd Cadog yn Llancarfan, ar dudalen Gwynllyw; ac Illog Hirnant, gyda’i ffynnon sanctaidd a’i ŵyl ar 8 Awst, ar dudalen Melangell.",
+     "person-melangell.html"),
     ("2026-12-21", "Hywel ap Goronwy, the Welsh Prince of Ystrad Tywi", "Hywel ap Goronwy, Tywysog Cymreig Ystrad Tywi",
      "Hywel ap Goronwy of the house of Buellt, who besieged Pembroke in 1096, ruled Ystrad Tywi, Kidwelly and Gower, raised the country and won it back in 1105, and whose praise poem is kept in the Black Book of Carmarthen.",
      "Hywel ap Goronwy o dŷ Buellt, a warchaeodd ar Benfro yn 1096, a reolodd Ystrad Tywi, Cydweli a Gŵyr, a gododd y wlad a’i hennill yn ôl yn 1105, ac y cedwir ei gerdd fawl yn Llyfr Du Caerfyrddin.",
@@ -3843,6 +3851,7 @@ NEWS.sort(key=lambda n: n[0], reverse=True)
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "2026-12-22|person-melangell.html": ['people/melangell', 'people/gwynllyw'],
     '2026-12-21|person-iorwerth-drwyndwn.html': ['people/iorwerth-drwyndwn', 'people/rhodri-ab-owain-gwynedd', 'people/morgan-ab-owain', 'places/tudor-merchants-house-tenby', 'places/llanerchaeron'],
     "2026-12-21|text-padarn.html": ['texts/demensuris', 'texts/march', 'texts/padarn', 'texts/oil', 'texts/eiri', 'texts/crane', 'texts/bardic', 'texts/auguries', 'texts/braint', 'texts/mostyn', 'texts/branhorn', 'texts/peirian', 'texts/elaeth', 'texts/coronog', 'texts/bidiau', 'texts/amlyn', 'texts/troelus'],
     "place-plas-baglan.html": ['places/plas-baglan', 'places/prestatyn-castle', 'places/rudbaxton-rath'],
