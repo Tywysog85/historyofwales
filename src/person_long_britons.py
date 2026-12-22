@@ -941,7 +941,7 @@ LONG["blodeuwedd"] = dict(
         "Gwydion overtook her and did not kill her. He turned her into an owl, saying she would never again dare to show her face in the light of day, and that her name would always be Blodeuwedd, from blodau, flowers, and gwedd, face. The text ends her story: ‘“Blodeuwedd” means “owl” in the language of today.’[[cite:g01-parker-math]]",
         "> You will not lose your name: it will always be Blodeuwedd. | Gwydion, the Fourth Branch of the Mabinogi",
         "## Read afresh in every age",
-        "Her story has drawn modern writers too. Saunders Lewis made her the heroine of his play Blodeuwedd, completed in 1948.[[cite:pm-slew-dwb]] Alan Garner’s novel The Owl Service (1967) is shaped by the tragic tale, which three young people of the twentieth century seem to play out again; it won the Carnegie Medal and was televised in 1969 and 1970.[[cite:g01-sfe-garner]]",
+        "Her story has drawn modern writers too. Saunders Lewis made her the heroine of his play Blodeuwedd, completed in 1948.[[cite:pm-slew-dwb]] Alan Garner’s novel The Owl Service (1967) is shaped by her story, which three young people of the twentieth century seem to play out again; it won the Carnegie Medal and was televised in 1969 and 1970.[[cite:g01-sfe-garner]]",
     ],
     cy=[
         "Blodeuwedd yw ffigwr enwocaf Pedwaredd Gainc y Mabinogi. Wedi’i chreu o flodau gan Fath a Gwydion, a’i phriodi â gŵr na ddewisodd, dilynodd ei chalon ei hun a thalu amdano: ac mae ei stori wedi cyffwrdd ag awduron ym mhob cenhedlaeth ers hynny.[[cite:g01-parker-math]]",
@@ -960,7 +960,7 @@ LONG["blodeuwedd"] = dict(
         "Goddiweddodd Gwydion hi ac ni laddodd hi. Trodd hi’n dylluan, gan ddweud na feiddiai fyth eto ddangos ei hwyneb yng ngolau dydd, ac mai Blodeuwedd, o blodau a gwedd, fyddai ei henw am byth. Mae’r chwedl yn gorffen ei stori: Blodeuwedd yw tylluan yn yr iaith heddiw.[[cite:g01-parker-math]]",
         "> Ac ny chollych dy enw, namyn dy alw uyth yn Blodeuwed. | Gwydion, Pedwaredd Gainc y Mabinogi",
         "## Ei darllen o’r newydd ym mhob oes",
-        "Denodd ei stori awduron heddiw hefyd. Gwnaeth Saunders Lewis hi’n arwres ei ddrama Blodeuwedd, a gwblhawyd yn 1948.[[cite:pm-slew-dwb]] Mae nofel Alan Garner, The Owl Service (1967), wedi’i llunio gan y chwedl drasig, y mae tri pherson ifanc yn yr ugeinfed ganrif fel petaent yn ei hail-chwarae; enillodd Fedal Carnegie a’i dangos ar y teledu yn 1969 a 1970.[[cite:g01-sfe-garner]]",
+        "Denodd ei stori awduron heddiw hefyd. Gwnaeth Saunders Lewis hi’n arwres ei ddrama Blodeuwedd, a gwblhawyd yn 1948.[[cite:pm-slew-dwb]] Mae nofel Alan Garner, The Owl Service (1967), wedi’i llunio gan ei stori hi, y mae tri pherson ifanc yn yr ugeinfed ganrif fel petaent yn ei hail-chwarae; enillodd Fedal Carnegie a’i dangos ar y teledu yn 1969 a 1970.[[cite:g01-sfe-garner]]",
     ],
     refs=FOUR + [SDAVIES_4B, GUIDE],
 )

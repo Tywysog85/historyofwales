@@ -99,9 +99,8 @@ ADD["person:billy-hughes"] = dict(
         "funeral at St Andrew’s Cathedral in Sydney.[[cite:f18b-portrait-hughes]] Australia did not let him go easily. "
         "After his death a chair was set out for him at the Commonwealth Bank, with his hat upon it, until 1974, and a "
         "plaque now marks the custom; in 1972 his face was put on an Australian postage stamp.[[cite:f18b-nation-hughes]]",
-        "He had sat in the federal parliament from 1901 until his death, longer than anyone else.[[cite:f18b-nation-hughes]] "
         "From his aunt’s house on Abbey Road to the longest service in the history of that parliament, he stayed the boy "
-        "from Llandudno who spoke the language of his parents.",
+        "from Llandudno who spoke the language of his parents.[[cite:f18b-nation-hughes]]",
     ],
     cy=[
         "## Modryb Mary a Bryn Rosa",
@@ -139,9 +138,8 @@ ADD["person:billy-hughes"] = dict(
         "gwladol yn Eglwys Gadeiriol Sant Andreas yn Sydney.[[cite:f18b-portrait-hughes]] Ni ollyngodd Awstralia ef yn "
         "hawdd. Wedi ei farw gosodwyd cadair iddo yn y Commonwealth Bank, a’i het arni, hyd 1974, ac mae plac bellach yn "
         "nodi’r arfer; yn 1972 rhoddwyd ei wyneb ar stamp post yn Awstralia.[[cite:f18b-nation-hughes]]",
-        "Roedd wedi eistedd yn y senedd ffederal o 1901 hyd ei farw, yn hwy na neb arall.[[cite:f18b-nation-hughes]] O "
-        "dŷ ei fodryb ar Abbey Road i’r gwasanaeth hwyaf yn hanes y senedd honno, arhosodd yn fachgen o Landudno a "
-        "siaradai iaith ei rieni.",
+        "O dŷ ei fodryb ar Abbey Road i’r gwasanaeth hwyaf yn hanes y senedd honno, arhosodd yn fachgen o Landudno a "
+        "siaradai iaith ei rieni.[[cite:f18b-nation-hughes]]",
     ],
 )
 

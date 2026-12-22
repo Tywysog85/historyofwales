@@ -108,6 +108,10 @@ import people2zj as _ZJ
 ALL = ALL + _ZJ.PEOPLE  # Iorwerth Drwyndwn, Rhodri ab Owain Gwynedd, Morgan ab Owain, 21 December 2026 (src/people2zj.py)
 import people2zk as _ZK
 ALL = ALL + _ZK.PEOPLE  # Hywel ap Goronwy, 21 December 2026 (src/people2zk.py)
+import people2am1a as _AM1A
+ALL = ALL + _AM1A.PEOPLE  # Amlawdd Wledig and Gwrfoddw Hen, 22 December 2026 (src/people2am1a.py)
+import people2am1b as _AM1B
+ALL = ALL + _AM1B.PEOPLE  # Llygadrudd Emys and Gwyar, 22 December 2026 (src/people2am1b.py)
 import people2z as _Z
 ALL = ALL + _Z.PEOPLE  # Thomas Stephens, Ieuan Gwyllt, Talhaiarn, Allen Raine, Abraham Matthews, David Jones, Dictionary research of 7 December 2026 (src/people2z.py)
 import people2t as _T

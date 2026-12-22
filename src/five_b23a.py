@@ -913,7 +913,7 @@ ADD["person:bryn-terfel"] = dict(
     en=[
         "## The Voice on Record",
         "From the green hollow of Pant Glas and the fields of the Faenol, Bryn’s voice went out to the world on record as "
-        "well as on the stage. He signed with Deutsche Grammophon in 1993, and his first recording for it was the title "
+        "well as on the stage. His first recording for Deutsche Grammophon was the title "
         "role in Mozart’s Le nozze di Figaro under John Eliot Gardiner. His first solo album for the label, of Schubert "
         "songs with the pianist Malcolm Martineau, followed in 1994, and his second, The Vagabond, was of English song.[[cite:f23a-dg-terfel]]",
         "Then came Opera Arias; Something Wonderful, a collection of hit songs by Rodgers and Hammerstein; and If Ever I "
@@ -942,8 +942,8 @@ ADD["person:bryn-terfel"] = dict(
     ],
     cy=[
         "## Y llais ar record",
-        "O bant gwyrdd Pant Glas a chaeau’r Faenol aeth llais Bryn allan i’r byd ar record yn ogystal ag ar lwyfan. Arwyddodd "
-        "gyda Deutsche Grammophon yn 1993, a’i recordiad cyntaf iddynt oedd prif ran Le nozze di Figaro gan Mozart dan John "
+        "O bant gwyrdd Pant Glas a chaeau’r Faenol aeth llais Bryn allan i’r byd ar record yn ogystal ag ar lwyfan. Ei "
+        "recordiad cyntaf i Deutsche Grammophon oedd prif ran Le nozze di Figaro gan Mozart dan John "
         "Eliot Gardiner. Dilynodd ei albwm unigol cyntaf i’r cwmni, o ganeuon Schubert gyda’r pianydd Malcolm Martineau, yn "
         "1994, ac roedd ei ail, The Vagabond, yn ganeuon Saesneg.[[cite:f23a-dg-terfel]]",
         "Yna daeth Opera Arias; Something Wonderful, casgliad o ganeuon poblogaidd Rodgers a Hammerstein; ac If Ever I Would "

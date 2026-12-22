@@ -1713,15 +1713,15 @@ ADD["person:augustus-john"] = dict(
         "His own early work shows what the two had learned together. Its first period is marked by exceptional drawings, "
         "many of them of the people closest to him, by portraits in oils that learned from the Old Masters, and by an "
         "experimental series of etchings.[[cite:f10b-dwb-ajohn]]",
-        "## On the Road Through Wales",
-        "Those years of learning were followed by years of travel. Soon after his marriage in 1901 he was appointed to "
-        "teach art at the University of Liverpool. There he met John Sampson, the University Librarian, who taught him "
-        "Romany.[[cite:f10b-dwb-ajohn]] The language opened a new world to him. With his family he went on to spend long "
-        "spells travelling through Wales and England in gypsy caravans, and the open road and the people he met along it "
-        "inspired much of his work before the First World War.[[cite:f10b-dwb-ajohn]]",
-        "During that war he was for a short time a war artist in France for the Canadian government, and in 1942 he was "
-        "given the Order of Merit for his services to art. His personal papers are kept today in the National Library of "
-        "Wales at Aberystwyth.[[cite:f10b-dwb-ajohn]]",
+        "## Marriage and Fryern Court",
+        "In 1901 Augustus John married Ida Nettleship, and soon after the wedding he was appointed to teach art at the "
+        "University of Liverpool.[[cite:f10b-dwb-ajohn]] After the years of travel and the family’s time at Alderney Manor, "
+        "he settled in 1927 at Fryern Court in Hampshire. It remained his home and studio for the rest of his life, more "
+        "than thirty years.[[cite:f10b-dwb-ajohn]]",
+        "## A Roll of Sitters",
+        "The people who sat for him make a roll of his age. Besides the statesmen and writers already named, he painted the "
+        "Irish novelist James Joyce and the Prime Minister Ramsay MacDonald. Portraits like these made him, by the 1920s, "
+        "the leading society portrait painter in Britain and one of the most famous British artists of the day.[[cite:g51-bbcarts-augustus]]",
         "## Two Portraits of Dylan Thomas",
         "Of all the people he painted, none is better loved in Wales than Dylan Thomas. The two Welshmen met at the "
         "Fitzroy Tavern in London in the middle of the 1930s, and John introduced Thomas to Caitlin Macnamara, who married "
@@ -1757,15 +1757,16 @@ ADD["person:augustus-john"] = dict(
         "Mae ei waith cynnar ei hun yn dangos yr hyn a ddysgodd y ddau gyda’i gilydd. Nodweddir ei gyfnod cyntaf gan "
         "ddarluniau eithriadol, llawer ohonynt o’r bobl agosaf ato, gan bortreadau olew a ddysgodd gan yr Hen Feistri, a "
         "chan gyfres arbrofol o ysgythriadau.[[cite:f10b-dwb-ajohn]]",
-        "## Ar y ffordd drwy Gymru",
-        "Dilynwyd y blynyddoedd dysgu hynny gan flynyddoedd o deithio. Yn fuan wedi ei briodas yn 1901 penodwyd ef i ddysgu "
-        "celf ym Mhrifysgol Lerpwl. Yno cyfarfu â John Sampson, Llyfrgellydd y Brifysgol, a ddysgodd Romani "
-        "iddo.[[cite:f10b-dwb-ajohn]] Agorodd yr iaith fyd newydd iddo. Gyda’i deulu treuliodd gyfnodau hir wedyn yn teithio "
-        "drwy Gymru a Lloegr mewn carafannau sipsiwn, ac ysbrydolodd y ffordd agored a’r bobl a gyfarfu ar ei hyd lawer o’i "
-        "waith cyn y Rhyfel Byd Cyntaf.[[cite:f10b-dwb-ajohn]]",
-        "Yn ystod y rhyfel hwnnw bu am gyfnod byr yn arlunydd rhyfel yn Ffrainc i lywodraeth Canada, ac yn 1942 rhoddwyd "
-        "iddo’r Urdd Teilyngdod am ei wasanaeth i gelfyddyd. Cedwir ei bapurau personol heddiw yn Llyfrgell Genedlaethol "
-        "Cymru yn Aberystwyth.[[cite:f10b-dwb-ajohn]]",
+        "## Priodas a Fryern Court",
+        "Yn 1901 priododd Augustus John ag Ida Nettleship, ac yn fuan wedi’r briodas penodwyd ef i ddysgu celf ym "
+        "Mhrifysgol Lerpwl.[[cite:f10b-dwb-ajohn]] Wedi’r blynyddoedd o deithio a chyfnod y teulu yn Alderney Manor, "
+        "ymgartrefodd yn 1927 yn Fryern Court yn Hampshire. Yno y bu ei gartref a’i stiwdio am weddill ei oes, dros "
+        "ddeng mlynedd ar hugain.[[cite:f10b-dwb-ajohn]]",
+        "## Rhestr o eisteddwyr",
+        "Mae’r bobl a eisteddodd iddo yn rhestr o’i oes. Heblaw’r gwladweinwyr a’r llenorion a enwyd eisoes, peintiodd y "
+        "nofelydd Gwyddelig James Joyce a’r Prif Weinidog Ramsay MacDonald. Portreadau fel y rhain a’i gwnaeth, erbyn y "
+        "1920au, yn brif beintiwr portreadau’r gymdeithas ffasiynol ym Mhrydain ac yn un o artistiaid Prydeinig enwocaf ei "
+        "ddydd.[[cite:g51-bbcarts-augustus]]",
         "## Dau bortread o Dylan Thomas",
         "O’r holl bobl a beintiodd, nid oes neb yn annwylach yng Nghymru na Dylan Thomas. Cyfarfu’r ddau Gymro yn y Fitzroy "
         "Tavern yn Llundain yng nghanol y 1930au, a chyflwynodd John Thomas i Caitlin Macnamara, a’i priododd yn "

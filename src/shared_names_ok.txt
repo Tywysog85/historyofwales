@@ -17,3 +17,5 @@ en/places/carn-ingli.html /en/places/newport-castle-pembrokeshire
 en/long-reads/cosmeston-lost-village.html /en/people/william-herbert-earl-of-pembroke
 en/people/index.html /en/people/steve-jones
 en/people/index.html /en/people/steve-jones-runner
+en/long-reads/vaughans-of-corsygedol.html /en/people/william-herbert
+en/places/cantref-penweddig.html /en/people/sulien
