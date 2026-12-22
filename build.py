@@ -509,7 +509,7 @@ LANG_TOGGLE = '''<script>(function(){var d=document.documentElement;function s(l
 s(d.classList.contains("cy")?"cy":"en");document.getElementById("lang-en").onclick=function(){s("en",1)};document.getElementById("lang-cy").onclick=function(){s("cy",1)}})()</script>'''
 LANG_JS = LANG_TOGGLE + '''
 <script>(function(){var d=document.documentElement;
-document.addEventListener("click",function(ev){var p=ev.target.closest("[data-print]");if(p){var one=p.dataset.print==="day"&&p.closest("section");if(one){one.classList.add("print-me");document.body.classList.add("print-one");addEventListener("afterprint",function(){one.classList.remove("print-me");document.body.classList.remove("print-one")},{once:true})}window.print();return}var b=ev.target.closest("[data-copy]");if(!b)return;var u=new URL(b.dataset.copy,location.href).href,o=b.innerHTML;var cy=d.classList.contains("cy"),no=function(){var x=b.parentNode.querySelector(".copy-fallback");if(!x){x=document.createElement("span");x.className="copy-fallback";x.style.cssText="display:block;margin-top:.4rem";b.parentNode.insertBefore(x,b.nextSibling)}x.innerHTML='<span role="status">'+(cy?"Copïwch y ddolen hon:":"Copy this link:")+'</span> <input type="text" readonly style="width:100%;max-width:36rem;font:inherit">';var i=x.querySelector("input");i.value=u;i.setAttribute("aria-label",cy?"Dolen i\u2019r dudalen hon":"Link to this page");i.focus();i.select()};try{if(!navigator.clipboard)return no();navigator.clipboard.writeText(u).then(function(){b.textContent=cy?"Wedi copïo":"Copied";setTimeout(function(){b.innerHTML=o},1600)},no)}catch(e){no()}});})();</script>'''
+document.addEventListener("click",function(ev){var p=ev.target.closest("[data-print]");if(p){var v=p.dataset.print,one=(v==="day"||v==="pupil"||v==="teacher")&&p.closest("section"),bc=v==="day"?["print-one"]:v==="pupil"?["print-sheets","print-pupil"]:v==="teacher"?["print-sheets","print-answers"]:[];if(one){one.classList.add("print-me");bc.forEach(function(c){document.body.classList.add(c)});addEventListener("afterprint",function(){one.classList.remove("print-me");bc.forEach(function(c){document.body.classList.remove(c)})},{once:true})}window.print();return}var b=ev.target.closest("[data-copy]");if(!b)return;var u=new URL(b.dataset.copy,location.href).href,o=b.innerHTML;var cy=d.classList.contains("cy"),no=function(){var x=b.parentNode.querySelector(".copy-fallback");if(!x){x=document.createElement("span");x.className="copy-fallback";x.style.cssText="display:block;margin-top:.4rem";b.parentNode.insertBefore(x,b.nextSibling)}x.innerHTML='<span role="status">'+(cy?"Copïwch y ddolen hon:":"Copy this link:")+'</span> <input type="text" readonly style="width:100%;max-width:36rem;font:inherit">';var i=x.querySelector("input");i.value=u;i.setAttribute("aria-label",cy?"Dolen i\u2019r dudalen hon":"Link to this page");i.focus();i.select()};try{if(!navigator.clipboard)return no();navigator.clipboard.writeText(u).then(function(){b.textContent=cy?"Wedi copïo":"Copied";setTimeout(function(){b.innerHTML=o},1600)},no)}catch(e){no()}});})();</script>'''
 
 PRINT_CSS = """
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap }
@@ -521,6 +521,9 @@ PRINT_CSS = """
   .nav, footer, .no-print, .pager, .era-hero svg.ill, .toast { display: none !important }
   section { padding-block: 12pt !important; break-inside: avoid-page }
   .sheet-print { break-before: page }
+  body.print-sheets section:not(.print-me), body.print-sheets .era-hero { display: none !important }
+  body.print-sheets .print-me .sheet-print:first-of-type { break-before: auto }
+  body.print-pupil details.answers-key { display: none !important }
   a { color: #111; text-decoration: none }
   /* screen effects off on paper: no glows or shadows, and the hero's pale words made dark (outside review, 19 Nov 2026) */
   *, *::before, *::after { text-shadow: none !important; box-shadow: none !important }
@@ -723,14 +726,15 @@ def _old_name(addr):
     return f"{pre}-{slug}.html"
 
 
-def news_pages(d, link):
-    """The pages a line of What’s new names: its own dated list, else the list for its link (src/whatsnew.py GROUPS)."""
-    return WN.GROUPS.get(f"{d}|{link}") or WN.batch_pages(f"{d}|{link}") or WN.GROUPS.get(link, [])
+def news_pages(d, link, te=""):
+    """The pages a line of What’s new names: its own list by date, link and title (two lines of one day can share a link,
+    review list 5, no. 69), else its dated list, else the list for its link (src/whatsnew.py GROUPS)."""
+    return (te and WN.GROUPS.get(f"{d}|{link}|{te}")) or WN.GROUPS.get(f"{d}|{link}") or WN.batch_pages(f"{d}|{link}") or WN.GROUPS.get(link, [])
 
 
-def news_titles(link, d=""):
+def news_titles(link, d="", te=""):
     """[(page name, (English title, Welsh title))] for every page a grouped line of What’s new names."""
-    names = [_old_name(a) for a in news_pages(d, link)]
+    names = [_old_name(a) for a in news_pages(d, link, te)]
     if not names:
         return []
     if not _NEWS_TITLES:
@@ -745,9 +749,9 @@ def news_titles(link, d=""):
     return [one(nm) for nm in names]
 
 
-def news_group(link, d=""):
+def news_group(link, d="", te=""):
     """Under a grouped line of What’s new, every page it names, each a link (site check, 24 Nov 2026)."""
-    items = news_titles(link, d)
+    items = news_titles(link, d, te)
     if not items:
         return ""
     k = len(items)
@@ -759,11 +763,11 @@ def news_item(n, big=False):
     d, te, tc, se, sc, link = n
     pic = card_pic(link)
     pic = f'<span class="n-pic" aria-hidden="true">{pic_img(pic)}</span>' if pic else ""
-    k = len(news_pages(d, link))
+    k = len(news_pages(d, link, te))
     # on the home page a grouped line says how many pages it brings and opens the list of them (outside navigation review, Ifan 28 Nov 2026)
     more = "" if big or k < 2 else f'<a class="n-more" href="{"whatsnew.html" if n in WN.NEWS[:WN_LATEST] else _wn_part(d)}#n-{link[:-5]}">{bi(f"See all {k} pages in this update", f"Gweld pob un o’r {k} tudalen yn y diweddariad hwn")} →</a>'
     return (f'<li class="news-item{" has-pic" if pic else ""}" data-date="{d}"{f" id={chr(34)}n-{link[:-5]}{chr(34)}" if big else ""}><a href="{link}">{pic}<span class="n-date">{bi(_news_date(d), _news_date(d, True))}</span>'
-            f'<span class="n-t">{bi(te, tc)}</span>' + (f'<span class="n-s">{bi(se, sc)}</span>' if big else "") + "</a>" + (news_group(link, d) if big else more) + "</li>")
+            f'<span class="n-t">{bi(te, tc)}</span>' + (f'<span class="n-s">{bi(se, sc)}</span>' if big else "") + "</a>" + (news_group(link, d, te) if big else more) + "</li>")
 
 
 def news_strip():
@@ -870,7 +874,7 @@ def feed_xml(otd, cy=False):
     for k, (d, te, tc, se, sc, link) in enumerate(WN.NEWS):
         nid, when = ids[k]
         body = f"<p>{xesc(sc if cy else se)}</p>"
-        group = news_titles(link, d)   # a grouped line lists every page it brings, not just its main link (outside recheck, 8 Dec 2026)
+        group = news_titles(link, d, te)   # a grouped line lists every page it brings, not just its main link (outside recheck, 8 Dec 2026)
         if group:
             body += "<ul>" + "".join(f'<li><a href="{xesc(BASE_URL + pre + nm)}">{xesc(t[1] if cy else t[0])}</a></li>' for nm, t in group) + "</ul>"
         entries.append((tc if cy else te, BASE_URL + pre + link, f"{BASE_URL}{pre}whatsnew.html#{nid}", when, body))
@@ -2355,8 +2359,11 @@ def teachers_page():
             + section(f'<div class="lessons">{blocks}</div>', "Lesson ideas", "Syniadau gwersi")
             + section(f'<p>{bi("For pupils’ own research, these Welsh archives are free and written or checked by specialists. The pages on this site link to them where they have a record.", "Ar gyfer ymchwil y disgyblion eu hunain, mae’r archifau Cymreig hyn am ddim ac wedi’u hysgrifennu neu eu gwirio gan arbenigwyr. Mae tudalennau’r wefan hon yn cysylltu â nhw lle mae ganddyn nhw gofnod.")}</p>{archives_list()}',
                       "Welsh archives to research in", "Archifau Cymreig i ymchwilio ynddynt")
-            + section(f'<p class="no-print"><button type="button" class="btn solid" data-print="1">{bi("Print the quiz sheets", "Argraffu’r taflenni cwis")}</button> '
-                      f'<span class="muted">{bi("Prints in whichever language is selected. Answers are hidden until opened.", "Yn argraffu yn yr iaith a ddewiswyd. Mae’r atebion yn gudd nes eu hagor.")}</span></p>{sheets}', "Printable quiz sheets", "Taflenni cwis i’w hargraffu")
+            # two prints of the quiz sheets only (review list 5, nos. 61 and 75): pupils' sheets with no answers, and the
+            # teacher's copy with every answer; the browser's own print of the page leaves the answers out too
+            + section(f'<p class="no-print"><button type="button" class="btn solid" data-print="pupil">{bi("Print the quiz sheets for pupils", "Argraffu’r taflenni cwis i ddisgyblion")}</button> '
+                      f'<button type="button" class="btn" data-print="teacher">{bi("Print with the answers, for the teacher", "Argraffu gyda’r atebion, i’r athro")}</button> '
+                      f'<span class="muted">{bi("Prints only the quiz sheets, one age to a page, in whichever language is selected. The pupils’ copy has no answers.", "Yn argraffu’r taflenni cwis yn unig, un oes i bob tudalen, yn yr iaith a ddewiswyd. Does dim atebion ar gopi’r disgyblion.")}</span></p>{sheets}', "Printable quiz sheets", "Taflenni cwis i’w hargraffu")
             + section("<p>" + AB.rbi(f"Spotted a mistake, or have a resource to share? Email {AB.mail_link()}.", f"Wedi gweld camgymeriad, neu am rannu adnodd? Anfonwch e-bost at {AB.mail_link()}.") + "</p>"))
     return page("teachers.html", "For teachers · History of Wales", "Lesson ideas and printable quiz sheets on the history of Wales, in English and Welsh.", main, era="industrial", og_type="website", active="teachers.html")
 
@@ -2795,7 +2802,9 @@ def bookshelf_page():
         t = f'<a href="{e(url)}" target="_blank" rel="noopener"><cite>{e(title)}</cite> ↗</a>' if url else f"<cite>{e(title)}</cite>"
         on = where.get((who, title), [])
         more = (f'<span class="ref-on">{bi("On this site:", "Ar y wefan hon:")} ' + ", ".join(f'<a href="{h}">{bi(en, cy)}</a>' for h, en, cy in on[:4])
-                + (f' {bi(f"and {len(on) - 4} more", f"a {len(on) - 4} arall")}' if len(on) > 4 else "") + "</span>") if on else ""
+                # the rest open from a small "Show N more" under the book, not left as plain words (review list 6, no. 97)
+                + (f' <details class="ref-more"><summary>{bi(f"Show {len(on) - 4} more", f"Dangos {len(on) - 4} arall")}</summary>'
+                   + ", ".join(f'<a href="{h}">{bi(en, cy)}</a>' for h, en, cy in on[4:]) + "</details>" if len(on) > 4 else "") + "</span>") if on else ""
         return f'<li id="{bid(it)}"><span class="ref-w">{e(who)}</span>, {t} {refd(det)}<span class="ref-n">{bi(nen, ncy)}</span>{shop}{more}</li>'
 
     def slug(x, n):
@@ -4236,7 +4245,7 @@ PLAY_DATA = dict(
     PL=[[p["id"], p["en"], p["cy"], p["lat"], p["lon"], p["era"]] for p in D.PLACES],
     TW=[list(t) for t in TW.TOWNS if t[0] not in ("Chester", "Shrewsbury", "Hereford")],
     MAPC=dict(minx=geo["minx"], maxy=geo["maxy"], k=geo["k"], sc=geo["sc"]),
-    HEROES={k: [v[0], v[1], v[2], v[3], PERSON[k][3], PERSON[k][4], PERSON[k][2]] for k, v in F.HEROES.items()},
+    HEROES={k: [v[0], v[1], v[2], v[3], PERSON[k][3], PERSON[k][4], PERSON[k][2], date_cy(PERSON[k][2])] for k, v in F.HEROES.items()},  # [7] the dates in Cymraeg (review list 6, no. 122)
     HQ=[[q[0], q[1], [list(a) for a in q[2]]] for q in F.HERO_QS],
     ERAN={x["id"]: [f'{x["en"]} ({x["spanEn"]})', f'{x["cy"]} ({x["spanCy"]})'] for x in D.ERAS},  # the age names for clues
 )
@@ -5446,7 +5455,7 @@ style += FT_CSS
 FT_JS = r"""<script>(function(){var bar=document.getElementById("ft-bar"),msg=document.getElementById("ft-msg"),cur=null;
 function cy(){return document.documentElement.classList.contains("cy")}
 function clear(){document.querySelectorAll(".ft-tree.tracing").forEach(function(t){t.classList.remove("tracing")});document.querySelectorAll(".ft-card.lit").forEach(function(c){c.classList.remove("lit","me")});bar.hidden=true;cur=null}
-function trace(c,quiet){clear();var t=c.closest(".ft-tree");if(!t)return;var li=c.parentElement,n=0,known=true,root=c;c.classList.add("me");
+function trace(c,quiet){clear();var t=c.closest(".ft-tree");if(!t)return;var li=c.parentElement,n=0,known=!c.classList.contains("gap")||+c.dataset.g>0,root=c;c.classList.add("me");
 while(li&&li.classList.contains("ft-n")){var k=li.firstElementChild;k.classList.add("lit");root=k;if(k!==c){var g=+k.dataset.g;if(!g)known=false;n+=g}li=li.parentElement.closest(".ft-n")}
 t.classList.add("tracing");cur=c;var w=cy(),nm=c.dataset[w?"cy":"en"],rn=root.dataset[w?"cy":"en"];
 msg.textContent=c===root?(w?nm+": sylfaenydd y llinach hon.":nm+": the founder of this line."):(known?(w?nm+": "+n+" cenhedlaeth ar ôl "+rn+".":nm+": "+n+(n===1?" generation":" generations")+" from "+rn+"."):(w?nm+", o linach "+rn+".":nm+", of the line of "+rn+"."));
@@ -5520,9 +5529,10 @@ def family_trees_page():
     note = bi("The trees follow the medieval Welsh royal genealogies, such as those in Harley MS 3859 and Jesus College MS 20, and the chronicles. For the early generations they are the only witness, and dates marked c. are estimates. Not every child is shown: the trees follow the lines that carried the crown and the marriages that joined the houses.",
               "Mae’r coed yn dilyn achau brenhinol Cymreig yr Oesoedd Canol, megis y rhai yn llawysgrif Harley 3859 a llawysgrif Coleg Iesu 20, a’r croniclau. I’r cenedlaethau cynnar hwy yw’r unig dyst, ac amcangyfrif yw’r dyddiadau a nodir ‘tua’. Ni ddangosir pob plentyn: mae’r coed yn dilyn y llinachau a ddygodd y goron a’r priodasau a unodd y tai.")
     main = (hero("kings", f'<a href="index.html">{SITE}</a> / <a href="kings.html">{bi("Kings and princes", "Brenhinoedd a thywysogion")}</a>', "crown",
-                 "c. 825–1603", "tua 825–1603", "Royal family trees of Wales", "Coed teulu brenhinol Cymru",
-                 "From Rhodri Mawr to Harri Tudur: how the royal houses of Gwynedd, Deheubarth and Powys ran on for six hundred years, married into one another, and came to the throne at Bosworth.",
-                 "O Rhodri Mawr i Harri Tudur: sut y parhaodd tai brenhinol Gwynedd, Deheubarth a Phowys am chwe chan mlynedd, priodi â’i gilydd, a dod i’r orsedd yn Bosworth.", art="castle")
+                 # the trees reach back to Coel Hen (fl. c. 400), so the dates and the first words say so (review list 6, no. 110)
+                 "c. AD 400–1603", "tua 400 OC–1603", "Royal family trees of Wales", "Coed teulu brenhinol Cymru",
+                 "From Coel Hen and the Men of the North, through Rhodri Mawr, to Harri Tudur: how the royal houses of Gwynedd, Deheubarth and Powys ran on for six hundred years, married into one another, and came to the throne at Bosworth.",
+                 "O Coel Hen a Gwŷr y Gogledd, drwy Rhodri Mawr, i Harri Tudur: sut y parhaodd tai brenhinol Gwynedd, Deheubarth a Phowys am chwe chan mlynedd, priodi â’i gilydd, a dod i’r orsedd yn Bosworth.", art="castle")
             + section(intro + how + f'<nav class="ft-jump" aria-label="Trees">{jump}</nav>', top=True)
             + trees
             + f'<section class="tight" id="marriages"><div class="wrap"><h2 class="sub-h">{bi("One family: the marriages that joined the houses", "Un teulu: y priodasau a unodd y tai")}</h2>'
@@ -5923,6 +5933,14 @@ def first_badge(slug):
     return f'<div class="first-row">{badge}<span class="first-src">[[cite:{src}]]</span></div>'
 
 
+# the field of each first that is not a person's, so the field chips keep them (review list 6, no. 91)
+OTHER_FIELD = {"The first steam railway journey": "science", "The first passenger railway": "enterprise",
+               "The greatest suspension bridge of its day": "science", "Steam on the narrow gauge": "science",
+               "The oldest record shop in the world": "music", "A champion for children": "politics",
+               "The first Fair Trade Nation": "politics", "Paying for plastic bags": "politics",
+               "A law for future generations": "politics", "Opt-out organ donation": "politics"}
+
+
 def first_card(slug=None, other=None):
     if slug:
         p = PERSON[slug]
@@ -5934,7 +5952,7 @@ def first_card(slug=None, other=None):
                 f'<span class="fy">{first_year(y)}</span><span class="who">{ava}<span><b>{bi(p[3], p[4])}</b><small>{bi(p[5], p[6])}</small></span></span>'
                 f'<span class="what">{bi(en, cy)}</span></a>')
     kind, y, ten, tcy, xen, xcy, link = other
-    return (f'<a class="first-card place" href="{link}" data-kind="{kind}"><span class="fy">{first_year(y)}</span>'
+    return (f'<a class="first-card place" href="{link}" data-kind="{kind}" data-field="{OTHER_FIELD.get(ten, "")}"><span class="fy">{first_year(y)}</span>'
             f'<span class="who"><span class="ava" aria-hidden="true">★</span><span><b>{bi(ten, tcy)}</b></span></span><span class="what">{bi(xen, xcy)}</span></a>')
 
 
@@ -5948,7 +5966,7 @@ def firsts_page():
     chips = ('<div class="chips firsts-filter no-print" role="group" aria-label="Filter firsts by field‖Hidlo’r pethau cyntaf yn ôl maes">'
              f'<button type="button" class="chip" data-v="all" aria-pressed="true">{bi("All", "Y cyfan")}</button>'
              + "".join(f'<button type="button" class="chip" data-v="{k}" aria-pressed="false">{bi(en, cy)}</button>' for k, en, cy in P2.FIELDS
-                       if any(P2.FIELD.get(s) == k for s in P2.FIRSTS)) + "</div>")
+                       if any(P2.FIELD.get(s) == k for s in P2.FIRSTS) or k in OTHER_FIELD.values()) + "</div>")
     lede = (f'<p class="lede">{bi("For a country of three million people, Wales has given the world a remarkable list of firsts: the equals sign and the symbol π, the fuel cell, the microphone, the first steam locomotive, mail order, packet switching that carries the internet, and the spare wheel. Here they all are, in order, with the people who made them.", "I wlad o dair miliwn o bobl, mae Cymru wedi rhoi rhestr ryfeddol o bethau cyntaf i’r byd: yr hafalnod a’r symbol π, y gell danwydd, y meicroffon, y locomotif stêm cyntaf, archebu drwy’r post, newid pecynnau sy’n cario’r rhyngrwyd, a’r olwyn sbâr. Dyma nhw i gyd, yn eu trefn, gyda’r bobl a’u gwnaeth.")}</p>'
             f'<p class="firsts-count"><span><b>{nw}</b> {bi("world firsts and records", "o bethau cyntaf a recordiau byd")}</span><span><b>{nh}</b> {bi("firsts for Wales, and Welsh firsts abroad", "o bethau cyntaf i Gymru, a Chymry cyntaf dramor")}</span></p>'
             f'<p><a class="go" href="story-firsts.html">{bi("Read the long read: Wales did it first", "Darllen yr erthygl: Cymru oedd y cyntaf")} →</a> &nbsp; <a class="go" href="people.html?field=first">{bi("See them among all the famous Welsh people", "Eu gweld ymhlith holl enwogion Cymru")} →</a></p>')
@@ -5964,7 +5982,11 @@ def firsts_page():
     ld = {"@context": "https://schema.org", "@type": "Article", "headline": "Welsh world firsts", "inLanguage": ["en", "cy"], "isPartOf": {"@type": "WebSite", "name": "History of Wales", "url": BASE_URL}}
     js = ("<script>(function(){var b=document.querySelector('.firsts-filter');if(!b)return;b.onclick=function(ev){var c=ev.target.closest('.chip');if(!c)return;var v=c.dataset.v;"
           "b.querySelectorAll('.chip').forEach(function(x){x.setAttribute('aria-pressed',x===c)});"
-          "document.querySelectorAll('.first-card').forEach(function(a){a.hidden=v!=='all'&&a.dataset.field!==v});};})();</script>")
+          "document.querySelectorAll('.first-card').forEach(function(a){a.hidden=v!=='all'&&a.dataset.field!==v});"
+          # each list says how many of its firsts are showing, and a list with none is hidden; All puts every total back (no. 125)
+          "var cy=document.documentElement.classList.contains('cy');document.querySelectorAll('.firsts').forEach(function(g){var all=g.querySelectorAll('.first-card').length,on=g.querySelectorAll('.first-card:not([hidden])').length,sec=g.closest('section'),m=g.previousElementSibling;"
+          "if(!m||!m.classList.contains('firsts-shown')){m=document.createElement('p');m.className='firsts-shown muted';m.setAttribute('role','status');g.parentNode.insertBefore(m,g)}"
+          "m.textContent=v==='all'?'':(cy?'Yn dangos '+on+' o '+all:'Showing '+on+' of '+all);m.hidden=v==='all';if(sec)sec.hidden=!on});};})();</script>")
     return page("firsts.html", "Welsh world firsts · History of Wales",
                 "Everything Wales and the Welsh did first: the equals sign, π, the fuel cell, the microphone, the first steam locomotive, mail order, packet switching, the spare wheel and more.",
                 main, era="industrial", ld=ld, og_type="website", active="firsts.html", track="firsts", extra=js)
@@ -6232,7 +6254,7 @@ def revival_chart():
     X = lambda y: l + (y - x0) / (x1 - x0) * (w - l - r)
     Y = lambda v: t + (1 - v / ymax) * (h - t - b)
     n = lambda v: f"{v:.1f}".rstrip("0").rstrip(".")
-    s = (f'<svg class="chart rv-chart" viewBox="0 0 {w} {h}" width="100%" role="img" aria-label="Welsh speakers by census, 1891 to 2021: from 54.4% to a low of 18.7% in 1991, up to 20.8% in 2001, 17.8% in 2021‖Siaradwyr Cymraeg yn ôl y cyfrifiad, 1891 i 2021">'
+    s = (f'<svg class="chart rv-chart" viewBox="0 0 {w} {h}" width="100%" role="img" aria-label="Welsh speakers by census, 1891 to 2021: from 54.4% to a low of 18.7% in 1991, up to 20.8% in 2001, 17.8% in 2021‖Siaradwyr Cymraeg yn ôl y cyfrifiad, 1891 i 2021: o 54.4% i’r isaf, 18.7% yn 1991, i fyny i 20.8% yn 2001, 17.8% yn 2021">'
          '<defs><linearGradient id="gAreaRv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2453d" stop-opacity=".35"/><stop offset="1" stop-color="#e2453d" stop-opacity="0"/></linearGradient></defs>')
     for v in (0, 20, 40, 60):
         s += f'<line class="grid" x1="{l}" x2="{w - r}" y1="{n(Y(v))}" y2="{n(Y(v))}"/><text x="{l - 6}" y="{n(Y(v) + 3.5)}" text-anchor="end">{v}%</text>'
@@ -6385,10 +6407,19 @@ def videos_page():
              f'{bi("or", "neu")} <a href="person-arthur.html">{bi("King Arthur", "y Brenin Arthur")}</a>.</p>'
              f'<p class="vid-jump">{jump}</p>'
              f'<p class="vid-search"><input type="search" class="vid-q" placeholder="Search the videos, for example Arthur or Gwynedd‖Chwilio’r fideos, er enghraifft Arthur neu Gwynedd" aria-label="Search the videos‖Chwilio’r fideos"></p>'
-             f'<p class="vid-none" hidden>{bi("No video matches those words.", "Does dim fideo yn cyfateb i’r geiriau hynny.")}</p>')
-    js = ('<script>(function(){var q=document.querySelector(".vid-q");if(!q)return;q.addEventListener("input",function(){var w=q.value.trim().toLowerCase(),n=0;'
-          'document.querySelectorAll("[data-t]").forEach(function(li){var ok=!w||li.getAttribute("data-t").indexOf(w)>-1;li.hidden=!ok;if(ok)n++});'
-          'document.querySelectorAll(".vid-more").forEach(function(d){d.open=!!w});document.querySelector(".vid-none").hidden=n>0})})()</script>')
+             f'<p class="vid-none" hidden>{bi("No video matches those words.", "Does dim fideo yn cyfateb i’r geiriau hynny.")}</p>'
+             f'<p class="vid-n muted" role="status" hidden></p>')
+    # accents and the circumflex do not matter ("Glyndwr" finds "Glyndŵr", review list 6, no. 101); a channel with no match,
+    # and its link at the top, hide while searching, with the count of videos found (no. 102); clearing the box puts all back
+    js = ('<script>(function(){var q=document.querySelector(".vid-q");if(!q)return;'
+          'var f=function(x){return String(x).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[’\x27]/g,"")};'
+          'document.querySelectorAll("[data-t]").forEach(function(li){li._t=f(li.getAttribute("data-t"))});'
+          'q.addEventListener("input",function(){var w=f(q.value.trim()),n=0;'
+          'document.querySelectorAll("[data-t]").forEach(function(li){var ok=!w||li._t.indexOf(w)>-1;li.hidden=!ok;if(ok)n++});'
+          'document.querySelectorAll(".vid-more").forEach(function(d){d.open=!!w});'
+          'document.querySelectorAll(".vid-ch").forEach(function(sec){var any=!w||!!sec.querySelector("[data-t]:not([hidden])");sec.hidden=!any;var a=document.querySelector(\'.vid-jump a[href="#\'+sec.id+\'"]\');if(a)a.hidden=!any});'
+          'var cy=document.documentElement.classList.contains("cy"),c=document.querySelector(".vid-n");c.hidden=!w||!n;c.textContent=w?(cy?n+" fideo yn cyfateb":n+(n===1?" video matches":" videos match")):"";'
+          'document.querySelector(".vid-none").hidden=n>0})})()</script>')
     main = (hero("today", f'<a href="index.html">{SITE}</a>', "book", "Watch", "Gwylio", "Videos on the history of Wales", "Fideos am hanes Cymru",
                  f"{total} videos from six YouTube channels: King Arthur, the old kings of Wales, the ancient Britons, the castles of Wales and its hidden places.",
                  f"{total} o fideos o chwe sianel YouTube: y Brenin Arthur, hen frenhinoedd Cymru, yr hen Frytaniaid, cestyll Cymru a’i lleoedd cudd.", art="book")

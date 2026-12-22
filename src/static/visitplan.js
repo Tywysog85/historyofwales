@@ -119,7 +119,7 @@
   function hrs(s) { return s.h ? s.h[WIN ? 1 : 0] : null; }
   /* shut today: a winter weekday closure (h[2], November to March) or one that holds all year (h[3]) (evening audit, 14 Dec 2026) */
   var TODAY = new Date().getDay();
-  function shutToday(s) { return !!(s.h && ((WIN2 && s.h[2] && s.h[2].indexOf(TODAY) >= 0) || (s.h[3] && s.h[3].indexOf(TODAY) >= 0))); }
+  function shutToday(s) { return !!(s.h && ((WIN2 && s.h[2] && s.h[2].indexOf(TODAY) >= 0) || (s.h[3] && s.h[3].indexOf(TODAY) >= 0) || (s.h[4] && s.h[4].length && s.h[4].indexOf(MON) < 0))); }   /* h[4]: the months it opens (no. 39) */
   function sim(route, start, t0, len) {
     var t = t0, prev = start, lunch = D.L[len][5], rows = [];
     route.forEach(function (j) {
@@ -169,6 +169,16 @@
     return "https://www.google.com/maps/dir/?api=1&origin=" + f(a) + "&destination=" + f(b) + "&travelmode=driving" + (w ? "&waypoints=" + w : "");
   }
   function mapLinks(start, route) {
+    /* eight or more stops: more legs, each with at most three stops on the way, so none is dropped (review list 4, no. 38) */
+    if (route.length > 7) {
+      var out = "", cur = start, from = null, i = 0, n = 0;
+      while (route.length - i > 3) {
+        var dst = S[route[i + 3]], dp = [dst.lat, dst.lon];
+        out += '<a class="btn solid" href="' + esc(leg(cur, dp, route.slice(i, i + 3))) + '" target="_blank" rel="noopener">' + (n ? esc(T("Next leg, from " + from.en, "Rhan nesaf y daith: " + from.cy)) : T("First leg in Google Maps", "Rhan gyntaf y daith yn Google Maps")) + ' ↗</a>';
+        cur = dp; from = dst; i += 4; n++;
+      }
+      return out + '<a class="btn solid" href="' + esc(leg(cur, start, route.slice(i))) + '" target="_blank" rel="noopener">' + esc(T("Last leg, from " + from.en, "Rhan olaf y daith: " + from.cy)) + ' ↗</a>';
+    }
     if (route.length <= 3) return '<a class="btn solid" href="' + esc(gmaps(start, route)) + '" target="_blank" rel="noopener">' + T("Open the route in Google Maps", "Agor y daith yn Google Maps") + ' ↗</a>';
     var k = Math.floor((route.length - 1) / 2), m = S[route[k]], mp = [m.lat, m.lon];
     return '<a class="btn solid" href="' + esc(leg(start, mp, route.slice(0, k))) + '" target="_blank" rel="noopener">' + T("First leg in Google Maps", "Rhan gyntaf y daith yn Google Maps") + ' ↗</a>' +
@@ -339,8 +349,11 @@
     form.querySelector("input[name=out]").checked = !!st.o;
     form.querySelector("select[name=t]").value = String(st.t);
   }
-  function toQuery() {
-    var a = ["from=" + encodeURIComponent(st.from)];
+  /* "My location" never goes into the address or a copied link (review list 4, no. 37): the address holds "@here" and the
+     place stays in this tab only (sessionStorage); a copied link starts from the nearest town instead */
+  function toQuery(share) {
+    var fr = /^@/.test(st.from) ? (share ? (st.near || "") : "@here") : st.from;
+    var a = ["from=" + encodeURIComponent(fr)];
     if (st.len !== "day") a.push("len=" + st.len);
     if (st.k.length && st.k.length < 6) a.push("k=" + st.k.join(","));
     if (st.f) a.push("f=1");
@@ -351,10 +364,12 @@
     if (st.nf) a.push("nf=1");
     return a.join("&");
   }
+  function shareUrl() { return location.origin + location.pathname + "?" + toQuery(true); }
   function fromQuery() {
     var q = new URLSearchParams(location.search);
     if (!q.get("from")) return false;
     st.from = q.get("from");
+    if (st.from === "@here") { try { st.from = sessionStorage.getItem("hc-vp-at") || ""; st.near = sessionStorage.getItem("hc-vp-near") || ""; } catch (e) { st.from = ""; } if (!st.from) return false; }
     st.len = D.L[q.get("len")] ? q.get("len") : "day";
     st.k = q.get("k") ? q.get("k").split(",").map(Number).filter(function (n) { return n >= 0 && n < 6; }) : [0, 1, 2, 3, 4, 5];
     st.f = q.get("f") === "1" ? 1 : 0;
@@ -438,7 +453,8 @@
       if (at.mine) {
         var ll = "@" + at.lat.toFixed(2) + "," + at.lon.toFixed(2);   // to about half a mile: enough for a day out, and kept on your device
         q.value = T("My location", "Fy lleoliad"); q.dataset.at = ll;
-        fromForm(); st.from = ll;
+        fromForm(); st.from = ll; st.near = at.near || "";
+        try { sessionStorage.setItem("hc-vp-at", ll); sessionStorage.setItem("hc-vp-near", st.near); } catch (e) {}
       } else {
         q.value = at.name; delete q.dataset.at;
         fromForm(); st.from = at.name;
@@ -495,8 +511,8 @@
     } else if (b.id === "vp-copy") {
       var done = function () { b.textContent = T("Link copied", "Dolen wedi’i chopïo"); };
       /* copying refused (site review, 4 Dec 2026): the link shows, selected, to copy by hand */
-      var hand = function () { var i = document.createElement("input"); i.type = "text"; i.readOnly = true; i.value = location.href; i.style.cssText = "display:block;width:100%;margin-top:.4rem;font:inherit"; i.setAttribute("aria-label", T("Link to this plan", "Dolen i’r cynllun hwn")); b.parentNode.insertBefore(i, b.nextSibling); i.focus(); i.select(); b.textContent = T("Copy the link below", "Copïwch y ddolen isod"); };
-      try { if (navigator.clipboard) navigator.clipboard.writeText(location.href).then(done, hand); else hand(); } catch (e) { hand(); }
+      var hand = function () { var i = document.createElement("input"); i.type = "text"; i.readOnly = true; i.value = shareUrl(); i.style.cssText = "display:block;width:100%;margin-top:.4rem;font:inherit"; i.setAttribute("aria-label", T("Link to this plan", "Dolen i’r cynllun hwn")); b.parentNode.insertBefore(i, b.nextSibling); i.focus(); i.select(); b.textContent = T("Copy the link below", "Copïwch y ddolen isod"); };
+      try { if (navigator.clipboard) navigator.clipboard.writeText(shareUrl()).then(done, hand); else hand(); } catch (e) { hand(); }
     }
   });
   outEl.addEventListener("submit", function (ev) {

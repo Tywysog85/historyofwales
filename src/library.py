@@ -934,10 +934,14 @@ CSS = """
 }
 """
 
+# The phone column switch (review list 5, nos. 63 and 76, 22 Dec 2026): a choice is saved only when a button is pressed,
+# otherwise the page's own language decides; a link to a poem (#poem-47, #poem-47-en) opens the column that holds it.
 SWITCH_JS = """<script>(function(){var c=document.querySelector(".lib-cols");if(!c)return;var b=document.querySelectorAll(".lib-switch button");
-function s(v){c.setAttribute("data-show",v);b.forEach(function(x){x.setAttribute("aria-pressed",x.getAttribute("data-v")===v)});try{localStorage.setItem("hc-lib",v)}catch(e){}}
+function s(v,save){c.setAttribute("data-show",v);b.forEach(function(x){x.setAttribute("aria-pressed",x.getAttribute("data-v")===v)});if(save){try{localStorage.setItem("hc-lib",v)}catch(e){}}}
 var v=null;try{v=localStorage.getItem("hc-lib")}catch(e){}if(!v)v=document.documentElement.classList.contains("cy")?"cy":"en";
-b.forEach(function(x){x.onclick=function(){s(x.getAttribute("data-v"))}});s(v)})()</script>"""
+b.forEach(function(x){x.onclick=function(){s(x.getAttribute("data-v"),1)}});s(v);
+function hash(){var id=decodeURIComponent(location.hash.slice(1));if(!id)return;var t=document.getElementById(id);if(!t||!c.contains(t))return;var col=t.closest(".lib-col");if(!col)return;var w=col.classList.contains("eng")?"en":"cy";if(c.getAttribute("data-show")!==w){s(w);requestAnimationFrame(function(){t.scrollIntoView()})}}
+hash();addEventListener("hashchange",hash)})()</script>"""
 
 
 def setup(build_globals):

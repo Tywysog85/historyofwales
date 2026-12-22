@@ -927,6 +927,7 @@ section.page-top { padding-top: clamp(1.5rem, 4vw, 3rem) }
 .shelf { scroll-margin-top: 5rem } .shelf li { scroll-margin-top: 6rem }
 .shelf li:target { border-left-color: var(--gold); background: color-mix(in srgb, var(--gold) 8%, transparent) }
 .refs .ref-on { display: block; margin-top: .25rem; font-size: .82rem; color: #9aa0ad }
+.refs .ref-on .ref-more { display: inline } .refs .ref-on .ref-more[open] { display: block; margin-top: .2rem } .refs .ref-more summary { display: inline; cursor: pointer; color: var(--gold); text-decoration: underline }
 @media print { .author { border-color: #999; background: none; color: #000 } .shelf-chips { display: none } }
 .author h3 + p:not(.au-d) { margin-top: .5rem }
 .refs .refs-all { margin: 1.3rem 0 0; font-size: .92rem } .refs .refs-all a { color: var(--gold); text-decoration: none; font-weight: 600 }

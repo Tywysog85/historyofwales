@@ -33,14 +33,30 @@
       var r = stage.getBoundingClientRect();
       return ((x - r.left) / r.width) * 100;
     }
+    /* a finger on the photo waits: a sideways drag moves the divider, a tap jumps it there, and an up-or-down swipe
+       scrolls the page and leaves the divider alone (review list 6, no. 116); a mouse or pen moves it at once */
+    var t0 = null;
     stage.addEventListener("pointerdown", function (ev) {
       if (ev.button > 0) return;
+      if (ev.pointerType === "touch") { t0 = { x: ev.clientX, y: ev.clientY, id: ev.pointerId }; return; }
       drag = true;
       fig.classList.add("used");
       try { stage.setPointerCapture(ev.pointerId); } catch (e) {}
-      set(fromX(ev.clientX), ev.pointerType !== "touch");
+      set(fromX(ev.clientX), true);
     });
-    stage.addEventListener("pointermove", function (ev) { if (drag) set(fromX(ev.clientX), false); });
+    stage.addEventListener("pointermove", function (ev) {
+      if (t0 && ev.pointerId === t0.id && !drag) {
+        var dx = Math.abs(ev.clientX - t0.x), dy = Math.abs(ev.clientY - t0.y);
+        if (dy > 10 && dy > dx) { t0 = null; return; }
+        if (dx > 10 && dx > dy) { drag = true; fig.classList.add("used"); try { stage.setPointerCapture(ev.pointerId); } catch (e) {} }
+      }
+      if (drag) set(fromX(ev.clientX), false);
+    });
+    stage.addEventListener("pointerup", function (ev) {
+      if (t0 && !drag && ev.pointerId === t0.id) { fig.classList.add("used"); set(fromX(ev.clientX), true); }
+      t0 = null;
+    });
+    stage.addEventListener("pointercancel", function () { t0 = null; });
     function end() { drag = false; }
     stage.addEventListener("pointerup", end);
     stage.addEventListener("pointercancel", end);

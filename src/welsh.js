@@ -26,7 +26,24 @@
     var vs = speechSynthesis.getVoices();
     return vs.filter(function (v) { return /^en-GB/i.test(v.lang); })[0] || vs.filter(function (v) { return /^en/i.test(v.lang); })[0] || null;
   }
-  function speak(text, guide) {
+  /* when no recording plays and the device has no Welsh voice, an English voice reads the sound guide: the word says so
+     beside the button, with a Try again for the recording (review list 6, no. 99) */
+  function note(btn, failed, text, guide) {
+    if (!btn || !btn.parentNode) return;
+    var old = btn.parentNode.querySelector(".cyw-approx"); if (old) old.remove();
+    var cyPage = document.documentElement.classList.contains("cy");
+    var m = document.createElement("small"); m.className = "cyw-approx"; m.setAttribute("role", "status");
+    m.textContent = cyPage ? " Sain fras, gan lais Saesneg." : " An approximate sound, read by an English voice.";
+    if (failed) {
+      var b = document.createElement("button"); b.type = "button"; b.className = "linkish";
+      b.textContent = cyPage ? "Rhoi cynnig arall ar y recordiad" : "Try the recording again";
+      b.onclick = function () { m.remove(); play(text, guide, btn); };
+      m.appendChild(document.createTextNode(" ")); m.appendChild(b);
+    }
+    btn.parentNode.insertBefore(m, btn.nextSibling);
+    setTimeout(function () { if (m.parentNode && !failed) m.remove(); }, 6000);
+  }
+  function speak(text, guide, btn, failed) {
     if (!canSpeak) return;
     var cy = welshVoice(), u;
     if (cy) { u = new SpeechSynthesisUtterance(text); u.voice = cy; u.lang = cy.lang; }
@@ -34,6 +51,7 @@
       /* no Welsh voice on this device: read the English sound guide instead */
       u = new SpeechSynthesisUtterance(guide.toLowerCase().replace(/…/g, "").replace(/-/g, " ").replace(/\bkh/g, "k").replace(/\bhl/g, "l"));
       var en = englishVoice(); if (en) { u.voice = en; u.lang = en.lang; }
+      note(btn, failed, text, guide);
     }
     u.rate = 0.8; speechSynthesis.cancel(); speechSynthesis.speak(u);
   }
@@ -47,10 +65,10 @@
     if (btn) { btn.classList.add("on"); setTimeout(function () { btn.classList.remove("on"); }, 1400); }
     if (AUDIO[s]) {
       var a = new Audio("audio/" + s + ".mp3"); current = a;
-      var p = a.play(); if (p && p.catch) p.catch(function (err) { if (current === a && !(err && err.name === "AbortError")) speak(text, guide); });
+      var p = a.play(); if (p && p.catch) p.catch(function (err) { if (current === a && !(err && err.name === "AbortError")) speak(text, guide, btn, true); });
       return;
     }
-    speak(text, guide);
+    speak(text, guide, btn, false);
   }
   window.CYW_PLAY = play;
   if (canSpeak) { try { speechSynthesis.getVoices(); } catch (e) {} }

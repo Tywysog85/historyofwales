@@ -206,7 +206,12 @@ window.HCfoldOnPhones = function (els, query) {
 
   /* printing: the answers to worksheets and quiz sheets go on paper too, then fold away again */
   var folded = [];
-  window.addEventListener("beforeprint", function () { folded = $$("details.answers-key:not([open])"); folded.forEach(function (x) { x.open = true; }); });
+  /* on the teachers' page the answers print only from "Print with the answers"; a pupils' print or the browser's own print leaves them out (review list 5, no. 61) */
+  window.addEventListener("beforeprint", function () {
+    var b = document.body, sheets = document.querySelector('[data-print="pupil"]');
+    if (b.classList.contains("print-pupil") || (sheets && !b.classList.contains("print-answers"))) { folded = []; return; }
+    folded = $$("details.answers-key:not([open])"); folded.forEach(function (x) { x.open = true; });
+  });
   window.addEventListener("afterprint", function () { folded.forEach(function (x) { x.open = false; }); folded = []; });
 
   /* ---------- scroll progress + back to top ---------- */
@@ -239,12 +244,15 @@ window.HCfoldOnPhones = function (els, query) {
   function renderJourney() {
     if (!jr || !window.JOURNEY) return;
     var j = load(), n = count(j), tot = 0, got = 0;
-    window.JOURNEY.forEach(function (g) { tot += g.items.length; });
+    /* the "of" figure counts only the pages on the checklists below, so both numbers measure the same pages; other pages
+       still count for your rank and badges (review list 6, no. 94) */
+    var inList = 0;
+    window.JOURNEY.forEach(function (g) { tot += g.items.length; g.items.forEach(function (it) { if (j.v[g.k + ":" + it[0]]) inList++; }); });
     BADGES.forEach(function (b) { if (j.b[b[0]]) got++; });
     var r = rank(n), next = RANKS.filter(function (x) { return x[0] > n; })[0];
     var h = '<div class="j-top"><div class="rank"><span>' + T("Your rank", "Eich gradd") + "</span><b>" + T(r[1], r[2]) + "</b><small>" +
       (next ? T((next[0] - n) + " more pages to become ", (next[0] - n) + " tudalen arall i ddod yn ") + "<b style=\"font:inherit;color:var(--ink)\">" + T(next[1], next[2]) + "</b>" : T("The highest rank there is.", "Y radd uchaf sydd.")) + "</small></div>" +
-      "<div><span>" + T("Pages visited", "Tudalennau a agorwyd") + "</span><b>" + n + "<small> / " + tot + "</small></b></div>" +
+      "<div><span>" + T("Pages visited", "Tudalennau a agorwyd") + "</span><b>" + inList + "<small> / " + tot + "</small></b>" + (n > inList ? "<small>" + T("and " + (n - inList) + " more pages", "a " + (n - inList) + " tudalen arall") + "</small>" : "") + "</div>" +
       "<div><span>" + T("Badges", "Bathodynnau") + "</span><b>" + got + "<small> / " + BADGES.length + "</small></b></div>" +
       "<div><span>" + T("Daily streak", "Rhediad dyddiol") + "</span><b>" + liveStreak(j.d) + "</b><small>" + T("Best: ", "Gorau: ") + (j.d.best || 0) + "</small></div></div>";
     h += '<h2 class="j-h">' + T("Badges", "Bathodynnau") + '</h2><div class="badges">' + BADGES.map(function (b) {
@@ -339,7 +347,7 @@ window.HCfoldOnPhones = function (els, query) {
     seen = old ? "2026-11-10" : latest; put("hc-news-seen", seen);
   }
   Array.prototype.forEach.call(d.querySelectorAll(".news-item[data-date]"), function (li) { if (li.getAttribute("data-date") > seen) li.classList.add("is-new"); });
-  if (location.pathname.indexOf("whatsnew") >= 0) put("hc-news-seen", latest);
+  if (/whatsnew(\.html|\/)?$/.test(location.pathname)) put("hc-news-seen", latest);   /* the main What's New page only, never an old week's archive (review list 5, no. 70) */
   else if (latest > seen) {
     mb.classList.add("has-news");
     Array.prototype.forEach.call(d.querySelectorAll('.menu a[href$="/whatsnew"]'), function (a) { a.classList.add("has-news"); });
@@ -694,6 +702,7 @@ window.HCfoldOnPhones = function (els, query) {
          so I've started from Chepstow", 24 Nov 2026). Say what happened and ask for the town. */
       if (near && nd > 35) return fail(T("Your device says you are outside Wales. If that’s wrong, it has only guessed from your internet connection. Please type your town instead (or the Welsh town you plan to visit).",
         "Mae’ch dyfais yn dweud eich bod y tu allan i Gymru. Os yw hynny’n anghywir, dim ond dyfalu o’ch cysylltiad rhyngrwyd wnaeth hi. Teipiwch eich tref yn lle hynny (neu’r dref yng Nghymru rydych chi am ymweld â hi)."));
+      if (near) at.near = near[0];  /* the nearest town, for a shared day plan that must not hold the reader's own place */
       if (acc > 1000) at.note += (at.note ? " " : "") + T("Your device could only find you to within about " + Math.max(1, Math.round(acc / 1609)) + " miles, so if this looks wrong, type your town instead.",
         "Dim ond o fewn tua " + Math.max(1, Math.round(acc / 1609)) + " milltir y gallai eich dyfais ddod o hyd i chi, felly os yw hyn yn edrych yn anghywir, teipiwch eich tref yn lle hynny.");
       ok(at);

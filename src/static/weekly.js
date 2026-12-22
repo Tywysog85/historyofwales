@@ -130,7 +130,22 @@
       (q.t ? '<p class="wq-t">' + esc(L(q.t)) + "</p>" : "") + (q.c ? '<p class="wq-c">' + esc(L(q.c)) + "</p>" : "") +
       '<div class="answers wq-ans">' + q.o.map(function (o, i) { return '<button type="button" data-a="' + i + '">' + esc(L(o)) + "</button>"; }).join("") + "</div>" +
       '<div class="wq-fb" aria-live="polite"></div></div>';
+    /* a photo question's clock starts when the photo is on screen, not while it downloads; if it fails, its description
+       shows in words with Try again, and the clock starts then (review list 6, no. 95) */
     G.t0 = performance.now();
+    var im = root.querySelector(".wq-ph img");
+    if (im && !(im.complete && im.naturalWidth)) {
+      G.t0 = null;
+      var go = function () { if (G.t0 == null) G.t0 = performance.now(); };
+      im.addEventListener("load", go);
+      im.addEventListener("error", function () {
+        go();
+        var f = im.closest(".wq-ph"), m = document.createElement("p"); m.className = "wq-phfail"; m.setAttribute("role", "status");
+        m.innerHTML = T("The photo could not load. It shows: ", "Nid oedd modd llwytho’r llun. Mae’n dangos: ") + esc(im.alt) + ' <button type="button" class="btn ghost">' + T("Try again", "Rhoi cynnig arall") + "</button>";
+        m.querySelector("button").onclick = function () { m.remove(); var u = im.src; im.src = ""; im.src = u; };
+        f.insertBefore(m, f.firstChild);
+      });
+    }
     var bs = root.querySelectorAll(".wq-ans button");
     Array.prototype.forEach.call(bs, function (b) { b.onclick = function () { answer(+b.dataset.a); }; });
     /* the question first, then the choices: keyboard and screen-reader users hear it before the answers (audit, 11 Dec 2026) */
@@ -139,7 +154,7 @@
   }
   function answer(a) {
     var q = G.w.qs[G.i], ok = a === q.a;
-    G.secs += (performance.now() - G.t0) / 1000;
+    G.secs += G.t0 == null ? 0 : (performance.now() - G.t0) / 1000;
     G.ans.push(a);
     if (!PRACTICE) { S = load(); S.cur = { wk: G.w.wk, ans: G.ans.slice(), secs: G.secs }; save(S); }   /* a reload or a closed tab loses nothing */
     Array.prototype.forEach.call(root.querySelectorAll(".wq-ans button"), function (x, i) { x.disabled = true; if (i === q.a) x.classList.add("right"); else if (i === a) x.classList.add("wrong"); });

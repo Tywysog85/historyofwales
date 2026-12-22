@@ -851,7 +851,10 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     var m = +day.slice(0, 2) - 1, week = "";
     for (var i = -3; i <= 3; i++) {
       var dm = stepDay(day, i), dd = dateOf(dm), n = Math.min(at(dm).length, 3), dots = "";
-      dd.setFullYear(new Date().getFullYear());
+      /* the weekday of the nearest such date to today, so days across New Year get next (or last) year's weekday (review list 4, no. 42) */
+      var now0 = new Date(), best0 = null;
+      [-1, 0, 1].forEach(function (k) { var c = new Date(now0.getFullYear() + k, dd.getMonth(), dd.getDate()); if (c.getMonth() === dd.getMonth() && (!best0 || Math.abs(c - now0) < Math.abs(best0 - now0))) best0 = c; });
+      if (best0) dd = best0;
       for (var j = 0; j < n; j++) dots += "<b></b>";
       week += '<button type="button" class="otd-wd' + (i === 0 ? " on" : "") + (n ? " has" : "") + (dm === md ? " is-today" : "") + '" data-otd-day="' + dm + '" aria-pressed="' + (i === 0) + '" aria-label="' + T(WD[dd.getDay()][0], WD[dd.getDay()][1]) + " " + dayLabel(dm) + '">' + /* the label starts with the words on the button (WCAG 2.5.3) */
         '<span class="w">' + T(WD[dd.getDay()][0], WD[dd.getDay()][1]) + '</span> <span class="n">' + +dm.slice(3) + '</span><i aria-hidden="true">' + dots + "</i></button>";
@@ -1222,7 +1225,9 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     card.querySelector(".kg-desc").textContent = T(K.nEn, K.nCy);
     card.querySelector(".kg-legend").innerHTML = K.groups.map(function (g) { var u = (D.KGLINK || {})[g[0]], n = esc(T(g[0], g[1])); return '<li style="--k:' + g[2] + '"><i></i>' + (u ? '<a href="' + u + '">' + n + "</a>" : n) + "</li>"; }).join("");
   }
-  function kgYear(k) { return k.id === "today" ? T("Now", "Nawr") : k.id.replace("c", ""); }
+  /* the slider shows the stage's own year: c1536 is the shires of the 1535 Act, as its title and Maps Through Time say (review list 6, no. 112) */
+  var KG_SHOW = { c1536: "1535" };
+  function kgYear(k) { return k.id === "today" ? T("Now", "Nawr") : KG_SHOW[k.id] || k.id.replace("c", ""); }
   function kgFill(v) { var w = document.querySelector(".kg-slide"); if (w) w.style.setProperty("--f", (v / (D.KINGDOMS.length - 1)).toFixed(4)); }
   function kgGo(n) {
     n = Math.max(0, Math.min(D.KINGDOMS.length - 1, n));
@@ -1451,7 +1456,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     html += r.words.map(function (w) {
       return '<div class="dec-word">' + w.map(function (p) {
         var l = P.label(p, cy), eng = l.kind === "e" || l.kind === "n";
-        return '<div class="part' + (l.kind === "u" ? " unk" : eng ? " eng" : "") + '" style="--i:' + (i++) + '"><b>' + esc(l.t) + "</b><span>" + (eng ? "<em>" + T("English", "Saesneg") + ":</em> " : "") + esc(l.mean) + "</span>" + (l.note ? "<small>" + esc(l.note) + "</small>" : "") + "</div>";
+        return '<div class="part' + (l.kind === "u" ? " unk" : eng ? " eng" : "") + '" style="--i:' + (i++) + '"><b>' + esc(l.t) + "</b><span>" + (l.kind === "e" ? "<em>" + T("English", "Saesneg") + ":</em> " : "") + esc(l.mean) + "</span>" + (l.note ? "<small>" + esc(l.note) + "</small>" : "") + "</div>";
       }).join("") + "</div>";
     }).join("");
     out.innerHTML = html || '<p style="color:var(--muted)">' + T("Type a Welsh place name above.", "Teipiwch enw lle uchod.") + "</p>";
@@ -1553,7 +1558,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
       var nm = [p[3], p[4]].filter(Boolean), stop = { saint: 1, sant: 1, king: 1, brenin: 1, prince: 1, tywysog: 1, lady: 1, lord: 1, the: 1, and: 1, ferch: 1, sir: 1, syr: 1, wales: 1, cymru: 1, great: 1, fawr: 1 };
       nm.forEach(function (n) { String(n).split(/[\s,()]+/).forEach(function (w) { w = w.replace(/[’'.]+$/, ""); if (w.length >= 4 && !stop[w.toLowerCase()] && nm.indexOf(w) < 0) nm.push(w); }); });
       var blankNm = function (t) { nm.sort(function (a, b) { return b.length - a.length; }).forEach(function (n) { t = t.replace(new RegExp("(^|[^\\p{L}])" + esc(n).replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "(?![\\p{L}])", "gu"), "$1____"); }); return t; };
-      ctx = blankNm(esc(T(p[2], (D.PDCY || {})[p[0]] || p[2]))) + " · " + esc(T(p[7], p[8]));   /* Welsh dates on the Welsh quiz (site check, 27 Nov 2026) */
+      ctx = esc(T(p[2], (D.PDCY || {})[p[0]] || p[2])) + " · " + blankNm(esc(T(p[7], p[8])));  /* the name is blanked in the description, where it was giving the answer away (review list 5, no. 62) */   /* Welsh dates on the Welsh quiz (site check, 27 Nov 2026) */
       labels = q.opts.map(function (i) { return T(PEOPLE[i][3], PEOPLE[i][4]); });
     }
     box.innerHTML = '<div class="q-top"><span>' + T("Question", "Cwestiwn") + " " + (Q.i + 1) + " / " + Q.qs.length + "</span> <span>" + T("Score", "Sgôr") + " " + Q.score + '</span></div><div class="q-bar"><i style="width:' + (Q.i / Q.qs.length * 100) + '%"></i></div>' +

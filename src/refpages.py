@@ -798,7 +798,7 @@ def maps_page(have):
                       f"{len(stages)} o fapiau o Gymru, o’r pedwar llwyth a wynebodd Rufain i’r Senedd heddiw: y teyrnasoedd, y tywysogion, y Mers, y siroedd a’r cynghorau.", art="roman")
             + g["section"](defs + f'<p class="ref-intro">{bi("Scroll down to watch the map of Wales change, or jump to a year. Borders before 1974 are drawn with modern council areas as building blocks, so they are close rather than exact.", "Sgroliwch i lawr i wylio map Cymru’n newid, neu neidiwch i flwyddyn. Mae’r ffiniau cyn 1974 wedi’u llunio gydag ardaloedd cynghorau modern fel blociau adeiladu, felly maent yn agos yn hytrach nag yn union.")}</p>'
                            f'<nav class="dc-jump mp-jump" aria-label="Maps‖Mapiau">{jump}</nav>'
-                           f'<p><a class="btn" href="map.html">{bi("Play the moving map", "Chwarae’r map symudol")} →</a> <a class="btn" href="town-place-name-map.html">{bi("The place-name map: what every town’s name means", "Map enwau lleoedd: ystyr enw pob tref")} →</a></p>'
+                           f'<p><a class="btn" href="map.html#kingdoms">{bi("Play the moving map", "Chwarae’r map symudol")} →</a> <a class="btn" href="town-place-name-map.html">{bi("The place-name map: what every town’s name means", "Map enwau lleoedd: ystyr enw pob tref")} →</a></p>'
                            f'<div class="mp-list">{cards}</div>', top=True))
     return g["page"]("maps.html", "Maps of Wales through time · History of Wales",
                      "Historical maps of Wales: the four peoples, Roman Wales, the early kingdoms, Rhodri Mawr, Hywel Dda, Gruffudd ap Llywelyn, Pura Wallia and the March, 1267, 1284, Glyndŵr, the 13 shires, 1974, 1996 and today.",

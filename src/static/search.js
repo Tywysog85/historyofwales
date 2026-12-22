@@ -368,6 +368,9 @@
   function logQ() {
     clearTimeout(qT);
     var q = box ? box.querySelector("input").value.toLowerCase().replace(/\s+/g, " ").trim().slice(0, 60) : "";
+    /* never count anything personal (review list 5, no. 65): email addresses, phone numbers, postcodes and long numbers are
+       cut out before the words are counted; the rest of the search is kept */
+    q = q.replace(/\S+@\S+/g, "").replace(/\+?\d(?:[\s()-]?\d){9,}/g, "").replace(/\b[a-z]{1,2}\d[a-z\d]?\s*\d[a-z]{2}\b/g, "").replace(/\d{5,}/g, "").replace(/\s+/g, " ").trim();
     if (q.length < 2 || qSent[q]) return;
     qSent[q] = 1;
     try { if (window.goatcounter && goatcounter.count) goatcounter.count({ path: "search: " + q, title: "Site search" + (cy() ? " (CY)" : ""), event: true }); } catch (e) {}
