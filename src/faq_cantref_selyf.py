@@ -1,0 +1,30 @@
+"""Questions People Ask for Cantref Selyf (the Cantrefi of Wales section, 22 Dec 2026), from the page's own text."""
+
+FAQ = {
+    "place-cantref-selyf.html": [
+        ("What does the name Cantref Selyf mean?",
+         "It means the cantref of Selyf, that is of Solomon. J. E. Lloyd noted that two of the three cantrefi of Brycheiniog, Cantref Selyf and Cantref Tewdos, bore the names of men, a sign that the kingdom had once been shared between heirs. An old note beside one list names Selyf, Tewdos and Einon as the three sons of Einon ap Gruffydd ab Elise.",
+         "Beth yw ystyr yr enw Cantref Selyf?",
+         "Ei ystyr yw cantref Selyf, sef Solomon. Nododd J. E. Lloyd fod dau o dri chantref Brycheiniog, Cantref Selyf a Chantref Tewdos, yn dwyn enwau dynion, arwydd i’r deyrnas gael ei rhannu unwaith rhwng etifeddion. Mae hen nodyn wrth ymyl un rhestr yn enwi Selyf, Tewdos ac Einon yn dri mab Einon ap Gruffudd ab Elise."),
+        ("Where was Cantref Selyf?",
+         "It was one of the three cantrefi of Brycheiniog. The Book of Llandaff placed the mainawr of Llandeilo’r Fân, on high ground above the Vale of Usk, in Cantref Selyf, and named Castell Teirtud as the point where Cantref Selyf met the Cantref Bychan and Buellt. The Red Book of Hergest counted the commotes of Brwynllys and Talgarth in it.",
+         "Ble roedd Cantref Selyf?",
+         "Roedd yn un o dri chantref Brycheiniog. Gosododd Llyfr Llandaf faenor Llandeilo’r-fân, ar dir uchel uwchben Dyffryn Wysg, yng Nghantref Selyf, ac enwodd Gastell Teirtud yn fan cyfarfod Cantref Selyf, y Cantref Bychan a Buellt. Rhestrodd Llyfr Coch Hergest gymydau Brwynllys a Thalgarth ynddo."),
+        ("What were the commotes of Cantref Selyf?",
+         "The lists give different answers. The Red Book of Hergest names Brwynllys and Talgarth. The Description of Wales printed by David Powel gives the commotes of Selyf and Trahaearn, and a list in the Cotton manuscript Domitian viii names one commote called ‘cymwd Cantref Selyf’. Lloyd preferred the Red Book’s account.",
+         "Beth oedd cymydau Cantref Selyf?",
+         "Mae’r rhestrau’n rhoi atebion gwahanol. Mae Llyfr Coch Hergest yn enwi Brwynllys a Thalgarth. Mae’r Disgrifiad o Gymru a argraffwyd gan David Powel yn rhoi cymydau Selyf a Thrahaearn, ac mae rhestr yn llawysgrif Cotton Domitian viii yn enwi un cwmwd o’r enw ‘cymwd Cantref Selyf’. Ffafriai Lloyd drefn y Llyfr Coch."),
+        ("Who ruled Cantref Selyf after the Normans came?",
+         "After Bernard de Neufmarché won Brycheiniog, the commote called Cantref Selyf came to the Clifford family. About the middle of the twelfth century Walter, son of Richard fitz Pons, ruled it from his castle of Bronllys above the Llynfi. It later passed to the Giffards, the de Bohuns and the Staffords, and under Henry VIII to the crown.",
+         "Pwy a reolai Gantref Selyf wedi dyfodiad y Normaniaid?",
+         "Wedi i Bernard de Neufmarché ennill Brycheiniog aeth y cwmwd a elwid Cantref Selyf i deulu Clifford. Tua chanol y ddeuddegfed ganrif Walter fab Richard fitz Pons a’i llywodraethai o’i gastell ym Mronllys uwchben Llynfi. Aeth wedyn i’r Giffardiaid, teulu de Bohun a’r Staffordiaid, a than Harri VIII i’r Goron."),
+        ("What happened to Rhys ap Tewdwr in Brycheiniog?",
+         "In the Easter week of 1093, between 17 and 23 April, Rhys ap Tewdwr, king of Deheubarth, was killed by the Norman invaders of Brycheiniog not far from the new castle they were building at Brecon. Brut y Tywysogion recorded that with Rhys ‘the kingdom of Wales was overthrown’, in J. E. Lloyd’s words.",
+         "Beth a ddigwyddodd i Rys ap Tewdwr ym Mrycheiniog?",
+         "Yn wythnos y Pasg 1093, rhwng 17 a 23 Ebrill, lladdwyd Rhys ap Tewdwr, brenin Deheubarth, gan oresgynwyr Normanaidd Brycheiniog heb fod ymhell o’r castell newydd yr oeddent yn ei godi yn Aberhonddu. Cofnododd Brut y Tywysogion: ‘Ac yna y dygwydawd teyrnas y brytanyeit’."),
+        ("What can be seen of Cantref Selyf today?",
+         "Bronllys Castle, cared for by Cadw and free to enter, keeps its thirteenth-century stone tower, whose three floors can still be climbed, with the deep dry moat beside it. Y Gaer lies where the Ysgir meets the Usk near Brecon, and the parishes of Merthyr Cynog and Llandeilo’r Fân still carry the names of Cynog and Teilo below the Epynt hills.",
+         "Beth sydd i’w weld o Gantref Selyf heddiw?",
+         "Mae Castell Bronllys, dan ofal Cadw ac am ddim i fynd iddo, yn cadw ei dŵr carreg o’r drydedd ganrif ar ddeg, y gellir dringo ei dri llawr o hyd, gyda’r ffos sych ddofn wrth ei ymyl. Mae’r Gaer lle mae Ysgir yn cwrdd ag Wysg ger Aberhonddu, ac mae plwyfi Merthyr Cynog a Llandeilo’r-fân yn dal i gario enwau Cynog a Theilo islaw bryniau Epynt."),
+    ],
+}

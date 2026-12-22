@@ -311,7 +311,7 @@ CITES["pg-lewys-cy"] = src("Wicipedia", "Wicipedia", "Lewys Glyn Cothi", "Welsh 
 
 LONG["lewys-glyn-cothi"] = dict(
     en=[
-        "Lewys Glyn Cothi was one of the greatest poets of fifteenth-century Wales, and about 230 of his poems survive, many of them in his own hand. Few poets spread their praise so widely over Wales, he stood loyally by Jasper Tudor through the Wars of the Roses, and he lived to see Jasper’s nephew Henry Tudor take the crown.[[cite:pg-lewys-dwb]]",
+        "Lewys Glyn Cothi was one of the greatest poets of fifteenth-century Wales, and about 230 of his poems survive, many of them in his own hand. He sang to patrons in every part of Wales, stood loyally by Jasper Tudor through the Wars of the Roses, and he lived to see Jasper’s nephew Henry Tudor take the crown.[[cite:pg-lewys-dwb]]",
         "|| Born | In the forest of Glyn Cothi",
         "|| Also called | Llywelyn y Glyn",
         "|| Hero | Jasper Tudor, earl of Pembroke",
@@ -333,7 +333,7 @@ LONG["lewys-glyn-cothi"] = dict(
         "Towards the end of his life his zeal for Jasper came back to the fore, and prophecy grew stronger in his poetry: tradition says that the Yorkist citizens of Chester threw him out of their city for prophesying that Henry Tudor would take the throne. None of his poems can be dated much later than 1486 or 1487, so he lived to see the prophecy fulfilled, and he died before 1490; by tradition he was buried at Abergwili. In 1837 the Cymmrodorion printed 154 of his poems, and from 1953 the National Library of Wales and the University of Wales Press began to publish his complete works.[[cite:pg-lewys-dwb,g46-chester-lewys]]",
     ],
     cy=[
-        "Roedd Lewys Glyn Cothi yn un o feirdd mwyaf Cymru’r bymthegfed ganrif, ac mae tua 230 o’i gerddi wedi goroesi, llawer ohonynt yn ei law ei hun. Ychydig o feirdd a wasgarodd eu mawl mor eang dros Gymru, safodd yn ffyddlon gyda Siasbar Tudur drwy Ryfeloedd y Rhosynnau, a bu fyw i weld Harri Tudur, nai Siasbar, yn cipio’r goron.[[cite:pg-lewys-dwb]]",
+        "Roedd Lewys Glyn Cothi yn un o feirdd mwyaf Cymru’r bymthegfed ganrif, ac mae tua 230 o’i gerddi wedi goroesi, llawer ohonynt yn ei law ei hun. Canodd i noddwyr ym mhob rhan o Gymru, safodd yn ffyddlon gyda Siasbar Tudur drwy Ryfeloedd y Rhosynnau, a bu fyw i weld Harri Tudur, nai Siasbar, yn cipio’r goron.[[cite:pg-lewys-dwb]]",
         "|| Ganed | Yn fforest Glyn Cothi",
         "|| Enw arall | Llywelyn y Glyn",
         "|| Ei arwr | Siasbar Tudur, iarll Penfro",
