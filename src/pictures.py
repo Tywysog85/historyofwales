@@ -533,6 +533,30 @@ EXTRA = {
     "Brecon Castle (geograph 4250259).jpg": ("Philip Pankhurst", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
            "Brecon Castle, raised by Bernard de Neufmarché after Bleddyn ap Maenarch, the last king of Brycheiniog, fell in 1093",
            "Castell Aberhonddu, a godwyd gan Bernard de Neufmarché wedi i Bleddyn ap Maenarch, brenin olaf Brycheiniog, syrthio yn 1093"),
+    # Archaeologia Cambrensis page of 22 Dec 2026 (/mnt/project-files/arch-camb/day5/arvona-antiqua-wire.txt)
+    "Bethesda winter.jpg": ("Maniac Pony", "CC BY 2.5", "https://creativecommons.org/licenses/by/2.5",
+           "Bethesda in autumn, looking across the valley to the Penrhyn quarry and the mountains",
+           "Bethesda yn yr hydref, ar draws y dyffryn at chwarel y Penrhyn a’r mynyddoedd"),
+    # Archaeologia Cambrensis page of 22 Dec 2026 (/mnt/project-files/arch-camb/day5/extent-merioneth-wire.txt)
+    "Awyrlun_o_Gastell_y_Bere_yn_Hydref_2024_-_Aerial_image_of_Welsh_castle_Castell_y_Bere_near_Tywyn,_Gwynedd,_Wales_50.png": ("Llywelyn2000", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0",
+           "Castell y Bere from the air, autumn 2024: the Extent of Merioneth counts a ploughland around the castle of Bere",
+           "Castell y Bere o’r awyr, hydref 2024: mae Stent Meirionnydd yn cyfrif aradr o dir o amgylch castell y Bere"),
+    # Archaeologia Cambrensis page of 22 Dec 2026 (/mnt/project-files/arch-camb/day5/pryces-gunley-wire.txt)
+    "St Michael, Chirbury (geograph 2243475).jpg": ("John Salmon", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "St Michael’s Church, Chirbury, where Edward Prys of Gunley was buried in 1643",
+           "Eglwys Sant Mihangel, Chirbury, lle claddwyd Edward Prys o Gunley yn 1643"),
+    # Archaeologia Cambrensis page of 22 Dec 2026 (/mnt/project-files/arch-camb/day4/merddyn-gwyn-wire.txt)
+    "Lligwy Burial Chamber in Anglesey.jpg": ("Kate Heath", "CC BY 2.0", "https://creativecommons.org/licenses/by/2.0",
+           "Lligwy burial chamber near Moelfre, on the limestone north of Pentraeth, where pieces of beakers lay among the bones",
+           "Siambr gladdu Llugwy ger Moelfre, ar y calchfaen i’r gogledd o Bentraeth, lle gorweddai darnau o ficeri ymhlith yr esgyrn"),
+    # Archaeologia Cambrensis page of 22 Dec 2026 (/mnt/project-files/arch-camb/day4/hafod-adam-wire.txt)
+    "Ceiriog Ucha - Pont y Meibion - 20210422103210.jpg": ("GingerBeast", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0",
+           "The old stone bridge at Pontymeibion in Dyffryn Ceiriog, home of the poet Huw Morys, Eos Ceiriog",
+           "Yr hen bont gerrig ym Mhontymeibion yn Nyffryn Ceiriog, cartref y bardd Huw Morys, Eos Ceiriog"),
+    # Archaeologia Cambrensis page of 22 Dec 2026 (/mnt/project-files/arch-camb/day4/milford-forts-wire.txt)
+    "Remains of the East Blockhouse, Angle Peninsula - geograph.org.uk - 5287154.jpg": ("Chris Holifield", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "The remains of the East Blockhouse on the cliff above the mouth of Milford Haven, at Angle, begun in the reign of Henry VIII",
+           "Gweddillion y Blocdy Dwyreiniol ar y clogwyn uwchben ceg Aberdaugleddau, yn Angle, a ddechreuwyd yn nheyrnasiad Harri VIII"),
     # Archaeologia Cambrensis page of 22 Dec 2026 (src/lr_pembs_cliff_castles.py)
     "Deer Park Iron Age Promontory Fort - geograph.org.uk - 7038088.jpg": ("Sandy Gerrard", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
            "The great bank of the Deer Park promontory fort at Marloes, cut across the headland from the land",
