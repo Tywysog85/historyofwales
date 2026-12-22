@@ -1019,3 +1019,27 @@ LONG["gwyddno-garanhir"] = dict(
     ],
     refs=[TRIADS, MABINOGION, BARTRUM_EWGT, BROMWICH_ARTHUR],
 )
+
+# Links to the Arthur's circle pages added 22 December 2026 (src/person_long_saints_f.py, src/person_long_saints_g.py)
+LONG["eigr"]["en"] += [
+    "-> person-amlawdd-wledig.html | Amlawdd Wledig, her father",
+    "-> person-gwrfoddw-hen.html | Gwrfoddw Hen, her brother",
+    "-> person-llygadrudd-emys.html | Llygadrudd Emys, her brother, who fell in the hunt of the Twrch Trwyth",
+    "-> person-gwyar.html | Gwyar, her daughter in the Welsh Birth of Arthur",
+]
+LONG["eigr"]["cy"] += [
+    "-> person-amlawdd-wledig.html | Amlawdd Wledig, ei thad",
+    "-> person-gwrfoddw-hen.html | Gwrfoddw Hen, ei brawd",
+    "-> person-llygadrudd-emys.html | Llygadrudd Emys, ei brawd, a syrthiodd yn helfa’r Twrch Trwyth",
+    "-> person-gwyar.html | Gwyar, ei merch yng Ngenedigaeth Arthur Gymraeg",
+]
+LONG["gwalchmai"]["en"] += ["-> person-gwyar.html | Gwyar, his mother, Arthur’s sister"]
+LONG["gwalchmai"]["cy"] += ["-> person-gwyar.html | Gwyar, ei fam, chwaer Arthur"]
+LONG["culhwch"]["en"] += [
+    "-> person-amlawdd-wledig.html | Amlawdd Wledig, his grandfather",
+    "-> person-llygadrudd-emys.html | Llygadrudd Emys, Culhwch’s uncle, who fell at Ystrad Yw",
+]
+LONG["culhwch"]["cy"] += [
+    "-> person-amlawdd-wledig.html | Amlawdd Wledig, ei daid",
+    "-> person-llygadrudd-emys.html | Llygadrudd Emys, ewythr Culhwch, a syrthiodd yn Ystrad Yw",
+]

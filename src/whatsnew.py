@@ -9,6 +9,22 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-22", "Amlawdd Wledig, Grandfather of King Arthur", "Amlawdd Wledig, Taid y Brenin Arthur",
+     "Amlawdd Wledig, father of Eigr in the Welsh Brut and pedigrees, whose daughters made Arthur cousin to Culhwch, Goreu and Saint Illtud and kinsman to a household of saints.",
+     "Amlawdd Wledig, tad Eigr yn y Brut a’r achau Cymreig, y gwnaeth ei ferched Arthur yn gefnder i Gulhwch, Goreu a Sant Illtud ac yn berthynas i deulu o saint.",
+     "person-amlawdd-wledig.html"),
+    ("2026-12-22", "Gwrfoddw Hen, Arthur’s Uncle and a King of Ergyng", "Gwrfoddw Hen, Ewythr Arthur a Brenin yn Ergyng",
+     "Gwrfoddw Hen, Arthur’s mother’s brother, who fell at Ystrad Yw in the hunting of the Twrch Trwyth, and the king Gwrfoddw of Ergyng who gave Bolgros on the Wye to the church after a victory over the Saxons.",
+     "Gwrfoddw Hen, brawd mam Arthur, a syrthiodd yn Ystrad Yw wrth hela’r Twrch Trwyth, a’r brenin Gwrfoddw o Ergyng a roddodd Folgros ar Wy i’r eglwys wedi buddugoliaeth dros y Saeson.",
+     "person-gwrfoddw-hen.html"),
+    ("2026-12-22", "Llygadrudd Emys, Arthur’s Uncle in the Hunt of the Twrch Trwyth", "Llygadrudd Emys, Ewythr Arthur yn Helfa’r Twrch Trwyth",
+     "Llygadrudd Emys, brother of Arthur’s mother in Culhwch ac Olwen, who rode in the great hunt of the Twrch Trwyth from Porth Clais across south Wales and fell with his brother Gwrfoddw Hen at Ystrad Yw.",
+     "Llygadrudd Emys, brawd mam Arthur yn Culhwch ac Olwen, a farchogodd yn helfa fawr y Twrch Trwyth o Borth Clais ar draws de Cymru ac a syrthiodd gyda’i frawd Gwrfoddw Hen yn Ystrad Yw.",
+     "person-llygadrudd-emys.html"),
+    ("2026-12-22", "Gwyar, Arthur’s Sister and Mother of Gwalchmai", "Gwyar, Chwaer Arthur a Mam Gwalchmai",
+     "Gwyar, Arthur’s sister in Welsh tradition, whose sons Gwalchmai and Gwalhafed carried her name, told from Culhwch ac Olwen, the Triads, the Welsh Bruts and the Welsh Birth of Arthur.",
+     "Gwyar, chwaer Arthur yn nhraddodiad Cymru, a gariai ei meibion Gwalchmai a Gwalhafed ei henw, o Culhwch ac Olwen, y Trioedd, y Brutiau Cymraeg a Genedigaeth Arthur Gymraeg.",
+     "person-gwyar.html"),
     ("2026-12-21", "Hywel ap Goronwy, the Welsh Prince of Ystrad Tywi", "Hywel ap Goronwy, Tywysog Cymreig Ystrad Tywi",
      "Hywel ap Goronwy of the house of Buellt, who besieged Pembroke in 1096, ruled Ystrad Tywi, Kidwelly and Gower, raised the country and won it back in 1105, and whose praise poem is kept in the Black Book of Carmarthen.",
      "Hywel ap Goronwy o dŷ Buellt, a warchaeodd ar Benfro yn 1096, a reolodd Ystrad Tywi, Cydweli a Gŵyr, a gododd y wlad a’i hennill yn ôl yn 1105, ac y cedwir ei gerdd fawl yn Llyfr Du Caerfyrddin.",
