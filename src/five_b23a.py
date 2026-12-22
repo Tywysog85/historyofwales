@@ -1110,14 +1110,14 @@ ADD["person:edward-hughes-kinmel"] = dict(
         "good bargains with the East India Company, and by 1800 he said that half the resources of the copper trade were in "
         "his hands. To the people of Anglesey he was Twm Chwarae Teg, Tom Fair Play.[[cite:f23a-dwb-twilliams]]",
         "## The Brother in Lancashire",
-        "Edward’s youngest brother Michael, born on 13 May 1752, grew rich in Lancashire on the same copper. He had shares in "
+        "Michael, born on 13 May 1752, grew rich in Lancashire on the same copper. He had shares in "
         "ships carrying coal and ore to and from Amlwch, in the Amlwch Shipping Company and the Amlwch Brewery Company, and in "
         "canals, collieries, quarries and brickworks in Lancashire. From 1803 to 1806 he built Sherdley House near St "
         "Helens; he was one of the most active magistrates of the district, a deputy lieutenant of Lancashire and a friend "
         "of the ironmaster John Wilkinson. He died on 2 May 1825.[[cite:f23a-dwb-mhughes]]",
         "## The Entail of Kinmel",
-        "Edward Hughes planned for the generations after him. His son William Lewis Hughes sat in Parliament for Wallingford "
-        "from 1802 to 1826 and again from 1830 to 1831, and in 1831 was created Baron Dinorben. He died in 1852, and his "
+        "Edward Hughes planned for the generations after him. His son, Lord Dinorben, who had sat for Wallingford "
+        "from 1802 to 1826 and again from 1830 to 1831, died in 1852, and his "
         "son, the second baron, followed him only eight months later, on 6 October 1852, unmarried. Kinmel then passed to "
         "his cousin Hugh Robert Hughes, under the entail that their grandfather Edward had created.[[cite:f23a-dwb-hrhughes]]",
         "Hugh Robert Hughes was high sheriff of Anglesey in 1855 and of Flintshire in 1871, and in 1871 became lord "
@@ -1140,14 +1140,14 @@ ADD["person:edward-hughes-kinmel"] = dict(
         "â Chwmni India’r Dwyrain, ac erbyn 1800 dywedai fod hanner adnoddau’r fasnach gopr yn ei ddwylo. I bobl Môn ef oedd "
         "Twm Chwarae Teg.[[cite:f23a-dwb-twilliams]]",
         "## Y brawd yn Swydd Gaerhirfryn",
-        "Daeth brawd ieuengaf Edward, Michael, a aned ar 13 Mai 1752, yn gyfoethog yn Swydd Gaerhirfryn ar yr un copr. Roedd "
+        "Daeth Michael, a aned ar 13 Mai 1752, yn gyfoethog yn Swydd Gaerhirfryn ar yr un copr. Roedd "
         "ganddo gyfranddaliadau mewn llongau’n cario glo a mwyn i Amlwch ac oddi yno, yng Nghwmni Llongau Amlwch a Chwmni "
         "Bragdy Amlwch, ac mewn camlesi, glofeydd, chwareli a gweithfeydd brics yn Swydd Gaerhirfryn. Rhwng 1803 a 1806 "
         "cododd Sherdley House ger St Helens; roedd yn un o ynadon mwyaf gweithgar yr ardal, yn ddirprwy-raglaw Swydd "
         "Gaerhirfryn ac yn gyfaill i’r meistr haearn John Wilkinson. Bu farw ar 2 Mai 1825.[[cite:f23a-dwb-mhughes]]",
         "## Cyfyngiad Cinmel",
-        "Cynlluniodd Edward Hughes ar gyfer y cenedlaethau ar ei ôl. Bu ei fab William Lewis Hughes yn aelod seneddol dros "
-        "Wallingford o 1802 i 1826 ac eto o 1830 i 1831, ac yn 1831 fe’i gwnaed yn Farwn Dinorben. Bu farw yn 1852, a "
+        "Cynlluniodd Edward Hughes ar gyfer y cenedlaethau ar ei ôl. Bu farw ei fab, yr Arglwydd Dinorben, a fuasai’n aelod seneddol dros "
+        "Wallingford o 1802 i 1826 ac eto o 1830 i 1831, yn 1852, a "
         "dilynodd ei fab, yr ail farwn, ef ymhen wyth mis yn unig, ar 6 Hydref 1852, yn ddibriod. Aeth Cinmel wedyn i’w "
         "gefnder Hugh Robert Hughes, dan y cyfyngiad etifeddiaeth a greodd eu taid Edward.[[cite:f23a-dwb-hrhughes]]",
         "Bu Hugh Robert Hughes yn siryf Môn yn 1855 ac yn siryf Sir y Fflint yn 1871, ac yn 1871 daeth yn arglwydd raglaw Sir "

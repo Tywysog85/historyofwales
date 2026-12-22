@@ -245,7 +245,7 @@ ADD["person:elaine-morgan"] = dict(
         "fynnai iddo fod yn ‘daith o ddarganfod’, gan uno celfyddyd a gwyddoniaeth gyrfa Elaine Morgan. Ymhlith y rhai a siaradodd y "
         "diwrnod hwnnw roedd Felicity Evans o BBC Cymru, Jane Hutt AS ac aelodau o’i theulu, ei mab Gareth yn eu plith.[[cite:f23c-cvm-statue]]",
         "Daeth y cerflun o ymgyrch Merched Mawreddog Monumental Welsh Women, a geisiai godi pum cerflun i bum Cymraes ar draws Cymru: "
-        "Betty Campbell, Elaine Morgan, yr Arglwyddes Rhondda, Sarah Jane Rees ac Elizabeth Andrews. Ei hun hi oedd yr ail i’w godi, "
+        "Betty Campbell, Elaine Morgan, yr Arglwyddes Rhondda, Sarah Jane Rees ac Elizabeth Andrews. Ei un hi oedd yr ail i’w godi, "
         "ar ôl cerflun Betty Campbell, y fenyw groenddu gyntaf i fod yn brifathrawes yng Nghymru.[[cite:f23c-cvm-statue]]",
         "## O Telelkebir Road i’r efydd",
         "Felly mae merch y pwmpiwr o Telelkebir Road, a gyhoeddodd ei stori gyntaf yn un ar ddeg oed ac a oedd y ferch gyntaf o’i "

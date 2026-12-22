@@ -536,7 +536,7 @@ ADD["person:edmwnd-prys"] = dict(
     cy=[
         "## Caplan a phregethwr",
         "Cyn iddo ymsefydlu ymhlith mynyddoedd Ardudwy gwnaeth Edmwnd Prys ei enw yng Nghaergrawnt. Cofnoda cofrestr y brifysgol iddo ddod i Goleg Sant Ioan fel sizar adeg y Pasg 1565, graddio’n B.A. yn 1567–8, dod yn gymrawd yn 1570 ac yn M.A. yn 1571, ac yn 1575 roedd yn gaplan i Syr Henry Sidney ac yn bregethwr y brifysgol.[[cite:g27-venn-prys]]",
-        "Daeth ei fywiolaethau’n gyflym. Ar 13 Mawrth 1576 fe’i gwnaed yn rheithor Llwydlo, ac ar 6 Tachwedd y flwyddyn honno yn archddiacon Meirionnydd; yn 1580 cafodd Lanenddwyn hefyd, ac ar 8 Hydref 1602 daeth yn ganon Llanelwy. Bu’n briod ddwywaith, ag Elin ac yna â Gwen, o deulu Pengwern.[[cite:pt-prys-dwb]]",
+        "Daeth ei fywoliaethau’n gyflym. Ar 13 Mawrth 1576 fe’i gwnaed yn rheithor Llwydlo, ac ar 6 Tachwedd y flwyddyn honno yn archddiacon Meirionnydd; yn 1580 cafodd Lanenddwyn hefyd, ac ar 8 Hydref 1602 daeth yn ganon Llanelwy. Bu’n briod ddwywaith, ag Elin ac yna â Gwen, o deulu Pengwern.[[cite:pt-prys-dwb]]",
         "## Salm ym mhob gwasanaeth",
         "Mae Maentwrog, lle bu’n byw ac yn pregethu, yn cael ei enw o faen mawr unionsyth ar un gornel o’r eglwys, a godwyd er cof am Dwrog. Gorwedd y pentref yn Nyffryn Ffestiniog ar lan ddeheuol y Dwyryd, a oedd yn fordwyol hyd ato, a rhaeadr Rhaeadr Du gerllaw.[[cite:f16b-lewis-maentwrog]]",
         "Dywed Samuel Lewis, wrth ddisgrifio’r plwyf, mai Edmwnd Prys oedd ei reithor am flynyddoedd lawer, a dywedir iddo fydryddu salm bob tro y cynhaliai wasanaeth yno. Claddwyd ef dan fwrdd y cymun. Ailadeiladwyd yr eglwys a adwaenai yn 1814, gyda thŵr sgwâr bylchog.[[cite:f16b-lewis-maentwrog]]",
