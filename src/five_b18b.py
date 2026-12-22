@@ -480,7 +480,7 @@ ADD["person:carwyn-jones"] = dict(
         "schemes under the 1993 Act.[[cite:f18b-leg-wlm2011]]",
         "For a First Minister brought up in a Cymraeg-speaking family in Bridgend, who had served as minister for "
         "education, culture and Cymraeg, it was a law close to his own life.",
-        "## Pen-y-bont ar Ogwr",
+        "## The Market Town on the Ogmore",
         "The town that gave him his title in the House of Lords has a long story of its own. Samuel Lewis, in 1849, found "
         "Bridgend a thriving market town on both banks of the Ogmore, with Oldcastle on the east bank and Newcastle on the "
         "west, two names taken from early Norman strongholds, and two stone bridges joining them, one a modern bridge of "
@@ -516,7 +516,7 @@ ADD["person:carwyn-jones"] = dict(
         "Bwrdd yr Iaith Gymraeg i ben, ond mae rhai cyrff yn dal i weithredu cynlluniau iaith o dan Ddeddf 1993.[[cite:f18b-leg-wlm2011]]",
         "I Brif Weinidog a fagwyd ar aelwyd Gymraeg ym Mhen-y-bont, ac a fu’n weinidog addysg, diwylliant a’r Gymraeg, "
         "roedd hon yn ddeddf yn agos at ei fywyd ei hun.",
-        "## Pen-y-bont ar Ogwr",
+        "## Y Dref Farchnad ar Lan Ogwr",
         "Mae gan y dref a roddodd iddo ei deitl yn Nhŷ’r Arglwyddi hanes hir ei hun. Yn 1849 cafodd Samuel Lewis "
         "Ben-y-bont yn dref farchnad lewyrchus ar ddwy lan Ogwr, gyda’r Hen Gastell ar y lan ddwyreiniol a’r Castell "
         "Newydd ar y lan orllewinol, dau enw a gymerwyd o gadarnleoedd Normanaidd cynnar, a dwy bont garreg yn eu cysylltu, "

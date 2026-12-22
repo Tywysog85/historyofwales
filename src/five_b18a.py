@@ -724,8 +724,6 @@ ADD["person:d-j-williams"] = dict(
         "at Stephens’ School in Llanybydder, and from 1908 to 1910 he was a pupil-teacher at Llandrillo in Edeyrnion, before "
         "going on to the Old College School in Carmarthen. After graduating at Aberystwyth he won a Meyricke Scholarship in "
         "1916 to Jesus College.[[cite:pm-djw-dwb]]",
-        "At Fishguard he taught English and physical education from 1919 to 1936, and from 1937 until he retired in 1945 he "
-        "taught Welsh.[[cite:pm-djw-dwb]]",
         "## The Parish of Llansawel",
         "The square mile of his stories lay in the old parish of Llansawel, where he was born. Samuel Lewis described it in "
         "1849: a parish eleven miles north of Llandeilo on the road to Lampeter, with 982 people (from the census of 1841) in the hamlets of Edwinsford, "
@@ -764,8 +762,6 @@ ADD["person:d-j-williams"] = dict(
         "Stephens yn Llanybydder, ac o 1908 i 1910 bu’n ddisgybl-athro yn Llandrillo yn Edeirnion, cyn mynd ymlaen i Ysgol yr "
         "Hen Goleg yng Nghaerfyrddin. Wedi graddio yn Aberystwyth enillodd Ysgoloriaeth Meyricke yn 1916 i Goleg yr "
         "Iesu.[[cite:pm-djw-dwb]]",
-        "Yn Abergwaun bu’n dysgu Saesneg ac addysg gorfforol o 1919 i 1936, ac o 1937 nes iddo ymddeol yn 1945 bu’n dysgu "
-        "Cymraeg.[[cite:pm-djw-dwb]]",
         "## Plwyf Llansawel",
         "Yn hen blwyf Llansawel, lle cafodd ei eni, yr oedd milltir sgwâr ei straeon. Disgrifiodd Samuel Lewis ef yn 1849: "
         "plwyf un filltir ar ddeg i’r gogledd o Landeilo ar y ffordd i Lanbedr Pont Steffan, gyda 982 o bobl (yn ôl cyfrifiad 1841) yn nhrefi "

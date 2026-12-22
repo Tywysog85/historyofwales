@@ -89,7 +89,7 @@ LONG["cardigan1145"] = dict(
         "In 1145 Hywel and Cynan led their army to Aberteifi. Brut y Tywysogion, which sets the year as 1144, tells it in a few "
         "strong words:[[cite:ch1-brut-cardigan]]",
         "> And then, Howel, son of Owain, and his brother, Cynan, ravaged Aberteivi; and after there had been a most severe battle, and they had obtained the victory, they returned back, with an immense booty. | Brut y Tywysogion, translated by John Williams ab Ithel",
-        "The Welsh of the chronicle calls it ‘brwydyr arwdost’, a rough and bitter battle.[[cite:ch1-brut-cardigan]] The "
+        "The Cymraeg text of the chronicle calls it ‘brwydyr arwdost’, a rough and bitter battle.[[cite:ch1-brut-cardigan]] The "
         "Dictionary of Welsh Biography says that the brothers tried to storm Cardigan castle itself.[[cite:pm-hywel-dwb]] In the "
         "field the men of Gwynedd won.",
         "Did they take the castle? Here the old writers part company. Samuel Lewis, writing in 1849, read the story as a full "
