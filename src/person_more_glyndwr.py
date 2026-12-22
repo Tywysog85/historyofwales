@@ -72,10 +72,10 @@ CITES["pxw-cat-sw"] = wp("St Swithin, London Stone", "St_Swithin,_London_Stone",
     "Safai’r eglwys ar ochr ogleddol Cannon Street, rhwng Salters’ Hall Court a St Swithin’s Lane; fe’i cofnodwyd gyntaf yn y 13eg ganrif; wedi ei dinistrio yn Nhân Mawr 1666, fe’i hailgodwyd i gynllun Syr Christopher Wren yn 1678; yn y 1820au gosodwyd Carreg Llundain mewn cilfach ym mur deheuol yr eglwys; difrodwyd hi’n ddrwg mewn cyrch awyr yn 1940, a chwalwyd yr eglwys adfeiliedig o’r diwedd yn 1961–1962; daeth y fynwent yn Ardd Eglwys St Swithin, a ail-luniwyd yn 2010, gyda chofeb i Gatrin Glyndŵr a gyflwynwyd hefyd i ddioddefaint pob gwraig a phlentyn mewn rhyfel.")
 ADD["catrin-glyndwr"] = dict(en=[
     "## St Swithin’s",
-    "Catrin was buried with her children at St Swithin’s church in the City of London, the only known resting place of a member of Glyndŵr’s family. Wren’s church there was pulled down after the bombing of the Second World War, and its old churchyard is now a raised public garden. In 2001 the actress Siân Phillips unveiled a sculpture of Gelligaer bluestone, ten feet high, to Catrin’s memory there, dedicated also to the suffering of all women and children in war.[[cite:g46-bbc-catrin-2003,g46-parks-stswithin]]",
+    "St Swithin’s church stood on Cannon Street in the City of London. Wren’s church there was pulled down after the bombing of the Second World War, and its old churchyard, where Catrin’s memorial now stands, is a raised public garden.[[cite:g46-bbc-catrin-2003,g46-parks-stswithin]]",
 ], cy=[
     "## St Swithin",
-    "Claddwyd Catrin gyda’i phlant yn eglwys St Swithin yn Ninas Llundain, yr unig orffwysfa hysbys i aelod o deulu Glyndŵr. Tynnwyd eglwys Wren yno i lawr wedi bomio’r Ail Ryfel Byd, ac mae ei hen fynwent bellach yn ardd gyhoeddus uchel. Yn 2001 dadorchuddiodd yr actores Siân Phillips gerflun o garreg las Gelligaer, deg troedfedd o uchder, er cof am Gatrin yno, wedi’i gyflwyno hefyd i ddioddefaint pob gwraig a phlentyn mewn rhyfel.[[cite:g46-bbc-catrin-2003,g46-parks-stswithin]]",
+    "Safai eglwys St Swithin ar Cannon Street yn Ninas Llundain. Tynnwyd eglwys Wren yno i lawr wedi bomio’r Ail Ryfel Byd, ac mae ei hen fynwent, lle saif cofeb Catrin heddiw, bellach yn ardd gyhoeddus uchel.[[cite:g46-bbc-catrin-2003,g46-parks-stswithin]]",
 ])
 
 # ---------------------------------------------------------------- Gutun Owain
