@@ -1,0 +1,30 @@
+"""Questions People Ask for the cantref of Penweddig (the Cantrefi of Wales section, 22 Dec 2026), from the page's own text."""
+
+FAQ = {
+    "place-cantref-penweddig.html": [
+        ("Where was the cantref of Penweddig?",
+         "Penweddig was the northernmost of the four cantrefi of Ceredigion. It ran from the Dyfi in the north to the Ystwyth in the south, and from the sea at Aberystwyth to the moorland of Plynlimon on the east. Because the Ystwyth gave it a clear southern border, it was the one cantref of Ceredigion whose name was in common use. Its other name was Y Cantref Gwarthaf, ‘the uppermost cantref’.",
+         "Ble roedd cantref Penweddig?",
+         "Penweddig oedd y mwyaf gogleddol o bedwar cantref Ceredigion. Ymestynnai o afon Dyfi yn y gogledd hyd afon Ystwyth yn y de, ac o’r môr yn Aberystwyth hyd weundir Pumlumon yn y dwyrain. Am fod afon Ystwyth yn rhoi ffin ddeheuol glir iddo, hwn oedd yr unig gantref yng Ngheredigion yr oedd ei enw ar arfer cyffredin. Ei enw arall oedd Y Cantref Gwarthaf, ‘y cantref uchaf’."),
+        ("What were the commotes of Penweddig?",
+         "Three, in a row from north to south: Genau’r Glyn, north of the Clarach and reaching the Dyfi; Perfedd, ‘the middle’, between the Clarach and the Rheidol, which took in Llanbadarn Fawr and its manor of Y Faenor; and Creuddyn, between the Rheidol and the Ystwyth, out of which the old borough of Aberystwyth was carved.",
+         "Beth oedd cymydau Penweddig?",
+         "Tri, mewn rhes o’r gogledd i’r de: Genau’r Glyn, i’r gogledd o Glarach hyd at Ddyfi; Perfedd, ‘y canol’, rhwng Clarach a Rheidol, a oedd yn cynnwys Llanbadarn Fawr a’i maenor, y Faenor; a Chreuddyn, rhwng Rheidol ac Ystwyth, y torrwyd hen fwrdeistref Aberystwyth ohono."),
+        ("Why was Llanbadarn Fawr so important?",
+         "Llanbadarn Fawr was a clas of the first rank, founded by Saint Padarn, once the seat of a bishop and the mother church of all Penweddig. In the eleventh century Sulien the Wise, born there in 1011 and twice Bishop of St Davids, made it a school of learning; his son Rhygyfarch wrote the Latin Life of Saint David about 1090, and the cleric of Llanbadarn kept the chronicle now embodied in Brut y Tywysogion.",
+         "Pam roedd Llanbadarn Fawr mor bwysig?",
+         "Roedd Llanbadarn Fawr yn glas o’r radd flaenaf, a sefydlwyd gan Sant Padarn, a fu unwaith yn sedd esgob ac yn fam-eglwys Penweddig gyfan. Yn yr unfed ganrif ar ddeg gwnaeth Sulien Ddoeth, a aned yno yn 1011 ac a fu ddwywaith yn esgob Tyddewi, hi’n ysgol dysg; ysgrifennodd ei fab Rhygyfarch Fuchedd Ladin Dewi Sant tua 1090, a chlerigwr Llanbadarn a gadwodd y cronicl sydd bellach ym Mrut y Tywysogion."),
+        ("What is the link between Penweddig and Taliesin?",
+         "In the story of Taliesin, Gwyddno’s weir stood on the strand between the Dyfi and Aberystwyth, and there Elffin son of Gwyddno found the baby Taliesin in a leather bag. In the hills of Genau’r Glyn, on Pen Sarn Ddu in the parish of Llanfihangel Genau’r Glyn, is Bedd Taliesin, ‘Taliesin’s grave’, a stone chest set in a ring of stones, where Welsh tradition holds that the bard was laid to rest.",
+         "Beth yw’r cysylltiad rhwng Penweddig a Thaliesin?",
+         "Yn Hanes Taliesin safai cored Gwyddno ar y traeth rhwng Dyfi ac Aberystwyth, ac yno y cafodd Elffin fab Gwyddno y baban Taliesin mewn cwd lledr. Ym mryniau Genau’r Glyn, ar Ben Sarn Ddu ym mhlwyf Llanfihangel Genau’r Glyn, mae Bedd Taliesin, cist garreg mewn cylch o feini, lle rhoddwyd y bardd i orwedd yn ôl traddodiad Cymru."),
+        ("Who held the castle of Aberystwyth?",
+         "Gilbert fitz Richard built the first castle, at Tanycastell in the Ystwyth valley, in 1110. Owain Gwynedd and Cadwaladr took it in 1136, and after 1143 the stronghold moved to the mouth of the Rheidol. The Lord Rhys won all Penweddig in 1153; Llywelyn the Great rebuilt the castle in 1208; Edward I rebuilt it after 1277; the princes of the South took it in 1282; and Owain Glyndŵr held it from 1404 to 1408.",
+         "Pwy a ddaliodd gastell Aberystwyth?",
+         "Cododd Gilbert fab Richard y castell cyntaf, yn Nhan-y-castell yn nyffryn Ystwyth, yn 1110. Cipiodd Owain Gwynedd a Chadwaladr ef yn 1136, ac wedi 1143 symudodd yr amddiffynfa i aber Rheidol. Enillodd yr Arglwydd Rhys Benweddig gyfan yn 1153; ailgododd Llywelyn Fawr y castell yn 1208; ailgododd Edward I ef wedi 1277; cipiodd tywysogion y De ef yn 1282; a daliodd Owain Glyndŵr ef o 1404 hyd 1408."),
+        ("What became of the cantref of Penweddig?",
+         "When the cantrefi gave way to the shire, Penweddig became part of Cardiganshire. Its land lay in the hundred of Genau’r Glyn and in part of the hundred of Ilar, and the great parish of Llanbadarn Fawr, about fifteen miles long and six broad, stretched across both, with Aberystwyth, once called Llanbadarn Gaerog, as a chapelry within it.",
+         "Beth fu hanes cantref Penweddig wedyn?",
+         "Pan ildiodd y cantrefi i’r sir, daeth Penweddig yn rhan o Sir Aberteifi. Gorweddai ei dir yn hwndrwd Genau’r Glyn ac mewn rhan o hwndrwd Ilar, ac ymestynnai plwyf mawr Llanbadarn Fawr, tua phymtheg milltir o hyd a chwech o led, dros y ddau, gydag Aberystwyth, a elwid gynt yn Llanbadarn Gaerog, yn gapelaeth o’i fewn."),
+    ],
+}
