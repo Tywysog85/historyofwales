@@ -1479,6 +1479,7 @@ cy/lleoedd/hawarden-old-castle	6816	26	0	0	10	345	9	1
 cy/lleoedd/hay-castle	6595	34	0	0	10	410	10	1
 cy/lleoedd/hay-tump	3680	23	0	0	10	192	10	1
 cy/lleoedd/hen-domen	5948	28	0	0	10	343	10	1
+cy/lleoedd/henblas-and-the-stone-of-malltraeth	6930	36	0	0	6	287	11	1
 cy/lleoedd/hendre-waelod-and-llety-r-filiast	6795	31	0	0	6	319	10	1
 cy/lleoedd/hendrefor-and-the-stones-of-cwm-cadnant	7450	35	0	0	6	360	10	1
 cy/lleoedd/hendy-castle	6361	29	0	0	10	279	9	1
@@ -1660,6 +1661,8 @@ cy/lleoedd/st-michaels-college-llandaff	5747	30	1	0	6	298	8	1
 cy/lleoedd/st-quintins-castle	6573	29	0	0	10	353	9	1
 cy/lleoedd/stadiwm	7803	46	0	0	5	519	15	1
 cy/lleoedd/standing-stones-of-glynllifon	7345	32	0	0	7	403	10	1
+cy/lleoedd/standing-stones-of-llanfechell	7997	31	0	0	7	420	11	1
+cy/lleoedd/standing-stones-of-the-alaw	6895	35	0	0	7	371	11	1
 cy/lleoedd/stdavids	10271	66	0	0	7	492	41	1
 cy/lleoedd/stfagans	6955	53	0	0	4	277	30	1
 cy/lleoedd/stilltud-church	6391	36	0	0	7	354	9	1
@@ -2329,6 +2332,8 @@ cy/mabinogion/peredur	4948	26	1	0	6	132	12	1
 cy/mabinogion/pwyll	3686	29	1	0	8	33	12	1
 cy/mabinogion/rhonabwy	5417	25	1	0	6	205	11	1
 cy/mabinogion/taliesin	5541	25	1	0	7	148	13	1
+cy/oesoedd/ancient	8199	42	0	0	6	284	73	1
+cy/oesoedd/britons	5736	66	0	0	7	19	109	1
 cy/oesoedd/ancient	8177	42	0	0	6	284	72	1
 cy/oesoedd/ancient	8143	42	0	0	6	284	71	1
 cy/oesoedd/britons	5637	66	0	0	7	19	105	1
@@ -3873,6 +3878,7 @@ cy/trefi/abergavenny	3809	26	0	0	4	154	14	1
 cy/trefi/abergele	6086	37	0	0	4	220	17	1
 cy/trefi/abermule	7291	41	0	0	4	323	16	1
 cy/trefi/aberystwyth	4992	41	0	0	4	233	29	1
+cy/trefi/amlwch	6112	28	0	0	4	280	19	1
 cy/trefi/amlwch	6116	28	0	0	4	280	19	1
 cy/trefi/amlwch	6108	28	0	0	4	280	19	1
 cy/trefi/ammanford	5984	29	0	0	4	292	16	1
@@ -3910,6 +3916,7 @@ cy/trefi/cardiff	9060	59	0	0	4	380	37	1
 cy/trefi/cardigan	6077	40	0	0	4	260	17	1
 cy/trefi/carew	6661	30	0	0	4	388	18	1
 cy/trefi/carmarthen	4280	37	0	0	4	168	25	1
+cy/trefi/cemaes	5374	27	0	0	4	250	15	1
 cy/trefi/cemaes	5380	27	0	0	4	250	14	1
 cy/trefi/cemaes	5368	27	0	0	4	250	14	1
 cy/trefi/chepstow	7210	35	0	0	4	373	16	1
@@ -4168,6 +4175,8 @@ en/3d/harlech	305	1	0	0	0	0	2	1
 en/3d/pentre-ifan	304	1	0	0	0	0	2	1
 en/3d/strata-florida	321	1	0	0	0	0	2	1
 en/3d/sycharth	370	1	0	0	0	0	2	1
+en/ages/ancient	8314	42	0	0	6	292	73	1
+en/ages/britons	6087	66	0	0	7	19	109	1
 en/ages/ancient	8287	42	0	0	6	292	72	1
 en/ages/ancient	8250	42	0	0	6	292	71	1
 en/ages/britons	5970	66	0	0	7	19	105	1
@@ -7138,6 +7147,7 @@ en/places/hawarden-old-castle	7121	26	0	0	10	345	9	1
 en/places/hay-castle	6731	34	0	0	10	410	10	1
 en/places/hay-tump	3807	23	0	0	10	192	10	1
 en/places/hen-domen	6269	28	0	0	10	343	10	1
+en/places/henblas-and-the-stone-of-malltraeth	7098	36	0	0	6	287	11	1
 en/places/hendre-waelod-and-llety-r-filiast	6859	31	0	0	6	319	10	1
 en/places/hendrefor-and-the-stones-of-cwm-cadnant	7411	35	0	0	6	360	10	1
 en/places/hendy-castle	6833	29	0	0	10	279	9	1
@@ -7319,6 +7329,8 @@ en/places/st-michaels-college-llandaff	5912	30	1	0	6	298	8	1
 en/places/st-quintins-castle	6955	29	0	0	10	353	9	1
 en/places/stadiwm	7702	46	0	0	5	519	15	1
 en/places/standing-stones-of-glynllifon	7494	32	0	0	7	403	10	1
+en/places/standing-stones-of-llanfechell	8007	31	0	0	7	420	11	1
+en/places/standing-stones-of-the-alaw	7031	35	0	0	7	371	11	1
 en/places/stdavids	10838	66	0	0	7	492	41	1
 en/places/stfagans	7244	53	0	0	4	277	30	1
 en/places/stilltud-church	6834	36	0	0	7	354	9	1
@@ -8015,6 +8027,7 @@ en/towns/abergavenny	4014	26	0	0	4	154	14	1
 en/towns/abergele	6424	37	0	0	4	220	17	1
 en/towns/abermule	7881	41	0	0	4	323	16	1
 en/towns/aberystwyth	5210	41	0	0	4	233	29	1
+en/towns/amlwch	6770	28	0	0	4	280	19	1
 en/towns/amlwch	6769	28	0	0	4	280	19	1
 en/towns/amlwch	6760	28	0	0	4	280	19	1
 en/towns/ammanford	6351	29	0	0	4	292	16	1
@@ -8052,6 +8065,7 @@ en/towns/cardiff	9366	59	0	0	4	380	37	1
 en/towns/cardigan	6554	40	0	0	4	260	17	1
 en/towns/carew	7410	30	0	0	4	388	18	1
 en/towns/carmarthen	4503	37	0	0	4	168	25	1
+en/towns/cemaes	5682	27	0	0	4	250	15	1
 en/towns/cemaes	5680	27	0	0	4	250	14	1
 en/towns/cemaes	5670	27	0	0	4	250	14	1
 en/towns/chepstow	7537	35	0	0	4	373	16	1

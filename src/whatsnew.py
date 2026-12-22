@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-22", "Henblas and the Standing Stones of North Anglesey", "Henblas a Meini Hirion Gogledd Môn",
+     "More Monuments of Wales: the great stones of the Henblas burial chamber above the Cefni and the Malltraeth standing stone, the Llanfechell triangle with Bodewryd, Werthyr and Pen-yr-Orsedd, and the standing stones of the Alaw valley, Tregwehelydd, Glan Alaw and Capel Soar.",
+     "Rhagor o Henebion Cymru: meini mawr siambr gladdu Henblas uwchben afon Cefni a maen hir Malltraeth, triongl Llanfechell gyda Bodewryd, Werthyr a Phen-yr-Orsedd, a meini hirion dyffryn Alaw, Tregwehelydd, Glan Alaw a Chapel Soar.",
+     "place-standing-stones-of-llanfechell.html"),
     ("2026-12-23", "Tenby: the Page Has Grown", "Dinbych-y-pysgod: Mae’r Dudalen wedi Tyfu",
      "The page on Tenby has grown into a full story with new photos: the little fort of the fish, St Mary's and its merchants, Robert Recorde and Augustus and Gwen John.",
      "Mae’r dudalen am Dinbych-y-pysgod wedi tyfu’n stori lawn gyda lluniau newydd: caer fach y pysgod, eglwys y Santes Fair a’i masnachwyr, Robert Recorde ac Augustus a Gwen John.",
