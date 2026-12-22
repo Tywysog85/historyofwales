@@ -496,7 +496,7 @@ CITES["mm-brut-1233"] = brut("1201-1240", "the year 1233",
 
 LONG["monmouth-castle"] = dict(
     en=[
-        "Castell Trefynwy stands on a low hill above the meeting of two rivers, the Wye and the Monnow, at the eastern gate of Wales.[[cite:mm-ggat-hlca,mm-cadw-visit]] Only a few walls are left: the ruin of a twelfth-century Great Tower and a thirteenth-century hall, tucked away in a lane off the main street.[[cite:mm-cadw-visit]] Yet few castles in Wales have seen so much. A Breton lord founded a priory beside it, the greatest writer on the old kings of Britain grew up in its shadow, the Earl Marshal and the allies of Llywelyn Fawr fought beneath its walls, and in 1386 a king was born in its tower.[[cite:mm-lloyd-wihenoc,g07-dwb-geoffrey,mm-wend-1233,g09-cadw-monmouthcastle]]",
+        "Monmouth Castle stands on a low hill above the meeting of two rivers, the Wye and the Monnow, at the eastern gate of Wales.[[cite:mm-ggat-hlca,mm-cadw-visit]] Only a few walls are left: the ruin of a twelfth-century Great Tower and a thirteenth-century hall, tucked away in a lane off the main street.[[cite:mm-cadw-visit]] Yet few castles in Wales have seen so much. A Breton lord founded a priory beside it, the greatest writer on the old kings of Britain grew up in its shadow, the Earl Marshal and the allies of Llywelyn Fawr fought beneath its walls, and in 1386 a king was born in its tower.[[cite:mm-lloyd-wihenoc,g07-dwb-geoffrey,mm-wend-1233,g09-cadw-monmouthcastle]]",
         "|| Roman fort | Blestium, in the Antonine Itinerary[[cite:mm-ggat-hlca]]",
         "|| Castle founded | by William fitz Osbern, before 1071[[cite:mm-ggat-hlca,cs-lloyd-375]]",
         "|| Priory | founded by Wihenoc the Breton, for St Florent of Saumur[[cite:mm-lloyd-wihenoc]]",

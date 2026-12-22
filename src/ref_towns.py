@@ -100,7 +100,7 @@ TOWNS = {
     "Under the Great Orme, whose Bronze Age copper mines are among the largest in the world.[[cite:orme-antiquity,orme-gsl,orme-guinness]] The seaside resort was laid out in the 1850s.",
     "O dan y Gogarth, y mae ei fwyngloddiau copr o Oes yr Efydd ymhlith y mwyaf yn y byd.[[cite:orme-antiquity,orme-gsl,orme-guinness]] Cynlluniwyd y dref glan môr yn yr 1850au.", ["place-orme.html", "story-copper-kingdom.html"]),
   T("Llanrwst", "Llanrwst", "church of Saint Grwst", "llan Grwst",
-    "Gwydir Chapel holds the stone coffin of Llywelyn the Great, brought from Aberconwy, and the bridge is said to be by Inigo Jones.",
+    "Gwydir Chapel holds the stone coffin of Llywelyn the Great, brought from Aberconwy, and the bridge was built from a plan by Inigo Jones.",
     "Yng Nghapel Gwydir mae arch garreg Llywelyn Fawr, a ddygwyd o Aberconwy, a dywedir mai Inigo Jones a gynlluniodd y bont.", ["person-llywelyn-fawr.html", "story-dolgarrog-1925.html"]),
   T("Betws-y-Coed", "Betws-y-Coed", "the prayer-house in the wood", "y betws yn y coed",
     "A village of the old drovers’ road that became the first artists’ colony in Britain in the 1840s.",

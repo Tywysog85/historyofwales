@@ -484,8 +484,8 @@ LONG["southern-royal-seats"] = dict(
         "is protected by law as the castle of the prince and poet.[[cite:srs-gh-tafolwern,srs-cw-tafolwern]]",
         "Its story is full of change. After Madog died in 1160 Owain Gwynedd took Cyfeiliog. In 1162 Hywel ab Ieuaf, lord "
         "of Arwystli, seized the castle by a trick, and the chronicle says Owain Gwynedd fell into such grief that nothing "
-        "could comfort him. He led an army into Arwystli as far as Llandinam, turned on the three hundred men who "
-        "followed him to the banks of the Severn, and came home and rebuilt the castle.[[cite:srs-brut-1161,srs-lloyd-1162]] "
+        "could comfort him. He led an army into Arwystli as far as Llandinam, turned on the three hundred men of Arwystli who "
+        "pursued him to the banks of the Severn, and came home and rebuilt the castle.[[cite:srs-brut-1161,srs-lloyd-1162]] "
         "By 1165 it was back in the hands of Owain Cyfeiliog. In 1167 Owain Gwynedd and the Lord Rhys won it again, and "
         "Tafolwern was given to Rhys, ‘as it was said to have appertained to his dominion’, a sign of how the old borders "
         "of Deheubarth reached up towards the Dovey. Owain Cyfeiliog soon won his lands back.[[cite:srs-brut-1166,srs-cw-tafolwern]]",
@@ -493,7 +493,7 @@ LONG["southern-royal-seats"] = dict(
         "Strata Marcella beside the Severn, and the monks were given the grange of Talerddig in Cyfeiliog, among the wide "
         "grazing grounds near the head of the Severn. Around 1195 he handed his rule to his son Gwenwynwyn, retired to his "
         "abbey and died there in 1197.[[cite:srs-lloyd-strata-marcella,srs-dwb-owain]] Tafolwern stayed a seat of his "
-        "line: Gwenwynwyn held it after him, and it is last heard of in 1244, when his grandson Gruffudd ap Gwenwynwyn was "
+        "line: Gwenwynwyn held it after him, and it is last heard of in 1244, when Owain’s grandson Gruffudd ap Gwenwynwyn was "
         "shut up there.[[cite:srs-gh-tafolwern,srs-lloyd-afan-later]]",
         "-> person-owain-cyfeiliog.html | Owain Cyfeiliog, prince and poet of Powys",
         "-> place-mathrafal.html | Mathrafal, the chief court of Powys",
@@ -561,7 +561,7 @@ LONG["southern-royal-seats"] = dict(
         "## Deheubarth: Craig Gwrtheyrn, the Fort of Gwrtheyrn",
         "About four miles south of Castell Hywel, beside the Teifi near Llandysul, rises a steep hill called Craig "
         "Gwrtheyrn, Gwrtheyrn’s rock. It carries the name of one of the first great kings of the Britons after Rome. "
-        "Gwrtheyrn Gwrtheneu, whom the English call Vortigern, began his reign, by the reckoning of the Historia "
+        "Gwrtheyrn Gwrthenau, whom the English call Vortigern, began his reign, by the reckoning of the Historia "
         "Brittonum, in AD 425.[[cite:p3-wcd-gwrtheyrn]] He was, says the translator of the Historia, said to have been "
         "king of the Dimetae, the people of Dyfed, ‘entirely a Briton’, and the native Britons stood behind "
         "him.[[cite:srs-historia]]",
@@ -715,7 +715,7 @@ LONG["southern-royal-seats"] = dict(
         "y gyfraith fel castell y tywysog a’r bardd.[[cite:srs-gh-tafolwern,srs-cw-tafolwern]]",
         "Mae ei hanes yn llawn newid. Wedi marw Madog yn 1160 cymerodd Owain Gwynedd Gyfeiliog. Yn 1162 cipiodd Hywel ab "
         "Ieuaf, arglwydd Arwystli, y castell drwy ystryw, a dywed y cronicl i Owain Gwynedd syrthio i’r fath dristwch na "
-        "allai dim ei gysuro. Arweiniodd fyddin i Arwystli hyd at Landinam, troi ar y tri chant o wŷr a’i dilynodd hyd lannau "
+        "allai dim ei gysuro. Arweiniodd fyddin i Arwystli hyd at Landinam, troi ar y tri chant o wŷr Arwystli a’i hymlidiodd hyd lannau "
         "Hafren, a dod adref ac ailgodi’r castell.[[cite:srs-brut-1161,srs-lloyd-1162]] Erbyn 1165 roedd yn ôl yn nwylo "
         "Owain Cyfeiliog. Yn 1167 enillodd Owain Gwynedd a’r Arglwydd Rhys ef eto, a rhoddwyd Tafolwern i Rys, ‘gan y "
         "dywedid ei fod yn perthyn i’w arglwyddiaeth ef’, arwydd o sut yr estynnai hen ffiniau Deheubarth i fyny tua Dyfi. "
@@ -724,7 +724,7 @@ LONG["southern-royal-seats"] = dict(
         "Ystrad Marchell ger Hafren, a chafodd y mynaich faenor Talerddig yng Nghyfeiliog, ymhlith y porfeydd eang ger "
         "blaenau Hafren. Tua 1195 trosglwyddodd ei lywodraeth i’w fab Gwenwynwyn, ymneilltuo i’w abaty a marw yno yn "
         "1197.[[cite:srs-lloyd-strata-marcella,srs-dwb-owain]] Arhosodd Tafolwern yn sedd i’w linach: Gwenwynwyn a’i daliodd "
-        "ar ei ôl, a chlywir amdano olaf yn 1244, pan gaewyd ei ŵyr Gruffudd ap Gwenwynwyn i mewn yno.[[cite:srs-gh-tafolwern,srs-lloyd-afan-later]]",
+        "ar ei ôl, a chlywir amdano olaf yn 1244, pan gaewyd ŵyr Owain, Gruffudd ap Gwenwynwyn, i mewn yno.[[cite:srs-gh-tafolwern,srs-lloyd-afan-later]]",
         "-> person-owain-cyfeiliog.html | Owain Cyfeiliog, tywysog a bardd Powys",
         "-> place-mathrafal.html | Mathrafal, prif lys Powys",
         "-> person-gwenwynwyn.html | Gwenwynwyn, tywysog Powys",
@@ -787,7 +787,7 @@ LONG["southern-royal-seats"] = dict(
         "-> person-hywel-ab-owain.html | Hywel ab Owain Gwynedd, bardd a thywysog",
         "## Deheubarth: Craig Gwrtheyrn, Caer Gwrtheyrn",
         "Tua phedair milltir i’r de o Gastell Hywel, ger Teifi wrth Landysul, cyfyd bryn serth a elwir Craig "
-        "Gwrtheyrn. Mae’n dwyn enw un o frenhinoedd mawr cyntaf y Brythoniaid wedi Rhufain. Dechreuodd Gwrtheyrn Gwrtheneu "
+        "Gwrtheyrn. Mae’n dwyn enw un o frenhinoedd mawr cyntaf y Brythoniaid wedi Rhufain. Dechreuodd Gwrtheyrn Gwrthenau "
         "ei deyrnasiad, yn ôl cyfrif yr Historia Brittonum, yn 425 OC.[[cite:p3-wcd-gwrtheyrn]] Dywedid, medd cyfieithydd yr "
         "Historia, ei fod yn frenin y Demetae, pobl Dyfed, ‘yn Frython yn llwyr’, a safai’r Brythoniaid brodorol y tu ôl "
         "iddo.[[cite:srs-historia]]",

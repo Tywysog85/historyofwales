@@ -1074,7 +1074,7 @@ ADD["place:talacharn"] = dict(
         "## Laugharne in 1849",
         "Lewis also described the town as it stood in the years after Griffith Jones. It had 2,010 people in the parish, 1,389 of them in the township. It lay on level ground, closed in on every side but the sea by high wooded hills, and was made up chiefly of one long, wide street, crossed by a shorter one that led down to the Cors.[[cite:f28b-lewis-laugharne]]",
         "He counted it one of the cleanest and best built towns in south Wales, with a reading-room for its people. Its little port was a creek of Llanelli, sending out butter and corn. The market was held on Friday, and fairs on 6 May and 28 September.[[cite:f28b-lewis-laugharne]]",
-        "So the Laugharne that Dylan Thomas found in 1938 was a town that had kept its old ways. The burgesses still met under the charter, and the Corporation that Sir Guy’s grant began has carried on without a break to the present day.[[cite:f28b-lewis-laugharne,g03-laugharne-corp]]",
+        "So the Laugharne that Dylan Thomas found in 1938 was a town that had kept its old ways, and its burgesses still met under Sir Guy’s charter.[[cite:f28b-lewis-laugharne,g03-laugharne-corp]]",
     ],
     cy=[
         "## Y dref uwchben y Coran",
@@ -1086,7 +1086,7 @@ ADD["place:talacharn"] = dict(
         "## Talacharn yn 1849",
         "Disgrifiodd Lewis y dref hefyd fel yr oedd yn y blynyddoedd wedi Griffith Jones. Roedd 2,010 o bobl yn y plwyf, 1,389 ohonynt yn y drefgordd. Gorweddai ar dir gwastad, wedi’i chau i mewn ar bob ochr ond y môr gan fryniau uchel coediog, a’i gwneud gan mwyaf o un stryd hir, lydan, a stryd fyrrach ar ei thraws a arweiniai i lawr at y Cors.[[cite:f28b-lewis-laugharne]]",
         "Fe’i cyfrifai’n un o drefi glanaf a gorau eu hadeiladwaith yn ne Cymru, gydag ystafell ddarllen i’w phobl. Cilfach o borthladd Llanelli oedd ei phorthladd bach, yn anfon menyn ac ŷd allan. Cynhelid y farchnad ar ddydd Gwener, a ffeiriau ar 6 Mai a 28 Medi.[[cite:f28b-lewis-laugharne]]",
-        "Felly roedd y Talacharn a gafodd Dylan Thomas yn 1938 yn dref a gadwodd ei hen ffyrdd. Cyfarfyddai’r bwrdeisiaid dan y siarter o hyd, ac mae’r Gorfforaeth a ddechreuodd gyda rhodd Syr Guy wedi parhau’n ddi-dor hyd heddiw.[[cite:f28b-lewis-laugharne,g03-laugharne-corp]]",
+        "Felly roedd y Talacharn a gafodd Dylan Thomas yn 1938 yn dref a gadwodd ei hen ffyrdd, a’i bwrdeisiaid yn dal i gyfarfod dan siarter Syr Guy.[[cite:f28b-lewis-laugharne,g03-laugharne-corp]]",
     ],
 )
 
