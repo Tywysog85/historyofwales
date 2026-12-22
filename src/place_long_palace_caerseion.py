@@ -304,7 +304,7 @@ LONG["caerseion"] = dict(
         "of Conovium, in the neighbouring parish of Caerhun. He gave the name of the river as thought to come from cyn, "
         "‘chief’, and wy, ‘river’.[[cite:csn-lewis]] Fenton, standing on the summit in 1810, had strong reasons, he said, "
         "to believe that the fort itself was the place called Caer Gyffin.[[cite:csn-fenton]]",
-        "In 1185, Lewis wrote, Llywelyn ab Iorwerth founded a Cistercian abbey here, Aberconwy. When Edward I came, he "
+        "The abbey’s own chronicle records that the Cistercian abbey of Aberconwy was founded on 24 July 1186, and that Llywelyn ab Iorwerth gave it wide liberties and ample possessions and was buried before its high altar.[[cite:cw-register]] When Edward I came, he "
         "began his great castle near the site of the monastery in 1283 and moved the monks up the valley to Maenan; the "
         "town walls with their towers and five gates still stand.[[cite:csn-lewis]] Degannwy was not raised again: Edward "
         "chose to build at Conwy instead.[[cite:g05-cadw-deganwy]] Through all of it the mountain stayed with the town. In "
@@ -483,7 +483,7 @@ LONG["caerseion"] = dict(
         "Gyfin oedd enw’r lle gynt, a thybid iddo godi o adfeilion y gaer Rufeinig Conovium, ym mhlwyf cyfagos Caerhun. "
         "Credid, meddai, fod enw’r afon yn dod o cyn, ‘pennaf’, a wy, ‘afon’.[[cite:csn-lewis]] Roedd gan Fenton, yn sefyll ar "
         "y copa yn 1810, resymau cryfion, meddai, dros gredu mai’r gaer ei hun oedd y lle a elwid Caer Gyffin.[[cite:csn-fenton]]",
-        "Yn 1185, ysgrifennodd Lewis, sefydlodd Llywelyn ab Iorwerth abaty Sistersaidd yma, Aberconwy. Pan ddaeth Edward I, "
+        "Mae cronicl yr abaty ei hun yn cofnodi i abaty Sistersaidd Aberconwy gael ei sefydlu ar 24 Gorffennaf 1186, ac i Lywelyn ab Iorwerth roi iddo ryddid helaeth ac eiddo eang a chael ei gladdu o flaen ei allor fawr.[[cite:cw-register]] Pan ddaeth Edward I, "
         "dechreuodd ei gastell mawr ger safle’r fynachlog yn 1283 a symud y mynachod i fyny’r dyffryn i Faenan; mae muriau’r "
         "dref â’u tyrau a’u pum porth yn sefyll o hyd.[[cite:csn-lewis]] Ni chodwyd Degannwy eto: dewisodd Edward adeiladu yng "
         "Nghonwy yn lle hynny.[[cite:g05-cadw-deganwy]] Drwy’r cyfan arhosodd y mynydd gyda’r dref. Yn nyddiau Lewis roedd "

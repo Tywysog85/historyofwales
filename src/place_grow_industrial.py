@@ -35,14 +35,14 @@ CITES["pg-merthyrtown-wiki"] = wp("Merthyr Tydfil", "Merthyr_Tydfil",
     "Merthyr Tudful; cyrhaeddodd y boblogaeth 51,949 yn 1861; yng nghyfrifiad 1891 roedd 68.4 y cant o’r 110,569 o drigolion yn siarad Cymraeg fel arfer; agorodd cwmni Hoover ei ffatri peiriannau golchi ym Mhentre-bach yn Hydref 1948, gan gyflogi 350 o bobl ar y dechrau a bron 5,000 erbyn canol y 1970au; mae traphont Cefn Coed, y drydedd fwyaf yng Nghymru, yn adeilad rhestredig Gradd II ar Lwybr Taf, sy’n cysylltu Caerdydd ag Aberhonddu; mae Clwb Pêl-droed Tref Merthyr, ‘y Merthyron’, yn chwarae ar Barc Penydarren; ymhlith ei phobl nodedig mae’r paffwyr Johnny Owen (1956–1980) a Howard Winstone, a’r dylunydd Laura Ashley, a aned ym Merthyr.")
 
 GROW["merthyr"] = dict(en=[
-    "## A Welsh-speaking town",
+    "## The largest town in Wales",
     "In 1801 Merthyr, with some 7,000 people, was the largest town in Wales, and it stayed the largest until about 1860, though it lacked even piped water and toilets.[[cite:te-rhyd-museum,g09-mw-rhydycar]]",
     "## After the iron",
     "On 12 October 1948 Hoover opened its washing machine factory at Pentrebach, a great step towards new kinds of work in the valley after the long unemployment that followed the fall of the iron industry.[[cite:g72-pcw-hoover]]",
     "## Viaducts, boxers and the Martyrs",
     "The Cefn Coed viaduct, fifteen arches on a curve, 235 metres long and built in 1866, now carries the Taff Trail. Among the people of Merthyr are the boxers Howard Winstone and Johnny Owen, and the designer Laura Ashley was born in Dowlais.[[cite:g72-coflein-cefnviaduct,g72-cadw-cefnviaduct,g15-bbc-winstone,g72-dwb-johnnyowen,g56-dwb-lashley]]",
 ], cy=[
-    "## Tref Gymraeg ei hiaith",
+    "## Tref fwyaf Cymru",
     "Yn 1801 Merthyr, gyda rhyw 7,000 o bobl, oedd y dref fwyaf yng Nghymru, ac arhosodd felly hyd tua 1860, er nad oedd ganddi hyd yn oed ddŵr pibell na thoiledau.[[cite:te-rhyd-museum,g09-mw-rhydycar]]",
     "## Wedi’r haearn",
     "Ar 12 Hydref 1948 agorodd Hoover ei ffatri peiriannau golchi ym Mhentre-bach, cam mawr tuag at waith o fathau newydd yn y cwm wedi’r diweithdra hir a ddilynodd gwymp y diwydiant haearn.[[cite:g72-pcw-hoover]]",
@@ -116,14 +116,14 @@ CITES["pg-blackbook-wiki"] = wp("Black Book of Carmarthen", "Black_Book_of_Carma
 
 GROW["library"] = dict(en=[
     "## Robert Vaughan’s Hengwrt",
-    "The heart of the Peniarth manuscripts was gathered by Robert Vaughan of Hengwrt, near Dolgellau, who lived from about 1592 to 1667. The collection stayed at Hengwrt until 1859, when it passed by will to William Watkin Edward Wynne of Peniarth, and Sir John Williams’s purchase of the Hengwrt-Peniarth library helped bring the National Library to Aberystwyth.[[cite:g72-dwb-rvaughan,nlw-black]]",
+    "The heart of the Peniarth manuscripts was gathered by Robert Vaughan of Hengwrt, near Dolgellau, who lived from about 1592 to 1667.[[cite:g72-dwb-rvaughan,nlw-black]]",
     "Its treasures include Peniarth MS 6, of the second half of the thirteenth century, which holds the earliest fragments of Branwen and Manawydan from the Four Branches of the Mabinogi, and the Book of Taliesin, copied by a single scribe in the first half of the fourteenth century.[[cite:nlw-pen6,nlw-taliesin]]",
     "## Peniarth Manuscript 1",
     "The Black Book of Carmarthen is numbered Peniarth MS 1. It is thought to be the work of a single scribe writing at different times of his life before and about 1250, which makes it one of the earliest surviving manuscripts written wholly in Welsh, on 54 leaves of vellum only 17 by 12.5 centimetres. Its name comes from the colour of its binding and from the Priory of St John at Carmarthen.[[cite:g03-nlw-black,g05-bbc-black2015]]",
     "Sir John Price found it with the treasurer of St Davids Cathedral. It is the first Welsh text to name Arthur and Myrddin, and among its poems are Englynion y Beddau, the Stanzas of the Graves. In 2015 Professor Paul Russell and Myriah Williams of Cambridge used ultraviolet light to bring back writing and drawings erased from its margins in the sixteenth century, among them two faces and a page of medieval Welsh verse not seen before.[[cite:nlw-black,g05-bbc-black2015,g28-bb-beddau]]",
 ], cy=[
     "## Hengwrt Robert Vaughan",
-    "Casglwyd calon llawysgrifau Peniarth gan Robert Vaughan o Hengwrt, ger Dolgellau, a fu fyw o tua 1592 hyd 1667. Arhosodd y casgliad yn Hengwrt hyd 1859, pan aeth trwy ewyllys i William Watkin Edward Wynne o Beniarth, a bu pryniant Syr John Williams o lyfrgell Hengwrt-Peniarth yn help i ddod â’r Llyfrgell Genedlaethol i Aberystwyth.[[cite:g72-dwb-rvaughan,nlw-black]]",
+    "Casglwyd calon llawysgrifau Peniarth gan Robert Vaughan o Hengwrt, ger Dolgellau, a fu fyw o tua 1592 hyd 1667.[[cite:g72-dwb-rvaughan,nlw-black]]",
     "Ymhlith ei thrysorau mae Llawysgrif Peniarth 6, o ail hanner y drydedd ganrif ar ddeg, sy’n cynnwys y darnau cynharaf o Branwen a Manawydan o Bedair Cainc y Mabinogi, a Llyfr Taliesin, a gopïwyd gan un ysgrifydd yn hanner cyntaf y bedwaredd ganrif ar ddeg.[[cite:nlw-pen6,nlw-taliesin]]",
     "## Llawysgrif Peniarth 1",
     "Llawysgrif Peniarth 1 yw Llyfr Du Caerfyrddin. Credir mai gwaith un ysgrifydd ydyw, yn ysgrifennu ar wahanol adegau yn ei fywyd cyn tua 1250 ac o gwmpas hynny, sy’n ei gwneud yn un o’r llawysgrifau cynharaf sydd wedi goroesi a ysgrifennwyd yn gyfan gwbl yn Gymraeg, ar 54 dalen o femrwn dim ond 17 wrth 12.5 centimetr. Daw ei enw o liw ei rwymiad ac o Briordy Sant Ioan yng Nghaerfyrddin.[[cite:g03-nlw-black,g05-bbc-black2015]]",

@@ -205,7 +205,7 @@ LONG["trefignath-chambered-tomb"] = dict(
 # ======================================================================================================
 LONG["lligwy-burial-chamber"] = dict(
     en=[
-        "In a quiet field near Moelfre, on the east coast of Anglesey, lies a tomb with one of the biggest roofs in Britain. The capstone of the Lligwy burial chamber weighs some 25 tons, one of the biggest in Britain, and it still rests on the low stones its builders set beneath it.[[cite:d3s-cadw-lligwy,d3s-coflein-lligwy]]",
+        "In a quiet field near Moelfre, on the east coast of Anglesey, lies a tomb with one of the biggest roofs in Britain. The capstone of the Lligwy burial chamber weighs some 25 tons, and it still rests on the low stones its builders set beneath it.[[cite:d3s-cadw-lligwy,d3s-coflein-lligwy]]",
         "|| Built | New Stone Age, late in the period[[cite:d3s-cadw-lligwy,d3s-coflein-lligwy]]",
         "|| Kind | Chambered tomb with one huge capstone[[cite:d3s-coflein-lligwy]]",
         "|| Capstone | About 5.9 by 5.2 metres, 1.1 metres thick[[cite:d3s-coflein-lligwy]]",
@@ -235,7 +235,7 @@ LONG["lligwy-burial-chamber"] = dict(
         "So within a few hundred yards a visitor can walk from a tomb of the first farmers to a village of the Britons in Roman times and on to a church of the age of the princes.",
         "## Moelfre and the Morris Brothers",
         "The tomb lies in the old parish of Penrhos Lligwy. In 1841 it had 524 people and fine quarries of Mona marble, shipped from Dulas to London and Liverpool.[[cite:t3d-lewis-penrhoslligwy]]",
-        "It was the birthplace of Lewis Morris, antiquary, poet and man of science, who surveyed the coast of Wales for the Admiralty and left a great store of manuscripts. His brother Richard oversaw the printing of two editions of the Welsh Bible.[[cite:t3d-lewis-penrhoslligwy]] The Dictionary of Welsh Biography calls Lewis Morris an exceptionally patriotic Welshman and one of the foremost benefactors of his people.[[cite:lr3-dwb-lmorris]]",
+        "Here, at Pentrerianell, Lewis Morris, antiquary, poet and man of science, lived with his parents as a young man.[[cite:lr3-dwb-lmorris]] He surveyed the coast of Wales for the Admiralty and left a great store of manuscripts. His brother Richard oversaw the printing of two editions of the Welsh Bible.[[cite:t3d-lewis-penrhoslligwy]] The Dictionary of Welsh Biography calls Lewis Morris an exceptionally patriotic Welshman and one of the foremost benefactors of his people.[[cite:lr3-dwb-lmorris]]",
         "Close by are the village of Moelfre and the church of Llanallgo, which Thomas Morgan says was dedicated to Gallgo, a son of Caw, and built in the seventh century. The great ship Royal Charter was lost near here on 26 October 1859.[[cite:t3d-morgan-llanallgo]]",
         "## An Island of Tombs",
         "Lligwy is one of many tombs of the first farmers on Anglesey. On Holy Island, Trefignath was built in three stages over 1,500 years.[[cite:d3s-cadw-trefignath]] In the south of the island, Barclodiad y Gawres and Bryn Celli Ddu are the best passage tombs in Wales, part of a way of building that linked Brittany, Cornwall, Wales, southern Scotland and Ireland across the sea some 5,500 years ago.[[cite:g40-nmw-tombs]]",
@@ -257,7 +257,7 @@ LONG["lligwy-burial-chamber"] = dict(
         "-> person-lewis-morris.html | Lewis Morris",
     ],
     cy=[
-        "Mewn cae tawel ger Moelfre, ar arfordir dwyreiniol Môn, gorwedd beddrod ag un o’r toeau mwyaf ym Mhrydain. Mae maen capan siambr gladdu Llugwy yn pwyso tua 25 tunnell, un o’r mwyaf ym Mhrydain, ac mae’n dal i orffwys ar y meini isel a osododd ei adeiladwyr oddi tano.[[cite:d3s-cadw-lligwy,d3s-coflein-lligwy]]",
+        "Mewn cae tawel ger Moelfre, ar arfordir dwyreiniol Môn, gorwedd beddrod ag un o’r toeau mwyaf ym Mhrydain. Mae maen capan siambr gladdu Llugwy yn pwyso tua 25 tunnell, ac mae’n dal i orffwys ar y meini isel a osododd ei adeiladwyr oddi tano.[[cite:d3s-cadw-lligwy,d3s-coflein-lligwy]]",
         "|| Codwyd | Oes Newydd y Cerrig, yn hwyr yn y cyfnod[[cite:d3s-cadw-lligwy,d3s-coflein-lligwy]]",
         "|| Math | Beddrod siambr ag un maen capan anferth[[cite:d3s-coflein-lligwy]]",
         "|| Maen capan | Tua 5.9 wrth 5.2 metr, 1.1 metr o drwch[[cite:d3s-coflein-lligwy]]",
@@ -287,7 +287,7 @@ LONG["lligwy-burial-chamber"] = dict(
         "Felly o fewn ychydig gannoedd o lathenni gall ymwelydd gerdded o feddrod y ffermwyr cyntaf i bentref y Brythoniaid yn oes Rhufain ac ymlaen i eglwys o oes y tywysogion.",
         "## Moelfre a’r Brodyr Morris",
         "Mae’r beddrod yn hen blwyf Penrhos Lligwy. Yn 1841 roedd ynddo 524 o bobl a chwareli gwych o farmor Môn, a gludid o Ddulas i Lundain a Lerpwl.[[cite:t3d-lewis-penrhoslligwy]]",
-        "Yma y ganed Lewis Morris, hynafiaethydd, bardd a gwyddonydd, a fapiodd arfordir Cymru i’r Morlys a gadael trysorfa fawr o lawysgrifau. Goruchwyliodd ei frawd Richard argraffu dau argraffiad o’r Beibl Cymraeg.[[cite:t3d-lewis-penrhoslligwy]] Mae’r Bywgraffiadur yn galw Lewis Morris yn Gymro eithriadol o wlatgar ac yn un o gymwynaswyr pennaf ei bobl.[[cite:lr3-dwb-lmorris]]",
+        "Yma, ym Mhentrerianell, y bu Lewis Morris, hynafiaethydd, bardd a gwyddonydd, yn byw gyda’i rieni yn ŵr ifanc.[[cite:lr3-dwb-lmorris]] Mapiodd arfordir Cymru i’r Morlys a gadael trysorfa fawr o lawysgrifau. Goruchwyliodd ei frawd Richard argraffu dau argraffiad o’r Beibl Cymraeg.[[cite:t3d-lewis-penrhoslligwy]] Mae’r Bywgraffiadur yn galw Lewis Morris yn Gymro eithriadol o wlatgar ac yn un o gymwynaswyr pennaf ei bobl.[[cite:lr3-dwb-lmorris]]",
         "Gerllaw mae pentref Moelfre ac eglwys Llanallgo, a gysegrwyd, medd Thomas Morgan, i Allgo, un o feibion Caw, ac a godwyd yn y seithfed ganrif. Collwyd y llong fawr Royal Charter gerllaw ar 26 Hydref 1859.[[cite:t3d-morgan-llanallgo]]",
         "## Ynys o Feddrodau",
         "Mae Llugwy yn un o lawer o feddrodau’r ffermwyr cyntaf ym Môn. Ar Ynys Gybi, codwyd Trefignath mewn tri cham dros 1,500 o flynyddoedd.[[cite:d3s-cadw-trefignath]] Yn ne’r ynys, Barclodiad y Gawres a Bryn Celli Ddu yw beddau cyntedd gorau Cymru, rhan o ffordd o adeiladu a gysylltai Lydaw, Cernyw, Cymru, de’r Alban ac Iwerddon dros y môr tua 5,500 o flynyddoedd yn ôl.[[cite:g40-nmw-tombs]]",
@@ -456,7 +456,7 @@ LONG["carn-menyn-bluestones"] = dict(
         "## Coetan Arthur",
         "Below the western crags of Carn Menyn lies a much ruined cairn, roughly round, about 15 metres across and 1.5 metres high. At its centre a capstone about 3 metres long rests over the fallen stones of a chamber. It is a burial place of the New Stone Age or the Bronze Age.[[cite:d3s-coflein-carnmenyn-cairn]]",
         "Its other name is Coetan Arthur, King Arthur’s quoit, as C. T. Barker recorded in his study of the chambered tombs of south-west Wales.[[cite:d3s-coflein-carnmenyn-cairn]] Many cromlechs in Wales bear that name.[[cite:g40-lloyd-cromlech]]",
-        "These hills are rich in King Arthur. On the Golden Road along the ridge lies Bedd Arthur, an eye-shaped ring of stones said to be his resting place.[[cite:g44-pcnp-goldenroad]] In Culhwch and Olwen, Arthur and his warriors hunt the great boar Twrch Trwyth from Porth Clais into the Preseli Hills, and at Cwm Cerwyn the boar killed four of Arthur’s champions and Gwydre, Arthur’s own son.[[cite:g1a-culhwch3,g2b-gwy-heneb]] The National Park still says that hunt today, through Nevern and Cwm Cerwyn, as part of the story of these hills.[[cite:d3s-pcnp-preseli]]",
+        "These hills are rich in King Arthur. On the Golden Road along the ridge lies Bedd Arthur, an eye-shaped ring of stones said to be his resting place.[[cite:g44-pcnp-goldenroad]] In Culhwch and Olwen, Arthur and his warriors hunt the great boar Twrch Trwyth from Porth Clais into the Preseli Hills, and at Cwm Cerwyn the boar killed four of Arthur’s champions and Gwydre, Arthur’s own son.[[cite:g1a-culhwch3,g2b-gwy-heneb]] The National Park still tells of that hunt today, through Nevern and Cwm Cerwyn, as part of the story of these hills.[[cite:d3s-pcnp-preseli]]",
         "## The Ringing Rocks",
         "The rocks of Carn Menyn have one more wonder. A study by the Royal College of Art tested thousands of stones on the ridge and found that a high proportion of them ring when they are struck. ‘They ring just like a bell’, said Paul Devereux, who led the work.[[cite:g44-bbc-ringingrocks]]",
         "## The Golden Road and Foel Drygarn",

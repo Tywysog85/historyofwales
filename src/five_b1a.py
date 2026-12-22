@@ -23,8 +23,7 @@ _c("f1a-cisp-prtt1", ("Early inscribed stones database", "Cronfa ddata’r arysg
 ADD["place:chirk"] = dict(
     en=[
         "## Sir Thomas Myddelton",
-        "All of this grew up in the shadow of the castle, and the castle’s modern story begins with one man. The Sir Thomas Myddelton who bought Chirk in 1595 was the fourth son of Richard Myddelton, governor of Denbigh Castle. Apprenticed to a London grocer, he rose to be sheriff of London, a knight in 1603 and Lord Mayor in 1613, yet he stayed in close touch with Wales and sat in Parliament for Merionethshire in 1597.[[cite:g27-dwb-myddelton]]",
-        "At the end of his life he joined Rowland Heylyn in paying for the first portable Welsh Bible, of 1630, and he died on 12 August 1631.[[cite:g27-dwb-myddelton]] His family stayed for four hundred years, until so many visitors came, some 80,000 a year, that the Myddeltons at last left their private rooms in the castle.[[cite:g75-dp-chirk]]",
+        "The Sir Thomas Myddelton who bought Chirk in 1595 was the fourth son of Richard Myddelton, governor of Denbigh Castle. He had been apprenticed to a London grocer, and he died on 12 August 1631.[[cite:g27-dwb-myddelton]]",
         "## The Black Book of Chirk",
         "The castle also gave its name to one of the treasures of Welsh law. The Black Book of Chirk, written in the 1200s, is the earliest collection of the laws of Hywel Dda; it is kept today in the National Library of Wales, and J. Gwenogvryn Evans published an edition of it in 1909.[[cite:g24-mj-chirk]]",
         "## The canal and the castle",
@@ -33,8 +32,7 @@ ADD["place:chirk"] = dict(
     ],
     cy=[
         "## Syr Thomas Myddelton",
-        "Tyfodd hyn i gyd yng nghysgod y castell, ac mae hanes diweddar y castell yn dechrau gydag un dyn. Roedd y Syr Thomas Myddelton a brynodd y Waun yn 1595 yn bedwerydd mab i Richard Myddelton, llywodraethwr Castell Dinbych. Fe’i prentisiwyd i groser yn Llundain, a chododd i fod yn siryf Llundain, yn farchog yn 1603 ac yn Arglwydd Faer yn 1613, ond cadwodd gysylltiad agos â Chymru ac eisteddodd yn y Senedd dros Sir Feirionnydd yn 1597.[[cite:g27-dwb-myddelton]]",
-        "Ar ddiwedd ei oes ymunodd â Rowland Heylyn i dalu am y Beibl Cymraeg cludadwy cyntaf, yn 1630, a bu farw ar 12 Awst 1631.[[cite:g27-dwb-myddelton]] Arhosodd ei deulu am bedwar can mlynedd, nes i gymaint o ymwelwyr ddod, rhyw 80,000 y flwyddyn, nes i’r Myddeltoniaid o’r diwedd adael eu hystafelloedd preifat yn y castell.[[cite:g75-dp-chirk]]",
+        "Roedd y Syr Thomas Myddelton a brynodd y Waun yn 1595 yn bedwerydd mab i Richard Myddelton, llywodraethwr Castell Dinbych. Fe’i prentisiwyd i groser yn Llundain, a bu farw ar 12 Awst 1631.[[cite:g27-dwb-myddelton]]",
         "## Llyfr Du’r Waun",
         "Rhoddodd y castell ei enw hefyd i un o drysorau cyfraith Cymru. Llyfr Du’r Waun, a ysgrifennwyd yn y 1200au, yw’r casgliad cynharaf o gyfreithiau Hywel Dda; fe’i cedwir heddiw yn Llyfrgell Genedlaethol Cymru, a chyhoeddodd J. Gwenogvryn Evans argraffiad ohono yn 1909.[[cite:g24-mj-chirk]]",
         "## Y gamlas a’r castell",
@@ -78,7 +76,6 @@ ADD["place:library"] = dict(
     en=[
         "## The first librarian",
         "Treasures like these needed keepers, and the first of them shaped the Library for a generation. The Library’s first librarian was John Ballinger, born at Pontnewynydd in 1860, who had made Cardiff’s public library one of the best in England and Wales. Appointed in 1908, he saw the Library open at Aberystwyth on 1 January 1909, and it flourished greatly under his care until he retired in 1930, the year he was knighted.[[cite:g22-dwb-ballinger]]",
-        "Sir John Williams, its chief founder, was a minister’s son from Gwynfe in Carmarthenshire who became physician to the royal family. He was the Library’s first president from 1907, and when he died in 1926 he left it a very large sum of money and the rest of his books.[[cite:pi-sjw-dwb]]",
         "## Books for all Wales",
         "The work Ballinger began goes on today. As the legal deposit library of Wales, the Library may claim a copy of every book, map, magazine and newspaper published in Britain and Ireland.[[cite:g22-walescom-nlw]] Its west and south fronts are faced in Portland stone and Cornish granite.[[cite:g22-coflein-nlw]]",
         "In 2013 the Book of Aneirin, written about 1265 and holding the Gododdin, became the last of the Four Ancient Books of Wales to be put online by the Library.[[cite:g05-bbc-aneirin2013]] In 2016 the Nanteos Cup, said to have come from Strata Florida, went on show here,[[cite:e5-nlw-nanteos]] and in October 2025 a permanent exhibition of the Welsh Women’s Peace Petition opened, with its oak chest.[[cite:pz-nlw-exhibition]]",
@@ -86,7 +83,6 @@ ADD["place:library"] = dict(
     cy=[
         "## Y llyfrgellydd cyntaf",
         "Roedd angen ceidwaid ar drysorau fel hyn, a’r cyntaf ohonynt a luniodd y Llyfrgell am genhedlaeth. Llyfrgellydd cyntaf y Llyfrgell oedd John Ballinger, a aned ym Mhontnewynydd yn 1860, ac a wnaethai lyfrgell gyhoeddus Caerdydd yn un o’r goreuon yng Nghymru a Lloegr. Fe’i penodwyd yn 1908, a gwelodd y Llyfrgell yn agor yn Aberystwyth ar 1 Ionawr 1909, a ffynnodd yn fawr dan ei ofal nes iddo ymddeol yn 1930, y flwyddyn y cafodd ei urddo’n farchog.[[cite:g22-dwb-ballinger]]",
-        "Roedd Syr John Williams, ei phrif sylfaenydd, yn fab i weinidog o Wynfe yn Sir Gaerfyrddin a ddaeth yn feddyg i’r teulu brenhinol. Ef oedd llywydd cyntaf y Llyfrgell o 1907, a phan fu farw yn 1926 gadawodd iddi swm mawr iawn o arian a gweddill ei lyfrau.[[cite:pi-sjw-dwb]]",
         "## Llyfrau i Gymru gyfan",
         "Mae’r gwaith a ddechreuodd Ballinger yn parhau heddiw. Fel llyfrgell adnau cyfreithiol Cymru, caiff y Llyfrgell hawlio copi o bob llyfr, map, cylchgrawn a phapur newydd a gyhoeddir ym Mhrydain ac Iwerddon.[[cite:g22-walescom-nlw]] Mae ei ffryntiau gorllewinol a deheuol wedi’u hwynebu â cherrig Portland a gwenithfaen Cernyw.[[cite:g22-coflein-nlw]]",
         "Yn 2013 Llyfr Aneirin, a ysgrifennwyd tua 1265 ac sy’n cynnwys y Gododdin, oedd yr olaf o Bedwar Llyfr Hynafol Cymru i’w roi ar-lein gan y Llyfrgell.[[cite:g05-bbc-aneirin2013]] Yn 2016 aeth Cwpan Nanteos, y dywedir iddo ddod o Ystrad Fflur, i’w arddangos yma,[[cite:e5-nlw-nanteos]] ac ym mis Hydref 2025 agorodd arddangosfa barhaol o Ddeiseb Heddwch Menywod Cymru, gyda’i chist dderw.[[cite:pz-nlw-exhibition]]",
@@ -107,7 +103,7 @@ ADD["town:town-harlech"] = dict(
         "In the Civil War the castle was held for the king from 1644 by its constable, Colonel William Owen of Brogyntyn. When its garrison, 28 common soldiers with officers, gentlemen and invalids, surrendered to Major-General Thomas Mytton on 15 March 1647, Harlech was the last royalist stronghold of all to fall, and its surrender marked the end of the Civil War.[[cite:ha-tay-civil]]",
         "## Painters, poets and the steepest street",
         "The castle drew the painters: Paul Sandby, J. M. W. Turner, John Varley and John Sell Cotman all came to draw it.[[cite:ha-tay-artists]] The poet Alfred Perceval Graves made his home at Erinfa, near the town, and his son Robert Graves spent time there as a child.[[cite:g72-coflein-erinfa]] Coleg Harlech gave a free, residential ‘second chance’ education to grown men and women from 1927 to 2017, in Wern Fawr, a house built by George Walton in 1908.[[cite:g72-planet-colegharlech]]",
-        "In September 1942 an American P-38 Lightning fighter from Llanbedr came down off the coast near Harlech, and its pilot walked away safely; the plane lies under the sands, the first military aircraft crash site in the United Kingdom to be protected by law.[[cite:g72-cadw-p38]] And Guinness World Records has measured Ffordd Pen Llech at a gradient of 37.45 per cent, making it the steepest street in the world.[[cite:g72-bbc-penllech]]",
+        "In September 1942 an American P-38 Lightning fighter from Llanbedr came down off the coast near Harlech, and its pilot walked away safely; the plane lies under the sands, the first military aircraft crash site in the United Kingdom to be protected by law.[[cite:g72-cadw-p38]] And Guinness World Records measured Ffordd Pen Llech at a gradient of 37.45 per cent in July 2019 and counted it the steepest street in the world until April 2020; it is still one of the steepest anywhere.[[cite:g72-bbc-penllech]]",
     ],
     cy=[
         "## Codi ar y graig",
@@ -121,7 +117,7 @@ ADD["town:town-harlech"] = dict(
         "Yn y Rhyfel Cartref daliwyd y castell dros y brenin o 1644 gan ei gwnstabl, y Cyrnol William Owen o Frogyntyn. Pan ildiodd ei garsiwn, 28 o filwyr cyffredin gyda swyddogion, boneddigion a chleifion, i’r Uwchfrigadydd Thomas Mytton ar 15 Mawrth 1647, Harlech oedd yr olaf oll o gadarnleoedd y brenhinwyr i gwympo, a nododd ei ildio ddiwedd y Rhyfel Cartref.[[cite:ha-tay-civil]]",
         "## Arlunwyr, beirdd a’r stryd fwyaf serth",
         "Denodd y castell yr arlunwyr: daeth Paul Sandby, J. M. W. Turner, John Varley a John Sell Cotman i gyd i’w ddarlunio.[[cite:ha-tay-artists]] Gwnaeth y bardd Alfred Perceval Graves ei gartref yn Erinfa, ger y dref, a threuliodd ei fab Robert Graves amser yno’n blentyn.[[cite:g72-coflein-erinfa]] Rhoddodd Coleg Harlech addysg ‘ail gyfle’ breswyl a rhad ac am ddim i ddynion a menywod mewn oed o 1927 hyd 2017, yn Wern Fawr, tŷ a godwyd gan George Walton yn 1908.[[cite:g72-planet-colegharlech]]",
-        "Ym mis Medi 1942 daeth awyren ymladd P-38 Lightning Americanaidd o Lanbedr i lawr ger yr arfordir yn ymyl Harlech, a cherddodd ei pheilot oddi yno’n ddiogel; mae’r awyren yn gorwedd o dan y tywod, y safle damwain awyren filwrol gyntaf yn y Deyrnas Unedig i’w diogelu drwy gyfraith.[[cite:g72-cadw-p38]] Ac mae Guinness World Records wedi mesur graddiant Ffordd Pen Llech yn 37.45 y cant, gan ei gwneud y stryd fwyaf serth yn y byd.[[cite:g72-bbc-penllech]]",
+        "Ym mis Medi 1942 daeth awyren ymladd P-38 Lightning Americanaidd o Lanbedr i lawr ger yr arfordir yn ymyl Harlech, a cherddodd ei pheilot oddi yno’n ddiogel; mae’r awyren yn gorwedd o dan y tywod, y safle damwain awyren filwrol gyntaf yn y Deyrnas Unedig i’w diogelu drwy gyfraith.[[cite:g72-cadw-p38]] Ac mae Guinness World Records wedi mesur graddiant Ffordd Pen Llech yn 37.45 y cant ym mis Gorffennaf 2019, a’i chyfrif yn stryd fwyaf serth y byd hyd fis Ebrill 2020; mae hi’n dal yn un o’r strydoedd mwyaf serth yn unman.[[cite:g72-bbc-penllech]]",
     ],
 )
 

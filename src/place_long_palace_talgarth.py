@@ -309,7 +309,7 @@ LONG["talgarth"] = dict(
         "lustre’, ordering the kingdom with the greatest care.[[cite:tlg-wade-cognacio]] A manuscript at Jesus College, "
         "Oxford, quoted by Theophilus Jones, gives his reign as running from the year 400 to 450.[[cite:tlg-jones-brychan]] "
         "His father Anlach was buried before the door of the church of Llanspyddid, near Brecon.[[cite:tlg-wade-desitu,tlg-jones-brychan]]",
-        "The storytellers of Brecknock had much to tell of their king. Lloyd recorded their tale of his marvellous ride to "
+        "The storytellers of Brecknock had much to tell of their king. Lloyd recorded their account of his marvellous ride to "
         "meet the hosts of Deheubarth, with the fetter still hanging from his horse’s foot, and of the crushing defeat he "
         "gave the invaders, whose fallen made three great cairns on the field.[[cite:tlg-lloyd-brycheiniog]] To the men of "
         "Brycheiniog he was the founder and defender of their land. The arms of Marchell and Brychan, quartered together, "
@@ -348,7 +348,7 @@ LONG["talgarth"] = dict(
         "playing at dice on the hilltop. Arthur asked whose land it was, and when Gwynllyw answered that it was his, Arthur "
         "and his men came down and drove Brychan’s war-band home to their own country.[[cite:tlg-rees-cadoc]]",
         "So Gwladys went to Gwynllyw’s hall, and in time she became the mother of St Cadog, the great teacher of "
-        "Llancarfan. The Life ends the tale with the names of the two kingdoms: ‘from Gwynlliw, Gwynllwg, and from Brychan, "
+        "Llancarfan. The Life ends the account with the names of the two kingdoms: ‘from Gwynlliw, Gwynllwg, and from Brychan, "
         "Brycheiniog are called’.[[cite:tlg-rees-cadoc]]",
         "-> person-gwynllyw.html | Gwynllyw, king of Gwynllwg",
         "-> person-cadog.html | Cadog, grandson of Brychan",
