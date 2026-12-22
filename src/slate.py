@@ -274,7 +274,7 @@ CITES = dict([
     _src("sl-cadw-segontium", "Cadw", "Cadw", "Segontium Roman Fort",
          "Cadw, Welsh Government", "Cadw, Llywodraeth Cymru",
          "The Roman fort at Caernarfon, founded in AD 77 by Agricola and held for most of the Roman period; the foundations of its buildings are laid out on the hill above the town; free entry.",
-         "Y gaer Rufeinig yng Nghaernarfon, a sefydlwyd yn OC 77 gan Agricola ac a ddaliwyd am y rhan fwyaf o’r cyfnod Rhufeinig; mae sylfeini ei hadeiladau i’w gweld ar y bryn uwchben y dref; mynediad am ddim.",
+         "Y gaer Rufeinig yng Nghaernarfon, a sefydlwyd yn 77 OC gan Agricola ac a ddaliwyd am y rhan fwyaf o’r cyfnod Rhufeinig; mae sylfeini ei hadeiladau i’w gweld ar y bryn uwchben y dref; mynediad am ddim.",
          url="https://cadw.gov.wales/visit/places-to-visit/segontium-roman-fort"),
     _src("sl-museum", "Amgueddfa Cymru", "Amgueddfa Cymru", "National Slate Museum",
          "Amgueddfa Cymru – Museum Wales", "Amgueddfa Cymru",

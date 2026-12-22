@@ -79,7 +79,7 @@ PERSON_LONG = (
   "When the triads name the Three Generous Men of the Island of Britain, Nudd, Mordaf and Rhydderch, they add one line more: ‘and Arthur himself was more generous than the three’. Several of the triads work this way. Three famous men are named, and then Arthur is set above them all.",
 
   "## Culhwch ac Olwen",
-  "Culhwch ac Olwen, written down in Welsh by about 1100, is the oldest full tale of Arthur in any language. Young Culhwch, Arthur’s cousin, rides to Arthur’s court to ask his help in winning Olwen, daughter of the giant Ysbaddaden. He asks his gift in the name of the king’s warriors, and the text names more than two hundred of them, the whole warband of the Island of Britain. Arthur will give him anything, he says, but these:",
+  "Culhwch ac Olwen, written down in Welsh by about 1100, is the oldest full account of Arthur in any language. Young Culhwch, Arthur’s cousin, rides to Arthur’s court to ask his help in winning Olwen, daughter of the giant Ysbaddaden. He asks his gift in the name of the king’s warriors, and the text names more than two hundred of them, the whole warband of the Island of Britain. Arthur will give him anything, he says, but these:",
   "|| His ship | Prydwen",
   "|| His mantle | Gwen",
   "|| His sword | Caledfwlch",

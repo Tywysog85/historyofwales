@@ -113,7 +113,7 @@ FIGS = {
                      ["Snow on the mountain, wind about the bush;", "since the Maker of heaven is my strength,", "is it sleeping that Gwrnerth does?"],
                      ["Eira mynydd, gwynt am y berth;", "gan mai Creawdwr nef yw fy nerth,", "ai cysgu a wna Gwrnerth?"],
                      ("Red Book of Hergest, about 1400", "Llyfr Coch Hergest, tua 1400"), "",
-                     key=("Three hundred years later, in Middle Welsh", "Dri chan mlynedd yn ddiweddarach, mewn Cymraeg Canol")),
+                     key=("Over a century later, in Middle Welsh", "Dros ganrif yn ddiweddarach, mewn Cymraeg Canol")),
     "drudwas-poem": poem(("The englyn of Drudwas", "Englyn Drudwas"),
                          ["Drvdwas ap treffin trin diwrnawd", "gan drallawd ag erddin", "adwy awnaeth ef gysefin", "adar ai lladdodd llwch gwin"],
                          ["Drudwas son of Tryffin, a day of battle,", "in sorrow and in pain;", "he made a breach, as he did of old:",

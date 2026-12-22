@@ -1199,7 +1199,7 @@ def small_fig(ref, cls="w10-pic"):
     """A small picture with its caption and credit, for inside a card or step."""
     p = _parse(ref)
     who = ", ".join(x for x in (_esc(p["by"]), _esc(p["lic"])) if x)
-    return (f'<figure class="{cls}"><img src="{p["small"]}" width="{p["w"]}" height="{p["h"]}" alt="{_esc(p["en"])}" loading="lazy" decoding="async" '
+    return (f'<figure class="{cls}"><img src="{p["small"]}" width="{p["w"]}" height="{p["h"]}" alt="{_esc(p["en"] + "‖" + p["cy"])}" loading="lazy" decoding="async" '
             f'style="object-position:{p["pos"]}"><figcaption>{_bi(_esc(p["en"]), _esc(p["cy"]))} · '
             f'<a href="{COMMONS}File:{_q(p["file"].replace(" ", "_"), safe="")}" target="_blank" rel="noopener">{who + ", " if who else ""}Wikimedia Commons</a></figcaption></figure>')
 

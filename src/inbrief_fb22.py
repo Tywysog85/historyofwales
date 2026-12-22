@@ -17,7 +17,7 @@ BRIEF = {
         cy="A Child’s Christmas in Wales yw stori Dylan Thomas am Nadoligau ei fachgendod yn Abertawe, y dref lle ganed ef yn 1914. Fe’u hadroddodd gyntaf fel Memories of Christmas i Awr y Plant BBC Cymru, a ddarlledwyd ar 16 Rhagfyr 1945, yna unodd ef â Conversation about Christmas, ac argraffwyd y cyfan gan Harper’s Bazaar ym mis Rhagfyr 1950. Recordiodd ef yn Efrog Newydd ar 22 Chwefror 1952. Mae’r eira, Mrs Prothero a’r dynion tân, yr Anrhegion Defnyddiol a Diwerth a’r canwyr carolau i gyd ynddi.",
         about=dict(jobTitle=None, alternateName=["Memories of Christmas"],
                    events=[("Memories of Christmas broadcast on BBC Wales", "1945-12-16", "Wales"),
-                           ("A Child’s Christmas in Wales printed in Harper’s Bazaar", "1950-12", "New York"),
+                           ("A Child’s Memories of a Christmas in Wales printed in Harper’s Bazaar", "1950-12", "New York"),
                            ("Dylan Thomas records the story", "1952-02-22", "New York")],
                    homeLocation=None)),
 }

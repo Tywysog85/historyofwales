@@ -360,7 +360,7 @@ FAQ = {
         ("Why else is Stalling Down remembered?",
          "On 21 March 1795, Alban Eilir, Iolo Morganwg held the first Gorsedd in Wales on Stalling Down near Cowbridge, after the Gorsedd on Primrose Hill in London in 1792. Another was held there in 1995 for its two hundredth anniversary.",
          "Pam arall y cofir Bryn Owain?",
-         "Ar 21 Mawrth 1795, Alban Eilir, cynhaliodd Iolo Morganwg yr Orsedd gyntaf yng Nghymru ar Fryn Owain ger y Bont-faen, wedi’r Orsedd ar Primrose Hill yn Llundain yn 1792. Cynhaliwyd un arall yno yn 1995 i ddathlu dau can mlynedd."),
+         "Ar 21 Mawrth 1795, Alban Eilir, cynhaliodd Iolo Morganwg yr Orsedd gyntaf yng Nghymru ar Fryn Owain ger y Bont-faen, wedi’r Orsedd ar Primrose Hill yn Llundain yn 1792. Cynhaliwyd un arall yno yn 1995 i ddathlu dau gan mlynedd."),
     ],
     "battle-the-long-siege-of-harlech.html": [
         ("How long did the siege of Harlech last?",

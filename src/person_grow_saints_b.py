@@ -87,7 +87,7 @@ GROW["nudd-hael"] = dict(en=[
 GROW["mordaf-hael"] = dict(en=[
     "## The book that keeps his story",
     "The story of Mordaf and the kings of the North is kept in the law books of Gwynedd. The oldest copy is the Black Book of Chirk, Llyfr Du’r Waun, a manuscript of the Welsh laws written in the thirteenth century, on whose blank spaces an elegy to Llywelyn ab Iorwerth by the poet Bleddyn was later written. It was in Robert Vaughan’s collection at Hengwrt, and it is now Peniarth 29 in the National Library of Wales. Aneurin Owen called it Manuscript A of the law of Gwynedd, and J. Gwenogvryn Evans published an edition of it in 1909.[[cite:g45-owen-laws,grant-chirk,g24-mj-chirk]]",
-    "The tale tells how, when Elidir Mwynfawr was killed at Aber Mewydus in Arfon, Mordaf and the other kings of the North came to avenge him and burned the land.[[cite:g45-owen-laws,ps-rhun]]",
+    "The text tells how, when Elidir Mwynfawr was killed at Aber Mewydus in Arfon, Mordaf and the other kings of the North came to avenge him and burned the land.[[cite:g45-owen-laws,ps-rhun]]",
     "## His cousin of the Clyde",
     "Mordaf’s cousin Rhydderch Hael was king of Alt Clut, Dumbarton: Bonedd Gwŷr y Gogledd makes them both grandsons of Cedig.[[cite:ho-bonedd,ps-rhydderch]] Adomnán’s Life of Saint Columba says he was king of Alt Clut and a friend of the saint; by Jocelin’s Life of Kentigern, the king and Saint Kentigern died in the same year; and the Myrddin poems of the Black Book of Carmarthen name him as the victor of Arfderydd.[[cite:ps-rhydderch]]",
     "## The Three Generous Men",

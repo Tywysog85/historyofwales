@@ -49,7 +49,7 @@ CITES = {
                           None),
     "wt-mj-bidiau": _mj("Mary Jones, the Bidiau", "Mary Jones, y Bidiau", "Bit Goch Crib Keilyawc", "h05w",
                         "from the Red Book of Hergest, column 1030", "o Lyfr Coch Hergest, colofn 1030",
-                        "The Welsh of the first Bidiau, as printed by J. Gwenogvryn Evans in 1911.",
+                        "The text of Bidiau I in Cymraeg, as printed by J. Gwenogvryn Evans in 1911.",
                         "Cymraeg y Bidiau cyntaf, fel y’u hargraffwyd gan J. Gwenogvryn Evans yn 1911."),
     "wt-mj-braint": _mj("Mary Jones, Gofara Braint", "Mary Jones, Gofara Braint", "Gofara Braint", "gofara_braint",
                         "from NLW MS 9094 (Robert Vaughan’s notebook) and Peniarth MS 120", "o LlGC MS 9094 (llyfr nodiadau Robert Vaughan) a Llawysgrif Peniarth 120",
