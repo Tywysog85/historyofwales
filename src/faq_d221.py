@@ -120,9 +120,9 @@ FAQ = {
     ],
     'event-strata-florida.html': [
         ('When was Strata Florida founded?',
-         'On 1 June 1164 a colony of white monks from Whitland settled on the little river Fflur, in the upper Teifi valley, on land given by Robert fitz Stephen. Whitland was the first Cistercian house in Wales.',
+         'On 1 June 1164 a colony of white monks from Whitland settled on the little river Fflur, in the upper Teifi valley, on land given by Robert fitz Stephen. Whitland was the first Cistercian house in west Wales.',
          'Pryd y sefydlwyd Ystrad Fflur?',
-         'Ar 1 Mehefin 1164 ymsefydlodd mintai o fynachod gwynion o Hendy-gwyn ar Daf ar afon fach Fflur, ym mlaenau dyffryn Teifi, ar dir a roddwyd gan Robert fitz Stephen. Hendy-gwyn oedd y tŷ Sistersaidd cyntaf yng Nghymru.'),
+         'Ar 1 Mehefin 1164 ymsefydlodd mintai o fynachod gwynion o Hendy-gwyn ar Daf ar afon fach Fflur, ym mlaenau dyffryn Teifi, ar dir a roddwyd gan Robert fitz Stephen. Hendy-gwyn oedd y tŷ Sistersaidd cyntaf yng ngorllewin Cymru.'),
         ('What did the Lord Rhys do for Strata Florida?',
          'In 1165 the Lord Rhys took Ceredigion and took the abbey under his care. He gave the monks far more than they had had before, opening the hills of Pumlumon to their flocks until the bounds of the abbey’s lands reached the Wye.',
          'Beth a wnaeth yr Arglwydd Rhys dros Ystrad Fflur?',

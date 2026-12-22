@@ -86,7 +86,7 @@ CITES["mg-rb-penycoedcae"] = src(
     "attributed to the campaigns of Sextus Julius Frontinus between AD 73 and 78, with the other large camps at "
     "Blaen-cwm-bach and Twyn-y-briddallt.",
     "Gwersyll ymdaith dros dro mawr tua 6½ milltir i’r gorllewin o’r gaer yng Nghaerffili, tua 1,580 wrth 1,030 troedfedd, "
-    "37½ erw; fe’i priodolir i ymgyrchoedd Sextus Julius Frontinus rhwng OC 73 a 78, gyda’r gwersylloedd mawr eraill ym "
+    "37½ erw; fe’i priodolir i ymgyrchoedd Sextus Julius Frontinus rhwng 73 a 78 OC, gyda’r gwersylloedd mawr eraill ym "
     "Mlaen-cwm-bach a Thwyn-y-briddallt.",
     url="https://www.roman-britain.co.uk/places/penycoedcae")
 
@@ -243,17 +243,17 @@ LONG["mynydd-y-gaer"] = dict(
         "Mae Mynydd y Gaer yn gefnen hir, uchel o dir comin ym mryniau Morgannwg, rhyw bum milltir i’r gogledd-ddwyrain o "
         "Ben-y-bont ar Ogwr, rhwng dyffryn Ogwr a’r Clun. Ar ben sbardun sy’n rhedeg tua’r de-ddwyrain ohono saif caer "
         "Coedcae Gaer, a dywedir ar y mynydd mai hon oedd caer Caradog, y brenin a alwai’r Rhufeiniaid yn Caratacus, pan "
-        "arweiniodd y Silwriaid yn erbyn y llengoedd yn y blynyddoedd tua OC 48 i 50.[[cite:mg-coflein-coedcae,lr3-ebk-mynydd]] "
+        "arweiniodd y Silwriaid yn erbyn y llengoedd yn y blynyddoedd tua 48 OC i 50.[[cite:mg-coflein-coedcae,lr3-ebk-mynydd]] "
         "Pa dystiolaeth sydd? Dyna’r cwestiwn a geisiais ei ateb, fesul darn, ar y dudalen hon.",
         "|| Ble | Y bryniau rhwng Pen-y-bont ar Ogwr a Llantrisant, Morgannwg[[cite:mg-coflein-coedcae]]",
         "|| Y gaer | Coedcae Gaer, tua 2½ erw o fewn clawdd mawr, ffos a gwrthglawdd, ar sbardun tua 755 troedfedd uwch y môr[[cite:mg-coflein-coedcae]]",
         "|| Enw ar hen fapiau | Caer Caradog[[cite:lr3-ebk-mynydd]]",
         "|| Ei phobl | Y Silwriaid, Brythoniaid Gwent a Morgannwg[[cite:b3a-guest-silures]]",
-        "|| Y rhyfel | Rhufain yn erbyn y Silwriaid, o tua OC 47 neu 48; Caradog yn eu harwain hyd OC 51[[cite:b3a-guest-silures,b3a-tac12-caradog]]",
+        "|| Y rhyfel | Rhufain yn erbyn y Silwriaid, o tua 47 neu 48 OC; Caradog yn eu harwain hyd 51 OC[[cite:b3a-guest-silures,b3a-tac12-caradog]]",
         "|| Enwau eraill | Mynwent y Milwyr a Rhyd y Milwyr[[cite:mg-coflein-mynwent]]",
         "## Stori’r Mynydd",
         "Stori syml yw hi, ac fe’i trosglwyddwyd ar y mynydd ers amser maith iawn. Pan ddaeth Rhufain tua’r gorllewin wedi "
-        "goresgyniad OC 43, gwrthododd Caradog fab Cynfelyn ymgrymu, ac aeth at y Silwriaid, pobl gryfaf de Cymru. Yma, "
+        "goresgyniad 43 OC, gwrthododd Caradog fab Cynfelyn ymgrymu, ac aeth at y Silwriaid, pobl gryfaf de Cymru. Yma, "
         "yn ucheldir Morgannwg, gwnaeth ei gadarnle ar Fynydd y Gaer, ac oddi yno arweiniodd y rhyfel yn erbyn y "
         "llywodraethwr Ostorius Scapula. Dywedir hefyd mai twmpath ym mhen dwyreiniol y mynydd yw ei fedd, a nodir y gaer ar "
         "y sbardun ar yr hen fapiau â’i enw: Caer Caradog.[[cite:lr3-ebk-mynydd]]",
@@ -262,18 +262,18 @@ LONG["mynydd-y-gaer"] = dict(
         "a geidw’r enwau ar y tir, a’r hyn a ddywed hen hanesion y Brythoniaid. Mae pwysau ei hun i bob darn, ac ar y diwedd "
         "rhof hwy ynghyd.",
         "## Yr Hyn a Gofnododd Rhufain",
-        "Yr unig awdur sy’n adrodd hanes rhyfel Caradog yn fanwl yw’r hanesydd Rhufeinig Tacitus, a ysgrifennai tua OC 116 "
+        "Yr unig awdur sy’n adrodd hanes rhyfel Caradog yn fanwl yw’r hanesydd Rhufeinig Tacitus, a ysgrifennai tua 116 OC "
         "o gofnodion y cyfnod. Nid yw ei lyfr, yr Annales, yn enwi’r un gaer yng ngwlad y Silwriaid, ond mae’n dweud yn blaen "
         "ble roedd Caradog a phwy a arweiniai. Pan ymdeithiodd Ostorius yn eu herbyn, medd Tacitus, roedd y Silwriaid yn "
         "llawn hyder yng ngrym Caradog, a oedd drwy lawer brwydr gyfartal a llawer brwydr lwyddiannus wedi codi ymhell "
         "uwchlaw holl gadfridogion eraill y Brythoniaid.[[cite:b3a-tac12-caradog]]",
         "Felly mae’r darn cyntaf o dystiolaeth yn un cryf, ac mae wedi’i gofnodi: roedd Caradog ymhlith y Silwriaid, ac "
         "ymddiriedent ynddo uwchlaw pob arweinydd arall o blith y Brythoniaid. Mae’r hanesydd Peter Guest, wrth ysgrifennu am "
-        "y Silwriaid Rhufeinig yn 2022, yn gosod eu cyfarfod cyntaf â’r fyddin Rufeinig mor gynnar ag OC 47 neu 48, wrth "
+        "y Silwriaid Rhufeinig yn 2022, yn gosod eu cyfarfod cyntaf â’r fyddin Rufeinig mor gynnar â 47 neu 48 OC, wrth "
         "ymlid Caradog, ac yn dweud i’r Silwriaid wrthsefyll ymdrechion mynych i’w darostwng.[[cite:b3a-guest-silures]] "
-        "Blynyddoedd y stori ar y mynydd, OC 48 i 50, yw’r union flynyddoedd a rydd Rhufain.",
+        "Blynyddoedd y stori ar y mynydd, 48 OC i 50, yw’r union flynyddoedd a rydd Rhufain.",
         "Aiff Tacitus ymlaen i ddweud na arhosodd Caradog am y llengoedd yng ngwlad y Silwriaid. Symudodd y rhyfel drwy "
-        "ystryw i wlad yr Ordofigiaid, pobl canolbarth a gogledd Cymru, ac yno, yn OC 51, safodd ei safiad olaf ar fryn "
+        "ystryw i wlad yr Ordofigiaid, pobl canolbarth a gogledd Cymru, ac yno, yn 51 OC, safodd ei safiad olaf ar fryn "
         "uwchben afon, â rhagfur o gerrig wedi’u pentyrru.[[cite:b3a-tac12-caradog]] Yn y gogledd roedd maes y frwydr olaf "
         "honno, ac ni chafwyd hyd iddo’n sicr erioed. Rhestrodd J. E. Lloyd y bryniau a enwyd amdano, o’r Gaer Ditches ger "
         "Clun i’r Breiddin.[[cite:g37-lloyd-conquest]] Nid yw Mynydd y Gaer yn un ohonynt, ac nid yw’r stori ar y mynydd yn "
@@ -346,17 +346,17 @@ LONG["mynydd-y-gaer"] = dict(
         "## Y Silwriaid na Ildiodd Fyth",
         "P’run a safodd Caradog ei hun ar y rhagfuriau hyn ai peidio, gwnaeth y bobl a’u cododd rywbeth na lwyddodd yr un "
         "bobl arall ym Mhrydain i’w wneud am gyhyd. Ymladdodd y Silwriaid yn erbyn Rhufain am fwy na chwarter canrif. Mae "
-        "Guest yn canfod, erbyn i Frontinus ddod yn llywodraethwr yn OC 73 neu 74, fod milwyr Rhufeinig wedi’u lleoli ers "
+        "Guest yn canfod, erbyn i Frontinus ddod yn llywodraethwr yn 73 neu 74 OC, fod milwyr Rhufeinig wedi’u lleoli ers "
         "hyd at ugain mlynedd mewn caerau o amgylch eu gwlad, yng Nghaerdydd, y Fenni ac ar hyd Wysg a Gwy, gyda chaer lengol "
         "ym Mrynbuga, ac eto nid oedd y Silwriaid wedi’u trechu.[[cite:b3a-guest-silures]]",
         "Gellir gweld olion yr ymgyrch olaf honno ger Mynydd y Gaer. Lai na chwe milltir i’r dwyrain, ym Mhen-y-coedcae "
         "uwchben Pontypridd, gorwedd amlinell gwersyll ymdaith Rhufeinig mawr o 37½ erw, digon mawr i fyddin gyfan ar "
-        "ymdaith, a briodolir i ymgyrch Frontinus yn OC 73 i 78.[[cite:mg-rb-penycoedcae]] Roedd ar Rufain angen byddin o’r "
+        "ymdaith, a briodolir i ymgyrch Frontinus yn 73 OC i 78.[[cite:mg-rb-penycoedcae]] Roedd ar Rufain angen byddin o’r "
         "maint hwnnw yn yr union fryniau hyn, genhedlaeth wedi dal Caradog. Dyma’r arwydd cliriaf sydd o ba mor galed yr "
         "ymladdodd pobl y wlad hon.",
         "## Felly Beth Yw’r Dystiolaeth?",
         "Dyma, felly, yr hyn a ddywed y dystiolaeth, mewn geiriau plaen. Wedi’i gofnodi: arweiniodd Caradog y Silwriaid, "
-        "pobl y bryniau hyn, yn erbyn Rhufain yn y blynyddoedd tua OC 47 i 51, ac ymddiriedent ynddo uwchlaw pob arweinydd "
+        "pobl y bryniau hyn, yn erbyn Rhufain yn y blynyddoedd tua 47 OC i 51, ac ymddiriedent ynddo uwchlaw pob arweinydd "
         "arall o blith y Brythoniaid. Wedi’i gofnodi: rhyfel bryniau, coedydd a chorsydd oedd y rhyfel yn eu gwlad, ac "
         "ymladdodd y Silwriaid ymlaen am genhedlaeth ar ei ôl.[[cite:b3a-tac12-caradog,b3a-tac12-silures,b3a-guest-silures]]",
         "Archaeoleg: mae Coedcae Gaer ar Fynydd y Gaer yn fryngaer gref o oes y Silwriaid, wedi’i chodi’n ofalus ar sbardun "

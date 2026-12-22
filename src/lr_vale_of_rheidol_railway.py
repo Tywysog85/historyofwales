@@ -43,6 +43,8 @@ _K = "lr-vor-"
 
 _HIST = "https://vor.wales/history/"
 _LOCO = "https://vor.wales/locomotives/"
+_TT27 = "https://vor.wales/timetable-fares/"
+_PLAN27 = "https://vor.wales/itineraries/"
 _GASQ = "https://www.gutenberg.org/ebooks/20074"
 _CADW = "https://britishlistedbuildings.co.uk/300010706-devils-bridge-station-pontarfynach"
 _GLTW = "https://www.greatlittletrainsofwales.co.uk/en/railways/vale-of-rheidol"
@@ -89,6 +91,16 @@ CITES = dict([
          "Opened in 1902 to carry lead ore, timber and passengers; the narrow gauge follows the contours with sharp curves and steep gradients; the journey of 11¾ miles takes about an hour each way, climbing 700ft (200m) from Aberystwyth to Devil’s Bridge; trains wait an hour at Devil’s Bridge; engines and carriages built for the line by the Great Western in the 1920s and 1930s; the falls are a 4-minute walk from the station.",
          "Agorwyd yn 1902 i gario mwyn plwm, coed a theithwyr; mae’r lein gul yn dilyn y tir gyda throeon tyn a llethrau serth; mae’r daith o 11¾ milltir yn cymryd tuag awr bob ffordd, gan ddringo 700 troedfedd (200m) o Aberystwyth i Bontarfynach; mae’r trenau’n aros awr ym Mhontarfynach; adeiladwyd yr injans a’r cerbydau i’r lein gan y Great Western yn y 1920au a’r 1930au; mae’r rhaeadrau 4 munud o gerdded o’r orsaf.",
          _GLTW),
+    _src("tt27", "Vale of Rheidol Railway, 2027 timetable", "Rheilffordd Cwm Rheidol, amserlen 2027",
+         "2027 Timetable", "Vale of Rheidol Railway", "Rheilffordd Cwm Rheidol",
+         "For passengers returning on the same train, it departs Devil’s Bridge 45 minutes after arrival.",
+         "I deithwyr sy’n dychwelyd ar yr un trên, mae’n gadael Pontarfynach 45 munud ar ôl cyrraedd.",
+         _TT27),
+    _src("plan27", "Vale of Rheidol Railway, Plan Your Day", "Rheilffordd Cwm Rheidol, cynllunio’r diwrnod",
+         "Plan Your Day", "Vale of Rheidol Railway", "Rheilffordd Cwm Rheidol",
+         "On a yellow timetable day the last train stops for only 30 minutes at Devil’s Bridge before it returns at 17:00.",
+         "Ar ddiwrnod amserlen felen, dim ond 30 munud y mae’r trên olaf yn aros ym Mhontarfynach cyn dychwelyd am 17:00.",
+         _PLAN27),
     _src("bex", "Britain Express, Vale of Rheidol Railway", "Britain Express, Rheilffordd Cwm Rheidol",
          "Vale of Rheidol Railway", "Britain Express", "Britain Express",
          "An Act of 1897 for a narrow-gauge light railway from the lead mines to Aberystwyth; work begun 1901; opened 22 December 1902; passenger service seasonal from 1930; stops today at Llanbadarn, Glanyrafon, Capel Bangor, Nantyronen, Aberffrwd, Rheidol Falls and Rhiwfron, a request stop.",
@@ -233,7 +245,7 @@ P_EN = [
     "The late Peter Rampton saved engines and carriages for the Vale of Rheidol collection, and the trust has given them a home beside exhibits from across the world. The old engine shed of 1938 beside Aberystwyth station, home to the Rheidol engines since 1968, has become a museum. It opened on 23 March 2024 and was officially opened on 3 May 2024, in a space of about 5,000 square feet." + c("radv", "tout"),
     "Among them is Fire Queen, built in 1848 and one of the oldest narrow-gauge engines in the world. Palmerston of the Ffestiniog, which had helped to build the line, was shown there before its overhaul, and the Great Western Dukedog No. 9017 returned from the Bluebell Railway to the shed it had used more than sixty years before." + c("radv"),
     "## The Line Today",
-    "Today the trains still leave Aberystwyth for Devil’s Bridge behind Owain Glyndŵr, Llywelyn and Prince of Wales, more than a hundred years after Swindon built them. They stop at the halts on the way, wait an hour at the top while the passengers walk down to the falls, and then run back down to the sea." + c("loco", "gltw"),
+    "Today the trains still leave Aberystwyth for Devil’s Bridge behind Owain Glyndŵr, Llywelyn and Prince of Wales, more than a hundred years after Swindon built them. They stop at the halts on the way, wait an hour at the top while the passengers walk down to the falls, and then run back down to the sea." + c("loco", "gltw") + " If you’re coming back on the same train in 2027, you have 45 minutes at Devil’s Bridge, or just 30 minutes on the last train on the yellow timetable." + c("tt27", "plan27"),
     "In November 2026 the story turned full circle. The Brecon Mountain Railway, which had bought the line from British Rail in 1989, became part of the Vale of Rheidol Railway, and Llŷr ap Iolo, its chief executive, leads both lines. The Vale of Rheidol will mark its 125th year in 2027." + c("nation"),
     "The Vale of Rheidol Railway was built for lead, and the lead is gone. Yet the line the Szlumpers laid out and Pethick Brothers cut along the hillside in 1901 and 1902 has carried the people of Aberystwyth and their visitors into the hills for more than a century, through two world wars, a string of owners and the end of steam everywhere else on British Rail. Its three Swindon engines carry the names of two princes of Wales and the title of a third, and its tin station at Devil’s Bridge still waits at the top of the climb, as it did on 22 December 1902.",
     "## Further Reading",
@@ -309,7 +321,7 @@ P_CY = [
     "Achubodd y diweddar Peter Rampton injans a cherbydau i gasgliad Cwm Rheidol, ac mae’r ymddiriedolaeth wedi rhoi cartref iddynt ochr yn ochr â phethau o bedwar ban byd. Mae hen sied injans 1938 wrth orsaf Aberystwyth, cartref injans Rheidol ers 1968, wedi dod yn amgueddfa. Agorodd ar 23 Mawrth 2024 a chafodd ei hagor yn swyddogol ar 3 Mai 2024, mewn lle o tua 5,000 troedfedd sgwâr." + c("radv", "tout"),
     "Yn eu plith mae Fire Queen, a adeiladwyd yn 1848 ac un o’r injans cul hynaf yn y byd. Dangoswyd Palmerston o Ffestiniog, a helpodd i adeiladu’r lein, yno cyn ei hailwampio, a dychwelodd Dukedog Rhif 9017 y Great Western o Reilffordd y Bluebell i’r sied a ddefnyddiai fwy na thrigain mlynedd ynghynt." + c("radv"),
     "## Y Lein Heddiw",
-    "Heddiw mae’r trenau’n dal i adael Aberystwyth am Bontarfynach y tu ôl i Owain Glyndŵr, Llywelyn a Prince of Wales, fwy na chan mlynedd wedi i Swindon eu hadeiladu. Maent yn aros yn yr arosfannau ar y ffordd, yn aros awr yn y pen uchaf tra bo’r teithwyr yn cerdded i lawr at y rhaeadrau, ac yna’n rhedeg yn ôl i lawr at y môr." + c("loco", "gltw"),
+    "Heddiw mae’r trenau’n dal i adael Aberystwyth am Bontarfynach y tu ôl i Owain Glyndŵr, Llywelyn a Prince of Wales, fwy na chan mlynedd wedi i Swindon eu hadeiladu. Maent yn aros yn yr arosfannau ar y ffordd, yn aros awr yn y pen uchaf tra bo’r teithwyr yn cerdded i lawr at y rhaeadrau, ac yna’n rhedeg yn ôl i lawr at y môr." + c("loco", "gltw") + " Os ydych chi’n dychwelyd ar yr un trên yn 2027, mae gennych 45 munud ym Mhontarfynach, neu ddim ond 30 munud ar y trên olaf ar yr amserlen felen." + c("tt27", "plan27"),
     "Ym mis Tachwedd 2026 daeth y stori’n gylch cyfan. Daeth Rheilffordd Mynydd Brycheiniog, a brynodd y lein gan British Rail yn 1989, yn rhan o Reilffordd Cwm Rheidol, ac mae Llŷr ap Iolo, ei phrif weithredwr, yn arwain y ddwy lein. Bydd Cwm Rheidol yn nodi ei 125ed blwyddyn yn 2027." + c("nation"),
     "Codwyd Rheilffordd Cwm Rheidol i’r plwm, ac mae’r plwm wedi mynd. Eto mae’r lein a gynlluniodd y Szlumpers ac a dorrodd Pethick Brothers ar hyd ochr y bryn yn 1901 a 1902 wedi cario pobl Aberystwyth a’u hymwelwyr i’r bryniau am fwy na chanrif, drwy ddau ryfel byd, cyfres o berchnogion a diwedd stêm ym mhobman arall ar British Rail. Mae ei thair injan o Swindon yn cario enwau dau o dywysogion Cymru a theitl trydydd, ac mae ei gorsaf dun ym Mhontarfynach yn dal i ddisgwyl ym mhen y dringo, fel y gwnâi ar 22 Rhagfyr 1902.",
     "## Darllen Pellach",

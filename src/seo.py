@@ -131,7 +131,7 @@ TITLES.update(_T); DESCS.update(_D); TITLES_CY.update(_TC)
 
 # First words of a "what they are known for" line that keep their capital after the name and a colon.
 _KEEP_CAP = set("""Alfred’s Arthur’s Augusta British Briton Cadog Cadog’s Cadwaladr Conwy’s Dracula Dracula’r Edward Falklands Germanus Garmon
-Gwerthefyr Hywel I International Jemima Lawrence Llanddowror Llywelyn Lynn MP AS Nobel Nye Olympic Paralympic Oscar Owain Plaid Q Rhodri
+Gwerthefyr Hywel I International Jemima Lawrence Llanddowror Llywelyn Lynn Merv Alfie, MP AS Nobel Nye Olympic Paralympic Oscar Owain Plaid Q Rhodri
 Richard Ryan Sparky Telecoms Tiger Victoria Vortimer Wales’s Welsh Welsh-speaking Woosie Shakespeare Grande Merthyr Total Top Bardd
 King King, Queen Prince Princess Saint Lady Lord Earl Archbishop Emperor Empress Brenin Brenin, Brenhines Tywysog Tywysoges Sant Santes
 Arglwydd Arglwyddes Iarll Archesgob Ymerawdwr Ymerodres Nawddsant Nawddsantes""".split())

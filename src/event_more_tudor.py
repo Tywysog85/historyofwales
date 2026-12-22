@@ -46,7 +46,7 @@ ADD["A Welsh king"] = dict(en=[
     "## The poets’ welcome",
     "When Harri won, it was felt that Wales had recovered her old independence, as the bards had foretold in their prophecies.[[cite:pt-harri-dwb]] The king never forgot his Welsh ties, nor his debt to the men of South Wales, and Welsh courtiers were very numerous at his court.[[cite:pt-harri-dwb]]",
     "## Friends on the road",
-    "From the landing Harri’s men marched to Haverfordwest, where they were received with great enthusiasm.[[cite:g26-pcnp-millbay,g26-polydore]] Gryfyn, ‘a man of high degree’, came over to Harri with his small band, and John Morgan came the same day.[[cite:g26-polydore]] Rhys raised men in the vale of Tywi, 1,500 soldiers from Carmarthenshire by the count of the local historian Alun Lenny, and the two forces joined near Welshpool.[[cite:g26-dwb-rhys,g26-bbc-richardpoem]] From there the march went on to Shrewsbury, and beyond it, at Newport, Sir Gilbert Talbot joined Harri with more than 500 soldiers.[[cite:pt-harri-dwb,g26-polydore]]",
+    "At Haverfordwest the people received Harri with great enthusiasm.[[cite:g26-pcnp-millbay,g26-polydore]] Rhys raised men in the vale of Tywi, 1,500 soldiers from Carmarthenshire by the count of the local historian Alun Lenny, and the two forces joined near Welshpool.[[cite:g26-dwb-rhys,g26-bbc-richardpoem]] From there the march went on to Shrewsbury, and beyond it, at Newport, Sir Gilbert Talbot joined Harri with more than 500 soldiers.[[cite:pt-harri-dwb,g26-polydore]]",
 ], cy=[
     "## Yr ymgais gyntaf",
     "Roedd Harri wedi ceisio unwaith o’r blaen. Hwyliodd ei lynges gyntaf, o bymtheg llong, ar 10 Hydref, a’i chwalu gan storm yr un noson.[[cite:g26-polydore]] Yn ôl yn Llydaw aeth i Rennes, ac yno ar Ddydd Nadolig, mewn eglwys, tyngodd ei ddilynwyr wrogaeth iddo fel petai eisoes yn frenin, ac addunedodd yntau briodi Elisabeth o Efrog wedi iddo ennill y deyrnas.[[cite:g26-polydore]]",
@@ -61,7 +61,7 @@ ADD["A Welsh king"] = dict(en=[
     "## Croeso’r beirdd",
     "Pan enillodd Harri, teimlid bod Cymru wedi adennill ei hen annibyniaeth, fel y daroganodd y beirdd.[[cite:pt-harri-dwb]] Nid anghofiodd y brenin ei gysylltiadau Cymreig na’i ddyled i wŷr y De, ac roedd llawer iawn o Gymry yn ei lys.[[cite:pt-harri-dwb]]",
     "## Cyfeillion ar y ffordd",
-    "O’r lanfa gorymdeithiodd gwŷr Harri i Hwlffordd, lle cawsant groeso brwd.[[cite:g26-pcnp-millbay,g26-polydore]] Daeth Gryfyn, ‘gŵr o radd uchel’, drosodd at Harri gyda’i fintai fechan, a daeth John Morgan yr un diwrnod.[[cite:g26-polydore]] Cododd Rhys wŷr yn nyffryn Tywi, 1,500 o filwyr o sir Gaerfyrddin yn ôl yr hanesydd lleol Alun Lenny, ac ymunodd y ddau lu ger y Trallwng.[[cite:g26-dwb-rhys,g26-bbc-richardpoem]] Oddi yno aeth yr orymdaith ymlaen i Amwythig, a thu hwnt iddi, yn Newport, ymunodd Syr Gilbert Talbot â Harri gyda mwy na 500 o filwyr.[[cite:pt-harri-dwb,g26-polydore]]",
+    "Yn Hwlffordd rhoddodd y bobl groeso brwd i Harri.[[cite:g26-pcnp-millbay,g26-polydore]] Cododd Rhys wŷr yn nyffryn Tywi, 1,500 o filwyr o sir Gaerfyrddin yn ôl yr hanesydd lleol Alun Lenny, ac ymunodd y ddau lu ger y Trallwng.[[cite:g26-dwb-rhys,g26-bbc-richardpoem]] Oddi yno aeth yr orymdaith ymlaen i Amwythig, a thu hwnt iddi, yn Newport, ymunodd Syr Gilbert Talbot â Harri gyda mwy na 500 o filwyr.[[cite:pt-harri-dwb,g26-polydore]]",
 ])
 
 ADD["Victory at Bosworth"] = dict(en=[
@@ -134,11 +134,11 @@ ADD["A prince called Arthur"] = dict(en=[
 
 ADD["Richard Amerike and Cabot"] = dict(en=[
     "## A merchant of Bristol",
-    "His Welsh name was Richard ap Meryk, Richard son of Meryk, and Peter MacDonald writes that he was born in 1445 at the family home, Meryk Court, at Weston-under-Penyard near Ross-on-Wye.[[cite:g26-bbc-macdonald]] He married Lucy Wells and lived for a time at West Camel, near Ilchester, before he moved to Bristol, then the second port of England after London, where he became an important and wealthy man.[[cite:g26-bbc-macdonald]]",
+    "His Welsh name was Richard ap Meryk, Richard son of Meryk, and Peter Macdonald writes that he was born in 1445 at the family home, Meryk Court, at Weston-under-Penyard near Ross-on-Wye.[[cite:g26-bbc-macdonald]] He married Lucy Wells and lived for a time at West Camel, near Ilchester, before he moved to Bristol, then the second port of England after London, where he became an important and wealthy man.[[cite:g26-bbc-macdonald]]",
     "## A generous patron",
-    "When Cabot came to Bristol in 1495, he was introduced to a group of merchants led by Amerike, and they arranged for him to meet Henry VII.[[cite:g26-bbc-macdonald]] Amerike gave more money than anyone else towards building Cabot’s ship, the Matthew.[[cite:g26-bbc-macdonald,g26-bbc-amerike]] He was a wealthy Welsh landowner and merchant, and he lived with his family at Long Ashton.[[cite:g26-bbc-amerike]]",
+    "When Cabot came to Bristol in 1495, he was introduced to a group of merchants led by Amerike, and they arranged for him to meet Henry VII.[[cite:g26-bbc-macdonald]] He was a wealthy Welsh landowner and merchant, and he lived with his family at Long Ashton.[[cite:g26-bbc-amerike]]",
     "## In the king’s service",
-    "In 1486 he was made the King’s Customs Officer at Bristol, and Henry VII encouraged him to send his ships on voyages of discovery.[[cite:g26-bbc-amerike]] He then became one of the two sheriffs of Bristol, from Michaelmas 1503, and he died in office about that December.[[cite:g26-waalt-bristol]]",
+    "Henry VII encouraged him to send his ships on voyages of discovery.[[cite:g26-bbc-amerike]] He then became one of the two sheriffs of Bristol, from Michaelmas 1503, and he died in office about that December.[[cite:g26-waalt-bristol]]",
     "## Down the Wye",
     "There was little good timber near Bristol, so oaks from his family’s estate were felled and floated down the Wye from Ross to Chepstow, then over the Severn and up the Avon to the Bristol dockyard.[[cite:g26-bbc-macdonald]] Chepstow, at the mouth of the Wye, had grown wealthy as a busy port under the Marshals.[[cite:g09-ggat-wye003]]",
     "## The Matthew",
@@ -146,14 +146,14 @@ ADD["Richard Amerike and Cabot"] = dict(en=[
     "## The Cabot Roll",
     "The customs roll of the port of Bristol for 1496–99 records the payment of Cabot’s pension of £20 a year, which Henry VII granted him on 13 December 1497. The roll is kept at Westminster Abbey, and Alfred Hudd published it in 1897, in an edition of 150 copies.[[cite:g26-bris-cabotroll]] The Abbey’s archives had been set in order by Edward Scott, Keeper of the Muniments there from 1891 until his death in 1918.[[cite:g26-wabbey-scott]]",
     "## A name for a new land",
-    "Rodney Broome has argued that America took its name not from Amerigo Vespucci but from Richard Amerike, and that Cabot named the new land after him in gratitude for his help.[[cite:g26-bbc-amerike]] Peter MacDonald goes further: his coat of arms, of stars and stripes, can still be seen in the Lord Mayor’s Chapel on College Green in Bristol, as part of the Poyntz arms, and MacDonald links it with the flag of the United States.[[cite:g26-bbc-macdonald]]",
+    "Rodney Broome has argued that America took its name not from Amerigo Vespucci but from Richard Amerike, and that Cabot named the new land after him in gratitude for his help.[[cite:g26-bbc-amerike]] Peter Macdonald goes further: his coat of arms, of stars and stripes, can still be seen in the Lord Mayor’s Chapel on College Green in Bristol, as part of the Poyntz arms, and Macdonald links it with the flag of the United States.[[cite:g26-bbc-macdonald]]",
 ], cy=[
     "## Masnachwr o Fryste",
-    "Ei enw Cymraeg oedd Richard ap Meryk, Richard fab Meryk, ac yn ôl Peter MacDonald fe’i ganed yn 1445 yng nghartref y teulu, Meryk Court, yn Weston-under-Penyard ger Rhosan ar Wy.[[cite:g26-bbc-macdonald]] Priododd Lucy Wells a bu’n byw am gyfnod yn West Camel, ger Ilchester, cyn symud i Fryste, ail borthladd Lloegr ar ôl Llundain bryd hynny, lle daeth yn ŵr pwysig a chyfoethog.[[cite:g26-bbc-macdonald]]",
+    "Ei enw Cymraeg oedd Richard ap Meryk, Richard fab Meryk, ac yn ôl Peter Macdonald fe’i ganed yn 1445 yng nghartref y teulu, Meryk Court, yn Weston-under-Penyard ger Rhosan ar Wy.[[cite:g26-bbc-macdonald]] Priododd Lucy Wells a bu’n byw am gyfnod yn West Camel, ger Ilchester, cyn symud i Fryste, ail borthladd Lloegr ar ôl Llundain bryd hynny, lle daeth yn ŵr pwysig a chyfoethog.[[cite:g26-bbc-macdonald]]",
     "## Noddwr hael",
-    "Pan ddaeth Cabot i Fryste yn 1495, fe’i cyflwynwyd i griw o fasnachwyr dan arweiniad Amerike, a threfnasant iddo gyfarfod â Harri VII.[[cite:g26-bbc-macdonald]] Rhoddodd Amerike fwy o arian na neb arall at adeiladu llong Cabot, y Matthew.[[cite:g26-bbc-macdonald,g26-bbc-amerike]] Roedd yn dirfeddiannwr a masnachwr cyfoethog o Gymro, ac roedd yn byw gyda’i deulu yn Long Ashton.[[cite:g26-bbc-amerike]]",
+    "Pan ddaeth Cabot i Fryste yn 1495, fe’i cyflwynwyd i griw o fasnachwyr dan arweiniad Amerike, a threfnasant iddo gyfarfod â Harri VII.[[cite:g26-bbc-macdonald]] Roedd yn dirfeddiannwr a masnachwr cyfoethog o Gymro, ac roedd yn byw gyda’i deulu yn Long Ashton.[[cite:g26-bbc-amerike]]",
     "## Yng ngwasanaeth y brenin",
-    "Yn 1486 fe’i gwnaed yn Swyddog Tollau’r Brenin ym Mryste, a chafodd ei annog gan Harri VII i anfon ei longau ar fordeithiau darganfod.[[cite:g26-bbc-amerike]] Yna daeth yn un o ddau siryf Bryste, o Ŵyl Fihangel 1503, a bu farw yn y swydd tua’r mis Rhagfyr hwnnw.[[cite:g26-waalt-bristol]]",
+    "Cafodd ei annog gan Harri VII i anfon ei longau ar fordeithiau darganfod.[[cite:g26-bbc-amerike]] Yna daeth yn un o ddau siryf Bryste, o Ŵyl Fihangel 1503, a bu farw yn y swydd tua’r mis Rhagfyr hwnnw.[[cite:g26-waalt-bristol]]",
     "## I lawr afon Gwy",
     "Prin oedd coed da ger Bryste, felly torrwyd derw o ystad ei deulu a’u nofio i lawr afon Gwy o Rosan i Gas-gwent, yna dros afon Hafren ac i fyny afon Avon i iard longau Bryste.[[cite:g26-bbc-macdonald]] Roedd Cas-gwent, ger aber afon Gwy, wedi tyfu’n gyfoethog yn borthladd prysur dan y Marshaliaid.[[cite:g09-ggat-wye003]]",
     "## Y Matthew",
@@ -161,7 +161,7 @@ ADD["Richard Amerike and Cabot"] = dict(en=[
     "## Rhòl Cabot",
     "Mae rhòl tollau porthladd Bryste ar gyfer 1496–99 yn cofnodi talu pensiwn Cabot o £20 y flwyddyn, a roddwyd iddo gan Harri VII ar 13 Rhagfyr 1497. Cedwir y rhòl yn Abaty Westminster, a chyhoeddodd Alfred Hudd hi yn 1897, mewn argraffiad o 150 copi.[[cite:g26-bris-cabotroll]] Roedd archifau’r Abaty wedi eu rhoi mewn trefn gan Edward Scott, Ceidwad y Dogfennau yno o 1891 hyd ei farw yn 1918.[[cite:g26-wabbey-scott]]",
     "## Enw ar dir newydd",
-    "Dadleuodd Rodney Broome mai oddi wrth Richard Amerike, nid Amerigo Vespucci, y cafodd America ei henw, ac i Cabot enwi’r tir newydd ar ei ôl o ddiolch am ei gymorth.[[cite:g26-bbc-amerike]] Mae Peter MacDonald yn mynd ymhellach: gellir gweld ei arfbais, o sêr a streipiau, hyd heddiw yng Nghapel yr Arglwydd Faer ar College Green ym Mryste, yn rhan o arfau Poyntz, ac mae MacDonald yn ei chysylltu â baner yr Unol Daleithiau.[[cite:g26-bbc-macdonald]]",
+    "Dadleuodd Rodney Broome mai oddi wrth Richard Amerike, nid Amerigo Vespucci, y cafodd America ei henw, ac i Cabot enwi’r tir newydd ar ei ôl o ddiolch am ei gymorth.[[cite:g26-bbc-amerike]] Mae Peter Macdonald yn mynd ymhellach: gellir gweld ei arfbais, o sêr a streipiau, hyd heddiw yng Nghapel yr Arglwydd Faer ar College Green ym Mryste, yn rhan o arfau Poyntz, ac mae Macdonald yn ei chysylltu â baner yr Unol Daleithiau.[[cite:g26-bbc-macdonald]]",
 ])
 
 ADD["The tournament at Carew"] = dict(en=[
@@ -200,7 +200,7 @@ ADD["The Caerwys eisteddfod"] = dict(en=[
     "## The Mostyns",
     "Richard ap Hywel of Mostyn, who led the commission of 1523, lived from about 1468 to 1540. William Mostyn, who prepared the second eisteddfod, lived from about 1521 to 1576, and the commission granted under Elizabeth I is still kept at Mostyn Hall.[[cite:tu-mostyn]]",
     "## Tudur Aled",
-    "Tudur Aled was born in the parish of Llansannan, and he became a bard of great distinction and influence.[[cite:g26-dwb-aled]] He was of gentle birth himself, and he called Dafydd ab Edmwnd his uncle by blood and his teacher: ‘F’ewythr o waed, f’athro oedd’.[[cite:g26-dwb-aled]] He was one of the two bards behind the Caerwys eisteddfod of 1523, where he was made a chaired teacher, and Sir Rhys ap Thomas was among his patrons.[[cite:g26-dwb-aled]]",
+    "Tudur Aled was born in the parish of Llansannan, and he became a bard of great distinction and influence.[[cite:g26-dwb-aled]] He was of gentle birth himself, and he called Dafydd ab Edmwnd his uncle by blood and his teacher: ‘F’ewythr o waed, f’athro oedd’.[[cite:g26-dwb-aled]] Sir Rhys ap Thomas was among his patrons.[[cite:g26-dwb-aled]]",
     "## A master of the craft",
     "His poems speak plainly of the battle of Blackheath in 1497, and Lewys Môn’s elegy was taken to mean that at Caerwys he was made a master of music as well as of poetry.[[cite:g26-dwb-aled]] He died at Carmarthen and was buried in the friars’ graveyard in the habit of a Grey Friar.[[cite:tu-aled-dwb]] Among the poets who sang elegies for him were Lewys Môn, Huw ap Dafydd and Raff ap Robert.[[cite:g26-dwb-aled]]",
     "## The town of Caerwys",
@@ -213,7 +213,7 @@ ADD["The Caerwys eisteddfod"] = dict(en=[
     "## Teulu Mostyn",
     "Bu Rhisiart ap Hywel o Fostyn, a arweiniodd gomisiwn 1523, fyw o tua 1468 hyd 1540. Bu Wiliam Mostyn, a baratôdd yr ail eisteddfod, fyw o tua 1521 hyd 1576, ac mae’r comisiwn a roddwyd dan Elisabeth I yn dal i’w gadw yn Neuadd Mostyn.[[cite:tu-mostyn]]",
     "## Tudur Aled",
-    "Ganed Tudur Aled ym mhlwyf Llansannan, a daeth yn fardd o fri a dylanwad mawr.[[cite:g26-dwb-aled]] Roedd yn uchelwr ei hun, a galwai Ddafydd ab Edmwnd yn ewythr o waed ac yn athro iddo: ‘F’ewythr o waed, f’athro oedd’.[[cite:g26-dwb-aled]] Roedd yn un o’r ddau fardd y tu ôl i eisteddfod Caerwys yn 1523, lle gwnaed ef yn athro cadeiriog, ac roedd Syr Rhys ap Thomas ymhlith ei noddwyr.[[cite:g26-dwb-aled]]",
+    "Ganed Tudur Aled ym mhlwyf Llansannan, a daeth yn fardd o fri a dylanwad mawr.[[cite:g26-dwb-aled]] Roedd yn uchelwr ei hun, a galwai Ddafydd ab Edmwnd yn ewythr o waed ac yn athro iddo: ‘F’ewythr o waed, f’athro oedd’.[[cite:g26-dwb-aled]] Roedd Syr Rhys ap Thomas ymhlith ei noddwyr.[[cite:g26-dwb-aled]]",
     "## Meistr ar ei grefft",
     "Mae ei gerddi’n sôn yn bendant am frwydr Blackheath yn 1497, a chymerwyd bod marwnad Lewys Môn yn awgrymu iddo gael ei wneud yng Nghaerwys yn athro cerdd dant yn ogystal â cherdd dafod.[[cite:g26-dwb-aled]] Bu farw yng Nghaerfyrddin ac fe’i claddwyd ym mynwent y brodyr yn abid Brawd Llwyd.[[cite:tu-aled-dwb]] Ymhlith y beirdd a ganodd farwnadau iddo roedd Lewys Môn, Huw ap Dafydd a Raff ap Robert.[[cite:g26-dwb-aled]]",
     "## Tref Caerwys",
@@ -433,9 +433,9 @@ ADD["An Act for the Bible in Welsh"] = dict(en=[
     "## Davies’s first drafts",
     "About 1564 Richard Davies translated the Pastoral Epistles, 1 and 2 Timothy, Titus and Philemon, probably as first drafts for the New Testament. They were never published, but they were kept among the Gwysaney manuscripts, which are now in the National Library of Wales.[[cite:g26-biblecom-davies]]",
     "## The Act and the translators",
-    "The Act of 1563 called on the bishops of Wales and of Hereford to have the Bible and the Book of Common Prayer, with the Psalms, translated into Welsh.[[cite:g26-biblecom-davies]] William Salesbury’s work was driven above all by the wish to put the Holy Scriptures within reach of the Welsh, and he was invited to help Bishop Davies with the translation.[[cite:pt-sales-dwb]] Ivor Bowen’s Statutes of Wales lists it, under the year 1562, as the Act ‘for the translating of the Bible and the Divine Service into the Welsh Tongue’, and sees in it ‘the seed of a great movement which had far-reaching results’.[[cite:g26-bowen-statutes]]",
+    "William Salesbury’s work was driven above all by the wish to put the Holy Scriptures within reach of the Welsh, and he was invited to help Bishop Davies with the translation.[[cite:pt-sales-dwb]] Ivor Bowen’s Statutes of Wales lists it, under the year 1562, as the Act ‘for the translating of the Bible and the Divine Service into the Welsh Tongue’, and sees in it ‘the seed of a great movement which had far-reaching results’.[[cite:g26-bowen-statutes]]",
     "## Richard Davies",
-    "Richard Davies was born in the early 1500s at Gyffin near Conwy, where his father, Dafydd ap Gronw, was curate at St Bened’s church.[[cite:g26-biblecom-davies]] He took his M.A. at New Inn Hall, Oxford, in 1530, and became rector of Maidsmorton in 1549 and vicar of Burnham in 1550. He took his B.D. in 1536. His mother was Jonet, and both his parents came of gentle stock. His wife was Dorothy Woodforde.[[cite:pt-davies-dwb]] Under Queen Mary he and his family went into exile at Frankfurt, from 1555 to 1558.[[cite:pt-davies-dwb]]",
+    "Richard Davies was born in the early 1500s at Gyffin near Conwy, where his father, Dafydd ap Gronw, was curate at St Bened’s church.[[cite:g26-biblecom-davies]] He took his M.A. at New Inn Hall, Oxford, in 1530 and his B.D. in 1536, and became rector of Maidsmorton in 1549 and vicar of Burnham in 1550. His mother was Jonet, and both his parents came of gentle stock. His wife was Dorothy Woodforde.[[cite:pt-davies-dwb]] Under Queen Mary he and his family went into exile at Frankfurt, from 1555 to 1558.[[cite:pt-davies-dwb]]",
     "## Bishop of two sees",
     "In 1559 Davies led a royal commission to visit the Welsh dioceses. He was consecrated bishop of St Asaph on 21 January 1560, and elected bishop of St Davids on 21 March 1561.[[cite:pt-davies-dwb]] He also translated Joshua to 2 Samuel for the Bishops’ Bible of 1568.[[cite:pt-davies-dwb]] He sat on the Council of the Marches, and as bishop he had to contend with the poverty of the clergy and a shortage of preachers. He was often a special commissioner for the Council and for the Privy Council.[[cite:pt-davies-dwb]]",
     "## Work at Abergwili",
@@ -448,9 +448,9 @@ ADD["An Act for the Bible in Welsh"] = dict(en=[
     "## Drafftiau cyntaf Davies",
     "Tua 1564 cyfieithodd Richard Davies yr Epistolau Bugeiliol, 1 a 2 Timotheus, Titus a Philemon, yn ddrafftiau cyntaf ar gyfer y Testament Newydd yn ôl pob tebyg. Ni chawsant eu cyhoeddi, ond fe’u cadwyd yn llawysgrifau Gwysaney, sydd bellach yn Llyfrgell Genedlaethol Cymru.[[cite:g26-biblecom-davies]]",
     "## Y Ddeddf a’r cyfieithwyr",
-    "Galwodd Deddf 1563 ar esgobion Cymru a Henffordd i drefnu cyfieithu’r Beibl a’r Llyfr Gweddi Gyffredin, gan gynnwys y Salmau, i’r Gymraeg.[[cite:g26-biblecom-davies]] Awydd i roi’r Ysgrythur Lân o fewn cyrraedd y Cymry a yrrai waith William Salesbury yn anad dim, a gwahoddwyd ef i gynorthwyo’r Esgob Davies gyda’r cyfieithu.[[cite:pt-sales-dwb]] Mae Statutes of Wales Ivor Bowen yn ei rhestru, dan y flwyddyn 1562, fel y Ddeddf ‘for the translating of the Bible and the Divine Service into the Welsh Tongue’, ac yn gweld ynddi ‘hedyn mudiad mawr’ a fu â chanlyniadau pellgyrhaeddol.[[cite:g26-bowen-statutes]]",
+    "Awydd i roi’r Ysgrythur Lân o fewn cyrraedd y Cymry a yrrai waith William Salesbury yn anad dim, a gwahoddwyd ef i gynorthwyo’r Esgob Davies gyda’r cyfieithu.[[cite:pt-sales-dwb]] Mae Statutes of Wales Ivor Bowen yn ei rhestru, dan y flwyddyn 1562, fel y Ddeddf ‘for the translating of the Bible and the Divine Service into the Welsh Tongue’, ac yn gweld ynddi ‘hedyn mudiad mawr’ a fu â chanlyniadau pellgyrhaeddol.[[cite:g26-bowen-statutes]]",
     "## Richard Davies",
-    "Ganed Richard Davies yn gynnar yn y 1500au yn y Gyffin ger Conwy, lle’r oedd ei dad, Dafydd ap Gronw, yn gurad yn eglwys St Bened.[[cite:g26-biblecom-davies]] Graddiodd yn M.A. yn New Inn Hall, Rhydychen, yn 1530, a daeth yn rheithor Maidsmorton yn 1549 ac yn ficer Burnham yn 1550. Graddiodd yn B.D. yn 1536. Jonet oedd enw ei fam, ac roedd ei ddau riant o dras fonheddig. Ei wraig oedd Dorothy Woodforde.[[cite:pt-davies-dwb]] Dan y Frenhines Mari aeth ef a’i deulu i alltudiaeth yn Frankfurt, o 1555 hyd 1558.[[cite:pt-davies-dwb]]",
+    "Ganed Richard Davies yn gynnar yn y 1500au yn y Gyffin ger Conwy, lle’r oedd ei dad, Dafydd ap Gronw, yn gurad yn eglwys St Bened.[[cite:g26-biblecom-davies]] Graddiodd yn M.A. yn New Inn Hall, Rhydychen, yn 1530 ac yn B.D. yn 1536, a daeth yn rheithor Maidsmorton yn 1549 ac yn ficer Burnham yn 1550. Jonet oedd enw ei fam, ac roedd ei ddau riant o dras fonheddig. Ei wraig oedd Dorothy Woodforde.[[cite:pt-davies-dwb]] Dan y Frenhines Mari aeth ef a’i deulu i alltudiaeth yn Frankfurt, o 1555 hyd 1558.[[cite:pt-davies-dwb]]",
     "## Esgob dwy esgobaeth",
     "Yn 1559 arweiniodd Davies gomisiwn brenhinol i ymweld ag esgobaethau Cymru. Fe’i cysegrwyd yn esgob Llanelwy ar 21 Ionawr 1560, ac fe’i hetholwyd yn esgob Tyddewi ar 21 Mawrth 1561.[[cite:pt-davies-dwb]] Cyfieithodd hefyd Josua hyd 2 Samuel ar gyfer Beibl yr Esgobion yn 1568.[[cite:pt-davies-dwb]] Eisteddai ar Gyngor y Mers, ac fel esgob bu’n rhaid iddo ymgodymu â thlodi’r clerigwyr a phrinder pregethwyr. Byddai’n aml yn gomisiynydd arbennig dros y Cyngor a thros y Cyfrin Gyngor.[[cite:pt-davies-dwb]]",
     "## Gwaith yn Abergwili",
@@ -675,7 +675,7 @@ ADD["Copper at Aberdulais"] = dict(en=[
     "## Y Mwynfeydd Brenhinol",
     "Codwyd y gwaith gan Gymdeithas y Mwynfeydd Brenhinol.[[cite:k6-neathcopper]] Roedd Elisabeth I wedi rhoi ei siarter i’r Mwynfeydd Brenhinol ar 28 Mai 1568, yr un diwrnod â’r Mineral and Battery Works. Dengys y ddwy siarter sut y trowyd partneriaeth a ddaliai batent brenhinol yn gorfforaeth.[[cite:g27-selden-charters]]",
     "## Ulrich Frosse",
-    "O law crefftwyr o’r Almaen y daeth y sgìl gyntaf, a’r rheolwr cyntaf oedd Ulrich Frosse.[[cite:k6-neathcopper]] Roedd ar y frenhines angen arian i dalu am longau rhyfel yn erbyn bygythiad Armada Sbaen, ac roedd Frosse wedi perffeithio dull newydd o doddi copr i’w wneud yn arian bath y deyrnas, ddau can mlynedd cyn y Chwyldro Diwydiannol.[[cite:k6-aberdulais-nt]]",
+    "O law crefftwyr o’r Almaen y daeth y sgìl gyntaf, a’r rheolwr cyntaf oedd Ulrich Frosse.[[cite:k6-neathcopper]] Roedd ar y frenhines angen arian i dalu am longau rhyfel yn erbyn bygythiad Armada Sbaen, ac roedd Frosse wedi perffeithio dull newydd o doddi copr i’w wneud yn arian bath y deyrnas, ddau gan mlynedd cyn y Chwyldro Diwydiannol.[[cite:k6-aberdulais-nt]]",
     "## Mwyn o Gernyw",
     "Deuai’r mwyn mewn cychod o fwynfeydd yng Nghernyw, yn Treworthy, St Ives, St Just, Perran Sands a Logan.[[cite:k6-neathcopper]] Roedd digon o lo, coed a dŵr yn y ceunant i fwydo’r gwaith.[[cite:k6-aberdulais-nt,g27-britexp-aberdulais]] Roedd y gwaith toddi yn Aberdulais yn dal ar waith yn 1598, ac yn ddiweddarach symudodd y gwaith copr i lawr y cwm i Abaty Nedd.[[cite:k6-neathcopper]]",
     "## Afon Dulais",
@@ -697,9 +697,9 @@ CITES["k6-madoc-wiki"] = wp("Madoc", "Madoc",
 
 ADD["Madog’s voyage in print"] = dict(en=[
     "## How the book was made",
-    "In September 1583 Sir Henry Sidney, whose chaplain Powel was, asked him to prepare for the press Humphrey Llwyd’s translation of Brut y Tywysogion.[[cite:dwb-powel]] Lord Burghley gave Powel access to official records, and Powel marked his own additions with different founts, so that readers could tell them from Llwyd’s text.[[cite:dwb-powel]]",
+    "Sidney’s request came in September 1583.[[cite:dwb-powel]] Lord Burghley gave Powel access to official records, and Powel marked his own additions with different founts, so that readers could tell them from Llwyd’s text.[[cite:dwb-powel]]",
     "## David Powel",
-    "Powel was the son of Hywel ap Dafydd ap Gruffudd of Llantysilio and Bryneglwys in Denbighshire. He went up to Oxford at sixteen, moved to the new Jesus College, and is believed to have been the first to graduate from it, on 3 March 1573; he became a doctor of divinity in 1583.[[cite:dwb-powel]] Even before he graduated he was vicar of Ruabon and of Llanfyllin; he exchanged Llanfyllin for Meifod in 1579, and he held two prebends at St Asaph.[[cite:dwb-powel]] He was chaplain to Sir Henry Sidney. He died early in 1598 and was buried at Ruabon.[[cite:dwb-powel]]",
+    "Powel was the son of Hywel ap Dafydd ap Gruffudd of Llantysilio and Bryneglwys in Denbighshire. He went up to Oxford at sixteen, moved to the new Jesus College, and is believed to have been the first to graduate from it, on 3 March 1573; he became a doctor of divinity in 1583.[[cite:dwb-powel]] Even before he graduated he was vicar of Ruabon and of Llanfyllin; he exchanged Llanfyllin for Meifod in 1579, and he held two prebends at St Asaph.[[cite:dwb-powel]] He died early in 1598 and was buried at Ruabon.[[cite:dwb-powel]]",
     "## A friend of the Welsh Bible",
     "Powel was one of the most important figures of the Revival of Learning in Wales, and Bishop William Morgan thanked him for his help in translating the Bible into Welsh.[[cite:dwb-powel]] John Davies of Mallwyd, and Powel’s own son Daniel, said that he meant to produce a Welsh dictionary.[[cite:dwb-powel]]",
     "## A book for centuries",
@@ -707,12 +707,12 @@ ADD["Madog’s voyage in print"] = dict(en=[
     "## The voyage as Powel told it",
     "In the story as it was told from Powel’s day, Madog, weary of the war among his brothers after Owain Gwynedd died, sailed west with a shipload of his countrymen in search of peace.[[cite:g04-eoa-madoc,g04-southey-madoc]] The land he found pleased him; he left part of his people there and came home to Wales for more, and with them he sailed again and was heard of no more.[[cite:g04-southey-madoc]] At Rhos-on-Sea a plaque marks the place from which he is said to have sailed in 1170.[[cite:g04-dp-rhos]]",
     "## Before and after Powel",
-    "The story first appears in a manuscript of the Welsh antiquary Humphrey Llwyd, and Powel’s Historie of 1584 made it widely known.[[cite:g04-eoa-madoc]] John Dee in 1580 and George Peckham in 1583 used it to argue that England had the earlier claim to the Americas, and Sir Thomas Herbert’s popular travel book of 1634 carried it to British North America.[[cite:g04-eoa-madoc]]",
+    "The story first appears in a manuscript of the Welsh antiquary Humphrey Llwyd, and Powel’s Historie of 1584 made it widely known.[[cite:g04-eoa-madoc]] Sir Thomas Herbert’s popular travel book of 1634 carried it to British North America.[[cite:g04-eoa-madoc]]",
 ], cy=[
     "## Sut y gwnaed y llyfr",
-    "Ym mis Medi 1583 gofynnodd Syr Henry Sidney, y bu Powel yn gaplan iddo, iddo baratoi i’r wasg gyfieithiad Humphrey Llwyd o Frut y Tywysogion.[[cite:dwb-powel]] Rhoddodd yr Arglwydd Burghley i Powel weld cofnodion swyddogol, a nododd Powel ei ychwanegiadau ei hun mewn teipiau gwahanol, fel y gallai darllenwyr eu gwahaniaethu oddi wrth destun Llwyd.[[cite:dwb-powel]]",
+    "Daeth cais Sidney ym mis Medi 1583.[[cite:dwb-powel]] Rhoddodd yr Arglwydd Burghley i Powel weld cofnodion swyddogol, a nododd Powel ei ychwanegiadau ei hun mewn teipiau gwahanol, fel y gallai darllenwyr eu gwahaniaethu oddi wrth destun Llwyd.[[cite:dwb-powel]]",
     "## David Powel",
-    "Roedd Powel yn fab i Hywel ap Dafydd ap Gruffudd o Landysilio a Bryneglwys yn Sir Ddinbych. Aeth i Rydychen yn un ar bymtheg oed, symudodd i Goleg Iesu newydd, a chredir mai ef oedd y cyntaf i raddio ohono, ar 3 Mawrth 1573; daeth yn ddoethur mewn diwinyddiaeth yn 1583.[[cite:dwb-powel]] Hyd yn oed cyn graddio roedd yn ficer Rhiwabon a Llanfyllin; cyfnewidiodd Lanfyllin am Feifod yn 1579, a daliodd ddwy brebend yn Llanelwy.[[cite:dwb-powel]] Bu’n gaplan i Syr Henry Sidney. Bu farw’n gynnar yn 1598 ac fe’i claddwyd yn Rhiwabon.[[cite:dwb-powel]]",
+    "Roedd Powel yn fab i Hywel ap Dafydd ap Gruffudd o Landysilio a Bryneglwys yn Sir Ddinbych. Aeth i Rydychen yn un ar bymtheg oed, symudodd i Goleg Iesu newydd, a chredir mai ef oedd y cyntaf i raddio ohono, ar 3 Mawrth 1573; daeth yn ddoethur mewn diwinyddiaeth yn 1583.[[cite:dwb-powel]] Hyd yn oed cyn graddio roedd yn ficer Rhiwabon a Llanfyllin; cyfnewidiodd Lanfyllin am Feifod yn 1579, a daliodd ddwy brebend yn Llanelwy.[[cite:dwb-powel]] Bu farw’n gynnar yn 1598 ac fe’i claddwyd yn Rhiwabon.[[cite:dwb-powel]]",
     "## Cyfaill i’r Beibl Cymraeg",
     "Roedd Powel yn un o ffigurau pwysicaf y Dadeni Dysg yng Nghymru, a diolchodd yr Esgob William Morgan iddo am ei help i gyfieithu’r Beibl i’r Gymraeg.[[cite:dwb-powel]] Dywedodd John Davies o Fallwyd, a Daniel, mab Powel ei hun, ei fod yn bwriadu cyhoeddi geiriadur Cymraeg.[[cite:dwb-powel]]",
     "## Llyfr am ganrifoedd",
@@ -720,7 +720,7 @@ ADD["Madog’s voyage in print"] = dict(en=[
     "## Y fordaith fel yr adroddodd Powel hi",
     "Yn y stori fel yr adroddid hi o ddyddiau Powel, hwyliodd Madog, wedi blino ar y rhyfel ymhlith ei frodyr wedi marw Owain Gwynedd, tua’r gorllewin gyda llond llong o’i gydwladwyr i chwilio am heddwch.[[cite:g04-eoa-madoc,g04-southey-madoc]] Plesiodd y wlad a gafodd ef; gadawodd ran o’i bobl yno a daeth adref i Gymru i gael rhagor, a chyda hwy hwyliodd eto ac ni chlywyd sôn amdano mwy.[[cite:g04-southey-madoc]] Yn Llandrillo-yn-Rhos mae plac yn nodi’r fan y dywedir iddo hwylio ohoni yn 1170.[[cite:g04-dp-rhos]]",
     "## Cyn Powel ac wedi hynny",
-    "Mae’r stori i’w chael gyntaf mewn llawysgrif gan yr hynafiaethydd Cymreig Humphrey Llwyd, a gwnaeth Historie Powel yn 1584 hi’n hysbys ym mhobman.[[cite:g04-eoa-madoc]] Defnyddiodd John Dee yn 1580 a George Peckham yn 1583 hi i ddadlau mai gan Loegr yr oedd yr hawl gynharaf i’r Americas, ac aeth llyfr taith poblogaidd Syr Thomas Herbert yn 1634 â hi i Ogledd America Brydeinig.[[cite:g04-eoa-madoc]]",
+    "Mae’r stori i’w chael gyntaf mewn llawysgrif gan yr hynafiaethydd Cymreig Humphrey Llwyd, a gwnaeth Historie Powel yn 1584 hi’n hysbys ym mhobman.[[cite:g04-eoa-madoc]] Aeth llyfr taith poblogaidd Syr Thomas Herbert yn 1634 â hi i Ogledd America Brydeinig.[[cite:g04-eoa-madoc]]",
 ])
 
 CITES["k6-morgan-wiki"] = wp("William Morgan (bishop)", "William_Morgan_(bishop)",
@@ -1130,7 +1130,7 @@ ADD["Silex Scintillans"] = dict(en=[
     "## A Welsh voice in English",
     "Vaughan was bilingual, and there are traces of Welsh in his poetry, which also shows his love of his quiet home valley.[[cite:pt-vaughan-dwb]] His twin Thomas wrote poems in Latin and in Welsh, counted himself a Welshman and said Welsh was his native tongue.[[cite:pt-vaughan-dwb]]",
     "## Before Wordsworth",
-    "In his love of lonely communion with nature, and in his memories of childhood, Vaughan went before Wordsworth.[[cite:pt-vaughan-dwb]] The Gregynog Press printed his Poems in 1924.[[cite:pt-vaughan-dwb]] He died on 23 April 1695 and was buried at Llansantffraed.[[cite:pt-vaughan-dwb]]",
+    "In his love of lonely communion with nature, and in his memories of childhood, Vaughan went before Wordsworth.[[cite:pt-vaughan-dwb]] The Gregynog Press printed his Poems in 1924.[[cite:pt-vaughan-dwb]]",
 ], cy=[
     "## Tretŵr a Dafydd Gam",
     "Roedd Vaughan o deulu Vaughan, Llys Tretŵr, ac fe’i ganwyd yn 1621 yn Nhrenewydd, neu Newton, ym Mrycheiniog.[[cite:pt-vaughan-dwb,lp-tretower-coflein]] Y cyntaf o’r teulu i fyw yn Nhretŵr, Syr Roger Vaughan, oedd mab Gwladys, merch y marchog Cymreig enwog Dafydd Gam, a syrthiodd yn Agincourt, a hanner brawd i William Herbert, iarll Penfro.[[cite:g27-dwb-vaughantretower,bt3-gam-dwb]]",
@@ -1143,7 +1143,7 @@ ADD["Silex Scintillans"] = dict(en=[
     "## Llais Cymreig yn Saesneg",
     "Roedd Vaughan yn ddwyieithog, ac mae olion y Gymraeg yn ei farddoniaeth, sydd hefyd yn dangos ei gariad at ei ddyffryn tawel.[[cite:pt-vaughan-dwb]] Ysgrifennai ei efaill Thomas gerddi yn Lladin ac yn Gymraeg, cyfrifai ei hun yn Gymro a dywedai mai’r Gymraeg oedd ei famiaith.[[cite:pt-vaughan-dwb]]",
     "## O flaen Wordsworth",
-    "Yn ei gariad at gymundeb unig â natur, ac yn ei atgofion am ei blentyndod, aeth Vaughan o flaen Wordsworth.[[cite:pt-vaughan-dwb]] Argraffodd Gwasg Gregynog ei Poems yn 1924.[[cite:pt-vaughan-dwb]] Bu farw ar 23 Ebrill 1695 ac fe’i claddwyd yn Llansantffraed.[[cite:pt-vaughan-dwb]]",
+    "Yn ei gariad at gymundeb unig â natur, ac yn ei atgofion am ei blentyndod, aeth Vaughan o flaen Wordsworth.[[cite:pt-vaughan-dwb]] Argraffodd Gwasg Gregynog ei Poems yn 1924.[[cite:pt-vaughan-dwb]]",
 ])
 
 ADD["The Book of the Three Birds"] = dict(en=[
@@ -1194,7 +1194,7 @@ ADD["Henry Morgan at Panama"] = dict(en=[
     "## Governor and judge",
     "Charles II took him into favour, and on 23 January 1674 made him deputy governor of Jamaica; it seems he was knighted at the same time.[[cite:pt-hmorgan-dwb]] His old friend Modyford became Chief Justice, and under Morgan Port Royal was lined with warehouses, goldsmiths and taverns, with house rents as high as in the finest parts of London.[[cite:g27-gleaner-morgan]]",
     "## Lost to the sea",
-    "Morgan was buried at Port Royal on 26 August 1688.[[cite:pt-hmorgan-dwb]] He was given a hero’s burial in the cemetery on the Palisadoes, as the guns of Fort Charles and of the ships in the harbour fired in salute; four years later, in 1692, an earthquake struck Port Royal and took the cemetery and his grave with it.[[cite:g27-gleaner-morgan]]",
+    "At Port Royal Morgan was given a hero’s burial in the cemetery on the Palisadoes,[[cite:pt-hmorgan-dwb]] as the guns of Fort Charles and of the ships in the harbour fired in salute; four years later, in 1692, an earthquake struck Port Royal and took the cemetery and his grave with it.[[cite:g27-gleaner-morgan]]",
 ], cy=[
     "## Drwy ei wroldeb",
     "Bwcanîr a llyngesydd, cadfridog, bonheddwr gwlad a phlannwr, custos a barnwr llys y Morlys, llywodraethwr a marchog: daliodd Morgan yr holl deitlau hyn yn ystod ei oes.[[cite:g27-gleaner-morgan]] Yn 1670 dywedwyd iddo fod un mlynedd ar ddeg neu ddeuddeg yn India’r Gorllewin, a’i fod drwy ei wroldeb wedi codi ei hun i’r hyn ydoedd bryd hynny.[[cite:pt-hmorgan-dwb]]",
@@ -1207,7 +1207,7 @@ ADD["Henry Morgan at Panama"] = dict(en=[
     "## Llywodraethwr a barnwr",
     "Enillodd ffafr Siarl II, ac ar 23 Ionawr 1674 fe’i gwnaed yn ddirprwy lywodraethwr Jamaica; ymddengys iddo gael ei urddo’n farchog yr un pryd.[[cite:pt-hmorgan-dwb]] Daeth ei hen gyfaill Modyford yn Brif Ustus, a than Morgan roedd Port Royal yn llawn warysau, gofaint aur a thafarndai, a’i rhenti tai cyn uched â rhai rhannau gorau Llundain.[[cite:g27-gleaner-morgan]]",
     "## Ar goll i’r môr",
-    "Claddwyd Morgan yn Port Royal ar 26 Awst 1688.[[cite:pt-hmorgan-dwb]] Cafodd angladd arwr yn y fynwent ar y Palisadoes, a gynnau Fort Charles a’r llongau yn yr harbwr yn tanio i’w saliwtio; bedair blynedd yn ddiweddarach, yn 1692, trawodd daeargryn Port Royal ac aeth â’r fynwent a’i fedd gydag ef.[[cite:g27-gleaner-morgan]]",
+    "Yn Port Royal cafodd Morgan angladd arwr yn y fynwent ar y Palisadoes,[[cite:pt-hmorgan-dwb]] a gynnau Fort Charles a’r llongau yn yr harbwr yn tanio i’w saliwtio; bedair blynedd yn ddiweddarach, yn 1692, trawodd daeargryn Port Royal ac aeth â’r fynwent a’i fedd gydag ef.[[cite:g27-gleaner-morgan]]",
 ])
 
 CITES["k6-prichard-dwb"] = src("DWB", "Y Bywgraffiadur", "Prichard, Rhys (‘Yr Hen Ficer’)", "Dictionary of Welsh Biography", "Y Bywgraffiadur Cymreig",

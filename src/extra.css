@@ -272,15 +272,27 @@ a.chip { text-decoration: none; color: inherit }
 /* A page-top picture too small to fill the band is shown whole, at no more than its real size, in a frame on the right,
    in front of a soft blurred copy of itself. */
 .hero-art.framed img.hero-blur { filter: blur(26px) saturate(1.15) brightness(.7); transform: scale(1.15) }
-.hero-art .hero-frame { position: absolute; z-index: 1; right: max(1.5rem, calc((100vw - 74rem) / 2)); top: 50%; transform: translateY(-46%);
-  height: min(80%, var(--fh), calc(30vw * var(--r))); width: auto; max-width: none; border-radius: 12px; border: 1px solid rgba(255,255,255,.18);
+/* Its details (what it shows, who made it) stand straight under it, on the same dark ground as the introduction
+   (Ifan, 22 December 2026: "every picture like that should have details under it"). */
+.hero-fig .hero-frame { display: block; width: auto; max-width: 100%; height: min(24rem, var(--fh), calc(30vw * var(--r))); border-radius: 12px; border: 1px solid rgba(255,255,255,.18);
   box-shadow: 0 18px 50px rgba(0,0,0,.55); background: #0d1018 }
-@media (max-width: 700px) {
-  .hero-art .hero-frame:not(.framed-phone) { display: none }
-  .hero-art.framed img.hero-blur:not(.framed-phone) { filter: none; transform: none }
-  .hero-art .hero-frame.framed-phone { top: .6rem; right: 1rem; transform: none; height: min(7.2rem, var(--fh), calc(40vw * var(--r))); border-radius: 8px } /* above the words that start lower down the band */
+@media (min-width: 701px) {
+  .era-hero .wrap:has(> .hero-fig) { grid-template-columns: minmax(0, 1fr) 30vw; column-gap: 2.5rem }
+  .hero-words { display: grid; gap: 1rem; align-content: start }
+  .hero-fig { justify-self: end; align-self: center; width: fit-content; max-width: 100%; margin-top: -1.5rem }
+  .hero-fig .hero-credit { width: 0; min-width: max(100%, min(13rem, 30vw)); box-sizing: border-box; margin: .7rem 0 0; padding: .5em .7em; border-radius: 6px; background: rgba(21, 32, 43, .9); color: #d5d7dd; font-size: .8rem }
 }
-@media print { .hero-art .hero-frame { display: none } }
+@media (max-width: 700px) {
+  /* the picture is the band at the top: its details come straight after the page's name, at the foot of the band */
+  .hero-words, .hero-fig { display: contents }
+  .era-hero.has-art .wrap h1 ~ * { order: 2 }
+  .era-hero.has-art .wrap .hero-credit { order: 1; margin: 0; color: #d5d7dd }
+  .hero-fig .hero-frame:not(.framed-phone) { display: none }
+  .hero-art.framed { overflow: hidden }  /* no line where the soft copy ends */
+  .hero-art.framed img.hero-blur:not(.framed-phone) { filter: none; transform: none }
+  .hero-fig .hero-frame.framed-phone { position: absolute; z-index: 1; top: .6rem; right: 1rem; height: min(5.6rem, var(--fh), calc(40vw * var(--r))); border-radius: 8px } /* above the words that start lower down the band */
+}
+@media print { .hero-fig .hero-frame { display: none } }
 /* Long thin pictures (a line from a manuscript, a signature) are shown whole, not cut into a square and blown up. */
 .photo img.pic-strip, .pq-pic img.pic-strip, .cc-img img.pic-strip, .card-ban img.pic-strip, .art img.pic-strip, .l-card img.pic-strip, .s-card img.pic-strip { object-fit: contain !important; aspect-ratio: auto; background: #0d1018 }
 .photo img.pic-strip { height: auto }
@@ -293,8 +305,6 @@ a.chip { text-decoration: none; color: inherit }
 /* A person's portrait shown whole at the top of their page (src/pictures.py framed()) is not repeated just below it on a
    computer; on a phone the top shows it only as a backdrop, so the full copy stays in the text. */
 @media (min-width: 701px) { figure.photo.portrait.top-dup { display: none } }
-/* the words at the top keep clear of a framed picture on the right (it is never wider than 30vw) */
-@media (min-width: 701px) { .era-hero:has(> .hero-art.framed) > .wrap > * { max-width: calc(100% - 30vw - 2.5rem) !important } }  /* beats wide_text.css so hero words never run under the framed picture (3 Dec 2026) */
 .shelf-chips .chip[aria-current] { background: var(--ink); color: var(--night); border-color: var(--ink); font-weight: 700 }
 /* the gallery of every early inscribed stone (src/inscribed.py, story-inscribed.html) */
 .ins-gallery { margin: 1.5rem 0 }

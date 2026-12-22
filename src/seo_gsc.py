@@ -4187,7 +4187,7 @@ TCSW19 = {"text-byd-a-bywyd.html": "Byd a Bywyd, gan Siôn Cent: ble mae Arthur 
         "text-glaswawd-taliesin.html": "Glaswawd Taliesin: brwydrau ar y Fenai a’r Gonwy",
         "text-glasynys.html": "Straeon y Tylwyth Teg gan Glasynys: tylwyth teg Eryri",
         "text-gnawd-gwynt.html": "Gnawd gwynt o’r deau: penillion yr hyn sy’n arferol",
-        "text-gofyn-march.html": "I ofyn march, gan Tudur Aled: cywydd gofyn",
+        "text-gofyn-march.html": "I ofyn march, gan Dudur Aled: cywydd gofyn",
         "text-gogoneddog-arglwydd.html": "Gogoneddog Arglwydd, henffych well: y greadigaeth yn bendithio",
         "text-gorhoffedd-hywel.html": "Gorhoffedd Hywel ab Owain Gwynedd: ei gariad at Wynedd",
         "text-gorwyn-blaen-onn.html": "Gorwyn blaen onn: penillion ‘Gorwyn blaen’",

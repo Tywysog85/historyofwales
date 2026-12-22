@@ -200,7 +200,7 @@ LONG["duran-ap-arthur"] = dict(
         "-> person-morgan-mwynfawr.html | Morgan Mwynfawr, son of Athrwys, king of Glywysing and Gwent",
         "-> story-arthur-ii.html | Athrwys son of Meurig, Arthur, in the Book of Llandaff",
         "## A Father’s Englyn",
-        "Everything Wales knows of Duran is held in three lines. A crow on the field, a king who calls his fairest warrior to drive it away, and a mother who reared her son dearly and lovingly: that is the whole of his story, kept by a copyist of Gellilyfdy in a book finished in 1618 and printed by J. Gwenogvryn Evans in 1898.[[cite:am3b-evans-131,am3b-mj-duran]] The englyn gives Duran a father, a mother and a place among the sons of Arthur, Llacheu, Amr, Gwydre and Cydfan. It gives Arthur something no chronicle gives him: the voice of a father standing over his son.",
+        "Everything Wales knows of Duran is held in three lines. A crow on the field, a king who calls his fairest warrior to drive it away, and a mother who reared her son dearly and lovingly: that is the whole of his story, kept by a copyist of Gellilyfdy in a book finished in 1618. J. Gwenogvryn Evans printed the three lines in his report in 1898.[[cite:am3b-evans-131,am3b-mj-duran]] The englyn gives Duran a father, a mother and a place among the sons of Arthur, Llacheu, Amr, Gwydre and Cydfan. It gives Arthur something no chronicle gives him: the voice of a father standing over his son.",
     ],
     cy=[
         "Cofir Duran fab Arthur mewn tair llinell o farddoniaeth Gymraeg. Un englyn ydynt, wedi’i lefaru uwchben gŵr ifanc a syrthiodd ar y maes, ac mae’r llyfr sy’n eu cadw yn enwi Arthur ei hun yn llefarydd: brenin yn gofyn i un o’i wŷr yrru’r frân oddi ar wyneb ei fab, ac yn cofio’r fam a’i magodd. Yn ôl traddodiad Cymru Athrwys ap Meurig, brenin Gwent a Glywysing, oedd Arthur, ac mae Duran yn sefyll gyda Llacheu, Amr, Gwydre a Chydfan ymhlith y meibion y mae’r hen lyfrau Cymraeg yn eu rhoi iddo.[[cite:am3b-mj-duran,am3b-wcd-arthur]]",
@@ -248,7 +248,7 @@ LONG["duran-ap-arthur"] = dict(
         "-> person-morgan-mwynfawr.html | Morgan Mwynfawr, mab Athrwys, brenin Glywysing a Gwent",
         "-> story-arthur-ii.html | Athrwys fab Meurig, Arthur, yn Llyfr Llandaf",
         "## Englyn Tad",
-        "Mae popeth y mae Cymru’n ei wybod am Duran wedi’i gadw mewn tair llinell. Brân ar y maes, brenin sy’n galw ar y tecaf o’i ryfelwyr i’w gyrru ymaith, a mam a fagodd ei mab yn gu ac yn annwyl: dyna’r cyfan o’i stori, wedi’i chadw gan gopïwr o Gellilyfdy mewn llyfr a orffennwyd yn 1618 ac a argraffwyd gan J. Gwenogvryn Evans yn 1898.[[cite:am3b-evans-131,am3b-mj-duran]] Mae’r englyn yn rhoi i Duran dad, mam a lle ymhlith meibion Arthur, Llacheu, Amr, Gwydre a Chydfan. Mae’n rhoi i Arthur rywbeth na rydd yr un cronicl iddo: llais tad yn sefyll uwchben ei fab.",
+        "Mae popeth y mae Cymru’n ei wybod am Duran wedi’i gadw mewn tair llinell. Brân ar y maes, brenin sy’n galw ar y tecaf o’i ryfelwyr i’w gyrru ymaith, a mam a fagodd ei mab yn gu ac yn annwyl: dyna’r cyfan o’i stori, wedi’i chadw gan gopïwr o Gellilyfdy mewn llyfr a orffennwyd yn 1618. Argraffodd J. Gwenogvryn Evans y tair llinell yn ei adroddiad yn 1898.[[cite:am3b-evans-131,am3b-mj-duran]] Mae’r englyn yn rhoi i Duran dad, mam a lle ymhlith meibion Arthur, Llacheu, Amr, Gwydre a Chydfan. Mae’n rhoi i Arthur rywbeth na rydd yr un cronicl iddo: llais tad yn sefyll uwchben ei fab.",
     ],
 )
 
