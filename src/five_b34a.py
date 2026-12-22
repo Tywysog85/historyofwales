@@ -130,7 +130,7 @@ ADD["person:caw-o-brydyn"] = dict(
         "choir at Llangennydd in Gower, and his son Ffili had a church near his father’s at Rhos Ffili, now Rhosili, and "
         "then went into Cornwall, where Philleigh church is under his patronage.[[cite:sp-ffili-cenydd,sp-ffili-lbs]]",
         "Gwynog’s chief church is Llanwnog, at the foot of Allt Wnog near Caersws, an old Roman town where three rivers "
-        "join to form the Severn; the church stands on the slope facing the sun, and glass of the fifteenth century there "
+        "meet; the church stands on the slope facing the sun, and glass of the fifteenth century there "
         "shows him as a bishop, with the words ‘Sancte Guinoce’. His uncle Gwrhai has Penstrowed, so uncle and nephew are "
         "both remembered in the upper valley of the Severn.[[cite:sp-gwynog-lbs]]",
         "He is probably the Genocus of the Latin Life of Finnian of Clonard. Finnian came to Llancarfan, was greeted by "
@@ -166,8 +166,8 @@ ADD["person:caw-o-brydyn"] = dict(
         "Maidoc neu Aidan, a Dolgan.[[cite:f21b-lbs-gildas]] Dywed Llawysgrifau Iolo i Genydd sefydlu eglwys a chôr yn "
         "Llangennydd ym Mro Gŵyr, ac roedd gan ei fab Ffili eglwys ger un ei dad yn Rhos Ffili, Rhosili heddiw, cyn mynd i "
         "Gernyw, lle mae eglwys Philleigh dan ei nawdd.[[cite:sp-ffili-cenydd,sp-ffili-lbs]]",
-        "Prif eglwys Gwynog yw Llanwnog, wrth droed Allt Wnog ger Caersŵs, hen dref Rufeinig lle mae tair afon yn uno i "
-        "ffurfio Hafren; saif yr eglwys ar y llethr sy’n wynebu’r haul, ac mae gwydr o’r bymthegfed ganrif yno yn ei "
+        "Prif eglwys Gwynog yw Llanwnog, wrth droed Allt Wnog ger Caersŵs, hen dref Rufeinig lle mae tair afon yn cwrdd; "
+        "saif yr eglwys ar y llethr sy’n wynebu’r haul, ac mae gwydr o’r bymthegfed ganrif yno yn ei "
         "ddangos fel esgob, gyda’r geiriau ‘Sancte Guinoce’. Mae Penystrywaid gan ei ewythr Gwrhai, felly cofir ewythr a "
         "nai ill dau yn nyffryn uchaf Hafren.[[cite:sp-gwynog-lbs]]",
         "Mae’n debyg mai ef yw Genocus Buchedd Ladin Finnian o Clonard. Daeth Finnian i Lancarfan, cafodd groeso gan Gildas "
