@@ -108,6 +108,10 @@ import people2zj as _ZJ
 ALL = ALL + _ZJ.PEOPLE  # Iorwerth Drwyndwn, Rhodri ab Owain Gwynedd, Morgan ab Owain, 21 December 2026 (src/people2zj.py)
 import people2zk as _ZK
 ALL = ALL + _ZK.PEOPLE  # Hywel ap Goronwy, 21 December 2026 (src/people2zk.py)
+import people2am1a as _AM1A
+ALL = ALL + _AM1A.PEOPLE  # Amlawdd Wledig and Gwrfoddw Hen, 22 December 2026 (src/people2am1a.py)
+import people2am1b as _AM1B
+ALL = ALL + _AM1B.PEOPLE  # Llygadrudd Emys and Gwyar, 22 December 2026 (src/people2am1b.py)
 import people2z as _Z
 ALL = ALL + _Z.PEOPLE  # Thomas Stephens, Ieuan Gwyllt, Talhaiarn, Allen Raine, Abraham Matthews, David Jones, Dictionary research of 7 December 2026 (src/people2z.py)
 import people2t as _T
@@ -121,7 +125,7 @@ import people2sp_liza_burgess as _SP_LIZA_BURGESS
 ALL = ALL + _SP_LIZA_BURGESS.PEOPLE  # sport pages night 1, 15 December 2026 (src/people2sp_liza_burgess.py)
 import people2sp_billy_boston as _SP_BILLY_BOSTON
 ALL = ALL + _SP_BILLY_BOSTON.PEOPLE  # sport pages night 1, 15 December 2026 (src/people2sp_billy_boston.py)
-for _sp in ("ryan_giggs", "sophie_ingle", "maurice_turnbull", "percy_jones"):  # sport pages nights 2-3, 17 and 19 December 2026
+for _sp in ("ryan_giggs", "sophie_ingle", "maurice_turnbull", "percy_jones", "steve_jones_runner", "arthur_linton"):  # sport pages nights 2-4, 17, 19 and 22 December 2026
     ALL = ALL + __import__("people2sp_" + _sp).PEOPLE
 
 # tuples in the site's people format: (slug, era, dates, nameEn, nameCy, epithetEn, epithetCy, bioEn, bioCy, wikipediaTitle)
