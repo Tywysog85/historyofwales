@@ -30,7 +30,7 @@ _REFS = [
 
 LONG["james-of-st-george"] = dict(
     en=[
-        "Master James of St George was the master builder of the great castles of north Wales, Conwy, Caernarfon, Harlech and Beaumaris, and UNESCO calls him ‘the greatest military architect of the age’.[[cite:mc-castles-unesco]] He came to Wales from Savoy, high in the Alps, and for three years he was constable of Harlech, living in the gatehouse he had built.[[cite:ha-tay-james]]",
+        "Master James of St George was the master builder of the great castles of north Wales, Conwy, Caernarfon, Harlech and Beaumaris, and UNESCO calls him ‘the greatest military engineer of his time’.[[cite:mc-castles-unesco]] He came to Wales from Savoy, high in the Alps, and for three years he was constable of Harlech, living in the gatehouse he had built.[[cite:ha-tay-james]]",
         "|| Born | about 1235, in Savoy[[cite:ha-tay-james]]",
         "|| Office | Master of the King’s Works in Wales[[cite:ha-tay-caern,ha-morris-james]]",
         "|| Constable of Harlech | 1290 to 1293[[cite:ha-tay-james]]",
@@ -108,7 +108,7 @@ LONG["james-of-st-george"] = dict(
         "-> battle-harlech-the-last-castle.html | Harlech, the last castle, 1647",
     ],
     cy=[
-        "Meistr James o St George oedd prif adeiladydd cestyll mawr y gogledd, Conwy, Caernarfon, Harlech a Biwmares, ac mae UNESCO yn ei alw’n ‘bensaer milwrol mwyaf yr oes’.[[cite:mc-castles-unesco]] Daeth i Gymru o Safwy, yn uchel yn yr Alpau, ac am dair blynedd bu’n gwnstabl Harlech, yn byw yn y porthdy a gododd ef ei hun.[[cite:ha-tay-james]]",
+        "Meistr James o St George oedd prif adeiladydd cestyll mawr y gogledd, Conwy, Caernarfon, Harlech a Biwmares, ac mae UNESCO yn ei alw’n ‘beiriannydd milwrol mwyaf ei gyfnod’.[[cite:mc-castles-unesco]] Daeth i Gymru o Safwy, yn uchel yn yr Alpau, ac am dair blynedd bu’n gwnstabl Harlech, yn byw yn y porthdy a gododd ef ei hun.[[cite:ha-tay-james]]",
         "|| Ganed | tua 1235, yn Safwy[[cite:ha-tay-james]]",
         "|| Swydd | Meistr Gwaith y Brenin yng Nghymru[[cite:ha-tay-caern,ha-morris-james]]",
         "|| Cwnstabl Harlech | 1290 hyd 1293[[cite:ha-tay-james]]",

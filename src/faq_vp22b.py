@@ -1,0 +1,42 @@
+# -*- coding: utf-8 -*-
+"""Question-and-answer sets, batch vp22b (22 December 2026): the person pages Bill Frost and Edward ‘Taffy’ Bowen,
+in English and Cymraeg."""
+
+FAQ = {
+    "person-bill-frost.html": [
+        ("Who was Bill Frost?",
+         "William ‘Bill’ Frost, born at Saundersfoot on 28 May 1848, was a carpenter on the Hean Castle estate, a chapel deacon and the founder of the Saundersfoot Male Voice Choir. He designed and built his own flying machine, and Saundersfoot remembers him as the man who flew before the Wright brothers.",
+         "Pwy oedd Bill Frost?",
+         "Saer coed ar Ystâd Castell Hean, diacon capel a sylfaenydd Côr Meibion Saundersfoot oedd William ‘Bill’ Frost, a aned yn Saundersfoot ar 28 Mai 1848. Dyluniodd ac adeiladodd ei beiriant hedfan ei hun, ac mae Saundersfoot yn ei gofio fel y dyn a hedfanodd o flaen y brodyr Wright."),
+        ("What was the Frost Airship Glider?",
+         "It was something between a glider and an airship, more than thirty feet long, made of bamboo, canvas and wire in his workshop on St Bride’s Hill. Gas bags filled with hydrogen helped to lift it, and two reversible fans worked by foot-pedals were meant to drive it upward. He applied for a patent on 25 October 1894, and its specification was accepted on 19 October 1895.",
+         "Beth oedd Gleider-Awyrlong Frost?",
+         "Rhywbeth rhwng gleider a llong awyr ydoedd, dros ddeg troedfedd ar hugain o hyd, wedi’i wneud o fambŵ, cynfas a gwifren yn ei weithdy ar St Bride’s Hill. Helpai bagiau nwy yn llawn hydrogen i’w godi, a bwriedid i ddwy wyntyll gildroadwy a weithid â phedalau traed ei yrru i fyny. Gwnaeth gais am batent ar 25 Hydref 1894, a derbyniwyd ei fanyleb ar 19 Hydref 1895."),
+        ("When did Bill Frost fly?",
+         "On or about 24 September 1896, Frost and many of the people of Saundersfoot said, the machine left the ground and travelled some 500 yards before it caught in a tree and came down in a field. The Wright brothers’ first powered flight, on 17 December 1903, lasted twelve seconds and covered 120 feet.",
+         "Pryd yr hedfanodd Bill Frost?",
+         "Ar neu tua 24 Medi 1896, meddai Frost a llawer o bobl Saundersfoot, gadawodd y peiriant y ddaear a theithio tua 500 llath cyn taro coeden a disgyn mewn cae. Parhaodd hediad modur cyntaf y brodyr Wright, ar 17 Rhagfyr 1903, ddeuddeg eiliad a theithio 120 troedfedd."),
+        ("Why did he not build another machine?",
+         "A storm scattered the machine soon afterwards; the Tenby and County News of 30 September 1896 carried the headline ‘GREAT STORM’. Frost, a working man, could not afford another; he said that the government turned down his request for funds; and his patent expired four years later.",
+         "Pam nad adeiladodd beiriant arall?",
+         "Chwalwyd y peiriant gan storm yn fuan wedyn; roedd y pennawd ‘GREAT STORM’ yn y Tenby and County News ar 30 Medi 1896. Ni allai Frost, gŵr cyffredin, fforddio un arall; dywedodd i’r llywodraeth wrthod ei gais am arian; a daeth ei batent i ben bedair blynedd wedyn."),
+    ],
+    "person-edward-bowen.html": [
+        ("Who was Edward ‘Taffy’ Bowen?",
+         "Edward George Bowen was a physicist born at Cockett, Swansea, on 14 January 1911, the son of a tinplate worker. He was one of the first radar team of five in 1935, put radar into aircraft, and later built the great radio telescope at Parkes in Australia. He died in Sydney on 12 August 1991.",
+         "Pwy oedd Edward ‘Taffy’ Bowen?",
+         "Ffisegydd a aned yn y Cocyd, Abertawe, ar 14 Ionawr 1911, yn fab i weithiwr tun, oedd Edward George Bowen. Roedd yn un o’r tîm radar cyntaf o bump yn 1935, rhoddodd radar mewn awyrennau, ac yn ddiweddarach cododd y telesgop radio mawr yn Parkes yn Awstralia. Bu farw yn Sydney ar 12 Awst 1991."),
+        ("What did Bowen do for radar?",
+         "At Orfordness in 1935 he built the transmitter and raised its power to over 100 kilowatts; the first aircraft was detected on 17 June 1935. From 1936 he put radar into aircraft, and in September 1937 his set found the carrier Courageous, the battleship Rodney and the cruiser Southampton over the North Sea. His airborne radar helped win the Battle of Britain and the Battle of the Atlantic, and he was made an OBE in 1941.",
+         "Beth a wnaeth Bowen dros radar?",
+         "Yn Orfordness yn 1935 adeiladodd y trosglwyddydd a chodi ei bŵer i dros 100 cilowat; canfuwyd yr awyren gyntaf ar 17 Mehefin 1935. O 1936 rhoddodd radar mewn awyrennau, ac ym mis Medi 1937 canfu ei set y cludydd awyrennau Courageous, y llong ryfel Rodney a’r mordeithiwr Southampton dros Fôr y Gogledd. Helpodd ei radar awyr i ennill Brwydr Prydain a Brwydr yr Iwerydd, a gwnaed ef yn OBE yn 1941."),
+        ("What was the Tizard Mission?",
+         "In August 1940 Bowen crossed to America and Canada as one of seven members of the mission led by Henry Tizard, carrying an early cavity magnetron. He wrote the first draft specification for the radar of the Massachusetts Institute of Technology and was on board when the first American airborne microwave radar was tested on 27 March 1941.",
+         "Beth oedd Cenhadaeth Tizard?",
+         "Ym mis Awst 1940 croesodd Bowen i America a Chanada yn un o saith aelod y genhadaeth dan arweiniad Henry Tizard, gan gario magnetron ceudod cynnar. Ysgrifennodd y fanyleb ddrafft gyntaf ar gyfer radar Sefydliad Technoleg Massachusetts ac roedd ar fwrdd yr awyren pan brofwyd y radar microdon awyr Americanaidd cyntaf ar 27 Mawrth 1941."),
+        ("What part did the Parkes telescope play in the Moon landing?",
+         "Bowen helped to design the 210-foot dish at Parkes and won support from the Carnegie Corporation and the Rockefeller Foundation; it was opened on 31 October 1961. After NASA’s Honeysuckle Creek station had carried Neil Armstrong’s first steps, Parkes brought most of the Apollo 11 moonwalk to television audiences across the world.",
+         "Pa ran a chwaraeodd telesgop Parkes yn y glanio ar y Lleuad?",
+         "Helpodd Bowen i ddylunio’r ddysgl 210 troedfedd yn Parkes ac enillodd gefnogaeth Corfforaeth Carnegie a Sefydliad Rockefeller; agorwyd hi ar 31 Hydref 1961. Wedi i orsaf NASA yn Honeysuckle Creek gario camau cyntaf Neil Armstrong, daeth Parkes â’r rhan fwyaf o daith Apollo 11 ar y Lleuad i wylwyr teledu ar draws y byd."),
+    ],
+}
