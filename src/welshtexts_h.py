@@ -81,7 +81,8 @@ CITES = dict([
     _fg("cw-llio-ws", "I Wallt Llio", "I_Wallt_Llio", "The whole text of Dafydd Nanmor’s poem to Llio’s hair.", "Testun cyfan cywydd Dafydd Nanmor i wallt Llio."),
     ("cw-hiraethog-wici", _cy("Gruffudd Hiraethog", "Gruffudd_Hiraethog", "Gruffudd Hiraethog, poet and herald, and the many poets he taught.",
                               "Gruffudd Hiraethog, bardd ac arwyddfardd, a’r beirdd lawer a ddysgodd.")),
-    _fg("cw-ceiliog-ws", "Ceiliog Bronfraith", "Ceiliog_Bronfraith", "The whole text of Gruffudd Hiraethog’s Ceiliog Bronfraith.", "Testun cyfan Ceiliog Bronfraith gan Gruffudd Hiraethog."),
+    _fg("cw-ceiliog-ws", "Ceiliog Bronfraith", "Ceiliog_Bronfraith", "The extract from Gruffudd Hiraethog’s cywydd published under the title Ceiliog Bronfraith in John Eilian’s Y Cywyddwyr.",
+        "Y darn o gywydd Gruffudd Hiraethog a gyhoeddwyd dan y teitl Ceiliog Bronfraith yn Y Cywyddwyr John Eilian."),
 ])
 
 FIGS = {
@@ -327,7 +328,7 @@ FIGS = {
                               ["A singer of joyful song through the long day,", "singing to make the day merry,", "a clear cywydd by day and by night,",
                                "clearer than the airs of the nightingale."],
                               ["Cerddor cân lawen drwy’r dydd hir,", "yn canu i ddifyrru’r dydd,", "cywydd croyw ddydd a nos,", "croywach na phynciau’r eos."],
-                              ("Gruffudd Hiraethog, Ceiliog Bronfraith, the opening", "Gruffudd Hiraethog, Ceiliog Bronfraith, yr agoriad"), _FG + "Ceiliog_Bronfraith"),
+                              ("Gruffudd Hiraethog, Ceiliog Bronfraith. The opening of the extract", "Gruffudd Hiraethog, Ceiliog Bronfraith. Dechrau’r darn"), _FG + "Ceiliog_Bronfraith"),
     "cw-ceiliog-name": poem(("A name in the language of the Britons", "Enw o Frytaniaith"),
                             ["Pa lifrai amgylch plufron?", "Pais fraith o gwmpas ’i fron,", "Ac o liw’r fron, goler fraith,", "Fo roed henw, o Frytaniaith."],
                             ["What livery is round his feathered breast?", "A speckled coat about his breast,", "and from the colour of the breast, a speckled collar,",
@@ -339,7 +340,7 @@ FIGS = {
                               ["He knows how to send a song to God,", "in clear speech, with his beak to the sky;", "…", "a young preacher from the kingdom of leaves,",
                                "a fine poet in a pulpit of twigs!"],
                               ["Fe ŵyr sut i yrru cân i Dduw,", "mewn iaith groyw, a’i big i’r awyr;", "…", "pregethwr ifanc o deyrnas y dail,", "bardd gwych mewn pulpud o wiail!"],
-                              ("Gruffudd Hiraethog, Ceiliog Bronfraith, the last lines", "Gruffudd Hiraethog, Ceiliog Bronfraith, y llinellau olaf"), _FG + "Ceiliog_Bronfraith"),
+                              ("Gruffudd Hiraethog, Ceiliog Bronfraith. The closing lines of the extract", "Gruffudd Hiraethog, Ceiliog Bronfraith. Llinellau olaf y darn"), _FG + "Ceiliog_Bronfraith"),
 }
 
 CITES.update({
@@ -885,7 +886,7 @@ PAGES["ceiliog-bronfraith"] = dict(pEn=[
     "## A friend of the new learning",
     "Gruffudd loved the Welsh language and worked hard to keep it strong. He gathered Welsh proverbs, and his friend William Salesbury printed them in 1547 as Oll Synnwyr pen Kembero ygyd, one of the first Welsh books ever printed.[[cite:g26-dwb-hiraethog,pt-sales-dwb]]",
     "## The thrush as a poet",
-    "In this short cywydd Gruffudd turns to a bird. The song thrush sings all the long day, by day and by night, clearer than the nightingale, in his speckled coat.[[cite:cw-ceiliog-ws]]",
+    "In this extract from a longer cywydd, Gruffudd turns to a bird. The song thrush sings all the long day, by day and by night, clearer than the nightingale, in his speckled coat.[[cite:cw-ceiliog-ws]]",
     "!! cw-ceiliog-singer",
     "!! cw-ceiliog-name",
     "## A preacher in the leaves",
@@ -899,7 +900,7 @@ PAGES["ceiliog-bronfraith"] = dict(pEn=[
     "## Cyfaill y ddysg newydd",
     "Carai Gruffudd yr iaith Gymraeg a gweithiodd yn galed i’w chadw’n gryf. Casglodd ddiarhebion Cymraeg, ac argraffodd ei gyfaill William Salesbury hwy yn 1547 fel Oll Synnwyr pen Kembero ygyd, un o’r llyfrau Cymraeg cyntaf erioed i’w argraffu.[[cite:g26-dwb-hiraethog,pt-sales-dwb]]",
     "## Y fronfraith yn fardd",
-    "Yn y cywydd byr hwn mae Gruffudd yn troi at aderyn. Mae’r fronfraith yn canu drwy’r dydd hir, ddydd a nos, yn groywach na’r eos, yn ei gŵn brych.[[cite:cw-ceiliog-ws]]",
+    "Yn y darn hwn o gywydd hwy mae Gruffudd yn troi at aderyn. Mae’r fronfraith yn canu drwy’r dydd hir, ddydd a nos, yn groywach na’r eos, yn ei gŵn brych.[[cite:cw-ceiliog-ws]]",
     "!! cw-ceiliog-singer",
     "!! cw-ceiliog-name",
     "## Pregethwr yn y dail",
