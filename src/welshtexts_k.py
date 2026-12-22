@@ -127,8 +127,8 @@ _P = {
         "News has come from Calchfynydd", "Cychwedl a ddoddyw o Galchfynydd", "a poem of war in the Old North", "cerdd ryfel o’r Hen Ogledd",
         "A poem of raids and battles in the Old North: news from Calchfynydd, cattle driven off, and fighting by the Clyde.",
         "Cerdd am gyrchoedd a brwydrau yn yr Hen Ogledd: newyddion o Galchfynydd, gwartheg wedi’u gyrru ymaith, ac ymladd ger afon Clud.",
-        "‘News has come to me from Calchfynydd,’ the poet begins: there has been a raid, worthy of praise, and the people are full of war. He calls for the cattle of the son of Idno to come to Dyfed, and tells of an expedition to the land of Gwyddno.[[cite:tl-skene1]]",
-        "‘Cychwedl a ddoddyw ataf o Galchfynydd,’ medd y bardd: bu cyrch, teilwng o fawl, ac mae’r bobl yn llawn rhyfel. Mae’n galw am i wartheg mab Idno ddod i Ddyfed, ac yn sôn am ymgyrch i dir Gwyddno.[[cite:tl-skene1]]",
+        "The poet begins with news from Calchfynydd: there has been a raid, worthy of praise, and the people are full of war. He calls for the cattle of the son of Idno to come to Dyfed, and tells of an expedition to the land of Gwyddno.[[cite:tl-skene1]]",
+        "Mae’r bardd yn dechrau â newyddion o Galchfynydd: bu cyrch, teilwng o fawl, ac mae’r bobl yn llawn rhyfel. Mae’n galw am i wartheg mab Idno ddod i Ddyfed, ac yn sôn am ymgyrch i dir Gwyddno.[[cite:tl-skene1]]",
         "The poem goes on to the men of the Clyde and Alclud, the battle at the meeting of Gwrgun, Owain and the land of Rheged. It is one of the poems of the book that keeps the names of the kingdoms of the Britons of the North.[[cite:tl-skene1,tl-skene2]]",
         "Mae’r gerdd yn mynd ymlaen at wŷr Clud ac Alclud, y frwydr yng nghyfarfod Gwrgun, Owain a thir Rheged. Mae’n un o gerddi’r llyfr sy’n cadw enwau teyrnasoedd Brythoniaid y Gogledd.[[cite:tl-skene1,tl-skene2]]"),
     "canu-y-medd": (

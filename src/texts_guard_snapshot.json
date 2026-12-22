@@ -3848,6 +3848,7 @@
 "!! tl-calchfynydd"
 ],
 "cites": {
+"g1a-mj-myvyrian": "f15fc88432874e3c",
 "tl-evans10": "c0852d1638424752",
 "tl-skene1": "5bb7b38a7aee2924",
 "tl-skene2": "6bba845b842b2a58"
@@ -3857,7 +3858,7 @@
 },
 "quotes": {
 "cy": [
-"Cychwedl a ddoddyw ataf o Galchfynydd,",
+"A lyme-stone vayne appeareth at Muncton",
 "Kat y rac owein mawr. mawr o irat.",
 "Kat yn ryt alclut",
 "Kychwedyl am dodyw o galchuynyd.",
@@ -3865,12 +3866,27 @@
 ],
 "en": [
 "A battle in front of Owain, great, great his rage.",
+"A battle in the ford of Alclud, a battle in the Gwen",
+"A battle, when Owain defends the cattle of his country.",
+"A lyme-stone vayne appeareth at Muncton",
 "A rumour has come to me from Calchvynyd",
+"Against Mabon without corpses they would not go",
 "Cattle would not run about without crimson faces",
-"News has come to me from Calchfynydd,",
+"If they had wings they would have flown.",
+"Let the cattle of the son of Idno come to Dyved",
+"Saw Mabon on the fair portion of Reidol",
+"The country of Mabon is pierced with destructive slaughter",
 "The golden saddle (was) drenched in gore",
+"There was a corpse delicately fair between the gravel and the pebbles on the bank.",
+"To pay a hundred cows I will give one calf",
+"When he returned in the autumn from the country of Clydesmen, / The cow did not low to her calf.",
 "a battle in the ford of Alclud",
-"descends for the kine of his father"
+"against Rodawys of snowy-white aspect",
+"as literal and accurate as possible",
+"descends for the kine of his father",
+"is in the north",
+"refers to the battles in which Owen, the son of Urien, fought",
+"used to give horses to minstrels"
 ]
 },
 "refs": [
@@ -10337,9 +10353,9 @@
 ]
 },
 "refs": [
-"0a116bb893004889",
 "3fb5244b7307d647",
-"b05cd0a590a4f38d"
+"b05cd0a590a4f38d",
+"b0e5f24e95417167"
 ],
 "rows": [
 "|| Bardd | Tudur Aled, o Lansannan",
@@ -10350,7 +10366,7 @@
 "|| Rhodd | march"
 ],
 "tail": "d30117af57601336",
-"text": "be1e5e9615101d20"
+"text": "1936f5b1f1c5fe69"
 },
 "gogoneddog-arglwydd": {
 "bangs": [
@@ -25241,7 +25257,7 @@
 "!! wf-troell-y-gwir"
 ],
 "cites": {
-"cw-troell-ws": "a56862752e12132a"
+"cw-troell-ws": "87788eba7225432a"
 },
 "figs": {
 "cw-troell-turn": "4f738e8ee0673550",
@@ -25249,12 +25265,26 @@
 "wf-troell-y-gwir": "84c52cda4fa97fdf"
 },
 "quotes": {
-"cy": [],
-"en": []
+"cy": [
+"Dug ar i wn, fel dau grair, / Diwedd gwawd, y ddwy gadair",
+"Er dig i’r byd, dygi’r bêl",
+"F’ewythr o waed, f’athro oedd",
+"I turn the wheel that spins. I delight to see the high come down and the low ascend.",
+"Peace makes plentie, plentie makes pride, Pride breeds quarrell, and quarrell brings warre",
+"Wyrion Einion o Nannau"
+],
+"en": [
+"Er dig i’r byd, dygi’r bêl",
+"F’ewythr o waed, f’athro oedd",
+"I turn the wheel that spins. I delight to see the high come down and the low ascend.",
+"Peace makes plentie, plentie makes pride, Pride breeds quarrell, and quarrell brings warre",
+"Wyrion Einion o Nannau",
+"to bring into order, and establish some form of control over, the poets and their craft"
+]
 },
 "refs": [
-"0a116bb893004889",
-"b05cd0a590a4f38d"
+"b05cd0a590a4f38d",
+"b0e5f24e95417167"
 ],
 "rows": [
 "|| Bardd | Tudur Aled",
@@ -25265,7 +25295,7 @@
 "|| Testun | olwyn ffawd"
 ],
 "tail": "7a89ba24281e0466",
-"text": "8c7ab958e459a037"
+"text": "53e4fef736876638"
 },
 "troelus": {
 "bangs": [
