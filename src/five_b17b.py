@@ -170,7 +170,7 @@ ADD["battle:wiston1147"] = dict(
 ADD["person:tom-ellis"] = dict(
     en=[
         "## The Tithe War and the Land",
-        "The causes in those speeches began with the land. Tom Ellis grew up in the years after the election of 1868, when Welsh Liberals made the coercion of tenants by their landlords part of their cause, and landlords did sometimes evict tenants for political reasons.[[cite:ib-cragoe]]",
+        "The causes Tom Ellis fought for began with the land. Tom Ellis grew up in the years after the election of 1868, when Welsh Liberals made the coercion of tenants by their landlords part of their cause, and landlords did sometimes evict tenants for political reasons.[[cite:ib-cragoe]]",
         "In his first years in Parliament the tithe war broke out in the north. When the Home Secretary named a police magistrate in July 1887 to inquire into the disturbances at Mochdre and other places in north Wales, Ellis, the member for Merioneth, asked for a lay commissioner as well, and the Home Secretary said he hoped for a secretary ‘thoroughly conversant with the Welsh language’.[[cite:b3l-hansard-mochdre]]",
         "## Comrades of Cymru Fydd",
         "Ellis did not stand alone. Cymru Fydd was founded in 1886 by some of the London Welsh, among them J. E. Lloyd, O. M. Edwards, Beriah Gwynfe Evans and Alfred Thomas, as well as Ellis himself.[[cite:g21-llgc-ymgyrchu]] It was modelled on Young Ireland, and it saw its national mission in the native culture and language, drawing largely on the Welsh intelligentsia.[[cite:g21-jhl-cymrufydd]]",
@@ -187,7 +187,7 @@ ADD["person:tom-ellis"] = dict(
     ],
     cy=[
         "## Rhyfel y degwm a’r tir",
-        "Dechreuai’r achosion yn yr areithiau hynny gyda’r tir. Tyfodd Tom Ellis i fyny yn y blynyddoedd wedi etholiad 1868, pan wnaeth Rhyddfrydwyr Cymru ormes landlordiaid ar eu tenantiaid yn rhan o’u hachos, a phan fyddai landlordiaid weithiau’n troi tenantiaid allan am resymau gwleidyddol.[[cite:ib-cragoe]]",
+        "Dechreuai’r achosion yr ymladdodd Tom Ellis drostynt gyda’r tir. Tyfodd Tom Ellis i fyny yn y blynyddoedd wedi etholiad 1868, pan wnaeth Rhyddfrydwyr Cymru ormes landlordiaid ar eu tenantiaid yn rhan o’u hachos, a phan fyddai landlordiaid weithiau’n troi tenantiaid allan am resymau gwleidyddol.[[cite:ib-cragoe]]",
         "Yn ei flynyddoedd cyntaf yn y Senedd torrodd rhyfel y degwm allan yn y gogledd. Pan enwodd yr Ysgrifennydd Cartref ynad heddlu ym mis Gorffennaf 1887 i ymchwilio i’r helyntion ym Mochdre a mannau eraill yng Ngogledd Cymru, gofynnodd Ellis, yr aelod dros Feirionnydd, am gomisiynydd lleyg hefyd, a dywedodd yr Ysgrifennydd Cartref ei fod yn gobeithio am ysgrifennydd ‘thoroughly conversant with the Welsh language’, a fyddai’n gwbl gyfarwydd â’r Gymraeg.[[cite:b3l-hansard-mochdre]]",
         "## Cymrodyr Cymru Fydd",
         "Nid ar ei ben ei hun y safai Ellis. Sefydlwyd Cymru Fydd yn 1886 gan rai o Gymry Llundain, yn eu plith J. E. Lloyd, O. M. Edwards, Beriah Gwynfe Evans ac Alfred Thomas, yn ogystal ag Ellis ei hun.[[cite:g21-llgc-ymgyrchu]] Fe’i lluniwyd ar batrwm Young Ireland, a gwelai ei chenhadaeth genedlaethol yn y diwylliant a’r iaith frodorol, gan dynnu’n helaeth ar ddeallusion Cymru.[[cite:g21-jhl-cymrufydd]]",

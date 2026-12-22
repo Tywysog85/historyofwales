@@ -98,7 +98,7 @@ LONG["basingwerk"] = dict(
         "bk3b-lloyd2-basing]] Whoever held it held the coast road into Gwynedd, and that is why so much of the story of the "
         "abbey is a story of war as well as prayer.",
         "The abbey was founded about 1131 by Ranulf de Gernon, earl of Chester, as a house of the order of Savigny. The "
-        "community arrived in 1131, and no later than 1132.[[cite:g04-dhi-basingwerk,bsw-mw-site]] The first monks "
+        "community had arrived by 1132 at the latest.[[cite:g04-dhi-basingwerk,bsw-mw-site]] The first monks "
         "lived at the nearby Norman fort of Hen Blas.[[cite:g78-britexp-basingwerk]] In 1147 the Savigniac houses were taken "
         "into the Cistercian order, and Basingwerk became Cistercian with them. In 1157 it was placed under the Cistercian "
         "abbey of Buildwas, and it was then that the monks moved to the site where the ruins stand.[[cite:"
@@ -279,8 +279,8 @@ LONG["basingwerk"] = dict(
         "Clawdd Wat, ar y tir isel lle mae bryniau Tegeingl yn disgyn at aber Dyfrdwy.[[cite:bk3b-lloyd2-basing]] Pwy bynnag "
         "a’i daliai a ddaliai ffordd yr arfordir i mewn i Wynedd, a dyna pam y mae cymaint o hanes yr abaty yn hanes rhyfel "
         "yn ogystal â gweddi.",
-        "Sefydlwyd yr abaty tua 1131 gan Ranulf de Gernon, iarll Caer, yn dŷ o urdd Savigny. Cyrhaeddodd y gymuned yn 1131, "
-        "a dim hwyrach na 1132.[[cite:g04-dhi-basingwerk,bsw-mw-site]] Bu’r mynaich cyntaf yn byw yn y gaer "
+        "Sefydlwyd yr abaty tua 1131 gan Ranulf de Gernon, iarll Caer, yn dŷ o urdd Savigny. Roedd y gymuned wedi "
+        "cyrraedd erbyn 1132 fan bellaf.[[cite:g04-dhi-basingwerk,bsw-mw-site]] Bu’r mynaich cyntaf yn byw yn y gaer "
         "Normanaidd gerllaw yn Hen Blas.[[cite:g78-britexp-basingwerk]] Yn 1147 derbyniwyd tai Savigny i urdd y Sistersiaid, "
         "a daeth Dinas Basing yn Sistersaidd gyda hwy. Yn 1157 fe’i rhoddwyd dan abaty Sistersaidd Buildwas, a’r adeg honno "
         "y symudodd y mynaich i’r safle lle saif yr adfeilion.[[cite:g24-dhi-basingwerk,g25-lb-basingwerk,"

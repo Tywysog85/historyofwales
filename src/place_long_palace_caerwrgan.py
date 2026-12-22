@@ -213,7 +213,7 @@ LONG["caerwrgan"] = dict(
         "below them. It was not a fort, nor a town house, but the home of a family that farmed the rich soil of the "
         "Vale, the soil that Lewis called almost unequalled in all south Wales for richness.[[cite:cwg-jrs-1938,cwg-lewis-lantwit]]",
         "## After the Romans",
-        "The same record tells what came next, and it is one of the most moving things about Caermead. A hypocaust, the "
+        "The same record tells what came next, and it shows that the house was still in use after the Romans. A hypocaust, the "
         "heating chamber below the floors, had been filled with rubbish after long use, and later a small furnace for "
         "smelting iron was built over it. Three or four skeletons lay in rough stone cists cut into the pavement or through "
         "the walls, buried after the house was no longer a home.[[cite:cwg-jrs-1938]] The villa did not simply vanish. "
@@ -377,7 +377,7 @@ LONG["caerwrgan"] = dict(
         "wedi’u gwresogi oddi tanynt. Nid caer mohono, na thŷ tref, ond cartref teulu a ffermiai bridd cyfoethog y Fro, "
         "y pridd a alwodd Lewis bron yn ddigymar drwy dde Cymru gyfan am ei gyfoeth.[[cite:cwg-jrs-1938,cwg-lewis-lantwit]]",
         "## Wedi’r Rhufeiniaid",
-        "Mae’r un cofnod yn dweud beth a ddaeth wedyn, a dyma un o’r pethau mwyaf teimladwy am Gaermead. Roedd hypocawst, y "
+        "Mae’r un cofnod yn dweud beth a ddaeth wedyn, ac mae’n dangos bod y tŷ yn dal i gael ei ddefnyddio ar ôl y Rhufeiniaid. Roedd hypocawst, y "
         "siambr wresogi dan y lloriau, wedi’i llenwi â sbwriel wedi defnydd hir, ac yn ddiweddarach codwyd ffwrnais fechan i "
         "doddi haearn drosti. Gorweddai tri neu bedwar ysgerbwd mewn cistiau carreg garw wedi’u torri i’r palmant neu drwy’r "
         "muriau, a gladdwyd wedi i’r tŷ beidio â bod yn gartref.[[cite:cwg-jrs-1938]] Ni ddiflannodd y fila yn syml. Aeth pobl "

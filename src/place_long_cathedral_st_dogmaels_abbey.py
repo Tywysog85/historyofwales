@@ -177,7 +177,7 @@ LONG["st-dogmaels-abbey"] = dict(
         "modern Milford Haven, belonged to it, and at the Dissolution the priory passed to the Barlows of Slebech.[[cite:t3b-heneb-pill]]",
         "## Gerald and the Lord Rhys",
         "In 1188 Archbishop Baldwin and Gerald of Wales came this way, preaching the Crusade. Gerald wrote that they slept that "
-        "night in the monastery of St Dogmael, where, and the next day at Cardigan, they were handsomely entertained by Prince "
+        "night in the monastery of St Dogmael, where, as well as the next day at Cardigan, they were handsomely entertained by Prince "
         "Rhys.[[cite:g11-gerald-stdogmael]]",
         "On the Cemais side of the river, not far from the bridge, with the people gathered and the Lord Rhys and his sons "
         "Maelgwn and Gruffudd there, the archbishop and the archdeacon preached, and many took the cross. One was the only son "
@@ -344,8 +344,8 @@ LONG["st-dogmaels-abbey"] = dict(
         "Aberdaugleddau heddiw, iddo, ac adeg y Diddymu aeth y priordy i deulu Barlow o Slebets.[[cite:t3b-heneb-pill]]",
         "## Gerallt a’r Arglwydd Rhys",
         "Yn 1188 daeth yr Archesgob Baldwin a Gerallt Gymro y ffordd hon, yn pregethu’r Groesgad. Ysgrifennodd Gerallt iddynt "
-        "gysgu’r noson honno ym mynachlog Llandudoch, lle, a thrannoeth yn Aberteifi, y cawsant groeso hael gan y Tywysog "
-        "Rhys.[[cite:g11-gerald-stdogmael]]",
+        "gysgu’r noson honno ym mynachlog Llandudoch, lle cawsant groeso hael gan y Tywysog Rhys, "
+        "fel y cawsant drannoeth yn Aberteifi.[[cite:g11-gerald-stdogmael]]",
         "Ar ochr Cemais i’r afon, heb fod ymhell o’r bont, a’r bobl wedi ymgasglu a’r Arglwydd Rhys a’i feibion Maelgwn a "
         "Gruffudd yno, pregethodd yr archesgob a’r archddiacon, a chymerodd llawer y groes. Un oedd unig fab hen fam, a "
         "ddiolchodd i Grist am roi iddi fab teilwng o’i wasanaeth.[[cite:t3b-gerald-cardigan]] Nododd y bobl safle i gapel ar y "

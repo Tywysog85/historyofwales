@@ -332,7 +332,7 @@ WOVEN["place:aberffraw"] = dict(en=[a for a, b in _ABF], cy=[b for a, b in _ABF]
 
 # ---------------------------------------------------------------- Llys Rhosyr
 _LR = [
-    ("Llys Rhosyr, near Newborough in south-west Anglesey, was one of the most important courts of the princes of Gwynedd. Buried by sand and found again by archaeologists in 1992, it is the only court of the Welsh princes with remains open to the public, and its great hall has been rebuilt at St Fagans.[[cite:g25-bbc-llysrhosyr,pl-cadw-llysrhosyr,g25-coflein-caellys]]",
+    ("Llys Rhosyr, near Newborough in south-west Môn, was one of the most important courts of the princes of Gwynedd. Buried by sand and found again by archaeologists in 1992, it is the only court of the Welsh princes with remains open to the public, and its great hall has been rebuilt at St Fagans.[[cite:g25-bbc-llysrhosyr,pl-cadw-llysrhosyr,g25-coflein-caellys]]",
      "Roedd Llys Rhosyr, ger Niwbwrch yn ne-orllewin Môn, yn un o lysoedd pwysicaf tywysogion Gwynedd. Wedi’i gladdu dan dywod a’i ddarganfod eto gan archaeolegwyr yn 1992, dyma’r unig lys o eiddo’r tywysogion Cymreig y gall y cyhoedd weld ei olion, ac ailgodwyd ei neuadd fawr yn Sain Ffagan.[[cite:g25-bbc-llysrhosyr,pl-cadw-llysrhosyr,g25-coflein-caellys]]"),
     ("|| Commote | Menai[[cite:g25-bbc-llysrhosyr]]", "|| Cwmwd | Menai[[cite:g25-bbc-llysrhosyr]]"),
     ("|| Excavated | From 1992[[cite:g25-bbc-llysrhosyr]]", "|| Cloddiwyd | O 1992[[cite:g25-bbc-llysrhosyr]]"),

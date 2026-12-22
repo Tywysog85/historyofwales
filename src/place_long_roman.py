@@ -67,7 +67,7 @@ LONG["dolaucothi"] = dict(
     en=[
         "In the hills above the Cothi near Pumsaint lies the only Roman gold mine known in Britain. For centuries Welsh gold was won here with the advanced engineering of Rome, and the National Trust now keeps the mines open for all to explore.[[cite:g43-nt-dolaucothi,pl-nt-dolaucothi,g03-imperial-dolau]]",
         "|| Roman fort | Luentinum, at Pumsaint, from about AD 70[[cite:g43-nt-dolaucothi,g72-rb-demetae]]",
-        "|| Mined again | From 1853, last in 1938–39[[cite:lp-dolaucothi-coflein,g03-imperial-dolau]]",
+        "|| Mined again | From about 1853 to 1938[[cite:lp-dolaucothi-coflein,g03-imperial-dolau]]",
         "|| Cared for by | National Trust, since the 1940s[[cite:g03-imperial-dolau,pl-nt-dolaucothi]]",
         "## Gold before Rome",
         "Gold mining at Dolaucothi goes back at least two thousand years, and some of its workings may be older than Rome: a Franco-British study of 2000 looked at the signs of prehistoric mining here. Most Welsh gold, the royal gold among it, came from the mines round Dolgellau, far to the north.[[cite:g43-nt-dolaucothi,g03-coflein-ogofau-early]]",
@@ -83,7 +83,7 @@ LONG["dolaucothi"] = dict(
     cy=[
         "Yn y bryniau uwchben afon Cothi ger Pumsaint mae’r unig fwynglawdd aur Rhufeinig hysbys ym Mhrydain. Am ganrifoedd enillwyd aur Cymru yma â pheirianneg ddatblygedig Rhufain, ac mae’r Ymddiriedolaeth Genedlaethol yn cadw’r mwynfeydd ar agor i bawb eu harchwilio heddiw.[[cite:g43-nt-dolaucothi,pl-nt-dolaucothi,g03-imperial-dolau]]",
         "|| Caer Rufeinig | Luentinum, ym Mhumsaint, o tua 70 OC[[cite:g43-nt-dolaucothi,g72-rb-demetae]]",
-        "|| Cloddio eto | O 1853, yn olaf yn 1938–39[[cite:lp-dolaucothi-coflein,g03-imperial-dolau]]",
+        "|| Cloddio eto | O tua 1853 hyd 1938[[cite:lp-dolaucothi-coflein,g03-imperial-dolau]]",
         "|| Yng ngofal | Yr Ymddiriedolaeth Genedlaethol, ers y 1940au[[cite:g03-imperial-dolau,pl-nt-dolaucothi]]",
         "## Aur cyn Rhufain",
         "Mae cloddio am aur yn Nolaucothi yn mynd yn ôl o leiaf ddwy fil o flynyddoedd, a gall rhai o’r gweithfeydd fod yn hŷn na Rhufain: edrychodd astudiaeth Ffrengig-Brydeinig yn 2000 ar olion cloddio cynhanesyddol yma. Daeth y rhan fwyaf o aur Cymru, yr aur brenhinol yn eu plith, o’r mwynfeydd o gwmpas Dolgellau, ymhell i’r gogledd.[[cite:g43-nt-dolaucothi,g03-coflein-ogofau-early]]",

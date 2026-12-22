@@ -55,7 +55,7 @@ CITES["tw-wllr-wiki"] = wp("Welshpool and Llanfair Light Railway", "Welshpool_an
                           "A narrow-gauge line of 2 ft 6 in, 8.5 miles from Welshpool to Llanfair Caereinion; opened on 6 April 1903; passenger trains ended on 9 February 1931 and goods on 5 November 1956; volunteers took it over, and the western half reopened on 6 April 1963; services reached Sylfaen in 1972 and the new Raven Square terminus in Welshpool opened on 18 July 1981; Golfa Bank, nearly a mile at 1 in 29, was the steepest section worked by passenger trains on the Cambrian Railways.",
                           "Lein gul 2 droedfedd 6 modfedd, 8.5 milltir o’r Trallwng i Lanfair Caereinion; agorwyd ar 6 Ebrill 1903; daeth y trenau teithwyr i ben ar 9 Chwefror 1931 a’r nwyddau ar 5 Tachwedd 1956; cymerodd gwirfoddolwyr hi drosodd, ac ailagorwyd yr hanner gorllewinol ar 6 Ebrill 1963; cyrhaeddodd y gwasanaeth Sylfaen yn 1972 ac agorodd terfynfa newydd Raven Square yn y Trallwng ar 18 Gorffennaf 1981; Banc y Golfa, bron i filltir ar 1 mewn 29, oedd y darn mwyaf serth a weithiwyd gan drenau teithwyr ar Reilffyrdd y Cambrian.")
 LONG["town-machynlleth"] = dict(rich=True, en=[
-    "Machynlleth, in the Dyfi valley, calls itself the ancient capital of Wales. Here in 1404 Owain Glyndŵr held a parliament, and was perhaps crowned Prince of Wales before envoys from France, Scotland and Castile.[[cite:g02-bbc-machclock,g02-bbc-wales-ch10]]",
+    "Machynlleth, in the Dyfi valley, calls itself the ancient capital of Wales. Here in 1404 Owain Glyndŵr held a parliament, and was crowned Prince of Wales before envoys from France, Scotland and Castile.[[cite:g02-bbc-machclock,g02-bbc-wales-ch10]]",
     "|| Owain’s parliament | 1404[[cite:k5-ogs-parliaments]]",
     "|| Laura Ashley’s first shop | 1961, Maengwyn Street[[cite:g02-bbc-lauraashley]]",
     "|| National Eisteddfod at Glantwymyn nearby | 2027[[cite:g02-eisteddfod-2027]]",
@@ -64,13 +64,13 @@ LONG["town-machynlleth"] = dict(rich=True, en=[
     "## Laura Ashley",
     "In 1961 Laura Ashley, a daughter of Dowlais and ‘Welsh through and through’, opened her very first shop at 35 Maengwyn Street, and two years later her factory followed at Carno.[[cite:g02-bbc-lauraashley]]",
     "## Owain’s parliament",
-    "In 1404 Owain Glyndŵr held a parliament here, where he was perhaps crowned Prince of Wales before envoys from France, Scotland and Castile. In 1406, from the synod of the Welsh Church at Pennal close by, he wrote to the King of France asking for St Davids to be an archbishopric, for Welsh-speaking clergy and for two universities in Wales.[[cite:g02-bbc-wales-ch10,k5-ogs-parliaments,k5-ogs-pennal]]",
+    "In 1404 Owain Glyndŵr held a parliament here, where he was crowned Prince of Wales before envoys from France, Scotland and Castile. In 1406, from the synod of the Welsh Church at Pennal close by, he wrote to the King of France asking for St Davids to be an archbishopric, for Welsh-speaking clergy and for two universities in Wales.[[cite:g02-bbc-wales-ch10,k5-ogs-parliaments,k5-ogs-pennal]]",
     "## The Parliament House",
     "The building on Maengwyn Street that carries the story was largely rebuilt by David Davies of Llandinam and reopened in 1912. Its exhibition includes a mural of the battle of Hyddgen, and Cadw listed it Grade I for its great importance to Welsh history.[[cite:g02-cadw-senedddy,k5-ogs-parliaments]]",
     "## Visiting",
     "The tall clock tower is the town’s emblem, and the whole Dyfi valley around it is a UNESCO biosphere.[[cite:g02-bbc-machclock,g02-dyfibiosphere]]",
 ], cy=[
-    "Mae Machynlleth, yn nyffryn Dyfi, yn galw ei hun yn hen brifddinas Cymru. Yma yn 1404 y cynhaliodd Owain Glyndŵr senedd, ac efallai y coronwyd ef yn Dywysog Cymru gerbron cenhadon o Ffrainc, yr Alban a Chastîl.[[cite:g02-bbc-machclock,g02-bbc-wales-ch10]]",
+    "Mae Machynlleth, yn nyffryn Dyfi, yn galw ei hun yn hen brifddinas Cymru. Yma yn 1404 y cynhaliodd Owain Glyndŵr senedd, a choronwyd ef yn Dywysog Cymru gerbron cenhadon o Ffrainc, yr Alban a Chastîl.[[cite:g02-bbc-machclock,g02-bbc-wales-ch10]]",
     "|| Senedd Owain | 1404[[cite:k5-ogs-parliaments]]",
     "|| Siop gyntaf Laura Ashley | 1961, Heol Maengwyn[[cite:g02-bbc-lauraashley]]",
     "|| Eisteddfod Genedlaethol yng Nglantwymyn gerllaw | 2027[[cite:g02-eisteddfod-2027]]",
@@ -79,7 +79,7 @@ LONG["town-machynlleth"] = dict(rich=True, en=[
     "## Laura Ashley",
     "Yn 1961 agorodd Laura Ashley, merch o Ddowlais a ‘Chymraes drwyddi draw’, ei siop gyntaf un yn 35 Heol Maengwyn, a dwy flynedd yn ddiweddarach dilynodd ei ffatri yng Ngharno.[[cite:g02-bbc-lauraashley]]",
     "## Senedd Owain",
-    "Yn 1404 cynhaliodd Owain Glyndŵr senedd yma, lle efallai y coronwyd ef yn Dywysog Cymru gerbron cenhadon o Ffrainc, yr Alban a Chastîl. Yn 1406, o synod Eglwys Cymru ym Mhennal gerllaw, ysgrifennodd at frenin Ffrainc yn gofyn am wneud Tyddewi yn archesgobaeth, am glerigwyr Cymraeg ac am ddwy brifysgol yng Nghymru.[[cite:g02-bbc-wales-ch10,k5-ogs-parliaments,k5-ogs-pennal]]",
+    "Yn 1404 cynhaliodd Owain Glyndŵr senedd yma, lle coronwyd ef yn Dywysog Cymru gerbron cenhadon o Ffrainc, yr Alban a Chastîl. Yn 1406, o synod Eglwys Cymru ym Mhennal gerllaw, ysgrifennodd at frenin Ffrainc yn gofyn am wneud Tyddewi yn archesgobaeth, am glerigwyr Cymraeg ac am ddwy brifysgol yng Nghymru.[[cite:g02-bbc-wales-ch10,k5-ogs-parliaments,k5-ogs-pennal]]",
     "## Y Senedd-dy",
     "Ailgododd David Davies o Landinam yr adeilad ar Heol Maengwyn sy’n cario’r hanes i raddau helaeth, ac ailagorodd yn 1912. Mae murlun o frwydr Hyddgen yn ei arddangosfa, a rhestrodd Cadw ef yn Radd I am ei bwysigrwydd mawr i hanes Cymru.[[cite:g02-cadw-senedddy,k5-ogs-parliaments]]",
     "## Ymweld",

@@ -429,7 +429,7 @@ CITES["cp-enwogion-edwards"] = dict(
 
 LONG["caerffili"] = dict(
     en=[
-        "Castell Caerffili lies in a wide, green bowl among the hills north of Cardiff, mirrored in its own lakes. It is the largest castle in Wales, and in all Britain only Windsor covers more ground. It was raised in a hurry from 1268 for one reason: fear of a Welsh prince, Llywelyn ap Gruffudd. This is its story, from the Roman fort that stood here first to the day the Welsh lord Llywelyn Bren brought his men to its gates, and on to the restored castle we can walk through today.[[cite:cp-cadw-visit,g09-cadw-caerphilly-visit]]",
+        "Caerphilly Castle lies in a wide, green bowl among the hills north of Cardiff, mirrored in its own lakes. It is the largest castle in Wales, and in all Britain only Windsor covers more ground. It was raised in a hurry from 1268 for one reason: fear of a Welsh prince, Llywelyn ap Gruffudd. This is its story, from the Roman fort that stood here first to the day the Welsh lord Llywelyn Bren brought his men to its gates, and on to the restored castle we can walk through today.[[cite:cp-cadw-visit,g09-cadw-caerphilly-visit]]",
         "|| Begun | 1268, by Gilbert de Clare, lord of Glamorgan[[cite:cp-cadw-lb,cp-lloyd-753]]",
         "|| Built against | Llywelyn ap Gruffudd, Prince of Wales[[cite:cp-cadw-visit]]",
         "|| Size | About 30 acres with its lakes and outworks[[cite:cp-cadw-visit,cp-clark-mma]]",

@@ -687,7 +687,7 @@ _cc("cf-cc-rooms", "explore/interiors/", "Inside Cardiff Castle: the rooms",
 
 LONG["cardiff-castle"] = dict(
     en=[
-        "Castell Caerdydd stands in the heart of the capital of Wales, where two thousand years of history are piled one on top of another inside a single square of walls. Roman soldiers built the first fort here beside the Taf. The Normans raised a great mound inside its ruins to hold down the land of Morgannwg. Welsh lords of the hills took it by daring and by storm, and a Victorian marquess turned it into a palace of dreams before his family gave it to the people of Cardiff.[[cite:cf-cc-history,g08-coflein-cdfcastle]]",
+        "Cardiff Castle, Castell Caerdydd in Welsh, stands in the heart of the capital of Wales, where two thousand years of history are piled one on top of another inside a single square of walls. Roman soldiers built the first fort here beside the Taf. The Normans raised a great mound inside its ruins to hold down the land of Morgannwg. Welsh lords of the hills took it by daring and by storm, and a Victorian marquess turned it into a palace of dreams before his family gave it to the people of Cardiff.[[cite:cf-cc-history,g08-coflein-cdfcastle]]",
         "|| Roman forts | From the AD 50s; the last, of stone, in the late third century[[cite:cf-cc-timeline,g08-coflein-cdfroman]]",
         "|| Norman castle | Begun about 1081; shell keep of twelve sides, early 1100s[[cite:g08-coflein-cdfcastle,cf-clark-fabric]]",
         "|| Taken by the Welsh | Ifor Bach, 1158; Owain Glyndŵr, 1404[[cite:cf-margam,cf-wylie-1404]]",
