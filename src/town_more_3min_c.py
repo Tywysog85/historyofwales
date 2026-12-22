@@ -380,16 +380,16 @@ ADD["town-blaenavon"] = dict(en=[
     "The furnace bank and its two casting houses still stand, with Stack Square, a group of the first workers’ cottages, beside them. After 1839 a water balance lift was built to raise trams of iron from one level to the next, so that they could go by tramroad to the forge at Garnddyrys and on to the Brecknock and Abergavenny Canal. In 1815 a tunnel was opened at Pwll Du to bring limestone from the quarries to the north.[[cite:g09-ggat-blaenavon]]",
     "## Church, school and hall",
     "Beside St Peter’s stands the school built and endowed in 1816 in memory of Samuel Hopkins for the children of his workers, and in its churchyard are five stone chest tombs with cast-iron lids, one of them his. The town that grew around them keeps Horeb Chapel of 1862, the police station of 1867 and the Workmen’s Hall and Institute of 1894.[[cite:g09-ggat-blaenavon,t3c-coflein-stpeter]]",
-    "## Big Pit",
+    "## Underground at Big Pit",
     "Big Pit was sunk to its present depth in 1880, but its workings take in far older ones, such as the Forge Level, driven in 1812 to feed the ironworks. It closed as a working mine in 1980, and visitors now go 90 metres underground, past engine houses and stables, below the steel headgear of 1921.[[cite:g09-ggat-blaenavon]]",
 ], cy=[
     "## Tref ym mhen y cwm",
     "Saif Blaenafon yn uchel ym mhen yr Afon Lwyd, ei strydoedd isaf 300 metr uwchlaw’r môr a chribau rhostir Cefn Coch, Mynydd y Coity a’r Blorens yn codi i bron 600 metr o’i chwmpas. Am ganrifoedd porfa defaid oedd y bryniau; cloddiwyd mwyn haearn yma ar raddfa fach o’r 1670au, a dechreuodd yr oes fawr gyda gwaith haearn 1789.[[cite:g09-ggat-blaenavon]]",
     "## Haearn a symudwyd â dŵr",
-    "Mae rhes y ffwrneisi a’i dau dŷ castio yn sefyll o hyd, gyda Stack Square, grŵp o fythynnod cyntaf y gweithwyr, wrth eu hymyl. Wedi 1839 codwyd lifft cydbwysedd dŵr i godi tramiau o haearn o un lefel i’r nesaf, er mwyn iddynt fynd ar dramffordd i’r efail yn Garnddyrys ac ymlaen i Gamlas Brycheiniog a’r Fenni. Yn 1815 agorwyd twnnel ym Mhwll Du i ddod â chalchfaen o’r chwareli i’r gogledd.[[cite:g09-ggat-blaenavon]]",
+    "Mae rhes y ffwrneisi a’i dau dŷ castio yn sefyll o hyd, gyda Stack Square, grŵp o fythynnod cyntaf y gweithwyr, wrth eu hymyl. Wedi 1839 codwyd lifft cydbwysedd dŵr i godi tramiau o haearn o un lefel i’r nesaf, er mwyn iddynt fynd ar dramffordd i’r efail yng Ngarnddyrys ac ymlaen i Gamlas Brycheiniog a’r Fenni. Yn 1815 agorwyd twnnel ym Mhwll Du i ddod â chalchfaen o’r chwareli i’r gogledd.[[cite:g09-ggat-blaenavon]]",
     "## Eglwys, ysgol a neuadd",
     "Wrth ymyl Eglwys San Pedr saif yr ysgol a godwyd ac a waddolwyd yn 1816 er cof am Samuel Hopkins i blant ei weithwyr, ac yn y fynwent mae pum cist-feddrod carreg â chaeadau haearn bwrw, un ohonynt yn eiddo iddo ef. Mae’r dref a dyfodd o’u cwmpas yn cadw Capel Horeb o 1862, swyddfa’r heddlu o 1867 a Neuadd a Sefydliad y Gweithwyr o 1894.[[cite:g09-ggat-blaenavon,t3c-coflein-stpeter]]",
-    "## Y Pwll Mawr",
+    "## Dan Ddaear yn y Pwll Mawr",
     "Suddwyd y Pwll Mawr i’w ddyfnder presennol yn 1880, ond mae ei weithfeydd yn cynnwys rhai llawer hŷn, megis Lefel yr Efail, a dorrwyd yn 1812 i fwydo’r gwaith haearn. Caeodd fel pwll gweithio yn 1980, ac mae ymwelwyr bellach yn mynd 90 metr dan ddaear, heibio i dai injan a stablau, islaw ffrâm ddur pen pwll 1921.[[cite:g09-ggat-blaenavon]]",
 ])
 CITES["t3c-coflein-stpeter"] = dict(short=("Coflein", "Coflein"), t="St Peter’s Church, Church Road, Blaenavon (NPRN 96484)", by=COFLEIN,
@@ -427,14 +427,14 @@ ADD["town-briton-ferry"] = dict(en=[
     "## Llansawel",
     "The Welsh name is Llansawel, from the church of Sawyl Benuchel; in the 1500s it was also written Llan-is-awel, the sheltered church. Old manuscripts call the English town Berton Ferry or Brittone Ferry, for this was the crossing of the River Neath. It is said that Morgan, son of Caradog ab Iestyn, raised a wooden tower beside the river to stop the Normans crossing the ferry on their way west from Ogmore to Kidwelly.[[cite:t3c-morgan-britonferry]]",
     "## Inside Brunel’s dock",
-    "A plan of 1882 shows the floating dock 512 metres long and 131 metres wide, its sides banked with slag from the ironworks, and railway sidings running along both sides to cranes, staithes and coal stages. Brunel’s buoyant gate, 9.6 metres high, was opened at high tide and swung back into a recess made for it, worked by power from the square stone hydraulic tower that still stands, roofless now, beside the entrance. A stone jetty ending in a round bastion guarded the way in from the river.[[cite:g08-cadw-btdock]]",
+    "A plan of 1882 shows the floating dock about 560 yards long and 143 yards wide, its sides banked with slag from the ironworks, and railway sidings running along both sides to cranes, staithes and coal stages. Brunel’s buoyant gate, 9.6 metres high, was opened at high tide and swung back into a recess made for it, worked by power from the square stone hydraulic tower that still stands, roofless now, beside the entrance. A stone jetty ending in a round bastion guarded the way in from the river.[[cite:g08-cadw-btdock]]",
     "## The engine house",
     "In 1910 the ironworks put in a new vertical blowing engine, made by Richardson, Westgarth and Company of Middlesbrough, to drive air into its blast furnaces, and the tall engine house built for it still stands by the docks. It is listed as one of the few buildings left of the iron and steel works that grew up along the coast of Wales in the 1800s and early 1900s.[[cite:g08-blb-btiron]]",
 ], cy=[
     "## Llansawel",
     "Llansawel yw’r enw Cymraeg, o eglwys Sawyl Benuchel; yn y 1500au fe’i hysgrifennwyd hefyd yn Llan-is-awel, yr eglwys gysgodol. Mae hen lawysgrifau’n galw’r dref yn Berton Ferry neu Brittone Ferry yn Saesneg, gan mai dyma fan croesi afon Nedd. Dywedir i Forgan, mab Caradog ab Iestyn, godi tŵr pren ar lan yr afon i atal y Normaniaid rhag croesi’r fferi ar eu ffordd tua’r gorllewin o Aberogwr i Gydweli.[[cite:t3c-morgan-britonferry]]",
     "## Y tu mewn i ddoc Brunel",
-    "Mae cynllun o 1882 yn dangos y doc arnofio yn 512 metr o hyd a 131 metr o led, ei ochrau wedi’u codi â slag o’r gwaith haearn, a seidins rheilffordd yn rhedeg ar hyd y ddwy ochr at graeniau, stathau a llwyfannau glo. Agorid giât arnofiol Brunel, 9.6 metr o uchder, ar benllanw a’i throi’n ôl i gilfach a wnaed iddi, wedi’i gweithio gan bŵer o’r tŵr hydrolig carreg sgwâr sy’n sefyll o hyd, heb do bellach, wrth y fynedfa. Gwarchodai glanfa garreg yn gorffen mewn bastiwn crwn y ffordd i mewn o’r afon.[[cite:g08-cadw-btdock]]",
+    "Mae cynllun o 1882 yn dangos y doc arnofio tua 560 llathen o hyd a 143 llathen o led, ei ochrau wedi’u codi â slag o’r gwaith haearn, a seidins rheilffordd yn rhedeg ar hyd y ddwy ochr at graeniau, stathau a llwyfannau glo. Agorid giât arnofiol Brunel, 9.6 metr o uchder, ar benllanw a’i throi’n ôl i gilfach a wnaed iddi, wedi’i gweithio gan bŵer o’r tŵr hydrolig carreg sgwâr sy’n sefyll o hyd, heb do bellach, wrth y fynedfa. Gwarchodai glanfa garreg yn gorffen mewn bastiwn crwn y ffordd i mewn o’r afon.[[cite:g08-cadw-btdock]]",
     "## Y tŷ injan",
     "Yn 1910 gosododd y gwaith haearn injan chwythu fertigol newydd, o waith Richardson, Westgarth a’u Cwmni o Middlesbrough, i yrru aer i’w ffwrneisi chwyth, ac mae’r tŷ injan tal a godwyd iddi yn sefyll o hyd ger y dociau. Mae’n rhestredig fel un o’r ychydig adeiladau sydd ar ôl o’r gweithfeydd haearn a dur a dyfodd ar hyd arfordir Cymru yn y 1800au a dechrau’r 1900au.[[cite:g08-blb-btiron]]",
 ])
@@ -555,7 +555,7 @@ ADD["town-cowbridge"] = dict(en=[
     "## Before the town",
     "People lived beside the Thaw long before Cowbridge was built. The round cairn at Breach Farm, from 1400 to 1200 BC, had a kerb of well-built dry stone walling, and in the pit at its centre lay bronze axe-heads and flint arrowheads. In the early Iron Age a great hillfort, Caer Dynnaf, was raised on the promontory of Llanblethian Hill, looking down over the river. An early Latin form of the town’s name is Pontoubice.[[cite:t3c-cow-appraisal]]",
     "## Llanblethian",
-    "Cowbridge grew inside the parish of Llanblethian, and the church of St Blethian, on an early Christian site, was the mother church of a wide area, with chapels at Cowbridge, Llangan and Welsh St Donats. Across the Thaw from the hillfort, Gilbert de Clare the younger began Llanblethian Castle early in the 1300s. It was still being built in 1314, when he was killed at the battle of Bannockburn at the age of 24.[[cite:t3c-cow-appraisal]]",
+    "Cowbridge grew inside the parish of Llanblethian, and the church of St Blethian, on an early Christian site, was the mother church of a wide area, with chapels at Cowbridge, Llangan and Welsh St Donats. Across the Thaw from the hillfort, Gilbert de Clare the younger began Llanblethian Castle early in the 1300s. It was still being built in 1314, when he was killed at the battle of Bannockburn at the age of 23.[[cite:t3c-cow-appraisal]]",
     "## A thriving borough",
     "The town was well established by 1289, and Welsh burgesses are recorded there by 1315. At the end of the 1200s Cowbridge paid more in yearly rents than any borough in Glamorgan except Cardiff. Courts for the Hundred of Cowbridge sat in the Guildhall, which had a weigh-house for traders without scales of their own, and the town laws were written down in 1610. In the 1300s the borough grew to take in East Village and West Village.[[cite:t3c-cow-appraisal]]",
     "## The gates open up",
@@ -564,7 +564,7 @@ ADD["town-cowbridge"] = dict(en=[
     "## Cyn y dref",
     "Bu pobl yn byw ar lan Ddawan ymhell cyn codi’r Bont-faen. Roedd gan y garnedd gron yn Fferm Breach, o 1400 i 1200 CC, ymyl o waliau cerrig sychion wedi’u codi’n gelfydd, ac yn y pydew yn ei chanol gorweddai bwyeill efydd a phennau saethau callestr. Yn gynnar yn Oes yr Haearn codwyd bryngaer fawr, Caer Dynnaf, ar bentir Bryn Llanfleiddan, yn edrych i lawr dros yr afon. Ffurf Ladin gynnar ar enw’r dref yw Pontoubice.[[cite:t3c-cow-appraisal]]",
     "## Llanfleiddan",
-    "Tyfodd y Bont-faen o fewn plwyf Llanfleiddan, ac eglwys Sant Bleiddan, ar safle Cristnogol cynnar, oedd mam-eglwys ardal eang, gyda chapeli yn y Bont-faen, Llangan a Llanddunwyd. Dros Ddawan o’r fryngaer, dechreuodd Gilbert de Clare yr ieuengaf godi Castell Llanfleiddan yn gynnar yn y 1300au. Roedd wrthi’n cael ei adeiladu o hyd yn 1314, pan laddwyd ef ym mrwydr Bannockburn yn 24 oed.[[cite:t3c-cow-appraisal]]",
+    "Tyfodd y Bont-faen o fewn plwyf Llanfleiddan, ac eglwys Sant Bleiddan, ar safle Cristnogol cynnar, oedd mam-eglwys ardal eang, gyda chapeli yn y Bont-faen, Llangan a Llanddunwyd. Dros Ddawan o’r fryngaer, dechreuodd Gilbert de Clare yr ieuengaf godi Castell Llanfleiddan yn gynnar yn y 1300au. Roedd wrthi’n cael ei adeiladu o hyd yn 1314, pan laddwyd ef ym mrwydr Bannockburn yn 23 oed.[[cite:t3c-cow-appraisal]]",
     "## Bwrdeistref lewyrchus",
     "Roedd y dref wedi hen sefydlu erbyn 1289, a chofnodir bwrdeiswyr Cymreig yno erbyn 1315. Ar ddiwedd y 1200au talai’r Bont-faen fwy o rent blynyddol nag unrhyw fwrdeistref ym Morgannwg ond Caerdydd. Eisteddai llysoedd Cantref y Bont-faen yn Neuadd y Dref, a oedd â thŷ pwyso i fasnachwyr heb glorian eu hunain, ac ysgrifennwyd cyfreithiau’r dref yn 1610. Yn y 1300au tyfodd y fwrdeistref i gynnwys y Pentref Dwyreiniol a’r Pentref Gorllewinol.[[cite:t3c-cow-appraisal]]",
     "## Agor y pyrth",
@@ -745,7 +745,7 @@ ADD["town-maesteg"] = dict(en=[
     "## The brothers from Abergavenny",
     "In 1825 a company was formed to build the Dyffryn Llynvi and Porthcawl Railway, a horse tramway down to a new harbour on the coast. Thomas Jones and his brothers Charles and William of Abergavenny bought up mineral leases cheaply from the Llynfi farms and took them to the City of London, where they found investors in the wool trade. Thomas died before the agreements were made, and Charles carried the work through. The best coal and iron lay on Maesteg Uchaf farm, near today’s Maesteg School.[[cite:t3c-maesteg200-history]]",
     "## Tabor",
-    "Elizabeth John, who sang the new song in the vestry of Tabor, was sixteen years old. The chapel where the anthem was first heard in public is now a workingmen’s club.[[cite:t3c-rct-anthem]]",
+    "Elizabeth John was sixteen years old. The chapel where the anthem was first heard in public is now a workingmen’s club.[[cite:t3c-rct-anthem]]",
     "## Poet and wing",
     "Vernon Watkins moved to Swansea at the age of seven, joined Dylan Thomas among the Kardomah Boys and worked at Bletchley Park in the war; Dylan called him “the most profound and greatly accomplished Welshman writing poems in English”. JJ Williams, while still at Maesteg Grammar School, became the youngest ever winner of the Taff Street Dash in 1966, and went on to score twelve tries in thirty games in a row for Wales and five test tries for the British Lions.[[cite:t3c-wo-vwatkins,t3c-wa-jjwilliams]]",
 ], cy=[
@@ -754,7 +754,7 @@ ADD["town-maesteg"] = dict(en=[
     "## Y brodyr o’r Fenni",
     "Yn 1825 ffurfiwyd cwmni i adeiladu Rheilffordd Dyffryn Llynfi a Phorthcawl, tramffordd geffylau i lawr i harbwr newydd ar yr arfordir. Prynodd Thomas Jones a’i frodyr Charles a William o’r Fenni brydlesi mwynau’n rhad gan ffermydd Llynfi a mynd â hwy i Ddinas Llundain, lle cawsant fuddsoddwyr yn y fasnach wlân. Bu farw Thomas cyn gwneud y cytundebau, a Charles a ddaeth â’r gwaith i ben. Roedd y glo a’r haearn gorau ar fferm Maesteg Uchaf, ger Ysgol Maesteg heddiw.[[cite:t3c-maesteg200-history]]",
     "## Tabor",
-    "Un ar bymtheg oed oedd Elizabeth John, a ganodd y gân newydd yn festri Tabor. Mae’r capel lle clywyd yr anthem yn gyhoeddus gyntaf bellach yn glwb gweithwyr.[[cite:t3c-rct-anthem]]",
+    "Un ar bymtheg oed oedd Elizabeth John. Mae’r capel lle clywyd yr anthem yn gyhoeddus gyntaf bellach yn glwb gweithwyr.[[cite:t3c-rct-anthem]]",
     "## Bardd ac asgellwr",
     "Symudodd Vernon Watkins i Abertawe yn saith oed, ymunodd â Dylan Thomas ymhlith Bechgyn y Kardomah a gweithiodd yn Bletchley Park yn y rhyfel; galwodd Dylan ef yn “y Cymro dwysaf a mwyaf medrus sy’n ysgrifennu cerddi yn Saesneg”. Daeth JJ Williams, tra oedd yn dal yn Ysgol Ramadeg Maesteg, yr enillydd ieuengaf erioed o Ras Stryd Taf yn 1966, ac aeth ymlaen i sgorio deuddeg cais mewn deg ar hugain o gemau olynol i Gymru a phum cais prawf i’r Llewod.[[cite:t3c-wo-vwatkins,t3c-wa-jjwilliams]]",
 ])
@@ -833,7 +833,7 @@ CITES["t3c-coflein-hirwaun"] = dict(short=COFLEIN, t="Hirwaun Ironworks", by=COF
 
 ADD["town-hirwaun"] = dict(en=[
     "## A village on the border",
-    "The ironworks were built on the north bank of the Cynon, in the parish of Penderyn in Breconshire, while the village grew on the south bank, in the parish of Aberdare, so that the river divided the two counties. In 1813 there were still only 64 houses near the works, with 5 at Penhow and 38 at Coedcae’rfelin. During the Merthyr Rising of 1831 a red flag was raised at Hirwaun, apparently the first time that banner was raised in Britain.[[cite:t3c-rct-hirwaun]]",
+    "The ironworks were built on the north bank of the Cynon, in the parish of Penderyn in Breconshire, while the village grew on the south bank, in the parish of Aberdare, so that the river divided the two counties. In 1813 there were still only 64 houses near the works, with 5 at Penhow and 38 at Coedcae’rfelin. During the Merthyr Rising of 1831 a red flag was raised at Hirwaun, the first time that banner was raised in Britain.[[cite:t3c-rct-hirwaun]]",
     "## Francis Crawshay",
     "Francis Crawshay, who ran the works in the 1830s and 1840s, was well respected by his workers. He is said to have learnt Welsh, and rather than live in Ty Mawr, the large house Anthony Bacon had built in 1784, he lived in a small cottage of his own at Tir Gwyn Bach. About 1848 he built Crawshay’s Tower on the hillside above the village, 30 feet high, with three floors and six round windows.[[cite:t3c-rct-hirwaun]]",
     "## Railway, bricks and war",
@@ -1231,7 +1231,7 @@ CITES["t3c-ggat-monmouth"] = dict(short=GGAT, t="Lower Wye Valley HLCA011: Monmo
 
 ADD["town-monmouth"] = dict(en=[
     "## The gate on the Monnow",
-    "The Monnow Bridge gate is the only one of its kind left in Britain. Over the centuries its tower has been a toll-house, a guard room, a gaol and a house of correction, and in 1705 it was made into a two-storey home. Soldiers last kept watch in it in 1839, the year of the Chartist rising. The bridge was widened in 1819, and since 2004 it has been closed to traffic.[[cite:t3c-cadw-monnowbridge]]",
+    "Over the centuries the tower of the Monnow Bridge gate has been a toll-house, a guard room, a gaol and a house of correction, and in 1705 it was made into a two-storey home. Soldiers last kept watch in it in 1839, the year of the Chartist rising. The bridge was widened in 1819, and since 2004 it has been closed to traffic.[[cite:t3c-cadw-monnowbridge]]",
     "## The Shire Hall",
     "The Shire Hall of 1724 stands on the site of an older hall of 1571, and it was probably designed by Philip Fisher, who lived in the town and was only twenty-two. Charles Peart carved the statue of Henry V on its front. In its court room John Frost and the Chartists who had marched on Newport in 1839 were tried.[[cite:t3c-cadw-monshirehall]]",
     "## Great Castle House",
@@ -1240,7 +1240,7 @@ ADD["town-monmouth"] = dict(en=[
     "St Mary’s Church stands where the church of St Cadog stood in the 700s. Henry VI formally made Monmouth a borough in 1447, and in 1616 William Jones endowed almshouses and a grammar school, beginning the long link between the town and the Haberdashers’ Company.[[cite:t3c-ggat-monmouth]]",
 ], cy=[
     "## Y porth ar Fynwy",
-    "Porth Pont Mynwy yw’r unig un o’i fath sydd ar ôl ym Mhrydain. Dros y canrifoedd bu ei dŵr yn dollborth, yn ystafell warchod, yn garchar ac yn dŷ cywiro, ac yn 1705 fe’i gwnaed yn gartref deulawr. Bu milwyr yn gwylio ynddo am y tro olaf yn 1839, blwyddyn gwrthryfel y Siartwyr. Lledwyd y bont yn 1819, ac ers 2004 mae ar gau i draffig.[[cite:t3c-cadw-monnowbridge]]",
+    "Dros y canrifoedd bu tŵr porth Pont Mynwy yn dollborth, yn ystafell warchod, yn garchar ac yn dŷ cywiro, ac yn 1705 fe’i gwnaed yn gartref deulawr. Bu milwyr yn gwylio ynddo am y tro olaf yn 1839, blwyddyn gwrthryfel y Siartwyr. Lledwyd y bont yn 1819, ac ers 2004 mae ar gau i draffig.[[cite:t3c-cadw-monnowbridge]]",
     "## Neuadd y Sir",
     "Saif Neuadd y Sir, o 1724, ar safle neuadd hŷn o 1571, ac mae’n debyg mai Philip Fisher, a oedd yn byw yn y dref ac nad oedd ond dwy ar hugain oed, a’i cynlluniodd. Charles Peart a gerfiodd y cerflun o Harri V ar ei blaen. Yn ystafell ei llys y bu achos John Frost a’r Siartwyr a orymdeithiodd ar Gasnewydd yn 1839.[[cite:t3c-cadw-monshirehall]]",
     "## Tŷ Mawr y Castell",
@@ -1575,15 +1575,11 @@ CITES["t3c-cadw-hanbury"] = dict(short=CADW_LB, t="Hanbury Arms, Caerleon", by=C
     url="https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=2995", lang="en")
 
 ADD["town-caerleon"] = dict(en=[
-    "## The Roman port",
-    "Archaeologists from Cardiff University found the well-kept remains of a Roman port on the banks of the Usk at Caerleon, with a quay wall, landing stages and wharves where ships tied up to unload. It is only the second Roman port known in Britain, after London, and it may have linked the fortress by water to the rest of the Roman world.[[cite:t3c-dailypost-caerleonport]]",
     "## St Cadoc’s church",
     "The church of St Cadoc, in the heart of the village, seems to have been founded in Norman times, and two arches of its twelfth-century arcade remain. It was rebuilt in the 1400s with the fine west tower that still stands, and J. P. Seddon restored it in 1867.[[cite:t3c-cadw-stcadoc]]",
     "## The Hanbury Arms",
     "By the river stands the Hanbury Arms, built about 1565 by the Morgan family as a house called Tŷ Glyndŵr. In the 1600s it became an inn on Caerleon quay, with one room used for a time as a magistrates’ court. Alfred Tennyson stayed here in 1856 while writing part of his Idylls of the King.[[cite:t3c-cadw-hanbury]]",
 ], cy=[
-    "## Y porthladd Rhufeinig",
-    "Daeth archaeolegwyr o Brifysgol Caerdydd o hyd i olion porthladd Rhufeinig mewn cyflwr da ar lannau Wysg yng Nghaerllion, gyda wal cei, glanfeydd a cheiau lle clymid llongau i ddadlwytho. Dim ond yr ail borthladd Rhufeinig hysbys ym Mhrydain ydyw, ar ôl Llundain, ac efallai y cysylltai’r gaer dros y dŵr â gweddill y byd Rhufeinig.[[cite:t3c-dailypost-caerleonport]]",
     "## Eglwys Sant Cadog",
     "Ymddengys i eglwys Sant Cadog, yng nghanol y pentref, gael ei sefydlu yn oes y Normaniaid, ac erys dau fwa o’i harcêd o’r ddeuddegfed ganrif. Fe’i hailgodwyd yn y 1400au gyda’r tŵr gorllewinol gwych sy’n sefyll o hyd, a’i hadfer gan J. P. Seddon yn 1867.[[cite:t3c-cadw-stcadoc]]",
     "## Yr Hanbury Arms",

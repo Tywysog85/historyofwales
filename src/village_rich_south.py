@@ -212,7 +212,7 @@ LONG["town-kenfig"] = dict(rich=True, en=[
     "## Under the sand",
     "By 1470 the town was all but abandoned to the sand, and the next year the burgesses were told to leave their church and move to Pyle. By the early 1500s the castle was a ruin, and today only scanty remains of it rise from the dunes.[[cite:g08-ggat-kenfig,g82-castlewales-kenfig]]",
     "## Kenfig Pool",
-    "The Prince of Wales Inn, built in the 1400s, has served as the town hall and the court house, and the silver mace of the borough is kept by the National Museum.[[cite:g82-bbc-kenfiginn,g08-museum-kenfigmace]] The burrows around Kenfig Pool are a National Nature Reserve.[[cite:g82-wo-kenfig]]",
+    "The Prince of Wales Inn, the old Guildhall of the borough, has served as the town hall and the court house, and the silver mace of the borough is kept by the National Museum.[[cite:g82-bbc-kenfiginn,g08-museum-kenfigmace]] The burrows around Kenfig Pool are a National Nature Reserve.[[cite:g82-wo-kenfig]]",
 ], cy=[
     "Bwrdeistref o’r 1100au o gwmpas ei chastell oedd Cynffig, hyd nes i dywod y twyni orchuddio’i chaeau a’i strydoedd yn araf.[[cite:g82-castlewales-kenfig,g08-ggat-kenfig]]",
     "|| Sôn cyntaf am y castell | 1135–54[[cite:g08-ggat-kenfig]]",
@@ -225,7 +225,7 @@ LONG["town-kenfig"] = dict(rich=True, en=[
     "## O dan y tywod",
     "Erbyn 1470 roedd y dref bron wedi’i gadael i’r tywod, a’r flwyddyn wedyn dywedwyd wrth y bwrdeisiaid am adael eu heglwys a symud i’r Pîl. Erbyn dechrau’r 1500au roedd y castell yn adfail, a heddiw dim ond olion prin ohono sy’n codi o’r twyni.[[cite:g08-ggat-kenfig,g82-castlewales-kenfig]]",
     "## Pwll Cynffig",
-    "Mae Tafarn Prince of Wales, a godwyd yn y 1400au, wedi bod yn neuadd y dref ac yn llys, ac mae byrllysg arian y fwrdeistref yng ngofal yr Amgueddfa Genedlaethol.[[cite:g82-bbc-kenfiginn,g08-museum-kenfigmace]] Mae’r twyni o gwmpas Pwll Cynffig yn Warchodfa Natur Genedlaethol.[[cite:g82-wo-kenfig]]",
+    "Mae Tafarn Prince of Wales, hen Neuadd y Gild y fwrdeistref, wedi bod yn neuadd y dref ac yn llys, ac mae byrllysg arian y fwrdeistref yng ngofal yr Amgueddfa Genedlaethol.[[cite:g82-bbc-kenfiginn,g08-museum-kenfigmace]] Mae’r twyni o gwmpas Pwll Cynffig yn Warchodfa Natur Genedlaethol.[[cite:g82-wo-kenfig]]",
 ])
 
 LONG["town-dinas-powys"] = dict(rich=True, en=[
@@ -261,7 +261,7 @@ LONG["town-llancarfan"] = dict(rich=True, en=[
     "## The wall paintings",
     "Rare wall paintings of the 1400s were found in the church when experts looked into a thin red line of paint on the wall, among them a huge St George and the Dragon and the Seven Deadly Sins, and they were unveiled to the public in 2013.[[cite:g38-bbc-llancarfan]]",
     "## Iolo’s parish",
-    "Iolo Morganwg was born at Pen-onn in the parish, by his own account on 10 March 1747, and grew up in the neighbouring village of Trefflemin.[[cite:g28-dwb-iolo,lp-trefflemin-dwb]]",
+    "Iolo Morganwg was born at Pen-onn in the parish, by his own account on 10 March 1747, and grew up in the neighbouring village of Flemingston.[[cite:g28-dwb-iolo,lp-trefflemin-dwb]]",
 ], cy=[
     "Llancarfan, ym Mro Morgannwg, yw’r lle y sefydlodd Cadog ei glas yn y 500au, a oedd yn enwog am ei ddysg.[[cite:ps-cadog,g38-bg-cadog,g45-lloyd1-carfan]]",
     "|| Clas Cadog | y 500au[[cite:g38-bg-cadog]]",
@@ -590,7 +590,7 @@ LONG["town-llanthony"] = dict(rich=True, en=[
     "|| Great church finished | about 1220[[cite:g73-cadw-llanthony]]",
     "## Dewi’s chapel",
     "Gerald of Wales says the place was founded by two hermits, William, a knight, and his companion Ervistus, a priest, on the spot where the humble chapel of David, decked only with moss and ivy, had stood. William retired here in 1103.[[cite:g09-gerald-llanthony,g78-gerald-llanthony]]",
-    "## The first priory in Wales",
+    "## The first Augustinian priory in Wales",
     "It was a priory of Augustinian canons, founded between about 1108 and 1118.[[cite:g73-cadw-llanthony]] At its founding in 1108 Hugh de Lacy granted it a number of manors, and by 1135 it had about forty canons. In the troubled 1130s the canons left the site for a time, and in 1136 they founded Llanthony Secunda near Gloucester as a safe haven.[[cite:g82-ewyaslacy-llanthony,g78-gerald-llanthony]]",
     "## Gerald’s praise",
     "Gerald came this way on his journey through Wales in 1188, and wrote of the vale, ‘about an arrow-shot broad, encircled on all sides by lofty mountains’, and of the place as ‘more adapted to canonical discipline, than all the monasteries of the British isle’.[[cite:g78-gerald-llanthony,g04-dwb-gerald]]",
@@ -603,7 +603,7 @@ LONG["town-llanthony"] = dict(rich=True, en=[
     "|| Gorffen yr eglwys fawr | tua 1220[[cite:g73-cadw-llanthony]]",
     "## Capel Dewi",
     "Dywed Gerallt Gymro mai dau feudwy a sefydlodd y lle, William, marchog, a’i gydymaith Ervistus, offeiriad, ar y fan lle safai capel gostyngedig Dewi, heb ddim i’w addurno ond mwsogl ac eiddew. Enciliodd William yma yn 1103.[[cite:g09-gerald-llanthony,g78-gerald-llanthony]]",
-    "## Priordy cyntaf Cymru",
+    "## Priordy Awstinaidd cyntaf Cymru",
     "Priordy i ganoniaid Awstinaidd ydoedd, a sefydlwyd rhwng tua 1108 a 1118.[[cite:g73-cadw-llanthony]] Wrth ei sefydlu yn 1108 rhoddodd Hugh de Lacy nifer o faenorau iddo, ac erbyn 1135 roedd ganddo tua deugain o ganoniaid. Yn helbulon y 1130au gadawodd y canoniaid y safle am gyfnod, ac yn 1136 sefydlasant Llanthony Secunda ger Caerloyw yn hafan ddiogel.[[cite:g82-ewyaslacy-llanthony,g78-gerald-llanthony]]",
     "## Clod Gerallt",
     "Daeth Gerallt y ffordd hon ar ei daith drwy Gymru yn 1188, ac ysgrifennodd am y cwm, ‘nad yw ond tuag ergyd saeth o led, wedi’i amgylchynu ar bob tu gan fynyddoedd uchel’, ac am y lle fel un ‘yn fwy cymwys i ddisgyblaeth y canoniaid na holl fynachlogydd ynys Prydain’.[[cite:g78-gerald-llanthony,g04-dwb-gerald]]",

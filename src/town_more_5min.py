@@ -135,7 +135,7 @@ _c("t5-pc-camp11", PC, "Island Farm Special Camp 11, Bridgend, 1974", PC,
 # ---------------------------------------------------------------- Aberdare
 _c("t5-rct-hirwaun", ("Rhondda Cynon Taf heritage trail", "Llwybr treftadaeth Rhondda Cynon Taf"), "Hirwaun",
    ("Rhondda Cynon Taf County Borough Council, Cynon Valley heritage trail", "Cyngor Bwrdeistref Sirol Rhondda Cynon Taf, llwybr treftadaeth Cwm Cynon"),
-   "The ironworks were founded in 1757 by John Mayberry and bought in 1819 by William Crawshay of Cyfarthfa; in the rising of 1831 the red flag was raised at Hirwaun, apparently the first time this banner was raised in Britain; Nebo, Bethel and Soar chapels opened in the 1820s.",
+   "The ironworks were founded in 1757 by John Mayberry and bought in 1819 by William Crawshay of Cyfarthfa; in the rising of 1831 the red flag was raised at Hirwaun, the first time this banner was raised in Britain; Nebo, Bethel and Soar chapels opened in the 1820s.",
    "Sefydlwyd y gwaith haearn yn 1757 gan John Mayberry a’i brynu yn 1819 gan William Crawshay o Gyfarthfa; yng ngwrthryfel 1831 codwyd y faner goch yn Hirwaun, y tro cyntaf, mae’n debyg, i’r faner hon gael ei chodi ym Mhrydain; agorodd capeli Nebo, Bethel a Soar yn y 1820au.",
    "https://webapps.rctcbc.gov.uk/heritagetrail/english/cynon/hirwaun.html")
 _c("t5-coflein-hirwaun", ("Coflein", "Coflein"), "Hirwaun", COFLEIN,

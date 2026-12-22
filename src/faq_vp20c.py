@@ -176,9 +176,9 @@ FAQ = {
          "Pam yr ymosododd y Cymry ar Gynffig?",
          "Cynffig oedd allbost gorllewinol arglwyddi Morgannwg, ac ni roddodd Cymry’r bryniau’r gorau i’w hawl ar y tir isel. Rhwng 1167 a 1321 ymosodasant ar Gynffig o leiaf wyth gwaith, yn eu plith wrthryfel mawr 1185."),
         ("What can be seen at Kenfig today?",
-         "Only scanty remains of the castle rise from the dunes. The Prince of Wales Inn, built in the 1400s, has served as the town hall and court house, the silver mace of the borough is kept by the National Museum, and the burrows around Kenfig Pool are a National Nature Reserve.",
+         "Only scanty remains of the castle rise from the dunes. The Prince of Wales Inn, the old Guildhall of the borough, has served as the town hall and court house, the silver mace of the borough is kept by the National Museum, and the burrows around Kenfig Pool are a National Nature Reserve.",
          "Beth sydd i’w weld yng Nghynffig heddiw?",
-         "Dim ond olion prin o’r castell sy’n codi o’r twyni. Bu tafarn y Prince of Wales, a godwyd yn y 1400au, yn neuadd y dref ac yn llys, cedwir byrllysg arian y fwrdeistref gan yr Amgueddfa Genedlaethol, ac mae’r twyni o amgylch Pwll Cynffig yn Warchodfa Natur Genedlaethol."),
+         "Dim ond olion prin o’r castell sy’n codi o’r twyni. Bu tafarn y Prince of Wales, hen Neuadd y Gild y fwrdeistref, yn neuadd y dref ac yn llys, cedwir byrllysg arian y fwrdeistref gan yr Amgueddfa Genedlaethol, ac mae’r twyni o amgylch Pwll Cynffig yn Warchodfa Natur Genedlaethol."),
     ],
     "wales-in-10.html": [
         ("How old is Wales?",

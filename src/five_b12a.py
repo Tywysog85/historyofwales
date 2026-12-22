@@ -1352,7 +1352,7 @@ ADD["town:town-moelfre"] = dict(
 ADD["town:town-dowlais"] = dict(
     en=[
         "## The Works at Its Height",
-        "The great Blast Engine House still stands as a witness to the works, and Samuel Lewis caught that works at the very height of its power. In "
+        "Samuel Lewis caught the works at the very height of its power. In "
         "1830, when Merthyr’s four great ironworks had twenty-seven furnaces in blast between them, Dowlais, the works "
         "of Josiah John Guest and Company, had nine furnaces at work and employed 3,500 people, more than any of the "
         "others.[[cite:f12a-lewis-merthyr]]",
@@ -1394,7 +1394,7 @@ ADD["town:town-dowlais"] = dict(
     ],
     cy=[
         "## Y gwaith yn ei anterth",
-        "Mae Tŷ’r Injan Chwyth mawr yn sefyll o hyd yn dyst i’r gwaith, a daliodd Samuel Lewis y gwaith hwnnw ar anterth ei nerth. "
+        "Daliodd Samuel Lewis y gwaith ar anterth ei nerth. "
         "Yn 1830, pan oedd gan bedwar gwaith haearn mawr Merthyr saith ffwrnais ar hugain ar waith rhyngddynt, roedd gan "
         "Ddowlais, gwaith Josiah John Guest a’i Gwmni, naw ffwrnais ar waith ac roedd yn cyflogi 3,500 o bobl, mwy nag "
         "unrhyw un o’r lleill.[[cite:f12a-lewis-merthyr]]",

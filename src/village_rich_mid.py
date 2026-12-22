@@ -61,20 +61,20 @@ LONG["town-guilsfield"] = dict(rich=True, en=[
 
 LONG["town-llanymynech"] = dict(rich=True, en=[
     "Llanymynech sits right on the border, split between Powys and Shropshire, under a limestone hill crowned by one of the largest hillforts in Britain.[[cite:g06-bbc-llanymynech,g06-atlas-llanymynech,g06-swt-llanymynech]]",
-    "|| Hillfort | about 57 hectares[[cite:g06-atlas-llanymynech]]",
+    "|| Hillfort | about 140 acres[[cite:g06-atlas-llanymynech]]",
     "|| Roman coin hoard | 33 coins[[cite:g06-atlas-llanymynech]]",
     "## The hillfort and the Ogof",
-    "The hillfort covers about 57 hectares, and copper was mined on the hill from the later Bronze Age to Roman times; the cave called the Ogof inside the fort was probably a Roman mine, and the rampart on the south and west was later taken into Offa’s Dyke.[[cite:g06-atlas-llanymynech,g06-coflein-ogof]]",
+    "The hillfort covers about 140 acres, and copper was mined on the hill from the later Bronze Age to Roman times; the cave called the Ogof inside the fort was probably a Roman mine, and the rampart on the south and west was later taken into Offa’s Dyke.[[cite:g06-atlas-llanymynech,g06-coflein-ogof]]",
     "## Roman coins",
     "A hoard of 33 coins, from 30 BC to AD 161, was found in the Ogof, and more coin hoards and burials of the 2nd to 4th centuries have come from the old copper workings.[[cite:g06-atlas-llanymynech,g06-coflein-ogof]]",
     "## The Rocks",
     "Mining and quarrying went on here for more than 2,000 years, until the First World War, and in 1972 the old quarries became the Llanymynech Rocks nature reserve, where orchids, rock rose and wild thyme grow beneath the cliff.[[cite:g06-swt-llanymynech]]",
 ], cy=[
     "Saif Llanymynech ar y ffin ei hun, wedi’i rhannu rhwng Powys a Swydd Amwythig, o dan fryn calchfaen ac un o fryngaerau mwyaf Prydain ar ei gopa.[[cite:g06-bbc-llanymynech,g06-atlas-llanymynech,g06-swt-llanymynech]]",
-    "|| Bryngaer | tua 57 hectar[[cite:g06-atlas-llanymynech]]",
+    "|| Bryngaer | tua 140 erw[[cite:g06-atlas-llanymynech]]",
     "|| Celc o arian Rhufeinig | 33 darn[[cite:g06-atlas-llanymynech]]",
     "## Y fryngaer a’r Ogof",
-    "Mae’r fryngaer yn tua 57 hectar, a chloddiwyd copr ar y bryn o ddiwedd Oes yr Efydd hyd gyfnod y Rhufeiniaid; mwynglawdd Rhufeinig oedd yr Ogof y tu mewn i’r gaer mae’n debyg, ac ymgorfforwyd y rhagfur ar y de a’r gorllewin yn ddiweddarach yng Nghlawdd Offa.[[cite:g06-atlas-llanymynech,g06-coflein-ogof]]",
+    "Mae’r fryngaer yn tua 140 erw, a chloddiwyd copr ar y bryn o ddiwedd Oes yr Efydd hyd gyfnod y Rhufeiniaid; mwynglawdd Rhufeinig oedd yr Ogof y tu mewn i’r gaer mae’n debyg, ac ymgorfforwyd y rhagfur ar y de a’r gorllewin yn ddiweddarach yng Nghlawdd Offa.[[cite:g06-atlas-llanymynech,g06-coflein-ogof]]",
     "## Arian Rhufeinig",
     "Cafwyd celc o 33 o ddarnau arian, o 30 CC hyd OC 161, yn yr Ogof, a daeth rhagor o gelciau a chladdedigaethau o’r 2il i’r 4edd ganrif o’r hen weithfeydd copr.[[cite:g06-atlas-llanymynech,g06-coflein-ogof]]",
     "## Y Creigiau",
@@ -147,7 +147,7 @@ LONG["town-llanwddyn"] = dict(rich=True, en=[
     "## The straining tower",
     "The water leaves the lake by the straining tower, built from 1881 to 1892 and said to be modelled on the castle of Chillon, into an aqueduct 68 miles long to Liverpool, which first received its water in 1892.[[cite:g06-cadw-lb-vyrnwytower]]",
     "## Birds",
-    "The RSPB looks after some 5,000 hectares around the lake, home to dippers, goosanders, peregrines, black grouse and pied flycatchers.[[cite:g06-rspb-vyrnwy]]",
+    "The RSPB looks after some 19 square miles around the lake, home to dippers, goosanders, peregrines, black grouse and pied flycatchers.[[cite:g06-rspb-vyrnwy]]",
 ], cy=[
     "Llanwddyn yw’r pentref a gododd Lerpwl islaw argae Llyn Efyrnwy, wedi i’r hen bentref gael ei foddi o dan y gronfa newydd.[[cite:g06-pcw-reservoirs,g06-cadw-lb-vyrnwydam]]",
     "|| Codi’r argae | 1881–1890[[cite:g06-cadw-lb-vyrnwydam]]",
@@ -160,7 +160,7 @@ LONG["town-llanwddyn"] = dict(rich=True, en=[
     "## Y tŵr hidlo",
     "Mae’r dŵr yn gadael y llyn drwy’r tŵr hidlo, a godwyd o 1881 i 1892 ac a fodelwyd, meddir, ar gastell Chillon, i draphont ddŵr 68 milltir o hyd i Lerpwl, a gafodd ei dŵr gyntaf yn 1892.[[cite:g06-cadw-lb-vyrnwytower]]",
     "## Adar",
-    "Mae’r RSPB yn gofalu am ryw 5,000 hectar o gwmpas y llyn, cartref i fronwen y dŵr, yr hwyaden ddanheddog, yr hebog tramor, y rugiar ddu a’r gwybedog brith.[[cite:g06-rspb-vyrnwy]]",
+    "Mae’r RSPB yn gofalu am ryw 19 milltir sgwâr o gwmpas y llyn, cartref i fronwen y dŵr, yr hwyaden ddanheddog, yr hebog tramor, y rugiar ddu a’r gwybedog brith.[[cite:g06-rspb-vyrnwy]]",
 ])
 
 LONG["town-meifod"] = dict(rich=True, en=[

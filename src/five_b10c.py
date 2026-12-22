@@ -1237,8 +1237,7 @@ ADD["town:town-knighton"] = dict(
         "Dyke Path, a National Trail of 177 miles named after the dyke and often following it, was opened in the "
         "summer of 1971, running from Sedbury Cliffs near Chepstow, on the Severn estuary, to Prestatyn on the coast "
         "of the north.[[cite:g11-nt-offa]]",
-        "Knighton stands on it, at the meeting of two great walks, for here too the Town Clock marks the "
-        "start of Glyndŵr’s Way.[[cite:g11-nt-offa,g02-nt-glyndwrsway]]",
+        "Knighton stands on it, at the meeting of two great walks.[[cite:g11-nt-offa,g02-nt-glyndwrsway]]",
         'Glyndŵr’s Way, a National Trail of 135 miles named after Owain Glyndŵr, Prince of Wales, runs from the Town Clock through the hills of mid Wales, reaching its highest point at Foel Fadian, and ends at the canal in Welshpool. Between the two trails, a walker can set out from Knighton along the old border of Offa or into the heart of the country that Owain led. So the town on the dyke, which grew up as a crossing place on the border, is still a place where the roads of Wales meet.[[cite:g02-nt-glyndwrsway,g02-powys-knighton]]',
     ],
     cy=[
@@ -1272,8 +1271,7 @@ ADD["town:town-knighton"] = dict(
         "Yn yr ugeinfed ganrif daeth y clawdd a enwodd y dref â cherddwyr o bob rhan o’r byd. Agorwyd Llwybr Clawdd Offa, "
         "Llwybr Cenedlaethol 177 milltir a enwyd ar ôl y clawdd ac sy’n ei ddilyn yn aml, yn haf 1971, gan redeg o "
         "Glogwyni Sedbury ger Cas-gwent, ar aber Hafren, i Brestatyn ar arfordir y gogledd.[[cite:g11-nt-offa]]",
-        "Saif Tref-y-clawdd arno, lle mae dwy daith fawr yn cwrdd, oherwydd yma hefyd mae Cloc y Dref yn "
-        "nodi dechrau Llwybr Glyndŵr.[[cite:g11-nt-offa,g02-nt-glyndwrsway]]",
+        "Saif Tref-y-clawdd arno, lle mae dwy daith fawr yn cwrdd.[[cite:g11-nt-offa,g02-nt-glyndwrsway]]",
         'Mae Llwybr Glyndŵr, Llwybr Cenedlaethol 135 milltir a enwyd ar ôl Owain Glyndŵr, Tywysog Cymru, yn rhedeg o Gloc y Dref drwy fryniau canolbarth Cymru, gan gyrraedd ei fan uchaf ar Foel Fadian, ac yn gorffen wrth y gamlas yn y Trallwng. Rhwng y ddau lwybr, gall cerddwr gychwyn o Dref-y-clawdd ar hyd hen ffin Offa neu i galon y wlad a arweiniodd Owain. Felly mae’r dref ar y clawdd, a dyfodd yn fan croesi ar y ffin, yn lle o hyd lle mae ffyrdd Cymru yn cwrdd.[[cite:g02-nt-glyndwrsway,g02-powys-knighton]]',
     ],
 )
@@ -1448,7 +1446,7 @@ ADD["town:town-llansteffan"] = dict(
         "preparations: the scaling ladders were set against the walls and the men began to climb. Then, just as they "
         "were reaching the battlements, he brought to bear engines he had made for the purpose and threw the attackers "
         "to the ground, and the Normans raised the siege and went away.[[cite:f10c-lewis-llansteffan]]",
-        "The headland changed hands many times after that. In 1216 Llywelyn ab Iorwerth took the castle and destroyed "
+        "The headland changed hands many times after that. In 1215 Llywelyn ab Iorwerth took the castle and destroyed "
         "it, and when it had been rebuilt Llywelyn ap Gruffudd attacked it again. When Lewis wrote, the shell of the "
         "castle was still fairly whole, above all its main gateway, and from the towers, reached by the old stair, there "
         "was a fine view over the sea to the coasts of Glamorgan and Pembrokeshire.[[cite:f10c-lewis-llansteffan]]",
@@ -1484,7 +1482,7 @@ ADD["town:town-llansteffan"] = dict(
         "baratoadau: gosodwyd yr ysgolion yn erbyn y muriau a dechreuodd y dynion ddringo. Yna, a hwythau’n cyrraedd y "
         "murfylchau, trodd beiriannau a wnaeth i’r diben arnynt a thaflu’r ymosodwyr i’r llawr, a chododd y Normaniaid y "
         "gwarchae a mynd ymaith.[[cite:f10c-lewis-llansteffan]]",
-        "Newidiodd y pentir ddwylo lawer gwaith wedi hynny. Yn 1216 cipiodd Llywelyn ab Iorwerth y castell a’i ddinistrio, "
+        "Newidiodd y pentir ddwylo lawer gwaith wedi hynny. Yn 1215 cipiodd Llywelyn ab Iorwerth y castell a’i ddinistrio, "
         "ac wedi’i ailgodi ymosododd Llywelyn ap Gruffudd arno eto. Pan ysgrifennai Lewis, roedd cragen y castell yn weddol "
         "gyfan o hyd, yn enwedig y brif fynedfa, ac o’r tyrau, a gyrhaeddid ar yr hen risiau, roedd golwg braf dros y môr "
         "at arfordir Morgannwg a Sir Benfro.[[cite:f10c-lewis-llansteffan]]",
@@ -1631,9 +1629,6 @@ ADD["town:town-briton-ferry"] = dict(
         "It was a place of rare beauty, sheltered by hills and woods, with views of the sea, and so mild that the "
         "arbutus, the myrtle and the magnolia grew in the open air. Its churchyard had been praised in an elegy by the "
         "poet William Mason, who came to Baglan House with Thomas Gray.[[cite:f10c-lewis-britonferry]]",
-        "The Jersey name lives on in the town’s great park. Jersey Park, opened in 1925 near the ferry that Gerald "
-        "crossed, is one of the best-kept town parks in Wales, its first layout of formal and informal grounds and "
-        "places for sport still complete.[[cite:f10c-lewis-britonferry,g08-pg-jersey]]",
     ],
     cy=[
         "## Gerallt wrth y fferi",
@@ -1666,9 +1661,6 @@ ADD["town:town-briton-ferry"] = dict(
         "Roedd yn lle o harddwch prin, yng nghysgod bryniau a choed, â golygfeydd o’r môr, ac mor dyner fel bod y fefusen "
         "goed, y myrtwydd a’r fagnolia yn tyfu yn yr awyr agored. Canmolwyd ei mynwent mewn marwnad gan y bardd William "
         "Mason, a ddeuai i Dŷ Baglan gyda Thomas Gray.[[cite:f10c-lewis-britonferry]]",
-        "Mae enw Jersey’n fyw o hyd ym mharc mawr y dref. Mae Parc Jersey, a agorwyd yn 1925 ger y fferi a groesodd "
-        "Gerallt, yn un o barciau tref gorau Cymru, a’i gynllun cyntaf o diroedd ffurfiol ac anffurfiol a mannau "
-        "chwaraeon yn gyfan o hyd.[[cite:f10c-lewis-britonferry,g08-pg-jersey]]",
     ],
 )
 

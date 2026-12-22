@@ -678,7 +678,7 @@ ADD['town:town-maesteg'] = dict(
         'All that iron needed a road to the sea. The Dyffryn Llynfi tramway, begun in 1825, ran for seventeen miles from the harbour at Porthcawl, by way of Pyle, with a branch from Bridgend, up the valley to Blaen Llynfi at its head.[[cite:f16a-lewis-llangynwyd]]',
         'For fourteen miles from the sea it climbed 400 feet, and 110 feet more in the next two miles, and the last mile was level. An act had lately been passed to turn it into a locomotive line, the Llynfi Valley Railway.[[cite:f16a-lewis-llangynwyd]]',
         'There were chapels of the Independents, the Particular Baptists and the Calvinistic Methodists, a National school, three schools paid for out of the workmen’s wages, at Maesteg, Llynfi and Garth, and ten Sunday schools.[[cite:f16a-lewis-llangynwyd]]',
-        'The tramway was begun in the very year before the Maesteg company signed its lease, and along it the fair field of the Llynfi grew into the busy town that marks its two hundredth year in 2026.[[cite:f16a-lewis-llangynwyd,g08-maesteg200]]',
+        'Along the tramway the fair field of the Llynfi grew into the busy town that marks its two hundredth year in 2026.[[cite:f16a-lewis-llangynwyd,g08-maesteg200]]',
     ],
     cy=[
         '## Plwyf Llangynwyd',
