@@ -75,7 +75,7 @@ CITES = dict([
     ("cw-aled-wici", _cy("Tudur Aled", "Tudur_Aled", "Tudur Aled of Llansannan, his teacher Dafydd ab Edmwnd, his patrons and the Caerwys eisteddfod of 1523.",
                          "Tudur Aled o Lansannan, ei athro Dafydd ab Edmwnd, ei noddwyr ac eisteddfod Caerwys 1523.")),
     _fg("cw-march-ws", "I ofyn March", "I_ofyn_March", "The whole text of Tudur Aled’s poem asking for a horse.", "Testun cyfan cywydd Tudur Aled i ofyn march."),
-    _fg("cw-troell-ws", "Troell y Gwir", "Troell_y_Gwir", "The whole text of Tudur Aled’s Troell y Gwir.", "Testun cyfan Troell y Gwir gan Tudur Aled."),
+    _fg("cw-troell-ws", "Troell y Gwir", "Troell_y_Gwir", "The whole text of Tudur Aled’s Troell y Gwir.", "Testun cyfan Troell y Gwir gan Dudur Aled."),
     ("cw-nanmor-wici", _cy("Dafydd Nanmor", "Dafydd_Nanmor", "Dafydd Nanmor, master of praise poetry, his home by the Glaslyn and his patrons in the south.",
                            "Dafydd Nanmor, meistr y canu mawl, ei gartref ar lan Glaslyn a’i noddwyr yn y de.")),
     _fg("cw-llio-ws", "I Wallt Llio", "I_Wallt_Llio", "The whole text of Dafydd Nanmor’s poem to Llio’s hair.", "Testun cyfan cywydd Dafydd Nanmor i wallt Llio."),
@@ -408,11 +408,11 @@ TEXTS = [
          sumEn="The harpist Siôn Eos was hanged at Chirk under English law, when the law of Hywel Dda would have let his family pay. His friend’s elegy is a cry for justice and for the music lost with him.",
          sumCy="Crogwyd y telynor Siôn Eos yn y Waun dan gyfraith Lloegr, pan fyddai cyfraith Hywel Dda wedi caniatáu i’w deulu dalu. Mae marwnad ei gyfaill yn gri am gyfiawnder ac am y gerddoriaeth a gollwyd gydag ef.",
          kept=("Many manuscripts; printed in Gwaith Dafydd ab Edmwnd", "Llawer o lawysgrifau; argraffwyd yn Gwaith Dafydd ab Edmwnd"), pic="g:trea-welsh-harp"),
-    dict(id="gofyn-march", en="Tudur Aled’s poem asking for a horse", cy="I ofyn march, gan Tudur Aled", date="Made about 1500", dateCy="Fe’i lluniwyd tua 1500", era="tudor",
+    dict(id="gofyn-march", en="Tudur Aled’s poem asking for a horse", cy="I ofyn march, gan Dudur Aled", date="Made about 1500", dateCy="Fe’i lluniwyd tua 1500", era="tudor",
          sumEn="One of the finest Welsh poems of asking: Tudur Aled pictures the stallion he hopes to be given, with eyes like pears, a coat like silk and hooves that strike stars from the road.",
          sumCy="Un o gywyddau gofyn gorau’r Gymraeg: mae Tudur Aled yn darlunio’r march y mae’n gobeithio’i gael, â llygaid fel gellyg, blew fel sidan a charnau sy’n taro sêr o’r ffordd.",
          kept=("Many manuscripts; printed in Gwaith Tudur Aled", "Llawer o lawysgrifau; argraffwyd yn Gwaith Tudur Aled"), pic="p:tudur-aled"),
-    dict(id="troell-y-gwir", en="Tudur Aled’s Wheel of Truth", cy="Troell y Gwir, gan Tudur Aled", date="Made about 1500", dateCy="Fe’i lluniwyd tua 1500", era="tudor",
+    dict(id="troell-y-gwir", en="Tudur Aled’s Wheel of Truth", cy="Troell y Gwir, gan Dudur Aled", date="Made about 1500", dateCy="Fe’i lluniwyd tua 1500", era="tudor",
          sumEn="A short poem on the wheel of fortune: peace breeds wealth, wealth breeds war, war breeds poverty, and poverty breeds peace again.",
          sumCy="Cywydd byr ar olwyn ffawd: heddwch a fag gyfoeth, cyfoeth a fag ryfel, rhyfel a fag dlodi, a thlodi a fag heddwch drachefn.",
          kept=("Many manuscripts; printed in Gwaith Tudur Aled", "Llawer o lawysgrifau; argraffwyd yn Gwaith Tudur Aled"), pic="g:cast-denbigh"),
@@ -815,7 +815,7 @@ PAGES["gofyn-march"] = dict(pEn=[
     "!! cw-march-girl",
 ], people=["tudur-aled", "dafydd-ab-edmwnd"],
     links=[("person-tudur-aled.html", "Tudur Aled", "Tudur Aled"), ("event-the-caerwys-eisteddfod.html", "The Caerwys eisteddfod of 1523", "Eisteddfod Caerwys 1523"),
-           ("text-troell-y-gwir.html", "Tudur Aled’s Wheel of Truth", "Troell y Gwir, gan Tudur Aled")])
+           ("text-troell-y-gwir.html", "Tudur Aled’s Wheel of Truth", "Troell y Gwir, gan Dudur Aled")])
 
 PAGES["troell-y-gwir"] = dict(pEn=[
     "|| Poet | Tudur Aled",
@@ -842,7 +842,7 @@ PAGES["troell-y-gwir"] = dict(pEn=[
     "!! cw-troell-turn",
     "Mae’r gerdd yn gorffen â gweddi gellweirus: gan fod yr olwyn wedi troi unwaith at anlwc, Duw a roddo iddi droi unwaith at lwc.[[cite:cw-troell-ws]]",
 ], people=["tudur-aled"],
-    links=[("person-tudur-aled.html", "Tudur Aled", "Tudur Aled"), ("text-gofyn-march.html", "Tudur Aled’s poem asking for a horse", "I ofyn march, gan Tudur Aled"),
+    links=[("person-tudur-aled.html", "Tudur Aled", "Tudur Aled"), ("text-gofyn-march.html", "Tudur Aled’s poem asking for a horse", "I ofyn march, gan Dudur Aled"),
            ("town-denbigh.html", "Denbigh", "Dinbych")])
 
 PAGES["gwallt-llio"] = dict(pEn=[
@@ -895,7 +895,7 @@ PAGES["ceiliog-bronfraith"] = dict(pEn=[
     "|| Bardd | Gruffudd Hiraethog, bardd ac arwyddfardd",
     "|| Testun | y fronfraith",
     "|| Bu farw | 1564, claddwyd yn Llangollen",
-    "Dywedir i Ruffudd Hiraethog, bardd ac achydd, ddysgu ei grefft gan Tudur Aled. Canodd i uchelwyr Dinbych, Môn, Arfon a Meirionnydd, a daeth yn enwog fel athro mawr beirdd oes y Tuduriaid: dysgodd Simwnt Fychan a Wiliam Cynwal ill dau ganddo.[[cite:g26-dwb-hiraethog,g24-dwb-simwnt,g27-dwb-cynwal]] Roedd yn arwyddfardd hefyd, ac mae ysgolheigion yn troi o hyd at yr achau yn ei law.[[cite:g83-ggam-benfras]]",
+    "Dywedir i Ruffudd Hiraethog, bardd ac achydd, ddysgu ei grefft gan Dudur Aled. Canodd i uchelwyr Dinbych, Môn, Arfon a Meirionnydd, a daeth yn enwog fel athro mawr beirdd oes y Tuduriaid: dysgodd Simwnt Fychan a Wiliam Cynwal ill dau ganddo.[[cite:g26-dwb-hiraethog,g24-dwb-simwnt,g27-dwb-cynwal]] Roedd yn arwyddfardd hefyd, ac mae ysgolheigion yn troi o hyd at yr achau yn ei law.[[cite:g83-ggam-benfras]]",
     "## Cyfaill y ddysg newydd",
     "Carai Gruffudd yr iaith Gymraeg a gweithiodd yn galed i’w chadw’n gryf. Casglodd ddiarhebion Cymraeg, ac argraffodd ei gyfaill William Salesbury hwy yn 1547 fel Oll Synnwyr pen Kembero ygyd, un o’r llyfrau Cymraeg cyntaf erioed i’w argraffu.[[cite:g26-dwb-hiraethog,pt-sales-dwb]]",
     "## Y fronfraith yn fardd",
@@ -907,7 +907,7 @@ PAGES["ceiliog-bronfraith"] = dict(pEn=[
     "!! cw-ceiliog-pulpit",
 ], people=["william-salesbury"],
     links=[("person-william-salesbury.html", "William Salesbury", "William Salesbury"), ("town-llangollen.html", "Llangollen", "Llangollen"),
-           ("text-gofyn-march.html", "Tudur Aled’s poem asking for a horse", "I ofyn march, gan Tudur Aled")])
+           ("text-gofyn-march.html", "Tudur Aled’s poem asking for a horse", "I ofyn march, gan Dudur Aled")])
 
 _JOHNSTON_IOLO = (B, "Dafydd Johnston (ed.)", "Gwaith Iolo Goch", "University of Wales Press, 1988",
                   "The standard edition of every poem of Iolo Goch, with notes.", "Golygiad safonol pob cerdd gan Iolo Goch, gyda nodiadau.")
@@ -930,7 +930,7 @@ _CENT = (B, "M. Paul Bryant-Quinn (ed.)", "Gwaith Siôn Cent", "University of Wa
 _EDMWND = (B, "Thomas Roberts (ed.)", "Gwaith Dafydd ab Edmwnd", "Bangor, 1914",
            "Dafydd’s poems, with the elegy for Siôn Eos.", "Cerddi Dafydd, gyda marwnad Siôn Eos.")
 _ALED = (B, "T. Gwynn Jones (ed.)", "Gwaith Tudur Aled", "two volumes, 1926",
-         "Every poem of Tudur Aled then known.", "Pob cerdd gan Tudur Aled a oedd yn hysbys bryd hynny.")
+         "Every poem of Tudur Aled then known.", "Pob cerdd gan Dudur Aled a oedd yn hysbys bryd hynny.")
 _NANMOR = (B, "Thomas Roberts and Ifor Williams (eds.)", "The Poetical Works of Dafydd Nanmor", "University of Wales Press, 1923",
            "Dafydd Nanmor’s poems in Welsh, with notes in English.", "Cerddi Dafydd Nanmor yn Gymraeg, gyda nodiadau Saesneg.")
 _HIRAETHOG = (B, "D. J. Bowen (ed.)", "Gwaith Gruffudd Hiraethog", "University of Wales Press, 1990",
