@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-22", "Burial Chambers and Standing Stones of Anglesey", "Siambrau Claddu a Meini Hirion Môn",
+     "More Monuments of Wales from Anglesey: the great mound of Bryn yr Hen Bobl and the Plas Newydd tombs by the Menai, the Hendrefor chambers and Cremlyn stones of Cwm Cadnant, and Maen Chwyf, the thief stone of Llandyfrydog and Maen Addwyn near Rhosybol.",
+     "Rhagor o Henebion Cymru o Fôn: twmpath mawr Bryn yr Hen Bobl a beddau Plas Newydd ger y Fenai, siambrau Hendrefor a meini Cremlyn yng Nghwm Cadnant, a Maen Chwyf, Carreg Leidr Llandyfrydog a Maen Addwyn ger Rhos-y-bol.",
+     "place-bryn-yr-hen-bobl-and-the-tombs-of-plas-newydd.html"),
     ("2026-12-23", "Camlan, King Arthur’s Last Battle, Grown", "Camlan, Brwydr Olaf y Brenin Arthur, wedi Tyfu",
      "How the strife began in the Triads, the warband that left its lord, the seven who came through in Mostyn manuscript 144, and Camlan foretold again.",
      "Sut y dechreuodd y gynnen yn y Trioedd, yr osgordd a adawodd ei harglwydd, y saith a ddihangodd yn llawysgrif Mostyn 144, a Chamlan yn y broffwydoliaeth.",
