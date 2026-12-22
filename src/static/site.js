@@ -186,6 +186,13 @@ window.HCfoldOnPhones = function (els, query) {
     window.HCfoldOnPhones($$("details.menu-group", menu), "(max-width: 760px)");
   }
   if (menu) menu.addEventListener("click", function (e) { if (e.target.closest("a")) setMenu(false); });
+  /* the phone bar's links close the Menu first, and a link to a part of this page takes focus there (review list 7, no. 131) */
+  d.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest(".tabbar a[href]"); if (!a || !menu || menu.hidden) return;
+    setMenu(false);
+    var u = new URL(a.href, location.href);
+    if (u.pathname === location.pathname && u.hash) { var t = d.getElementById(decodeURIComponent(u.hash.slice(1))); if (t) setTimeout(function () { if (!t.hasAttribute("tabindex")) t.setAttribute("tabindex", "-1"); t.focus({ preventScroll: true }); }, 50); }
+  });
   /* Search opened over the Menu ("/" pressed) is on top: it keeps Tab and Escape until it closes, then the Menu has them again (outside review, Ifan 22 Dec 2026) */
   var searchOnTop = function () { var x = d.querySelector(".sx"); return !!(x && !x.hidden); };
   d.addEventListener("keydown", function (e) { if (e.key === "Escape" && menu && !menu.hidden && !e.defaultPrevented && !searchOnTop()) { var o = opener || mb; setMenu(false); o.focus(); } });
@@ -312,8 +319,12 @@ window.HCfoldOnPhones = function (els, query) {
   var safari = /macintosh/i.test(ua) && /safari/i.test(ua) && !/chrome|chromium|edg|opr|firefox/i.test(ua);
   var want = force || (days.length >= 3 && !get("hc-install-no"));
   var prompt = null;
+  /* one timer only, and "Not now" is checked again just before showing, so the bar never comes back after it (review list 7, no. 153) */
+  var showT = null, done = false;
+  function later(ms) { clearTimeout(showT); showT = setTimeout(show, ms); }
   function show() {
-    if (d.querySelector(".install-bar")) return;
+    showT = null;
+    if (done || d.querySelector(".install-bar") || (!force && get("hc-install-no"))) return;
     var b = d.createElement("div"); b.className = "install-bar"; b.setAttribute("role", "dialog"); b.setAttribute("aria-label", T("Add to your home screen", "Ychwanegu at eich sgrin gartref"));
     var how = prompt ? T("One tap puts it on your home screen, like an app. It works offline too.", "Un tap ac mae ar eich sgrin gartref, fel ap. Mae’n gweithio heb y we hefyd.")
       : ios ? T("Tap the Share button, then “Add to Home Screen”.", "Tapiwch y botwm Rhannu, yna “Add to Home Screen”.")
@@ -324,12 +335,13 @@ window.HCfoldOnPhones = function (els, query) {
       : T("Press Ctrl+D (⌘D on a Mac) to add it to your bookmarks, so it’s always one click away.", "Pwyswch Ctrl+D (⌘D ar Mac) i’w ychwanegu at eich nodau tudalen, fel ei fod bob amser un clic i ffwrdd.");
     b.innerHTML = '<img src="icon-192.png" alt=""><p><b>' + T("Keep Wales close", "Cadwch Gymru’n agos") + "</b>" + how + '</p><div class="row"><button type="button" class="no">' + T("Not now", "Dim nawr") + "</button>" + (prompt ? '<button type="button" class="go">' + T("Add it", "Ychwanegu") + "</button>" : "") + "</div>";
     d.body.appendChild(b);
-    b.querySelector(".no").addEventListener("click", function () { put("hc-install-no", today); b.remove(); });
+    b.querySelector(".no").addEventListener("click", function () { put("hc-install-no", today); done = true; clearTimeout(showT); b.remove(); });
     var go = b.querySelector(".go");
-    if (go) go.addEventListener("click", function () { b.remove(); prompt.prompt(); prompt.userChoice.then(function (c) { if (c.outcome !== "accepted") put("hc-install-no", today); }); prompt = null; });
+    if (go) go.addEventListener("click", function () { done = true; clearTimeout(showT); b.remove(); prompt.prompt(); prompt.userChoice.then(function (c) { if (c.outcome !== "accepted") put("hc-install-no", today); }); prompt = null; });
   }
-  addEventListener("beforeinstallprompt", function (e) { e.preventDefault(); prompt = e; if (want) setTimeout(show, 6000); });
-  if (want && (ios || pc || force)) setTimeout(show, force ? 1500 : 6000);
+  addEventListener("beforeinstallprompt", function (e) { e.preventDefault(); prompt = e; if (want) later(6000); });
+  addEventListener("appinstalled", function () { done = true; clearTimeout(showT); var x = d.querySelector(".install-bar"); if (x) x.remove(); });
+  if (want && (ios || pc || force)) later(force ? 1500 : 6000);
 })();
 
 /* What's new: "New" labels on news added since someone's last look, and a red dot on the menu until they have seen the

@@ -91,7 +91,7 @@
        the go is finished and kept, not lost and not started again */
     if (S.cur && S.cur.wk === WEEK.wk && S.cur.ans && S.cur.ans.length >= WEEK.qs.length) {
       var fa = S.cur.ans.slice(0, WEEK.qs.length), fsc = scoreOf(WEEK, fa);
-      S = load(); S.w[WEEK.wk] = { ans: fa, secs: Math.round(+S.cur.secs || 0), score: fsc, done: true }; delete S.cur; save(S);
+      S = load(); if (!(S.w[WEEK.wk] && S.w[WEEK.wk].done)) S.w[WEEK.wk] = { ans: fa, secs: Math.round(+((S.cur || {}).secs) || 0), score: fsc, done: true }; delete S.cur; save(S);   /* no. 135 */
       if (window.HC) { HC.flag("weekly"); if (fsc === 10) HC.flag("weekly10"); }
       count("weekly-score-" + fsc);
       return results();
@@ -156,7 +156,9 @@
     var q = G.w.qs[G.i], ok = a === q.a;
     G.secs += G.t0 == null ? 0 : (performance.now() - G.t0) / 1000;
     G.ans.push(a);
-    if (!PRACTICE) { S = load(); S.cur = { wk: G.w.wk, ans: G.ans.slice(), secs: G.secs }; save(S); }   /* a reload or a closed tab loses nothing */
+    /* a reload or a closed tab loses nothing; and an older tab never overwrites a go that another tab finished or took further (review list 7, no. 135) */
+    if (!PRACTICE) { S = load(); var oc = S.cur && S.cur.wk === G.w.wk ? S.cur : null;
+      if (!(S.w[G.w.wk] && S.w[G.w.wk].done) && !(oc && oc.ans && oc.ans.length > G.ans.length)) { S.cur = { wk: G.w.wk, ans: G.ans.slice(), secs: G.secs }; save(S); } }
     Array.prototype.forEach.call(root.querySelectorAll(".wq-ans button"), function (x, i) { x.disabled = true; if (i === q.a) x.classList.add("right"); else if (i === a) x.classList.add("wrong"); });
     /* the running score moves as soon as the answer is marked, not on "Next question" (outside audit, 6 Dec 2026) */
     var sn = root.querySelector(".wq-sn"); if (sn) sn.textContent = scoreOf(G.w, G.ans);
@@ -180,7 +182,7 @@
     if (window.HC) { HC.flag("weekly"); if (score === 10) HC.flag("weekly10"); }
     count((PRACTICE ? "weekly-practice-" : "weekly-score-") + score);
     if (PRACTICE) return results(G.w, { ans: G.ans, secs: secs, score: score, done: true });
-    S = load(); S.w[G.w.wk] = { ans: G.ans, secs: secs, score: score, done: true }; delete S.cur; save(S);
+    S = load(); if (!(S.w[G.w.wk] && S.w[G.w.wk].done)) { S.w[G.w.wk] = { ans: G.ans, secs: secs, score: score, done: true }; if (S.cur && S.cur.wk === G.w.wk) delete S.cur; save(S); }   /* no. 135 */
     results();
   }
 
@@ -213,8 +215,10 @@
   function review(w, ans) {
     return '<div class="wq-review"><h3 class="sub-h">' + T("Your answers", "Eich atebion") + '</h3><ol>' + w.qs.map(function (q, i) {
       var ok = ans[i] === q.a, label = L(q.t) || L(q.h);
-      return '<li class="' + (ok ? "ok" : "no") + (q.l ? " wl-card" : "") + '"><span class="m" aria-hidden="true">' + (ok ? "✓" : "✗") + '</span><div><p class="q">' + esc(label) + "</p><p>" +
-        (ok ? "" : T("You said ", "Dywedoch ") + "<s>" + esc(L(q.o[ans[i]])) + "</s> · ") + "<b>" + esc(L(q.o[q.a])) + "</b></p></div>" +
+      /* the review shows the photo question's picture and the explanation too, not only the question (review list 7, no. 159) */
+      var ph = q.ph ? '<img class="wq-rph" src="' + esc(q.ph) + '" alt="' + esc(q.alt ? L(q.alt) : T("The photograph in this question", "Y llun yn y cwestiwn hwn")) + '" loading="lazy" decoding="async">' : "";
+      return '<li class="' + (ok ? "ok" : "no") + (q.l ? " wl-card" : "") + '"><span class="m" aria-hidden="true">' + (ok ? "✓" : "✗") + '</span><div>' + ph + '<p class="q">' + esc(label) + "</p><p>" +
+        (ok ? "" : T("You said ", "Dywedoch ") + "<s>" + esc(L(q.o[ans[i]])) + "</s> · ") + "<b>" + esc(L(q.o[q.a])) + "</b></p>" + (q.x ? '<p class="wq-rx">' + esc(L(q.x)) + "</p>" : "") + "</div>" +
         (q.l ? '<a class="wl" href="' + esc(q.l) + '">' + esc(L(q.o[q.a])) + "</a>" : "") + "</li>";
     }).join("") + "</ol></div>";
   }

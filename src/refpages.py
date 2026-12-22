@@ -685,11 +685,18 @@ def topic_page(t, have):
 # Browse by Topic (topics.html): the one place for every subject, the topic guides and the big subject pages together
 # (outside navigation review, Ifan 28 Nov 2026, item 2: "Topics Overview" and "Topic guides" were two pages; the old
 # Topics Overview address, /en/explore-topics, now forwards here).
-TOPIC_SUBJECTS = ["battles.html", "castles.html", "laws.html", "symbols.html", "firsts.html", "towns.html", "saints.html", "kings.html", "legends.html", "literature.html", "welsh.html"]
+TOPIC_SUBJECTS = ["battles.html", "castles.html", "laws.html", "symbols.html", "firsts.html", "towns.html", "saints.html", "kings.html", "legends.html", "literature.html", "welsh.html",
+                  # more of the big subjects that have a hub of their own (review list 7, no. 142); exists() skips any not built
+                  "sites.html", "churches.html", "cantrefi.html", "family-trees.html", "courts.html", "manuscripts.html", "texts.html", "museums.html", "sport.html", "remedies.html"]
 TOPIC_SUBJECT_NAMES = {"battles.html": ("Battles of Wales", "Brwydrau Cymru"), "castles.html": ("Castles of Wales", "Cestyll Cymru"), "laws.html": ("The Laws of Hywel Dda", "Cyfreithiau Hywel Dda"),
                        "symbols.html": ("Symbols and traditions", "Symbolau a thraddodiadau"), "firsts.html": ("Welsh world firsts", "Cymru oedd y cyntaf"), "topic-buildings.html": ("Houses and buildings", "Tai ac adeiladau"),
                        "towns.html": ("Towns and villages", "Trefi a phentrefi"), "saints.html": ("Saints of Wales", "Seintiau Cymru"), "kings.html": ("Kings and princes", "Brenhinoedd a thywysogion"),
-                       "legends.html": ("Legends", "Chwedlau"), "literature.html": ("Welsh literature", "Llenyddiaeth Gymraeg"), "welsh.html": ("Learn Cymraeg", "Dysgu Cymraeg")}   # not the same name as the language's history guide (item 13)
+                       "legends.html": ("Legends", "Chwedlau"), "literature.html": ("Welsh literature", "Llenyddiaeth Gymraeg"), "welsh.html": ("Learn Cymraeg", "Dysgu Cymraeg"),
+                       "sites.html": ("Historic sites map", "Map o safleoedd hanesyddol"), "churches.html": ("Cathedrals, abbeys and churches", "Eglwysi cadeiriol, abatai ac eglwysi"),
+                       "cantrefi.html": ("Cantrefi and commotes", "Cantrefi a chymydau"), "family-trees.html": ("Royal family trees", "Achau brenhinol"),
+                       "courts.html": ("The princes’ courts in 3D", "Llysoedd y tywysogion mewn 3D"), "manuscripts.html": ("Medieval Welsh manuscripts", "Llawysgrifau Cymraeg canoloesol"),
+                       "texts.html": ("The old Welsh texts", "Yr hen destunau Cymraeg"), "museums.html": ("The museums of Wales", "Amgueddfeydd Cymru"),
+                       "sport.html": ("Sport in Wales", "Chwaraeon yng Nghymru"), "remedies.html": ("Welsh remedies", "Meddyginiaethau Cymreig")}   # not the same name as the language's history guide (item 13)
 TOPIC_SUBJECT_LINES = {"towns.html": ("Find your own town or village: its history and what its name means.", "Dewch o hyd i’ch tref neu’ch pentref: ei hanes ac ystyr ei enw."),
                        "saints.html": ("The saints of Wales, from Dewi to Dwynwen, and the churches named after them.", "Seintiau Cymru, o Ddewi i Ddwynwen, a’r eglwysi a enwyd ar eu hôl."),
                        "kings.html": ("Every kingdom of Wales and the kings and princes who ruled it.", "Pob teyrnas yng Nghymru a’r brenhinoedd a’r tywysogion a’i rheolodd.")}
@@ -932,7 +939,16 @@ def sites_page(have):
     for la, la_cy in las:
         rs = sorted([r for r in visit if r["la"] == la], key=lambda r: r["en"])
         if rs:
-            items = "".join(f'<li><button class="cm-show g{ST.CAT_IX[r["cat"]]}" data-q="{r["q"]}"><i></i>{bi(r["en"], r["cy"])}</button></li>' for r in rs)
+            # each name is a real link to Cadw's own record, so it works without scripts too (no. 139); with scripts it shows the
+            # site on the map. A site shut for now says so here as well as on its card (review list 7, no. 138)
+            def _li(r):
+                rec = "https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang={}&id=" + e(r["q"])
+                cs = closed_status(r["en"])
+                sh = (f'<small class="cm-shut">{bi(cs[0], cs[1])}</small>') if cs else ""
+                cl = f'cm-show g{ST.CAT_IX[r["cat"]]}'
+                return ('<li>' + "".join(f'<a class="{cl} l-{lg}" lang="{lg}" href="{rec.format(lg)}" data-q="{e(r["q"])}" target="_blank" rel="noopener"><i></i>{e(nm)}</a>'
+                                         for lg, nm in (("en", r["en"]), ("cy", r["cy"] or r["en"]))) + sh + '</li>')
+            items = "".join(_li(r) for r in rs)
             lists += f'<details class="cm-la"><summary>{bi(la, la_cy)} <b>{len(rs)}</b></summary><ul>{items}</ul></details>'
     intro_en = ["Wales has one of the richest landscapes of monuments in Europe: burial chambers older than the pyramids, stone circles, more than a thousand hillforts, Roman forts, the carved stones of the early kings and saints, abbeys, castles and the works of the first industrial nation.",
                 f"This map shows all {n_all:,} scheduled monuments, the sites protected by law as the most important in Wales. Filter by kind, zoom in to your own area, or tap “Sites near me” to find what is on your doorstep.",

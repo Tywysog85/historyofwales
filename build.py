@@ -3757,9 +3757,11 @@ def book_page(i):
     hub = OB.MSS.HUB.get(b["id"])
     if hub and hub[3]:  # see the manuscript itself, on its library's website (src/manuscripts.py HUB)
         btns = (f'<a class="btn solid" href="{e(hub[3])}" target="_blank" rel="noopener">'
-                + (bi("See every page online", "Gweld pob tudalen ar-lein") if hub[4] == "pages" else bi("The library’s record of it", "Cofnod y llyfrgell ohono"))
+                + (bi("See every page online", "Gweld pob tudalen ar-lein") if hub[4] == "pages" else bi(*OB.MSS.REC_LABEL[b["id"]]) if b["id"] in OB.MSS.REC_LABEL else bi("The library’s record of it", "Cofnod y llyfrgell ohono"))
                 + ' ↗</a> ' + btns)
-    btns += f' <a class="btn" href="manuscripts.html">{bi("Every medieval Welsh manuscript", "Pob llawysgrif Gymraeg ganoloesol")} →</a>' if b["id"] in OB.MSS.HUB else ""
+    # straight to this book's own entry in the directory, and the whole list too (review list 7, no. 150)
+    btns += (f' <a class="btn" href="manuscripts.html#ms-{b["id"]}">{bi("This manuscript in the list of all", "Y llawysgrif hon yn y rhestr gyfan")} →</a>'
+             f' <a class="btn" href="manuscripts.html">{bi("Every medieval Welsh manuscript", "Pob llawysgrif Gymraeg ganoloesol")} →</a>') if b["id"] in OB.MSS.HUB else ""
     btns = LIB.read_btn(f'book-{b["id"]}.html') + btns   # the book printed in full (src/library.py)
     _wp = next((g for g in WT.POEMS if g["book"] == f'book-{b["id"]}'), None)
     if _wp:  # every poem in this book, named one by one (src/welshtexts_poems.py)
@@ -3999,7 +4001,7 @@ def manuscripts_page():
         shelf = bi(v[2], v[2].replace("burnt in the early 1800s", "llosgwyd yn nechrau’r 1800au")) if v[2] else ""
         alt = f'<p class="alt l-en" lang="cy">{e(b["cy"])}</p>' if b["cy"] != b["en"] else ""
         on = (f'<a class="on btn" href="{e(v[3])}" target="_blank" rel="noopener">'
-              + (bi("Every page online", "Pob tudalen ar-lein") if v[4] == "pages" else bi("Library record", "Cofnod y llyfrgell")) + ' ↗</a>') if v[3] else ""
+              + (bi("Every page online", "Pob tudalen ar-lein") if v[4] == "pages" else bi(*M.REC_LABEL[k]) if k in M.REC_LABEL else bi("Library record", "Cofnod y llyfrgell")) + ' ↗</a>') if v[3] else ""
         th = ms_thumb(b["pic"]) or ms_thumb_page(f"book-{k}.html")   # every row keeps its picture column (Ifan, 16 November 2026)
         return (f'<li class="ms-row wl-card" id="ms-{k}">{th}<div><p class="meta">{bi(b["date"], b["dateCy"])}</p>'
                 f'<h3><a class="wl-go" href="book-{k}.html">{bi(b["en"], b["cy"])}</a></h3>{alt}'
@@ -6321,12 +6323,15 @@ def online_page():
         else:
             a = (f'<a class="l-en" lang="en" href="{e(r["u"])}" target="_blank" rel="noopener"><b>{e(r["t"])}</b> ↗</a>'
                  f'<a class="l-cy" lang="cy" href="{e(cy)}" target="_blank" rel="noopener"><b>{e(r.get("tCy", r["t"]))}</b> ↗</a>')
-        return f'<li>{a}<span class="ref-d"> {e(short(r["u"]))}</span></li>'
+        # the address shown is the one the link opens in each language (review list 7, no. 132)
+        d = e(short(r["u"])) if cy == r["u"] else bi(short(r["u"]), short(cy))
+        return f'<li>{a}<span class="ref-d"> {d}</span></li>'
     seen, more = {short(r["u"]) for r in D.ONLINE}, []
     for v in list(REF.REFS.values()) + list(REF2.PAGES.values()):
         for it in (v or {}).get("items", []):
             if it[0] == "w" and len(it) > 6 and it[6] and it[2] not in {m[2] for m in more} and short(it[6]) not in seen:
                 more.append(it)
+                seen.add(short(it[6]))   # one entry per address: the same record under two titles was listed twice (review list 7, no. 146)
     more.sort(key=lambda it: it[2].lower())
     rows = "".join(f'<li><span class="ref-w">{e(it[1])}</span>, <a href="{e(it[6])}" target="_blank" rel="noopener"><cite>{e(it[2])}</cite> ↗</a>'
                    f'<span class="ref-n">{bi(it[4], it[5])}</span></li>' for it in more)

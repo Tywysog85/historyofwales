@@ -116,7 +116,7 @@ TOPICS = [
    az=["hafod", "longhouse", "drovers", "maerdref", "uchelwyr", "noson-lawen", "plygain", "mari-lwyd", "calennig", "lovespoon", "welsh-costume", "ceffyl-pren", "rebecca-riots", "tryweryn"],
    faq=["tryweryn", "place-name"],
    places=["stfagans", "hafod", "epynt", "celyn", "yrysgwrn", "talacharn"],
-   ev=r"\bfarm|drover|Rebecca|enclosure|Tryweryn|Epynt|Royal Welsh|\bwool|sheep|cattle|rural|harvest|tollgate|drovers|Black Ox|St Fagans|hafod"),
+   ev=r"\bfarm|drover|Rebecca|enclosure|Tryweryn|Epynt|Royal Welsh|\bwool|sheep|cattle|rural|harvest|tollgate|drovers|Black Ox|St Fagans|hafod", xev=r"[Bb]attle of St Fagans"),   # the 1648 battle is not farming (review list 7, no. 141)
 
  T("buildings", "Houses and buildings", "Tai ac adeiladau", "medieval", "castle",
    "Longhouses, gentry halls and mansions, cottages, churches, chapels and terraces: how the Welsh built.", "Tai hir, neuaddau a phlastai’r uchelwyr, bythynnod, eglwysi, capeli a thai teras: sut y cododd y Cymry.",
@@ -130,7 +130,7 @@ TOPICS = [
    reads=["story-welsh-longhouse.html", "story-hall-houses.html", "story-cottages.html", "story-chapels.html", "story-terraces.html", "story-gentry-houses.html", "story-old-churches.html", "story-castles.html", "courts.html", "story-slate-roofing-the-world.html"],
    az=["longhouse", "hall-house", "cruck", "croglofft", "ty-unnos", "set-fawr", "catslide", "cross-passage", "beudy", "louvre", "crow-stepped-gable", "rood-screen", "nonconformity", "uchelwyr", "hafod"],
    places=["stfagans", "tretower", "llanthony", "plasmawr", "tymawr", "erddig", "penrhyn", "blaenavon", "sycharth", "llysrhosyr", "pennantmelangell"],
-   ev=r"St Fagans|longhouse|hall-house|Tretower|Plas Mawr|cottage|chapel at Llanfaches|Cyfarthfa|Melangell at Pennant"),
+   ev=r"St Fagans|longhouse|hall-house|Tretower|Plas Mawr|cottage|chapel at Llanfaches|Cyfarthfa|Melangell at Pennant", xev=r"[Bb]attle of St Fagans"),   # no. 141
 
  T("women", "Women of Wales", "Menywod Cymru", "today", "lady",
    "Princesses, saints, poets, doctors, campaigners and champions.", "Tywysogesau, seintiau, beirdd, meddygon, ymgyrchwyr a phencampwyr.",

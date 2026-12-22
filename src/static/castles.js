@@ -405,6 +405,7 @@
     var b = ev.target.closest(".cm-show"); if (!b) return;
     var i = b.hasAttribute("data-i") ? +b.getAttribute("data-i") : byQ[b.getAttribute("data-q")];
     if (i == null) return;
+    if (b.tagName === "A") ev.preventDefault();   /* the county lists link to Cadw's record for readers without scripts (no. 139) */
     if (!shown[rows[i][5]]) document.querySelector('.cm-chip[data-g="' + rows[i][5] + '"]').click();
     if (!card.contains(b)) toMapView();
     select(i, true);

@@ -63,6 +63,8 @@
 .wq-review li { display: grid; grid-template-columns: 1.8rem 1fr; gap: .5rem; background: var(--slate); border: 1px solid var(--line); border-radius: 14px; padding: .75rem 1rem }
 .wq-review li.wl-card:hover { border-color: var(--muted) }
 .wq-review .m { font-weight: 700; font-size: 1.1rem }
+.wq-review .wq-rph { display: block; width: 100%; max-width: 14rem; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px; margin: 0 0 .5rem }
+.wq-review .wq-rx { color: var(--muted); font-size: .9rem; margin: .35rem 0 0 }
 .wq-review .ok .m { color: var(--e-modern) } .wq-review .no .m { color: var(--dragon) }
 .wq-review p { margin: 0 } .wq-review .q { color: var(--muted); font-size: .92rem }
 .wq-review s { color: var(--muted) }

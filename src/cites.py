@@ -1481,7 +1481,9 @@ html:not(.cite-on) .cite.has-nj, html.cite-on .cite-njw { display: none }
   .cite { font-size: .75rem; padding: .28em .7em .32em; vertical-align: .1em; max-width: 100%; white-space: normal }  /* a long source name wraps, never pushes the page sideways */
   .cite-pop { position: fixed; left: .75rem; right: .75rem; top: auto; bottom: .75rem; width: auto; max-height: 70vh; overflow: auto }
 }
-@media print { .cite-pop { display: none !important } .cite { border: 0; padding: 0 } }
+@media print { .cite-pop { display: none !important } .cite { border: 0; padding: 0 }
+  /* on paper every source is named, not just "BBC News +1" (review list 7, no. 134) */
+  html.cite-on .cite.has-nj { display: none !important } html.cite-on .cite-njw { display: inline !important } }
 """
 from laws import CITES as _LAWS  # noqa: E402  (the Laws of Hywel Dda page, src/laws.py)
 S.update(_LAWS)
