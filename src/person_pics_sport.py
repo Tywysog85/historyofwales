@@ -243,6 +243,8 @@ PICS = {
 
 
 AT = {  # (person id, Commons file) -> a phrase from the English text the picture belongs beside (see place())
+    ('alun-wyn-jones', 'Alun Wyn Jones 2008 (cropped).jpg'):
+        'He played his first game for the Ospreys in September 2005',
     ('jpr-williams', 'The British Lions team lifts the trophy after beating the French team in Mont de Marsan JPR Williams extrem left.jpg'):
         'He kept playing for Bridgend and then Tondu',
     ('mark-hughes', 'Millennium Stadium - Stadiwm y Mileniwm (8062048904).jpg'):

@@ -28,12 +28,12 @@ from poembox import full
 
 _MINE = ("The whole poem: the Welsh, then my English translation", "Y gerdd gyfan: y Gymraeg, yna fy nghyfieithiad Saesneg")
 _NOTE = ("The Welsh of each poem is printed as it stands in the old edition named under it, in that book’s own spelling, "
-         "mending only plain slips of the scan. Unless the box says otherwise, no English translation of these poems was "
-         "printed before 1925, so the English beside the Welsh is my own: plain and close to the words, and in the hardest "
+         "mending only plain slips of the scan. Unless the box says otherwise, "
+         "the English beside the Welsh is my own: plain and close to the words, and in the hardest "
          "lines a careful best reading.",
          "Argreffir Cymraeg pob cerdd fel y mae yn yr hen argraffiad a enwir dani, yn orgraff y llyfr hwnnw, gan drwsio dim "
-         "ond gwallau amlwg y sgan. Oni ddywed y blwch yn wahanol, ni argraffwyd cyfieithiad Saesneg o’r cerddi hyn cyn 1925, "
-         "felly fy nghyfieithiad i yw’r Saesneg wrth ochr y Gymraeg: plaen ac agos at y geiriau, ac yn y llinellau anoddaf y "
+         "ond gwallau amlwg y sgan. Oni ddywed y blwch yn wahanol, "
+         "fy nghyfieithiad i yw’r Saesneg wrth ochr y Gymraeg: plaen ac agos at y geiriau, ac yn y llinellau anoddaf y "
          "darlleniad gorau y gallaf ei roi.")
 
 FIGS, TEXTS, PAGES, REFS, CITES, POEMS, ITEMS, LATER = {}, [], {}, {}, {}, {}, [], []
