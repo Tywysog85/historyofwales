@@ -112,6 +112,22 @@ import people2am1a as _AM1A
 ALL = ALL + _AM1A.PEOPLE  # Amlawdd Wledig and Gwrfoddw Hen, 22 December 2026 (src/people2am1a.py)
 import people2am1b as _AM1B
 ALL = ALL + _AM1B.PEOPLE  # Llygadrudd Emys and Gwyar, 22 December 2026 (src/people2am1b.py)
+import people2am2a as _AM2A
+ALL = ALL + _AM2A.PEOPLE  # Gwythyr ap Greidiol and Gogfran Gawr, 22 December 2026 (src/people2am2a.py)
+import people2am2b as _AM2B
+ALL = ALL + _AM2B.PEOPLE  # Cywryd Gwent, 22 December 2026 (src/people2am2b.py)
+import people2am3a as _AM3A
+ALL = ALL + _AM3A.PEOPLE  # Gormant son of Rica and the Sons of Iaen, 22 December 2026 (src/people2am3a.py)
+import people2am3b as _AM3B
+ALL = ALL + _AM3B.PEOPLE  # Duran son of Arthur and Cydfan son of Arthur, 22 December 2026 (src/people2am3b.py)
+import people2am4a as _AM4A
+ALL = ALL + _AM4A.PEOPLE  # Cador of Cornwall and March ap Meirchion, 23 December 2026 (src/people2am4a.py)
+import people2am4b as _AM4B
+ALL = ALL + _AM4B.PEOPLE  # Stater, king of Dyfed, and Arthur ap Pedr, 23 December 2026 (src/people2am4b.py)
+import people2am5a as _AM5A
+ALL = ALL + _AM5A.PEOPLE  # Cynlas Goch and Owain Ddantgwyn, kings of Rhos, 23 December 2026 (src/people2am5a.py)
+import people2am5b as _AM5B
+ALL = ALL + _AM5B.PEOPLE  # Arthwys ap Mar, king of the Old North, 23 December 2026 (src/people2am5b.py)
 import people2z as _Z
 ALL = ALL + _Z.PEOPLE  # Thomas Stephens, Ieuan Gwyllt, Talhaiarn, Allen Raine, Abraham Matthews, David Jones, Dictionary research of 7 December 2026 (src/people2z.py)
 import people2t as _T

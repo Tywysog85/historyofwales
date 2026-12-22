@@ -184,7 +184,7 @@ LONG["caradog-llancarfan"] = dict(
         "|| Ysgrifennodd | Buchedd Cadog a Buchedd Gildas, yn Lladin",
         "|| Enwyd gan | Sieffre o Fynwy",
         "## Gŵr o Nantcarfan",
-        "Cymerodd Caradog ei enw o’i gartref. Yn ei gwpled Lladin ei hun mae’n ei alw ei hun yn Caratoc of Nancarban, hen ffurf yr enw a aeth wedyn yn Llancarfan. Roedd y clas, cymuned Llancarfan, wedi ei sefydlu gan Sant Cadog ei hun, a fu’n enwog yno am ei ddysg ac fel athro saint, ac roedd yn un o dri thŷ mynachaidd mawr esgobaeth Llandaf.[[cite:pm-caradog-dwb,ps-cadog,g45-lbs-cadog]]",
+        "Cymerodd Caradog ei enw o’i gartref. Yn ei gwpled Lladin ei hun mae’n ei alw ei hun yn Caratoc o Nancarban, hen ffurf yr enw a aeth wedyn yn Llancarfan. Roedd y clas, cymuned Llancarfan, wedi ei sefydlu gan Sant Cadog ei hun, a fu’n enwog yno am ei ddysg ac fel athro saint, ac roedd yn un o dri thŷ mynachaidd mawr esgobaeth Llandaf.[[cite:pm-caradog-dwb,ps-cadog,g45-lbs-cadog]]",
         "## Buchedd Cadog",
         "Ysgrifennodd Caradog Fuchedd Sant Cadog, sylfaenydd a nawddsant ei fynachlog ei hun, ac mae’n gorffen gyda’r un cwpled Lladin ag y mae’n ei enwi ei hun ynddo ar ddiwedd Buchedd Gildas. Roedd yn waith naturiol i ŵr o Lancarfan, yn anrhydeddu’r sant a sefydlodd ei gymuned ac yn cadw’n fyw y cof am Gadog ac am ei eglwys yn y Fro.[[cite:pm-caradog-dwb]]",
         "## Buchedd Gildas",

@@ -1,0 +1,8 @@
+"""In Brief for the cantref of Daugleddau (the Cantrefi of Wales section, 22 Dec 2026), from the page's own text."""
+
+BRIEF = {
+    "place-cantref-daugleddau.html": dict(
+        en='Daugleddau was a small cantref of Dyfed in the heart of Pembrokeshire, between the Eastern and Western Cleddau, whose name Gerald of Wales explained in 1188 as “two swords”; its two commotes were Castell Gwis (Wiston) and Llanhuadain (Llawhaden), and the two rivers meet below it to form Milford Haven, Aberdaugleddau. Llawhaden was a church and manor of the bishops of St Davids, Wizo the Fleming built Castell Gwis about the time of the Flemish settlement of about 1108, and Welsh princes took Wiston in 1147, 1193 and 1220; his son Walter founded the commandery of the Knights of St John at Slebech, and Picton Castle has passed down one unbroken line since about 1300. Under Henry VIII the cantref became the hundred of Dungleddy.',
+        cy='Cantref bychan yn Nyfed oedd Daugleddau, yng nghanol Sir Benfro rhwng Cleddau Ddu a Chleddau Wen, ac eglurodd Gerallt Gymro ei enw yn 1188 fel “dau gleddyf”; ei ddau gwmwd oedd Castell Gwis (Cas-wis) a Llanhuadain, ac mae’r ddwy afon yn cwrdd islaw iddo i ffurfio Aberdaugleddau. Roedd Llanhuadain yn eglwys ac yn faenor i esgobion Tyddewi, cododd Wizo’r Ffleming Gastell Gwis tua chyfnod y gwladychu Fflemaidd tua 1108, a chipiodd tywysogion Cymru Gas-wis yn 1147, 1193 ac 1220; sefydlodd ei fab Walter gomandri Marchogion Sant Ioan yn Slebets, ac mae Castell Pictwn wedi mynd i lawr un llinach ddi-dor ers tua 1300. Dan Harri VIII daeth y cantref yn hwndrwd Daugleddau.',
+        about=dict(jobTitle=None, events=[], alternateName=None, homeLocation=None)),
+}

@@ -28,26 +28,27 @@ COUNTIES = [("powys", "Powys", "Powys"), ("anglesey", "Anglesey", "Ynys Môn"), 
 
 # (long read id, county key): the order within a county is the order of the cards
 STORIES = [
-    ("epynt", "powys"), ("epynt-inns", "powys"), ("epynt-last-week", "powys"), ("ynys-hir", "powys"), ("radnorshire-cymraeg", "powys"), ("bleddyn-ap-maenarch", "powys"), ("llywel-stone", "powys"), ("ty-illtud", "powys"), ("penrhys", "rhondda"), ("ystafell-fach-stone", "powys"), ("llangurig", "powys"), ("llyfr-silin", "powys"), ("hiring-fairs", "powys"), ("brecknock-agricultural-society", "powys"), ("builth-longhouses", "powys"), ("llanwrtyd-wells", "powys"), ("llanafan-fawr", "powys"), ("abergwesyn", "powys"), ("erwood", "powys"), ("brecon-forest-tramroad", "powys"), ("red-kites", "powys"), ("mid-wales-railway", "powys"), ("maesyronnen", "powys"), ("radnor-forest-churches", "powys"), ("nansi-richards", "powys"), ("valleys-to-the-wells", "powys"), ("llanwddyn", "powys"), ("drowned-valleys", "powys"), ("drovers-roads", "powys"),
+    ("epynt", "powys"), ("tomen-castle-radnor-forest", "powys"), ("epynt-inns", "powys"), ("epynt-last-week", "powys"), ("ynys-hir", "powys"), ("radnorshire-cymraeg", "powys"), ("bleddyn-ap-maenarch", "powys"), ("llywel-stone", "powys"), ("ty-illtud", "powys"), ("penrhys", "rhondda"), ("ystafell-fach-stone", "powys"), ("llangurig", "powys"), ("llyfr-silin", "powys"), ("hiring-fairs", "powys"), ("brecknock-agricultural-society", "powys"), ("builth-longhouses", "powys"), ("llanwrtyd-wells", "powys"), ("llanafan-fawr", "powys"), ("abergwesyn", "powys"), ("erwood", "powys"), ("brecon-forest-tramroad", "powys"), ("red-kites", "powys"), ("mid-wales-railway", "powys"), ("maesyronnen", "powys"), ("radnor-forest-churches", "powys"), ("nansi-richards", "powys"), ("valleys-to-the-wells", "powys"), ("llanwddyn", "powys"), ("drowned-valleys", "powys"), ("drovers-roads", "powys"),
     ("timber-houses-powys", "powys"), ("wool-and-the-looms", "powys"),
     ("silver-and-lead", "ceredigion"), ("soar-y-mynydd", "ceredigion"), ("hafod-uchtryd", "ceredigion"),
-    ("black-ox-bank", "carmarthenshire"), ("rebecca-riots", "carmarthenshire"),
-    ("crymych-fort", "pembrokeshire"), ("clegyr-boia", "pembrokeshire"), ("chariot-burial", "pembrokeshire"), ("star-map-of-west-wales", "pembrokeshire"), ("vaulted-halls-pembrokeshire", "pembrokeshire"),
+    ("black-ox-bank", "carmarthenshire"), ("menvendanus-stone", "carmarthenshire"), ("rebecca-riots", "carmarthenshire"),
+    ("crymych-fort", "pembrokeshire"), ("pembrokeshire-cliff-castles", "pembrokeshire"), ("plague-at-haverfordwest", "pembrokeshire"), ("clegyr-boia", "pembrokeshire"), ("chariot-burial", "pembrokeshire"), ("star-map-of-west-wales", "pembrokeshire"), ("vaulted-halls-pembrokeshire", "pembrokeshire"),
     ("ann-francis", "neath-port-talbot"), ("lords-of-afan", "neath-port-talbot"),
     ("newport-ship", "newport"), ("langstone-hoard", "newport"),
     ("caerau-hillfort", "cardiff"),
     ("copperopolis", "swansea"),
     ("trellech-lost-town", "monmouthshire"),
     ("kenfig-under-the-sand", "bridgend"),
-    ("llanwonno", "rhondda"), ("minera-lead-mountain", "wrexham"),
+    ("llanwonno", "rhondda"), ("minera-lead-mountain", "wrexham"), ("rhosnesni-hoard", "wrexham"),
     ("ffynnon-fair-cefn", "denbighshire"),
+    ("first-welsh-town-charters", "flintshire"),
     ("cosmeston-lost-village", "vale"),
     ("pontypool-folly", "torfaen"),
     ("dolgarrog-1925", "conwy"),
     ("nantyglo-round-towers", "blaenau-gwent"),
     ("aberfan", "merthyr"), ("merthyr-rising", "merthyr"),
-    ("tryweryn", "gwynedd"), ("vaughans-of-corsygedol", "gwynedd"), ("gesail-gyfarch-stone", "gwynedd"), ("nant-gwrtheyrn-village", "gwynedd"), ("penrhyn-dispute", "gwynedd"), ("snowdonia-house", "gwynedd"),
-    ("copper-kingdom", "anglesey"),
+    ("tryweryn", "gwynedd"), ("hengwrt-library", "gwynedd"), ("civil-war-north-wales", "gwynedd"), ("vaughans-of-corsygedol", "gwynedd"), ("gesail-gyfarch-stone", "gwynedd"), ("nant-gwrtheyrn-village", "gwynedd"), ("penrhyn-dispute", "gwynedd"), ("snowdonia-house", "gwynedd"),
+    ("copper-kingdom", "anglesey"), ("cae-mickney-and-presaddfed-urns", "anglesey"),
 ]
 
 STORY_EN = [

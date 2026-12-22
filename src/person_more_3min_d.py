@@ -391,11 +391,9 @@ CITES["p3d-yp-boston"] = dict(short=("The Yorkshire Post", "The Yorkshire Post")
           "Ym mis Rhagfyr 2020 dewiswyd Billy Boston, gyda Gus Risman ac arwr Cymreig Hull, Clive Sullivan, ar gyfer cerflun yng nghanol Bae Caerdydd i gynrychioli’r chwaraewyr a aeth i’r gogledd i ddisgleirio yn y gêm dri ar ddeg; ei enw yw Torwyr Côd Bae Caerdydd."),
     url="https://www.yorkshirepost.co.uk/sport/rugby-league/sir-billy-boston-obituary-the-rugby-league-legend-who-became-the-sports-first-knight-8947229", lang="en")
 ADD["clive-sullivan"] = dict(en=[
-    "## Three World Cups and a statue",
+    "## Three World Cups",
     "Sully played seventeen times for Great Britain and in three World Cups, in 1968 and 1972 for Great Britain and in 1975 for Wales, and he later played for Oldham and Doncaster. In 1973 he was the subject of This Is Your Life.[[cite:pm-csul-dwb]]",
-    "Cardiff honours him still. In December 2020 he was chosen, with Billy Boston of Butetown and Gus Risman, for a statue in the heart of Cardiff Bay, the Codebreakers, honouring the Welsh players who went north to star in rugby league.[[cite:p3d-yp-boston]]",
 ], cy=[
-    "## Tri Chwpan y Byd a cherflun",
+    "## Tri Chwpan y Byd",
     "Chwaraeodd Sully ddwy ar bymtheg o weithiau i Brydain Fawr ac mewn tri Chwpan y Byd, yn 1968 a 1972 i Brydain Fawr ac yn 1975 i Gymru, ac yn ddiweddarach chwaraeodd i Oldham a Doncaster. Yn 1973 roedd yn destun This Is Your Life.[[cite:pm-csul-dwb]]",
-    "Nid yw Caerdydd wedi’i anghofio. Ym mis Rhagfyr 2020 fe’i dewiswyd, gyda Billy Boston o Butetown a Gus Risman, ar gyfer cerflun yng nghanol Bae Caerdydd, y Torwyr Côd, i anrhydeddu’r chwaraewyr o Gymru a aeth i’r gogledd i ddisgleirio yn y gêm rygbi tri ar ddeg.[[cite:p3d-yp-boston]]",
 ])
