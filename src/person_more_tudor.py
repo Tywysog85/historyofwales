@@ -53,13 +53,6 @@ ADD["edmwnd-prys"] = dict(en=[
 CITES["pxt-myd-nr"] = wp("New River (England)", "New_River_(England)",
     "The New River was opened on 29 September 1613; its water comes from the Chadwell and Amwell springs near Ware; it falls only about 5 inches per mile; in 1612 King James I took a half share in the venture; today it carries about 220 million litres of water a day, around 8 per cent of London’s use; the New River Path follows it for 28 miles.",
     "Agorwyd yr Afon Newydd ar 29 Medi 1613; daw ei dŵr o ffynhonnau Chadwell ac Amwell ger Ware; mae’n disgyn tua 5 modfedd y filltir yn unig; yn 1612 cymerodd y Brenin Iago I hanner y cyfranddaliadau yn y fenter; heddiw mae’n cario tua 220 miliwn litr o ddŵr y dydd, tua 8 y cant o’r hyn a ddefnyddia Llundain; mae Llwybr yr Afon Newydd yn ei dilyn am 28 milltir.")
-ADD["hugh-myddelton"] = dict(en=[
-    "## The New River today",
-    "The New River still flows. It was first planned about 1600 by Captain Edmund Colthurst, who could not pay for it, and Hugh built it between 1609 and 1613. It carries fresh water by gravity from the Chadwell and Amwell springs near Ware, on a route surveyed to follow the contours with a shallow, steady fall, over some 38 to 42 miles to New River Head in Clerkenwell. The New River Company, one of the first joint-stock utility companies, was founded in 1619, and the river is still an important part of London’s water supply, with stretches open to walkers and cyclists.[[cite:g27-tla-newriver]]",
-], cy=[
-    "## Yr Afon Newydd heddiw",
-    "Mae’r Afon Newydd yn dal i lifo. Fe’i cynlluniwyd gyntaf tua 1600 gan y Capten Edmund Colthurst, na allai dalu amdani, ac adeiladodd Hugh hi rhwng 1609 a 1613. Mae’n cario dŵr croyw drwy ddisgyrchiant o ffynhonnau Chadwell ac Amwell ger Ware, ar hyd llwybr a fesurwyd i ddilyn y cyfuchliniau gyda chwymp bas, cyson, dros ryw 38 i 42 milltir i New River Head yn Clerkenwell. Sefydlwyd y New River Company, un o’r cwmnïau cyfleustod cyd-stoc cyntaf, yn 1619, ac mae’r afon yn dal yn rhan bwysig o gyflenwad dŵr Llundain, a rhannau ohoni ar agor i gerddwyr a beicwyr.[[cite:g27-tla-newriver]]",
-])
 
 # ---------------------------------------------------------------- John Penry
 CITES["pxt-pen-ep"] = wp("Mynydd Epynt", "Mynydd_Epynt",

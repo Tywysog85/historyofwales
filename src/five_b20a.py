@@ -1130,9 +1130,9 @@ ADD["battle:driefontein1900"] = dict(
 ADD["person:gwyneth-lewis"] = dict(
     en=[
         "## A Post for the Nation",
-        "Her appointment in 2005 was the beginning of something new for Wales. The post of National Poet of Wales was created "
-        "in May 2005, after a long campaign by Academi, the body that chooses the poets, and Gwyneth Lewis was the first to "
-        "hold it, from 2005 to 2006.[[cite:fin1-grd-gwynthomas]][[cite:g66-bbccy-glewis-coron]]",
+        "The post of National Poet of Wales was created "
+        "in May 2005, after a long campaign by Academi, the body that chooses the poets, and Gwyneth Lewis held it "
+        "from 2005 to 2006.[[cite:fin1-grd-gwynthomas]][[cite:g66-bbccy-glewis-coron]]",
         "Gwyn Thomas followed her a year later, then Gillian Clarke from 2008, and Ifor ap Glyn became the fourth.[[cite:g57-bbc-apglyn]] "
         "Gwyn Thomas, brought up in the quarrying town of Blaenau Ffestiniog, gave much of his life to spreading the old "
         "literature of Wales, with modern Cymraeg versions of the Mabinogi and of Culhwch and Olwen for "
@@ -1144,9 +1144,9 @@ ADD["person:gwyneth-lewis"] = dict(
         "Gwyneth Lewis belonged to a generation of poets who insisted that a writer could work with equal confidence in both "
         "languages of Wales.[[cite:g66-crew-glewis]] Her books in each language have won Wales Book of the Year, and she has "
         "also won the Aldeburgh prize and a Cholmondeley Award.[[cite:g66-glewis-own]]",
-        "Her road to poetry was a wide one. After winning the Urdd’s Literature Medal at Barry in 1977 and at Llanelwedd in "
-        "1978, she spent three years in the United States as a Harkness Fellow.[[cite:g66-bbccy-glewis-coron]] As a "
-        "freelance journalist she worked in New York and in the Philippines, and her second English collection, Zero "
+        "Her two Urdd Literature Medals were won at the Urdd Eisteddfod at Barry in 1977 and at Llanelwedd in "
+        "1978.[[cite:g66-bbccy-glewis-coron]] Besides New York, her work as a "
+        "freelance journalist took her to the Philippines, and her second English collection, Zero "
         "Gravity, followed Parables and Faxes in 1998.[[cite:g66-crew-glewis]] In 2002 she left the BBC to give her time to "
         "writing.[[cite:g66-bbccy-glewis-coron]]",
         "## Words for the Stones",
@@ -1167,8 +1167,8 @@ ADD["person:gwyneth-lewis"] = dict(
     ],
     cy=[
         "## Swydd i’r genedl",
-        "Roedd ei phenodi yn 2005 yn ddechrau rhywbeth newydd i Gymru. Crëwyd swydd Bardd Cenedlaethol Cymru ym Mai 2005, ar "
-        "ôl ymgyrch hir gan yr Academi, y corff sy’n dewis y beirdd, a Gwyneth Lewis oedd y gyntaf i’w dal, o 2005 hyd "
+        "Crëwyd swydd Bardd Cenedlaethol Cymru ym Mai 2005, ar "
+        "ôl ymgyrch hir gan yr Academi, y corff sy’n dewis y beirdd, a bu Gwyneth Lewis yn ei dal o 2005 hyd "
         "2006.[[cite:fin1-grd-gwynthomas]][[cite:g66-bbccy-glewis-coron]]",
         "Dilynodd Gwyn Thomas hi flwyddyn yn ddiweddarach, yna Gillian Clarke o 2008, a daeth Ifor ap Glyn yn bedwerydd.[[cite:g57-bbc-apglyn]] "
         "Rhoddodd Gwyn Thomas, a fagwyd yn nhref chwarelyddol Blaenau Ffestiniog, ran fawr o’i oes i ledaenu hen lenyddiaeth "
@@ -1180,9 +1180,9 @@ ADD["person:gwyneth-lewis"] = dict(
         "Perthynai Gwyneth Lewis i genhedlaeth o feirdd a fynnai y gallai awdur weithio’n llawn mor hyderus yn nwy iaith "
         "Cymru.[[cite:g66-crew-glewis]] Mae ei llyfrau yn y naill iaith a’r llall wedi ennill Llyfr y Flwyddyn, ac enillodd "
         "hefyd wobr Aldeburgh a Gwobr Cholmondeley.[[cite:g66-glewis-own]]",
-        "Roedd ei ffordd i farddoniaeth yn un lydan. Ar ôl ennill Medal Lenyddiaeth yr Urdd yn y Barri yn 1977 ac yn "
-        "Llanelwedd yn 1978, treuliodd dair blynedd yn yr Unol Daleithiau yn Gymrawd Harkness.[[cite:g66-bbccy-glewis-coron]] "
-        "Fel newyddiadurwraig ar ei liwt ei hun bu’n gweithio yn Efrog Newydd ac yn Ynysoedd y Philipinau, a daeth ei hail "
+        "Enillodd ei dwy Fedal Lenyddiaeth yn Eisteddfod yr Urdd yn y Barri yn 1977 ac yn "
+        "Llanelwedd yn 1978.[[cite:g66-bbccy-glewis-coron]] "
+        "Heblaw Efrog Newydd, aeth ei gwaith fel newyddiadurwraig ar ei liwt ei hun â hi i Ynysoedd y Philipinau, a daeth ei hail "
         "gasgliad Saesneg, Zero Gravity, ar ôl Parables and Faxes yn 1998.[[cite:g66-crew-glewis]] Yn 2002 gadawodd y BBC i "
         "roi ei hamser i ysgrifennu.[[cite:g66-bbccy-glewis-coron]]",
         "## Geiriau i’r meini",

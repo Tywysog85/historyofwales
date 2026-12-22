@@ -2,3 +2,5 @@
 # Only for a deliberate change: a page moved or merged into another, a wrong reference or picture taken out by the fact-check.
 # One page a line, then why:   en/people/some-page   merged into en/people/other-page
 # The build takes the page's new counts into src/page_keep.tsv and removes its line by itself (commit both files).
+en/people/hywel-ab-owain   read-through: cut repeated Lloyd verdict line (fact-check d9-02)
+cy/pobl/hywel-ab-owain   read-through: cut repeated Lloyd verdict line (fact-check d9-02)
