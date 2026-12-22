@@ -44,7 +44,7 @@ CITES = {
                         "Huail fab Caw ym Muchedd Gildas, Culhwch ac Olwen a chronicl Elis Gruffydd."),
     "wt-mj-huail": _mj("Mary Jones, Huail", "Mary Jones, Huail", "The Quarrel of Arthur and Huail", "huail",
                        "from the chronicle of Elis Gruffydd, after Rachel Bromwich", "o gronicl Elis Gruffydd, ar ôl Rachel Bromwich",
-                       "The tale of Huail and Arthur and the stone at Ruthin.", "Chwedl Huail ac Arthur a’r garreg yn Rhuthun."),
+                       "The account of Huail and Arthur and the stone at Ruthin.", "Chwedl Huail ac Arthur a’r garreg yn Rhuthun."),
     "wt-mj-maelgwn": _mj("Mary Jones, choosing a king", "Mary Jones, dewis brenin", "How Maelgwn Became King", "maelgwn2",
                          "after Aneurin Owen, Ancient Laws and Institutes of Wales, 1841", "ar ôl Aneurin Owen, Ancient Laws and Institutes of Wales, 1841",
                          "The text in Welsh and English, from the law books.", "Y chwedl yn Gymraeg ac yn Saesneg, o’r llyfrau cyfraith."),
@@ -82,7 +82,7 @@ CITES = {
                            "Amaethon fab Dôn, a Chad Goddau."),
     "wt-myv-amaethon": src("Myvyrian Archaiology, 1801", "Myvyrian Archaiology, 1801", "The Myvyrian Archaiology of Wales",
                            "Owen Jones, Iolo Morganwg and William Owen Pughe (eds), volume I, 1801", "Owen Jones, Iolo Morganwg a William Owen Pughe (gol.), cyfrol I, 1801",
-                           "The tale of Amaethon and the englynion of the Battle of the Trees, printed from an old copy.",
+                           "The account of Amaethon and the englynion of the Battle of the Trees, printed from an old copy.",
                            "Chwedl Amaethon ac englynion Cad Goddau, wedi’u hargraffu o hen gopi."),
 }
 
@@ -324,7 +324,7 @@ PAGES["arfon"] = dict(pEn=[
     "Lladdwyd Elidir Mwynfawr, gŵr o’r Gogledd, yn Aber Mewydus yn Arfon. I’w ddial daeth gwŷr y Gogledd tua’r de: Clydno Eidyn, Nudd Hael fab Senyllt, Mordaf Hael fab Serwan a Rhydderch Hael fab Tudwal Tudglyd, a llosgi Arfon. Yna casglodd Rhun fab Maelgwn wŷr Gwynedd a gorymdeithio tua’r gogledd, hyd at lannau’r Gweryd.[[cite:wt-mj-arfon]]",
     "Yno buont yn dadlau’n hir pwy a âi gyntaf dros yr afon. Anfonodd Rhun negesydd i Wynedd i gael barn, a’r farn oedd mai gwŷr Arfon a fyddai ar y blaen. Mae pennill byr yn y chwedl yn eu canmol: Rhun ym mlaen y byddinoedd, gwŷr Arfon â’u gwaywffyn rhudd.[[cite:wt-mj-arfon]]",
     "## Pedwar braint ar ddeg",
-    "Arhosodd y fyddin yn hir yn y Gogledd. Am eu gwasanaeth rhoddodd Rhun bedwar braint ar ddeg i wŷr Arfon, a’r cyntaf ohonynt yw mai gwŷr Arfon sydd ar flaen llu Gwynedd mewn brwydr. Mae’r chwedl yn un o’r storïau hynaf am yr Hen Ogledd a gadwyd yng Nghymru.[[cite:wt-mj-arfon]]",
+    "Arhosodd y fyddin yn hir yn y Gogledd. Am eu gwasanaeth rhoddodd Rhun bedair braint ar ddeg i wŷr Arfon, a’r gyntaf ohonynt yw mai gwŷr Arfon sydd ar flaen llu Gwynedd mewn brwydr. Mae’r chwedl yn un o’r storïau hynaf am yr Hen Ogledd a gadwyd yng Nghymru.[[cite:wt-mj-arfon]]",
 ], people=["rhun-ap-maelgwn", "elidir-mwynfawr", "clydno-eidyn", "nudd-hael", "rhydderch-hael"], links=[("person-rhun-ap-maelgwn.html", "Rhun son of Maelgwn", "Rhun fab Maelgwn"), ("story-hen-ogledd.html", "The Old North", "Yr Hen Ogledd"), ("laws.html", "The laws of Hywel Dda", "Cyfreithiau Hywel Dda")])
 
 PAGES["dunod"] = dict(pEn=[
@@ -335,7 +335,7 @@ PAGES["dunod"] = dict(pEn=[
     "## The answer",
     "In 1639 Henry Spelman printed, in his great collection of the councils of the British Church, a short answer in Welsh said to be Dunod’s, with an English version. In it the abbot says that the Britons are all obedient to the Church of God, to the pope of Rome and to every Christian, to love each in his degree with perfect charity and to help each by word and deed. Other obedience than this, he says, they do not owe to the man called pope or father of fathers. They are under the rule of the bishop of Caerleon upon Usk, who oversees them under God.[[cite:wt-mj-dunod]]",
     "## Where it came from",
-    "The Welsh of Spelman’s copy is the Welsh of a far later age than Dunod’s, and how he came by it is not known. But the answer says plainly what Bede shows: that the Church of the Britons was old, learned and its own, with its own bishops and its own customs, long before Augustine came. It was much quoted by Welsh churchmen after the Reformation.[[cite:wt-mj-dunod]]",
+    "The Cymraeg of Spelman’s copy belongs to a far later age than Dunod’s, and how he came by it is not known. But the answer says plainly what Bede shows: that the Church of the Britons was old, learned and its own, with its own bishops and its own customs, long before Augustine came. It was much quoted by Welsh churchmen after the Reformation.[[cite:wt-mj-dunod]]",
 ], pCy=[
     "|| Y cyfarfod | tua 602, wrth Dderwen Awstin, ar ffin yr Hwicce",
     "|| Y Gymraeg | argraffwyd gan Henry Spelman yn ei Concilia, 1639",
@@ -469,5 +469,5 @@ REFS = {
                                  "Welsh stories and lore, with the oldest animals.", "Chwedlau a llên gwerin Cymru, gyda’r anifeiliaid hynaf."), TRIADS, _MJ]),
     "text-burial": dict(items=[_GERALD, _ARTHUR_W]),
     "text-amaethon": dict(items=[(P, "Owen Jones, Iolo Morganwg and William Owen Pughe (eds)", "The Myvyrian Archaiology of Wales", "volume I, London, 1801",
-                                  "The great printing of the old Welsh poems, with the tale of Amaethon.", "Argraffiad mawr yr hen gerddi Cymraeg, gyda chwedl Amaethon."), TRIADS, _MJ]),
+                                  "The great printing of the old Welsh poems, with the account of Amaethon.", "Argraffiad mawr yr hen gerddi Cymraeg, gyda chwedl Amaethon."), TRIADS, _MJ]),
 }

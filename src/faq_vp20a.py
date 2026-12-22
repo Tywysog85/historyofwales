@@ -73,7 +73,7 @@ FAQ = {
         ("How old is Llysfaen church?",
          "A Welsh verse remembers it as built of white stone in AD 777, and it is named in the Norwich Taxation of 1254. Its oldest standing part is the north aisle, probably of the thirteenth century; it was restored to the design of G. E. Street and re-opened in October 1870, and it is listed Grade II*.",
          "Pa mor hen yw eglwys Llysfaen?",
-         "Mae pennill Cymraeg yn ei chofio fel un a godwyd o garreg wen yn OC 777, ac fe’i henwir yn Nhrethiad Norwich yn 1254. Ei rhan hynaf sy’n sefyll yw’r eil ogleddol, o’r drydedd ganrif ar ddeg yn ôl pob tebyg; fe’i hadferwyd i gynllun G. E. Street ac ailagorodd ym mis Hydref 1870, ac mae wedi’i rhestru’n Radd II*."),
+         "Mae pennill Cymraeg yn ei chofio fel un a godwyd o garreg wen yn 777 OC, ac fe’i henwir yn Nhrethiad Norwich yn 1254. Ei rhan hynaf sy’n sefyll yw’r eil ogleddol, o’r drydedd ganrif ar ddeg yn ôl pob tebyg; fe’i hadferwyd i gynllun G. E. Street ac ailagorodd ym mis Hydref 1870, ac mae wedi’i rhestru’n Radd II*."),
     ],
     "person-madog-ap-maredudd.html": [
         ("Who was Madog ap Maredudd?",

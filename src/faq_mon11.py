@@ -4,9 +4,9 @@ Conwy and Llugwy, from the page's own text (src/place_long_monuments_11.py)."""
 FAQ = {
     "place-monuments-of-the-upper-conwy.html": [
         ("Which monuments does this page cover?",
-         "Three scheduled monuments: Maen-Pebyll Burial Chamber (DE004) near Nebo in Bro Garmon, the Cefn-y-Gadfa Stone Rows and Cists (DE094) near Pentrefoelas, and the Afon Bedol Cairn and Standing Stone (CN361) near Capel Curig.",
+         "Three scheduled monuments: Maen-Pebyll Burial Chamber (DE004) near Nebo in Bro Garmon, the Cefn-y-Gadfa Stone Rows and Cists (DE094) near Pentrefoelas, and the Afon Bedol Cairn and Standing Stone (CN360) near Capel Curig.",
          "Pa henebion y mae’r dudalen hon yn eu cynnwys?",
-         "Tair heneb gofrestredig: Siambr Gladdu Maen Pebyll (DE004) ger Nebo ym Mro Garmon, Rhesi Cerrig a Chistiau Cefn y Gadfa (DE094) ger Pentrefoelas, a Charnedd a Maen Hir Afon Bedol (CN361) ger Capel Curig."),
+         "Tair heneb gofrestredig: Siambr Gladdu Maen Pebyll (DE004) ger Nebo ym Mro Garmon, Rhesi Cerrig a Chistiau Cefn y Gadfa (DE094) ger Pentrefoelas, a Charnedd a Maen Hir Afon Bedol (CN360) ger Capel Curig."),
         ("What happened to the great stone at Maen Pebyll?",
          "The Rev. John Evans recorded ‘a fragment of an immense maenhir or upright stone’ there. A piece was blasted off when the stones around it were taken for walls, Miss F. E. Wynne of the Voelas family drew it in September 1850, and shortly afterwards it was blasted and thrown down. The four stones at the east end of the mound are its broken pieces.",
          "Beth a ddigwyddodd i’r maen mawr ym Maen Pebyll?",
@@ -22,7 +22,7 @@ FAQ = {
         ("What is at Afon Bedol?",
          "A round stone cairn of the Bronze Age, about 9 metres across and up to 0.6 metres high, on the lower slopes of Cwm Tal-y-braich near Capel Curig, with a standing stone 0.9 metres high about 5 metres to the south. Cadw reads the stone as possibly the last upright of a stone circle once round the cairn.",
          "Beth sydd wrth Afon Bedol?",
-         "Carnedd gerrig gron o Oes yr Efydd, tua 9 metr ar draws a hyd at 0.6 metr o uchder, ar lethrau isaf Cwm Tal-y-braich ger Capel Curig, â maen hir 0.9 metr o uchder tua 5 metr i’r de. Mae Cadw yn darllen y maen fel olaf maen unionsyth cylch cerrig a fu unwaith o gwmpas y garnedd, efallai."),
+         "Carnedd gerrig gron o Oes yr Efydd, tua 9 metr ar draws a hyd at 0.6 metr o uchder, ar lethrau isaf Cwm Tal-y-braich ger Capel Curig, â maen hir 0.9 metr o uchder tua 5 metr i’r de. Yn ôl Cadw, mae’n bosibl mai hwn yw’r maen olaf sy’n dal i sefyll o gylch cerrig a fu unwaith o gwmpas y garnedd."),
         ("How is Maen Pebyll linked to Capel Garmon?",
          "Capel Garmon lies a little over two miles south-west of Maen Pebyll. Ellis Davies called Maen Pebyll ‘another barrow of a similar type’, and Cadw sees in its inturned eastern bank a shallow forecourt ‘as found at Capel Garmon’.",
          "Sut mae Maen Pebyll yn gysylltiedig â Chapel Garmon?",

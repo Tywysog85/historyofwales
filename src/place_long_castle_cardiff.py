@@ -458,7 +458,7 @@ _s("cf-cr-llantrisant", "Cardiff Records", "Cofnodion Caerdydd",
 
 # ---------- Cardiff Castle's own history pages ----------
 _cc("cf-cc-timeline", "history/timeline/", "Timeline",
-    ("The first of four Roman forts was set up in the 50s AD beside the Taff, controlling a low river crossing with easy "
+    ("The first of four Roman forts was set up in the AD 50s beside the Taff, controlling a low river crossing with easy "
      "access to the sea, and about AD 270 the final fort was built in stone; in the 400s the fort was largely abandoned, "
      "but the settlement outside it lived on and probably took its name from Caer-Taff; 1093, Robert Fitzhamon built his "
      "motte and bailey inside the old fort; 1122, Robert FitzRoy, the Consul, rebuilt the keep in stone with its twelve "
@@ -599,7 +599,7 @@ _cc("cf-cc-butes", "history/butes/", "The Butes, 1776–1947",
      "i bron i 2,000 o bobl; yn 1947 rhoddwyd y castell i bobl Caerdydd gan 5ed Ardalydd Bute."))
 _cc("cf-cc-history", "explore/history/", "History of Cardiff Castle: a 2,000-year-old story on one site",
     ("For nearly 2,000 years the same site has been adapted, rebuilt and reimagined; the Romans first built a fort here at "
-     "the end of the 50s AD, and a series of four forts of different sizes stood on the site; after the Norman Conquest a "
+     "the end of the AD 50s, and a series of four forts of different sizes stood on the site; after the Norman Conquest a "
      "wooden motte and bailey was set up within the old Roman fort; in the war of 1939–45 the 4th Marquess of Bute "
      "volunteered the castle for what will likely be its last defensive role, with air-raid shelters in tunnels inside the "
      "walls where almost 2,000 residents and local workers could shelter; on the passing of the 4th Marquess in 1947 the "
@@ -688,7 +688,7 @@ _cc("cf-cc-rooms", "explore/interiors/", "Inside Cardiff Castle: the rooms",
 LONG["cardiff-castle"] = dict(
     en=[
         "Cardiff Castle, Castell Caerdydd in Welsh, stands in the heart of the capital of Wales, where two thousand years of history are piled one on top of another inside a single square of walls. Roman soldiers built the first fort here beside the Taf. The Normans raised a great mound inside its ruins to hold down the land of Morgannwg. Welsh lords of the hills took it by daring and by storm, and a Victorian marquess turned it into a palace of dreams before his family gave it to the people of Cardiff.[[cite:cf-cc-history,g08-coflein-cdfcastle]]",
-        "|| Roman forts | From the 50s AD; the last, of stone, in the late third century[[cite:cf-cc-timeline,g08-coflein-cdfroman]]",
+        "|| Roman forts | From the AD 50s; the last, of stone, in the late third century[[cite:cf-cc-timeline,g08-coflein-cdfroman]]",
         "|| Norman castle | Begun about 1081; shell keep of twelve sides, early 1100s[[cite:g08-coflein-cdfcastle,cf-clark-fabric]]",
         "|| Taken by the Welsh | Ifor Bach, 1158; Owain Glyndŵr, 1404[[cite:cf-margam,cf-wylie-1404]]",
         "|| Rebuilt | William Burges for the 3rd Marquess of Bute, from 1868[[cite:g08-coflein-cdfcastle,cf-cc-butes]]",
@@ -697,7 +697,7 @@ LONG["cardiff-castle"] = dict(
         "The castle stands on the flat gravel plain between the Taf and the Rhymni, about two hundred yards from the Taf at its lowest ordinary ford. G. T. Clark, the great Victorian student of castles, saw that a river in front, a river behind and the sea close on the south made it a place any skilled commander would choose.[[cite:cf-clark-fabric]] The Ely runs a mile and a half to the west, so the site watched over the mouths of three rivers at once.[[cite:cf-ward-site]]",
         "The name keeps the memory of the oldest walls. Caer Dyf, the fort on the Taf, is the older form: from it came the English Cardiff, and from it, in time, the Welsh Caerdydd.[[cite:cf-lloyd-439]] Gerald of Wales, riding through in 1188, called it ‘the noble castle of Caerdyf, situated on the banks of the river Taf’.[[cite:cf-gerald-ivor]]",
         "## The Roman forts",
-        "The Romans first built a fort here at the end of the 50s AD, in the years of the long war against the Silures, and four forts of different sizes stood on the spot in turn.[[cite:cf-cc-history,g08-coflein-cdfroman]] The last was a great stone fort with walls ten feet thick and many-sided bastions, built late in the third century to guard the coast against raiders from the sea, and held until the end of Roman rule.[[cite:cf-cc-timeline,cf-ward-plan]]",
+        "The Romans first built a fort here at the end of the AD 50s, in the years of the long war against the Silures, and four forts of different sizes stood on the spot in turn.[[cite:cf-cc-history,g08-coflein-cdfroman]] The last was a great stone fort with walls ten feet thick and many-sided bastions, built late in the third century to guard the coast against raiders from the sea, and held until the end of Roman rule.[[cite:cf-cc-timeline,cf-ward-plan]]",
         "For centuries those Roman walls lay hidden under the Norman banks. They were found again in 1889, when Lord Bute had part of the east bank cut away, and today the line of the castle walls is the line of the Roman fort.[[cite:cf-ward-find,g08-coflein-cdfroman]]",
         "-> event-a-fort-at-cardiff.html | The Roman forts at Cardiff",
         "## The Normans come",

@@ -11,7 +11,7 @@ FAQ = {
         ("What did Arthur carry at the battle?",
          "The History of the Britons says he carried the image of Saint Mary on his shoulders, and that through the power of Christ and of Mary the enemy were put to flight and pursued the whole day. The Welsh Annals say he carried the cross of Christ on his shoulders at Badon.",
          "Beth a gariodd Arthur yn y frwydr?",
-         "Dywed yr Historia Brittonum iddo gario delw Sant Mair ar ei ysgwyddau, ac i’r gelyn gael ei yrru ar ffo a’i ymlid drwy’r dydd drwy nerth Crist a Mair. Dywed Annales Cambriae iddo gario croes Crist ar ei ysgwyddau ym Maddon."),
+         "Dywed yr Historia Brittonum iddo gario delw’r Santes Fair ar ei ysgwyddau, ac i’r gelyn gael ei yrru ar ffo a’i ymlid drwy’r dydd drwy nerth Crist a Mair. Dywed Annales Cambriae iddo gario croes Crist ar ei ysgwyddau ym Maddon."),
         ("Why do some writers put the image on his shield?",
          "Thomas Price (1842) and Thomas Stephens (1849) pointed out that in Cymraeg ysgwydd is a shoulder and ysgwyd a shield, so a Welsh record behind the Latin could be read either way. Bartrum records that this has been generally accepted.",
          "Pam y mae rhai awduron yn rhoi’r ddelw ar ei darian?",

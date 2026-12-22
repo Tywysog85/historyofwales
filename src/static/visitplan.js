@@ -32,14 +32,18 @@
   }
   function o3(a, b, c) { return (b[1] * .61 - a[1] * .61) * (c[0] - a[0]) - (b[0] - a[0]) * (c[1] * .61 - a[1] * .61); }
   function cross(p, q, r, s) { return ((o3(p, q, r) > 0) !== (o3(p, q, s) > 0)) && ((o3(r, s, p) > 0) !== (o3(r, s, q) > 0)); }
-  /* round any barrier (src/visitplan.py BARRIERS, _via): [distance, extra minutes for slow mountain roads] */
-  function via(a, b) {
+  /* round every barrier on the way (src/visitplan.py BARRIERS, _via): [distance, extra minutes for slow mountain roads] */
+  function via(a, b, done) {
+    done = done || [];
     for (var i = 0; i < D.B.length; i++) {
-      var br = D.B[i];
-      if (cross(a, b, br[0], br[1])) {
-        var d = Infinity;
-        br[2].forEach(function (x) { d = Math.min(d, km(a, x) + km(x, b)); });
-        return [d * (br[3] || 1), br[4] || 0];
+      var br = D.B[i], key = br[2].join(";");   /* pieces of one strait share their bridges */
+      if (done.indexOf(key) < 0 && cross(a, b, br[0], br[1])) {
+        var best = null, went = done.concat(key);
+        br[2].forEach(function (x) {
+          var p = via(a, x, went), q = via(x, b, went);
+          if (!best || p[0] + q[0] < best[0]) best = [p[0] + q[0], p[1] + q[1]];
+        });
+        return [best[0] * (br[3] || 1), best[1] + (br[4] || 0)];
       }
     }
     return [km(a, b), 0];
