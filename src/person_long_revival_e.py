@@ -64,7 +64,7 @@ _c("rj-io", ("The Io-Triads, 1773", "The Io-Triads, 1773"), "The Io-Triads; or, 
 
 LONG["rowland-jones"] = dict(
     en=[
-        "Rowland Jones was a lawyer from Llŷn who gave his life’s learning to one great question: what was the first language spoken by mankind? His answer, set out in five books printed in London between 1764 and 1773, was that the old speech of the first people lives on in Welsh. In his own day he was counted a great scholar, and his ideas shaped the Welsh dictionary of William Owen Pughe. I think he deserves to be far better known.",
+        "Rowland Jones was a lawyer from Llŷn who gave his life’s learning to one great question: what was the first language spoken by mankind? His answer, set out in five books printed in London between 1764 and 1773, was that the old speech of the first people lives on in Welsh. In his own day he was counted a great scholar, and his ideas shaped the Welsh dictionary of William Owen Pughe. He deserves to be far better known.",
         "|| Christened | Llannor, near Pwllheli, 1722[[cite:rj-dwb]]",
         "|| Home | Bachellyn, in the parish of Llanbedrog, Llŷn[[cite:rj-dwb,rj-dnb]]",
         "|| Work | Lawyer, of the Inner Temple, London, from 1751[[cite:rj-dwb,rj-dnb]]",
@@ -106,7 +106,7 @@ LONG["rowland-jones"] = dict(
         "He wrote in English, for the learned of all Europe, but he wrote as a Welshman who was proud that his country’s language was among the oldest in the world. Every one of his five books can still be read today in the free scans listed at the foot of this page.",
     ],
     cy=[
-        "Cyfreithiwr o Lŷn oedd Rowland Jones a roddodd ddysg ei oes i un cwestiwn mawr: beth oedd yr iaith gyntaf a siaradwyd gan ddynolryw? Ei ateb, a osododd allan mewn pum llyfr a argraffwyd yn Llundain rhwng 1764 a 1773, oedd fod hen iaith y bobl gyntaf yn byw yn y Gymraeg. Yn ei ddydd ei hun fe’i cyfrifid yn ysgolhaig mawr, a lluniodd ei syniadau eiriadur Cymraeg William Owen Pughe. Credaf ei fod yn haeddu bod yn llawer mwy adnabyddus.",
+        "Cyfreithiwr o Lŷn oedd Rowland Jones a roddodd ddysg ei oes i un cwestiwn mawr: beth oedd yr iaith gyntaf a siaradwyd gan ddynolryw? Ei ateb, a osododd allan mewn pum llyfr a argraffwyd yn Llundain rhwng 1764 a 1773, oedd fod hen iaith y bobl gyntaf yn byw yn y Gymraeg. Yn ei ddydd ei hun fe’i cyfrifid yn ysgolhaig mawr, a lluniodd ei syniadau eiriadur Cymraeg William Owen Pughe. Mae’n haeddu bod yn llawer mwy adnabyddus.",
         "|| Bedyddiwyd | Llannor, ger Pwllheli, 1722[[cite:rj-dwb]]",
         "|| Cartref | Bachellyn, ym mhlwyf Llanbedrog, Llŷn[[cite:rj-dwb,rj-dnb]]",
         "|| Gwaith | Cyfreithiwr, o’r Inner Temple, Llundain, o 1751[[cite:rj-dwb,rj-dnb]]",
