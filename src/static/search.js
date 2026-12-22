@@ -85,6 +85,7 @@
      copy from another release is never joined to these titles. A tab left open over 20 minutes checks again when search opens,
      and a failed description download tries twice more. */
   var loading = null, full = null, ver = "", at = 0, textFailed = false;
+  var loadFailed = null;   // set while the search index has failed to load: draws the message with its Try again button
   function prep(x) {
     /* punctuation counts as a space, as in what is typed, so "XC–CIV" and "(Caniadau" hold whole words (outside review, 7 Dec 2026, item 4) */
     x.n = plain(x.t + " " + x.c); x.n += " " + x.n.replace(/ /g, ""); x.m = plain(x.b[0] + " " + x.b[1] + " " + x.y[0] + " " + (x.a || ""));
@@ -310,6 +311,7 @@
     var was = keep ? box.querySelector(".sx-list a[role=option][aria-selected=true]") : null, wasH = was ? was.getAttribute("data-u") : "";
     say(""); active(-1);
     if (!q.trim()) { list.innerHTML = start(); sync(); return; }
+    if (!data && loadFailed) { loadFailed(); return; }   // the index failed to load: keep the message and Try again until a real retry starts (outside review, Ifan 22 Dec 2026)
     if (!data) { list.innerHTML = '<div class="sx-empty">' + T("Loading…", "Yn llwytho…") + "</div>"; sync(); return; }  // typed before the index arrived: load() renders again
     var found = search(q), counts = FILT.map(function (f) { return found.filter(function (x) { return inF(x, f[0]); }).length; });
     if (kf && !counts[FILT.map(function (f) { return f[0]; }).indexOf(kf)]) kf = "";   // nothing of that kind for these words: show all
@@ -420,11 +422,15 @@
     sync();
     /* a failed load says what went wrong and offers to try again (site check, 26 Nov 2026): offline only when the browser is offline */
     (function tryLoad() {
+      loadFailed = null;
       load().then(function () { render(); }, function () {
+        loadFailed = function () {
         var off = navigator.onLine === false, li = box.querySelector(".sx-list");
         li.innerHTML = '<div class="sx-empty">' + (off ? T("You seem to be offline, so search can’t load.", "Mae’n ymddangos eich bod all-lein, felly nid yw’r chwilio’n gallu llwytho.")
           : T("Search couldn’t load just now.", "Nid oedd y chwilio’n gallu llwytho ar hyn o bryd.")) + ' <button type="button" class="btn sx-retry">' + T("Try again", "Rhoi cynnig arall arni") + "</button></div>";
-        sync(); var b = li.querySelector(".sx-retry"); if (b) b.addEventListener("click", function () { li.innerHTML = ""; sync(); tryLoad(); });
+        sync(); var b = li.querySelector(".sx-retry"); if (b) b.addEventListener("click", function () { li.innerHTML = '<div class="sx-empty">' + T("Loading…", "Yn llwytho…") + "</div>"; sync(); tryLoad(); });
+        };
+        loadFailed();
       });
     })();
   }
