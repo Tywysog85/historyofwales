@@ -39,11 +39,6 @@ def _net(n, cy_title, en_title, note_en, note_cy):
                 note=(note_en, note_cy), url=NET.format(POEMS[n]), url_cy=NET_CY.format(POEMS[n]))
 
 
-def _cywiki(t, note_en, note_cy, slug):
-    return dict(short=("Wicipedia", "Wicipedia"), t=t, by=("Welsh Wikipedia", "Wicipedia Cymraeg"), note=(note_en, note_cy),
-                url="https://cy.wikipedia.org/wiki/" + slug, lang="cy")
-
-
 def _ws(t, by_en, by_cy, note_en, note_cy, page):
     return dict(short=("Wicidestun", "Wicidestun"), t=t, by=(by_en, by_cy), note=(note_en, note_cy),
                 url="https://cy.wikisource.org/wiki/" + page, lang="cy")
@@ -118,14 +113,6 @@ CITES = {
         "A medieval anthology of the Poets of the Princes, written between 1282 and 1350, probably at the Cistercian abbey of Strata Florida; in the first half of the fourteenth century other hands added contemporary poems, among them one possibly in the hand of Dafydd ap Gwilym, ‘who seems to have been closely associated with Strata Florida’; it disappeared for over a century and was found again in 1910 in a cupboard in a disused bedroom of the mansion of Hendregadredd near Porthmadog; now National Library of Wales MS 6680B.",
         "Blodeugerdd ganoloesol o waith Beirdd y Tywysogion, a ysgrifennwyd rhwng 1282 a 1350, yn Abaty Ystrad Fflur yn ôl pob tebyg; yn hanner cyntaf y bedwaredd ganrif ar ddeg ychwanegodd dwylo eraill gerddi cyfoes, yn eu plith un a all fod yn llaw Dafydd ap Gwilym, a oedd yn ôl pob golwg â chysylltiad agos ag Ystrad Fflur; diflannodd am dros ganrif a’i chael eto yn 1910 mewn cwpwrdd mewn ystafell wely segur ym mhlasty Hendregadredd ger Porthmadog; heddiw Llawysgrif Llyfrgell Genedlaethol Cymru 6680B.",
         "Hendregadredd_Manuscript"),
-    "dg-dyfalu": _cywiki("Dyfalu",
-        "Dyfalu is the poetic art of comparing things fancifully through metaphor, personification and other figures; typical of the Poets of the Nobility and of the cywydd at its height; one of the earliest Welsh examples is the riddling ‘Canu i’r Gwynt’ in the Book of Taliesin; good positive examples are Dafydd ap Gwilym’s cywyddau to the Star and to the Wind; at its best dyfalu can be brilliant.",
-        "Dyfalu yw’r dechneg farddol o gyffelybu gwrthrychau’n ffansïol drwy drosiad, personoliad ac arallenwad; nodweddiadol o waith Beirdd yr Uchelwyr a’r cywydd yn ei anterth; un o’r enghreifftiau Cymraeg cynharaf yw ‘Canu i’r Gwynt’ yn Llyfr Taliesin; ceir enghreifftiau positif da yng nghywyddau Dafydd ap Gwilym i’r Seren ac i’r Gwynt; ar ei orau gall dyfalu fod yn orchestol.",
-        "Dyfalu"),
-    "dg-gryg": _cywiki("Gruffudd Gryg",
-        "Gruffudd Gryg (about 1310 to about 1380) of Anglesey, one of the early cywydd poets and a contemporary of Dafydd ap Gwilym; the two held a bardic debate, with mock elegies for each other; in one of his two mock elegies for Dafydd he says Dafydd was his teacher: ‘Disgybl wyf, ef a’m dysgawdd, / Dysgawdr cywydd’; he also wrote poems to the moon and the wave, to Anglesey, and of his pilgrimage to Santiago de Compostela.",
-        "Gruffudd Gryg (tua 1310 hyd tua 1380) o Fôn, un o’r cywyddwyr cynnar a chyfoeswr i Ddafydd ap Gwilym; bu ymryson barddol rhyngddynt, gyda ffug-farwnadau i’w gilydd; yn un o’i ddwy ffug-farwnad i Ddafydd dywed mai Dafydd oedd ei athro: ‘Disgybl wyf, ef a’m dysgawdd, / Dysgawdr cywydd’; canodd hefyd i’r lleuad ac i’r don, i Fôn, ac am ei bererindod i Santiago de Compostela.",
-        "Gruffudd_Gryg"),
     "dg-ywen": _ws("Yr Ywen Uwchbwn Bedd Dafydd", "Gruffudd Gryg, on Welsh Wikisource", "Gruffudd Gryg, ar Wicidestun",
         "Gruffudd Gryg’s cywydd to the yew over Dafydd’s grave, which begins: ‘Yr ywen i oreuwas / Ger mur Ystrad Fflur a’i phlas, / Da Duw wrthyd, gwynfyd gwŷdd, / Dy dyfu yn dŷ Dafydd.’",
         "Cywydd Gruffudd Gryg i’r ywen uwchben bedd Dafydd, sy’n dechrau: ‘Yr ywen i oreuwas / Ger mur Ystrad Fflur a’i phlas, / Da Duw wrthyd, gwynfyd gwŷdd, / Dy dyfu yn dŷ Dafydd.’",
