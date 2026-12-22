@@ -124,7 +124,7 @@ LONG["maelgwn-ap-rhys"] = dict(
         "From 1189 to 1194 Maelgwn was held a prisoner, and when his father died in 1197 he was in exile. He came home to claim his share of Deheubarth, and in 1199 he won the lordship of Ceredigion, his home and the chief source of his strength. In 1207 the northern commotes passed to Llywelyn ap Iorwerth, and in time Maelgwn came over to Llywelyn’s side.[[cite:pm-maelgwn-dwb,g50-lloyd2-maelgwn]]",
         "## The campaign of 1215",
         "In December 1215 Maelgwn joined Llywelyn ab Iorwerth and his own brother Rhys Gryg in the great campaign in which the princes of Wales took the castles of Carmarthen, Kidwelly, Llansteffan, Cardigan and Cilgerran in a single month. Early the next year, at Llywelyn’s council at Aberdyfi, the lands of the Lord Rhys were shared out among his heirs, and Maelgwn received Carmarthen, Cemais and Emlyn, and the commotes of Ceredigion along the Teifi, south of the Aeron.[[cite:g50-lloyd2-maelgwn,pm-maelgwn-dwb,brut-jones]]",
-        "## Strata Florida",
+        "## His Death and His Son",
         "Maelgwn died at Llannerch Aeron late in 1230 and was buried at Strata Florida, the abbey his father had taken under his care and the burial place of his house. His son Maelgwn Fychan held his lands after him, and in 1231 he threw himself into the great rising and burned the town of Cardigan to the castle gates.[[cite:pm-maelgwn-dwb,g07-cadw-strata,g50-lloyd2-maelgwn]]",
     ],
     cy=[
@@ -143,7 +143,7 @@ LONG["maelgwn-ap-rhys"] = dict(
         "O 1189 hyd 1194 bu Maelgwn yn garcharor, a phan fu farw ei dad yn 1197 roedd yn alltud. Daeth adref i hawlio ei ran o Ddeheubarth, ac yn 1199 enillodd arglwyddiaeth Ceredigion, ei gartref a phrif ffynhonnell ei gryfder. Yn 1207 aeth y cymydau gogleddol i Lywelyn ap Iorwerth, a chyda hyn daeth Maelgwn drosodd i ochr Llywelyn.[[cite:pm-maelgwn-dwb,g50-lloyd2-maelgwn]]",
         "## Ymgyrch 1215",
         "Ym mis Rhagfyr 1215 ymunodd Maelgwn â Llywelyn ab Iorwerth a’i frawd ei hun Rhys Gryg yn yr ymgyrch fawr pan gipiodd tywysogion Cymru gestyll Caerfyrddin, Cydweli, Llansteffan, Aberteifi a Chilgerran mewn un mis. Yn gynnar y flwyddyn wedyn, yng nghyngor Llywelyn yn Aberdyfi, rhannwyd tiroedd yr Arglwydd Rhys rhwng ei etifeddion, a chafodd Maelgwn Gaerfyrddin, Cemais ac Emlyn, a chymydau Ceredigion ar hyd Teifi, i’r de o Aeron.[[cite:g50-lloyd2-maelgwn,pm-maelgwn-dwb,brut-jones]]",
-        "## Ystrad Fflur",
+        "## Ei farw a’i fab",
         "Bu farw Maelgwn yn Llannerch Aeron ddiwedd 1230 a chladdwyd ef yn Ystrad Fflur, yr abaty a gymerodd ei dad dan ei ofal a man claddu ei dŷ. Daliodd ei fab Maelgwn Fychan ei diroedd ar ei ôl, ac yn 1231 taflodd ei hun i’r gwrthryfel mawr a llosgi tref Aberteifi hyd byrth y castell.[[cite:pm-maelgwn-dwb,g07-cadw-strata,g50-lloyd2-maelgwn]]",
     ],
     refs=[BRUT_Y_TYWYSOGYON, GERALD, LLOYD, TURVEY],

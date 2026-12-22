@@ -250,11 +250,11 @@ CITES["p3d-bbc-mwil-coc"] = dict(short=("BBC Sport", "BBC Sport"),
     url="https://www.bbc.co.uk/sport/snooker/articles/cz9x0pd4724o", lang="en")
 ADD["mark-williams-snooker"] = dict(en=[
     "## Titles in every decade",
-    "His first title came at the Welsh Open in 1996, a few weeks before his twenty-first birthday.[[cite:g67-es-mwil]] In 2018, the year of his third world crown, he came back from 9–5 down to win the World Open in China, his twenty-second ranking title.[[cite:g67-bbc-mwil-2018]] He has made two maximum breaks of 147.[[cite:g67-sorg-mwil]]",
+    "In 2018, the year of his third world crown, he came back from 9–5 down to win the World Open in China, his twenty-second ranking title.[[cite:g67-bbc-mwil-2018]] He has made two maximum breaks of 147.[[cite:g67-sorg-mwil]]",
     "At forty-nine he won the Champion of Champions in Bolton for the first time, racing to a 5–0 lead and beating Xiao Guodong 10–6, and he made the highest break of the event, 140. “I can’t believe it,” he said.[[cite:p3d-bbc-mwil-coc]] In the Xi’an final of 2025 he beat Shaun Murphy 10–3 for his twenty-seventh ranking title.[[cite:g67-rte-mwil-xian]]",
 ], cy=[
     "## Teitlau ym mhob degawd",
-    "Daeth ei deitl cyntaf ym Mhencampwriaeth Agored Cymru yn 1996, ychydig wythnosau cyn ei ben-blwydd yn un ar hugain.[[cite:g67-es-mwil]] Yn 2018, blwyddyn ei drydedd goron byd, daeth yn ôl o 9–5 i lawr i ennill Pencampwriaeth Agored y Byd yn Tsieina, ei ddwyfed teitl detholi ar hugain.[[cite:g67-bbc-mwil-2018]] Mae wedi gwneud dau rediad uchaf posibl o 147.[[cite:g67-sorg-mwil]]",
+    "Yn 2018, blwyddyn ei drydedd goron byd, daeth yn ôl o 9–5 i lawr i ennill Pencampwriaeth Agored y Byd yn Tsieina, ei ddwyfed teitl detholi ar hugain.[[cite:g67-bbc-mwil-2018]] Mae wedi gwneud dau rediad uchaf posibl o 147.[[cite:g67-sorg-mwil]]",
     "Yn bedwar deg naw oed enillodd Bencampwr y Pencampwyr yn Bolton am y tro cyntaf, gan wibio 5–0 ar y blaen a churo Xiao Guodong o 10–6, a gwnaeth rediad uchaf y bencampwriaeth, 140. “Alla i ddim credu’r peth,” meddai.[[cite:p3d-bbc-mwil-coc]] Yn rownd derfynol Xi’an yn 2025 curodd Shaun Murphy o 10–3 am ei seithfed teitl detholi ar hugain.[[cite:g67-rte-mwil-xian]]",
 ])
 

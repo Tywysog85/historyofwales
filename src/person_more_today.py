@@ -576,16 +576,12 @@ ADD["luke-evans"] = dict(en=[
     "The colliery closed on 4 June 1977. Its site has been cleared and landscaped, and the great tip has been turned into a nature park.[[cite:g09-coflein-bargoed]]",
     "## Pontypool",
     "Pontypool has been a place of iron mining since Roman times. Richard Hanbury acquired a small ironworks there in 1578, the world’s first water-powered rolling mill was built in 1700, and by the middle of the eighteenth century, with tinplating, the works was one of the most important in Europe. Major John Hanbury is commonly known as the father of the British tinplate industry, and the Allgood family brought in japanning, so that Pontypool japan ware was made from 1730 to 1820.[[cite:g09-coflein-pontypool,g09-mw-hanbury]]",
-    "## The Donmar",
-    "His acting career was made at the Donmar Warehouse, the small theatre in London’s Covent Garden. After the original West End cast of Taboo and years in shows such as Rent and Miss Saigon, he played in Small Change and Piaf at the Donmar, where casting directors spotted him, and the offer of Clash of the Titans followed.[[cite:g67-wo-levn-2010,g67-bbcw-levn,g67-guardian-levn]]",
 ], cy=[
     "## Aberbargoed",
     "Glo yw stori Aberbargod. Dechreuodd y Powell Duffryn Steam Coal Company suddo Glofa Bargod yn 1897, cafodd y wythïen naw troedfedd ar 625 llath yn 1901, a gorffen ei siafftiau ym mis Tachwedd 1903. Erbyn 1910 roedd y pwll yn cyflogi 1,943 o lowyr a hi oedd glofa fwyaf Cwm Rhymni.[[cite:g09-coflein-bargoed]]",
     "Caeodd y lofa ar 4 Mehefin 1977. Mae ei safle wedi’i glirio a’i dirlunio, a’r domen fawr wedi’i throi’n barc natur.[[cite:g09-coflein-bargoed]]",
     "## Pont-y-pŵl",
     "Bu Pont-y-pŵl yn fan cloddio haearn ers cyfnod y Rhufeiniaid. Cafodd Richard Hanbury waith haearn bach yno yn 1578, codwyd melin rolio gyntaf y byd a weithid gan ddŵr yn 1700, ac erbyn canol y ddeunawfed ganrif, gyda thunplatio, roedd y gwaith yn un o’r pwysicaf yn Ewrop. Adwaenir yr Uwchgapten John Hanbury yn gyffredin fel tad diwydiant tunplat Prydain, a daeth teulu Allgood â’r grefft o japanio, fel y gwnaed nwyddau japan Pont-y-pŵl o 1730 hyd 1820.[[cite:g09-coflein-pontypool,g09-mw-hanbury]]",
-    "## Y Donmar",
-    "Yn y Donmar Warehouse, y theatr fach yn Covent Garden, Llundain, y gwnaed ei yrfa fel actor. Ar ôl cast gwreiddiol Taboo yn y West End a blynyddoedd mewn sioeau fel Rent a Miss Saigon, chwaraeodd yn Small Change a Piaf yn y Donmar, lle sylwodd cyfarwyddwyr castio arno, a daeth cynnig Clash of the Titans wedyn.[[cite:g67-wo-levn-2010,g67-bbcw-levn,g67-guardian-levn]]",
 ])
 
 # ---- Katherine Jenkins

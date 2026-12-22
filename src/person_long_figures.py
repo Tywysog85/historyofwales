@@ -410,7 +410,7 @@ LONG["llywelyn-sion"] = dict(
         "Later scholars, beginning with G. J. Williams, believe that the Barddas papers were Iolo’s own work, and they honour Llywelyn above all for the manuscripts in his own hand.[[cite:ls-dwb]]",
         "## His books passed on",
         "Siôn Bradford remembered him as an excellent teacher of many poets and scholars of his day. Some englynion of his tell that, when he was far on in years, he gave his books to his young pupil Edward Dafydd of Margam, and it is Edward’s hand that follows his in the Long Book of Llanharan.[[cite:ls-barddas-memoir]] One paper gives his death in 1615, others in 1616 or 1617.[[cite:ls-barddas-memoir]]",
-        "He lived in an age when the old manuscripts of Wales were being scattered and destroyed. His books give the fullest picture of the living literary world of Glamorgan in his time, and through his work many treasures of Welsh literature were kept for us.[[cite:ls-dwb]]",
+        "He lived in an age when the old manuscripts of Wales were being scattered and destroyed. His books give the fullest picture of the living literary world of Glamorgan in his time, and through his work many treasures of Welsh literature were kept safe.[[cite:ls-dwb]]",
     ],
     cy=[
         "Roedd Llywelyn Siôn o Langewydd yn fardd, yn amaethwr, yn grïwr llys ac, yn anad dim, yn gopïwr proffesiynol mwyaf ei oes. Roedd yn un o brif ffigurau bywyd llenyddol effro Morgannwg yn ail hanner yr unfed ganrif ar bymtheg, a diolch i’w bin ef y goroesodd rhan fawr o farddoniaeth y byd hwnnw.[[cite:ls-dwb]]",
@@ -445,7 +445,7 @@ LONG["llywelyn-sion"] = dict(
         "Mae ysgolheigion diweddarach, gan ddechrau gyda G. J. Williams, yn credu mai gwaith Iolo ei hun oedd papurau Barddas, ac maent yn anrhydeddu Llywelyn yn anad dim am y llawysgrifau yn ei law ei hun.[[cite:ls-dwb]]",
         "## Ei lyfrau’n mynd ymlaen",
         "Cofiai Siôn Bradford amdano fel athro rhagorol i lawer o feirdd ac ysgolheigion ei ddydd. Mae rhai englynion o’i eiddo yn adrodd iddo, pan oedd ymhell mewn dyddiau, roi ei lyfrau i’w ddisgybl ifanc Edward Dafydd o Fargam, a llaw Edward sy’n dilyn ei law ef yn Llyfr Hir Llanharan.[[cite:ls-barddas-memoir]] Mae un papur yn rhoi ei farw yn 1615, eraill yn 1616 neu 1617.[[cite:ls-barddas-memoir]]",
-        "Roedd yn byw mewn oes pan oedd hen lawysgrifau Cymru yn cael eu chwalu a’u dinistrio. Yn ei lyfrau ef y ceir y darlun cyflawnaf o fywyd llenyddol byw Morgannwg yn ei amser, a thrwy ei waith ef y cadwyd llawer o drysorau llenyddiaeth Gymraeg i ni.[[cite:ls-dwb]]",
+        "Roedd yn byw mewn oes pan oedd hen lawysgrifau Cymru yn cael eu chwalu a’u dinistrio. Yn ei lyfrau ef y ceir y darlun cyflawnaf o fywyd llenyddol byw Morgannwg yn ei amser, a thrwy ei waith ef y cadwyd llawer o drysorau llenyddiaeth Gymraeg yn ddiogel.[[cite:ls-dwb]]",
     ],
     figs={"laleston": ("St David's Church, Laleston - geograph.org.uk - 2624385.jpg", "John Lord", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
                        "St David’s Church, Laleston: Llywelyn Siôn was born at Llangewydd, in this parish", "Eglwys Dewi Sant, Trelales: ganed Llywelyn Siôn yn Llangewydd, yn y plwyf hwn", 712, 1000)},

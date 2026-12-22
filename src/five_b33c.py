@@ -372,7 +372,7 @@ ADD["person:lleurwg"] = dict(
     ],
     cy=[
         "## Tri archesgob",
-        "Aeth Sieffre o Fynwy â hanes Lleurwg ymhellach nag neb o’i flaen, a gwnaeth Gymru’n rhan ohono. Wedi i Ffagan a Dyfan fedyddio’r brenin a’i bobl, ysgrifennodd, troesant offeiriadaeth baganaidd Prydain yn eglwys Gristnogol: lle bu wyth ar hugain o fflamyniaid gwnaethant esgobion, a lle bu tri archfflamyn, archesgobion. Y tair prif sedd oedd Llundain, Efrog a Dinas y Llengoedd ar afon Wysg, Caerllion. Dan Lundain roedd Lloegr a Chernyw, dan Efrog y gogledd, a dan Ddinas y Llengoedd roedd Cymru, a wahenir oddi wrth Loegr gan Hafren.[[cite:f33c-gm-lucius]]",
+        "Aeth Sieffre o Fynwy â hanes Lleurwg ymhellach na neb o’i flaen, a gwnaeth Gymru’n rhan ohono. Wedi i Ffagan a Dyfan fedyddio’r brenin a’i bobl, ysgrifennodd, troesant offeiriadaeth baganaidd Prydain yn eglwys Gristnogol: lle bu wyth ar hugain o fflamyniaid gwnaethant esgobion, a lle bu tri archfflamyn, archesgobion. Y tair prif sedd oedd Llundain, Efrog a Dinas y Llengoedd ar afon Wysg, Caerllion. Dan Lundain roedd Lloegr a Chernyw, dan Efrog y gogledd, a dan Ddinas y Llengoedd roedd Cymru, a wahenir oddi wrth Loegr gan Hafren.[[cite:f33c-gm-lucius]]",
         "## Cadarnhad yn Rhufain",
         "Wedi gorffen eu gwaith, medd Sieffre wedyn, aeth y ddau athro yn ôl i Rufain a gofyn i’r Pab gadarnhau’r hyn a wnaethent. Gyda’i gadarnhad daethant eto i Brydain, gan ddod â llawer eraill gyda hwy, a thrwy eu dysgeidiaeth hwy cryfhawyd cenedl y Brytaniaid yn y ffydd cyn pen dim.[[cite:f33c-gm-lucius]]",
         "## Rhoddion y brenin a’i fedd",

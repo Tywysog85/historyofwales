@@ -104,8 +104,8 @@ def fix_text(s, page="", keep=False):
             return m.group(0)   # a waterfall (Rhaeadr Rwst, Rhaeadr Cynfal) keeps its name; only the town is Rhayader
         elif welsh == "Rhaeadr" and (lead or re.search(r"\bAfon $", before)):
             return m.group(0)   # "the Rhaeadr" and "Afon Rhaeadr" are the river by Llanrhaeadr-ym-Mochnant, never the town (fact-check n08-04, 8 Dec 2026)
-        elif welsh == "Snowdon" and re.search(r"\b[Ll]ords? of $", b):
-            return m.group(0)   # the princes' title "Lord of Snowdon" (dominus Snaudonie, all Eryri) stays as written; it was never the mountain (7 Dec 2026)
+        elif welsh == "Snowdon" and re.search(r"\b(?:[Ll]ords?|[Jj]ustices?) of $", b):
+            return m.group(0)   # the princes' title "Lord of Snowdon" (dominus Snaudonie, all Eryri) stays as written; it was never the mountain (7 Dec 2026); so does Edward I's office "Justice of Snowdon" of 1284 (fact-check d11-02, 22 Dec 2026)
         elif welsh == "Snowdon" and re.search(r"\b(?:[Mm]en of|[Pp]eople of|[Aa]nswer from|[Gg]iving up|[Gg]ive up|[Gg]ave up) $", b):
             COUNT[welsh] = COUNT.get(welsh, 0) + 1
             return lead + "\x02Eryri\x03"   # the men of Snowdon and their answer of 1282 were the people and land of Eryri, not the summit (audit 17 Dec 2026, M13)

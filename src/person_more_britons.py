@@ -184,11 +184,11 @@ CITES["pxb-math"] = wp("Math fab Mathonwy", "Math_fab_Mathonwy",
 ADD["math"] = dict(en=[
     "## North and south",
     "The Fourth Branch opens with Wales divided between two lords. Math ruled Gwynedd, and Pryderi son of Pwyll ruled the twenty-one cantrefs of the south: the seven of Dyfed, the seven of Morgannwg, the four of Ceredigion and the three of Ystrad Tywi.[[cite:pxb-math-guest]]",
-    "A triad counts the enchantment of Math son of Mathonwy one of the Three Great Enchantments of the Island of Britain, and says that he taught it to Gwydion. His father’s name is found in a poem of the Book of Taliesin, which speaks of the magic wand of Mathonwy, and in 1928 W. J. Gruffydd gave a whole book to the king and his text, Math vab Mathonwy.[[cite:g69-wcd-math]]",
+    "His father’s name is found in a poem of the Book of Taliesin, which speaks of the magic wand of Mathonwy, and in 1928 W. J. Gruffydd gave a whole book to the king and his text, Math vab Mathonwy.[[cite:g69-wcd-math]]",
 ], cy=[
     "## Gogledd a de",
     "Mae’r Bedwaredd Gainc yn agor â Chymru wedi’i rhannu rhwng dau arglwydd. Math a lywodraethai Wynedd, a Phryderi fab Pwyll a lywodraethai un cantref ar hugain y de: saith Dyfed, saith Morgannwg, pedwar Ceredigion a thri Ystrad Tywi.[[cite:pxb-math-guest]]",
-    "Mae triawd yn cyfrif hud Math fab Mathonwy yn un o Dair Prif Hud Ynys Prydain, ac yn dweud iddo’i ddysgu i Wydion. Ceir enw ei dad mewn cerdd yn Llyfr Taliesin, sy’n sôn am hudlath Mathonwy, ac yn 1928 rhoddodd W. J. Gruffydd lyfr cyfan i’r brenin a’i stori, Math vab Mathonwy.[[cite:g69-wcd-math]]",
+    "Ceir enw ei dad mewn cerdd yn Llyfr Taliesin, sy’n sôn am hudlath Mathonwy, ac yn 1928 rhoddodd W. J. Gruffydd lyfr cyfan i’r brenin a’i stori, Math vab Mathonwy.[[cite:g69-wcd-math]]",
 ])
 
 # ---------------------------------------------------------------- Gilfaethwy
