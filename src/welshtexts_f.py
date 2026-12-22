@@ -127,7 +127,7 @@ PAGES["sages"] = dict(pEn=[
     "## The story",
     "The emperor of Rome sends his son to be taught the seven liberal arts by seven wise masters. When the young man comes home, the stars warn that his life is in danger, and he keeps silent while his masters defend him. His stepmother accuses him falsely to the emperor, and each day she tells a tale to have him put to death. Each day one of the seven sages answers with a tale of his own to save him, until the seventh day passes, the prince speaks, and the truth comes out.[[cite:g83-evans-sages]]",
     "## A Welsh telling",
-    "The Welsh version is not a word-for-word copy. It agrees in its main features with the Latin and with the French and English Seven Sages, but differs in some respects from them all, told in the manner of Welsh storytelling.[[cite:g83-evans-sages]] The tale was loved in Wales: it was copied again into Jesus College MS 20 early in the fifteenth century, beside englynion, proverbs and the genealogies of the saints.[[cite:sevensages-j20]]",
+    "The Welsh version is not a word-for-word copy. It agrees in its main features with the Latin and with the French and English Seven Sages, but differs in some respects from them all, told in the manner of Welsh storytelling.[[cite:g83-evans-sages]] The text was loved in Wales: it was copied again into Jesus College MS 20 early in the fifteenth century, beside englynion, proverbs and the genealogies of the saints.[[cite:sevensages-j20]]",
 ], pCy=[
     "|| Rhoddwyd yn Gymraeg | yn y bedwaredd ganrif ar ddeg, o’r Ffrangeg Les Sept Sages de Rome",
     "|| Cadwyd | yn Llyfr Coch Hergest, ac fe’i copïwyd eto gan Elis Gruffydd yn y 1500au",

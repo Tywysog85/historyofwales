@@ -226,7 +226,7 @@ FAQ = {
         ("When did Rhys ap Maredudd rise?",
          "He rose on 8 June 1287 against the officers of Edward I in the Tywi valley. In a few days he had taken Dinefwr, Carreg Cennen and Llandovery, and his men rode from the gates of Carmarthen to Swansea and Llanbadarn. Within a month nearly eleven thousand foot soldiers were on the Tywi against him.",
          "Pryd y cododd Rhys ap Maredudd?",
-         "Cododd ar 8 Mehefin 1287 yn erbyn swyddogion Edward I yn nyffryn Tywi. O fewn ychydig ddyddiau roedd wedi cipio Dinefwr, Carreg Cennen a Llanymddyfri, a marchogodd ei wŷr o byrth Caerfyrddin hyd Abertawe a Llanbadarn. O fewn mis roedd bron un mil ar ddeg o wŷr traed ar lannau Tywi yn ei erbyn."),
+         "Cododd ar 8 Mehefin 1287 yn erbyn swyddogion Edward I yn nyffryn Tywi. O fewn ychydig ddyddiau roedd wedi cipio Dinefwr, Carreg Cennen a Llanymddyfri, a marchogodd ei wŷr o byrth Caerfyrddin hyd Abertawe a Llanbadarn. O fewn mis roedd bron un fil ar ddeg o wŷr traed ar lannau Tywi yn ei erbyn."),
         ("What happened at the siege of Dryslwyn?",
          "Rhys never meant to be caught in a castle and took to the mountains. Dryslwyn was besieged from 15 August with a siege engine and miners; a wall fell on the besiegers and killed William de Montchensy among others, and the castle was taken about 5 September.",
          "Beth ddigwyddodd yng ngwarchae’r Dryslwyn?",

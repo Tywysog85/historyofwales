@@ -1,13 +1,8 @@
 # Pages already under a five-minute read on 23 November 2026 (src/short_reads.py). Only a warning
 # for these; the build takes each one off by itself once it reaches five minutes. Never add pages here.
 books/myvyrian
-texts/ad-duw-meiddad
-texts/addfwynau-taliesin
-texts/ardwyreaf
-texts/asswynaf
 texts/awdl-cymryd-crefydd
 texts/baglawg-byddin
-texts/bendith-y-wenwas
 texts/benfras-cynnydd-llywelyn
 texts/benfras-englynion-angau
 texts/benfras-gwr-a-wnaeth
@@ -34,19 +29,9 @@ texts/bleddyn-owain-goch
 texts/bleddyn-rhys-ap-maredudd
 texts/bleddyn-tri-meib-gruffudd
 texts/breiniau-gwyr-powys
-texts/brenhin-guirthvin
 texts/breuddwyd-gwalchmai
-texts/cadair-taliesin
-texts/cadau-gwallawg
-texts/calan-gaeaf
-texts/calchfynydd
 texts/canu-dewi
-texts/canu-gwallawg
 texts/canu-tysilio
-texts/canu-y-byd-mawr
-texts/canu-y-cwrw
-texts/canu-y-gwynt
-texts/canu-y-meirch
 texts/claddu-ithel
 texts/clywaid
 texts/cynddelw-amryson
@@ -87,14 +72,8 @@ texts/cynddelw-teulu-madog
 texts/cynddelw-teulu-owain-gwynedd
 texts/cynddelw-tri-englyn-madog
 texts/cynddelw-un-arglwydd
-texts/cyntaf-gair
 texts/daniel-marwnad-owain
-texts/daronwy
 texts/deus-duw
-texts/deus-ren
-texts/dinas-maon
-texts/du-dy-farch
-texts/duw-yn-cymorth
 texts/einion-ap-gwgon-llywelyn
 texts/einion-ap-madog-gruffudd
 texts/einion-gwalchmai-adef-nef
@@ -119,7 +98,6 @@ texts/elidir-mawr-o-wr
 texts/elidir-rhodri-ab-owain
 texts/glasynys
 texts/gnawd-gwynt
-texts/gogoneddog-arglwydd
 texts/gosymddaith-llefoed
 texts/graves
 texts/gruffudd-ap-gwrgenau-englynion
@@ -138,7 +116,6 @@ texts/gwernen-englynion
 texts/gwgon-brydydd-llywelyn
 texts/gwilym-ryfel-dadolwch
 texts/gwilym-ryfel-hanpych
-texts/gwledig-ar-bennic
 texts/gwynfardd-rhys
 texts/gyc-moli-duw
 texts/gyc-yn-enw-domini
@@ -152,8 +129,6 @@ texts/hywel-foel-twr
 texts/hywel-fy-newis
 texts/hywel-gorfynwy
 texts/iolo-poems
-texts/kynaenad-keluit
-texts/llath-moesen
 texts/lleucu-llwyd
 texts/llygad-gwr-bymhawdl
 texts/llygad-gwr-deirawdl
@@ -165,12 +140,9 @@ texts/llywelyn-fardd-brawd
 texts/llywelyn-fardd-llywelyn
 texts/llywelyn-fardd-owain-fychan
 texts/llywelyn-fardd-owain-gwenwynwyn
-texts/mal-rhod-yn-troi
-texts/marwnad-aeddon
 texts/marwnad-llywelyn
 texts/marwnad-y-milfeib
 texts/marwysgafn-cynddelw
-texts/meigant
 texts/meilir-awdl-i-dduw
 texts/meilir-awdl-weddi
 texts/meilir-divri-divroed
@@ -181,9 +153,7 @@ texts/meilir-reen-riedauc
 texts/meilyr-gruffudd
 texts/meilyr-mynydd-carn
 texts/mochdaw-byd
-texts/moli-duw
 texts/mor-yw-gwael-gweled
-texts/nac-im-adneirun
 texts/owain-cyfeiliog-cylch
 texts/pb-maredudd-aestromrut
 texts/pb-maredudd-fragment
@@ -252,12 +222,9 @@ texts/red-hwsmonaeth
 texts/red-llychlyn
 texts/red-nef
 texts/red-tri-dyn
-texts/rhagoriaeth-gwallawg
-texts/romani-kar
 texts/seisyll-arglwydd-rhys
 texts/seisyll-marwnad-iorwerth
 texts/seisyll-marwnad-owain
-texts/tra-vom-kyd-keredd
 texts/walter-map
 visit/brecon
 visit/cardiff
