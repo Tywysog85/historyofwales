@@ -635,7 +635,7 @@ ADD["person:ilar"] = dict(
         "of the Calvinistic Methodists, who also had their own place of worship in the parish.[[cite:f10c-lewis-llanilar]]",
         'The care of the poor was remembered too. Mr Jones also left the interest of £100 to be given every year to the poor of the parish, and the Rev. Mr Edwards gave £40, the interest to be shared among poor tradesmen. The living was a vicarage in the gift of the Bishop of St Davids, so Ilar’s church stayed, as it had always been, a church of the old diocese of Dewi.[[cite:f10c-lewis-llanilar]]',
         "## With Cadfan from Llydaw",
-        "The second Ilar of the old lists carries the story far beyond Ceredigion and the Ystwyth. He is the Ilar who, "
+        "The first Ilar of the old lists carries the story far beyond Ceredigion and the Ystwyth. He is the Ilar who, "
         "by the documents printed in the Iolo Manuscripts, came to this island with Saint Cadfan and was given a "
         "church in Glamorgan.[[cite:sp-ilar-lbs]]",
         "Cadfan, by tradition the son of Eneas the Breton, crossed from Brittany to Wales with other monks, many of "
@@ -683,7 +683,7 @@ ADD["person:ilar"] = dict(
         "â’u haddoldy eu hunain yn y plwyf.[[cite:f10c-lewis-llanilar]]",
         'Cofid y tlodion hefyd. Gadawodd Mr Jones hefyd log £100 i’w roi bob blwyddyn i dlodion y plwyf, a rhoddodd y Parch. Mr Edwards £40, a’r llog i’w rannu ymhlith crefftwyr tlawd. Ficeriaeth yn rhodd Esgob Tyddewi oedd y fywoliaeth, felly arhosodd eglwys Ilar, fel y bu erioed, yn eglwys yn hen esgobaeth Dewi.[[cite:f10c-lewis-llanilar]]',
         "## Gyda Chadfan o Lydaw",
-        "Mae’r ail Ilar yn yr hen restrau yn mynd â’r hanes ymhell y tu hwnt i Geredigion ac Ystwyth. Ef yw’r Ilar a "
+        "Mae’r Ilar cyntaf yn yr hen restrau yn mynd â’r hanes ymhell y tu hwnt i Geredigion ac Ystwyth. Ef yw’r Ilar a "
         "ddaeth i’r ynys hon gyda Sant Cadfan, yn ôl y dogfennau a argraffwyd yn Iolo Manuscripts, ac a gafodd eglwys "
         "ym Morgannwg.[[cite:sp-ilar-lbs]]",
         "Croesodd Cadfan, yn ôl traddodiad mab Eneas Lydaw, o Lydaw i Gymru gyda mynaich eraill, llawer ohonynt o’i dylwyth "

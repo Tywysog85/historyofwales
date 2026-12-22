@@ -11,10 +11,10 @@
   var pick = document.getElementById("sm-saint");
   var NAMES = {};
   if (pick) [].forEach.call(pick.querySelectorAll("option"), function (o) { if (o.value) NAMES[o.value] = o.textContent.split(" / "); });
-  var LINKS = window.LLDEC ? window.LLDEC.s : null;
+  var LINKS = window.LLDEC ? window.LLDEC.s : (window.SMALL || null);   // a region's page: every saint's name and page (SMALL)
 
   function saintLink(id) {
-    var n = NAMES[id] || [id, id];
+    var n = NAMES[id] || (LINKS && LINKS[id] ? [LINKS[id][0], LINKS[id][1]] : [id, id]);
     var href = LINKS && LINKS[id] ? LINKS[id][2] : "#s-" + id;
     return '<a href="' + href + '">' + bi(n[0], n[1] || n[0]) + "</a>";
   }
@@ -82,7 +82,9 @@
       var raw = inp.value.trim();
       if (!raw) return;
       var q = norm(raw);
-      var hit = find(keys, q), other = find(okeys, q), html;
+      /* the full name as shown on the map, "Llangybi (Gwent)", is tried as typed, then without its bracket (review list 8, no. 162) */
+      var q2 = norm(raw.replace(/\s*\([^)]*\)\s*$/, ""));
+      var hit = find(keys, q) || find(keys, q2), other = find(okeys, q) || find(okeys, q2), html;
       if (hit) {
         var ids = K[hit];
         html = '<p class="eq">' + esc(hit) + "</p>" + ids.map(function (id) {
@@ -115,7 +117,8 @@
     var f = today[0] || next;
     var when = f[1] + " " + MON[f[0] - 1][0], whenCy = f[1] + " " + MON[f[0] - 1][1];
     box.innerHTML = '<p class="eyebrow">' + (today.length ? bi("Today, " + when + ", is the feast of", "Heddiw, " + whenCy + ", yw gŵyl") : bi("The next saint’s day: " + when, "Dydd gŵyl nesaf y saint: " + whenCy)) + "</p>" +
-      today.concat(today.length ? [] : [f]).map(function (x) { return '<h2><a href="' + x[4] + '">' + bi(x[2], x[3]) + "</a></h2><p>" + bi(x[5], x[6]) + "</p>"; }).join("") +
+      /* every saint who shares the next feast day, not only the first (Gwynllyw and Gwladys, 29 March: review list 8, no. 163) */
+      (today.length ? today : FEASTS.filter(function (x) { return x[0] === f[0] && x[1] === f[1]; })).map(function (x) { return '<h2><a href="' + x[4] + '">' + bi(x[2], x[3]) + "</a></h2><p>" + bi(x[5], x[6]) + "</p>"; }).join("") +
       '<p><a class="go" href="#cal">' + bi("See the whole calendar", "Gweld y calendr cyfan") + " →</a></p>";
     [].forEach.call(document.querySelectorAll('.cal li[data-m="' + m + '"][data-d="' + day + '"]'), function (li) { li.classList.add("today"); });
   }

@@ -1,0 +1,30 @@
+"""Questions People Ask for Cantref Talgarth (the Cantrefi of Wales section, 22 Dec 2026), from the page's own text."""
+
+FAQ = {
+    "place-cantref-talgarth.html": [
+        ("Where does the name Cantref Talgarth come from?",
+         "It comes from Talgarth, the chief royal seat of Brycheiniog before the Normans came, where Brychan held kingly state. A note beside the list of cantrefi in the Cotton manuscript Domitian i says Brycheiniog was shared between the three sons of Einon ap Gruffydd ab Elise, Selyf, Tewdos and Einon, and that Einon had the cantref of Talgarth. The Book of Llandaff names Llangoed as lying ‘in Cantref Talacharn’, that is Talgarth.",
+         "O ble daw’r enw Cantref Talgarth?",
+         "Daw o Dalgarth, prif lys brenhinol Brycheiniog cyn dyfodiad y Normaniaid, lle cadwai Brychan lys brenhinol. Dywed nodyn wrth ymyl rhestr y cantrefi yn llawysgrif Cotton Domitian i i Frycheiniog gael ei rhannu rhwng tri mab Einon ap Gruffudd ab Elise, Selyf, Tewdos ac Einon, ac mai Einon a gafodd gantref Talgarth. Mae Llyfr Llandaf yn gosod Llangoed ‘in Cantref Talacharn’, sef Talgarth."),
+        ("Which commotes do the lists give for this part of Brycheiniog?",
+         "The lists set it out in different ways. The Red Book of Hergest counts the commote of Talgarth under Cantref Selyf and makes a third cantref of Ystrad Yw, Crug Hywel and Ewias. David Powel’s list gives a Cantref Canol of Talgarth, Ystrad Yw and Brwynllys, or Eglwys Iail. Theophilus Jones gave a Cantref Eudaf of Tir Ralph, Ystradyw, Crughywel and Ewyas. J. E. Lloyd preferred the Red Book’s account.",
+         "Pa gymydau a rydd y rhestrau i’r rhan hon o Frycheiniog?",
+         "Mae’r rhestrau’n ei gosod mewn ffyrdd gwahanol. Mae Llyfr Coch Hergest yn rhoi cwmwd Talgarth dan Gantref Selyf ac yn gwneud trydydd cantref o Ystradyw, Crug Hywel ac Ewias. Mae rhestr David Powel yn rhoi Cantref Canol o Dalgarth, Ystradyw a Brwynllys, neu Eglwys Iail. Rhoddodd Theophilus Jones Gantref Eudaf o Dir Ralff, Ystradyw, Crucywel ac Ewias. Ffafriai J. E. Lloyd drefn y Llyfr Coch."),
+        ("What happened at Llangorse Lake in AD 916?",
+         "In the early summer of AD 916 Æthelflæd, the Lady of the Mercians, invaded Brycheiniog, stormed a royal stronghold near Llyn Syfaddan and took captive the queen and a number of the people of the court. J. E. Lloyd took the king of that day to be Tewdwr ab Elise. The crannog in the lake, the only one in Wales that Lloyd knew of, was a royal island of the kings of Brycheiniog.",
+         "Beth a ddigwyddodd ar Lyn Syfaddan yn 916 OC?",
+         "Ddechrau haf 916 OC goresgynnodd Æthelflæd, Arglwyddes y Mersiaid, Frycheiniog, ymosod ar gaer frenhinol ger Llyn Syfaddan a dal y frenhines a nifer o bobl y llys. Tybiai J. E. Lloyd mai Tewdwr ab Elise oedd brenin y dydd. Roedd y crannog yn y llyn, yr unig un yng Nghymru y gwyddai Lloyd amdano, yn ynys frenhinol i frenhinoedd Brycheiniog."),
+        ("What did Gerald of Wales write about the birds of Llangorse Lake?",
+         "Gerald recorded that in the reign of Henry I, Gruffudd ap Rhys passed the lake with Miles, earl of Hereford, and Payn fitz John, lord of Ewias. An ancient saying in Wales held that the birds would obey the natural prince of the country. The two lords called in vain; Gruffudd knelt and prayed, and the birds beat the water with their wings and proclaimed him. Henry I answered that the Cymry ‘are known to be the rightful inheritors of this land’.",
+         "Beth a ysgrifennodd Gerallt Gymro am adar Llyn Syfaddan?",
+         "Cofnododd Gerallt i Ruffudd ap Rhys, yn nheyrnasiad Harri I, fynd heibio i’r llyn gyda Miles, iarll Henffordd, a Payn fitz John, arglwydd Ewias. Yn ôl hen ddywediad yng Nghymru byddai’r adar yn ufuddhau i dywysog naturiol y wlad. Galwodd y ddau arglwydd yn ofer; penliniodd Gruffudd a gweddïo, a churodd yr adar y dŵr â’u hadenydd a’i gyhoeddi. Atebodd Harri I fod yn hysbys mai’r Cymry oedd etifeddion cyfiawn y tir."),
+        ("What became of Cantref Talgarth after the Normans came?",
+         "Bernard de Neufmarché took Talgarth and kept it in his own hands; Picard held Ystrad Yw Uchaf from Tretower and Robert of Turbeville Ystrad Yw Isaf from Crickhowell. From 1208 Peter fitz Herbert and his sons held the lordship of Blaenllyfni, a third of the barony of Brecknock, which took in Talgarth and Llangors. The Laws in Wales Act of 1535 made Brecknockshire a county, and the hundreds of Talgarth and Crickhowell kept the old names.",
+         "Beth a ddaeth o Gantref Talgarth wedi dyfodiad y Normaniaid?",
+         "Cipiodd Bernard de Neufmarché Dalgarth a’i gadw yn ei law ei hun; daliai Picard Ystradyw Uchaf o Dretŵr a Robert de Turbeville Ystradyw Isaf o Grucywel. O 1208 daliai Peter fitz Herbert a’i feibion arglwyddiaeth Blaenllyfni, traean barwniaeth Brycheiniog, a oedd yn cynnwys Talgarth a Llan-gors. Gwnaeth Deddf Cyfreithiau yng Nghymru 1535 Sir Frycheiniog yn sir, a chadwodd hwndrydau Talgarth a Chrucywel yr hen enwau."),
+        ("Who was Howell Harris of Trefeca?",
+         "Howell Harris, born on 23 January 1714 at Trefeca near Talgarth, was one of the leaders of the Methodist revival. Moved by the preaching of Pryce Davies, vicar of Talgarth, in 1735, he worked with Daniel Rowland from 1737, founded the ‘Family’ at Trefeca in 1752, and helped found the Brecknockshire Agricultural Society in 1755, the first in Wales. He died on 21 July 1773 and lies in Talgarth church.",
+         "Pwy oedd Howell Harris o Drefeca?",
+         "Roedd Howell Harris, a aned ar 23 Ionawr 1714 yn Nhrefeca ger Talgarth, yn un o arweinwyr y diwygiad Methodistaidd. Wedi i bregethu Pryce Davies, ficer Talgarth, ei gyffwrdd yn 1735, cydweithiodd â Daniel Rowland o 1737, sefydlodd y ‘Teulu’ yn Nhrefeca yn 1752, a helpodd i sefydlu Cymdeithas Amaethyddol Brycheiniog yn 1755, y gyntaf yng Nghymru. Bu farw ar 21 Gorffennaf 1773 ac mae’n gorwedd yn eglwys Talgarth."),
+    ],
+}

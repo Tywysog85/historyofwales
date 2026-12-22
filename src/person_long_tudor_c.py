@@ -317,7 +317,7 @@ LONG["george-herbert"] = dict(
         "## Member for Montgomery",
         "In January 1624 Herbert was elected Member of Parliament for Montgomery, and he sat again in the first parliament of Charles I. In 1624 he was also given a share of the living of Llandinam in Montgomeryshire, which he kept until his death. The orator’s post was often a stepping-stone to a career at court, but by the end of 1624 he was preparing to take holy orders.[[cite:g69-pf-herbert,g69-walton-herbert,pt-herbert-dwb]]",
         "## The country parson",
-        "On 5 March 1629 he married Jane Danvers, and the next year he became rector of Fugglestone with Bemerton, near Salisbury, and was ordained priest on 19 September 1630. He repaired the chancel and rebuilt almost three parts of the parsonage, which had fallen into decay. With Jane and three nieces, the daughters of a sister who had died, he came to prayers in the church twice every day, and twice a week he went into Salisbury to the cathedral, saying that its music ‘elevated his soul’. His prose book A Priest to the Temple, or The Country Parson, describes the ideal way a priest should serve his country parish.[[cite:g69-pf-herbert,g69-walton-herbert,pt-herbert-dwb]]",
+        "On 5 March 1629 he married Jane Danvers, and the next year he became rector of Fugglestone with Bemerton, near Salisbury, and was ordained priest on 19 September 1630. He repaired the chancel and rebuilt almost three parts of the parsonage, which had fallen into decay. His prose book A Priest to the Temple, or The Country Parson, describes the ideal way a priest should serve his country parish.[[cite:g69-pf-herbert,g69-walton-herbert,pt-herbert-dwb]]",
         "## The Temple",
         "Herbert died on 1 March 1633, not yet forty, and was buried at Bemerton. Before he died he sent his poems to his friend Nicholas Ferrar, to be made public if they might turn to the advantage of ‘any dejected poor soul’. The Temple came out that same year with Ferrar’s preface, and there were at least eleven editions of it in the seventeenth century. In ‘The Altar’ Herbert joined the look of the poem on the page with its words.[[cite:g69-pf-herbert,g69-walton-herbert,pt-herbert-dwb,g69-pf-vaughan]]",
         "> Heart-work and heaven-work make up his books. | Richard Baxter, on George Herbert",
@@ -338,7 +338,7 @@ LONG["george-herbert"] = dict(
         "## Aelod dros Drefaldwyn",
         "Ym mis Ionawr 1624 etholwyd Herbert yn aelod seneddol Trefaldwyn, ac eisteddodd eto yn senedd gyntaf Siarl I. Yn 1624 hefyd cafodd ran ym mywoliaeth Llandinam yn Sir Drefaldwyn, a’i chadw hyd ei farw. Roedd swydd yr areithiwr yn aml yn gam at yrfa yn y llys, ond erbyn diwedd 1624 roedd yn paratoi i gymryd urddau.[[cite:g69-pf-herbert,g69-walton-herbert,pt-herbert-dwb]]",
         "## Offeiriad y wlad",
-        "Ar 5 Mawrth 1629 priododd Jane Danvers, a’r flwyddyn wedyn daeth yn rheithor Fugglestone a Bemerton, ger Caersallog, ac fe’i hordeiniwyd yn offeiriad ar 19 Medi 1630. Atgyweiriodd y gangell ac ailgodi bron dair rhan o’r persondy, a oedd wedi dadfeilio. Gyda Jane a thair nith, merched chwaer a fu farw, deuai i weddïau’r eglwys ddwywaith bob dydd, a ddwywaith yr wythnos âi i Gaersallog i’r eglwys gadeiriol, gan ddweud bod ei cherddoriaeth yn ‘elevated his soul’. Disgrifia ei lyfr rhyddiaith A Priest to the Temple, or The Country Parson y modd delfrydol i offeiriad wasanaethu ei blwyf gwledig.[[cite:g69-pf-herbert,g69-walton-herbert,pt-herbert-dwb]]",
+        "Ar 5 Mawrth 1629 priododd Jane Danvers, a’r flwyddyn wedyn daeth yn rheithor Fugglestone a Bemerton, ger Caersallog, ac fe’i hordeiniwyd yn offeiriad ar 19 Medi 1630. Atgyweiriodd y gangell ac ailgodi bron dair rhan o’r persondy, a oedd wedi dadfeilio. Disgrifia ei lyfr rhyddiaith A Priest to the Temple, or The Country Parson y modd delfrydol i offeiriad wasanaethu ei blwyf gwledig.[[cite:g69-pf-herbert,g69-walton-herbert,pt-herbert-dwb]]",
         "## The Temple",
         "Bu farw Herbert ar 1 Mawrth 1633, cyn cyrraedd ei ddeugain, a’i gladdu yn Bemerton. Cyn marw anfonodd ei gerddi at ei gyfaill Nicholas Ferrar, i’w cyhoeddi pe gallent fod o les i ‘any dejected poor soul’. Daeth The Temple allan yr un flwyddyn gyda rhagair Ferrar, a chafwyd o leiaf un ar ddeg argraffiad ohono yn yr ail ganrif ar bymtheg. Yn ‘The Altar’ unodd Herbert olwg y gerdd ar y dudalen â’i geiriau.[[cite:g69-pf-herbert,g69-walton-herbert,pt-herbert-dwb,g69-pf-vaughan]]",
         "> Heart-work and heaven-work make up his books. | Richard Baxter, am George Herbert",
@@ -468,7 +468,7 @@ CITES["pt-apjohn-cy"] = src("Wicipedia", "Wicipedia", "Siôn ap Siôn", "Welsh W
 
 LONG["john-ap-john"] = dict(
     en=[
-        "John ap John of Ruabon, called Siôn ap Siôn, was the apostle of the Quakers in Wales. For more than forty years he travelled the length of Wales preaching, suffered prison for his faith, built the meetings that kept the Welsh Friends together, and was among the leaders of the Welsh Friends who settled the Welsh Tract in Pennsylvania.[[cite:pt-apjohn-dwb,g27-glenn-merion]]",
+        "John ap John of Ruabon, called Siôn ap Siôn, was the apostle of the Quakers in Wales. For more than forty years he travelled the length of Wales preaching, suffered prison for his faith, built the meetings that kept the Welsh Friends together, and was among the leaders of the Welsh Friends who asked William Penn for the lands that became the Welsh Tract in Pennsylvania.[[cite:pt-apjohn-dwb,g27-glenn-merion]]",
         "|| Born | About 1625, Pen-y-cefn, Ruabon",
         "|| Also called | Siôn ap Siôn",
         "|| First teacher | Morgan Llwyd of Wrexham",
@@ -489,7 +489,7 @@ LONG["john-ap-john"] = dict(
         "His wife Katrin died in 1695, and he went to live with his daughter and her husband John Mellor near Stafford, and there he died on 16 November 1697, faithful to the end.[[cite:pt-apjohn-dwb]]",
     ],
     cy=[
-        "John ap John o Riwabon, a elwid yn Siôn ap Siôn, oedd apostol y Crynwyr yng Nghymru. Am fwy na deugain mlynedd teithiodd hyd a lled Cymru yn pregethu, dioddefodd garchar dros ei ffydd, adeiladodd y cyfarfodydd a gadwodd Grynwyr Cymru ynghyd, ac roedd ymhlith arweinwyr y Cyfeillion Cymreig a ymsefydlodd yn y Rhandir Cymreig ym Mhennsylvania.[[cite:pt-apjohn-dwb,g27-glenn-merion]]",
+        "John ap John o Riwabon, a elwid yn Siôn ap Siôn, oedd apostol y Crynwyr yng Nghymru. Am fwy na deugain mlynedd teithiodd hyd a lled Cymru yn pregethu, dioddefodd garchar dros ei ffydd, adeiladodd y cyfarfodydd a gadwodd Grynwyr Cymru ynghyd, ac roedd ymhlith arweinwyr y Cyfeillion Cymreig a ofynnodd i William Penn am y tiroedd a ddaeth yn Rhandir Cymreig ym Mhennsylvania.[[cite:pt-apjohn-dwb,g27-glenn-merion]]",
         "|| Ganed | Tua 1625, Pen-y-cefn, Rhiwabon",
         "|| Ei enw arall | Siôn ap Siôn",
         "|| Ei athro cyntaf | Morgan Llwyd o Wrecsam",

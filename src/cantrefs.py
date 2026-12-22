@@ -10,7 +10,7 @@ cantref's story (Rhos, Meirionnydd, Ergyng), KINGDOM sends the map entry there i
 """
 import importlib
 
-FILES = ("arfon", "cantref_mawr", "tegeingl", "aberffraw", "cemais_mon", "rhosyr", "llyn", "arllechwedd", "dunoding", "rhufoniog", "dyffryn_clwyd", "penllyn", "mechain", "cydewain", "arwystli", "buellt", "elfael", "maelienydd", "gwerthrynion_ceri", "powys_fadog", "powys_wenwynwyn", "penweddig", "uwch_aeron", "is_aeron", "cemais_dyfed")
+FILES = ("arfon", "cantref_mawr", "tegeingl", "aberffraw", "cemais_mon", "rhosyr", "llyn", "arllechwedd", "dunoding", "rhufoniog", "dyffryn_clwyd", "penllyn", "mechain", "cydewain", "arwystli", "buellt", "elfael", "maelienydd", "gwerthrynion_ceri", "powys_fadog", "powys_wenwynwyn", "penweddig", "uwch_aeron", "is_aeron", "cemais_dyfed", "pebidiog", "rhos_dyfed", "daugleddau", "penfro", "gwarthaf", "emlyn", "cantref_bychan", "eginog", "selyf", "tewdos", "talgarth", "gorfynydd")
 MODS = []
 for _f in FILES:
     try:

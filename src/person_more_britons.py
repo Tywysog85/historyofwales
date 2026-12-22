@@ -169,11 +169,9 @@ CITES["pxb-efn-cy"] = cyw("Efnysien",
 ADD["efnysien"] = dict(en=[
     "## A lost text of his birth",
     "The Triads call Llŷr, father of Bendigeidfran and Branwen, one of the Three Exalted Prisoners of the Island of Britain, held captive by Euroswydd, who seems to have taken Llŷr’s wife Penarddun. That points to a lost text of how her sons Nisien and Efnysien were born. The englyn Efnysien sang over the bags in Ireland survives too: ‘In this bag there is flour of a kind’, the warriors hidden in it now ground like grain.[[cite:g69-wcd-llyr,g69-parker-branwen]]",
-    "It was Efnysien, too, who found out the trick the Irish had planned against Bendigeidfran and foiled it, and at the very end he lay down among the Irish dead, was thrown into the cauldron of rebirth, and stretched himself out until it burst into four pieces and his own heart burst with it.[[cite:g69-wcd-llyr]]",
 ], cy=[
     "## Stori goll am ei eni",
     "Mae’r Trioedd yn galw Llŷr, tad Bendigeidfran a Branwen, yn un o Dri Goruchel Garcharor Ynys Prydain, a gadwyd yn garcharor gan Euroswydd, a gymerodd, mae’n debyg, wraig Llŷr, Penarddun. Mae hyn yn cyfeirio at stori goll am sut y ganwyd ei meibion Nisien ac Efnysien. Mae’r englyn a ganodd Efnysien dros y boliau yn Iwerddon wedi goroesi hefyd: ‘Mae yn y bol hwn amryw flawd’, a’r rhyfelwyr a guddiwyd ynddo bellach wedi’u malu fel grawn.[[cite:g69-wcd-llyr,g69-parker-branwen]]",
-    "Efnysien hefyd a ddarganfu’r cynllwyn a fwriadai’r Gwyddyl yn erbyn Bendigeidfran ac a’i drechodd, ac yn y diwedd un gorweddodd ymhlith meirw’r Gwyddyl, fe’i taflwyd i’r pair dadeni, ac ymestynnodd nes iddo dorri’n bedwar darn a thorrodd ei galon yntau gydag ef.[[cite:g69-wcd-llyr]]",
 ])
 
 # ---------------------------------------------------------------- Math
@@ -186,11 +184,11 @@ CITES["pxb-math"] = wp("Math fab Mathonwy", "Math_fab_Mathonwy",
 ADD["math"] = dict(en=[
     "## North and south",
     "The Fourth Branch opens with Wales divided between two lords. Math ruled Gwynedd, and Pryderi son of Pwyll ruled the twenty-one cantrefs of the south: the seven of Dyfed, the seven of Morgannwg, the four of Ceredigion and the three of Ystrad Tywi.[[cite:pxb-math-guest]]",
-    "A triad counts the enchantment of Math son of Mathonwy one of the Three Great Enchantments of the Island of Britain, and says that he taught it to Gwydion. His father’s name is found in a poem of the Book of Taliesin, which speaks of the magic wand of Mathonwy, and in 1928 W. J. Gruffydd gave a whole book to the king and his text, Math vab Mathonwy.[[cite:g69-wcd-math]]",
+    "His father’s name is found in a poem of the Book of Taliesin, which speaks of the magic wand of Mathonwy, and in 1928 W. J. Gruffydd gave a whole book to the king and his text, Math vab Mathonwy.[[cite:g69-wcd-math]]",
 ], cy=[
     "## Gogledd a de",
     "Mae’r Bedwaredd Gainc yn agor â Chymru wedi’i rhannu rhwng dau arglwydd. Math a lywodraethai Wynedd, a Phryderi fab Pwyll a lywodraethai un cantref ar hugain y de: saith Dyfed, saith Morgannwg, pedwar Ceredigion a thri Ystrad Tywi.[[cite:pxb-math-guest]]",
-    "Mae triawd yn cyfrif hud Math fab Mathonwy yn un o Dair Prif Hud Ynys Prydain, ac yn dweud iddo’i ddysgu i Wydion. Ceir enw ei dad mewn cerdd yn Llyfr Taliesin, sy’n sôn am hudlath Mathonwy, ac yn 1928 rhoddodd W. J. Gruffydd lyfr cyfan i’r brenin a’i stori, Math vab Mathonwy.[[cite:g69-wcd-math]]",
+    "Ceir enw ei dad mewn cerdd yn Llyfr Taliesin, sy’n sôn am hudlath Mathonwy, ac yn 1928 rhoddodd W. J. Gruffydd lyfr cyfan i’r brenin a’i stori, Math vab Mathonwy.[[cite:g69-wcd-math]]",
 ])
 
 # ---------------------------------------------------------------- Gilfaethwy
@@ -219,15 +217,11 @@ CITES["pxb-goe-cy"] = cyw("Goewin",
 ADD["goewin"] = dict(en=[
     "## First her, then himself",
     "Goewin told the king plainly that she had not kept silent: she had cried out, and there was no one in the court who did not know of it. The wrong had been done to her, she said, and the dishonour to him. Math’s answer put her first. ‘First I will see that you have amends,’ he said, ‘and then I will have amends made to myself.’ Only after her wrong had been put right did he turn to his own.[[cite:pxb-math-guest]]",
-    "## In her own words",
-    "Her words to the king are kept in the text, short and plain: ‘Lord, seek now another to hold thy feet, for I am now a wife.’[[cite:g69-guest-math]]",
     "## Another telling",
     "At the end of the fifteenth century the poets Tudur Aled and Lewys Môn, who knew the old stories well, wrote as if it were Arianrhod, and not Goewin, whose maidenhood Math jealously guarded. W. J. Gruffydd took this to mean that the poets of Wales knew another version of the story, which has since been lost.[[cite:g69-wcd-arianrhod]]",
 ], cy=[
     "## Hi yn gyntaf, yna ef ei hun",
-    "Dywedodd Goewin yn blaen wrth y brenin na thawodd hi: gwaeddodd, ac nid oedd neb yn y llys na wyddai amdano. I hi y gwnaed y cam, meddai, ac iddo ef y gwarth. Rhoddodd ateb Math hi yn gyntaf. ‘Yn gyntaf mi a wnaf i ti gael iawn,’ meddai, ‘ac yna y caf i iawn fy hun.’ Dim ond wedi i’w cham hi gael ei unioni y trodd at ei gam ei hun.[[cite:pxb-math-guest]]",
-    "## Yn ei geiriau ei hun",
-    "Cedwir ei geiriau wrth y brenin yn y stori, yn fyr ac yn blaen: ‘Arglwydd, cais yn awr un arall i ddal dy draed, oherwydd gwraig wyf fi bellach.’[[cite:g69-guest-math]]",
+    "Dywedodd Goewin yn blaen wrth y brenin na thawodd hi: gwaeddodd, ac nid oedd neb yn y llys na wyddai amdano. Iddi hi y gwnaed y cam, meddai, ac iddo ef y gwarth. Rhoddodd ateb Math hi yn gyntaf. ‘Yn gyntaf mi a wnaf i ti gael iawn,’ meddai, ‘ac yna y caf i iawn fy hun.’ Dim ond wedi i’w cham hi gael ei unioni y trodd at ei gam ei hun.[[cite:pxb-math-guest]]",
     "## Fersiwn arall",
     "Ddiwedd y bymthegfed ganrif ysgrifennodd y beirdd Tudur Aled a Lewys Môn, a adwaenai’r hen straeon yn dda, fel petai Math yn gwarchod morwyndod Arianrhod, ac nid Goewin, yn eiddigeddus. Credai W. J. Gruffydd fod hyn yn dangos bod beirdd Cymru yn gwybod am fersiwn arall o’r stori, sydd wedi mynd ar goll ers hynny.[[cite:g69-wcd-arianrhod]]",
 ])
@@ -258,12 +252,12 @@ CITES["pxb-dyl"] = wp("Dylan ail Don", "Dylan_ail_Don",
     "Ymddengys fod yr elfen dylanw- yn dylanwad yn gyfansawdd o’r rhagddodiad dy- a llanw, o air sy’n golygu llif neu lenwi; Math, ei hen ewythr, a gydnabu’r bachgen a rhoi’r enw Dylan iddo.")
 ADD["dylan-ail-don"] = dict(en=[
     "## Named by Math",
-    "It was Math, his great-uncle, who took the boy as his own and gave him his name. ‘I will cause this one to be baptised,’ the king said of the fine yellow-haired child, ‘and Dylan is the name I will give him.’ The moment he was baptised he made for the sea and took its nature, and so he was called Dylan Eil Ton, Sea son of Wave, though W. J. Gruffydd took eil to mean ‘like’, so that he was like a wave.[[cite:pxb-math-guest,g69-wcd-dylan]]",
+    "It was Math, his great-uncle, who took the boy as his own and gave him his name. ‘I will cause this one to be baptised,’ the king said of the fine yellow-haired child, ‘and Dylan is the name I will give him.’ His name, Dylan Eil Ton, is rendered Sea son of Wave, though W. J. Gruffydd took eil to mean ‘like’, so that he was like a wave.[[cite:pxb-math-guest,g69-wcd-dylan]]",
     "## Maen Dylan",
     "Wales also remembered where he lies. The Stanzas of the Graves in the Black Book of Carmarthen place Dylan’s grave at Llanfeuno, where the wave makes a noise: that is Clynnog in Arfon. In that parish a small headland running into the sea was called Pwynt Maen Dylan, and Maen Dylan is still a name on the shore.[[cite:g69-wcd-dylan,wt-mj-graves]]",
 ], cy=[
     "## Wedi’i enwi gan Math",
-    "Math, ei hen ewythr, a gymerodd y bachgen yn eiddo iddo a rhoi ei enw iddo. ‘Mi a baraf fedyddio hwn,’ meddai’r brenin am y plentyn penfelyn hardd, ‘a Dylan yw’r enw a roddaf arno.’ Y funud y’i bedyddiwyd aeth am y môr a chymryd ei anian, ac felly fe’i galwyd yn Dylan Eil Ton, mab y môr a’r don, er i W. J. Gruffydd gymryd bod eil yn golygu ‘tebyg’, fel ei fod yn debyg i don.[[cite:pxb-math-guest,g69-wcd-dylan]]",
+    "Math, ei hen ewythr, a gymerodd y bachgen yn eiddo iddo a rhoi ei enw iddo. ‘Mi a baraf fedyddio hwn,’ meddai’r brenin am y plentyn penfelyn hardd, ‘a Dylan yw’r enw a roddaf arno.’ Mae ei enw, Dylan Eil Ton, yn golygu mab y môr a’r don, er i W. J. Gruffydd gymryd bod eil yn golygu ‘tebyg’, fel ei fod yn debyg i don.[[cite:pxb-math-guest,g69-wcd-dylan]]",
     "## Maen Dylan",
     "Cofiodd Cymru hefyd ble mae’n gorwedd. Mae Englynion y Beddau yn Llyfr Du Caerfyrddin yn gosod bedd Dylan yn Llanfeuno, lle mae’r don yn gwneud twrw: hynny yw Clynnog yn Arfon. Yn y plwyf hwnnw galwyd penrhyn bach sy’n rhedeg i’r môr yn Bwynt Maen Dylan, ac mae Maen Dylan yn enw ar y glannau o hyd.[[cite:g69-wcd-dylan,wt-mj-graves]]",
 ])
@@ -293,12 +287,12 @@ CITES["pxb-gro-cy"] = cyw("Gronw Pebr",
     "Gronw Pebr, Cymraeg Canol Gronw Pebyr; mae Gronw yn ffurf gynnar ar yr enw personol G(o)ronwy; mae’r testun yn amrywio rhwng Pybyr, Pebyr a Pef(y)r: ystyr pybyr yw cryf, darbodus, ac ystyr pefr yw disglair, hardd, golau, efallai’r mwyaf addas i Ronw; dywedodd Lleu wrth Flodeuwedd fod rhaid iddo yn gyntaf ymolchi mewn cafn â tho arno ar lan afon; roedd y tri ar lan Afon Cynfal, ger Ffestiniog heddiw; yn fuan wedyn priodwyd Gronw a Blodeuwedd.")
 ADD["gronw-pebr"] = dict(en=[
     "## Strong or shining",
-    "Gronw is an early form of the name Goronwy. His second name, Pebr or Pefr, is harder. Rachel Bromwich translated pefr as ‘radiant’, though Peter Bartrum thought ‘handsome’ might be enough. The shining one may fit him best, and so he is Gronw the Radiant.[[cite:g69-wcd-gronwy]]",
+    "Gronw is an early form of the name Goronwy. His second name, Pebr or Pefr, is harder. Rachel Bromwich translated pefr as ‘radiant’, adding that ‘handsome’ might be enough. The shining one may fit him best, and so he is Gronw the Radiant.[[cite:g69-wcd-gronwy]]",
     "## Lord of Penllyn",
     "He was lord of Penllyn, the country around Bala, where a hill by Llyn Tegid once bore his name, and the text takes him west to the river Cynfal in Ardudwy. There, on the bank of the river, a bath was set with a roof over it, as Lleu himself had described, while Gronw lay in wait on the hill of Bryn Cyfergyr. After the spear was thrown, he went with Blodeuwedd to the palace and took Ardudwy, so that Ardudwy and Penllyn were both under his sway, until Lleu was restored and took his life in turn.[[cite:g69-guest-math,g69-wcd-gronwy]]",
 ], cy=[
     "## Cryf neu ddisglair",
-    "Mae Gronw yn ffurf gynnar ar yr enw Goronwy. Mae ei ail enw, Pebr neu Pefr, yn anos. Cyfieithodd Rachel Bromwich pefr yn ‘radiant’, disglair, er y credai Peter Bartrum y byddai ‘golygus’ yn ddigon. Efallai mai’r un disglair sy’n gweddu orau iddo, ac felly ef yw Gronw Pebr.[[cite:g69-wcd-gronwy]]",
+    "Mae Gronw yn ffurf gynnar ar yr enw Goronwy. Mae ei ail enw, Pebr neu Pefr, yn anos. Cyfieithodd Rachel Bromwich pefr yn ‘radiant’, disglair, gan ychwanegu y gallai ‘golygus’ fod yn ddigon. Efallai mai’r un disglair sy’n gweddu orau iddo, ac felly ef yw Gronw Pebr.[[cite:g69-wcd-gronwy]]",
     "## Arglwydd Penllyn",
     "Ef oedd arglwydd Penllyn, y wlad o gwmpas y Bala, lle bu bryn ger Llyn Tegid unwaith yn dwyn ei enw, ac mae’r stori’n mynd ag ef tua’r gorllewin at afon Cynfal yn Ardudwy. Yno, ar lan yr afon, gosodwyd baddon â tho arno, fel y disgrifiodd Lleu ei hun, tra gorweddai Gronw mewn cynllwyn ar Fryn Cyfergyr. Wedi taflu’r waywffon, aeth gyda Blodeuwedd i’r llys a meddiannu Ardudwy, fel bod Ardudwy a Phenllyn ill dwy dan ei lywodraeth, nes i Leu gael ei adfer a’i ladd yntau.[[cite:g69-guest-math,g69-wcd-gronwy]]",
 ])
@@ -324,16 +318,16 @@ CITES["pxb-cun"] = wp("Cunobelinus", "Cunobelinus",
     "Dywed Strabo ei fod yn ôl pob tebyg yn un o frenhinoedd Prydain a anfonodd lysgenhadon at Augustus; cymerodd Epaticcus brifddinas yr Atrebates, Calleva (Silchester), erbyn tua 25 OC; dywed Suetonius i Adminius gael ei alltudio gan ei dad tua 40 OC a ffoi at Caligula, a gymerodd hynny fel ymostyngiad yr ynys gyfan a pharatoi goresgyniad, yna rhoi’r gorau iddo gan orchymyn i’w filwyr gasglu cregyn; dywed Dio Cassius fod y ‘Bodunni’, y Dobunni yn swydd Gaerloyw yn ôl pob tebyg, yn talu teyrnged i’r Catuvellauni, gan ddangos bod ei rym yn ymestyn y tu hwnt i’r de-ddwyrain; efallai mai ŵyr iddo oedd Sallustius Lucullus, llywodraethwr Rhufeinig Prydain yn niwedd y ganrif gyntaf; mae’r ach Harleiaidd sy’n cynnwys Caratauc map Cinbelin map Teuhant hefyd yn enwi Guidgen (Gwydion) a Lou (Lleu); yn Hanes Sieffre mae gan Kymbelinus ddau fab, Guiderius ac Arvirargus, sy’n ymladd yn erbyn Claudius.")
 ADD["cynfelyn"] = dict(en=[
     "## Embassies to Augustus",
-    "Cunobelinus kept close ties with Rome. The Greek geographer Strabo wrote that the princes of Britain sent embassies to the emperor Augustus, and Cunobelinus was very likely one of them. His power reached far beyond his own capital at Camulodunum: he greatly extended his lands at the expense of neighbours such as the Trinovantes, and the Roman writer Suetonius called him king of the Britons.[[cite:g69-wcd-cunobelinus,g01-eh-ironage]]",
+    "Cunobelinus kept close ties with Rome. The Greek geographer Strabo wrote that the princes of Britain sent embassies to the emperor Augustus, and Cunobelinus was very likely one of them.[[cite:g69-wcd-cunobelinus,g01-eh-ironage]]",
     "## The emperor and the exile",
-    "Towards the end of his long reign, about AD 40, Cunobelinus banished his son Adminius, who had tried to seize the throne. Adminius went over to the Romans with a small force, and Suetonius wrote that receiving his surrender was all the emperor Caligula achieved in the north. Cunobelinus himself died at a great age, and his sons Togodumnus and Caratacus were left to face the Romans when they came.[[cite:g69-wcd-cunobelinus,g01-suetonius]]",
+    "Towards the end of his long reign, about AD 40, Cunobelinus banished his son Adminius, who had tried to seize the throne. Suetonius wrote that receiving his surrender was all the emperor Caligula achieved in the north. Cunobelinus himself died at a great age, and his sons Togodumnus and Caratacus were left to face the Romans when they came.[[cite:g69-wcd-cunobelinus,g01-suetonius]]",
     "## A memory in the pedigree",
     "An old Welsh pedigree among the Harleian genealogies keeps the names Caratauc map Cinbelin map Teuhant, Caradog son of Cynfelyn son of Teuhant, as if some memory of the family survived, though his father Tasciovanus is otherwise known only from his coins. Geoffrey of Monmouth knew part of that tradition: in his History, Kymbelinus is the son of Tenuantius and has two sons, Guiderius and Arviragus, and in the Welsh Brut his name is given rightly as Cynfelyn.[[cite:g69-wcd-cunobelinus]]",
 ], cy=[
     "## Llysgenhadon at Augustus",
-    "Cadwodd Cunobelinus gysylltiad agos â Rhufain. Ysgrifennodd y daearyddwr Groegaidd Strabo fod tywysogion Prydain wedi anfon llysgenhadon at yr ymerawdwr Augustus, ac roedd Cunobelinus yn debyg iawn o fod yn un ohonynt. Ymestynnodd ei rym ymhell y tu hwnt i’w brifddinas yn Camulodunum: helaethodd ei diroedd yn fawr ar draul cymdogion fel y Trinovantes, a galwodd yr awdur Rhufeinig Suetonius ef yn frenin y Brythoniaid.[[cite:g69-wcd-cunobelinus,g01-eh-ironage]]",
+    "Cadwodd Cunobelinus gysylltiad agos â Rhufain. Ysgrifennodd y daearyddwr Groegaidd Strabo fod tywysogion Prydain wedi anfon llysgenhadon at yr ymerawdwr Augustus, ac roedd Cunobelinus yn debyg iawn o fod yn un ohonynt.[[cite:g69-wcd-cunobelinus,g01-eh-ironage]]",
     "## Yr ymerawdwr a’r alltud",
-    "Tua diwedd ei deyrnasiad hir, tua 40 OC, alltudiodd Cunobelinus ei fab Adminius, a geisiodd gipio’r orsedd. Aeth Adminius drosodd at y Rhufeiniaid gyda llu bychan, ac ysgrifennodd Suetonius mai derbyn ei ildiad oedd y cyfan a gyflawnodd yr ymerawdwr Caligula yn y gogledd. Bu farw Cunobelinus ei hun yn hen iawn, a gadawyd ei feibion Togodumnus a Caratacus i wynebu’r Rhufeiniaid pan ddaethant.[[cite:g69-wcd-cunobelinus,g01-suetonius]]",
+    "Tua diwedd ei deyrnasiad hir, tua 40 OC, alltudiodd Cunobelinus ei fab Adminius, a geisiodd gipio’r orsedd. Ysgrifennodd Suetonius mai derbyn ei ildiad oedd y cyfan a gyflawnodd yr ymerawdwr Caligula yn y gogledd. Bu farw Cunobelinus ei hun yn hen iawn, a gadawyd ei feibion Togodumnus a Caratacus i wynebu’r Rhufeiniaid pan ddaethant.[[cite:g69-wcd-cunobelinus,g01-suetonius]]",
     "## Cof yn yr ach",
     "Mae hen ach Gymraeg ymhlith achau Harley yn cadw’r enwau Caratauc map Cinbelin map Teuhant, Caradog fab Cynfelyn fab Teuhant, fel petai rhyw gof am y teulu wedi goroesi, er mai o’i ddarnau arian yn unig yr adwaenir ei dad Tasciovanus fel arall. Roedd Sieffre o Fynwy yn gwybod rhan o’r traddodiad hwnnw: yn ei Hanes, mae Kymbelinus yn fab i Tenuantius a chanddo ddau fab, Guiderius ac Arviragus, ac yn y Brut Cymraeg rhoddir ei enw’n gywir, Cynfelyn.[[cite:g69-wcd-cunobelinus]]",
 ])

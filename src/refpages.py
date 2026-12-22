@@ -685,11 +685,18 @@ def topic_page(t, have):
 # Browse by Topic (topics.html): the one place for every subject, the topic guides and the big subject pages together
 # (outside navigation review, Ifan 28 Nov 2026, item 2: "Topics Overview" and "Topic guides" were two pages; the old
 # Topics Overview address, /en/explore-topics, now forwards here).
-TOPIC_SUBJECTS = ["battles.html", "castles.html", "laws.html", "symbols.html", "firsts.html", "towns.html", "saints.html", "kings.html", "legends.html", "literature.html", "welsh.html"]
+TOPIC_SUBJECTS = ["battles.html", "castles.html", "laws.html", "symbols.html", "firsts.html", "towns.html", "saints.html", "kings.html", "legends.html", "literature.html", "welsh.html",
+                  # more of the big subjects that have a hub of their own (review list 7, no. 142); exists() skips any not built
+                  "sites.html", "churches.html", "cantrefi.html", "family-trees.html", "courts.html", "manuscripts.html", "texts.html", "museums.html", "sport.html", "remedies.html"]
 TOPIC_SUBJECT_NAMES = {"battles.html": ("Battles of Wales", "Brwydrau Cymru"), "castles.html": ("Castles of Wales", "Cestyll Cymru"), "laws.html": ("The Laws of Hywel Dda", "Cyfreithiau Hywel Dda"),
                        "symbols.html": ("Symbols and traditions", "Symbolau a thraddodiadau"), "firsts.html": ("Welsh world firsts", "Cymru oedd y cyntaf"), "topic-buildings.html": ("Houses and buildings", "Tai ac adeiladau"),
                        "towns.html": ("Towns and villages", "Trefi a phentrefi"), "saints.html": ("Saints of Wales", "Seintiau Cymru"), "kings.html": ("Kings and princes", "Brenhinoedd a thywysogion"),
-                       "legends.html": ("Legends", "Chwedlau"), "literature.html": ("Welsh literature", "Llenyddiaeth Gymraeg"), "welsh.html": ("Learn Cymraeg", "Dysgu Cymraeg")}   # not the same name as the language's history guide (item 13)
+                       "legends.html": ("Legends", "Chwedlau"), "literature.html": ("Welsh literature", "Llenyddiaeth Gymraeg"), "welsh.html": ("Learn Cymraeg", "Dysgu Cymraeg"),
+                       "sites.html": ("Historic sites map", "Map o safleoedd hanesyddol"), "churches.html": ("Cathedrals, abbeys and churches", "Eglwysi cadeiriol, abatai ac eglwysi"),
+                       "cantrefi.html": ("Cantrefi and commotes", "Cantrefi a chymydau"), "family-trees.html": ("Royal family trees", "Achau brenhinol"),
+                       "courts.html": ("The princes’ courts in 3D", "Llysoedd y tywysogion mewn 3D"), "manuscripts.html": ("Medieval Welsh manuscripts", "Llawysgrifau Cymraeg canoloesol"),
+                       "texts.html": ("The old Welsh texts", "Yr hen destunau Cymraeg"), "museums.html": ("The museums of Wales", "Amgueddfeydd Cymru"),
+                       "sport.html": ("Sport in Wales", "Chwaraeon yng Nghymru"), "remedies.html": ("Welsh remedies", "Meddyginiaethau Cymreig")}   # not the same name as the language's history guide (item 13)
 TOPIC_SUBJECT_LINES = {"towns.html": ("Find your own town or village: its history and what its name means.", "Dewch o hyd i’ch tref neu’ch pentref: ei hanes ac ystyr ei enw."),
                        "saints.html": ("The saints of Wales, from Dewi to Dwynwen, and the churches named after them.", "Seintiau Cymru, o Ddewi i Ddwynwen, a’r eglwysi a enwyd ar eu hôl."),
                        "kings.html": ("Every kingdom of Wales and the kings and princes who ruled it.", "Pob teyrnas yng Nghymru a’r brenhinoedd a’r tywysogion a’i rheolodd.")}
@@ -775,6 +782,17 @@ def stage_svg(k, ids, cen):
         x = sum(cen[n][0] * cen[n][1] for n in blocks) / sa
         y = sum(cen[n][0] * cen[n][2] for n in blocks) / sa
         labels += f'<text class="kg-label" x="{x:.0f}" y="{y:.0f}"><tspan class="l-en">{g["e"](lab[0])}</tspan><tspan class="l-cy">{g["e"](lab[1])}</tspan></text>'
+    # councils too small to carry a name get a numbered marker that matches the numbered legend (review list 6, no. 113)
+    for i, gr in enumerate(k["groups"]):
+        lab = gr[4] if len(gr) > 4 else [gr[0], gr[1]]
+        if k.get("numbered") and not lab[0] and gr[3] != "*":
+            bl = [n for n in gr[3] if n in cen]
+            sa = sum(cen[n][0] for n in bl)
+            if sa:
+                x = sum(cen[n][0] * cen[n][1] for n in bl) / sa
+                y = sum(cen[n][0] * cen[n][2] for n in bl) / sa
+                labels += (f'<g class="mp-num" aria-hidden="true"><circle cx="{x:.0f}" cy="{y:.0f}" r="11"/>'
+                           f'<text x="{x:.0f}" y="{y:.0f}">{i + 1}</text></g>')
     return f'<svg class="mp-map" viewBox="-10 -10 620 691" role="img" aria-label="{g["e"](k["en"])}‖{g["e"](k["cy"])}"><g class="mp-la">{uses}</g>{labels}</svg>'
 
 
@@ -787,7 +805,7 @@ def maps_page(have):
     jump = "".join(f'<a href="#map-{k["id"]}">{bi(k["en"].split(":")[0], k["cy"].split(":")[0])}</a>' for k in stages)
     cards = ""
     for n, k in enumerate(stages):
-        legend = "".join(f'<li style="--k:{gr[2]}"><i></i>{bi(gr[0], gr[1])}</li>' for gr in k["groups"])
+        legend = "".join(f'<li style="--k:{gr[2]}"><i></i>' + (f'<b class="mp-n">{i + 1}</b> ' if k.get("numbered") else "") + f'{bi(gr[0], gr[1])}</li>' for i, gr in enumerate(k["groups"]))
         nav = ((f'<a href="#map-{stages[n - 1]["id"]}">← {bi("Earlier", "Cynharach")}</a>' if n else "")
                + (f'<a href="#map-{stages[n + 1]["id"]}">{bi("Later", "Diweddarach")} →</a>' if n + 1 < len(stages) else ""))
         cards += (f'<article class="mp-stage" id="map-{k["id"]}">{stage_svg(k, ids, cen)}<div class="mp-text">'
@@ -798,7 +816,7 @@ def maps_page(have):
                       f"{len(stages)} o fapiau o Gymru, o’r pedwar llwyth a wynebodd Rufain i’r Senedd heddiw: y teyrnasoedd, y tywysogion, y Mers, y siroedd a’r cynghorau.", art="roman")
             + g["section"](defs + f'<p class="ref-intro">{bi("Scroll down to watch the map of Wales change, or jump to a year. Borders before 1974 are drawn with modern council areas as building blocks, so they are close rather than exact.", "Sgroliwch i lawr i wylio map Cymru’n newid, neu neidiwch i flwyddyn. Mae’r ffiniau cyn 1974 wedi’u llunio gydag ardaloedd cynghorau modern fel blociau adeiladu, felly maent yn agos yn hytrach nag yn union.")}</p>'
                            f'<nav class="dc-jump mp-jump" aria-label="Maps‖Mapiau">{jump}</nav>'
-                           f'<p><a class="btn" href="map.html">{bi("Play the moving map", "Chwarae’r map symudol")} →</a> <a class="btn" href="town-place-name-map.html">{bi("The place-name map: what every town’s name means", "Map enwau lleoedd: ystyr enw pob tref")} →</a></p>'
+                           f'<p><a class="btn" href="map.html#kingdoms">{bi("Play the moving map", "Chwarae’r map symudol")} →</a> <a class="btn" href="town-place-name-map.html">{bi("The place-name map: what every town’s name means", "Map enwau lleoedd: ystyr enw pob tref")} →</a></p>'
                            f'<div class="mp-list">{cards}</div>', top=True))
     return g["page"]("maps.html", "Maps of Wales through time · History of Wales",
                      "Historical maps of Wales: the four peoples, Roman Wales, the early kingdoms, Rhodri Mawr, Hywel Dda, Gruffudd ap Llywelyn, Pura Wallia and the March, 1267, 1284, Glyndŵr, the 13 shires, 1974, 1996 and today.",
@@ -813,6 +831,8 @@ MAP_CSS = """
 .mp-map{width:100%;height:auto;display:block}
 .mp-la use{stroke-width:1.2;stroke-opacity:.9;fill-opacity:.85;stroke-linejoin:round}
 .mp-map .kg-label{font-size:22px}
+.mp-num circle{fill:#11151f;fill-opacity:.82;stroke:#fff;stroke-width:1.2}.mp-num text{fill:#fff;font:700 13px/1 system-ui,sans-serif;text-anchor:middle;dominant-baseline:central}
+.mp-legend .mp-n{display:inline-block;min-width:1.4em;font-variant-numeric:tabular-nums;color:var(--muted)}
 .mp-legend{margin:1rem 0 .4rem;grid-template-columns:repeat(auto-fill,minmax(12rem,1fr))}
 .mp-nav{display:flex;gap:1.2rem;font-size:.9rem;margin-top:.8rem}.mp-nav a{color:var(--muted)}
 @media (max-width:760px){.mp-stage{grid-template-columns:1fr}.mp-map{max-width:22rem;margin:0 auto}}
@@ -874,6 +894,34 @@ def site_rows():
     return out
 
 
+_SITE_STOP = {"the", "of", "and", "at", "st", "saint", "y", "yr", "a", "ac", "near", "site", "remains", "ruins"}
+_SITE_KIND = {"castle": "castle", "castell": "castle", "abbey": "abbey", "abaty": "abbey", "priory": "priory", "priordy": "priory",
+              "cathedral": "cathedral", "eglwys": "church", "church": "church", "chapel": "chapel", "capel": "chapel", "palace": "palace", "palas": "palace",
+              "bridge": "bridge", "pont": "bridge", "cross": "cross", "croes": "cross", "well": "well", "ffynnon": "well", "mill": "mill", "melin": "mill",
+              "villa": "villa", "fort": "fort", "caer": "fort", "gaer": "fort", "hillfort": "hillfort", "bryngaer": "hillfort", "court": "court", "llys": "court",
+              "chamber": "chamber", "cromlech": "chamber", "siambr": "chamber", "stone": "stone", "maen": "stone", "circle": "circle", "cylch": "circle",
+              "gate": "gate", "porth": "gate", "walls": "walls", "muriau": "walls", "tower": "tower", "twr": "tower", "landscape": "landscape", "tirwedd": "landscape",
+              "village": "village", "pentref": "village", "house": "house", "hall": "house", "plas": "house"}
+
+
+def _site_words(*names):
+    import unicodedata
+    out = set()
+    for n in names:
+        n = unicodedata.normalize("NFD", (n or "").lower())
+        out |= {w for w in re.split(r"[^a-z]+", "".join(ch for ch in n if unicodedata.category(ch) != "Mn")) if len(w) > 1 and w not in _SITE_STOP}
+    return out
+
+
+def same_site(r, p):
+    """True when a Cadw site and a place page are the same thing: they share a name word, and if both say what kind
+    of site they are (castle, cathedral, burial chamber...), the kind agrees."""
+    a, b = _site_words(r["en"], r["cy"]), _site_words(p["en"], p.get("cy", ""))
+    ka, kb = {_SITE_KIND[w] for w in a if w in _SITE_KIND}, {_SITE_KIND[w] for w in b if w in _SITE_KIND}
+    na, nb = {w for w in a if w not in _SITE_KIND}, {w for w in b if w not in _SITE_KIND}
+    return bool(na & nb) and (not ka or not kb or bool(ka & kb))
+
+
 def sites_page(have):
     rows = site_rows()
     if not rows:
@@ -886,14 +934,15 @@ def sites_page(have):
     places = g["D"].PLACES
     det = {}
     for r in rows:
-        pl = next((p["id"] for p in places if abs(p["lat"] - r["lat"]) < .005 and abs(p["lon"] - r["lon"]) < .008), None)
+        # near AND the same name: nearness alone sent Plas Mawr to Conwy Castle and Brecon Castle to the cathedral (review list 7, no. 126)
+        pl = next((p["id"] for p in places if abs(p["lat"] - r["lat"]) < .005 and abs(p["lon"] - r["lon"]) < .008 and same_site(r, p)), None)
         if pl and exists(f"place-{pl}.html", have):
             det[r["q"]] = {"l": [[f"place-{pl}.html", *TITLES.get(f"place-{pl}.html", (pl, pl))]]}
     for r in rows:   # a Cadw site closed for now says so on its card
         cs = closed_status(r["en"]) if r["visit"] else None
         if cs:
             det.setdefault(r["q"], {}).update(n=cs[0] + ".", nc=cs[1] + ".")
-    data_rows = [[r["q"], r["en"], r["cy"], r["x"], r["y"], ST.CAT_IX[r["cat"]], r["typ"], r["per"], lai[r["la"]], r["lat"], r["lon"], r["visit"]] for r in rows]
+    data_rows = [[r["q"], r["en"], r["cy"], r["x"], r["y"], ST.CAT_IX[r["cat"]], r["typ"], r["per"], lai[r["la"]], r["lat"], r["lon"], r["visit"], r["num"], r["comm"]] for r in rows]   # Cadw number and community: searchable, and they tell same-name places apart (review list 7, nos. 136-137)
     payload = dict(c=data_rows, d=det, k=kinds, g=[[c[1], c[2], c[3]] for c in ST.CATS], la=[list(a) for a in las], counties=g["county_lines"](),
                    W=g["geo"]["W"], H=g["geo"]["H"], P=[g["geo"]["minx"], g["geo"]["maxy"], g["geo"]["k"], g["geo"]["sc"]],
                    dc=ST.PERIOD_CY, order=list(range(len(ST.CATS) - 1, -1, -1)), hi0=False, hp="site-", aria="Map of Wales with its historic sites",
@@ -932,7 +981,16 @@ def sites_page(have):
     for la, la_cy in las:
         rs = sorted([r for r in visit if r["la"] == la], key=lambda r: r["en"])
         if rs:
-            items = "".join(f'<li><button class="cm-show g{ST.CAT_IX[r["cat"]]}" data-q="{r["q"]}"><i></i>{bi(r["en"], r["cy"])}</button></li>' for r in rs)
+            # each name is a real link to Cadw's own record, so it works without scripts too (no. 139); with scripts it shows the
+            # site on the map. A site shut for now says so here as well as on its card (review list 7, no. 138)
+            def _li(r):
+                rec = "https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang={}&id=" + e(r["q"])
+                cs = closed_status(r["en"])
+                sh = (f'<small class="cm-shut">{bi(cs[0], cs[1])}</small>') if cs else ""
+                cl = f'cm-show g{ST.CAT_IX[r["cat"]]}'
+                return ('<li>' + "".join(f'<a class="{cl} l-{lg}" lang="{lg}" href="{rec.format(lg)}" data-q="{e(r["q"])}" target="_blank" rel="noopener"><i></i>{e(nm)}</a>'
+                                         for lg, nm in (("en", r["en"]), ("cy", r["cy"] or r["en"]))) + sh + '</li>')
+            items = "".join(_li(r) for r in rs)
             lists += f'<details class="cm-la"><summary>{bi(la, la_cy)} <b>{len(rs)}</b></summary><ul>{items}</ul></details>'
     intro_en = ["Wales has one of the richest landscapes of monuments in Europe: burial chambers older than the pyramids, stone circles, more than a thousand hillforts, Roman forts, the carved stones of the early kings and saints, abbeys, castles and the works of the first industrial nation.",
                 f"This map shows all {n_all:,} scheduled monuments, the sites protected by law as the most important in Wales. Filter by kind, zoom in to your own area, or tap “Sites near me” to find what is on your doorstep.",

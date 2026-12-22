@@ -455,7 +455,7 @@ ADD["person:eliffer-gosgorddfawr"] = dict(
         "## Gwenddolau fab Ceidio",
         "Mae hanes meibion Eliffer ynghlwm wrth y gwŷr y buont yn ymladd yn eu herbyn a’r gwŷr a farchogodd gyda hwy. Roedd Gwenddolau, a gyfarfuant yn Arfderydd, o’u tylwyth eu hunain: gwna Bonedd Gwŷr y Gogledd ei dad Ceidio yn fab i Arthwys, a rhoddir Arthwys fab Mar yn hynafiad i Eliffer Gosgorddfawr hefyd, fel mai o fewn llinach Coel yr ymladdwyd brwydr 573." + "[[cite:f29b-wcd-ceidio]]",
         "Geilw Bartrum Wenddolau yn berson hanesyddol. Yn Llyfr Du Caerfyrddin, mae Myrddin yn ei gofio’n bennaf ar frenhinoedd y Gogledd ac yn hael tu hwnt, ac mewn cerdd arall yno dywed Gwyn ap Nudd iddo fod yn y fan lle lladdwyd Gwenddolau fab Ceidio, colofn caneuon." + "[[cite:f29b-wcd-gwenddoleu]]",
-        "## Y osgordd ffyddlon",
+        "## Yr osgordd ffyddlon",
         "Cofia’r Trioedd wŷr Gwenddolau fel un o Dair Gosgordd Ffyddlon Ynys Prydain, am iddynt ddal i ymladd yn Arfderydd am bythefnos a mis wedi lladd eu harglwydd; un cant ar hugain ohonynt oedd. Hwy yw’r gwrthwyneb llwyr i’r osgordd anffyddlon a adawodd Wrgi a Pheredur ar eu pennau eu hunain yng Nghaer Greu." + "[[cite:f29b-wcd-arderydd]]",
         "Cyfrif triawd arall Arfderydd ymhlith Tri Ofergad Ynys Prydain, a achoswyd, meddai, oherwydd nyth ehedydd, ac roedd y bardd Tudur Aled, a flodeuai rhwng 1480 a 1526, yn dal i ganu amdani fel ymryson trist. Barnai Bartrum fod y cofnod yn Annales Cambriae, ar wahân i un ychwanegiad diweddarach, yn cadw hen gof sydd yn hanesyddol yn ôl pob tebyg." + "[[cite:f29b-wcd-arderydd]]",
         "## Dunod a’r daith ar Gorfan",

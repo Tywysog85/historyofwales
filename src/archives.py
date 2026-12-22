@@ -19,7 +19,7 @@ def setup(glob):
 
 
 KINDS = [("mss", "Manuscripts", "Llawysgrifau"), ("rec", "Records", "Cofnodion"), ("mus", "Museums and Sites", "Amgueddfeydd a Safleoedd"),
-         ("abr", "Abroad", "Dramor")]
+         ("abr", "Outside Wales", "Y Tu Allan i Gymru")]   # Kew, the Bodleian, the British Library and Paris (review list 8, no. 178)
 
 CARDS = [
     ("nlw", "mss rec", "place-library.html", "The National Library of Wales", "Llyfrgell Genedlaethol Cymru",
@@ -68,7 +68,7 @@ CARDS = [
      "Eglwys Gymreig a dwy brifysgol. Daeth adref i Gymru unwaith, ar gyfer y flwyddyn 2000.",
      [("https://www.archives-nationales.culture.gouv.fr/", "The Archives nationales", "Yr Archives nationales")],
      ["event-the-pennal-letter.html", "story-pennal-letter.html", "story-glyndwr.html"]),
-    ("tna", "rec", "story-llywelyn-and-the-conquest.html", "The National Archives", "Yr Archifau Gwladol",
+    ("tna", "rec abr", "story-llywelyn-and-the-conquest.html", "The National Archives", "Yr Archifau Gwladol",
      "Kew, London", "Kew, Llundain",
      "The records of the English Crown: the copies of the treaties made with the princes, such as Montgomery (1267) and Aberconwy "
      "(1277), the castle-building accounts of Edward I, and the Home Office papers on the Newport Rising and the Rebecca Riots.",
@@ -433,7 +433,11 @@ def _title(href):
 def _card(c):
     bi, e, PX = g["bi"], g["e"], g["PX"]
     cid, kinds, pic, nen, ncy, wen, wcy, hen, hcy, outs, ours = c
-    out = "".join(f'<a href="{e(u)}" target="_blank" rel="noopener">{bi(a, b)} ↗</a>' for u, a, b in outs)
+    # a site with a Welsh address of its own opens it on Cymraeg pages (the pairs in data.py ONLINE; review list 8, no. 167)
+    cyu = {x["u"]: x["uCy"] for x in g["D"].ONLINE if x.get("uCy")}
+    out = "".join((f'<a class="l-en" lang="en" href="{e(u)}" target="_blank" rel="noopener">{e(a)} ↗</a>'
+                   f'<a class="l-cy" lang="cy" href="{e(cyu[u])}" target="_blank" rel="noopener">{e(b)} ↗</a>') if u in cyu
+                  else f'<a href="{e(u)}" target="_blank" rel="noopener">{bi(a, b)} ↗</a>' for u, a, b in outs)
     mine = ", ".join(f'<a href="{h}">{bi(*_title(h))}</a>' for h in ours)
     return (f'<article class="s-card ar-card" id="{cid}" data-k="{kinds}"><span class="art">{PX.card_img(pic) or ""}</span>'
             f'<div class="txt"><h3>{bi(nen, ncy)}</h3><p class="ar-where">{bi(wen, wcy)}</p><p>{bi(hen, hcy)}</p>'

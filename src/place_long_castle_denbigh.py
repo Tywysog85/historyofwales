@@ -359,7 +359,7 @@ _s("dy-parry-llwyd", "Parry, Cambrian Plutarch", "Parry, Cambrian Plutarch",
     "died that year in his forty-first year; his portrait, at Aston, shows a handsome and intelligent face; the description of Britain is remarkable for the boldness with which it controverts received authorities on the sites of ancient forts and towns; the letter on Anglesey was printed at Antwerp in 1570 and by Richard, son of Sir John Price, in 1573; he had two sons and two daughters; Twyne’s translation of 1573 came with "
     "verses of praise: ‘Thy country, Llwyd, is bounden much to thee, Thou makest it unto us not only known, But unto such as "
     "in far countries be’; his description of Denbigh (Breviary, pp. 66–67): ‘This fine town and my sweet country, being compassed well nigh about with very fair parks, and standing in the entrance of an exceeding pleasant valley’, its hills yielding flesh and white meats, the valley corn and grass, the rivers and sea fish and fowl, wines coming from Spain, France and Greece, the chief town of the shire and a great market for all North Wales; ‘The "
-    "indwellers have the use of both tongues’; Moses Williams published a fine edition in 1723; Parry calls him the first "
+    "indwellers have the use of both tongues’; Moses Williams published a fine edition in 1731; Parry calls him the first "
     "writer who carried ‘beyond the boundaries of his native land, an accurate knowledge of her history and antiquities’.",
     "Astudiodd feddygaeth yn Rhydychen a bu am bymtheng mlynedd yn nheulu’r Arglwydd Arundel, ac yn ystod y cyfnod hwnnw, "
     "meddai wrth Ortelius, ni chafodd gyfle i siarad nac ysgrifennu Lladin; ei waith cyntaf oedd Almanac a Chalendr, yna "
@@ -371,7 +371,7 @@ _s("dy-parry-llwyd", "Parry, Cambrian Plutarch", "Parry, Cambrian Plutarch",
     "y daith o Lundain; bu farw’r flwyddyn honno yn ei unfed flwyddyn a deugain; mae ei bortread, yn Aston, yn dangos wyneb golygus a deallus; mae’r disgrifiad o Brydain yn nodedig am ei feiddgarwch yn herio awdurdodau derbyniol ar safleoedd hen gaerau a threfi; argraffwyd y llythyr ar Fôn yn Antwerp yn 1570 a chan Richard, mab Syr John Price, yn 1573; bu iddo ddau fab a dwy ferch; daeth "
     "cyfieithiad Twyne yn 1573 gyda phenillion o fawl: roedd ei wlad yn ddyledus iawn iddo, am ei gwneud yn hysbys nid yn "
     "unig i’w phobl ond i wledydd pell; ei ddisgrifiad o Ddinbych: ‘Y dref hardd hon a’m gwlad annwyl … mae gan y trigolion "
-    "ddefnydd o’r ddwy iaith’; cyhoeddodd Moses Williams argraffiad hardd yn 1723; geilw Parry ef y llenor cyntaf a ddug "
+    "ddefnydd o’r ddwy iaith’; cyhoeddodd Moses Williams argraffiad hardd yn 1731; geilw Parry ef y llenor cyntaf a ddug "
     "wybodaeth gywir o hanes a hynafiaethau ei wlad y tu hwnt i’w ffiniau."), _PARRY)
 _s("dy-twyne-breviary", "Llwyd, The Breviary of Britayne", "Llwyd, The Breviary of Britayne",
    "The Breviary of Britayne, the author’s epistle to Ortelius and the description of Cambria", _TWYNE_BY,

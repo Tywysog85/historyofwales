@@ -1,0 +1,21 @@
+# -*- coding: utf-8 -*-
+"""In Brief summary, batch am4a (23 December 2026, Arthurian night 4, part A): Cador of Cornwall and March ap Meirchion
+(pages in src/person_long_saints_l.py, entries in src/people2am4a.py). Every fact is from those pages and their sources."""
+
+BRIEF = {
+    "person-cador-of-cornwall.html": dict(
+        en="Cador of Cornwall, Cadwr Iarll Cernyw, is the duke, earl and king of Cornwall in Geoffrey of Monmouth and the Welsh Brut. He routed Baldulf’s night attack at the start of Arthur’s reign, drove the Saxons into Thanet after Badon, brought up Gwenhwyfar in his household, carried one of the four golden swords at Arthur’s crowning and spoke first in the council that answered Rome. He fought in Gaul, lost his son Meurig there and fell at Camlan, and Arthur gave the crown to his son Custennin in AD 542. In the Dream of Rhonabwy he is the earl whose right it was to arm the king for battle, Gutun Owain made him the son of Gwrlais and Eigr, and a late triad counts him one of the Three Knights of Battle.",
+        cy="Cador o Gernyw, Cadwr Iarll Cernyw, yw dug, iarll a brenin Cernyw yn Sieffre o Fynwy a’r Brut Cymraeg. Trechodd ymosodiad nos Baldulf ar ddechrau teyrnasiad Arthur, gyrrodd y Saeson i Ynys Daned wedi Baddon, magodd Wenhwyfar ar ei aelwyd, cludodd un o’r pedwar cleddyf aur yng nghoroni Arthur a siaradodd yn gyntaf yn y cyngor a atebodd Rufain. Ymladdodd yng Ngâl, collodd ei fab Meurig yno a syrthiodd yng Nghamlan, a rhoddodd Arthur y goron i’w fab Custennin yn 542 OC. Ym Mreuddwyd Rhonabwy ef yw’r iarll y perthynai iddo wisgo arfau am y brenin ar gyfer brwydr, gwnaeth Gutun Owain ef yn fab i Wrlais ac Eigr, ac mae triawd diweddar yn ei gyfrif yn un o’r Tri Chadfarchog.",
+        about=dict(jobTitle="Duke, earl and king of Cornwall; kinsman of King Arthur", alternateName=["Cadwr Iarll Cernyw", "Cattwr", "Kadwr", "Cador Limenic"],
+                   homeLocation=["Cornwall"],
+                   events=[("Drives the Saxons into Thanet after the battle of Badon", "Age of Arthur", "Isle of Thanet"),
+                           ("Carries one of the four golden swords at Arthur’s crowning", "Age of Arthur", "Caerleon"),
+                           ("Falls at Camlan; Arthur gives the crown to his son Custennin", "542", "Camlan")])),
+    "person-march-ap-meirchion.html": dict(
+        en="March ap Meirchion is a king of Arthur’s age in Welsh tradition and King Arthur’s first cousin, the son of Uthr’s brother Meirchion in the pedigree of Peniarth MS 134. The Triads name him one of the Three Seafarers of the Island of Britain, with Geraint son of Erbin and Gwenwynwyn son of Naf. In the Dream of Rhonabwy he leads the white host of the men of Llychlyn to Badon and sits at Arthur’s council. He is the King Mark of the stories of Trystan and Esyllt, and in Ystori Trystan he brings his cause to Arthur’s judgement. A Gwynedd pedigree makes him lord over part of Gwynedd, Llys Meirchion in the Vale of Clwyd keeps his father’s name, Cynddelw compared Owain Gwynedd with him, and the Stanzas of the Graves name his grave beside Arthur’s.",
+        cy="Mae March ap Meirchion yn frenin o oes Arthur yn nhraddodiad Cymru ac yn gefnder cyntaf i’r Brenin Arthur, mab Meirchion brawd Uthr yn ach Llawysgrif Peniarth 134. Mae’r Trioedd yn ei enwi’n un o Dri Llyngesog Ynys Prydain, gyda Geraint fab Erbin a Gwenwynwyn fab Naf. Ym Mreuddwyd Rhonabwy mae’n arwain llu gwyn gwŷr Llychlyn i Faddon ac yn eistedd yng nghyngor Arthur. Ef yw’r Brenin Mark yn storïau Trystan ac Esyllt, ac yn Ystori Trystan mae’n dwyn ei achos i farn Arthur. Mae ach o Wynedd yn ei wneud yn arglwydd ar ran o Wynedd, mae Llys Meirchion yn Nyffryn Clwyd yn cadw enw ei dad, cymharodd Cynddelw Owain Gwynedd ag ef, ac mae Englynion y Beddau yn enwi ei fedd wrth ochr bedd Arthur.",
+        about=dict(jobTitle="King; cousin of King Arthur; one of the Three Seafarers of the Island of Britain", alternateName=["March mab Meirchiawn", "King Mark", "Marcus"],
+                   homeLocation=["Gwynedd", "Vale of Clwyd"],
+                   events=[("Leads the men of Llychlyn to Arthur’s host at Badon", "Age of Arthur", "Rhyd y Groes on the Severn"),
+                           ("Brings his cause to Arthur’s judgement in Ystori Trystan", "Age of Arthur", "Coed Celyddon")])),
+}

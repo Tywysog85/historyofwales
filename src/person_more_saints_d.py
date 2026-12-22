@@ -171,14 +171,14 @@ CITES["pxa-gwy-cg"] = wp("Cantre’r Gwaelod", "Cantre%27r_Gwaelod",
     "Cysylltir olion coedwig foddedig ger y Borth ac yn Ynyslas â Chantre’r Gwaelod: bonion derw, pinwydd, bedw, helyg a chyll, a gadwyd gan amodau asidig heb aer, a foddwyd tua 4,000 i 5,000 o flynyddoedd yn ôl; datgelodd stormydd 2010 a 2014, a Storm Hannah yn 2019, ragor o fonion; mae olion pobl yn cynnwys llwybr pren, olion traed dynol mewn mawn caled a cherrig llosg o aelwydydd efallai; mae’r gân Clychau Aberdyfi yn sôn am glychau a glywir dan y tonnau; gosodwyd cyfres o glychau i ganu’r gân yn Eglwys Sant Pedr, Aberdyfi, ym mis Medi 1936; crogwyd Cloch Amser a Llanw efydd Marcus Vergette dan lanfa’r harbwr ym mis Gorffennaf 2011, a’r llanw uchel sy’n ei chanu.")
 ADD["gwyddno-garanhir"] = dict(en=[
     "## The drowned forest",
-    "On the beaches between Borth and Ynyslas, the stumps of a drowned forest, buried under sea and sand more than 4,500 years ago and kept in the peat, come up at low tide and in high winds, and they are linked with Gwyddno’s lost country, Cantre’r Gwaelod. Storm Hannah uncovered more of it, and out in the bay the three sarnau, long banks of stones, were held in legend to be the walls of the drowned kingdom.[[cite:g06-bbc-borth,g71-rcahmw-gwaelod]]",
+    "On the beaches between Borth and Ynyslas, the stumps of a drowned forest, buried under sea and sand more than 4,500 years ago and kept in the peat, come up at low tide and in high winds, and they are linked with Gwyddno’s lost country, Cantre’r Gwaelod. Storm Hannah uncovered more of it.[[cite:g06-bbc-borth,g71-rcahmw-gwaelod]]",
     "## The bells of Aberdyfi",
-    "For centuries people have said that the bells of the lost land can be heard ringing beneath the sea at Aberdyfi, and on 12 July 2011 a new bell was set in place there that rings as the tide rises, giving new life to the old tale.[[cite:g05-bbc-aberdyfibell,g71-rcahmw-gwaelod]]",
+    "For centuries people have said that the bells of the lost land can be heard ringing beneath the sea at Aberdyfi, and on 12 July 2011 a new bell was set in place there that rings as the tide rises, giving new life to the old story.[[cite:g05-bbc-aberdyfibell,g71-rcahmw-gwaelod]]",
 ], cy=[
     "## Y goedwig foddedig",
-    "Ar y traethau rhwng y Borth ac Ynyslas, mae bonion coedwig foddedig, a gladdwyd dan y môr a’r tywod fwy na 4,500 o flynyddoedd yn ôl ac a gadwyd yn y mawn, yn codi pan fo’r llanw’n isel a’r gwynt yn gryf, a chânt eu cysylltu â gwlad goll Gwyddno, Cantre’r Gwaelod. Datgelodd Storm Hannah ragor ohoni, ac allan yn y bae credid yn y chwedl mai’r tair sarn, glannau hir o gerrig, oedd muriau’r deyrnas a foddwyd.[[cite:g06-bbc-borth,g71-rcahmw-gwaelod]]",
+    "Ar y traethau rhwng y Borth ac Ynyslas, mae bonion coedwig foddedig, a gladdwyd dan y môr a’r tywod fwy na 4,500 o flynyddoedd yn ôl ac a gadwyd yn y mawn, yn codi pan fo’r llanw’n isel a’r gwynt yn gryf, a chânt eu cysylltu â gwlad goll Gwyddno, Cantre’r Gwaelod. Datgelodd Storm Hannah ragor ohoni.[[cite:g06-bbc-borth,g71-rcahmw-gwaelod]]",
     "## Clychau Aberdyfi",
-    "Ers canrifoedd dywedir y gellir clywed clychau’r wlad goll yn canu dan y môr yn Aberdyfi, ac ar 12 Gorffennaf 2011 gosodwyd cloch newydd yno sy’n canu wrth i’r llanw godi, gan roi bywyd newydd i’r hen chwedl.[[cite:g05-bbc-aberdyfibell,g71-rcahmw-gwaelod]]",
+    "Ers canrifoedd dywedir y gellir clywed clychau’r wlad goll yn canu dan y môr yn Aberdyfi, ac ar 12 Gorffennaf 2011 gosodwyd cloch newydd yno sy’n canu wrth i’r llanw godi, gan roi bywyd newydd i’r hen stori.[[cite:g05-bbc-aberdyfibell,g71-rcahmw-gwaelod]]",
 ])
 
 # ---------------------------------------------------------------- Cynfarch Oer
@@ -189,16 +189,16 @@ ADD["cynfarch-oer"] = dict(en=[
     "## The name of Rheged",
     "No old writer set down the borders of Cynfarch’s kingdom. Rheged seems to have taken in Galloway, and perhaps the country about Carlisle south of the Wall, and its name may survive in Dunragit, near Stranraer. Taliesin called Cynfarch’s son Urien Llyw Catraeth, Ruler of Catraeth, the place now called Catterick, and so at one time the kingdom reached across the mountains into the plains.[[cite:g71-wcd-urien]]",
     "## Kings of North and South",
-    "Cynfarch’s brother Elidir Lydanwyn was the father of Llywarch Hen, who was thus first cousin to Urien on both his father’s and his mother’s side. In the old poems Llywarch mourns Urien and carries away his head, and tells how Rhun son of Urien, Cynfarch’s grandson, gave him a cantref and a hundred oxen.[[cite:g71-wcd-llywarch,ps-llywarch]]",
+    "Llywarch Hen was first cousin to Urien on both his father’s and his mother’s side. In the old poems Llywarch mourns Urien and carries away his head, and tells how Rhun son of Urien, Cynfarch’s grandson, gave him a cantref and a hundred oxen.[[cite:g71-wcd-llywarch,ps-llywarch]]",
     "## Britons again",
-    "The Britons of the North lived on. The family of Rhydderch furnished kings of Cumbria or Strathclyde for many generations, and the name of the Cymry is still kept in Cumberland, the land of the Cymry.[[cite:g71-lloyd-167]]",
+    "The Britons of the North lived on. The family of Rhydderch furnished kings of Cumbria or Strathclyde for many generations.[[cite:g71-lloyd-167]]",
 ], cy=[
     "## Enw Rheged",
     "Ni chofnododd yr un hen awdur ffiniau teyrnas Cynfarch. Mae’n ymddangos bod Rheged yn cynnwys Galloway, ac efallai’r wlad o gwmpas Caerliwelydd i’r de o’r Mur, a gall ei henw oroesi yn Dunragit, ger Stranraer. Galwodd Taliesin Urien fab Cynfarch yn Llyw Catraeth, y lle a elwir heddiw yn Catterick, ac felly ar un adeg ymestynnai’r deyrnas dros y mynyddoedd i’r gwastadeddau.[[cite:g71-wcd-urien]]",
     "## Brenhinoedd y Gogledd a’r De",
-    "Brawd Cynfarch, Elidir Lydanwyn, oedd tad Llywarch Hen, a oedd felly’n gefnder i Urien o du ei dad a’i fam. Yn yr hen gerddi mae Llywarch yn galaru am Urien ac yn dwyn ei ben ymaith, ac yn adrodd sut y rhoddodd Rhun fab Urien, ŵyr Cynfarch, iddo gantref a chant o ychen.[[cite:g71-wcd-llywarch,ps-llywarch]]",
+    "Roedd Llywarch Hen yn gefnder i Urien o du ei dad a’i fam. Yn yr hen gerddi mae Llywarch yn galaru am Urien ac yn dwyn ei ben ymaith, ac yn adrodd sut y rhoddodd Rhun fab Urien, ŵyr Cynfarch, iddo gantref a chant o ychen.[[cite:g71-wcd-llywarch,ps-llywarch]]",
     "## Brythoniaid eto",
-    "Parhaodd Brythoniaid y Gogledd. Rhoes teulu Rhydderch frenhinoedd i Gumbria neu Ystrad Clud am genedlaethau lawer, a chedwir enw’r Cymry o hyd yn Cumberland, gwlad y Cymry.[[cite:g71-lloyd-167]]",
+    "Parhaodd Brythoniaid y Gogledd. Rhoes teulu Rhydderch frenhinoedd i Gumbria neu Ystrad Clud am genedlaethau lawer.[[cite:g71-lloyd-167]]",
 ])
 
 # ---------------------------------------------------------------- Eliffer Gosgorddfawr
@@ -230,13 +230,9 @@ CITES["pxa-gwd-ls"] = wp("Liddel Strength", "Liddel_Strength",
 ADD["gwenddolau"] = dict(en=[
     "## The church above the Esk",
     "The parish church of St Michael at Arthuret, by Longtown in old Cumberland, stands near one of the places where the battle of Arfderydd may have been fought, for William Forbes Skene placed the battle in the neighbourhood of Arthuret, a little north of Carlisle. The medieval church was rebuilt in 1609 and restored in 1868.[[cite:g71-cchist-arthuret,g38-lloyd-arfderydd]]",
-    "## Caer Wenddolau",
-    "Skene followed the chronicle of Fordun, of the fifteenth century, which tells of a battle ‘between Lidel and Carwanolow’, and the name of Gwenddolau lives on in Carwhinelow, near Arthuret, close to where the Liddel Water meets the Esk.[[cite:g38-lloyd-arfderydd]]",
 ], cy=[
     "## Yr eglwys uwchben yr Esk",
     "Saif eglwys blwyf San Mihangel yn Arthuret, ger Longtown yn hen Cumberland, yn agos at un o’r mannau lle gallai brwydr Arfderydd fod wedi’i hymladd, oherwydd gosododd William Forbes Skene y frwydr yng nghyffiniau Arthuret, ychydig i’r gogledd o Gaerliwelydd. Ailgodwyd yr eglwys ganoloesol yn 1609 a’i hadfer yn 1868.[[cite:g71-cchist-arthuret,g38-lloyd-arfderydd]]",
-    "## Caer Wenddolau",
-    "Dilynodd Skene gronicl Fordun, o’r bymthegfed ganrif, sy’n sôn am frwydr ‘rhwng Lidel a Carwanolow’, ac mae enw Gwenddolau’n byw yn Carwhinelow, ger Arthuret, yn agos at y fan lle mae Liddel Water yn cwrdd â’r Esk.[[cite:g38-lloyd-arfderydd]]",
 ])
 
 # ---------------------------------------------------------------- Ysbaddaden
