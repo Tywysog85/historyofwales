@@ -55,7 +55,7 @@ _c("f1b-dwb-janehughes", ("DWB", "Y Bywgraffiadur"), "HUGHES, JANE (Deborah Mald
 
 _c("f1b-dwb-johndavies", ("DWB", "Y Bywgraffiadur"), "DAVIES, JOHN (1772 - 1855), school teacher and missionary", _DWB,
    ("Born 11 July 1772 at Pendugwm, a little farm in Llanfihangel-yng-Ngwynfa, a weaver’s son; educated in Madam Bevan’s schools and kept a school at Llanrhaeadr-ym-Mochnant; joined the Methodists and worshipped at Penllys; volunteered for Tahiti and sailed on 5 May 1800; missionary for the London Missionary Society in the South Sea Islands for fifty-five unbroken years; wrote a Tahitian dictionary and grammar and translated the Pilgrim’s Progress and much of the New Testament and Psalms; wrote often to Ann Griffiths’s brother John and to John Hughes, and some of his work is in O. M. Edwards’s edition of her hymns; blind in his last ten years; died 19 August 1855.",
-    "Ganed 11 Gorffennaf 1772 ym Mhendugwm, Llanfihangel-yng-Ngwynfa, mab i wehydd; ysgolion Madam Bevan; ysgol yn Llanrhaeadr-ym-Mochnant; ymunodd â’r Methodistiaid; hwyliodd am Tahiti ar 5 Mai 1800 a bu’n genhadwr yno am bum mlynedd a deugain ar ddeg; geiriadur a gramadeg Tahitieg a chyfieithiadau; gohebu â John, brawd Ann Griffiths, ac â John Hughes; yn ddall yn ei ddeng mlynedd olaf; bu farw 19 Awst 1855."),
+    "Ganed 11 Gorffennaf 1772 ym Mhendugwm, Llanfihangel-yng-Ngwynfa, mab i wehydd; ysgolion Madam Bevan; ysgol yn Llanrhaeadr-ym-Mochnant; ymunodd â’r Methodistiaid; hwyliodd am Tahiti ar 5 Mai 1800 a bu’n genhadwr yno am bymtheng mlynedd a deugain; geiriadur a gramadeg Tahitieg a chyfieithiadau; gohebu â John, brawd Ann Griffiths, ac â John Hughes; yn ddall yn ei ddeng mlynedd olaf; bu farw 19 Awst 1855."),
    "https://biography.wales/article/s-DAVI-JOH-1772")
 
 _c("f1b-dt-chronology", ("DylanThomas.com", "DylanThomas.com"), "Under Milk Wood: a chronology", ("Dylan Thomas Centre, Swansea Council", "Canolfan Dylan Thomas, Cyngor Abertawe"),
@@ -157,7 +157,7 @@ ADD["town:town-llanfihangel-yng-ngwynfa"] = dict(
         "## O Bendugwm i Tahiti",
         "Aeth un o gyfeillion bore oes John Hughes â ffydd y plwyf hwn i ben draw’r byd. Ganed John Davies ar 11 Gorffennaf 1772 ym Mhendugwm, fferm fach yn Llanfihangel-yng-Ngwynfa, yn fab i wehydd. Cafodd ychydig o ysgol yn ysgolion Madam Bevan, ac yna agorodd ysgol ei hun yn Llanrhaeadr-ym-Mochnant." + _JD,
         "Ymunodd â’r Methodistiaid ac addoli ym Mhenllys. Pan ddaeth galwad am athrawon i ynys Tahiti cynigiodd ei hun, ac ar 5 Mai 1800 hwyliodd am Foroedd y De gyda Chymdeithas Genhadol Llundain." + _JD,
-        "Gwasanaethodd yno am bum mlynedd a deugain ar ddeg heb seibiant. Ysgrifennodd eiriadur a gramadeg o iaith Tahiti, a throsi iddi Daith y Pererin a rhannau mawr o’r Testament Newydd a’r Salmau. Ysgrifennai’n aml at John, brawd Ann, ac at John Hughes, ac mae peth o’i waith yn argraffiad O. M. Edwards o’i hemynau." + _JD,
+        "Gwasanaethodd yno am bymtheng mlynedd a deugain heb seibiant. Ysgrifennodd eiriadur a gramadeg o iaith Tahiti, a throsi iddi Daith y Pererin a rhannau mawr o’r Testament Newydd a’r Salmau. Ysgrifennai’n aml at John, brawd Ann, ac at John Hughes, ac mae peth o’i waith yn argraffiad O. M. Edwards o’i hemynau." + _JD,
         "Hyd yn oed pan gollodd ei olwg yn ei ddeng mlynedd olaf daliodd ati â’i waith, a bu farw ar 19 Awst 1855. Felly rhoddodd plwyf o ffermydd mynydd gwyntog i Gymru ei bardd benywaidd fwyaf, ac i’r Môr Tawel pell ysgolhaig yn ei iaith ei hun." + _JD,
     ],
 )

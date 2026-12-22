@@ -40,13 +40,9 @@ CITES["pxr-boud-cy"] = cyw("Buddug (Boudica)",
 ADD["buddug"] = dict(en=[
     "## The general she faced",
     "The general who faced her, Suetonius Paulinus, first appears in AD 42, when he put down a revolt in Mauretania in north Africa and became the first Roman to cross the Atlas mountains. He was made governor of Britain in 58, and he was attacking the Druids of Anglesey at the start of the campaigning season of 61 when the rising of the Iceni broke out.[[cite:g43-bbc-suetonius,g43-lloyd-mona]]",
-    "## Victory in two languages",
-    "Her name comes from the old British word boudi, victory, and so in Welsh she is Buddug, the name Theophilus Evans gave her in his Drych y Prif Oesoedd of 1716.[[cite:g37-lloyd-conquest]]",
 ], cy=[
     "## Y cadfridog a wynebodd",
     "Mae’r cadfridog a’i hwynebodd, Suetonius Paulinus, yn ymddangos gyntaf yn 42 OC, pan roddodd derfyn ar wrthryfel ym Mauretania yng ngogledd Affrica a dod y Rhufeiniwr cyntaf i groesi mynyddoedd Atlas. Fe’i gwnaed yn llywodraethwr Prydain yn 58, ac roedd yn ymosod ar dderwyddon Môn ar ddechrau tymor ymgyrchu 61 pan dorrodd gwrthryfel yr Iceni allan.[[cite:g43-bbc-suetonius,g43-lloyd-mona]]",
-    "## Buddugoliaeth mewn dwy iaith",
-    "Daw ei henw o’r hen air Brythoneg boudi, buddugoliaeth, ac felly Buddug yw hi yn Gymraeg, yr enw a roddodd Theophilus Evans iddi yn ei Drych y Prif Oesoedd yn 1716.[[cite:g37-lloyd-conquest]]",
 ])
 
 # ---------------------------------------------------------------- Julius and Aaron
