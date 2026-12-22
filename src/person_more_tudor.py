@@ -67,10 +67,10 @@ CITES["pxt-pen-ep"] = wp("Mynydd Epynt", "Mynydd_Epynt",
     "Llwyfandir uchel tua 400–450 metr yw Mynydd Epynt, a’i fan uchaf yn 478 metr, rhwng dyffrynnoedd Wysg, Irfon a Gwy; croesai ffyrdd y porthmyn ef, gyda phedair tafarn i’r porthmyn; cyn 1940 roedd yno gymuned Gymraeg fywiog gydag ysgol, eglwys a chapeli; er 1940 bu’n rhan o Faes Hyfforddi Pontsenni.")
 ADD["john-penry"] = dict(en=[
     "## Mynydd Epynt",
-    "The hill country of John’s birth is Mynydd Epynt. Drovers crossed it, and four droving inns stood on its northern side: the Drover’s Arms, the Griffin, Tafarn y Mynydd and the Spite. Until 1940 a Welsh-speaking community of 219 people lived and farmed there on 54 farms, with its own school, chapel and church, until the land was taken for the Sennybridge army training area. The last family left on 30 June 1940, and the guns began the next day.[[cite:ep-coflein-drovers,ep-nfu,ep-llangammarch]]",
+    "The hill country of John’s birth is Mynydd Epynt. Drovers crossed it, and four droving inns stood on its northern side: the Drover’s Arms, the Griffin, Tafarn y Mynydd and the Spite. A Welsh-speaking community of 219 people lived and farmed there on 54 farms, with its own school, chapel and church, until in 1940 the land was taken for the Sennybridge army training area. The last family left on 30 June 1940, and the guns began the next day.[[cite:ep-coflein-drovers,ep-nfu,ep-llangammarch]]",
 ], cy=[
     "## Mynydd Epynt",
-    "Mynydd Epynt yw bro fynyddig geni John. Croesai’r porthmyn drosto, ac roedd pedair tafarn y porthmyn ar ei ochr ogleddol: y Drover’s Arms, y Griffin, Tafarn y Mynydd a’r Spite. Hyd 1940 roedd cymuned Gymraeg o 219 o bobl yn byw ac yn ffermio yno ar 54 o ffermydd, gyda’i hysgol, ei chapel a’i heglwys ei hun, nes cymryd y tir ar gyfer maes hyfforddi’r fyddin yn Sennybridge. Gadawodd y teulu olaf ar 30 Mehefin 1940, a dechreuodd y gynnau tanio drannoeth.[[cite:ep-coflein-drovers,ep-nfu,ep-llangammarch]]",
+    "Mynydd Epynt yw bro fynyddig geni John. Croesai’r porthmyn drosto, ac roedd pedair tafarn y porthmyn ar ei ochr ogleddol: y Drover’s Arms, y Griffin, Tafarn y Mynydd a’r Spite. Roedd cymuned Gymraeg o 219 o bobl yn byw ac yn ffermio yno ar 54 o ffermydd, gyda’i hysgol, ei chapel a’i heglwys ei hun, nes cymryd y tir yn 1940 ar gyfer maes hyfforddi’r fyddin yn Sennybridge. Gadawodd y teulu olaf ar 30 Mehefin 1940, a dechreuodd y gynnau tanio drannoeth.[[cite:ep-coflein-drovers,ep-nfu,ep-llangammarch]]",
 ])
 
 # ---------------------------------------------------------------- William Wroth
@@ -107,10 +107,10 @@ CITES["pxt-jdm-ma"] = wp("Mallwyd", "Mallwyd",
     "Saif Mallwyd yn nyffryn Dyfi ar yr A470, hanner ffordd rhwng Dolgellau a Machynlleth, lle mae’r A458 yn ymuno; yn ôl traddodiad sefydlwyd eglwys Sant Tydecho yn y 6ed ganrif, ac mae’r adeilad presennol o’r 14eg ganrif; ar ei chlochdy pren mae’r arysgrif SOLI DEO SACRUM ANNI CHRISTI MDCXL (1640); mae esgyrn ffosil mamaliaid mawr cynhanesyddol yn hongian uwchben ei drysau; John Davies oedd y rheithor o 1604 hyd 1644 ac mae cofeb iddo yn yr eglwys.")
 ADD["john-davies-mallwyd"] = dict(en=[
     "## The church at Mallwyd",
-    "John Davies was rector of Mallwyd from about 1604, and of Llan-ym-Mawddwy as well from 1614. He lived at Mallwyd, seldom leaving it in forty years, and there he made his grammar of 1621 and his great dictionary of 1632, its Welsh–Latin part his own work, begun in 1593. He died on 15 May 1644 and was buried at Mallwyd four days later.[[cite:pt-jdm-dwb]]",
+    "From 1614 John Davies held the neighbouring parish of Llan-ym-Mawddwy as well as Mallwyd, but he lived at Mallwyd, and it was there, in his mountain parish, that both the grammar and the dictionary were made, and there that he was buried.[[cite:pt-jdm-dwb]]",
 ], cy=[
     "## Yr eglwys ym Mallwyd",
-    "Roedd John Davies yn rheithor Mallwyd o tua 1604, a Llan-ym-Mawddwy hefyd o 1614. Bu’n byw ym Mallwyd, heb ei gadael ond anaml mewn deugain mlynedd, ac yno y lluniodd ei ramadeg yn 1621 a’i eiriadur mawr yn 1632, a’r rhan Gymraeg–Lladin yn waith iddo ef ei hun, a ddechreuwyd yn 1593. Bu farw ar 15 Mai 1644 a’i gladdu ym Mallwyd bedwar diwrnod yn ddiweddarach.[[cite:pt-jdm-dwb]]",
+    "O 1614 ymlaen daliai John Davies blwyf cyfagos Llan-ym-Mawddwy yn ogystal â Mallwyd, ond ym Mallwyd y bu’n byw, ac yno, yn ei blwyf mynyddig, y lluniwyd y gramadeg a’r geiriadur ill dau, ac yno y’i claddwyd.[[cite:pt-jdm-dwb]]",
 ])
 
 # ---------------------------------------------------------------- Thomas Button

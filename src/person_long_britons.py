@@ -209,7 +209,7 @@ LONG["llefelys"] = dict(
         "## Three answers",
         "Against the Coraniaid he gave Lludd insects to crush in water, which would kill the strangers and harm no Briton. Against the scream of May Eve he explained that it was the cry of the island’s own dragon fighting a dragon of a foreign race, and told Lludd how to find the centre of the island and catch them with a vat of mead. Against the giant who robbed the court he told him to keep watch with a vat of cold water beside him. Every word of his counsel came true.[[cite:g01-guest-lludd]]",
         "## In the old books",
-        "The text of Lludd and Llefelys is kept in the White Book of Rhydderch, and an earlier telling is set inside Brut y Brenhinedd, the Welsh version of Geoffrey of Monmouth’s History of the Kings of Britain, first found in the Llanstephan MS 1 copy.[[cite:g01-guest-lludd]] Lady Charlotte Guest put it into English among the stories of her Mabinogion, collected in 1849.[[cite:pi-cguest-dwb]] Llefelys is the model of the wise counsellor: the brother who listens, thinks, and finds the answer.",
+        "The text of Lludd and Llefelys is kept in the White Book of Rhydderch, and an earlier telling is set inside Brut y Brenhinedd, the Welsh version of Geoffrey of Monmouth’s History of the Kings of Britain.[[cite:g01-guest-lludd]] Lady Charlotte Guest put it into English among the stories of her Mabinogion, collected in 1849.[[cite:pi-cguest-dwb]] Llefelys is the model of the wise counsellor: the brother who listens, thinks, and finds the answer.",
     ],
     cy=[
         "Llefelys oedd pedwerydd mab Beli Mawr, a’r doethaf. Dywed y chwedl fod ei frawd Lludd yn ei garu’n fwy na’i holl frodyr eraill, am ei fod yn ŵr doeth a chall. Daeth yn frenin Ffrainc, a phan ddaeth gormesoedd ar Brydain, ei gyngor ef a achubodd yr ynys.[[cite:g01-guest-lludd]]",
@@ -224,7 +224,7 @@ LONG["llefelys"] = dict(
         "## Tri ateb",
         "Yn erbyn y Coraniaid rhoddodd i Ludd bryfed i’w malu mewn dŵr, a fyddai’n lladd y dieithriaid heb niweidio’r un Brython. Yn erbyn sgrech nos Galan Mai eglurodd mai cri draig yr ynys yn ymladd â draig o genedl estron ydoedd, a dywedodd wrth Ludd sut i gael canol yr ynys a’u dal â chafn o fedd. Yn erbyn y cawr a ladratai o’r llys dywedodd wrtho am wylio gyda chafn o ddŵr oer wrth ei ochr. Daeth pob gair o’i gyngor yn wir.[[cite:g01-guest-lludd]]",
         "## Yn yr hen lyfrau",
-        "Cedwir chwedl Lludd a Llefelys yn Llyfr Gwyn Rhydderch, ac mae fersiwn cynharach wedi’i gosod yng nghanol Brut y Brenhinedd, y fersiwn Gymraeg o Historia Regum Britanniae Sieffre o Fynwy, a geir gyntaf yng nghopi Llawysgrif Llansteffan 1.[[cite:g01-guest-lludd]] Rhoddodd yr Arglwyddes Charlotte Guest hi yn Saesneg ymhlith chwedlau ei Mabinogion, a gasglwyd yn 1849.[[cite:pi-cguest-dwb]] Llefelys yw patrwm y cynghorydd doeth: y brawd sy’n gwrando, yn meddwl, ac yn cael yr ateb.",
+        "Cedwir chwedl Lludd a Llefelys yn Llyfr Gwyn Rhydderch, ac mae fersiwn cynharach wedi’i gosod yng nghanol Brut y Brenhinedd, y fersiwn Gymraeg o Historia Regum Britanniae Sieffre o Fynwy.[[cite:g01-guest-lludd]] Rhoddodd yr Arglwyddes Charlotte Guest hi yn Saesneg ymhlith chwedlau ei Mabinogion, a gasglwyd yn 1849.[[cite:pi-cguest-dwb]] Llefelys yw patrwm y cynghorydd doeth: y brawd sy’n gwrando, yn meddwl, ac yn cael yr ateb.",
     ],
     refs=[MABINOGION, GUEST_MABINOGION, GEOFFREY, GUIDE],
 )
@@ -898,7 +898,7 @@ LONG["lleu"] = dict(
         "## Llech Ronw and the lordship of Gwynedd",
         "Lleu would take nothing from Gronw but the same blow he had given. Gronw stood on the bank of the Cynfal and asked only to hold a stone between himself and the spear. Lleu threw so hard that the spear went through the stone and through Gronw, and the stone with its hole is still called Llech Ronw. Then Lleu conquered the land a second time, and the text ends: according to the tradition, he was lord of Gwynedd thereafter.[[cite:g01-parker-math]]",
         "## His name in the land",
-        "Dinas Dinlle and Morfa Dinlle on the coast of Arfon are both linked with Lleu, and the valley the text calls Nant Lleu, where Gwydion found the eagle, is usually taken to be Nantlle.[[cite:g01-parker-math]] Mur Castell is the Roman fort at Tomen y Mur near Trawsfynydd, which is called Mur y Castell in the Mabinogion.[[cite:g01-heneb-tomen]]",
+        "Dinas Dinlle and Morfa Dinlle on the coast of Arfon are both linked with Lleu, and the valley the text calls Nant Lleu, where Gwydion found the eagle, is usually taken to be Nantlle.[[cite:g01-parker-math]]",
     ],
     cy=[
         "Lleu Llaw Gyffes yw arwr ifanc Pedwaredd Gainc y Mabinogi. Adroddir ei stori o’i eni rhyfedd hyd ei briodas, ei farw a’i ddychwelyd, a’i ddod yn arglwydd Gwynedd. Wedi’i fagu gan ei ewythr Gwydion yn groes i ewyllys ei fam, enillodd enw, arfau a theyrnas, ac mae lleoedd ei stori’n dal i ddwyn ei enw.[[cite:g01-parker-math]]",
@@ -918,7 +918,7 @@ LONG["lleu"] = dict(
         "## Llech Ronw ac arglwyddiaeth Gwynedd",
         "Ni fynnai Lleu ddim gan Gronw ond yr un ergyd ag a roddodd ef. Safodd Gronw ar lan y Cynfal a gofyn yn unig am gael dal carreg rhyngddo a’r waywffon. Taflodd Lleu mor galed nes i’r waywffon fynd drwy’r garreg a thrwy Gronw, a gelwir y garreg a’i thwll yn Llech Ronw o hyd. Yna gorchfygodd Lleu y wlad yr eilwaith, ac mae’r chwedl yn gorffen: yn ôl y traddodiad, bu’n arglwydd ar Wynedd wedi hynny.[[cite:g01-parker-math]]",
         "## Ei enw yn y tir",
-        "Cysylltir Dinas Dinlle a Morfa Dinlle ar arfordir Arfon ill dau â Lleu, a’r dyffryn a eilw’r chwedl yn Nant Lleu, lle cafodd Gwydion yr eryr, yw Nantlle yn ôl y farn arferol.[[cite:g01-parker-math]] Mur Castell yw’r gaer Rufeinig yn Nhomen y Mur ger Trawsfynydd, a elwir yn Fur y Castell yn y Mabinogion.[[cite:g01-heneb-tomen]]",
+        "Cysylltir Dinas Dinlle a Morfa Dinlle ar arfordir Arfon ill dau â Lleu, a’r dyffryn a eilw’r chwedl yn Nant Lleu, lle cafodd Gwydion yr eryr, yw Nantlle yn ôl y farn arferol.[[cite:g01-parker-math]]",
     ],
     refs=FOUR + [SDAVIES_4B, GUIDE],
 )

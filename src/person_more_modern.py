@@ -425,10 +425,10 @@ CITES["pxn-jpr-ll"] = wp("Llansannor", "Llansannor",
     "Llansanwyr, pentrefan bach ym Mro Morgannwg gyda phoblogaeth o tua 200; mae ganddo eglwys blwyf, ysgol gynradd a neuadd bentref; tan y ganrif ddiwethaf gwasgariad o ffermydd ar draws Mynydd y Fforest oedd yno’n bennaf; mae tarddiad afon Ddawan gerllaw; rhestrir J. P. R. Williams ymhlith ei drigolion enwog.")
 ADD["jpr-williams"] = dict(en=[
     "## The end of the bridge",
-    "JPR was born in 1949 in Bridgend, in Welsh Pen-y-bont ar Ogwr, the end of the bridge on the Ogmore, and went to Bridgend Boys’ Grammar School before Millfield, where he met Gareth Edwards. Bridgend stayed his town all his life. He captained its rugby club, played on for it at times after he left international rugby in 1981, and turned out for the village team of Tondu well into his fifties; he sang in the Bridgend Tabernacle Choir, where he also played the organ.[[cite:g59-cf-jpr,g59-bbc-jpr-obit,g59-nation-jpr]]",
+    "JPR was born in 1949 in Bridgend, in Welsh Pen-y-bont ar Ogwr, the end of the bridge on the Ogmore, and Bridgend stayed his town all his life. He captained its rugby club, and played on for it at times after he left international rugby in 1981.[[cite:g59-cf-jpr,g59-bbc-jpr-obit,g59-nation-jpr]]",
 ], cy=[
     "## Pen y bont",
-    "Ganwyd JPR yn 1949 ym Mhen-y-bont ar Ogwr, a aeth i Ysgol Ramadeg y Bechgyn Pen-y-bont cyn Millfield, lle cyfarfu â Gareth Edwards. Pen-y-bont fu ei dref ar hyd ei oes. Bu’n gapten ar ei glwb rygbi, chwaraeodd iddo o bryd i’w gilydd ar ôl gadael rygbi rhyngwladol yn 1981, a chwaraeodd i dîm pentref Tondu ymhell i’w bumdegau; canai yng Nghôr y Tabernacl, Pen-y-bont, lle roedd hefyd yn canu’r organ.[[cite:g59-cf-jpr,g59-bbc-jpr-obit,g59-nation-jpr]]",
+    "Ganwyd JPR yn 1949 ym Mhen-y-bont ar Ogwr, a Phen-y-bont fu ei dref ar hyd ei oes. Bu’n gapten ar ei glwb rygbi, a chwaraeodd iddo o bryd i’w gilydd ar ôl gadael rygbi rhyngwladol yn 1981.[[cite:g59-cf-jpr,g59-bbc-jpr-obit,g59-nation-jpr]]",
 ])
 
 # ---------------------------------------------------------------- Mary Hopkin

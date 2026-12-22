@@ -71,9 +71,9 @@ FAQ = {
          "Ai Arglwyddes Llanofer a greodd y wisg Gymreig genedlaethol?",
          "Gyda’i thraethawd buddugol yn 1834, a’r albwm National Costumes of Wales a briodolir iddi gan rai, gwnaeth y wisg a wisgir ar Ddydd Gŵyl Dewi yn wisg genedlaethol, o ddillad gwragedd cefn gwlad Cymru. Gwisgai hi ei hun ar y Sul ac ar achlysuron cyhoeddus."),
         ("Where are the Llanover manuscripts now?",
-         "In 1857 Lady Llanover bought the manuscripts of Iolo Morganwg from his son Taliesin. Her grandson, Sir Ivor Herbert, Lord Treowen, gave her collection, the Llanover manuscripts, to the National Library of Wales in 1916, where it remains.",
+         "In 1857 Lady Llanover bought the manuscripts of Iolo Morganwg from the family of his son Taliesin. Her grandson, Sir Ivor Herbert, Lord Treowen, gave her collection, the Llanover manuscripts, to the National Library of Wales in 1916, where it remains.",
          "Ble mae llawysgrifau Llanofer heddiw?",
-         "Yn 1857 prynodd Arglwyddes Llanofer lawysgrifau Iolo Morganwg gan ei fab Taliesin. Rhoddodd ei hŵyr, Syr Ivor Herbert, Arglwydd Treowen, ei chasgliad, llawysgrifau Llanofer, i Lyfrgell Genedlaethol Cymru yn 1916, ac yno y mae o hyd."),
+         "Yn 1857 prynodd Arglwyddes Llanofer lawysgrifau Iolo Morganwg gan deulu ei fab Taliesin. Rhoddodd ei hŵyr, Syr Ivor Herbert, Arglwydd Treowen, ei chasgliad, llawysgrifau Llanofer, i Lyfrgell Genedlaethol Cymru yn 1916, ac yno y mae o hyd."),
     ],
     "person-bonnie-tyler.html": [
         ("Where was Bonnie Tyler from?",
