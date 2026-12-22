@@ -61,7 +61,7 @@ CITES["pm-grhys-wiki"] = wp("Gruffudd ap Rhys", "Gruffydd_ap_Rhys",
 LONG["gruffudd-ap-rhys"] = dict(
     en=[
         "Gruffudd ap Rhys was the son of Rhys ap Tewdwr, the last of the old kings of Deheubarth, and the heir who kept the royal line of the south alive. He grew up in exile in Ireland, came home to fight for his father’s kingdom, married Gwenllian of Gwynedd, and in 1136 shared in the great Welsh victory of Crug Mawr. Through his sons, and above all the Lord Rhys, Deheubarth rose again.[[cite:g04-dwb-grhys,g50-lloyd2-grhys,pm-rhys-dwb]]",
-        "|| Born | About 1090, at Llandeilo",
+        "|| Born | About 1090, in Deheubarth",
         "|| Died | 1137",
         "|| Father | Rhys ap Tewdwr, king of Deheubarth",
         "|| Wife | Gwenllian, daughter of Gruffudd ap Cynan",
@@ -81,7 +81,7 @@ LONG["gruffudd-ap-rhys"] = dict(
     ],
     cy=[
         "Gruffudd ap Rhys oedd mab Rhys ap Tewdwr, yr olaf o hen frenhinoedd Deheubarth, a’r etifedd a gadwodd linach frenhinol y de yn fyw. Cafodd ei fagu’n alltud yn Iwerddon, daeth adref i ymladd dros deyrnas ei dad, priododd Wenllian o Wynedd, ac yn 1136 rhannodd ym muddugoliaeth fawr y Cymry yng Nghrug Mawr. Drwy ei feibion, ac yn anad dim yr Arglwydd Rhys, cododd Deheubarth eto.[[cite:g04-dwb-grhys,g50-lloyd2-grhys,pm-rhys-dwb]]",
-        "|| Ganwyd | Tua 1090, yn Llandeilo",
+        "|| Ganwyd | Tua 1090, yn Neheubarth",
         "|| Bu farw | 1137",
         "|| Ei dad | Rhys ap Tewdwr, brenin Deheubarth",
         "|| Ei wraig | Gwenllian, merch Gruffudd ap Cynan",

@@ -207,21 +207,6 @@ CITES["pxt-wyn-ta"] = wp("Talsarnau", "Talsarnau",
 CITES["pxt-wyn-lf"] = wp("Llanfair, Gwynedd", "Llanfair,_Gwynedd",
     "Llanfair lies in Ardudwy, east of the A496 between Llanbedr and Harlech, and the community includes Llandanwg and Pensarn; its parish church of St Mary dates from the 12th century, was restored in the 19th century and is Grade II* listed; the Chwarel Hen slate quarry, worked in the 19th and early 20th centuries, is close to the village and open to the public.",
     "Saif Llanfair yn Ardudwy, i’r dwyrain o’r A496 rhwng Llanbedr a Harlech, ac mae’r gymuned yn cynnwys Llandanwg a Phensarn; mae eglwys y plwyf, eglwys y Santes Fair, yn dyddio o’r 12fed ganrif, fe’i hadferwyd yn y 19eg ganrif ac mae’n rhestredig Gradd II*; mae chwarel lechi Chwarel Hen, a weithiwyd yn y 19eg ganrif a dechrau’r 20fed, yn agos at y pentref ac yn agored i’r cyhoedd.")
-ADD["ellis-wynne"] = dict(en=[
-    "## Glyn Cywarch",
-    "The Lasynys lies near Harlech, in the parish of Llandanwg. Ellis’s father, Edward Wynne, came of the well-known family of Glyn Cywarch, and it was his mother who had inherited the Lasynys itself. Ellis married twice, and with his second wife, Lowry Lloyd of Hafod Lwyfog in Beddgelert, he had nine children.[[cite:pt-wynne-dwb,g12-dwb-wynne]]",
-    "## A copyist",
-    "Ellis was a man of learning as well as a writer of genius. In 1701 he published Rheol Buchedd Sanctaidd, a Welsh translation of Jeremy Taylor’s Holy Living, and in 1710 he edited the Welsh Book of Common Prayer, in which appeared his best-known hymn, ‘Myfi yw’r Adgyfodiad Mawr’. More of his hymns, and two carols for the plygain, were published by his son Edward in 1755.[[cite:pt-wynne-dwb]]",
-    "## St Mary’s, Llanfair",
-    "Ellis served first as incumbent of Llandanwg with Llanbedr, from 1 January 1705, and in 1706 he wrote that he and his parishioners were ‘extreamly desirous of a Chappell again at Harlech’. From July 1711 until his death he was incumbent of Llanfair, near Harlech, and when he died on 13 July 1734 he was buried under the altar of its church.[[cite:pt-wynne-dwb,g12-dwb-wynne]]",
-], cy=[
-    "## Glyn Cywarch",
-    "Mae’r Lasynys ger Harlech, ym mhlwyf Llandanwg. Roedd Edward Wynne, tad Ellis, o deulu adnabyddus Glyn Cywarch, a’i fam oedd wedi etifeddu’r Lasynys ei hun. Priododd Ellis ddwywaith, a chyda’i ail wraig, Lowri Llwyd o Hafod Lwyfog ym Meddgelert, cafodd naw o blant.[[cite:pt-wynne-dwb,g12-dwb-wynne]]",
-    "## Copïwr",
-    "Roedd Ellis yn ŵr dysgedig yn ogystal ag yn awdur athrylithgar. Yn 1701 cyhoeddodd Rheol Buchedd Sanctaidd, cyfieithiad Cymraeg o Holy Living Jeremy Taylor, ac yn 1710 golygodd y Llyfr Gweddi Gyffredin Cymraeg, lle yr ymddangosodd ei emyn enwocaf, ‘Myfi yw’r Adgyfodiad Mawr’. Cyhoeddwyd rhagor o’i emynau, a dwy garol blygain, gan ei fab Edward yn 1755.[[cite:pt-wynne-dwb]]",
-    "## Eglwys y Santes Fair, Llanfair",
-    "Gwasanaethodd Ellis yn gyntaf yn beriglor Llandanwg gyda Llanbedr, o 1 Ionawr 1705, ac yn 1706 ysgrifennodd fod ei blwyfolion ac yntau’n ‘extreamly desirous of a Chappell again at Harlech’. O fis Gorffennaf 1711 hyd ei farw bu’n beriglor Llanfair, ger Harlech, a phan fu farw ar 13 Gorffennaf 1734 fe’i claddwyd dan allor ei heglwys.[[cite:pt-wynne-dwb,g12-dwb-wynne]]",
-])
 
 # ---------------------------------------------------------------- Barti Ddu
 CITES["pxt-bar-ln"] = wp("Little Newcastle", "Little_Newcastle",
@@ -266,4 +251,13 @@ ADD["daniel-rowland"] = dict(en=[
     "Daliai tad Daniel fywoliaeth Nantcwnlle a Llangeitho, a daeth Daniel yn gurad yno i’w frawd John. Dan ei weinidogaeth daeth Llangeitho yn ganolfan Methodistiaeth Cymru, gyda miloedd yn ymgynnull ar Suliau cymun. Fe’i bwriwyd o’i guradiaeth tua 1763, ond daliodd y bobl i ddod, a phan fu farw ar 16 Hydref 1790 fe’i claddwyd yn Llangeitho.[[cite:pt-rowland-dwb,ag-dwb-rowland]]",
     "## Cwrt Mawr",
     "Yng Nghwrt Mawr, ger Llangeitho, y ganed Annie Jane Hughes Griffiths yn 1873, un o ddeg o blant. Yn 1924 cariodd hi a thri chydymaith i America, mewn cist dderw, ddeiseb heddwch 390,296 o fenywod Cymru, yn galw ar fenywod America i bwyso ar eu gwlad i ymuno â Chynghrair y Cenhedloedd, a chawsant gwrdd â’r Arlywydd Calvin Coolidge yn y Tŷ Gwyn.[[cite:pm-ahg-dwb,ma-petition-dwb]]",
+])
+
+# Glyn Cywarch kept (fact-check 22 Dec: page must stay a five-minute read)
+ADD["ellis-wynne"] = dict(en=[
+    "## Glyn Cywarch",
+    "The Lasynys lies near Harlech, in the parish of Llandanwg. Ellis’s father, Edward Wynne, came of the well-known family of Glyn Cywarch, and it was his mother who had inherited the Lasynys itself. Ellis married twice, and with his second wife, Lowry Lloyd of Hafod Lwyfog in Beddgelert, he had nine children.[[cite:pt-wynne-dwb,g12-dwb-wynne]]",
+], cy=[
+    "## Glyn Cywarch",
+    "Mae’r Lasynys ger Harlech, ym mhlwyf Llandanwg. Roedd Edward Wynne, tad Ellis, o deulu adnabyddus Glyn Cywarch, a’i fam oedd wedi etifeddu’r Lasynys ei hun. Priododd Ellis ddwywaith, a chyda’i ail wraig, Lowri Llwyd o Hafod Lwyfog ym Meddgelert, cafodd naw o blant.[[cite:pt-wynne-dwb,g12-dwb-wynne]]",
 ])

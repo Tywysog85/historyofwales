@@ -40,7 +40,7 @@ LONG["gruffydd-robert"] = dict(
         "## A language of learning",
         "Gruffydd’s grammar (Milan, 1567) was the first printed grammar of Cymraeg. His great aim was to make Welsh a language of scholarship, able to treat every subject the learned men of the age studied. His grammar is one of the most important Welsh works of the Renaissance, and Saunders Lewis judged him the first and greatest Welsh master of the fine Ciceronian style.[[cite:pt-grobert-dwb]]",
         "## His last years",
-        "He went on serving the archbishops of Milan after Borromeo’s death, and in 1568 he had already seen his uncle’s Welsh catechism through the press. Gruffydd died in Milan on 15 May 1598, aged about 71, and was buried close by the cathedral.[[cite:pt-grobert-dwb]]",
+        "He went on serving the archbishops of Milan after Borromeo’s death. Gruffydd died in Milan on 15 May 1598, aged about 71, and was buried close by the cathedral.[[cite:pt-grobert-dwb]]",
     ],
     cy=[
         "Gruffydd Robert o Sir Gaernarfon a ysgrifennodd y gramadeg Cymraeg printiedig cyntaf, ac mae’n un o weithiau Cymraeg pwysicaf y Dadeni. Ymhell o gartref, yn ddiwinydd eglwys gadeiriol fawr Milan, lle daeth yn ganon yn ddiweddarach yn 1571, cyhoeddodd ei ran gyntaf yn 1567, i wneud y Gymraeg yn iaith deilwng o holl ddysg y Dadeni.[[cite:pt-grobert-dwb]]",
@@ -51,7 +51,7 @@ LONG["gruffydd-robert"] = dict(
         "|| Ei waith mawr | Dosparth Byrr, y gramadeg Cymraeg, 1567",
         "|| Bu farw | 15 Mai 1598, Milan",
         "## Mab o Arfon",
-        "Ganed Gruffydd tua 1527 yn Sir Gaernarfon, un o saith o blant Robert a Chatrin ferch Gruffudd, boneddiges a allai fod y fardd Catrin ferch Gruffudd ap Hywel. Ym Milan gwyddid ei fod o dras uchelwrol. Ei ewythr oedd yr ysgolhaig Morys Clynnog, a chafodd ei addysg yn Rhydychen.[[cite:pt-grobert-dwb]]",
+        "Ganed Gruffydd tua 1527 yn Sir Gaernarfon, un o saith o blant Robert a Chatrin ferch Gruffudd, boneddiges a allai fod y bardd Catrin ferch Gruffudd ap Hywel. Ym Milan gwyddid ei fod o dras uchelwrol. Ei ewythr oedd yr ysgolhaig Morys Clynnog, a chafodd ei addysg yn Rhydychen.[[cite:pt-grobert-dwb]]",
         "## Ffyddlon i’r hen eglwys",
         "Ym mis Tachwedd 1558 fe’i gwnaed yn archddiacon Môn. Pan ddaeth Elisabeth i’r orsedd glynodd wrth yr hen ffydd, a thua 1560 aeth dramor, efallai gyda’i ewythr, a fu yn Fflandrys, Brwsel a Leuven; mae enw Gruffydd ei hun ar gofrestr myfyrwyr Leuven. Erbyn 1563 roeddent yn Rhufain, lle ordeiniwyd Gruffydd yn offeiriad a’i wneud yn gaplan yr Ysbyty Seisnig.[[cite:pt-grobert-dwb]]",
         "## Canon Milan",
@@ -63,7 +63,7 @@ LONG["gruffydd-robert"] = dict(
         "## Iaith dysg",
         "Gramadeg Gruffydd (Milan, 1567) oedd y gramadeg Cymraeg printiedig cyntaf. Ei nod mawr oedd gwneud y Gymraeg yn iaith dysg, yn abl i drafod pob pwnc a astudiai dysgedigion yr oes. Mae ei ramadeg yn un o weithiau Cymraeg pwysicaf y Dadeni, a barnai Saunders Lewis mai ef oedd meistr Cymraeg cyntaf a mwyaf yr arddull Giceronaidd gain.[[cite:pt-grobert-dwb]]",
         "## Ei flynyddoedd olaf",
-        "Daliodd ati i wasanaethu archesgobion Milan wedi marw Borromeo, ac yn 1568 roedd eisoes wedi gweld catecism Cymraeg ei ewythr drwy’r wasg. Bu farw Gruffydd ym Milan ar 15 Mai 1598, tua 71 oed, a’i gladdu gerllaw’r eglwys gadeiriol.[[cite:pt-grobert-dwb]]",
+        "Daliodd ati i wasanaethu archesgobion Milan wedi marw Borromeo. Bu farw Gruffydd ym Milan ar 15 Mai 1598, tua 71 oed, a’i gladdu gerllaw’r eglwys gadeiriol.[[cite:pt-grobert-dwb]]",
     ],
     refs=[GLANMOR, PARRY, JOHN_DAVIES],
 )

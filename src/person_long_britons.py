@@ -798,7 +798,7 @@ LONG["goewin"] = dict(
         "## Ei chofio",
         "Cofir Goewin am ei gonestrwydd a’i hurddas, ac am y cyfiawnder a enillodd: siaradodd drosti’i hun, a chredodd y brenin hi a gwneud iawn.[[cite:g01-parker-math]]",
     ],
-    refs=FOUR + [SDAVIES_4B, GUIDE, ],
+    refs=FOUR + [GUIDE],
 )
 
 LONG["arianrhod"] = dict(

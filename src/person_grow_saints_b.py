@@ -116,7 +116,7 @@ GROW["elidir-mwynfawr"] = dict(en=[
     "Clydno owned one of the Thirteen Treasures of the Island of Britain too, a halter: when he fixed it to a staple at the foot of his bed, he would find in it whatever horse he wished.[[cite:g45-mj-treasures]]",
     "## Where the story is kept",
     "The story of Elidir’s death is told in the Gwynedd version of the Welsh laws, as the reason for the privileges of the men of Arfon. The oldest copy is the Black Book of Chirk, a manuscript of the laws written in Welsh in the thirteenth century, once in Robert Vaughan’s collection at Hengwrt and kept today as Peniarth 29 in the National Library of Wales.[[cite:g45-owen-laws,grant-chirk,g24-mj-chirk]]",
-    "The Triads remember his horse, which carried seven and a half people, Eurgain his wife among them. They survive in the same age of manuscripts: the oldest copies, among them those in Peniarth 16, come from the second half of the thirteenth century.[[cite:g28-triads-maelgwn,nlw-pen16]]",
+    "The Triads that tell of his horse survive from the same age of manuscripts: the oldest copies, among them those in Peniarth 16, come from the second half of the thirteenth century.[[cite:g28-triads-maelgwn,nlw-pen16]]",
 ], cy=[
     "## Merch Maelgwn",
     "Roedd Eurgain, gwraig Elidir, yn ferch i Faelgwn Gwynedd,[[cite:g28-triads-maelgwn]] y brenin a alwodd Gildas yn Maglocunus, draig yr ynys, ac y mae Hanes y Brythoniaid yn ei alw’n frenin mawr Mailcun. Rheolai Maelgwn y rhan fwyaf o ogledd-orllewin Cymru gydag Ynys Môn, ac mae traddodiad yn rhoi iddo hoff gaer yn Negannwy. Mae traddodiadau’n sôn am y breintiau lawer a roddodd i dai’r saint, a bu farw mewn pla mawr tua 547.[[cite:ps-maelgwn,g28-hb]]",
@@ -127,7 +127,7 @@ GROW["elidir-mwynfawr"] = dict(en=[
     "Roedd gan Glydno hefyd un o Dri Thlws ar Ddeg Ynys Prydain, cebystr: pan glymai ef wrth stwffwl wrth droed ei wely, câi ynddo unrhyw farch a ddymunai.[[cite:g45-mj-treasures]]",
     "## Ble cedwir y stori",
     "Adroddir hanes marw Elidir yn fersiwn Gwynedd o Gyfraith Hywel, fel y rheswm am freintiau gwŷr Arfon. Y copi hynaf yw Llyfr Du’r Waun, llawysgrif o’r cyfreithiau a ysgrifennwyd yn Gymraeg yn y drydedd ganrif ar ddeg, a fu unwaith yng nghasgliad Robert Vaughan yn Hengwrt ac a gedwir heddiw fel Peniarth 29 yn Llyfrgell Genedlaethol Cymru.[[cite:g45-owen-laws,grant-chirk,g24-mj-chirk]]",
-    "Mae’r Trioedd yn cofio’i farch, a gariai saith person a hanner, Eurgain ei wraig yn eu plith. Maent ar glawr yn yr un oes o lawysgrifau: o ail hanner y drydedd ganrif ar ddeg y daw’r copïau hynaf, yn eu plith y rhai yn Peniarth 16.[[cite:g28-triads-maelgwn,nlw-pen16]]",
+    "Mae’r Trioedd sy’n sôn am ei farch ar glawr o’r un oes o lawysgrifau: o ail hanner y drydedd ganrif ar ddeg y daw’r copïau hynaf, yn eu plith y rhai yn Peniarth 16.[[cite:g28-triads-maelgwn,nlw-pen16]]",
 ])
 
 GROW["dunod-fawr"] = dict(en=[
@@ -228,7 +228,7 @@ GROW["gwallog"] = dict(en=[
     "The older genealogies name his sister Dwywai daughter of Lleenog, the later ones make her his daughter, and all agree that she was the mother of Deiniol, the first bishop of Bangor.[[cite:g45-lbs-dwywai]]",
     "## The war against Hussa",
     "The History of the Britons sets the four kings, Urien, Rhydderch, Gwallog and Morgan, against Hussa, king of Bernicia, and the Dictionary of Welsh Biography puts that war at about 590.[[cite:ho-hb,ps-rhydderch]]",
-    "## Among Arthur’s best men",
+    "## The end of Elfed",
     "His kingdom of Elfed lasted until Edwin of Northumbria seized it and drove out its king, Ceredig.[[cite:ho-hb,bt3-lloyd-digoll]]",
     "## The Men of the North",
     "Sir John Edward Lloyd dates the reign of Hussa, the king of Bernicia whom the four kings fought, from 585 to 592. Gwallog, Urien, Rhydderch and Morgan were leaders of the men remembered in Welsh as Gwŷr y Gogledd, the Men of the North, and Lloyd judged that they seem to be real historical people.[[cite:p3c-lloyd-north]]",
@@ -242,7 +242,7 @@ GROW["gwallog"] = dict(en=[
     "Mae’r achau hŷn yn enwi ei chwaer Dwywai ferch Lleenog, mae’r rhai diweddarach yn ei gwneud yn ferch iddo, ac mae pob un yn cytuno mai hi oedd mam Deiniol, esgob cyntaf Bangor.[[cite:g45-lbs-dwywai]]",
     "## Y rhyfel yn erbyn Hussa",
     "Mae Hanes y Brythoniaid yn gosod y pedwar brenin, Urien, Rhydderch, Gwallog a Morgan, yn erbyn Hussa, brenin Bernicia, ac mae’r Bywgraffiadur yn gosod y rhyfel hwnnw tua 590.[[cite:ho-hb,ps-rhydderch]]",
-    "## Ymhlith gwŷr gorau Arthur",
+    "## Diwedd Elfed",
     "Parhaodd ei deyrnas, Elfed, nes i Edwin o Northumbria ei chipio a gyrru allan ei brenin, Ceredig.[[cite:ho-hb,bt3-lloyd-digoll]]",
     "## Gwŷr y Gogledd",
     "Mae Syr John Edward Lloyd yn dyddio teyrnasiad Hussa, brenin Bernicia y bu’r pedwar brenin yn ymladd yn ei erbyn, o 585 i 592. Roedd Gwallog, Urien, Rhydderch a Morgan yn arweinwyr ar y gwŷr a gofir yn Gymraeg fel Gwŷr y Gogledd, a barnai Lloyd eu bod yn ymddangos yn bobl hanesyddol go iawn.[[cite:p3c-lloyd-north]]",
