@@ -177,7 +177,7 @@ P_CY = _own([
 
 STORY = dict(id="goodwick-wreck", era="tudor", art="ship", mins=13, figs=FIGS, people=["george-owen-henllys"], places=[],
   links=[("town-fishguard.html", "Fishguard", "Abergwaun"),
-         ("story-shipwrecks.html", "The shipwrecks of Wales", "Llongddrylliadau Cymru"),
+         ("story-shipwrecks-wreckers-smugglers.html", "The shipwrecks of Wales", "Llongddrylliadau Cymru"),
          ("story-newport-ship.html", "The Newport Ship", "Llong Casnewydd"),
          ("story-ann-francis.html", "The Ann Francis", "Yr Ann Francis")],
   en=TITLE, cy=TITLE_CY,
@@ -186,7 +186,7 @@ STORY = dict(id="goodwick-wreck", era="tudor", art="ship", mins=13, figs=FIGS, p
   pEn=P_EN, pCy=P_CY)
 
 WIRE = {"goodwick-wreck": dict(cy_slug="llongddrylliad-wdig", picture="c:Goodwick Harbour and East Breakwater - geograph.org.uk - 2651630.jpg",
-    related=["shipwrecks", "newport-ship", "ann-francis"], subjects=["industry"], dwb=[],
+    related=["shipwrecks-wreckers-smugglers", "newport-ship", "ann-francis"], subjects=["industry"], dwb=[],
     refs=[
       (_W, "Julian Whitewright, Royal Commission on the Ancient and Historical Monuments of Wales", "Goodwick Wreck 1", "Coflein, NPRN 416723, September 2026",
        "The full record of the ship and its dating.", "Cofnod llawn y llong a’i dyddio.", _COF),

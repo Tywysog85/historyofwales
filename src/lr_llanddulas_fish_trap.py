@@ -187,14 +187,14 @@ STORY = dict(id="llanddulas-fish-trap", era="tudor", art="ship", mins=13, figs=F
   links=[("person-cynbryd.html", "Saint Cynbryd", "Sant Cynbryd"),
          ("person-trillo.html", "Saint Trillo", "Sant Trillo"),
          ("story-goodwick-wreck.html", "The Goodwick wreck", "Llongddrylliad Wdig"),
-         ("story-shipwrecks.html", "The shipwrecks of Wales", "Llongddrylliadau Cymru")],
+         ("story-shipwrecks-wreckers-smugglers.html", "The shipwrecks of Wales", "Llongddrylliadau Cymru")],
   en=TITLE, cy=TITLE_CY,
   sumEn="In 2026 a forgotten fish trap some five hundred years old was found on the beach at Llanddulas: 175 metres of boulders and 151 posts, built so that the tide would do the fishing.",
   sumCy="Yn 2026 cafwyd cored bysgod anghofiedig, tua phum can mlwydd oed, ar draeth Llanddulas: 175 metr o glogfeini a 151 o byst, wedi’u codi fel y gwnâi’r llanw’r pysgota.",
   pEn=P_EN, pCy=P_CY)
 
 WIRE = {"llanddulas-fish-trap": dict(cy_slug="cored-bysgod-llanddulas", picture="c:Remains of Royal Fishing Weir - geograph.org.uk - 7439888.jpg",
-    related=["goodwick-wreck", "shipwrecks"], subjects=["industry"], dwb=[],
+    related=["goodwick-wreck", "shipwrecks-wreckers-smugglers"], subjects=["industry"], dwb=[],
     refs=[
       (_W, "Julian Whitewright, Royal Commission on the Ancient and Historical Monuments of Wales", "Cable laying project leads to the identification of a 15th–17th century fish trap in north Wales", "27 November 2026",
        "The find, the survey and the date.", "Y darganfyddiad, yr arolwg a’r dyddiad.", _NEWS),
