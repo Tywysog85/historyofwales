@@ -73,7 +73,7 @@ LONG["llanelwy"] = dict(
         "## Asaph and the Burning Coals",
         "Asaph was a son of Sawyl Penuchel and a grandson of Pabo Post Prydain, of the royal line of the north. As a boy, it is "
         "told, he carried burning coals in his apron to his master without harm, and Cyndeyrn knew from that sign that God was "
-        "with him. He was made bishop in 573, after the battle of Arfderydd, and Llanasa, near the sea, keeps his name.[[cite:g63-lbs-asaph,g63-ce-asaph,g24-stasaph-history]] "
+        "with him. He was made bishop in AD 573, after the battle of Arfderydd, and Llanasa, near the sea, keeps his name.[[cite:g63-lbs-asaph,g63-ce-asaph,g24-stasaph-history]] "
         "He died in 596, by tradition on 1 May, and was buried in his own church. His grave there, Lewis wrote, did more than "
         "anything to give the cathedral its fame for holiness, and the city has carried his name in English ever since.[[cite:f24b-lewis-asaph]]",
         "## Five Hundred Hidden Years",

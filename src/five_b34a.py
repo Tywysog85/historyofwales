@@ -208,7 +208,7 @@ ADD["person:dunod-fawr"] = dict(
         "## Bangor on the Dee",
         "The Lives of the British Saints, following the Latin Life of Deiniol, say that Pabo’s family, having lost their "
         "lands in North Britain, were given lands in Wales by Cyngen ap Cadell, king of Powys, and that Dunod founded "
-        "the monastery of Bangor Is-coed on the Dee. Late documents of Glamorgan make his three sons disciples of Cadog "
+        "the monastery of Bangor Is-coed. Late documents of Glamorgan make his three sons disciples of Cadog "
         "at Llancarfan.[[cite:g63-lbs-deiniol]]",
         "Bangor Is-coed became one of the great houses of the Britons. When Augustine came from Rome, seven British "
         "bishops and many learned men went to meet him, above all from Bangor on the Dee under its abbot, whom Bede calls "
@@ -221,8 +221,7 @@ ADD["person:dunod-fawr"] = dict(
         "The family of Pabo reached into the royal houses of Wales. Dunod’s brother Sawyl was the father of Saint Asa, "
         "or Asaph, and a daughter of Sawyl was the wife of Maelgwn Gwynedd.[[cite:g64-wcd-sawyl]] Their sister Arddun "
         "Benasgell married Brochwel Ysgithrog of Powys, and Pabo himself is commemorated as the saint of Llanbabo on "
-        "9 November.[[cite:g64-wcd-pabo]] The Welsh Annals record under 584 ‘the burial of Daniel of the Bangors’, "
-        "and under 595 the death of king Dunod son of Pabo.[[cite:g28-ac]]",
+        "9 November.[[cite:g64-wcd-pabo]] The Welsh Annals record under 584 ‘the burial of Daniel of the Bangors’.[[cite:g28-ac]]",
         "So from one king of the North came the patrons of Bangor and Llanelwy and the wives of the kings of Gwynedd "
         "and Powys, and the name of Dunod, who would not retreat, lives on in the churches of Wales."
         "[[cite:g64-wcd-pabo,g64-wcd-sawyl,ps-deiniol]]",
@@ -262,7 +261,7 @@ ADD["person:dunod-fawr"] = dict(
         "Estynnodd teulu Pabo i dai brenhinol Cymru. Sawyl, brawd Dunod, oedd tad Sant Asa, neu Asaff, ac roedd merch i "
         "Sawyl yn wraig i Faelgwn Gwynedd.[[cite:g64-wcd-sawyl]] Priododd eu chwaer Arddun Benasgell â Brochwel Ysgithrog "
         "o Bowys, a choffeir Pabo ei hun yn sant Llanbabo ar 9 Tachwedd.[[cite:g64-wcd-pabo]] Mae Annales Cambriae yn "
-        "cofnodi dan 584 ‘claddu Daniel y Bangorau’, a than 595 farw’r brenin Dunod fab Pabo.[[cite:g28-ac]]",
+        "cofnodi dan 584 ‘claddu Daniel y Bangorau’.[[cite:g28-ac]]",
         "Felly o un brenin o’r Gogledd y daeth nawddsaint Bangor a Llanelwy a gwragedd brenhinoedd Gwynedd a Phowys, ac "
         "mae enw Dunod, na chiliai, yn byw o hyd yn eglwysi Cymru."
         "[[cite:g64-wcd-pabo,g64-wcd-sawyl,ps-deiniol]]",

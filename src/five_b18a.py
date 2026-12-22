@@ -315,11 +315,11 @@ ADD["person:dafydd-wigley"] = dict(
         "Dros ugain mlynedd yn ddiweddarach roedd yn dal i wylio’r un ffordd: yn Rhagfyr 1998 dywedodd Peter Hain wrtho fod y "
         "Swyddfa Gymreig yn trafod gydag Ymddiriedolaeth Rebecca, a oedd yn berchen ar y waliau bob ochr i’r Cob.[[cite:g41-hansard-cob-1998]] "
         "Daeth ei eiriau olaf a gofnodwyd yn Nhŷ’r Cyffredin ar 11 Mai 2001.[[cite:g58-hansard-wigley]]",
-        "## Y llechi a doodd y byd",
+        "## Y llechi a doeodd y byd",
         "Daeth y llechi y bu’n galaru am eu dirywiad yn 1974, yn y diwedd, yn waith balchaf iddo dros ei gornel ei hun o Gymru. "
         "Erbyn y 1890au roedd diwydiant llechi Cymru wedi cyflogi tua 17,000 o weithwyr a chynhyrchu bron i 500,000 tunnell y "
         "flwyddyn; yn 1830 roedd gan hanner adeiladau Efrog Newydd doeau o lechi Cymru, ac maent ar Neuadd San Steffan yn "
-        "Llundain, Adeilad yr Arddangosfa Frenhinol ym Melbourne a Neuadd y Ddinas yn Copenhagen.[[cite:tx-slt-museum]]",
+        "Llundain, Adeilad yr Arddangosfa Frenhinol ym Melbourne a Neuadd y Ddinas yng Nghopenhagen.[[cite:tx-slt-museum]]",
         "Am dros bum mlynedd bu’r Arglwydd Wigley’n cadeirio Grŵp Llywio Partneriaeth Llechi Cymru. Pan ddaeth tirwedd y llechi "
         "yn bedwerydd Safle Treftadaeth y Byd yng Nghymru, meddai: “Partners have worked tirelessly over more than a decade to "
         "reach this important milestone.”[[cite:tx-slt-museum]] Siaradodd â Phwyllgor Treftadaeth y Byd o’r Amgueddfa Lechi "

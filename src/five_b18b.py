@@ -758,7 +758,7 @@ ADD["person:david-thomas-iron"] = dict(
         "Felly roedd y cwm a adawodd David yn 1839 eisoes yn wlad o ffwrneisi, camlesi a thramffyrdd. Rhedai tramffordd "
         "John Christie o 1825 dros fforest Defynnog at yr Wysg, a chaniataodd deddf 1847 Reilffordd Cwm Tawe o "
         "Abercraf.[[cite:f11a-lewis-ystrad]]",
-        "Tyfodd popeth a gododd yn Pennsylvania, y ffwrnais wrth loc y gamlas yn Catasauqua a’r gwaith a ddygai enw ei hen "
+        "Tyfodd popeth a gododd ym Mhennsylvania, y ffwrnais wrth loc y gamlas yn Catasauqua a’r gwaith a ddygai enw ei hen "
         "feistr, o’r cwm Cymreig hwnnw ac o’r sgiliau a ddysgodd yn ei ffwrneisi yn Abaty Nedd ac Ynyscedwyn.",
     ],
 )

@@ -1,0 +1,19 @@
+# -*- coding: utf-8 -*-
+"""In Brief summary, batch am2b (22 December 2026, Arthurian pages night 2, writer B): Cywryd Gwent (page in
+src/person_long_saints_i.py, entry in src/people2am2b.py) and Gwenhwyfar, grown to ten minutes (src/person_long_saints_d.py).
+Every fact is from those pages and their sources."""
+
+BRIEF = {
+    "person-cywryd-gwent.html": dict(
+        en="Cywryd Gwent is the father of Gwenhwyfar, the first of the Three Great Queens of King Arthur in the Welsh Triads. The Red Book of Hergest names the three queens, all called Gwenhwyfar: the daughters of Cywryd Gwent, of Gwythyr son of Greidiawl and of Gogfran the Giant. His name is the name of a kingdom: Gwent, the land between the Usk and the Wye, named from the old town of Venta, Caerwent. The Book of Llandaff calls Athrwys ‘King of the region of Gwent’, and Welsh tradition holds that Athrwys ap Meurig was Arthur, so Cywryd’s daughter is a queen from the king’s own land. Peter Bartrum heads his entry ‘Cywryd Ceint, Cywryd Gwent’, and the stanzas of ‘Have you heard?’ keep his saying: ‘Woe to the young man who longs for old age.’",
+        cy="Cywryd Gwent yw tad Gwenhwyfar, y gyntaf o Dair Prif Frenhines y Brenin Arthur yn Nhrioedd Ynys Prydain. Mae Llyfr Coch Hergest yn enwi’r tair brenhines, a Gwenhwyfar yw enw pob un: merched Cywryd Gwent, Gwythyr fab Greidiawl a Gogfran Gawr. Mae ei enw’n enw teyrnas: Gwent, y wlad rhwng Wysg a Gwy, a enwyd ar ôl yr hen dref Venta, Caer-went. Mae Llyfr Llandaf yn galw Athrwys yn ‘frenin gwlad Gwent’, ac yn ôl traddodiad Cymru Athrwys ap Meurig oedd Arthur, felly brenhines o wlad y brenin ei hun yw merch Cywryd. Mae Peter Bartrum yn rhoi ‘Cywryd Ceint, Cywryd Gwent’ yn bennawd i’w gofnod, ac mae Englynion y Clywaid yn cadw ei ddywediad: ‘Gwae ieuangc a eiddun heneint.’",
+        about=dict(jobTitle="Father of Gwenhwyfar, first of Arthur’s Three Great Queens", alternateName=["Cywryd Ceint", "Gwryd Gwent"],
+                   homeLocation=["Gwent"],
+                   events=[])),
+    "person-gwenhwyfar.html": dict(
+        en="Gwenhwyfar was the wife of King Arthur and queen of the Britons, named in Culhwch and Olwen as the chief lady of the Island, with her sister Gwenhwyfach. The Triads name Arthur’s Three Great Queens, all called Gwenhwyfar, daughters of Cywryd Gwent, of Gwythyr son of Greidiol and of Gogfran Gawr; the poets always call her father Ogrfan or Gogfran Gawr, and the border remembers him at Knucklas on the Teme. In the romances she keeps her court at Caerleon: in Geraint son of Erbin her counsel keeps the head of the white stag for Enid. Geoffrey of Monmouth has her crowned with laurel at Caerleon, and when Arthur crossed the sea against Rome he left the defence of Britain to Medrawd and to her. Melwas carried her off to Glastonbury, Gildas made peace, and Glastonbury later showed her grave beside Arthur’s.",
+        cy="Gwenhwyfar oedd gwraig y Brenin Arthur a brenhines y Brythoniaid, a enwir yn Culhwch ac Olwen yn bennaf rhiain yr Ynys, gyda’i chwaer Gwenhwyfach. Mae’r Trioedd yn enwi Tair Prif Frenhines Arthur, a Gwenhwyfar yw enw pob un, merched Cywryd Gwent, Gwythyr fab Greidiol a Gogfran Gawr; Ogrfan neu Gogfran Gawr yw ei thad bob amser gan y beirdd, ac mae’r gororau’n ei gofio yng Nghnwclas ar lan Tefeidiad. Yn y rhamantau mae’n cadw ei llys yng Nghaerllion: yn Geraint fab Erbin mae ei chyngor yn cadw pen y carw gwyn i Enid. Mae Sieffre o Fynwy yn ei choroni â llawryf yng Nghaerllion, a phan groesodd Arthur y môr yn erbyn Rhufain gadawodd amddiffyn Prydain i Fedrawd ac iddi hi. Cipiodd Melwas hi i Lastonbury, gwnaeth Gildas heddwch, ac yn ddiweddarach dangosodd Glastonbury ei bedd wrth ochr bedd Arthur.",
+        about=dict(jobTitle="Queen of King Arthur", alternateName=["Guinevere", "Guenevere", "Gwenhwyfar ferch Ogrfan Gawr"],
+                   homeLocation=["Caerleon", "Knucklas"],
+                   events=[])),
+}

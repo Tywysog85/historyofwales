@@ -180,7 +180,7 @@ LONG["pengwern"] = dict(
         "another, until the whole court of Powys stands in front of us, empty.",
         "## Heledd and Her Songs",
         "Heledd is a princess of the old kingdom of Powys, and the poems are hers: a lament for a lost Welsh kingdom, told "
-        "by a woman. She has lost her brother Cynddylan, and her brothers Cynan and Cynwraith, all killed at once, and her "
+        "by a woman. She has lost her brother Cynddylan, and her brothers Cynan and Cynwraith, killed at once, and her "
         "sisters too, Gwladus, Gwenddwyn, Ffreuer, Meddwyl and the rest.[[cite:g10-nation-heledd]] Sir Ifor Williams, the "
         "great scholar of early Cymraeg, read the poems as telling of events of the seventh century, seen through the eyes "
         "of the ninth, and Jenny Rowland, who has written more about them than anyone, has given a different time frame.[[cite:g10-nation-heledd]] "
