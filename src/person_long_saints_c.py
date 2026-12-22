@@ -692,7 +692,7 @@ CITES["ps-gwrthefyr-cy"] = src("Wicipedia", "Wicipedia", "Vortiporius", "Welsh W
 
 LONG["gwrthefyr"] = dict(
     en=[
-        "Gwrthefyr, Voteporix the Protector, was king of Dyfed in the days of Maelgwn Gwynedd, and his memorial stone is one of the great treasures of early Wales. Found in 1895 by the church of Castell Dwyran in Carmarthenshire, it carries his name twice, in Latin letters and in ogham, beneath a Christian cross, and calls him by the proud Roman title of Protector. In Geoffrey of Monmouth’s History he is the king who drove a great Saxon fleet from the shores of Britain.[[cite:st-voteporix,g64-wcd-gwerthefyr,st-cofgar,g64-geoffrey-vortipore]]",
+        "Gwrthefyr, Voteporix the Protector, was king of Dyfed in the days of Maelgwn Gwynedd, and his memorial stone is one of the great treasures of early Wales. Its inscription was recognised at Gwarmacwydd in 1895. The stone came from Castell Dwyran churchyard and carries his name twice, in Latin letters and in ogham, beneath a Christian cross, and calls him by the proud Roman title of Protector. In Geoffrey of Monmouth’s History he is the king who drove a great Saxon fleet from the shores of Britain.[[cite:st-voteporix,g64-wcd-gwerthefyr,st-cofgar,g64-geoffrey-vortipore]]",
         "|| When | Early to middle sixth century",
         "|| Kingdom | Dyfed",
         "|| Father | Aergol Lawhir",
@@ -703,14 +703,14 @@ LONG["gwrthefyr"] = dict(
         "## A royal line of Britons and Irish",
         "The pedigrees make him the son of Aergol Lawhir, Aergol of the long hand, son of Tryffin, king of Dyfed, and the father of Cyngar. His line was also remembered in Ireland: the Irish account of the wanderings of the Déisi, of the eighth century, traces the kings of Dyfed to Eochaid, who crossed the sea with his descendants to settle there, and gives his name as Gartbur.[[cite:g64-wcd-gwerthefyr,g64-wcd-tryffin,g37-lloyd-vortipor,g43-lloyd-deisi]]",
         "## The stone of the Protector",
-        "In 1895 a stone was found at Gwarmacwydd, by the church of Castell Dwyran in the parish of Cilymaenllwyd, Carmarthenshire, beside a meadow called Parc yr Eglwys. On its face is a Christian cross, and with it the Latin words:",
+        "In 1895 Miss Bowen Jones recognised the inscription on a stone at Gwarmacwydd, near Llanfallteg in Carmarthenshire. The stone had stood in the churchyard wall at Castell Dwyran, in the parish of Cilymaenllwyd, beside a meadow called Parc yr Eglwys. On its face is a Christian cross, and with it the Latin words:",
         "> MEMORIA VOTEPORIGIS PROTICTORIS. The memorial of Voteporix the Protector. | The Castell Dwyran stone",
         "Down the edge, in the notched letters of ogham, is the same name in its Irish form, Votecorigas. The title Protector was given by the Roman Empire in its last days to the princes who guarded its frontiers, and the family no doubt kept it through the generations, a sign of the pride of Dyfed’s kings in their Roman past. J. E. Lloyd held that the stone carries more weight than Gildas, so that Voteporix is the true form of his name. The stone was given to the Carmarthenshire Museum in 1921, and it is kept at Abergwili today.[[cite:st-voteporix,g43-lloyd-deisi,g64-wcd-gwerthefyr,st-cofgar]]",
         "## Victor over the Saxons",
         "In Geoffrey of Monmouth’s History of the Kings of Britain, Gwrthefyr is a king of all Britain. When he succeeded Conan, the Saxons rose against him and brought over a great fleet of their countrymen from Germany, but he defeated them, and afterwards he ruled the whole kingdom in peace for four years. In the Welsh versions of Geoffrey’s History, Brut y Brenhinedd, he is called Gwerthefyr.[[cite:g64-geoffrey-vortipore,g64-wcd-gwerthefyr]]",
     ],
     cy=[
-        "Gwrthefyr, Voteporix yr Amddiffynnwr, oedd brenin Dyfed yn nyddiau Maelgwn Gwynedd, ac mae ei garreg goffa’n un o drysorau mawr Cymru gynnar. Fe’i cafwyd yn 1895 ger eglwys Castell Dwyran yn Sir Gaerfyrddin, ac mae’n dwyn ei enw ddwywaith, mewn llythrennau Lladin ac mewn ogam, dan groes Gristnogol, ac yn ei alw wrth y teitl Rhufeinig balch Protector. Yn Hanes Sieffre o Fynwy ef yw’r brenin a yrrodd lynges fawr o Saeson o draethau Prydain.[[cite:st-voteporix,g64-wcd-gwerthefyr,st-cofgar,g64-geoffrey-vortipore]]",
+        "Gwrthefyr, Voteporix yr Amddiffynnwr, oedd brenin Dyfed yn nyddiau Maelgwn Gwynedd, ac mae ei garreg goffa’n un o drysorau mawr Cymru gynnar. Adnabuwyd ei harysgrif yng Ngwarmacwydd yn 1895. Daeth y garreg o fynwent Castell Dwyran ac mae’n dwyn ei enw ddwywaith, mewn llythrennau Lladin ac mewn ogam, dan groes Gristnogol, ac yn ei alw wrth y teitl Rhufeinig balch Protector. Yn Hanes Sieffre o Fynwy ef yw’r brenin a yrrodd lynges fawr o Saeson o draethau Prydain.[[cite:st-voteporix,g64-wcd-gwerthefyr,st-cofgar,g64-geoffrey-vortipore]]",
         "|| Pryd | Dechrau i ganol y chweched ganrif",
         "|| Teyrnas | Dyfed",
         "|| Ei dad | Aergol Lawhir",
@@ -721,7 +721,7 @@ LONG["gwrthefyr"] = dict(
         "## Llinach frenhinol o Frythoniaid a Gwyddelod",
         "Mae’r achau’n ei wneud yn fab i Aergol Lawhir fab Tryffin, brenin Dyfed, ac yn dad i Gyngar. Cofid ei linach yn Iwerddon hefyd: mae’r hanes Gwyddelig am grwydradau’r Déisi, o’r wythfed ganrif, yn olrhain brenhinoedd Dyfed at Eochaid, a groesodd y môr gyda’i ddisgynyddion i ymsefydlu yno, ac yn rhoi ei enw fel Gartbur.[[cite:g64-wcd-gwerthefyr,g64-wcd-tryffin,g37-lloyd-vortipor,g43-lloyd-deisi]]",
         "## Carreg yr Amddiffynnwr",
-        "Yn 1895 cafwyd carreg yng Ngwarmacwydd, ger eglwys Castell Dwyran ym mhlwyf Cilymaenllwyd, Sir Gaerfyrddin, wrth ymyl dôl o’r enw Parc yr Eglwys. Ar ei hwyneb mae croes Gristnogol, a chyda hi’r geiriau Lladin:",
+        "Yn 1895 adnabu Miss Bowen Jones yr arysgrif ar garreg yng Ngwarmacwydd, ger Llanfallteg yn Sir Gaerfyrddin. Roedd y garreg wedi sefyll ym mur mynwent Castell Dwyran, ym mhlwyf Cilymaenllwyd, wrth ymyl dôl o’r enw Parc yr Eglwys. Ar ei hwyneb mae croes Gristnogol, a chyda hi’r geiriau Lladin:",
         "> MEMORIA VOTEPORIGIS PROTICTORIS. Coffadwriaeth Voteporix yr Amddiffynnwr. | Carreg Castell Dwyran",
         "I lawr yr ymyl, yn llythrennau rhicyn yr ogam, mae’r un enw yn ei ffurf Wyddeleg, Votecorigas. Rhoddid y teitl Protector gan yr ymerodraeth Rufeinig yn ei dyddiau olaf i’r tywysogion a warchodai ei ffiniau, a chadwodd y teulu ef, yn ddiau, ar hyd y cenedlaethau, arwydd o falchder brenhinoedd Dyfed yn eu gorffennol Rhufeinig. Daliai J. E. Lloyd fod mwy o bwys ar y garreg nag ar Gildas, felly mai Voteporix yw gwir ffurf ei enw. Rhoddwyd y garreg i Amgueddfa Sir Gaerfyrddin yn 1921, ac fe’i cedwir yn Abergwili heddiw.[[cite:st-voteporix,g43-lloyd-deisi,g64-wcd-gwerthefyr,st-cofgar]]",
         "## Buddugwr dros y Saeson",

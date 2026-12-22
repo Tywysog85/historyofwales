@@ -27,9 +27,9 @@ FAQ = {
     ],
     "library-dylan-christmas-in-wales-the-whole-story.html": [
         ("When did Dylan Thomas write A Child’s Christmas in Wales?",
-         "He first wrote of the Christmases of his boyhood as Memories of Christmas, for the Children’s Hour of BBC Wales, broadcast on 16 December 1945. He later joined it with another piece, Conversation about Christmas, and the whole was printed as A Child’s Christmas in Wales by Harper’s Bazaar in December 1950.",
+         "He first wrote of the Christmases of his boyhood as Memories of Christmas, for the Children’s Hour of BBC Wales, broadcast on 16 December 1945. He later joined it with another piece, Conversation about Christmas, and the whole was printed as A Child’s Memories of a Christmas in Wales in Harper’s Bazaar in December 1950.",
          "Pryd yr ysgrifennodd Dylan Thomas A Child’s Christmas in Wales?",
-         "Ysgrifennodd gyntaf am Nadoligau ei fachgendod fel Memories of Christmas, i Awr y Plant BBC Cymru, a ddarlledwyd ar 16 Rhagfyr 1945. Yn ddiweddarach unodd ef â darn arall, Conversation about Christmas, ac argraffwyd y cyfan fel A Child’s Christmas in Wales gan Harper’s Bazaar ym mis Rhagfyr 1950."),
+         "Ysgrifennodd gyntaf am Nadoligau ei fachgendod fel Memories of Christmas, i Awr y Plant BBC Cymru, a ddarlledwyd ar 16 Rhagfyr 1945. Yn ddiweddarach unodd ef â darn arall, Conversation about Christmas, ac argraffwyd y cyfan o dan y teitl A Child’s Memories of a Christmas in Wales yn Harper’s Bazaar ym mis Rhagfyr 1950."),
         ("Where is A Child’s Christmas in Wales set?",
          "It is a boyhood Christmas in a Welsh sea-town, told by a grown man looking back. Dylan Thomas was born in Swansea in 1914 and grew up there, and the story is drawn from the Christmases of his own childhood by the sea.",
          "Ble mae A Child’s Christmas in Wales wedi’i gosod?",

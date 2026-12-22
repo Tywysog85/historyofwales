@@ -196,9 +196,9 @@ FAQ = {
          "Pwy oedd Jemima Nicholas?",
          "Jemima Nicholas, Jemima Fawr, oedd gwraig 47 oed i grydd yn Abergwaun. Â phicfforch yn ei llaw, daliodd ddeuddeg o filwyr Ffrengig a’u cloi yn Eglwys y Santes Fair. Mae tapestri yn y llyfrgell yn Neuadd y Dref Abergwaun yn cofio’r glaniad."),
         ("Where did the French surrender?",
-         "At 8 a.m. on 24 February the British lined up on Goodwick Sands under Lord Cawdor, with the townspeople watching, and Tate surrendered unconditionally. The surrender was agreed in the Royal Oak on Fishguard Square, and 1,360 French were captured.",
+         "At 8 a.m. on 24 February the British lined up on Goodwick Sands under Lord Cawdor, with the townspeople watching. Negotiations took place at the Royal Oak on Fishguard Square. The French laid down their arms on Goodwick Sands at two that afternoon, and 1,360 Frenchmen were captured.",
          "Ble yr ildiodd y Ffrancod?",
-         "Am 8 y bore ar 24 Chwefror ymffurfiodd y Prydeinwyr ar draeth Wdig dan yr Arglwydd Cawdor, gyda’r trigolion yn gwylio, ac ildiodd Tate yn ddiamod. Cytunwyd ar yr ildio yn y Royal Oak ar Sgwâr Abergwaun, a daliwyd 1,360 o Ffrancod."),
+         "Am 8 y bore ar 24 Chwefror ymffurfiodd y Prydeinwyr ar draeth Wdig dan yr Arglwydd Cawdor, gyda’r trigolion yn gwylio. Bu’r trafodaethau yn y Royal Oak ar Sgwâr Abergwaun. Gosododd y Ffrancod eu harfau i lawr ar Draeth Wdig am ddau o’r gloch y prynhawn hwnnw, a daliwyd 1,360 o Ffrancod."),
     ],
     "battle-gaza-and-jerusalem.html": [
         ("What did the 53rd (Welsh) Division do at the first battle of Gaza?",
