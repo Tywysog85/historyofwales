@@ -623,13 +623,13 @@ ADD["person:meugan"] = dict(
 ADD["place:aberffraw"] = dict(
     en=[
         "## The Principal Seat",
-        "The parishioners of 1773 were standing up for a place that had long carried a dignity of its own. From the days of Cadfan and Cadwaladr, wrote J. E. Lloyd, Aberffraw, a cluster of dwellings on the little rise above the sand-flats at the mouth of the Ffraw, was the principal seat of Gwynedd, and to hold it gave a dignity and precedence that no other title could give. When raiders from the sea sacked it in AD 968, it was the only place they struck that was not the site of an important church.[[cite:f33a-lloyd-aberffraw1]]",
+        "Aberffraw had long carried a dignity of its own. From the days of Cadfan and Cadwaladr, wrote J. E. Lloyd, Aberffraw, a cluster of dwellings on the little rise above the sand-flats at the mouth of the Ffraw, was the principal seat of Gwynedd, and to hold it gave a dignity and precedence that no other title could give. When raiders from the sea sacked it in AD 968, it was the only place they struck that was not the site of an important church.[[cite:f33a-lloyd-aberffraw1]]",
         "## Gold for the King of Aberffraw",
         "The laws of Gwynedd say that gold is paid as sarhad, the fine for an insult, to no one but the king of Aberffraw, and Llywelyn ab Iorwerth took the title prince of Aberffraw to show that primacy, for the prince of Aberffraw held himself the natural lord of the prince of Dinefwr. Gruffudd ap Cynan built great churches in the chief royal manors, and Lloyd thought the Norman doorway of Aberffraw may well be a relic of his work.[[cite:f33a-lloyd-aberffraw2]]",
     ],
     cy=[
         "## Y brif eisteddfa",
-        "Safai plwyfolion 1773 dros le a fu ers tro’n dwyn urddas ei hun. O ddyddiau Cadfan a Chadwaladr, ysgrifennodd J. E. Lloyd, Aberffraw, clwstwr o dai ar y codiad bychan uwchben gwastadeddau tywod aber Ffraw, oedd prif eisteddfa Gwynedd, ac roedd ei dal yn rhoi urddas a blaenoriaeth na allai unrhyw deitl arall eu rhoi. Pan anrheithiwyd hi gan ysbeilwyr o’r môr yn 968 OC, hi oedd yr unig le a drawsant nad oedd yn safle eglwys bwysig.[[cite:f33a-lloyd-aberffraw1]]",
+        "Bu Aberffraw ers tro’n dwyn urddas ei hun. O ddyddiau Cadfan a Chadwaladr, ysgrifennodd J. E. Lloyd, Aberffraw, clwstwr o dai ar y codiad bychan uwchben gwastadeddau tywod aber Ffraw, oedd prif eisteddfa Gwynedd, ac roedd ei dal yn rhoi urddas a blaenoriaeth na allai unrhyw deitl arall eu rhoi. Pan anrheithiwyd hi gan ysbeilwyr o’r môr yn 968 OC, hi oedd yr unig le a drawsant nad oedd yn safle eglwys bwysig.[[cite:f33a-lloyd-aberffraw1]]",
         "## Aur i frenin Aberffraw",
         "Dywed cyfreithiau Gwynedd na thelir aur yn sarhad i neb ond brenin Aberffraw, a chymerodd Llywelyn ab Iorwerth y teitl tywysog Aberffraw i ddangos y flaenoriaeth honno, oherwydd cyfrifai tywysog Aberffraw ei hun yn arglwydd naturiol tywysog Dinefwr. Cododd Gruffudd ap Cynan eglwysi mawr yn y prif faenorau brenhinol, a thybiai Lloyd y gall drws Normanaidd Aberffraw fod yn weddill o’i waith.[[cite:f33a-lloyd-aberffraw2]]",
     ],

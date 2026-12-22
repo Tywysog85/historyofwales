@@ -138,3 +138,4 @@ for _k, _v in _five.woven("place").items():
     else:
         raise SystemExit(f"src/woven_*.py: place '{_k}' has no write-up in src/place_long*.py")
 import place_pics_fb19 as _ppf; _ppf.place(LONG)  # noqa: E402  pictures in the text, Llansteffan Castle (19 Dec 2026)
+import place_pics_fb22 as _ppf22; _ppf22.place(LONG)  # noqa: E402  pictures in the text, Nant-y-moch (22 Dec 2026)

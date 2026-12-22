@@ -1539,6 +1539,24 @@ EXTRA["Arthur Linton (vainqueur Bordeaux-Paris 1896).jpg"] = ("La Vie au Grand A
     "Arthur Linton, first home in the Bordeaux to Paris race of 1896", "Arthur Linton, y cyntaf adref yn ras Bordeaux i Baris 1896")
 PAGE["person-steve-jones-runner.html"] = "c:Tredegar Clock and Former Town Hall - geograph.org.uk - 5487889.jpg@50% 40%"
 PAGE["person-arthur-linton.html"] = "c:Arthur Linton (vainqueur Bordeaux-Paris 1896).jpg@50% 20%"
+EXTRA["Arms Park and National Stadium in 1972.jpg"] = ("Bettsy1970", "CC BY 2.0", "https://creativecommons.org/licenses/by/2.0/",
+    "Cardiff Arms Park and the National Stadium in 1972, the ground of the 1976 Grand Slam", "Parc yr Arfau a’r Stadiwm Genedlaethol yn 1972, maes Camp Lawn 1976")
+EXTRA["Stradey Park.jpg"] = ("AlexJ", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
+    "Stradey Park, Llanelli", "Parc y Strade, Llanelli")
+EXTRA["Millennium Stadium - Stadiwm y Mileniwm (8062048904).jpg"] = ("Peter Broster", "CC BY 2.0", "https://creativecommons.org/licenses/by/2.0/",
+    "The Millennium Stadium, Cardiff", "Stadiwm y Mileniwm, Caerdydd")
+EXTRA["Ieuan Evans (cropped).jpg"] = ("St John Cymru Wales (stjohnwales)", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+    "Ieuan Evans", "Ieuan Evans")
+EXTRA["Sardis Road - Pontypridd.jpg"] = ("John Lord", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+    "Sardis Road, home of Pontypridd RFC", "Heol Sardis, cartref Clwb Rygbi Pontypridd")
+EXTRA["Arthur 'Monkey' Gould portrait.jpg"] = ("Siedle Bros, Newport", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
+    "Arthur “Monkey” Gould, captain of Wales and Newport, about 1895", "Arthur “Monkey” Gould, capten Cymru a Chasnewydd, tua 1895")
+PAGE["person-mervyn-davies.html"] = "c:Arms Park and National Stadium in 1972.jpg@50% 40%"
+PAGE["person-jonathan-davies.html"] = "c:Stradey Park.jpg@50% 50%"
+PAGE["person-gareth-thomas-rugby.html"] = "c:Millennium Stadium - Stadiwm y Mileniwm (8062048904).jpg@50% 50%"
+PAGE["person-ieuan-evans.html"] = "c:Ieuan Evans (cropped).jpg@50% 20%"
+PAGE["person-neil-jenkins.html"] = "c:Sardis Road - Pontypridd.jpg@50% 40%"
+PAGE["person-arthur-gould.html"] = "c:Arthur 'Monkey' Gould portrait.jpg@50% 20%"
 PAGE["sport.html"] = "c:Cardiff Bay Rugby Codebreakers - geograph.org.uk - 8355595.jpg@50% 40%"
 PAGE["person-jay-harris.html"] = "g:buil-swansea-guildhall"
 PAGE["person-liam-williams.html"] = "g:place-tonypandy"
