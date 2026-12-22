@@ -462,7 +462,7 @@ LONG["bill-frost"] = dict(
         "On or about 24 September 1896, at Saundersfoot, Frost and many of the people of the village said, his machine left the ground and travelled some 500 yards before it caught in a tree and came down in a field. By comparison, Orville Wright’s first powered flight in 1903 was a hop of twelve seconds.[[cite:g03-bbc-frost,g03-spectator-frost]]",
         "A storm later swept over the coast and scattered the machine, and Frost, a working man, could not afford to build another. The flight lived on in the memory of the village, where people can still show the field where it flew.[[cite:g03-bbc-frost,g03-spectator-frost]]",
         "## Remembered",
-        "Bill Frost died in March 1935, nearly ninety years old. His story was gathered by the Pembrokeshire writer Roscoe Howells in his book A Pembrokeshire Pioneer, published in 2007, and Saundersfoot remembers him as the man who may have been the first to fly.[[cite:g03-bbc-frost,g03-spectator-frost]]",
+        "Bill Frost died in March 1935, aged 86. His story was gathered by the Pembrokeshire writer Roscoe Howells in his book A Pembrokeshire Pioneer, published in 2007, and Saundersfoot remembers him as the man who flew before the Wright brothers.[[cite:g03-bbc-frost,g03-spectator-frost]]",
     ],
     cy=[
         "Gweithiwr o Saundersfoot yn Sir Benfro oedd William ‘Bill’ Frost, a chanddo freuddwyd am hedfan. Dyluniodd ei beiriant hedfan ei hun, gwnaeth gais am batent arno yn 1894, a chofiai pobl Saundersfoot sut y cododd o’r ddaear ym Medi 1896 a theithio tua 500 llath, saith mlynedd cyn i’r brodyr Wright hedfan yn America.[[cite:g03-bbc-frost,g03-spectator-frost]]",
@@ -483,7 +483,7 @@ LONG["bill-frost"] = dict(
         "Ar neu tua 24 Medi 1896, yn Saundersfoot, meddai Frost a llawer o bobl y pentref, gadawodd ei beiriant y ddaear a theithio tua 500 llath cyn taro coeden a disgyn mewn cae. Mewn cymhariaeth, naid o ddeuddeg eiliad oedd hediad modur cyntaf Orville Wright yn 1903.[[cite:g03-bbc-frost,g03-spectator-frost]]",
         "Yn ddiweddarach ysgubodd storm dros yr arfordir a chwalu’r peiriant, ac ni allai Frost, gŵr cyffredin, fforddio adeiladu un arall. Cadwyd hanes yr hediad yng nghof y pentref, lle gall pobl ddangos o hyd y cae lle hedfanodd.[[cite:g03-bbc-frost,g03-spectator-frost]]",
         "## Ei gofio",
-        "Bu farw Bill Frost ym Mawrth 1935, bron yn naw deg oed. Casglwyd ei hanes gan yr awdur o Sir Benfro Roscoe Howells yn ei lyfr A Pembrokeshire Pioneer, a gyhoeddwyd yn 2007, ac mae Saundersfoot yn ei gofio fel y dyn a allai fod y cyntaf i hedfan.[[cite:g03-bbc-frost,g03-spectator-frost]]",
+        "Bu farw Bill Frost ym Mawrth 1935, yn 86 oed. Casglwyd ei hanes gan yr awdur o Sir Benfro Roscoe Howells yn ei lyfr A Pembrokeshire Pioneer, a gyhoeddwyd yn 2007, ac mae Saundersfoot yn ei gofio fel y dyn a hedfanodd o flaen y brodyr Wright.[[cite:g03-bbc-frost,g03-spectator-frost]]",
     ],
     refs=[ENCYC],
 )
