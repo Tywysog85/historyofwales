@@ -1,0 +1,30 @@
+"""Questions People Ask for the cantref of Gwent Is Coed (the Cantrefi of Wales section, 22 Dec 2026), from the page's own text."""
+
+FAQ = {
+    "place-cantref-gwent-is-coed.html": [
+        ("Where was Gwent Is Coed?",
+         "Gwent Is Coed was the low land of Gwent between the Usk and the Wye along the Severn shore, south of the great forest that still stands as Wentwood. It took in Caerwent, Caldicot, Portskewett, Penhow and Chepstow, and Caerleon lay at its western edge. Across the Usk lay Gwynllŵg.",
+         "Ble roedd Gwent Is Coed?",
+         "Gwent Is Coed oedd tir isel Gwent rhwng Wysg a Gwy ar lan Hafren, i’r de o’r goedwig fawr sy’n sefyll o hyd, Coed Gwent. Roedd Caer-went, Cil-y-coed, Porth Ysgewin, Pen-hŵ a Chas-gwent ynddo, a Chaerllion ar ei gwr gorllewinol. Dros afon Wysg roedd Gwynllŵg."),
+        ("What does Gwent Is Coed mean?",
+         "It means Gwent below the wood. The forest of Wentwood parted the realm of Gwent into Gwent Is Coed, the seaboard land below the wood, and Gwent Uwch Coed, the uplands above it. The land below the wood was much the smaller but the more important, and the wheat and bees of Maes Gwenith there were a proverb through Wales.",
+         "Beth yw ystyr Gwent Is Coed?",
+         "Gwent islaw’r coed. Rhannai Coed Gwent deyrnas Gwent yn Went Is Coed, y tir arfordirol islaw’r coed, a Gwent Uwch Coed, yr ucheldir uwch ei ben. Y tir islaw’r coed oedd y lleiaf o lawer ond y pwysicaf, ac roedd gwenith a gwenyn Maes Gwenith yno’n ddihareb drwy Gymru."),
+        ("What were the commotes of Gwent?",
+         "The list of cantrefi and commotes in the Red Book of Hergest counts Gwent as one cantref of four commotes: Is Coed, Llemynydd, Tref y Grug and Uwch Coed. J. E. Lloyd counted Gwent Is Coed and Gwent Uwch Coed as two cantrefi. Later the land below the wood became the hundred of Caldicot in the county of Monmouth.",
+         "Beth oedd cymydau Gwent?",
+         "Mae rhestr y cantrefi a’r cymydau yn Llyfr Coch Hergest yn cyfrif Gwent yn un cantref o bedwar cwmwd: Is Coed, Llemynydd, Tref y Grug ac Uwch Coed. Cyfrifai J. E. Lloyd Went Is Coed a Gwent Uwch Coed yn ddau gantref. Yn ddiweddarach daeth y tir islaw’r coed yn hwndrwd Cil-y-coed yn sir Fynwy."),
+        ("Why is Gwent called Gwent?",
+         "The land took its name from Caerwent, the town of the Silures that the Romans called Venta Silurum. Founded in about AD 75–80, it still has Roman walls up to 17 feet high, and after the Roman age it became the church centre of St Tathan, whom all the men of Gwent honoured as the father of their land.",
+         "Pam y gelwir Gwent yn Went?",
+         "Cafodd y wlad ei henw o Gaer-went, tref y Silwriaid a alwai’r Rhufeiniaid yn Venta Silurum. Fe’i sefydlwyd tua 75–80 OC, ac mae ei muriau Rhufeinig yn sefyll hyd at 17 troedfedd o uchder o hyd; wedi’r cyfnod Rhufeinig daeth yn ganolfan eglwysig Sant Tathan, a barchai holl wŷr Gwent fel tad eu gwlad."),
+        ("What happened at Portskewett in 1065?",
+         "Earl Harold had a royal hunting lodge built at Portskewett for King Edward the Confessor. On 24 August 1065, while the builders were still at work, Caradog ap Gruffudd came down from the hills, killed the workmen and their guards and carried off the stores gathered for the king’s household. No reprisals followed.",
+         "Beth ddigwyddodd ym Mhorth Ysgewin yn 1065?",
+         "Roedd Iarll Harold wedi peri codi porthdy hela brenhinol ym Mhorth Ysgewin i’r Brenin Edward y Cyffeswr. Ar 24 Awst 1065, a’r adeiladwyr wrth eu gwaith o hyd, disgynnodd Caradog ap Gruffudd o’r bryniau, lladd y gweithwyr a’u gwarchodwyr a chario ymaith y lluniaeth a gasglwyd i deulu’r brenin. Ni ddialwyd arno."),
+        ("Who was Teyrnon?",
+         "In the First Branch of the Mabinogi, Teyrnon Twrf Liant is the lord of Gwent Is Coed, ‘the best man in the world’ in Guest’s translation. He found a baby boy at his door on May eve, raised him with his wife as Gwri Wallt Euryn, and brought him home to Pwyll and Rhiannon; there he was named Pryderi.",
+         "Pwy oedd Teyrnon?",
+         "Yng Nghainc Gyntaf y Mabinogi, Teyrnon Twrf Liant yw arglwydd Gwent Is Coed, y gŵr gorau yn y byd. Cafodd faban o fachgen wrth ei ddrws nos Calan Mai, ei fagu gyda’i wraig dan yr enw Gwri Wallt Euryn, a’i ddwyn adref at Bwyll a Rhiannon; yno cafodd yr enw Pryderi."),
+    ],
+}

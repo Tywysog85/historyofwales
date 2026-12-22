@@ -153,7 +153,7 @@ ENGLISH = [
 # English and Norse names of Welsh places, matched only as the whole word: (name, English, Welsh)
 OLDNAMES = [
  ("builth", "English form of Buallt (Buellt), ‘cow pasture’; in Welsh the town is Llanfair-ym-Muallt", "ffurf Saesneg ar Buallt (Buellt), ‘porfa gwartheg’; Llanfair-ym-Muallt yw’r dref"),
- ("brecon", "English form of Brychan, from Brycheiniog, ‘Brychan’s land’; in Welsh, Aberhonddu", "ffurf Saesneg ar Brychan, o Brycheiniog; Aberhonddu yn Gymraeg"),
+ ("brecon", "English form of Brychan, from Brycheiniog, ‘Brychan’s land’; in Welsh, Aberhonddu", "ffurf Saesneg ar Brychan, o Frycheiniog; Aberhonddu yn Gymraeg"),
  ("cardiff", "English form of Caerdydd, the fort on the Taf", "ffurf Saesneg ar Caerdydd, y gaer ar afon Taf"),
  ("swansea", "Norse, ‘Sveinn’s island’; in Welsh, Abertawe", "Llychlyneg, ‘ynys Sveinn’; Abertawe yn Gymraeg"),
  ("tenby", "English form of Dinbych, ‘little fort’", "ffurf Saesneg ar Dinbych, ‘din bach’"),
@@ -199,7 +199,7 @@ OLDNAMES = [
  ("gower", "English form of Gŵyr", "ffurf Saesneg ar Gŵyr"), ("snowdon", "English, ‘snow hill’; in Welsh, Yr Wyddfa", "Saesneg, ‘bryn yr eira’; Yr Wyddfa yn Gymraeg"),
  ("snowdonia", "English; in Welsh, Eryri", "Saesneg; Eryri yn Gymraeg"),
  ("neath", "English form of Nedd, the river", "ffurf Saesneg ar Nedd"), ("usk", "English form of Wysg, the river", "ffurf Saesneg ar Wysg"),
- ("barry", "English form of Y Barri, probably from Saint Barrwg", "ffurf Saesneg ar Y Barri, o Barrwg Sant yn ôl pob tebyg"),
+ ("barry", "English form of Y Barri, probably from Saint Barrwg", "ffurf Saesneg ar Y Barri, o Farrwg Sant yn ôl pob tebyg"),
  ("ebbw", "English form of Ebwy, the river", "ffurf Saesneg ar Ebwy"),
 ]
 

@@ -75,7 +75,7 @@ _c("f25c-map-trinio", ("Walter Map", "Gwallter Map"), "The Courtier’s Trifles,
     "went in with Trinio as guide; Brychan, told in his bath, rode a hobbled horse from Mount Cumeraic to his own country as if "
     "it were free, and his soldiers, full of courage, destroyed the raiders; mounds raised in memory of the victory remained in "
     "Map’s day.",
-    "Gwasanaethai Trinio Faglog, mab Gwestin o Wastinog, frenin Deheubarth, a ymffrostiai na allai unrhyw wlad sefyll yn erbyn ei "
+    "Gwasanaethai Trinio Faglog, mab Gwestin o Westiniog, frenin Deheubarth, a ymffrostiai na allai unrhyw wlad sefyll yn erbyn ei "
     "ysbeilwyr; atebodd Trinio na allai neb ddwyn ysbail oddi ar y Brenin Brychan ar ddiwrnod pan fo copaon y mynyddoedd yn glir "
     "a niwl ar afonydd y cwm; gwelodd Madog, ŵyr y brenin, mai arwydd o dywydd teg oedd hyn, ac aeth yr ysbeilwyr i mewn gyda "
     "Thrinio’n dywysydd; rhoed y newydd i Frychan yn ei faddon, a marchogodd geffyl llyffetheiriog o Fynydd Cumeraic i’w wlad ei "
@@ -111,7 +111,7 @@ ADD["person:walter-map"] = dict(
         "Gwyddai hefyd mor uchel y daliai’r Cymry eu dyletswydd at westai. Eglura Lloyd fod ymwelydd mewn tŷ Cymreig yn rhydd o’r tŷ a’r cwbl a oedd ynddo hyd y trydydd dydd o leiaf, ac nad oedd sarhad mwy y gellid ei gynnig iddo nag awgrymu ei fod wedi aros yn rhy hir. Mae gan Wallter stori sy’n troi ar yr union reol honno.[[cite:f25c-lloyd2-society]]",
         "Gwlad y ffin ym Mrycheiniog oedd y wlad a adwaenai Gwallter orau oll. Noda Lloyd mai yng Ngerallt ac yng Ngwallter y ceir yr hanesion cynharaf am Frychan, y brenin a roes ei enw i Frycheiniog, a bod y ddau’n arbennig o werthfawr am fod y ddau ŵr yn adnabod Brycheiniog a’i phobl.[[cite:f25c-lloyd1-brychan]] Troes Gwallter hyd yn oed enw’r Gelli, Y Gelli Gandryll, y clawdd wedi’i dorri, i’r Lladin yn ei ffordd ei hun, yn Sepes Incisa.[[cite:f25c-lloyd2-hay]]",
         "## Trinio a’r Brenin Brychan",
-        "Mae un o storïau Brycheiniog Gwallter yn dilyn stori Gwestin o Wastinog a morwyn y llyn yn Llan-gors. Aeth eu mab, Trinio Faglog, i wasanaethu brenin Deheubarth, ac wrth ei fwrdd clywodd y brenin yn ymffrostio na allai unrhyw wlad dan y nef gadw ei gwartheg rhag ei ysbeilwyr.[[cite:f25c-map-trinio]][[cite:f25c-lloyd1-brychan]]",
+        "Mae un o storïau Brycheiniog Gwallter yn dilyn stori Gwestin o Westiniog a morwyn y llyn yn Llan-gors. Aeth eu mab, Trinio Faglog, i wasanaethu brenin Deheubarth, ac wrth ei fwrdd clywodd y brenin yn ymffrostio na allai unrhyw wlad dan y nef gadw ei gwartheg rhag ei ysbeilwyr.[[cite:f25c-map-trinio]][[cite:f25c-lloyd1-brychan]]",
         "Atebodd Trinio fod ei frenin ei hun, Brychan, mor gryf yn ei wroldeb ei hun ac yn ei wŷr fel na allai neb ddwyn ysbail oddi arno ar fore pan fyddai copaon y mynyddoedd yn glir o gwmwl a niwl ar afonydd y cwm. Rhwymodd y brenin ef, ond gwelodd Madog, ŵyr y brenin, mai arwydd o dywydd teg oedd y geiriau, ac ar y diwrnod clir nesaf cychwynnodd yr ysbeilwyr, gyda Thrinio’n dywysydd iddynt.[[cite:f25c-map-trinio]]",
         "Daeth y newydd at Frychan yn ei faddon. Neidiodd ar ei draed, cymerodd ei ddillad a’i arfau, a marchogodd geffyl llyffetheiriog o Fynydd Cumeraic i’w wlad ei hun mor rhwydd â phe bai’n rhedeg yn rhydd. Pan welodd ei filwyr ef, yn llawn dewrder, rhuthrasant ar yr ysbeilwyr a’u dinistrio, a dywed Gwallter fod y twmpathau a godwyd er cof am y fuddugoliaeth i’w gweld o hyd yn ei ddydd ef.[[cite:f25c-map-trinio]] Yr un daith yw hon ag a gafodd Lloyd yn yr hen hanesion am Frychan, yn marchogaeth i gyfarfod â lluoedd Deheubarth a’r llyffethair yn hongian o droed ei geffyl.[[cite:f25c-lloyd1-brychan]]",
         "Storïau fel hyn, a glywyd ar y ffin ac a ysgrifennwyd gan glerc o’r llys brenhinol, yw’r rheswm pam y darllenir llyfr Gwallter o hyd ar gyfer hanes Cymru. Drwyddo ef cyrhaeddodd atgofion Cymry Brycheiniog a gweithredoedd Gruffudd ap Llywelyn lys Harri II, a gellir eu darllen o hyd heddiw.[[cite:g82-dwb-map]]",
@@ -572,7 +572,7 @@ ADD["place:cilmeri"] = dict(
 ADD["person:tyrnog"] = dict(
     en=[
         "## A Boyhood in Ireland",
-        "Tyrnog’s story began far from Brittany and far from Môn. The Breton Life says that he spent his early years in Ireland, as the pupil of a master it calls Caradoc, whom the authors of the Lives of the British Saints take to be his brother Carannog, and that there he soon passed all those of his own age in learning and in merit.[[cite:sp-tyrnog-tenenan]]",
+        "Tyrnog’s story began far from Brittany and far from Môn. The Breton Life says that he spent his early years in Ireland, as the pupil of a master it calls Caradoc, whom the authors of the Lives of the British Saints take to be his brother Carannog.[[cite:sp-tyrnog-tenenan]]",
         "When he sailed for Armorica, his companions were Senan, Kea, Armen and Glaumeus. The authors show that Tenenan, Tinidor and Ternoc are all one name, and that Ternoc is the Cymraeg Tyrnog.[[cite:sp-tyrnog-tenenan]]",
         "## Carannog, His Brother and Master",
         "The master who healed him in the bath is remembered all round the western sea. Carannog is honoured at Llangrannog in Ceredigion, where his cave, his seat and his lodging are still shown, at Carhampton in Somerset, at Crantock in Cornwall, at Dulane near Kells in Meath and at Carantec near Morlaix in Brittany, and everywhere his feast is kept on 16 May.[[cite:ps-carannog]]",
@@ -587,7 +587,7 @@ ADD["person:tyrnog"] = dict(
     ],
     cy=[
         "## Bachgendod yn Iwerddon",
-        "Dechreuodd hanes Tyrnog ymhell o Lydaw ac ymhell o Fôn. Dywed y Fuchedd Lydewig iddo dreulio ei flynyddoedd cynnar yn Iwerddon, yn ddisgybl i athro a eilw yn Caradoc, y mae awduron Lives of the British Saints yn ei gymryd mai ei frawd Carannog ydoedd, ac iddo yno ragori’n fuan ar bawb o’i oed mewn dysg a rhinwedd.[[cite:sp-tyrnog-tenenan]]",
+        "Dechreuodd hanes Tyrnog ymhell o Lydaw ac ymhell o Fôn. Dywed y Fuchedd Lydewig iddo dreulio ei flynyddoedd cynnar yn Iwerddon, yn ddisgybl i athro a eilw yn Caradoc, sef ei frawd Carannog ym marn awduron Lives of the British Saints.[[cite:sp-tyrnog-tenenan]]",
         "Pan hwyliodd i Armorica, ei gymdeithion oedd Senan, Ce, Armen a Glaumeus. Dengys yr awduron mai un enw yw Tenenan, Tinidor a Ternoc, ac mai Ternoc yw’r Tyrnog Cymraeg.[[cite:sp-tyrnog-tenenan]]",
         "## Carannog, ei frawd a’i athro",
         "Cofir yr athro a’i hiachaodd yn y baddon o amgylch y môr gorllewinol i gyd. Anrhydeddir Carannog yn Llangrannog yng Ngheredigion, lle y dangosir o hyd ei ogof, ei sedd a’i letty, yn Carhampton yng Ngwlad yr Haf, yn Crantock yng Nghernyw, yn Dulane ger Kells yn Meath ac yn Carantec ger Morlaix yn Llydaw, ac ym mhob man cedwir ei ŵyl ar 16 Mai.[[cite:ps-carannog]]",

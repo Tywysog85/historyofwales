@@ -1,0 +1,8 @@
+"""In Brief for the cantref of Gwynllŵg (the Cantrefi of Wales section, 22 Dec 2026), from the page's own text."""
+
+BRIEF = {
+    "place-cantref-gwynllwg.html": dict(
+        en='Gwynllŵg, in English Wentloog, was the cantref of Morgannwg between the Rhymney and the Usk, named after Gwynllyw, son of Glywys and father of St Cadog, whose church on Stow Hill is Newport Cathedral today; the Red Book of Hergest gives it five commotes, among them Edelygion. Below that church the Normans raised the new castle on the Usk from which Newport grew, while the Welsh lords of Gwynllŵg and Caerleon, from Morgan ab Owain in 1136 to Morgan ap Hywel at Machen, who died in 1248, held their land in the hills. Gwynllŵg gave Wales Ifor Hael of Bassaleg, patron of Dafydd ap Gwilym, the Morgans of Tredegar, and the Chartists’ march on Newport on 4 November 1839.',
+        cy='Gwynllŵg, Wentloog yn Saesneg, oedd cantref Morgannwg rhwng Rhymni ac Wysg, a enwyd ar ôl Gwynllyw, mab Glywys a thad Sant Cadog, y mae ei eglwys ar Allt Stow yn Eglwys Gadeiriol Casnewydd heddiw; mae Llyfr Coch Hergest yn rhoi iddo bum cwmwd, yn eu plith Edelygion. Islaw’r eglwys honno cododd y Normaniaid y castell newydd ar Wysg y tyfodd Casnewydd ohono, tra daliodd arglwyddi Cymreig Gwynllŵg a Chaerllion, o Forgan ab Owain yn 1136 hyd Forgan ap Hywel ym Machen, a fu farw yn 1248, eu tir yn y bryniau. Rhoddodd Gwynllŵg Ifor Hael o Fasaleg, noddwr Dafydd ap Gwilym, i Gymru, a Morganiaid Tredegar, a gorymdaith y Siartwyr ar Gasnewydd ar 4 Tachwedd 1839.',
+        about=dict(jobTitle=None, events=[], alternateName=None, homeLocation=None)),
+}

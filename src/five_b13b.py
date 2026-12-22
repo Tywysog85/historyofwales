@@ -1712,13 +1712,12 @@ ADD["town:town-greenfield"] = dict(
         "men of Owain Gwynedd took it and destroyed it so completely that not a trace of it is left. With it fell the "
         "English hold on the coast, and the shores of Flintshire came back to Gwynedd.[[cite:f13b-lewis-holywell]]",
         "## A Mitred Abbey",
-        "Through all these wars the monks of Basingwerk kept their house, which Ranulph, Earl of Chester, is said to have founded in 1131 for Cistercian monks. Gerald of Wales, who lodged there in 1188, "
-        "called it ‘Cellula de Basingwerk’, the little cell of Basingwerk, and it was probably the first house of the "
-        "Cistercians in Wales.[[cite:f13b-lewis-holywell]]",
+        "Through all these wars the monks of Basingwerk kept their house, which Ranulph, Earl of Chester, is said to have founded in 1131. Gerald of Wales, who lodged there in 1188, "
+        "called it ‘Cellula de Basingwerk’, the little cell of Basingwerk.[[cite:f13b-lewis-holywell]]",
         "Under Edward I the house was raised to the rank of a mitred abbey, and its abbot was summoned to five "
         "parliaments of his reign. It flourished until the Dissolution, when its revenue was reckoned at £157 15s 2d, and "
         "its revenues were granted to Henry ab Harry.[[cite:f13b-lewis-holywell]]",
-        "## Words Written at Basingwerk",
+        "## The Black Book of Basingwerk",
         "Its greatest treasure has outlived its walls. The book now called the Black Book of Basingwerk, in the National "
         "Library of Wales, holds the History of Dares, Brut y Brenhinedd, Brenhinedd y Saesson and Brut y Tywysogion, the "
         "chronicles of the Britons and of the princes, in Cymraeg.[[cite:nlw-basingwerk]]",
@@ -1727,7 +1726,7 @@ ADD["town:town-greenfield"] = dict(
         "So the house by the Greenfield shore, which Owain Gwynedd’s men fought for and the Copper King later built "
         "beside, also helped to keep the written history of Wales.[[cite:nlw-basingwerk]]",
         "## A Shore for Ships",
-        "The valley’s place by the Dee made its later trade. Coal was found in great abundance in the township of Greenfield and worked on a large scale. Vessels of two hundred tons could come within two miles of "
+        "The valley’s place by the Dee made its later trade. Vessels of two hundred tons could come within two miles of "
         "Holywell at every state of the tide, and in the collieries of the parish and of Bagillt near by men dug coal "
         "that went by sea to Ireland, the Isle of Man and Liverpool. From abbey to mill to quay, Greenfield has always "
         "faced the water.[[cite:f13b-lewis-holywell]]",
@@ -1749,11 +1748,11 @@ ADD["town:town-greenfield"] = dict(
         "Owain Gwynedd ef a’i ddinistrio mor llwyr fel nad oes olion ohono ar ôl. Gydag ef syrthiodd gafael y Saeson ar yr "
         "arfordir, a daeth glannau Sir y Fflint yn ôl i Wynedd.[[cite:f13b-lewis-holywell]]",
         "## Abaty meitrog",
-        "Drwy’r holl ryfeloedd hyn cadwodd mynachod Dinas Basing eu tŷ, a sefydlwyd, meddir, yn 1131 gan Ranulph, iarll Caer, i fynachod Sistersaidd. Galwodd Gerallt Gymro, a letyodd yno yn 1188, ef yn "
-        "‘Cellula de Basingwerk’, cell fechan Dinas Basing, a dyma dŷ cyntaf y Sistersiaid yng Nghymru yn ôl pob tebyg.[[cite:f13b-lewis-holywell]]",
+        "Drwy’r holl ryfeloedd hyn cadwodd mynachod Dinas Basing eu tŷ, a sefydlwyd, meddir, yn 1131 gan Ranulph, iarll Caer. Galwodd Gerallt Gymro, a letyodd yno yn 1188, ef yn "
+        "‘Cellula de Basingwerk’, cell fechan Dinas Basing.[[cite:f13b-lewis-holywell]]",
         "Dan Edward I codwyd y tŷ yn abaty meitrog, a gwysiwyd ei abad i bum senedd yn ei deyrnasiad. Ffynnodd hyd y "
         "Diddymiad, pan gyfrifwyd ei incwm yn £157 15s 2c, a rhoddwyd ei incwm i Henry ab Harry.[[cite:f13b-lewis-holywell]]",
-        "## Geiriau a ysgrifennwyd yn Ninas Basing",
+        "## Llyfr Du Basing",
         "Mae ei drysor mwyaf wedi goroesi ei furiau. Mae’r llyfr a elwir heddiw yn Llyfr Du Basing, yn Llyfrgell Genedlaethol "
         "Cymru, yn cynnwys Ystoria Dared, Brut y Brenhinedd, Brenhinedd y Saesson a Brut y Tywysogion, croniclau’r "
         "Brytaniaid a’r tywysogion, yn Gymraeg.[[cite:nlw-basingwerk]]",
@@ -1762,7 +1761,7 @@ ADD["town:town-greenfield"] = dict(
         "helpodd y tŷ ar lan Maes-glas, yr ymladdodd gwŷr Owain Gwynedd drosto ac yr adeiladodd Brenin y Copr wrth ei ymyl "
         "wedyn, i gadw hanes ysgrifenedig Cymru hefyd.[[cite:nlw-basingwerk]]",
         "## Glan i longau",
-        "Lle’r dyffryn ger Dyfrdwy a wnaeth ei fasnach ddiweddarach. Cafwyd glo’n helaeth iawn yn nhrefgordd Maes-glas a’i weithio ar raddfa fawr. Gallai llongau dau gan tunnell ddod o fewn dwy filltir i "
+        "Lle’r dyffryn ger Dyfrdwy a wnaeth ei fasnach ddiweddarach. Gallai llongau dau gan tunnell ddod o fewn dwy filltir i "
         "Dreffynnon ar bob llanw, ac yng nglofeydd y plwyf a Bagillt gerllaw cloddiai dynion lo a âi ar y môr i Iwerddon, "
         "Ynys Manaw a Lerpwl. O abaty i felin i gei, mae Maes-glas wedi wynebu’r dŵr erioed.[[cite:f13b-lewis-holywell]]",
     ],

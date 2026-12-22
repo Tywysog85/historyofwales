@@ -14,8 +14,8 @@ CITES["pg-capelcelyn-wiki"] = wp("Capel Celyn", "Capel_Celyn",
     "Capel Celyn, cymuned wledig i’r gogledd-orllewin o’r Bala yng nghwm Tryweryn; ystyr ‘capel’ yw capel a ‘celyn’ yw’r goeden gelyn; ffurfiodd y pentrefwyr Bwyllgor Amddiffyn Capel Celyn, a ymgyrchodd drwy’r papurau newydd, y radio a’r teledu, a gorymdeithio ddwywaith i Lerpwl yn 1956; ganed Elizabeth May Watkin Jones yng Nghapel Celyn, lle cadwai ei theulu’r swyddfa bost, ac arweiniodd y brotest ochr yn ochr â Dafydd Roberts.")
 
 GROW["celyn"] = dict(en=[
-    "## The holly chapel",
-    "Elizabeth Watkin Jones, the daughter of the village postmaster, was born at Capel Celyn in 1907 and became secretary of the Capel Celyn Defence Committee, speaking for the valley in letters, meetings and on television. On 21 November 1956 all but five members of the community marched through the streets of Liverpool carrying banners against the plan.[[cite:dwb-watkin-jones,mx-celyn-nlw2]]",
+    "## Speaking for the valley",
+    "As secretary of the Defence Committee, Elizabeth Watkin Jones spoke for the valley in letters, at meetings and on television. On 21 November 1956 all but five members of the community marched through the streets of Liverpool carrying banners against the plan.[[cite:dwb-watkin-jones,mx-celyn-nlw2]]",
     "## A lake with a Welsh name",
     "Llyn Celyn was built between 1960 and 1965 as part of the Bala Lake Scheme, to give the City of Liverpool a constant supply of water.[[cite:g17-coflein-celyn]]",
     "Some 320 hectares were drowned under 81 million cubic metres of water, taking the village of Capel Celyn and twelve farms, and nearly 70 people lost their homes.[[cite:g17-coflein-celyn,g15-dailypost-opening]]",
@@ -24,8 +24,8 @@ GROW["celyn"] = dict(en=[
     "## The water today",
     "The water let out below the dam passes through a hydroelectric plant, and the lake generates 4 megawatts of electricity. The River Tryweryn below it is used by the National White Water Centre.[[cite:g17-coflein-celyn,g17-pc-reservoirs]]",
 ], cy=[
-    "## Capel y celyn",
-    "Ganed Elizabeth Watkin Jones, merch postfeistr y pentref, yng Nghapel Celyn yn 1907, a daeth yn ysgrifennydd Pwyllgor Amddiffyn Capel Celyn, gan siarad dros y cwm mewn llythyrau, cyfarfodydd ac ar y teledu. Ar 21 Tachwedd 1956 gorymdeithiodd pawb ond pump o’r gymuned drwy strydoedd Lerpwl yn cario baneri yn erbyn y cynllun.[[cite:dwb-watkin-jones,mx-celyn-nlw2]]",
+    "## Siarad dros y cwm",
+    "Fel ysgrifennydd y Pwyllgor Amddiffyn, siaradodd Elizabeth Watkin Jones dros y cwm mewn llythyrau, cyfarfodydd ac ar y teledu. Ar 21 Tachwedd 1956 gorymdeithiodd pawb ond pump o’r gymuned drwy strydoedd Lerpwl yn cario baneri yn erbyn y cynllun.[[cite:dwb-watkin-jones,mx-celyn-nlw2]]",
     "## Llyn ag enw Cymraeg",
     "Codwyd Llyn Celyn rhwng 1960 a 1965 yn rhan o Gynllun Llyn Tegid, i roi cyflenwad cyson o ddŵr i Ddinas Lerpwl.[[cite:g17-coflein-celyn]]",
     "Boddwyd tua 320 hectar dan 81 miliwn metr ciwbig o ddŵr, gan gymryd pentref Capel Celyn a deuddeg fferm, a chollodd bron i 70 o bobl eu cartrefi.[[cite:g17-coflein-celyn,g15-dailypost-opening]]",
@@ -92,24 +92,22 @@ CITES["pg-heddwynfilm-wiki"] = wp("Hedd Wyn (film)", "Hedd_Wyn_(film)",
 
 GROW["yrysgwrn"] = dict(en=[
     "## Trawsfynydd",
-    "Yr Ysgwrn lies outside Trawsfynydd, where Hedd Wyn was born on 13 January 1887. The village stands on a rise in a large and mountainous parish, on the road from Dolgellau to Tan-y-bwlch.[[cite:g14-conv-heddwyn,g52-visitwales-heddwyn,g23-lewis-trawsfynydd]]",
+    "Yr Ysgwrn lies outside Trawsfynydd, where Hedd Wyn was born. The village stands on a rise in a large and mountainous parish, on the road from Dolgellau to Tan-y-bwlch.[[cite:g14-conv-heddwyn,g52-visitwales-heddwyn,g23-lewis-trawsfynydd]]",
     "## Romans and saints",
     "Near the village stands Tomen y Mur, a Roman fort where four Roman roads meet, probably built in AD 77 or 78 and abandoned by about the middle of the second century. The parish church is dedicated to St Madryn.[[cite:g01-heneb-tomen,g23-lewis-trawsfynydd]]",
     "## The lake",
-    "Below the hills lies Llyn Trawsfynydd, made in the 1920s for the Maentwrog hydro-electric scheme by four dams. The main dam, across the Prysor at the northern end of the lake, was in its day the largest arch dam built in Britain, and the new dam that replaced it bears the name of Nuclear Electric. On the shore stands Trawsfynydd nuclear power station, begun in 1959 and opened in 1965, the first inland power station built in the UK; at its peak it employed some 600 people, and its reactors stopped generating electricity in 1991.[[cite:g73-coflein-maentwrogdam,g73-wo-trawsnuclear]]",
+    "Below the hills lies Llyn Trawsfynydd, made in the 1920s for the Maentwrog hydro-electric scheme by four dams. The main dam, across the Prysor at the northern end of the lake, was in its day the largest arch dam built in Britain, and the new dam that replaced it bears the name of Nuclear Electric. On the shore stands Trawsfynydd nuclear power station, begun in 1959 and opened in 1965, the first inland nuclear power station built in the UK; at its peak it employed some 600 people, and its reactors stopped generating electricity in 1991.[[cite:g73-coflein-maentwrogdam,g73-wo-trawsnuclear]]",
     "## Hedd Wyn on the screen",
     "The shepherd poet’s story came to the screen in the film Hedd Wyn, which in 1994 became the first Welsh film nominated for the Academy Award for Foreign Language Film. Directed by Paul Turner and written by Alan Llwyd, it won the Royal Television Society’s prize for the best TV drama and a clutch of BAFTA Cymru awards.[[cite:g14-conv-heddwyn,g73-bbc-welshfilm90s]]",
-    "In 1923 his mother unveiled L. S. Merrifield’s statue of Hedd Wyn as a shepherd in Trawsfynydd. In 2012 Yr Ysgwrn was bought for the nation, and the Eryri National Park restored the house and the Black Chair, work that won a European Heritage Award in 2019.[[cite:g14-conv-heddwyn,lp-yrysgwrn-europa]]",
 ], cy=[
     "## Trawsfynydd",
-    "Saif yr Ysgwrn y tu allan i Drawsfynydd, lle ganed Hedd Wyn ar 13 Ionawr 1887. Saif y pentref ar godiad tir mewn plwyf mawr a mynyddig, ar y ffordd o Ddolgellau i Dan-y-bwlch.[[cite:g14-conv-heddwyn,g52-visitwales-heddwyn,g23-lewis-trawsfynydd]]",
+    "Saif yr Ysgwrn y tu allan i Drawsfynydd, lle ganed Hedd Wyn. Saif y pentref ar godiad tir mewn plwyf mawr a mynyddig, ar y ffordd o Ddolgellau i Dan-y-bwlch.[[cite:g14-conv-heddwyn,g52-visitwales-heddwyn,g23-lewis-trawsfynydd]]",
     "## Rhufeiniaid a seintiau",
     "Ger y pentref saif Tomen y Mur, caer Rufeinig lle cyfarfydd pedair ffordd Rufeinig, a godwyd yn OC 77 neu 78 mae’n debyg ac a adawyd erbyn tua chanol yr ail ganrif. Cysegrwyd eglwys y plwyf i Fadryn.[[cite:g01-heneb-tomen,g23-lewis-trawsfynydd]]",
     "## Y llyn",
-    "Islaw’r bryniau mae Llyn Trawsfynydd, a wnaed yn y 1920au ar gyfer cynllun trydan dŵr Maentwrog gan bedwar argae. Y prif argae, ar draws afon Prysor ym mhen gogleddol y llyn, oedd yr argae bwa mwyaf a godwyd ym Mhrydain yn ei ddydd, ac mae’r argae newydd a ddaeth yn ei le’n dwyn enw Trydan Niwclear. Ar y lan saif atomfa Trawsfynydd, a ddechreuwyd yn 1959 ac a agorodd yn 1965, yr orsaf bŵer fewndirol gyntaf a godwyd yn y DU; ar ei hanterth cyflogai tua 600 o bobl, a pheidiodd ei hadweithyddion â chynhyrchu trydan yn 1991.[[cite:g73-coflein-maentwrogdam,g73-wo-trawsnuclear]]",
+    "Islaw’r bryniau mae Llyn Trawsfynydd, a wnaed yn y 1920au ar gyfer cynllun trydan dŵr Maentwrog gan bedwar argae. Y prif argae, ar draws afon Prysor ym mhen gogleddol y llyn, oedd yr argae bwa mwyaf a godwyd ym Mhrydain yn ei ddydd, ac mae’r argae newydd a ddaeth yn ei le’n dwyn enw Trydan Niwclear. Ar y lan saif atomfa Trawsfynydd, a ddechreuwyd yn 1959 ac a agorodd yn 1965, yr atomfa fewndirol gyntaf a godwyd yn y DU; ar ei hanterth cyflogai tua 600 o bobl, a pheidiodd ei hadweithyddion â chynhyrchu trydan yn 1991.[[cite:g73-coflein-maentwrogdam,g73-wo-trawsnuclear]]",
     "## Hedd Wyn ar y sgrin",
     "Daeth hanes y bardd bugail i’r sgrin yn y ffilm Hedd Wyn, a ddaeth yn 1994 y ffilm Gymraeg gyntaf i’w henwebu am Wobr yr Academi am y Ffilm Iaith Dramor. Paul Turner a’i cyfarwyddodd ac Alan Llwyd a’i hysgrifennodd, ac enillodd wobr y Gymdeithas Deledu Frenhinol am y ddrama deledu orau a llond llaw o wobrau BAFTA Cymru.[[cite:g14-conv-heddwyn,g73-bbc-welshfilm90s]]",
-    "Yn 1923 dadorchuddiodd ei fam gerflun L. S. Merrifield o Hedd Wyn yn fugail yn Nhrawsfynydd. Yn 2012 prynwyd yr Ysgwrn i’r genedl, ac adferodd Parc Cenedlaethol Eryri’r tŷ a’r Gadair Ddu, gwaith a enillodd Wobr Treftadaeth Ewropeaidd yn 2019.[[cite:g14-conv-heddwyn,lp-yrysgwrn-europa]]",
 ])
 
 CITES["pg-penyberth2-wiki"] = wp("Penyberth", "Penyberth",
@@ -156,9 +154,7 @@ GROW["talacharn"] = dict(en=[
     "From 1949 until his death in 1953 Dylan Thomas lived at the Boat House, his ‘sea-shaken house on a breakneck of rocks’, and wrote in the shed on the cliff above the Taf estuary, where he worked on Under Milk Wood and Poem on His Birthday. Laugharne is said to have inspired the play, though others give the honour to New Quay.[[cite:g03-cadw-boathouse,g03-bbc-dylan-shed,g02-bbc-dylan-cy]]",
     "## Long before Dylan",
     "Neanderthals left handaxes in Coygan Cave nearby between 60,000 and 35,000 years ago. Brut y Tywysogion tells how Henry II, on his way home from Ireland in 1172, met the Lord Rhys on the road at Talacharn, and how in 1215 the Welsh princes with Llywelyn ab Iorwerth pulled down the castle.[[cite:pont-heneb,g03-brut-laugharne]]",
-    "The Elizabethan courtier Sir John Perrot turned the ruined thirteenth-century castle into a mansion, and Dylan Thomas wrote Portrait of the Artist as a Young Dog in its summerhouse. He lies in the churchyard of St Martin’s under a simple wooden cross.[[cite:g03-cadw-laugharne-castle,g55-cadw-laugharne]]",
-    "## The Corporation",
-    "Laugharne is generally held to have had its charter in 1290 from Sir Guy de Bryan. Under it the men of the town were free men who elected their own leader, the Portreeve, chose a committee called the jury, and as burgesses shared in the Corporation’s lands, and the Corporation has carried on without a break to the present day.[[cite:g03-laugharne-corp]]",
+    "The Elizabethan courtier Sir John Perrot turned the ruined thirteenth-century castle into a mansion, and Dylan Thomas wrote Portrait of the Artist as a Young Dog in its summerhouse.[[cite:g03-cadw-laugharne-castle,g55-cadw-laugharne]]",
     "## Preachers and writers",
     "Griffith Jones was curate of Laugharne from 1709, and thousands came from all over south Wales to hear him preach; he died in 1761 at Madam Bevan’s home in the town. The economist Josiah Tucker, dean of Gloucester, was born here in 1712.[[cite:pv-gjones-dwb,g36-dwb-gjones,g73-dwb-tucker]]",
 ], cy=[
@@ -166,9 +162,7 @@ GROW["talacharn"] = dict(en=[
     "O 1949 hyd ei farw yn 1953 bu Dylan Thomas yn byw yn y Boat House, ei ‘sea-shaken house on a breakneck of rocks’, ac ysgrifennai yn y sied ar y clogwyn uwchben aber Taf, lle bu’n gweithio ar Under Milk Wood a Poem on His Birthday. Dywedir mai Talacharn a ysbrydolodd y ddrama, er bod eraill yn rhoi’r clod i Gei Newydd.[[cite:g03-cadw-boathouse,g03-bbc-dylan-shed,g02-bbc-dylan-cy]]",
     "## Ymhell cyn Dylan",
     "Gadawodd Neanderthaliaid fwyeill llaw yn Ogof Coygan gerllaw rhwng 60,000 a 35,000 o flynyddoedd yn ôl. Mae Brut y Tywysogion yn adrodd sut y cyfarfu Harri II, ar ei ffordd adref o Iwerddon yn 1172, â’r Arglwydd Rhys ar y ffordd yn Nhalacharn, a sut y tynnodd tywysogion Cymru gyda Llywelyn ab Iorwerth y castell i lawr yn 1215.[[cite:pont-heneb,g03-brut-laugharne]]",
-    "Trodd y llyswr Elisabethaidd Syr John Perrot y castell adfeiliedig o’r drydedd ganrif ar ddeg yn blasty, ac ysgrifennodd Dylan Thomas Portrait of the Artist as a Young Dog yn ei dŷ haf. Gorwedd ym mynwent Sant Martin dan groes bren syml.[[cite:g03-cadw-laugharne-castle,g55-cadw-laugharne]]",
-    "## Y Gorfforaeth",
-    "Credir yn gyffredinol i Dalacharn gael ei siarter yn 1290 gan Syr Guy de Bryan. Oddi tani roedd dynion y dref yn ddynion rhydd a etholai eu harweinydd eu hunain, y Porthfaer, a ddewisai bwyllgor a elwid y rheithgor, ac a rannai fel bwrdeisiaid yn nhiroedd y Gorfforaeth, ac mae’r Gorfforaeth wedi parhau’n ddi-dor hyd heddiw.[[cite:g03-laugharne-corp]]",
+    "Trodd y llyswr Elisabethaidd Syr John Perrot y castell adfeiliedig o’r drydedd ganrif ar ddeg yn blasty, ac ysgrifennodd Dylan Thomas Portrait of the Artist as a Young Dog yn ei dŷ haf.[[cite:g03-cadw-laugharne-castle,g55-cadw-laugharne]]",
     "## Pregethwyr ac awduron",
     "Roedd Griffith Jones yn gurad Talacharn o 1709, a deuai miloedd o bob rhan o’r De i’w glywed yn pregethu; bu farw yn 1761 yng nghartref Madam Bevan yn y dref. Ganed yr economegydd Josiah Tucker, deon Caerloyw, yma yn 1712.[[cite:pv-gjones-dwb,g36-dwb-gjones,g73-dwb-tucker]]",
 ])

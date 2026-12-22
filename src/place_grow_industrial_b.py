@@ -93,7 +93,7 @@ GROW["bigpit"] = dict(en=[
     "Today it is Big Pit National Coal Museum, one of the seven national museums of Amgueddfa Cymru and one of Britain’s leading mining museums.[[cite:g33-mw-museums,g72-mw-bigpitabout]]",
     "In 2000 the landscape around it was made a World Heritage Site, with Big Pit and the ironworks as its two key sites, and the museum is an anchor point on the European Route of Industrial Heritage, which links 850 sites in 32 countries.[[cite:g09-cadw-blaenavon-whs,g72-mw-bigpitabout]]",
     "## The headgear",
-    "Its steel headgear, put up in 1921 in place of a wooden one, still stands over the shaft with its tram circuit, a rare survival that Cadw lists at Grade II*. Big Pit is the most complete of the old pits of south Wales, and it reopened as a museum in 1983.[[cite:g76-cadw-bigpit]]",
+    "Its steel headgear, put up in 1921 in place of a wooden one, still stands over the shaft with its tram circuit, a rare survival that Cadw lists at Grade II*.[[cite:g76-cadw-bigpit]]",
 ], cy=[
     "## Wedi’u gwisgo fel glowyr",
     "Mae’r daith danddaearol yn para tua awr ac yn mynd 90 metr, tua 300 troedfedd, dan ddaear. Mae pob ymwelydd yn gwisgo helmed a gwregys yn cario lamp 5 cilogram, ac yn cerdded tua 700 metr drwy’r hen weithfeydd.[[cite:g72-mw-bigpittour]]",
@@ -104,7 +104,7 @@ GROW["bigpit"] = dict(en=[
     "Heddiw mae’n Amgueddfa Lofaol Genedlaethol y Pwll Mawr, un o saith amgueddfa genedlaethol Amgueddfa Cymru ac un o brif amgueddfeydd glofaol Prydain.[[cite:g33-mw-museums,g72-mw-bigpitabout]]",
     "Yn 2000 gwnaed y dirwedd o’i amgylch yn Safle Treftadaeth y Byd, â’r Pwll Mawr a’r gwaith haearn yn ddau brif safle, ac mae’r amgueddfa’n un o bwyntiau angor Llwybr Treftadaeth Ddiwydiannol Ewrop, sy’n cysylltu 850 o safleoedd mewn 32 o wledydd.[[cite:g09-cadw-blaenavon-whs,g72-mw-bigpitabout]]",
     "## Y pen pwll",
-    "Mae ei ffrâm weindio ddur, a godwyd yn 1921 yn lle un bren, yn dal i sefyll uwchben y siafft gyda’i chylch tramiau, goroesiad prin y mae Cadw yn ei restru’n Radd II*. Y Pwll Mawr yw’r mwyaf cyflawn o hen byllau de Cymru, ac fe’i hailagorwyd yn amgueddfa yn 1983.[[cite:g76-cadw-bigpit]]",
+    "Mae ei ffrâm weindio ddur, a godwyd yn 1921 yn lle un bren, yn dal i sefyll uwchben y siafft gyda’i chylch tramiau, goroesiad prin y mae Cadw yn ei restru’n Radd II*.[[cite:g76-cadw-bigpit]]",
 ])
 
 CITES["pg-llanfairvillage-wiki"] = wp("Llanfairpwllgwyngyll", "Llanfairpwllgwyngyll",
