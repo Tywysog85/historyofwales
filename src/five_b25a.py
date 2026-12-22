@@ -425,7 +425,7 @@ ADD["person:maelgwn-ap-rhys"] = dict(
         "Maelgwn kept faith with Llywelyn through the years of struggle that followed. When the Earl Marshal won Cardigan and Carmarthen in 1223, Llywelyn made peace with the king at Montgomery, with his allies Rhys Gryg and Maelgwn beside him. Under the terms, the princes of the south who had stood with him were to have back the lands the Earl Marshal had taken from them. It was, Lloyd wrote, the only serious check Llywelyn suffered in the whole reign of Henry III, and Maelgwn stood with him through it.[[cite:f25a-lloyd2-maelgwn]]",
         "A document of the time shows how much Maelgwn still held in 1222: Llandovery, Emlyn, Cemais, Ystlwyf, Gwinionydd and Mabwnion, the lands given to him at Aberdyfi in 1216.[[cite:f25a-lloyd2-maelgwn]]",
         "## Last Years",
-        "Maelgwn appears in the records for the last time on 20 November 1230. He died at Llannerch Aeron, and he was laid in the chapter house of Strata Florida, among his kin. His lands lay chiefly in Ceredigion below the Aeron.[[cite:f25a-lloyd2-maelgwn]] Through more than thirty years of war he had held to the country of his father, and his son Maelgwn Fychan held his lands after him.",
+        "Maelgwn appears in the records for the last time on 20 November 1230. He died at Llannerch Aeron, and he was laid in the chapter house of Strata Florida, among his kin. His lands lay chiefly in Ceredigion below the Aeron.[[cite:f25a-lloyd2-maelgwn]] Through more than thirty years of war he had held to the country of his father.",
     ],
     cy=[
         "## Llosgi Aberystwyth",
@@ -438,7 +438,7 @@ ADD["person:maelgwn-ap-rhys"] = dict(
         "Cadwodd Maelgwn ffydd â Llywelyn drwy flynyddoedd yr ymdrech a ddilynodd. Pan gipiodd yr Iarll Marsial Aberteifi a Chaerfyrddin yn 1223, gwnaeth Llywelyn heddwch â’r brenin yn Nhrefaldwyn, a’i gynghreiriaid Rhys Gryg a Maelgwn wrth ei ochr. Dan y telerau, roedd tywysogion y De a safasai gydag ef i gael yn ôl y tiroedd a gymerasai’r Iarll Marsial oddi arnynt. Hon, meddai Lloyd, oedd yr unig rwystr difrifol a gafodd Llywelyn yn holl deyrnasiad Harri III, a safodd Maelgwn gydag ef drwyddi.[[cite:f25a-lloyd2-maelgwn]]",
         "Dengys dogfen o’r cyfnod faint a ddaliai Maelgwn o hyd yn 1222: Llanymddyfri, Emlyn, Cemais, Ystlwyf, Gwynionydd a Mabwnion, y tiroedd a roddwyd iddo yn Aberdyfi yn 1216.[[cite:f25a-lloyd2-maelgwn]]",
         "## Y blynyddoedd olaf",
-        "Ymddengys Maelgwn yn y cofnodion am y tro olaf ar 20 Tachwedd 1230. Bu farw yn Llannerch Aeron, a’i osod yng nghabidyldy Ystrad Fflur, ymhlith ei geraint. Yng Ngheredigion islaw Aeron yr oedd ei diroedd gan mwyaf.[[cite:f25a-lloyd2-maelgwn]] Drwy fwy na deng mlynedd ar hugain o ryfel daliasai at wlad ei dad, a daliodd ei fab Maelgwn Fychan ei diroedd ar ei ôl.",
+        "Ymddengys Maelgwn yn y cofnodion am y tro olaf ar 20 Tachwedd 1230. Bu farw yn Llannerch Aeron, a’i osod yng nghabidyldy Ystrad Fflur, ymhlith ei geraint. Yng Ngheredigion islaw Aeron yr oedd ei diroedd gan mwyaf.[[cite:f25a-lloyd2-maelgwn]] Drwy fwy na deng mlynedd ar hugain o ryfel daliasai at wlad ei dad.",
     ],
 )
 

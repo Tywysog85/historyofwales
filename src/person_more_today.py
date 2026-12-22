@@ -576,16 +576,12 @@ ADD["luke-evans"] = dict(en=[
     "The colliery closed on 4 June 1977. Its site has been cleared and landscaped, and the great tip has been turned into a nature park.[[cite:g09-coflein-bargoed]]",
     "## Pontypool",
     "Pontypool has been a place of iron mining since Roman times. Richard Hanbury acquired a small ironworks there in 1578, the world’s first water-powered rolling mill was built in 1700, and by the middle of the eighteenth century, with tinplating, the works was one of the most important in Europe. Major John Hanbury is commonly known as the father of the British tinplate industry, and the Allgood family brought in japanning, so that Pontypool japan ware was made from 1730 to 1820.[[cite:g09-coflein-pontypool,g09-mw-hanbury]]",
-    "## The Donmar",
-    "His acting career was made at the Donmar Warehouse, the small theatre in London’s Covent Garden. After the original West End cast of Taboo and years in shows such as Rent and Miss Saigon, he played in Small Change and Piaf at the Donmar, where casting directors spotted him, and the offer of Clash of the Titans followed.[[cite:g67-wo-levn-2010,g67-bbcw-levn,g67-guardian-levn]]",
 ], cy=[
     "## Aberbargoed",
     "Glo yw stori Aberbargod. Dechreuodd y Powell Duffryn Steam Coal Company suddo Glofa Bargod yn 1897, cafodd y wythïen naw troedfedd ar 625 llath yn 1901, a gorffen ei siafftiau ym mis Tachwedd 1903. Erbyn 1910 roedd y pwll yn cyflogi 1,943 o lowyr a hi oedd glofa fwyaf Cwm Rhymni.[[cite:g09-coflein-bargoed]]",
     "Caeodd y lofa ar 4 Mehefin 1977. Mae ei safle wedi’i glirio a’i dirlunio, a’r domen fawr wedi’i throi’n barc natur.[[cite:g09-coflein-bargoed]]",
     "## Pont-y-pŵl",
     "Bu Pont-y-pŵl yn fan cloddio haearn ers cyfnod y Rhufeiniaid. Cafodd Richard Hanbury waith haearn bach yno yn 1578, codwyd melin rolio gyntaf y byd a weithid gan ddŵr yn 1700, ac erbyn canol y ddeunawfed ganrif, gyda thunplatio, roedd y gwaith yn un o’r pwysicaf yn Ewrop. Adwaenir yr Uwchgapten John Hanbury yn gyffredin fel tad diwydiant tunplat Prydain, a daeth teulu Allgood â’r grefft o japanio, fel y gwnaed nwyddau japan Pont-y-pŵl o 1730 hyd 1820.[[cite:g09-coflein-pontypool,g09-mw-hanbury]]",
-    "## Y Donmar",
-    "Yn y Donmar Warehouse, y theatr fach yn Covent Garden, Llundain, y gwnaed ei yrfa fel actor. Ar ôl cast gwreiddiol Taboo yn y West End a blynyddoedd mewn sioeau fel Rent a Miss Saigon, chwaraeodd yn Small Change a Piaf yn y Donmar, lle sylwodd cyfarwyddwyr castio arno, a daeth cynnig Clash of the Titans wedyn.[[cite:g67-wo-levn-2010,g67-bbcw-levn,g67-guardian-levn]]",
 ])
 
 # ---- Katherine Jenkins
@@ -675,12 +671,12 @@ CITES["pxd-gth-bf"] = wp("Bancyfelin", "Bancyfelin",
     "Pentref o tua 300 o bobl tua 5 milltir i’r gorllewin o Gaerfyrddin yw Bancyfelin; ystyr yr enw yw llethr y felin; hyd nes i ffordd osgoi’r A40 agor yn y 1980au, âi traffig yr haf am arfordir gorllewin Cymru drwyddo; mae Popty’r Hafod wedi pobi bara yno ers 60 mlynedd; daw tri Llew Prydain ac Iwerddon o Bancyfelin, Delme Thomas, Mike Phillips a Jonathan Davies, ac ar daith y Llewod yn 2013 roedd mwy o chwaraewyr o Bancyfelin nag o’r Alban ym mhob carfan Brawf.")
 ADD["geraint-thomas"] = dict(en=[
     "## The Maindy track",
-    "Geraint began cycling at the age of ten with the Maindy Flyers, the youth club that rides the open-air track at Maindy Stadium in Cardiff, and there he first met his future teammate Luke Rowe. The track had carried the cycling of the Empire and Commonwealth Games when they came to Cardiff in 1958, and in September 2025 his last race as a professional brought him back to where it all began, at the Maindy velodrome.[[cite:g18-cw-gt21,g35-mw-games58,g67-velo-gtho]]",
+    "The Maindy Flyers, the youth club where Geraint began, ride the open-air track at Maindy Stadium in Cardiff. That track had carried the cycling of the Empire and Commonwealth Games when they came to Cardiff in 1958.[[cite:g18-cw-gt21,g35-mw-games58,g67-velo-gtho]]",
     "## Bancyfelin",
     "Bancyfelin, between Carmarthen and St Clears, has fewer than three hundred people, with a chapel, a pub, a post office and a primary school, yet it counts Geraint among its famous sons. Small as it is, it has given Wales five rugby internationals, among them Delme Thomas, Mike Phillips and Jonathan Davies, who grew up in the Fox and Hounds that his parents kept and so was nicknamed Jonny Fox.[[cite:fin1-wo-bancyfelin]]",
 ], cy=[
     "## Trac Maindy",
-    "Dechreuodd Geraint seiclo yn ddeg oed gyda’r Maindy Flyers, y clwb ieuenctid sy’n reidio’r trac awyr agored yn Stadiwm Maindy yng Nghaerdydd, ac yno y cyfarfu gyntaf â’i gyd-aelod tîm Luke Rowe yn y dyfodol. Roedd y trac wedi cynnal seiclo Gemau’r Ymerodraeth a’r Gymanwlad pan ddaethant i Gaerdydd yn 1958, ac ym mis Medi 2025 daeth ei ras olaf fel seiclwr proffesiynol ag ef yn ôl i’r man lle dechreuodd y cyfan, yn felodrom Maindy.[[cite:g18-cw-gt21,g35-mw-games58,g67-velo-gtho]]",
+    "Mae’r Maindy Flyers, y clwb ieuenctid lle dechreuodd Geraint, yn reidio’r trac awyr agored yn Stadiwm Maindy yng Nghaerdydd. Roedd y trac hwnnw wedi cynnal seiclo Gemau’r Ymerodraeth a’r Gymanwlad pan ddaethant i Gaerdydd yn 1958.[[cite:g18-cw-gt21,g35-mw-games58,g67-velo-gtho]]",
     "## Bancyfelin",
     "Mae gan Fancyfelin, rhwng Caerfyrddin a Sanclêr, lai na thri chant o bobl, gyda chapel, tafarn, swyddfa bost ac ysgol gynradd, ac eto mae’n cyfrif Geraint ymhlith ei meibion enwog. Er mor fach yw, mae wedi rhoi pump o chwaraewyr rygbi rhyngwladol i Gymru, yn eu plith Delme Thomas, Mike Phillips a Jonathan Davies, a fagwyd yn y Fox and Hounds a gadwai ei rieni, ac felly a gafodd y llysenw Jonny Fox.[[cite:fin1-wo-bancyfelin]]",
 ])

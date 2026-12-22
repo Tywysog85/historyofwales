@@ -92,7 +92,7 @@ FAQ = {
     ],
     'person-gwenllian-ferch-llywelyn.html': [
         ('Who was Gwenllian ferch Llywelyn?',
-         'She was the only child of Llywelyn ap Gruffudd, the last native Prince of Wales, and of Eleanor de Montfort, Princess of Wales and Lady of Yr Wyddfa. Born a princess of Wales in June 1282, she was carried out of Wales as a baby, and Wales remembers her as its lost princess.',
+         'She was the only child of Llywelyn ap Gruffudd, the last native Prince of Wales, and of Eleanor de Montfort, Princess of Wales and Lady of Snowdon. Born a princess of Wales in June 1282, she was carried out of Wales as a baby, and Wales remembers her as its lost princess.',
          'Pwy oedd Gwenllian ferch Llywelyn?',
          'Unig blentyn Llywelyn ap Gruffudd, Tywysog brodorol olaf Cymru, ac Elinor de Montfort, Tywysoges Cymru ac Arglwyddes Eryri, oedd hi. Fe’i ganed yn dywysoges Cymru ym Mehefin 1282, fe’i cludwyd o Gymru yn faban, ac mae Cymru’n ei chofio fel ei thywysoges goll.'),
         ('Where was Gwenllian ferch Llywelyn born?',

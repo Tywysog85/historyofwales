@@ -288,12 +288,12 @@ ADD["person:elihu-yale"] = dict(
         "as the family’s home, as it remained until 1721.[[cite:lka-dwb-yale]] So the Yales came down from the hills of Iâl "
         "to the edge of Wrexham, and it was to Plas Grono that Elihu would one day come home.",
         "## A Grandmother Who Crossed the Sea",
-        "The road from Wales to New Haven ran through one remarkable woman. Anne Yale, widow of a David Yale of the old "
+        "The road from Wales to New Haven ran through one remarkable woman. Anne Yale, widow of Thomas Yale of the old "
         "Denbighshire family, was a daughter of George Lloyd, Bishop of Chester, whom the historian Franklin Dexter called "
         "‘a Welshman’. As her second husband she married the London merchant Theophilus Eaton, who led a company of settlers "
         "across the Atlantic and became governor of New Haven. Her Yale sons went with them, and the name of the "
         "young David Yale stands near the top of the first list of New Haven landholders in 1640. That David later moved to "
-        "Boston as a merchant, and it was there that his son Elihu was born.[[cite:lka-dexter]]",
+        "Boston as a merchant, and it was there that his son Elihu was born.[[cite:lka-dexter,lka-dwb-yale]]",
         "When the old man in London sent his gift to New Haven, then, he was giving to the very town his grandmother and her "
         "husband had helped to found.",
         "## The Ship to Boston",
@@ -357,12 +357,12 @@ ADD["person:elihu-yale"] = dict(
         "fel y bu hyd 1721.[[cite:lka-dwb-yale]] Felly daeth teulu Iâl i lawr o fryniau Iâl i gyrion Wrecsam, ac i Blas Grono "
         "y byddai Elihu yn dod adref ryw ddydd.",
         "## Nain a Groesodd y Môr",
-        "Rhedai’r ffordd o Gymru i New Haven trwy un wraig ryfeddol. Roedd Anne Yale, gweddw David Yale o’r hen deulu o sir "
+        "Rhedai’r ffordd o Gymru i New Haven trwy un wraig ryfeddol. Roedd Anne Yale, gweddw Thomas Yale o’r hen deulu o sir "
         "Ddinbych, yn ferch i George Lloyd, Esgob Caer, a alwyd yn Gymro gan yr hanesydd Franklin Dexter. Yn ail ŵr priododd y "
         "masnachwr o Lundain Theophilus Eaton, a arweiniodd gwmni o wladfawyr dros yr Iwerydd ac a ddaeth yn llywodraethwr "
         "New Haven. Aeth ei meibion o deulu Iâl gyda hwy, ac mae enw’r David Yale ifanc yn agos at frig y rhestr gyntaf "
         "o dirfeddianwyr New Haven yn 1640. Symudodd y David hwnnw wedyn i Boston yn fasnachwr, ac yno y ganed ei fab "
-        "Elihu.[[cite:lka-dexter]]",
+        "Elihu.[[cite:lka-dexter,lka-dwb-yale]]",
         "Pan anfonodd yr hen ŵr yn Llundain ei rodd i New Haven, felly, roedd yn rhoi i’r union dref y bu ei nain a’i gŵr yn "
         "helpu i’w sefydlu.",
         "## Y Llong i Boston",

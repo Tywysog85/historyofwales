@@ -165,7 +165,7 @@ LONG["lludd"] = dict(
         "|| Brothers | Caswallon, Nynnio and Llefelys",
         "|| His city | Caer Ludd, London, and the gate still called Ludgate",
         "## The king who rebuilt London",
-        "The text says Lludd ‘rebuilt the walls of London, and encompassed it about with numberless towers’, and that he loved it more than any other city. It was called Caer Ludd after him, and later Caer London.[[cite:g01-guest-lludd]] Geoffrey of Monmouth says he was buried beside the gate still called Porthlud in Welsh and Ludgate in English.[[cite:geoffrey-evans]]",
+        "The story of Lludd and Llefelys says that Lludd ‘rebuilt the walls of London, and encompassed it about with numberless towers’, and that he loved it more than any other city. It was called Caer Ludd after him, and later Caer London.[[cite:g01-guest-lludd]]",
         "## The three plagues",
         "Three plagues fell on his kingdom. The first was the Coraniaid, a people who heard every word the wind touched, so that nobody could plan against them. The second was a scream heard every May Eve over every hearth in Britain, which drained the colour and strength from men, took their unborn children from women, and left the land and its waters barren. The third was a giant who carried off every scrap of food from the king’s court each night.[[cite:g01-guest-lludd]]",
         "## Counsel from France",
@@ -173,7 +173,7 @@ LONG["lludd"] = dict(
         "## The dragons of Dinas Emrys",
         "Lludd crushed the insects Llefelys gave him into water and sprinkled it over his people and the Coraniaid alike: it killed the strangers and harmed none of the Britons. He measured the island, found its centre at Oxford, and dug a pit with a vat of mead under a silk cloth. There the two dragons whose fighting made the scream fell into the vat, drank, and slept. Lludd wrapped them in the cloth and buried them in a stone chest at Dinas Emrys in Eryri. Then he kept watch through the night, plunging his head into cold water whenever sleep came, and fought the giant until fire flew from their weapons. Lludd overcame him, spared him, and made him his loyal man.[[cite:g01-guest-lludd]]",
         "## The red dragon",
-        "Lludd’s story is the first part of the story of the red dragon. In the History of the Britons, the boy Emrys showed King Gwrtheyrn the two dragons fighting under Dinas Emrys, and the red dragon drove out the white: the same dragons that Lludd had buried there.[[cite:hb-giles,g01-guest-lludd]] Patrick K. Ford compared Lludd’s story with the Irish tale of Nuada, whose name is the Irish form of Lludd or Nudd, and whose kingdom was plagued until Lugh came from over the sea to save it.[[cite:g01-guest-lludd]]",
+        "Lludd’s story is the first part of the story of the red dragon. In the History of the Britons, the boy Emrys showed King Gwrtheyrn the two dragons fighting under Dinas Emrys, and the red dragon drove out the white: the same dragons that Lludd had buried there.[[cite:hb-giles,g01-guest-lludd]] Patrick K. Ford compared Lludd’s story with the Irish story of Nuada, whose name is the Irish form of Lludd or Nudd, and whose kingdom was plagued until Lugh came from over the sea to save it.[[cite:g01-guest-lludd]]",
     ],
     cy=[
         "Daeth Lludd fab Beli Mawr yn frenin Ynys Prydain pan fu farw ei dad. Mae traddodiad Cymru’n ei gofio fel adeiladwr a lletywr hael, y brenin a ailadeiladodd Lundain ac a achubodd ei bobl rhag tair gormes gyda chymorth ei frawd doeth Llefelys.[[cite:g01-guest-lludd]]",
@@ -182,7 +182,7 @@ LONG["lludd"] = dict(
         "|| Brodyr | Caswallon, Nynnio a Llefelys",
         "|| Ei ddinas | Caer Ludd, Llundain, a’r porth a elwir Ludgate o hyd",
         "## Y brenin a ailadeiladodd Lundain",
-        "Dywed y chwedl i Ludd adnewyddu muriau Llundain a’i hamgylchynu â thyrau dirifedi, a’i fod yn ei charu’n fwy nag unrhyw ddinas arall. Fe’i galwyd yn Gaer Ludd ar ei ôl, ac wedyn yn Gaer Lundain.[[cite:g01-guest-lludd]] Dywed Sieffre o Fynwy iddo gael ei gladdu wrth y porth a elwir o hyd yn Borthlud yn Gymraeg a Ludgate yn Saesneg.[[cite:geoffrey-evans]]",
+        "Dywed y chwedl i Ludd adnewyddu muriau Llundain a’i hamgylchynu â thyrau dirifedi, a’i fod yn ei charu’n fwy nag unrhyw ddinas arall. Fe’i galwyd yn Gaer Ludd ar ei ôl, ac wedyn yn Gaer Lundain.[[cite:g01-guest-lludd]]",
         "## Y tair gormes",
         "Daeth tair gormes ar ei deyrnas. Y gyntaf oedd y Coraniaid, pobl a glywai bob gair a gyffyrddai’r gwynt ag ef, fel na allai neb gynllunio yn eu herbyn. Yr ail oedd sgrech a glywid bob nos Galan Mai uwch pob aelwyd ym Mhrydain, a ddygai liw a nerth y gwŷr, a ddygai eu plant cyn eu geni oddi ar y gwragedd, ac a adawai’r tir a’i ddyfroedd yn ddiffrwyth. Y drydedd oedd cawr a gariai bob tamaid o fwyd o lys y brenin bob nos.[[cite:g01-guest-lludd]]",
         "## Cyngor o Ffrainc",
@@ -798,7 +798,7 @@ LONG["goewin"] = dict(
         "## Ei chofio",
         "Cofir Goewin am ei gonestrwydd a’i hurddas, ac am y cyfiawnder a enillodd: siaradodd drosti’i hun, a chredodd y brenin hi a gwneud iawn.[[cite:g01-parker-math]]",
     ],
-    refs=FOUR + [SDAVIES_4B, GUIDE, ],
+    refs=FOUR + [GUIDE],
 )
 
 LONG["arianrhod"] = dict(
