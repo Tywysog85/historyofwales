@@ -63,14 +63,10 @@ CITES["pxr-conan"] = wp("Conan Meriadoc", "Conan_Meriadoc",
     "Yn y Breuddwyd mae Cynan a’i frawd Adeon (Afaon) yn troi’n gymdeithion ffyddlon i Facsen ar unwaith ac yn ei helpu i adennill Rhufain yn ddiweddarach; mae Cynan yn ymddangos yn rhagair Buchedd Ladin Sant Goeznovius; yn y ddrama firagl Gernyweg Beunans Meriasek mae Cynan yn perthyn i Sant Meriasek; yn y bymthegfed ganrif defnyddiodd y Llydawiaid stori Cynan, fel y’i hadroddir ym Muchedd Sant Meriadoc, i hawlio blaenoriaeth i uchelwyr Llydaw dros frenhinoedd Ffrainc, a gwanhaodd ei phwysau gwleidyddol wedi uno Llydaw a Ffrainc yn 1532; o ganol y ddeunawfed ganrif ceisiodd haneswyr Llydaw sefydlu ei fodolaeth hanesyddol.")
 ADD["cynan-meiriadog"] = dict(en=[
     "## Brothers in arms",
-    "In the Dream, Cynan does not go alone. When Macsen must win back Rome, he and his brother Adeon lead the men of Britain, and it is they who take the city for him.[[cite:g37-macsen-guest]]",
-    "## Pride of a nation",
-    "Cynan’s name was carried far beyond the Dream. The first writer to name him is the biographer of Saint Gouzenou, in 1019, who calls Conan Meriadoc a good Catholic and a warlike man who crossed the sea with a great multitude and made his first home at Castel Meriadoc near Morlaix. The historians of Brittany made him the ancestor of its kings: the duke who held Armorica after Maximus fell, and from 409 ruled it as sovereign until his death about 421.[[cite:g62-lbs-cynan]]",
+    "In the Dream, Cynan does not go alone. His brother Adeon, son of Eudaf, goes with him, and the two brothers lead the men of Britain side by side.[[cite:g37-macsen-guest]]",
 ], cy=[
     "## Brodyr mewn arfau",
-    "Yn y Breuddwyd, nid yw Cynan yn mynd ar ei ben ei hun. Pan fo rhaid i Facsen ennill Rhufain yn ôl, ef a’i frawd Adeon sy’n arwain gwŷr Prydain, a hwy sy’n cipio’r ddinas iddo.[[cite:g37-macsen-guest]]",
-    "## Balchder cenedl",
-    "Cludwyd enw Cynan ymhell y tu hwnt i’r Breuddwyd. Yr awdur cyntaf i’w enwi yw cofiannydd Sant Gouzenou, yn 1019, sy’n galw Conan Meriadoc yn Gatholig da ac yn ŵr rhyfelgar a groesodd y môr gyda thyrfa fawr a gwneud ei gartref cyntaf yng Nghastel Meriadoc ger Morlaix. Gwnaeth haneswyr Llydaw ef yn gyndad i’w brenhinoedd: y dug a ddaliodd Armorica wedi cwymp Macsen, ac o 409 a’i llywodraethodd yn sofran hyd ei farw tua 421.[[cite:g62-lbs-cynan]]",
+    "Yn y Breuddwyd, nid yw Cynan yn mynd ar ei ben ei hun. Mae ei frawd Adeon fab Eudaf yn mynd gydag ef, ac mae’r ddau frawd yn arwain gwŷr Prydain ochr yn ochr.[[cite:g37-macsen-guest]]",
 ])
 
 # ---------------------------------------------------------------- Pelagius
@@ -89,15 +85,6 @@ ADD["pelagius"] = dict(en=[
 CITES["pxr-coel"] = wp("Coel Hen", "Coel_Hen",
     "The Prosopography of the Later Roman Empire says his name seems likely to have been Latin in origin, Coel(ius) or perhaps Coel(estius); some of the Harleian genealogies give Godebog as the name of Coel’s father; Geoffrey of Monmouth wrote the name as both Coel and Coillus; as a forefather of kings he compares with Dyfnwal Hen, who likewise founded royal lines in the Old North; in Colchester a public conduit in the High Street was named King Coel’s Pump, and the remains of the Temple of Claudius under Colchester Castle were called King Coel’s Palace.",
     "Dywed Prosopography of the Later Roman Empire ei bod yn debygol fod ei enw o darddiad Lladin, Coel(ius) neu efallai Coel(estius); mae rhai o’r achau Harleiaidd yn rhoi Godebog yn enw ar dad Coel; ysgrifennodd Sieffre o Fynwy yr enw fel Coel a Coillus; fel cyndad brenhinoedd mae’n debyg i Ddyfnwal Hen, a sefydlodd linachau brenhinol yn yr Hen Ogledd yn yr un modd; yng Ngholchester enwyd pistyll cyhoeddus yn y Stryd Fawr yn King Coel’s Pump, a gelwid olion Teml Claudius o dan Gastell Colchester yn King Coel’s Palace.")
-ADD["coel-hen"] = dict(en=[
-    "## Godebog, the protector",
-    "The three earliest versions of his pedigree have Coel Hen ap Godebog, making Godebog his father, while later ones make Godebog his own byname. Ifor Williams showed that Godebog, earlier Guotepauc, is a British epithet, which Idris Foster translated as shelterer, protector, defender, and the Gododdin speaks of men who defended their land against the sons of Godebawc.[[cite:g62-wcd-coel]]",
-    "His name stayed on the land of the North: he seems to have given it to Kyle in Ayrshire, and local tradition points to a mound at Coilsfield, in Tarbolton parish, as his tomb, with Coylton the next parish. Later writers joined him to another Coel, the king of Colchester, and Old King Cole of the nursery rhyme has been linked with that Coel of Colchester.[[cite:g62-wcd-coel]]",
-], cy=[
-    "## Godebog, yr amddiffynnydd",
-    "Mae gan y tri fersiwn cynharaf o’i ach Coel Hen ap Godebog, gan wneud Godebog yn dad iddo, tra bo’r rhai diweddarach yn gwneud Godebog yn llysenw iddo ef ei hun. Dangosodd Ifor Williams mai epithet Brythoneg yw Godebog, Guotepauc gynt, a gyfieithodd Idris Foster yn gysgodwr, nodded, amddiffynnydd, ac mae’r Gododdin yn sôn am wŷr a amddiffynnodd eu tir rhag meibion Godebawc.[[cite:g62-wcd-coel]]",
-    "Arhosodd ei enw ar dir y Gogledd: mae’n debyg mai ef a roddodd ei enw i Kyle yn Ayrshire, ac mae traddodiad lleol yn dangos twmpath yn Coilsfield, ym mhlwyf Tarbolton, fel ei fedd, a Coylton yw’r plwyf nesaf. Unodd awduron diweddarach ef â Choel arall, brenin Colchester, a chysylltwyd Old King Cole yr hwiangerdd â’r Coel hwnnw o Colchester.[[cite:g62-wcd-coel]]",
-])
 
 # ---------------------------------------------------------------- Elen Luyddog
 CITES["pxr-elen"] = wp("Saint Elen", "Saint_Elen",
