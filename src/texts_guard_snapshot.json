@@ -2087,7 +2087,7 @@
 ],
 "cites": {
 "g2a-dwb-hopcyn": "d68233ea335f33bb",
-"g2a-jackson": "3cfa4a6505a609cd",
+"g2a-jackson": "4d9992d93da3e9a4",
 "g2a-mj-redbook": "c6e78e85fcceaa5a",
 "g2a-rhyddiaith-redbook": "0a7fdb28d4c552e0",
 "wt-jackson-gnomic": "81b55c72033f4650",
@@ -5380,15 +5380,15 @@
 "4e3f2ac4ded203e8"
 ],
 "rows": [
-"|| Copied | in Jesus College MS 3, about 1350, and the Red Book of Talgarth, about 1400",
-"|| Copïwyd | yn Llawysgrif Coleg Iesu 3, tua 1350, ac yn Llyfr Coch Talgarth, tua 1400",
+"|| Copied | in Jesus College MS 20, about 1350, and the Red Book of Talgarth, about 1400",
+"|| Copïwyd | yn Llawysgrif Coleg Iesu 20, tua 1350, ac yn Llyfr Coch Talgarth, tua 1400",
 "|| Ffurf | saith deg tri o englynion, pob un yn gorffen â dihareb",
 "|| Form | seventy-three englynion, each ending in a proverb",
 "|| Lluniwyd | tua 1200, gan fardd anhysbys o’r De",
 "|| Made | about 1200, by an unknown poet of south Wales"
 ],
 "tail": "f1a0785e8aba2a88",
-"text": "49845ace885097ff"
+"text": "c6609211672f1615"
 },
 "collen": {
 "bangs": [],
@@ -8331,7 +8331,7 @@
 ],
 "cites": {
 "wt-mj-animals": "f850c6569f79e264",
-"wt-mj-eagle": "d33f97a0781c91e7"
+"wt-mj-eagle": "8ef5eecfb281b3c4"
 },
 "figs": {
 "eagle-nephew": "2bde9f9767126bdc",
@@ -8364,15 +8364,15 @@
 "72421b367b900d56"
 ],
 "rows": [
-"|| Copied | about 1350, in Jesus College, Oxford, MS 3",
-"|| Copïwyd | tua 1350, yn Llawysgrif Coleg Iesu, Rhydychen, 3",
+"|| Copied | about 1350, in Jesus College, Oxford, MS 20",
+"|| Copïwyd | tua 1350, yn Llawysgrif Coleg Iesu, Rhydychen, 20",
 "|| Ffurf | ymddiddan mewn englynion, tair llinell yr un",
 "|| Form | a dialogue in englynion, three lines each",
 "|| People | Arthur, and the eagle who was his nephew Eliwlod son of Madog son of Uthr",
 "|| Pobl | Arthur, a’r eryr a oedd yn nai iddo, Eliwlod fab Madog fab Uthr"
 ],
 "tail": "0a0da2e0cd351ba9",
-"text": "7059d261a5f29c37"
+"text": "1314e89ce320570d"
 },
 "edmwnd-prys-salmau-can": {
 "bangs": [
@@ -9245,7 +9245,7 @@
 "!! wf-eiri"
 ],
 "cites": {
-"g2a-jackson": "3cfa4a6505a609cd",
+"g2a-jackson": "4d9992d93da3e9a4",
 "wt-cowley-eiri": "a5a61146b715add4",
 "wt-mj-eiri": "614f7f32cffa1425"
 },
@@ -10759,9 +10759,9 @@
 "rb-evans": "c297941d27286498",
 "rb-skene1": "5c98b8cd3e014996",
 "th3011c-dwb-ifor": "88634dee2e03aac4",
-"th3011c-jackson": "c1a1e41c2c51080b",
+"th3011c-jackson": "a903d3de4425f88f",
 "th3011c-jackson-notes": "8c33f716041c73db",
-"th3011c-jackson-text": "4604f75c4de7cee0",
+"th3011c-jackson-text": "4f2c12187b66b656",
 "th3011c-jacobs": "1fe2c212c6f23d7b",
 "th3011c-law": "808b227bfecece94",
 "th3011c-skene": "2bfd005c41ecf251"
