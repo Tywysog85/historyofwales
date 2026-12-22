@@ -297,7 +297,7 @@ PEOPLE_MORE = [
   "Fe’i ganed yn alltud yn Nulyn, ac ymladdodd am ddegawdau i ennill Gwynedd a’i rheoli mewn heddwch am ei ddeng mlynedd ar hugain olaf.","Gruffudd_ap_Cynan","gruffudd-ap-llywelyn",
   "He won the Battle of Mynydd Carn in 1081, was captured by the Normans and spent years in prison in Chester before escaping. A Latin life written soon after his death, later translated into Welsh, is the only medieval biography of a Welsh ruler.",
   "Enillodd Frwydr Mynydd Carn yn 1081, cafodd ei ddal gan y Normaniaid a threuliodd flynyddoedd yng ngharchar yng Nghaer cyn dianc. Mae buchedd Ladin a ysgrifennwyd yn fuan ar ôl ei farw, ac a gyfieithwyd yn ddiweddarach i’r Gymraeg, yn unig gofiant canoloesol i reolwr o Gymro."),
- ("nest","medieval","c. 1085–c. 1136","Nest ferch Rhys","Nest ferch Rhys","Princess of Deheubarth","Tywysoges Deheubarth",
+ ("nest","medieval","c. 1085–after 1136","Nest ferch Rhys","Nest ferch Rhys","Princess of Deheubarth","Tywysoges Deheubarth",
   "Daughter of Rhys ap Tewdwr, whose abduction from Cenarth Bychan in 1109 set south Wales alight.",
   "Merch Rhys ap Tewdwr. Pan gipiwyd hi o Genarth Bychan yn 1109, cododd de Cymru yn wenfflam.","Nest_ferch_Rhys","gwenllian",
   "Married to the Norman castellan Gerald of Windsor, she was carried off by Owain ap Cadwgan of Powys. Her many children founded families on both sides of the Welsh and Norman divide, and her grandson was Gerald of Wales.",

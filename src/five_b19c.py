@@ -71,7 +71,7 @@ ADD["person:prydydd-y-moch"] = dict(
         "poets sang the day. Cynddelw said that there fell of Llywelyn’s foes ‘seven times the number of the stars’. Prydydd "
         "y Moch, with what Lloyd calls poetical exaggeration, said that ‘at ten he was the bold darling of fortune — the "
         "terrible Llywelyn’.[[cite:f19c-lloyd2-poets]]",
-        "More fights followed. Llywelyn’s poet tells of the crossing of the Menai at Porthaethwy, where the riders took their "
+        "More fights followed. Llywelyn’s poet tells of the crossing of the Menai Strait, where the riders took their "
         "horses over the sounding surge as they swam, and there was a fight at Coedaneu, in the heart of Anglesey. Lloyd "
         "adds that the story of these deeds, though certainly a stirring one, can only be told in the barest outline.[[cite:f19c-lloyd2-poets]]",
         "## Elegies for the House of Gwynedd",
