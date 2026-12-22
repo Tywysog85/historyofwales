@@ -635,7 +635,7 @@ ADD["person:carnhuanawc"] = dict(
         "Neuadd Felen near Talgarth, where she learnt Cymraeg and met Lady Llanover. She edited The Literary Remains of the Rev. "
         "Thomas Price in 1854 and 1855, and her own History of Wales of 1869 was not surpassed until Sir John Edward Lloyd’s "
         "researches.[[cite:f24a-dwb-janewilliams]] She carried on the work her friend began in Hanes Cymru, telling the story "
-        "of the nation he loved from his home in the vale of Cwm-du.",
+        "of the nation he loved.",
     ],
     cy=[
         "## Ceidwad Llyfr Aneirin",
@@ -655,7 +655,7 @@ ADD["person:carnhuanawc"] = dict(
         "## Y Fenni a’r delyn deires",
         "Yn y Fenni yr oedd ei lwyfan mwyaf. Pan ddaeth yr eisteddfodau taleithiol i ben yng Nghaerdydd yn 1834, cymerodd "
         "eisteddfodau Cymreigyddion y Fenni eu lle o 1835. Arglwyddes Llanofer oedd eu noddwr, gyda chymorth ei gŵr Syr Benjamin "
-        "Hall, Carnhuanawc a Thegid. Gyda’i gilydd gwnaethant ddeg eisteddfod yn y Fenni, gyda gwobrau mawr iawn a neuadd eu hun. "
+        "Hall, Carnhuanawc a Thegid. Gyda’i gilydd gwnaethant ddeg eisteddfod yn y Fenni, gyda gwobrau mawr iawn a neuadd eu hunain. "
         "Cadwai Arglwyddes Llanofer delynorion a dawnswyr yn Llanofer a rhoddodd ryw dri dwsin o delynau teires newydd, a wnaed "
         "gan Bassett Jones o Gaerdydd, yn wobrau. Hebddynt, medd Amgueddfa Cymru, efallai y byddai’r delyn deires wedi diflannu "
         "o Gymru,[[cite:g47-mw-abergavenny]] ac felly achubwyd yr offeryn a garodd Carnhuanawc ar hyd ei oes.",
@@ -664,7 +664,7 @@ ADD["person:carnhuanawc"] = dict(
         "Felen ger Talgarth, lle dysgodd Gymraeg a chyfarfod ag Arglwyddes Llanofer. Golygodd The Literary Remains of the Rev. "
         "Thomas Price yn 1854 a 1855, ac ni ragorwyd ar ei History of Wales hi ei hun, o 1869, hyd ymchwil Syr John Edward "
         "Lloyd.[[cite:f24a-dwb-janewilliams]] Daliodd ati â’r gwaith a ddechreuodd ei chyfaill yn Hanes Cymru, gan adrodd stori’r "
-        "genedl a garai o’i gartref yng nghwm Cwm-du.",
+        "genedl a garai.",
     ],
 )
 

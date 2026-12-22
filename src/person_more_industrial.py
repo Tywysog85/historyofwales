@@ -173,10 +173,10 @@ CITES["pxi-cnd-wc"] = wp("World’s Columbian Exposition", "World%27s_Columbian_
     "Cynhaliwyd y ffair yn Chicago o 1 Mai hyd 30 Hydref 1893 i ddathlu pedwar can mlwyddiant glaniad Columbus yn y Byd Newydd; daeth dros 27 miliwn o bobl iddi; rhoddodd y plastr gwyn ar ei hadeiladau’r llysenw y Ddinas Wen i’r ffair; codwyd yr olwyn Ferris gyntaf, 264 troedfedd o uchder gyda 36 o gerbydau, ar ei chyfer; cymerodd chwe gwlad a deugain ran; roedd ei chanolbwynt ym Mharc Jackson, a chynlluniwyd hi gan John Wellborn Root, Daniel Burnham, Frederick Law Olmsted a Charles B. Atwood; cynhaliwyd eisteddfod yn yr arddangosfa.")
 ADD["clara-novello-davies"] = dict(en=[
     "## Chicago, 1893",
-    "Her choir’s great day came at the World’s Fair in Chicago in 1893. There her Welsh Ladies’ Choir won the first prize, a gold medal, singing Schubert’s ‘The Lord is my Shepherd’ and ‘The Spanish Gypsy’; they went on to tour part of the United States, and Clara was asked to train singers for the Metropolitan Opera in New York.[[cite:pi-cnd-dwb,g49-wwh-cnd]]",
+    "Her choir’s great day came at the World’s Fair in Chicago in 1893. The prize her Welsh Ladies’ Choir carried home was the first prize, and with it a gold medal.[[cite:pi-cnd-dwb,g49-wwh-cnd]]",
 ], cy=[
     "## Chicago, 1893",
-    "Daeth diwrnod mawr ei chôr yn Ffair y Byd yn Chicago yn 1893. Yno enillodd ei Chôr Merched Cymreig y wobr gyntaf, medal aur, gan ganu ‘The Lord is my Shepherd’ Schubert a ‘The Spanish Gypsy’; aethant ymlaen ar daith drwy ran o’r Unol Daleithiau, a gofynnwyd i Clara hyfforddi cantorion i’r Metropolitan Opera yn Efrog Newydd.[[cite:pi-cnd-dwb,g49-wwh-cnd]]",
+    "Daeth diwrnod mawr ei chôr yn Ffair y Byd yn Chicago yn 1893. Enillodd ei Chôr Merched Cymreig y wobr gyntaf yno, a medal aur gyda hi.[[cite:pi-cnd-dwb,g49-wwh-cnd]]",
 ])
 
 # ---------------------------------------------------------------- the Stepney brothers
