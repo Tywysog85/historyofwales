@@ -587,8 +587,8 @@ ADD["person:rowan-williams"] = dict(
         "## The Future of Wales",
         "In his later years Wales called on him in another way. With Professor Laura McAllister he co-chaired the Independent Commission on the Constitutional Future of Wales, which presented its final report to the Welsh Government on 18 January 2024.[[cite:f20b-gov-iccf]] The report found that enhanced devolution, a federal United Kingdom and an independent Wales were all viable options for the country.[[cite:g66-gov-commission-foreword]]",
         "The two co-chairs wrote that they began their work by starting a conversation with the people of Wales, through many kinds of engagement that went on for more than twelve months, and that from the start they placed the people of Wales ‘front and centre’. Citizens, they found, made ‘thoughtful, measured and insightful contributions’.[[cite:g66-gov-commission-foreword]]",
-        "From 2010 he was also one of the founding fellows of the Learned Society of Wales, the national academy of the country, in theology.[[cite:g66-lsw-rwilliams]] So the Swansea boy who went to Canterbury came home to help Wales think about its own future.[[cite:f20b-gov-iccf,g66-bbccy-rwilliams-lords]]",
         "They wrote that Wales has the potential to become ‘an expansive democracy’, and they called for urgent steps to put the settlement of devolution on a stable and secure footing. It was not their task, they said, to choose one of the three options as the best for Wales; their hope was that the people of Wales would use the findings of the report ‘to raise their voices’.[[cite:g66-gov-commission-foreword]]",
+        "From 2010 he was also one of the founding fellows of the Learned Society of Wales, the national academy of the country, in theology.[[cite:g66-lsw-rwilliams]] So the Swansea boy who went to Canterbury came home to help Wales think about its own future.[[cite:f20b-gov-iccf,g66-bbccy-rwilliams-lords]]",
     ],
     cy=[
         "## Yr archesgob cyntaf a siaradai Gymraeg",
@@ -602,8 +602,8 @@ ADD["person:rowan-williams"] = dict(
         "## Dyfodol Cymru",
         "Yn ei flynyddoedd diweddarach galwodd Cymru arno mewn ffordd arall. Gyda’r Athro Laura McAllister bu’n gyd-gadeirydd y Comisiwn Annibynnol ar Ddyfodol Cyfansoddiadol Cymru, a gyflwynodd ei adroddiad terfynol i Lywodraeth Cymru ar 18 Ionawr 2024.[[cite:f20b-gov-iccf]] Canfu’r adroddiad fod datganoli estynedig, Teyrnas Unedig ffederal a Chymru annibynnol i gyd yn opsiynau ymarferol i’r wlad.[[cite:g66-gov-commission-foreword]]",
         "Ysgrifennodd y ddau gyd-gadeirydd iddynt ddechrau eu gwaith drwy gychwyn sgwrs â phobl Cymru, drwy sawl math o ymgysylltu a barhaodd am fwy na deuddeg mis, a’u bod o’r dechrau wedi rhoi pobl Cymru yn y canol, ar y blaen. Gwelsant fod dinasyddion yn cyfrannu’n feddylgar, yn bwyllog ac yn graff.[[cite:g66-gov-commission-foreword]]",
-        "O 2010 roedd hefyd yn un o gymrodyr sefydlu Cymdeithas Ddysgedig Cymru, academi genedlaethol y wlad, mewn diwinyddiaeth.[[cite:g66-lsw-rwilliams]] Felly daeth bachgen Abertawe a aeth i Gaergaint adref i helpu Cymru i feddwl am ei dyfodol ei hun.[[cite:f20b-gov-iccf,g66-bbccy-rwilliams-lords]]",
         "Ysgrifenasant y gallai Cymru ddod yn ddemocratiaeth eang, a galwasant am gamau brys i roi trefniant datganoli ar sail sefydlog a diogel. Nid eu gwaith hwy, meddent, oedd dewis un o’r tri opsiwn yn orau i Gymru; eu gobaith oedd y byddai pobl Cymru yn defnyddio canfyddiadau’r adroddiad i godi eu lleisiau.[[cite:g66-gov-commission-foreword]]",
+        "O 2010 roedd hefyd yn un o gymrodyr sefydlu Cymdeithas Ddysgedig Cymru, academi genedlaethol y wlad, mewn diwinyddiaeth.[[cite:g66-lsw-rwilliams]] Felly daeth bachgen Abertawe a aeth i Gaergaint adref i helpu Cymru i feddwl am ei dyfodol ei hun.[[cite:f20b-gov-iccf,g66-bbccy-rwilliams-lords]]",
     ],
 )
 

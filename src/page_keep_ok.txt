@@ -12,3 +12,5 @@ en/people/ednyfed-fychan   fact-check d5-01: repeated lines cut (Dafydd support,
 cy/pobl/ednyfed-fychan   fact-check d5-01: repeated lines cut (Dafydd support, sons as stewards, Lloyd 'shade')
 en/people/edward-hughes-kinmel   fact-check d5-01: repeated Dinorben and Michael Hughes intros cut
 cy/pobl/edward-hughes-kinmel   fact-check d5-01: repeated Dinorben and Michael Hughes intros cut
+en/people/desmond-llewelyn   d4 fact-check read-through: repeats cut (PR 1791)
+cy/pobl/desmond-llewelyn   d4 fact-check read-through: repeats cut (PR 1791)

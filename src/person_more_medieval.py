@@ -89,10 +89,10 @@ CITES["pxm-rho-gw"] = wp("Gwyddbwyll", "Gwyddbwyll",
     "Gair cyfansawdd yw’r enw sy’n golygu ‘doethineb pren’ neu ‘synnwyr pren’; ym Mreuddwyd Rhonabwy mae Arthur ac Owain fab Urien yn ei chwarae â ‘gwŷr aur ar fwrdd arian’; ym Mreuddwyd Macsen Wledig mae Eudaf Hen yn cerfio gwŷr i’w fwrdd aur; mae bwrdd Gwenddolau ap Ceidio yn un o Dri Thlws ar Ddeg Ynys Prydain, a’i ddarnau’n chwarae yn erbyn ei gilydd ohonynt eu hunain; fe’i chwaraeid gan ddau, yn symud yr un nifer o ddarnau, a chymerid darn drwy ei ddal rhwng dau o’r gelyn ar yr un llinell.")
 ADD["rhonabwy"] = dict(en=[
     "## The game of the Dream",
-    "The game that Arthur and Owain play in Rhonabwy’s dream is gwyddbwyll, and they play it with golden pieces on a silver board while Arthur’s young men fight Owain’s Ravens, until Arthur crushes the golden pieces to dust and there is peace. The game belonged to the old lore of the Island of Britain: the gwyddbwyll board of Gwenddolau son of Ceidio, of gold with men of silver that played by themselves once they were set, is one of the Thirteen Treasures of the Island of Britain.[[cite:g50-mj-rhonabwy,g45-mj-rhonabwy-b,g43-mj-treasures]]",
+    "The game that Arthur and Owain play in Rhonabwy’s dream is gwyddbwyll, a game that belonged to the old lore of the Island of Britain: the gwyddbwyll board of Gwenddolau son of Ceidio, of gold with men of silver that played by themselves once they were set, is one of the Thirteen Treasures of the Island of Britain.[[cite:g50-mj-rhonabwy,g45-mj-rhonabwy-b,g43-mj-treasures]]",
 ], cy=[
     "## Gêm y Breuddwyd",
-    "Y gêm y mae Arthur ac Owain yn ei chwarae ym mreuddwyd Rhonabwy yw gwyddbwyll, a chwaraeant hi â darnau aur ar fwrdd arian tra bo gwŷr ieuainc Arthur yn ymladd â Brain Owain, nes i Arthur wasgu’r darnau aur yn llwch a dod â heddwch. Perthynai’r gêm i hen draddodiad Ynys Prydain: mae bwrdd gwyddbwyll Gwenddolau fab Ceidio, o aur a gwŷr o arian a chwaraeai ohonynt eu hunain wedi eu gosod, yn un o Dri Thlws ar Ddeg Ynys Prydain.[[cite:g50-mj-rhonabwy,g45-mj-rhonabwy-b,g43-mj-treasures]]",
+    "Y gêm y mae Arthur ac Owain yn ei chwarae ym mreuddwyd Rhonabwy yw gwyddbwyll, gêm a berthynai i hen draddodiad Ynys Prydain: mae bwrdd gwyddbwyll Gwenddolau fab Ceidio, o aur a gwŷr o arian a chwaraeai ohonynt eu hunain wedi eu gosod, yn un o Dri Thlws ar Ddeg Ynys Prydain.[[cite:g50-mj-rhonabwy,g45-mj-rhonabwy-b,g43-mj-treasures]]",
 ])
 
 # ---------------------------------------------------------------- Maelgwn ap Rhys

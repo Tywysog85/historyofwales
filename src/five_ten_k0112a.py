@@ -634,12 +634,10 @@ _P("person:richard-vaughan-carbery", [
      "Lwydlo. Cariodd Golden Grove Taylor, a enwyd er anrhydedd iddo, enw ei dŷ i gartrefi ledled Prydain, a thrwy fersiwn "
      "Cymraeg Ellis Wynne o Holy Living llefarodd y llyfrau a noddodd wrth y Cymry yn eu hiaith eu hunain."
      "[[cite:tk0112a-dnb-vaughan,tk0112a-taylor-life,f27b-dwb-vaughan]]"),
-    ("The hope Frances had held for the family was answered in her son. John Vaughan, the third earl, went out as "
-     "governor of Jamaica in 1674 and was president of the Royal Society from 1686 to 1689, the learned society of "
-     "Isaac Newton, so that the learning which had found a home at Golden Grove "
+    ("The hope Frances had held for the family was answered in her son John, the third earl, "
+     "president of the Royal Society, so that the learning which had found a home at Golden Grove "
      "passed on to the next generation.[[cite:f27b-dwb-vaughan]]",
-     "Atebwyd y gobaith a fu gan Frances am y teulu yn ei mab. Aeth John Vaughan, y trydydd iarll, allan yn llywodraethwr "
-     "Jamaica yn 1674 a bu’n llywydd y Gymdeithas Frenhinol o 1686 hyd 1689, cymdeithas ddysgedig Isaac "
-     "Newton, fel bod y dysg a gafodd gartref yn y Gelli Aur yn mynd ymlaen i’r genhedlaeth nesaf."
+     "Atebwyd y gobaith a fu gan Frances am y teulu yn ei mab John, y trydydd iarll, "
+     "llywydd y Gymdeithas Frenhinol, fel bod y dysg a gafodd gartref yn y Gelli Aur yn mynd ymlaen i’r genhedlaeth nesaf."
      "[[cite:f27b-dwb-vaughan]]"),
 ])
