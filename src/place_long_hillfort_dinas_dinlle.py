@@ -354,6 +354,7 @@ LONG["dinas-dinlle"] = dict(
         "manhood, with Arianrhod’s court in the waves beyond. Now the sea that shaped the story is taking the hill, and "
         "the work of the last few years has made sure that what it holds is written down before it goes.",
         "-> person-lleu.html | Lleu Llaw Gyffes, who grew up at Dinas Dinlle",
+        "-> place-standing-stones-of-glynllifon.html | The standing stones of Glynllifon and Llanllyfni",
         "-> person-arianrhod.html | Arianrhod, daughter of Dôn",
         "-> person-gwydion.html | Gwydion, who raised Lleu",
         "-> mabinogi-math.html | Math son of Mathonwy, the Fourth Branch",
@@ -511,6 +512,7 @@ LONG["dinas-dinlle"] = dict(
         "y tu hwnt. Yn awr mae’r môr a luniodd y stori’n cymryd y bryn, ac mae gwaith y blynyddoedd diwethaf wedi sicrhau bod yr "
         "hyn y mae’n ei ddal wedi’i ysgrifennu cyn iddo fynd.",
         "-> person-lleu.html | Lleu Llaw Gyffes, a dyfodd yn Ninas Dinlle",
+        "-> place-standing-stones-of-glynllifon.html | Meini hirion Glynllifon a Llanllyfni",
         "-> person-arianrhod.html | Arianrhod ferch Dôn",
         "-> person-gwydion.html | Gwydion, a fagodd Leu",
         "-> mabinogi-math.html | Math fab Mathonwy, y Bedwaredd Gainc",

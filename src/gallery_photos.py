@@ -2,6 +2,8 @@
 # (Welsh captions: tools/gallery_cy.json; left out: tools/gallery_skip.json).
 # id -> (Commons file name, author, licence, licence link, what it shows EN, CY, width, height)
 GALLERY = {
+ # Monuments of Wales, batch 11: pictures in the text (src/place_long_monuments_20.py), 22 December 2026
+ 'mon-parc-y-gleision': ('Parc-y-Gleision Standing Stone - geograph.org.uk - 7666058.jpg', 'Chris Andrews', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The Parc y Gleision standing stone on the slopes of Cefn Du above Llanrug', 'Maen hir Parc y Gleision ar lethrau Cefn Du uwchben Llanrug', 1600, 1200),
  # Monuments of Wales, batch 10: pictures in the text (src/place_long_monuments_18.py, _19.py), 22 December 2026
  'mon-bryn-yr-hen-bobl': ('Bryn-yr-Hen-Bobl Burial Chamber, Plas Newydd, Anglesey.jpg', 'RobinLeicester', 'CC BY-SA 4.0', 'https://creativecommons.org/licenses/by-sa/4.0', 'The great mound of Bryn yr Hen Bobl near Plas Newydd, Anglesey, with its chamber facing east', 'Twmpath mawr Bryn yr Hen Bobl ger Plas Newydd, Môn, a’i siambr yn wynebu’r dwyrain', 3465, 2550),
  'mon-ty-mawr-pen-y-berth': ('Ty Mawr Burial Chamber, Llanfairpwll (geograph 4105659).jpg', 'Chris Andrews', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The fallen burial chamber near Pen-y-Berth, Llanfairpwll, its capstone over the collapsed uprights', 'Y siambr gladdu syrthiedig ger Pen-y-Berth, Llanfairpwll, ei maen capan dros y meini unionsyth a gwympodd', 1600, 1200),

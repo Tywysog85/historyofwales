@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-22", "Stones of Arfon and the Old Road over Bwlch y Ddeufaen", "Meini Arfon a’r Hen Ffordd dros Fwlch y Ddeufaen",
+     "More Monuments of Wales: the Sling burial chamber above Llandygai and the standing stones of Pentir and Llanrug, the two stones of Bwlch y Ddeufaen with Maen Penddu, Hafotty and Maen Crwn along the old road, and the standing stones of Glynllifon and Llanllyfni.",
+     "Rhagor o Henebion Cymru: siambr gladdu Sling uwchben Llandygái a meini hirion Pentir a Llanrug, dau faen Bwlch y Ddeufaen gyda Maen Penddu, Hafotty a Maen Crwn ar hyd yr hen ffordd, a meini hirion Glynllifon a Llanllyfni.",
+     "place-bwlch-y-ddeufaen-and-the-old-road.html"),
     ('2026-12-22', 'Abraham Matthews: the Page Has Grown', 'Abraham Matthews: Mae’r Dudalen wedi Tyfu', 'The page on Abraham Matthews has grown into a full story: the Llanidloes weaver’s son, the Mimosa in 1865 and the years he gave to Y Wladfa.', 'Mae’r dudalen am Abraham Matthews wedi tyfu’n stori lawn: mab y gwehydd o Lanidloes, y Mimosa yn 1865 a’r blynyddoedd a roddodd i’r Wladfa.', 'person-abraham-matthews.html'),
     ('2026-12-22', 'Angharad Llwyd: the Page Has Grown', 'Angharad Llwyd: Mae’r Dudalen wedi Tyfu', 'The page on Angharad Llwyd has grown into a full story: the Caerwys scholar who copied the old manuscripts of Wales and wrote the history of Môn.', 'Mae’r dudalen am Angharad Llwyd wedi tyfu’n stori lawn: yr ysgolhaig o Gaerwys a gopïodd hen lawysgrifau Cymru ac a ysgrifennodd hanes Môn.', 'person-angharad-llwyd.html'),
     ('2026-12-22', 'Benjamin Hall: the Page Has Grown', 'Benjamin Hall: Mae’r Dudalen wedi Tyfu', 'The page on Benjamin Hall has grown into a full story: Abercarn and Llanover, the London parks opened on Sundays and the great bell named after him.', 'Mae’r dudalen am Benjamin Hall wedi tyfu’n stori lawn: Abercarn a Llanofer, parciau Llundain ar agor ar y Sul a’r gloch fawr a enwyd ar ei ôl.', 'person-benjamin-hall.html'),
