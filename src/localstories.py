@@ -28,18 +28,18 @@ COUNTIES = [("powys", "Powys", "Powys"), ("anglesey", "Anglesey", "Ynys Môn"), 
 
 # (long read id, county key): the order within a county is the order of the cards
 STORIES = [
-    ("epynt", "powys"), ("epynt-inns", "powys"), ("epynt-last-week", "powys"), ("ynys-hir", "powys"), ("radnorshire-cymraeg", "powys"), ("bleddyn-ap-maenarch", "powys"), ("llywel-stone", "powys"), ("ty-illtud", "powys"), ("penrhys", "rhondda"), ("ystafell-fach-stone", "powys"), ("llangurig", "powys"), ("llyfr-silin", "powys"), ("hiring-fairs", "powys"), ("brecknock-agricultural-society", "powys"), ("builth-longhouses", "powys"), ("llanwrtyd-wells", "powys"), ("llanafan-fawr", "powys"), ("abergwesyn", "powys"), ("erwood", "powys"), ("brecon-forest-tramroad", "powys"), ("red-kites", "powys"), ("mid-wales-railway", "powys"), ("maesyronnen", "powys"), ("radnor-forest-churches", "powys"), ("nansi-richards", "powys"), ("valleys-to-the-wells", "powys"), ("llanwddyn", "powys"), ("drowned-valleys", "powys"), ("drovers-roads", "powys"),
+    ("epynt", "powys"), ("tomen-castle-radnor-forest", "powys"), ("epynt-inns", "powys"), ("epynt-last-week", "powys"), ("ynys-hir", "powys"), ("radnorshire-cymraeg", "powys"), ("bleddyn-ap-maenarch", "powys"), ("llywel-stone", "powys"), ("ty-illtud", "powys"), ("penrhys", "rhondda"), ("ystafell-fach-stone", "powys"), ("llangurig", "powys"), ("llyfr-silin", "powys"), ("hiring-fairs", "powys"), ("brecknock-agricultural-society", "powys"), ("builth-longhouses", "powys"), ("llanwrtyd-wells", "powys"), ("llanafan-fawr", "powys"), ("abergwesyn", "powys"), ("erwood", "powys"), ("brecon-forest-tramroad", "powys"), ("red-kites", "powys"), ("mid-wales-railway", "powys"), ("maesyronnen", "powys"), ("radnor-forest-churches", "powys"), ("nansi-richards", "powys"), ("valleys-to-the-wells", "powys"), ("llanwddyn", "powys"), ("drowned-valleys", "powys"), ("drovers-roads", "powys"),
     ("timber-houses-powys", "powys"), ("wool-and-the-looms", "powys"),
     ("silver-and-lead", "ceredigion"), ("soar-y-mynydd", "ceredigion"), ("hafod-uchtryd", "ceredigion"), ("vale-of-rheidol-railway", "ceredigion"),   # review list 8, no. 176
-    ("black-ox-bank", "carmarthenshire"), ("rebecca-riots", "carmarthenshire"),
-    ("crymych-fort", "pembrokeshire"), ("plague-at-haverfordwest", "pembrokeshire"), ("clegyr-boia", "pembrokeshire"), ("chariot-burial", "pembrokeshire"), ("star-map-of-west-wales", "pembrokeshire"), ("vaulted-halls-pembrokeshire", "pembrokeshire"),
+    ("black-ox-bank", "carmarthenshire"), ("menvendanus-stone", "carmarthenshire"), ("rebecca-riots", "carmarthenshire"),
+    ("crymych-fort", "pembrokeshire"), ("pembrokeshire-cliff-castles", "pembrokeshire"), ("plague-at-haverfordwest", "pembrokeshire"), ("clegyr-boia", "pembrokeshire"), ("chariot-burial", "pembrokeshire"), ("star-map-of-west-wales", "pembrokeshire"), ("vaulted-halls-pembrokeshire", "pembrokeshire"),
     ("ann-francis", "neath-port-talbot"), ("lords-of-afan", "neath-port-talbot"),
     ("newport-ship", "newport"), ("langstone-hoard", "newport"),
     ("caerau-hillfort", "cardiff"),
     ("copperopolis", "swansea"),
     ("trellech-lost-town", "monmouthshire"),
     ("kenfig-under-the-sand", "bridgend"),
-    ("llanwonno", "rhondda"), ("minera-lead-mountain", "wrexham"),
+    ("llanwonno", "rhondda"), ("minera-lead-mountain", "wrexham"), ("rhosnesni-hoard", "wrexham"),
     ("ffynnon-fair-cefn", "denbighshire"),
     ("first-welsh-town-charters", "flintshire"),
     ("cosmeston-lost-village", "vale"),
@@ -47,8 +47,8 @@ STORIES = [
     ("dolgarrog-1925", "conwy"),
     ("nantyglo-round-towers", "blaenau-gwent"),
     ("aberfan", "merthyr"), ("merthyr-rising", "merthyr"),
-    ("tryweryn", "gwynedd"), ("civil-war-north-wales", "gwynedd"), ("vaughans-of-corsygedol", "gwynedd"), ("gesail-gyfarch-stone", "gwynedd"), ("nant-gwrtheyrn-village", "gwynedd"), ("penrhyn-dispute", "gwynedd"), ("snowdonia-house", "gwynedd"),
-    ("copper-kingdom", "anglesey"),
+    ("tryweryn", "gwynedd"), ("hengwrt-library", "gwynedd"), ("civil-war-north-wales", "gwynedd"), ("vaughans-of-corsygedol", "gwynedd"), ("gesail-gyfarch-stone", "gwynedd"), ("nant-gwrtheyrn-village", "gwynedd"), ("penrhyn-dispute", "gwynedd"), ("snowdonia-house", "gwynedd"),
+    ("copper-kingdom", "anglesey"), ("cae-mickney-and-presaddfed-urns", "anglesey"),
 ]
 
 STORY_EN = [
@@ -82,10 +82,7 @@ CSS = """<style>
 JS = """<script>(function(){var r=document.querySelector(".ls-chips");if(!r)return;var cs=document.querySelectorAll(".ls-block");
 r.addEventListener("click",function(ev){var b=ev.target.closest(".chip");if(!b)return;var v=b.getAttribute("data-v");
 r.querySelectorAll(".chip").forEach(function(x){x.setAttribute("aria-pressed",x===b?"true":"false")});
-cs.forEach(function(c){c.hidden=!(v==="all"||c.getAttribute("data-k")===v)});
-try{history.replaceState(null,"",location.pathname+location.search+(v==="all"?"":"#"+v))}catch(e){}});
-/* a story's "More local stories" button and the Back button open on that county, not the top of the list (review list 4, no. 74) */
-var h=location.hash.slice(1),b=h&&r.querySelector('.chip[data-v="'+h.replace(/[^a-z0-9-]/g,"")+'"]');if(b){b.click();var k=document.getElementById(h);if(k)setTimeout(function(){k.scrollIntoView({block:"start"})},50)}})()</script>"""
+cs.forEach(function(c){c.hidden=!(v==="all"||c.getAttribute("data-k")===v)})})})()</script>"""
 
 
 def _stories():
@@ -133,14 +130,12 @@ def backlinks(pages):
     """A "More local stories" button at the end of every long read on the hub. Runs before the English and Welsh pages are
     split, so bi() works."""
     bi = g["bi"]
-    names = {k: (en, cy) for k, en, cy in COUNTIES}
+    box = (f'<section class="tight locs-back"><div class="wrap"><p class="l-links"><a class="btn" href="local-stories.html">'
+           f'{bi("More local stories, county by county", "Rhagor o straeon lleol, sir wrth sir")} →</a></p></div></section>')
     done = 0
-    for x, k in _stories():
+    for x, _ in _stories():
         href = f'story-{x["id"]}.html'
         t = pages.get(href)
-        box = (f'<section class="tight locs-back"><div class="wrap"><p class="l-links"><a class="btn" href="local-stories.html#{k}">'
-               f'{bi("More local stories from " + names[k][0], "Rhagor o straeon lleol: " + names[k][1])} →</a>'
-               f' <a class="btn" href="local-stories.html">{bi("Every county", "Pob sir")} →</a></p></div></section>')
         if isinstance(t, str) and t.count("</main>") == 1 and "locs-back" not in t:
             pages[href] = t.replace("</main>", box + "</main>")
             done += 1

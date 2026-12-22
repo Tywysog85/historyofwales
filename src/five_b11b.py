@@ -673,7 +673,7 @@ ADD["town:town-treherbert"] = dict(
 
 ADD["person:david-emanuel"] = dict(
     en=[
-        "## Pen-y-bont ar Ogwr",
+        "## The Town on the Bridge",
         "Before Porthcawl, there was Bridgend, and David Emanuel’s home town takes its name from its bridge. Pen-y-bont ar Ogwr grew up in the fifteenth century at an early ford over the Ogmore, between the ancient hamlets of Newcastle and Oldcastle, and its Old Bridge is still a scheduled ancient monument.[[cite:t5-bcbc-conservation]]",
         "In 1849 Samuel Lewis found a thriving market town, partly in the parish of Coity and partly in Newcastle, with the Ogmore running through it, Oldcastle on the east bank and Newcastle on the west, and two stone bridges between them.[[cite:t10-lewis-bridgend]]",
         "Its Saturday market was known for corn, and its fairs, on Ascension Day and 17 November, for cattle and cheese. Freestone like the stone of Portland was quarried close to the town, and the county came here to elect its members of Parliament. Early in the century gentlemen of the county had set up a woollen factory in the town, which later became a brewery. Petty sessions were held in the town, and a station of the new South Wales Railway was soon to be built close by.[[cite:t10-lewis-bridgend]]",
@@ -690,13 +690,13 @@ ADD["person:david-emanuel"] = dict(
         "The river is still at the heart of the town. In the 2000s the council built a new walkway along the east bank of the Ogmore, from the Old Stone Bridge to Water Street Bridge, as part of the renewal of the town centre, so that the bridge that gave Bridgend its name, in Cymraeg and in English, is a place to walk again.[[cite:g08-bcbc-walkway]]",
     ],
     cy=[
-        "## Pen-y-bont ar Ogwr",
+        "## Y dref ar y bont",
         "Cyn Porthcawl roedd Pen-y-bont, ac mae tref enedigol David Emanuel yn cael ei henw o’i phont. Tyfodd Pen-y-bont ar Ogwr yn y bymthegfed ganrif wrth hen ryd dros afon Ogwr, rhwng hen bentrefannau Castellnewydd a’r Hen Gastell, ac mae’r Hen Bont yn heneb gofrestredig o hyd.[[cite:t5-bcbc-conservation]]",
         "Yn 1849 cafodd Samuel Lewis dref farchnad lewyrchus, rhan ohoni ym mhlwyf Coety a rhan yng Nghastellnewydd, ac afon Ogwr yn rhedeg drwyddi, yr Hen Gastell ar y lan ddwyreiniol a Chastellnewydd ar y lan orllewinol, a dwy bont garreg rhyngddynt.[[cite:t10-lewis-bridgend]]",
         "Roedd ei marchnad ddydd Sadwrn yn enwog am ŷd, a’i ffeiriau, ar Ddydd Iau Dyrchafael ac ar 17 Tachwedd, am wartheg a chaws. Cloddid carreg nadd debyg i garreg Portland yn agos i’r dref, a deuai’r sir yma i ethol ei haelodau seneddol. Yn gynnar yn y ganrif roedd boneddigion y sir wedi sefydlu ffatri wlân yn y dref, a ddaeth yn fragdy wedyn. Cynhelid y llys ynadon yn y dref, ac roedd gorsaf ar Reilffordd newydd De Cymru i’w chodi gerllaw cyn hir.[[cite:t10-lewis-bridgend]]",
         "## Y castell ar y bryn",
         "Uwchben yr afon saif hanes hŷn. Sefydlwyd Castellnewydd erbyn 1106, er bod yr hyn sy’n sefyll heddiw yn dyddio o’r 1180au, ac mae’n ymddangos i bobl fyw ynddo hyd yn hwyr yn yr unfed ganrif ar bymtheg. Aeth drwy ddwylo teuluoedd Turberville, Berkerolle a Gamage, fe’i prynwyd yn 1718 gan Samuel Edwin o Blas Llanmihangel, a daeth wedyn yn rhan o ystad Dunraven.[[cite:g08-coflein-newcastle]]",
-        "Clostir bras gron yw’r castell, tua 42.5 metr wrth 38, wedi’i amgylchynu â mur carreg a thyrau sgwâr yn sefyll allan ohono.[[cite:t3c-coflein-newcastle]] Ei borth yw balchder y safle: bwa allanol crwn â mowldinau rhôl a phennau colofnau cerfiedig, yn fframio bwa mewnol wedi’i addurno â phaneli o belenni, porth wedi’i orffen yn gain o oes Romanésg ddiweddar, wedi’i godi’n gyfan o garreg nadd.[[cite:t3c-coflein-newcastle]]",
+        "Clostir bras grwn yw’r castell, tua 42.5 metr wrth 38, wedi’i amgylchynu â mur carreg a thyrau sgwâr yn sefyll allan ohono.[[cite:t3c-coflein-newcastle]] Ei borth yw balchder y safle: bwa allanol crwn â mowldinau rhôl a phennau colofnau cerfiedig, yn fframio bwa mewnol wedi’i addurno â phaneli o belenni, porth wedi’i orffen yn gain o oes Romanésg ddiweddar, wedi’i godi’n gyfan o garreg nadd.[[cite:t3c-coflein-newcastle]]",
         "Roedd gan Ben-y-bont ei meddylwyr hefyd. Gwaddolwyd ei chapel Undodaidd yn bennaf gan hynafiaid Dr Richard Price, ac ysgrifennodd nai Price, George Cadogan Morgan, a aned yn y dref, Lectures on Electricity.[[cite:t10-lewis-bridgend]]",
         "## Tref mewn rhyfel",
         "Yn y blynyddoedd cyn geni David, chwaraeodd Pen-y-bont ran fawr yn yr Ail Ryfel Byd. Yn 1938 agorodd Ffatri Arfau Brenhinol yn Waterton yn atodiad i Arsenal Woolwich, yn llenwi sieliau i’r llynges, a gedwid dan ddaear ym Mrackla.[[cite:ww-coflein-rofbridgend]]",
