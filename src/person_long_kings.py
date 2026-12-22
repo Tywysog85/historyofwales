@@ -24,7 +24,7 @@ CITES["pk-elisedd-wiki"] = wp("Elisedd ap Gwylog", "Elisedd_ap_Gwylog",
 LONG["elisedd"] = dict(
     en=[
         "Elisedd ap Gwylog was a king of Powys in the eighth century who fought the English and won his kingdom back from them. A hundred years after him his great-grandson Cyngen raised a great stone cross in his honour near Llangollen, and Edward Lhuyd’s copy of the inscription on the Pillar of Eliseg, still standing on its mound in the valley of Valle Crucis, has been fundamental to all understanding of the early history of the kingdom of Powys.[[cite:g50-lloyd1-powys,pk-cyngen-dwb,g12-cadw-eliseg]]",
-        "|| When | Died about 755",
+        "|| When | Eighth century",
         "|| Kingdom | Powys",
         "|| Father | Gwylog ap Beli",
         "|| Son | Brochfael",
@@ -38,11 +38,11 @@ LONG["elisedd"] = dict(
         "## The Pillar of Eliseg",
         "In the ninth century Cyngen raised a tall round-shafted cross in a valley of Iâl in his great-grandfather’s memory, and carved on it a long Latin inscription. It begins: ‘Concenn son of Cattell, Cattell son of Brohcmail, Brohcmail son of Eliseg, Eliseg son of Guoillauc. Concenn therefore being great-grandson of Eliseg erected this stone to his great-grandfather Eliseg.’ It traces the line of Powys back to Gwrtheyrn and to Macsen Wledig, and it asks: ‘Whoever repeats the writing let him give a blessing over the soul of Eliseg.’[[cite:g50-cisp-eliseg,g12-cadw-eliseg]]",
         "## A cross that gave its name",
-        "The cross gave its name to the valley, Pant y Groes, and to the abbey that Madog ap Gruffudd Maelor, prince of Powys, founded there in 1201, Valle Crucis, the valley of the cross. It was thrown down in the Civil War, but Edward Lhuyd had copied the inscription in 1696, and it was set up again in 1779. Digging beneath it between 2010 and 2012, archaeologists from Bangor and Chester found that it stands on a cairn of stones of the Early Bronze Age, so that Cyngen set his forefather’s memorial on a place that was already ancient.[[cite:pk-cyngen-dwb,lp-eliseg-coflein,lp-vallecrucis-coflein,g10-bangor-eliseg]]",
+        "The cross gave its name to the valley, Pant y Groes, and to the abbey beside it, Valle Crucis, the valley of the cross. It was thrown down in the Civil War, but Edward Lhuyd had copied the inscription in 1696, and it was set up again in 1779. Digging beneath it between 2010 and 2012, archaeologists from Bangor and Chester found that it stands on a cairn of stones of the Early Bronze Age, so that Cyngen set his forefather’s memorial on a place that was already ancient.[[cite:pk-cyngen-dwb,lp-eliseg-coflein,lp-vallecrucis-coflein,g10-bangor-eliseg]]",
     ],
     cy=[
         "Roedd Elisedd ap Gwylog yn frenin Powys yn yr wythfed ganrif a ymladdodd yn erbyn y Saeson ac adennill ei deyrnas oddi arnynt. Gan mlynedd ar ei ôl cododd ei or-ŵyr Cyngen groes garreg fawr er anrhydedd iddo ger Llangollen, ac mae copi Edward Lhuyd o’r arysgrif ar Biler Eliseg, sy’n dal i sefyll ar ei dwmpath yn nyffryn Glyn y Groes, wedi bod yn sylfaen i bob dealltwriaeth o hanes cynnar teyrnas Powys.[[cite:g50-lloyd1-powys,pk-cyngen-dwb,g12-cadw-eliseg]]",
-        "|| Pryd | Bu farw tua 755",
+        "|| Pryd | Yr wythfed ganrif",
         "|| Teyrnas | Powys",
         "|| Ei dad | Gwylog ap Beli",
         "|| Ei fab | Brochfael",
@@ -56,7 +56,7 @@ LONG["elisedd"] = dict(
         "## Piler Eliseg",
         "Yn y nawfed ganrif cododd Cyngen groes dal â choes gron mewn dyffryn yn Iâl er cof am ei hen daid, a cherfio arni arysgrif Ladin hir. Mae’n dechrau: ‘Concenn fab Cattell, Cattell fab Brohcmail, Brohcmail fab Eliseg, Eliseg fab Guoillauc. Concenn felly, gor-ŵyr Eliseg, a gododd y maen hwn i’w hen daid Eliseg.’ Mae’n olrhain llinach Powys yn ôl at Wrtheyrn ac at Facsen Wledig, ac mae’n gofyn: ‘Pwy bynnag a ailadrodda’r ysgrifen, rhodded fendith ar enaid Eliseg.’[[cite:g50-cisp-eliseg,g12-cadw-eliseg]]",
         "## Croes a roddodd ei henw",
-        "Rhoddodd y groes ei henw i’r dyffryn, Pant y Groes, ac i’r abaty a sefydlodd Madog ap Gruffudd Maelor, tywysog Powys, yno yn 1201, Glyn y Groes. Fe’i bwriwyd i lawr yn y Rhyfel Cartref, ond roedd Edward Lhuyd wedi copïo’r arysgrif yn 1696, a chodwyd hi eto yn 1779. Wrth gloddio oddi tani rhwng 2010 a 2012, canfu archaeolegwyr o Fangor a Chaer ei bod yn sefyll ar garnedd o gerrig o’r Oes Efydd Gynnar, fel bod Cyngen wedi gosod cofeb ei gyndad ar le a oedd eisoes yn hynafol.[[cite:pk-cyngen-dwb,lp-eliseg-coflein,lp-vallecrucis-coflein,g10-bangor-eliseg]]",
+        "Rhoddodd y groes ei henw i’r dyffryn, Pant y Groes, ac i’r abaty gerllaw, Glyn y Groes. Fe’i bwriwyd i lawr yn y Rhyfel Cartref, ond roedd Edward Lhuyd wedi copïo’r arysgrif yn 1696, a chodwyd hi eto yn 1779. Wrth gloddio oddi tani rhwng 2010 a 2012, canfu archaeolegwyr o Fangor a Chaer ei bod yn sefyll ar garnedd o gerrig o’r Oes Efydd Gynnar, fel bod Cyngen wedi gosod cofeb ei gyndad ar le a oedd eisoes yn hynafol.[[cite:pk-cyngen-dwb,lp-eliseg-coflein,lp-vallecrucis-coflein,g10-bangor-eliseg]]",
     ],
     refs=[LLOYD, CHARLES_EDWARDS, BARTRUM_EWGT],
 )

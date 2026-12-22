@@ -530,7 +530,7 @@ ADD["person:enid"] = dict(
     ],
     cy=[
         "## Pen y carw",
-        "Dechreuodd anrhydedd Enid yn llys Arthur gyda hela brenhinol. Roedd Gwenhwyfar wedi barnu na roddid pen y carw gwyn i neb nes dychwelyd Geraint, a phan ddaeth ef ag Enid i Gaerllion dywedodd y frenhines fod dyma achlysur addas i’w roi. Rhodder ef, meddai, yng nghyfieithiad Saesneg Arglwyddes Charlotte Guest, i Enid ferch Ynywl, y forwyn enwocaf, gan nad oedd rhyngddi hi a neb yno ddim ond cariad a chyfeillgarwch. Cymeradwyodd Arthur a’r holl lys, rhoddwyd y pen i Enid, ac o’r dydd hwnnw tyfodd ei bri ac roedd ei chyfeillion yn fwy na chynt.[[cite:f33c-guest-geraint]]",
+        "Dechreuodd anrhydedd Enid yn llys Arthur gyda hela brenhinol. Roedd Gwenhwyfar wedi barnu na roddid pen y carw gwyn i neb nes dychwelyd Geraint, a phan ddaeth ef ag Enid i Gaerllion dywedodd y frenhines mai dyma achlysur addas i’w roi. Rhodder ef, meddai, yng nghyfieithiad Saesneg yr Arglwyddes Charlotte Guest, i Enid ferch Ynywl, y forwyn enwocaf, gan nad oedd rhyngddi hi a neb yno ddim ond cariad a chyfeillgarwch. Cymeradwyodd Arthur a’r holl lys, rhoddwyd y pen i Enid, ac o’r dydd hwnnw tyfodd ei bri ac roedd ei chyfeillion yn fwy na chynt.[[cite:f33c-guest-geraint]]",
         "## Y Brenin Bychan",
         "Ar y ffordd hir daeth cyfaill i’w cynorthwyo. Marchogodd Gwiffred Petit, y Brenin Bychan, atynt pan glywodd fod Geraint mewn helynt, gosod Enid ar farch un o’i yswain, a mynd â’r ddau i lys perthynas iddo, lle croesawyd hwy’n llawen a daeth meddygon i iacháu clwyfau Geraint.[[cite:f33c-guest-geraint]]",
         "## Cae niwl",

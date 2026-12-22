@@ -185,7 +185,7 @@ CITES["am2b-geof-charge"] = dict(short=("Geoffrey of Monmouth", "Sieffre o Fynwy
 
 LONG["gwenhwyfar"] = dict(
     en=[
-        "Gwenhwyfar was the wife of King Arthur and queen of the Britons. She is named in the oldest Welsh tale of Arthur, Culhwch and Olwen, in the Triads and in an old dialogue poem in which she speaks with Melwas, the king who carried her off, and from Wales her name passed into the stories of Europe, as Guenevere and Guinevere in English.[[cite:g65-wcd-gwenhwyfar,g65-cul-gwenhwyfar,g65-tri-gwenhwyfar,g65-mj-melwas,g65-geoffrey-anna]]",
+        "Gwenhwyfar was the wife of King Arthur and queen of the Britons. She is named in the oldest Welsh story of Arthur, Culhwch and Olwen, in the Triads and in an old dialogue poem in which she speaks with Melwas, the king who carried her off, and from Wales her name passed into the stories of Europe, as Guenevere and Guinevere in English.[[cite:g65-wcd-gwenhwyfar,g65-cul-gwenhwyfar,g65-tri-gwenhwyfar,g65-mj-melwas,g65-geoffrey-anna]]",
         "|| When | Age of Arthur",
         "|| Husband | King Arthur",
         "|| Father | Gogfran Gawr, by the Triads",
@@ -193,7 +193,7 @@ LONG["gwenhwyfar"] = dict(
         "|| Sister | Gwenhwyfach",
         "|| Her name today | Guinevere, Jennifer",
         "## Queen in the Welsh stories",
-        "Gwenhwyfar appears in Culhwch and Olwen, the earliest full-length Welsh tale of Arthur, as ‘the first lady of this Island’, together with her sister Gwenhwyfach, and she is at Arthur’s court in the romances of Owain, Peredur and Geraint. An old series of englynion, once called the Conversation of Arthur and Gwenhwyfar and now known as the Dialogue of Melwas and Gwenhwyfar, keeps a part of an early text about her.[[cite:g65-wcd-gwenhwyfar,g65-owain,g65-peredur1,g65-gereint,g65-mj-melwas]]",
+        "Gwenhwyfar appears in Culhwch and Olwen, the earliest full-length Welsh story of Arthur, as ‘the first lady of this Island’, together with her sister Gwenhwyfach, and she is at Arthur’s court in the romances of Owain, Peredur and Geraint. An old series of englynion, once called the Conversation of Arthur and Gwenhwyfar and now known as the Dialogue of Melwas and Gwenhwyfar, keeps a part of an early text about her.[[cite:g65-wcd-gwenhwyfar,g65-owain,g65-peredur1,g65-gereint,g65-mj-melwas]]",
         "## The three Gwenhwyfars",
         "The Triads keep a puzzle about her. One triad names three Gwenhwyfars as the three great queens of Arthur: the daughter of Cywryd of Gwent, the daughter of Gwythyr son of Greidiawl, and the daughter of Gogfran Gawr. Another names only the daughter of Gogfran Gawr, and it is as his daughter that Wales has mostly remembered her. The first of the three ties her to Gwent, the heart of Arthur’s kingdom in Welsh tradition.[[cite:g65-tri-gwenhwyfar,g65-wcd-gwenhwyfar]]",
         "## Her Three Fathers",
@@ -215,7 +215,7 @@ LONG["gwenhwyfar"] = dict(
         "## Gwenhwyfar and Gwenhwyfach",
         "Welsh tradition remembers her sister, Gwenhwyfach, and the quarrel between them. The Triads count the blow that Gwenhwyfach struck Gwenhwyfar among the Three Harmful Blows of the Island of Britain, because the quarrel it began was believed to have led in the end to the battle of Camlan.[[cite:g65-tri-gwenhwyfar,g65-wcd-gwenhwyfar]]",
         "## Carried off by Melwas",
-        "One of the oldest stories told of her is in the Life of Gildas by Caradog of Llancarfan. Melwas, ruler of the Summer Country, carried the queen off, and Arthur came against him to win her back, until Gildas made peace between them. The text of her being taken away and won back became one of the best loved in all the stories of Arthur, told in Wales and retold by Chrétien de Troyes in France.[[cite:g65-camelot-melwas,g65-mj-melwas]]",
+        "One of the oldest stories told of her is in the Life of Gildas by Caradog of Llancarfan. Melwas, ruler of the Summer Country, carried the queen off, and Arthur came against him to win her back, until Gildas made peace between them. The story of her being taken away and won back became one of the best loved in all the stories of Arthur, told in Wales and retold by Chrétien de Troyes in France.[[cite:g65-camelot-melwas,g65-mj-melwas]]",
         "## In Geoffrey’s History",
         "Geoffrey of Monmouth calls her the most beautiful of all the ladies of the island, born of a noble Roman family and brought up in the household of Cadwr, lord of Cornwall. He says that she ended her days in the religious life, taking the veil among the nuns at Caerllion on Usk.[[cite:g65-geoffrey-anna]]",
         "## Crowned at Caerleon",
@@ -831,7 +831,7 @@ LONG["geraint-fab-erbin"] = dict(
         "## Geraint and Enid",
         "In the romance of Geraint and Enid Geraint is one of Arthur’s men at Caerllion. He wins the love of the beautiful Enid, and when his ageing father Erbin sends to ask for him he comes home to rule his father’s lands. After long adventures that prove her faithfulness and his courage, the two prove their worth to each other. In the nineteenth century Alfred Tennyson, who knew the Welsh text through Lady Charlotte Guest’s Mabinogion, made it into two of his Idylls of the King, The Marriage of Geraint and Geraint and Enid.[[cite:g65-gereint,g65-camelot-enid]]",
         "## Saint Geraint",
-        "The Life of Saint Teilo records that when the Yellow Plague was sweeping Britain, Teilo and his people crossed Cornwall on their way to Brittany, and King Geraint received them with every honour and made Teilo his confessor. Teilo promised that the king would not die until he had received the Sacrament from his hand, and seven years and seven months later he came back to the harbour of Din Gerein to give it to him. Geraint was counted holy too. The church of Gerrans near Falmouth in Cornwall is his, his feast is kept on 10 August, and tradition says he lies buried under Carne Beacon, with a golden boat and silver oars.[[cite:g65-wcd-geraint,g28-teilo-life]]",
+        "The Life of Saint Teilo records that when the Yellow Plague was sweeping Britain, Teilo and his people crossed Cornwall on their way to Brittany, and King Geraint received them with every honour and made Teilo his confessor. Teilo promised that the king would not die until he had received the Sacrament from his hand, and seven years and seven months later he came back to the harbour of Din Gerein to give it to him. Geraint was counted holy too, and the church of Gerrans near Falmouth bears his name.[[cite:g65-wcd-geraint,g28-teilo-life]]",
     ],
     cy=[
         "Roedd Geraint fab Erbin yn frenin ar Frythoniaid Dumnonia, gwlad Dyfnaint a Chernyw, ac yn arwr i’r Cymry mewn cerdd a chwedl. Mae hen gerdd Gymraeg yn ei gofio’n syrthio mewn brwydr yn Llongborth ac Arthur yno yn yr ymladd, mae’r Trioedd yn ei gyfrif ymhlith Tri Llynghesydd Ynys Prydain, ac ef yw arwr Geraint ac Enid, un o Dair Rhamant y Mabinogion. Mae’r Cernywiaid yn cofio Brenin Geraint sanctaidd a groesawodd Sant Teilo ar ei ffordd i Lydaw.[[cite:g65-wcd-geraint,g65-llongborth,g65-gereint,g28-teilo-life]]",
@@ -849,7 +849,7 @@ LONG["geraint-fab-erbin"] = dict(
         "## Geraint ac Enid",
         "Yn rhamant Geraint ac Enid mae Geraint yn un o wŷr Arthur yng Nghaerllion. Mae’n ennill cariad yr hardd Enid, a phan yw ei dad oedrannus Erbin yn anfon amdano daw adref i reoli tiroedd ei dad. Wedi anturiaethau hir sy’n profi ei ffyddlondeb hi a’i ddewrder ef, mae’r ddau’n profi eu gwerth i’w gilydd. Yn y bedwaredd ganrif ar bymtheg gwnaeth Alfred Tennyson, a adwaenai’r chwedl Gymraeg drwy Fabinogion yr Arglwyddes Charlotte Guest, ddwy o’i Idylls of the King ohoni, The Marriage of Geraint a Geraint and Enid.[[cite:g65-gereint,g65-camelot-enid]]",
         "## Sant Geraint",
-        "Mae Buchedd Sant Teilo yn adrodd, pan oedd y Fad Felen yn ysgubo drwy Brydain, i Deilo a’i bobl groesi Cernyw ar eu ffordd i Lydaw, ac i’r Brenin Geraint eu derbyn â phob anrhydedd a gwneud Teilo yn gyffeswr iddo. Addawodd Teilo na fyddai’r brenin farw nes derbyn y Sacrament o’i law ef, a saith mlynedd a saith mis yn ddiweddarach daeth yn ôl i harbwr Din Gerein i’w roi iddo. Cyfrifid Geraint yn sanctaidd hefyd. Ef biau eglwys Gerrans ger Falmouth yng Nghernyw, cedwir ei ŵyl ar 10 Awst, a dywed traddodiad ei fod wedi ei gladdu dan Carne Beacon, gyda bad aur a rhwyfau arian.[[cite:g65-wcd-geraint,g28-teilo-life]]",
+        "Mae Buchedd Sant Teilo yn adrodd, pan oedd y Fad Felen yn ysgubo drwy Brydain, i Deilo a’i bobl groesi Cernyw ar eu ffordd i Lydaw, ac i’r Brenin Geraint eu derbyn â phob anrhydedd a gwneud Teilo yn gyffeswr iddo. Addawodd Teilo na fyddai’r brenin farw nes derbyn y Sacrament o’i law ef, a saith mlynedd a saith mis yn ddiweddarach daeth yn ôl i harbwr Din Gerein i’w roi iddo. Cyfrifid Geraint yn sanctaidd hefyd, ac mae eglwys Gerrans ger Falmouth yn dwyn ei enw.[[cite:g65-wcd-geraint,g28-teilo-life]]",
     ],
     refs=[MABINOGION, TRIADS, BROMWICH_ARTHUR, BARING],
 )
@@ -872,7 +872,7 @@ LONG["enid"] = dict(
         "## The long road",
         "Geraint woke, and mistook her words, thinking she loved another. He ordered Enid to put on her worst riding-dress and ride before him on a long and dangerous journey, and forbade her to speak one word to him. Again and again on that road she saw armed men waiting to fall upon her husband, and every time, fearing more for him than for herself, she broke his command and warned him. Every time Geraint fought and won.[[cite:g65-gereint]]",
         "## Love proved",
-        "By the end of the road Enid’s faithfulness was proved, and Geraint’s courage too, and the two proved their worth to each other. The text is kept in the White Book of Rhydderch and the Red Book of Hergest, and its French counterpart is Chrétien de Troyes’ Erec and Enide. Enid’s father is named in no other text, but this one gave Enid a lasting place in Welsh literature, and a late triad counts her among the Three Splendid Maidens of Arthur’s court.[[cite:g65-camelot-enid,g65-wcd-enid,g65-wcd-geraint]]",
+        "By the end of the road Enid’s faithfulness and Geraint’s courage had both been proved, each to the other. The text is kept in the White Book of Rhydderch and the Red Book of Hergest, and its French counterpart is Chrétien de Troyes’ Erec and Enide. Her father’s name, Ynywl, is found in no other text. The story gave Enid a lasting place in Welsh literature, and a late triad counts her among the Three Splendid Maidens of Arthur’s court.[[cite:g65-camelot-enid,g65-wcd-enid,g65-wcd-geraint]]",
         "## Tennyson’s Enid",
         "In 1859 Alfred Tennyson published the story as a poem called simply ‘Enid’, one of the first four Idylls of the King, and later divided it into The Marriage of Geraint and Geraint and Enid. He took it from the Welsh text, which he knew from Lady Charlotte Guest’s Mabinogion, and made it a tribute to faithful married love.[[cite:g65-camelot-enid]]",
     ],
@@ -890,7 +890,7 @@ LONG["enid"] = dict(
         "## Y ffordd hir",
         "Deffrodd Geraint, a chamddeall ei geiriau, gan dybio ei bod yn caru un arall. Gorchmynnodd i Enid wisgo ei gwisg farchogaeth waethaf a marchogaeth o’i flaen ar daith hir a pheryglus, a gwaharddodd hi rhag dweud un gair wrtho. Dro ar ôl tro ar y ffordd honno gwelodd wŷr arfog yn aros i ymosod ar ei gŵr, a bob tro, gan ofni mwy drosto ef na throsti’i hun, torrodd ei orchymyn a’i rybuddio. Bob tro ymladdodd Geraint ac ennill.[[cite:g65-gereint]]",
         "## Cariad wedi ei brofi",
-        "Erbyn diwedd y ffordd roedd ffyddlondeb Enid wedi ei brofi, a dewrder Geraint hefyd, a phrofodd y ddau eu gwerth i’w gilydd. Cedwir y chwedl yn Llyfr Gwyn Rhydderch a Llyfr Coch Hergest, a’i chymar Ffrangeg yw Erec et Enide Chrétien de Troyes. Ni enwir tad Enid mewn unrhyw chwedl arall, ond rhoddodd hon le parhaol i Enid yn llenyddiaeth Cymru, ac mae triawd diweddar yn ei chyfrif ymhlith Tair Rhiain Ardderchog llys Arthur.[[cite:g65-camelot-enid,g65-wcd-enid,g65-wcd-geraint]]",
+        "Erbyn diwedd y ffordd roedd ffyddlondeb Enid a dewrder Geraint ill dau wedi eu profi, y naill i’r llall. Cedwir y chwedl yn Llyfr Gwyn Rhydderch a Llyfr Coch Hergest, a’i chymar Ffrangeg yw Erec et Enide Chrétien de Troyes. Ni cheir enw ei thad, Ynywl, mewn unrhyw chwedl arall. Rhoddodd y chwedl hon le parhaol i Enid yn llenyddiaeth Cymru, ac mae triawd diweddar yn ei chyfrif ymhlith Tair Rhiain Ardderchog llys Arthur.[[cite:g65-camelot-enid,g65-wcd-enid,g65-wcd-geraint]]",
         "## Enid Tennyson",
         "Yn 1859 cyhoeddodd Alfred Tennyson y stori fel cerdd o’r enw syml ‘Enid’, un o bedair gyntaf Idylls of the King, ac yn ddiweddarach rhannodd hi yn The Marriage of Geraint a Geraint and Enid. Cymerodd hi o’r chwedl Gymraeg, a adwaenai o Fabinogion yr Arglwyddes Charlotte Guest, a’i gwneud yn deyrnged i gariad priodasol ffyddlon.[[cite:g65-camelot-enid]]",
     ],
@@ -953,7 +953,7 @@ CITES["ps-gwyn-cy"] = src("Wicipedia", "Wicipedia", "Gwyn ap Nudd", "Welsh Wikip
 
 LONG["gwyn-ap-nudd"] = dict(
     en=[
-        "Gwyn ap Nudd is the king of the Tylwyth Teg, the Fair Folk of Wales, and lord of Annwn, the other world. In the oldest Welsh tale of Arthur the great boar Twrch Trwyth cannot be hunted without him; in the Black Book of Carmarthen he comes ‘from the field, and the great clashing of arms’, a witness of the deaths of heroes; and in later Welsh lore he leads the hounds of Annwn and fetches the fallen to his own realm.[[cite:g65-wcd-gwyn,g45-mj-bbc33]]",
+        "Gwyn ap Nudd is the king of the Tylwyth Teg, the Fair Folk of Wales, and lord of Annwn, the other world. In the oldest Welsh story of Arthur the great boar Twrch Trwyth cannot be hunted without him; in the Black Book of Carmarthen he comes ‘from the field, and the great clashing of arms’, a witness of the deaths of heroes; and in later Welsh lore he leads the hounds of Annwn and fetches the fallen to his own realm.[[cite:g65-wcd-gwyn,g45-mj-bbc33]]",
         "|| When | Age of Arthur",
         "|| Father | Nudd",
         "|| Brother | Edern son of Nudd",
@@ -970,10 +970,10 @@ LONG["gwyn-ap-nudd"] = dict(
         "## King of the Fair Folk",
         "In the later lore of Wales Gwyn is king of Annwn and of the Tylwyth Teg; he fetches the fallen to his own realm, and he is the leader of Cŵn Annwn, the hounds of the other world, also called Cŵn Bendith y Mamau. Above all he is Gwyn the magic huntsman. The Life of Saint Collen tells how the saint was summoned three times to meet Gwyn, King of Annwn and of the Fairies, on the top of a hill, and found there a fair castle and the king in a golden chair; Collen would not eat, but threw holy water over them, and all of it vanished from his sight.[[cite:g65-wcd-gwyn]]",
         "## In the poets’ songs",
-        "Dafydd ap Gwilym, the great poet of the fourteenth century, knew Gwyn well. He called the owl the bird of Gwyn ap Nudd, and when he rode one night into a turf bog on a mountain he called it the fishpond of Gwyn ap Nudd. In the twentieth century Elfed’s lyric ‘Gwyn ap Nudd’ became one of his best-loved poems, and Gwyn ap Nudd still rides through the poetry of Wales.[[cite:g65-wcd-gwyn,g65-dwb-elfed]]",
+        "Dafydd ap Gwilym, the great poet of the fourteenth century, knew Gwyn well. He called the owl the bird of Gwyn ap Nudd, and when he rode one night into a turf bog on a mountain he called it the fishpond of Gwyn ap Nudd. Elfed’s lyric ‘Gwyn ap Nudd’, from his Caniadau of 1895 and 1901, became one of his best-loved poems, and Gwyn ap Nudd still rides through the poetry of Wales.[[cite:g65-wcd-gwyn,g65-dwb-elfed]]",
     ],
     cy=[
-        "Gwyn ap Nudd yw brenin y Tylwyth Teg ac arglwydd Annwn, yr arallfyd. Yn y chwedl Gymraeg hynaf am Arthur ni ellir hela’r baedd mawr Twrch Trwyth hebddo; yn Llyfr Du Caerfyrddin daw ‘o’r maes a gwrthdaro mawr yr arfau’, yn dyst i farwolaeth arwyr; ac yn llên gwerin ddiweddarach Cymru mae’n arwain Cŵn Annwn ac yn cyrchu’r meirw i’w deyrnas ei hun.[[cite:g65-wcd-gwyn,g45-mj-bbc33]]",
+        "Gwyn ap Nudd yw brenin y Tylwyth Teg ac arglwydd Annwn, yr arallfyd. Yn y stori Gymraeg hynaf am Arthur ni ellir hela’r baedd mawr Twrch Trwyth hebddo; yn Llyfr Du Caerfyrddin daw ‘o’r maes a gwrthdaro mawr yr arfau’, yn dyst i farwolaeth arwyr; ac yn llên gwerin ddiweddarach Cymru mae’n arwain Cŵn Annwn ac yn cyrchu’r meirw i’w deyrnas ei hun.[[cite:g65-wcd-gwyn,g45-mj-bbc33]]",
         "|| Pryd | Oes Arthur",
         "|| Ei dad | Nudd",
         "|| Brawd | Edern fab Nudd",
@@ -990,7 +990,7 @@ LONG["gwyn-ap-nudd"] = dict(
         "## Brenin y Tylwyth Teg",
         "Yn llên gwerin ddiweddarach Cymru Gwyn yw brenin Annwn a’r Tylwyth Teg; mae’n cyrchu’r meirw i’w deyrnas ei hun, ac ef yw arweinydd Cŵn Annwn, cŵn yr arallfyd, a elwir hefyd yn Gŵn Bendith y Mamau. Yn anad dim ef yw Gwyn yr heliwr hud. Mae Buchedd Sant Collen yn adrodd sut y gwysiwyd y sant deirgwaith i gyfarfod â Gwyn, Brenin Annwn a’r Tylwyth Teg, ar ben bryn, a chael yno gastell teg a’r brenin mewn cadair aur; ni fynnai Collen fwyta, ond taflodd ddŵr swyn drostynt, a diflannodd y cwbl o’i olwg.[[cite:g65-wcd-gwyn]]",
         "## Yng nghaneuon y beirdd",
-        "Roedd Dafydd ap Gwilym, bardd mawr y bedwaredd ganrif ar ddeg, yn adnabod Gwyn yn dda. Galwodd y dylluan yn aderyn Gwyn ap Nudd, a phan farchogodd un noson i fawnog ar fynydd galwodd hi’n bysgodlyn Gwyn ap Nudd. Yn yr ugeinfed ganrif daeth telyneg Elfed, ‘Gwyn ap Nudd’, yn un o’i gerddi mwyaf poblogaidd, ac mae Gwyn ap Nudd yn dal i farchogaeth drwy farddoniaeth Cymru.[[cite:g65-wcd-gwyn,g65-dwb-elfed]]",
+        "Roedd Dafydd ap Gwilym, bardd mawr y bedwaredd ganrif ar ddeg, yn adnabod Gwyn yn dda. Galwodd y dylluan yn aderyn Gwyn ap Nudd, a phan farchogodd un noson i fawnog ar fynydd galwodd hi’n bysgodlyn Gwyn ap Nudd. Daeth telyneg Elfed, ‘Gwyn ap Nudd’, o’i Ganiadau (1895 a 1901), yn un o’i gerddi mwyaf poblogaidd, ac mae Gwyn ap Nudd yn dal i farchogaeth drwy farddoniaeth Cymru.[[cite:g65-wcd-gwyn,g65-dwb-elfed]]",
     ],
     refs=[MABINOGION, BROMWICH_ARTHUR, TRIADS],
 )

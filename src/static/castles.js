@@ -232,7 +232,8 @@
     if (d.b) h += "<dt>" + bi("Built by", "Codwyd gan") + "</dt><dd>" + bi(d.b, d.bc) + "</dd>";
     if (r[7]) h += "<dt>" + bi("When", "Pryd") + "</dt><dd>" + bi(r[7], cyDate(r[7])) + "</dd>";
     h += "<dt>" + bi("What it is", "Beth yw e") + "</dt><dd>" + bi(k[0], k[1]) + "</dd>";
-    h += "<dt>" + bi("Where", "Ble") + "</dt><dd>" + bi(D.la[r[8]][0], D.la[r[8]][1]) + "</dd>";
+    h += "<dt>" + bi("Where", "Ble") + "</dt><dd>" + (r[13] ? esc(r[13]) + ", " : "") + bi(D.la[r[8]][0], D.la[r[8]][1]) + "</dd>";
+    if (r[12]) h += "<dt>" + bi("Cadw number", "Rhif Cadw") + "</dt><dd>" + esc(r[12]) + "</dd>";
     if (you) h += "<dt>" + bi("From you", "O’ch lle chi") + "</dt><dd>" + Math.round(kmFrom(you.lat, you.lon, r[9], r[10]) * 0.621371) + " " + bi("miles", "milltir") + "</dd>";
     h += "</dl>";
     if (d.n) h += '<p class="cm-note">' + bi(d.n, d.nc) + "</p>";
@@ -268,7 +269,20 @@
     });
     if (allChip) { allChip.classList.toggle("on", !any); allChip.setAttribute("aria-pressed", !any); }
     if (chipRow) chipRow.classList.toggle("is-all", !any);
+    selOutside();
     drawLabels();
+  }
+  /* a chosen castle whose kind is filtered off loses its ring, and its card says so, so it never looks part of the
+     new choice (review list 3, no. 25, 22 Dec 2026) */
+  function selOutside() {
+    if (sel < 0) return;
+    var off = !shown[rows[sel][5]], note = card.querySelector(".cm-outside");
+    selRing.setAttribute("opacity", off ? 0 : 1); selHalo.setAttribute("opacity", off ? 0 : 1);
+    if (off && !note) {
+      note = document.createElement("p"); note.className = "cm-outside muted";
+      note.innerHTML = bi("This castle is outside the kinds you chose, so its pin is hidden.", "Mae’r castell hwn y tu allan i’r mathau a ddewisoch, felly mae ei bin ynghudd.");
+      var ph = card.querySelector(".cm-photo"); card.insertBefore(note, ph ? ph.nextSibling : card.firstChild);   // below the photo, which fills the card's top edge
+    } else if (!off && note) note.remove();
   }
   Array.prototype.forEach.call(document.querySelectorAll(".cm-chip[data-g]"), function (b) {
     b.addEventListener("click", function () {
@@ -282,7 +296,8 @@
   /* ---------- search ---------- */
   var q = document.getElementById("cm-q"), res = document.getElementById("cm-res");
   function norm(s) { return String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[’'`]/g, ""); }
-  var keys = rows.map(function (r) { return norm(r[1] + " " + r[2]); });
+  /* the monuments map also sends each Cadw number (r[12]) and community (r[13]): a number such as MG006 finds its place (no. 137) */
+  var keys = rows.map(function (r) { return norm(r[1] + " " + r[2] + (r[12] ? " " + r[12] : "")); });
   var hits = [], act = -1;
   // the results list has a name, the box says it opens it, and "no match" is a separate status message (outside audit, 28 Nov 2026)
   var resLab = function () { return cy() ? "Lleoedd sy’n cyfateb" : "Matching places"; };
@@ -291,32 +306,39 @@
   stat.hidden = true;
   res.parentNode.insertBefore(stat, res.nextSibling);
   q.setAttribute("role", "combobox"); q.setAttribute("aria-autocomplete", "list"); q.setAttribute("aria-controls", "cm-res"); q.setAttribute("aria-expanded", "false");
+  function clearAct() { Array.prototype.forEach.call(res.children, function (li) { li.classList.remove("act"); li.setAttribute("aria-selected", "false"); }); q.removeAttribute("aria-activedescendant"); }
   function openRes(on) { res.hidden = !on; q.setAttribute("aria-expanded", on ? "true" : "false"); if (!on) q.removeAttribute("aria-activedescendant"); }
   function showRes() {
     res.setAttribute("aria-label", resLab());
     var t = norm(q.value.trim());
     hits = [];
     if (t.length >= 2) {
-      for (var i = 0; i < N && hits.length < 60; i++) if (keys[i].indexOf(t) >= 0) hits.push(i);
-      hits.sort(function (a, b) { return (rows[b][11] - rows[a][11]) || (keys[a].indexOf(t) - keys[b].indexOf(t)); });
+      /* every match first, then the best eight: the exact English or Welsh name, then names that start with the words,
+         then the rest (review list 7, no. 128; it used to stop at 60 and could miss the very place typed) */
+      for (var i = 0; i < N; i++) if (keys[i].indexOf(t) >= 0) hits.push(i);
+      var rank = function (i) { var en = norm(rows[i][1]), cyn = norm(rows[i][2]); return en === t || cyn === t ? 0 : en.indexOf(t) === 0 || cyn.indexOf(t) === 0 ? 1 : 2; };
+      hits.sort(function (a, b) { return (rank(a) - rank(b)) || (rows[b][11] - rows[a][11]) || (keys[a].indexOf(t) - keys[b].indexOf(t)); });
       hits = hits.slice(0, 8);
     }
-    act = -1;
+    act = -1; q.removeAttribute("aria-activedescendant");
     if (!hits.length) { res.innerHTML = ""; openRes(false); stat.innerHTML = t.length >= 2 ? tx("none", "No castle by that name", "Dim castell o’r enw hwnnw") : ""; stat.hidden = t.length < 2; return; }
     stat.innerHTML = ""; stat.hidden = true;
-    res.innerHTML = hits.map(function (i, k) { var r = rows[i]; return '<li role="option" id="cm-o' + k + '" data-i="' + i + '" style="--gc:' + D.g[r[5]][2] + '"><i></i>' + bi(r[1], r[2]) + "<small>" + bi(D.la[r[8]][0], D.la[r[8]][1]) + "</small></li>"; }).join("");
+    res.innerHTML = hits.map(function (i, k) { var r = rows[i]; return '<li role="option" id="cm-o' + k + '" data-i="' + i + '" style="--gc:' + D.g[r[5]][2] + '"><i></i>' + bi(r[1], r[2]) + "<small>" + (r[13] ? esc(r[13]) + ", " : "") + bi(D.la[r[8]][0], D.la[r[8]][1]) + (r[12] ? " · " + esc(r[12]) : "") + "</small></li>"; }).join("");
     openRes(true);
   }
   q.addEventListener("input", showRes);
   q.addEventListener("keydown", function (ev) {
     if (ev.key === "ArrowDown" || ev.key === "ArrowUp") {
       if (!hits.length) return; ev.preventDefault();
+      if (res.hidden) { openRes(true); act = -1; }   // arrows reopen a dismissed list, starting fresh (no. 26)
       act = (act + (ev.key === "ArrowDown" ? 1 : -1) + hits.length) % hits.length;
       Array.prototype.forEach.call(res.children, function (li, k) { li.classList.toggle("act", k === act); li.setAttribute("aria-selected", k === act ? "true" : "false"); });
       q.setAttribute("aria-activedescendant", "cm-o" + act);
     } else if (ev.key === "Enter") {
-      ev.preventDefault(); var i = hits[act >= 0 ? act : 0]; if (i != null) pickHit(i);
-    } else if (ev.key === "Escape") { openRes(false); }
+      ev.preventDefault();
+      if (res.hidden) { if (hits.length) { openRes(true); act = -1; clearAct(); } return; }   // never pick from a dismissed list (no. 26)
+      var i = hits[act >= 0 ? act : 0]; if (i != null) pickHit(i);
+    } else if (ev.key === "Escape") { openRes(false); act = -1; clearAct(); }
   });
   res.addEventListener("click", function (ev) { var li = ev.target.closest("li[data-i]"); if (li) pickHit(+li.getAttribute("data-i")); });
   document.addEventListener("click", function (ev) { if (!ev.target.closest(".cm-search")) { openRes(false); stat.hidden = true; } });
@@ -344,12 +366,16 @@
       /* a fix rougher than 3 km is only a guess from the internet connection: never pretend to know (24 Nov 2026) */
       if ((p.coords.accuracy || 0) > 3000) return nearMsg("Sorry, I couldn’t find where you really are. Your device only made a rough guess from your internet connection. Turn on Location in your device’s settings, or pick a castle on the map instead.", "Mae’n ddrwg gen i, methais â chanfod ble rydych chi go iawn. Dim ond amcan bras o’ch cysylltiad rhyngrwyd a roddodd eich dyfais. Trowch Leoliad ymlaen yng ngosodiadau’ch dyfais, neu dewiswch gastell ar y map yn lle hynny.");
       you = { lat: p.coords.latitude, lon: p.coords.longitude };
-      var list = rows.map(function (r, i) { return [kmFrom(you.lat, you.lon, r[9], r[10]), i]; }).sort(function (a, b) { return a[0] - b[0]; }).slice(0, 10);
+      /* only the kinds chosen with the chips, with a way to widen it to every kind (review list 7, no. 130) */
+      var picked = Object.keys(pick).length > 0;
+      var list = rows.map(function (r, i) { return [kmFrom(you.lat, you.lon, r[9], r[10]), i]; }).filter(function (x) { return shown[rows[x[1]][5]]; }).sort(function (a, b) { return a[0] - b[0]; }).slice(0, 10);
+      if (!list.length) return nearMsg("None of the kinds you chose is on the map.", "Does dim un o’r mathau a ddewisoch ar y map.");
       var pt = project(you.lat, you.lon);
       youG.setAttribute("transform", "translate(" + pt.x + " " + pt.y + ")"); youG.setAttribute("opacity", 1);
       var h = '<p class="eyebrow">' + bi("Near you", "Yn agos atoch") + "</p><h2>" + tx("near", "The ten castles nearest to you", "Y deg castell agosaf atoch") + '</h2><ol class="cm-near">';
       list.forEach(function (x) { var r = rows[x[1]]; h += '<li><button type="button" class="cm-show" data-i="' + x[1] + '" style="--gc:' + D.g[r[5]][2] + '"><i></i>' + bi(r[1], r[2]) + "<small>" + (x[0] < 16 ? (x[0] * 0.621371).toFixed(1) : Math.round(x[0] * 0.621371)) + " " + bi("miles", "milltir") + "</small></button></li>"; });
       h += "</ol>";
+      if (picked) h += '<p class="muted">' + bi("Only the kinds you chose are listed.", "Dim ond y mathau a ddewisoch a restrir.") + ' <button type="button" class="linkish" data-near-all>' + bi("Show every kind", "Dangos pob math") + "</button></p>";
       if (list[0][0] > 60) h += '<p class="muted">' + tx("far", "You look to be a long way from Wales. Here are the nearest castles all the same.", "Mae’n ymddangos eich bod ymhell o Gymru. Dyma’r cestyll agosaf er hynny.") + "</p>";
       card.innerHTML = h;
       toMapView();
@@ -361,6 +387,7 @@
       nearMsg("I could not get your location. Check that Location is turned on and allowed for this site.", "Methais gael eich lleoliad. Gwiriwch fod Lleoliad ymlaen ac wedi’i ganiatáu i’r wefan hon.");
     }, { enableHighAccuracy: true, timeout: 20000, maximumAge: 0 });   // a real fix, not a cached rough guess (23 Nov 2026)
   });
+  card.addEventListener("click", function (ev) { if (ev.target.closest("[data-near-all]") && allChip) { allChip.click(); nearBtn.click(); } });
   function nearMsg(en, c) { card.innerHTML = '<p class="eyebrow">' + bi("Near you", "Yn agos atoch") + "</p><p>" + bi(en, c) + "</p>"; }
 
   /* ---------- surprise me ---------- */
@@ -380,6 +407,7 @@
     var b = ev.target.closest(".cm-show"); if (!b) return;
     var i = b.hasAttribute("data-i") ? +b.getAttribute("data-i") : byQ[b.getAttribute("data-q")];
     if (i == null) return;
+    if (b.tagName === "A") ev.preventDefault();   /* the county lists link to Cadw's record for readers without scripts (no. 139) */
     if (!shown[rows[i][5]]) document.querySelector('.cm-chip[data-g="' + rows[i][5] + '"]').click();
     if (!card.contains(b)) toMapView();
     select(i, true);

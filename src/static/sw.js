@@ -54,7 +54,7 @@ function keep(req, res) {
   if (!res || !res.ok || res.type !== "basic" || res.status !== 200) return Promise.resolve();
   const copy = res.clone();
   return caches.open(FILES).then((c) => c.put(req, copy).then(() => {
-    if (++puts % 25) return;
+    if (puts++ % 25) return;   // the first copy after the worker (re)starts checks the size too, then every 25th (review list 5, no. 89)
     return c.keys().then((ks) => Promise.all(ks.slice(0, Math.max(0, ks.length - MAX_FILES)).map((k) => c.delete(k))));
   })).catch(() => {}); // storage full or refused: the file still shows, it just isn't kept
 }
@@ -97,15 +97,23 @@ self.addEventListener("fetch", (e) => {
 function offlinePage(cy) {
   return caches.open(PAGES).then((c) => c.keys()).then((ks) => {
     const esc = (t) => t.replace(/[&<>"]/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[ch]);
-    const saved = ks.map((k) => new URL(k.url).pathname).filter((p) => !/\.(?:json|js|txt|xml)$/i.test(p) && p.startsWith(cy ? "/cy/" : "/") && (cy || !p.startsWith("/cy/")))
-      .slice(-40).reverse().map((p) => `<li><a href="${esc(p)}">${esc(decodeURIComponent(p))}</a></li>`).join("");
+    // the address as it was saved, with its ?filters, so a saved filtered list (/en/browse?kind=people) opens its own copy (outside review, Ifan 22 Dec 2026)
+    const all = ks.map((k) => { const u = new URL(k.url); return { k: k, p: u.pathname, a: u.pathname + u.search }; })
+      .filter((x) => !/\.(?:json|js|txt|xml)$/i.test(x.p) && x.p.startsWith(cy ? "/cy/" : "/") && (cy || !x.p.startsWith("/cy/"))).reverse();
+    // the newest 40 are named by their page titles, read from the saved copies; the rest are listed underneath (review list 7, no. 157)
+    const name = (x) => caches.match(x.k).then((r) => r ? r.text() : "").then((h) => { const m = /<title>([^<]*)<\/title>/i.exec(h); return m ? m[1].replace(/ · (History of Wales|Hanes Cymru)$/, "").replace(/&amp;/g, "&").replace(/&#39;|&rsquo;/g, "’") : ""; }).catch(() => "");
+    return Promise.all(all.slice(0, 40).map(name)).then((titles) => {
+    const li = (x, t) => `<li><a href="${esc(x.a)}">${esc(t || decodeURIComponent(x.a))}</a></li>`;
+    const rest = all.slice(40);
+    const saved = all.slice(0, 40).map((x, i) => li(x, titles[i])).join("") ;
     const T = cy
-      ? { t: "Dydy’r dudalen hon ddim wedi’i chadw i’w darllen all-lein", p: "Rydych chi all-lein, a dydych chi ddim wedi agor y dudalen hon o’r blaen ar y ddyfais hon, felly dydy hi ddim wedi’i chadw. Mae’r tudalennau rydych wedi’u darllen o’r blaen yn dal i agor. Mae angen cysylltiad o hyd ar gyfer y sain, y fideos, y mapiau 3D a’r chwilio.", r: "Rhoi cynnig arall arni", h: "Yr hafan", s: "Tudalennau sydd wedi’u cadw", l: "cy", home: "/cy/" }
-      : { t: "This page hasn’t been saved for offline reading", p: "You are offline, and this page has not been opened on this device before, so it was not saved. Pages you have read before still open. Audio, videos, the 3D tours and search still need a connection.", r: "Try again", h: "Home page", s: "Saved pages", l: "en", home: "/" };
+      ? { t: "Dydy’r dudalen hon ddim ar gael all-lein", p: "Rydych chi all-lein, a does dim copi o’r dudalen hon ar y ddyfais hon ar hyn o bryd: naill ai dydy hi ddim wedi’i hagor yma o’r blaen, neu fe’i clirwyd i wneud lle i dudalennau mwy diweddar. Mae’r tudalennau sydd wedi’u cadw isod yn dal i agor. Mae angen cysylltiad o hyd ar gyfer y fideos, y teithiau 3D a’r chwilio.", m: "Rhagor o dudalennau wedi’u cadw", r: "Rhoi cynnig arall arni", h: "Yr hafan", s: "Tudalennau sydd wedi’u cadw", l: "cy", home: "/cy/" }
+      : { t: "This page isn’t available offline", p: "You are offline, and there is no copy of this page on this device just now: either it hasn’t been opened here before, or it was cleared to make room for more recent pages. The saved pages below still open. Videos, the 3D tours and search still need a connection.", m: "More saved pages", r: "Try again", h: "Home page", s: "Saved pages", l: "en", home: "/" };
     const html = `<!doctype html><html lang="${T.l}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${T.t}</title>
 <style>body{font:17px/1.6 system-ui,sans-serif;max-width:40rem;margin:0 auto;padding:2rem 1rem;background:#fbf8f2;color:#1d1b18}h1{font-size:1.5rem;line-height:1.25}button,.b{display:inline-block;min-height:44px;padding:.6rem 1.2rem;margin:.3rem .5rem .3rem 0;border-radius:999px;border:2px solid #c8102e;font:inherit;cursor:pointer;text-decoration:none}button{background:#c8102e;color:#fff}.b{color:#c8102e;background:#fff}a{color:#a30d25}li{margin:.3rem 0}</style></head>
-<body><main><h1>${T.t}</h1><p>${T.p}</p><p><button type="button" onclick="location.reload()">${T.r}</button><a class="b" href="${T.home}">${T.h}</a></p>${saved ? `<h2>${T.s}</h2><ul>${saved}</ul>` : ""}</main></body></html>`;
+<body><main><h1>${T.t}</h1><p>${T.p}</p><p><button type="button" onclick="location.reload()">${T.r}</button><a class="b" href="${T.home}">${T.h}</a></p>${saved ? `<h2>${T.s}</h2><ul>${saved}</ul>` : ""}${rest.length ? `<details><summary>${T.m} (${rest.length})</summary><ul>${rest.map((x) => li(x, "")).join("")}</ul></details>` : ""}</main></body></html>`;
     return new Response(html, { status: 503, headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store" } });
+    });
   });
 }
 
@@ -114,7 +122,7 @@ let pagePuts = 0;
 function keepPage(req, res) {
   const copy = res.clone();
   return caches.open(PAGES).then((c) => c.put(req, copy).then(() => {
-    if (++pagePuts % 20) return;
+    if (pagePuts++ % 20) return;   // no. 89: checked straight after a restart, then every 20th
     return c.keys().then((ks) => {
       const old = ks.filter((k) => { const p = new URL(k.url).pathname; return p !== "/" && p !== "/cy/"; });
       return Promise.all(old.slice(0, Math.max(0, old.length - MAX_PAGES)).map((k) => c.delete(k)));
