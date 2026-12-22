@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-22", "Tombs and Standing Stones of Llŷn and Anglesey", "Beddau a Meini Hirion Llŷn a Môn",
+     "More Monuments of Wales: the Rhiw burial chambers, the great stone of Cilan Uchaf and the tall stones of Sarn Meyllteyrn and Llangwnadl in west Llŷn, the cromlech and standing stones of Four Crosses, and Pant-y-Saer and the Glyn chamber on the limestone above Benllech in Anglesey.",
+     "Rhagor o Henebion Cymru: siambrau claddu’r Rhiw, maen mawr Cilan Uchaf a meini tal Sarn Meyllteyrn a Llangwnnadl yng ngorllewin Llŷn, cromlech a meini hirion y Ffôr, a Phant-y-Saer a siambr y Glyn ar y garreg galch uwchben Benllech ym Môn.",
+     "place-tombs-and-stones-of-west-llyn.html"),
     ("2026-12-22", "Cairns, Circles and Cromlechs from Ardudwy to Eifionydd", "Carneddau, Cylchoedd a Chromlechi o Ardudwy i Eifionydd",
      "More Monuments of Wales: the long cairns of Carneddau Hengwm and the stones of Cerrig Arthur above Barmouth, Bachwen’s cup-marked capstone and St Beuno’s Well at Clynnog Fawr, and the burial chambers of Eifionydd from Ystum Cegid to Caer-Dynni by Criccieth.",
      "Rhagor o Henebion Cymru: carneddau hir Carneddau Hengwm a meini Cerrig Arthur uwchben Abermaw, maen capan Bachwen â’i bantiau a Ffynnon Beuno yng Nghlynnog Fawr, a siambrau claddu Eifionydd o Ystum Cegid i Gaer-Dynni ger Cricieth.",

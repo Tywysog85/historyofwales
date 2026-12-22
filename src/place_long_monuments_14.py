@@ -448,6 +448,8 @@ LONG["bachwen-and-the-monuments-of-clynnog"] = _page([
      "-> person-gwenfrewi.html | Santes Gwenfrewi"),
     ("-> place-trerceiri.html | Tre’r Ceiri",
      "-> place-trerceiri.html | Tre’r Ceiri"),
+    ("-> place-tombs-and-stones-of-four-crosses.html | The Cromlech and Standing Stones of Four Crosses",
+     "-> place-tombs-and-stones-of-four-crosses.html | Y Gromlech a Meini Hirion y Ffôr"),
     ("-> place-dinas-dinlle.html | Dinas Dinlle",
      "-> place-dinas-dinlle.html | Dinas Dinlle"),
     ("-> place-lligwy-burial-chamber.html | Lligwy Burial Chamber",
