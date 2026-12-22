@@ -144,7 +144,7 @@ ADD["person:dafydd-iwan"] = dict(
         "## Yng ngwasanaeth Plaid Cymru",
         "Roedd ei daid yn un o sylfaenwyr Plaid Cymru, a gwasanaethodd Dafydd Iwan y blaid am y rhan fwyaf o’i oes. Bu’n gadeirydd arni o 1982 hyd 1984, y blynyddoedd pan ysgrifennodd Yma o Hyd, ac yn llywydd arni wedyn.[[cite:g58-bbc-iwan-farewell]]",
         "## Noson y Wal Goch",
-        "Yn 2022 daeth y gân adref at y bobl. Ar gyfer gêm gynderfynol y gemau ail gyfle yn erbyn Awstria yn Stadiwm Dinas Caerdydd, y chwaraewyr eu hunain a ofynnodd i Dafydd Iwan ganu Yma o Hyd ychydig cyn y gic gyntaf.[[cite:g18-guardian-ymaohyd]] Canodd hi eto cyn y rownd derfynol yn erbyn Wcráin, ac wedi’r fuddugoliaeth 1–0 a anfonodd Gymru i’w Chwpan y Byd cyntaf ers 1958, safodd y tîm o flaen arwydd a ddywedai ‘Diolch i’r Wal Goch’ tra canai ef hi unwaith eto, gyda Gareth Bale yn y canol yn arwain y canu.[[cite:g18-wo-bale-ymaohyd]] Ddeugain mlynedd wedi iddo ei hysgrifennu i ddangos bod y Cymry yma o hyd, canodd stadiwm gyfan ei ateb yn ôl iddo.",
+        "Yn 2022 daeth y gân adref at y bobl. Ar gyfer gêm gynderfynol y gemau ail gyfle yn erbyn Awstria yn Stadiwm Dinas Caerdydd, y chwaraewyr eu hunain a ofynnodd i Ddafydd Iwan ganu Yma o Hyd ychydig cyn y gic gyntaf.[[cite:g18-guardian-ymaohyd]] Canodd hi eto cyn y rownd derfynol yn erbyn Wcráin, ac wedi’r fuddugoliaeth 1–0 a anfonodd Gymru i’w Chwpan y Byd cyntaf ers 1958, safodd y tîm o flaen arwydd a ddywedai ‘Diolch i’r Wal Goch’ tra canai ef hi unwaith eto, gyda Gareth Bale yn y canol yn arwain y canu.[[cite:g18-wo-bale-ymaohyd]] Ddeugain mlynedd wedi iddo ei hysgrifennu i ddangos bod y Cymry yma o hyd, canodd stadiwm gyfan ei ateb yn ôl iddo.",
     ],
 )
 

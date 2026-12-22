@@ -129,7 +129,7 @@ _c("f28c-dwb-meic", _DWB, "STEPHENS, MEIC (1938–2018), writer, editor and lite
 
 _c("f28c-lbs-cyndeyrn", _LBS, "vol. II (1908), pp. 231–232 and 240: S. Cyndeyrn (Kentigern)",
    ("S. Baring-Gould and J. Fisher, The Lives of the British Saints", "S. Baring-Gould a J. Fisher, The Lives of the British Saints"),
-   ("The materials for his Life: a fragment by an anonymous monk addressed to Hubert, bishop of Glasgow (1147–1164), breaking off "
+   ("The materials for his Life: a fragment by an anonymous monk addressed to Herbert, bishop of Glasgow (1147–1164), breaking off "
     "when Kentigern becomes a disciple of St Servan; a complete Life by Joscelyn of Furness, probably of 1180, addressed to Joscelyn, "
     "bishop of Glasgow, based on an earlier Glasgow Life and a document in Irish; a Life by John of Tynemouth based on Joscelyn; and "
     "a fragment of the early fourteenth century in the Red Book of St Asaph. Bishop Forbes makes him the contemporary of Columba, "
@@ -137,7 +137,7 @@ _c("f28c-lbs-cyndeyrn", _LBS, "vol. II (1908), pp. 231–232 and 240: S. Cyndeyr
     "of Arthur, ‘a Christian prince who combated in twelve battles Octa, the son, and Ebessa, the nephew of Hengest’. He died on a "
     "Sunday, in 603 according to some, 612 according to the Annales Cambriae; his day is 13 January, on which Sunday fell in 603 and "
     "614, and the first is preferred; he was buried where Glasgow cathedral now stands; in art he is shown with fish and ring.",
-    "Ffynonellau ei Fuchedd: darn gan fynach dienw i Hubert, esgob Glasgow (1147–1164); Buchedd gyflawn gan Joscelyn o Furness tua "
+    "Ffynonellau ei Fuchedd: darn gan fynach dienw i Herbert, esgob Glasgow (1147–1164); Buchedd gyflawn gan Joscelyn o Furness tua "
     "1180; Buchedd gan John o Tynemouth; a darn yn Llyfr Coch Llanelwy. Mae’r Esgob Forbes yn ei osod yn oes Dewi, Illtud, Samson a "
     "Theilo, ac oes Arthur, tywysog Cristnogol a ymladdodd ddeuddeg brwydr yn erbyn Octa ac Ebissa. Bu farw ar y Sul, yn 603 yn ôl "
     "rhai, 612 yn ôl Annales Cambriae; claddwyd ef lle mae eglwys gadeiriol Glasgow; fe’i darlunnir â physgodyn a modrwy."),
@@ -581,16 +581,16 @@ ADD["place:cofiwch-dryweryn"] = dict(
 ADD["person:cyndeyrn"] = dict(
     en=[
         "## The Lives of the Saint",
-        "Almost all that is told of Cyndeyrn comes from the Lives written of him from the twelfth century on. The oldest is a fragment by an unnamed monk, addressed to Hubert, bishop of Glasgow from 1147 to 1164, which breaks off when the young saint becomes a disciple of Saint Serf. The only complete Life was written by Joscelyn of Furness, probably about 1180, for Joscelyn, bishop of Glasgow, and he says he based it on an older Glasgow Life and on a book written in Irish. Another Life, by John of Tynemouth, follows Joscelyn, and a fragment compiled early in the fourteenth century is kept in the Red Book of St Asaph.[[cite:f28c-lbs-cyndeyrn]]",
+        "Almost all that is told of Cyndeyrn comes from the Lives written of him from the twelfth century on. The oldest is a fragment by an unnamed monk, addressed to Herbert, bishop of Glasgow from 1147 to 1164, which breaks off when the young saint becomes a disciple of Saint Serf. The only complete Life was written by Joscelyn of Furness, probably about 1180, for Joscelyn, bishop of Glasgow, and he says he based it on an older Glasgow Life and on a book written in Irish. Another Life, by John of Tynemouth, follows Joscelyn, and a fragment compiled early in the fourteenth century is kept in the Red Book of St Asaph.[[cite:f28c-lbs-cyndeyrn]]",
         "Bishop Forbes set him in the great age of the saints, the contemporary of Columba and of Serf, closely bound to the saints of Wales in the century of David, Illtud, Samson and Teilo. It was the time, too, of Arthur, ‘a Christian prince who combated in twelve battles Octa, the son, and Ebessa, the nephew of Hengest’, in their attempt to seize the land between Forth and Clyde.[[cite:f28c-lbs-cyndeyrn]]",
         "## The Boar by the Elwy",
         "The Lives tell how he came to Llanelwy. Cadwallon Lawhir, the father of Maelgwn Gwynedd, invited him into his lands and bade him choose any place he wished, and when Cyndeyrn saw a wild boar tearing up the turf near the river Elwy, he settled there.[[cite:aib-lbs-cyndeyrn]]",
         "Joscelyn fills the monastery with its 965 monks in three bands: three hundred to till the fields and tend the cattle, three hundred for the work of the house, and three hundred and sixty-five to keep the holy offices by day and by night.[[cite:aib-lbs-cyndeyrn]]",
         "## The North Door of Llanelwy",
         "When Rhydderch Hael called him home, Cyndeyrn would gladly have stayed at Llanelwy, but he felt that duty called him north. He made Asaph abbot and bishop after him and left the church by its north door, and that door was ever afterwards kept shut, save on the feast of Saint Asaph.[[cite:aib-lbs-cyndeyrn]]",
-        "His mother is remembered in Glasgow as well as he. Her name, Denw, daughter of Lleuddun Luyddog of Dinas Eiddyn, lives on as Tenew in St Enoch’s church and station.[[cite:aib-lbs-cyndeyrn]]",
+        "His mother is remembered in Glasgow as well as he. Her name, Denw, daughter of Lleuddun Luyddog of Dinas Eiddyn, lives on in St Enoch’s church and station, for Enoch is a later form of Tenew.[[cite:aib-lbs-cyndeyrn]]",
         "## A Sunday in January",
-        "He died on a Sunday. Some give the year as 603 and the Welsh Annals give 612; his day is 13 January, and Sunday fell on that day in 603 and in 614, so that one of those two years is most likely, and the Lives of the British Saints prefer 603. He was buried where the cathedral of Glasgow now stands, and in art he is shown with a fish and a ring.[[cite:f28c-lbs-cyndeyrn]]",
+        "He died on a Sunday. Some give the year as 603 and the Welsh Annals give 612; his day is 13 January, and Sunday fell on that day in 603 and in 614, so that one of those two years is most likely, and the Lives of the British Saints prefer 603. In art he is shown with a fish and a ring.[[cite:f28c-lbs-cyndeyrn]]",
         "So the grandson of Urien Rheged, who settled where a boar turned the turf by the Elwy, is honoured to this day in two lands: in the cathedral of Llanelwy, which his pupil Asaph kept after him, and in the great city on the Clyde that grew around his cell.",
     ],
     cy=[
@@ -602,9 +602,9 @@ ADD["person:cyndeyrn"] = dict(
         "Mae Joscelyn yn llenwi’r fynachlog â’i 965 o fynachod mewn tair mintai: tri chant i drin y caeau a gofalu am y gwartheg, tri chant at waith y tŷ, a thri chant chwe deg a phump i gadw’r gwasanaethau sanctaidd ddydd a nos.[[cite:aib-lbs-cyndeyrn]]",
         "## Drws y gogledd yn Llanelwy",
         "Pan alwodd Rhydderch Hael ef adref, byddai Cyndeyrn wedi aros yn llawen yn Llanelwy, ond teimlai fod dyletswydd yn ei alw i’r gogledd. Gwnaeth Asaff yn abad ac yn esgob ar ei ôl a gadael yr eglwys trwy ei drws gogleddol, a chadwyd y drws hwnnw ar gau byth wedyn, ac eithrio ar ŵyl Sant Asaff.[[cite:aib-lbs-cyndeyrn]]",
-        "Cofir ei fam yn Glasgow yn ogystal ag ef. Mae ei henw, Denw, merch Lleuddun Luyddog o Ddinas Eiddyn, yn byw fel Tenew yn eglwys a gorsaf St Enoch.[[cite:aib-lbs-cyndeyrn]]",
+        "Cofir ei fam yn Glasgow yn ogystal ag ef. Mae ei henw, Denw, merch Lleuddun Luyddog o Ddinas Eiddyn, yn byw yn eglwys a gorsaf St Enoch, gan mai ffurf ddiweddarach ar Tenew yw Enoch.[[cite:aib-lbs-cyndeyrn]]",
         "## Sul yn Ionawr",
-        "Bu farw ar y Sul. Mae rhai yn rhoi’r flwyddyn fel 603 ac Annales Cambriae yn rhoi 612; ei ddydd yw 13 Ionawr, a syrthiai’r Sul ar y dydd hwnnw yn 603 ac yn 614, fel mai un o’r ddwy flwyddyn hynny sydd debycaf, ac mae’r Lives of the British Saints yn ffafrio 603. Claddwyd ef lle saif eglwys gadeiriol Glasgow heddiw, ac mewn celf fe’i dangosir â physgodyn a modrwy.[[cite:f28c-lbs-cyndeyrn]]",
+        "Bu farw ar y Sul. Mae rhai yn rhoi’r flwyddyn fel 603 ac Annales Cambriae yn rhoi 612; ei ddydd yw 13 Ionawr, a syrthiai’r Sul ar y dydd hwnnw yn 603 ac yn 614, fel mai un o’r ddwy flwyddyn hynny sydd debycaf, ac mae’r Lives of the British Saints yn ffafrio 603. Mewn celf fe’i dangosir â physgodyn a modrwy.[[cite:f28c-lbs-cyndeyrn]]",
         "Felly mae ŵyr Urien Rheged, a ymsefydlodd lle trodd baedd y dywarchen ger afon Elwy, yn cael ei anrhydeddu hyd heddiw mewn dwy wlad: yn eglwys gadeiriol Llanelwy, a gadwodd ei ddisgybl Asaff ar ei ôl, ac yn y ddinas fawr ar lan Clud a dyfodd o gwmpas ei gell.",
     ],
 )
@@ -676,7 +676,7 @@ ADD["person:cynan"] = dict(
         "He had a gift for the grand occasion long before he reshaped the Gorsedd. He wrote and produced great pageants: the historical pageant in Conwy Castle in 1927, and those in Caernarfon Castle in 1929 and 1930.[[cite:f28c-dwb-cynan]]",
         "His most valuable gift to drama in Wales, the Dictionary says, came through his lectures to extramural classes and drama festivals, the plays he directed, sometimes acting in them himself, and his judging at the National Eisteddfod, both of new plays and of their performance. He translated John Masefield’s Good Friday and Norman Nicholson’s The Old Man of the Mountain, and he was for a time a tutor on a course for young actors run by Cwmni Theatr Cymru.[[cite:f28c-dwb-cynan]]",
         "## Reader of Welsh Plays",
-        "In 1931 he was made reader of Welsh plays for the Lord Chamberlain, and he held that post until stage censorship ended in 1968.[[cite:f28c-dwb-cynan]] The same year began his long service to adult learning: he left his pastorate to become regional tutor for Anglesey in the extramural department at Bangor, and from 1936 until 1960 he was staff tutor, teaching drama and Welsh literature. In 1937 he became joint secretary of the National Eisteddfod Council.[[cite:f28c-dwb-cynan]]",
+        "In 1931 he was made reader of Welsh plays for the Lord Chamberlain, and he held that post until stage censorship ended in 1968.[[cite:f28c-dwb-cynan]] In 1937 he became joint secretary of the National Eisteddfod Council.[[cite:f28c-dwb-cynan]]",
         "## Home in Llŷn and Môn",
         "He married Ellen J. Jones of Pwllheli in 1921, and they had a son and a daughter. After her death in 1962 he married Menna Meirion Jones of Valley, in Môn, in 1963.[[cite:f28c-dwb-cynan]]",
         "So the boy from Pwllheli, who once dreamed of a quiet cottage by the rocks of Aberdaron, gave his life to the stage and the Eisteddfod of his nation, and came to rest at last on Ynys Tysilio in the Menai Strait, the poet of Llŷn among the waters of Môn.",
@@ -689,7 +689,7 @@ ADD["person:cynan"] = dict(
         "Roedd ganddo ddawn at yr achlysur mawreddog ymhell cyn iddo ail-lunio’r Orsedd. Ysgrifennodd a chynhyrchodd basiantau mawr: y pasiant hanesyddol yng Nghastell Conwy yn 1927, a’r rhai yng Nghastell Caernarfon yn 1929 ac 1930.[[cite:f28c-dwb-cynan]]",
         "Ei rodd fwyaf gwerthfawr i’r ddrama yng Nghymru, medd y Bywgraffiadur, oedd ei ddarlithiau i ddosbarthiadau allanol a gwyliau drama, y dramâu a gyfarwyddodd, gan actio ynddynt ei hun weithiau, a’i feirniadu yn yr Eisteddfod Genedlaethol, ar ddramâu newydd ac ar eu perfformio. Cyfieithodd Good Friday John Masefield a The Old Man of the Mountain Norman Nicholson, a bu am gyfnod yn diwtor ar gwrs i actorion ifanc gan Gwmni Theatr Cymru.[[cite:f28c-dwb-cynan]]",
         "## Darllenydd dramâu Cymraeg",
-        "Yn 1931 fe’i penodwyd yn ddarllenydd dramâu Cymraeg i’r Arglwydd Siambrlen, a daliodd y swydd honno nes i sensoriaeth y llwyfan ddod i ben yn 1968.[[cite:f28c-dwb-cynan]] Yr un flwyddyn dechreuodd ei wasanaeth hir i addysg oedolion: gadawodd ei ofalaeth i fod yn diwtor rhanbarthol Môn yn adran allanol Bangor, ac o 1936 hyd 1960 bu’n diwtor staff, yn dysgu drama a llenyddiaeth Gymraeg. Yn 1937 daeth yn gyd-ysgrifennydd Cyngor yr Eisteddfod Genedlaethol.[[cite:f28c-dwb-cynan]]",
+        "Yn 1931 fe’i penodwyd yn ddarllenydd dramâu Cymraeg i’r Arglwydd Siambrlen, a daliodd y swydd honno nes i sensoriaeth y llwyfan ddod i ben yn 1968.[[cite:f28c-dwb-cynan]] Yn 1937 daeth yn gyd-ysgrifennydd Cyngor yr Eisteddfod Genedlaethol.[[cite:f28c-dwb-cynan]]",
         "## Cartref yn Llŷn a Môn",
         "Priododd Ellen J. Jones o Bwllheli yn 1921, a bu iddynt fab a merch. Wedi ei marw hi yn 1962 priododd Menna Meirion Jones o’r Fali, Môn, yn 1963.[[cite:f28c-dwb-cynan]]",
         "Felly rhoddodd y bachgen o Bwllheli, a freuddwydiodd unwaith am fwthyn tawel ger creigiau Aberdaron, ei oes i lwyfan ac Eisteddfod ei genedl, a daeth i orffwys o’r diwedd ar Ynys Tysilio yn Afon Menai, bardd Llŷn ymhlith dyfroedd Môn.",
