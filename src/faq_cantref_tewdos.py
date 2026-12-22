@@ -1,0 +1,30 @@
+"""Questions People Ask for Cantref Tewdos (the Cantrefi of Wales section, 22 Dec 2026), from the page's own text."""
+
+FAQ = {
+    "place-cantref-tewdos.html": [
+        ("What does the name Cantref Tewdos mean?",
+         "It means the cantref of Tewdos, that is of Theodosius. J. E. Lloyd noted that two of the three cantrefi of Brycheiniog, Cantref Selyf and Cantref Tewdos, bore the names of men, a sign that the kingdom had once been shared between heirs. An old note beside one list names Selyf, Tewdos and Einon as the three sons of Einon ap Gruffydd ab Elise.",
+         "Beth yw ystyr yr enw Cantref Tewdos?",
+         "Ei ystyr yw cantref Tewdos, sef Theodosius. Nododd J. E. Lloyd fod dau o dri chantref Brycheiniog, Cantref Selyf a Chantref Tewdos, yn dwyn enwau dynion, arwydd i’r deyrnas gael ei rhannu unwaith rhwng etifeddion. Mae hen nodyn wrth ymyl un rhestr yn enwi Selyf, Tewdos ac Einon yn dri mab Einon ap Gruffudd ab Elise."),
+        ("What were the commotes of Cantref Tewdos?",
+         "The Red Book of Hergest names three: Dyffryn Honddu, Llywel and Tir Rawlf. Later lists put the same commotes under another name: David Powel’s Description of Wales set Tir Rawlf and Llywel in a Cantref Mawr, and Theophilus Jones put Llywel and Dyffryn Honddu there too. Lloyd preferred the Red Book’s account.",
+         "Beth oedd cymydau Cantref Tewdos?",
+         "Mae Llyfr Coch Hergest yn enwi tri: Dyffryn Honddu, Llywel a Thir Rawlf. Mae rhestrau diweddarach yn gosod yr un cymydau dan enw arall: rhoddodd Disgrifiad o Gymru David Powel Dir Rawlf a Llywel mewn Cantref Mawr, a gosododd Theophilus Jones Lywel a Dyffryn Honddu yno hefyd. Ffafriai Lloyd drefn y Llyfr Coch."),
+        ("Where was Cantref Tewdos?",
+         "It lay along the upper valley of the Usk. The river rises under Ban Brycheiniog and Ban Sir Gaer, near where the parish of Llywel meets Llanddeusant, and runs east past Trecastle, Defynnog and Sennybridge to Brecon, where the Honddu falls into it. The Roman fort of Y Gaer stands near the meeting of the Ysgir and the Usk.",
+         "Ble roedd Cantref Tewdos?",
+         "Gorweddai ar hyd dyffryn uchaf Wysg. Tardda’r afon dan Fan Brycheiniog a Ban Sir Gâr, ger y man lle mae plwyf Llywel yn cwrdd â Llanddeusant, a rhed tua’r dwyrain heibio i Drecastell, Defynnog a Phontsenni i Aberhonddu, lle mae Honddu’n llifo iddi. Saif y gaer Rufeinig yn y Gaer ger cymer Ysgir ac Wysg."),
+        ("Why is Trecastle linked with Brecon?",
+         "Lloyd named Trecastle, near Llywel church, as one of the ancient strongholds of Brycheiniog. After the Normans came, part of Llywel stayed under the rule of the borough of Brecon, and under the charter of 1556 Trecastle was one of the twelve wards of the town. Samuel Lewis still called it an ancient ward of the borough in 1849.",
+         "Pam mae Trecastell ynghlwm wrth Aberhonddu?",
+         "Enwodd Lloyd Drecastell, ger eglwys Llywel, yn un o hen gadarnleoedd Brycheiniog. Wedi dyfodiad y Normaniaid arhosodd rhan o Lywel dan awdurdod bwrdeistref Aberhonddu, a than siarter 1556 roedd Trecastell yn un o ddeuddeg ward y dref. Roedd Samuel Lewis yn dal i’w galw’n hen ward o’r fwrdeistref yn 1849."),
+        ("How long did Llywelyn ap Gruffudd hold Brecon?",
+         "At the end of 1262 Llywelyn ap Gruffudd won the whole lordship of Brecknock, and the Treaty of Montgomery, agreed on 25 September 1267, recognised him as prince of Wales, with Brycheiniog among his lands. He held his ground at Brecon until the war of 1277 forced him to give it up.",
+         "Am ba hyd y daliodd Llywelyn ap Gruffudd Aberhonddu?",
+         "Ar ddiwedd 1262 enillodd Llywelyn ap Gruffudd holl arglwyddiaeth Brycheiniog, a chydnabu Cytundeb Trefaldwyn, a gytunwyd ar 25 Medi 1267, ef yn dywysog Cymru, gyda Brycheiniog ymhlith ei diroedd. Daliodd ei dir yn Aberhonddu nes i ryfel 1277 ei orfodi i’w ildio."),
+        ("What can be seen of Cantref Tewdos today?",
+         "Y Gaer Roman Fort, cared for by Cadw and free to enter, keeps the remains of its towers and two large gateways. In Brecon the castle stands above the meeting of the Honddu and the Usk, and the priory church of St John is now Brecon Cathedral. Up the valley are the castle mound at Trecastle, the church of Llywel and the Senni at Sennybridge.",
+         "Beth sydd i’w weld o Gantref Tewdos heddiw?",
+         "Mae Caer Rufeinig y Gaer, dan ofal Cadw ac am ddim i fynd iddi, yn cadw olion ei thyrau a dau borth mawr. Yn Aberhonddu saif y castell uwchben cymer Honddu ac Wysg, ac eglwys priordy Sant Ioan yw Eglwys Gadeiriol Aberhonddu heddiw. I fyny’r dyffryn mae tomen y castell yn Nhrecastell, eglwys Llywel a Senni ym Mhontsenni."),
+    ],
+}
