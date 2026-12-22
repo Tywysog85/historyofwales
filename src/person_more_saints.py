@@ -77,10 +77,10 @@ CITES["pxs-sam"] = wp("Dol Cathedral", "Dol_Cathedral",
     "Cathédrale Saint-Samson de Dol; wedi coroni Nominoë dyrchafwyd yr esgob yn archesgob a daeth y ddinas yn brifddinas grefyddol Llydaw; mae’r gadeirlan bresennol, Gothig yn bennaf, yn dyddio o’r 13eg ganrif; mae’r tŵr deheuol yn 52 metr o uchder; disgrifiodd Stendhal hi fel ‘un o’r gweithiau mwyaf nodedig y gall pensaernïaeth Gothig ei gynnig i’n hedmygedd’; daeth bedd Samson yn gyrchfan pererinion ac mae’n rhan o’r Tro Breizh; mae dwy greirfa dderw o’r Iseldiroedd (1746–1747) yng nghapel Sant Samson yn cadw creiriau Samson a Magloire.")
 ADD["samson"] = dict(en=[
     "## The cathedral of Dol",
-    "Samson crossed from Cornwall and made his headquarters at Dol, so named from its meadows, about 544, and Teilo visited him there in 547; the two of them planted a great orchard, three miles long, from Dol to Cai, still called the orchards of Teilo and Samson. From Dol he ruled over the Channel Islands, and he died about 565. The cathedral at Dol keeps his well and windows that show him sailing to Armorica, and legend makes him one of the Seven Saints of Brittany.[[cite:g38-bg-samson,g28-teilo-life]]",
+    "Samson crossed from Cornwall and made his headquarters at Dol, so named from its meadows, about 544, and Teilo visited him there in 547; the two of them planted a great orchard, three miles long, from Dol to Cai, still called the orchards of Teilo and Samson. From Dol he ruled over the Channel Islands.[[cite:g38-bg-samson,g28-teilo-life]]",
 ], cy=[
     "## Cadeirlan Dol",
-    "Croesodd Samson o Gernyw a gwneud ei bencadlys yn Dol, a enwyd felly oherwydd ei dolydd, tua 544, ac ymwelodd Teilo ag ef yno yn 547; plannodd y ddau berllan fawr, dair milltir o hyd, o Dol i Cai, a elwir hyd heddiw yn berllannau Teilo a Samson. O Dol y llywodraethai Ynysoedd y Sianel, a bu farw tua 565. Mae’r gadeirlan yn Dol yn cadw ei ffynnon a ffenestri sy’n ei ddangos yn hwylio i Armorica, ac yn ôl y chwedl mae’n un o Saith Sant Llydaw.[[cite:g38-bg-samson,g28-teilo-life]]",
+    "Croesodd Samson o Gernyw a gwneud ei bencadlys yn Dol, a enwyd felly oherwydd ei dolydd, tua 544, ac ymwelodd Teilo ag ef yno yn 547; plannodd y ddau berllan fawr, dair milltir o hyd, o Dol i Cai, a elwir hyd heddiw yn berllannau Teilo a Samson. O Dol y llywodraethai Ynysoedd y Sianel.[[cite:g38-bg-samson,g28-teilo-life]]",
 ])
 
 # ---------------------------------------------------------------- Cadfan
@@ -109,15 +109,11 @@ CITES["pxs-pol"] = wp("Saint-Pol-de-Léon Cathedral", "Saint-Pol-de-L%C3%A9on_Ca
 ADD["pol"] = dict(en=[
     "## The cathedral of Saint-Pol",
     "The cathedral of Saint-Pol-de-Léon is dedicated to him as the first bishop of Léon, the first of some sixty bishops down to the Revolution. Its nave of Caen stone, its west front and its south porch are of the thirteenth century, its choir of the early fifteenth; it was measured in 1698 at 238 feet long, and its spires rise to about fifty metres.[[cite:g70-ib-stpol]]",
-    "## From Wales to Léon",
-    "Pol was born in Wales about 490, the son of a count of Penychen in Glamorgan, and was a pupil at Illtud’s school with Dewi, Samson and Gildas. In 525 he sailed with twelve companions, landed on Ouessant and followed the coast to the town that bears his name, and he died very old on the Île de Batz.[[cite:g70-ib-stpol,ps-pol]]",
     "## The dragon of Batz",
     "In Léon they tell how Pol rid the Île de Batz of a terrible dragon.[[cite:g70-ib-stpol]]",
 ], cy=[
     "## Cadeirlan Saint-Pol",
     "Mae cadeirlan Saint-Pol-de-Léon wedi’i chysegru iddo fel esgob cyntaf Léon, y cyntaf o ryw drigain o esgobion hyd y Chwyldro. O’r drydedd ganrif ar ddeg y mae corff yr eglwys o garreg Caen, y ffrynt gorllewinol a’r porth deheuol, a’r gangell o ddechrau’r bymthegfed; mesurwyd hi yn 1698 yn 238 troedfedd o hyd, ac mae ei meindyrau’n codi i tua hanner can metr.[[cite:g70-ib-stpol]]",
-    "## O Gymru i Léon",
-    "Ganwyd Pol yng Nghymru tua 490, yn fab i iarll o Benychen ym Morgannwg, a bu’n ddisgybl yn ysgol Illtud gyda Dewi, Samson a Gildas. Yn 525 hwyliodd gyda deuddeg cydymaith, glanio ar Ouessant a dilyn yr arfordir i’r dref sy’n dwyn ei enw, a bu farw yn hen iawn ar Île de Batz.[[cite:g70-ib-stpol,ps-pol]]",
     "## Draig Batz",
     "Yn Léon maen nhw’n adrodd sut y gwaredodd Pol Île de Batz rhag draig ofnadwy.[[cite:g70-ib-stpol]]",
 ])
@@ -163,10 +159,10 @@ CITES["pxs-rhun"] = wp("Canovium", "Canovium",
     "Fe’i sefydlwyd tua 75 OC fel caer bren; dechreuwyd ei hailgodi mewn carreg yn gynnar yn yr 2il ganrif; parhaodd y defnydd ohoni hyd ddiwedd y 4edd ganrif o leiaf; efallai fod catrawd o 500 o wŷr traed yno; mae eglwys blwyf y Santes Fair o’r 14eg ganrif a’i mynwent yn llenwi’r chwarter gogledd-ddwyreiniol; mae carreg filltir fawr o’r 2il ganrif a gysegrwyd i’r Ymerawdwr Hadrian, a gafwyd tua 7 milltir o Canovium, yn yr Amgueddfa Brydeinig bellach.")
 ADD["rhun-ap-maelgwn"] = dict(en=[
     "## The fort of Canovium",
-    "Canovium, the Roman fort at Caerhun, stands on a ridge above the Conwy, the last fort in the chain along the coast road from Chester to Caernarfon, and it was held, with some breaks, from Agricola’s campaign of AD 77 or 78 into the fourth century. Tradition takes the name Caerhun from Rhun, who in 560 followed his father Maelgwn as ruler of Gwynedd. A milestone of the emperor Hadrian, found near Llanfairfechan in 1883 and now in the British Museum, reads from Kanovium 8 miles.[[cite:g28-coflein-canovium,g28-lewis-caerhun,g24-rib-2265]]",
+    "Canovium, the Roman fort at Caerhun, was held, with some breaks, from Agricola’s campaign of AD 77 or 78 into the fourth century, and in later ages the fort on the old road came to bear Rhun’s name. A milestone of the emperor Hadrian, found near Llanfairfechan in 1883 and now in the British Museum, reads from Kanovium 8 miles.[[cite:g28-coflein-canovium,g28-lewis-caerhun,g24-rib-2265]]",
 ], cy=[
     "## Caer Canovium",
-    "Saif Canovium, y gaer Rufeinig yng Nghaerhun, ar grib uwchben afon Conwy, y gaer olaf yn y gadwyn ar hyd ffordd yr arfordir o Gaer i Gaernarfon, a daliwyd hi, gyda rhai bylchau, o ymgyrch Agricola yn 77 neu 78 OC hyd y bedwaredd ganrif. Yn ôl traddodiad daw’r enw Caerhun oddi wrth Rhun, a ddilynodd ei dad Maelgwn fel rheolwr Gwynedd yn 560. Mae carreg filltir yr ymerawdwr Hadrian, a gafwyd ger Llanfairfechan yn 1883 ac sydd bellach yn yr Amgueddfa Brydeinig, yn darllen o Kanovium 8 milltir.[[cite:g28-coflein-canovium,g28-lewis-caerhun,g24-rib-2265]]",
+    "Daliwyd Canovium, y gaer Rufeinig yng Nghaerhun, gyda rhai bylchau, o ymgyrch Agricola yn 77 neu 78 OC hyd y bedwaredd ganrif, ac mewn oesoedd diweddarach daeth y gaer ar yr hen ffordd i ddwyn enw Rhun. Mae carreg filltir yr ymerawdwr Hadrian, a gafwyd ger Llanfairfechan yn 1883 ac sydd bellach yn yr Amgueddfa Brydeinig, yn darllen o Kanovium 8 milltir.[[cite:g28-coflein-canovium,g28-lewis-caerhun,g24-rib-2265]]",
 ])
 
 # ---------------------------------------------------------------- Dogfael

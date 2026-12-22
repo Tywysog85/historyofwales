@@ -203,7 +203,7 @@ ADD["event:A bigger Senedd"] = dict(
 ADD["person:meurig-ap-tewdrig"] = dict(
     en=[
         "## A Bishop Welcomed Home",
-        "The charters of Llandaff do more than list Meurig’s gifts; they let us see him at the great moments of his church. When "
+        "The charters of Llandaff do more than list Meurig’s gifts; they show him at the great moments of his church. When "
         "Euddogwy was chosen bishop, the witnesses among the laity were King Meurig and his sons Athrwys and Idnerth, with all "
         "the princes of the diocese. When Euddogwy came home from his consecration, King Meurig, with his two sons, his wife "
         "Onbrawst and the abbots of the three monasteries, received him with joy, and they went round the bounds of the church’s "
@@ -228,7 +228,7 @@ ADD["person:meurig-ap-tewdrig"] = dict(
     ],
     cy=[
         "## Croesawu esgob adref",
-        "Mae siarteri Llandaf yn gwneud mwy na rhestru rhoddion Meurig; maent yn gadael inni ei weld ar adegau mawr ei eglwys. "
+        "Mae siarteri Llandaf yn gwneud mwy na rhestru rhoddion Meurig; maent yn ei ddangos ar adegau mawr ei eglwys. "
         "Pan ddewiswyd Euddogwy yn esgob, y tystion o blith y lleygwyr oedd y Brenin Meurig a’i feibion Athrwys ac Idnerth, "
         "gyda holl dywysogion yr esgobaeth. Pan ddaeth Euddogwy adref o’i gysegru, derbyniodd y Brenin Meurig, gyda’i ddau "
         "fab, ei wraig Onbrawst ac abadau’r tair mynachlog, ef yn llawen, ac aethant o amgylch terfynau tir yr eglwys gyda’r "

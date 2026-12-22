@@ -686,18 +686,13 @@ ADD["person:john-frost"] = dict(
 ADD["person:padarn"] = dict(
     en=[
         "## The Eagle and the Cloth",
-        "The churches that carry his name keep the memory of a man whose Life begins far away, in Armorica. It says that "
-        "Padarn was the son of Petran and Guean, of noble birth, and that Petran left his wife and child to take up the "
-        "religious life in Britain, and from there went on to Ireland.[[cite:f22a-lbs-padarn]]",
         "One day, the Life tells, his mother laid in the window the cloth meant for a garment for her boy, and an eagle swooped "
         "down, carried it off and lined its nest with it. A year later the cloth was found again, unharmed, and it was made "
         "into his garment after all.[[cite:f22a-lbs-padarn]]",
         "When he was grown, Padarn set out to find his father. He came to Britain with his company and became the head of a "
         "monastery of 847 monks, and then he crossed to Ireland, where he found his father and made peace between two kings "
         "who were at war.[[cite:f22a-lbs-padarn]]",
-        "## A Family of Saints",
-        "The Welsh genealogies give his father’s name as Pedrwn, the Petran of the Life. Pedrwn was a brother of Amwn Ddu and "
-        "of Umbrafel, and of Gwen Teirbron, the mother of Saint Cadfan, so that Padarn and Cadfan were cousins.[[cite:f22a-lbs-padarn]]",
+        "## His Disciples",
         "The Life names his own disciples too. To Samson, Guinnius, Guipper and Nimannauc he gave the churches he founded in "
         "Ceredigion, Ceretica in the Latin of the Life.[[cite:f22a-lbs-padarn]]",
         "## The Three Churches",
@@ -721,18 +716,13 @@ ADD["person:padarn"] = dict(
     ],
     cy=[
         "## Yr eryr a’r brethyn",
-        "Mae’r eglwysi sy’n dwyn ei enw yn cadw cof am ŵr y mae ei Fuchedd yn dechrau ymhell i ffwrdd, yn Armorica. Dywed mai "
-        "mab Petran a Guean oedd Padarn, o dras uchel, ac i Petran adael ei wraig a’i blentyn i ddilyn y bywyd crefyddol ym "
-        "Mhrydain, ac oddi yno fynd ymlaen i Iwerddon.[[cite:f22a-lbs-padarn]]",
         "Un diwrnod, medd y Fuchedd, gosododd ei fam yn y ffenestr y brethyn a fwriadwyd yn wisg i’w bachgen, a disgynnodd eryr, "
         "ei gipio a’i roi’n leinin i’w nyth. Flwyddyn yn ddiweddarach cafwyd y brethyn eto, yn ddianaf, a gwnaed ef yn wisg "
         "iddo wedi’r cyfan.[[cite:f22a-lbs-padarn]]",
         "Wedi iddo dyfu, aeth Padarn i chwilio am ei dad. Daeth i Brydain gyda’i fintai a dod yn ben ar fynachlog o 847 o "
         "fynachod, ac yna croesodd i Iwerddon, lle cafodd hyd i’w dad a gwneud heddwch rhwng dau frenin a oedd yn "
         "rhyfela.[[cite:f22a-lbs-padarn]]",
-        "## Teulu o saint",
-        "Mae’r achau Cymreig yn rhoi enw ei dad fel Pedrwn, Petran y Fuchedd. Brawd oedd Pedrwn i Amwn Ddu ac i Umbrafel, ac i "
-        "Wen Teirbron, mam Sant Cadfan, fel mai cefndryd oedd Padarn a Chadfan.[[cite:f22a-lbs-padarn]]",
+        "## Ei ddisgyblion",
         "Mae’r Fuchedd yn enwi ei ddisgyblion ei hun hefyd. I Samson, Guinnius, Guipper a Nimannauc y rhoddodd yr eglwysi a "
         "sefydlodd yng Ngheredigion, Ceretica yn Lladin y Fuchedd.[[cite:f22a-lbs-padarn]]",
         "## Y tair eglwys",
@@ -1243,8 +1233,7 @@ ADD["person:rhain"] = dict(
         "that Rhain ruled a land called Rhieinwg, which perhaps took in Brycheiniog, Rhwng Gwy a Hafren, which is Radnorshire, "
         "and Buellt.[[cite:f22a-wcd-rhain]]",
         "## Regin on the Stone",
-        "His name is an old one. The early pedigrees in Harleian MS 3859 write it Regin, from the Latin Reginus, and "
-        "Baring-Gould and Fisher noted that the name seems to occur on an early inscribed stone at Conwyl Caio, in the hills "
+        "Baring-Gould and Fisher noted that the name Regin seems to occur on an early inscribed stone at Conwyl Caio, in the hills "
         "of Carmarthenshire.[[cite:f22a-lbs-rhain]] Nor was he the only Rhain of the old pedigrees: Bartrum sets him beside Rhain Hael and Rhain ap Cadwgon.[[cite:f22a-wcd-rhain]]",
         "His resting place, too, needs a careful eye. The Cognatio says he lies at Llandyfaelog, but there are three places of "
         "that name, two in Brycheiniog and one in Cydweli, in Ystrad Tywi. Another version names Llanfaelog, but Bartrum held "
@@ -1272,8 +1261,7 @@ ADD["person:rhain"] = dict(
         "mai Rhain a reolai wlad o’r enw Rhieinwg, a oedd efallai’n cynnwys Brycheiniog, Rhwng Gwy a Hafren, sef Sir Faesyfed, "
         "a Buellt.[[cite:f22a-wcd-rhain]]",
         "## Regin ar y garreg",
-        "Mae ei enw’n hen. Mae’r achau cynnar yn Llawysgrif Harley 3859 yn ei ysgrifennu’n Regin, o’r Lladin Reginus, a nododd "
-        "Baring-Gould a Fisher ei bod yn ymddangos fod yr enw ar garreg arysgrifedig gynnar yng Nghynwyl Gaeo, ym mryniau Sir "
+        "Nododd Baring-Gould a Fisher ei bod yn ymddangos fod yr enw Regin ar garreg arysgrifedig gynnar yng Nghynwyl Gaeo, ym mryniau Sir "
         "Gaerfyrddin.[[cite:f22a-lbs-rhain]] Ac nid ef oedd yr unig Rain yn yr hen achau: gesyd Bartrum ef ochr yn ochr â Rhain Hael a Rhain ap Cadwgon.[[cite:f22a-wcd-rhain]]",
         "Mae angen llygad gofalus ar fan ei orffwys hefyd. Dywed y Cognatio ei fod yn gorwedd yn Llandyfaelog, ond mae tri lle o’r "
         "enw hwnnw, dau ym Mrycheiniog ac un yng Nghydweli, yn Ystrad Tywi. Mae fersiwn arall yn enwi Llanfaelog, ond barnai "

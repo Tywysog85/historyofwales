@@ -565,7 +565,7 @@ ADD["place:bigpit"] = dict(
         "Iron and Coal Company, and it was the most important colliery in the town. In 1910 it employed more than a thousand people, and "
         "at its peak more than 1,300 worked there, raising over a quarter of a million tons of coal a year.[[cite:f19b-gac-bigpit]]",
         "Its waste was tipped on the hillside to make the Coity Tip, a great heap of spoil that has since been made firm so that it is "
-        "unlikely to slide. Big Pit closed in 1980 and reopened three years later as a museum. Its winding engine, more than fifty years old, has been fully modernised with safety systems and computers, and at the pit top the timekeeper’s office has been restored and the officials’ lodge made into a first aid room.[[cite:f19b-gac-bigpit]]",
+        "unlikely to slide. Its winding engine, more than fifty years old, has been fully modernised with safety systems and computers, and at the pit top the timekeeper’s office has been restored and the officials’ lodge made into a first aid room.[[cite:f19b-gac-bigpit]]",
         "## Into the Cage",
         "A visit still begins where every shift began. At the pit top visitors are given helmets, cap lamps, belts, batteries and "
         "self-rescuers, the same kit the miners carried; the self-rescuer is a breathing set that gives a miner time to reach the surface "
@@ -596,7 +596,7 @@ ADD["place:bigpit"] = dict(
         "a sefydlodd Cwmni Haearn a Glo Blaenafon, a dyma bwll pwysicaf y dref. Yn 1910 cyflogai fwy na mil o bobl, ac ar ei anterth "
         "gweithiai mwy na 1,300 yno, yn codi dros chwarter miliwn tunnell o lo bob blwyddyn.[[cite:f19b-gac-bigpit]]",
         "Taflwyd ei wastraff ar ochr y bryn i wneud Tomen Coity, tomen fawr o rwbel a sefydlogwyd ers hynny fel nad yw’n debyg o lithro. "
-        "Caeodd y Pwll Mawr yn 1980 ac ailagor yn amgueddfa dair blynedd yn ddiweddarach. Mae ei injan weindio, sy’n hŷn na hanner can mlwydd oed, wedi ei moderneiddio’n llwyr â systemau diogelwch a chyfrifiaduron, ac ar ben y pwll adferwyd swyddfa’r ceidwad amser a throi porthdy’r swyddogion yn ystafell cymorth cyntaf.[[cite:f19b-gac-bigpit]]",
+        "Mae ei injan weindio, sy’n hŷn na hanner can mlwydd oed, wedi ei moderneiddio’n llwyr â systemau diogelwch a chyfrifiaduron, ac ar ben y pwll adferwyd swyddfa’r ceidwad amser a throi porthdy’r swyddogion yn ystafell cymorth cyntaf.[[cite:f19b-gac-bigpit]]",
         "## I mewn i’r caets",
         "Mae ymweliad yn dechrau o hyd lle dechreuai pob shifft. Ar ben y pwll rhoddir i ymwelwyr helmedau, lampau cap, gwregysau, "
         "batrïau a ‘self-rescuers’, yr un cyfarpar a gariai’r glowyr; offer anadlu yw’r ‘self-rescuer’ sy’n rhoi amser i löwr gyrraedd yr "

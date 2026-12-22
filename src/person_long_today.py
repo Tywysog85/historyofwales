@@ -300,7 +300,7 @@ LONG["rowan-williams"] = dict(
         "## Poet",
         "An accomplished poet and translator, he has published more than two dozen books and collections of articles, sermons and poetry.[[cite:g66-gresham-rwilliams,g66-gifford-rwilliams]]",
         "## Oystermouth",
-        "On leaving Canterbury he entered the House of Lords as Lord Williams of Oystermouth, in the City and County of Swansea, where he was born and schooled. From January 2013 he was the thirty-fifth Master of Magdalene College, Cambridge; he became Chancellor of the University of South Wales, was a founding Fellow of the Learned Society of Wales, and co-chaired the Independent Commission on the Constitutional Future of Wales.[[cite:g66-bbccy-rwilliams-lords,g66-aru-rwilliams,g66-bbc-rwilliams-2012,g66-lsw-rwilliams,g66-gov-commission-foreword]]",
+        "On leaving Canterbury he entered the House of Lords as Lord Williams of Oystermouth, in the City and County of Swansea, where he was born and schooled. From January 2013 he was the thirty-fifth Master of Magdalene College, Cambridge; and he became Chancellor of the University of South Wales.[[cite:g66-bbccy-rwilliams-lords,g66-aru-rwilliams,g66-bbc-rwilliams-2012,g66-lsw-rwilliams,g66-gov-commission-foreword]]",
     ],
     cy=[
         "Daeth Rowan Williams, bachgen Cymraeg o Abertawe, yn Archesgob Cymru ac yna’n 104fed Archesgob Caergaint, yr olynydd Cymreig cyntaf i Awstin Sant a’r cyntaf ers y drydedd ganrif ar ddeg i ddod o’r tu hwnt i Eglwys Loegr. Mae’n ddiwinydd, ac yn fardd a chyfieithydd medrus.[[cite:fin1-it-rowan,g66-gresham-rwilliams]]",
@@ -318,7 +318,7 @@ LONG["rowan-williams"] = dict(
         "## Bardd",
         "Yn fardd a chyfieithydd medrus, mae wedi cyhoeddi mwy na dau ddwsin o lyfrau a chasgliadau o erthyglau, pregethau a barddoniaeth.[[cite:g66-gresham-rwilliams,g66-gifford-rwilliams]]",
         "## Ystumllwynarth",
-        "Wrth adael Caergaint aeth i Dŷ’r Arglwyddi fel yr Arglwydd Williams o Ystumllwynarth, yn Ninas a Sir Abertawe, lle’i ganed ac yr aeth i’r ysgol. O Ionawr 2013 ef oedd tri deg pumed Meistr Coleg Magdalene, Caergrawnt; daeth yn Ganghellor Prifysgol De Cymru, roedd yn Gymrawd Cychwynnol Cymdeithas Ddysgedig Cymru, a bu’n gyd-gadeirydd y Comisiwn Annibynnol ar Ddyfodol Cyfansoddiadol Cymru.[[cite:g66-bbccy-rwilliams-lords,g66-aru-rwilliams,g66-bbc-rwilliams-2012,g66-lsw-rwilliams,g66-gov-commission-foreword]]",
+        "Wrth adael Caergaint aeth i Dŷ’r Arglwyddi fel yr Arglwydd Williams o Ystumllwynarth, yn Ninas a Sir Abertawe, lle’i ganed ac yr aeth i’r ysgol. O Ionawr 2013 ef oedd tri deg pumed Meistr Coleg Magdalene, Caergrawnt; a daeth yn Ganghellor Prifysgol De Cymru.[[cite:g66-bbccy-rwilliams-lords,g66-aru-rwilliams,g66-bbc-rwilliams-2012,g66-lsw-rwilliams,g66-gov-commission-foreword]]",
     ],
     refs=[ENCYC],
 )

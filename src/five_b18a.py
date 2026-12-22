@@ -644,9 +644,8 @@ ADD["place:dyfi-furnace"] = dict(
         "## An Artist’s Sketch of 1804",
         "The furnace caught the eye of travellers as well as ironmasters. It appears in a sketch of 1804 by the painter P. J. "
         "de Loutherbourg, with its wheel hidden in a lean-to.[[cite:g81-cadw-dyfilisted]]",
-        "That wheel was later rebuilt when the building became a sawmill, and the wooden wheel turning today is a "
-        "reconstruction of it, in the same place as the wheel that once worked the bellows.[[cite:g81-cadw-dyfilisted,f18a-cadw-dyfi-sam]] "
-        "Restored for Cadw in 1986, the furnace is listed at Grade II* as one of the outstanding industrial monuments of "
+        "The wheel turning today stands in the same place as the one that once worked the bellows.[[cite:g81-cadw-dyfilisted,f18a-cadw-dyfi-sam]] "
+        "The furnace is listed at Grade II* as one of the outstanding industrial monuments of "
         "eighteenth-century Wales.[[cite:g81-cadw-dyfilisted]] Travellers still find it beside the road to Machynlleth, twelve "
         "miles north of Aberystwyth.[[cite:g81-aberorg-dyfi]]",
         "## Charcoal and Coal",
@@ -658,7 +657,7 @@ ADD["place:dyfi-furnace"] = dict(
         "monopoly of boring the cylinders of Boulton and Watt’s steam engines. In 1792 he bought the Brymbo Hall estate, set "
         "up blast furnaces there with the latest machinery, and sank deep for coal.[[cite:mix5-dwb-wilkinson]]",
         "The future lay with coal, and with furnaces like Brymbo’s. Dyfi, fed by the woods of the valley and the falling "
-        "water of the Einion, belonged to the older world of the iron trade, and by 1810 it had gone cold.[[cite:f18a-cadw-dyfi-sam]] "
+        "water of the Einion, belonged to the older world of the iron trade.[[cite:f18a-cadw-dyfi-sam]] "
         "That is why it matters so much today: it is one of the few places left in Wales where the way iron was made before "
         "the age of coal can still be seen, whole, beside the stream that drove it.",
     ],
@@ -678,9 +677,8 @@ ADD["place:dyfi-furnace"] = dict(
         "## Braslun arlunydd o 1804",
         "Daliodd y ffwrnais lygad teithwyr yn ogystal â meistri haearn. Mae’n ymddangos mewn braslun o 1804 gan yr arlunydd "
         "P. J. de Loutherbourg, gyda’i holwyn wedi’i chuddio mewn sied bwys.[[cite:g81-cadw-dyfilisted]]",
-        "Ailadeiladwyd yr olwyn honno’n ddiweddarach pan ddaeth yr adeilad yn felin lifio, ac mae’r olwyn bren sy’n troi heddiw "
-        "yn atgynhyrchiad ohoni, yn yr un man â’r olwyn a fu unwaith yn gweithio’r fegin.[[cite:g81-cadw-dyfilisted,f18a-cadw-dyfi-sam]] "
-        "Wedi’i hadfer i Cadw yn 1986, mae’r ffwrnais wedi’i rhestru’n Radd II* fel un o henebion diwydiannol rhagorol Cymru’r "
+        "Saif yr olwyn sy’n troi heddiw yn yr un man â’r olwyn a fu unwaith yn gweithio’r fegin.[[cite:g81-cadw-dyfilisted,f18a-cadw-dyfi-sam]] "
+        "Mae’r ffwrnais wedi’i rhestru’n Radd II* fel un o henebion diwydiannol rhagorol Cymru’r "
         "ddeunawfed ganrif.[[cite:g81-cadw-dyfilisted]] Mae teithwyr yn dal i’w chael wrth y ffordd i Fachynlleth, ddeuddeng "
         "milltir i’r gogledd o Aberystwyth.[[cite:g81-aberorg-dyfi]]",
         "## Siarcol a glo",
@@ -692,7 +690,7 @@ ADD["place:dyfi-furnace"] = dict(
         "unig hawl i durio silindrau peiriannau stêm Boulton a Watt. Yn 1792 prynodd ystad Neuadd Brymbo, codi ffwrneisi "
         "chwyth yno gyda’r peiriannau diweddaraf, a suddo’n ddwfn am lo.[[cite:mix5-dwb-wilkinson]]",
         "Gyda glo yr oedd y dyfodol, a chyda ffwrneisi fel rhai Brymbo. Perthynai Dyfi, a fwydid gan goedwigoedd y dyffryn a "
-        "dŵr disgynnol yr Einion, i hen fyd y fasnach haearn, ac erbyn 1810 roedd wedi oeri.[[cite:f18a-cadw-dyfi-sam]] Dyna "
+        "dŵr disgynnol yr Einion, i hen fyd y fasnach haearn.[[cite:f18a-cadw-dyfi-sam]] Dyna "
         "pam mae mor bwysig heddiw: mae’n un o’r ychydig leoedd sydd ar ôl yng Nghymru lle gellir gweld o hyd, yn gyfan, y "
         "ffordd y gwneid haearn cyn oes y glo, wrth ymyl y nant a’i gyrrai.",
     ],
@@ -967,8 +965,8 @@ ADD["person:owain-tudur"] = dict(
         "belonged to the forefathers of Owain ap Maredudd ap Tudur, and that Owain was born there.[[cite:g23-lewis-penmynydd]] "
         "The parish lay two miles east of Llangefni and six west of Beaumaris, on the old Holyhead road between the rivers "
         "Braint and Ceint.[[cite:f14b-lewis-penm]]",
-        "From Goronwy, who died in 1382, the estate passed from father to son for seven generations, and Goronwy’s grandson "
-        "Owain was the first of that branch to take the surname Tudor. The senior line of the family stayed among the squires "
+        "From Goronwy, who died in 1382, the estate passed from father to son for seven generations, and another Owain, Goronwy’s "
+        "grandson, was the first of that branch to take the surname Tudor. The senior line of the family stayed among the squires "
         "of Anglesey until the early eighteenth century.[[cite:g20-dwb-tudorpen]]",
         "## Plas Penmynydd",
         "Plas Penmynydd is known as the home of the Tudors. The house that stands today was built in 1576 for Richard Owen "
@@ -984,8 +982,8 @@ ADD["person:owain-tudur"] = dict(
         "late fourteenth century, with the figures of Gronw Fychan and his wife, thought to have come from the friary church "
         "at Llanfaes after the dissolution.[[cite:g23-cadw-penmynydd-church]]",
         "Lewis described the knight in armour and his lady, with angels at their heads and lions at their feet, and noted "
-        "that Queen Victoria gave £50 for the Tudor chapel.[[cite:f14b-lewis-penm]] Gronw was great-uncle of Henry "
-        "VII.[[cite:g80-bbc-gredifael]] The chapel window, of the early fifteenth century, shows a Tudor rose with a motto "
+        "that Queen Victoria gave £50 for the Tudor chapel.[[cite:f14b-lewis-penm]] Gronw was the uncle of Owain Tudur, and so a great-great-uncle of Henry "
+        "VII.[[cite:g80-bbc-gredifael,g20-dwb-tudorpen]] The chapel window, of the early fifteenth century, shows a Tudor rose with a motto "
         "that plays on the family name: ‘Undeb fel rhosyn yw ar lan afonydd ac fel tŷ dur ar ben y mynydd’, union is like a "
         "rose on a river bank and like a house of steel on a mountain top.[[cite:g23-cadw-penmynydd-church]]",
         "## The Poets and the Red Dragon",
@@ -1005,7 +1003,7 @@ ADD["person:owain-tudur"] = dict(
         "hynafiaid Owain ap Maredudd ap Tudur, ac mai yno y ganed Owain.[[cite:g23-lewis-penmynydd]] Gorweddai’r plwyf ddwy "
         "filltir i’r dwyrain o Langefni a chwech i’r gorllewin o Fiwmares, ar yr hen ffordd i Gaergybi rhwng afonydd Braint a "
         "Cheint.[[cite:f14b-lewis-penm]]",
-        "O Oronwy, a fu farw yn 1382, aeth yr ystad o dad i fab am saith cenhedlaeth, ac ŵyr Goronwy, Owain, oedd y cyntaf o’r "
+        "O Oronwy, a fu farw yn 1382, aeth yr ystad o dad i fab am saith cenhedlaeth, ac Owain arall, ŵyr Goronwy, oedd y cyntaf o’r "
         "gangen honno i gymryd y cyfenw Tudur. Arhosodd prif linach y teulu ymhlith sgweieriaid Môn tan ddechrau’r ddeunawfed "
         "ganrif.[[cite:g20-dwb-tudorpen]]",
         "## Plas Penmynydd",
@@ -1022,8 +1020,8 @@ ADD["person:owain-tudur"] = dict(
         "y bedwaredd ganrif ar ddeg, gyda delwau Gronw Fychan a’i wraig, y credir iddo ddod o eglwys y brodyr yn Llan-faes ar "
         "ôl y diddymu.[[cite:g23-cadw-penmynydd-church]]",
         "Disgrifiodd Lewis y marchog mewn arfwisg a’i arglwyddes, gydag angylion wrth eu pennau a llewod wrth eu traed, a nododd "
-        "i’r Frenhines Victoria roi £50 i gapel y Tuduriaid.[[cite:f14b-lewis-penm]] Roedd Gronw’n hen ewythr i Harri "
-        "VII.[[cite:g80-bbc-gredifael]] Mae ffenestr y capel, o ddechrau’r bymthegfed ganrif, yn dangos rhosyn Tuduraidd gydag "
+        "i’r Frenhines Victoria roi £50 i gapel y Tuduriaid.[[cite:f14b-lewis-penm]] Roedd Gronw’n ewythr i Owain Tudur, ac felly’n hen hen ewythr i Harri "
+        "VII.[[cite:g80-bbc-gredifael,g20-dwb-tudorpen]] Mae ffenestr y capel, o ddechrau’r bymthegfed ganrif, yn dangos rhosyn Tuduraidd gydag "
         "arwyddair sy’n chwarae ar enw’r teulu: ‘Undeb fel rhosyn yw ar lan afonydd ac fel tŷ dur ar ben y mynydd’.[[cite:g23-cadw-penmynydd-church]]",
         "## Y beirdd a’r ddraig goch",
         "Roedd Tuduriaid Penmynydd yn noddwyr i feirdd mwyaf Cymru. Canodd Iolo Goch farwnad i Dudur Fychan, a fu farw yn 1367, "
@@ -1228,7 +1226,7 @@ ADD["person:richard-amerike"] = dict(
         "## Oaks of the Wye",
         "Richard gave more than money. Because no good timber was close at hand, oaks from his family’s estate were floated "
         "down the Wye from Ross to Chepstow, across the Severn and up the Avon to the Bristol dockyard, to build the "
-        "Matthew.[[cite:g26-bbc-macdonald]] He held land in Wales, served twice as sheriff of Bristol and twice as the king’s "
+        "Matthew.[[cite:g26-bbc-macdonald]] He held land in Wales, served twice as sheriff of Bristol and as the king’s "
         "customs officer, and the Bristol historians Hudd and Broome both name him as a chief backer of the voyage, giving the "
         "largest share of the money.[[cite:g68-beacon-amerike]]",
         "## The Map of 1507",
@@ -1265,7 +1263,7 @@ ADD["person:richard-amerike"] = dict(
         "## Derw Gwy",
         "Rhoddodd Richard fwy nag arian. Gan nad oedd coed da wrth law, arnofiwyd derw o ystad ei deulu i lawr afon Gwy o Ross "
         "i Gas-gwent, ar draws Hafren ac i fyny’r Afon i iard longau Bryste, i adeiladu’r Matthew.[[cite:g26-bbc-macdonald]] "
-        "Daliai dir yng Nghymru, bu’n siryf Bryste ddwywaith ac yn swyddog tollau’r brenin ddwywaith, ac mae haneswyr Bryste "
+        "Daliai dir yng Nghymru, bu’n siryf Bryste ddwywaith ac yn swyddog tollau’r brenin, ac mae haneswyr Bryste "
         "Hudd a Broome ill dau’n ei enwi’n un o brif gefnogwyr y fordaith, a roddodd y gyfran fwyaf o’r arian.[[cite:g68-beacon-amerike]]",
         "## Map 1507",
         "Mae’r enw ei hun yn ymddangos gyntaf ar fap yn 1507, ar fap y byd Waldseemüller; nid oes map cynharach yn ei ddangos, "
