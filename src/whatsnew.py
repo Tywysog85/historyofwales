@@ -9,6 +9,7 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ('2026-12-23', 'Frongoch: the Welsh Camp Where Ireland’s Leaders Met', 'Frongoch: y Gwersyll lle Cyfarfu Arweinwyr Iwerddon', 'A new long read: the old whisky works near Bala that held Michael Collins and some 1,800 Irishmen until 23 December 1916, and the lesson they learned from the Cymraeg of the workmen.', 'Erthygl hir newydd: yr hen waith wisgi ger y Bala a ddaliodd Michael Collins a rhyw 1,800 o Wyddelod hyd 23 Rhagfyr 1916, a’r wers a ddysgasant gan Gymraeg y gweithwyr.', 'story-frongoch-camp.html'),
     ("2026-12-23", 'Six More Old Poems: Gwalchmai and Cynddelw', 'Chwe Hen Gerdd Arall: Gwalchmai a Chynddelw',
      'Six more old Welsh poems now have their full story: Gwalchmai’s praise of Madog ap Maredudd of Powys, his Dream, his poems to Dafydd and Rhodri, sons of Owain Gwynedd, his praise of Owain “of the line of Aeneas”, and Cynddelw’s awdl to Owain Fychan of Mechain. Three more poem pages, among them the song to Cadfan of Tywyn, gained an In Brief box and questions.',
      'Mae gan chwe hen gerdd Gymraeg arall eu stori lawn: moliant Gwalchmai i Fadog ap Maredudd o Bowys, ei Freuddwyd, ei gerddi i Ddafydd a Rhodri, meibion Owain Gwynedd, ei foliant i Owain “o hil Eneas”, ac awdl Cynddelw i Owain Fychan o Fechain. Cafodd tair tudalen arall, yn eu plith y gân i Gadfan o Dywyn, flwch Yn Gryno a chwestiynau.',
