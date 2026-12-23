@@ -130,17 +130,11 @@ texts/prydydd-moch-canu-dafydd
 texts/prydydd-moch-canu-i-dduw
 texts/prydydd-moch-canu-mawr
 texts/prydydd-moch-englynion-llywelyn
-texts/prydydd-moch-gruffudd-ap-cynan
 texts/prydydd-moch-gruffudd-ap-hywel
 texts/prydydd-moch-gwenllian
-texts/prydydd-moch-llywelyn-bendith
 texts/prydydd-moch-llywelyn-duw-ren
-texts/prydydd-moch-llywelyn-elwy
-texts/prydydd-moch-llywelyn-lloegr
 texts/prydydd-moch-madog-ap-gruffudd
 texts/prydydd-moch-marwnad-gruffudd
-texts/prydydd-moch-marwnad-hywel
-texts/prydydd-moch-marwnad-maredudd
 texts/prydydd-moch-rhodri-antyrron
 texts/prydydd-moch-rhys-gryg
 texts/red-awstin

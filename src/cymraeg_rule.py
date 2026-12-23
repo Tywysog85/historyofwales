@@ -123,7 +123,7 @@ COMPOUNDS = {}
 # printed titles of books named in running text, kept word for word (outside audit, 16 Dec 2026, M06)
 # "Wales and the Welsh" is the phrase people search for: the long read on the Cymry keeps it in its heading and text
 # (story-the-cymry.html, Ifan 20 Dec 2026); the longer title must stay first
-KEEP_TITLES = ["No Ordinary Convict: A Welshman called Rebecca", "Wales and the Welsh in the Middle Ages", "Wales and the Welsh", "The Teaching of Welsh", "The Welsh in their History"]
+KEEP_TITLES = ["A Biographical Dictionary of Eminent Welshmen", "Biographical Dictionary of Eminent Welshmen", "No Ordinary Convict: A Welshman called Rebecca", "Wales and the Welsh in the Middle Ages", "Wales and the Welsh", "The Teaching of Welsh", "The Welsh in their History"]
 
 
 def _put_titles(t):
