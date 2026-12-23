@@ -1546,6 +1546,7 @@ LONG["town-mountain-ash"] = dict(rich=True, en=[
     "Griffith Morgan, Guto Nyth Brân, of Llanwynno, is said to have been born in 1700. In 1737, the story goes, he ran the twelve miles from Newport to Bedwas church in fifty-three minutes, and died at the end of the race. There is a memorial on his grave at Llanwynno.[[cite:g09-dwb-guto]]",
     "## Nos Galan",
     "The Nos Galan road race was first run in the Llanwynno and Mountain Ash district in 1958. After a break from 1974 to 1983 it came back in 1984, and it still draws great crowds every New Year’s Eve.[[cite:g08-cvhs-ma]]",
+    "-> story-nos-galan-races.html | Nos Galan: the race that ran into the New Year",
     "## Elaine Morgan",
     "The writer and evolutionary theorist Elaine Morgan made her home in Mountain Ash, and in March 2022 a statue of her was unveiled in the town, the second raised by Monumental Welsh Women.[[cite:g08-bbc-elainemorgan,g08-guardian-mww,pm-emor-dwb]]",
 ], cy=[
@@ -1561,6 +1562,7 @@ LONG["town-mountain-ash"] = dict(rich=True, en=[
     "Dywedir i Griffith Morgan, Guto Nyth Brân, o Lanwynno, gael ei eni yn 1700. Yn 1737, yn ôl y stori, rhedodd y deuddeng milltir o Gasnewydd i eglwys Bedwas mewn tri munud ar ddeg a deugain, a bu farw ar ddiwedd y ras. Mae cofeb ar ei fedd yn Llanwynno.[[cite:g09-dwb-guto]]",
     "## Nos Galan",
     "Rhedwyd ras ffordd Nos Galan gyntaf yn ardal Llanwynno ac Aberpennar yn 1958. Wedi bwlch o 1974 hyd 1983 daeth yn ôl yn 1984, ac mae’n dal i ddenu tyrfaoedd mawr bob Nos Galan.[[cite:g08-cvhs-ma]]",
+    "-> story-nos-galan-races.html | Nos Galan: y ras a redodd i’r Flwyddyn Newydd",
     "## Elaine Morgan",
     "Gwnaeth yr awdur a’r ddamcaniaethwraig esblygiad Elaine Morgan ei chartref yn Aberpennar, ac ym mis Mawrth 2022 dadorchuddiwyd cerflun ohoni yn y dref, yr ail a godwyd gan Monumental Welsh Women.[[cite:g08-bbc-elainemorgan,g08-guardian-mww,pm-emor-dwb]]",
 ])
@@ -1973,6 +1975,9 @@ LONG["town-blackwood"] = dict(rich=True, en=[
     "The soprano Margaret Price was born in Blackwood on 13 April 1941. She sang Mozart and Verdi in the great opera houses, and lovers of opera counted her among the twenty best sopranos in the world.[[cite:pm-mpri-dwb]]",
     "## The Chartist Bridge",
     "The Chartist Bridge, 227 metres long and held from a single A-shaped tower, was built by Arup for the Sirhowy Enterprise Way and named for the part this country played in the Chartist rising. The road opened to traffic on 23 December 2005.[[cite:g09-coflein-chartistbridge]]",
+    "## Cefn Fforest",
+    "Cefn Fforest, on the high ground above Blackwood, was a mining village of the Sirhowy valley. It was there that Patricia Wiltshire, the forensic ecologist who brought pollen into the work of Britain’s police, learned her first plants from her grandmother.[[cite:lr-pw-did,lr-pw-mun]]",
+    "-> story-patricia-wiltshire.html | Patricia Wiltshire, the pollen detective",
     "## Manic Street Preachers",
     "The Manic Street Preachers came from Blackwood, and their album Everything Must Go, released on 20 May 1996, went double platinum and gave them four top ten singles, among them A Design For Life.[[cite:g09-bbc-manics]]",
 ], cy=[
@@ -1986,6 +1991,9 @@ LONG["town-blackwood"] = dict(rich=True, en=[
     "Ganed y soprano Margaret Price yng Nghoed-duon ar 13 Ebrill 1941. Canodd Mozart a Verdi yn nhai opera mawr y byd, a chyfrifai carwyr opera hi ymhlith ugain soprano gorau’r byd.[[cite:pm-mpri-dwb]]",
     "## Pont y Siartwyr",
     "Codwyd Pont y Siartwyr, 227 metr o hyd ac yn cael ei dal gan un tŵr ar ffurf A, gan Arup ar gyfer Ffordd Fenter Sirhywi, a’i henwi am y rhan a chwaraeodd y fro hon yng ngwrthryfel y Siartwyr. Agorodd y ffordd i draffig ar 23 Rhagfyr 2005.[[cite:g09-coflein-chartistbridge]]",
+    "## Cefn Fforest",
+    "Pentref glofaol yng Nghwm Sirhywi oedd Cefn Fforest, ar y tir uchel uwchben Coed-duon. Yno y dysgodd Patricia Wiltshire, yr ecolegydd fforensig a ddaeth â phaill i waith heddluoedd Prydain, ei phlanhigion cyntaf gan ei mam-gu.[[cite:lr-pw-did,lr-pw-mun]]",
+    "-> story-patricia-wiltshire.html | Patricia Wiltshire, ditectif y paill",
     "## Manic Street Preachers",
     "O’r Coed-duon y daeth y Manic Street Preachers, ac aeth eu halbwm Everything Must Go, a ryddhawyd ar 20 Mai 1996, yn blatinwm dwbl a rhoi iddynt bedair sengl yn y deg uchaf, yn eu plith A Design For Life.[[cite:g09-bbc-manics]]",
 ])

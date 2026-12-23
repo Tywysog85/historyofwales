@@ -235,6 +235,8 @@ LONG["gaer-llwyd-burial-chamber"] = _page([
      "Mae Gaer Llwyd yn cario holl hanes Cymru mewn un cae. Cododd y ffermwyr cyntaf ei cherrig ar y gefnen uwchben Wysg a Hafren. Adeiladodd Brythoniaid Oes yr Haearn eu gwersylloedd o’i hamgylch. Enwodd pobl a siaradai Gymraeg hi’n garn lwyd ac yn gaer lwyd, ac adroddent sut y taflodd Twm Siôn Cati ei maen capan a sut y mae Caradog yn cysgu ar y mynydd i’r gogledd o’r ddinas fawr. Yn y bedwaredd ganrif ar bymtheg gwelodd hynafiaethydd o Sir Fynwy hi ar draws y caeau, tybio mai bwthyn oedd hi, ac yna’i hachub rhag y rhai a wnâi’r ffordd, a siaradodd ei gyd-awduron yn Archaeologia Cambrensis drosti pan fygythiwyd hi eto. Cymerodd y ffordd ei thwmpath a chymerodd y fferm rai o’i cherrig, ac eto mae’r maen capan yn gorffwys ar ei feini o hyd, wedi’i warchod gan y gyfraith. Slab llwyd wrth ffordd wledig, a godwyd gan ffermwyr cyntaf Gwent, mae’n dal i sefyll."),
     ("-> place-heston-brake-and-thornwell-long-barrows.html | Heston Brake and Thornwell Long Barrows",
      "-> place-heston-brake-and-thornwell-long-barrows.html | Hirgrugau Heston Brake a Thornwell"),
+    ("-> place-gwern-y-cleppa-long-barrow.html | Gwern y Cleppa Long Barrow",
+     "-> place-gwern-y-cleppa-long-barrow.html | Hirgrug Gwern y Cleppa"),
     ("-> place-caerwent.html | Caerwent Roman Town",
      "-> place-caerwent.html | Tref Rufeinig Caer-went"),
     ("-> place-llanmelin.html | Llanmelin Wood Hillfort",

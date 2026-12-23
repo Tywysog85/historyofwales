@@ -28,6 +28,7 @@ COUNTIES = [("powys", "Powys", "Powys"), ("anglesey", "Anglesey", "Ynys Môn"), 
 
 # (long read id, county key): the order within a county is the order of the cards
 STORIES = [
+    ("nos-galan-races", "rhondda"), ("patricia-wiltshire", "caerphilly"),
     ("epynt", "powys"), ("dan-yr-ogof-caves", "powys"), ("kerry-hill-dykes", "powys"), ("grange-of-cwmdeuddwr", "powys"), ("old-radnor-church", "powys"), ("radnorshire-bronze-tools", "powys"), ("pryces-of-gunley", "powys"), ("tomen-castle-radnor-forest", "powys"), ("epynt-inns", "powys"), ("epynt-last-week", "powys"), ("ynys-hir", "powys"), ("radnorshire-cymraeg", "powys"), ("bleddyn-ap-maenarch", "powys"), ("llywel-stone", "powys"), ("ty-illtud", "powys"), ("penrhys", "rhondda"), ("hen-dre-r-gelli", "rhondda"), ("ystafell-fach-stone", "powys"), ("llangurig", "powys"), ("llyfr-silin", "powys"), ("hiring-fairs", "powys"), ("brecknock-agricultural-society", "powys"), ("builth-longhouses", "powys"), ("llanwrtyd-wells", "powys"), ("llanafan-fawr", "powys"), ("abergwesyn", "powys"), ("erwood", "powys"), ("brecon-forest-tramroad", "powys"), ("red-kites", "powys"), ("mid-wales-railway", "powys"), ("maesyronnen", "powys"), ("radnor-forest-churches", "powys"), ("nansi-richards", "powys"), ("valleys-to-the-wells", "powys"), ("llanwddyn", "powys"), ("drowned-valleys", "powys"), ("drovers-roads", "powys"),
     ("timber-houses-powys", "powys"), ("wool-and-the-looms", "powys"), ("llywarch-hens-dyke", "powys"),
     # the seven discoveries of 22 December 2026

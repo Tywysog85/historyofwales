@@ -313,21 +313,21 @@ ADD["boston"] = dict(en=[
 ])
 
 ADD["peniarth-28"] = dict(en=[
-    "## Older than the Welsh",
+    "## Older than any Welsh lawbook",
     "When Aneurin Owen printed the laws of Wales, he gave three Latin versions in his second volume, and the first of them, Latin A, was taken from this book. J. Gwenogvryn Evans dated it to between 1175 and 1200, which made it, as J. E. Lloyd wrote, older than any Welsh text of the law.[[cite:bk3-lloyd-latin,bk3-owen-laws]]",
     "## A book for the churchmen of Dyfed",
     "Its law is the law of Dyfed. It has the section on the ‘bishop-houses’ of Dyfed, the chief churches of the land, with Llawhaden added to the list, and Lloyd thought it may once have belonged to a bishop of St Davids.[[cite:bk3-lloyd-latin]]",
     "The Latin versions, Lloyd believed, were made for churchmen who held land and sat as judges but did not know Welsh. Their makers could not always find the Latin for a Welsh idea, and whole clauses are left in Welsh. For the penteulu, the captain of the king’s war band, the second Latin text writes princeps militie and the third paterfamilias, but this book keeps the Welsh word itself: penteylu.[[cite:bk3-lloyd-latin]]",
-    "Because the Latin texts were made from Welsh lawbooks older than any that survive, Lloyd held that what they share is the nearest we are ever likely to come to the law that Hywel proclaimed.[[cite:bk3-lloyd-latin]]",
+    "Because the Latin texts were made from Welsh lawbooks older than any that survive, Lloyd held that what they share is the nearest witness there is ever likely to be to the law that Hywel proclaimed.[[cite:bk3-lloyd-latin]]",
     "## The pictures in glass",
     "Its pictures have gone out into the world. At the Hywel Dda Centre in Whitland, the town where Hywel’s assembly met, the prologue of the law is etched into the front windows, with copies of some of the Peniarth 28 drawings.[[cite:bk3-hywelcentre,bk3-lloyd-laws]]",
 ], cy=[
-    "## Yn hŷn na’r Gymraeg",
+    "## Yn hŷn na’r llyfrau cyfraith Cymraeg",
     "Pan argraffodd Aneurin Owen gyfreithiau Cymru, rhoddodd dair fersiwn Ladin yn ei ail gyfrol, a daeth y gyntaf ohonynt, Lladin A, o’r llyfr hwn. Dyddiodd J. Gwenogvryn Evans ef i rhwng 1175 a 1200, a’i gwnâi, fel yr ysgrifennodd J. E. Lloyd, yn hŷn nag unrhyw destun Cymraeg o’r gyfraith.[[cite:bk3-lloyd-latin,bk3-owen-laws]]",
     "## Llyfr i wŷr eglwysig Dyfed",
     "Cyfraith Dyfed yw ei gyfraith. Mae ynddo’r adran ar ‘esgobdai’ Dyfed, prif eglwysi’r wlad, gyda Llawhaden wedi’i ychwanegu at y rhestr, a thybiai Lloyd iddo efallai berthyn unwaith i un o esgobion Tyddewi.[[cite:bk3-lloyd-latin]]",
     "Credai Lloyd i’r fersiynau Lladin gael eu gwneud i wŷr eglwysig a ddaliai dir ac a eisteddai’n farnwyr ond nad oedd ganddynt Gymraeg. Ni allai eu lluniwyr bob amser gael y Lladin am syniad Cymraeg, a gadewir cymalau cyfan yn Gymraeg. Am y penteulu, capten gosgordd y brenin, mae’r ail destun Lladin yn ysgrifennu princeps militie a’r trydydd paterfamilias, ond mae’r llyfr hwn yn cadw’r gair Cymraeg ei hun: penteylu.[[cite:bk3-lloyd-latin]]",
-    "Gan i’r testunau Lladin gael eu gwneud o lyfrau cyfraith Cymraeg hŷn nag unrhyw un sydd wedi goroesi, daliai Lloyd mai’r hyn sy’n gyffredin iddynt yw’r agosaf y down byth at y gyfraith a gyhoeddodd Hywel.[[cite:bk3-lloyd-latin]]",
+    "Gan i’r testunau Lladin gael eu gwneud o lyfrau cyfraith Cymraeg hŷn nag unrhyw un sydd wedi goroesi, daliai Lloyd mai’r hyn sy’n gyffredin iddynt yw’r tyst agosaf a geir byth at y gyfraith a gyhoeddodd Hywel.[[cite:bk3-lloyd-latin]]",
     "## Y lluniau mewn gwydr",
     "Mae ei luniau wedi mynd allan i’r byd. Yng Nghanolfan Hywel Dda yn Hendy-gwyn, y dref lle cyfarfu cynulliad Hywel, mae brolog y gyfraith wedi’i ysgythru ar y ffenestri blaen, gyda chopïau o rai o ddarluniau Peniarth 28.[[cite:bk3-hywelcentre,bk3-lloyd-laws]]",
 ])
@@ -356,7 +356,7 @@ ADD["vespasian"] = dict(en=[
 
 ADD["martianus"] = dict(en=[
     "## The Welsh words in it",
-    "The Welsh notes in this book are a treasure for the history of our words. In them the word tref already means ‘house’ or ‘home’, the meaning that lives on in adref, ‘homewards’, and gartref, ‘at home’, and in very many of the trefs of the place-names of Wales, as J. E. Lloyd pointed out.[[cite:bk3-lloyd-tref]]",
+    "The Welsh notes in this book are a treasure for the history of Welsh words. In them the word tref already means ‘house’ or ‘home’, the meaning that lives on in adref, ‘homewards’, and gartref, ‘at home’, and in very many of the trefs of the place-names of Wales, as J. E. Lloyd pointed out.[[cite:bk3-lloyd-tref]]",
     "## A wide learning",
     "Lloyd counted this book among the proofs that learning did not die in the monasteries of Wales. Copies of Ovid, of Juvencus and of Martianus Capella, with many of their words explained in the Cymraeg of the ninth century, show that the monks of Wales studied far more than the Scriptures: their learning ranged over a wide field.[[cite:bk3-lloyd-glosses]]",
     "## Reading the glosses",
@@ -366,7 +366,7 @@ ADD["martianus"] = dict(en=[
     "This book had gone to England by the 930s and came at last to the library of Archbishop Parker, and so it was kept safe for more than a thousand years, with its Welsh words still in its margins.[[cite:parker-153]]",
 ], cy=[
     "## Y geiriau Cymraeg ynddo",
-    "Mae’r nodiadau Cymraeg yn y llyfr hwn yn drysor i hanes ein geiriau. Ynddynt mae’r gair tref eisoes yn golygu ‘tŷ’ neu ‘gartref’, yr ystyr sy’n fyw o hyd yn adref a gartref, ac mewn llawer iawn o ‘drefi’ enwau lleoedd Cymru, fel y nododd J. E. Lloyd.[[cite:bk3-lloyd-tref]]",
+    "Mae’r nodiadau Cymraeg yn y llyfr hwn yn drysor i hanes geiriau Cymraeg. Ynddynt mae’r gair tref eisoes yn golygu ‘tŷ’ neu ‘gartref’, yr ystyr sy’n fyw o hyd yn adref a gartref, ac mewn llawer iawn o ‘drefi’ enwau lleoedd Cymru, fel y nododd J. E. Lloyd.[[cite:bk3-lloyd-tref]]",
     "## Dysg eang",
     "Cyfrifai Lloyd y llyfr hwn ymhlith y profion na bu farw dysg ym mynachlogydd Cymru. Dengys copïau o Ofydd, o Juvencus ac o Martianus Capella, a llawer o’u geiriau wedi’u hesbonio yng Nghymraeg y nawfed ganrif, fod mynaich Cymru’n astudio llawer mwy na’r Ysgrythur: crwydrai eu dysg dros faes eang.[[cite:bk3-lloyd-glosses]]",
     "## Darllen y glosau",
@@ -462,7 +462,7 @@ ADD["peniarth-17"] = dict(en=[
     "## The only life of a prince",
     "J. E. Lloyd wrote that Gruffudd ap Cynan has the unique distinction among the Welsh princes of being the subject of a biography. It was composed in the reign of his son Owain Gwynedd, near enough to Gruffudd’s own time to be a valuable authority, and Lloyd used its evidence ‘without hesitation’.[[cite:bk3-lloyd-gruffudd]]",
     "## Born in Dublin",
-    "From the History we learn that Gruffudd’s father Cynan had found safety in the Norse kingdom of Dublin, and married Ragnhildr, a granddaughter of King Sitric Silkbeard. Gruffudd was born there in 1054 or 1055 and was fostered with a family at Swords, north of the city.[[cite:bk3-lloyd-gruffudd]]",
+    "The History tells that Gruffudd’s father Cynan had found safety in the Norse kingdom of Dublin, and married Ragnhildr, a granddaughter of King Sitric Silkbeard. Gruffudd was born there in 1054 or 1055 and was fostered with a family at Swords, north of the city.[[cite:bk3-lloyd-gruffudd]]",
     "When he first came to Gwynedd to claim his inheritance he was called not ‘son of Cynan’ but ‘grandson of Iago’, for no one of his line had ruled north Wales since his grandfather Iago ab Idwal was killed in 1039.[[cite:bk3-lloyd-gruffudd]]",
     "## A book of the great age",
     "Peniarth 17 was written in the years that Daniel Huws saw as the first great age of Welsh books, when, from the middle of the thirteenth century, they suddenly ‘crowd in’, better made than most of those that came after.[[cite:bk3-huws-five,nlw-pen17]]",
@@ -471,7 +471,7 @@ ADD["peniarth-17"] = dict(en=[
     "## Unig fuchedd tywysog",
     "Ysgrifennodd J. E. Lloyd fod gan Ruffudd ap Cynan yr anrhydedd unigryw ymhlith tywysogion Cymru o fod yn wrthrych cofiant. Fe’i lluniwyd yn nheyrnasiad ei fab Owain Gwynedd, yn ddigon agos i amser Gruffudd ei hun i fod yn awdurdod gwerthfawr, a defnyddiodd Lloyd ei dystiolaeth ‘yn ddibetrus’.[[cite:bk3-lloyd-gruffudd]]",
     "## Ei eni yn Nulyn",
-    "O’r Hanes y dysgwn fod Cynan, tad Gruffudd, wedi cael noddfa yn nheyrnas Lychlynnaidd Dulyn, ac wedi priodi Ragnhildr, wyres i’r brenin Sitric Farf Sidan. Ganwyd Gruffudd yno yn 1054 neu 1055 a’i fagu ar faeth gyda theulu yn Swords, i’r gogledd o’r ddinas.[[cite:bk3-lloyd-gruffudd]]",
+    "Dywed yr Hanes fod Cynan, tad Gruffudd, wedi cael noddfa yn nheyrnas Lychlynnaidd Dulyn, ac wedi priodi Ragnhildr, wyres i’r brenin Sitric Farf Sidan. Ganwyd Gruffudd yno yn 1054 neu 1055 a’i fagu ar faeth gyda theulu yn Swords, i’r gogledd o’r ddinas.[[cite:bk3-lloyd-gruffudd]]",
     "Pan ddaeth gyntaf i Wynedd i hawlio’i etifeddiaeth fe’i gelwid nid yn ‘fab Cynan’ ond yn ‘ŵyr Iago’, oherwydd ni bu neb o’i linach yn rheoli’r gogledd ers lladd ei daid Iago ab Idwal yn 1039.[[cite:bk3-lloyd-gruffudd]]",
     "## Llyfr o’r oes fawr",
     "Ysgrifennwyd Peniarth 17 yn y blynyddoedd a welai Daniel Huws fel oes fawr gyntaf y llyfrau Cymraeg, pan, o ganol y drydedd ganrif ar ddeg, y maent yn sydyn yn ‘tyrru i mewn’, yn well eu gwneuthuriad na’r rhan fwyaf o’r rhai a ddaeth wedyn.[[cite:bk3-huws-five,nlw-pen17]]",
