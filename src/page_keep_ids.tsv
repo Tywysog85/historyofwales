@@ -2960,7 +2960,7 @@ cy/testunau/cynddylan	p63c9faed peea51a08 s0bbf537e s319bc4bd s37ff9153 s56851fa
 cy/testunau/cyntaf-gair	s138bb080 s1b2d2d37 s1e40f136 s47fae023 s5b341b91 s64fda1e1 s793a4e6d s9a26edea sc052ca95 scb69a7fa se252f0ff se9927912 sea62d2f4 sf40fa00a
 cy/testunau/dadolwch-urien	s6179b624 sc1aa777b scd38dd15 sde4f88a9 sf7044161
 cy/testunau/dafydd-nanmor-tywyn	s85b788d2 s992e7767 scba54874 scf55b2cd sed3e6625
-cy/testunau/daniel-marwnad-owain	s432a4384 sd778093e se84b2e5e
+cy/testunau/daniel-marwnad-owain	s360b08f0 s432a4384 s660c59cf s8b4e5141 s8e54c47a s9a1a3a58 sadd5fe14 sbcba0dff sc8889896 sd778093e sd86b4e19 sd8fcd61d se2242d7c se84b2e5e sebf330c2 sf819eb6b
 cy/testunau/dares	s033af261 s6b2091a2 s78b5367b s938a0995 s96d9cba9 sa45e94ff scaa8e7a6 sd6e5ea58 sd8caf734 sdd206f7c se274ddf4 sfdc3f9ff
 cy/testunau/daronwy	s0a32d336 s19f50215 s1d13f030 s2646a90f s378d1778 s3cd88ec9 s557d5e32 s55b75dcd s5d687bab s8aff2754 s8f33073c sa7533f22 sb1656beb sb30fbbfa sb8bc506e scd38dd15 sd6318870 sf7044161
 cy/testunau/demensuris	p6e0d6fdc pf7714c4c s1766b570 s27ec629e s33ea5104 s3ac4342f s52ecf217 s6b206301 s75725f1f s8d4b4dc3 saac4ccab sc421de7e sdb92ae13 se19d06ac
@@ -3052,7 +3052,7 @@ cy/testunau/gwelygorddau-powys	s050aa1ea s0e29bf73 s10ce8820 s36096c9b s426da175
 cy/testunau/gwernen-englynion	s432a4384 se84b2e5e
 cy/testunau/gwerth-gwyllt-a-dof	s1de856d2 s24fd49ef s30647ec5 s53b46fa5 s7eb53756 sa590115b sa882b71b sb6625b8a se8df1b04
 cy/testunau/gwgon-brydydd-llywelyn	s432a4384 s9e9494af sd778093e se84b2e5e
-cy/testunau/gwilym-ryfel-dadolwch	s432a4384 sd778093e se84b2e5e
+cy/testunau/gwilym-ryfel-dadolwch	s330ed51b s360b08f0 s3902373b s432a4384 s74a18226 s7576043d s77794a9e s7d82f584 s8e54c47a s8e5df8c7 sa6967d69 sbcba0dff scaecf58e sd778093e se1bc11cb se2242d7c se37b102b se84b2e5e sebf330c2 sedec63c8 sf43c2221
 cy/testunau/gwilym-ryfel-hanpych	s330ed51b s432a4384 s74a18226 s7576043d s7d82f584 s8e54c47a s8e5df8c7 s8f7f4f58 sbcba0dff sbe72130f scaecf58e sd4ed9c8d sd55a9ced sd778093e sd8fcd61d se2242d7c se37b102b se84b2e5e sebf330c2 sedec63c8 sf6d2b9db
 cy/testunau/gwledig-ar-bennic	s0828ccd2 s0a3c64b8 s138bb080 s1e40f136 s204ba2bb s4bd13282 s4ea7987c s578571ff s5b341b91 s7c719036 s8a4abb00 s8e54c47a sa243c90f sa3a08f0b sb0198214 sb133d023 sbf173078 sc665a913 se2fcb9ae se6b02fa6
 cy/testunau/gwyn	p09d0b4e1 p8f387c72 s03de9f8b s285c5046 s3466ad0e s454c5afe s460a7e51 s485068b7 s5e865c72 s5eb23185 s6dc78fd0 s95de1d00 sa681a8e6 saa9afb7a sb713e879 sbbb1ef44 sc7e66e69 sd5e21507 sde272d96
@@ -3079,7 +3079,7 @@ cy/testunau/hywel-foel-twr	s432a4384 sd778093e se84b2e5e
 cy/testunau/hywel-fwyall	p2d54476d s070b65a1 s07310c6b s096b0a6a s0ec4074e s115e6a12 s2342bdc7 s39ae9f5a s3dffd478 s422b2a65 s4d02c63e s4d528976 s7f7e78b8 s85426196 s94f519ce s982b9ba3 sbfc9448d sd297c989 sdea4531d sea0dc8a0
 cy/testunau/hywel-fy-newis	s1fea0a4e s27a41693 s36d985e6 s3ad3f794 s426da175 s432a4384 s7576043d s85cc79f2 s8e54c47a s8f7f4f58 s91ce4057 sa4fc1b74 sbcba0dff sd0fff91c sd778093e se2242d7c se84b2e5e sebf330c2 sedec63c8
 cy/testunau/hywel-gorfynwy	s1fea0a4e s27a41693 s330ed51b s36d985e6 s3ad3f794 s432a4384 s78007d27 s91ce4057 sa824b2a3 sbcba0dff sd0fff91c sd778093e sd8fcd61d se2242d7c se84b2e5e
-cy/testunau/hywel-rhuddlan	s360b08f0 s36d985e6 s3eee8ac1 s432a4384 sc4c25604 sd778093e se84b2e5e sf819eb6b sfd9feafe
+cy/testunau/hywel-rhuddlan	s117e9156 s27a41693 s360b08f0 s36d985e6 s3ad3f794 s3eee8ac1 s432a4384 s8e54c47a s91ce4057 sadd5fe14 sb5b79260 sc4c25604 scaecf58e sd0fff91c sd778093e se2242d7c se84b2e5e sf819eb6b sfd9feafe
 cy/testunau/iolo-goch-himself	s05b84c11 s17950a55 s867b6228
 cy/testunau/iolo-goch-ithel-llywelyn-goch	s1bb8a924 s444e2fa5 s9975c834 se5ebf8fb
 cy/testunau/iolo-goch-kings-captains	s05a998ce s16eb4c37 s97bb1915 s9d8ed0b4 sbd606508
@@ -3216,16 +3216,16 @@ cy/testunau/prif-gyfarch-taliesin	s15805530 s557d5e32 s5d687bab s874a65a5 s92bda
 cy/testunau/prydydd-moch-arwyrain-llywelyn	pd991de15 s02855960 s1466c8a4 s185a6f95 s187fa585 s347e96d5 s3e11fb16 s40b3b3d7 s432a4384 s81789b42 s8836bb96 s9e9494af sbb673110 scc4a2172 sd778093e se121dc20 se25a76cf se5eb20d7 se84b2e5e
 cy/testunau/prydydd-moch-arwyrain-rhodri	s432a4384 sd778093e se121dc20 se84b2e5e
 cy/testunau/prydydd-moch-arwyrain-rhodri-2	s432a4384 sd778093e se121dc20 se84b2e5e
-cy/testunau/prydydd-moch-awdl-rhodri	s432a4384 sd778093e se121dc20 se84b2e5e
+cy/testunau/prydydd-moch-awdl-rhodri	s08fe1857 s321dcb71 s432a4384 s56dac267 s5f10a0b3 s74a18226 s7576043d s81f99abd s8e54c47a s8f7f4f58 s9a1a3a58 sa6967d69 sb3f50b7c sbcba0dff sc006bc05 scc4a0bb0 scd30b2d8 sd4ed9c8d sd55a9ced sd778093e se121dc20 se2242d7c se84b2e5e sebf330c2 sf43c2221 sf819eb6b
 cy/testunau/prydydd-moch-bygwth-dafydd	s432a4384 sd778093e se121dc20 se84b2e5e
 cy/testunau/prydydd-moch-bygwth-gruffudd	s432a4384 sd778093e se121dc20 se84b2e5e
 cy/testunau/prydydd-moch-canu-bychan	s432a4384 s9e9494af sd778093e se121dc20 se84b2e5e
 cy/testunau/prydydd-moch-canu-dafydd	s432a4384 sd778093e se121dc20 se84b2e5e
 cy/testunau/prydydd-moch-canu-i-dduw	s432a4384 se121dc20 se84b2e5e
 cy/testunau/prydydd-moch-canu-mawr	s432a4384 s9e9494af sce09595d sd778093e se121dc20 se84b2e5e
-cy/testunau/prydydd-moch-croeso-gruffudd	s432a4384 sd778093e se121dc20 se84b2e5e
+cy/testunau/prydydd-moch-croeso-gruffudd	s08fe1857 s18d19b4c s19a7c27c s31d02121 s432a4384 s51070480 s5cae15db s6057c336 s857456d8 s8836bb96 s8e54c47a s8e5df8c7 s96191785 sa16f30ae sa6967d69 sa91bcfc7 sb0f26554 scd30b2d8 sd778093e sd8925dc2 se121dc20 se2242d7c se3334de0 se76d5904 se84b2e5e sebf330c2 sf43c2221
 cy/testunau/prydydd-moch-cyfarch-dafydd	s432a4384 sd778093e se121dc20 se84b2e5e
-cy/testunau/prydydd-moch-englyn-bleddyn	s432a4384 se121dc20 se84b2e5e
+cy/testunau/prydydd-moch-englyn-bleddyn	s08fe1857 s117e9156 s360b08f0 s432a4384 s5f10a0b3 s660c59cf s7576043d s81f99abd s8e54c47a s8e5df8c7 s8f7f4f58 s96191785 s9a1a3a58 sa16f30ae sa31fd3d2 sa6967d69 sc95e3eae se121dc20 se2242d7c se84b2e5e sebf330c2 sf43c2221
 cy/testunau/prydydd-moch-englynion-llywelyn	s432a4384 s9e9494af sd778093e se121dc20 se84b2e5e
 cy/testunau/prydydd-moch-gruffudd-ap-cynan	s432a4384 sd778093e se121dc20 se84b2e5e
 cy/testunau/prydydd-moch-gruffudd-ap-hywel	s432a4384 se121dc20 se84b2e5e
@@ -6498,7 +6498,7 @@ en/texts/cynddylan	p63c9faed peea51a08 s0bbf537e s319bc4bd s37ff9153 s56851fa2 s
 en/texts/cyntaf-gair	s138bb080 s1b2d2d37 s1e40f136 s47fae023 s5b341b91 s64fda1e1 s793a4e6d s9a26edea sc052ca95 scb69a7fa se252f0ff se9927912 sea62d2f4 sf40fa00a
 en/texts/dadolwch-urien	s6179b624 sc1aa777b scd38dd15 sde4f88a9 sf7044161
 en/texts/dafydd-nanmor-tywyn	s85b788d2 s992e7767 scba54874 scf55b2cd sed3e6625
-en/texts/daniel-marwnad-owain	s432a4384 sd778093e se84b2e5e
+en/texts/daniel-marwnad-owain	s360b08f0 s432a4384 s660c59cf s8b4e5141 s8e54c47a s9a1a3a58 sadd5fe14 sbcba0dff sc8889896 sd778093e sd86b4e19 sd8fcd61d se2242d7c se84b2e5e sebf330c2 sf819eb6b
 en/texts/dares	s033af261 s6b2091a2 s78b5367b s938a0995 s96d9cba9 sa45e94ff scaa8e7a6 sd6e5ea58 sd8caf734 sdd206f7c se274ddf4 sfdc3f9ff
 en/texts/daronwy	s0a32d336 s19f50215 s1d13f030 s2646a90f s378d1778 s3cd88ec9 s557d5e32 s55b75dcd s5d687bab s8aff2754 s8f33073c sa7533f22 sb1656beb sb30fbbfa sb8bc506e scd38dd15 sd6318870 sf7044161
 en/texts/demensuris	p6e0d6fdc pf7714c4c s1766b570 s27ec629e s33ea5104 s3ac4342f s52ecf217 s6b206301 s75725f1f s8d4b4dc3 saac4ccab sc421de7e sdb92ae13 se19d06ac
@@ -6590,7 +6590,7 @@ en/texts/gwelygorddau-powys	s050aa1ea s0e29bf73 s10ce8820 s36096c9b s426da175 s4
 en/texts/gwernen-englynion	s432a4384 se84b2e5e
 en/texts/gwerth-gwyllt-a-dof	s1de856d2 s24fd49ef s30647ec5 s53b46fa5 s7eb53756 sa590115b sa882b71b sb6625b8a se8df1b04
 en/texts/gwgon-brydydd-llywelyn	s432a4384 s9e9494af sd778093e se84b2e5e
-en/texts/gwilym-ryfel-dadolwch	s432a4384 sd778093e se84b2e5e
+en/texts/gwilym-ryfel-dadolwch	s330ed51b s360b08f0 s3902373b s432a4384 s74a18226 s7576043d s77794a9e s7d82f584 s8e54c47a s8e5df8c7 sa6967d69 sbcba0dff scaecf58e sd778093e se1bc11cb se2242d7c se37b102b se84b2e5e sebf330c2 sedec63c8 sf43c2221
 en/texts/gwilym-ryfel-hanpych	s330ed51b s432a4384 s74a18226 s7576043d s7d82f584 s8e54c47a s8e5df8c7 s8f7f4f58 sbcba0dff sbe72130f scaecf58e sd4ed9c8d sd55a9ced sd778093e sd8fcd61d se2242d7c se37b102b se84b2e5e sebf330c2 sedec63c8 sf6d2b9db
 en/texts/gwledig-ar-bennic	s0828ccd2 s0a3c64b8 s138bb080 s1e40f136 s204ba2bb s4bd13282 s4ea7987c s578571ff s5b341b91 s7c719036 s8a4abb00 s8e54c47a sa243c90f sa3a08f0b sb0198214 sb133d023 sbf173078 sc665a913 se2fcb9ae se6b02fa6
 en/texts/gwyn	p09d0b4e1 p8f387c72 s03de9f8b s285c5046 s3466ad0e s454c5afe s460a7e51 s485068b7 s5e865c72 s5eb23185 s6dc78fd0 s95de1d00 sa681a8e6 saa9afb7a sb713e879 sbbb1ef44 sc7e66e69 sd5e21507 sde272d96
@@ -6617,7 +6617,7 @@ en/texts/hywel-foel-twr	s432a4384 sd778093e se84b2e5e
 en/texts/hywel-fwyall	p2d54476d s070b65a1 s07310c6b s096b0a6a s0ec4074e s115e6a12 s2342bdc7 s39ae9f5a s3dffd478 s422b2a65 s4d02c63e s4d528976 s7f7e78b8 s85426196 s94f519ce s982b9ba3 sbfc9448d sd297c989 sdea4531d sea0dc8a0
 en/texts/hywel-fy-newis	s1fea0a4e s27a41693 s36d985e6 s3ad3f794 s426da175 s432a4384 s7576043d s85cc79f2 s8e54c47a s8f7f4f58 s91ce4057 sa4fc1b74 sbcba0dff sd0fff91c sd778093e se2242d7c se84b2e5e sebf330c2 sedec63c8
 en/texts/hywel-gorfynwy	s1fea0a4e s27a41693 s330ed51b s36d985e6 s3ad3f794 s432a4384 s78007d27 s91ce4057 sa824b2a3 sbcba0dff sd0fff91c sd778093e sd8fcd61d se2242d7c se84b2e5e
-en/texts/hywel-rhuddlan	s360b08f0 s36d985e6 s3eee8ac1 s432a4384 sc4c25604 sd778093e se84b2e5e sf819eb6b sfd9feafe
+en/texts/hywel-rhuddlan	s117e9156 s27a41693 s360b08f0 s36d985e6 s3ad3f794 s3eee8ac1 s432a4384 s8e54c47a s91ce4057 sadd5fe14 sb5b79260 sc4c25604 scaecf58e sd0fff91c sd778093e se2242d7c se84b2e5e sf819eb6b sfd9feafe
 en/texts/iolo-goch-himself	s05b84c11 s17950a55 s867b6228
 en/texts/iolo-goch-ithel-llywelyn-goch	s1bb8a924 s444e2fa5 s9975c834 se5ebf8fb
 en/texts/iolo-goch-kings-captains	s05a998ce s16eb4c37 s97bb1915 s9d8ed0b4 sbd606508
@@ -6754,16 +6754,16 @@ en/texts/prif-gyfarch-taliesin	s15805530 s557d5e32 s5d687bab s874a65a5 s92bda923
 en/texts/prydydd-moch-arwyrain-llywelyn	pd991de15 s02855960 s1466c8a4 s185a6f95 s187fa585 s347e96d5 s3e11fb16 s40b3b3d7 s432a4384 s81789b42 s8836bb96 s9e9494af sbb673110 scc4a2172 sd778093e se121dc20 se25a76cf se5eb20d7 se84b2e5e
 en/texts/prydydd-moch-arwyrain-rhodri	s432a4384 sd778093e se121dc20 se84b2e5e
 en/texts/prydydd-moch-arwyrain-rhodri-2	s432a4384 sd778093e se121dc20 se84b2e5e
-en/texts/prydydd-moch-awdl-rhodri	s432a4384 sd778093e se121dc20 se84b2e5e
+en/texts/prydydd-moch-awdl-rhodri	s08fe1857 s321dcb71 s432a4384 s56dac267 s5f10a0b3 s74a18226 s7576043d s81f99abd s8e54c47a s8f7f4f58 s9a1a3a58 sa6967d69 sb3f50b7c sbcba0dff sc006bc05 scc4a0bb0 scd30b2d8 sd4ed9c8d sd55a9ced sd778093e se121dc20 se2242d7c se84b2e5e sebf330c2 sf43c2221 sf819eb6b
 en/texts/prydydd-moch-bygwth-dafydd	s432a4384 sd778093e se121dc20 se84b2e5e
 en/texts/prydydd-moch-bygwth-gruffudd	s432a4384 sd778093e se121dc20 se84b2e5e
 en/texts/prydydd-moch-canu-bychan	s432a4384 s9e9494af sd778093e se121dc20 se84b2e5e
 en/texts/prydydd-moch-canu-dafydd	s432a4384 sd778093e se121dc20 se84b2e5e
 en/texts/prydydd-moch-canu-i-dduw	s432a4384 se121dc20 se84b2e5e
 en/texts/prydydd-moch-canu-mawr	s432a4384 s9e9494af sce09595d sd778093e se121dc20 se84b2e5e
-en/texts/prydydd-moch-croeso-gruffudd	s432a4384 sd778093e se121dc20 se84b2e5e
+en/texts/prydydd-moch-croeso-gruffudd	s08fe1857 s18d19b4c s19a7c27c s31d02121 s432a4384 s51070480 s5cae15db s6057c336 s857456d8 s8836bb96 s8e54c47a s8e5df8c7 s96191785 sa16f30ae sa6967d69 sa91bcfc7 sb0f26554 scd30b2d8 sd778093e sd8925dc2 se121dc20 se2242d7c se3334de0 se76d5904 se84b2e5e sebf330c2 sf43c2221
 en/texts/prydydd-moch-cyfarch-dafydd	s432a4384 sd778093e se121dc20 se84b2e5e
-en/texts/prydydd-moch-englyn-bleddyn	s432a4384 se121dc20 se84b2e5e
+en/texts/prydydd-moch-englyn-bleddyn	s08fe1857 s117e9156 s360b08f0 s432a4384 s5f10a0b3 s660c59cf s7576043d s81f99abd s8e54c47a s8e5df8c7 s8f7f4f58 s96191785 s9a1a3a58 sa16f30ae sa31fd3d2 sa6967d69 sc95e3eae se121dc20 se2242d7c se84b2e5e sebf330c2 sf43c2221
 en/texts/prydydd-moch-englynion-llywelyn	s432a4384 s9e9494af sd778093e se121dc20 se84b2e5e
 en/texts/prydydd-moch-gruffudd-ap-cynan	s432a4384 sd778093e se121dc20 se84b2e5e
 en/texts/prydydd-moch-gruffudd-ap-hywel	s432a4384 se121dc20 se84b2e5e
