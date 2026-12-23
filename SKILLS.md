@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Working through a long outside audit** (23 Dec 2026): put each finding's old and new words in a list, find the old words in `src/` with the `[[cite:…]]` marks and tags ignored, change only the words that differ, then grep for the same mistake in other copies (In Brief, FAQ, At a Glance, picture words, source notes). After the build, look for the old words again in the finished pages.
 - **A new person whose long page file is not an age suffix** (23 Dec 2026, Rhirid Flaidd): `src/person_long_rf.py` needs its own load line in `src/person_long.py`; old spellings for search go in the P bio and in `ALIAS` at the top of `src/static/search.js` (ririd → rhirid, blaidd → flaidd).
 - **Sources, addresses and woven text are guarded (23 Dec 2026, Ifan's items 29–36, 45, 46; tests `python3 tools/test_source_checks.py`, a few seconds):**
   - One source name = one source across all of `src/`; a clash or a broken `[[cite:…]]` stops the build with the file and line (`src/source_checks.py`). Start new names with your page's own prefix.
