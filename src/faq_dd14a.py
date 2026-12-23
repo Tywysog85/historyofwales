@@ -59,9 +59,9 @@ FAQ = {
     ],
     "person-einion-ap-gwalchmai.html": [
         ("Who was Einion ap Gwalchmai’s father?",
-         "His father was Gwalchmai ap Meilyr, the Anglesey court poet of Owain Gwynedd, and his grandfather was Meilyr Brydydd, chief poet of Gruffudd ap Cynan. They are the likeliest line of hereditary poets known in Wales.",
+         "His father was Gwalchmai ap Meilyr, the Anglesey court poet of Owain Gwynedd, and his grandfather was Meilyr Brydydd, chief poet of Gruffudd ap Cynan. The three generations were poets to the princes of Gwynedd, and the Record of Caernarvon links Gwalchmai and his sons with Trewalchmai in Anglesey.",
          "Pwy oedd tad Einion ap Gwalchmai?",
-         "Ei dad oedd Gwalchmai ap Meilyr, bardd llys Owain Gwynedd o Fôn, a’i daid oedd Meilyr Brydydd, pencerdd Gruffudd ap Cynan. Hwy yw’r llinach debycaf o feirdd etifeddol a wyddys amdani yng Nghymru."),
+         "Ei dad oedd Gwalchmai ap Meilyr, bardd llys Owain Gwynedd o Fôn, a’i daid oedd Meilyr Brydydd, pencerdd Gruffudd ap Cynan. Bu’r tair cenhedlaeth yn feirdd i dywysogion Gwynedd, ac mae Cofnod Caernarfon yn cysylltu Gwalchmai a’i feibion â Threwalchmai ym Môn."),
         ("What poems by Einion ap Gwalchmai survive?",
          "Part of an awdl to Llywelyn ab Iorwerth, an elegy for Nest, daughter of Hywel of Tywyn in Meirionnydd, and three awdlau to God. They are kept in the Hendregadredd Manuscript.",
          "Pa gerddi gan Einion ap Gwalchmai sydd wedi goroesi?",
