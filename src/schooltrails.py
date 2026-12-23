@@ -70,7 +70,9 @@ def quiz_html(t):
         btns = "".join(f'<button type="button" class="lw-a" data-ok="{1 if j == ok else 0}">{bi(a, b)}</button>' for j, (a, b) in enumerate(ans))
         # the question (with its number) takes the focus first, then Tab reaches the answers (review list 3, no. 53)
         qid = f'stq-{t["id"]}-{k}'
-        qs += (f'<div class="lw-q st-q" data-q="{k}" role="group" tabindex="-1" aria-labelledby="{qid}-n {qid}-h"{"" if k == 0 else " hidden"}><p class="eyebrow" id="{qid}-n">{bi(f"Question {k + 1} of {n}", f"Cwestiwn {k + 1} o {n}")}</p>'
+        # every question shows in the page's HTML, so without JavaScript the quiz reads as a worksheet; the script hides
+        # questions 2 onwards when it runs (review list 9, no. 217)
+        qs += (f'<div class="lw-q st-q" data-q="{k}" role="group" tabindex="-1" aria-labelledby="{qid}-n {qid}-h"><p class="eyebrow" id="{qid}-n">{bi(f"Question {k + 1} of {n}", f"Cwestiwn {k + 1} o {n}")}</p>'
                f'<h3 id="{qid}-h">{bi(qen, qcy)}</h3><div class="lw-as">{btns}</div><p class="lw-fb" role="status" tabindex="-1"></p><p class="lw-why" hidden>{bi(wen, wcy)}</p>'
                f'<button type="button" class="btn solid lw-next" hidden>{bi("Next question", "Y cwestiwn nesaf")} →</button></div>')
     end = (f'<div class="lw-end" hidden tabindex="-1" role="status"><p class="eyebrow">{bi("Your score", "Eich sgôr")}</p><p class="lw-score"><span class="lw-s">0</span> / {n}</p>'
@@ -153,6 +155,7 @@ def pages():
 
 JS = r"""<script>(function(){
 [].forEach.call(document.querySelectorAll(".st-quiz"),function(box){var qs=box.querySelectorAll(".lw-q"),end=box.querySelector(".lw-end"),score=0,n=qs.length;
+[].forEach.call(qs,function(x,k){if(k>0)x.hidden=true});
 box.onclick=function(ev){var a=ev.target.closest(".lw-a"),q=ev.target.closest(".lw-q");
 if(a&&q&&!q.dataset.done){q.dataset.done=1;var ok=a.dataset.ok==="1";if(ok)score++;a.classList.add(ok?"right":"wrong");var good=a;
 [].forEach.call(q.querySelectorAll(".lw-a"),function(x){x.disabled=true;if(x.dataset.ok==="1"){x.classList.add("right");good=x}});

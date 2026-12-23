@@ -162,11 +162,13 @@ ADD["brycheiniog"] = dict(en=[
     "The chief royal seat of Brycheiniog was Talgarth. Brychan’s mother, the story goes, was Marchell, daughter of Tewdrig, king of Garth Madrun, who was sent to Ireland and married Anlach, son of its king; Brychan succeeded to Garth Madrun, and the land was named Brycheiniog after him.[[cite:g02-cadw-talgarthchurch,g28-rees-brychan,g02-dwb-brychan]] Gerald of Wales says it had three cantrefi, and two of them, Cantref Selyf and Cantref Tewdos, seem to be named after co-heirs who shared the land; the third was Talgarth. In the time of King Alfred its king was Elise ap Tewdwr, named by Asser, and Brycheiniog kept its freedom until well into the tenth century.[[cite:g81-lloyd1-brycheiniog]]",
     "## The island in the lake",
     "In Llyn Syfaddan, Llangorse Lake, lies a crannog, a lake dwelling built on an island in the water, the only one known in Wales when J. E. Lloyd wrote. In the early summer of 916 Æthelflæd, Lady of the Mercians, invaded Brycheiniog, stormed a royal stronghold near Llyn Syfaddan and carried off the queen and a number of the court.[[cite:g81-lloyd1-llangors]]",
+    "-> story-llywarch-hens-dyke.html | Llywarch Hen’s Dyke, the bank above the royal lake",
 ], cy=[
     "## Talgarth a’r tri chantref",
     "Prif sedd frenhinol Brycheiniog oedd Talgarth. Mam Brychan, yn ôl yr hanes, oedd Marchell, merch Tewdrig, brenin Garth Madrun, a anfonwyd i Iwerddon ac a briododd Anlach, mab ei brenin; olynodd Brychan i Garth Madrun, ac enwyd y wlad yn Frycheiniog ar ei ôl.[[cite:g02-cadw-talgarthchurch,g28-rees-brychan,g02-dwb-brychan]] Dywed Gerallt Gymro fod iddi dri chantref, ac ymddengys fod dau ohonynt, Cantref Selyf a Chantref Tewdos, wedi’u henwi ar ôl cyd-etifeddion a rannodd y tir; Talgarth oedd y trydydd. Yn oes y Brenin Alffred ei brenin oedd Elise ap Tewdwr, a enwir gan Asser, a chadwodd Brycheiniog ei rhyddid ymhell i’r ddegfed ganrif.[[cite:g81-lloyd1-brycheiniog]]",
     "## Yr ynys yn y llyn",
     "Yn Llyn Syfaddan mae crannog, annedd llyn a godwyd ar ynys yn y dŵr, yr unig un y gwyddid amdano yng Nghymru pan ysgrifennai J. E. Lloyd. Yn gynnar yn haf 916 goresgynnodd Æthelflæd, Arglwyddes y Mersiaid, Frycheiniog, ymosod ar gaer frenhinol ger Llyn Syfaddan a chipio’r frenhines a nifer o’r llys.[[cite:g81-lloyd1-llangors]]",
+    "-> story-llywarch-hens-dyke.html | Clawdd Llywarch Hen, y clawdd uwchben y llyn brenhinol",
 ])
 
 ADD["gwy-a-hafren"] = dict(en=[

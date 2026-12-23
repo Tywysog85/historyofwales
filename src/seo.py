@@ -394,7 +394,7 @@ def _fingerprint(doc):
     return hashlib.sha1(s.encode("utf-8")).hexdigest()[:16]
 
 
-FP_VERSION = 3   # the third item of each seo-lastmod.json row: 3 = _fingerprint3, 2 = _fingerprint2, none = _fingerprint
+FP_VERSION = 4   # the third item of each seo-lastmod.json row: 4 = _fingerprint4, 3 = _fingerprint3, 2 = _fingerprint2, none = _fingerprint
 
 
 def _fingerprint2(doc):
@@ -441,7 +441,77 @@ def _fingerprint3(doc):
     s = _drop_blocks(s, "section", "pinfo")
     s = _drop_blocks(s, "div", "buy-books")
     s = _drop_blocks(s, "span", "by-top")   # "By ... · Updated ..." at the top (src/about.py top_byline): not the page's words
+    # which copy of a book a source link opens (volume links, "second edition, 1912" for "1911"): notes on the source, not
+    # new history, so 3,000 pages do not all say "Updated 23 December" for it (src/booklinks.py, 23 Dec 2026)
+    s = _drop_blocks(s, "span", "ref-n ref-vols")
+    s = s.replace("second edition, 1912", "1911").replace("ail argraffiad, 1912", "1911")
+    s = re.sub(r"(Lloyd[^<]{0,40}?)1912", r"\g<1>1911", s)   # the name on its source button
+    s = re.sub(r'(<span class="ref-d">\()<span class="l-(?:en|cy)" lang="(?:en|cy)">([^<]*(?:second edition|ail argraffiad)[^<]*)</span>\)', r"\1\2)", s)
     return _fingerprint2(s)
+
+
+# The short sections that only point to other pages. They change whenever any page is added, so they never move a date.
+# Every other section counts, whatever its class (Ifan's list, 23 Dec 2026: "The Story" on the Archives page, 5,000 words,
+# the Six Stops of the school trails and the pupils' sheets were left out because they share class="tight").
+LINK_SECTIONS = {h.lower() for h in (
+    "Read Next on This Subject|Lived at the Same Time|Historic Places Nearby|The Full Story|Around Here|Before and After|The People|"
+    "People of the Text|People of the Tale|People of the Book|People of the Mabinogi|Where It Happened|Battles Before and After|"
+    "Places to Visit|On the Timeline|Collect the Set|Collect the Sets|Towns Nearby|Castles Nearby|Read the Long Read|"
+    "Battles Fought Nearby|Battles Fought Here|Battles and Documents of the Time|Read More on This Site|Battles|What Happened Here|"
+    "Towns in This Story|Also in This Age|The Wider Story on the Timeline|Nearby, in 3D|Arthur’s Circle|"
+    "Gwŷr y Gogledd, the Men of the North|Contents|People|Timeline|Kings and Princes of Wales|Writers Who Recorded Early Wales|"
+    "More Topic Guides|More to See Nearby|More Days Out|Documents, Battles and Places|"
+    "Darllen nesaf ar y pwnc hwn|Yn fyw yr un pryd|Lleoedd hanesyddol gerllaw|Y stori lawn|O amgylch y lle|Cyn ac wedyn|Y bobl|"
+    "Pobl y testun|Pobl y chwedl|Pobl y llyfr|Pobl y Mabinogi|Lle digwyddodd|Brwydrau cyn ac wedyn|Lleoedd i ymweld â nhw|"
+    "Ar y llinell amser|Casglwch y set|Casglwch y setiau|Trefi gerllaw|Cestyll gerllaw|Darllen yr erthygl|Brwydrau gerllaw|"
+    "Brwydrau a ymladdwyd yma|Brwydrau a dogfennau’r cyfnod|Darllen mwy ar y wefan hon|Brwydrau|Beth ddigwyddodd yma|"
+    "Trefi yn y stori hon|Hefyd yn yr oes hon|Yr hanes ehangach ar y llinell amser|Gerllaw, mewn 3D|Cylch Arthur|Gwŷr y Gogledd|"
+    "Cynnwys|Pobl|Llinell amser|Brenhinoedd a thywysogion Cymru|Awduron a gofnododd Gymru gynnar|Rhagor o ganllawiau pwnc|"
+    "Mwy i’w weld gerllaw|Mwy o ddiwrnodau allan|Dogfennau, brwydrau a lleoedd").split("|")}
+_LINK_SRC = re.compile(r'<a\b[^>]*?\shref="(https?://[^"]+)"')
+_NOT_SRC = re.compile(r"https?://(?:[\w.-]*historyofwales[\w.-]*|commons\.wikimedia\.org|(?:uk\.)?bookshop\.org|localhost|127\.0\.0\.1)(?=[/:?#]|$)")
+
+
+def _link_section(block):
+    """True for a tight section that only points to other pages (or to one letter of the picture-credit lists)."""
+    m = re.search(r"<h[2-4]\b[^>]*>(.*?)</h[2-4]>", block, re.S)
+    if not m:
+        return 'class="pager' in block or 'class="share' in block
+    langs = re.findall(r'<span class="l-(?:en|cy)"[^>]*>(.*?)</span>', m.group(1), re.S) or [m.group(1)]
+    heads = [re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", h))).strip().lower() for h in langs]
+    return any(h in LINK_SECTIONS or re.fullmatch(r"[a-z#]", h) for h in heads)
+
+
+def _drop_link_sections(s):
+    out, at = [], 0
+    any_tag = re.compile(r"<(/?)section\b[^>]*>")
+    for m in re.finditer(r'<section\s+class="tight"[^>]*>', s):
+        if m.start() < at:
+            continue
+        depth, end = 0, len(s)
+        for t in any_tag.finditer(s, m.start()):
+            depth += -1 if t.group(1) else 1
+            if depth == 0:
+                end = t.end()
+                break
+        if _link_section(s[m.start():end]):
+            out.append(s[at:m.start()])
+            at = end
+    return "".join(out) + s[at:]
+
+
+def _fingerprint4(doc):
+    """As _fingerprint3, but every section of the page's own words counts, and so do the addresses of its sources: a
+    corrected date in a short section, or a mended source link, now gives the page a new date (Ifan's list, 23 Dec 2026)."""
+    m = re.search(r"<main\b.*?</main>", doc, re.S)
+    s = m.group(0) if m else doc
+    s = _drop_link_sections(s)
+    s = _drop_blocks(s, "section", "pinfo")
+    s = _drop_blocks(s, "div", "buy-books")
+    s = _drop_blocks(s, "span", "by-top")
+    t = re.sub(r'<section class="tight pic-cr">.*?</section>', "", s, flags=re.S)
+    urls = sorted({html.unescape(u) for u in _LINK_SRC.findall(t) if not _NOT_SRC.match(u)})
+    return hashlib.sha1((_fingerprint2(s) + "\n" + "\n".join(urls)).encode("utf-8")).hexdigest()[:16]
 
 
 _LOCAL_PREV = {}
@@ -505,10 +575,12 @@ def sitemap(base, pages, skip=("404.html",)):
             continue
         if p.startswith("cy/") and re.search(r'<link rel="canonical" href="(?![^"]*/cy/)', doc):
             continue   # a Cymraeg copy that points Google to its English page (src/welshpages.py, SAME_WORDS_KINDS)
-        fp = _fingerprint3(doc)
+        fp = _fingerprint4(doc)
         old = prev.get(p)
         if old and len(old) > 2 and old[2] == FP_VERSION:
             same = old[0] == fp
+        elif old and len(old) > 2 and old[2] == 3:   # a row from before _fingerprint4: compared the 3 way, once, so no date moves
+            same = old[0] == _fingerprint3(doc)
         elif old and len(old) > 2 and old[2] == 2:   # a row from before _fingerprint3: compared the 2 way, once
             same = old[0] == _fingerprint2(doc)
         else:   # a row from before the words-only fingerprint: compared the old way, once
@@ -593,4 +665,4 @@ def robots(base):
     sig = "# Content Signals: search = may show in search results; ai-input = may be quoted in AI answers; ai-train = AI models may learn from it.\n"
     return (f"{sig}User-agent: *\nContent-Signal: {CONTENT_SIGNAL}\nAllow: /\nDisallow: /{LASTMOD_FILE}\n\n"
             f"# AI tools are welcome to read and cite this site.\n{ai}Content-Signal: {CONTENT_SIGNAL}\nAllow: /\n"
-            f"Disallow: /{LASTMOD_FILE}\n\nSitemap: {base}sitemap.xml\n# For AI tools: {base}llms.txt\n")
+            f"Disallow: /{LASTMOD_FILE}\n\nSitemap: {base}sitemap.xml\n# For AI tools: {base}llms.txt (Cymraeg: {base}cy/llms.txt)\n")

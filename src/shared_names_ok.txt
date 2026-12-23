@@ -2,7 +2,7 @@
 en/long-reads/newport-ship.html /en/places/newport-castle-gwent
 en/long-reads/newport-ship.html /en/people/william-herbert
 en/places/castell-glas.html /en/places/newport-castle-gwent
-en/long-reads/cymraeg-and-sanskrit.html /en/people/william-jones
+en/long-reads/cymraeg-and-sanskrit.html /en/people/william-jones x2
 en/places/school-of-dewi-at-st-davids.html /en/people/sulien
 en/places/maen-llia-standing-stone.html /en/places/castell-coch-ystradfellte
 en/people/elfed.html /en/people/david-jones-madagascar
@@ -12,36 +12,36 @@ en/long-reads/what-if-wales-kept-its-wealth.html /en/people/david-thomas-iron
 en/places/nevern-castle.html /en/places/newport-castle-pembrokeshire
 en/places/llech-y-drybedd-nevern.html /en/people/tegid
 en/places/cerrig-y-gof-newport.html /en/places/newport-castle-pembrokeshire
-en/long-reads/gesail-gyfarch-stone.html /en/people/william-herbert
+en/long-reads/gesail-gyfarch-stone.html /en/people/william-herbert x2
 en/places/carn-ingli.html /en/places/newport-castle-pembrokeshire
 en/long-reads/cosmeston-lost-village.html /en/people/william-herbert-earl-of-pembroke
 en/people/index.html /en/people/steve-jones
 en/people/index.html /en/people/steve-jones-runner
-en/long-reads/vaughans-of-corsygedol.html /en/people/william-herbert
+en/long-reads/vaughans-of-corsygedol.html /en/people/william-herbert x2
 en/places/cantref-penweddig.html /en/people/sulien
 en/cantrefi.html /en/places/cantref-cemais-mon
 en/cantrefi.html /en/places/cantref-cemais-dyfed
-en/places/cantref-cemais-dyfed.html /en/places/cantref-cemais-mon
-en/places/cantref-cemais-dyfed.html /en/places/newport-castle-pembrokeshire
+en/places/cantref-cemais-dyfed.html /en/places/cantref-cemais-mon x2
+en/places/cantref-cemais-dyfed.html /en/places/newport-castle-pembrokeshire x2
 en/places/cantref-uwch-aeron.html /en/people/ieuan-fardd
-en/places/cantref-pebidiog.html /en/places/cantref-cemais-dyfed
-en/places/cantref-pebidiog.html /en/people/sulien
-en/places/cantref-daugleddau.html /en/places/cantref-cemais-dyfed
-en/places/cantref-rhos-dyfed.html /en/places/cantref-cemais-dyfed
+en/places/cantref-pebidiog.html /en/places/cantref-cemais-dyfed x2
+en/places/cantref-pebidiog.html /en/people/sulien x2
+en/places/cantref-daugleddau.html /en/places/cantref-cemais-dyfed x2
+en/places/cantref-rhos-dyfed.html /en/places/cantref-cemais-dyfed x2
 en/places/cantref-talgarth.html /en/places/talgarth
 en/places/cantref-talgarth.html /en/towns/talgarth
-en/places/cantref-talgarth.html /en/people/william-herbert
-en/places/cantref-emlyn.html /en/places/cantref-cemais-dyfed
-en/places/cantref-gwynllwg.html /en/places/newport-castle-gwent
+en/places/cantref-talgarth.html /en/people/william-herbert x2
+en/places/cantref-emlyn.html /en/places/cantref-cemais-dyfed x2
+en/places/cantref-gwynllwg.html /en/places/newport-castle-gwent x2
 en/places/cantref-gwynllwg.html /en/towns/caerleon
-en/places/cantref-breiniol.html /en/places/castell-coch
+en/places/cantref-breiniol.html /en/places/castell-coch x2
 en/places/cantref-gwent-is-coed.html /en/places/caerwent
 en/places/cantref-gwent-is-coed.html /en/towns/caerleon
-en/places/cantref-gwent-uwch-coed.html /en/people/william-herbert
-en/places/cantref-ewias.html /en/people/william-herbert
+en/places/cantref-gwent-uwch-coed.html /en/people/william-herbert x3
+en/places/cantref-ewias.html /en/people/william-herbert x2
 en/places/cantref-ewias.html /en/people/gruffudd-ap-llywelyn
-en/places/cantref-gwynllwg.html /en/people/william-jones-chartist
-en/long-reads/bulkeley-papers-baron-hill.html /en/people/william-jones
+en/places/cantref-gwynllwg.html /en/people/william-jones-chartist x2
+en/long-reads/bulkeley-papers-baron-hill.html /en/people/william-jones x2
 en/places/sling-and-the-stones-of-arfon.html /en/people/dafydd-ddu-eryri
 en/long-reads/cochwillan-hall.html /en/people/william-herbert
 en/places/standing-stones-of-llanfechell.html /en/places/cantref-cemais-mon
@@ -49,3 +49,63 @@ en/places/standing-stones-of-llanfechell.html /en/people/william-jones
 en/long-reads/church-of-mael-and-sulien-cwm.html /en/people/sulien-sant
 en/long-reads/vairdre-book-george-owen.html /en/places/cantref-cemais-dyfed
 en/long-reads/vairdre-book-george-owen.html /en/places/newport-castle-pembrokeshire
+# Cymraeg links, each read in its sentence on 23 Dec 2026 when the check began to read Cymraeg pages too
+cy/a-z.html /cy/pobl/caratacus
+cy/battles.html /cy/pobl/caratacus
+cy/erthyglau/awduron-rhufain-am-gymru.html /cy/pobl/caratacus x4
+cy/erthyglau/beddau-brenhinol-morgannwg.html /cy/pobl/caratacus
+cy/erthyglau/bran.html /cy/pobl/caratacus x2
+cy/erthyglau/bryngaer-caerau.html /cy/pobl/caratacus
+cy/erthyglau/bryngaerau-cymru.html /cy/pobl/caratacus
+cy/erthyglau/caeau-hafod-a-hendre.html /cy/trefi/st-dogmaels
+cy/erthyglau/caer-rufeinig-coelbren.html /cy/pobl/caratacus x2
+cy/erthyglau/caradog.html /cy/pobl/caratacus x3
+cy/erthyglau/cartref-cyntaf-y-ffydd.html /cy/pobl/caratacus
+cy/erthyglau/celc-langstone.html /cy/pobl/caratacus x2
+cy/erthyglau/christianity.html /cy/pobl/caratacus x2
+cy/erthyglau/coleg-brenhinol-y-cristnogion.html /cy/pobl/caratacus
+cy/erthyglau/corau-meibion.html /cy/pobl/caradog-griffith-rhys-jones
+cy/erthyglau/cymru-yn-erbyn-rhufain.html /cy/pobl/caratacus x2
+cy/erthyglau/deiniol-williams-addysg-brycheiniog.html /cy/trefi/swansea
+cy/erthyglau/eisteddfod.html /cy/pobl/caratacus
+cy/erthyglau/enwogion-cymru-1852.html /cy/pobl/caratacus x2
+cy/erthyglau/ffynnon-fair-cefn-meiriadog.html /cy/trefi/st-asaph
+cy/erthyglau/gweirydd.html /cy/pobl/caratacus x2
+cy/erthyglau/haearn-a-thunplat.html /cy/trefi/kidwelly
+cy/erthyglau/hanes-brythonig-a-esgeuluswyd.html /cy/pobl/caratacus
+cy/erthyglau/hen-ddarnau-arian.html /cy/pobl/caratacus x2
+cy/erthyglau/john-lewis-llynwene-a-hanes-prydain-fawr.html /cy/pobl/caratacus
+cy/erthyglau/joseph.html /cy/pobl/caratacus
+cy/erthyglau/linus-fab-caradog.html /cy/pobl/caratacus
+cy/erthyglau/llinach-arthur-ym-morgannwg.html /cy/pobl/caratacus
+cy/erthyglau/llinach-arthur-ym-morgannwg.html /cy/pobl/sulien-sant
+cy/erthyglau/llinach-y-greal-sanctaidd.html /cy/pobl/caratacus
+cy/erthyglau/longbow.html /cy/trefi/criccieth
+cy/erthyglau/mabinogi.html /cy/trefi/dowlais
+cy/erthyglau/prydain-fab-aedd-mawr.html /cy/pobl/caratacus
+cy/erthyglau/rhyfel-y-degwm.html /cy/trefi/st-asaph
+cy/erthyglau/rhys.html /cy/trefi/rhuddlan
+cy/erthyglau/rhys.html /cy/trefi/talley
+cy/erthyglau/rice-rees-a-seintiau-cymru.html /cy/pobl/caratacus
+cy/erthyglau/smithett-lewis-joseff-glastonbury.html /cy/pobl/caratacus
+cy/erthyglau/y-cymry-a-llwythau-coll-israel.html /cy/pobl/caratacus
+cy/erthyglau/y-deyrnas-sanctaidd.html /cy/pobl/caratacus
+cy/erthyglau/y-deyrnas-sanctaidd.html /cy/trefi/margam
+cy/erthyglau/yr-eglwys-gyntaf.html /cy/pobl/caratacus
+cy/lleoedd/breiddin.html /cy/pobl/caratacus
+cy/lleoedd/caerleon.html /cy/pobl/caratacus
+cy/lleoedd/caersws-roman-fort.html /cy/pobl/caratacus
+cy/lleoedd/caerwent.html /cy/pobl/caratacus
+cy/lleoedd/canovium-roman-fort.html /cy/pobl/caratacus
+cy/lleoedd/cantref-gwent-is-coed.html /cy/pobl/caratacus x2
+cy/lleoedd/cefn-carnedd.html /cy/pobl/caratacus
+cy/lleoedd/dindryfan.html /cy/pobl/caratacus
+cy/lleoedd/llanmelin.html /cy/pobl/caratacus
+cy/lleoedd/mynydd-y-gaer.html /cy/pobl/caratacus
+cy/lleoedd/nidum-roman-fort.html /cy/pobl/caratacus
+cy/pobl/goscombe-john.html /cy/pobl/caradog-griffith-rhys-jones
+cy/pobl/ieuan-gwyllt.html /cy/pobl/caradog-griffith-rhys-jones
+cy/pobl/index.html /cy/pobl/caradog-griffith-rhys-jones
+cy/pobl/talhaiarn.html /cy/pobl/caradog-griffith-rhys-jones
+cy/questions.html /cy/pobl/caratacus x2
+cy/wales-in-10.html /cy/pobl/caratacus

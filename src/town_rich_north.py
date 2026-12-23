@@ -212,7 +212,7 @@ LONG["town-menai-bridge"] = dict(rich=True, en=[
     "## Telford’s bridge",
     "Thomas Telford’s bridge, the largest suspension bridge in the world when it was finished, was built of Penmon stone, its span 130 feet longer than any bridge before it. It opened on 30 January 1826, a hundred feet above the water so that tall sailing ships could pass beneath, and cut the journey from London to Holyhead from 36 hours to 27.[[cite:g23-cadw-menaibridge,g13-pcw-menai,menai-graces]]",
     "## Tysilio’s island",
-    "On Ynys Tysilio, Church Island, stands the little church of Saint Tysilio, one of the most celebrated saints of Wales. It was built in the early 1400s, probably on the site of an older church, and the sea cuts it off at every tide.[[cite:g23-lewis-llandysilio,g23-menai-timeline]]",
+    "On Ynys Tysilio, Church Island, stands the little church of Saint Tysilio, one of the most celebrated saints of Wales. It was built in the early 1400s, probably on the site of an older church, and the causeway can still flood at the highest tides.[[cite:g23-lewis-llandysilio,g23-menai-timeline]]",
     "## Visiting",
     "Menai Heritage tells the story of the town and its two bridges, from the ferry house of 1688, now the Cambria Inn, to the promenade opened by David Lloyd George in 1904.[[cite:g23-menai-timeline]]",
 ], cy=[
@@ -225,7 +225,7 @@ LONG["town-menai-bridge"] = dict(rich=True, en=[
     "## Pont Telford",
     "Pont Thomas Telford oedd y bont grog fwyaf yn y byd pan orffennwyd hi, wedi’i chodi o gerrig Penmon, a’i rhychwant 130 troedfedd yn hwy nag unrhyw bont o’i blaen. Fe’i hagorwyd ar 30 Ionawr 1826, gan troedfedd uwchben y dŵr fel y gallai llongau hwyliau tal fynd odani, a thorrodd y daith o Lundain i Gaergybi o 36 awr i 27.[[cite:g23-cadw-menaibridge,g13-pcw-menai,menai-graces]]",
     "## Ynys Tysilio",
-    "Ar Ynys Tysilio saif eglwys fach Sant Tysilio, un o saint enwocaf Cymru. Fe’i codwyd ar ddechrau’r 1400au, ar safle eglwys hŷn mae’n debyg, ac mae’r môr yn ei hynysu gyda phob llanw.[[cite:g23-lewis-llandysilio,g23-menai-timeline]]",
+    "Ar Ynys Tysilio saif eglwys fach Sant Tysilio, un o saint enwocaf Cymru. Fe’i codwyd ar ddechrau’r 1400au, ar safle eglwys hŷn mae’n debyg, a gall y llanw uchaf orchuddio’r sarn o hyd.[[cite:g23-lewis-llandysilio,g23-menai-timeline]]",
     "## Ymweld",
     "Mae Treftadaeth Menai yn adrodd hanes y dref a’i dwy bont, o dŷ’r fferi yn 1688, Tafarn y Cambria heddiw, hyd at y promenâd a agorwyd gan David Lloyd George yn 1904.[[cite:g23-menai-timeline]]",
 ])
@@ -403,6 +403,9 @@ LONG["town-bala"] = dict(rich=True, en=[
     "In 1800 Mary Jones, fifteen years old and a weaver’s daughter, walked more than twenty miles barefoot from Llanfihangel-y-Pennant to buy a Welsh Bible from Thomas Charles of Bala. Her walk moved Charles to plead for more Welsh Bibles, and the British and Foreign Bible Society was founded in 1804.[[cite:g13-cam-maryjones,g12-cu-bala,pv-charles-dwb]]",
     "## Michael D. Jones and Tom Ellis",
     "Michael D. Jones, principal of the Independent College at Bala and father of the national awakening, played a leading part in the movement that founded Y Wladfa in Patagonia, where the Mimosa landed its settlers in 1865. Tom Ellis, MP for Meirionnydd and a leader in Welsh life, was born at Cefnddwysarn nearby; at Bala in 1890 he called for a legislative assembly for Wales, and his statue stands in the High Street.[[cite:pi-mdj-dwb,ib-walescom,pi-tell-dwb]]",
+    "## The Irish prisoners of 1916",
+    "In June 1916 trains full of Irish prisoners came through Bala on the way to Frongoch, a few miles up the Tryweryn valley. One evening that summer a large crowd met a party of them on the station platform to give them a friendly welcome. The camp emptied on 23 December, in time for Christmas.[[cite:lr-fro-torna,lr-fro-beas]]",
+    "-> story-frongoch-camp.html | Frongoch: Michael Collins and the Irish prisoners",
     "## Visiting",
     "At the south-east end of the town rises Tomen y Bala, a high mound once crowned by a fort. The Calvinistic Methodist college was founded here in 1837, and the great yearly meeting of the Calvinistic Methodists of Wales, the Bala Association, was held in the town.[[cite:g23-lewis-bala]] Llyn Tegid, three and a half miles long, is the largest natural lake in Wales, popular for paddleboarding, canoeing, windsurfing and fishing, and it is one of only six places in Britain where the fish Coregonus lavaretus is found.[[cite:g23-eryri-tegid,g23-ramsar-tegid]]",
 ], cy=[
@@ -416,6 +419,9 @@ LONG["town-bala"] = dict(rich=True, en=[
     "Yn 1800 cerddodd Mary Jones, merch i wehyddion a hithau’n bymtheg oed, dros ugain milltir yn droednoeth o Lanfihangel-y-Pennant i brynu Beibl Cymraeg gan Thomas Charles o’r Bala. Symbylodd ei thaith Charles i bledio am ragor o Feiblau Cymraeg, a sefydlwyd y Feibl Gymdeithas Frutanaidd a Thramor yn 1804.[[cite:g13-cam-maryjones,g12-cu-bala,pv-charles-dwb]]",
     "## Michael D. Jones a Tom Ellis",
     "Bu Michael D. Jones, prifathro Coleg yr Annibynwyr yn y Bala a thad y deffroad cenedlaethol, yn flaenllaw yn y mudiad a sefydlodd y Wladfa ym Mhatagonia, lle glaniodd y Mimosa ei hymfudwyr yn 1865. Ganed Tom Ellis, aelod seneddol Meirionnydd ac un o arweinwyr bywyd Cymru, yng Nghefnddwysarn gerllaw; yn y Bala yn 1890 galwodd am gynulliad deddfwriaethol i Gymru, ac mae ei gerflun yn sefyll yn y Stryd Fawr.[[cite:pi-mdj-dwb,ib-walescom,pi-tell-dwb]]",
+    "## Carcharorion Iwerddon, 1916",
+    "Ym Mehefin 1916 daeth trenau’n llawn carcharorion o Iwerddon drwy’r Bala ar eu ffordd i Frongoch, ychydig filltiroedd i fyny cwm Tryweryn. Un noson yr haf hwnnw daeth tyrfa fawr i gwrdd â chriw ohonynt ar blatfform yr orsaf a’u croesawu’n gyfeillgar. Gwagiodd y gwersyll ar 23 Rhagfyr, mewn pryd i’r Nadolig.[[cite:lr-fro-torna,lr-fro-beas]]",
+    "-> story-frongoch-camp.html | Frongoch: Michael Collins a charcharorion Iwerddon",
     "## Ymweld",
     "Ym mhen de-ddwyreiniol y dref cyfyd Tomen y Bala, twmpath uchel a fu unwaith yn gaer. Sefydlwyd coleg y Methodistiaid Calfinaidd yma yn 1837, a chynhelid cyfarfod blynyddol mawr Methodistiaid Calfinaidd Cymru, Cymdeithasfa’r Bala, yn y dref.[[cite:g23-lewis-bala]] Llyn Tegid, tair milltir a hanner o hyd, yw llyn naturiol mwyaf Cymru, poblogaidd am badlfyrddio, canŵio, hwylfyrddio a physgota, ac mae’n un o chwe lle’n unig ym Mhrydain lle mae’r pysgodyn Coregonus lavaretus i’w gael.[[cite:g23-eryri-tegid,g23-ramsar-tegid]]",
 ])

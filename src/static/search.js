@@ -8,7 +8,7 @@
   var norm = function (s) { return String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[’']/g, "").replace(/-/g, " "); };
   var plain = function (s) { return norm(s).replace(/[^a-z0-9 ]+/g, " ").replace(/\s+/g, " ").trim(); };
   /* Old English spellings and English names, so "Llewellyn", "Glendower" or "Caernarvon" still find the page. Each word also keeps itself. */
-  var ALIAS = { llewellyn: "llywelyn", llewelyn: "llywelyn", llewelin: "llywelyn", llywellyn: "llywelyn", llewellin: "llywelyn", glendower: "glyndwr", glendwr: "glyndwr", owen: "owain",
+  var ALIAS = { ririd: "rhirid", rhiryd: "rhirid", blaidd: "flaidd", vlaidd: "flaidd", llewellyn: "llywelyn", llewelyn: "llywelyn", llewelin: "llywelyn", llywellyn: "llywelyn", llewellin: "llywelyn", glendower: "glyndwr", glendwr: "glyndwr", owen: "owain",
     howel: "hywel", howell: "hywel", hoel: "hywel", griffith: "gruffudd", griffiths: "gruffudd", gruffydd: "gruffudd", gruffyd: "gruffudd", griffin: "gruffudd", rees: "rhys", rice: "rhys", reese: "rhys",
     cadwallader: "cadwaladr", caradoc: "caradog", caractacus: "caradog caratacus", caratacus: "caradog", maximus: "macsen", merlin: "myrddin", gerald: "gerallt", giraldus: "gerallt", david: "dewi", davids: "dewi tyddewi",
     henry: "harri", tudor: "tudur", great: "fawr mawr", good: "dda", taffy: "dewi", boudicca: "buddug", boadicea: "buddug", vortigern: "gwrtheyrn", cunedda: "cunedda",
@@ -86,7 +86,7 @@
      are always asked for fresh (the browser checks for a newer copy); the descriptions are asked for under that mark, so a
      copy from another release is never joined to these titles. A tab left open over 20 minutes checks again when search opens,
      and a failed description download tries twice more. */
-  var loading = null, full = null, ver = "", at = 0, textFailed = false;
+  var loading = null, full = null, ver = "", at = 0, textFailed = false, trying = false;
   var loadFailed = null;   // set while the search index has failed to load: draws the message with its Try again button
   function prep(x) {
     /* punctuation counts as a space, as in what is typed, so "XC–CIV" and "(Caniadau" hold whole words (outside review, 7 Dec 2026, item 4) */
@@ -100,30 +100,48 @@
     return fetch(u, o).then(function (r) { if (!r.ok) { var er = new Error("status " + r.status); er.server = true; throw er; } return r.json(); })
       .then(function (j) { clearTimeout(t); return j; }, function (er) { clearTimeout(t); throw er; });
   }
-  function rowsOf(j) { return Array.isArray(j) ? { v: "", r: j } : j; }
+  /* The titles as they should be (Ifan, 23 Dec 2026, items 20 and 21): anything else, even if it is valid JSON, counts as a failed
+     download, so the reader gets "Try again" and never an endless "Loading…". A single damaged row is left out; its place in the
+     list is kept (x.i), so every other page still gets its own description. */
+  function rowOk(r) { return Array.isArray(r) && typeof r[0] === "string" && typeof r[1] === "string" && typeof r[2] === "string" && typeof r[3] === "string" && !!r[3] && Array.isArray(r[4]); }
+  function rowsOf(j) {
+    if (Array.isArray(j)) j = { v: "", r: j };
+    if (!j || typeof j.v !== "string" || !Array.isArray(j.r) || !j.r.some(rowOk)) throw new Error("bad search data");
+    return j;
+  }
   function texts(d, v, tries) {
     return get("search-text.json?v=" + encodeURIComponent(v), tries >= 2 ? undefined : "reload", 60000).then(function (j) {
-      var bs = Array.isArray(j) ? j : j.b;
-      if ((Array.isArray(j) ? "" : j.v) !== v || bs.length !== d.length) throw new Error("release mismatch");
+      var bs = Array.isArray(j) ? j : j && j.b;
+      if (!Array.isArray(bs) || (Array.isArray(j) ? "" : j.v) !== v || bs.length !== d.rows) throw new Error("release mismatch");
       return bs;
     }).then(function (bs) {
       if (data !== d) return d;   // a newer release has arrived meanwhile
-      d.forEach(function (x, i) { x.b = bs[i]; prep(x); });
+      d.forEach(function (x) { var b = bs[x.i]; x.b = Array.isArray(b) ? [String(b[0] || ""), String(b[1] || "")] : ["", ""]; prep(x); });
       /* the descriptions are in: show the results again, unless the reader has moved into them */
-      if (box && !box.hidden && box.querySelector("input").value.trim() && document.activeElement === box.querySelector("input")) render(true);
+      var f = document.activeElement, onTry = trying && (!f || f === document.body || f.classList.contains("sx-text"));   // after "Try again" the focus is on its button (review list 9, no. 225)
+      trying = false;
+      if (box && !box.hidden && box.querySelector("input").value.trim() && (onTry || f === box.querySelector("input"))) { render(true); if (onTry) box.querySelector("input").focus(); }
       return d;
     }, function () {
       if (data !== d) return d;   // a newer release has arrived meanwhile: its own descriptions are on their way
       if (tries > 0) return new Promise(function (ok) { setTimeout(ok, 2500); }).then(function () { return texts(d, v, tries - 1); });
       /* titles still work without the descriptions; the results say so, with a button to try again */
-      if (data === d) { textFailed = true; if (box && !box.hidden && box.querySelector("input").value.trim()) render(true); }
+      textFailed = true;
+      if (box && !box.hidden && box.querySelector("input").value.trim()) { render(true); var b2 = trying && box.querySelector(".sx-text"); if (b2) b2.focus(); }
+      trying = false;
       return d;
     });
   }
   function take(j, later) {
     j = rowsOf(j);
     var v = {}, tv2 = {};
-    var d = j.r.map(function (r) { var x = { k: r[0], t: r[1], c: r[2], u: r[3], y: r[4], e: r[5], b: ["", ""] }; if (r[6]) x.w = r[6]; if (r[7]) x.a = r[7]; return x; });
+    var d = [];
+    j.r.forEach(function (r, i) {
+      if (!rowOk(r)) return;
+      var x = { i: i, k: rank[r[0]] === undefined ? "page" : r[0], t: r[1], c: r[2], u: r[3], y: [String(r[4][0] || ""), String(r[4][1] || "")], e: r[5], b: ["", ""] };
+      if (r[6]) x.w = r[6]; if (r[7]) x.a = r[7]; d.push(x);
+    });
+    d.rows = j.r.length;
     d.forEach(function (x) {
       prep(x);
       x.n.split(" ").forEach(function (w) { if (w.length > 3) v[w] = 1; });
@@ -150,17 +168,17 @@
     /* Phones (Ifan, 7 Dec 2026): the copy of the titles kept from an earlier visit (sw.js keeps it) is used at once, so search
        works straight away on a slow signal; the fresh copy is still asked for, and replaces it when it is from a newer release. */
     var saved = window.caches && caches.match ? caches.match("/search-core.json").then(function (r) { return r ? r.json() : null; }).catch(function () { return null; }) : Promise.resolve(null);
-    var fresh = get("search-core.json", "no-cache", 25000);
+    var fresh = get("search-core.json", "no-cache", 25000).then(rowsOf);   // damaged titles fail here, like a failed download
     loading = new Promise(function (ok, no) {
       var done = false;
       saved.then(function (j) { if (j && !done && !data) { try { take(j, true); done = true; ok(data); } catch (e) {} } });
       fresh.then(function (j) {
-        if (!data || rowsOf(j).v !== ver) {
+        if (!data || j.v !== ver) {
           var was = done; take(j);
           if (was && box && !box.hidden && box.querySelector("input").value.trim()) render(true);
         } else if (!full) full = texts(data, ver, 2);
         if (!done) { done = true; ok(data); }
-      }, function (er) { if (!done) { done = true; no(er); } else if (!full) full = texts(data, ver, 2); });   // no signal: the kept copy's own descriptions
+      }).catch(function (er) { if (!done) { done = true; no(er); } else if (!full) full = texts(data, ver, 2); });   // no signal: the kept copy's own descriptions
     }).then(function (d) { loading = null; return d; }, function (er) { loading = null; throw er; });
     return loading;
   }
@@ -267,7 +285,8 @@
   function recent() { try { var r = JSON.parse(localStorage.getItem(RECENT) || "[]"); return Array.isArray(r) ? r : []; } catch (e) { return []; } }
   /* Remember this page (address and title, on this device only) so it can be offered next time search opens. */
   (function () {
-    var p = location.pathname, t = String(document.title || "").split(" · ")[0].trim();
+    /* only the site's own name at the very end is taken off; the rest of the title stays, " · " and all (review list 9, no. 227) */
+    var p = location.pathname, t = String(document.title || "").replace(/\s*·\s*(History of Wales|Hanes Cymru)\s*$/, "").trim();
     if (!t || p === "/" || p === "/cy/" || /^\/(cy\/)?(index\.html)?$/.test(p) || /^(Page not found|Heb ddod o hyd)/.test(t) || !document.querySelector("h1")) return;
     var r = recent().filter(function (x) { return x && x.p !== p; });
     r.unshift({ p: p, t: t });
@@ -344,7 +363,7 @@
       (textFailed ? '<div class="sx-empty">' + T("Titles only: the descriptions couldn’t load.", "Teitlau’n unig: nid oedd y disgrifiadau’n gallu llwytho.") + ' <button type="button" class="btn sx-text">' + T("Try again", "Rhoi cynnig arall arni") + "</button></div>" : "") +
       (left > 0 ? '<div class="sx-empty"><button type="button" class="btn sx-more">' + T("Show " + Math.min(left, 40) + " more of " + all.length, "Dangos " + Math.min(left, 40) + " arall o " + all.length) + "</button></div>" : "");
     var tb = list.querySelector(".sx-text");
-    if (tb) tb.onclick = function () { textFailed = false; tb.disabled = true; full = texts(data, ver, 1); };
+    if (tb) tb.onclick = function () { textFailed = false; trying = true; tb.disabled = true; full = texts(data, ver, 1); };
     var mb = list.querySelector(".sx-more");
     if (mb) mb.onclick = function () {
       var at = SHOW; SHOW += 40; render(true);
@@ -383,7 +402,7 @@
   /* Count the words people search for in GoatCounter ("search: <words>"), once per word per page view, never who searched. */
   var qT, qSent = {};
   function logQ() {
-    clearTimeout(qT);
+    clearTimeout(qT); qT = 0;
     var q = box ? box.querySelector("input").value.toLowerCase().replace(/\s+/g, " ").trim().slice(0, 60) : "";
     /* never count anything personal (review list 5, no. 65): email addresses, phone numbers, postcodes and long numbers are
        cut out before the words are counted; the rest of the search is kept */
@@ -392,6 +411,10 @@
     qSent[q] = 1;
     try { if (window.goatcounter && goatcounter.count) goatcounter.count({ path: "search: " + q, title: "Site search" + (cy() ? " (CY)" : ""), event: true }); } catch (e) {}
   }
+  /* someone who leaves the page, or puts the browser away, before the second and a half is up: the search is still counted (Ifan, 22 Dec 2026) */
+  function leaving() { if (qT) logQ(); }
+  window.addEventListener("pagehide", leaving);
+  document.addEventListener("visibilitychange", function () { if (document.visibilityState === "hidden") leaving(); });
   function open() {
     if (box && !box.hidden) { box.querySelector("input").focus(); return; }  // already open ("/" pressed on Close or a result): opening again would lose what to give back on close
     last = document.activeElement;
@@ -420,10 +443,13 @@
       box.addEventListener("click", function (ev) {
         if (ev.target.closest("[data-clear-recent]")) { try { localStorage.setItem(RECENT, "[]"); } catch (e) {} var sec = ev.target.closest(".sx-sec"); if (sec) sec.parentNode.removeChild(sec); inp.focus(); return; }
       });
-      box.addEventListener("click", function (ev) { var kb = ev.target.closest("[data-kf]"); if (kb) { kf = kb.getAttribute("data-kf"); render(); inp.focus(); return; } var chip = ev.target.closest("[data-q]"); if (chip) { inp.value = chip.getAttribute("data-q"); inp.focus(); render(); return; } if (ev.target === box || ev.target.closest(".sx-close")) close(); else if (ev.target.closest(".sx-list a")) { logQ(); setTimeout(close, 0); } });
+      box.addEventListener("click", function (ev) { var kb = ev.target.closest("[data-kf]"); if (kb) { kf = kb.getAttribute("data-kf"); render(); inp.focus(); return; } var chip = ev.target.closest("[data-q]"); if (chip) { inp.value = chip.getAttribute("data-q"); inp.focus(); render(); logQ(); return; }   /* a suggested search counts when it is tapped (Ifan, 22 Dec 2026) */
+         if (ev.target === box || ev.target.closest(".sx-close")) close(); else if (ev.target.closest(".sx-list a")) { logQ(); setTimeout(close, 0); } });
       /* Keep keyboard focus inside the search box while it is open: Tab and Shift+Tab go round its own controls. */
       box.addEventListener("keydown", function (ev) {
-        if (ev.key === "Escape") { ev.preventDefault(); close(); return; }
+        /* Escape closes only the top window, search, and focus goes back to where it was; it goes no further, so a chapter or the
+           Menu underneath stays open until a second Escape (review list 9, 2nd list no. 11) */
+        if (ev.key === "Escape") { ev.preventDefault(); ev.stopPropagation(); close(); return; }
         if (ev.key !== "Tab") return;
         var t = tabbables(); if (!t.length) return;
         var i = t.indexOf(document.activeElement);

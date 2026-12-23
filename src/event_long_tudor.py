@@ -680,7 +680,7 @@ LONG["The equals sign"] = dict(
         "!! person-robert-recorde",
     ],
     cy=[
-        "Yn 1557 ysgrifennodd Robert Recorde o Ddinbych-y-pysgod ddwy linell fer gyfochrog yn ei lyfr The Whetstone of Witte. Dyma’r arwydd hafal cyntaf erioed mewn print, a’i ddewis “am na all dim dau beth fod yn fwy hafal”.[[cite:dwb-recorde,g26-ars-recorde]]",
+        "Yn 1557 ysgrifennodd Robert Recorde o Ddinbych-y-pysgod ddwy linell fer gyfochrog yn ei lyfr The Whetstone of Witte. Dyma’r arwydd hafal cyntaf erioed mewn print, a’i ddewis “am na all dau beth fod yn fwy hafal”.[[cite:dwb-recorde,g26-ars-recorde]]",
         "|| Ganed | Dinbych-y-pysgod, tua 1512",
         "|| Llyfr | The Whetstone of Witte, 1557",
         "|| Rhoddodd i’r byd | Yr arwydd =",

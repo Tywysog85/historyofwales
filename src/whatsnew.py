@@ -8,6 +8,8 @@ Never mention Google, searches, visits or visitor numbers (Ifan, 30 Nov 2026): s
 The newest line must come first. The home page shows the first three.
 """
 
+import daily
+
 NEWS = [
     ("2026-12-23", "The Manor of Roath-Keynsham: A Welsh Jury in Eastern Cardiff, 1650", "Maenor y Rhath-Keynsham: Rheithgor Cymreig yn Nwyrain Caerdydd, 1650",
      "The old manor of Keynsham Abbey between Cardiff and the Rhymney, from the jurors’ roll of 7 May 1650 printed in Archaeologia Cambrensis in 1883: Welsh gentlemen of Llanedeyrn, Llanishen and Roath, weavers, a harper and widows, the Court Leet and the common of Mynydd Bychan, and fields named Tir Caled, Ton Mawr and Saith Erw Deon.",
@@ -37,6 +39,29 @@ NEWS = [
      "The medieval courtyard house built without walls in full view of Castell Carreg Cennen, from Harry Longueville Jones’s paper of 1858: Owain ap Gruffudd ap Nicolas, heir of Bryn y Beirdd, the poets’ hill of Lewys Glyn Cothi’s verse, the Bowens and the Vaughans of Golden Grove, and the antiquaries’ walks of 1855 and 1892.",
      "Y tŷ cwrt canoloesol a godwyd heb furiau yng ngolwg llawn Castell Carreg Cennen, o ysgrif Harry Longueville Jones yn 1858: Owain ap Gruffudd ap Nicolas, etifedd Bryn y Beirdd, bryn y beirdd yng ngherdd Lewys Glyn Cothi, y Boweniaid a Fychaniaid y Gelli Aur, a theithiau’r hynafiaethwyr yn 1855 a 1892.",
      "story-cwrt-bryn-y-beirdd.html"),
+    ('2026-12-23', 'William Hall of Cardiff: From Slavery to Bute Street', 'William Hall o Gaerdydd: o Gaethwasiaeth i Stryd Bute', 'A new long read: the carpenter who freed himself from slavery in Tennessee, made his home in Cardiff and had his own life story printed in Bute Street in 1862.', 'Erthygl hir newydd: y saer coed a’i rhyddhaodd ei hun o gaethwasiaeth yn Tennessee, a ymgartrefodd yng Nghaerdydd ac a gafodd argraffu ei hanes ei hun yn Stryd Bute yn 1862.', 'story-william-hall.html'),
+    ('2026-12-23', 'Llywarch Hen’s Dyke: the Bank Above Llangorse Lake', 'Clawdd Llywarch Hen: yr Hen Derfyn uwchben Llyn Syfaddan', 'A new long read: the old hedge bank that bounded a royal estate of the kings of Brycheiniog, and the hero of the Old North whose name it carried.', 'Erthygl hir newydd: yr hen glawdd â gwrych ar ei ben a oedd yn derfyn i ystad frenhinol brenhinoedd Brycheiniog, ac arwr yr Hen Ogledd y dygai ei enw.', 'story-llywarch-hens-dyke.html'),
+    ('2026-12-23', 'The Old Quay House, Penally: the Page Has Grown', 'Hen Dŷ’r Cei, Penalun: Mae’r Dudalen wedi Tyfu', 'The page now goes inside the caves of Hoyle’s Mouth and Little Hoyle with the new study of 2026: some of the first modern people in Wales, the hunters of the Ice Age, and the early farmers who buried their dead there.', 'Mae’r dudalen bellach yn mynd i mewn i ogofâu Hoyle’s Mouth a Little Hoyle gydag astudiaeth newydd 2026: rhai o’r bobl fodern gyntaf yng Nghymru, helwyr Oes yr Iâ, a’r ffermwyr cynnar a gladdai eu meirw yno.', 'story-old-quay-house-penally.html'),
+    ('2026-12-23', 'The Farmers Who Fought for the Taff', 'Y Ffermwyr a Frwydrodd dros Afon Taf', 'A new long read: how the farmers and parishes around Cardiff stood up to the great works that blackened the Taff, with bottles, minnows and the law, and how the salmon came home.', 'Erthygl hir newydd: sut y safodd ffermwyr a phlwyfi’r wlad o gwmpas Caerdydd yn erbyn y gweithfeydd mawr a dduodd Afon Taf, â photeli, pilcod a’r gyfraith, a sut y daeth yr eog adref.', 'story-farmers-dirty-taff.html'),
+    ('2026-12-23', 'The Welsh Copper Workers of Chile', 'Gweithwyr Copr Cymru yn Chile', 'A new long read: the furnacemen of Swansea and Cwmavon who sailed round Cape Horn from 1848 and made a small Welsh community beside the Pacific at Guayacán.', 'Erthygl hir newydd: gwŷr ffwrnais Abertawe a Chwmafan a hwyliodd o gwmpas yr Horn o 1848 ymlaen a chreu cymuned fach Gymreig ar lan y Môr Tawel yn Guayacán.', 'story-welsh-copper-chile.html'),
+    ('2026-12-23', 'The General Strike of 1926: the Page Has Grown', 'Streic Gyffredinol 1926: Mae’r Dudalen wedi Tyfu', 'The page on the General Strike of 1926 has grown into a full story: nine days in May, the coalfield that stood firm, the long lockout and the 1927 Act that followed.', 'Mae’r dudalen am Streic Gyffredinol 1926 wedi tyfu’n stori lawn: naw diwrnod ym mis Mai, y maes glo a safodd yn gadarn, y cloi allan hir a Deddf 1927 a ddilynodd.', 'event-the-general-strike.html'),
+    ('2026-12-23', 'Shrewsbury, 1069: the Page Has Grown', 'Amwythig, 1069: Mae’r Dudalen wedi Tyfu', 'The page on Shrewsbury in 1069 has grown into a full story: Bleddyn ap Cynfyn and Eadric the Wild besiege the Norman castle and burn the town.', 'Mae’r dudalen am Amwythig yn 1069 wedi tyfu’n stori lawn: Bleddyn ap Cynfyn ac Eadric Wyllt yn gwarchae ar y castell Normanaidd ac yn llosgi’r dref.', 'battle-shrewsbury.html'),
+    ('2026-12-23', 'The Four Battles of the Dubglas: the Page Has Grown', 'Pedair Brwydr y Dubglas: Mae’r Dudalen wedi Tyfu', 'The page on Arthur’s four battles on the river Dubglas has grown into a full story: the list in Historia Brittonum, the region of Linnuis and the rivers named as its site.', 'Mae’r dudalen am bedair brwydr Arthur ar afon Dubglas wedi tyfu’n stori lawn: y rhestr yn Historia Brittonum, ardal Linnuis a’r afonydd a enwir yn faes iddi.', 'battle-the-four-battles-of-the-dubglas.html'),
+    ('2026-12-23', 'Caradoc Evans: the Page Has Grown', 'Caradoc Evans: Mae’r Dudalen wedi Tyfu', 'The page on Caradoc Evans has grown into a full story: the boy from Rhydlewis, the draper’s counter, My People and his last years at New Cross.', 'Mae’r dudalen am Caradoc Evans wedi tyfu’n stori lawn: y bachgen o Rydlewis, cownter y dilledydd, My People a’i flynyddoedd olaf yn New Cross.', 'person-caradoc-evans.html'),
+    ('2026-12-23', 'Caradog Prichard: the Page Has Grown', 'Caradog Prichard: Mae’r Dudalen wedi Tyfu', 'The page on Caradog Prichard has grown into a full story: the quarry town of Bethesda, three Crowns, Fleet Street and Un Nos Ola Leuad.', 'Mae’r dudalen am Caradog Prichard wedi tyfu’n stori lawn: tref chwarel Bethesda, tair Coron, Fleet Street ac Un Nos Ola Leuad.', 'person-caradog-prichard.html'),
+    ('2026-12-23', 'Carnhuanawc: the Page Has Grown', 'Carnhuanawc: Mae’r Dudalen wedi Tyfu', 'The page on Carnhuanawc has grown into a full story: the vicar of Cwm-du, Hanes Cymru, the harp and the friendship with Brittany.', 'Mae’r dudalen am Carnhuanawc wedi tyfu’n stori lawn: ficer Cwm-du, Hanes Cymru, y delyn a’r cyfeillgarwch â Llydaw.', 'person-carnhuanawc.html'),
+    ('2026-12-23', 'Carbery Pryse: the Page Has Grown', 'Carbery Pryse: Mae’r Dudalen wedi Tyfu', 'The page on Carbery Pryse has grown into a full story: Gogerddan, the silver vein on Esgair Hir and the Royal Mines Act that freed the mines.', 'Mae’r dudalen am Carbery Pryse wedi tyfu’n stori lawn: Gogerddan, gwythïen arian Esgair Hir a’r Ddeddf a ryddhaodd y mwyngloddiau.', 'person-carbery-pryse.html'),
+    ('2026-12-23', 'Caradog Freichfras: the Page Has Grown', 'Caradog Freichfras: Mae’r Dudalen wedi Tyfu', 'The page on Caradog Freichfras has grown into a full story: the king of both Gwents, Caerwent and Tathan, Arthur’s counsellor and Tegau.', 'Mae’r dudalen am Caradog Freichfras wedi tyfu’n stori lawn: brenin y ddwy Went, Caerwent a Thathan, cynghorwr Arthur a Thegau.', 'person-caradog-freichfras.html'),
+    ('2026-12-23', 'Carannog: the Page Has Grown', 'Carannog: Mae’r Dudalen wedi Tyfu', 'The page on Carannog has grown into a full story: the prince who chose the cave at Llangrannog, Ireland, Somerset, Brittany and Cornwall.', 'Mae’r dudalen am Carannog wedi tyfu’n stori lawn: y tywysog a ddewisodd yr ogof yn Llangrannog, Iwerddon, Gwlad yr Haf, Llydaw a Chernyw.', 'person-carannog.html'),
+    ("2026-12-23", 'Six Poems of Cynddelw Brydydd Mawr', 'Chwe Cherdd gan Gynddelw Brydydd Mawr',
+     'Six more poems of Cynddelw Brydydd Mawr now have their full story: his englynion for the horn of Llywelyn ap Madog, three englynion and the war-band verses for Madog ap Maredudd, his contest with Seisyll Bryffwrch for the chief poet’s chair of Powys, his elegy for Owain Fychan, and his praise of Madog. Three more old poems, among them the Gwarchan of Maelderw, gained an In Brief box and questions.',
+     'Mae gan chwe cherdd arall gan Gynddelw Brydydd Mawr eu stori lawn: ei englynion i gorn Llywelyn ap Madog, tri englyn a chân y teulu i Fadog ap Maredudd, ei ymryson â Seisyll Bryffwrch am gadair pencerdd Powys, ei farwnad i Owain Fychan, a’i foliant i Fadog. Cafodd tair hen gerdd arall, yn eu plith Gwarchan Maelderw, flwch Yn Gryno a chwestiynau.',
+     'text-cynddelw-amryson.html'),
+    ("2026-12-23", "Rhirid Flaidd, Lord of Penllyn", "Rhirid Flaidd, Arglwydd Penllyn",
+     "A new page on Rhirid Flaidd, the lord of Penllyn and Pennant Melangell who stood beside Madog ap Maredudd of Powys, and the sword and elegies Cynddelw sang for him.",
+     "Tudalen newydd am Rhirid Flaidd, arglwydd Penllyn a Phennant Melangell a safai wrth ochr Madog ap Maredudd o Bowys, a’r cleddyf a’r marwnadau a ganodd Cynddelw iddo.",
+     "person-rhirid-flaidd.html"),
+    ('2026-12-23', 'Frongoch: the Welsh Camp Where Ireland’s Leaders Met', 'Frongoch: y Gwersyll lle Cyfarfu Arweinwyr Iwerddon', 'A new long read: the old whisky works near Bala that held Michael Collins and some 1,800 Irishmen until 23 December 1916, and the lesson they learned from the Cymraeg of the workmen.', 'Erthygl hir newydd: yr hen waith wisgi ger y Bala a ddaliodd Michael Collins a rhyw 1,800 o Wyddelod hyd 23 Rhagfyr 1916, a’r wers a ddysgasant gan Gymraeg y gweithwyr.', 'story-frongoch-camp.html'),
     ("2026-12-23", 'Six More Old Poems: Gwalchmai and Cynddelw', 'Chwe Hen Gerdd Arall: Gwalchmai a Chynddelw',
      'Six more old Welsh poems now have their full story: Gwalchmai’s praise of Madog ap Maredudd of Powys, his Dream, his poems to Dafydd and Rhodri, sons of Owain Gwynedd, his praise of Owain “of the line of Aeneas”, and Cynddelw’s awdl to Owain Fychan of Mechain. Three more poem pages, among them the song to Cadfan of Tywyn, gained an In Brief box and questions.',
      'Mae gan chwe hen gerdd Gymraeg arall eu stori lawn: moliant Gwalchmai i Fadog ap Maredudd o Bowys, ei Freuddwyd, ei gerddi i Ddafydd a Rhodri, meibion Owain Gwynedd, ei foliant i Owain “o hil Eneas”, ac awdl Cynddelw i Owain Fychan o Fechain. Cafodd tair tudalen arall, yn eu plith y gân i Gadfan o Dywyn, flwch Yn Gryno a chwestiynau.',
@@ -264,8 +289,8 @@ NEWS = [
      "Eglwys Tremeirchion yn Nyffryn Clwyd, o bapur C. A. Newdigate yn 1897: beddrod yr offeiriad a rydd y plwyf i Ddafydd Ddu Athro o Hiraddug, ysgolhaig y gramadeg barddol cyntaf, y marchog croesgoes, carreg fedd doredig Hunyd, croes y fynwent a folwyd mewn cerdd Gymraeg, a Ffynnon Beuno.",
      "story-tremeirchion-and-dafydd-ddu.html"),
     ("2026-12-22", "Hen Dre’r Gelli: The Old Town on Gelli Mountain", "Hen Dre’r Gelli: Yr Hen Dref ar Fynydd y Gelli",
-     "The buried town the Rhondda Naturalists dug on Gelli Mountain in 1903 to 1906: a ring of fifteen standing slabs round a grave, a round house with a hearth like a chair, fine flint arrowheads, a beaker under a capstone and a piece of iron.",
-     "Y dref gladdedig a gloddiodd Naturiaethwyr y Rhondda ar Fynydd y Gelli rhwng 1903 a 1906: cylch o bymtheg slab unionsyth o amgylch bedd, tŷ crwn ag aelwyd fel cadair, pennau saethau fflint cain, bicer dan gapfaen a darn o haearn.",
+     "The buried town the Rhondda Naturalists dug on Gelli Mountain in 1903 to 1906: a ring of standing slabs round a grave, a round house with a hearth like a chair, fine flint arrowheads, a beaker under a capstone and a piece of iron.",
+     "Y dref gladdedig a gloddiodd Naturiaethwyr y Rhondda ar Fynydd y Gelli rhwng 1903 a 1906: cylch o slabiau unionsyth o amgylch bedd, tŷ crwn ag aelwyd fel cadair, pennau saethau fflint cain, bicer dan gapfaen a darn o haearn.",
      "story-hen-dre-r-gelli.html"),
     ("2026-12-22", "The Holy Wells of Wales in 1846", "Ffynhonnau Sanctaidd Cymru yn 1846",
      "The holy wells Ab Ithel and his readers recorded in the first Archaeologia Cambrensis: Winefride’s at Holywell, Tegla’s cure at Llandegla, Dwynwen’s well of lovers, Elian’s, Cynhafal’s, Dyfnog’s bath, Saint George’s blessing on the horses and Beuno’s well at Clynnog.",
@@ -4653,9 +4678,23 @@ TIMES = {
 NEWS.sort(key=lambda n: n[0], reverse=True)
 
 
+# Lines dated ahead wait for their day (Ifan, 22 Dec 2026, item 36): a line shows everywhere at once (home page, What's New,
+# feeds, Menu dot, weekly email) from the first build on its own date in Wales, and nowhere before. The hourly publish always
+# builds afresh after midnight, so nothing else has to run. Finished work should carry the day it goes live.
+def split(news, today):
+    """(lines to show, lines still waiting), by today's date in Wales as YYYY-MM-DD."""
+    return [n for n in news if n[0] <= today], [n for n in news if n[0] > today]
+
+
+NEWS, WAITING = split(NEWS, daily.wales_today().isoformat())
+if WAITING:
+    print(f"What's New: {len(WAITING)} line(s) dated ahead wait for their day (next {WAITING[-1][0]}: {WAITING[-1][1]})")
+
+
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "2026-12-23|text-cynddelw-amryson.html": ['texts/cynddelw-corn-llywelyn', 'texts/cynddelw-tri-englyn-madog', 'texts/cynddelw-teulu-madog', 'texts/cynddelw-amryson', 'texts/cynddelw-marwnad-owain-fychan', 'texts/cynddelw-arwyrain-madog', 'texts/am-ei-blant', 'texts/gwarchan-maelderw', 'texts/gwawd-lludd-y-mawr'],
     "2026-12-23|text-gwalchmai-arwyrain-madog.html": ['texts/gwalchmai-arwyrain-madog', 'texts/breuddwyd-gwalchmai', 'texts/gwalchmai-dafydd', 'texts/gwalchmai-o-hil-eneas', 'texts/gwalchmai-rhodri', 'texts/cynddelw-awdl-owain-fychan', 'texts/llygad-gwr-bymhawdl', 'texts/llywelyn-fardd-cadfan', 'texts/gwyn-ap-nudd-gwyddno'],
     "2026-12-23|text-meilyr-mynydd-carn.html": ['texts/mochdaw-byd', 'texts/baglawg-byddin', 'texts/mor-yw-gwael-gweled', 'texts/llynges-fon', 'texts/gnawd-gwynt', 'texts/bid-goch-crib-ceiliog', 'texts/gosymddaith-llefoed', 'texts/gwalchmai-o-hil-rhun', 'texts/meilyr-mynydd-carn', 'texts/gwalchmai-o-hil-iago', 'texts/gwalchmai-efa', 'texts/gwalchmai-o-hil-gruffudd'],
     "2026-12-22|text-calan-gaeaf.html": ['texts/meigant', 'texts/ardwyreaf', 'texts/duw-yn-cymorth', 'texts/nac-im-adneirun', 'texts/bendith-y-wenwas', 'texts/deus-ren', 'texts/cyntaf-gair', 'texts/kynaenad-keluit', 'texts/moli-duw', 'texts/brenhin-guirthvin', 'texts/mal-rhod-yn-troi', 'texts/calan-gaeaf'],
