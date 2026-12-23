@@ -2,6 +2,10 @@
 # (Welsh captions: tools/gallery_cy.json; left out: tools/gallery_skip.json).
 # id -> (Commons file name, author, licence, licence link, what it shows EN, CY, width, height)
 GALLERY = {
+ # Monuments of Wales, batch 24: pictures in the text (src/place_long_monuments_46.py, _47.py), 23 December 2026
+ 'mon-cwm-fforest': ('Grafog, Cwm Fforest, Mynydd Troed and The Beacons - geograph.org.uk - 2064634.jpg', 'James Ayres', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'Looking down Cwm Fforest towards Mynydd Troed, with the Beacons beyond', 'Golwg i lawr Cwm Fforest tua Mynydd Troed, gyda’r Bannau y tu hwnt', 1000, 750),
+ 'mon-mynydd-troed': ('Mynydd Troed - geograph.org.uk - 318199.jpg', 'Jonathan Billinger', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The peak of Mynydd Troed, whose long barrow lies on the pass below it', 'Copa Mynydd Troed, y mae ei hirgrug ar y bwlch islaw', 640, 480),
+ 'mon-llanigon-church': ('St Eigon, Llanigon - geograph.org.uk - 714248.jpg', 'Geoff Pick', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The parish church of Llanigon, the parish of the Pen-y-Wyrlod long barrow', 'Eglwys plwyf Llanigon, plwyf hirgrug Pen-y-wyrlod', 640, 480),
  # Monuments of Wales, batch 23: pictures in the text (src/place_long_monuments_44.py, _45.py), 23 December 2026
  'mon-hogtivis-stone': ('Latin inscription on pillar stone, St Dogwells - geograph.org.uk - 1104341.jpg', 'ceridwen', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The Latin inscription down the edge of the stone of Hogtivis at St Dogwell’s, under its lichen', 'Yr arysgrif Ladin i lawr ymyl maen Hogtivis yn Llantydewi, dan ei gen', 480, 640),
  'mon-mathry-wheel-cross': ('Wheel Cross Mathry Church - geograph.org.uk - 947068.jpg', 'David Stephens', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'One of the two ringed crosses set in the churchyard wall at Mathry', 'Un o’r ddwy groes mewn cylch ym mur mynwent Mathri', 454, 640),

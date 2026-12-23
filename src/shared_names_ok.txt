@@ -119,3 +119,5 @@ en/long-reads/nos-galan-races.html /en/people/steve-jones-runner
 en/places/gwern-y-cleppa-long-barrow.html /en/places/newport-castle-gwent
 cy/lleoedd/trellyffaint-and-the-cup-marked-stones.html /cy/lleoedd/cantref-cemais-dyfed
 en/places/trellyffaint-and-the-cup-marked-stones.html /en/places/cantref-cemais-dyfed
+cy/lleoedd/inscribed-stones-of-maenclochog-and-morvil.html /cy/lleoedd/cantref-cemais-dyfed
+en/places/inscribed-stones-of-maenclochog-and-morvil.html /en/places/cantref-cemais-dyfed
