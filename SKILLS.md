@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Showing Ifan suggested additions inside his own 3D model** (23 Dec 2026, Sycharth fields): copy `src/static/recon/<id>/` to scratch, patch the copy's `app.js` to expose its scene and camera and to stop the draw loop, then add new parts by script, reusing the model's own corn, hay, thatch and horses, and photograph them. His files are never touched. Scripts: `/mnt/project-files/3d-reviews/sycharth-review/23dec-fields/how/`. Gotcha: a cloned material must not keep the old one's shader patch (`onBeforeCompile`) unless its extra data comes too, or it draws black.
 - **A new person whose long page file is not an age suffix** (23 Dec 2026, Rhirid Flaidd): `src/person_long_rf.py` needs its own load line in `src/person_long.py`; old spellings for search go in the P bio and in `ALIAS` at the top of `src/static/search.js` (ririd → rhirid, blaidd → flaidd).
 - **Sources, addresses and woven text are guarded (23 Dec 2026, Ifan's items 29–36, 45, 46; tests `python3 tools/test_source_checks.py`, a few seconds):**
   - One source name = one source across all of `src/`; a clash or a broken `[[cite:…]]` stops the build with the file and line (`src/source_checks.py`). Start new names with your page's own prefix.
