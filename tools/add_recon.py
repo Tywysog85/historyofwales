@@ -141,6 +141,13 @@ TEXT_FIXES = {
         ("four floor slabs are illustrative.", "four floor slabs are reconstructed."),
         ("The scene imagines a prince kneeling", "The scene shows a prince kneeling"),
         ("arrangement of the altar are interpretations.", "arrangement of the altar are reconstructed.")],
+    "glyndyfrdwy": [  # no doubt words in the site's voice (Ifan's rule); his model and app.js stay word for word (23 Dec 2026)
+        ("The island gateway, palisade and detached kitchen show one possible household layout.",
+         "The island gateway, palisade and detached kitchen are reconstructed."),
+        ("The sheep, garden, orchard and tenancies are shown in imagined positions. The river’s medieval course and the "
+         "estate boundaries are unknown.",
+         "The places of the sheep, garden, orchard and tenancies, the river’s course and the estate boundaries are reconstructed."),
+        ("No plan of these fields survives in the records used here. I’ve shown eight strips", "I’ve shown eight strips")],
 }
 
 

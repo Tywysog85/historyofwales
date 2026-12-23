@@ -85,37 +85,37 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 - [x] Gwern y Cleppa Burial Chamber (Coedkernew; Chambered long barrow; SAM MM022; 51.55969,-3.04520) [A]
 
 ### Pembrokeshire
-- [ ] Bedd yr Afanc Burial Chamber (Eglwyswrw; Chambered Tomb; SAM PE122; 51.97748,-4.75626) [A]
-- [ ] Burial Chamber (Solva; Chambered Tomb; SAM PE043; 51.87101,-5.17974) [A]
-- [ ] Burton Burial Chamber (Burton; Chambered Tomb; SAM PE066; 51.73592,-4.93820) [A]
+- [x] Bedd yr Afanc Burial Chamber (Eglwyswrw; Chambered Tomb; SAM PE122; 51.97748,-4.75626) [A]
+- [x] Burial Chamber (Solva; Chambered Tomb; SAM PE043; 51.87101,-5.17974) [A]
+- [x] Burton Burial Chamber (Burton; Chambered Tomb; SAM PE066; 51.73592,-4.93820) [A]
 - [x] Carn Llidi Burial Chambers (St. David's and the Cathedral Close; Chambered Tomb; SAM PE042; 51.90353,-5.29351) [A] /en/places/carn-llidi-burial-chambers
 - [x] Carn Menyn chambered cairn (Mynachlog-Ddu; Chambered Tomb; SAM PE498; 51.96086,-4.70805) [A] already: carn-menyn-bluestones
 - [x] Carn Wnda Burial Chamber (Pencaer; Chambered Tomb; SAM PE031; 52.01291,-5.01324) [A] /en/places/carn-wnda-llanwnda
 - [x] Cerig-y-Gof Burial Chamber (Newport; Chambered Tomb; SAM PE050; 52.01367,-4.86266) [A] /en/places/cerrig-y-gof-newport
-- [ ] Clyn-Ffwrn Burial Chamber (Hayscastle; Chambered Tomb; SAM PE132; 51.91870,-5.05813) [A]
+- [x] Clyn-Ffwrn Burial Chamber (Hayscastle; Chambered Tomb; SAM PE132; 51.91870,-5.05813) [A]
 - [x] Coetan Arthur Burial Chamber (St. David's and the Cathedral Close; Chambered Tomb; SAM PE054; 51.90448,-5.30815) [A] /en/places/coetan-arthur-st-davids-head
 - [x] Colston Burial Chamber (Puncheston; Chambered Tomb; SAM PE025; 51.91499,-4.93435) [A]
-- [ ] Devil's Quoit Burial Chamber (Angle; Chambered Tomb; SAM PE020; 51.66650,-5.05755) [A]
+- [x] Devil's Quoit Burial Chamber (Angle; Chambered Tomb; SAM PE020; 51.66650,-5.05755) [A]
 - [x] Garn Gilfach Burial Chamber (Pencaer; Chambered Tomb; SAM PE032; 52.00983,-5.04830) [A] /en/places/garn-gilfach-pencaer
 - [x] Garn Turne Burial Chamber (Wolfscastle; Chambered Tomb; SAM PE061; 51.90720,-4.93855) [A]
 - [x] Garn Wen Burial Chambers (Fishguard and Goodwick; Chambered Tomb; SAM PE030; 52.01167,-4.99093) [A]
 - [x] King's Quoit Burial Chamber (Manorbier; Chambered Tomb; SAM PE035; 51.64081,-4.80602) [A] /en/places/kings-quoit-manorbier
-- [ ] Kingston Burial Chamber (Pembroke; Chambered Tomb; SAM PE157; 51.65574,-4.90657) [A]
-- [ ] Lecha Burial Chamber (Llanrhian; Chambered Tomb; SAM PE028; 51.89959,-5.18237) [A]
+- [x] Kingston Burial Chamber (Pembroke; Chambered Tomb; SAM PE157; 51.65574,-4.90657) [A]
+- [x] Lecha Burial Chamber (Llanrhian; Chambered Tomb; SAM PE028; 51.89959,-5.18237) [A]
 - [ ] Llan Burial Chamber (Lampeter Velfrey; Chambered Tomb; SAM PE026; 51.79430,-4.68825) [A]
 - [x] Llech-y-Tribedd Burial Chamber (Nevern; Chambered Tomb; SAM PE049; 52.05458,-4.77174) [A] /en/places/llech-y-drybedd-nevern
-- [ ] Long Stone Burial Chamber (Milford Haven; Burial Chamber; SAM PE135; 51.72354,-5.05345) [A]
-- [ ] Lower Tregennis Burial Chamber (St. David's and the Cathedral Close; Chambered Tomb; SAM PE421; 51.86413,-5.31595) [A]
-- [ ] Mountain Burial Chamber (Mynachlog-Ddu; Chambered Tomb; SAM PE039; 51.96380,-4.67126) [A]
+- [x] Long Stone Burial Chamber (Milford Haven; Burial Chamber; SAM PE135; 51.72354,-5.05345) [A]
+- [x] Lower Tregennis Burial Chamber (St. David's and the Cathedral Close; Chambered Tomb; SAM PE421; 51.86413,-5.31595) [A]
+- [x] Mountain Burial Chamber (Mynachlog-Ddu; Chambered Tomb; SAM PE039; 51.96380,-4.67126) [A]
 - [x] Parc-y-Llyn Burial Chamber (Ambleston; Chambered Tomb; SAM PE133; 51.90124,-4.93430) [A]
-- [ ] Pen-Lan-Mebws-Uchaf Burial Chamber (Mathry; Chambered Tomb; SAM PE131; 51.92790,-5.06460) [A]
+- [x] Pen-Lan-Mebws-Uchaf Burial Chamber (Mathry; Chambered Tomb; SAM PE131; 51.92790,-5.06460) [A]
 - [x] Pen-Rhiw Burial Chamber (Fishguard and Goodwick; Chambered Tomb; SAM PE033; 52.01185,-4.99989) [A]
-- [ ] Tre-Ffynnon Burial Chamber (Brawdy; Chambered Tomb; SAM PE027; 51.91504,-5.12237) [A]
-- [ ] Tre-Howell Burial Chamber (Hayscastle; Chambered Tomb; SAM PE063; 51.91780,-5.06744) [A]
-- [ ] Tre-Wallter Llwyd Burial Chamber (Mathry; Chambered Tomb; SAM PE037; 51.94340,-5.10301) [A]
-- [ ] Trefflys Burial Chamber (Pencaer; Chambered Tomb; SAM PE044; 51.97320,-5.05009) [A]
-- [ ] Trellyffaint Burial Chamber & Standing Stone (Nevern; Chambered Tomb; SAM PE041; 52.04696,-4.79761) [A]
-- [ ] White House Burial Chamber (Llanrhian; Chambered Tomb; SAM PE159; 51.91150,-5.16249) [A]
+- [x] Tre-Ffynnon Burial Chamber (Brawdy; Chambered Tomb; SAM PE027; 51.91504,-5.12237) [A]
+- [x] Tre-Howell Burial Chamber (Hayscastle; Chambered Tomb; SAM PE063; 51.91780,-5.06744) [A]
+- [x] Tre-Wallter Llwyd Burial Chamber (Mathry; Chambered Tomb; SAM PE037; 51.94340,-5.10301) [A]
+- [x] Trefflys Burial Chamber (Pencaer; Chambered Tomb; SAM PE044; 51.97320,-5.05009) [A]
+- [x] Trellyffaint Burial Chamber & Standing Stone (Nevern; Chambered Tomb; SAM PE041; 52.04696,-4.79761) [A]
+- [x] White House Burial Chamber (Llanrhian; Chambered Tomb; SAM PE159; 51.91150,-5.16249) [A]
 
 ### Powys
 - [ ] Bailey Bach Round Cairn and Cist (Merthyr Cynog; Cist burial; SAM BR207; 52.04333,-3.41508) [A]
@@ -188,7 +188,7 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 - [ ] Grey Hill Stone Circle (Caerwent; Stone Circle; SAM MM031; 51.63798,-2.81368) [A]
 
 ### Pembrokeshire
-- [ ] Dyffryn Stone Circle (Puncheston; Stone Circle; SAM PE120; 51.92063,-4.82364) [A]
+- [x] Dyffryn Stone Circle (Puncheston; Stone Circle; SAM PE120; 51.92063,-4.82364) [A]
 
 ### Powys
 - [ ] Banc y Celyn Stone Circle (Erwood; Stone Circle; SAM BR206; 52.10718,-3.38606) [A]
@@ -380,26 +380,26 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 - [ ] Druidstone Standing Stone (Michaelstone-y-Fedw; Standing Stone; SAM MM032; 51.54464,-3.09575) [A?]
 
 ### Pembrokeshire
-- [ ] Bedd Morris Standing Stone (Cwm Gwaun; Standing Stone; SAM PE361; 51.99221,-4.85879) [A?]
-- [ ] Budloy Standing Stone (Maenclochog; Standing Stone; SAM PE342; 51.92169,-4.81433) [A?]
-- [ ] Carreg Quoitan Standing Stone (Puncheston; Standing Stone; SAM PE513; 51.93509,-4.89685) [A?]
-- [ ] Cerrig Lladron stone row (Cwm Gwaun; Stone Row; SAM PE496; 51.95525,-4.81525) [A?]
-- [ ] Cornel-Bach Standing Stones (Maenclochog; Standing Stone; SAM PE286; 51.91717,-4.79092) [A?]
-- [ ] Cup-Marked Stone 350m E of Tre-Fael (Nevern; Cup Marked Stone; SAM PE313; 52.02837,-4.76698) [B]
-- [ ] Fagwr-Fran Standing Stone (Puncheston; Standing Stone; SAM PE340; 51.94575,-4.90432) [A?]
-- [ ] Ffynnon- Druidion Standing Stone (Pencaer; Standing Stone; SAM PE259; 51.98766,-5.02874) [A?]
-- [ ] Galchen-Fach Stone (Maenclochog; Standing Stone; SAM PE287; 51.91576,-4.78228) [A?]
+- [x] Bedd Morris Standing Stone (Cwm Gwaun; Standing Stone; SAM PE361; 51.99221,-4.85879) [A?]
+- [x] Budloy Standing Stone (Maenclochog; Standing Stone; SAM PE342; 51.92169,-4.81433) [A?]
+- [x] Carreg Quoitan Standing Stone (Puncheston; Standing Stone; SAM PE513; 51.93509,-4.89685) [A?]
+- [x] Cerrig Lladron stone row (Cwm Gwaun; Stone Row; SAM PE496; 51.95525,-4.81525) [A?]
+- [x] Cornel-Bach Standing Stones (Maenclochog; Standing Stone; SAM PE286; 51.91717,-4.79092) [A?]
+- [x] Cup-Marked Stone 350m E of Tre-Fael (Nevern; Cup Marked Stone; SAM PE313; 52.02837,-4.76698) [B]
+- [x] Fagwr-Fran Standing Stone (Puncheston; Standing Stone; SAM PE340; 51.94575,-4.90432) [A?]
+- [x] Ffynnon- Druidion Standing Stone (Pencaer; Standing Stone; SAM PE259; 51.98766,-5.02874) [A?]
+- [x] Galchen-Fach Stone (Maenclochog; Standing Stone; SAM PE287; 51.91576,-4.78228) [A?]
 - [ ] Gate Standing Stone (Mynachlog-Ddu; Standing Stone; SAM PE288; 51.93935,-4.74893) [A?]
-- [ ] Gellifawr, Standing Stone 70m SW of (Cwm Gwaun; Standing Stone; SAM PE502; 51.97456,-4.82361) [B]
+- [x] Gellifawr, Standing Stone 70m SW of (Cwm Gwaun; Standing Stone; SAM PE502; 51.97456,-4.82361) [B]
 - [ ] Harold Stone (The Havens; Standing Stone; SAM PE362; 51.79011,-5.10214) [A?]
-- [ ] Hendre, Standing Stone 450m NNW of (Newport; Standing Stone; SAM PE503; 52.01702,-4.85825) [B]
+- [x] Hendre, Standing Stone 450m NNW of (Newport; Standing Stone; SAM PE503; 52.01702,-4.85825) [B]
 - [ ] Llanfyrnach Standing Stones (Crymych; Standing Stone; SAM PE351; 51.95069,-4.60666) [A?]
 - [ ] Lower Broad Moor Standing Stone (Wolfscastle; Standing Stone; SAM PE355; 51.90963,-4.97870) [A?]
-- [ ] Mynydd Crwn standing stone (Maenclochog; Standing Stone; SAM PE500; 51.93379,-4.77743) [A?]
-- [ ] Parc Hen Standing Stone (Pencaer; Standing Stone; SAM PE518; 52.01091,-5.01371) [A?]
-- [ ] Parc Maen Llwyd Standing Stone (Puncheston; Standing Stone; SAM PE514; 51.93082,-4.90143) [A?]
+- [x] Mynydd Crwn standing stone (Maenclochog; Standing Stone; SAM PE500; 51.93379,-4.77743) [A?]
+- [x] Parc Hen Standing Stone (Pencaer; Standing Stone; SAM PE518; 52.01091,-5.01371) [A?]
+- [x] Parc Maen Llwyd Standing Stone (Puncheston; Standing Stone; SAM PE514; 51.93082,-4.90143) [A?]
 - [ ] Parc-Lan Standing Stones (Eglwyswrw; Standing Stone; SAM PE371; 51.98713,-4.78266) [A?]
-- [ ] Parc-y-Meirw Standing Stones (Cwm Gwaun; Stone Row; SAM PE126; 51.98559,-4.91602) [A?]
+- [x] Parc-y-Meirw Standing Stones (Cwm Gwaun; Stone Row; SAM PE126; 51.98559,-4.91602) [A?]
 - [ ] Penparke Standing Stone (Eglwyswrw; Standing Stone; SAM PE372; 51.98452,-4.78231) [A?]
 - [ ] Rhos Fach standing stone pair (Mynachlog-Ddu; Stone Row; SAM PE497; 51.94157,-4.71572) [A?]
 - [ ] Rhos y Clegyrn Circle & Standing Stone (Pencaer; Standing Stone; SAM PE045; 51.97829,-5.03977) [A?]

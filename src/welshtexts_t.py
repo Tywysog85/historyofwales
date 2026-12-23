@@ -76,7 +76,7 @@ _WHO = {
                 "the bounds of Gwynedd east to the Dee, and in 1165 he led the princes of Wales against Henry II, whose great army was "
                 "turned back in the Berwyn. He was buried at Bangor." + _L + "[[cite:gt-dwb-owain]]",
                 "Roedd Owain Gwynedd, mab Gruffudd ap Cynan, yn frenin Gwynedd o 1137 hyd ei farw ym mis Tachwedd 1170. Estynnodd "
-                "ffiniau Gwynedd tua’r dwyrain hyd Ddyfrdwy, ac yn 1165 arweiniodd dywysogion Cymru yn erbyn Harri II, y troes ei "
+                "ffiniau Gwynedd tua’r dwyrain hyd Ddyfrdwy, ac yn 1165 arweiniodd dywysogion Cymru yn erbyn Harri II, y trowyd ei "
                 "fyddin fawr yn ôl yn y Berwyn. Fe’i claddwyd ym Mangor." + _L + "[[cite:gt-dwb-owain]]"),
     "rhys": _w("Rhys ap Gruffudd, the Lord Rhys, ruled Deheubarth from 1155 until his death in 1197. He won back Ceredigion and Ystrad "
                "Tywi, held his court at Dinefwr and Cardigan, and in 1176 held a great gathering of poets and musicians at Cardigan "
@@ -183,9 +183,9 @@ _P = {
     "meilir-goreu-guaredret": ("Meilir ap Gwalchmai: do not blame God", "Meilir ap Gwalchmai: ‘Goreu guaredret’", "mei", *_GOD, "god", "m",
         "Ten lines of counsel: when God takes you from this world, your wealth will not hold you back, so do not blame God for taking his own.",
         "Deg llinell o gyngor: pan gymer Duw di o’r byd hwn, ni fydd dy gyfoeth yn dy ddal yn ôl, felly paid â beio Duw am gymryd ei eiddo.",
-        "‘Goreu guaredret’, the best of deliverances, the poem begins: God gave you your worth as a man, and the poet gives you counsel without malice. When God wills to take you from this present world, the home where you live,",
-        "‘Goreu guaredret goreduyn ffau’, mae’r gerdd yn dechrau: ‘Guerth ym rodeist dyn’, ac mae’r bardd yn rhoi ‘gyssul heb gas’. ‘Pan vynno Duu dy divuryau / O dyllest present’,",
-        "though you have bright wealth, it will not draw you back from leaving, nor buy you more time. The last line is the lesson of the three awdlau together: ‘Na cheryd i Duu duyn yi eiddau’, do not blame God for taking what is his.",
+        "‘Goreu guaredret’, the best of deliverances, the poem begins: God gave you your worth as a man, and the poet gives you counsel without malice. When God wills to take you from this present world, the home where you live, nothing can hold you.",
+        "‘Goreu guaredret goreduyn ffau’, mae’r gerdd yn dechrau: ‘Guerth ym rodeist dyn’, ac mae’r bardd yn rhoi ‘gyssul heb gas’. ‘Pan vynno Duu dy divuryau / O dyllest present’.",
+        "Though you have bright wealth, it will not draw you back from leaving, nor buy you more time. The last line is the lesson of the three awdlau together: ‘Na cheryd i Duu duyn yi eiddau’, do not blame God for taking what is his.",
         "‘Ket ath vo di golut goleu’, ‘Nath dynnit eldit er i adau’. Y llinell olaf yw gwers y tair awdl ynghyd: ‘Na cheryd i Duu duyn yi eiddau’.",
         ["gwalchmai-ap-meilyr"], "g:trea-red-book"),
     "einion-gwalchmai-marwnad-nest": ("Einion ap Gwalchmai’s elegy for Nest", "Marwnad Nest ferch Hywel gan Einion ap Gwalchmai", "ein", "Nest daughter of Hywel", "Nest ferch Hywel", "nest", "e",
