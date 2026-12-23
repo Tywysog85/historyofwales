@@ -19,6 +19,8 @@ EN = {
     "place-llanddowror.html": "Llanddowror (church)", "town-llanddowror.html": "Llanddowror (village)",
     "place-swansea-rc-cathedral.html": "Swansea (cathedral)", "town-swansea.html": "Swansea (city)",
     "battle-argoed-llwyfain.html": "The battle of Argoed Llwyfain (battle)", "text-gwaith-argoed-llwyfain.html": "The battle of Argoed Llwyfain (poem)",
+    "story-macsen.html": "Macsen Wledig (long read)", "person-macsen-wledig.html": "Macsen Wledig (biography)",
+    "story-glyndwr.html": "Owain Glyndŵr (long read)", "person-owain-glyndwr.html": "Owain Glyndŵr (biography)",
 }
 CY = {
     "place-caerwent.html": "Caer-went (safle Rhufeinig)", "town-caerwent.html": "Caer-went (tref)",
@@ -33,6 +35,8 @@ CY = {
     "event-tinkinswood.html": "Tinkinswood (digwyddiad)", "place-tinkinswood.html": "Tinkinswood (lle)",
     "place-llanddowror.html": "Llanddowror (eglwys)", "town-llanddowror.html": "Llanddowror (pentref)",
     "place-swansea-rc-cathedral.html": "Abertawe (eglwys gadeiriol)", "town-swansea.html": "Abertawe (dinas)",
+    "story-macsen.html": "Macsen Wledig (erthygl)", "person-macsen-wledig.html": "Macsen Wledig (bywgraffiad)",
+    "story-glyndwr.html": "Owain Glyndŵr (erthygl)", "person-owain-glyndwr.html": "Owain Glyndŵr (bywgraffiad)",
 }
 _ROW = re.compile(r'<p class="l-links[^"]*">.*?</p>', re.S)
 _BTN = re.compile(r'(<a\b[^>]*\shref="([^"]+)"[^>]*>)(.*?)(</a>)', re.S)

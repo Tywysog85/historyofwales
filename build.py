@@ -8155,6 +8155,7 @@ def main():
     import mentions as MEN   # people and places named in a long read link to their pages (outside navigation review, Ifan 28 Nov 2026)
     MEN.setup(search_index(), pages)
     pages = {name: MEN.add(name, text, bi) for name, text in pages.items()}
+    MEN.PAGES.clear(); MEN._PAGE_TXT.clear()   # it kept a second copy of every page to the end of the build (memory, 22 Dec 2026)
     pages = {name: FORUM.news_box(name, text) for name, text in pages.items()}  # the latest YesCymru headlines on the Senedd and devolution pages (src/forum.py)
     if RP.MISSING:
         print("Reference pages: links left out because the page does not exist:", ", ".join(sorted(RP.MISSING)))
@@ -8402,13 +8403,14 @@ def main():
         PX.check_missing()  # every page has a picture of its own, never its age's stock picture (src/pictures.py)
     RT.fix(out)  # every "N min" label worked out from the page's own article text at 230 words a minute (src/read_time.py)
     SHORT.check(out)  # every content page at least a five-minute read (src/short_reads.py)
-    import keep_info as KEEP; KEEP.check(out)  # no page loses words, poem lines, quotes, references, citations, pictures or credits against src/page_keep.tsv (src/keep_info.py, Ifan 18 Dec 2026)
+    import keep_info as KEEP; keep_save = KEEP.check(out, defer=True)  # no page loses words, poem lines, quotes, references, citations, pictures or credits against src/page_keep.tsv (src/keep_info.py, Ifan 18 Dec 2026)
     AUDIT.check(out)  # the 5 Dec 2026 audit's checks: A–Z, What's New order, gallery buttons, Welsh 3D notes, quiz, death years, long reads, Cymraeg pairs (src/audit_checks.py)
     import release_checks as RELC; RELC.check(out)  # release checks: search marks, promoted pages in search, structured data, section/map links, castle years, print (src/release_checks.py, 7 Dec 2026)
     import shared_names as SHN; SHN.check(out)  # new links to a person/place name shared by two pages or places stop until confirmed (src/shared_names.py, Ifan 7 Dec 2026)
     TCHK.check(out)  # browser titles: none missing, repeated or cut mid-bracket (src/titlecheck.py)
     SCHK.cache_urls(out)   # a changed script always gets a new ?v= (src/site_checks.py, second 30 Nov 2026 review)
     count_files(out)   # Cloudflare's 20,000-file limit: warn early, stop before an upload would fail
+    keep_save()   # the saved page counts and approvals are written only now, after every check has passed (Ifan, 22 Dec 2026)
     print(f"Built {len(pages)} pages -> {out}")
 
 

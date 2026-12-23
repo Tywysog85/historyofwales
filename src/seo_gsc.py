@@ -4389,3 +4389,19 @@ TCSW20 = {"text-llygad-gwr-hywel-ap-madog.html": "Marwnad Hywel ap Madog gan Lyg
         "visit-valleys.html": "Y Cymoedd: Gwaith Haearn Blaenafon a’r Pwll Mawr"}
 assert all(len(v) <= 65 for v in list(TSW20.values()) + list(TCSW20.values()))
 T.update(TSW20); TC.update(TCSW20)
+
+# T56V: visited pages of 22 Dec 2026 evening (GoatCounter), grown pages with weak titles
+T56V = {"battle-st-fagans.html": "St Fagans 1648: The Largest Battle Ever Fought in Wales",
+        "event-the-parys-druid-pennies.html": "The Druid Pennies of Parys Mountain, 1787",
+        "event-dafydd-prince-of-wales.html": "Dafydd ap Llywelyn, Prince of Wales, 1240–1246"}
+TC56V = {"battle-st-fagans.html": "Sain Ffagan 1648: Y Frwydr Fwyaf Erioed yng Nghymru",
+         "event-the-parys-druid-pennies.html": "Ceiniogau Derwydd Mynydd Parys, 1787",
+         "event-dafydd-prince-of-wales.html": "Dafydd ap Llywelyn, Tywysog Cymru, 1240–1246"}
+assert all(len(v) <= 65 for v in list(T56V.values()) + list(TC56V.values()))
+T.update(T56V); TC.update(TC56V)
+
+# 23 Dec (Facebook-ready on-this-day page)
+T55S = {"event-the-first-million-pound-cheque.html": "The First Million-Pound Cheque: Cardiff’s Coal Exchange, 1904"}
+TC55S = {"event-the-first-million-pound-cheque.html": "Y siec filiwn punt gyntaf: Cyfnewidfa Lo Caerdydd, 1904"}
+assert all(len(v) <= 65 for v in list(T55S.values()) + list(TC55S.values()))
+T.update(T55S); TC.update(TC55S)
