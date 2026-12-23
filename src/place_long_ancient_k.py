@@ -371,6 +371,7 @@ LONG["ty-mawr-standing-stone"] = _page([
     ("The Tregwehelydd stone is also in Cadw’s care. It lies a mile and three quarters north-east of Bodedern, off the B5109, and the ground is moderate.[[cite:d9s-cadw-tregwehelydd]] Please never climb on either stone: one twists, the other is held together with iron, and both have stood for thousands of years.[[cite:d9s-coflein-tymawr,d9s-coflein-tregwehelydd]]",
      "Mae maen Tregwehelydd hefyd yng ngofal Cadw. Mae filltir a thri chwarter i’r gogledd-ddwyrain o Fodedern, oddi ar y B5109, ac mae’r tir yn gymedrol.[[cite:d9s-cadw-tregwehelydd]] Peidiwch byth â dringo ar y naill faen na’r llall: mae un yn troi, mae’r llall yn cael ei ddal ynghyd â haearn, ac mae’r ddau wedi sefyll ers miloedd o flynyddoedd.[[cite:d9s-coflein-tymawr,d9s-coflein-tregwehelydd]]"),
     ("-> place-trefignath-chambered-tomb.html | Trefignath Chambered Tomb", "-> place-trefignath-chambered-tomb.html | Beddrod Siambr Trefignath"),
+    ("-> place-standing-stones-of-the-alaw.html | The Standing Stones of the Alaw Valley", "-> place-standing-stones-of-the-alaw.html | Meini Hirion Dyffryn Alaw"),
     ("-> place-penrhosfeilw-standing-stones.html | Penrhos Feilw Standing Stones", "-> place-penrhosfeilw-standing-stones.html | Meini Hirion Penrhosfeilw"),
     ("-> place-tymawr.html | Holyhead Mountain Hut Circles", "-> place-tymawr.html | Cytiau Gwyddelod Tŷ Mawr"),
     ("-> place-caerytwr.html | Caer y Twr", "-> place-caerytwr.html | Caer y Twr"),

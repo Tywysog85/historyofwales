@@ -280,7 +280,7 @@ a.chip { text-decoration: none; color: inherit }
   .era-hero .wrap:has(> .hero-fig) { grid-template-columns: minmax(0, 1fr) 30vw; column-gap: 2.5rem }
   .hero-words { display: grid; gap: 1rem; align-content: start }
   .hero-fig { justify-self: end; align-self: center; width: fit-content; max-width: 100%; margin-top: -1.5rem }
-  .hero-fig .hero-credit { width: 0; min-width: max(100%, min(13rem, 30vw)); box-sizing: border-box; margin: .7rem 0 0; padding: .5em .7em; border-radius: 6px; background: rgba(21, 32, 43, .9); color: #d5d7dd; font-size: .8rem }
+  .hero-fig .hero-credit { width: 0; min-width: max(100%, min(13rem, 30vw)); box-sizing: border-box; margin: .7rem 0 0; padding: .5em .7em; border-radius: 6px; background: rgba(14, 17, 24, .86); color: #d5d7dd; font-size: .8rem }
 }
 @media (max-width: 700px) {
   /* the picture is the band at the top: its details come straight after the page's name, at the foot of the band */
@@ -349,4 +349,9 @@ html:not(.js) [data-search] { display: none !important }
 .has-art .crumbs a { color: #fff; background-color: #15202b; padding: .08em .35em; border-radius: 3px; text-shadow: none; -webkit-box-decoration-break: clone; box-decoration-break: clone }
 /* the line under the title on a photo hero is read against the photo (audit, 17 Dec 2026, M01: 1.84:1 on bright roofs and
    sky): the whole paragraph gets a dark backing like the breadcrumbs, so every word passes 4.5:1 on any photo */
-.era-hero.has-art .lede { color: #f4f5f7; background-color: rgba(21, 32, 43, .9); padding: .35em .6em; border-radius: 6px; text-shadow: none; width: fit-content }
+.era-hero.has-art .lede { color: #f4f5f7; background-color: rgba(14, 17, 24, .86); padding: .35em .6em; border-radius: 6px; text-shadow: none; width: fit-content }
+/* On phones the description stands on the dark page itself, so its box would not show: the words line up with the title instead */
+@media (max-width: 700px) { .era-hero.has-art .lede { background: none; padding: 0 } }
+/* The "Plan a day out among them" button on the map page: solid cream like the Menu button (Ifan, 22 December 2026) */
+.btn.cream, .btn.cream:hover, .btn.cream:focus-visible { background: var(--ink); border-color: var(--ink); color: var(--night); font-weight: 700 }
+.btn.cream:hover, .btn.cream:focus-visible { background: #fff; border-color: #fff }
