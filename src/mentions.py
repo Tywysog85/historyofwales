@@ -48,6 +48,8 @@ NOT_IF = {"town-llanelli.html": r"Gilwern|Llanelly|Clydach Gorge|Ceunant Clydach
           "person-steve-jones.html": r"[Mm]arathon|[Aa]thlet|Nos Galan|[Rr]unner|[Rr]hedwr|[Rr]as ",
           # Sulien the Corwen saint is not Bishop Sulien of Llanbadarn, Rhygyfarch's father (17 Dec 2026)
           "person-sulien-sant.html": r"Llanbadarn|Rhygyfarch|[Bb]ishop Sulien|[Ee]sgob Sulien|St Davids|Tyddewi",
+          # Robert Owen the copperman who died at Guayacán in 1856 is not Robert Owen of Newtown (story-welsh-copper-chile.html, 23 Dec 2026)
+          "person-robert-owen.html": r"Robert Owen, (a copperman|gŵr copr)",
           "town-clydach.html": r"Gilwern|Llanelly|Brynmawr|Gelli-felen|Clydach Gorge|Ceunant Clydach|Clydach Ironworks|Gwaith Haearn Clydach|Rhondda|Tonypandy|Blaenclydach|Clydach Vale|Cwm Clydach"}
 # ...and a name that is only part of another one where it stands (outside audit, 22 Dec 2026, F009): the Ceiriog of the Ceiriog
 # valley, Glyn Ceiriog, Eos Ceiriog (Huw Morys) and Telynor Ceiriog is not the poet John Ceiriog Hughes
