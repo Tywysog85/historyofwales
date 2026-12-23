@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-23", "Glyndyfrdwy in 3D: The Harvest Field and the Park Lodge", "Glyndyfrdwy mewn 3D: Cae’r Cynhaeaf a Phorthordy’r Parc",
+     "My 3D model of Owain Glyndŵr’s manor in the Dee valley on 16 September 1400 now shows the harvest: strips of golden stubble with sheaves in rows, a plough team at work, hay ricks by the river, and red deer around the lodge in Owain’s park.",
+     "Mae fy model 3D o faenor Owain Glyndŵr yn nyffryn Dyfrdwy ar 16 Medi 1400 bellach yn dangos y cynhaeaf: lleiniau o sofl euraid ag ysgubau mewn rhesi, gwedd aradr wrth ei gwaith, teisi gwair ger yr afon, a cheirw coch o amgylch y porthordy ym mharc Owain.",
+     "court-glyndyfrdwy.html"),
     ("2026-12-23", "Tre-Wallter Llwyd, Trellyffaint and Ffyst Samson", "Tre-Wallter Llwyd, Trellyffaint a Ffyst Samson",
      "More Monuments of Wales from north Pembrokeshire: the great capstone of Tre-Wallter Llwyd and the tombs of Mathry, the cup-marked stones of Trellyffaint and Tre-Fael near Nevern, and Ffyst Samson with the standing stones of Pencaer.",
      "Rhagor o Henebion Cymru o ogledd Sir Benfro: maen capan mawr Tre-Wallter Llwyd a beddrodau Mathri, meini nodau cwpan Trellyffaint a Thre-Fael ger Nanhyfer, a Ffyst Samson gyda meini hirion Pen-caer.",
