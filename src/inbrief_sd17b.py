@@ -1,0 +1,16 @@
+# -*- coding: utf-8 -*-
+"""In Brief boxes for two pages grown to ten minutes on 23 December 2026 (batch sd17b): Cynon ap Clydno and
+Dafydd ab Edmwnd."""
+
+BRIEF = {
+    "person-cynon-ap-clydno.html": dict(
+        en="Cynon son of Clydno Eidyn was a prince of the Old North in the late sixth century, of the line of Coel Hen, from the land around Edinburgh. He rode with Mynyddog Mwynfawr’s three hundred to Catraeth, Catterick, as one of the three leaders with Cynri and Cynrain of Aeron, and Aneirin named him in seven stanzas of Y Gododdin. The Triads make him one of the Three Lovers of the Island of Britain, for Morfudd daughter of Urien, and one of Arthur’s Three Counsellor Knights; in the romance of Owain his story of the fountain sends Owain on his quest. The Stanzas of the Graves in the Black Book of Carmarthen name his grave.",
+        cy="Tywysog o’r Hen Ogledd ar ddiwedd y chweched ganrif oedd Cynon fab Clydno Eidyn, o linach Coel Hen, o’r wlad o gwmpas Caeredin. Marchogodd gyda thrichant Mynyddog Mwynfawr i Gatraeth, Catterick, yn un o’r tri arweinydd gyda Chynri a Chynrain o Aeron, ac enwodd Aneirin ef mewn saith pennill o’r Gododdin. Mae’r Trioedd yn ei wneud yn un o Dri Serchog Ynys Prydain, am Forfudd ferch Urien, ac yn un o Dri Chyngorfarchog Arthur; yn rhamant Owain ei stori am y ffynnon sy’n anfon Owain ar ei antur. Mae Englynion y Beddau yn Llyfr Du Caerfyrddin yn enwi ei fedd.",
+        about=dict(jobTitle="Warrior of the Gododdin", events=[("The war band of Mynyddog rides to Catraeth", "0600", "Catterick")],
+                   alternateName=["Cynon fab Clydno", "Cynon son of Clydno Eidyn"], homeLocation=["Edinburgh"])),
+    "person-dafydd-ab-edmwnd.html": dict(
+        en="Dafydd ab Edmwnd of Hanmer in Maelor Saesneg, who flourished about 1450 to 1497, was the master of Welsh strict-metre verse. At the Carmarthen eisteddfod of about 1451, judged by Gruffudd ap Nicolas, he won the silver chair for setting the twenty-four metres in order; he devised two hard new measures, Cadwynfyr and Gorchest y Beirdd, and made the rules of cynghanedd stricter. He wrote love cywyddau and a famous elegy for the harpist Siôn Eos, hanged at Chirk. He taught Tudur Aled, his sister’s son, and Gutun Owain, whose copy of his rules became the basis of the sixteenth-century books on Welsh prosody. He was buried in Hanmer church.",
+        cy="Dafydd ab Edmwnd o Hanmer ym Maelor Saesneg, a oedd yn ei flodau tua 1450 hyd 1497, oedd meistr y canu caeth. Yn eisteddfod Caerfyrddin tua 1451, a farnwyd gan Gruffudd ap Nicolas, enillodd y gadair arian am drefnu’r pedwar mesur ar hugain; dyfeisiodd ddau fesur newydd dyrys, y Gadwynfyr a Gorchest y Beirdd, a chaethiwodd reolau’r gynghanedd. Canodd gywyddau serch a marwnad enwog i’r telynor Siôn Eos, a grogwyd yn y Waun. Dysgodd Tudur Aled, mab ei chwaer, a Gutun Owain, y daeth ei gopi ef o’i reolau yn sylfaen i lyfrau cerdd dafod yr unfed ganrif ar bymtheg. Fe’i claddwyd yn eglwys Hanmer.",
+        about=dict(jobTitle="Poet and bardic master", events=[("Wins the silver chair at the Carmarthen eisteddfod", "1451", "Carmarthen")],
+                   alternateName=["Dafydd ab Edmwnd o Hanmer"], homeLocation=["Hanmer"])),
+}

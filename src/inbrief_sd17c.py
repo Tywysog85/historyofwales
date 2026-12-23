@@ -1,0 +1,16 @@
+# -*- coding: utf-8 -*-
+"""In Brief boxes for two pages grown to ten minutes on 23 December 2026 (batch sd17c): Dafydd ab Ifan ab Einion,
+constable of Harlech, and Dafydd Elis-Thomas, the first Presiding Officer."""
+
+BRIEF = {
+    "person-dafydd-ab-ifan-ab-einion.html": dict(
+        en="Dafydd ab Ifan ab Einion, of a Meirionnydd family from Edeirnion, fought in France before he held Harlech Castle for Henry VI and Queen Margaret from 1460. Long after every other fortress had gone over to Edward IV, his garrison, with his cousin Gruffudd Fychan of Corsygedol, kept the castle on its rock above the sea. In 1468 Lord Herbert’s army of seven to ten thousand men besieged it, and it surrendered on terms on 14 August 1468. Dafydd was spared and pardoned, and the defenders are remembered as the Men of Harlech of the song.",
+        cy="Bu Dafydd ab Ifan ab Einion, o deulu o Edeirnion ym Meirionnydd, yn ymladd yn Ffrainc cyn iddo ddal castell Harlech dros Harri VI a’r frenhines Marged o 1460. Ymhell wedi i bob caer arall droi at Edward IV, cadwodd ei garsiwn, gyda’i gefnder Gruffudd Fychan o Gorsygedol, y castell ar ei graig uwchben y môr. Yn 1468 gwarchaeodd byddin yr arglwydd Herbert, saith i ddeng mil o wŷr, arno, ac ildiodd ar delerau ar 14 Awst 1468. Arbedwyd Dafydd a chafodd bardwn, a chofir yr amddiffynwyr fel Gwŷr Harlech y gân.",
+        about=dict(jobTitle="Constable of Harlech Castle", events=[("Holds Harlech for Henry VI and Queen Margaret", "1460", "Harlech"), ("Harlech surrenders to Lord Herbert", "1468-08-14", "Harlech"), ("General pardon issued", "1468-12-01", "Harlech")],
+                   alternateName=["Dafydd ab Ieuan ab Einion"], homeLocation=["Edeirnion"])),
+    "person-dafydd-elis-thomas.html": dict(
+        en="Dafydd Elis-Thomas was born in Carmarthen on 18 October 1946 and brought up in Llanrwst. Elected for Merioneth in February 1974 at twenty-seven, the youngest of the 635 members of the Commons, he led Plaid Cymru from 1984 to 1991 and entered the House of Lords in 1992. He chaired the Welsh Language Board as the Welsh Language Act of 1993 came in, and in 1999 he became the first Presiding Officer of the National Assembly, serving until 2011 and securing the Senedd building, opened on St David’s Day 2006. He died on 7 February 2025.",
+        cy="Ganed Dafydd Elis-Thomas yng Nghaerfyrddin ar 18 Hydref 1946 a’i fagu yn Llanrwst. Wedi’i ethol dros Feirionnydd yn Chwefror 1974 yn saith ar hugain oed, yr ieuengaf o 635 aelod Tŷ’r Cyffredin, bu’n arwain Plaid Cymru o 1984 hyd 1991 ac aeth i Dŷ’r Arglwyddi yn 1992. Cadeiriodd Fwrdd yr Iaith Gymraeg wrth i Ddeddf yr Iaith Gymraeg 1993 ddod i rym, ac yn 1999 daeth yn Llywydd cyntaf y Cynulliad Cenedlaethol, gan wasanaethu hyd 2011 a sicrhau adeilad y Senedd, a agorwyd ar Ddydd Gŵyl Dewi 2006. Bu farw ar 7 Chwefror 2025.",
+        about=dict(jobTitle="Presiding Officer of the National Assembly for Wales", events=[("Elected MP for Merioneth", "1974-02-28", "Merioneth"), ("Elected first Presiding Officer of the National Assembly", "1999", "Cardiff"), ("Senedd building opened", "2006-03-01", "Cardiff")],
+                   alternateName=["Lord Elis-Thomas", "Dafydd El"], homeLocation=["Llanrwst"])),
+}

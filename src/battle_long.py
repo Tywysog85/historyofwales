@@ -68,6 +68,10 @@ _five.append(LONG, "battle", "src/battle_long_*.py")
 _five.weave(LONG, "battle", "src/battle_long_*.py")  # pages rewoven into one story (src/woven_*.py)
 import woven_sd11b as _wsd11b  # noqa: E402  Helmand 2009 pictures in the text (five.weave carries no figs)
 LONG["helmand2009"]["figs"] = dict(LONG["helmand2009"].get("figs") or {}, **_wsd11b.FIGS)
+import woven_sd16a as _wsd16a  # noqa: E402  Gwerthrynion pictures in the text
+LONG["gwerthrynion1202"]["figs"] = dict(LONG["gwerthrynion1202"].get("figs") or {}, **_wsd16a.FIGS)
+import woven_sd16b as _wsd16b  # noqa: E402  Painscastle pictures in the text
+LONG["painscastle"]["figs"] = dict(LONG["painscastle"].get("figs") or {}, **{k: v for k, v in _wsd16b.FIGS.items() if k in ("sd16b-haycastle", "sd16b-painscastle")})
 
 
 def check(by_id):
