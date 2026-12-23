@@ -53,8 +53,8 @@ FAQ = {
          "Pwy sydd wedi’u claddu yn Eglwys Gadeiriol Tyddewi?",
          "Claddwyd yr Arglwydd Rhys, Rhys ap Gruffudd o Ddeheubarth, yno yn 1197, ac mae Edmwnd Tudur, tad Harri VII, yn gorwedd yn y gangell mewn beddrod a roddwyd gan Harri VIII. Mae corff yr eglwys yn cadw cofebion yr Esgob Henry de Gower a’r Esgob Morgan, a dywedir bod un o ddelwau’r 13eg ganrif yn ddelw o Gerallt Gymro."),
         ("Why is St Davids a city?",
-         "Medieval tradition held that it was a city, but the charters had been lost. In July 1994 it was announced that the Queen would make it a city for its venerable Christian traditions, and on 1 June 1995 she presented the Letters Patent at a service in the cathedral.",
+         "Medieval tradition held that it was a city, but the charters had been lost. In July 1994 it was announced that the Queen would make it a city for its venerable Christian traditions. The Letters Patent restoring city status were dated 16 September 1994. On 1 June 1995 the Queen presented them at a service in the cathedral.",
          "Pam mae Tyddewi yn ddinas?",
-         "Yn ôl traddodiad yr Oesoedd Canol roedd yn ddinas, ond roedd y siarteri wedi’u colli. Ym mis Gorffennaf 1994 cyhoeddwyd y byddai’r Frenhines yn ei gwneud yn ddinas oherwydd ei thraddodiadau Cristnogol hybarch, ac ar 1 Mehefin 1995 cyflwynodd y Llythyrau Patent mewn gwasanaeth yn yr eglwys gadeiriol."),
+         "Yn ôl traddodiad yr Oesoedd Canol roedd yn ddinas, ond roedd y siarteri wedi’u colli. Ym mis Gorffennaf 1994 cyhoeddwyd y byddai’r Frenhines yn ei gwneud yn ddinas oherwydd ei thraddodiadau Cristnogol hybarch. Roedd y Llythyrau Patent a adferodd statws dinas yn dwyn y dyddiad 16 Medi 1994. Ar 1 Mehefin 1995 cyflwynodd y Frenhines hwy mewn gwasanaeth yn yr eglwys gadeiriol."),
     ],
 }

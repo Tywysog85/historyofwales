@@ -53,14 +53,14 @@ GROW["paviland"] = dict(en=[
     "## The richest in Britain",
     "Goat’s Hole at Paviland is perhaps the richest cave in Britain for finds of the early part of the later Old Stone Age, some 5,000 of them, and most belong to the Aurignacian, among them burins for engraving and scrapers of flint. Then the ice returned. At its height, about 18,000 years ago, Wales was empty of people, and it was only about 15,000 years ago that hunters came back.[[cite:g46-coflein-paviland,mw-afterice]]",
     "## The caves of Gower",
-    "Goat’s Hole is a cleft in the limestone of the Gower coast, 22 metres long and reached only at low tide. Long before the Red Lady, Neanderthals had used the cave too, leaving a hand-axe and the cores of their flint-working.[[cite:g46-coflein-paviland,g40-ba-paviland]]",
+    "Goat’s Hole is a cleft in the limestone of the Gower coast, 22 metres long. Long before the Red Lady, Neanderthals had used the cave too, leaving a hand-axe and the cores of their flint-working.[[cite:g46-coflein-paviland,g40-ba-paviland]]",
     "## The first of its kind",
     "In 1956 Gower became the first Area of Outstanding Natural Beauty in the United Kingdom, for its limestone cliffs, sandy bays, dunes and saltmarshes. Beyond Paviland the coast runs on to Rhossili and Worm’s Head, three small islands joined by a rocky causeway that is bare only at low tide, and Rhossili Down above the bay rises to 190 metres.[[cite:g08-herald-gower,g08-coflein-worms,g08-heneb-rhossilidown]]",
 ], cy=[
     "## Y cyfoethocaf ym Mhrydain",
     "Twll yr Afr yn Paviland yw’r ogof gyfoethocaf ym Mhrydain, efallai, am ddarganfyddiadau o ran gynnar yr Hen Oes Gerrig ddiweddarach, tua 5,000 ohonynt, ac mae’r rhan fwyaf yn perthyn i’r cyfnod Awrignasaidd, yn eu plith cynion i ysgythru a chrafwyr gallestr. Yna daeth yr iâ yn ei ôl. Ar ei anterth, tua 18,000 o flynyddoedd yn ôl, roedd Cymru’n wag o bobl, a dim ond tua 15,000 o flynyddoedd yn ôl y daeth helwyr yn eu holau.[[cite:g46-coflein-paviland,mw-afterice]]",
     "## Ogofâu Gŵyr",
-    "Hollt yng nghalchfaen arfordir Gŵyr yw Twll yr Afr, 22 metr o hyd, a dim ond pan fo’r llanw allan y gellir ei chyrraedd. Ymhell cyn Dynes Goch Paviland, roedd Neanderthaliaid wedi defnyddio’r ogof hefyd, gan adael bwyell law a chreiddiau eu gwaith gallestr.[[cite:g46-coflein-paviland,g40-ba-paviland]]",
+    "Hollt yng nghalchfaen arfordir Gŵyr yw Twll yr Afr, 22 metr o hyd. Ymhell cyn Dynes Goch Paviland, roedd Neanderthaliaid wedi defnyddio’r ogof hefyd, gan adael bwyell law a chreiddiau eu gwaith gallestr.[[cite:g46-coflein-paviland,g40-ba-paviland]]",
     "## Y cyntaf o’i fath",
     "Yn 1956 daeth Gŵyr yr Ardal o Harddwch Naturiol Eithriadol gyntaf yn y Deyrnas Unedig, am ei chlogwyni calchfaen, ei baeau tywodlyd, ei thwyni a’i morfeydd heli. Y tu hwnt i Paviland mae’r arfordir yn mynd ymlaen i Rosili a Phen Pyrod, tair ynys fach a gysylltir gan sarn greigiog sydd yn y golwg dim ond pan fo’r llanw allan, ac mae Bryn Rhosili uwchben y bae yn codi i 190 metr.[[cite:g08-herald-gower,g08-coflein-worms,g08-heneb-rhossilidown]]",
 ])

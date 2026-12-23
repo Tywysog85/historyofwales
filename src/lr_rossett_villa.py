@@ -23,8 +23,8 @@ FIGS = {
         "The inscription on the ingot, drawn by Susie White: the emperor’s lead from Magul…, smelted when Trebellius Maximus was governor",
         "Yr arysgrif ar yr ingot, wedi’i darlunio gan Susie White: plwm yr ymerawdwr o Magul…, wedi’i doddi pan oedd Trebellius Maximus yn llywodraethwr", 22830, 5469),
     "ros-brook": fig("Pulford Brook - geograph.org.uk - 4273300.jpg", "Dave Dunford", SA2,
-        "Pulford Brook, the stream beside which the villa and its baths were built",
-        "Nant Pulford, y nant y codwyd y fila a’i baddondy ar ei glan", 1800, 1200),
+        "Pulford Brook, beside the Roman villa at Rossett",
+        "Nant Pulford, wrth y fila Rufeinig yn yr Orsedd", 1800, 1200),
     "ros-tile": fig("Roman tile antefix-cleared.png", "AgTigress", SA3,
         "A roof tile made at Holt, with the name and the boar of the Twentieth Legion: tiles from the same works were found at Rossett",
         "Teilsen do a wnaed yn Holt, ag enw a baedd yr Ugeinfed Leng: cafwyd teils o’r un gweithdy yn yr Orsedd", 1180, 1214),
@@ -58,7 +58,7 @@ TITLE_CY = "Fila Rufeinig yr Orsedd: Y Gyntaf i’w Chanfod yng Ngogledd Cymru"
 
 P_EN = _own([
     "In October 2019 a man with a metal detector was working a field near Rossett, north of Wrexham, when he struck something so heavy that it could hardly be lifted. It was a bar of lead half a metre long, weighing 63 kilograms, with raised letters running along its top.[[wx,pas]] It had been cast for the Emperor Nero, it carried the name of a governor of Britain that no other stone or metal in the country preserves, and it had lain in that wet ground since the years when Rome was still fighting for Wales.[[paper,pas]]",
-    "The bar was only the beginning. The search for its story led archaeologists across the fields to another discovery, about a mile away beside a quiet brook: a country house with painted walls, warm floors and a bath house, the first Roman villa ever confirmed in north Wales.[[paper,uni]] This is the story of both finds, and of the families of the north-east who prospered there.",
+    "The bar was only the beginning. The search for its story led archaeologists across the fields to another discovery, about a mile away beside a quiet brook: a country house with painted walls, warm floors and a likely bath house, the first Roman villa ever confirmed in north Wales.[[paper,uni]] This is the story of both finds, and of the families of the north-east who prospered there.",
     "|| What | A Roman country house, or villa, with a heated range and a probable bath house, and a lead ingot found near it",
     "|| When | The ingot AD 63 to 69; the villa from about the second century to the fourth",
     "|| Where | Near Burton Green, Rossett, north of Wrexham, on farmland beside Pulford Brook",
@@ -91,7 +91,7 @@ P_EN = _own([
     "The house was altered as the years went by. One inside wall had been taken down on purpose, and in the filled-in trench where it had stood lay a coin of AD 306 to 307, so the change was made after that date. Another coin was struck between AD 335 and 341, in the time of Constantine and his sons.[[paper]] With pottery of the second century at one end of the story and of the fourth at the other, the house was lived in for two hundred years or so.",
     "The people of the house ate well and bought widely. They had glossy red samian ware from Gaul, some of it with moulded pictures, black cooking pots from Dorset, and mixing bowls from Oxfordshire. They also bought from their neighbours, for some of their pots came from the kilns at Holt, on the Dee.[[paper]] Broken quern stones and spindle whorls show that the household ground its own corn and spun its own wool.[[paper]]",
     "!! ros-tile",
-    "## The Baths by the Water",
+    "## The Building by the Water",
     "A second trench was opened on the bank of Pulford Brook, where the instruments had shown strong signals. It gave the best walls on the whole site: solid limestone, with a pink mortar floor still lying where the builders had laid it. The building was six and a half metres wide, with rooms added later, and in it lay Roman pottery and part of a bronze hairpin.[[paper]]",
     "Its place beside the stream made the archaeologists think of a bath house, but in 2021 they had no proof.[[paper]] They came back in 2026, this time with DigVentures, with students from the University of Chester, and with people who had helped to pay for the dig by crowdfunding. The brook-side building was even better than they had hoped. Floors were whole, and the remains of a heated floor survived beneath the soil. The team now believes that for part of its life it was indeed a bath house.[[uni]]",
     "Think what that meant in the countryside north of Wrexham seventeen or eighteen hundred years ago. A family came in from the fields to a warm room, hot water and painted walls, with their own stream outside the door. Ben Swain of DigVentures says that the people of Rossett had the wealth to build and keep up such comforts, and connections that reached well beyond their own district.[[uni]]",
@@ -112,14 +112,14 @@ P_EN = _own([
     "So the brook-side field was a home before the villa, a rich house for two centuries, and a building site once more in the age of the Welsh princes. Few fields in Wales can show so much.",
     "## What Comes Next",
     "The work is a partnership between the University of Chester, Wrexham Museum, the Portable Antiquities Scheme and Heneb, the Trust for Welsh Archaeology, and the volunteers of the district have been part of it from the start. When the team held open afternoons in 2026, every place was taken.[[uni]]",
-    "There is plenty left to find. Radar shows that the west end of the main house may be much better preserved than the east, with what looks like a curved wall, the mark of a grand room.[[paper]] The bath house has more rooms to give up. Beneath everything lie the traces of the people with the quern. A full report is being written, and the team hopes to dig again in 2027.[[uni]]",
+    "There is plenty left to find. Radar shows that the west end of the main house may be much better preserved than the east, with what looks like a curved wall, the mark of a grand room.[[paper]] The building beside the brook has more rooms to give up. Beneath everything lie the traces of the people with the quern. A full report is being written, and the team hopes to dig again in 2027.[[uni]]",
     "The site is on private farmland and has been covered over to keep it safe, so there is nothing to see in the field. The place to go is Wrexham Museum, where the ingot is kept.",
     "For a long time the history books said that north Wales in the Roman age had soldiers and mines but no villas. One careful man with a metal detector, and the archaeologists and neighbours who followed where his find led, have shown that they were wrong. The lead of the Deceangli went out to the empire along these roads, and some of the wealth stayed at home, in a house with warm floors beside Pulford Brook.",
 ])
 
 P_CY = _own([
     "Ym mis Hydref 2019 roedd dyn â synhwyrydd metel yn gweithio cae ger yr Orsedd, i’r gogledd o Wrecsam, pan drawodd ar rywbeth mor drwm fel mai prin y gellid ei godi. Bar o blwm hanner metr o hyd ydoedd, yn pwyso 63 cilogram, a llythrennau’n codi ar hyd ei ben.[[wx,pas]] Fe’i castiwyd i’r Ymerawdwr Nero, roedd arno enw llywodraethwr Prydain nad oes yr un garreg na metel arall yn y wlad yn ei gadw, ac roedd wedi gorwedd yn y tir gwlyb hwnnw ers y blynyddoedd pan oedd Rhufain yn dal i ymladd am Gymru.[[paper,pas]]",
-    "Dim ond y dechrau oedd y bar. Arweiniodd y chwilio am ei stori yr archaeolegwyr ar draws y caeau at ddarganfyddiad arall, tua milltir i ffwrdd wrth nant dawel: plasty gwledig â waliau wedi’u peintio, lloriau cynnes a baddondy, y fila Rufeinig gyntaf erioed i’w chadarnhau yng ngogledd Cymru.[[paper,uni]] Dyma stori’r ddau ddarganfyddiad, a stori teuluoedd y gogledd-ddwyrain a ffynnodd yno.",
+    "Dim ond y dechrau oedd y bar. Arweiniodd y chwilio am ei stori yr archaeolegwyr ar draws y caeau at ddarganfyddiad arall, tua milltir i ffwrdd wrth nant dawel: plasty gwledig â waliau wedi’u peintio, lloriau cynnes a baddondy tebygol, y fila Rufeinig gyntaf erioed i’w chadarnhau yng ngogledd Cymru.[[paper,uni]] Dyma stori’r ddau ddarganfyddiad, a stori teuluoedd y gogledd-ddwyrain a ffynnodd yno.",
     "|| Beth | Plasty gwledig Rhufeinig, neu fila, â rhes o ystafelloedd cynnes a baddondy tebygol, ac ingot plwm a gafwyd gerllaw",
     "|| Pryd | Yr ingot 63 i 69 OC; y fila o tua’r ail ganrif hyd y bedwaredd",
     "|| Ble | Ger Burton Green, yr Orsedd, i’r gogledd o Wrecsam, ar dir fferm wrth Nant Pulford",
@@ -152,7 +152,7 @@ P_CY = _own([
     "Newidiwyd y tŷ wrth i’r blynyddoedd fynd heibio. Roedd un wal fewnol wedi’i thynnu i lawr yn fwriadol, ac yn y ffos a lanwyd lle bu’n sefyll gorweddai darn arian o 306 i 307 OC, felly gwnaed y newid ar ôl y dyddiad hwnnw. Bathwyd darn arall rhwng 335 a 341 OC, yn amser Cystennin a’i feibion.[[paper]] Â chrochenwaith o’r ail ganrif ar un pen i’r stori ac o’r bedwaredd ar y llall, bu pobl yn byw yn y tŷ am ryw ddau gan mlynedd.",
     "Roedd pobl y tŷ’n bwyta’n dda ac yn prynu’n eang. Roedd ganddynt lestri samian coch gloyw o Gâl, rhai â lluniau wedi’u mowldio, potiau coginio du o Dorset, a phowlenni cymysgu o Swydd Rydychen. Prynent gan eu cymdogion hefyd, oherwydd daeth rhai o’u potiau o’r odynau yn Holt, ar lan Dyfrdwy.[[paper]] Mae meini melin toredig a throellau gwerthyd yn dangos bod y teulu’n malu ei ŷd ei hun ac yn nyddu ei wlân ei hun.[[paper]]",
     "!! ros-tile",
-    "## Y Baddondy wrth y Dŵr",
+    "## Yr Adeilad wrth y Dŵr",
     "Agorwyd ail ffos ar lan Nant Pulford, lle’r oedd yr offer wedi dangos signalau cryf. Yno y cafwyd waliau gorau’r holl safle: calchfaen cadarn, a llawr morter pinc yn dal i orwedd lle gosododd yr adeiladwyr ef. Roedd yr adeilad yn chwe metr a hanner o led, ag ystafelloedd wedi’u hychwanegu’n ddiweddarach, ac ynddo gorweddai crochenwaith Rhufeinig a rhan o bin gwallt efydd.[[paper]]",
     "Oherwydd ei le wrth y nant, meddyliodd yr archaeolegwyr am faddondy, ond nid oedd ganddynt brawf yn 2021.[[paper]] Daethant yn ôl yn 2026, y tro hwn gyda DigVentures, gyda myfyrwyr o Brifysgol Caer, a chyda phobl a helpodd i dalu am y cloddio drwy gyllido torfol. Roedd yr adeilad wrth y nant yn well fyth nag yr oeddent wedi gobeithio. Roedd lloriau’n gyfan, ac roedd olion llawr cynnes wedi goroesi o dan y pridd. Cred y tîm bellach mai baddondy ydoedd yn wir am ran o’i oes.[[uni]]",
     "Meddyliwch beth a olygai hynny yng nghefn gwlad i’r gogledd o Wrecsam ddwy ganrif ar bymtheg neu ddeunaw canrif yn ôl. Deuai teulu i mewn o’r caeau i ystafell gynnes, dŵr poeth a waliau wedi’u peintio, a’u nant eu hunain y tu allan i’r drws. Dywed Ben Swain o DigVentures fod gan bobl yr Orsedd y cyfoeth i godi a chynnal y fath gysuron, a chysylltiadau a gyrhaeddai ymhell y tu hwnt i’w bro eu hunain.[[uni]]",
@@ -173,7 +173,7 @@ P_CY = _own([
     "Felly bu’r cae wrth y nant yn gartref cyn y fila, yn dŷ cyfoethog am ddwy ganrif, ac yn safle adeiladu unwaith eto yn oes tywysogion Cymru. Ychydig o gaeau Cymru a all ddangos cymaint.",
     "## Beth Sydd Nesaf",
     "Partneriaeth yw’r gwaith rhwng Prifysgol Caer, Amgueddfa Wrecsam, y Cynllun Hynafiaethau Cludadwy a Heneb, Ymddiriedolaeth Archaeoleg Cymru, ac mae gwirfoddolwyr y fro wedi bod yn rhan ohono o’r dechrau. Pan gynhaliodd y tîm brynhawniau agored yn 2026, llanwyd pob lle.[[uni]]",
-    "Mae digon ar ôl i’w gael. Dengys radar y gallai pen gorllewinol y prif dŷ fod wedi’i gadw’n llawer gwell na’r dwyrain, â’r hyn sy’n edrych fel wal grom, nod ystafell fawreddog.[[paper]] Mae gan y baddondy ragor o ystafelloedd i’w datgelu. O dan y cyfan mae olion pobl y maen melin. Mae adroddiad llawn yn cael ei ysgrifennu, ac mae’r tîm yn gobeithio cloddio eto yn 2027.[[uni]]",
+    "Mae digon ar ôl i’w gael. Dengys radar y gallai pen gorllewinol y prif dŷ fod wedi’i gadw’n llawer gwell na’r dwyrain, â’r hyn sy’n edrych fel wal grom, nod ystafell fawreddog.[[paper]] Mae gan yr adeilad wrth y nant ragor o ystafelloedd i’w datgelu. O dan y cyfan mae olion pobl y maen melin. Mae adroddiad llawn yn cael ei ysgrifennu, ac mae’r tîm yn gobeithio cloddio eto yn 2027.[[uni]]",
     "Mae’r safle ar dir fferm preifat ac wedi’i orchuddio i’w gadw’n ddiogel, felly nid oes dim i’w weld yn y cae. Y lle i fynd yw Amgueddfa Wrecsam, lle cedwir yr ingot.",
     "Am amser hir dywedai’r llyfrau hanes fod gan ogledd Cymru yn oes Rhufain filwyr a mwyngloddiau ond dim filâu. Mae un dyn gofalus â synhwyrydd metel, a’r archaeolegwyr a’r cymdogion a aeth lle’r arweiniodd ei ddarganfyddiad, wedi dangos eu bod yn anghywir. Aeth plwm y Deceangli allan i’r ymerodraeth ar hyd y ffyrdd hyn, ac arhosodd peth o’r cyfoeth gartref, mewn tŷ â lloriau cynnes ar lan Nant Pulford.",
 ])
@@ -184,8 +184,8 @@ STORY = dict(id="rossett-roman-villa", era="roman", art="book", mins=12, figs=FI
          ("story-minera-lead-mountain.html", "The lead mountain of Minera", "Mynydd plwm y Mwynglawdd"),
          ("town-wrexham.html", "Wrexham", "Wrecsam"), ("town-holt.html", "Holt", "Holt")],
   en=TITLE, cy=TITLE_CY,
-  sumEn="A lead bar with the emperor’s name on it led to a country house with warm floors and a bath house beside Pulford Brook: the first Roman villa ever confirmed in north Wales.",
-  sumCy="Arweiniodd bar plwm ag enw’r ymerawdwr arno at blasty gwledig â lloriau cynnes a baddondy ar lan Nant Pulford: y fila Rufeinig gyntaf erioed i’w chadarnhau yng ngogledd Cymru.",
+  sumEn="A lead bar with the emperor’s name on it led to a country house with warm floors and a likely bath house beside Pulford Brook: the first Roman villa ever confirmed in north Wales.",
+  sumCy="Arweiniodd bar plwm ag enw’r ymerawdwr arno at blasty gwledig â lloriau cynnes a baddondy tebygol ar lan Nant Pulford: y fila Rufeinig gyntaf erioed i’w chadarnhau yng ngogledd Cymru.",
   pEn=P_EN, pCy=P_CY)
 
 WIRE = {"rossett-roman-villa": dict(cy_slug="fila-rufeinig-yr-orsedd", picture="c:Pulford Brook - geograph.org.uk - 4273300.jpg",

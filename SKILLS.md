@@ -80,8 +80,11 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Cymraeg book titles in questions and In Brief boxes** (23 Dec 2026): the English place-name rule can turn Lerpwl into Liverpool inside a title there; add the word before it to `KEEP_BEFORE` in `src/placename_rule.py`, then grep the built English pages for the title.
+- **Castles map: kinds in the address** (23 Dec 2026, audit A009): the chosen kinds sit in `?kinds=` (`src/static/castles.js`), so the language switch, Back and shared links keep the filter; “All” clears it. English words inside “…” on Cymraeg pages are left alone by `src/cy_dates_rule.py`.
 - **Rulers known only by 'died YYYY' after 1253** (23 Dec 2026, DWB day 14): add the id to `STAY_PRINCES` in `src/ages12.py`, or the build moves them to Glyndŵr's Wales. Worktree helpers must `cd` into their own worktree's `src/`, never the main checkout.
 
+- **Title Case and "and" after a date range** (23 Dec 2026): `src/titlecase.py` capitalises "and" straight after "2009–2018" ("2009–2018 And Lord Jones"); test a new search title with `titlecase.title_case_html("<h1>…</h1>")` and reword (a comma works). Pictures for a woven person page need the same FIGS hook as battles, after `_five.weave(...)` inside `src/person_long.py`.
 ### Page ideas from a Facebook page (23 Dec 2026)
 Built-in browser on Ifan's PC, Ifan signs in. Use the page's own Filters > Go to date, read about 70 posts, then jump again (one long scroll gets very slow). Read only, slow pace, topics only. Compare with `/mnt/project-files/facebook-topics/idx.py` + `cmp.py` (search patterns over the built `_site`); results in the same folder.
 - **Publish checks of Ifan's 22 Dec list** (23 Dec 2026; tests `python3 tools/test_publish_checks.py`, seconds): `tools/split_photos.py` validates the three upload folders; section links are checked in any form of address; pairs need one canonical, the right `<html lang>` and a pair that is not noindex; each language must reach its own pages; made scripts are re-stamped from their finished text (`SCHK.restamp`).
