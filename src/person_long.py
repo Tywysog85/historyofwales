@@ -55,7 +55,7 @@ for _c in CASTLES:
         if _err.name != "person_long_castle_" + _c:
             raise
 FILES.append(importlib.import_module("person_long_fishlock"))  # Jess Fishlock, full ten-minute page (14 Dec 2026)
-for _sp in ("gerald_davies", "liza_burgess", "billy_boston", "ryan_giggs", "sophie_ingle", "maurice_turnbull", "percy_jones", "steve_jones_runner", "arthur_linton", "mervyn_davies", "jonathan_davies", "gareth_thomas_rugby", "ieuan_evans", "neil_jenkins", "arthur_gould", "leigh_halfpenny", "phil_woosnam"):  # top Welsh sportspeople, night 1 (15 Dec 2026; /mnt/project-files/sports/list.md)
+for _sp in ("gerald_davies", "liza_burgess", "billy_boston", "ryan_giggs", "sophie_ingle", "maurice_turnbull", "percy_jones", "steve_jones_runner", "arthur_linton", "mervyn_davies", "jonathan_davies", "gareth_thomas_rugby", "ieuan_evans", "neil_jenkins", "arthur_gould", "leigh_halfpenny", "phil_woosnam", "jim_sullivan", "scott_gibbs"):  # top Welsh sportspeople, night 1 (15 Dec 2026; /mnt/project-files/sports/list.md)
     FILES.append(importlib.import_module("person_long_sport_" + _sp))
 FILES.append(importlib.import_module("person_long_fychan"))  # Llywelyn ap Gruffudd Fychan as one story (Ifan, 4 Dec 2026)
 FILES.append(importlib.import_module("person_long_rf"))  # Rhirid Flaidd, lord in Penllyn, patron of Cynddelw (23 Dec 2026; entry src/people2rf.py)
@@ -163,6 +163,8 @@ def grow(short):
         LONG[_k]["figs"] = dict(LONG[_k].get("figs") or {}, **_w14c.FIGS)
     import woven_sd15a as _w15a  # Daniel Owen pictures in the text, batch 15a
     LONG["daniel-owen"]["figs"] = dict(LONG["daniel-owen"].get("figs") or {}, **_w15a.FIGS)
+    import woven_sd16b as _w16b  # Mary Dillwyn pictures in the text, batch 16b
+    LONG["mary-dillwyn"]["figs"] = dict(LONG["mary-dillwyn"].get("figs") or {}, **_w16b.FIGS)
     import person_pics_sport as _pps  # pictures through the sports people's stories (Ifan, 14 Dec 2026)
     _pps.place(LONG)
     import person_pics_n01 as _pp1  # pictures in the text, night 1 (15 Dec 2026): 40 more people

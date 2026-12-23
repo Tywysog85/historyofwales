@@ -1,18 +1,12 @@
 # Pages already under a five-minute read on 23 November 2026 (src/short_reads.py). Only a warning
 # for these; the build takes each one off by itself once it reaches five minutes. Never add pages here.
 books/myvyrian
-texts/awdl-cymryd-crefydd
 texts/benfras-cynnydd-llywelyn
-texts/benfras-englynion-angau
-texts/benfras-gwr-a-wnaeth
-texts/benfras-hanbych-well
 texts/benfras-mab-duw
 texts/benfras-marwnad-gruffudd
 texts/benfras-marwnad-gruffudd-ab-ednyfed
 texts/benfras-marwnad-llywelyn
 texts/benfras-marwnad-tri
-texts/benfras-moliant-llywelyn
-texts/benfras-saesneg
 texts/bleddyn-dafydd-ap-gruffudd
 texts/bleddyn-dafydd-ap-gruffudd-powys
 texts/bleddyn-dafydd-benfras
