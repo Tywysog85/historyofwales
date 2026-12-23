@@ -2889,26 +2889,26 @@ cy/testunau/cyfoesi-myrddin	s26e254d1 s30b4a17d s76afeb5a s92bda923 sa37d34bc se
 cy/testunau/cyfraith-y-gwragedd	s01b65351 s1461b465 s24fd49ef s2d820a7e s386b7020 s48a0a7a7 s53b46fa5 s67ae7024 sa882b71b scb2ba643 sd48e98b7 sd7ec5f3f se8df1b04
 cy/testunau/cynddelw-amryson	s0b69525b s0e29bf73 s2de9720e s386eb3f3 s4037c6b3 s426da175 s432a4384 s627d6c41 s6bb7f436 s7de5883e s8a4abb00 s8e54c47a s981debad scac4b18f sd778093e se84b2e5e se99c8d01 sf5ce4565 sf7bad034
 cy/testunau/cynddelw-arwyrain-madog	s0b69525b s0e29bf73 s26fb330a s2de9720e s4037c6b3 s426da175 s432a4384 s624f7dad s6bb7f436 s7de5883e s8e54c47a s941f8d43 s981debad sa97e2a57 sd778093e se834b4f4 se84b2e5e se99c8d01 sf5ce4565 sf7bad034
-cy/testunau/cynddelw-arwyrain-owain-fychan	s0e29bf73 s432a4384 sd778093e se84b2e5e
+cy/testunau/cynddelw-arwyrain-owain-fychan	s0e29bf73 s234f34dd s3665a04e s40b3b3d7 s432a4384 s4e3e2833 s624f7dad s6e61b9a9 s8f7f4f58 s941f8d43 sa824b2a3 sd2d6191b sd778093e se2242d7c se84b2e5e sebf330c2 sed11df8e sf2bec3db sf346f042
 cy/testunau/cynddelw-arwyrain-rhys	s0d721a6c s0e29bf73 s360b08f0 s3ef63542 s432a4384 s56dac267 s5acbb2f0 s8b4e5141 s9142360a s98013dbd saec2f1c5 scaac36dc sd778093e se84b2e5e
 cy/testunau/cynddelw-awdl-owain-fychan	s0b69525b s0e29bf73 s175bc9c4 s24a94d82 s3665a04e s38cb8c3e s40b3b3d7 s432a4384 s50d8c59f s624f7dad s6e61b9a9 s7843b9d8 s7b56fbc9 s8f7f4f58 s941f8d43 sd2d6191b sd778093e se2242d7c se2df6d79 se2fcb9ae se3b72118 se84b2e5e sebf330c2 sed11df8e sf15a0ff8 sf346f042
 cy/testunau/cynddelw-canu-i-dduw	s0e29bf73 s432a4384 se84b2e5e
-cy/testunau/cynddelw-cledd-rhirid	s0e29bf73 s432a4384 sd778093e se84b2e5e
+cy/testunau/cynddelw-cledd-rhirid	s0e29bf73 s426da175 s432a4384 s5341c1d9 s8f7f4f58 s9fc5ba6e sb6331d3e sc261b093 sc95e3eae sd778093e se2242d7c se84b2e5e sebf330c2 sed11df8e sf5ce4565
 cy/testunau/cynddelw-corn-llywelyn	s0b69525b s0d721a6c s0e29bf73 s26fb330a s2de9720e s4037c6b3 s432a4384 s624f7dad s6b5811c8 s6bb7f436 s7de5883e s8a4abb00 s8e54c47a sc3055cc5 sd778093e se040b223 se252f0ff se2df6d79 se834b4f4 se84b2e5e see3c2c83 sf7bad034 sffea28f9
 cy/testunau/cynddelw-cylch-llywelyn	s0e29bf73 s432a4384 sd778093e se84b2e5e
 cy/testunau/cynddelw-dadolwch-rhys	s0e29bf73 s432a4384 sd778093e se84b2e5e
-cy/testunau/cynddelw-dygynnelw	s0e29bf73 s432a4384 se84b2e5e
+cy/testunau/cynddelw-dygynnelw	s0e29bf73 s2de9720e s426da175 s432a4384 s5341c1d9 s5d205e6e s8f7f4f58 s9fc5ba6e sc95e3eae se2242d7c se721073e se84b2e5e sebf330c2 sed11df8e sf5ce4565
 cy/testunau/cynddelw-ednyfed	s0e29bf73 s432a4384 se84b2e5e
-cy/testunau/cynddelw-englynion-madog	s0e29bf73 s432a4384 sd778093e se84b2e5e se99c8d01
+cy/testunau/cynddelw-englynion-madog	s0e29bf73 s40b3b3d7 s432a4384 s4e3e2833 s8e5df8c7 s8eb9c378 s8f7f4f58 sa824b2a3 sd778093e se2242d7c se84b2e5e se99c8d01 sed11df8e
 cy/testunau/cynddelw-englynion-owain-fychan	p9a8acf85 s0b69525b s0e29bf73 s1aa3eddb s40b3b3d7 s432a4384 s5771e3d9 s7edef221 s8fe6b268 s90b5a4fc s941f8d43 sb0454dcc sd778093e sdfcc130f se040b223 se25a76cf se84b2e5e sf15a0ff8
-cy/testunau/cynddelw-englynion-rhirid	s0e29bf73 s432a4384 sd778093e se84b2e5e
-cy/testunau/cynddelw-gwelais-forwyn	s0e29bf73 s432a4384 se84b2e5e
+cy/testunau/cynddelw-englynion-rhirid	s0e29bf73 s2de9720e s426da175 s432a4384 s5341c1d9 s8f7f4f58 s9fc5ba6e sb6331d3e sc261b093 sc95e3eae sd778093e se2242d7c se84b2e5e sebf330c2 sed11df8e
+cy/testunau/cynddelw-gwelais-forwyn	s0e29bf73 s426da175 s432a4384 s5341c1d9 s5d205e6e s8f7f4f58 s9fc5ba6e se2242d7c se84b2e5e sebf330c2 sed11df8e
 cy/testunau/cynddelw-gwenwynwyn-awdl	s0e29bf73 s432a4384 sd778093e se84b2e5e
 cy/testunau/cynddelw-gwenwynwyn-detholeis	s0e29bf73 s432a4384 sd778093e se84b2e5e
 cy/testunau/cynddelw-gwenwynwyn-englynion	s0e29bf73 s432a4384 sd778093e se84b2e5e
 cy/testunau/cynddelw-gwirawd-owain	s0e29bf73 s432a4384 sd778093e se84b2e5e
 cy/testunau/cynddelw-hywel-ab-owain	s0e29bf73 s432a4384 sd778093e se84b2e5e
-cy/testunau/cynddelw-llansadwrn	s0e29bf73 s432a4384 se84b2e5e
+cy/testunau/cynddelw-llansadwrn	s0e29bf73 s426da175 s432a4384 s5341c1d9 s5d205e6e s8f7f4f58 s9a1a3a58 s9e522d8f s9fc5ba6e sc95e3eae se2242d7c se84b2e5e sebf330c2 sed11df8e
 cy/testunau/cynddelw-llywelyn	s0e29bf73 s432a4384 sd778093e se84b2e5e
 cy/testunau/cynddelw-marwnad-bleddyn	s0e29bf73 s432a4384 se84b2e5e
 cy/testunau/cynddelw-marwnad-cadwallon	p79429d87 p8cf3b294 s0e29bf73 s188788d3 s26fb330a s432a4384 s69276c4c s6bb7f436 s7de5883e sd22ec069 sd778093e se84b2e5e sf142b0f5
@@ -2919,13 +2919,13 @@ cy/testunau/cynddelw-marwnad-owain	s0e29bf73 s432a4384 s5119c232 s62ec99f3 s73e1
 cy/testunau/cynddelw-marwnad-owain-fychan	s0b69525b s0e29bf73 s10fdafc9 s26fb330a s4037c6b3 s426da175 s432a4384 s46c02767 s4892634c s624f7dad s6bb7f436 s6e61b9a9 s7de5883e s8e54c47a s941f8d43 sb99065c0 sd778093e se040b223 se2df6d79 se3b72118 se834b4f4 se84b2e5e seda06af3 see3c2c83
 cy/testunau/cynddelw-marwnad-rhirid	s0e29bf73 s432a4384 sd778093e se84b2e5e
 cy/testunau/cynddelw-meibion-dwywg	s0e29bf73 s432a4384 se84b2e5e
-cy/testunau/cynddelw-mynach	s0e29bf73 s432a4384 se84b2e5e
+cy/testunau/cynddelw-mynach	s0e29bf73 s234f34dd s40b3b3d7 s432a4384 s4e1baf95 s4e3e2833 s52757c4d s624f7dad s8e5df8c7 sa824b2a3 sd55a9ced sdd8acef1 se2242d7c se84b2e5e sebf330c2
 cy/testunau/cynddelw-owain-cyfeiliog	s0e29bf73 s432a4384 sd778093e se84b2e5e
-cy/testunau/cynddelw-owain-cyfrgain	s0e29bf73 s432a4384 sb24f472a sd778093e se84b2e5e
-cy/testunau/cynddelw-owain-diachor	s0e29bf73 s432a4384 sb24f472a sd778093e se84b2e5e
-cy/testunau/cynddelw-owain-einion	s0e29bf73 s432a4384 sb24f472a sd778093e se84b2e5e
+cy/testunau/cynddelw-owain-cyfrgain	s0e29bf73 s2b5c726b s432a4384 s4e3e2833 s853d3fa9 s8b27bcb8 s8f7f4f58 sa824b2a3 sadd5fe14 sb24f472a sbcba0dff sd778093e sd8fcd61d se2242d7c se84b2e5e
+cy/testunau/cynddelw-owain-diachor	s0e29bf73 s2b5c726b s432a4384 s4e3e2833 s8f7f4f58 sa824b2a3 sadd5fe14 sb24f472a sbcba0dff sd778093e sd8fcd61d se2242d7c se84b2e5e
+cy/testunau/cynddelw-owain-einion	s0e29bf73 s2b5c726b s432a4384 s5ee4c2d4 s8f7f4f58 sa824b2a3 sadd5fe14 sb24f472a sb864c296 sbcba0dff sd778093e sd8fcd61d se2242d7c se260507a se84b2e5e sebf330c2 sf160a80d
 cy/testunau/cynddelw-rhys-ap-gruffudd	s0e29bf73 s432a4384 sd778093e se84b2e5e
-cy/testunau/cynddelw-tarw-talgarth	s0e29bf73 s432a4384 sd778093e se84b2e5e
+cy/testunau/cynddelw-tarw-talgarth	s0daeacfc s0e29bf73 s426da175 s432a4384 s5341c1d9 s5742c4e2 s5d205e6e s8f7f4f58 s9fc5ba6e sc95e3eae sd778093e se2242d7c se84b2e5e sebf330c2 sed11df8e sffea28f9
 cy/testunau/cynddelw-teulu-madog	s0b69525b s0e29bf73 s26fb330a s2de9720e s3fc3581a s4037c6b3 s426da175 s432a4384 s624f7dad s6bb7f436 s7de5883e s8a4abb00 s8e54c47a s981debad sb99065c0 se834b4f4 se84b2e5e se99c8d01 sf5164c69 sf7bad034
 cy/testunau/cynddelw-teulu-owain-gwynedd	s0e29bf73 s432a4384 sd778093e se84b2e5e
 cy/testunau/cynddelw-tri-englyn-madog	s0b69525b s0e29bf73 s26fb330a s2de9720e s4037c6b3 s426da175 s432a4384 s624f7dad s6bb7f436 s7de5883e s8a4abb00 s8e54c47a s941f8d43 s981debad scf796469 sd778093e se84b2e5e se99c8d01 sf5ce4565 sf7bad034
@@ -3005,15 +3005,6 @@ cy/testunau/guto-r-glyn-valle-crucis	s45a53815 s47bdf78f s77ab4ffe s8436d2d2 s96
 cy/testunau/gwagedd	p213f1cab p7a5e124a p8238fddd s3b13d0b9 s4806feaa s5102858a s5fa63f47 sa5ffd04e sacaf4257 sbef50319 sbf3ac448 sc7cb6043 sd2047fcd se1b28e1c sfbea9a3c
 cy/testunau/gwaith-argoed-llwyfain	s00d75e56 s01438f6f s2732cbb2 s5d687bab s6179b624 s8890083e s96546352 sc1aa777b sca699676 scd38dd15 sde4f88a9 se639b96f secac6ed8 sf7044161
 cy/testunau/gwaith-gwenystrad	s0531a497 s584371f8 s6179b624 sc1aa777b scd38dd15 sf7044161
-cy/testunau/gwalchmai-arwyrain-madog	s432a4384 sd5409a1f sd778093e se84b2e5e se99c8d01
-cy/testunau/gwalchmai-dafydd	s432a4384 sd5409a1f sd778093e se84b2e5e
-cy/testunau/gwalchmai-efa	s12ab5f0f s1e8143ab s2091f666 s26fb330a s3ef63542 s432a4384 s7215d9ca s7cd94d18 sa8596c87 sd5409a1f sd8dc5aed se834b4f4 se84b2e5e se9f8c065
-cy/testunau/gwalchmai-marwnad-madog	s432a4384 sd5409a1f sd778093e se84b2e5e se99c8d01
-cy/testunau/gwalchmai-o-hil-eneas	s432a4384 sb24f472a sd5409a1f sd778093e se84b2e5e
-cy/testunau/gwalchmai-o-hil-gruffudd	s12ab5f0f s2091f666 s26fb330a s3ef63542 s432a4384 s4ad78c60 s6540a9c9 s681eca52 s7215d9ca sa8596c87 sb24f472a sbeda1a44 sd5409a1f sd778093e sd8dc5aed se834b4f4 se84b2e5e
-cy/testunau/gwalchmai-o-hil-iago	s12ab5f0f s2091f666 s3978c1b9 s3ef63542 s432a4384 s4ad78c60 s5a06b412 s7215d9ca s7cd94d18 s806a99c5 sa8596c87 sb24f472a sbeda1a44 sd5409a1f sd778093e se834b4f4 se84b2e5e sf94d02a0
-cy/testunau/gwalchmai-o-hil-rhun	s12ab5f0f s2091f666 s294e42bb s3ef63542 s432a4384 s4ad78c60 s5f628fa6 s6287be86 s7215d9ca s7cd94d18 sa8596c87 sb24f472a sbeda1a44 sd5409a1f sd778093e sd8dc5aed se834b4f4 se84b2e5e
-cy/testunau/gwalchmai-rhodri	s432a4384 sd5409a1f sd778093e se84b2e5e
 cy/testunau/gwalchmai-arwyrain-madog	s049bc75f s0b69525b s175bc9c4 s210e2a12 s40b3b3d7 s432a4384 s624f7dad s62ec99f3 s7843b9d8 s8f7f4f58 sb7d05be8 sd5409a1f sd778093e se2242d7c se84b2e5e se99c8d01 sebf330c2 sed11df8e sf7bad034
 cy/testunau/gwalchmai-dafydd	s210e2a12 s2face15b s40b3b3d7 s432a4384 s4d46cb31 s74a18226 s83bce4cf s8f7f4f58 sb895c985 sbb673110 sd4ed9c8d sd5409a1f sd55a9ced sd778093e se2242d7c se84b2e5e sf39ea611 sf7bad034
 cy/testunau/gwalchmai-efa	s12ab5f0f s1e8143ab s2091f666 s26fb330a s3ef63542 s432a4384 s7215d9ca s7cd94d18 sa8596c87 sd5409a1f sd8dc5aed se834b4f4 se84b2e5e se9f8c065
@@ -6410,26 +6401,26 @@ en/texts/cyfoesi-myrddin	s26e254d1 s30b4a17d s76afeb5a s92bda923 sa37d34bc se37b
 en/texts/cyfraith-y-gwragedd	s01b65351 s1461b465 s24fd49ef s2d820a7e s386b7020 s48a0a7a7 s53b46fa5 s67ae7024 sa882b71b scb2ba643 sd48e98b7 sd7ec5f3f se8df1b04
 en/texts/cynddelw-amryson	s0b69525b s0e29bf73 s2de9720e s386eb3f3 s4037c6b3 s426da175 s432a4384 s627d6c41 s6bb7f436 s7de5883e s8a4abb00 s8e54c47a s981debad scac4b18f sd778093e se84b2e5e se99c8d01 sf5ce4565 sf7bad034
 en/texts/cynddelw-arwyrain-madog	s0b69525b s0e29bf73 s26fb330a s2de9720e s4037c6b3 s426da175 s432a4384 s624f7dad s6bb7f436 s7de5883e s8e54c47a s941f8d43 s981debad sa97e2a57 sd778093e se834b4f4 se84b2e5e se99c8d01 sf5ce4565 sf7bad034
-en/texts/cynddelw-arwyrain-owain-fychan	s0e29bf73 s432a4384 sd778093e se84b2e5e
+en/texts/cynddelw-arwyrain-owain-fychan	s0e29bf73 s234f34dd s3665a04e s40b3b3d7 s432a4384 s4e3e2833 s624f7dad s6e61b9a9 s8f7f4f58 s941f8d43 sa824b2a3 sd2d6191b sd778093e se2242d7c se84b2e5e sebf330c2 sed11df8e sf2bec3db sf346f042
 en/texts/cynddelw-arwyrain-rhys	s0d721a6c s0e29bf73 s360b08f0 s3ef63542 s432a4384 s56dac267 s5acbb2f0 s8b4e5141 s9142360a s98013dbd saec2f1c5 scaac36dc sd778093e se84b2e5e
 en/texts/cynddelw-awdl-owain-fychan	s0b69525b s0e29bf73 s175bc9c4 s24a94d82 s3665a04e s38cb8c3e s40b3b3d7 s432a4384 s50d8c59f s624f7dad s6e61b9a9 s7843b9d8 s7b56fbc9 s8f7f4f58 s941f8d43 sd2d6191b sd778093e se2242d7c se2df6d79 se2fcb9ae se3b72118 se84b2e5e sebf330c2 sed11df8e sf15a0ff8 sf346f042
 en/texts/cynddelw-canu-i-dduw	s0e29bf73 s432a4384 se84b2e5e
-en/texts/cynddelw-cledd-rhirid	s0e29bf73 s432a4384 sd778093e se84b2e5e
+en/texts/cynddelw-cledd-rhirid	s0e29bf73 s426da175 s432a4384 s5341c1d9 s8f7f4f58 s9fc5ba6e sb6331d3e sc261b093 sc95e3eae sd778093e se2242d7c se84b2e5e sebf330c2 sed11df8e sf5ce4565
 en/texts/cynddelw-corn-llywelyn	s0b69525b s0d721a6c s0e29bf73 s26fb330a s2de9720e s4037c6b3 s432a4384 s624f7dad s6b5811c8 s6bb7f436 s7de5883e s8a4abb00 s8e54c47a sc3055cc5 sd778093e se040b223 se252f0ff se2df6d79 se834b4f4 se84b2e5e see3c2c83 sf7bad034 sffea28f9
 en/texts/cynddelw-cylch-llywelyn	s0e29bf73 s432a4384 sd778093e se84b2e5e
 en/texts/cynddelw-dadolwch-rhys	s0e29bf73 s432a4384 sd778093e se84b2e5e
-en/texts/cynddelw-dygynnelw	s0e29bf73 s432a4384 se84b2e5e
+en/texts/cynddelw-dygynnelw	s0e29bf73 s2de9720e s426da175 s432a4384 s5341c1d9 s5d205e6e s8f7f4f58 s9fc5ba6e sc95e3eae se2242d7c se721073e se84b2e5e sebf330c2 sed11df8e sf5ce4565
 en/texts/cynddelw-ednyfed	s0e29bf73 s432a4384 se84b2e5e
-en/texts/cynddelw-englynion-madog	s0e29bf73 s432a4384 sd778093e se84b2e5e se99c8d01
+en/texts/cynddelw-englynion-madog	s0e29bf73 s40b3b3d7 s432a4384 s4e3e2833 s8e5df8c7 s8eb9c378 s8f7f4f58 sa824b2a3 sd778093e se2242d7c se84b2e5e se99c8d01 sed11df8e
 en/texts/cynddelw-englynion-owain-fychan	p9a8acf85 s0b69525b s0e29bf73 s1aa3eddb s40b3b3d7 s432a4384 s5771e3d9 s7edef221 s8fe6b268 s90b5a4fc s941f8d43 sb0454dcc sd778093e sdfcc130f se040b223 se25a76cf se84b2e5e sf15a0ff8
-en/texts/cynddelw-englynion-rhirid	s0e29bf73 s432a4384 sd778093e se84b2e5e
-en/texts/cynddelw-gwelais-forwyn	s0e29bf73 s432a4384 se84b2e5e
+en/texts/cynddelw-englynion-rhirid	s0e29bf73 s2de9720e s426da175 s432a4384 s5341c1d9 s8f7f4f58 s9fc5ba6e sb6331d3e sc261b093 sc95e3eae sd778093e se2242d7c se84b2e5e sebf330c2 sed11df8e
+en/texts/cynddelw-gwelais-forwyn	s0e29bf73 s426da175 s432a4384 s5341c1d9 s5d205e6e s8f7f4f58 s9fc5ba6e se2242d7c se84b2e5e sebf330c2 sed11df8e
 en/texts/cynddelw-gwenwynwyn-awdl	s0e29bf73 s432a4384 sd778093e se84b2e5e
 en/texts/cynddelw-gwenwynwyn-detholeis	s0e29bf73 s432a4384 sd778093e se84b2e5e
 en/texts/cynddelw-gwenwynwyn-englynion	s0e29bf73 s432a4384 sd778093e se84b2e5e
 en/texts/cynddelw-gwirawd-owain	s0e29bf73 s432a4384 sd778093e se84b2e5e
 en/texts/cynddelw-hywel-ab-owain	s0e29bf73 s432a4384 sd778093e se84b2e5e
-en/texts/cynddelw-llansadwrn	s0e29bf73 s432a4384 se84b2e5e
+en/texts/cynddelw-llansadwrn	s0e29bf73 s426da175 s432a4384 s5341c1d9 s5d205e6e s8f7f4f58 s9a1a3a58 s9e522d8f s9fc5ba6e sc95e3eae se2242d7c se84b2e5e sebf330c2 sed11df8e
 en/texts/cynddelw-llywelyn	s0e29bf73 s432a4384 sd778093e se84b2e5e
 en/texts/cynddelw-marwnad-bleddyn	s0e29bf73 s432a4384 se84b2e5e
 en/texts/cynddelw-marwnad-cadwallon	p79429d87 p8cf3b294 s0e29bf73 s188788d3 s26fb330a s432a4384 s69276c4c s6bb7f436 s7de5883e sd22ec069 sd778093e se84b2e5e sf142b0f5
@@ -6440,13 +6431,13 @@ en/texts/cynddelw-marwnad-owain	s0e29bf73 s432a4384 s5119c232 s62ec99f3 s73e1caa
 en/texts/cynddelw-marwnad-owain-fychan	s0b69525b s0e29bf73 s10fdafc9 s26fb330a s4037c6b3 s426da175 s432a4384 s46c02767 s4892634c s624f7dad s6bb7f436 s6e61b9a9 s7de5883e s8e54c47a s941f8d43 sb99065c0 sd778093e se040b223 se2df6d79 se3b72118 se834b4f4 se84b2e5e seda06af3 see3c2c83
 en/texts/cynddelw-marwnad-rhirid	s0e29bf73 s432a4384 sd778093e se84b2e5e
 en/texts/cynddelw-meibion-dwywg	s0e29bf73 s432a4384 se84b2e5e
-en/texts/cynddelw-mynach	s0e29bf73 s432a4384 se84b2e5e
+en/texts/cynddelw-mynach	s0e29bf73 s234f34dd s40b3b3d7 s432a4384 s4e1baf95 s4e3e2833 s52757c4d s624f7dad s8e5df8c7 sa824b2a3 sd55a9ced sdd8acef1 se2242d7c se84b2e5e sebf330c2
 en/texts/cynddelw-owain-cyfeiliog	s0e29bf73 s432a4384 sd778093e se84b2e5e
-en/texts/cynddelw-owain-cyfrgain	s0e29bf73 s432a4384 sb24f472a sd778093e se84b2e5e
-en/texts/cynddelw-owain-diachor	s0e29bf73 s432a4384 sb24f472a sd778093e se84b2e5e
-en/texts/cynddelw-owain-einion	s0e29bf73 s432a4384 sb24f472a sd778093e se84b2e5e
+en/texts/cynddelw-owain-cyfrgain	s0e29bf73 s2b5c726b s432a4384 s4e3e2833 s853d3fa9 s8b27bcb8 s8f7f4f58 sa824b2a3 sadd5fe14 sb24f472a sbcba0dff sd778093e sd8fcd61d se2242d7c se84b2e5e
+en/texts/cynddelw-owain-diachor	s0e29bf73 s2b5c726b s432a4384 s4e3e2833 s8f7f4f58 sa824b2a3 sadd5fe14 sb24f472a sbcba0dff sd778093e sd8fcd61d se2242d7c se84b2e5e
+en/texts/cynddelw-owain-einion	s0e29bf73 s2b5c726b s432a4384 s5ee4c2d4 s8f7f4f58 sa824b2a3 sadd5fe14 sb24f472a sb864c296 sbcba0dff sd778093e sd8fcd61d se2242d7c se260507a se84b2e5e sebf330c2 sf160a80d
 en/texts/cynddelw-rhys-ap-gruffudd	s0e29bf73 s432a4384 sd778093e se84b2e5e
-en/texts/cynddelw-tarw-talgarth	s0e29bf73 s432a4384 sd778093e se84b2e5e
+en/texts/cynddelw-tarw-talgarth	s0daeacfc s0e29bf73 s426da175 s432a4384 s5341c1d9 s5742c4e2 s5d205e6e s8f7f4f58 s9fc5ba6e sc95e3eae sd778093e se2242d7c se84b2e5e sebf330c2 sed11df8e sffea28f9
 en/texts/cynddelw-teulu-madog	s0b69525b s0e29bf73 s26fb330a s2de9720e s3fc3581a s4037c6b3 s426da175 s432a4384 s624f7dad s6bb7f436 s7de5883e s8a4abb00 s8e54c47a s981debad sb99065c0 se834b4f4 se84b2e5e se99c8d01 sf5164c69 sf7bad034
 en/texts/cynddelw-teulu-owain-gwynedd	s0e29bf73 s432a4384 sd778093e se84b2e5e
 en/texts/cynddelw-tri-englyn-madog	s0b69525b s0e29bf73 s26fb330a s2de9720e s4037c6b3 s426da175 s432a4384 s624f7dad s6bb7f436 s7de5883e s8a4abb00 s8e54c47a s941f8d43 s981debad scf796469 sd778093e se84b2e5e se99c8d01 sf5ce4565 sf7bad034
@@ -6526,15 +6517,6 @@ en/texts/guto-r-glyn-valle-crucis	s45a53815 s47bdf78f s77ab4ffe s8436d2d2 s96f83
 en/texts/gwagedd	p213f1cab p7a5e124a p8238fddd s3b13d0b9 s4806feaa s5102858a s5fa63f47 sa5ffd04e sacaf4257 sbef50319 sbf3ac448 sc7cb6043 sd2047fcd se1b28e1c sfbea9a3c
 en/texts/gwaith-argoed-llwyfain	s00d75e56 s01438f6f s2732cbb2 s5d687bab s6179b624 s8890083e s96546352 sc1aa777b sca699676 scd38dd15 sde4f88a9 se639b96f secac6ed8 sf7044161
 en/texts/gwaith-gwenystrad	s0531a497 s584371f8 s6179b624 sc1aa777b scd38dd15 sf7044161
-en/texts/gwalchmai-arwyrain-madog	s432a4384 sd5409a1f sd778093e se84b2e5e se99c8d01
-en/texts/gwalchmai-dafydd	s432a4384 sd5409a1f sd778093e se84b2e5e
-en/texts/gwalchmai-efa	s12ab5f0f s1e8143ab s2091f666 s26fb330a s3ef63542 s432a4384 s7215d9ca s7cd94d18 sa8596c87 sd5409a1f sd8dc5aed se834b4f4 se84b2e5e se9f8c065
-en/texts/gwalchmai-marwnad-madog	s432a4384 sd5409a1f sd778093e se84b2e5e se99c8d01
-en/texts/gwalchmai-o-hil-eneas	s432a4384 sb24f472a sd5409a1f sd778093e se84b2e5e
-en/texts/gwalchmai-o-hil-gruffudd	s12ab5f0f s2091f666 s26fb330a s3ef63542 s432a4384 s4ad78c60 s6540a9c9 s681eca52 s7215d9ca sa8596c87 sb24f472a sbeda1a44 sd5409a1f sd778093e sd8dc5aed se834b4f4 se84b2e5e
-en/texts/gwalchmai-o-hil-iago	s12ab5f0f s2091f666 s3978c1b9 s3ef63542 s432a4384 s4ad78c60 s5a06b412 s7215d9ca s7cd94d18 s806a99c5 sa8596c87 sb24f472a sbeda1a44 sd5409a1f sd778093e se834b4f4 se84b2e5e sf94d02a0
-en/texts/gwalchmai-o-hil-rhun	s12ab5f0f s2091f666 s294e42bb s3ef63542 s432a4384 s4ad78c60 s5f628fa6 s6287be86 s7215d9ca s7cd94d18 sa8596c87 sb24f472a sbeda1a44 sd5409a1f sd778093e sd8dc5aed se834b4f4 se84b2e5e
-en/texts/gwalchmai-rhodri	s432a4384 sd5409a1f sd778093e se84b2e5e
 en/texts/gwalchmai-arwyrain-madog	s049bc75f s0b69525b s175bc9c4 s210e2a12 s40b3b3d7 s432a4384 s624f7dad s62ec99f3 s7843b9d8 s8f7f4f58 sb7d05be8 sd5409a1f sd778093e se2242d7c se84b2e5e se99c8d01 sebf330c2 sed11df8e sf7bad034
 en/texts/gwalchmai-dafydd	s210e2a12 s2face15b s40b3b3d7 s432a4384 s4d46cb31 s74a18226 s83bce4cf s8f7f4f58 sb895c985 sbb673110 sd4ed9c8d sd5409a1f sd55a9ced sd778093e se2242d7c se84b2e5e sf39ea611 sf7bad034
 en/texts/gwalchmai-efa	s12ab5f0f s1e8143ab s2091f666 s26fb330a s3ef63542 s432a4384 s7215d9ca s7cd94d18 sa8596c87 sd5409a1f sd8dc5aed se834b4f4 se84b2e5e se9f8c065
