@@ -248,7 +248,7 @@ LONG["llys-nefyn"] = dict(
         "Nefyn went on growing. By 1293 there were 93 taxpayers in the town, and in 1306 the old court buildings were "
         "repaired, more than twenty years after the last prince had been killed.[[cite:nfy-castleguide]] The hall where "
         "Rhodri ab Owain and the Gruffudds had sat was still worth mending.",
-        "Edward the Black Prince, after the battle of Poitiers in 1356, gave Nefyn to Nigel de Lohareyn, and by a charter "
+        "Edward the Black Prince gave Nefyn to Nigel de Lohareyn in 1349, and by a charter "
         "dated at Caernarfon made it a free borough, with a guild of merchants, a market, two fairs and the same liberties as "
         "Newborough in Anglesey. The town was ruled by a mayor who held office for life and by two bailiffs chosen each "
         "year.[[cite:t3a-lewis-nevin]]",
@@ -403,7 +403,7 @@ LONG["llys-nefyn"] = dict(
         "Daliodd Nefyn i dyfu. Erbyn 1293 roedd 93 o drethdalwyr yn y dref, ac yn 1306 atgyweiriwyd hen adeiladau’r llys, fwy "
         "nag ugain mlynedd wedi lladd y tywysog olaf.[[cite:nfy-castleguide]] Roedd y neuadd lle bu Rhodri ab Owain a’r ddau "
         "Ruffudd yn eistedd yn dal yn werth ei thrwsio.",
-        "Wedi brwydr Poitiers yn 1356, rhoddodd Edward y Tywysog Du Nefyn i Nigel de Lohareyn, a thrwy siarter a ddyddiwyd yng "
+        "Rhoddodd Edward y Tywysog Du Nefyn i Nigel de Lohareyn yn 1349, a thrwy siarter a ddyddiwyd yng "
         "Nghaernarfon fe’i gwnaeth yn fwrdeistref rydd, gyda gild masnach, marchnad, dwy ffair a’r un rhyddfreiniau â Niwbwrch "
         "ym Môn. Rheolid y dref gan faer a ddaliai ei swydd am oes a chan ddau feili a etholid bob blwyddyn.[[cite:t3a-lewis-nevin]]",
         "Yna daeth rhyfel Owain Glyndŵr. Pan gododd y Cymry eto dros eu tywysog eu hunain yn 1400, llosgwyd Nefyn, ac wedi "

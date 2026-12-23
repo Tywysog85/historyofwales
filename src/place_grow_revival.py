@@ -60,14 +60,14 @@ GROW["ybala"] = dict(en=[
     "## The largest natural lake",
     "Llyn Tegid, three and a half miles long and three quarters of a mile across at its widest, is the largest natural lake in Wales, lying in a deep trough shaped by ice. The name Bala means ‘a running out’, for the town stands near the place where the Dee flows out of the lake.[[cite:g23-eryri-tegid,g23-ramsar-tegid,g23-lewis-bala]]",
     "## A lake of rare things",
-    "The lake is one of only six places in Britain for the gwyniad, Coregonus lavaretus, and it has been a Ramsar wetland of world importance since 7 November 1991.[[cite:g23-ramsar-tegid]]",
+    "The lake is the only one in Wales where the gwyniad, Coregonus lavaretus, occurs naturally, and it has been a Ramsar wetland of world importance since 7 November 1991.[[cite:g23-ramsar-tegid]]",
 ], cy=[
     "## Tomen y Bala a’r coleg",
     "Saif twmpath uchel Tomen y Bala ym mhen de-ddwyreiniol y dref, a sefydlwyd ysgol ramadeg dan ewyllys Dr Edmund Meyrick, dyddiedig 1712. Gorwedd Thomas Charles, a wnaeth y Bala yn gartref iddo ac yr arweiniodd ei apêl yn 1802 am fwy o Feiblau Cymraeg at sefydlu’r Feibl Gymdeithas, yn Llanycil gerllaw. Yno mae Byd Mary Jones, a ailenwyd yn Ganolfan Bererindod Mary Jones yn 2024, yn adrodd hanes Mary Jones, y bu ei thaith droednoeth o tua 25 milltir i brynu Beibl Cymraeg yn foddion i sefydlu Cymdeithas y Beibl. Daeth yr Eisteddfod Genedlaethol i’r Bala yn 1967, 1997 a 2009.[[cite:g23-lewis-bala,rv-charles-dwb,g47-cambrian-mjpc,g73-eisteddfod-places]]",
     "## Y llyn naturiol mwyaf",
     "Llyn Tegid, tair milltir a hanner o hyd a thri chwarter milltir ar ei letaf, yw’r llyn naturiol mwyaf yng Nghymru, mewn cafn dwfn a luniwyd gan rew. Ystyr yr enw Bala yw ‘rhediad allan’, gan fod y dref yn sefyll ger y man lle mae Dyfrdwy’n llifo allan o’r llyn.[[cite:g23-eryri-tegid,g23-ramsar-tegid,g23-lewis-bala]]",
     "## Llyn o bethau prin",
-    "Mae’r llyn yn un o ddim ond chwe man ym Mhrydain i’r gwyniad, Coregonus lavaretus, ac mae’n wlyptir Ramsar o bwys byd-eang ers 7 Tachwedd 1991.[[cite:g23-ramsar-tegid]]",
+    "Dyma’r unig lyn yng Nghymru lle ceir y gwyniad, Coregonus lavaretus, yn naturiol, ac mae’n wlyptir Ramsar o bwys byd-eang ers 7 Tachwedd 1991.[[cite:g23-ramsar-tegid]]",
 ])
 
 GROW["parys"] = dict(en=[

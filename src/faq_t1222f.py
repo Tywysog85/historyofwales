@@ -33,7 +33,7 @@ FAQ = {
         ("What was special about Brunel’s dock at Briton Ferry?",
          "It is the only dock Isambard Kingdom Brunel designed in Wales. Built between 1858 and 1861, it joined an inner floating dock to an outer tidal basin with a buoyant wrought-iron lock gate worked by hydraulic power. It closed in 1959, and its remains are a scheduled monument.",
          "Beth oedd yn arbennig am ddoc Brunel yn Llansawel?",
-         "Dyma’r unig ddoc a gynlluniodd Isambard Kingdom Brunel yng Nghymru. Wedi’i godi rhwng 1858 a 1861, cysylltai ddoc arnofiol mewnol â basn llanw allanol drwy giât loc hynawf o haearn gyr a weithid â phŵer hydrolig. Caeodd yn 1959, ac mae ei olion yn heneb gofrestredig."),
+         "Dyma’r unig ddoc a gynlluniodd Isambard Kingdom Brunel yng Nghymru. Wedi’i godi rhwng 1858 a 1861, cysylltai ddoc arnofiol mewnol â basn llanw allanol drwy giât loc arnofiol o haearn gyr a weithid â phŵer hydrolig. Caeodd yn 1959, ac mae ei olion yn heneb gofrestredig."),
         ("When did Jersey Park open?",
          "Jersey Park opened in 1925 and is named after the Earls of Jersey, who owned the Briton Ferry estate. It is an exceptionally well-preserved town park, with its first layout still complete.",
          "Pryd yr agorodd Parc Jersey?",

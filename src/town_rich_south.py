@@ -589,7 +589,7 @@ LONG["town-briton-ferry"] = dict(rich=True, en=[
     "## Pontydd",
     "Croesodd pont ffordd osgoi Castell-nedd fasn mewnol y doc yn 1955, a dilynodd traphont yr M4 ymhellach i’r de yn 1993; llanwyd rhan o’r doc arnofiol i gynnal eu sylfeini.[[cite:g08-coflein-btdock,g08-cadw-btdock]]",
     "## Doc Brunel",
-    "Roedd gan ddoc Brunel ddoc arnofiol mewnol a basn llanw allanol, wedi’u cysylltu gan giât loc arloesol hynawf o haearn gyr, 17 metr o hyd, a weithid â phŵer hydrolig o dŵr carreg. Caeodd yn 1959, ac mae ei olion, gyda rhan isaf y giât a’r tŵr adfeiliedig, yn heneb gofrestredig.[[cite:g08-cadw-btdock,g08-coflein-btdock]]",
+    "Roedd gan ddoc Brunel ddoc arnofiol mewnol a basn llanw allanol, wedi’u cysylltu gan giât loc arnofiol arloesol o haearn gyr, 17 metr o hyd, a weithid â phŵer hydrolig o dŵr carreg. Caeodd yn 1959, ac mae ei olion, gyda rhan isaf y giât a’r tŵr adfeiliedig, yn heneb gofrestredig.[[cite:g08-cadw-btdock,g08-coflein-btdock]]",
     "## Haearn, tun a dur",
     "Dechreuodd Gwaith Haearn Llansawel yn 1847 â ffwrneisi chwyth, gefail a melinau rholio, a thyfodd ar fwyn haearn a ddeuai dros y môr. Yn 1890 ailgodwyd ei ffwrneisi yn galon i fentrau newydd, yn eu plith Gwaith Tunplat Villiers a Gwaith Dur Albion, a diffoddwyd y ffwrnais olaf yn 1958.[[cite:g08-blb-btiron]]",
     "## Parc Jersey",
