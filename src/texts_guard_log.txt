@@ -128,3 +128,4 @@
 2026-12-22 calchfynydd: Site's own translation shown as a quotation; now plain words (second check 22 Dec) | accepted: [quotes] en: ‘News has come to me from Calchfynydd,’; [quotes] cy: ‘Cychwedl a ddoddyw ataf o Galchfynydd,’
 2026-12-22 gofyn-march: Cymraeg mutation: gan Dudur Aled (titles check 22 Dec) | accepted: [refs] a reading-list entry dropped or changed; [refs] title, date or 'kept in' line changed
 2026-12-22 troell-y-gwir: Cymraeg mutation: gan Dudur Aled (titles check 22 Dec) | accepted: [cites] source cw-troell-ws dropped or changed; [refs] a reading-list entry dropped or changed; [refs] title, date or 'kept in' line changed
+2026-12-23 llywelyn-fardd-cadfan: Cymraeg source note: pennaeth -> tywysog for the Welsh ruler Gwynnyr (never pennaeth rule), checker batch J | accepted: [cites] source mix5-owen-cadfan dropped or changed
