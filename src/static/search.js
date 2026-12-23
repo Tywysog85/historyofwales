@@ -8,7 +8,7 @@
   var norm = function (s) { return String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[’']/g, "").replace(/-/g, " "); };
   var plain = function (s) { return norm(s).replace(/[^a-z0-9 ]+/g, " ").replace(/\s+/g, " ").trim(); };
   /* Old English spellings and English names, so "Llewellyn", "Glendower" or "Caernarvon" still find the page. Each word also keeps itself. */
-  var ALIAS = { llewellyn: "llywelyn", llewelyn: "llywelyn", llewelin: "llywelyn", llywellyn: "llywelyn", llewellin: "llywelyn", glendower: "glyndwr", glendwr: "glyndwr", owen: "owain",
+  var ALIAS = { ririd: "rhirid", rhiryd: "rhirid", blaidd: "flaidd", vlaidd: "flaidd", llewellyn: "llywelyn", llewelyn: "llywelyn", llewelin: "llywelyn", llywellyn: "llywelyn", llewellin: "llywelyn", glendower: "glyndwr", glendwr: "glyndwr", owen: "owain",
     howel: "hywel", howell: "hywel", hoel: "hywel", griffith: "gruffudd", griffiths: "gruffudd", gruffydd: "gruffudd", gruffyd: "gruffudd", griffin: "gruffudd", rees: "rhys", rice: "rhys", reese: "rhys",
     cadwallader: "cadwaladr", caradoc: "caradog", caractacus: "caradog caratacus", caratacus: "caradog", maximus: "macsen", merlin: "myrddin", gerald: "gerallt", giraldus: "gerallt", david: "dewi", davids: "dewi tyddewi",
     henry: "harri", tudor: "tudur", great: "fawr mawr", good: "dda", taffy: "dewi", boudicca: "buddug", boadicea: "buddug", vortigern: "gwrtheyrn", cunedda: "cunedda",
