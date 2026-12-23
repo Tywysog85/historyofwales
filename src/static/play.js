@@ -124,6 +124,18 @@
     var unproj = function (x, y) { return [M.maxy - y / M.sc, M.minx + x / (M.k * M.sc)]; };
     var km = function (a, b, c, e) { var R = 6371, r = Math.PI / 180, x = Math.sin((c - a) * r / 2), y = Math.sin((e - b) * r / 2); return 2 * R * Math.asin(Math.sqrt(x * x + Math.cos(a * r) * Math.cos(c * r) * y * y)); };
     var all = P.PL.map(function (p) { return [p[1], p[2], p[3], p[4], "place-" + p[0] + ".html"]; }).concat(P.TW.map(function (t) { return [t[0], t[1], t[2], t[3], (P.TWL || {})[t[0]] || ""]; }));
+    /* (review list 9, no. 221) no destination twice in one game: drop any later entry whose folded English or Welsh name matches,
+       or which sits within about half a mile of one already kept; places come first, so a place keeps its history link */
+    var fold = function (t) { return String(t || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(); };
+    all = (function (src) {
+      var seen = {}, kept = [];
+      src.forEach(function (e) {
+        var a = fold(e[0]), b = fold(e[1]);
+        if ((a && seen[a]) || (b && seen[b]) || kept.some(function (k) { return Math.abs(k[2] - e[2]) < 0.006 && Math.abs(k[3] - e[3]) < 0.009; })) return;
+        if (a) seen[a] = 1; if (b) seen[b] = 1; kept.push(e);
+      });
+      return kept;
+    })(all);
     var newGame = function () { G = { r: 0, total: 0, qs: shuffle(all).slice(0, 5), guess: null, pts: 0, km: 0 }; };
     newGame();
     /* keyboard play (outside review, 19 Nov 2026): Tab to the map, arrow keys move a marker, Enter guesses; the result is read out */
@@ -279,8 +291,8 @@
       $("#sn-in").oninput = lookup; $("#sn-form").onsubmit = function (e) { e.preventDefault(); };
       $("#sn-list").onclick = function (e) { var b = e.target.closest("button"); if (b) { $("#sn-in").value = b.textContent; lookup(); } };
       ["#n-a", "#n-b", "#n-c"].forEach(function (id) { $(id).oninput = make; });
-      root.querySelectorAll("[data-psex]").forEach(function (b) { b.onclick = function () { psex = b.dataset.psex; vals.a = $("#n-a").value; vals.b = $("#n-b").value; vals.c = $("#n-c").value; render(); }; });
-      root.querySelectorAll("[data-sex]").forEach(function (b) { b.onclick = function () { sex = b.dataset.sex; vals.a = $("#n-a").value; vals.b = $("#n-b").value; vals.c = $("#n-c").value; render(); }; });
+      root.querySelectorAll("[data-psex]").forEach(function (b) { b.onclick = function () { psex = b.dataset.psex; vals.a = $("#n-a").value; vals.b = $("#n-b").value; vals.c = $("#n-c").value; render(); /* (review list 9, no. 220) focus back on the same button after the redraw */ var nb = root.querySelector('[data-psex="' + psex + '"]'); if (nb) nb.focus({ preventScroll: true }); }; });
+      root.querySelectorAll("[data-sex]").forEach(function (b) { b.onclick = function () { sex = b.dataset.sex; vals.a = $("#n-a").value; vals.b = $("#n-b").value; vals.c = $("#n-c").value; render(); /* (review list 9, no. 220) focus back on the same button after the redraw */ var nb = root.querySelector('[data-sex="' + sex + '"]'); if (nb) nb.focus({ preventScroll: true }); }; });
       lookup(); make();
     };
   }
@@ -329,8 +341,15 @@
           if (S.up.length === 2) {
             S.moves++; var a = S.cards[S.up[0]], bb = S.cards[S.up[1]];
             var cyw = (a.cy ? a : bb).t, enw = (a.cy ? bb : a).t;
-            if (a.p === bb.p) { S.done[a.p] = 1; S.up = []; if (Object.keys(S.done).length === 8 && HC()) HC().flag("pairs"); plive.textContent = T("A match: " + cyw + " is " + enw + ". ", "Pâr: " + cyw + " a’r " + lab(a.cy ? bb : a) + ". ") + T("Pairs found", "Parau a gafwyd") + " " + Object.keys(S.done).length + " / 8."; setTimeout(function () { render(); refocus(i); }, 450); }
-            else { S.lock = true; plive.textContent = T("Not a match: ", "Dim pâr: ") + lab(a) + ", " + lab(bb) + "."; setTimeout(function () { S.up = []; S.lock = false; render(); refocus(i); }, 950); }
+            if (a.p === bb.p) { S.done[a.p] = 1; S.up0 = S.up[0]; S.up = []; if (Object.keys(S.done).length === 8 && HC()) HC().flag("pairs"); plive.textContent = T("A match: " + cyw + " is " + enw + ". ", "Pâr: " + cyw + " a’r " + lab(a.cy ? bb : a) + ". ") + T("Pairs found", "Parau a gafwyd") + " " + Object.keys(S.done).length + " / 8."; /* (review list 9, no. 219) no delayed render() after a match: the two cards are marked done in place at once, so later picks
+               never meet a redraw and focus only moves if it is still on a card that has just been matched */
+              [S.up0, i].forEach(function (k) { var el = root.querySelector('.pair[data-i="' + k + '"]'); if (el) { el.classList.add("up", "done"); el.setAttribute("aria-disabled", "true"); el.setAttribute("tabindex", "-1"); } });
+              var tp = root.querySelectorAll(".q-top span"); if (tp[0]) tp[0].textContent = T("Pairs found", "Parau a gafwyd") + " " + Object.keys(S.done).length + " / 8"; if (tp[1]) tp[1].textContent = T("Turns", "Troeon") + " " + S.moves;
+              if (Object.keys(S.done).length === 8) { render(); refocus(i); }
+              else { var ae = d.activeElement; if (!ae || ae === d.body || (ae.classList && ae.classList.contains("done"))) refocus(i); } }
+            else { S.lock = true; plive.textContent = T("Not a match: ", "Dim pâr: ") + lab(a) + ", " + lab(bb) + "."; var tq = root.querySelectorAll(".q-top span"); if (tq[1]) tq[1].textContent = T("Turns", "Troeon") + " " + S.moves;
+              /* (review list 9, no. 219) turn the two cards back in place, leaving focus on whichever card the reader is on */
+              var two = S.up.slice(); setTimeout(function () { S.up = []; S.lock = false; two.forEach(function (k) { var el = root.querySelector('.pair[data-i="' + k + '"]'); if (el) { el.classList.remove("up"); el.setAttribute("aria-label", T("Card", "Cerdyn") + " " + (k + 1)); } }); var ae = d.activeElement; if (!ae || ae === d.body) refocus(i); }, 950); }
           }
         };
       });

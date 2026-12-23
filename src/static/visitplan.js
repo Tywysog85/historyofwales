@@ -119,10 +119,28 @@
      sim() walks the day as render() lays it out, waiting where a place has not opened yet; late() is how many minutes a
      day arrives after last entry or stays past closing. fit() tries every order of the stops and keeps the one that is
      least late, then shortest; go() drops a stop that still cannot be reached in time and fills the day again. */
-  var MON = new Date().getMonth() + 1, WIN = MON >= 11 || MON <= 2, WIN2 = MON >= 11 || MON <= 3;   /* WIN2: the weekday closures run November to March */
+  /* the hours and closures are those of the visit date the reader chose, today in Welsh time when none is chosen (review list 9, 3rd list no. 24) */
+  var MON, WIN, WIN2, TODAY, VDATE;   /* WIN2: the weekday closures run November to March */
+  function p2(n) { return (n < 10 ? "0" : "") + n; }
+  function walesToday() {
+    var x = "";
+    try { x = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/London", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date()); } catch (e) {}
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(x)) { var n = new Date(); x = n.getFullYear() + "-" + p2(n.getMonth() + 1) + "-" + p2(n.getDate()); }
+    return x;
+  }
+  function okDate(x) { return /^\d{4}-\d{2}-\d{2}$/.test(x || "") && !isNaN(Date.parse(x + "T12:00:00Z")) && x >= walesToday(); }
+  function setDay(ymd) {
+    if (!okDate(ymd)) ymd = walesToday();
+    var m = ymd.split("-").map(Number), dt = new Date(Date.UTC(m[0], m[1] - 1, m[2]));
+    MON = m[1]; WIN = MON >= 11 || MON <= 2; WIN2 = MON >= 11 || MON <= 3; TODAY = dt.getUTCDay(); VDATE = ymd;
+  }
+  setDay("");
+  function dayLabel() {
+    var m = VDATE.split("-").map(Number), dt = new Date(Date.UTC(m[0], m[1] - 1, m[2]));
+    try { return dt.toLocaleDateString(CY ? "cy" : "en-GB", { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }); } catch (e) { return VDATE; }
+  }
   function hrs(s) { return s.h ? s.h[WIN ? 1 : 0] : null; }
-  /* shut today: a winter weekday closure (h[2], November to March) or one that holds all year (h[3]) (evening audit, 14 Dec 2026) */
-  var TODAY = new Date().getDay();
+  /* shut on the day: a winter weekday closure (h[2], November to March) or one that holds all year (h[3]) (evening audit, 14 Dec 2026) */
   function shutToday(s) { return !!(s.h && ((WIN2 && s.h[2] && s.h[2].indexOf(TODAY) >= 0) || (s.h[3] && s.h[3].indexOf(TODAY) >= 0) || (s.h[4] && s.h[4].length && s.h[4].indexOf(MON) < 0))); }   /* h[4]: the months it opens (no. 39) */
   function sim(route, start, t0, len) {
     var t = t0, prev = start, lunch = D.L[len][5], rows = [];
@@ -138,6 +156,13 @@
       prev = p; rows.push(r);
     });
     return { rows: rows, t: t, prev: prev };
+  }
+  /* the whole day, from leaving to getting back: driving, visits, waits for opening and lunch; and what the chosen length
+     allows (its minutes of driving and visiting, plus lunch when the day has one) (review list 9, no. 198 and 3rd list no. 25) */
+  function dayLen(route, start, t0, len) {
+    var x = sim(route, start, t0, len), back = roadKm(x.prev, start) < 0.3 ? 0 : drive(x.prev, start);
+    var lunch = x.rows.some(function (r) { return r.pre != null || r.post != null; });
+    return { mins: x.t + back - t0, max: D.L[len][2] + (lunch ? LUNCH : 0), rows: x.rows };
   }
   function late(route, start, t0, len) { return sim(route, start, t0, len).rows.reduce(function (a, r) { return a + r.late; }, 0); }
   function fit(route, start, t0, len, lo) {
@@ -157,7 +182,8 @@
   if (!form || !outEl) return;
 
   /* ---------- the day, laid out (day_html() in src/visitplan.py) ---------- */
-  function hm(t) { var h = Math.floor(t / 60), m = t % 60; return (h < 10 ? "0" : "") + h + ":" + (m < 10 ? "0" : "") + m; }
+  /* past midnight: "00:40 (next day)", never "24:40" (review list 9, no. 198) */
+  function hm(t) { var h = Math.floor(t / 60), m = t % 60, nx = h >= 24; h = h % 24; return (h < 10 ? "0" : "") + h + ":" + (m < 10 ? "0" : "") + m + (nx ? T(" (next day)", " (y diwrnod wedyn)") : ""); }
   function dur(m) {
     var h = Math.floor(m / 60), mm = m % 60;
     if (CY) return (h ? h + " awr" : "") + (h && mm ? " " : "") + (mm || !h ? mm + " munud" : "");
@@ -269,7 +295,7 @@
       '<p class="vp-time"><time>' + hm(ta) + "</time> – <time>" + hm(tl) + "</time> · " + T("about " + dur(s.m) + " here", "tua " + dur(s.m) + " yma") + "</p>" +
       "<h3>" + name + '</h3><p class="vp-d">' + esc(T(s.dEn, s.dCy)) + '</p><p class="vp-meta">' + meta + "</p>" +
       (s.note ? '<p class="vp-note">' + esc(T(s.note[0], s.note[1])) + "</p>" : "") +
-      (shutToday(s) ? '<p class="vp-note vp-late">' + T("Closed today. Choose another stop.", "Ar gau heddiw. Dewiswch arhosfan arall.") + "</p>" : "") +
+      (shutToday(s) ? '<p class="vp-note vp-late">' + (st.d ? T("Closed on the day you chose. Choose another stop.", "Ar gau ar y diwrnod a ddewisoch. Dewiswch arhosfan arall.") : T("Closed today. Choose another stop.", "Ar gau heddiw. Dewiswch arhosfan arall.")) + "</p>" : "") +
       (lateH && !lateH[2] ? '<p class="vp-note vp-late">' + T("Closed at this time of year: check the official page for any special opening days, or remove it.",
         "Ar gau yr adeg hon o’r flwyddyn: gwiriwch y dudalen swyddogol am unrhyw ddiwrnodau agor arbennig, neu tynnwch ef.") + "</p>" :
        lateH && !lateH[0] ? '<p class="vp-note vp-late">' + T("Best seen in daylight: this day reaches it after " + hm(lateH[1]) + ". Leave earlier, or remove it.",
@@ -301,9 +327,15 @@
     t += d; road += d; mi += m;
     if (d) lis.push('<li class="vp-drive">' + T(d + " min drive, about " + m + (m > 1 ? " miles" : " mile"), d + " munud yn y car, tua " + m + " milltir") + "</li>");
     lis.push('<li class="vp-mark"><time>' + hm(t) + "</time><span>" + esc(d ? T("Back at " + startName[0], "Yn ôl i’r man cychwyn, " + startName[1]) : T("Finish in " + startName[0], "Gorffen yn " + startName[1])) + "</span></li>");
-    var n = route.length;
+    var n = route.length, dl = dayLen(route, start, t0, len), Ln = D.L[len];
+    /* the whole day's length, and a plain warning when it runs past the length chosen (review list 9, no. 198) */
     var sum = '<p class="vp-sum"><b>' + T(n + (n === 1 ? " stop" : " stops"), n + " arhosfan") + "</b><span>" + T(dur(road) + " on the road, about " + mi + " miles", dur(road) + " ar y ffordd, tua " + mi + " milltir") +
-      "</span><span>" + T("Leave at " + hm(t0) + ", back by about " + hm(t), "Gadael am " + hm(t0) + ", yn ôl erbyn tua " + hm(t)) + "</span></p>";
+      "</span><span>" + T("Leave at " + hm(t0) + ", back by about " + hm(t), "Gadael am " + hm(t0) + ", yn ôl erbyn tua " + hm(t)) + "</span>" +
+      "<span>" + T("The whole day: about " + dur(dl.mins) + ", with driving, visits, any waits and lunch", "Y diwrnod cyfan: tua " + dur(dl.mins) + ", gyda gyrru, ymweliadau, unrhyw aros a chinio") + "</span></p>" +
+      (dl.mins > dl.max ? '<p class="vp-note vp-late vp-over">' + T("This day runs about " + dur(dl.mins) + ", longer than " + Ln[0].toLowerCase() + " (about " + dur(dl.max) + "). Leave at another time, choose a longer day, or remove a stop.",
+        "Mae’r diwrnod hwn yn para tua " + dur(dl.mins) + ", yn hirach na " + Ln[1].toLowerCase() + " (tua " + dur(dl.max) + "). Gadewch ar amser arall, dewiswch ddiwrnod hirach, neu tynnwch arhosfan.") + "</p>" : "") +
+      /* the date the hours are for, and a reminder to check them (3rd list no. 24) */
+      '<p class="vp-note vp-hours">' + esc(T("Opening times are for " + dayLabel() + ". Check each place’s official page before you travel.", "Amseroedd agor ar gyfer " + dayLabel() + ". Gwiriwch dudalen swyddogol pob lle cyn teithio.")) + "</p>";
     return '<h2 class="sub-h" tabindex="-1" id="vp-h">' + esc(T("Your day from " + startName[0], "Eich diwrnod: " + startName[1])) + "</h2>" +
       '<div class="vp-day">' + sum + '<div class="vp-cols"><figure class="vp-map">' + mapSvg(route, start, startName) +
       "<figcaption>" + T("The lines show the order of the day, not the roads.", "Mae’r llinellau’n dangos trefn y diwrnod, nid y ffyrdd.") + "</figcaption></figure>" +
@@ -316,7 +348,7 @@
   }
 
   /* ---------- the form, the address and the buttons ---------- */
-  var st = { from: "", len: "day", k: [0, 1, 2, 3, 4, 5], f: 0, o: 0, t: 600, p: null, x: [], nf: 0 };
+  var st = { from: "", len: "day", k: [0, 1, 2, 3, 4, 5], f: 0, o: 0, t: 600, p: null, x: [], nf: 0, d: "" };   /* d: visit date, "" for today (3rd list no. 24) */
 
   function findStart(q) {
     q = String(q || "").trim();
@@ -343,6 +375,7 @@
     st.f = fd.get("free") ? 1 : 0;
     st.o = fd.get("out") ? 1 : 0;
     st.t = +fd.get("t") || 600;
+    var dd = String(fd.get("d") || ""); st.d = okDate(dd) && dd !== walesToday() ? dd : "";   /* 3rd list no. 24 */
   }
   function toForm() {
     var q = document.getElementById("vp-q");
@@ -356,6 +389,7 @@
     form.querySelector("input[name=free]").checked = !!st.f;
     form.querySelector("input[name=out]").checked = !!st.o;
     form.querySelector("select[name=t]").value = String(st.t);
+    var di = form.querySelector("input[name=d]"); if (di) { di.min = walesToday(); di.value = st.d || walesToday(); }   /* 3rd list no. 24 */
   }
   /* "My location" never goes into the address or a copied link (review list 4, no. 37): the address holds "@here" and the
      place stays in this tab only (sessionStorage); a copied link starts from the nearest town instead */
@@ -367,6 +401,8 @@
     if (st.f) a.push("f=1");
     if (st.o) a.push("o=1");
     if (st.t !== 600) a.push("t=" + st.t);
+    /* the visit date: in the address when it is not today, and always in a copied link, so the day opens the same (3rd list no. 24) */
+    var dd = st.d || (share ? VDATE : ""); if (dd) a.push("d=" + dd);
     /* a shared link carries the very stops of this day, in order, so the person it goes to sees the same day, not a new plan
        made from the settings; older links with no stops still plan afresh (review list 3, no. 46) */
     var pin = st.p, nf = st.nf;
@@ -393,6 +429,7 @@
     st.p = q.get("p") ? q.get("p").split(",").filter(function (x) { return IX[x] != null; }).map(function (x) { return S[IX[x]].id; }) : null;
     st.x = q.get("x") ? q.get("x").split(",").map(function (x) { return AL[x] || x; }) : [];
     st.nf = q.get("nf") === "1" ? 1 : 0;
+    st.d = okDate(q.get("d")) && q.get("d") !== walesToday() ? q.get("d") : "";   /* a past or missing date: today (3rd list no. 24) */
     return true;
   }
 
@@ -407,6 +444,7 @@
       return;
     }
     err.hidden = true;
+    setDay(st.d);
     here = { ll: s.ll, mine: /^@/.test(st.from) };
     areaMiles();
     var pins = st.p ? st.p.map(function (id) { return IX[id]; }) : [];
@@ -426,7 +464,16 @@
       route = fit(plan(s.ll, st.len, st.k, st.f, st.o, ex, first, pins, !st.nf), s.ll, st.t, st.len, lo);
       var rows = sim(route, s.ll, st.t, st.len).rows, worst = null;
       rows.forEach(function (r) { if (r.late && !keep[r.j] && (!worst || r.late > worst.late)) worst = r; });
-      if (!worst) break;
+      if (!worst) {
+        /* the planner's own fill leaves out waits for opening: a stop it chose that waits, in a day now longer than the length
+           chosen, makes way and the day is filled again; the reader's own stops are never dropped (review list 9, no. 198; 3rd list no. 25) */
+        var dl = dayLen(route, s.ll, st.t, st.len), wt = null;
+        if (dl.mins > dl.max) dl.rows.forEach(function (r) { if (r.wait && !keep[r.j] && (!wt || r.wait > wt.wait)) wt = r; });
+        /* still too long with no waits (an order kept for opening hours can drive further): the planner's least-wanted stop goes */
+        if (dl.mins > dl.max && !wt) dl.rows.forEach(function (r) { if (!keep[r.j] && (!wt || S[r.j].w < S[wt.j].w)) wt = r; });
+        if (!wt) break;
+        ex.push(S[wt.j].id); continue;
+      }
       ex.push(S[worst.j].id);
     }
     if (worst) route = route.filter(function (j) { return keep[j] || !rows.some(function (r) { return r.j === j && r.late; }); });   /* never show a stop it cannot reach in time */
@@ -456,12 +503,27 @@
   form.addEventListener("submit", function (ev) {
     ev.preventDefault();
     dropLoc();
-    var q = document.getElementById("vp-q");
+    var q = document.getElementById("vp-q"), was = st.from;
     fromForm();
     if (q.dataset.at && (q.value === "My location" || q.value === "Fy lleoliad")) st.from = q.dataset.at;
-    st.p = null; st.x = []; st.nf = 0;
+    /* a new time, length or interest from the same start keeps the places the reader added and removed; the planner may fill
+       any time left. A new start, or "Plan a new day", begins afresh (review list 9, no. 197) */
+    if (st.from !== was || !current) { st.p = null; st.x = []; }
+    st.nf = 0;
     go(true);
+    newBtn();
   });
+  var newB = null;
+  function newBtn() {
+    var g = form.querySelector(".vp-go"); if (!g) return;
+    if (!newB) {
+      newB = document.createElement("button"); newB.type = "button"; newB.className = "btn"; newB.id = "vp-new";
+      newB.textContent = T("Plan a new day", "Cynllunio diwrnod newydd");
+      newB.addEventListener("click", function () { st.p = null; st.x = []; st.nf = 0; current = null; form.requestSubmit ? form.requestSubmit() : form.dispatchEvent(new Event("submit", { cancelable: true })); });
+      g.appendChild(document.createTextNode(" ")); g.appendChild(newB);
+    }
+    newB.style.display = current ? "" : "none";   /* .btn sets display, so not the hidden attribute */
+  }
   /* a location answer that comes back after the reader has typed a town or planned the day is ignored (review list 3, no. 47) */
   var locN = 0, locB = document.getElementById("vp-loc"), locLabel = locB ? locB.innerHTML : "";
   function dropLoc() { locN++; if (locB && locB.disabled) { locB.disabled = false; locB.innerHTML = locLabel; } }
@@ -488,7 +550,7 @@
         fromForm(); st.from = at.name;
       }
       st.p = null; st.x = []; st.nf = 0;
-      go(true);
+      go(true); newBtn();
       say(note, at.note);
     }, function (m) {
       if (my !== locN) return;
@@ -564,6 +626,10 @@
     st.x = st.x.filter(function (x) { return x !== S[hit].id; });
     st.nf = 1;
     go(false);
+    /* the keyboard moves to the new stop, and screen readers hear it was added (review list 9, no. 204) */
+    var nli = outEl.querySelector('.vp-stop[data-id="' + S[hit].id + '"]'), nh = nli ? nli.querySelector("h3") : null;
+    if (nh) { nh.tabIndex = -1; nh.focus({ preventScroll: true }); nli.scrollIntoView({ block: "nearest" }); }
+    announce(T(S[hit].en + " added.", "Ychwanegwyd " + S[hit].cy + "."));
   });
 
   /* "What would you like to see?": "All" first and lit, the kinds unlit; tap a kind to choose only that, tap more to add
@@ -575,5 +641,6 @@
   }
   if (kAll) kAll.addEventListener("click", function () { form.querySelectorAll("input[name=k]").forEach(function (c) { c.checked = false; }); syncAll(); });
   form.querySelectorAll("input[name=k]").forEach(function (c) { c.addEventListener("change", syncAll); });
-  if (fromQuery()) { toForm(); go(false); }
+  (function () { var di = form.querySelector("input[name=d]"); if (di) { di.min = walesToday(); if (!di.value) di.value = walesToday(); } })();
+  if (fromQuery()) { toForm(); go(false); newBtn(); }
 })();

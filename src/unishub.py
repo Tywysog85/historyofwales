@@ -68,8 +68,11 @@ GROUPS = [
      ["event-a-university-for-wales.html", "place-aberystwyth-university.html", "event-colleges-at-cardiff-and-bangor.html",
       "place-cardiff-university.html", "place-bangor-university.html", "event-the-university-of-wales.html",
       "place-welsh-national-school-of-medicine.html", "place-swansea-university.html"]),
-    ("The Universities of Today", "Prifysgolion Heddiw",
-     ["place-university-of-wales-trinity-saint-david.html", "place-university-of-south-wales.html",
+    # (review list 9, no. 210) every university of today, the four older ones cross-linked here too (same addresses)
+    ("The Universities and Colleges of Today", "Prifysgolion a Cholegau Heddiw",
+     ["place-aberystwyth-university.html", "place-bangor-university.html", "place-cardiff-university.html",
+      "place-swansea-university.html",
+      "place-university-of-wales-trinity-saint-david.html", "place-university-of-south-wales.html",
       "place-cardiff-metropolitan-university.html", "place-wrexham-university.html",
       "place-royal-welsh-college-of-music-and-drama.html", "place-coleg-cymraeg-cenedlaethol.html"]),
     ("Colleges for Teachers", "Colegau i Athrawon",
@@ -118,6 +121,26 @@ STORY_CY = [
 ]
 
 
+# (review list 9, no. 210) a short line under a group heading: the founding story above, the institutions of today below
+NOTES = {
+    "The Universities": (
+        "How the university colleges were founded in the nineteenth century and joined in the University of Wales.",
+        "Sut y sefydlwyd y colegau prifysgol yn y bedwaredd ganrif ar bymtheg a’u huno ym Mhrifysgol Cymru."),
+    "The Universities and Colleges of Today": (
+        "The universities of Wales as they stand today, with the national conservatoire and the national Welsh-medium body; "
+        "the older universities also appear in the founding story above.",
+        "Prifysgolion Cymru fel y maent heddiw, gyda’r conservatoire cenedlaethol a’r corff cenedlaethol addysg Gymraeg; "
+        "mae’r prifysgolion hŷn hefyd yn hanes y sefydlu uchod."),
+}
+# (review list 9, no. 210) these two are not universities: a small label on the card says what they are
+LABELS = {
+    "place-royal-welsh-college-of-music-and-drama.html": ("Specialist college: the national conservatoire",
+                                                          "Coleg arbenigol: y conservatoire cenedlaethol"),
+    "place-coleg-cymraeg-cenedlaethol.html": ("National Welsh-medium body, working with the universities",
+                                              "Corff cenedlaethol addysg Gymraeg, yn gweithio gyda’r prifysgolion"),
+}
+
+
 def _card(href):
     bi, PX = g["bi"], g["PX"]
     if href in OTHER:
@@ -125,8 +148,9 @@ def _card(href):
     else:
         p = g["PLACE"][href[6:-5]]
         ten, tcy, den, dcy, era = p["en"], p["cy"], p.get("dEn", ""), p.get("dCy", ""), p["era"]
+    lab = f'<p class="visit-status"><b>{bi(*LABELS[href])}</b></p>' if href in LABELS else ""
     return (f'<a class="s-card rv" href="{href}" data-era="{era}"><span class="art">{PX.card_img(href, era) or ""}</span>'
-            f'<div class="txt"><h3>{bi(ten, tcy)}</h3><p>{bi(den, dcy)}</p></div></a>')
+            f'<div class="txt"><h3>{bi(ten, tcy)}</h3>{lab}<p>{bi(den, dcy)}</p></div></a>')
 
 
 def page():
@@ -137,7 +161,9 @@ def page():
                      "Pob prifysgol a choleg yng Nghymru ar y wefan, o ysgolion Illtud a Chadog hyd Lanbedr Pont Steffan, Aberystwyth, Caerdydd a cholegau heddiw, pob un â’i stori lawn, ei lluniau a’i ffynonellau.", art="book")
     for i, (hen, hcy, hrefs) in enumerate(GROUPS):
         hrefs = [h for h in hrefs if h in OTHER or h[6:-5] in g["PLACE"]]
-        main += section(f'<div class="s-grid">{"".join(_card(h) for h in hrefs)}</div>', hen, hcy, top=(i == 0))
+        n = NOTES.get(hen)
+        note = f'<p style="color:var(--muted);margin:0 0 1rem">{bi(*n)}</p>' if n else ""
+        main += section(f'{note}<div class="s-grid">{"".join(_card(h) for h in hrefs)}</div>', hen, hcy, top=(i == 0))
     if STORY_EN:
         main += section(f'<div class="hub-read" id="read">{g["prose_bi"](STORY_EN, STORY_CY, "story prose")}</div>', "The Story", "Yr Hanes")
     return g["page"]("universities.html", "The Universities and Colleges of Wales · History of Wales",

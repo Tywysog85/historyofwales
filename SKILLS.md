@@ -80,6 +80,10 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Escape with stacked windows** (23 Dec 2026, review list 9): the top window calls `preventDefault()` (search also `stopPropagation()`); lower ones (chapter in `app.js`, Menu, pop-ups) ignore Escape when `e.defaultPrevented`.
+- **Reading progress by bands** (23 Dec 2026): `site.js` counts 20 bands of the visible `.prose` body (`hc-readb`, both EN and CY addresses), finished only when the last body paragraph shows and 15 bands are passed; jumping to references no longer counts.
+- **Cymraeg JSON-LD inside nested nodes** (23 Dec 2026): a node may carry `x-cy` (Welsh name/text/url); `welshpages._ld_lang` swaps it in on the CY page and drops it on the EN one.
+- **Planner day length** (23 Dec 2026): `dayLen()` in `visitplan.js` counts drives, visits, waits, lunch and the drive home; fill-for-waits lives in `go()`, not `plan()`, so `tools/visit_check.py` parity holds. Visit date `?d=YYYY-MM-DD` via `setDay()`.
 - **A new person whose long page file is not an age suffix** (23 Dec 2026, Rhirid Flaidd): `src/person_long_rf.py` needs its own load line in `src/person_long.py`; old spellings for search go in the P bio and in `ALIAS` at the top of `src/static/search.js` (ririd → rhirid, blaidd → flaidd).
 - **Sources, addresses and woven text are guarded (23 Dec 2026, Ifan's items 29–36, 45, 46; tests `python3 tools/test_source_checks.py`, a few seconds):**
   - One source name = one source across all of `src/`; a clash or a broken `[[cite:…]]` stops the build with the file and line (`src/source_checks.py`). Start new names with your page's own prefix.
