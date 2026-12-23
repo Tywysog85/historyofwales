@@ -188,7 +188,7 @@ STORY = dict(id="rossett-roman-villa", era="roman", art="book", mins=12, figs=FI
   sumCy="Arweiniodd bar plwm ag enw’r ymerawdwr arno at blasty gwledig â lloriau cynnes a baddondy ar lan Nant Pulford: y fila Rufeinig gyntaf erioed i’w chadarnhau yng ngogledd Cymru.",
   pEn=P_EN, pCy=P_CY)
 
-WIRE = {"rossett-roman-villa": dict(cy_slug="fila-rufeinig-yr-orsedd", picture="c:Roman lead pig Ingot dating c. 63-69AD (FindID 972153-1075501).jpg",
+WIRE = {"rossett-roman-villa": dict(cy_slug="fila-rufeinig-yr-orsedd", picture="c:Pulford Brook - geograph.org.uk - 4273300.jpg",
     related=["mancot-roman-settlement", "ceredigion-lead-ingots", "minera-lead-mountain"], subjects=["britons", "buildings"], dwb=[],
     refs=[
       (_W, "Caroline Pudney and Stephen Grenter", "In the Footsteps of Trebellius Maximus: Finding the Rossett Roman Villa and its Implications", "Britannia, Cambridge University Press, published online 20 October 2026 (open access)",

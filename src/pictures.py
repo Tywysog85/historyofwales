@@ -457,8 +457,8 @@ EXTRA = {
     "Caerau Fort and St. Mary's - geograph.org.uk - 2435273.jpg": ("Gareth James", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
            "Caerau hillfort and the ruined church of St Mary, on the hill above Ely in west Cardiff", "Bryngaer Caerau ac adfail eglwys y Santes Fair, ar y bryn uwchben Trelái yng ngorllewin Caerdydd"),
     # The seven discoveries of 22 December 2026 (src/lr_rossett_villa.py and the six beside it, all built with src/lrkit.py)
-    "Roman lead pig Ingot dating c. 63-69AD (FindID 972153-1075501).jpg": ("National Museum Wales, Susie White", "CC BY 2.0", "https://creativecommons.org/licenses/by/2.0/",
-           "The Rossett lead ingot seen from every side: 63 kilograms of lead, cast between AD 63 and 69 and lost on its way through the fields north of Wrexham", "Ingot plwm yr Orsedd o bob ochr: 63 cilogram o blwm, a gastiwyd rhwng 63 a 69 OC ac a gollwyd ar ei daith drwy’r caeau i’r gogledd o Wrecsam"),
+    "Pulford Brook - geograph.org.uk - 4273300.jpg": ("Dave Dunford", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+           "Pulford Brook, the stream beside which the villa and its baths were built", "Nant Pulford, y nant y codwyd y fila a’i baddondy ar ei glan"),
     "Inlaid Wirral type Roman Brooch (FindID 250541).jpg": ("The Portable Antiquities Scheme, Sarah Pevely", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
            "A brooch of the Wirral type, with blue and yellow enamel still bright in its panels: one of this kind was found at Mancot", "Tlws o deip Cilgwri, a’r enamel glas a melyn yn dal yn llachar yn ei baneli: cafwyd un o’r math hwn ym Mancot"),
     "Ingot3.jpg": ("Furius", "CC0", "https://creativecommons.org/publicdomain/zero/1.0/",
