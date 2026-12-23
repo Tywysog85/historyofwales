@@ -318,6 +318,7 @@ LONG["portskewett"] = dict(
         "Sudbrook was the fort at the harbour mouth.[[cite:psk-lewis-portskewett,psk-coxe-sudbrook]]",
         "-> place-llanmelin.html | Llanmelin, the hillfort of the Silures",
         "-> town-caerwent.html | Caerwent, the town of the Silures",
+        "-> place-heston-brake-and-thornwell-long-barrows.html | Heston Brake and Thornwell, the long barrows by the Severn",
         "## Holy Trinity Chapel",
         "Just outside the great rampart, near the sea, stand the ruins of the little church of Holy Trinity, which Cadw "
         "scheduled with the fort. Its lower walls of nave, chancel and porch are built of large, well-dressed blocks of the "
@@ -474,6 +475,7 @@ LONG["portskewett"] = dict(
         "harbwr, a Sudbrook oedd y gaer wrth geg yr harbwr.[[cite:psk-lewis-portskewett,psk-coxe-sudbrook]]",
         "-> place-llanmelin.html | Llanmelin, bryngaer y Silwriaid",
         "-> town-caerwent.html | Caer-went, tref y Silwriaid",
+        "-> place-heston-brake-and-thornwell-long-barrows.html | Heston Brake a Thornwell, hirgrugau glan Hafren",
         "## Capel y Drindod",
         "Y tu allan i’r rhagfur mawr, ger y môr, saif adfeilion eglwys fach y Drindod Sanctaidd, a gofrestrodd Cadw gyda’r "
         "gaer. Mae muriau isaf ei chorff, ei changell a’i phorth wedi’u codi o flociau mawr nadd o dywodfaen lleol Sudbrook. "

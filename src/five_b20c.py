@@ -45,8 +45,8 @@ ADD["battle:castles1094"] = dict(
         "honourable and strenuous part in the struggle, which ended so well for Gwynedd that it was left alone for more than a "
         "year.[[cite:f20c-lloyd2-1094]]",
         "## The Normans Fall Out Among Themselves",
-        "While Gwynedd held its gains, the south fought on. The king’s return at the end of 1094 did nothing to stop the rising, "
-        "for the Norman lords were quarrelling among themselves. In 1095 Earl Robert of Northumberland took up arms against "
+        "While Gwynedd held its gains, the south fought on, and the Norman lords were busy quarrelling "
+        "among themselves. In 1095 Earl Robert of Northumberland took up arms against "
         "Rufus, and most of that year went in putting his revolt down. Roger de Lacy lost his lands for his part in it, and they "
         "were given to his brother Hugh.[[cite:f20c-lloyd2-1094]]",
         "Meanwhile the barons of the March did little. From Glamorgan and Brycheiniog they struck at Gower, Cydweli and Ystrad "
@@ -54,7 +54,7 @@ ADD["battle:castles1094"] = dict(
         "throw the whole power of the crown against them.[[cite:f20c-lloyd2-1094]]",
         "## The King in Eryri",
         "The royal army came into north Wales in October 1095 in great strength, split into several bodies moving along "
-        "different roads towards Snowdon. Woodcutters went ahead to clear the thickets and woods, which slowed the English and "
+        "different roads towards Eryri. Woodcutters went ahead to clear the thickets and woods, which slowed the English and "
         "hid their enemies. About 1 November the whole army gathered at Mur y Castell in northern Ardudwy.[[cite:f20c-lloyd2-1094]]",
         "Then the king learned that the campaign was only beginning. The Cymry had left their homesteads before him, taken their "
         "cattle and household goods to safety in Môn and in Eryri, and were now harrying the invaders from one ambush after "
@@ -87,8 +87,8 @@ ADD["battle:castles1094"] = dict(
         "chwarae rhan anrhydeddus a dygn yn yr ymdrech, a ddaeth i ben mor dda i Wynedd fel y’i gadawyd yn llonydd am fwy na "
         "blwyddyn.[[cite:f20c-lloyd2-1094]]",
         "## Y Normaniaid yn ymrafael â’i gilydd",
-        "Tra daliai Gwynedd ei henillion, ymladdai’r de yn ei flaen. Ni wnaeth dychweliad y brenin ddiwedd 1094 ddim i atal y "
-        "gwrthryfel, oherwydd yr oedd yr arglwyddi Normanaidd yn cweryla ymysg ei gilydd. Yn 1095 cododd Iarll Robert o "
+        "Tra daliai Gwynedd ei henillion, ymladdai’r de yn ei flaen, a’r arglwyddi Normanaidd yn brysur yn cweryla "
+        "ymysg ei gilydd. Yn 1095 cododd Iarll Robert o "
         "Northumbria arfau yn erbyn Rufus, ac aeth y rhan fwyaf o’r flwyddyn honno i drechu ei wrthryfel. Collodd Roger de Lacy "
         "ei diroedd am ei ran ynddo, a rhoddwyd hwy i’w frawd Hugh.[[cite:f20c-lloyd2-1094]]",
         "Yn y cyfamser ychydig a wnaeth barwniaid y Mers. O Forgannwg a Brycheiniog trawsant at Gŵyr, Cydweli ac Ystrad Tywi, "
@@ -96,7 +96,7 @@ ADD["battle:castles1094"] = dict(
         "holl rym y goron yn eu herbyn.[[cite:f20c-lloyd2-1094]]",
         "## Y brenin yn Eryri",
         "Daeth y fyddin frenhinol i ogledd Cymru ym mis Hydref 1095 yn gryf iawn, wedi’i rhannu’n sawl corff yn symud ar hyd "
-        "ffyrdd gwahanol tuag at yr Wyddfa. Âi torwyr coed o’u blaen i glirio’r drysni a’r coedydd, a oedd yn arafu’r Saeson ac yn "
+        "ffyrdd gwahanol tuag at Eryri. Âi torwyr coed o’u blaen i glirio’r drysni a’r coedydd, a oedd yn arafu’r Saeson ac yn "
         "cuddio’u gelynion. Tua 1 Tachwedd ymgasglodd yr holl fyddin ym Mur y Castell yng ngogledd Ardudwy.[[cite:f20c-lloyd2-1094]]",
         "Yna deallodd y brenin mai dim ond dechrau yr oedd yr ymgyrch. Yr oedd y Cymry wedi gadael eu cartrefi o’i flaen, wedi "
         "mynd â’u gwartheg a’u heiddo i ddiogelwch ym Môn ac yn Eryri, ac yn awr yn poeni’r goresgynwyr o un cudd-ymosodiad i’r "
@@ -1451,8 +1451,8 @@ ADD["battle:dumbarton870"] = dict(
     ],
     cy=[
         "## Olaf ac Ivar",
-        "Ni fu’r ddau frenin a dorrodd y Graig fyw’n hir wedi eu buddugoliaeth. Enwir Olaf am y tro olaf yn Annals of Ulster yn "
-        "871, a dangosodd yr hanesydd A. O. Anderson nad oedd yn frenin mwyach erbyn 873. Yn 873 mae’r un annals yn cofnodi: "
+        "Ni fu’r ddau frenin a dorrodd y Graig fyw’n hir wedi eu buddugoliaeth. Enwir Olaf am y tro olaf yn Annalau Ulster yn "
+        "871, a dangosodd yr hanesydd A. O. Anderson nad oedd yn frenin mwyach erbyn 873. Yn 873 mae’r un annalau yn cofnodi: "
         "‘Daeth Ivar, brenin Gwŷr y Gogledd drwy holl Iwerddon a Phrydain, i ddiwedd ei oes.’ Am Olaf, nododd Anderson fod Cronicl y Brenhinoedd yn dweud iddo syrthio yn yr Alban ychydig cyn 875.[[cite:f20c-essh]]",
         "## Eochaid, ŵyr Kenneth",
         "Parhaodd llinach frenhinol y Graig. Yr oedd Rhun, fab Artgal, wedi "
@@ -1465,7 +1465,7 @@ ADD["battle:dumbarton870"] = dict(
         "Ganrif wedi’r gwarchae, yr oedd croniclwyr Cymru’n dal i gofnodi hanes brenhinoedd Brytaniaid y Gogledd. Felly y buont ers tro: dan 760 mae’r Brut yn cofnodi marw Dyfnwal, fab Tewdwr, Dumnagual fab Teudubr ach y gogledd.[[cite:f20c-brut-760]] Dan 975 mae "
         "Brut y Tywysogion, yn Llyfr Coch Hergest, yn gosod dau gofnod ochr yn ochr: marw Edgar, brenin Lloegr, a mynd o "
         "Ddyfnwal, brenin Ystrad Clud, i Rufain.[[cite:f20c-essh]]",
-        "Mae Annals of Ulster yn adrodd yr un diwedd yn eu geiriau eu hunain: ‘Bu farw Dyfnwal fab Owain, brenin y Brytaniaid, ar "
+        "Mae Annalau Ulster yn adrodd yr un diwedd yn eu geiriau eu hunain: ‘Bu farw Dyfnwal fab Owain, brenin y Brytaniaid, ar "
         "bererindod.’ Dywed testun Cymraeg arall iddo gymryd y goron yn Rhufain, a deallai Anderson hynny i olygu iddo gael ei "
         "dorri’n fynach, gan orffen ei ddyddiau’n ŵr eglwysig.[[cite:f20c-essh]]",
         "## Owain Foel",

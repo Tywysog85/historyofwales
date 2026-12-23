@@ -11,6 +11,14 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-23", 'Prydydd y Moch for Llywelyn, Dafydd and Gruffudd', 'Prydydd y Moch i Lywelyn, Dafydd a Gruffudd',
+     'Six more poems of Prydydd y Moch now have their full story: his greeting to Dafydd ab Owain Gwynedd, his awdl to Gruffudd ap Llywelyn, the poem in which he offers to carry the hot iron, his elegies for Gruffudd ap Hywel and for Iorwerth, and his praise of Llywelyn ab Iorwerth. Three more poem pages by Lewys Glyn Cothi and Goronwy Owen gained an In Brief box and questions.',
+     'Mae gan chwe cherdd arall gan Brydydd y Moch eu stori lawn: ei gyfarch i Ddafydd ab Owain Gwynedd, ei awdl i Ruffudd ap Llywelyn, y gerdd lle mae’n cynnig cario’r haearn twym, ei farwnadau i Ruffudd ap Hywel ac i Iorwerth, a’i foliant i Lywelyn ab Iorwerth. Cafodd tair tudalen arall gan Lewys Glyn Cothi a Goronwy Owen flwch Yn Gryno a chwestiynau.',
+     'text-prydydd-moch-haearn-twym.html'),
+    ("2026-12-23", "Gaer Llwyd, Heston Brake and the Tombs Above the Tawe", "Gaer Llwyd, Heston Brake a Beddrodau uwchben Tawe",
+     "More Monuments of Wales: the Gaer Llwyd burial chamber in Gwent, the long barrows of Heston Brake and Thornwell by the Severn, and the great tombs of Carn Llechart and Pen-yr-Alltwen above the Tawe.",
+     "Rhagor o Henebion Cymru: siambr gladdu Gaer Llwyd yng Ngwent, hirgrugau Heston Brake a Thornwell ger Hafren, a beddrodau mawr Carn Llechart a Phen-yr-Alltwen uwchben Tawe.",
+     "place-gaer-llwyd-burial-chamber.html"),
     ("2026-12-23", 'Prydydd y Moch, Daniel and Gwilym Rhyfel', 'Prydydd y Moch, Daniel a Gwilym Rhyfel',
      'Six more old poems now have their full story: Daniel ap Llosgwrn Mew’s elegy for Owain Gwynedd, Gwilym Rhyfel’s plea to Dafydd ab Owain, Hywel ab Owain Gwynedd’s poem of Rhuddlan, and three poems of Prydydd y Moch for Bleddyn, Rhodri ab Owain and Gruffudd ap Llywelyn. Three more poem pages by Lewys Glyn Cothi and Dafydd Nanmor gained an In Brief box and questions.',
      'Mae gan chwe hen gerdd arall eu stori lawn: marwnad Daniel ap Llosgwrn Mew i Owain Gwynedd, dadolwch Gwilym Rhyfel i Ddafydd ab Owain, cerdd Hywel ab Owain Gwynedd am Ruddlan, a thair cerdd gan Brydydd y Moch i Fleddyn, i Rodri ab Owain ac i Ruffudd ap Llywelyn. Cafodd tair tudalen arall gan Lewys Glyn Cothi a Dafydd Nanmor flwch Yn Gryno a chwestiynau.',
@@ -4752,6 +4760,7 @@ if WAITING:
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "2026-12-23|text-prydydd-moch-haearn-twym.html": ['texts/prydydd-moch-cyfarch-dafydd', 'texts/prydydd-moch-gruffudd-ap-llywelyn', 'texts/prydydd-moch-haearn-twym', 'texts/prydydd-moch-marwnad-gruffudd-ap-hywel', 'texts/prydydd-moch-llywelyn-treisfawr', 'texts/prydydd-moch-marwnad-iorwerth', 'texts/lewys-glyn-cothi-elegies', 'texts/goronwy-owen-mon', 'texts/lewys-glyn-cothi-dinefwr'],
     "2026-12-23|text-daniel-marwnad-owain.html": ['texts/daniel-marwnad-owain', 'texts/gwilym-ryfel-dadolwch', 'texts/hywel-rhuddlan', 'texts/prydydd-moch-englyn-bleddyn', 'texts/prydydd-moch-croeso-gruffudd', 'texts/prydydd-moch-awdl-rhodri', 'texts/lewys-glyn-cothi-caio-elfael', 'texts/lewys-glyn-cothi-horses-gifts', 'texts/dafydd-nanmor-tywyn'],
     "2026-12-23|text-hywel-caraf-gaer-wen.html": ['texts/hywel-caraf-gaer-falch', 'texts/hywel-asswynaf', 'texts/hywel-caraf-gaer-wen', 'texts/hywel-caraf-amser-haf', 'texts/owain-cyfeiliog-cylch', 'texts/gwynfardd-rhys', 'texts/ann-griffiths-pilgrim', 'texts/iolo-goch-himself', 'texts/iolo-goch-st-asaph'],
     "2026-12-23|text-hywel-gorfynwy.html": ['texts/breiniau-gwyr-powys', 'texts/marwysgafn-cynddelw', 'texts/cynddelw-teulu-owain-gwynedd', 'texts/gwilym-ryfel-hanpych', 'texts/hywel-gorfynwy', 'texts/hywel-fy-newis', 'texts/pantycelyn-saviour', 'texts/pantycelyn-pilgrim', 'texts/ann-griffiths-myrtles'],

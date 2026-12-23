@@ -35,7 +35,7 @@ ADD["saints:brycheiniog"] = dict(
         "Brecenanmere of the chronicle must be Llangors Lake.[[cite:g81-lloyd1-llangors]]",
         "## The Birds of the Lake",
         "Two centuries later the lake was still a place where men remembered the right of the true princes of Wales. Gerald "
-        "of Wales lived nearby at Llanddew as Archdeacon of Brecon,[[cite:s3-lloyd1-brycheiniog]] and he wrote of Llyn "
+        "of Wales, whose house at Llanddew stood nearby,[[cite:s3-lloyd1-brycheiniog]] wrote of Llyn "
         "Syfaddan with real pleasure: it gave the people pike, perch, trout, tench and eels.[[cite:b3c-gerald-syfaddan]]",
         "He also set down what happened there in the reign of Henry I. Gruffudd, son of Rhys ap Tewdwr, was passing the lake "
         "with Milo, earl of Hereford, and Payn fitz John. Milo told him of an ancient saying in Wales, that if the natural "
@@ -65,8 +65,8 @@ ADD["saints:brycheiniog"] = dict(
         "oedd Tewdwr ab Elise, yn ôl pob tebyg, a’r hynafiaethydd William Camden a welodd gyntaf mai Llyn Syfaddan oedd "
         "Brecenanmere y cronicl.[[cite:g81-lloyd1-llangors]]",
         "## Adar y llyn",
-        "Ddwy ganrif yn ddiweddarach roedd y llyn yn dal yn lle i gofio hawl gwir dywysogion Cymru. Roedd Gerallt Gymro yn byw "
-        "gerllaw yn Llanddew fel Archddiacon Aberhonddu,[[cite:s3-lloyd1-brycheiniog]] ac ysgrifennodd am Lyn Syfaddan gyda "
+        "Ddwy ganrif yn ddiweddarach roedd y llyn yn dal yn lle i gofio hawl gwir dywysogion Cymru. Safai tŷ Gerallt Gymro "
+        "gerllaw yn Llanddew,[[cite:s3-lloyd1-brycheiniog]] ac ysgrifennodd am Lyn Syfaddan gyda "
         "gwir bleser: rhoddai i’r bobl benhwyaid, draenogiaid, brithyllod, ysgretennod a llyswennod.[[cite:b3c-gerald-syfaddan]]",
         "Cofnododd hefyd beth a ddigwyddodd yno yn nheyrnasiad Harri I. Roedd Gruffudd, mab Rhys ap Tewdwr, yn mynd heibio i’r "
         "llyn gyda Milo, iarll Henffordd, a Payn fitz John. Dywedodd Milo wrtho am hen ddywediad yng Nghymru, pe deuai "

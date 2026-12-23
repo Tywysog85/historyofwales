@@ -211,7 +211,7 @@ LONG["llancarfan"] = dict(
         "## Llyfrau a llenorion",
         "Copïodd Gildas, tra oedd yn aros gyda Chadog, lyfr efengylau, a gedwid yn Llancarfan wedi’i orchuddio ag aur ac arian, a thyngai’r Cymry eu llwon arno. Ysgrifennodd Lifris, meistr eglwys Cadog yn Llancarfan, Fuchedd Cadog Sant, ac ysgrifennodd Caradog o Lancarfan, a oedd yn ei flodau tua 1135, Fucheddau Gildas a Chadog.[[cite:g45-lbs-cadog,g38-bg-cadog,pm-caradog-dwb]]",
         "## Drwy’r canrifoedd",
-        "Llywodraethai ei abad gymuned o dri chanon ar ddeg ar hugain, ac roedd Llancarfan cystal â Llanilltud Fawr o ran cyfoeth ac urddas. Anrheithiodd y Llychlynwyr y clas yn 988, ond parhaodd. Pan feddiannodd Robert fitz Hamon Forgannwg cadwodd diroedd Llancarfan yn ei law ei hun, ac ysbeiliwyd yr hen eglwysi Cymreig i gyfoethogi abatai Tewkesbury a Phedr Sant, Caerloyw.[[cite:g45-lloyd1-carfan,g45-lloyd2-fitzhamon]]",
+        "Llywodraethai ei abad gymuned o un ar bymtheg ar hugain o ganoniaid, ac roedd Llancarfan cystal â Llanilltud Fawr o ran cyfoeth ac urddas. Anrheithiodd y Llychlynwyr y clas yn 988, ond parhaodd. Pan feddiannodd Robert fitz Hamon Forgannwg cadwodd diroedd Llancarfan yn ei law ei hun, ac ysbeiliwyd yr hen eglwysi Cymreig i gyfoethogi abatai Tewkesbury a Phedr Sant, Caerloyw.[[cite:g45-lloyd1-carfan,g45-lloyd2-fitzhamon]]",
         "## Plwyf Iolo",
         "Ganwyd Iolo Morganwg, bardd a hynafiaethydd, ym Mhennon yn y plwyf hwn yn 1747, a magwyd ef ym mhentref cyfagos Trefflemin, ei gartref hyd ei farw yno yn 1826.[[cite:g28-dwb-iolo,lp-trefflemin-dwb]]",
         "## Y paentiadau ar y muriau",

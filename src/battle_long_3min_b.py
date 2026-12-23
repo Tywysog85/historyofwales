@@ -488,11 +488,11 @@ LONG["mercia816"] = dict(
     en=[
         "Twenty years after Offa’s death his successor Cenwulf carried the war deep into Wales. The Welsh Annals say that in 816 the Saxons invaded the mountains of Eryri and took the kingdom of Rhufoniog, and that in 818 ‘Cenwulf devastated the Dyfed region’. Two raids, at the two ends of Wales, and no battlefield named. The annals do not say how the Welsh met them.[[cite:b3b-ac-mercia]]",
         "## Cenwulf of Mercia",
-        "Cenwulf followed Offa as king of Mercia. J. E. Lloyd counted his reign as the last of the period of Mercian greatness, and it was under him, he wrote, that the English in 816 harried Rhufoniog and the region of Snowdon itself, and in 818 went into Dyfed.[[cite:b3b-lloyd-isolation]]",
+        "Cenwulf followed Offa as king of Mercia. J. E. Lloyd counted his reign as the last of the period of Mercian greatness, and it was under him, he wrote, that the English in 816 harried Rhufoniog and the region of Eryri itself, and in 818 went into Dyfed.[[cite:b3b-lloyd-isolation]]",
         "## Into Eryri",
         "Brut y Tywysogion gives the first raid in strong words: ‘y diffeithawd y Saeson mynyded Eryri, ac y dugant urenhinyaeth Rywynyawc’, the Saxons laid waste the mountains of Eryri and carried off the kingdom of Rhufoniog.[[cite:b3b-brut-mercia]]",
         "> And the Saxons ravaged the mountains of Eryri, and took the kingdom of Rhuvoniog. | Brut y Tywysogion, the year 817, " + AB,
-        "Rhufoniog was an inland cantref, most of it the broad moorland of Hiraethog, bounded by the Elwy, the Clwyd and the Clywedog.[[cite:b3b-lloyd-gwynedd]] Eryri, the mountains of Snowdon, was the heart of Gwynedd. Lloyd wrote that while the English had won the plains of the border with comparative ease, ‘the tide of invasion had washed in vain against the immovable ramparts of the Welsh mountains’. The raid of 816 was an attempt to break into that fortress.[[cite:b3b-lloyd-isolation]]",
+        "Rhufoniog was an inland cantref, most of it the broad moorland of Hiraethog, bounded by the Elwy, the Clwyd and the Clywedog.[[cite:b3b-lloyd-gwynedd]] Eryri, the mountain country around Yr Wyddfa, was the heart of Gwynedd. Lloyd wrote that while the English had won the plains of the border with comparative ease, ‘the tide of invasion had washed in vain against the immovable ramparts of the Welsh mountains’. The raid of 816 was an attempt to break into that fortress.[[cite:b3b-lloyd-isolation]]",
         "The blow fell when Gwynedd was divided. In the same annal of 816 Hywel was driven out of Môn for the second time and Cynan the king died, at the height of their war for the kingdom.[[cite:b3b-ac-mercia]]",
         "## Into Dyfed",
         "Two years later the attack came in the south-west. The annals write ‘Cenwulf devastated the Dyfed region’, and the Brut ‘y diffeithawd Genwlf brenhinyaetheu Dyfet’, Cenwulf laid waste the kingdoms of Dyfed.[[cite:b3b-ac-mercia,b3b-brut-mercia]] Lloyd thought Offa had already led a raid into Rheinwg, that is Dyfed, which anticipated Cenwulf’s.[[cite:b3b-lloyd-isolation]]",
@@ -506,7 +506,7 @@ LONG["mercia816"] = dict(
     cy=[
         "Ugain mlynedd wedi marw Offa aeth ei olynydd Cenwulf â’r rhyfel ymhell i Gymru. Dywed Annales Cambriae i’r Saeson yn 816 oresgyn mynyddoedd Eryri a chymryd teyrnas Rhufoniog, ac yn 818 i ‘Genwulf anrheithio bro Dyfed’. Dau gyrch, yn nau ben Cymru, a dim maes brwydr wedi’i enwi. Nid yw’r annalau’n dweud sut y cyfarfu’r Cymry â hwy.[[cite:b3b-ac-mercia]]",
         "## Cenwulf o Fersia",
-        "Dilynodd Cenwulf Offa yn frenin Mersia. Cyfrifai J. E. Lloyd ei deyrnasiad yn olaf cyfnod mawredd Mersia, a than ei law ef, ysgrifennodd, yr anrheithiodd y Saeson Rufoniog a bro’r Wyddfa ei hun yn 816, ac yr aethant i Ddyfed yn 818.[[cite:b3b-lloyd-isolation]]",
+        "Dilynodd Cenwulf Offa yn frenin Mersia. Cyfrifai J. E. Lloyd ei deyrnasiad yn olaf cyfnod mawredd Mersia, a than ei law ef, ysgrifennodd, yr anrheithiodd y Saeson Rufoniog a bro Eryri ei hun yn 816, ac yr aethant i Ddyfed yn 818.[[cite:b3b-lloyd-isolation]]",
         "## I Eryri",
         "Mae Brut y Tywysogion yn rhoi’r cyrch cyntaf mewn geiriau cryf: ‘y diffeithawd y Saeson mynyded Eryri, ac y dugant urenhinyaeth Rywynyawc’.[[cite:b3b-brut-mercia]]",
         "> Ac y diffeithawd y Saeson mynyded Eryri, ac y dugant urenhinyaeth Rywynyawc. | Brut y Tywysogion, " + AB_CY + ", y flwyddyn 817",
