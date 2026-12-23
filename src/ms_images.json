@@ -245,7 +245,7 @@
   "notes": "Mary Jones's edition gives 'Llan. 27, 163 b'; NLW IIIF manifest 4385000 canvases 336-337 (black-and-white images)."
  },
  "knights": {
-  "ms": "Llanstephan MS 28 (Gutun Owain, dated 1455-56), National Library of Wales",
+  "ms": "Llanstephan MS 28 (Gutun Owain, second half of the 15th century; catalogued as 1455-1456, dates copied from an earlier manuscript), National Library of Wales",
   "where": "pp. 8-9 (ff. 4v-5r)",
   "viewer": "https://viewer.library.wales/4524131",
   "licence": "http://hdl.handle.net/10107/PublicDomainMark (Public Domain Mark, per manifest)",
@@ -316,7 +316,7 @@
  },
  "demensuris": {
   "ms": "Oxford, Bodleian Library, MS. Auct. F. 4. 32 (St Dunstan's Classbook), Liber Commonei section",
-  "where": "23r (text continues on 23v)",
+  "where": "23r (text continues on 23v); the sparrow calculation is on 22v, immediately before; the thumb and fingers gloss is on 23r",
   "viewer": "https://digital.bodleian.ox.ac.uk/objects/783d604c-a873-4d64-967a-8140cc0eafa5/",
   "licence": "CC BY-NC 4.0 (manifest attribution: 'Photo: © Bodleian Libraries, University of Oxford. Terms of use: CC BY-NC 4.0')",
   "credit": "Bodleian Libraries, University of Oxford, MS. Auct. F. 4. 32, ff. 23r-23v, CC BY-NC 4.0",

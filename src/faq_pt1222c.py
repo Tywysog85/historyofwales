@@ -36,9 +36,9 @@ FAQ = {
     ],
     "text-knights.html": [
         ("Who wrote down the list of the twenty-four knights?",
-         "The poet Gutun Owain of Dudleston, pupil of Dafydd ab Edmwnd, about 1455. One of his books carries the dates 1455 and 1456, copied from the older book he worked from, so the list was already written down before him.",
+         "The poet Gutun Owain of Dudleston, pupil of Dafydd ab Edmwnd, copied it in the second half of the fifteenth century. Llanstephan MS 28 is catalogued as 1455–1456, but the Dictionary of Welsh Biography says those dates were copied from an earlier manuscript, so the list was already written down before him.",
          "Pwy a ysgrifennodd restr y pedwar marchog ar hugain?",
-         "Y bardd Gutun Owain o Dre’r Dudleston, disgybl Dafydd ab Edmwnd, tua 1455. Mae un o’i lyfrau’n dwyn y dyddiadau 1455 a 1456, a gopïwyd o’r llyfr hŷn y gweithiai ohono, felly roedd y rhestr eisoes wedi’i hysgrifennu cyn ei amser ef."),
+         "Y bardd Gutun Owain o Dre’r Dudleston, disgybl Dafydd ab Edmwnd, a’i copïodd yn ail hanner y bymthegfed ganrif. Rhoddir y dyddiadau 1455–1456 i Lawysgrif Llansteffan 28 yn y catalog, ond dywed y Bywgraffiadur Cymreig fod y dyddiadau hynny wedi’u copïo o lawysgrif gynharach, felly roedd y rhestr eisoes wedi’i hysgrifennu cyn ei amser ef."),
         ("Which saints are among the knights?",
          "Cadog son of Gwynllyw and Pedrog Splintered-Spear are two of the three just knights, who kept justice by the law of the land, the law of arms and the law of God and His Church. In the Life of Cadog, Pedrog is a son of Glywys and so Cadog’s uncle.",
          "Pa saint sydd ymhlith y marchogion?",

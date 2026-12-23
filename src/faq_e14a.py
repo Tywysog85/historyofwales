@@ -17,9 +17,9 @@ FAQ = {
          "Pa mor hen yw’r gerdd?",
          "Mae nodyn yn argraffiad Skene yn dweud bod ei chyfeiriad at Frochwel Powys yn dangos na allai fod wedi’i chanu cyn 613, blwyddyn brwydr Caer. Mae wedi’i hysgrifennu yn Llyfr Taliesin, Peniarth 2, a gopïwyd gan un copïydd yn hanner cyntaf y bedwaredd ganrif ar ddeg."),
         ("Where is the Book of Taliesin kept?",
-         "In the National Library of Wales at Aberystwyth. It was once in Robert Vaughan’s library at Hengwrt, which passed to Peniarth in 1859 and was bought for Aberystwyth in 1905.",
+         "In the National Library of Wales at Aberystwyth. It was once in Robert Vaughan’s library at Hengwrt, which passed to Peniarth in 1859 and was bought for Aberystwyth by an agreement of May 1904.",
          "Ble y cedwir Llyfr Taliesin?",
-         "Yn Llyfrgell Genedlaethol Cymru yn Aberystwyth. Bu unwaith yn llyfrgell Robert Vaughan yn Hengwrt, a aeth i Beniarth yn 1859 ac a brynwyd i Aberystwyth yn 1905."),
+         "Yn Llyfrgell Genedlaethol Cymru yn Aberystwyth. Bu unwaith yn llyfrgell Robert Vaughan yn Hengwrt, a aeth i Beniarth yn 1859 ac a brynwyd i Aberystwyth drwy gytundeb ym mis Mai 1904."),
     ],
     "text-yr-afallennau.html": [
         ("Who speaks in Yr Afallennau?",
