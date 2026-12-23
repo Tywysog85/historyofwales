@@ -278,8 +278,8 @@ LONG["cymer"] = dict(
         "a copy of the History of Gruffudd ap Cynan written in the second half of the thirteenth century, once Hengwrt MS 406 "
         "and now Peniarth MS 17.[[cite:nlw-pen17]]",
         "The library stayed at Hengwrt, in the abbey’s own parish, until 1859, when it passed by will to W. W. E. Wynne of "
-        "Peniarth. In 1905 Sir John Williams bought the Hengwrt-Peniarth library for Aberystwyth, and that purchase helped to "
-        "decide that the National Library of Wales would be built there.[[cite:f11b-dwb-rvaughan]] Vaughan’s son Howell lived "
+        "Peniarth. In May 1904 Sir John Williams agreed to buy the Hengwrt-Peniarth library for Aberystwyth, and that purchase helped to "
+        "decide that the National Library of Wales would be built there.[[cite:f11b-dwb-rvaughan,ms-nlw-peniarth-1904]] Vaughan’s son Howell lived "
         "at Vanner, a house that carries the old name of the abbey itself, Mynachlog Faner, and was sheriff of Meirionnydd in "
         "1671.[[cite:f11b-dwb-rvaughan]]",
         "## Down the Mawddach",
@@ -444,8 +444,8 @@ LONG["cymer"] = dict(
         "ysgrifennwyd yn ail hanner y drydedd ganrif ar ddeg, Llawysgrif Hengwrt 406 gynt a Llawysgrif Peniarth 17 "
         "heddiw.[[cite:nlw-pen17]]",
         "Arhosodd y llyfrgell yn Hengwrt, ym mhlwyf yr abaty ei hun, hyd 1859, pan aeth drwy ewyllys i W. W. E. Wynne o "
-        "Beniarth. Yn 1905 prynodd Syr John Williams lyfrgell Hengwrt-Peniarth i Aberystwyth, a helpodd y pryniant hwnnw "
-        "benderfynu mai yno y codid Llyfrgell Genedlaethol Cymru.[[cite:f11b-dwb-rvaughan]] Roedd mab Vaughan, Howell, yn byw "
+        "Beniarth. Ym mis Mai 1904 cytunodd Syr John Williams i brynu llyfrgell Hengwrt-Peniarth i Aberystwyth, a helpodd y pryniant hwnnw "
+        "benderfynu mai yno y codid Llyfrgell Genedlaethol Cymru.[[cite:f11b-dwb-rvaughan,ms-nlw-peniarth-1904]] Roedd mab Vaughan, Howell, yn byw "
         "yn y Faner, tŷ sy’n cadw hen enw’r abaty ei hun, Mynachlog Faner, ac roedd yn siryf Meirionnydd yn 1671.[[cite:"
         "f11b-dwb-rvaughan]]",
         "## I Lawr y Fawddach",

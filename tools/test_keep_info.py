@@ -22,6 +22,15 @@ RHOS_EN = [(7242, 30, 0, 0, 8, 330, 17, 1), (4243, 30, 0, 0, 8, 187, 14, 1)]
 RHOS_CY = [(6387, 30, 0, 0, 8, 330, 17, 1), (4044, 30, 0, 0, 8, 187, 14, 1)]
 
 
+def W(r):
+    """Old eight-count test rows get claims and sources 0 (tests of those two counts give all ten)."""
+    return tuple(r) + (0,) * (len(K.FIELDS) - len(r))
+
+
+def Wn(now):
+    return {k: W(v) for k, v in now.items()}
+
+
 def row(r):
     return "\t".join(str(x) for x in r)
 
@@ -30,7 +39,7 @@ def setup(rows, ok=""):
     d = tempfile.mkdtemp(prefix="keeptest-")
     snap, okp = os.path.join(d, "page_keep.tsv"), os.path.join(d, "page_keep_ok.txt")
     with open(snap, "w", encoding="utf-8", newline="\n") as fh:
-        fh.write(HEAD + "".join(f"{k}\t{row(r)}\n" for k, r in rows))
+        fh.write(HEAD + "".join(f"{k}\t{row(W(r))}\n" for k, r in rows))
     with open(okp, "w", encoding="utf-8", newline="\n") as fh:
         fh.write("# approvals\n" + ok)
     return snap, okp
@@ -43,7 +52,7 @@ def run(rows, now, ok="", write=True, today=TODAY):
     out = io.StringIO()
     try:
         with contextlib.redirect_stdout(out):
-            K.check(None, write=write, snap_path=snap, ok_path=okp, today=today, now=now)
+            K.check(None, write=write, snap_path=snap, ok_path=okp, today=today, now=Wn(now))
         passed, msg = True, out.getvalue()
     except SystemExit as e:
         passed, msg = False, str(e)
@@ -176,11 +185,11 @@ def t13_mixed_reductions_no_weak_baseline():
     a = (2000, 9, 2, 5, 6, 40, 8, 2)
     b = (1000, 6, 1, 3, 4, 20, 5, 1)
     mix = (1000, 6, 1, 3, 4, 20, 5, 1)
-    for i in range(len(K.FIELDS)):           # every field: taking a lower value from row b must stop
+    for i in range(8):                       # every field: taking a lower value from row b must stop
         c = list(a)
         c[i] = b[i]
         p, *_ = run([(EN, a), (EN, b)], {EN: tuple(c)})
-        assert not p or K.FIELDS[i] in ("words", "headings") and not K.losses(a, tuple(c)), K.FIELDS[i]
+        assert not p or K.FIELDS[i] in ("words", "headings") and not K.losses(W(a), W(tuple(c))), K.FIELDS[i]
     p, *_ = run([(EN, a), (EN, b)], {EN: mix})
     assert not p
 
@@ -242,7 +251,7 @@ def t19_small_word_cuts_add_up():
         w -= 20
         try:
             with contextlib.redirect_stdout(io.StringIO()):
-                K.check(None, snap_path=snap, ok_path=okp, today=TODAY, now={EN: (w,) + base[1:]})
+                K.check(None, snap_path=snap, ok_path=okp, today=TODAY, now=Wn({EN: (w,) + base[1:]}))
         except SystemExit:
             break
     assert w <= 899, w                        # stopped once the cuts added up past a tenth
@@ -299,11 +308,11 @@ def t25_one_row_each_and_stable():
     snap, okp = setup([(EN, x) for x in DAF_EN] + [(CY, DAF_CY[1]), (CY, DAF_CY[1])])
     now = {EN: (9600, 44, 1, 0, 10, 330, 74, 1), CY: DAF_CY[1]}
     with contextlib.redirect_stdout(io.StringIO()):
-        K.check(None, snap_path=snap, ok_path=okp, today=TODAY, now=now)
+        K.check(None, snap_path=snap, ok_path=okp, today=TODAY, now=Wn(now))
     one = open(snap, "rb").read()
     assert saved_rows(one) == sorted([EN, CY])
     with contextlib.redirect_stdout(io.StringIO()):
-        K.check(None, snap_path=snap, ok_path=okp, today=TODAY, now=now)
+        K.check(None, snap_path=snap, ok_path=okp, today=TODAY, now=Wn(now))
     assert open(snap, "rb").read() == one
 
 
@@ -347,11 +356,10 @@ def t30_reconciling_never_lowers_without_approval():
         if p:
             saved = [tuple(int(x) for x in ln.split("\t")[1:]) for ln in after.decode().splitlines()
                      if ln.startswith(EN)][0]
-            assert saved in (a, b, new)                       # a real row, never a made-up mix
-            assert not K.losses(a, new) and not K.losses(b, new)
-            assert all(not K.losses(saved, new) for _ in [0])
+            assert saved in (W(a), W(b), W(new))              # a real row, never a made-up mix
+            assert not K.losses(W(a), W(new)) and not K.losses(W(b), W(new))
         else:
-            assert K.losses(a, new) or K.losses(b, new)
+            assert K.losses(W(a), W(new)) or K.losses(W(b), W(new))
 
 
 @test
@@ -373,10 +381,118 @@ def t33_deferred_save_writes_only_when_called():
     snap, okp = setup([(EN, DAF_EN[1])])
     before = open(snap, "rb").read()
     with contextlib.redirect_stdout(io.StringIO()):
-        save = K.check(None, snap_path=snap, ok_path=okp, today=TODAY, now={EN: (12000, 50, 2, 4, 12, 400, 80, 2)}, defer=True)
+        save = K.check(None, snap_path=snap, ok_path=okp, today=TODAY, now=Wn({EN: (12000, 50, 2, 4, 12, 400, 80, 2)}), defer=True)
     assert open(snap, "rb").read() == before      # a later build check failing here leaves the file as it was
     save()
     assert b"12000" in open(snap, "rb").read()
+
+
+def page(claims, pics=("photos/a.webp",), hero="photos/hero.webp"):
+    """A small built page: claims is a list of claims, each a list of source keys."""
+    body = "".join('<p>Word ' * 300 + '<span class="cite-w"><button class="cite has-nj">1</button>'
+                   + "".join(f'<span class="cite-i" data-k="{k}">x</span>' for k in ks) + "</span></p>"
+                   for ks in claims)
+    figs = "".join(f'<figure><img src="/{p}?v=2" alt=""><figcaption>c</figcaption></figure>' for p in pics)
+    return (f'<main><h1>T</h1><img class="hero-art" src="/{hero}" alt="">{figs}{body}'
+            '<img class="ava" src="/photos/other-page.webp" alt=""></main>')
+
+
+def run_ids(before, after, ok="", saved_ids=True):
+    """Build `before`, save, then check `after` (pages as HTML); (passed, message, ids text after)."""
+    snap, okp = setup([], ok)
+    os.remove(snap)
+    out, names = io.StringIO(), {}
+    def go(h):
+        ids = {}
+        c = K.counts(h)
+        ids[EN] = K.ids_of(h, names)
+        K.check(None, snap_path=snap, ok_path=okp, today=TODAY, now={EN: c}, ids_now=ids, names=names)
+    with contextlib.redirect_stdout(out):
+        go(before)
+        if not saved_ids:
+            os.remove(snap + ".ids")
+        try:
+            go(after)
+            passed, msg = True, out.getvalue()
+        except SystemExit as e:
+            passed, msg = False, str(e)
+    return passed, msg, open(snap + ".ids", encoding="utf-8").read() if os.path.exists(snap + ".ids") else ""
+
+
+@test
+def t34_two_claims_made_one_with_three_sources_stops():
+    p, msg, _ = run_ids(page([["dwb-a"], ["dwb-b"]]), page([["dwb-a", "dwb-b", "coflein-c"]]))
+    assert not p and "claims 2->1" in msg, msg
+
+
+@test
+def t35_claims_and_sources_counted_apart_from_citations():
+    c = K.counts(page([["a", "b", "c"], ["d"]]))
+    assert c[K.FIELDS.index("claims")] == 2 and c[K.FIELDS.index("sources")] == 4
+
+
+@test
+def t36_source_gone_stops_even_if_counts_stay():
+    p, msg, _ = run_ids(page([["dwb-a"], ["dwb-b"]]), page([["dwb-a"], ["coflein-z"]]))
+    assert not p and "source dwb-b" in msg, msg
+
+
+@test
+def t37_source_approval_lets_only_that_one_go():
+    ok = f"{EN} | source dwb-b | 2026-12-22 | wrong source replaced\n"
+    p, msg, ids = run_ids(page([["dwb-a"], ["dwb-b"]]), page([["dwb-a"], ["coflein-z"]]), ok)
+    assert p, msg
+    p, msg, _ = run_ids(page([["dwb-a"], ["dwb-b"]]), page([["coflein-y"], ["coflein-z"]]), ok)
+    assert not p and "source dwb-a" in msg and "dwb-b" not in msg, msg
+
+
+@test
+def t38_picture_gone_stops_resized_copy_does_not():
+    p, msg, _ = run_ids(page([["a"]], pics=("photos/a.webp", "photos/b.webp")), page([["a"]], pics=("photos/a.webp", "photos/c.webp")))
+    assert not p and "picture b" in msg, msg
+    p, msg, _ = run_ids(page([["a"]], pics=("photos/a.webp",)), page([["a"]], pics=("photos/a-s.webp",)))
+    assert p, msg
+    ok = f"{EN} | picture b.webp | 2026-12-22 | better photo\n"
+    p, msg, _ = run_ids(page([["a"]], pics=("photos/a.webp", "photos/b.webp")), page([["a"]], pics=("photos/a.webp", "photos/c.webp")), ok)
+    assert p, msg
+
+
+@test
+def t39_hero_counts_small_cards_of_other_pages_do_not():
+    h = page([["a"]])
+    assert len(K.ids_of(h)) == 3                       # one source, the figure, the main picture; not the ava card
+    p, msg, _ = run_ids(h, page([["a"]], hero="photos/new-hero.webp"))
+    assert not p and "picture hero" in msg, msg
+
+
+@test
+def t40_older_eight_count_row_checked_then_saved_with_ten():
+    snap, okp = setup([])
+    with open(snap, "a", encoding="utf-8") as fh:
+        fh.write(EN + "\t" + "\t".join(map(str, DAF_EN[1])) + "\n")
+    with contextlib.redirect_stdout(io.StringIO()):
+        K.check(None, snap_path=snap, ok_path=okp, today=TODAY, now={EN: DAF_EN[1] + (5, 9)})
+    assert open(snap).read().splitlines()[-1] == EN + "\t" + "\t".join(map(str, DAF_EN[1] + (5, 9)))
+    with open(snap, "a", encoding="utf-8") as fh:
+        fh.write(EN + "\t" + "\t".join(map(str, cit(DAF_EN[1], 400))) + "\n")
+    try:
+        with contextlib.redirect_stdout(io.StringIO()):
+            K.check(None, snap_path=snap, ok_path=okp, today=TODAY, now={EN: DAF_EN[1] + (5, 9)})
+        assert False, "an older row still guards the old counts"
+    except SystemExit as e:
+        assert "citations 400->328" in str(e), e
+
+
+@test
+def t41_damaged_ids_file_stops():
+    snap, okp = setup([(EN, DAF_EN[1])])
+    with open(snap + ".ids", "w") as fh:
+        fh.write(EN + "\tsXYZ\n")
+    try:
+        K.check(None, snap_path=snap, ok_path=okp, today=TODAY, now={EN: W(DAF_EN[1])}, ids_now={EN: set()})
+        assert False
+    except SystemExit as e:
+        assert "page_keep_ids.tsv is damaged" in str(e)
 
 
 if __name__ == "__main__":

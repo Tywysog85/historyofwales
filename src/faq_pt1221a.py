@@ -18,9 +18,9 @@ FAQ = {
     ],
     "text-march.html": [
         ("Why does King March have horse’s ears?",
-         "March is the everyday Welsh word for a horse, and his father’s name, Meirchion, comes from the same word. Peter Bartrum judged that the king’s own name drew the story of the horse’s ears to him, a story also told of Midas in Greece.",
+         "March is the everyday Welsh word for a horse, and his father’s name, Meirchion, echoes its plural, meirch. Peter Bartrum traced the names themselves to the Latin Marcus and Marcianus, and judged that the king’s own name drew the story of the horse’s ears to him, a story also told of Midas in Greece.",
          "Pam fod gan y Brenin March glustiau march?",
-         "March yw’r gair Cymraeg cyffredin am geffyl, ac mae enw ei dad, Meirchion, o’r un gair. Barnodd Peter Bartrum mai enw’r brenin ei hun a dynnodd stori clustiau’r march ato, stori a adroddir hefyd am Midas yng Ngwlad Groeg."),
+         "March yw’r gair Cymraeg cyffredin am geffyl, ac mae enw ei dad, Meirchion, yn atseinio’r lluosog, meirch. Olrheiniodd Peter Bartrum yr enwau eu hunain i’r Lladin Marcus a Marcianus, a barnodd mai enw’r brenin ei hun a dynnodd stori clustiau’r march ato, stori a adroddir hefyd am Midas yng Ngwlad Groeg."),
         ("Who wrote the story down?",
          "Gruffudd Hiraethog, poet, herald and the greatest bardic teacher of his day, who died in 1564. He wrote it in Peniarth MS 134 at the end of the family line of Bodegri in Anglesey, copying from a book of Gwilym Gwyn.",
          "Pwy a ysgrifennodd y stori?",
