@@ -381,7 +381,7 @@ POEMS = [
                 ("Llywelyn Fardd’s elegy for Cedifor ap Genillin", "Marwnad Cedifor ap Genillin gan Llywelyn Fardd", T("llywelyn-fardd-cedifor")),
                 ("Llywelyn Fardd to Owain ap Gruffudd ap Gwenwynwyn", "Awdl Llywelyn Fardd i Owain ap Gruffudd ap Gwenwynwyn", T("llywelyn-fardd-owain-gwenwynwyn")),
                 ("Llywelyn Fardd’s englynion to Owain Fychan: a plea for peace", "Englynion Llywelyn Fardd i Owain Fychan ap Madog", T("llywelyn-fardd-owain-fychan")),
-                ("Llywelyn Fardd to Llywelyn ab Iorwerth: every line begins ‘Hand’", "Awdl Llywelyn Fardd i Lywelyn ab Iorwerth: ‘Handid’", T("llywelyn-fardd-llywelyn")),
+                ("Llywelyn Fardd to Llywelyn ab Iorwerth: every other line begins ‘Hand’", "Awdl Llywelyn Fardd i Lywelyn ab Iorwerth: ‘Handid’", T("llywelyn-fardd-llywelyn")),
                 ("Llywelyn Fardd’s exaltation of Owain Gwynedd", "Arwyrain Owain gan Llywelyn Fardd", T("llywelyn-fardd-arwyrain-owain")),
                 ("Llywelyn Fardd’s song to Cadfan: the church of Tywyn", "Canu i Gadfan gan Llywelyn Fardd", T("llywelyn-fardd-cadfan")),
                 ("Llywelyn Fardd: the fifteen signs before Judgement Day", "Brawd: Llywelyn Fardd a’r pymtheg arwydd cyn Dydd y Farn", T("llywelyn-fardd-brawd")),
