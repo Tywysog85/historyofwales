@@ -81,6 +81,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 
 ## New skills
 
+- **Moving a Menu link can drop a card** (23 Dec 2026): the Overview pages (`explore-*.html`) list whatever sits under their heading in `NAV_GROUPS`, so moving a link takes its card off that page too. Keep it with a line in `_section_groups()` (`src/refpages.py`), as for Welsh surnames on the Learning Overview.
 - **Batch FIGS hooks** (23 Dec 2026): several woven person files with FIGS can share one loop each in `src/person_long.py` (`for _k in (...): LONG[_k]["figs"] = dict(..., **_wNN.FIGS)`); check every FIGS file name is in `src/photo_files.json` first, so no fetch is needed.
 - **Keep-info "source gone" that isn't (23 Dec 2026):** the source-id check names a key as gone when the page still cites the same address under another key (the reference list shows it once). Check: the key's url (src/cites.py `S`) is still in the built page; then approve with `en/events/x | source key | date | same address still cited`. Adding the key to a sentence in a file that doesn't build that page does nothing: find the page's own file from the removed line (`git diff A B -- src | grep key`).
 - **Old Welsh customs, a source open from the cloud** (23 Dec 2026): Trefor Owen's *Welsh Folk Customs* in full text at `archive.org/download/in.gov.ignca.29074/29074_djvu.txt` (quote briefly); museum.wales refuses the cloud. To keep writing while a 30-minute build runs, commit and build in `git worktree add /tmp/bw <branch commit>`.

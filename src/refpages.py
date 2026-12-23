@@ -1233,7 +1233,9 @@ def _section_groups():
     legends, the Mabinogion, the Triads and the long reads, which now sit under other headings."""
     groups = {en: (cy, links) for en, cy, links in g["NAV_GROUPS"]}
     every = {x[0]: x for _, (_, links) in groups.items() for x in links}
-    out = [(en, cy, links) for en, (cy, links) in groups.items()]
+    # Welsh surnames is under People in the Menu (Ifan, 23 Dec 2026), but its card stays on the Learning Overview, whose intro names it
+    out = [(en, cy, links + [every["names.html"]] if en == "Language and Learning" and every["names.html"] not in links else links)
+           for en, (cy, links) in groups.items()]
     if "Places and Maps" not in groups and "Places" in groups:
         out.append(("Places and Maps", "Lleoedd a Mapiau", groups["Places"][1] + groups.get("Maps and Days Out", ("", []))[1]))
     if "Legends" not in groups:
