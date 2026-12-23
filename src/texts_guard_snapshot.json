@@ -6086,6 +6086,7 @@
 "!! gg-cynddelw-cylch-llywelyn"
 ],
 "cites": {
+"g2a-dwb-llywelyn": "f97981632f3a4168",
 "gg-anwyl": "a9fd96a838df03d8",
 "gg-dwb-cynddelw": "437814ea23a91cf3",
 "gg-lloyd2": "1f5fec91be41fde1",
@@ -6096,11 +6097,24 @@
 },
 "quotes": {
 "cy": [
+"Cylch Llywelyn, Sef Brwydreu Llywelyn ab Iorwerth. Cynddelw ai Cant",
+"Cylch vy ruyf yn y rechtyr",
+"Eang yw yt rydit ri",
 "Gylch Llywelyn, sef brwydreu Llywelyn ab Iorverth",
+"Pebyll llywelyn pawb etwa ae gwyl",
+"Y am ystrat meuryc",
+"Ygkaer ygkarrec hova / Ygkaer vyrdin",
 "eang yw yt rydit ri",
 "nac aer na chaer na chastell"
 ],
 "en": [
+"Cylch Llywelyn, Sef Brwydreu Llywelyn ab Iorwerth. Cynddelw ai Cant",
+"Cylch vy ruyf yn y rechtyr",
+"Eang yw yt rydit ri",
+"Pebyll llywelyn pawb etwa ae gwyl",
+"Y am ystrat meuryc",
+"Ygkaer ygkarrec hova / Ygkaer vyrdin",
+"from the Dovey to the Dee",
 "nac aer na chaer na chastell",
 "that is, the battles of Llywelyn ab Iorwerth"
 ]
@@ -6113,9 +6127,9 @@
 "rows": [
 "|| Bardd | Cynddelw Brydydd Mawr",
 "|| For | Llywelyn ab Iorwerth",
-"|| Hyd | 86 o linellau yn y Gymraeg brintiedig",
+"|| Hyd | 96 o linellau yn y Gymraeg brintiedig",
 "|| I | Llywelyn ab Iorwerth",
-"|| Length | 86 lines in the printed Welsh",
+"|| Length | 96 lines in the printed Welsh",
 "|| Poet | Cynddelw Brydydd Mawr"
 ],
 "tail": "8cf22b66b1d9f3ad",
@@ -6528,17 +6542,32 @@
 "gg-anwyl": "a9fd96a838df03d8",
 "gg-dwb-cynddelw": "437814ea23a91cf3",
 "gg-lloyd2": "1f5fec91be41fde1",
-"gg-myv": "872873369d0a2fba"
+"gg-myv": "872873369d0a2fba",
+"th3011a-huws": "f0c6cb9fcb3c272f"
 },
 "figs": {
 "gg-cynddelw-gwirawd-owain": "9a9d386d6e7398ff"
 },
 "quotes": {
 "cy": [
-"Penn cor penkert wyf itaw."
+"Cyndelw fawr cawr cyrd",
+"O vet o vuelin",
+"Penn cor penkert wyf itaw.",
+"Y mae gorvlwch eurin",
+"Yn llys lles glyw llyw lleissyawn",
+"Yny tir tu hafren"
 ],
 "en": [
-"Penn cor penkert wyf itaw"
+"Cynddelw the big, giant of gatherings",
+"O vet o vuelin",
+"Penn cor penkert wyf itaw",
+"The Cistercian abbot was a St. David or a St. Teilo restored to life",
+"The long, blue buffalo-horn of high privilege, set with old silver",
+"Y mae gorvlwch eurin",
+"Yn llys lles glyw llyw lleissyawn",
+"Yny tir tu hafren",
+"a man of keen intelligence and resourceful wit",
+"the manner of Cynddelw"
 ]
 },
 "refs": [
@@ -6549,9 +6578,9 @@
 "rows": [
 "|| Bardd | Cynddelw Brydydd Mawr",
 "|| For | Owain Cyfeiliog, prince of Powys",
-"|| Hyd | 31 o linellau yn y Gymraeg brintiedig",
+"|| Hyd | 32 o linellau yn y Gymraeg brintiedig",
 "|| I | Owain Cyfeiliog, tywysog Powys",
-"|| Length | 31 lines in the printed Welsh",
+"|| Length | 32 lines in the printed Welsh",
 "|| Poet | Cynddelw Brydydd Mawr"
 ],
 "tail": "8cf22b66b1d9f3ad",
@@ -12628,10 +12657,36 @@
 "quotes": {
 "cy": [
 "Auch rotaf arawd orawen gyffes",
-"Cyndrwyn, Cyndelw a’e hanrec"
+"Cyndrwyn kyndelw ae hanrec",
+"Cyndrwyn, Cyndelw a’e hanrec",
+"Gwelygorteu Powys, Kyndelw ae gant",
+"Ll. D. D. ar Ll. Coch",
+"Neum kymwys dreic bowys trwy barch",
+"O hon ni henyw beird",
+"Tair Gwelygordd Saint Ynys Prydain",
+"The privileges of the Men of Powys",
+"The tribes of Powys",
+"Wrth auch bryd auch breint o ueigen",
+"eryr gwyr gwelygord leissyawn",
+"parentela aliqua, id est, guelygord",
+"rut wet yg kyfranc"
 ],
 "en": [
-"Auch rotaf arawd orawen gyffes"
+"Auch rotaf arawd orawen gyffes",
+"Cyndrwyn kyndelw ae hanrec",
+"From yon stock no bards have sprung",
+"Gwelygorteu Powys, Kyndelw ae gant",
+"Ll. D. D. ar Ll. Coch",
+"Most of their land serves for grazing; little of it is used for tillage",
+"Neum kymwys dreic bowys trwy barch",
+"Tair Gwelygordd Saint Ynys Prydain",
+"The privileges of the Men of Powys",
+"The tribes of Powys",
+"Wrth auch bryd auch breint o ueigen",
+"devoted his muse especially to the service of the land of Tysilio, its warriors, its saints, its peculiar privileges",
+"eryr gwyr gwelygord leissyawn",
+"parentela aliqua, id est, guelygord",
+"rut wet yg kyfranc"
 ]
 },
 "refs": [
@@ -12642,9 +12697,9 @@
 "rows": [
 "|| Bardd | Cynddelw Brydydd Mawr",
 "|| For | the kindreds of Powys",
-"|| Hyd | 78 o linellau yn y Gymraeg brintiedig",
+"|| Hyd | 80 o linellau yn y Gymraeg brintiedig",
 "|| I | gwelygorddau Powys",
-"|| Length | 78 lines in the printed Welsh",
+"|| Length | 80 lines in the printed Welsh",
 "|| Poet | Cynddelw Brydydd Mawr"
 ],
 "tail": "8cf22b66b1d9f3ad",
