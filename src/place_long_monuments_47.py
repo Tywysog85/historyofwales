@@ -258,6 +258,10 @@ LONG["long-barrows-of-gwernyfed-and-llanigon"] = _page([
 
     ("-> place-long-barrows-of-talgarth-and-llangors.html | The Long Barrows of Talgarth",
      "-> place-long-barrows-of-talgarth-and-llangors.html | Hirgrugiau Talgarth"),
+    ("-> place-beddau-folau-clyro-and-the-cists-of-rhayader.html | Beddau Folau, Clyro and the Cists of Rhayader",
+     "-> place-beddau-folau-clyro-and-the-cists-of-rhayader.html | Beddau Folau, Cleirwy a Chistiau Rhaeadr Gwy"),
+    ("-> place-gwernvale-garn-coch-and-bailey-bach.html | Gwernvale, Garn Coch and Bailey Bach",
+     "-> place-gwernvale-garn-coch-and-bailey-bach.html | Gwernvale, Garn Goch a Bailey Bach"),
     ("-> story-great-stone-tombs-of-wales.html | The Great Stone Tombs of Wales",
      "-> story-great-stone-tombs-of-wales.html | Beddrodau Cerrig Mawr Cymru"),
     ("-> event-the-first-farmers.html | The First Farmers",

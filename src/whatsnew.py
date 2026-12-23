@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-23", "Gwernvale, Beddau Folau and the Cists of Rhayader", "Gwernvale, Beddau Folau a Chistiau Rhaeadr Gwy",
+     "More Monuments of Wales from Brycheiniog and Radnorshire: the Gwernvale long cairn by Crickhowell, used for some five hundred years, with Garn Coch and the great capstone of Bailey Bach, and the tombs of Beddau Folau and Clyro Court with the moorland cists above the Elan. The cross of Martin's Haven and Higgon's Well join their Pembrokeshire pages.",
+     "Rhagor o Henebion Cymru o Frycheiniog a Maesyfed: carnedd hir Gwernvale ger Crucywel, a ddefnyddiwyd am ryw bum can mlynedd, gyda Garn Goch a maen capan mawr Bailey Bach, a beddrodau Beddau Folau a Clyro Court gyda chistiau’r rhostir uwchben Elan. Mae croes Martin's Haven a Ffynnon Higgon yn ymuno â’u tudalennau yn Sir Benfro.",
+     "place-gwernvale-garn-coch-and-bailey-bach.html"),
     ("2026-12-23", "The Long Barrows of the Black Mountains", "Hirgrugiau’r Mynyddoedd Duon",
      "Monuments of Wales reach Brycheiniog: the great stone long barrows of the first farmers round Talgarth and Llangors, Ty-Isaf, Cwm Fforest, Penywyrlod and Mynydd Troed, and their neighbours at Pipton, Ffostyll, Little Lodge and Pen-y-Wyrlod by Llanigon.",
      "Mae Henebion Cymru yn cyrraedd Brycheiniog: hirgrugiau cerrig mawr y ffermwyr cyntaf o gwmpas Talgarth a Llan-gors, Tŷ-isaf, Cwm Fforest, Pen-y-wyrlod a Mynydd Troed, a’u cymdogion ym Mhipton, Ffostyll, Little Lodge a Phen-y-wyrlod ger Llanigon.",
