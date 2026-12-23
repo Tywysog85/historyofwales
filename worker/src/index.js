@@ -135,7 +135,12 @@ export default {
     if (url.pathname === "/score" && req.method === "POST") {
       let b;
       try { b = await req.json(); } catch (e) { return json(req, { error: "bad" }, 400); }
-      const key = GEN.keys[b.week];
+      /* the answers are marked with the key of the version of the quiz they were given on (v, item 38, 23 Dec 2026): every version
+         ever published is in GEN.vers; a page from before versions sends none and gets the newest key */
+      const week = String(b.week || ""), vers = Object.hasOwn(GEN.vers || {}, week) ? GEN.vers[week] : {};
+      const v = b.v == null ? "" : String(b.v);
+      const key = v ? (Object.hasOwn(vers, v) ? vers[v] : null) : (Object.hasOwn(GEN.keys, week) ? GEN.keys[week] : null);
+      if (v && !key && Object.hasOwn(GEN.keys, week) && weekOpen(week, Date.now())) return json(req, { error: "version" }, 409);
       if (!key || !weekOpen(b.week, Date.now())) return json(req, { error: "week" }, 400);
       const pid = String(b.pid || "");
       if (!/^[a-z0-9]{8,40}$/i.test(pid)) return json(req, { error: "bad" }, 400);

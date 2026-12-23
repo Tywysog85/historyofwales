@@ -158,7 +158,7 @@ def _with_switch_js(doc):
 
 
 # href and the Copy link buttons' data-copy, so a Welsh page copies its Welsh address (outside review, Ifan 22 Dec 2026)
-_HEAD_IDS = re.compile(r'<h[2-4]\b[^>]*\sid="([^"]+)"')
+_HEAD_IDS = re.compile(r'<(h[2-4])\b[^>]*\sid="([^"]+)"')
 _LINK = re.compile(r'(\s(?:href|data-copy)=")([^"]*)(")')
 
 
@@ -498,22 +498,48 @@ def _unique_titles(out, tidy_title):
                     out[name] = _set_title(out[name], tidy_title(new + _SUFFIX_CY))
 
 
+def pair_ids(en, cy):
+    """[(heading level, id), ...] of the two pages -> ({English id: Welsh id} where they differ, [ids with no partner]).
+    A section with the same id on both pages is the same section, wherever it stands; it is never paired with another. Between
+    two such sections, headings are paired in order, but only where both pages have the same run of heading levels. A section
+    one language has and the other has not is left without a partner, and the rest still pair (item 17, 23 Dec 2026)."""
+    shared = {i for _, i in en} & {i for _, i in cy}
+    def runs(hs):
+        out, last = {}, ""
+        for lv, i in hs:
+            if i in shared:
+                last = i
+            else:
+                out.setdefault(last, []).append((lv, i))
+        return out
+    a, b, pairs, lone = runs(en), runs(cy), {}, []
+    for k in dict.fromkeys([*a, *b]):
+        x, y = a.get(k, []), b.get(k, [])
+        if [lv for lv, _ in x] == [lv for lv, _ in y]:
+            pairs.update({i: j for (_, i), (_, j) in zip(x, y)})
+        else:
+            lone += [i for _, i in x + y]
+    return pairs, lone
+
+
 def alt_ids(pages):
     """18. Sections whose English and Welsh headings give them different ids (/en/ages/roman#roads-across-the-hills,
     /cy/oesoedd/roman#ffyrdd-dros-y-bryniau): each page gets the other language's id for each, so the language switch keeps
-    the reader's place (outside review, Ifan 22 Dec 2026). Run late in the build, once every heading has its final id;
-    only when both pages have the same number of headings, paired in order."""
+    the reader's place (outside review, Ifan 22 Dec 2026). Run late in the build, once every heading has its final id."""
+    alone = []
     for name in [n for n in pages if n.endswith(".html") and not n.startswith("cy/")]:
         en, cy = pages.get(name), pages.get("cy/" + name)
         if not isinstance(en, str) or not isinstance(cy, str):
             continue
         ids_en, ids_cy = _HEAD_IDS.findall(en), _HEAD_IDS.findall(cy)
-        if not ids_en or len(ids_en) != len(ids_cy):
-            continue
-        pairs = [(a, b) for a, b in zip(ids_en, ids_cy) if a != b]
+        pairs, lone = pair_ids(ids_en, ids_cy)
+        if lone:
+            alone.append(f"{name} ({', '.join(lone[:3])})")
         if not pairs:
             continue
         js = lambda m: "<script>window.HCalt=" + json.dumps(m, ensure_ascii=False, separators=(",", ":")) + "</script>\n</body>"
-        pages[name] = en.replace("</body>", js({a: b for a, b in pairs}), 1)
-        pages["cy/" + name] = cy.replace("</body>", js({b: a for a, b in pairs}), 1)
+        pages[name] = en.replace("</body>", js(pairs), 1)
+        pages["cy/" + name] = cy.replace("</body>", js({b: a for a, b in pairs.items()}), 1)
+    if alone:
+        print(f"Language switch: sections with no partner in the other language on {len(alone)} page(s), so the switch opens the top of the page there: {'; '.join(alone[:8])}")
     return pages

@@ -13,9 +13,21 @@
   var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   function fresh() { return { role: "", at: R.start, renown: 0, path: [R.start], say: null }; }
-  function load() { try { var s = JSON.parse(localStorage.getItem(KEY) || "null"); if (s && R.nodes[s.at]) return s; } catch (e) {} return null; }
+  function load() { try { var s = JSON.parse(localStorage.getItem(KEY) || "null"); return mend(s); } catch (e) {} return null; }
+  /* a ride saved before a scene was renamed or taken out: the scenes that are still there, the role and the renown are kept, and the
+     ride goes on from the last scene that still has choices; only a ride with none left starts again (item 42, 23 Dec 2026) */
+  function mend(s) {
+    if (!s || typeof s !== "object") return null;
+    var has = function (id) { return Object.prototype.hasOwnProperty.call(R.nodes, id); };
+    var way = (Array.isArray(s.path) ? s.path : []).filter(has), at = has(s.at) ? s.at : "";
+    var role = Object.prototype.hasOwnProperty.call(R.roles, s.role) ? s.role : "";
+    if (!at) for (var i = way.length - 1; i >= 0 && !at; i--) if (R.nodes[way[i]].c.length) { at = way[i]; way = way.slice(0, i + 1); }
+    if (!at || (!role && at !== R.start && at !== "why")) return null;
+    if (way[way.length - 1] !== at) way.push(at);
+    return { role: role, at: at, renown: +s.renown || 0, path: way, say: Array.isArray(s.say) && at === s.at ? s.say : null };
+  }
   function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
-  function done() { try { return JSON.parse(localStorage.getItem(KEY + "-done") || "{}"); } catch (e) { return {}; } }
+  function done() { try { var x = JSON.parse(localStorage.getItem(KEY + "-done") || "{}"); return x && typeof x === "object" ? x : {}; } catch (e) { return {}; } }
   function markDone() { var x = done(); x[S.role] = Math.max(x[S.role] || 0, S.renown); try { localStorage.setItem(KEY + "-done", JSON.stringify(x)); } catch (e) {} }
 
   var S = load() || fresh();
@@ -77,7 +89,7 @@
 
   function ending() {
     var r = rankOf(), roleName = R.roles[S.role], others = Object.keys(R.roles).filter(function (k) { return k !== S.role; });
-    var past = done(), rode = Object.keys(past).map(function (k) { return T([R.roles[k][0].toLowerCase(), R.roles[k][1].toLowerCase()]); });
+    var past = done(), rode = Object.keys(past).filter(function (k) { return R.roles[k]; }).map(function (k) { return T([R.roles[k][0].toLowerCase(), R.roles[k][1].toLowerCase()]); });
     var h = '<div class="rd-end"><hr><p class="rd-when">' + (cy() ? "Sut y’ch cofir" : "How you are remembered") + "</p>";
     h += '<p class="rd-rank">' + esc(T(r)) + "</p>";
     h += "<p>" + esc(T(R.ends[S.role])) + "</p>";
