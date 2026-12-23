@@ -152,6 +152,15 @@ def grow(short):
     import woven_sd13b as _w13b  # Clara Novello Davies and Cranogwen pictures in the text
     for _k in ("clara-novello-davies", "cranogwen"):
         LONG[_k]["figs"] = dict(LONG[_k].get("figs") or {}, **_w13b.FIGS)
+    import woven_sd14a as _w14a  # pictures in the text, batch 14a
+    for _k in ('cynan', 'clydog'):
+        LONG[_k]["figs"] = dict(LONG[_k].get("figs") or {}, **_w14a.FIGS)
+    import woven_sd14b as _w14b  # pictures in the text, batch 14b
+    for _k in ('cynan-garwyn', 'clydno-eidyn'):
+        LONG[_k]["figs"] = dict(LONG[_k].get("figs") or {}, **_w14b.FIGS)
+    import woven_sd14c as _w14c  # pictures in the text, batch 14c
+    for _k in ('ceredig-ap-gwallog', 'cigfa'):
+        LONG[_k]["figs"] = dict(LONG[_k].get("figs") or {}, **_w14c.FIGS)
     import person_pics_sport as _pps  # pictures through the sports people's stories (Ifan, 14 Dec 2026)
     _pps.place(LONG)
     import person_pics_n01 as _pp1  # pictures in the text, night 1 (15 Dec 2026): 40 more people

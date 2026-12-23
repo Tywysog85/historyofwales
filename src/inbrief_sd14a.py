@@ -1,0 +1,16 @@
+# -*- coding: utf-8 -*-
+"""In Brief boxes for two pages grown to ten minutes on 23 December 2026 (batch sd14a): Cynan (Albert Evans-Jones)
+and Saint Clydog."""
+
+BRIEF = {
+    "person-cynan.html": dict(
+        en="Cynan, Albert Evans Jones, was born at Pwllheli on 14 April 1895. He served in Salonika and France with the Royal Army Medical Corps, then as a chaplain, and his war poem Mab y Bwthyn won the Crown at Caernarfon in 1921. He won the Crown again at Mold in 1923 and Bangor in 1931, and the Chair at Pontypool in 1924. Recorder of the Gorsedd from 1935, he shaped the crowning and chairing of the bard, and he was Archdruid from 1950 to 1954 and 1963 to 1966, the only person elected a second time. Knighted in 1969, he died on 26 January 1970 and is buried on Ynys Tysilio in the Menai Strait.",
+        cy="Ganed Cynan, Albert Evans Jones, ym Mhwllheli ar 14 Ebrill 1895. Gwasanaethodd yn Salonica a Ffrainc gyda’r Corfflu Meddygol, ac yna’n gaplan, ac enillodd ei bryddest ryfel Mab y Bwthyn y Goron yng Nghaernarfon yn 1921. Enillodd y Goron eto yn yr Wyddgrug yn 1923 ac ym Mangor yn 1931, a’r Gadair ym Mhont-y-pŵl yn 1924. Yn Gofiadur yr Orsedd o 1935, lluniodd goroni a chadeirio’r bardd, a bu’n Archdderwydd o 1950 hyd 1954 ac o 1963 hyd 1966, yr unig un a etholwyd yr eildro. Fe’i hurddwyd yn farchog yn 1969, bu farw ar 26 Ionawr 1970 ac fe’i claddwyd ar Ynys Tysilio yn y Fenai.",
+        about=dict(jobTitle="Poet, dramatist and Archdruid", events=[("Crowned at the Caernarfon National Eisteddfod for Mab y Bwthyn", "1921", "Caernarfon"), ("Chaired at the Pontypool National Eisteddfod", "1924", "Pontypool"), ("Crowned at the Bangor National Eisteddfod for Y Dyrfa", "1931", "Bangor")],
+                   alternateName=["Albert Evans-Jones", "Sir Cynan Evans-Jones"], homeLocation=["Pwllheli"])),
+    "person-clydog.html": dict(
+        en="Saint Clydog was a king in Ewias, on the eastern edge of old Wales, a grandson of Brychan through his father Clydwyn. His Life in the twelfth-century Book of Llandaf says that he ruled with justice and in peace, and was killed by a jealous companion near the River Mynwy while he waited for the hunters. The oxen carrying his body stopped at a ford and would go no further, and there his church was built, Merthyr Clydog, now Clodock in Herefordshire. Ithael son of Morgan, king of Glywysing, gave its land to Llandaff. His feast is 3 November.",
+        cy="Roedd Sant Clydog yn frenin yn Ewias, ar ffin ddwyreiniol yr hen Gymru, ac yn ŵyr i Frychan drwy ei dad Clydwyn. Dywed ei Fuchedd yn Llyfr Llandaf o’r ddeuddegfed ganrif iddo deyrnasu’n gyfiawn ac mewn heddwch, ac i gydymaith cenfigennus ei ladd ger afon Mynwy tra oedd yn aros am yr helwyr. Safodd yr ychen a gariai ei gorff wrth ryd ac ni symudent ymhellach, ac yno codwyd ei eglwys, Merthyr Clydog, Clodock heddiw yn swydd Henffordd. Rhoddodd Ithael fab Morgan, brenin Glywysing, ei thir i Landaf. Ei ŵyl yw 3 Tachwedd.",
+        about=dict(jobTitle="King of Ewias and martyr", events=[("Pope Calixtus II names the church of St Clydawg among the possessions of Llandaff", "1119", "Llandaff")],
+                   alternateName=["Clydawg", "Clitauc", "Saint Clodock"], homeLocation=["Clodock"])),
+}
