@@ -675,7 +675,7 @@ ADD["Copper at Aberdulais"] = dict(en=[
     "## Y Mwynfeydd Brenhinol",
     "Codwyd y gwaith gan Gymdeithas y Mwynfeydd Brenhinol.[[cite:k6-neathcopper]] Roedd Elisabeth I wedi rhoi ei siarter i’r Mwynfeydd Brenhinol ar 28 Mai 1568, yr un diwrnod â’r Mineral and Battery Works. Dengys y ddwy siarter sut y trowyd partneriaeth a ddaliai batent brenhinol yn gorfforaeth.[[cite:g27-selden-charters]]",
     "## Ulrich Frosse",
-    "O law crefftwyr o’r Almaen y daeth y sgìl gyntaf, a’r rheolwr cyntaf oedd Ulrich Frosse.[[cite:k6-neathcopper]] Roedd ar y frenhines angen arian i dalu am longau rhyfel yn erbyn bygythiad Armada Sbaen, ac roedd Frosse wedi perffeithio dull newydd o doddi copr i’w wneud yn arian bath y deyrnas, ddau can mlynedd cyn y Chwyldro Diwydiannol.[[cite:k6-aberdulais-nt]]",
+    "O law crefftwyr o’r Almaen y daeth y sgìl gyntaf, a’r rheolwr cyntaf oedd Ulrich Frosse.[[cite:k6-neathcopper]] Roedd ar y frenhines angen arian i dalu am longau rhyfel yn erbyn bygythiad Armada Sbaen, ac roedd Frosse wedi perffeithio dull newydd o doddi copr i’w wneud yn arian bath y deyrnas, ddau gan mlynedd cyn y Chwyldro Diwydiannol.[[cite:k6-aberdulais-nt]]",
     "## Mwyn o Gernyw",
     "Deuai’r mwyn mewn cychod o fwynfeydd yng Nghernyw, yn Treworthy, St Ives, St Just, Perran Sands a Logan.[[cite:k6-neathcopper]] Roedd digon o lo, coed a dŵr yn y ceunant i fwydo’r gwaith.[[cite:k6-aberdulais-nt,g27-britexp-aberdulais]] Roedd y gwaith toddi yn Aberdulais yn dal ar waith yn 1598, ac yn ddiweddarach symudodd y gwaith copr i lawr y cwm i Abaty Nedd.[[cite:k6-neathcopper]]",
     "## Afon Dulais",

@@ -109,7 +109,7 @@ GROW["hendygwyn"] = dict(en=[
     "## The White House",
     "Tŷ Gwyn ar Daf was a house before it was ever a monastery. By tradition Hywel called a great gathering there, bringing leaders and lawyers from all over Wales to make one law for his nation, and the white land of the town’s name may come from that famous White House.[[cite:g10-hyweldda-centre,g03-discover-whitland,lp-hendygwyn-coflein]]",
     "## The abbey and its daughters",
-    "Whitland was the first Cistercian house in Wales, set up by Bernard, bishop of St Davids, with monks who came straight from Clairvaux in France. From here went out the monks who founded Ystrad Fflur in 1164 and the house near Welshpool that became Ystrad Marchell, and Cwm Hir was founded again from here in 1176.[[cite:lp-hendygwyn-coflein,g07-monastic-strata,g70-cadw-lb-vallecrucis,g05-cadw-cwmhir]]",
+    "Whitland was the first Cistercian house in west Wales, set up by Bernard, bishop of St Davids, with monks who came straight from Clairvaux in France. From here went out the monks who founded Ystrad Fflur in 1164 and the house near Welshpool that became Ystrad Marchell, and Cwm Hir was founded again from here in 1176.[[cite:lp-hendygwyn-coflein,g07-monastic-strata,g70-cadw-lb-vallecrucis,g05-cadw-cwmhir]]",
     "## A Welsh house to the end",
     "The abbey became a centre of learning: John, its abbot, preached the crusade at Lampeter alongside the archbishop in 1188, and a version of the annals of Wales, the Cronica de Wallia, seems to have been written here late in the thirteenth century. The ruins are still called the mother house of the Welsh Cistercians.[[cite:g02-gerald-pontstephen,g10-mw-whitland,g03-discover-whitland]]",
 ], cy=[
@@ -120,7 +120,7 @@ GROW["hendygwyn"] = dict(en=[
     "## Y Tŷ Gwyn",
     "Tŷ oedd Tŷ Gwyn ar Daf cyn iddo erioed fod yn fynachlog. Yn ôl traddodiad galwodd Hywel gynulliad mawr yno, gan ddod ag arweinwyr a chyfreithwyr o bob rhan o Gymru i lunio un gyfraith i’w genedl, a gall mai o’r Tŷ Gwyn enwog hwnnw y daw enw’r dref.[[cite:g10-hyweldda-centre,g03-discover-whitland,lp-hendygwyn-coflein]]",
     "## Yr abaty a’i ferched",
-    "Hendy-gwyn oedd tŷ Sistersaidd cyntaf Cymru, a sefydlwyd gan Bernard, esgob Tyddewi, gyda mynaich a ddaeth yn syth o Clairvaux yn Ffrainc. Oddi yma yr aeth y mynaich a sefydlodd Ystrad Fflur yn 1164 a’r tŷ ger y Trallwng a ddaeth yn Ystrad Marchell, ac ailsefydlwyd Cwm Hir oddi yma yn 1176.[[cite:lp-hendygwyn-coflein,g07-monastic-strata,g70-cadw-lb-vallecrucis,g05-cadw-cwmhir]]",
+    "Hendy-gwyn oedd y tŷ Sistersaidd cyntaf yng ngorllewin Cymru, a sefydlwyd gan Bernard, esgob Tyddewi, gyda mynaich a ddaeth yn syth o Clairvaux yn Ffrainc. Oddi yma yr aeth y mynaich a sefydlodd Ystrad Fflur yn 1164 a’r tŷ ger y Trallwng a ddaeth yn Ystrad Marchell, ac ailsefydlwyd Cwm Hir oddi yma yn 1176.[[cite:lp-hendygwyn-coflein,g07-monastic-strata,g70-cadw-lb-vallecrucis,g05-cadw-cwmhir]]",
     "## Tŷ Cymreig hyd y diwedd",
     "Daeth yr abaty yn ganolfan dysg: pregethodd John, ei abad, y groesgad yn Llanbedr ochr yn ochr â’r archesgob yn 1188, ac ymddengys i fersiwn o annalau Cymru, y Cronica de Wallia, gael ei hysgrifennu yma ddiwedd y drydedd ganrif ar ddeg. Gelwir yr adfeilion o hyd yn fam-dŷ Sistersiaid Cymru.[[cite:g02-gerald-pontstephen,g10-mw-whitland,g03-discover-whitland]]",
 ])

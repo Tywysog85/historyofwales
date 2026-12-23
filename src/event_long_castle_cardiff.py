@@ -36,7 +36,7 @@ LONG["A fort at Cardiff"] = dict(
     refs=[WARD, HAVERFIELD, LLOYD, CASTLE_SITE, COFLEIN, ARNOLD_DAVIES],
     en=[
         "Long before there was a castle at Cardiff, there was a Roman fort. Beside the river Taf, close to where it meets the Severn Sea, the Romans built not one fort but four, one after another, from the first years of their war in Wales to the end of their rule. The last of them, with stone walls ten feet thick, still sets the line of the outer walls of Cardiff Castle, in the heart of the capital of Wales.[[cite:cf-cc-history,g08-coflein-cdfroman]]",
-        "|| First fort | The 50s AD[[cite:cf-cc-history,g08-visitcardiff]]",
+        "|| First fort | The AD 50s[[cite:cf-cc-history,g08-visitcardiff]]",
         "|| Forts on the site | Four, of different sizes[[cite:cf-cc-history]]",
         "|| The last fort | Stone, from the later third century, held to the late fourth[[cite:g08-coflein-cdfroman,cf-cc-timeline]]",
         "|| Its wall | About 10 feet thick, with fourteen bastions and two gates[[cite:cf-ward-wall,g08-coflein-cdfroman]]",
@@ -48,7 +48,7 @@ LONG["A fort at Cardiff"] = dict(
         "The scholar Francis Haverfield, looking for the lost stations of the Roman road-book called the Antonine Itinerary, believed that one of them must have stood at Cardiff, on the road west from Caerleon. He thought forts should be sought at the mouth of every river along this coast: the Usk, the Taf and the Rhymney, the Neath, the Loughor and the Tywi.[[cite:cf-haverfield]]",
         "-> event-the-fortress-at-caerleon.html | The fortress at Caerleon",
         "## The first forts",
-        "The Romans came early. Digging at the castle suggests that the legions may have reached Cardiff in the first half of the reign of the emperor Nero, who ruled from AD 54 to 68. The Royal Commission dates the first fort to the late 50s AD, and the city’s own history to about AD 55 to 60.[[cite:cf-cc-romans,g08-coflein-cdfroman,g08-visitcardiff]]",
+        "The Romans came early. Digging at the castle suggests that the legions may have reached Cardiff in the first half of the reign of the emperor Nero, who ruled from AD 54 to 68. The Royal Commission dates the first fort to the late AD 50s, and the city’s own history to about AD 55 to 60.[[cite:cf-cc-romans,g08-coflein-cdfroman,g08-visitcardiff]]",
         "That first fort was a campaign base in hostile country, where the Taf comes near the Bristol Channel.[[cite:cf-cc-romans]] The people of this land were the Silures, and a mural in the castle walls today, the Chariot Corner, shows the Roman invasion and the Silures fighting it.[[cite:cf-cc-hidden]]",
         "-> event-the-silures-defeat-a-legion.html | The Silures defeat a legion",
         "The first fort covered more ground than the ten acres the castle holds today. Inside it stood barracks, stores and workshops, all built of timber.[[cite:cf-cc-romans]]",

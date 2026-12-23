@@ -538,6 +538,8 @@ def battle_page(b, have):
         yEn, yCy = d0, d0.replace("c. ", "tua ")
     tEn = (b["en"] if yr in b["en"] else f'{b["en"]} ({yEn})') + ("" if re.search(r"(?i)\b(?:battle|siege|war)\b", b["en"]) else ": battle")
     tCy = (b["cy"] if yr in b["cy"] else f'{b["cy"]} ({yCy})') + (": brwydr" if plain and not b["cy"].startswith(("Gwaith", "Brwydr", "Gwarchae", "Cipio")) else "")
+    if d0 == "Before Badon":   # Arthur's northern battles: the year in the data only keeps them in order
+        tCy = f'{b["cy"]} (cyn Baddon)'
     title = f"{tEn} · History of Wales"
     desc = f'{b["sEn"]}. {b["tEn"]}'
     descCy = f'{b["sCy"]}. {b["tCy"]}'

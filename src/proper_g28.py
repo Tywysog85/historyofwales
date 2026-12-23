@@ -244,7 +244,7 @@ CITES["g28-lewis-caerhun"] = dict(short=("Lewis, Topographical Dictionary", "Lew
 CITES["g28-coflein-canovium"] = dict(short=("Coflein", "Coflein"), t="Canovium; Kanovium Roman Military Settlement, Caerhun (NPRN 95640)",
     by=("Royal Commission on the Ancient and Historical Monuments of Wales", "Comisiwn Brenhinol Henebion Cymru"),
     note=("Canovium, set on a ridge overlooking the Conwy, was the last intermediate fort in the chain along the coastal road from Chester to Caernarfon, occupied with some breaks from Agricola’s campaign of AD 77/8 into the fourth century; its auxiliary fort is a near-square stone-walled enclosure 130–140m across.",
-          "Canovium, ar grib uwchben afon Conwy, oedd y gaer ganol olaf yn y gadwyn ar hyd y ffordd arfordirol o Gaer i Gaernarfon, a bu pobl ynddi, gyda rhai bylchau, o ymgyrch Agricola yn OC 77/8 hyd y bedwaredd ganrif; mae ei chaer filwyr cynorthwyol yn amgaead bron yn sgwâr â muriau cerrig, 130–140m ar draws."),
+          "Canovium, ar grib uwchben afon Conwy, oedd y gaer ganol olaf yn y gadwyn ar hyd y ffordd arfordirol o Gaer i Gaernarfon, a bu pobl ynddi, gyda rhai bylchau, o ymgyrch Agricola yn 77/8 OC hyd y bedwaredd ganrif; mae ei chaer filwyr cynorthwyol yn amgaead bron yn sgwâr â muriau cerrig, 130–140m ar draws."),
     url="https://coflein.gov.uk/en/site/95640", lang="en")
 
 CITES["g28-dwb-bernard"] = dict(short=("Dictionary of Welsh Biography", "Y Bywgraffiadur Cymreig"), t="BERNARD (died 1148), bishop of S. Davids",

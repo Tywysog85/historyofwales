@@ -96,7 +96,7 @@ _c("sp-gt-lionsrl", "British & Irish Lions, 2010", "Alfie honoured by Rugby Leag
 LONG["gareth-thomas-rugby"] = dict(
     figs={
         "brewery": fig("Brewery Field main stand-geograph-1606369.jpg", "Mick Lobb", SA2,
-                       "The grandstand at the Brewery Field, Bridgend, home of Bridgend RFC, the club where Gareth Thomas began and which he captained to the Welsh title in 2003 (photographed 2009)",
+                       "The grandstand at the Brewery Field, Bridgend, home of Bridgend RFC, the club where Gareth Thomas began and which he captained to the Welsh Premier Division title in 2003 (photographed 2009)",
                        "Yr eisteddle ar Gae’r Bragdy, Pen-y-bont ar Ogwr, cartref Clwb Rygbi Pen-y-bont, y clwb lle dechreuodd Gareth Thomas ac y bu’n gapten arno pan enillodd bencampwriaeth Cymru yn 2003 (llun 2009)", 640, 480),
         "stadium": fig("Millennium Stadium - Stadiwm y Mileniwm (8062048904).jpg", "Peter Broster", BY2,
                        "The Millennium Stadium in Cardiff, where Gareth Thomas captained Wales to an 11–9 win over England in February 2005 and where Wales won the Grand Slam that March",

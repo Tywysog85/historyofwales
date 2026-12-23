@@ -469,7 +469,7 @@ ADD["event:The great revival"] = dict(
         "## The Collier’s Son of Bwlchmynydd",
         "Evan Roberts himself was born at Island House, Bwlchmynydd, Loughor, the son of Henry and Hannah Roberts. Some have believed that the revival he led also helped the growth of the young Labour movement in Wales between 1904 and 1914.[[cite:f33c-dwb-evanroberts]]",
         "## The Quiet Years",
-        "In 1906, worn out by the long months of meetings, Evan Roberts went to stay at Leicester in the home of Mrs Jessie Penn-Lewis, and lived for a short time in London. From then on he kept away from public life, though he came back to take part in meetings in Wales now and then between 1925 and 1930. At Leicester he published a booklet, Gwasanaeth a milwriaeth ysbrydol, spiritual service and warfare, in 1912. Friends cared for him at Porthcawl and at Rhiwbina, Cardiff, where he died in 1951.[[cite:f33c-dwb-evanroberts]] The young collier who had prayed thirteen years for revival lies at Moriah, in the town where it began.",
+        "In 1906, worn out by the long months of meetings, Evan Roberts went to stay at Leicester in the home of Mrs Jessie Penn-Lewis, and lived for a short time in London. From then on he kept away from public life, though he came back to take part in meetings in Wales now and then between 1925 and 1930. At Leicester he published a booklet, Gwasanaeth a milwriaeth ysbrydol, spiritual service and warfare, in 1912. Friends cared for him at Porthcawl and at Rhiwbina, Cardiff, where he died in 1951.[[cite:f33c-dwb-evanroberts]] The young collier who had prayed thirteen years for revival lies at Moriah, in the town where he began his mission.",
     ],
     cy=[
         "## Llosgfynydd Ceinewydd",
@@ -477,7 +477,7 @@ ADD["event:The great revival"] = dict(
         "## Mab y glöwr o Fwlchmynydd",
         "Ganed Evan Roberts ei hun yn Island House, Bwlchmynydd, Casllwchwr, mab Henry a Hannah Roberts. Credodd rhai i’r diwygiad a arweiniodd helpu hefyd dwf y mudiad Llafur ifanc yng Nghymru rhwng 1904 a 1914.[[cite:f33c-dwb-evanroberts]]",
         "## Y blynyddoedd tawel",
-        "Yn 1906, wedi blino ar fisoedd hir y cyfarfodydd, aeth Evan Roberts i aros yng Nghaerlŷr yng nghartref Mrs Jessie Penn-Lewis, a byw am gyfnod byr yn Llundain. O hynny allan cadwodd draw o fywyd cyhoeddus, er iddo ddod yn ôl i gymryd rhan mewn cyfarfodydd yng Nghymru o bryd i’w gilydd rhwng 1925 a 1930. Yng Nghaerlŷr cyhoeddodd lyfryn, Gwasanaeth a milwriaeth ysbrydol, yn 1912. Gofalodd cyfeillion amdano ym Mhorthcawl ac yn Rhiwbeina, Caerdydd, lle bu farw yn 1951.[[cite:f33c-dwb-evanroberts]] Mae’r glöwr ifanc a weddïodd dair blynedd ar ddeg am ddiwygiad yn gorwedd ym Moriah, yn y dref lle dechreuodd.",
+        "Yn 1906, wedi blino ar fisoedd hir y cyfarfodydd, aeth Evan Roberts i aros yng Nghaerlŷr yng nghartref Mrs Jessie Penn-Lewis, a byw am gyfnod byr yn Llundain. O hynny allan cadwodd draw o fywyd cyhoeddus, er iddo ddod yn ôl i gymryd rhan mewn cyfarfodydd yng Nghymru o bryd i’w gilydd rhwng 1925 a 1930. Yng Nghaerlŷr cyhoeddodd lyfryn, Gwasanaeth a milwriaeth ysbrydol, yn 1912. Gofalodd cyfeillion amdano ym Mhorthcawl ac yn Rhiwbeina, Caerdydd, lle bu farw yn 1951.[[cite:f33c-dwb-evanroberts]] Mae’r glöwr ifanc a weddïodd dair blynedd ar ddeg am ddiwygiad yn gorwedd ym Moriah, yn y dref lle dechreuodd ei genhadaeth.",
     ],
 )
 
