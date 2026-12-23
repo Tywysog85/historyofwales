@@ -122,7 +122,7 @@ Done entries (with live addresses) moved word for word to `notes/archive/coflein
 - [x] Aberconwy House (Conwy): merchant's house (/en/places/aberconwy-house, 16 Dec)
 - [x] Tudor Merchant's House, Tenby (Pembrokeshire): merchant's house (/en/places/tudor-merchants-house-tenby, 21 Dec)
 - [x] Llanerchaeron (Ceredigion): estate (/en/places/llanerchaeron, 21 Dec)
-- [ ] Hafod Estate (Ceredigion): estate of Thomas Johnes
+- [x] Hafod Estate (Ceredigion): estate of Thomas Johnes (already had a page: /en/places/hafod, checked 23 Dec)
 - [ ] Nanteos (Ceredigion): mansion
 - [ ] Aberglasney (Carmarthenshire): house and gardens
 - [ ] Gregynog (Powys): house and press
