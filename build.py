@@ -766,7 +766,7 @@ def news_item(n, big=False):
     k = len(news_pages(d, link, te))
     # on the home page a grouped line says how many pages it brings and opens the list of them (outside navigation review, Ifan 28 Nov 2026)
     more = "" if big or k < 2 else f'<a class="n-more" href="{"whatsnew.html" if n in WN.NEWS[:WN_LATEST] else _wn_part(d)}#n-{link[:-5]}">{bi(f"See all {k} pages in this update", f"Gweld pob un o’r {k} tudalen yn y diweddariad hwn")} →</a>'
-    return (f'<li class="news-item{" has-pic" if pic else ""}" data-date="{d}"{f" id={chr(34)}n-{link[:-5]}{chr(34)}" if big else ""}><a href="{link}">{pic}<span class="n-date">{bi(_news_date(d), _news_date(d, True))}</span>'
+    return (f'<li class="news-item{" has-pic" if pic else ""}" data-date="{d}" data-nid="{e(link)}"{f" id={chr(34)}n-{link[:-5]}{chr(34)}" if big else ""}><a href="{link}">{pic}<span class="n-date">{bi(_news_date(d), _news_date(d, True))}</span>'
             f'<span class="n-t">{bi(te, tc)}</span>' + (f'<span class="n-s">{bi(se, sc)}</span>' if big else "") + "</a>" + (news_group(link, d, te) if big else more) + "</li>")
 
 
@@ -933,7 +933,7 @@ def nav(active="", skip="#main", home=False):
             f'<button type="button" class="search-btn" data-search aria-label="Search‖Chwilio">{SEARCH_SVG}<span class="sb-l" aria-hidden="true">{bi("Search", "Chwilio")}</span><span class="sb-ph" aria-hidden="true">{bi("Search people, places, dates…", "Chwilio pobl, lleoedd, dyddiadau…")}</span></button>'
             f'<noscript><a class="search-btn" href="browse.html" aria-label="Browse every page, A to Z‖Pori pob tudalen, A i Y">{SEARCH_SVG}</a></noscript>'
              '<div class="lang" role="group" aria-label="Language‖Iaith"><button type="button" id="lang-en" aria-pressed="true">EN</button><button type="button" id="lang-cy" aria-pressed="false">CY</button></div>'
-            f'<a class="menu-btn" id="menu-btn" href="browse.html" aria-controls="menu" aria-label="Menu‖Dewislen" data-news="{WN.NEWS[0][0]}"><span class="bars" aria-hidden="true"><i></i><i></i></span>{bi("Menu", "Dewislen")}</a></div></nav>'
+            f'<a class="menu-btn" id="menu-btn" href="browse.html" aria-controls="menu" aria-label="Menu‖Dewislen" data-news="{WN.NEWS[0][0]}" data-news-id="{e(WN.NEWS[0][5])}"><span class="bars" aria-hidden="true"><i></i><i></i></span>{bi("Menu", "Dewislen")}</a></div></nav>'
             f'<div class="menu" id="menu" hidden><div class="wrap"><ul class="menu-big">{big}</ul><div class="menu-side"><div class="menu-groups">{more}</div>'
             f'<p class="menu-note">{bi("230,000 years of history, in English and Cymraeg.", "230,000 o flynyddoedd o hanes, yn Gymraeg ac yn Saesneg.")}</p></div>'
             # Ifan, 30 Nov 2026: the newsletter, Support the Site and Diolch at the very bottom of the Menu too, same order as the footer

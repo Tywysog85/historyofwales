@@ -267,7 +267,8 @@
   function recent() { try { var r = JSON.parse(localStorage.getItem(RECENT) || "[]"); return Array.isArray(r) ? r : []; } catch (e) { return []; } }
   /* Remember this page (address and title, on this device only) so it can be offered next time search opens. */
   (function () {
-    var p = location.pathname, t = String(document.title || "").split(" · ")[0].trim();
+    /* only the site's own name at the very end is taken off; the rest of the title stays, " · " and all (review list 9, no. 227) */
+    var p = location.pathname, t = String(document.title || "").replace(/\s*·\s*(History of Wales|Hanes Cymru)\s*$/, "").trim();
     if (!t || p === "/" || p === "/cy/" || /^\/(cy\/)?(index\.html)?$/.test(p) || /^(Page not found|Heb ddod o hyd)/.test(t) || !document.querySelector("h1")) return;
     var r = recent().filter(function (x) { return x && x.p !== p; });
     r.unshift({ p: p, t: t });
@@ -423,7 +424,9 @@
       box.addEventListener("click", function (ev) { var kb = ev.target.closest("[data-kf]"); if (kb) { kf = kb.getAttribute("data-kf"); render(); inp.focus(); return; } var chip = ev.target.closest("[data-q]"); if (chip) { inp.value = chip.getAttribute("data-q"); inp.focus(); render(); return; } if (ev.target === box || ev.target.closest(".sx-close")) close(); else if (ev.target.closest(".sx-list a")) { logQ(); setTimeout(close, 0); } });
       /* Keep keyboard focus inside the search box while it is open: Tab and Shift+Tab go round its own controls. */
       box.addEventListener("keydown", function (ev) {
-        if (ev.key === "Escape") { ev.preventDefault(); close(); return; }
+        /* Escape closes only the top window, search, and focus goes back to where it was; it goes no further, so a chapter or the
+           Menu underneath stays open until a second Escape (review list 9, 2nd list no. 11) */
+        if (ev.key === "Escape") { ev.preventDefault(); ev.stopPropagation(); close(); return; }
         if (ev.key !== "Tab") return;
         var t = tabbables(); if (!t.length) return;
         var i = t.indexOf(document.activeElement);

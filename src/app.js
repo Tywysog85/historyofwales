@@ -769,7 +769,8 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     try { if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(done, failed); else failed(); } catch (e) { failed(); }
   }
   document.addEventListener("keydown", function (ev) {
-    if (ev.key === "Escape") closeChapter();
+    /* only the top window closes: not when search or the Menu is open over the chapter, or something above has taken this Escape (review list 9, 2nd list no. 11) */
+    if (ev.key === "Escape" && !ev.defaultPrevented) { var sxo = document.querySelector(".sx"), mno = document.getElementById("menu"); if (!(sxo && !sxo.hidden) && !(mno && !mno.hidden && !ov.contains(mno))) closeChapter(); }
     if (ev.key === "Tab" && !ov.hidden) {
       var f = $$("button, a[href]", ov); if (!f.length) return;
       var first = f[0], last = f[f.length - 1];
