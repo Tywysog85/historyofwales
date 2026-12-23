@@ -332,6 +332,8 @@ LONG["tre-wallter-llwyd-and-the-tombs-of-mathry"] = _page([
      "-> town-st-davids.html | Tyddewi"),
     ("-> town-fishguard.html | Fishguard",
      "-> town-fishguard.html | Abergwaun"),
+    ("-> place-inscribed-stones-of-sealyham-and-llangwarren.html | The Inscribed Stones of Sealyham, Llangwarren and Mathry",
+     "-> place-inscribed-stones-of-sealyham-and-llangwarren.html | Meini Arysgrifedig Sealyham, Llangwarren a Mathri"),
     ("-> person-teilo.html | Saint Teilo",
      "-> person-teilo.html | Sant Teilo"),
     ("-> person-dyfrig.html | Saint Dyfrig",

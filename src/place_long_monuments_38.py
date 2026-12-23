@@ -388,6 +388,8 @@ LONG["devils-quoits-of-stackpole"] = _page([
      "-> person-gerallt-gymro.html | Gerallt Gymro"),
     ("-> person-teilo.html | Saint Teilo",
      "-> person-teilo.html | Sant Teilo"),
+    ("-> place-penally-cross-knightston-and-llan.html | The Penally Cross, the Knightston Stone and Llan",
+     "-> place-penally-cross-knightston-and-llan.html | Croes Penalun, Maen Knightston a Llan"),
     ("-> town-pembroke.html | The Town of Pembroke",
      "-> town-pembroke.html | Tref Penfro"),
 ])

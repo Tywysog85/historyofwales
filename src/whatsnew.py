@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-23", "The Inscribed Stones of Sealyham and Maenclochog, and the Penally Cross", "Meini Arysgrifedig Sealyham a Maenclochog, a Chroes Penalun",
+     "More Monuments of Wales from Pembrokeshire: the Latin and ogham stones of Hogtivis at Sealyham and Tigernacus at Llangwarren, the stones of the sons of Cavetus at Maenclochog with the crosses of Morvil and Velindre, and the carved cross of Penally with the Knightston stone and the Llan burial chamber.",
+     "Rhagor o Henebion Cymru o Sir Benfro: meini Lladin ac ogam Hogtivis yn Sealyham a Tigernacus yn Llangwarren, meini meibion Cavetus ym Maenclochog gyda chroesau Morfil a Felindre, a chroes gerfiedig Penalun gyda maen Knightston a siambr gladdu Llan.",
+     "place-penally-cross-knightston-and-llan.html"),
     ("2026-12-23", "The Crosses of Eglwyswrw, Crymych and the Ogham Stones of Cilgerran", "Croesau Eglwyswrw, Crymych a Meini Ogam Cilgerran",
      "More Monuments of Wales from north Pembrokeshire: the pillar crosses of Tre-Bwlch and the Cilgwyn stone below Preseli, the stones and crosses of Crymych, Glandwr and Boncath, and the ogham stones of Trenegussus at Cilgerran and Nettasagrus at Bridell.",
      "Rhagor o Henebion Cymru o ogledd Sir Benfro: croesau piler Tre-Bwlch a maen Cilgwyn dan y Preseli, meini a chroesau Crymych, Glandŵr a Boncath, a meini ogam Trenegussus yng Nghilgerran a Nettasagrus ym Mridell.",
