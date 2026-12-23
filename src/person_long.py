@@ -149,6 +149,9 @@ def grow(short):
     _five.weave(LONG, "person", "src/person_long_*.py")  # pages rewoven into one story (src/woven_*.py)
     import woven_sd12b as _w12b  # Briog pictures in the text (five.weave carries no figs)
     LONG["briog"]["figs"] = dict(LONG["briog"].get("figs") or {}, **_w12b.FIGS)
+    import woven_sd13b as _w13b  # Clara Novello Davies and Cranogwen pictures in the text
+    for _k in ("clara-novello-davies", "cranogwen"):
+        LONG[_k]["figs"] = dict(LONG[_k].get("figs") or {}, **_w13b.FIGS)
     import person_pics_sport as _pps  # pictures through the sports people's stories (Ifan, 14 Dec 2026)
     _pps.place(LONG)
     import person_pics_n01 as _pp1  # pictures in the text, night 1 (15 Dec 2026): 40 more people
