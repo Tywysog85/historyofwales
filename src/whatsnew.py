@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-23", "Gwern y Cleppa, Garn Wen and Garn Turne", "Gwern y Cleppa, Garn Wen a Garn Turne",
+     "More Monuments of Wales: the Gwern y Cleppa long barrow in the old park of Ifor Hael, the row of Garn Wen tombs above Goodwick with the Pen-rhiw chamber, and Garn Turne with its neighbours at Wolfscastle.",
+     "Rhagor o Henebion Cymru: hirgrug Gwern y Cleppa yn hen barc Ifor Hael, rhes beddrodau Garn Wen uwchben Wdig gyda siambr Pen-rhiw, a Garn Turne a’i chymdogion yng Nghas-blaidd.",
+     "place-gwern-y-cleppa-long-barrow.html"),
     ('2026-12-23', 'Cynan: the Page Has Grown', 'Cynan: Mae’r Dudalen wedi Tyfu', 'The page on Cynan, Albert Evans-Jones, has grown into a full story: the Pwllheli boy, the war poems, Mab y Bwthyn, three Crowns and a Chair, and twice Archdruid.', 'Mae’r dudalen am Cynan, Albert Evans-Jones, wedi tyfu’n stori lawn: bachgen Pwllheli, cerddi’r rhyfel, Mab y Bwthyn, tair Coron a Chadair, a dwywaith yn Archdderwydd.', 'person-cynan.html'),
     ('2026-12-23', 'Saint Clydog: the Page Has Grown', 'Sant Clydog: Mae’r Dudalen wedi Tyfu', 'The page on Saint Clydog has grown into a full story: the grandson of Brychan, king of Ewias, slain by the Monnow, and the church of Clodock where his oxen stopped.', 'Mae’r dudalen am Sant Clydog wedi tyfu’n stori lawn: ŵyr Brychan, brenin Ewias, a laddwyd ar lan Mynwy, ac eglwys Merthyr Clydog lle safodd ei ychen.', 'person-clydog.html'),
     ('2026-12-23', 'Cynan Garwyn: the Page Has Grown', 'Cynan Garwyn: Mae’r Dudalen wedi Tyfu', 'The page on Cynan Garwyn has grown into a full story: the king of Powys, son of Brochwel, Taliesin’s praise song and his gifts to Saint Beuno.', 'Mae’r dudalen am Gynan Garwyn wedi tyfu’n stori lawn: brenin Powys, mab Brochwel, cân fawl Taliesin a’i roddion i Sant Beuno.', 'person-cynan-garwyn.html'),
