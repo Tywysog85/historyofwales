@@ -77,7 +77,7 @@ P = [
  "|| In ogham | VOTECORIGAS",
  "|| In English | The memorial of Voteporix the Protector",
  "|| Where to see it | Carmarthenshire Museum, Abergwili",
- "Voteporix is the name of a king of Dyfed. Gildas, writing in the sixth century, addressed a Vortiporius as ruler of the Demetae, the people of Dyfed, and the line of the kings of Dyfed in the Welsh genealogies has a Guortepir in the same place. Many have seen in this stone the grave of that king, and the stone itself speaks plainly of a great man: Protector was a title of honour of the late Roman world, given to the officers of the emperor’s guard. Here, at the end of the empire, a king in Dyfed bore it proudly, and his people wrote it in two alphabets: Voteporix in Latin and Votecorix, the Irish form of his name, in ogham.[[cite:st-voteporix,st-cofgar]]",
+ "Voteporix is the name of a king of Dyfed. Gildas, writing in the sixth century, addressed a Vortiporius as ruler of the Demetae, the people of Dyfed, and the line of the kings of Dyfed in the Welsh genealogies has a Guortepir in the same place. Many have seen in this stone the grave of that king, and the stone itself speaks plainly of a great man: Protector was a title of honour of the late Roman world, given to the officers of the emperor’s guard. Here, at the end of the empire, a king in Dyfed bore it proudly, and his people wrote it in two alphabets: Voteporix in Latin and Votecorigas, the Irish form of the name, in ogham. The stone is Gwrthefyr’s (Vortipor’s) by tradition.[[cite:st-voteporix,st-cofgar]]",
  "!! voteporix",
  "!! votecorigas",
  "Miss Bowen Jones gave the stone to the Carmarthenshire Museum on 18 September 1921. It is kept there still, at the old palace of the bishops at Abergwili.",

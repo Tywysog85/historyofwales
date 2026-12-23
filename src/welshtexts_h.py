@@ -760,7 +760,7 @@ PAGES["sion-eos"] = dict(pEn=[
     "|| Form | a cywydd elegy",
     "Siôn Eos, Siôn the Nightingale, was a harpist in the later fifteenth century. He was hanged at Chirk for killing a man in a tavern brawl.[[cite:fin3-chester-eos]] In the poem Dafydd ab Edmwnd asks why the law of Hywel Dda was not granted to Siôn in the lordship of Chirk.[[cite:cw-eos-ws]]",
     "## Two for one",
-    "His friend Dafydd ab Edmwnd, the poet who won the chair at the Carmarthen eisteddfod of 1451, made his elegy. It opens with the wrong of it: two lives lost for one chance quarrel, when it would have been better to lose one man than two. Siôn’s weight in gold had been offered for his life.[[cite:cw-eos-ws,g31-dwb-edmwnd]]",
+    "His friend Dafydd ab Edmwnd, the poet who won the chair at the Carmarthen eisteddfod, traditionally dated to 1451, made his elegy. It opens with the wrong of it: two lives lost for one chance quarrel, when it would have been better to lose one man than two. Siôn’s weight in gold had been offered for his life.[[cite:cw-eos-ws,g31-dwb-edmwnd]]",
     "!! cw-eos-law",
     "## The music broken",
     "Siôn’s death was a loss to all the learning of the harp. Dafydd hears it in the harp itself: the string is broken, the measure is broken, the school of descant is broken.[[cite:cw-eos-ws]]",
@@ -774,7 +774,7 @@ PAGES["sion-eos"] = dict(pEn=[
     "|| Ffurf | cywydd marwnad",
     "Telynor yn ail hanner y bymthegfed ganrif oedd Siôn Eos. Fe’i crogwyd yn y Waun am ladd dyn mewn ffrwgwd mewn tafarn.[[cite:fin3-chester-eos]] Yn y gerdd mae Dafydd ab Edmwnd yn gofyn pam na roddwyd cyfraith Hywel Dda i Siôn yn arglwyddiaeth y Waun.[[cite:cw-eos-ws]]",
     "## Dau am un",
-    "Ei gyfaill Dafydd ab Edmwnd, y bardd a enillodd y gadair yn eisteddfod Caerfyrddin 1451, a luniodd ei farwnad. Mae’n agor gyda’r cam: dau fywyd wedi’u colli am un ffrae ddamweiniol, pan fyddai’n well colli un gŵr na dau. Cynigiwyd pwysau Siôn mewn aur am ei fywyd.[[cite:cw-eos-ws,g31-dwb-edmwnd]]",
+    "Ei gyfaill Dafydd ab Edmwnd, y bardd a enillodd y gadair yn eisteddfod Caerfyrddin, a ddyddir yn draddodiadol i 1451, a luniodd ei farwnad. Mae’n agor gyda’r cam: dau fywyd wedi’u colli am un ffrae ddamweiniol, pan fyddai’n well colli un gŵr na dau. Cynigiwyd pwysau Siôn mewn aur am ei fywyd.[[cite:cw-eos-ws,g31-dwb-edmwnd]]",
     "!! cw-eos-law",
     "## Y gerdd wedi torri",
     "Bu marw Siôn yn golled i holl ddysg y delyn. Mae Dafydd yn ei glywed yn y delyn ei hun: torrwyd y tant, torrwyd y mesur, torrwyd ysgol y desgant.[[cite:cw-eos-ws]]",
@@ -926,8 +926,9 @@ _LLGOCH = (B, "Dafydd Johnston (ed.)", "Gwaith Llywelyn Goch ap Meurig Hen", "Un
            "Every poem of Llywelyn Goch, with the elegy for Lleucu Llwyd.", "Pob cerdd gan Lywelyn Goch, gyda marwnad Lleucu Llwyd.")
 _LEWYS = (B, "Dafydd Johnston (ed.)", "Gwaith Lewys Glyn Cothi", "University of Wales Press, 1995",
           "The standard edition of Lewys’s poems.", "Golygiad safonol cerddi Lewys.")
-_CENT = (B, "M. Paul Bryant-Quinn (ed.)", "Gwaith Siôn Cent", "University of Wales Centre for Advanced Welsh and Celtic Studies, 2004",
-         "The poems that can safely be called Siôn Cent’s.", "Y cerddi y gellir yn ddiogel eu galw’n waith Siôn Cent.")
+_CENT = (B, "M. Paul Bryant-Quinn (ed.)", "Apocryffa Siôn Cent", "University of Wales Centre for Advanced Welsh and Celtic Studies, 2004",
+         "A scholarly edition of poems attributed to Siôn Cent that cannot be accepted into the canon of his authentic works.",
+         "Golygiad ysgolheigaidd o gerddi a briodolir i Siôn Cent nad oes modd eu derbyn i ganon ei waith dilys.")
 _EDMWND = (B, "Thomas Roberts (ed.)", "Gwaith Dafydd ab Edmwnd", "Bangor, 1914",
            "Dafydd’s poems, with the elegy for Siôn Eos.", "Cerddi Dafydd, gyda marwnad Siôn Eos.")
 _ALED = (B, "T. Gwynn Jones (ed.)", "Gwaith Tudur Aled", "two volumes, 1926",
