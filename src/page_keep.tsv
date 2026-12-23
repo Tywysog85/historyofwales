@@ -945,6 +945,7 @@ cy/erthyglau/cymru-yn-erbyn-rhufain	9955	26	1	0	0	470	17	1	52	57
 cy/erthyglau/cymru-yn-y-rhyfel	9631	24	0	0	0	581	13	1	64	69
 cy/erthyglau/cymry-a-newidiodd-y-byd	13160	26	1	0	0	586	16	1	63	74
 cy/erthyglau/cymry-gwersyll-stanley	6326	30	0	0	0	349	6	1	49	42
+cy/erthyglau/cymry-lerpwl	5301	24	0	0	0	379	12	1	50	43
 cy/erthyglau/cynffig-dan-y-tywod	7885	26	0	0	0	349	6	1	65	28
 cy/erthyglau/darganfod-arch-y-cyfamod	5277	23	0	0	0	144	9	1	23	14
 cy/erthyglau/darganfod-artorius-rex	6060	27	0	0	0	195	9	1	27	22
@@ -1051,6 +1052,7 @@ cy/erthyglau/llwyau-caru	4549	23	0	0	0	152	8	1	26	14
 cy/erthyglau/llyfr-llandaf-a-i-straeon	5920	27	0	0	0	179	9	1	24	19
 cy/erthyglau/llyfr-silin	5974	28	0	0	0	295	8	1	44	30
 cy/erthyglau/llyfrau-cyfraith-lladin	5384	25	1	0	0	199	9	1	35	17
+cy/erthyglau/llyfrgell-gladstone-penarlag	4787	25	0	0	0	314	7	1	51	30
 cy/erthyglau/llyfrgell-hengwrt	5782	27	0	0	0	315	10	1	73	16
 cy/erthyglau/llyr-a-i-ferched	5079	24	0	0	0	234	8	1	44	20
 cy/erthyglau/llythrennau-coll-y-gymraeg	5689	26	0	0	0	377	12	1	47	46
@@ -1167,6 +1169,7 @@ cy/erthyglau/tyrau-crwn-nant-y-glo	7278	29	0	0	0	544	5	1	77	63
 cy/erthyglau/unconquered	10248	24	0	0	0	419	9	1	49	47
 cy/erthyglau/welsh-not	7409	30	6	0	0	239	10	1	21	32
 cy/erthyglau/welsh-revival	7087	26	2	0	0	360	9	1	32	48
+cy/erthyglau/william-marshal-a-i-bum-mab	6664	29	1	0	0	435	13	1	52	57
 cy/erthyglau/william-hall	6359	26	2	0	0	376	12	1	65	33
 cy/erthyglau/william-probert-cyfreithiau	4627	27	0	0	0	171	6	1	35	11
 cy/erthyglau/william-wallace-a-r-brythoniaid	4442	24	1	0	0	115	6	1	16	12
@@ -1495,7 +1498,7 @@ cy/lleoedd/halkyn-castle	3406	19	0	0	6	167	10	1	33	12
 cy/lleoedd/harlech	11567	50	1	0	9	651	29	1	77	80
 cy/lleoedd/harolds-stones-trellech	4119	27	0	0	7	259	10	1	36	29
 cy/lleoedd/haverfordwest-castle	9783	38	0	0	10	537	11	1	70	63
-cy/lleoedd/hawarden-old-castle	6816	26	0	0	10	345	9	1	52	35
+cy/lleoedd/hawarden-old-castle	6852	28	0	0	10	345	10	1	52	35
 cy/lleoedd/hay-castle	6638	34	0	0	10	410	10	1	65	42
 cy/lleoedd/hay-tump	3724	23	0	0	10	192	10	1	39	13
 cy/lleoedd/hen-domen	6031	28	0	0	10	343	10	1	64	27
@@ -2721,6 +2724,7 @@ cy/pobl/gwenwynwyn	8472	37	0	0	5	340	64	1	40	43
 cy/pobl/gwerful-mechain	5693	25	0	0	3	259	36	1	37	28
 cy/pobl/gwerthefyr-fendigaid	3140	22	1	0	4	120	14	1	25	8
 cy/pobl/gwilym-davies	5158	27	3	0	7	243	16	1	47	19
+cy/pobl/gwilym-hiraethog	4943	30	0	0	4	219	16	1	44	15
 cy/pobl/gwilym-hiraethog	4956	30	0	0	4	219	16	1	44	15
 cy/pobl/gwladus-ddu	6114	32	4	0	10	253	21	1	45	23
 cy/pobl/gwladys	5368	32	0	0	3	139	90	1	15	19
@@ -2765,7 +2769,7 @@ cy/pobl/helig	7084	30	1	0	1	226	13	1	38	20
 cy/pobl/henry-jones	7323	23	0	0	3	395	16	1	77	29
 cy/pobl/henry-morgan	5418	25	0	0	4	155	26	1	31	10
 cy/pobl/henry-morton-stanley	3258	24	1	0	1	114	26	1	18	11
-cy/pobl/henry-richard	3425	32	1	0	4	114	24	1	12	15
+cy/pobl/henry-richard	3519	33	1	0	4	114	25	1	12	15
 cy/pobl/henry-somerset-worcester	6569	34	3	0	3	383	19	1	78	29
 cy/pobl/henry-v	3468	30	1	0	4	116	21	1	12	16
 cy/pobl/henry-vaughan	6590	43	1	0	4	263	20	1	40	27
@@ -2924,7 +2928,7 @@ cy/pobl/llywelyn-ap-gruffudd	15858	71	3	0	8	537	150	1	61	67
 cy/pobl/llywelyn-ap-gruffudd-fychan	10121	31	0	0	5	523	18	1	62	66
 cy/pobl/llywelyn-ap-seisyll	6995	34	0	0	3	242	57	1	30	28
 cy/pobl/llywelyn-bren	9278	39	1	0	6	459	28	1	58	57
-cy/pobl/llywelyn-fawr	13797	63	1	0	7	486	133	1	40	71
+cy/pobl/llywelyn-fawr	13953	64	1	0	7	486	134	1	40	71
 cy/pobl/llywelyn-sant	3557	13	2	0	1	135	13	1	16	16
 cy/pobl/llywelyn-sion	2731	19	2	0	3	106	19	1	24	6
 cy/pobl/lord-davies-llandinam	5047	27	4	0	7	268	16	1	48	24
@@ -5574,6 +5578,7 @@ en/long-reads/gentry-houses	5632	22	0	0	0	289	11	1	53	25
 en/long-reads/gerald-description-of-wales	6058	26	0	0	0	153	9	1	31	10
 en/long-reads/gesail-gyfarch-stone	6667	26	0	0	0	234	10	1	58	10
 en/long-reads/gilwern-llanelly-hill	5593	25	0	0	0	162	7	1	30	13
+en/long-reads/gladstones-library-hawarden	4973	25	0	0	0	314	7	1	51	30
 en/long-reads/glastonbury-grave-1191	5518	25	0	0	0	158	8	1	23	15
 en/long-reads/glyndwr	6255	23	0	0	0	268	6	1	32	31
 en/long-reads/glyndwr-war	16656	34	0	0	0	894	18	1	97	113
@@ -5766,6 +5771,7 @@ en/long-reads/the-daffodil	4334	22	1	0	0	127	8	1	21	11
 en/long-reads/the-holy-kingdom	5759	26	0	0	0	148	7	1	20	16
 en/long-reads/the-leek	4563	24	6	0	0	120	9	1	17	12
 en/long-reads/the-welsh-harp	5188	25	2	0	0	170	9	1	24	17
+en/long-reads/the-welsh-in-liverpool	5590	24	0	0	0	379	12	1	50	43
 en/long-reads/thirteen-shires-in-verse	5018	25	0	0	0	178	9	1	40	10
 en/long-reads/thirteen-treasures	8749	34	0	0	0	347	19	1	43	38
 en/long-reads/timber-houses-powys	6431	24	0	0	0	180	8	1	28	17
@@ -5813,6 +5819,7 @@ en/long-reads/welsh-revival	7202	26	2	0	0	360	9	1	32	48
 en/long-reads/welsh-surnames	6017	28	1	0	0	251	7	1	43	23
 en/long-reads/what-if-wales-kept-its-wealth	9882	26	0	0	0	500	10	1	58	59
 en/long-reads/when-did-wales-become-a-country	8983	27	0	0	0	374	11	1	45	42
+en/long-reads/william-marshal-and-his-five-sons	6987	29	1	0	0	435	13	1	52	57
 en/long-reads/william-hall	6342	26	2	0	0	376	12	1	65	33
 en/long-reads/william-probert-ancient-laws	5150	27	0	0	0	171	6	1	35	11
 en/long-reads/wilson-blackett	5148	24	0	0	0	123	6	1	17	12
@@ -6218,6 +6225,7 @@ en/people/gwenwynwyn	9107	37	0	0	5	340	64	1	40	43
 en/people/gwerful-mechain	6450	25	0	0	3	259	36	1	37	28
 en/people/gwerthefyr-fendigaid	3495	22	1	0	4	120	14	1	25	8
 en/people/gwilym-davies	5468	27	3	0	7	243	16	1	47	19
+en/people/gwilym-hiraethog	5663	30	0	0	4	219	16	1	44	15
 en/people/gwilym-hiraethog	5661	30	0	0	4	219	16	1	44	15
 en/people/gwladus-ddu	6638	32	4	0	10	253	21	1	45	23
 en/people/gwladys	5759	32	0	0	3	139	90	1	15	19
@@ -6262,7 +6270,7 @@ en/people/helig	7572	30	1	0	1	226	13	1	38	20
 en/people/henry-jones	7957	23	0	0	3	395	16	1	77	29
 en/people/henry-morgan	5709	25	0	0	4	155	26	1	31	10
 en/people/henry-morton-stanley	3378	24	1	0	1	114	26	1	18	11
-en/people/henry-richard	3668	32	1	0	4	114	24	1	12	15
+en/people/henry-richard	3762	33	1	0	4	114	25	1	12	15
 en/people/henry-somerset-worcester	7053	34	3	0	3	383	19	1	78	29
 en/people/henry-v	3667	30	1	0	4	116	21	1	12	16
 en/people/henry-vaughan	6935	43	1	0	4	263	20	1	40	27
@@ -6421,7 +6429,7 @@ en/people/llywelyn-ap-gruffudd	17247	71	3	0	8	537	150	1	61	67
 en/people/llywelyn-ap-gruffudd-fychan	10590	31	0	0	5	523	18	1	62	66
 en/people/llywelyn-ap-seisyll	7834	34	0	0	3	242	57	1	30	28
 en/people/llywelyn-bren	9850	39	1	0	6	459	28	1	58	57
-en/people/llywelyn-fawr	15053	63	1	0	7	486	133	1	40	71
+en/people/llywelyn-fawr	15197	64	1	0	7	486	134	1	40	71
 en/people/llywelyn-sant	3849	13	2	0	1	135	13	1	16	16
 en/people/llywelyn-sion	2911	19	2	0	3	106	19	1	24	6
 en/people/lord-davies-llandinam	5400	27	4	0	7	268	16	1	48	24
@@ -7068,7 +7076,7 @@ en/places/halkyn-castle	3608	19	0	0	6	167	10	1	33	12
 en/places/harlech	11987	50	1	0	9	651	29	1	77	80
 en/places/harolds-stones-trellech	4218	27	0	0	7	259	10	1	36	29
 en/places/haverfordwest-castle	10300	38	0	0	10	537	11	1	70	63
-en/places/hawarden-old-castle	7122	26	0	0	10	345	9	1	52	35
+en/places/hawarden-old-castle	7161	28	0	0	10	345	10	1	52	35
 en/places/hay-castle	6780	34	0	0	10	410	10	1	65	42
 en/places/hay-tump	3855	23	0	0	10	192	10	1	39	13
 en/places/hen-domen	6356	28	0	0	10	343	10	1	64	27
