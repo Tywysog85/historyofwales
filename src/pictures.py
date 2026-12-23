@@ -458,6 +458,12 @@ EXTRA = {
            "Caerau hillfort and the ruined church of St Mary, on the hill above Ely in west Cardiff", "Bryngaer Caerau ac adfail eglwys y Santes Fair, ar y bryn uwchben Trelái yng ngorllewin Caerdydd"),
     "Frongoch Internment Camp Memorial and field, Gwynedd 2026 05.jpg": ("Llywelyn2000", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",
            "The memorial and the camp field at Frongoch, near Bala, in 2026", "Y gofeb a chae’r gwersyll yn Frongoch, ger y Bala, yn 2026"),
+    "Welsh Presbyterian Church, Princes Road, Liverpool (2).JPG": ("Rept0n1x", "CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0/",
+           "The Welsh chapel on Princes Road, Toxteth, Liverpool", "Capel y Cymry yn Princes Road, Toxteth, Lerpwl"),
+    "William Marshal, First Earl of Pembroke, in the Temple Church - geograph.org.uk - 8094569.jpg": ("Marathon", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+           "The effigy of William Marshal, Earl of Pembroke, in the Temple Church, London", "Delw William Marshal, Iarll Penfro, yn Eglwys y Deml, Llundain"),
+    "Llyfrgell Sant Deiniol and Gladstone's Library Hawarden Penarlâg 10.JPG": ("Llywelyn2000", "CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0/",
+           "Gladstone’s Library, Hawarden, in its red sandstone", "Llyfrgell Gladstone, Penarlâg, yn ei thywodfaen coch"),
     # The seven discoveries of 22 December 2026 (src/lr_rossett_villa.py and the six beside it, all built with src/lrkit.py)
     "Pulford Brook - geograph.org.uk - 4273300.jpg": ("Dave Dunford", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
            "Pulford Brook, beside the Roman villa at Rossett", "Nant Pulford, wrth y fila Rufeinig yn yr Orsedd"),

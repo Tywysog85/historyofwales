@@ -38,7 +38,7 @@ CITES = dict([
         "platform with steps up each side; deep coved ceiling and centre rose may be of 1815.",
         "Gradd II*, dynodwyd 5 Rhagfyr 1963. Capel Methodistiaid Calfinaidd 1813–15, wedi’i ailwampio 1861–3 gan John Lumley o "
         "Aberystwyth; un o ganolfannau hanesyddol Methodistiaeth Cymru. Dywedir bod capel cyntaf Rowland, 1760, o glom a gwellt, "
-        "30 troedfedd wrth 18; roedd capel 1764 yn 45 troedfedd sgwâr gyda tho dwbl ar res o 4 piler carreg; âi rhywun i’r "
+        "30 troedfedd wrth 18; roedd capel 1764 yn 45 troedfedd bob ochr gyda tho dwbl ar res o 4 piler carreg; âi rhywun i’r "
         "pulpud o’r tu allan yn unig a gostyngid bwrdd y cymun ar bwlïau. Roedd adeilad 1813–15 yn 60 troedfedd wrth 36. Dywedir "
         "bod fflagiau’r cyntedd o gapel 1764. Oriel deirochrog ar 10 colofn haearn; nenfwd ac addurn canol o 1815 efallai."),
        _CR + "9917"),

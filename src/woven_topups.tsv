@@ -747,7 +747,27 @@ text:llynges-fon	-	0	woven
 text:meilyr-mynydd-carn	-	0	woven
 text:mochdaw-byd	-	0	woven
 text:mor-yw-gwael-gweled	-	0	woven
+text:cynddelw-amryson	-	0	woven
+text:cynddelw-arwyrain-madog	-	0	woven
+text:cynddelw-arwyrain-owain-fychan	-	0	woven
+text:cynddelw-cledd-rhirid	-	0	woven
+text:cynddelw-corn-llywelyn	-	0	woven
+text:cynddelw-dygynnelw	-	0	woven
+text:cynddelw-englynion-madog	-	0	woven
+text:cynddelw-englynion-rhirid	-	0	woven
+text:cynddelw-gwelais-forwyn	-	0	woven
+text:cynddelw-llansadwrn	-	0	woven
+text:cynddelw-marwnad-owain-fychan	-	0	woven
+text:cynddelw-mynach	-	0	woven
+text:cynddelw-owain-cyfrgain	-	0	woven
+text:cynddelw-owain-diachor	-	0	woven
+text:cynddelw-owain-einion	-	0	woven
+text:cynddelw-tarw-talgarth	-	0	woven
 battle:arth02dubglas	-	0	woven
+battle:builth1260	five_b8c	568	woven
+battle:builth1260	five_ten_2811b	1045	woven
+battle:helmand2009	five_b21b	563	woven
+battle:rhodri878	five_b26c	489	woven
 battle:shrewsbury1069	five_b19a	541	woven
 event:The General Strike	five_b6a	516	woven
 person:caradoc-evans	-	0	woven
@@ -756,6 +776,7 @@ person:caradog-prichard	five_b31b	409	woven
 person:carannog	five_b30c	368	woven
 person:carbery-pryse	five_b17a	553	woven
 person:carnhuanawc	five_b32a	423	woven
+person:sons-of-iaen	-	0	woven
 text:cynddelw-amryson	-	0	woven
 text:cynddelw-arwyrain-madog	-	0	woven
 text:cynddelw-corn-llywelyn	-	0	woven

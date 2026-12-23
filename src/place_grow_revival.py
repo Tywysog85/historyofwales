@@ -139,7 +139,7 @@ GROW["llangeitho"] = dict(en=[
     "## Pregethwr y Groes",
     "Taranai Rowland ar y dechrau yn erbyn pechod, nes iddo bregethu gras yn hytrach na’r ddeddf ar gyngor Philip Pugh. Yn bregethwr yn anad dim, gwelodd lyfrau o’i bregethau’n ymddangos yn 1739, 1762, 1772 a 1775.[[cite:pt-rowland-dwb]]",
     "## Capeli Rowland",
-    "Codwyd capel cyntaf Rowland tra oedd yn gurad o hyd, ac roedd yr ail, o 1764, yn 45 troedfedd sgwâr.[[cite:g06-cadw-lb-gwynfil,ag-lb-rowland]]",
+    "Codwyd capel cyntaf Rowland tra oedd yn gurad o hyd, ac roedd yr ail, o 1764, yn 45 troedfedd bob ochr.[[cite:g06-cadw-lb-gwynfil,ag-lb-rowland]]",
     "## Allen Raine",
     "Un o orwyrion Rowland oedd y nofelydd Allen Raine, a aned yn Anne Adalisa Evans yng Nghastellnewydd Emlyn yn 1836; roedd ei mam yn wyres iddo. Yn 1894 rhannodd wobr yn yr Eisteddfod Genedlaethol yng Nghaernarfon am ei stori Ynysoer, a dilynwyd ei nofel A Welsh Singer, a orffennwyd yn 1896, gan lawer mwy.[[cite:g03-dwb-allenraine]]",
     "## Tresaith",

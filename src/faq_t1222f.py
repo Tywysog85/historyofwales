@@ -48,7 +48,7 @@ FAQ = {
          "On 8 November 1867 an explosion at No. 1 pit killed 178 men and boys, among them Thomas Thomas and his four sons, and on 10 June 1869 a second explosion killed 53 more. A memorial of 1988 beside the old No. 1 and No. 5 pits remembers them and everyone who worked in the four Ferndale pits.",
          "Beth a ddigwyddodd yn ffrwydradau Glynrhedynog?",
          "Ar 8 Tachwedd 1867 lladdodd ffrwydrad ym mhwll Rhif 1 178 o ddynion a bechgyn, yn eu plith Thomas Thomas a’i bedwar mab, ac ar 10 Mehefin 1869 lladdodd ail ffrwydrad 53 yn rhagor. Mae cofeb o 1988 wrth hen byllau Rhif 1 a Rhif 5 yn eu cofio hwy a phawb a weithiodd ym mhedwar pwll Glynrhedynog."),
-        ("Which is the oldest chapel in the Rhondda Fach?",
+        ("Which is the oldest surviving chapel building in the Rhondda Fach?",
          "Trerhondda, the Welsh Independent chapel built in 1867 on the corner of The Strand and High Street in Ferndale. It was enlarged in 1878 to seat 655 and became the mother of many smaller chapels. It closed as a place of worship in 1994 and was converted for use as a community hall.",
          "Pa un yw’r adeilad capel hynaf sydd wedi goroesi yn y Rhondda Fach?",
          "Trerhondda, capel yr Annibynwyr Cymraeg a godwyd yn 1867 ar gornel The Strand a’r Stryd Fawr yng Nglynrhedynog. Fe’i hehangwyd yn 1878 i ddal 655 a daeth yn fam i lawer o gapeli llai. Caeodd fel man addoli yn 1994 ac fe’i haddaswyd i’w ddefnyddio fel neuadd gymunedol."),

@@ -348,6 +348,8 @@ _P = [
      "Roedd beirdd yn ei lys. Canodd Llygad Gŵr dair awdl iddo, gan ei gyfarch fel ‘Hyneuyt powys’, ‘Post prydein’, ‘Pennyadur llafyndur llaw egored’, a gweddïo ‘Gruffut ged ddilut a dalyo powys’.[[cite:db2-myv-llygadgwr]]"),
     ("-> text-llygad-gwr-deirawdl.html | Llygad Gŵr’s three awdlau to Gruffudd ap Madog",
      "-> text-llygad-gwr-deirawdl.html | Deirawdl Llygad Gŵr i Ruffudd ap Madog"),
+    ("-> person-gruffudd-ap-madog.html | Gruffudd ap Madog, lord of Dinas Brân",
+     "-> person-gruffudd-ap-madog.html | Gruffudd ap Madog, arglwydd Dinas Brân"),
     ("Gruffudd ap Madog died on 7 December 1269, with his brother Madog Fychan, and both were buried at Llanegwestl, his father’s abbey of Valle Crucis.[[cite:db2-brut-gruffudd,db2-lloyd-gruffudd]]",
      "Bu farw Gruffudd ap Madog ar 7 Rhagfyr 1269, gyda’i frawd Madog Fychan, a chladdwyd y ddau yn Llanegwestl, abaty ei dad yng Nglyn y Groes.[[cite:db2-brut-gruffudd,db2-lloyd-gruffudd]]"),
     ("## The four sons",

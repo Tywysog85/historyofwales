@@ -81,6 +81,10 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 
 ## New skills
 - **Castles map: kinds in the address** (23 Dec 2026, audit A009): the chosen kinds sit in `?kinds=` (`src/static/castles.js`), so the language switch, Back and shared links keep the filter; “All” clears it. English words inside “…” on Cymraeg pages are left alone by `src/cy_dates_rule.py`.
+- **Rulers known only by 'died YYYY' after 1253** (23 Dec 2026, DWB day 14): add the id to `STAY_PRINCES` in `src/ages12.py`, or the build moves them to Glyndŵr's Wales. Worktree helpers must `cd` into their own worktree's `src/`, never the main checkout.
+
+### Page ideas from a Facebook page (23 Dec 2026)
+Built-in browser on Ifan's PC, Ifan signs in. Use the page's own Filters > Go to date, read about 70 posts, then jump again (one long scroll gets very slow). Read only, slow pace, topics only. Compare with `/mnt/project-files/facebook-topics/idx.py` + `cmp.py` (search patterns over the built `_site`); results in the same folder.
 - **Publish checks of Ifan's 22 Dec list** (23 Dec 2026; tests `python3 tools/test_publish_checks.py`, seconds): `tools/split_photos.py` validates the three upload folders; section links are checked in any form of address; pairs need one canonical, the right `<html lang>` and a pair that is not noindex; each language must reach its own pages; made scripts are re-stamped from their finished text (`SCHK.restamp`).
 - **Correcting an event's year or title** (23 Dec 2026): the daily puzzle follows by itself; past days stay as played in `src/daily_published.json` (commit it). If year and title both change, add old key to new key in `src/daily_moved.json`.
 - **Shared-name lines count uses** (23 Dec 2026): `<page> <address> x2` in `src/shared_names_ok.txt`; Cymraeg is checked too. "Caradog" in Cymraeg is often not the King: use `STORY` in `src/mentions.py`.
@@ -92,6 +96,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 - **Cymraeg JSON-LD inside nested nodes** (23 Dec 2026): a node may carry `x-cy` (Welsh name/text/url); `welshpages._ld_lang` swaps it in on the CY page and drops it on the EN one.
 - **Planner day length** (23 Dec 2026): `dayLen()` in `visitplan.js` counts drives, visits, waits, lunch and the drive home; fill-for-waits lives in `go()`, not `plan()`, so `tools/visit_check.py` parity holds. Visit date `?d=YYYY-MM-DD` via `setDay()`.
 - **A new person whose long page file is not an age suffix** (23 Dec 2026, Rhirid Flaidd): `src/person_long_rf.py` needs its own load line in `src/person_long.py`; old spellings for search go in the P bio and in `ALIAS` at the top of `src/static/search.js` (ririd → rhirid, blaidd → flaidd).
+- **Pictures on a woven battle page** (23 Dec 2026): `five.weave()` copies only en/cy/refs from a WOVEN entry, never figs, so new `!! id` pictures need a FIGS dict in the woven file plus a hook after `_five.weave(...)` in `src/battle_long.py` (`LONG[key]["figs"] = dict(..., **FIGS)`); Wikimedia loaded from the cloud on 23 Dec, so list the Commons names in `tools/photos_wanted.txt` and run `python3 tools/fetch_photos.py` before the build.
 - **Sources, addresses and woven text are guarded (23 Dec 2026, Ifan's items 29–36, 45, 46; tests `python3 tools/test_source_checks.py`, a few seconds):**
   - One source name = one source across all of `src/`; a clash or a broken `[[cite:…]]` stops the build with the file and line (`src/source_checks.py`). Start new names with your page's own prefix.
   - Event addresses are fixed in `src/event_addresses.tsv` (address, year, title). New events add their own line: commit it. Correct a title or year? Change it on that line too and the address stays. Page removed: `address<TAB>-<TAB>retired: why`.

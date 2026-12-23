@@ -781,6 +781,9 @@ LONG["town-aberystwyth"] = dict(rich=True, en=[
     "Aberystwyth was chosen for the National Library in 1905, and it first opened in the Assembly Rooms. Its principal founder, Sir John Williams, became its first president in 1907 and in January 1909 handed over the Peniarth and Llanstephan manuscripts and most of his books. Its great building on Penglais Hill, designed by Sidney Kyffin Greenslade, was first occupied in 1916.[[cite:pi-sjw-dwb,g02-aber-history,g02-coflein-nlw]]",
     "## Trefechan bridge",
     "On 2 February 1963 members of Cymdeithas yr Iaith Gymraeg sat down on Trefechan bridge and stopped the traffic for about half an hour. It was the society’s first protest for the Welsh language.[[cite:g08-guardian-millward]]",
+    "## Nanteos",
+    "About three miles south-east of the town stands Nanteos, the Palladian house of the Powell family, built in 1739–57. William Edward Powell of Nanteos took a large part in the growth of Aberystwyth in the 1820s, and in 1863 Colonel Powell gave the land for St Mary’s Church, founded for the town’s Cymraeg-speaking churchgoers. Cadw lists the house at Grade I.[[cite:d14s-cadw-nanteos,d14s-coflein-nanteos]]",
+    "-> place-nanteos.html | Nanteos",
     "## Visiting",
     "The cliff railway up Constitution Hill opened on 1 August 1896. It cost £60,000 and climbs 400 feet, and it is the only railway of its kind built in Wales and the second longest in Britain.[[cite:g02-cadw-clifrailway]]",
 ], cy=[
@@ -800,6 +803,9 @@ LONG["town-aberystwyth"] = dict(rich=True, en=[
     "Dewiswyd Aberystwyth i’r Llyfrgell Genedlaethol yn 1905, ac agorodd gyntaf yn yr Ystafelloedd Cynnull. Daeth ei phrif sefydlydd, Syr John Williams, yn llywydd cyntaf iddi yn 1907, ac ym mis Ionawr 1909 trosglwyddodd lawysgrifau Peniarth a Llansteffan a’r rhan fwyaf o’i lyfrau. Dechreuwyd defnyddio ei hadeilad mawr ar Riw Penglais, a gynlluniwyd gan Sidney Kyffin Greenslade, yn 1916.[[cite:pi-sjw-dwb,g02-aber-history,g02-coflein-nlw]]",
     "## Pont Trefechan",
     "Ar 2 Chwefror 1963 eisteddodd aelodau Cymdeithas yr Iaith Gymraeg ar bont Trefechan gan atal y traffig am tua hanner awr. Dyma brotest gyntaf y gymdeithas dros y Gymraeg.[[cite:g08-guardian-millward]]",
+    "## Nanteos",
+    "Tua thair milltir i’r de-ddwyrain o’r dref saif Nanteos, tŷ Palladaidd teulu Powell, a godwyd yn 1739–57. Bu gan William Edward Powell o Nanteos ran fawr yn nhwf Aberystwyth yn y 1820au, ac yn 1863 rhoddodd y Cyrnol Powell y tir i Eglwys y Santes Fair, a sefydlwyd i eglwyswyr Cymraeg eu hiaith y dref. Mae Cadw yn rhestru’r tŷ yn Radd I.[[cite:d14s-cadw-nanteos,d14s-coflein-nanteos]]",
+    "-> place-nanteos.html | Nanteos",
     "## Ymweld",
     "Agorodd y rheilffordd glogwyn i fyny Craig Glais ar 1 Awst 1896. Costiodd £60,000 ac mae’n dringo 400 troedfedd, a hi yw’r unig reilffordd o’i bath a godwyd yng Nghymru a’r ail hiraf ym Mhrydain.[[cite:g02-cadw-clifrailway]]",
 ])
@@ -1724,6 +1730,9 @@ LONG["town-llandeilo"] = dict(rich=True, en=[
     "White Park cattle have been linked with Dinefwr since the 800s, and fines were once paid to the lords of Dinefwr in these cattle. Between 2003 and 2007 survey and digging in the park found two Roman forts, one over the other, with roads, a civilian settlement and perhaps a bath-house.[[cite:g03-nt-whitepark,g03-heneb-llandeilo-forts]]",
     "## Fair and bridge",
     "Edward I first allowed St Teilo’s Fair in 1290, and it was held in the churchyard every year until the mid-1900s. The single great arch of Llandeilo bridge was finished in 1848, and when it was built it was the largest single-arch bridge in Wales.[[cite:g03-coflein-llandeilo,g03-cadw-llandeilo-bridge]]",
+    "## Aberglasney",
+    "Some three and a half miles west of the town, beside Llangathen and under Grongar Hill, lies Aberglasney, the house of Bishop Rudd of St Davids and later of the Dyers, whose son John wrote the poem Grongar Hill in 1726. Its garden is counted among the most important historic gardens in South Wales.[[cite:d14s-cadw-aberglasney,d14s-coflein-abg-garden,g73-dat-llangathen]]",
+    "-> place-aberglasney.html | Aberglasney",
 ], cy=[
     "Llandeilo Fawr oedd mynachlog Sant Teilo, a gerllaw saif Dinefwr, sedd teyrnas Deheubarth.[[cite:ps-teilo,g03-coflein-llandeilo,g04-cadw-dinefwr]]",
     "|| Clas Teilo | y 500au[[cite:ps-teilo]]",
@@ -1739,6 +1748,9 @@ LONG["town-llandeilo"] = dict(rich=True, en=[
     "Mae’r Gwartheg Gwynion wedi’u cysylltu â Dinefwr ers yr 800au, a thelid dirwyon i arglwyddi Dinefwr yn y gwartheg hyn gynt. Rhwng 2003 a 2007 cafwyd hyd i ddwy gaer Rufeinig yn y parc drwy arolwg a chloddio, y naill dros y llall, gyda ffyrdd, anheddiad sifil a baddondy efallai.[[cite:g03-nt-whitepark,g03-heneb-llandeilo-forts]]",
     "## Ffair a phont",
     "Caniataodd Edward I Ffair Teilo gyntaf yn 1290, a chynhaliwyd hi yn y fynwent bob blwyddyn hyd ganol y 1900au. Gorffennwyd bwa mawr unigol pont Llandeilo yn 1848, a phan godwyd hi hi oedd y bont un bwa fwyaf yng Nghymru.[[cite:g03-coflein-llandeilo,g03-cadw-llandeilo-bridge]]",
+    "## Aberglasne",
+    "Rhyw dair milltir a hanner i’r gorllewin o’r dref, ger Llangathen a than Fryn Grongar, gorwedd Aberglasne, tŷ’r Esgob Rudd o Dyddewi ac yn ddiweddarach y Dyeriaid, y lluniodd eu mab John y gerdd Grongar Hill yn 1726. Cyfrifir ei gardd ymhlith y gerddi hanesyddol pwysicaf yn Ne Cymru.[[cite:d14s-cadw-aberglasney,d14s-coflein-abg-garden,g73-dat-llangathen]]",
+    "-> place-aberglasney.html | Aberglasne",
 ])
 LONG["town-llandovery"] = dict(rich=True, en=[
     "Llandovery, Llanymddyfri, is a drovers’ town remembered with two great voices of Welsh faith, the Old Vicar and Pantycelyn.[[cite:g03-cadw-kingshead,tu-prichard-dwb,g03-cadw-pantycelyn-chapel]]",

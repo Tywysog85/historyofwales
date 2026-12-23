@@ -412,6 +412,11 @@ VISIT = {
                          note=("On the west side of Quay Hill inside Tenby’s old town, facing down Bridge Street, a short walk from the harbour, the castle headland and Tenby Museum; the National Trust cares for the house, so check its page for the season before you go.", "Ar ochr orllewinol Quay Hill yn hen dref Dinbych-y-pysgod, yn wynebu i lawr Bridge Street, dafliad carreg o’r harbwr, pentir y castell ac Amgueddfa Dinbych-y-pysgod; mae’r Ymddiriedolaeth Genedlaethol yn gofalu am y tŷ, felly gwiriwch ei thudalen am y tymor cyn mynd.")),
     "llanerchaeron": V("nt", NT + "llanerchaeron", "", "ticket",
                          note=("In the Aeron valley about 2 miles south-east of Aberaeron, reached off the A482; the National Trust cares for the house, the service court, the walled garden and the home farm. Check the official page for the season before you go.", "Yn nyffryn Aeron tua 2 filltir i’r de-ddwyrain o Aberaeron, oddi ar yr A482; mae’r Ymddiriedolaeth Genedlaethol yn gofalu am y tŷ, y cwrt gwasanaeth, yr ardd furiog a’r fferm. Gwiriwch y dudalen swyddogol am y tymor cyn mynd.")),
+    # day 14 (23 December 2026), from the Coflein and Cadw records in _research/day14/
+    "nanteos": V("private", "", "", "check",
+                 note=("At the end of a long private drive that leads north-east from the B4340 near Rhydyfelin, about 3 miles south-east of Aberystwyth. The house is privately owned, so check with the owners before you go.", "Ar ben dreif breifat hir sy’n arwain i’r gogledd-ddwyrain o’r B4340 ger Rhydyfelin, tua 3 milltir i’r de-ddwyrain o Aberystwyth. Mae’r tŷ mewn perchnogaeth breifat, felly gwiriwch gyda’r perchnogion cyn mynd.")),
+    "aberglasney": V(("the Aberglasney Restoration Trust", "Ymddiriedolaeth Adfer Aberglasne"), "https://aberglasney.org/", "", "ticket",
+                     note=("A few hundred yards west of Llangathen church, on the minor road between Llangathen and the A40 at Broad Oak, about 3½ miles west of Llandeilo. Check the official page for the season before you go.", "Ychydig gannoedd o lathenni i’r gorllewin o eglwys Llangathen, ar y ffordd fach rhwng Llangathen a’r A40 yn Broad Oak, tua 3½ milltir i’r gorllewin o Landeilo. Gwiriwch y dudalen swyddogol am y tymor cyn mynd.")),
 }
 
 import ages12 as _A12  # the places of the Age of Revival (src/ages12.py)
