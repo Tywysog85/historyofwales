@@ -327,7 +327,7 @@ LONG["cantref-gwarthaf"] = dict(
         "-> person-maelgwn-ap-rhys.html | Maelgwn ap Rhys",
         "## Bwrdeistref Talacharn",
         "Gwnaeth ieirll Penfro Dalacharn yn un o’r pedair barwniaeth a ddelid oddi tanynt, gyda Chaeriw, Daugleddau a Chastell Gwalchmai.[[cite:cf-gwar-owen]] Ailgododd Syr Guido de Brian, arglwydd Talacharn, y castell a rhoi siarter i’r dref. I’w fwrdeisiaid yn ‘Tallacharn’ rhoddodd holl gyfreithiau ac arferion da bwrdeisiaid ‘Karmardin’, yr hawl i ddewis portreif ddwywaith y flwyddyn, ar Ŵyl Fihangel ac ar y Pasg, a chomin rhydd yn ei fforest yng Nghoed Bach ac yng nghors Talacharn.[[cite:cf-gwar-lewis-laugharne]]",
-        "Parhaodd y siarter. Yn 1849 roedd Talacharn yn dal i gael ei llywodraethu gan bortreif a rheithgor o fwrdeisiaid, a rhannwyd tua 330 erw ger y dref yn chwe chyfran a thrigain rhwng yr un bwrdais ar bymtheg a thrigain hynaf.[[cite:cf-gwar-lewis-laugharne]]",
+        "Parhaodd y siarter. Yn 1849 roedd Talacharn yn dal i gael ei llywodraethu gan bortreif a rheithgor o fwrdeisiaid, a rhannwyd tua 330 erw ger y dref yn 76 o gyfrannau, un i bob un o’r 76 o fwrdeisiaid hynaf.[[cite:cf-gwar-lewis-laugharne]]",
         "## Llywelyn ap Gruffudd, 1257",
         "Ym Mehefin 1257 trechwyd byddin y brenin yn llwyr yng Nghymerau yn nyffryn Tywi. Brysiodd y Cymry i ddilyn y fuddugoliaeth, a chipiwyd cestyll Talacharn, Llansteffan ac Arberth drwy ymosod arnynt. Ganol haf daeth Llywelyn ap Gruffudd ei hun i’r De i arwain y rhyfel.[[cite:cf-gwar-lloyd-v2]]",
         "-> battle-coed-llathen-and-cymerau.html | Coed Llathen a Chymerau, 1257",

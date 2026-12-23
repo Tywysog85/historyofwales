@@ -53,8 +53,8 @@ FAQ = {
          "Beth a ddigwyddodd i ben Brân?",
          "Wedi’i glwyfo gan waywffon wenwynig, dywedodd wrth y saith a oroesodd, Taliesin a Phryderi yn eu plith, am dorri ei ben. Buont yn gwledda gydag ef saith mlynedd yn Harlech a phedwar ugain mlynedd ar Wales, yna’i gladdu yn y Gwynfryn yn Llundain a’i wyneb tua Ffrainc; mae’r Trioedd yn galw hyn yn un o Dri Mad Gudd Ynys Prydain."),
         ("Where is Gwales?",
-         "Gwales has been identified with Grassholm, a small island six miles off the Pembrokeshire coast, where some 39,000 pairs of gannets breed; it has belonged to the RSPB since 1947.",
+         "Gwales has been identified with Grassholm, a small island six miles off the Pembrokeshire coast. It has belonged to the RSPB since 1947. The RSPB recorded about 17,000 breeding pairs of gannets there in 2025.",
          "Ble mae Gwales?",
-         "Uniaethwyd Gwales â Grassholm, ynys fechan chwe milltir oddi ar arfordir Sir Benfro, lle mae tua 39,000 o barau o huganod yn nythu; mae’n eiddo i’r RSPB ers 1947."),
+         "Uniaethwyd Gwales â Grassholm, ynys fechan chwe milltir oddi ar arfordir Sir Benfro. Mae’n eiddo i’r RSPB ers 1947. Yn 2025 cofnododd yr RSPB fod tua 17,000 o barau o huganod yn nythu yno."),
     ],
 }

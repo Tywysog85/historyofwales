@@ -53,8 +53,8 @@ FAQ = {
          "Pryd y caeodd y gwaith tunplat?",
          "Gadawyd y gwaith uchaf tua 1890, blwyddyn tariff McKinley America a drawodd y fasnach Gymreig, a daliodd y gwaith isaf ati hyd 1939."),
         ("Who looks after Aberdulais today?",
-         "The National Trust has cared for the falls and the works since 1980, and Cadw scheduled the tinplate works as an ancient monument on 21 August 1995. Its waterwheel, more than eight metres across, makes clean electricity from the river.",
+         "The National Trust has cared for the falls and the works since 1980, and Cadw scheduled the tinplate works as an ancient monument on 21 August 1995. Its waterwheel, more than eight metres across, was built to generate electricity from the river.",
          "Pwy sy’n gofalu am Aberdulais heddiw?",
-         "Mae’r Ymddiriedolaeth Genedlaethol wedi gofalu am y rhaeadr a’r gwaith er 1980, a rhestrodd Cadw y gwaith tunplat yn heneb ar 21 Awst 1995. Mae ei olwyn ddŵr, dros wyth metr ar draws, yn gwneud trydan glân o’r afon."),
+         "Mae’r Ymddiriedolaeth Genedlaethol wedi gofalu am y rhaeadr a’r gwaith er 1980, a rhestrodd Cadw y gwaith tunplat yn heneb ar 21 Awst 1995. Codwyd ei olwyn ddŵr, dros wyth metr ar draws, yn 1991 i wneud trydan glân o’r afon."),
     ],
 }

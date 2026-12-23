@@ -53,8 +53,8 @@ FAQ = {
          "Beth a ddywed ei Fuchedd Gildas am Arthur?",
          "Mae’n adrodd sut y cipiodd Melwas, brenin Gwlad yr Haf, Wenhwyfar i Glastonbury, a daeth Arthur gyda gwŷr Cernyw a Dyfnaint i’w hennill yn ôl, nes i Gildas ac abad Glastonbury wneud heddwch a’i rhoi’n ôl i Arthur."),
         ("Did Caradog write Brut y Tywysogion?",
-         "The belief that he wrote the early annals of the chronicle of the princes began in the sixteenth century, and David Powel’s Historie of Cambria of 1584 was printed under his name. His own work lies in the two Lives that end with his Latin couplet.",
+         "The belief that he wrote the early annals of the chronicle of the princes began in the sixteenth century, and David Powel credited Caradog in the preface to his Historie of Cambria of 1584. His own work lies in the two Lives that end with his Latin couplet.",
          "Ai Caradog a ysgrifennodd Brut y Tywysogion?",
-         "Dechreuodd y gred mai ef a ysgrifennodd gofnodion cynnar cronicl y tywysogion yn yr unfed ganrif ar bymtheg, ac argraffwyd Historie of Cambria David Powel yn 1584 dan ei enw. Yn y ddwy Fuchedd sy’n gorffen â’i gwpled Lladin y mae ei waith ei hun."),
+         "Dechreuodd y gred mai ef a ysgrifennodd gofnodion cynnar cronicl y tywysogion yn yr unfed ganrif ar bymtheg, a rhoddodd David Powel y clod i Garadog yn rhagymadrodd ei Historie of Cambria yn 1584. Yn y ddwy Fuchedd sy’n gorffen â’i gwpled Lladin y mae ei waith ei hun."),
     ],
 }

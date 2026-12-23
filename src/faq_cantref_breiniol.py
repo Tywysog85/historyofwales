@@ -21,7 +21,7 @@ FAQ = {
         ("Why was Caerphilly Castle built?",
          "Gilbert de Clare began it early in 1268 to guard the entrance of the Rhymney valley and the lowlands round Cardiff against Llywelyn ap Gruffudd. Llywelyn destroyed the rising castle in 1270 and came against it again in 1271. Cadw calls it the biggest castle in Wales, second only to Windsor in Britain, covering 30 acres with its water defences.",
          "Pam y codwyd Castell Caerffili?",
-         "Dechreuodd Gilbert de Clare ei godi yn gynnar yn 1268 i warchod mynedfa dyffryn Rhymni a bro Caerdydd rhag Llywelyn ap Gruffudd. Dinistriodd Llywelyn y castell ar ei hanner yn 1270 a daeth yn ei erbyn eto yn 1271. Mae Cadw yn ei alw’n gastell mwyaf Cymru, yn ail yn unig i Windsor ym Mhrydain, dros 30 erw gyda’i amddiffynfeydd dŵr."),
+         "Dechreuodd Gilbert de Clare ei godi yn gynnar yn 1268 i warchod mynedfa dyffryn Rhymni a bro Caerdydd rhag Llywelyn ap Gruffudd. Dinistriodd Llywelyn y castell ar ei hanner yn 1270 a daeth yn ei erbyn eto yn 1271. Mae Cadw yn ei alw’n gastell mwyaf Cymru, yn ail yn unig i Windsor ym Mhrydain,  30 erw gyda’i amddiffynfeydd dŵr."),
         ("What became of the Cantref Breiniol?",
          "The Laws in Wales Act 1535 fixed the bounds of Glamorganshire, and the old cantref fell within the hundreds of Kibbor, round Cardiff, and Caerphilly, in the hills; the name of the commote of Cibwr lives on in Kibbor. In the hills Merthyr Tydfil grew into the great iron town, with forty-six furnaces at work by 1847, and saw the Merthyr Rising of 1831.",
          "Beth a ddaeth o’r Cantref Breiniol?",
