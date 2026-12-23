@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-23", 'Cynddelw, Llywelyn and the Kindreds of Powys', 'Cynddelw, Llywelyn a Gwelygorddau Powys',
+     'Six more poems of Cynddelw Brydydd Mawr now have their full story: the drinking verses for Owain Cyfeiliog, his englynion to the young Llywelyn ab Iorwerth and the Circuit of Llywelyn, his englynion to Gwenwynwyn, his elegy for Iorwerth Goch, and the Kindreds of Powys. Canu Heledd, the Cyfoesi of Myrddin and Y Gododdin gained an In Brief box and questions.',
+     'Mae gan chwe cherdd arall gan Gynddelw Brydydd Mawr eu stori lawn: y gwirodau i Owain Cyfeiliog, ei englynion i’r Llywelyn ab Iorwerth ifanc a Chylch Llywelyn, ei englynion i Wenwynwyn, ei farwnad i Iorwerth Goch, a Gwelygorddau Powys. Cafodd Canu Heledd, Cyfoesi Myrddin a’r Gododdin flwch Yn Gryno a chwestiynau.',
+     'text-gwelygorddau-powys.html'),
     ("2026-12-23", 'Cynddelw for Gwenwynwyn, Ithel and Bleddyn', 'Cynddelw i Wenwynwyn, Ithel a Bleddyn',
      'Six more poems of Cynddelw Brydydd Mawr now have their full story: his two poems to Gwenwynwyn of Powys, his elegies for Ithel and for Bleddyn, and his verses to the sons of Dwywg and to Ednyfed. Three more old poems, Pen Urien, Armes Prydein Fawr and the Oianau of Myrddin, gained an In Brief box and questions.',
      'Mae gan chwe cherdd arall gan Gynddelw Brydydd Mawr eu stori lawn: ei ddwy gerdd i Wenwynwyn o Bowys, ei farwnadau i Ithel ac i Fleddyn, a’i gerddi i feibion Dwywg ac i Ednyfed. Cafodd tair hen gerdd arall, Pen Urien, Armes Prydein Fawr ac Oianau Myrddin, flwch Yn Gryno a chwestiynau.',
@@ -4717,6 +4721,7 @@ if WAITING:
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "2026-12-23|text-gwelygorddau-powys.html": ['texts/cynddelw-gwirawd-owain', 'texts/cynddelw-llywelyn', 'texts/cynddelw-gwenwynwyn-englynion', 'texts/cynddelw-marwnad-iorwerth-goch', 'texts/gwelygorddau-powys', 'texts/cynddelw-cylch-llywelyn', 'texts/canu-heledd', 'texts/cyfoesi-myrddin', 'texts/y-gododdin'],
     "2026-12-23|text-cynddelw-gwenwynwyn-awdl.html": ['texts/cynddelw-marwnad-ithel', 'texts/cynddelw-gwenwynwyn-awdl', 'texts/cynddelw-gwenwynwyn-detholeis', 'texts/cynddelw-marwnad-bleddyn', 'texts/cynddelw-meibion-dwywg', 'texts/cynddelw-ednyfed', 'texts/pen-urien', 'texts/armes-prydein-fawr', 'texts/yr-oianau'],
     '2026-12-23|person-gruffudd-ap-madog.html': ['people/dafydd-ab-owain-gwynedd', 'people/owain-brogyntyn', 'people/gruffudd-ap-madog', 'people/einion-ap-gwalchmai', 'places/nanteos', 'places/aberglasney'],
     "2026-12-23|text-cynddelw-dygynnelw.html": ['texts/cynddelw-gwelais-forwyn', 'texts/cynddelw-tarw-talgarth', 'texts/cynddelw-dygynnelw', 'texts/cynddelw-cledd-rhirid', 'texts/cynddelw-llansadwrn', 'texts/cynddelw-englynion-rhirid', 'texts/llym-awel', 'texts/cad-goddau'],
