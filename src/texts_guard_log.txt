@@ -147,3 +147,4 @@
 2026-12-23 iolo-goch-st-asaph: DWB cite title corrected to the live Dictionary of Welsh Biography heading IOLO GOCH (c. 1325 - c. 1400) (Dafydd Johnston article) | accepted: [cites] source pp-iolo-goch-st-asaph-dwb-iolo dropped or changed
 2026-12-23 ann-griffiths-pilgrim: second check d32-01: 'Kept in' line repeated itself ('Kept in: Kept in the memory'); reworded EN+CY | accepted: [refs] title, date or 'kept in' line changed
 2026-12-23 lewys-glyn-cothi-caio-elfael: second check d33-02: Dolaucothi gold mines were worked again in the 19th and 20th centuries (Cadw/National Trust); Cymraeg note said 'bedwaredd a'r bumed ganrif ar bymtheg' | accepted: [cites] source pp-lgc-ce-cadw dropped or changed
+2026-12-23 lewys-glyn-cothi-caio-elfael: second check d33-02: Dolaucothi 19th/20th centuries; Elfael line restored from main | accepted: 
