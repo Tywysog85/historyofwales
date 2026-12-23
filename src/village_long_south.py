@@ -124,10 +124,10 @@ LONG = {
  ]),
  "town-llanthony": dict(era="medieval", en=[
     "The priory was founded by William de Lacy, a knight who found the ruined chapel of Dewi while hunting and stayed to live as a hermit; Gerald of Wales, who visited, praised its quiet and its setting among the mountains. Much of its church still stands, with tall pointed arches, and part of the old priory buildings is now a small hotel.",
-    "The Vale of Ewyas runs up between the ridges of the Black Mountains towards the Gospel Pass, and the poet Walter Savage Landor bought the estate in 1807. Higher up the valley, the painter and poet David Jones lived at the monastery at Capel-y-ffin in the 1920s.",
+    "The Vale of Ewyas runs up between the ridges of the Black Mountains towards the Gospel Pass, and the poet Walter Savage Landor bought the estate in 1809. Higher up the valley, the painter and poet David Jones lived at the monastery at Capel-y-ffin in the 1920s.",
  ], cy=[
     "Sefydlwyd y priordy gan William de Lacy, marchog a ddaeth o hyd i gapel adfeiliedig Dewi wrth hela ac a arhosodd i fyw fel meudwy; canmolodd Gerallt Gymro, a ymwelodd, ei dawelwch a’i leoliad ymysg y mynyddoedd. Mae llawer o’i eglwys yn dal i sefyll, gyda bwâu pigfain uchel, ac mae rhan o hen adeiladau’r priordy bellach yn westy bach.",
-    "Mae Dyffryn Ewias yn rhedeg i fyny rhwng cribau’r Mynydd Du tuag at Fwlch yr Efengyl, a phrynodd y bardd Walter Savage Landor yr ystâd yn 1807. Yn uwch i fyny’r cwm, bu’r arlunydd a’r bardd David Jones yn byw yn y fynachlog yng Nghapel-y-ffin yn yr 1920au.",
+    "Mae Dyffryn Ewias yn rhedeg i fyny rhwng cribau’r Mynydd Du tuag at Fwlch yr Efengyl, a phrynodd y bardd Walter Savage Landor yr ystâd yn 1809. Yn uwch i fyny’r cwm, bu’r arlunydd a’r bardd David Jones yn byw yn y fynachlog yng Nghapel-y-ffin yn yr 1920au.",
  ]),
 }
 

@@ -855,6 +855,12 @@ text:prydydd-moch-llywelyn-elwy	-	0	woven
 text:prydydd-moch-llywelyn-lloegr	-	0	woven
 text:prydydd-moch-marwnad-hywel	-	0	woven
 text:prydydd-moch-marwnad-maredudd	-	0	woven
+text:awdl-cymryd-crefydd	-	0	woven
+text:benfras-englynion-angau	-	0	woven
+text:benfras-gwr-a-wnaeth	-	0	woven
+text:benfras-hanbych-well	-	0	woven
+text:benfras-moliant-llywelyn	-	0	woven
+text:benfras-saesneg	-	0	woven
 text:prydydd-moch-arwyrain-rhodri	-	0	woven
 text:prydydd-moch-bygwth-dafydd	-	0	woven
 text:prydydd-moch-canu-bychan	-	0	woven
@@ -867,3 +873,9 @@ text:prydydd-moch-englynion-llywelyn	-	0	woven
 text:prydydd-moch-gwenllian	-	0	woven
 text:prydydd-moch-llywelyn-duw-ren	-	0	woven
 text:prydydd-moch-rhodri-antyrron	-	0	woven
+town:town-crymych	five_b4c	603	woven
+town:town-llanberis	five_b12a	601	woven
+town:town-llangernyw	five_b10b	651	woven
+town:town-llanthony	five_b15b	595	woven
+town:town-newcastle-emlyn	five_b21a	513	woven
+town:town-tregynon	five_b11a	629	woven
