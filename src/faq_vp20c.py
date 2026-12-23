@@ -14,9 +14,9 @@ FAQ = {
          "Ble roedd llysoedd brenhinoedd Gwynedd?",
          "Roedd gan Fôn dri chantref, Cemais, Aberffraw a Rhosyr, a enwyd ar ôl tri phrif lys yr ynys. Rhoddodd Aberffraw ei henw i’r llinach frenhinol, a chymerodd Llywelyn Fawr y teitl Tywysog Aberffraw ac Arglwydd Eryri. Cafodd y llys yn Llys Rhosyr, a gladdwyd gan dywod tua 1330, ei gloddio yn y 1990au ac mae bellach yng ngofal Cadw."),
         ("Who was the first Prince of Wales?",
-         "Llywelyn ap Gruffudd of Gwynedd. On 29 September 1267 the Treaty of Montgomery recognised him as Prince of Wales. He was betrayed and killed in an ambush near Builth on 11 December 1282, and his brother Dafydd held out until June 1283.",
+         "Llywelyn ap Gruffudd of Gwynedd was the first whom the English crown recognised by treaty as Prince of Wales: on 29 September 1267 the Treaty of Montgomery gave him that title. Before him Owain Gwynedd had called himself prince of the Cymry, and Dafydd ap Llywelyn had taken the title Prince of Wales in 1244. He was betrayed and killed in an ambush near Builth on 11 December 1282, and his brother Dafydd held out until June 1283.",
          "Pwy oedd Tywysog Cymru cyntaf?",
-         "Llywelyn ap Gruffudd o Wynedd. Ar 29 Medi 1267 cydnabu Cytundeb Trefaldwyn ef yn Dywysog Cymru. Cafodd ei fradychu a’i ladd mewn cudd-ymosodiad ger Llanfair-ym-Muallt ar 11 Rhagfyr 1282, a daliodd ei frawd Dafydd ati tan fis Mehefin 1283."),
+         "Llywelyn ap Gruffudd o Wynedd oedd y cyntaf a gydnabu coron Lloegr drwy gytundeb yn Dywysog Cymru: ar 29 Medi 1267 rhoddodd Cytundeb Trefaldwyn y teitl hwnnw iddo. O’i flaen ef roedd Owain Gwynedd wedi’i alw’i hun yn dywysog y Cymry, a Dafydd ap Llywelyn wedi cymryd y teitl Tywysog Cymru yn 1244. Cafodd ei fradychu a’i ladd mewn cudd-ymosodiad ger Llanfair-ym-Muallt ar 11 Rhagfyr 1282, a daliodd ei frawd Dafydd ati tan fis Mehefin 1283."),
     ],
     "kings-gwent.html": [
         ("Where does the name Gwent come from?",

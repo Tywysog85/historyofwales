@@ -677,14 +677,13 @@ ADD["battle:anglesey1098"] = dict(
         "Magnus had shown how quickly such a danger could rise, and the earls judged that the risks of war in Gwynedd were too "
         "great.[[cite:f26c-lloyd2-1098]]",
         "## The King with Three Ships",
-        "Gruffudd’s own Life, the History of Gruffudd ap Cynan, tells the same summer from the side of the Cymry. It says that the "
-        "earls bought over the sixteen ships that had come from Ireland to help him, and that Gruffudd and his son-in-law Cadwgan "
-        "crossed to Ireland in a skiff.[[cite:f26c-gc-life]]",
+        "Gruffudd’s own Life, the History of Gruffudd ap Cynan, tells the same summer from the side of the Cymry, and adds what "
+        "passed between the king of Norway and the island.[[cite:f26c-gc-life]]",
         "When the king of Norway came, the Life says, he asked through an interpreter what island this was and who was its lord. "
         "When he heard of the ravaging he pitied the people, and he came in to land with three ships. Rising in the prow, he struck "
         "Hugh, earl of Shrewsbury, in the eye with an arrow.[[cite:f26c-gc-life]]",
-        "After the fleet had gone, Earl Hugh of Chester led the men of Gwynedd and all their goods away to the cantref of Rhos. When "
-        "Gruffudd came home he made peace with the earl, and three holdings in Rhos were given to him.[[cite:f26c-gc-life]]",
+        "The Life adds one thing more to the peace that Gruffudd made with Earl Hugh of Chester when he came home: three holdings "
+        "in Rhos were given to him.[[cite:f26c-gc-life]]",
         "## Magnus Comes Again",
         "Magnus had not finished with the Irish Sea. He spent the winter of 1102 to 1103 in the Isle of Man, building castles there, "
         "and part of their timber was cut in the forests of Môn, as the Brut records.[[cite:f26c-lloyd2-1102]]",
@@ -704,14 +703,13 @@ ADD["battle:anglesey1098"] = dict(
         "ddiymadferth, ar drugaredd gelynion a allai gau pob ffordd i’w gyflenwadau a’i atgyfnerthion. Dangosasai llynges Magnus "
         "mor sydyn y gallai’r fath berygl godi, a barnodd yr ieirll fod peryglon rhyfela yng Ngwynedd yn ormod.[[cite:f26c-lloyd2-1098]]",
         "## Y brenin â thair llong",
-        "Mae Buchedd Gruffudd ei hun, Hanes Gruffudd ap Cynan, yn adrodd yr un haf o ochr y Cymry. Dywed i’r ieirll brynu’r un llong "
-        "ar bymtheg a ddaethai o Iwerddon i’w helpu, ac i Ruffudd a’i fab-yng-nghyfraith Cadwgan groesi i Iwerddon mewn "
-        "ysgraff.[[cite:f26c-gc-life]]",
+        "Mae Buchedd Gruffudd ei hun, Hanes Gruffudd ap Cynan, yn adrodd yr un haf o ochr y Cymry, ac yn ychwanegu’r hyn a fu "
+        "rhwng brenin Norwy a’r ynys.[[cite:f26c-gc-life]]",
         "Pan ddaeth brenin Norwy, medd y Fuchedd, gofynnodd drwy gyfieithydd pa ynys oedd hon a phwy oedd ei harglwydd. Pan glywodd am "
         "yr anrhaith tosturiodd wrth y bobl, a daeth i dir â thair llong. Gan godi ym mhen blaen y llong, trawodd Huw, iarll Amwythig, "
         "yn ei lygad â saeth.[[cite:f26c-gc-life]]",
-        "Wedi i’r llynges fynd, arweiniodd Iarll Huw o Gaer wŷr Gwynedd a’u holl eiddo ymaith i gantref Rhos. Pan ddaeth Gruffudd adref "
-        "gwnaeth heddwch â’r iarll, a rhoddwyd iddo dair tref yn Rhos.[[cite:f26c-gc-life]]",
+        "Ychwanega’r Fuchedd un peth arall at yr heddwch a wnaeth Gruffudd ag Iarll Huw o Gaer pan ddaeth adref: rhoddwyd iddo dair "
+        "tref yn Rhos.[[cite:f26c-gc-life]]",
         "## Magnus yn dod eto",
         "Nid oedd Magnus wedi gorffen â Môr Iwerddon. Treuliodd aeaf 1102 i 1103 yn Ynys Manaw, yn codi cestyll yno, a thorrwyd rhan "
         "o’u coed yn fforestydd Môn, fel y cofnoda’r Brut.[[cite:f26c-lloyd2-1102]]",
