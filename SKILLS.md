@@ -81,6 +81,8 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 
 ## New skills
 
+- **Sycharth swap, 23 Dec evening** (138 MB, 7 parts): `recon_test_copy.py` and `recon_poster.js` now work on his viewer unaided. Before a swap, list his `name/label/text` strings and map words against `tools/recon_cy/<id>.json`; open the test copy with `?cy#cy` to read the Welsh notes, map and gate button.
+
 Added 22–23 Dec (full text archive lines 3793–3858):
 - Guards (`python3 tools/test_source_checks.py`, `tools/test_publish_checks.py`): one source name = one source (`src/source_checks.py`); event addresses fixed in `src/event_addresses.tsv`; a top-up for a woven page must be woven in (`src/five.py woven …`, `src/woven_topups.tsv`); In Brief places need `src/place_country.tsv`; multi-volume books `VOLUMES` (`src/booklinks.py`); future What's New lines wait (`WAITING`).
 - Keep-info: checks every saved row in `src/page_keep.tsv`; a "source gone" can be the same URL under another key (reuse the old cite key); a right cut needs an exact line in `src/page_keep_ok.txt`. Guarded old texts: compare dumps and ask Ifan before changing.

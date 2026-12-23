@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-23", "Sycharth in 3D: The Fields and Farms", "Sycharth mewn 3D: Y Caeau a’r Ffermydd",
+     "My 3D model of Owain Glyndŵr’s court in the summer of 1400 now takes in the land around it: strips of golden corn, a plough team at work, hay drying in heaps, cattle at pasture, thatched farmhouses, and the mill on the Cynllaith.",
+     "Mae fy model 3D o lys Owain Glyndŵr yn haf 1400 bellach yn cynnwys y tir o’i amgylch: lleiniau o ŷd euraid, gwedd aradr wrth ei gwaith, gwair yn sychu mewn mydylau, gwartheg ar y borfa, ffermdai to gwellt, a’r felin ar afon Cynllaith.",
+     "court-sycharth.html"),
     ("2026-12-23", "Caerwent: the Page Has Grown", "Caer-went: Mae’r Dudalen wedi Tyfu",
      "The page on Caerwent has grown into a full story with new photos: the Roman town of the Silures, its forum, temple and walls of refuge, and the village inside them.",
      "Mae’r dudalen am Gaer-went wedi tyfu’n stori lawn gyda lluniau newydd: tref Rufeinig y Silwriaid, ei fforwm, ei theml a’i muriau, a’r pentref y tu mewn iddynt.",
