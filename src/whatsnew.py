@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-23", "Four Lives from the Age of Princes and Two Georgian Houses", "Pedwar Bywyd o Oes y Tywysogion a Dau Blasty Sioraidd",
+     "Dafydd ab Owain Gwynedd of Rhuddlan; Owain Brogyntyn of Penllyn and Edeirnion; Gruffudd ap Madog, lord of Dinas Brân; and the poet Einion ap Gwalchmai, with Nanteos near Aberystwyth and Aberglasney in the Tywi valley.",
+     "Dafydd ab Owain Gwynedd o Ruddlan; Owain Brogyntyn o Benllyn ac Edeirnion; Gruffudd ap Madog, arglwydd Dinas Brân; a’r bardd Einion ap Gwalchmai, gyda Nanteos ger Aberystwyth ac Aberglasne yn nyffryn Tywi.",
+     "person-gruffudd-ap-madog.html"),
     ('2026-12-23', 'The First Million-Pound Cheque: the Page Has Grown', 'Y Siec Filiwn Punt Gyntaf: Mae’r Dudalen wedi Tyfu', 'The page on the world’s first £1 million cheque has grown into a full story: the Coal Exchange hall with its tide-clock lions, the shipowners of Mount Stuart Square, Cardiff’s City Hall, and Sir William Reardon Smith, the cabin boy from Appledore who died on 23 December 1935.', 'Mae’r dudalen am siec £1 miliwn gyntaf y byd wedi tyfu’n stori lawn: neuadd y Gyfnewidfa Lo a’i llewod cloc y llanw, perchnogion llongau Sgwâr Mount Stuart, Neuadd y Ddinas Caerdydd, a Syr William Reardon Smith, y bachgen caban o Appledore a fu farw ar 23 Rhagfyr 1935.', 'event-the-first-million-pound-cheque.html'),
     ('2026-12-23', 'The Rossett Roman Villa and the Emperor’s Lead', 'Fila Rufeinig yr Orsedd a Phlwm yr Ymerawdwr', 'A new long read: a bar of Nero’s lead found in a field near Wrexham, and the first Roman villa confirmed in north Wales.', 'Erthygl hir newydd: bar o blwm Nero a gafwyd mewn cae ger Wrecsam, a’r fila Rufeinig gyntaf i’w chadarnhau yng ngogledd Cymru.', 'story-rossett-roman-villa.html'),
     ('2026-12-23', 'Mancot: the Village of the Brooch Makers', 'Mancot: Pentref y Gwneuthurwyr Tlysau', 'A new long read: the Britons of Flintshire who cast bright enamelled brooches for their neighbours and for Roman Chester.', 'Erthygl hir newydd: Brythoniaid Sir y Fflint a fwriai dlysau enamel llachar i’w cymdogion ac i’r gaer Rufeinig yng Nghaer.', 'story-mancot-roman-settlement.html'),
@@ -4620,6 +4624,7 @@ NEWS.sort(key=lambda n: n[0], reverse=True)
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    '2026-12-23|person-gruffudd-ap-madog.html': ['people/dafydd-ab-owain-gwynedd', 'people/owain-brogyntyn', 'people/gruffudd-ap-madog', 'people/einion-ap-gwalchmai', 'places/nanteos', 'places/aberglasney'],
     "2026-12-22|text-calan-gaeaf.html": ['texts/meigant', 'texts/ardwyreaf', 'texts/duw-yn-cymorth', 'texts/nac-im-adneirun', 'texts/bendith-y-wenwas', 'texts/deus-ren', 'texts/cyntaf-gair', 'texts/kynaenad-keluit', 'texts/moli-duw', 'texts/brenhin-guirthvin', 'texts/mal-rhod-yn-troi', 'texts/calan-gaeaf'],
     "2026-12-22|text-du-dy-farch.html": ['texts/canu-y-cwrw', 'texts/romani-kar', 'texts/y-gofeisws-byd', 'texts/deus-duw', 'texts/marwnad-y-milfeib', 'texts/canu-gwallawg', 'texts/tra-vom-kyd-keredd', 'texts/dinas-maon', 'texts/gwledig-ar-bennic', 'texts/gogoneddog-arglwydd', 'texts/asswynaf', 'texts/du-dy-farch'],
     "2026-12-22|text-cadair-taliesin.html": ['texts/canu-y-byd-mawr', 'texts/daronwy', 'texts/marwnad-aeddon', 'texts/cadau-gwallawg', 'texts/cadair-taliesin', 'texts/rhagoriaeth-gwallawg', 'texts/llath-moesen', 'texts/canu-y-meirch', 'texts/ad-duw-meiddad', 'texts/addfwynau-taliesin', 'texts/canu-y-gwynt', 'texts/calchfynydd'],

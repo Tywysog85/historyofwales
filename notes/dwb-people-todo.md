@@ -36,10 +36,10 @@ Done entries (with live addresses) moved word for word to `notes/archive/dwb-peo
 - [x] Morgan ab Owain (d. 1158): lord of Gwynllŵg and Caerleon (/en/people/morgan-ab-owain, 21 Dec)
 - [x] Iorwerth Drwyndwn (d. c. 1174): father of Llywelyn Fawr (/en/people/iorwerth-drwyndwn, 21 Dec)
 - [x] Rhodri ab Owain Gwynedd (d. 1195): king in Gwynedd (/en/people/rhodri-ab-owain-gwynedd, 21 Dec)
-- [ ] Dafydd ab Owain Gwynedd (d. 1203): king in Gwynedd
-- [ ] Owain Brogyntyn (fl. 1160–1215): lord in Powys
-- [ ] Gruffudd ap Madog (d. 1269): lord of Powys Fadog
-- [ ] Einion ap Gwalchmai (fl. 1203–1223): poet of the princes
+- [x] Dafydd ab Owain Gwynedd (d. 1203): king in Gwynedd (/en/people/dafydd-ab-owain-gwynedd, 23 Dec)
+- [x] Owain Brogyntyn (fl. 1160–1215): lord in Powys (/en/people/owain-brogyntyn, 23 Dec)
+- [x] Gruffudd ap Madog (d. 1269): lord of Powys Fadog (/en/people/gruffudd-ap-madog, 23 Dec)
+- [x] Einion ap Gwalchmai (fl. 1203–1223): poet of the princes (/en/people/einion-ap-gwalchmai, 23 Dec)
 - [ ] Elidir Sais (fl. 1195–1246): poet of the princes
 - [ ] Llygad Gŵr (fl. 1258–1293): poet of Llywelyn ap Gruffudd
 - [ ] Bleddyn Fardd (fl. 1258–1284): poet of the princes
