@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Cymraeg book titles in questions and In Brief boxes** (23 Dec 2026): the English place-name rule can turn Lerpwl into Liverpool inside a title there; add the word before it to `KEEP_BEFORE` in `src/placename_rule.py`, then grep the built English pages for the title.
 - **Rulers known only by 'died YYYY' after 1253** (23 Dec 2026, DWB day 14): add the id to `STAY_PRINCES` in `src/ages12.py`, or the build moves them to Glyndŵr's Wales. Worktree helpers must `cd` into their own worktree's `src/`, never the main checkout.
 
 ### Page ideas from a Facebook page (23 Dec 2026)
