@@ -3424,10 +3424,8 @@ cy/testunau/cynddelw-arwyrain-owain-fychan	2012	15	0	116	4	44	8	1	5	5
 cy/testunau/cynddelw-arwyrain-rhys	5934	29	0	110	4	224	8	1	36	21
 cy/testunau/cynddelw-awdl-owain-fychan	8021	23	0	8	4	387	8	1	33	57
 cy/testunau/cynddelw-canu-i-dduw	3498	20	0	270	4	35	8	1	5	3
-cy/testunau/cynddelw-cledd-rhirid	1385	15	0	24	4	44	7	1	5	5
-cy/testunau/cynddelw-corn-llywelyn	6918	22	0	16	4	303	8	1	29	41
 cy/testunau/cynddelw-cledd-rhirid	1409	15	0	24	4	44	8	1	5	5
-cy/testunau/cynddelw-corn-llywelyn	1337	15	0	16	4	44	8	1	5	5
+cy/testunau/cynddelw-corn-llywelyn	6918	22	0	16	4	303	8	1	29	41
 cy/testunau/cynddelw-cylch-llywelyn	2299	15	0	172	4	44	8	1	5	5
 cy/testunau/cynddelw-dadolwch-rhys	4677	20	0	466	4	44	8	1	5	5
 cy/testunau/cynddelw-dygynnelw	1323	15	0	24	4	35	7	1	5	3
@@ -5814,9 +5812,8 @@ en/long-reads/welsh-regiments-1944	7596	26	0	0	0	392	11	1	52	41
 en/long-reads/welsh-revival	7202	26	2	0	0	360	9	1	32	48
 en/long-reads/welsh-surnames	6017	28	1	0	0	251	7	1	43	23
 en/long-reads/what-if-wales-kept-its-wealth	9882	26	0	0	0	500	10	1	58	59
-en/long-reads/when-did-wales-become-a-country	8912	26	0	0	0	374	11	1	45	42
-en/long-reads/william-hall	6342	26	2	0	0	376	12	1	65	33
 en/long-reads/when-did-wales-become-a-country	8983	27	0	0	0	374	11	1	45	42
+en/long-reads/william-hall	6342	26	2	0	0	376	12	1	65	33
 en/long-reads/william-probert-ancient-laws	5150	27	0	0	0	171	6	1	35	11
 en/long-reads/wilson-blackett	5148	24	0	0	0	123	6	1	17	12
 en/long-reads/window-tax	7808	26	0	0	0	277	5	1	42	26
@@ -7480,10 +7477,8 @@ en/texts/cynddelw-arwyrain-owain-fychan	2102	15	0	116	4	44	8	1	5	5
 en/texts/cynddelw-arwyrain-rhys	6331	29	0	110	4	224	8	1	36	21
 en/texts/cynddelw-awdl-owain-fychan	8908	23	0	8	4	387	8	1	33	57
 en/texts/cynddelw-canu-i-dduw	3616	20	0	270	4	35	8	1	5	3
-en/texts/cynddelw-cledd-rhirid	1491	15	0	24	4	44	7	1	5	5
-en/texts/cynddelw-corn-llywelyn	7602	22	0	16	4	303	8	1	29	41
 en/texts/cynddelw-cledd-rhirid	1513	15	0	24	4	44	8	1	5	5
-en/texts/cynddelw-corn-llywelyn	1441	15	0	16	4	44	8	1	5	5
+en/texts/cynddelw-corn-llywelyn	7602	22	0	16	4	303	8	1	29	41
 en/texts/cynddelw-cylch-llywelyn	2401	15	0	172	4	44	8	1	5	5
 en/texts/cynddelw-dadolwch-rhys	4779	20	0	466	4	44	8	1	5	5
 en/texts/cynddelw-dygynnelw	1412	15	0	24	4	35	7	1	5	3
