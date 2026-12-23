@@ -92,13 +92,14 @@ def viewers():
 
 
 def quiz():
+    import weeklyquiz as WQ
     try:
-        weeks = json.load(open(os.path.join(HERE, "quiz_weeks.json"), encoding="utf-8"))
-    except (OSError, ValueError):
-        return []
-    bad = []
-    for wk, w in weeks.items():
-        tw = [bool(q.get("tw")) for q in w.get("qs", [])]
+        weeks = WQ.load()
+    except (OSError, ValueError) as er:
+        return [f"src/quiz_weeks.json cannot be read ({er})"]
+    bad = WQ.problems(weeks)   # dates, ten questions, four options, one right answer, both languages (item 37, 23 Dec 2026)
+    for wk, w in weeks.items() if not bad else ():
+        tw = [bool(q.get("tw")) for q in w["qs"]]
         n = sum(tw)
         if not 1 <= n <= 4 or not tw[0]:
             bad.append(f"weekly quiz {wk}: {n} anniversary questions (the instructions say up to four, and the quiz opens with one)")
