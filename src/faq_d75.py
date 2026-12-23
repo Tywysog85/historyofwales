@@ -640,8 +640,8 @@ FAQ = {
          "Pwy oedd Cyndeyrn Garthwys?",
          "Cyndeyrn Garthwys, pen esgob llys gogleddol Arthur, yw’r sant a adwaenir yn yr Alban fel Kentigern neu Mungo, sylfaenydd Glasgow. Mae’r achau Cymreig yn ei wneud yn ŵyr i Urien Rheged, ac mae traddodiad yng Nghymru yn ei wneud yn sylfaenydd mynachlog ac esgobaeth Llanelwy. Bu farw yn 603 yn ôl pob tebyg."),
         ("How did Peniarth 54 reach the National Library of Wales?",
-         "The book passed to Robert Vaughan of Hengwrt, near Dolgellau, and then to the Wynnes of Peniarth. In 1905 Sir John Williams bought the reversion of the Hengwrt–Peniarth library for Aberystwyth, one of the deciding reasons why the National Library of Wales was set up there, and in 1909 the Peniarth manuscripts passed into the Library.",
+         "The book passed to Robert Vaughan of Hengwrt, near Dolgellau, and then to the Wynnes of Peniarth. In May 1904 Sir John Williams agreed to buy the reversion of the Hengwrt–Peniarth library for Aberystwyth, one of the deciding reasons why the National Library of Wales was set up there, and in 1909 the Peniarth manuscripts passed into the Library.",
          "Sut y cyrhaeddodd Peniarth 54 Lyfrgell Genedlaethol Cymru?",
-         "Aeth y llyfr at Robert Vaughan o’r Hengwrt, ger Dolgellau, ac yna at Wyniaid Peniarth. Yn 1905 prynodd Syr John Williams hawl ar lyfrgell Hengwrt–Peniarth i Aberystwyth, un o’r prif resymau pam y sefydlwyd Llyfrgell Genedlaethol Cymru yno, ac yn 1909 aeth llawysgrifau Peniarth i’r Llyfrgell."),
+         "Aeth y llyfr at Robert Vaughan o’r Hengwrt, ger Dolgellau, ac yna at Wyniaid Peniarth. Ym mis Mai 1904 cytunodd Syr John Williams i brynu hawl ar lyfrgell Hengwrt–Peniarth i Aberystwyth, un o’r prif resymau pam y sefydlwyd Llyfrgell Genedlaethol Cymru yno, ac yn 1909 aeth llawysgrifau Peniarth i’r Llyfrgell."),
     ],
 }
