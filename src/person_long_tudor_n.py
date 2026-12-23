@@ -134,6 +134,7 @@ LONG["gwilym-hiraethog"] = dict(
         "## The First Medal",
         "In 1882 the Honourable Society of Cymmrodorion awarded Gwilym Hiraethog its first medal, though he died before it could be presented to him.[[cite:d6b-hiraethog-dwb]] The society had been founded in London in 1751, and it was revived in 1873. Since 1883 its medal has been given for a lifetime’s service to Wales.[[cite:g12-cymm-history]]",
         "No one earned it better. The shepherd boy who learnt his cynghanedd from a neighbour became a preacher, a poet, an editor and a teacher of a whole people, and he spent his life making Wales think, read and speak for itself.",
+        "-> story-the-welsh-in-liverpool.html | The Welsh in Liverpool",
         "-> event-the-national-eisteddfod.html | The National Eisteddfod",
     ],
     cy=[
@@ -194,6 +195,7 @@ LONG["gwilym-hiraethog"] = dict(
         "## Y Fedal Gyntaf",
         "Yn 1882 dyfarnodd Anrhydeddus Gymdeithas y Cymmrodorion ei medal gyntaf i Gwilym Hiraethog, er iddo farw cyn y gellid ei chyflwyno iddo.[[cite:d6b-hiraethog-dwb]] Sefydlwyd y gymdeithas yn Llundain yn 1751, a’i hadfywio yn 1873. Er 1883 rhoddir ei medal am oes o wasanaeth i Gymru.[[cite:g12-cymm-history]]",
         "Nid oedd neb yn ei haeddu’n well. Daeth y bugail ifanc a ddysgodd ei gynghanedd gan gymydog yn bregethwr, yn fardd, yn olygydd ac yn athro i genedl gyfan, a threuliodd ei oes yn gwneud i Gymru feddwl, darllen a siarad drosti ei hun.",
+        "-> story-the-welsh-in-liverpool.html | Cymry Lerpwl",
         "-> event-the-national-eisteddfod.html | Yr Eisteddfod Genedlaethol",
     ],
 )
