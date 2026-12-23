@@ -164,6 +164,8 @@ WOVEN["town:town-fishguard"] = _w([
      "Ar 19 Awst 2026 gwnaeth Cadw y llongddrylliad yn heneb gofrestredig, cyfeirnod PE577, gan warchod cylch 40 metr ar draws ar y traeth. Barnodd Cadw ei bod o bwysigrwydd cenedlaethol: hi yw’r unig long hysbys o’r math a’r maint hwn yng nghofnod archaeolegol Cymru gyfan, ac mae’n brin dros ben yn unman yn y Deyrnas Unedig. Mae Cadw hefyd yn nodi’r hyn y gall ei ddysgu am y newid a wnaeth seiri llongau o’r hen ddull clincer, gyda phlanciau’n gorgyffwrdd, i gyrff carvel oes newydd yr hwyliau.[[cite:d21a-cadw]]"),
     ("Goodwick has always lived by the sea, and this ship is now an early witness to that life on its shore. Four centuries after she sailed, the law of Wales guards what is left of her, so that the planks laid by her shipwrights can be studied by every generation still to come.[[cite:d21a-cadw]]",
      "Mae Wdig wedi byw erioed ar y môr, a’r llong hon bellach yn dyst cynnar i’r bywyd hwnnw ar ei glannau. Bedair canrif ar ôl iddi hwylio, mae cyfraith Cymru’n gwarchod yr hyn sy’n weddill ohoni, fel y gall pob cenhedlaeth sydd i ddod astudio’r planciau a osodwyd gan ei seiri llongau.[[cite:d21a-cadw]]"),
+    ("-> story-goodwick-wreck.html | The Goodwick wreck: the full story of the ship under the sand",
+     "-> story-goodwick-wreck.html | Llongddrylliad Wdig: hanes llawn y llong o dan y tywod"),
     ("## Barti Ddu and the Fort on Castle Point",
      "## Barti Ddu a’r Gaer ar Bentir y Castell"),
     ("The sea brought fame and danger to this coast in the century that followed. Bartholomew Roberts, Barti Ddu, the great sea rover, was born at Casnewydd-bach, between Fishguard and Haverfordwest, and he is named in Robert Louis Stevenson’s Treasure Island.[[cite:t3b-fgtc-history]]",
