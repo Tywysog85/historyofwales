@@ -32,15 +32,9 @@ texts/cynddelw-un-arglwydd
 texts/deus-duw
 texts/einion-ap-gwgon-llywelyn
 texts/einion-ap-madog-gruffudd
-texts/einion-gwalchmai-adef-nef
 texts/einion-gwalchmai-duw-dewin
 texts/einion-gwalchmai-marwnad-nest
-texts/einion-gwalchmai-peryf-nef
-texts/einion-wan-dadolwch-dafydd
-texts/einion-wan-gruffudd
-texts/einion-wan-llywelyn
 texts/einion-wan-marwnad-llywelyn
-texts/einion-wan-marwnad-madog
 texts/elidir-awdl-dduwiol
 texts/elidir-dadolwch-llywelyn
 texts/elidir-ednyfed-fychan
@@ -76,9 +70,6 @@ texts/llywelyn-fardd-owain-gwenwynwyn
 texts/marwnad-llywelyn
 texts/marwnad-y-milfeib
 texts/meilir-awdl-i-dduw
-texts/meilir-awdl-weddi
-texts/meilir-moliant-i-dduw
-texts/meilir-oedaf-oed
 texts/meilyr-gruffudd
 texts/pb-maredudd-aestromrut
 texts/pb-maredudd-fragment

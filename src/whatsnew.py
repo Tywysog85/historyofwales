@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-23", 'Einion Wan, Einion ap Gwalchmai and Meilir', 'Einion Wan, Einion ap Gwalchmai a Meilir',
+     'Nine more old poems now have their full story: Einion Wan’s poems to Llywelyn the Great, to his sons Gruffudd and Dafydd, and his elegy for Madog ap Gruffudd of Powys Fadog; Einion ap Gwalchmai’s two awdlau to God; and Meilir ap Gwalchmai’s praise of God, his creed and his prayer.',
+     'Mae gan naw hen gerdd arall eu stori lawn: cerddi Einion Wan i Lywelyn Fawr, i’w feibion Gruffudd a Dafydd, a’i farwnad i Fadog ap Gruffudd o Bowys Fadog; dwy awdl Einion ap Gwalchmai i Dduw; a moliant Meilir ap Gwalchmai i Dduw, ei gredo a’i weddi.',
+     'text-einion-wan-dadolwch-dafydd.html'),
     ("2026-12-23", "Dinas, the Crosses of Cwm Gwaun and Rhos y Clegyrn", "Dinas, Croesau Cwm Gwaun a Rhos y Clegyrn",
      "More Monuments of Wales from north Pembrokeshire: the standing stones and ringed cross of Dinas with the finger stone of Trellwyn, the pillar crosses and vaulted holy well of the Cwm Gwaun churches, and Rhos y Clegyrn with the old crosses of Pencaer.",
      "Rhagor o Henebion Cymru o ogledd Sir Benfro: meini hirion a chroes fodrwyog Dinas gyda maen bys Trellwyn, croesau piler a ffynnon sanctaidd gromennog eglwysi Cwm Gwaun, a Rhos y Clegyrn gyda hen groesau Pen-caer.",
@@ -4942,6 +4946,7 @@ if WAITING:
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "2026-12-23|text-einion-wan-dadolwch-dafydd.html": ['texts/einion-wan-llywelyn', 'texts/einion-gwalchmai-adef-nef', 'texts/einion-wan-gruffudd', 'texts/einion-wan-dadolwch-dafydd', 'texts/einion-wan-marwnad-madog', 'texts/meilir-moliant-i-dduw', 'texts/meilir-oedaf-oed', 'texts/meilir-awdl-weddi', 'texts/einion-gwalchmai-peryf-nef'],
     "2026-12-23|text-seisyll-marwnad-iorwerth.html": ['texts/seisyll-marwnad-iorwerth', 'texts/meilir-divri-divroed', 'texts/gwgon-brydydd-llywelyn', 'texts/einion-gwalchmai-llywelyn', 'texts/meilir-reen-riedauc', 'texts/einion-wan-madog', 'texts/guto-r-glyn-oswestry-powys', 'texts/goronwy-owen-farn-fawr', 'texts/guto-r-glyn-soldiers-raglan'],
     "2026-12-23|text-benfras-marwnad-llywelyn.html": ['texts/benfras-marwnad-tri', 'texts/benfras-marwnad-gruffudd-ab-ednyfed', 'texts/benfras-cynnydd-llywelyn', 'texts/benfras-mab-duw', 'texts/benfras-marwnad-llywelyn', 'texts/meilir-goreu-guaredret', 'texts/guto-r-glyn-valle-crucis', 'texts/tudur-aled-marwnadau', 'texts/tudur-aled-ial'],
     "2026-12-23|text-benfras-moliant-llywelyn.html": ['texts/benfras-englynion-angau', 'texts/benfras-saesneg', 'texts/benfras-moliant-llywelyn', 'texts/benfras-gwr-a-wnaeth', 'texts/awdl-cymryd-crefydd', 'texts/benfras-hanbych-well', 'texts/iolo-goch-prayers', 'texts/goronwy-owen-awen', 'texts/lewys-glyn-cothi-jasper-tudor'],
