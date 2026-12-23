@@ -11,6 +11,14 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-23", 'Hywel ab Owain Gwynedd and the Privileges of Powys', 'Hywel ab Owain Gwynedd a Breiniau Gwŷr Powys',
+     'Six more old poems now have their full story: Cynddelw’s Privileges of the Men of Powys, his Deathbed Song and his verses to Owain Gwynedd’s war band, the greeting to Gwilym Rhyfel, and two poems of the prince-poet Hywel ab Owain Gwynedd. Three hymn pages by Pantycelyn and Ann Griffiths gained an In Brief box and questions.',
+     'Mae gan chwe hen gerdd arall eu stori lawn: Breiniau Gwŷr Powys a Marwysgafn Cynddelw a’i gerdd i deulu Owain Gwynedd, y cyfarch i Wilym Rhyfel, a dwy gerdd gan y tywysog-fardd Hywel ab Owain Gwynedd. Cafodd tair tudalen o emynau gan Bantycelyn ac Ann Griffiths flwch Yn Gryno a chwestiynau.',
+     'text-hywel-gorfynwy.html'),
+    ("2026-12-23", 'Cynddelw, Llywelyn and the Kindreds of Powys', 'Cynddelw, Llywelyn a Gwelygorddau Powys',
+     'Six more poems of Cynddelw Brydydd Mawr now have their full story: the drinking verses for Owain Cyfeiliog, his englynion to the young Llywelyn ab Iorwerth and the Circuit of Llywelyn, his englynion to Gwenwynwyn, his elegy for Iorwerth Goch, and the Kindreds of Powys. Canu Heledd, the Cyfoesi of Myrddin and Y Gododdin gained an In Brief box and questions.',
+     'Mae gan chwe cherdd arall gan Gynddelw Brydydd Mawr eu stori lawn: y gwirodau i Owain Cyfeiliog, ei englynion i’r Llywelyn ab Iorwerth ifanc a Chylch Llywelyn, ei englynion i Wenwynwyn, ei farwnad i Iorwerth Goch, a Gwelygorddau Powys. Cafodd Canu Heledd, Cyfoesi Myrddin a’r Gododdin flwch Yn Gryno a chwestiynau.',
+     'text-gwelygorddau-powys.html'),
     ('2026-12-23', 'Carwyn Jones: the Page Has Grown', 'Carwyn Jones: Mae’r Dudalen wedi Tyfu', 'The page on Carwyn Jones has grown into a full story: the barrister from Bridgend, First Minister from 2009 to 2018, the 2011 referendum and the first laws made in Wales.', 'Mae’r dudalen am Carwyn Jones wedi tyfu’n stori lawn: y bargyfreithiwr o Ben-y-bont, Prif Weinidog o 2009 i 2018, refferendwm 2011 a’r deddfau cyntaf a wnaed yng Nghymru.', 'person-carwyn-jones.html'),
     ('2026-12-23', 'Ceiriog: the Page Has Grown', 'Ceiriog: Mae’r Dudalen wedi Tyfu', 'The page on Ceiriog has grown into a full story: the boy of the Ceiriog valley, the Cymry of Manchester, Myfanwy Fychan, Alun Mabon and the old harp airs.', 'Mae’r dudalen am Ceiriog wedi tyfu’n stori lawn: bachgen Dyffryn Ceiriog, Cymry Manceinion, Myfanwy Fychan, Alun Mabon a hen alawon y delyn.', 'person-ceiriog.html'),
     ('2026-12-23', 'Saint Asa: the Page Has Grown', 'Sant Asa: Mae’r Dudalen wedi Tyfu', 'The page on Saint Asa has grown into a full story: Cyndeyrn’s pupil with the coals in his apron, first bishop of Llanelwy, his fair, his poets and his wells.', 'Mae’r dudalen am Sant Asa wedi tyfu’n stori lawn: disgybl Cyndeyrn â’r marwor yn ei ffedog, esgob cyntaf Llanelwy, ei ffair, ei feirdd a’i ffynhonnau.', 'person-asa.html'),
@@ -4723,6 +4731,8 @@ if WAITING:
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "2026-12-23|text-hywel-gorfynwy.html": ['texts/breiniau-gwyr-powys', 'texts/marwysgafn-cynddelw', 'texts/cynddelw-teulu-owain-gwynedd', 'texts/gwilym-ryfel-hanpych', 'texts/hywel-gorfynwy', 'texts/hywel-fy-newis', 'texts/pantycelyn-saviour', 'texts/pantycelyn-pilgrim', 'texts/ann-griffiths-myrtles'],
+    "2026-12-23|text-gwelygorddau-powys.html": ['texts/cynddelw-gwirawd-owain', 'texts/cynddelw-llywelyn', 'texts/cynddelw-gwenwynwyn-englynion', 'texts/cynddelw-marwnad-iorwerth-goch', 'texts/gwelygorddau-powys', 'texts/cynddelw-cylch-llywelyn', 'texts/canu-heledd', 'texts/cyfoesi-myrddin', 'texts/y-gododdin'],
     "2026-12-23|text-cynddelw-gwenwynwyn-awdl.html": ['texts/cynddelw-marwnad-ithel', 'texts/cynddelw-gwenwynwyn-awdl', 'texts/cynddelw-gwenwynwyn-detholeis', 'texts/cynddelw-marwnad-bleddyn', 'texts/cynddelw-meibion-dwywg', 'texts/cynddelw-ednyfed', 'texts/pen-urien', 'texts/armes-prydein-fawr', 'texts/yr-oianau'],
     '2026-12-23|person-gruffudd-ap-madog.html': ['people/dafydd-ab-owain-gwynedd', 'people/owain-brogyntyn', 'people/gruffudd-ap-madog', 'people/einion-ap-gwalchmai', 'places/nanteos', 'places/aberglasney'],
     "2026-12-23|text-cynddelw-dygynnelw.html": ['texts/cynddelw-gwelais-forwyn', 'texts/cynddelw-tarw-talgarth', 'texts/cynddelw-dygynnelw', 'texts/cynddelw-cledd-rhirid', 'texts/cynddelw-llansadwrn', 'texts/cynddelw-englynion-rhirid', 'texts/llym-awel', 'texts/cad-goddau'],
