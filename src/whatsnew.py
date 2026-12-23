@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-23", "Mynachlog-ddu, Waun Mawn and Hayscastle", "Mynachlog-ddu, Waun Mawn a Chas-lai",
+     "More Monuments of Wales from the Preseli country and beyond: the standing stones of Mynachlog-ddu, Waun Mawn on the open moor with the stones of Tafarn-y-Bwlch, and the standing stones of Hayscastle and Wolfscastle.",
+     "Rhagor o Henebion Cymru o wlad y Preseli a thu hwnt: meini hirion Mynachlog-ddu, Waun Mawn ar y rhostir agored gyda meini Tafarn-y-Bwlch, a meini hirion Cas-lai a Chas-blaidd.",
+     "place-waun-mawn-and-the-stones-of-tafarn-y-bwlch.html"),
     ("2026-12-23", 'Dafydd Benfras’s Elegies and Meilir’s Poem', 'Marwnadau Dafydd Benfras a Cherdd Meilyr',
      'Six more old poems now have their full story: Dafydd Benfras’s elegy for Llywelyn the Great and his two sons, his elegies for Gruffudd ab Ednyfed and for Llywelyn the Great, his poem on the rise of Llywelyn ap Gruffudd and his awdl to God and to Llywelyn, and Meilir ap Gwalchmai’s “Do not blame God”. Guto’r Glyn’s Valle Crucis poems and two pages of Tudur Aled gained an In Brief box and questions.',
      'Mae gan chwe hen gerdd arall eu stori lawn: marwnad Dafydd Benfras i Lywelyn Fawr a’i ddau fab, ei farwnadau i Ruffudd ab Ednyfed ac i Lywelyn Fawr, ei gerdd ar gynnydd Llywelyn ap Gruffudd a’i awdl i Dduw ac i Lywelyn, ac awdl Meilir ap Gwalchmai i Dduw. Cafodd cerddi Glyn y Groes Guto’r Glyn a dwy dudalen gan Dudur Aled flwch Yn Gryno a chwestiynau.',
