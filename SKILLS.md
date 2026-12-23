@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Castles map: kinds in the address** (23 Dec 2026, audit A009): the chosen kinds sit in `?kinds=` (`src/static/castles.js`), so the language switch, Back and shared links keep the filter; “All” clears it. English words inside “…” on Cymraeg pages are left alone by `src/cy_dates_rule.py`.
 - **Publish checks of Ifan's 22 Dec list** (23 Dec 2026; tests `python3 tools/test_publish_checks.py`, seconds): `tools/split_photos.py` validates the three upload folders; section links are checked in any form of address; pairs need one canonical, the right `<html lang>` and a pair that is not noindex; each language must reach its own pages; made scripts are re-stamped from their finished text (`SCHK.restamp`).
 - **Correcting an event's year or title** (23 Dec 2026): the daily puzzle follows by itself; past days stay as played in `src/daily_published.json` (commit it). If year and title both change, add old key to new key in `src/daily_moved.json`.
 - **Shared-name lines count uses** (23 Dec 2026): `<page> <address> x2` in `src/shared_names_ok.txt`; Cymraeg is checked too. "Caradog" in Cymraeg is often not the King: use `STORY` in `src/mentions.py`.
