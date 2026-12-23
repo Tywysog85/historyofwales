@@ -133,6 +133,7 @@ LONG["basingwerk"] = dict(
         "its patrons, and Owain Brogyntyn, the son of Madog ap Maredudd of Powys, gave it Gwernhefin and Llyn Tegid in "
         "Penllyn, so that the monks of the Dee shore had lands far inland beside the lake at Bala.[[cite:bsw-mw-site,"
         "bk3b-lloyd2-basing]] Before 1240 Llywelyn ab Iorwerth, Llywelyn the Great, gave them Gelli.[[cite:bsw-mw-site]]",
+        "-> person-owain-brogyntyn.html | Owain Brogyntyn, giver of Llyn Tegid",
         "The greatest gift came from his son. In 1240 Dafydd ap Llywelyn gave the abbey Holywell church, its pilgrimage "
         "chapel and the shrine of St Winefride, Ffynnon Gwenffrewi, and the abbey kept them until the Dissolution.[[cite:"
         "g78-britexp-basingwerk,bsw-mw-site]] Then, on 8 April 1247, Llywelyn ap Gruffudd granted Basingwerk a charter, which "
@@ -315,6 +316,7 @@ LONG["basingwerk"] = dict(
         "Mhenllyn iddo, fel bod gan fynaich glan Dyfrdwy diroedd ymhell yn y mewndir ar lan y llyn yn y Bala.[[cite:"
         "bsw-mw-site,bk3b-lloyd2-basing]] Cyn 1240 rhoddodd Llywelyn ab Iorwerth, Llywelyn Fawr, y Gelli iddynt.[[cite:"
         "bsw-mw-site]]",
+        "-> person-owain-brogyntyn.html | Owain Brogyntyn, rhoddwr Llyn Tegid",
         "Daeth y rhodd fwyaf gan ei fab. Yn 1240 rhoddodd Dafydd ap Llywelyn eglwys Treffynnon, ei chapel pererindod a "
         "chreirfa Gwenffrewi i’r abaty, a chadwodd yr abaty hwy hyd y Diddymu.[[cite:g78-britexp-basingwerk,bsw-mw-site]] "
         "Yna, ar 8 Ebrill 1247, rhoddodd Llywelyn ap Gruffudd siarter i Ddinas Basing, sy’n dangos bod Penllyn ymhlith ei "

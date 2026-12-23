@@ -40,6 +40,8 @@ _P = [
      "Uwchben tref Llangollen, ar gopa bryn mawr pigfain, roedd gan ei deulu gastell pren, a godwyd ddiwedd y ddeuddegfed ganrif o fewn bryngaer o Oes yr Haearn. Gwnaeth Gruffudd y bryn hwnnw’n brif gartref iddo. Ysgrifennodd Pennant y gelwid ef yn gyffredin yn arglwydd Dinas Brân, am mai’r gaer honno oedd ei brif breswylfa, a Gruffudd a’i hailgododd mewn carreg.[[cite:g73-coflein-dinasbran,g70-cpat-dinasbran,db2-pennant]]"),
     ("-> place-dinasbran.html | Castell Dinas Brân, the castle of Powys Fadog",
      "-> place-dinasbran.html | Castell Dinas Brân, castell Powys Fadog"),
+    ("-> person-gruffudd-ap-madog.html | Gruffudd ap Madog, lord of Powys Fadog",
+     "-> person-gruffudd-ap-madog.html | Gruffudd ap Madog, arglwydd Powys Fadog"),
     ("## The choice of 1257",
      "## Dewis 1257"),
     ("In the 1250s a young prince of Gwynedd, Llywelyn ap Gruffudd, began to win back the lands of the Welsh. In 1256 and the first weeks of 1257 his armies swept through Powys. He drove Gruffudd ap Gwenwynwyn, lord of southern Powys, back beyond the Severn, and burned the little town round his castle at Pool.[[cite:db2-lloyd-gruffudd]]",
