@@ -1,4 +1,4 @@
-// Regression tests for Ifan's items 20-22, 28, 38 and 42-44 (23 Dec 2026), run on the scripts in src/, no build needed:
+// Regression tests for Ifan's items 20-22, 28, 38, 39 and 42-44 (23 Dec 2026), run on the scripts in src/, no build needed:
 // damaged or mismatched search data, search counting, photos offline, the forum's moderation page, the quiz answer key,
 // an old saved ride, the word of the day at midnight and a second finger on a Then and Now picture.
 // Run: node tools/site_faults_test.js   (exit 1 and a list on any failure; needs Playwright and Node 22, both in the cloud computer)
@@ -116,6 +116,16 @@ async function pages(b) {
     is('a word the reader stepped back to stays', await w(), b4);
   }
   await p.context().close();
+
+  console.log('Daily challenge streaks (39)');
+  const src39 = st('play.js'), fn = src39.slice(src39.indexOf('  function dayBefore('), src39.indexOf('    var pool = P.EV')).split('  if (kind === "daily")')[0];
+  const streak = (s, ...days) => { new Function('s', 'days', fn + 'days.forEach(function (x) { dayDone(s, x[0], x[1]); });')(s, days); return [s.last, s.streak, s.best, s.played, s.wins]; };
+  const was = () => ({ last: '2026-12-22', streak: 9, best: 9, played: 20, wins: 18 });
+  is('the next day adds one', streak(was(), ['2026-12-23', true]), ['2026-12-23', 10, 10, 21, 19]);
+  is('a day already counted is not counted again', streak(was(), ['2026-12-22', true], ['2026-12-21', true]), ['2026-12-22', 9, 9, 20, 18]);
+  is('yesterday finished in an old tab after today joins the run', streak({ last: '2026-12-20', streak: 4, best: 6, played: 9, wins: 9 }, ['2026-12-22', true], ['2026-12-21', false]), ['2026-12-22', 6, 6, 11, 10]);
+  is('a missed day starts again, and the best stays', streak(was(), ['2026-12-25', true]), ['2026-12-25', 1, 9, 21, 19]);
+  is('a first ever game', streak({ last: '', streak: 0, best: 0, played: 0, wins: 0 }, ['2026-12-31', true], ['2027-01-01', true]), ['2027-01-01', 2, 2, 2, 2]);
 
   console.log('Then and Now (44)');
   p = await page('<div class="thn"><div class="thn-stage" style="width:400px;height:200px"></div><input type=range class="thn-range" min=0 max=100></div>', [st('thennow.js')]);

@@ -29,6 +29,21 @@
   var render;
 
   /* ================= Daily challenge ================= */
+  /* Every finished challenge is kept by its own date, and the streak is worked out from the dates (Ifan, 23 Dec 2026, item 39): a date
+     counts once, and yesterday's challenge finished in an older tab after today's joins the run instead of starting it again at 1.
+     Statistics from before this kept only their last day and length, so the dates of that run are filled in first. */
+  function dayBefore(k, n) { return new Date(Date.parse(k) - n * 864e5).toISOString().slice(0, 10); }
+  function dayDone(s, k, win) {
+    var real = /^\d{4}-\d\d-\d\d$/, i;
+    if (!s.days || typeof s.days !== "object") { s.days = {}; if (real.test(s.last)) for (i = 0; i < Math.min(Math.max(s.streak || 0, 1), 1000); i++) s.days[dayBefore(s.last, i)] = 1; }
+    if (s.days[k]) return;
+    s.days[k] = 1; s.played = (s.played || 0) + 1; if (win) s.wins = (s.wins || 0) + 1;
+    function run(from) { var n = 0; while (s.days[dayBefore(from, n)]) n++; return n; }
+    if (!real.test(s.last) || k > s.last) s.last = k;
+    s.streak = run(s.last);
+    var end = k; while (s.days[dayBefore(end, -1)]) end = dayBefore(end, -1);
+    s.best = Math.max(s.best || 0, s.streak, run(end));   // the run this day is part of, even if it isn't the newest
+  }
   if (kind === "daily") {
     var pool = P.EV.filter(function (e) { return e[0] >= 500 && !e[1]; });
     pool = shuffle(pool, seeded(20261110));
@@ -47,10 +62,7 @@
       /* a day finished after midnight keeps today's attempt, if one was started in another tab, and never overwrites a newer state */
       var keep = jj.daily && (jj.daily.date > st.date || (jj.daily.date === st.date && ((jj.daily.done && !st.done) || (jj.daily.g || []).length > st.g.length)));
       if (!keep) jj.daily = st;
-      if (st.done && jj.d.last !== key) {
-        var yk = new Date(Date.parse(key) - 864e5).toISOString().slice(0, 10);
-        jj.d.streak = jj.d.last === yk ? (jj.d.streak || 0) + 1 : 1; jj.d.best = Math.max(jj.d.best || 0, jj.d.streak); jj.d.played = (jj.d.played || 0) + 1; if (st.win) jj.d.wins = (jj.d.wins || 0) + 1; jj.d.last = key;
-      }
+      if (st.done) dayDone(jj.d, key, st.win);
       HC().save(jj); HC().check();
     }
     render = function () {
