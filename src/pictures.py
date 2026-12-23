@@ -568,6 +568,34 @@ EXTRA = {
     "Brecon Castle (geograph 4250259).jpg": ("Philip Pankhurst", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
            "Brecon Castle, raised by Bernard de Neufmarché after Bleddyn ap Maenarch, the last king of Brycheiniog, fell in 1093",
            "Castell Aberhonddu, a godwyd gan Bernard de Neufmarché wedi i Bleddyn ap Maenarch, brenin olaf Brycheiniog, syrthio yn 1093"),
+    # Archaeologia Cambrensis page of 23 Dec 2026 (/mnt/project-files/arch-camb/day10/roath-keynsham-wire.txt)
+    "St Edeyrn's church, Llanedeyrn.jpg": ("Gareth James", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "St Edeyrn’s church, Llanedeyrn, in the heart of the old manor of Roath-Keynsham",
+           "Eglwys Sant Edern, Llanedern, yng nghanol hen faenor y Rhath-Keynsham"),
+    # Archaeologia Cambrensis page of 23 Dec 2026 (/mnt/project-files/arch-camb/day10/cwm-mael-sulien-wire.txt)
+    "Pentref Cwm ac Eglwys Sant Mael a Sant Sulien, Cwm ger Rhuddlan - Church of St Mael and St Sulien, Cwm SE of Rhuddlan, Denbighshire, Wales 43.jpg": ("Llywelyn2000", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0",
+           "The church of Mael and Sulien at Cwm from the air, from the south, with its bell-gable, porch and window of 1769",
+           "Eglwys Mael a Sulien yng Nghwm o’r awyr, o’r de, gyda’i chlochdy, ei chyntedd a ffenestr 1769"),
+    # Archaeologia Cambrensis page of 23 Dec 2026 (/mnt/project-files/arch-camb/day10/vairdre-book-wire.txt)
+    "St Brynach's Church, Nevern, Pembrokeshire - geograph.org.uk - 7310716.jpg": ("Jeff Gogarty", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "St Brynach’s Church, Nevern, where George Owen of Henllys, lord of Cemais, was buried in 1613",
+           "Eglwys Sant Brynach, Nanhyfer, lle claddwyd George Owen o Henllys, arglwydd Cemais, yn 1613"),
+    # Archaeologia Cambrensis page of 23 Dec 2026 (/mnt/project-files/arch-camb/day10/little-orme-hoard-wire.txt)
+    "Roman Coin, Follis of Constantine I (FindID 219207).jpg": ("Clwyd-Powys Archaeological Trust, Rod Trevaskus", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0",
+           "A bronze coin of Constantine I struck at London, with the sun god and SOLI INVICTO COMITI, the kind of coin found in the Little Orme hoard",
+           "Darn efydd Cystennin I a fathwyd yn Llundain, gyda duw’r haul a SOLI INVICTO COMITI, y math o ddarn a gafwyd yng nghelc Trwyn y Fuwch"),
+    # Archaeologia Cambrensis page of 23 Dec 2026 (/mnt/project-files/arch-camb/day10/skenfrith-cope-wire.txt)
+    "Skenfrith Cope - geograph.org.uk - 7729089.jpg": ("Phil Brandon Hunter", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "The back of the Skenfrith Cope in St Bridget’s Church: the Virgin borne up by angels, six-winged seraphim on wheels, fleurs-de-lys and double-headed eagles",
+           "Cefn Cop Ynysgynwraidd yn Eglwys Sant Ffraid: y Forwyn yn cael ei dwyn i fyny gan angylion, seraffiaid chwe adain ar olwynion, fflwr-dy-lis ac eryrod deuben"),
+    # Archaeologia Cambrensis page of 23 Dec 2026 (/tmp/van-wire.txt)
+    "Castell y Van - geograph.org.uk - 1729067.jpg": ("Colin Park", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "The Van, the Tudor house of the Lewises on its ridge east of Caerphilly",
+           "Y Fan, plasty Tuduraidd teulu Lewis ar ei grib i’r dwyrain o Gaerffili"),
+    # Archaeologia Cambrensis page of 23 Dec 2026 (/mnt/project-files/arch-camb/day10/bryn-y-beirdd-wire.txt)
+    "Carreg_Cennen_seen_from_the_southeast_-_geograph.org.uk_-_211604.jpg": ("Nigel Davies", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "Castell Carreg Cennen on its limestone crag above the river Cennen; Cwrt Bryn-y-beirdd faces it from the hillside across the valley",
+           "Castell Carreg Cennen ar ei graig galchfaen uwchben afon Cennen; mae Cwrt Bryn-y-beirdd yn ei wynebu o’r llethr dros y cwm"),
     # Archaeologia Cambrensis page of 23 Dec 2026 (/mnt/project-files/arch-camb/day14/coelbren-wire.txt)
     "Y Gaer Brecon - North Wall.JPG": ("ViennaUK", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0",
            "The north wall of Y Gaer near Brecon, the fort at the northern end of the Sarn Helen that ran from Neath past Coelbren",
