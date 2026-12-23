@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-23", "Sycharth in 3D: The Fields and Farms", "Sycharth mewn 3D: Y Caeau a’r Ffermydd",
+     "My 3D model of Owain Glyndŵr’s court in the summer of 1400 now takes in the land around it: strips of golden corn, a plough team at work, hay drying in heaps, cattle at pasture, thatched farmhouses, and the mill on the Cynllaith.",
+     "Mae fy model 3D o lys Owain Glyndŵr yn haf 1400 bellach yn cynnwys y tir o’i amgylch: lleiniau o ŷd euraid, gwedd aradr wrth ei gwaith, gwair yn sychu mewn mydylau, gwartheg ar y borfa, ffermdai to gwellt, a’r felin ar afon Cynllaith.",
+     "court-sycharth.html"),
     ('2026-12-23', 'D. A. Thomas: the Page Has Grown', 'D. A. Thomas: Mae’r Dudalen wedi Tyfu', 'The page on D. A. Thomas, Viscount Rhondda, has grown into a full story: the Aberdare coal owner, Member for Merthyr, the Cambrian Combine, the Lusitania and the Food Controller who brought in rationing.', 'Mae’r dudalen am D. A. Thomas, Is-iarll Rhondda, wedi tyfu’n stori lawn: perchennog glo Aberdâr, Aelod Merthyr, y Cambrian Combine, y Lusitania a’r Rheolwr Bwyd a ddaeth â dogni.', 'person-d-a-thomas.html'),
     ('2026-12-23', 'Daniel Owen: the Page Has Grown', 'Daniel Owen: Mae’r Dudalen wedi Tyfu', 'The page on Daniel Owen has grown into a full story: the Argoed flood, the tailor’s shop in Mold, Rhys Lewis, Enoc Huws and Gwen Tomos, and his statue by Goscombe John.', 'Mae’r dudalen am Daniel Owen wedi tyfu’n stori lawn: gorlif yr Argoed, siop y teiliwr yn yr Wyddgrug, Rhys Lewis, Enoc Huws a Gwen Tomos, a’i gerflun gan Goscombe John.', 'person-daniel-owen.html'),
     ('2026-12-23', 'Daniel Rowland: the Page Has Grown', 'Daniel Rowland: Mae’r Dudalen wedi Tyfu', 'The page on Daniel Rowland has grown into a full story: the preacher of Llangeitho, the thousands who came to hear him, the revival of 1762 and his statue by the chapel.', 'Mae’r dudalen am Daniel Rowland wedi tyfu’n stori lawn: pregethwr Llangeitho, y miloedd a ddaeth i’w glywed, diwygiad 1762 a’i gerflun wrth y capel.', 'person-daniel-rowland.html'),
