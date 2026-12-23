@@ -1,0 +1,731 @@
+# What each woven page already holds: page, top-up file, English words, and "woven" or "left out: why" (src/five.py).
+battle:aberconwy1194	five_b29b	442	woven
+battle:abergwili	five_gsd4c	551	woven
+battle:archenfield914	five_b8a	577	woven
+battle:arfderydd	five_b27a	447	woven
+battle:caereinion1167	five_b8c	522	woven
+battle:cassino1944	-	0	woven
+battle:cefnllys1262	five_gsd1b	568	woven
+battle:cetill844	five_b5b	546	woven
+battle:cogwy	five_b9c	441	woven
+battle:crogen	five_b26b	530	woven
+battle:cunedda	five_b4c	527	woven
+battle:dyfed645	five_b25a	445	woven
+battle:edgecote	five_b25a	445	woven
+battle:flemings1108	five_b23b	495	woven
+battle:frontinus	five_b28b	584	woven
+battle:gwrgystu	five_b9a	527	woven
+battle:llanelli1911	five_b8b	534	woven
+battle:llanidloes	five_b25c	491	woven
+battle:llwchwr	five_b21b	599	woven
+battle:mametz	five_b31a	386	woven
+battle:moelydon	five_b30b	374	woven
+battle:mon856	five_b8c	518	woven
+battle:mortimerscross	five_b30a	453	woven
+battle:moydog	five_b27c	427	woven
+battle:mynyddcarn	five_b25a	457	woven
+battle:narberth1220	five_b5c	520	woven
+battle:narberth1220	five_ten_u0712c	1380	woven
+battle:rhydygroes	five_b25c	440	woven
+battle:rorkes	five_b28c	427	woven
+battle:severn632	five_b22a	484	woven
+battle:stfagans	five_b3c	495	woven
+book:black	five_b18b	563	woven
+book:brut-tywysogion	five_b5c	544	woven
+book:chirk	five_b3b	678	woven
+book:classbook	five_b8a	564	woven
+book:hendregadredd	five_b4a	721	woven
+book:juvencus	-	0	woven
+book:llanbeblig	five_b5a	575	woven
+book:llandaf	five_b7b	787	woven
+book:llandeilo	five_b15a	571	woven
+book:llyfr-ancr	five_b8b	630	woven
+book:peniarth	five_b14b	597	woven
+book:peniarth-16	five_b3a	681	woven
+event:18 Poems	five_b11c	640	woven
+event:A prince called Arthur	five_b6c	332	woven
+event:A world record	five_b4a	408	woven
+event:Aberfan’s money returned	five_b31b	368	woven
+event:An English Prince of Wales	five_b27a	472	woven
+event:Armes Prydein	five_b9a	465	woven
+event:Art in Kendrick’s Cave	five_b32c	410	woven
+event:Back at the World Cup	five_b5b	500	woven
+event:Battle of Chester	five_gsd2c	667	woven
+event:Battle of Mynydd Carn	five_gsd2c	617	woven
+event:Bomb at the Temple of Peace	five_b9b	508	woven
+event:Brutus comes to the Island of Britain	five_b32c	437	woven
+event:Builders of the dolmens	five_b31a	351	woven
+event:Cadwallon defeats Northumbria	five_b4b	437	woven
+event:Canwyll y Cymry	five_b6a	556	woven
+event:Caratacus speaks in Rome	five_gsd2c	598	woven
+event:Cardiff becomes a city	five_b5a	518	woven
+event:Cardiff’s first dock	five_b25c	473	woven
+event:Copper at Aberdulais	five_b22b	500	woven
+event:Counties with Welsh names	five_b9a	499	woven
+event:Cwmbrân	five_gsd1c	649	woven
+event:Cymru Fydd	five_gsd2c	587	woven
+event:Dafydd, Prince of Wales	five_b3a	493	woven
+event:Early written Welsh	five_b4b	565	woven
+event:Escape from Tenby	five_b3b	496	woven
+event:Fire at Penyberth	five_b25b	446	woven
+event:Football Association of Wales	five_gsd2c	568	woven
+event:Free prescriptions	five_b3a	523	woven
+event:Geraint Thomas wins the Tour	five_b4c	407	woven
+event:Gerald’s journey	five_b3b	431	woven
+event:Gildas writes	five_b31c	334	woven
+event:Grand Slam 2008	five_b6b	429	woven
+event:Gresford	five_b10c	655	woven
+event:Gruffudd ap Cynan rebuilds Gwynedd	five_gsd2c	610	woven
+event:Gwynfor and S4C	five_gsd2c	566	woven
+event:Henry II turned back	five_gsd3c	707	woven
+event:Jesus College, Oxford	five_b6a	488	woven
+event:John Davies’s dictionary	five_b6a	502	woven
+event:John Jenkins sentenced	five_b3a	485	woven
+event:Keir Hardie for Merthyr	five_gsd3c	551	woven
+event:Liverpool says sorry	five_gsd3c	669	woven
+event:Macsen Wledig	five_b33b	338	woven
+event:Maelgwn and the yellow plague	five_gsd3c	564	woven
+event:Mail order is born	five_b26a	457	woven
+event:Mary Jones’s walk	five_gsd3c	681	woven
+event:Merfyn Frych	five_gsd3c	522	woven
+event:National Library and Museum	five_b4a	477	woven
+event:Nest’s sons sail for Ireland	five_b3c	398	woven
+event:Newport and Rebecca	five_b3b	229	woven
+event:Owain Gwynedd	five_b6c	379	woven
+event:Padarn at Llanbadarn Fawr	five_b6c	320	woven
+event:Patrick goes to Ireland	five_b4a	510	woven
+event:Pelagius	five_gsd3c	564	woven
+event:Pembroke Dock	five_b3b	350	woven
+event:Plaid Cymru leads Wales	five_gsd3c	509	woven
+event:Pontcysyllte opens	five_gsd3c	608	woven
+event:Pontcysyllte, World Heritage	five_b6a	505	woven
+event:Rebecca rides	five_b30a	559	woven
+event:Revenge for Rhodri	five_gsd3c	564	woven
+event:Riothamus, king of the Britons, crosses to Gaul	five_b6b	441	woven
+event:Robert Owen at New Lanark	five_b30c	401	woven
+event:Rome lets go	five_gsd3c	599	woven
+event:Rome meets the Deceangli	five_b30c	471	woven
+event:Senedd Cymru	five_gscb	617	woven
+event:Senghenydd	five_b20b	545	woven
+event:Sunday Closing Act	five_b19c	553	woven
+event:Tewdrig at Tintern	five_gsd4a	367	woven
+event:The Abbey Works	five_b3b	564	woven
+event:The Bible revised	five_b6c	408	woven
+event:The Bishop’s Palace at St Davids	five_gsd4a	451	woven
+event:The Book of Llandaf	five_b9c	615	woven
+event:The Book of the Three Birds	five_b4b	339	woven
+event:The Carmarthen eisteddfod	five_b30c	352	woven
+event:The Church in Wales	five_b5a	584	woven
+event:The Court of Great Sessions	five_gsd4a	393	woven
+event:The Cymmrodorion	five_b25c	511	woven
+event:The Depression	five_b4c	640	woven
+event:The Déisi in Dyfed	five_gsd4a	242	woven
+event:The Fed	five_b26c	454	woven
+event:The Ffestiniog Railway carries passengers	five_gsd4a	489	woven
+event:The Ffestiniog Railway opens	five_b29b	450	woven
+event:The Four Branches are written	five_b6a	429	woven
+event:The Future Generations Act	five_gsd4a	497	woven
+event:The Gorsedd joins the Eisteddfod	five_b9a	495	woven
+event:The Llanelli riots	five_b5b	481	woven
+event:The Mabinogion in English	five_b29a	507	woven
+event:The Methodists break away	five_b30b	446	woven
+event:The Millennium Stadium	five_gsd4b	613	woven
+event:The Mines Royal Act frees the mines of Wales	five_b9b	561	woven
+event:The NATO summit	five_gsd4b	597	woven
+event:The NHS	five_b26b	494	woven
+event:The Parys Druid pennies	five_b29c	380	woven
+event:The Ricemarch Psalter	five_b3b	732	woven
+event:The Royal Charter storm	five_b28a	516	woven
+event:The Ryder Cup in Wales	five_b4b	718	woven
+event:The Swansea Blitz	five_b2b	375	woven
+event:The Treachery of the Blue Books	five_b33c	301	woven
+event:The Tryweryn Act	five_b32a	375	woven
+event:The Tywyn stone	five_b2a	346	woven
+event:The Visions of the Sleeping Bard	five_gsd4b	616	woven
+event:The Wales Coast Path	five_b5b	619	woven
+event:The Welsh Not	five_b23c	527	woven
+event:The axe factory at Graig Lwyd	five_gsd4a	540	woven
+event:The black chair	five_b30b	369	woven
+event:The circulating schools	five_b6c	444	woven
+event:The elegy for Llywelyn	five_b30c	392	woven
+event:The equals sign	five_b9a	473	woven
+event:The first Assembly election	five_b6a	485	woven
+event:The first Gorsedd	five_b31c	344	woven
+event:The first Grand Slam	five_b6c	426	woven
+event:The first Welsh dictionary	five_gsd4a	479	woven
+event:The first Welsh-medium secondary school	five_b5b	470	woven
+event:The first old-age pensions	five_b31a	380	woven
+event:The first railway locomotive	five_b4c	366	woven
+event:The fortress at Caerleon	five_b3a	344	woven
+event:The great revival	five_b33c	292	woven
+event:The henges of Llandygái	five_gsd4a	433	woven
+event:The laws of Hywel Dda	-	0	woven
+event:The march to Liverpool	five_b6b	399	woven
+event:The peoples of Wales	five_gsd4b	608	woven
+event:The red dragon made official	five_b23a	506	woven
+event:The siege of Harlech	five_gsd4b	606	woven
+event:The songs of Heledd	five_b3a	548	woven
+event:The war of 1282 begins	five_b25a	505	woven
+event:The women’s peace petition	five_b9c	608	woven
+event:Tinkinswood	five_gsd4b	593	woven
+event:Tryweryn	five_b4b	369	woven
+event:Twm Siôn Cati	five_b9c	502	woven
+event:Tynged yr Iaith	five_gsd4b	535	woven
+event:Votes at sixteen	five_b26b	424	woven
+event:Wales at the World Cup	five_b6c	443	woven
+event:Wales beat the All Blacks	five_b33a	289	woven
+event:Welsh Language Act	five_b32a	390	woven
+event:William at St Davids	five_b32a	397	woven
+event:Y Beibl Bach	five_b27c	526	woven
+event:Yale	five_b30b	365	woven
+legend:afanc	five_b2c	672	woven
+legend:arthur	five_b4a	511	woven
+legend:blodeuwedd	five_b3a	707	woven
+legend:cantre	five_b4b	882	woven
+legend:dragons	-	0	woven
+legend:llynyfan	five_b13c	604	woven
+legend:macsen	five_b5b	565	woven
+legend:pwyll	five_b4a	556	woven
+legend:taliesin	five_b5c	652	woven
+legend:twm	five_b8b	539	woven
+legend:tylwyth	five_b10c	672	woven
+mabinogion:lludd	-	0	woven
+mabinogion:math	-	0	woven
+mabinogion:peredur	-	0	woven
+mabinogion:rhonabwy	-	0	woven
+mabinogion:taliesin	-	0	woven
+person:a-g-edwards	-	0	woven
+person:abraham-matthews	-	0	woven
+person:aelrhiw	-	0	woven
+person:afan-buellt	-	0	woven
+person:alexander-cordell	five_b22c	536	woven
+person:allen-raine	-	0	woven
+person:alun-hoddinott	five_b14b	572	woven
+person:alun-lewis	five_b27b	415	woven
+person:alun-wyn-jones	five_b7a	648	woven
+person:amr	five_b34a	548	woven
+person:amy-dillwyn	five_b19c	541	woven
+person:andrew-vicari	five_b7c	628	woven
+person:angharad-llwyd	-	0	woven
+person:annie-hughes-griffiths	five_b24a	562	woven
+person:anthony-hopkins	five_b26b	434	woven
+person:arafon	five_b15a	562	woven
+person:arawn	five_b31b	400	woven
+person:arianrhod	five_b28b	559	woven
+person:arthgal	five_b28c	432	woven
+person:arthur-machen	-	0	woven
+person:augustus-john	five_b10b	669	woven
+person:baglan	five_b29a	529	woven
+person:barti-ddu	five_b15c	626	woven
+person:bedwyr	five_b33c	302	woven
+person:benjamin-hall	-	0	woven
+person:bertrand-russell	five_b20a	505	woven
+person:betsi-cadwaladr	five_b24a	470	woven
+person:betty-campbell	five_b21c	470	woven
+person:beuno	five_b24c	617	woven
+person:bill-frost	five_b17b	541	woven
+person:billy-hughes	five_b18b	570	woven
+person:billy-meredith	five_b8a	532	woven
+person:blanche-parry	five_b11b	639	woven
+person:bleddyn-ap-cynfyn	five_b30a	423	woven
+person:blodeuwedd	five_b28a	469	woven
+person:bonnie-tyler	five_gsca	604	woven
+person:bran-fendigaid	-	0	woven
+person:branwen	five_b30c	391	woven
+person:brian-josephson	five_b12c	609	woven
+person:bridget-bevan	-	0	woven
+person:brinley-richards	-	0	woven
+person:brochwel-ysgithrog	five_b22a	488	woven
+person:bryn-terfel	five_b23a	481	woven
+person:brynach	five_b31b	409	woven
+person:buddug	five_b30a	495	woven
+person:bugi	-	0	woven
+person:cadell-ap-rhodri	five_b26c	385	woven
+person:cadfan	five_b31a	346	woven
+person:cadog	-	0	woven
+person:cadwallon-lawhir	five_b24c	476	woven
+person:cadwgan-ap-bleddyn	-	0	woven
+person:caemen	-	0	woven
+person:cai	five_b33a	247	woven
+person:camber	five_b7a	579	woven
+person:caradog-griffith-rhys-jones	five_b11b	641	woven
+person:caradog-llancarfan	five_b27c	591	woven
+person:caratacus	-	0	woven
+person:ceridwen	five_b31a	355	woven
+person:charlotte-church	five_b5b	585	woven
+person:clive-granger	five_b16a	578	woven
+person:colin-jackson	five_b19b	576	woven
+person:cybi	five_b18c	550	woven
+person:cynfran	-	0	woven
+person:cynllo	-	0	woven
+person:cynyr	-	0	woven
+person:dafydd-ap-gwilym	five_b33c	308	woven
+person:dafydd-iwan	five_b32c	384	woven
+person:dafydd-llwyd-mathafarn	-	0	woven
+person:daniel-james-gwyrosydd	five_b10c	638	woven
+person:deiniol	five_gsd2b	508	woven
+person:dennis-coslett	five_gsd2b	698	woven
+person:dic-penderyn	-	0	woven
+person:donald-davies	five_b25b	434	woven
+person:dwynwen	five_b13a	588	woven
+person:dyfnwal-hen	five_gsd4c	721	woven
+person:edmund-tudor	five_b13a	666	woven
+person:edmwnd-prys	five_b23b	477	woven
+person:ednyfed-fychan	five_b20c	517	woven
+person:edward-bowen	five_b31b	399	woven
+person:edwen	-	0	woven
+person:eileen-beasley	five_b22b	504	woven
+person:eliwlod	five_gsd1b	550	woven
+person:eluned-morgan	five_b5a	500	woven
+person:enzo-maccarinelli	-	0	woven
+person:ernest-jones	five_b8b	613	woven
+person:euddogwy	five_b8b	601	woven
+person:evan-james-williams	five_gsd2b	566	woven
+person:freddie-welsh	-	0	woven
+person:gareth-bale	five_b13b	607	woven
+person:george-douglas-pennant	five_b18a	569	woven
+person:grace-williams	five_b9a	536	woven
+person:gredifael	-	0	woven
+person:gruff-rhys	five_b18c	538	woven
+person:gruffudd-ap-cynan	five_b34a	242	woven
+person:gruffudd-ap-nicolas	-	0	woven
+person:gruffudd-ap-rhys	five_b33a	315	woven
+person:gwalchmai-ap-meilyr	five_ten_disc1207	182	woven
+person:gwenddolau	five_b31b	376	woven
+person:gwenwynwyn	five_b24a	495	woven
+person:gwenwynwyn	five_ten_u0712a	1346	woven
+person:gwerful-mechain	five_b15b	565	woven
+person:gwyddelan	-	0	woven
+person:gwyn-ap-nudd	five_b32a	369	woven
+person:gwyndaf-hen	-	0	woven
+person:gwynen	-	0	woven
+person:gwynllyw	five_b29c	538	woven
+person:harri-tudur	five_b31a	379	woven
+person:henry-jones	-	0	woven
+person:henry-morgan	five_b10a	639	woven
+person:henry-morgan	five_ten_visited1012	985	woven
+person:howard-winstone	-	0	woven
+person:hywel-ab-owain	five_b22b	477	woven
+person:iddon	-	0	woven
+person:idloes	-	0	woven
+person:idwal-foel	five_b26b	449	woven
+person:iorwerth-drwyndwn	-	0	woven
+person:iorwerth-peate	five_b32b	327	woven
+person:james-dean-bradfield	five_b12b	595	woven
+person:james-mansergh	five_b24a	663	woven
+person:jim-driscoll	-	0	woven
+person:joe-calzaghe	-	0	woven
+person:joe-cordina	-	0	woven
+person:john-cale	five_b16a	561	woven
+person:john-frost	five_b22a	529	woven
+person:john-henry-vivian	five_b24b	465	woven
+person:john-hughes-yuzovka	five_b17a	531	woven
+person:john-meurig-thomas	five_b11b	652	woven
+person:john-williams-archbishop	five_b9c	543	woven
+person:keir-hardie	five_b15a	573	woven
+person:kelly-jones	five_b15b	558	woven
+person:ken-follett	five_b18a	611	woven
+person:lady-charlotte-guest	-	0	woven
+person:lady-llanover	five_b33b	381	woven
+person:lauren-price	-	0	woven
+person:liam-williams	-	0	woven
+person:lloyd-george	five_b32c	441	woven
+person:llywelyn-ap-seisyll	five_b26a	585	woven
+person:lucy-thomas	five_b14c	570	woven
+person:luned	five_gsd4c	689	woven
+person:mabon	five_b33c	319	woven
+person:madog	five_gsd1b	714	woven
+person:madog-ap-maredudd	five_b32a	366	woven
+person:maelgwn-gwynedd	-	0	woven
+person:maredudd-ab-owain	five_b34a	214	woven
+person:mark-drakeford	five_b7c	667	woven
+person:mary-hopkin	five_b10a	630	woven
+person:megan-lloyd-george	five_b8b	533	woven
+person:meic-stephens	five_b21c	529	woven
+person:meilyr-brydydd	five_b18a	644	woven
+person:melangell	five_b25a	458	woven
+person:mererid-hopwood	five_b5a	469	woven
+person:michael-sheen	five_b5c	494	woven
+person:mike-peters	five_b18a	598	woven
+person:morgan-ab-owain	-	0	woven
+person:nest	five_gsd2b	225	woven
+person:owain-ap-beli	five_gsd4c	734	woven
+person:owain-ap-hywel	five_b34a	399	woven
+person:owain-cyfeiliog	five_b34b	471	woven
+person:owain-cyfeiliog	five_ten_u0712a	1363	woven
+person:owain-foel	five_b22a	488	woven
+person:patrick-jones	five_b7a	601	woven
+person:peredur	-	0	woven
+person:ralph-steadman	five_b11a	614	woven
+person:ray-gravell	five_b21b	498	woven
+person:ray-reardon	five_b14a	573	woven
+person:raymond-williams	five_b24b	520	woven
+person:rhodri-ab-owain-gwynedd	-	0	woven
+person:rhys-ap-tewdwr	-	0	woven
+person:rhys-davies	five_b17b	562	woven
+person:richard-crawshay	five_b19c	535	woven
+person:richey-edwards	five_b12a	605	woven
+person:rob-brydon	five_b2b	585	woven
+person:robbie-regan	-	0	woven
+person:robert-owen	five_b30c	392	woven
+person:ron-davies	five_b17b	572	woven
+person:rowland-jones	-	0	woven
+person:ryan-davies	five_b22c	560	woven
+person:saints-of-brycheiniog	-	0	woven
+person:saints-of-ceredigion	-	0	woven
+person:saints-of-dyffryn-clwyd	-	0	woven
+person:saints-of-gower-and-glamorgan	-	0	woven
+person:saints-of-llandeilo-fawr	-	0	woven
+person:saints-of-north-pembrokeshire	-	0	woven
+person:shane-williams	five_b15c	567	woven
+person:shirley-bassey	five_b5a	520	woven
+person:shirley-bassey	five_ten_visited1012	993	woven
+person:sian-phillips	five_b19a	539	woven
+person:sion-dafydd-rhys	five_b18c	552	woven
+person:stepney-davies	five_b8a	538	woven
+person:stepney-davies	five_ten_u0712b	1324	woven
+person:steve-jones	five_b8a	546	woven
+person:t-h-parry-williams	-	0	woven
+person:t-rowland-hughes	five_b6a	412	woven
+person:talhaearn	five_b9b	541	woven
+person:teilo	five_b32b	464	woven
+person:tenoi	-	0	woven
+person:terry-matthews	five_b2a	639	woven
+person:thomas-charles	five_b7a	245	woven
+person:tudno	five_b12a	604	woven
+person:tudur-aled	five_b7b	617	woven
+person:twm-carnabwth	five_b25a	464	woven
+person:urien-rheged	five_gsd2b	429	woven
+person:usyllt	-	0	woven
+person:w-j-parry	five_b26a	459	woven
+person:william-jones	five_b23b	503	woven
+person:william-mathias	five_b19c	572	woven
+person:william-preece	five_b13c	589	woven
+person:william-price	five_b16c	625	woven
+place:aberdulais-tin-works	-	0	woven
+place:aberffraw	five_b33a	176	woven
+place:botanic	five_b5a	534	woven
+place:caerwent	-	0	woven
+place:cofiwch-dryweryn	five_b28c	439	woven
+place:cwmystwyth	five_b29c	417	woven
+place:dinorwig	five_b4b	220	woven
+place:dowlais-ironworks	five_gsd4c	632	woven
+place:dowlais-ironworks	five_ten_bkj5	1040	woven
+place:east-orchard-castle	-	0	woven
+place:eliseg	five_b33b	353	woven
+place:fishguard	five_b4a	388	woven
+place:golden-grove	five_gsd4c	606	woven
+place:gors-fawr-stone-circle	-	0	woven
+place:greenfield	five_gsd4c	549	woven
+place:hen-domen	-	0	woven
+place:hendy-castle	-	0	woven
+place:lavernock	five_b14a	587	woven
+place:llancaiach-fawr	-	0	woven
+place:llancarfan	five_b10b	314	woven
+place:llanddowror	five_b6b	525	woven
+place:llanerchaeron	-	0	woven
+place:llangibby-castle	-	0	woven
+place:llanrhaeadr	five_b4c	395	woven
+place:llys-gwenllian	-	0	woven
+place:llysrhosyr	five_b19a	558	woven
+place:margam	five_gsd4c	562	woven
+place:mold	five_b32b	366	woven
+place:nantcribba-castle	-	0	woven
+place:neath-castle	-	0	woven
+place:neathabbey	five_gsd4c	487	woven
+place:penyberth	five_b4a	604	woven
+place:plas-baglan	-	0	woven
+place:rhondda-heritage-park	-	0	woven
+place:rudbaxton-rath	-	0	woven
+place:st-lythans-chambered-tomb	-	0	woven
+place:stfagans	-	0	woven
+place:trefeca	five_b9c	498	woven
+place:tudor-merchants-house-tenby	-	0	woven
+place:twlc-y-filiast-llangynog	-	0	woven
+place:vyrnwy	five_b25c	548	woven
+place:wool-museum	five_b30b	448	woven
+place:ybala	five_b9a	490	woven
+realm:ceredigion	five_b5c	601	woven
+realm:efrog	five_b2a	628	woven
+realm:elfed	five_b5a	598	woven
+realm:gwent	five_b27a	522	woven
+realm:gwy-a-hafren	five_b3b	607	woven
+realm:gwynedd	-	0	woven
+realm:meirionnydd	five_b2c	584	woven
+realm:powys	five_b32c	423	woven
+realm:rhos	five_b12b	596	woven
+text:achau-owain	-	0	woven
+text:ad-duw-meiddad	-	0	woven
+text:addaon	-	0	woven
+text:addfwynau-taliesin	-	0	woven
+text:amaethon	-	0	woven
+text:amlyn	-	0	woven
+text:animals	-	0	woven
+text:annales-glyndwr	five_tenp3a	989	woven
+text:ar-clawr-elfydd	-	0	woven
+text:ardwyreaf	-	0	woven
+text:arfon	-	0	woven
+text:asswynaf	-	0	woven
+text:auguries	-	0	woven
+text:bardic	-	0	woven
+text:bendith-y-wenwas	-	0	woven
+text:benfras	-	0	woven
+text:benfras-marwnad-dafydd	-	0	woven
+text:bidiau	-	0	woven
+text:bleddyn	-	0	woven
+text:bonedd	-	0	woven
+text:bown	-	0	woven
+text:braint	-	0	woven
+text:branhorn	-	0	woven
+text:brenhin-guirthvin	-	0	woven
+text:buchedd-beuno	-	0	woven
+text:buchedd-dewi	-	0	woven
+text:burial	-	0	woven
+text:byd-a-bywyd	-	0	woven
+text:cadair-taliesin	-	0	woven
+text:cadau-gwallawg	-	0	woven
+text:cadwallon	-	0	woven
+text:calan-gaeaf	-	0	woven
+text:calchfynydd	-	0	woven
+text:canu-gwallawg	-	0	woven
+text:canu-llywelyn	-	0	woven
+text:canu-y-byd-bychan	-	0	woven
+text:canu-y-byd-mawr	-	0	woven
+text:canu-y-cwrw	-	0	woven
+text:canu-y-gwynt	-	0	woven
+text:canu-y-medd	-	0	woven
+text:canu-y-meirch	-	0	woven
+text:cattwg	-	0	woven
+text:ceiliog-bronfraith	-	0	woven
+text:cein-gyfeddwch	-	0	woven
+text:cerdd-am-feib-llyr	-	0	woven
+text:charlemagne	-	0	woven
+text:claddu-ithel	-	0	woven
+text:collen	-	0	woven
+text:coronog	-	0	woven
+text:crane	-	0	woven
+text:cyfraith-y-gwragedd	-	0	woven
+text:cynddelw-englynion-owain-fychan	-	0	woven
+text:cynddylan	-	0	woven
+text:cyntaf-gair	-	0	woven
+text:dares	-	0	woven
+text:daronwy	-	0	woven
+text:demensuris	-	0	woven
+text:deus-duw	-	0	woven
+text:deus-ren	-	0	woven
+text:dinas-maon	-	0	woven
+text:du-dy-farch	-	0	woven
+text:dunod	-	0	woven
+text:duran	-	0	woven
+text:duw-yn-cymorth	-	0	woven
+text:eiri	-	0	woven
+text:elaeth	-	0	woven
+text:eneid-kid-im-guneit	-	0	woven
+text:giants	-	0	woven
+text:glaswawd-taliesin	-	0	woven
+text:gogoneddog-arglwydd	-	0	woven
+text:gorhoffedd-hywel	-	0	woven
+text:greal	-	0	woven
+text:gwagedd	-	0	woven
+text:gwaith-argoed-llwyfain	-	0	woven
+text:gwallt-llio	-	0	woven
+text:gwerth-gwyllt-a-dof	-	0	woven
+text:gwledig-ar-bennic	-	0	woven
+text:harleian	-	0	woven
+text:hen-gyfreithiau	-	0	woven
+text:horses	-	0	woven
+text:huail	-	0	woven
+text:huan	-	0	woven
+text:hywel-fwyall	-	0	woven
+text:iolo-poems	-	0	woven
+text:kervit-vrten	-	0	woven
+text:knights	-	0	woven
+text:kynaenad-keluit	-	0	woven
+text:leges-wallicae	-	0	woven
+text:llafurwr	-	0	woven
+text:llath-moesen	-	0	woven
+text:lleucu-llwyd	-	0	woven
+text:llyfr-colan	-	0	woven
+text:llyfr-prawf	-	0	woven
+text:llywelyn-fardd-arwyrain-owain	-	0	woven
+text:mal-rhod-yn-troi	-	0	woven
+text:march	-	0	woven
+text:marwnad-aeddon	-	0	woven
+text:marwnad-corroi	-	0	woven
+text:marwnad-dafydd	-	0	woven
+text:marwnad-ercwlf	-	0	woven
+text:marwnad-llywelyn	-	0	woven
+text:marwnad-madawg	-	0	woven
+text:marwnad-madog	-	0	woven
+text:marwnad-y-milfeib	-	0	woven
+text:marwysgafn-meilyr	-	0	woven
+text:meigant	-	0	woven
+text:melwas	-	0	woven
+text:modron	-	0	woven
+text:moli-duw	-	0	woven
+text:months	-	0	woven
+text:mostyn	-	0	woven
+text:myrddin-wyllt	-	0	woven
+text:nac-im-adneirun	-	0	woven
+text:oil	-	0	woven
+text:owain-goch	-	0	woven
+text:padarn	-	0	woven
+text:peirian	-	0	woven
+text:pen54	-	0	woven
+text:plaau-yr-aifft	-	0	woven
+text:preiddeu-annwfn	-	0	woven
+text:prester	-	0	woven
+text:prydydd-moch-arwyrain-llywelyn	-	0	woven
+text:prydydd-moch-llywelyn-milfyrdd	-	0	woven
+text:rhagoriaeth-gwallawg	-	0	woven
+text:rhydyrchafwy-duw	-	0	woven
+text:rhyfeddaf-na-chiawr	-	0	woven
+text:romani-kar	-	0	woven
+text:saints-descent	-	0	woven
+text:segrave	-	0	woven
+text:sion-eos	-	0	woven
+text:sion-y-glyn	-	0	woven
+text:six-ages	-	0	woven
+text:teilo	-	0	woven
+text:tra-vom-kyd-keredd	-	0	woven
+text:treasures	-	0	woven
+text:troell-y-gwir	-	0	woven
+text:troelus	-	0	woven
+text:trystan	-	0	woven
+text:tysilio	-	0	woven
+text:vita-brynach	-	0	woven
+text:vita-cadoci	-	0	woven
+text:vita-carannog	-	0	woven
+text:vita-cybi	-	0	woven
+text:vita-gwenfrewi	-	0	woven
+text:vita-gwynllyw	-	0	woven
+text:vita-illtud	-	0	woven
+text:vita-padarn	-	0	woven
+text:vita-tathyw	-	0	woven
+text:vortigern	-	0	woven
+text:y-drindod-dragwyddol	-	0	woven
+text:y-gofeisws-byd	-	0	woven
+text:yr-afallennau	-	0	woven
+text:ystorie	-	0	woven
+town:town-aberaeron	five_b15c	585	woven
+town:town-abercynon	five_b12c	595	woven
+town:town-aberdaron	five_b2c	669	woven
+town:town-aberdulais	five_b10a	639	woven
+town:town-aberdyfi	five_b13a	590	woven
+town:town-aberfan	five_b18c	532	woven
+town:town-aberffraw	five_b10b	640	woven
+town:town-amlwch	five_b11a	626	woven
+town:town-ammanford	five_b13c	600	woven
+town:town-bala	five_b12b	614	woven
+town:town-bargoed	five_b14a	571	woven
+town:town-beddgelert	five_b13a	596	woven
+town:town-betws-y-coed	five_b13b	588	woven
+town:town-blackwood	five_b13b	586	woven
+town:town-blaenavon	five_b12b	610	woven
+town:town-borth	five_b11a	621	woven
+town:town-borth	five_ten_disc1207b	253	woven
+town:town-briton-ferry	five_b10c	600	woven
+town:town-caernarfon	five_b26a	436	woven
+town:town-caldicot	five_b11b	650	woven
+town:town-caldicot	five_ten_disc1208	354	woven
+town:town-carew	five_b18b	524	woven
+town:town-cemaes	five_b11a	634	woven
+town:town-chirk	five_b11c	639	woven
+town:town-clydach	five_b7c	637	woven
+town:town-clynnog-fawr	five_b12c	620	woven
+town:town-connahs-quay	five_b7a	581	woven
+town:town-cowbridge	five_b15c	585	woven
+town:town-crumlin	five_b12b	612	woven
+town:town-cwmbran	five_b7b	624	woven
+town:town-denbigh	five_b14c	585	woven
+town:town-dolwyddelan	five_b11b	619	woven
+town:town-dyffryn-ardudwy	five_b11c	651	woven
+town:town-ebbw-vale	five_b10b	647	woven
+town:town-ferndale	five_b10c	647	woven
+town:town-fishguard	five_b14c	589	woven
+town:town-fishguard	five_ten_disc1221a	399	woven
+town:town-gelligaer	five_b19b	524	woven
+town:town-goodwick	five_b11a	611	woven
+town:town-greenfield	five_b13b	551	woven
+town:town-gresford	five_b12b	613	woven
+town:town-guilsfield	five_b10c	641	woven
+town:town-haverfordwest	five_b17c	558	woven
+town:town-haverfordwest	five_tenp3b	1075	woven
+town:town-holywell	five_b13a	574	woven
+town:town-kidwelly	five_b17c	570	woven
+town:town-lampeter	five_b12c	598	woven
+town:town-laugharne	five_b17a	566	woven
+town:town-llandaff	five_b16b	623	woven
+town:town-llanddewi-brefi	five_b15a	591	woven
+town:town-llanddowror	five_b11b	617	woven
+town:town-llandovery	five_ten_d2611u	1622	woven
+town:town-llandysul	five_b10a	633	woven
+town:town-llanelli	five_b14a	587	woven
+town:town-llanfairfechan	five_b15b	564	woven
+town:town-llanfairpwllgwyngyll	five_b10a	641	woven
+town:town-llanfihangel-crucorney	five_b3b	596	woven
+town:town-llangeitho	five_b10c	639	woven
+town:town-llangollen	five_b20b	609	woven
+town:town-llangrannog	five_b12a	610	woven
+town:town-llanidloes	five_b20c	626	woven
+town:town-llansanffraid-glan-conwy	five_b7b	644	woven
+town:town-llantwit-major	five_b10a	639	woven
+town:town-llanuwchllyn	five_b7a	617	woven
+town:town-llanwddyn	five_b11b	593	woven
+town:town-llanybydder	five_b14a	571	woven
+town:town-llanystumdwy	five_b13b	576	woven
+town:town-loughor	five_b16b	573	woven
+town:town-maesteg	five_b16a	574	woven
+town:town-manorbier	five_b12a	599	woven
+town:town-meifod	five_b4a	750	woven
+town:town-menai-bridge	five_b17a	562	woven
+town:town-mold	five_b15b	584	woven
+town:town-mountain-ash	five_b3c	719	woven
+town:town-mumbles	five_b14b	571	woven
+town:town-myddfai	five_b7c	654	woven
+town:town-nefyn	five_b5a	522	woven
+town:town-nelson	five_b16a	570	woven
+town:town-new-quay	five_b11a	632	woven
+town:town-newborough	five_b17b	576	woven
+town:town-newport	five_b17b	560	woven
+town:town-neyland	five_b12c	606	woven
+town:town-ogmore-by-sea	five_b13c	587	woven
+town:town-pembroke-dock	five_b7c	583	woven
+town:town-penarth	five_b15c	584	woven
+town:town-penclawdd	five_b16b	545	woven
+town:town-penmachno	five_b10b	645	woven
+town:town-penmynydd	five_b14b	575	woven
+town:town-penygroes	five_b11a	618	woven
+town:town-pontardawe	five_b16b	557	woven
+town:town-pontarddulais	five_b10c	650	woven
+town:town-pontrhydfendigaid	five_b11a	604	woven
+town:town-pontrhydyfen	five_b11c	614	woven
+town:town-porth	five_b23a	475	woven
+town:town-prestatyn	five_b16c	557	woven
+town:town-presteigne	five_b10c	648	woven
+town:town-pumsaint	five_b11a	617	woven
+town:town-pwllheli	five_b19b	510	woven
+town:town-rhosllannerchrugog	five_b12a	592	woven
+town:town-rhyl	five_b3a	582	woven
+town:town-saundersfoot	five_b2a	589	woven
+town:town-senghenydd	five_b17a	543	woven
+town:town-six-bells	five_b10b	635	woven
+town:town-st-davids	five_b23c	488	woven
+town:town-st-dogmaels	five_b8c	561	woven
+town:town-st-donats	five_b3c	566	woven
+town:town-swansea	five_b33c	180	woven
+town:town-talysarn	five_b14a	592	woven
+town:town-tenby	five_b11b	632	woven
+town:town-tintern	five_b13a	581	woven
+town:town-tongwynlais	five_b11b	625	woven
+town:town-tredegar	five_b17a	553	woven
+town:town-trefriw	five_b11a	628	woven
+town:town-treharris	five_b11c	641	woven
+town:town-treherbert	five_b11b	630	woven
+town:town-trellech	five_b13b	643	woven
+town:town-treorchy	five_b10a	656	woven
+town:town-usk	five_b10a	642	woven
+town:town-valley	five_b10c	650	woven
+town:town-welshpool	five_b14b	588	woven
+town:town-wrexham	five_b25b	566	woven
+town:town-wrexham	five_ten_disc1207	370	woven

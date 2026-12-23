@@ -8,6 +8,8 @@ Never mention Google, searches, visits or visitor numbers (Ifan, 30 Nov 2026): s
 The newest line must come first. The home page shows the first three.
 """
 
+import daily
+
 NEWS = [
     ('2026-12-23', 'The First Million-Pound Cheque: the Page Has Grown', 'Y Siec Filiwn Punt Gyntaf: Mae’r Dudalen wedi Tyfu', 'The page on the world’s first £1 million cheque has grown into a full story: the Coal Exchange hall with its tide-clock lions, the shipowners of Mount Stuart Square, Cardiff’s City Hall, and Sir William Reardon Smith, the cabin boy from Appledore who died on 23 December 1935.', 'Mae’r dudalen am siec £1 miliwn gyntaf y byd wedi tyfu’n stori lawn: neuadd y Gyfnewidfa Lo a’i llewod cloc y llanw, perchnogion llongau Sgwâr Mount Stuart, Neuadd y Ddinas Caerdydd, a Syr William Reardon Smith, y bachgen caban o Appledore a fu farw ar 23 Rhagfyr 1935.', 'event-the-first-million-pound-cheque.html'),
     ('2026-12-23', 'The Rossett Roman Villa and the Emperor’s Lead', 'Fila Rufeinig yr Orsedd a Phlwm yr Ymerawdwr', 'A new long read: a bar of Nero’s lead found in a field near Wrexham, and the first Roman villa confirmed in north Wales.', 'Erthygl hir newydd: bar o blwm Nero a gafwyd mewn cae ger Wrecsam, a’r fila Rufeinig gyntaf i’w chadarnhau yng ngogledd Cymru.', 'story-rossett-roman-villa.html'),
@@ -4615,6 +4617,19 @@ TIMES = {
 }
 # Newest first, always: sort by date (a stable sort keeps the hand order within one day).
 NEWS.sort(key=lambda n: n[0], reverse=True)
+
+
+# Lines dated ahead wait for their day (Ifan, 22 Dec 2026, item 36): a line shows everywhere at once (home page, What's New,
+# feeds, Menu dot, weekly email) from the first build on its own date in Wales, and nowhere before. The hourly publish always
+# builds afresh after midnight, so nothing else has to run. Finished work should carry the day it goes live.
+def split(news, today):
+    """(lines to show, lines still waiting), by today's date in Wales as YYYY-MM-DD."""
+    return [n for n in news if n[0] <= today], [n for n in news if n[0] > today]
+
+
+NEWS, WAITING = split(NEWS, daily.wales_today().isoformat())
+if WAITING:
+    print(f"What's New: {len(WAITING)} line(s) dated ahead wait for their day (next {WAITING[-1][0]}: {WAITING[-1][1]})")
 
 
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened

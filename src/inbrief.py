@@ -183,6 +183,60 @@ def _sources(text):
     return out[:40]
 
 
+def _countries():
+    with open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "place_country.tsv"), encoding="utf-8") as fh:
+        return dict(ln.rstrip("\r\n").split("\t") for ln in fh if ln.strip() and not ln.startswith("#"))
+
+
+COUNTRY = _countries()   # home place -> country code, "-" for an old kingdom or land (Ifan's list, 22 Dec 2026, item 34)
+NO_CODE = set()          # places met in this build that are not in the list: named in the build's report
+
+
+def _home(place):
+    """A home place for the hidden labels: its name as written, and its country only where that has been checked."""
+    if place not in COUNTRY:
+        NO_CODE.add(place)
+    c = COUNTRY.get(place, "-")
+    return {"@type": "Place", "name": place, **({"address": {"@type": "PostalAddress", "addressCountry": c}} if c != "-" else {})}
+
+
+_DATE = re.compile(r"^(-?)(\d{1,4})(-(?:0[1-9]|1[0-2])(?:-(?:0[1-9]|[12]\d|3[01]))?)?$")
+
+
+def _date(d):
+    """'578' -> '0578', '1404–1406' -> '1404/1406'; None for words ('Age of Arthur', 'c. 619'): the labels never state as
+    exact what the page gives as a tradition or as about."""
+    parts = [x.strip() for x in re.split(r"[–/]", str(d))]
+    out = []
+    for x in parts:
+        m = _DATE.match(x)
+        if not m:
+            return None
+        out.append(f"{m.group(1)}{int(m.group(2)):04d}{m.group(3) or ''}")
+    return "/".join(out) if len(out) <= 2 else None
+
+
+def _event(e, d, p):
+    d = _date(d)
+    return {"@type": "Event", "name": e, **({"startDate": d.split("/")[0]} if d else {}), **({"endDate": d.split("/")[1]} if d and "/" in d else {}),
+            **({"location": {"@type": "Place", "name": p}} if str(p or "").strip() else {})}
+
+
+def _names(v):
+    """A list of names; one name written without its list brackets is one name, never its letters."""
+    return [x.strip() for x in ([v] if isinstance(v, str) else v or []) if x and x.strip()]
+
+
+def check():
+    """After ld() has run: an In Brief box with its text missing in one language stops the build; home places with no
+    country yet are listed."""
+    bad = [k for k, b in BRIEF.items() if not (b.get("en") or "").strip() or not (b.get("cy") or "").strip()]
+    if bad:
+        raise SystemExit(f"IN BRIEF TEXT MISSING in one language on {len(bad)} page(s) (src/inbrief.py): " + ", ".join(bad[:20]))
+    if NO_CODE:
+        print("Home places with no country yet (check and add them to src/place_country.tsv): " + ", ".join(sorted(NO_CODE)))
+
+
 def ld(name, text):
     """Adds the hidden labels to the page's structured data: the In Brief as the page's abstract, who/when/where, and
     the sources. name is the page name after the split ('cy/...' for the Cymraeg twin)."""
@@ -204,11 +258,11 @@ def ld(name, text):
     if main.get("@type") == "Person":
         for k in ("alternateName", "jobTitle"):
             if a.get(k):
-                main.setdefault(k, a[k])
+                main.setdefault(k, _names(a[k]) if k == "alternateName" else a[k])
         if a.get("homeLocation"):
-            main.setdefault("homeLocation", [{"@type": "Place", "name": p, "address": {"@type": "PostalAddress", "addressCountry": "GB-WLS"}} for p in a["homeLocation"]])
+            main.setdefault("homeLocation", [_home(p) for p in _names(a["homeLocation"])])
         if a.get("events"):
-            main["subjectOf"] = [{"@type": "Event", "name": e, "startDate": d, "location": {"@type": "Place", "name": p}} for e, d, p in a["events"]]
+            main["subjectOf"] = [_event(e, d, p) for e, d, p in a["events"] if str(e or "").strip()]
     src = _sources(text)
     if src:
         main["citation"] = src
