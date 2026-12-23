@@ -4434,3 +4434,30 @@ DC23W = {"battle-the-fall-of-rhodri-mawr.html": "Sut y syrthiodd Rhodri Fawr, br
          "person-sons-of-iaen.html": "Chwe brawd o lys y Brenin Arthur yn Culhwch ac Olwen, gwŷr Caer Dathal yn Arfon a thylwyth tad Arthur: eu henwau, eu chwaer a’r achau Cymreig."}
 assert all(len(v) <= 65 for v in list(T23W.values()) + list(TC23W.values()))
 T.update(T23W); TC.update(TC23W); D.update(D23W); DC.update(DC23W)
+
+# 23 Dec grown pages (searched-pages thread, batch 12)
+T23X = {"person-carwyn-jones.html": "Carwyn Jones: First Minister of Wales 2009–2018, Later Lord Jones",
+        "person-asa.html": "Saint Asa (Asaph): First Welsh Bishop of Llanelwy, St Asaph",
+        "person-briog.html": "Saint Briog (Brioc): From Ceredigion to Saint-Brieuc in Brittany",
+        "person-cado.html": "Saint Cado (Cadwy, Cador): Prince of Cornwall at Arthur’s Side",
+        "person-caw-o-brydyn.html": "Caw of Prydyn: Father of Gildas and of a Welsh Holy Family"}
+TC23X = {"person-carwyn-jones.html": "Carwyn Jones: Prif Weinidog Cymru 2009–2018 a’r Arglwydd Jones",
+         "person-ceiriog.html": "Ceiriog (John Ceiriog Hughes): Bardd Caneuon Cymru a’r Hen Alawon",
+         "person-asa.html": "Sant Asa (Asaph): Esgob Cymreig Cyntaf Llanelwy",
+         "person-briog.html": "Sant Briog: O Geredigion i Sant-Brieg, Un o Seintiau Llydaw",
+         "person-cado.html": "Sant Cado (Cadwy, Cador): Tywysog Cernyw wrth Ochr Arthur",
+         "person-caw-o-brydyn.html": "Caw o Brydyn: Tad Gildas ac Un o Dair Gwelygordd y Saint"}
+D23X = {"person-carwyn-jones.html": "Carwyn Jones, Welsh-speaking barrister from Bridgend and First Minister of Wales 2009–2018: the 2011 referendum, the Welsh language law, organ donation and the Lords.",
+        "person-ceiriog.html": "Ceiriog, John Ceiriog Hughes (1832–1887), the poet of Llanarmon Dyffryn Ceiriog who gave Welsh words to the old harp airs: Manchester, Myfanwy Fychan, Alun Mabon.",
+        "person-asa.html": "Asa (Asaph), first Welsh bishop of Llanelwy: Cyndeyrn’s pupil, the coals in his apron, his cathedral, fair, poets and wells in Tegeingl.",
+        "person-briog.html": "Briog (Brioc) of Ceredigion, a founder saint of Brittany: Paris, Llandyfriog, the voyage by Cornwall, Rhiwal and the see of Saint-Brieuc.",
+        "person-cado.html": "Saint Cado, Cadwy son of Geraint of Devon and Cornwall: a saint of Llancarfan, Cato beside Arthur in the Life of Carannog, Cador of Cornwall in the Welsh chronicles.",
+        "person-caw-o-brydyn.html": "Caw of Prydyn, lord on the Clyde and father of Gildas: his saintly children in Anglesey and Wales, and his deeds at Arthur’s court in Culhwch and Olwen."}
+DC23X = {"person-carwyn-jones.html": "Carwyn Jones, bargyfreithiwr Cymraeg o Ben-y-bont a Phrif Weinidog Cymru 2009–2018: refferendwm 2011, Mesur y Gymraeg, rhoi organau a Thŷ’r Arglwyddi.",
+         "person-ceiriog.html": "Ceiriog, John Ceiriog Hughes (1832–1887), bardd Llanarmon Dyffryn Ceiriog a roddodd eiriau Cymraeg i hen alawon y delyn: Manceinion, Myfanwy Fychan, Alun Mabon.",
+         "person-asa.html": "Asa (Asaph), esgob Cymreig cyntaf Llanelwy: disgybl Cyndeyrn, y marwor yn ei ffedog, ei eglwys gadeiriol, ei ffair, y beirdd a’i ffynhonnau.",
+         "person-briog.html": "Briog o Geredigion, un o saith sant sefydlu Llydaw: Paris, Llandyfrïog, y fordaith drwy Gernyw, Rhiwal ac esgobaeth Sant-Brieg.",
+         "person-cado.html": "Sant Cado, Cadwy fab Geraint o Ddyfnaint a Chernyw: sant o Lancarfan, Cato wrth ochr Arthur ym Muchedd Carannog, Cador o Gernyw yng nghroniclau Cymru.",
+         "person-caw-o-brydyn.html": "Caw o Brydyn, arglwydd ar afon Clud a thad Gildas: ei blant sanctaidd ym Môn a Chymru, a’i gampau yn llys Arthur yn Culhwch ac Olwen."}
+assert all(len(v) <= 65 for v in list(T23X.values()) + list(TC23X.values()))
+T.update(T23X); TC.update(TC23X); D.update(D23X); DC.update(DC23X)

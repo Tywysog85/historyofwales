@@ -1,0 +1,41 @@
+# -*- coding: utf-8 -*-
+"""Question-and-answer sets, batch sd12a (23 December 2026): Carwyn Jones and Ceiriog, in English and Cymraeg."""
+
+FAQ = {
+    "person-carwyn-jones.html": [
+        ("When was Carwyn Jones First Minister of Wales?",
+         "From 10 December 2009, when he took the oath in his office at Cathays Park, until December 2018, when Mark Drakeford followed him. He had won the Welsh Labour leadership on 1 December 2009 with almost 52 per cent of the vote.",
+         "Pryd oedd Carwyn Jones yn Brif Weinidog Cymru?",
+         "O 10 Rhagfyr 2009, pan dyngodd y llw yn ei swyddfa ym Mharc Cathays, hyd Ragfyr 2018, pan ddilynwyd ef gan Mark Drakeford. Roedd wedi ennill arweinyddiaeth Llafur Cymru ar 1 Rhagfyr 2009 gyda bron i 52 y cant o’r bleidlais."),
+        ("What did Carwyn Jones say after the 2011 referendum?",
+         "When Wales voted yes on 3 March 2011, by 517,132 votes to 297,380, giving the Assembly the power to make laws in all its twenty subject areas, he said: ‘Today an old nation came of age.’",
+         "Beth ddywedodd Carwyn Jones wedi refferendwm 2011?",
+         "Pan bleidleisiodd Cymru o blaid ar 3 Mawrth 2011, o 517,132 o bleidleisiau i 297,380, gan roi’r hawl i’r Cynulliad lunio deddfau ym mhob un o’i ugain maes, dywedodd: ‘Today an old nation came of age.’"),
+        ("Which laws were made in Wales while he was First Minister?",
+         "Among them were the Welsh Language (Wales) Measure 2011, the Human Transplantation (Wales) Act 2013, which made Wales the first nation in the UK with deemed consent for organ donation from 1 December 2015, the Active Travel (Wales) Act 2013 and the Well-being of Future Generations (Wales) Act 2015.",
+         "Pa ddeddfau a wnaed yng Nghymru pan oedd yn Brif Weinidog?",
+         "Yn eu plith roedd Mesur y Gymraeg (Cymru) 2011, Deddf Trawsblannu Dynol (Cymru) 2013, a wnaeth Gymru y genedl gyntaf yn y DU â chydsyniad tybiedig i roi organau o 1 Rhagfyr 2015, Deddf Teithio Llesol (Cymru) 2013 a Deddf Llesiant Cenedlaethau’r Dyfodol (Cymru) 2015."),
+        ("What is Carwyn Jones’s title in the House of Lords?",
+         "He is Lord Jones of Penybont, a baron created by letters patent of 23 January 2025. His title carries the Cymraeg name of Bridgend, the town where he grew up and which he represented in the Assembly from 1999 to 2021.",
+         "Beth yw teitl Carwyn Jones yn Nhŷ’r Arglwyddi?",
+         "Ef yw’r Arglwydd Jones o Ben-y-bont, barwn a grëwyd drwy freinlythyrau 23 Ionawr 2025. Mae ei deitl yn dwyn enw Cymraeg Pen-y-bont ar Ogwr, y dref lle’i magwyd ac a gynrychiolodd yn y Cynulliad o 1999 hyd 2021."),
+    ],
+    "person-ceiriog.html": [
+        ("Why was John Hughes called Ceiriog?",
+         "In Manchester his friend R. J. Derfel, who objected to English surnames, begged him to take a Welsh name as Derfel had done. John Hughes set the name of his home valley, Ceiriog, between his first name and his surname.",
+         "Pam y galwyd John Hughes yn Ceiriog?",
+         "Ym Manceinion erfyniodd ei gyfaill R. J. Derfel, a wrthwynebai gyfenwau Saesneg, arno i gymryd enw Cymraeg fel y gwnaeth Derfel. Rhoddodd John Hughes enw dyffryn ei gartref, Ceiriog, rhwng ei enw cyntaf a’i gyfenw."),
+        ("What made Ceiriog famous?",
+         "His love poem Myfanwy Fychan won the prize at the Llangollen Eisteddfod in 1858 and made his name at once. His first book, Oriau’r Hwyr (1860), became one of the most popular books in Wales, and Oriau’r Bore (1862) held Alun Mabon, the songs of a hill shepherd.",
+         "Beth a wnaeth Ceiriog yn enwog?",
+         "Enillodd ei gerdd serch Myfanwy Fychan y wobr yn Eisteddfod Llangollen yn 1858 a gwneud ei enw ar unwaith. Daeth ei lyfr cyntaf, Oriau’r Hwyr (1860), yn un o’r llyfrau mwyaf poblogaidd yng Nghymru, ac yn Oriau’r Bore (1862) yr oedd Alun Mabon, caneuon bugail o’r bryniau."),
+        ("How did Ceiriog write his songs?",
+         "He gave words to the old Welsh airs of the harpists, so turning them into songs. He searched out the history of the airs, listed 1,195 of them in Y Bardd a’r Cerddor, and wrote an essay on fitting words to a melody; about fifty of his songs were written for Brinley Richards’s Songs of Wales.",
+         "Sut yr ysgrifennai Ceiriog ei ganeuon?",
+         "Rhoddai eiriau i hen alawon Cymreig y telynorion, gan eu troi felly’n ganeuon. Chwiliodd hanes yr alawon, rhestrodd 1,195 ohonynt yn Y Bardd a’r Cerddor, ac ysgrifennodd ysgrif ar roi geiriau ar alaw; ysgrifennwyd tua hanner cant o’i ganeuon ar gyfer Songs of Wales Brinley Richards."),
+        ("Where is Ceiriog buried?",
+         "He died at Caersws on 23 April 1887, where he ran the railway line to the Van lead mines, and was buried at Llanwnnog near Caersws. The cross over his grave bears an englyn of his own.",
+         "Ble mae Ceiriog wedi’i gladdu?",
+         "Bu farw yng Nghaersŵs ar 23 Ebrill 1887, lle bu’n gofalu am y rheilffordd i fwyngloddiau plwm y Fan, a’i gladdu yn Llanwnnog ger Caersŵs. Mae englyn o’i waith ei hun ar y groes uwch ei fedd."),
+    ],
+}
