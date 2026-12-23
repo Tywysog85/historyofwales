@@ -11,7 +11,7 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
-    ("2026-12-23", 'Dafydd Benfras’s Elegies and Meilyr’s Poem', 'Marwnadau Dafydd Benfras a Cherdd Meilyr',
+    ("2026-12-23", 'Dafydd Benfras’s Elegies and Meilir’s Poem', 'Marwnadau Dafydd Benfras a Cherdd Meilyr',
      'Six more old poems now have their full story: Dafydd Benfras’s elegy for Llywelyn the Great and his two sons, his elegies for Gruffudd ab Ednyfed and for Llywelyn the Great, his poem on the rise of Llywelyn ap Gruffudd and his awdl to God and to Llywelyn, and Meilir ap Gwalchmai’s “Do not blame God”. Guto’r Glyn’s Valle Crucis poems and two pages of Tudur Aled gained an In Brief box and questions.',
      'Mae gan chwe hen gerdd arall eu stori lawn: marwnad Dafydd Benfras i Lywelyn Fawr a’i ddau fab, ei farwnadau i Ruffudd ab Ednyfed ac i Lywelyn Fawr, ei gerdd ar gynnydd Llywelyn ap Gruffudd a’i awdl i Dduw ac i Lywelyn, ac awdl Meilir ap Gwalchmai i Dduw. Cafodd cerddi Glyn y Groes Guto’r Glyn a dwy dudalen gan Dudur Aled flwch Yn Gryno a chwestiynau.',
      'text-benfras-marwnad-llywelyn.html'),
