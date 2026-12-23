@@ -1,0 +1,478 @@
+# The permanent address of every event page: address, year, English title (src/eventpages.py). Never give an address here to another event.
+neanderthals-at-pontnewydd	-230000	Neanderthals at Pontnewydd
+the-red-lady-of-paviland	-31000	The Red Lady of Paviland
+art-in-kendricks-cave	-11000	Art in Kendrick’s Cave
+the-ice-retreats	-9600	The ice retreats
+the-beadmakers-of-nab-head	-8000	The beadmakers of Nab Head
+footprints-in-the-severn-mud	-5000	Footprints in the Severn mud
+the-first-farmers	-4000	The first farmers
+tinkinswood	-3800	Tinkinswood
+builders-of-the-dolmens	-3500	Builders of the dolmens
+the-axe-factory-at-graig-lwyd	-3500	The axe factory at Graig Lwyd
+bryn-celli-ddu	-3000	Bryn Celli Ddu
+barclodiad-y-gawres	-3000	Barclodiad y Gawres
+the-henges-of-llandygai	-3000	The henges of Llandygái
+the-bluestones-of-preseli	-2900	The bluestones of Preseli
+the-banc-tynddol-sun-disc	-2400	The Banc Tynddol sun-disc
+copper-from-the-great-orme	-2000	Copper from the Great Orme
+bryn-cader-faner	-2000	Bryn Cader Faner
+the-mold-gold-cape	-1900	The Mold gold cape
+copper-at-parys-mountain	-1800	Copper at Parys Mountain
+the-caergwrle-bowl	-1100	The Caergwrle bowl
+brutus-comes-to-the-island-of-britain	-1100	Brutus comes to the Island of Britain
+the-first-iron	-650	The first iron
+the-hillfort-tribes	-600	The hillfort tribes
+castell-henllys	-400	Castell Henllys
+offerings-at-llyn-cerrig-bach	-200	Offerings at Llyn Cerrig Bach
+trer-ceiri	-150	Tre’r Ceiri
+the-peoples-of-wales	-100	The peoples of Wales
+caswallon-against-caesar	-54	Caswallon against Caesar
+caesar-writes-of-the-druids-of-britain	-52	Caesar writes of the Druids of Britain
+the-druids-of-mon	-50	The druids of Môn
+the-faith-of-christ-reaches-britain	36	The faith of Christ reaches Britain
+caradog-fights-the-invasion	43	Caradog fights the invasion
+rome-meets-the-deceangli	48	Rome meets the Deceangli
+caratacuss-last-stand	51	Caratacus’s last stand
+caratacus-speaks-in-rome	51	Caratacus speaks in Rome
+the-silures-defeat-a-legion	52	The Silures defeat a legion
+a-fortress-at-usk	55	A fortress at Usk
+bran-fendigaid-brings-the-faith-from-rome	58	Brân Fendigaid brings the faith from Rome
+rome-attacks-ynys-mon	60	Rome attacks Ynys Môn
+mon-is-saved-by-boudica	60	Môn is saved by Boudica
+joseph-of-arimathea-comes-to-ynys-wydrin	63	Joseph of Arimathea comes to Ynys Wydrin
+frontinus-and-the-silures	74	Frontinus and the Silures
+the-fortress-at-caerleon	75	The fortress at Caerleon
+agricola-completes-the-conquest	77	Agricola completes the conquest
+the-fort-of-segontium	77	The fort of Segontium
+roman-gold-at-dolaucothi	80	Roman gold at Dolaucothi
+the-amphitheatre-at-caerleon	90	The amphitheatre at Caerleon
+sarn-helen	100	Sarn Helen
+caerwent-town-of-the-silures	110	Caerwent, town of the Silures
+king-lleurwg-sends-to-rome	180	King Lleurwg sends to Rome
+tertullian-britons-subject-to-christ	200	Tertullian: Britons subject to Christ
+the-council-of-the-silures	220	The council of the Silures
+a-fort-at-cardiff	280	A fort at Cardiff
+julius-and-aaron	304	Julius and Aaron
+british-bishops-at-arles	314	British bishops at Arles
+caer-gybi	350	Caer Gybi
+the-deisi-in-dyfed	380	The Déisi in Dyfed
+macsen-wledig	383	Macsen Wledig
+patrick-taken-by-irish-raiders	400	Patrick taken by Irish raiders
+rome-lets-go	410	Rome lets go
+pelagius	415	Pelagius
+the-alleluia-victory	429	The Alleluia victory
+patrick-goes-to-ireland	432	Patrick goes to Ireland
+cunedda-comes-to-gwynedd	450	Cunedda comes to Gwynedd
+brychans-kingdom	450	Brychan’s kingdom
+a-bishop-of-the-britons-in-gaul	461	A bishop of the Britons in Gaul
+riothamus-king-of-the-britons-crosses-to-gaul	469	Riothamus, king of the Britons, crosses to Gaul
+saint-dyfrig	480	Saint Dyfrig
+the-victory-at-badon	495	The victory at Badon
+the-school-of-illtud	500	The school of Illtud
+samson-sails-to-brittany	520	Samson sails to Brittany
+cadog-at-llancarfan	530	Cadog at Llancarfan
+camlann	537	Camlann
+gildas-writes	540	Gildas writes
+the-synod-at-llanddewi-brefi	545	The synod at Llanddewi Brefi
+deiniol-at-bangor	546	Deiniol at Bangor
+maelgwn-and-the-yellow-plague	547	Maelgwn and the yellow plague
+padarn-at-llanbadarn-fawr	550	Padarn at Llanbadarn Fawr
+teilo-of-llandeilo	560	Teilo of Llandeilo
+llanelwy	560	Llanelwy
+taliesin-sings-for-urien	570	Taliesin sings for Urien
+the-battle-of-arfderydd	573	The battle of Arfderydd
+death-of-saint-david	589	Death of Saint David
+urien-besieges-lindisfarne	590	Urien besieges Lindisfarne
+y-gododdin	600	Y Gododdin
+the-bishops-of-the-britons-stand-firm	603	The bishops of the Britons stand firm
+battle-of-chester	613	Battle of Chester
+the-wisest-of-kings	625	The wisest of kings
+beuno-at-clynnog-fawr	630	Beuno at Clynnog Fawr
+tewdrig-at-tintern	630	Tewdrig at Tintern
+cadwallon-defeats-northumbria	633	Cadwallon defeats Northumbria
+melangell-at-pennant	650	Melangell at Pennant
+gwenfrewis-well	660	Gwenfrewi’s well
+cadwaladr	682	Cadwaladr
+wales-accepts-the-roman-easter	768	Wales accepts the Roman Easter
+offas-dyke	784	Offa’s Dyke
+the-tywyn-stone	800	The Tywyn stone
+early-written-welsh	820	Early written Welsh
+merfyn-frych	825	Merfyn Frych
+the-history-of-the-britons	829	The History of the Britons
+rhodri-ap-merfyn	844	Rhodri ap Merfyn
+the-pillar-of-eliseg	850	The Pillar of Eliseg
+the-songs-of-heledd	850	The songs of Heledd
+rhodri-gains-powys	855	Rhodri gains Powys
+rhodri-mawr-defeats-the-vikings	856	Rhodri Mawr defeats the Vikings
+rhodri-gains-seisyllwg	872	Rhodri gains Seisyllwg
+rhodri-mawr-falls	878	Rhodri Mawr falls
+revenge-for-rhodri	881	Revenge for Rhodri
+asser-writes-alfreds-life	893	Asser writes Alfred’s life
+the-vikings-driven-from-mon	902	The Vikings driven from Môn
+hywel-goes-to-rome	928	Hywel goes to Rome
+armes-prydein	930	Armes Prydein
+hywel-rules-most-of-wales	942	Hywel rules most of Wales
+the-laws-of-hywel-dda	945	The laws of Hywel Dda
+hywel-dda-dies	950	Hywel Dda dies
+the-annals-of-wales	954	The Annals of Wales
+morgan-hen	974	Morgan Hen
+maredudd-ab-owain	986	Maredudd ab Owain
+maredudd-ransoms-his-people	989	Maredudd ransoms his people
+llywelyn-ap-seisyll-wins-at-abergwili	1022	Llywelyn ap Seisyll wins at Abergwili
+victory-at-rhyd-y-groes	1039	Victory at Rhyd-y-groes
+victory-at-leominster	1052	Victory at Leominster
+one-king-for-all-wales	1055	One king for all Wales
+victory-at-glasbury	1056	Victory at Glasbury
+the-first-king-of-all-wales-falls	1063	The first king of all Wales falls
+normans-at-chepstow	1067	Normans at Chepstow
+bleddyn-ap-cynfyn	1070	Bleddyn ap Cynfyn
+sulien-the-wise	1073	Sulien the Wise
+the-ricemarch-psalter	1079	The Ricemarch Psalter
+battle-of-mynydd-carn	1081	Battle of Mynydd Carn
+william-at-st-davids	1081	William at St Davids
+the-four-branches-are-written	1090	The Four Branches are written
+victory-at-llandudoch	1091	Victory at Llandudoch
+rhys-ap-tewdwr-falls	1093	Rhys ap Tewdwr falls
+the-welsh-rise-against-the-normans	1094	The Welsh rise against the Normans
+the-life-of-saint-david	1095	The Life of Saint David
+the-normans-leave-mon	1098	The Normans leave Môn
+gruffudd-ap-cynan-rebuilds-gwynedd	1100	Gruffudd ap Cynan rebuilds Gwynedd
+nest-and-the-night-at-cenarth-bychan	1109	Nest and the night at Cenarth Bychan
+gruffudd-ap-rhys-comes-home	1116	Gruffudd ap Rhys comes home
+the-book-of-llandaf	1125	The Book of Llandaf
+tintern-abbey	1131	Tintern Abbey
+gwenllian-and-the-great-revolt	1136	Gwenllian and the Great Revolt
+victory-at-crug-mawr	1136	Victory at Crug Mawr
+the-history-of-the-kings-of-britain	1136	The History of the Kings of Britain
+owain-gwynedd	1137	Owain Gwynedd
+the-lord-rhys	1155	The Lord Rhys
+the-ambush-at-coed-eulo	1157	The ambush at Coed Eulo
+strata-florida	1164	Strata Florida
+henry-ii-turned-back	1165	Henry II turned back
+the-king-who-became-prince	1165	The king who became prince
+nests-sons-sail-for-ireland	1169	Nest’s sons sail for Ireland
+madog-sails-west	1170	Madog sails west
+owain-gwynedd-dies	1170	Owain Gwynedd dies
+justice-of-south-wales	1172	Justice of South Wales
+the-first-eisteddfod	1176	The first eisteddfod
+geralds-journey	1188	Gerald’s journey
+llywelyn-wins-at-aberconwy	1194	Llywelyn wins at Aberconwy
+the-lord-rhys-dies	1197	The Lord Rhys dies
+llywelyn-marries-siwan	1205	Llywelyn marries Siwan
+llywelyn-strikes-back	1212	Llywelyn strikes back
+wales-in-magna-carta	1215	Wales in Magna Carta
+the-council-at-aberdyfi	1216	The council at Aberdyfi
+llywelyn-fawr-supreme	1218	Llywelyn Fawr supreme
+llywelyn-fawr-dies	1240	Llywelyn Fawr dies
+the-book-of-iorwerth	1240	The Book of Iorwerth
+dafydd-prince-of-wales	1244	Dafydd, Prince of Wales
+the-black-book-of-carmarthen	1250	The Black Book of Carmarthen
+victory-at-bryn-derwin	1255	Victory at Bryn Derwin
+gruffudd-ap-madog-and-powys-fadog	1257	Gruffudd ap Madog and Powys Fadog
+victory-at-cadfan	1257	Victory at Cadfan
+prince-of-wales	1258	Prince of Wales
+the-book-of-aneirin	1265	The Book of Aneirin
+treaty-of-montgomery	1267	Treaty of Montgomery
+llywelyn-ap-gruffudd-at-caerphilly	1270	Llywelyn ap Gruffudd at Caerphilly
+treaty-of-aberconwy	1277	Treaty of Aberconwy
+llywelyn-marries-eleanor	1278	Llywelyn marries Eleanor
+death-at-cilmeri	1282	Death at Cilmeri
+the-war-of-1282-begins	1282	The war of 1282 begins
+victory-at-moel-y-don	1282	Victory at Moel-y-don
+the-elegy-for-llywelyn	1282	The elegy for Llywelyn
+edwards-ring-of-iron	1283	Edward’s ring of iron
+dafydd-fights-on	1283	Dafydd fights on
+statute-of-rhuddlan	1284	Statute of Rhuddlan
+the-rising-of-rhys-ap-maredudd	1287	The rising of Rhys ap Maredudd
+madog-ap-llywelyns-revolt	1294	Madog ap Llywelyn’s revolt
+from-llanfaes-to-newborough	1295	From Llanfaes to Newborough
+an-english-prince-of-wales	1301	An English Prince of Wales
+llywelyn-bren-rises	1316	Llywelyn Bren rises
+the-book-of-taliesin	1325	The Book of Taliesin
+the-siege-of-caerphilly	1326	The siege of Caerphilly
+the-capture-of-edward-ii-in-wales	1326	The capture of Edward II in Wales
+dafydd-ap-gwilym	1340	Dafydd ap Gwilym
+the-bishops-palace-at-st-davids	1340	The Bishop’s Palace at St Davids
+green-and-white-at-crecy	1346	Green and white at Crécy
+the-black-death	1349	The Black Death
+the-white-book-of-rhydderch	1350	The White Book of Rhydderch
+owain-lawgoch-sails	1372	Owain Lawgoch sails
+the-red-book-of-hergest	1390	The Red Book of Hergest
+richard-ii-at-flint	1399	Richard II at Flint
+glyndwrs-rising	1400	Glyndŵr’s rising
+conwy-taken-on-good-friday	1401	Conwy taken on Good Friday
+owain-writes-to-scotland-and-ireland	1401	Owain writes to Scotland and Ireland
+victory-at-hyddgen	1401	Victory at Hyddgen
+battle-of-bryn-glas	1402	Battle of Bryn Glas
+owain-glyndwr-at-carreg-cennen	1403	Owain Glyndŵr at Carreg Cennen
+owain-sweeps-the-south	1403	Owain sweeps the south
+parliament-at-machynlleth	1404	Parliament at Machynlleth
+wales-and-france-make-a-treaty	1404	Wales and France make a treaty
+harlech-and-aberystwyth	1404	Harlech and Aberystwyth
+the-tripartite-indenture	1405	The Tripartite Indenture
+the-french-land	1405	The French land
+the-pennal-letter	1406	The Pennal Letter
+owain-is-never-taken	1415	Owain is never taken
+owain-tudur-and-the-queen	1430	Owain Tudur and the queen
+the-carmarthen-eisteddfod	1451	The Carmarthen eisteddfod
+harri-tudur-is-born	1457	Harri Tudur is born
+the-siege-of-harlech	1468	The siege of Harlech
+the-first-welsh-earl	1468	The first Welsh earl
+escape-from-tenby	1471	Escape from Tenby
+a-welsh-king	1485	A Welsh king
+victory-at-bosworth	1485	Victory at Bosworth
+a-prince-called-arthur	1486	A prince called Arthur
+richard-amerike-and-cabot	1497	Richard Amerike and Cabot
+the-tournament-at-carew	1507	The tournament at Carew
+the-caerwys-eisteddfod	1523	The Caerwys eisteddfod
+the-laws-in-wales-acts	1535	The Laws in Wales Acts
+the-court-of-great-sessions	1542	The Court of Great Sessions
+the-first-welsh-book	1546	The first Welsh book
+the-first-welsh-dictionary	1547	The first Welsh dictionary
+the-equals-sign	1557	The equals sign
+twm-sion-cati	1559	Twm Siôn Cati
+an-act-for-the-bible-in-welsh	1563	An Act for the Bible in Welsh
+the-new-testament-in-welsh	1567	The New Testament in Welsh
+a-welsh-grammar-in-milan	1567	A Welsh grammar in Milan
+jesus-college-oxford	1571	Jesus College, Oxford
+the-first-map-of-wales	1573	The first map of Wales
+richard-gwyn-executed	1584	Richard Gwyn executed
+copper-at-aberdulais	1584	Copper at Aberdulais
+madogs-voyage-in-print	1584	Madog’s voyage in print
+the-welsh-bible	1588	The Welsh Bible
+sion-dafydd-rhyss-grammar	1592	Siôn Dafydd Rhys’s grammar
+thomas-button-in-hudson-bay	1612	Thomas Button in Hudson Bay
+the-new-river	1613	The New River
+the-bible-revised	1620	The Bible revised
+the-psalms-in-song	1621	The psalms in song
+y-beibl-bach	1630	Y Beibl Bach
+john-daviess-dictionary	1632	John Davies’s dictionary
+the-kings-mint-at-aberystwyth	1637	The King’s Mint at Aberystwyth
+the-first-chapel-at-llanfaches	1639	The first chapel at Llanfaches
+the-council-at-ludlow-falls-silent	1641	The Council at Ludlow falls silent
+battle-of-st-fagans	1648	Battle of St Fagans
+the-siege-of-chepstow	1648	The siege of Chepstow
+poyer-is-shot	1649	Poyer is shot
+silex-scintillans	1650	Silex Scintillans
+the-propagation-act	1650	The Propagation Act
+the-book-of-the-three-birds	1653	The Book of the Three Birds
+the-act-of-uniformity	1662	The Act of Uniformity
+henry-morgan-at-panama	1671	Henry Morgan at Panama
+canwyll-y-cymry	1681	Canwyll y Cymry
+the-welsh-tract	1682	The Welsh Tract
+the-mines-royal-act-frees-the-mines-of-wales	1693	The Mines Royal Act frees the mines of Wales
+the-visions-of-the-sleeping-bard	1703	The Visions of the Sleeping Bard
+lhuyd-shows-welsh-has-sister-tongues	1707	Lhuyd shows Welsh has sister tongues
+the-mirror-of-the-first-ages	1716	The Mirror of the First Ages
+the-first-copper-works-at-swansea	1717	The first copper works at Swansea
+printing-comes-to-wales	1718	Printing comes to Wales
+yale	1718	Yale
+barti-ddu	1719	Barti Ddu
+tinplate-at-pontypool	1720	Tinplate at Pontypool
+the-circulating-schools	1731	The circulating schools
+the-methodist-revival	1735	The Methodist revival
+pantycelyns-first-hymns	1744	Pantycelyn’s first hymns
+charts-of-the-welsh-coast	1748	Charts of the Welsh coast
+the-cymmrodorion	1751	The Cymmrodorion
+the-family-at-trefeca	1752	The family at Trefeca
+iron-at-merthyr	1759	Iron at Merthyr
+cyfarthfa	1765	Cyfarthfa
+copper-at-parys-mountain-1768	1768	The great copper lode at Parys
+richard-price-and-liberty	1776	Richard Price and liberty
+penrhyn-quarry-opens-at-caebraichycafn	1782	Penrhyn quarry opens at Caebraichycafn
+hafod	1783	Hafod
+copper-bolts-for-the-navy	1783	Copper bolts for the navy
+thomas-charless-schools	1785	Thomas Charles’s schools
+the-parys-druid-pennies	1787	The Parys Druid pennies
+the-corwen-eisteddfod	1789	The Corwen eisteddfod
+the-first-gorsedd	1792	The first Gorsedd
+the-glamorganshire-canal-opens	1794	The Glamorganshire Canal opens
+john-evans-reaches-the-mandan	1796	John Evans reaches the Mandan
+the-last-invasion-of-britain	1797	The last invasion of Britain
+mary-joness-walk	1800	Mary Jones’s walk
+robert-owen-at-new-lanark	1800	Robert Owen at New Lanark
+the-first-railway-locomotive	1804	The first railway locomotive
+pontcysyllte-opens	1805	Pontcysyllte opens
+the-mumbles-railway	1807	The Mumbles Railway
+the-methodists-break-away	1811	The Methodists break away
+seren-gomer	1814	Seren Gomer
+pembroke-dock	1814	Pembroke Dock
+the-gorsedd-joins-the-eisteddfod	1819	The Gorsedd joins the Eisteddfod
+the-red-lady-is-found	1823	The Red Lady is found
+the-menai-bridge	1826	The Menai Bridge
+copperopolis	1830	Copperopolis
+the-merthyr-rising	1831	The Merthyr Rising
+the-slate-tax-abolished	1831	The slate tax abolished
+the-great-copper-smoke-trial	1833	The great copper smoke trial
+the-ffestiniog-railway-opens	1836	The Ffestiniog Railway opens
+the-mabinogion-in-english	1838	The Mabinogion in English
+newport-and-rebecca	1839	Newport and Rebecca
+cardiffs-first-dock	1839	Cardiff’s first dock
+the-llanidloes-rising	1839	The Llanidloes rising
+the-taff-vale-railway	1841	The Taff Vale Railway
+the-fuel-cell	1842	The fuel cell
+rebecca-rides	1843	Rebecca rides
+dowlais-biggest-in-the-world	1845	Dowlais, biggest in the world
+the-treachery-of-the-blue-books	1847	The Treachery of the Blue Books
+the-britannia-bridge	1850	The Britannia Bridge
+hen-wlad-fy-nhadau	1856	Hen Wlad Fy Nhadau
+natural-selection	1858	Natural selection
+the-royal-charter-storm	1859	The Royal Charter storm
+the-national-eisteddfod	1861	The National Eisteddfod
+mail-order-is-born	1861	Mail order is born
+y-wladfa	1865	Y Wladfa
+the-ffestiniog-railway-carries-passengers	1865	The Ffestiniog Railway carries passengers
+the-1868-election	1868	The 1868 election
+the-welsh-not	1870	The Welsh Not
+frances-hoggan-doctor	1870	Frances Hoggan, doctor
+little-wonder	1870	Little Wonder
+the-education-act	1870	The Education Act
+a-university-for-wales	1872	A university for Wales
+the-quarrymens-union-is-founded	1874	The quarrymen’s union is founded
+myfanwy	1875	Myfanwy
+football-association-of-wales	1876	Football Association of Wales
+the-microphone	1878	The microphone
+cranogwen-edits-y-frythones	1879	Cranogwen edits Y Frythones
+tinopolis	1880	Tinopolis
+sunday-closing-act	1881	Sunday Closing Act
+the-welsh-rugby-union	1881	The Welsh Rugby Union
+colleges-at-cardiff-and-bangor	1883	Colleges at Cardiff and Bangor
+dr-william-price-and-cremation	1884	Dr William Price and cremation
+a-society-for-welsh-in-the-schools	1885	A society for Welsh in the schools
+cymru-fydd	1886	Cymru Fydd
+the-coal-exchange-opens	1886	The Coal Exchange opens
+llanwddyn-drowned-for-liverpool	1888	Llanwddyn drowned for Liverpool
+schools-for-every-county	1889	Schools for every county
+barry-docks-open	1889	Barry Docks open
+lloyd-george-elected	1890	Lloyd George elected
+the-mckinley-tariff	1890	The McKinley tariff
+welsh-in-the-census	1891	Welsh in the census
+the-university-of-wales	1893	The University of Wales
+the-mills-of-the-west	1895	The mills of the west
+radio-across-the-sea	1897	Radio across the sea
+the-fed	1898	The Fed
+welsh-slate-at-its-peak	1898	Welsh slate at its peak
+the-bretons-at-the-gorsedd	1899	The Bretons at the Gorsedd
+the-penrhyn-lockout	1900	The Penrhyn lockout
+keir-hardie-for-merthyr	1900	Keir Hardie for Merthyr
+the-welsh-revolt	1902	The Welsh revolt
+the-great-revival	1904	The great revival
+the-first-million-pound-cheque	1904	The first million-pound cheque
+the-elan-valley-water-opens	1904	The Elan Valley water opens
+wales-beat-the-all-blacks	1905	Wales beat the All Blacks
+cardiff-becomes-a-city	1905	Cardiff becomes a city
+national-library-and-museum	1907	National Library and Museum
+the-first-grand-slam	1908	The first Grand Slam
+the-first-old-age-pensions	1909	The first old-age pensions
+tonypandy-riots	1910	Tonypandy riots
+the-llanelli-riots	1911	The Llanelli riots
+senghenydd	1913	Senghenydd
+the-peak-of-coal	1913	The peak of coal
+freddie-welsh-world-champion	1914	Freddie Welsh, world champion
+keep-the-home-fires-burning	1914	Keep the Home Fires Burning
+a-welsh-prime-minister	1916	A Welsh prime minister
+mametz-wood	1916	Mametz Wood
+the-black-chair	1917	The black chair
+the-guns-fall-silent	1918	The guns fall silent
+the-church-in-wales	1920	The Church in Wales
+the-urdd-is-founded	1922	The Urdd is founded
+the-message-of-peace-and-goodwill	1922	The message of peace and goodwill
+radio-comes-to-wales	1923	Radio comes to Wales
+the-womens-peace-petition	1924	The women’s peace petition
+plaid-cymru-founded	1925	Plaid Cymru founded
+the-general-strike	1926	The General Strike
+cardiff-city-win-the-cup	1927	Cardiff City win the Cup
+the-depression	1932	The Depression
+llangrannog	1932	Llangrannog
+gresford	1934	Gresford
+18-poems	1934	18 Poems
+fire-at-penyberth	1936	Fire at Penyberth
+the-language-petition	1938	The language petition
+the-evacuees-arrive	1939	The evacuees arrive
+the-clearing-of-epynt	1940	The clearing of Epynt
+the-letters-come-to-epynt	1940	The letters come to Epynt
+the-swansea-blitz	1941	The Swansea Blitz
+welsh-in-the-courts	1942	Welsh in the courts
+the-first-welsh-medium-state-school	1947	The first Welsh-medium state school
+the-llangollen-international-eisteddfod	1947	The Llangollen International Eisteddfod
+the-nhs	1948	The NHS
+cwmbran	1949	Cwmbrân
+the-abbey-works	1951	The Abbey Works
+wales-beat-the-all-blacks-1953	1953	Wales beat the All Blacks, 1953
+under-milk-wood	1954	Under Milk Wood
+cardiff-named-capital	1955	Cardiff named capital
+the-first-welsh-medium-secondary-school	1956	The first Welsh-medium secondary school
+the-march-to-liverpool	1956	The march to Liverpool
+the-tryweryn-act	1957	The Tryweryn Act
+wales-at-the-world-cup	1958	Wales at the World Cup
+the-empire-games-in-cardiff	1958	The Empire Games in Cardiff
+the-red-dragon-made-official	1959	The red dragon made official
+tynged-yr-iaith	1962	Tynged yr Iaith
+protest-at-trefechan-bridge	1963	Protest at Trefechan Bridge
+mac-strikes-at-tryweryn	1963	MAC strikes at Tryweryn
+the-welsh-office	1964	The Welsh Office
+tryweryn	1965	Tryweryn
+its-not-unusual	1965	It’s Not Unusual
+the-free-wales-army-at-llyn-celyn	1965	The Free Wales Army at Llyn Celyn
+aberfan	1966	Aberfan
+gwynfor-evans-elected	1966	Gwynfor Evans elected
+welsh-language-act	1967	Welsh Language Act
+the-aberfan-tribunal-reports	1967	The Aberfan Tribunal reports
+bomb-at-the-temple-of-peace	1967	Bomb at the Temple of Peace
+investiture-at-caernarfon	1969	Investiture at Caernarfon
+the-abergele-martyrs	1969	The Abergele Martyrs
+the-free-wales-army-trial-ends	1969	The Free Wales Army trial ends
+dinorwig-quarry-closes	1969	Dinorwig quarry closes
+john-jenkins-sentenced	1970	John Jenkins sentenced
+the-golden-era-begins	1971	The golden era begins
+the-slate-museum-opens-at-llanberis	1972	The slate museum opens at Llanberis
+that-try	1973	That try
+counties-with-welsh-names	1974	Counties with Welsh names
+the-national-wool-museum-is-founded	1976	The National Wool Museum is founded
+radio-cymru	1977	Radio Cymru
+devolution-rejected	1979	Devolution rejected
+gwynfor-and-s4c	1980	Gwynfor and S4C
+s4c-goes-on-air	1982	S4C goes on air
+the-miners-strike	1984	The miners’ strike
+the-castles-become-world-heritage	1986	The castles become World Heritage
+welsh-for-every-child	1988	Welsh for every child
+bryn-terfel-in-cardiff	1989	Bryn Terfel in Cardiff
+welsh-language-act-1993	1993	Welsh Language Act 1993
+a-world-record	1993	A world record
+the-miners-buy-tower	1995	The miners buy Tower
+yes-to-devolution	1997	Yes to devolution
+aberfans-money-returned	1997	Aberfan’s money returned
+the-government-of-wales-act	1998	The Government of Wales Act
+the-first-assembly-election	1999	The first Assembly election
+the-millennium-stadium	1999	The Millennium Stadium
+half-and-half	2003	Half and half
+the-wales-millennium-centre	2004	The Wales Millennium Centre
+grand-slam	2005	Grand Slam
+liverpool-says-sorry	2005	Liverpool says sorry
+the-senedd-building-opens	2006	The Senedd building opens
+free-prescriptions	2007	Free prescriptions
+grand-slam-2008	2008	Grand Slam 2008
+pontcysyllte-world-heritage	2009	Pontcysyllte, World Heritage
+the-ryder-cup-in-wales	2010	The Ryder Cup in Wales
+law-making-powers	2011	Law-making powers
+welsh-made-official	2011	Welsh made official
+the-wales-coast-path	2012	The Wales Coast Path
+swansea-lift-the-league-cup	2013	Swansea lift the League Cup
+the-nato-summit	2014	The NATO summit
+the-future-generations-act	2015	The Future Generations Act
+euro-2016	2016	Euro 2016
+a-million-welsh-speakers	2017	A million Welsh speakers
+geraint-thomas-wins-the-tour	2018	Geraint Thomas wins the Tour
+another-grand-slam	2019	Another Grand Slam
+cofiwch-dryweryn-across-wales	2019	Cofiwch Dryweryn across Wales
+senedd-cymru	2020	Senedd Cymru
+votes-at-sixteen	2021	Votes at sixteen
+the-slate-landscape-world-heritage	2021	The slate landscape, World Heritage
+back-at-the-world-cup	2022	Back at the World Cup
+the-curriculum-for-wales	2022	The Curriculum for Wales
+wales-women-at-the-euros	2025	Wales women at the Euros
+epynt-remembered-85-years-on	2025	Epynt remembered, 85 years on
+a-bigger-senedd	2026	A bigger Senedd
+plaid-cymru-leads-wales	2026	Plaid Cymru leads Wales
+a-cabinet-that-meets-in-welsh	2026	A Cabinet that meets in Welsh
+wales-beat-the-all-blacks-2026	2026	Wales beat the All Blacks, 2026

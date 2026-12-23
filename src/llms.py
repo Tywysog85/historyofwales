@@ -4,6 +4,8 @@ Ifan, 7 December 2026: so that AI tools use the site as a source. llms.txt (llms
 site root: what the site is, then its main sections and every long read, each with a one-line description. llms-full.txt
 lists every English page the same way, grouped by section. Both are made at build from the finished pages (their <title>
 and search description), so they never go out of date. build.py calls make() after the English/Cymraeg split.
+The Cymraeg pages have the same two lists of their own, /cy/llms.txt and /cy/llms-full.txt, with their Welsh titles,
+descriptions and addresses; each pair links the other (Ifan, 22 Dec 2026, item 45).
 """
 import html, re
 
@@ -11,7 +13,7 @@ import routes as ROUTES
 
 _TITLE = re.compile(r"<title>(.*?)</title>", re.S)
 _DESC = re.compile(r'<meta name="description" content="([^"]*)"')
-_ENDS = (" · History of Wales", " · The old books of Wales", " · The old Welsh texts")
+_ENDS = (" · History of Wales", " · Hanes Cymru", " · Hen lyfrau Cymru", " · Yr hen destunau Cymraeg", " · The old books of Wales", " · The old Welsh texts")
 
 INTRO = """# History of Wales (Hanes Cymru)
 
@@ -21,6 +23,18 @@ INTRO = """# History of Wales (Hanes Cymru)
 - English pages are under {base}en/, Cymraeg (Welsh) pages under {base}cy/.
 - Text licence: Creative Commons BY-NC 4.0. Please cite pages as "History of Wales (historyofwales.cymru)" with the page address.
 - Every page is listed in {base}sitemap.xml; a full list of English pages with descriptions is at {base}llms-full.txt.
+- The same lists in Cymraeg (Welsh): {base}cy/llms.txt and {base}cy/llms-full.txt.
+"""
+
+INTRO_CY = """# Hanes Cymru (History of Wales)
+
+> Hanes Cymru a’r Cymry, yn rhad ac am ddim ac yn ddwyieithog (Cymraeg a Saesneg), o’r bobl gyntaf hyd heddiw: brenhinoedd a thywysogion, seintiau, brwydrau, cestyll, lleoedd, yr hen lyfrau a’r cyfreithiau, ac ysgrifau hir ar bob oes. Ysgrifennwyd gan Ifan Davies. Mae pob tudalen yn rhoi ei ffynonellau wrth ymyl y ffeithiau, a rhestr gyfeiriadau ar y diwedd.
+
+- Gwefan: {base}cy/
+- Mae’r tudalennau Cymraeg o dan {base}cy/ a’r tudalennau Saesneg o dan {base}en/.
+- Trwydded y testun: Creative Commons BY-NC 4.0. Cyfeiriwch at y tudalennau fel “Hanes Cymru (historyofwales.cymru)” gyda chyfeiriad y dudalen.
+- Mae pob tudalen wedi’i rhestru yn {base}sitemap.xml; mae rhestr lawn o’r tudalennau Cymraeg, gyda disgrifiadau, yn {base}cy/llms-full.txt.
+- Yr un rhestrau yn Saesneg: {base}llms.txt a {base}llms-full.txt.
 """
 
 # the main pages, in the order a reader meets them in the Menu (old page names, src/routes.py)
@@ -35,6 +49,15 @@ GROUPS = [("era-", "The ages of Wales"), ("story-", "Long reads"), ("person-", "
           ("legend-", "Old stories"), ("mabinogi-", "The Mabinogion"), ("text-", "The old Welsh texts"),
           ("library-", "The Library: old books in full"), ("book-", "Books"), ("topic-", "Topics"), ("visit-", "Places to visit"),
           ("trail-", "Trails"), ("court-", "3D reconstructions"), ("pack-", "For teachers"), ("school-", "School trails")]
+OTHER = "Other pages"
+# the same headings in Cymraeg: a new group needs one here too (tools/test_source_checks.py)
+GROUPS_CY = {"The ages of Wales": "Oesoedd Cymru", "Long reads": "Ysgrifau hir", "People": "Pobl",
+             "Kings and princes": "Brenhinoedd a thywysogion", "Battles": "Brwydrau", "Events": "Digwyddiadau",
+             "Places": "Lleoedd", "Towns": "Trefi", "Saints": "Seintiau", "Old stories": "Hen straeon",
+             "The Mabinogion": "Y Mabinogion", "The old Welsh texts": "Yr hen destunau Cymraeg",
+             "The Library: old books in full": "Y Llyfrgell: hen lyfrau yn llawn", "Books": "Llyfrau", "Topics": "Pynciau",
+             "Places to visit": "Lleoedd i ymweld â nhw", "Trails": "Llwybrau", "3D reconstructions": "Ail-greadau 3D",
+             "For teachers": "I athrawon", "School trails": "Llwybrau ysgol", OTHER: "Tudalennau eraill"}
 
 
 def _info(text):
@@ -84,27 +107,40 @@ def _line(base, name, text):
     return f"- [{title}]({url})" + (f": {desc}" if desc else "")
 
 
-def _english(pages):
-    """English reading pages (not the Cymraeg twins, the 404 or noindex pages), sorted by name."""
-    return {n: t for n, t in sorted(pages.items())
-            if n.endswith(".html") and not n.startswith("cy/") and isinstance(t, str) and "<main" in t
-            and n not in ROUTES.STAY and 'name="robots" content="noindex' not in t}
+def _reading(pages, cy=False):
+    """The reading pages of one language, by their old page name without "cy/": not the 404, stay-put or noindex pages."""
+    out = {}
+    for n, t in sorted(pages.items()):
+        if not n.endswith(".html") or n.startswith("cy/") != cy or not isinstance(t, str) or "<main" not in t:
+            continue
+        n0 = n[3:] if cy else n
+        if n in ROUTES.STAY or n0 in ROUTES.STAY or 'name="robots" content="noindex' in t:
+            continue
+        out[n0] = t
+    return out
 
 
 def make(pages, base):
-    """-> (llms.txt, llms-full.txt) as text."""
-    en = _english(pages)
-    head = INTRO.format(base=base)
-    main = [x for x in (_line(base, n, en[n]) for n in MAIN if n in en) if x]
-    reads = [x for x in (_line(base, n, t) for n, t in en.items() if n.startswith("story-")) if x]
-    short = head + "\n## Main sections\n\n" + "\n".join(main) + "\n\n## Long reads\n\n" + "\n".join(reads)
-    short += f"\n\n## Optional\n\n- [Every English page, with descriptions]({base}llms-full.txt)\n- [Sitemap]({base}sitemap.xml)\n"
-    groups = {g: [] for _, g in GROUPS}
-    groups["Other pages"] = []
-    for n, t in en.items():
-        line = _line(base, n, t)
-        if line:
-            g = next((g for pre, g in GROUPS if n.startswith(pre)), "Other pages")
-            groups[g].append(line)
-    full = head + "".join(f"\n## {g}\n\n" + "\n".join(rows) + "\n" for g, rows in groups.items() if rows)
-    return short, full
+    """-> {file name: text} for the English and the Cymraeg lists."""
+    out = {}
+    for cy in (False, True):
+        rows, pre = _reading(pages, cy), "cy/" if cy else ""
+        line = {n: _line(base, pre + n, t) for n, t in rows.items()}
+        head = (INTRO_CY if cy else INTRO).format(base=base)
+        main = [line[n] for n in MAIN if line.get(n)]
+        reads = [x for n, x in line.items() if n.startswith("story-") and x]
+        h_main, h_reads, every, smap, other = (
+            ("Prif adrannau", "Ysgrifau hir", "Pob tudalen Gymraeg, gyda disgrifiadau", "Map o’r wefan", "Yr un rhestr yn Saesneg (English)") if cy else
+            ("Main sections", "Long reads", "Every English page, with descriptions", "Sitemap", "The same list in Cymraeg (Welsh)"))
+        out[pre + "llms.txt"] = (
+            head + f"\n## {h_main}\n\n" + "\n".join(main) + f"\n\n## {h_reads}\n\n" + "\n".join(reads)
+            + f"\n\n## Optional\n\n- [{every}]({base}{pre}llms-full.txt)\n- [{smap}]({base}sitemap.xml)\n"
+            + f"- [{other}]({base}{'' if cy else 'cy/'}llms.txt)\n")   # "Optional" is the llmstxt.org word, never translated
+        groups = {g: [] for _, g in GROUPS}
+        groups[OTHER] = []
+        for n, x in line.items():
+            if x:
+                groups[next((g for p, g in GROUPS if n.startswith(p)), OTHER)].append(x)
+        out[pre + "llms-full.txt"] = head + "".join(
+            f"\n## {GROUPS_CY[g] if cy else g}\n\n" + "\n".join(xs) + "\n" for g, xs in groups.items() if xs)
+    return out

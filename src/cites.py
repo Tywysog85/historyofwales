@@ -1331,7 +1331,9 @@ _n = [0]
 
 
 def keys(marker_body):
-    out = [k.strip() for k in marker_body.split(",") if k.strip()]
+    out = [k.strip() for k in marker_body.split(",")]
+    if "" in out:   # "a,,b" or a comma at the end (Ifan's list, 22 Dec 2026, item 32)
+        raise KeyError(f"cites.py: a source name is missing in [[cite:{marker_body}]]")
     missing = [k for k in out if k not in S]
     if missing:
         raise KeyError(f"cites.py: unknown source {missing} in a [[cite:...]] marker")
