@@ -2,6 +2,10 @@
 
 FAQ = {
     "story-when-did-wales-become-a-country.html": [
+        ("How long has Wales been a country?",
+         "For well over a thousand years, built step by step by the Cymry themselves. They had one name, Cymry, by the seventh century, more than 1,300 years ago; a border in Offa’s Dyke in the eighth; one law for the whole land under Hywel Dda about 945, more than a thousand years ago; and one king of all Wales, Gruffudd ap Llywelyn, from 1055.",
+         "Ers faint mae Cymru’n wlad?",
+         "Ers ymhell dros fil o flynyddoedd, wedi’i hadeiladu gam wrth gam gan y Cymry eu hunain. Roedd ganddynt un enw, Cymry, erbyn y seithfed ganrif, dros 1,300 o flynyddoedd yn ôl; ffin yng Nghlawdd Offa yn yr wythfed; un gyfraith i’r wlad gyfan dan Hywel Dda tua 945, dros fil o flynyddoedd yn ôl; ac un brenin ar Gymru gyfan, Gruffudd ap Llywelyn, o 1055."),
         ("When was Wales made a country?",
          "Not on one day but step by step, by the Cymry themselves: a people with one name by the seventh century, a border in Offa’s Dyke in the eighth, one law under Hywel Dda about 945, one king of all Wales, Gruffudd ap Llywelyn, from 1055 to 1063, and a Prince of Wales recognised by the Treaty of Montgomery in 1267.",
          "Pryd y gwnaed Cymru’n wlad?",

@@ -13,7 +13,9 @@ def setup(build_globals):
 
 
 GROUPS = [  # (heading EN, heading CY, cards: (page, title EN, title CY, year, line EN, line CY)), in date order
-    ("Laws Made for Wales at Westminster", "Deddfau a Wnaed i Gymru yn San Steffan", [
+    # (review list 9, no. 209) Rhuddlan was issued by Edward I at Rhuddlan, not made at Westminster: the group is the King
+    # and Parliament; the 1997 vote and the 1999 election have their own group, and every card carries a small kind label
+    ("Laws Made for Wales by the King and Parliament", "Cyfreithiau a Wnaed i Gymru gan y Brenin a’r Senedd yn Llundain", [
         ("event-statute-of-rhuddlan.html", "The Statute of Rhuddlan", "Statud Rhuddlan", "1284",
          "Edward I’s law for the lands of the princes after 1282, which kept Welsh law for land and family.",
          "Cyfraith Edward I i diroedd y tywysogion wedi 1282, a gadwodd gyfraith Cymru ar gyfer tir a theulu."),
@@ -32,20 +34,22 @@ GROUPS = [  # (heading EN, heading CY, cards: (page, title EN, title CY, year, l
         ("event-welsh-language-act.html", "The Welsh Language Act", "Deddf yr Iaith Gymraeg", "1967",
          "The Act that gave Cymraeg equal validity in the courts and on official forms, after Tynged yr Iaith and Trefechan.",
          "Y Ddeddf a roddodd ddilysrwydd cyfartal i’r Gymraeg yn y llysoedd ac ar ffurflenni swyddogol, wedi Tynged yr Iaith a Threfechan."),
-        ("event-yes-to-devolution.html", "The Vote for Devolution", "Y Bleidlais dros Ddatganoli", "1997",
-         "The referendum of 18 September 1997 that opened the way for the National Assembly.",
-         "Refferendwm 18 Medi 1997 a agorodd y ffordd i’r Cynulliad Cenedlaethol."),
         ("story-government-of-wales-act-1998.html", "The Government of Wales Act 1998", "Deddf Llywodraeth Cymru 1998", "1998",
          "The Act that created the National Assembly for Wales, the first elected body to govern Wales.",
          "Y Ddeddf a greodd Gynulliad Cenedlaethol Cymru, y corff etholedig cyntaf i lywodraethu Cymru."),
     ]),
-    ("The Senedd and Its Laws", "Y Senedd a’i Chyfreithiau", [
+    ("The Votes That Built the Senedd", "Y Pleidleisiau a Adeiladodd y Senedd", [
+        ("event-yes-to-devolution.html", "The Vote for Devolution", "Y Bleidlais dros Ddatganoli", "1997",
+         "The referendum of 18 September 1997 that opened the way for the National Assembly.",
+         "Refferendwm 18 Medi 1997 a agorodd y ffordd i’r Cynulliad Cenedlaethol."),
         ("event-the-first-assembly-election.html", "The First Assembly Election", "Etholiad Cyntaf y Cynulliad", "1999",
          "The 60 members chosen on 6 May 1999, who met for the first time six days later.",
          "Y 60 aelod a etholwyd ar 6 Mai 1999, a gyfarfu am y tro cyntaf chwe diwrnod wedyn."),
         ("story-long-road-to-the-senedd.html", "The Long Road to the Senedd", "Y Ffordd Hir i’r Senedd", "1880s–2020",
          "From Cymru Fydd to Senedd Cymru: the whole story of Wales winning back its own parliament.",
          "O Gymru Fydd i Senedd Cymru: hanes cyfan Cymru’n ennill ei senedd ei hun yn ôl."),
+    ]),
+    ("The Senedd and Its Laws", "Y Senedd a’i Chyfreithiau", [
         ("story-future-generations-act-2015.html", "The Future Generations Act", "Deddf Cenedlaethau’r Dyfodol", "2015",
          "The Senedd law that binds public bodies in Wales to think of the people not yet born, with seven well-being goals.",
          "Cyfraith y Senedd sy’n rhwymo cyrff cyhoeddus Cymru i feddwl am y bobl sydd heb eu geni eto, gyda saith nod llesiant."),
@@ -89,12 +93,32 @@ STORY_CY = [
 ]
 
 
+# (review list 9, no. 209) a small label beside each card's date: what kind of law or vote it is
+KIND = {
+    "event-statute-of-rhuddlan.html": ("Medieval statute", "Statud ganoloesol"),
+    "story-laws-in-wales-acts.html": ("Acts of Parliament", "Deddfau Seneddol"),
+    "event-sunday-closing-act.html": ("Act of Parliament", "Deddf Seneddol"),
+    "event-the-church-in-wales.html": ("Act of Parliament", "Deddf Seneddol"),
+    "event-the-tryweryn-act.html": ("Private Act", "Deddf breifat"),
+    "event-welsh-language-act.html": ("Act of Parliament", "Deddf Seneddol"),
+    "story-government-of-wales-act-1998.html": ("Act of Parliament", "Deddf Seneddol"),
+    "event-yes-to-devolution.html": ("Referendum", "Refferendwm"),
+    "event-the-first-assembly-election.html": ("Election", "Etholiad"),
+    "story-long-road-to-the-senedd.html": ("Long read", "Erthygl"),
+    "story-future-generations-act-2015.html": ("Senedd Act", "Deddf y Senedd"),
+    "event-senedd-cymru.html": ("Senedd Act", "Deddf y Senedd"),
+    "event-votes-at-sixteen.html": ("Senedd Act", "Deddf y Senedd"),
+}
+
+
 def _cards(cards):
     bi, e = g["bi"], g["e"]
     out = []
     for href, te, tc, yr, de, dc in cards:
+        k = KIND.get(href)
+        kind = f' · {bi(*k)}' if k else ""
         out.append(f'<a href="{href}" data-era="modern">{g["see_pic"]([href])}<b>{bi(te, tc)}</b>'
-                   f'<span class="dt">{e(yr)}</span><span class="d">{bi(de, dc)}</span></a>')
+                   f'<span class="dt">{e(yr)}{kind}</span><span class="d">{bi(de, dc)}</span></a>')
     return f'<div class="tp-people">{"".join(out)}</div>'
 
 
