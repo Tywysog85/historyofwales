@@ -8,11 +8,18 @@ Never mention Google, searches, visits or visitor numbers (Ifan, 30 Nov 2026): s
 The newest line must come first. The home page shows the first three.
 """
 
+import daily
+
 NEWS = [
     ("2026-12-23", 'Six Poems of Cynddelw Brydydd Mawr', 'Chwe Cherdd gan Gynddelw Brydydd Mawr',
      'Six more poems of Cynddelw Brydydd Mawr now have their full story: his englynion for the horn of Llywelyn ap Madog, three englynion and the war-band verses for Madog ap Maredudd, his contest with Seisyll Bryffwrch for the chief poet’s chair of Powys, his elegy for Owain Fychan, and his praise of Madog. Three more old poems, among them the Gwarchan of Maelderw, gained an In Brief box and questions.',
      'Mae gan chwe cherdd arall gan Gynddelw Brydydd Mawr eu stori lawn: ei englynion i gorn Llywelyn ap Madog, tri englyn a chân y teulu i Fadog ap Maredudd, ei ymryson â Seisyll Bryffwrch am gadair pencerdd Powys, ei farwnad i Owain Fychan, a’i foliant i Fadog. Cafodd tair hen gerdd arall, yn eu plith Gwarchan Maelderw, flwch Yn Gryno a chwestiynau.',
      'text-cynddelw-amryson.html'),
+    ("2026-12-23", "Rhirid Flaidd, Lord of Penllyn", "Rhirid Flaidd, Arglwydd Penllyn",
+     "A new page on Rhirid Flaidd, the lord of Penllyn and Pennant Melangell who stood beside Madog ap Maredudd of Powys, and the sword and elegies Cynddelw sang for him.",
+     "Tudalen newydd am Rhirid Flaidd, arglwydd Penllyn a Phennant Melangell a safai wrth ochr Madog ap Maredudd o Bowys, a’r cleddyf a’r marwnadau a ganodd Cynddelw iddo.",
+     "person-rhirid-flaidd.html"),
+    ('2026-12-23', 'Frongoch: the Welsh Camp Where Ireland’s Leaders Met', 'Frongoch: y Gwersyll lle Cyfarfu Arweinwyr Iwerddon', 'A new long read: the old whisky works near Bala that held Michael Collins and some 1,800 Irishmen until 23 December 1916, and the lesson they learned from the Cymraeg of the workmen.', 'Erthygl hir newydd: yr hen waith wisgi ger y Bala a ddaliodd Michael Collins a rhyw 1,800 o Wyddelod hyd 23 Rhagfyr 1916, a’r wers a ddysgasant gan Gymraeg y gweithwyr.', 'story-frongoch-camp.html'),
     ("2026-12-23", 'Six More Old Poems: Gwalchmai and Cynddelw', 'Chwe Hen Gerdd Arall: Gwalchmai a Chynddelw',
      'Six more old Welsh poems now have their full story: Gwalchmai’s praise of Madog ap Maredudd of Powys, his Dream, his poems to Dafydd and Rhodri, sons of Owain Gwynedd, his praise of Owain “of the line of Aeneas”, and Cynddelw’s awdl to Owain Fychan of Mechain. Three more poem pages, among them the song to Cadfan of Tywyn, gained an In Brief box and questions.',
      'Mae gan chwe hen gerdd Gymraeg arall eu stori lawn: moliant Gwalchmai i Fadog ap Maredudd o Bowys, ei Freuddwyd, ei gerddi i Ddafydd a Rhodri, meibion Owain Gwynedd, ei foliant i Owain “o hil Eneas”, ac awdl Cynddelw i Owain Fychan o Fechain. Cafodd tair tudalen arall, yn eu plith y gân i Gadfan o Dywyn, flwch Yn Gryno a chwestiynau.',
@@ -4627,6 +4634,19 @@ TIMES = {
 }
 # Newest first, always: sort by date (a stable sort keeps the hand order within one day).
 NEWS.sort(key=lambda n: n[0], reverse=True)
+
+
+# Lines dated ahead wait for their day (Ifan, 22 Dec 2026, item 36): a line shows everywhere at once (home page, What's New,
+# feeds, Menu dot, weekly email) from the first build on its own date in Wales, and nowhere before. The hourly publish always
+# builds afresh after midnight, so nothing else has to run. Finished work should carry the day it goes live.
+def split(news, today):
+    """(lines to show, lines still waiting), by today's date in Wales as YYYY-MM-DD."""
+    return [n for n in news if n[0] <= today], [n for n in news if n[0] > today]
+
+
+NEWS, WAITING = split(NEWS, daily.wales_today().isoformat())
+if WAITING:
+    print(f"What's New: {len(WAITING)} line(s) dated ahead wait for their day (next {WAITING[-1][0]}: {WAITING[-1][1]})")
 
 
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
