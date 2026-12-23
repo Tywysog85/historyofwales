@@ -147,7 +147,8 @@ INDUSTRIAL = dict(spanEn="1800 – 1914", spanCy="1800 – 1914")
 # ---------- what moves where ----------
 # people by the year they were born (data._born): a later rule wins
 STAY_PRINCES = {"gwenllian-ferch-llywelyn",          # born 1282, her story is the end of the princes
-                "maredudd-ap-rhys-gryg"}            # "died 1271": his whole life is in the Age of Princes
+                "maredudd-ap-rhys-gryg",            # "died 1271": his whole life is in the Age of Princes
+                "gruffudd-ap-madog"}                # "died 1269": lord of Powys Fadog 1236–1269, Age of Princes (day 14)
 STAY_TUDOR = {"elihu-yale"}
 STAY_INDUSTRIAL = set()
 TO_REVIVAL = {"ann-griffiths", "john-evans-waunfawr"}  # born after 1770, but their work belongs to the revival

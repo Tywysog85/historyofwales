@@ -462,7 +462,7 @@ cy/digwyddiadau/grand-slam-2008	7674	30	0	0	2	505	11	1	59	62
 cy/digwyddiadau/green-and-white-at-crecy	3965	30	0	0	3	166	9	1	24	17
 cy/digwyddiadau/gresford	5959	28	0	0	4	335	11	1	43	42
 cy/digwyddiadau/gruffudd-ap-cynan-rebuilds-gwynedd	7261	35	1	0	3	371	14	1	45	46
-cy/digwyddiadau/gruffudd-ap-madog-and-powys-fadog	6730	37	4	0	3	343	12	1	39	46
+cy/digwyddiadau/gruffudd-ap-madog-and-powys-fadog	6844	38	4	0	3	343	13	1	39	46
 cy/digwyddiadau/gruffudd-ap-rhys-comes-home	3981	31	0	0	3	200	12	1	24	24
 cy/digwyddiadau/gwenfrewis-well	4333	28	0	0	4	225	11	1	23	30
 cy/digwyddiadau/gwenllian-and-the-great-revolt	8416	37	0	0	7	467	11	1	59	57
@@ -1229,6 +1229,7 @@ cy/lleoedd/aberfan	7154	39	0	0	7	423	14	1	51	50
 cy/lleoedd/aberffraw	9173	42	2	0	7	417	27	1	32	65
 cy/lleoedd/abergavenny-academy	7246	29	1	0	4	384	9	1	38	55
 cy/lleoedd/abergavenny-castle	7575	35	0	0	10	421	10	1	59	47
+cy/lleoedd/aberglasney	5196	36	0	0	4	274	10	1	46	26
 cy/lleoedd/aberlleiniog-castle	8747	31	0	0	7	427	10	1	62	47
 cy/lleoedd/aberyscir-castle	4584	24	0	0	10	245	9	1	38	25
 cy/lleoedd/aberystwyth-castle	10526	43	0	0	4	631	12	1	66	82
@@ -1592,6 +1593,7 @@ cy/lleoedd/nanhyfer	6177	45	0	0	7	285	16	1	28	40
 cy/lleoedd/nant-gwrtheyrn	4829	27	0	0	6	297	12	1	55	24
 cy/lleoedd/nant-y-moch	5715	33	0	0	7	455	11	1	68	51
 cy/lleoedd/nantcribba-castle	6781	29	0	0	10	402	10	1	61	43
+cy/lleoedd/nanteos	5244	37	0	0	4	226	9	1	46	16
 cy/lleoedd/narberth-castle	7482	34	0	0	10	457	10	1	70	46
 cy/lleoedd/national-museum-cardiff	4872	28	0	0	7	326	8	1	45	38
 cy/lleoedd/national-war-memorial-cardiff	5618	26	1	0	7	334	9	1	47	36
@@ -2336,9 +2338,9 @@ cy/oesoedd/britons	5736	66	0	0	7	19	109	1	1	3
 cy/oesoedd/glyndwr	16895	104	0	0	9	565	112	1	46	79
 cy/oesoedd/industrial	14864	220	0	0	6	132	259	1	13	17
 cy/oesoedd/kings	5512	85	0	0	7	0	108	1	0	0
-cy/oesoedd/medieval	9292	106	0	0	10	9	270	1	1	1
+cy/oesoedd/medieval	9579	110	0	0	10	9	274	1	1	1
 cy/oesoedd/modern	13955	248	0	0	7	9	281	1	1	1
-cy/oesoedd/revival	7373	118	0	0	4	0	129	1	0	0
+cy/oesoedd/revival	7407	118	0	0	4	0	131	1	0	0
 cy/oesoedd/roman	13914	80	1	0	5	459	75	1	54	53
 cy/oesoedd/saints	26893	392	0	0	7	0	406	1	0	0
 cy/oesoedd/today	7311	126	0	0	5	28	117	1	3	3
@@ -2534,6 +2536,7 @@ cy/pobl/d-a-thomas	4672	22	0	0	3	255	16	1	48	20
 cy/pobl/d-j-williams	3803	24	0	0	1	132	16	1	21	12
 cy/pobl/dafydd-ab-edmwnd	3658	27	0	0	3	152	19	1	21	17
 cy/pobl/dafydd-ab-ifan-ab-einion	5922	19	2	0	3	362	15	1	51	41
+cy/pobl/dafydd-ab-owain-gwynedd	9634	30	0	0	7	464	16	1	52	60
 cy/pobl/dafydd-ap-gruffudd	11011	45	0	0	7	497	82	1	57	62
 cy/pobl/dafydd-ap-gwilym	5838	38	0	0	5	254	37	1	30	33
 cy/pobl/dafydd-ap-llywelyn	8726	44	1	0	10	320	74	1	38	38
@@ -2612,6 +2615,7 @@ cy/pobl/eigion	2962	14	1	0	1	111	13	1	14	13
 cy/pobl/eigr	5720	31	0	0	5	143	84	1	12	20
 cy/pobl/eileen-beasley	7537	23	1	0	1	499	16	1	42	79
 cy/pobl/eilian	3770	20	0	0	7	120	17	1	16	14
+cy/pobl/einion-ap-gwalchmai	4780	24	0	0	4	247	15	1	40	24
 cy/pobl/einion-frenin	5517	33	2	0	1	182	17	1	27	19
 cy/pobl/elaeth	3021	15	3	0	1	99	13	1	14	10
 cy/pobl/elaine-morgan	3260	25	0	0	1	135	26	1	22	14
@@ -2698,6 +2702,7 @@ cy/pobl/gruffudd-ab-yr-ynad-coch	6539	41	5	0	5	259	22	1	36	27
 cy/pobl/gruffudd-ap-cynan	8647	45	1	0	7	221	89	1	31	24
 cy/pobl/gruffudd-ap-llywelyn	8533	51	1	0	7	284	74	1	35	34
 cy/pobl/gruffudd-ap-llywelyn-fawr	9009	37	3	0	5	560	57	1	76	65
+cy/pobl/gruffudd-ap-madog	6575	29	1	0	5	340	14	1	45	40
 cy/pobl/gruffudd-ap-nicolas	7027	22	0	0	4	381	17	1	67	34
 cy/pobl/gruffudd-ap-rhys	8421	38	0	0	5	317	72	1	31	45
 cy/pobl/gruffudd-llwyd	4402	24	0	0	5	203	16	1	39	15
@@ -2950,7 +2955,7 @@ cy/pobl/madog-ap-maredudd	9176	45	0	0	5	245	125	1	24	33
 cy/pobl/madog-ap-uthr	5314	28	0	0	13	164	84	1	15	23
 cy/pobl/madog-benfras	4144	19	1	0	6	229	16	1	33	26
 cy/pobl/madrun	4362	15	1	0	1	231	11	1	26	30
-cy/pobl/maelgwn-ap-rhys	4948	32	0	0	5	150	61	1	15	21
+cy/pobl/maelgwn-ap-rhys	4997	32	0	0	5	150	62	1	15	21
 cy/pobl/maelgwn-gwynedd	9053	64	1	0	6	183	182	1	15	28
 cy/pobl/maelog	6571	33	0	0	1	270	13	1	39	28
 cy/pobl/maethlu	3358	16	1	0	1	156	14	1	14	22
@@ -3034,6 +3039,7 @@ cy/pobl/owain-ab-urien	5962	45	1	0	4	94	183	1	6	15
 cy/pobl/owain-ap-beli	5953	32	0	0	7	281	46	1	36	33
 cy/pobl/owain-ap-cadwgan	12618	36	0	0	6	632	15	1	77	79
 cy/pobl/owain-ap-hywel	10237	31	0	0	7	379	54	1	38	51
+cy/pobl/owain-brogyntyn	6847	26	0	0	4	367	16	1	42	47
 cy/pobl/owain-cyfeiliog	8804	44	1	0	10	317	74	1	43	37
 cy/pobl/owain-ddantgwyn	6440	25	0	0	9	344	12	1	38	44
 cy/pobl/owain-foel	5886	32	0	0	2	216	48	1	32	23
@@ -3837,7 +3843,7 @@ cy/trefi/aberffraw	6252	32	0	0	4	319	23	1	45	34
 cy/trefi/abergavenny	3891	26	0	0	4	154	14	1	23	15
 cy/trefi/abergele	6063	37	0	0	4	220	17	1	42	16
 cy/trefi/abermule	7275	41	0	0	4	323	16	1	45	33
-cy/trefi/aberystwyth	4996	41	0	0	4	233	29	1	25	28
+cy/trefi/aberystwyth	5804	42	0	0	4	247	29	1	26	30
 cy/trefi/amlwch	6112	28	0	0	4	280	19	1	35	34
 cy/trefi/ammanford	5986	29	0	0	4	292	16	1	44	31
 cy/trefi/bala	6986	35	0	0	4	337	23	1	44	39
@@ -3930,7 +3936,7 @@ cy/trefi/llancarfan	4238	30	0	0	4	159	17	1	19	18
 cy/trefi/llandaff	6630	33	0	0	4	362	18	1	51	40
 cy/trefi/llanddewi-brefi	6721	29	0	0	4	376	19	1	55	40
 cy/trefi/llanddowror	6383	27	0	0	4	378	18	1	45	47
-cy/trefi/llandeilo	3980	31	0	0	4	159	19	1	18	20
+cy/trefi/llandeilo	4781	32	0	0	4	178	19	1	19	23
 cy/trefi/llandovery	7914	34	0	0	4	411	21	1	53	45
 cy/trefi/llandrindod-wells	2820	27	0	0	4	114	14	1	19	11
 cy/trefi/llandudno	4293	28	0	0	4	263	18	1	31	31
@@ -4107,9 +4113,9 @@ en/ages/britons	6087	66	0	0	7	19	109	1	1	3
 en/ages/glyndwr	18151	104	0	0	9	574	112	1	47	80
 en/ages/industrial	15093	220	0	0	6	132	259	1	13	17
 en/ages/kings	5791	85	0	0	7	0	108	1	0	0
-en/ages/medieval	9746	106	0	0	10	9	270	1	1	1
+en/ages/medieval	10038	110	0	0	10	9	274	1	1	1
 en/ages/modern	13907	248	0	0	7	9	281	1	1	1
-en/ages/revival	7608	118	0	0	4	9	129	1	1	1
+en/ages/revival	7645	118	0	0	4	9	131	1	1	1
 en/ages/roman	14461	80	1	0	5	459	75	1	54	53
 en/ages/saints	29053	392	0	0	7	0	406	1	0	0
 en/ages/today	7083	126	0	0	5	28	117	1	3	3
@@ -4555,7 +4561,7 @@ en/events/grand-slam-2008	7352	30	0	0	2	505	11	1	59	62
 en/events/green-and-white-at-crecy	4127	30	0	0	3	166	9	1	24	17
 en/events/gresford	6329	28	0	0	4	335	11	1	43	42
 en/events/gruffudd-ap-cynan-rebuilds-gwynedd	7675	35	1	0	3	371	14	1	45	46
-en/events/gruffudd-ap-madog-and-powys-fadog	7331	37	4	0	3	343	12	1	39	46
+en/events/gruffudd-ap-madog-and-powys-fadog	7447	38	4	0	3	343	13	1	39	46
 en/events/gruffudd-ap-rhys-comes-home	4333	31	0	0	3	200	12	1	24	24
 en/events/gwenfrewis-well	4460	28	0	0	4	225	11	1	23	30
 en/events/gwenllian-and-the-great-revolt	8964	37	0	0	7	467	11	1	59	57
@@ -6037,6 +6043,7 @@ en/people/d-a-thomas	4945	22	0	0	3	255	16	1	48	20
 en/people/d-j-williams	3985	24	0	0	1	132	16	1	21	12
 en/people/dafydd-ab-edmwnd	3981	27	0	0	3	152	19	1	21	17
 en/people/dafydd-ab-ifan-ab-einion	6271	19	2	0	3	362	15	1	51	41
+en/people/dafydd-ab-owain-gwynedd	10966	30	0	0	7	464	16	1	52	60
 en/people/dafydd-ap-gruffudd	11919	45	0	0	7	497	82	1	57	62
 en/people/dafydd-ap-gwilym	6278	38	0	0	5	254	37	1	30	33
 en/people/dafydd-ap-llywelyn	9460	44	1	0	10	320	74	1	38	38
@@ -6115,6 +6122,7 @@ en/people/eigion	3075	14	1	0	1	111	13	1	14	13
 en/people/eigr	6126	31	0	0	5	143	84	1	12	20
 en/people/eileen-beasley	7758	23	1	0	1	499	16	1	42	79
 en/people/eilian	3981	20	0	0	7	120	17	1	16	14
+en/people/einion-ap-gwalchmai	5207	24	0	0	4	247	15	1	40	24
 en/people/einion-frenin	5910	33	2	0	1	182	17	1	27	19
 en/people/elaeth	3281	15	3	0	1	99	13	1	14	10
 en/people/elaine-morgan	3408	25	0	0	1	135	26	1	22	14
@@ -6201,6 +6209,7 @@ en/people/gruffudd-ab-yr-ynad-coch	7170	41	5	0	5	259	22	1	36	27
 en/people/gruffudd-ap-cynan	9433	45	1	0	7	221	89	1	31	24
 en/people/gruffudd-ap-llywelyn	8995	51	1	0	7	284	74	1	35	34
 en/people/gruffudd-ap-llywelyn-fawr	9735	37	3	0	5	560	57	1	76	65
+en/people/gruffudd-ap-madog	7055	29	1	0	5	340	14	1	45	40
 en/people/gruffudd-ap-nicolas	7747	22	0	0	4	381	17	1	67	34
 en/people/gruffudd-ap-rhys	9332	38	0	0	5	317	72	1	31	45
 en/people/gruffudd-llwyd	4610	24	0	0	5	203	16	1	39	15
@@ -6453,7 +6462,7 @@ en/people/madog-ap-maredudd	9962	45	0	0	5	245	125	1	24	33
 en/people/madog-ap-uthr	5749	28	0	0	13	164	84	1	15	23
 en/people/madog-benfras	4467	19	1	0	6	229	16	1	33	26
 en/people/madrun	4600	15	1	0	1	231	11	1	26	30
-en/people/maelgwn-ap-rhys	5399	32	0	0	5	150	61	1	15	21
+en/people/maelgwn-ap-rhys	5453	32	0	0	5	150	62	1	15	21
 en/people/maelgwn-gwynedd	9757	64	1	0	6	183	182	1	15	28
 en/people/maelog	7033	33	0	0	1	270	13	1	39	28
 en/people/maethlu	3596	16	1	0	1	156	14	1	14	22
@@ -6537,6 +6546,7 @@ en/people/owain-ab-urien	6504	45	1	0	4	94	183	1	6	15
 en/people/owain-ap-beli	6703	32	0	0	7	281	46	1	36	33
 en/people/owain-ap-cadwgan	13608	36	0	0	6	632	15	1	77	79
 en/people/owain-ap-hywel	10922	31	0	0	7	379	54	1	38	51
+en/people/owain-brogyntyn	7565	26	0	0	4	367	16	1	42	47
 en/people/owain-cyfeiliog	9494	44	1	0	10	317	74	1	43	37
 en/people/owain-ddantgwyn	6929	25	0	0	9	344	12	1	38	44
 en/people/owain-foel	6818	32	0	0	2	216	48	1	32	23
@@ -6809,6 +6819,7 @@ en/places/aberfan	7347	39	0	0	7	423	14	1	51	50
 en/places/aberffraw	9970	42	2	0	7	417	27	1	32	65
 en/places/abergavenny-academy	7438	29	1	0	4	384	9	1	38	55
 en/places/abergavenny-castle	8076	35	0	0	10	421	10	1	59	47
+en/places/aberglasney	5502	36	0	0	4	274	10	1	46	26
 en/places/aberlleiniog-castle	9364	31	0	0	7	427	10	1	62	47
 en/places/aberyscir-castle	4813	24	0	0	10	245	9	1	38	25
 en/places/aberystwyth-castle	11164	43	0	0	4	631	12	1	66	82
@@ -7172,6 +7183,7 @@ en/places/nanhyfer	6531	45	0	0	7	285	16	1	28	40
 en/places/nant-gwrtheyrn	5128	27	0	0	6	297	12	1	55	24
 en/places/nant-y-moch	5907	33	0	0	7	455	11	1	68	51
 en/places/nantcribba-castle	7145	29	0	0	10	402	10	1	61	43
+en/places/nanteos	5378	37	0	0	4	226	9	1	46	16
 en/places/narberth-castle	8031	34	0	0	10	457	10	1	70	46
 en/places/national-museum-cardiff	5092	28	0	0	7	326	8	1	45	38
 en/places/national-war-memorial-cardiff	6093	26	1	0	7	334	9	1	47	36
@@ -7908,7 +7920,7 @@ en/towns/aberffraw	6913	32	0	0	4	319	23	1	45	34
 en/towns/abergavenny	4126	26	0	0	4	154	14	1	23	15
 en/towns/abergele	6393	37	0	0	4	220	17	1	42	16
 en/towns/abermule	7867	41	0	0	4	323	16	1	45	33
-en/towns/aberystwyth	5222	41	0	0	4	233	29	1	25	28
+en/towns/aberystwyth	5998	42	0	0	4	247	29	1	26	30
 en/towns/amlwch	6770	28	0	0	4	280	19	1	35	34
 en/towns/ammanford	6353	29	0	0	4	292	16	1	44	31
 en/towns/bala	7408	35	0	0	4	337	23	1	44	39
@@ -8001,7 +8013,7 @@ en/towns/llancarfan	4532	30	0	0	4	159	17	1	19	18
 en/towns/llandaff	6868	33	0	0	4	362	18	1	51	40
 en/towns/llanddewi-brefi	7487	29	0	0	4	376	19	1	55	40
 en/towns/llanddowror	7284	27	0	0	4	378	18	1	45	47
-en/towns/llandeilo	4263	31	0	0	4	159	19	1	18	20
+en/towns/llandeilo	5064	32	0	0	4	178	19	1	19	23
 en/towns/llandovery	8255	34	0	0	4	411	21	1	53	45
 en/towns/llandrindod-wells	3008	27	0	0	4	114	14	1	19	11
 en/towns/llandudno	4471	28	0	0	4	263	18	1	31	31
