@@ -2,6 +2,9 @@
 # (Welsh captions: tools/gallery_cy.json; left out: tools/gallery_skip.json).
 # id -> (Commons file name, author, licence, licence link, what it shows EN, CY, width, height)
 GALLERY = {
+ # Monuments of Wales, batch 13: pictures in the text (src/place_long_monuments_24.py, _25.py), 23 December 2026
+ 'mon-orme-mines': ('Great Orme Copper Mines - geograph.org.uk - 2427624.jpg', 'David Dixon', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The opencast of the Bronze Age copper mines on the Great Orme', 'Pwll agored mwyngloddiau copr Oes yr Efydd ar y Gogarth', 1280, 960),
+ 'mon-ty-wyn': ('Ty-Wyn Standing Stone - geograph.org.uk - 4393650.jpg', 'G Laird', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The Ty-Wyn standing stone on its low hill above Cwm Cadnant', 'Maen hir Ty-Wyn ar ei fryncyn uwchben Cwm Cadnant', 500, 375),
  # Monuments of Wales, batch 12: pictures in the text (src/place_long_monuments_22.py, _23.py), 22 December 2026
  'mon-malltraeth-yard': ('Malltraeth Yard Standing Stone, Anglesey.jpg', 'RobinLeicester', 'CC BY-SA 4.0', 'https://creativecommons.org/licenses/by-sa/4.0', 'The Malltraeth Yard standing stone near Bodorgan, Anglesey', 'Maen hir Iard Malltraeth ger Bodorgan, Môn', 3571, 2678),
  'mon-capel-soar': ('Capel Soar Standing Stone, Llanfaethlu, Anglesey.jpg', 'RobinLeicester', 'CC BY-SA 4.0', 'https://creativecommons.org/licenses/by-sa/4.0', 'The Capel Soar standing stone beside the road near Llanfaethlu', 'Maen hir Capel Soar ger y ffordd wrth Lanfaethlu', 4000, 3000),

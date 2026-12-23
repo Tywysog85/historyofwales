@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-23", "Hwylfa’r Ceirw and the Standing Stones of Eifionydd and East Anglesey", "Hwylfa’r Ceirw a Meini Hirion Eifionydd a Dwyrain Môn",
+     "More Monuments of Wales: the stone rows of Hwylfa’r Ceirw on the Great Orme, Graianog and the standing stones of Tyddyn Mawr and Fach-goch, and the long stones of Llanddyfnan, Hirdre-Faig, Llanddona, Ty-Wyn and Plas Bodafon.",
+     "Rhagor o Henebion Cymru: rhesi meini Hwylfa’r Ceirw ar y Gogarth, Graianog a meini hirion Tyddyn Mawr a Fach-goch, a meini hirion Llanddyfnan, Hirdre-Faig, Llanddona, Ty-Wyn a Phlas Bodafon.",
+     "place-hwylfar-ceirw-and-the-great-orme.html"),
     ("2026-12-23", 'Hywel ab Owain Gwynedd and the Privileges of Powys', 'Hywel ab Owain Gwynedd a Breiniau Gwŷr Powys',
      'Six more old poems now have their full story: Cynddelw’s Privileges of the Men of Powys, his Deathbed Song and his verses to Owain Gwynedd’s war band, the greeting to Gwilym Rhyfel, and two poems of the prince-poet Hywel ab Owain Gwynedd. Three hymn pages by Pantycelyn and Ann Griffiths gained an In Brief box and questions.',
      'Mae gan chwe hen gerdd arall eu stori lawn: Breiniau Gwŷr Powys a Marwysgafn Cynddelw a’i gerdd i deulu Owain Gwynedd, y cyfarch i Wilym Rhyfel, a dwy gerdd gan y tywysog-fardd Hywel ab Owain Gwynedd. Cafodd tair tudalen o emynau gan Bantycelyn ac Ann Griffiths flwch Yn Gryno a chwestiynau.',
