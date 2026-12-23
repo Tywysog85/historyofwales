@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-23", "Rhirid Flaidd, Lord of Penllyn", "Rhirid Flaidd, Arglwydd Penllyn",
+     "A new page on Rhirid Flaidd, the lord of Penllyn and Pennant Melangell who stood beside Madog ap Maredudd of Powys, and the sword and elegies Cynddelw sang for him.",
+     "Tudalen newydd am Rhirid Flaidd, arglwydd Penllyn a Phennant Melangell a safai wrth ochr Madog ap Maredudd o Bowys, a’r cleddyf a’r marwnadau a ganodd Cynddelw iddo.",
+     "person-rhirid-flaidd.html"),
     ('2026-12-23', 'Frongoch: the Welsh Camp Where Ireland’s Leaders Met', 'Frongoch: y Gwersyll lle Cyfarfu Arweinwyr Iwerddon', 'A new long read: the old whisky works near Bala that held Michael Collins and some 1,800 Irishmen until 23 December 1916, and the lesson they learned from the Cymraeg of the workmen.', 'Erthygl hir newydd: yr hen waith wisgi ger y Bala a ddaliodd Michael Collins a rhyw 1,800 o Wyddelod hyd 23 Rhagfyr 1916, a’r wers a ddysgasant gan Gymraeg y gweithwyr.', 'story-frongoch-camp.html'),
     ("2026-12-23", 'Six More Old Poems: Gwalchmai and Cynddelw', 'Chwe Hen Gerdd Arall: Gwalchmai a Chynddelw',
      'Six more old Welsh poems now have their full story: Gwalchmai’s praise of Madog ap Maredudd of Powys, his Dream, his poems to Dafydd and Rhodri, sons of Owain Gwynedd, his praise of Owain “of the line of Aeneas”, and Cynddelw’s awdl to Owain Fychan of Mechain. Three more poem pages, among them the song to Cadfan of Tywyn, gained an In Brief box and questions.',

@@ -4405,3 +4405,9 @@ T55S = {"event-the-first-million-pound-cheque.html": "The First Million-Pound Ch
 TC55S = {"event-the-first-million-pound-cheque.html": "Y siec filiwn punt gyntaf: Cyfnewidfa Lo Caerdydd, 1904"}
 assert all(len(v) <= 65 for v in list(T55S.values()) + list(TC55S.values()))
 T.update(T55S); TC.update(TC55S)
+
+# T57V: new page of 23 Dec 2026 (a visitor searched for Rhirid Flaidd from the Mechain page)
+T57V = {"person-rhirid-flaidd.html": "Rhirid Flaidd: Lord of Penllyn and Patron of Cynddelw"}
+TC57V = {"person-rhirid-flaidd.html": "Rhirid Flaidd: Arglwydd Penllyn a Noddwr Cynddelw"}
+assert all(len(v) <= 65 for v in list(T57V.values()) + list(TC57V.values()))
+T.update(T57V); TC.update(TC57V)

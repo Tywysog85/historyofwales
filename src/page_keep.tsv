@@ -2329,7 +2329,7 @@ cy/oesoedd/britons	5736	66	0	0	7	19	109	1	1	3
 cy/oesoedd/glyndwr	16895	104	0	0	9	565	112	1	46	79
 cy/oesoedd/industrial	14864	220	0	0	6	132	259	1	13	17
 cy/oesoedd/kings	5512	85	0	0	7	0	108	1	0	0
-cy/oesoedd/medieval	9203	105	0	0	10	9	269	1	1	1
+cy/oesoedd/medieval	9292	106	0	0	10	9	270	1	1	1
 cy/oesoedd/modern	13955	248	0	0	7	9	281	1	1	1
 cy/oesoedd/revival	7373	118	0	0	4	0	129	1	0	0
 cy/oesoedd/roman	13914	80	1	0	5	459	75	1	54	53
@@ -2498,7 +2498,7 @@ cy/pobl/cynan	2671	23	0	0	1	92	15	1	21	4
 cy/pobl/cynan-garwyn	4646	24	0	0	3	176	26	1	22	21
 cy/pobl/cynan-meiriadog	4551	34	0	0	7	116	73	1	12	15
 cy/pobl/cynbryd	3517	16	1	0	1	134	10	1	17	16
-cy/pobl/cynddelw	3922	28	0	0	4	101	30	1	18	8
+cy/pobl/cynddelw	4471	28	0	0	4	116	30	1	19	10
 cy/pobl/cynddylig	3459	15	2	0	1	159	10	1	16	22
 cy/pobl/cyndeyrn	5196	33	0	0	4	160	60	1	15	23
 cy/pobl/cyndeyrn-ab-cyngar	3126	16	1	0	1	131	14	1	14	17
@@ -3080,6 +3080,7 @@ cy/pobl/red-lady-of-paviland	6884	34	1	0	2	264	9	1	28	35
 cy/pobl/rhain	3212	17	1	0	1	135	11	1	22	13
 cy/pobl/rhiainfellt	3983	26	0	0	7	116	44	1	18	11
 cy/pobl/rhiannon	4237	37	0	0	5	84	73	1	13	8
+cy/pobl/rhirid-flaidd	6861	25	1	0	7	315	19	1	41	36
 cy/pobl/rhodri-ab-owain-gwynedd	9593	24	0	0	8	531	16	1	65	66
 cy/pobl/rhodri-mawr	7994	56	1	0	7	173	87	1	24	18
 cy/pobl/rhodri-morgan	3431	23	1	0	1	155	16	1	19	19
@@ -3422,7 +3423,7 @@ cy/testunau/cynddelw-arwyrain-owain-fychan	2012	15	0	116	4	44	8	1	5	5
 cy/testunau/cynddelw-arwyrain-rhys	5934	29	0	110	4	224	8	1	36	21
 cy/testunau/cynddelw-awdl-owain-fychan	8021	23	0	8	4	387	8	1	33	57
 cy/testunau/cynddelw-canu-i-dduw	3498	20	0	270	4	35	8	1	5	3
-cy/testunau/cynddelw-cledd-rhirid	1385	15	0	24	4	44	7	1	5	5
+cy/testunau/cynddelw-cledd-rhirid	1409	15	0	24	4	44	8	1	5	5
 cy/testunau/cynddelw-corn-llywelyn	1337	15	0	16	4	44	8	1	5	5
 cy/testunau/cynddelw-cylch-llywelyn	2299	15	0	172	4	44	8	1	5	5
 cy/testunau/cynddelw-dadolwch-rhys	4677	20	0	466	4	44	8	1	5	5
@@ -3430,7 +3431,7 @@ cy/testunau/cynddelw-dygynnelw	1323	15	0	24	4	35	7	1	5	3
 cy/testunau/cynddelw-ednyfed	1600	15	0	64	4	35	7	1	5	3
 cy/testunau/cynddelw-englynion-madog	2121	15	0	142	4	45	8	1	5	5
 cy/testunau/cynddelw-englynion-owain-fychan	6619	24	0	96	4	298	9	1	45	30
-cy/testunau/cynddelw-englynion-rhirid	1456	15	0	40	4	44	7	1	5	5
+cy/testunau/cynddelw-englynion-rhirid	1480	15	0	40	4	44	8	1	5	5
 cy/testunau/cynddelw-gwelais-forwyn	1236	15	0	14	4	35	7	1	5	3
 cy/testunau/cynddelw-gwenwynwyn-awdl	1547	15	0	48	4	44	8	1	5	5
 cy/testunau/cynddelw-gwenwynwyn-detholeis	1615	15	0	60	4	44	8	1	5	5
@@ -3539,6 +3540,9 @@ cy/testunau/gwaith-argoed-llwyfain	6120	23	0	56	2	229	10	1	22	32
 cy/testunau/gwaith-gwenystrad	3336	15	0	72	2	90	8	1	11	10
 cy/testunau/gwalchmai-arwyrain-madog	1628	14	0	72	3	49	8	1	6	5
 cy/testunau/gwalchmai-dafydd	1774	14	0	88	3	40	9	1	5	4
+cy/testunau/gwalchmai-efa	5829	22	0	50	3	222	5	1	23	29
+cy/testunau/gwalchmai-marwnad-madog	3464	19	0	338	3	53	7	1	6	6
+cy/testunau/gwalchmai-o-hil-eneas	1881	14	0	76	3	49	9	1	6	5
 cy/testunau/gwalchmai-efa	5850	22	0	50	3	222	5	1	23	29
 cy/testunau/gwalchmai-marwnad-madog	3464	19	0	338	3	53	7	1	6	6
 cy/testunau/gwalchmai-o-hil-eneas	1881	14	0	76	3	49	9	1	6	5
@@ -3683,6 +3687,13 @@ cy/testunau/meilir-moliant-i-dduw	1592	14	0	64	3	30	7	1	5	2
 cy/testunau/meilir-oedaf-oed	1745	14	0	70	3	30	7	1	5	2
 cy/testunau/meilir-reen-riedauc	1519	14	0	42	3	30	7	1	5	2
 cy/testunau/meilyr-gruffudd	4418	19	0	342	5	67	9	1	5	10
+cy/testunau/meilyr-mynydd-carn	6414	25	0	28	4	256	8	1	26	34
+cy/testunau/melwas	4985	22	0	58	2	187	11	1	34	15
+cy/testunau/mic-dinbych	2735	17	0	20	3	113	7	1	14	13
+cy/testunau/mochdaw-byd	5324	21	0	55	3	243	6	1	32	26
+cy/testunau/modron	6214	22	0	0	2	273	11	1	43	27
+cy/testunau/moli-duw	5258	21	0	104	3	212	6	1	28	23
+cy/testunau/months	6833	24	0	258	2	224	8	1	36	21
 cy/testunau/meilyr-mynydd-carn	6449	25	0	28	4	256	8	1	26	34
 cy/testunau/melwas	4985	22	0	58	2	187	11	1	34	15
 cy/testunau/mic-dinbych	2735	17	0	20	3	113	7	1	14	13
@@ -3752,6 +3763,8 @@ cy/testunau/prydydd-moch-awdl-rhodri	1501	15	0	32	4	44	7	1	5	5
 cy/testunau/prydydd-moch-bygwth-dafydd	2414	15	0	140	4	44	7	1	5	5
 cy/testunau/prydydd-moch-bygwth-gruffudd	2017	15	0	92	4	44	7	1	5	5
 cy/testunau/prydydd-moch-canu-bychan	2304	15	0	120	5	53	7	1	6	6
+cy/testunau/prydydd-moch-canu-dafydd	4110	20	0	350	4	44	7	1	5	5
+cy/testunau/prydydd-moch-canu-i-dduw	3652	20	0	280	4	35	7	1	5	3
 cy/testunau/prydydd-moch-canu-dafydd	4127	20	0	350	4	44	7	1	5	5
 cy/testunau/prydydd-moch-canu-i-dduw	3652	20	0	280	4	35	7	1	5	3
 cy/testunau/prydydd-moch-canu-mawr	4706	20	0	414	5	62	8	1	7	7
@@ -4131,7 +4144,7 @@ en/ages/britons	6087	66	0	0	7	19	109	1	1	3
 en/ages/glyndwr	18151	104	0	0	9	574	112	1	47	80
 en/ages/industrial	15093	220	0	0	6	132	259	1	13	17
 en/ages/kings	5791	85	0	0	7	0	108	1	0	0
-en/ages/medieval	9659	105	0	0	10	9	269	1	1	1
+en/ages/medieval	9746	106	0	0	10	9	270	1	1	1
 en/ages/modern	13907	248	0	0	7	9	281	1	1	1
 en/ages/revival	7608	118	0	0	4	9	129	1	1	1
 en/ages/roman	14461	80	1	0	5	459	75	1	54	53
@@ -6025,7 +6038,7 @@ en/people/cynan	2952	23	0	0	1	92	15	1	21	4
 en/people/cynan-garwyn	5005	24	0	0	3	176	26	1	22	21
 en/people/cynan-meiriadog	4793	34	0	0	7	116	73	1	12	15
 en/people/cynbryd	3721	16	1	0	1	134	10	1	17	16
-en/people/cynddelw	4368	28	0	0	4	101	30	1	18	8
+en/people/cynddelw	5001	28	0	0	4	116	30	1	19	10
 en/people/cynddylig	3667	15	2	0	1	159	10	1	16	22
 en/people/cyndeyrn	5490	33	0	0	4	160	60	1	15	23
 en/people/cyndeyrn-ab-cyngar	3309	16	1	0	1	131	14	1	14	17
@@ -6607,6 +6620,7 @@ en/people/red-lady-of-paviland	7000	34	1	0	2	264	9	1	28	35
 en/people/rhain	3377	17	1	0	1	135	11	1	22	13
 en/people/rhiainfellt	4334	26	0	0	7	116	44	1	18	11
 en/people/rhiannon	4566	37	0	0	5	84	73	1	13	8
+en/people/rhirid-flaidd	7419	25	1	0	7	315	19	1	41	36
 en/people/rhodri-ab-owain-gwynedd	10632	24	0	0	8	531	16	1	65	66
 en/people/rhodri-mawr	8526	56	1	0	7	173	87	1	24	18
 en/people/rhodri-morgan	3535	23	1	0	1	155	16	1	19	19
@@ -7505,7 +7519,7 @@ en/texts/cynddelw-arwyrain-owain-fychan	2102	15	0	116	4	44	8	1	5	5
 en/texts/cynddelw-arwyrain-rhys	6331	29	0	110	4	224	8	1	36	21
 en/texts/cynddelw-awdl-owain-fychan	8908	23	0	8	4	387	8	1	33	57
 en/texts/cynddelw-canu-i-dduw	3616	20	0	270	4	35	8	1	5	3
-en/texts/cynddelw-cledd-rhirid	1491	15	0	24	4	44	7	1	5	5
+en/texts/cynddelw-cledd-rhirid	1513	15	0	24	4	44	8	1	5	5
 en/texts/cynddelw-corn-llywelyn	1441	15	0	16	4	44	8	1	5	5
 en/texts/cynddelw-cylch-llywelyn	2401	15	0	172	4	44	8	1	5	5
 en/texts/cynddelw-dadolwch-rhys	4779	20	0	466	4	44	8	1	5	5
@@ -7513,7 +7527,7 @@ en/texts/cynddelw-dygynnelw	1412	15	0	24	4	35	7	1	5	3
 en/texts/cynddelw-ednyfed	1682	15	0	64	4	35	7	1	5	3
 en/texts/cynddelw-englynion-madog	2215	15	0	142	4	45	8	1	5	5
 en/texts/cynddelw-englynion-owain-fychan	7211	24	0	96	4	298	9	1	45	30
-en/texts/cynddelw-englynion-rhirid	1555	15	0	40	4	44	7	1	5	5
+en/texts/cynddelw-englynion-rhirid	1577	15	0	40	4	44	8	1	5	5
 en/texts/cynddelw-gwelais-forwyn	1334	15	0	14	4	35	7	1	5	3
 en/texts/cynddelw-gwenwynwyn-awdl	1623	15	0	48	4	44	8	1	5	5
 en/texts/cynddelw-gwenwynwyn-detholeis	1711	15	0	60	4	44	8	1	5	5
@@ -7622,6 +7636,9 @@ en/texts/gwaith-argoed-llwyfain	6590	23	0	56	2	229	10	1	22	32
 en/texts/gwaith-gwenystrad	3563	15	0	72	2	90	8	1	11	10
 en/texts/gwalchmai-arwyrain-madog	1742	14	0	72	3	49	8	1	6	5
 en/texts/gwalchmai-dafydd	1848	14	0	88	3	40	9	1	5	4
+en/texts/gwalchmai-efa	6236	22	0	50	3	222	5	1	23	29
+en/texts/gwalchmai-marwnad-madog	3568	19	0	338	3	53	7	1	6	6
+en/texts/gwalchmai-o-hil-eneas	2015	14	0	76	3	49	9	1	6	5
 en/texts/gwalchmai-efa	6257	22	0	50	3	222	5	1	23	29
 en/texts/gwalchmai-marwnad-madog	3568	19	0	338	3	53	7	1	6	6
 en/texts/gwalchmai-o-hil-eneas	2015	14	0	76	3	49	9	1	6	5
@@ -7766,6 +7783,13 @@ en/texts/meilir-moliant-i-dduw	1683	14	0	64	3	30	7	1	5	2
 en/texts/meilir-oedaf-oed	1843	14	0	70	3	30	7	1	5	2
 en/texts/meilir-reen-riedauc	1636	14	0	42	3	30	7	1	5	2
 en/texts/meilyr-gruffudd	4628	19	0	342	5	67	9	1	5	10
+en/texts/meilyr-mynydd-carn	7036	25	0	28	4	256	8	1	26	34
+en/texts/melwas	5447	22	0	58	2	187	11	1	34	15
+en/texts/mic-dinbych	2843	17	0	20	3	113	7	1	14	13
+en/texts/mochdaw-byd	5814	21	0	55	3	240	6	1	32	26
+en/texts/modron	6828	22	0	0	2	273	11	1	43	27
+en/texts/moli-duw	5650	21	0	104	3	213	6	1	28	23
+en/texts/months	7267	24	0	258	2	224	8	1	36	21
 en/texts/meilyr-mynydd-carn	7071	25	0	28	4	256	8	1	26	34
 en/texts/melwas	5447	22	0	58	2	187	11	1	34	15
 en/texts/mic-dinbych	2843	17	0	20	3	113	7	1	14	13
@@ -7835,6 +7859,8 @@ en/texts/prydydd-moch-awdl-rhodri	1614	15	0	32	4	44	7	1	5	5
 en/texts/prydydd-moch-bygwth-dafydd	2531	15	0	140	4	44	7	1	5	5
 en/texts/prydydd-moch-bygwth-gruffudd	2133	15	0	92	4	44	7	1	5	5
 en/texts/prydydd-moch-canu-bychan	2418	15	0	120	5	53	7	1	6	6
+en/texts/prydydd-moch-canu-dafydd	4226	20	0	350	4	44	7	1	5	5
+en/texts/prydydd-moch-canu-i-dduw	3827	20	0	280	4	35	7	1	5	3
 en/texts/prydydd-moch-canu-dafydd	4243	20	0	350	4	44	7	1	5	5
 en/texts/prydydd-moch-canu-i-dduw	3827	20	0	280	4	35	7	1	5	3
 en/texts/prydydd-moch-canu-mawr	4845	20	0	414	5	62	8	1	7	7
