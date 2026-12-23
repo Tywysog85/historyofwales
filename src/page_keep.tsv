@@ -16,7 +16,7 @@ cy/3d/sycharth	359	1	0	0	0	0	2	1	0	0
 cy/athrawon/ancient	2288	22	0	0	0	0	6	1	0	0
 cy/athrawon/britons	3480	27	1	0	0	31	11	1	2	5
 cy/athrawon/glyndwr	2542	27	1	0	0	0	11	1	0	0
-cy/athrawon/industrial	2944	27	1	0	0	9	11	1	1	1
+cy/athrawon/industrial	2817	27	1	0	0	9	11	1	1	1
 cy/athrawon/kings	2703	27	1	0	0	0	11	1	0	0
 cy/athrawon/medieval	3199	27	1	0	0	0	11	1	0	0
 cy/athrawon/modern	2799	27	1	0	0	0	11	1	0	0
@@ -1169,8 +1169,8 @@ cy/erthyglau/tyrau-crwn-nant-y-glo	7278	29	0	0	0	544	5	1	77	63
 cy/erthyglau/unconquered	10248	24	0	0	0	419	9	1	49	47
 cy/erthyglau/welsh-not	7409	30	6	0	0	239	10	1	21	32
 cy/erthyglau/welsh-revival	7087	26	2	0	0	360	9	1	32	48
-cy/erthyglau/william-marshal-a-i-bum-mab	6664	29	1	0	0	435	13	1	52	57
 cy/erthyglau/william-hall	6359	26	2	0	0	376	12	1	65	33
+cy/erthyglau/william-marshal-a-i-bum-mab	6664	29	1	0	0	435	13	1	52	57
 cy/erthyglau/william-probert-cyfreithiau	4627	27	0	0	0	171	6	1	35	11
 cy/erthyglau/william-wallace-a-r-brythoniaid	4442	24	1	0	0	115	6	1	16	12
 cy/erthyglau/wilson-blackett	4902	24	0	0	0	123	6	1	17	12
@@ -2729,8 +2729,7 @@ cy/pobl/gwenwynwyn	8472	37	0	0	5	340	64	1	40	43
 cy/pobl/gwerful-mechain	5693	25	0	0	3	259	36	1	37	28
 cy/pobl/gwerthefyr-fendigaid	3140	22	1	0	4	120	14	1	25	8
 cy/pobl/gwilym-davies	5158	27	3	0	7	243	16	1	47	19
-cy/pobl/gwilym-hiraethog	4943	30	0	0	4	219	16	1	44	15
-cy/pobl/gwilym-hiraethog	4956	30	0	0	4	219	16	1	44	15
+cy/pobl/gwilym-hiraethog	5008	31	0	0	4	219	17	1	44	15
 cy/pobl/gwladus-ddu	6114	32	4	0	10	253	21	1	45	23
 cy/pobl/gwladys	5368	32	0	0	3	139	90	1	15	19
 cy/pobl/gwrddelw	3476	14	1	0	1	149	13	1	17	19
@@ -3435,7 +3434,6 @@ cy/testunau/cynddelw-arwyrain-rhys	5934	29	0	110	4	224	8	1	36	21
 cy/testunau/cynddelw-awdl-owain-fychan	8021	23	0	8	4	387	8	1	33	57
 cy/testunau/cynddelw-canu-i-dduw	3498	20	0	270	4	35	8	1	5	3
 cy/testunau/cynddelw-cledd-rhirid	6115	22	0	24	4	261	8	1	33	31
-cy/testunau/cynddelw-cledd-rhirid	1409	15	0	24	4	44	8	1	5	5
 cy/testunau/cynddelw-corn-llywelyn	6918	22	0	16	4	303	8	1	29	41
 cy/testunau/cynddelw-cylch-llywelyn	2299	15	0	172	4	44	8	1	5	5
 cy/testunau/cynddelw-dadolwch-rhys	4677	20	0	466	4	44	8	1	5	5
@@ -3638,7 +3636,6 @@ cy/testunau/llygad-gwr-gruffudd-maelor	1857	15	0	72	4	39	6	1	5	4
 cy/testunau/llygad-gwr-hywel-ap-madog	2085	15	0	104	4	30	6	1	5	2
 cy/testunau/llygad-gwr-llywelyn-maelor	1693	15	0	56	4	39	6	1	5	4
 cy/testunau/llym-awel	4518	22	0	225	3	99	8	1	14	10
-cy/testunau/llym-awel	4193	17	0	225	3	99	8	1	14	10
 cy/testunau/llynges-fon	5440	21	0	63	3	252	6	1	32	28
 cy/testunau/llywarch-a-gwen	3443	21	0	178	2	76	8	1	13	5
 cy/testunau/llywarch-a-maen	2710	16	0	48	2	84	8	1	12	8
@@ -5827,8 +5824,8 @@ en/long-reads/welsh-revival	7202	26	2	0	0	360	9	1	32	48
 en/long-reads/welsh-surnames	6017	28	1	0	0	251	7	1	43	23
 en/long-reads/what-if-wales-kept-its-wealth	9882	26	0	0	0	500	10	1	58	59
 en/long-reads/when-did-wales-become-a-country	8983	27	0	0	0	374	11	1	45	42
-en/long-reads/william-marshal-and-his-five-sons	6987	29	1	0	0	435	13	1	52	57
 en/long-reads/william-hall	6342	26	2	0	0	376	12	1	65	33
+en/long-reads/william-marshal-and-his-five-sons	6987	29	1	0	0	435	13	1	52	57
 en/long-reads/william-probert-ancient-laws	5150	27	0	0	0	171	6	1	35	11
 en/long-reads/wilson-blackett	5148	24	0	0	0	123	6	1	17	12
 en/long-reads/window-tax	7808	26	0	0	0	277	5	1	42	26
@@ -6236,8 +6233,7 @@ en/people/gwenwynwyn	9107	37	0	0	5	340	64	1	40	43
 en/people/gwerful-mechain	6450	25	0	0	3	259	36	1	37	28
 en/people/gwerthefyr-fendigaid	3495	22	1	0	4	120	14	1	25	8
 en/people/gwilym-davies	5468	27	3	0	7	243	16	1	47	19
-en/people/gwilym-hiraethog	5663	30	0	0	4	219	16	1	44	15
-en/people/gwilym-hiraethog	5661	30	0	0	4	219	16	1	44	15
+en/people/gwilym-hiraethog	5722	31	0	0	4	219	17	1	44	15
 en/people/gwladus-ddu	6638	32	4	0	10	253	21	1	45	23
 en/people/gwladys	5759	32	0	0	3	139	90	1	15	19
 en/people/gwrddelw	3787	14	1	0	1	149	13	1	17	19
@@ -7380,7 +7376,7 @@ en/school-trails/two-llywelyns	2501	26	0	0	8	0	12	1	0	0
 en/teachers/ancient	2266	22	0	0	0	0	6	1	0	0
 en/teachers/britons	3567	27	1	0	0	31	11	1	2	5
 en/teachers/glyndwr	2584	27	1	0	0	0	11	1	0	0
-en/teachers/industrial	2988	27	1	0	0	9	11	1	1	1
+en/teachers/industrial	2843	27	1	0	0	9	11	1	1	1
 en/teachers/kings	2824	27	1	0	0	0	11	1	0	0
 en/teachers/medieval	3349	27	1	0	0	0	11	1	0	0
 en/teachers/modern	2807	27	1	0	0	0	11	1	0	0
@@ -7500,7 +7496,6 @@ en/texts/cynddelw-arwyrain-rhys	6331	29	0	110	4	224	8	1	36	21
 en/texts/cynddelw-awdl-owain-fychan	8908	23	0	8	4	387	8	1	33	57
 en/texts/cynddelw-canu-i-dduw	3616	20	0	270	4	35	8	1	5	3
 en/texts/cynddelw-cledd-rhirid	6622	22	0	24	4	261	8	1	33	31
-en/texts/cynddelw-cledd-rhirid	1513	15	0	24	4	44	8	1	5	5
 en/texts/cynddelw-corn-llywelyn	7602	22	0	16	4	303	8	1	29	41
 en/texts/cynddelw-cylch-llywelyn	2401	15	0	172	4	44	8	1	5	5
 en/texts/cynddelw-dadolwch-rhys	4779	20	0	466	4	44	8	1	5	5
@@ -7703,7 +7698,6 @@ en/texts/llygad-gwr-gruffudd-maelor	2006	15	0	72	4	39	6	1	5	4
 en/texts/llygad-gwr-hywel-ap-madog	2204	15	0	104	4	30	6	1	5	2
 en/texts/llygad-gwr-llywelyn-maelor	1822	15	0	56	4	39	6	1	5	4
 en/texts/llym-awel	4636	22	0	225	3	99	8	1	14	10
-en/texts/llym-awel	4279	17	0	225	3	99	8	1	14	10
 en/texts/llynges-fon	6011	21	0	63	3	254	6	1	32	29
 en/texts/llywarch-a-gwen	3721	21	0	178	2	76	8	1	13	5
 en/texts/llywarch-a-maen	2933	16	0	48	2	84	8	1	12	8
