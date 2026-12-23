@@ -50,7 +50,7 @@ STORIES = [
     ("dolgarrog-1925", "conwy"),
     ("nantyglo-round-towers", "blaenau-gwent"),
     ("aberfan", "merthyr"), ("merthyr-rising", "merthyr"),
-    ("tryweryn", "gwynedd"), ("cochwillan-hall", "gwynedd"), ("caernarfon-gold-talisman", "gwynedd"), ("llanegryn-and-its-rood-screen", "gwynedd"), ("roman-coins-of-caernarfonshire", "gwynedd"), ("extent-of-merioneth", "gwynedd"), ("arvona-antiqua", "gwynedd"), ("hengwrt-library", "gwynedd"), ("civil-war-north-wales", "gwynedd"), ("vaughans-of-corsygedol", "gwynedd"), ("gesail-gyfarch-stone", "gwynedd"), ("nant-gwrtheyrn-village", "gwynedd"), ("penrhyn-dispute", "gwynedd"), ("snowdonia-house", "gwynedd"),
+    ("frongoch-camp", "gwynedd"), ("tryweryn", "gwynedd"), ("cochwillan-hall", "gwynedd"), ("caernarfon-gold-talisman", "gwynedd"), ("llanegryn-and-its-rood-screen", "gwynedd"), ("roman-coins-of-caernarfonshire", "gwynedd"), ("extent-of-merioneth", "gwynedd"), ("arvona-antiqua", "gwynedd"), ("hengwrt-library", "gwynedd"), ("civil-war-north-wales", "gwynedd"), ("vaughans-of-corsygedol", "gwynedd"), ("gesail-gyfarch-stone", "gwynedd"), ("nant-gwrtheyrn-village", "gwynedd"), ("penrhyn-dispute", "gwynedd"), ("snowdonia-house", "gwynedd"),
     ("copper-kingdom", "anglesey"), ("llangwyllog-hoard", "anglesey"), ("bulkeley-papers-baron-hill", "anglesey"), ("merddyn-gwyn-barrow", "anglesey"), ("cae-mickney-and-presaddfed-urns", "anglesey"),
 ]
 

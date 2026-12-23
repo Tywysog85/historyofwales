@@ -8,6 +8,7 @@ Each page gathers what the site already knows about the event: the date, the age
 battles and documents of the same year, long reads that tell it, the events just before and after, and where to read further.
 The big moments (key events) also get a longer telling from src/events_more.py.
 """
+import os
 import re
 import unicodedata
 
@@ -48,30 +49,74 @@ from overseas import FOLD as _OV_FOLD, FOLD_AT as _OV_AT  # the dates of Y Wladf
 FOLD = dict(_OV_FOLD)
 
 
-def _make_slugs():
-    seen, out = set(), []
-    for ev in D.EVENTS:
-        if ev[5] in FOLD:
-            out.append(FOLD[ev[5]])
-            continue
-        if ev[5] in KEEP_SLUG:
-            seen.add(KEEP_SLUG[ev[5]])
-            out.append(KEEP_SLUG[ev[5]])
-            continue
-        base = _slugify(ev[5]) or "event"
-        s = base
-        if s in seen:
-            s = f"{base}-{abs(ev[1])}{'bc' if ev[1] < 0 else ''}"
-        n = 2
-        while s in seen:
-            s = f"{base}-{n}"
-            n += 1
-        seen.add(s)
-        out.append(s)
-    return out
+# The permanent register of event addresses (Ifan's list, 22 Dec 2026, item 30): src/event_addresses.tsv, one line an event:
+#   address <tab> year <tab> English title
+# An address in the register belongs to its event for ever: a new event never takes it, even with the same title (before
+# this, adding an earlier "Battle of X" gave it the older page's address). The same address is used in English and Cymraeg.
+#   - A new event gets a free address and the build adds its line (commit the file with the work).
+#   - A title or a year put right: change the title or year on the event's line here too, and the address stays.
+#   - A page taken off or folded into another: change its line to  address <tab> - <tab> retired: why  (and forward the old
+#     address in src/static/_redirects); the address is never given to another event.
+ADDRESSES = os.path.join(os.path.dirname(os.path.abspath(__file__)), "event_addresses.tsv")
 
 
-SLUG = _make_slugs()
+def read_addresses(path=None):
+    """[(address, year, title)] from the register; a retired address has year "-"."""
+    with open(path or ADDRESSES, encoding="utf-8") as fh:
+        rows = [ln.rstrip("\r\n").split("\t") for ln in fh if ln.strip() and not ln.startswith("#")]
+    bad = [r for r in rows if len(r) != 3]
+    if bad:
+        raise SystemExit(f"src/event_addresses.tsv: each line is address, year, title with tabs between: {bad[:3]}")
+    return list(dict.fromkeys(tuple(r) for r in rows))   # two branches can both have added the same line
+
+
+def assign_addresses(events, rows, fold=()):
+    """(address of each event, new register lines). Stops when a registered event is missing or an address has two events."""
+    by_slug, by_event = {}, {}
+    for slug, year, title in rows:
+        if slug in by_slug and by_slug[slug] != (year, title):
+            raise SystemExit(f"src/event_addresses.tsv: the address {slug} has two events: {by_slug[slug]} and {(year, title)}")
+        by_slug[slug] = (year, title)
+        if year != "-":
+            if by_event.get((year, title), slug) != slug:
+                raise SystemExit(f"src/event_addresses.tsv: {title} ({year}) has two addresses: {by_event[(year, title)]} and {slug}")
+            by_event[(year, title)] = slug
+    used, out, new = set(by_slug), [], []
+    for ev in events:
+        if ev[5] in fold:
+            out.append(fold[ev[5]])
+            continue
+        slug = by_event.pop((str(ev[1]), ev[5]), None)
+        if not slug:
+            base = s = KEEP_SLUG.get(ev[5]) or _slugify(ev[5]) or "event"
+            if s in used:
+                s = f"{base}-{abs(ev[1])}{'bc' if ev[1] < 0 else ''}"
+            n = 2
+            while s in used:
+                s = f"{base}-{n}"
+                n += 1
+            slug = s
+            new.append((slug, str(ev[1]), ev[5]))
+        used.add(slug)
+        out.append(slug)
+    if by_event:
+        raise SystemExit("EVENT ADDRESSES (src/event_addresses.tsv): these pages have an address but no event with that title and "
+                         "year. If a title or year was put right, change it on the line in the register too; if the page was taken "
+                         "off, mark the line retired (see src/eventpages.py):\n"
+                         + "\n".join(f"  {s}: {t} ({y})" for (y, t), s in by_event.items())
+                         + ("\nNew events without an address: " + "; ".join(f"{t} ({y})" for _, y, t in new) if new else ""))
+    return out, new
+
+
+def save_addresses():
+    """Adds the new events' lines to the register (called at the end of a passing build)."""
+    if NEW_ADDRESSES:
+        with open(ADDRESSES, "a", encoding="utf-8", newline="\n") as fh:
+            fh.writelines("\t".join(r) + "\n" for r in NEW_ADDRESSES)
+        print(f"Event addresses: {len(NEW_ADDRESSES)} new line(s) in src/event_addresses.tsv, commit it: " + ", ".join(r[0] for r in NEW_ADDRESSES))
+
+
+SLUG, NEW_ADDRESSES = assign_addresses(D.EVENTS, read_addresses(), FOLD)
 INDEX = {ev: i for i, ev in enumerate(D.EVENTS)}
 # A folded moment opens at its own part of the bigger page: index -> the id of that part's heading
 ANCHOR = {i: _slugify(_OV_AT[ev[5]]) for i, ev in enumerate(D.EVENTS) if ev[5] in FOLD and ev[5] in _OV_AT}

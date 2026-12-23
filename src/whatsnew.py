@@ -8,12 +8,23 @@ Never mention Google, searches, visits or visitor numbers (Ifan, 30 Nov 2026): s
 The newest line must come first. The home page shows the first three.
 """
 
+import daily
+
 NEWS = [
     ('2026-12-23', 'William Hall of Cardiff: From Slavery to Bute Street', 'William Hall o Gaerdydd: o Gaethwasiaeth i Stryd Bute', 'A new long read: the carpenter who freed himself from slavery in Tennessee, made his home in Cardiff and had his own life story printed in Bute Street in 1862.', 'Erthygl hir newydd: y saer coed a’i rhyddhaodd ei hun o gaethwasiaeth yn Tennessee, a ymgartrefodd yng Nghaerdydd ac a gafodd argraffu ei hanes ei hun yn Stryd Bute yn 1862.', 'story-william-hall.html'),
     ('2026-12-23', 'Llywarch Hen’s Dyke: the Bank Above Llangorse Lake', 'Clawdd Llywarch Hen: yr Hen Derfyn uwchben Llyn Syfaddan', 'A new long read: the old hedge bank that bounded a royal estate of the kings of Brycheiniog, and the hero of the Old North whose name it carried.', 'Erthygl hir newydd: yr hen glawdd â gwrych ar ei ben a oedd yn derfyn i ystad frenhinol brenhinoedd Brycheiniog, ac arwr yr Hen Ogledd y dygai ei enw.', 'story-llywarch-hens-dyke.html'),
     ('2026-12-23', 'The Old Quay House, Penally: the Page Has Grown', 'Hen Dŷ’r Cei, Penalun: Mae’r Dudalen wedi Tyfu', 'The page now goes inside the caves of Hoyle’s Mouth and Little Hoyle with the new study of 2026: some of the first modern people in Wales, the hunters of the Ice Age, and the early farmers who buried their dead there.', 'Mae’r dudalen bellach yn mynd i mewn i ogofâu Hoyle’s Mouth a Little Hoyle gydag astudiaeth newydd 2026: rhai o’r bobl fodern gyntaf yng Nghymru, helwyr Oes yr Iâ, a’r ffermwyr cynnar a gladdai eu meirw yno.', 'story-old-quay-house-penally.html'),
     ('2026-12-23', 'The Farmers Who Fought for the Taff', 'Y Ffermwyr a Frwydrodd dros Afon Taf', 'A new long read: how the farmers and parishes around Cardiff stood up to the great works that blackened the Taff, with bottles, minnows and the law, and how the salmon came home.', 'Erthygl hir newydd: sut y safodd ffermwyr a phlwyfi’r wlad o gwmpas Caerdydd yn erbyn y gweithfeydd mawr a dduodd Afon Taf, â photeli, pilcod a’r gyfraith, a sut y daeth yr eog adref.', 'story-farmers-dirty-taff.html'),
     ('2026-12-23', 'The Welsh Copper Workers of Chile', 'Gweithwyr Copr Cymru yn Chile', 'A new long read: the furnacemen of Swansea and Cwmavon who sailed round Cape Horn from 1848 and made a small Welsh community beside the Pacific at Guayacán.', 'Erthygl hir newydd: gwŷr ffwrnais Abertawe a Chwmafan a hwyliodd o gwmpas yr Horn o 1848 ymlaen a chreu cymuned fach Gymreig ar lan y Môr Tawel yn Guayacán.', 'story-welsh-copper-chile.html'),
+    ("2026-12-23", "Rhirid Flaidd, Lord of Penllyn", "Rhirid Flaidd, Arglwydd Penllyn",
+     "A new page on Rhirid Flaidd, the lord of Penllyn and Pennant Melangell who stood beside Madog ap Maredudd of Powys, and the sword and elegies Cynddelw sang for him.",
+     "Tudalen newydd am Rhirid Flaidd, arglwydd Penllyn a Phennant Melangell a safai wrth ochr Madog ap Maredudd o Bowys, a’r cleddyf a’r marwnadau a ganodd Cynddelw iddo.",
+     "person-rhirid-flaidd.html"),
+    ('2026-12-23', 'Frongoch: the Welsh Camp Where Ireland’s Leaders Met', 'Frongoch: y Gwersyll lle Cyfarfu Arweinwyr Iwerddon', 'A new long read: the old whisky works near Bala that held Michael Collins and some 1,800 Irishmen until 23 December 1916, and the lesson they learned from the Cymraeg of the workmen.', 'Erthygl hir newydd: yr hen waith wisgi ger y Bala a ddaliodd Michael Collins a rhyw 1,800 o Wyddelod hyd 23 Rhagfyr 1916, a’r wers a ddysgasant gan Gymraeg y gweithwyr.', 'story-frongoch-camp.html'),
+    ("2026-12-23", 'Six More Old Poems: Gwalchmai and Cynddelw', 'Chwe Hen Gerdd Arall: Gwalchmai a Chynddelw',
+     'Six more old Welsh poems now have their full story: Gwalchmai’s praise of Madog ap Maredudd of Powys, his Dream, his poems to Dafydd and Rhodri, sons of Owain Gwynedd, his praise of Owain “of the line of Aeneas”, and Cynddelw’s awdl to Owain Fychan of Mechain. Three more poem pages, among them the song to Cadfan of Tywyn, gained an In Brief box and questions.',
+     'Mae gan chwe hen gerdd Gymraeg arall eu stori lawn: moliant Gwalchmai i Fadog ap Maredudd o Bowys, ei Freuddwyd, ei gerddi i Ddafydd a Rhodri, meibion Owain Gwynedd, ei foliant i Owain “o hil Eneas”, ac awdl Cynddelw i Owain Fychan o Fechain. Cafodd tair tudalen arall, yn eu plith y gân i Gadfan o Dywyn, flwch Yn Gryno a chwestiynau.',
+     'text-gwalchmai-arwyrain-madog.html'),
     ("2026-12-23", 'Twelve More Old Poems: the Red Book and Gwalchmai', 'Deuddeg Hen Gerdd Arall: y Llyfr Coch a Gwalchmai',
      'Twelve more old Welsh poems now have their full story: the gnomic verses of the Red Book of Hergest, the Fleet of Anglesey, Meilyr’s song of Mynydd Carn, and Gwalchmai’s poems to Owain Gwynedd and to his wife Efa.',
      'Mae gan ddeuddeg hen gerdd Gymraeg arall eu stori lawn: englynion gwirebol Llyfr Coch Hergest, Llynges Fôn, cân Meilyr i Fynydd Carn, a cherddi Gwalchmai i Owain Gwynedd ac i’w wraig Efa.',
@@ -4626,9 +4637,23 @@ TIMES = {
 NEWS.sort(key=lambda n: n[0], reverse=True)
 
 
+# Lines dated ahead wait for their day (Ifan, 22 Dec 2026, item 36): a line shows everywhere at once (home page, What's New,
+# feeds, Menu dot, weekly email) from the first build on its own date in Wales, and nowhere before. The hourly publish always
+# builds afresh after midnight, so nothing else has to run. Finished work should carry the day it goes live.
+def split(news, today):
+    """(lines to show, lines still waiting), by today's date in Wales as YYYY-MM-DD."""
+    return [n for n in news if n[0] <= today], [n for n in news if n[0] > today]
+
+
+NEWS, WAITING = split(NEWS, daily.wales_today().isoformat())
+if WAITING:
+    print(f"What's New: {len(WAITING)} line(s) dated ahead wait for their day (next {WAITING[-1][0]}: {WAITING[-1][1]})")
+
+
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "2026-12-23|text-gwalchmai-arwyrain-madog.html": ['texts/gwalchmai-arwyrain-madog', 'texts/breuddwyd-gwalchmai', 'texts/gwalchmai-dafydd', 'texts/gwalchmai-o-hil-eneas', 'texts/gwalchmai-rhodri', 'texts/cynddelw-awdl-owain-fychan', 'texts/llygad-gwr-bymhawdl', 'texts/llywelyn-fardd-cadfan', 'texts/gwyn-ap-nudd-gwyddno'],
     "2026-12-23|text-meilyr-mynydd-carn.html": ['texts/mochdaw-byd', 'texts/baglawg-byddin', 'texts/mor-yw-gwael-gweled', 'texts/llynges-fon', 'texts/gnawd-gwynt', 'texts/bid-goch-crib-ceiliog', 'texts/gosymddaith-llefoed', 'texts/gwalchmai-o-hil-rhun', 'texts/meilyr-mynydd-carn', 'texts/gwalchmai-o-hil-iago', 'texts/gwalchmai-efa', 'texts/gwalchmai-o-hil-gruffudd'],
     "2026-12-22|text-calan-gaeaf.html": ['texts/meigant', 'texts/ardwyreaf', 'texts/duw-yn-cymorth', 'texts/nac-im-adneirun', 'texts/bendith-y-wenwas', 'texts/deus-ren', 'texts/cyntaf-gair', 'texts/kynaenad-keluit', 'texts/moli-duw', 'texts/brenhin-guirthvin', 'texts/mal-rhod-yn-troi', 'texts/calan-gaeaf'],
     "2026-12-22|text-du-dy-farch.html": ['texts/canu-y-cwrw', 'texts/romani-kar', 'texts/y-gofeisws-byd', 'texts/deus-duw', 'texts/marwnad-y-milfeib', 'texts/canu-gwallawg', 'texts/tra-vom-kyd-keredd', 'texts/dinas-maon', 'texts/gwledig-ar-bennic', 'texts/gogoneddog-arglwydd', 'texts/asswynaf', 'texts/du-dy-farch'],
