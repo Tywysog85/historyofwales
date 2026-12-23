@@ -1,0 +1,16 @@
+# -*- coding: utf-8 -*-
+"""In Brief boxes for two pages grown to ten minutes on 23 December 2026 (batch sd15c): D. J. Williams and
+Cyngen ap Cadell."""
+
+BRIEF = {
+    "person-d-j-williams.html": dict(
+        en="D. J. Williams was born at Pen-rhiw in the parish of Llansawel, Carmarthenshire, on 26 June 1885, and grew up at Aber-nant near Rhydcymerau. He worked as a collier from 1902 to 1906, went back to school, and studied at Aberystwyth and at Jesus College, Oxford. He taught at Fishguard Grammar School from 1919 to 1945, was one of the founders of Plaid Cymru in 1925, and on 8 September 1936, with Saunders Lewis and Lewis Valentine, set fire to the bombing school at Penyberth; the three served nine months in Wormwood Scrubs. His stories of his square mile and his masterpiece Hen Dŷ Ffarm (1953) made him one of the finest Welsh storytellers. He died at Rhydcymerau on 4 January 1970.",
+        cy="Ganed D. J. Williams ym Mhen-rhiw ym mhlwyf Llansawel, sir Gaerfyrddin, ar 26 Mehefin 1885, a magwyd ef yn Aber-nant ger Rhydcymerau. Bu’n löwr o 1902 hyd 1906, aeth yn ôl i’r ysgol, ac astudiodd yn Aberystwyth ac yng Ngholeg Iesu, Rhydychen. Bu’n athro yn Ysgol Ramadeg Abergwaun o 1919 hyd 1945, roedd yn un o sylfaenwyr Plaid Cymru yn 1925, ac ar 8 Medi 1936, gyda Saunders Lewis a Lewis Valentine, rhoddodd yr ysgol fomio ym Mhenyberth ar dân; treuliodd y tri naw mis yn Wormwood Scrubs. Gwnaeth straeon ei filltir sgwâr a’i gampwaith Hen Dŷ Ffarm (1953) ef yn un o storïwyr gorau Cymru. Bu farw yn Rhydcymerau ar 4 Ionawr 1970.",
+        about=dict(jobTitle="Writer and teacher", events=[("Plaid Cymru founded", "1925-08", "Pwllheli"), ("The fire at Penyberth", "1936-09-08", "Penyberth"), ("Hen Dŷ Ffarm published", "1953", "Wales")],
+                   alternateName=["David John Williams"], homeLocation=["Rhydcymerau", "Fishguard"])),
+    "person-cyngen.html": dict(
+        en="Cyngen ap Cadell was king of Powys from 808, when his father Cadell died, until he died on pilgrimage in Rome in 854 or 855. He was the last king of the old line of Powys, which traced its beginning to Cadell Ddyrnllug and the days of Saint Germanus. He raised the Pillar of Eliseg near Llangollen in honour of his great-grandfather Elisedd, with a Latin inscription of thirty-one lines that Edward Lhuyd copied in 1696; the valley and the abbey of Valle Crucis took their name from it. Through his sister Nest, mother of Rhodri Mawr, Powys passed to Rhodri on his death.",
+        cy="Roedd Cyngen ap Cadell yn frenin Powys o 808, pan fu farw ei dad Cadell, nes iddo farw ar bererindod yn Rhufain yn 854 neu 855. Ef oedd brenin olaf hen linach Powys, a olrheiniai ei dechrau i Gadell Ddyrnllug a dyddiau Sant Garmon. Cododd Biler Eliseg ger Llangollen er anrhydedd i’w hen daid Elisedd, gydag arysgrif Ladin o un llinell ar ddeg ar hugain a gopïodd Edward Lhuyd yn 1696; cymerodd y dyffryn ac abaty Glyn y Groes eu henw oddi wrtho. Trwy ei chwaer Nest, mam Rhodri Mawr, aeth Powys i Rodri ar ei farw.",
+        about=dict(jobTitle="King of Powys", events=[("Becomes king of Powys", "0808", "Powys"), ("Powys overrun by the Saxons", "0822", "Powys"), ("Dies on pilgrimage", "0854", "Rome")],
+                   alternateName=["Concenn", "Cyngen ap Cadell"], homeLocation=["Powys"])),
+}
