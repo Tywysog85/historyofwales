@@ -3,7 +3,16 @@ made stricter to Ifan's specification of 22 December 2026).
 
 check(site) runs at the end of build.py, on Ifan's PC before every hourly publish and in every thread before a merge.
 It compares every built content page (English and Cymraeg) with the saved snapshot in src/page_keep.tsv, one line a
-page:  page  words  headings  quotes  verses  references  citations  pictures  credits
+page:  page  words  headings  quotes  verses  references  citations  pictures  credits  claims  sources
+("citations" counts every cite mark element, about ten a claim; "claims" counts the cited claims, one per [[cite:]]
+marker; "sources" counts the sources named for them. Ifan's item 1, 23 Dec 2026: joining two claims into one with
+three sources now stops on claims. Rows saved before then have only the first eight counts: they are checked on
+those and saved again with all ten after a passing build.)
+SAME SOURCES AND PICTURES (Ifan's section 12, 23 Dec 2026): src/page_keep_ids.tsv keeps, for every page, short hashes
+of the sources its claims cite (cite keys) and of its own pictures (in-text figures and the main picture; small
+cards of other pages are left out; a resized "-s" copy is the same picture). The build stops if any of them has left
+the page, even when the counts stay the same. Allow one deliberately with  page | source KEY | date | why  or
+page | picture file-name.webp | date | why  (may be mixed with count changes on one line).
 The build STOPS if a page that is in the snapshot:
   - is gone from the site,
   - has lost more than a tenth of its words (and at least 100 words), counting everything in the page's main part:
@@ -28,8 +37,8 @@ An approval stays in the file (inactive once no saved row holds its old number, 
 back still passes) and the build removes it 3 days after its date once it is inactive. Old lines that name only the
 page give no permission any more (the build lists them).
 
-When a build passes, the snapshot takes the new counts of pages that changed or are new (commit src/page_keep.tsv
-with the work, like src/added.json). So a page may grow freely; it can only lose information through an approval.
+When a build passes, the snapshot (and src/page_keep_ids.tsv, as built) takes the new counts of pages that changed or are new (commit src/page_keep.tsv and
+src/page_keep_ids.tsv with the work, like src/added.json). So a page may grow freely; it can only lose information through an approval.
 A failed check changes neither file. Git conflict in src/page_keep.tsv: keep both sides' rows (delete only the
 git conflict marker lines) and build again; the build stops on leftover conflict lines.
 KEEP_INFO=rebase rebuilds the whole snapshot from this build (only when Ifan asks; it forgets the old counts).
@@ -42,11 +51,14 @@ import re
 import sys
 import datetime
 import tempfile
+import hashlib
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SNAP = os.path.join(HERE, "page_keep.tsv")
 OK = os.path.join(HERE, "page_keep_ok.txt")
-FIELDS = ("words", "headings", "quotes", "verses", "references", "citations", "pictures", "credits")
+FIELDS = ("words", "headings", "quotes", "verses", "references", "citations", "pictures", "credits", "claims", "sources")
+LEGACY = 8   # rows saved before 23 Dec 2026 have only the first eight counts: checked on those, then saved with all ten
+IDS = os.path.join(HERE, "page_keep_ids.tsv")
 # section folders whose pages change by themselves from day to day (lists, tools, search, daily puzzles)
 SKIP_DIRS = set()
 SKIP_FILES = {"index.html", "404.html"}
@@ -63,10 +75,47 @@ _LI = re.compile(r"<li\b")
 _CITE = re.compile(r'<(?:span|sup|a)\b[^>]*class="[^"]*\bcite\b[^"]*"')
 _IMG = re.compile(r"<img\b")
 _CREDIT = re.compile(r'class="[^"]*credits?\b[^"]*"')
+_CLAIM = re.compile(r'<span class="cite-w"')            # one per cited claim (one [[cite:...]] marker)
+_SOURCE = re.compile(r'<span class="cite-i" data-k="([^"]+)"')   # one per source named for a claim
+_FIG = re.compile(r'(?s)<figure\b.*?</figure>|<img\b[^>]*\bclass="[^"]*\bhero-art\b[^"]*"[^>]*>')
+_SRC = re.compile(r'<img\b[^>]*?\bsrc="([^"]+)"')
+
+
+def _pic_name(src):
+    """A picture's file name without folder, query or the small "-s" copy, so a resized copy is the same picture."""
+    n = src.split("?", 1)[0].rsplit("/", 1)[-1]
+    stem, dot, ext = n.rpartition(".")
+    return (stem[:-2] if stem.endswith("-s") else stem) if dot else n
+
+
+def _h(kind, name):
+    return kind + hashlib.blake2s(name.encode("utf-8"), digest_size=4).hexdigest()
+
+
+def ids_of(page, names=None):
+    """The page's own sources (cite keys) and own pictures (in-text figures and the main picture), as short hashes
+    ("s..." and "p..."); names, if given, learns hash -> readable name for the stop message."""
+    m = _MAIN.search(page)
+    if not m:
+        return None
+    h = _DROP.sub(" ", m.group(0))
+    out = set()
+    for k in _SOURCE.findall(h):
+        out.add(_h("s", k))
+        if names is not None:
+            names[_h("s", k)] = "source " + k
+    for block in _FIG.findall(h):
+        for src in _SRC.findall(block):
+            n = _pic_name(src)
+            out.add(_h("p", n))
+            if names is not None:
+                names[_h("p", n)] = "picture " + n
+    return out
 
 
 def counts(page):
-    """(words, headings, quotes, verses, references, citations, pictures, credits) of one built page's main part."""
+    """(words, headings, quotes, verses, references, citations, pictures, credits, claims, sources) of one built
+    page's main part."""
     m = _MAIN.search(page)
     if not m:
         return None
@@ -75,11 +124,12 @@ def counts(page):
     words = len(html.unescape(_TAG.sub(" ", h)).split())
     verses = sum(b.count("<span") for b in _PF.findall(h)) + sum(b.count("<br") + 1 for b in _VERSE.findall(h))
     return (words, len(_HEAD.findall(h)), len(_QUOTE.findall(h)), verses, refs, len(_CITE.findall(h)),
-            len(_IMG.findall(h)), len(_CREDIT.findall(h)))
+            len(_IMG.findall(h)), len(_CREDIT.findall(h)), len(_CLAIM.findall(h)), len(_SOURCE.findall(h)))
 
 
-def pages(site):
-    """{"en/people/x": counts} for every content page in _site/en/<section>/ and _site/cy/<section>/."""
+def pages(site, ids=None, names=None):
+    """{"en/people/x": counts} for every content page in _site/en/<section>/ and _site/cy/<section>/; with ids (a
+    dict) it also fills {page: set of source and picture hashes}."""
     out = {}
     for lang in ("en", "cy"):
         root = os.path.join(site, lang)
@@ -92,9 +142,12 @@ def pages(site):
             for f in sorted(os.listdir(d)):
                 if f.endswith(".html") and f not in SKIP_FILES:
                     with open(os.path.join(d, f), encoding="utf-8") as fh:
-                        c = counts(fh.read())
+                        text = fh.read()
+                    c = counts(text)
                     if c:
                         out[f"{lang}/{sec}/{f[:-5]}"] = c
+                        if ids is not None:
+                            ids[f"{lang}/{sec}/{f[:-5]}"] = ids_of(text, names)
     return out
 
 
@@ -122,8 +175,8 @@ def _read_snap(path=None):
             if not key or not _KEY.match(key):
                 errs.append(f"line {n}: bad page key {key!r}")
                 continue
-            if len(p) != 1 + len(FIELDS):
-                errs.append(f"line {n} ({key}): {len(p) - 1} counts, need {len(FIELDS)}")
+            if len(p) not in (1 + len(FIELDS), 1 + LEGACY):
+                errs.append(f"line {n} ({key}): {len(p) - 1} counts, need {len(FIELDS)} (or {LEGACY} in an older row)")
                 continue
             try:
                 row = tuple(int(x) for x in p[1:])
@@ -133,11 +186,11 @@ def _read_snap(path=None):
             if any(x < 0 for x in row) or any(not x.strip().isdigit() for x in p[1:]):
                 errs.append(f"line {n} ({key}): negative or badly written count")
                 continue
-            snap.setdefault(key, set()).add(row)
+            snap.setdefault(key, set()).add(row + (None,) * (len(FIELDS) - len(row)))
     if errs:
         raise SystemExit("Keep information: src/page_keep.tsv is damaged, nothing was checked or saved: "
                          + "; ".join(errs[:30]) + (" …" if len(errs) > 30 else ""))
-    return {k: sorted(v) for k, v in snap.items()}
+    return {k: sorted(v, key=lambda r: tuple(-1 if x is None else x for x in r)) for k, v in snap.items()}
 
 
 def _write_atomic(path, text):
@@ -162,6 +215,63 @@ def _write_snap(snap, path=None):
 
 
 _CHANGE = re.compile(r"^(" + "|".join(FIELDS) + r")\s+(\d+)\s*->\s*(\d+)$")
+
+
+_IDTOK = re.compile(r"^(source|picture)\s+(\S+)$")
+
+
+def _read_ids(path):
+    """{page: [set of hashes, ...]} from src/page_keep_ids.tsv (one line per saved set; a merge may leave two)."""
+    out, errs = {}, []
+    if not os.path.exists(path):
+        return None
+    with open(path, encoding="utf-8") as fh:
+        for n, ln in enumerate(fh, 1):
+            ln = ln.rstrip("\r\n")
+            if _CONFLICT.match(ln):
+                errs.append(f"line {n}: leftover git conflict line")
+                continue
+            if not ln.strip() or ln.startswith("#"):
+                continue
+            key, _, rest = ln.partition("\t")
+            hs = rest.split()
+            if not _KEY.match(key) or any(not re.fullmatch(r"[sp][0-9a-f]{8}", x) for x in hs):
+                errs.append(f"line {n}: badly written")
+                continue
+            if set(hs) not in out.setdefault(key, []):
+                out[key].append(set(hs))
+    if errs:
+        raise SystemExit("Keep information: src/page_keep_ids.tsv is damaged, nothing was checked or saved: "
+                         + "; ".join(errs[:10]) + ". Mend the lines (or take main's copy) and build again.")
+    return out
+
+
+def _write_ids(ids, path):
+    _write_atomic(path, "# page, then short hashes of its sources (s...) and its own pictures (p...); written by "
+                  "src/keep_info.py after a passing build, never edit by hand\n"
+                  + "".join(f"{k}\t{' '.join(sorted(v))}\n" for k, v in sorted(ids.items()) if v))
+
+
+def id_losses(saved, built, approvals, names):
+    """Problems for sources or pictures that have left a page; approvals: that page's approvals."""
+    bad, used = [], []
+    for k in sorted(saved):
+        if k not in built:
+            continue
+        allow = set()
+        for a in approvals.get(k, []):
+            allow |= a["ids"]
+        for i, old in enumerate(saved[k], 1):
+            lost = old - built[k]
+            for a in approvals.get(k, []):
+                if a["ids"] & lost and a not in used:
+                    used.append(a)
+            lost -= allow
+            if lost:
+                what = sorted(names.get(x, ("source " if x[0] == "s" else "picture ") + "#" + x[1:]) for x in lost)
+                bad.append(f"{k} ({', '.join(what[:8])}{' …' if len(what) > 8 else ''} gone"
+                           + (f", against saved list {i} of {len(saved[k])}" if len(saved[k]) > 1 else "") + ")")
+    return bad, used
 
 
 def _read_ok(path=None):
@@ -193,10 +303,14 @@ def _read_ok(path=None):
             errs.append(f"line {n} ({page}): date must be YYYY-MM-DD")
             continue
         if what == "gone":
-            ok.append({"page": page, "gone": True, "changes": {}, "day": day, "reason": reason, "line": n - 1})
+            ok.append({"page": page, "gone": True, "changes": {}, "ids": set(), "day": day, "reason": reason, "line": n - 1})
             continue
-        changes = {}
+        changes, gone_ids = {}, set()
         for c in what.split(","):
+            idm = _IDTOK.match(c.strip())
+            if idm:   # "source KEY" or "picture NAME": that one source or picture may leave the page
+                gone_ids.add(_h(idm.group(1)[0], idm.group(2) if idm.group(1) == "source" else _pic_name(idm.group(2))))
+                continue
             m = _CHANGE.match(c.strip())
             if not m:
                 errs.append(f"line {n} ({page}): {c.strip()!r} is not  field old->new  (fields: {', '.join(FIELDS)})")
@@ -207,7 +321,8 @@ def _read_ok(path=None):
                 break
             changes[f] = (a, b)
         else:
-            ok.append({"page": page, "gone": False, "changes": changes, "day": day, "reason": reason, "line": n - 1})
+            ok.append({"page": page, "gone": False, "changes": changes, "ids": gone_ids, "day": day, "reason": reason,
+                       "line": n - 1})
     if errs:
         raise SystemExit("Keep information: src/page_keep_ok.txt has badly written approvals, nothing was checked or "
                          "saved: " + "; ".join(errs[:30]))
@@ -216,8 +331,8 @@ def _read_ok(path=None):
 
 def losses(old, new):
     """What one page lost, in plain words ([] if nothing that matters)."""
-    if len(old) != len(FIELDS) or len(new) != len(FIELDS):
-        raise ValueError("keep_info.losses needs all eight counts")
+    if len(old) != len(FIELDS) or len(new) != len(FIELDS) or None in new or None in old[:LEGACY]:
+        raise ValueError(f"keep_info.losses needs all {len(FIELDS)} counts")
     w0, h0, *rest0 = old
     w1, h1, *rest1 = new
     bad = []
@@ -226,7 +341,7 @@ def losses(old, new):
     if h0 - h1 >= 2 and h1 < h0 * 2 / 3:
         bad.append(f"headings {h0}->{h1}")
     for name, a, b in zip(FIELDS[2:], rest0, rest1):
-        if b < a:
+        if a is not None and b < a:   # None: an older row saved before this count existed
             bad.append(f"{name} {a}->{b}")
     return bad
 
@@ -234,7 +349,7 @@ def losses(old, new):
 def _moved(old, new):
     """Worth saving: a new page, any count but words changed, or words changed by 50 and 3% or more. Small word
     changes are not saved, so the snapshot file changes little (fewer git conflicts) and many small cuts still add up."""
-    if old is None:
+    if old is None or None in old:
         return True
     if old[1:] != new[1:]:
         return True
@@ -312,15 +427,22 @@ def k_has(snap, a):
     return row is not None and bool(_approve(row, [a])[1])
 
 
-def check(site, write=True, snap_path=None, ok_path=None, today=None, now=None, defer=False):
+def check(site, write=True, snap_path=None, ok_path=None, today=None, now=None, defer=False, ids_now=None,
+          ids_path=None, names=None):
     """Check every page; with defer=True nothing is written yet and a function is returned that saves the files
     (build.py calls it only after every later check has passed, so a failed build leaves both files as they were)."""
     saves = []
     snap_path, ok_path = snap_path or SNAP, ok_path or OK
-    now = pages(site) if now is None else now
+    ids_path = ids_path or (IDS if snap_path == SNAP else snap_path + ".ids")
+    names = {} if names is None else names
+    if now is None:
+        ids_now = {}
+        now = pages(site, ids_now, names)
     if os.environ.get("KEEP_INFO") == "rebase" or not os.path.exists(snap_path):
         if write:
             saves.append(lambda: _write_snap(now, snap_path))
+            if ids_now is not None:
+                saves.append(lambda: _write_ids(ids_now, ids_path))
         print(f"Keep information: snapshot of {len(now)} pages saved to src/page_keep.tsv (commit it).")
         return _finish(saves, defer)
     snap = _read_snap(snap_path)
@@ -335,7 +457,33 @@ def check(site, write=True, snap_path=None, ok_path=None, today=None, now=None, 
             + "; ".join(bad[:30]) + (" …" if len(bad) > 30 else "")
             + (f". Old approval lines that name only the page no longer allow anything: {', '.join(legacy[:10])}"
                if legacy else ""))
-    approved = {a["page"] for a in used}
+    saved_ids = _read_ids(ids_path) if ids_now is not None else None
+    if saved_ids:
+        by_page = {}
+        for a in approvals:
+            by_page.setdefault(a["page"], []).append(a)
+        cites = sys.modules.get("cites")
+        for key in (getattr(cites, "S", None) or {}):
+            names.setdefault(_h("s", key), "source " + key)
+        bad_ids, used_ids = id_losses(saved_ids, ids_now, by_page, names)
+        if bad_ids and site and any("#" in x for x in bad_ids):   # name lost pictures from the site's picture files
+            for _d, _s, fs in os.walk(site):
+                for f in fs:
+                    if f.rsplit(".", 1)[-1].lower() in ("webp", "jpg", "jpeg", "png", "gif", "avif", "svg"):
+                        names.setdefault(_h("p", _pic_name(f)), "picture " + _pic_name(f))
+            bad_ids, used_ids = id_losses(saved_ids, ids_now, by_page, names)
+        if bad_ids:
+            raise SystemExit(
+                f"Keep information: {len(bad_ids)} page(s) lost a source or picture they had before "
+                "(src/page_keep_ids.tsv); nothing was saved. Put them back, or only if the change is deliberate add "
+                "an exact line to src/page_keep_ok.txt, e.g. 'en/people/x | source dwb-x, picture old-map | "
+                "2026-12-23 | why' (src/keep_info.py): " + "; ".join(bad_ids[:30]) + (" …" if len(bad_ids) > 30 else ""))
+        used += [a for a in used_ids if a not in used]
+    if ids_now is not None and write and (saved_ids is None or any(
+            len(v) > 1 or v[0] != ids_now.get(k) for k, v in saved_ids.items())
+            or any(v and k not in saved_ids for k, v in ids_now.items())):
+        saves.append(lambda: _write_ids(ids_now, ids_path))
+    approved = {a["page"] for a in used if a["changes"] or a["gone"]}
     twice = _twice(snap_path)
     new_snap, changed = {}, 0
     for k, v in now.items():
