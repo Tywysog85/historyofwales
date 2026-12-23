@@ -11,6 +11,18 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-23", "Jerry the Tyke: The Cardiff Dog Who Took Felix the Cat’s Place", "Jerry the Tyke: Y Ci o Gaerdydd a Gymerodd Le Felix the Cat",
+     "A new long read: the two cinema projectionists of 1925 who drew the first cartoon series made in Wales, and the dog who argued with his maker.",
+     "Erthygl hir newydd: dau dafluniwr sinema 1925 a luniodd y gyfres gartŵn gyntaf a wnaed yng Nghymru, a’r ci a ddadleuai â’i grëwr.",
+     "story-jerry-the-tyke.html"),
+    ("2026-12-23", "SuperTed, Sam Tân and Wil Cwac Cwac: The Cartoons Made in Wales", "SuperTed, Sam Tân a Wil Cwac Cwac: Y Cartwnau a Wnaed yng Nghymru",
+     "A new long read: a bear in a tea towel, a duck who was late for school, a fireman from Pontypandy and Hamlet by way of Moscow.",
+     "Erthygl hir newydd: arth mewn lliain sychu llestri, hwyaden a oedd yn hwyr i’r ysgol, dyn tân o Bontypandy a Hamlet drwy Moscow.",
+     "story-cartoons-made-in-wales.html"),
+    ("2026-12-23", "The Night S4C Went on the Air", "Y Noson yr Aeth S4C ar yr Awyr",
+     "The full story of 1 November 1982: how a channel was won, built on a blank sheet of paper, and opened with SuperTed.",
+     "Stori lawn 1 Tachwedd 1982: sut yr enillwyd sianel, ei chodi ar ddalen wag, a’i hagor gyda SuperTed.",
+     "event-s4c-goes-on-air.html"),
     ("2026-12-23", "Caerwent: the Page Has Grown", "Caer-went: Mae’r Dudalen wedi Tyfu",
      "The page on Caerwent has grown into a full story with new photos: the Roman town of the Silures, its forum, temple and walls of refuge, and the village inside them.",
      "Mae’r dudalen am Gaer-went wedi tyfu’n stori lawn gyda lluniau newydd: tref Rufeinig y Silwriaid, ei fforwm, ei theml a’i muriau, a’r pentref y tu mewn iddynt.",
