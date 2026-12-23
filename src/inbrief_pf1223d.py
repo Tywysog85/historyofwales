@@ -1,0 +1,13 @@
+# -*- coding: utf-8 -*-
+"""In Brief summaries, batch pf1223d (poem pages: Llym awel and Cad Goddau), English and Cymraeg."""
+
+BRIEF = {
+    'text-llym-awel.html': dict(
+        en='Llym awel, Keen Is the Wind, is poem 30 of the Black Book of Carmarthen in Skene’s edition of 1868: a chain of thirty-eight short verses of winter on high ground, with the refrain ‘Ottid eiry’ and the bees under cover, through which walks an old warrior kept from battle, ‘Mi nidaw. anaw nim gad’, the voice Welsh tradition gives to Llywarch Hen. It ends with a journey with Pelis after Owain of Rheged, and the death and praise of ‘Mechit mab llywarch’.',
+        cy='Llym awel yw cerdd 30 Llyfr Du Caerfyrddin yn argraffiad Skene yn 1868: cadwyn o ddeunaw englyn ar hugain o aeaf ar dir uchel, gyda’r gytgan ‘Ottid eiry’ a’r gwenyn dan do, a thrwyddi mae hen ryfelwr na all fynd i’r gad yn cerdded, ‘Mi nidaw. anaw nim gad’, y llais a rydd traddodiad Cymru i Lywarch Hen. Daw i ben â thaith gyda Phelis yn dilyn Owain Rheged, a marwolaeth a mawl ‘Mechit mab llywarch’.',
+        about=dict(jobTitle=None, events=[('Skene prints the Black Book text with D. Silvan Evans’s English translation', '1868', None)], alternateName=None, homeLocation=None)),
+    'text-cad-goddau.html': dict(
+        en='Cad Goddau, the Battle of the Trees, is poem 8 of the Book of Taliesin (Peniarth MS 2) in Skene’s edition of 1868, 248 lines in Cymraeg. It opens ‘Bum yn lliaws rith’, a voice that has lived many shapes; tells how Gwydion raised the Brython and the trees took the field, the alder at the head of the line, the birch late ‘on account of his greatness’ in Robert Williams’s old translation, the oak before whom heaven and earth trembled; tells of the poet’s making from flowers, with Math, Gwydion and Dylan; and calls ‘Darogenwch y arthur’.',
+        cy='Cad Goddau, Brwydr y Coed, yw cerdd 8 Llyfr Taliesin (Peniarth 2) yn argraffiad Skene yn 1868, 248 o linellau yn Gymraeg. Mae’n agor ‘Bum yn lliaws rith’, llais a fu mewn llawer ffurf; mae’n adrodd sut y dyrchafodd Gwydion y Brython ac yr aeth y coed i’r maes, y wernen ar ben y rheng, y fedwen yn hwyr ‘Namyn yr y vawred’, a’r dderwen y crynai nef a daear o’i blaen; mae’n sôn am greu’r bardd o flodau, gyda Math, Gwydion a Dylan; ac mae’n galw ‘Darogenwch y arthur’.',
+        about=dict(jobTitle=None, events=[('The poem and the englynion of the Battle of Achren printed in The Myvyrian Archaiology of Wales', '1801', None), ('Skene prints the Book of Taliesin with Robert Williams’s English translation', '1868', None)], alternateName=None, homeLocation=None)),
+}

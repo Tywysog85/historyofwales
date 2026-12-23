@@ -431,7 +431,13 @@ MORE_PLACES = [
     "Tŷ tref carreg cul ar Quay Hill yn Ninbych-y-pysgod, o’r bymthegfed ganrif neu ddechrau’r unfed ganrif ar bymtheg, â’i simnai ar gorbelau, ei dŵr tŷ bach, ei ystafell flaen baentiedig a’i do atig pum bae: Gradd I gan Cadw fel goroesiad eithriadol o dŷ tref o ddiwedd yr Oesoedd Canol, ac yn eiddo i’r Ymddiriedolaeth Genedlaethol ers 1937."),
  _p("llanerchaeron", "Llanerchaeron", "Llanerchaeron", "revival", 52.219, -4.228, "1794", "crown", "",
     "John Nash’s villa of 1794 in the Aeron valley near Aberaeron, built for William Lewis round an older plas, with a domed hall, two oval dressing rooms and a whole service court of kitchens, salting room and brewhouse: the most complete surviving work by Nash in Wales, now the National Trust’s.",
-    "Fila John Nash o 1794 yn nyffryn Aeron ger Aberaeron, a godwyd i William Lewis o gwmpas plas hŷn, â neuadd gromennog, dwy ystafell wisgo hirgrwn a chwrt gwasanaeth cyfan o geginau, ystafell halltu a bragdy: gwaith mwyaf cyflawn Nash sydd wedi goroesi yng Nghymru, bellach yn eiddo i’r Ymddiriedolaeth Genedlaethol.")
+    "Fila John Nash o 1794 yn nyffryn Aeron ger Aberaeron, a godwyd i William Lewis o gwmpas plas hŷn, â neuadd gromennog, dwy ystafell wisgo hirgrwn a chwrt gwasanaeth cyfan o geginau, ystafell halltu a bragdy: gwaith mwyaf cyflawn Nash sydd wedi goroesi yng Nghymru, bellach yn eiddo i’r Ymddiriedolaeth Genedlaethol."),
+ _p("nanteos", "Nanteos", "Nanteos", "revival", 52.388, -4.029, "1739", "crown", "",
+    "The Palladian house of the Powell family near Aberystwyth, built in 1739–57 on the site of Neuadd Lawdden and enlarged in the 1840s by Coultart and Haycock, with its staircase of about 1750 and gilded Rococo music room: Grade I, the major surviving Georgian house of the region, and long the home of the Nanteos Cup.",
+    "Tŷ Palladaidd teulu Powell ger Aberystwyth, a godwyd yn 1739–57 ar safle Neuadd Lawdden ac a ehangwyd yn y 1840au gan Coultart a Haycock, â’i risiau o tua 1750 a’i ystafell gerdd Rococo euraid: Gradd I, prif dŷ Sioraidd y rhanbarth sydd wedi goroesi, a chartref Cwpan Nanteos am gyhyd."),
+ _p("aberglasney", "Aberglasney", "Aberglasne", "revival", 51.880, -4.062, "c. 1600", "crown", "",
+    "A house and garden beside Llangathen in the Tywi valley, under Grongar Hill: Bishop Rudd’s house of about 1600 with its arcaded cloister court, the Queen Anne mansion of the Dyers, the family of the poet John Dyer, and the Philippses’ loggia and yews, brought back from ruin by the Aberglasney Restoration Trust.",
+    "Tŷ a gardd ger Llangathen yn nyffryn Tywi, dan Fryn Grongar: tŷ’r Esgob Rudd o tua 1600 â’i gwrt clwysog arcêd, plasty’r Dyeriaid, teulu’r bardd John Dyer, yn null y Frenhines Anne, a logia a choed yw teulu Philipps, a achubwyd o’u hadfeilion gan Ymddiriedolaeth Adfer Aberglasne.")
 ]
 
 # Group B castles (Ifan, 23 November 2026): each src/place_long_castle_bNN.py may carry its new places as
