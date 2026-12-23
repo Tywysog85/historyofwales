@@ -143,7 +143,7 @@ LONG["stilltud-church"] = dict(
         "century was saved by the man who did more than any other to save the old learning of Glamorgan.",
         "## The Norman Years",
         "When the Normans came, the old order of the Welsh church was broken up. Robert fitz Hamon, the conqueror of "
-        "Morgannwg, kept the rich coast from the Rhymni to the Afan in his own hands, with the lands of Llandaf, Llanilltud "
+        "Morgannwg, kept the rich coast from the Rhymney to the Afan in his own hands, with the lands of Llandaf, Llanilltud "
         "and Llancarfan, and set out to enrich the English abbeys of Tewkesbury and Gloucester with the wealth of the older "
         "Welsh churches.[[cite:g45-lloyd2-fitzhamon]] The revenues of Llanilltud Fawr were given to Tewkesbury, and the great "
         "clas of Illtud became an ordinary parish church.[[cite:g1b-lc-lloyd456]]",
