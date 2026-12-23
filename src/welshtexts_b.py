@@ -242,7 +242,7 @@ PAGES["peirian"] = dict(pEn=[
     "## Myrddin remembers",
     "In one stanza Myrddin remembers the days when he sat in the hall clothed in red and purple, and contrasts them with his wild life now. He calls himself ‘Myrddin son of Morfryn’, once a white hawk in battle, and grieves for Gwenddolau and his men. He tells Gwenddydd, his sister, what will come when day dawns, and he ends with a prayer that after the long sleep in the grave he may rise to be with Jesus.[[cite:wt-mj-peirian]]",
     "## A poem with no translation",
-    "No full English translation of Peiryan Faban has yet been printed, which makes it one of the least known of all the Myrddin poems. It deserves better: its stanzas carry the names of the whole world of the Old North in the voice of its greatest seer.",
+    "An English translation of Peirian Faban is cited in J. K. Bollard’s study Myrddin in Early Welsh Tradition (1990), p. 51. A modern scholarly edition is also available through the Myrddin Poetry Project.[[cite:ms-bollard-myrddin,ms-myrddin-project-pf]] Its stanzas carry the names of the whole world of the Old North in the voice of its greatest seer.",
 ], pCy=[
     "|| Cedwir yn | Llawysgrif Peniarth 50, Y Cwta Cyfarwydd, a ysgrifennwyd tua 1445",
     "|| Llais | Myrddin fab Morfryn",
@@ -255,7 +255,7 @@ PAGES["peirian"] = dict(pEn=[
     "## Myrddin yn cofio",
     "Mewn un pennill mae Myrddin yn cofio’r dyddiau pan eisteddai yn y neuadd wedi’i wisgo mewn coch a phorffor, ac yn eu cyferbynnu â’i fywyd gwyllt yn awr. Geilw ei hun yn ‘Myrddin fab Morfryn’, gynt yn hebog gwyn mewn brwydr, ac mae’n galaru am Wenddolau a’i wŷr. Dywed wrth Wenddydd, ei chwaer, beth a ddaw pan wawrio’r dydd, ac mae’n gorffen â gweddi y caiff, ar ôl yr hir orwedd yn y bedd, godi i fod gydag Iesu.[[cite:wt-mj-peirian]]",
     "## Cerdd heb gyfieithiad",
-    "Nid oes cyfieithiad Saesneg llawn o Peiryan Faban wedi’i argraffu eto, sy’n ei gwneud yn un o’r lleiaf adnabyddus o holl gerddi Myrddin. Mae’n haeddu gwell: mae ei phenillion yn cario enwau byd cyfan yr Hen Ogledd yn llais ei broffwyd mwyaf.",
+    "Cyfeirir at gyfieithiad Saesneg o Peirian Faban yn astudiaeth J. K. Bollard, Myrddin in Early Welsh Tradition (1990), t. 51. Mae golygiad ysgolheigaidd modern hefyd ar gael drwy Brosiect Barddoniaeth Myrddin.[[cite:ms-bollard-myrddin,ms-myrddin-project-pf]] Mae ei phenillion yn cario enwau byd cyfan yr Hen Ogledd yn llais ei broffwyd mwyaf.",
 ], people=["myrddin", "rhydderch-hael", "gwenddolau"],
     links=[("book-cwta-cyfarwydd.html", "Y Cwta Cyfarwydd", "Y Cwta Cyfarwydd"), ("event-the-battle-of-arfderydd.html", "The battle of Arfderydd", "Brwydr Arfderydd")])
 
