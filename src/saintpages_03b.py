@@ -364,7 +364,7 @@ LONG = {
         en=[
             "Clydog was a king in Ewias, on the eastern edge of old Wales, who ruled with justice and in peace and died a martyr beside the River Mynwy. Where his body came to rest his church was built, Merthyr Clydog, the church now called Clodock in Herefordshire. His Life is kept in the Book of Llandaf.[[cite:sp-clydog-lbs,sp-clydog-llandaf]]",
             "|| Father | Clydwyn, son of Brychan Brycheiniog",
-            "|| Sister | Dedyu or Dettu",
+            "|| Brother | Dedyw, also Dedyu or Dettu",
             "|| Feast day | 3 November (19 August in some calendars)",
             "|| Church | Merthyr Clydog, now Clodock, Herefordshire",
             "|| Other names | Clitauc, Clydawg, Clitauke",
@@ -393,7 +393,7 @@ LONG = {
         cy=[
             "Roedd Clydog yn frenin yn Ewias, ar ffin ddwyreiniol yr hen Gymru, a deyrnasai’n gyfiawn ac mewn heddwch a bu farw’n ferthyr ar lan afon Mynwy. Lle daeth ei gorff i orffwys codwyd ei eglwys, Merthyr Clydog, yr eglwys a elwir heddiw yn Clodock yn Swydd Henffordd. Cedwir ei Fuchedd yn Llyfr Llandaf.[[cite:sp-clydog-lbs,sp-clydog-llandaf]]",
             "|| Tad | Clydwyn, mab Brychan Brycheiniog",
-            "|| Chwaer | Dedyu neu Dettu",
+            "|| Brawd | Dedyw, hefyd Dedyu neu Dettu",
             "|| Dydd gŵyl | 3 Tachwedd (19 Awst mewn rhai calendrau)",
             "|| Eglwys | Merthyr Clydog, Clodock heddiw, Swydd Henffordd",
             "|| Enwau eraill | Clitauc, Clydawg, Clitauke",

@@ -2,6 +2,9 @@
 # (Welsh captions: tools/gallery_cy.json; left out: tools/gallery_skip.json).
 # id -> (Commons file name, author, licence, licence link, what it shows EN, CY, width, height)
 GALLERY = {
+ # Monuments of Wales, batch 15: pictures in the text (src/place_long_monuments_28.py, _29.py), 23 December 2026
+ 'mon-garn-wen-row': ('Garn Wen Cromlechs, Goodwick, Pembrokeshire.jpg', 'RobinLeicester', 'CC BY-SA 4.0', 'https://creativecommons.org/licenses/by-sa/4.0', 'The Garn Wen burial chambers in their row on the hill above Goodwick', 'Siambrau claddu Garn Wen yn eu rhes ar y bryn uwchben Wdig', 500, 281),
+ 'mon-parc-y-llyn': ('Parc-y-Llyn burial chamber - geograph.org.uk - 618664.jpg', 'ceridwen', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The Parc-y-Llyn burial chamber near Wolfscastle', 'Siambr gladdu Parc-y-Llyn ger Cas-blaidd', 500, 375),
  # Monuments of Wales, batch 14: pictures in the text (src/place_long_monuments_26.py, _27.py), 23 December 2026
  'mon-heston-brake-portal': ('Heston Brake Long Barrow nr Portskewett - geograph.org.uk - 1175342.jpg', 'Michael Murray', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The portal stones and chamber of Heston Brake long barrow, Portskewett', 'Meini porth a siambr hirgrug Heston Brake, Porth Sgiwed', 500, 348),
  'mon-carn-llechart': ('Carn Llechart - geograph.org.uk - 3699752.jpg', 'John Finch', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'On Carn Llechart, the hill of the tomb and the stone circle above the Tawe', 'Ar Garn Llechart, bryn y beddrod a’r cylch cerrig uwchben Tawe', 500, 375),

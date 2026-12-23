@@ -82,7 +82,7 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 - [x] Burial Chamber at Pen-yr-Alltwen (Cilybebyll; Chambered Tomb; SAM GM514; 51.71415,-3.83749) [A] /en/places/carn-llechart-and-pen-yr-alltwen (shared page)
 
 ### Newport
-- [ ] Gwern y Cleppa Burial Chamber (Coedkernew; Chambered long barrow; SAM MM022; 51.55969,-3.04520) [A]
+- [x] Gwern y Cleppa Burial Chamber (Coedkernew; Chambered long barrow; SAM MM022; 51.55969,-3.04520) [A]
 
 ### Pembrokeshire
 - [ ] Bedd yr Afanc Burial Chamber (Eglwyswrw; Chambered Tomb; SAM PE122; 51.97748,-4.75626) [A]
@@ -94,11 +94,11 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 - [x] Cerig-y-Gof Burial Chamber (Newport; Chambered Tomb; SAM PE050; 52.01367,-4.86266) [A] /en/places/cerrig-y-gof-newport
 - [ ] Clyn-Ffwrn Burial Chamber (Hayscastle; Chambered Tomb; SAM PE132; 51.91870,-5.05813) [A]
 - [x] Coetan Arthur Burial Chamber (St. David's and the Cathedral Close; Chambered Tomb; SAM PE054; 51.90448,-5.30815) [A] /en/places/coetan-arthur-st-davids-head
-- [ ] Colston Burial Chamber (Puncheston; Chambered Tomb; SAM PE025; 51.91499,-4.93435) [A]
+- [x] Colston Burial Chamber (Puncheston; Chambered Tomb; SAM PE025; 51.91499,-4.93435) [A]
 - [ ] Devil's Quoit Burial Chamber (Angle; Chambered Tomb; SAM PE020; 51.66650,-5.05755) [A]
 - [x] Garn Gilfach Burial Chamber (Pencaer; Chambered Tomb; SAM PE032; 52.00983,-5.04830) [A] /en/places/garn-gilfach-pencaer
-- [ ] Garn Turne Burial Chamber (Wolfscastle; Chambered Tomb; SAM PE061; 51.90720,-4.93855) [A]
-- [ ] Garn Wen Burial Chambers (Fishguard and Goodwick; Chambered Tomb; SAM PE030; 52.01167,-4.99093) [A]
+- [x] Garn Turne Burial Chamber (Wolfscastle; Chambered Tomb; SAM PE061; 51.90720,-4.93855) [A]
+- [x] Garn Wen Burial Chambers (Fishguard and Goodwick; Chambered Tomb; SAM PE030; 52.01167,-4.99093) [A]
 - [x] King's Quoit Burial Chamber (Manorbier; Chambered Tomb; SAM PE035; 51.64081,-4.80602) [A] /en/places/kings-quoit-manorbier
 - [ ] Kingston Burial Chamber (Pembroke; Chambered Tomb; SAM PE157; 51.65574,-4.90657) [A]
 - [ ] Lecha Burial Chamber (Llanrhian; Chambered Tomb; SAM PE028; 51.89959,-5.18237) [A]
@@ -107,9 +107,9 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 - [ ] Long Stone Burial Chamber (Milford Haven; Burial Chamber; SAM PE135; 51.72354,-5.05345) [A]
 - [ ] Lower Tregennis Burial Chamber (St. David's and the Cathedral Close; Chambered Tomb; SAM PE421; 51.86413,-5.31595) [A]
 - [ ] Mountain Burial Chamber (Mynachlog-Ddu; Chambered Tomb; SAM PE039; 51.96380,-4.67126) [A]
-- [ ] Parc-y-Llyn Burial Chamber (Ambleston; Chambered Tomb; SAM PE133; 51.90124,-4.93430) [A]
+- [x] Parc-y-Llyn Burial Chamber (Ambleston; Chambered Tomb; SAM PE133; 51.90124,-4.93430) [A]
 - [ ] Pen-Lan-Mebws-Uchaf Burial Chamber (Mathry; Chambered Tomb; SAM PE131; 51.92790,-5.06460) [A]
-- [ ] Pen-Rhiw Burial Chamber (Fishguard and Goodwick; Chambered Tomb; SAM PE033; 52.01185,-4.99989) [A]
+- [x] Pen-Rhiw Burial Chamber (Fishguard and Goodwick; Chambered Tomb; SAM PE033; 52.01185,-4.99989) [A]
 - [ ] Tre-Ffynnon Burial Chamber (Brawdy; Chambered Tomb; SAM PE027; 51.91504,-5.12237) [A]
 - [ ] Tre-Howell Burial Chamber (Hayscastle; Chambered Tomb; SAM PE063; 51.91780,-5.06744) [A]
 - [ ] Tre-Wallter Llwyd Burial Chamber (Mathry; Chambered Tomb; SAM PE037; 51.94340,-5.10301) [A]
