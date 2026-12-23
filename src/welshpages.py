@@ -254,6 +254,21 @@ _PAGE_KINDS = {"Article", "WebPage", "CollectionPage", "ProfilePage", "Map", "Ab
                "LearningResource", "Course", "Game", "DefinedTermSet", "ScholarlyArticle", "NewsArticle", "BlogPosting"}
 
 
+def _cy_fields(node, lang):
+    """(review list 9, no. 212) A JSON-LD entry may carry its Welsh words under "x-cy" (the Quick Answers' questions and
+    answers, the A–Y's terms, with the Welsh page's section addresses): on the Welsh page they replace the English ones,
+    on the English page they are dropped, so neither page shows "x-cy"."""
+    if isinstance(node, list):
+        for x in node:
+            _cy_fields(x, lang)
+    elif isinstance(node, dict):
+        cy = node.pop("x-cy", None)
+        for v in node.values():
+            _cy_fields(v, lang)
+        if lang == "cy" and isinstance(cy, dict):
+            node.update(cy)
+
+
 def _ld_lang(doc, lang, url, title=None, desc=None):
     """Each page's structured data in its own language (third outside review, 20 Nov 2026): the page's own entry says
     inLanguage "en-GB" on the English page and "cy" on the Welsh one, and on the Welsh page its headline (or name) and
@@ -264,6 +279,7 @@ def _ld_lang(doc, lang, url, title=None, desc=None):
             data = json.loads(raw)
         except ValueError:
             return m.group(0)
+        _cy_fields(data, lang)   # (review list 9, no. 212) nested Welsh fields ("x-cy") in on the Welsh page, out on the English
         nodes = data.get("@graph", [data]) if isinstance(data, dict) else []
         for n in nodes:
             if not isinstance(n, dict):

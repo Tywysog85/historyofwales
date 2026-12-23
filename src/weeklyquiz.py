@@ -212,6 +212,40 @@ def _kind(name):
     return ""
 
 
+# (review list 9, no. 214) a fallback clue for the picture question that narrows the place without naming it: its kind and
+# its part of Wales, worked out from the site's own map position (lat, lon) of the place
+_KIND_CY = {"Castle": "castell", "Abbey": "abaty", "Cathedral": "eglwys gadeiriol", "Cave": "ogof", "Priory": "priordy",
+            "Hall": "neuadd", "House": "tŷ", "Mine": "mwynglawdd", "Fort": "caer", "Chapel": "capel", "Church": "eglwys",
+            "Bridge": "pont", "Burial chamber": "siambr gladdu"}
+_ILL_KIND = {"castle": "Castle", "dolmen": "Burial chamber", "cave": "Cave", "fort": "Fort"}
+
+
+def _part_of_wales(lat, lon):
+    """(English, Cymraeg after "yn") for a point in Wales: north / mid / south, with west or east where it is clear."""
+    ns = "north" if lat >= 52.75 else ("south" if lat < 52.05 else "mid")
+    ew = "west" if lon < -3.95 else ("east" if lon > -3.35 else "")
+    en = {("north", "west"): "north-west Wales", ("north", "east"): "north-east Wales", ("north", ""): "north Wales",
+          ("south", "west"): "south-west Wales", ("south", "east"): "south-east Wales", ("south", ""): "south Wales",
+          ("mid", "west"): "western mid Wales", ("mid", "east"): "eastern mid Wales", ("mid", ""): "mid Wales"}[(ns, ew)]
+    cy = {("north", "west"): "yng ngogledd-orllewin Cymru", ("north", "east"): "yng ngogledd-ddwyrain Cymru",
+          ("north", ""): "yng ngogledd Cymru", ("south", "west"): "yn ne-orllewin Cymru", ("south", "east"): "yn ne-ddwyrain Cymru",
+          ("south", ""): "yn ne Cymru", ("mid", "west"): "yng ngorllewin canolbarth Cymru",
+          ("mid", "east"): "yn nwyrain canolbarth Cymru", ("mid", ""): "yng nghanolbarth Cymru"}[(ns, ew)]
+    return en, cy
+
+
+def region_clue(place):
+    """["A photograph of the place to name: a castle in north-west Wales.", "Llun o’r lle i’w enwi: castell yng ..."]
+    (review list 9, no. 214). The kind comes from the name or the map icon; never the name itself."""
+    kind = _kind(place["en"]) or _ILL_KIND.get(place.get("ill", ""), "")
+    en_part, cy_part = _part_of_wales(place["lat"], place["lon"])
+    if kind:
+        art = "an" if kind[0] in "AEIOU" else "a"
+        return [f"A photograph of the place to name: {art} {kind.lower()} in {en_part}.",
+                f"Llun o’r lle i’w enwi: {_KIND_CY[kind]} {cy_part}."]
+    return [f"A photograph of the place to name, somewhere in {en_part}.", f"Llun o’r lle i’w enwi, rhywle {cy_part}."]
+
+
 def q_pic(P, rng):
     have = [p for p in P.places if p["id"] in P.place_pic]
     pl = P.take("pic", have, lambda p: p["id"], rng)
