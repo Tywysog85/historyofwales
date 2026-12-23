@@ -4461,3 +4461,30 @@ DC23X = {"person-carwyn-jones.html": "Carwyn Jones, bargyfreithiwr Cymraeg o Ben
          "person-caw-o-brydyn.html": "Caw o Brydyn, arglwydd ar afon Clud a thad Gildas: ei blant sanctaidd ym Môn a Chymru, a’i gampau yn llys Arthur yn Culhwch ac Olwen."}
 assert all(len(v) <= 65 for v in list(T23X.values()) + list(TC23X.values()))
 T.update(T23X); TC.update(TC23X); D.update(D23X); DC.update(DC23X)
+
+# 23 Dec grown pages (searched-pages thread, batch 13)
+T23Y = {"person-christmas-evans.html": "Christmas Evans: The One-Eyed Preacher, Bishop of Anglesey",
+        "person-charles-edwards.html": "Charles Edwards of Llansilin: Author of Y Ffydd Ddi-ffuant",
+        "person-clara-novello-davies.html": "Clara Novello Davies: The Welsh Ladies’ Choir and Chicago, 1893",
+        "person-cranogwen.html": "Cranogwen: Sarah Jane Rees, Sailor, Poet and Editor",
+        "person-culhwch.html": "Culhwch Son of Cilydd: Arthur’s Cousin Who Won Olwen"}
+TC23Y = {"person-christmas-evans.html": "Christmas Evans: Y Pregethwr Unllygeidiog, Esgob Môn",
+         "person-charles-edwards.html": "Charles Edwards o Lansilin: Awdur Y Ffydd Ddi-ffuant",
+         "person-clara-novello-davies.html": "Clara Novello Davies: Côr Merched Cymru a Chicago, 1893",
+         "person-cranogwen.html": "Cranogwen: Sarah Jane Rees, Morwr, Bardd a Golygydd",
+         "person-cynan-meiriadog.html": "Cynan Meiriadog: Y Brython a Sefydlodd Lydaw",
+         "person-culhwch.html": "Culhwch fab Cilydd: Cefnder Arthur a Enillodd Olwen"}
+D23Y = {"person-christmas-evans.html": "Christmas Evans (1766–1838), the one-eyed Welsh Baptist preacher born on Christmas Day: bishop of Anglesey at Llangefni, Felinfoel 1794, died at Swansea.",
+        "person-charles-edwards.html": "Charles Edwards (1628–after 1691), Puritan author of Y Ffydd Ddi-ffuant, a classic of Welsh prose: Oxford, Llanrhaeadr, and Welsh books for the poor.",
+        "person-clara-novello-davies.html": "Pencerddes Morgannwg of Cardiff: her Welsh Ladies’ Choir won first prize at Chicago in 1893, sang for Queen Victoria, and she was mother of Ivor Novello.",
+        "person-cranogwen.html": "Sarah Jane Rees of Llangrannog: sailor and master mariner, first woman to win an Eisteddfod poetry prize (1865), editor of Y Frythones.",
+        "person-cynan-meiriadog.html": "Cynan Meiriadog, Conan Meriadoc, Elen’s brother in the Dream of Macsen, who won Rome for Macsen and founded Brittany, Llydaw, the second Britain.",
+        "person-culhwch.html": "Culhwch, hero of Culhwch and Olwen, the oldest Welsh story of Arthur’s court: born in a pig-run, he won the giant’s daughter Olwen with Arthur’s help."}
+DC23Y = {"person-christmas-evans.html": "Christmas Evans (1766–1838), y pregethwr unllygeidiog a aned ar ddydd Nadolig: esgob Bedyddwyr Môn yn Llangefni, Felin-foel 1794, bu farw yn Abertawe.",
+         "person-charles-edwards.html": "Charles Edwards (1628–wedi 1691), awdur Piwritanaidd Y Ffydd Ddi-ffuant, un o glasuron rhyddiaith Gymraeg: Rhydychen, Llanrhaeadr a llyfrau Cymraeg i’r tlodion.",
+         "person-clara-novello-davies.html": "Pencerddes Morgannwg o Gaerdydd: enillodd ei Chôr Merched Cymru yn Chicago yn 1893, canodd i’r Frenhines Victoria, a hi oedd mam Ivor Novello.",
+         "person-cranogwen.html": "Sarah Jane Rees o Langrannog: morwr a meistr morwr, y fenyw gyntaf i ennill gwobr farddol yn yr Eisteddfod (1865), golygydd Y Frythones.",
+         "person-cynan-meiriadog.html": "Cynan Meiriadog, brawd Elen ym Mreuddwyd Macsen, a enillodd Rufain i Facsen ac a sefydlodd Lydaw, yr ail Brydain.",
+         "person-culhwch.html": "Culhwch, arwr Culhwch ac Olwen, y stori Gymraeg hynaf am lys Arthur: wedi’i eni mewn twlc moch, enillodd Olwen ferch y cawr gyda chymorth Arthur."}
+assert all(len(v) <= 65 for v in list(T23Y.values()) + list(TC23Y.values()))
+T.update(T23Y); TC.update(TC23Y); D.update(D23Y); DC.update(DC23Y)
