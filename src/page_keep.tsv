@@ -3633,7 +3633,6 @@ cy/testunau/iolo-goch-himself	6052	22	0	424	4	57	7	1	13	3
 cy/testunau/iolo-goch-ithel-llywelyn-goch	6216	26	0	384	3	161	6	1	35	11
 cy/testunau/iolo-goch-kings-captains	7553	24	0	668	4	78	7	1	16	5
 cy/testunau/iolo-goch-owain-tudur	7397	24	0	564	4	94	9	1	18	7
-cy/testunau/iolo-goch-owain-tudur	7342	24	0	564	4	84	9	1	18	5
 cy/testunau/iolo-goch-prayers	7599	23	0	594	4	72	7	1	16	4
 cy/testunau/iolo-goch-st-anne-lineage	5425	26	0	320	3	121	7	1	30	6
 cy/testunau/iolo-goch-st-asaph	6063	23	0	442	4	60	7	1	12	4
@@ -3882,7 +3881,7 @@ cy/trefi/ammanford	5986	29	0	0	4	292	16	1	44	31
 cy/trefi/bala	6986	35	0	0	4	337	23	1	44	39
 cy/trefi/bangor	3864	34	0	0	4	140	24	1	19	16
 cy/trefi/bargoed	4976	28	0	0	4	184	18	1	36	13
-cy/trefi/barmouth	3489	23	0	0	4	138	13	1	22	13
+cy/trefi/barmouth	5838	26	0	0	4	239	16	1	40	21
 cy/trefi/barry	7758	41	0	0	4	382	21	1	49	42
 cy/trefi/beaumaris	8043	43	0	0	4	321	17	1	49	32
 cy/trefi/beddgelert	7913	27	1	0	4	329	18	1	47	34
@@ -3962,7 +3961,7 @@ cy/trefi/kidwelly	6246	31	0	0	4	322	22	1	42	38
 cy/trefi/knighton	5026	36	0	0	4	222	12	1	35	21
 cy/trefi/lampeter	5513	26	0	0	4	272	12	1	39	29
 cy/trefi/laugharne	6300	29	0	0	4	297	19	1	40	34
-cy/trefi/llanarthne	3735	26	0	0	4	187	15	1	23	23
+cy/trefi/llanarthne	5934	28	0	0	4	344	18	1	52	36
 cy/trefi/llanbadarn-fawr	3976	35	0	0	4	147	24	1	19	16
 cy/trefi/llanberis	7364	38	0	0	4	325	25	1	40	38
 cy/trefi/llancarfan	4238	30	0	0	4	159	17	1	19	18
@@ -3973,7 +3972,7 @@ cy/trefi/llandeilo	4781	32	0	0	4	178	19	1	19	23
 cy/trefi/llandovery	7914	34	0	0	4	411	21	1	53	45
 cy/trefi/llandrindod-wells	5353	27	0	0	4	268	17	1	40	28
 cy/trefi/llandudno	4301	29	0	0	4	263	18	1	31	31
-cy/trefi/llandybie	3220	28	0	0	4	163	16	1	26	16
+cy/trefi/llandybie	5265	28	0	0	4	289	19	1	45	29
 cy/trefi/llandysul	6163	27	0	0	4	246	17	1	42	21
 cy/trefi/llanelli	5610	32	0	0	4	240	18	1	33	26
 cy/trefi/llanfaches	3610	29	0	0	4	146	17	1	21	15
@@ -4046,7 +4045,7 @@ cy/trefi/penmachno	5812	27	0	0	4	305	17	1	39	35
 cy/trefi/penmaenmawr	3600	30	0	0	4	146	17	1	22	15
 cy/trefi/penmynydd	6307	33	0	0	4	362	21	1	39	48
 cy/trefi/pennal	5753	36	0	0	4	256	13	1	34	30
-cy/trefi/penrhyndeudraeth	3968	27	0	0	4	181	17	1	25	19
+cy/trefi/penrhyndeudraeth	6068	30	0	0	4	315	20	1	47	31
 cy/trefi/penygroes	6097	27	0	0	4	306	19	1	37	36
 cy/trefi/pontardawe	6469	28	0	0	4	379	19	1	47	46
 cy/trefi/pontarddulais	5072	26	0	0	4	232	17	1	33	25
@@ -4075,7 +4074,7 @@ cy/trefi/ruabon	4695	26	0	0	4	220	14	1	24	28
 cy/trefi/ruthin	5573	38	0	0	4	252	15	1	36	27
 cy/trefi/saundersfoot	5651	27	0	0	4	267	14	1	48	22
 cy/trefi/senghenydd	7823	30	0	0	4	365	17	1	45	42
-cy/trefi/shotton	3516	23	0	0	4	169	14	1	28	15
+cy/trefi/shotton	6012	26	0	0	4	314	17	1	49	29
 cy/trefi/six-bells	5708	25	1	0	4	251	17	1	37	26
 cy/trefi/st-asaph	7343	39	0	0	4	328	18	1	31	47
 cy/trefi/st-clears	5902	36	0	0	4	256	16	1	38	26
@@ -4094,7 +4093,7 @@ cy/trefi/tonypandy	3943	27	0	0	4	157	15	1	25	15
 cy/trefi/trawsfynydd	8750	38	0	0	4	380	16	1	49	43
 cy/trefi/tredegar	5664	31	0	0	4	284	20	1	43	29
 cy/trefi/trefriw	6128	26	0	0	4	295	18	1	39	33
-cy/trefi/tregaron	3902	32	0	0	4	173	18	1	23	20
+cy/trefi/tregaron	6476	32	0	0	4	301	21	1	40	33
 cy/trefi/tregynon	6760	29	0	0	4	339	18	1	45	39
 cy/trefi/trehafod	3668	24	0	0	4	162	14	1	21	17
 cy/trefi/treharris	5251	25	0	0	4	292	17	1	44	32
@@ -7731,7 +7730,6 @@ en/texts/iolo-goch-himself	6449	22	0	424	4	57	7	1	13	3
 en/texts/iolo-goch-ithel-llywelyn-goch	6685	26	0	384	3	161	6	1	35	11
 en/texts/iolo-goch-kings-captains	8046	24	0	668	4	78	7	1	16	5
 en/texts/iolo-goch-owain-tudur	8024	24	0	564	4	94	9	1	18	7
-en/texts/iolo-goch-owain-tudur	7968	24	0	564	4	84	9	1	18	5
 en/texts/iolo-goch-prayers	8108	23	0	594	4	72	7	1	16	4
 en/texts/iolo-goch-st-anne-lineage	5891	26	0	320	3	121	7	1	30	6
 en/texts/iolo-goch-st-asaph	6577	23	0	442	4	60	7	1	12	4
@@ -7992,7 +7990,7 @@ en/towns/ammanford	6353	29	0	0	4	292	16	1	44	31
 en/towns/bala	7408	35	0	0	4	337	23	1	44	39
 en/towns/bangor	4104	34	0	0	4	140	24	1	19	16
 en/towns/bargoed	5393	28	0	0	4	184	18	1	36	13
-en/towns/barmouth	3611	23	0	0	4	138	13	1	22	13
+en/towns/barmouth	6391	26	0	0	4	239	16	1	40	21
 en/towns/barry	7946	41	0	0	4	382	21	1	49	42
 en/towns/beaumaris	8405	43	0	0	4	321	17	1	49	32
 en/towns/beddgelert	8444	27	1	0	4	329	18	1	47	34
@@ -8072,7 +8070,7 @@ en/towns/kidwelly	6771	31	0	0	4	322	22	1	42	38
 en/towns/knighton	5261	36	0	0	4	222	12	1	35	21
 en/towns/lampeter	6094	26	0	0	4	272	12	1	39	29
 en/towns/laugharne	6483	29	0	0	4	297	19	1	40	34
-en/towns/llanarthne	3868	26	0	0	4	187	15	1	23	23
+en/towns/llanarthne	6554	28	0	0	4	344	18	1	52	36
 en/towns/llanbadarn-fawr	4207	35	0	0	4	147	24	1	19	16
 en/towns/llanberis	7768	38	0	0	4	325	25	1	40	38
 en/towns/llancarfan	4532	30	0	0	4	159	17	1	19	18
@@ -8083,7 +8081,7 @@ en/towns/llandeilo	5064	32	0	0	4	178	19	1	19	23
 en/towns/llandovery	8255	34	0	0	4	411	21	1	53	45
 en/towns/llandrindod-wells	5787	27	0	0	4	268	17	1	40	28
 en/towns/llandudno	4486	29	0	0	4	263	18	1	31	31
-en/towns/llandybie	3423	28	0	0	4	163	16	1	26	16
+en/towns/llandybie	6123	28	0	0	4	289	19	1	45	29
 en/towns/llandysul	6525	27	0	0	4	246	17	1	42	21
 en/towns/llanelli	5842	32	0	0	4	240	18	1	33	26
 en/towns/llanfaches	3826	29	0	0	4	146	17	1	21	15
@@ -8155,7 +8153,7 @@ en/towns/penmachno	6517	27	0	0	4	305	17	1	39	35
 en/towns/penmaenmawr	3763	30	0	0	4	146	17	1	22	15
 en/towns/penmynydd	7223	33	0	0	4	362	21	1	39	48
 en/towns/pennal	6172	36	0	0	4	256	13	1	34	30
-en/towns/penrhyndeudraeth	4274	27	0	0	4	181	17	1	25	19
+en/towns/penrhyndeudraeth	6853	30	0	0	4	315	20	1	47	31
 en/towns/penygroes	6642	27	0	0	4	306	19	1	37	36
 en/towns/place-name-map	12851	272	0	0	6	278	9	1	41	26
 en/towns/pontardawe	7185	28	0	0	4	379	19	1	47	46
@@ -8185,7 +8183,7 @@ en/towns/ruabon	4917	26	0	0	4	220	14	1	24	28
 en/towns/ruthin	5797	38	0	0	4	252	15	1	36	27
 en/towns/saundersfoot	5972	27	0	0	4	267	14	1	48	22
 en/towns/senghenydd	8292	30	0	0	4	365	17	1	45	42
-en/towns/shotton	3569	23	0	0	4	169	14	1	28	15
+en/towns/shotton	6396	26	0	0	4	314	17	1	49	29
 en/towns/six-bells	6317	25	1	0	4	251	17	1	37	26
 en/towns/st-asaph	7790	39	0	0	4	328	18	1	31	47
 en/towns/st-clears	6181	36	0	0	4	256	16	1	38	26
@@ -8204,7 +8202,7 @@ en/towns/tonypandy	4024	27	0	0	4	157	15	1	25	15
 en/towns/trawsfynydd	9205	38	0	0	4	380	16	1	49	43
 en/towns/tredegar	5970	31	0	0	4	284	20	1	43	29
 en/towns/trefriw	6632	26	0	0	4	295	18	1	39	33
-en/towns/tregaron	4223	32	0	0	4	173	18	1	23	20
+en/towns/tregaron	7124	32	0	0	4	301	21	1	40	33
 en/towns/tregynon	7140	29	0	0	4	339	18	1	45	39
 en/towns/trehafod	3774	24	0	0	4	162	14	1	21	17
 en/towns/treharris	5975	25	0	0	4	292	17	1	44	32
