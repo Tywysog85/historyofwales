@@ -246,7 +246,6 @@ ADD["event:The Llanidloes rising"] = dict(
         "He went on to work for Hetherington in London, and in later years he settled in Trinidad.[[cite:b3i-dwb-tpowell]]",
         "## The Charter and the Vote",
         "The Charter for which Llanidloes rose went to Parliament that same summer. On 14 June 1839 Thomas Attwood presented the National Petition to the House of Commons with 1,280,000 signatures.[[cite:nr-hansard-jun14]] Its six points were the vote for every man of twenty-one, equal electoral districts, the end of the property qualification for members of Parliament, the secret ballot, annual parliaments and the payment of members. Petitions went to Parliament again in 1842 and 1848, and later in the century many of the Chartists’ ideas were taken into the Reform Acts of 1867 and 1884.[[cite:g47-tna-chartism]]",
-        "Many of the six points were won in the end, and the weavers who stood at the Trewythen Arms in the spring of 1839 had been among the first in Wales to ask for them.",
     ],
     cy=[
         "## Hetherington yn dod i Ganolbarth Cymru",
@@ -260,7 +259,6 @@ ADD["event:The Llanidloes rising"] = dict(
         "Aeth ymlaen i weithio i Hetherington yn Llundain, ac yn ddiweddarach ymsefydlodd yn Trinidad.[[cite:b3i-dwb-tpowell]]",
         "## Y Siarter a’r bleidlais",
         "Aeth y Siarter y cododd Llanidloes drosti i’r Senedd yr un haf. Ar 14 Mehefin 1839 cyflwynodd Thomas Attwood y Ddeiseb Genedlaethol i Dŷ’r Cyffredin gyda 1,280,000 o lofnodion.[[cite:nr-hansard-jun14]] Ei chwe phwynt oedd pleidlais i bob dyn un ar hugain oed, etholaethau cyfartal, dileu’r cymhwyster eiddo i aelodau seneddol, y bleidlais gudd, seneddau blynyddol a thâl i aelodau. Aeth deisebau i’r Senedd eto yn 1842 a 1848, ac yn ddiweddarach yn y ganrif cymerwyd llawer o syniadau’r Siartwyr i mewn i Ddeddfau Diwygio 1867 a 1884.[[cite:g47-tna-chartism]]",
-        "Enillwyd llawer o’r chwe phwynt yn y diwedd, ac roedd y gwehyddion a safodd wrth y Trewythen Arms yng ngwanwyn 1839 ymhlith y cyntaf yng Nghymru i ofyn amdanynt.",
     ],
 )
 
@@ -311,7 +309,7 @@ ADD["battle:hereford760"] = dict(
     cy=[
         "## Erging wrth byrth Henffordd",
         "Deuai’r tir a arhosodd yn Gymreig at union furiau’r ddinas. Disgrifia Lloyd Erging, a alwai’r Saeson yn Archenfield, fel gwlad rhwng Gwy, Worm a Mynwy. Er mor agos oedd at byrth Henffordd, meddai, roedd yn gadarnle arferion a syniadau Cymreig mor ddiweddar â diwedd y ddeuddegfed ganrif.[[cite:f23b-lloyd1-erging]]",
-        "Anrhydeddid y saint Cymreig drwy’r ardal i gyd. Roedd gan Ddewi eglwys fawr yn Much Dewchurch, a chan Ddyfrig, gŵr o Erging o ran ei eni a’i gartref, glwstwr o eglwysi ar hyd glannau troellog Gwy. Wrth ei hochr gorweddai Ewias, gwlad o gymoedd mynydd hir a chul rhwng Brycheiniog a dyffryn Dore, y rhed ei nentydd tua’r de ochr yn ochr i afon Mynwy.[[cite:f23b-lloyd1-erging]]",
+        "Anrhydeddid y saint Cymreig drwy’r ardal i gyd. Roedd gan Ddewi eglwys fawr yn Much Dewchurch, a chan Ddyfrig, gŵr o Erging o ran ei eni a’i gartref, glwstwr o eglwysi ar hyd glannau troellog Gwy. Wrth ei hochr gorweddai Ewias, gwlad o gymoedd mynydd hir a chul rhwng Brycheiniog a dyffryn Dore, y rhed ei nentydd tua’r de ochr yn ochr ag afon Mynwy.[[cite:f23b-lloyd1-erging]]",
         "Cadwai eglwysi Erging ffyrdd Cymreig hefyd. Ysgrifennodd Gerallt Gymro fod meibion yng Nghymru’n dilyn eu tadau’n gyson ym mywiolaethau’r eglwys, a chafodd Lloyd fod Llyfr Llandaf yn ategu ei eiriau: ar ddiwedd yr unfed ganrif ar ddeg dyna oedd y drefn arferol yn Erging, a oedd yn gwbl Gymreig bryd hynny.[[cite:f23b-lloyd1-clergy]]",
         "## Hywel Dda yn Henffordd",
         "Cadwodd Henffordd ei lle ar y ffin ymhell wedi 760. Tua 926 neu 927, medd Lloyd, galwodd y brenin Athelstan brif dywysogion Cymru i Henffordd, gosod arnynt deyrnged o aur, arian, gwartheg, cŵn hela a hebogau, a gosod Gwy yn ffin rhwng y ddwy genedl yn y rhan honno o’r wlad. Enwir Hywel o Orllewin Cymru, Hywel Dda, ac Owain o Went mewn llawysgrif o Gronicl y Saeson ymhlith y tywysogion a ddaeth i gytundeb â’r brenin.[[cite:f23b-lloyd1-athelstan]]",
@@ -409,7 +407,7 @@ ADD["battle:flemings1108"] = dict(
     en=[
         "## Tancard and Wizo",
         "Under King Henry the new masters of Rhos and its neighbour made their homes in castles. Haverford was in the keeping of one Tancard, a powerful man through all the cantref, who died not long before 1130; of his sons only the youngest, Richard, outlived him by more than a few years. On Welsh lips Haverford became in turn Hawrffordd, Hawlffordd and Hwlffordd.[[cite:f23b-lloyd2-rhos]]",
-        "Deugleddyf, the cantref east of Rhos, fell mostly to a Fleming named Wizo. He built the castle of Wiston, which the Welsh called Castell Gwis, and his son Walter followed him there. The king’s Pipe Roll accounts for the district name one Godebert the Fleming of Rhos, and record payments made by Walter fitz Wizo of Deugleddyf.[[cite:f23b-lloyd2-rhos]] Walter fitz Wizo founded the house of the Knights Hospitallers at Slebech, on the banks of the eastern Cleddau, and in time the Lord Rhys himself gave gifts to it.[[cite:f23b-lloyd2-slebech]]",
+        "Deugleddyf, the cantref east of Rhos, fell mostly to a Fleming named Wizo. He built the castle of Wiston, which the Welsh called Castell Gwis, and his son Walter followed him there. The king’s Pipe Roll, in its accounts for the district, names one Godebert the Fleming of Rhos and records payments made by Walter fitz Wizo of Deugleddyf.[[cite:f23b-lloyd2-rhos]] Walter fitz Wizo founded the house of the Knights Hospitallers at Slebech, on the banks of the eastern Cleddau, and in time the Lord Rhys himself gave gifts to it.[[cite:f23b-lloyd2-slebech]]",
         "## Caradog of Rhos",
         "Among the Flemings lived a holy man of the Cymry. Caradog had begun his life of prayer at the old shrine of St Cenydd in Gower and had been made a priest at St Davids. About 1105 he settled in Rhos, most probably at Haroldston near Haverfordwest, and there he spent the rest of his days. The Flemings tried to move him, but in vain, and he held his ground against Tancard too, until his death on 13 April 1124.[[cite:f23b-lloyd2-caradog]]",
         "The learning of Caradog Fynach was known throughout Wales, and so great was the fame of his holiness that Tancard did not want his body taken away to St Davids. In the end it was, and Caradog was buried in the north transept of the cathedral.[[cite:f23b-lloyd2-caradog]]",

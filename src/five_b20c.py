@@ -45,8 +45,8 @@ ADD["battle:castles1094"] = dict(
         "honourable and strenuous part in the struggle, which ended so well for Gwynedd that it was left alone for more than a "
         "year.[[cite:f20c-lloyd2-1094]]",
         "## The Normans Fall Out Among Themselves",
-        "While Gwynedd held its gains, the south fought on. The king’s return at the end of 1094 did nothing to stop the rising, "
-        "for the Norman lords were quarrelling among themselves. In 1095 Earl Robert of Northumberland took up arms against "
+        "While Gwynedd held its gains, the south fought on, and the Norman lords were busy quarrelling "
+        "among themselves. In 1095 Earl Robert of Northumberland took up arms against "
         "Rufus, and most of that year went in putting his revolt down. Roger de Lacy lost his lands for his part in it, and they "
         "were given to his brother Hugh.[[cite:f20c-lloyd2-1094]]",
         "Meanwhile the barons of the March did little. From Glamorgan and Brycheiniog they struck at Gower, Cydweli and Ystrad "
@@ -54,7 +54,7 @@ ADD["battle:castles1094"] = dict(
         "throw the whole power of the crown against them.[[cite:f20c-lloyd2-1094]]",
         "## The King in Eryri",
         "The royal army came into north Wales in October 1095 in great strength, split into several bodies moving along "
-        "different roads towards Snowdon. Woodcutters went ahead to clear the thickets and woods, which slowed the English and "
+        "different roads towards Eryri. Woodcutters went ahead to clear the thickets and woods, which slowed the English and "
         "hid their enemies. About 1 November the whole army gathered at Mur y Castell in northern Ardudwy.[[cite:f20c-lloyd2-1094]]",
         "Then the king learned that the campaign was only beginning. The Cymry had left their homesteads before him, taken their "
         "cattle and household goods to safety in Môn and in Eryri, and were now harrying the invaders from one ambush after "
@@ -87,8 +87,8 @@ ADD["battle:castles1094"] = dict(
         "chwarae rhan anrhydeddus a dygn yn yr ymdrech, a ddaeth i ben mor dda i Wynedd fel y’i gadawyd yn llonydd am fwy na "
         "blwyddyn.[[cite:f20c-lloyd2-1094]]",
         "## Y Normaniaid yn ymrafael â’i gilydd",
-        "Tra daliai Gwynedd ei henillion, ymladdai’r de yn ei flaen. Ni wnaeth dychweliad y brenin ddiwedd 1094 ddim i atal y "
-        "gwrthryfel, oherwydd yr oedd yr arglwyddi Normanaidd yn cweryla ymysg ei gilydd. Yn 1095 cododd Iarll Robert o "
+        "Tra daliai Gwynedd ei henillion, ymladdai’r de yn ei flaen, a’r arglwyddi Normanaidd yn brysur yn cweryla "
+        "ymysg ei gilydd. Yn 1095 cododd Iarll Robert o "
         "Northumbria arfau yn erbyn Rufus, ac aeth y rhan fwyaf o’r flwyddyn honno i drechu ei wrthryfel. Collodd Roger de Lacy "
         "ei diroedd am ei ran ynddo, a rhoddwyd hwy i’w frawd Hugh.[[cite:f20c-lloyd2-1094]]",
         "Yn y cyfamser ychydig a wnaeth barwniaid y Mers. O Forgannwg a Brycheiniog trawsant at Gŵyr, Cydweli ac Ystrad Tywi, "
@@ -96,7 +96,7 @@ ADD["battle:castles1094"] = dict(
         "holl rym y goron yn eu herbyn.[[cite:f20c-lloyd2-1094]]",
         "## Y brenin yn Eryri",
         "Daeth y fyddin frenhinol i ogledd Cymru ym mis Hydref 1095 yn gryf iawn, wedi’i rhannu’n sawl corff yn symud ar hyd "
-        "ffyrdd gwahanol tuag at yr Wyddfa. Âi torwyr coed o’u blaen i glirio’r drysni a’r coedydd, a oedd yn arafu’r Saeson ac yn "
+        "ffyrdd gwahanol tuag at Eryri. Âi torwyr coed o’u blaen i glirio’r drysni a’r coedydd, a oedd yn arafu’r Saeson ac yn "
         "cuddio’u gelynion. Tua 1 Tachwedd ymgasglodd yr holl fyddin ym Mur y Castell yng ngogledd Ardudwy.[[cite:f20c-lloyd2-1094]]",
         "Yna deallodd y brenin mai dim ond dechrau yr oedd yr ymgyrch. Yr oedd y Cymry wedi gadael eu cartrefi o’i flaen, wedi "
         "mynd â’u gwartheg a’u heiddo i ddiogelwch ym Môn ac yn Eryri, ac yn awr yn poeni’r goresgynwyr o un cudd-ymosodiad i’r "
@@ -421,7 +421,7 @@ ADD["battle:edwin992"] = dict(
         "## Wedi Maredudd",
         "Pan fu farw Maredudd, ysgrifennodd Lloyd, dadwnaed ei waith yn llwyr. Aeth Gwynedd yn ôl at linach Idwal ym mherson "
         "Cynan ap Hywel, a fu’n teyrnasu yno am chwe blynedd, a disgynnodd llen dros hanes Deheubarth. Enillwyd y goron yn awr gan wŷr y tu allan i linach "
-        "uniongyrchol Rhodri Fawr: Aeddan ap Blegywryd; yna Llywelyn ap Seisyll, a gryfhaodd ei le drwy briodi Angharad ferch "
+        "uniongyrchol Rhodri Mawr: Aeddan ap Blegywryd; yna Llywelyn ap Seisyll, a gryfhaodd ei le drwy briodi Angharad ferch "
         "Maredudd; a Rhydderch ab Iestyn, brenin y de o 1023 hyd 1033.[[cite:f20c-lloyd1-maredudd]]",
         "Trechodd Llywelyn ap Seisyll Aeddan, ac yn Abergwili yn 1022 gorchfygodd Rain, Gwyddel a honnai ei fod yn fab i Faredudd. Byr fu ei gyfnod ar flaen Cymru, oherwydd bu farw yn 1023, ond dywed Lloyd i’w bobl ei gofio’n hir.[[cite:f20c-lloyd1-maredudd]]",
         "Felly dim ond wedi Rhydderch y daeth meibion Edwin i’w hetifeddiaeth, fel y mae’r dudalen hon yn adrodd. Tŷ Einion, a safodd yn "
@@ -912,11 +912,11 @@ _c("f20c-oh-macedonia2", ("Official history", "Yr hanes swyddogol"),
     "shadows’ on the 19th and the 22nd Division’s losses of 165 officers and 3,155 other ranks in two days; the Croix de "
     "Guerre shared by the 12th Argylls, the 12th Cheshire and the 7th South Wales Borderers; and the 8th South Wales "
     "Borderers’ attempts on the Signal Allemand on 24–25 September under Lieutenant-Colonel R. C. Dobbs.",
-    "Cyrch cwmni o’r 11eg Ffiwsilwyr Cymreig Brenhinol ar O.2 ar noson 6 Mai 1918 (tarianau corff, pilbocs concrit wedi’i "
-    "chwythu, 81 o golledion, dros hanner y fintai); cyrch y 7fed Gyffinwyr De Cymru ar O.3 ar 29 Mai cyn ymosodiad y Groegiaid "
-    "ar y Skra di Legen; yr hyn oedd ar ôl o’r 67ain Frigâd wedi 18 Medi; y brigadau ‘reduced to shadows’ ar y 19eg a "
+    "Cyrch cwmni o’r 11eg Ffiwsilwyr Brenhinol Cymreig ar O.2 ar noson 6 Mai 1918 (tarianau corff, pilbocs concrit wedi’i "
+    "chwythu, 81 o golledion, dros hanner y fintai); cyrch y 7fed Cyffinwyr De Cymru ar O.3 ar 29 Mai cyn ymosodiad y Groegiaid "
+    "ar y Skra di Legen; yr hyn oedd ar ôl o’r 67fed Frigâd wedi 18 Medi; y brigadau ‘reduced to shadows’ ar y 19eg a "
     "cholledion yr 22ain Adran o 165 o swyddogion a 3,155 o filwyr mewn deuddydd; y Croix de Guerre a rannwyd gan yr 12fed "
-    "Argylls, yr 12fed Swydd Gaer a’r 7fed Gyffinwyr De Cymru; ac ymdrechion yr 8fed Gyffinwyr De Cymru ar y Signal Allemand "
+    "Argylls, yr 12fed Swydd Gaer a’r 7fed Cyffinwyr De Cymru; ac ymdrechion yr 8fed Cyffinwyr De Cymru ar y Signal Allemand "
     "ar 24–25 Medi dan yr Is-gyrnol R. C. Dobbs."),
    "https://archive.org/details/military-operations-macedonia-vol-2")
 
@@ -962,30 +962,30 @@ ADD["battle:doiran1918"] = dict(
     cy=[
         "## Cyrchoedd y gwanwyn",
         "Diwedd misoedd lawer o galedi i’r frigâd Gymreig ar y bryniau i’r gorllewin o Lyn Dojran oedd mis Medi. Ar noson 6 Mai "
-        "1918 ymosododd cwmni o’r 11eg Ffiwsilwyr Cymreig Brenhinol ar gadarnle Bwlgaraidd a elwid yn O.2. Defnyddiwyd pob dyfais "
+        "1918 ymosododd cwmni o’r 11eg Ffiwsilwyr Brenhinol Cymreig ar gadarnle Bwlgaraidd a elwid yn O.2. Defnyddiwyd pob dyfais "
         "o ryfela’r ffosydd: gosodwyd llenni o dân o ynnau maes, morterau ffos a gynnau peiriant o gwmpas y safle, a gwisgai’r "
         "ymosodwyr darianau corff, a gafwyd yn ddefnyddiol.[[cite:f20c-oh-macedonia2]]",
         "Cyrhaeddasant eu prif nod, pilbocs concrit mawr, a’i chwythu â gwn-gotwm. Ond, fel mor aml ar y ffrynt honno, yr oedd y "
         "colledion yn drwm iawn: 81 o ddynion, mwy na hanner y fintai.[[cite:f20c-oh-macedonia2]]",
-        "Ar fore 29 Mai ymosododd y 7fed Gyffinwyr De Cymru ar O.3. Yr oedd yn un o’r peledu a’r cyrchoedd a gadwai’r gelyn i "
+        "Ar fore 29 Mai ymosododd y 7fed Cyffinwyr De Cymru ar O.3. Yr oedd yn un o’r peledu a’r cyrchoedd a gadwai’r gelyn i "
         "ddyfalu cyn ymosodiad y Groegiaid ar 30 Mai ar y Skra di Legen, lle heidiodd ynyswyr Adran yr Archipelago i fyny’r mynydd "
         "a’i gipio.[[cite:f20c-oh-macedonia2]]",
         "## Yr hyn oedd ar ôl o’r frigâd",
-        "Wedi 18 Medi cyfrifodd yr hanes swyddogol yr hyn oedd ar ôl o’r tri bataliwn Cymreig. Daeth yr 11eg Ffiwsilwyr Cymreig "
-        "Brenhinol o’r frwydr gyda thri swyddog a chant o filwyr heb eu clwyfo. Yr oedd gan yr 11eg Gymreig ei swyddog arweiniol "
-        "a deugain o ddynion ar ôl, bron bob un yn signalwyr a negeswyr. Yr oedd gan y 7fed Gyffinwyr De Cymru un swyddog, wedi’i "
+        "Wedi 18 Medi cyfrifodd yr hanes swyddogol yr hyn oedd ar ôl o’r tri bataliwn Cymreig. Daeth yr 11eg Ffiwsilwyr Brenhinol "
+        "Cymreig o’r frwydr gyda thri swyddog a chant o filwyr heb eu clwyfo. Yr oedd gan yr 11eg Gymreig ei swyddog arweiniol "
+        "a deugain o ddynion ar ôl, bron bob un yn signalwyr a negeswyr. Yr oedd gan y 7fed Cyffinwyr De Cymru un swyddog, wedi’i "
         "glwyfo’n ysgafn, a phymtheg a deugain o filwyr, ac aeth deg ar hugain o’r rheini i’r ysbyty wedyn wedi’u gwenwyno gan "
         "nwy.[[cite:f20c-oh-macedonia2]]",
-        "Adnewyddwyd yr ymosodiad drannoeth, ond yr oedd y 66ain a’r 67ain Frigâd, yng ngeiriau’r hanes, wedi’u ‘reduced to "
+        "Adnewyddwyd yr ymosodiad drannoeth, ond yr oedd y 66fed a’r 67fed Frigâd, yng ngeiriau’r hanes, wedi’u ‘reduced to "
         "shadows’, ac nid oeddynt yn ffit ond i ddal y llinell y pasiai milwyr ffres drwyddi. Yn y deuddydd collodd yr 22ain Adran "
         "a’r milwyr ynghlwm wrthi 165 o swyddogion a 3,155 o filwyr, a chollodd mwy nag un bataliwn dros saith deg y cant o’r "
         "dynion a aeth i’r frwydr.[[cite:f20c-oh-macedonia2]]",
         "## Anrhydedd prin, rhwng tri",
-        "Yr oedd y Croix de Guerre a roddwyd i’r 7fed Gyffinwyr De Cymru fel bataliwn, yng ngeiriau’r hanes swyddogol, yn ‘a "
+        "Yr oedd y Croix de Guerre a roddwyd i’r 7fed Cyffinwyr De Cymru fel bataliwn, yng ngeiriau’r hanes swyddogol, yn ‘a "
         "signal and, for British troops, a very rare distinction’. Fe’i rhannwyd â dau fataliwn arall yn unig am yr ymladd yn "
-        "Dojran: yr 12fed Swydd Gaer o’r 66ain Frigâd, a ymosododd wrth ochr y Cymry ar 18 Medi, a’r 12fed Argyll and "
+        "Dojran: yr 12fed Swydd Gaer o’r 66fed Frigâd, a ymosododd wrth ochr y Cymry ar 18 Medi, a’r 12fed Argyll and "
         "Sutherland Highlanders.[[cite:f20c-oh-macedonia2]]",
-        "## Yr 8fed Gyffinwyr yn yr ymlid",
+        "## Yr 8fed Cyffinwyr yn yr ymlid",
         "Pan giliodd y Bwlgariaid, dilynodd y Prydeinwyr hwy i’r mynyddoedd, ac yr oedd bataliwn Cymreig arall, yr 8fed "
         "Gyffinwyr De Cymru, yn yr ymlid. Ychydig cyn hanner nos ar 24 Medi ceisiodd hanner cant ohonynt gipio’r copa a elwid y "
         "Signal Allemand drwy syndod yn y tywyllwch, ond fe’u gwelwyd gan y gelyn a bu’n rhaid iddynt droi’n ôl.[[cite:f20c-oh-macedonia2]]",
@@ -1451,8 +1451,8 @@ ADD["battle:dumbarton870"] = dict(
     ],
     cy=[
         "## Olaf ac Ivar",
-        "Ni fu’r ddau frenin a dorrodd y Graig fyw’n hir wedi eu buddugoliaeth. Enwir Olaf am y tro olaf yn Annals of Ulster yn "
-        "871, a dangosodd yr hanesydd A. O. Anderson nad oedd yn frenin mwyach erbyn 873. Yn 873 mae’r un annals yn cofnodi: "
+        "Ni fu’r ddau frenin a dorrodd y Graig fyw’n hir wedi eu buddugoliaeth. Enwir Olaf am y tro olaf yn Annalau Ulster yn "
+        "871, a dangosodd yr hanesydd A. O. Anderson nad oedd yn frenin mwyach erbyn 873. Yn 873 mae’r un annalau yn cofnodi: "
         "‘Daeth Ivar, brenin Gwŷr y Gogledd drwy holl Iwerddon a Phrydain, i ddiwedd ei oes.’ Am Olaf, nododd Anderson fod Cronicl y Brenhinoedd yn dweud iddo syrthio yn yr Alban ychydig cyn 875.[[cite:f20c-essh]]",
         "## Eochaid, ŵyr Kenneth",
         "Parhaodd llinach frenhinol y Graig. Yr oedd Rhun, fab Artgal, wedi "
@@ -1465,7 +1465,7 @@ ADD["battle:dumbarton870"] = dict(
         "Ganrif wedi’r gwarchae, yr oedd croniclwyr Cymru’n dal i gofnodi hanes brenhinoedd Brytaniaid y Gogledd. Felly y buont ers tro: dan 760 mae’r Brut yn cofnodi marw Dyfnwal, fab Tewdwr, Dumnagual fab Teudubr ach y gogledd.[[cite:f20c-brut-760]] Dan 975 mae "
         "Brut y Tywysogion, yn Llyfr Coch Hergest, yn gosod dau gofnod ochr yn ochr: marw Edgar, brenin Lloegr, a mynd o "
         "Ddyfnwal, brenin Ystrad Clud, i Rufain.[[cite:f20c-essh]]",
-        "Mae Annals of Ulster yn adrodd yr un diwedd yn eu geiriau eu hunain: ‘Bu farw Dyfnwal fab Owain, brenin y Brytaniaid, ar "
+        "Mae Annalau Ulster yn adrodd yr un diwedd yn eu geiriau eu hunain: ‘Bu farw Dyfnwal fab Owain, brenin y Brytaniaid, ar "
         "bererindod.’ Dywed testun Cymraeg arall iddo gymryd y goron yn Rhufain, a deallai Anderson hynny i olygu iddo gael ei "
         "dorri’n fynach, gan orffen ei ddyddiau’n ŵr eglwysig.[[cite:f20c-essh]]",
         "## Owain Foel",

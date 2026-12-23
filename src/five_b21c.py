@@ -990,9 +990,6 @@ ADD["battle:hirbarth"] = dict(
         "for Gwynedd in which a Norse sea-king and his fleet came to the help of a Welsh prince, and in which the men of "
         "Gwynedd under Hywel ab Ieuaf won the day.[[cite:f21c-lloyd1-idwal]]",
         "## After Hirbarth",
-        "After the battle Hywel ab Ieuaf reigned for six years, and when he died "
-        "in AD 985 his brother Cadwallon followed him. Then in AD 986 Maredudd ab Owain of Deheubarth came north and "
-        "joined Gwynedd to the south.[[cite:f21c-lloyd1-idwal]]",
         "So the field of Hirbarth closed the long quarrel among the heirs of Idwal Foel, which had begun when the two "
         "brothers who won at Carno fell out, and it left the kingdom in the hands of Ieuaf’s sons.[[cite:f21c-lloyd1-idwal]]",
     ],
@@ -1025,9 +1022,6 @@ ADD["battle:hirbarth"] = dict(
         "Wynedd lle daeth brenin môr Llychlynnaidd a’i lynges i helpu tywysog Cymreig, a lle’r enillodd gwŷr Gwynedd dan "
         "Hywel ab Ieuaf y dydd.[[cite:f21c-lloyd1-idwal]]",
         "## Wedi Hirbarth",
-        "Wedi’r frwydr teyrnasodd Hywel ab Ieuaf am chwe blynedd, a phan fu "
-        "farw yn 985 OC dilynodd ei frawd Cadwallon ef. Yna yn 986 OC daeth Maredudd ab Owain o’r Deheubarth i’r gogledd "
-        "ac uno Gwynedd â’r de.[[cite:f21c-lloyd1-idwal]]",
         "Felly caeodd maes Hirbarth yr hen gweryl ymhlith etifeddion Idwal Foel, a ddechreuodd pan aeth y ddau frawd a "
         "enillodd yng Ngharno benben, a gadawodd y deyrnas yn nwylo meibion Ieuaf.[[cite:f21c-lloyd1-idwal]]",
     ],
@@ -1058,7 +1052,7 @@ ADD["battle:carmarthen1233"] = dict(
         "siege. He was made constable of Carmarthen on 17 March, and ten days later the men of Bristol were ordered to "
         "send him corn, beans, peas, bacon, salt and wine for the castle.[[cite:f21c-lloyd2-1233]]",
         "The bridge was broken, and with the town supplied from the sea the siege of Carmarthen was over.[[cite:f21c-lloyd2-1233]]",
-        "Rhys Gryg, mortally wounded at Carmarthen, died at Llandeilo Fawr and was buried in St Davids Cathedral. He "
+        "Rhys Gryg, whose death at Llandeilo Fawr and burial at St Davids are told above, "
         "did not go unsung. His elegy was made by the poet Dewi Mynyw, or it may be by Y Prydydd Bychan.[[cite:f21c-lloyd2-1233]]",
         "## The Truce of Brockton",
         "By then the whole war was drawing to its end. Edmund Rich, chosen as the new Archbishop of Canterbury, sent the bishops "
@@ -1091,8 +1085,8 @@ ADD["battle:carmarthen1233"] = dict(
         "gwnstabl Caerfyrddin ar 17 Mawrth, a deng niwrnod yn ddiweddarach gorchmynnwyd gwŷr Bryste i anfon ŷd, ffa, pys, "
         "cig moch, halen a gwin iddo i’r castell.[[cite:f21c-lloyd2-1233]]",
         "Torrwyd y bont, a chyda’r dref wedi’i chyflenwi o’r môr roedd gwarchae Caerfyrddin ar ben.[[cite:f21c-lloyd2-1233]]",
-        "Bu farw Rhys Gryg, a glwyfwyd yn angheuol yng Nghaerfyrddin, yn Llandeilo Fawr a’i gladdu yn Eglwys Gadeiriol "
-        "Tyddewi. Nid aeth heb ei ganu. Gwnaed ei farwnad gan y bardd Dewi Mynyw, neu efallai gan y Prydydd Bychan.[[cite:f21c-lloyd2-1233]]",
+        "Nid aeth Rhys Gryg, y soniwyd uchod am ei farw yn Llandeilo Fawr a’i gladdu yn Nhyddewi, "
+        "heb ei ganu. Gwnaed ei farwnad gan y bardd Dewi Mynyw, neu efallai gan y Prydydd Bychan.[[cite:f21c-lloyd2-1233]]",
         "## Cadoediad Brockton",
         "Erbyn hynny roedd yr holl ryfel yn tynnu at ei derfyn. Anfonodd Edmund Rich, a ddewiswyd yn archesgob newydd Caergaint, esgobion "
         "Lichfield a Rochester at Lywelyn yn heddychwyr. Ar 6 Mawrth cytunodd Llywelyn ar gadoediad yn Brockton, ger "
@@ -1184,7 +1178,7 @@ ADD["battle:y722"] = dict(
         "fought and won.[[cite:f21c-lloyd1-annals]]",
     ],
     cy=[
-        "## Y llyfr a gadwodd yr anal",
+        "## Y llyfr a gadwodd y cofnod",
         "Cedwir Beli, y tair buddugoliaeth a’r Gogledd i gyd mewn un llyfr, ac mae ei stori’n rhan o’u stori hwy. "
         "Mae’r copi hynaf o Annales Cambriae yn Llawysgrif Harley 3859, a fu "
         "unwaith yn eiddo i abaty Montauban yn ne Ffrainc.[[cite:f21c-lloyd1-annals]]",
@@ -1204,7 +1198,7 @@ ADD["battle:y722"] = dict(
         "arferol. Awgrymodd Idris Foster mai moelwynog, ‘moel a llwyd’, ydoedd.[[cite:f21c-wcd-rhodri]]",
         "Mae Brut y Tywysogion yn awgrymu i Rodri ddechrau teyrnasu yn 730 OC, ac mae’r un annalau Harley sy’n cofnodi’r "
         "tair buddugoliaeth yn ei alw, adeg ei farw yn 754 OC, yn Rotri rex Brittonum, Rhodri brenin y Brythoniaid.[[cite:f21c-wcd-rhodri,f21c-lloyd1-annals]] "
-        "Erbyn hynny prif eisteddfa ei linach oedd Aberffraw ym Môn, prif eisteddfa Gwynedd o hynny ymlaen.[[cite:f21c-lloyd1-annals]]",
+        "Erbyn hynny prif eisteddfa ei linach oedd Aberffraw ym Môn, prif lys Gwynedd o hynny ymlaen.[[cite:f21c-lloyd1-annals]]",
         "## Henffordd, 760 OC",
         "Ni ddaeth ymdrech y Brythoniaid ar y ffin i ben gyda buddugoliaethau 722 OC. Dan Offa, brenin Mersia o 757 OC hyd "
         "796 OC, daeth i’r golwg eto. Cofnoda’r un annalau dan 760 OC ‘frwydr rhwng y Brythoniaid a’r Saeson, sef gueith "

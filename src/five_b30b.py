@@ -115,7 +115,7 @@ ADD["battle:pilckem"] = dict(
         "The ground of Artillery Wood was taken by the Guards Division on that same 31 July 1917, the first day of the Third Ypres offensive. After the war Hedd Wyn was laid to rest there, in Plot II, Row F, Grave 11.[[cite:f19b-cwgc-artillerywood]]",
         "In the same cemetery lies another poet killed by shellfire that day, the Irishman Francis Ledwidge, so that two poets of two small nations rest in the same ground.[[cite:f19b-cwgc-artillerywood]]",
         "## The Shepherd Who Was a Man of Peace",
-        "Hedd Wyn had not gone to war gladly. He was a Christian pacifist and had not enlisted, and only when conscription came in 1916, and the family had to send one son, did he volunteer, to spare his younger brother Robert.[[cite:g52-visitwales-heddwyn]]",
+        "Hedd Wyn had not gone to war gladly. He was a Christian pacifist, and he had not enlisted before conscription came in 1916.[[cite:g52-visitwales-heddwyn]]",
         "In March 1917 he was let home to help with the ploughing at Yr Ysgwrn, and it was then that he began Yr Arwr, the awdl he would post from France. He had begun writing poems at eleven and mastered cynghanedd at twelve, and he had gone on writing after leaving school at fourteen to work on the farm.[[cite:g52-visitwales-heddwyn]]",
         "## Passchendaele",
         "The battle that began on Pilckem Ridge is remembered as Passchendaele, and 31 July was its first day.[[cite:g14-conv-heddwyn]] Other men of Wales who would help to shape its future were caught in it. Lewis Valentine of Llanddulas, serving with the Royal Army Medical Corps, was badly gassed at Passchendaele on 23 October 1917 while he was treating the wounded.[[cite:f20c-dwb-valentine]]",
@@ -130,7 +130,7 @@ ADD["battle:pilckem"] = dict(
         "Cipiwyd tir Artillery Wood gan Adran y Gwarchodlu ar yr un 31 Gorffennaf 1917, diwrnod cyntaf trydedd frwydr Ypres. Wedi’r rhyfel rhoddwyd Hedd Wyn i orffwys yno, yn Llain II, Rhes F, Bedd 11.[[cite:f19b-cwgc-artillerywood]]",
         "Yn yr un fynwent gorwedd bardd arall a laddwyd gan ffrwydron y diwrnod hwnnw, y Gwyddel Francis Ledwidge, fel bod dau fardd o ddwy genedl fechan yn gorffwys yn yr un ddaear.[[cite:f19b-cwgc-artillerywood]]",
         "## Y bugail a oedd yn ŵr heddwch",
-        "Nid yn llawen yr aeth Hedd Wyn i ryfel. Heddychwr Cristnogol ydoedd ac nid oedd wedi ymrestru, a dim ond pan ddaeth gorfodaeth filwrol yn 1916, a’r teulu’n gorfod anfon un mab, y gwirfoddolodd, i arbed ei frawd iau Robert.[[cite:g52-visitwales-heddwyn]]",
+        "Nid yn llawen yr aeth Hedd Wyn i ryfel. Heddychwr Cristnogol ydoedd, ac nid oedd wedi ymrestru cyn i orfodaeth filwrol ddod yn 1916.[[cite:g52-visitwales-heddwyn]]",
         "Ym mis Mawrth 1917 cafodd ddod adref i helpu gyda’r aredig yn Yr Ysgwrn, a dyna pryd y dechreuodd Yr Arwr, yr awdl a anfonai o Ffrainc. Roedd wedi dechrau barddoni yn un ar ddeg oed a meistroli’r gynghanedd yn ddeuddeg, a daliodd ati i farddoni wedi gadael yr ysgol yn bedair ar ddeg i weithio ar y fferm.[[cite:g52-visitwales-heddwyn]]",
         "## Passchendaele",
         "Cofir y frwydr a ddechreuodd ar Gefn Pilckem fel Passchendaele, a 31 Gorffennaf oedd ei diwrnod cyntaf.[[cite:g14-conv-heddwyn]] Cafodd gwŷr eraill o Gymru, a fyddai’n helpu i lunio’i dyfodol, eu dal ynddi. Cafodd Lewis Valentine o Landdulas, a wasanaethai gyda Chorfflu Meddygol y Fyddin, ei nwyo’n ddrwg yn Passchendaele ar 23 Hydref 1917 wrth iddo drin y clwyfedigion.[[cite:f20c-dwb-valentine]]",
@@ -463,7 +463,7 @@ ADD["event:Camlann"] = dict(
 
 ADD["battle:moelydon"] = dict(
     en=[
-        "## The Answer of Snowdon",
+        "## The Answer of Eryri",
         "The archbishop’s own letter book keeps the answers that ended his mission. In his register are the replies of Llywelyn, his council and the men of Snowdon, written in November 1282.[[cite:ct-peckham]]",
         "Peckham’s terms offered Llywelyn an estate in England if he gave up Wales, and the crusade for Dafydd. Llywelyn would not abandon the people his forefathers had protected since ‘the days of Kamber son of Brutus’.[[cite:ct-hurlock]]",
         "## South to the Irfon",
@@ -572,7 +572,7 @@ ADD["place:pennantmelangell"] = dict(
     ],
     cy=[
         "## Merch Ethni",
-        "Mae’r hen achau Cymreig yn adrodd ei geni yn wahanol i’r Fuchedd Ladin. Mae Bonedd y Saint yn gwneud Melangell yn ferch i Rhicwlff ap Tudwal Tudclyd ac i Ethni Wyddeles.[[cite:lg3-wcd-melangell]]",
+        "Mae’r hen achau Cymreig yn adrodd ei geni yn wahanol i’r Fuchedd Ladin. Mae Bonedd y Saint yn gwneud Melangell yn ferch i Ricwlff ap Tudwal Tudclyd ac i Ethni Wyddeles.[[cite:lg3-wcd-melangell]]",
         "Rhoddir ei gŵyl ar wahanol ddyddiau, ond tybiai Bartrum mai 27 Mai yw’r mwyaf tebygol, ac mae’r Fuchedd Ladin sy’n ei galw’n Monacella wedi goroesi mewn sawl copi, pob un yn ddiweddar.[[cite:lg3-wcd-melangell]] Rhoddir yr un enw, Ethni Wyddeles, ym Muchedd Gymraeg Collen o Langollen i fam Collen.[[cite:sp-collen-lbs]]",
         "## Cell y bedd",
         "Mae gan ei bedd adeilad bychan iddo’i hun. Yn 1751 codwyd Cell-y-bedd yn lle’r hen apse, a gosodwyd y llechfaen fawr ddi-nadd sydd yn ôl traddodiad yn nodi bedd Melangell mewn llawr cobls uwchben bedd ag ymyl o gerrig.[[cite:lg3-cpat-melangell]]",
@@ -598,7 +598,7 @@ ADD["event:The golden era begins"] = dict(
         "The golden years reached the clubs too. On 31 October 1972 Llanelli beat New Zealand during the All Blacks’ tour, and in that side was Ray Gravell of Kidwelly, who went on to win 23 caps for Wales, with two Grand Slams among them.[[cite:g03-bbc-gravell]]",
         "## The Last Slam of the Era",
         "The era closed as it had opened, with a Grand Slam. On 18 March 1978 Wales beat France in Cardiff to win it, and it was the last Wales match for both Gareth Edwards, who had won 53 caps in a row and scored a record 20 tries, and Phil Bennett, who scored two tries and a conversion that day.[[cite:otd-1978-slam]]",
-        "In those years Edwards won seven Five Nations titles and three Grand Slams, and in 2003 a poll of international players for Rugby World magazine voted him the greatest player of all time.[[cite:g16-wr-edwards-hof]]",
+        "In 2003 a poll of international players for Rugby World magazine voted Edwards the greatest player of all time.[[cite:g16-wr-edwards-hof]]",
         "The side that John Dawes led to the Grand Slam of 1971 had grown into the side of Gareth Edwards and Phil Bennett, and the golden era it began is still the measure of every Welsh team since.[[cite:otd-1978-slam,g16-wr-edwards-hof]]",
     ],
     cy=[
@@ -613,7 +613,7 @@ ADD["event:The golden era begins"] = dict(
         "Cyrhaeddodd y blynyddoedd aur y clybiau hefyd. Ar 31 Hydref 1972 curodd Llanelli Seland Newydd yn ystod taith y Crysau Duon, ac yn y tîm hwnnw roedd Ray Gravell o Gydweli, a aeth ymlaen i ennill 23 o gapiau dros Gymru, gyda dwy Gamp Lawn yn eu plith.[[cite:g03-bbc-gravell]]",
         "## Camp Lawn olaf yr oes",
         "Daeth yr oes i ben fel y dechreuodd, gyda Champ Lawn. Ar 18 Mawrth 1978 curodd Cymru Ffrainc yng Nghaerdydd i’w hennill, a dyna gêm olaf Gareth Edwards dros Gymru, wedi ennill 53 o gapiau yn olynol a sgorio record o 20 cais, a gêm olaf Phil Bennett, a sgoriodd ddau gais a throsiad y diwrnod hwnnw.[[cite:otd-1978-slam]]",
-        "Yn y blynyddoedd hynny enillodd Edwards saith o bencampwriaethau’r Pum Gwlad a thair Camp Lawn, ac yn 2003 pleidleisiodd chwaraewyr rhyngwladol mewn arolwg i gylchgrawn Rugby World mai ef oedd y chwaraewr gorau erioed.[[cite:g16-wr-edwards-hof]]",
+        "Yn 2003 pleidleisiodd chwaraewyr rhyngwladol mewn arolwg i gylchgrawn Rugby World mai Edwards oedd y chwaraewr gorau erioed.[[cite:g16-wr-edwards-hof]]",
         "Roedd y tîm a arweiniodd John Dawes i Gamp Lawn 1971 wedi tyfu’n dîm Gareth Edwards a Phil Bennett, ac mae’r oes aur a ddechreuodd yn fesur o hyd i bob tîm Cymru ers hynny.[[cite:otd-1978-slam,g16-wr-edwards-hof]]",
     ],
 )

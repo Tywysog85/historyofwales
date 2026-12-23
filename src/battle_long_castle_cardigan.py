@@ -103,10 +103,10 @@ LONG["cardigan1145"] = dict(
         "The Normans of the south-west were not finished. The same year, the Brut goes on, Hugh de Mortimer seized Rhys ap Hywel "
         "and put him in prison, and Earl Gilbert, son of Gilbert, came into Dyfed, subdued the country and built the castle of "
         "Carmarthen and another in the land of the son of Uchdryd.[[cite:ch1-brut-cardigan]]",
-        "The answer came quickly, and Hywel was part of it. In 1145 Cadell ap Gruffudd of Deheubarth took the castle of "
+        "The answer came quickly, and Hywel was part of it. In 1146 Cadell ap Gruffudd of Deheubarth took the castle of "
         "Dinweileir, and soon afterwards he and Hywel ab Owain overcame the castle of Carmarthen ‘in a severe struggle’.[[cite:ct-brut-1145]] "
-        "When the French and Flemings came suddenly to win it back, the young Maredudd ap Gruffudd, its keeper, urged his men on "
-        "and drove them off. Then Cadell and his brothers Maredudd and Rhys took Llansteffan, where Maredudd pushed back the "
+        "Then Cadell and his brothers Maredudd and Rhys took Llansteffan. When the French and Flemings came suddenly to win it back, "
+        "the young Maredudd ap Gruffudd, its keeper, urged his men on and pushed back the "
         "scaling ladders so that the attackers fell into the ditch.[[cite:ct-brut-1145]]",
         "The Rhys of that day was the boy who would one day hold Cardigan as his own: Rhys ap Gruffudd, the Lord Rhys, who first "
         "fought under his brother Cadell at the age of thirteen in 1146.[[cite:pm-rhys-dwb]] The Dictionary of Welsh Biography "
@@ -122,7 +122,7 @@ LONG["cardigan1145"] = dict(
         "## Lord of all Ceredigion",
         "For a short while Hywel held the whole country. In 1149 Cadwaladr gave his share of Ceredigion and his new castle at "
         "Llanrhystud to his son Cadfan, and in 1150 Hywel took them, so that he was now lord of the whole province.[[cite:ct-lloyd-1145]] "
-        "In the same year he took the new castle at Llanrhystud by force.[[cite:pm-hywel-dwb]]",
+        "The new castle at Llanrhystud he won by force.[[cite:pm-hywel-dwb]]",
         "But the princes of Deheubarth had long been waiting for their chance. Cadell, Maredudd and Rhys, the sons of Gruffudd "
         "ap Rhys, claimed the ancient lands of their house and took from Hywel all he held south of the Aeron. In 1151 they won "
         "most of the north as well and rebuilt Ystrad Meurig, and two years later the reconquest was complete.[[cite:ct-lloyd-1145]] "
@@ -195,7 +195,7 @@ LONG["cardigan1145"] = dict(
         "Mae Lloyd yn galw rhan Hywel yn swydd o berygl a oedd yn addas iawn i roi ei ddewrder ar brawf.[[cite:ct-lloyd-1138]] Safai "
         "castell Aberteifi yn ei chanol, a bob blwyddyn atgoffai ef nad oedd gwaith 1136 wedi’i orffen eto.",
         "## Hywel y tywysog-fardd",
-        "Roedd Hywel ab Owain Gwynedd yn fab i Owain o Pyfog, Gwyddeles. Bu ganddo ran flaenllaw yng ngafael ei dad ar Geredigion am "
+        "Roedd Hywel ab Owain Gwynedd yn fab i Owain o Byfog, Gwyddeles. Bu ganddo ran flaenllaw yng ngafael ei dad ar Geredigion am "
         "fwy na dwsin o flynyddoedd.[[cite:pm-hywel-dwb]]",
         "Ond fel bardd y mae Cymru’n ei gofio fwyaf. Mae’r Bywgraffiadur yn ei alw’n brif fardd telynegol ei ddydd, yn rhydd o’r "
         "cyfyngiadau a rwymai feirdd proffesiynol y llys. Canodd am gariad ac am harddwch naturiol ei Wynedd ei hun, ac mae wyth o’i "
@@ -232,24 +232,24 @@ LONG["cardigan1145"] = dict(
         "## Y Normaniaid yn dychwelyd i Ddyfed",
         "Nid oedd Normaniaid y de-orllewin wedi gorffen. Yr un flwyddyn, medd y Brut, cipiodd Hugh de Mortimer Rys ap Hywel a’i garcharu, "
         "a daeth yr Iarll Gilbert, fab Gilbert, i Ddyfed, darostwng y wlad a chodi castell Caerfyrddin ac un arall yn nhir mab Uchdryd.[[cite:ch1-brut-cardigan]]",
-        "Daeth yr ateb yn fuan, ac roedd Hywel yn rhan ohono. Yn 1145 cipiodd Cadell ap Gruffudd o Ddeheubarth gastell Dinweileir, ac yn "
-        "fuan wedyn gorchfygodd ef a Hywel ab Owain gastell Caerfyrddin mewn brwydr galed.[[cite:ct-brut-1145]] Pan ddaeth y Ffrancod a’r "
-        "Fflemingiaid yn sydyn i’w ennill yn ôl, anogodd Maredudd ap Gruffudd ifanc, ei geidwad, ei wŷr a’u gyrru ymaith. Yna cipiodd "
-        "Cadell a’i frodyr Maredudd a Rhys Lansteffan, lle gwthiodd Maredudd yr ysgolion yn ôl nes i’r ymosodwyr gwympo i’r ffos.[[cite:ct-brut-1145]]",
+        "Daeth yr ateb yn fuan, ac roedd Hywel yn rhan ohono. Yn 1146 cipiodd Cadell ap Gruffudd o Ddeheubarth gastell Dinweileir, ac yn "
+        "fuan wedyn gorchfygodd ef a Hywel ab Owain gastell Caerfyrddin mewn brwydr galed.[[cite:ct-brut-1145]] Yna cipiodd Cadell a’i "
+        "frodyr Maredudd a Rhys Lansteffan. Pan ddaeth y Ffrancod a’r Fflemingiaid yn sydyn i’w ennill yn ôl, anogodd Maredudd ap Gruffudd ifanc, "
+        "ei geidwad, ei wŷr a gwthio’r ysgolion yn ôl nes i’r ymosodwyr gwympo i’r ffos.[[cite:ct-brut-1145]]",
         "Y Rhys hwnnw oedd y bachgen a fyddai un dydd yn dal Aberteifi’n eiddo iddo’i hun: Rhys ap Gruffudd, yr Arglwydd Rhys, a "
         "ymladdodd gyntaf dan ei frawd Cadell yn dair ar ddeg oed yn 1146.[[cite:pm-rhys-dwb]] Dywed y Bywgraffiadur i Hywel ymuno â "
         "Chadell yn 1146 yn erbyn Normaniaid Gorllewin Cymru, ac iddynt gyda’i gilydd gipio Caerfyrddin, Llansteffan a Chas-wis.[[cite:pm-hywel-dwb]]",
         "## Castell Cynfael",
         "Yn 1147 marchogodd Hywel a Chynan gyda’i gilydd eto, y tro hwn yn y gogledd. Daethant i Feirionnydd yn erbyn eu hewythr "
-        "Cadwaladr, galw allan wŷr y wlad a giliasai i noddfa’r eglwysi, a pharchu noddfa’r eglwysi wrth wneud hynny.[[cite:ch1-brut-cynfael]] "
+        "Cadwaladr, galw allan wŷr y wlad a giliasai i noddfa’r eglwysi, a pharchu’r noddfa honno wrth wneud hynny.[[cite:ch1-brut-cynfael]] "
         "Yna troesant yn erbyn castell Cadwaladr yng Nghynfael.",
         "Ei geidwad oedd Morfran, abad y Tŷ Gwyn, na fynnai dalu gwrogaeth iddynt er bygythion nac er rhoddion, ‘kanys gwell oed gantaw "
         "y uarw yn aduwyn no dwyn y vuched yn dwyllodrus’. Ymosododd y brodyr yn ffyrnig ar y castell a’i ennill drwy drais, a phrin y "
         "dihangodd ei amddiffynwyr gyda chymorth eu cyfeillion.[[cite:ch1-brut-cynfael]]",
         "## Arglwydd Ceredigion gyfan",
         "Am ychydig daliai Hywel y wlad gyfan. Yn 1149 rhoddodd Cadwaladr ei ran o Geredigion a’i gastell newydd yn Llanrhystud i’w fab "
-        "Cadfan, ac yn 1150 cipiodd Hywel hwy, fel ei fod bellach yn arglwydd y dalaith gyfan.[[cite:ct-lloyd-1145]] Yr un flwyddyn "
-        "cymerodd y castell newydd yn Llanrhystud drwy rym.[[cite:pm-hywel-dwb]]",
+        "Cadfan, ac yn 1150 cipiodd Hywel hwy, fel ei fod bellach yn arglwydd y dalaith gyfan.[[cite:ct-lloyd-1145]] Drwy rym yr "
+        "enillodd y castell newydd yn Llanrhystud.[[cite:pm-hywel-dwb]]",
         "Ond bu tywysogion Deheubarth yn disgwyl eu cyfle ers tro. Hawliodd Cadell, Maredudd a Rhys, meibion Gruffudd ap Rhys, hen "
         "diroedd eu tŷ a chymryd oddi ar Hywel y cyfan a ddaliai i’r de o Aeron. Yn 1151 enillasant y rhan fwyaf o’r gogledd hefyd ac "
         "ailgodi Ystrad Meurig, a dwy flynedd wedyn roedd yr adennill yn gyflawn.[[cite:ct-lloyd-1145]] Erbyn 1153 roedd Ceredigion yn "
@@ -303,7 +303,7 @@ LONG["cardigan1165"] = dict(
         "So by 1153 the old kingdom of Ceredigion was ruled again by the house of Dinefwr, the line of Rhys ap Tewdwr. Only the "
         "castle at the mouth of the Teifi was missing.[[cite:ct-lloyd-1145,pm-hywel-dwb]]",
         "## The castle that held out",
-        "Ceredigion had been won back from the house of Gwynedd by 1153, but one castle in it had never been Welsh. Cardigan, at "
+        "One castle in Ceredigion had never been Welsh. Cardigan, at "
         "the mouth of the Teifi, had held out against the victors of Crug Mawr in 1136, against a Danish fleet in 1138, and against "
         "Hywel and Cynan in 1145.[[cite:ct-lloyd-1136,ct-lloyd-1138,ct-lloyd-1145]] It could be supplied by sea, and its keeper "
         "Robert fitz Stephen held it for the Clares.[[cite:g04-dwb-cadwaladr,ct-lloyd-1145]]",
@@ -440,7 +440,7 @@ LONG["cardigan1165"] = dict(
         "Felly erbyn 1153 roedd hen deyrnas Ceredigion dan reolaeth tŷ Dinefwr eto, llinach Rhys ap Tewdwr. Dim ond y castell ar aber "
         "y Teifi oedd ar goll.[[cite:ct-lloyd-1145,pm-hywel-dwb]]",
         "## Y castell a ddaliodd",
-        "Roedd Ceredigion wedi’i hadennill oddi ar dŷ Gwynedd erbyn 1153, ond roedd un castell ynddi na fu erioed yn Gymreig. Daliasai "
+        "Roedd un castell yng Ngheredigion na fu erioed yn Gymreig. Daliasai "
         "Aberteifi, ar aber y Teifi, yn erbyn buddugwyr Crug Mawr yn 1136, yn erbyn llynges o Ddaniaid yn 1138, ac yn erbyn Hywel a "
         "Chynan yn 1145.[[cite:ct-lloyd-1136,ct-lloyd-1138,ct-lloyd-1145]] Gellid ei gyflenwi o’r môr, a daliai ei geidwad Robert fitz "
         "Stephen ef i’r Clariaid.[[cite:g04-dwb-cadwaladr,ct-lloyd-1145]]",
@@ -532,7 +532,7 @@ LONG["cardigan1165"] = dict(
         "Bu farw Rhys ar 28 Ebrill 1197. Galarodd y croniclwr amdano fel pen a tharian a chadernid y De a holl Gymru, a gobaith ac "
         "amddiffyn holl genhedloedd y Brytaniaid, ac mae’r penillion ar ei fedd yn dweud bod Cymru, yn weddw yn awr, yn galaru.[[cite:g07-brut-1197]] "
         "Mae Lloyd yn ei alw’n fwyaf o dywysogion Deheubarth.[[cite:ct-lloyd-sons]]",
-        "## Allwedd holl Gymry",
+        "## Allwedd holl Gymru",
         "Cyn hir rhoddwyd enw enwog i’r castell a enillodd Rhys yn 1165. Wedi ei farw bu ei feibion yn ymgiprys am ei diroedd, ac yn "
         "1199 ildiodd Maelgwn Aberteifi i’r Brenin John yn gyfnewid am siarter i bedwar cantref Ceredigion ac Emlyn.[[cite:ct-lloyd-1199]] "
         "Galwodd y croniclwr hi, yn ei alar, yn ‘Aber Teiui allwed holl Gymry’.[[cite:ct-brut-1200]] Un mlynedd ar bymtheg yn ddiweddarach "
@@ -581,7 +581,7 @@ LONG["marshal1223"] = dict(
         "be held at his own cost until the king came of age.[[cite:ct-lloyd-1218]] The Brut records it in a line: Carmarthen and "
         "Aberteifi ‘were put under the custody of Llywelyn, son of Iorwerth’.[[cite:ct-lloyd-1218,g05-dwb-llew1]]",
         "So for seven years the key of Wales was held by the prince of Gwynedd. In the summer of 1221 Rhys Ieuanc complained that, "
-        "though his uncle Maelgwn had been given Carmarthen under the partition of 1216, he himself had never been given Cardigan. "
+        "though his uncle Maelgwn held Carmarthen, the castle of Cardigan, his own share under the partition of 1216, had never been handed to him. "
         "At Shrewsbury Llywelyn yielded the point, and Cardigan went to Rhys.[[cite:ct-lloyd-1218]]",
         "## The earl’s grievance",
         "The man who came to take it was William Marshal, Earl of Pembroke, whose lands in Pembrokeshire bordered Llywelyn’s "
@@ -664,7 +664,7 @@ LONG["marshal1223"] = dict(
         "Chaerfyrddin, y ddau gastell brenhinol a ddaliasai Llywelyn ab Iorwerth ers 1215. Arweiniodd Gruffudd, mab Llywelyn, y Cymry yn "
         "ei erbyn, ac ar lannau Tywi ymladdodd y ddwy fyddin am y rhan fwyaf o ddiwrnod. Collwyd y cestyll am gyfnod, ond o fewn wyth "
         "mlynedd roedd Aberteifi’n Gymreig eto.[[cite:b3g-brut-1223,b3g-lloyd-1223,ct-brut-1231]]",
-        "## Allwedd holl Gymry",
+        "## Allwedd holl Gymru",
         "Castell yr Arglwydd Rhys fu Aberteifi, a’i hailgododd mewn carreg yn 1171 a chynnal yr eisteddfod gyntaf yno adeg Nadolig 1176.[[cite:ct-brut-1171,ct-brut-1176]] "
         "Wedi ei farw yn 1197 bu ei feibion yn ymgiprys am ei diroedd, ac yn 1199 ildiodd Maelgwn ap Rhys y castell i’r Brenin John, yn "
         "gyfnewid am siarter i bedwar cantref Ceredigion ac Emlyn.[[cite:ct-lloyd-sons,ct-lloyd-1199]] Galwodd y croniclwr ef, yn ei "
@@ -677,15 +677,15 @@ LONG["marshal1223"] = dict(
         "-> battle-llywelyns-march-on-the-south.html | Ymgyrch Llywelyn yn y de, 1215",
         "Ddechrau 1216 galwodd Llywelyn y tywysogion i Aberdyfi a rhannu tiroedd y de rhyngddynt. Mae Lloyd yn ei alw bron yn senedd "
         "Gymreig, y gyntaf o’i bath, ac ni chymerodd Llywelyn ran iddo’i hun.[[cite:b3g-lloyd-1215]] Rhoddwyd castell Aberteifi a "
-        "chastell Nant yr Ariannt, gyda thri chantref o Geredigion, i Rys Ieuanc ac Owain, meibion Gruffudd ap Rhys.[[cite:g04-bj-1216]]",
+        "chastell Nant yr Ariant, gyda thri chantref o Geredigion, i Rys Ieuanc ac Owain, meibion Gruffudd ap Rhys.[[cite:g04-bj-1216]]",
         "-> event-the-council-at-aberdyfi.html | Y cyngor yn Aberdyfi, 1216",
         "## Yng ngofal Llywelyn",
         "Bu farw’r Brenin John yn 1216, ac roedd y brenin newydd, Harri III, yn fachgen. Yng Nghaerwrangon ym Mawrth 1218 talodd "
         "Llywelyn wrogaeth iddo a chael ei gadarnhau yn ei holl goncwestau. Rhoddwyd cestyll brenhinol Aberteifi a Chaerfyrddin yn "
         "ffurfiol yn ei ofal, i’w dal ar ei gost ei hun nes i’r brenin ddod i oed.[[cite:ct-lloyd-1218]] Mae’r Brut yn ei gofnodi mewn "
         "llinell: rhoddwyd Caerfyrddin ac Aberteifi yng ngofal Llywelyn ab Iorwerth.[[cite:ct-lloyd-1218,g05-dwb-llew1]]",
-        "Felly am saith mlynedd daliwyd allwedd Cymru gan dywysog Gwynedd. Yn haf 1221 cwynodd Rhys Ieuanc, er i’w ewythr Maelgwn gael "
-        "Caerfyrddin yn ôl rhaniad 1216, na chafodd ef ei hun Aberteifi erioed. Yn Amwythig ildiodd Llywelyn y pwynt, ac aeth Aberteifi "
+        "Felly am saith mlynedd daliwyd allwedd Cymru gan dywysog Gwynedd. Yn haf 1221 cwynodd Rhys Ieuanc, er bod ei ewythr Maelgwn yn dal "
+        "Caerfyrddin, na roddwyd iddo erioed gastell Aberteifi, ei gyfran ei hun yn ôl rhaniad 1216. Yn Amwythig ildiodd Llywelyn y pwynt, ac aeth Aberteifi "
         "i Rys.[[cite:ct-lloyd-1218]]",
         "## Cwyn yr iarll",
         "Y gŵr a ddaeth i’w gipio oedd William Marshal, Iarll Penfro, yr oedd ei diroedd yn Sir Benfro’n ffinio â chyfeillion Llywelyn "
@@ -779,15 +779,15 @@ _M1223_A = {
 _M1223_B = {
   'en': [
     '## The key after the Marshals',
-    'Even after 1240 the story of the key was not done. Earl Gilbert Marshal claimed Cardigan under a royal grant and sent his brother Walter with an army to the mouth of the Teifi, where the keep was rebuilt, though Maelgwn Fychan, the Welsh lord of southern Ceredigion, stood against him.[[cite:ct-lloyd-1240]] When Gilbert died after a tournament in June 1241, Henry III took Cardigan and Carmarthen back into his own hands, and from then on the king’s keepers held them: Nicholas de Meules from August 1245, Robert Waleran from September 1250.[[cite:ct-lloyd-1240]] In 1254 Henry gave his son Edward the lordships of Cardigan, Carmarthen, Montgomery and Builth, and Prince Edward received the castle on 14 February that year.[[cite:ct-lloyd-1240,ct-cc-timeline]] As king he made Cardigan the county town in 1279, and Lewis records that after his conquest he stayed a month in the castle while he settled the affairs of the principality.[[cite:ct-cc-timeline,ct-lewis-later]]',
+    'Even after 1240 the story of the key was not done. It was Earl Gilbert Marshal, claiming Cardigan under a royal grant, who had sent his brother Walter to the mouth of the Teifi.[[cite:ct-lloyd-1240]] When Gilbert died after a tournament in June 1241, Henry III took Cardigan and Carmarthen back into his own hands, and from then on the king’s keepers held them: Nicholas de Meules from August 1245, Robert Waleran from September 1250.[[cite:ct-lloyd-1240]] In 1254 Henry gave his son Edward the lordships of Cardigan, Carmarthen, Montgomery and Builth, and Prince Edward received the castle on 14 February that year.[[cite:ct-lloyd-1240,ct-cc-timeline]] As king he made Cardigan the county town in 1279, and Lewis records that after his conquest he stayed a month in the castle while he settled the affairs of the principality.[[cite:ct-cc-timeline,ct-lewis-later]]',
     '## Standing on the hill today',
-    'Lewis described the castle as standing on the summit of a rise high above the river, overlooking the town and a large tract of open country, and commanding the way into the west of the principality, ‘of which it was considered the key’.[[cite:ct-lewis-remains]] That is the whole reason the earl sailed from Ireland in 1223, and the reason Llywelyn sent his son to meet him. In the Civil War the castle was besieged and taken again, and in 1645 it was left slighted and burned.[[cite:ct-cc-timeline,ct-lewis-later]] Castle Green House was built on its foundations and a thirteenth-century round tower in 1808.[[cite:ct-cc-explore]] Bought by Ceredigion County Council in 2003, the castle was opened again in 2015 after a restoration costing about £12 million, and today anyone can stand on the walls where the earl and the prince’s men once looked out over the Teifi.[[cite:ct-cc-timeline]]',
+    'Lewis described the castle as standing on the summit of a rise high above the river, overlooking the town and a large tract of open country, and commanding the way into the west of the principality, ‘of which it was considered the key’.[[cite:ct-lewis-remains]] That is the whole reason the earl sailed from Ireland in 1223, and the reason Llywelyn sent his son to meet him. In the Civil War the castle was besieged and taken again, and in 1645 it was left slighted and burned.[[cite:ct-cc-timeline,ct-lewis-later]] Castle Green House was built in 1808 on the castle’s foundations and on a thirteenth-century round tower.[[cite:ct-cc-explore]] Bought by Ceredigion County Council in 2003, the castle was opened again in 2015 after a restoration costing about £12 million, and today anyone can stand on the walls where the earl and the prince’s men once looked out over the Teifi.[[cite:ct-cc-timeline]]',
   ],
   'cy': [
     '## Yr allwedd wedi’r Marshaliaid',
-    'Hyd yn oed wedi 1240 nid oedd stori’r allwedd ar ben. Hawliodd yr Iarll Gilbert Marshal Aberteifi dan rodd frenhinol ac anfon ei frawd Walter gyda byddin i aber Teifi, lle ailgodwyd y gorthwr, er i Faelgwn Fychan, arglwydd Cymreig de Ceredigion, sefyll yn ei erbyn.[[cite:ct-lloyd-1240]] Pan fu farw Gilbert wedi twrnamaint ym Mehefin 1241, cymerodd Harri III Aberteifi a Chaerfyrddin yn ôl i’w ddwylo ei hun, ac o hynny ymlaen ceidwaid y brenin a’u daliai: Nicholas de Meules o Awst 1245, Robert Waleran o Fedi 1250.[[cite:ct-lloyd-1240]] Yn 1254 rhoddodd Harri i’w fab Edward arglwyddiaethau Aberteifi, Caerfyrddin, Trefaldwyn a Buellt, a derbyniodd y Tywysog Edward y castell ar 14 Chwefror y flwyddyn honno.[[cite:ct-lloyd-1240,ct-cc-timeline]] Yn frenin gwnaeth Aberteifi’n dref sirol yn 1279, a chofnoda Lewis iddo, wedi ei goncwest, aros mis yn y castell tra oedd yn trefnu materion y dywysogaeth.[[cite:ct-cc-timeline,ct-lewis-later]]',
+    'Hyd yn oed wedi 1240 nid oedd stori’r allwedd ar ben. Yr Iarll Gilbert Marshal, gan hawlio Aberteifi dan rodd frenhinol, a anfonasai ei frawd Walter i aber Teifi.[[cite:ct-lloyd-1240]] Pan fu farw Gilbert wedi twrnamaint ym Mehefin 1241, cymerodd Harri III Aberteifi a Chaerfyrddin yn ôl i’w ddwylo ei hun, ac o hynny ymlaen ceidwaid y brenin a’u daliai: Nicholas de Meules o Awst 1245, Robert Waleran o Fedi 1250.[[cite:ct-lloyd-1240]] Yn 1254 rhoddodd Harri i’w fab Edward arglwyddiaethau Aberteifi, Caerfyrddin, Trefaldwyn a Buellt, a derbyniodd y Tywysog Edward y castell ar 14 Chwefror y flwyddyn honno.[[cite:ct-lloyd-1240,ct-cc-timeline]] Yn frenin gwnaeth Aberteifi’n dref sirol yn 1279, a chofnoda Lewis iddo, wedi ei goncwest, aros mis yn y castell tra oedd yn trefnu materion y dywysogaeth.[[cite:ct-cc-timeline,ct-lewis-later]]',
     '## Sefyll ar y bryn heddiw',
-    'Disgrifiodd Lewis y castell yn sefyll ar gopa codiad tir uwchben yr afon, yn edrych dros y dref a darn mawr o wlad agored, ac yn rheoli’r ffordd i mewn i orllewin y dywysogaeth, ‘of which it was considered the key’.[[cite:ct-lewis-remains]] Dyna’r holl reswm i’r iarll hwylio o Iwerddon yn 1223, a’r rheswm i Lywelyn anfon ei fab i’w gyfarfod. Yn y Rhyfel Cartref gwarchaewyd a chipiwyd y castell eto, ac yn 1645 fe’i gadawyd wedi ei ddifrodi a’i losgi.[[cite:ct-cc-timeline,ct-lewis-later]] Codwyd Castle Green House ar ei sylfeini a thŵr crwn o’r drydedd ganrif ar ddeg yn 1808.[[cite:ct-cc-explore]] Prynwyd y castell gan Gyngor Sir Ceredigion yn 2003, ac fe’i hagorwyd eto yn 2015 wedi adferiad a gostiodd tua £12 miliwn, a heddiw gall unrhyw un sefyll ar y muriau lle bu’r iarll a gwŷr y tywysog unwaith yn edrych allan dros Deifi.[[cite:ct-cc-timeline]]',
+    'Disgrifiodd Lewis y castell yn sefyll ar gopa codiad tir uwchben yr afon, yn edrych dros y dref a darn mawr o wlad agored, ac yn rheoli’r ffordd i mewn i orllewin y dywysogaeth, ‘of which it was considered the key’.[[cite:ct-lewis-remains]] Dyna’r holl reswm i’r iarll hwylio o Iwerddon yn 1223, a’r rheswm i Lywelyn anfon ei fab i’w gyfarfod. Yn y Rhyfel Cartref gwarchaewyd a chipiwyd y castell eto, ac yn 1645 fe’i gadawyd wedi ei ddifrodi a’i losgi.[[cite:ct-cc-timeline,ct-lewis-later]] Codwyd Castle Green House yn 1808 ar sylfeini’r castell ac ar dŵr crwn o’r drydedd ganrif ar ddeg.[[cite:ct-cc-explore]] Prynwyd y castell gan Gyngor Sir Ceredigion yn 2003, ac fe’i hagorwyd eto yn 2015 wedi adferiad a gostiodd tua £12 miliwn, a heddiw gall unrhyw un sefyll ar y muriau lle bu’r iarll a gwŷr y tywysog unwaith yn edrych allan dros Deifi.[[cite:ct-cc-timeline]]',
   ],
 }
 for _lang in ("en", "cy"):

@@ -464,10 +464,10 @@ ADD["battle:pekin1900"] = dict(
         "rhyfeddol o siriol.[[cite:f15b-rwf2-legation]]",
         "Ar lawnt y Llysgenhadaeth roedd yn debyg i barti gardd. Rhannai merched a phlant mewn gwisgoedd gwyn ysgafn, a dynion mewn "
         "siwtiau gwlanen, de a bara o’r ychydig a oedd ganddynt ar ôl i filwyr mewn khaki wedi’i staenio gan chwys, yn llwch i gyd "
-        "ac heb eillio wedi deng niwrnod o ymdaith. Bu prif lu Prydain ar symud ers chwarter wedi dau y bore, a cherddodd tua dwy "
+        "a heb eillio wedi deng niwrnod o ymdaith. Bu prif lu Prydain ar symud ers chwarter wedi dau y bore, a cherddodd tua dwy "
         "filltir ar bymtheg y diwrnod hwnnw.[[cite:f15b-rwf2-legation]]",
         "Y noson honno ciniawodd y swyddogion gyda Gweinidog Prydain, Syr Claude Macdonald, ar bryd o ferlyn gan mwyaf, gan fod cig "
-        "wedi mynd yn brin yn ystod y gwarchae. Cysgodd y Ffiwsilwyr Cymreig Brenhinol ym Mharc Cerbydau’r Ymerawdwr wrth wal y "
+        "wedi mynd yn brin yn ystod y gwarchae. Cysgodd y Ffiwsilwyr Brenhinol Cymreig ym Mharc Cerbydau’r Ymerawdwr wrth wal y "
         "Llysgenhadaeth, ac anfonwyd dau gwmni dan y Capten Gwynne i ddal Teml y Lama yn y Ddinas Ymerodrol, tua hanner milltir i "
         "ffwrdd.[[cite:f15b-rwf2-legation]]",
         "## Wythnosau yn Peking",
@@ -479,11 +479,11 @@ ADD["battle:pekin1900"] = dict(
         "ymunodd cant o ddynion y gatrawd dan yr Uwchgapten Dobell â llu o tua 3,000 o Almaenwyr, Americanwyr a Phrydeinwyr, a "
         "ymdeithiodd yn erbyn temlau ddeuddeg milltir i’r gogledd-ddwyrain o’r ddinas a ddefnyddiwyd gan y Boxers yn gadarnle. "
         "Daethant yn ôl ar yr 22ain heb golli’r un dyn.[[cite:f15b-rwf2-weeks]]",
-        "Ganol Hydref paratôdd y fataliwn i adael. Cymerwyd ei lle yn Peking gan ran o fintai Awstralia, a oedd wedi glanio ganol Medi.[[cite:f15b-rwf2-weeks]]",
+        "Ganol Hydref paratôdd y bataliwn i adael. Cymerwyd ei le yn Peking gan ran o fintai Awstralia, a oedd wedi glanio ganol Medi.[[cite:f15b-rwf2-weeks]]",
         "## Adref i Hong Kong",
         "Ar 3 Tachwedd cyrhaeddodd y dynion Hong Kong. Fe’u glaniwyd ym Mhier Murray a gorymdeithio ar hyd y Praya, y tu ôl i fand y "
         "gatrawd a’i drymiau a’i ffliwtiau, i gerflun y Frenhines, lle croesawodd yr Uwchfrigadydd Gascoigne hwy. Roedd yn beth balch "
-        "iawn i gatrawd, meddai, fod un fataliwn wedi gwasanaethu deuddeg mis o waith caled yn Ne Affrica tra gwnâi un arall waith "
+        "iawn i gatrawd, meddai, fod un bataliwn wedi gwasanaethu deuddeg mis o waith caled yn Ne Affrica tra gwnâi un arall waith "
         "cystal yng ngogledd Tsieina. Gofynnodd iddynt gofio’r cymrodyr a gafodd feddau yn Tsieina: ‘Pob anrhydedd iddynt.’[[cite:f15b-rwf2-hongkong]]",
         "Yna gorymdeithiodd y Cadfridog ar ben y gatrawd i’r barics, a chanodd y band ‘Men of Harlech’ ac ymdaith y gatrawd.[[cite:f15b-rwf2-hongkong]]",
         "## Anrhydeddau Peking",

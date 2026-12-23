@@ -540,7 +540,7 @@ _c("f23a-cary1-1809", ("Cary and McCance", "Cary a McCance"),
     "the 23rd home; on 6 October conveyed in waggons from Middelburg to Flushing; to 10 January 1810, 9 NCOs and 100 rank "
     "and file died on service.",
     "Cafodd yr Is-gyrnol Wyatt fedal; gwasanaethodd yr Is-gapten Samuel Thorp wedyn yn Walcheren, fe’i clwyfwyd yn ddrwg "
-    "ddwywaith yn Albuera ac, yn gapten yn y 39ain, eto yn Toulouse yn 1814. Glaniodd y fataliwn yn Portsmouth ym mis "
+    "ddwywaith yn Albuera ac, yn gapten yn y 39ain, eto yn Toulouse yn 1814. Glaniodd y bataliwn yn Portsmouth ym mis "
     "Chwefror a gorymdeithio i Horsham, gan adael 109 yn sâl; partïon recriwtio i Stockport, Manceinion, Beccles, Belfast a "
     "Dundee; adolygiad 26 Mawrth gan yr Arglwydd Charles Somerset ac 11 Mai gan Iarll Dalhousie, a ysgrifennodd fod y dynion "
     "yn ifanc a chryf, neb wedi’i gosbi ers dychwelyd o Sbaen, ‘a very good steady battalion, well commanded and well "
@@ -584,33 +584,33 @@ ADD["battle:corunna1809"] = dict(
     ],
     cy=[
         "## Adref i Horsham",
-        "Roedd y fataliwn a ddaeth adref gyda’r allweddi wedi blino ond heb ei thorri. Glaniodd yn Portsmouth ym mis Chwefror "
-        "1809 a gorymdeithio i Horsham, gan adael 109 yn sâl yn Plymouth a Portsmouth, ac aeth ei phartïon recriwtio cyn "
-        "belled â Stockport, Manceinion, Beccles, Belfast a Dundee. Cafodd ei chadlywydd, yr Is-gyrnol Wyatt, yr anrhydedd "
+        "Roedd y bataliwn a ddaeth adref gyda’r allweddi wedi blino ond heb ei dorri. Glaniodd yn Portsmouth ym mis Chwefror "
+        "1809 a gorymdeithio i Horsham, gan adael 109 yn sâl yn Plymouth a Portsmouth, ac aeth ei bartïon recriwtio cyn "
+        "belled â Stockport, Manceinion, Beccles, Belfast a Dundee. Cafodd ei gadlywydd, yr Is-gyrnol Wyatt, yr anrhydedd "
         "o fedal am yr ymgyrch.[[cite:f23a-cary1-1809]]",
-        "Adolygwyd y fataliwn gan yr Arglwydd Charles Somerset ar 26 Mawrth, a chan Iarll Dalhousie ar 11 Mai. Ysgrifennodd "
-        "Dalhousie fod y dynion yn ifanc a chryf, yn hytrach yn dal nag fel arall, na chosbwyd yr un dyn ers i’r fataliwn "
-        "ddod adref o Sbaen, a’i bod yn ‘a very good steady battalion, well commanded and well officered’. Roedd adroddiad "
+        "Adolygwyd y bataliwn gan yr Arglwydd Charles Somerset ar 26 Mawrth, a chan Iarll Dalhousie ar 11 Mai. Ysgrifennodd "
+        "Dalhousie fod y dynion yn ifanc a chryf, yn hytrach yn dal nag fel arall, na chosbwyd yr un dyn ers i’r bataliwn "
+        "ddod adref o Sbaen, a’i fod yn ‘a very good steady battalion, well commanded and well officered’. Roedd adroddiad "
         "Mehefin yn dal i gyfrif 150 o’i dynion yn garcharorion rhyfel yn Sbaen.[[cite:f23a-cary1-1809]]",
         "## Walcheren",
         "Prin fu’r gorffwys. Yr haf hwnnw casglodd Prydain lu o 40,679 o ddynion dan Iarll Chatham i daro llongau a dociau "
         "Flushing, Antwerp ac ynys Walcheren, lle gobeithiai Napoleon godi llynges i gystadlu â Phrydain. Hwyliodd pum cwmni "
         "o’r 2il fataliwn, 22 swyddog, 31 is-swyddog a 403 o filwyr, yn y 4edd Adran dan yr Is-gadfridog Mackenzie Fraser, "
         "cadlywydd eu hadran yn Corunna.[[cite:f23a-cary1-1809]]",
-        "Y nod, eglura hanes y gatrawd, oedd gwneud afon Schelde yn amhosibl i longau rhyfel, oherwydd gyda’r Iseldiroedd a’r Schelde yn ei ddwylo gallai Napoleon godi llynges a gwneud Antwerp yn gystadleuydd i Lundain mewn masnach. Ar 31 Gorffennaf ad-drefnwyd y fyddin, ac ymunodd y fataliwn â’r canol dan yr Is-gadfridog yr Arglwydd Paget.[[cite:f23a-cary1-1809]]",
+        "Y nod, eglura hanes y gatrawd, oedd gwneud afon Schelde yn amhosibl i longau rhyfel, oherwydd gyda’r Iseldiroedd a’r Schelde yn ei ddwylo gallai Napoleon godi llynges a gwneud Antwerp yn gystadleuydd i Lundain mewn masnach. Ar 31 Gorffennaf ad-drefnwyd y fyddin, ac ymunodd y bataliwn â’r canol dan yr Is-gadfridog yr Arglwydd Paget.[[cite:f23a-cary1-1809]]",
         "Glaniasant ar Walcheren ddiwedd Gorffennaf. Daliodd garsiwn Iseldiraidd Veere tan oriau mân 1 Awst, ac yna caeodd "
         "y fyddin am Flushing. Dechreuodd y peledu o’r tir a’r môr am hanner awr wedi un brynhawn 13 Awst, a thrannoeth "
         "ildiodd y garsiwn Ffrengig o 4,379 o ddynion.[[cite:f23a-cary1-1809]]",
         "## Y dwymyn",
-        "Yna trawodd twymyn yr ynys. Erbyn 3 Medi roedd 244 o 398 o filwyr y fataliwn yn sâl, a thridiau’n ddiweddarach nid "
+        "Yna trawodd twymyn yr ynys. Erbyn 3 Medi roedd 244 o 398 o filwyr y bataliwn yn sâl, a thridiau’n ddiweddarach nid "
         "oedd yr un dyn yn holliach i wasanaethu. Anfonodd Syr Eyre Coote y gatrawd adref, ac ar 6 Hydref cludwyd y cwmnïau, "
         "yn rhy wan i orymdeithio, mewn wagenni o Middelburg i’r llongau yn Flushing. Erbyn 10 Ionawr 1810 roedd naw is-"
         "swyddog a chant o ddynion wedi marw ar wasanaeth.[[cite:f23a-cary1-1809]]",
         "## Gwŷr Corunna",
         "Gwasanaethodd llawer a orymdeithiodd drwy’r eira i Corunna ymlaen. Aeth yr Is-gapten Samuel Thorp, y soniai ei "
-        "lythyr o Astorga am deulu’r teiliwr a’i ferlyn, gyda’r fataliwn i Walcheren, fe’i clwyfwyd yn ddrwg ddwywaith yn "
+        "lythyr o Astorga am deulu’r teiliwr a’i ferlen, gyda’r bataliwn i Walcheren, fe’i clwyfwyd yn ddrwg ddwywaith yn "
         "Albuera yn 1811, ac yn gapten yn y 39ain fe’i clwyfwyd eto yn Toulouse yn 1814. Dyna’r math o wŷr oedd yn y gwarchodlu "
-        "ôl y cloes eu capten borth Corunna ar eu holau.[[cite:f23a-cary1-1809]]",
+        "ôl y clodd eu capten borth Corunna ar eu holau.[[cite:f23a-cary1-1809]]",
     ],
 )
 
@@ -844,7 +844,7 @@ ADD["event:Victory at Rhyd-y-groes"] = dict(
         "Even then the south was not settled. A new rival rose against him in Gruffudd ap Rhydderch, who could also look "
         "back to a father who had ruled with glory, and it was years before the king of Gwynedd ruled all Wales.[[cite:f23a-lloyd2-gruffudd]]",
         "## Where Was the Ford?",
-        "The place where it all began has never been fixed exactly. J. E. Lloyd wrote that Rhyd-y-groes was a ford on the "
+        "In Lloyd’s day the exact spot was still unknown. J. E. Lloyd wrote that Rhyd-y-groes was a ford on the "
         "Severn in the neighbourhood of Welshpool, ‘the situation of which cannot be more precisely indicated’.[[cite:f23a-lloyd2-ford]]",
         "The Dream of Rhonabwy puts the ford near Gungrog and Cefn Digoll, and because the battle was on the Severn, Lloyd "
         "ruled out a place of the same name east of Forden. He showed too why the battle cannot have been fought at Upton "
@@ -871,7 +871,7 @@ ADD["event:Victory at Rhyd-y-groes"] = dict(
         "Hyd yn oed wedyn nid oedd y de yn dawel. Cododd gwrthwynebydd newydd yn ei erbyn yng Ngruffudd ap Rhydderch, a allai "
         "yntau edrych yn ôl at dad a fu’n teyrnasu’n ogoneddus, a bu blynyddoedd cyn i frenin Gwynedd reoli Cymru gyfan.[[cite:f23a-lloyd2-gruffudd]]",
         "## Ble roedd y rhyd?",
-        "Ni phennwyd erioed yn union y man lle dechreuodd y cyfan. Ysgrifennodd J. E. Lloyd mai rhyd ar Hafren yng "
+        "Yn nyddiau Lloyd nid oedd neb eto’n gwybod yr union fan. Ysgrifennodd J. E. Lloyd mai rhyd ar Hafren yng "
         "nghymdogaeth y Trallwng oedd Rhyd-y-groes, ‘the situation of which cannot be more precisely indicated’.[[cite:f23a-lloyd2-ford]]",
         "Mae Breuddwyd Rhonabwy yn gosod y rhyd ger Gungrog a Chefn Digoll, a chan fod y frwydr ar Hafren, gwrthododd Lloyd "
         "le o’r un enw i’r dwyrain o Ffordun. Dangosodd hefyd pam na allai’r frwydr fod wedi’i hymladd yn Upton on Severn, "
@@ -1194,7 +1194,7 @@ _c("f23a-cary1-minden", ("Cary and McCance", "Cary a McCance"),
 ADD["battle:minden1759"] = dict(
     en=[
         "## The Fortress Surrenders",
-        "The roses were for the day after as well. On the morning of 2 August the commandant of Minden, M. Dagieu of the "
+        "The fortress of Minden itself was still in French hands. On the morning of 2 August the commandant of Minden, M. Dagieu of the "
         "Régiment d’Aquitaine, offered to surrender the fortress, and at noon Ferdinand took it over, with a great store of "
         "baggage, supplies and stores of every kind.[[cite:f23a-cary1-minden]]",
         "For several days the Hereditary Prince of Brunswick kept up the pursuit, but the French got away without serious "
@@ -1226,7 +1226,7 @@ ADD["battle:minden1759"] = dict(
     ],
     cy=[
         "## Y gaer yn ildio",
-        "Roedd y rhosynnau i’r diwrnod wedyn hefyd. Fore 2 Awst cynigiodd cadlywydd Minden, M. Dagieu o’r Régiment "
+        "Roedd caer Minden ei hun yn nwylo’r Ffrancod o hyd. Fore 2 Awst cynigiodd cadlywydd Minden, M. Dagieu o’r Régiment "
         "d’Aquitaine, ildio’r gaer, ac am hanner dydd cymerodd Ferdinand hi drosodd, gyda storfa fawr o fagiau, cyflenwadau a "
         "nwyddau o bob math.[[cite:f23a-cary1-minden]]",
         "Am rai dyddiau parhaodd Tywysog Etifeddol Brunswick i ymlid, ond dihangodd y Ffrancod heb golled fawr, ac eithrio "
@@ -1245,7 +1245,7 @@ ADD["battle:minden1759"] = dict(
         "## O flaen Wesel",
         "Yr hydref hwnnw aeth y 23ain gyda naw bataliwn Prydeinig arall i warchae Wesel, canolfan byddin Ffrainc ar y Rhein. "
         "Ar nos 15 Hydref gorymdeithiodd y Tywysog Etifeddol i synnu’r llu Ffrengig a ddeuai i achub y dref, a oedd yn "
-        "gwersylla y tu ôl i leiandy Campen ger Rheinberg. Rhoes y saethu rybudd, ac o bump y bore tan hanner dydd ceisiodd "
+        "gwersylla y tu ôl i mynachlog Campen ger Rheinberg. Rhoes y saethu rybudd, ac o bump y bore tan hanner dydd ceisiodd "
         "ei wŷr yn ofer yrru’r Ffrancod o goedwig, nes i’r milwyr traed wario’u holl ffrwydron a chilio.[[cite:f23a-cary1-minden]]",
         "Collodd y 23ain ddau ringyll a phedwar ar bymtheg o ddynion yn farw a mwy na chant wedi’u clwyfo, a chymerwyd yr "
         "Is-gyrnol Pole, a arweiniodd y gatrawd ym Minden, yn garcharor.[[cite:f23a-cary1-minden]]",
@@ -1309,7 +1309,7 @@ ADD["legend:lludd"] = dict(
         "away with in his own country, and a dispute arose between the brothers, which Geoffrey leaves to Gildas to tell.[[cite:f23a-geoff-troy]]",
         "## Cassibelaunus and the Sons of Lud",
         "When Lud died, his sons Androgeus and Tenvantius were too young to rule, so their uncle Cassibelaunus was raised to "
-        "the throne in their place. As soon as he was crowned, Geoffrey says, his bounty and prowess were spoken of even in far-off kingdoms. His bounty and prowess were so great that the kingship of the whole realm fell to him. "
+        "the throne in their place. As soon as he was crowned, Geoffrey says, his bounty and prowess were spoken of even in far-off kingdoms, and they were so great that the kingship of the whole realm fell to him. "
         "But he did not leave his nephews without lands: he gave Androgeus the city of Trinovantum with the duchy of Kent, "
         "and Tenvantius the duchy of Cornwall, and held them and all the princes of the island under his own crown.[[cite:f23a-geoff-lud]]",
         "It was this Cassibelaunus, Geoffrey reminds his readers, who fought with Julius Caesar. So the line of Beli ran on "
@@ -1339,7 +1339,7 @@ ADD["legend:lludd"] = dict(
         "ei hun, a chododd anghydfod rhwng y brodyr, y mae Sieffre yn ei adael i Gildas ei adrodd.[[cite:f23a-geoff-troy]]",
         "## Cassibelaunus a meibion Lud",
         "Pan fu farw Lud, roedd ei feibion Androgeus a Tenvantius yn rhy ifanc i deyrnasu, felly codwyd eu hewythr "
-        "Cassibelaunus i’r orsedd yn eu lle. Cyn gynted ag y coronwyd ef, medd Sieffre, soniwyd am ei haelioni a’i wrhydri hyd yn oed mewn teyrnasoedd pell. Cymaint oedd ei haelioni a’i wrhydri nes i frenhiniaeth yr holl deyrnas ddod "
+        "Cassibelaunus i’r orsedd yn eu lle. Cyn gynted ag y coronwyd ef, medd Sieffre, soniwyd am ei haelioni a’i wrhydri hyd yn oed mewn teyrnasoedd pell, a chymaint oeddent nes i frenhiniaeth yr holl deyrnas ddod "
         "iddo. Ond ni adawodd ei neiaint heb diroedd: rhoes i Androgeus ddinas Trinovantum gyda dugiaeth Caint, ac i Tenvantius "
         "ddugiaeth Cernyw, a’u dal hwy a holl dywysogion yr ynys dan ei goron ei hun.[[cite:f23a-geoff-lud]]",
         "Y Cassibelaunus hwn, medd Sieffre wrth ei ddarllenwyr, a ymladdodd â Iŵl Cesar. Felly rhedodd llinach Beli o’r brenin "

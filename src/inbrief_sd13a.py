@@ -1,0 +1,16 @@
+# -*- coding: utf-8 -*-
+"""In Brief boxes for two pages grown to ten minutes on 23 December 2026 (batch sd13a): Christmas Evans and
+Charles Edwards."""
+
+BRIEF = {
+    "person-christmas-evans.html": dict(
+        en="Christmas Evans was born on Christmas Day 1766 at Esgair-waen, Llandysul, the son of a shoemaker, and could not read at seventeen. He lost his left eye to a gang on the road to England, was baptised at Aberduar in 1788 and went to preach in Llŷn in 1789. From Christmas Day 1791 he led the Baptists of Anglesey from Cil-dwrn, Llangefni, on £17 a year, and after the Felinfoel association of 1794 thousands came to hear the one-eyed preacher. He served Caerphilly, Cardiff and Caernarfon, and died on a preaching tour at Swansea on 19 July 1838.",
+        cy="Ganed Christmas Evans ar ddydd Nadolig 1766 yn Esgair-waen, Llandysul, yn fab i grydd, ac ni allai ddarllen yn ddwy ar bymtheg. Collodd ei lygad chwith i haid ar y ffordd i Loegr, fe’i bedyddiwyd yn Aberduar yn 1788 ac aeth i bregethu yn Llŷn yn 1789. O ddydd Nadolig 1791 arweiniodd Fedyddwyr Môn o Gil-dwrn, Llangefni, ar £17 y flwyddyn, ac wedi cymanfa Felin-foel yn 1794 deuai miloedd i glywed y pregethwr unllygeidiog. Gwasanaethodd Gaerffili, Caerdydd a Chaernarfon, a bu farw ar daith bregethu yn Abertawe ar 19 Gorffennaf 1838.",
+        about=dict(jobTitle="Baptist minister", events=[("Takes charge of the Anglesey Baptists at Llangefni", "1791-12-25", "Llangefni"), ("Preaches at the Felinfoel association", "1794", "Felinfoel"), ("Dies on a preaching tour", "1838-07-19", "Swansea")],
+                   alternateName=["Bishop of Anglesey"], homeLocation=["Llangefni"])),
+    "person-charles-edwards.html": dict(
+        en="Charles Edwards (1628 to after 1691), of Rhyd-y-croesau in Llansilin, studied at All Souls and Jesus College, Oxford, preached in Wales under the Propagation Act from 1650 and held the living of Llanrhaeadr-ym-Mochnant from 1652 or 1653 to 1659. His Y Ffydd Ddi-ffuant (1667, enlarged 1671 and 1677), with its history of the faith among the Cymry, is a classic of Welsh prose, and he is counted its chief master between Morgan Llwyd and Ellis Wynne. Until 1684 he worked in London for the Welsh Trust, printing Welsh books and Bibles for the poor of Wales.",
+        cy="Bu Charles Edwards (1628 hyd wedi 1691), o Ryd-y-croesau yn Llansilin, yn astudio yn All Souls a Choleg Iesu, Rhydychen, yn pregethu yng Nghymru dan Ddeddf y Lledaenu o 1650 ac yn dal bywoliaeth Llanrhaeadr-ym-Mochnant o 1652 neu 1653 hyd 1659. Mae ei Ffydd Ddi-ffuant (1667, helaethwyd 1671 a 1677), gyda’i hanes y ffydd ymhlith y Cymry, yn un o glasuron rhyddiaith Gymraeg, a chyfrifir ef yn brif feistr y rhyddiaith honno rhwng Morgan Llwyd ac Ellis Wynne. Hyd 1684 gweithiodd yn Llundain i’r Ymddiriedolaeth Gymreig, yn argraffu llyfrau a Beiblau Cymraeg i dlodion Cymru.",
+        about=dict(jobTitle="Writer and preacher", events=[("Y Ffydd Ddi-ffuant published", "1667", "Oxford"), ("Hebraismorum Cambro-Britannicorum Specimen signed", "1675-12-24", "London"), ("Eight thousand Welsh Bibles printed for the Welsh Trust", "1677", "London")],
+                   alternateName=None, homeLocation=["Llansilin"])),
+}

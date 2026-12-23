@@ -43,10 +43,10 @@ _LLCY = ("Ganwyd Llywelyn ab Iorwerth, Llywelyn Fawr, yn 1173, yn ŵyr i Owain G
          "Threfriw, a bu farw yn 1240 yn abaty Aberconwy.")
 _LAG_EN = ("Llywelyn ap Gruffudd was the son of Gruffudd ap Llywelyn and a grandson of Llywelyn the Great. From 1255 he ruled all "
            "Gwynedd, in 1256 he won back the Perfeddwlad between the Conwy and the Dee, and by 1258 the princes of Wales took him as "
-           "their lord. The treaty of Montgomery in 1267 named him Prince of Wales. He was killed near Cilmeri on 11 December 1282.")
+           "their lord. The treaty of Montgomery in 1267 named him Prince of Wales. He was betrayed and killed near Cilmeri, by Builth, on 11 December 1282.")
 _LAG_CY = ("Roedd Llywelyn ap Gruffudd yn fab i Ruffudd ap Llywelyn ac yn ŵyr i Lywelyn Fawr. O 1255 rheolai Wynedd gyfan, yn 1256 "
            "enillodd y Berfeddwlad rhwng Conwy a Dyfrdwy yn ôl, ac erbyn 1258 roedd tywysogion Cymru’n ei dderbyn yn arglwydd. "
-           "Galwodd cytundeb Trefaldwyn yn 1267 ef yn Dywysog Cymru. Fe’i lladdwyd ger Cilmeri ar 11 Rhagfyr 1282.")
+           "Galwodd cytundeb Trefaldwyn yn 1267 ef yn Dywysog Cymru. Fe’i bradychwyd a’i ladd ger Cilmeri, wrth Lanfair-ym-Muallt, ar 11 Rhagfyr 1282.")
 
 _WHO = {
     "llywelyn": _w(_LLEN + " Dafydd Benfras was one of the poets of his last twenty years." + _L + "[[cite:gr-dwb-llywelyn]]",
@@ -166,8 +166,8 @@ _P = {
     "benfras-marwnad-llywelyn": ("Dafydd Benfras’s elegy for Llywelyn ab Iorwerth", "Marwnad Llywelyn ab Iorwerth gan Ddafydd Benfras", "40", _LL, _LL, "llywelyn", "b",
         "The great lament for Llywelyn the Great, who died in 1240: a cry of ‘Och’ for the head of fair Wales.",
         "Y galarnad mawr am Lywelyn Fawr, a fu farw yn 1240: cri o ‘Och’ am ben Cymru wen.",
-        "‘Meu foli Crist’, mine is to praise Christ, the poem begins, though Christ has sent grief: ‘Mor draws fu Iesu’, how hard Jesus has been, now that the pallor of death is on Llywelyn’s cheek. Llywelyn was ‘Mawr benn Cymru wenn’, the great head of fair Wales. Then ten lines begin ‘Och’, alas: alas for the sky, for the day, for the night, ‘Och Dduw o ddyfod i’n arglwydd’, alas, O God, that this has come to our lord.",
-        "‘Meu foli Crist celi culwydd’, mae’r gerdd yn dechrau, er i Grist anfon galar: ‘Mor draws fu Iesu’, a gwelwder angau ‘Ar rudd Llywelyn’. Roedd Llywelyn yn ‘Mawr benn Cymru wenn’. Yna mae deg llinell yn dechrau ag ‘Och’: ‘Och awyr’, ‘Och nos’, ‘Och ddydd’, ‘Och Dduw o ddyfod i’n arglwydd’.",
+        "‘Meu foli Crist’, mine is to praise Christ, the poem begins, though Christ has sent grief: ‘Mor draws fu Iesu’, how hard Jesus has been, now that the pallor of death is on Llywelyn’s cheek. Llywelyn was ‘Mawr benn Cymru wenn’, the great head of fair Wales. Then eleven lines begin ‘Och’, alas: alas for the sky, for the day, for the night, ‘Och Dduw o ddyfod i’n arglwydd’, alas, O God, that this has come to our lord.",
+        "‘Meu foli Crist celi culwydd’, mae’r gerdd yn dechrau, er i Grist anfon galar: ‘Mor draws fu Iesu’, a gwelwder angau ‘Ar rudd Llywelyn’. Roedd Llywelyn yn ‘Mawr benn Cymru wenn’. Yna mae un llinell ar ddeg yn dechrau ag ‘Och’: ‘Och awyr’, ‘Och nos’, ‘Och ddydd’, ‘Och Dduw o ddyfod i’n arglwydd’.",
         "The poet remembers his lord’s wars, ‘Wedi tynnu Lloegr’, against England, and says ‘Cenais wawd … yn ei fywyd’, I sang his praise in his lifetime. A long run of lines beginning ‘Am dr…’ grieves for the wrongs done to Gwynedd and for ‘Am drueni mawr dwyn gwawr gwyndyd’, the great sorrow of losing the lord of the men of Gwynedd. His war band, his nobles, his servants, his poets and his feasting tables all miss him. It ends: he gave his heart to God, so may my lord have ‘Ei ran o wlad nef’, his share of the land of heaven.",
         "Mae’r bardd yn cofio rhyfeloedd ei arglwydd, ‘Wedi tynnu Lloegr’, ac yn dweud ‘Cenais wawd ufydd-dawd yn ei fywyd’. Mae rhes hir o linellau’n dechrau ag ‘Am dr…’ yn galaru am ‘drosedd gwynedd’ ac ‘Am drueni mawr dwyn gwawr gwyndyd’. Mae ‘Ei deulu’, ‘Ei wyrda’, ‘Ei weision’, ‘Ei feirdd’ ac ‘Ei fyrddoedd’ i gyd yn hiraethu amdano. Mae’n gorffen: ‘Ef rhoddai i Dduw ei ddihewyd’, felly boed i’m harglwydd ‘Ei ran o wlad nef’.",
         ["llywelyn-fawr"], "g:place-conwy"),

@@ -71,7 +71,7 @@ _c("f26c-lloyd1-918", _L1, _HW + "vol. I, chapter X, pp. 331–333", _LLOYD1,
     "Clydog died two years after 918, and Hywel’s Seisyllwg united to Dyfed formed Deheubarth, from the Dyfi to the Tawe; one "
     "prince only among the rulers of medieval Wales was honoured with the title ‘Good’.",
     "O feibion Rhodri, bu farw Merfyn yn 904, Cadell yn 909 (neu 910) ac Anarawd yn 916; wedi marw Æthelflæd cydnabu tywysogion "
-    "Cymru frenin Wessex: ‘Hywel a Clydog ac Idwal’, medd y cronicl a gedwid yng Nghaerwynt, ‘gyda holl hil y Cymry, a’i "
+    "Cymru frenin Wessex: ‘Hywel a Chlydog ac Idwal’, medd y cronicl a gedwid yng Nghaerwynt, ‘gyda holl hil y Cymry, a’i "
     "ceisiasant yn arglwydd iddynt’ (918); Idwal Foel, mab Anarawd, a lywodraethai Wynedd bellach, a Hywel a Chlydog, meibion "
     "Cadell, y de; Hywel a Chlydog oedd llywodraethwyr Seisyllwg, a rannwyd rhyngddynt yn ôl arfer Cymru; priododd Hywel ag Elen, "
     "merch Llywarch ap Hyfaidd, olaf hen linach Dyfed, a fu farw yn 904; bu farw Clydog ddwy flynedd wedi 918, a ffurfiodd "
@@ -658,7 +658,7 @@ ADD["battle:rhodri878"] = dict(
         "Felly cadwodd meibion Rhodri diroedd eu tad i ganrif newydd. Bu farw Merfyn yn 904, Cadell yn 909 ac Anarawd, yr hynaf, yn "
         "916.[[cite:f26c-lloyd1-918]]",
         "Erbyn hynny teyrnasai cenhedlaeth newydd. Daliai Idwal Foel, mab Anarawd, Wynedd, a daliai Hywel a Chlydog, meibion Cadell, "
-        "y de. Yn 918 enwodd y cronicl a gedwid yng Nghaerwynt y tri ynghyd, ‘Hywel a Clydog ac Idwal’, pan aethant gyda’r holl "
+        "y de. Yn 918 enwodd y cronicl a gedwid yng Nghaerwynt y tri ynghyd, ‘Hywel a Chlydog ac Idwal’, pan aethant gyda’r holl "
         "Gymry at Edward yr Hynaf a’i gymryd yn arglwydd iddynt.[[cite:f26c-lloyd1-918]]",
         "Aeth Hywel, ŵyr y brenin a syrthiodd yn 878, ymlaen i uno Seisyllwg a Dyfed yn un deyrnas Deheubarth, o’r Ddyfi i’r Tawe, "
         "ac ef yn unig o lywodraethwyr Cymru’r Oesoedd Canol a gofiwyd fel ‘y Da’. Torrwyd yr undeb a adeiladodd Rhodri pan fu farw, "
@@ -677,14 +677,13 @@ ADD["battle:anglesey1098"] = dict(
         "Magnus had shown how quickly such a danger could rise, and the earls judged that the risks of war in Gwynedd were too "
         "great.[[cite:f26c-lloyd2-1098]]",
         "## The King with Three Ships",
-        "Gruffudd’s own Life, the History of Gruffudd ap Cynan, tells the same summer from the side of the Cymry. It says that the "
-        "earls bought over the sixteen ships that had come from Ireland to help him, and that Gruffudd and his son-in-law Cadwgan "
-        "crossed to Ireland in a skiff.[[cite:f26c-gc-life]]",
+        "Gruffudd’s own Life, the History of Gruffudd ap Cynan, tells the same summer from the side of the Cymry, and adds what "
+        "passed between the king of Norway and the island.[[cite:f26c-gc-life]]",
         "When the king of Norway came, the Life says, he asked through an interpreter what island this was and who was its lord. "
         "When he heard of the ravaging he pitied the people, and he came in to land with three ships. Rising in the prow, he struck "
         "Hugh, earl of Shrewsbury, in the eye with an arrow.[[cite:f26c-gc-life]]",
-        "After the fleet had gone, Earl Hugh of Chester led the men of Gwynedd and all their goods away to the cantref of Rhos. When "
-        "Gruffudd came home he made peace with the earl, and three holdings in Rhos were given to him.[[cite:f26c-gc-life]]",
+        "The Life adds one thing more to the peace that Gruffudd made with Earl Hugh of Chester when he came home: three holdings "
+        "in Rhos were given to him.[[cite:f26c-gc-life]]",
         "## Magnus Comes Again",
         "Magnus had not finished with the Irish Sea. He spent the winter of 1102 to 1103 in the Isle of Man, building castles there, "
         "and part of their timber was cut in the forests of Môn, as the Brut records.[[cite:f26c-lloyd2-1102]]",
@@ -704,14 +703,13 @@ ADD["battle:anglesey1098"] = dict(
         "ddiymadferth, ar drugaredd gelynion a allai gau pob ffordd i’w gyflenwadau a’i atgyfnerthion. Dangosasai llynges Magnus "
         "mor sydyn y gallai’r fath berygl godi, a barnodd yr ieirll fod peryglon rhyfela yng Ngwynedd yn ormod.[[cite:f26c-lloyd2-1098]]",
         "## Y brenin â thair llong",
-        "Mae Buchedd Gruffudd ei hun, Hanes Gruffudd ap Cynan, yn adrodd yr un haf o ochr y Cymry. Dywed i’r ieirll brynu’r un llong "
-        "ar bymtheg a ddaethai o Iwerddon i’w helpu, ac i Ruffudd a’i fab-yng-nghyfraith Cadwgan groesi i Iwerddon mewn "
-        "ysgraff.[[cite:f26c-gc-life]]",
+        "Mae Buchedd Gruffudd ei hun, Hanes Gruffudd ap Cynan, yn adrodd yr un haf o ochr y Cymry, ac yn ychwanegu’r hyn a fu "
+        "rhwng brenin Norwy a’r ynys.[[cite:f26c-gc-life]]",
         "Pan ddaeth brenin Norwy, medd y Fuchedd, gofynnodd drwy gyfieithydd pa ynys oedd hon a phwy oedd ei harglwydd. Pan glywodd am "
         "yr anrhaith tosturiodd wrth y bobl, a daeth i dir â thair llong. Gan godi ym mhen blaen y llong, trawodd Huw, iarll Amwythig, "
         "yn ei lygad â saeth.[[cite:f26c-gc-life]]",
-        "Wedi i’r llynges fynd, arweiniodd Iarll Huw o Gaer wŷr Gwynedd a’u holl eiddo ymaith i gantref Rhos. Pan ddaeth Gruffudd adref "
-        "gwnaeth heddwch â’r iarll, a rhoddwyd iddo dair tref yn Rhos.[[cite:f26c-gc-life]]",
+        "Ychwanega’r Fuchedd un peth arall at yr heddwch a wnaeth Gruffudd ag Iarll Huw o Gaer pan ddaeth adref: rhoddwyd iddo dair "
+        "tref yn Rhos.[[cite:f26c-gc-life]]",
         "## Magnus yn dod eto",
         "Nid oedd Magnus wedi gorffen â Môr Iwerddon. Treuliodd aeaf 1102 i 1103 yn Ynys Manaw, yn codi cestyll yno, a thorrwyd rhan "
         "o’u coed yn fforestydd Môn, fel y cofnoda’r Brut.[[cite:f26c-lloyd2-1102]]",
@@ -1158,17 +1156,17 @@ ADD["battle:heavenfield"] = dict(
         "codi’r gobaith y gellid ennill Prydain yn ôl eto.[[cite:f26c-lloyd1-cadwallon]]",
         "## Carreg Cadfan",
         "Nid yw bedd Cadwallon ei hun yn hysbys, ond goroesodd carreg ei dad. Mae carreg fedd Cadfan, a fu’n hir yn gapan drws y de, "
-        "bellach y tu mewn i eglwys Llangadwaladr ym Môn. Darllen ei Lladin ‘Catamanus rex sapientisimus opinatisimus omnium regum’, "
+        "bellach y tu mewn i eglwys Llangadwaladr ym Môn. Dywed ei Lladin ‘Catamanus rex sapientisimus opinatisimus omnium regum’, "
         "Cadfan frenin, doethaf ac enwocaf o’r holl frenhinoedd.[[cite:f26c-lloyd1-cadwallon]]",
         "Darllenai Lloyd hi’n hawl i’r lle cyntaf ymhlith llywodraethwyr y Cymry. Mae ffurf yr enw a siâp y llythrennau’n pwyntio at y "
         "seithfed ganrif, a dywed traddodiad mai Cadwaladr, ŵyr Cadfan a mab Cadwallon, a sefydlodd yr eglwys.[[cite:f26c-lloyd1-cadwallon]]",
         "## Wedi Cantscaul",
         "Gosododd Lloyd yr ymladd olaf ar lannau nant a elwir heddiw Rowley Water, ryw ddeng milltir i’r de o’r Mur, lle daeth gwŷr "
-        "Oswallt ar wersyll y Cymry ar doriad dydd.[[cite:f26c-lloyd1-cadwallon]]",
+        "Oswald ar wersyll y Cymry ar doriad dydd.[[cite:f26c-lloyd1-cadwallon]]",
         "Wedi’r frwydr llywodraethwyd Gwynedd am gyfnod gan Gadafael fab Cynfedw, brenin nad oedd o linach Maelgwn. Roedd Cadwaladr, mab "
         "Cadwallon, yn blentyn o hyd yn ôl pob tebyg pan syrthiodd ei dad, ac ymddengys iddo aros yn hir am ei goron.[[cite:f26c-lloyd1-cadafael]]",
         "Nid oedd y rhyfel yn y gogledd ar ben. Yn 655, credai Lloyd, gorymdeithiodd y rhan fwyaf o arweinwyr y Cymry gyda Phenda ar "
-        "Fernicia, a chau’r Brenin Oswy yng nghaer Iudeu, ger Moryd Forth. Gorfodwyd ef i ildio trysorau’r brenin ac ysbail llawer "
+        "Fryneich, a chau’r Brenin Oswy yng nghaer Iudeu, ger Moryd Forth. Gorfodwyd ef i ildio trysorau’r brenin ac ysbail llawer "
         "buddugoliaeth ar y Brythoniaid.[[cite:f26c-lloyd1-cadafael]]",
         "Gwnaeth llawenydd y Cymry o adennill eu hen eiddo ‘Atbret Iudeu’ yn gofiadwy am hir. Ymhell wedi Cantscaul, roedd yr achos "
         "a arweiniodd Cadwallon yn fyw o hyd yng nghalonnau ei bobl.[[cite:f26c-lloyd1-cadafael]]"],
