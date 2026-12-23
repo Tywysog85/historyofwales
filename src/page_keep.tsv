@@ -3885,11 +3885,11 @@ cy/trefi/brynmawr	4887	37	0	0	4	175	15	1	34	13
 cy/trefi/buckley	6446	29	0	0	4	331	14	1	44	38
 cy/trefi/builth-wells	5961	37	0	0	4	276	15	1	47	25
 cy/trefi/burry-port	5100	30	0	0	4	232	14	1	43	19
-cy/trefi/caergwrle	3886	29	0	0	4	208	15	1	26	25
+cy/trefi/caergwrle	6434	30	0	0	4	327	18	1	48	34
 cy/trefi/caerleon	4330	38	0	0	4	201	21	1	21	26
 cy/trefi/caernarfon	6384	42	0	0	4	318	28	1	43	35
 cy/trefi/caerphilly	8433	43	0	0	4	356	21	1	44	40
-cy/trefi/caerwent	3783	28	0	0	4	164	17	1	21	17
+cy/trefi/caerwent	6767	30	0	0	4	303	20	1	41	33
 cy/trefi/caerwys	3333	27	0	0	4	135	16	1	22	13
 cy/trefi/caldicot	6077	24	0	0	4	322	13	1	46	34
 cy/trefi/cardiff	9204	59	0	0	4	394	37	1	46	48
@@ -3901,7 +3901,7 @@ cy/trefi/chepstow	7256	35	0	0	4	373	16	1	41	45
 cy/trefi/chirk	7036	28	0	0	4	365	18	1	41	46
 cy/trefi/clydach	5923	26	0	0	4	350	16	1	48	39
 cy/trefi/clynnog-fawr	6347	28	0	0	4	274	18	1	36	34
-cy/trefi/coedpoeth	3444	22	0	0	4	201	13	1	26	23
+cy/trefi/coedpoeth	6508	25	0	0	4	351	16	1	46	39
 cy/trefi/colwyn-bay	3761	27	0	0	4	167	15	1	20	21
 cy/trefi/connahs-quay	6654	26	0	0	4	348	14	1	54	33
 cy/trefi/conwy	5631	35	0	0	4	226	25	1	23	28
@@ -3954,7 +3954,7 @@ cy/trefi/llanddewi-brefi	6721	29	0	0	4	376	19	1	55	40
 cy/trefi/llanddowror	6383	27	0	0	4	378	18	1	45	47
 cy/trefi/llandeilo	4781	32	0	0	4	178	19	1	19	23
 cy/trefi/llandovery	7914	34	0	0	4	411	21	1	53	45
-cy/trefi/llandrindod-wells	2820	27	0	0	4	114	14	1	19	11
+cy/trefi/llandrindod-wells	5353	27	0	0	4	268	17	1	40	28
 cy/trefi/llandudno	4301	29	0	0	4	263	18	1	31	31
 cy/trefi/llandybie	3220	28	0	0	4	163	16	1	26	16
 cy/trefi/llandysul	6163	27	0	0	4	246	17	1	42	21
@@ -4005,7 +4005,7 @@ cy/trefi/morriston	5152	38	0	0	4	232	15	1	35	23
 cy/trefi/mountain-ash	8012	30	0	0	4	380	16	1	47	44
 cy/trefi/mumbles	6677	28	0	0	4	479	18	1	51	64
 cy/trefi/myddfai	5037	29	0	0	4	168	19	1	34	11
-cy/trefi/mynachlog-ddu	4909	30	0	0	4	251	17	1	26	33
+cy/trefi/mynachlog-ddu	6821	30	0	0	4	347	20	1	43	42
 cy/trefi/narberth	6653	42	0	0	4	290	16	1	52	25
 cy/trefi/neath	7456	41	0	0	4	336	22	1	39	41
 cy/trefi/nefyn	7945	27	0	0	4	400	16	1	55	43
@@ -4047,7 +4047,7 @@ cy/trefi/prestatyn	6647	29	0	0	4	325	15	1	35	43
 cy/trefi/presteigne	6173	25	0	0	4	291	14	1	42	31
 cy/trefi/pumsaint	5376	27	0	0	4	252	18	1	29	33
 cy/trefi/pwllheli	7104	32	0	0	4	361	21	1	50	38
-cy/trefi/raglan	4388	31	0	0	4	204	16	1	29	21
+cy/trefi/raglan	7466	29	0	0	4	390	19	1	55	43
 cy/trefi/rhayader	6440	33	0	0	4	310	14	1	40	35
 cy/trefi/rhosllannerchrugog	6387	27	0	0	4	330	17	1	42	38
 cy/trefi/rhossili	4202	28	0	0	4	202	13	1	21	27
@@ -7978,11 +7978,11 @@ en/towns/brynmawr	5013	37	0	0	4	175	15	1	34	13
 en/towns/buckley	6706	29	0	0	4	331	14	1	44	38
 en/towns/builth-wells	6349	37	0	0	4	276	15	1	47	25
 en/towns/burry-port	5222	30	0	0	4	232	14	1	43	19
-en/towns/caergwrle	3986	29	0	0	4	208	15	1	26	25
+en/towns/caergwrle	6691	30	0	0	4	327	18	1	48	34
 en/towns/caerleon	4540	38	0	0	4	201	21	1	21	26
 en/towns/caernarfon	6604	42	0	0	4	318	28	1	43	35
 en/towns/caerphilly	8968	43	0	0	4	356	21	1	44	40
-en/towns/caerwent	3951	28	0	0	4	164	17	1	21	17
+en/towns/caerwent	7108	30	0	0	4	303	20	1	41	33
 en/towns/caerwys	3550	27	0	0	4	135	16	1	22	13
 en/towns/caldicot	6409	24	0	0	4	322	13	1	46	34
 en/towns/cardiff	9496	59	0	0	4	394	37	1	46	48
@@ -7994,7 +7994,7 @@ en/towns/chepstow	7598	35	0	0	4	373	16	1	41	45
 en/towns/chirk	7609	28	0	0	4	365	18	1	41	46
 en/towns/clydach	6150	26	0	0	4	350	16	1	48	39
 en/towns/clynnog-fawr	6681	28	0	0	4	274	18	1	36	34
-en/towns/coedpoeth	3635	22	0	0	4	201	13	1	26	23
+en/towns/coedpoeth	6993	25	0	0	4	351	16	1	46	39
 en/towns/colwyn-bay	3940	27	0	0	4	167	15	1	20	21
 en/towns/connahs-quay	6920	26	0	0	4	348	14	1	54	33
 en/towns/conwy	6001	35	0	0	4	226	25	1	23	28
@@ -8047,7 +8047,7 @@ en/towns/llanddewi-brefi	7487	29	0	0	4	376	19	1	55	40
 en/towns/llanddowror	7284	27	0	0	4	378	18	1	45	47
 en/towns/llandeilo	5064	32	0	0	4	178	19	1	19	23
 en/towns/llandovery	8255	34	0	0	4	411	21	1	53	45
-en/towns/llandrindod-wells	3008	27	0	0	4	114	14	1	19	11
+en/towns/llandrindod-wells	5787	27	0	0	4	268	17	1	40	28
 en/towns/llandudno	4486	29	0	0	4	263	18	1	31	31
 en/towns/llandybie	3423	28	0	0	4	163	16	1	26	16
 en/towns/llandysul	6525	27	0	0	4	246	17	1	42	21
@@ -8097,7 +8097,7 @@ en/towns/morriston	5435	38	0	0	4	232	15	1	35	23
 en/towns/mountain-ash	8491	30	0	0	4	380	16	1	47	44
 en/towns/mumbles	6899	28	0	0	4	479	18	1	51	64
 en/towns/myddfai	5526	29	0	0	4	168	19	1	34	11
-en/towns/mynachlog-ddu	5156	30	0	0	4	251	17	1	26	33
+en/towns/mynachlog-ddu	7199	30	0	0	4	351	20	1	43	43
 en/towns/narberth	7140	42	0	0	4	290	16	1	52	25
 en/towns/neath	7863	41	0	0	4	336	22	1	39	41
 en/towns/nefyn	8277	27	0	0	4	400	16	1	55	43
@@ -8140,7 +8140,7 @@ en/towns/prestatyn	7087	29	0	0	4	326	15	1	35	43
 en/towns/presteigne	6393	25	0	0	4	291	14	1	42	31
 en/towns/pumsaint	5812	27	0	0	4	252	18	1	29	33
 en/towns/pwllheli	7606	32	0	0	4	361	21	1	50	38
-en/towns/raglan	4834	31	0	0	4	204	16	1	29	21
+en/towns/raglan	8272	29	0	0	4	390	19	1	55	43
 en/towns/rhayader	6890	33	0	0	4	310	14	1	40	35
 en/towns/rhosllannerchrugog	7242	27	0	0	4	330	17	1	42	38
 en/towns/rhossili	4329	28	0	0	4	202	13	1	21	27
