@@ -45,7 +45,7 @@ FIGS = {
         "Canolfan Gelfyddydau Chapter yn Nhreganna, Caerdydd, hen ysgol lle dysgodd cenhedlaeth gyfan o wneuthurwyr ffilmiau beri i luniau symud", 1280, 853),
     "ca-quinn": fig("Joanna Quinn at her drawing board.jpg", "National Science and Media Museum", _BY3,
         "Joanna Quinn at the drawing board, 2009",
-        "Joanna Quinn wrth y bwrdd darlunio, 2009", 1280, 853),
+        "Joanna Quinn wrth y bwrdd darlunio, 2009", 1280, 924),
 }
 
 CITES = dict([

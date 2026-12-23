@@ -28,13 +28,13 @@ FIGS = {
         "Felix the Cat yn Felix in the Swim, 1922. Pan gollodd Pathé Felix, ci o Gaerdydd a gymerodd ei le", 793, 595),
     "je-projector": fig("1930's 35mm Gaumont Kalee film projector..jpg", "YellowFratello", SA4,
         "A British cinema projector of the 1930s. Machines like this were the daily work of a projectionist",
-        "Taflunydd sinema Prydeinig o’r 1930au. Peiriannau fel hyn oedd gwaith beunyddiol tafluniwr", 1280, 960),
+        "Taflunydd sinema Prydeinig o’r 1930au. Peiriannau fel hyn oedd gwaith beunyddiol tafluniwr", 667, 1000),
     "je-pinewood": fig("Pinewood Studios entrance - geograph.org.uk - 4865388.jpg", "Colin Pyle", SA2,
         "The entrance to Pinewood Studios. Jerry’s films lay in the British Pathé vaults here until this century",
-        "Y fynedfa i Stiwdios Pinewood. Yng nghelloedd British Pathé yma y bu ffilmiau Jerry’n gorwedd hyd y ganrif hon", 1280, 960),
+        "Y fynedfa i Stiwdios Pinewood. Yng nghelloedd British Pathé yma y bu ffilmiau Jerry’n gorwedd hyd y ganrif hon", 640, 481),
     "je-capitol": fig("Western entrance to the Capitol shopping centre in Cardiff - geograph.org.uk - 3873627.jpg", "Jaggery", SA2,
         "The Capitol Centre on Queen Street, on the spot where the great cinema stood",
-        "Canolfan Capitol ar Heol y Frenhines, yn y fan lle safai’r sinema fawr", 1280, 960),
+        "Canolfan Capitol ar Heol y Frenhines, yn y fan lle safai’r sinema fawr", 800, 692),
 }
 
 CITES = dict([
