@@ -13,7 +13,7 @@ import daily
 NEWS = [
     ("2026-12-23", "Ivor the Engine and the Top Left-Hand Corner of Wales", "Ivor the Engine: yr Injan Fach o Gymru a Ganai Fas",
      "A new long read: the fireman who woke the engines, the names out of Under Milk Wood, Idris the dragon and three notes on a bassoon.",
-     "Erthygl hir newydd: y taniwr a ddeffrôi’r injans, yr enwau o Under Milk Wood, Idris y ddraig a thri nodyn ar faswn.",
+     "Erthygl hir newydd: y taniwr a ddeffrôi’r injans, yr enwau o Under Milk Wood, Idris y ddraig a thri nodyn ar fasŵn.",
      "story-ivor-the-engine-wales.html"),
     ("2026-12-23", "Nos Galan: The Mountain Ash Race That Ran into the New Year", "Rasys Nos Galan: Aberpennar, Guto a’r Ras Hanner Nos",
      "A new long read: the boy who knew where Guto Nyth Brân was buried, the teacher who listened, and the torch that comes down from Llanwonno every New Year’s Eve.",
