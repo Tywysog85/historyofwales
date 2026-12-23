@@ -2543,7 +2543,7 @@ cy/pobl/cynfor	3218	15	0	0	1	103	14	1	15	11
 cy/pobl/cynfran	5653	24	2	0	1	180	16	1	23	21
 cy/pobl/cynfyw	4113	18	0	0	1	192	13	1	21	24
 cy/pobl/cyngar	6269	25	1	0	1	191	15	1	39	13
-cy/pobl/cyngen	6845	32	0	0	3	222	62	1	17	33
+cy/pobl/cyngen	9461	33	0	0	3	405	65	1	36	59
 cy/pobl/cynhafal	5279	23	3	0	1	204	17	1	31	20
 cy/pobl/cynheiddon	2786	15	0	0	1	99	10	1	13	11
 cy/pobl/cynidr	5737	29	1	0	1	173	16	1	30	15
@@ -2557,8 +2557,8 @@ cy/pobl/cynwyl	3289	17	1	0	1	85	14	1	19	5
 cy/pobl/cynyr	6478	21	1	0	1	272	5	1	21	43
 cy/pobl/cywair	2997	20	1	0	1	102	10	1	17	9
 cy/pobl/cywryd-gwent	6761	33	1	0	8	240	73	1	26	31
-cy/pobl/d-a-thomas	4672	22	0	0	3	255	16	1	48	20
-cy/pobl/d-j-williams	3803	24	0	0	1	132	16	1	21	12
+cy/pobl/d-a-thomas	6773	23	0	0	3	380	19	1	71	30
+cy/pobl/d-j-williams	8508	24	0	0	1	329	19	1	47	34
 cy/pobl/dafydd-ab-edmwnd	3780	28	0	0	3	152	20	1	21	17
 cy/pobl/dafydd-ab-ifan-ab-einion	5922	19	2	0	3	362	15	1	51	41
 cy/pobl/dafydd-ab-owain-gwynedd	9634	30	0	0	7	464	16	1	52	60
@@ -2566,7 +2566,7 @@ cy/pobl/dafydd-ap-gruffudd	11011	45	0	0	7	497	82	1	57	62
 cy/pobl/dafydd-ap-gwilym	5838	38	0	0	5	254	37	1	30	33
 cy/pobl/dafydd-ap-llywelyn	8726	44	1	0	10	320	74	1	38	38
 cy/pobl/dafydd-benfras	7377	31	2	0	9	329	17	1	44	36
-cy/pobl/dafydd-ddu-eryri	5501	23	0	0	3	221	15	1	51	12
+cy/pobl/dafydd-ddu-eryri	7376	23	0	0	3	300	18	1	61	21
 cy/pobl/dafydd-elis-thomas	4214	22	1	0	1	289	16	1	28	42
 cy/pobl/dafydd-gam	7258	32	2	0	9	322	21	1	53	31
 cy/pobl/dafydd-iwan	6742	29	1	0	1	437	30	1	49	59
@@ -2575,8 +2575,8 @@ cy/pobl/dafydd-nanmor	5361	25	1	0	7	221	18	1	41	18
 cy/pobl/dafydd-wigley	3947	21	0	0	1	270	17	1	29	35
 cy/pobl/dai-rees	3339	22	0	0	1	131	18	1	20	13
 cy/pobl/daniel-james-gwyrosydd	7521	24	1	0	1	455	17	1	42	68
-cy/pobl/daniel-owen	3238	23	0	0	1	132	26	1	23	11
-cy/pobl/daniel-rowland	4829	26	0	0	4	210	22	1	26	24
+cy/pobl/daniel-owen	5016	25	0	0	1	213	29	1	42	16
+cy/pobl/daniel-rowland	6931	27	0	0	4	345	26	1	54	33
 cy/pobl/dannie-abse	3397	22	0	0	1	180	16	1	20	25
 cy/pobl/david-brunt	2737	19	0	0	1	121	16	1	26	8
 cy/pobl/david-davies-llandinam	4118	31	0	0	3	136	25	1	17	16
@@ -6060,7 +6060,7 @@ en/people/cynfor	3464	15	0	0	1	103	14	1	15	11
 en/people/cynfran	6028	24	2	0	1	180	16	1	23	21
 en/people/cynfyw	4467	18	0	0	1	192	13	1	21	24
 en/people/cyngar	6686	25	1	0	1	191	15	1	39	13
-en/people/cyngen	7443	32	0	0	3	222	62	1	17	33
+en/people/cyngen	10208	33	0	0	3	405	65	1	36	59
 en/people/cynhafal	5796	23	3	0	1	204	17	1	31	20
 en/people/cynheiddon	2984	15	0	0	1	99	10	1	13	11
 en/people/cynidr	6088	29	1	0	1	173	16	1	30	15
@@ -6074,8 +6074,8 @@ en/people/cynwyl	3473	17	1	0	1	85	14	1	19	5
 en/people/cynyr	7122	21	1	0	1	272	5	1	21	43
 en/people/cywair	3256	20	1	0	1	102	10	1	17	9
 en/people/cywryd-gwent	7532	33	1	0	8	240	73	1	26	31
-en/people/d-a-thomas	4945	22	0	0	3	255	16	1	48	20
-en/people/d-j-williams	3985	24	0	0	1	132	16	1	21	12
+en/people/d-a-thomas	7059	23	0	0	3	380	19	1	71	30
+en/people/d-j-williams	9036	24	0	0	1	329	19	1	47	34
 en/people/dafydd-ab-edmwnd	4124	28	0	0	3	152	20	1	21	17
 en/people/dafydd-ab-ifan-ab-einion	6271	19	2	0	3	362	15	1	51	41
 en/people/dafydd-ab-owain-gwynedd	10966	30	0	0	7	464	16	1	52	60
@@ -6083,7 +6083,7 @@ en/people/dafydd-ap-gruffudd	11919	45	0	0	7	497	82	1	57	62
 en/people/dafydd-ap-gwilym	6278	38	0	0	5	254	37	1	30	33
 en/people/dafydd-ap-llywelyn	9460	44	1	0	10	320	74	1	38	38
 en/people/dafydd-benfras	8159	31	2	0	9	329	17	1	44	36
-en/people/dafydd-ddu-eryri	6034	23	0	0	3	221	15	1	51	12
+en/people/dafydd-ddu-eryri	8031	23	0	0	3	300	18	1	61	21
 en/people/dafydd-elis-thomas	4569	22	1	0	1	289	16	1	28	42
 en/people/dafydd-gam	7738	32	2	0	9	322	21	1	53	31
 en/people/dafydd-iwan	7119	29	1	0	1	437	30	1	49	59
@@ -6092,8 +6092,8 @@ en/people/dafydd-nanmor	5724	25	1	0	7	221	18	1	41	18
 en/people/dafydd-wigley	4031	21	0	0	1	270	17	1	29	35
 en/people/dai-rees	3355	22	0	0	1	131	18	1	20	13
 en/people/daniel-james-gwyrosydd	7963	24	1	0	1	455	17	1	42	68
-en/people/daniel-owen	3424	23	0	0	1	132	26	1	23	11
-en/people/daniel-rowland	5099	26	0	0	4	210	22	1	26	24
+en/people/daniel-owen	5329	25	0	0	1	213	29	1	42	16
+en/people/daniel-rowland	7338	27	0	0	4	345	26	1	54	33
 en/people/dannie-abse	3405	22	0	0	1	180	16	1	20	25
 en/people/david-brunt	2900	19	0	0	1	121	16	1	26	8
 en/people/david-davies-llandinam	4296	31	0	0	3	136	25	1	17	16

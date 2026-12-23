@@ -81,6 +81,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 
 ## New skills
 
+- **Checker cut a line, build says "source X gone"** (23 Dec 2026): when a second check removes the only sentence citing an old key, add that key to another sentence the same source backs (e.g. `b3b-wcd-cyngen` on Nest marrying Merfyn) instead of an approval line.
 Added 22–23 Dec (full text archive lines 3793–3858):
 - Guards (`python3 tools/test_source_checks.py`, `tools/test_publish_checks.py`): one source name = one source (`src/source_checks.py`); event addresses fixed in `src/event_addresses.tsv`; a top-up for a woven page must be woven in (`src/five.py woven …`, `src/woven_topups.tsv`); In Brief places need `src/place_country.tsv`; multi-volume books `VOLUMES` (`src/booklinks.py`); future What's New lines wait (`WAITING`).
 - Keep-info: checks every saved row in `src/page_keep.tsv`; a "source gone" can be the same URL under another key (reuse the old cite key); a right cut needs an exact line in `src/page_keep_ok.txt`. Guarded old texts: compare dumps and ask Ifan before changing.
