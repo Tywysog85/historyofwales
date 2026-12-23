@@ -374,6 +374,7 @@ LONG["bryn-euryn"] = dict(
         "near Colwyn Bay.[[cite:bre-lloyd-ednyfed]] His second wife was Gwenllian, daughter of the Lord Rhys of Deheubarth, "
         "so that in his household the royal blood of north and south Wales met.[[cite:bre-lloyd-ednyfed,bre-dwb-ednyfed]]",
         "-> person-ednyfed-fychan.html | Ednyfed Fychan, seneschal of Gwynedd",
+        "-> person-gwenllian-ferch-rhys.html | Gwenllian ferch Rhys, his wife",
         "-> person-llywelyn-fawr.html | Llywelyn the Great, the prince he served",
         "## Llys Euryn, the Seneschal’s Court",
         "At the northern foot of Bryn Euryn stand the ruins of Llys Euryn. Welsh tradition holds that this was where Ednyfed "
@@ -564,6 +565,7 @@ LONG["bryn-euryn"] = dict(
         "Colwyn.[[cite:bre-lloyd-ednyfed]] Ei ail wraig oedd Gwenllian, merch yr Arglwydd Rhys o Ddeheubarth, fel bod gwaed "
         "brenhinol gogledd a de Cymru yn cyfarfod yn ei aelwyd.[[cite:bre-lloyd-ednyfed,bre-dwb-ednyfed]]",
         "-> person-ednyfed-fychan.html | Ednyfed Fychan, distain Gwynedd",
+        "-> person-gwenllian-ferch-rhys.html | Gwenllian ferch Rhys, ei wraig",
         "-> person-llywelyn-fawr.html | Llywelyn Fawr, y tywysog a wasanaethodd",
         "## Llys Euryn, Llys y Distain",
         "Wrth droed gogleddol Bryn Euryn saif adfeilion Llys Euryn. Yn ôl traddodiad Cymreig, yma y cododd Ednyfed gartref "

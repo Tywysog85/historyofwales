@@ -17,7 +17,7 @@ SETS = [
     ("deheubarth", "The house of Dinefwr", "Tŷ Dinefwr",
      "The rulers of Deheubarth, the great kingdom of the south-west.",
      "Rheolwyr Deheubarth, teyrnas fawr y de-orllewin.",
-     ["person:hywel-dda", "person:maredudd-ab-owain", "person:rhys-ap-tewdwr", "person:nest", "person:gwenllian", "person:yr-arglwydd-rhys", "person:gerallt-gymro"]),
+     ["person:hywel-dda", "person:maredudd-ab-owain", "person:rhys-ap-tewdwr", "person:nest", "person:gwenllian", "person:yr-arglwydd-rhys", "person:gwenllian-ferch-rhys", "person:gerallt-gymro"]),
     ("powys", "The house of Powys", "Tŷ Powys",
      "The kings and princes of Powys, and the heir of Powys who rose for all Wales.",
      "Brenhinoedd a thywysogion Powys, ac etifedd Powys a gododd dros Gymru gyfan.",

@@ -90,15 +90,9 @@ texts/phylip-englynion-rhys-ieuanc
 texts/phylip-llanbadarn
 texts/phylip-marwnad-rhys-ieuanc
 texts/phylip-rhys-gryg
-texts/prydydd-moch-arwyrain-rhodri-2
-texts/prydydd-moch-bygwth-gruffudd
 texts/prydydd-moch-canu-dafydd
 texts/prydydd-moch-canu-i-dduw
 texts/prydydd-moch-canu-mawr
-texts/prydydd-moch-englynion-llywelyn
-texts/prydydd-moch-gwenllian
-texts/prydydd-moch-llywelyn-duw-ren
-texts/prydydd-moch-rhodri-antyrron
 texts/prydydd-moch-rhys-gryg
 texts/red-awstin
 texts/red-cronicl
@@ -115,6 +109,7 @@ visit/brecon
 visit/cardiff
 visit/ceredigion
 visit/eryri
+visit/llangollen
 visit/llyn
 visit/maldwyn
 visit/meirionnydd
@@ -122,4 +117,3 @@ visit/mon
 visit/stdavids
 visit/teifi
 visit/tywi
-visit/llangollen

@@ -1,0 +1,42 @@
+# -*- coding: utf-8 -*-
+"""Question-and-answer sets, batch sd15b (23 December 2026): Daniel Rowland of Llangeitho and Dafydd Ddu Eryri,
+in English and Cymraeg."""
+
+FAQ = {
+    "person-daniel-rowland.html": [
+        ("Why did thousands go to Llangeitho?",
+         "To hear Daniel Rowland preach. On Communion Sunday thousands came from every part of Wales, so that for many years Llangeitho was the Mecca of the Welsh Methodists. In 1743 George Whitefield said he had seen perhaps ten thousand there at seven in the morning, crying ‘Gogoniant!’ and ‘Bendith!’.",
+         "Pam yr âi miloedd i Langeitho?",
+         "I glywed Daniel Rowland yn pregethu. Ar Sul y Cymun deuai miloedd o bob rhan o Gymru, fel mai Llangeitho am flynyddoedd lawer oedd Mecca’r Methodistiaid Cymreig. Yn 1743 dywedodd George Whitefield iddo weld efallai ddeng mil yno am saith y bore, yn gweiddi ‘Gogoniant!’ a ‘Bendith!’."),
+        ("What happened at Llangeitho in 1762?",
+         "A revival broke out on the day William Williams of Pantycelyn brought his new hymn book, Caniadau y rhai sydd ar y Môr o Wydr, to Llangeitho. It was a revival of singing and rejoicing, with whole nights spent in praise, and Rowland agreed with Williams’s defence of it.",
+         "Beth a ddigwyddodd yn Llangeitho yn 1762?",
+         "Torrodd diwygiad allan ar y diwrnod y daeth William Williams Pantycelyn â’i lyfr emynau newydd, Caniadau y rhai sydd ar y Môr o Wydr, i Langeitho. Diwygiad o ganu a gorfoleddu ydoedd, gyda nosweithiau cyfan mewn mawl, a chytunai Rowland ag amddiffyniad Williams ohono."),
+        ("Why did Rowland build his own chapel?",
+         "He built a first chapel in 1760 while still curate. About 1763 the Church took away his curacy, so in 1764 he built a larger meeting-house, the New Church, 45 feet square. He stayed there with his people, though in 1769 he was offered the living of Newport in Pembrokeshire.",
+         "Pam y cododd Rowland ei gapel ei hun?",
+         "Cododd gapel cyntaf yn 1760 ac yntau’n gurad o hyd. Tua 1763 cymerodd yr Eglwys ei guradiaeth oddi arno, felly yn 1764 cododd dŷ cwrdd mwy, yr Eglwys Newydd, 45 troedfedd sgwâr. Arhosodd yno gyda’i bobl, er iddo gael cynnig bywoliaeth Trefdraeth yn Sir Benfro yn 1769."),
+        ("How is Daniel Rowland remembered at Llangeitho?",
+         "In front of Capel Gwynfil stands a near life-size white marble statue of him, made in 1883 by Edward Griffiths of Chester at a cost of £600. In 1913 the Calvinistic Methodists held their Summer Association at Llangeitho to mark two hundred years since his birth.",
+         "Sut y cofir Daniel Rowland yn Llangeitho?",
+         "O flaen Capel Gwynfil saif cerflun marmor gwyn ohono, bron yn faint llawn, a wnaed yn 1883 gan Edward Griffiths o Gaer am £600. Yn 1913 cynhaliodd y Methodistiaid Calfinaidd eu Cymdeithasfa Haf yn Llangeitho i nodi dau gan mlynedd ers ei eni."),
+    ],
+    "person-dafydd-ddu-eryri.html": [
+        ("Who was Dafydd Ddu Eryri?",
+         "David Thomas (1759–1822), a weaver’s son from Waunfawr in Caernarfonshire, who became the teacher of a whole generation of poets. He was a schoolmaster from 1787, won the Gwyneddigion’s medals and ran their eisteddfodau in the north.",
+         "Pwy oedd Dafydd Ddu Eryri?",
+         "David Thomas (1759–1822), mab i wehydd o’r Waunfawr yn Sir Gaernarfon, a ddaeth yn athro cenhedlaeth gyfan o feirdd. Bu’n ysgolfeistr o 1787, enillodd fedalau’r Gwyneddigion a threfnodd eu heisteddfodau yn y gogledd."),
+        ("What happened at Betws Bach in 1784?",
+         "At the end of the winter of 1783 to 1784 Dafydd wrote a poem inviting the poets of the district to meet at Betws Bach on Lady Day. Hywel Eryri, William Bifan, Siôn Caeronwy, Siân Parry and others came, and it was the first of a series of meetings where he taught the rules of Welsh poetry to his ‘chicks’.",
+         "Beth a ddigwyddodd yn y Betws Bach yn 1784?",
+         "Ar ddiwedd gaeaf 1783 i 1784 canodd Dafydd gân yn gwahodd prydyddion y fro i gyfarfod yn y Betws Bach Noswyl Fair. Daeth Hywel Eryri, William Bifan, Siôn Caeronwy, Siân Parri ac eraill, a dyna’r cyntaf o gyfres o gyfarfodydd lle dysgai reolau barddoniaeth Gymraeg i’w ‘gywion’."),
+        ("Why does his scheme of cynghanedd matter?",
+         "He was the surest authority of his generation on the strict metres. Bardd Nantglyn printed the rules of prosody Dafydd had drawn up at the end of his grammar, Ieithiadur, in 1808, and Sir John Morris-Jones held that this scheme was the basis of all that was written on cynghanedd in the nineteenth century.",
+         "Pam y mae ei drefn ar y gynghanedd yn bwysig?",
+         "Ef oedd yr awdurdod sicraf yn ei genhedlaeth ar y mesurau caeth. Argraffodd Bardd Nantglyn y rheolau cerdd dafod a luniodd Dafydd ar ddiwedd ei ramadeg, Ieithiadur, yn 1808, a barnai Syr John Morris-Jones mai’r drefn hon oedd sail popeth a ysgrifennwyd ar y gynghanedd yn y bedwaredd ganrif ar bymtheg."),
+        ("How did Dafydd Ddu die?",
+         "He spent his last year at Fron Olau, Llanrug. Coming home from Bangor after visiting friends, he slipped while crossing the river Cegin near Bach Riffri and was found drowned on 30 March 1822. He was buried in the churchyard of Llanfihangel at Llanrug, where his friends set up a tombstone.",
+         "Sut y bu farw Dafydd Ddu?",
+         "Treuliodd ei flwyddyn olaf yn y Fron Olau, Llanrug. Wrth ddychwelyd o Fangor wedi ymweld â chyfeillion, llithrodd wrth groesi afon Cegin ger Bach Riffri a chafwyd ef wedi boddi ar 30 Mawrth 1822. Fe’i claddwyd ym mynwent Llanfihangel yn Llanrug, lle gosododd ei gyfeillion gofadail."),
+    ],
+}
