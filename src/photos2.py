@@ -316,7 +316,7 @@ PERSON_PHOTOS_MORE = {
  'rhydderch-hael': ('Clochoderick_Logan_stone.JPG', 'Clochoderick, the great stone said to mark Rhydderch’s grave', 'Clochoderick, y maen mawr y dywedir ei fod yn nodi bedd Rhydderch', 'Roger Griffith, Public domain'),
  'owain-ab-urien': ('Burne-Jones,_Edward_Owain-departs-from-landine.jpg', 'Owain leaves the Lady of the Fountain, by Edward Burne-Jones', 'Owain yn gadael Iarlles y Ffynnon, gan Edward Burne-Jones', 'Edward Burne-Jones, Public domain'),
  'myrddin': ('Merlin_and_St_Kentigern,_Stobo_Kirk.JPG', 'Myrddin and St Kentigern in stained glass at Stobo Kirk', 'Myrddin a Sant Cyndeyrn mewn gwydr lliw yn Eglwys Stobo', 'Roger Griffith, Public domain'),
- 'llywarch-hen': ('Gwen_by_the_Llawen_kept_watch_last_night.jpg', '‘Gwen by the Llawen kept watch last night’, a print by Shirley Jones from his poems', '‘Gwen wrth Lawen ydd wylwys neithiwyr’, print gan Shirley Jones o’i gerddi', 'Shirley Jones, CC BY-SA 4.0'),
+ 'llywarch-hen': ('Gwen_by_the_Llawen_kept_watch_last_night.jpg', '‘Gwen by the Llawen kept watch last night’, a print by Shirley Jones from the poems of Llywarch Hen', '‘Gwen wrth Lawen ydd wylwys neithiwyr’, print gan Shirley Jones o gerddi Llywarch Hen', 'Shirley Jones, CC BY-SA 4.0'),
  'uthr-bendragon': ('History_of_the_Kings_(f.72)_Uthr_Bendragon.jpg', 'Uthr Bendragon in a medieval Welsh manuscript of the History of the Kings', 'Uthr Bendragon mewn llawysgrif Gymraeg ganoloesol o Hanes y Brenhinedd', 'CC0'),
  'eigr': ('Uther_and_Igraine.jpg', 'Uthr and Eigr, by W. T. Benda', 'Uthr ac Eigr, gan W. T. Benda', 'W. T. Benda, Public domain'),
  'gwenhwyfar': ('Queen_Guinevere_by_James_Archer.jpg', 'Gwenhwyfar, painted by James Archer', 'Gwenhwyfar, gan James Archer', 'James Archer, Public domain'),
