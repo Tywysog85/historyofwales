@@ -19,7 +19,7 @@ FAQ = {
         ("When did Fishguard Harbour open?",
          "The Great Western Railway took over the line in 1898, and the new harbour opened in 1906, when the Irish boats moved here from Neyland. Atlantic liners such as the Mauretania called, and passengers took a special train to London, 262 miles away, in under five hours.",
          "Pryd yr agorodd Harbwr Abergwaun?",
-         "Cymerodd Rheilffordd y Great Western  y lein drosodd yn 1898, ac agorodd yr harbwr newydd yn 1906, pan symudodd llongau Iwerddon yma o Neyland. Galwai llongau mawr yr Iwerydd fel y Mauretania, a châi teithwyr drên arbennig i Lundain, 262 milltir i ffwrdd, mewn llai na phum awr."),
+         "Cymerodd Rheilffordd y Great Western y lein drosodd yn 1898, ac agorodd yr harbwr newydd yn 1906, pan symudodd llongau Iwerddon yma o Neyland. Galwai llongau mawr yr Iwerydd fel y Mauretania, a châi teithwyr drên arbennig i Lundain, 262 milltir i ffwrdd, mewn llai na phum awr."),
     ],
     "town-pontrhydfendigaid.html": [
         ("What does Pontrhydfendigaid mean?",

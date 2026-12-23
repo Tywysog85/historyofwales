@@ -64,7 +64,7 @@ TITLE = "Mancot: The Roman Village of the Brooch Makers"
 TITLE_CY = "Mancot: Pentref Rhufeinig y Gwneuthurwyr Tlysau"
 
 P_EN = _own([
-    "In the winter of 2025 the people of Mancot, near Hawarden in Flintshire, saw archaeologists at work on a building site beside Gladstone Way, and began to wonder aloud what they had found.[[dee]] The answer came the next November. Under the fields where 300 new homes were to stand lay a village that nobody had known about, nearly two thousand years old, whose people had made bright brooches in bronze and enamel, probably for both their neighbours and  the great Roman fortress across the river plain.[[hen]]",
+    "In the winter of 2025 the people of Mancot, near Hawarden in Flintshire, saw archaeologists at work on a building site beside Gladstone Way, and began to wonder aloud what they had found.[[dee]] The answer came the next November. Under the fields where 300 new homes were to stand lay a village that nobody had known about, nearly two thousand years old, whose people had made bright brooches in bronze and enamel, probably for both their neighbours and the great Roman fortress across the river plain.[[hen]]",
     "No chronicle mentions the place. We do not know what it was called. But its ditches, its houses and its small lost treasures tell a proud story of the Britons of the north-east, who went on living on their own land after Rome had come, and who made something beautiful there.",
     "|| What | A Romano-British village of houses and workshops, where brooches were made",
     "|| When | From about 2,000 years ago, perhaps from the end of the Iron Age, into the third century AD and later",

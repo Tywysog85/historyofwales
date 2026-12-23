@@ -237,8 +237,8 @@ WIRE = {
    subjects=["war", "britons"], dwb=[],
    refs=[
    (_W, "J. M. E. Lloyd", "Wanten, or Wanton Dyke; with some remarks on Upper and Lower ‘Short Dykes’", "Archaeologia Cambrensis, sixth series, volume 1 (1901), pages 279–298 (Internet Archive)",
-    "The first account of Wanten Dyke, traced with the farmers of Kerry, and of the Short Ditches from dingle to dingle.",
-    "Yr hanes cyntaf o Glawdd Wanten, a ddilynwyd gyda ffermwyr Ceri, ac o’r Ffosydd Byr o gwm i gwm.",
+    "The first full account of Wanten Dyke, traced with the farmers of Kerry, and of the Short Ditches from dingle to dingle.",
+    "Yr hanes llawn cyntaf o Glawdd Wanten, a ddilynwyd gyda ffermwyr Ceri, ac o’r Ffosydd Byr o gwm i gwm.",
     _AC01),
    (_W, "Cadw", "Wantyn Dyke (MG208)", "Scheduled Monuments – Full Report",
     "The scheduled course, form and dating of the dyke.",

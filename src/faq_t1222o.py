@@ -5,7 +5,7 @@ English and Cymraeg."""
 FAQ = {
     "town-menai-bridge.html": [
         ("What does the name Porthaethwy mean?",
-         "Porthaethwy joins porth, a port or landing place, to the name of the Daethwy, the old people of this corner of Môn: the port of the Daethwy. It is still the town’s name in Cymraeg; the English name Porthaethwy came into use only many years after Telford’s bridge was finished.",
+         "The name Porthaethwy joins porth, a port or landing place, to the name of the Daethwy, the old people of this corner of Môn: the port of the Daethwy. It is still the town’s name in Cymraeg; the English name Menai Bridge came into use only many years after Telford’s bridge was finished.",
          "Beth yw ystyr yr enw Porthaethwy?",
          "Mae Porthaethwy’n cyplysu porth, man glanio, ag enw’r Daethwy, hen bobl y gornel hon o Fôn: porth y Daethwy. Dyma enw’r dref yn Gymraeg o hyd; dim ond flynyddoedd lawer wedi gorffen pont Telford y daeth yr enw Saesneg Menai Bridge i arfer."),
         ("Who was Tysilio, and how old is his church?",
