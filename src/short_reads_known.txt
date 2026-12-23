@@ -2,7 +2,6 @@
 # for these; the build takes each one off by itself once it reaches five minutes. Never add pages here.
 books/myvyrian
 texts/awdl-cymryd-crefydd
-texts/baglawg-byddin
 texts/benfras-cynnydd-llywelyn
 texts/benfras-englynion-angau
 texts/benfras-gwr-a-wnaeth
@@ -14,7 +13,6 @@ texts/benfras-marwnad-llywelyn
 texts/benfras-marwnad-tri
 texts/benfras-moliant-llywelyn
 texts/benfras-saesneg
-texts/bid-goch-crib-ceiliog
 texts/bleddyn-dafydd-ap-gruffudd
 texts/bleddyn-dafydd-ap-gruffudd-powys
 texts/bleddyn-dafydd-benfras
@@ -29,18 +27,13 @@ texts/bleddyn-owain-goch
 texts/bleddyn-rhys-ap-maredudd
 texts/bleddyn-tri-meib-gruffudd
 texts/breiniau-gwyr-powys
-texts/breuddwyd-gwalchmai
 texts/canu-dewi
 texts/canu-tysilio
 texts/claddu-ithel
 texts/clywaid
-texts/cynddelw-amryson
-texts/cynddelw-arwyrain-madog
 texts/cynddelw-arwyrain-owain-fychan
-texts/cynddelw-awdl-owain-fychan
 texts/cynddelw-canu-i-dduw
 texts/cynddelw-cledd-rhirid
-texts/cynddelw-corn-llywelyn
 texts/cynddelw-cylch-llywelyn
 texts/cynddelw-dadolwch-rhys
 texts/cynddelw-dygynnelw
@@ -58,7 +51,6 @@ texts/cynddelw-llywelyn
 texts/cynddelw-marwnad-bleddyn
 texts/cynddelw-marwnad-iorwerth-goch
 texts/cynddelw-marwnad-ithel
-texts/cynddelw-marwnad-owain-fychan
 texts/cynddelw-marwnad-rhirid
 texts/cynddelw-meibion-dwywg
 texts/cynddelw-mynach
@@ -68,9 +60,7 @@ texts/cynddelw-owain-diachor
 texts/cynddelw-owain-einion
 texts/cynddelw-rhys-ap-gruffudd
 texts/cynddelw-tarw-talgarth
-texts/cynddelw-teulu-madog
 texts/cynddelw-teulu-owain-gwynedd
-texts/cynddelw-tri-englyn-madog
 texts/cynddelw-un-arglwydd
 texts/daniel-marwnad-owain
 texts/deus-duw
@@ -97,20 +87,11 @@ texts/elidir-jerusalem
 texts/elidir-mawr-o-wr
 texts/elidir-rhodri-ab-owain
 texts/glasynys
-texts/gnawd-gwynt
 texts/gosymddaith-llefoed
 texts/graves
 texts/gruffudd-ap-gwrgenau-englynion
 texts/gruffudd-ap-gwrgenau-gruffudd-ap-cynan
-texts/gwalchmai-arwyrain-madog
-texts/gwalchmai-dafydd
-texts/gwalchmai-efa
 texts/gwalchmai-marwnad-madog
-texts/gwalchmai-o-hil-eneas
-texts/gwalchmai-o-hil-gruffudd
-texts/gwalchmai-o-hil-iago
-texts/gwalchmai-o-hil-rhun
-texts/gwalchmai-rhodri
 texts/gwelygorddau-powys
 texts/gwernen-englynion
 texts/gwgon-brydydd-llywelyn
@@ -135,7 +116,6 @@ texts/llygad-gwr-deirawdl
 texts/llygad-gwr-gruffudd-maelor
 texts/llygad-gwr-hywel-ap-madog
 texts/llygad-gwr-llywelyn-maelor
-texts/llynges-fon
 texts/llywelyn-fardd-brawd
 texts/llywelyn-fardd-llywelyn
 texts/llywelyn-fardd-owain-fychan
@@ -151,9 +131,6 @@ texts/meilir-moliant-i-dduw
 texts/meilir-oedaf-oed
 texts/meilir-reen-riedauc
 texts/meilyr-gruffudd
-texts/meilyr-mynydd-carn
-texts/mochdaw-byd
-texts/mor-yw-gwael-gweled
 texts/owain-cyfeiliog-cylch
 texts/pb-maredudd-aestromrut
 texts/pb-maredudd-fragment

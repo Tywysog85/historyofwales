@@ -175,10 +175,10 @@ TEXTS = [
          sumEn="The famous horses of the Island of Britain and the heroes who rode them, kept in threes in the Black Book of Carmarthen.",
          sumCy="Meirch enwog Ynys Prydain a’r arwyr a’u marchogodd, wedi’u cadw fesul tri yn Llyfr Du Caerfyrddin.",
          kept=("The Black Book of Carmarthen, Peniarth MS 16 and the Red Book of Hergest", "Llyfr Du Caerfyrddin, Llawysgrif Peniarth 16 a Llyfr Coch Hergest"), pic="p:owain-ab-urien"),
-    dict(id="knights", en="The twenty-four knights of Arthur’s court", cy="Pedwar marchog ar hugain llys Arthur", date="Written down about 1455", dateCy="Ysgrifennwyd tua 1455", era="medieval",
+    dict(id="knights", en="The twenty-four knights of Arthur’s court", cy="Pedwar marchog ar hugain llys Arthur", date="Copied in the later fifteenth century", dateCy="Copïwyd yn ail hanner y bymthegfed ganrif", era="medieval",
          sumEn="Eight triads of Arthur’s knights, each three famous for one gift: the golden-tongued, the knights of battle, the enchanters, the just and the counsellors.",
          sumCy="Wyth triawd o farchogion Arthur, pob tri’n enwog am un ddawn: y tafodau aur, marchogion y gad, y lledrithwyr, y cyfiawn a’r cynghorwyr.",
-         kept=("A manuscript of Gutun Owain, about 1455, and later copies", "Llawysgrif Gutun Owain, tua 1455, a chopïau diweddarach"), pic="p:gwalchmai"),
+         kept=("A manuscript of Gutun Owain, second half of the fifteenth century, and later copies", "Llawysgrif Gutun Owain, ail hanner y bymthegfed ganrif, a chopïau diweddarach"), pic="p:gwalchmai"),
 ]
 
 PAGES = {}
@@ -288,10 +288,10 @@ PAGES["graves"] = dict(pEn=[
 PAGES["cynddylan"] = dict(pEn=[
     "|| Made | about 655, soon after the death of Cynddylan",
     "|| Copied | about 1631–34 by John Davies of Mallwyd, in NLW MS 4973",
-    "|| Form | an awdl of about seventy lines, each stanza ending with the same lament",
+    "|| Form | an awdl of approximately seventy lines with a recurring lament",
     "Cynddylan son of Cyndrwyn was a king in Powys in the seventh century, the brother of Heledd whose grief is the heart of the Songs of Heledd. This elegy is a different and older poem, made in Cynddylan’s own seventh century, before the Songs of Heledd, which puts it among the very oldest poems in Welsh.[[cite:g83-wcd-cynddylan,g10-nation-heledd]]",
     "## The refrain",
-    "Every stanza opens with the cry Mawredd gyminedd!, ‘greatness in battle!’, and ends with the same vow of mourning, so that the poem rises and falls like a funeral song.[[cite:wt-km-cynddylan]]",
+    "The recurring cry Mawredd gyminedd!, ‘greatness in battle!’, and the repeated vow of mourning give the poem the rise and fall of a funeral song.[[cite:wt-km-cynddylan]]",
     "!! cynddylan-oak",
     "## The sons of Cyndrwyn",
     "The poet names Cynddylan’s brothers, Rhiau, Rhirid, Rhiosedd and Rhygyfarch, and remembers their deeds: cattle driven home from the valley of the Taf, campaigns beyond the river Tern, and a great raid before Caer Lwytgoed, Lichfield, where Morial carried off fifteen hundred cattle and eighty horses with their harness. The poem shows Cynddylan as an ally of Penda, king of Mercia, and it is sung for a king of Dogfeiling in Gwynedd, which tells us how the kingdoms of the Britons stood together.[[cite:wt-km-cynddylan,g83-wcd-cynddylan]]",
@@ -301,10 +301,10 @@ PAGES["cynddylan"] = dict(pEn=[
 ], pCy=[
     "|| Lluniwyd | tua 655, yn fuan ar ôl marw Cynddylan",
     "|| Copïwyd | tua 1631–34 gan John Davies o Fallwyd, yn Llawysgrif LlGC 4973",
-    "|| Ffurf | awdl o tua saith deg llinell, pob pennill yn gorffen â’r un cwynfan",
+    "|| Ffurf | awdl o tua saith deg llinell gyda chwynfan a ailadroddir",
     "Roedd Cynddylan fab Cyndrwyn yn frenin ym Mhowys yn y seithfed ganrif, yn frawd i Heledd y mae ei galar yn galon Canu Heledd. Cerdd wahanol a hŷn yw’r farwnad hon, a luniwyd yn seithfed ganrif Cynddylan ei hun, cyn Canu Heledd, sy’n ei gosod ymhlith y cerddi hynaf un yn Gymraeg.[[cite:g83-wcd-cynddylan,g10-nation-heledd]]",
     "## Y byrdwn",
-    "Mae pob pennill yn agor â’r gri Mawredd gyminedd! ac yn gorffen â’r un adduned o alar, fel bod y gerdd yn codi ac yn disgyn fel cân angladd.[[cite:wt-km-cynddylan]]",
+    "Mae’r gri gyson Mawredd gyminedd! a’r adduned o alar a ailadroddir yn rhoi i’r gerdd rythm cân angladd.[[cite:wt-km-cynddylan]]",
     "!! cynddylan-oak",
     "## Meibion Cyndrwyn",
     "Mae’r bardd yn enwi brodyr Cynddylan, Rhiau, Rhirid, Rhiosedd a Rhygyfarch, ac yn cofio eu gwrhydri: gwartheg wedi’u gyrru adref o ddyffryn Taf, ymgyrchoedd tu hwnt i afon Tren, a chyrch mawr o flaen Caer Lwytgoed, lle dygodd Morial bymtheg cant o wartheg a phedwar ugain o feirch a’u harnais. Mae’r gerdd yn dangos Cynddylan yn gynghreiriad i Penda, brenin Mersia, ac fe’i cenir i frenin Dogfeiling yng Ngwynedd, sy’n dweud wrthym sut y safai teyrnasoedd y Brythoniaid gyda’i gilydd.[[cite:wt-km-cynddylan,g83-wcd-cynddylan]]",
@@ -396,7 +396,7 @@ PAGES["horses"] = dict(pEn=[
 ], people=["owain-ab-urien", "gwalchmai", "cai", "rhydderch-hael", "elidir-mwynfawr"], links=[("book-black.html", "The Black Book of Carmarthen", "Llyfr Du Caerfyrddin"), ("triads.html", "The Welsh Triads", "Trioedd Ynys Prydain"), ("text-knights.html", "The twenty-four knights of Arthur’s court", "Pedwar marchog ar hugain llys Arthur")])
 
 PAGES["knights"] = dict(pEn=[
-    "|| Written down | about 1455 by the poet Gutun Owain, and copied many times after",
+    "|| Written down | by the poet Gutun Owain in the second half of the fifteenth century, and copied many times after",
     "|| Form | eight triads, three knights in each",
     "|| Edited | by Rachel Bromwich, in Trioedd Ynys Prydein",
     "‘Twenty-four knights were in Arthur’s court, dwelling there always, and each had a gift beyond other men.’ So begins this list. It brings together heroes of the old Welsh stories, such as Peredur, with Galath and Bwrt, knights from the romances of the Holy Grail.[[cite:wt-mj-knights]]",
@@ -412,7 +412,7 @@ PAGES["knights"] = dict(pEn=[
     "## Arthur’s weapons",
     "The list ends by naming the holy weapons God had given Arthur: Rhongomiant his spear, Caledfwlch his sword and Carnwennan his dagger. With them, and with the faith and hope he had in his men, Arthur triumphed in every land.[[cite:wt-mj-knights]]",
 ], pCy=[
-    "|| Ysgrifennwyd | tua 1455 gan y bardd Gutun Owain, a chopïwyd lawer gwaith wedyn",
+    "|| Ysgrifennwyd | gan y bardd Gutun Owain yn ail hanner y bymthegfed ganrif, a chopïwyd lawer gwaith wedyn",
     "|| Ffurf | wyth triawd, tri marchog ym mhob un",
     "|| Golygwyd | gan Rachel Bromwich, yn Trioedd Ynys Prydein",
     "‘Pedwar marchog ar hugain oedd yn llys Arthur, yn trigo yno bob amser, a chan bob un ddawn y tu hwnt i ddynion eraill.’ Felly mae’r rhestr hon yn dechrau. Mae’n dwyn ynghyd arwyr yr hen chwedlau Cymraeg, megis Peredur, â Galath a Bwrt, marchogion o ramantau’r Greal Sanctaidd.[[cite:wt-mj-knights]]",

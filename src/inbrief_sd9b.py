@@ -1,0 +1,16 @@
+# -*- coding: utf-8 -*-
+"""In Brief boxes for two pages grown to ten minutes on 23 December 2026 (batch sd9b): Thomas Price (Carnhuanawc)
+and Sir Carbery Pryse of Gogerddan."""
+
+BRIEF = {
+    "person-carnhuanawc.html": dict(
+        en="Thomas Price, Carnhuanawc, was born on 2 October 1787 at Pencaerelin near Builth and drew most of the pictures for the second volume of Theophilus Jones’s History of Brecknockshire while still a schoolboy at Brecon. Vicar of Llanfihangel Cwm-du from 1825, he rebuilt its church in 1831–33 and set the early medieval Catacus stone into its wall. He wrote Hanes Cymru (1836–1842), fought for Cymraeg in schools and churches, kept the triple harp alive, helped bring the Scriptures to the Bretons and was Lady Charlotte Guest’s chief helper with the Mabinogion. He died on 7 November 1848 and lies at Cwm-du.",
+        cy="Ganed Thomas Price, Carnhuanawc, ar 2 Hydref 1787 ym Mhencaerelin ger Llanfair-ym-Muallt, a thynnodd y rhan fwyaf o’r lluniau i ail gyfrol History of Brecknockshire Theophilus Jones pan oedd yn dal yn fachgen ysgol yn Aberhonddu. Yn ficer Llanfihangel Cwm-du o 1825, ailgododd yr eglwys yn 1831–33 a gosod carreg Catawg o’r Oesoedd Canol cynnar yn ei mur. Ysgrifennodd Hanes Cymru (1836–1842), ymladdodd dros y Gymraeg yn yr ysgolion a’r eglwysi, cadwodd y delyn deires yn fyw, helpodd ddwyn yr Ysgrythurau i’r Llydawyr a bu’n brif gynorthwywr i’r Arglwyddes Charlotte Guest gyda’r Mabinogion. Bu farw ar 7 Tachwedd 1848 ac mae’n gorwedd yng Nghwm-du.",
+        about=dict(jobTitle="Vicar, historian and antiquary", events=[("Becomes vicar of Llanfihangel Cwm-du", "1825", "Cwm-du"), ("Rebuilds the church of St Michael, Cwm-du", "1831", "Cwm-du"), ("Hanes Cymru published in fourteen parts", "1836", "Wales")],
+                   alternateName=["Carnhuanawc", "Thomas Price"], homeLocation=["Cwm-du", "Crickhowell"])),
+    "person-carbery-pryse.html": dict(
+        en="Sir Carbery Pryse of Gogerddan, near Aberystwyth, became the fourth baronet in 1682. On or about 10 March 1690 a vein of lead rich in silver was found on his land at Esgair Hir, and when the Society of Mines Royal claimed it he fought them in the courts. The Royal Mines Act of 1693 let every owner of a mine in Wales work his own lead and copper, the Crown keeping only the right to buy the ore. The mines became famous as the Welsh Potosi. He died unmarried in 1694, and the mines passed to Sir Humphrey Mackworth’s Company of Mine Adventurers.",
+        cy="Daeth Syr Carbery Pryse o Ogerddan, ger Aberystwyth, yn bedwerydd barwnig yn 1682. Ar neu tua 10 Mawrth 1690 cafwyd gwythïen o blwm cyfoethog mewn arian ar ei dir yn Esgair Hir, a phan hawliodd Cymdeithas y Mwynfeydd Brenhinol hi ymladdodd yn eu herbyn yn y llysoedd. Rhoddodd Deddf y Mwynfeydd Brenhinol 1693 hawl i bob perchennog mwynfa yng Nghymru weithio’i blwm a’i gopr ei hun, gyda’r Goron yn cadw’r hawl i brynu’r mwyn yn unig. Daeth y mwynfeydd yn enwog fel Potosí Cymru. Bu farw’n ddibriod yn 1694, ac aeth y mwynfeydd i Gwmni’r Mentrwyr Mwyn Syr Humphrey Mackworth.",
+        about=dict(jobTitle="Fourth baronet of Gogerddan", events=[("Lead found at Esgair Hir", "1690-03-10", "Esgair Hir"), ("Royal Mines Act frees the mines of Wales", "1693", "London")],
+                   alternateName=["Carbery Pryse"], homeLocation=["Gogerddan"])),
+}
