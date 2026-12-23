@@ -464,6 +464,12 @@ EXTRA = {
            "The effigy of William Marshal, Earl of Pembroke, in the Temple Church, London", "Delw William Marshal, Iarll Penfro, yn Eglwys y Deml, Llundain"),
     "Llyfrgell Sant Deiniol and Gladstone's Library Hawarden Penarlâg 10.JPG": ("Llywelyn2000", "CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0/",
            "Gladstone’s Library, Hawarden, in its red sandstone", "Llyfrgell Gladstone, Penarlâg, yn ei thywodfaen coch"),
+    "Christmas Truce 1914 IWM Q 50719.jpg": ("Harold Burge Robson, Imperial War Museums (Q 50719)", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
+           "British and German soldiers together in no man’s land during the Christmas truce of 1914", "Milwyr Prydain a’r Almaen gyda’i gilydd yn nhir neb yn ystod cadoediad Nadolig 1914"),
+    "Dan yr Ogof caves (9085).jpg": ("Nilfanion", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",
+           "The figure of a cave diver at the water’s edge in the show caves of Dan yr Ogof", "Ffigur deifiwr ogofâu ar lan y dŵr yn ogofâu arddangos Dan yr Ogof"),
+    "Hendre'r ywydd open hearth.jpg": ("Sionk", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",
+           "The open hearth of Hendre’r-ywydd Uchaf, a farmhouse from the Vale of Clwyd now at St Fagans", "Aelwyd agored Hendre’r-ywydd Uchaf, ffermdy o Ddyffryn Clwyd sydd bellach yn Sain Ffagan"),
     # The seven discoveries of 22 December 2026 (src/lr_rossett_villa.py and the six beside it, all built with src/lrkit.py)
     "Pulford Brook - geograph.org.uk - 4273300.jpg": ("Dave Dunford", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
            "Pulford Brook, beside the Roman villa at Rossett", "Nant Pulford, wrth y fila Rufeinig yn yr Orsedd"),

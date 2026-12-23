@@ -216,7 +216,7 @@ _c("f19a-lloyd2-powys", _LLOYD, "A History of Wales, vol. II, chapter XIII, ‘T
     "Welsh’, probably Gruffudd and Hywel ap Maredudd, and two castles burnt near Maelor; Ranulf of Bayeux, ‘le Meschin’, "
     "raised to the earldom of Chester in 1121; the Bruts take the standpoint of Powys throughout Henry’s reign and make "
     "merry over his alarm; in 1116 Einion ap Cadwgan and Gruffudd ap Maredudd destroyed Uchtryd’s new castle at Cymer, "
-    "where the Wnion meets the Mawddach, and Einion governed Meirionydd for Powys for seven years until his death in 1123.",
+    "where the Wnion meets the Mawddach, and Einion governed Meirionnydd for Powys for seven years until his death in 1123.",
     "Wedi marw Harri bwriwyd yr iau estron ymaith ym mhobman a daeth ysbryd newydd o fentro ac annibyniaeth dros y Cymry "
     "oll; yn 1114 arweiniodd Harri gyrch yn erbyn Gruffudd ap Cynan, wedi i’r Iarll Richard gwyno iddo groesawu deiliaid "
     "ffoëdig o Ros; gwnaeth Maredudd ap Bleddyn heddwch, ac aeth Owain ap Cadwgan i fynyddoedd y gorllewin; daeth y fyddin "
@@ -666,8 +666,8 @@ ADD["battle:henry1121"] = dict(
         "The story of the arrow comes to us from Brut y Tywysogion, and Lloyd notes that all through the reign of Henry I the Brut takes the standpoint of Powys. Its chronicler told how one of Maredudd’s young men struck the king near the heart, his mail alone saving him, and made merry over the king’s alarm.[[cite:f19a-lloyd2-powys]]",
         "William of Malmesbury, writing in England, put a different face on it: Henry, he said, was sure the shaft had come from a traitor in his own army.[[cite:f19a-lloyd2-powys]] The two accounts agree on the one thing that mattered to Powys: an arrow struck the king, and the king went home.[[cite:f19a-lloyd2-powys]]",
         "## The Defender of Powys",
-        "Maredudd’s house held firm in the years after the arrow. His nephew Einion ap Cadwgan, who stood with him in 1121, had won Meirionydd for Powys in 1116, when he and Gruffudd ap Maredudd destroyed the new castle Uchtryd ab Edwin was building at Cymer, where the Wnion meets the Mawddach. Einion governed Meirionydd for seven years, until his death in 1123.[[cite:f19a-lloyd2-powys]]",
-        "Maredudd himself outlived all the younger men of his house and died in 1132 lord of the whole land of Powys. The Welsh annals called him ‘dux Powisorum’, the leader of the men of Powys.[[cite:f19a-lloyd2-powys]]",
+        "Maredudd’s house held firm in the years after the arrow. His nephew Einion ap Cadwgan, who stood with him in 1121, had won Meirionnydd for Powys in 1116, when he and Gruffudd ap Maredudd destroyed the new castle Uchtryd ab Edwin was building at Cymer, where the Wnion meets the Mawddach. Einion governed Meirionnydd for seven years, until his death in 1123.[[cite:f19a-lloyd2-powys]]",
+        "When Maredudd himself died in 1132, the Welsh annals called him ‘dux Powisorum’, the leader of the men of Powys.[[cite:f19a-lloyd2-powys]]",
         "When King Henry died, three years later, Lloyd wrote that everywhere the foreign yoke was cast off, and that a new spirit of daring and independence seemed to seize the Cymry from one end of Wales to the other.[[cite:f19a-lloyd2-powys]]",
     ],
     cy=[
@@ -683,7 +683,7 @@ ADD["battle:henry1121"] = dict(
         "Rhoddodd William o Malmesbury, a ysgrifennai yn Lloegr, wedd wahanol ar y peth: roedd Harri, meddai, yn sicr i’r saeth ddod gan fradwr yn ei fyddin ei hun.[[cite:f19a-lloyd2-powys]] Mae’r ddau hanes yn cytuno ar yr un peth a oedd o bwys i Bowys: trawodd saeth y brenin, ac aeth y brenin adref.[[cite:f19a-lloyd2-powys]]",
         "## Amddiffynnydd Powys",
         "Safodd tŷ Maredudd yn gadarn yn y blynyddoedd wedi’r saeth. Roedd ei nai Einion ap Cadwgan, a safodd gydag ef yn 1121, wedi ennill Meirionnydd i Bowys yn 1116, pan ddinistriodd ef a Gruffudd ap Maredudd y castell newydd a godai Uchtryd ab Edwin yng Nghymer, lle cyferfydd Wnion a Mawddach. Llywodraethodd Einion Feirionnydd am saith mlynedd, hyd ei farw yn 1123.[[cite:f19a-lloyd2-powys]]",
-        "Goroesodd Maredudd ei hun holl wŷr iau ei dŷ a bu farw yn 1132 yn arglwydd holl wlad Powys. Galwodd yr annalau Cymreig ef yn ‘dux Powisorum’, arweinydd gwŷr Powys.[[cite:f19a-lloyd2-powys]]",
+        "Pan fu farw Maredudd ei hun yn 1132, galwodd yr annalau Cymreig ef yn ‘dux Powisorum’, arweinydd gwŷr Powys.[[cite:f19a-lloyd2-powys]]",
         "Pan fu farw’r Brenin Harri, dair blynedd yn ddiweddarach, ysgrifennodd Lloyd i’r iau estron gael ei bwrw ymaith ym mhobman, ac i ysbryd newydd o fentro ac annibyniaeth fel petai’n cydio yn y Cymry o un pen i Gymru i’r llall.[[cite:f19a-lloyd2-powys]]",
     ],
 )
@@ -985,8 +985,8 @@ _put("battle:henry1121", "William of Malmesbury, writing in England",
      "ddiffeithwch Eryri, ac oddi yno yr apeliodd am help at Ruffudd ap Cynan.[[cite:b3f-lloyd-1121]]", replace=True)
 
 _put("battle:henry1121", "Maredudd’s house held firm",
-     "When Einion died, the Brut says, he left Meirionydd to his brother, Maredudd ap Cadwgan. But Gruffudd ap Cynan then "
-     "sent his sons Cadwaladr and Owain with a very large army into Meirionydd, and they carried its people and all their "
+     "When Einion died, the Brut says, he left Meirionnydd to his brother, Maredudd ap Cadwgan. But Gruffudd ap Cynan then "
+     "sent his sons Cadwaladr and Owain with a very large army into Meirionnydd, and they carried its people and all their "
      "goods away with them into Llŷn.[[cite:f19a-brut-1121b]]",
      "Pan fu farw Einion, medd y Brut, gadawodd Feirionnydd i’w frawd, Maredudd ap Cadwgan. Ond yna anfonodd Gruffudd ap "
      "Cynan ei feibion Cadwaladr ac Owain â llu mawr iawn i Feirionnydd, a dygasant ei phobl a’u holl eiddo gyda hwy i "

@@ -128,7 +128,7 @@ _c("f28b-lloyd1-rhodri", _LL, "The Age of the Sea-Rovers: Rhodri Mawr and his so
     "daughter of Llywarch ap Hyfaidd of Dyfed, and after Clydog’s death Seisyllwg and Dyfed together formed "
     "Deheubarth, from the Dyfi to the Tawe.",
     "Ychwanegodd Rhodri Seisyllwg (Ceredigion ac Ystrad Tywi) yn fuan wedi 872, pan foddwyd Gwgon, brenin olaf "
-    "Ceredigion; roedd ei wraig Angharad yn chwaer i Gwgon; ar ei farw daliai holl ogledd Cymru a’r de ac eithrio Dyfed, "
+    "Ceredigion; roedd ei wraig Angharad yn chwaer i Wgon; ar ei farw daliai holl ogledd Cymru a’r de ac eithrio Dyfed, "
     "Brycheiniog, Gwent a Glywysing; yn 856 lladdodd Horm, arweinydd y Daniaid; wedi ‘gueith diu sul’ ym Môn yn 877 aeth "
     "i loches yn Iwerddon; y flwyddyn wedyn syrthiodd ef a’i fab neu ei frawd Gwriad i’r Saeson, a chyfarchwyd trechu’r "
     "Saeson yn ddiweddarach fel dial Duw drosto; gadawodd chwe mab, a dim ond Anarawd, Cadell a Merfyn a enwir mewn "
@@ -981,11 +981,11 @@ ADD["battle:conwy881"] = dict(
     ],
     cy=[
         "## Y Deyrnas a Gododd Rhodri",
-        "Ymladdwyd y fuddugoliaeth ar Gonwy i ddial brenin, a dengys Lloyd mor fawr fu’r brenin hwnnw. Ychwanegodd Rhodri Mawr Seisyllwg, uniad Ceredigion ac Ystrad Tywi, at ei deyrnas yn fuan wedi 872 OC, pan foddwyd Gwgon, brenin olaf Ceredigion; roedd Angharad, gwraig Rhodri, yn chwaer i Gwgon. Ar ei farw daliai Rhodri holl ogledd Cymru a’r de i gyd y tu allan i Ddyfed, Brycheiniog, Gwent a Glywysing.[[cite:f28b-lloyd1-rhodri]]",
+        "Ymladdwyd y fuddugoliaeth ar Gonwy i ddial brenin, a dengys Lloyd mor fawr fu’r brenin hwnnw. Ychwanegodd Rhodri Mawr Seisyllwg, uniad Ceredigion ac Ystrad Tywi, at ei deyrnas yn fuan wedi 872 OC, pan foddwyd Gwgon, brenin olaf Ceredigion; roedd Angharad, gwraig Rhodri, yn chwaer i Wgon. Ar ei farw daliai Rhodri holl ogledd Cymru a’r de i gyd y tu allan i Ddyfed, Brycheiniog, Gwent a Glywysing.[[cite:f28b-lloyd1-rhodri]]",
         "Ni fu byth yn rhydd o’r Daniaid. Yn 856 OC lladdodd eu harweinydd Horm. Yn 877 OC daeth ‘gueith diu sul in mon’, Gwaith Dydd Sul ym Môn, a’r flwyddyn honno, medd croniclau Iwerddon, ceisiodd Rhodri loches yn Iwerddon. Daeth yn ôl y flwyddyn ganlynol, dim ond i syrthio i’r Saeson gyda’i fab neu ei frawd Gwriad. Ni wyddys sut y bu farw, ond dengys geiriau’r cofnod am y frwydr ar Gonwy, ysgrifennodd Lloyd, mor ffyrnig y teimlwyd y golled.[[cite:f28b-lloyd1-rhodri]]",
         "## Chwe Mab",
         "Gadawodd Rhodri chwe mab, a rhannwyd ei deyrnas eang rhyngddynt. Dim ond tri, Anarawd, Cadell a Merfyn, a enwir yng nghofnodion eu hoes eu hunain; rhydd llawysgrif ddiweddarach y lleill fel Aidan, Meurig a Morgant. Cymerodd Anarawd, yr hynaf, Fôn a thiroedd Gwynedd gerllaw. Cafodd Cadell, yn ôl pob tebyg, diriogaeth fawr yn y de, lle bu ei ddisgynyddion yn llywodraethu am genedlaethau lawer. Am Ferfyn ni chofnodir dim ond y ffaith foel iddo farw.[[cite:f28b-lloyd1-rhodri]]",
-        "Dengys Asser feibion Rhodri yn deulu egnïol a weithiai’n galed gyda’i gilydd, ac roedd brenhinoedd y de yn eu hofni. Trodd Hyfaidd o Ddyfed, Elise o Frycheiniog, Hywel o Glywysing, a Brochwel a Ffernfael o Went i gyd at Alfred am nawdd, yn eu herbyn hwy ac yn erbyn Mersia. Roedd Conwy wedi dangos beth a allai tŷ Rhodri ei wneud.[[cite:f28b-lloyd1-rhodri]]",
+        "Dengys Asser feibion Rhodri yn deulu egnïol a weithiai’n galed gyda’i gilydd, ac roedd brenhinoedd y de yn eu hofni. Trodd Hyfaidd o Ddyfed, Elise o Frycheiniog, Hywel o Glywysing, a Brochwel a Ffernfael o Went i gyd at Alffred am nawdd, yn eu herbyn hwy ac yn erbyn Mersia. Roedd Conwy wedi dangos beth a allai tŷ Rhodri ei wneud.[[cite:f28b-lloyd1-rhodri]]",
         "## O Gadell i Hywel",
         "O linach Cadell y daeth y mwyaf o holl ddisgynyddion Rhodri. Mab Cadell oedd Hywel, a gofir gan Gymru fel Hywel Dda. Dengys Lloyd i Hywel a’i frawd Clydog lywodraethu Seisyllwg, gan ei rhannu rhyngddynt, ac i Hywel briodi Elen, merch Llywarch ap Hyfaidd o Ddyfed. Wedi marw Clydog daeth Seisyllwg a Dyfed gyda’i gilydd yn deyrnas y Deheubarth, a gwmpasai holl dde-orllewin Cymru o Ddyfi i Dawe.[[cite:f28b-lloyd1-rhodri]]",
         "Felly sefydlodd y ddau frawd a rannodd etifeddiaeth eu tad wedi 878 OC, Anarawd a enillodd y dydd ar Gonwy a Chadell yn y de, y llinachau a lywodraethodd Wynedd a’r Deheubarth am genedlaethau i ddod.[[cite:f28b-lloyd1-rhodri]]",

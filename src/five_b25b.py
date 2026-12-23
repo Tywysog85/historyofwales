@@ -142,7 +142,7 @@ _c("f25b-lloyd1-345", _LS, "A History of Wales, vol. I, pp. 344–346: Gwynedd, 
     "Maredudd’s raid into Maes Hyfaidd, his ransom of captives from the Norse, and his title ‘most famous king of the Britons’.",
     "Wedi 954 aeth llywodraeth Gwynedd rhwng Iago, Ieuaf a’u meibion hyd nes i Faredudd ab Owain ennill Gwynedd yn 986; "
     "lluniwyd cronicl ac achau Llawysgrif Harley 3859 yn oes Owain ap Hywel Dda, o gofnodion Tyddewi, gydag ach Owain yn ôl "
-    "at Gunedda, Maelgwn a Rhodri; cyrch Maredudd i Faes Hyfaidd, ei bridwerth am gaethion, a’i deitl ‘clotfawrusaf frenin y "
+    "at Gunedda, Maelgwn a Rhodri; cyrch Maredudd i Faes Hyfaidd, ei bridwerth am gaethion, a’i deitl ‘clodforusaf frenin y "
     "Brytaniaid’."),
    _L1URL)
 _c("f25b-lloyd1-clas", _LS, "A History of Wales, vol. I, chs. VI and VIII: the clas of Cybi", _LLOYD1,

@@ -755,7 +755,6 @@ lp-llanilltud-wiki
 lp-llanmelin-wiki
 lp-llanrhaeadr-cy
 lp-llanrhaeadr-wiki
-lp-llanthony-cy
 lp-llanthony-wiki
 lp-llanymddyfri-wiki
 lp-llanystumdwy-museum

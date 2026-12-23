@@ -426,13 +426,13 @@ _c("f28a-tupper", ("Tupper, History of Guernsey", "Tupper, History of Guernsey")
     "Yn 1372 ymosododd Syr Owain o Gymru ar Guernsey, a galwodd traddodiad poblogaidd y cyrch yn ‘La Descente des "
     "Aragousais’, ar ôl gwŷr Aragón a oedd, mae’n debyg, yn rhan fawr o’r llu; tybir iddynt lanio liw nos gyferbyn â llyn "
     "y Grande Mare ac, wedi cael dŵr o’u blaen, aros am y wawr; bu’r ymladd cyntaf ger yr Houguette ym mhlwyf y Catel, lle "
-    "trechwyd yr ynyswyr â cholled drom ac enciliasant tua Castle Cornet; safwyd eto ar dir uchel yn y dref uchaf a elwir o "
+    "trechwyd yr ynyswyr â cholled drom ac enciliasant tua Chastell Cornet; safwyd eto ar dir uchel yn y dref uchaf a elwir o "
     "hyd yn ‘La Bataille’, i ennill amser mae’n debyg nes i’r trai adael i’r llywodraethwr, Rose neu Rous, gyrraedd y "
     "castell; mae Battle Lane rhwng strydoedd St John a Havilland, a dywedir bod y Rouge Rue ar y bryn i’r gorllewin o "
     "eglwys St John yn cael ei henw o’r ymladd. Dywed Froissart fod y castell yn gryf ac wedi’i ddarparu’n dda, felly nid "
     "hawdd ei ennill; tybia Tupper i’r gwarchae bara rai wythnosau ac mai arfau taflu megis saethau, nid canonau, oedd "
     "‘artillery’ Froissart. Ysgrifennodd Holinshed i frenin Ffrainc anfon 4,000 o wŷr dan ‘un Yvans, bonheddwr alltud o "
-    "Gymro’, a drechodd Syr Edmund Rous, capten yr ynys, a gwarchae arno yn Castle Cornet nes i frenin Ffrainc ei alw’n ôl."),
+    "Gymro’, a drechodd Syr Edmund Rous, capten yr ynys, a gwarchae arno yng Nghastell Cornet nes i frenin Ffrainc ei alw’n ôl."),
    "https://archive.org/details/historyofguernse00tupprich")
 _c("f28a-lewis-amlwch", ("Lewis, 1849", "Lewis, 1849"), "Amlwch, in A Topographical Dictionary of Wales",
    ("Samuel Lewis, A Topographical Dictionary of Wales (London, 1849), British History Online",
@@ -904,7 +904,7 @@ ADD["person:rhys-prichard"] = dict(
 ADD["battle:guernsey"] = dict(
     en=[
         "## The Road to the Claim",
-        "The road that ended at Mortagne had begun long before Guernsey. Owain was born about 1330, probably on his father Thomas’s estate of Tatsfield in Surrey, and in the summer of 1365 he crossed to England to claim his father’s inheritance; once he had secured it, he left again for France in March 1366.[[cite:f28a-dwb-lawgoch]]",
+        "The road that ended at Mortagne had begun long before Guernsey. Owain’s birthplace was probably his father Thomas’s estate of Tatsfield in Surrey, and in the summer of 1365 he crossed to England to claim his father’s inheritance; once he had secured it, he left again for France in March 1366.[[cite:f28a-dwb-lawgoch]]",
         "When war between England and France broke out again in April 1369, he was stripped of his lands in England and Wales late that year for holding to the king’s enemies. From then on, the Dictionary of Welsh Biography says, his claims were taken up by French interests, and plans were laid to draw English strength away by an invasion of Wales under his leadership; the English were already preparing for such an invasion in December 1369.[[cite:f28a-dwb-lawgoch]]",
         "## La Descente des Aragousais",
         "On Guernsey the landing of 1372 is still remembered by a name of its own. Ferdinand Brock Tupper, the island’s historian, wrote in 1854 that popular tradition called it ‘La Descente des Aragousais’, the landing of the men of Aragon, who seem to have made up a large part of Owain’s force.[[cite:f28a-tupper]]",
@@ -916,15 +916,15 @@ ADD["battle:guernsey"] = dict(
     ],
     cy=[
         "## Y ffordd at yr hawl",
-        "Roedd y ffordd a ddaeth i ben ym Mortagne wedi dechrau ymhell cyn Guernsey. Ganed Owain tua 1330, mae’n debyg ar ystad ei dad Thomas yn Tatsfield yn Surrey, ac yn haf 1365 croesodd i Loegr i hawlio etifeddiaeth ei dad; wedi ei sicrhau, gadawodd am Ffrainc eto ym Mawrth 1366.[[cite:f28a-dwb-lawgoch]]",
+        "Roedd y ffordd a ddaeth i ben ym Mortagne wedi dechrau ymhell cyn Ynys y Garn. Ar ystad ei dad Thomas yn Tatsfield yn Surrey y ganed Owain, mae’n debyg, ac yn haf 1365 croesodd i Loegr i hawlio etifeddiaeth ei dad; wedi ei sicrhau, gadawodd am Ffrainc eto ym Mawrth 1366.[[cite:f28a-dwb-lawgoch]]",
         "Pan dorrodd rhyfel allan eto rhwng Lloegr a Ffrainc yn Ebrill 1369, fe’i hamddifadwyd o’i diroedd yn Lloegr a Chymru yn hwyr y flwyddyn honno am lynu wrth elynion y brenin. O hynny ymlaen, medd y Bywgraffiadur, cymerwyd ei hawliau i fyny gan fuddiannau Ffrengig, a gwnaed cynlluniau i dynnu nerth Lloegr ymaith drwy oresgyn Cymru dan ei arweiniad; roedd y Saeson eisoes yn paratoi ar gyfer y fath oresgyniad ym mis Rhagfyr 1369.[[cite:f28a-dwb-lawgoch]]",
         "## La Descente des Aragousais",
-        "Yn Guernsey cofir glaniad 1372 o hyd wrth enw ei hun. Ysgrifennodd Ferdinand Brock Tupper, hanesydd yr ynys, yn 1854 fod traddodiad poblogaidd yn ei alw’n ‘La Descente des Aragousais’, glaniad gwŷr Aragón, a oedd, mae’n debyg, yn rhan fawr o lu Owain.[[cite:f28a-tupper]]",
-        "Tybir iddynt lanio liw nos gyferbyn â llyn y Grande Mare, ac, wedi cael dŵr o’u blaen, aros am olau dydd. Bu’r ymladd cyntaf ger yr Houguette, ym mhlwyf y Catel, a threchwyd yr ynyswyr â cholled drom ac enciliasant tua Castle Cornet.[[cite:f28a-tupper]]",
+        "Ar Ynys y Garn cofir glaniad 1372 o hyd wrth enw ei hun. Ysgrifennodd Ferdinand Brock Tupper, hanesydd yr ynys, yn 1854 fod traddodiad poblogaidd yn ei alw’n ‘La Descente des Aragousais’, glaniad gwŷr Aragón, a oedd, mae’n debyg, yn rhan fawr o lu Owain.[[cite:f28a-tupper]]",
+        "Tybir iddynt lanio liw nos gyferbyn â llyn y Grande Mare, ac, wedi cael dŵr o’u blaen, aros am olau dydd. Bu’r ymladd cyntaf ger yr Houguette, ym mhlwyf y Catel, a threchwyd yr ynyswyr â cholled drom ac enciliasant tua Chastell Cornet.[[cite:f28a-tupper]]",
         "Safwyd eto ar dir uchel sydd bellach yn rhan o’r dref uchaf ac sy’n dal i ddwyn yr enw La Bataille, i ennill amser mae’n debyg nes i’r trai adael i’r llywodraethwr a’i wŷr gyrraedd y castell. Gelwir lôn rhwng strydoedd St John a Havilland yn Battle Lane, a dywedir bod y Rouge Rue, y ffordd goch, ar y bryn i’r gorllewin o eglwys St John, yn cael ei henw o’r un ymladd.[[cite:f28a-tupper]]",
-        "## Gwarchae Castle Cornet",
-        "Dywed Froissart fod y castell yn gryf ac wedi’i ddarparu’n dda, fel nad hawdd ei ennill. Tybiai Tupper i’r gwarchae bara rai wythnosau, gan mai’n araf y teithiai newyddion rhwng Guernsey, Ffrainc a Lloegr yr adeg honno, a chredai mai saethau ac arfau taflu eraill, nid canonau, oedd magnelau’r castell yng ngeiriau Froissart.[[cite:f28a-tupper]]",
-        "Adroddodd y croniclwr Saesneg Holinshed yr hanes hefyd: anfonodd brenin Ffrainc, meddai, bedair mil o wŷr i’r môr dan un Yvans, bonheddwr alltud o Gymro, a drechodd Syr Edmund Rous, capten yr ynys, a gwarchae arno yn Castle Cornet nes i frenin Ffrainc ei alw’n ôl.[[cite:f28a-tupper]] Yng Nghymru bu’r enw fyw mewn ffordd arall, oherwydd canai beirdd darogan diweddarach am arwr o’r enw Lawgoch, ac mewn un gerdd enwir Lawgoch yn blaen fel Owain ap Thomas ap Rhodri.[[cite:f28a-dwb-lawgoch]]",
+        "## Gwarchae Castell Cornet",
+        "Dywed Froissart fod y castell yn gryf ac wedi’i ddarparu’n dda, fel nad hawdd ei ennill. Tybiai Tupper i’r gwarchae bara rai wythnosau, gan mai’n araf y teithiai newyddion rhwng Ynys y Garn, Ffrainc a Lloegr yr adeg honno, a chredai mai saethau ac arfau taflu eraill, nid canonau, oedd magnelau’r castell yng ngeiriau Froissart.[[cite:f28a-tupper]]",
+        "Adroddodd y croniclwr Saesneg Holinshed yr hanes hefyd: anfonodd brenin Ffrainc, meddai, bedair mil o wŷr i’r môr dan un Yvans, bonheddwr alltud o Gymro, a drechodd Syr Edmund Rous, capten yr ynys, a gwarchae arno yng Nghastell Cornet nes i frenin Ffrainc ei alw’n ôl.[[cite:f28a-tupper]] Yng Nghymru bu’r enw fyw mewn ffordd arall, oherwydd canai beirdd darogan diweddarach am arwr o’r enw Lawgoch, ac mewn un gerdd enwir Lawgoch yn blaen fel Owain ap Thomas ap Rhodri.[[cite:f28a-dwb-lawgoch]]",
     ],
 )
 
@@ -985,10 +985,10 @@ ADD["event:The Vikings driven from Môn"] = dict(
         "Rhodri was still fighting the ‘black gentiles’ at the end of his life. The battle remembered as gwaith dyw Sul, Sunday’s fight, was fought in Anglesey in AD 877, and the Irish chronicles record that in that year Rhodri, king of the Cymry, sought safety in Ireland; the next year he was back.[[cite:f28a-lloyd-norse]]",
         "## The Sea-Kings Return",
         "In the later tenth century the raids came again, and now they fell above all on the great churches. Holyhead was plundered in AD 961, Tywyn in AD 963, Penmon in AD 971 and Clynnog in AD 978, and much of the plunder was taken in captives to be sold, for the Danes, Lloyd wrote, were traders as well as pirates.[[cite:f28a-lloyd-norse]]",
-        "The sons of Abloec, of the house of Dublin, ravaged Holyhead and Llŷn in AD 961, but the Danish house of Limerick, which had become master of the Hebrides and the Isle of Man, struck harder. Magnus son of Harold came down on Penmon in AD 971, and his brother Godfrey, who followed him about AD 977, ravaged Anglesey in AD 972 and led his ships to Wales again and again in search of booty.[[cite:f28a-lloyd-norse]]",
+        "The sons of Abloec, of the house of Dublin, ravaged Holyhead and Llŷn in AD 961, but the Danish house of Limerick, which had become master of the Hebrides and the Isle of Man, struck harder. Magnus son of Harold came down on Penmon in AD 971, and his brother Godfrey ravaged Anglesey in AD 972, followed him as leader about AD 977, and led his ships to Wales again and again in search of booty.[[cite:f28a-lloyd-norse]]",
         "## The Year AD 987",
         "In AD 987 Godfrey son of Harold and his Danish host broke into Anglesey for the third time and won a victory over the Cymry. A thousand of the men of Môn were left dead on the field and two thousand were carried off as captives, a disaster so great that its fame reached the annals of Ireland.[[cite:f28a-lloyd-norse]]",
-        "Lloyd judged that the Cymry of the age of Maredudd ab Owain had no more persistent or pitiless foe than Godfrey Haroldson. He also tells how, when Dublin was cleared of its heathen in AD 902, many of them went under Ingimund to Môn, where they met a firm resistance.[[cite:f28a-lloyd-norse]] Set beside those years, the stand of AD 902, when the men of Môn rose against Ingimund and drove him and his followers from the island, shines all the brighter as a day when Môn kept its own.",
+        "Lloyd judged that the Cymry of the age of Maredudd ab Owain had no more persistent or pitiless foe than Godfrey Haroldson.[[cite:f28a-lloyd-norse]] Set beside those years, the stand of AD 902, when the men of Môn rose against Ingimund and drove him and his followers from the island, shines all the brighter as a day when Môn kept its own.",
     ],
     cy=[
         "## Rhodri a’r paganiaid duon",
@@ -996,10 +996,10 @@ ADD["event:The Vikings driven from Môn"] = dict(
         "Roedd Rhodri’n dal i ymladd y ‘paganiaid duon’ ar ddiwedd ei oes. Ymladdwyd y frwydr a gofir fel gwaith dyw Sul ym Môn yn 877 OC, a chofnoda croniclau Iwerddon i Rodri, brenin y Cymry, geisio diogelwch yn Iwerddon y flwyddyn honno; y flwyddyn wedyn roedd yn ôl.[[cite:f28a-lloyd-norse]]",
         "## Brenhinoedd y môr yn dychwelyd",
         "Yn niwedd y ddegfed ganrif daeth y cyrchoedd eto, a’r tro hwn disgynnent yn anad dim ar yr eglwysi mawr. Ysbeiliwyd Caergybi yn 961 OC, Tywyn yn 963 OC, Penmon yn 971 OC a Chlynnog yn 978 OC, a chaethion i’w gwerthu oedd llawer o’r ysbail, oherwydd roedd y Daniaid, meddai Lloyd, yn fasnachwyr yn ogystal â môr-ladron.[[cite:f28a-lloyd-norse]]",
-        "Anrheithiodd meibion Abloec, o dŷ Dulyn, Gaergybi a Llŷn yn 961 OC, ond trawodd tŷ Danaidd Limerick, a oedd wedi dod yn feistr ar Ynysoedd Heledd ac Ynys Manaw, yn galetach. Disgynnodd Magnus fab Harald ar Benmon yn 971 OC, ac anrheithiodd ei frawd Godfrey, a’i dilynodd tua 977 OC, Fôn yn 972 OC ac arwain ei longau i Gymru dro ar ôl tro i chwilio am ysbail.[[cite:f28a-lloyd-norse]]",
+        "Anrheithiodd meibion Abloec, o dŷ Dulyn, Gaergybi a Llŷn yn 961 OC, ond trawodd tŷ Danaidd Limerick, a oedd wedi dod yn feistr ar Ynysoedd Heledd ac Ynys Manaw, yn galetach. Disgynnodd Magnus fab Harald ar Benmon yn 971 OC, ac anrheithiodd ei frawd Godfrey Fôn yn 972 OC, a’i olynu tua 977 OC, ac arwain ei longau i Gymru dro ar ôl tro i chwilio am ysbail.[[cite:f28a-lloyd-norse]]",
         "## Y flwyddyn 987 OC",
         "Yn 987 OC torrodd Godfrey fab Harald a’i lu Danaidd i mewn i Fôn am y drydedd waith ac ennill buddugoliaeth ar y Cymry. Gadawyd mil o wŷr Môn yn farw ar y maes a dygwyd dwy fil yn gaethion, trychineb mor fawr nes i’r sôn amdano gyrraedd annalau Iwerddon.[[cite:f28a-lloyd-norse]]",
-        "Barnai Lloyd nad oedd gan Gymry oes Maredudd ab Owain elyn mwy dyfal na didostur na Godfrey fab Harald. Mae’n adrodd hefyd sut, pan gliriwyd Dulyn o’i phaganiaid yn 902 OC, yr aeth llawer ohonynt dan Ingimund i Fôn, lle cawsant eu gwrthsefyll yn gadarn.[[cite:f28a-lloyd-norse]] O’i osod wrth ochr y blynyddoedd hynny, mae safiad 902 OC, pan gododd gwŷr Môn yn erbyn Ingimund a’i yrru ef a’i ddilynwyr o’r ynys, yn disgleirio’n fwy fyth fel diwrnod pan gadwodd Môn ei thir ei hun.",
+        "Barnai Lloyd nad oedd gan Gymry oes Maredudd ab Owain elyn mwy dyfal na didostur na Godfrey fab Harald.[[cite:f28a-lloyd-norse]] O’i osod wrth ochr y blynyddoedd hynny, mae safiad 902 OC, pan gododd gwŷr Môn yn erbyn Ingimund a’i yrru ef a’i ddilynwyr o’r ynys, yn disgleirio’n fwy fyth fel diwrnod pan gadwodd Môn ei thir ei hun.",
     ],
 )
 
@@ -1135,7 +1135,7 @@ ADD["person:eleanor-de-montfort"] = dict(
 ADD["event:The psalms in song"] = dict(
     en=[
         "## A Psalm for Each Sunday",
-        "Every later psalter stood on ground that Prys had cleared. He was not the first to put the psalms into metre: Sternhold and Hopkins had done so in England, and others before him in Wales. His achievement was a metre better fitted for setting to music, and his work was printed again on very many occasions.[[cite:f28a-dwb-prys]]",
+        "Every later psalter stood on ground that Prys had cleared. He was not the first to put the psalms into metre: Sternhold and Hopkins had done so in England, and others before him in Wales. His achievement was a metre better fitted for setting to music.[[cite:f28a-dwb-prys]]",
         "Howell Elvet Lewis, in Sweet Singers of Wales, writes that Prys’s custom was said to be to prepare a psalm for each Sunday, to be chanted in church, and that his knowledge of Hebrew sometimes gave him a better rendering of the original than even the Welsh Bible. Though the version lacked variety of metre, it had been since its first appearance one of the chief treasures of Welsh hymnology.[[cite:f28a-elvet]]",
         "## John Elias at the Cymanfa",
         "Those treasures were carried far beyond the parish church. Single verses did great service on the field of the Association, maes y Gymanfa, where the preacher John Elias would give one out and the great crowd took it up in unison, slowly and haltingly at first, then rising and swelling until, in Elvet Lewis’s words, it broke ‘like the splendid rush and roar of a mighty sea’.[[cite:f28a-elvet]]",
@@ -1146,7 +1146,7 @@ ADD["event:The psalms in song"] = dict(
     ],
     cy=[
         "## Salm ar gyfer pob Sul",
-        "Safai pob sallwyr diweddarach ar dir a gliriwyd gan Prys. Nid ef oedd y cyntaf i roi’r salmau ar fydr: roedd Sternhold a Hopkins wedi gwneud hynny yn Lloegr, ac eraill o’i flaen yng Nghymru. Ei gamp oedd mesur mwy addas i’w osod ar gân, ac ailargraffwyd ei waith droeon lawer.[[cite:f28a-dwb-prys]]",
+        "Safai pob sallwyr diweddarach ar dir a gliriwyd gan Prys. Nid ef oedd y cyntaf i roi’r salmau ar fydr: roedd Sternhold a Hopkins wedi gwneud hynny yn Lloegr, ac eraill o’i flaen yng Nghymru. Ei gamp oedd mesur mwy addas i’w osod ar gân.[[cite:f28a-dwb-prys]]",
         "Mae Howell Elvet Lewis (Elfed), yn Sweet Singers of Wales, yn adrodd mai arfer Prys, yn ôl y sôn, oedd paratoi salm ar gyfer pob Sul, i’w chanu yn yr eglwys, a bod ei wybodaeth o’r Hebraeg weithiau’n rhoi iddo well cyfieithiad o’r gwreiddiol na’r Beibl Cymraeg hyd yn oed. Er bod diffyg amrywiaeth yn ei mesurau, bu’r fersiwn er ei hymddangosiad cyntaf yn un o brif drysorau emynyddiaeth Cymru.[[cite:f28a-elvet]]",
         "## John Elias yn y Gymanfa",
         "Cariwyd y trysorau hynny ymhell y tu hwnt i eglwys y plwyf. Gwnaeth penillion unigol wasanaeth mawr ar faes y Gymanfa, lle y lediai’r pregethwr John Elias un a’r dyrfa fawr yn ei godi’n unsain, yn araf ac yn herciog i ddechrau, yna’n codi ac yn chwyddo nes, yn ôl Elfed, iddo dorri fel rhuthr a rhu ysblennydd môr mawr.[[cite:f28a-elvet]]",

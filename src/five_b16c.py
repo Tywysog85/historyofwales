@@ -1015,8 +1015,8 @@ ADD["battle:bannguolou873"] = dict(
         "## The Black Gentiles",
         "Yet in all his long reign Rhodri was never free of the Danes. In AD 853 or 854 Môn was ravaged by the Dubhgaill, the "
         "‘black’ Danes newly come into the Irish Sea, and in AD 856 Rhodri struck back and killed their leader, Horm. He was "
-        "still fighting the ‘black gentiles’ at the end of his life. Lloyd judged that the ‘Sunday’s fight’ in Môn must have "
-        "been against a heathen enemy, and the Irish chronicles say that in that year Rhodri, king of the Welsh, went to "
+        "still fighting the ‘black gentiles’ at the end of his life. In the year of the ‘Sunday’s fight’ in Môn, "
+        "the Irish chronicles say, Rhodri, king of the Welsh, went to "
         "Ireland for safety from them.[[cite:f16c-lloyd1-rhodri]]",
         "The next year he was back in Wales, and he fell to the English, with his son, or his brother, Gwriad. How he died is "
         "not known, but the Cymry long remembered it: a rout of the English some years later was hailed as ‘God’s vengeance for "
@@ -1052,9 +1052,8 @@ ADD["battle:bannguolou873"] = dict(
         "## Y paganiaid duon",
         "Eto i gyd, ni fu Rhodri yn rhydd o’r Daniaid drwy gydol ei deyrnasiad hir. Yn 853 neu 854 OC anrheithiwyd Môn gan y "
         "Dubhgaill, y Daniaid ‘duon’ a oedd newydd ddod i Fôr Iwerddon, ac yn 856 OC tarodd Rhodri’n ôl a lladd eu harweinydd, "
-        "Horm. Roedd yn dal i ymladd y ‘paganiaid duon’ ar ddiwedd ei oes. Barnai Lloyd mai yn erbyn gelyn paganaidd yr "
-        "ymladdwyd ‘Gwaith Dydd Sul’ ym Môn, ac mae croniclau Iwerddon yn dweud i Rodri, brenin y Cymry, fynd i Iwerddon y "
-        "flwyddyn honno er diogelwch rhagddynt.[[cite:f16c-lloyd1-rhodri]]",
+        "Horm. Roedd yn dal i ymladd y ‘paganiaid duon’ ar ddiwedd ei oes. Ym mlwyddyn ‘Gwaith Dydd Sul’ ym Môn, "
+        "medd croniclau Iwerddon, aeth Rhodri, brenin y Cymry, i Iwerddon er diogelwch rhagddynt.[[cite:f16c-lloyd1-rhodri]]",
         "Y flwyddyn wedyn roedd yn ôl yng Nghymru, a syrthiodd i’r Saeson, gyda’i fab, neu ei frawd, Gwriad. Nid yw’n hysbys sut "
         "y bu farw, ond nid anghofiodd y Cymry: rai blynyddoedd wedyn croesawyd trechu’r Saeson fel ‘dial Duw am ladd Rhodri’. "
         "Gadawodd chwe mab i barhau ei linach. Cymerodd Anarawd, yr hynaf, Fôn a’r rhannau cyfagos o Wynedd, a Chadell yn ôl "

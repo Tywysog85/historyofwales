@@ -339,7 +339,7 @@ STORY = dict(id="writers", era="medieval", art="book", mins=20,
   en="The writers who recorded early Wales",
   cy="Yr awduron a gofnododd Gymru gynnar",
   sumEn="From Gildas at Llanilltud Fawr to Gerald of Wales on the road in 1188: the monks, scholars and storytellers who wrote down the history of the Britons, the lives of the saints, the deeds of the kings and the first stories of Arthur, and the scribes who kept it all.",
-  sumCy="O Gildas yn Llanilltud Fawr hyd Gerallt Gymro ar y ffordd yn 1188: y mynachod, yr ysgolheigion a’r storïwyr a ysgrifennodd hanes y Brythoniaid, bucheddau’r saint, gweithredoedd y brenhinoedd a’r chwedlau cyntaf am Arthur, a’r copïwyr a gadwodd y cwbl.",
+  sumCy="O Gildas yn Llanilltud Fawr hyd Gerallt Gymro ar y ffordd yn 1188: y mynachod, yr ysgolheigion a’r storïwyr a ysgrifennodd hanes y Brythoniaid, bucheddau’r saint, gweithredoedd y brenhinoedd a’r hanesion cyntaf am Arthur, a’r copïwyr a gadwodd y cwbl.",
   pEn=[
    "Everything we know about early Wales, we know because someone wrote it down. Kings and saints, battles and poems, the names of the first poets and the deeds of Arthur all come to us through a few dozen writers: monks in their cells at St Davids and Llanbadarn, scholars at the courts of Gwynedd and Wessex, storytellers at the court of Henry II, and the patient scribes of Strata Florida. This is their story.",
    "|| The first history of Britain by a Briton | Gildas, On the Ruin of Britain, about 540",
