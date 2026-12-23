@@ -1052,7 +1052,7 @@ ADD["battle:carmarthen1233"] = dict(
         "siege. He was made constable of Carmarthen on 17 March, and ten days later the men of Bristol were ordered to "
         "send him corn, beans, peas, bacon, salt and wine for the castle.[[cite:f21c-lloyd2-1233]]",
         "The bridge was broken, and with the town supplied from the sea the siege of Carmarthen was over.[[cite:f21c-lloyd2-1233]]",
-        "Rhys Gryg, mortally wounded at Carmarthen, died at Llandeilo Fawr and was buried in St Davids Cathedral. He "
+        "Rhys Gryg, whose death at Llandeilo Fawr and burial at St Davids are told above, "
         "did not go unsung. His elegy was made by the poet Dewi Mynyw, or it may be by Y Prydydd Bychan.[[cite:f21c-lloyd2-1233]]",
         "## The Truce of Brockton",
         "By then the whole war was drawing to its end. Edmund Rich, chosen as the new Archbishop of Canterbury, sent the bishops "
@@ -1085,8 +1085,8 @@ ADD["battle:carmarthen1233"] = dict(
         "gwnstabl Caerfyrddin ar 17 Mawrth, a deng niwrnod yn ddiweddarach gorchmynnwyd gwŷr Bryste i anfon ŷd, ffa, pys, "
         "cig moch, halen a gwin iddo i’r castell.[[cite:f21c-lloyd2-1233]]",
         "Torrwyd y bont, a chyda’r dref wedi’i chyflenwi o’r môr roedd gwarchae Caerfyrddin ar ben.[[cite:f21c-lloyd2-1233]]",
-        "Bu farw Rhys Gryg, a glwyfwyd yn angheuol yng Nghaerfyrddin, yn Llandeilo Fawr a’i gladdu yn Eglwys Gadeiriol "
-        "Tyddewi. Nid aeth heb ei ganu. Gwnaed ei farwnad gan y bardd Dewi Mynyw, neu efallai gan y Prydydd Bychan.[[cite:f21c-lloyd2-1233]]",
+        "Nid aeth Rhys Gryg, y soniwyd uchod am ei farw yn Llandeilo Fawr a’i gladdu yn Nhyddewi, "
+        "heb ei ganu. Gwnaed ei farwnad gan y bardd Dewi Mynyw, neu efallai gan y Prydydd Bychan.[[cite:f21c-lloyd2-1233]]",
         "## Cadoediad Brockton",
         "Erbyn hynny roedd yr holl ryfel yn tynnu at ei derfyn. Anfonodd Edmund Rich, a ddewiswyd yn archesgob newydd Caergaint, esgobion "
         "Lichfield a Rochester at Lywelyn yn heddychwyr. Ar 6 Mawrth cytunodd Llywelyn ar gadoediad yn Brockton, ger "

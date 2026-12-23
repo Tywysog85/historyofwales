@@ -490,7 +490,7 @@ ADD["legend:blodeuwedd"] = dict(
         "## Bryn Cyfergyr",
         "Geiriau Lleu ei hun a roddodd ei ffurf i’r cynllun. Rhaid i’r waywffon a allai ei ladd fod flwyddyn yn cael ei gwneud, meddai wrth Flodeuwedd, ac ni ellid gweithio arni ond adeg yr offeren ar y Suliau.[[cite:g44-guest-math]] Llafuriodd Gronw ar y waywffon, ac ymhen y flwyddyn roedd yn barod.",
         "Cafodd Blodeuwedd do wedi’i godi dros faddon ar lan y Cynfael, a chasglu holl eifr y cantref ar ochr draw’r afon. Llechodd Gronw ar fryn ar lan y Cynfael, a elwir bellach, medd y Gainc, yn Fryn Cyfergyr, bryn y cyfarfod. Oddi yno cododd ar un pen-glin a thaflu’r waywffon, a hedfanodd Lleu, wedi’i daro yn ei ystlys, i fyny’n eryr gan roi sgrech ofnadwy.[[cite:g44-guest-math]]",
-        "Mae’r Gainc yn gosod pob cam o’r hanes mewn gwlad go iawn: afon Cynfael, y bryn, llys Mur y Castell, a llech Llech Ronw.[[cite:g44-guest-math]] Map o Ardudwy ydyw yn ogystal â stori.",
+        "Mae’r Gainc yn gosod pob cam o’r hanes mewn gwlad go iawn: afon Cynfael, y bryn, llys Mur y Castell, a Llech Ronw.[[cite:g44-guest-math]] Map o Ardudwy ydyw yn ogystal â stori.",
         "## Hwch Maenor Penardd",
         "A Lleu wedi mynd, cymerodd Gronw Ardudwy a’i rheoli gyda Phenllyn, a daeth galar ar Fath, a llawer mwy ar Wydion. Aeth Gwydion drwy Wynedd a Phowys i chwilio am ei nai, a daeth o’r diwedd i dŷ taeog ym Maenor Penardd yn Arfon.[[cite:g44-guest-math]]",
         "Roedd gan y meichiad yno hwch a adawai’r twlc bob bore ac na welid mohoni wedyn hyd y nos. Dilynodd Gwydion hi gyda’r wawr. Aeth i fyny afon at nant, a elwir bellach yn Nant y Llew, a dechrau pori dan dderwen, ac ym mrig y dderwen eisteddai eryr, wedi nychu ac yn glaf.[[cite:g44-guest-math]]",

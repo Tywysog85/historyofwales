@@ -2,6 +2,9 @@
 # (Welsh captions: tools/gallery_cy.json; left out: tools/gallery_skip.json).
 # id -> (Commons file name, author, licence, licence link, what it shows EN, CY, width, height)
 GALLERY = {
+ # Monuments of Wales, batch 14: pictures in the text (src/place_long_monuments_26.py, _27.py), 23 December 2026
+ 'mon-heston-brake-portal': ('Heston Brake Long Barrow nr Portskewett - geograph.org.uk - 1175342.jpg', 'Michael Murray', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The portal stones and chamber of Heston Brake long barrow, Portskewett', 'Meini porth a siambr hirgrug Heston Brake, Porth Sgiwed', 500, 348),
+ 'mon-carn-llechart': ('Carn Llechart - geograph.org.uk - 3699752.jpg', 'John Finch', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'On Carn Llechart, the hill of the tomb and the stone circle above the Tawe', 'Ar Garn Llechart, bryn y beddrod a’r cylch cerrig uwchben Tawe', 500, 375),
  # Monuments of Wales, batch 13: pictures in the text (src/place_long_monuments_24.py, _25.py), 23 December 2026
  'mon-orme-mines': ('Great Orme Copper Mines - geograph.org.uk - 2427624.jpg', 'David Dixon', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The opencast of the Bronze Age copper mines on the Great Orme', 'Pwll agored mwyngloddiau copr Oes yr Efydd ar y Gogarth', 1280, 960),
  'mon-ty-wyn': ('Ty-Wyn Standing Stone - geograph.org.uk - 4393650.jpg', 'G Laird', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The Ty-Wyn standing stone on its low hill above Cwm Cadnant', 'Maen hir Ty-Wyn ar ei fryncyn uwchben Cwm Cadnant', 500, 375),
