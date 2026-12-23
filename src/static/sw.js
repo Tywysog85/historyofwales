@@ -18,11 +18,16 @@ const BIG_BUDGET = 250e6; // about three of Ifan's 3D models
 const BIG_ONE = 60e6;
 const BIG_MIN = 2e6; // any file this size or larger counts as big, whatever its name
 const BIG_NAME = /(?:\/recon\/[^/]+\/[a-z-]+-data\.\d+\.txt|\.glb|\.gz|\.bin)$/i;
+// The photos live on a site of their own (tools/split_photos.py), so pages read earlier lost them offline once the browser had
+// cleared its own copies (Ifan, 23 Dec 2026, item 22). Only this one address, only pictures, in a cache of their own.
+const PHOTOS = "history-of-wales-photos-1";
+const PHOTOS_AT = "https://historyofwales-photos.pages.dev";
+const MAX_PHOTOS = 400;
 const ASSET = /\.(?:webp|jpe?g|png|gif|svg|ico|glb|gz|woff2?|css|js|webmanifest)$/i;
 
 self.addEventListener("install", (e) => { self.skipWaiting(); e.waitUntil(caches.open(PAGES).then((c) => c.addAll(["./", "./cy/"]))); });
 self.addEventListener("activate", (e) => {
-  e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== PAGES && k !== FILES && k !== BIG).map((k) => caches.delete(k))))
+  e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== PAGES && k !== FILES && k !== BIG && k !== PHOTOS).map((k) => caches.delete(k))))
     // big files kept under the older rule (counted by number) leave the ordinary cache; the next visit keeps them by size
     .then(() => caches.open(FILES)).then((c) => c.keys().then((ks) => Promise.all(ks.filter((k) => BIG_NAME.test(new URL(k.url).pathname)).map((k) => c.delete(k))))));
   self.clients.claim();
@@ -59,12 +64,51 @@ function keep(req, res) {
   })).catch(() => {}); // storage full or refused: the file still shows, it just isn't kept
 }
 
+// A photo: the kept copy if there is one (a replaced photo gets a new name, so a kept one is never out of date), or else fetched
+// openly (cors), so the answer can be read and checked to be a picture before it is kept. If that way fails, the browser's own way.
+let photoPuts = 0;
+function keepPhoto(url, res) {
+  if (!res.ok || res.status !== 200 || res.type !== "cors" || !/^image\//i.test(res.headers.get("content-type") || "") || +(res.headers.get("content-length") || 0) >= BIG_MIN) return Promise.resolve();
+  const copy = res.clone();
+  return caches.open(PHOTOS).then((c) => c.put(url, copy).then(() => {
+    if (photoPuts++ % 25) return;
+    return c.keys().then((ks) => Promise.all(ks.slice(0, Math.max(0, ks.length - MAX_PHOTOS)).map((k) => c.delete(k))));
+  })).catch(() => {}); // storage full or refused: the photo still shows, it just isn't kept
+}
+function photo(e, req) {
+  return caches.open(PHOTOS).then((c) => c.match(req.url)).catch(() => undefined).then((hit) => hit ||
+    fetch(req.url, { mode: "cors", credentials: "omit", signal: req.signal }).then((res) => { e.waitUntil(keepPhoto(req.url, res)); return res; }).catch((er) => {
+      if (req.signal && req.signal.aborted) throw er;
+      return fetch(req);
+    }));
+}
+
+// The search descriptions (search-text.json?v=<release>): kept only when the file really is that release, and a "Try again"
+// (asked for with cache: reload) always goes to the site, so a wrong copy can't stay (Ifan, 23 Dec 2026, item 21).
+const SEARCH_TEXT = /\/search-text\.json$/;
+const sameRelease = (url, res) => res.clone().json().then((j) => !!j && Array.isArray(j.b) && j.v === url.searchParams.get("v")).catch(() => false);
+function searchText(e, req, url) {
+  const kept = () => caches.open(FILES).then((c) => c.match(req)).then((h) => h || caches.open(BIG).then((c) => c.match(req)));
+  const good = (h) => h ? sameRelease(url, h).then((ok) => ok ? h : undefined) : undefined;
+  const get = () => fetch(req).then((res) => {
+    if (res.ok && res.type === "basic") {
+      const copy = res.clone();
+      e.waitUntil(sameRelease(url, copy).then((ok) => ok ? (isBig(url, copy) ? keepBig(req, copy) : keep(req, copy)) : undefined));
+    }
+    return res;
+  });
+  if (req.cache === "reload" || req.cache === "no-cache" || req.cache === "no-store") return get().catch((er) => kept().then(good).then((h) => { if (h) return h; throw er; }));
+  return kept().then(good).then((h) => h || get());
+}
+
 self.addEventListener("fetch", (e) => {
   const req = e.request;
   if (req.method !== "GET" || req.headers.has("range")) return;
   const url = new URL(req.url);
+  if (url.origin === PHOTOS_AT && url.pathname.startsWith("/photos/") && req.destination === "image") { e.respondWith(photo(e, req)); return; }
   if (url.origin !== location.origin) return;
   if (/\.(?:m4a|mp3|ogg|opus|wav)$/i.test(url.pathname)) return; // long reads read aloud and word sounds: too big to keep, and asked for in pieces
+  if (SEARCH_TEXT.test(url.pathname) && url.searchParams.has("v")) { e.respondWith(searchText(e, req, url)); return; }
   const versioned = url.searchParams.has("v");
   if (versioned || ASSET.test(url.pathname)) {
     // Look in the cache before touching the network: a versioned file found there is used as it is, with no request at all.
@@ -120,6 +164,14 @@ function offlinePage(cy) {
 // the page cache (pages and data) has a limit too: past MAX_PAGES the oldest go (the two home pages are always kept)
 let pagePuts = 0;
 function keepPage(req, res) {
+  // damaged search titles never take the place of the good copy kept from an earlier visit (item 20)
+  if (/\/search-core\.json$/.test(new URL(req.url).pathname)) {
+    const copy = res.clone();   // taken now: the page reads the answer itself straight after
+    return res.clone().json().then((j) => { if (j && typeof j.v === "string" && Array.isArray(j.r) && j.r.length) return putPage(req, copy); }).catch(() => {});
+  }
+  return putPage(req, res);
+}
+function putPage(req, res) {
   const copy = res.clone();
   return caches.open(PAGES).then((c) => c.put(req, copy).then(() => {
     if (pagePuts++ % 20) return;   // no. 89: checked straight after a restart, then every 20th

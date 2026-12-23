@@ -110,7 +110,7 @@ _POETS = {
     "lg": ("Llygad Gŵr", "Llygad Gŵr",
            "Llygad Gŵr sang in the second half of the 1200s. His poems in the old books include two to "
            "Gruffudd ap Madog, lord of Powys Fadog, one to Gruffudd’s son Llywelyn, and a sequence of five awdlau to Llywelyn ap "
-           "Gruffudd, prince of Wales, which calls him ‘Gwir urenin kymry’, the true king of the Welsh. Llygad Gŵr, ‘a man’s eye’, is a "
+           "Gruffudd, prince of Wales, which calls him ‘Gwir urenin kymry’, the true king of the Welsh. Llygad Gŵr, meaning a man’s eye, is a "
            "byname, and nothing more is known of him than his poems." + _C,
            "Canai Llygad Gŵr yn ail hanner y 1200au. Mae ei gerddi yn yr hen lyfrau’n cynnwys dwy i "
            "Ruffudd ap Madog, arglwydd Powys Fadog, un i Lywelyn fab Gruffudd, a chyfres o bum awdl i Lywelyn ap Gruffudd, tywysog "
@@ -191,7 +191,7 @@ _P = {
         "Gogoniant yw’r ail awdl i gyd, ‘Gogonyant frwythyant’: draig o linach ‘emreis’, ‘Gwryaf gorofyn lloegyr’, ‘Enwawc wyr madawc uap maredut’. Mae’r drydedd yn dechrau ‘Dewissaf arglwyt didramgwyt dro’, ac yn gweddïo i Ruffudd ‘a dalyo powys’, yn hy fel ‘pabo’ gynt. ‘Beilch yw y gadweilch gadarnglo maelawr’. ‘Donnyawc yw uy llyw llafyngoch gymro’, ac mae’n gorffen: ‘Ny dwc duw y dawn a roto’.",
         ["madog-ap-gruffudd-maelor"], "g:place-llangollen"),
     "llygad-gwr-bymhawdl": ("Llygad Gŵr’s five awdlau to Llywelyn ap Gruffudd: the true king of the Welsh", "Pumawdl Llygad Gŵr i Lywelyn ap Gruffudd", "lag", _LAG, _LAG, "lag", "lg",
-        "Five awdlau for the last prince: Bryn Derwin, Degannwy, Haverfordwest to Cydweli, the three crowns of Aberffraw, Dinefwr and Mathrafal, and ‘the true king of the Welsh’.",
+        "Five awdlau for the last prince: Bryn Derwin, Degannwy, Haverfordwest to Cydweli, the three crowns of Aberffraw, Dinefwr and Mathrafal, and ‘Gwir urenin kymry’, the true king of the Welsh.",
         "Pum awdl i’r tywysog olaf: Bryn Derwin, Dyganwy, Hwlffordd hyd Gydweli, tair taleith Aberffraw, Dinefwr a Mathrafal, a ‘Gwir urenin kymry’.",
         "‘Kyuarchaf y dduw dawn oruolet’, I ask God for the gift of joy, to praise my king, ‘Y uoli uy ri’, ruler of Arllechwedd, heir of Gruffudd, bold as Caesar. ‘Nyd newidaf naf’, I would not trade my lord for any other. Around Degannwy his mead runs ever more freely; ‘Ny cheif seis y dreis y droeduet oe vro’, no Englishman takes a foot of his land by force, and no Welshman is his equal. The second awdl calls him ‘o hil Beli hir’, of the line of Beli, the hero of Eryri, whose rule runs to the Teifi and from Haverfordwest, ‘bwlffort’, to the far end of Cydweli. The third remembers ‘Brynn derwin’, Bryn Derwin, the battle of 1255 that made him master of Gwynedd, among the men of Arfon and Eifionydd.",
         "‘Kyuarchaf y dduw dawn oruolet’, ‘Y uoli uy ri rwyf arllechwet’, ‘Ruthyrlym grym gruffut etiuet’, ‘Ryuyg ut kessar’. ‘Nyd newidaf naf vn awruet a nep’. ‘Amgylch dyganwy mwyfwy y met’; ‘Ny cheif seis y dreis y droeduet oe vro / Nys oes o gymro y gymrodet’. Mae’r ail awdl yn ei alw’n ‘haelryw o hil Beli hir’, ‘Aeruleit arwreit o eryri’, a’i rym yn cyrraedd ‘hyd teiui’ ac ‘O bwlffort … Hyd eithaf kedweli’. Mae’r drydedd yn cofio ‘Brynn derwin clo byddin clodryt’, brwydr 1255, ‘Yg gymysc aruon ac eityonyt’.",

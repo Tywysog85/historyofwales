@@ -8,11 +8,18 @@ Never mention Google, searches, visits or visitor numbers (Ifan, 30 Nov 2026): s
 The newest line must come first. The home page shows the first three.
 """
 
+import daily
+
 NEWS = [
     ('2026-12-23', 'Gladstone’s Library: Books Carried Up the Hill', 'Llyfrgell Gladstone: y Llyfrau a Gariwyd i Fyny’r Bryn', 'A new long read: on 23 December 1895 William Gladstone gave away the library he had moved by hand to Hawarden, and readers still sleep among its books.', 'Erthygl hir newydd: ar 23 Rhagfyr 1895 rhoddodd William Gladstone i ffwrdd y llyfrgell a symudodd â’i ddwylo ei hun ym Mhenarlâg, ac mae darllenwyr yn dal i gysgu ymhlith ei llyfrau.', 'story-gladstones-library-hawarden.html'),
     ('2026-12-23', 'The Welsh in Liverpool: Builders, Preachers and Poets', 'Cymry Lerpwl: Adeiladwyr, Pregethwyr a Beirdd', 'A new long read: the people who built the terraces of Everton and Toxteth, printed Yr Amserau and brought the National Eisteddfod to the Mersey three times.', 'Erthygl hir newydd: y bobl a gododd derasau Everton a Toxteth, a argraffodd Yr Amserau ac a ddaeth â’r Eisteddfod Genedlaethol i lannau Mersi deirgwaith.', 'story-the-welsh-in-liverpool.html'),
     ('2026-12-23', 'William Marshal and His Five Sons', 'William Marshal a’i Bum Mab', 'A new long read: the lords of Pembroke and Chepstow, the son who fought beside Llywelyn the Great, and Anselm, the last of them, who died at Chepstow on 23 December 1245.', 'Erthygl hir newydd: arglwyddi Penfro a Chas-gwent, y mab a ymladdodd ochr yn ochr â Llywelyn Fawr, ac Anselm, yr olaf ohonynt, a fu farw yng Nghas-gwent ar 23 Rhagfyr 1245.', 'story-william-marshal-and-his-five-sons.html'),
     ('2026-12-23', 'Frongoch: the Welsh Camp Where Ireland’s Leaders Met', 'Frongoch: y Gwersyll lle Cyfarfu Arweinwyr Iwerddon', 'A new long read: the old whisky works near Bala that held Michael Collins and some 1,800 Irishmen until 23 December 1916, and the lesson they learned from the Cymraeg of the workmen.', 'Erthygl hir newydd: yr hen waith wisgi ger y Bala a ddaliodd Michael Collins a rhyw 1,800 o Wyddelod hyd 23 Rhagfyr 1916, a’r wers a ddysgasant gan Gymraeg y gweithwyr.', 'story-frongoch-camp.html'),
+    ('2026-12-23', 'Frongoch: the Welsh Camp Where Ireland’s Leaders Met', 'Frongoch: y Gwersyll lle Cyfarfu Arweinwyr Iwerddon', 'A new long read: the old whisky works near Bala that held Michael Collins and some 1,800 Irishmen until 23 December 1916, and the lesson they learned from the Cymraeg of the workmen.', 'Erthygl hir newydd: yr hen waith wisgi ger y Bala a ddaliodd Michael Collins a rhyw 1,800 o Wyddelod hyd 23 Rhagfyr 1916, a’r wers a ddysgasant gan Gymraeg y gweithwyr.', 'story-frongoch-camp.html'),
+    ("2026-12-23", 'Six More Old Poems: Gwalchmai and Cynddelw', 'Chwe Hen Gerdd Arall: Gwalchmai a Chynddelw',
+     'Six more old Welsh poems now have their full story: Gwalchmai’s praise of Madog ap Maredudd of Powys, his Dream, his poems to Dafydd and Rhodri, sons of Owain Gwynedd, his praise of Owain “of the line of Aeneas”, and Cynddelw’s awdl to Owain Fychan of Mechain. Three more poem pages, among them the song to Cadfan of Tywyn, gained an In Brief box and questions.',
+     'Mae gan chwe hen gerdd Gymraeg arall eu stori lawn: moliant Gwalchmai i Fadog ap Maredudd o Bowys, ei Freuddwyd, ei gerddi i Ddafydd a Rhodri, meibion Owain Gwynedd, ei foliant i Owain “o hil Eneas”, ac awdl Cynddelw i Owain Fychan o Fechain. Cafodd tair tudalen arall, yn eu plith y gân i Gadfan o Dywyn, flwch Yn Gryno a chwestiynau.',
+     'text-gwalchmai-arwyrain-madog.html'),
     ("2026-12-23", 'Twelve More Old Poems: the Red Book and Gwalchmai', 'Deuddeg Hen Gerdd Arall: y Llyfr Coch a Gwalchmai',
      'Twelve more old Welsh poems now have their full story: the gnomic verses of the Red Book of Hergest, the Fleet of Anglesey, Meilyr’s song of Mynydd Carn, and Gwalchmai’s poems to Owain Gwynedd and to his wife Efa.',
      'Mae gan ddeuddeg hen gerdd Gymraeg arall eu stori lawn: englynion gwirebol Llyfr Coch Hergest, Llynges Fôn, cân Meilyr i Fynydd Carn, a cherddi Gwalchmai i Owain Gwynedd ac i’w wraig Efa.',
@@ -4625,9 +4632,23 @@ TIMES = {
 NEWS.sort(key=lambda n: n[0], reverse=True)
 
 
+# Lines dated ahead wait for their day (Ifan, 22 Dec 2026, item 36): a line shows everywhere at once (home page, What's New,
+# feeds, Menu dot, weekly email) from the first build on its own date in Wales, and nowhere before. The hourly publish always
+# builds afresh after midnight, so nothing else has to run. Finished work should carry the day it goes live.
+def split(news, today):
+    """(lines to show, lines still waiting), by today's date in Wales as YYYY-MM-DD."""
+    return [n for n in news if n[0] <= today], [n for n in news if n[0] > today]
+
+
+NEWS, WAITING = split(NEWS, daily.wales_today().isoformat())
+if WAITING:
+    print(f"What's New: {len(WAITING)} line(s) dated ahead wait for their day (next {WAITING[-1][0]}: {WAITING[-1][1]})")
+
+
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "2026-12-23|text-gwalchmai-arwyrain-madog.html": ['texts/gwalchmai-arwyrain-madog', 'texts/breuddwyd-gwalchmai', 'texts/gwalchmai-dafydd', 'texts/gwalchmai-o-hil-eneas', 'texts/gwalchmai-rhodri', 'texts/cynddelw-awdl-owain-fychan', 'texts/llygad-gwr-bymhawdl', 'texts/llywelyn-fardd-cadfan', 'texts/gwyn-ap-nudd-gwyddno'],
     "2026-12-23|text-meilyr-mynydd-carn.html": ['texts/mochdaw-byd', 'texts/baglawg-byddin', 'texts/mor-yw-gwael-gweled', 'texts/llynges-fon', 'texts/gnawd-gwynt', 'texts/bid-goch-crib-ceiliog', 'texts/gosymddaith-llefoed', 'texts/gwalchmai-o-hil-rhun', 'texts/meilyr-mynydd-carn', 'texts/gwalchmai-o-hil-iago', 'texts/gwalchmai-efa', 'texts/gwalchmai-o-hil-gruffudd'],
     "2026-12-22|text-calan-gaeaf.html": ['texts/meigant', 'texts/ardwyreaf', 'texts/duw-yn-cymorth', 'texts/nac-im-adneirun', 'texts/bendith-y-wenwas', 'texts/deus-ren', 'texts/cyntaf-gair', 'texts/kynaenad-keluit', 'texts/moli-duw', 'texts/brenhin-guirthvin', 'texts/mal-rhod-yn-troi', 'texts/calan-gaeaf'],
     "2026-12-22|text-du-dy-farch.html": ['texts/canu-y-cwrw', 'texts/romani-kar', 'texts/y-gofeisws-byd', 'texts/deus-duw', 'texts/marwnad-y-milfeib', 'texts/canu-gwallawg', 'texts/tra-vom-kyd-keredd', 'texts/dinas-maon', 'texts/gwledig-ar-bennic', 'texts/gogoneddog-arglwydd', 'texts/asswynaf', 'texts/du-dy-farch'],

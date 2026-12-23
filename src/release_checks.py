@@ -96,6 +96,9 @@ def pages(out):
             except ValueError as er:
                 bad.append(f"{os.path.relpath(f, out)}: structured data does not parse ({er})")
         body = _SKIP.sub("", h)
+        own = _ID.findall(re.sub(r"(?s)<script\b.*?</script>", "", h))   # every id once on a page (item 18, 23 Dec 2026)
+        if len(own) != len(set(own)):
+            bad.append(f"{os.path.relpath(f, out)}: id used twice: {', '.join(sorted({i for i in own if own.count(i) > 1})[:4])}")
         for href in set(_A.findall(body)):
             path, _, frag = href.partition("#")
             if not frag or path.startswith(("http", "mailto")) or frag.startswith(("!", ":~")):
