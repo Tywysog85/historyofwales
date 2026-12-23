@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **short_reads_known.txt on a merge conflict** (23 Dec 2026): keep main's list and drop only the pages your own build took off (lines in main but not in your branch's built copy); never take a page off by hand. Two Benfras pages taken off by hand stopped main's build (PR 1915). Script: /tmp/resolve.py pattern (intersection of MERGE_HEAD and HEAD).
 
 - **Batch FIGS hooks** (23 Dec 2026): several woven person files with FIGS can share one loop each in `src/person_long.py` (`for _k in (...): LONG[_k]["figs"] = dict(..., **_wNN.FIGS)`); check every FIGS file name is in `src/photo_files.json` first, so no fetch is needed.
 - **Keep-info "source gone" that isn't (23 Dec 2026):** the source-id check names a key as gone when the page still cites the same address under another key (the reference list shows it once). Check: the key's url (src/cites.py `S`) is still in the built page; then approve with `en/events/x | source key | date | same address still cited`. Adding the key to a sentence in a file that doesn't build that page does nothing: find the page's own file from the removed line (`git diff A B -- src | grep key`).
