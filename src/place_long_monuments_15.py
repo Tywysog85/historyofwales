@@ -232,6 +232,7 @@ LONG["tombs-of-eifionydd"] = _page([
      "## Rhagor i’w Ddarllen"),
     ("-> place-cricieth.html | Criccieth Castle",
      "-> place-cricieth.html | Castell Cricieth"),
+    ("-> place-standing-stones-of-eifionydd.html | Graianog and the Standing Stones of Eifionydd", "-> place-standing-stones-of-eifionydd.html | Graianog a Meini Hirion Eifionydd"),
     ("-> town-criccieth.html | Criccieth",
      "-> town-criccieth.html | Cricieth"),
     ("-> town-llanystumdwy.html | Llanystumdwy",

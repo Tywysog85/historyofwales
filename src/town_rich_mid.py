@@ -724,6 +724,7 @@ LONG["town-ystradgynlais"] = dict(rich=True, en=[
     "Up the valley the world-famous opera singer Adelina Patti lived in a castle of her own, and in 1897 she opened the Grand Theatre in Swansea.[[cite:g02-wo-grandpatti]]",
     "## People",
     "The composer Daniel Protheroe was born at Ystradgynlais in 1866, and at only sixteen he led the town’s choir to the prize at the Llandeilo eisteddfod. The Josef Herman Art Foundation, founded in 2002, has its home in the town’s Welfare Hall.[[cite:g02-dwb-protheroe,g02-dwb-herman]]",
+    "-> story-dan-yr-ogof-caves.html | Dan yr Ogof: the brothers who took a coracle into the mountain",
 ], cy=[
     "Mae Ystradgynlais, ym mlaenau Cwm Tawe, yn dref o haearn a glo, ac am un mlynedd ar ddeg yn gartref i’r arlunydd Josef Herman.[[cite:g02-dwb-herman,pi-dthomas-dwb]]",
     "|| Geni Daniel Protheroe | 1866[[cite:g02-dwb-protheroe]]",
@@ -737,6 +738,7 @@ LONG["town-ystradgynlais"] = dict(rich=True, en=[
     "I fyny’r cwm roedd y gantores opera fyd-enwog Adelina Patti yn byw yn ei chastell ei hun, ac yn 1897 agorodd hi Theatr y Grand yn Abertawe.[[cite:g02-wo-grandpatti]]",
     "## Pobl",
     "Ganwyd y cyfansoddwr Daniel Protheroe yn Ystradgynlais yn 1866, ac yn ddim ond un ar bymtheg oed arweiniodd gôr y dref i’r wobr yn eisteddfod Llandeilo. Mae cartref Sefydliad Celf Josef Herman, a sefydlwyd yn 2002, yn Neuadd Les y dref.[[cite:g02-dwb-protheroe,g02-dwb-herman]]",
+    "-> story-dan-yr-ogof-caves.html | Dan yr Ogof: y brodyr a aeth â chwrwgl i berfedd y mynydd",
 ])
 
 # ---------- Ceredigion ----------
@@ -1278,6 +1280,7 @@ LONG["town-tenby"] = dict(rich=True, en=[
     "Sir William Paxton’s sea-water baths, designed by S. P. Cockerell, were built in 1806–09, and their porch still carries a line of Euripides in Greek, ‘The sea cleanses all the evils of men’. They mark the making of Tenby as a resort.[[cite:g03-cadw-paxton-baths]]",
     "## Augustus and Gwen John",
     "Gwen and Augustus John grew up here after their mother died in 1884, and Gwen’s first surviving oil paintings include a view of Tenby harbour.[[cite:pm-gj-dwb,pm-ajo-dwb]]",
+    "-> story-welsh-christmas-customs.html | Torches, toffee and carols: the old Welsh Christmas Eve",
 ], cy=[
     "Canwyd clod Dinbych-y-pysgod mewn cerdd Gymraeg o’r 800au fel caer brenhinoedd Dyfed, ac mae ei muriau canoloesol, ymhlith y pwysicaf ym Mhrydain, yn dal i amgylchynu’r hen dref.[[cite:g03-dark-etmic,g03-cadw-tenby-walls]]",
     "|| Etmic Dinbych | yr 800au[[cite:g03-dark-etmic]]",
@@ -1298,6 +1301,7 @@ LONG["town-tenby"] = dict(rich=True, en=[
     "Codwyd baddonau dŵr môr Syr William Paxton, a gynlluniwyd gan S. P. Cockerell, yn 1806–09, ac mae eu portsh yn dal i gario llinell Euripides mewn Groeg, ‘Mae’r môr yn glanhau holl ddrygau dynion’. Maent yn nodi twf Dinbych-y-pysgod yn gyrchfan.[[cite:g03-cadw-paxton-baths]]",
     "## Augustus a Gwen John",
     "Magwyd Gwen ac Augustus John yma wedi i’w mam farw yn 1884, ac ymhlith darluniau olew cynharaf Gwen sydd wedi goroesi mae golygfa o harbwr Dinbych-y-pysgod.[[cite:pm-gj-dwb,pm-ajo-dwb]]",
+    "-> story-welsh-christmas-customs.html | Ffaglau, cyflaith a charolau: yr hen Noswyl Nadolig Gymreig",
 ])
 LONG["town-milford-haven"] = dict(rich=True, en=[
     "Milford Haven, Aberdaugleddau, is a planned town of the 1790s, laid out on a grid of streets on the north shore of the great waterway of the haven.[[cite:g03-heneb-milford]]",
