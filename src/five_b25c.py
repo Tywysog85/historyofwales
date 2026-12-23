@@ -310,7 +310,7 @@ ADD["event:The first iron"] = dict(
     en=[
         "## Twenty-One Treasures",
         "The workmen who deepened the lake brought up twenty-one things of bronze and iron in all.[[cite:g31-cvm-llynfawr]] Besides the sword, the spearhead and the sickle, there were chisels, socketed axes, a razor and the fittings of horse harness, all of the very beginning of the Iron Age, about 750 to 600 BC.[[cite:g31-nmw-llynfawr]]",
-        "The museum counts the sickle and the sword among the earliest iron objects made in Britain.[[cite:g31-nmw-llynfawr]] Archaeologists place the sword in the stage of the early Iron Age known across Europe as Hallstatt C.[[cite:fb-llynfawr-sword]] Some of the things in the hoard had come from other parts of Britain and from the Continent, so the people of the Rhigos were part of a world that reached far over the sea.[[cite:g31-nmw-llynfawr]]",
+        "The museum counts the sickle and the sword among the earliest iron objects made in Britain.[[cite:g31-nmw-llynfawr]] Archaeologists place the sword in the stage of the early Iron Age known across Europe as Hallstatt C.[[cite:fb-llynfawr-sword]]",
         "Each piece tells something of the people who laid it there. The harness speaks of horses and of those rich enough to keep them, the axes and chisels of woodwork and building, the sickle of the harvest, and the razor of the care people took over how they looked.[[cite:g31-nmw-llynfawr]]",
         "## The Cauldrons of the Lake",
         "The greatest things in the hoard were the two bronze cauldrons. One was found in 1913, in the peat at the bottom of the drained lake, by workmen who were clearing it away.[[cite:g31-nmw-llynfawr]] The second, with the iron sword, was the subject of its own report in the journal of the Society of Antiquaries of London.[[cite:fb-fox-llynfawr]]",
@@ -325,7 +325,7 @@ ADD["event:The first iron"] = dict(
     cy=[
         "## Un ar hugain o drysorau",
         "Cododd y gweithwyr a ddyfnhaodd y llyn un ar hugain o bethau o efydd a haearn i gyd.[[cite:g31-cvm-llynfawr]] Heblaw’r cleddyf, pen y waywffon a’r cryman, roedd cynion, bwyeill soced, rasel a darnau o harnais ceffyl, i gyd o ddechrau cyntaf Oes yr Haearn, tua 750 i 600 CC.[[cite:g31-nmw-llynfawr]]",
-        "Mae’r amgueddfa’n cyfrif y cryman a’r cleddyf ymhlith y pethau haearn cynharaf a wnaed ym Mhrydain.[[cite:g31-nmw-llynfawr]] Mae archaeolegwyr yn gosod y cleddyf yn y cyfnod o Oes yr Haearn gynnar a adwaenir ledled Ewrop fel Hallstatt C.[[cite:fb-llynfawr-sword]] Roedd rhai o bethau’r celc wedi dod o rannau eraill o Brydain ac o’r Cyfandir, felly roedd pobl y Rhigos yn rhan o fyd a ymestynnai ymhell dros y môr.[[cite:g31-nmw-llynfawr]]",
+        "Mae’r amgueddfa’n cyfrif y cryman a’r cleddyf ymhlith y pethau haearn cynharaf a wnaed ym Mhrydain.[[cite:g31-nmw-llynfawr]] Mae archaeolegwyr yn gosod y cleddyf yn y cyfnod o Oes yr Haearn gynnar a adwaenir ledled Ewrop fel Hallstatt C.[[cite:fb-llynfawr-sword]]",
         "Mae pob darn yn dweud rhywbeth am y bobl a’i gosododd yno. Mae’r harnais yn sôn am geffylau ac am rai digon cyfoethog i’w cadw, y bwyeill a’r cynion am waith coed ac adeiladu, y cryman am y cynhaeaf, a’r rasel am y gofal a gymerai pobl o’u golwg.[[cite:g31-nmw-llynfawr]]",
         "## Crochanau’r llyn",
         "Y pethau mwyaf yn y celc oedd y ddau grochan efydd. Cafwyd hyd i un yn 1913, yn y mawn ar waelod y llyn a ddraeniwyd, gan weithwyr a oedd yn ei glirio.[[cite:g31-nmw-llynfawr]] Bu’r ail, gyda’r cleddyf haearn, yn destun adroddiad ei hun yng nghylchgrawn Cymdeithas Hynafiaethwyr Llundain.[[cite:fb-fox-llynfawr]]",
@@ -408,14 +408,14 @@ ADD["battle:coity1405"] = dict(
 # ================================================================ sources: Shrewsbury 1403
 _c("f25c-brad-south1403", ("Bradley", "Bradley"), "Owen Glyndwr and the Last Struggle for Welsh Independence, chapter VI, ‘The Battle of Shrewsbury, 1403’, pp. 190–192", _BRAD,
    ("While the castles of Harlech, Criccieth, Conwy, Caernarfon and Rhuddlan were hard pressed, Owain moved south; Jankyn "
-    "Hanard, constable of Dinefwr, wrote to his brother at Brecon that Glyndŵr dominated the whole country round with 8,240 "
+    "Havard, constable of Dinefwr, wrote to his brother at Brecon that Glyndŵr dominated the whole country round with 8,240 "
     "spears, with Rhys Gethin, Henry Don, Rhys Ddu and Rhys ap Gruffudd ap Llywelyn, and Jenkin ap Llywelyn, William Gwyn, "
     "Thomas ap David and many other gentlemen with him in person; he told of the taking of Carmarthen, town and castles; a "
     "second letter early in July said Owain was still deciding whether to burn Carmarthen, and that he and most of his army "
     "had moved on to Kidwelly; on 9 July Owain halted at St Clears and opened talks with Thomas Carew, and later made his "
     "headquarters at Carmarthen for several days.",
     "Tra oedd cestyll Harlech, Cricieth, Conwy, Caernarfon a Rhuddlan dan bwysau mawr, symudodd Owain tua’r de; ysgrifennodd "
-    "Jankyn Hanard, cwnstabl Dinefwr, at ei frawd yn Aberhonddu fod Glyndŵr yn rheoli’r holl wlad o gwmpas gydag 8,240 o "
+    "Jankyn Havard, cwnstabl Dinefwr, at ei frawd yn Aberhonddu fod Glyndŵr yn rheoli’r holl wlad o gwmpas gydag 8,240 o "
     "waywffyn, a Rhys Gethin, Henry Don, Rhys Ddu a Rhys ap Gruffudd ap Llywelyn, a Jenkin ap Llywelyn, William Gwyn, Thomas ap "
     "Dafydd a llawer o fonheddwyr eraill gydag ef yn bersonol; soniodd am gipio Caerfyrddin, y dref a’r cestyll; dywedai ail "
     "lythyr yn gynnar ym mis Gorffennaf fod Owain yn dal i benderfynu a losgai Gaerfyrddin, a’i fod ef a’r rhan fwyaf o’i fyddin "
@@ -447,7 +447,7 @@ ADD["battle:shrewsbury1403"] = dict(
     en=[
         "## Owain in the South",
         "The army of Cymry that Hotspur hoped for never reached the field, and the reason lies far to the south and west. That summer, while the king’s castles of Harlech, Criccieth, Conwy, Caernarfon and Rhuddlan were hard pressed, Owain had moved south into the valley of the Tywi.[[cite:f25c-brad-south1403]]",
-        "Jankyn Hanard, the constable of Dinefwr Castle, wrote to his brother at Brecon that Glyndŵr ruled the whole country round with 8,240 spears behind him. With him were Rhys Gethin, the victor of Bryn Glas, Henry Don, Rhys Ddu and Rhys ap Gruffudd ap Llywelyn, and Jenkin ap Llywelyn, William Gwyn, Thomas ap Dafydd and many other gentlemen in person.[[cite:f25c-brad-south1403]]",
+        "Jankyn Havard, the constable of Dinefwr Castle, wrote to his brother at Brecon that Glyndŵr ruled the whole country round with 8,240 spears behind him. With him were Rhys Gethin, the victor of Bryn Glas, Henry Don, Rhys Ddu and Rhys ap Gruffudd ap Llywelyn, and Jenkin ap Llywelyn, William Gwyn, Thomas ap Dafydd and many other gentlemen in person.[[cite:f25c-brad-south1403]]",
         "The constable told too of the taking of Carmarthen, town and castles. A second letter, early in July, said that Owain was still deciding whether to burn Carmarthen, and that he and most of his army had moved on to the great castle of Kidwelly by the sea. On 9 July Owain halted at St Clears and opened talks with Thomas Carew, lord of the west of Pembrokeshire, and afterwards he made Carmarthen his headquarters for several days.[[cite:f25c-brad-south1403]]",
         "## A Hundred Miles Away",
         "Bradley was sure that Owain knew of Hotspur’s plan, but that the plans went wrong or the messengers went astray. On 12 July Owain was still talking with Carew, and for the next few days he was before the castle of Dinefwr. He had no thought then of leaving the south, and when the battle was fought he was nearly a hundred miles away.[[cite:f25c-brad-allies1403]]",
@@ -463,13 +463,13 @@ ADD["battle:shrewsbury1403"] = dict(
     cy=[
         "## Owain yn y de",
         "Ni chyrhaeddodd y fyddin o Gymry y gobeithiai Hotspur amdani y maes erioed, ac mae’r rheswm ymhell i’r de a’r gorllewin. Yr haf hwnnw, tra oedd cestyll y brenin yn Harlech, Cricieth, Conwy, Caernarfon a Rhuddlan dan bwysau mawr, roedd Owain wedi symud tua’r de i ddyffryn Tywi.[[cite:f25c-brad-south1403]]",
-        "Ysgrifennodd Jankyn Hanard, cwnstabl Castell Dinefwr, at ei frawd yn Aberhonddu fod Glyndŵr yn rheoli’r holl wlad o gwmpas gydag 8,240 o waywffyn y tu ôl iddo. Gydag ef roedd Rhys Gethin, buddugwr Bryn Glas, Henry Don, Rhys Ddu a Rhys ap Gruffudd ap Llywelyn, a Jenkin ap Llywelyn, William Gwyn, Thomas ap Dafydd a llawer o fonheddwyr eraill yn bersonol.[[cite:f25c-brad-south1403]]",
+        "Ysgrifennodd Jankyn Havard, cwnstabl Castell Dinefwr, at ei frawd yn Aberhonddu fod Glyndŵr yn rheoli’r holl wlad o gwmpas gydag 8,240 o waywffyn y tu ôl iddo. Gydag ef roedd Rhys Gethin, buddugwr Bryn Glas, Henry Don, Rhys Ddu a Rhys ap Gruffudd ap Llywelyn, a Jenkin ap Llywelyn, William Gwyn, Thomas ap Dafydd a llawer o fonheddwyr eraill yn bersonol.[[cite:f25c-brad-south1403]]",
         "Soniodd y cwnstabl hefyd am gipio Caerfyrddin, y dref a’r cestyll. Dywedai ail lythyr, yn gynnar ym mis Gorffennaf, fod Owain yn dal i benderfynu a losgai Gaerfyrddin, a’i fod ef a’r rhan fwyaf o’i fyddin wedi symud ymlaen i gastell mawr Cydweli ar lan y môr. Ar 9 Gorffennaf arhosodd Owain yn Sanclêr ac agor trafodaeth â Thomas Carew, arglwydd gorllewin Sir Benfro, ac wedyn gwnaeth Gaerfyrddin yn bencadlys iddo am rai dyddiau.[[cite:f25c-brad-south1403]]",
         "## Gan milltir i ffwrdd",
         "Roedd Bradley yn sicr fod Owain yn gwybod am gynllun Hotspur, ond i’r cynlluniau fynd o chwith neu i’r negeswyr fynd ar goll. Ar 12 Gorffennaf roedd Owain yn dal i drafod â Carew, ac am y dyddiau nesaf roedd o flaen castell Dinefwr. Nid oedd ganddo feddwl bryd hynny am adael y de, a phan ymladdwyd y frwydr roedd bron gan milltir i ffwrdd.[[cite:f25c-brad-allies1403]]",
         "Darluniodd beirdd ac awduron rhamant diweddarach ef yn gwylio’r frwydr o bren derw pell. Yn hytrach, dengys llythyrau’r haf hwnnw ef wrth ei waith yn nyffryn Tywi, yn feistr ar y de.[[cite:f25c-brad-allies1403]][[cite:f25c-brad-south1403]]",
         "## Gobeithion y cynghreiriaid",
-        "Pe bai Hotspur wedi ennill, i Iarll ifanc y Mars yr âi’r goron yn ôl pob tebyg, y gwir etifedd yng ngolwg ei gyfeillion. Safai ei ewythr, Edmund Mortimer, mab-yng-nghyfraith Owain, yn agos iawn ato, a noda Bradley fod gan Mortimer ewyllys da’r Cymry, am fod ei diroedd yn eu gwlad ac am fod gwaed Llywelyn ab Iorwerth yn ei wythiennau.[[cite:f25c-brad-allies1403]]",
+        "Pe bai Hotspur wedi ennill, i Iarll ifanc y Mers yr âi’r goron yn ôl pob tebyg, y gwir etifedd yng ngolwg ei gyfeillion. Safai ei ewythr, Edmund Mortimer, mab-yng-nghyfraith Owain, yn agos iawn ato, a noda Bradley fod gan Mortimer ewyllys da’r Cymry, am fod ei diroedd yn eu gwlad ac am fod gwaed Llywelyn ab Iorwerth yn ei wythiennau.[[cite:f25c-brad-allies1403]]",
         "Credai Bradley fod rhyw gynllun tebyg i’r Cytundeb Tridarn diweddarach eisoes ym meddyliau’r cynghreiriaid cyn yr Amwythig, a bod gwobr Owain ynddo yn amlwg i bawb.[[cite:f25c-brad-allies1403]]",
         "## Ymdaith gyflym y brenin",
         "Roedd y Brenin Harri yn Lichfield pan gyrhaeddodd y newydd ef. Gweithredodd ar unwaith, ac mewn dim ond pum diwrnod, ddydd Gwener 20 Gorffennaf, marchogodd ef a Thywysog Cymru i’r Amwythig gyda’u byddin, mewn pryd o drwch blewyn.[[cite:f25c-brad-allies1403]]",
@@ -708,7 +708,7 @@ ADD["battle:penmon971"] = dict(
 ADD["battle:catraeth"] = dict(
     en=[
         "## The Book of Aneirin",
-        "The poem that keeps the men of Catraeth alive has come down in a single medieval book. Y Gododdin survives in only one medieval copy, the Book of Aneirin; in Sir Ifor Williams’s edition, Canu Aneirin of 1938, it is a poem of 1,257 lines in 103 stanzas, and beside it the book holds four shorter poems, the Gorchanau.[[cite:tb10-jarman-intro]]",
+        "Y Gododdin survives in only one medieval copy, the Book of Aneirin; in Sir Ifor Williams’s edition, Canu Aneirin of 1938, it is a poem of 1,257 lines in 103 stanzas, and beside it the book holds four shorter poems, the Gorchanau.[[cite:tb10-jarman-intro]]",
         "The book is believed to have been written about 1265, on 38 pages of animal skin, in the last decades of the independent rule of the princes of Wales. It is owned by Cardiff Council and kept at the National Library of Wales, and it was the last of the Four Ancient Books of Wales to be put online.[[cite:g07-bbc-aneirin]]",
         "Two scribes wrote it. The first set down the words ‘This is Y Gododdin. Aneirin sang it’, and copied eighty-eight stanzas. The second, working from an older text, added more, and much of his part is still in Old Welsh spelling.[[cite:tb10-jarman-ms]]",
         "## The Name of Arthur",
@@ -724,7 +724,7 @@ ADD["battle:catraeth"] = dict(
     ],
     cy=[
         "## Llyfr Aneirin",
-        "Mewn un llyfr canoloesol y daeth y gerdd sy’n cadw gwŷr Catraeth yn fyw i lawr i’r oesoedd wedyn. Dim ond un copi canoloesol o’r Gododdin sydd ar glawr, Llyfr Aneirin; yn argraffiad Syr Ifor Williams, Canu Aneirin yn 1938, mae’n gerdd o 1,257 o linellau mewn 103 o benillion, ac wrth ei hochr mae’r llyfr yn cadw pedair cerdd fyrrach, y Gorchanau.[[cite:tb10-jarman-intro]]",
+        "Dim ond un copi canoloesol o’r Gododdin sydd ar glawr, Llyfr Aneirin; yn argraffiad Syr Ifor Williams, Canu Aneirin yn 1938, mae’n gerdd o 1,257 o linellau mewn 103 o benillion, ac wrth ei hochr mae’r llyfr yn cadw pedair cerdd fyrrach, y Gorchanau.[[cite:tb10-jarman-intro]]",
         "Credir i’r llyfr gael ei ysgrifennu tua 1265, ar 38 tudalen o groen anifail, yn negawdau olaf rheolaeth annibynnol tywysogion Cymru. Mae’n eiddo i Gyngor Caerdydd ac yn cael ei gadw yn Llyfrgell Genedlaethol Cymru, a hwn oedd yr olaf o Bedwar Llyfr Hynafol Cymru i’w roi ar-lein.[[cite:g07-bbc-aneirin]]",
         "Dau gopïydd a’i hysgrifennodd. Ysgrifennodd y cyntaf nodyn yn dweud mai hwn yw’r Gododdin ac mai Aneirin a’i canodd, a chopïo wyth deg wyth o benillion. Ychwanegodd yr ail, gan weithio o destun hŷn, ragor, ac mae llawer o’i ran ef yn dal mewn orgraff Hen Gymraeg.[[cite:tb10-jarman-ms]]",
         "## Enw Arthur",

@@ -1080,7 +1080,7 @@ ADD["battle:pencader1041"] = dict(
         "## Ni fynnai’r de ei ddofi",
         "Hyd yn oed wedi i Hywel syrthio yn 1044, nid oedd gafael Gruffudd ar y de byth yn hawdd. Y flwyddyn ganlynol cododd "
         "cystadleuydd newydd, Gruffudd ap Rhydderch ab Iestyn, o dylwyth o Erging a Gwent Uwch Coed, a allai alw ar gof tad a "
-        "fu’n teyrnasu’n ogoneddus. Yn 1047 lladdodd uchelwyr Ystrad Tywi, ‘now as ever untamable in their independence’, fel "
+        "fu’n teyrnasu’n ogoneddus. Yn 1047 lladdodd uchelwyr Ystrad Tywi, ‘mor annofadwy yn eu hannibyniaeth ag erioed’, fel "
         "yr ysgrifennodd Lloyd, 140 o wŷr teulu Gruffudd ap Llywelyn, ac am wyth mlynedd Gruffudd ap Rhydderch oedd brenin "
         "Deheubarth.[[cite:f14b-lloyd2-hywel]]",
         "Mae’r Brut yn cofnodi’r stori flwyddyn wrth flwyddyn: gwaith Pen Cadeir; buddugoliaeth Hywel dros yr ysbeilwyr ym "

@@ -166,10 +166,12 @@ ADD["event:The Senedd building opens"] = dict(
         "Then the work stopped. In July 2001 the Assembly ended the appointment of the Richard Rogers Partnership as "
         "architects, and at the end of the month work on the site came to a halt while the Assembly invited builders "
         "to propose how the design could be finished and built. Hoardings went up round the empty ground, and the "
-        "Pierhead Building beside it was kept open and safe for the public.[[cite:r0412b-senedd-2001]] As the "
+        "Pierhead Building beside it was kept open and safe for the public.[[cite:r0412b-senedd-2001,g17-senedd-2001]] As the "
         "architects themselves later put it, the first contract had lacked certainty of cost and time, and so the "
         "answer was a new kind of contract, in which one builder would design and build for a fixed price, with the "
-        "Rogers team brought back to finish their own design.[[cite:r0412b-rshp]]",
+        "Rogers team brought back to finish their own design.[[cite:r0412b-rshp]] So the date moved: in April 2003 "
+        "the Assembly’s Audit Committee reported that the building, first planned for April 2001, was now expected "
+        "to be finished in the summer of 2005.[[cite:g17-senedd-audit-2003]]",
         "Tenders came in on 16 December 2002, and in January 2003 Taylor Woodrow was chosen as the preferred bidder. "
         "On 1 July 2003 the Assembly debated the contract, a lump sum of £40.997 million before VAT for what the motion "
         "called a ‘landmark Assembly Building Debating Chamber’, and agreed it. The First Minister signed the contract "
@@ -224,7 +226,7 @@ ADD["event:The Senedd building opens"] = dict(
         "of the high ideals to which public service aspires’; it was ‘accessible and welcoming to all’, it emphasised "
         "‘the openness of democracy’, and it showed ‘pride and confidence’ in the future of Wales. She asked the members "
         "to make the National Assembly ‘a true symbol of Wales’.[[cite:r0412b-queen-2006]]",
-        "Gifts came from far away. The Parliament of New South Wales gave the Assembly a mace, carried in by its own "
+        "The mace from New South Wales was carried in by that parliament’s own "
         "Serjeant-at-Arms, and the Presiding Officer gave the Queen the first gold striking of a new £5 coin, made by "
         "the Royal Mint at Llantrisant for her eightieth birthday. That year the national anthem, Hen Wlad fy Nhadau, "
         "was itself 150 years old, and it was played that day. In the evening the members went to the Wales "
@@ -232,7 +234,7 @@ ADD["event:The Senedd building opens"] = dict(
         "role.[[cite:r0412b-senedd-opening]]",
         "!! person-rhodri-morgan",
         "## A Building Taken to Heart",
-        "I think the best measure of a public building is whether the people come, and they did. On 18 January 2012, "
+        "The people came. On 18 January 2012, "
         "less than six years after the opening, the Senedd welcomed its millionth visitor, Samantha Hailes of Cardiff, "
         "who was met by the Presiding Officer, Rosemary Butler, and shown round. She called it ‘a stunning building in "
         "a perfect location’. Ivan Harbour, one of its architects, said that ‘The Senedd remains very close to us’, "
@@ -253,10 +255,12 @@ ADD["event:The Senedd building opens"] = dict(
         "Yna daeth y gwaith i ben. Ym mis Gorffennaf 2001 daeth y Cynulliad â phenodiad Partneriaeth Richard Rogers yn "
         "benseiri i ben, ac ar ddiwedd y mis peidiodd y gwaith ar y safle tra gwahoddai’r Cynulliad adeiladwyr i gynnig "
         "sut y gellid gorffen y cynllun a’i godi. Codwyd hysbysfyrddau o amgylch y tir gwag, a chadwyd Adeilad y "
-        "Pierhead gerllaw ar agor ac yn ddiogel i’r cyhoedd.[[cite:r0412b-senedd-2001]] Fel y dywedodd y penseiri eu "
+        "Pierhead gerllaw ar agor ac yn ddiogel i’r cyhoedd.[[cite:r0412b-senedd-2001,g17-senedd-2001]] Fel y dywedodd y penseiri eu "
         "hunain yn ddiweddarach, nid oedd sicrwydd o gost nac amser yn y contract cyntaf, ac felly’r ateb oedd contract "
         "o fath newydd, lle byddai un adeiladwr yn cynllunio ac yn codi’r adeilad am bris sefydlog, a thîm Rogers yn "
-        "dod yn ôl i orffen eu cynllun eu hunain.[[cite:r0412b-rshp]]",
+        "dod yn ôl i orffen eu cynllun eu hunain.[[cite:r0412b-rshp]] Felly symudodd y dyddiad: ym mis Ebrill 2003 "
+        "adroddodd Pwyllgor Archwilio’r Cynulliad fod disgwyl gorffen yr adeilad, a gynlluniwyd gyntaf ar gyfer Ebrill "
+        "2001, yn haf 2005.[[cite:g17-senedd-audit-2003]]",
         "Daeth y tendrau i law ar 16 Rhagfyr 2002, ac ym mis Ionawr 2003 dewiswyd Taylor Woodrow yn gynigydd a ffefrir. "
         "Ar 1 Gorffennaf 2003 trafododd y Cynulliad y contract, cyfandaliad o £40.997 miliwn cyn TAW am yr hyn a alwai’r "
         "cynnig yn ‘Siambr Drafod Adeilad y Cynulliad a fydd yn dirnod’, a chytuno arno. Llofnododd y Prif Weinidog y "
@@ -311,15 +315,15 @@ ADD["event:The Senedd building opens"] = dict(
         "ein hatgoffa o’r delfrydau uchel y mae gwasanaeth cyhoeddus yn anelu atynt’; roedd yn ‘hygyrch ac yn "
         "groesawgar i bawb’, yn pwysleisio ‘natur agored democratiaeth’, ac yn dangos ‘balchder a hyder’ yn nyfodol "
         "Cymru. Gofynnodd i’r aelodau wneud y Cynulliad Cenedlaethol ‘yn wir symbol o Gymru’.[[cite:r0412b-queen-2006]]",
-        "Daeth rhoddion o bell. Rhoddodd Senedd De Cymru Newydd fyrllysg i’r Cynulliad, a gariwyd i mewn gan ei "
-        "Rhingyll wrth Arfau ei hun, a rhoddodd y Llywydd i’r Frenhines y darn aur cyntaf o ddarn £5 newydd, a wnaed gan "
+        "Cariwyd y byrllysg o Dde Cymru Newydd i mewn gan Ringyll wrth Arfau’r senedd honno ei "
+        "hun, a rhoddodd y Llywydd i’r Frenhines y darn aur cyntaf o ddarn £5 newydd, a wnaed gan "
         "y Bathdy Brenhinol yn Llantrisant ar gyfer ei phen-blwydd yn bedwar ugain. Y flwyddyn honno roedd yr anthem "
         "genedlaethol, Hen Wlad fy Nhadau, ei hun yn 150 oed, a chwaraewyd hi y diwrnod hwnnw. Gyda’r nos aeth yr "
         "aelodau i Ganolfan Mileniwm Cymru gerllaw i glywed The Flying Dutchman gan Opera Cenedlaethol Cymru, a Bryn "
         "Terfel yn y brif ran.[[cite:r0412b-senedd-opening]]",
         "!! person-rhodri-morgan",
         "## Adeilad a Gymerwyd at y Galon",
-        "Credaf mai’r prawf gorau ar adeilad cyhoeddus yw a ddaw’r bobl iddo, a dod a wnaethant. Ar 18 Ionawr 2012, lai "
+        "Daeth y bobl. Ar 18 Ionawr 2012, lai "
         "na chwe blynedd wedi’r agoriad, croesawodd y Senedd ei miliynfed ymwelydd, Samantha Hailes o Gaerdydd, a "
         "gyfarchwyd gan y Llywydd, Rosemary Butler, a’i thywys o amgylch. Galwodd hi’r lle yn ‘adeilad syfrdanol mewn "
         "lleoliad perffaith’. Dywedodd Ivan Harbour, un o’i benseiri, fod y Senedd ‘yn agos iawn atom o hyd’, a bod "

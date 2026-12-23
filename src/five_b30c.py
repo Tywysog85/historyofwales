@@ -570,7 +570,7 @@ _c("f30c-darwin-1842", ("Darwin, 1842", "Darwin, 1842"),
     "striking dome-formed rocks; near Capel Curig almost every dome of rock south of the inn bears one or more large angular blocks of "
     "foreign rock, the largest about 26 feet by 12; at Bethesda unstratified earth 10 to 40 feet thick holds deeply scored boulders, a "
     "till he believed was laid down beneath the sea; Joshua Trimmer had found broken sea shells beneath twenty feet of sand and gravel on "
-    "Moel Tryfan, 1,192 feet high, which Darwin climbed, finding near the summit rounded chalk flints and pieces of white granite.",
+    "Moel Tryfan, which Darwin climbed and put at 1,192 feet high, finding near the summit rounded chalk flints and pieces of white granite.",
     "Dan arweiniad cofiant William Buckland ar ffenomenau rhewlifol yn Eryri (a ddarllenwyd i’r Gymdeithas Ddaearegol ar 15 Rhagfyr "
     "1841), ymwelodd Darwin â’r mannau a ddisgrifiodd Buckland; nodasai Buckland dwmpathau filltir i’r dwyrain o Lyn Ogwen fel marian "
     "ochr rhewlif yn dod i lawr o’r Glyder; ym mhen deheuol Llyn Idwal cafodd Darwin dair crib gul syth, ag olion pedwaredd, a’r allanol "
@@ -579,8 +579,8 @@ _c("f30c-darwin-1842", ("Darwin, 1842", "Darwin, 1842"),
     "rhwystr y llifodd yr iâ drosto i Nant Ffrancon, 400 i 500 troedfedd o uchder, yn dangos creigiau cromennog trawiadol; ger Capel Curig "
     "mae bron bob cromen o graig i’r de o’r dafarn yn dwyn un neu ragor o flociau onglog mawr o graig ddieithr, y mwyaf tua 26 troedfedd "
     "wrth 12; ym Methesda mae pridd di-haen 10 i 40 troedfedd o drwch yn dal clogfeini wedi’u crafu’n ddwfn, til a gredai a osodwyd dan y "
-    "môr; cawsai Joshua Trimmer gregyn môr toredig dan ugain troedfedd o dywod a graean ar Foel Tryfan, 1,192 troedfedd o uchder, a "
-    "dringodd Darwin hi, gan gael ger y copa gerrig fflint sialc crwn a darnau o wenithfaen gwyn."),
+    "môr; cawsai Joshua Trimmer gregyn môr toredig dan ugain troedfedd o dywod a graean ar Foel Tryfan, a "
+    "dringodd Darwin hi, gan roi ei huchder yn 1,192 troedfedd a chael ger y copa gerrig fflint sialc crwn a darnau o wenithfaen gwyn."),
    "https://darwin-online.org.uk/content/frameset?pageseq=1&itemID=F1660&viewtype=text")
 
 _c("f30c-pen1-well", _PEN, "Tours in Wales, vol. I, pp. 40–44: St Wenefrede’s Well and Chapel", _PEN_BY,
@@ -772,7 +772,7 @@ ADD["event:The ice retreats"] = dict(
         "All round the lake, and even beneath its water, Darwin found the rocks smoothed and scored. The steep barrier over which the ice had poured down into Nant Ffrancon, 400 to 500 feet from top to foot, was covered with rounded domes of rock. Near Capel Curig almost every dome south of the inn carried one or more great angular blocks of rock brought from elsewhere, the largest about 26 feet long and 12 broad.[[cite:f30c-darwin-1842]]",
         "Lower down, at Bethesda, he found beds of earth 10 to 40 feet thick, full of boulders that had been deeply scored by the ice. He believed this till had been laid down in a sloping sheet beneath the sea, pushed out by the great glacier that came down Nant Ffrancon.[[cite:f30c-darwin-1842]]",
         "## Shells on Moel Tryfan",
-        "The sea had a part in the story too. The geologist Joshua Trimmer had found broken sea shells under twenty feet of sand and gravel on Moel Tryfan, south-east of Caernarfon, and Darwin climbed the hill to see. It stands 1,192 feet above the sea, strewn with boulders, and near the top he found rounded chalk flints and small pieces of white granite.[[cite:f30c-darwin-1842]]",
+        "The sea had a part in the story too. The geologist Joshua Trimmer had found broken sea shells under twenty feet of sand and gravel on Moel Tryfan, south-east of Caernarfon, and Darwin climbed the hill to see. Darwin put its height at 1,192 feet; it was strewn with boulders, and near the top he found rounded chalk flints and small pieces of white granite.[[cite:f30c-darwin-1842]]",
         "So the cwms and valleys of Eryri still keep the last days of the ice, the same melting that, far below on the coasts, opened the land again to the hunters who came back into Wales.",
     ],
     cy=[
@@ -783,7 +783,7 @@ ADD["event:The ice retreats"] = dict(
         "O amgylch y llyn i gyd, a hyd yn oed dan ei ddŵr, cafodd Darwin y creigiau wedi’u llyfnhau a’u crafu. Roedd y rhwystr serth y tywalltasai’r iâ drosto i lawr i Nant Ffrancon, 400 i 500 troedfedd o’r brig i’r gwaelod, yn llawn cromennau crwn o graig. Ger Capel Curig roedd bron bob cromen i’r de o’r dafarn yn cario un neu ragor o flociau onglog mawr o graig a ddygwyd o fannau eraill, y mwyaf tua 26 troedfedd o hyd a 12 o led.[[cite:f30c-darwin-1842]]",
         "Yn is i lawr, ym Methesda, cafodd welyau o bridd 10 i 40 troedfedd o drwch, yn llawn clogfeini a grafwyd yn ddwfn gan yr iâ. Credai i’r til hwn gael ei osod yn haen oleddol dan y môr, wedi’i wthio allan gan y rhewlif mawr a ddaeth i lawr Nant Ffrancon.[[cite:f30c-darwin-1842]]",
         "## Cregyn ar Foel Tryfan",
-        "Roedd gan y môr ran yn yr hanes hefyd. Cawsai’r daearegwr Joshua Trimmer gregyn môr toredig dan ugain troedfedd o dywod a graean ar Foel Tryfan, i’r de-ddwyrain o Gaernarfon, a dringodd Darwin y bryn i weld. Saif 1,192 troedfedd uwch y môr, yn frith o glogfeini, a ger y copa cafodd gerrig fflint sialc crwn a darnau bach o wenithfaen gwyn.[[cite:f30c-darwin-1842]]",
+        "Roedd gan y môr ran yn yr hanes hefyd. Cawsai’r daearegwr Joshua Trimmer gregyn môr toredig dan ugain troedfedd o dywod a graean ar Foel Tryfan, i’r de-ddwyrain o Gaernarfon, a dringodd Darwin y bryn i weld. Rhoddodd Darwin ei uchder yn 1,192 troedfedd; roedd yn frith o glogfeini, a ger y copa cafodd gerrig fflint sialc crwn a darnau bach o wenithfaen gwyn.[[cite:f30c-darwin-1842]]",
         "Felly ceidw cymoedd a dyffrynnoedd Eryri ddyddiau olaf yr iâ o hyd, yr un dadmer a agorodd y tir eto, ymhell islaw ar yr arfordir, i’r helwyr a ddaeth yn ôl i Gymru.",
     ],
 )

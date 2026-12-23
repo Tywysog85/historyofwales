@@ -111,3 +111,5 @@ cy/wales-in-10.html /cy/pobl/caratacus
 cy/erthyglau/eglwys-mael-a-sulien-cwm.html /cy/pobl/sulien-sant x3
 cy/erthyglau/llyfr-vairdre-george-owen.html /cy/trefi/rhuddlan
 en/long-reads/church-of-mael-and-sulien-cwm.html /en/people/sulien-sant x3
+cy/erthyglau/cadoediad-nadolig-1914-cymru.html /cy/pobl/david-jones-artist x3
+en/long-reads/christmas-truce-1914-wales.html /en/people/david-jones-artist x3

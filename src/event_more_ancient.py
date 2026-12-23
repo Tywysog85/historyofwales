@@ -133,9 +133,9 @@ ADD["The first farmers"] = dict(en=[
     "The tombs of the first farmers of Wales belong to more than one tradition. In the south-east (Morgannwg), Tinkinswood is a long cairn of the Cotswold-Severn kind, built in the early New Stone Age, between about 4400 and 3000 BC.[[cite:g40-cadw-tinkinswood]] In the west, Pentre Ifan in Pembrokeshire is perhaps the finest Neolithic tomb surviving in Wales, its capstone of about sixteen tonnes raised high on three uprights.[[cite:g03-coflein-pentreifan]]",
     "On Ynys Môn, Barclodiad y Gawres is a cross-shaped passage tomb with carved stones like those of the Boyne Valley across the Irish Sea.[[cite:barc-coflein]] Bryn Celli Ddu was set to the midsummer sunrise, as Newgrange in Ireland was set to the sunrise of midwinter.[[cite:g30-coflein-bcd,g40-nmw-tombs]] The farmers of Wales were part of a world joined by the western seas.",
     "## Axes for Britain",
-    "Clearing the woods needed axes, and Wales made some of the best. Graig Lwyd above Penmaenmawr is one of the largest axe factories of the New Stone Age known in Wales, and its axes travelled as far as the Peak District, Yorkshire and the Midlands.[[cite:g40-coflein-graiglwyd]]",
+    "Clearing the woods needed axes, and Wales made some of the best. Graig Lwyd above Penmaenmawr is one of the largest axe factories of the New Stone Age known in Wales, and its axes travelled as far as the Peak District, Yorkshire and the Midlands.[[cite:g40-coflein-graiglwyd,gl-portal]]",
     "## Places to gather",
-    "In time the farmers built great round gathering places, the henges. At Llandygai near Bangor, digs in 1966 and 1967 found two henges and a cursus.[[cite:g40-coflein-llandygai]] Later digs at Parc Bryn Cegin nearby found a great timber hall of the first farmers, in use around 3700 BC.[[cite:llandygai-kenney]]",
+    "In time the farmers built great round gathering places, the henges. At Llandygai near Bangor, digs in 1966 and 1967 found two henges and a cursus.[[cite:g40-coflein-llandygai]]",
     "And when Stonehenge was begun on Salisbury Plain, around 3000 BC, its first stones may have been bluestones from the Preseli hills of Wales.[[cite:waun-mawn,st-bluestones]] The first farmers of Wales left their mark far beyond their own land.",
 ], cy=[
     "## Dros y môr",
@@ -144,9 +144,9 @@ ADD["The first farmers"] = dict(en=[
     "Mae beddrodau ffermwyr cyntaf Cymru yn perthyn i fwy nag un traddodiad. Yn y de-ddwyrain (Morgannwg), mae Tinkinswood yn garnedd hir o fath Cotswold-Hafren, a godwyd ar ddechrau Oes Newydd y Cerrig, rhwng tua 4400 a 3000 CC.[[cite:g40-cadw-tinkinswood]] Yn y gorllewin, Pentre Ifan yn Sir Benfro yw’r beddrod Neolithig gorau, efallai, sydd wedi goroesi yng Nghymru, a’i faen capan o ryw un dunnell ar bymtheg wedi’i godi’n uchel ar dri maen unionsyth.[[cite:g03-coflein-pentreifan]]",
     "Ar Ynys Môn, mae Barclodiad y Gawres yn feddrod cyntedd ar ffurf croes, â cherrig cerfiedig fel rhai Dyffryn Boyne dros Fôr Iwerddon.[[cite:barc-coflein]] Gosodwyd Bryn Celli Ddu at godiad haul canol haf, fel y gosodwyd Newgrange yn Iwerddon at godiad haul canol gaeaf.[[cite:g30-coflein-bcd,g40-nmw-tombs]] Roedd ffermwyr Cymru yn rhan o fyd a unwyd gan foroedd y gorllewin.",
     "## Bwyeill i Brydain",
-    "Roedd angen bwyeill i glirio’r coed, a gwnaeth Cymru rai o’r goreuon. Mae Graig Lwyd uwchben Penmaenmawr yn un o’r ffatrïoedd bwyeill mwyaf o Oes Newydd y Cerrig y gwyddys amdanynt yng Nghymru, a theithiodd ei bwyeill cyn belled ag Ardal y Copaon, Swydd Efrog a Chanolbarth Lloegr.[[cite:g40-coflein-graiglwyd]]",
+    "Roedd angen bwyeill i glirio’r coed, a gwnaeth Cymru rai o’r goreuon. Mae Graig Lwyd uwchben Penmaenmawr yn un o’r ffatrïoedd bwyeill mwyaf o Oes Newydd y Cerrig y gwyddys amdanynt yng Nghymru, a theithiodd ei bwyeill cyn belled ag Ardal y Copaon, Swydd Efrog a Chanolbarth Lloegr.[[cite:g40-coflein-graiglwyd,gl-portal]]",
     "## Mannau i ymgynnull",
-    "Ymhen amser cododd y ffermwyr fannau ymgynnull crwn mawr, yr henebion cylch. Yn Llandygái ger Bangor, cafodd cloddiadau 1966 a 1967 ddwy heneb gylch a chwrsws.[[cite:g40-coflein-llandygai]] Cafodd cloddiadau diweddarach ym Mharc Bryn Cegin gerllaw neuadd bren fawr y ffermwyr cyntaf, a ddefnyddid tua 3700 CC.[[cite:llandygai-kenney]]",
+    "Ymhen amser cododd y ffermwyr fannau ymgynnull crwn mawr, yr henebion cylch. Yn Llandygái ger Bangor, cafodd cloddiadau 1966 a 1967 ddwy heneb gylch a chwrsws.[[cite:g40-coflein-llandygai]]",
     "A phan ddechreuwyd Côr y Cewri ar Wastadedd Caersallog, tua 3000 CC, efallai mai meini gleision o fryniau’r Preseli yng Nghymru oedd ei feini cyntaf.[[cite:waun-mawn,st-bluestones]] Gadawodd ffermwyr cyntaf Cymru eu hôl ymhell y tu hwnt i’w gwlad eu hunain.",
 ])
 

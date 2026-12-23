@@ -444,7 +444,7 @@ ADD["battle:abertywi1044"] = dict(
         "notes, was able to stir the provincial feeling of Deheubarth against the man from the north, and so strong was the movement that "
         "in 1046 Gruffudd ap Llywelyn sought English help, and Earl Swegen, son of Godwine, went with him through South "
         "Wales.[[cite:f19b-lloyd2-abertywi]]",
-        "The next year the uchelwyr of Ystrad Tywi, ‘now as ever untamable in their independence’, fell suddenly on Gruffudd’s teulu, his "
+        "The next year the uchelwyr of Ystrad Tywi, ‘mor annofadwy yn eu hannibyniaeth ag erioed’, fell suddenly on Gruffudd’s teulu, his "
         "household guard, and killed a hundred and forty of them. For the next eight years it was Gruffudd ap Rhydderch who reigned as "
         "king of Deheubarth. The crown won beside the Tywi had to be won again, and only in 1055 did Gruffudd ap Llywelyn make it his for "
         "good.[[cite:f19b-lloyd2-abertywi]]",
@@ -652,7 +652,7 @@ ADD["battle:gwaederw"] = dict(
         "## Normans on the Northern Coast",
         "Why did Gruffudd turn on Rhuddlan so soon after Gwaed Erw? Because the Normans on the northern coast were, in Lloyd’s words, ‘a "
         "most dangerous menace to Welsh independence’. Since 1070 Chester had been the centre of a power that never rested in its efforts "
-        "to win land from the Welsh, held first by Gherbod of Flanders and then by Hugh of Avranches, who for thirty years dominated the "
+        "to win land from the Cymry, held first by Gherbod of Flanders and then by Hugh of Avranches, who for thirty years dominated the "
         "northern March.[[cite:f19b-lloyd2-gwaederw]]",
         "Earl Hugh’s chief lieutenant was his cousin Robert, trained in arms at the court of Edward the Confessor. In 1073, at King "
         "William’s command, a castle was built for him on the site of Gruffudd ap Llywelyn’s old stronghold at Rhuddlan, as a base against "

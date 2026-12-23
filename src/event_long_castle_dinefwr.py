@@ -208,7 +208,7 @@ LONG["The rising of Rhys ap Maredudd"] = dict(
     },
     refs=[R_R_DAVIES_AGE, JOHN_DAVIES, DWB],
     en=[
-        "On 8 June 1287 Rhys ap Maredudd, lord of Dryslwyn and great-grandson of the Lord Rhys, rose against the officers of Edward I in the Tywi valley. In a few days he had taken back Dinefwr, the old royal seat of his fathers, with Carreg Cennen and Llandovery, and his men rode from the gates of Carmarthen to Swansea and Llanbadarn. It took an army of some eleven thousand men, a great siege engine and seven months of war to put the rising down, and this page tells its story as the sources tell it.[[cite:g19-dwb-rhysapm,dn-morris-1287,e5-cadw-dryslwyn]]",
+        "On 8 June 1287 Rhys ap Maredudd, lord of Dryslwyn and great-grandson of the Lord Rhys, rose against the officers of Edward I in the Tywi valley. In a few days he had taken back Dinefwr, the old royal seat of his fathers, with Carreg Cennen and Llandovery, and his men rode from the gates of Carmarthen to Swansea and Llanbadarn. It took an army of some eleven thousand men, a great siege engine and seven months of war to put the rising down.[[cite:g19-dwb-rhysapm,dn-morris-1287,e5-cadw-dryslwyn]]",
         "|| Who | Rhys ap Maredudd, lord of Dryslwyn, great-grandson of the Lord Rhys[[cite:g19-dwb-rhysapm]]",
         "|| Rising began | 8 June 1287[[cite:e5-dwb-rhys]]",
         "|| Castles taken | Dinefwr, Carreg Cennen, Llandovery, then Newcastle Emlyn[[cite:dn-morris-1287]]",
@@ -286,7 +286,7 @@ LONG["The rising of Rhys ap Maredudd"] = dict(
         "-> person-rhys-gryg.html | Rhys Gryg, builder of Dryslwyn",
     ],
     cy=[
-        "Ar 8 Mehefin 1287 cododd Rhys ap Maredudd, arglwydd Dryslwyn a gorwyr yr Arglwydd Rhys, yn erbyn swyddogion Edward I yn nyffryn Tywi. Mewn ychydig ddyddiau roedd wedi ennill yn ôl Ddinefwr, hen lys brenhinol ei dadau, gyda Charreg Cennen a Llanymddyfri, a marchogodd ei wŷr o byrth Caerfyrddin i Abertawe a Llanbadarn. Bu raid wrth fyddin o ryw un fil ar ddeg o wŷr, peiriant gwarchae mawr a saith mis o ryfel i roi diwedd ar y gwrthryfel, ac mae’r dudalen hon yn adrodd ei hanes fel y mae’r ffynonellau’n ei adrodd.[[cite:g19-dwb-rhysapm,dn-morris-1287,e5-cadw-dryslwyn]]",
+        "Ar 8 Mehefin 1287 cododd Rhys ap Maredudd, arglwydd Dryslwyn a gorwyr yr Arglwydd Rhys, yn erbyn swyddogion Edward I yn nyffryn Tywi. Mewn ychydig ddyddiau roedd wedi ennill Dinefwr yn ôl, hen lys brenhinol ei dadau, gyda Charreg Cennen a Llanymddyfri, a marchogodd ei wŷr o byrth Caerfyrddin i Abertawe a Llanbadarn. Bu raid wrth fyddin o ryw un fil ar ddeg o wŷr, peiriant gwarchae mawr a saith mis o ryfel i roi diwedd ar y gwrthryfel.[[cite:g19-dwb-rhysapm,dn-morris-1287,e5-cadw-dryslwyn]]",
         "|| Pwy | Rhys ap Maredudd, arglwydd Dryslwyn, gorwyr yr Arglwydd Rhys[[cite:g19-dwb-rhysapm]]",
         "|| Dechrau’r gwrthryfel | 8 Mehefin 1287[[cite:e5-dwb-rhys]]",
         "|| Cestyll a gipiwyd | Dinefwr, Carreg Cennen, Llanymddyfri, yna Castellnewydd Emlyn[[cite:dn-morris-1287]]",
