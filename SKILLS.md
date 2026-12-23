@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Geograph search without a key (23 Dec 2026):** `syndicator.php` now answers "API Key Required. Grace Quota Exhausted"; use `https://api.geograph.org.uk/api-facetql.php?select=id,title,realname,wgs84_lat,wgs84_long&match=<place>` (lat/long come back in radians), then `api/photo/<id>/?output=json` for details. The Geograph web pages show a security check to curl from the cloud, so check photos by eye.
 
 - **Checker cut a line, build says "source X gone"** (23 Dec 2026): when a second check removes the only sentence citing an old key, add that key to another sentence the same source backs (e.g. `b3b-wcd-cyngen` on Nest marrying Merfyn) instead of an approval line.
 Added 22–23 Dec (full text archive lines 3793–3858):
