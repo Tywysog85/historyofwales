@@ -23,6 +23,18 @@ NEWS = [
      "More Monuments of Wales from north Pembrokeshire: the pillar crosses of Tre-Bwlch and the Cilgwyn stone below Preseli, the stones and crosses of Crymych, Glandwr and Boncath, and the ogham stones of Trenegussus at Cilgerran and Nettasagrus at Bridell.",
      "Rhagor o Henebion Cymru o ogledd Sir Benfro: croesau piler Tre-Bwlch a maen Cilgwyn dan y Preseli, meini a chroesau Crymych, Glandŵr a Boncath, a meini ogam Trenegussus yng Nghilgerran a Nettasagrus ym Mridell.",
      "place-ogham-stones-of-cilgerran-and-bridell.html"),
+    ("2026-12-23", 'Seisyll Bryffwrch, Llywelyn Fardd and Elidir Sais', 'Seisyll Bryffwrch, Llywelyn Fardd ac Elidir Sais',
+     'Nine more old poems now have their full story: Seisyll Bryffwrch’s elegy for Owain Gwynedd and his song to the Lord Rhys; Llywelyn Fardd’s awdlau to Llywelyn ab Iorwerth and to Owain, heir of southern Powys; and five poems of Elidir Sais, for Hywel ab Arthen, Rhodri ab Owain Gwynedd and Ednyfed Fychan, and two to God.',
+     'Mae gan naw hen gerdd arall eu stori lawn: marwnad Seisyll Bryffwrch i Owain Gwynedd a’i gân i’r Arglwydd Rhys; awdlau Llywelyn Fardd i Lywelyn ab Iorwerth ac i Owain, etifedd de Powys; a phum cerdd gan Elidir Sais, i Hywel ab Arthen, Rhodri ab Owain Gwynedd ac Ednyfed Fychan, a dwy i Dduw.',
+     'text-elidir-ednyfed-fychan.html'),
+    ("2026-12-23", "Gwenllian ferch Rhys, Foremother of the Tudors", "Gwenllian ferch Rhys, un o Hynafiaid y Tuduriaid",
+     "A new page on Gwenllian, daughter of the Lord Rhys and wife of Ednyfed Fychan: her father’s court, her home in Rhos, the song of Ednyfed’s Farewell and the line that led to Henry VII.",
+     "Tudalen newydd am Wenllian, merch yr Arglwydd Rhys a gwraig Ednyfed Fychan: llys ei thad, ei chartref yn Rhos, cân Ffarwel Ednyfed a’r llinach a arweiniodd at Harri VII.",
+     "person-gwenllian-ferch-rhys.html"),
+    ("2026-12-23", 'Einion Wan, Einion ap Gwalchmai and Meilir', 'Einion Wan, Einion ap Gwalchmai a Meilir',
+     'Nine more old poems now have their full story: Einion Wan’s poems to Llywelyn the Great, to his sons Gruffudd and Dafydd, and his elegy for Madog ap Gruffudd of Powys Fadog; Einion ap Gwalchmai’s two awdlau to God; and Meilir ap Gwalchmai’s praise of God, his creed and his prayer.',
+     'Mae gan naw hen gerdd arall eu stori lawn: cerddi Einion Wan i Lywelyn Fawr, i’w feibion Gruffudd a Dafydd, a’i farwnad i Fadog ap Gruffudd o Bowys Fadog; dwy awdl Einion ap Gwalchmai i Dduw; a moliant Meilir ap Gwalchmai i Dduw, ei gredo a’i weddi.',
+     'text-einion-wan-dadolwch-dafydd.html'),
     ("2026-12-23", "Dinas, the Crosses of Cwm Gwaun and Rhos y Clegyrn", "Dinas, Croesau Cwm Gwaun a Rhos y Clegyrn",
      "More Monuments of Wales from north Pembrokeshire: the standing stones and ringed cross of Dinas with the finger stone of Trellwyn, the pillar crosses and vaulted holy well of the Cwm Gwaun churches, and Rhos y Clegyrn with the old crosses of Pencaer.",
      "Rhagor o Henebion Cymru o ogledd Sir Benfro: meini hirion a chroes fodrwyog Dinas gyda maen bys Trellwyn, croesau piler a ffynnon sanctaidd gromennog eglwysi Cwm Gwaun, a Rhos y Clegyrn gyda hen groesau Pen-caer.",
@@ -4954,6 +4966,8 @@ if WAITING:
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "2026-12-23|text-elidir-ednyfed-fychan.html": ['texts/seisyll-marwnad-owain', 'texts/seisyll-arglwydd-rhys', 'texts/llywelyn-fardd-llywelyn', 'texts/llywelyn-fardd-owain-gwenwynwyn', 'texts/elidir-hywel-ab-arthen', 'texts/elidir-gogonawl-arglwydd', 'texts/elidir-rhodri-ab-owain', 'texts/elidir-ednyfed-fychan', 'texts/elidir-mawr-o-wr'],
+    "2026-12-23|text-einion-wan-dadolwch-dafydd.html": ['texts/einion-wan-llywelyn', 'texts/einion-gwalchmai-adef-nef', 'texts/einion-wan-gruffudd', 'texts/einion-wan-dadolwch-dafydd', 'texts/einion-wan-marwnad-madog', 'texts/meilir-moliant-i-dduw', 'texts/meilir-oedaf-oed', 'texts/meilir-awdl-weddi', 'texts/einion-gwalchmai-peryf-nef'],
     "2026-12-23|text-seisyll-marwnad-iorwerth.html": ['texts/seisyll-marwnad-iorwerth', 'texts/meilir-divri-divroed', 'texts/gwgon-brydydd-llywelyn', 'texts/einion-gwalchmai-llywelyn', 'texts/meilir-reen-riedauc', 'texts/einion-wan-madog', 'texts/guto-r-glyn-oswestry-powys', 'texts/goronwy-owen-farn-fawr', 'texts/guto-r-glyn-soldiers-raglan'],
     "2026-12-23|text-benfras-marwnad-llywelyn.html": ['texts/benfras-marwnad-tri', 'texts/benfras-marwnad-gruffudd-ab-ednyfed', 'texts/benfras-cynnydd-llywelyn', 'texts/benfras-mab-duw', 'texts/benfras-marwnad-llywelyn', 'texts/meilir-goreu-guaredret', 'texts/guto-r-glyn-valle-crucis', 'texts/tudur-aled-marwnadau', 'texts/tudur-aled-ial'],
     "2026-12-23|text-benfras-moliant-llywelyn.html": ['texts/benfras-englynion-angau', 'texts/benfras-saesneg', 'texts/benfras-moliant-llywelyn', 'texts/benfras-gwr-a-wnaeth', 'texts/awdl-cymryd-crefydd', 'texts/benfras-hanbych-well', 'texts/iolo-goch-prayers', 'texts/goronwy-owen-awen', 'texts/lewys-glyn-cothi-jasper-tudor'],

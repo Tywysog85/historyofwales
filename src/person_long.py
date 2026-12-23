@@ -59,6 +59,7 @@ for _sp in ("gerald_davies", "liza_burgess", "billy_boston", "ryan_giggs", "soph
     FILES.append(importlib.import_module("person_long_sport_" + _sp))
 FILES.append(importlib.import_module("person_long_fychan"))  # Llywelyn ap Gruffudd Fychan as one story (Ifan, 4 Dec 2026)
 FILES.append(importlib.import_module("person_long_rf"))  # Rhirid Flaidd, lord in Penllyn, patron of Cynddelw (23 Dec 2026; entry src/people2rf.py)
+FILES.append(importlib.import_module("person_long_gr"))  # Gwenllian ferch Rhys, wife of Ednyfed Fychan (23 Dec 2026; entry src/people2gr.py)
 FILES.append(importlib.import_module("saintpages"))  # every Welsh saint with a page (src/saintpages.py)
 
 LONG, CITES = {}, {}

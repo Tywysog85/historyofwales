@@ -69,6 +69,7 @@ LONG["gwenllian"] = dict(
         "-> battle-maes-gwenllian.html | The battle of Maes Gwenllian, 1136",
         "-> event-gwenllian-and-the-great-revolt.html | The great revolt of 1136–1137",
         "-> person-yr-arglwydd-rhys.html | Her son, the Lord Rhys",
+        "-> person-gwenllian-ferch-rhys.html | Her granddaughter Gwenllian, wife of Ednyfed Fychan",
     ],
     cy=[
         "Roedd Gwenllian ferch Gruffudd yn dywysoges o ddau dŷ brenhinol. Fe’i ganed yn ferch i Ruffudd ap Cynan, brenin Gwynedd, priododd etifedd hen frenhinoedd Deheubarth, a hi oedd mam yr Arglwydd Rhys. Yn 1136, a’i gŵr i ffwrdd yn y gogledd yn casglu cymorth, cododd fyddin a’i harwain ei hun yn erbyn castell Normanaidd Cydweli. Ei brwydr hi yw’r unig frwydr fawr yng Nghymru’r Oesoedd Canol y cofnodir i fenyw arwain un o’r byddinoedd ynddi. Fe’i daliwyd yno a’i rhoi i farwolaeth, ac mae’r maes yn cario’i henw o hyd.[[cite:pm-gwenllian-dwb,g04-gerald-kidwelly,g04-cadw-kidwelly-more,g04-coflein-maesgwenllian]]",
@@ -120,6 +121,7 @@ LONG["gwenllian"] = dict(
         "-> battle-maes-gwenllian.html | Brwydr Maes Gwenllian, 1136",
         "-> event-gwenllian-and-the-great-revolt.html | Gwrthryfel mawr 1136–1137",
         "-> person-yr-arglwydd-rhys.html | Ei mab, yr Arglwydd Rhys",
+        "-> person-gwenllian-ferch-rhys.html | Ei hwyres Gwenllian, gwraig Ednyfed Fychan",
     ],
     refs=[GERALD, BRUT_Y_TYWYSOGYON, LLOYD, TURVEY, JOHN_DAVIES],
 )
