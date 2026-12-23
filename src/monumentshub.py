@@ -33,6 +33,9 @@ GROUPS = [  # (heading EN, heading CY, place ids, newest first)
      ["maen-llia-standing-stone", "cerrig-duon-stone-circle", "bryn-cader-faner-cairn-circle", "ty-mawr-standing-stone",
       "penrhosfeilw-standing-stones", "harolds-stones-trellech", "gors-fawr-stone-circle", "druids-circle-penmaenmawr",
       "carn-menyn-bluestones", "castell-bryngwyn-prehistoric-enclosure"]),
+    # (review list 9, no. 208) the inscribed stones and crosses, from pages already on the site
+    ("Inscribed Stones and Crosses", "Cerrig Arysgrifenedig a Chroesau",
+     ["carewcross", "maenachwyfan", "eliseg", "margam", "nanhyfer"]),
 ]
 
 READS = [  # (link, label EN, label CY, title EN, title CY, line EN, line CY)

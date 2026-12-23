@@ -31,12 +31,9 @@ texts/canu-dewi
 texts/canu-tysilio
 texts/claddu-ithel
 texts/clywaid
-texts/cynddelw-amryson
-texts/cynddelw-arwyrain-madog
 texts/cynddelw-arwyrain-owain-fychan
 texts/cynddelw-canu-i-dduw
 texts/cynddelw-cledd-rhirid
-texts/cynddelw-corn-llywelyn
 texts/cynddelw-cylch-llywelyn
 texts/cynddelw-dadolwch-rhys
 texts/cynddelw-dygynnelw
@@ -54,7 +51,6 @@ texts/cynddelw-llywelyn
 texts/cynddelw-marwnad-bleddyn
 texts/cynddelw-marwnad-iorwerth-goch
 texts/cynddelw-marwnad-ithel
-texts/cynddelw-marwnad-owain-fychan
 texts/cynddelw-marwnad-rhirid
 texts/cynddelw-meibion-dwywg
 texts/cynddelw-mynach
@@ -64,9 +60,7 @@ texts/cynddelw-owain-diachor
 texts/cynddelw-owain-einion
 texts/cynddelw-rhys-ap-gruffudd
 texts/cynddelw-tarw-talgarth
-texts/cynddelw-teulu-madog
 texts/cynddelw-teulu-owain-gwynedd
-texts/cynddelw-tri-englyn-madog
 texts/cynddelw-un-arglwydd
 texts/daniel-marwnad-owain
 texts/deus-duw

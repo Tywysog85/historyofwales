@@ -13,6 +13,7 @@ Where the credit comes from, best first:
   2. src/commons_credits.json, the author and licence Commons itself gives (tools/licence_check.py, run on GitHub);
   3. otherwise just a link to the picture's page on Commons, which names its author and licence.
 """
+import hashlib
 import html
 import json
 import os
@@ -199,6 +200,22 @@ def all_files():
     return sorted(set(LOCAL.values()), key=lambda f: (_title(f, False).casefold(), f.casefold(), f))   # file name breaks ties: same order on every machine (audit 21 Dec 2026)
 
 
+def _pid(f):
+    """A steady anchor for one picture's line on its letter page (review list 9, no. 229): the same file, the same id."""
+    return "pc-i" + hashlib.md5(f.encode("utf-8")).hexdigest()[:10]
+
+
+def _index(files, letter_of):
+    """(review list 9, no. 229) picture-credits-index.json, the light index the finder searches across every letter:
+    [title EN, title CY or "", maker, letter page slug, anchor, file name or ""] per picture."""
+    rows = []
+    for f in files:
+        ten, tcy = _title(f, False), _title(f, True)
+        stem = re.sub(r"\.(jpe?g|png|tiff?|gif|svg|webp)$", "", f, flags=re.I)
+        rows.append([ten, tcy if tcy != ten else "", credit(f)[0], letter_of(f), _pid(f), f if stem != ten else ""])
+    return json.dumps(rows, ensure_ascii=False, separators=(",", ":"))
+
+
 def pages(g):
     """picture-credits.html (who made the pictures, the licences, and a letter for each part of the list) and
     picture-credits-<letter>.html, the pictures under that letter (site review, 4 Dec 2026, item 14: the one list was 1 MB)."""
@@ -213,15 +230,26 @@ def pages(g):
     name = lambda k: f"picture-credits-{slug(k)}.html"
     jump = lambda here=None: ('<nav class="pc-jump" aria-label="Jump to a letter‖Neidio at lythyren">'
                               + "".join(f'<a href="{name(k)}"{" aria-current=page" if k == here else ""}>{k}</a>' for k in keys) + "</nav>")
-    find = (f'<div class="pc-find" id="pc-find" hidden><label for="pc-q">{bi("Find a picture, page subject or maker under this letter", "Chwilio am lun, pwnc neu wneuthurwr dan y llythyren hon")}</label>'
+    # (review list 9, no. 229) the finder searches this letter at once, and every letter through the light index
+    find = (f'<div class="pc-find" id="pc-find" hidden><label for="pc-q">{bi("Find a picture, page subject or maker (this letter first, then every letter)", "Chwilio am lun, pwnc neu wneuthurwr (y llythyren hon yn gyntaf, yna pob llythyren)")}</label>'
             f'<input type="search" id="pc-q" autocomplete="off" placeholder="e.g. Harlech, Geograph‖e.e. Harlech, Geograph">'
-            '<p class="pc-n" id="pc-n" role="status" aria-live="polite"></p></div>')
+            '<p class="pc-n" id="pc-n" role="status" aria-live="polite"></p>'
+            f'<div id="pc-all" hidden><p class="pc-n">{bi("Under other letters:", "Dan lythrennau eraill:")}</p><ul class="pc-list" id="pc-all-l"></ul></div></div>')
     js = ('<script>(function(){var b=document.getElementById("pc-find"),q=document.getElementById("pc-q"),n=document.getElementById("pc-n");if(!b)return;b.hidden=false;'
           'var li=[].slice.call(document.querySelectorAll(".pc-g li")),t=0,cy=function(){return document.documentElement.classList.contains("cy")};'
           'li.forEach(function(x){x._t=x.textContent.toLowerCase()+" "+(x.getAttribute("data-s")||"")});'
           'function go(){var v=q.value.trim().toLowerCase(),c=0;li.forEach(function(x){var ok=!v||x._t.indexOf(v)>=0;x.hidden=!ok;if(ok)c++});'
           'n.textContent=v?(cy()?c+" llun yn cyfateb":c+(c===1?" picture matches":" pictures match")):""}'
-          'q.addEventListener("input",function(){clearTimeout(t);t=setTimeout(go,150)})})()</script>')
+          # (review list 9, no. 229) every letter: picture-credits-index.json, fetched once on the first search of 3+ letters
+          'var all=document.getElementById("pc-all"),al=document.getElementById("pc-all-l"),ix=null,asked=0,hrefs={},here="";'
+          # the letter pages' own addresses, from the jump bar (already made right for this language and server)
+          '[].forEach.call(document.querySelectorAll(".pc-jump a"),function(a){var k=a.textContent.trim(),sl=k==="#"?"other":k.toLowerCase();hrefs[sl]=a.getAttribute("href");if(a.hasAttribute("aria-current"))here=sl});'
+          'function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",\'"\':"&quot;"}[c]})}'
+          'function wide(v){if(v.length<3){all.hidden=true;return}if(!ix){if(!asked){asked=1;fetch("picture-credits-index.json").then(function(r){return r.json()}).then(function(j){ix=j;wide(q.value.trim().toLowerCase())}).catch(function(){})}return}'
+          'var c=cy(),out=[];for(var i=0;i<ix.length&&out.length<30;i++){var r=ix[i],pg=hrefs[r[3]]||("picture-credits-"+r[3]+".html");if(r[3]===here)continue;'
+          'if((r[0]+" "+r[1]+" "+r[2]+" "+r[5]).toLowerCase().indexOf(v)>=0)out.push(\'<li><a href="\'+pg+"#"+r[4]+\'">\'+esc(c&&r[1]?r[1]:r[0])+"</a>"+(r[2]?" — "+esc(r[2]):"")+" ("+r[3].toUpperCase()+")</li>")}'
+          'al.innerHTML=out.join("");all.hidden=!out.length}'
+          'q.addEventListener("input",function(){clearTimeout(t);t=setTimeout(function(){go();wide(q.value.trim().toLowerCase())},150)})})()</script>')
     intro = bi(f"All {len(files):,} pictures kept on this site, with the person or collection that made each one and the licence it is shared under. "
                "Almost all come from Wikimedia Commons; each title links to the picture’s page there. The words of this site are shared under CC BY-NC 4.0 (see the foot of any page); "
                "these pictures keep their own licences, so if you reuse one, credit it as shown here. Anything wrong? Email hello@historyofwales.cymru and it will be put right or taken down straight away.",
@@ -252,6 +280,12 @@ def pages(g):
            ".pc-letters a{display:block;border:1px solid var(--edge);border-left:4px solid var(--dragon,#e2453d);border-radius:10px;padding:.6rem .8rem;text-decoration:none;color:var(--ink)}"
            ".pc-letters b{font-size:1.2rem;margin-right:.5rem}.pc-letters span{color:var(--muted);font-size:.9rem}</style>")
     out = {}
+    # (review list 9, no. 229) the light index for the finder, written beside the pages (build.py cleared _site before this)
+    letter_of = {f: slug(k) for k, fs in groups.items() for f in fs}
+    site = os.path.join(g["ROOT"], "_site")
+    os.makedirs(site, exist_ok=True)
+    with open(os.path.join(site, "picture-credits-index.json"), "w", encoding="utf-8") as fh:
+        fh.write(_index(files, letter_of.get))
     desc = "Every picture on History of Wales, with the person who made it and the licence it is shared under."
     letters = "".join(f'<li><a href="{name(k)}"><b>{k}</b><span>{bi(f"{len(groups[k]):,} pictures", f"{len(groups[k]):,} llun")}</span></a></li>' for k in keys)
     main = (hero("modern", f'<a href="index.html">History of Wales</a> / <a href="about.html">{bi("About", "Amdani")}</a>', "", "About this site", "Am y wefan hon",
@@ -261,7 +295,7 @@ def pages(g):
     for i, k in enumerate(keys):
         rows = (f'<section class="pc-g" id="pc-{slug(k)}" aria-labelledby="pc-{slug(k)}-h"><h2 id="pc-{slug(k)}-h">{k}</h2><ul class="pc-list">'
                 # the file's own name rides along for the finder, so a Geograph number or file name finds it too (review list 6, no. 109)
-                + "".join(f'<li data-s="{html.escape(f.lower())}"><span class="l-en" lang="en">{line(f)}</span><span class="l-cy" lang="cy">{line(f, True)}</span></li>' for f in groups[k])
+                + "".join(f'<li id="{_pid(f)}" data-s="{html.escape(f.lower())}"><span class="l-en" lang="en">{line(f)}</span><span class="l-cy" lang="cy">{line(f, True)}</span></li>' for f in groups[k])
                 + "</ul></section>")
         lab = "another character" if k == "#" else k
         pager = ('<div class="pager">' + (f'<a class="btn" href="{name(keys[i - 1])}">← {keys[i - 1]}</a>' if i else "")

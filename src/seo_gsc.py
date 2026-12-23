@@ -4406,6 +4406,13 @@ TC55S = {"event-the-first-million-pound-cheque.html": "Y siec filiwn punt gyntaf
 assert all(len(v) <= 65 for v in list(T55S.values()) + list(TC55S.values()))
 T.update(T55S); TC.update(TC55S)
 
+# 23 Dec visited pages grown (searched-pages thread, batch 10)
+T23V = {"battle-shrewsbury.html": "Shrewsbury, 1069: When the Welsh Burnt the Conqueror’s Town"}
+TC23V = {"battle-shrewsbury.html": "Amwythig, 1069: Pan Losgodd y Cymry Dref y Concwerwr"}
+D23V = {"battle-shrewsbury.html": "In 1069 Bleddyn ap Cynfyn’s Welsh and Eadric the Wild besieged the Norman castle at Shrewsbury and burnt the town; then William’s winter march to Chester."}
+DC23V = {"battle-shrewsbury.html": "Yn 1069 gwarchaeodd gwŷr Bleddyn ap Cynfyn ac Eadric Wyllt ar gastell Normanaidd Amwythig a llosgi’r dref; yna ymdaith aeaf Gwilym i Gaer."}
+assert all(len(v) <= 65 for v in list(T23V.values()) + list(TC23V.values()))
+T.update(T23V); TC.update(TC23V); D.update(D23V); DC.update(DC23V)
 # T57V: new page of 23 Dec 2026 (a visitor searched for Rhirid Flaidd from the Mechain page)
 T57V = {"person-rhirid-flaidd.html": "Rhirid Flaidd: Lord of Penllyn and Patron of Cynddelw"}
 TC57V = {"person-rhirid-flaidd.html": "Rhirid Flaidd: Arglwydd Penllyn a Noddwr Cynddelw"}

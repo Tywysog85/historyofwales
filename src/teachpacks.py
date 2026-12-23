@@ -226,6 +226,9 @@ def pack_page(i, era):
            f'<div class="pk-box"><h2>{bi("What matters in Humanities", "Yr hyn sy’n bwysig yn y Dyniaethau")}</h2><ul>{what}</ul>'
            f'<p class="muted">{bi("Ideas to draw out: cynefin, chronology, cause and consequence, change and continuity, significance and interpretation.", "Syniadau i’w codi: cynefin, cronoleg, achos a chanlyniad, newid a pharhad, arwyddocâd a dehongli.")}</p></div></div>'
            f'<p class="no-print pk-print"><button type="button" class="btn solid" data-print="1">{bi("Print this pack or save it as a PDF", "Argraffu’r pecyn neu ei gadw fel PDF")}</button> '
+           # (review list 9, no. 216) as on the teachers' page: a pupils' print with no answers, and the teacher's with them
+           f'<button type="button" class="btn" data-print="1" data-pk="pupil">{bi("Print for pupils, without the answers", "Argraffu i ddisgyblion, heb yr atebion")}</button> '
+           f'<button type="button" class="btn" data-print="1" data-pk="teacher">{bi("Print with the answers, for the teacher", "Argraffu gyda’r atebion, i’r athro")}</button> '
            f'<a class="btn" href="era-{eid}.html">{bi("Read the chapter", "Darllen y bennod")} →</a></p>')
 
     timeline = (EVID.key(bi) + '<ol class="pk-tl">' + "".join(
@@ -285,9 +288,16 @@ def pack_page(i, era):
           "isAccessibleForFree": True, "license": "https://creativecommons.org/licenses/by-nc/4.0/"}
     return page(f"pack-{eid}.html", f'{era["en"]}: teacher pack, Curriculum for Wales · History of Wales',
                 f'A free printable pack on {era["en"]} ({era["spanEn"]}) for the Curriculum for Wales: enquiry questions, key words, a timeline, people, places' + (', a source' if src_html else '') + ' and activities for progression steps 2 to 4.',
-                main, era=eid, ld=ld, active="teachers.html", track=f"pack:{eid}",
+                main, era=eid, ld=ld, active="teachers.html", track=f"pack:{eid}", extra=PUPIL_PRINT_JS,
                 cy=(f'{era["cy"]}: pecyn i athrawon, y Cwricwlwm i Gymru · Hanes Cymru',
                     f'Pecyn am ddim i’w argraffu ar {era["cy"]} ({era.get("spanCy") or era["spanEn"]}) ar gyfer y Cwricwlwm i Gymru: cwestiynau, geiriau allweddol, llinell amser, pobl, lleoedd, ffynhonnell a gweithgareddau.'))
+
+
+# (review list 9, no. 216) the pupils' print: runs before the site's own print click (capture), so the answers are hidden
+# on paper (pk-pupil, CSS below); the teacher's print and the whole-pack print open them as before (site.js beforeprint)
+PUPIL_PRINT_JS = ('<script>document.addEventListener("click",function(ev){var b=ev.target.closest("[data-pk]");if(!b)return;'
+                  'var c=document.body.classList;if(b.dataset.pk==="pupil"){c.add("pk-pupil");'
+                  'addEventListener("afterprint",function(){c.remove("pk-pupil")},{once:true})}else{c.remove("pk-pupil")}},true)</script>')
 
 
 def pages():
@@ -342,6 +352,7 @@ CSS = """
   .pk-page section { padding-block: 8pt !important }
   .pk-page .answers-key { break-before: page; color: #111 }
   .pk-page .answers-key summary { color: #000; font-weight: 700; list-style: none }
+  body.pk-pupil .pk-page .answers-key { display: none !important }  /* the pupils' print (review list 9, no. 216) */
   .pk-box, .pk-person, .pk-list a { background: #fff !important; break-inside: avoid }
   .pk-card { border-color: #888; break-inside: avoid }
   .pk-tl li { break-inside: avoid }

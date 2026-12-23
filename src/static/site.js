@@ -195,7 +195,7 @@ window.HCfoldOnPhones = function (els, query) {
   });
   /* Search opened over the Menu ("/" pressed) is on top: it keeps Tab and Escape until it closes, then the Menu has them again (outside review, Ifan 22 Dec 2026) */
   var searchOnTop = function () { var x = d.querySelector(".sx"); return !!(x && !x.hidden); };
-  d.addEventListener("keydown", function (e) { if (e.key === "Escape" && menu && !menu.hidden && !e.defaultPrevented && !searchOnTop()) { var o = opener || mb; setMenu(false); o.focus(); } });
+  d.addEventListener("keydown", function (e) { if (e.key === "Escape" && menu && !menu.hidden && !e.defaultPrevented && !searchOnTop()) { var o = opener || mb; setMenu(false); o.focus(); e.preventDefault(); /* this Escape is used up: a chapter underneath stays open (review list 9, 2nd list no. 11) */ } });
 
   /* "Spotted a mistake?": the email names the address the reader is really on, with its language, filters or planned day */
   d.addEventListener("click", function (e) {
@@ -268,12 +268,14 @@ window.HCfoldOnPhones = function (els, query) {
       "<div><span>" + T("Badges", "Bathodynnau") + "</span><b>" + got + "<small> / " + BADGES.length + "</small></b></div>" +
       "<div><span>" + T("Daily streak", "Rhediad dyddiol") + "</span><b>" + liveStreak(j.d) + "</b><small>" + T("Best: ", "Gorau: ") + (j.d.best || 0) + "</small></div></div>";
     h += '<h2 class="j-h">' + T("Badges", "Bathodynnau") + '</h2><div class="badges">' + BADGES.map(function (b) {
-      return '<div class="badge' + (j.b[b[0]] ? " got" : "") + '"><i>' + b[1] + "</i><b>" + T(b[2], b[3]) + "</b><span>" + T(b[4], b[5]) + "</span></div>";
+      /* (review list 9, no. 224) earned or not is said to screen readers in words, and an earned badge shows a small tick */
+      var gotb = j.b[b[0]];
+      return '<div class="badge' + (gotb ? " got" : "") + '"><i>' + b[1] + "</i><b>" + T(b[2], b[3]) + (gotb ? '<em class="j-tick" aria-hidden="true">✓</em>' : "") + '<span class="sr-only">' + (gotb ? T(" (Earned)", " (Wedi’i ennill)") : T(" (Not yet earned)", " (Heb ei ennill eto)")) + "</span></b><span>" + T(b[4], b[5]) + "</span></div>";
     }).join("") + "</div>";
     h += '<h2 class="j-h">' + T("Pages you have visited", "Y tudalennau a agoroch") + "</h2>" + window.JOURNEY.map(function (g, gi) {
       var seen = g.items.filter(function (it) { return j.v[g.k + ":" + it[0]]; }).length;
       return '<details class="j-group"' + (gi < 3 ? " open" : "") + "><summary><b>" + T(g.en, g.cy) + "</b><span>" + seen + " / " + g.items.length + '</span><div class="j-bar"><i style="width:' + (seen / g.items.length * 100) + '%"></i></div></summary><ul class="j-list">' +
-        g.items.map(function (it) { return '<li><a href="' + it[3] + '"' + (j.v[g.k + ":" + it[0]] ? ' class="seen"' : "") + ">" + T(it[1], it[2]) + "</a></li>"; }).join("") + "</ul></details>";
+        g.items.map(function (it) { var rd = j.v[g.k + ":" + it[0]]; return '<li><a href="' + it[3] + '"' + (rd ? ' class="seen"' : "") + ">" + T(it[1], it[2]) + (rd ? '<em class="j-tick" aria-hidden="true">✓</em><span class="sr-only">' + T(" (Read)", " (Wedi’i ddarllen)") + "</span>" : "") + "</a></li>"; }).join("")  /* (review list 9, no. 224) */ + "</ul></details>";
     }).join("");
     h += '<p class="more-row"><a class="btn solid" href="play.html">' + T("Play a game", "Chwarae gêm") + ' →</a><button type="button" class="btn" id="j-quiet" aria-pressed="' + muted() + '">' +
       (muted() ? T("Turn badge pop-ups back on", "Troi’r negeseuon bathodyn yn ôl ymlaen") : T("Turn off badge pop-ups", "Diffodd y negeseuon bathodyn")) + '</button><button type="button" class="btn" id="j-reset">' + T("Start again", "Dechrau eto") + "</button></p>";
@@ -288,6 +290,24 @@ window.HCfoldOnPhones = function (els, query) {
     $("#j-reset").onclick = function () { if (confirm(T("Start again? This clears everything saved on this device: the pages you have visited, your collected cards and journey, your badges, and your daily challenge guesses, scores, current streak and best streak. It cannot be undone.", "Dechrau eto? Mae hyn yn clirio popeth a gadwyd ar y ddyfais hon: y tudalennau y buoch arnynt, eich cardiau a’ch taith, eich bathodynnau, a’ch cynigion, sgoriau, rhediad presennol a rhediad gorau yn her y dydd. Nid oes modd ei ddadwneud."))) { try { localStorage.removeItem(KEY); } catch (e) {} renderJourney(); paintChip(load()); } };
   }
   renderJourney();
+  /* (review list 9, no. 223) the journey page refreshes its totals when it comes back from the back/forward cache or another
+     tab changes the journey, keeping the open groups, the scroll and the focus as they were */
+  function refreshJourney() {
+    if (!jr || !window.JOURNEY) return;
+    var open = [].map.call(jr.querySelectorAll("details.j-group"), function (x) { return x.open; }), y = window.scrollY;
+    var ae = d.activeElement, fsel = null;
+    if (ae && jr.contains(ae)) {
+      if (ae.id) fsel = "#" + ae.id;
+      else if (ae.matches("summary")) { var gi = [].indexOf.call(jr.querySelectorAll("details.j-group > summary"), ae); if (gi >= 0) fsel = ["summary", gi]; }
+      else if (ae.getAttribute("href")) fsel = 'a[href="' + ae.getAttribute("href") + '"]';
+    }
+    renderJourney(); paintChip(load());
+    jr.querySelectorAll("details.j-group").forEach(function (x, i) { if (i < open.length) x.open = open[i]; });
+    window.scrollTo(window.scrollX, y);
+    if (fsel) { var el = Array.isArray(fsel) ? jr.querySelectorAll("details.j-group > summary")[fsel[1]] : jr.querySelector(fsel); if (el) el.focus({ preventScroll: true }); }
+  }
+  window.addEventListener("pageshow", function (e) { if (e.persisted) refreshJourney(); });
+  window.addEventListener("storage", function (e) { if (e.key === KEY || e.key === null) refreshJourney(); });
   d.addEventListener("click", function (e) { if (e.target.closest(".lang button")) setTimeout(function () { renderJourney(); paintSets(load()); d.dispatchEvent(new Event("hc-lang")); }, 0); });
 })();
 
@@ -368,9 +388,27 @@ window.HCfoldOnPhones = function (els, query) {
     var old = Object.keys(j.v || {}).length > 1;   /* visited before this feature: show what has arrived since */
     seen = old ? "2026-11-10" : latest; put("hc-news-seen", seen);
   }
-  Array.prototype.forEach.call(d.querySelectorAll(".news-item[data-date]"), function (li) { if (li.getAttribute("data-date") > seen) li.classList.add("is-new"); });
-  if (/whatsnew(\.html|\/)?$/.test(location.pathname)) put("hc-news-seen", latest);   /* the main What's New page only, never an old week's archive (review list 5, no. 70) */
-  else if (latest > seen) {
+  /* (review list 9, no. 228) each news line has its own id (its date and link), so a later line on the same date as the last one
+     seen still shows as new; "hc-news-seen-ids" holds the ids already seen on the saved date (older devices have none, and then
+     same-date lines stay as before). The saved position only ever moves forwards. */
+  var ids = []; try { ids = JSON.parse(get("hc-news-seen-ids") || "[]"); } catch (e) {}
+  if (!Array.isArray(ids)) ids = [];
+  var slug = function (h) { return String(h || "").replace(/[?#].*$/, "").replace(/\.html$/, "").replace(/^.*\//, ""); };   /* the same id whether the link reads "x.html", "/x" or "/cy/x" */
+  var nid = function (li) { var a = li.querySelector("a[href]"); return li.getAttribute("data-date") + "|" + slug(li.getAttribute("data-nid") || (a ? a.getAttribute("href") : "")); };   /* data-nid: the build's own link name, never rewritten, so it matches data-news-id */
+  var isNew = function (dt, id) { return dt > seen || (dt === seen && ids.length > 0 && ids.indexOf(id) < 0); };
+  var items = d.querySelectorAll(".news-item[data-date]");
+  Array.prototype.forEach.call(items, function (li) { if (isNew(li.getAttribute("data-date"), nid(li))) li.classList.add("is-new"); });
+  /* the build may give the newest line's link as data-news-id on the Menu button; without it only a newer date lights the dot */
+  var latestId = mb.getAttribute("data-news-id") ? latest + "|" + slug(mb.getAttribute("data-news-id")) : "";
+  if (/whatsnew(\.html|\/)?$/.test(location.pathname)) {   /* the main What's New page only, never an old week's archive (review list 5, no. 70) */
+    if (latest >= seen) {
+      var top = latest > seen ? [] : ids.slice();
+      Array.prototype.forEach.call(items, function (li) { var id = nid(li); if (li.getAttribute("data-date") === latest && top.indexOf(id) < 0) top.push(id); });
+      if (latestId && top.indexOf(latestId) < 0) top.push(latestId);
+      put("hc-news-seen", latest); put("hc-news-seen-ids", JSON.stringify(top.slice(-60)));
+    }
+  }
+  else if (latest > seen || (latestId && isNew(latest, latestId))) {
     mb.classList.add("has-news");
     Array.prototype.forEach.call(d.querySelectorAll('.menu a[href$="/whatsnew"]'), function (a) { a.classList.add("has-news"); });
   }
@@ -423,7 +461,7 @@ window.HCfoldOnPhones = function (els, query) {
     a.href = "https://www.facebook.com/sharer/sharer.php?u=" + encodeURIComponent(can ? can.href : location.href.split("#")[0]);
   });
   addEventListener("scroll", function () { close(); }, { passive: true });
-  d.addEventListener("keydown", function (e) { if (e.key === "Escape" && pop) close(true); });
+  d.addEventListener("keydown", function (e) { if (e.key === "Escape" && pop && !e.defaultPrevented) { close(true); e.preventDefault(); } });   /* top window only (review list 9, 2nd list no. 11) */
 })();
 
 /* Sources beside the claims (src/cites.py): tap the small § chip to see the sources for that sentence. */
@@ -467,7 +505,7 @@ window.HCfoldOnPhones = function (els, query) {
     if (e.target.closest(".cite-x")) { shut(true); return; }
     if (open && !e.target.closest(".cite-pop")) shut();
   });
-  d.addEventListener("keydown", function (e) { if (e.key === "Escape" && open) shut(true); });
+  d.addEventListener("keydown", function (e) { if (e.key === "Escape" && open && !e.defaultPrevented) { shut(true); e.preventDefault(); } });   /* top window only (review list 9, 2nd list no. 11) */
   /* the card closes once the keyboard moves on past both the chip and the card, so it never covers what comes next (review list 7, no. 155) */
   d.addEventListener("focusin", function (e) { if (open && !open.chip.contains(e.target) && !open.pop.contains(e.target)) shut(); });
   document.documentElement.classList.add("cite-on");   /* the source buttons work now: show them, hide the plain links (cites.py) */
@@ -579,7 +617,19 @@ window.HCfoldOnPhones = function (els, query) {
      section folds it again (third outside review, 20 Nov 2026). Computers keep it open. */
   var phone = window.matchMedia && matchMedia("(max-width: 700px)");
   if (det && phone && phone.matches && !location.hash) det.open = false;
-  toc.addEventListener("click", function (e) { if (e.target.closest(".toc-list a") && det && phone && phone.matches) det.open = false; });
+  toc.addEventListener("click", function (e) {
+    var a = e.target.closest(".toc-list a"); if (!a) return;
+    /* (review list 9, no. 230) the picked link is marked as the current place, and on a phone, once the list folds and the page
+       has jumped, focus moves to that section's heading so a screen reader or keyboard carries on from there */
+    Array.prototype.forEach.call(toc.querySelectorAll('.toc-list a[aria-current]'), function (x) { x.removeAttribute("aria-current"); });
+    a.setAttribute("aria-current", "location");
+    if (det && phone && phone.matches) {
+      det.open = false;
+      var id = (a.getAttribute("href") || "").replace(/^[^#]*#/, ""), h = null;
+      try { h = id && d.getElementById(decodeURIComponent(id)); } catch (er) { h = id && d.getElementById(id); }
+      if (h) setTimeout(function () { if (!h.hasAttribute("tabindex")) h.setAttribute("tabindex", "-1"); h.focus({ preventScroll: true }); }, 60);
+    }
+  });
   var heads = Array.prototype.slice.call(d.querySelectorAll(".prose h2[id]"));
   if (heads.length < 2 || heads.length !== links.length) return;   /* the bar only where every section is in the list */
   var ends = d.querySelectorAll("section.article"), end = ends[ends.length - 1];
@@ -632,9 +682,37 @@ window.HCfoldOnPhones = function (els, query) {
   }
   if (prose) {
     var saved = M[here], best = saved || 0, tick = false;
-    function frac() { var h = root.scrollHeight - innerHeight; return h > 0 ? Math.round(Math.min(1, window.scrollY / h) * 100) : 100; }
+    /* (review list 9, 2nd list no. 10) progress is measured against the article body itself (every .prose block showing in the
+       page's language, never the references, the footer or the hidden twin language), not the whole page. The body is cut into
+       20 bands; a band counts once it has been on screen. The page only counts as finished when the last body paragraph has been
+       on screen AND most of the article (15 of 20 bands) has been passed, so a jump to the sources or the footer no longer marks an
+       unread article finished. Bands seen are kept per page ("hc-readb", under both the EN and CY addresses), so reading over
+       several visits still adds up; the furthest point ("hc-read") stays apart from the saved reading position ("hc-pos"). */
+    var NB = 20, BK = "hc-readb", moved = false;
+    function body() {
+      var ps = Array.prototype.filter.call(d.querySelectorAll("main .prose"), function (x) { return x.getClientRects().length && !x.closest(".refs") && !(x.parentNode.closest && x.parentNode.closest(".prose")); });
+      if (!ps.length) return null;
+      var t = Infinity, bt = -Infinity;
+      ps.forEach(function (x) { var r = x.getBoundingClientRect(); if (r.top < t) t = r.top; if (r.bottom > bt) bt = r.bottom; });
+      var lp = ps[ps.length - 1].querySelectorAll("p"), last = lp.length ? lp[lp.length - 1].getBoundingClientRect() : null;
+      return { top: t, h: bt - t, lastTop: last ? last.top : bt - 1, lastBottom: last ? last.bottom : bt };
+    }
+    function getB() { try { return JSON.parse(localStorage.getItem(BK) || "{}") || {}; } catch (e) { return {}; } }
+    var B = getB(), mask = 0; alts.forEach(function (p) { mask |= (B[p] || 0); });
+    function bits(m) { var n = 0; for (var i = 0; i < NB; i++) if (m & (1 << i)) n++; return n; }
+    function frac() {
+      var bd = body(); if (!bd || bd.h <= 0) return best;
+      if (!moved && bd.top + bd.h > innerHeight) return best;   /* only opened, not yet scrolled: still just "Visited" */
+      for (var i = 0; i < NB; i++) { var bt = bd.top + bd.h * i / NB, bb = bd.top + bd.h * (i + 1) / NB; if (bb > 0 && bt < innerHeight) mask |= (1 << i); }
+      var lastSeen = bd.lastTop < innerHeight && bd.lastBottom > 0, n = bits(mask);
+      if (lastSeen && n >= 15) return 100;
+      return Math.min(89, Math.round(n / NB * 100));
+    }
     function store() {
-      var v = frac(); if (v <= best && M[here] !== undefined) return;
+      var v = frac();
+      var Bn = getB(); alts.forEach(function (p) { Bn[p] = (Bn[p] || 0) | mask; });
+      try { var kb = Object.keys(Bn); if (kb.length > 600) kb.slice(0, kb.length - 600).forEach(function (x) { delete Bn[x]; }); localStorage.setItem(BK, JSON.stringify(Bn)); } catch (e) {}
+      if (v <= best && M[here] !== undefined) return;
       best = Math.max(best, v); M = get(); alts.forEach(function (p) { M[p] = Math.max(M[p] || 0, best); }); put(M);
     }
     /* Carry on reading goes back to where the reader actually was in the text (the line a third of the way down the
@@ -642,7 +720,7 @@ window.HCfoldOnPhones = function (els, query) {
        the footer no longer counts as finishing the page (outside review, Ifan 22 Dec 2026) */
     var POSK = "hc-pos";
     function getP() { try { return JSON.parse(localStorage.getItem(POSK) || "{}"); } catch (e) { return {}; } }
-    function posNow() { var r = prose.getBoundingClientRect(), hgt = prose.offsetHeight, y = innerHeight * 0.3 - r.top; return hgt > 0 && y >= 0 && y <= hgt ? Math.round(y / hgt * 100) : -1; }
+    function posNow() { var bd = body(); if (!bd) return -1; var y = innerHeight * 0.3 - bd.top; return bd.h > 0 && y >= 0 && y <= bd.h ? Math.round(y / bd.h * 100) : -1; }
     function storePos() {
       var p = posNow(); if (p < 0) return;
       var P = getP(); alts.forEach(function (a) { P[a] = p; });
@@ -650,7 +728,7 @@ window.HCfoldOnPhones = function (els, query) {
     }
     var lastPos = getP()[here];
     store();
-    addEventListener("scroll", function () { if (!tick) { tick = true; setTimeout(function () { tick = false; store(); storePos(); }, 400); } }, { passive: true });
+    addEventListener("scroll", function () { moved = true; if (!tick) { tick = true; setTimeout(function () { tick = false; store(); storePos(); }, 400); } }, { passive: true });
     var at = typeof lastPos === "number" ? lastPos : saved;   // pages read before this change have only the furthest point
     if (at >= 10 && at < 90 && !location.hash) {
       saved = at;
@@ -659,10 +737,10 @@ window.HCfoldOnPhones = function (els, query) {
       var spot = d.querySelector("nav.toc") || prose;
       spot.parentNode.insertBefore(b, spot);
       b.addEventListener("click", function () {
-        var top = typeof lastPos === "number" ? prose.getBoundingClientRect().top + scrollY + prose.offsetHeight * saved / 100 - innerHeight * 0.3 : (root.scrollHeight - innerHeight) * saved / 100;
+        var bd = body(), top = typeof lastPos === "number" && bd ? bd.top + scrollY + bd.h * saved / 100 - innerHeight * 0.3 : (root.scrollHeight - innerHeight) * saved / 100;
         window.scrollTo({ top: Math.max(0, top), behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); b.remove();
       });
-      addEventListener("scroll", function gone() { if ((typeof lastPos === "number" ? posNow() : frac()) >= saved) { b.remove(); removeEventListener("scroll", gone); } }, { passive: true });
+      addEventListener("scroll", function gone() { if ((typeof lastPos === "number" ? posNow() : Math.round(Math.min(1, scrollY / Math.max(1, root.scrollHeight - innerHeight)) * 100)) >= saved) { b.remove(); removeEventListener("scroll", gone); } }, { passive: true });
     }
   }
   /* labels on links to pages already opened */
