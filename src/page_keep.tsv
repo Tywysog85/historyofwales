@@ -1517,6 +1517,7 @@ cy/lleoedd/hendy-castle	6345	29	0	0	10	279	9	1	42	28
 cy/lleoedd/hendygwyn	4806	35	0	0	7	233	16	1	16	37
 cy/lleoedd/henllan-chapel	3026	26	0	0	7	196	11	1	31	20
 cy/lleoedd/holt-castle	7763	31	0	0	10	408	9	1	57	46
+cy/lleoedd/hwylfar-ceirw-and-the-great-orme	6854	30	0	0	7	371	11	1	54	43
 cy/lleoedd/kenfig-castle	6365	33	0	0	10	347	11	1	61	31
 cy/lleoedd/kidwelly	8923	33	0	0	10	504	8	1	59	61
 cy/lleoedd/kidwelly-tinplate	2692	28	0	0	4	157	11	1	24	16
@@ -1692,6 +1693,8 @@ cy/lleoedd/st-lythans-chambered-tomb	6532	28	0	0	6	348	9	1	56	32
 cy/lleoedd/st-michaels-college-llandaff	5741	30	1	0	6	298	8	1	27	46
 cy/lleoedd/st-quintins-castle	6600	29	0	0	10	353	9	1	67	28
 cy/lleoedd/stadiwm	7807	46	0	0	5	519	15	1	53	67
+cy/lleoedd/standing-stones-of-east-anglesey	8467	34	0	0	7	560	11	1	60	73
+cy/lleoedd/standing-stones-of-eifionydd	5795	31	0	0	7	321	10	1	39	39
 cy/lleoedd/standing-stones-of-glynllifon	7343	32	0	0	7	403	10	1	43	54
 cy/lleoedd/standing-stones-of-llanfechell	8003	31	0	0	7	420	11	1	52	48
 cy/lleoedd/standing-stones-of-the-alaw	6901	35	0	0	7	371	11	1	56	38
@@ -2341,7 +2344,7 @@ cy/mabinogion/pwyll	3686	29	1	0	8	33	12	1	7	2
 cy/mabinogion/rhonabwy	5417	25	1	0	6	205	11	1	34	19
 cy/mabinogion/taliesin	5541	25	1	0	7	148	13	1	19	17
 cy/oesoedd/ancient	8199	42	0	0	6	284	73	1	28	36
-cy/oesoedd/britons	5736	66	0	0	7	19	109	1	1	3
+cy/oesoedd/britons	5811	66	0	0	7	19	112	1	1	3
 cy/oesoedd/glyndwr	16895	104	0	0	9	565	112	1	46	79
 cy/oesoedd/industrial	14864	220	0	0	6	132	259	1	13	17
 cy/oesoedd/kings	5512	85	0	0	7	0	108	1	0	0
@@ -3943,7 +3946,7 @@ cy/trefi/llanddowror	6383	27	0	0	4	378	18	1	45	47
 cy/trefi/llandeilo	4781	32	0	0	4	178	19	1	19	23
 cy/trefi/llandovery	7914	34	0	0	4	411	21	1	53	45
 cy/trefi/llandrindod-wells	2820	27	0	0	4	114	14	1	19	11
-cy/trefi/llandudno	4293	28	0	0	4	263	18	1	31	31
+cy/trefi/llandudno	4301	29	0	0	4	263	18	1	31	31
 cy/trefi/llandybie	3220	28	0	0	4	163	16	1	26	16
 cy/trefi/llandysul	6163	27	0	0	4	246	17	1	42	21
 cy/trefi/llanelli	5610	32	0	0	4	240	18	1	33	26
@@ -4113,7 +4116,7 @@ en/3d/pentre-ifan	304	1	0	0	0	0	2	1	0	0
 en/3d/strata-florida	321	1	0	0	0	0	2	1	0	0
 en/3d/sycharth	370	1	0	0	0	0	2	1	0	0
 en/ages/ancient	8314	42	0	0	6	292	73	1	29	37
-en/ages/britons	6087	66	0	0	7	19	109	1	1	3
+en/ages/britons	6173	66	0	0	7	19	112	1	1	3
 en/ages/glyndwr	18151	104	0	0	9	574	112	1	47	80
 en/ages/industrial	15093	220	0	0	6	132	259	1	13	17
 en/ages/kings	5791	85	0	0	7	0	108	1	0	0
@@ -7110,6 +7113,7 @@ en/places/hendy-castle	6816	29	0	0	10	279	9	1	42	28
 en/places/hendygwyn	5102	35	0	0	7	233	16	1	16	37
 en/places/henllan-chapel	3179	26	0	0	7	196	11	1	31	20
 en/places/holt-castle	8053	31	0	0	10	408	9	1	57	46
+en/places/hwylfar-ceirw-and-the-great-orme	7021	30	0	0	7	371	11	1	54	43
 en/places/kenfig-castle	6709	33	0	0	10	347	11	1	61	31
 en/places/kidwelly	9456	33	0	0	10	504	8	1	59	61
 en/places/kidwelly-tinplate	2883	28	0	0	4	157	11	1	24	16
@@ -7285,6 +7289,8 @@ en/places/st-lythans-chambered-tomb	6635	28	0	0	6	348	9	1	56	32
 en/places/st-michaels-college-llandaff	5901	30	1	0	6	298	8	1	27	46
 en/places/st-quintins-castle	6964	29	0	0	10	353	9	1	67	28
 en/places/stadiwm	7705	46	0	0	5	519	15	1	53	67
+en/places/standing-stones-of-east-anglesey	8459	34	0	0	7	560	11	1	60	73
+en/places/standing-stones-of-eifionydd	5933	31	0	0	7	321	10	1	39	39
 en/places/standing-stones-of-glynllifon	7487	32	0	0	7	403	10	1	43	54
 en/places/standing-stones-of-llanfechell	8013	31	0	0	7	420	11	1	52	48
 en/places/standing-stones-of-the-alaw	7037	35	0	0	7	371	11	1	56	38
@@ -8024,7 +8030,7 @@ en/towns/llanddowror	7284	27	0	0	4	378	18	1	45	47
 en/towns/llandeilo	5064	32	0	0	4	178	19	1	19	23
 en/towns/llandovery	8255	34	0	0	4	411	21	1	53	45
 en/towns/llandrindod-wells	3008	27	0	0	4	114	14	1	19	11
-en/towns/llandudno	4471	28	0	0	4	263	18	1	31	31
+en/towns/llandudno	4486	29	0	0	4	263	18	1	31	31
 en/towns/llandybie	3423	28	0	0	4	163	16	1	26	16
 en/towns/llandysul	6525	27	0	0	4	246	17	1	42	21
 en/towns/llanelli	5842	32	0	0	4	240	18	1	33	26
