@@ -99,6 +99,13 @@ def _titles():
         TITLES[f"battles.html#b-{x['id']}"] = (x["en"], x["cy"])
     for r in g["SA"].REGIONS:
         TITLES[f"saints-{r['id']}.html"] = (("Saints of " + r["en"]) if r["realm"] else "Saints across the sea", ("Seintiau " + r["cy"]) if r["realm"] else "Saint dros y môr")
+    # towns, old texts and events have pages of their own too: without a name here their links were left out (22 Dec 2026)
+    for r in town_rows():
+        TITLES[r["id"] + ".html"] = (r["en"].replace(" (Pembrokeshire)", ""), r["cy"])
+    for t in g["WT"].TEXTS:
+        TITLES[f"text-{t['id']}.html"] = (t["en"], t["cy"])
+    for x in g["EP"].search_items():
+        TITLES[x["u"]] = (x["t"], x["c"])
 
 
 def exists(href, have):
