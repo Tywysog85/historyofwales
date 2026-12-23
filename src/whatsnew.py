@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-23", 'Cynddelw for Gwenwynwyn, Ithel and Bleddyn', 'Cynddelw i Wenwynwyn, Ithel a Bleddyn',
+     'Six more poems of Cynddelw Brydydd Mawr now have their full story: his two poems to Gwenwynwyn of Powys, his elegies for Ithel and for Bleddyn, and his verses to the sons of Dwywg and to Ednyfed. Three more old poems, Pen Urien, Armes Prydein Fawr and the Oianau of Myrddin, gained an In Brief box and questions.',
+     'Mae gan chwe cherdd arall gan Gynddelw Brydydd Mawr eu stori lawn: ei ddwy gerdd i Wenwynwyn o Bowys, ei farwnadau i Ithel ac i Fleddyn, a’i gerddi i feibion Dwywg ac i Ednyfed. Cafodd tair hen gerdd arall, Pen Urien, Armes Prydein Fawr ac Oianau Myrddin, flwch Yn Gryno a chwestiynau.',
+     'text-cynddelw-gwenwynwyn-awdl.html'),
     ("2026-12-23", "The Manor of Roath-Keynsham: A Welsh Jury in Eastern Cardiff, 1650", "Maenor y Rhath-Keynsham: Rheithgor Cymreig yn Nwyrain Caerdydd, 1650",
      "The old manor of Keynsham Abbey between Cardiff and the Rhymney, from the jurors’ roll of 7 May 1650 printed in Archaeologia Cambrensis in 1883: Welsh gentlemen of Llanedeyrn, Llanishen and Roath, weavers, a harper and widows, the Court Leet and the common of Mynydd Bychan, and fields named Tir Caled, Ton Mawr and Saith Erw Deon.",
      "Hen faenor Abaty Keynsham rhwng Caerdydd a Rhymni, o rôl y rheithwyr ar 7 Mai 1650 a argraffwyd yn Archaeologia Cambrensis yn 1883: boneddigion Cymreig Llanedern, Llanisien a’r Rhath, gwehyddion, telynor a gweddwon, y Llys Lît a chomin y Mynydd Bychan, a chaeau o’r enw Tir Caled, Ton Mawr a Saith Erw Deon.",
@@ -4713,6 +4717,7 @@ if WAITING:
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "2026-12-23|text-cynddelw-gwenwynwyn-awdl.html": ['texts/cynddelw-marwnad-ithel', 'texts/cynddelw-gwenwynwyn-awdl', 'texts/cynddelw-gwenwynwyn-detholeis', 'texts/cynddelw-marwnad-bleddyn', 'texts/cynddelw-meibion-dwywg', 'texts/cynddelw-ednyfed', 'texts/pen-urien', 'texts/armes-prydein-fawr', 'texts/yr-oianau'],
     '2026-12-23|person-gruffudd-ap-madog.html': ['people/dafydd-ab-owain-gwynedd', 'people/owain-brogyntyn', 'people/gruffudd-ap-madog', 'people/einion-ap-gwalchmai', 'places/nanteos', 'places/aberglasney'],
     "2026-12-23|text-cynddelw-dygynnelw.html": ['texts/cynddelw-gwelais-forwyn', 'texts/cynddelw-tarw-talgarth', 'texts/cynddelw-dygynnelw', 'texts/cynddelw-cledd-rhirid', 'texts/cynddelw-llansadwrn', 'texts/cynddelw-englynion-rhirid', 'texts/llym-awel', 'texts/cad-goddau'],
     "2026-12-23|text-cynddelw-owain-einion.html": ['texts/cynddelw-owain-einion', 'texts/cynddelw-arwyrain-owain-fychan', 'texts/cynddelw-englynion-madog', 'texts/cynddelw-owain-diachor', 'texts/cynddelw-owain-cyfrgain', 'texts/cynddelw-mynach', 'texts/edmyg-dinbych', 'texts/claf-abercuawg', 'texts/prif-gyfarch-taliesin'],
