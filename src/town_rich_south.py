@@ -2323,6 +2323,7 @@ LONG["town-monmouth"] = dict(rich=True, en=[
     "In the late thirteenth century the Norman timber bridge over the Monnow was replaced by a stone bridge with a gatehouse, part of the strengthening of the town’s defences about 1297–1315, when the burgesses also built the town walls. It is now the only fortified bridge of its kind left in Britain.[[cite:g09-cadw-monnow,g09-ggat-wye011]]",
     "## Nelson and Charles Rolls",
     "Admiral Nelson is among the famous names linked with the town, and Charles Rolls, co-founder of the Rolls-Royce car firm, who grew up at the Hendre nearby, has his statue in Agincourt Square.[[cite:g09-ggat-wye011,g09-cadw-shirehall-mon]]",
+    "-> story-christmas-truce-1914-wales.html | The Christmas truce of 1914 and the postman from Monmouth",
 ], cy=[
     "Credir mai Trefynwy, lle mae Gwy a Mynwy’n cwrdd, oedd y gaer Rufeinig Blestium. Sefydlodd William fitz Osbern ei chastell cyn 1071, a than Ddeddf Uno 1535 daeth Trefynwy’n dref sirol sir newydd Fynwy.[[cite:g09-ggat-wye011,g09-cadw-monmouthcastle]]",
     "|| Castell | cyn 1071[[cite:g09-ggat-wye011]]",
@@ -2336,6 +2337,7 @@ LONG["town-monmouth"] = dict(rich=True, en=[
     "Ar ddiwedd y drydedd ganrif ar ddeg rhoddwyd pont garreg a phorthdy yn lle pont bren y Normaniaid dros Fynwy, yn rhan o gryfhau amddiffynfeydd y dref tua 1297–1315, pan gododd y bwrdeisiaid furiau’r dref hefyd. Hon bellach yw’r unig bont gaerog o’i bath sydd ar ôl ym Mhrydain.[[cite:g09-cadw-monnow,g09-ggat-wye011]]",
     "## Nelson a Charles Rolls",
     "Mae’r Llyngesydd Nelson ymhlith yr enwau enwog sy’n gysylltiedig â’r dref, ac mae cerflun o Charles Rolls, cyd-sylfaenydd cwmni ceir Rolls-Royce, a fagwyd yn yr Hendre gerllaw, yn Sgwâr Agincourt.[[cite:g09-ggat-wye011,g09-cadw-shirehall-mon]]",
+    "-> story-christmas-truce-1914-wales.html | Cadoediad Nadolig 1914 a’r postmon o Drefynwy",
 ])
 
 LONG["town-abergavenny"] = dict(rich=True, en=[
