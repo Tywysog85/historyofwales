@@ -4489,3 +4489,31 @@ DC23Y = {"person-christmas-evans.html": "Christmas Evans (1766–1838), y preget
          "person-culhwch.html": "Culhwch, arwr Culhwch ac Olwen, y stori Gymraeg hynaf am lys Arthur: wedi’i eni mewn twlc moch, enillodd Olwen ferch y cawr gyda chymorth Arthur."}
 assert all(len(v) <= 65 for v in list(T23Y.values()) + list(TC23Y.values()))
 T.update(T23Y); TC.update(TC23Y); D.update(D23Y); DC.update(DC23Y)
+
+# 23 Dec grown pages (searched-pages thread, batch 14)
+T23Z = {"person-cynan.html": "Cynan (Albert Evans-Jones): Poet, Archdruid and Mab y Bwthyn",
+        "person-clydog.html": "Saint Clydog of Clodock: Martyr King of Ewias",
+        "person-cynan-garwyn.html": "Cynan Garwyn: King of Powys Praised by Taliesin",
+        "person-clydno-eidyn.html": "Clydno Eidyn: King of Eidyn (Edinburgh) in the Old North",
+        "person-ceredig-ap-gwallog.html": "Ceredig ap Gwallog, Last King of Elmet (Elfed) Around Leeds",
+        "person-cigfa.html": "Cigfa, Wife of Pryderi: Lady of Dyfed in the Mabinogi"}
+TC23Z = {"person-cynan.html": "Cynan (Albert Evans-Jones): bardd, Archdderwydd a Mab y Bwthyn",
+         "person-clydog.html": "Sant Clydog, Merthyr Clydog: brenin a merthyr Ewias",
+         "person-cynan-garwyn.html": "Cynan Garwyn: Brenin Powys a Folwyd gan Daliesin",
+         "person-clydno-eidyn.html": "Clydno Eidyn: Brenin Eidyn (Caeredin) yn yr Hen Ogledd",
+         "person-ceredig-ap-gwallog.html": "Ceredig ap Gwallog, Brenin Olaf Elfed o Gwmpas Leeds",
+         "person-cigfa.html": "Cigfa, Gwraig Pryderi: Arglwyddes Dyfed yn y Mabinogi"}
+D23Z = {"person-cynan.html": "The Pwllheli poet who won three Crowns and a Chair, wrote Mab y Bwthyn, shaped the Gorsedd’s ceremonies and was twice Archdruid.",
+        "person-clydog.html": "Clydog, grandson of Brychan, king of Ewias, slain by the Monnow; where his oxen stopped rose Merthyr Clydog, now Clodock church.",
+        "person-cynan-garwyn.html": "Cynan Garwyn, sixth-century king of Powys, son of Brochwel: Taliesin’s praise song, his battles from the Wye to Anglesey, and his gifts to Saint Beuno.",
+        "person-clydno-eidyn.html": "Clydno Eidyn, sixth-century Welsh king of Eidyn around Edinburgh: his ride into Arfon, his magic halter, his son Cynon of the Gododdin and grandson Saint Grwst.",
+        "person-ceredig-ap-gwallog.html": "Ceredig son of Gwallog, last king of Elfed, the Welsh kingdom around Leeds: Taliesin’s Gwallog, Bede’s ‘Cerdic’, Hild’s exile and Edwin’s conquest.",
+        "person-cigfa.html": "Cigfa, wife of Pryderi and lady of Narberth in the Welsh Mabinogi: the mist on Gorsedd Arberth, her trust in Manawydan, England, and the mouse on the gallows."}
+DC23Z = {"person-cynan.html": "Y bardd o Bwllheli a enillodd dair Coron a Chadair, awdur Mab y Bwthyn, a luniodd seremonïau’r Orsedd ac a fu ddwywaith yn Archdderwydd.",
+         "person-clydog.html": "Clydog, ŵyr Brychan a brenin Ewias, a laddwyd ar lan Mynwy; lle safodd ei ychen codwyd Merthyr Clydog, eglwys Clodock heddiw.",
+         "person-cynan-garwyn.html": "Cynan Garwyn, brenin Powys yn y chweched ganrif, mab Brochwel: cân fawl Taliesin, ei frwydrau o Wy hyd Fôn, a’i roddion i Sant Beuno.",
+         "person-clydno-eidyn.html": "Clydno Eidyn, brenin Eidyn o gwmpas Caeredin yn y chweched ganrif: ei gyrch i Arfon, ei gebystr hud, ei fab Cynon o’r Gododdin a’i ŵyr Sant Grwst.",
+         "person-ceredig-ap-gwallog.html": "Ceredig fab Gwallog, brenin olaf Elfed, teyrnas y Brythoniaid o gwmpas Leeds: Gwallog Taliesin, ‘Cerdic’ Beda, alltudiaeth tad Hild a choncwest Edwin.",
+         "person-cigfa.html": "Cigfa, gwraig Pryderi ac arglwyddes Arberth yn y Mabinogi: y niwl ar Orsedd Arberth, ei hymddiriedaeth ym Manawydan, Lloegr, a’r llygoden ar y crocbren."}
+assert all(len(v) <= 65 for v in list(T23Z.values()) + list(TC23Z.values()))
+T.update(T23Z); TC.update(TC23Z); D.update(D23Z); DC.update(DC23Z)
