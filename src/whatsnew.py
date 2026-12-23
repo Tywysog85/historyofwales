@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-23", 'Twelve More Old Poems: the Red Book and Gwalchmai', 'Deuddeg Hen Gerdd Arall: y Llyfr Coch a Gwalchmai',
+     'Twelve more old Welsh poems now have their full story: the gnomic verses of the Red Book of Hergest, the Fleet of Anglesey, Meilyr’s song of Mynydd Carn, and Gwalchmai’s poems to Owain Gwynedd and to his wife Efa.',
+     'Mae gan ddeuddeg hen gerdd Gymraeg arall eu stori lawn: englynion gwirebol Llyfr Coch Hergest, Llynges Fôn, cân Meilyr i Fynydd Carn, a cherddi Gwalchmai i Owain Gwynedd ac i’w wraig Efa.',
+     'text-meilyr-mynydd-carn.html'),
     ("2026-12-22", "Henblas and the Standing Stones of North Anglesey", "Henblas a Meini Hirion Gogledd Môn",
      "More Monuments of Wales: the great stones of the Henblas burial chamber above the Cefni and the Malltraeth standing stone, the Llanfechell triangle with Bodewryd, Werthyr and Pen-yr-Orsedd, and the standing stones of the Alaw valley, Tregwehelydd, Glan Alaw and Capel Soar.",
      "Rhagor o Henebion Cymru: meini mawr siambr gladdu Henblas uwchben afon Cefni a maen hir Malltraeth, triongl Llanfechell gyda Bodewryd, Werthyr a Phen-yr-Orsedd, a meini hirion dyffryn Alaw, Tregwehelydd, Glan Alaw a Chapel Soar.",
@@ -4512,6 +4516,7 @@ NEWS.sort(key=lambda n: n[0], reverse=True)
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "2026-12-23|text-meilyr-mynydd-carn.html": ['texts/mochdaw-byd', 'texts/baglawg-byddin', 'texts/mor-yw-gwael-gweled', 'texts/llynges-fon', 'texts/gnawd-gwynt', 'texts/bid-goch-crib-ceiliog', 'texts/gosymddaith-llefoed', 'texts/gwalchmai-o-hil-rhun', 'texts/meilyr-mynydd-carn', 'texts/gwalchmai-o-hil-iago', 'texts/gwalchmai-efa', 'texts/gwalchmai-o-hil-gruffudd'],
     "2026-12-22|text-calan-gaeaf.html": ['texts/meigant', 'texts/ardwyreaf', 'texts/duw-yn-cymorth', 'texts/nac-im-adneirun', 'texts/bendith-y-wenwas', 'texts/deus-ren', 'texts/cyntaf-gair', 'texts/kynaenad-keluit', 'texts/moli-duw', 'texts/brenhin-guirthvin', 'texts/mal-rhod-yn-troi', 'texts/calan-gaeaf'],
     "2026-12-22|text-du-dy-farch.html": ['texts/canu-y-cwrw', 'texts/romani-kar', 'texts/y-gofeisws-byd', 'texts/deus-duw', 'texts/marwnad-y-milfeib', 'texts/canu-gwallawg', 'texts/tra-vom-kyd-keredd', 'texts/dinas-maon', 'texts/gwledig-ar-bennic', 'texts/gogoneddog-arglwydd', 'texts/asswynaf', 'texts/du-dy-farch'],
     "2026-12-22|text-cadair-taliesin.html": ['texts/canu-y-byd-mawr', 'texts/daronwy', 'texts/marwnad-aeddon', 'texts/cadau-gwallawg', 'texts/cadair-taliesin', 'texts/rhagoriaeth-gwallawg', 'texts/llath-moesen', 'texts/canu-y-meirch', 'texts/ad-duw-meiddad', 'texts/addfwynau-taliesin', 'texts/canu-y-gwynt', 'texts/calchfynydd'],
