@@ -314,7 +314,7 @@ RECONS = [
                ("Royal Commission, On the trail of Owain Glyndŵr: Sycharth and Machynlleth", "https://rcahmw.gov.uk/on-the-trail-of-owain-glyndwr-sycharth-and-machynlleth/"),
                ("Iolo Goch, his poem to Sycharth, in English", "https://www.owain-glyndwr.wales/pdf_files/IoloGochPoemSycharth.pdf"),
                ("Museum Wales, the Great Seal of Owain Glyndŵr", "https://museum.wales/collections/online/object/c6b1a516-5cc0-3173-a5e9-5b764dd82af1/Seal-impression-Owain-Glyn-Dwr-Great-Seal/")]),
-    dict(id="glyndyfrdwy", place="glyndyfrdwy", lat=52.9782, lon=-3.3026, era="glyndwr", mb=190, group="court",
+    dict(id="glyndyfrdwy", place="glyndyfrdwy", lat=52.9782, lon=-3.3026, era="glyndwr", mb=223, group="court",
          story=("person-owain-glyndwr.html", "Owain Glyndŵr: the full story", "Owain Glyndŵr: yr hanes yn llawn"),
          title=("Glyndyfrdwy, c. 1400", "Glyndyfrdwy tua 1400"),
          card=("Stand in the Dee valley on 16 September 1400, the day Owain Glyndŵr was proclaimed Prince of Wales, with his moated manor beyond the lane.",
@@ -323,12 +323,12 @@ RECONS = [
              ("I made this 3D reconstruction of Glyndyfrdwy myself. It shows Owain Glyndŵr’s manor in the Dee valley on 16 September "
               "1400, the day he was proclaimed Prince of Wales here. The tour opens across the valley, with the sheep on the left, the "
               "moated manor beyond the lane and the harvest field in front of you. From there you can walk to the gate of the manor, "
-              "the stream that feeds its moat, the farmyard, the deer in the park and Owain Glyndŵr’s Mount, the old mound to the west. "
+              "the stream that feeds its moat, the farmyard, the park with its deer and its timber lodge, and Owain Glyndŵr’s Mount, the old mound to the west. "
               "Prince Henry burned the house and the lodge in its park in 1403.",
               "Gwnes i’r ailgread 3D hwn o Lyndyfrdwy fy hun. Mae’n dangos maenor Owain Glyndŵr yn nyffryn Dyfrdwy ar 16 Medi 1400, y "
               "diwrnod y cyhoeddwyd ef yn Dywysog Cymru yma. Mae’r daith yn agor ar draws y dyffryn, gyda’r defaid ar y chwith, y faenor "
               "yn ei ffos y tu hwnt i’r lôn a chae’r cynhaeaf o’ch blaen. Oddi yno gallwch gerdded at borth y faenor, y nant sy’n bwydo’r "
-              "ffos, y buarth, y ceirw yn y parc a Mwnt Owain Glyndŵr, yr hen domen i’r gorllewin. Llosgodd y Tywysog Harri y tŷ a’r "
+              "ffos, y buarth, y parc gyda’i geirw a’i borthordy pren, a Mwnt Owain Glyndŵr, yr hen domen i’r gorllewin. Llosgodd y Tywysog Harri y tŷ a’r "
               "porthordy yn ei barc yn 1403."),
              ("The earthworks follow Cadw’s record: a mound rising about 6.5 metres above the field to the north, with an oval summit "
               "about 12 metres across, and about 180 metres to the east, in a hollow, a wet moat round a platform some 40 metres across, "

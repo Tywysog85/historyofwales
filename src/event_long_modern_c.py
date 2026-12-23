@@ -765,6 +765,8 @@ LONG["S4C goes on air"] = dict(
         'egin': fig('Canolfan S4C Yr Egin (cropped).jpg', 'Rhodri ap Dyfrig', SA4, 'Yr Egin, Carmarthen, the home of S4C', 'Yr Egin, Caerfyrddin, cartref S4C', 2880, 2466),
         'salimali': fig('A Sunday morning chat with Sali Mali and Sam Tân on Y Maes - geograph.org.uk - 294937.jpg', 'Eric Jones', SA2, 'Sali Mali and Sam Tân on the Maes', 'Sali Mali a Sam Tân ar y Maes', 640, 407),
         'egin2': fig('Canolfan S4C Yr Egin.jpg', 'Rhodri ap Dyfrig', SA4, 'Canolfan S4C Yr Egin', 'Canolfan S4C Yr Egin', 3024, 4032),
+        'sophia': fig('Sophia Close, Cardiff - geograph.org.uk - 1986543.jpg', 'Jaggery', SA2, 'Sophia Close, Cardiff, where S4C set up its first headquarters', 'Sophia Close, Caerdydd, lle’r ymgartrefodd S4C gyntaf', 640, 513),
+        'rownd': fig('Rownd and Rownd set 2019.jpg', 'Goldenkey2020', SA4, 'The set of Rownd a Rownd, S4C’s drama for young people, in 2019', 'Set Rownd a Rownd, drama S4C i bobl ifanc, yn 2019', 1280, 720),
     },
     en=[
         "At six o’clock on the evening of 1 November 1982 S4C, Sianel Pedwar Cymru, went on air, a television channel with Welsh at its heart.[[cite:g16-bbc-s4c40,g16-nation-s4cvhs]]",
