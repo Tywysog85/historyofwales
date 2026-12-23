@@ -1,18 +1,9 @@
 # Pages already under a five-minute read on 23 November 2026 (src/short_reads.py). Only a warning
 # for these; the build takes each one off by itself once it reaches five minutes. Never add pages here.
 books/myvyrian
-texts/awdl-cymryd-crefydd
-texts/benfras-cynnydd-llywelyn
-texts/benfras-englynion-angau
-texts/benfras-gwr-a-wnaeth
-texts/benfras-hanbych-well
 texts/benfras-mab-duw
 texts/benfras-marwnad-gruffudd
-texts/benfras-marwnad-gruffudd-ab-ednyfed
 texts/benfras-marwnad-llywelyn
-texts/benfras-marwnad-tri
-texts/benfras-moliant-llywelyn
-texts/benfras-saesneg
 texts/bleddyn-dafydd-ap-gruffudd
 texts/bleddyn-dafydd-ap-gruffudd-powys
 texts/bleddyn-dafydd-benfras
@@ -43,13 +34,11 @@ texts/einion-ap-gwgon-llywelyn
 texts/einion-ap-madog-gruffudd
 texts/einion-gwalchmai-adef-nef
 texts/einion-gwalchmai-duw-dewin
-texts/einion-gwalchmai-llywelyn
 texts/einion-gwalchmai-marwnad-nest
 texts/einion-gwalchmai-peryf-nef
 texts/einion-wan-dadolwch-dafydd
 texts/einion-wan-gruffudd
 texts/einion-wan-llywelyn
-texts/einion-wan-madog
 texts/einion-wan-marwnad-llywelyn
 texts/einion-wan-marwnad-madog
 texts/elidir-awdl-dduwiol
@@ -68,7 +57,6 @@ texts/gruffudd-ap-gwrgenau-englynion
 texts/gruffudd-ap-gwrgenau-gruffudd-ap-cynan
 texts/gwalchmai-marwnad-madog
 texts/gwernen-englynion
-texts/gwgon-brydydd-llywelyn
 texts/gyc-moli-duw
 texts/gyc-yn-enw-domini
 texts/hirlas
@@ -89,11 +77,8 @@ texts/marwnad-llywelyn
 texts/marwnad-y-milfeib
 texts/meilir-awdl-i-dduw
 texts/meilir-awdl-weddi
-texts/meilir-divri-divroed
-texts/meilir-goreu-guaredret
 texts/meilir-moliant-i-dduw
 texts/meilir-oedaf-oed
-texts/meilir-reen-riedauc
 texts/meilyr-gruffudd
 texts/pb-maredudd-aestromrut
 texts/pb-maredudd-fragment
@@ -121,20 +106,14 @@ texts/phylip-englynion-rhys-ieuanc
 texts/phylip-llanbadarn
 texts/phylip-marwnad-rhys-ieuanc
 texts/phylip-rhys-gryg
-texts/prydydd-moch-arwyrain-rhodri
 texts/prydydd-moch-arwyrain-rhodri-2
-texts/prydydd-moch-bygwth-dafydd
 texts/prydydd-moch-bygwth-gruffudd
-texts/prydydd-moch-canu-bychan
 texts/prydydd-moch-canu-dafydd
 texts/prydydd-moch-canu-i-dduw
 texts/prydydd-moch-canu-mawr
 texts/prydydd-moch-englynion-llywelyn
-texts/prydydd-moch-gruffudd-ap-hywel
 texts/prydydd-moch-gwenllian
 texts/prydydd-moch-llywelyn-duw-ren
-texts/prydydd-moch-madog-ap-gruffudd
-texts/prydydd-moch-marwnad-gruffudd
 texts/prydydd-moch-rhodri-antyrron
 texts/prydydd-moch-rhys-gryg
 texts/red-awstin
@@ -148,7 +127,6 @@ texts/red-llychlyn
 texts/red-nef
 texts/red-tri-dyn
 texts/seisyll-arglwydd-rhys
-texts/seisyll-marwnad-iorwerth
 texts/seisyll-marwnad-owain
 texts/walter-map
 visit/brecon
