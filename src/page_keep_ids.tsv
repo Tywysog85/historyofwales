@@ -3004,15 +3004,6 @@ cy/testunau/guto-r-glyn-valle-crucis	s45a53815 s47bdf78f s77ab4ffe s8436d2d2 s96
 cy/testunau/gwagedd	p213f1cab p7a5e124a p8238fddd s3b13d0b9 s4806feaa s5102858a s5fa63f47 sa5ffd04e sacaf4257 sbef50319 sbf3ac448 sc7cb6043 sd2047fcd se1b28e1c sfbea9a3c
 cy/testunau/gwaith-argoed-llwyfain	s00d75e56 s01438f6f s2732cbb2 s5d687bab s6179b624 s8890083e s96546352 sc1aa777b sca699676 scd38dd15 sde4f88a9 se639b96f secac6ed8 sf7044161
 cy/testunau/gwaith-gwenystrad	s0531a497 s584371f8 s6179b624 sc1aa777b scd38dd15 sf7044161
-cy/testunau/gwalchmai-arwyrain-madog	s432a4384 sd5409a1f sd778093e se84b2e5e se99c8d01
-cy/testunau/gwalchmai-dafydd	s432a4384 sd5409a1f sd778093e se84b2e5e
-cy/testunau/gwalchmai-efa	s12ab5f0f s1e8143ab s2091f666 s26fb330a s3ef63542 s432a4384 s7215d9ca s7cd94d18 sa8596c87 sd5409a1f sd8dc5aed se834b4f4 se84b2e5e se9f8c065
-cy/testunau/gwalchmai-marwnad-madog	s432a4384 sd5409a1f sd778093e se84b2e5e se99c8d01
-cy/testunau/gwalchmai-o-hil-eneas	s432a4384 sb24f472a sd5409a1f sd778093e se84b2e5e
-cy/testunau/gwalchmai-o-hil-gruffudd	s12ab5f0f s2091f666 s26fb330a s3ef63542 s432a4384 s4ad78c60 s6540a9c9 s681eca52 s7215d9ca sa8596c87 sb24f472a sbeda1a44 sd5409a1f sd778093e sd8dc5aed se834b4f4 se84b2e5e
-cy/testunau/gwalchmai-o-hil-iago	s12ab5f0f s2091f666 s3978c1b9 s3ef63542 s432a4384 s4ad78c60 s5a06b412 s7215d9ca s7cd94d18 s806a99c5 sa8596c87 sb24f472a sbeda1a44 sd5409a1f sd778093e se834b4f4 se84b2e5e sf94d02a0
-cy/testunau/gwalchmai-o-hil-rhun	s12ab5f0f s2091f666 s294e42bb s3ef63542 s432a4384 s4ad78c60 s5f628fa6 s6287be86 s7215d9ca s7cd94d18 sa8596c87 sb24f472a sbeda1a44 sd5409a1f sd778093e sd8dc5aed se834b4f4 se84b2e5e
-cy/testunau/gwalchmai-rhodri	s432a4384 sd5409a1f sd778093e se84b2e5e
 cy/testunau/gwalchmai-arwyrain-madog	s049bc75f s0b69525b s175bc9c4 s210e2a12 s40b3b3d7 s432a4384 s624f7dad s62ec99f3 s7843b9d8 s8f7f4f58 sb7d05be8 sd5409a1f sd778093e se2242d7c se84b2e5e se99c8d01 sebf330c2 sed11df8e sf7bad034
 cy/testunau/gwalchmai-dafydd	s210e2a12 s2face15b s40b3b3d7 s432a4384 s4d46cb31 s74a18226 s83bce4cf s8f7f4f58 sb895c985 sbb673110 sd4ed9c8d sd5409a1f sd55a9ced sd778093e se2242d7c se84b2e5e sf39ea611 sf7bad034
 cy/testunau/gwalchmai-efa	s12ab5f0f s1e8143ab s2091f666 s26fb330a s3ef63542 s432a4384 s7215d9ca s7cd94d18 sa8596c87 sd5409a1f sd8dc5aed se834b4f4 se84b2e5e se9f8c065
@@ -6524,15 +6515,6 @@ en/texts/guto-r-glyn-valle-crucis	s45a53815 s47bdf78f s77ab4ffe s8436d2d2 s96f83
 en/texts/gwagedd	p213f1cab p7a5e124a p8238fddd s3b13d0b9 s4806feaa s5102858a s5fa63f47 sa5ffd04e sacaf4257 sbef50319 sbf3ac448 sc7cb6043 sd2047fcd se1b28e1c sfbea9a3c
 en/texts/gwaith-argoed-llwyfain	s00d75e56 s01438f6f s2732cbb2 s5d687bab s6179b624 s8890083e s96546352 sc1aa777b sca699676 scd38dd15 sde4f88a9 se639b96f secac6ed8 sf7044161
 en/texts/gwaith-gwenystrad	s0531a497 s584371f8 s6179b624 sc1aa777b scd38dd15 sf7044161
-en/texts/gwalchmai-arwyrain-madog	s432a4384 sd5409a1f sd778093e se84b2e5e se99c8d01
-en/texts/gwalchmai-dafydd	s432a4384 sd5409a1f sd778093e se84b2e5e
-en/texts/gwalchmai-efa	s12ab5f0f s1e8143ab s2091f666 s26fb330a s3ef63542 s432a4384 s7215d9ca s7cd94d18 sa8596c87 sd5409a1f sd8dc5aed se834b4f4 se84b2e5e se9f8c065
-en/texts/gwalchmai-marwnad-madog	s432a4384 sd5409a1f sd778093e se84b2e5e se99c8d01
-en/texts/gwalchmai-o-hil-eneas	s432a4384 sb24f472a sd5409a1f sd778093e se84b2e5e
-en/texts/gwalchmai-o-hil-gruffudd	s12ab5f0f s2091f666 s26fb330a s3ef63542 s432a4384 s4ad78c60 s6540a9c9 s681eca52 s7215d9ca sa8596c87 sb24f472a sbeda1a44 sd5409a1f sd778093e sd8dc5aed se834b4f4 se84b2e5e
-en/texts/gwalchmai-o-hil-iago	s12ab5f0f s2091f666 s3978c1b9 s3ef63542 s432a4384 s4ad78c60 s5a06b412 s7215d9ca s7cd94d18 s806a99c5 sa8596c87 sb24f472a sbeda1a44 sd5409a1f sd778093e se834b4f4 se84b2e5e sf94d02a0
-en/texts/gwalchmai-o-hil-rhun	s12ab5f0f s2091f666 s294e42bb s3ef63542 s432a4384 s4ad78c60 s5f628fa6 s6287be86 s7215d9ca s7cd94d18 sa8596c87 sb24f472a sbeda1a44 sd5409a1f sd778093e sd8dc5aed se834b4f4 se84b2e5e
-en/texts/gwalchmai-rhodri	s432a4384 sd5409a1f sd778093e se84b2e5e
 en/texts/gwalchmai-arwyrain-madog	s049bc75f s0b69525b s175bc9c4 s210e2a12 s40b3b3d7 s432a4384 s624f7dad s62ec99f3 s7843b9d8 s8f7f4f58 sb7d05be8 sd5409a1f sd778093e se2242d7c se84b2e5e se99c8d01 sebf330c2 sed11df8e sf7bad034
 en/texts/gwalchmai-dafydd	s210e2a12 s2face15b s40b3b3d7 s432a4384 s4d46cb31 s74a18226 s83bce4cf s8f7f4f58 sb895c985 sbb673110 sd4ed9c8d sd5409a1f sd55a9ced sd778093e se2242d7c se84b2e5e sf39ea611 sf7bad034
 en/texts/gwalchmai-efa	s12ab5f0f s1e8143ab s2091f666 s26fb330a s3ef63542 s432a4384 s7215d9ca s7cd94d18 sa8596c87 sd5409a1f sd8dc5aed se834b4f4 se84b2e5e se9f8c065
