@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-23", 'Cynddelw for Rhirid, Dygynnelw and Llansadwrn', 'Cynddelw i Ririd, Dygynnelw a Llansadwrn',
+     'Six more poems of Cynddelw Brydydd Mawr now have their full story: his awdl to a maiden, his englynion on the bull of Talgarth, his elegy for his son Dygynnelw, his verses to Rhirid Flaidd and on Rhirid’s sword, and his englynion to a bondman of Llansadwrn. Two more old poems, Llym Awel from the Black Book of Carmarthen and Cad Goddau from the Book of Taliesin, gained an In Brief box and questions.',
+     'Mae gan chwe cherdd arall gan Gynddelw Brydydd Mawr eu stori lawn: ei awdl i forwyn, ei englynion i darw Talgarth, ei farwnad i’w fab Dygynnelw, ei englynion i Ririd Flaidd ac i gleddyf Rhirid, a’i englynion i fab aillt o Lansadwrn. Cafodd dwy hen gerdd arall, Llym Awel o Lyfr Du Caerfyrddin a Chad Goddau o Lyfr Taliesin, flwch Yn Gryno a chwestiynau.',
+     'text-cynddelw-dygynnelw.html'),
     ("2026-12-23", 'Six More Poems of Cynddelw', 'Chwe Cherdd Arall gan Gynddelw',
      'Six more poems of Cynddelw Brydydd Mawr now have their full story: three praise poems for Owain Gwynedd, his praise of Owain Fychan, his englynion for Madog ap Maredudd, and the englyn in which the old poet asks the monks of Strata Marcella for a grave. Three more old poems, among them the praise of Tenby from the Book of Taliesin, gained an In Brief box and questions.',
      'Mae gan chwe cherdd arall gan Gynddelw Brydydd Mawr eu stori lawn: tair cerdd fawl i Owain Gwynedd, ei foliant i Owain Fychan, ei englynion i Fadog ap Maredudd, a’r englyn lle mae’r hen fardd yn gofyn i fynachod Ystrad Marchell am fedd. Cafodd tair hen gerdd arall, yn eu plith Edmyg Dinbych o Lyfr Taliesin, flwch Yn Gryno a chwestiynau.',
@@ -4656,6 +4660,7 @@ if WAITING:
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "2026-12-23|text-cynddelw-dygynnelw.html": ['texts/cynddelw-gwelais-forwyn', 'texts/cynddelw-tarw-talgarth', 'texts/cynddelw-dygynnelw', 'texts/cynddelw-cledd-rhirid', 'texts/cynddelw-llansadwrn', 'texts/cynddelw-englynion-rhirid', 'texts/llym-awel', 'texts/cad-goddau'],
     "2026-12-23|text-cynddelw-owain-einion.html": ['texts/cynddelw-owain-einion', 'texts/cynddelw-arwyrain-owain-fychan', 'texts/cynddelw-englynion-madog', 'texts/cynddelw-owain-diachor', 'texts/cynddelw-owain-cyfrgain', 'texts/cynddelw-mynach', 'texts/edmyg-dinbych', 'texts/claf-abercuawg', 'texts/prif-gyfarch-taliesin'],
     "2026-12-23|text-cynddelw-amryson.html": ['texts/cynddelw-corn-llywelyn', 'texts/cynddelw-tri-englyn-madog', 'texts/cynddelw-teulu-madog', 'texts/cynddelw-amryson', 'texts/cynddelw-marwnad-owain-fychan', 'texts/cynddelw-arwyrain-madog', 'texts/am-ei-blant', 'texts/gwarchan-maelderw', 'texts/gwawd-lludd-y-mawr'],
     "2026-12-23|text-gwalchmai-arwyrain-madog.html": ['texts/gwalchmai-arwyrain-madog', 'texts/breuddwyd-gwalchmai', 'texts/gwalchmai-dafydd', 'texts/gwalchmai-o-hil-eneas', 'texts/gwalchmai-rhodri', 'texts/cynddelw-awdl-owain-fychan', 'texts/llygad-gwr-bymhawdl', 'texts/llywelyn-fardd-cadfan', 'texts/gwyn-ap-nudd-gwyddno'],
