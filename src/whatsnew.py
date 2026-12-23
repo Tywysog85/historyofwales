@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-23", "Bedd yr Afanc, the Tombs of Dewisland and the Devil’s Quoit", "Bedd yr Afanc, Beddrodau Pebidiog a Choetan y Diafol",
+     "More Monuments of Wales from Pembrokeshire: Bedd yr Afanc and the Mountain burial chamber below Mynydd Preseli, five tombs of Dewisland round Solva and St Davids, and the Devil’s Quoit, Kingston, Burton and the Long Stone along the Milford Haven waterway.",
+     "Rhagor o Henebion Cymru o Sir Benfro: Bedd yr Afanc a siambr gladdu Mountain islaw Mynydd Preseli, pum beddrod Pebidiog o gwmpas Solfach a Thyddewi, a Choetan y Diafol, Kingston, Burton a’r Maen Hir ar hyd dyfrffordd Aberdaugleddau.",
+     "place-bedd-yr-afanc-and-mountain-tombs.html"),
     ("2026-12-23", "Gwern y Cleppa, Garn Wen and Garn Turne", "Gwern y Cleppa, Garn Wen a Garn Turne",
      "More Monuments of Wales: the Gwern y Cleppa long barrow in the old park of Ifor Hael, the row of Garn Wen tombs above Goodwick with the Pen-rhiw chamber, and Garn Turne with its neighbours at Wolfscastle.",
      "Rhagor o Henebion Cymru: hirgrug Gwern y Cleppa yn hen barc Ifor Hael, rhes beddrodau Garn Wen uwchben Wdig gyda siambr Pen-rhiw, a Garn Turne a’i chymdogion yng Nghas-blaidd.",
