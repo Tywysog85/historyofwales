@@ -14,6 +14,9 @@
 #     (St Deiniol's Well), 6000 (ruins in the Abbey grounds), 6004 (Whitewell A), 6006 (Palmerslake), 16916 (the watch
 #     tower, restored by Edward Laws), 16920 (West Tarr), 6005 (Carswell).
 #   Dictionary of Welsh Biography, TEILO (E. G. Bowen). The Book of Llandaf, chapter III, on the site's library.
+#   Added 23 December 2026, "New Light on the Two Caves": E. A. Walker et al., Hoyle's Mouth (Proc. UBSS 30.2, 2026,
+#     73-131) and R. Peterson et al., Little Hoyle Cave (same volume, 133-204), both read from the UBSS PDFs. Dates "years
+#     ago" and BC are the papers' calibrated ranges, rounded; the burin's age is by comparison with Kent's Cavern.
 # Notes: the vaulted halls long read (bk_vaulted_halls.py) covers Carswell, Lamphey, Lydstep, Tarr and the Tenby
 #   merchants' houses; this page touches them only where they meet the Penally story. Laws's book title keeps its
 #   own words in the reference list; his view of a "non-Kymric colony" is not repeated.
@@ -26,6 +29,8 @@ _AC87 = "https://archive.org/details/archaeologiacamb1887camb"
 _AC77 = "https://archive.org/details/archaeologiacamb1877unse"
 _LEW = "https://archive.org/details/b21781023"
 _FEN = "https://archive.org/details/b22013179"
+_HOY = "https://ubss.org.uk/resources/proceedings/vol30/UBSS_Proc_30_2_73-131.pdf"
+_LHO = "https://ubss.org.uk/resources/proceedings/vol30/UBSS_Proc_30_2_133-204.pdf"
 _CADW = "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id="
 
 
@@ -43,12 +48,15 @@ FIGS = {
     "oqh-merchant": _f("Tudor Merchant's House on Quay Hill - geograph.org.uk - 893347.jpg", "Robert Edwards", _SA2,
         "The Tudor Merchant’s House on Quay Hill, Tenby: Fenton thought the old houses round Penally were the country homes of Tenby’s merchants",
         "Y Tŷ Masnachwr Tuduraidd ar Quay Hill, Dinbych-y-pysgod: credai Fenton mai tai gwledig masnachwyr y dref oedd yr hen dai o gwmpas Penalun", 483, 640),
+    "oqh-hoyle": _f("Entrance to Hoyle's Mouth cave (2) - geograph.org.uk - 4912330.jpg", "Natasha Ceridwen de Chroustchoff", _SA2,
+        "The mouth of the cave of Hoyle’s Mouth: most of the stone tools of the Ice Age hunters came from just inside it",
+        "Ceg ogof Hoyle’s Mouth: o fan ychydig y tu mewn iddi y daeth y rhan fwyaf o offer carreg helwyr Oes yr Iâ", 1600, 1200),
     "oqh-caldey": _f("Caldey Monastery.jpg", "Natalie-S", _SA4,
         "Caldey Island, across the water from Penally: Cadw notes that the old watch tower above the Ritec had a line of view to a medieval watch tower on Caldey",
         "Ynys Bŷr, dros y dŵr o Benalun: noda Cadw fod gan yr hen dŵr gwylio uwchben y Ritec olwg ar dŵr gwylio canoloesol ar Ynys Bŷr", 1280, 852),
 }
 
-STORY = dict(id="old-quay-house-penally", era="medieval", art="book", mins=15, figs=FIGS,
+STORY = dict(id="old-quay-house-penally", era="medieval", art="book", mins=17, figs=FIGS,
   people=["teilo"],
   places=[],
   links=[("story-vaulted-halls-pembrokeshire.html", "Vaulted Halls and Tower-Houses of Pembrokeshire", "Neuaddau Cromennog a Thai-Tŵr Sir Benfro"),
@@ -92,6 +100,14 @@ STORY = dict(id="old-quay-house-penally", era="medieval", art="book", mins=15, f
    "Old Quay stood just beyond a cave that generations of Tenby visitors had turned over, as Laws recorded. Laws called Hoyle’s Mouth ‘a tunnel cave’, about a mile and three-quarters from Tenby and a mile from the sea, cut into a limestone rock about 70 feet above sea level. The wide, high entrance narrows quickly into a passage about 20 feet long, with small chambers off it, and the floor of the passage is paved with stalagmite.[[cite:oqh-laws88-caves]]",
    "Laws dug there himself and found the remains of hyaena, brown bear, reindeer, Irish elk and boar. He judged that hyaenas had used the cave in the Old Stone Age, and that in the New Stone Age it ‘became both a dwelling and a cemetery for men’. Professor William Boyd Dawkins added man of the Old Stone Age to the list, from flint tools found with charcoal and splinters of bone in the floor near the entrance.[[cite:oqh-laws88-caves]]",
    "Five hundred yards nearer the sea, in Longbury Bank, is a smaller cave, the Little Hoyle. Laws, Professor Rolleston and Mr Power cleared it out in 1877 and 1878 and found traces of the great beasts of the Ice Age in it. G. N. Smith of Gumfreston took many bones, of men and of animals, out of the Great Hoyle, and some of them, with flint and hornstone flakes, went to the museum at Tenby.[[cite:oqh-laws88-caves]][[cite:oqh-laws88-museum]] The house at the Old Quay had neighbours older than any wall in Wales.",
+   "## New Light on the Two Caves",
+   "!! oqh-hoyle",
+   "Laws was not the last to dig there. Professor Stephen Aldhouse-Green worked at Little Hoyle between 1984 and 1990, and at Hoyle’s Mouth in 1986, 1990 and 1996, for the National Museum of Wales. He died before the work was in print. His colleagues finished it for him, and in 2026 the full story of both caves was published, Hoyle’s Mouth by Elizabeth Walker and her fellow authors and Little Hoyle by Rick Peterson and his.[[cite:oqh-walker,oqh-peterson]]",
+   "They measured the whole of Hoyle’s Mouth at about 48 metres, from the wide Entrance Chamber through a low passage to the Bear Chamber and the Reindeer Chamber beyond, where someone scratched the date 1817 on the wall. The great ice sheet of the last Ice Age stopped about ten miles short of the Ritec, and so the cave kept what had been left in it.[[cite:oqh-walker]]",
+   "Among the old finds in Tenby Museum was a small worked flint that G. N. Smith had taken from the cave. It is a tool of a special shape, made by some of the first modern people to reach Wales, about 36,000 to 35,000 years ago. Only four caves in the country have given up one like it: Ffynnon Beuno in the Vale of Clwyd, Paviland and Long Hole in Gower, and Hoyle’s Mouth.[[cite:oqh-walker]]",
+   "After the coldest years people came back, and this time they stayed longer. Hoyle’s Mouth was one of their main camps. In all 477 stone tools and flakes from it are now in museums, most of them from just inside the mouth, where Smith imagined the toolmaker sitting ‘to take advantage of the light’. The tools were made for hunting wild horses, and from the cave the hunters could watch the herds move along the plain. Their tools match those from Gough’s Cave at Cheddar, for the Bristol Channel was then dry land. The toe bone of a brown bear, cut with a stone knife about 14,000 years ago, gives the first firm date for them. One flake lay far back in the Reindeer Chamber, where daylight never comes.[[cite:oqh-walker]]",
+   "When the ice had gone for good, later hunters sat on the ridge above the cave to make their tools, and left 1,133 pieces of worked stone in the turf.[[cite:oqh-walker]] Then came the first farmers. They lived on Longbury Bank, above Little Hoyle, and laid their dead in the cave beneath: at least eleven people, nine of them grown and two of them young, between about 3650 and 3500 BC.[[cite:oqh-peterson]] At Hoyle’s Mouth at least two more were laid to rest some centuries later, between about 3030 and 2620 BC, one of them only seventeen to nineteen years old. Burials in caves are rare from so late a time.[[cite:oqh-walker]] Laws had called the cave a dwelling and a cemetery, and he was right on both counts.",
+   "Longbury Bank had one more gift to make. On the platform outside Little Hoyle the diggers found pottery, imported glass and a fine brooch of the sixth or seventh century AD, from the home of a family of high standing on the hill above.[[cite:oqh-peterson]] Somebody wore that brooch beside the Ritec in the age of Teilo.",
    "## Teilo’s Penalun",
    "Penally’s fame is far older than its houses. The Dictionary of Welsh Biography records that, in the story told of him in the twelfth century, Teilo was born near Penally in south Pembrokeshire, became a disciple of Dyfrig, and studied with Paulinus at Llanddeusant, where he came to know David.[[cite:oqh-dwb-teilo]] The Book of Llandaf tells how, on the night Teilo died, three of his churches each claimed his body. Penalun claimed it ‘because it was there his ancestors had been buried’; the church on the banks of the Tywi claimed it because he had lived and died there; and Llandaff claimed it as his see.[[cite:oqh-teilo-life]]",
    "!! oqh-llandaff",
@@ -151,6 +167,14 @@ STORY = dict(id="old-quay-house-penally", era="medieval", art="book", mins=15, f
    "Safai Old Quay ychydig heibio i ogof yr oedd cenedlaethau o ymwelwyr â Dinbych-y-pysgod wedi troi ei llawr drosodd, fel y cofnododd Laws. Galwai Hoyle’s Mouth yn ‘ogof dwnnel’, tua milltir a thri chwarter o Ddinbych-y-pysgod a milltir o’r môr, wedi’i thorri i graig galch tua 70 troedfedd uwchben lefel y môr. Mae’r fynedfa lydan, uchel yn culhau’n gyflym yn dramwyfa tua 20 troedfedd o hyd, gyda siambrau bach yn arwain ohoni, ac mae llawr y dramwyfa wedi’i balmantu â stalagmit.[[cite:oqh-laws88-caves]]",
    "Cloddiodd Laws yno ei hun a chafodd weddillion udfil, arth frown, carw Llychlyn, carw mawr Iwerddon a baedd. Barnodd fod udfilod wedi defnyddio’r ogof yn Hen Oes y Cerrig, ac iddi yn Oes Newydd y Cerrig ddod ‘yn gartref ac yn fynwent i ddynion’. Ychwanegodd yr Athro William Boyd Dawkins ddyn Hen Oes y Cerrig at y rhestr, o offer callestr a gafwyd gyda golosg a darnau o asgwrn yn y llawr ger y fynedfa.[[cite:oqh-laws88-caves]]",
    "Bum can llath yn nes at y môr, yn Longbury Bank, mae ogof lai, y Little Hoyle. Cliriodd Laws, yr Athro Rolleston a Mr Power hi yn 1877 a 1878 a chael olion bwystfilod mawr Oes yr Iâ ynddi. Cododd G. N. Smith o Gumfreston lawer o esgyrn, dynion ac anifeiliaid, o’r Great Hoyle, ac aeth rhai ohonynt, gyda naddion callestr a chornfaen, i’r amgueddfa yn Ninbych-y-pysgod.[[cite:oqh-laws88-caves]][[cite:oqh-laws88-museum]] Roedd gan y tŷ wrth yr Hen Gei gymdogion hŷn nag unrhyw wal yng Nghymru.",
+   "## Goleuni Newydd ar y Ddwy Ogof",
+   "!! oqh-hoyle",
+   "Nid Laws oedd yr olaf i gloddio yno. Bu’r Athro Stephen Aldhouse-Green yn gweithio yn Little Hoyle rhwng 1984 a 1990, ac yn Hoyle’s Mouth yn 1986, 1990 a 1996, dros Amgueddfa Genedlaethol Cymru. Bu farw cyn i’r gwaith gael ei argraffu. Gorffennodd ei gydweithwyr ef ar ei ran, ac yn 2026 cyhoeddwyd hanes llawn y ddwy ogof, Hoyle’s Mouth gan Elizabeth Walker a’i chyd-awduron a Little Hoyle gan Rick Peterson a’i gyd-awduron yntau.[[cite:oqh-walker,oqh-peterson]]",
+   "Mesurasant Hoyle’s Mouth ar ei hyd yn rhyw 48 metr, o Siambr lydan y Fynedfa drwy dramwyfa isel at Siambr yr Arth a Siambr y Carw Llychlyn y tu hwnt, lle crafodd rhywun y dyddiad 1817 ar y wal. Arhosodd llen iâ fawr Oes yr Iâ ddiwethaf ryw ddeng milltir yn brin o’r Ritec, ac felly cadwodd yr ogof yr hyn a adawyd ynddi.[[cite:oqh-walker]]",
+   "Ymhlith yr hen ddarganfyddiadau yn Amgueddfa Dinbych-y-pysgod roedd callestr fach wedi’i gweithio a gymerasai G. N. Smith o’r ogof. Offeryn o siâp arbennig ydyw, a wnaed gan rai o’r bobl fodern gyntaf i gyrraedd Cymru, tua 36,000 i 35,000 o flynyddoedd yn ôl. Pedair ogof yn unig yn y wlad a roddodd un tebyg: Ffynnon Beuno yn Nyffryn Clwyd, Paviland a Long Hole ym Mro Gŵyr, a Hoyle’s Mouth.[[cite:oqh-walker]]",
+   "Wedi’r blynyddoedd oeraf daeth pobl yn ôl, a’r tro hwn arosasant yn hwy. Hoyle’s Mouth oedd un o’u prif wersylloedd. Mae cyfanswm o 477 o offer a naddion carreg ohoni bellach mewn amgueddfeydd, y rhan fwyaf o fan ychydig y tu mewn i’r geg, lle dychmygodd Smith y gwneuthurwr offer yn eistedd i fanteisio ar y golau. At hela ceffylau gwyllt y gwnaed yr offer, ac o’r ogof gallai’r helwyr wylio’r gyrroedd yn symud ar hyd y gwastadedd. Mae eu hoffer yn cyfateb i rai Gough’s Cave yn Cheddar, oherwydd tir sych oedd Môr Hafren bryd hynny. Asgwrn bys troed arth frown, a dorrwyd â chyllell garreg ryw 14,000 o flynyddoedd yn ôl, sy’n rhoi’r dyddiad cadarn cyntaf iddynt. Gorweddai un naddyn ymhell yn ôl yn Siambr y Carw Llychlyn, lle na ddaw golau dydd byth.[[cite:oqh-walker]]",
+   "Pan oedd yr iâ wedi mynd am byth, eisteddai helwyr diweddarach ar y grib uwchben yr ogof i wneud eu hoffer, a gadawsant 1,133 o ddarnau o garreg wedi’i gweithio yn y tir.[[cite:oqh-walker]] Yna daeth y ffermwyr cyntaf. Roeddent yn byw ar Longbury Bank, uwchben Little Hoyle, a rhoesant eu meirw yn yr ogof oddi tano: o leiaf un ar ddeg o bobl, naw ohonynt yn oedolion a dau’n ifanc, rhwng tua 3650 a 3500 CC.[[cite:oqh-peterson]] Yn Hoyle’s Mouth rhoddwyd o leiaf ddau arall i orffwys rai canrifoedd yn ddiweddarach, rhwng tua 3030 a 2620 CC, un ohonynt yn ddim ond dwy ar bymtheg i bedair ar bymtheg oed. Prin yw claddedigaethau mewn ogofâu o adeg mor ddiweddar.[[cite:oqh-walker]] Galwasai Laws yr ogof yn drigfan ac yn fynwent, ac roedd yn iawn ar y ddau gyfrif.",
+   "Roedd gan Longbury Bank un rhodd arall i’w rhoi. Ar y llwyfan y tu allan i Little Hoyle cafodd y cloddwyr grochenwaith, gwydr wedi’i fewnforio a thlws gwych o’r chweched neu’r seithfed ganrif OC, o gartref teulu uchel ei barch ar y bryn uwchben.[[cite:oqh-peterson]] Gwisgodd rhywun y tlws hwnnw wrth y Ritec yn oes Teilo.",
    "## Penalun Teilo",
    "Mae enwogrwydd Penalun yn llawer hŷn na’i thai. Mae’r Bywgraffiadur yn cofnodi, yn yr hanes a adroddwyd amdano yn y ddeuddegfed ganrif, i Teilo gael ei eni ger Penalun yn ne Sir Benfro, dod yn ddisgybl i Ddyfrig, ac astudio gyda Pheulin yn Llanddeusant, lle daeth i adnabod Dewi.[[cite:oqh-dwb-teilo]] Mae Llyfr Llandaf yn adrodd sut, ar y noson y bu farw Teilo, yr hawliodd tair o’i eglwysi ei gorff. Hawliodd Penalun ef am mai yno y claddwyd ei hynafiaid; hawliodd yr eglwys ar lannau Tywi ef am iddo fyw a marw yno; a hawliodd Llandaf ef fel ei esgobaeth.[[cite:oqh-teilo-life]]",
    "!! oqh-llandaff",
@@ -208,6 +232,20 @@ CITES = {
         "Hoyle’s Mouth a tunnel cave about a mile and three-quarters from Tenby and about a mile from the sea, on the western side of the St Florence marsh, from which the sea was excluded by banks of different periods; ruined cottages just beyond the cave known as ‘Old Quay’, ‘we may reasonably suppose that vessels ran up thus far’; a dug-out canoe found in the marsh near this spot in the time of G. N. Smith, rector of Gumfreston; limestone rock about 70 feet above sea level; passage about 20 feet long, small chambers, stalagmite floor; tumbled over by generations of Tenby tourists; Laws found hyaena, brown bear, reindeer, Irish elk and boar; Boyd Dawkins’s letter on implements in the breccia at the entrance with charcoal and splinters of bone; hyaenas in the old stone age; in neolithic times ‘both a dwelling and a cemetery for men’; the Little Hoyle about 500 yards nearer the sea, in Longbury Bank, cleared by Professor Rolleston, Mr Power and Laws in 1877 and 1878, traces of pleistocene beasts.",
         "Hoyle’s Mouth, ogof dwnnel tua milltir a thri chwarter o Ddinbych-y-pysgod; bythynnod Old Quay; cwch un boncyff yn y gors; 70 troedfedd uwch y môr; tramwyfa 20 troedfedd; udfil, arth, carw Llychlyn, carw mawr, baedd; Boyd Dawkins; y Little Hoyle, 1877–78.",
         _LEW, lang="en"),
+    "oqh-walker": _src("Elizabeth A. Walker and others, 2026", "Elizabeth A. Walker ac eraill, 2026",
+        "Hoyle’s Mouth, Tenby, Wales: Stephen Aldhouse-Green’s excavations 1986–1996",
+        "Elizabeth A. Walker, David Case, Rick Peterson, Stephen Aldhouse-Green and others, Proceedings of the University of Bristol Spelaeological Society 30 (2), 2026, pages 73–131 (PDF)",
+        "Elizabeth A. Walker, David Case, Rick Peterson, Stephen Aldhouse-Green ac eraill, Proceedings of the University of Bristol Spelaeological Society 30 (2), 2026, tudalennau 73–131 (PDF)",
+        "The digs of 1986, 1990 and 1996; the cave about 48 metres long; the graffito of 1817 in the Reindeer Chamber; one Aurignacian burin from Smith’s finds, about 36,000–35,000 years old by comparison with Kent’s Cavern, one of four Welsh caves with the type; 477 artefacts, most of the Late Upper Palaeolithic, like those of Gough’s Cave; a cut-marked brown bear toe bone dated 14,067–13,801 years ago; 1,133 pieces from the Mesolithic knapping floor above the cave; at least two people buried, one aged 17–19, two bones dated 4,978–4,571 years ago.",
+        "Cloddio 1986, 1990 a 1996; yr ogof tua 48 metr o hyd; y dyddiad 1817 yn Siambr y Carw Llychlyn; un bwrin Aurignacaidd o ddarganfyddiadau Smith, tua 36,000–35,000 oed o’i gymharu â Kent’s Cavern, un o bedair ogof yng Nghymru â’r math; 477 o arteffactau, tebyg i rai Gough’s Cave; asgwrn bys troed arth frown ag ôl torri, 14,067–13,801 o flynyddoedd yn ôl; 1,133 o ddarnau o’r llawr naddu Mesolithig uwchben yr ogof; o leiaf ddau berson wedi’u claddu, un yn 17–19 oed, dau asgwrn wedi’u dyddio 4,978–4,571 o flynyddoedd yn ôl.",
+        _HOY, lang="en"),
+    "oqh-peterson": _src("Rick Peterson and others, 2026", "Rick Peterson ac eraill, 2026",
+        "Little Hoyle Cave, Tenby, Pembrokeshire: Stephen Aldhouse-Green’s excavations 1984–1990",
+        "Rick Peterson, David Case, Elizabeth A. Walker, Stephen Aldhouse-Green and others, Proceedings of the University of Bristol Spelaeological Society 30 (2), 2026, pages 133–204 (PDF)",
+        "Rick Peterson, David Case, Elizabeth A. Walker, Stephen Aldhouse-Green ac eraill, Proceedings of the University of Bristol Spelaeological Society 30 (2), 2026, tudalennau 133–204 (PDF)",
+        "The digs of 1984 to 1990; the people buried in the cave, found in 1877–78, at least nine adults and two juveniles, five of them dated, most likely of the late 37th or 36th century BC, when the farmers’ settlement on Longbury Bank stood above; pottery, imported glass and the Longbury Bank brooch of the 6th–7th century AD, from the high-status settlement on the hill.",
+        "Cloddio 1984 i 1990; y bobl a gladdwyd yn yr ogof, a gafwyd yn 1877–78, o leiaf naw oedolyn a dau ifanc, pump wedi’u dyddio, o ddiwedd y 37ain neu’r 36ain ganrif CC yn fwyaf tebyg, pan safai anheddiad y ffermwyr ar Longbury Bank uwchben; crochenwaith, gwydr wedi’i fewnforio a thlws Longbury Bank o’r 6ed–7fed ganrif OC, o’r anheddiad uchel ei statws ar y bryn.",
+        _LHO, lang="en"),
     "oqh-laws88-museum": _src("Edward Laws, 1888, p. 17", "Edward Laws, 1888, t. 17",
         "The History of Little England beyond Wales, chapter II: the finds from the Hoyle caves",
         "Edward Laws, The History of Little England beyond Wales (1888), page 17, Internet Archive",
@@ -332,6 +370,14 @@ WIRE = {
     "Laws’s history of south Pembrokeshire: the caves, the crosses and the old houses.",
     "Hanes Laws o dde Sir Benfro: yr ogofâu, y croesau a’r hen dai.",
     _LEW),
+   (_W, "Elizabeth A. Walker, David Case, Rick Peterson, Stephen Aldhouse-Green and others", "Hoyle’s Mouth, Tenby, Wales: Stephen Aldhouse-Green’s excavations 1986–1996", "Proceedings of the University of Bristol Spelaeological Society 30 (2), 2026, pages 73–131 (PDF)",
+    "The new study of the cave above the Old Quay: its hunters, animals and burials.",
+    "Yr astudiaeth newydd o’r ogof uwchben yr Hen Gei: ei helwyr, ei hanifeiliaid a’i chladdedigaethau.",
+    _HOY),
+   (_W, "Rick Peterson, David Case, Elizabeth A. Walker, Stephen Aldhouse-Green and others", "Little Hoyle Cave, Tenby, Pembrokeshire: Stephen Aldhouse-Green’s excavations 1984–1990", "Proceedings of the University of Bristol Spelaeological Society 30 (2), 2026, pages 133–204 (PDF)",
+    "The smaller cave under Longbury Bank and the first farmers buried in it.",
+    "Yr ogof lai o dan Longbury Bank a’r ffermwyr cyntaf a gladdwyd ynddi.",
+    _LHO),
    (_W, "Richard Fenton", "A Historical Tour through Pembrokeshire", "London, 1811 (Internet Archive)",
     "Fenton’s tour, with Penally church, Trellwyn, the watch tower and Scotsborough.",
     "Taith Fenton, gydag eglwys Penalun, Trellwyn, y tŵr gwylio a Scotsborough.",
