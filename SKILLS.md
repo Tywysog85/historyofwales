@@ -81,6 +81,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 
 ## New skills
 - **A new person whose long page file is not an age suffix** (23 Dec 2026, Rhirid Flaidd): `src/person_long_rf.py` needs its own load line in `src/person_long.py`; old spellings for search go in the P bio and in `ALIAS` at the top of `src/static/search.js` (ririd → rhirid, blaidd → flaidd).
+- **Pictures on a woven battle page** (23 Dec 2026): `five.weave()` copies only en/cy/refs from a WOVEN entry, never figs, so new `!! id` pictures need a FIGS dict in the woven file plus a hook after `_five.weave(...)` in `src/battle_long.py` (`LONG[key]["figs"] = dict(..., **FIGS)`); Wikimedia loaded from the cloud on 23 Dec, so list the Commons names in `tools/photos_wanted.txt` and run `python3 tools/fetch_photos.py` before the build.
 - **Sources, addresses and woven text are guarded (23 Dec 2026, Ifan's items 29–36, 45, 46; tests `python3 tools/test_source_checks.py`, a few seconds):**
   - One source name = one source across all of `src/`; a clash or a broken `[[cite:…]]` stops the build with the file and line (`src/source_checks.py`). Start new names with your page's own prefix.
   - Event addresses are fixed in `src/event_addresses.tsv` (address, year, title). New events add their own line: commit it. Correct a title or year? Change it on that line too and the address stays. Page removed: `address<TAB>-<TAB>retired: why`.

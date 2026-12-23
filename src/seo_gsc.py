@@ -4418,3 +4418,19 @@ T57V = {"person-rhirid-flaidd.html": "Rhirid Flaidd: Lord of Penllyn and Patron 
 TC57V = {"person-rhirid-flaidd.html": "Rhirid Flaidd: Arglwydd Penllyn a Noddwr Cynddelw"}
 assert all(len(v) <= 65 for v in list(T57V.values()) + list(TC57V.values()))
 T.update(T57V); TC.update(TC57V)
+
+# 23 Dec visited pages grown (searched-pages thread, batch 11)
+T23W = {"battle-the-fall-of-rhodri-mawr.html": "Rhodri Mawr’s Fall, AD 878, and the Welsh Vengeance at Conwy",
+        "battle-helmand.html": "Welsh Guards in Helmand 2009: Panther’s Claw and Rupert Thorneloe",
+        "person-sons-of-iaen.html": "Sons of Iaen: Arthur’s Father’s Kin in Culhwch and Olwen"}
+TC23W = {"battle-the-fall-of-rhodri-mawr.html": "Cwymp Rhodri Mawr, 878 OC, a Dial Rhodri ar Afon Conwy",
+         "battle-helmand.html": "Y Gwarchodlu Cymreig yn Helmand 2009: Panther’s Claw a Thorneloe",
+         "person-sons-of-iaen.html": "Meibion Iaen: Tylwyth Tad Arthur yn Culhwch ac Olwen"}
+D23W = {"battle-the-fall-of-rhodri-mawr.html": "How Rhodri the Great, Welsh king of Gwynedd, Powys and Seisyllwg, fell to the English in AD 878, and how his son Anarawd avenged him on the Conwy in AD 881.",
+        "battle-helmand.html": "The Welsh Guards in Helmand, 2009: Operation Panther’s Claw on the Shamalan Canal, the death of Lt Col Rupert Thorneloe and the men who fell.",
+        "person-sons-of-iaen.html": "Six brothers of King Arthur’s court in Culhwch and Olwen, men of Caer Dathal in Arfon and kin of Arthur’s father, with their names, sister and Welsh pedigrees."}
+DC23W = {"battle-the-fall-of-rhodri-mawr.html": "Sut y syrthiodd Rhodri Fawr, brenin Gwynedd, Powys a Seisyllwg, i’r Saeson yn 878 OC, a sut y dialodd ei fab Anarawd amdano ar afon Conwy yn 881 OC.",
+         "battle-helmand.html": "Y Gwarchodlu Cymreig yn Helmand, 2009: Ymgyrch Panther’s Claw ar Gamlas Shamalan, marwolaeth yr Is-gyrnol Rupert Thorneloe a’r dynion a syrthiodd.",
+         "person-sons-of-iaen.html": "Chwe brawd o lys y Brenin Arthur yn Culhwch ac Olwen, gwŷr Caer Dathal yn Arfon a thylwyth tad Arthur: eu henwau, eu chwaer a’r achau Cymreig."}
+assert all(len(v) <= 65 for v in list(T23W.values()) + list(TC23W.values()))
+T.update(T23W); TC.update(TC23W); D.update(D23W); DC.update(DC23W)
