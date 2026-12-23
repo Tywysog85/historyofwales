@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-23", 'Cynddelw for Gwenwynwyn, Ithel and Bleddyn', 'Cynddelw i Wenwynwyn, Ithel a Bleddyn',
+     'Six more poems of Cynddelw Brydydd Mawr now have their full story: his two poems to Gwenwynwyn of Powys, his elegies for Ithel and for Bleddyn, and his verses to the sons of Dwywg and to Ednyfed. Three more old poems, Pen Urien, Armes Prydein Fawr and the Oianau of Myrddin, gained an In Brief box and questions.',
+     'Mae gan chwe cherdd arall gan Gynddelw Brydydd Mawr eu stori lawn: ei ddwy gerdd i Wenwynwyn o Bowys, ei farwnadau i Ithel ac i Fleddyn, a’i gerddi i feibion Dwywg ac i Ednyfed. Cafodd tair hen gerdd arall, Pen Urien, Armes Prydein Fawr ac Oianau Myrddin, flwch Yn Gryno a chwestiynau.',
+     'text-cynddelw-gwenwynwyn-awdl.html'),
     ("2026-12-23", 'Cynddelw for Rhirid, Dygynnelw and Llansadwrn', 'Cynddelw i Ririd, Dygynnelw a Llansadwrn',
      'Six more poems of Cynddelw Brydydd Mawr now have their full story: his awdl to a maiden, his englynion on the bull of Talgarth, his elegy for his son Dygynnelw, his verses to Rhirid Flaidd and on Rhirid’s sword, and his englynion to a bondman of Llansadwrn. Two more old poems, Llym Awel from the Black Book of Carmarthen and Cad Goddau from the Book of Taliesin, gained an In Brief box and questions.',
      'Mae gan chwe cherdd arall gan Gynddelw Brydydd Mawr eu stori lawn: ei awdl i forwyn, ei englynion i darw Talgarth, ei farwnad i’w fab Dygynnelw, ei englynion i Ririd Flaidd ac i gleddyf Rhirid, a’i englynion i fab aillt o Lansadwrn. Cafodd dwy hen gerdd arall, Llym Awel o Lyfr Du Caerfyrddin a Chad Goddau o Lyfr Taliesin, flwch Yn Gryno a chwestiynau.',
@@ -4681,6 +4685,7 @@ if WAITING:
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "2026-12-23|text-cynddelw-gwenwynwyn-awdl.html": ['texts/cynddelw-marwnad-ithel', 'texts/cynddelw-gwenwynwyn-awdl', 'texts/cynddelw-gwenwynwyn-detholeis', 'texts/cynddelw-marwnad-bleddyn', 'texts/cynddelw-meibion-dwywg', 'texts/cynddelw-ednyfed', 'texts/pen-urien', 'texts/armes-prydein-fawr', 'texts/yr-oianau'],
     "2026-12-23|text-cynddelw-dygynnelw.html": ['texts/cynddelw-gwelais-forwyn', 'texts/cynddelw-tarw-talgarth', 'texts/cynddelw-dygynnelw', 'texts/cynddelw-cledd-rhirid', 'texts/cynddelw-llansadwrn', 'texts/cynddelw-englynion-rhirid', 'texts/llym-awel', 'texts/cad-goddau'],
     "2026-12-23|text-cynddelw-owain-einion.html": ['texts/cynddelw-owain-einion', 'texts/cynddelw-arwyrain-owain-fychan', 'texts/cynddelw-englynion-madog', 'texts/cynddelw-owain-diachor', 'texts/cynddelw-owain-cyfrgain', 'texts/cynddelw-mynach', 'texts/edmyg-dinbych', 'texts/claf-abercuawg', 'texts/prif-gyfarch-taliesin'],
     "2026-12-23|text-cynddelw-amryson.html": ['texts/cynddelw-corn-llywelyn', 'texts/cynddelw-tri-englyn-madog', 'texts/cynddelw-teulu-madog', 'texts/cynddelw-amryson', 'texts/cynddelw-marwnad-owain-fychan', 'texts/cynddelw-arwyrain-madog', 'texts/am-ei-blant', 'texts/gwarchan-maelderw', 'texts/gwawd-lludd-y-mawr'],
