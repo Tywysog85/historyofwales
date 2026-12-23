@@ -7,7 +7,7 @@ FAQ = {
         ("Where was Saint Beuno born and taught?",
          "His Life, a short Welsh account of about 1350 in the Book of the Anchorite of Llanddewi Brefi, says he was born of royal blood on the banks of the Severn in Powys. He was taught at Caerwent in Gwent by Tangusius, learned the scriptures there and was made a priest.",
          "Ble y ganed ac y dysgwyd Sant Beuno?",
-         "Dywed ei Fuchedd, hanes Cymraeg byr o tua 1350 yn Llyfr Ancr Llanddewi Brefi, iddo gael ei eni o waed brenhinol ar lannau Hafren ym Mhowys. Fe’i dysgwyd yng Nghaer-went yng Ngwent gan Tangusius, lle dysgodd yr ysgrythurau a’i wneud yn offeiriad."),
+         "Dywed ei Fuchedd, hanes Cymraeg byr o tua 1350 yn Llyfr Ancr Llanddewi Brefi, iddo gael ei eni o waed brenhinol ar lannau Hafren ym Mhowys. Fe’i dysgwyd yng Nghaer-went yng Ngwent gan Tangusius, lle dysgodd yr ysgrythurau ac fe’i gwnaed yn offeiriad."),
         ("How did Beuno come to Clynnog Fawr?",
          "He gave King Cadwallon of Gwynedd a gold sceptre worth sixty cows and was given land at Gwredog, but a woman claimed that land for her child. Beuno asked for other land instead, and around 630 Gwyddaint, the king’s cousin, gave him Clynnog Fawr, where he founded his monastery and ended his days.",
          "Sut y daeth Beuno i Glynnog Fawr?",

@@ -156,8 +156,8 @@ ADD = {
     "Richard Trevithick’s steam engine, the first in the world to pull a train on rails, ran from Penydarren to the canal here in February 1804.",
     "Rhedodd injan stêm Richard Trevithick, y gyntaf yn y byd i dynnu trên ar gledrau, o Benydarren i’r gamlas yma ym mis Chwefror 1804.", ["topic-industry.html", "story-llanwonno.html"], (51.6440, -3.3270)),
   T("Treherbert", "Treherbert", "Herbert’s town, after the family of the Marquess of Bute", "tref Herbert, ar ôl teulu Ardalydd Bute",
-    "The first steam coal of the Rhondda was struck at the Bute Merthyr pit here in 1855.",
-    "Trawyd glo ager cyntaf y Rhondda ym mhwll Bute Merthyr yma yn 1855.", ["topic-industry.html"], (51.6720, -3.5360)),
+    "The first steam coal of the Rhondda was struck at the Bute Merthyr pit here in 1853.",
+    "Trawyd glo ager cyntaf y Rhondda ym mhwll Bute Merthyr yma yn 1853.", ["topic-industry.html"], (51.6720, -3.5360)),
  ],
  "Merthyr Tydfil": [
   T("Dowlais", "Dowlais", "the black stream (du + glais)", "du + glais, nant ddu",

@@ -38,7 +38,7 @@ FAQ = {
     "person-gwynen.html": [
         ("Where is Saint Gwynen remembered?",
          "At Llanwnen in Ceredigion, the church of Gwynen, in the valley of the Teifi about 3 miles from Lampeter. Samuel Lewis in 1849 gave the church’s dedication as St Gwynin, and Cadw lists it today as the Church of St Lucia and St Gwynin.",
-         "Ble y cofir Gwynen Sant?",
+         "Ble y cofir y Santes Gwynen?",
          "Yn Llanwnen yng Ngheredigion, eglwys Gwynen, yn nyffryn Teifi tua 3 milltir o Lanbedr Pont Steffan. Rhoddodd Samuel Lewis yn 1849 gysegriad yr eglwys fel St Gwynin, ac mae Cadw yn ei rhestru heddiw fel Eglwys St Lucia a St Gwynin."),
         ("When is Gwynen’s feast day?",
          "13 December. The Demetian Calendar enters Gwnnen and Gwnns, children of Brychan, on that day, and Llanwnen fair was held on 13 December, keeping the same date even after the calendar change of 1752.",
@@ -46,7 +46,7 @@ FAQ = {
          "13 Rhagfyr. Mae Calendr Dyfed yn cofnodi Gwnnen a Gwnns, plant Brychan, ar y dydd hwnnw, a chynhaliwyd ffair Llanwnen ar 13 Rhagfyr, gan gadw’r un dyddiad hyd yn oed wedi newid y calendr yn 1752."),
         ("Why is Llanwnen also a church of Saint Lucy?",
          "Lucy’s feast falls on the same day as Gwynen’s, 13 December, and the Lives of the British Saints judge that Lucy, Lleuci in Cymraeg, took Gwynen’s place in the dedication, most likely when the church was rebuilt in the Middle Ages.",
-         "Pam mae Llanwnen hefyd yn eglwys i Lucia Sant?",
+         "Pam mae Llanwnen hefyd yn eglwys i’r Santes Lucia?",
          "Mae gŵyl Lucia ar yr un dydd â gŵyl Gwynen, 13 Rhagfyr, a barn y Lives of the British Saints yw i Lucia, Lleuci yn Gymraeg, gymryd lle Gwynen yn y cysegriad, yn fwyaf tebyg pan ailgodwyd yr eglwys yn yr Oesoedd Canol."),
         ("Which poets named Gwynen?",
          "The ode to King Henry VII in the Iolo Manuscripts names her in its long list of guarding saints, in the line ‘Pedr, Ieuan, Gwnnen, Padarn, Gwnnog’, and Lewys Glyn Cothi swore by ‘Teml Wynen lân’, the temple of holy Gwynen, and by ‘my Gwynen’ in his poems.",

@@ -460,7 +460,7 @@ EXTRA = {
            "The memorial and the camp field at Frongoch, near Bala, in 2026", "Y gofeb a chae’r gwersyll yn Frongoch, ger y Bala, yn 2026"),
     # The seven discoveries of 22 December 2026 (src/lr_rossett_villa.py and the six beside it, all built with src/lrkit.py)
     "Pulford Brook - geograph.org.uk - 4273300.jpg": ("Dave Dunford", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
-           "Pulford Brook, the stream beside which the villa and its baths were built", "Nant Pulford, y nant y codwyd y fila a’i baddondy ar ei glan"),
+           "Pulford Brook, beside the Roman villa at Rossett", "Nant Pulford, wrth y fila Rufeinig yn yr Orsedd"),
     "Inlaid Wirral type Roman Brooch (FindID 250541).jpg": ("The Portable Antiquities Scheme, Sarah Pevely", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
            "A brooch of the Wirral type, with blue and yellow enamel still bright in its panels: one of this kind was found at Mancot", "Tlws o deip Cilgwri, a’r enamel glas a melyn yn dal yn llachar yn ei baneli: cafwyd un o’r math hwn ym Mancot"),
     "Ingot3.jpg": ("Furius", "CC0", "https://creativecommons.org/publicdomain/zero/1.0/",

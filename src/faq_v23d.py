@@ -35,9 +35,9 @@ FAQ = {
          "Beth a ddigwyddodd ar Fynydd Sylen?",
          "Ar 25 Awst 1843 cyfarfu dros 3,000 o ddynion ar ben Mynydd Sylen ym mhlwyf Llanelli i osod allan eu cwynion mewn modd cyfreithlon a heddychlon. Parhaodd y cyfarfod bedair awr a gorffen â bloeddiadau i’r cadeirydd, i Hugh Williams ac i’r Frenhines."),
         ("What did Rebecca win?",
-         "A commission was appointed on 7 October 1843, and the Act for the turnpike trusts of South Wales became law on 9 August 1844. County roads boards took over the roads, the same tolls were taken at every gate in a county, one toll cleared seven miles, and lime paid only half toll.",
+         "A commission was appointed on 7 October 1843, and the Act for the turnpike trusts of South Wales became law on 9 August 1844. County roads boards took over the roads, the same tolls were taken at every gate in a county, one toll covered gates up to seven miles away by turnpike road in the same county for the rest of the day, and lime paid only half toll.",
          "Beth a enillodd Beca?",
-         "Penodwyd comisiwn ar 7 Hydref 1843, a daeth y Ddeddf ar gyfer ymddiriedolaethau tyrpeg De Cymru yn gyfraith ar 9 Awst 1844. Cymerodd byrddau ffyrdd sirol y ffyrdd drosodd, codwyd yr un tollau ym mhob clwyd mewn sir, clirai un doll saith milltir, a hanner toll yn unig a dalai calch."),
+         "Penodwyd comisiwn ar 7 Hydref 1843, a daeth y Ddeddf ar gyfer ymddiriedolaethau tyrpeg De Cymru yn gyfraith ar 9 Awst 1844. Cymerodd byrddau ffyrdd sirol y ffyrdd drosodd, codwyd yr un tollau ym mhob clwyd mewn sir, roedd un doll yn ddigon am weddill y dydd wrth glwydi hyd at saith milltir i ffwrdd ar hyd ffyrdd tyrpeg yn yr un sir, a hanner toll yn unig a dalai calch."),
     ],
     "place-aberdulais-tin-works.html": [
         ("What was made at Aberdulais?",

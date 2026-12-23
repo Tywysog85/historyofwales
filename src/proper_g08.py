@@ -613,7 +613,7 @@ CITES["g08-cadw-tabernacle"] = dict(short=("Cadw", "Cadw"), t="Capel Tabernacle,
 CITES["g08-coflein-btdock"] = dict(short=("Coflein", "Coflein"), t="Briton Ferry Dock, Briton Ferry (NPRN 34237)",
     by=("B. A. Malaws, RCAHMW, Coflein, 2014", "B. A. Malaws, CBHC, Coflein, 2014"),
     note=("Built to Brunel’s designs and opened in 1861: an inner floating dock of some 13.2 acres and an outer tidal basin of about 10.5 acres, entered through a single buoyant lock gate; closed in 1959; the inner basin was crossed by the Neath by-pass bridge in 1955 and by the M4 viaduct in 1993; the partly dismantled lock gate and the tower of the hydraulic engine house can still be seen.",
-          "Fe’i codwyd i gynlluniau Brunel a’i agor yn 1861: doc arnofiol mewnol o ryw 13.2 erw a basn llanw allanol o tua 10.5 erw, â mynediad drwy un giât loc hynawf; caewyd yn 1959; croeswyd y basn mewnol gan bont ffordd osgoi Castell-nedd yn 1955 a chan draphont yr M4 yn 1993; gellir gweld o hyd y giât loc sydd wedi’i datgymalu’n rhannol a thŵr y tŷ injan hydrolig."),
+          "Fe’i codwyd i gynlluniau Brunel a’i agor yn 1861: doc arnofiol mewnol o ryw 13.2 erw a basn llanw allanol o tua 10.5 erw, â mynediad drwy un giât loc arnofiol; caewyd yn 1959; croeswyd y basn mewnol gan bont ffordd osgoi Castell-nedd yn 1955 a chan draphont yr M4 yn 1993; gellir gweld o hyd y giât loc sydd wedi’i datgymalu’n rhannol a thŵr y tŷ injan hydrolig."),
     url="https://coflein.gov.uk/en/site/34237", lang="en")
 CITES["g08-cadw-btdock"] = dict(short=("Cadw", "Cadw"), t="Remains of Brunel Dock, Briton Ferry (scheduled monument GM445)",
     by=("Cadw, scheduled monument full report", "Cadw, adroddiad llawn heneb gofrestredig"),
