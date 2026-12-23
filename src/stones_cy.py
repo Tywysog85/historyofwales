@@ -76,7 +76,7 @@ P = [
  "|| Mewn ogam | VOTECORIGAS",
  "|| Yn Gymraeg | Coffâd Voteporix yr Amddiffynnydd",
  "|| Ble i’w gweld | Amgueddfa Sir Gaerfyrddin, Abergwili",
- "Voteporix yw enw un o frenhinoedd Dyfed. Cyfarchodd Gildas, yn ysgrifennu yn y chweched ganrif, Vortiporius fel rheolwr y Demetae, pobl Dyfed, ac mae gan linach brenhinoedd Dyfed yn achau Cymru Guortepir yn yr un lle. Mae llawer wedi gweld yn y garreg hon fedd y brenin hwnnw, ac mae’r garreg ei hun yn sôn yn blaen am ŵr mawr: teitl anrhydedd yn y byd Rhufeinig diweddar oedd Protector, a roddid i swyddogion gwarchodlu’r ymerawdwr. Yma, ar ddiwedd yr ymerodraeth, dygai brenin yn Nyfed y teitl yn falch, ac ysgrifennodd ei bobl ef mewn dwy wyddor: Voteporix yn Lladin a Votecorix, ffurf Wyddeleg ei enw, mewn ogam.[[cite:st-voteporix,st-cofgar]]",
+ "Voteporix yw enw un o frenhinoedd Dyfed. Cyfarchodd Gildas, yn ysgrifennu yn y chweched ganrif, Vortiporius fel rheolwr y Demetae, pobl Dyfed, ac mae gan linach brenhinoedd Dyfed yn achau Cymru Guortepir yn yr un lle. Mae llawer wedi gweld yn y garreg hon fedd y brenin hwnnw, ac mae’r garreg ei hun yn sôn yn blaen am ŵr mawr: teitl anrhydedd yn y byd Rhufeinig diweddar oedd Protector, a roddid i swyddogion gwarchodlu’r ymerawdwr. Yma, ar ddiwedd yr ymerodraeth, dygai brenin yn Nyfed y teitl yn falch, ac ysgrifennodd ei bobl ef mewn dwy wyddor: Voteporix yn Lladin a Votecorigas, ffurf Wyddeleg yr enw, mewn ogam. Carreg Gwrthefyr (Vortipor) yw hon yn ôl traddodiad.[[cite:st-voteporix,st-cofgar]]",
  "!! voteporix",
  "!! votecorigas",
  "Rhoddodd Miss Bowen Jones y garreg i Amgueddfa Sir Gaerfyrddin ar 18 Medi 1921. Fe’i cedwir yno o hyd, yn hen balas yr esgobion yn Abergwili.",

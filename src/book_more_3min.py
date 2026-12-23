@@ -255,7 +255,7 @@ ADD["peniarth-6"] = dict(en=[
     "## An old spelling",
     "These leaves keep traces of that older writing. Where the later text of Branwen has ystryw, ‘a plan’ or ‘a ruse’, Peniarth 6 has the older spelling stryw. Sir Ifor Williams, who edited the Four Branches in 1930 as Pedeir Keinc y Mabinogi, took such spellings as a sign that the Four Branches went back to the days before the Normans came; later scholars have noted that old spellings can last for many reasons.[[cite:bk3-parker-stryw,bk3-ifor-dwb]]",
     "## From Hengwrt to Aberystwyth",
-    "Like so many of the oldest Welsh books, these leaves were once in the library of Robert Vaughan at Hengwrt, near Dolgellau, the finest collection of Welsh manuscripts ever gathered by one person. The library stayed at Hengwrt until 1859, when Sir Robert Williames Vaughan left it by his will to W. W. E. Wynne of Peniarth. In 1905 Sir John Williams bought the right to it for Aberystwyth, and that was one of the deciding reasons why the National Library of Wales was set up there.[[cite:bk3-vaughan-dwb,nlw-pen6]]",
+    "Like so many of the oldest Welsh books, these leaves were once in the library of Robert Vaughan at Hengwrt, near Dolgellau, the finest collection of Welsh manuscripts ever gathered by one person. The library stayed at Hengwrt until 1859, when Sir Robert Williames Vaughan left it by his will to W. W. E. Wynne of Peniarth. In May 1904 Sir John Williams agreed to buy the right to it for Aberystwyth, and that was one of the deciding reasons why the National Library of Wales was set up there.[[cite:bk3-vaughan-dwb,nlw-pen6,ms-nlw-peniarth-1904]]",
     "W. W. E. Wynne cared for the books as a scholar. He published a catalogue of them in Archaeologia Cambrensis between 1861 and 1871, and he opened them generously to trusted scholars from all over Britain.[[cite:bk3-wynne-dwb]]",
 ], cy=[
     "## Pan ddaw’r llyfrau Cymraeg",
@@ -264,7 +264,7 @@ ADD["peniarth-6"] = dict(en=[
     "## Hen sillafiad",
     "Mae’r dail hyn yn cadw olion yr hen ysgrifennu hwnnw. Lle mae gan destun diweddarach Branwen ystryw, ‘cynllun’ neu ‘ddichell’, mae gan Peniarth 6 yr hen sillafiad stryw. Cymerodd Syr Ifor Williams, a olygodd y Pedair Cainc yn 1930 fel Pedeir Keinc y Mabinogi, sillafiadau fel hyn yn arwydd fod y Pedair Cainc yn mynd yn ôl i’r dyddiau cyn i’r Normaniaid ddod; nododd ysgolheigion diweddarach y gall hen sillafiadau barhau am lawer rheswm.[[cite:bk3-parker-stryw,bk3-ifor-dwb]]",
     "## O Hengwrt i Aberystwyth",
-    "Fel cymaint o’r llyfrau Cymraeg hynaf, bu’r dail hyn unwaith yn llyfrgell Robert Vaughan yn Hengwrt, ger Dolgellau, y casgliad gorau o lawysgrifau Cymraeg a gasglwyd erioed gan un person. Arhosodd y llyfrgell yn Hengwrt hyd 1859, pan adawodd Syr Robert Williames Vaughan hi yn ei ewyllys i W. W. E. Wynne o Beniarth. Yn 1905 prynodd Syr John Williams yr hawl iddi i Aberystwyth, a dyna un o’r rhesymau a benderfynodd mai yno y sefydlid Llyfrgell Genedlaethol Cymru.[[cite:bk3-vaughan-dwb,nlw-pen6]]",
+    "Fel cymaint o’r llyfrau Cymraeg hynaf, bu’r dail hyn unwaith yn llyfrgell Robert Vaughan yn Hengwrt, ger Dolgellau, y casgliad gorau o lawysgrifau Cymraeg a gasglwyd erioed gan un person. Arhosodd y llyfrgell yn Hengwrt hyd 1859, pan adawodd Syr Robert Williames Vaughan hi yn ei ewyllys i W. W. E. Wynne o Beniarth. Ym mis Mai 1904 cytunodd Syr John Williams i brynu’r hawl iddi i Aberystwyth, a dyna un o’r rhesymau a benderfynodd mai yno y sefydlid Llyfrgell Genedlaethol Cymru.[[cite:bk3-vaughan-dwb,nlw-pen6,ms-nlw-peniarth-1904]]",
     "Gofalodd W. W. E. Wynne am y llyfrau fel ysgolhaig. Cyhoeddodd gatalog ohonynt yn Archaeologia Cambrensis rhwng 1861 a 1871, a’u hagor yn hael i ysgolheigion dibynadwy o bob rhan o Brydain.[[cite:bk3-wynne-dwb]]",
 ])
 
@@ -384,7 +384,7 @@ ADD["chirk"] = dict(en=[
     "On blank spaces in some of its leaves someone wrote an elegy on Llywelyn ab Iorwerth, Llywelyn Fawr, by the poet Bleddyn. Owen judged from its spelling and its look that it was written in at the time, very soon after the great prince’s death in 1240. Daniel Huws counted the Black Book of Chirk among the few early books into which early Welsh poetry was added in this way.[[cite:bk3-owen-laws,bk3-huws-five]]",
     "## Its name and its copyist",
     "The name is Robert Vaughan’s. He wrote on it Llyvr du o Waen, ‘the Black Book of Chirk’, most likely, Owen thought, because it had come to him from there. In 1680 it was copied by William Morris of Llansilin.[[cite:bk3-owen-laws]]",
-    "Vaughan’s library at Hengwrt was the finest collection of Welsh manuscripts ever gathered by one person, and in 1905 Sir John Williams bought the right to it for Aberystwyth, one of the deciding reasons why the National Library of Wales stands there.[[cite:bk3-vaughan-dwb]]",
+    "Vaughan’s library at Hengwrt was the finest collection of Welsh manuscripts ever gathered by one person, and in May 1904 Sir John Williams agreed to buy the right to it for Aberystwyth, one of the deciding reasons why the National Library of Wales stands there.[[cite:bk3-vaughan-dwb,ms-nlw-peniarth-1904]]",
 ], cy=[
     "## Testun y gyfraith brintiedig",
     "Pan wnaeth Aneurin Owen ei argraffiad mawr o gyfreithiau Cymru, Ancient Laws and Institutes of Wales, dewisodd y llyfr hwn yn destun i gyfraith Gwynedd a’i farcio’n A, am mai hon oedd y llawysgrif Gymraeg hynaf a welsai. Mae ail law yn cymryd y pin am frawddeg yn agos i’r dechrau, a thybiai Owen efallai i’r llyfr gael ei ysgrifennu ym Mangor, gan fod ynddo gyfreithiau sy’n perthyn i Arfon.[[cite:bk3-owen-laws]]",
@@ -393,7 +393,7 @@ ADD["chirk"] = dict(en=[
     "Ar fannau gwag ar rai o’i ddail ysgrifennodd rhywun farwnad i Lywelyn ab Iorwerth, Llywelyn Fawr, gan y bardd Bleddyn. Barnai Owen oddi wrth ei sillafu a’i golwg iddi gael ei hysgrifennu ar y pryd, yn fuan iawn wedi marw’r tywysog mawr yn 1240. Cyfrifai Daniel Huws Lyfr Du’r Waun ymhlith yr ychydig lyfrau cynnar yr ychwanegwyd hen farddoniaeth Gymraeg atynt fel hyn.[[cite:bk3-owen-laws,bk3-huws-five]]",
     "## Ei enw a’i gopïydd",
     "Robert Vaughan biau’r enw. Ysgrifennodd arno Llyvr du o Waen, ‘Llyfr Du’r Waun’, am iddo ddod ato oddi yno, mae’n debyg, meddai Owen. Yn 1680 fe’i copïwyd gan William Morris o Lansilin.[[cite:bk3-owen-laws]]",
-    "Llyfrgell Vaughan yn Hengwrt oedd y casgliad gorau o lawysgrifau Cymraeg a gasglwyd erioed gan un person, ac yn 1905 prynodd Syr John Williams yr hawl iddi i Aberystwyth, un o’r rhesymau a benderfynodd mai yno y saif Llyfrgell Genedlaethol Cymru.[[cite:bk3-vaughan-dwb]]",
+    "Llyfrgell Vaughan yn Hengwrt oedd y casgliad gorau o lawysgrifau Cymraeg a gasglwyd erioed gan un person, ac ym mis Mai 1904 cytunodd Syr John Williams i brynu’r hawl iddi i Aberystwyth, un o’r rhesymau a benderfynodd mai yno y saif Llyfrgell Genedlaethol Cymru.[[cite:bk3-vaughan-dwb,ms-nlw-peniarth-1904]]",
 ])
 
 ADD["bardd-cwsc"] = dict(en=[
@@ -485,7 +485,7 @@ ADD["peniarth-16"] = dict(en=[
     "Sir Ifor Williams edited the Dream as Breuddwyd Maxen in 1908.[[cite:bk3-ifor-dwb]]",
     "## A book of the great age",
     "The oldest part of Peniarth 16 belongs to the years when, as Daniel Huws showed, books in Welsh suddenly ‘crowd in’, more than fifty of them surviving from the century after about 1250.[[cite:bk3-huws-five,nlw-pen16]]",
-    "At Hengwrt it was manuscript 54, one of the treasures of Robert Vaughan’s library. W. W. E. Wynne inherited the library in 1859 and catalogued it for scholars, and its purchase for Aberystwyth in 1905 helped bring the National Library of Wales there.[[cite:nlw-pen16,bk3-vaughan-dwb,bk3-wynne-dwb]]",
+    "At Hengwrt it was manuscript 54, one of the treasures of Robert Vaughan’s library. W. W. E. Wynne inherited the library in 1859 and catalogued it for scholars, and its purchase for Aberystwyth, agreed in May 1904, helped bring the National Library of Wales there.[[cite:nlw-pen16,bk3-vaughan-dwb,bk3-wynne-dwb,ms-nlw-peniarth-1904]]",
 ], cy=[
     "## Breuddwyd Macsen",
     "Mae ei gopi o Freuddwyd Macsen Wledig yn adrodd sut y gwelodd Macsen, ymerawdwr yn Rhufain, forwyn mewn breuddwyd: ‘nid haws edrych ar yr haul pan fo egluraf nag edrych arni hi’. Chwiliodd ei negeswyr nes ei chael yng Nghaer Aber Saint, Caernarfon, gyda’i thad Eudaf. Daeth Macsen i Arfon a gwneud Elen yn wraig iddo, a pharodd hi wneud ffyrdd ar draws yr ynys o un gaer i’r llall, Ffyrdd Elen Luyddog.[[cite:bk3-wcd-elen,nlw-pen16]]",
@@ -493,7 +493,7 @@ ADD["peniarth-16"] = dict(en=[
     "Golygodd Syr Ifor Williams y Breuddwyd fel Breuddwyd Maxen yn 1908.[[cite:bk3-ifor-dwb]]",
     "## Llyfr o’r oes fawr",
     "Mae rhan hynaf Peniarth 16 yn perthyn i’r blynyddoedd pan, fel y dangosodd Daniel Huws, y mae llyfrau Cymraeg yn sydyn yn ‘tyrru i mewn’, dros hanner cant ohonynt wedi goroesi o’r ganrif wedi tua 1250.[[cite:bk3-huws-five,nlw-pen16]]",
-    "Yn Hengwrt llawysgrif 54 ydoedd, un o drysorau llyfrgell Robert Vaughan. Etifeddodd W. W. E. Wynne y llyfrgell yn 1859 a’i chatalogio i ysgolheigion, a helpodd ei phrynu i Aberystwyth yn 1905 i ddwyn Llyfrgell Genedlaethol Cymru yno.[[cite:nlw-pen16,bk3-vaughan-dwb,bk3-wynne-dwb]]",
+    "Yn Hengwrt llawysgrif 54 ydoedd, un o drysorau llyfrgell Robert Vaughan. Etifeddodd W. W. E. Wynne y llyfrgell yn 1859 a’i chatalogio i ysgolheigion, a helpodd y cytundeb i’w phrynu i Aberystwyth, ym mis Mai 1904, i ddwyn Llyfrgell Genedlaethol Cymru yno.[[cite:nlw-pen16,bk3-vaughan-dwb,bk3-wynne-dwb,ms-nlw-peniarth-1904]]",
 ])
 
 ADD["talgarth"] = dict(en=[
