@@ -105,7 +105,7 @@
        the go is finished and kept, not lost and not started again */
     if (S.cur && S.cur.wk === WEEK.wk && S.cur.ans && S.cur.ans.length >= WEEK.qs.length) {
       var fa = S.cur.ans.slice(0, WEEK.qs.length), fsc = scoreOf(WEEK, fa);
-      S = load(); if (!(S.w[WEEK.wk] && S.w[WEEK.wk].done)) S.w[WEEK.wk] = { ans: fa, secs: Math.round(+((S.cur || {}).secs) || 0), score: fsc, done: true }; delete S.cur; save(S);   /* no. 135 */
+      S = load(); if (!(S.w[WEEK.wk] && S.w[WEEK.wk].done)) S.w[WEEK.wk] = { v: WEEK.v, ans: fa, secs: Math.round(+((S.cur || {}).secs) || 0), score: fsc, done: true }; delete S.cur; save(S);   /* no. 135 */
       if (window.HC) { HC.flag("weekly"); if (fsc === 10) HC.flag("weekly10"); }
       count("weekly-score-" + fsc);
       return results();
@@ -205,7 +205,7 @@
     if (window.HC) { HC.flag("weekly"); if (score === 10) HC.flag("weekly10"); }
     count((PRACTICE ? "weekly-practice-" : "weekly-score-") + score);
     if (PRACTICE) return results(G.w, { ans: G.ans, secs: secs, score: score, done: true });
-    S = load(); if (!(S.w[G.w.wk] && S.w[G.w.wk].done)) { S.w[G.w.wk] = { ans: G.ans, secs: secs, score: score, done: true }; if (S.cur && S.cur.wk === G.w.wk) delete S.cur; save(S); }   /* no. 135 */
+    S = load(); if (!(S.w[G.w.wk] && S.w[G.w.wk].done)) { S.w[G.w.wk] = { v: G.w.v, ans: G.ans, secs: secs, score: score, done: true }; if (S.cur && S.cur.wk === G.w.wk) delete S.cur; save(S); }   /* no. 135 */
     results();
   }
 
@@ -276,7 +276,7 @@
       if (!nickOk(nick)) { err.textContent = T("Use 2 to 24 letters or numbers, with no web or email address.", "Defnyddiwch 2 i 24 llythyren neu rif, heb gyfeiriad gwe nac e-bost."); f.nick.focus(); return; }
       if (!S.pid) { err.textContent = T("Your score can’t be added from this browser just now.", "Does dim modd ychwanegu eich sgôr o’r porwr hwn ar hyn o bryd."); return; }
       var btn = f.querySelector("button"); btn.disabled = true; err.textContent = "";
-      fetch(LB + "/score", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ week: w.wk, pid: S.pid, nick: nick, ans: st.ans, secs: st.secs }) })
+      fetch(LB + "/score", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ week: w.wk, v: st.v, pid: S.pid, nick: nick, ans: st.ans, secs: st.secs }) })
         .then(function (res) { return res.json().catch(function () { return {}; }).then(function (j) { return { ok: res.ok, j: j || {} }; }); }).then(function (o) {
           var r = o.j;
           /* only a real answer from the leaderboard counts: a 200 for this week with this player's place on it (site check 27 Nov 2026) */
@@ -284,6 +284,7 @@
             btn.disabled = false;
             err.textContent = r.error === "nick" ? T("Please choose another nickname.", "Dewiswch lysenw arall, os gwelwch yn dda.") :
               r.error === "week" ? T("This week’s leaderboard has closed. A new quiz is out.", "Mae tabl yr wythnos hon wedi cau. Mae cwis newydd allan.") :
+              r.error === "version" ? T("A question in this week’s quiz has just been put right, and the leaderboard hasn’t caught up yet. Your score is safe on this device: please add it later today.", "Mae cwestiwn yng nghwis yr wythnos hon newydd ei gywiro, a dydy’r tabl ddim wedi dal i fyny eto. Mae’ch sgôr yn ddiogel ar y ddyfais hon: ychwanegwch hi yn nes ymlaen heddiw.") :
               T("That didn’t go through. Try again in a moment.", "Ni weithiodd hynny. Rhowch gynnig arall arni mewn munud.");
             return;
           }

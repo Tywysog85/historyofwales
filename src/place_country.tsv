@@ -1,0 +1,484 @@
+# The country of each home place in the hidden labels of the people pages (src/inbrief.py): place, code (a tab between).
+# GB-WLS Wales, GB-ENG England, GB-SCT Scotland, or the two letters of another country. "-" = no code: an old kingdom, cantref
+# or land (Powys, Deheubarth, the Old North), a place of the old stories, or one that lies across a border. The place's name is
+# always kept as written. A place that is not in this list gets no code until its country has been checked and added here.
+Aber	GB-WLS
+Aberaman, Aberdare	GB-WLS
+Aberavon	GB-WLS
+Abercanaid	GB-WLS
+Abercarn	GB-WLS
+Aberdare	GB-WLS
+Aberdaron	GB-WLS
+Aberedw	GB-WLS
+Abererch	GB-WLS
+Aberffraw	GB-WLS
+Abergavenny	GB-WLS
+Abergele	GB-WLS
+Abergwyngregyn	GB-WLS
+Aberyscir	GB-WLS
+Aberystwyth	GB-WLS
+Adpar	GB-WLS
+Alt Clut	-
+Amersham	GB-ENG
+Amlwch	GB-WLS
+Anglesey	GB-WLS
+Annwn	-
+Ardudwy	-
+Arfon	-
+Argoed	GB-WLS
+Arthur’s court	-
+Arwystli	-
+Bacton	GB-ENG
+Baglan	GB-WLS
+Bala	GB-WLS
+Bangor	GB-WLS
+Banhenig, Powys	-
+Bardsey Island	GB-WLS
+Bargoed	GB-WLS
+Barry	GB-WLS
+Barry Island	GB-WLS
+Bedlinog	GB-WLS
+Bedwellty	GB-WLS
+Bemerton	GB-ENG
+Berain	GB-WLS
+Berriew	GB-WLS
+Bethel, Caernarfonshire	GB-WLS
+Bethesda	GB-WLS
+Bexhill	GB-ENG
+Blackwood	GB-WLS
+Blaen-y-coed	GB-WLS
+Blaenclydach	GB-WLS
+Blaina	GB-WLS
+Bodfari	GB-WLS
+Brecknock	GB-WLS
+Brecon	GB-WLS
+Bridgend	GB-WLS
+Bristol	GB-ENG
+Britain	-
+Brogynin	GB-WLS
+Brycheiniog	-
+Bryn Euryn	GB-WLS
+Bryn-crug	GB-WLS
+Brynamman	GB-WLS
+Buellt	-
+Builth	GB-WLS
+Butetown	GB-WLS
+Butetown, Cardiff	GB-WLS
+Caeo	GB-WLS
+Caer Arianrhod	-
+Caer Dathyl, Arfon	-
+Caer Gai	GB-WLS
+Caer Ogyrfan (Old Oswestry)	GB-ENG
+Caerau, Cardiff	GB-WLS
+Caergybi	GB-WLS
+Caerleon	GB-WLS
+Caernarfon	GB-WLS
+Caersws, Montgomeryshire	GB-WLS
+Caerwent	GB-WLS
+Caerwys	GB-WLS
+Cambria	-
+Cambridge	GB-ENG
+Camulodunum	-
+Capel Tydyst	GB-WLS
+Cardiff	GB-WLS
+Cardiff Castle	GB-WLS
+Cardigan	GB-WLS
+Carew	GB-WLS
+Carmarthen	GB-WLS
+Carmarthenshire	GB-WLS
+Carmel, Caernarfonshire	GB-WLS
+Carreglefn	GB-WLS
+Carwinley	GB-ENG
+Casnewydd Bach	GB-WLS
+Castell y Cnwclas (Knucklas)	GB-WLS
+Cedewain	-
+Cefn Fforest	GB-WLS
+Cefn-brith	GB-WLS
+Cefnddwysarn	GB-WLS
+Cefneithin	GB-WLS
+Cenarth	GB-WLS
+Ceredigion	-
+Cerrigydrudion	GB-WLS
+Chirk	GB-WLS
+Chubut valley	AR
+Church Village	GB-WLS
+Church Village, Rhondda Cynon Taf	GB-WLS
+Chwilog	GB-WLS
+Cilcennin	GB-WLS
+Clocaenog	GB-WLS
+Clun Hir	GB-WLS
+Clydach Vale	GB-WLS
+Clynnog Fawr	GB-WLS
+Coed Celyddon	-
+Congresbury	GB-ENG
+Conwy	GB-WLS
+Cornwall	-
+Cricieth	GB-WLS
+Crowborough	GB-ENG
+Cwm	GB-WLS
+Cwmaman	GB-WLS
+Cwmsychbant	GB-WLS
+Cyfeiliog	-
+Deganwy	GB-WLS
+Deheubarth	-
+Denbigh	GB-WLS
+Denbighshire	GB-WLS
+Derllys Court	GB-WLS
+Dinas Eidyn	-
+Dinas Emrys	GB-WLS
+Dinefwr	GB-WLS
+Dinerth	GB-WLS
+Diserth	GB-WLS
+Dolwar Fach	GB-WLS
+Dolwyddelan	GB-WLS
+Dowlais	GB-WLS
+Downing	GB-WLS
+Dryslwyn	GB-WLS
+Dulais valley	GB-WLS
+Dumbarton	GB-SCT
+Dunvant	GB-WLS
+Dunwoody, Georgia	US
+Dyfed	-
+Dyffryn Clwyd	GB-WLS
+Dyserth	GB-WLS
+Ebbw Vale	GB-WLS
+Eglwys Gymyn	GB-WLS
+Eglwyswrw	GB-WLS
+Eifionydd	-
+Elfael	-
+Ely	GB-WLS
+Ely, Cardiff	GB-WLS
+Ergyng	-
+Ewias	-
+Ewyas	-
+Felinfoel	GB-WLS
+Fishguard	GB-WLS
+Flemingston	GB-WLS
+France	FR
+Fryern Court	GB-ENG
+Garnant	GB-WLS
+Glamorgan	GB-WLS
+Glanamman	GB-WLS
+Glasbury	GB-WLS
+Glastonbury	GB-ENG
+Glyndyfrdwy	GB-WLS
+Glynneath	GB-WLS
+Glywysing	-
+Gododdin	-
+Golden Grove	GB-WLS
+Gorseinon	GB-WLS
+Govan	GB-SCT
+Gower	GB-WLS
+Gowerton	GB-WLS
+Great Missenden	GB-ENG
+Great Orme	GB-WLS
+Gregynog	GB-WLS
+Groes, Denbigh	GB-WLS
+Guilsfield	GB-WLS
+Gwaun-Cae-Gurwen	GB-WLS
+Gwauncaegurwen	GB-WLS
+Gwendraeth Valley	GB-WLS
+Gwent	-
+Gwrtheyrnion	-
+Gwydir	GB-WLS
+Gwynedd	-
+Gwynfe	GB-WLS
+Gwynllŵg	-
+Gwytherin	GB-WLS
+Hampstead	GB-ENG
+Harlech	GB-WLS
+Haverfordwest	GB-WLS
+Henllan Amgoed	GB-WLS
+Hereford	GB-ENG
+Holyhead	GB-WLS
+Ireland	IE
+Iâl	-
+Kidwelly	GB-WLS
+Kildare	IE
+Knucklas	GB-WLS
+Lampeter	GB-WLS
+Lancaster	GB-ENG
+Landerneau	FR
+Laugharne	GB-WLS
+Liverpool	GB-ENG
+Llan Ffestiniog	GB-WLS
+Llanaelhaearn	GB-WLS
+Llanafan Fawr	GB-WLS
+Llanbadarn Fawr	GB-WLS
+Llanbedrog	GB-WLS
+Llanberis	GB-WLS
+Llanbister	GB-WLS
+Llanbryn-mair	GB-WLS
+Llancarfan	GB-WLS
+Llandaff	GB-WLS
+Llandderfel	GB-WLS
+Llanddew	GB-WLS
+Llanddewi Fach	GB-WLS
+Llanddowror	GB-WLS
+Llanddwyn	GB-WLS
+Llandegla	GB-WLS
+Llandeilo	GB-WLS
+Llandeilo Fawr	GB-WLS
+Llandinam	GB-WLS
+Llandochau	GB-WLS
+Llandogo	GB-WLS
+Llandovery	GB-WLS
+Llandudno	GB-WLS
+Llandwrog	GB-WLS
+Llandyfan	GB-WLS
+Llandygai	GB-WLS
+Llandyrnog	GB-WLS
+Llanedwen	GB-WLS
+Llaneilian	GB-WLS
+Llanelli	GB-WLS
+Llaneugrad	GB-WLS
+Llanfaelog	GB-WLS
+Llanfaethlu	GB-WLS
+Llanfair Talhaearn	GB-WLS
+Llanfechain	GB-WLS
+Llanfedwy	GB-WLS
+Llanffinan	GB-WLS
+Llanfihangel-y-Pennant	GB-WLS
+Llanfihangel-yng-Ngwynfa	GB-WLS
+Llanforda	GB-ENG
+Llanfrothen	GB-WLS
+Llanfwrog	GB-WLS
+Llanfyllin	GB-WLS
+Llangadog	GB-WLS
+Llangamarch	GB-WLS
+Llangammarch	GB-WLS
+Llangan	GB-WLS
+Llangasty	GB-WLS
+Llangeinor	GB-WLS
+Llangeinwen	GB-WLS
+Llangeitho	GB-WLS
+Llangennech	GB-WLS
+Llangernyw	GB-WLS
+Llangian	GB-WLS
+Llangiwa	GB-WLS
+Llangollen	GB-WLS
+Llangors	GB-WLS
+Llangurig	GB-WLS
+Llangybi	GB-WLS
+Llangyfelach	GB-WLS
+Llangynhafal	GB-WLS
+Llangystennin	GB-WLS
+Llanidan	GB-WLS
+Llanidloes	GB-WLS
+Llaniestyn, Anglesey	GB-WLS
+Llaniestyn, Llŷn	GB-WLS
+Llanilar	GB-WLS
+Llanishen	GB-WLS
+Llanover	GB-WLS
+Llanrhymni	GB-WLS
+Llanrumney, Cardiff	GB-WLS
+Llanrwst	GB-WLS
+Llansadwrn	GB-WLS
+Llansaint, Carmarthenshire	GB-WLS
+Llansannan	GB-WLS
+Llansteffan	GB-WLS
+Llanthetty	GB-WLS
+Llantrisant	GB-WLS
+Llantwit Major	GB-WLS
+Llanuwchllyn	GB-WLS
+Llanwenog	GB-WLS
+Llanwnen	GB-WLS
+Llanwnog	GB-WLS
+Llanwrtyd	GB-WLS
+Llanwyddelan	GB-WLS
+Llanybri	GB-WLS
+Llanymawddwy	GB-WLS
+Llanymynech	-
+Llanystumdwy	GB-WLS
+Llechryd	GB-WLS
+Lledrod	GB-WLS
+Llowes	GB-WLS
+Llwyn, Ceinmeirch	GB-WLS
+Llydaw	FR
+Llyn Tegid	GB-WLS
+Llys Euryn	GB-WLS
+Llysfaen	GB-WLS
+Llŷn	GB-WLS
+London	GB-ENG
+Loughor	GB-WLS
+Ludlow	GB-ENG
+Machen	GB-WLS
+Madryn	GB-WLS
+Maentwrog	GB-WLS
+Manafon	GB-WLS
+Manaw Gododdin	-
+Manchester	GB-ENG
+Manorbier	GB-WLS
+Margam	GB-WLS
+Mathafarn	GB-WLS
+Mathrafal	GB-WLS
+Mathry	GB-WLS
+Mawddwy	-
+Mechain	-
+Meifod	GB-WLS
+Meirionnydd	-
+Merioneth	GB-WLS
+Merthyr Cynog	GB-WLS
+Merthyr Dyfan	GB-WLS
+Merthyr Tydfil	GB-WLS
+Meudon	FR
+Monmouth	GB-WLS
+Montgomery	GB-WLS
+Montgomeryshire	GB-WLS
+Morgannwg	-
+Mortlake	GB-ENG
+Mountain Ash	GB-WLS
+Mumbles	GB-WLS
+Mur y Castell	GB-WLS
+Myddfai	GB-WLS
+Mynachlog-ddu	GB-WLS
+Mynydd Epynt	GB-WLS
+Mynydd Llandygái	GB-WLS
+Mynydd y Drum	GB-WLS
+Mynydd-y-Garreg	GB-WLS
+Nant Conwy	-
+Nant Peris	GB-WLS
+Nantglyn	GB-WLS
+Neath	GB-WLS
+Nevern	GB-WLS
+Newbridge	GB-WLS
+Newcastle Emlyn	GB-WLS
+Newport	GB-WLS
+Newton, Dinefwr	GB-WLS
+Newton, Llansantffraed	GB-WLS
+Newtown	GB-WLS
+Oswestry	GB-ENG
+Oxford	GB-ENG
+Pandy	GB-WLS
+Pant Glas	GB-WLS
+Pantycelyn	GB-WLS
+Patagonia	AR
+Patrishow	GB-WLS
+Pembroke	GB-WLS
+Pembrokeshire	GB-WLS
+Pen-y-bont-fawr	GB-WLS
+Pen-y-wenallt	GB-WLS
+Penarth	GB-WLS
+Pengwern	-
+Penllyn	-
+Penmynydd	GB-WLS
+Pennant Melangell	GB-WLS
+Pennard	GB-WLS
+Penrhyn	GB-WLS
+Penrhyn Castle	GB-WLS
+Penrhyndeudraeth	GB-WLS
+Pentrebane, Cardiff	GB-WLS
+Penychen	-
+Penydarren	GB-WLS
+Penygarnedd, Montgomeryshire	GB-WLS
+Penylan, Cardiff	GB-WLS
+Peytyn Gwyn	GB-WLS
+Plas Brondanw	GB-WLS
+Plas Grono, Wrexham	GB-WLS
+Plas Trefan, Llanystumdwy	GB-WLS
+Pontardawe	GB-WLS
+Pontllanfraith	GB-WLS
+Pontypool	GB-WLS
+Pontypridd	GB-WLS
+Port Talbot	GB-WLS
+Porth	GB-WLS
+Porth, Rhondda	GB-WLS
+Portsmouth	GB-ENG
+Powys	-
+Powys Fadog	-
+Powys Wenwynwyn	-
+Poyston	GB-WLS
+Preseli	GB-WLS
+Princeton, New Jersey	US
+Radnorshire	GB-WLS
+Raglan	GB-WLS
+Ramsey Island	GB-WLS
+Rhayader	GB-WLS
+Rheged	-
+Rhewl	GB-WLS
+Rhiw	GB-WLS
+Rhondda	GB-WLS
+Rhos	GB-WLS
+Rhos Fyneich	GB-WLS
+Rhuddlan	GB-WLS
+Rhufoniog	-
+Rhuys	FR
+Rhwng Gwy a Hafren	-
+Rhyd-ddu	GB-WLS
+Rhyl	GB-WLS
+Rhymney	GB-WLS
+Ross	GB-ENG
+Rowen	GB-WLS
+Ruthin	GB-WLS
+Saint-Pol-de-Léon	FR
+Sarn, Bridgend	GB-WLS
+Saundersfoot	GB-WLS
+Savoy	-
+Sempringham	GB-ENG
+Senghennydd	GB-WLS
+Seven Sisters	GB-WLS
+Shotton	GB-WLS
+Shrewsbury	GB-ENG
+Silian	GB-WLS
+Skewen	GB-WLS
+South Shields	GB-ENG
+Splott	GB-WLS
+St Arvans	GB-WLS
+St Asaph	GB-WLS
+St Bride’s Major	GB-WLS
+St Davids	GB-WLS
+St Edrins	GB-WLS
+St Fagans	GB-WLS
+St Issell’s, Pembrokeshire	GB-WLS
+St Lythans	GB-WLS
+St Nicholas	GB-WLS
+Stevenage	GB-ENG
+Swansea	GB-WLS
+Sycharth	GB-WLS
+Sychdyn	GB-WLS
+Sydney	AU
+Talgarreg, Ceredigion	GB-WLS
+Talgarth	GB-WLS
+Talybolion	-
+Tenby	GB-WLS
+The Old North	-
+Tonypandy	GB-WLS
+Trearddur Bay	GB-WLS
+Treboeth	GB-WLS
+Trecynon	GB-WLS
+Tredegar	GB-WLS
+Trefeca	GB-WLS
+Trefeilyr	GB-WLS
+Treforest	GB-WLS
+Treganna	GB-WLS
+Tregarth	GB-WLS
+Tregynon	GB-WLS
+Trelew	AR
+Trellech	GB-WLS
+Tremadog	GB-WLS
+Treorchy	GB-WLS
+Tresaith	GB-WLS
+Trewalchmai	GB-WLS
+Trimsaran, Carmarthenshire	GB-WLS
+Tryfan	GB-WLS
+Tylorstown	GB-WLS
+Tyno Helig	-
+Tywyn	GB-WLS
+Tŷ Mawr Wybrnant	GB-WLS
+Usk	GB-WLS
+Usk valley	GB-WLS
+Vale of Clwyd	GB-WLS
+Vale of Glamorgan	GB-WLS
+Welshpool	GB-WLS
+Whitchurch, Cardiff	GB-WLS
+Whitford	GB-WLS
+Whitland	GB-WLS
+Wigmore	GB-ENG
+Wrexham	GB-WLS
+Ynys Enlli	GB-WLS
+Ynysforgan	GB-WLS
+York	GB-ENG
+Yr Hen Ogledd, the Old North	-
+Ystrad Mynach	GB-WLS
+Ystrad Tywi	-
+Ystrad Yw	-
