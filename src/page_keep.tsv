@@ -3927,7 +3927,7 @@ cy/trefi/cowbridge	6827	27	0	0	4	367	18	1	48	45
 cy/trefi/criccieth	6608	39	0	0	4	297	17	1	42	31
 cy/trefi/crickhowell	5267	36	0	0	4	177	14	1	34	13
 cy/trefi/crumlin	6491	25	1	0	4	374	13	1	44	48
-cy/trefi/crymych	4094	28	0	0	4	223	15	1	28	24
+cy/trefi/crymych	6195	27	0	0	4	327	18	1	45	33
 cy/trefi/cwmbran	5623	27	0	0	4	242	14	1	42	20
 cy/trefi/cwmgwili	6524	33	0	0	4	337	23	1	36	46
 cy/trefi/deganwy	6103	45	0	0	4	202	21	1	29	22
@@ -3964,7 +3964,7 @@ cy/trefi/lampeter	5513	26	0	0	4	272	12	1	39	29
 cy/trefi/laugharne	6300	29	0	0	4	297	19	1	40	34
 cy/trefi/llanarthne	3735	26	0	0	4	187	15	1	23	23
 cy/trefi/llanbadarn-fawr	3976	35	0	0	4	147	24	1	19	16
-cy/trefi/llanberis	4036	33	0	0	4	177	22	1	21	22
+cy/trefi/llanberis	7364	38	0	0	4	325	25	1	40	38
 cy/trefi/llancarfan	4238	30	0	0	4	159	17	1	19	18
 cy/trefi/llandaff	6630	33	0	0	4	362	18	1	51	40
 cy/trefi/llanddewi-brefi	6721	29	0	0	4	376	19	1	55	40
@@ -3986,7 +3986,7 @@ cy/trefi/llanfyllin	4104	29	0	0	4	181	17	1	21	22
 cy/trefi/llangammarch-wells	9259	32	0	0	4	484	20	1	82	40
 cy/trefi/llangefni	3794	27	0	0	4	137	17	1	18	15
 cy/trefi/llangeitho	6246	27	0	0	4	350	19	1	44	42
-cy/trefi/llangernyw	3103	26	0	0	4	105	14	1	19	8
+cy/trefi/llangernyw	5309	27	0	0	4	210	17	1	37	17
 cy/trefi/llangollen	7544	32	0	0	4	411	17	1	47	52
 cy/trefi/llangrannog	5935	29	0	0	4	315	18	1	42	36
 cy/trefi/llanidloes	5474	30	0	0	4	253	15	1	39	24
@@ -3995,7 +3995,7 @@ cy/trefi/llanrhaeadr-ym-mochnant	6459	39	0	0	4	356	17	1	45	42
 cy/trefi/llanrwst	6254	37	0	0	4	270	16	1	42	25
 cy/trefi/llansanffraid-glan-conwy	5691	27	0	0	4	260	16	1	44	23
 cy/trefi/llansteffan	5226	36	0	0	4	184	15	1	36	13
-cy/trefi/llanthony	3662	26	0	0	4	137	15	1	23	12
+cy/trefi/llanthony	6563	28	0	0	4	279	18	1	44	27
 cy/trefi/llantrisant	6429	38	0	0	4	329	18	1	45	36
 cy/trefi/llantwit-major	6260	31	0	0	4	369	20	1	45	45
 cy/trefi/llanuwchllyn	8476	31	0	0	4	474	21	1	58	57
@@ -4030,7 +4030,7 @@ cy/trefi/nelson	6032	32	0	0	4	290	19	1	50	25
 cy/trefi/nevern	6102	37	0	0	4	272	16	1	36	31
 cy/trefi/new-quay	5527	26	0	0	4	312	14	1	44	34
 cy/trefi/newborough	7546	28	0	0	4	428	14	1	53	51
-cy/trefi/newcastle-emlyn	4090	30	0	0	4	163	17	1	19	19
+cy/trefi/newcastle-emlyn	6289	31	0	0	4	312	20	1	43	32
 cy/trefi/newport	6343	39	0	0	4	299	27	1	44	31
 cy/trefi/newport-pembrokeshire	6936	40	0	0	4	319	19	1	47	33
 cy/trefi/newtown	3896	33	0	0	4	157	20	1	22	17
@@ -4095,7 +4095,7 @@ cy/trefi/trawsfynydd	8750	38	0	0	4	380	16	1	49	43
 cy/trefi/tredegar	5664	31	0	0	4	284	20	1	43	29
 cy/trefi/trefriw	6128	26	0	0	4	295	18	1	39	33
 cy/trefi/tregaron	3902	32	0	0	4	173	18	1	23	20
-cy/trefi/tregynon	3907	28	0	0	4	175	15	1	20	22
+cy/trefi/tregynon	6760	29	0	0	4	339	18	1	45	39
 cy/trefi/trehafod	3668	24	0	0	4	162	14	1	21	17
 cy/trefi/treharris	5251	25	0	0	4	292	17	1	44	32
 cy/trefi/treherbert	4914	27	0	0	4	215	18	1	40	18
@@ -8037,7 +8037,7 @@ en/towns/cowbridge	6965	27	0	0	4	367	18	1	48	45
 en/towns/criccieth	6933	39	0	0	4	297	17	1	42	31
 en/towns/crickhowell	5522	36	0	0	4	177	14	1	34	13
 en/towns/crumlin	6712	25	1	0	4	374	13	1	44	48
-en/towns/crymych	4271	28	0	0	4	223	15	1	28	24
+en/towns/crymych	6607	27	0	0	4	327	18	1	45	33
 en/towns/cwmbran	6078	27	0	0	4	242	14	1	42	20
 en/towns/cwmgwili	6785	33	0	0	4	337	23	1	36	46
 en/towns/deganwy	6626	45	0	0	4	202	21	1	29	22
@@ -8074,7 +8074,7 @@ en/towns/lampeter	6094	26	0	0	4	272	12	1	39	29
 en/towns/laugharne	6483	29	0	0	4	297	19	1	40	34
 en/towns/llanarthne	3868	26	0	0	4	187	15	1	23	23
 en/towns/llanbadarn-fawr	4207	35	0	0	4	147	24	1	19	16
-en/towns/llanberis	4225	33	0	0	4	177	22	1	21	22
+en/towns/llanberis	7768	38	0	0	4	325	25	1	40	38
 en/towns/llancarfan	4532	30	0	0	4	159	17	1	19	18
 en/towns/llandaff	6868	33	0	0	4	362	18	1	51	40
 en/towns/llanddewi-brefi	7487	29	0	0	4	376	19	1	55	40
@@ -8096,7 +8096,7 @@ en/towns/llanfyllin	4308	29	0	0	4	181	17	1	21	22
 en/towns/llangammarch-wells	9750	32	0	0	4	484	20	1	82	40
 en/towns/llangefni	4014	27	0	0	4	137	17	1	18	15
 en/towns/llangeitho	6790	27	0	0	4	350	19	1	44	42
-en/towns/llangernyw	3309	26	0	0	4	105	14	1	19	8
+en/towns/llangernyw	5979	27	0	0	4	210	17	1	37	17
 en/towns/llangollen	7936	32	0	0	4	411	17	1	47	52
 en/towns/llangrannog	6378	29	0	0	4	315	18	1	42	36
 en/towns/llanidloes	5686	30	0	0	4	253	15	1	39	24
@@ -8105,7 +8105,7 @@ en/towns/llanrhaeadr-ym-mochnant	6818	39	0	0	4	356	17	1	45	42
 en/towns/llanrwst	6729	37	0	0	4	270	16	1	42	25
 en/towns/llansanffraid-glan-conwy	6021	27	0	0	4	260	16	1	44	23
 en/towns/llansteffan	5422	36	0	0	4	184	15	1	36	13
-en/towns/llanthony	3858	26	0	0	4	137	15	1	23	12
+en/towns/llanthony	6877	28	0	0	4	279	18	1	44	27
 en/towns/llantrisant	6853	38	0	0	4	329	18	1	45	36
 en/towns/llantwit-major	6785	31	0	0	4	369	20	1	45	45
 en/towns/llanuwchllyn	8972	31	0	0	4	474	21	1	58	57
@@ -8139,7 +8139,7 @@ en/towns/nelson	6639	32	0	0	4	290	19	1	50	25
 en/towns/nevern	6387	37	0	0	4	272	16	1	36	31
 en/towns/new-quay	5857	26	0	0	4	312	14	1	44	34
 en/towns/newborough	8050	28	0	0	4	428	14	1	53	51
-en/towns/newcastle-emlyn	4319	30	0	0	4	163	17	1	19	19
+en/towns/newcastle-emlyn	7062	31	0	0	4	312	20	1	43	32
 en/towns/newport	6866	39	0	0	4	299	27	1	44	31
 en/towns/newport-pembrokeshire	7125	40	0	0	4	319	19	1	47	33
 en/towns/newtown	3991	33	0	0	4	157	20	1	22	17
@@ -8205,7 +8205,7 @@ en/towns/trawsfynydd	9205	38	0	0	4	380	16	1	49	43
 en/towns/tredegar	5970	31	0	0	4	284	20	1	43	29
 en/towns/trefriw	6632	26	0	0	4	295	18	1	39	33
 en/towns/tregaron	4223	32	0	0	4	173	18	1	23	20
-en/towns/tregynon	4176	28	0	0	4	175	15	1	20	22
+en/towns/tregynon	7140	29	0	0	4	339	18	1	45	39
 en/towns/trehafod	3774	24	0	0	4	162	14	1	21	17
 en/towns/treharris	5975	25	0	0	4	292	17	1	44	32
 en/towns/treherbert	5117	27	0	0	4	215	18	1	40	18

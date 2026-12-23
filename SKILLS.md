@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Geograph search without a key (23 Dec 2026):** `syndicator.php` now answers "API Key Required. Grace Quota Exhausted"; use `https://api.geograph.org.uk/api-facetql.php?select=id,title,realname,wgs84_lat,wgs84_long&match=<place>` (lat/long come back in radians), then `api/photo/<id>/?output=json` for details. The Geograph web pages show a security check to curl from the cloud, so check photos by eye.
 
 - **Sycharth swap, 23 Dec evening** (138 MB, 7 parts): `recon_test_copy.py` and `recon_poster.js` now work on his viewer unaided. Before a swap, list his `name/label/text` strings and map words against `tools/recon_cy/<id>.json`; open the test copy with `?cy#cy` to read the Welsh notes, map and gate button.
 
