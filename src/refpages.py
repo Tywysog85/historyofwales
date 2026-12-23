@@ -212,13 +212,21 @@ CY_ABC = ["a", "b", "c", "ch", "d", "dd", "e", "f", "ff", "g", "ng", "h", "i", "
 _CY_PLAIN = str.maketrans("âêîôûŵŷáéíóúàèìòùäëïöüÿ", "aeiouwyaeiouaeiouaeiouy")
 
 
+# (review list 9, no. 211) where n and g are two letters, not the one letter "ng": Llan-gollen, Pen-gwern, Bryn-gwyn,
+# Glan-gors, Ban-gor, Cyn-gor, Din-gestow (Welsh dictionaries file these under n, then g). A "|" keeps them apart.
+_NG_SPLIT = re.compile(r"\b(?:llan|pen|bryn|glan)(?=g)|\bban(?=gor)|\bcyn(?=gor|gres)|\bdin(?=gestow)")
+
+
 def cy_letters(s):
     """A Welsh word as its letters in Welsh order ("llythyr" -> ll, y, th, y, r); the article Y / Yr is left off, as "The" is in English."""
     s = s.lower().replace("’", "'").translate(_CY_PLAIN)
     s = re.sub(r"^(y|yr|y'r)\s+", "", s)
-    s = re.sub(r"[^a-z0-9]", "", s)
+    s = _NG_SPLIT.sub(lambda m: m.group(0) + "|", s)
+    s = re.sub(r"[^a-z0-9|]", "", s)
     out, i = [], 0
     while i < len(s):
+        if s[i] == "|":
+            i += 1; continue
         two = s[i:i + 2]
         if two in CY_ABC and len(two) == 2:
             out.append(two); i += 2
@@ -274,7 +282,11 @@ def az_page(have):
                       f"{n} o eiriau, cyfreithiau, lleoedd a syniadau o hanes Cymru, pob un wedi’i egluro mewn ychydig linellau, gyda dolenni i ddarllen mwy.", art="book")
             + g["section"](tools + body + f'<p class="ref-none" data-ref-none hidden>{bi("Nothing in the A–Z matches that. Try the search button at the top of the page.", "Does dim yn yr A–Y yn cyfateb. Rhowch gynnig ar y botwm chwilio ar frig y dudalen.")}</p>', top=True))
     ld = {"@context": "https://schema.org", "@type": "DefinedTermSet", "name": "The A–Z of Welsh history", "url": g["BASE_URL"] + "a-z.html", "inLanguage": ["en", "cy"],
-          "hasDefinedTerm": [{"@type": "DefinedTerm", "name": t["en"], "description": t["dEn"], "url": g["BASE_URL"] + f"a-z.html#az-{t['id']}"} for t in terms]}
+          "hasDefinedTerm": [{"@type": "DefinedTerm", "name": t["en"], "description": t["dEn"], "url": g["BASE_URL"] + f"a-z.html#az-{t['id']}",
+                              # (review list 9, no. 212) the Welsh fields and the Welsh page's section address, swapped in on
+                              # cy/a-z.html and dropped from the English page by welshpages._ld_lang
+                              "x-cy": {"name": t["cy"], "description": t["dCy"], "url": g["BASE_URL"] + f"cy/a-z.html#az-{t['id']}"}}
+                             for t in terms]}
     return g["page"]("a-z.html", "The A–Z of Welsh history · History of Wales",
                      f"{n} words and ideas from Welsh history explained in plain English and Welsh: cantref, uchelwyr, the March, the Acts of Union, the Blue Books, cynghanedd and more.",
                      main, era="kings", ld=ld, active="reference.html", track="page:a-z", extra=FILTER_JS)
@@ -299,8 +311,13 @@ def questions_page(have):
                       f"{n} questions people ask about the history of Wales, each answered in a few lines. Tap a question to open it.",
                       f"{n} o gwestiynau y mae pobl yn eu gofyn am hanes Cymru, pob un wedi’i ateb mewn ychydig linellau. Tapiwch gwestiwn i’w agor.", art="book")
             + g["section"](tools + body + f'<p class="ref-none" data-ref-none hidden>{bi("No question matches that. Try the search button at the top of the page, or the A–Z.", "Does dim cwestiwn yn cyfateb. Rhowch gynnig ar y botwm chwilio ar frig y dudalen, neu’r A–Y.")}</p>', top=True))
-    ld = {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en",
-          "mainEntity": [{"@type": "Question", "name": _cyr(q["qEn"]), "acceptedAnswer": {"@type": "Answer", "text": _cyr(q["aEn"])}} for gr in FAQ.GROUPS for q in gr["qs"]]}   # same words as shown (site check 7 Dec)
+    # (review list 9, no. 212) the page's own address, so the Welsh twin says "cy" and gets its own; each Question carries its
+    # Welsh words in "x-cy", swapped in on cy/questions.html and dropped from the English page (welshpages._ld_lang)
+    ld = {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en", "url": g["BASE_URL"] + "questions.html",
+          "mainEntity": [{"@type": "Question", "name": _cyr(q["qEn"]), "url": g["BASE_URL"] + f"questions.html#q-{q['id']}",
+                          "acceptedAnswer": {"@type": "Answer", "text": _cyr(q["aEn"]), "x-cy": {"text": q["aCy"]}},
+                          "x-cy": {"name": q["qCy"], "url": g["BASE_URL"] + f"cy/questions.html#q-{q['id']}"}}
+                         for gr in FAQ.GROUPS for q in gr["qs"]]}   # same words as shown (site check 7 Dec)
     return g["page"]("questions.html", "Quick answers on Welsh history · History of Wales",
                      f"{n} questions about the history of Wales answered in plain words: who was the last Prince of Wales, why so many castles, how Welsh survived, and more.",
                      main, era="today", ld=ld, active="reference.html", track="page:questions", extra=FILTER_JS + OPEN_JS)
