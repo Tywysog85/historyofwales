@@ -252,6 +252,8 @@ LONG["llech-y-drybedd-nevern"] = _page([
      "I lawr y dyffryn yn Nhrefdraeth mae Carreg Coetan Arthur, y beddrod ‘near the bridge’ yn rhestr Owen, ac ychydig i’r gorllewin o’r dref mae Cerrig y Gof, y pum siambr mewn un twmpath a gofnododd Lhuyd yn yr un darn â Llech y Drybedd.[[cite:m03-owen,m03-lhuyd-camden]] Ymhellach i’r gorllewin mae Coetan Arthur ar Benmaen Dewi a Charreg Samson uwchben Abercastell, ac i’r de-ddwyrain, yn Sir Gaerfyrddin, Gwâl y Filiast wrth afon Taf."),
     ("-> place-pentreifan.html | Pentre Ifan",
      "-> place-pentreifan.html | Pentre Ifan"),
+    ("-> place-bedd-yr-afanc-and-mountain-tombs.html | Bedd yr Afanc and the Mountain Burial Chamber",
+     "-> place-bedd-yr-afanc-and-mountain-tombs.html | Bedd yr Afanc a Siambr Gladdu Mountain"),
     ("-> place-carreg-coetan-arthur-chambered-tomb.html | Carreg Coetan Arthur, Newport",
      "-> place-carreg-coetan-arthur-chambered-tomb.html | Carreg Coetan Arthur, Trefdraeth"),
     ("-> place-cerrig-y-gof-newport.html | Cerrig y Gof, Newport",

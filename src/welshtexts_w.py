@@ -3,7 +3,7 @@ Rhahawd's awdl to Gruffudd ap Llywelyn and Gwernen ap Clyddno's englynion, in fu
 
 Ifan (17 November 2026): every old Welsh poem up to 1282 on its own page, Welsh in full with a long bilingual guide on
 what it says and who it was for. This part gives the poems printed in the Myvyrian after Phylip Brydydd: Y Prydydd
-Bychan's elegies and englynion for the lords of Deheubarth, the grandsons and great-grandsons of the Lord Rhys, and his
+Bychan's elegies and englynion for the lords of Deheubarth, the sons, grandsons and great-grandsons of the Lord Rhys, and his
 englynion to Owain Goch of Gwynedd; then Einion ap Madog's awdl and Gwernen's englynion, printed after them. Y Prydydd
 Bychan's elegy for Madog has no heading of its own in the Myvyrian, only the poet's name, so it is split from the elegy
 for Rhys ap Llywelyn above it. His englynion for Goronwy ab Ednyfed survive only as broken words ('Englynion ar goll')
@@ -107,12 +107,12 @@ _WHO = {
 
 _POETS = {
     "pb": ("Y Prydydd Bychan", "Y Prydydd Bychan",
-           "Y Prydydd Bychan, ‘the little poet’, sang between about 1220 and 1270 in Deheubarth, for the grandsons and "
+           "Y Prydydd Bychan, ‘the little poet’, sang between about 1220 and 1270 in Deheubarth, for the sons, grandsons and "
            "great-grandsons of the Lord Rhys and the men of their courts: Rhys Ieuanc, Owain ap Gruffudd and his son Maredudd, "
-           "Rhys Gryg and Morgan ap Rhys. The heading of one of his poems calls him ‘o Dehetjbarth’, of Deheubarth, when he "
+           "Rhys Gryg and Morgan ap Rhys. The heading of one of his poems calls him ‘o Deheubarth’, of Deheubarth, when he "
            "sang to Owain Goch of Gwynedd. Most of his work is elegy, in chains of englynion, each one taking up the last word "
            "of the one before." + _C,
-           "Canai’r Prydydd Bychan rhwng tua 1220 a 1270 yn y Deheubarth, i wyrion a gorwyrion yr Arglwydd Rhys a gwŷr eu "
+           "Canai’r Prydydd Bychan rhwng tua 1220 a 1270 yn y Deheubarth, i feibion, wyrion a gorwyrion yr Arglwydd Rhys a gwŷr eu "
            "llysoedd: Rhys Ieuanc, Owain ap Gruffudd a’i fab Maredudd, Rhys Gryg a Morgan ap Rhys. Mae pennawd un o’i gerddi "
            "yn ei alw’n fardd o Ddeheubarth pan ganodd i Owain Goch o Wynedd. Marwnadau yw’r rhan fwyaf o’i waith, mewn "
            "cadwyni o englynion, pob un yn codi gair olaf yr un o’i flaen." + _C),
@@ -124,7 +124,7 @@ _POETS = {
     "gw": ("Gwernen ap Clyddno", "Gwernen ap Clyddno",
            "Gwernen ap Clyddno is known only from these englynion, printed among the Poets of the Princes in the Myvyrian."
            + _C,
-           "Fe’i hadwaenir Gwernen ap Clyddno o’r englynion hyn yn unig, a argraffwyd ymhlith Beirdd y Tywysogion yn y "
+           "Adwaenir Gwernen ap Clyddno o’r englynion hyn yn unig, a argraffwyd ymhlith Beirdd y Tywysogion yn y "
            "Myvyrian." + _C),
 }
 
@@ -172,8 +172,8 @@ _P = {
         [], "g:holy-llanbadarn"),
     "pb-maredudd-oesuyrr": ("Y Prydydd Bychan’s englynion to Maredudd ab Owain: the wisdom of Uthr’s son", "Englynion y Prydydd Bychan i Faredudd ab Owain: ‘Pwyll mab vthyr’", "mar",
         _MAR[0], _MAR[1], "maredudd", "pb",
-        "Maredudd with ‘Pwyll mab vthyr’, the wisdom of Arthur son of Uthr: a dragon of the Welsh who takes hostages from England.",
-        "Maredudd â ‘Pwyll mab vthyr’: draig y Cymry sy’n cymryd gwystlon o Loegr.",
+        "Maredudd with ‘Pwyll mab vthyr’, the wisdom of Arthur son of Uthr: a dragon called the turmoil of England, to whom hostages are given.",
+        "Maredudd â ‘Pwyll mab vthyr’: draig a elwir yn derfysg Lloegr, y rhoddir gwystlon iddo.",
         "‘Oesuyrr dy alon’, short-lived are your enemies, Maredudd, the englynion open. He has the wisdom of the son of Uthr, ‘Pwyll mab vthyr’, King Arthur, a lord terrible on the hillside, his spear breaking in the colour of blood. Of the line of Owain, he has the right to every land; the poet sees his host feeding the ravens, the men of Bernicia falling, and the dragon blades flashing.",
         "‘Oesuyrr dy alon aesuriw varedut’, mae’r englynion yn agor. Mae ganddo ‘Pwyll mab vthyr rwyf aruthr riw’, yn ‘Pwyllawc par dryllyawc’; mae’n ‘Hil ywein hawl fynnu / Pob gwlad’. Mae’r bardd yn ei weld ‘Yn llu yth weled yn llithyaw branhes / A bryneich yn cwytaw’, a’r ‘llafneu dreiclyaw’.",
         "He is called the turmoil of England, ‘Teruysc lloegyr y gelwir’; Welsh hostages are given to him, ‘Kymreisc wystlon a wystlir’, and the Welsh yield him land. Maredudd is a lord of gifts who shields the host from England, a dragon whom no one can match. The poet ends with a wish for him: ‘Ath gynnhar wlad yth gynnhoes’, may your land love you all your life.",
@@ -183,7 +183,7 @@ _P = {
         _MAR[0], _MAR[1], "maredudd", "pb",
         "‘Gwalch dewrualch o lin dewdwr’: Maredudd the hawk of the line of Tewdwr, whose seven battles left no ground in Dyfed untrodden.",
         "‘Gwalch dewrualch o lin dewdwr’: Maredudd, gwalch llinach Tewdwr, na adawodd ei saith brwydr unman yn Nyfed heb ei sathru.",
-        "‘Gwalch’, hawk, each line of the first englyn begins: a hawk with a great following, a hawk of the golden shield, a brave proud hawk of the line of Tewdwr, ‘o lin dewdwr’, the old kings of Deheubarth. His word is unbroken like a relic of the faith, ‘Didwn y eir ual creir cred’, and his spear is fierce as a wild dragon’s.",
+        "‘Gwalch’, hawk, each of the first three lines of the first englyn begins: a hawk with a great following, a hawk of the golden shield, a brave proud hawk of the line of Tewdwr, ‘o lin dewdwr’, the old kings of Deheubarth. His word is unbroken like a relic of the faith, ‘Didwn y eir ual creir cred’, and his spear is fierce as a wild dragon’s.",
         "‘Gwalch yssym amyl y niuer / Gwalch eurgalch aergun gyuor / Gwalch dewrualch o lin dewdwr’, mae’r englyn cyntaf yn dechrau. Mae ‘Didwn y eir ual creir cred’, a ‘Twn y bar dreic anwar drud’.",
         "The son of Owain went out for great fame, the poet says, and there was no place on the floor of Dyfed, ‘Ny bu le ar lawr dyued’, that his seven battles did not tread. His hand is calm on the red blade; he is a lion who will not let England rest, and neither the English nor force nor death can hold him: ‘Nys geill seis na threis na thranc’.",
         "‘Aeth mab ywein prein prifglod’, ac ‘Ny bu le ar lawr dyued / Ny bei sathyr gan y seithgad’. Mae ‘Difraw y law ar lafyn rut’; mae’n ‘Llew ny ad lloegyr’, a ‘Nys geill seis na threis na thranc’. Mae’n gorffen: ‘Mut mwynfut mygyr gwaerut gwalch’.",
@@ -280,8 +280,8 @@ _P = {
         [], "g:holy-talley"),
     "pb-marwnad-bleddyn": ("Y Prydydd Bychan’s elegy for Bleddyn", "Marwnad Bleddyn gan y Prydydd Bychan", "pb",
         "Bleddyn, ‘Bletynt Dwywc’", "Bleddyn, ‘Bletynt Dwywc’", "bleddyn", "pb",
-        "A short elegy for a friend: Bleddyn, true to his word all his life, generous and brave, and a prayer that God be gentle with him.",
-        "Marwnad fer i gyfaill: Bleddyn, cywir ei air ar hyd ei oes, hael a dewr, a gweddi ar i Dduw fod yn dyner wrtho.",
+        "A short elegy for Bleddyn, true to his word all his life, generous and brave, and a prayer that God be gentle with him.",
+        "Marwnad fer i Fleddyn, cywir ei air ar hyd ei oes, hael a dewr, a gweddi ar i Dduw fod yn dyner wrtho.",
         "‘O dwyn bletynt o duw nef’, for God of heaven’s taking of Bleddyn, the poem begins, for the loss of a true man, ‘O goll kywir’. ‘Glud yw herw hiraeth arnaf’, longing clings to me, tears for a brave and delightful man, ‘wr glew digrif’. Bleddyn was a wolf in battle; ‘Oet kywir y eir erioed’, his word was always true; he was generous and never mean.",
         "‘O dwyn bletynt o duw nef / O goll kywir aruoll cof’, mae’r gerdd yn dechrau; ‘Glud yw herw hiraeth arnaf / Glyw deigyr am wr glew digrif’. Roedd ‘Vletyn vleit trin’; ‘Oet kywir y eir erioed / Oet hael talym ddiwael’.",
         "Bleddyn kept his great fame, and found it before a proud lord, the poet says; now he has a feast that never fails. The poem ends with a prayer to the Son of God through the strength of the saints: ‘Boed gwar wrth vlaengar vletynt’, may he be gentle with Bleddyn, who was first in the fight; and so it comes back to its first words, the taking of Bleddyn.",
@@ -320,7 +320,7 @@ _P = {
         "Bardd o’r de’n moli Owain Goch o Wynedd: mab Gruffudd, o nerth meibion Beli, eryr Môn ac Eryri.",
         "‘Gwynet kein reuet’, fair Gwynedd, the englynion begin, with the son of Gruffudd, ‘Mab gruffut’, a hawk in his armour in battle, the joy of the middle land. ‘Gwledic gwychyr hydric gwychnaws yw ywein’, Owain is a fierce, brave and noble lord, of the line of kings, ‘O lin breyennin’, a fortress of a hawk, a Welshman.",
         "‘Gwynet kein reuet cann rad nyth arllut / Mab gruffut mawrvut mad’, mae’r englynion yn dechrau: ‘Gorvlwng walch yg calch yg cad’. ‘Gwledic gwychyr hydric gwychnaws yw ywein’, ‘O lin breyennin trin traws’, yn ‘terwynwalch gymro’.",
-        "The poet gives Owain the might of the sons of Beli, ‘Angert ueibyon beli’, the old kings of Britain, and the eagles of Môn and Eryri, ‘Mon eryron eryri’. He is brave in arms while still young, ‘Drud yn arueu yn yeuanc’, a terror to the French, the Normans; he is ‘Gwawr llundein’, the hero of London, a lion in the fray, and the chain closes on his strength: ‘Hyder gwendud ner gwendyd’.",
+        "The poet gives Owain the might of the sons of Beli, ‘Angert ueibyon beli’, the old kings of Britain, and the eagles of Môn and Eryri, ‘Mon eryron eryri’. He is brave in arms while still young, ‘Drud yn arueu yn yeuanc’, a terror to the French, the Normans; he is ‘Gwawr llundein’, the hero of London, a lion in the fray, and the chain closes on him as the trust and lord of Gwynedd: ‘Hyder gwendud ner gwendyd’.",
         "Mae’r bardd yn rhoi i Owain ‘Angert ueibyon beli’ a ‘Mon eryron eryri’. Mae’n ‘Drud yn arueu yn yeuanc’, yn ‘Dreic llys fraw drwc ar lles franc’; mae’n ‘Gwawr llundein llew yg gryd’, ac mae’r gadwyn yn cau: ‘Hyder gwendud ner gwendyd’.",
         ["llywelyn-ap-gruffudd", "gruffudd-ap-llywelyn-fawr"], "g:place-dolbadarn"),
     "einion-ap-madog-gruffudd": ("Einion ap Madog ap Rhahawd’s awdl to Gruffudd ap Llywelyn", "Awdl Einion ap Madog ap Rhahawd i Ruffudd ap Llywelyn", "em",

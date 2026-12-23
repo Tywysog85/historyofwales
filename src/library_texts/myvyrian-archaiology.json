@@ -1548,7 +1548,7 @@
    "id": "poems-08",
    "en": "Meilyr, Gwalchmai and Cynddelw I",
    "cy": "Meilyr, Gwalchmai a Chynddelw I",
-   "about": "person-gwalchmai.html",
+   "about": "person-gwalchmai-ap-meilyr.html",
    "also": [],
    "welsh": [
     "## Y Gogynveirdd",
@@ -2305,7 +2305,7 @@
   },
   {
    "id": "poems-14",
-   "en": "Bleddyn Fardd, Philip Brydydd and the Prydydd Bychan",
+   "en": "Bleddyn Fardd, Phylip Brydydd and the Prydydd Bychan",
    "cy": "Bleddyn Fardd, Phylip Brydydd a’r Prydydd Bychan",
    "welsh": [
     "## Marwnad y Tri Meib Gruffut uab Llywelyn",
@@ -13224,6 +13224,8 @@
    "id": "laws-1",
    "en": "The Laws of Hywel Dda in English (Aneurin Owen): the preface and Book the First",
    "cy": "Cyfreithiau Hywel Dda yn Saesneg (Aneurin Owen): y rhagair a’r Llyfr Cyntaf",
+   "sumEn": "The Laws of Hywel Dda in English (Aneurin Owen): the preface and Book the First: this part of the Myvyrian Archaiology, in Aneurin Owen’s English translation of the laws, as it was printed in The Myvyrian Archaiology of Wales.",
+   "sumCy": "Cyfreithiau Hywel Dda yn Saesneg (Aneurin Owen): y rhagair a’r Llyfr Cyntaf: y rhan hon o’r Myvyrian Archaiology, yng nghyfieithiad Saesneg Aneurin Owen o’r cyfreithiau, fel yr argraffwyd ef yn The Myvyrian Archaiology of Wales.",
    "about": "person-hywel-dda.html",
    "also": [
     "event-the-laws-of-hywel-dda.html"
@@ -13804,6 +13806,8 @@
    "id": "laws-2",
    "en": "The Laws of Hywel Dda in English: Book the Second, part 1",
    "cy": "Cyfreithiau Hywel Dda yn Saesneg: yr Ail Lyfr, rhan 1",
+   "sumEn": "The Laws of Hywel Dda in English: Book the Second, part 1: this part of the Myvyrian Archaiology, in Aneurin Owen’s English translation of the laws, as it was printed in The Myvyrian Archaiology of Wales.",
+   "sumCy": "Cyfreithiau Hywel Dda yn Saesneg: yr Ail Lyfr, rhan 1: y rhan hon o’r Myvyrian Archaiology, yng nghyfieithiad Saesneg Aneurin Owen o’r cyfreithiau, fel yr argraffwyd ef yn The Myvyrian Archaiology of Wales.",
    "about": "person-hywel-dda.html",
    "also": [
     "event-the-laws-of-hywel-dda.html"
@@ -14101,6 +14105,8 @@
    "id": "laws-3",
    "en": "The Laws of Hywel Dda in English: Book the Second, part 2",
    "cy": "Cyfreithiau Hywel Dda yn Saesneg: yr Ail Lyfr, rhan 2",
+   "sumEn": "The Laws of Hywel Dda in English: Book the Second, part 2: this part of the Myvyrian Archaiology, in Aneurin Owen’s English translation of the laws, as it was printed in The Myvyrian Archaiology of Wales.",
+   "sumCy": "Cyfreithiau Hywel Dda yn Saesneg: yr Ail Lyfr, rhan 2: y rhan hon o’r Myvyrian Archaiology, yng nghyfieithiad Saesneg Aneurin Owen o’r cyfreithiau, fel yr argraffwyd ef yn The Myvyrian Archaiology of Wales.",
    "about": "person-hywel-dda.html",
    "also": [
     "event-the-laws-of-hywel-dda.html"
@@ -14349,6 +14355,8 @@
    "id": "laws-4",
    "en": "The Laws of Hywel Dda in English: Book the Third, part 1",
    "cy": "Cyfreithiau Hywel Dda yn Saesneg: y Trydydd Llyfr, rhan 1",
+   "sumEn": "The Laws of Hywel Dda in English: Book the Third, part 1: this part of the Myvyrian Archaiology, in Aneurin Owen’s English translation of the laws, as it was printed in The Myvyrian Archaiology of Wales.",
+   "sumCy": "Cyfreithiau Hywel Dda yn Saesneg: y Trydydd Llyfr, rhan 1: y rhan hon o’r Myvyrian Archaiology, yng nghyfieithiad Saesneg Aneurin Owen o’r cyfreithiau, fel yr argraffwyd ef yn The Myvyrian Archaiology of Wales.",
    "about": "person-hywel-dda.html",
    "also": [
     "event-the-laws-of-hywel-dda.html"
@@ -14707,6 +14715,8 @@
    "id": "laws-5",
    "en": "The Laws of Hywel Dda in English: Book the Third, part 2, and the glossary",
    "cy": "Cyfreithiau Hywel Dda yn Saesneg: y Trydydd Llyfr, rhan 2, a’r eirfa",
+   "sumEn": "The Laws of Hywel Dda in English: Book the Third, part 2, and the glossary: this part of the Myvyrian Archaiology, in Aneurin Owen’s English translation of the laws, as it was printed in The Myvyrian Archaiology of Wales.",
+   "sumCy": "Cyfreithiau Hywel Dda yn Saesneg: y Trydydd Llyfr, rhan 2, a’r eirfa: y rhan hon o’r Myvyrian Archaiology, yng nghyfieithiad Saesneg Aneurin Owen o’r cyfreithiau, fel yr argraffwyd ef yn The Myvyrian Archaiology of Wales.",
    "about": "person-hywel-dda.html",
    "also": [
     "event-the-laws-of-hywel-dda.html"

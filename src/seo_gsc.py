@@ -1801,17 +1801,18 @@ TSW1 = {"court-aber.html": "Garth Celyn in 3D: Llywelyn the Last’s Court at Ab
         "library-giles-ancient-britons-trade-druids.html": "The Druids and the First Christians in Britain: Giles",
         "library-giles-ancient-britons-vortigern-saxons.html": "Vortigern and the Saxons: Giles’s History of the Ancient Britons",
         "library-giles-documents-bede.html": "Bede on the Britons, Latin and English: Giles’s Documents, 1847",
+        "library-giles-documents-inscr.html": "Roman Inscriptions on Coins and Stones of Britain: Giles, 1847",
         "library-giles-documents-gildas-1.html": "Gildas, On the Ruin of Britain, Part 1: Latin and English",
         "library-giles-documents-gildas-2.html": "Gildas, On the Ruin of Britain, Part 2: Latin and English",
         "library-giles-documents-gildas-3.html": "Gildas, On the Ruin of Britain, Part 3: Latin and English",
         "library-giles-documents-nennius-1.html": "Nennius, The History of the Britons, Part 1: Latin and English",
         "library-giles-documents-nennius-2.html": "Nennius, The History of the Britons, Part 2: Latin and English",
         "library-giles-documents-writers-cxvi-cxxiv.html": "Greek and Latin Writers on Britain CXVI–CXXIV: Giles, 1847",
-        "library-giles-documents-writers-i-x.html": "Greek and Latin Writers on Britain I–X: Giles’s Documents, 1847",
+        "library-giles-documents-writers-i-x.html": "Greek and Latin Writers on Britain I–XI: Giles’s Documents, 1847",
         "library-giles-documents-writers-lix-lxxxiii.html": "Greek and Latin Writers on Britain LIX–LXXXIII: Giles, 1847",
         "library-giles-documents-writers-lxxxiv-cxv.html": "Greek and Latin Writers on Britain LXXXIV–CXV: Giles, 1847",
-        "library-giles-documents-writers-xii-xxviii.html": "Greek and Latin Writers on Britain XII–XXVIII: Giles, 1847",
-        "library-giles-documents-writers-xxx-liv.html": "Greek and Latin Writers on Britain XXX–LIV: Giles, 1847",
+        "library-giles-documents-writers-xii-xxviii.html": "Greek and Latin Writers on Britain XII–XXIX: Giles, 1847",
+        "library-giles-documents-writers-xxx-liv.html": "Greek and Latin Writers on Britain XXX–LVIII: Giles, 1847",
         "library-giles-documents.html": "Historical Documents Concerning the Ancient Britons, Giles 1847",
         "library-historie-cambria-dafydd-ap-llywelyn.html": "Dafydd ap Llywelyn and Llywelyn ap Gruffudd: Historie of Cambria",
         "library-historie-cambria-glamorgan.html": "The Winning of Glamorgan: The Historie of Cambria, 1584",
@@ -1866,11 +1867,11 @@ TCSW1 = {"court-aber.html": "Garth Celyn mewn 3D: llys Llywelyn ein Llyw Olaf yn
         "library-giles-documents-nennius-1.html": "Nennius, Hanes y Brythoniaid, rhan 1: Lladin a Saesneg",
         "library-giles-documents-nennius-2.html": "Nennius, Hanes y Brythoniaid, rhan 2: Lladin a Saesneg",
         "library-giles-documents-writers-cxvi-cxxiv.html": "Awduron Groeg a Lladin am Brydain CXVI–CXXIV: Giles, 1847",
-        "library-giles-documents-writers-i-x.html": "Awduron Groeg a Lladin am Brydain I–X: ffynonellau Giles, 1847",
+        "library-giles-documents-writers-i-x.html": "Awduron Groeg a Lladin am Brydain I–XI: ffynonellau Giles, 1847",
         "library-giles-documents-writers-lix-lxxxiii.html": "Awduron Groeg a Lladin am Brydain LIX–LXXXIII: Giles, 1847",
         "library-giles-documents-writers-lxxxiv-cxv.html": "Awduron Groeg a Lladin am Brydain LXXXIV–CXV: Giles, 1847",
-        "library-giles-documents-writers-xii-xxviii.html": "Awduron Groeg a Lladin am Brydain XII–XXVIII: Giles, 1847",
-        "library-giles-documents-writers-xxx-liv.html": "Awduron Groeg a Lladin am Brydain XXX–LIV: Giles, 1847",
+        "library-giles-documents-writers-xii-xxviii.html": "Awduron Groeg a Lladin am Brydain XII–XXIX: Giles, 1847",
+        "library-giles-documents-writers-xxx-liv.html": "Awduron Groeg a Lladin am Brydain XXX–LVIII: Giles, 1847",
         "library-historie-cambria-dafydd-ap-llywelyn.html": "Dafydd ap Llywelyn a Llywelyn ap Gruffudd: Historie of Cambria",
         "library-historie-cambria-glamorgan.html": "Ennill Morgannwg a dyddiau Gruffudd ap Cynan: Historie of Cambria",
         "library-historie-cambria-gruffudd-ap-llywelyn.html": "O Ruffudd ap Llywelyn hyd Ruffudd ap Cynan: Historie of Cambria",
@@ -4516,3 +4517,13 @@ DC23Z = {"person-cynan.html": "Y bardd o Bwllheli a enillodd dair Coron a Chadai
          "person-cigfa.html": "Cigfa, gwraig Pryderi ac arglwyddes Arberth yn y Mabinogi: y niwl ar Orsedd Arberth, ei hymddiriedaeth ym Manawydan, Lloegr, a’r llygoden ar y crocbren."}
 assert all(len(v) <= 65 for v in list(T23Z.values()) + list(TC23Z.values()))
 T.update(T23Z); TC.update(TC23Z); D.update(D23Z); DC.update(DC23Z)
+
+# 23 Dec 2026 evening, searched-pages batch 15
+T24A = {"person-daniel-owen.html": "Daniel Owen: The Tailor of Mold and the Great Welsh Novelist"}
+TC24A = {}
+D24A = {"person-d-a-thomas.html": "D. A. Thomas, Viscount Rhondda (1856–1918): Aberdare coal owner, MP for Merthyr, builder of the Cambrian Combine and the Food Controller who brought in rationing.",
+        "person-daniel-owen.html": "Daniel Owen (1836–1895), the tailor of Mold and greatest Welsh novelist: the Argoed flood, Rhys Lewis, Enoc Huws, Gwen Tomos and his statue in Mold."}
+DC24A = {"person-d-a-thomas.html": "D. A. Thomas, Is-iarll Rhondda (1856–1918): perchennog glo o Aberdâr, AS Merthyr, adeiladydd y Cambrian Combine a’r Rheolwr Bwyd a ddaeth â dogni.",
+         "person-daniel-owen.html": "Daniel Owen (1836–1895), teiliwr yr Wyddgrug a’r nofelydd Cymraeg mwyaf: gorlif yr Argoed, Rhys Lewis, Enoc Huws, Gwen Tomos a’i gerflun yn yr Wyddgrug."}
+assert all(len(v) <= 65 for v in list(T24A.values()) + list(TC24A.values()))
+T.update(T24A); TC.update(TC24A); D.update(D24A); DC.update(DC24A)
