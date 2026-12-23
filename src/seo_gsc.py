@@ -4527,3 +4527,21 @@ DC24A = {"person-d-a-thomas.html": "D. A. Thomas, Is-iarll Rhondda (1856–1918)
          "person-daniel-owen.html": "Daniel Owen (1836–1895), teiliwr yr Wyddgrug a’r nofelydd Cymraeg mwyaf: gorlif yr Argoed, Rhys Lewis, Enoc Huws, Gwen Tomos a’i gerflun yn yr Wyddgrug."}
 assert all(len(v) <= 65 for v in list(T24A.values()) + list(TC24A.values()))
 T.update(T24A); TC.update(TC24A); D.update(D24A); DC.update(DC24A)
+# 23 Dec 2026 night, searched-pages batch 16 + titles from the 5 PM figures
+T24B = {"battle-gwerthrynion-castle-taken.html": "Gwerthrynion Castle Taken, 1202: The Welsh Burn Mortimer’s Castle",
+        "battle-cilcennin-the-night-attack.html": "Cilcennin, 1209: Rhys Ieuanc’s Night Attack on Maelgwn’s Army",
+        "event-a-bishop-of-the-britons-in-gaul.html": "Mansuetus, Bishop of the Britons, at the Council of Tours, AD 461",
+        "person-mary-dillwyn.html": "Mary Dillwyn: Wales’s First Woman Photographer",
+        "person-mark-williams-snooker.html": "Mark Williams, Snooker Player: Three-Time World Champion from Cwm",
+        "battle-the-siege-of-raglan.html": "The Siege of Raglan, 1646: The Marquess of Worcester’s Last Stand"}
+TC24B = {"battle-gwerthrynion-castle-taken.html": "Cipio castell Gwerthrynion 1202: llosgi castell Mortimer",
+         "battle-cilcennin-the-night-attack.html": "Cilcennin, 1209: ymosodiad nos Rhys Ieuanc ar fyddin Maelgwn",
+         "person-mary-dillwyn.html": "Mary Dillwyn: ffotograffydd benywaidd cyntaf Cymru"}
+D24B = {"battle-gwerthrynion-castle-taken.html": "In July 1202 the Welsh forced Roger Mortimer’s garrison at Gwerthrynion on the upper Wye to yield within a week and burned the castle to the ground.",
+        "battle-cilcennin-the-night-attack.html": "How the young grandsons of the Lord Rhys, Rhys Ieuanc and Owain, with 300 chosen men, routed their uncle Maelgwn’s great army by night at Cilcennin.",
+        "person-mary-dillwyn.html": "Mary Dillwyn of Penllergaer, Swansea, the first woman photographer in Wales, took the first photograph of a smile and the first of a snowman."}
+DC24B = {"battle-gwerthrynion-castle-taken.html": "Ym mis Gorffennaf 1202 gorfododd y Cymry warchodlu Roger Mortimer yng Ngwerthrynion ar Wy uchaf i ildio o fewn wythnos a llosgi’r castell i’r llawr.",
+         "battle-cilcennin-the-night-attack.html": "Sut y trechodd wyrion ifanc yr Arglwydd Rhys, Rhys Ieuanc ac Owain, gyda 300 o wŷr dethol, fyddin fawr eu hewythr Maelgwn liw nos yng Nghilcennin.",
+         "person-mary-dillwyn.html": "Mary Dillwyn o Benlle’r-gaer, Abertawe, ffotograffydd benywaidd cyntaf Cymru, a dynnodd y ffotograff cyntaf o wên a’r cyntaf o ddyn eira."}
+assert all(len(v) <= 65 for v in list(T24B.values()) + list(TC24B.values()))
+T.update(T24B); TC.update(TC24B); D.update(D24B); DC.update(DC24B)

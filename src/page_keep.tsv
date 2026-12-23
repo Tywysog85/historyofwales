@@ -95,7 +95,7 @@ cy/brwydrau/cefnllys-taken	5747	26	1	0	3	241	8	1	46	19
 cy/brwydrau/ceri	6362	31	1	0	3	261	8	1	38	28
 cy/brwydrau/cetill	7782	26	1	0	3	330	8	1	48	36
 cy/brwydrau/chester	3614	22	0	0	3	122	9	1	13	16
-cy/brwydrau/cilcennin-the-night-attack	3067	21	1	0	3	120	7	1	20	10
+cy/brwydrau/cilcennin-the-night-attack	7734	26	1	0	3	359	9	1	52	37
 cy/brwydrau/cilgerran-held-twice	2871	23	2	0	3	138	8	1	19	14
 cy/brwydrau/clynnog-fawr-raided	3728	22	1	0	3	140	7	1	19	16
 cy/brwydrau/coed-grwyne	3936	21	0	0	3	153	7	1	20	18
@@ -152,7 +152,7 @@ cy/brwydrau/gruffudds-revenge-in-ystrad-tywi	4199	21	1	0	3	171	7	1	31	14
 cy/brwydrau/gwaed-erw	3589	21	1	0	3	142	7	1	24	13
 cy/brwydrau/gwaith-dydd-sul-the-sunday-battle	4246	21	0	0	3	206	7	1	30	22
 cy/brwydrau/gwen-ystrad	3249	23	1	0	3	133	8	1	20	14
-cy/brwydrau/gwerthrynion-castle-taken	3506	21	1	0	3	153	7	1	23	14
+cy/brwydrau/gwerthrynion-castle-taken	9001	25	1	0	3	346	8	1	52	33
 cy/brwydrau/gweunytwl	4402	18	1	0	3	170	6	1	20	21
 cy/brwydrau/gwrgystu-and-llanrwst	6239	29	1	0	3	271	10	1	36	32
 cy/brwydrau/gwynedd-takes-meirionnydd	4439	22	0	0	3	151	8	1	23	14
@@ -237,7 +237,7 @@ cy/brwydrau/owain-lawgoch-on-guernsey	3113	21	1	0	3	123	8	1	22	11
 cy/brwydrau/owain-takes-carmarthen	6001	33	0	0	3	275	8	1	46	25
 cy/brwydrau/owain-takes-harlech-and-aberystwyth	8582	33	1	0	3	517	10	1	70	58
 cy/brwydrau/owains-banner-at-caernarfon	8170	30	1	0	4	439	7	1	55	53
-cy/brwydrau/painscastle	3226	28	1	0	4	127	11	1	22	11
+cy/brwydrau/painscastle	5732	31	1	0	4	256	13	1	41	23
 cy/brwydrau/pencader	6806	34	2	0	3	281	9	1	37	31
 cy/brwydrau/penmon-raided	4998	22	1	0	3	196	8	1	23	23
 cy/brwydrau/pentraeth	3827	21	1	0	3	146	9	1	19	17
@@ -357,7 +357,7 @@ cy/chwedlau/twm	5917	23	0	0	3	307	13	1	43	34
 cy/chwedlau/tylwyth	5756	24	0	0	4	222	12	1	31	23
 cy/digwyddiadau/18-poems	5797	36	0	0	4	278	14	1	47	27
 cy/digwyddiadau/a-bigger-senedd	3862	30	0	0	2	215	11	1	25	26
-cy/digwyddiadau/a-bishop-of-the-britons-in-gaul	4688	24	0	0	2	163	11	1	18	19
+cy/digwyddiadau/a-bishop-of-the-britons-in-gaul	6698	26	0	0	2	259	13	1	32	30
 cy/digwyddiadau/a-cabinet-that-meets-in-welsh	3098	28	0	0	2	117	10	1	16	12
 cy/digwyddiadau/a-fort-at-cardiff	7395	33	0	0	6	439	11	1	62	50
 cy/digwyddiadau/a-fortress-at-usk	4028	23	0	0	3	173	10	1	21	20
@@ -1263,6 +1263,7 @@ cy/lleoedd/barry-castle	4035	24	0	0	10	215	10	1	33	23
 cy/lleoedd/barry-training-college	5736	29	1	0	7	346	9	1	47	42
 cy/lleoedd/basingwerk	8473	37	0	0	10	644	9	1	74	87
 cy/lleoedd/beaumaris	12526	47	1	0	9	664	25	1	73	88
+cy/lleoedd/bedd-morris-and-the-stones-of-cwm-gwaun	8743	35	0	0	7	511	11	1	69	59
 cy/lleoedd/bedd-yr-afanc-and-mountain-tombs	6672	33	0	0	6	315	10	1	41	38
 cy/lleoedd/benton-castle	3330	24	0	0	10	138	10	1	30	9
 cy/lleoedd/bersham-ironworks	5109	28	0	0	4	342	11	1	56	33
@@ -1470,6 +1471,7 @@ cy/lleoedd/druids-circle-penmaenmawr	4165	24	0	0	7	218	9	1	36	19
 cy/lleoedd/drumau	3062	22	0	0	7	122	8	1	16	14
 cy/lleoedd/dryslwyn	6888	37	0	0	10	475	9	1	64	55
 cy/lleoedd/dyffryn-ardudwy-chambered-tomb	4491	25	0	0	6	246	9	1	37	24
+cy/lleoedd/dyffryn-circle-and-the-stones-of-puncheston	8682	33	0	0	7	506	10	1	62	59
 cy/lleoedd/dyfi-furnace	5475	42	0	0	4	287	11	1	47	28
 cy/lleoedd/dyserth-castle	7215	32	0	0	10	353	11	1	63	30
 cy/lleoedd/east-orchard-castle	6296	28	0	0	9	409	10	1	58	48
@@ -1609,7 +1611,7 @@ cy/lleoedd/monuments-of-llandrillo	7269	31	0	0	7	361	10	1	42	50
 cy/lleoedd/monuments-of-the-upper-conwy	7641	37	0	0	6	358	10	1	65	30
 cy/lleoedd/morfa-bychan-burial-chambers	6010	30	0	0	6	265	10	1	47	22
 cy/lleoedd/morgraig-castle	4069	23	0	0	10	197	9	1	32	19
-cy/lleoedd/moridunum	4302	31	0	0	5	173	12	1	17	24
+cy/lleoedd/moridunum	6242	32	0	0	5	252	14	1	29	32
 cy/lleoedd/morlais-castle	6101	32	0	0	9	290	10	1	53	26
 cy/lleoedd/mynydd-y-gaer	6310	43	0	0	7	205	19	1	33	20
 cy/lleoedd/nanhyfer	6177	45	0	0	7	285	16	1	28	40
@@ -1712,6 +1714,7 @@ cy/lleoedd/standing-stones-of-east-anglesey	8467	34	0	0	7	560	11	1	60	73
 cy/lleoedd/standing-stones-of-eifionydd	5795	31	0	0	7	321	10	1	39	39
 cy/lleoedd/standing-stones-of-glynllifon	7343	32	0	0	7	403	10	1	43	54
 cy/lleoedd/standing-stones-of-llanfechell	8003	31	0	0	7	420	11	1	52	48
+cy/lleoedd/standing-stones-of-maenclochog	8580	32	0	0	7	561	11	1	54	82
 cy/lleoedd/standing-stones-of-the-alaw	6901	35	0	0	7	371	11	1	56	38
 cy/lleoedd/stdavids	10279	66	0	0	7	492	41	1	56	63
 cy/lleoedd/stfagans	7036	54	0	0	4	277	31	1	25	40
@@ -2362,7 +2365,7 @@ cy/mabinogion/pwyll	3686	29	1	0	8	33	12	1	7	2
 cy/mabinogion/rhonabwy	5417	25	1	0	6	205	11	1	34	19
 cy/mabinogion/taliesin	5541	25	1	0	7	148	13	1	19	17
 cy/oesoedd/ancient	8483	42	0	0	6	284	85	1	28	36
-cy/oesoedd/britons	5811	66	0	0	7	19	112	1	1	3
+cy/oesoedd/britons	5895	66	0	0	7	19	115	1	1	3
 cy/oesoedd/glyndwr	16895	104	0	0	9	565	112	1	46	79
 cy/oesoedd/industrial	14864	220	0	0	6	132	259	1	13	17
 cy/oesoedd/kings	5512	85	0	0	7	0	108	1	0	0
@@ -3005,7 +3008,7 @@ cy/pobl/mark-hughes	3937	21	0	0	1	210	24	1	22	29
 cy/pobl/mark-williams-snooker	6453	34	0	0	1	396	18	1	51	46
 cy/pobl/martin-evans	3654	19	0	0	1	192	26	1	22	25
 cy/pobl/martyn-lloyd-jones	3011	21	2	0	1	85	15	1	21	4
-cy/pobl/mary-dillwyn	3667	23	0	0	1	177	16	1	27	19
+cy/pobl/mary-dillwyn	5838	23	0	0	1	309	18	1	55	29
 cy/pobl/mary-hopkin	6376	24	0	0	1	348	26	1	40	45
 cy/pobl/mary-jones	6086	41	1	0	3	223	29	1	37	22
 cy/pobl/math	4392	36	0	0	5	93	73	1	17	7
@@ -3627,6 +3630,7 @@ cy/testunau/hywel-rhuddlan	7382	25	0	24	4	256	7	1	41	23
 cy/testunau/iolo-goch-himself	6052	22	0	424	4	57	7	1	13	3
 cy/testunau/iolo-goch-ithel-llywelyn-goch	6216	26	0	384	3	161	6	1	35	11
 cy/testunau/iolo-goch-kings-captains	7553	24	0	668	4	78	7	1	16	5
+cy/testunau/iolo-goch-owain-tudur	7397	24	0	564	4	94	9	1	18	7
 cy/testunau/iolo-goch-owain-tudur	7342	24	0	564	4	84	9	1	18	5
 cy/testunau/iolo-goch-prayers	7599	23	0	594	4	72	7	1	16	4
 cy/testunau/iolo-goch-kings-captains	7190	19	0	668	4	72	7	1	14	5
@@ -3762,17 +3766,11 @@ cy/testunau/prester	4875	20	0	0	1	191	7	1	35	16
 cy/testunau/prif-gyfarch-taliesin	4857	22	0	245	2	137	11	1	13	19
 cy/testunau/prydydd-moch-arwyrain-llywelyn	7148	25	0	152	5	286	10	1	42	30
 cy/testunau/prydydd-moch-arwyrain-rhodri	5084	25	0	140	4	154	7	1	18	19
-cy/testunau/prydydd-moch-arwyrain-rhodri-2	1948	15	0	100	4	44	7	1	5	5
-cy/testunau/prydydd-moch-awdl-rhodri	7650	25	0	32	4	327	7	1	50	30
-cy/testunau/prydydd-moch-bygwth-dafydd	4644	25	0	140	4	120	7	1	16	13
-cy/testunau/prydydd-moch-bygwth-gruffudd	2017	15	0	92	4	44	7	1	5	5
-cy/testunau/prydydd-moch-canu-bychan	5002	24	0	120	5	145	7	1	18	17
-cy/testunau/prydydd-moch-arwyrain-rhodri	2243	15	0	140	4	44	7	1	5	5
 cy/testunau/prydydd-moch-arwyrain-rhodri-2	6072	24	0	100	4	224	7	1	25	28
 cy/testunau/prydydd-moch-awdl-rhodri	7650	25	0	32	4	327	7	1	50	30
-cy/testunau/prydydd-moch-bygwth-dafydd	2414	15	0	140	4	44	7	1	5	5
+cy/testunau/prydydd-moch-bygwth-dafydd	4644	25	0	140	4	120	7	1	16	13
 cy/testunau/prydydd-moch-bygwth-gruffudd	5890	24	0	92	4	234	7	1	25	31
-cy/testunau/prydydd-moch-canu-bychan	2304	15	0	120	5	53	7	1	6	6
+cy/testunau/prydydd-moch-canu-bychan	5002	24	0	120	5	145	7	1	18	17
 cy/testunau/prydydd-moch-canu-dafydd	4110	20	0	350	4	44	7	1	5	5
 cy/testunau/prydydd-moch-canu-i-dduw	3652	20	0	280	4	35	7	1	5	3
 cy/testunau/prydydd-moch-canu-mawr	4689	20	0	414	5	62	8	1	7	7
@@ -4145,7 +4143,7 @@ en/3d/pentre-ifan	304	1	0	0	0	0	2	1	0	0
 en/3d/strata-florida	321	1	0	0	0	0	2	1	0	0
 en/3d/sycharth	370	1	0	0	0	0	2	1	0	0
 en/ages/ancient	8622	42	0	0	6	292	85	1	29	37
-en/ages/britons	6173	66	0	0	7	19	112	1	1	3
+en/ages/britons	6261	66	0	0	7	19	115	1	1	3
 en/ages/glyndwr	18151	104	0	0	9	574	112	1	47	80
 en/ages/industrial	15093	220	0	0	6	132	259	1	13	17
 en/ages/kings	5791	85	0	0	7	0	108	1	0	0
@@ -4208,7 +4206,7 @@ en/battles/cefnllys-taken	6150	26	1	0	3	241	8	1	46	19
 en/battles/ceri	6787	31	1	0	3	261	8	1	38	28
 en/battles/cetill	8485	26	1	0	3	330	8	1	48	36
 en/battles/chester	3844	22	0	0	3	122	9	1	13	16
-en/battles/cilcennin-the-night-attack	3465	21	1	0	3	120	7	1	20	10
+en/battles/cilcennin-the-night-attack	8731	26	1	0	3	359	9	1	52	37
 en/battles/cilgerran-held-twice	3277	23	2	0	3	138	8	1	19	14
 en/battles/clynnog-fawr-raided	3968	22	1	0	3	140	7	1	19	16
 en/battles/coed-grwyne	4281	21	0	0	3	153	7	1	20	18
@@ -4265,7 +4263,7 @@ en/battles/gruffudds-revenge-in-ystrad-tywi	4615	21	1	0	3	171	7	1	31	14
 en/battles/gwaed-erw	3902	21	1	0	3	142	7	1	24	13
 en/battles/gwaith-dydd-sul-the-sunday-battle	4585	21	0	0	3	206	7	1	30	22
 en/battles/gwen-ystrad	3495	23	1	0	3	133	8	1	20	14
-en/battles/gwerthrynion-castle-taken	3848	21	1	0	3	153	7	1	23	14
+en/battles/gwerthrynion-castle-taken	10042	25	1	0	3	346	8	1	52	33
 en/battles/gweunytwl	4796	18	1	0	3	170	6	1	20	21
 en/battles/gwrgystu-and-llanrwst	6903	29	1	0	3	271	10	1	36	32
 en/battles/gwynedd-takes-meirionnydd	4878	22	0	0	3	151	8	1	23	14
@@ -4350,7 +4348,7 @@ en/battles/owain-lawgoch-on-guernsey	3291	21	1	0	3	123	8	1	22	11
 en/battles/owain-takes-carmarthen	6314	33	0	0	3	275	8	1	46	25
 en/battles/owain-takes-harlech-and-aberystwyth	8807	33	1	0	3	517	10	1	70	58
 en/battles/owains-banner-at-caernarfon	8611	30	1	0	4	439	7	1	55	53
-en/battles/painscastle	3486	28	1	0	4	127	11	1	22	11
+en/battles/painscastle	6160	31	1	0	4	256	13	1	41	23
 en/battles/pencader	7256	34	2	0	3	281	9	1	37	31
 en/battles/penmon-raided	5339	22	1	0	3	196	8	1	23	23
 en/battles/pentraeth	4140	21	1	0	3	146	9	1	19	17
@@ -4492,7 +4490,7 @@ en/books/white	6312	30	0	0	8	220	9	1	30	25
 en/books/yny	4992	29	0	0	8	215	7	1	38	20
 en/events/18-poems	5803	36	0	0	4	278	14	1	47	27
 en/events/a-bigger-senedd	3845	30	0	0	2	215	11	1	25	26
-en/events/a-bishop-of-the-britons-in-gaul	5083	24	0	0	2	163	11	1	18	19
+en/events/a-bishop-of-the-britons-in-gaul	7250	26	0	0	2	259	13	1	32	30
 en/events/a-cabinet-that-meets-in-welsh	3193	28	0	0	2	117	10	1	16	12
 en/events/a-fort-at-cardiff	7602	33	0	0	6	439	11	1	62	50
 en/events/a-fortress-at-usk	4322	23	0	0	3	173	10	1	21	20
@@ -6533,7 +6531,7 @@ en/people/mark-hughes	3954	21	0	0	1	210	24	1	22	29
 en/people/mark-williams-snooker	6367	34	0	0	1	396	18	1	51	46
 en/people/martin-evans	3789	19	0	0	1	192	26	1	22	25
 en/people/martyn-lloyd-jones	3186	21	2	0	1	85	15	1	21	4
-en/people/mary-dillwyn	3820	23	0	0	1	177	16	1	27	19
+en/people/mary-dillwyn	6098	23	0	0	1	309	18	1	55	29
 en/people/mary-hopkin	6524	24	0	0	1	348	26	1	40	45
 en/people/mary-jones	6249	41	1	0	3	223	29	1	37	22
 en/people/math	4788	36	0	0	5	93	73	1	17	7
@@ -6890,6 +6888,7 @@ en/places/barry-castle	4331	24	0	0	10	215	10	1	33	23
 en/places/barry-training-college	6082	29	1	0	7	346	9	1	47	42
 en/places/basingwerk	8763	37	0	0	10	644	9	1	74	87
 en/places/beaumaris	13193	47	1	0	9	664	25	1	73	88
+en/places/bedd-morris-and-the-stones-of-cwm-gwaun	8782	35	0	0	7	511	11	1	69	59
 en/places/bedd-yr-afanc-and-mountain-tombs	6857	33	0	0	6	315	10	1	41	38
 en/places/benton-castle	3536	24	0	0	10	138	10	1	30	9
 en/places/bersham-ironworks	5244	28	0	0	4	342	11	1	56	33
@@ -7097,6 +7096,7 @@ en/places/druids-circle-penmaenmawr	4277	24	0	0	7	218	9	1	36	19
 en/places/drumau	3205	22	0	0	7	122	8	1	16	14
 en/places/dryslwyn	7301	37	0	0	10	475	9	1	64	55
 en/places/dyffryn-ardudwy-chambered-tomb	4628	25	0	0	6	246	9	1	37	24
+en/places/dyffryn-circle-and-the-stones-of-puncheston	8825	33	0	0	7	509	10	1	63	59
 en/places/dyfi-furnace	5531	42	0	0	4	287	11	1	47	28
 en/places/dyserth-castle	7628	32	0	0	10	353	11	1	63	30
 en/places/east-orchard-castle	6633	28	0	0	9	409	10	1	58	48
@@ -7236,7 +7236,7 @@ en/places/monuments-of-llandrillo	7276	31	0	0	7	361	10	1	42	50
 en/places/monuments-of-the-upper-conwy	7734	37	0	0	6	358	10	1	65	30
 en/places/morfa-bychan-burial-chambers	6112	30	0	0	6	265	10	1	47	22
 en/places/morgraig-castle	4271	23	0	0	10	197	9	1	32	19
-en/places/moridunum	4538	31	0	0	5	173	12	1	17	24
+en/places/moridunum	6743	32	0	0	5	252	14	1	29	32
 en/places/morlais-castle	6361	32	0	0	9	290	10	1	53	26
 en/places/mynydd-y-gaer	6882	43	0	0	7	205	19	1	33	20
 en/places/nanhyfer	6531	45	0	0	7	285	16	1	28	40
@@ -7339,6 +7339,7 @@ en/places/standing-stones-of-east-anglesey	8459	34	0	0	7	560	11	1	60	73
 en/places/standing-stones-of-eifionydd	5933	31	0	0	7	321	10	1	39	39
 en/places/standing-stones-of-glynllifon	7487	32	0	0	7	403	10	1	43	54
 en/places/standing-stones-of-llanfechell	8013	31	0	0	7	420	11	1	52	48
+en/places/standing-stones-of-maenclochog	8596	32	0	0	7	561	11	1	54	82
 en/places/standing-stones-of-the-alaw	7037	35	0	0	7	371	11	1	56	38
 en/places/stdavids	10841	66	0	0	7	492	41	1	56	63
 en/places/stfagans	7334	54	0	0	4	277	31	1	25	40
@@ -7728,6 +7729,7 @@ en/texts/hywel-rhuddlan	7786	25	0	24	4	256	7	1	41	23
 en/texts/iolo-goch-himself	6449	22	0	424	4	57	7	1	13	3
 en/texts/iolo-goch-ithel-llywelyn-goch	6685	26	0	384	3	161	6	1	35	11
 en/texts/iolo-goch-kings-captains	8046	24	0	668	4	78	7	1	16	5
+en/texts/iolo-goch-owain-tudur	8024	24	0	564	4	94	9	1	18	7
 en/texts/iolo-goch-owain-tudur	7968	24	0	564	4	84	9	1	18	5
 en/texts/iolo-goch-prayers	8108	23	0	594	4	72	7	1	16	4
 en/texts/iolo-goch-kings-captains	7664	19	0	668	4	72	7	1	14	5
@@ -7863,17 +7865,11 @@ en/texts/prester	5620	20	0	0	1	191	7	1	35	16
 en/texts/prif-gyfarch-taliesin	4977	22	0	245	2	137	11	1	13	19
 en/texts/prydydd-moch-arwyrain-llywelyn	7734	25	0	152	5	286	10	1	42	30
 en/texts/prydydd-moch-arwyrain-rhodri	5317	25	0	140	4	154	7	1	18	19
-en/texts/prydydd-moch-arwyrain-rhodri-2	2066	15	0	100	4	44	7	1	5	5
-en/texts/prydydd-moch-awdl-rhodri	8430	25	0	32	4	327	7	1	50	30
-en/texts/prydydd-moch-bygwth-dafydd	4922	25	0	140	4	120	7	1	16	13
-en/texts/prydydd-moch-bygwth-gruffudd	2133	15	0	92	4	44	7	1	5	5
-en/texts/prydydd-moch-canu-bychan	5250	24	0	120	5	145	7	1	18	17
-en/texts/prydydd-moch-arwyrain-rhodri	2361	15	0	140	4	44	7	1	5	5
 en/texts/prydydd-moch-arwyrain-rhodri-2	6646	24	0	100	4	224	7	1	25	28
 en/texts/prydydd-moch-awdl-rhodri	8430	25	0	32	4	327	7	1	50	30
-en/texts/prydydd-moch-bygwth-dafydd	2531	15	0	140	4	44	7	1	5	5
+en/texts/prydydd-moch-bygwth-dafydd	4922	25	0	140	4	120	7	1	16	13
 en/texts/prydydd-moch-bygwth-gruffudd	6212	24	0	92	4	234	7	1	25	31
-en/texts/prydydd-moch-canu-bychan	2418	15	0	120	5	53	7	1	6	6
+en/texts/prydydd-moch-canu-bychan	5250	24	0	120	5	145	7	1	18	17
 en/texts/prydydd-moch-canu-dafydd	4226	20	0	350	4	44	7	1	5	5
 en/texts/prydydd-moch-canu-i-dduw	3827	20	0	280	4	35	7	1	5	3
 en/texts/prydydd-moch-canu-mawr	4828	20	0	414	5	62	8	1	7	7
