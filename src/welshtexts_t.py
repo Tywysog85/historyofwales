@@ -76,7 +76,7 @@ _WHO = {
                 "the bounds of Gwynedd east to the Dee, and in 1165 he led the princes of Wales against Henry II, whose great army was "
                 "turned back in the Berwyn. He was buried at Bangor." + _L + "[[cite:gt-dwb-owain]]",
                 "Roedd Owain Gwynedd, mab Gruffudd ap Cynan, yn frenin Gwynedd o 1137 hyd ei farw ym mis Tachwedd 1170. Estynnodd "
-                "ffiniau Gwynedd tua’r dwyrain hyd Ddyfrdwy, ac yn 1165 arweiniodd dywysogion Cymru yn erbyn Harri II, y troes ei "
+                "ffiniau Gwynedd tua’r dwyrain hyd Ddyfrdwy, ac yn 1165 arweiniodd dywysogion Cymru yn erbyn Harri II, y trowyd ei "
                 "fyddin fawr yn ôl yn y Berwyn. Fe’i claddwyd ym Mangor." + _L + "[[cite:gt-dwb-owain]]"),
     "rhys": _w("Rhys ap Gruffudd, the Lord Rhys, ruled Deheubarth from 1155 until his death in 1197. He won back Ceredigion and Ystrad "
                "Tywi, held his court at Dinefwr and Cardigan, and in 1176 held a great gathering of poets and musicians at Cardigan "

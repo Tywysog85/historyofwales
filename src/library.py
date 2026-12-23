@@ -710,7 +710,7 @@ BOOKS = [
     # made by tools/library/make_myvyrian.py, then tools/library/vote_slips.py (see SKILLS.md)
     dict(id="myvyrian-archaiology", en="The Myvyrian Archaiology of Wales", cy="The Myvyrian Archaiology of Wales", era="medieval",
          date="c. 550–1400, printed 1801–1807", dateCy="tua 550–1400, argraffwyd 1801–1807", welshOnly=True,
-         welshIn=("the Welsh of 1870", "Cymraeg 1870"),
+         welshIn=("the Cymraeg of 1870", "Cymraeg 1870"),
          headEn="The Myvyrian Archaiology of Wales: a Reading Edition", headCy="The Myvyrian Archaiology of Wales: Argraffiad i’w Ddarllen",
          shortEn="Myvyrian Archaiology", shortCy="Myvyrian Archaiology",
          coverEn="All the poetry (Division I), the histories and chronicles (Division II) and the wisdom literature and the laws of Hywel Dda (Division III) are here in the Welsh of 1870, with Aneurin Owen’s English of the laws and my English introductions. Still to come: English translations of the rest of the Welsh. Left out on purpose: the editors’ variant readings at the foot of the pages and their notes on the two Bruts (pp. 555–601), and the pages on harp music (pp. 1071 onwards), which are musical notation.",
@@ -790,7 +790,7 @@ def words_label(b, c):
     if not (o and n) or b.get("englishOnly"):
         return bi(f"{w:,} words", f"{w:,} o eiriau")
     la = (c.get("lang") or ("la" if b.get("latinOnly") or b.get("orig", ("Welsh",))[0] == "Latin" else "cy")) == "la"
-    oe, oc = ("Latin", "Lladin") if la else ("Cymraeg", "Cymraeg")
+    oe, oc = ("Latin", "Lladin") if la else ("Cymraeg", "Gymraeg")
     return bi(f"{w:,} words: {o:,} in {oe}, {n:,} in English", f"{w:,} o eiriau: {o:,} yn {oc}, {n:,} yn Saesneg")
 
 

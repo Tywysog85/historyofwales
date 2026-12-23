@@ -3,7 +3,7 @@ Rhahawd's awdl to Gruffudd ap Llywelyn and Gwernen ap Clyddno's englynion, in fu
 
 Ifan (17 November 2026): every old Welsh poem up to 1282 on its own page, Welsh in full with a long bilingual guide on
 what it says and who it was for. This part gives the poems printed in the Myvyrian after Phylip Brydydd: Y Prydydd
-Bychan's elegies and englynion for the lords of Deheubarth, the grandsons and great-grandsons of the Lord Rhys, and his
+Bychan's elegies and englynion for the lords of Deheubarth, the sons, grandsons and great-grandsons of the Lord Rhys, and his
 englynion to Owain Goch of Gwynedd; then Einion ap Madog's awdl and Gwernen's englynion, printed after them. Y Prydydd
 Bychan's elegy for Madog has no heading of its own in the Myvyrian, only the poet's name, so it is split from the elegy
 for Rhys ap Llywelyn above it. His englynion for Goronwy ab Ednyfed survive only as broken words ('Englynion ar goll')
@@ -107,12 +107,12 @@ _WHO = {
 
 _POETS = {
     "pb": ("Y Prydydd Bychan", "Y Prydydd Bychan",
-           "Y Prydydd Bychan, ‘the little poet’, sang between about 1220 and 1270 in Deheubarth, for the grandsons and "
+           "Y Prydydd Bychan, ‘the little poet’, sang between about 1220 and 1270 in Deheubarth, for the sons, grandsons and "
            "great-grandsons of the Lord Rhys and the men of their courts: Rhys Ieuanc, Owain ap Gruffudd and his son Maredudd, "
            "Rhys Gryg and Morgan ap Rhys. The heading of one of his poems calls him ‘o Deheubarth’, of Deheubarth, when he "
            "sang to Owain Goch of Gwynedd. Most of his work is elegy, in chains of englynion, each one taking up the last word "
            "of the one before." + _C,
-           "Canai’r Prydydd Bychan rhwng tua 1220 a 1270 yn y Deheubarth, i wyrion a gorwyrion yr Arglwydd Rhys a gwŷr eu "
+           "Canai’r Prydydd Bychan rhwng tua 1220 a 1270 yn y Deheubarth, i feibion, wyrion a gorwyrion yr Arglwydd Rhys a gwŷr eu "
            "llysoedd: Rhys Ieuanc, Owain ap Gruffudd a’i fab Maredudd, Rhys Gryg a Morgan ap Rhys. Mae pennawd un o’i gerddi "
            "yn ei alw’n fardd o Ddeheubarth pan ganodd i Owain Goch o Wynedd. Marwnadau yw’r rhan fwyaf o’i waith, mewn "
            "cadwyni o englynion, pob un yn codi gair olaf yr un o’i flaen." + _C),
@@ -320,7 +320,7 @@ _P = {
         "Bardd o’r de’n moli Owain Goch o Wynedd: mab Gruffudd, o nerth meibion Beli, eryr Môn ac Eryri.",
         "‘Gwynet kein reuet’, fair Gwynedd, the englynion begin, with the son of Gruffudd, ‘Mab gruffut’, a hawk in his armour in battle, the joy of the middle land. ‘Gwledic gwychyr hydric gwychnaws yw ywein’, Owain is a fierce, brave and noble lord, of the line of kings, ‘O lin breyennin’, a fortress of a hawk, a Welshman.",
         "‘Gwynet kein reuet cann rad nyth arllut / Mab gruffut mawrvut mad’, mae’r englynion yn dechrau: ‘Gorvlwng walch yg calch yg cad’. ‘Gwledic gwychyr hydric gwychnaws yw ywein’, ‘O lin breyennin trin traws’, yn ‘terwynwalch gymro’.",
-        "The poet gives Owain the might of the sons of Beli, ‘Angert ueibyon beli’, the old kings of Britain, and the eagles of Môn and Eryri, ‘Mon eryron eryri’. He is brave in arms while still young, ‘Drud yn arueu yn yeuanc’, a terror to the French, the Normans; he is ‘Gwawr llundein’, the hero of London, a lion in the fray, and the chain closes on his strength: ‘Hyder gwendud ner gwendyd’.",
+        "The poet gives Owain the might of the sons of Beli, ‘Angert ueibyon beli’, the old kings of Britain, and the eagles of Môn and Eryri, ‘Mon eryron eryri’. He is brave in arms while still young, ‘Drud yn arueu yn yeuanc’, a terror to the French, the Normans; he is ‘Gwawr llundein’, the hero of London, a lion in the fray, and the chain closes on him as the trust and lord of Gwynedd: ‘Hyder gwendud ner gwendyd’.",
         "Mae’r bardd yn rhoi i Owain ‘Angert ueibyon beli’ a ‘Mon eryron eryri’. Mae’n ‘Drud yn arueu yn yeuanc’, yn ‘Dreic llys fraw drwc ar lles franc’; mae’n ‘Gwawr llundein llew yg gryd’, ac mae’r gadwyn yn cau: ‘Hyder gwendud ner gwendyd’.",
         ["llywelyn-ap-gruffudd", "gruffudd-ap-llywelyn-fawr"], "g:place-dolbadarn"),
     "einion-ap-madog-gruffudd": ("Einion ap Madog ap Rhahawd’s awdl to Gruffudd ap Llywelyn", "Awdl Einion ap Madog ap Rhahawd i Ruffudd ap Llywelyn", "em",
