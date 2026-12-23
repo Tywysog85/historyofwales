@@ -4357,7 +4357,7 @@ def game_page(path, kind, era, title_en, title_cy, sub_en, sub_cy, art, desc, wi
     if kind == "map":   # a town with a history page of its own gets "Read about it" too (review list 6, no. 119)
         data["TWL"] = {r["en"]: TOWNP.href(r) for r in TOWNP.pages_rows()}
     main = (hero(era, f'<a href="index.html">{SITE}</a> / <a href="play.html">{bi("Play", "Chwarae")}</a>', "book", "Play", "Chwarae", title_en, title_cy, sub_en, sub_cy, art=art)
-            + f'<section class="game-sec"><div class="wrap narrow"><div class="g-root" id="g-root" data-game="{kind}"><noscript>This game needs JavaScript.</noscript></div>'
+            + f'<section class="game-sec"><div class="wrap narrow"><div class="g-root" id="g-root" data-game="{kind}"><noscript><p>{bi("This game needs JavaScript. Without it, read on in", "Mae angen JavaScript ar y gêm hon. Hebddo, darllenwch ymlaen yn")} <a href="timeline.html">{bi("the Timeline", "y Llinell Amser")}</a>, <a href="kings.html">{bi("the kings and princes", "y brenhinoedd a’r tywysogion")}</a>, <a href="questions.html">{bi("Quick Answers", "Atebion Cyflym")}</a> {bi("or", "neu")} <a href="browse.html">{bi("every page, A to Z", "bob tudalen, A i Y")}</a>.</p></noscript></div>'  # bilingual, with useful links (review list 9, no. 218)
               f'<p class="more-row"><a class="btn" href="play.html">← {bi("All games", "Pob gêm")}</a>'
               + (f' <a class="btn solid" href="family-history.html">{bi("Trace your own Welsh family", "Olrhain eich teulu Cymreig eich hun")} →</a>' if kind == "names" else "")
               + '</p></div></section>')
@@ -4458,6 +4458,12 @@ def _pic_clue(q):
     x = q.get("x") or ["", ""]
     if x[0] and not WQ._leaks(en, *x) and not WQ._leaks(cy, *x):
         return [f"A photograph of the place to name. Clue: {x[0]}", f"Llun o’r lle i’w enwi. Cliw: {x[1]}"]
+    # (review list 9, no. 214) the description would give the answer away: the kind of place and its part of Wales instead,
+    # from the site's own place data (found by the question's link, or by the answer's name if the link was dropped)
+    pid = (q.get("l") or "").split("#")[0][6:-5] if (q.get("l") or "").startswith("place-") else ""
+    pl = PLACE_BY_ID.get(pid) or next((p for p in D.PLACES if p["en"] == en), None)
+    if pl:
+        return WQ.region_clue(pl)
     kind = WQ._kind(en)
     return [f"A photograph of the place to name: a {kind.lower()} in Wales." if kind else "A photograph of the place to name, somewhere in Wales.",
             "Llun o’r lle i’w enwi, rhywle yng Nghymru."]
@@ -4516,7 +4522,7 @@ def journey_page():
     ]
     main = (hero("kings", f'<a href="index.html">{SITE}</a>', "crown", "Your journey", "Eich taith", "Your journey through Welsh history", "Eich taith drwy hanes Cymru",
                  "Track your progress across the pages listed here: the ages, people, places, stories and legends. Each one you read is ticked off. Selected people, places and legends are cards to collect in sets, and games earn badges. This page keeps your reading progress and collected cards on this device.", "Dilynwch eich cynnydd ar draws y tudalennau a restrir yma: yr oesoedd, y bobl, y lleoedd, y straeon a’r chwedlau. Caiff pob un a ddarllenwch ei thicio. Mae pobl, lleoedd a chwedlau dethol yn gardiau i’w casglu mewn setiau, ac mae gemau’n ennill bathodynnau. Mae’r dudalen hon yn cadw eich cynnydd darllen a’ch cardiau ar y ddyfais hon.", art="sword")
-            + f'<section><div class="wrap"><div id="journey-root"><noscript>Your journey needs JavaScript.</noscript></div></div></section>' + cards_section())
+            + f'<section><div class="wrap"><div id="journey-root"><noscript><p>{bi("Your journey needs JavaScript: it is kept in this browser. Without it, read on in", "Mae angen JavaScript ar eich taith: fe’i cedwir yn y porwr hwn. Hebddo, darllenwch ymlaen yn")} <a href="timeline.html">{bi("the Timeline", "y Llinell Amser")}</a>, <a href="kings.html">{bi("the kings and princes", "y brenhinoedd a’r tywysogion")}</a>, <a href="questions.html">{bi("Quick Answers", "Atebion Cyflym")}</a> {bi("or", "neu")} <a href="browse.html">{bi("every page, A to Z", "bob tudalen, A i Y")}</a>.</p></noscript></div></div></section>' + cards_section())  # bilingual noscript with links (review list 9, no. 218)
     extra = f'<script>var JOURNEY={json.dumps(groups, ensure_ascii=False, separators=(",", ":"))};</script>\n'
     return page("journey.html", "Your journey · History of Wales", "Track the pages you have visited and the badges you have earned on History of Wales.", main, era="kings", og_type="website", extra=extra)
 
@@ -5718,7 +5724,7 @@ def welsh_page():
                  f'<ul class="phr{" nums" if sid in ("numbers", "days") else ""}">{lis}</ul></div>')
     # a Hear button beside each example word that has a real recording (review list 8, no. 186)
     letters = "".join(f'<div><b lang="cy">{e(l)}</b><p><span>{bi(en, cy)}</span><em>{bi("as in", "fel yn")} <i lang="cy">{e(ex)}</i>'
-                      f'{hear_btn(ex, ex) if _audio_slug(ex) in AUDIO_FILES else ""}</em></p></div>' for l, en, cy, ex in CYM.LETTERS)
+                      f'{hear_btn(ex, CYM.say_of(ex)) if _audio_slug(ex) in AUDIO_FILES else ""}</em></p></div>' for l, en, cy, ex in CYM.LETTERS)  # the word's sound-it-out guide, not its spelling (review list 9, no. 222)
     credits = ""
     if CYM.AUDIO_CREDITS:
         credits = "<p>" + bi("Recordings:", "Recordiadau:") + " " + "; ".join(f'{e(f)}: <a href="{e(u)}">{e(who)}</a>, {e(lic)}' for f, (who, lic, u) in CYM.AUDIO_CREDITS.items()) + "</p>"
