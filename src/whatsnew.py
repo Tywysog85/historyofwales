@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-23", "Tre-Wallter Llwyd, Trellyffaint and Ffyst Samson", "Tre-Wallter Llwyd, Trellyffaint a Ffyst Samson",
+     "More Monuments of Wales from north Pembrokeshire: the great capstone of Tre-Wallter Llwyd and the tombs of Mathry, the cup-marked stones of Trellyffaint and Tre-Fael near Nevern, and Ffyst Samson with the standing stones of Pencaer.",
+     "Rhagor o Henebion Cymru o ogledd Sir Benfro: maen capan mawr Tre-Wallter Llwyd a beddrodau Mathri, meini nodau cwpan Trellyffaint a Thre-Fael ger Nanhyfer, a Ffyst Samson gyda meini hirion Pen-caer.",
+     "place-tre-wallter-llwyd-and-the-tombs-of-mathry.html"),
     ("2026-12-23", "Bedd yr Afanc, the Tombs of Dewisland and the Devil’s Quoit", "Bedd yr Afanc, Beddrodau Pebidiog a Choetan y Diafol",
      "More Monuments of Wales from Pembrokeshire: Bedd yr Afanc and the Mountain burial chamber below Mynydd Preseli, five tombs of Dewisland round Solva and St Davids, and the Devil’s Quoit, Kingston, Burton and the Long Stone along the Milford Haven waterway.",
      "Rhagor o Henebion Cymru o Sir Benfro: Bedd yr Afanc a siambr gladdu Mountain islaw Mynydd Preseli, pum beddrod Pebidiog o gwmpas Solfach a Thyddewi, a Choetan y Diafol, Kingston, Burton a’r Maen Hir ar hyd dyfrffordd Aberdaugleddau.",
