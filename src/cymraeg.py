@@ -562,5 +562,23 @@ LETTERS = [
  ("si", "Before a vowel, like sh in shop", "O flaen llafariad, fel sh yn shop", "siarad"),
 ]
 
+# (review list 9, no. 222) a sound-it-out guide for letter examples that are not in WORDS or PHRASES
+LETTER_SAY = {"siarad": "SHAR-ad"}
+
+
+def say_of(word):
+    """The sound-it-out guide for a Welsh word ("castell" -> "KAS-tehl"): from WORDS, then PHRASES, then LETTER_SAY;
+    the word itself only if none is known (review list 9, no. 222)."""
+    k = word.lower()
+    for w in WORDS:
+        if w[0].lower() == k:
+            return w[2]
+    for sec in PHRASES:
+        for cy, say, _en in sec[5]:
+            if cy.lower() == k:
+                return say
+    return LETTER_SAY.get(k, word)
+
+
 # Credits for freely licensed recordings in src/static/audio: file name -> (speaker, licence, source URL)
 AUDIO_CREDITS = {}

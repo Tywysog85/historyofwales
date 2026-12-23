@@ -8,7 +8,7 @@
   var norm = function (s) { return String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[’']/g, "").replace(/-/g, " "); };
   var plain = function (s) { return norm(s).replace(/[^a-z0-9 ]+/g, " ").replace(/\s+/g, " ").trim(); };
   /* Old English spellings and English names, so "Llewellyn", "Glendower" or "Caernarvon" still find the page. Each word also keeps itself. */
-  var ALIAS = { llewellyn: "llywelyn", llewelyn: "llywelyn", llewelin: "llywelyn", llywellyn: "llywelyn", llewellin: "llywelyn", glendower: "glyndwr", glendwr: "glyndwr", owen: "owain",
+  var ALIAS = { ririd: "rhirid", rhiryd: "rhirid", blaidd: "flaidd", vlaidd: "flaidd", llewellyn: "llywelyn", llewelyn: "llywelyn", llewelin: "llywelyn", llywellyn: "llywelyn", llewellin: "llywelyn", glendower: "glyndwr", glendwr: "glyndwr", owen: "owain",
     howel: "hywel", howell: "hywel", hoel: "hywel", griffith: "gruffudd", griffiths: "gruffudd", gruffydd: "gruffudd", gruffyd: "gruffudd", griffin: "gruffudd", rees: "rhys", rice: "rhys", reese: "rhys",
     cadwallader: "cadwaladr", caradoc: "caradog", caractacus: "caradog caratacus", caratacus: "caradog", maximus: "macsen", merlin: "myrddin", gerald: "gerallt", giraldus: "gerallt", david: "dewi", davids: "dewi tyddewi",
     henry: "harri", tudor: "tudur", great: "fawr mawr", good: "dda", taffy: "dewi", boudicca: "buddug", boadicea: "buddug", vortigern: "gwrtheyrn", cunedda: "cunedda",
@@ -285,7 +285,8 @@
   function recent() { try { var r = JSON.parse(localStorage.getItem(RECENT) || "[]"); return Array.isArray(r) ? r : []; } catch (e) { return []; } }
   /* Remember this page (address and title, on this device only) so it can be offered next time search opens. */
   (function () {
-    var p = location.pathname, t = String(document.title || "").split(" · ")[0].trim();
+    /* only the site's own name at the very end is taken off; the rest of the title stays, " · " and all (review list 9, no. 227) */
+    var p = location.pathname, t = String(document.title || "").replace(/\s*·\s*(History of Wales|Hanes Cymru)\s*$/, "").trim();
     if (!t || p === "/" || p === "/cy/" || /^\/(cy\/)?(index\.html)?$/.test(p) || /^(Page not found|Heb ddod o hyd)/.test(t) || !document.querySelector("h1")) return;
     var r = recent().filter(function (x) { return x && x.p !== p; });
     r.unshift({ p: p, t: t });
@@ -446,7 +447,9 @@
          if (ev.target === box || ev.target.closest(".sx-close")) close(); else if (ev.target.closest(".sx-list a")) { logQ(); setTimeout(close, 0); } });
       /* Keep keyboard focus inside the search box while it is open: Tab and Shift+Tab go round its own controls. */
       box.addEventListener("keydown", function (ev) {
-        if (ev.key === "Escape") { ev.preventDefault(); close(); return; }
+        /* Escape closes only the top window, search, and focus goes back to where it was; it goes no further, so a chapter or the
+           Menu underneath stays open until a second Escape (review list 9, 2nd list no. 11) */
+        if (ev.key === "Escape") { ev.preventDefault(); ev.stopPropagation(); close(); return; }
         if (ev.key !== "Tab") return;
         var t = tabbables(); if (!t.length) return;
         var i = t.indexOf(document.activeElement);
