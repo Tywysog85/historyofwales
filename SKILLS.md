@@ -84,6 +84,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 Added 23 Dec (cartoons pages):
 - Writing a page as (English, Cymraeg) pairs, `_T = [(en, cy), …]` then `P_EN`/`P_CY` from it, keeps the two languages level (`src/lr_jerry_the_tyke.py`).
 - Wikimedia answers the cloud with 429 and `tools/fetch_photos.py` then keeps a 330 px copy: send photos to the PC (`tools/pc_jobs.json`, `photos`, with `git add -f tools/photos_wanted.txt`) and check the sizes that come back.
+- The PC `photos` job builds the site first, so a new `c:` page-top picture needs its `EXTRA` entry in `src/pictures.py` before you push the request; `FETCHING_PHOTOS=1` in the cloud lets a trial build finish while the pictures are still coming.
 
 - **Sycharth swap, 23 Dec evening** (138 MB, 7 parts): `recon_test_copy.py` and `recon_poster.js` now work on his viewer unaided. Before a swap, list his `name/label/text` strings and map words against `tools/recon_cy/<id>.json`; open the test copy with `?cy#cy` to read the Welsh notes, map and gate button.
 
