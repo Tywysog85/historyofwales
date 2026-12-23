@@ -58,7 +58,7 @@ CITES["b3m-wg-history"] = dict(
           "Battalion was formed in 1939 and fought at Boulogne in 1940; the 1st Battalion (infantry) and 2nd Battalion (armoured) of the "
           "Guards Armoured Division were the first troops to re-enter Brussels on 3 September 1944 after an advance of 100 miles in one "
           "day, ‘an armoured dash unequalled for speed in this or any other war’; the 2009 tour in Afghanistan, Operation Herrick 10, saw "
-          "the regiment’s most intense fighting since the Second World War and the loss of its commanding officer, Lieutenant Colonel "
+          "some of the regiment’s most intense fighting since the Second World War and the loss of its commanding officer, Lieutenant Colonel "
           "Rupert Thorneloe, the first British Army battalion commander killed in action since 1982.",
           "Codwyd y Gwarchodlu Cymreig ar 26 Chwefror 1915 a buont ar Warchodlu’r Brenin am y tro cyntaf ar Ddydd Gŵyl Dewi 1915; ffurfiwyd "
           "yr 2il Fataliwn ym 1939 a bu’n ymladd yn Boulogne ym 1940; y Bataliwn 1af (troedfilwyr) a’r 2il Fataliwn (arfog) yn Adran Arfog "

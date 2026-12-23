@@ -20,7 +20,7 @@ permissions:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 75
     steps:
       - uses: actions/checkout@v7
         with:
@@ -30,6 +30,8 @@ jobs:
           python-version: "3.12"
       - run: pip install pillow
       - name: Build main as the publish does
+        id: build
+        timeout-minutes: 40   # under the job's limit, so the alert below can still be left
         run: python3 build.py > build.log 2>&1 || (tail -40 build.log; exit 1)
         env:
           CARDS: "0"   # share pictures only change the page head, which is not compared
@@ -41,16 +43,28 @@ jobs:
           LEADERBOARD_URL: https://historyofwales-quiz.historyofwales.workers.dev
       - name: Compare every page with the live site
         id: compare
+        timeout-minutes: 25
         shell: bash  # with pipefail, so a missing page still fails this step through tee
         run: python3 tools/live_check.py _site https://historyofwales.cymru 2>&1 | tee live-check.log
       # The only way a problem reaches Ifan: in chat, through the pc-alerts branch (never an email or issue).
       # Every kind of defect, not only "missing" (audit 21 Dec 2026): tools/live_check.py writes them to live-alerts.txt.
-      - name: Leave an alert for the chat if a page is missing or broken
-        if: failure() && steps.compare.outcome == 'failure'
+      # A check that could not run (the build stopped, ran out of time, or the set-up failed) is told apart from a check that
+      # ran and found something wrong on the site (Ifan's list, 23 Dec 2026).
+      - name: Leave an alert for the chat if a page is missing or broken, or if the check could not run
+        if: failure()
         env:
           GH_TOKEN: ${{ github.token }}
+          BUILD: ${{ steps.build.outcome }}
+          COMPARE: ${{ steps.compare.outcome }}
         run: |
-          { echo "$(TZ=Europe/London date '+%Y-%m-%d %H:%M') GitHub live check: pages missing or broken on historyofwales.cymru"
-            if [ -s live-alerts.txt ]; then head -60 live-alerts.txt
-            else echo "The check itself stopped before it finished:"; tail -20 live-check.log; fi; } > alert.txt
+          now=$(TZ=Europe/London date '+%Y-%m-%d %H:%M'); commit=$(git rev-parse --short HEAD 2>/dev/null || echo unknown)
+          { if [ "$COMPARE" = failure ] && [ -s live-alerts.txt ]; then
+              echo "$now GitHub live check: pages missing or broken on historyofwales.cymru (compared with main at $commit)"
+              head -60 live-alerts.txt
+            else
+              echo "$now GitHub live check COULD NOT RUN (main at $commit): this says nothing about the live site itself"
+              if [ "$BUILD" = failure ]; then echo "The build stopped before the comparison:"; tail -20 build.log 2>/dev/null
+              elif [ "$COMPARE" = failure ]; then echo "The comparison stopped before it finished:"; tail -20 live-check.log 2>/dev/null
+              else echo "The set-up stopped before the build."; fi
+            fi; } > alert.txt
           tools/push_to_branch.sh pc-alerts alert.txt alerts/live-check.txt "Live check alert"

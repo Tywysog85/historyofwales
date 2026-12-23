@@ -222,7 +222,7 @@ _c("lka-miller-rel", ("MacTutor, Earliest Uses of Symbols", "MacTutor, Earliest 
     "1631 in the books of Thomas Harriot and Oughtred.",
     "Cyn yr arwydd hafal, ysgrifennai llyfrau printiedig gydraddoldeb fel gair, megis aequales neu gleich. Robert Recorde a "
     "ddefnyddiodd yr arwydd gyntaf, yn The Whetstone of Witte yn 1557, gan osod pâr o linellau cyfochrog, ‘Gemowe lines of "
-    "one lengthe’, am na all dim dau beth fod yn fwy cyfartal. Fe’i lluniodd yn hwy na’r arwydd heddiw. Nid ymddangosodd mewn "
+    "one lengthe’, am na all dau beth fod yn fwy cyfartal. Fe’i lluniodd yn hwy na’r arwydd heddiw. Nid ymddangosodd mewn "
     "print eto hyd 1618, mewn atodiad gan William Oughtred yn ôl pob tebyg, a daeth yn ôl yn 1631 yn llyfrau Thomas Harriot "
     "ac Oughtred."),
    "https://mathshistory.st-andrews.ac.uk/Miller/mathsym/relation/")
@@ -697,7 +697,7 @@ ADD["person:robert-recorde"] = dict(
         "gwnaeth ddefnydd da o swm a lluoswm y gwreiddiau, fel y dysg pob myfyriwr o hyd.[[cite:lka-mactutor-recorde]]",
         "Yma y mae’n egluro ei arwydd newydd. Er mwyn osgoi ailadrodd diflas y geiriau ‘is equalle to’, ysgrifennodd, byddai’n "
         "defnyddio pâr o linellau cyfochrog, ‘Gemowe lines of one lengthe’, a gemowe yn golygu efell, ‘bicause noe 2, thynges, "
-        "can be moare equalle’, am na all dim dau beth fod yn fwy cyfartal.[[cite:lka-mactutor-quotes,lka-miller-rel]] Cyn "
+        "can be moare equalle’, am na all dau beth fod yn fwy cyfartal.[[cite:lka-mactutor-quotes,lka-miller-rel]] Cyn "
         "hynny, ysgrifennai llyfrau printiedig y gair ei hun, megis aequales neu gleich. Lluniodd Recorde ei ddwy linell yn hwy "
         "nag a wnawn ni heddiw, ac am drigain mlynedd ychydig a’i dilynodd; argraffwyd yr arwydd eto dim ond yn 1618, mewn atodiad "
         "gan William Oughtred yn ôl pob tebyg, ac yn 1631 daeth Thomas Harriot ac Oughtred ag ef i ddefnydd eang.[[cite:lka-miller-rel]]",

@@ -115,6 +115,7 @@ LONG["gwilym-hiraethog"] = dict(
         "## A Friend of Freedom",
         "Hiraethog looked beyond Wales. He followed the politics of Europe closely, and he backed Mazzini and Garibaldi in the war for Italian independence, and the Hungarian Kossuth in his struggle against Austria. He met Mazzini, and the two men wrote to each other for a time. A deputation came from Hungary to thank him for his support.[[cite:d6b-hiraethog-dwb]]",
         "He pleaded too for an end to slavery in the United States. His chief weapon was a book, Aelwyd F’ewythr Robert, ‘Uncle Robert’s Hearth’, founded on Uncle Tom’s Cabin.[[cite:d6b-hiraethog-dwb]] In this he followed a proud Welsh line: from the 1790s Iolo Morganwg had stood against slavery and would not let the slave-traders of Bristol subscribe to his books.[[cite:g1a-dwb-iolo-m]]",
+        "-> story-william-hall.html | William Hall of Cardiff, Who Freed Himself from Slavery",
         "## Father of the Popular Lecture",
         "Hiraethog was the father of the popular lecture in Wales. He used it to spread his political ideas, and to teach his listeners about science and literature.[[cite:d6b-hiraethog-dwb]] The Dictionary’s Cymraeg article names some of his subjects: astronomy, geology, and Pantycelyn.[[cite:d6b-hiraethog-dwb]]",
         "That last was a fitting subject for a hymn-writer. William Williams of Pantycelyn had been the chief hymn-writer of the Methodist awakening, and the first romantic poet in Wales.[[cite:g12-dwb-pantycelyn]] His lectures were gathered after his death in Darlithiau Hiraethog, published in 1907.[[cite:d6b-hiraethog-dwb]]",
@@ -134,6 +135,7 @@ LONG["gwilym-hiraethog"] = dict(
         "## The First Medal",
         "In 1882 the Honourable Society of Cymmrodorion awarded Gwilym Hiraethog its first medal, though he died before it could be presented to him.[[cite:d6b-hiraethog-dwb]] The society had been founded in London in 1751, and it was revived in 1873. Since 1883 its medal has been given for a lifetime’s service to Wales.[[cite:g12-cymm-history]]",
         "No one earned it better. The shepherd boy who learnt his cynghanedd from a neighbour became a preacher, a poet, an editor and a teacher of a whole people, and he spent his life making Wales think, read and speak for itself.",
+        "-> story-the-welsh-in-liverpool.html | The Welsh in Liverpool",
         "-> event-the-national-eisteddfod.html | The National Eisteddfod",
     ],
     cy=[
@@ -175,6 +177,7 @@ LONG["gwilym-hiraethog"] = dict(
         "## Cyfaill Rhyddid",
         "Edrychai Hiraethog y tu hwnt i Gymru. Dilynai wleidyddiaeth Ewrop yn fanwl, a chefnogodd Mazzini a Garibaldi yn rhyfel annibyniaeth yr Eidal, a Kossuth o Hwngari yn ei frwydr yn erbyn Awstria. Cyfarfu â Mazzini, a bu’r ddau’n gohebu â’i gilydd am gyfnod. Daeth dirprwyaeth o Hwngari i ddiolch iddo am ei gefnogaeth.[[cite:d6b-hiraethog-dwb]]",
         "Pleidiodd hefyd ddiwedd caethwasiaeth yn yr Unol Daleithiau. Ei brif arf oedd llyfr, Aelwyd F’ewythr Robert, a seiliwyd ar Uncle Tom’s Cabin.[[cite:d6b-hiraethog-dwb]] Yn hyn dilynai linach Gymreig falch: o’r 1790au safodd Iolo Morganwg yn erbyn caethwasiaeth, ac ni adawai i fasnachwyr caethion Bryste danysgrifio i’w lyfrau.[[cite:g1a-dwb-iolo-m]]",
+        "-> story-william-hall.html | William Hall o Gaerdydd, a’i rhyddhaodd ei hun o gaethwasiaeth",
         "## Tad y Ddarlith Boblogaidd",
         "Hiraethog oedd tad y ddarlith boblogaidd yng Nghymru. Defnyddiodd hi i ledaenu ei syniadau gwleidyddol, ac i ddysgu ei wrandawyr am wyddoniaeth a llenyddiaeth.[[cite:d6b-hiraethog-dwb]] Mae’r erthygl Gymraeg yn enwi rhai o’i bynciau: seryddiaeth, daeareg, a Phantycelyn.[[cite:d6b-hiraethog-dwb]]",
         "Roedd yr olaf yn bwnc addas i emynydd. William Williams, Pantycelyn, oedd prif emynydd y diwygiad Methodistaidd, a bardd rhamantaidd cyntaf Cymru.[[cite:g12-dwb-pantycelyn]] Casglwyd ei ddarlithiau wedi ei farw yn Darlithiau Hiraethog, a gyhoeddwyd yn 1907.[[cite:d6b-hiraethog-dwb]]",
@@ -194,6 +197,7 @@ LONG["gwilym-hiraethog"] = dict(
         "## Y Fedal Gyntaf",
         "Yn 1882 dyfarnodd Anrhydeddus Gymdeithas y Cymmrodorion ei medal gyntaf i Gwilym Hiraethog, er iddo farw cyn y gellid ei chyflwyno iddo.[[cite:d6b-hiraethog-dwb]] Sefydlwyd y gymdeithas yn Llundain yn 1751, a’i hadfywio yn 1873. Er 1883 rhoddir ei medal am oes o wasanaeth i Gymru.[[cite:g12-cymm-history]]",
         "Nid oedd neb yn ei haeddu’n well. Daeth y bugail ifanc a ddysgodd ei gynghanedd gan gymydog yn bregethwr, yn fardd, yn olygydd ac yn athro i genedl gyfan, a threuliodd ei oes yn gwneud i Gymru feddwl, darllen a siarad drosti ei hun.",
+        "-> story-the-welsh-in-liverpool.html | Cymry Lerpwl",
         "-> event-the-national-eisteddfod.html | Yr Eisteddfod Genedlaethol",
     ],
 )
