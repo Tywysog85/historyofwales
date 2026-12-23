@@ -21,8 +21,8 @@ FAQ = {
          "Beth yw ystyr ‘verch’ yn Gwenllian verch Rhys?",
          "Hen sillafiad o ferch yw verch, sef ‘merch i’, yn union fel y mae ap neu ab yn golygu ‘mab i’. Yr un enw yw Gwenllian verch Rhys a Gwenllian ferch Rhys: Gwenllian, merch Rhys."),
         ("What is Ednyfed Fychan’s Farewell?",
-         "It is an old Welsh song and story. Ednyfed goes on a long journey and leaves a tune of farewell for Gwenllian. Years later, when she believes him dead and is marrying again, a beggar borrows the old harp and plays the Farewell, and he is Ednyfed himself. W. Bezant Lowe printed the story and the verse in 1912.",
+         "It is an old Welsh song and story. Ednyfed goes away to war and leaves a tune of farewell for Gwenllian. Years later, when she believes him dead and is marrying again, a beggar borrows the old harp and plays the Farewell, and he is Ednyfed himself. W. Bezant Lowe printed the story and the verse in 1912.",
          "Beth yw Ffarwel Ednyfed Fychan?",
-         "Hen gân a stori Gymreig yw hi. Mae Ednyfed yn mynd ar daith hir ac yn gadael alaw ffarwél i Wenllian. Flynyddoedd yn ddiweddarach, a hithau’n credu ei fod wedi marw ac yn priodi eto, mae cardotyn yn benthyg yr hen delyn ac yn canu’r Ffarwel, ac Ednyfed ei hun ydyw. Argraffodd W. Bezant Lowe y stori a’r pennill yn 1912."),
+         "Hen gân a stori Gymreig yw hi. Mae Ednyfed yn mynd i ryfel ac yn gadael alaw ffarwél i Wenllian. Flynyddoedd yn ddiweddarach, a hithau’n credu ei fod wedi marw ac yn priodi eto, mae cardotyn yn benthyg yr hen delyn ac yn canu’r Ffarwel, ac Ednyfed ei hun ydyw. Argraffodd W. Bezant Lowe y stori a’r pennill yn 1912."),
     ],
 }

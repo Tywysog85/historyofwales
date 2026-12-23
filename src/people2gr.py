@@ -13,5 +13,5 @@ PEOPLE = [
    ["Gwenllian was born into the first family of the south. Her father was the Lord Rhys, her mother was Gwenllian, daughter of Madog ap Maredudd, king of Powys, and her grandmother was the Gwenllian who led an army at Kidwelly in 1136. She married Ednyfed Fychan, the chief minister of Llywelyn the Great.",
     "Two chronicles open the year 1236 with her death. Her son Goronwy became steward of Gwynedd and the forefather of the Tudors of Penmynydd, and her son Gruffudd was the grandfather of Sir Gruffudd Llwyd."],
    ["Ganed Gwenllian i deulu cyntaf y de. Ei thad oedd yr Arglwydd Rhys, ei mam oedd Gwenllian, merch Madog ap Maredudd, brenin Powys, a’i nain oedd y Gwenllian a arweiniodd fyddin yng Nghydweli yn 1136. Priododd Ednyfed Fychan, prif weinidog Llywelyn Fawr.",
-    "Mae dau gronicl yn agor blwyddyn 1236 â’i marwolaeth. Daeth ei mab Goronwy yn ddistain Gwynedd ac yn gyndad Tuduriaid Penmynydd, ac roedd ei mab Gruffudd yn daid i Syr Gruffudd Llwyd."]),
+    "Mae dau gronicl yn agor y flwyddyn 1236 â’i marwolaeth. Daeth ei mab Goronwy yn ddistain Gwynedd ac yn gyndad Tuduriaid Penmynydd, ac roedd ei mab Gruffudd yn daid i Syr Gruffudd Llwyd."]),
 ]
