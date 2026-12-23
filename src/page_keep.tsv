@@ -344,7 +344,6 @@ cy/chwedlau/culhwch	5854	31	0	0	5	234	14	1
 cy/chwedlau/dragons	6989	25	0	0	5	367	12	1
 cy/chwedlau/dwynwen	7047	32	0	0	4	339	9	1
 cy/chwedlau/gelert	6884	30	0	0	3	294	13	2
-cy/chwedlau/gelert	6885	30	0	0	3	294	13	2
 cy/chwedlau/gwenffrewi	6922	34	0	0	3	258	10	1
 cy/chwedlau/lludd	5572	32	0	0	5	226	13	1
 cy/chwedlau/llynyfan	5797	21	0	0	1	242	12	2
@@ -2318,8 +2317,6 @@ cy/mabinogion/rhonabwy	5417	25	1	0	6	205	11	1
 cy/mabinogion/taliesin	5541	25	1	0	7	148	13	1
 cy/oesoedd/ancient	8199	42	0	0	6	284	73	1
 cy/oesoedd/britons	5736	66	0	0	7	19	109	1
-cy/oesoedd/ancient	8177	42	0	0	6	284	72	1
-cy/oesoedd/britons	5689	66	0	0	7	19	107	1
 cy/oesoedd/glyndwr	16885	104	0	0	9	565	112	1
 cy/oesoedd/industrial	14862	220	0	0	6	132	259	1
 cy/oesoedd/kings	5512	85	0	0	7	0	108	1
@@ -2386,7 +2383,6 @@ cy/pobl/bertrand-russell	5416	23	1	0	1	328	16	1
 cy/pobl/betsi-cadwaladr	6460	26	0	0	3	252	26	1
 cy/pobl/betty-campbell	6309	24	1	0	1	371	25	1
 cy/pobl/beuno	6525	35	0	0	5	212	41	1
-cy/pobl/beuno	6527	35	0	0	5	212	41	1
 cy/pobl/bill-frost	6597	22	1	0	1	385	16	1
 cy/pobl/billy-boston	6785	29	3	0	1	596	17	1
 cy/pobl/billy-hughes	5390	22	0	0	1	316	16	1
@@ -3306,7 +3302,6 @@ cy/seintiau/rhos	4183	50	0	0	14	66	34	1
 cy/seintiau/ystrad-tywi	3198	35	0	0	14	57	24	1
 cy/testunau/achau-owain	4678	20	0	160	4	132	7	1
 cy/testunau/ad-duw-meiddad	5045	24	0	83	5	229	7	1
-cy/testunau/addaon	6890	22	0	0	2	319	9	1
 cy/testunau/addaon	6874	22	0	0	2	319	9	1
 cy/testunau/addfwynau-taliesin	5225	24	0	116	5	248	7	1
 cy/testunau/am-ei-blant	3182	16	0	151	2	79	8	1
@@ -3603,7 +3598,6 @@ cy/testunau/lewys-glyn-cothi-jasper-tudor	8247	20	0	618	8	168	11	1
 cy/testunau/lewys-glyn-cothi-powys	6611	20	0	528	4	73	6	1
 cy/testunau/lewys-glyn-cothi-women-patrons	6839	20	0	516	6	128	7	1
 cy/testunau/lhuyd	5552	28	0	16	4	75	10	1
-cy/testunau/llafurwr	4986	20	0	168	3	119	7	1
 cy/testunau/llafurwr	4980	20	0	168	3	119	7	1
 cy/testunau/llath-moesen	4928	24	0	85	5	216	7	1
 cy/testunau/lleucu-llwyd	4420	21	0	228	3	100	8	1
@@ -3895,12 +3889,6 @@ cy/trefi/goodwick	6292	28	0	0	4	355	18	1
 cy/trefi/gorseinon	6834	37	0	0	4	292	17	1
 cy/trefi/greenfield	5709	28	0	0	4	250	18	1
 cy/trefi/gresford	7098	28	0	0	4	382	18	1
-cy/trefi/guilsfield	6191	26	0	0	4	292	17	1
-cy/trefi/greenfield	5713	28	0	0	4	250	18	1
-cy/trefi/gresford	7098	28	0	0	4	382	18	1
-cy/trefi/guilsfield	6191	26	0	0	4	292	17	1
-cy/trefi/greenfield	5709	28	0	0	4	250	18	1
-cy/trefi/gresford	7098	28	0	0	4	382	18	1
 cy/trefi/guilsfield	6162	26	0	0	4	292	17	1
 cy/trefi/harlech	7591	44	0	0	4	287	23	1
 cy/trefi/haverfordwest	7083	30	0	0	4	287	16	1
@@ -4096,8 +4084,6 @@ en/3d/strata-florida	321	1	0	0	0	0	2	1
 en/3d/sycharth	370	1	0	0	0	0	2	1
 en/ages/ancient	8314	42	0	0	6	292	73	1
 en/ages/britons	6087	66	0	0	7	19	109	1
-en/ages/ancient	8287	42	0	0	6	292	72	1
-en/ages/britons	6033	66	0	0	7	19	107	1
 en/ages/glyndwr	18142	104	0	0	9	574	112	1
 en/ages/industrial	15091	220	0	0	6	132	259	1
 en/ages/kings	5791	85	0	0	7	0	108	1
@@ -4947,7 +4933,6 @@ en/legends/culhwch	6286	31	0	0	5	234	14	1
 en/legends/dragons	7428	25	0	0	5	367	12	1
 en/legends/dwynwen	7492	32	0	0	4	339	9	1
 en/legends/gelert	7413	30	0	0	3	294	13	2
-en/legends/gelert	7414	30	0	0	3	294	13	2
 en/legends/gwenffrewi	7276	34	0	0	3	258	10	1
 en/legends/lludd	6197	32	0	0	5	226	13	1
 en/legends/llynyfan	6502	21	0	0	1	242	12	2
@@ -5881,7 +5866,6 @@ en/people/bertrand-russell	5795	23	1	0	1	328	16	1
 en/people/betsi-cadwaladr	6801	26	0	0	3	252	26	1
 en/people/betty-campbell	6523	24	1	0	1	371	25	1
 en/people/beuno	6988	35	0	0	5	212	41	1
-en/people/beuno	6990	35	0	0	5	212	41	1
 en/people/bill-frost	6866	22	1	0	1	385	16	1
 en/people/billy-boston	7210	29	3	0	1	600	17	1
 en/people/billy-hughes	5824	22	0	0	1	320	16	1
@@ -7357,10 +7341,6 @@ en/teachers/today	2718	27	1	0	0	10	11	1
 en/teachers/tudor	3080	27	1	0	0	0	11	1
 en/texts/achau-owain	4974	20	0	160	4	132	7	1
 en/texts/ad-duw-meiddad	5250	24	0	83	5	229	7	1
-en/texts/addaon	7492	22	0	0	2	319	9	1
-en/teachers/tudor	3208	27	1	0	0	0	11	1
-en/texts/achau-owain	4974	20	0	160	4	132	7	1
-en/texts/ad-duw-meiddad	5250	24	0	83	5	229	7	1
 en/texts/addaon	7487	22	0	0	2	319	9	1
 en/texts/addfwynau-taliesin	5433	24	0	116	5	248	7	1
 en/texts/am-ei-blant	3350	16	0	151	2	79	8	1
@@ -7657,7 +7637,6 @@ en/texts/lewys-glyn-cothi-jasper-tudor	8776	20	0	618	8	168	11	1
 en/texts/lewys-glyn-cothi-powys	7129	20	0	528	4	73	6	1
 en/texts/lewys-glyn-cothi-women-patrons	7314	20	0	516	6	128	7	1
 en/texts/lhuyd	5771	28	0	16	4	75	10	1
-en/texts/llafurwr	5338	20	0	168	3	119	7	1
 en/texts/llafurwr	5327	20	0	168	3	119	7	1
 en/texts/llath-moesen	5156	24	0	85	5	216	7	1
 en/texts/lleucu-llwyd	4621	21	0	228	3	100	8	1
@@ -7947,9 +7926,6 @@ en/towns/deganwy	6619	45	0	0	4	202	21	1
 en/towns/denbigh	7747	36	0	0	4	319	24	1
 en/towns/dinas-powys	3507	24	0	0	4	151	14	1
 en/towns/dolgellau	5555	35	0	0	4	199	12	1
-en/towns/dolgellau	5694	35	0	0	4	199	12	1
-en/towns/dolwyddelan	7463	27	0	0	4	422	18	1
-en/towns/dolgellau	5695	35	0	0	4	199	12	1
 en/towns/dolwyddelan	7462	27	0	0	4	422	18	1
 en/towns/dowlais	7910	42	0	0	4	252	20	1
 en/towns/dyffryn-ardudwy	3739	26	0	0	4	174	15	1
@@ -7962,12 +7938,6 @@ en/towns/flint	3952	29	0	0	4	141	17	1
 en/towns/gelligaer	5753	28	0	0	4	233	19	1
 en/towns/goodwick	6669	28	0	0	4	355	18	1
 en/towns/gorseinon	7204	37	0	0	4	292	17	1
-en/towns/greenfield	6118	28	0	0	4	250	18	1
-en/towns/gresford	7615	28	0	0	4	382	18	1
-en/towns/guilsfield	6634	26	0	0	4	292	17	1
-en/towns/greenfield	6121	28	0	0	4	250	18	1
-en/towns/gresford	7615	28	0	0	4	382	18	1
-en/towns/guilsfield	6634	26	0	0	4	292	17	1
 en/towns/greenfield	6118	28	0	0	4	250	18	1
 en/towns/gresford	7615	28	0	0	4	382	18	1
 en/towns/guilsfield	6598	26	0	0	4	292	17	1
