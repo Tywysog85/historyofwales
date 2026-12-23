@@ -11,6 +11,14 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-23", "Dinas, the Crosses of Cwm Gwaun and Rhos y Clegyrn", "Dinas, Croesau Cwm Gwaun a Rhos y Clegyrn",
+     "More Monuments of Wales from north Pembrokeshire: the standing stones and ringed cross of Dinas with the finger stone of Trellwyn, the pillar crosses and vaulted holy well of the Cwm Gwaun churches, and Rhos y Clegyrn with the old crosses of Pencaer.",
+     "Rhagor o Henebion Cymru o ogledd Sir Benfro: meini hirion a chroes fodrwyog Dinas gyda maen bys Trellwyn, croesau piler a ffynnon sanctaidd gromennog eglwysi Cwm Gwaun, a Rhos y Clegyrn gyda hen groesau Pen-caer.",
+     "place-crosses-and-holy-well-of-cwm-gwaun.html"),
+    ("2026-12-23", "The Devil’s Quoits, the Harold Stone and Mesur y Dorth", "Coetanau’r Diafol, Maen Harold a Mesur y Dorth",
+     "More Monuments of Wales from south and west Pembrokeshire: the three Devil’s Quoits of Stackpole, the Harold Stone and the long stones of Rhos, and the standing stones, the Measure of the Loaf and Dewi’s baptism well in Dewisland, with four more stones round Maenclochog.",
+     "Rhagor o Henebion Cymru o dde a gorllewin Sir Benfro: tair Coetan y Diafol yn Ystagbwll, Maen Harold a meini hirion Rhos, a meini hirion, Mesur y Dorth a ffynnon bedydd Dewi ym Mhebidiog, gyda phedwar maen arall o amgylch Maenclochog.",
+     "place-devils-quoits-of-stackpole.html"),
     ('2026-12-23', 'Stanley Baker: the Page Has Grown', 'Stanley Baker: Mae’r Dudalen wedi Tyfu', 'The page on Sir Stanley Baker has grown into a full story: the Ferndale miner’s son, The Cruel Sea, Hell Drivers, Zulu and Rorke’s Drift, and his return to the Rhondda.', 'Mae’r dudalen am Syr Stanley Baker wedi tyfu’n stori lawn: mab y glöwr o Lynrhedynog, The Cruel Sea, Hell Drivers, Zulu a Rorke’s Drift, a’i ddychwelyd i’r Rhondda.', 'person-stanley-baker.html'),
     ('2026-12-23', 'Cynfarch Oer: the Page Has Grown', 'Cynfarch Oer: Mae’r Dudalen wedi Tyfu', 'The page on Cynfarch Oer has grown into a full story: the king in the Old North, son of Meirchion, husband of Nyfain ferch Brychan and father of Urien of Rheged.', 'Mae’r dudalen am Gynfarch Oer wedi tyfu’n stori lawn: y brenin yn yr Hen Ogledd, mab Meirchion, gŵr Nyfain ferch Brychan a thad Urien Rheged.', 'person-cynfarch-oer.html'),
     ('2026-12-23', 'Cynon Son of Clydno: the Page Has Grown', 'Cynon fab Clydno: Mae’r Dudalen wedi Tyfu', 'The page on Cynon son of Clydno has grown into a full story: Mynyddog’s war band, the charge at Catraeth in Y Gododdin, and the story of the fountain that sent Owain on his quest.', 'Mae’r dudalen am Gynon fab Clydno wedi tyfu’n stori lawn: gosgordd Mynyddog, y rhuthr yng Nghatraeth yn y Gododdin, a stori’r ffynnon a anfonodd Owain ar ei antur.', 'person-cynon-ap-clydno.html'),
