@@ -9,6 +9,7 @@ P = dict(
     sumCy="Mae Llywarch Hen a’i fab Gwên yn siarad cyn y frwydr: mae’r tad yn rhoi i’w fab y corn a roddodd Urien iddo, mae’r mab yn tyngu na fydd yn ffoi, ac wedi i Wên wylio drwy’r nos wrth ryd Morlas a syrthio yno, mae ei dad yn galaru amdano ac yn sefyll wrth ei fedd.",
     people=["llywarch-hen", "urien-rheged"],
     links=[("person-llywarch-hen.html", "Llywarch Hen", "Llywarch Hen"),
+           ("story-llywarch-hens-dyke.html", "Llywarch Hen’s Dyke", "Clawdd Llywarch Hen"),
            ("person-urien-rheged.html", "Urien Rheged", "Urien Rheged"),
            ("text-can-yr-henwr.html", "The song of the old man", "Cân yr Henwr"),
            ("text-am-ei-blant.html", "Of his children", "Am ei Blant"),
