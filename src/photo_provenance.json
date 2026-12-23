@@ -1,0 +1,31 @@
+{
+ "_about": "Photographs whose Commons page warned of a missing source or author, checked by hand. Never remove a photograph because of this list: ask Ifan. tools/licence_check.py prints any new warning not listed here.",
+ "Culhwch.jpg": {
+  "source": "Sidney Lanier (ed.), The Boy's Mabinogion (New York: Scribner, 1881), plate",
+  "by": "Alfred Fredericks (died 1926)",
+  "why": "Artist died over 70 years ago; published 1881",
+  "permission": "none needed",
+  "checked": "2026-12-23"
+ },
+ "Cyfarthfa BlastFurnaces 1894.jpg": {
+  "source": "Not recorded by Wikimedia Commons; photograph dated 1894",
+  "by": "Unknown photographer",
+  "why": "Taken in 1894, photographer unknown; marked public domain on Commons. Worth finding the original print (Cyfarthfa Castle Museum or Amgueddfa Cymru)",
+  "permission": "none recorded",
+  "checked": "2026-12-23"
+ },
+ "Pontcysyllte aqueduct arp.jpg": {
+  "source": "The photographer's own upload to Wikimedia Commons, 3 July 2008; taken 30 June 2008",
+  "by": "Adrian Pingstone",
+  "why": "Released to the public domain by the photographer",
+  "permission": "given by the photographer on the file page",
+  "checked": "2026-12-23"
+ },
+ "Annie Jane Hughes-Griffiths (5227587).jpg": {
+  "source": "National Library of Wales, Welsh Portrait Collection, http://hdl.handle.net/10107/5227587",
+  "by": "Gyde & Pickford, about 1920",
+  "why": "Public Domain Mark 1.0 on the Library's own record. Replaced the late 1930s portrait with no named photographer (Ifan, 22 Dec 2026)",
+  "permission": "none needed",
+  "checked": "2026-12-23"
+ }
+}

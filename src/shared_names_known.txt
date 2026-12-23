@@ -6,18 +6,18 @@ en/long-reads/black-ox-bank.html /en/people/david-jones-artist
 en/long-reads/bruts.html /en/people/sulien-sant
 en/long-reads/brycheiniog-holds-on.html /en/places/castell-coch
 en/long-reads/celts.html /en/people/william-jones
-en/long-reads/changed-the-world.html /en/people/william-jones
+en/long-reads/changed-the-world.html /en/people/william-jones x3
 en/long-reads/end-of-the-drove.html /en/people/david-jones-artist
 en/long-reads/epynt-inns.html /en/people/david-jones-artist
 en/long-reads/epynt-inns.html /en/places/talgarth
-en/long-reads/firsts.html /en/people/william-jones
-en/long-reads/industry.html /en/people/david-thomas-iron
+en/long-reads/firsts.html /en/people/william-jones x2
+en/long-reads/industry.html /en/people/david-thomas-iron x2
 en/long-reads/learning.html /en/people/sulien-sant
 en/long-reads/leys.html /en/people/sulien-sant
 en/long-reads/llandovery-college.html /en/people/david-jones-artist
 en/long-reads/moated-manor-sites.html /en/people/william-herbert
 en/long-reads/rebecca-riots.html /en/people/john-jones-seryddwr
-en/long-reads/relicks-of-the-welsh-bards.html /en/people/ieuan-fardd
+en/long-reads/relicks-of-the-welsh-bards.html /en/people/ieuan-fardd x2
 en/long-reads/writers.html /en/people/sulien-sant
 en/people/benjamin-hall.html /en/people/tegid
 en/people/dafydd-ab-ifan-ab-einion.html /en/people/william-herbert
@@ -64,7 +64,7 @@ en/places/morlais-castle.html /en/places/castell-coch
 en/places/national-war-memorial-cardiff.html /en/people/david-jones-artist
 en/places/newport-castle-gwent.html /en/places/newport-castle-pembrokeshire
 en/places/penhow-castle.html /en/places/newport-castle-gwent
-en/places/rhaglan.html /en/people/william-herbert
+en/places/rhaglan.html /en/people/william-herbert x2
 en/places/ruperra-castle.html /en/places/castell-coch
 en/places/tretower.html /en/people/william-herbert
 en/places/ystrad-meurig.html /en/people/ieuan-fardd
