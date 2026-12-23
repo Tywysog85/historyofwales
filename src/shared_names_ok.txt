@@ -114,3 +114,4 @@ en/long-reads/church-of-mael-and-sulien-cwm.html /en/people/sulien-sant x3
 cy/erthyglau/cadoediad-nadolig-1914-cymru.html /cy/pobl/david-jones-artist x3
 en/long-reads/christmas-truce-1914-wales.html /en/people/david-jones-artist x3
 cy/lleoedd/gaer-llwyd-burial-chamber.html /cy/pobl/caratacus
+en/places/gwern-y-cleppa-long-barrow.html /en/places/newport-castle-gwent

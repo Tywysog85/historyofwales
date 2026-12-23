@@ -1467,6 +1467,8 @@ cy/lleoedd/garn-boduan	s3af6621a s3b574664 s4eac339f s6ccc8184 sa4b5d273 sc4df4c
 cy/lleoedd/garn-fadryn	s1b09298c s2ea0f785 s879a8ace sa05003df sc077381d sc91e8e43 sf079e46b
 cy/lleoedd/garn-gilfach-pencaer	p7dd3244e s07c4b99b s240ba4c0 s35f69e58 s82a8f305 s9fd79ca7 saf9cb42a sbe459dd1 sbee132bb sc71c0577 sd2679f34
 cy/lleoedd/garn-goch	s0e0f325f s2c115290 s37847f6f s7bfe350c s9b182b41 sb1f8e4db sb2cc2eef sce985663 sd14e6903
+cy/lleoedd/garn-turne-and-the-tombs-of-wolfscastle	p1cd9e7e3 pdc148d3e s086eefb8 s0d7ad7f5 s141ec961 s1ede58c8 s24b3b0c4 s2b7450bf s556beeb6 s5de6363c s65a22d90 s7d71469c s885a5efe s9d1d6172 sb10a7cdf sb80136a3 sd0d3918d sf8cedf8d
+cy/lleoedd/garn-wen-and-pen-rhiw-tombs-of-goodwick	pf206acd0 pfc9d4e1b s07c4b99b s19d7dd4a s1f2987b1 s3eefd438 s41146396 s41d2a979 s5a71ebaf s6513383e s67115803 s82a8f305 s937960a0 saff7e5c1 sb3260f5f sbe459dd1 sceee64ef sd2679f34 sf6f887a3 sf9494f60
 cy/lleoedd/garthcelyn	s05727924 s09d9da08 s146c6af4 s24669eb7 s2905b3ce s2ed7813f s4f4c5b3d s51252c55 s601fe547 s603c0a9e s7d074e68 s8780ce53 s8e934b18 sa03e3de5 sa677597c sab2284f5 saf0e6ac2 sbaf50450 sd18c6ca1 sdbb3e618 sdbc2f096 se0109413 se1a5cdb7 se41f1ead se53442dc
 cy/lleoedd/glyndyfrdwy	s07eca7c7 s10b87942 s286ff88d s2c251428 s2f4e1fb8 s3b8d8446 s3c24844d s488b6070 s50b3ec3d s51b8c0cd s549bd0d5 s59d40704 s644a72b7 sabe8ad24 saf3f49a0 sb017a3d0 sb4ea865a sb6ff5a53 sd5e735df sdcad2206 sde30d610 sde5de95a sdf6923b6 se5be776d
 cy/lleoedd/golden-grove	s0dc9cc52 s16328384 s2ed7230c s31bf08f2 s490cd583 s6eda651a s9ce1a6e9 sb6fbd724 sbb6d81e6 sbf34a38d sd0124ebe sd44ac41f
@@ -1476,6 +1478,7 @@ cy/lleoedd/greenfield	p50732d38 pbc5e27b0 s1fe0afdc s28ca2584 s34ced7dd s4a1d7f7
 cy/lleoedd/grosmont-castle	pe69dd1ce s07389373 s0d58fc29 s0f1dd285 s110f5e2f s34d44d77 s395056a2 s45c897dc s66d03959 s7a285221 s8c91e6ab s9aa743b0 sa3d1391e sa57bb36c sac0df2a4 sb379e708 sc0757178 sc0dfff76 sc30978d7 sceb238c9 sdb653b49 sdc360d55 se6b77572 se72cc03e
 cy/lleoedd/grwyne-fawr	s3f740b81 s6c4dc11d s96ceda76 s9a2d435c sa0b71b8b sd6272706 sdd7b155a sf06c7fe9 sf1ab4b71
 cy/lleoedd/gwal-y-filiast-llanglydwen	p226e3b5c s54c62488 s67c256fa s746b9381 s7d890d7b s8f6bdb5e sa44104d5 sa7581d7d sb1b18826 sd6205133 se7ac1e36 sfb566d0d
+cy/lleoedd/gwern-y-cleppa-long-barrow	pdb64a738 s15aa02c0 s2778e6bd s2e604268 s4d4fdb50 s6cac91b3 s6ea26d43 s82f43623 s864c046e s98038181 sab851a81 sac782126 sba4c0fdc sec9eedbc sfc061560
 cy/lleoedd/gwrych-castle	p09454bb1 s263becd6 s2b3e347e s52332cb0 s6f3574f9 s7bc4c0da sa60ee4b3 sa6a6f037 sc189e25c sd96a84a2 see059d43 sf0396524 sf3f958e4
 cy/lleoedd/gwydir-castle	pffd49cf6 s03137c23 s2813e93e s39f1e05b s5519559e s692754ef s6c5ec5c7 s85f85a2d s9f519808 sa1cf8191 sbe2668f0 sbfc9448d sd0097acc se58aedd7
 cy/lleoedd/gwynedd-commote-courts	s03a91815 s110cf0a7 s17c1fe31 s2ae0e0a9 s2e5e3687 s37adbd66 s3bca4c29 s3c181408 s43d97f93 s47208d0e s4cf1f854 s533b90d4 s5ce9dd5a s64429aaa s80c1e134 s8ff58d31 s9f588356 sb2b21e4d sb2dd8e55 sb53ef9ec sc141d8fc sc1e48fca sc50c62bb sc86a24fa scfa997d6 sd2d838e0 sd896b535 sdd0e52f2 sdf67bfe0 sdf9c3150 sfcf7cacf
@@ -3230,23 +3233,23 @@ cy/testunau/prydydd-moch-croeso-gruffudd	s08fe1857 s18d19b4c s19a7c27c s31d02121
 cy/testunau/prydydd-moch-cyfarch-dafydd	s15f8fa43 s330ed51b s432a4384 s53547bf2 s74a18226 s8b4e5141 s8e54c47a s8f7f4f58 sd778093e sd8fcd61d se121dc20 se2242d7c se84b2e5e sebf330c2
 cy/testunau/prydydd-moch-englyn-bleddyn	s08fe1857 s117e9156 s360b08f0 s432a4384 s5f10a0b3 s660c59cf s7576043d s81f99abd s8e54c47a s8e5df8c7 s8f7f4f58 s96191785 s9a1a3a58 sa16f30ae sa31fd3d2 sa6967d69 sc95e3eae se121dc20 se2242d7c se84b2e5e sebf330c2 sf43c2221
 cy/testunau/prydydd-moch-englynion-llywelyn	s432a4384 s9e9494af sd778093e se121dc20 se84b2e5e
-cy/testunau/prydydd-moch-gruffudd-ap-cynan	s432a4384 sd778093e se121dc20 se84b2e5e
+cy/testunau/prydydd-moch-gruffudd-ap-cynan	s06d5c3d9 s09f96917 s1af8a939 s1ded1a78 s2466e6a8 s432a4384 s660c59cf s6c19814d s8bed9a5e s981debad sa62f979b sa6967d69 sa935ea09 saeb6b968 sb0088fa2 sb0643e93 sd778093e se121dc20 se84b2e5e seceb180b
 cy/testunau/prydydd-moch-gruffudd-ap-hywel	s432a4384 se121dc20 se84b2e5e
 cy/testunau/prydydd-moch-gruffudd-ap-llywelyn	s32e967d6 s432a4384 s53547bf2 s5cae15db s6995ed23 s821c1f87 s8e54c47a s8f7f4f58 sd778093e se121dc20 se2242d7c se3334de0 se84b2e5e sebf330c2 sedc5a3b0
 cy/testunau/prydydd-moch-gwenllian	s432a4384 sd778093e se121dc20 se84b2e5e
 cy/testunau/prydydd-moch-haearn-twym	s19590c4a s3e28c06c s432a4384 s53547bf2 s81f99abd s8e54c47a s8f7f4f58 sc65c1a17 sd16dcb96 sd55a9ced se121dc20 se2242d7c se84b2e5e sebf330c2 sedc5a3b0
-cy/testunau/prydydd-moch-llywelyn-bendith	s432a4384 s9e9494af sd778093e se121dc20 se84b2e5e
+cy/testunau/prydydd-moch-llywelyn-bendith	s14f7ebf8 s1629d0b7 s186fd5a9 s215439c4 s42ae74b1 s432a4384 s4bd13282 s4eb1c269 s5f10a0b3 s7642e6a9 s8bed9a5e s981debad s9e9494af sa16f30ae sa6967d69 saeb6b968 saf0755db sd778093e se121dc20 se38723d4 se3e4f8cf se84b2e5e seceb180b see93c233
 cy/testunau/prydydd-moch-llywelyn-duw-ren	s432a4384 s9e9494af sd778093e se121dc20 se84b2e5e
-cy/testunau/prydydd-moch-llywelyn-elwy	s432a4384 s9e9494af sd778093e se121dc20 se84b2e5e
-cy/testunau/prydydd-moch-llywelyn-lloegr	s432a4384 s9e9494af sd778093e se121dc20 se84b2e5e
+cy/testunau/prydydd-moch-llywelyn-elwy	s186fd5a9 s1a754e8c s1af8a939 s215439c4 s3ac86a33 s42ae74b1 s432a4384 s4bd13282 s4e9a04d1 s4eb1c269 s600f1795 s6c19814d s7a13ed69 s87eef8e2 s8b4e5141 s8e54c47a s9e9494af sa62f979b sa6967d69 sd778093e se121dc20 se38723d4 se84b2e5e seceb180b sede427bd see93c233 sf889ad5f
+cy/testunau/prydydd-moch-llywelyn-lloegr	s069f248c s09f96917 s215439c4 s3ac86a33 s42ae74b1 s432a4384 s4bd13282 s4c048ef3 s4e9a04d1 s4eb1c269 s50e69b71 s5f10a0b3 s8b4e5141 s8e54c47a s981debad s9c18ab7c s9e9494af sa6967d69 sb274cdf7 sc0de8434 sc42f4e5b sc9e0a6c9 sd2d818e6 sd778093e se121dc20 se84b2e5e see93c233 sf43c2221
 cy/testunau/prydydd-moch-llywelyn-milfyrdd	s24af4b5c s37bc2d4f s432a4384 s5b67fe3f s84d59d3a s95e5927d s96191785 s9e9494af s9fc5ba6e sb2dec550 sc20fd297 sc56d80dd sceaf6137 sd778093e sdaf52332 se121dc20 se834b4f4 se84b2e5e
 cy/testunau/prydydd-moch-llywelyn-treisfawr	s06974acc s330ed51b s432a4384 s53547bf2 s5cae15db s8143baab s81f99abd s8e54c47a s8e5df8c7 s8e78436f s8f7f4f58 s9e9494af sd778093e se121dc20 se2242d7c se84b2e5e sebf330c2
 cy/testunau/prydydd-moch-madog-ap-gruffudd	s432a4384 sd778093e se121dc20 se84b2e5e
 cy/testunau/prydydd-moch-marwnad-gruffudd	s432a4384 sd778093e se121dc20 se84b2e5e
 cy/testunau/prydydd-moch-marwnad-gruffudd-ap-hywel	s06974acc s432a4384 s53547bf2 s81f99abd s8e54c47a s8e5df8c7 s8f7f4f58 saac398aa sc65c1a17 sd16dcb96 sd8fcd61d se121dc20 se2242d7c se84b2e5e sebf330c2
-cy/testunau/prydydd-moch-marwnad-hywel	s432a4384 sd778093e se121dc20 se84b2e5e
+cy/testunau/prydydd-moch-marwnad-hywel	s06d5c3d9 s09f96917 s13dcb94c s14f7ebf8 s1b719b39 s4073892d s42ae74b1 s432a4384 s45629a82 s4e9a04d1 s8aee0880 s8b4e5141 s981debad sa62f979b sa6967d69 sa935ea09 sb0088fa2 sb0643e93 sc42f4e5b sd778093e se121dc20 se84b2e5e seceb180b see408010 see93c233 sf43c2221 sf889ad5f
 cy/testunau/prydydd-moch-marwnad-iorwerth	s06974acc s432a4384 s53547bf2 s5cae15db s81f99abd s821c1f87 s8e54c47a s8e5df8c7 s8e78436f s8f7f4f58 sd16dcb96 sd5fa65a1 se121dc20 se2242d7c se84b2e5e sebf330c2
-cy/testunau/prydydd-moch-marwnad-maredudd	s432a4384 sd778093e se121dc20 se84b2e5e
+cy/testunau/prydydd-moch-marwnad-maredudd	s094655dd s13dcb94c s1448cbc1 s2466e6a8 s432a4384 s4bd13282 s4e9a04d1 s621fd889 s660c59cf s87eef8e2 s8a4abb00 s8aee0880 s8b4e5141 s8bed9a5e s8e54c47a s981debad sa62f979b sa6967d69 sa935ea09 saeb6b968 sb0088fa2 sc02843b2 sc311f84e sc42f4e5b sd778093e se121dc20 se84b2e5e seceb180b see408010 sf43c2221
 cy/testunau/prydydd-moch-rhodri-antyrron	s432a4384 sd778093e se121dc20 se84b2e5e
 cy/testunau/prydydd-moch-rhys-gryg	s432a4384 sd778093e se121dc20 se84b2e5e
 cy/testunau/red-awstin	s765ced86
@@ -6056,6 +6059,8 @@ en/places/garn-boduan	s3af6621a s3b574664 s4eac339f s6ccc8184 sa4b5d273 sc4df4c6
 en/places/garn-fadryn	s1b09298c s2ea0f785 s879a8ace sa05003df sc077381d sc91e8e43 sf079e46b
 en/places/garn-gilfach-pencaer	p7dd3244e s07c4b99b s240ba4c0 s35f69e58 s82a8f305 s9fd79ca7 saf9cb42a sbe459dd1 sbee132bb sc71c0577 sd2679f34
 en/places/garn-goch	s0e0f325f s2c115290 s37847f6f s7bfe350c s9b182b41 sb1f8e4db sb2cc2eef sce985663 sd14e6903
+en/places/garn-turne-and-the-tombs-of-wolfscastle	p1cd9e7e3 pdc148d3e s086eefb8 s0d7ad7f5 s141ec961 s1ede58c8 s24b3b0c4 s2b7450bf s556beeb6 s5de6363c s65a22d90 s7d71469c s885a5efe s9d1d6172 sb10a7cdf sb80136a3 sd0d3918d sf8cedf8d
+en/places/garn-wen-and-pen-rhiw-tombs-of-goodwick	pf206acd0 pfc9d4e1b s07c4b99b s19d7dd4a s1f2987b1 s3eefd438 s41146396 s41d2a979 s5a71ebaf s6513383e s67115803 s82a8f305 s937960a0 saff7e5c1 sb3260f5f sbe459dd1 sceee64ef sd2679f34 sf6f887a3 sf9494f60
 en/places/garthcelyn	s05727924 s09d9da08 s146c6af4 s24669eb7 s2905b3ce s2ed7813f s4f4c5b3d s51252c55 s601fe547 s603c0a9e s7d074e68 s8780ce53 s8e934b18 sa03e3de5 sa677597c sab2284f5 saf0e6ac2 sbaf50450 sd18c6ca1 sdbb3e618 sdbc2f096 se0109413 se1a5cdb7 se41f1ead se53442dc
 en/places/glyndyfrdwy	s07eca7c7 s10b87942 s286ff88d s2c251428 s2f4e1fb8 s3b8d8446 s3c24844d s488b6070 s50b3ec3d s51b8c0cd s549bd0d5 s59d40704 s644a72b7 sabe8ad24 saf3f49a0 sb017a3d0 sb4ea865a sb6ff5a53 sd5e735df sdcad2206 sde30d610 sde5de95a sdf6923b6 se5be776d
 en/places/golden-grove	s0dc9cc52 s16328384 s2ed7230c s31bf08f2 s490cd583 s6eda651a s9ce1a6e9 sb6fbd724 sbb6d81e6 sbf34a38d sd0124ebe sd44ac41f
@@ -6065,6 +6070,7 @@ en/places/greenfield	p50732d38 pbc5e27b0 s1fe0afdc s28ca2584 s34ced7dd s4a1d7f72
 en/places/grosmont-castle	pe69dd1ce s07389373 s0d58fc29 s0f1dd285 s110f5e2f s34d44d77 s395056a2 s45c897dc s66d03959 s7a285221 s8c91e6ab s9aa743b0 sa3d1391e sa57bb36c sac0df2a4 sb379e708 sc0757178 sc0dfff76 sc30978d7 sceb238c9 sdb653b49 sdc360d55 se6b77572 se72cc03e
 en/places/grwyne-fawr	s3f740b81 s6c4dc11d s96ceda76 s9a2d435c sa0b71b8b sd6272706 sdd7b155a sf06c7fe9 sf1ab4b71
 en/places/gwal-y-filiast-llanglydwen	p226e3b5c s54c62488 s67c256fa s746b9381 s7d890d7b s8f6bdb5e sa44104d5 sa7581d7d sb1b18826 sd6205133 se7ac1e36 sfb566d0d
+en/places/gwern-y-cleppa-long-barrow	pdb64a738 s15aa02c0 s2778e6bd s2e604268 s4d4fdb50 s6cac91b3 s6ea26d43 s82f43623 s864c046e s98038181 sab851a81 sac782126 sba4c0fdc sec9eedbc sfc061560
 en/places/gwrych-castle	p09454bb1 s263becd6 s2b3e347e s52332cb0 s6f3574f9 s7bc4c0da sa60ee4b3 sa6a6f037 sc189e25c sd96a84a2 see059d43 sf0396524 sf3f958e4
 en/places/gwydir-castle	pffd49cf6 s03137c23 s2813e93e s39f1e05b s5519559e s692754ef s6c5ec5c7 s85f85a2d s9f519808 sa1cf8191 sbe2668f0 sbfc9448d sd0097acc se58aedd7
 en/places/gwynedd-commote-courts	s03a91815 s110cf0a7 s17c1fe31 s2ae0e0a9 s2e5e3687 s37adbd66 s3bca4c29 s3c181408 s43d97f93 s47208d0e s4cf1f854 s533b90d4 s5ce9dd5a s64429aaa s80c1e134 s8ff58d31 s9f588356 sb2b21e4d sb2dd8e55 sb53ef9ec sc141d8fc sc1e48fca sc50c62bb sc86a24fa scfa997d6 sd2d838e0 sd896b535 sdd0e52f2 sdf67bfe0 sdf9c3150 sfcf7cacf
@@ -6771,23 +6777,23 @@ en/texts/prydydd-moch-croeso-gruffudd	s08fe1857 s18d19b4c s19a7c27c s31d02121 s4
 en/texts/prydydd-moch-cyfarch-dafydd	s15f8fa43 s330ed51b s432a4384 s53547bf2 s74a18226 s8b4e5141 s8e54c47a s8f7f4f58 sd778093e sd8fcd61d se121dc20 se2242d7c se84b2e5e sebf330c2
 en/texts/prydydd-moch-englyn-bleddyn	s08fe1857 s117e9156 s360b08f0 s432a4384 s5f10a0b3 s660c59cf s7576043d s81f99abd s8e54c47a s8e5df8c7 s8f7f4f58 s96191785 s9a1a3a58 sa16f30ae sa31fd3d2 sa6967d69 sc95e3eae se121dc20 se2242d7c se84b2e5e sebf330c2 sf43c2221
 en/texts/prydydd-moch-englynion-llywelyn	s432a4384 s9e9494af sd778093e se121dc20 se84b2e5e
-en/texts/prydydd-moch-gruffudd-ap-cynan	s432a4384 sd778093e se121dc20 se84b2e5e
+en/texts/prydydd-moch-gruffudd-ap-cynan	s06d5c3d9 s09f96917 s1af8a939 s1ded1a78 s2466e6a8 s432a4384 s660c59cf s6c19814d s8bed9a5e s981debad sa62f979b sa6967d69 sa935ea09 saeb6b968 sb0088fa2 sb0643e93 sd778093e se121dc20 se84b2e5e seceb180b
 en/texts/prydydd-moch-gruffudd-ap-hywel	s432a4384 se121dc20 se84b2e5e
 en/texts/prydydd-moch-gruffudd-ap-llywelyn	s32e967d6 s432a4384 s53547bf2 s5cae15db s6995ed23 s821c1f87 s8e54c47a s8f7f4f58 sd778093e se121dc20 se2242d7c se3334de0 se84b2e5e sebf330c2 sedc5a3b0
 en/texts/prydydd-moch-gwenllian	s432a4384 sd778093e se121dc20 se84b2e5e
 en/texts/prydydd-moch-haearn-twym	s19590c4a s3e28c06c s432a4384 s53547bf2 s81f99abd s8e54c47a s8f7f4f58 sc65c1a17 sd16dcb96 sd55a9ced se121dc20 se2242d7c se84b2e5e sebf330c2 sedc5a3b0
-en/texts/prydydd-moch-llywelyn-bendith	s432a4384 s9e9494af sd778093e se121dc20 se84b2e5e
+en/texts/prydydd-moch-llywelyn-bendith	s14f7ebf8 s1629d0b7 s186fd5a9 s215439c4 s42ae74b1 s432a4384 s4bd13282 s4eb1c269 s5f10a0b3 s7642e6a9 s8bed9a5e s981debad s9e9494af sa16f30ae sa6967d69 saeb6b968 saf0755db sd778093e se121dc20 se38723d4 se3e4f8cf se84b2e5e seceb180b see93c233
 en/texts/prydydd-moch-llywelyn-duw-ren	s432a4384 s9e9494af sd778093e se121dc20 se84b2e5e
-en/texts/prydydd-moch-llywelyn-elwy	s432a4384 s9e9494af sd778093e se121dc20 se84b2e5e
-en/texts/prydydd-moch-llywelyn-lloegr	s432a4384 s9e9494af sd778093e se121dc20 se84b2e5e
+en/texts/prydydd-moch-llywelyn-elwy	s186fd5a9 s1a754e8c s1af8a939 s215439c4 s3ac86a33 s42ae74b1 s432a4384 s4bd13282 s4e9a04d1 s4eb1c269 s600f1795 s6c19814d s7a13ed69 s87eef8e2 s8b4e5141 s8e54c47a s9e9494af sa62f979b sa6967d69 sd778093e se121dc20 se38723d4 se84b2e5e seceb180b sede427bd see93c233 sf889ad5f
+en/texts/prydydd-moch-llywelyn-lloegr	s069f248c s09f96917 s215439c4 s3ac86a33 s42ae74b1 s432a4384 s4bd13282 s4c048ef3 s4e9a04d1 s4eb1c269 s50e69b71 s5f10a0b3 s8b4e5141 s8e54c47a s981debad s9c18ab7c s9e9494af sa6967d69 sb274cdf7 sc0de8434 sc42f4e5b sc9e0a6c9 sd2d818e6 sd778093e se121dc20 se84b2e5e see93c233 sf43c2221
 en/texts/prydydd-moch-llywelyn-milfyrdd	s24af4b5c s37bc2d4f s432a4384 s5b67fe3f s84d59d3a s95e5927d s96191785 s9e9494af s9fc5ba6e sb2dec550 sc20fd297 sc56d80dd sceaf6137 sd778093e sdaf52332 se121dc20 se834b4f4 se84b2e5e
 en/texts/prydydd-moch-llywelyn-treisfawr	s06974acc s330ed51b s432a4384 s53547bf2 s5cae15db s8143baab s81f99abd s8e54c47a s8e5df8c7 s8e78436f s8f7f4f58 s9e9494af sd778093e se121dc20 se2242d7c se84b2e5e sebf330c2
 en/texts/prydydd-moch-madog-ap-gruffudd	s432a4384 sd778093e se121dc20 se84b2e5e
 en/texts/prydydd-moch-marwnad-gruffudd	s432a4384 sd778093e se121dc20 se84b2e5e
 en/texts/prydydd-moch-marwnad-gruffudd-ap-hywel	s06974acc s432a4384 s53547bf2 s81f99abd s8e54c47a s8e5df8c7 s8f7f4f58 saac398aa sc65c1a17 sd16dcb96 sd8fcd61d se121dc20 se2242d7c se84b2e5e sebf330c2
-en/texts/prydydd-moch-marwnad-hywel	s432a4384 sd778093e se121dc20 se84b2e5e
+en/texts/prydydd-moch-marwnad-hywel	s06d5c3d9 s09f96917 s13dcb94c s14f7ebf8 s1b719b39 s4073892d s42ae74b1 s432a4384 s45629a82 s4e9a04d1 s8aee0880 s8b4e5141 s981debad sa62f979b sa6967d69 sa935ea09 sb0088fa2 sb0643e93 sc42f4e5b sd778093e se121dc20 se84b2e5e seceb180b see408010 see93c233 sf43c2221 sf889ad5f
 en/texts/prydydd-moch-marwnad-iorwerth	s06974acc s432a4384 s53547bf2 s5cae15db s81f99abd s821c1f87 s8e54c47a s8e5df8c7 s8e78436f s8f7f4f58 sd16dcb96 sd5fa65a1 se121dc20 se2242d7c se84b2e5e sebf330c2
-en/texts/prydydd-moch-marwnad-maredudd	s432a4384 sd778093e se121dc20 se84b2e5e
+en/texts/prydydd-moch-marwnad-maredudd	s094655dd s13dcb94c s1448cbc1 s2466e6a8 s432a4384 s4bd13282 s4e9a04d1 s621fd889 s660c59cf s87eef8e2 s8a4abb00 s8aee0880 s8b4e5141 s8bed9a5e s8e54c47a s981debad sa62f979b sa6967d69 sa935ea09 saeb6b968 sb0088fa2 sc02843b2 sc311f84e sc42f4e5b sd778093e se121dc20 se84b2e5e seceb180b see408010 sf43c2221
 en/texts/prydydd-moch-rhodri-antyrron	s432a4384 sd778093e se121dc20 se84b2e5e
 en/texts/prydydd-moch-rhys-gryg	s432a4384 sd778093e se121dc20 se84b2e5e
 en/texts/red-awstin	s765ced86
