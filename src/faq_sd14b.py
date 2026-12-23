@@ -1,0 +1,41 @@
+# -*- coding: utf-8 -*-
+"""Question-and-answer sets, batch sd14b (23 December 2026): Cynan Garwyn and Clydno Eidyn, in English and Cymraeg."""
+
+FAQ = {
+    "person-cynan-garwyn.html": [
+        ("Who was Cynan Garwyn?",
+         "Cynan Garwyn was king of Powys in the second half of the sixth century, the son of King Brochwel Ysgithrog and Arddun Benasgell, and the brother of Saint Tysilio of Meifod. In his day Powys still held Pengwern, where Shrewsbury stands.",
+         "Pwy oedd Cynan Garwyn?",
+         "Cynan Garwyn oedd brenin Powys yn ail hanner y chweched ganrif, mab y Brenin Brochwel Ysgithrog ac Arddun Benasgell, a brawd Sant Tysilio o Feifod. Yn ei ddydd roedd Powys yn dal i feddu Pengwern, lle saif Amwythig."),
+        ("What does Taliesin’s poem say about him?",
+         "Trawsganu Cynan Garwyn, kept in the Book of Taliesin, praises the gifts he gave the poet, horses with silver trappings and a sword in its sheath among them, and names his battles on the Wye, against the men of Gwent, in Anglesey and beyond the Menai, in Dyfed and in Brycheiniog. Sir Ifor Williams counted it among the dozen poems that hold the genuine work of Taliesin.",
+         "Beth a ddywed cerdd Taliesin amdano?",
+         "Mae Trawsganu Cynan Garwyn, a gedwir yn Llyfr Taliesin, yn moli’r rhoddion a roes i’r bardd, yn eu plith feirch â gorchudd arian a chleddyf yn ei wain, ac yn enwi ei frwydrau ar Wy, yn erbyn gwŷr Gwent, ym Môn a thros Fenai, yn Nyfed ac ym Mrycheiniog. Cyfrifai Syr Ifor Williams hi ymhlith y dwsin o gerddi sy’n cadw gwaith dilys Taliesin."),
+        ("What did Cynan give Saint Beuno?",
+         "The Life of Saint Beuno says that Cynan gave him Gwyddelwern, north of Corwen, where Beuno built a church, and on his deathbed a gold gift, a gwaell, worth sixty cows. Beuno later gave that gift to King Cadwallon of Gwynedd in return for land at Gwaredog in Arfon.",
+         "Beth a roddodd Cynan i Sant Beuno?",
+         "Dywed Buchedd Sant Beuno i Gynan roi iddo Wyddelwern, i’r gogledd o Gorwen, lle cododd Beuno eglwys, ac ar ei wely angau rodd aur, gwaell, gwerth trigain buwch. Yn ddiweddarach rhoddodd Beuno y rhodd honno i’r Brenin Cadwallon o Wynedd yn gyfnewid am dir yng Ngwaredog yn Arfon."),
+        ("Who were his children?",
+         "His sons were Selyf Sarffgadau, the Serpent of Battles, who fell at the battle of Chester, Eiludd, through whom the line of Powys went on, and Dinogad, named in the triads. A later pedigree names a daughter, Tandreg Ddu, the mother of Cadwallon of Gwynedd.",
+         "Pwy oedd ei blant?",
+         "Ei feibion oedd Selyf Sarffgadau, a syrthiodd ym mrwydr Caer, Eiludd, y parhaodd llinach Powys drwyddo, a Dinogad, a enwir yn y trioedd. Mae ach ddiweddarach yn enwi merch, Tandreg Ddu, mam Cadwallon o Wynedd."),
+    ],
+    "person-clydno-eidyn.html": [
+        ("Where was Eidyn?",
+         "Eidyn was the country around the rock of Din Eidyn, Edinburgh, the northern part of the land of the Gododdin by the Firth of Forth. Clydno ruled there before Mynyddog Mwynfawr, whose war band rode from Din Eiddyn to Catraeth.",
+         "Ble roedd Eidyn?",
+         "Eidyn oedd y wlad o gwmpas craig Din Eidyn, Caeredin, rhan ogleddol gwlad y Gododdin ger Moryd Forth. Teyrnasodd Clydno yno o flaen Mynyddog Mwynfawr, y marchogodd ei osgordd o Ddin Eiddyn i Gatraeth."),
+        ("Why did Clydno ride into Arfon?",
+         "The Welsh laws, in the Black Book of Chirk, tell that when Elidir Mwynfawr was killed at Aber Meweddus near Clynnog, the Men of the North came to avenge him. Clydno rode with Rhydderch Hael, Nudd Hael and Mordaf Hael until Rhun son of Maelgwn drove them back and carried the arms of Gwynedd as far as the Forth.",
+         "Pam y marchogodd Clydno i Arfon?",
+         "Mae cyfreithiau Cymru, yn Llyfr Du’r Waun, yn adrodd pan laddwyd Elidir Mwynfawr yn Aber Meweddus ger Clynnog, i Wŷr y Gogledd ddod i’w ddial. Marchogodd Clydno gyda Rhydderch Hael, Nudd Hael a Mordaf Hael nes i Rhun fab Maelgwn eu gyrru’n ôl a chario arfau Gwynedd cyn belled â’r Forth."),
+        ("What was the halter of Clydno Eidyn?",
+         "Cebystr Clydno Eiddin is one of the Thirteen Treasures of the Island of Britain. When he fixed it to a staple at the foot of his bed, he would find in it whatever horse he wished for.",
+         "Beth oedd cebystr Clydno Eidyn?",
+         "Mae Cebystr Clydno Eiddin yn un o Dri Thlws ar Ddeg Ynys Prydain. Pan glymai ef wrth stwffwl wrth draed ei wely, câi ynddo ba farch bynnag a ddymunai."),
+        ("How is Clydno linked with Llanrwst?",
+         "His daughter Euronwy was the mother of Saint Grwst, the patron saint of Llanrwst in the Conwy valley, whose feast, Gŵyl Rwst, falls on 1 December. Rhaeadr Rwst also bears his name.",
+         "Sut mae Clydno’n gysylltiedig â Llanrwst?",
+         "Ei ferch Euronwy oedd mam Sant Grwst, nawddsant Llanrwst yn nyffryn Conwy, y mae ei ŵyl, Gŵyl Rwst, ar 1 Rhagfyr. Mae Rhaeadr Rwst hefyd yn dwyn ei enw."),
+    ],
+}
