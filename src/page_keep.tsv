@@ -19,7 +19,7 @@ cy/athrawon/glyndwr	2542	27	1	0	0	0	11	1	0	0
 cy/athrawon/industrial	2817	27	1	0	0	9	11	1	1	1
 cy/athrawon/kings	2703	27	1	0	0	0	11	1	0	0
 cy/athrawon/medieval	3199	27	1	0	0	0	11	1	0	0
-cy/athrawon/modern	2799	27	1	0	0	0	11	1	0	0
+cy/athrawon/modern	2667	27	1	0	0	0	11	1	0	0
 cy/athrawon/revival	2991	27	1	0	0	0	11	1	0	0
 cy/athrawon/roman	3329	27	1	0	0	0	11	1	0	0
 cy/athrawon/saints	3042	27	1	0	0	0	11	1	0	0
@@ -1035,6 +1035,7 @@ cy/erthyglau/industry	8799	29	1	0	0	456	18	1	43	60
 cy/erthyglau/ingotau-plwm-ceredigion	4349	23	0	0	0	204	10	1	46	12
 cy/erthyglau/inscribed	10659	34	1	0	0	239	65	60	30	25
 cy/erthyglau/iolo	3181	30	2	0	0	0	6	1	0	0
+cy/erthyglau/ivor-the-engine-cymru	5061	23	0	0	0	390	8	1	58	43
 cy/erthyglau/john-lewis-llynwene-a-hanes-prydain-fawr	4353	26	0	0	0	144	5	1	25	12
 cy/erthyglau/john-morris-ac-oes-arthur	4830	25	0	0	0	248	7	1	38	24
 cy/erthyglau/john-williams-a-madog	6045	27	2	0	0	234	5	1	41	19
@@ -1110,6 +1111,7 @@ cy/erthyglau/olrhain-rhyfel-teulu	5558	30	0	0	0	288	7	1	37	31
 cy/erthyglau/pan-aeth-y-cymoedd-i-r-ffynhonnau	6486	26	0	0	0	405	6	1	66	38
 cy/erthyglau/pan-siaradai-maesyfed-gymraeg	4051	21	0	0	0	111	8	1	23	7
 cy/erthyglau/papurau-bulkeley-baron-hill	6923	24	0	0	0	228	9	1	56	10
+cy/erthyglau/patricia-wiltshire	4471	20	0	0	0	340	4	1	51	38
 cy/erthyglau/patrick	3402	25	3	0	0	48	5	1	8	4
 cy/erthyglau/pen-gwyn-enw-cymraeg-y-pengwin	4642	23	2	0	0	155	7	1	22	16
 cy/erthyglau/peniarth-28-a-phedwar-llyfr-hynafol-cymru	8017	29	0	0	0	385	6	1	53	41
@@ -1127,6 +1129,7 @@ cy/erthyglau/prydain-fab-aedd-mawr	4357	23	0	0	0	99	8	1	19	7
 cy/erthyglau/pytheas-a-r-brythoniaid	4964	26	4	0	0	132	9	1	22	12
 cy/erthyglau/r-w-morgan-a-r-normaniaid	5231	27	0	0	0	185	14	1	40	11
 cy/erthyglau/r-w-morgan-rhyfeloedd-y-saeson	4900	27	0	0	0	191	10	1	42	11
+cy/erthyglau/rasys-nos-galan	4944	22	0	0	0	278	8	1	56	20
 cy/erthyglau/revival	10360	21	0	0	0	583	10	1	72	65
 cy/erthyglau/rheilffordd-canolbarth-cymru	7493	25	0	0	0	515	5	1	76	57
 cy/erthyglau/rheilffordd-corris	5948	22	0	0	0	138	8	1	25	12
@@ -2612,7 +2615,7 @@ cy/pobl/dyfnwal-moelmud	6204	42	1	0	3	160	20	1	33	11
 cy/pobl/dyfrig	5554	40	0	0	6	165	94	1	19	22
 cy/pobl/dyfrwyr	6031	28	1	0	1	213	17	1	31	22
 cy/pobl/dylan-ail-don	4789	37	0	0	5	113	71	1	14	13
-cy/pobl/dylan-thomas	5869	47	0	0	1	250	34	1	32	29
+cy/pobl/dylan-thomas	5950	48	0	0	1	250	35	1	32	29
 cy/pobl/eben-fardd	7509	27	0	0	3	315	17	1	57	25
 cy/pobl/edern	3291	18	1	0	1	96	14	1	16	9
 cy/pobl/edeyrn	4337	30	2	0	1	169	8	1	29	15
@@ -5642,6 +5645,7 @@ en/long-reads/industry	8958	29	1	0	0	456	18	1	43	60
 en/long-reads/inscribed	10780	34	1	0	0	239	65	60	30	25
 en/long-reads/iolo	3540	30	2	0	0	0	6	1	0	0
 en/long-reads/iron-and-tinplate	8099	23	0	0	0	451	12	1	52	55
+en/long-reads/ivor-the-engine-wales	5179	23	0	0	0	390	8	1	58	43
 en/long-reads/john-lewis-history-of-great-britain	5208	26	0	0	0	144	5	1	25	12
 en/long-reads/john-morris-age-of-arthur	5218	25	0	0	0	248	7	1	38	24
 en/long-reads/john-williams-madog-enquiry	6450	27	2	0	0	234	5	1	41	19
@@ -5715,12 +5719,14 @@ en/long-reads/neglected-british-history	5648	25	1	0	0	166	6	1	28	15
 en/long-reads/nest	6851	25	0	0	0	196	11	1	22	22
 en/long-reads/newport-ship	8596	27	1	0	0	504	10	1	73	56
 en/long-reads/newton-nottage	8987	28	0	0	0	326	9	1	69	22
+en/long-reads/nos-galan-races	5040	22	0	0	0	278	8	1	56	20
 en/long-reads/odyssey-in-the-atlantic	6309	21	0	0	0	187	9	1	33	15
 en/long-reads/old-churches	6104	23	0	0	0	355	13	1	61	32
 en/long-reads/old-fields-of-north-wales	6434	23	0	0	0	153	8	1	19	16
 en/long-reads/old-quay-house-penally	8446	28	0	0	0	369	11	1	76	24
 en/long-reads/old-radnor-church	8435	26	0	0	0	391	9	1	72	32
 en/long-reads/owain-glyndwr-arms-and-seals	6621	25	0	0	0	266	10	1	45	25
+en/long-reads/patricia-wiltshire	4612	20	0	0	0	340	4	1	51	38
 en/long-reads/patrick	3763	25	3	0	0	48	5	1	8	4
 en/long-reads/peace-petition-guide	5520	24	0	0	0	226	9	1	30	25
 en/long-reads/pembrokeshire-cliff-castles	7514	30	0	0	0	325	8	1	62	26
@@ -6126,7 +6132,7 @@ en/people/dyfnwal-moelmud	6717	42	1	0	3	160	20	1	33	11
 en/people/dyfrig	5932	40	0	0	6	165	94	1	19	22
 en/people/dyfrwyr	6571	28	1	0	1	213	17	1	31	22
 en/people/dylan-ail-don	5092	37	0	0	5	113	71	1	14	13
-en/people/dylan-thomas	6006	47	0	0	1	250	34	1	32	29
+en/people/dylan-thomas	6097	48	0	0	1	250	35	1	32	29
 en/people/eben-fardd	8089	27	0	0	3	315	17	1	57	25
 en/people/edern	3587	18	1	0	1	96	14	1	16	9
 en/people/edeyrn	4685	30	2	0	1	169	8	1	29	15
@@ -7417,7 +7423,7 @@ en/teachers/glyndwr	2584	27	1	0	0	0	11	1	0	0
 en/teachers/industrial	2843	27	1	0	0	9	11	1	1	1
 en/teachers/kings	2824	27	1	0	0	0	11	1	0	0
 en/teachers/medieval	3349	27	1	0	0	0	11	1	0	0
-en/teachers/modern	2807	27	1	0	0	0	11	1	0	0
+en/teachers/modern	2663	27	1	0	0	0	11	1	0	0
 en/teachers/revival	2991	27	1	0	0	0	11	1	0	0
 en/teachers/roman	3276	27	1	0	0	0	11	1	0	0
 en/teachers/saints	3140	27	1	0	0	0	11	1	0	0
