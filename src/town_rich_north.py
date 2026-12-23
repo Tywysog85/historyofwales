@@ -212,7 +212,7 @@ LONG["town-menai-bridge"] = dict(rich=True, en=[
     "## Telford’s bridge",
     "Thomas Telford’s bridge, the largest suspension bridge in the world when it was finished, was built of Penmon stone, its span 130 feet longer than any bridge before it. It opened on 30 January 1826, a hundred feet above the water so that tall sailing ships could pass beneath, and cut the journey from London to Holyhead from 36 hours to 27.[[cite:g23-cadw-menaibridge,g13-pcw-menai,menai-graces]]",
     "## Tysilio’s island",
-    "On Ynys Tysilio, Church Island, stands the little church of Saint Tysilio, one of the most celebrated saints of Wales. It was built in the early 1400s, probably on the site of an older church, and the sea cuts it off at every tide.[[cite:g23-lewis-llandysilio,g23-menai-timeline]]",
+    "On Ynys Tysilio, Church Island, stands the little church of Saint Tysilio, one of the most celebrated saints of Wales. It was built in the early 1400s, probably on the site of an older church, and the causeway can still flood at the highest tides.[[cite:g23-lewis-llandysilio,g23-menai-timeline]]",
     "## Visiting",
     "Menai Heritage tells the story of the town and its two bridges, from the ferry house of 1688, now the Cambria Inn, to the promenade opened by David Lloyd George in 1904.[[cite:g23-menai-timeline]]",
 ], cy=[
@@ -225,7 +225,7 @@ LONG["town-menai-bridge"] = dict(rich=True, en=[
     "## Pont Telford",
     "Pont Thomas Telford oedd y bont grog fwyaf yn y byd pan orffennwyd hi, wedi’i chodi o gerrig Penmon, a’i rhychwant 130 troedfedd yn hwy nag unrhyw bont o’i blaen. Fe’i hagorwyd ar 30 Ionawr 1826, gan troedfedd uwchben y dŵr fel y gallai llongau hwyliau tal fynd odani, a thorrodd y daith o Lundain i Gaergybi o 36 awr i 27.[[cite:g23-cadw-menaibridge,g13-pcw-menai,menai-graces]]",
     "## Ynys Tysilio",
-    "Ar Ynys Tysilio saif eglwys fach Sant Tysilio, un o saint enwocaf Cymru. Fe’i codwyd ar ddechrau’r 1400au, ar safle eglwys hŷn mae’n debyg, ac mae’r môr yn ei hynysu gyda phob llanw.[[cite:g23-lewis-llandysilio,g23-menai-timeline]]",
+    "Ar Ynys Tysilio saif eglwys fach Sant Tysilio, un o saint enwocaf Cymru. Fe’i codwyd ar ddechrau’r 1400au, ar safle eglwys hŷn mae’n debyg, a gall y llanw uchaf orchuddio’r sarn o hyd.[[cite:g23-lewis-llandysilio,g23-menai-timeline]]",
     "## Ymweld",
     "Mae Treftadaeth Menai yn adrodd hanes y dref a’i dwy bont, o dŷ’r fferi yn 1688, Tafarn y Cambria heddiw, hyd at y promenâd a agorwyd gan David Lloyd George yn 1904.[[cite:g23-menai-timeline]]",
 ])

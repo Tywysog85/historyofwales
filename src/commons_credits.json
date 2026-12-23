@@ -2618,6 +2618,15 @@
 "restr": "",
 "terms": "Creative Commons Attribution 4.0"
 },
+"Broom Hall NLW3361621.jpg": {
+"attr": "false",
+"by": "John Thomas (1838–1905), National Library of Wales",
+"credit": "http://dams.llgc.org.uk/behaviour/llgc-id:1125205/fedora-bdef:image/reference The National Library of Wales Catalogue",
+"lic": "Public domain",
+"licu": "",
+"restr": "",
+"terms": "Public domain"
+},
 "Brut y Brenhinedd, folio 1v (4781276).jpg": {
 "attr": "false",
 "by": "Geoffrey of Monmouth",
@@ -6197,18 +6206,6 @@
 "restr": "",
 "terms": "Creative Commons Attribution-Share Alike 2.0"
 },
-"Dyfrig.jpg": {
-"attr": "false",
-"by": "Unknown authorUnknown author",
-"credit": "Early British Kingdoms",
-"flags": [
-"Items with disputed copyright information"
-],
-"lic": "Public domain",
-"licu": "",
-"restr": "",
-"terms": "Public domain"
-},
 "Dylan Thomas Writing Shed, Laugharne.jpg": {
 "attr": "true",
 "by": "DeFacto",
@@ -8198,6 +8195,15 @@
 "restr": "",
 "terms": "Creative Commons Attribution-Share Alike 4.0"
 },
+"Holy Cross Church, Llannor.jpg": {
+"attr": "true",
+"by": "Ellievking1",
+"credit": "Own work",
+"lic": "CC BY-SA 4.0",
+"licu": "https://creativecommons.org/licenses/by-sa/4.0",
+"restr": "",
+"terms": "CC BY-SA 4.0"
+},
 "Holyhead - 2024-06-15 04.jpg": {
 "attr": "true",
 "by": "瑞丽江的河水",
@@ -9691,6 +9697,15 @@
 "licu": "",
 "restr": "",
 "terms": "Public domain"
+},
+"Llanbedrog - Church of St Pedrog Grade II*, Llanbedrog, Gwynedd 01.jpg": {
+"attr": "true",
+"by": "Llywelyn2000",
+"credit": "Own work",
+"lic": "CC BY-SA 4.0",
+"licu": "https://creativecommons.org/licenses/by-sa/4.0",
+"restr": "",
+"terms": "CC BY-SA 4.0"
 },
 "Llanberis from above.JPG": {
 "attr": "false",
@@ -13322,18 +13337,6 @@
 "restr": "",
 "terms": "Public domain"
 },
-"Portread Annie Hughes Griffiths portrait.jpg": {
-"attr": "true",
-"by": "",
-"credit": "",
-"flags": [
-"Images without source"
-],
-"lic": "CC BY 2.0",
-"licu": "https://creativecommons.org/licenses/by/2.0",
-"restr": "",
-"terms": "Creative Commons Attribution 2.0"
-},
 "Post Office Engineers.jpg": {
 "attr": "true",
 "by": "Cardiff Council Flat Holm Project",
@@ -15152,6 +15155,15 @@
 "restr": "",
 "terms": "Creative Commons Attribution-Share Alike 4.0"
 },
+"St Beuno's Church, Botwnnog - geograph.org.uk - 7174381.jpg": {
+"attr": "true",
+"by": "Eirian Evans",
+"credit": "Geograph Britain and Ireland",
+"lic": "CC BY-SA 2.0",
+"licu": "https://creativecommons.org/licenses/by-sa/2.0",
+"restr": "",
+"terms": "CC BY-SA 2.0"
+},
 "St Brynach's Church, Nevern, Pembrokeshire - geograph.org.uk - 7310716.jpg": {
 "attr": "true",
 "by": "Jeff Gogarty",
@@ -16763,6 +16775,15 @@
 "restr": "",
 "terms": "Creative Commons Attribution-Share Alike 2.0"
 },
+"The church, Aber-erch NLW3360970.jpg": {
+"attr": "false",
+"by": "John Thomas (1838–1905), National Library of Wales",
+"credit": "http://dams.llgc.org.uk/behaviour/llgc-id:1126349/fedora-bdef:image/reference The National Library of Wales Catalogue",
+"lic": "Public domain",
+"licu": "",
+"restr": "",
+"terms": "Public domain"
+},
 "The church, Llanfair Talhaearn NLW3364025.jpg": {
 "attr": "false",
 "by": "Thomas, John,",
@@ -17770,6 +17791,15 @@
 "licu": "https://creativecommons.org/licenses/by-sa/2.0",
 "restr": "",
 "terms": "Creative Commons Attribution-Share Alike 2.0"
+},
+"View across pastureland towards Bachellyn Farm, Penrhos - geograph.org.uk - 1937427.jpg": {
+"attr": "true",
+"by": "Eric Jones",
+"credit": "Geograph Britain and Ireland",
+"lic": "CC BY-SA 2.0",
+"licu": "https://creativecommons.org/licenses/by-sa/2.0",
+"restr": "",
+"terms": "CC BY-SA 2.0"
 },
 "View east over Port Eynon - geograph.org.uk - 1315438.jpg": {
 "attr": "true",
@@ -18805,59 +18835,5 @@
 "licu": "https://creativecommons.org/licenses/by-sa/2.0",
 "restr": "",
 "terms": "Creative Commons Attribution-Share Alike 2.0"
-},
-"Llanbedrog - Church of St Pedrog Grade II*, Llanbedrog, Gwynedd 01.jpg": {
-"attr": "true",
-"by": "Llywelyn2000",
-"credit": "Own work",
-"lic": "CC BY-SA 4.0",
-"licu": "https://creativecommons.org/licenses/by-sa/4.0",
-"restr": "",
-"terms": "CC BY-SA 4.0"
-},
-"Holy Cross Church, Llannor.jpg": {
-"attr": "true",
-"by": "Ellievking1",
-"credit": "Own work",
-"lic": "CC BY-SA 4.0",
-"licu": "https://creativecommons.org/licenses/by-sa/4.0",
-"restr": "",
-"terms": "CC BY-SA 4.0"
-},
-"Broom Hall NLW3361621.jpg": {
-"attr": "false",
-"by": "John Thomas (1838–1905), National Library of Wales",
-"credit": "http://dams.llgc.org.uk/behaviour/llgc-id:1125205/fedora-bdef:image/reference The National Library of Wales Catalogue",
-"lic": "Public domain",
-"licu": "",
-"restr": "",
-"terms": "Public domain"
-},
-"View across pastureland towards Bachellyn Farm, Penrhos - geograph.org.uk - 1937427.jpg": {
-"attr": "true",
-"by": "Eric Jones",
-"credit": "Geograph Britain and Ireland",
-"lic": "CC BY-SA 2.0",
-"licu": "https://creativecommons.org/licenses/by-sa/2.0",
-"restr": "",
-"terms": "CC BY-SA 2.0"
-},
-"St Beuno's Church, Botwnnog - geograph.org.uk - 7174381.jpg": {
-"attr": "true",
-"by": "Eirian Evans",
-"credit": "Geograph Britain and Ireland",
-"lic": "CC BY-SA 2.0",
-"licu": "https://creativecommons.org/licenses/by-sa/2.0",
-"restr": "",
-"terms": "CC BY-SA 2.0"
-},
-"The church, Aber-erch NLW3360970.jpg": {
-"attr": "false",
-"by": "John Thomas (1838–1905), National Library of Wales",
-"credit": "http://dams.llgc.org.uk/behaviour/llgc-id:1126349/fedora-bdef:image/reference The National Library of Wales Catalogue",
-"lic": "Public domain",
-"licu": "",
-"restr": "",
-"terms": "Public domain"
 }
 }

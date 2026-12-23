@@ -541,7 +541,7 @@ LONG["robert-recorde"] = dict(
         "Recorde died in 1558. Few men from Wales have left so lasting a mark: his two short lines are written every day, in every land and every language.[[cite:pt-recorde-dwb]]",
     ],
     cy=[
-        "Robert Recorde o Ddinbych-y-pysgod a roddodd yr hafalnod i’r byd. Yn feddyg ac yn un o athrawon mawr ei oes, ysgrifennodd rai o’r llyfrau cynharaf ar rifyddeg, geometreg ac algebra mewn Saesneg plaen, ac yn 1557 tynnodd ddwy linell fer gyfochrog, “am na all dim dau beth fod yn fwy hafal”. Defnyddir ei arwydd ledled y byd hyd heddiw.[[cite:pt-recorde-dwb,dwb-recorde,g68-cassels-recorde,g26-ars-recorde]]",
+        "Robert Recorde o Ddinbych-y-pysgod a roddodd yr hafalnod i’r byd. Yn feddyg ac yn un o athrawon mawr ei oes, ysgrifennodd rai o’r llyfrau cynharaf ar rifyddeg, geometreg ac algebra mewn Saesneg plaen, ac yn 1557 tynnodd ddwy linell fer gyfochrog, “am na all dau beth fod yn fwy hafal”. Defnyddir ei arwydd ledled y byd hyd heddiw.[[cite:pt-recorde-dwb,dwb-recorde,g68-cassels-recorde,g26-ars-recorde]]",
         "|| Ganed | Tua 1512, Dinbych-y-pysgod",
         "|| Teulu ei fam | O Fachynlleth",
         "|| Astudiodd | Rhydychen a Chaergrawnt",
@@ -559,7 +559,7 @@ LONG["robert-recorde"] = dict(
         "## Llyfrau i’r fforwyr",
         "Ysgrifennwyd ei Castle of Knowledge, yn 1556, am sffêr y nefoedd a’r ddaear, i forwyr y cwmni a chwiliai am ffordd fôr i China tua’r gogledd-ddwyrain. Fel ei lyfrau eraill, dysgai drwy sgwrs gyfeillgar rhwng athro a disgybl.[[cite:pt-recorde-dwb]]",
         "## Yr hafalnod",
-        "Yn The Whetstone of Witte, yn 1557, ei lyfr algebra, yn lle’r geiriau “is equal to”, tynnodd Recorde bâr o linellau cyfochrog, “am na all dim dau beth fod yn fwy hafal”. Hwn hefyd oedd y llyfr Saesneg cyntaf i ddefnyddio’r arwyddion plws a minws.[[cite:g68-ia-whetstone,dwb-recorde,g26-ars-recorde]]",
+        "Yn The Whetstone of Witte, yn 1557, ei lyfr algebra, yn lle’r geiriau “is equal to”, tynnodd Recorde bâr o linellau cyfochrog, “am na all dau beth fod yn fwy hafal”. Hwn hefyd oedd y llyfr Saesneg cyntaf i ddefnyddio’r arwyddion plws a minws.[[cite:g68-ia-whetstone,dwb-recorde,g26-ars-recorde]]",
         "> bicause noe .2. thynges, can be moare equalle. | Robert Recorde, The Whetstone of Witte, 1557",
         "## Ei goffa",
         "Bu farw Recorde yn 1558. Prin yw’r Cymry a adawodd farc mor barhaol: ysgrifennir ei ddwy linell fer bob dydd, ym mhob gwlad ac ym mhob iaith.[[cite:pt-recorde-dwb]]",
