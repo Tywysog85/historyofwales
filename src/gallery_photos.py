@@ -2,6 +2,11 @@
 # (Welsh captions: tools/gallery_cy.json; left out: tools/gallery_skip.json).
 # id -> (Commons file name, author, licence, licence link, what it shows EN, CY, width, height)
 GALLERY = {
+ # Monuments of Wales, batch 12: pictures in the text (src/place_long_monuments_22.py, _23.py), 22 December 2026
+ 'mon-malltraeth-yard': ('Malltraeth Yard Standing Stone, Anglesey.jpg', 'RobinLeicester', 'CC BY-SA 4.0', 'https://creativecommons.org/licenses/by-sa/4.0', 'The Malltraeth Yard standing stone near Bodorgan, Anglesey', 'Maen hir Iard Malltraeth ger Bodorgan, Môn', 3571, 2678),
+ 'mon-capel-soar': ('Capel Soar Standing Stone, Llanfaethlu, Anglesey.jpg', 'RobinLeicester', 'CC BY-SA 4.0', 'https://creativecommons.org/licenses/by-sa/4.0', 'The Capel Soar standing stone beside the road near Llanfaethlu', 'Maen hir Capel Soar ger y ffordd wrth Lanfaethlu', 4000, 3000),
+ 'mon-bodewryd': ('The Bodewryd Standing Stone - geograph.org.uk - 1309620.jpg', 'Eric Jones', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The Bodewryd standing stone, Pres Maen, in its field near Llanfechell', 'Maen hir Bodewryd, Pres Maen, yn ei gae ger Llanfechell', 640, 381),
+ 'mon-pen-yr-orsedd': ('Pen Yr Orsedd Standing Stone - geograph.org.uk - 6211596.jpg', 'Chris Andrews', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'One of the two Pen-yr-Orsedd standing stones, Cylch-y-Garn', 'Un o ddau faen hir Pen-yr-Orsedd, Cylch-y-Garn', 1600, 1200),
  # Monuments of Wales, batch 11: pictures in the text (src/place_long_monuments_20.py), 22 December 2026
  'mon-parc-y-gleision': ('Parc-y-Gleision Standing Stone - geograph.org.uk - 7666058.jpg', 'Chris Andrews', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The Parc y Gleision standing stone on the slopes of Cefn Du above Llanrug', 'Maen hir Parc y Gleision ar lethrau Cefn Du uwchben Llanrug', 1600, 1200),
  # Monuments of Wales, batch 10: pictures in the text (src/place_long_monuments_18.py, _19.py), 22 December 2026

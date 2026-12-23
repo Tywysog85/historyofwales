@@ -43,3 +43,5 @@ en/places/cantref-ewias.html /en/people/gruffudd-ap-llywelyn
 en/places/cantref-gwynllwg.html /en/people/william-jones-chartist
 en/long-reads/bulkeley-papers-baron-hill.html /en/people/william-jones
 en/places/sling-and-the-stones-of-arfon.html /en/people/dafydd-ddu-eryri
+en/places/standing-stones-of-llanfechell.html /en/places/cantref-cemais-mon
+en/places/standing-stones-of-llanfechell.html /en/people/william-jones
