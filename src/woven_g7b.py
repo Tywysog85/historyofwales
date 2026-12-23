@@ -191,7 +191,7 @@ WOVEN["event:The equals sign"] = dict(en=[
     "In recent years his whole work has been studied afresh: Jack Williams wrote of him as a Tudor polymath in 2011, Gareth Roberts and Fenny Smith edited Robert Recorde: The Life and Times of a Tudor Mathematician in Cardiff in 2012, and every one of his books has been printed again in facsimile.[[cite:f9a-dwb-recorde]] When the Welsh Country magazine told his story in 2023, it ended with five words that say what his town feels: ‘Tenby’s Son. Tenby’s Pride.’[[cite:g7b7-wc-recorde]]",
     "So two short lines drawn by a doctor from Tenby in 1557 are written today by every child who learns to count, in every language and on every continent, and each time they are written they still say what Recorde meant them to say: that no two things can be more equal.",
 ], cy=[
-    "Yn 1557 ysgrifennodd Robert Recorde o Ddinbych-y-pysgod ddwy linell fer gyfochrog yn ei lyfr The Whetstone of Witte. Dyma’r arwydd hafal cyntaf erioed mewn print, a’i ddewis “am na all dim dau beth fod yn fwy hafal”.[[cite:dwb-recorde,g26-ars-recorde]]",
+    "Yn 1557 ysgrifennodd Robert Recorde o Ddinbych-y-pysgod ddwy linell fer gyfochrog yn ei lyfr The Whetstone of Witte. Dyma’r arwydd hafal cyntaf erioed mewn print, a’i ddewis “am na all dau beth fod yn fwy hafal”.[[cite:dwb-recorde,g26-ars-recorde]]",
     "|| Ganed | Dinbych-y-pysgod, tua 1512",
     "|| Llyfr | The Whetstone of Witte, 1557",
     "|| Rhoddodd i’r byd | Yr arwydd =",
@@ -230,7 +230,7 @@ WOVEN["event:The equals sign"] = dict(en=[
     "Nid yw Dinbych-y-pysgod wedi anghofio ei mab. Y tu mewn i Eglwys y Santes Fair, yr eglwys blwyf ganoloesol fwyaf yng Nghymru, mae cofeb yn anrhydeddu Robert Recorde, dyfeisiwr yr arwydd hafal.[[cite:f9a-pcw-tenby]] Cofeb bortread gerfiedig o 1910 yw hi, a’i hwyneb cerfiedig wedi’i gymryd o bortread yng Nghaergrawnt y credid bryd hynny ei fod yn ei ddangos.[[cite:g7b7-mt-tenby]] Dywed ei geiriau’n syml iddo ‘invent the sign of equality’, ddyfeisio arwydd cydraddoldeb, a phrin y gellid gosod llinell falchach uwchben enw dyn yn eglwys y dref lle cafodd ei eni.[[cite:g7b7-chalkdust]]",
     "!! person-robert-recorde",
     "Yn y blynyddoedd diwethaf astudiwyd ei holl waith o’r newydd: ysgrifennodd Jack Williams amdano fel amlathrylith o oes y Tuduriaid yn 2011, golygodd Gareth Roberts a Fenny Smith Robert Recorde: The Life and Times of a Tudor Mathematician yng Nghaerdydd yn 2012, ac mae pob un o’i lyfrau wedi’i argraffu eto mewn ffacsimili.[[cite:f9a-dwb-recorde]] Pan adroddodd cylchgrawn Welsh Country ei hanes yn 2023, gorffennodd â phum gair sy’n dweud beth mae ei dref yn ei deimlo: ‘Tenby’s Son. Tenby’s Pride.’, mab Dinbych-y-pysgod a balchder Dinbych-y-pysgod.[[cite:g7b7-wc-recorde]]",
-    "Felly mae dwy linell fer a dynnodd meddyg o Ddinbych-y-pysgod yn 1557 yn cael eu hysgrifennu heddiw gan bob plentyn sy’n dysgu cyfrif, ym mhob iaith ac ar bob cyfandir, a phob tro y cânt eu hysgrifennu maent yn dal i ddweud yr hyn a fwriadodd Recorde iddynt ei ddweud: na all dim dau beth fod yn fwy hafal.",
+    "Felly mae dwy linell fer a dynnodd meddyg o Ddinbych-y-pysgod yn 1557 yn cael eu hysgrifennu heddiw gan bob plentyn sy’n dysgu cyfrif, ym mhob iaith ac ar bob cyfandir, a phob tro y cânt eu hysgrifennu maent yn dal i ddweud yr hyn a fwriadodd Recorde iddynt ei ddweud: na all dau beth fod yn fwy hafal.",
 ])
 
 # ==================================================================== The Ffestiniog Railway carries passengers (1864)

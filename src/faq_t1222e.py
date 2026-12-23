@@ -35,9 +35,9 @@ FAQ = {
          "Beth a ddigwyddodd ar Draeth Wdig yn 1797?",
          "Gosododd y llu Ffrengig o 1,400 o ddynion dan y Cyrnol William Tate, a laniodd yng Ngharreg Wastad ar 22 Chwefror 1797, ei arfau i lawr ar Draeth Wdig ar 24 Chwefror, wedi i lu’r Arglwydd Cawdor ymffurfio yno a’r trefwyr yn gwylio."),
         ("When was Fishguard Harbour built?",
-         "The Great Western Railway took over the line in 1889, opened Fishguard and Goodwick station in 1899, and opened the harbour in 1906, after its workers had blasted 1.6 million tonnes of rock from the cliff. The Mauretania called here, and ferries still sail from Goodwick to Rosslare.",
+         "The Great Western Railway took over the line in 1898, opened Goodwick station in 1899, and opened the harbour in 1906, after its workers had blasted 1.6 million tonnes of rock from the cliff. The Mauretania called here, and ferries still sail from Goodwick to Rosslare.",
          "Pryd y codwyd Harbwr Abergwaun?",
-         "Cymerodd Rheilffordd y Great Western y lein drosodd yn 1889, agorodd orsaf Abergwaun ac Wdig yn 1899, ac agorodd yr harbwr yn 1906, wedi i’w gweithwyr ffrwydro 1.6 miliwn tunnell o graig o’r clogwyn. Galwodd y Mauretania yma, ac mae fferïau’n dal i hwylio o Wdig i Rosslare."),
+         "Cymerodd Rheilffordd y Great Western y lein drosodd yn 1898, agorodd orsaf Wdig yn 1899, ac agorodd yr harbwr yn 1906, wedi i’w gweithwyr ffrwydro 1.6 miliwn tunnell o graig o’r clogwyn. Galwodd y Mauretania yma, ac mae fferïau’n dal i hwylio o Wdig i Rosslare."),
     ],
     "town-betws-y-coed.html": [
         ("What does Betws-y-Coed mean?",
