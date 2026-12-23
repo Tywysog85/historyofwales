@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Showing Ifan suggested additions inside his own 3D model** (23 Dec 2026, Sycharth fields): copy `src/static/recon/<id>/` to scratch, patch the copy's `app.js` to expose its scene and camera and to stop the draw loop, then add new parts by script, reusing the model's own corn, hay, thatch and horses, and photograph them. His files are never touched. Scripts: `/mnt/project-files/3d-reviews/sycharth-review/23dec-fields/how/`. Gotcha: a cloned material must not keep the old one's shader patch (`onBeforeCompile`) unless its extra data comes too, or it draws black. Before drawing a north arrow, read the model's own Map panel: in Sycharth's file true north is 45° off the model's axes (`Ko`/`Cu` in `app.js`).
 - **Escape with stacked windows** (23 Dec 2026, review list 9): the top window calls `preventDefault()` (search also `stopPropagation()`); lower ones (chapter in `app.js`, Menu, pop-ups) ignore Escape when `e.defaultPrevented`.
 - **Reading progress by bands** (23 Dec 2026): `site.js` counts 20 bands of the visible `.prose` body (`hc-readb`, both EN and CY addresses), finished only when the last body paragraph shows and 15 bands are passed; jumping to references no longer counts.
 - **Cymraeg JSON-LD inside nested nodes** (23 Dec 2026): a node may carry `x-cy` (Welsh name/text/url); `welshpages._ld_lang` swaps it in on the CY page and drops it on the EN one.
