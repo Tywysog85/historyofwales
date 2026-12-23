@@ -1,0 +1,25 @@
+"""FAQ for the 24 to 27 December 2026 Facebook pages (src/lr_noson_gyflaith.py, src/lr_christmas_truce.py, src/lr_dan_yr_ogof.py)."""
+FAQ = {
+    "story-welsh-christmas-customs.html": [
+        ("What is Noson Gyflaith?",
+         "Noson Gyflaith is the toffee evening of north Wales, kept on Christmas Eve and in some places at New Year. Families and friends had supper, played games, told stories and pulled toffee, called cyflaith, to stay awake for the plygain, the carol service before dawn.",
+         "Beth yw Noson Gyflaith?",
+         "Noson o wneud cyflaith yng ngogledd Cymru yw Noson Gyflaith, a gedwid ar Noswyl Nadolig ac adeg y Calan mewn rhai mannau. Byddai teulu a ffrindiau’n cael swper, yn chwarae, yn adrodd straeon ac yn tynnu cyflaith i gadw ar ddihun at y plygain, y gwasanaeth carolau cyn y wawr."),
+        ("How do you make Welsh cyflaith?",
+         "Sugar is melted slowly in boiling water, then lemon juice and butter go in and it is boiled without stirring until a drop hardens at once in cold water. It is poured on a greased slab, and everyone butters their hands and pulls it while it is hot until it turns golden.",
+         "Sut mae gwneud cyflaith?",
+         "Toddir siwgr yn araf mewn dŵr berwedig, yna ychwanegir sudd lemwn a menyn a’i ferwi heb ei droi nes bod diferyn yn caledu ar unwaith mewn dŵr oer. Fe’i harllwysir ar garreg wedi’i hiro, a bydd pawb yn rhoi menyn ar eu dwylo ac yn ei dynnu’n boeth nes iddo droi’n euraid."),
+        ("What time was the plygain held?",
+         "Between three and six o’clock on Christmas morning, with six becoming more usual as time went on. People walked to church in the dark with their own candles. Most plygain services today are held in the evening.",
+         "Am faint o’r gloch y cynhelid y plygain?",
+         "Rhwng tri a chwech o’r gloch fore Nadolig, a chwech yn dod yn fwy arferol gydag amser. Cerddai pobl i’r eglwys yn y tywyllwch â’u canhwyllau eu hunain. Gyda’r nos y cynhelir y rhan fwyaf o’r gwasanaethau plygain heddiw."),
+        ("Was Christmas ever banned in Wales?",
+         "Yes. On 8 June 1647 Parliament ordered that Christmas, Easter and Whitsun should no longer be observed in England or the ‘Dominion of Wales’, and gave servants and apprentices every second Tuesday of the month instead. Church accounts show that many parishes in the kingdom went on keeping Christmas.",
+         "A waharddwyd y Nadolig yng Nghymru erioed?",
+         "Do. Ar 8 Mehefin 1647 gorchmynnodd y Senedd na ddylid cadw’r Nadolig, y Pasg na’r Sulgwyn mwyach yn Lloegr nac yng Nghymru, a rhoddodd bob ail ddydd Mawrth o’r mis i weision a phrentisiaid yn eu lle. Dengys cyfrifon eglwysi fod llawer o blwyfi’r deyrnas wedi dal i gadw’r Nadolig."),
+        ("What was Holming Day?",
+         "It was the Gower name for St Stephen’s Day, 26 December, when men and boys beat the bare arms of women and maidservants with bundles of holly called holms. The law had ended it in Tenby by 1857, and it was still known at Llanmadoc in 1879.",
+         "Beth oedd Holming Day?",
+         "Dyna enw Gŵyr ar Ŵyl San Steffan, 26 Rhagfyr, pan fyddai dynion a bechgyn yn curo breichiau noeth merched a morynion â sypiau o gelyn a elwid yn ‘holms’. Roedd y gyfraith wedi rhoi terfyn arno yn Ninbych-y-pysgod erbyn 1857, ac roedd yn dal yn fyw yn Llanmadog yn 1879."),
+    ],
+}
