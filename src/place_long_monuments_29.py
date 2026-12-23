@@ -260,6 +260,8 @@ LONG["garn-turne-and-the-tombs-of-wolfscastle"] = _page([
      "-> place-carregsamson.html | Carreg Samson, Abercastell"),
     ("-> place-garn-wen-and-pen-rhiw-tombs-of-goodwick.html | Garn Wen and Pen-rhiw, Goodwick",
      "-> place-garn-wen-and-pen-rhiw-tombs-of-goodwick.html | Garn Wen a Phen-rhiw, Wdig"),
+    ("-> place-standing-stones-of-hayscastle-and-wolfscastle.html | Standing Stones of Hayscastle and Wolfscastle",
+     "-> place-standing-stones-of-hayscastle-and-wolfscastle.html | Meini Hirion Cas-lai a Chas-blaidd"),
     ("-> town-haverfordwest.html | Haverfordwest",
      "-> town-haverfordwest.html | Hwlffordd"),
     ("-> town-fishguard.html | Fishguard",

@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-23", "Mynachlog-ddu, Waun Mawn and Hayscastle", "Mynachlog-ddu, Waun Mawn a Chas-lai",
+     "More Monuments of Wales from the Preseli country and beyond: the standing stones of Mynachlog-ddu, Waun Mawn on the open moor with the stones of Tafarn-y-Bwlch, and the standing stones of Hayscastle and Wolfscastle.",
+     "Rhagor o Henebion Cymru o wlad y Preseli a thu hwnt: meini hirion Mynachlog-ddu, Waun Mawn ar y rhostir agored gyda meini Tafarn-y-Bwlch, a meini hirion Cas-lai a Chas-blaidd.",
+     "place-waun-mawn-and-the-stones-of-tafarn-y-bwlch.html"),
     ("2026-12-23", "Dyffryn, Maenclochog and Bedd Morris", "Dyffryn, Maenclochog a Bedd Morris",
      "More Monuments of Wales below Preseli: the Dyffryn stone circle by the Syfynwy and the stones of Puncheston, the standing stones round Maenclochog, the village of the ringing stone, and Bedd Morris with the Parc-y-Meirw stone row above Cwm Gwaun.",
      "Rhagor o Henebion Cymru islaw’r Preseli: cylch cerrig Dyffryn wrth y Syfynwy a meini Cas-mael, y meini hirion o amgylch Maenclochog, pentref y maen sy’n canu, a Bedd Morris gyda rhes feini Parc-y-Meirw uwchben Cwm Gwaun.",
