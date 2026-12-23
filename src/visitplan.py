@@ -989,7 +989,9 @@ def pages():
             f'<fieldset><legend>{bi("What would you like to see?", "Beth hoffech chi ei weld?")}</legend><div class="vp-chips"><button type="button" class="vp-kall" aria-pressed="true">{bi("All", "Y cyfan")}</button>{kinds}</div></fieldset>'
             f'<div class="vp-opts"><label><input type="checkbox" name="free"> {bi("Free entry only", "Mynediad am ddim yn unig")}</label>'
             f'<label><input type="checkbox" name="out"> {bi("Include places you can only see from the road", "Cynnwys lleoedd y gallwch eu gweld o’r ffordd yn unig")}</label>'
-            f'<label>{bi("Set off at", "Cychwyn am")} <select name="t">{times}</select></label></div>'
+            f'<label>{bi("Set off at", "Cychwyn am")} <select name="t">{times}</select></label>'
+            # an optional visit date: the opening hours and closures are worked out for it (review list 9, 3rd list no. 24)
+            f'<label>{bi("Visit date", "Dyddiad yr ymweliad")} <input type="date" name="d"></label></div>'
             f'<p class="vp-go"><button type="submit" class="btn solid">{bi("Plan my day", "Cynllunio fy niwrnod")} →</button></p></form>'
             f'<noscript><p class="muted">{bi("The planner needs JavaScript. The ready-made days below work without it.", "Mae angen JavaScript ar y cynlluniwr. Mae’r diwrnodau parod isod yn gweithio hebddo.")}</p></noscript>'
             f'<div id="vp-out" class="vp-out" aria-live="polite"></div>')
@@ -1099,11 +1101,12 @@ CSS = """
 .vp-opts { display: flex; flex-wrap: wrap; gap: .7rem 1.6rem; color: var(--muted); font-size: .95rem }
 .vp-opts label { display: inline-flex; align-items: center; gap: .45rem; min-height: 44px }
 .vp-opts input[type=checkbox] { width: 1.15rem; height: 1.15rem; accent-color: var(--gold) }
-.vp-opts select { font: inherit; padding: .35rem .5rem; border-radius: 8px; background: var(--night); color: var(--ink); border: 1px solid var(--line) }
+.vp-opts select, .vp-opts input[type=date] { font: inherit; padding: .35rem .5rem; border-radius: 8px; background: var(--night); color: var(--ink); border: 1px solid var(--line) }
 .vp-go { margin: 0 }
 .vp-out:empty { display: none }
 .vp-out { margin-top: 1.6rem; scroll-margin-top: 5rem }
 .vp-day { display: grid; gap: 1rem }
+.vp-day > .vp-note { margin: -.4rem 0 0 }
 .vp-sum { display: flex; flex-wrap: wrap; gap: .3rem 1.4rem; align-items: baseline; margin: 0; font-size: 1.02rem }
 .vp-sum b { font-family: var(--f-display, inherit); font-size: 1.5rem; color: var(--gold) }
 .vp-sum span { color: var(--muted) }
