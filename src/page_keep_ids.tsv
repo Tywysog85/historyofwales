@@ -2844,23 +2844,23 @@ cy/testunau/armes-prydein-fawr	s20bc9d0c s24fd49ef s4a6b1d7d s50077082 s6546149c
 cy/testunau/armes-prydein-fechan	s0797223e s1bb9cf14 s20bc9d0c s50077082 s77ca4478 sc210a713 scd38dd15 sf7044161
 cy/testunau/asswynaf	s0828ccd2 s0a3c64b8 s138bb080 s174cec7a s1e40f136 s204ba2bb s25b1326b s352969fe s4ea7987c s578571ff s5b341b91 s7c719036 s85c53880 s8a4abb00 sa243c90f sb0198214 sb133d023 sc665a913 se2fcb9ae se6b02fa6 sf1bc68a0 sfb3d7e3e
 cy/testunau/auguries	p87d52362 pb4f2f433 s04249529 s07da2ef7 s0a32d336 s0d2404c8 s1e7f344a s2e5fb613 s336d1305 s463eb97a s5cb2820c s76c4bb4c s898e2897 s8ac3ea81 sab80f59a scb6895b8 se834b4f4 se85d4d42
-cy/testunau/awdl-cymryd-crefydd	s432a4384 se84b2e5e
+cy/testunau/awdl-cymryd-crefydd	s0d7e99c5 s248bd662 s28c865ad s432a4384 s635da9e0 s88b3b32c sa935ea09 sb7980cd6 sdc708ca9 se84a01ed se84b2e5e seb9d8cd9 sf55d47a3
 cy/testunau/baglawg-byddin	s0ce745db s0d0b08ab s26e254d1 s2b3e0cc0 s4854b352 s5fe49e19 s928c2fa4 sa37d34bc sb1e84309 sd365a7c7 sde234ca8 se8e805ff se9952548 sf93d856d
 cy/testunau/bardic	s0a2ac4be s0f7bdcdc s0fdf618f s207ea71e s2db1f2a7 s31546b86 s4c048ef3 s548269d6 s5c683a7d s6512ea84 s74a29be7 s7bedf4fc s80e2e8cf s9616f943 s981debad s99803854 saeb6b968 saf2aeb31 sb7fff248 sc0eb4c9b sd0a5b4a9 se5559a1f sf2575c75
 cy/testunau/bendith-y-wenwas	s138bb080 s1e40f136 s1f792318 s4f19a9d3 s578571ff s5b341b91 s9f6c2cd8 sb9026be1 sbdc8408e sbf338aad sc665a913 sf1eb2a1f
 cy/testunau/benfras	s18c99ea7 s3ef63542 s56c41dc5 s5acbb2f0 s609c12bf s60ad595d s64be80fe s857456d8 sa2cfde52 sa45e94ff sb89cc126 sc2c81646 sce991c91 sd1ca1dac sd8caf734 sdaf52332 sdc708ca9 se3838aed se433d6d3 se834b4f4 seef08d94
 cy/testunau/benfras-cynnydd-llywelyn	s432a4384 sb005b0dc sd778093e sdaaf14e3 se84b2e5e
-cy/testunau/benfras-englynion-angau	s432a4384 sdaaf14e3 se84b2e5e
-cy/testunau/benfras-gwr-a-wnaeth	s432a4384 s9e9494af sce09595d sd778093e sdaaf14e3 se84b2e5e
-cy/testunau/benfras-hanbych-well	s432a4384 s9e9494af sd778093e sdaaf14e3 se84b2e5e
+cy/testunau/benfras-englynion-angau	s18fb8ed5 s28c865ad s2a495916 s3ef63542 s4037c6b3 s432a4384 s4c94d8a6 s56c41dc5 s5acbb2f0 s5ce168fc s84955881 s8bed9a5e s8e54c47a s93979606 s956b2c08 sb70207c7 sb89cc126 sbb310c11 sd1ca1dac sdaaf14e3 se3838aed se834b4f4 se84b2e5e
+cy/testunau/benfras-gwr-a-wnaeth	s240a8d6b s28c865ad s432a4384 s43af59d7 s4e9a04d1 s84a648d2 s86d63679 s9e9494af sc404a519 sce09595d sd778093e sdaaf14e3 sdaf52332 sdc708ca9 se84b2e5e
+cy/testunau/benfras-hanbych-well	s28c865ad s2a495916 s432a4384 s4e9a04d1 s86d63679 s9e9494af sc8c8d2e5 sd778093e sdaaf14e3 se84b2e5e sec83c65f sf55d47a3
 cy/testunau/benfras-mab-duw	s432a4384 s9e9494af sd778093e sdaaf14e3 se84b2e5e
 cy/testunau/benfras-marwnad-dafydd	p85d0eabc s171e8bf7 s187fa585 s28bba840 s32e967d6 s432a4384 s4c8e1f16 s7aa9d219 s8a1f6687 s8a646f55 sb4f91bc7 scc4a2172 sd778093e sdaaf14e3 sdbcdea17 se3838aed se84b2e5e sfd85bf13 sff3c20d5
 cy/testunau/benfras-marwnad-gruffudd	s432a4384 sd778093e sdaaf14e3 se84b2e5e
 cy/testunau/benfras-marwnad-gruffudd-ab-ednyfed	s2838fb73 s432a4384 sdaaf14e3 se84b2e5e
 cy/testunau/benfras-marwnad-llywelyn	s432a4384 s9e9494af sd778093e sdaaf14e3 se84b2e5e
 cy/testunau/benfras-marwnad-tri	s432a4384 sd778093e sdaaf14e3 se84b2e5e
-cy/testunau/benfras-moliant-llywelyn	s432a4384 sb005b0dc sd778093e sdaaf14e3 se84b2e5e
-cy/testunau/benfras-saesneg	s432a4384 sdaaf14e3 se84b2e5e
+cy/testunau/benfras-moliant-llywelyn	s16900394 s2a495916 s4037c6b3 s426da175 s432a4384 s4c94d8a6 s549603ec s64be80fe s6e83916a sb005b0dc sc955eb1a sce09595d sd778093e sdaaf14e3 sdaf52332 sdc708ca9 se84b2e5e seef08d94 sf55d47a3
+cy/testunau/benfras-saesneg	s0d7e99c5 s28c865ad s2b0f6ce8 s318aa5a3 s432a4384 s4bd13282 s549603ec sa45e94ff sbb310c11 sc8c8d2e5 sdaaf14e3 se3838aed se84b2e5e sef524c1b sef621ec5 sf55d47a3 sf6d88664
 cy/testunau/bid-goch-crib-ceiliog	s26e254d1 s2b3e0cc0 s4854b352 s5fe49e19 s64fda1e1 s928c2fa4 s92bda923 sa37d34bc sb1e84309 sd365a7c7 sde234ca8 se8e805ff se9952548
 cy/testunau/bidiau	s0a32d336 s0dcf6654 s193ecf9c s4854b352 s4e9a04d1 s5ace2da1 s5b763445 sbf338aad sdfc339a7 se3d81382
 cy/testunau/bleddyn	s18c99ea7 s2ed7813f s3cbdd93f s4037c6b3 s432a4384 s44500316 s517ce282 s6ec52d05 s8e03b761 s960b2bc7 sa2cfde52 sb89cc126 sbdb6e322 sbf067235 scd2de1ef sd1ca1dac sd6fed7c1 se834b4f4 se84b2e5e
@@ -6403,23 +6403,23 @@ en/texts/armes-prydein-fawr	s20bc9d0c s24fd49ef s4a6b1d7d s50077082 s6546149c s7
 en/texts/armes-prydein-fechan	s0797223e s1bb9cf14 s20bc9d0c s50077082 s77ca4478 sc210a713 scd38dd15 sf7044161
 en/texts/asswynaf	s0828ccd2 s0a3c64b8 s138bb080 s174cec7a s1e40f136 s204ba2bb s25b1326b s352969fe s4ea7987c s578571ff s5b341b91 s7c719036 s85c53880 s8a4abb00 sa243c90f sb0198214 sb133d023 sc665a913 se2fcb9ae se6b02fa6 sf1bc68a0 sfb3d7e3e
 en/texts/auguries	p87d52362 pb4f2f433 s04249529 s07da2ef7 s0a32d336 s0d2404c8 s1e7f344a s2e5fb613 s336d1305 s463eb97a s5cb2820c s76c4bb4c s898e2897 s8ac3ea81 sab80f59a scb6895b8 se834b4f4 se85d4d42
-en/texts/awdl-cymryd-crefydd	s432a4384 se84b2e5e
+en/texts/awdl-cymryd-crefydd	s0d7e99c5 s248bd662 s28c865ad s432a4384 s635da9e0 s88b3b32c sa935ea09 sb7980cd6 sdc708ca9 se84a01ed se84b2e5e seb9d8cd9 sf55d47a3
 en/texts/baglawg-byddin	s0ce745db s0d0b08ab s26e254d1 s2b3e0cc0 s4854b352 s5fe49e19 s928c2fa4 sa37d34bc sb1e84309 sd365a7c7 sde234ca8 se8e805ff se9952548 sf93d856d
 en/texts/bardic	s0a2ac4be s0f7bdcdc s0fdf618f s207ea71e s2db1f2a7 s31546b86 s4c048ef3 s548269d6 s5c683a7d s6512ea84 s74a29be7 s7bedf4fc s80e2e8cf s9616f943 s981debad s99803854 saeb6b968 saf2aeb31 sb7fff248 sc0eb4c9b sd0a5b4a9 se5559a1f sf2575c75
 en/texts/bendith-y-wenwas	s138bb080 s1e40f136 s1f792318 s4f19a9d3 s578571ff s5b341b91 s9f6c2cd8 sb9026be1 sbdc8408e sbf338aad sc665a913 sf1eb2a1f
 en/texts/benfras	s18c99ea7 s3ef63542 s56c41dc5 s5acbb2f0 s609c12bf s60ad595d s64be80fe s857456d8 sa2cfde52 sa45e94ff sb89cc126 sc2c81646 sce991c91 sd1ca1dac sd8caf734 sdaf52332 sdc708ca9 se3838aed se433d6d3 se834b4f4 seef08d94
 en/texts/benfras-cynnydd-llywelyn	s432a4384 sb005b0dc sd778093e sdaaf14e3 se84b2e5e
-en/texts/benfras-englynion-angau	s432a4384 sdaaf14e3 se84b2e5e
-en/texts/benfras-gwr-a-wnaeth	s432a4384 s9e9494af sce09595d sd778093e sdaaf14e3 se84b2e5e
-en/texts/benfras-hanbych-well	s432a4384 s9e9494af sd778093e sdaaf14e3 se84b2e5e
+en/texts/benfras-englynion-angau	s18fb8ed5 s28c865ad s2a495916 s3ef63542 s4037c6b3 s432a4384 s4c94d8a6 s56c41dc5 s5acbb2f0 s5ce168fc s84955881 s8bed9a5e s8e54c47a s93979606 s956b2c08 sb70207c7 sb89cc126 sbb310c11 sd1ca1dac sdaaf14e3 se3838aed se834b4f4 se84b2e5e
+en/texts/benfras-gwr-a-wnaeth	s240a8d6b s28c865ad s432a4384 s43af59d7 s4e9a04d1 s84a648d2 s86d63679 s9e9494af sc404a519 sce09595d sd778093e sdaaf14e3 sdaf52332 sdc708ca9 se84b2e5e
+en/texts/benfras-hanbych-well	s28c865ad s2a495916 s432a4384 s4e9a04d1 s86d63679 s9e9494af sc8c8d2e5 sd778093e sdaaf14e3 se84b2e5e sec83c65f sf55d47a3
 en/texts/benfras-mab-duw	s432a4384 s9e9494af sd778093e sdaaf14e3 se84b2e5e
 en/texts/benfras-marwnad-dafydd	p85d0eabc s171e8bf7 s187fa585 s28bba840 s32e967d6 s432a4384 s4c8e1f16 s7aa9d219 s8a1f6687 s8a646f55 sb4f91bc7 scc4a2172 sd778093e sdaaf14e3 sdbcdea17 se3838aed se84b2e5e sfd85bf13 sff3c20d5
 en/texts/benfras-marwnad-gruffudd	s432a4384 sd778093e sdaaf14e3 se84b2e5e
 en/texts/benfras-marwnad-gruffudd-ab-ednyfed	s2838fb73 s432a4384 sdaaf14e3 se84b2e5e
 en/texts/benfras-marwnad-llywelyn	s432a4384 s9e9494af sd778093e sdaaf14e3 se84b2e5e
 en/texts/benfras-marwnad-tri	s432a4384 sd778093e sdaaf14e3 se84b2e5e
-en/texts/benfras-moliant-llywelyn	s432a4384 sb005b0dc sd778093e sdaaf14e3 se84b2e5e
-en/texts/benfras-saesneg	s432a4384 sdaaf14e3 se84b2e5e
+en/texts/benfras-moliant-llywelyn	s16900394 s2a495916 s4037c6b3 s426da175 s432a4384 s4c94d8a6 s549603ec s64be80fe s6e83916a sb005b0dc sc955eb1a sce09595d sd778093e sdaaf14e3 sdaf52332 sdc708ca9 se84b2e5e seef08d94 sf55d47a3
+en/texts/benfras-saesneg	s0d7e99c5 s28c865ad s2b0f6ce8 s318aa5a3 s432a4384 s4bd13282 s549603ec sa45e94ff sbb310c11 sc8c8d2e5 sdaaf14e3 se3838aed se84b2e5e sef524c1b sef621ec5 sf55d47a3 sf6d88664
 en/texts/bid-goch-crib-ceiliog	s26e254d1 s2b3e0cc0 s4854b352 s5fe49e19 s64fda1e1 s928c2fa4 s92bda923 sa37d34bc sb1e84309 sd365a7c7 sde234ca8 se8e805ff se9952548
 en/texts/bidiau	s0a32d336 s0dcf6654 s193ecf9c s4854b352 s4e9a04d1 s5ace2da1 s5b763445 sbf338aad sdfc339a7 se3d81382
 en/texts/bleddyn	s18c99ea7 s2ed7813f s3cbdd93f s4037c6b3 s432a4384 s44500316 s517ce282 s6ec52d05 s8e03b761 s960b2bc7 sa2cfde52 sb89cc126 sbdb6e322 sbf067235 scd2de1ef sd1ca1dac sd6fed7c1 se834b4f4 se84b2e5e
