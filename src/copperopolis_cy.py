@@ -31,6 +31,7 @@ P = [
  "Mae’r cymysgedd yn yr Hafod yn 1848 yn dangos beth oedd ystyr hyn. Gellid trin mwyn o dde-orllewin Lloegr ochr yn ochr â defnydd o Giwba ac o Burra yn Ne Awstralia. Daeth ffwrneisi Abertawe ag ardaloedd mwyngloddio pell i mewn i un drefn gynhyrchu.[[cite:op-commodities]]",
  "!! hafod",
  "Disgrifia’r haneswyr Chris Evans ac Olivia Saunders hyn fel diwydiant wedi’i gyd-blethu’n fyd-eang. Mae eu hymchwil hefyd yn dilyn y gwahanol fathau o lafur o’i fewn: ymfudwyr medrus, Affricanwyr caeth a gweithwyr ar gytundeb caeth. Nid oedd y bobl hyn yn rhannu’r un hawliau na’r un amodau. Mae hanes a adroddir o ben Cymreig y fordaith yn unig yn colli llawer o’r gwaith a wnaeth y metel yn bosibl.[[cite:op-worldcopper]]",
+ "-> story-welsh-copper-chile.html | Gweithwyr Copr Cymru yn Chile",
  "## Y Vivianiaid a’r dref a dyfai",
  "Tyfodd yr Hafod ar dir rhwng Camlas Abertawe a’r Tawe. Gallai glo gyrraedd o’r tir mawr, tra deliai ceiau’r afon â mwyn a nwyddau gorffenedig. Helpodd y gwaith i dynnu anheddiad newydd o’i gwmpas. O tua 1837, datblygodd y Vivianiaid strydoedd cynlluniedig Trevivian, sy’n rhan o’r Hafod heddiw.[[cite:op-cadw]]",
  "!! trevivian",

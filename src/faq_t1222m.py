@@ -17,9 +17,9 @@ FAQ = {
          "Sut y dihangodd Harri Tudur drwy Ddinbych-y-pysgod?",
          "Yn 1471 daeth Dafydd ap Thomas â Harri, pedair ar ddeg oed bryd hynny, a’i ewythr Siasbar o Gastell Penfro i Ddinbych-y-pysgod. Buont yn cuddio yn y dref am rai dyddiau nes cael llong i’w cario ymaith, a glaniasant yn Llydaw. Griffith White oedd y maer ar y pryd, a phan ddaeth Harri’n frenin rhoddodd i White brydles ar diroedd y goron o amgylch y dref."),
         ("Who was Robert Recorde?",
-         "A mathematician and doctor born at Tenby about 1512. He wrote his mathematics in English, and in his algebra, The Whetstone of Witte of 1557, the equals sign first appears, ‘because no two things can be more equal’. His arithmetic, The Grounde of Artes of 1543, stayed in print for over 150 years.",
+         "A mathematician and doctor born at Tenby about 1512. He wrote his mathematics in English, and in his algebra, The Whetstone of Witte of 1557, the equals sign first appears, ‘bicause noe 2 thynges can be moare equalle’. His arithmetic, The Grounde of Artes of 1543, stayed in print for over 150 years.",
          "Pwy oedd Robert Recorde?",
-         "Mathemategydd a meddyg a aned yn Ninbych-y-pysgod tua 1512. Ysgrifennodd ei fathemateg yn Saesneg, ac yn ei algebra, The Whetstone of Witte yn 1557, yr ymddangosodd yr arwydd hafal gyntaf, ‘because no two things can be more equal’, am na all dau beth fod yn fwy cyfartal. Arhosodd ei lyfr rhifyddeg, The Grounde of Artes o 1543, mewn print am dros 150 o flynyddoedd."),
+         "Mathemategydd a meddyg a aned yn Ninbych-y-pysgod tua 1512. Ysgrifennodd ei fathemateg yn Saesneg, ac yn ei algebra, The Whetstone of Witte yn 1557, yr ymddangosodd yr arwydd hafal gyntaf, ‘bicause noe 2 thynges can be moare equalle’, am na all dau beth fod yn fwy cyfartal. Arhosodd ei lyfr rhifyddeg, The Grounde of Artes o 1543, mewn print am dros 150 o flynyddoedd."),
     ],
     "town-llanuwchllyn.html": [
         ("What does Llanuwchllyn mean?",

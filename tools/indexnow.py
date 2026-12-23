@@ -14,7 +14,11 @@ sends every page instead (in lists of up to 10,000), for when every address has 
 is what the Mini-PC publish (_work\\publish\\publish.ps1) runs after each upload: it sends only the pages
 whose content changed since the last successful send (it keeps the fingerprints it sent in that file),
 so the same pages are not sent again every hour. With no state file yet it sends every page once.
-Works on Windows and Linux; prints plain UTF-8.
+With --commit <hash> it waits until the live version.txt shows that commit, so it never reports a version that is not up.
+An address that has gone from the page list is sent too, but only once the live site forwards it to a new address
+(Ifan's list, 23 Dec 2026); one that does not forward is kept in the state file, printed, and looked at again next time.
+Nothing here ever removes a page.
+Works on Windows and Linux; prints plain UTF-8. Tests: python3 tools/test_publish_checks.py
 """
 import datetime, json, os, sys, time, urllib.error, urllib.request
 from urllib.parse import urlparse
@@ -57,20 +61,65 @@ def send(base, urls):
     return False
 
 
+class _NoFollow(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, *a, **k):
+        return None
+
+
+def forwards(url):
+    """True when the live site answers the address with a permanent forward."""
+    try:
+        req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": "historyofwales-indexnow/1.0"})
+        urllib.request.build_opener(_NoFollow).open(req, timeout=30).close()
+        return False
+    except urllib.error.HTTPError as ex:
+        return ex.code in (301, 308)
+    except Exception:
+        return False
+
+
+def is_live(base, commit, tries=12, wait=20):
+    """True once the live version.txt names this commit."""
+    for attempt in range(tries):
+        try:
+            req = urllib.request.Request(f"{base}version.txt?t={int(time.time())}", headers={"User-Agent": "historyofwales-indexnow"})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                if r.read().decode("utf-8", "replace").split("\n")[0].strip() == commit:
+                    return True
+        except Exception as ex:
+            print("Could not read the live version yet:", ex)
+        if attempt < tries - 1:
+            time.sleep(wait)
+    return False
+
+
+def changed(marks, sent, since):
+    """Pages to send: a new fingerprint, and a "last changed" date not older than the last send (when only the way the
+    fingerprint is worked out changes, the dates stay where they were and nothing is sent again)."""
+    return [p for p, v in marks.items() if p not in sent or (sent[p] != v[0] and v[1] >= since)]
+
+
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     state_path = option("--state")
-    if state_path in args:
-        args.remove(state_path)
+    commit = option("--commit")
+    for x in (state_path, commit):
+        if x in args:
+            args.remove(x)
     send_all = "--all" in sys.argv
     base = (args[0] if args else "https://historyofwales.cymru/").rstrip("/") + "/"
     today = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
 
-    sent = None   # page -> fingerprint already sent (state mode only)
+    if commit and not is_live(base, commit):
+        print("The new version is not showing on the live site yet; nothing sent, the pages wait for the next publish.")
+        return
+
+    sent, since = None, ""   # page -> fingerprint already sent (state mode only), and the day of the last send
     if state_path and os.path.exists(state_path):
         try:
             with open(state_path, encoding="utf-8") as f:
                 sent = json.load(f)
+            since = sent.pop("_day", "") or datetime.datetime.fromtimestamp(os.path.getmtime(state_path), datetime.timezone.utc).strftime("%Y-%m-%d")
         except Exception as ex:
             print("Could not read the state file, sending every page:", ex)
     if state_path and sent is None:
@@ -94,10 +143,20 @@ def main():
     if send_all:
         pages = list(marks)
     elif state_path:
-        pages = [p for p, v in marks.items() if sent.get(p) != v[0]]
+        pages = changed(marks, sent, since)
     else:
         pages = [p for p, v in marks.items() if v[1] == today]
     urls = sorted(base.rstrip("/") + routes.url_for(p) for p in pages)
+    # addresses sent before that are no longer pages: told to the search engines once they forward to their new address
+    waiting = {}
+    for p in sorted(set(sent or {}) - set(marks)):
+        u = base.rstrip("/") + routes.url_for(p)
+        if len(waiting) < 50 and forwards(u):
+            urls.append(u)
+        else:
+            waiting[p] = sent[p]
+    if waiting:
+        print(f"Gone from the page list but not forwarding (left alone): {', '.join(list(waiting)[:10])}")
     if not urls:
         print("No pages changed since the last send; nothing to send.")
         return
@@ -107,7 +166,7 @@ def main():
         ok = send(base, urls[i:i + 10000]) and ok
     print(f"{'Every page' if send_all else 'Changed pages'}: {len(urls)} sent{'' if ok else ' (some lists were refused)'}.")
     if state_path and ok:
-        new = {p: v[0] for p, v in marks.items()}
+        new = {**waiting, **{p: v[0] for p, v in marks.items()}, "_day": today}
         tmp = state_path + ".tmp"
         with open(tmp, "w", encoding="utf-8") as f:
             json.dump(new, f, separators=(",", ":"), sort_keys=True)
