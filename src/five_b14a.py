@@ -198,8 +198,8 @@ ADD["battle:cyngen850"] = dict(
         "or his brother, Gwriad were killed by the English. When the English were routed some years later, the victory "
         "was hailed as ‘God’s vengeance for the slaughter of Rhodri’.[[cite:f14a-lloyd1-merfyn]]",
         "The Northmen came again and again, but they left few marks on the land. Lloyd noted that between Bardsey and "
-        "Fishguard there is not one place-name of Norse origin, unless Harlech is one.[[cite:f14a-lloyd1-merfyn]] The coast "
-        "where Cyngen fell stayed in the hands of the Cymry, and the kings who came after him made sure of it.",
+        "Fishguard there is not one place-name of Norse origin, unless Harlech is one.[[cite:f14a-lloyd1-merfyn]] The coasts "
+        "the heathen raided stayed in the hands of the Cymry, and the kings who came after him made sure of it.",
     ],
     cy=[
         "## Powys yn nyddiau Cyngen",
@@ -234,7 +234,7 @@ ADD["battle:cyngen850"] = dict(
         "‘dial Duw am ladd Rhodri’.[[cite:f14a-lloyd1-merfyn]]",
         "Daeth y Llychlynwyr dro ar ôl tro, ond prin oedd yr olion a adawsant ar y tir. Nododd Lloyd nad oes yr un enw lle o "
         "darddiad Llychlynnaidd rhwng Enlli ac Abergwaun, oni bai fod Harlech yn un.[[cite:f14a-lloyd1-merfyn]] Arhosodd y "
-        "glannau lle cwympodd Cyngen yn nwylo’r Cymry, a gofalodd y brenhinoedd a ddaeth ar ei ôl am hynny.",
+        "glannau a ysbeiliodd y paganiaid yn nwylo’r Cymry, a gofalodd y brenhinoedd a ddaeth ar ei ôl am hynny.",
     ],
 )
 

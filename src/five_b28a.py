@@ -426,13 +426,13 @@ _c("f28a-tupper", ("Tupper, History of Guernsey", "Tupper, History of Guernsey")
     "Yn 1372 ymosododd Syr Owain o Gymru ar Guernsey, a galwodd traddodiad poblogaidd y cyrch yn ‘La Descente des "
     "Aragousais’, ar ôl gwŷr Aragón a oedd, mae’n debyg, yn rhan fawr o’r llu; tybir iddynt lanio liw nos gyferbyn â llyn "
     "y Grande Mare ac, wedi cael dŵr o’u blaen, aros am y wawr; bu’r ymladd cyntaf ger yr Houguette ym mhlwyf y Catel, lle "
-    "trechwyd yr ynyswyr â cholled drom ac enciliasant tua Castle Cornet; safwyd eto ar dir uchel yn y dref uchaf a elwir o "
+    "trechwyd yr ynyswyr â cholled drom ac enciliasant tua Chastell Cornet; safwyd eto ar dir uchel yn y dref uchaf a elwir o "
     "hyd yn ‘La Bataille’, i ennill amser mae’n debyg nes i’r trai adael i’r llywodraethwr, Rose neu Rous, gyrraedd y "
     "castell; mae Battle Lane rhwng strydoedd St John a Havilland, a dywedir bod y Rouge Rue ar y bryn i’r gorllewin o "
     "eglwys St John yn cael ei henw o’r ymladd. Dywed Froissart fod y castell yn gryf ac wedi’i ddarparu’n dda, felly nid "
     "hawdd ei ennill; tybia Tupper i’r gwarchae bara rai wythnosau ac mai arfau taflu megis saethau, nid canonau, oedd "
     "‘artillery’ Froissart. Ysgrifennodd Holinshed i frenin Ffrainc anfon 4,000 o wŷr dan ‘un Yvans, bonheddwr alltud o "
-    "Gymro’, a drechodd Syr Edmund Rous, capten yr ynys, a gwarchae arno yn Castle Cornet nes i frenin Ffrainc ei alw’n ôl."),
+    "Gymro’, a drechodd Syr Edmund Rous, capten yr ynys, a gwarchae arno yng Nghastell Cornet nes i frenin Ffrainc ei alw’n ôl."),
    "https://archive.org/details/historyofguernse00tupprich")
 _c("f28a-lewis-amlwch", ("Lewis, 1849", "Lewis, 1849"), "Amlwch, in A Topographical Dictionary of Wales",
    ("Samuel Lewis, A Topographical Dictionary of Wales (London, 1849), British History Online",
@@ -904,7 +904,7 @@ ADD["person:rhys-prichard"] = dict(
 ADD["battle:guernsey"] = dict(
     en=[
         "## The Road to the Claim",
-        "The road that ended at Mortagne had begun long before Guernsey. Owain was born about 1330, probably on his father Thomas’s estate of Tatsfield in Surrey, and in the summer of 1365 he crossed to England to claim his father’s inheritance; once he had secured it, he left again for France in March 1366.[[cite:f28a-dwb-lawgoch]]",
+        "The road that ended at Mortagne had begun long before Guernsey. Owain’s birthplace was probably his father Thomas’s estate of Tatsfield in Surrey, and in the summer of 1365 he crossed to England to claim his father’s inheritance; once he had secured it, he left again for France in March 1366.[[cite:f28a-dwb-lawgoch]]",
         "When war between England and France broke out again in April 1369, he was stripped of his lands in England and Wales late that year for holding to the king’s enemies. From then on, the Dictionary of Welsh Biography says, his claims were taken up by French interests, and plans were laid to draw English strength away by an invasion of Wales under his leadership; the English were already preparing for such an invasion in December 1369.[[cite:f28a-dwb-lawgoch]]",
         "## La Descente des Aragousais",
         "On Guernsey the landing of 1372 is still remembered by a name of its own. Ferdinand Brock Tupper, the island’s historian, wrote in 1854 that popular tradition called it ‘La Descente des Aragousais’, the landing of the men of Aragon, who seem to have made up a large part of Owain’s force.[[cite:f28a-tupper]]",
@@ -916,15 +916,15 @@ ADD["battle:guernsey"] = dict(
     ],
     cy=[
         "## Y ffordd at yr hawl",
-        "Roedd y ffordd a ddaeth i ben ym Mortagne wedi dechrau ymhell cyn Guernsey. Ganed Owain tua 1330, mae’n debyg ar ystad ei dad Thomas yn Tatsfield yn Surrey, ac yn haf 1365 croesodd i Loegr i hawlio etifeddiaeth ei dad; wedi ei sicrhau, gadawodd am Ffrainc eto ym Mawrth 1366.[[cite:f28a-dwb-lawgoch]]",
+        "Roedd y ffordd a ddaeth i ben ym Mortagne wedi dechrau ymhell cyn Ynys y Garn. Ar ystad ei dad Thomas yn Tatsfield yn Surrey y ganed Owain, mae’n debyg, ac yn haf 1365 croesodd i Loegr i hawlio etifeddiaeth ei dad; wedi ei sicrhau, gadawodd am Ffrainc eto ym Mawrth 1366.[[cite:f28a-dwb-lawgoch]]",
         "Pan dorrodd rhyfel allan eto rhwng Lloegr a Ffrainc yn Ebrill 1369, fe’i hamddifadwyd o’i diroedd yn Lloegr a Chymru yn hwyr y flwyddyn honno am lynu wrth elynion y brenin. O hynny ymlaen, medd y Bywgraffiadur, cymerwyd ei hawliau i fyny gan fuddiannau Ffrengig, a gwnaed cynlluniau i dynnu nerth Lloegr ymaith drwy oresgyn Cymru dan ei arweiniad; roedd y Saeson eisoes yn paratoi ar gyfer y fath oresgyniad ym mis Rhagfyr 1369.[[cite:f28a-dwb-lawgoch]]",
         "## La Descente des Aragousais",
-        "Yn Guernsey cofir glaniad 1372 o hyd wrth enw ei hun. Ysgrifennodd Ferdinand Brock Tupper, hanesydd yr ynys, yn 1854 fod traddodiad poblogaidd yn ei alw’n ‘La Descente des Aragousais’, glaniad gwŷr Aragón, a oedd, mae’n debyg, yn rhan fawr o lu Owain.[[cite:f28a-tupper]]",
-        "Tybir iddynt lanio liw nos gyferbyn â llyn y Grande Mare, ac, wedi cael dŵr o’u blaen, aros am olau dydd. Bu’r ymladd cyntaf ger yr Houguette, ym mhlwyf y Catel, a threchwyd yr ynyswyr â cholled drom ac enciliasant tua Castle Cornet.[[cite:f28a-tupper]]",
+        "Ar Ynys y Garn cofir glaniad 1372 o hyd wrth enw ei hun. Ysgrifennodd Ferdinand Brock Tupper, hanesydd yr ynys, yn 1854 fod traddodiad poblogaidd yn ei alw’n ‘La Descente des Aragousais’, glaniad gwŷr Aragón, a oedd, mae’n debyg, yn rhan fawr o lu Owain.[[cite:f28a-tupper]]",
+        "Tybir iddynt lanio liw nos gyferbyn â llyn y Grande Mare, ac, wedi cael dŵr o’u blaen, aros am olau dydd. Bu’r ymladd cyntaf ger yr Houguette, ym mhlwyf y Catel, a threchwyd yr ynyswyr â cholled drom ac enciliasant tua Chastell Cornet.[[cite:f28a-tupper]]",
         "Safwyd eto ar dir uchel sydd bellach yn rhan o’r dref uchaf ac sy’n dal i ddwyn yr enw La Bataille, i ennill amser mae’n debyg nes i’r trai adael i’r llywodraethwr a’i wŷr gyrraedd y castell. Gelwir lôn rhwng strydoedd St John a Havilland yn Battle Lane, a dywedir bod y Rouge Rue, y ffordd goch, ar y bryn i’r gorllewin o eglwys St John, yn cael ei henw o’r un ymladd.[[cite:f28a-tupper]]",
-        "## Gwarchae Castle Cornet",
-        "Dywed Froissart fod y castell yn gryf ac wedi’i ddarparu’n dda, fel nad hawdd ei ennill. Tybiai Tupper i’r gwarchae bara rai wythnosau, gan mai’n araf y teithiai newyddion rhwng Guernsey, Ffrainc a Lloegr yr adeg honno, a chredai mai saethau ac arfau taflu eraill, nid canonau, oedd magnelau’r castell yng ngeiriau Froissart.[[cite:f28a-tupper]]",
-        "Adroddodd y croniclwr Saesneg Holinshed yr hanes hefyd: anfonodd brenin Ffrainc, meddai, bedair mil o wŷr i’r môr dan un Yvans, bonheddwr alltud o Gymro, a drechodd Syr Edmund Rous, capten yr ynys, a gwarchae arno yn Castle Cornet nes i frenin Ffrainc ei alw’n ôl.[[cite:f28a-tupper]] Yng Nghymru bu’r enw fyw mewn ffordd arall, oherwydd canai beirdd darogan diweddarach am arwr o’r enw Lawgoch, ac mewn un gerdd enwir Lawgoch yn blaen fel Owain ap Thomas ap Rhodri.[[cite:f28a-dwb-lawgoch]]",
+        "## Gwarchae Castell Cornet",
+        "Dywed Froissart fod y castell yn gryf ac wedi’i ddarparu’n dda, fel nad hawdd ei ennill. Tybiai Tupper i’r gwarchae bara rai wythnosau, gan mai’n araf y teithiai newyddion rhwng Ynys y Garn, Ffrainc a Lloegr yr adeg honno, a chredai mai saethau ac arfau taflu eraill, nid canonau, oedd magnelau’r castell yng ngeiriau Froissart.[[cite:f28a-tupper]]",
+        "Adroddodd y croniclwr Saesneg Holinshed yr hanes hefyd: anfonodd brenin Ffrainc, meddai, bedair mil o wŷr i’r môr dan un Yvans, bonheddwr alltud o Gymro, a drechodd Syr Edmund Rous, capten yr ynys, a gwarchae arno yng Nghastell Cornet nes i frenin Ffrainc ei alw’n ôl.[[cite:f28a-tupper]] Yng Nghymru bu’r enw fyw mewn ffordd arall, oherwydd canai beirdd darogan diweddarach am arwr o’r enw Lawgoch, ac mewn un gerdd enwir Lawgoch yn blaen fel Owain ap Thomas ap Rhodri.[[cite:f28a-dwb-lawgoch]]",
     ],
 )
 

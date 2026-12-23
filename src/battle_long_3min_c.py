@@ -239,7 +239,7 @@ LONG["archenfield914"] = dict(
         "Pan aeth yr ysbeilwyr i fyny eto i ysbeilio Ergyng, daeth gwŷr Henffordd a Chaerloyw a’r trefi agosaf allan yn eu herbyn. Ymladdasant a’u gyrru ar ffo, lladd yr Iarll Hroald a brawd Ohter, a gyrru’r gweddill i gorlan, lle’u daliwyd nes i’r Llychlynwyr roi gwystlon y byddent yn ymadael.[[cite:b3c-asc-914]]",
         "Gosododd y Brenin Edward wylwyr ar hyd ochr ddeheuol Môr Hafren, o Gymru i’r dwyrain hyd aber afon Avon. Ddwywaith ceisiodd yr ysbeilwyr ddod i’r lan liw nos, i’r dwyrain o Watchet ac yn Porlock, a bob tro ychydig a gyrhaeddodd y llongau ond y rhai a nofiodd. Buont ar Ynys Echni nes i lawer farw o newyn. Yna aethant heibio i Ddyfed a thros y môr i Iwerddon, adeg y cynhaeaf.[[cite:b3c-asc-914,b3c-lloyd-914]]",
         "## Wedi’r llynges",
-        "Gwelai Lloyd yn y pridwerth a dalodd Edward am yr esgob arwydd o gyfeillgarwch gwirioneddol tuag at y Cymry. Felly, meddai, nid oedd yn syndod i frenhinoedd Cymru, ‘Hywel a Clydog ac Idwal’, gymryd Edward yn arglwydd wedi marw Æthelflæd yn 918. Roedd gwŷr Ergyng a’u cymdogion wedi sefyll gyda’i gilydd, ac aeth y llynges a ddaeth i’w hysbeilio ymaith wedi’i threchu.[[cite:b3c-lloyd-914,b3c-lloyd-sons-rhodri]]",
+        "Gwelai Lloyd yn y pridwerth a dalodd Edward am yr esgob arwydd o gyfeillgarwch gwirioneddol tuag at y Cymry. Felly, meddai, nid oedd yn syndod i frenhinoedd Cymru, ‘Hywel a Chlydog ac Idwal’, gymryd Edward yn arglwydd wedi marw Æthelflæd yn 918. Roedd gwŷr Ergyng a’u cymdogion wedi sefyll gyda’i gilydd, ac aeth y llynges a ddaeth i’w hysbeilio ymaith wedi’i threchu.[[cite:b3c-lloyd-914,b3c-lloyd-sons-rhodri]]",
     ],
 )
 
@@ -568,7 +568,7 @@ LONG["cadwgan951"] = dict(
         "His brother Gruffudd had been killed in 934 or 935, in a fight with the men of Ceredigion. With Cadwgan gone too, Lloyd says, the whole land came under the rule of Morgan the Old. Morgan reigned until 974. The Book of Llandaf calls him ‘king of Morgannwg, contemporary with Edgar king of the English’, and Bartrum notes that he witnessed English royal grants between 931 and 956, most often with Hywel Dda.[[cite:b3c-lloyd-morgannwg,b3c-wcd-cadwgon]]",
         "## A kingdom that kept its freedom",
         "Cadwgan’s house had a proud record. When Hywel Dda ruled almost all of Wales after 942, Lloyd writes, Morgannwg and Gwent still kept their independence under the sons of Owain, Cadwgan and Morgan the Aged. Morgan was followed by his son Owain, and Owain’s sons Rhys and Hywel carried the line of Owain ap Hywel into the eleventh century. Cadwgan’s family kept its own kingdom for generations.[[cite:b3c-lloyd-morgannwg,b3c-lloyd-law]]",
-        "The year of Cadwgan’s death was a hard one for the Welsh kings. Hywel Dda died, his sons and the sons of Idwal fought at Carno, and Cadwgan fell to the English. The annal keeps all three in one entry, and it remembers Cadwgan by name, as a king of the south-east (Gwent and Morgannwg) who stood his ground.[[cite:b3c-ac-carno,b3c-brut-carno]]",
+        "The year of Cadwgan’s death was a hard one for the Welsh kings. Hywel Dda died, his sons and the sons of Idwal fought at Carno, and Cadwgan fell to the English. The Brut keeps all three in one entry, and it remembers Cadwgan by name, as a king of the south-east (Gwent and Morgannwg) who stood his ground.[[cite:b3c-ac-carno,b3c-brut-carno]]",
     ],
     cy=[
         "Yn yr un flwyddyn â brwydr Carno, mae Annales Cambriae yn cofnodi ‘lladdwyd Cadwgan fab Owain gan y Saeson’. Mae’r Brut yn gosod ei farw yn yr un anadl â marw Hywel Dda. Brenin ym Morgannwg oedd Cadwgan, ac mae Bartrum, gan ddilyn Thomas Jones, yn rhoi ei gwymp yn 949.[[cite:b3c-ac-carno,b3c-brut-carno,b3c-wcd-cadwgon]]",
@@ -584,7 +584,7 @@ LONG["cadwgan951"] = dict(
         "Roedd ei frawd Gruffudd wedi’i ladd yn 934 neu 935, mewn ymladd â gwŷr Ceredigion. Gyda Chadwgan hefyd wedi mynd, medd Lloyd, daeth yr holl wlad dan reolaeth Morgan Hen. Teyrnasodd Morgan hyd 974. Mae Llyfr Llandaf yn ei alw’n ‘frenin Morgannwg, cyfoeswr Edgar brenin y Saeson’, a noda Bartrum iddo fod yn dyst i grantiau brenhinol Seisnig rhwng 931 a 956, gyda Hywel Dda gan amlaf.[[cite:b3c-lloyd-morgannwg,b3c-wcd-cadwgon]]",
         "## Teyrnas a gadwodd ei rhyddid",
         "Roedd gan dŷ Cadwgan hanes balch. Pan reolai Hywel Dda bron y cyfan o Gymru wedi 942, medd Lloyd, cadwai Morgannwg a Gwent eu hannibyniaeth dan feibion Owain, Cadwgan a Morgan Hen. Dilynwyd Morgan gan ei fab Owain, a pharhaodd meibion Owain, Rhys a Hywel, linach Owain ap Hywel i’r unfed ganrif ar ddeg. Cadwodd teulu Cadwgan ei deyrnas ei hun am genedlaethau.[[cite:b3c-lloyd-morgannwg,b3c-lloyd-law]]",
-        "Blwyddyn galed i frenhinoedd Cymru oedd blwyddyn marw Cadwgan. Bu farw Hywel Dda, ymladdodd ei feibion a meibion Idwal yng Ngharno, a syrthiodd Cadwgan i’r Saeson. Mae’r annal yn cadw’r tri mewn un cofnod, ac mae’n cofio Cadwgan wrth ei enw, fel brenin o’r de-ddwyrain a safodd ei dir.[[cite:b3c-ac-carno,b3c-brut-carno]]",
+        "Blwyddyn galed i frenhinoedd Cymru oedd blwyddyn marw Cadwgan. Bu farw Hywel Dda, ymladdodd ei feibion a meibion Idwal yng Ngharno, a syrthiodd Cadwgan i’r Saeson. Mae’r Brut yn cadw’r tri mewn un cofnod, ac mae’n cofio Cadwgan wrth ei enw, fel brenin o’r de-ddwyrain a safodd ei dir.[[cite:b3c-ac-carno,b3c-brut-carno]]",
     ],
 )
 

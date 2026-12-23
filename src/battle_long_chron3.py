@@ -312,7 +312,7 @@ LONG["trefdraeth1257"] = dict(
         "## The king at Degannwy",
         "About the feast of St Mary in August King Henry III came with a large army to Degannwy, stayed until September and went back to England.[[cite:ch3-brut-1257]] He came no further, waited in vain for help from Ireland and withdrew to Chester, with Llywelyn hanging on the skirts of his army. It was the king’s last invasion of Wales.[[cite:g05-lloyd-1256]]",
         "## Prince of Wales",
-        "The next year, 1258, Llywelyn received the homage of the lesser lords of Wales and began to call himself Prince of Wales.[[cite:g05-lloyd-1256]] The stone castle on the hill at Newport was probably built after the fight of 1257.[[cite:g03-pcnp-oldcastle]] Its keepers had learned how far the arm of the prince could reach.",
+        "The next year, 1258, Llywelyn received the homage of the lesser lords of Wales and began to call himself Prince of Wales.[[cite:g05-lloyd-1256]] The stone castle on the hill at Newport was probably built after the fight of 1257.[[cite:g03-pcnp-oldcastle]] Its keepers had learned in 1257 how strong the princes of Wales had grown.",
     ],
     cy=[
         "Yn 1257 goresgynnodd Llywelyn ap Gruffudd Gemaes. Tua chanol haf, pan ddaeth i’r de, ymosododd Maredudd ap Rhys a’i nai Rhys Fychan ar Drefdraeth gyda’i gilydd a thorri’r castell. Yna, gyda Maredudd ab Owain, llosgasant Ros gyfan ac eithrio Hwlffordd a mynd i Forgannwg, lle cipiasant y castell a eilw’r cronicl yn Llan Geneu.[[cite:ch3-brut-1257]]",
@@ -332,7 +332,7 @@ LONG["trefdraeth1257"] = dict(
         "## Y brenin yn Negannwy",
         "Tua gŵyl Fair yn Awst daeth y Brenin Harri III gyda byddin fawr i Ddegannwy, aros hyd fis Medi a mynd yn ôl i Loegr.[[cite:ch3-brut-1257]] Ni ddaeth ymhellach, disgwyliodd yn ofer am gymorth o Iwerddon a chilio i Gaer, gyda Llywelyn ar sodlau ei fyddin. Dyna ymgyrch olaf y brenin yng Nghymru.[[cite:g05-lloyd-1256]]",
         "## Tywysog Cymru",
-        "Y flwyddyn wedyn, 1258, derbyniodd Llywelyn wrogaeth mân arglwyddi Cymru a dechrau galw ei hun yn Dywysog Cymru.[[cite:g05-lloyd-1256]] Codwyd y castell carreg ar y bryn yn Nhrefdraeth wedi ymladd 1257 yn ôl pob tebyg.[[cite:g03-pcnp-oldcastle]] Roedd ei geidwaid wedi dysgu pa mor bell y cyrhaeddai braich y tywysog.",
+        "Y flwyddyn wedyn, 1258, derbyniodd Llywelyn wrogaeth mân arglwyddi Cymru a dechrau galw ei hun yn Dywysog Cymru.[[cite:g05-lloyd-1256]] Codwyd y castell carreg ar y bryn yn Nhrefdraeth wedi ymladd 1257 yn ôl pob tebyg.[[cite:g03-pcnp-oldcastle]] Roedd ei geidwaid wedi dysgu yn 1257 mor gryf yr oedd tywysogion Cymru wedi tyfu.",
     ],
 )
 

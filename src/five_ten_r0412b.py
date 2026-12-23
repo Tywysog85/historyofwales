@@ -166,10 +166,12 @@ ADD["event:The Senedd building opens"] = dict(
         "Then the work stopped. In July 2001 the Assembly ended the appointment of the Richard Rogers Partnership as "
         "architects, and at the end of the month work on the site came to a halt while the Assembly invited builders "
         "to propose how the design could be finished and built. Hoardings went up round the empty ground, and the "
-        "Pierhead Building beside it was kept open and safe for the public.[[cite:r0412b-senedd-2001]] As the "
+        "Pierhead Building beside it was kept open and safe for the public.[[cite:r0412b-senedd-2001,g17-senedd-2001]] As the "
         "architects themselves later put it, the first contract had lacked certainty of cost and time, and so the "
         "answer was a new kind of contract, in which one builder would design and build for a fixed price, with the "
-        "Rogers team brought back to finish their own design.[[cite:r0412b-rshp]]",
+        "Rogers team brought back to finish their own design.[[cite:r0412b-rshp]] So the date moved: in April 2003 "
+        "the Assembly’s Audit Committee reported that the building, first planned for April 2001, was now expected "
+        "to be finished in the summer of 2005.[[cite:g17-senedd-audit-2003]]",
         "Tenders came in on 16 December 2002, and in January 2003 Taylor Woodrow was chosen as the preferred bidder. "
         "On 1 July 2003 the Assembly debated the contract, a lump sum of £40.997 million before VAT for what the motion "
         "called a ‘landmark Assembly Building Debating Chamber’, and agreed it. The First Minister signed the contract "
@@ -253,10 +255,12 @@ ADD["event:The Senedd building opens"] = dict(
         "Yna daeth y gwaith i ben. Ym mis Gorffennaf 2001 daeth y Cynulliad â phenodiad Partneriaeth Richard Rogers yn "
         "benseiri i ben, ac ar ddiwedd y mis peidiodd y gwaith ar y safle tra gwahoddai’r Cynulliad adeiladwyr i gynnig "
         "sut y gellid gorffen y cynllun a’i godi. Codwyd hysbysfyrddau o amgylch y tir gwag, a chadwyd Adeilad y "
-        "Pierhead gerllaw ar agor ac yn ddiogel i’r cyhoedd.[[cite:r0412b-senedd-2001]] Fel y dywedodd y penseiri eu "
+        "Pierhead gerllaw ar agor ac yn ddiogel i’r cyhoedd.[[cite:r0412b-senedd-2001,g17-senedd-2001]] Fel y dywedodd y penseiri eu "
         "hunain yn ddiweddarach, nid oedd sicrwydd o gost nac amser yn y contract cyntaf, ac felly’r ateb oedd contract "
         "o fath newydd, lle byddai un adeiladwr yn cynllunio ac yn codi’r adeilad am bris sefydlog, a thîm Rogers yn "
-        "dod yn ôl i orffen eu cynllun eu hunain.[[cite:r0412b-rshp]]",
+        "dod yn ôl i orffen eu cynllun eu hunain.[[cite:r0412b-rshp]] Felly symudodd y dyddiad: ym mis Ebrill 2003 "
+        "adroddodd Pwyllgor Archwilio’r Cynulliad fod disgwyl gorffen yr adeilad, a gynlluniwyd gyntaf ar gyfer Ebrill "
+        "2001, yn haf 2005.[[cite:g17-senedd-audit-2003]]",
         "Daeth y tendrau i law ar 16 Rhagfyr 2002, ac ym mis Ionawr 2003 dewiswyd Taylor Woodrow yn gynigydd a ffefrir. "
         "Ar 1 Gorffennaf 2003 trafododd y Cynulliad y contract, cyfandaliad o £40.997 miliwn cyn TAW am yr hyn a alwai’r "
         "cynnig yn ‘Siambr Drafod Adeilad y Cynulliad a fydd yn dirnod’, a chytuno arno. Llofnododd y Prif Weinidog y "

@@ -140,7 +140,7 @@ LONG["carno728"] = dict(
         "Mae Brut y Tywysogion yn rhoi’r un frwydr yn Gymraeg. Yn Llyfr Coch Hergest darllenir ‘pan vu vrwydyr ym mynyd Carn’, pan fu brwydr ym mynydd Carn, ac mae’r Llyfr Coch yn cyfrif y flwyddyn yn saith gant a deg ar hugain.[[cite:b3b-brut-carno]]",
         "> Deg mlyned ar hugeint a seith cant oed oet Crist pan vu vrwydyr ym mynyd Carn. | Brut y Tywysogion, " + AB_CY + ", y flwyddyn 728",
         "## Oes Rhodri Molwynog",
-        "Roedd Rhodri Molwynog o hen linach frenhinol Gwynedd, yn fab i Idwal Iwrch ac yn dad i Gynan Dindaethwy. Sefydlodd ei enw fel Molwynog, moelwynog efallai, ‘moel a llwyd’. Noda Bartrum fod cyfrif y Brut yn ei roi’n dechrau teyrnasu tua 730, yn agos at flwyddyn Carno.[[cite:b3b-wcd-molwynog]] Pan gofnoda’r annalau ei farw yn 754, maent yn ei alw’n ‘frenin y Brythoniaid’.[[cite:b3b-ac-carno]]",
+        "Roedd Rhodri Molwynog o hen linach frenhinol Gwynedd, yn fab i Idwal Iwrch ac yn dad i Gynan Dindaethwy. Daeth ei enw’n sefydlog fel Molwynog, moelwynog efallai, ‘moel a llwyd’. Noda Bartrum fod cyfrif y Brut yn ei roi’n dechrau teyrnasu tua 730, yn agos at flwyddyn Carno.[[cite:b3b-wcd-molwynog]] Pan gofnoda’r annalau ei farw yn 754, maent yn ei alw’n ‘frenin y Brythoniaid’.[[cite:b3b-ac-carno]]",
         "Mae’r Brut yn ei enwi ychydig flynyddoedd cyn Carno, ym mrwydr Heilyn yng Nghernyw. Roedd honno’n un o dair brwydr yn 721, yn Heilyn, yng Ngarthmaelog ac ym Mhencoed yn y Deheubarth, ac ‘yn y teir brwydyr hynny’, medd y cronicl, ‘y goruu y Brytanyeit’.[[cite:b3b-brut-carno,b3b-ac-carno]] Gosododd J. E. Lloyd Garth Maelog ger Llanbister ym Maesyfed.[[cite:b3b-lloyd-isolation]]",
         "## Ffin a ddaliwyd",
         "Rhwng 716 a 757 rheolid Mersia gan Ethelbald, brenin Seisnig mwyaf ei ddydd. Ond ni chafodd Lloyd gofnod o unrhyw ryfel a wnaeth ar y Cymry.[[cite:b3b-lloyd-isolation]] Ym Mhowys, tua 725, enillodd y Brenin Elisedd etifeddiaeth Powys yn ôl o afael y Saeson ‘â’i gleddyf ac â thân’, yng ngeiriau a gerfiodd ei or-ŵyr Cyngen yn ddiweddarach ar Biler Eliseg ger Llangollen.[[cite:pk-cyngen-dwb,g50-cisp-eliseg]]",
@@ -363,7 +363,7 @@ CITES["b3b-brut-mynyw-later"] = brut(
 CITES["b3b-asser-79"] = asser(
     "chapter 79",
     "Asser agreed to spend part of each year with Alfred, on condition that the king ‘should in all ways be helpful to St. Davids, as far as his power extended’; he names ‘Archbishop Nobis, my relative’, who had ruled the bishops of St Davids.",
-    "Cytunodd Asser i dreulio rhan o bob blwyddyn gydag Alffred, ar yr amod y byddai’r brenin yn helpu Tyddewi ym mhob ffordd hyd y gallai; mae’n enwi ‘yr Archesgob Nobis, fy ngherant’, a fu’n llywodraethu esgobion Tyddewi.")
+    "Cytunodd Asser i dreulio rhan o bob blwyddyn gydag Alffred, ar yr amod y byddai’r brenin yn helpu Tyddewi ym mhob ffordd hyd y gallai; mae’n enwi ‘yr Archesgob Nobis, fy nghâr’, a fu’n llywodraethu esgobion Tyddewi.")
 
 LONG["mynyw810"] = dict(
     people=["elfoddw"],
@@ -700,7 +700,7 @@ LONG["meurig849"] = dict(
         "> Eight hundred and fifty was the year of Christ when Meurug was killed by the Saxons. | Brut y Tywysogion, the year 849, " + AB,
         "## Which Meurig?",
         "Meurig was a common name among the royal families of Wales. The same chronicles of these years name a Meurig as the father of Gwgon, king of Ceredigion, who was drowned in 871, and record the death of another Meurig in 873, whom the Brut calls ‘a bishop of noble lineage’.[[cite:b3b-brut-meurig,b3b-ac-meurig]] Meurig ab Arthfael, king of Gwent, was alive until 873 or 874, so he was not the man who fell in 849.[[cite:b3b-wcd-ithel]]",
-        "No source says which Meurig died in 849, or where. The page tells what the annals give and does not guess further.[[cite:b3b-ac-meurig]]",
+        "No source says which Meurig died in 849, or where. The annals keep only his name and the enemy who killed him.[[cite:b3b-ac-meurig]]",
         "## The pressure from Mercia",
         "What the annal does show is that the border war with the English went on in these years. Lloyd wrote that the Mercians, ‘no longer standing in their own strength’, had begun to call on their West Saxon overlords for help: in 830 Egbert and in 853 Æthelwulf led armies against the Welsh, and Lloyd thought their gains were made chiefly at the expense of the border kingdom of Powys.[[cite:b3b-lloyd-sea]]",
         "The Anglo-Saxon Chronicle confirms both campaigns. In 828, by its reckoning, Egbert led an army against the people of North Wales, and in 853 Burhred, king of Mercia, ‘with his council, besought King Ethelwulf to assist him to subdue North-Wales’.[[cite:b3b-asc-820s]]",
@@ -717,7 +717,7 @@ LONG["meurig849"] = dict(
         "> Deg mlyned a deugein ac wythcant oed oet Crist pan las Meuruc y gan y Saeson. | Brut y Tywysogion, " + AB_CY + ", y flwyddyn 849",
         "## Pa Feurig?",
         "Roedd Meurig yn enw cyffredin ymhlith teuluoedd brenhinol Cymru. Mae croniclau’r un blynyddoedd yn enwi Meurig yn dad i Wgon, brenin Ceredigion, a foddwyd yn 871, ac yn cofnodi marw Meurig arall yn 873, a elwir gan y Brut yn ‘escob bonhedic’.[[cite:b3b-brut-meurig,b3b-ac-meurig]] Roedd Meurig ab Arthfael, brenin Gwent, yn fyw hyd 873 neu 874, felly nid ef oedd y gŵr a syrthiodd yn 849.[[cite:b3b-wcd-ithel]]",
-        "Nid oes ffynhonnell yn dweud pa Feurig a fu farw yn 849, na ble. Mae’r dudalen hon yn adrodd yr hyn a rydd yr annalau heb ddyfalu ymhellach.[[cite:b3b-ac-meurig]]",
+        "Nid oes ffynhonnell yn dweud pa Feurig a fu farw yn 849, na ble. Y cyfan a geidw’r annalau yw ei enw a’r gelyn a’i lladdodd.[[cite:b3b-ac-meurig]]",
         "## Pwysau o Fersia",
         "Yr hyn a ddengys y cofnod yw bod rhyfel y ffin â’r Saeson yn parhau yn y blynyddoedd hyn. Ysgrifennodd Lloyd fod y Mersiaid, heb sefyll mwyach ar eu nerth eu hunain, wedi dechrau galw ar eu goruwchfeistri yn Wessex am help: yn 830 arweiniodd Egbert ac yn 853 Æthelwulf fyddinoedd yn erbyn y Cymry, a thybiai Lloyd mai ar draul teyrnas ffin Powys yn bennaf y daeth eu henillion.[[cite:b3b-lloyd-sea]]",
         "Mae Cronicl yr Eingl-Sacsoniaid yn cadarnhau’r ddwy ymgyrch. Yn 828, yn ôl ei gyfrif, arweiniodd Egbert fyddin yn erbyn gwŷr Gogledd Cymru, ac yn 853 erfyniodd Burhred, brenin Mersia, gyda’i gyngor, ar y Brenin Ethelwulf i’w helpu i ddarostwng Gogledd Cymru.[[cite:b3b-asc-820s]]",

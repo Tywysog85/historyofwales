@@ -279,7 +279,7 @@ ADD["battle:nevern1191"] = dict(
         "Gallai Samuel Lewis, yn 1849, ddangos o hyd rai olion o ‘Llanhyvor Castle’ ar fryn uwchben yr eglwys, a chofnododd i William FitzMartin, a briodasai ferch i Rys ap Gruffudd, ei adael am y castell mwy a gododd yn Nhrefdraeth.[[cite:f24b-lewis-nevern]]",
         "## Yr hyn a gafodd y cloddwyr",
         "Rhwng 2008 a 2018 bu tîm o Brifysgol Durham, dan arweiniad Dr Chris Caple, yn cloddio yn y castell bob haf. Yn 2011 cawsant borth o ddiwedd y ddeuddegfed ganrif yn ei gornel ddeheuol, a llechi â phatrymau a lluniau wedi’u torri arnynt yn ei drothwy, y credir iddynt gael eu gosod yno i warchod y castell a’i bobl.[[cite:f17c-durham-nevern]]",
-        "O haenau’r ddeuddegfed ganrif daeth dau fwrdd i chwarae Siarad Naw Dyn, gyda’u cownteri, ac esgid ledr o’r Oesoedd Canol: pethau bychain a adawyd gan y bobl a fu’n byw ac yn gwylio yma.[[cite:f17c-durham-nevern]]",
+        "O haenau’r ddeuddegfed ganrif daeth dau fwrdd i chwarae Naw Dyn Morys, gyda’u cownteri, ac esgid ledr o’r Oesoedd Canol: pethau bychain a adawyd gan y bobl a fu’n byw ac yn gwylio yma.[[cite:f17c-durham-nevern]]",
         "## Plwyf Brynach",
         "Credai Lewis fod yr afon, a’r plwyf gyda hi, yn cael ei henw o ‘nifer’, am y llu o nentydd sy’n ymuno i’w ffurfio.[[cite:f24b-lewis-nevern]]",
         "Yn yr Oesoedd Canol roedd tiroedd yr eglwys yn noddfa, noddfa Sant Brynach, lle câi’r rhai a ffoai yno ddiogelwch a rhyddid, ac efallai fod y plwyf mawr yn cadw ffiniau plwyf cynnar Brynach ei hun.[[cite:t3e-coflein-brynach-noddfa]]",
