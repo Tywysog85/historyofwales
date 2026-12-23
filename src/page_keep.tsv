@@ -1820,7 +1820,7 @@ cy/llwybrau/sport	4063	22	0	0	0	132	15	1	14	16
 cy/llwybrau/tudors	5135	23	0	0	0	231	15	1	22	30
 cy/llwybrau/women	4443	26	0	0	6	103	15	1	12	12
 cy/llwybrau/world	2977	21	0	0	0	103	15	1	15	10
-cy/llyfrau/aneirin	5667	32	1	0	8	157	9	1	27	13
+cy/llyfrau/aneirin	5715	32	1	0	8	165	9	1	28	14
 cy/llyfrau/annales	7120	29	0	0	2	263	12	1	36	27
 cy/llyfrau/bardd-cwsc	2666	23	0	0	8	81	7	1	16	6
 cy/llyfrau/basingwerk	2842	22	0	0	4	99	9	1	14	10
@@ -1841,7 +1841,7 @@ cy/llyfrau/historia	3297	20	0	0	8	84	11	1	14	7
 cy/llyfrau/jesus-20	4620	19	0	0	2	133	10	1	16	16
 cy/llyfrau/juvencus	5252	23	0	0	8	217	6	1	36	21
 cy/llyfrau/laws	3109	20	0	0	8	100	8	1	13	11
-cy/llyfrau/lewys-glyn-cothi	2971	22	0	0	4	109	8	1	16	12
+cy/llyfrau/lewys-glyn-cothi	2924	22	0	0	4	106	8	1	15	12
 cy/llyfrau/llanbeblig	6053	25	0	0	2	299	11	1	46	31
 cy/llyfrau/llandaf	6533	24	0	0	8	259	11	1	33	29
 cy/llyfrau/llandeilo	6270	23	0	0	8	338	8	1	48	38
@@ -2109,7 +2109,7 @@ cy/llyfrgell/historie-cambria-llywelyn-the-last	7644	23	0	0	0	0	6	1	0	0
 cy/llyfrgell/historie-cambria-owain-gwynedd	10374	8	0	0	0	0	6	1	0	0
 cy/llyfrgell/historie-cambria-preface	11222	10	0	0	0	0	6	1	0	0
 cy/llyfrgell/historie-cambria-princes-english-blood	8150	22	0	6	0	0	6	1	0	0
-cy/llyfrgell/iolo-manuscripts	1320	7	0	0	0	0	6	1	0	0
+cy/llyfrgell/iolo-manuscripts	1394	7	0	0	0	0	6	1	0	0
 cy/llyfrgell/iolo-manuscripts-1	15765	12	0	2	0	0	6	1	0	0
 cy/llyfrgell/iolo-manuscripts-10	16540	33	0	39	0	0	6	1	0	0
 cy/llyfrgell/iolo-manuscripts-11	16930	38	0	29	0	0	6	1	0	0
@@ -2232,7 +2232,7 @@ cy/llyfrgell/myvyrian-archaiology-poems-04	8101	22	0	1572	0	0	5	1	0	0
 cy/llyfrgell/myvyrian-archaiology-poems-05	7564	19	0	1410	0	0	6	1	0	0
 cy/llyfrgell/myvyrian-archaiology-poems-06	8450	20	0	1438	0	0	6	1	0	0
 cy/llyfrgell/myvyrian-archaiology-poems-07	7334	30	0	1400	0	0	6	1	0	0
-cy/llyfrgell/myvyrian-archaiology-poems-08	11743	42	0	2095	0	0	6	1	0	0
+cy/llyfrgell/myvyrian-archaiology-poems-08	11753	42	0	2095	0	0	5	1	0	0
 cy/llyfrgell/myvyrian-archaiology-poems-09	9254	23	0	1674	0	0	6	1	0	0
 cy/llyfrgell/myvyrian-archaiology-poems-10	11648	36	0	2006	0	0	6	1	0	0
 cy/llyfrgell/myvyrian-archaiology-poems-11	11858	47	0	2020	0	0	6	1	0	0
@@ -3622,7 +3622,7 @@ cy/testunau/hywel-rhuddlan	7382	25	0	24	4	256	7	1	41	23
 cy/testunau/iolo-goch-himself	6052	22	0	424	4	57	7	1	13	3
 cy/testunau/iolo-goch-ithel-llywelyn-goch	6216	26	0	384	3	161	6	1	35	11
 cy/testunau/iolo-goch-kings-captains	7190	19	0	668	4	72	7	1	14	5
-cy/testunau/iolo-goch-owain-tudur	7013	19	0	564	4	84	9	1	18	5
+cy/testunau/iolo-goch-owain-tudur	7069	19	0	564	4	94	9	1	18	7
 cy/testunau/iolo-goch-prayers	7273	18	0	594	4	72	7	1	16	4
 cy/testunau/iolo-goch-st-anne-lineage	5425	26	0	320	3	121	7	1	30	6
 cy/testunau/iolo-goch-st-asaph	6063	23	0	442	4	60	7	1	12	4
@@ -4433,7 +4433,7 @@ en/battles/wiston-castle-stormed	4403	23	1	0	3	182	9	1	26	19
 en/battles/woodbury-hill	5868	27	1	0	3	268	7	1	47	24
 en/battles/y-dalar-hir	3972	20	1	0	0	162	6	1	24	17
 en/battles/ystrad-peithyll	3383	23	0	0	3	134	9	1	21	14
-en/books/aneirin	6008	32	1	0	8	157	9	1	27	13
+en/books/aneirin	6048	32	1	0	8	165	9	1	28	14
 en/books/annales	7699	29	0	0	2	263	12	1	36	27
 en/books/bardd-cwsc	2872	23	0	0	8	81	7	1	16	6
 en/books/basingwerk	3059	22	0	0	4	99	9	1	14	10
@@ -4454,7 +4454,7 @@ en/books/historia	3644	20	0	0	8	84	11	1	14	7
 en/books/jesus-20	5005	19	0	0	2	133	10	1	16	16
 en/books/juvencus	5483	23	0	0	8	217	6	1	36	21
 en/books/laws	3500	20	0	0	8	100	8	1	13	11
-en/books/lewys-glyn-cothi	3173	22	0	0	4	109	8	1	16	12
+en/books/lewys-glyn-cothi	3115	22	0	0	4	106	8	1	15	12
 en/books/llanbeblig	6545	25	0	0	2	299	11	1	46	31
 en/books/llandaf	7180	24	0	0	8	259	11	1	33	29
 en/books/llandeilo	6663	23	0	0	8	338	8	1	48	38
@@ -5238,7 +5238,7 @@ en/library/historie-cambria-llywelyn-the-last	7710	23	0	0	0	0	6	1	0	0
 en/library/historie-cambria-owain-gwynedd	10438	8	0	0	0	0	6	1	0	0
 en/library/historie-cambria-preface	11275	10	0	0	0	0	6	1	0	0
 en/library/historie-cambria-princes-english-blood	8217	22	0	6	0	0	6	1	0	0
-en/library/iolo-manuscripts	1392	7	0	0	0	0	6	1	0	0
+en/library/iolo-manuscripts	1476	7	0	0	0	0	6	1	0	0
 en/library/iolo-manuscripts-1	15799	12	0	2	0	0	6	1	0	0
 en/library/iolo-manuscripts-10	16561	33	0	39	0	0	6	1	0	0
 en/library/iolo-manuscripts-11	16960	38	0	29	0	0	6	1	0	0
@@ -5361,7 +5361,7 @@ en/library/myvyrian-archaiology-poems-04	8147	22	0	1572	0	0	5	1	0	0
 en/library/myvyrian-archaiology-poems-05	7599	19	0	1410	0	0	6	1	0	0
 en/library/myvyrian-archaiology-poems-06	8478	20	0	1438	0	0	6	1	0	0
 en/library/myvyrian-archaiology-poems-07	7366	30	0	1400	0	0	6	1	0	0
-en/library/myvyrian-archaiology-poems-08	11779	42	0	2095	0	0	6	1	0	0
+en/library/myvyrian-archaiology-poems-08	11790	42	0	2095	0	0	5	1	0	0
 en/library/myvyrian-archaiology-poems-09	9276	23	0	1674	0	0	6	1	0	0
 en/library/myvyrian-archaiology-poems-10	11689	36	0	2006	0	0	6	1	0	0
 en/library/myvyrian-archaiology-poems-11	11895	47	0	2020	0	0	6	1	0	0
@@ -7709,7 +7709,7 @@ en/texts/hywel-rhuddlan	7786	25	0	24	4	256	7	1	41	23
 en/texts/iolo-goch-himself	6449	22	0	424	4	57	7	1	13	3
 en/texts/iolo-goch-ithel-llywelyn-goch	6685	26	0	384	3	161	6	1	35	11
 en/texts/iolo-goch-kings-captains	7664	19	0	668	4	72	7	1	14	5
-en/texts/iolo-goch-owain-tudur	7619	19	0	564	4	84	9	1	18	5
+en/texts/iolo-goch-owain-tudur	7671	19	0	564	4	94	9	1	18	7
 en/texts/iolo-goch-prayers	7751	18	0	594	4	72	7	1	16	4
 en/texts/iolo-goch-st-anne-lineage	5891	26	0	320	3	121	7	1	30	6
 en/texts/iolo-goch-st-asaph	6577	23	0	442	4	60	7	1	12	4
