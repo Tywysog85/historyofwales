@@ -1465,13 +1465,34 @@
 },
 "quotes": {
 "cy": [
+"CYNNYDD LLYWELYN MAB GRUFFUDD",
 "Llosged eu trefred am eu traha",
 "Mi yw ei bencerdd",
-"Traethws fy nhafawd / Trwy nerth y drindawd"
+"Seithved, Gedweli / Seithgad i’w llosgi",
+"Seventh, Kidwelly, / Burnt on this seventh excursion, / And Ystrad Towy / Saw hard fighting",
+"Sixth journey, / Sixth place of conflict / At Swansea, — / A pleasant place",
+"The progress of Llywelyn — historical",
+"Traethws fy nhafawd / Trwy nerth y drindawd",
+"Un eisiau o ugeint",
+"Ys caffo drugaredd a diwedd da Amen",
+"these brave descendants of the famous champions of Troy"
 ],
 "en": [
+"CYNNYDD LLYWELYN MAB GRUFFUDD",
 "Mi yw ei bencerdd",
-"Traethws fy nhafawd / Trwy nerth y drindawd"
+"Seithved, Gedweli / Seithgad i’w llosgi",
+"Seventh, Kidwelly, / Burnt on this seventh excursion, / And Ystrad Towy / Saw hard fighting",
+"Sixth journey, / Sixth place of conflict / At Swansea, — / A pleasant place",
+"The progress of Llywelyn — historical",
+"Traethws fy nhafawd / Trwy nerth y drindawd",
+"Un eisiau o ugeint",
+"Ys caffo drugaredd a diwedd da Amen",
+"addressed to the last Prince of Wales",
+"contain many historical facts",
+"enumerates twenty-one of his military excursions",
+"in a similar metre",
+"no such disaster as this had befallen the royal authority in South Wales for a generation",
+"these brave descendants of the famous champions of Troy"
 ]
 },
 "refs": [
@@ -1482,9 +1503,9 @@
 "rows": [
 "|| Bardd | Dafydd Benfras",
 "|| For | Llywelyn ap Gruffudd",
-"|| Hyd | 135 o linellau yn y Gymraeg brintiedig",
+"|| Hyd | 135 o linellau o’r Gymraeg brintiedig ar y dudalen hon",
 "|| I | Llywelyn ap Gruffudd",
-"|| Length | 135 lines in the printed Welsh",
+"|| Length | 135 lines of the printed Welsh on this page",
 "|| Poet | Dafydd Benfras"
 ],
 "tail": "8cf22b66b1d9f3ad",
@@ -1903,22 +1924,33 @@
 "!! gg-benfras-marwnad-tri"
 ],
 "cites": {
+"g3a-dwb-dafydd": "f148f44d54e0e582",
 "gg-anwyl": "a9fd96a838df03d8",
 "gg-lloyd2": "1f5fec91be41fde1",
 "gg-myv": "872873369d0a2fba",
-"gs-dwb-benfras": "653dace4261ddcce"
+"gs-dwb-benfras": "653dace4261ddcce",
+"gs-dwb-llyw": "34dc7c2fd21534aa"
 },
 "figs": {
 "gg-benfras-marwnad-tri": "0c97066be5cd5e99"
 },
 "quotes": {
 "cy": [
+"Dafydd Benfras ai Cant",
 "Dafydd a Selyf ac Absalon",
 "Dawn yr abad gwirdad gwirion / Ai dug oi olo i fro frython",
+"Duw am gwnaeth hiraeth hir ofalon",
+"Elegy on the three sons of Llywelyn",
+"Gruffydd a Dafydd dywyssogion",
 "Hoeddyl Dafydd megis dydd",
 "I’m tri Arglwydd byd boent cyfeillion",
+"Llary gynghaws drwy gyngor doethion",
 "Llywelyn glodfawr fawr ai feibion",
+"MARWNAD IR TRYWYR YNGHYD",
+"Mihangel angel ar angylion",
 "Neud mai neud lleilai llif yn afon",
+"Ni ballai i bellennigion",
+"O fynyw hyd faen gaer lleon",
 "Tri arwr eurdwr eurdorchogion",
 "Tri chlo ar eu bro rhag bradogion",
 "Tri goreu dreigiau sy or dragon",
@@ -1926,9 +1958,20 @@
 "yn eu tud hwy alltudion"
 ],
 "en": [
+"Dafydd Benfras ai Cant",
 "Dawn yr abad … Ai dug oi olo i fro frython",
+"Duw am gwnaeth hiraeth hir ofalon",
+"Elegy on the three sons of Llywelyn",
+"Gruffydd a Dafydd dywyssogion",
 "I’m tri Arglwydd … boent cyfeillion",
-"Llywelyn glodfawr fawr ai feibion"
+"Llary gynghaws drwy gyngor doethion",
+"Llywelyn glodfawr fawr ai feibion",
+"MARWNAD IR TRYWYR YNGHYD",
+"Mihangel angel ar angylion",
+"Ni ballai i bellennigion",
+"O fynyw hyd faen gaer lleon",
+"in courage, prudence, and leadership, no unworthy son of the great Llywelyn",
+"was ultimately followed by a complete recovery of strength"
 ]
 },
 "refs": [
@@ -1939,9 +1982,9 @@
 "rows": [
 "|| Bardd | Dafydd Benfras",
 "|| For | Llywelyn ab Iorwerth and his sons Gruffudd and Dafydd",
-"|| Hyd | 68 o linellau yn y Gymraeg brintiedig",
+"|| Hyd | 68 o linellau o’r Gymraeg brintiedig ar y dudalen hon",
 "|| I | Llywelyn ab Iorwerth a’i feibion Gruffudd a Dafydd",
-"|| Length | 68 lines in the printed Welsh",
+"|| Length | 68 lines of the printed Welsh on this page",
 "|| Poet | Dafydd Benfras"
 ],
 "tail": "8cf22b66b1d9f3ad",
