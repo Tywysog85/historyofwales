@@ -80,6 +80,8 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **A checker's fix can clash with the older page text** (22 Dec 2026, visited pages): a woven top-up sits beside the page's earlier paragraphs, so when the second checker drops a fact (St Fagans "feint", Rowlands' druid picture "copied everywhere"), grep `src/` for the same words and fix the older file too, EN and CY, or the page contradicts itself.
+- **Page-title size and long words** (22 Dec 2026): titles are `clamp(2.3rem, 5.4vw, 4.2rem)` on PC, 9.9vw on phones (`src/v6.css`); `dress()` in `src/pictures.py` puts `--word` on an h1 whose longest word has 15+ letters, so Llanfairpwllgwyngyll never breaks. The description box is `rgba(14,17,24,.86)` on PC, none on phones (`src/extra.css`).
 - **House names everywhere (22 Dec 2026 audit):** `src/house_names.py` runs after the sources are drawn: "north/south Wales" in lower case in notes, quotations and Google's hidden labels, and Eryri/Yr Wyddfa in the notes listed in `NOTES` (own words only, never inside quotes).
 - **Two buttons with one name:** `src/link_labels.py` adds "(town)", "(long read)" and so on when a button row has the same name twice for two pages; the build prints any pair it has no label for.
 - **Wrong person linked in a long read:** `STORY`, `PARA`, `ALSO` and `NOT_AFTER` in `src/mentions.py` settle one name in one story; `_NOT_THIS_PERSON` in `build.py` does the same for the "Meet a person" card.

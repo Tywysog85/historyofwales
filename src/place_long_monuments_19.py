@@ -257,6 +257,7 @@ LONG["maen-chwyf-and-the-stones-of-rhosybol"] = _page([
      "## Rhagor i’w Ddarllen"),
     ("-> person-tyfrydog.html | Saint Tyfrydog",
      "-> person-tyfrydog.html | Sant Tyfrydog"),
+    ("-> place-standing-stones-of-llanfechell.html | The Standing Stones of Llanfechell", "-> place-standing-stones-of-llanfechell.html | Meini Hirion Llanfechell"),
     ("-> person-cybi.html | Saint Cybi",
      "-> person-cybi.html | Sant Cybi"),
     ("-> person-seiriol.html | Saint Seiriol",
