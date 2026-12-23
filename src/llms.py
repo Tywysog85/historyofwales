@@ -28,7 +28,7 @@ INTRO = """# History of Wales (Hanes Cymru)
 
 INTRO_CY = """# Hanes Cymru (History of Wales)
 
-> Hanes Cymru a’r Cymry, yn rhad ac am ddim ac yn ddwyieithog (Cymraeg a Saesneg), o’r bobl gyntaf hyd heddiw: brenhinoedd a thywysogion, seintiau, brwydrau, cestyll, lleoedd, yr hen lyfrau a’r cyfreithiau, ac erthyglau hir ar bob oes. Ysgrifennwyd gan Ifan Davies. Mae pob tudalen yn rhoi ei ffynonellau wrth ymyl y ffeithiau, a rhestr gyfeiriadau ar y diwedd.
+> Hanes Cymru a’r Cymry, yn rhad ac am ddim ac yn ddwyieithog (Cymraeg a Saesneg), o’r bobl gyntaf hyd heddiw: brenhinoedd a thywysogion, seintiau, brwydrau, cestyll, lleoedd, yr hen lyfrau a’r cyfreithiau, ac ysgrifau hir ar bob oes. Ysgrifennwyd gan Ifan Davies. Mae pob tudalen yn rhoi ei ffynonellau wrth ymyl y ffeithiau, a rhestr gyfeiriadau ar y diwedd.
 
 - Gwefan: {base}cy/
 - Mae’r tudalennau Cymraeg o dan {base}cy/ a’r tudalennau Saesneg o dan {base}en/.
@@ -51,7 +51,7 @@ GROUPS = [("era-", "The ages of Wales"), ("story-", "Long reads"), ("person-", "
           ("trail-", "Trails"), ("court-", "3D reconstructions"), ("pack-", "For teachers"), ("school-", "School trails")]
 OTHER = "Other pages"
 # the same headings in Cymraeg: a new group needs one here too (tools/test_source_checks.py)
-GROUPS_CY = {"The ages of Wales": "Oesoedd Cymru", "Long reads": "Erthyglau hir", "People": "Pobl",
+GROUPS_CY = {"The ages of Wales": "Oesoedd Cymru", "Long reads": "Ysgrifau hir", "People": "Pobl",
              "Kings and princes": "Brenhinoedd a thywysogion", "Battles": "Brwydrau", "Events": "Digwyddiadau",
              "Places": "Lleoedd", "Towns": "Trefi", "Saints": "Seintiau", "Old stories": "Hen straeon",
              "The Mabinogion": "Y Mabinogion", "The old Welsh texts": "Yr hen destunau Cymraeg",
@@ -130,7 +130,7 @@ def make(pages, base):
         main = [line[n] for n in MAIN if line.get(n)]
         reads = [x for n, x in line.items() if n.startswith("story-") and x]
         h_main, h_reads, every, smap, other = (
-            ("Prif adrannau", "Erthyglau hir", "Pob tudalen Gymraeg, gyda disgrifiadau", "Map o’r wefan", "Yr un rhestr yn Saesneg (English)") if cy else
+            ("Prif adrannau", "Ysgrifau hir", "Pob tudalen Gymraeg, gyda disgrifiadau", "Map o’r wefan", "Yr un rhestr yn Saesneg (English)") if cy else
             ("Main sections", "Long reads", "Every English page, with descriptions", "Sitemap", "The same list in Cymraeg (Welsh)"))
         out[pre + "llms.txt"] = (
             head + f"\n## {h_main}\n\n" + "\n".join(main) + f"\n\n## {h_reads}\n\n" + "\n".join(reads)
