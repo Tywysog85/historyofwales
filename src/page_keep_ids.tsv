@@ -1461,6 +1461,7 @@ cy/lleoedd/ewloe	s0597db82 s3337311e s3462249c s3703e156 s382a187a s40278ef1 s4f
 cy/lleoedd/farming-colleges-of-wales	s0a28b2c1 s0bc64ee7 s290a07ff s3daab73f s5028c569 s542f4dd0 s56bc3559 s7b87e3cc s83ed387a s863d59d9 s87bac197 s9b1f9386 sb9e288df sbb6d81e6 sc5689ce6 sea7ca0a8
 cy/lleoedd/ffestiniog-stwlan	s2b4268c8 s454a8561 s7811145d s7e5a67cd s9e6c075d sad7bd68a sb43d38a0 scfe23042 sfcecc9fb sfda758ff
 cy/lleoedd/ffridd-faldwyn	s05618734 s0fd5bf86 s2f8bec10 s568ae490 scf9137a8
+cy/lleoedd/ffyst-samson-and-the-stones-of-pencaer	p037d5892 pf750b30d s016510c0 s07c4b99b s18e5c516 s240ba4c0 s28f8472b s53e1240a s5abe4078 s82a8f305 s90c3588d s915387a3 s9fca85ba sa33dc84f saf9cb42a sb10a7cdf sbe459dd1 sc71c0577 sd2679f34 sd2d73938 se75db61d sed7a5729
 cy/lleoedd/fishguard	p24e74515 p90065922 s0348af0e s17cc3261 s19d7dd4a s1b491b43 s2df36782 s39273687 s397a315d s47e28000 s4e33c6ec s6de90b77 s70156d08 s72eb71f1 s74464e58 s78f943da s80ffa615 s842e70c9 s85851726 s88d879ee s8b8aae7e s917db4a6 s99ef1727 saa7744e8 sb0416e22 sceee64ef se87e9814 sf3c6be2f
 cy/lleoedd/flint-castle	p8ebd0c81 s0787d609 s202f65af s35db9c52 s40f5679c s437aeb8b s50625219 s54b89164 s5638c399 s58390e68 s5f49cd3e s6090e6d7 s64501021 s6a147acf s82135e17 s8a94ba6d s90a99b76 s9461e9eb sa66e7e5f safd01a38 sb99f76b2 sbaff2bbc sc6f0bfcb sd051f036 sd1ff013b sd51ecbe4 sdb829a76 se408f1de sec482d07 sf3f958e4 sf5ab8d6b sf7570c7e sf7e37829 sfcf9bfc4
 cy/lleoedd/foel-drygarn	s0680eac9 s307aa9da s59aeb5d0 s60e607c9 s622c6732 s827c59b9 sc3a1f23e sc9ef5d01
@@ -1722,12 +1723,14 @@ cy/lleoedd/tombs-of-eifionydd	p441ee172 p7700f259 p9027804f s24b0a8d8 s2f5c4243 
 cy/lleoedd/tomenymur	s058fe73c s299427bc s413d49b6 s5c051785 s6aa0a2b5 s6eecf350 s8513f717 s8749f9bd s875a8f48 s881c733a s9f68486c sa3cdc707 saa2aca4b saff585a8 sb0464c2b sbcf1fbb4 scebcb5d1 sd27ee461 sf17d4375
 cy/lleoedd/tonypandy	p551f4dd0 s079073dd s0a36658b s0bb05cf8 s1031be8a s1f302e23 s1fb6b308 s385c6c5b s394e4641 s46610ea1 s541e91a8 s5f192c48 s67c3755b s7a8cc7c6 s7dcd5f83 s8c51edc6 s954aa460 s9c076df8 s9df05de0 sc111d7cc sc15cc1f0 sd5bfc1b6 sd6b89db6 sd78848b7 sdcf5802b sdf3546d5
 cy/lleoedd/trawsfynydd	s1a65ce36 s2b4268c8 s52c72dde s56422992 s59229714 s696e7a4d s6eee3886 s82c1c6ef s8749f9bd s952e70c3 sb0464c2b sb6a24acb sbd0137aa sebea8e52 sf53c9eaf sf8a430c7
+cy/lleoedd/tre-wallter-llwyd-and-the-tombs-of-mathry	p8e6ba8de s1279d700 s2df1ca07 s33b8f22d s4297264e s4fd19324 s6813bba0 s88fbe682 s89fd5355 sb10a7cdf sb58d8162 sb91a27b4 sbe8a29e0 sf8241707
 cy/lleoedd/tredegar-house	p58d6029d s30a626a0 s335d773f s42c071c6 s4967b772 s5ecdbfab s7f11e2d5 sa7948354 sa9d88752 sac2c3cdf sb84a39aa sbe5129a4 sc3bae153 sd2a0f9d0 sd30c903a se8b18fd3
 cy/lleoedd/trefeca	pe62285a1 s31edd150 s410b5f70 s5b31162e s5b7cecae s88ce82b3 s8ac2509b sa3aa870b sa6016a52 sa815bf72 sa83dc281 sb786878c sc148054f sd1e8009d sd86fc8a7 sd9398463 sde80b4a8 sf34536d2 sf6ac2b50
 cy/lleoedd/trefeca-college	s2444319a s2e73fc04 s51c425a2 s76ed66aa s78d3e227 s93eaeefc sa3dc33ca sc3842122 sc4a22def sccfd6d0b sd86fc8a7 sdb2fec36 sdb7fdf6b se8bf12ac sf1e2eaa7 sf5298e67
 cy/lleoedd/trefflemin	p28fa5461 s05cbbc2d s2d9ff7bd s41097739 s42f9b722 s56e23cd1 s5e84e4cf s77fcfd0f s7a862a40 sdc974597
 cy/lleoedd/treffynnon	p347606bd s10fa2b29 s298070ee s4b2685aa s4e073045 s4e083662 s4f02119b s541c4a0e s69691fc1 s77af3905 s7f6a9778 s8c4fb655 s9f348bfe sa9f3383d sb1d8ca2e sbe46e8ca sc7dcad8f scc08be05 sda8cadd3
 cy/lleoedd/trefignath-chambered-tomb	p32c5eabb s1883cbd9 s23118c99 s4c85a34f s6bdd8e93 s81e938c7 s947411af s996a196e s9b07b2c3 sa256e25f saeb41739 sb10a7cdf sb72ea215 se552b250
+cy/lleoedd/trellyffaint-and-the-cup-marked-stones	p2cb7b794 s126d316e s38d3b1f6 s4cb7e201 s4fd19324 s7d752107 s8859a273 s88fbe682 s8bba2514 saa5de17a sb10a7cdf see182a9b sefd02e6e sff1488f4
 cy/lleoedd/trerceiri	p3a42c8f2 s01fa12f9 s0f042a1f s2b5f3431 s33733571 s38080396 s4c00c1df s6e345042 s8a70439c sa22660ff safa8023f scaf5e625
 cy/lleoedd/tretower	p19b343c2 s11605570 s20ab4b8a s23c824de s29808a5d s2fbdf508 s368a26f7 s3749d56f s3ab3990d s3bcf19ac s47cca8ef s4b0dbf4a s6c596122 s855692b5 s9138c354 s92e6ab01 s94e9cab9 s9ba91133 sa38ec109 se1cad391 sf0c29013 sfb0f81a8 sff6f8782
 cy/lleoedd/trinity-college-carmarthen	s004f9fbe s01fde323 s0a5f096a s1926c3dc s3834a7e6 s56f2100c s701f7da2 s74b9bc72 s7fd0e10e se26a42fe sf59ee3b2 sf81f75b6
@@ -6067,6 +6070,7 @@ en/places/ewloe	s0597db82 s3337311e s3462249c s3703e156 s382a187a s40278ef1 s4f7
 en/places/farming-colleges-of-wales	s0a28b2c1 s0bc64ee7 s290a07ff s3daab73f s5028c569 s542f4dd0 s56bc3559 s7b87e3cc s83ed387a s863d59d9 s87bac197 s9b1f9386 sb9e288df sbb6d81e6 sc5689ce6 sea7ca0a8
 en/places/ffestiniog-stwlan	s2b4268c8 s454a8561 s7811145d s7e5a67cd s9e6c075d sad7bd68a sb43d38a0 scfe23042 sfcecc9fb sfda758ff
 en/places/ffridd-faldwyn	s05618734 s0fd5bf86 s2f8bec10 s568ae490 scf9137a8
+en/places/ffyst-samson-and-the-stones-of-pencaer	p037d5892 pf750b30d s016510c0 s07c4b99b s18e5c516 s240ba4c0 s28f8472b s53e1240a s5abe4078 s82a8f305 s90c3588d s915387a3 s9fca85ba sa33dc84f saf9cb42a sb10a7cdf sbe459dd1 sc71c0577 sd2679f34 sd2d73938 se75db61d sed7a5729
 en/places/fishguard	p24e74515 p90065922 s0348af0e s17cc3261 s19d7dd4a s1b491b43 s2df36782 s39273687 s397a315d s47e28000 s4e33c6ec s6de90b77 s70156d08 s72eb71f1 s74464e58 s78f943da s80ffa615 s842e70c9 s85851726 s88d879ee s8b8aae7e s917db4a6 s99ef1727 saa7744e8 sb0416e22 sceee64ef se87e9814 sf3c6be2f
 en/places/flint-castle	p8ebd0c81 s0787d609 s202f65af s35db9c52 s40f5679c s437aeb8b s50625219 s54b89164 s5638c399 s58390e68 s5f49cd3e s6090e6d7 s64501021 s6a147acf s82135e17 s8a94ba6d s90a99b76 s9461e9eb sa66e7e5f safd01a38 sb99f76b2 sbaff2bbc sc6f0bfcb sd051f036 sd1ff013b sd51ecbe4 sdb829a76 se408f1de sec482d07 sf3f958e4 sf5ab8d6b sf7570c7e sf7e37829 sfcf9bfc4
 en/places/foel-drygarn	s0680eac9 s307aa9da s59aeb5d0 s60e607c9 s622c6732 s827c59b9 sc3a1f23e sc9ef5d01
@@ -6328,12 +6332,14 @@ en/places/tombs-of-eifionydd	p441ee172 p7700f259 p9027804f s24b0a8d8 s2f5c4243 s
 en/places/tomenymur	s058fe73c s299427bc s413d49b6 s5c051785 s6aa0a2b5 s6eecf350 s8513f717 s8749f9bd s875a8f48 s881c733a s9f68486c sa3cdc707 saa2aca4b saff585a8 sb0464c2b sbcf1fbb4 scebcb5d1 sd27ee461 sf17d4375
 en/places/tonypandy	p551f4dd0 s079073dd s0a36658b s0bb05cf8 s1031be8a s1f302e23 s1fb6b308 s385c6c5b s394e4641 s46610ea1 s541e91a8 s5f192c48 s67c3755b s7a8cc7c6 s7dcd5f83 s8c51edc6 s954aa460 s9c076df8 s9df05de0 sc111d7cc sc15cc1f0 sd5bfc1b6 sd6b89db6 sd78848b7 sdcf5802b sdf3546d5
 en/places/trawsfynydd	s1a65ce36 s2b4268c8 s52c72dde s56422992 s59229714 s696e7a4d s6eee3886 s82c1c6ef s8749f9bd s952e70c3 sb0464c2b sb6a24acb sbd0137aa sebea8e52 sf53c9eaf sf8a430c7
+en/places/tre-wallter-llwyd-and-the-tombs-of-mathry	p8e6ba8de s1279d700 s2df1ca07 s33b8f22d s4297264e s4fd19324 s6813bba0 s88fbe682 s89fd5355 sb10a7cdf sb58d8162 sb91a27b4 sbe8a29e0 sf8241707
 en/places/tredegar-house	p58d6029d s30a626a0 s335d773f s42c071c6 s4967b772 s5ecdbfab s7f11e2d5 sa7948354 sa9d88752 sac2c3cdf sb84a39aa sbe5129a4 sc3bae153 sd2a0f9d0 sd30c903a se8b18fd3
 en/places/trefeca	pe62285a1 s31edd150 s410b5f70 s5b31162e s5b7cecae s88ce82b3 s8ac2509b sa3aa870b sa6016a52 sa815bf72 sa83dc281 sb786878c sc148054f sd1e8009d sd86fc8a7 sd9398463 sde80b4a8 sf34536d2 sf6ac2b50
 en/places/trefeca-college	s2444319a s2e73fc04 s51c425a2 s76ed66aa s78d3e227 s93eaeefc sa3dc33ca sc3842122 sc4a22def sccfd6d0b sd86fc8a7 sdb2fec36 sdb7fdf6b se8bf12ac sf1e2eaa7 sf5298e67
 en/places/trefflemin	p28fa5461 s05cbbc2d s2d9ff7bd s41097739 s42f9b722 s56e23cd1 s5e84e4cf s77fcfd0f s7a862a40 sdc974597
 en/places/treffynnon	p347606bd s10fa2b29 s298070ee s4b2685aa s4e073045 s4e083662 s4f02119b s541c4a0e s69691fc1 s77af3905 s7f6a9778 s8c4fb655 s9f348bfe sa9f3383d sb1d8ca2e sbe46e8ca sc7dcad8f scc08be05 sda8cadd3
 en/places/trefignath-chambered-tomb	p32c5eabb s1883cbd9 s23118c99 s4c85a34f s6bdd8e93 s81e938c7 s947411af s996a196e s9b07b2c3 sa256e25f saeb41739 sb10a7cdf sb72ea215 se552b250
+en/places/trellyffaint-and-the-cup-marked-stones	p2cb7b794 s126d316e s38d3b1f6 s4cb7e201 s4fd19324 s7d752107 s8859a273 s88fbe682 s8bba2514 saa5de17a sb10a7cdf see182a9b sefd02e6e sff1488f4
 en/places/trerceiri	p3a42c8f2 s01fa12f9 s0f042a1f s2b5f3431 s33733571 s38080396 s4c00c1df s6e345042 s8a70439c sa22660ff safa8023f scaf5e625
 en/places/tretower	p19b343c2 s11605570 s20ab4b8a s23c824de s29808a5d s2fbdf508 s368a26f7 s3749d56f s3ab3990d s3bcf19ac s47cca8ef s4b0dbf4a s6c596122 s855692b5 s9138c354 s92e6ab01 s94e9cab9 s9ba91133 sa38ec109 se1cad391 sf0c29013 sfb0f81a8 sff6f8782
 en/places/trinity-college-carmarthen	s004f9fbe s01fde323 s0a5f096a s1926c3dc s3834a7e6 s56f2100c s701f7da2 s74b9bc72 s7fd0e10e se26a42fe sf59ee3b2 sf81f75b6
