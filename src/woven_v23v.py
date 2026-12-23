@@ -93,7 +93,7 @@ AM = [
     ('|| Trained | Bala College, 1856–1859, under Michael D. Jones[[cite:d8a-am-dwb]]', '|| Addysg | Coleg y Bala, 1856–1859, dan Michael D. Jones[[cite:d8a-am-dwb]]'),
     ('|| Wife | Gwenllian Thomas, married May 1863[[cite:d8a-am-dwb]]', '|| Gwraig | Gwenllian Thomas, priodi Mai 1863[[cite:d8a-am-dwb]]'),
     ('|| Sailed | The Mimosa, from Liverpool, May 1865[[cite:d8a-am-dwb,wl-howat]]', '|| Hwyliodd | Y Mimosa, o Lerpwl, Mai 1865[[cite:d8a-am-dwb,wl-howat]]'),
-    ('|| Wrote | Hanes y Wladfa yn Patagonia (1894)[[cite:d8a-am-dwb]]', '|| Ysgrifennodd | Hanes y Wladfa yn Patagonia (1894)[[cite:d8a-am-dwb]]'),
+    ('|| Wrote | Hanes y Wladfa Gymreig yn Patagonia (1894)[[cite:d8a-am-dwb]]', '|| Ysgrifennodd | Hanes y Wladfa Gymreig yn Patagonia (1894)[[cite:d8a-am-dwb]]'),
     ('|| Died | 1 April 1899; buried at Moriah, Chubut valley[[cite:d8a-am-dwb]]', '|| Bu farw | 1 Ebrill 1899; claddwyd ym Moriah, Dyffryn Camwy[[cite:d8a-am-dwb]]'),
     ('## A Weaver’s Son from Llanidloes', '## Mab y Gwehydd o Lanidloes'),
     ('Abraham Matthews was born at Llanidloes, in Montgomeryshire, in November 1832. His father, John Matthews, was a weaver, and his mother was Ann Jones. But he was brought up by Edward and Ann Lewis, farmers who lived nearby and who later moved to Blaencwmlline, in the parish of Cemaes.[[cite:d8a-am-dwb]]',
