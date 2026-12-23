@@ -99,7 +99,16 @@
   "The Cynllaith turns the corn mill to the west of the court. Iolo calls it a fair mill on a constant stream.": "Mae afon Cynllaith yn troi’r felin ŷd i’r gorllewin o’r llys. Melin deg ar ddŵr diball yw hi yng ngherdd Iolo.",
   "Iolo sings of nine halls of one form. Nine was the poets' number for plenty, and the Welsh Laws name nine buildings in a king's court.": "Mae Iolo yn canu am naw neuadd o’r un ffurf. Naw oedd rhif y beirdd am ddigonedd, ac mae Cyfraith Hywel yn enwi naw adeilad yn llys y brenin.",
   "Iolo likens the court to a cross-shaped church, limewashed all around, with chapels of fine glass.": "Mae Iolo yn cymharu’r llys ag eglwys ar ffurf croes, wedi’i gwyngalchu o’i hamgylch, gyda chapeli o wydr gwych.",
-  "Parc Sycharth": "Parc Sycharth"
+  "Parc Sycharth": "Parc Sycharth",
+  "Fields": "Caeau",
+  "Fields below the court": "Y caeau islaw’r llys",
+  "Beyond the thatched farmhouses, a team turns the soil between strips of corn. Hay lies in small heaps beside the standing meadow.": "Y tu hwnt i’r ffermdai to gwellt, mae gwedd yn troi’r pridd rhwng lleiniau o ŷd. Mae’r gwair mewn mydylau bach wrth ymyl y weirglodd sydd heb ei lladd.",
+  "The fields.": "Y caeau.",
+  "Iolo praises pastures, hay meadows, orderly cornfields and strong plough horses. The layout south of the court, the thatched farmhouses and their hearth smoke, gardens, cattle, boundaries, resting strip and track are my reconstruction.": "Mae Iolo yn canmol porfeydd, gweirgloddiau, caeau ŷd trefnus a cheffylau aredig cryf. Fy ailgread i yw’r cynllun i’r de o’r llys, y ffermdai to gwellt a mwg eu haelwydydd, y gerddi, y gwartheg, y ffiniau, y llain sy’n gorffwys a’r trac.",
+  "West of the court.": "I’r gorllewin o’r llys.",
+  "Prince Henry wrote that he burned tenants’ houses near the court, and a survey west of the mound found signs of a building with banks and ditches. I’ve shown a tenant’s house here, with a path through the bank to the mill track.": "Ysgrifennodd y Tywysog Harri iddo losgi tai tenantiaid ger y llys, a daeth arolwg i’r gorllewin o’r twmpath o hyd i olion adeilad gyda chloddiau a ffosydd. Rwyf wedi dangos tŷ tenant yma, gyda llwybr trwy’r clawdd at drac y felin.",
+  "Ridge and furrow": "Mae cefnen a rhych",
+  "still marks the fields beside the site. The place of the house and the riverside hay meadow are my reconstruction.": "i’w gweld o hyd yn y caeau wrth ymyl y safle. Fy ailgread i yw lleoliad y tŷ a’r weirglodd ar lan yr afon."
  },
  "attr": {
   "Enter fullscreen": "Sgrin gyfan",
@@ -132,6 +141,8 @@
   "Fishpond": "Pysgodlyn",
   "Woodland": "Coetir",
   "Afon Cynllaith": "Afon Cynllaith",
+  "Farms": "Ffermydd",
+  "Pasture": "Porfa",
   "50 m": "50 m"
  }
 }

@@ -218,7 +218,8 @@ P_CY = [
 
 STORY = dict(id="male-voice-choirs", era="industrial", art="book", mins=10, figs={},
   people=["caradog-griffith-rhys-jones", "daniel-james-gwyrosydd"], places=[],
-  links=[("person-caradog-griffith-rhys-jones.html", "Caradog (Griffith Rhys Jones)", "Caradog (Griffith Rhys Jones)"),
+  links=[("story-ivor-the-engine-wales.html", "Ivor the Engine", "Ivor the Engine"),
+         ("person-caradog-griffith-rhys-jones.html", "Caradog (Griffith Rhys Jones)", "Caradog (Griffith Rhys Jones)"),
          ("person-daniel-james-gwyrosydd.html", "Daniel James (Gwyrosydd)", "Daniel James (Gwyrosydd)"),
          ("story-chapels.html", "Chapels of Wales", "Capeli Cymru"),
          ("story-eisteddfod.html", "The Eisteddfod", "Yr Eisteddfod"),

@@ -114,4 +114,8 @@ en/long-reads/church-of-mael-and-sulien-cwm.html /en/people/sulien-sant x3
 cy/erthyglau/cadoediad-nadolig-1914-cymru.html /cy/pobl/david-jones-artist x3
 en/long-reads/christmas-truce-1914-wales.html /en/people/david-jones-artist x3
 cy/lleoedd/gaer-llwyd-burial-chamber.html /cy/pobl/caratacus
+cy/erthyglau/rasys-nos-galan.html /cy/pobl/steve-jones-runner
+en/long-reads/nos-galan-races.html /en/people/steve-jones-runner
 en/places/gwern-y-cleppa-long-barrow.html /en/places/newport-castle-gwent
+cy/lleoedd/trellyffaint-and-the-cup-marked-stones.html /cy/lleoedd/cantref-cemais-dyfed
+en/places/trellyffaint-and-the-cup-marked-stones.html /en/places/cantref-cemais-dyfed

@@ -84,14 +84,14 @@ ADD["red"] = dict(en=[
 
 ADD["white"] = dict(en=[
     "## Two books in one",
-    "By the late sixteenth century the book was known as Llyfr Gwyn Rhydderch, the White Book of Rhydderch. It is kept today in two parts, Peniarth 4 and Peniarth 5. Besides the stories it holds Welsh translations of religious writing, saints’ Lives and stories of Charlemagne, with early poetry and triads. Rhydderch himself was still serving as a judge of Welsh law in 1392.[[cite:g19-dwb-rhydderch,g11-dwb-rhydderch,nlw-white]]",
+    "By the late sixteenth century the book was known as Llyfr Gwyn Rhydderch, the White Book of Rhydderch. Rhydderch himself was still serving as a judge of Welsh law in 1392.[[cite:g19-dwb-rhydderch,g11-dwb-rhydderch,nlw-white]]",
     "## From house to house",
-    "Over the centuries the book passed from house to house in Wales. In later days it was at Rhiwedog, and then with John Jones of Gellilyfdy, who gathered poems from many sources into his own books, before it came to Hengwrt and to Peniarth.[[cite:nlw-white,wt-nlw-pen112]]",
+    "John Jones of Gellilyfdy, who had the book after it left Rhiwedog, gathered poems from many sources into his own books.[[cite:nlw-white,wt-nlw-pen112]]",
 ], cy=[
     "## Dau lyfr yn un",
-    "Erbyn diwedd yr unfed ganrif ar bymtheg gelwid y llyfr yn Llyfr Gwyn Rhydderch. Fe’i cedwir heddiw mewn dwy ran, Peniarth 4 a Pheniarth 5. Heblaw’r storïau mae’n dal cyfieithiadau Cymraeg o ysgrifau crefyddol, bucheddau saint a storïau am Siarlymaen, gyda hen farddoniaeth a thrioedd. Roedd Rhydderch ei hun yn dal i wasanaethu fel dosbarthwr cyfraith Cymru yn 1392.[[cite:g19-dwb-rhydderch,g11-dwb-rhydderch,nlw-white]]",
+    "Erbyn diwedd yr unfed ganrif ar bymtheg gelwid y llyfr yn Llyfr Gwyn Rhydderch. Roedd Rhydderch ei hun yn dal i wasanaethu fel dosbarthwr cyfraith Cymru yn 1392.[[cite:g19-dwb-rhydderch,g11-dwb-rhydderch,nlw-white]]",
     "## O dŷ i dŷ",
-    "Dros y canrifoedd aeth y llyfr o dŷ i dŷ yng Nghymru. Yn ddiweddarach bu yn Rhiwedog, ac yna gyda John Jones o Gellilyfdy, a gasglodd gerddi o lawer ffynhonnell i’w lyfrau ei hun, cyn dod i’r Hengwrt ac i Beniarth.[[cite:nlw-white,wt-nlw-pen112]]",
+    "Casglodd John Jones o Gellilyfdy, a gafodd y llyfr wedi iddo adael Rhiwedog, gerddi o lawer ffynhonnell i’w lyfrau ei hun.[[cite:nlw-white,wt-nlw-pen112]]",
 ])
 
 ADD["hendregadredd"] = dict(en=[
@@ -163,7 +163,7 @@ ADD["laws"] = dict(en=[
     "## Cyfraith y wraig",
     "Roedd cyfraith Hywel yn gofalu am fenywod. Cyfrifid saith mlynedd gyntaf priodas yn gyfnod prawf. Wedi saith mlynedd gallai pâr wahanu, a rhennid popeth a oedd ganddynt hanner a hanner, gyda’r gyfraith yn pennu pwy a gâi beth, fel na fyddai gwraig yn cael ei gadael heb ddim.[[cite:g30-bbc-hywel2012]]",
     "## Aneurin Owen a hir oes y gyfraith",
-    "Argraffodd Aneurin Owen y cyfreithiau yn 1841 fel Ancient Laws and Institutes of Wales, gyda chyfieithiad Saesneg, a fe oedd y cyntaf i wahaniaethu rhwng eu tri theulu, Gwynedd, Dyfed a Gwent. Parhaodd cyfraith Hywel yng Nghymru hyd ganol y 1500au, ac mae tua deugain llawysgrif ohoni wedi goroesi yn y Llyfrgell Genedlaethol.[[cite:g05-dwb-aneurinowen,g30-bbc-hywel2012]]",
+    "Argraffodd Aneurin Owen y cyfreithiau yn 1841 fel Ancient Laws and Institutes of Wales, gyda chyfieithiad Saesneg, ac ef oedd y cyntaf i wahaniaethu rhwng eu tri theulu, Gwynedd, Dyfed a Gwent. Parhaodd cyfraith Hywel yng Nghymru hyd ganol y 1500au, ac mae tua deugain llawysgrif ohoni wedi goroesi yn y Llyfrgell Genedlaethol.[[cite:g05-dwb-aneurinowen,g30-bbc-hywel2012]]",
 ])
 
 # ---------- batch 2: chronicles, collections and the printed books ----------
@@ -288,7 +288,7 @@ ADD["bardd-cwsc"] = dict(en=[
 
 ADD["drych"] = dict(en=[
     "## The son of Pen-y-wenallt",
-    "Theophilus Evans was the son of Charles Evans of Pen-y-wenallt, near Newcastle Emlyn, and was christened at Llandygwydd on 21 February 1693. He was ordained priest in 1718, held Llangammarch from 1738 and served St David’s, Llanfaes, in Brecon from 1739 until his death on 11 September 1767.[[cite:pt-theo-dwb]]",
+    "Theophilus Evans was the son of Charles Evans of Pen-y-wenallt, near Newcastle Emlyn, and was christened at Llandygwydd on 21 February 1693. He was ordained priest in 1718, held Llangamarch from 1738 and served St David’s, Llanfaes, in Brecon from 1739 until his death on 11 September 1767.[[cite:pt-theo-dwb]]",
     "## His other books and his heir",
     "Besides the Drych he wrote Llwybr hyffordd y plentyn bach, a guide for little children, and in English a History of Modern Enthusiasm in 1752. His grandson, Theophilus Jones, the historian of Brecknockshire, spent much of his boyhood at his grandfather’s home and inherited his historical papers.[[cite:g12-dwb-theo,pt-theo-dwb,g12-dwb-theojones]]",
 ], cy=[
@@ -347,12 +347,12 @@ ADD["lewys-glyn-cothi"] = dict(en=[
     "## The poet of Glyn Cothi",
     "Lewys took his bardic name from the forest of Glyn Cothi, within which he was probably born, perhaps at Pwllcynbyd in the parish of Llanybydder, and he was also known as Llywelyn y Glyn. About 230 of his poems survive, and few poets have spread their praise so widely over Wales.[[cite:pg-lewys-dwb]]",
     "## A poet of the Tudors",
-    "In the Wars of the Roses he stood with Lancaster, and Jasper Tudor was his hero: for his loyalty to Jasper he became an outlaw after the battle of Mortimer’s Cross in 1461, and towards the end of his life his zeal for Jasper came back and prophecy grew in his poetry. His best work is in his poems to the gentry of Carmarthenshire, south Cardiganshire and Radnorshire. He had a son, John, who died at the age of five, and there is a tradition that the poet was buried at Abergwili.[[cite:pg-lewys-dwb]]",
+    "In the Wars of the Roses he stood with Lancaster, and Jasper Tudor was his hero: for his loyalty to Jasper he became an outlaw after the battle of Mortimer’s Cross in 1461, and towards the end of his life his zeal for Jasper came back and prophecy grew in his poetry. His best work is in his poems to the gentry of Carmarthenshire, south Cardiganshire and Radnorshire. He had a son, John, who died at the age of five.[[cite:pg-lewys-dwb]]",
 ], cy=[
     "## Bardd Glyn Cothi",
     "Cymerodd Lewys ei enw barddol o fforest Glyn Cothi, ac yno, yn ôl pob tebyg, y’i ganed, efallai ym Mhwllcynbyd ym mhlwyf Llanybydder, ac fe’i gelwid hefyd yn Llywelyn y Glyn. Erys tua 230 o’i gerddi, a phrin fod bardd a daenodd ei fawl mor eang dros Gymru.[[cite:pg-lewys-dwb]]",
     "## Bardd y Tuduriaid",
-    "Yn Rhyfeloedd y Rhosynnau safodd gyda Lancaster, a Siasbar Tudur oedd ei arwr: am ei ffyddlondeb i Siasbar aeth yn herwr wedi brwydr Mortimer’s Cross yn 1461, a thua diwedd ei oes adfywiodd ei sêl dros Siasbar a thyfodd y daroganau yn ei farddoniaeth. Mae ei waith gorau yn ei gerddi i foneddigion Sir Gaerfyrddin, de Sir Aberteifi a Sir Faesyfed. Roedd ganddo fab, Siôn, a fu farw yn bump oed, ac mae traddodiad i’r bardd gael ei gladdu yn Abergwili.[[cite:pg-lewys-dwb]]",
+    "Yn Rhyfeloedd y Rhosynnau safodd gyda Lancaster, a Siasbar Tudur oedd ei arwr: am ei ffyddlondeb i Siasbar aeth yn herwr wedi brwydr Mortimer’s Cross yn 1461, a thua diwedd ei oes adfywiodd ei sêl dros Siasbar a thyfodd y daroganau yn ei farddoniaeth. Mae ei waith gorau yn ei gerddi i foneddigion Sir Gaerfyrddin, de Sir Aberteifi a Sir Faesyfed. Roedd ganddo fab, Siôn, a fu farw yn bump oed.[[cite:pg-lewys-dwb]]",
 ])
 
 ADD["gwyn-hergest"] = dict(en=[
@@ -373,10 +373,10 @@ ADD["ricemarch-psalter"] = dict(en=[
 
 ADD["de-trinitate"] = dict(en=[
     "## Rhygyfarch, the elder brother",
-    "Ieuan’s elder brother Rhygyfarch, the eldest of Sulien’s four sons, was born in 1056 or 1057. His chief work was the Latin Life of Saint David, probably written about 1090, which showed St Davids to be the mother church of Wales, owing nothing to Canterbury; the earliest version of the Life in Welsh is in the Book of the Anchorite of Llanddewi Brefi, of 1346. He also wrote the Latin verses on the psalter, De psalterio, in which he names his brother Ieuan as the book’s illuminator. He died in 1099, in his forty-third year.[[cite:ki-rhyg-dwb,g29-dwb-dewi,k3-gameson]]",
+    "Ieuan’s elder brother Rhygyfarch, the eldest of Sulien’s four sons, was born in 1056 or 1057. His chief work was the Latin Life of Saint David, probably written about 1090, which showed St Davids to be the mother church of Wales, owing nothing to Canterbury; the earliest version of the Life in Welsh is in the Book of the Anchorite of Llanddewi Brefi, of 1346. He died in 1099, in his forty-third year.[[cite:ki-rhyg-dwb,g29-dwb-dewi,k3-gameson]]",
 ], cy=[
     "## Rhygyfarch, y brawd hŷn",
-    "Ganed Rhygyfarch, brawd hŷn Ieuan a’r hynaf o bedwar mab Sulien, yn 1056 neu 1057. Ei brif waith oedd Buchedd Ladin Dewi Sant, a ysgrifennwyd tua 1090 yn ôl pob tebyg, a ddangosai mai Tyddewi oedd mam-eglwys Cymru, heb fod yn ddyledus i Gaergaint; mae’r fersiwn cynharaf o’r Fuchedd yn Gymraeg yn Llyfr Ancr Llanddewibrefi, o 1346. Ysgrifennodd hefyd y penillion Lladin ar y sallwyr, De psalterio, lle mae’n enwi ei frawd Ieuan yn addurnwr y llyfr. Bu farw yn 1099, yn ei dair a deugeinfed flwyddyn.[[cite:ki-rhyg-dwb,g29-dwb-dewi,k3-gameson]]",
+    "Ganed Rhygyfarch, brawd hŷn Ieuan a’r hynaf o bedwar mab Sulien, yn 1056 neu 1057. Ei brif waith oedd Buchedd Ladin Dewi Sant, a ysgrifennwyd tua 1090 yn ôl pob tebyg, a ddangosai mai Tyddewi oedd mam-eglwys Cymru, heb fod yn ddyledus i Gaergaint; mae’r fersiwn cynharaf o’r Fuchedd yn Gymraeg yn Llyfr Ancr Llanddewibrefi, o 1346. Bu farw yn 1099, yn ei dair a deugeinfed flwyddyn.[[cite:ki-rhyg-dwb,g29-dwb-dewi,k3-gameson]]",
 ])
 
 ADD["peniarth-17"] = dict(en=[

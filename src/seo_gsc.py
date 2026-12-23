@@ -405,6 +405,7 @@ T2 = {
     "event-football-association-of-wales.html": "The Football Association of Wales Founded, 1876",
     "event-glyndwrs-rising.html": "Owain Glyndŵr’s Rising, 1400: Proclaimed Prince of Wales",
     "event-gruffudd-ap-cynan-rebuilds-gwynedd.html": "Gruffudd ap Cynan Rebuilds Gwynedd, c. 1100",
+    "event-s4c-goes-on-air.html": "S4C Goes on Air, 1982: SuperTed and the First Night",
     "event-gwynfor-and-s4c.html": "Gwynfor Evans and S4C, 1980: the Fast That Won a Channel",
     "event-hen-wlad-fy-nhadau.html": "Hen Wlad Fy Nhadau, 1856: How the Welsh Anthem Was Written",
     "event-henry-ii-turned-back.html": "Henry II Turned Back on the Berwyn, 1165",
@@ -1801,17 +1802,18 @@ TSW1 = {"court-aber.html": "Garth Celyn in 3D: Llywelyn the Last’s Court at Ab
         "library-giles-ancient-britons-trade-druids.html": "The Druids and the First Christians in Britain: Giles",
         "library-giles-ancient-britons-vortigern-saxons.html": "Vortigern and the Saxons: Giles’s History of the Ancient Britons",
         "library-giles-documents-bede.html": "Bede on the Britons, Latin and English: Giles’s Documents, 1847",
+        "library-giles-documents-inscr.html": "Roman Inscriptions on Coins and Stones of Britain: Giles, 1847",
         "library-giles-documents-gildas-1.html": "Gildas, On the Ruin of Britain, Part 1: Latin and English",
         "library-giles-documents-gildas-2.html": "Gildas, On the Ruin of Britain, Part 2: Latin and English",
         "library-giles-documents-gildas-3.html": "Gildas, On the Ruin of Britain, Part 3: Latin and English",
         "library-giles-documents-nennius-1.html": "Nennius, The History of the Britons, Part 1: Latin and English",
         "library-giles-documents-nennius-2.html": "Nennius, The History of the Britons, Part 2: Latin and English",
         "library-giles-documents-writers-cxvi-cxxiv.html": "Greek and Latin Writers on Britain CXVI–CXXIV: Giles, 1847",
-        "library-giles-documents-writers-i-x.html": "Greek and Latin Writers on Britain I–X: Giles’s Documents, 1847",
+        "library-giles-documents-writers-i-x.html": "Greek and Latin Writers on Britain I–XI: Giles’s Documents, 1847",
         "library-giles-documents-writers-lix-lxxxiii.html": "Greek and Latin Writers on Britain LIX–LXXXIII: Giles, 1847",
         "library-giles-documents-writers-lxxxiv-cxv.html": "Greek and Latin Writers on Britain LXXXIV–CXV: Giles, 1847",
-        "library-giles-documents-writers-xii-xxviii.html": "Greek and Latin Writers on Britain XII–XXVIII: Giles, 1847",
-        "library-giles-documents-writers-xxx-liv.html": "Greek and Latin Writers on Britain XXX–LIV: Giles, 1847",
+        "library-giles-documents-writers-xii-xxviii.html": "Greek and Latin Writers on Britain XII–XXIX: Giles, 1847",
+        "library-giles-documents-writers-xxx-liv.html": "Greek and Latin Writers on Britain XXX–LVIII: Giles, 1847",
         "library-giles-documents.html": "Historical Documents Concerning the Ancient Britons, Giles 1847",
         "library-historie-cambria-dafydd-ap-llywelyn.html": "Dafydd ap Llywelyn and Llywelyn ap Gruffudd: Historie of Cambria",
         "library-historie-cambria-glamorgan.html": "The Winning of Glamorgan: The Historie of Cambria, 1584",
@@ -1866,11 +1868,11 @@ TCSW1 = {"court-aber.html": "Garth Celyn mewn 3D: llys Llywelyn ein Llyw Olaf yn
         "library-giles-documents-nennius-1.html": "Nennius, Hanes y Brythoniaid, rhan 1: Lladin a Saesneg",
         "library-giles-documents-nennius-2.html": "Nennius, Hanes y Brythoniaid, rhan 2: Lladin a Saesneg",
         "library-giles-documents-writers-cxvi-cxxiv.html": "Awduron Groeg a Lladin am Brydain CXVI–CXXIV: Giles, 1847",
-        "library-giles-documents-writers-i-x.html": "Awduron Groeg a Lladin am Brydain I–X: ffynonellau Giles, 1847",
+        "library-giles-documents-writers-i-x.html": "Awduron Groeg a Lladin am Brydain I–XI: ffynonellau Giles, 1847",
         "library-giles-documents-writers-lix-lxxxiii.html": "Awduron Groeg a Lladin am Brydain LIX–LXXXIII: Giles, 1847",
         "library-giles-documents-writers-lxxxiv-cxv.html": "Awduron Groeg a Lladin am Brydain LXXXIV–CXV: Giles, 1847",
-        "library-giles-documents-writers-xii-xxviii.html": "Awduron Groeg a Lladin am Brydain XII–XXVIII: Giles, 1847",
-        "library-giles-documents-writers-xxx-liv.html": "Awduron Groeg a Lladin am Brydain XXX–LIV: Giles, 1847",
+        "library-giles-documents-writers-xii-xxviii.html": "Awduron Groeg a Lladin am Brydain XII–XXIX: Giles, 1847",
+        "library-giles-documents-writers-xxx-liv.html": "Awduron Groeg a Lladin am Brydain XXX–LVIII: Giles, 1847",
         "library-historie-cambria-dafydd-ap-llywelyn.html": "Dafydd ap Llywelyn a Llywelyn ap Gruffudd: Historie of Cambria",
         "library-historie-cambria-glamorgan.html": "Ennill Morgannwg a dyddiau Gruffudd ap Cynan: Historie of Cambria",
         "library-historie-cambria-gruffudd-ap-llywelyn.html": "O Ruffudd ap Llywelyn hyd Ruffudd ap Cynan: Historie of Cambria",
@@ -3530,7 +3532,7 @@ TCSW14 = {"event-llywelyn-ap-gruffudd-at-caerphilly.html": "Llywelyn ap Gruffudd
         "event-roman-gold-at-dolaucothi.html": "Dolaucothi, tua 80 OC: unig fwynglawdd aur Rhufeinig Prydain",
         "event-rome-attacks-ynys-mon.html": "Rhufain yn ymosod ar Ynys Môn, 60 OC: cadarnle’r derwyddon",
         "event-rome-meets-the-deceangli.html": "Rhufain yn cwrdd â’r Decangli, 48 OC: y gogledd-ddwyrain",
-        "event-s4c-goes-on-air.html": "S4C ar yr awyr, 1982: sianel deledu Gymraeg",
+        "event-s4c-goes-on-air.html": "S4C ar yr awyr, 1982: SuperTed a’r noson gyntaf",
         "event-saint-dyfrig.html": "Dyfrig Sant, tua 480 OC: y sant a goronodd Arthur",
         "event-samson-sails-to-brittany.html": "Samson yn hwylio i Lydaw, tua 520 OC: abaty Dol",
         "event-sarn-helen.html": "Sarn Helen, tua 100 OC: ffordd Elen, gwraig Macsen Wledig",
@@ -4516,3 +4518,31 @@ DC23Z = {"person-cynan.html": "Y bardd o Bwllheli a enillodd dair Coron a Chadai
          "person-cigfa.html": "Cigfa, gwraig Pryderi ac arglwyddes Arberth yn y Mabinogi: y niwl ar Orsedd Arberth, ei hymddiriedaeth ym Manawydan, Lloegr, a’r llygoden ar y crocbren."}
 assert all(len(v) <= 65 for v in list(T23Z.values()) + list(TC23Z.values()))
 T.update(T23Z); TC.update(TC23Z); D.update(D23Z); DC.update(DC23Z)
+
+# 23 Dec 2026 evening, searched-pages batch 15
+T24A = {"person-daniel-owen.html": "Daniel Owen: The Tailor of Mold and the Great Welsh Novelist"}
+TC24A = {}
+D24A = {"person-d-a-thomas.html": "D. A. Thomas, Viscount Rhondda (1856–1918): Aberdare coal owner, MP for Merthyr, builder of the Cambrian Combine and the Food Controller who brought in rationing.",
+        "person-daniel-owen.html": "Daniel Owen (1836–1895), the tailor of Mold and greatest Welsh novelist: the Argoed flood, Rhys Lewis, Enoc Huws, Gwen Tomos and his statue in Mold."}
+DC24A = {"person-d-a-thomas.html": "D. A. Thomas, Is-iarll Rhondda (1856–1918): perchennog glo o Aberdâr, AS Merthyr, adeiladydd y Cambrian Combine a’r Rheolwr Bwyd a ddaeth â dogni.",
+         "person-daniel-owen.html": "Daniel Owen (1836–1895), teiliwr yr Wyddgrug a’r nofelydd Cymraeg mwyaf: gorlif yr Argoed, Rhys Lewis, Enoc Huws, Gwen Tomos a’i gerflun yn yr Wyddgrug."}
+assert all(len(v) <= 65 for v in list(T24A.values()) + list(TC24A.values()))
+T.update(T24A); TC.update(TC24A); D.update(D24A); DC.update(DC24A)
+# 23 Dec 2026 night, searched-pages batch 16 + titles from the 5 PM figures
+T24B = {"battle-gwerthrynion-castle-taken.html": "Gwerthrynion Castle Taken, 1202: The Welsh Burn Mortimer’s Castle",
+        "battle-cilcennin-the-night-attack.html": "Cilcennin, 1209: Rhys Ieuanc’s Night Attack on Maelgwn’s Army",
+        "event-a-bishop-of-the-britons-in-gaul.html": "Mansuetus, Bishop of the Britons, at the Council of Tours, AD 461",
+        "person-mary-dillwyn.html": "Mary Dillwyn: Wales’s First Woman Photographer",
+        "person-mark-williams-snooker.html": "Mark Williams, Snooker Player: Three-Time World Champion from Cwm",
+        "battle-the-siege-of-raglan.html": "The Siege of Raglan, 1646: The Marquess of Worcester’s Last Stand"}
+TC24B = {"battle-gwerthrynion-castle-taken.html": "Cipio castell Gwerthrynion 1202: llosgi castell Mortimer",
+         "battle-cilcennin-the-night-attack.html": "Cilcennin, 1209: ymosodiad nos Rhys Ieuanc ar fyddin Maelgwn",
+         "person-mary-dillwyn.html": "Mary Dillwyn: ffotograffydd benywaidd cyntaf Cymru"}
+D24B = {"battle-gwerthrynion-castle-taken.html": "In July 1202 the Welsh forced Roger Mortimer’s garrison at Gwerthrynion on the upper Wye to yield within a week and burned the castle to the ground.",
+        "battle-cilcennin-the-night-attack.html": "How the young grandsons of the Lord Rhys, Rhys Ieuanc and Owain, with 300 chosen men, routed their uncle Maelgwn’s great army by night at Cilcennin.",
+        "person-mary-dillwyn.html": "Mary Dillwyn of Penllergaer, Swansea, the first woman photographer in Wales, took the first photograph of a smile and the first of a snowman."}
+DC24B = {"battle-gwerthrynion-castle-taken.html": "Ym mis Gorffennaf 1202 gorfododd y Cymry warchodlu Roger Mortimer yng Ngwerthrynion ar Wy uchaf i ildio o fewn wythnos a llosgi’r castell i’r llawr.",
+         "battle-cilcennin-the-night-attack.html": "Sut y trechodd wyrion ifanc yr Arglwydd Rhys, Rhys Ieuanc ac Owain, gyda 300 o wŷr dethol, fyddin fawr eu hewythr Maelgwn liw nos yng Nghilcennin.",
+         "person-mary-dillwyn.html": "Mary Dillwyn o Benlle’r-gaer, Abertawe, ffotograffydd benywaidd cyntaf Cymru, a dynnodd y ffotograff cyntaf o wên a’r cyntaf o ddyn eira."}
+assert all(len(v) <= 65 for v in list(T24B.values()) + list(TC24B.values()))
+T.update(T24B); TC.update(TC24B); D.update(D24B); DC.update(DC24B)

@@ -13,7 +13,7 @@ def setup(build_globals):
 
 GROUPS = [  # (heading EN, heading CY, place ids, newest first)
     ("Burial Chambers and Cromlechs", "Siambrau Claddu a Chromlechi",
-     ["garn-turne-and-the-tombs-of-wolfscastle", "garn-wen-and-pen-rhiw-tombs-of-goodwick", "gwern-y-cleppa-long-barrow", "carn-llechart-and-pen-yr-alltwen", "heston-brake-and-thornwell-long-barrows", "gaer-llwyd-burial-chamber",
+     ["standing-stones-of-hayscastle-and-wolfscastle", "waun-mawn-and-the-stones-of-tafarn-y-bwlch", "standing-stones-of-mynachlog-ddu", "bedd-morris-and-the-stones-of-cwm-gwaun", "standing-stones-of-maenclochog", "dyffryn-circle-and-the-stones-of-puncheston", "ffyst-samson-and-the-stones-of-pencaer", "trellyffaint-and-the-cup-marked-stones", "tre-wallter-llwyd-and-the-tombs-of-mathry", "devils-quoit-and-the-tombs-of-the-haven", "tombs-of-dewisland", "bedd-yr-afanc-and-mountain-tombs", "garn-turne-and-the-tombs-of-wolfscastle", "garn-wen-and-pen-rhiw-tombs-of-goodwick", "gwern-y-cleppa-long-barrow", "carn-llechart-and-pen-yr-alltwen", "heston-brake-and-thornwell-long-barrows", "gaer-llwyd-burial-chamber",
       "standing-stones-of-east-anglesey", "hwylfar-ceirw-and-the-great-orme", "standing-stones-of-eifionydd",
       "standing-stones-of-the-alaw", "standing-stones-of-llanfechell", "henblas-and-the-stone-of-malltraeth",
       "standing-stones-of-glynllifon", "bwlch-y-ddeufaen-and-the-old-road", "sling-and-the-stones-of-arfon",
