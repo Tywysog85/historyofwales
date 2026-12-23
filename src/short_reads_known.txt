@@ -26,7 +26,6 @@ texts/bleddyn-owain-ap-gruffudd
 texts/bleddyn-owain-goch
 texts/bleddyn-rhys-ap-maredudd
 texts/bleddyn-tri-meib-gruffudd
-texts/breiniau-gwyr-powys
 texts/canu-dewi
 texts/canu-tysilio
 texts/claddu-ithel
@@ -72,7 +71,6 @@ texts/gwalchmai-marwnad-madog
 texts/gwernen-englynion
 texts/gwgon-brydydd-llywelyn
 texts/gwilym-ryfel-dadolwch
-texts/gwilym-ryfel-hanpych
 texts/gwynfardd-rhys
 texts/gyc-moli-duw
 texts/gyc-yn-enw-domini
@@ -83,8 +81,6 @@ texts/hywel-caraf-gaer-falch
 texts/hywel-caraf-gaer-wen
 texts/hywel-foel-dillwg
 texts/hywel-foel-twr
-texts/hywel-fy-newis
-texts/hywel-gorfynwy
 texts/iolo-poems
 texts/lleucu-llwyd
 texts/llygad-gwr-bymhawdl
@@ -98,7 +94,6 @@ texts/llywelyn-fardd-owain-fychan
 texts/llywelyn-fardd-owain-gwenwynwyn
 texts/marwnad-llywelyn
 texts/marwnad-y-milfeib
-texts/marwysgafn-cynddelw
 texts/meilir-awdl-i-dduw
 texts/meilir-awdl-weddi
 texts/meilir-divri-divroed
