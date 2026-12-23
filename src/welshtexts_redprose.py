@@ -212,7 +212,7 @@ PAGES["red-awstin"] = _page([
     _PRINTED[0],
     "Between the poems of Myrddin and the Prophecy of the Eagle a scribe of the Red Book wrote down a few lines of learning about the earth itself, on the word of Saint Augustine, the great teacher of the Church.[[cite:wt-rep-red]]",
     "## What it says",
-    "‘This is what Saint Augustine said of the thickness of the earth. As Saint Augustine says, the thickness of the earth is eleven thousand miles, and the eleventh part of a mile.’[[cite:wt-rep-red]] The figure is close to the true width of the earth, which is a little under eight thousand miles.",
+    "‘This is what Saint Augustine said of the thickness of the earth. As Saint Augustine says, the thickness of the earth is eleven thousand miles, and the eleventh part of a mile.’[[cite:wt-rep-red]] The true width of the earth, from side to side, is a little under eight thousand miles.",
     "Lines like these were the science of the Red Book’s readers. Beside them in the book stand the Image of the World and the measure of the miles from the earth to the heavens, so that a reader at Ynysforgan had a whole picture of creation in Welsh.",
     _READ[0],
 ], [
@@ -221,7 +221,7 @@ PAGES["red-awstin"] = _page([
     _PRINTED[1],
     "Rhwng cerddi Myrddin a Phroffwydoliaeth yr Eryr ysgrifennodd un o gopïwyr y Llyfr Coch ychydig linellau o ddysg am y ddaear ei hun, ar air Sant Awstin, athro mawr yr Eglwys.[[cite:wt-rep-red]]",
     "## Beth y mae’n ei ddweud",
-    "‘Hyn a ddywedodd Sant Awstin am dewder y ddaear. Megis y dywed Sant Awstin, tewder y ddaear yw un fil ar ddeg o filltiroedd, ac unfed ran ar ddeg y filltir.’[[cite:wt-rep-red]] Mae’r ffigur yn agos at led gwir y ddaear, sydd ychydig dan wyth mil o filltiroedd.",
+    "‘Hyn a ddywedodd Sant Awstin am dewder y ddaear. Megis y dywed Sant Awstin, tewder y ddaear yw un fil ar ddeg o filltiroedd, ac unfed ran ar ddeg y filltir.’[[cite:wt-rep-red]] Lled gwir y ddaear, o ochr i ochr, yw ychydig dan wyth mil o filltiroedd.",
     "Llinellau fel hyn oedd gwyddoniaeth darllenwyr y Llyfr Coch. Wrth eu hochr yn y llyfr saif Delw y Byd a mesur y milltiroedd o’r ddaear hyd y nef, fel bod gan ddarllenydd yn Ynysforgan lun cyfan o’r greadigaeth yn Gymraeg.",
     _READ[1],
 ], links=[("text-red-delw.html", "The Image of the World", "Delw y Byd"), ("text-red-nef.html", "The distance from the earth to the heavens", "O’r ddaear hyd at y nef")])

@@ -430,7 +430,7 @@ WOVEN["text:llywelyn-fardd-arwyrain-owain"] = _w([
     ('|| Length | 83 lines in the printed Welsh',
      '|| Hyd | 83 o linellau yn y Gymraeg brintiedig'),
     ('Owain Gwynedd, son of Gruffudd ap Cynan, was king of Gwynedd from 1137 until his death in November 1170. He carried the bounds of Gwynedd east to the Dee, and in 1165 he led the princes of Wales against Henry II, whose great army was turned back in the Berwyn. He was buried at Bangor.[[cite:gg-lloyd2,gg-myv]][[cite:gt-dwb-owain]]',
-     'Roedd Owain Gwynedd, mab Gruffudd ap Cynan, yn frenin Gwynedd o 1137 hyd ei farw ym mis Tachwedd 1170. Estynnodd ffiniau Gwynedd tua’r dwyrain hyd Ddyfrdwy, ac yn 1165 arweiniodd dywysogion Cymru yn erbyn Harri II, y troes ei fyddin fawr yn ôl yn y Berwyn. Fe’i claddwyd ym Mangor.[[cite:gg-lloyd2,gg-myv]][[cite:gt-dwb-owain]]'),
+     'Roedd Owain Gwynedd, mab Gruffudd ap Cynan, yn frenin Gwynedd o 1137 hyd ei farw ym mis Tachwedd 1170. Estynnodd ffiniau Gwynedd tua’r dwyrain hyd Ddyfrdwy, ac yn 1165 arweiniodd dywysogion Cymru yn erbyn Harri II, y trowyd ei fyddin fawr yn ôl yn y Berwyn. Fe’i claddwyd ym Mangor.[[cite:gg-lloyd2,gg-myv]][[cite:gt-dwb-owain]]'),
     ('## Owain’s Young Years',
      '## Blynyddoedd Ieuenctid Owain'),
     ('Owain was the second son of Gruffudd ap Cynan and of Angharad, daughter of Owain ab Edwin. There was another Owain ap Gruffudd in his day, the prince of Powys known as Owain Cyfeiliog, and so the king of the north came to be called by the name of his country, Owain Gwynedd.[[cite:n187-dwb-owain]]',

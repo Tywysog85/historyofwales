@@ -219,7 +219,8 @@ P_CY = [
 
 STORY = dict(id="mari-lwyd", era="revival", art="book", mins=11, figs={},
   people=[], places=["stfagans"],
-  links=[("place-stfagans.html", "St Fagans National Museum of History", "Amgueddfa Werin Cymru, Sain Ffagan"),
+  links=[("story-nos-galan-races.html", "The Nos Galan races", "Rasys Nos Galan"),
+         ("place-stfagans.html", "St Fagans National Museum of History", "Amgueddfa Werin Cymru, Sain Ffagan"),
          ("story-chapels.html", "Chapels of Wales", "Capeli Cymru"),
          ("story-eisteddfod.html", "The Eisteddfod", "Yr Eisteddfod"),
          ("story-cottages.html", "Cottages of Wales", "Bythynnod Cymru"),
