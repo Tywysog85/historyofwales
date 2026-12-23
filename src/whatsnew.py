@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-23", 'Prydydd y Moch for Gruffudd, Rhodri, Dafydd and Madog', 'Prydydd y Moch i Ruffudd, Rhodri, Dafydd a Madog',
+     'Six more poems of Prydydd y Moch now have their full story: his elegy for Gruffudd ap Cynan, his awdl to Rhodri ab Owain Gwynedd, the Shorter Poem for Llywelyn ab Iorwerth, his threat to Dafydd ab Owain, his praise of Madog ap Gruffudd of Powys and his poem for Gruffudd ap Hywel. Tudur Aled’s gift poems and two pages of Iolo Goch gained an In Brief box and questions.',
+     'Mae gan chwe cherdd arall gan Brydydd y Moch eu stori lawn: ei farwnad i Ruffudd ap Cynan, ei awdl i Rodri ab Owain Gwynedd, y Canu Bychan i Lywelyn ab Iorwerth, ei fygwth i Ddafydd ab Owain, ei fawl i Fadog ap Gruffudd o Bowys a’i gerdd i Ruffudd ap Hywel. Cafodd cerddi rhoddion Tudur Aled a dwy dudalen gan Iolo Goch flwch Yn Gryno a chwestiynau.',
+     'text-prydydd-moch-marwnad-gruffudd.html'),
     ("2026-12-23", "Sycharth in 3D: The Fields and Farms", "Sycharth mewn 3D: Y Caeau a’r Ffermydd",
      "My 3D model of Owain Glyndŵr’s court in the summer of 1400 now takes in the land around it: strips of golden corn, a plough team at work, hay drying in heaps, cattle at pasture, thatched farmhouses, and the mill on the Cynllaith.",
      "Mae fy model 3D o lys Owain Glyndŵr yn haf 1400 bellach yn cynnwys y tir o’i amgylch: lleiniau o ŷd euraid, gwedd aradr wrth ei gwaith, gwair yn sychu mewn mydylau, gwartheg ar y borfa, ffermdai to gwellt, a’r felin ar afon Cynllaith.",
@@ -4828,6 +4832,7 @@ if WAITING:
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "2026-12-23|text-prydydd-moch-marwnad-gruffudd.html": ['texts/prydydd-moch-marwnad-gruffudd', 'texts/prydydd-moch-arwyrain-rhodri', 'texts/prydydd-moch-canu-bychan', 'texts/prydydd-moch-bygwth-dafydd', 'texts/prydydd-moch-madog-ap-gruffudd', 'texts/prydydd-moch-gruffudd-ap-hywel', 'texts/tudur-aled-rhoddion', 'texts/iolo-goch-owain-tudur', 'texts/iolo-goch-kings-captains'],
     "2026-12-23|text-prydydd-moch-gwenllian.html": ['texts/prydydd-moch-llywelyn-duw-ren', 'texts/prydydd-moch-gwenllian', 'texts/prydydd-moch-arwyrain-rhodri-2', 'texts/prydydd-moch-bygwth-gruffudd', 'texts/prydydd-moch-rhodri-antyrron', 'texts/prydydd-moch-englynion-llywelyn', 'texts/pantycelyn-long-poems', 'texts/lewys-glyn-cothi-chester-outlaw', 'texts/lewys-glyn-cothi-gwynedd'],
     "2026-12-23|text-prydydd-moch-llywelyn-lloegr.html": ['texts/prydydd-moch-llywelyn-lloegr', 'texts/prydydd-moch-marwnad-hywel', 'texts/prydydd-moch-gruffudd-ap-cynan', 'texts/prydydd-moch-llywelyn-bendith', 'texts/prydydd-moch-llywelyn-elwy', 'texts/prydydd-moch-marwnad-maredudd', 'texts/lewys-glyn-cothi-women-patrons', 'texts/lewys-glyn-cothi-powys', 'texts/lewys-glyn-cothi-dafydd-gam'],
     "2026-12-23|text-prydydd-moch-haearn-twym.html": ['texts/prydydd-moch-cyfarch-dafydd', 'texts/prydydd-moch-gruffudd-ap-llywelyn', 'texts/prydydd-moch-haearn-twym', 'texts/prydydd-moch-marwnad-gruffudd-ap-hywel', 'texts/prydydd-moch-llywelyn-treisfawr', 'texts/prydydd-moch-marwnad-iorwerth', 'texts/lewys-glyn-cothi-elegies', 'texts/goronwy-owen-mon', 'texts/lewys-glyn-cothi-dinefwr'],

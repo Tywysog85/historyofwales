@@ -1,0 +1,17 @@
+# -*- coding: utf-8 -*-
+"""In Brief summaries, batch pf1223m (poem pages: Tudur Aled and Iolo Goch), English and Cymraeg."""
+
+BRIEF = {
+    'text-tudur-aled-rhoddion.html': dict(
+        en='Four whole cywyddau by Tudur Aled (fl. 1480–1526) from the great houses of Gwynedd: thanks to Wiliam Fychan of Cors-y-gedol for a dappled colt, ‘Cnyw a roist, nis cawn ar werth’; a request to the old chamberlain at Caernarfon for white armour for William Eyton; the elegy for Gruffudd ap Rhys of Gloddaith, ‘Doe claddwyd, Eog Cloddaith’; and the praise of his widow Sioned, the open-handed lady of Gloddaith in the Creuddyn.',
+        cy='Pedwar cywydd cyfan gan Dudur Aled (fl. 1480–1526) o dai mawr Gwynedd: diolch i Wiliam Fychan o Gors-y-gedol am ebol brith, ‘Cnyw a roist, nis cawn ar werth’; cais i’r hen siambrlen yng Nghaernarfon am arfau gwynion i Wiliam Eutyn; marwnad Gruffudd ap Rhys o Gloddaith, ‘Doe claddwyd, Eog Cloddaith’; a moliant ei weddw Sioned, arglwyddes hael Gloddaith yn y Creuddyn.',
+        about=dict(jobTitle=None, events=[('Gorchestion Beirdd Cymru, ed. Rhys Jones, printed', '1773', 'Shrewsbury'), ('Ceinion Llenyddiaeth Gymreig, ed. Owen Jones, published', '1876', 'London'), ('Gwaith Tudur Aled, ed. T. Gwynn Jones', '1926', None)], alternateName=None, homeLocation=None)),
+    'text-iolo-goch-owain-tudur.html': dict(
+        en='Four whole cywyddau by Iolo Goch (c. 1325–c. 1400) for the families who would rise with Owain Glyndŵr: Owain home from the war in Scotland, ‘Dyvod O. Glandwr o Ysgotland’; the elegy for Tudur ap Goronwy of Penmynydd, who died in 1367; a visit to Tudur’s four sons in Anglesey, Owain’s first cousins; and the praise of Rhys Gethin of Nant Conwy, ‘megis owain glain y glynn’.',
+        cy='Pedwar cywydd cyfan gan Iolo Goch (tua 1325–tua 1400) i’r teuluoedd a fyddai’n codi gydag Owain Glyndŵr: Owain adref o’r rhyfel yn yr Alban, ‘Dyvod O. Glandwr o Ysgotland’; marwnad Tudur ap Goronwy o Benmynydd, a fu farw yn 1367; ymweliad â phedwar mab Tudur ym Môn, cefndryd cyfan Owain; a moliant Rhys Gethin o Nant Conwy, ‘megis owain glain y glynn’.',
+        about=dict(jobTitle=None, events=[('Tudur ap Goronwy of Penmynydd dies', '1367', 'Penmynydd'), ('Goronwy ap Tudur drowned', '1382', None), ('Gwilym and Rhys ap Tudur take Conwy Castle for Owain Glyndŵr', '1401', 'Conwy')], alternateName=None, homeLocation=None)),
+    'text-iolo-goch-kings-captains.html': dict(
+        en='Four whole war cywyddau by Iolo Goch (c. 1325–c. 1400): his praise of Edward III after Crécy and Calais, ‘Edwart ap Edwart gwart gwyr’; his call to Roger Mortimer, Earl of March, as heir of the princes of Aberffraw through Gwladus Ddu, daughter of Llywelyn the Great, ‘Wyr burffrwyth Ior Aberffraw’; and his praise of two captains of Gwynedd, Hywel Coetmor of Nant Conwy and Ieuan ab Einion of Chwilog in Eifionydd.',
+        cy='Pedwar cywydd rhyfel cyfan gan Iolo Goch (tua 1325–tua 1400): ei foliant i Edward III wedi Crécy a Calais, ‘Edwart ap Edwart gwart gwyr’; ei alwad ar Rosier Mortimer, Iarll y Mars, yn etifedd tywysogion Aberffraw drwy Wladus Ddu, merch Llywelyn Fawr, ‘Wyr burffrwyth Ior Aberffraw’; a’i foliant i ddau gapten o Wynedd, Hywel Coetmor o Nant Conwy a Ieuan ab Einion o Chwilog yn Eifionydd.',
+        about=dict(jobTitle=None, events=[('Roger Mortimer, fourth Earl of March, born', '1374', None), ('Roger Mortimer killed in Ireland', '1398', 'Ireland'), ('Gweithiau Iolo Goch, ed. Charles Ashton, printed', '1896', None)], alternateName=None, homeLocation=None)),
+}
