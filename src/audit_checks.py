@@ -181,6 +181,9 @@ def long_reads(site):
 
 _ALT = re.compile(r'<link\b[^>]*\brel="alternate"[^>]*>')
 _CANON = re.compile(r'<link\b[^>]*\brel="canonical"[^>]*\bhref="([^"]*)"')
+_CANONS = re.compile(r'<link\b[^>]*\brel="canonical"')
+_NOINDEX = re.compile(r'<meta\b(?=[^>]*\bname="robots")(?=[^>]*\bcontent="[^"]*noindex)', re.I)
+_LANG = re.compile(r'<html\b[^>]*\slang="([^"]+)"', re.I)
 _HEAD_END = re.compile(r"</head>", re.I)
 SITE_ROOT = "https://historyofwales.cymru"
 
@@ -225,13 +228,23 @@ def head_links(doc):
 def pair_problems(site, files, root=SITE_ROOT):
     """Every indexable English and Welsh page (home pages too) must carry, in its head: a canonical to itself; hreflang
     en, cy and x-default; the en and cy links naming built pages; x-default the English page; and its pair must name it
-    back (audit 21 Dec 2026). Pages with noindex, no <main> (tools, 3D viewers) and the 404 page are left out."""
-    bad, info = [], {}
+    back (audit 21 Dec 2026). Exactly one canonical, the right <html lang>, and a pair that is not noindex (Ifan's list, 23 Dec 2026). Pages with noindex, no <main> (tools, 3D viewers) and the 404 page are left out."""
+    bad, info, closed = [], {}, set()
     for path in files:
         s = _read(path)
-        if "<main" not in s or 'name="robots" content="noindex' in s or os.path.basename(path) == "404.html":
-            continue
         me = _addr(site, path)
+        if "<main" not in s or os.path.basename(path) == "404.html":
+            continue
+        if _NOINDEX.search(s):
+            closed.add(me)
+            continue
+        n_can = len(_CANONS.findall(s))
+        if n_can > 1:
+            bad.append(f"{_addr(site, path)}: {n_can} canonical links (exactly one allowed)")
+        want = "cy" if me.startswith("/cy/") else "en"
+        lm = _LANG.search(s)
+        if not lm or not re.match(want + r"\b", lm.group(1)):
+            bad.append(f"{me}: <html lang> is {lm.group(1) if lm else 'missing'}, not {want}")
         canon, alts, probs = head_links(s)
         rel = os.path.relpath(path, site).replace(os.sep, "/")
         bad += [f"{rel}: {p}" for p in probs]
@@ -257,6 +270,8 @@ def pair_problems(site, files, root=SITE_ROOT):
         lang = "cy" if me.startswith("/cy/") else "en"
         other = "en" if lang == "cy" else "cy"
         v = alts.get(other, "")
+        if v.startswith(root) and v[len(root):] in closed:
+            bad.append(f"{rel}: its pair {v[len(root):]} is marked noindex, so Google would drop it")
         there = info.get(v[len(root):]) if v.startswith(root) else None
         if there and there[1].get(lang) != root + me:
             bad.append(f"{rel}: its pair {v[len(root):]} names {there[1].get(lang) or 'no page'} back, not {me}")

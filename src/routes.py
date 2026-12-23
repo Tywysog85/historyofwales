@@ -411,6 +411,24 @@ def findable(files):
     for f in sorted(have - FIND_OK):
         if f in into and into[f] and clicks.get(f, 99) > MAX_CLICKS:
             probs.append(f"{f}: {'not reachable' if f not in clicks else str(clicks[f]) + ' clicks'} from the home page (most allowed: {MAX_CLICKS})")
+    # Each language by itself too: a Cymraeg page is found from the Cymraeg home page without going through an English one,
+    # and the other way round (Ifan's list, 23 Dec 2026).
+    for home in ("index.html", "cy/index.html"):
+        lang = _lang(home)
+        own, todo = {home: 0}, [home]
+        while todo:
+            nxt = []
+            for f in todo:
+                for t in links.get(f, ()):
+                    if t not in own and _lang(t) == lang:
+                        own[t] = own[f] + 1
+                        nxt.append(t)
+            todo = nxt
+        for f in sorted(x for x in have - FIND_OK if _lang(x) == lang and into[x]):
+            if f not in own:
+                probs.append(f"{f}: cannot be reached from its own language's home page ({home}), only through the other language")
+            elif own[f] > MAX_CLICKS and clicks.get(f, 99) <= MAX_CLICKS:
+                probs.append(f"{f}: {own[f]} clicks from its own language's home page (most allowed: {MAX_CLICKS})")
     for home in ("index.html", "cy/index.html"):
         doc = files.get(home, "")
         menu = "".join(re.findall(r'<div class="menu" id="menu".*?</ul></div></div>', doc, re.S)) + "".join(re.findall(r"<footer\b.*?</footer>", doc, re.S))

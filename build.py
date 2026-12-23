@@ -7769,7 +7769,9 @@ def shared_assets(pages):
     # point at "#i-castle", but the Welsh pages have <base href="../">, so "#i-castle" meant the English home page and the
     # drawings came out blank on /cy/ (audit, November 2026). "sprite.svg#i-castle" works the same in both languages.
     for name, text in list(pages.items()):
-        pages[name] = text.replace(symbols + "\n", "").replace(symbols, "").replace('href="#i-', f'href="{SPRITE_URL}#i-')
+        pages[name] = text.replace(symbols + "\n", "").replace(symbols, "")
+        # only the drawings themselves (<use>): a contents-list link to a section whose id starts with "i-" is a link within the page
+        pages[name] = re.sub(r'(<use\b[^<>]*?href=")#i-', lambda m: f'{m.group(1)}{SPRITE_URL}#i-', pages[name])
     css = style + PRINT_CSS
     _css_braces(css)
     # smaller: rules no page or script can use left out, then comments and spare spaces (src/cssmin.py). Every page, every
@@ -8443,6 +8445,7 @@ def main():
     else:
         PX.check_missing()  # every page has a picture of its own, never its age's stock picture (src/pictures.py)
     write_search(out, search_index(), RT.fix(out))  # every "N min" label, in search too, worked out from the page's own article text at 230 words a minute (src/read_time.py)
+    SCHK.restamp(out)  # the ?v= of the scripts the build makes, from their finished text (src/site_checks.py)
     SHORT.check(out)  # every content page at least a five-minute read (src/short_reads.py)
     import keep_info as KEEP; keep_save = KEEP.check(out, defer=True)  # no page loses words, poem lines, quotes, references, citations, pictures or credits against src/page_keep.tsv (src/keep_info.py, Ifan 18 Dec 2026)
     AUDIT.check(out)  # the 5 Dec 2026 audit's checks: A–Z, What's New order, gallery buttons, Welsh 3D notes, quiz, death years, long reads, Cymraeg pairs (src/audit_checks.py)
