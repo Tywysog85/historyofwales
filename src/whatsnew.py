@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-23", 'Dafydd Benfras and the Poems of His Age', 'Dafydd Benfras a Cherddi ei Oes',
+     'Six more old poems now have their full story: Dafydd Benfras’s englynion on his own death, his poem on the Saxon tongue, his praise of Llywelyn ab Iorwerth, his elegy and his greeting “Hanbych well”, and the awdl on taking the religious habit. Iolo Goch’s prayers, Goronwy Owen’s poems to the Muse and Lewys Glyn Cothi’s poems for Jasper Tudor gained an In Brief box and questions.',
+     'Mae gan chwe hen gerdd arall eu stori lawn: englynion Dafydd Benfras ar ei angau ei hun, ei gerdd ar iaith y Saeson, ei fawl i Lywelyn ab Iorwerth, ei farwnad a’i gyfarchiad “Hanbych well”, a’r awdl ar gymryd crefydd. Cafodd gweddïau Iolo Goch, cerddi Goronwy Owen i’r Awen a cherddi Lewys Glyn Cothi i Siasbar Tudur flwch Yn Gryno a chwestiynau.',
+     'text-benfras-moliant-llywelyn.html'),
     ("2026-12-23", 'Prydydd y Moch for Gruffudd, Rhodri, Dafydd and Madog', 'Prydydd y Moch i Ruffudd, Rhodri, Dafydd a Madog',
      'Six more poems of Prydydd y Moch now have their full story: his elegy for Gruffudd ap Cynan, his awdl to Rhodri ab Owain Gwynedd, the Shorter Poem for Llywelyn ab Iorwerth, his threat to Dafydd ab Owain, his praise of Madog ap Gruffudd of Powys and his poem for Gruffudd ap Hywel. Tudur Aled’s gift poems and two pages of Iolo Goch gained an In Brief box and questions.',
      'Mae gan chwe cherdd arall gan Brydydd y Moch eu stori lawn: ei farwnad i Ruffudd ap Cynan, ei awdl i Rodri ab Owain Gwynedd, y Canu Bychan i Lywelyn ab Iorwerth, ei fygwth i Ddafydd ab Owain, ei fawl i Fadog ap Gruffudd o Bowys a’i gerdd i Ruffudd ap Hywel. Cafodd cerddi rhoddion Tudur Aled a dwy dudalen gan Iolo Goch flwch Yn Gryno a chwestiynau.',
@@ -4778,6 +4782,7 @@ if WAITING:
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "2026-12-23|text-benfras-moliant-llywelyn.html": ['texts/benfras-englynion-angau', 'texts/benfras-saesneg', 'texts/benfras-moliant-llywelyn', 'texts/benfras-gwr-a-wnaeth', 'texts/awdl-cymryd-crefydd', 'texts/benfras-hanbych-well', 'texts/iolo-goch-prayers', 'texts/goronwy-owen-awen', 'texts/lewys-glyn-cothi-jasper-tudor'],
     "2026-12-23|text-prydydd-moch-marwnad-gruffudd.html": ['texts/prydydd-moch-marwnad-gruffudd', 'texts/prydydd-moch-arwyrain-rhodri', 'texts/prydydd-moch-canu-bychan', 'texts/prydydd-moch-bygwth-dafydd', 'texts/prydydd-moch-madog-ap-gruffudd', 'texts/prydydd-moch-gruffudd-ap-hywel', 'texts/tudur-aled-rhoddion', 'texts/iolo-goch-owain-tudur', 'texts/iolo-goch-kings-captains'],
     "2026-12-23|text-prydydd-moch-llywelyn-lloegr.html": ['texts/prydydd-moch-llywelyn-lloegr', 'texts/prydydd-moch-marwnad-hywel', 'texts/prydydd-moch-gruffudd-ap-cynan', 'texts/prydydd-moch-llywelyn-bendith', 'texts/prydydd-moch-llywelyn-elwy', 'texts/prydydd-moch-marwnad-maredudd', 'texts/lewys-glyn-cothi-women-patrons', 'texts/lewys-glyn-cothi-powys', 'texts/lewys-glyn-cothi-dafydd-gam'],
     "2026-12-23|text-prydydd-moch-haearn-twym.html": ['texts/prydydd-moch-cyfarch-dafydd', 'texts/prydydd-moch-gruffudd-ap-llywelyn', 'texts/prydydd-moch-haearn-twym', 'texts/prydydd-moch-marwnad-gruffudd-ap-hywel', 'texts/prydydd-moch-llywelyn-treisfawr', 'texts/prydydd-moch-marwnad-iorwerth', 'texts/lewys-glyn-cothi-elegies', 'texts/goronwy-owen-mon', 'texts/lewys-glyn-cothi-dinefwr'],
