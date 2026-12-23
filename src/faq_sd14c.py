@@ -1,0 +1,41 @@
+# -*- coding: utf-8 -*-
+"""Question-and-answer sets, batch sd14c (23 December 2026): Ceredig ap Gwallog and Cigfa, in English and Cymraeg."""
+
+FAQ = {
+    "person-ceredig-ap-gwallog.html": [
+        ("Where was the kingdom of Elfed?",
+         "Elfed, Elmet, was a kingdom of the Britons around Leeds. Its full size is not known, but it took in Barwick-in-Elmet, 6 miles north-east of Leeds, and Sherburn-in-Elmet, 12 miles east of Leeds, and covered all or a great part of the West Riding of Yorkshire.",
+         "Ble roedd teyrnas Elfed?",
+         "Teyrnas y Brythoniaid o gwmpas Leeds oedd Elfed. Ni wyddys ei maint llawn, ond cynhwysai Barwick-in-Elmet, 6 milltir i’r gogledd-ddwyrain o Leeds, a Sherburn-in-Elmet, 12 milltir i’r dwyrain o Leeds, a chwmpasai’r cyfan neu ran fawr o Orllewin Swydd Efrog."),
+        ("Who was Ceredig’s father?",
+         "Gwallog son of Lleenog, one of the Men of the North. Two poems in the Book of Taliesin praise him and say he was named a judge over Elmet, and he fought Hussa of Bernicia beside Urien, Rhydderch and Morgant. A triad names him one of the Three Pillars of Battle of the Island of Britain.",
+         "Pwy oedd tad Ceredig?",
+         "Gwallog fab Lleenog, un o Wŷr y Gogledd. Mae dwy gerdd yn Llyfr Taliesin yn ei ganmol ac yn dweud iddo gael ei enwi’n farnwr ar Elfed, ac ymladdodd yn erbyn Hussa o Frynaich ochr yn ochr ag Urien, Rhydderch a Morgant. Mae triawd yn ei enwi’n un o Dri Phost Cad Ynys Prydain."),
+        ("What does Bede say about Ceredig?",
+         "In his account of the abbess Hild, Bede says that her father Hereric, a nephew of King Edwin, was living in exile ‘under Cerdic, king of the Britons’ when she was born. Hild was born in AD 614 and became abbess of Streaneshalch, Whitby.",
+         "Beth mae Beda’n ei ddweud am Geredig?",
+         "Yn ei hanes am yr abades Hild, dywed Beda fod ei thad Hereric, nai’r Brenin Edwin, yn byw’n alltud ‘dan Cerdic, brenin y Brythoniaid’ pan aned hi. Ganed Hild yn 614 OC a daeth yn abades Streaneshalch, Whitby."),
+        ("How did the kingdom of Elfed end?",
+         "The History of the Britons says that Edwin of Northumbria seized Elmet and drove out Ceredig, its king. The Welsh Annals record in 616 ‘Ceredig died’; since Edwin came to the throne in AD 617, Peter Bartrum gave about AD 620 for his death.",
+         "Sut y daeth teyrnas Elfed i ben?",
+         "Dywed Hanes y Brythoniaid i Edwin o Northumbria gipio Elfed a gyrru allan Ceredig, ei brenin. Cofnoda’r Annales Cambriae yn 616 ‘Bu farw Ceredig’; gan i Edwin ddod i’r orsedd yn 617 OC, rhoddodd Peter Bartrum tua 620 OC ar gyfer ei farw."),
+    ],
+    "person-cigfa.html": [
+        ("Who was Cigfa in the Mabinogi?",
+         "Cigfa daughter of Gwyn Gloyw was the wife of Pryderi, lord of Dyfed. The First Branch ends with Pryderi choosing her for his wife, and in the Third Branch she is one of the four friends left in Dyfed when a mist empties the land.",
+         "Pwy oedd Cigfa yn y Mabinogi?",
+         "Cigfa ferch Gwyn Gloyw oedd gwraig Pryderi, arglwydd Dyfed. Mae’r Gainc Gyntaf yn gorffen gyda Phryderi’n ei dewis yn wraig, ac yn y Drydedd Gainc mae’n un o’r pedwar cyfaill a adewir yn Nyfed pan fo niwl yn gwagio’r wlad."),
+        ("What happens to Cigfa when Pryderi disappears?",
+         "When Pryderi and Rhiannon are caught in the enchanted fort and vanish with it, Cigfa is left alone with Manawydan. She grieves, but he promises that she will never find a truer companion, and she takes heart. Together they go to England, where he works as a shoemaker, and then home to Dyfed.",
+         "Beth sy’n digwydd i Gigfa pan ddiflanna Pryderi?",
+         "Pan ddelir Pryderi a Rhiannon yn y gaer hud a diflannu gyda hi, gadewir Cigfa ar ei phen ei hun gyda Manawydan. Mae’n galaru, ond mae yntau’n addo na chaiff hi byth gydymaith cywirach, ac mae’n codi ei chalon. Gyda’i gilydd ânt i Loegr, lle gweithia yntau’n grydd, ac yna adref i Ddyfed."),
+        ("Why did Cigfa question the hanging of the mouse?",
+         "She asked whether it was fitting for a man of Manawydan’s rank to hang such a creature. He kept the mouse, which turned out to be the wife of Llwyd son of Cil Coed, and to save her Llwyd lifted the spell from Dyfed and brought back Pryderi and Rhiannon.",
+         "Pam yr holodd Cigfa am grogi’r llygoden?",
+         "Gofynnodd a oedd yn weddus i ŵr o radd Manawydan grogi creadur felly. Cadwodd yntau’r llygoden, a drodd yn wraig i Lwyd fab Cil Coed, ac i’w hachub cododd Llwyd yr hud oddi ar Ddyfed a dod â Phryderi a Rhiannon yn ôl."),
+        ("Where was Cigfa’s court?",
+         "At Arberth, the Cymraeg name of Narberth in Pembrokeshire, the court of Pwyll and Pryderi. The mound of Gorsedd Arberth, where the mist fell and where Manawydan set up the gallows, stands at the heart of her story.",
+         "Ble roedd llys Cigfa?",
+         "Yn Arberth, Sir Benfro, llys Pwyll a Phryderi. Mae twmpath Gorsedd Arberth, lle disgynnodd y niwl a lle cododd Manawydan y crocbren, wrth galon ei hanes."),
+    ],
+}
