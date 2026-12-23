@@ -1617,6 +1617,7 @@ LONG["town-hawarden"] = dict(rich=True, en=[
     "Dafydd ap Gruffudd, brother of Llywelyn, began the last war here in 1282. After Llywelyn’s death he held out, writing as Prince of Wales.[[cite:g05-dwb-dafydd3,g05-lewis-hawarden,g05-lloyd-1282]]",
     "## Gladstone and Deiniol",
     "Hawarden Castle was the seat of the Glynne family, and here W. E. Gladstone founded a library for Christian learning, giving it some 25,000 of his own books. When he was over eighty he did much of the labour of carrying his books from the castle to their first home, an iron building a quarter of a mile away, with only his valet and a daughter to help. After his death the present building, by John Douglas, was opened on 14 October 1902 as the national memorial to Gladstone. Long called St Deiniol’s Library, it is now Gladstone’s Library, with over 150,000 volumes, the only residential library in the United Kingdom.[[cite:g05-lewis-hawarden,g24-cadw-stdeiniol,g04-bbc-gladstones,g24-gl-history]]",
+    "-> story-gladstones-library-hawarden.html | Gladstone’s Library: the Prime Minister who carried his books up the hill",
     "## Visiting",
     "Castell Ewloe stands in deep woodland above the Wepre Brook, in the care of Cadw, and is open all year.[[cite:g04-cadw-ewloe,g04-coflein-ewloe]]",
 ], cy=[
@@ -1632,6 +1633,7 @@ LONG["town-hawarden"] = dict(rich=True, en=[
     "Yma yn 1282 y dechreuodd Dafydd ap Gruffudd, brawd Llywelyn, y rhyfel olaf. Wedi marw Llywelyn daliodd ati, gan ysgrifennu fel Tywysog Cymru.[[cite:g05-dwb-dafydd3,g05-lewis-hawarden,g05-lloyd-1282]]",
     "## Gladstone a Deiniol",
     "Castell Penarlâg oedd cartref teulu’r Glynniaid, ac yma y sefydlodd W. E. Gladstone lyfrgell dysg Gristnogol, gan roi iddi ryw 25,000 o’i lyfrau ei hun. Pan oedd dros ei bedwar ugain gwnaeth lawer o’r llafur o gario’i lyfrau o’r castell i’w cartref cyntaf, adeilad haearn chwarter milltir i ffwrdd, gyda dim ond ei was a’i ferch i’w helpu. Ar ôl ei farw agorwyd yr adeilad presennol, gan John Douglas, ar 14 Hydref 1902 yn gofeb genedlaethol i Gladstone. Llyfrgell Sant Deiniol oedd ei henw am amser maith; Llyfrgell Gladstone yw hi bellach, gyda dros 150,000 o gyfrolau, yr unig lyfrgell breswyl yn y Deyrnas Unedig.[[cite:g05-lewis-hawarden,g24-cadw-stdeiniol,g04-bbc-gladstones,g24-gl-history]]",
+    "-> story-gladstones-library-hawarden.html | Llyfrgell Gladstone: y Prif Weinidog a gariodd ei lyfrau i fyny’r bryn",
     "## Ymweld",
     "Saif Castell Ewloe mewn coedwig ddofn uwchben Nant Gwepra, yng ngofal Cadw, ac mae ar agor drwy’r flwyddyn.[[cite:g04-cadw-ewloe,g04-coflein-ewloe]]",
 ])
