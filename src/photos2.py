@@ -394,7 +394,7 @@ PERSON_PHOTOS_MORE = {
  'j-e-lloyd': ('John_Edward_Lloyd_(1894).jpg', 'John Edward Lloyd in 1894', 'John Edward Lloyd yn 1894', 'Daniel Rees, Public domain'),
  'john-morris-jones': ('Morris-Jones.jpg', 'Sir John Morris-Jones, painted by Christopher Williams', 'Syr John Morris-Jones, gan Christopher Williams', 'Christopher Williams, Public domain'),
  't-gwynn-jones': ('T._Gwynn_Jones_(1871–1949)_(gcf02648).jpg', 'T. Gwynn Jones', 'T. Gwynn Jones', 'Public domain'),
- 'annie-hughes-griffiths': ('Portread_Annie_Hughes_Griffiths_portrait.jpg', 'Annie Hughes Griffiths', 'Annie Hughes Griffiths', 'National Library of Wales, CC BY 2.0'),
+ 'annie-hughes-griffiths': ('Annie Jane Hughes-Griffiths (5227587).jpg', 'Annie Hughes Griffiths, about 1920, photographed by Gyde & Pickford', 'Annie Hughes Griffiths, tua 1920, llun gan Gyde & Pickford', 'Gyde & Pickford; National Library of Wales, Public domain'),
  'rachel-barrett': ('Rachel_Barrett_-_Suffragette.png', 'Rachel Barrett, photographed by Lena Connell', 'Rachel Barrett, llun gan Lena Connell', 'Lena Connell, Public domain'),
  'ernest-jones': ('Ernest_Jones_1.jpg', 'Ernest Jones', 'Ernest Jones', 'Miscellaneous Items in High Demand, PPOC, Library of, Public domain'),
  'ifor-williams': ('Syr_Ifor_Williams,_yr_Ysgolhaig_Cymreig_(1564776).jpg', 'Sir Ifor Williams, photographed by Geoff Charles', 'Syr Ifor Williams, llun gan Geoff Charles', 'Geoff Charles, CC BY-SA 4.0'),

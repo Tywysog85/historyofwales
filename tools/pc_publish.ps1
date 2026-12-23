@@ -220,6 +220,9 @@ try {
         # Add only (/E): never remove a photo before the new site is up (step 8).
         robocopy "$Repo\_photos" $PhotoCopy /E /NFL /NDL /NJH /NJS /NP /R:2 /W:5 | Out-Null
         if ($LASTEXITCODE -ge 8) { Log "Copying _photos failed (robocopy $LASTEXITCODE)."; Status 'failed' 'Copying the photos failed.' $head; return }
+        # The copy also keeps photos the new pages no longer use (step 8), so count what will really be sent.
+        $nPhotos = (Get-ChildItem $PhotoCopy -Recurse -File).Count
+        if ($nPhotos -gt 19900) { Log "Photos upload has $nPhotos files, over Cloudflare's limit."; Status 'failed' "The photos upload has $nPhotos files, too many for Cloudflare." $head; return }
         $photosOk = $false
         for ($try = 1; $try -le 4; $try++) {
             $pout = npx --yes $Wrangler pages deploy $PhotoCopy --project-name historyofwales-photos --branch main --commit-dirty=true --commit-hash $head 2>&1 | Out-String
@@ -301,7 +304,7 @@ try {
     Set-Content $DayFile $today
     # IndexNow (Bing, Yandex, Seznam, Naver, Yep): send only pages changed since the last good send.
     # indexnow-sent.json (next to this script) keeps what was sent; delete it to send every page again.
-    $ix = & $Python tools/indexnow.py https://historyofwales.cymru/ --state (Join-Path $Here 'indexnow-sent.json') 2>&1
+    $ix = & $Python tools/indexnow.py https://historyofwales.cymru/ --state (Join-Path $Here 'indexnow-sent.json') --commit $head 2>&1
     Log "IndexNow: $(($ix | Where-Object { $_ -match '\S' }) -join ' | ')"
 }
 catch { Log "Error: $_"; Status 'failed' "The publish stopped with an error: $_" '' }

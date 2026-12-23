@@ -23,18 +23,20 @@ JS = ["weekly.js", "play.js", "search.js", "site.js", "visitplan.js", "gallery.j
 
 
 def _daily_changed(today):
-    path = os.path.join(HERE, "daily_schedule.json")
-    try:
-        now = json.load(open(path, encoding="utf-8"))
-        old = json.loads(subprocess.run(["git", "show", "HEAD:src/daily_schedule.json"], cwd=HERE, capture_output=True, text=True, timeout=30, encoding="utf-8").stdout or "{}")
-    except Exception:   # noqa: BLE001  no git or no earlier copy: nothing to compare
-        return []
-    now = now.get("days", now) if isinstance(now, dict) else now
-    old = old.get("days", old) if isinstance(old, dict) else old
-    if not isinstance(now, dict) or not isinstance(old, dict):
-        return []
-    t = today.isoformat()
-    return [f"daily challenge for {k} changed" for k, v in old.items() if k <= t and now.get(k) != v]
+    """A day already played keeps its puzzle: both the event booked for it and the puzzle as published (src/dailyfix.py)."""
+    bad, t = [], today.isoformat()
+    for f, what in (("daily_schedule.json", "event"), ("daily_published.json", "published puzzle")):
+        try:
+            old = subprocess.run(["git", "show", "HEAD:src/" + f], cwd=HERE, capture_output=True, text=True, timeout=30, encoding="utf-8").stdout
+            old = json.loads(old or "{}")
+        except Exception:   # noqa: BLE001  no git or no earlier copy: nothing to compare
+            continue
+        try:
+            now = json.load(open(os.path.join(HERE, f), encoding="utf-8"))
+        except (OSError, ValueError):
+            now = {}
+        bad += [f"daily challenge for {k}: its {what} changed (src/{f})" for k, v in old.items() if k <= t and now.get(k) != v]
+    return bad
 
 
 SHARE_CY = re.compile(r"Darllenwch fwy[^<\"]{0,12}https://historyofwales\.cymru/(?!cy/)[^\s\"<]*")
@@ -224,12 +226,75 @@ def search_missing(pages, urls):
 SCRIPT_V = re.compile(r'src="/?((?:[\w-]+/)*[\w.-]+\.js)\?v=([\w.@-]+)"')
 
 
+def _prints(built, source):
+    """Every fingerprint the build may give a script: of its source (before src/jsmin.py makes it smaller) or of the built
+    file, with Windows or Linux line ends."""
+    import hashlib
+    got = set()
+    for p in (built, source):
+        if os.path.isfile(p):
+            raw = open(p, "rb").read()
+            lf = raw.replace(b"\r\n", b"\n")
+            got |= {hashlib.md5(x).hexdigest() for x in (raw, lf, lf.replace(b"\n", b"\r\n"))}
+    return got
+
+
+_JS_V = re.compile(r"\.js\?v=([0-9a-f]{10})(?![\w.@-])")   # the name is read backwards from here: much faster than a pattern for it
+_JS_NAME = re.compile(r"[\w./-]*$")
+
+
+def restamp(out):
+    """The ?v= of the scripts the build makes itself (data.js, app.js, welsh.js...) worked out from the finished file.
+    They used to be stamped before the last wording rules and the shrinking ran, so a change made there kept the old
+    address and returning visitors kept the old script (Ifan's list, 23 Dec 2026)."""
+    import hashlib
+    made, n = {}, 0
+
+    def stamp(p):
+        if p not in made:
+            full = os.path.join(out, p)
+            if not os.path.isfile(full) or os.path.isfile(os.path.join(STATIC, p)):
+                made[p] = None   # the site's own source scripts keep the fingerprint of their source
+            else:
+                with open(full, encoding="utf-8", newline="") as fh:
+                    raw = fh.read()
+                new = fix(raw)   # a script that names another one (data-home.js names data-home-more.js)
+                if new != raw:
+                    with open(full, "w", encoding="utf-8", newline="") as fh:
+                        fh.write(new)
+                made[p] = hashlib.md5(new.encode("utf-8").replace(b"\r\n", b"\n")).hexdigest()[:10]
+        return made[p]
+
+    def fix(text):
+        parts, at = [], 0
+        for m in _JS_V.finditer(text):
+            v = stamp(_JS_NAME.search(text[max(0, m.start() - 80):m.start()]).group(0).lstrip("/") + ".js")
+            if v and v != m.group(1):
+                parts += [text[at:m.start(1)], v]
+                at = m.end(1)
+        return "".join(parts) + text[at:] if parts else text
+
+    for root, _dirs, files in os.walk(out):
+        for f in files:
+            if not f.endswith(".html"):
+                continue
+            p = os.path.join(root, f)
+            with open(p, encoding="utf-8", newline="") as fh:
+                old = fh.read()
+            new = fix(old)
+            if new != old:
+                n += 1
+                with open(p, "w", encoding="utf-8", newline="") as fh:
+                    fh.write(new)
+    print(f"Script addresses: {sum(bool(x) for x in made.values())} made scripts stamped from their finished text, on {n} pages")
+
+
 def cache_urls(out):
     import hashlib
     import json
     rec_path = os.path.join(HERE, "script_versions.json")
     rec = json.load(open(rec_path, encoding="utf-8")) if os.path.exists(rec_path) else {}
-    seen, bad = {}, []
+    seen, bad, prints, gone = {}, [], {}, {}
     for root, _dirs, files in os.walk(out):
         for f in files:
             if not f.endswith(".html"):
@@ -241,18 +306,24 @@ def cache_urls(out):
                     continue
                 full = os.path.join(out, path) if os.path.exists(os.path.join(out, path)) else os.path.join(root, path)
                 if not os.path.exists(full):
+                    gone.setdefault(path, os.path.relpath(os.path.join(root, f), out))
                     continue
+                prints[(path, v)] = _prints(full, os.path.join(STATIC, path))
                 seen[(path, v)] = hashlib.md5(open(full, "rb").read().replace(b"\r\n", b"\n")).hexdigest()   # the same on Windows (CRLF) and Linux
     record = os.environ.get("RECORD_SCRIPT_VERSIONS") == "1"
     for (path, v), h in sorted(seen.items()):
-        if h.startswith(v) or re.fullmatch(r"[0-9a-f]{10}", v):
+        if any(p.startswith(v) for p in prints[(path, v)]):
             continue   # a fingerprint, made from the script's own text by the build (_fp, _static_fp in build.py): it changes with it
+        if re.fullmatch(r"[0-9a-f]{10}", v):
+            bad.append(f"{path}?v={v}: looks like a fingerprint but is not this script's (Ifan's list, 23 Dec 2026)")
+            continue
         key = f"{path}?v={v}"
         if record:
             rec[key] = h
         elif rec.get(key) != h:
             bad.append(f"{key}: " + ("its contents changed but its ?v= did not; raise the number (or use a fingerprint)" if key in rec
                                     else "a hand-set ?v= that is not recorded; use a fingerprint, or record it with RECORD_SCRIPT_VERSIONS=1"))
+    bad += [f"{p}: this script is not on the site (used on {f})" for p, f in sorted(gone.items())]
     if record:
         with open(rec_path, "w", encoding="utf-8") as fh:
             json.dump(dict(sorted(rec.items())), fh, indent=1)

@@ -6,17 +6,20 @@ stop (the build stops):
   2. Search: every page promoted at the top of What's New (the newest 12 items) is in search.
   3. Structured data: every <script type="application/ld+json"> block on every page parses.
   4. Section links: a link to a section of another page (/en/x#part, or #part on the same page) finds that id, and a link
-     to a castle or site on the maps (castles#castle-Q…, sites#site-…) finds it in the map's data file.
+     to a castle or site on the maps (castles#castle-Q…, sites#site-…) finds it in the map's data file. Short, relative
+     and full https://historyofwales.cymru/... links alike (23 Dec 2026).
   5. Repeated dates: a castle's year on the castles map matches the year on its own place page (Dolbadarn, 4 Dec 2026).
   6. Print: the printed page keeps dark reading text (an @media print rule in site.css setting a dark colour).
 English/Welsh pairs are checked by src/audit_checks.py (check 8); links to missing pages by build.py's link check.
 """
 import glob, json, os, re
+from urllib.parse import unquote
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 _LD = re.compile(r'<script type="application/ld\+json">(.*?)</script>', re.S)
 _ID = re.compile(r'\sid="([^"]+)"')
 _A = re.compile(r'<a\b[^>]*?\shref="([^"]*#[^"]*)"', re.I)
+_OWN = re.compile(r"(?:https?:)?//(?:www\.)?historyofwales\.cymru(?=[/?#]|$)", re.I)
 _SKIP = re.compile(r"<(script|template)\b.*?</\1\s*>", re.S | re.I)
 
 
@@ -98,14 +101,23 @@ def pages(out):
         body = _SKIP.sub("", h)
         for href in set(_A.findall(body)):
             path, _, frag = href.partition("#")
-            if not frag or path.startswith(("http", "mailto")) or frag.startswith(("!", ":~")):
+            if not frag or frag.startswith(("!", ":~")):
+                continue
+            own = _OWN.match(path)   # the site's own full address is checked like a short one (Ifan's list, 23 Dec 2026)
+            if own:
+                path = path[own.end():] or "/"
+            elif re.match(r"[a-z][a-z0-9+.-]*:|//", path, re.I):
+                continue   # another website, or mailto:
+            elif path and not path.startswith("/"):
+                path = "/" + re.sub(r"^(\.{1,2}/)+", "", path)   # every page has <base href="/">
+            rel = os.path.relpath(f, out)
+            if "sprite.svg" in path:
+                bad.append(f"{rel}: {href} (a section link sent to the drawings file)")
                 continue
             if not path:
                 tgt = f
-            elif path.startswith("/"):
-                tgt = _file(out, path)
             else:
-                continue   # relative to <base>: the link check in build.py covers the page itself
+                tgt = _file(out, path)
             if not tgt:
                 continue   # a missing page is the link check's job
             if frag.startswith(("castle-", "site-")) and re.search(r"/(castles|sites)$", path.split("?")[0]):
@@ -113,12 +125,12 @@ def pages(out):
                 if maps[key] is not None and frag[len(key):] not in maps[key]:
                     bad.append(f"{os.path.relpath(f, out)}: {href} is not on the map")
                 continue
-            sc = None if frag in idset(tgt) else scripted(path, frag)
+            sc = None if frag in idset(tgt) or unquote(frag) in idset(tgt) else scripted(path, frag)
             if sc is not None:
                 if not sc:
                     bad.append(f"{os.path.relpath(f, out)}: {href} (the page's map or timeline has no {frag})")
                 continue
-            if frag not in idset(tgt):
+            if frag not in idset(tgt) and unquote(frag) not in idset(tgt):
                 bad.append(f"{os.path.relpath(f, out)}: {href} (no id \"{frag}\" there)")
     return bad
 
