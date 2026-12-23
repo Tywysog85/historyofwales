@@ -129,7 +129,7 @@ ADD["town-aberdulais"] = dict(en=[
     "## The tinplate years",
     "Copper gave way to iron, then to the milling of cloth and corn, and in the 1800s to the trade that mattered most of all: tinplate. Tinplate from Aberdulais was sold all over the world, until the United States put heavy taxes on it to protect its own young works. It was hard and hot labour, and children started at eight years old. One Victorian tinplate worker, a child of eight, remembered: ‘It was so hot, the sweat ran out of their shoes.’ Their descendants still tell the stories handed down from their great-grandparents.[[cite:t3e-nt-aberdulais-history]]",
     "## The works saved",
-    "The National Trust took over the tinworks and the falls in 1980 and has spent more than thirty years restoring them. The great waterwheel, more than eight metres across, turns in its old wheel pit, so the Dulais still gives power as it did in the days of Frosse.[[cite:t3e-nt-aberdulais-history]]",
+    "The National Trust took over the tinworks and the falls in 1980 and has spent more than thirty years restoring them. The great waterwheel, more than eight metres across, was installed in the old wheel pit in 1991 to make electricity from the Dulais, the river that gave its power to Frosse.[[cite:t3e-nt-aberdulais-history]]",
 ], cy=[
     "## Y nant ddu",
     "Daw enw Aberdulais o’r man lle mae’r Dulais yn llifo i’r Nedd: du yw du a glais yw nant, felly’r Dulais yw’r nant dywyll. Ychydig o’r pentref safai adfeilion Ynysygerwyn, un o weithfeydd tun hynaf Morgannwg. Ystyr ynys gynt oedd darn o dir sych yn y corsydd, ac mae’r hen restr Gymraeg o’r saint, Bonedd y Saint, yn dweud i Gerwyn, un o feibion Brychan Brycheiniog, gael ei ladd yno.[[cite:t3e-morgan-aberdulais]]",
@@ -138,7 +138,7 @@ ADD["town-aberdulais"] = dict(en=[
     "## Blynyddoedd y tunplat",
     "Ildiodd y copr i haearn, yna i felino brethyn ac ŷd, ac yn yr 1800au i’r fasnach bwysicaf oll: tunplat. Gwerthwyd tunplat Aberdulais ar draws y byd, nes i’r Unol Daleithiau osod trethi trwm arno i warchod ei gweithfeydd ifanc ei hun. Gwaith caled a phoeth ydoedd, a dechreuai plant yn wyth oed. Cofiai un gweithiwr tunplat Fictoraidd, plentyn wyth oed: ‘Roedd hi mor boeth nes bod y chwys yn rhedeg o’u hesgidiau.’ Mae eu disgynyddion yn dal i adrodd y straeon a ddaeth i lawr gan eu hen neiniau a theidiau.[[cite:t3e-nt-aberdulais-history]]",
     "## Achub y gwaith",
-    "Cymerodd yr Ymddiriedolaeth Genedlaethol ofal o’r gwaith tun a’r rhaeadr yn 1980 ac mae wedi treulio dros ddeng mlynedd ar hugain yn eu hadfer. Mae’r olwyn ddŵr fawr, dros wyth metr ar draws, yn troi yn ei hen bwll, felly mae’r Dulais yn dal i roi pŵer fel y gwnâi yn nyddiau Frosse.[[cite:t3e-nt-aberdulais-history]]",
+    "Cymerodd yr Ymddiriedolaeth Genedlaethol ofal o’r gwaith tun a’r rhaeadr yn 1980 ac mae wedi treulio dros ddeng mlynedd ar hugain yn eu hadfer. Mae’r olwyn ddŵr fawr, dros wyth metr ar draws, wedi’i gosod yn hen bwll yr olwyn yn 1991 i wneud trydan o’r Dulais, yr afon a roddai ei phŵer i Frosse.[[cite:t3e-nt-aberdulais-history]]",
 ])
 
 # ---------------------------------------------------------------- Kenfig
