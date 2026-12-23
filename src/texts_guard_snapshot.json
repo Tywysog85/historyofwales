@@ -311,7 +311,9 @@
 "!! ms-amlyn"
 ],
 "cites": {
-"wt-rhyddiaith-amlyn": "eb191d9068662ea7"
+"ms-booth-amlyn": "2d00372c93f21b4e",
+"ms-ccel-bernard": "7634a912cd13296c",
+"wt-rhyddiaith-amlyn": "2cbfc02beadb26e8"
 },
 "figs": {
 "ms-amlyn": "e0ccbde3b04baf3a"
@@ -350,9 +352,9 @@
 ],
 "rows": [
 "|| Agor | ‘Yn y modd hwn y treithir cydymdeithas Amlyn ac Amig’",
-"|| Cedwir yn | Llyfr Coch Hergest, o dudalen 271r",
+"|| Cedwir yn | Llyfr Coch Hergest, ffolios 271r–278v, colofnau 1085–1115",
 "|| Iaith | rhyddiaith Cymraeg Canol, o wreiddiol Lladin",
-"|| Kept in | the Red Book of Hergest, from page 271r",
+"|| Kept in | the Red Book of Hergest, folios 271r–278v, columns 1085–1115",
 "|| Language | Middle Welsh prose, from a Latin original",
 "|| Lluniwyd | efallai ddechrau’r bedwaredd ganrif ar ddeg",
 "|| Made | perhaps in the early fourteenth century",
@@ -3334,16 +3336,16 @@
 "cw-byd-hywel": "9e3f02acf33226e3",
 "cw-byd-walk": "0fec6b6e3272154f",
 "ms-byd-a-bywyd": "2fd276965688a5d7",
-"wf-byd-a-bywyd": "1e1be3ac0e86ddda"
+"wf-byd-a-bywyd": "f12a60db7f59b3b3"
 },
 "quotes": {
 "cy": [],
 "en": []
 },
 "refs": [
+"6aac85ba496670ae",
 "7e93ebd49233744c",
-"b05cd0a590a4f38d",
-"b5d242c1797a16a9"
+"b05cd0a590a4f38d"
 ],
 "rows": [
 "|| Bardd | Siôn Cent",
@@ -3353,7 +3355,7 @@
 "|| Subject | the shortness of life, and the great men of the past",
 "|| Testun | byrder bywyd, a gwŷr mawr y gorffennol"
 ],
-"tail": "a1aa8b8574b652ca",
+"tail": "1fed13d82457e94d",
 "text": "f665031b7e3f7175"
 },
 "cad-goddau": {
@@ -7553,8 +7555,8 @@
 "rows": [
 "|| Copied | about 1631–34 by John Davies of Mallwyd, in NLW MS 4973",
 "|| Copïwyd | tua 1631–34 gan John Davies o Fallwyd, yn Llawysgrif LlGC 4973",
-"|| Ffurf | awdl o tua saith deg llinell, pob pennill yn gorffen â’r un cwynfan",
-"|| Form | an awdl of about seventy lines, each stanza ending with the same lament",
+"|| Ffurf | awdl o tua saith deg llinell gyda chwynfan a ailadroddir",
+"|| Form | an awdl of approximately seventy lines with a recurring lament",
 "|| Lluniwyd | tua 655, yn fuan ar ôl marw Cynddylan",
 "|| Made | about 655, soon after the death of Cynddylan"
 ],
@@ -7928,7 +7930,7 @@
 "|| teir petguared part | tair pedwaredd ran",
 "|| teir petguared part | tair pedwaredd ran, three quarters"
 ],
-"tail": "3c6f7182c814665c",
+"tail": "c521f892507587c0",
 "text": "c170ecef0ba662c5"
 },
 "deus-duw": {
@@ -11367,7 +11369,7 @@
 "cw-gwagedd-soul": "f51ac13fa7a61d9f",
 "cw-gwagedd-where": "82d074daf6aa7694",
 "ms-gwagedd": "0f51d01ee0e0af94",
-"wf-gwagedd": "6337eb01c9cab839"
+"wf-gwagedd": "78eeaa8395aa2166"
 },
 "quotes": {
 "cy": [
@@ -11402,9 +11404,9 @@
 ]
 },
 "refs": [
+"6aac85ba496670ae",
 "7e93ebd49233744c",
-"b05cd0a590a4f38d",
-"b5d242c1797a16a9"
+"b05cd0a590a4f38d"
 ],
 "rows": [
 "|| Bardd | Siôn Cent",
@@ -11414,7 +11416,7 @@
 "|| Subject | the vanity of riches and the end of every man",
 "|| Testun | gwagedd cyfoeth a diwedd pob dyn"
 ],
-"tail": "f0177b01b061d560",
+"tail": "33c5482aeda051d9",
 "text": "8aa98751217dfb29"
 },
 "gwaith-argoed-llwyfain": {
@@ -15269,7 +15271,7 @@
 "|| The knights of battle | Cadwr earl of Cornwall, Lanslod Lak and Owain son of Urien: they never fled from spear, sword or arrow",
 "|| The pure | Bwrt son of Bwrt, Peredur son of Efrog and Galath son of Lanslod: no giant or witch could stand against them",
 "|| The royal knights | Nasiens son of the king of Denmark, Medrawd and Hywel son of Emyr Llydaw: none could refuse them in peace or stand against them in war",
-"|| Written down | about 1455 by the poet Gutun Owain, and copied many times after",
+"|| Written down | by the poet Gutun Owain in the second half of the fifteenth century, and copied many times after",
 "|| Y cyfiawn | Blaes fab iarll Llychlyn, Cadog fab Gwynllyw a Phedrog Baladrddellt: cadwent gyfiawnder, drwy gyfraith y wlad, cyfraith yr Eglwys a chyfraith arfau",
 "|| Y cynghorwyr | Cynon fab Clydno Eiddyn, Aron fab Cynfarch a Llywarch Hen: drwy eu cyngor hwy y gorchfygodd Arthur bob cenedl",
 "|| Y gwyryfon | Bwrt fab Bwrt, Peredur fab Efrog a Galath fab Lanslod: ni allai na chawr na gwrach sefyll yn eu herbyn",
@@ -15277,10 +15279,10 @@
 "|| Y marchogion brenhinol | Nasiens fab brenin Denmarc, Medrawd a Hywel fab Emyr Llydaw: ni allai neb eu gwrthod mewn heddwch na sefyll yn eu herbyn mewn rhyfel",
 "|| Y marchogion na allai neb eu gwrthod | Morfran fab Tegid, Sanddef Bryd Angel a Glewlwyd Gafaelfawr",
 "|| Y tafodau aur | Gwalchmai fab Llew fab Cynfarch, Drudwas fab Tryffin ac Eliwlod fab Madog fab Uthr: ni allai na brenin nac arglwydd eu gwrthod",
-"|| Ysgrifennwyd | tua 1455 gan y bardd Gutun Owain, a chopïwyd lawer gwaith wedyn"
+"|| Ysgrifennwyd | gan y bardd Gutun Owain yn ail hanner y bymthegfed ganrif, a chopïwyd lawer gwaith wedyn"
 ],
 "tail": "94280494a64480c4",
-"text": "ad28cfd23703ce9c"
+"text": "081bc8b16c8cb7a5"
 },
 "kyd-karhwine-morva": {
 "bangs": [
@@ -17713,7 +17715,7 @@
 "cites": {
 "gg-anwyl": "a9fd96a838df03d8",
 "gg-myv": "872873369d0a2fba",
-"mix5-owen-cadfan": "a392c424cea36725",
+"mix5-owen-cadfan": "20e2e34d0a2dabeb",
 "mix5-owen-cadfan-mss": "a6a212e9f6d199a3"
 },
 "figs": {
@@ -18222,13 +18224,13 @@
 "|| Language | Welsh",
 "|| People | March son of Meirchion, his barber, and the pipers of Maelgwn Gwynedd",
 "|| Pobl | March fab Meirchion, ei farbwr, a phibyddion Maelgwn Gwynedd",
-"|| The joke | march is the Welsh word for a horse",
-"|| Written down | about 1550–1562, in Peniarth MS 134",
-"|| Y jôc | march yw’r gair Cymraeg am geffyl",
-"|| Ysgrifennwyd | tua 1550–1562, yn Llawysgrif Peniarth 134"
+"|| The joke | March sounds like march, the Welsh word for a horse",
+"|| Written down | in Peniarth MS 134, a collection compiled mainly between 1550 and 1558, with later additions, and dated approximately 1550–1564",
+"|| Y jôc | mae March yn swnio fel march, y gair Cymraeg am geffyl",
+"|| Ysgrifennwyd | yn Llawysgrif Peniarth 134, casgliad a luniwyd yn bennaf rhwng 1550 a 1558, gydag ychwanegiadau diweddarach, ac a ddyddir tua 1550–1564"
 ],
 "tail": "6d082d7bf01d50cb",
-"text": "4539740215d7fc25"
+"text": "99eafeace25ad051"
 },
 "marwnad-aeddon": {
 "bangs": [
@@ -25207,7 +25209,7 @@
 "d232003a69b09fa6"
 ],
 "rows": [
-"|| Argraffwyd gyntaf | gan Edward Jones, Bardd y Brenin, yn The Bardic Museum, 1802; yn Saesneg gan yr Arglwyddes Charlotte Guest, 1849",
+"|| Argraffwyd | yn Gymraeg ac yn Saesneg gan Edward Jones, Bardd y Brenin, yn The Bardic Museum (1802), tt. 47–49; testun Cymraeg arall gyda chyfieithiad Saesneg gan yr Arglwyddes Charlotte Guest yn The Mabinogion (1849), cyfrol II, tt. 353–355",
 "|| Car Morgan Mwynfawr | cludai ei farchog i ble bynnag y mynnai, a hynny’n fuan",
 "|| Cebystr Clydno Eiddyn | o’i glymu wrth droed ei wely, dygai ba farch bynnag a ddymunai",
 "|| Copi hynaf | Llawysgrif Peniarth 51, tua 1460, yn llaw’r bardd Gwilym Tew: yr enwau’n unig",
@@ -25218,7 +25220,6 @@
 "|| Dyrnwyn | cleddyf Rhydderch Hael: o’i dynnu gan ŵr bonheddig, torrai’n fflam o’r carn i’r blaen",
 "|| Dyrnwyn | the sword of Rhydderch Hael: drawn by a man of noble blood, it burst into flame from hilt to tip",
 "|| Edited | by Eurys Rowlands (1959), Peter Bartrum (1963) and Rachel Bromwich, in Trioedd Ynys Prydein",
-"|| First printed | by Edward Jones, Bardd y Brenin, in The Bardic Museum, 1802; in English by Lady Charlotte Guest, 1849",
 "|| Golygwyd | gan Eurys Rowlands (1959), Peter Bartrum (1963) a Rachel Bromwich, yn Trioedd Ynys Prydein",
 "|| Gren a dysgl Rhygenydd Ysgolhaig | ceid ynddynt ba fwyd bynnag a ddymunid",
 "|| Gwyddbwyll Gwenddolau fab Ceidio | bwrdd aur a gwŷr arian, a chwaraeai ohonynt eu hunain",
@@ -25230,6 +25231,7 @@
 "|| Oldest copy | Peniarth MS 51, about 1460, in the hand of the poet Gwilym Tew: the names only",
 "|| Pair Dyrnwch Gawr | ni ferwai gig i lwfrddyn, ond berwai’n fuan i ŵr dewr",
 "|| Pais Padarn Beisrudd | ffitiai ŵr bonheddig, a neb arall",
+"|| Printed | in Welsh and English by Edward Jones, Bardd y Brenin, in The Bardic Museum (1802), pp. 47–49; another Welsh text with an English translation by Lady Charlotte Guest in The Mabinogion (1849), volume II, pp. 353–355",
 "|| Teitl | Tri Thlws ar Ddeg Ynys Prydain, ‘a oedd yn y Gogledd’",
 "|| The cauldron of Dyrnwch the giant | it would not boil meat for a coward, but boiled it quickly for a brave man",
 "|| The chariot of Morgan Mwynfawr | it carried its rider wherever he wished, and quickly",
@@ -25317,16 +25319,16 @@
 ],
 "rows": [
 "|| Cedwir yn | Llawysgrif Peniarth 106, Llyfrgell Genedlaethol Cymru",
-"|| Edited by | W. Beynon Davies, 1976",
+"|| Edited by | W. Beynon Davies, 1976; in modernised spelling by Gwyn Williams, 1976",
 "|| Ffynonellau | Troilus and Criseyde Geoffrey Chaucer a Testament of Cresseid Robert Henryson",
-"|| Golygwyd gan | W. Beynon Davies, 1976",
+"|| Golygwyd gan | W. Beynon Davies, 1976; mewn orgraff ddiweddar gan Gwyn Williams, 1976",
 "|| Kept in | Peniarth MS 106, National Library of Wales",
 "|| Sources | Geoffrey Chaucer’s Troilus and Criseyde and Robert Henryson’s Testament of Cresseid",
-"|| Written | about 1600",
-"|| Ysgrifennwyd | tua 1600"
+"|| Written | between 1532 and early 1613",
+"|| Ysgrifennwyd | rhwng 1532 a dechrau 1613"
 ],
 "tail": "3659f7853f82ad64",
-"text": "c7a40f65201d0bc8"
+"text": "1e5f6df777d5ee05"
 },
 "trystan": {
 "bangs": [
