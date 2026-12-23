@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-23", "Dyffryn, Maenclochog and Bedd Morris", "Dyffryn, Maenclochog a Bedd Morris",
+     "More Monuments of Wales below Preseli: the Dyffryn stone circle by the Syfynwy and the stones of Puncheston, the standing stones round Maenclochog, the village of the ringing stone, and Bedd Morris with the Parc-y-Meirw stone row above Cwm Gwaun.",
+     "Rhagor o Henebion Cymru islaw’r Preseli: cylch cerrig Dyffryn wrth y Syfynwy a meini Cas-mael, y meini hirion o amgylch Maenclochog, pentref y maen sy’n canu, a Bedd Morris gyda rhes feini Parc-y-Meirw uwchben Cwm Gwaun.",
+     "place-dyffryn-circle-and-the-stones-of-puncheston.html"),
     ("2026-12-23", "New Page: Scott Gibbs", "Tudalen Newydd: Scott Gibbs", "The Bridgend centre who won 53 caps for Wales, was player of the series as the Lions won in South Africa in 1997, and scored the Wembley try that beat England 32–31 in 1999.", "Y canolwr o Ben-y-bont a enillodd 53 cap i Gymru, a fu’n chwaraewr y gyfres pan enillodd y Llewod yn Ne Affrica yn 1997, ac a sgoriodd y cais yn Wembley a gurodd Loegr 32–31 yn 1999.", "person-scott-gibbs.html"),
     ("2026-12-23", "New Page: Jim Sullivan", "Tudalen Newydd: Jim Sullivan", "Jim Sullivan of Splott, Cardiff, rugby league’s greatest goal-kicker: 774 games and 2,317 goals for Wigan, 18 times captain of Wales and in 1932 the first Welshman to captain a British touring side in Australia.", "Jim Sullivan o’r Sblot, Caerdydd, ciciwr goliau gorau rygbi’r gynghrair: 774 o gemau a 2,317 gôl i Wigan, capten Cymru 18 gwaith ac yn 1932 y Cymro cyntaf yn gapten ar dîm Prydeinig ar daith yn Awstralia.", "person-jim-sullivan.html"),
     ("2026-12-23", 'Dafydd Benfras and the Poems of His Age', 'Dafydd Benfras a Cherddi ei Oes',
