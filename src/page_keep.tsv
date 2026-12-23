@@ -2364,11 +2364,11 @@ cy/oesoedd/glyndwr	16895	104	0	0	9	565	112	1	46	79
 cy/oesoedd/industrial	14864	220	0	0	6	132	259	1	13	17
 cy/oesoedd/kings	5512	85	0	0	7	0	108	1	0	0
 cy/oesoedd/medieval	9579	110	0	0	10	9	274	1	1	1
-cy/oesoedd/modern	13955	248	0	0	7	9	281	1	1	1
+cy/oesoedd/modern	14042	249	0	0	7	9	282	1	1	1
 cy/oesoedd/revival	7407	118	0	0	4	0	131	1	0	0
 cy/oesoedd/roman	13914	80	1	0	5	459	75	1	54	53
 cy/oesoedd/saints	26893	392	0	0	7	0	406	1	0	0
-cy/oesoedd/today	7311	126	0	0	5	28	117	1	3	3
+cy/oesoedd/today	7366	127	0	0	5	28	118	1	3	3
 cy/oesoedd/tudor	6811	113	0	0	4	9	118	1	1	1
 cy/pobl/a-g-edwards	7208	23	0	0	3	336	16	1	62	26
 cy/pobl/abraham-matthews	6538	23	0	0	3	383	15	1	74	30
@@ -2492,7 +2492,7 @@ cy/pobl/celynin	4460	20	1	0	1	211	11	1	32	22
 cy/pobl/ceneu	3567	18	0	0	1	160	12	1	16	22
 cy/pobl/cennydd	3165	20	0	0	4	123	16	1	20	12
 cy/pobl/ceredig-ap-gwallog	6925	30	0	0	7	306	50	1	42	34
-cy/pobl/ceri-richards	5683	36	0	0	1	299	17	1	51	27
+cy/pobl/ceri-richards	5702	36	0	0	1	299	18	1	51	27
 cy/pobl/ceridwen	8872	36	0	0	3	391	74	1	44	49
 cy/pobl/cerys-matthews	7791	29	0	0	1	420	28	1	30	66
 cy/pobl/cewydd	5603	32	1	0	1	184	18	1	31	17
@@ -2664,7 +2664,7 @@ cy/pobl/elizabeth-phillips-hughes	6301	34	1	0	1	275	20	1	44	29
 cy/pobl/elli	3620	22	0	0	3	122	16	1	15	14
 cy/pobl/ellis-wynne	2968	24	1	0	4	87	16	1	16	7
 cy/pobl/eluned-morgan	5799	23	1	0	1	385	17	1	46	48
-cy/pobl/emlyn-williams	4416	23	0	0	1	241	15	1	27	34
+cy/pobl/emlyn-williams	4437	23	0	0	1	241	16	1	27	34
 cy/pobl/emrys-ap-iwan	5971	33	1	0	1	239	19	1	47	18
 cy/pobl/emrys-wledig	8487	41	1	0	4	219	90	1	25	28
 cy/pobl/emyr-llydaw	4857	17	2	0	1	258	7	1	31	33
@@ -2840,7 +2840,7 @@ cy/pobl/ifor-bach	8745	39	2	0	8	442	23	1	58	52
 cy/pobl/ifor-williams	5129	40	1	0	3	180	17	1	35	14
 cy/pobl/ilar	5406	27	3	0	1	226	13	1	33	24
 cy/pobl/illtud	7659	65	1	0	13	61	137	1	9	6
-cy/pobl/ioan-gruffudd	3720	23	0	0	1	184	25	1	20	24
+cy/pobl/ioan-gruffudd	3731	23	0	0	1	184	26	1	20	24
 cy/pobl/iolo-goch	6722	44	0	0	4	221	33	1	32	22
 cy/pobl/iolo-morganwg	10972	80	0	0	4	287	59	1	27	39
 cy/pobl/iorwerth-drwyndwn	10540	25	0	0	9	514	17	1	54	66
@@ -2868,6 +2868,7 @@ cy/pobl/jemima-nicholas	5856	33	0	0	4	221	18	1	32	24
 cy/pobl/jess-fishlock	7853	37	0	0	5	483	16	1	48	67
 cy/pobl/jim-driscoll	6550	22	1	0	3	581	16	1	65	80
 cy/pobl/jim-griffiths	3146	27	1	0	1	103	20	1	23	6
+cy/pobl/jim-sullivan	6916	31	4	0	1	556	17	1	52	85
 cy/pobl/jimmy-wilde	8096	32	1	0	2	553	19	1	64	74
 cy/pobl/joe-calzaghe	8539	24	0	0	2	631	27	1	66	85
 cy/pobl/joe-cordina	4661	22	3	0	1	279	18	1	47	28
@@ -3167,7 +3168,7 @@ cy/pobl/rowland-laugharne	4260	31	0	0	6	177	22	1	23	21
 cy/pobl/roy-jenkins	2868	23	0	0	1	112	16	1	26	5
 cy/pobl/ruth-jones	4574	21	1	0	1	276	17	1	22	42
 cy/pobl/ryan-davies	6158	23	0	0	1	492	17	1	52	72
-cy/pobl/ryan-giggs	7233	31	1	0	1	466	17	1	46	67
+cy/pobl/ryan-giggs	7217	31	1	0	1	466	18	1	46	67
 cy/pobl/sadwrn-farchog	2986	16	1	0	1	94	9	1	15	9
 cy/pobl/sadwrn-of-henllan	3166	17	2	0	1	116	8	1	14	14
 cy/pobl/saeran	3255	19	2	0	1	116	10	1	15	13
@@ -3187,6 +3188,7 @@ cy/pobl/sant-ab-ceredig	4123	15	1	0	1	224	11	1	23	32
 cy/pobl/sarah-siddons	3478	21	0	0	3	140	15	1	17	17
 cy/pobl/saunders-lewis	3623	32	1	0	1	106	33	1	17	11
 cy/pobl/sawyl	3384	16	1	0	1	149	13	1	23	15
+cy/pobl/scott-gibbs	6373	27	2	0	1	519	17	1	42	84
 cy/pobl/seiriol	4224	25	0	0	5	131	31	1	17	15
 cy/pobl/selyf	6509	26	2	0	1	220	9	1	27	26
 cy/pobl/serigi	4457	16	1	0	1	206	9	1	23	27
@@ -3883,7 +3885,7 @@ cy/trefi/blaenavon	6350	26	0	0	4	375	16	1	49	43
 cy/trefi/bodelwyddan	3419	25	0	0	4	149	15	1	22	15
 cy/trefi/borth	5641	25	1	0	4	241	13	1	39	23
 cy/trefi/brecon	5475	46	0	0	4	185	25	1	32	16
-cy/trefi/bridgend	6886	38	0	0	4	358	18	1	45	39
+cy/trefi/bridgend	6952	39	0	0	4	358	19	1	45	39
 cy/trefi/briton-ferry	6220	25	0	0	4	291	17	1	41	30
 cy/trefi/brymbo	5985	28	0	0	4	325	14	1	53	31
 cy/trefi/brynamman	7057	32	0	0	4	373	22	1	39	48
@@ -4136,11 +4138,11 @@ en/ages/glyndwr	18151	104	0	0	9	574	112	1	47	80
 en/ages/industrial	15093	220	0	0	6	132	259	1	13	17
 en/ages/kings	5791	85	0	0	7	0	108	1	0	0
 en/ages/medieval	10038	110	0	0	10	9	274	1	1	1
-en/ages/modern	13907	248	0	0	7	9	281	1	1	1
+en/ages/modern	13987	249	0	0	7	9	282	1	1	1
 en/ages/revival	7645	118	0	0	4	9	131	1	1	1
 en/ages/roman	14461	80	1	0	5	459	75	1	54	53
 en/ages/saints	29053	392	0	0	7	0	406	1	0	0
-en/ages/today	7083	126	0	0	5	28	117	1	3	3
+en/ages/today	7135	127	0	0	5	28	118	1	3	3
 en/ages/tudor	6963	113	0	0	4	9	118	1	1	1
 en/battles/aber-tywi	4907	22	1	0	3	163	8	1	22	18
 en/battles/aberafan-castle-stormed	3960	24	2	0	3	129	8	1	23	10
@@ -6009,7 +6011,7 @@ en/people/celynin	4745	20	1	0	1	211	11	1	32	22
 en/people/ceneu	3867	18	0	0	1	160	12	1	16	22
 en/people/cennydd	3364	20	0	0	4	123	16	1	20	12
 en/people/ceredig-ap-gwallog	7632	30	0	0	7	306	50	1	42	34
-en/people/ceri-richards	6048	36	0	0	1	299	17	1	51	27
+en/people/ceri-richards	6067	36	0	0	1	299	18	1	51	27
 en/people/ceridwen	9825	36	0	0	3	391	74	1	44	49
 en/people/cerys-matthews	7970	29	0	0	1	420	28	1	30	66
 en/people/cewydd	6071	32	1	0	1	184	18	1	31	17
@@ -6181,7 +6183,7 @@ en/people/elizabeth-phillips-hughes	6707	34	1	0	1	275	20	1	44	29
 en/people/elli	3770	22	0	0	3	122	16	1	15	14
 en/people/ellis-wynne	3162	24	1	0	4	87	16	1	16	7
 en/people/eluned-morgan	6045	23	1	0	1	385	17	1	46	48
-en/people/emlyn-williams	4505	23	0	0	1	241	15	1	27	34
+en/people/emlyn-williams	4526	23	0	0	1	241	16	1	27	34
 en/people/emrys-ap-iwan	6476	33	1	0	1	239	19	1	47	18
 en/people/emrys-wledig	9350	41	1	0	4	219	90	1	25	28
 en/people/emyr-llydaw	5229	17	2	0	1	258	7	1	31	33
@@ -6357,7 +6359,7 @@ en/people/ifor-bach	9414	39	2	0	8	442	23	1	58	52
 en/people/ifor-williams	5852	40	1	0	3	180	17	1	35	14
 en/people/ilar	5934	27	3	0	1	226	13	1	33	24
 en/people/illtud	8324	65	1	0	13	61	137	1	9	6
-en/people/ioan-gruffudd	3847	23	0	0	1	184	25	1	20	24
+en/people/ioan-gruffudd	3858	23	0	0	1	184	26	1	20	24
 en/people/iolo-goch	7217	44	0	0	4	221	33	1	32	22
 en/people/iolo-morganwg	11759	80	0	0	4	287	59	1	27	39
 en/people/iorwerth-drwyndwn	11328	25	0	0	9	514	17	1	54	66
@@ -6385,6 +6387,7 @@ en/people/jemima-nicholas	5988	33	0	0	4	221	18	1	32	24
 en/people/jess-fishlock	7731	37	0	0	5	483	16	1	48	67
 en/people/jim-driscoll	6672	22	1	0	3	581	16	1	65	80
 en/people/jim-griffiths	3276	27	1	0	1	103	20	1	23	6
+en/people/jim-sullivan	7028	31	4	0	1	556	17	1	52	85
 en/people/jimmy-wilde	8145	32	1	0	2	553	19	1	64	74
 en/people/joe-calzaghe	8557	24	0	0	2	631	27	1	66	85
 en/people/joe-cordina	4727	22	3	0	1	279	18	1	47	28
@@ -6684,7 +6687,7 @@ en/people/rowland-laugharne	4586	31	0	0	6	177	22	1	23	21
 en/people/roy-jenkins	3086	23	0	0	1	112	16	1	26	5
 en/people/ruth-jones	4628	21	1	0	1	276	17	1	22	42
 en/people/ryan-davies	6977	23	0	0	1	492	17	1	52	72
-en/people/ryan-giggs	7204	31	1	0	1	466	17	1	46	67
+en/people/ryan-giggs	7179	31	1	0	1	466	18	1	46	67
 en/people/sadwrn-farchog	3166	16	1	0	1	94	9	1	15	9
 en/people/sadwrn-of-henllan	3327	17	2	0	1	116	8	1	14	14
 en/people/saeran	3480	19	2	0	1	116	10	1	15	13
@@ -6704,6 +6707,7 @@ en/people/sant-ab-ceredig	4449	15	1	0	1	224	11	1	23	32
 en/people/sarah-siddons	3619	21	0	0	3	140	15	1	17	17
 en/people/saunders-lewis	3914	32	1	0	1	106	33	1	17	11
 en/people/sawyl	3553	16	1	0	1	149	13	1	23	15
+en/people/scott-gibbs	6863	27	2	0	1	519	17	1	42	84
 en/people/seiriol	4446	25	0	0	5	131	31	1	17	15
 en/people/selyf	7038	26	2	0	1	220	9	1	27	26
 en/people/serigi	4733	16	1	0	1	206	9	1	23	27
@@ -7982,7 +7986,7 @@ en/towns/blaenavon	6894	26	0	0	4	375	16	1	49	43
 en/towns/bodelwyddan	3596	25	0	0	4	149	15	1	22	15
 en/towns/borth	5916	25	1	0	4	241	13	1	39	23
 en/towns/brecon	5900	46	0	0	4	185	25	1	32	16
-en/towns/bridgend	7011	38	0	0	4	358	18	1	45	39
+en/towns/bridgend	7072	39	0	0	4	358	19	1	45	39
 en/towns/briton-ferry	6614	25	0	0	4	291	17	1	41	30
 en/towns/brymbo	6246	28	0	0	4	325	14	1	53	31
 en/towns/brynamman	7410	32	0	0	4	373	22	1	39	48

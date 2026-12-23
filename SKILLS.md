@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Own hero caption on a shared photo** (23 Dec 2026): a PAGE "c:" hero takes its caption from `EXTRA[file]`, so a reused photo shows the first page's caption (Jim Sullivan showed Steve Robinson's). Give the new page its own `EXTRA` under the other spelling already in `src/photo_files.json` (e.g. `Cardiff_Arms_Park_(25551339775).jpg`) and point PAGE at that.
 
 Added 22–23 Dec (full text archive lines 3793–3858):
 - Guards (`python3 tools/test_source_checks.py`, `tools/test_publish_checks.py`): one source name = one source (`src/source_checks.py`); event addresses fixed in `src/event_addresses.tsv`; a top-up for a woven page must be woven in (`src/five.py woven …`, `src/woven_topups.tsv`); In Brief places need `src/place_country.tsv`; multi-volume books `VOLUMES` (`src/booklinks.py`); future What's New lines wait (`WAITING`).
