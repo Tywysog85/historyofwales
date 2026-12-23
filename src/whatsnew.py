@@ -23,6 +23,10 @@ NEWS = [
      "The full story of 1 November 1982: how a channel was won, built on a blank sheet of paper, and opened with SuperTed.",
      "Stori lawn 1 Tachwedd 1982: sut yr enillwyd sianel, ei chodi ar ddalen wag, a’i hagor gyda SuperTed.",
      "event-s4c-goes-on-air.html"),
+    ("2026-12-23", 'Prydydd y Moch for Rhodri, Gruffudd and Gwenllian', 'Prydydd y Moch i Rodri, Gruffudd a Gwenllian',
+     'Six more poems of Prydydd y Moch now have their full story: his two awdlau to Rhodri ab Owain Gwynedd, his threat poem to Gruffudd ap Cynan, his song for Gwenllian the Fair, and his awdl and englynion for Llywelyn ab Iorwerth. Pantycelyn’s two long poems and two pages of Lewys Glyn Cothi gained an In Brief box and questions.',
+     'Mae gan chwe cherdd arall gan Brydydd y Moch eu stori lawn: ei ddwy awdl i Rodri ab Owain Gwynedd, ei fygwth i Ruffudd ap Cynan, ei gân i Wenllian Deg, a’i awdl a’i englynion i Lywelyn ab Iorwerth. Cafodd dwy gerdd hir Pantycelyn a dwy dudalen gan Lewys Glyn Cothi flwch Yn Gryno a chwestiynau.',
+     'text-prydydd-moch-gwenllian.html'),
     ("2026-12-23", "Caerwent: the Page Has Grown", "Caer-went: Mae’r Dudalen wedi Tyfu",
      "The page on Caerwent has grown into a full story with new photos: the Roman town of the Silures, its forum, temple and walls of refuge, and the village inside them.",
      "Mae’r dudalen am Gaer-went wedi tyfu’n stori lawn gyda lluniau newydd: tref Rufeinig y Silwriaid, ei fforwm, ei theml a’i muriau, a’r pentref y tu mewn iddynt.",
@@ -4826,6 +4830,7 @@ if WAITING:
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "2026-12-23|text-prydydd-moch-gwenllian.html": ['texts/prydydd-moch-llywelyn-duw-ren', 'texts/prydydd-moch-gwenllian', 'texts/prydydd-moch-arwyrain-rhodri-2', 'texts/prydydd-moch-bygwth-gruffudd', 'texts/prydydd-moch-rhodri-antyrron', 'texts/prydydd-moch-englynion-llywelyn', 'texts/pantycelyn-long-poems', 'texts/lewys-glyn-cothi-chester-outlaw', 'texts/lewys-glyn-cothi-gwynedd'],
     "2026-12-23|text-prydydd-moch-llywelyn-lloegr.html": ['texts/prydydd-moch-llywelyn-lloegr', 'texts/prydydd-moch-marwnad-hywel', 'texts/prydydd-moch-gruffudd-ap-cynan', 'texts/prydydd-moch-llywelyn-bendith', 'texts/prydydd-moch-llywelyn-elwy', 'texts/prydydd-moch-marwnad-maredudd', 'texts/lewys-glyn-cothi-women-patrons', 'texts/lewys-glyn-cothi-powys', 'texts/lewys-glyn-cothi-dafydd-gam'],
     "2026-12-23|text-prydydd-moch-haearn-twym.html": ['texts/prydydd-moch-cyfarch-dafydd', 'texts/prydydd-moch-gruffudd-ap-llywelyn', 'texts/prydydd-moch-haearn-twym', 'texts/prydydd-moch-marwnad-gruffudd-ap-hywel', 'texts/prydydd-moch-llywelyn-treisfawr', 'texts/prydydd-moch-marwnad-iorwerth', 'texts/lewys-glyn-cothi-elegies', 'texts/goronwy-owen-mon', 'texts/lewys-glyn-cothi-dinefwr'],
     "2026-12-23|text-daniel-marwnad-owain.html": ['texts/daniel-marwnad-owain', 'texts/gwilym-ryfel-dadolwch', 'texts/hywel-rhuddlan', 'texts/prydydd-moch-englyn-bleddyn', 'texts/prydydd-moch-croeso-gruffudd', 'texts/prydydd-moch-awdl-rhodri', 'texts/lewys-glyn-cothi-caio-elfael', 'texts/lewys-glyn-cothi-horses-gifts', 'texts/dafydd-nanmor-tywyn'],

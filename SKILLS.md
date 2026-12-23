@@ -81,6 +81,10 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 
 ## New skills
 
+Added 23 Dec (cartoons pages):
+- Writing a page as (English, Cymraeg) pairs, `_T = [(en, cy), …]` then `P_EN`/`P_CY` from it, keeps the two languages level (`src/lr_jerry_the_tyke.py`).
+- Wikimedia answers the cloud with 429 and `tools/fetch_photos.py` then keeps a 330 px copy: send photos to the PC (`tools/pc_jobs.json`, `photos`, with `git add -f tools/photos_wanted.txt`) and check the sizes that come back.
+
 Added 22–23 Dec (full text archive lines 3793–3858):
 - Guards (`python3 tools/test_source_checks.py`, `tools/test_publish_checks.py`): one source name = one source (`src/source_checks.py`); event addresses fixed in `src/event_addresses.tsv`; a top-up for a woven page must be woven in (`src/five.py woven …`, `src/woven_topups.tsv`); In Brief places need `src/place_country.tsv`; multi-volume books `VOLUMES` (`src/booklinks.py`); future What's New lines wait (`WAITING`).
 - Keep-info: checks every saved row in `src/page_keep.tsv`; a "source gone" can be the same URL under another key (reuse the old cite key); a right cut needs an exact line in `src/page_keep_ok.txt`. Guarded old texts: compare dumps and ask Ifan before changing.
