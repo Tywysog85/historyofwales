@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Latin death notices, year by year** (23 Dec 2026): the Welsh Chronicles Research Group's Annales Cambriae texts (E text PDF at `croniclau.bangor.ac.uk/documents/`; B text as archive.org item `ac-b-first-edition`) give the first-hand entry for princes' wives and daughters whom the Brut leaves out (`src/person_long_gr.py`).
 - **Own hero caption on a shared photo** (23 Dec 2026): a PAGE "c:" hero takes its caption from `EXTRA[file]`, so a reused photo shows the first page's caption (Jim Sullivan showed Steve Robinson's). Give the new page its own `EXTRA` under the other spelling already in `src/photo_files.json` (e.g. `Cardiff_Arms_Park_(25551339775).jpg`) and point PAGE at that.
 - **Geograph search without a key (23 Dec 2026):** `syndicator.php` now answers "API Key Required. Grace Quota Exhausted"; use `https://api.geograph.org.uk/api-facetql.php?select=id,title,realname,wgs84_lat,wgs84_long&match=<place>` (lat/long come back in radians), then `api/photo/<id>/?output=json` for details. The Geograph web pages show a security check to curl from the cloud, so check photos by eye.
 

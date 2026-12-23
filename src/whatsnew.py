@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-23", "Gwenllian ferch Rhys, Foremother of the Tudors", "Gwenllian ferch Rhys, un o Hynafiaid y Tuduriaid",
+     "A new page on Gwenllian, daughter of the Lord Rhys and wife of Ednyfed Fychan: her father’s court, her home in Rhos, the song of Ednyfed’s Farewell and the line that led to Henry VII.",
+     "Tudalen newydd am Wenllian, merch yr Arglwydd Rhys a gwraig Ednyfed Fychan: llys ei thad, ei chartref yn Rhos, cân Ffarwel Ednyfed a’r llinach a arweiniodd at Harri VII.",
+     "person-gwenllian-ferch-rhys.html"),
     ("2026-12-23", 'Poems for Llywelyn, Iorwerth and Madog', 'Cerddi i Lywelyn, Iorwerth a Madog',
      'Six more old poems now have their full story: Seisyll Bryffwrch’s elegy for Iorwerth, father of Llywelyn the Great; Gwgon Brydydd’s englynion and Einion ap Gwalchmai’s awdl to Llywelyn; two religious poems of Meilir ap Gwalchmai; and Einion Wan’s praise of Madog ap Gruffudd of Powys. Two pages of Guto’r Glyn and Goronwy Owen’s Cywydd y Farn Fawr gained an In Brief box and questions.',
      'Mae gan chwe hen gerdd arall eu stori lawn: marwnad Seisyll Bryffwrch i Iorwerth, tad Llywelyn Fawr; englynion Gwgon Brydydd ac awdl Einion ap Gwalchmai i Lywelyn; dwy gerdd grefyddol gan Feilir ap Gwalchmai; a mawl Einion Wan i Fadog ap Gruffudd o Bowys. Cafodd dwy dudalen gan Guto’r Glyn a Chywydd y Farn Fawr Goronwy Owen flwch Yn Gryno a chwestiynau.',
