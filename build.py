@@ -6928,7 +6928,7 @@ _mp_hero = (f'<header class="era-hero has-art map-hero" id="top" data-era="medie
             f'<p class="lede"><span class="l-en" lang="en">{len(D.PLACES)} historic places on one map of Wales.<span class="lede-rest"> Choose a pin to read the story behind the place, switch to Kingdoms to watch the map of Wales change, or type your town to find the history near you.</span></span>'
             f'<span class="l-cy" lang="cy">{len(D.PLACES)} o leoedd hanesyddol ar un map o Gymru.<span class="lede-rest"> Dewiswch bin i ddarllen y stori y tu ôl i’r lle, newidiwch i’r teyrnasoedd i weld map Cymru’n newid, neu teipiwch eich tref i ganfod yr hanes yn eich ymyl.</span></span></p>'
             '<p class="map-other"><span class="l-en" lang="en">This map holds the famous places of Welsh history with their stories, and the old kingdoms. For every scheduled (protected) monument in Wales, see </span><span class="l-cy" lang="cy">Mae’r map hwn yn dangos lleoedd enwog hanes Cymru a’u hanes, a’r hen deyrnasoedd. Am bob heneb gofrestredig (warchodedig) yng Nghymru, gweler </span><a href="sites.html"><span class="l-en" lang="en">the Scheduled Monuments Map</span><span class="l-cy" lang="cy">y Map Henebion Cofrestredig</span></a>.</p>'
-            '<p class="more-row"><a class="btn" href="visit.html"><span class="l-en" lang="en">Plan a day out among them →</span><span class="l-cy" lang="cy">Cynlluniwch ddiwrnod allan yn eu plith →</span></a> <a class="btn" href="courts.html"><span class="l-en" lang="en">Wales in 3D →</span><span class="l-cy" lang="cy">Cymru mewn 3D →</span></a></p>__SEARCHFIELD__</div></header>')
+            '<p class="more-row"><a class="btn cream" href="visit.html"><span class="l-en" lang="en">Plan a day out among them →</span><span class="l-cy" lang="cy">Cynlluniwch ddiwrnod allan yn eu plith →</span></a> <a class="btn" href="courts.html"><span class="l-en" lang="en">Wales in 3D →</span><span class="l-cy" lang="cy">Cymru mewn 3D →</span></a></p>__SEARCHFIELD__</div></header>')
 map_fragment = app_page("map.html", "Map of Wales · History of Wales", f"An interactive map of Welsh history: {len(D.PLACES)} historic places with their stories, the kingdoms of Wales through time, and the history near you.",
                         _mp_hero, "map_section.html", "map.html", "#map")
 # With scripts off, map.html#kingdoms (the home page's Kingdoms card) opened the places map at Caernarfon (audit, 11 Dec 2026,
@@ -8402,13 +8402,14 @@ def main():
         PX.check_missing()  # every page has a picture of its own, never its age's stock picture (src/pictures.py)
     RT.fix(out)  # every "N min" label worked out from the page's own article text at 230 words a minute (src/read_time.py)
     SHORT.check(out)  # every content page at least a five-minute read (src/short_reads.py)
-    import keep_info as KEEP; KEEP.check(out)  # no page loses words, poem lines, quotes, references, citations, pictures or credits against src/page_keep.tsv (src/keep_info.py, Ifan 18 Dec 2026)
+    import keep_info as KEEP; keep_save = KEEP.check(out, defer=True)  # no page loses words, poem lines, quotes, references, citations, pictures or credits against src/page_keep.tsv (src/keep_info.py, Ifan 18 Dec 2026)
     AUDIT.check(out)  # the 5 Dec 2026 audit's checks: A–Z, What's New order, gallery buttons, Welsh 3D notes, quiz, death years, long reads, Cymraeg pairs (src/audit_checks.py)
     import release_checks as RELC; RELC.check(out)  # release checks: search marks, promoted pages in search, structured data, section/map links, castle years, print (src/release_checks.py, 7 Dec 2026)
     import shared_names as SHN; SHN.check(out)  # new links to a person/place name shared by two pages or places stop until confirmed (src/shared_names.py, Ifan 7 Dec 2026)
     TCHK.check(out)  # browser titles: none missing, repeated or cut mid-bracket (src/titlecheck.py)
     SCHK.cache_urls(out)   # a changed script always gets a new ?v= (src/site_checks.py, second 30 Nov 2026 review)
     count_files(out)   # Cloudflare's 20,000-file limit: warn early, stop before an upload would fail
+    keep_save()   # the saved page counts and approvals are written only now, after every check has passed (Ifan, 22 Dec 2026)
     print(f"Built {len(pages)} pages -> {out}")
 
 

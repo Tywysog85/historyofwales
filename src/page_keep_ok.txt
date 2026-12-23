@@ -1,80 +1,34 @@
-# Pages allowed to lose information in the next build (src/keep_info.py, Ifan 18 Dec 2026).
-# Only for a deliberate change: a page moved or merged into another, a wrong reference or picture taken out by the fact-check.
-# One page a line, then why:   en/people/some-page   merged into en/people/other-page
-# The build takes the page's new counts into src/page_keep.tsv and removes its line by itself (commit both files).
-en/people/ffili   fact-check d6-01: repeated Life of Cenydd and Rhosili church lines cut
-cy/pobl/ffili   fact-check d6-01: repeated Life of Cenydd and Rhosili church lines cut
-en/people/ffagan   fact-check d6-01: Gerald quote given twice, in-text copy cut (block quote kept)
-cy/pobl/ffagan   fact-check d6-01: Gerald quote given twice, in-text copy cut (block quote kept)
-en/people/ffinan   fact-check d6-01: repeated Colman, Dromore and Midmar lines cut
-cy/pobl/ffinan   fact-check d6-01: repeated Colman, Dromore and Midmar lines cut
-en/people/george-herbert   fact-check d6-02: repeated daily prayers, nieces and Salisbury lines cut (told again later)
-cy/pobl/george-herbert   fact-check d6-02: repeated daily prayers, nieces and Salisbury lines cut (told again later)
-en/people/frances-hoggan   fact-check d6-02: BMA 1875 sentence given twice, first copy cut
-cy/pobl/frances-hoggan   fact-check d6-02: BMA 1875 sentence given twice, first copy cut
-en/people/dafydd-ap-llywelyn   d3 fact-check read-through: third telling of his birth and Ednyfed cut (PR 1787)
-cy/pobl/dafydd-ap-llywelyn   d3 fact-check read-through: third telling cut (PR 1787)
-en/people/desmond-llewelyn   d4 fact-check read-through: repeats cut (PR 1791)
-cy/pobl/desmond-llewelyn   d4 fact-check read-through: repeats cut (PR 1791)
-en/people/hywel-ab-owain   read-through: cut repeated Lloyd verdict line (fact-check d9-02)
-cy/pobl/hywel-ab-owain   read-through: cut repeated Lloyd verdict line (fact-check d9-02)
-en/people/elen-luyddog   d5-02 read-through: cut repeated Arfon, Sulpicius and sons sentences
-cy/pobl/elen-luyddog   d5-02 read-through: cut repeated Arfon, Sulpicius and sons sentences
-en/people/eleri   d5-02 read-through: cut repeated Iolo/Llancarfan and Philip Leigh lines
-cy/pobl/eleri   d5-02 read-through: cut repeated Iolo/Llancarfan and Philip Leigh lines
-en/people/edward-hughes-kinmel   fact-check d5-01: repeated Dinorben and Michael Hughes intros cut
-cy/pobl/edward-hughes-kinmel   fact-check d5-01: repeated Dinorben and Michael Hughes intros cut
-en/people/lleuddad   fact-check d11-00 read-through: repeated Cilgerran fair and straight-line lines cut
-cy/pobl/lleuddad   fact-check d11-00 read-through: repeated Cilgerran fair and straight-line lines cut
-en/people/llonio   fact-check d11-00 read-through: repeated Llanstephan MS 53 line cut
-cy/pobl/llonio   fact-check d11-00 read-through: repeated Llanstephan MS 53 line cut
-en/people/llwchaiarn   fact-check d11-00 read-through: repeated hind and Saint George lines cut
-cy/pobl/llwchaiarn   fact-check d11-00 read-through: repeated hind and Saint George lines cut
-en/people/llwyd-ap-iwan   fact-check d11-00 read-through: repeated railway/Trelew line cut
-cy/pobl/llwyd-ap-iwan   fact-check d11-00 read-through: repeated railway/Trelew line cut
-en/people/llywelyn-ap-seisyll   fact-check d11-01 read-through: Brut quote repeated in intro and closing Lloyd line cut
-cy/pobl/llywelyn-ap-seisyll   fact-check d11-01 read-through: Brut quote repeated in intro and closing Lloyd line cut
-en/people/lucy-thomas   fact-check d11-01 read-through: intro sentence repeated word for word in 'The Widow Takes Charge' cut
-cy/pobl/lucy-thomas   fact-check d11-01 read-through: intro sentence repeated word for word in 'The Widow Takes Charge' cut
-en/people/maelog   fact-check d11-03 read-through: repeated Pontlotyn and Capel Maelog lines cut
-cy/pobl/maelog   fact-check d11-03 read-through: repeated Pontlotyn and Capel Maelog lines cut
-en/people/malo   fact-check d11-03 read-through: repeated return-to-Aleth lines cut
-cy/pobl/malo   fact-check d11-03 read-through: repeated return-to-Aleth lines cut
-en/people/maredudd-ab-owain   fact-check d11-04 read-through: repeated Gwynedd 986 and 'did again what his grandfather had done' lines cut
-cy/pobl/maredudd-ab-owain   fact-check d11-04 read-through: repeated Gwynedd 986 and 'did again what his grandfather had done' lines cut
-en/people/maredudd-ap-rhys-gryg   fact-check d11-04 read-through: repeated Montgomery 'one exception' line cut
-cy/pobl/maredudd-ap-rhys-gryg   fact-check d11-04 read-through: repeated Montgomery 'one exception' line cut
-en/people/margaret-price   fact-check d11-04 read-through: repeated Kleiber Isolde and Lockhart lines cut
-cy/pobl/margaret-price   fact-check d11-04 read-through: repeated Kleiber Isolde and Lockhart lines cut
-en/people/mark-hughes   fact-check d11-04 read-through: repeated Blackburn sixth, OBE and Chelsea cup lines cut
-cy/pobl/mark-hughes   fact-check d11-04 read-through: repeated Blackburn sixth, OBE and Chelsea cup lines cut
-en/people/mary-dillwyn   fact-check d11-04 read-through: repeated snowman and Fox Talbot lines cut
-cy/pobl/mary-dillwyn   fact-check d11-04 read-through: repeated snowman and Fox Talbot lines cut
-en/people/mary-hopkin   fact-check d11-04 read-through: repeated birth and Cambrian line cut
-cy/pobl/mary-hopkin   fact-check d11-04 read-through: repeated birth and Cambrian line cut
-en/towns/meifod   fact-check d21-05 read-through: repeated Cynddelw 'paradise most fair' quote cut (kept once)
-cy/trefi/meifod   fact-check d21-05 read-through: repeated Cynddelw 'paradwys decaf' quote cut (kept once)
-en/towns/maesteg   fact-check d21-05 read-through: repeated archives, scattered-farms, tramway and Tabor lines trimmed
-cy/trefi/maesteg   fact-check d21-05 read-through: repeated archives, scattered-farms, tramway and Tabor lines trimmed
-en/towns/machynlleth   fact-check d21-05 read-through: repeated 1404 parliament sentence cut (kept in intro)
-cy/trefi/machynlleth   fact-check d21-05 read-through: repeated 1404 parliament sentence cut (kept in intro)
-en/people/gwynog   d9 fact-check read-through: repeated Pennant Gwytherin line cut (PR 1800)
-cy/pobl/gwynog   d9 fact-check read-through: repeat cut (PR 1800)
-en/events/an-english-prince-of-wales   fact-check d23-01 read-through: second never-a-word-of-English quote and repeated 1301 creation line cut
-cy/digwyddiadau/an-english-prince-of-wales   fact-check d23-01 read-through: second never-a-word-of-English quote and repeated 1301 creation line cut
-en/events/copper-bolts-for-the-navy   fact-check d23-04 read-through: repeated largest-mines-in-the-world line cut
-cy/digwyddiadau/copper-bolts-for-the-navy   fact-check d23-04 read-through: repeated largest-mines-in-the-world line cut
-en/events/death-of-saint-david   fact-check d23-05 read-through: repeated Calixtus pilgrimage and Oengus feast lines cut
-cy/digwyddiadau/death-of-saint-david   fact-check d23-05 read-through: repeated Calixtus pilgrimage and Oengus feast lines cut
-en/events/dinorwig-quarry-closes   fact-check d23-05 read-through: repeated 1787 opening, Gilfach Ddu and World Heritage lines cut
-cy/digwyddiadau/dinorwig-quarry-closes   fact-check d23-05 read-through: repeated 1787 opening, Gilfach Ddu and World Heritage lines cut
-en/events/dafydd-ap-gwilym   fact-check d23-05 read-through: repeated Meredydd Evans launch line cut from closing paragraph
-cy/digwyddiadau/dafydd-ap-gwilym   fact-check d23-05 read-through: repeated Meredydd Evans launch line cut from closing paragraph
-en/events/macsen-wledig   fact-check d24-04: wrong Penmachno 'Maximus' line and repeated Eliseg line cut
-cy/digwyddiadau/macsen-wledig   fact-check d24-04: wrong Penmachno 'Maximus' line and repeated Eliseg line cut
-en/events/rebecca-rides   fact-check d25-01 read-through: Bolgoed gate night (6 July 1843) told twice, first telling cut
-cy/digwyddiadau/rebecca-rides   fact-check d25-01 read-through: Bolgoed repeat cut
-en/events/the-aberfan-tribunal-reports   fact-check d25-04 read-through: "terrifying tale of bungling ineptitude" quoted twice, short copy cut (full quote kept)
-cy/digwyddiadau/the-aberfan-tribunal-reports   fact-check d25-04 read-through: repeated quote cut
-en/events/the-annals-of-wales   fact-check d25-04 read-through: Badon cross quote given twice, short copy cut (full 516 quote kept)
-cy/digwyddiadau/the-annals-of-wales   fact-check d25-04 read-through: repeat trimmed
+# Exact approvals for deliberate cuts (src/keep_info.py; Ifan 18 Dec 2026, made exact 22 Dec 2026).
+# Only for a deliberate change: a repeat or a wrong reference taken out by the fact-check, a page moved or merged.
+# One line per page and language:   page | field old->new[, field old->new] | YYYY-MM-DD | why (PR or commit)
+#   en/people/some-page | citations 328->320 | 2026-12-22 | fact-check d3: third telling cut (PR 1787)
+#   en/places/old-page | gone | 2026-12-22 | merged into en/places/new-page
+# Fields: words headings quotes verses references citations pictures credits. An approval lets only those fields of that
+# one page fall, only to the given number, and only against a saved row holding the old number. The build removes it
+# 3 days after its date once no saved row holds the old number. Lines that name only the page allow nothing.
+en/people/william-herbert | citations 443->439 | 2026-12-22 | fact-check d14-d17 read-through (57f16bba, PR 1820): repeats cut; confirmed by the fact-check thread
+cy/pobl/william-herbert | citations 443->439 | 2026-12-22 | fact-check d14-d17 read-through (57f16bba, PR 1820): repeats cut; confirmed by the fact-check thread
+cy/lleoedd/ygaer | citations 165->150 | 2026-12-22 | fact-check d20-d21 read-through (b5954e9a, PR 1827): passages told twice cut; every removed source still cited on the page (fact-check thread)
+cy/lleoedd/yrysgwrn | citations 243->231 | 2026-12-22 | fact-check d20-d21 read-through (b5954e9a, PR 1827): passages told twice cut; every removed source still cited on the page (fact-check thread)
+cy/trefi/abercynon | citations 246->243 | 2026-12-22 | fact-check d20-d21 read-through (b5954e9a, PR 1827): passages told twice cut; every removed source still cited on the page (fact-check thread)
+cy/trefi/aberdulais | citations 349->345 | 2026-12-22 | fact-check d20-d21 read-through (b5954e9a, PR 1827): passages told twice cut; every removed source still cited on the page (fact-check thread)
+cy/trefi/brecon | citations 188->185 | 2026-12-22 | fact-check d20-d21 read-through (b5954e9a, PR 1827): passages told twice cut; every removed source still cited on the page (fact-check thread)
+cy/trefi/caergwrle | citations 211->208 | 2026-12-22 | fact-check d20-d21 read-through (b5954e9a, PR 1827): passages told twice cut; every removed source still cited on the page (fact-check thread)
+cy/trefi/caerleon | citations 210->201 | 2026-12-22 | fact-check d20-d21 read-through (b5954e9a, PR 1827): passages told twice cut; every removed source still cited on the page (fact-check thread)
+cy/trefi/caerwent | citations 167->164 | 2026-12-22 | fact-check d20-d21 read-through (b5954e9a, PR 1827): passages told twice cut; every removed source still cited on the page (fact-check thread)
+cy/trefi/dolgellau | citations 202->199 | 2026-12-22 | fact-check d20-d21 read-through (b5954e9a, PR 1827): passages told twice cut; every removed source still cited on the page (fact-check thread)
+cy/trefi/harlech | citations 292->287 | 2026-12-22 | fact-check d20-d21 (b5954e9a, PR 1827): its Pen Llech line was replaced by main's newer cited text, confirmed by the fact-check thread
+en/places/ygaer | citations 165->150 | 2026-12-22 | fact-check d20-d21 read-through (b5954e9a, PR 1827): passages told twice cut; every removed source still cited on the page (fact-check thread)
+en/places/yrysgwrn | citations 243->231 | 2026-12-22 | fact-check d20-d21 read-through (b5954e9a, PR 1827): passages told twice cut; every removed source still cited on the page (fact-check thread)
+en/towns/abercynon | citations 246->243 | 2026-12-22 | fact-check d20-d21 read-through (b5954e9a, PR 1827): passages told twice cut; every removed source still cited on the page (fact-check thread)
+en/towns/aberdulais | citations 349->345 | 2026-12-22 | fact-check d20-d21 read-through (b5954e9a, PR 1827): passages told twice cut; every removed source still cited on the page (fact-check thread)
+en/towns/brecon | citations 188->185 | 2026-12-22 | fact-check d20-d21 read-through (b5954e9a, PR 1827): passages told twice cut; every removed source still cited on the page (fact-check thread)
+en/towns/caergwrle | citations 211->208 | 2026-12-22 | fact-check d20-d21 read-through (b5954e9a, PR 1827): passages told twice cut; every removed source still cited on the page (fact-check thread)
+en/towns/caerleon | citations 210->201 | 2026-12-22 | fact-check d20-d21 read-through (b5954e9a, PR 1827): passages told twice cut; every removed source still cited on the page (fact-check thread)
+en/towns/caerwent | citations 167->164 | 2026-12-22 | fact-check d20-d21 read-through (b5954e9a, PR 1827): passages told twice cut; every removed source still cited on the page (fact-check thread)
+en/towns/dolgellau | citations 202->199 | 2026-12-22 | fact-check d20-d21 read-through (b5954e9a, PR 1827): passages told twice cut; every removed source still cited on the page (fact-check thread)
+en/towns/harlech | citations 292->287 | 2026-12-22 | fact-check d20-d21 (b5954e9a, PR 1827): its Pen Llech line was replaced by main's newer cited text, confirmed by the fact-check thread
+en/towns/pencader | citations 275->272 | 2026-12-22 | fact-check d22-01 read-through (65941e9a, PR 1834): passage told twice cut; same sources still cited on the page (fact-check thread)
+cy/trefi/pencader | citations 275->272 | 2026-12-22 | fact-check d22-01 read-through (65941e9a, PR 1834): passage told twice cut; same sources still cited on the page (fact-check thread)
+en/towns/st-donats | citations 234->231 | 2026-12-22 | fact-check d22-01 read-through (65941e9a, PR 1834): passage told twice cut; same sources still cited on the page (fact-check thread)
+cy/trefi/st-donats | citations 234->231 | 2026-12-22 | fact-check d22-01 read-through (65941e9a, PR 1834): passage told twice cut; same sources still cited on the page (fact-check thread)
