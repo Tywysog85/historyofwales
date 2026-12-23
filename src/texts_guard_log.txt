@@ -152,3 +152,5 @@
 2026-12-23 iolo-goch-prayers: DWB cite title and dates corrected to the current article: Iolo Goch c. 1325–c. 1400 (biography.wales s14-IOLO-GOC-1320) | accepted: [cites] source pp-iolo-goch-prayers-dwb-iolo dropped or changed
 2026-12-23 tudur-aled-rhoddion: Removed unsourced claim that Gorchestion 1773 was the first printing of most Tudur Aled poems; no cited source says so | accepted: [cites] source pp-tudur-aled-rhoddion-gorch dropped or changed
 2026-12-23 huw-morys-love: second check 23 Dec 2026: DWB (Huw Morys, Gwallter Mechain) does not call Eos Ceiriog 1823 the first collected edition; reading-list note now says a two-volume collection | accepted: [refs] a reading-list entry dropped or changed
+2026-12-23 lewys-glyn-cothi-caio-elfael: second check d33-02: Dolaucothi gold mines were worked again in the 19th and 20th centuries (Cadw/National Trust); Cymraeg note said 'bedwaredd a'r bumed ganrif ar bymtheg' | accepted: [cites] source pp-lgc-ce-cadw dropped or changed
+2026-12-23 lewys-glyn-cothi-caio-elfael: second check d33-02: Dolaucothi 19th/20th centuries; Elfael line restored from main | accepted: 

@@ -2,6 +2,10 @@
 # (Welsh captions: tools/gallery_cy.json; left out: tools/gallery_skip.json).
 # id -> (Commons file name, author, licence, licence link, what it shows EN, CY, width, height)
 GALLERY = {
+ # Monuments of Wales, batch 17: pictures in the text (src/place_long_monuments_33.py), 23 December 2026
+ 'mon-ffynnon-druidion': ('Ffynnon Druidion standing stone - geograph.org.uk - 1018501.jpg', 'ceridwen', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The Ffynnon Druidion standing stone on Pencaer', 'Maen hir Ffynnon Druidion ar Ben-caer', 330, 440),
+ # Monuments of Wales, batch 16: pictures in the text (src/place_long_monuments_31.py), 23 December 2026
+ 'mon-stackpole-quoit': ("The Devil's Quoit, Stackploe - geograph.org.uk - 5187973.jpg", 'Humphrey Bolton', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'One of the three standing stones near Stackpole called the Devil’s Quoits', 'Un o’r tri maen hir ger Ystagbwll a elwir yn Goetanau’r Diafol', 1280, 960),
  # Monuments of Wales, batch 15: pictures in the text (src/place_long_monuments_28.py, _29.py), 23 December 2026
  'mon-garn-wen-row': ('Garn Wen Cromlechs, Goodwick, Pembrokeshire.jpg', 'RobinLeicester', 'CC BY-SA 4.0', 'https://creativecommons.org/licenses/by-sa/4.0', 'The Garn Wen burial chambers in their row on the hill above Goodwick', 'Siambrau claddu Garn Wen yn eu rhes ar y bryn uwchben Wdig', 500, 281),
  'mon-parc-y-llyn': ('Parc-y-Llyn burial chamber - geograph.org.uk - 618664.jpg', 'ceridwen', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The Parc-y-Llyn burial chamber near Wolfscastle', 'Siambr gladdu Parc-y-Llyn ger Cas-blaidd', 500, 375),

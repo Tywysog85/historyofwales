@@ -708,7 +708,7 @@ OTD = [
   "Bu farw Mary Jones yn Mryn-crug. Arweiniodd ei thaith i’r Bala at Gymdeithas y Beibl.", "person-mary-jones.html"),
  ("12-31", None, "custom", "Nos Galan", "Nos Galan",
   "New Year’s Eve. At Mountain Ash the Nos Galan road races honour Guto Nyth Brân, the fastest runner in Welsh tradition.",
-  "Nos Galan. Yn Aberpennar mae rasys Nos Galan yn anrhydeddu Guto Nyth Brân, y rhedwr cyflymaf yn nhraddodiad Cymru.", "symbols.html"),
+  "Nos Galan. Yn Aberpennar mae rasys Nos Galan yn anrhydeddu Guto Nyth Brân, y rhedwr cyflymaf yn nhraddodiad Cymru.", "story-nos-galan-races.html"),
  ("12-31", 1937, "born", "Anthony Hopkins", "Anthony Hopkins",
   "Born in Margam, Port Talbot. He won two Oscars.",
   "Ganed ym Margam, Port Talbot. Enillodd ddau Oscar.", "person-anthony-hopkins.html"),

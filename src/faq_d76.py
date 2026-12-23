@@ -552,9 +552,9 @@ FAQ = {
     ],
     "book-llandeilo.html": [
         ("What are the Llandeilo Gospels?",
-         "The Llandeilo Gospels are a great Latin book of the gospels, written in the style of Lindisfarne about AD 730, with 236 leaves and eight illuminated pages, among them portraits of Saint Mark and Saint Luke and a carpet page of knotwork. Today it is known as the St Chad Gospels, and sometimes the Gospels of Saint Teilo.",
+         "The Llandeilo Gospels are a great Latin book of the gospels, written in the style of Lindisfarne about AD 730, with 236 pages, eight of them illuminated, among them portraits of Saint Mark and Saint Luke and a carpet page of knotwork. Today it is known as the St Chad Gospels, and sometimes the Gospels of Saint Teilo.",
          "Beth yw Efengylau Llandeilo?",
-         "Llyfr efengylau Lladin mawr yw Efengylau Llandeilo, a ysgrifennwyd yn null Lindisfarne tua 730 OC, gyda 236 o ddail ac wyth tudalen addurnedig, yn eu plith bortreadau o Sant Marc a Sant Luc a thudalen garped o glymwaith. Heddiw fe’i gelwir yn Efengylau Sant Chad, ac weithiau’n Efengylau Sant Teilo."),
+         "Llyfr efengylau Lladin mawr yw Efengylau Llandeilo, a ysgrifennwyd yn null Lindisfarne tua 730 OC, gyda 236 o dudalennau, ac wyth ohonynt wedi’u haddurno, yn eu plith bortreadau o Sant Marc a Sant Luc a thudalen garped o glymwaith. Heddiw fe’i gelwir yn Efengylau Sant Chad, ac weithiau’n Efengylau Sant Teilo."),
         ("How did the gospel book come to Llandeilo?",
          "Its first margin note, in Latin, tells how a man called Gelhi bought the book from Cingal for the price of his best horse and gave it ‘to God and to the altar of Saint Teilo’. For about two hundred years from the early ninth century it belonged to the community that Teilo had founded at Llandeilo Fawr.",
          "Sut y daeth y llyfr efengylau i Landeilo?",

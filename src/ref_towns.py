@@ -450,7 +450,7 @@ TOWNS = {
   T("Usk", "Brynbuga", "Welsh: Buga’s hill; English from the river Wysg", "bryn Buga",
     "Roman Burrium. Adam of Usk, chronicler of Glyndŵr’s rising, was born here; Owain’s men fought nearby at Pwll Melyn in 1405.",
     "Burrium Rufeinig. Ganwyd Adda o Frynbuga, croniclydd gwrthryfel Glyndŵr, yma; ymladdodd gwŷr Owain gerllaw ym Mhwll Melyn yn 1405.", ["battles.html"]),
-  T("Raglan", "Rhaglan", "rampart or bank before (rhag + glan)", "rhag + glan",
+  T("Raglan", "Rhaglan", "before the bank (rhag + glan)", "rhag + glan",
     "Raglan Castle was built by William ap Thomas and his son William Herbert, Welsh lords of the 1400s.",
     "Codwyd Castell Rhaglan gan William ap Thomas a’i fab William Herbert, arglwyddi Cymreig yn yr 1400au.", ["place-rhaglan.html"]),
   T("Tintern", "Tyndyrn", "the king’s fortress (din + teyrn)", "din teyrn",
