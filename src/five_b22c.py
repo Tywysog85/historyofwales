@@ -17,7 +17,7 @@ _MW = ("Amgueddfa Cymru – Museum Wales", "Amgueddfa Cymru")
 # ---- Lloyd, volume II ----
 _c("f22c-lloyd2-edwin", ("Lloyd, 1911", "Lloyd, 1911"), "A History of Wales, vol. II, p. 407, note", _LLOYD,
    ("Uchtryd and his brother Owain are said to have been sons of Edwin ap Gronw, of the line of Hywel Dda, ‘an unattested but not an impossible pedigree’; Edwin married Iwerydd, a half-sister of Bleddyn ap Cynfyn, and it has been suggested that he was the freeman of the name who held Coleshill near Flint under the Confessor and in 1086.",
-    "Dywedir mai meibion Edwin ap Gronw, o linach Hywel Dda, oedd Uchtryd a’i frawd Owain, ‘ach heb ei phrofi ond nid amhosibl’; priododd Edwin ag Iwerydd, hanner chwaer Bleddyn ap Cynfyn, ac awgrymwyd mai ef oedd y rhydd-ddeiliad o’r enw a ddaliai Gynsyllt ger y Fflint dan Edward y Cyffeswr ac yn 1086."),
+    "Dywedir mai meibion Edwin ap Gronw, o linach Hywel Dda, oedd Uchtryd a’i frawd Owain, ‘ach heb ei phrofi ond nid amhosibl’; priododd Edwin ag Iwerydd, hanner chwaer Bleddyn ap Cynfyn, ac awgrymwyd mai ef oedd y rhydd-ddeiliad o’r enw a ddaliai Gwnsyllt ger y Fflint dan Edward y Cyffeswr ac yn 1086."),
    _L2)
 _c("f22c-lloyd2-1124", ("Lloyd, 1911", "Lloyd, 1911"), "A History of Wales, vol. II, pp. 467–468", _LLOYD,
    ("Dyffryn Clwyd went the way of Rhos and Rhufoniog in 1124 and was joined to Gwynedd; so ended the house of Edwin of Tegeingl as a ruling dynasty, which had used its place in the border lands between Gwynedd and Powys to set one neighbour against the other, and ‘between the upper and the nether millstone, it had been ground to powder’. In 1132 Cadwallon, pressing east, was brought to a stand in Nanheudwy near Llangollen and fell fighting an army from Powys; but the work had been done that would make Owain the most powerful of the Welsh princes.",
@@ -191,7 +191,7 @@ ADD["battle:clwyd1118"] = dict(
     cy=[
         "## Tŷ Edwin",
         "Deuai meibion Owain ab Edwin, a giliodd ym Maes Maen Cymro, o hen deulu o’r gororau. Rhydd Lloyd eu llinach: dywedid mai meibion Edwin ap Gronw oedd Owain a’i frawd Uchtryd, ac olrheinid eu hach yn ôl at Hywel Dda, ‘ach heb ei phrofi ond nid amhosibl’, yng ngeiriau gofalus Lloyd.[[cite:f22c-lloyd2-edwin]]",
-        "Roedd Edwin wedi priodi ag Iwerydd, hanner chwaer Bleddyn ap Cynfyn, felly roedd y teulu’n perthyn o waed i frenhinoedd Powys, fel yr oedd yn perthyn i Wynedd drwy Angharad, gwraig Gruffudd ap Cynan. Awgrymwyd hyd yn oed mai Edwin oedd y rhydd-ddeiliad o’r enw a ddaliai Gynsyllt, ger y Fflint, dan Edward y Cyffeswr ac a’i daliai o hyd yn 1086.[[cite:f22c-lloyd2-edwin]]",
+        "Roedd Edwin wedi priodi ag Iwerydd, hanner chwaer Bleddyn ap Cynfyn, felly roedd y teulu’n perthyn o waed i frenhinoedd Powys, fel yr oedd yn perthyn i Wynedd drwy Angharad, gwraig Gruffudd ap Cynan. Awgrymwyd hyd yn oed mai Edwin oedd y rhydd-ddeiliad o’r enw a ddaliai Gwnsyllt, ger y Fflint, dan Edward y Cyffeswr ac a’i daliai o hyd yn 1086.[[cite:f22c-lloyd2-edwin]]",
         "## Diwedd llinach",
         "Chwe blynedd wedi’r frwydr, daeth hanes tŷ Edwin i ben. Yn 1124 aeth Dyffryn Clwyd ffordd Rhos a Rhufoniog a’i uno â Gwynedd, a chyda hynny, medd Lloyd, daeth tŷ Edwin o Degeingl i ben fel llinach o reolwyr.[[cite:f22c-lloyd2-1124]]",
         "Roedd wedi ceisio defnyddio’i le yn y gororau rhwng Gwynedd a Phowys, gan osod y naill gymydog cryf yn erbyn y llall. Yn y diwedd, yng ngeiriau Lloyd, ‘rhwng y maen uchaf a’r maen isaf, fe’i malwyd yn llwch.’[[cite:f22c-lloyd2-1124]]",
@@ -203,7 +203,7 @@ ADD["battle:clwyd1118"] = dict(
         "Daliodd hyd yn oed y croniclydd Seisnig Matthew Paris y Cymry yn esiampl fonheddig y flwyddyn honno, yn ymladd dros gyfreithiau a rhyddid eu cyndadau.[[cite:f22c-lloyd2-1256]]",
         "## Rhwng Conwy a Dyfrdwy",
         "Pan wnaeth Llywelyn heddwch yn Aberconwy ym mis Tachwedd 1277, y golled galetaf oedd yr un Berfeddwlad honno rhwng Conwy a Dyfrdwy, ‘na adawodd yr un rheolwr cryf ar Wynedd iddi lithro erioed, ac a ddaliodd ef o ddechrau ei yrfa fuddugoliaethus’.[[cite:f22c-lloyd2-1277]]",
-        "Mae’r geiriau hynny’n mynd â’r hanes yn ôl i Faes Maen Cymro. Enillodd Hywel ab Ithel a gwŷr Powys y maes yno, ond aeth y cantrefi rhwng yr afonydd i Wynedd, ac o Owain Gwynedd hyd Lywelyn ap Gruffudd eu cryfaf o reolwyr a’u daliodd. Saif y maes ger y Rhewl ar ddechrau’r hanes hir hwnnw.[[cite:b3f-lloyd-1118,f22c-lloyd2-1277]]",
+        "Mae’r geiriau hynny’n mynd â’r hanes yn ôl i Faes Maen Cymro. Enillodd Hywel ab Ithel a gwŷr Powys y maes yno, ond aeth y cantrefi rhwng yr afonydd i Wynedd, ac o Owain Gwynedd hyd Lywelyn ap Gruffudd rheolwyr cryfaf Gwynedd a’u daliodd. Saif y maes ger y Rhewl ar ddechrau’r hanes hir hwnnw.[[cite:b3f-lloyd-1118,f22c-lloyd2-1277]]",
     ],
 )
 

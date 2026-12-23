@@ -835,7 +835,7 @@ ADD["battle:aberllech"] = dict(
     en=[
         "## The Year Before",
         "The rising in Brycheiniog came at the height of a war that had spread across Wales. In 1095 the Cymry took the border castle of Montgomery, and that deed of daring convinced William Rufus that he must throw the power of the crown into the struggle.[[cite:f14b-lloyd2-1095]]",
-        "His army entered North Wales in October in great strength, in several columns moving along different roads towards Snowdon, with woodcutters going ahead to clear the thickets that gave cover to the Cymry. About 1 November the whole force gathered at Mur y Castell in northern Ardudwy.[[cite:f14b-lloyd2-1095]]",
+        "His army entered North Wales in October in great strength, in several columns moving along different roads towards Eryri, with woodcutters going ahead to clear the thickets that gave cover to the Cymry. About 1 November the whole force gathered at Mur y Castell in northern Ardudwy.[[cite:f14b-lloyd2-1095]]",
         "But the Cymry had left their homesteads before it, carrying their cattle and goods to safety in Môn and Eryri, and now they wore the invaders down with ambush after ambush. Rufus went back to Chester without having checked the storm at all, and through 1096 the tide of revolt ran high.[[cite:f14b-lloyd2-1095]]",
         "Lloyd thought that both of the French armies of 1096, the one cut down in Gwent at Gelli Carnant and the one routed at Aber Llech, had marched out of Glamorgan, an inference, he wrote, that fits well with the facts. The name of the first battlefield has come down in so many forms, Cellidarnant, Kellitaruant and Kelli carnant among them, that the spot is hard to fix.[[cite:f14b-lloyd2-1095]]",
         "## The Siege of Pembroke",

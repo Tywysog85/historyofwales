@@ -187,7 +187,7 @@ ADD["battle:waterloo1815"] = dict(
         "Cafodd pob dyn ei gyfran o arian gwobr Waterloo a chipio Paris: £433 2s. 4c. i bob swyddog maes, £90 7s. 3c. i gapten, £19 4s. 4c. i ringyll, a £2 11s. 4c. i bob dyn yn y rhengoedd.[[cite:f27c-rwf1-1815]]",
         "## Byddin y meddiant",
         "Ar 24 Gorffennaf adolygwyd byddin feddiannu’r cynghreiriaid gan Ymerawdwr Rwsia. Pan benderfynodd y llywodraeth adael 30,000 o filwyr Prydeinig yn Ffrainc, dewisodd y Rhaglyw Dywysog y 23ain yn un o’r catrodau i aros. Ar 9 Tachwedd roedd y gatrawd yn 671 o gryfder, ac ar 24 Tachwedd daeth set newydd o faneri allan iddi o’r depo. Rhoddwyd hi mewn brigâd gyda’r 7fed a’r 43ain dan Syr James Kempt, yn 1af Adran Syr Lowry Cole.[[cite:f27c-rwf1-1815]]",
-        "Gartref cadwodd cwmni’r depo wreiddiau’r gatrawd yn fyw, gyda phartïon recriwtio yn Dudley, Lerpwl a Wrecsam, yn Sir Ddinbych a anfonasai ddeugain o’i milwyr Waterloo i’r 23ain.[[cite:f27c-rwf1-1815]][[cite:b3k-wat-museum]] Daeth y dynion a safodd mewn sgwâr drwy’r prynhawn hir hwnnw adref yn ‘Waterloo men’, a dywedai’r enw ar eu baner wrth bob recriwt newydd beth a wnaethai’r Cymry Brenhinol.",
+        "Gartref cadwodd cwmni’r depo wreiddiau’r gatrawd yn fyw, gyda phartïon recriwtio yn Dudley, Lerpwl a Wrecsam, yn Sir Ddinbych a anfonasai ddeugain o’i milwyr Waterloo i’r 23ain.[[cite:f27c-rwf1-1815]][[cite:b3k-wat-museum]] Daeth y dynion a safodd mewn sgwâr drwy’r prynhawn hir hwnnw adref yn ‘wŷr Waterloo’, a dywedai’r enw ar eu baner wrth bob recriwt newydd beth a wnaethai’r Cymry Brenhinol.",
     ],
 )
 

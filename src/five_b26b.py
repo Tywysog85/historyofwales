@@ -378,7 +378,7 @@ ADD["battle:brussels1944"] = dict(
         "The people of Brussels found their own way to remember the Welsh. The Manneken Pis, the little bronze boy who is the city’s best-loved statue, has had a Welsh Guards uniform since 29 July 1945.[[cite:ww-forces-brussels]]",
         "## The Regiment After the War",
         "The regiment that freed Brussels went on serving across the world. After 1945 the 1st Battalion served in Palestine, Germany, Egypt, Aden and Cyprus. In 1982 the regiment reached the Falklands on board RFA Sir Galahad, which was attacked at Bluff Cove on 8 June, and thirty-two Welsh Guardsmen were killed; the regiment went on to play a full part in retaking the islands. It later served in Bosnia, Iraq and Afghanistan, and in May 2010 it was the first British unit to march through Moscow, at the parade for the sixty-fifth anniversary of VE Day.[[cite:f21c-nam-wg]]",
-        "The regiment’s own history still calls the drive of 3 September 1944 ‘an armoured dash unequalled for speed in this or any other war’, and when its band marches through the Grand Place, Belgium keeps its word that it will always remember Wales.[[cite:b3m-wg-history,b3m-nation-brussels]]",
+        "Eighty years on, the drive of 3 September 1944 is still remembered in Brussels, and each time the band of the Welsh Guards marches into the Grand Place, Belgium keeps its word that it will never forget Wales.[[cite:b3m-wg-history,b3m-nation-brussels]]",
     ],
     cy=[
         "## Catrawd a godwyd mewn wythnos",
@@ -389,8 +389,8 @@ ADD["battle:brussels1944"] = dict(
         "## Y cerflun bach yng ngwisg y Gwarchodlu Cymreig",
         "Cafodd pobl Brwsel eu ffordd eu hunain o gofio’r Cymry. Mae gan y Manneken Pis, y bachgen bach efydd sy’n hoff gerflun y ddinas, wisg y Gwarchodlu Cymreig ers 29 Gorffennaf 1945.[[cite:ww-forces-brussels]]",
         "## Y gatrawd wedi’r rhyfel",
-        "Aeth y gatrawd a ryddhaodd Frwsel ymlaen i wasanaethu ar draws y byd. Wedi 1945 gwasanaethodd y Bataliwn 1af ym Mhalesteina, yr Almaen, yr Aifft, Aden a Chyprus. Yn 1982 cyrhaeddodd y gatrawd ynysoedd y Falklands ar fwrdd RFA Sir Galahad, yr ymosodwyd arni yn Bluff Cove ar 8 Mehefin, a lladdwyd deuddeg ar hugain o’r Gwarchodlu Cymreig; aeth y gatrawd ymlaen i chwarae rhan lawn yn adennill yr ynysoedd. Gwasanaethodd wedyn yn Bosnia, Irac ac Affganistan, ac ym mis Mai 2010 hi oedd yr uned Brydeinig gyntaf i orymdeithio drwy Moscow, yn y parêd i nodi pen-blwydd Diwrnod VE yn bump a thrigain.[[cite:f21c-nam-wg]]",
-        "Mae hanes y gatrawd ei hun yn dal i alw rhuthr 3 Medi 1944 yn rhuthr arfog heb ei ail am gyflymder yn y rhyfel hwn nac unrhyw ryfel arall, a phan orymdeithia ei band drwy’r Grand Place, mae Gwlad Belg yn cadw ei gair y bydd yn cofio Cymru bob amser.[[cite:b3m-wg-history,b3m-nation-brussels]]",
+        "Aeth y gatrawd a ryddhaodd Frwsel ymlaen i wasanaethu ar draws y byd. Wedi 1945 gwasanaethodd y Bataliwn 1af ym Mhalesteina, yr Almaen, yr Aifft, Aden a Chyprus. Yn 1982 cyrhaeddodd y gatrawd ynysoedd y Falklands ar fwrdd RFA Sir Galahad, yr ymosodwyd arni yn Bluff Cove ar 8 Mehefin, a lladdwyd deuddeg ar hugain o’r Gwarchodlu Cymreig; aeth y gatrawd ymlaen i chwarae rhan lawn yn adennill yr ynysoedd. Gwasanaethodd wedyn yn Bosnia, Irac ac Affganistan, ac ym mis Mai 2010 hi oedd yr uned Brydeinig gyntaf i orymdeithio drwy Foscow, yn y parêd i nodi pen-blwydd Diwrnod VE yn bump a thrigain.[[cite:f21c-nam-wg]]",
+        "Wythdeg mlynedd yn ddiweddarach, mae rhuthr 3 Medi 1944 yn dal yn fyw yng nghof Brwsel, a phob tro y gorymdeithia band y Gwarchodlu Cymreig i’r Grand Place, mae Gwlad Belg yn cadw ei gair na fydd byth yn anghofio Cymru.[[cite:b3m-wg-history,b3m-nation-brussels]]",
     ],
 )
 

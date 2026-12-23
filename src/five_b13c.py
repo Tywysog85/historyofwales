@@ -349,7 +349,7 @@ ADD["legend:llynyfan"] = dict(
     ],
     cy=[
         "## Wedi’i chodi ym Myddfai",
-        "Codwyd y fersiwn lawnaf o stori’r foneddiges yn 1841 gan William Rees o’r Tonn, ger Llanymddyfri, gan dri hen berson o blwyf Myddfai, a’i hargraffu’n rhagair i Meddygon Myddvai yn 1861.[[cite:g30-james-myddfai]]",
+        "Codwyd y fersiwn lawnaf o stori’r foneddiges yn 1841 gan William Rees o’r Tonn, ger Llanymddyfri, oddi wrth dri hen berson o blwyf Myddfai, a’i hargraffu’n rhagair i Meddygon Myddvai yn 1861.[[cite:g30-james-myddfai]]",
         "Rhoddai’r llyfr a’i dilynai feddygaeth Rhiwallon a’i feibion, meddygon i Rys Gryg tua chanol y drydedd ganrif ar ddeg, o hen lawysgrifau yng Ngholeg Iesu, Rhydychen, yn Llanofer ac yn y Tonn, gyda chyfieithiad Saesneg wrth ochr y Gymraeg.[[cite:g44-wellcome-myddfai]]",
         "## Meddyg llys y brenin",
         "Cyn cyrraedd y meddyginiaethau, mae llyfr 1861 yn gosod allan hen le’r meddyg yng nghyfraith Cymru. Meddyg y llys oedd deuddegfed swyddog y llys. Daliai ei dir yn rhydd a chadwai ei farch yn barod iddo; deuai ei ddillad lliain gan y frenhines a’i ddillad gwlân gan y brenin; ac roedd ei sedd yn y neuadd wrth fôn y golofn y byddai’r brenin ei hun yn eistedd yn ei hymyl.[[cite:f13c-mydd-1861]]",

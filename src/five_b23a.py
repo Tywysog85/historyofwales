@@ -1309,7 +1309,7 @@ ADD["legend:lludd"] = dict(
         "away with in his own country, and a dispute arose between the brothers, which Geoffrey leaves to Gildas to tell.[[cite:f23a-geoff-troy]]",
         "## Cassibelaunus and the Sons of Lud",
         "When Lud died, his sons Androgeus and Tenvantius were too young to rule, so their uncle Cassibelaunus was raised to "
-        "the throne in their place. As soon as he was crowned, Geoffrey says, his bounty and prowess were spoken of even in far-off kingdoms. His bounty and prowess were so great that the kingship of the whole realm fell to him. "
+        "the throne in their place. As soon as he was crowned, Geoffrey says, his bounty and prowess were spoken of even in far-off kingdoms, and they were so great that the kingship of the whole realm fell to him. "
         "But he did not leave his nephews without lands: he gave Androgeus the city of Trinovantum with the duchy of Kent, "
         "and Tenvantius the duchy of Cornwall, and held them and all the princes of the island under his own crown.[[cite:f23a-geoff-lud]]",
         "It was this Cassibelaunus, Geoffrey reminds his readers, who fought with Julius Caesar. So the line of Beli ran on "
@@ -1339,7 +1339,7 @@ ADD["legend:lludd"] = dict(
         "ei hun, a chododd anghydfod rhwng y brodyr, y mae Sieffre yn ei adael i Gildas ei adrodd.[[cite:f23a-geoff-troy]]",
         "## Cassibelaunus a meibion Lud",
         "Pan fu farw Lud, roedd ei feibion Androgeus a Tenvantius yn rhy ifanc i deyrnasu, felly codwyd eu hewythr "
-        "Cassibelaunus i’r orsedd yn eu lle. Cyn gynted ag y coronwyd ef, medd Sieffre, soniwyd am ei haelioni a’i wrhydri hyd yn oed mewn teyrnasoedd pell. Cymaint oedd ei haelioni a’i wrhydri nes i frenhiniaeth yr holl deyrnas ddod "
+        "Cassibelaunus i’r orsedd yn eu lle. Cyn gynted ag y coronwyd ef, medd Sieffre, soniwyd am ei haelioni a’i wrhydri hyd yn oed mewn teyrnasoedd pell, a chymaint oeddent nes i frenhiniaeth yr holl deyrnas ddod "
         "iddo. Ond ni adawodd ei neiaint heb diroedd: rhoes i Androgeus ddinas Trinovantum gyda dugiaeth Caint, ac i Tenvantius "
         "ddugiaeth Cernyw, a’u dal hwy a holl dywysogion yr ynys dan ei goron ei hun.[[cite:f23a-geoff-lud]]",
         "Y Cassibelaunus hwn, medd Sieffre wrth ei ddarllenwyr, a ymladdodd â Iŵl Cesar. Felly rhedodd llinach Beli o’r brenin "

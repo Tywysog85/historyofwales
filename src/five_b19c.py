@@ -1529,7 +1529,7 @@ ADD["battle:ladysmith1900"] = dict(
         "## Seibiant yn Modder Spruit",
         "Wedi’r rhyddhau, daeth brigâd Hart a Ffiwsilwyr Barton yn 10fed Adran dan Syr Archibald Hunter, ac ar 12 Mawrth "
         "gorymdeithiodd Brigâd y Ffiwsilwyr allan i wersylla yn Modder Spruit. Roedd yn faes gwersylla ardderchog, ac yno "
-        "gwnaed y bataliwn yn gryf eto. Ar 15 Mawrth cyrhaeddodd cant o filwyr wrth gefn o adref, a chyda hwy’r Cwmni "
+        "gwnaed y bataliwn yn gryf eto. Ar 15 Mawrth cyrhaeddodd cant o filwyr wrth gefn o gartref, a chyda hwy’r Cwmni "
         "Gwirfoddol, 114 o ddynion o bob rheng dan y Capten Keene a’r Is-gapteiniaid Jones, Parry a Bamford. Cyfrifai’r "
         "bataliwn bellach 31 swyddog a 1,200 o ddynion.[[cite:f19c-rwf2-1900]]",
         "Ar 25 Mawrth ailymunodd gafr y gatrawd â’r bataliwn i wasanaethu. Ond roedd y Tugela wedi gadael gelyn cudd ar ei ôl. "

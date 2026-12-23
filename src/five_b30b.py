@@ -572,7 +572,7 @@ ADD["place:pennantmelangell"] = dict(
     ],
     cy=[
         "## Merch Ethni",
-        "Mae’r hen achau Cymreig yn adrodd ei geni yn wahanol i’r Fuchedd Ladin. Mae Bonedd y Saint yn gwneud Melangell yn ferch i Rhicwlff ap Tudwal Tudclyd ac i Ethni Wyddeles.[[cite:lg3-wcd-melangell]]",
+        "Mae’r hen achau Cymreig yn adrodd ei geni yn wahanol i’r Fuchedd Ladin. Mae Bonedd y Saint yn gwneud Melangell yn ferch i Ricwlff ap Tudwal Tudclyd ac i Ethni Wyddeles.[[cite:lg3-wcd-melangell]]",
         "Rhoddir ei gŵyl ar wahanol ddyddiau, ond tybiai Bartrum mai 27 Mai yw’r mwyaf tebygol, ac mae’r Fuchedd Ladin sy’n ei galw’n Monacella wedi goroesi mewn sawl copi, pob un yn ddiweddar.[[cite:lg3-wcd-melangell]] Rhoddir yr un enw, Ethni Wyddeles, ym Muchedd Gymraeg Collen o Langollen i fam Collen.[[cite:sp-collen-lbs]]",
         "## Cell y bedd",
         "Mae gan ei bedd adeilad bychan iddo’i hun. Yn 1751 codwyd Cell-y-bedd yn lle’r hen apse, a gosodwyd y llechfaen fawr ddi-nadd sydd yn ôl traddodiad yn nodi bedd Melangell mewn llawr cobls uwchben bedd ag ymyl o gerrig.[[cite:lg3-cpat-melangell]]",
