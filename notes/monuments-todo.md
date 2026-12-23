@@ -73,13 +73,13 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 - [x] Plas Newydd Burial Chambers (Llanddaniel Fab; Chambered Tomb; SAM AN005; 53.20379,-4.21789) [A] /en/places/bryn-yr-hen-bobl-and-the-tombs-of-plas-newydd (shared page)
 
 ### Monmouthshire
-- [ ] Gaer-Llwyd Burial Chamber (Shirenewton; Chambered Tomb; SAM MM013; 51.66666,-2.80006) [A]
-- [ ] Heston Brake Long Barrow (Portskewett; Long Barrow; SAM MM018; 51.59456,-2.71546) [A]
-- [ ] Long Barrow and Round Barrow at Thornwell Farm (Chepstow; Chambered long barrow; SAM MM206; 51.62208,-2.66621) [A]
+- [x] Gaer-Llwyd Burial Chamber (Shirenewton; Chambered Tomb; SAM MM013; 51.66666,-2.80006) [A] /en/places/gaer-llwyd-burial-chamber
+- [x] Heston Brake Long Barrow (Portskewett; Long Barrow; SAM MM018; 51.59456,-2.71546) [A] /en/places/heston-brake-and-thornwell-long-barrows (shared page)
+- [x] Long Barrow and Round Barrow at Thornwell Farm (Chepstow; Chambered long barrow; SAM MM206; 51.62208,-2.66621) [A] /en/places/heston-brake-and-thornwell-long-barrows (shared page)
 
 ### Neath Port Talbot
-- [ ] Burial Chamber Nr Carn Llechart (Pontardawe; Chambered Tomb; SAM GM480; 51.73990,-3.88902) [A]
-- [ ] Burial Chamber at Pen-yr-Alltwen (Cilybebyll; Chambered Tomb; SAM GM514; 51.71415,-3.83749) [A]
+- [x] Burial Chamber Nr Carn Llechart (Pontardawe; Chambered Tomb; SAM GM480; 51.73990,-3.88902) [A] /en/places/carn-llechart-and-pen-yr-alltwen (shared page)
+- [x] Burial Chamber at Pen-yr-Alltwen (Cilybebyll; Chambered Tomb; SAM GM514; 51.71415,-3.83749) [A] /en/places/carn-llechart-and-pen-yr-alltwen (shared page)
 
 ### Newport
 - [ ] Gwern y Cleppa Burial Chamber (Coedkernew; Chambered long barrow; SAM MM022; 51.55969,-3.04520) [A]

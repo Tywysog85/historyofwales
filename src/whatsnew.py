@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-23", "Gaer Llwyd, Heston Brake and the Tombs Above the Tawe", "Gaer Llwyd, Heston Brake a Beddrodau uwchben Tawe",
+     "More Monuments of Wales: the Gaer Llwyd burial chamber in Gwent, the long barrows of Heston Brake and Thornwell by the Severn, and the great tombs of Carn Llechart and Pen-yr-Alltwen above the Tawe.",
+     "Rhagor o Henebion Cymru: siambr gladdu Gaer Llwyd yng Ngwent, hirgrugau Heston Brake a Thornwell ger Hafren, a beddrodau mawr Carn Llechart a Phen-yr-Alltwen uwchben Tawe.",
+     "place-gaer-llwyd-burial-chamber.html"),
     ("2026-12-23", "Hwylfa’r Ceirw and the Standing Stones of Eifionydd and East Anglesey", "Hwylfa’r Ceirw a Meini Hirion Eifionydd a Dwyrain Môn",
      "More Monuments of Wales: the stone rows of Hwylfa’r Ceirw on the Great Orme, Graianog and the standing stones of Tyddyn Mawr and Fach-goch, and the long stones of Llanddyfnan, Hirdre-Faig, Llanddona, Ty-Wyn and Plas Bodafon.",
      "Rhagor o Henebion Cymru: rhesi meini Hwylfa’r Ceirw ar y Gogarth, Graianog a meini hirion Tyddyn Mawr a Fach-goch, a meini hirion Llanddyfnan, Hirdre-Faig, Llanddona, Ty-Wyn a Phlas Bodafon.",
