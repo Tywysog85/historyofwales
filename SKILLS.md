@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Many pages in one day without breaking builds** (22–23 Dec 2026, Arch Camb day runs): helpers write into `/home/user/bN/` outside the repo (import check with `PYTHONPATH=/home/user/bN:src`), so a running build never picks up half-made pages; copy into `src/` only before the next build. Fetch named new pictures without a build: `python3 -c "import sys;sys.path.insert(0,'tools');import fetch_photos as f;f.wanted=lambda:['File.jpg'];f.main()"` (retry later on 429). If a full build is killed (exit 137), add swap first: `fallocate -l 10G /swapfile && chmod 600 /swapfile && mkswap /swapfile && swapon /swapfile`. A build that runs past midnight fails the "On this day" check: just build again.
 - **House names everywhere (22 Dec 2026 audit):** `src/house_names.py` runs after the sources are drawn: "north/south Wales" in lower case in notes, quotations and Google's hidden labels, and Eryri/Yr Wyddfa in the notes listed in `NOTES` (own words only, never inside quotes).
 - **Two buttons with one name:** `src/link_labels.py` adds "(town)", "(long read)" and so on when a button row has the same name twice for two pages; the build prints any pair it has no label for.
 - **Wrong person linked in a long read:** `STORY`, `PARA`, `ALSO` and `NOT_AFTER` in `src/mentions.py` settle one name in one story; `_NOT_THIS_PERSON` in `build.py` does the same for the "Meet a person" card.
