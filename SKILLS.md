@@ -82,6 +82,8 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ## New skills
 - **Geograph search without a key (23 Dec 2026):** `syndicator.php` now answers "API Key Required. Grace Quota Exhausted"; use `https://api.geograph.org.uk/api-facetql.php?select=id,title,realname,wgs84_lat,wgs84_long&match=<place>` (lat/long come back in radians), then `api/photo/<id>/?output=json` for details. The Geograph web pages show a security check to curl from the cloud, so check photos by eye.
 
+- **Sycharth swap, 23 Dec evening** (138 MB, 7 parts): `recon_test_copy.py` and `recon_poster.js` now work on his viewer unaided. Before a swap, list his `name/label/text` strings and map words against `tools/recon_cy/<id>.json`; open the test copy with `?cy#cy` to read the Welsh notes, map and gate button.
+
 - **Checker cut a line, build says "source X gone"** (23 Dec 2026): when a second check removes the only sentence citing an old key, add that key to another sentence the same source backs (e.g. `b3b-wcd-cyngen` on Nest marrying Merfyn) instead of an approval line.
 Added 22–23 Dec (full text archive lines 3793–3858):
 - Guards (`python3 tools/test_source_checks.py`, `tools/test_publish_checks.py`): one source name = one source (`src/source_checks.py`); event addresses fixed in `src/event_addresses.tsv`; a top-up for a woven page must be woven in (`src/five.py woven …`, `src/woven_topups.tsv`); In Brief places need `src/place_country.tsv`; multi-volume books `VOLUMES` (`src/booklinks.py`); future What's New lines wait (`WAITING`).
