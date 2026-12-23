@@ -2869,6 +2869,11 @@ cy/testunau/benfras-marwnad-gruffudd	s432a4384 sd778093e sdaaf14e3 se84b2e5e
 cy/testunau/benfras-marwnad-gruffudd-ab-ednyfed	s0fe20520 s2838fb73 s432a4384 s779ff660 s7de5c59b s98c3c9d2 sd1ca1dac sdaaf14e3 se3838aed se84b2e5e
 cy/testunau/benfras-marwnad-llywelyn	s3fa137c7 s432a4384 s4b6e6a9e s9e9494af sd778093e sdaaf14e3 se84b2e5e
 cy/testunau/benfras-marwnad-tri	s432a4384 s4b6e6a9e s7022d8cd s95a88e2d s99cc1cc4 sb005b0dc scc4a2172 sd778093e sda20fa81 sdaaf14e3 sdc83ad85 se3838aed se84b2e5e
+cy/testunau/benfras-marwnad-dafydd	p85d0eabc s171e8bf7 s187fa585 s28bba840 s32e967d6 s432a4384 s4c8e1f16 s7aa9d219 s8a1f6687 s8a646f55 sb4f91bc7 scc4a2172 sd778093e sdaaf14e3 sdbcdea17 se3838aed se84b2e5e sfd85bf13 sff3c20d5
+cy/testunau/benfras-marwnad-gruffudd	s432a4384 sd778093e sdaaf14e3 se84b2e5e
+cy/testunau/benfras-marwnad-gruffudd-ab-ednyfed	s0fe20520 s2838fb73 s432a4384 s779ff660 s7de5c59b s98c3c9d2 sd1ca1dac sdaaf14e3 se3838aed se84b2e5e
+cy/testunau/benfras-marwnad-llywelyn	s3fa137c7 s432a4384 s4b6e6a9e s9e9494af sd778093e sdaaf14e3 se84b2e5e
+cy/testunau/benfras-marwnad-tri	s432a4384 s4b6e6a9e s7022d8cd s95a88e2d s99cc1cc4 sb005b0dc scc4a2172 sd778093e sda20fa81 sdaaf14e3 sdc83ad85 se3838aed se84b2e5e
 cy/testunau/benfras-cynnydd-llywelyn	s432a4384 sb005b0dc sd778093e sdaaf14e3 se84b2e5e
 cy/testunau/benfras-englynion-angau	s18fb8ed5 s28c865ad s2a495916 s3ef63542 s4037c6b3 s432a4384 s4c94d8a6 s56c41dc5 s5acbb2f0 s5ce168fc s84955881 s8bed9a5e s8e54c47a s93979606 s956b2c08 sb70207c7 sb89cc126 sbb310c11 sd1ca1dac sdaaf14e3 se3838aed se834b4f4 se84b2e5e
 cy/testunau/benfras-gwr-a-wnaeth	s240a8d6b s28c865ad s432a4384 s43af59d7 s4e9a04d1 s84a648d2 s86d63679 s9e9494af sc404a519 sce09595d sd778093e sdaaf14e3 sdaf52332 sdc708ca9 se84b2e5e
@@ -3017,13 +3022,13 @@ cy/testunau/einion-ap-gwgon-llywelyn	s432a4384 s9e9494af sce09595d sd778093e se8
 cy/testunau/einion-ap-madog-gruffudd	s432a4384 sd778093e se84b2e5e
 cy/testunau/einion-gwalchmai-adef-nef	s432a4384 se84b2e5e
 cy/testunau/einion-gwalchmai-duw-dewin	s432a4384 se84b2e5e
-cy/testunau/einion-gwalchmai-llywelyn	s432a4384 s9e9494af sd778093e se84b2e5e
+cy/testunau/einion-gwalchmai-llywelyn	s1dcd0d18 s2f888e02 s32142412 s3ac86a33 s432a4384 s4b6e6a9e s5cd2f7e1 s60f5481d s73d5a764 s956b2c08 s9d71cccd s9e9494af saeff9abb sc5eace21 sc840a137 sd778093e se6cd41af se84b2e5e sebf330c2 sf5ce4565
 cy/testunau/einion-gwalchmai-marwnad-nest	s432a4384 sce09595d se84b2e5e
 cy/testunau/einion-gwalchmai-peryf-nef	s432a4384 se84b2e5e
 cy/testunau/einion-wan-dadolwch-dafydd	s28bba840 s432a4384 sd778093e se84b2e5e
 cy/testunau/einion-wan-gruffudd	s432a4384 sd778093e se84b2e5e
 cy/testunau/einion-wan-llywelyn	s432a4384 s9e9494af sd778093e se84b2e5e
-cy/testunau/einion-wan-madog	s432a4384 sd778093e se84b2e5e
+cy/testunau/einion-wan-madog	s02918a1f s26db1f43 s432a4384 s4f4d9e28 s8bcf4ee2 s92e88da2 s934e46c0 s9d71cccd sa4e1f881 sd778093e se84b2e5e sebf330c2 sec501db4 sf82252be sf94d02a0
 cy/testunau/einion-wan-marwnad-llywelyn	s432a4384 s9e9494af sd778093e se84b2e5e
 cy/testunau/einion-wan-marwnad-madog	s432a4384 sd778093e se84b2e5e
 cy/testunau/eiri	s16e2d8c0 s263a1d26 s370f8c7c s7ab9b4ec s927835f1 sb1e84309 sd329754c sd76a4d43 sdf0f4a7e se3d81382 sf4dc2aa2
@@ -3086,7 +3091,7 @@ cy/testunau/gwawd-lludd-y-mawr	s0797223e s1bb9cf14 s20bc9d0c scd38dd15 se5103ca5
 cy/testunau/gwelygorddau-powys	s050aa1ea s0e29bf73 s10ce8820 s36096c9b s426da175 s432a4384 s5341c1d9 s5742c4e2 s5d205e6e s8e5df8c7 sc261b093 se2242d7c se84b2e5e sed11df8e sf5ce4565
 cy/testunau/gwernen-englynion	s432a4384 se84b2e5e
 cy/testunau/gwerth-gwyllt-a-dof	s1de856d2 s24fd49ef s30647ec5 s53b46fa5 s7eb53756 sa590115b sa882b71b sb6625b8a se8df1b04
-cy/testunau/gwgon-brydydd-llywelyn	s432a4384 s9e9494af sd778093e se84b2e5e
+cy/testunau/gwgon-brydydd-llywelyn	s2f888e02 s32142412 s3ac86a33 s432a4384 s4b6e6a9e s956b2c08 s9d71cccd s9e9494af sd778093e sdc83ad85 se2fcb9ae se84b2e5e seb9d8cd9 sf82252be sf94d02a0 sfbe4e2e2
 cy/testunau/gwilym-ryfel-dadolwch	s330ed51b s360b08f0 s3902373b s432a4384 s74a18226 s7576043d s77794a9e s7d82f584 s8e54c47a s8e5df8c7 sa6967d69 sbcba0dff scaecf58e sd778093e se1bc11cb se2242d7c se37b102b se84b2e5e sebf330c2 sedec63c8 sf43c2221
 cy/testunau/gwilym-ryfel-hanpych	s330ed51b s432a4384 s74a18226 s7576043d s7d82f584 s8e54c47a s8e5df8c7 s8f7f4f58 sbcba0dff sbe72130f scaecf58e sd4ed9c8d sd55a9ced sd778093e sd8fcd61d se2242d7c se37b102b se84b2e5e sebf330c2 sedec63c8 sf6d2b9db
 cy/testunau/gwledig-ar-bennic	s0828ccd2 s0a3c64b8 s138bb080 s1e40f136 s204ba2bb s4bd13282 s4ea7987c s578571ff s5b341b91 s7c719036 s8a4abb00 s8e54c47a sa243c90f sa3a08f0b sb0198214 sb133d023 sbf173078 sc665a913 se2fcb9ae se6b02fa6
@@ -3188,11 +3193,12 @@ cy/testunau/marwysgafn-meilyr	s0ebe82fe s210e2a12 s26fb330a s3ef63542 s4037c6b3 
 cy/testunau/meigant	s138bb080 s1e40f136 s578571ff s5b341b91 s5d7ace56 s6b698880 s8158a5fc s9f6c2cd8 sb9026be1 sbdc8408e sbf338aad sc606ac80 sc665a913 sf1eb2a1f
 cy/testunau/meilir-awdl-i-dduw	s432a4384 se84b2e5e
 cy/testunau/meilir-awdl-weddi	s432a4384 se84b2e5e
+cy/testunau/meilir-divri-divroed	s0d2d3ca4 s1dcd0d18 s302514dd s432a4384 s542dd06a s5a82631a s9d71cccd sc5eace21 sd462a10c se6cd41af se84b2e5e seb9d8cd9 sf4d9b20e
 cy/testunau/meilir-divri-divroed	s432a4384 se84b2e5e
 cy/testunau/meilir-goreu-guaredret	s07297a79 s1dcd0d18 s248bd662 s2a495916 s302514dd s3ef63542 s432a4384 s542dd06a s73d5a764 s8bed9a5e s8e03b761 s8e54c47a sb281ad58 sc8c8d2e5 sd462a10c sdda9ff46 se6cd41af se834b4f4 se84a01ed se84b2e5e sec83c65f
 cy/testunau/meilir-moliant-i-dduw	s432a4384 se84b2e5e
 cy/testunau/meilir-oedaf-oed	s432a4384 se84b2e5e
-cy/testunau/meilir-reen-riedauc	s432a4384 se84b2e5e
+cy/testunau/meilir-reen-riedauc	s07297a79 s0d2d3ca4 s1dcd0d18 s432a4384 s542dd06a s58baa3c0 s60f5481d s62f7d1ae s73d5a764 s9d71cccd sc5eace21 sd353a214 sd462a10c se84b2e5e
 cy/testunau/meilyr-gruffudd	s432a4384 s4fc3dd92 s74a5d24d s8e03b761 se834b4f4 se84b2e5e sf300b0bb
 cy/testunau/meilyr-mynydd-carn	s12ab5f0f s26fb330a s3ef63542 s432a4384 s4ad78c60 s6643e8d5 s681eca52 s7215d9ca s7cd94d18 s8b26bf97 sa8596c87 sbeda1a44 sd5409a1f sd778093e sd8dc5aed se09b2e3e se834b4f4 se84b2e5e sebcabb7f
 cy/testunau/melwas	s0d63db47 s44721a81 s481a6a6d s4c6cd006 s530d0c68 s99a7d154 sa03f40ad sa848fee7 sb04b7d99 sc020d2c7 sed981222
@@ -3304,7 +3310,7 @@ cy/testunau/sages	s09106dcf s2508527b s3df23ad3 s57f85c0e s63c6c3d9 s68ea70cb s7
 cy/testunau/saints-descent	s091fa129 s0de55a11 s11c46000 s2d3e0785 s401a4975 s482b0360 s5dddca91 s6396b212 s6b52b6be s6eed7c99 s96734e9b sa5b199d5 sa9f3c7c7 se0241653 sf2a81596
 cy/testunau/segrave	s0c66d8b0 s35eac2d2 s46fd6dad s5cae15db s8958c6b1 s8da1019c s998f0c4c se76d5904
 cy/testunau/seisyll-arglwydd-rhys	s11223dcf s432a4384 sd778093e se84b2e5e
-cy/testunau/seisyll-marwnad-iorwerth	s432a4384 sd778093e se84b2e5e
+cy/testunau/seisyll-marwnad-iorwerth	s426da175 s432a4384 s8e78436f s9799f5bf s9d71cccd sc5e5520e sce08eea4 sd778093e se84b2e5e sebf330c2 seceb180b sf5ce4565 sf82252be sfbe4e2e2
 cy/testunau/seisyll-marwnad-owain	s432a4384 s4bc778c1 sd778093e se84b2e5e
 cy/testunau/seithennin	s106b0fc4 s138bb080 s1e40f136 s5b341b91 s7b992722
 cy/testunau/sibyl	s0d2404c8 s4d7c79d3 s535bb105 s7c61c995 s9826b916 sc0ffdd84 sc71ad89d sce549f04 se8b3b297 sec6e2e17 see1f0419 sf9d24257
@@ -6446,6 +6452,11 @@ en/texts/benfras-marwnad-gruffudd	s432a4384 sd778093e sdaaf14e3 se84b2e5e
 en/texts/benfras-marwnad-gruffudd-ab-ednyfed	s0fe20520 s2838fb73 s432a4384 s779ff660 s7de5c59b s98c3c9d2 sd1ca1dac sdaaf14e3 se3838aed se84b2e5e
 en/texts/benfras-marwnad-llywelyn	s3fa137c7 s432a4384 s4b6e6a9e s9e9494af sd778093e sdaaf14e3 se84b2e5e
 en/texts/benfras-marwnad-tri	s432a4384 s4b6e6a9e s7022d8cd s95a88e2d s99cc1cc4 sb005b0dc scc4a2172 sd778093e sda20fa81 sdaaf14e3 sdc83ad85 se3838aed se84b2e5e
+en/texts/benfras-marwnad-dafydd	p85d0eabc s171e8bf7 s187fa585 s28bba840 s32e967d6 s432a4384 s4c8e1f16 s7aa9d219 s8a1f6687 s8a646f55 sb4f91bc7 scc4a2172 sd778093e sdaaf14e3 sdbcdea17 se3838aed se84b2e5e sfd85bf13 sff3c20d5
+en/texts/benfras-marwnad-gruffudd	s432a4384 sd778093e sdaaf14e3 se84b2e5e
+en/texts/benfras-marwnad-gruffudd-ab-ednyfed	s0fe20520 s2838fb73 s432a4384 s779ff660 s7de5c59b s98c3c9d2 sd1ca1dac sdaaf14e3 se3838aed se84b2e5e
+en/texts/benfras-marwnad-llywelyn	s3fa137c7 s432a4384 s4b6e6a9e s9e9494af sd778093e sdaaf14e3 se84b2e5e
+en/texts/benfras-marwnad-tri	s432a4384 s4b6e6a9e s7022d8cd s95a88e2d s99cc1cc4 sb005b0dc scc4a2172 sd778093e sda20fa81 sdaaf14e3 sdc83ad85 se3838aed se84b2e5e
 en/texts/benfras-cynnydd-llywelyn	s432a4384 sb005b0dc sd778093e sdaaf14e3 se84b2e5e
 en/texts/benfras-englynion-angau	s18fb8ed5 s28c865ad s2a495916 s3ef63542 s4037c6b3 s432a4384 s4c94d8a6 s56c41dc5 s5acbb2f0 s5ce168fc s84955881 s8bed9a5e s8e54c47a s93979606 s956b2c08 sb70207c7 sb89cc126 sbb310c11 sd1ca1dac sdaaf14e3 se3838aed se834b4f4 se84b2e5e
 en/texts/benfras-gwr-a-wnaeth	s240a8d6b s28c865ad s432a4384 s43af59d7 s4e9a04d1 s84a648d2 s86d63679 s9e9494af sc404a519 sce09595d sd778093e sdaaf14e3 sdaf52332 sdc708ca9 se84b2e5e
@@ -6594,13 +6605,13 @@ en/texts/einion-ap-gwgon-llywelyn	s432a4384 s9e9494af sce09595d sd778093e se84b2
 en/texts/einion-ap-madog-gruffudd	s432a4384 sd778093e se84b2e5e
 en/texts/einion-gwalchmai-adef-nef	s432a4384 se84b2e5e
 en/texts/einion-gwalchmai-duw-dewin	s432a4384 se84b2e5e
-en/texts/einion-gwalchmai-llywelyn	s432a4384 s9e9494af sd778093e se84b2e5e
+en/texts/einion-gwalchmai-llywelyn	s1dcd0d18 s2f888e02 s32142412 s3ac86a33 s432a4384 s4b6e6a9e s5cd2f7e1 s60f5481d s73d5a764 s956b2c08 s9d71cccd s9e9494af saeff9abb sc5eace21 sc840a137 sd778093e se6cd41af se84b2e5e sebf330c2 sf5ce4565
 en/texts/einion-gwalchmai-marwnad-nest	s432a4384 sce09595d se84b2e5e
 en/texts/einion-gwalchmai-peryf-nef	s432a4384 se84b2e5e
 en/texts/einion-wan-dadolwch-dafydd	s28bba840 s432a4384 sd778093e se84b2e5e
 en/texts/einion-wan-gruffudd	s432a4384 sd778093e se84b2e5e
 en/texts/einion-wan-llywelyn	s432a4384 s9e9494af sd778093e se84b2e5e
-en/texts/einion-wan-madog	s432a4384 sd778093e se84b2e5e
+en/texts/einion-wan-madog	s02918a1f s26db1f43 s432a4384 s4f4d9e28 s8bcf4ee2 s92e88da2 s934e46c0 s9d71cccd sa4e1f881 sd778093e se84b2e5e sebf330c2 sec501db4 sf82252be sf94d02a0
 en/texts/einion-wan-marwnad-llywelyn	s432a4384 s9e9494af sd778093e se84b2e5e
 en/texts/einion-wan-marwnad-madog	s432a4384 sd778093e se84b2e5e
 en/texts/eiri	s16e2d8c0 s263a1d26 s370f8c7c s7ab9b4ec s927835f1 sb1e84309 sd329754c sd76a4d43 sdf0f4a7e se3d81382 sf4dc2aa2
@@ -6663,7 +6674,7 @@ en/texts/gwawd-lludd-y-mawr	s0797223e s1bb9cf14 s20bc9d0c scd38dd15 se5103ca5 sf
 en/texts/gwelygorddau-powys	s050aa1ea s0e29bf73 s10ce8820 s36096c9b s426da175 s432a4384 s5341c1d9 s5742c4e2 s5d205e6e s8e5df8c7 sc261b093 se2242d7c se84b2e5e sed11df8e sf5ce4565
 en/texts/gwernen-englynion	s432a4384 se84b2e5e
 en/texts/gwerth-gwyllt-a-dof	s1de856d2 s24fd49ef s30647ec5 s53b46fa5 s7eb53756 sa590115b sa882b71b sb6625b8a se8df1b04
-en/texts/gwgon-brydydd-llywelyn	s432a4384 s9e9494af sd778093e se84b2e5e
+en/texts/gwgon-brydydd-llywelyn	s2f888e02 s32142412 s3ac86a33 s432a4384 s4b6e6a9e s956b2c08 s9d71cccd s9e9494af sd778093e sdc83ad85 se2fcb9ae se84b2e5e seb9d8cd9 sf82252be sf94d02a0 sfbe4e2e2
 en/texts/gwilym-ryfel-dadolwch	s330ed51b s360b08f0 s3902373b s432a4384 s74a18226 s7576043d s77794a9e s7d82f584 s8e54c47a s8e5df8c7 sa6967d69 sbcba0dff scaecf58e sd778093e se1bc11cb se2242d7c se37b102b se84b2e5e sebf330c2 sedec63c8 sf43c2221
 en/texts/gwilym-ryfel-hanpych	s330ed51b s432a4384 s74a18226 s7576043d s7d82f584 s8e54c47a s8e5df8c7 s8f7f4f58 sbcba0dff sbe72130f scaecf58e sd4ed9c8d sd55a9ced sd778093e sd8fcd61d se2242d7c se37b102b se84b2e5e sebf330c2 sedec63c8 sf6d2b9db
 en/texts/gwledig-ar-bennic	s0828ccd2 s0a3c64b8 s138bb080 s1e40f136 s204ba2bb s4bd13282 s4ea7987c s578571ff s5b341b91 s7c719036 s8a4abb00 s8e54c47a sa243c90f sa3a08f0b sb0198214 sb133d023 sbf173078 sc665a913 se2fcb9ae se6b02fa6
@@ -6765,11 +6776,12 @@ en/texts/marwysgafn-meilyr	s0ebe82fe s210e2a12 s26fb330a s3ef63542 s4037c6b3 s43
 en/texts/meigant	s138bb080 s1e40f136 s578571ff s5b341b91 s5d7ace56 s6b698880 s8158a5fc s9f6c2cd8 sb9026be1 sbdc8408e sbf338aad sc606ac80 sc665a913 sf1eb2a1f
 en/texts/meilir-awdl-i-dduw	s432a4384 se84b2e5e
 en/texts/meilir-awdl-weddi	s432a4384 se84b2e5e
+en/texts/meilir-divri-divroed	s0d2d3ca4 s1dcd0d18 s302514dd s432a4384 s542dd06a s5a82631a s9d71cccd sc5eace21 sd462a10c se6cd41af se84b2e5e seb9d8cd9 sf4d9b20e
 en/texts/meilir-divri-divroed	s432a4384 se84b2e5e
 en/texts/meilir-goreu-guaredret	s07297a79 s1dcd0d18 s248bd662 s2a495916 s302514dd s3ef63542 s432a4384 s542dd06a s73d5a764 s8bed9a5e s8e03b761 s8e54c47a sb281ad58 sc8c8d2e5 sd462a10c sdda9ff46 se6cd41af se834b4f4 se84a01ed se84b2e5e sec83c65f
 en/texts/meilir-moliant-i-dduw	s432a4384 se84b2e5e
 en/texts/meilir-oedaf-oed	s432a4384 se84b2e5e
-en/texts/meilir-reen-riedauc	s432a4384 se84b2e5e
+en/texts/meilir-reen-riedauc	s07297a79 s0d2d3ca4 s1dcd0d18 s432a4384 s542dd06a s58baa3c0 s60f5481d s62f7d1ae s73d5a764 s9d71cccd sc5eace21 sd353a214 sd462a10c se84b2e5e
 en/texts/meilyr-gruffudd	s432a4384 s4fc3dd92 s74a5d24d s8e03b761 se834b4f4 se84b2e5e sf300b0bb
 en/texts/meilyr-mynydd-carn	s12ab5f0f s26fb330a s3ef63542 s432a4384 s4ad78c60 s6643e8d5 s681eca52 s7215d9ca s7cd94d18 s8b26bf97 sa8596c87 sbeda1a44 sd5409a1f sd778093e sd8dc5aed se09b2e3e se834b4f4 se84b2e5e sebcabb7f
 en/texts/melwas	s0d63db47 s44721a81 s481a6a6d s4c6cd006 s530d0c68 s99a7d154 sa03f40ad sa848fee7 sb04b7d99 sc020d2c7 sed981222
@@ -6881,7 +6893,7 @@ en/texts/sages	s09106dcf s2508527b s3df23ad3 s57f85c0e s63c6c3d9 s68ea70cb s75f0
 en/texts/saints-descent	s091fa129 s0de55a11 s11c46000 s2d3e0785 s401a4975 s482b0360 s5dddca91 s6396b212 s6b52b6be s6eed7c99 s96734e9b sa5b199d5 sa9f3c7c7 se0241653 sf2a81596
 en/texts/segrave	s0c66d8b0 s35eac2d2 s46fd6dad s5cae15db s8958c6b1 s8da1019c s998f0c4c se76d5904
 en/texts/seisyll-arglwydd-rhys	s11223dcf s432a4384 sd778093e se84b2e5e
-en/texts/seisyll-marwnad-iorwerth	s432a4384 sd778093e se84b2e5e
+en/texts/seisyll-marwnad-iorwerth	s426da175 s432a4384 s8e78436f s9799f5bf s9d71cccd sc5e5520e sce08eea4 sd778093e se84b2e5e sebf330c2 seceb180b sf5ce4565 sf82252be sfbe4e2e2
 en/texts/seisyll-marwnad-owain	s432a4384 s4bc778c1 sd778093e se84b2e5e
 en/texts/seithennin	s106b0fc4 s138bb080 s1e40f136 s5b341b91 s7b992722
 en/texts/sibyl	s0d2404c8 s4d7c79d3 s535bb105 s7c61c995 s9826b916 sc0ffdd84 sc71ad89d sce549f04 se8b3b297 sec6e2e17 see1f0419 sf9d24257
