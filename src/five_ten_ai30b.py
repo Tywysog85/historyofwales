@@ -98,6 +98,8 @@ ADD["person:yr-arglwydd-rhys"] = dict(
         "## The Sons of the Lord Rhys",
         "Rhys left a large and gifted family. Gruffudd, the son chosen to be his heir, was married by 1189 to Matilda, daughter of William de Breos, and on his father’s death his claim to Dinefwr and the headship of Deheubarth was granted. With him usually stood his brother Rhys, called Rhys Fychan or, more often, Rhys Gryg.[[cite:aib-ll2-sons]]",
         "Maelgwn was the hero of Ceredigion, a man of courage and enterprise who had made a name for himself as early as 1187 with a raid on Tenby. The chronicle of the princes praises him as ‘the shield and strength of all the South’, comely and beloved by all, ‘like a lion in his actions’.[[cite:aib-ll2-sons,aib-brut-sf]] Hywel Sais was busy chiefly with the affairs of Dyfed, and the tall and handsome Cynwrig was singled out as a young man by Gerald of Wales for his special admiration.[[cite:aib-ll2-sons]]",
+        "His daughter Gwenllian carried the line north. She married Ednyfed Fychan, the steward of Llywelyn the Great, and the Tudors of Penmynydd came down from their son Goronwy.[[cite:gr-dwb-rhys,gr-dwb-edny]]",
+        "-> person-gwenllian-ferch-rhys.html | Gwenllian ferch Rhys, his daughter",
         "The abbey that their father had raised became their resting place. Gruffudd died in 1201 and Hywel Sais in 1204, each after taking the habit of a monk, and both were buried at Strata Florida; Maelgwn was laid in its chapter house in 1231. Generation after generation of the house of Dinefwr followed them there, so that the grandsons of the Lord Rhys lie together in the vale of the Teifi still.[[cite:aib-brut-sf]]",
     ],
     cy=[
@@ -118,6 +120,8 @@ ADD["person:yr-arglwydd-rhys"] = dict(
         "## Meibion yr Arglwydd Rhys",
         "Gadawodd Rhys deulu mawr a dawnus. Roedd Gruffudd, y mab a ddewiswyd yn etifedd, yn briod erbyn 1189 â Matilda, merch William de Breos, ac wedi marw ei dad caniatawyd ei hawl i Ddinefwr ac i benaethiaeth Deheubarth. Gydag ef fel arfer safai ei frawd Rhys, a elwid yn Rhys Fychan neu, yn amlach, yn Rhys Gryg.[[cite:aib-ll2-sons]]",
         "Maelgwn oedd arwr Ceredigion, gŵr dewr a mentrus a oedd wedi gwneud enw iddo’i hun mor gynnar ag 1187 â chyrch ar Ddinbych-y-pysgod. Mae Brut y Tywysogion yn ei ganmol fel ‘tarian a nerth yr holl Ddeau’, yn deg ac yn annwyl gan bawb, ‘fel llew yn ei weithredoedd’.[[cite:aib-ll2-sons,aib-brut-sf]] Ymwnâi Hywel Sais yn bennaf â materion Dyfed, a dewiswyd Cynwrig, y gŵr tal a golygus, gan Gerallt Gymro yn llanc i’w edmygu’n arbennig.[[cite:aib-ll2-sons]]",
+        "Aeth ei ferch Gwenllian â’r llinach i’r gogledd. Priododd Ednyfed Fychan, distain Llywelyn Fawr, a disgynnodd Tuduriaid Penmynydd o’u mab Goronwy.[[cite:gr-dwb-rhys,gr-dwb-edny]]",
+        "-> person-gwenllian-ferch-rhys.html | Gwenllian ferch Rhys, ei ferch",
         "Daeth yr abaty a gododd eu tad yn orffwysfa iddynt. Bu farw Gruffudd yn 1201 a Hywel Sais yn 1204, y ddau wedi cymryd abid mynach, a chladdwyd hwy ill dau yn Ystrad Fflur; rhoddwyd Maelgwn i orwedd yn ei gabidyldy yn 1231. Dilynodd cenhedlaeth ar ôl cenhedlaeth o dŷ Dinefwr hwy yno, fel bod wyrion yr Arglwydd Rhys yn gorwedd gyda’i gilydd yn nyffryn Teifi o hyd.[[cite:aib-brut-sf]]",
     ],
 )

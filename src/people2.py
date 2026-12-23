@@ -132,6 +132,8 @@ import people2am5b as _AM5B
 ALL = ALL + _AM5B.PEOPLE  # Arthwys ap Mar, king of the Old North, 23 December 2026 (src/people2am5b.py)
 import people2rf as _RF
 ALL = ALL + _RF.PEOPLE  # Rhirid Flaidd, lord in Penllyn, patron of Cynddelw, 23 December 2026 (src/people2rf.py)
+import people2gr as _GR
+ALL = ALL + _GR.PEOPLE  # Gwenllian ferch Rhys, wife of Ednyfed Fychan, 23 December 2026 (src/people2gr.py)
 import people2z as _Z
 ALL = ALL + _Z.PEOPLE  # Thomas Stephens, Ieuan Gwyllt, Talhaiarn, Allen Raine, Abraham Matthews, David Jones, Dictionary research of 7 December 2026 (src/people2z.py)
 import people2t as _T

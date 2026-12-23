@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-23", "Gwenllian ferch Rhys, Foremother of the Tudors", "Gwenllian ferch Rhys, un o Hynafiaid y Tuduriaid",
+     "A new page on Gwenllian, daughter of the Lord Rhys and wife of Ednyfed Fychan: her father’s court, her home in Rhos, the song of Ednyfed’s Farewell and the line that led to Henry VII.",
+     "Tudalen newydd am Wenllian, merch yr Arglwydd Rhys a gwraig Ednyfed Fychan: llys ei thad, ei chartref yn Rhos, cân Ffarwel Ednyfed a’r llinach a arweiniodd at Harri VII.",
+     "person-gwenllian-ferch-rhys.html"),
     ("2026-12-23", 'Einion Wan, Einion ap Gwalchmai and Meilir', 'Einion Wan, Einion ap Gwalchmai a Meilir',
      'Nine more old poems now have their full story: Einion Wan’s poems to Llywelyn the Great, to his sons Gruffudd and Dafydd, and his elegy for Madog ap Gruffudd of Powys Fadog; Einion ap Gwalchmai’s two awdlau to God; and Meilir ap Gwalchmai’s praise of God, his creed and his prayer.',
      'Mae gan naw hen gerdd arall eu stori lawn: cerddi Einion Wan i Lywelyn Fawr, i’w feibion Gruffudd a Dafydd, a’i farwnad i Fadog ap Gruffudd o Bowys Fadog; dwy awdl Einion ap Gwalchmai i Dduw; a moliant Meilir ap Gwalchmai i Dduw, ei gredo a’i weddi.',
