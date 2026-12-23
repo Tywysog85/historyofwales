@@ -80,6 +80,9 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+
+### Page ideas from a Facebook page (23 Dec 2026)
+Built-in browser on Ifan's PC, Ifan signs in. Use the page's own Filters > Go to date, read about 70 posts, then jump again (one long scroll gets very slow). Read only, slow pace, topics only. Compare with `/mnt/project-files/facebook-topics/idx.py` + `cmp.py` (search patterns over the built `_site`); results in the same folder.
 - **Publish checks of Ifan's 22 Dec list** (23 Dec 2026; tests `python3 tools/test_publish_checks.py`, seconds): `tools/split_photos.py` validates the three upload folders; section links are checked in any form of address; pairs need one canonical, the right `<html lang>` and a pair that is not noindex; each language must reach its own pages; made scripts are re-stamped from their finished text (`SCHK.restamp`).
 - **Correcting an event's year or title** (23 Dec 2026): the daily puzzle follows by itself; past days stay as played in `src/daily_published.json` (commit it). If year and title both change, add old key to new key in `src/daily_moved.json`.
 - **Shared-name lines count uses** (23 Dec 2026): `<page> <address> x2` in `src/shared_names_ok.txt`; Cymraeg is checked too. "Caradog" in Cymraeg is often not the King: use `STORY` in `src/mentions.py`.
