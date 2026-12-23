@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-23", "Dinas, the Crosses of Cwm Gwaun and Rhos y Clegyrn", "Dinas, Croesau Cwm Gwaun a Rhos y Clegyrn",
+     "More Monuments of Wales from north Pembrokeshire: the standing stones and ringed cross of Dinas with the finger stone of Trellwyn, the pillar crosses and vaulted holy well of the Cwm Gwaun churches, and Rhos y Clegyrn with the old crosses of Pencaer.",
+     "Rhagor o Henebion Cymru o ogledd Sir Benfro: meini hirion a chroes fodrwyog Dinas gyda maen bys Trellwyn, croesau piler a ffynnon sanctaidd gromennog eglwysi Cwm Gwaun, a Rhos y Clegyrn gyda hen groesau Pen-caer.",
+     "place-crosses-and-holy-well-of-cwm-gwaun.html"),
     ("2026-12-23", "The Devil’s Quoits, the Harold Stone and Mesur y Dorth", "Coetanau’r Diafol, Maen Harold a Mesur y Dorth",
      "More Monuments of Wales from south and west Pembrokeshire: the three Devil’s Quoits of Stackpole, the Harold Stone and the long stones of Rhos, and the standing stones, the Measure of the Loaf and Dewi’s baptism well in Dewisland, with four more stones round Maenclochog.",
      "Rhagor o Henebion Cymru o dde a gorllewin Sir Benfro: tair Coetan y Diafol yn Ystagbwll, Maen Harold a meini hirion Rhos, a meini hirion, Mesur y Dorth a ffynnon bedydd Dewi ym Mhebidiog, gyda phedwar maen arall o amgylch Maenclochog.",

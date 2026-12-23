@@ -2,6 +2,9 @@
 # (Welsh captions: tools/gallery_cy.json; left out: tools/gallery_skip.json).
 # id -> (Commons file name, author, licence, licence link, what it shows EN, CY, width, height)
 GALLERY = {
+ # Monuments of Wales, batch 21: pictures in the text (src/place_long_monuments_40.py), 23 December 2026
+ 'mon-dinas-stone': ('Dinas standing stone - geograph.org.uk - 489921.jpg', 'ceridwen', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The standing stone by Dinas Cross, tapering to its point', 'Y maen hir ger Dinas, yn meinhau i’w flaen', 640, 480),
+ 'mon-pontfaen-crosses': ('Cross-incised stones, Pontfaen - geograph.org.uk - 3486562.jpg', 'Dylan Moore', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The two pillar crosses in Pontfaen churchyard, Cwm Gwaun', 'Y ddwy groes biler ym mynwent Pont-faen, Cwm Gwaun', 732, 1000),
  # Monuments of Wales, batch 20: pictures in the text (src/place_long_monuments_34.py, _38.py, _39.py), 23 December 2026
  'mon-hang-stone-davey': ('Hangstone Davey - geograph.org.uk - 424877.jpg', 'ceridwen (cropped)', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'Hang Stone Davey, the cross-marked stone in the roadside bank near Lamber', 'Hang Stone Davey, y maen â chroes yng nghlawdd y ffordd ger Lamber', 310, 410),
  'mon-mesur-y-dorth': ('Mesur y Dorth - Measure of the Loaf Stone Cross - geograph.org.uk - 2985328.jpg', 'Anthony Parkes', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'Mesur y Dorth, the Measure of the Loaf, set in its wall on the road to St Davids', 'Mesur y Dorth yn ei wal ar y ffordd i Dyddewi', 1000, 750),
