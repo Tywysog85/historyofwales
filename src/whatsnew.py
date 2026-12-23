@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-23", "The Devil’s Quoits, the Harold Stone and Mesur y Dorth", "Coetanau’r Diafol, Maen Harold a Mesur y Dorth",
+     "More Monuments of Wales from south and west Pembrokeshire: the three Devil’s Quoits of Stackpole, the Harold Stone and the long stones of Rhos, and the standing stones, the Measure of the Loaf and Dewi’s baptism well in Dewisland, with four more stones round Maenclochog.",
+     "Rhagor o Henebion Cymru o dde a gorllewin Sir Benfro: tair Coetan y Diafol yn Ystagbwll, Maen Harold a meini hirion Rhos, a meini hirion, Mesur y Dorth a ffynnon bedydd Dewi ym Mhebidiog, gyda phedwar maen arall o amgylch Maenclochog.",
+     "place-devils-quoits-of-stackpole.html"),
     ("2026-12-23", "Mynachlog-ddu, Waun Mawn and Hayscastle", "Mynachlog-ddu, Waun Mawn a Chas-lai",
      "More Monuments of Wales from the Preseli country and beyond: the standing stones of Mynachlog-ddu, Waun Mawn on the open moor with the stones of Tafarn-y-Bwlch, and the standing stones of Hayscastle and Wolfscastle.",
      "Rhagor o Henebion Cymru o wlad y Preseli a thu hwnt: meini hirion Mynachlog-ddu, Waun Mawn ar y rhostir agored gyda meini Tafarn-y-Bwlch, a meini hirion Cas-lai a Chas-blaidd.",
