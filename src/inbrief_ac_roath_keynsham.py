@@ -1,0 +1,9 @@
+# -*- coding: utf-8 -*-
+"""In Brief summary, Archaeologia Cambrensis item 61 (23 December 2026): the manor of Roath-Keynsham."""
+
+BRIEF = {
+    'story-manor-of-roath-keynsham.html': dict(
+        en='The manor of Roath-Keynsham lay between Cardiff and the river Rhymney, in the parishes of Roath, Llanedeyrn, Llanishen, Cardiff, Llandaff and Whitchurch. It took its name from Keynsham Abbey in Somerset, founded by William, Earl of Gloucester, soon after 1166, and after the abbey surrendered in 1539 it was bought by Edward Lewis of Van. On 7 May 1650 a jury of Welsh gentlemen from Llanedeyrn, Llanishen, Roath and Lisvane swore to its lord, rents, courts, common and bounds. Their roll, printed in Archaeologia Cambrensis in 1883 with the bounds of 1703, is full of Welsh names and field names such as Tir Caled, Ton Mawr and Saith Erw Deon.',
+        cy='Gorweddai maenor y Rhath-Keynsham rhwng Caerdydd ac afon Rhymni, ym mhlwyfi’r Rhath, Llanedern, Llanisien, Caerdydd, Llandaf a’r Eglwys Newydd. Cafodd ei henw oddi wrth Abaty Keynsham yng Ngwlad yr Haf, a sefydlwyd gan Wiliam, Iarll Caerloyw, yn fuan wedi 1166, ac wedi i’r abaty ildio yn 1539 fe’i prynwyd gan Edward Lewis o’r Fan. Ar 7 Mai 1650 tyngodd rheithgor o foneddigion Cymreig o Lanedern, Llanisien, y Rhath a Llys-faen i’w harglwydd, ei rhenti, ei llysoedd, ei chomin a’i ffiniau. Mae eu rhôl, a argraffwyd yn Archaeologia Cambrensis yn 1883 gyda ffiniau 1703, yn llawn enwau Cymraeg ac enwau caeau megis Tir Caled, Ton Mawr a Saith Erw Deon.',
+        about=dict(jobTitle=None, events=[('Keynsham Abbey surrendered to the Crown', '1539-01-23', 'Keynsham, Somerset'), ('Survey and presentment of the manor of Roath-Keynsham', '1650-05-07', 'Roath, Glamorgan'), ('Second survey of the manor', '1703-05-25', 'Roath, Glamorgan')], alternateName=['Maenor y Rhath-Keynsham', 'Roth Kensam'], homeLocation=None)),
+}
