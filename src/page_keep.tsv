@@ -2392,8 +2392,7 @@ cy/pobl/arthur-machen	6108	23	0	0	4	277	16	1	61	16
 cy/pobl/arthur-prince-of-wales	6991	28	6	0	4	341	18	1	64	29
 cy/pobl/arthwys-ap-mar	7298	39	0	0	8	272	49	1	32	33
 cy/pobl/arwystl	5181	23	0	0	1	210	16	1	29	23
-cy/pobl/asa	6971	25	0	0	4	286	26	1	29	41
-cy/pobl/asa	4491	25	0	0	4	145	25	1	16	19
+cy/pobl/asa	7116	27	0	0	4	286	27	1	29	41
 cy/pobl/asser	8404	43	1	0	7	333	45	1	38	43
 cy/pobl/augustus-john	6695	23	0	0	1	386	16	1	53	43
 cy/pobl/bach-sant	3075	16	0	0	1	103	9	1	14	11
@@ -3340,7 +3339,7 @@ cy/testunau/amaethon	5676	22	0	18	3	243	8	1	34	26
 cy/testunau/amlyn	4564	22	0	0	3	165	7	1	31	13
 cy/testunau/angar-cyfyndawd	8339	27	0	508	5	307	9	1	38	38
 cy/testunau/animals	4547	21	0	10	3	121	6	1	18	12
-cy/testunau/ann-griffiths-myrtles	5436	23	0	336	7	78	7	1	16	5
+cy/testunau/ann-griffiths-myrtles	5755	28	0	336	7	78	7	1	16	5
 cy/testunau/ann-griffiths-pilgrim	5702	24	0	384	6	81	7	1	14	7
 cy/testunau/annales-glyndwr	5603	21	0	0	1	262	6	1	35	29
 cy/testunau/anrheg-urien	3683	17	0	92	2	114	9	1	12	15
@@ -3388,7 +3387,7 @@ cy/testunau/bonedd	6288	23	0	28	3	243	12	1	25	33
 cy/testunau/bown	4018	21	0	0	2	174	6	1	36	12
 cy/testunau/braint	6741	24	0	0	4	380	9	1	51	45
 cy/testunau/branhorn	4784	22	0	0	3	177	12	1	23	20
-cy/testunau/breiniau-gwyr-powys	2206	15	0	160	4	35	7	1	5	3
+cy/testunau/breiniau-gwyr-powys	6203	22	0	160	4	183	7	1	24	19
 cy/testunau/brenhin-guirthvin	4476	20	0	147	3	173	6	1	24	18
 cy/testunau/breuddwyd-gwalchmai	5931	21	0	70	3	245	7	1	25	33
 cy/testunau/buarth-beirdd	5259	26	0	109	5	185	7	1	29	17
@@ -3423,7 +3422,7 @@ cy/testunau/ceiliog-bronfraith	5799	24	0	44	4	252	8	1	34	28
 cy/testunau/cein-gyfeddwch	6259	23	0	80	5	233	7	1	23	32
 cy/testunau/ceiriog-alun-mabon	5755	29	0	310	4	99	7	1	27	3
 cy/testunau/ceiriog-mountain-home	5350	29	0	218	4	109	8	1	26	6
-cy/testunau/ceiriog-old-airs	5194	27	0	216	4	99	8	1	25	4
+cy/testunau/ceiriog-old-airs	5295	27	0	216	4	117	8	1	26	7
 cy/testunau/cerdd-am-feib-llyr	6952	22	0	106	2	276	16	1	22	42
 cy/testunau/charlemagne	3972	21	0	0	2	191	8	1	37	14
 cy/testunau/claddu-ithel	4431	20	0	248	3	120	6	1	16	14
@@ -3475,7 +3474,7 @@ cy/testunau/cynddelw-owain-einion	6492	23	0	92	4	232	8	1	22	32
 cy/testunau/cynddelw-rhys-ap-gruffudd	5881	20	0	644	4	44	8	1	5	5
 cy/testunau/cynddelw-tarw-talgarth	6387	23	0	16	4	270	7	1	36	31
 cy/testunau/cynddelw-teulu-madog	6744	23	0	42	4	271	8	1	26	37
-cy/testunau/cynddelw-teulu-owain-gwynedd	3091	15	0	286	4	44	8	1	5	5
+cy/testunau/cynddelw-teulu-owain-gwynedd	3983	21	0	286	4	77	8	1	10	8
 cy/testunau/cynddelw-tri-englyn-madog	6631	21	0	24	4	269	8	1	28	34
 cy/testunau/cynddelw-un-arglwydd	3923	20	0	376	4	35	7	1	5	3
 cy/testunau/cynddylan	7365	21	0	0	2	313	8	1	29	45
@@ -3575,7 +3574,7 @@ cy/testunau/gwernen-englynion	1186	12	0	24	2	30	6	1	5	2
 cy/testunau/gwerth-gwyllt-a-dof	5557	22	0	0	3	164	7	1	29	14
 cy/testunau/gwgon-brydydd-llywelyn	1482	14	0	40	3	48	6	1	6	5
 cy/testunau/gwilym-ryfel-dadolwch	2042	15	0	120	4	39	7	1	5	4
-cy/testunau/gwilym-ryfel-hanpych	1375	15	0	24	4	39	7	1	5	4
+cy/testunau/gwilym-ryfel-hanpych	7416	24	0	24	4	308	7	1	43	32
 cy/testunau/gwledig-ar-bennic	6053	24	0	29	4	272	7	1	38	29
 cy/testunau/gwyn	7352	24	1	0	2	272	10	1	34	32
 cy/testunau/gwyn-ap-nudd-gwyddno	4777	22	0	126	3	111	11	1	13	13
@@ -3599,8 +3598,8 @@ cy/testunau/hywel-caraf-gaer-wen	1571	15	0	30	4	47	7	1	6	5
 cy/testunau/hywel-foel-dillwg	1704	15	0	52	4	39	7	1	5	4
 cy/testunau/hywel-foel-twr	1897	15	0	76	4	39	7	1	5	4
 cy/testunau/hywel-fwyall	7499	23	0	136	3	313	8	1	46	33
-cy/testunau/hywel-fy-newis	1460	15	0	22	4	47	7	1	6	5
-cy/testunau/hywel-gorfynwy	1457	15	0	24	4	47	7	1	6	5
+cy/testunau/hywel-fy-newis	7329	24	0	22	4	309	7	1	51	28
+cy/testunau/hywel-gorfynwy	7153	24	0	24	4	297	7	1	46	29
 cy/testunau/hywel-rhuddlan	3544	20	0	24	4	128	7	1	20	12
 cy/testunau/iolo-goch-himself	5717	17	0	424	4	57	7	1	13	3
 cy/testunau/iolo-goch-ithel-llywelyn-goch	6216	26	0	384	3	161	6	1	35	11
@@ -3670,7 +3669,7 @@ cy/testunau/marwnad-madog	5897	24	0	84	5	236	9	1	33	26
 cy/testunau/marwnad-owain	3346	17	0	24	2	116	9	1	12	15
 cy/testunau/marwnad-uthr-pendragon	3472	16	0	82	2	119	11	1	12	16
 cy/testunau/marwnad-y-milfeib	3982	21	0	326	5	103	7	1	9	15
-cy/testunau/marwysgafn-cynddelw	2584	15	0	188	4	35	7	1	5	3
+cy/testunau/marwysgafn-cynddelw	4631	22	0	188	4	129	7	1	19	12
 cy/testunau/marwysgafn-meilyr	6300	21	0	108	4	255	6	1	36	27
 cy/testunau/meigant	5271	21	0	26	3	224	6	1	40	18
 cy/testunau/meilir-awdl-i-dduw	2863	14	0	244	3	30	8	1	5	2
@@ -3699,8 +3698,8 @@ cy/testunau/pa-gwr-yw-porthor	4353	23	0	176	3	122	12	1	14	15
 cy/testunau/padarn	5194	22	0	0	4	237	9	1	35	25
 cy/testunau/pais-dinogad	2513	17	0	34	4	102	7	1	15	10
 cy/testunau/pantycelyn-long-poems	6735	23	0	344	4	45	9	1	11	2
-cy/testunau/pantycelyn-pilgrim	5318	26	0	284	5	66	10	1	13	5
-cy/testunau/pantycelyn-saviour	4900	25	0	276	5	54	9	1	11	4
+cy/testunau/pantycelyn-pilgrim	5667	31	0	284	5	66	10	1	13	5
+cy/testunau/pantycelyn-saviour	5238	30	0	276	5	54	9	1	11	4
 cy/testunau/pb-maredudd-aestromrut	1569	13	0	48	3	39	5	1	5	4
 cy/testunau/pb-maredudd-fragment	1323	13	0	10	3	39	5	1	5	4
 cy/testunau/pb-maredudd-gwalch	1678	13	0	56	3	39	5	1	5	4
@@ -5904,8 +5903,7 @@ en/people/arthur-machen	6619	23	0	0	4	277	16	1	61	16
 en/people/arthur-prince-of-wales	7484	28	6	0	4	345	18	1	65	29
 en/people/arthwys-ap-mar	7926	39	0	0	8	272	49	1	32	33
 en/people/arwystl	5586	23	0	0	1	210	16	1	29	23
-en/people/asa	7596	25	0	0	4	286	26	1	29	41
-en/people/asa	4689	25	0	0	4	145	25	1	16	19
+en/people/asa	7735	27	0	0	4	286	27	1	29	41
 en/people/asser	9277	43	1	0	7	333	45	1	38	43
 en/people/augustus-john	7057	23	0	0	1	386	16	1	53	43
 en/people/bach-sant	3265	16	0	0	1	103	9	1	14	11
@@ -7410,7 +7408,7 @@ en/texts/amaethon	6221	22	0	18	3	243	8	1	34	26
 en/texts/amlyn	5122	22	0	0	3	165	7	1	31	13
 en/texts/angar-cyfyndawd	8806	27	0	508	5	307	9	1	38	38
 en/texts/animals	4859	21	0	10	3	121	6	1	18	12
-en/texts/ann-griffiths-myrtles	5916	23	0	336	7	78	7	1	16	5
+en/texts/ann-griffiths-myrtles	6265	28	0	336	7	78	7	1	16	5
 en/texts/ann-griffiths-pilgrim	6241	24	0	384	6	81	7	1	14	7
 en/texts/annales-glyndwr	5982	21	0	0	1	262	6	1	35	29
 en/texts/anrheg-urien	3881	17	0	92	2	114	9	1	12	15
@@ -7458,7 +7456,7 @@ en/texts/bonedd	6898	23	0	28	3	243	12	1	25	33
 en/texts/bown	4320	21	0	0	2	174	6	1	36	12
 en/texts/braint	7251	24	0	0	4	380	9	1	51	45
 en/texts/branhorn	5292	22	0	0	3	177	12	1	23	20
-en/texts/breiniau-gwyr-powys	2322	15	0	160	4	35	7	1	5	3
+en/texts/breiniau-gwyr-powys	6739	22	0	160	4	183	7	1	24	19
 en/texts/brenhin-guirthvin	4803	20	0	147	3	174	6	1	24	19
 en/texts/breuddwyd-gwalchmai	6354	21	0	70	3	245	7	1	25	33
 en/texts/buarth-beirdd	5644	26	0	109	5	185	7	1	29	17
@@ -7493,7 +7491,7 @@ en/texts/ceiliog-bronfraith	6446	24	0	44	4	252	8	1	34	28
 en/texts/cein-gyfeddwch	6778	23	0	80	5	233	7	1	23	32
 en/texts/ceiriog-alun-mabon	6252	29	0	310	4	99	7	1	27	3
 en/texts/ceiriog-mountain-home	5841	29	0	218	4	109	8	1	26	6
-en/texts/ceiriog-old-airs	5637	27	0	216	4	99	8	1	25	4
+en/texts/ceiriog-old-airs	5740	27	0	216	4	117	8	1	26	7
 en/texts/cerdd-am-feib-llyr	7473	22	0	106	2	276	16	1	22	42
 en/texts/charlemagne	4349	21	0	0	2	191	8	1	37	14
 en/texts/claddu-ithel	4585	20	0	248	3	120	6	1	16	14
@@ -7545,7 +7543,7 @@ en/texts/cynddelw-owain-einion	6921	23	0	92	4	232	8	1	22	32
 en/texts/cynddelw-rhys-ap-gruffudd	5990	20	0	644	4	44	8	1	5	5
 en/texts/cynddelw-tarw-talgarth	6889	23	0	16	4	270	7	1	36	31
 en/texts/cynddelw-teulu-madog	7455	23	0	42	4	271	8	1	26	37
-en/texts/cynddelw-teulu-owain-gwynedd	3196	15	0	286	4	44	8	1	5	5
+en/texts/cynddelw-teulu-owain-gwynedd	4135	21	0	286	4	77	8	1	10	8
 en/texts/cynddelw-tri-englyn-madog	7371	21	0	24	4	269	8	1	28	34
 en/texts/cynddelw-un-arglwydd	4019	20	0	376	4	35	7	1	5	3
 en/texts/cynddylan	8027	21	0	0	2	313	8	1	29	45
@@ -7645,7 +7643,7 @@ en/texts/gwernen-englynion	1294	12	0	24	2	30	6	1	5	2
 en/texts/gwerth-gwyllt-a-dof	5998	22	0	0	3	164	7	1	29	14
 en/texts/gwgon-brydydd-llywelyn	1592	14	0	40	3	48	6	1	6	5
 en/texts/gwilym-ryfel-dadolwch	2151	15	0	120	4	39	7	1	5	4
-en/texts/gwilym-ryfel-hanpych	1459	15	0	24	4	39	7	1	5	4
+en/texts/gwilym-ryfel-hanpych	8061	24	0	24	4	308	7	1	43	32
 en/texts/gwledig-ar-bennic	6627	24	0	29	4	272	7	1	38	29
 en/texts/gwyn	8040	24	1	0	2	272	10	1	34	32
 en/texts/gwyn-ap-nudd-gwyddno	4985	22	0	126	3	111	11	1	13	13
@@ -7669,8 +7667,8 @@ en/texts/hywel-caraf-gaer-wen	1698	15	0	30	4	47	7	1	6	5
 en/texts/hywel-foel-dillwg	1857	15	0	52	4	39	7	1	5	4
 en/texts/hywel-foel-twr	2014	15	0	76	4	39	7	1	5	4
 en/texts/hywel-fwyall	7958	23	0	136	3	313	8	1	46	33
-en/texts/hywel-fy-newis	1585	15	0	22	4	47	7	1	6	5
-en/texts/hywel-gorfynwy	1544	15	0	24	4	47	7	1	6	5
+en/texts/hywel-fy-newis	7892	24	0	22	4	309	7	1	51	28
+en/texts/hywel-gorfynwy	7592	24	0	24	4	297	7	1	46	29
 en/texts/hywel-rhuddlan	3743	20	0	24	4	128	7	1	20	12
 en/texts/iolo-goch-himself	6091	17	0	424	4	57	7	1	13	3
 en/texts/iolo-goch-ithel-llywelyn-goch	6685	26	0	384	3	161	6	1	35	11
@@ -7740,7 +7738,7 @@ en/texts/marwnad-madog	6330	24	0	84	5	236	9	1	33	26
 en/texts/marwnad-owain	3608	17	0	24	2	116	9	1	12	15
 en/texts/marwnad-uthr-pendragon	3684	16	0	82	2	119	11	1	12	16
 en/texts/marwnad-y-milfeib	4183	21	0	326	5	103	7	1	9	15
-en/texts/marwysgafn-cynddelw	2674	15	0	188	4	35	7	1	5	3
+en/texts/marwysgafn-cynddelw	4898	22	0	188	4	129	7	1	19	12
 en/texts/marwysgafn-meilyr	6750	21	0	108	4	255	6	1	36	27
 en/texts/meigant	5622	21	0	26	3	224	6	1	40	18
 en/texts/meilir-awdl-i-dduw	2992	14	0	244	3	30	8	1	5	2
@@ -7769,8 +7767,8 @@ en/texts/pa-gwr-yw-porthor	4463	23	0	176	3	122	12	1	14	15
 en/texts/padarn	5505	22	0	0	4	237	9	1	35	25
 en/texts/pais-dinogad	2766	17	0	34	4	102	7	1	15	10
 en/texts/pantycelyn-long-poems	7147	23	0	344	4	45	9	1	11	2
-en/texts/pantycelyn-pilgrim	5774	26	0	284	5	66	10	1	13	5
-en/texts/pantycelyn-saviour	5340	25	0	276	5	54	9	1	11	4
+en/texts/pantycelyn-pilgrim	6150	31	0	284	5	66	10	1	13	5
+en/texts/pantycelyn-saviour	5692	30	0	276	5	54	9	1	11	4
 en/texts/pb-maredudd-aestromrut	1697	13	0	48	3	39	5	1	5	4
 en/texts/pb-maredudd-fragment	1430	13	0	10	3	39	5	1	5	4
 en/texts/pb-maredudd-gwalch	1806	13	0	56	3	39	5	1	5	4
