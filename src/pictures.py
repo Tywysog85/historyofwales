@@ -456,6 +456,21 @@ EXTRA = {
            "Iron Age chariot burials from mainland Europe, Neues Museum, Berlin", "Claddedigaethau cerbyd o Oes yr Haearn o dir mawr Ewrop, Neues Museum, Berlin"),
     "Caerau Fort and St. Mary's - geograph.org.uk - 2435273.jpg": ("Gareth James", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
            "Caerau hillfort and the ruined church of St Mary, on the hill above Ely in west Cardiff", "Bryngaer Caerau ac adfail eglwys y Santes Fair, ar y bryn uwchben Trelái yng ngorllewin Caerdydd"),
+    # The seven discoveries of 22 December 2026 (src/lr_rossett_villa.py and the six beside it, all built with src/lrkit.py)
+    "Pulford Brook - geograph.org.uk - 4273300.jpg": ("Dave Dunford", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+           "Pulford Brook, the stream beside which the villa and its baths were built", "Nant Pulford, y nant y codwyd y fila a’i baddondy ar ei glan"),
+    "Inlaid Wirral type Roman Brooch (FindID 250541).jpg": ("The Portable Antiquities Scheme, Sarah Pevely", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+           "A brooch of the Wirral type, with blue and yellow enamel still bright in its panels: one of this kind was found at Mancot", "Tlws o deip Cilgwri, a’r enamel glas a melyn yn dal yn llachar yn ei baneli: cafwyd un o’r math hwn ym Mancot"),
+    "Ingot3.jpg": ("Furius", "CC0", "https://creativecommons.org/publicdomain/zero/1.0/",
+           "A Roman pig of lead in the Grosvenor Museum, Chester, cast in AD 74 from the ores of the Deceangli of north-east Wales: the Ceredigion pigs are thirteen years younger", "Mochyn plwm Rhufeinig yn Amgueddfa Grosvenor, Caer, a gastiwyd yn 74 OC o fwynau’r Deceangli yng ngogledd-ddwyrain Cymru: mae moch Ceredigion dair blynedd ar ddeg yn iau"),
+    "Goodwick Harbour and East Breakwater - geograph.org.uk - 2651630.jpg": ("Stuart Logan", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+           "Goodwick harbour and its breakwater today, built long after the little ship was lost", "Harbwr Wdig a’i forglawdd heddiw, a godwyd ymhell ar ôl colli’r llong fach"),
+    "Remains of Royal Fishing Weir - geograph.org.uk - 7439888.jpg": ("Kevin Waterhouse", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+           "The remains of the Rhos Fynach weir at low tide, the great neighbour of the Llanddulas trap", "Gweddillion cored Rhos Fynach ar drai, cymydog mawr cored Llanddulas"),
+    "Fonmon Castle - geograph.org.uk - 6834221.jpg": ("Gareth James", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+           "Fonmon Castle: the cemetery lies on its land to the west, and is some six centuries older than its walls", "Castell Ffwl-y-mwn: mae’r fynwent ar ei dir i’r gorllewin, ac yn rhyw chwe chanrif yn hŷn na’i furiau"),
+    "Llantysilio Mountain View - geograph.org.uk - 3049980.jpg": ("Glynn Burhouse", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+           "Llantysilio Mountain, on whose lower slopes the ring cairn was built four thousand years ago", "Mynydd Llandysilio, y codwyd y garnedd gylch ar ei lethrau isaf bedair mil o flynyddoedd yn ôl"),
     # The Ann Francis (src/lr_ann_francis.py): Margam Sands, where she was wrecked in 1583
     "Margam Sands at low tide - geograph.org.uk - 2313864.jpg": ("Gareth James", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
            "Margam Sands at low tide, where the Ann Francis was wrecked on 28 December 1583", "Traeth Margam ar drai, lle drylliwyd yr Ann Francis ar 28 Rhagfyr 1583"),
@@ -533,6 +548,38 @@ EXTRA = {
     "Brecon Castle (geograph 4250259).jpg": ("Philip Pankhurst", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
            "Brecon Castle, raised by Bernard de Neufmarché after Bleddyn ap Maenarch, the last king of Brycheiniog, fell in 1093",
            "Castell Aberhonddu, a godwyd gan Bernard de Neufmarché wedi i Bleddyn ap Maenarch, brenin olaf Brycheiniog, syrthio yn 1093"),
+    # Archaeologia Cambrensis page of 23 Dec 2026 (/mnt/project-files/arch-camb/day14/coelbren-wire.txt)
+    "Y Gaer Brecon - North Wall.JPG": ("ViennaUK", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0",
+           "The north wall of Y Gaer near Brecon, the fort at the northern end of the Sarn Helen that ran from Neath past Coelbren",
+           "Mur gogleddol Y Gaer ger Aberhonddu, y gaer ym mhen gogleddol y Sarn Helen a redai o Gastell-nedd heibio i’r Coelbren"),
+    # Archaeologia Cambrensis page of 23 Dec 2026 (/mnt/project-files/arch-camb/day14/cwmbrwyn-wire.txt)
+    "Laugharne from the castle (5842).jpg": ("Nilfanion", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0",
+           "Laugharne and the Taf estuary from the castle: Cwmbrwyn lay in this parish, three miles west of its church",
+           "Talacharn ac aber Taf o’r castell: roedd Cwmbrwyn yn y plwyf hwn, dair milltir i’r gorllewin o’i eglwys"),
+    # Archaeologia Cambrensis page of 23 Dec 2026 (/mnt/project-files/arch-camb/day14/monkton-wire.txt)
+    "Pembroke Castle - June 2011.jpg": ("JKMMX", "CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0",
+           "Pembroke Castle, Arnulf de Montgomery’s seat: his gift of 1098 gave the monks of Sées the church of St Nicholas on the hill across the water at Monkton",
+           "Castell Penfro, prif lys Arnulf de Montgomery: rhoddodd ei rodd yn 1098 eglwys Sant Nicolas ar y bryn dros y dŵr ym Monkton i fynachod Sées"),
+    # Archaeologia Cambrensis page of 23 Dec 2026 (/mnt/project-files/arch-camb/day12/cochwillan-wire.txt)
+    "Llys Hynafol Cochwillan Medieval Hall-House - geograph.org.uk - 824981.jpg": ("Eric Jones", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "Cochwillan, the fifteenth-century hall-house in the parish of Llanllechid, above the river Ogwen",
+           "Cochwillan, y neuadd-dŷ o’r bymthegfed ganrif ym mhlwyf Llanllechid, uwchben afon Ogwen"),
+    # Archaeologia Cambrensis page of 23 Dec 2026 (/mnt/project-files/arch-camb/day12/llangwyllog-wire.txt)
+    "Eglwys Llangwyllog - geograph.org.uk - 1360975.jpg": ("Eric Jones", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "The church of Cwyllog at Llangwyllog, in the centre of Anglesey, beside the stream where the hoard was found in 1854",
+           "Eglwys Cwyllog yn Llangwyllog, yng nghanol Môn, ger y nant lle cafwyd y celc yn 1854"),
+    # Archaeologia Cambrensis page of 23 Dec 2026 (/mnt/project-files/arch-camb/day13/cwmdeuddwr-wire.txt)
+    "St Bride's Church Cwmdaudwr, Powys, Wales - Eglwys y Santes Ffraid, Llansanffraid Cwmdeuddwr 20.jpg": ("Llywelyn2000", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0",
+           "St Bride’s Church, Llansantffraid Cwmdeuddwr, across the Wye from Rhayader, on the site of the church where the Lord Rhys confirmed his gifts to Strata Florida in 1184",
+           "Eglwys y Santes Ffraid, Llansanffraid Cwmdeuddwr, dros afon Gwy o Raeadr, ar safle’r eglwys lle cadarnhaodd yr Arglwydd Rhys ei roddion i Ystrad Fflur yn 1184"),
+    # Archaeologia Cambrensis page of 23 Dec 2026 (/mnt/project-files/arch-camb/day13/emral-wire.txt)
+    "Church of St Deiniol, Worthenbury - geograph.org.uk - 4620066.jpg": ("John Lord", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "St Deiniol’s Church, Worthenbury, built in 1736–39 to Richard Trubshaw’s design, with the box pews and hatchments of the Pulestons of Emral",
+           "Eglwys Deiniol, Worthenbury, a godwyd yn 1736–39 i gynllun Richard Trubshaw, gyda seddau bocs a deorynnau teulu Puleston o Emral"),
+    # Archaeologia Cambrensis page of 23 Dec 2026 (/mnt/project-files/arch-camb/day13/kerry-dykes-wire.txt)
+    "Wantyn Dyke from the forest edge - geograph.org.uk - 1066749.jpg": ("Richard Law", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "The upper part of Wantyn Dyke on the north side of Kerry Hill, looking down into the misty valley of the Caebitra",
+           "Rhan uchaf Clawdd Wanten ar ochr ogleddol Bryn Ceri, yn edrych i lawr i ddyffryn niwlog Caebitra"),
     # Archaeologia Cambrensis page of 23 Dec 2026 (/mnt/project-files/arch-camb/day12/ednowain-wire.txt)
     "Caerwys Sir y Fflint o'r awyr - Caerwys, Flintshire, Wales, from the air - July 2026 02.jpg": ("Llywelyn2000", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0",
            "Caerwys from the air, below the Clwydian Hills where Ednowain Bendew’s court of Coed y Mynydd was remembered",
