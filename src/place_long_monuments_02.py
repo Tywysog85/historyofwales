@@ -463,6 +463,8 @@ LONG["coetan-arthur-st-davids-head"] = _page([
      "-> place-kings-quoit-manorbier.html | Coetan y Brenin, Maenorbŷr"),
     ("-> place-devils-quoit-and-the-tombs-of-the-haven.html | Devil’s Quoit and the Tombs of the Haven",
      "-> place-devils-quoit-and-the-tombs-of-the-haven.html | Coetan y Diafol a Beddrodau’r Hafan"),
+    ("-> place-devils-quoits-of-stackpole.html | The Devil’s Quoits of Stackpole",
+     "-> place-devils-quoits-of-stackpole.html | Coetanau’r Diafol, Ystagbwll"),
     ("-> place-lligwy-burial-chamber.html | Lligwy Burial Chamber",
      "-> place-lligwy-burial-chamber.html | Siambr Gladdu Lligwy"),
     ("## Why Cadw Protects It",

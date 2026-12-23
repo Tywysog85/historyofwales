@@ -305,6 +305,8 @@ LONG["ffyst-samson-and-the-stones-of-pencaer"] = _page([
      "-> place-carreg-coetan-arthur-chambered-tomb.html | Carreg Coetan Arthur, Trefdraeth"),
     ("-> place-pentreifan.html | Pentre Ifan",
      "-> place-pentreifan.html | Pentre Ifan"),
+    ("-> place-rhos-y-clegyrn-and-the-crosses-of-pencaer.html | Rhos y Clegyrn and the Crosses of Pencaer",
+     "-> place-rhos-y-clegyrn-and-the-crosses-of-pencaer.html | Rhos y Clegyrn a Chroesau Pen-caer"),
     ("-> place-fishguard.html | Carreg Wastad",
      "-> place-fishguard.html | Carreg Wastad"),
     ("-> event-the-last-invasion-of-britain.html | The Last Invasion of Britain, 1797",

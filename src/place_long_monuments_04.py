@@ -554,6 +554,8 @@ LONG["carn-llidi-burial-chambers"] = _page([
      "-> place-carn-wnda-llanwnda.html | Carn Wnda, Llanwnda"),
     ("-> place-garn-gilfach-pencaer.html | Garn Gilfach, Pencaer",
      "-> place-garn-gilfach-pencaer.html | Garn Gilfach, Pencaer"),
+    ("-> place-rhos-y-clegyrn-and-the-crosses-of-pencaer.html | Rhos y Clegyrn and the Crosses of Pencaer",
+     "-> place-rhos-y-clegyrn-and-the-crosses-of-pencaer.html | Rhos y Clegyrn a Chroesau Pen-caer"),
     ("-> place-carregsamson.html | Carreg Samson, Abercastle",
      "-> place-carregsamson.html | Carreg Samson, Abercastell"),
     ("-> place-pentreifan.html | Pentre Ifan",

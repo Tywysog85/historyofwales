@@ -236,6 +236,33 @@ CITES[_GTY] = src(
     url=_GPCU + "103464", lang="cy")
 
 
+# ---------- added in batch 20: four more stones round Maenclochog (prefix m34x-) ----------
+_XTD = "m34x-cadw-templedruid"
+_XPS = "m34x-cadw-prysg-south"
+_XPN = "m34x-cadw-prysg"
+_XCM = "m34x-cadw-cilmoor"
+_PX = ",".join([_XTD, _XPS, _XPN, _XCM])
+CITES[_XTD] = src(
+    "Cadw: PE522", "Cadw: PE522", "Temple Druid Standing Stone, Maenclochog, scheduled monument PE522", *_CADW,
+    "Cadw’s description: a standing stone 1.8 m tall, 1.5 m wide and 0.5 m deep, oriented north-north-east to south-south-west, on a gentle east-facing slope in the grounds of a private house; earthfast, with a pointed top. Standing stones are dated to the Bronze Age; this one is one of a complex of prehistoric monuments in the area.",
+    "Disgrifiad Cadw: maen hir 1.8 m o uchder, 1.5 m o led a 0.5 m o ddyfnder, yn wynebu o’r gogledd-gogledd-ddwyrain i’r de-de-orllewin, ar lethr esmwyth sy’n wynebu’r dwyrain yn nhir tŷ preifat; mae’n sownd yn y ddaear, a’i frig yn bigfain. Dyddir meini hirion i’r Oes Efydd; mae hwn yn un o gyfres o henebion cynhanesyddol yn yr ardal.",
+    url=_AM + "131701-temple-druid-standing-stone-maenclochog")
+CITES[_XPS] = src(
+    "Cadw: PE409", "Cadw: PE409", "Standing Stone South of Prysg Farm, Maenclochog, scheduled monument PE409", *_CADW,
+    "Cadw’s description: a standing stone 0.7 m by 0.4 m at the base and 1.8 m high, tapering to a bluntly pointed tip.",
+    "Disgrifiad Cadw: maen hir 0.7 m wrth 0.4 m wrth ei fôn ac 1.8 m o uchder, yn meinhau at flaen pigfain swrth.",
+    url=_AM + "131645-standing-stone-south-of-prysg-farm-maenclochog")
+CITES[_XPN] = src(
+    "Cadw: PE118", "Cadw: PE118", "Standing Stone near Prysg Farm, Maenclochog, scheduled monument PE118", *_CADW,
+    "Cadw’s description: a standing stone 2 m high, 0.9 m broad and 0.7 m deep.",
+    "Disgrifiad Cadw: maen hir 2 m o uchder, 0.9 m o led a 0.7 m o ddyfnder.",
+    url=_AM + "131634-standing-stone-near-prysg-farm-maenclochog")
+CITES[_XCM] = src(
+    "Cadw: PE521", "Cadw: PE521", "Standing Stone 300 m WNW of Cilmoor, Maenclochog, scheduled monument PE521", *_CADW,
+    "Cadw’s description: a standing stone 1.65 m tall, 1.3 m wide and 0.75 m deep, oriented north-west to south-east and leaning slightly to the west; earthfast, with a ragged profile and a sharply pointed top. Standing stones are dated to the Bronze Age; the stone is ‘an important local landmark and one of a number in the local area’.",
+    "Disgrifiad Cadw: maen hir 1.65 m o uchder, 1.3 m o led a 0.75 m o ddyfnder, yn wynebu o’r gogledd-orllewin i’r de-ddwyrain ac yn gwyro ychydig tua’r gorllewin; mae’n sownd yn y ddaear, a’i amlinell yn arw a’i frig yn bigfain iawn. Dyddir meini hirion i’r Oes Efydd; mae’r maen yn ‘an important local landmark and one of a number in the local area’.",
+    url=_AM + "131616-standing-stone-300m-wnw-of-cilmoor-maenclochog")
+
 # ---------- page 1: Dyffryn and the stones of Puncheston ----------
 LONG["dyffryn-circle-and-the-stones-of-puncheston"] = _page([
     ("In the hill country south of Mynydd Preseli, round the village of Puncheston in north Pembrokeshire, five Bronze Age monuments are protected by law. On the west side of the valley of the Afon Syfynwy stands the Dyffryn stone circle, a ring of low stones round a worn-down cairn. Two and a half miles to the north, on open moorland under the rocks of Cerrig Lladron, three stones stand in a row. West of the circle, in the fields round Puncheston itself, rise three great single stones: Carreg Quoitan, Parc Maen Llwyd and Fagwr-Fran.[[cite:" + _P1 + "]]",
@@ -400,14 +427,16 @@ LONG["dyffryn-circle-and-the-stones-of-puncheston"] = _page([
 
 # ---------- page 2: the standing stones of Maenclochog ----------
 LONG["standing-stones-of-maenclochog"] = _page([
-    ("Maenclochog, the village on its hill below the southern slopes of Mynydd Preseli in north Pembrokeshire, is named after a stone. Round it, in the fields between the Afon Syfynwy and the mountain, four Bronze Age monuments are protected by law: the tall tapering stone of Budloy, the pair of stones at Cornel-Bach, the Galchen-Fach stone, and the stone on the rounded slopes of Mynydd Crwn.[[cite:" + _P2 + "," + _FMA + "]]",
-     "Mae Maenclochog, y pentref ar ei fryn islaw llethrau deheuol Mynydd Preseli yng ngogledd Sir Benfro, wedi’i enwi ar ôl maen. O’i amgylch, yn y caeau rhwng Afon Syfynwy a’r mynydd, mae pedair heneb o’r Oes Efydd wedi’u gwarchod gan y gyfraith: maen tal meinhau Budloy, y pâr o feini yng Nghornel-Bach, maen Galchen-Fach, a’r maen ar lethrau crwn Mynydd Crwn.[[cite:" + _P2 + "," + _FMA + "]]"),
+    ("Maenclochog, the village on its hill below the southern slopes of Mynydd Preseli in north Pembrokeshire, is named after a stone. Round it, in the fields between the Afon Syfynwy and the mountain, four Bronze Age monuments are protected by law: the tall tapering stone of Budloy, the pair of stones at Cornel-Bach, the Galchen-Fach stone, and the stone on the rounded slopes of Mynydd Crwn, with four more stones east and south-south-west of the village at Temple Druid, Prysg and Cilmoor.[[cite:" + _P2 + "," + _FMA + "]]",
+     "Mae Maenclochog, y pentref ar ei fryn islaw llethrau deheuol Mynydd Preseli yng ngogledd Sir Benfro, wedi’i enwi ar ôl maen. O’i amgylch, yn y caeau rhwng Afon Syfynwy a’r mynydd, mae pedair heneb o’r Oes Efydd wedi’u gwarchod gan y gyfraith: maen tal meinhau Budloy, y pâr o feini yng Nghornel-Bach, maen Galchen-Fach, a’r maen ar lethrau crwn Mynydd Crwn, gyda phedwar maen arall i’r dwyrain ac i’r de-de-orllewin o’r pentref yn Temple Druid, Prysg a Cilmoor.[[cite:" + _P2 + "," + _FMA + "]]"),
     ("Cadw dates the four to the Bronze Age, about 2300–800 BC. Around them lay many more stones once, circles and cromlechs among them, and the old writers recorded how many were broken up. The stones that still stand are the survivors of one of the great prehistoric landscapes of Wales.[[cite:" + _P2 + "," + _IPR + "," + _LMA + "]]",
      "Mae Cadw yn dyddio’r pedair i’r Oes Efydd, tua 2300–800 CC. O’u hamgylch gorweddai llawer mwy o feini unwaith, cylchoedd a chromlechi yn eu plith, a chofnododd yr hen awduron faint a dorrwyd. Y meini sy’n dal i sefyll yw goroeswyr un o dirweddau cynhanesyddol mawr Cymru.[[cite:" + _P2 + "," + _IPR + "," + _LMA + "]]"),
     ("|| Kind | Bronze Age standing stones[[cite:" + _P2 + "]]",
      "|| Math | Meini hirion o’r Oes Efydd[[cite:" + _P2 + "]]"),
     ("|| Monuments | Budloy Standing Stone (PE342); Cornel-Bach Standing Stones (PE286); Galchen-Fach Stone (PE287); Mynydd Crwn Standing Stone (PE500)[[cite:" + _P2 + "]]",
      "|| Henebion | Maen Hir Budloy (PE342); Meini Hirion Cornel-Bach (PE286); Maen Galchen-Fach (PE287); Maen Hir Mynydd Crwn (PE500)[[cite:" + _P2 + "]]"),
+    ("|| More monuments | Temple Druid Standing Stone (PE522); Standing Stone South of Prysg Farm (PE409); Standing Stone near Prysg Farm (PE118); Standing Stone 300 m WNW of Cilmoor (PE521)[[cite:" + _PX + "]]",
+     "|| Rhagor o henebion | Maen Hir Temple Druid (PE522); Maen Hir i’r De o Fferm Prysg (PE409); Maen Hir ger Fferm Prysg (PE118); Maen Hir 300 m i’r Gorllewin-gogledd-orllewin o Cilmoor (PE521)[[cite:" + _PX + "]]"),
     ("|| Where | Round Maenclochog, on the southern slopes of Mynydd Preseli, north Pembrokeshire[[cite:" + _P2 + "]]",
      "|| Ble | O amgylch Maenclochog, ar lethrau deheuol Mynydd Preseli, gogledd Sir Benfro[[cite:" + _P2 + "]]"),
     ("|| Date | Bronze Age, about 2300–800 BC (Cadw)[[cite:" + _P2 + "]]",
@@ -516,10 +545,22 @@ LONG["standing-stones-of-maenclochog"] = _page([
     ("Cadw’s line for such stones is that they are thought to be of religious or ceremonial significance.[[cite:" + _CQ + "," + _PM + "]] Each of the four keeps its own shape: Budloy tall and tapering, the Cornel-Bach pair a broad boulder and a more pointed stone, Galchen-Fach with a flat stone at its foot, and Mynydd Crwn standing alone on the rounded hillside.[[cite:" + _P2 + "," + _IMA + "]]",
      "Llinell Cadw am feini o’r fath yw y credir eu bod o arwyddocâd crefyddol neu seremonïol.[[cite:" + _CQ + "," + _PM + "]] Mae pob un o’r pedwar yn cadw’i siâp ei hun: Budloy yn dal ac yn meinhau, pâr Cornel-Bach yn glogfaen llydan a maen mwy pigfain, Galchen-Fach â maen gwastad wrth ei droed, a Mynydd Crwn yn sefyll ar ei ben ei hun ar y llethr crwn.[[cite:" + _P2 + "," + _IMA + "]]"),
 
+    ("## Four More Stones: Temple Druid, Prysg and Cilmoor",
+     "## Pedwar Maen Arall: Temple Druid, Prysg a Cilmoor"),
+    ("Four more standing stones near the village are scheduled by Cadw: three to its east, round the farms of Temple Druid and Prysg, and one to its south-south-west, by Cilmoor. Cadw dates such stones to the Bronze Age, and with them eight scheduled standing-stone sites surround Maenclochog.[[cite:" + _PX + "," + _P2 + "]]",
+     "Mae Cadw wedi cofrestru pedwar maen hir arall ger y pentref: tri i’r dwyrain ohono, o amgylch ffermydd Temple Druid a Prysg, ac un i’r de-de-orllewin, ger Cilmoor. Mae Cadw yn dyddio meini o’r fath i’r Oes Efydd, a chyda hwy mae wyth safle meini hirion cofrestredig o amgylch Maenclochog.[[cite:" + _PX + "," + _P2 + "]]"),
+    ("!! mon-temple-druid", "!! mon-temple-druid"),
+    ("The Temple Druid stone stands on a gentle east-facing slope in the grounds of a private house: 1.8 metres tall, 1.5 metres wide and 0.5 metres deep, set north-north-east to south-south-west, earthfast, with a pointed top. Cadw counts it one of a complex of prehistoric monuments in the area.[[cite:" + _XTD + "]] It stands on the farm once called Bwlch y clawdd, which took the name Temple Druid from the cromlech whose measurements Fenton recorded.[[cite:" + _FTD + "]]",
+     "Saif maen Temple Druid ar lethr esmwyth sy’n wynebu’r dwyrain yn nhir tŷ preifat: 1.8 metr o uchder, 1.5 metr o led a 0.5 metr o ddyfnder, yn wynebu o’r gogledd-gogledd-ddwyrain i’r de-de-orllewin, yn sownd yn y ddaear, a’i frig yn bigfain. Mae Cadw yn ei gyfrif yn un o gyfres o henebion cynhanesyddol yn yr ardal.[[cite:" + _XTD + "]] Saif ar y fferm a elwid gynt yn Bwlch y clawdd, a gafodd yr enw Temple Druid o’r gromlech y cofnododd Fenton ei mesuriadau.[[cite:" + _FTD + "]]"),
+    ("Prysg lies beside it. The stone near Prysg farm, about 50 yards from the Temple Druid stone, is 2 metres high, 0.9 metres broad and 0.7 metres deep; the stone south of the farm, about 170 yards to its south-west, rises 1.8 metres from a base 0.7 by 0.4 metres to a bluntly pointed tip.[[cite:" + _XPN + "," + _XPS + "," + _XTD + "]] They stand on the farm of the lost Prysg cromlech, and Cadw schedules them as Bronze Age standing stones.[[cite:" + _IPR + "," + _XPN + "," + _XPS + "]]",
+     "Mae Prysg wrth ei ymyl. Mae’r maen ger fferm Prysg, tua 50 llathen o faen Temple Druid, yn 2 fetr o uchder, 0.9 metr o led a 0.7 metr o ddyfnder; mae’r maen i’r de o’r fferm, tua 170 llathen i’r de-orllewin ohono, yn codi 1.8 metr o fôn 0.7 wrth 0.4 metr at flaen pigfain swrth.[[cite:" + _XPN + "," + _XPS + "," + _XTD + "]] Safant ar fferm cromlech goll Prysg, ac mae Cadw yn eu cofrestru fel meini hirion o’r Oes Efydd.[[cite:" + _IPR + "," + _XPN + "," + _XPS + "]]"),
+    ("The fourth stone stands 300 metres west-north-west of Cilmoor, 1.0 mile west-south-west of Temple Druid and 0.7 miles south-west of Galchen-Fach. It is 1.65 metres tall, 1.3 metres wide and 0.75 metres deep, set north-west to south-east and leaning slightly west, with a ragged outline and a sharply pointed top. Cadw calls it ‘an important local landmark and one of a number in the local area’.[[cite:" + _XCM + "," + _XTD + "," + _GF + "]]",
+     "Saif y pedwerydd maen 300 metr i’r gorllewin-gogledd-orllewin o Cilmoor, 1.0 milltir i’r gorllewin-de-orllewin o Temple Druid a 0.7 milltir i’r de-orllewin o Galchen-Fach. Mae’n 1.65 metr o uchder, 1.3 metr o led a 0.75 metr o ddyfnder, yn wynebu o’r gogledd-orllewin i’r de-ddwyrain ac yn gwyro ychydig tua’r gorllewin, a’i amlinell yn arw a’i frig yn bigfain iawn. Mae Cadw yn ei alw’n ‘an important local landmark and one of a number in the local area’.[[cite:" + _XCM + "," + _XTD + "," + _GF + "]]"),
+
     ("## The Ringing Stone and Its Neighbours",
      "## Y Maen Clochog a’i Gymdogion"),
-    ("Maenclochog carries a stone in its name, and the old writers told how the ringing stones that gave it were broken. Round the village the cromlech of Temple Druid, the cromlech of Prysg and the circles and tombs of Eithbed went the same way. Yet four standing stones of the Bronze Age have lasted through it all, at Budloy, Cornel-Bach, Galchen-Fach and Mynydd Crwn, three of them measured by the Royal Commission a century ago, and all four protected by Cadw today. With the Dyffryn circle by the Syfynwy and the bluestone hills above, they keep the south side of Preseli what it has always been: one of the great places of the ancient story of Wales, named in the Cymraeg of the people who have lived there ever since.[[cite:" + _P2 + "," + _FMA + "," + _LMA + "," + _FTD + "," + _IPR + "]]",
-     "Mae Maenclochog yn cario maen yn ei enw, ac adroddodd yr hen awduron sut y torrwyd y meini canu a’i rhoddodd. O amgylch y pentref aeth cromlech Temple Druid, cromlech Prysg a chylchoedd a beddau Eithbed yr un ffordd. Eto mae pedwar maen hir o’r Oes Efydd wedi para drwy’r cyfan, yn Budloy, Cornel-Bach, Galchen-Fach a Mynydd Crwn, tri ohonynt wedi’u mesur gan y Comisiwn Brenhinol ganrif yn ôl, a’r pedwar wedi’u gwarchod gan Cadw heddiw. Gyda chylch Dyffryn wrth y Syfynwy a bryniau’r cerrig gleision uwchben, maent yn cadw ochr ddeheuol y Preseli yr hyn a fu erioed: un o lefydd mawr hanes hynafol Cymru, wedi’i enwi yng Nghymraeg y bobl a fu’n byw yno byth ers hynny.[[cite:" + _P2 + "," + _FMA + "," + _LMA + "," + _FTD + "," + _IPR + "]]"),
+    ("Maenclochog carries a stone in its name, and the old writers told how the ringing stones that gave it were broken. Round the village the cromlech of Temple Druid, the cromlech of Prysg and the circles and tombs of Eithbed went the same way. Yet four standing stones of the Bronze Age have lasted through it all, at Budloy, Cornel-Bach, Galchen-Fach and Mynydd Crwn, three of them measured by the Royal Commission a century ago, and all four protected by Cadw today, with four more at Temple Druid, Prysg and Cilmoor. With the Dyffryn circle by the Syfynwy and the bluestone hills above, they keep the south side of Preseli what it has always been: one of the great places of the ancient story of Wales, named in the Cymraeg of the people who have lived there ever since.[[cite:" + _P2 + "," + _FMA + "," + _LMA + "," + _FTD + "," + _IPR + "]]",
+     "Mae Maenclochog yn cario maen yn ei enw, ac adroddodd yr hen awduron sut y torrwyd y meini canu a’i rhoddodd. O amgylch y pentref aeth cromlech Temple Druid, cromlech Prysg a chylchoedd a beddau Eithbed yr un ffordd. Eto mae pedwar maen hir o’r Oes Efydd wedi para drwy’r cyfan, yn Budloy, Cornel-Bach, Galchen-Fach a Mynydd Crwn, tri ohonynt wedi’u mesur gan y Comisiwn Brenhinol ganrif yn ôl, a’r pedwar wedi’u gwarchod gan Cadw heddiw, gyda phedwar arall yn Temple Druid, Prysg a Cilmoor. Gyda chylch Dyffryn wrth y Syfynwy a bryniau’r cerrig gleision uwchben, maent yn cadw ochr ddeheuol y Preseli yr hyn a fu erioed: un o lefydd mawr hanes hynafol Cymru, wedi’i enwi yng Nghymraeg y bobl a fu’n byw yno byth ers hynny.[[cite:" + _P2 + "," + _FMA + "," + _LMA + "," + _FTD + "," + _IPR + "]]"),
 
     ("-> place-dyffryn-circle-and-the-stones-of-puncheston.html | Dyffryn Stone Circle and the Stones of Puncheston",
      "-> place-dyffryn-circle-and-the-stones-of-puncheston.html | Cylch Cerrig Dyffryn a Meini Cas-mael"),
@@ -546,8 +587,8 @@ PLACES = [
      "Pum heneb o’r Oes Efydd o amgylch Cas-mael islaw’r Preseli: cylch cerrig Dyffryn o amgylch ei garnedd wrth y Syfynwy, rhes feini Cerrig Lladron, a meini hirion Carreg Quoitan, Parc Maen Llwyd a Fagwr-Fran."),
     ("standing-stones-of-maenclochog", "The Standing Stones of Maenclochog", "Meini Hirion Maenclochog", "ancient", 51.92169, -4.81433,
      "Bronze Age", "stone", "",
-     "Four Bronze Age standing stones round Maenclochog, the village named after a ringing stone: Budloy, the Cornel-Bach pair, Galchen-Fach and Mynydd Crwn on the southern slopes of Preseli.",
-     "Pedwar maen hir o’r Oes Efydd o amgylch Maenclochog, y pentref a enwyd ar ôl maen sy’n canu: Budloy, pâr Cornel-Bach, Galchen-Fach a Mynydd Crwn ar lethrau deheuol y Preseli."),
+     "Four Bronze Age standing stones round Maenclochog, the village named after a ringing stone: Budloy, the Cornel-Bach pair, Galchen-Fach and Mynydd Crwn on the southern slopes of Preseli, with four more at Temple Druid, Prysg and Cilmoor.",
+     "Pedwar maen hir o’r Oes Efydd o amgylch Maenclochog, y pentref a enwyd ar ôl maen sy’n canu: Budloy, pâr Cornel-Bach, Galchen-Fach a Mynydd Crwn ar lethrau deheuol y Preseli, gyda phedwar arall yn Temple Druid, Prysg a Cilmoor."),
 ]
 
 PHOTOS = {

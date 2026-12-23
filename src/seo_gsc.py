@@ -4546,3 +4546,23 @@ DC24B = {"battle-gwerthrynion-castle-taken.html": "Ym mis Gorffennaf 1202 gorfod
          "person-mary-dillwyn.html": "Mary Dillwyn o Benlle’r-gaer, Abertawe, ffotograffydd benywaidd cyntaf Cymru, a dynnodd y ffotograff cyntaf o wên a’r cyntaf o ddyn eira."}
 assert all(len(v) <= 65 for v in list(T24B.values()) + list(TC24B.values()))
 T.update(T24B); TC.update(TC24B); D.update(D24B); DC.update(DC24B)
+
+# 24 Dec 2026 early, searched-pages batch 17 (old texts are never "tales")
+T24C = {"person-stanley-baker.html": "Sir Stanley Baker: Ferndale Miner’s Son Who Made Zulu, 1964",
+        "person-cynon-ap-clydno.html": "Cynon Son of Clydno: Hero of Y Gododdin and Owain’s Fountain",
+        "person-dafydd-ab-ifan-ab-einion.html": "Dafydd ab Ifan ab Einion: Holding Harlech Castle, 1460–1468",
+        "person-dafydd-elis-thomas.html": "Dafydd Elis-Thomas: First Llywydd of the Assembly, 1999–2011"}
+TC24C = {"person-stanley-baker.html": "Syr Stanley Baker: mab glöwr o Lynrhedynog a wnaeth Zulu",
+         "person-cynon-ap-clydno.html": "Cynon fab Clydno: arwr y Gododdin a stori ffynnon Owain",
+         "person-dafydd-ab-ifan-ab-einion.html": "Dafydd ab Ifan ab Einion: cwnstabl Harlech a gwarchae 1468",
+         "person-dafydd-elis-thomas.html": "Dafydd Elis-Thomas: Llywydd cyntaf y Cynulliad, 1999–2011"}
+D24C = {"person-stanley-baker.html": "Sir Stanley Baker of Ferndale: the Rhondda miner’s son who starred in The Cruel Sea and Hell Drivers, and produced and starred in Zulu (1964).",
+        "person-cynon-ap-clydno.html": "A prince of the Old North who led at Catraeth in Y Gododdin, and the knight of Arthur’s court whose story of the fountain sends Owain on his quest.",
+        "person-dafydd-ab-ifan-ab-einion.html": "The Welsh captain who held Harlech Castle for Lancaster from 1460 until the siege of August 1468, remembered with the Men of Harlech.",
+        "person-dafydd-elis-thomas.html": "Youngest MP in 1974, leader of Plaid Cymru, chairman of the Welsh Language Board and first Presiding Officer of the National Assembly, 1999–2011."}
+DC24C = {"person-stanley-baker.html": "Syr Stanley Baker o Lynrhedynog: mab y glöwr o’r Rhondda a serennodd yn The Cruel Sea a Hell Drivers, ac a gynhyrchodd ac a serennodd yn Zulu (1964).",
+         "person-cynon-ap-clydno.html": "Tywysog o’r Hen Ogledd a arweiniodd yng Nghatraeth yn y Gododdin, a’r marchog yn llys Arthur y mae ei stori am y ffynnon yn anfon Owain ar ei antur.",
+         "person-dafydd-ab-ifan-ab-einion.html": "Y capten o Gymro a ddaliodd gastell Harlech dros Lancaster o 1460 hyd warchae Awst 1468, a gofir gyda Gwŷr Harlech.",
+         "person-dafydd-elis-thomas.html": "Yr Aelod Seneddol ieuengaf yn 1974, arweinydd Plaid Cymru, cadeirydd Bwrdd yr Iaith a Llywydd cyntaf y Cynulliad, 1999–2011."}
+assert all(len(v) <= 65 for v in list(T24C.values()) + list(TC24C.values()))
+T.update(T24C); TC.update(TC24C); D.update(D24C); DC.update(DC24C)
