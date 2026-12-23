@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-23", "Gaer Llwyd, Heston Brake and the Tombs Above the Tawe", "Gaer Llwyd, Heston Brake a Beddrodau uwchben Tawe",
+     "More Monuments of Wales: the Gaer Llwyd burial chamber in Gwent, the long barrows of Heston Brake and Thornwell by the Severn, and the great tombs of Carn Llechart and Pen-yr-Alltwen above the Tawe.",
+     "Rhagor o Henebion Cymru: siambr gladdu Gaer Llwyd yng Ngwent, hirgrugau Heston Brake a Thornwell ger Hafren, a beddrodau mawr Carn Llechart a Phen-yr-Alltwen uwchben Tawe.",
+     "place-gaer-llwyd-burial-chamber.html"),
     ("2026-12-23", 'Prydydd y Moch, Daniel and Gwilym Rhyfel', 'Prydydd y Moch, Daniel a Gwilym Rhyfel',
      'Six more old poems now have their full story: Daniel ap Llosgwrn Mew’s elegy for Owain Gwynedd, Gwilym Rhyfel’s plea to Dafydd ab Owain, Hywel ab Owain Gwynedd’s poem of Rhuddlan, and three poems of Prydydd y Moch for Bleddyn, Rhodri ab Owain and Gruffudd ap Llywelyn. Three more poem pages by Lewys Glyn Cothi and Dafydd Nanmor gained an In Brief box and questions.',
      'Mae gan chwe hen gerdd arall eu stori lawn: marwnad Daniel ap Llosgwrn Mew i Owain Gwynedd, dadolwch Gwilym Rhyfel i Ddafydd ab Owain, cerdd Hywel ab Owain Gwynedd am Ruddlan, a thair cerdd gan Brydydd y Moch i Fleddyn, i Rodri ab Owain ac i Ruffudd ap Llywelyn. Cafodd tair tudalen arall gan Lewys Glyn Cothi a Dafydd Nanmor flwch Yn Gryno a chwestiynau.',
