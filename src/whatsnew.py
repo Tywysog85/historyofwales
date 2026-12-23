@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-23", 'The Love Poems of Hywel ab Owain Gwynedd', 'Cerddi Serch Hywel ab Owain Gwynedd',
+     'Six more old poems now have their full story: four poems of the prince-poet Hywel ab Owain Gwynedd, among them his love for a white fort and for summer time, the Circuit of the war band of Owain Cyfeiliog, and Gwynfardd Brycheiniog’s poem to the Lord Rhys. Ann Griffiths’s pilgrim hymns and two pages of Iolo Goch gained an In Brief box and questions.',
+     'Mae gan chwe hen gerdd arall eu stori lawn: pedair cerdd gan y tywysog-fardd Hywel ab Owain Gwynedd, yn eu plith ei serch at gaer wen ac at amser haf, Cylch teulu Owain Cyfeiliog, a cherdd Gwynfardd Brycheiniog i’r Arglwydd Rhys. Cafodd emynau pererin Ann Griffiths a dwy dudalen gan Iolo Goch flwch Yn Gryno a chwestiynau.',
+     'text-hywel-caraf-gaer-wen.html'),
     ("2026-12-23", 'Hywel ab Owain Gwynedd and the Privileges of Powys', 'Hywel ab Owain Gwynedd a Breiniau Gwŷr Powys',
      'Six more old poems now have their full story: Cynddelw’s Privileges of the Men of Powys, his Deathbed Song and his verses to Owain Gwynedd’s war band, the greeting to Gwilym Rhyfel, and two poems of the prince-poet Hywel ab Owain Gwynedd. Three hymn pages by Pantycelyn and Ann Griffiths gained an In Brief box and questions.',
      'Mae gan chwe hen gerdd arall eu stori lawn: Breiniau Gwŷr Powys a Marwysgafn Cynddelw a’i gerdd i deulu Owain Gwynedd, y cyfarch i Wilym Rhyfel, a dwy gerdd gan y tywysog-fardd Hywel ab Owain Gwynedd. Cafodd tair tudalen o emynau gan Bantycelyn ac Ann Griffiths flwch Yn Gryno a chwestiynau.',
@@ -4731,6 +4735,7 @@ if WAITING:
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "2026-12-23|text-hywel-caraf-gaer-wen.html": ['texts/hywel-caraf-gaer-falch', 'texts/hywel-asswynaf', 'texts/hywel-caraf-gaer-wen', 'texts/hywel-caraf-amser-haf', 'texts/owain-cyfeiliog-cylch', 'texts/gwynfardd-rhys', 'texts/ann-griffiths-pilgrim', 'texts/iolo-goch-himself', 'texts/iolo-goch-st-asaph'],
     "2026-12-23|text-hywel-gorfynwy.html": ['texts/breiniau-gwyr-powys', 'texts/marwysgafn-cynddelw', 'texts/cynddelw-teulu-owain-gwynedd', 'texts/gwilym-ryfel-hanpych', 'texts/hywel-gorfynwy', 'texts/hywel-fy-newis', 'texts/pantycelyn-saviour', 'texts/pantycelyn-pilgrim', 'texts/ann-griffiths-myrtles'],
     "2026-12-23|text-gwelygorddau-powys.html": ['texts/cynddelw-gwirawd-owain', 'texts/cynddelw-llywelyn', 'texts/cynddelw-gwenwynwyn-englynion', 'texts/cynddelw-marwnad-iorwerth-goch', 'texts/gwelygorddau-powys', 'texts/cynddelw-cylch-llywelyn', 'texts/canu-heledd', 'texts/cyfoesi-myrddin', 'texts/y-gododdin'],
     "2026-12-23|text-cynddelw-gwenwynwyn-awdl.html": ['texts/cynddelw-marwnad-ithel', 'texts/cynddelw-gwenwynwyn-awdl', 'texts/cynddelw-gwenwynwyn-detholeis', 'texts/cynddelw-marwnad-bleddyn', 'texts/cynddelw-meibion-dwywg', 'texts/cynddelw-ednyfed', 'texts/pen-urien', 'texts/armes-prydein-fawr', 'texts/yr-oianau'],
