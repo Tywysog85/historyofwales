@@ -83,6 +83,11 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 - **Own hero caption on a shared photo** (23 Dec 2026): a PAGE "c:" hero takes its caption from `EXTRA[file]`, so a reused photo shows the first page's caption (Jim Sullivan showed Steve Robinson's). Give the new page its own `EXTRA` under the other spelling already in `src/photo_files.json` (e.g. `Cardiff_Arms_Park_(25551339775).jpg`) and point PAGE at that.
 - **Geograph search without a key (23 Dec 2026):** `syndicator.php` now answers "API Key Required. Grace Quota Exhausted"; use `https://api.geograph.org.uk/api-facetql.php?select=id,title,realname,wgs84_lat,wgs84_long&match=<place>` (lat/long come back in radians), then `api/photo/<id>/?output=json` for details. The Geograph web pages show a security check to curl from the cloud, so check photos by eye.
 
+Added 23 Dec (cartoons pages):
+- Writing a page as (English, Cymraeg) pairs, `_T = [(en, cy), …]` then `P_EN`/`P_CY` from it, keeps the two languages level (`src/lr_jerry_the_tyke.py`).
+- Wikimedia answers the cloud with 429 and `tools/fetch_photos.py` then keeps a 330 px copy: send photos to the PC (`tools/pc_jobs.json`, `photos`, with `git add -f tools/photos_wanted.txt`) and check the sizes that come back.
+- The PC `photos` job builds the site first, so a new `c:` page-top picture needs its `EXTRA` entry in `src/pictures.py` before you push the request; `FETCHING_PHOTOS=1` in the cloud lets a trial build finish while the pictures are still coming, but do not commit its `src/page_keep*.tsv`: they hold the pictures’ temporary Commons names, and the real build then stops on "picture gone".
+
 - **Sycharth swap, 23 Dec evening** (138 MB, 7 parts): `recon_test_copy.py` and `recon_poster.js` now work on his viewer unaided. Before a swap, list his `name/label/text` strings and map words against `tools/recon_cy/<id>.json`; open the test copy with `?cy#cy` to read the Welsh notes, map and gate button.
 
 - **Glyndyfrdwy swap, 23 Dec evening** (223 MB, 12 parts): doubt words in his notes go in `TEXT_FIXES` (`tools/add_recon.py`) with the Welsh under the corrected English; a hidden view can open from the address (`#lodge-hearth`, inside the lodge), so look at it too.

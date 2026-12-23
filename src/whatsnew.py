@@ -11,6 +11,18 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-23", "Jerry the Tyke: The Cardiff Dog Who Took Felix the Cat’s Place", "Jerry the Tyke: Y Ci o Gaerdydd a Gymerodd Le Felix the Cat",
+     "A new long read: the two cinema projectionists of 1925 who drew the first cartoon series made in Wales, and the dog who argued with his maker.",
+     "Erthygl hir newydd: dau dafluniwr sinema 1925 a luniodd y gyfres gartŵn gyntaf a wnaed yng Nghymru, a’r ci a ddadleuai â’i grëwr.",
+     "story-jerry-the-tyke.html"),
+    ("2026-12-23", "SuperTed, Sam Tân and Wil Cwac Cwac: The Cartoons Made in Wales", "SuperTed, Sam Tân a Wil Cwac Cwac: Y Cartwnau a Wnaed yng Nghymru",
+     "A new long read: a bear in a tea towel, a duck who was late for school, a fireman from Pontypandy and Hamlet by way of Moscow.",
+     "Erthygl hir newydd: arth mewn lliain sychu llestri, hwyaden a oedd yn hwyr i’r ysgol, dyn tân o Bontypandy a Hamlet drwy Moscow.",
+     "story-cartoons-made-in-wales.html"),
+    ("2026-12-23", "The Night S4C Went on the Air", "Y Noson yr Aeth S4C ar yr Awyr",
+     "The full story of 1 November 1982: how a channel was won, built on a blank sheet of paper, and opened with SuperTed.",
+     "Stori lawn 1 Tachwedd 1982: sut yr enillwyd sianel, ei chodi ar ddalen wag, a’i hagor gyda SuperTed.",
+     "event-s4c-goes-on-air.html"),
     ("2026-12-23", "Glyndyfrdwy in 3D: The Harvest Field and the Park Lodge", "Glyndyfrdwy mewn 3D: Cae’r Cynhaeaf a Phorthordy’r Parc",
      "My 3D model of Owain Glyndŵr’s manor in the Dee valley on 16 September 1400 now shows the harvest: strips of golden stubble with sheaves in rows, a plough team at work, hay ricks by the river, and red deer around the lodge in Owain’s park.",
      "Mae fy model 3D o faenor Owain Glyndŵr yn nyffryn Dyfrdwy ar 16 Medi 1400 bellach yn dangos y cynhaeaf: lleiniau o sofl euraid ag ysgubau mewn rhesi, gwedd aradr wrth ei gwaith, teisi gwair ger yr afon, a cheirw coch o amgylch y porthordy ym mharc Owain.",
