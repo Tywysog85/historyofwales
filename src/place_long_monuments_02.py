@@ -288,6 +288,8 @@ LONG["kings-quoit-manorbier"] = _page([
      "-> place-manorbier-castle.html | Castell Maenorbŷr"),
     ("-> person-gerallt-gymro.html | Gerald of Wales",
      "-> person-gerallt-gymro.html | Gerallt Gymro"),
+    ("-> place-penally-cross-knightston-and-llan.html | The Penally Cross, the Knightston Stone and Llan",
+     "-> place-penally-cross-knightston-and-llan.html | Croes Penalun, Maen Knightston a Llan"),
     ("## What Did the Antiquarians Record?",
      "## Beth a Gofnododd yr Hynafiaethwyr?"),
     ("King’s Quoit was well known to the antiquarians of the nineteenth century. Sir Gardner Wilkinson described it in one of the volumes of the British Archaeological Association, and it was noticed in Archaeologia Cambrensis before the fuller account of 1865, which was printed with a new and more exact drawing.[[cite:m02-barnwell-manorbeer,m02-hlj1865]]",

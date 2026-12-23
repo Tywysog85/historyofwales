@@ -141,8 +141,8 @@ DEHEUBARTH = T("Cadell ap Rhodri", "d. 909", ("King of Seisyllwg", "Brenin Seisy
           ("Son of Gwenllian. Married Gwenllian, daughter of Madog ap Maredudd of Powys. He held the first recorded eisteddfod, at Cardigan, in 1176.",
            "Mab Gwenllian. Priododd Gwenllian, merch Madog ap Maredudd o Bowys. Cynhaliodd yr eisteddfod gyntaf a gofnodwyd, yn Aberteifi, yn 1176."),
           P("yr-arglwydd-rhys"), crown=True, id="lord-rhys", kids=[
-         T("Gwenllian ferch Rhys", note=("The genealogies make her the wife of Ednyfed Fychan, the steward of Llywelyn Fawr, and so a foremother of the Tudors.",
-                                          "Yn ôl yr achau, hi oedd gwraig Ednyfed Fychan, distain Llywelyn Fawr, ac felly un o hynafiaid y Tuduriaid."),
+         T("Gwenllian ferch Rhys", "d. 1236", note=("The wife of Ednyfed Fychan, the steward of Llywelyn Fawr, and so a foremother of the Tudors. Two chronicles record her death.",
+                                          "Gwraig Ednyfed Fychan, distain Llywelyn Fawr, ac felly un o hynafiaid y Tuduriaid. Mae dau gronicl yn cofnodi ei marw."), link=P("gwenllian-ferch-rhys"),
            id="gwenllian-ferch-rhys", goto=("ednyfed-fychan", "The Tudors of Penmynydd", "Tuduriaid Penmynydd")),
          T("Maelgwn ap Rhys", "d. 1231", ("Lord of Ceredigion", "Arglwydd Ceredigion"), crown=True),
          T("Rhys Gryg", "d. 1234", ("Lord of Ystrad Tywi", "Arglwydd Ystrad Tywi"), ("Held Dinefwr, and fought beside Llywelyn Fawr.", "Daliodd Ddinefwr, ac ymladdodd ochr yn ochr â Llywelyn Fawr."), crown=True),

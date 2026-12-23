@@ -240,6 +240,8 @@ LONG["llech-y-drybedd-nevern"] = _page([
      "Dywed Buchedd Brynach iddo ymsefydlu yn Nanhyfer, yng ngolwg Carn Ingli, a dringo’r mynydd i weddïo.[[cite:t3e-lbs-brynach]] Yn y fynwent saif y groes gerfiedig fawr a fesurodd Lewis yn ‘a single stone, thirteen feet high’, wedi’i cherfio ar bob ochr â chroesau a chlymau.[[cite:m03-lewis]] Roedd y beddrod ar y bryn i’r gogledd-ddwyrain eisoes filoedd o flynyddoedd oed pan gododd y sant ei eglwys yn y dyffryn."),
     ("-> place-nanhyfer.html | Nevern and its cross",
      "-> place-nanhyfer.html | Nanhyfer a’i chroes"),
+    ("-> place-crosses-of-eglwyswrw-and-nevern.html | The Crosses of Eglwyswrw, Cilgwyn and Nevern",
+     "-> place-crosses-of-eglwyswrw-and-nevern.html | Croesau Eglwyswrw, Cilgwyn a Nanhyfer"),
     ("-> person-brynach.html | Saint Brynach",
      "-> person-brynach.html | Sant Brynach"),
     ("## The Family of Tombs in Cemais",

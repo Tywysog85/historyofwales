@@ -1,0 +1,10 @@
+"""In Brief for the monuments page, batch 24, part 47 (23 Dec 2026): the long barrows of Pipton, Ffostyll, Little Lodge
+and Pen-y-Wyrlod, Llanigon (text in src/place_long_monuments_47.py; every fact here is from that page and its Cadw,
+Crawford, Price and Lewis sources)."""
+
+BRIEF = {
+    "place-long-barrows-of-gwernyfed-and-llanigon.html": dict(
+        en="Four scheduled Neolithic long barrows lie between Talgarth, Glasbury and Hay-on-Wye in Brycheiniog: the two Ffostyll barrows above the Afon Llynfi (BR002), Pipton (BR029), Little Lodge (BR067) and Pen-y-Wyrlod on the common above Llanigon (BR012). Carnhuanawc called the Ffostyll mounds the most notable graves he had seen in Wales, in his Hanes Cymru of 1842. C. E. Vulliamy dug Ffostyll between 1921 and 1923 and found the remains of at least nine people in the southern chamber. H. N. Savory showed in 1950 that Pipton is a horned, side-chambered Cotswold-Severn tomb with a false portal. The Pen-y-Wyrlod chamber at Llanigon, dug in 1920–21, held men, women and children, blue glass beads and a coin of Crispus (AD 317–326).",
+        cy="Mae pedwar hirgrug Neolithig cofrestredig rhwng Talgarth, y Clas-ar-Wy a’r Gelli Gandryll ym Mrycheiniog: dau hirgrug Ffostyll uwchben Afon Llynfi (BR002), Pipton (BR029), Little Lodge (BR067) a Phen-y-wyrlod ar y comin uwchben Llanigon (BR012). Galwodd Carnhuanawc dwmpathau Ffostyll y beddrodau mwyaf nodedig a welsai yng Nghymru, yn ei Hanes Cymru yn 1842. Cloddiodd C. E. Vulliamy Ffostyll rhwng 1921 a 1923 a chael gweddillion o leiaf naw o bobl yn y siambr ddeheuol. Dangosodd H. N. Savory yn 1950 fod Pipton yn feddrod Cotswold-Hafren corniog â siambrau yn ei ochrau a phorth ffug. Roedd siambr Pen-y-wyrlod yn Llanigon, a gloddiwyd yn 1920–21, yn dal dynion, menywod a phlant, gleiniau gwydr glas a darn arian o gyfnod Crispus (317–326 OC).",
+        about=dict(jobTitle=None, events=[], alternateName=["Ffostyll Long Barrows", "Pipton Long Barrow", "Little Lodge Long Barrow", "Pen-y-Wyrlod Long Barrow, Llanigon"], homeLocation=["Talgarth", "Glasbury", "Llanigon"])),
+}
