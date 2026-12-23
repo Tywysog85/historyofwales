@@ -38,7 +38,6 @@ texts/cynddelw-owain-cyfeiliog
 texts/cynddelw-rhys-ap-gruffudd
 texts/cynddelw-teulu-owain-gwynedd
 texts/cynddelw-un-arglwydd
-texts/daniel-marwnad-owain
 texts/deus-duw
 texts/einion-ap-gwgon-llywelyn
 texts/einion-ap-madog-gruffudd
@@ -70,7 +69,6 @@ texts/gruffudd-ap-gwrgenau-gruffudd-ap-cynan
 texts/gwalchmai-marwnad-madog
 texts/gwernen-englynion
 texts/gwgon-brydydd-llywelyn
-texts/gwilym-ryfel-dadolwch
 texts/gyc-moli-duw
 texts/gyc-yn-enw-domini
 texts/hirlas
@@ -125,16 +123,13 @@ texts/phylip-marwnad-rhys-ieuanc
 texts/phylip-rhys-gryg
 texts/prydydd-moch-arwyrain-rhodri
 texts/prydydd-moch-arwyrain-rhodri-2
-texts/prydydd-moch-awdl-rhodri
 texts/prydydd-moch-bygwth-dafydd
 texts/prydydd-moch-bygwth-gruffudd
 texts/prydydd-moch-canu-bychan
 texts/prydydd-moch-canu-dafydd
 texts/prydydd-moch-canu-i-dduw
 texts/prydydd-moch-canu-mawr
-texts/prydydd-moch-croeso-gruffudd
 texts/prydydd-moch-cyfarch-dafydd
-texts/prydydd-moch-englyn-bleddyn
 texts/prydydd-moch-englynion-llywelyn
 texts/prydydd-moch-gruffudd-ap-cynan
 texts/prydydd-moch-gruffudd-ap-hywel

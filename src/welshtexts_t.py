@@ -47,11 +47,11 @@ _WHO = {
                    "Ganwyd Llywelyn ab Iorwerth, Llywelyn Fawr, yn 1173, yn ŵyr i Owain Gwynedd. Enillodd Wynedd yn y 1190au, ac erbyn "
                    "1216 roedd yn arglwydd ar bron y cyfan o Gymru. Priododd Siwan, merch y Brenin John, a bu farw yn 1240 yn abaty "
                    "Aberconwy, lle’i claddwyd." + _L + "[[cite:gr-dwb-llywelyn]]"),
-    "madog": _w("Madog ap Gruffudd Maelor ruled northern Powys, the land called Powys Fadog after his grandfather Madog ap Maredudd, from "
-                "1191 until his death in 1236. In 1201 he founded the Cistercian abbey of Valle Crucis near Llangollen, in the vale the "
-                "Welsh called Glyn Egwestl, and he was buried there." + _L,
-                "Rheolodd Madog ap Gruffudd Maelor ogledd Powys, y wlad a elwid yn Bowys Fadog ar ôl ei daid Madog ap Maredudd, o 1191 "
-                "hyd ei farw yn 1236. Yn 1201 sefydlodd abaty Sistersaidd Glyn y Groes ger Llangollen, yn y glyn a elwid yn Llyn "
+    "madog": _w("Madog ap Gruffudd Maelor ruled northern Powys, the land that came to be called Powys Fadog, from "
+                "1191 until his death in 1236. In 1201 he founded the Cistercian abbey of Valle Crucis near Llangollen, at the place the "
+                "Welsh called Llyn Egwestl, and he was buried there." + _L,
+                "Rheolodd Madog ap Gruffudd Maelor ogledd Powys, y wlad a ddaeth i’w galw’n Bowys Fadog, o 1191 "
+                "hyd ei farw yn 1236. Yn 1201 sefydlodd abaty Sistersaidd Glyn y Groes ger Llangollen, yn y lle a elwid yn Llyn "
                 "Egwestl, ac yno y’i claddwyd." + _L),
     "dafydd": _w("Dafydd ap Llywelyn was the son of Llywelyn ab Iorwerth and Joan, daughter of King John. He followed his father as "
                  "prince of Gwynedd in 1240, led the princes of Wales against Henry III in 1245, and died early in 1246. A dadolwch is "
@@ -229,11 +229,11 @@ _P = {
         "Yna daw’r llinellau sy’n gwneud y gerdd hon yn annwyl: mae llinell ar ôl llinell yn dechrau ag ‘Aduwyn’. ‘Aduwyn met a gwlet gwledic hylwyt’; ‘Aduwyn haf hirwyn kein llwyn canllwyt’; ‘Aduwyn march penhill ebrill ebrwyt’; ‘Aduwyn ym gware gwaew ac arwyt’, ‘ysgwyd ar deur ysgwyt’. Ac yna: ‘Aduwynach kynach kennyf boed rwyt / Keinuoli keli kalonnogrwyt’.",
         ["gwalchmai-ap-meilyr"], "g:trea-red-book"),
     "einion-wan-marwnad-madog": ("Einion Wan’s elegy for Madog ap Gruffudd", "Marwnad Madog ap Gruffudd Maelor gan Einion Wan", "36", "Madog ap Gruffudd Maelor", "Madog ap Gruffudd Maelor", "madog", "w",
-        "Englynion of mourning for the lord of Powys Fadog, laid to rest in Glyn Egwestl, the vale of his own abbey of Valle Crucis.",
+        "Englynion of mourning for the lord of Powys Fadog, laid to rest at Llyn Egwestl, in the vale of his own abbey of Valle Crucis.",
         "Englynion o alar am arglwydd Powys Fadog, a gladdwyd yn Llyn Egwestl, glyn ei abaty ei hun, Glyn y Groes.",
         "‘Neud rhaid am Fadawg’, the poem opens: the death of Madog is a need and a grief to the peoples, the hawk of battles, a proud king. The poet’s heart is an ebbing wave and a broken shield for him. The englynion are chained, each taking up the last word of the one before: ‘brodyr maeth’, ‘Maeth Madawg’; ‘canmlwydd’, ‘Canmlwydd’. Madog was a warrior who should have lived a hundred years, to keep the peace.",
         "‘Neud rhaid am Fadawg trengi ciwdodoedd / Gwalch cadoedd cadrfalch ri’, mae’r gerdd yn agor. Mae calon y bardd yn ‘trai calon donn’. Mae’r englynion wedi’u cadwyno, pob un yn codi gair olaf yr un o’i flaen: ‘brodyr maeth’, ‘Maeth Madawg’; ‘canmlwydd’, ‘Canmlwydd’. Roedd Madog yn ‘Aerwr oreu pei canmlwydd’, ‘I fad gynnhal heddwch’.",
-        "He was the lion of battle and the shield of fifteen lands. Now he lies ‘yn llawr llynn Egwestl’, in the ground of Glyn Egwestl, the vale where his abbey of Valle Crucis stands. The poet has lost the most generous of lords, a wolf at the front of the fight. It ends with his name in full, ‘Traws maws Madawg mab Gruffudd’, and the poet’s own grief.",
+        "He was the lion of battle and the shield of fifteen lands. Now he lies ‘yn llawr llynn Egwestl’, in the ground of Llyn Egwestl, the vale where his abbey of Valle Crucis stands. The poet has lost the most generous of lords, a wolf at the front of the fight. It ends with his name in full, ‘Traws maws Madawg mab Gruffudd’, and the poet’s own grief.",
         "Roedd ‘Ef oedd aerllew arllwybr cad / Ef oedd arlleng pymthengwlad’. Nawr mae’n gorwedd ‘yn llawr llynn Egwestl’, y glyn lle saif ei abaty, Glyn y Groes. Collodd y bardd ‘Hael or rhwy’, ‘Blaidd blaengar’. Mae’n gorffen â’i enw’n llawn, ‘Traws maws Madawg mab Gruffudd’, a galar y bardd ei hun.",
         ["madog-ap-gruffudd-maelor"], "g:place-llangollen"),
     "einion-wan-madog": ("Einion Wan to Madog ap Gruffudd: a lord who never says no", "Einion Wan i Fadog ap Gruffudd", "mad", "Madog ap Gruffudd Maelor", "Madog ap Gruffudd Maelor", "madog", "w",

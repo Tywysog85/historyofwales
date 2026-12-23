@@ -990,7 +990,7 @@ ADD["battle:redan1855"] = dict(
         "Diolchodd gorchymyn y dydd y gatrawd ei hun i’r swyddogion a’r dynion am y modd dewr y cyrchasant o’r bumed linell dan "
         "dân trwm iawn. Teimlai’r prif swyddog i’r byw golli cynifer o hen filwyr profedig, a soniodd yn falch am benderfyniad y "
         "dynion iau i gadw enw catrawd a fu erioed mor enwog.[[cite:f22a-cary-1855]]",
-        "Anrhydeddwyd arweinydd y fintai fach a ddug yr ajwtant yn ôl hefyd. Am ymddygiad nodedig ar faes y gad gwnaed y "
+        "Anrhydeddwyd arweinydd y fintai fach a ddug yr adjiwtant yn ôl hefyd. Am ymddygiad nodedig ar faes y gad gwnaed y "
         "Lans-gorpral Robert Shields yn gorpral, a rhoddodd Ymerawdwr Ffrainc iddo Groes y Lleng Anrhydedd. Fe’i cyflwynwyd "
         "iddo yn Aldershot ar 18 Awst 1856, pan orchmynnodd y Cyrnol Bunbury fod enwau’r pedwar milwr dewr a’i dilynodd i’w "
         "cofnodi yng nghofnodion y gatrawd ‘as bright examples for the future’, yn esiamplau disglair i’r dyfodol.[[cite:f22a-cary-1855]]",
@@ -1000,7 +1000,7 @@ ADD["battle:redan1855"] = dict(
         "Is-gyrnol Bunbury. Arhosodd y gatrawd mewn cytiau o flaen Sevastopol drwy’r gaeaf. Ar 13 Tachwedd ffrwydrodd ystordy "
         "powdr trên gwarchae de’r Ffrancwyr gan ddinistrio’r rhan fwyaf o wersyll yr Adran Ysgafn; lladdwyd y Preifat J. Durkin "
         "a’r Preifat M. Sheppard, ac anafwyd chwech arall.[[cite:f22a-cary-1855]]",
-        "Daeth rhoddion o gartref, yn eu plith dri chist o ddillad cynnes a anfonodd yr Arglwydd Dinefwr tua diwedd y flwyddyn. "
+        "Daeth rhoddion o gartref, yn eu plith dair cist o ddillad cynnes a anfonodd yr Arglwydd Dinefwr tua diwedd y flwyddyn. "
         "Nos Galan cynhaliodd Lysons ‘a capital little party of Royal Welchmen’, gyda gêm o gwmpas y bwrdd, swper a chaneuon, ac "
         "yfasant iechyd 1856. Pan ddaeth y flwyddyn newydd i mewn gydag eira, gosododd y ddwy frigâd i frwydr chwarae â pheli eira: "
         "daliodd y Ffiwsilwyr bedwar ar ddeg o swyddogion yn garcharorion a mynnu hanner coron gan bob un yn bridwerth, a "

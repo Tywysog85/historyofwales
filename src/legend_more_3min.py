@@ -223,7 +223,7 @@ ADD["gelert"] = dict(en=[
     "## Cylart yng nghyffiniau Eifionydd",
     "Mewn siarter o’r priordy o oes Llywelyn Fawr gelwir y lle yn Beth Kellarth. Yn 1784 argraffodd Edward Jones hen bennill yn ei Musical and Poetical Relicks of the Welsh Bards: claddwyd y medrus Gylart yng nghyffiniau Eifionydd, a byddai’n darparu cinio parod i’w heliwr ar ddydd hela’r carw.[[cite:lg3-wcd-celert]]",
     "## Y priordy a’r tywysogion",
-    "Safai’r priordy’n agos at dywysogion Gwynedd. Yn 1258 tystiodd ei brior i siarter gan Llywelyn ap Gruffudd ochr yn ochr ag abadau Enlli ac Aberconwy, ac yn 1269 cyfnewidiodd Llywelyn diroedd â’r canoniaid, gan roi iddynt diroedd yn nes at eu tŷ. O tua 1286 fe’i gelwid yn briordy Dyffryn y Santes Fair yn Eryri, a thua 1406 safodd ei brior, Matheus, gydag Owain Glyndŵr a chyhoeddwyd ef yn herwr gan Harri IV am hynny.[[cite:lg3-monastic-beddgelert]]",
+    "Safai’r priordy’n agos at dywysogion Gwynedd. Yn 1258 tystiodd ei brior i siarter gan Lywelyn ap Gruffudd ochr yn ochr ag abadau Enlli ac Aberconwy, ac yn 1269 cyfnewidiodd Llywelyn diroedd â’r canoniaid, gan roi iddynt diroedd yn nes at eu tŷ. O tua 1286 fe’i gelwid yn briordy Dyffryn y Santes Fair yn Eryri, a thua 1406 safodd ei brior, Matheus, gydag Owain Glyndŵr a chyhoeddwyd ef yn herwr gan Harri IV am hynny.[[cite:lg3-monastic-beddgelert]]",
 ])
 
 # ---------------------------------------------------------------- Owain Glyndŵr
@@ -284,7 +284,7 @@ ADD["blodeuwedd"] = dict(en=[
 # ---------------------------------------------------------------- Melangell
 CITES["lg3-wcd-melangell"] = dict(short=_WCD, t="A Welsh Classical Dictionary: Melangell, St.", by=_WCD_BY,
     note=("The saint of Pennant Melangell in Powys Wenwynwyn; her festival is variously given, but 27 May seems the most probable; Bonedd y Saint makes her the daughter of Rhicwlff ap Tudwal Tudclyd by Ethni Wyddeles (Ethni the Irishwoman); a Latin Life of her, calling her Monacella, survives in various copies, all late.",
-          "Santes Pennant Melangell ym Mhowys Wenwynwyn; rhoddir ei gŵyl ar wahanol ddyddiau, ond 27 Mai sydd debycaf; mae Bonedd y Saint yn ei gwneud yn ferch i Rhicwlff ap Tudwal Tudclyd ac Ethni Wyddeles; mae Buchedd Ladin iddi, sy’n ei galw’n Monacella, ar glawr mewn amryw gopïau, pob un yn ddiweddar."),
+          "Santes Pennant Melangell ym Mhowys Wenwynwyn; rhoddir ei gŵyl ar wahanol ddyddiau, ond 27 Mai sydd debycaf; mae Bonedd y Saint yn ei gwneud yn ferch i Ricwlff ap Tudwal Tudclyd ac Ethni Wyddeles; mae Buchedd Ladin iddi, sy’n ei galw’n Monacella, ar glawr mewn amryw gopïau, pob un yn ddiweddar."),
     url=_WCD_URL, lang="en")
 CITES["lg3-cpat-melangell"] = dict(short=("Clwyd-Powys Archaeological Trust", "Ymddiriedolaeth Archaeolegol Clwyd-Powys"), t="Montgomeryshire Churches Survey: Church of St Melangell, Pennant Melangell (HER 19470)",
     by=("Clwyd-Powys Archaeological Trust (now Heneb)", "Ymddiriedolaeth Archaeolegol Clwyd-Powys (Heneb erbyn hyn)"),
@@ -305,7 +305,7 @@ ADD["melangell"] = dict(en=[
     "Today a pilgrims’ path, Pererindod Melangell, runs fifteen miles from Pont Llogel in the Dyfnant Forest, past Lake Vyrnwy and over the moors to Llangynog, on a way trodden for centuries by pilgrims, quarrymen and drovers.[[cite:lg3-pererindod]]",
 ], cy=[
     "## Ei theulu a’i gŵyl",
-    "Mae Bonedd y Saint yn ei gwneud yn ferch i Rhicwlff fab Tudwal Tudclyd ac i Ethni Wyddeles, a 27 Mai yw ei dydd gŵyl yn fwyaf tebyg. Mae ei Buchedd Ladin, sy’n ei galw’n Monacella, wedi dod i lawr mewn sawl copi.[[cite:lg3-wcd-melangell]]",
+    "Mae Bonedd y Saint yn ei gwneud yn ferch i Ricwlff fab Tudwal Tudclyd ac i Ethni Wyddeles, a 27 Mai yw ei dydd gŵyl yn fwyaf tebyg. Mae ei Buchedd Ladin, sy’n ei galw’n Monacella, wedi dod i lawr mewn sawl copi.[[cite:lg3-wcd-melangell]]",
     "## Y bedd a’r bedyddfaen",
     "Mae cloddio yn yr eglwys wedi dod o hyd i fynwent gynharach, gyda chladdedigaethau o’r Oes Efydd yn ei hymyl, ac mae’r eglwys yn cadw bedyddfaen o’r 1100au. Yn 1751 ailgodwyd Cell-y-bedd, a gosodwyd slab mawr o lechfaen, sydd yn ôl traddodiad yn nodi ei bedd, yn ei llawr uwchben bedd ag ymyl o gerrig.[[cite:lg3-cpat-melangell]]",
     "## Pererindod Melangell",
