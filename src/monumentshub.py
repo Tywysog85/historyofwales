@@ -13,7 +13,9 @@ def setup(build_globals):
 
 GROUPS = [  # (heading EN, heading CY, place ids, newest first)
     ("Burial Chambers and Cromlechs", "Siambrau Claddu a Chromlechi",
-     ["maen-chwyf-and-the-stones-of-rhosybol", "hendrefor-and-the-stones-of-cwm-cadnant", "bryn-yr-hen-bobl-and-the-tombs-of-plas-newydd",
+     ["standing-stones-of-the-alaw", "standing-stones-of-llanfechell", "henblas-and-the-stone-of-malltraeth",
+      "standing-stones-of-glynllifon", "bwlch-y-ddeufaen-and-the-old-road", "sling-and-the-stones-of-arfon",
+      "maen-chwyf-and-the-stones-of-rhosybol", "hendrefor-and-the-stones-of-cwm-cadnant", "bryn-yr-hen-bobl-and-the-tombs-of-plas-newydd",
       "pant-y-saer-and-the-tombs-of-benllech", "tombs-and-stones-of-four-crosses", "tombs-and-stones-of-west-llyn",
       "tombs-of-eifionydd", "bachwen-and-the-monuments-of-clynnog", "carneddau-hengwm-and-the-circles-of-ardudwy",
       "tombs-of-dyffryn-ardudwy-and-llanfair", "tyddyn-bleiddyn-and-ffynnon-fair-cefn", "monuments-of-llandrillo",
@@ -31,6 +33,9 @@ GROUPS = [  # (heading EN, heading CY, place ids, newest first)
      ["maen-llia-standing-stone", "cerrig-duon-stone-circle", "bryn-cader-faner-cairn-circle", "ty-mawr-standing-stone",
       "penrhosfeilw-standing-stones", "harolds-stones-trellech", "gors-fawr-stone-circle", "druids-circle-penmaenmawr",
       "carn-menyn-bluestones", "castell-bryngwyn-prehistoric-enclosure"]),
+    # (review list 9, no. 208) the inscribed stones and crosses, from pages already on the site
+    ("Inscribed Stones and Crosses", "Cerrig Arysgrifenedig a Chroesau",
+     ["carewcross", "maenachwyfan", "eliseg", "margam", "nanhyfer"]),
 ]
 
 READS = [  # (link, label EN, label CY, title EN, title CY, line EN, line CY)

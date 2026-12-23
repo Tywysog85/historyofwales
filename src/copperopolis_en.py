@@ -35,6 +35,7 @@ P = [
  "The mixture at Hafod in 1848 shows what this meant. Ore from the English south-west could be treated alongside material from Cuba and Burra in South Australia. Swansea’s furnaces brought distant mining districts into one production system.[[cite:op-commodities]]",
  "!! hafod",
  "Historians Chris Evans and Olivia Saunders describe this as a globally integrated industry. Their research also follows the different kinds of labour within it: skilled migrants, enslaved Africans and indentured workers. These people did not share the same rights or conditions. A history told only from the Welsh end of the voyage misses much of the work that made the metal possible.[[cite:op-worldcopper]]",
+ "-> story-welsh-copper-chile.html | The Welsh Copper Workers of Chile",
  "## The Vivians and the growing town",
  "Hafod grew on land between the Swansea Canal and the Tawe. Coal could arrive from inland, while river wharves handled ore and finished products. The works helped draw a new settlement around them. From about 1837, the Vivians developed the planned streets of Trevivian, now part of Hafod.[[cite:op-cadw]]",
  "!! trevivian",

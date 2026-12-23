@@ -1,0 +1,41 @@
+# -*- coding: utf-8 -*-
+"""Question-and-answer sets, batch sd12c (23 December 2026): Saint Cado and Caw of Prydyn, in English and Cymraeg."""
+
+FAQ = {
+    "person-cado.html": [
+        ("Who was Saint Cado?",
+         "Cado, also called Cador, Cadwy and Cattw, was a prince of Dumnonia, the kingdom of Devon and Cornwall, and a son of Geraint ab Erbin, the hero who fell at Llongborth. The Welsh lists count him with his brothers Cyngar, Iestyn and Selyf among the saints of Llancarfan.",
+         "Pwy oedd Sant Cado?",
+         "Roedd Cado, a elwir hefyd Cador, Cadwy a Chattw, yn dywysog Dyfnaint, teyrnas Dyfnaint a Chernyw, ac yn fab i Geraint ab Erbin, yr arwr a syrthiodd yn Llongborth. Mae rhestrau Cymru’n ei gyfrif gyda’i frodyr Cyngar, Iestyn a Selyf ymhlith saint Llancarfan."),
+        ("What does the Life of Saint Carannog say about Cado and Arthur?",
+         "It says that Cato and Arthur reigned together in that country, dwelling at Dindraithou. Carannog tamed a serpent that had laid waste twelve parts of the land of Carrum and led it to Cato’s castle, and the king gave him Carrum for ever by a written deed.",
+         "Beth a ddywed Buchedd Sant Carannog am Gado ac Arthur?",
+         "Dywed fod Cato ac Arthur yn teyrnasu ynghyd yn y wlad honno, yn trigo yn Nindraethwy. Dofodd Carannog sarff a oedd wedi difa deuddeg rhan o dir Carrum a’i harwain i gaer Cato, a rhoddodd y brenin Carrum iddo am byth trwy weithred ysgrifenedig."),
+        ("What honours do the Welsh stories give him?",
+         "In the Dream of Rhonabwy, Cadwr, Earl of Cornwall, is the man whose duty it is to arm the king on days of battle. The Triads name Cadwr among the three battle-knights of Arthur’s court, and Cadwy son of Geraint among the three men best towards guests and strangers.",
+         "Pa anrhydeddau a rydd y storïau Cymraeg iddo?",
+         "Ym Mreuddwyd Rhonabwy, Cadwr, Iarll Cernyw, yw’r gŵr y mae’n ddyletswydd arno arfogi’r brenin ar ddyddiau brwydr. Mae’r Trioedd yn enwi Cadwr ymhlith tri chadfarchog llys Arthur, a Chadwy fab Geraint ymhlith y tri gŵr gorau wrth westeion a dieithriaid."),
+        ("Who was Cado’s son?",
+         "His son was Constantine, Cystennin, king of Dumnonia in the sixth century. The Annales Cambriae record his conversion in AD 589; he served in David’s monastery at Mynyw and is remembered at Rathin in Ireland on 11 March.",
+         "Pwy oedd mab Cado?",
+         "Ei fab oedd Cystennin, brenin Dyfnaint yn y chweched ganrif. Mae Annales Cambriae yn cofnodi ei dröedigaeth yn 589 OC; gwasanaethodd ym mynachlog Dewi ym Mynyw, ac fe’i cofir yn Rathin yn Iwerddon ar 11 Mawrth."),
+    ],
+    "person-caw-o-brydyn.html": [
+        ("Who was Caw of Prydyn?",
+         "Caw was a lord of the North who ruled in Arecluta, the country on the Clyde. The Triads count his family, with those of Brychan Brycheiniog and Cunedda Wledig, as one of the Three Saintly Lineages of the Island of Britain.",
+         "Pwy oedd Caw o Brydyn?",
+         "Arglwydd o’r Gogledd oedd Caw, a deyrnasai yn Arecluta, y wlad ar afon Clud. Mae’r Trioedd yn cyfrif ei deulu, gyda rhai Brychan Brycheiniog a Chunedda Wledig, yn un o Dair Gwelygordd Saint Ynys Prydain."),
+        ("How did Caw’s family come to Wales?",
+         "Because of the raids of the Picts and the Scots, his sons left the North for Gwynedd, where Cadwallon Lawhir and his son Maelgwn gave them lands in Ynys Môn. Welsh tradition says that Maelgwn gave Caw the lands of Twrcelyn, where his mother came from.",
+         "Sut y daeth teulu Caw i Gymru?",
+         "Oherwydd cyrchoedd y Pictiaid a’r Scotiaid, gadawodd ei feibion y Gogledd am Wynedd, lle rhoddodd Cadwallon Lawhir a’i fab Maelgwn diroedd iddynt ym Môn. Dywed traddodiad Cymreig i Faelgwn roi tiroedd Twrcelyn i Gaw, lle’r hanai ei fam."),
+        ("What does Caw do in Culhwch and Olwen?",
+         "He rides Arthur’s mare Llamrei, splits the head of the Chief Boar Ysgithrwyn with an axe and takes the tusk, keeps the blood of the witch Orddu, and at the end shaves the giant Ysbaddaden, so that Culhwch can win Olwen. Many of his sons are named among Arthur’s warriors.",
+         "Beth mae Caw yn ei wneud yn Culhwch ac Olwen?",
+         "Mae’n marchogaeth Llamrei, caseg Arthur, yn hollti pen Ysgithrwyn Pen Baedd â bwyell ac yn cymryd yr ysgithr, yn cadw gwaed y wrach Orddu, ac yn y diwedd yn eillio’r cawr Ysbaddaden, fel y gall Culhwch ennill Olwen. Enwir llawer o’i feibion ymhlith rhyfelwyr Arthur."),
+        ("Which churches are linked with Caw’s children?",
+         "In Ynys Môn, Llaneugrad and Llanallgo keep the names of Eugrad and Gallgo, Llangwyllog that of Cywyllog and Llanfaelog that of Maelog; Gwrhai is remembered at Penstrowed, and Gildas’s son Gwynog at Llanwnog.",
+         "Pa eglwysi sy’n gysylltiedig â phlant Caw?",
+         "Ym Môn, mae Llaneugrad a Llanallgo yn cadw enwau Eugrad a Gallgo, Llangwyllog enw Cywyllog a Llanfaelog enw Maelog; cofir Gwrhai ym Mhenystrywaid, a Gwynog fab Gildas yn Llanwnog."),
+    ],
+}

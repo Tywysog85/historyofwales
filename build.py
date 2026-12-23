@@ -766,7 +766,7 @@ def news_item(n, big=False):
     k = len(news_pages(d, link, te))
     # on the home page a grouped line says how many pages it brings and opens the list of them (outside navigation review, Ifan 28 Nov 2026)
     more = "" if big or k < 2 else f'<a class="n-more" href="{"whatsnew.html" if n in WN.NEWS[:WN_LATEST] else _wn_part(d)}#n-{link[:-5]}">{bi(f"See all {k} pages in this update", f"Gweld pob un o’r {k} tudalen yn y diweddariad hwn")} →</a>'
-    return (f'<li class="news-item{" has-pic" if pic else ""}" data-date="{d}"{f" id={chr(34)}n-{link[:-5]}{chr(34)}" if big else ""}><a href="{link}">{pic}<span class="n-date">{bi(_news_date(d), _news_date(d, True))}</span>'
+    return (f'<li class="news-item{" has-pic" if pic else ""}" data-date="{d}" data-nid="{e(link)}"{f" id={chr(34)}n-{link[:-5]}{chr(34)}" if big else ""}><a href="{link}">{pic}<span class="n-date">{bi(_news_date(d), _news_date(d, True))}</span>'
             f'<span class="n-t">{bi(te, tc)}</span>' + (f'<span class="n-s">{bi(se, sc)}</span>' if big else "") + "</a>" + (news_group(link, d, te) if big else more) + "</li>")
 
 
@@ -933,7 +933,7 @@ def nav(active="", skip="#main", home=False):
             f'<button type="button" class="search-btn" data-search aria-label="Search‖Chwilio">{SEARCH_SVG}<span class="sb-l" aria-hidden="true">{bi("Search", "Chwilio")}</span><span class="sb-ph" aria-hidden="true">{bi("Search people, places, dates…", "Chwilio pobl, lleoedd, dyddiadau…")}</span></button>'
             f'<noscript><a class="search-btn" href="browse.html" aria-label="Browse every page, A to Z‖Pori pob tudalen, A i Y">{SEARCH_SVG}</a></noscript>'
              '<div class="lang" role="group" aria-label="Language‖Iaith"><button type="button" id="lang-en" aria-pressed="true">EN</button><button type="button" id="lang-cy" aria-pressed="false">CY</button></div>'
-            f'<a class="menu-btn" id="menu-btn" href="browse.html" aria-controls="menu" aria-label="Menu‖Dewislen" data-news="{WN.NEWS[0][0]}"><span class="bars" aria-hidden="true"><i></i><i></i></span>{bi("Menu", "Dewislen")}</a></div></nav>'
+            f'<a class="menu-btn" id="menu-btn" href="browse.html" aria-controls="menu" aria-label="Menu‖Dewislen" data-news="{WN.NEWS[0][0]}" data-news-id="{e(WN.NEWS[0][5])}"><span class="bars" aria-hidden="true"><i></i><i></i></span>{bi("Menu", "Dewislen")}</a></div></nav>'
             f'<div class="menu" id="menu" hidden><div class="wrap"><ul class="menu-big">{big}</ul><div class="menu-side"><div class="menu-groups">{more}</div>'
             f'<p class="menu-note">{bi("230,000 years of history, in English and Cymraeg.", "230,000 o flynyddoedd o hanes, yn Gymraeg ac yn Saesneg.")}</p></div>'
             # Ifan, 30 Nov 2026: the newsletter, Support the Site and Diolch at the very bottom of the Menu too, same order as the footer
@@ -992,14 +992,20 @@ DUP_IDS = []   # pages whose ids repeated (made unique below); the build reports
 
 
 def unique_ids(path, html):
-    """Every id once per page: a repeat becomes name-2, name-3..., so #links still reach the first one (outside review, 20 Nov 2026)."""
+    """Every id once per page: a repeat becomes name-2, name-3..., so #links still reach the first one (outside review, 20 Nov 2026).
+    A number already used by another id on the page is passed over, so an id written as name-2 keeps its address (item 18, 23 Dec 2026)."""
     seen = {}
+    parts = re.split(r"(<script\b.*?</script>)", html, flags=re.S)   # ids written inside scripts are left alone
+    taken = {m.group(2) for x in parts if not x.startswith("<script") for m in _ID.finditer(x)}
     def fix(m):
         k = m.group(2)
         n = seen.get(k, 0) + 1
+        if n > 1:
+            while f"{k}-{n}" in taken:
+                n += 1
+            taken.add(f"{k}-{n}")
         seen[k] = n
         return m.group(0) if n == 1 else f"{m.group(1)}{k}-{n}{m.group(3)}"
-    parts = re.split(r"(<script\b.*?</script>)", html, flags=re.S)   # ids written inside scripts are left alone
     out = "".join(x if x.startswith("<script") else _ID.sub(fix, x) for x in parts)
     if out != html:
         DUP_IDS.append(path)
@@ -1591,7 +1597,7 @@ def date_cy(d):
     t = re.sub(r"\bbefore ", "cyn ", t)
     t = re.sub(r" and ", " a ", t)
     t = re.sub(r"\bBC\b", "CC", t)
-    t = re.sub(r"\bAD (\d[\d,]*)", r"\1 OC", t)   # Welsh puts OC after the year: "bu farw tua 40 OC" (audit 21 Dec 2026, E50)
+    t = re.sub(r"\bAD (\d[\d,]*(?:au)?(?:[–-]\d[\d,]*(?:au)?)?)", r"\1 OC", t)   # "AD 70s" is "70au OC", "AD 200s–300s" is "200au–300au OC" (audit 22 Dec 2026, F012). Welsh puts OC after the year: "bu farw tua 40 OC" (audit 21 Dec 2026, E50)
     t = re.sub(r"\bAD ", "OC ", t)
     t = re.sub(r"\bwedi yr? ", "wedi’r ", t)   # "after the 6th century" -> "wedi’r 6ed ganrif"
     import cy_dates_rule  # whole period labels: "medieval", "late 1100s", "New Stone Age to Roman" (audit 14 Dec 2026 evening, M7)
@@ -1647,7 +1653,7 @@ def mabinogi_circle(slug):
             chips += c.replace("<a ", '<a aria-current="page" ', 1) if s == slug else c
         out += f'<h3 class="sub-h">{bi(en, cy)}</h3><div class="ppl">{chips}</div>'
     stories = [t for t in MT.TALES if slug in t["people"]]
-    more = " ".join(f'<a class="btn" href="mabinogi-{t["id"]}.html">{bi("The tale: " + t["en"], "Y chwedl: " + t["cy"])} →</a>' for t in stories)
+    more = " ".join(f'<a class="btn" href="mabinogi-{t["id"]}.html">{bi("The text: " + t["en"], "Y chwedl: " + t["cy"])} →</a>' for t in stories)
     more += f' <a class="btn" href="mabinogion.html">{bi("All the stories of the Mabinogion", "Holl chwedlau’r Mabinogion")} →</a> <a class="btn" href="story-mabinogi.html">{bi("Long read: the books that kept the stories", "Erthygl: y llyfrau a gadwodd y chwedlau")} →</a>'
     n = sum(1 for s in MP.ALL_IDS if s in PERSON)
     lead = bi(f"{n} people of the Mabinogi, each with a page of their own: the lords and ladies of Dyfed, the children of Llŷr and of Dôn, the heroes of the other stories, and the people who kept the stories alive.",
@@ -1849,23 +1855,23 @@ def tale_page(t, i):
     if t["legend"]:
         lg = LEGEND.get(t["legend"][7:-5])
         if lg:
-            links += f'<a class="btn solid" href="{t["legend"]}">{bi("Read the tale retold: " + lg["en"], "Darllen y chwedl: " + lg["cy"])} →</a> '
+            links += f'<a class="btn solid" href="{t["legend"]}">{bi("Read the retelling: " + lg["en"], "Darllen y chwedl: " + lg["cy"])} →</a> '
     full = LIB.FOR_PAGE.get(f'mabinogi-{t["id"]}.html')
-    if full and full[1]:   # the whole tale, the Welsh beside Lady Charlotte Guest's English (src/library.py)
-        links = f'<a class="btn solid" href="{LIB.ch_href(*full)}">{bi("Read the whole tale, the Welsh beside the English", "Darllen y chwedl gyfan, y Gymraeg wrth ochr y Saesneg")} →</a> ' + links.replace("btn solid", "btn")
+    if full and full[1]:   # the whole text, the Welsh beside Lady Charlotte Guest's English (src/library.py)
+        links = f'<a class="btn solid" href="{LIB.ch_href(*full)}">{bi("Read the whole text, the Welsh beside the English", "Darllen y chwedl gyfan, y Gymraeg wrth ochr y Saesneg")} →</a> ' + links.replace("btn solid", "btn")
     links += "".join(f'<a class="btn" href="{h}">{bi(en, cy)} →</a> ' for h, en, cy in t.get("links", []))  # extra links on a tale (e.g. a long read)
     links += (f'<a class="btn" href="story-mabinogi.html">{bi("The books that kept the stories", "Y llyfrau a gadwodd y chwedlau")} →</a> '
               f'<a class="btn" href="mabinogion.html">{bi("All the stories", "Pob chwedl")} →</a>')
     body = (f'<section class="article"><div class="wrap narrow"><p class="byline"><span>{bi(grp[1], grp[2])}</span></p>'
             f'{prose_bi(t["pEn"], t["pCy"], "story prose")}<p class="l-links">{links}</p></div></section>')
-    who = section(f'<div class="ar-circle"><div class="ppl">{ppl}</div></div>', "People of the tale", "Pobl y chwedl") if ppl else ""
+    who = section(f'<div class="ar-circle"><div class="ppl">{ppl}</div></div>', "People in the text", "Pobl y chwedl") if ppl else ""
     hero_ref = PX.PAGE.get(f'mabinogi-{t["id"]}.html', "")
     hero_file = hero_ref[2:].split("@")[0] if hero_ref.startswith("c:") else None
     figs = "".join(lit_fig(f) for f in t.get("figs", []) if f[0] != hero_file)  # the picture at the top is not shown twice
-    figs = section(f'<div class="mb-figs">{figs}</div>', "Pictures of the tale", "Lluniau’r chwedl") if figs else ""
+    figs = section(f'<div class="mb-figs">{figs}</div>', "In pictures", "Lluniau’r chwedl") if figs else ""
     pins = sum(1 for x in t["places"] if x[2] is not None)
-    where = section(f'<p class="lede">{bi(f"{pins} places in Wales where the tale happens. Tap a number to read about it.", f"{pins} o leoedd yng Nghymru lle mae’r chwedl yn digwydd. Tapiwch rif i ddarllen amdano.")}</p>'
-                    + pin_map(t["places"], "lle", f'Map of the places of {t["en"]}‖Map o leoedd {t["cy"]}'), "The places of the tale", "Lleoedd y chwedl") if t["places"] else ""
+    where = section(f'<p class="lede">{bi("1 place in Wales where the story unfolds. Tap the number to read about it." if pins == 1 else f"{pins} places in Wales where the story unfolds. Tap a number to read about it.", "1 lle yng Nghymru lle mae’r chwedl yn digwydd. Tapiwch y rhif i ddarllen amdano." if pins == 1 else f"{pins} o leoedd yng Nghymru lle mae’r chwedl yn digwydd. Tapiwch rif i ddarllen amdano.")}</p>'
+                    + pin_map(t["places"], "lle", f'Map of the places of {t["en"]}‖Map o leoedd {t["cy"]}'), "Places in the text", "Lleoedd y chwedl") if t["places"] else ""
     pager = ((f'<a class="btn" href="mabinogi-{prev_t["id"]}.html">← {bi(prev_t["en"], prev_t["cy"])}</a>' if prev_t else f'<a class="btn" href="mabinogion.html">← {bi("The Mabinogion", "Y Mabinogion")}</a>')
              + (f'<a class="btn solid" href="mabinogi-{next_t["id"]}.html">{bi(next_t["en"], next_t["cy"])} →</a>' if next_t else f'<a class="btn solid" href="mabinogion.html">{bi("The Mabinogion", "Y Mabinogion")} →</a>'))
     main = (hero(t["era"], crumbs, "book", t["n"][0], t["n"][1], t["en"], t["cy"], t["sumEn"], t["sumCy"], art="book")
@@ -2594,6 +2600,15 @@ def buy_books(items):
             f'<ul>{lis}</ul></aside>')
 
 
+def refvols(who, title):
+    """'Read online: volume 1 (1911) · volume 2 (second edition, 1912)' under a book in more than one volume (src/booklinks.py)."""
+    v = BL.volumes(who, title)
+    if not v:
+        return ""
+    return (f'<span class="ref-n ref-vols">{bi("Read online:", "Darllen ar-lein:")} '
+            + " · ".join(f'<a href="{e(u)}" target="_blank" rel="noopener">{bi(f"volume {n} ({en})", f"cyfrol {n} ({cy})")}</a>' for n, en, cy, u in v) + "</span>")
+
+
 def refs_block(key, intro=None):
     """The "Further reading and references" list (src/refs.py for long reads, src/refs2.py for other pages), with the
     Dictionary of Welsh Biography articles for the people in it. Prints for teachers too."""
@@ -2609,7 +2624,7 @@ def refs_block(key, intro=None):
             _, who, title, det, nen, ncy = it[:6]
             url = (it[6] if len(it) > 6 else "") or BL.link(who, title)
             t = f'<a href="{e(url)}" target="_blank" rel="noopener"><cite>{e(title)}</cite> ↗</a>' if url else f"<cite>{e(title)}</cite>"
-            lis.append(f'<li><span class="ref-w">{e(who)}</span>, {t} {refd(det)}<span class="ref-n">{bi(nen, ncy)}</span></li>')
+            lis.append(f'<li><span class="ref-w">{e(who)}</span>, {t} {refd(BL.edition(url, det))}<span class="ref-n">{bi(nen, ncy)}</span>{refvols(who, title)}</li>')
         if kind == "w":
             for pid in r.get("dwb", []):
                 rec = SOURCE_LINKS.get("person:" + pid, {})
@@ -2744,7 +2759,7 @@ def buyl(who, title, det=""):
 DET_CY = [(r"\blater editions from Y Lolfa\b", "argraffiadau diweddarach gan Y Lolfa"), (r", later editions\b", ", argraffiadau diweddarach"),
           (r"\bfirst published in Welsh as (.+?), (\d{4})", r"cyhoeddwyd gyntaf yn Gymraeg fel \1, \2"),
           (r"\bfirst published in Welsh by (.+?), (\d{4})", r"cyhoeddwyd gyntaf yn Gymraeg gan \1, \2"),
-          (r"\bsecond and revised edition\b", "ail argraffiad diwygiedig"), (r"\brevised edition (\d{4})", r"argraffiad diwygiedig \1"),
+          (r"\bsecond and revised edition\b", "ail argraffiad diwygiedig"), (r"\bsecond edition\b", "ail argraffiad"), (r"\brevised edition (\d{4})", r"argraffiad diwygiedig \1"),
           (r"\bin the Library on this site\b", "yn Llyfrgell y wefan hon"), (r"\bin this site’s Library\b", "yn Llyfrgell y wefan hon"),
           (r"\bearly ninth century\b", "dechrau’r nawfed ganrif"), (r"^ninth century\b", "y nawfed ganrif"),
           (r"\babout AD (\d+)", r"tua \1 OC"), (r"\babout (\d+) BC\b", r"tua \1 CC"), (r"\bc\. (\d+) AD\b", r"tua \1 OC"),
@@ -2830,7 +2845,7 @@ def bookshelf_page():
                 # the rest open from a small "Show N more" under the book, not left as plain words (review list 6, no. 97)
                 + (f' <details class="ref-more"><summary>{bi(f"Show {len(on) - 4} more", f"Dangos {len(on) - 4} arall")}</summary>'
                    + ", ".join(f'<a href="{h}">{bi(en, cy)}</a>' for h, en, cy in on[4:]) + "</details>" if len(on) > 4 else "") + "</span>") if on else ""
-        return f'<li id="{bid(it)}"><span class="ref-w">{e(who)}</span>, {t} {refd(det)}<span class="ref-n">{bi(nen, ncy)}</span>{shop}{more}</li>'
+        return f'<li id="{bid(it)}"><span class="ref-w">{e(who)}</span>, {t} {refd(BL.edition(url, det))}<span class="ref-n">{bi(nen, ncy)}</span>{refvols(who, title)}{shop}{more}</li>'
 
     def slug(x, n):
         return re.sub(r"[^a-z0-9]+", "-", x.lower())[:n].strip("-")
@@ -3080,14 +3095,68 @@ def next_card(href, why, en, cy, sen, scy, eid):
 _RN_PEOPLE = []
 
 
+_COMMON_FIRST = {"John", "William", "David", "Thomas", "Richard", "Robert", "Edward", "Owen", "Lewis", "Henry", "Mary", "Griffith", "Evan", "Evans", "Hugh",
+                 "James", "Daniel", "Samuel", "Morgan", "Rees", "Rhys", "Ieuan", "Ifan", "Charles", "George", "Steve", "Margaret", "Elizabeth", "Ann", "Gareth", "Peter", "Dafydd"}
+
+
+# Names a checker read in the story itself: someone else of that name (outside audit, 22 Dec 2026, F010)
+_NOT_THIS_PERSON = {
+    "shoni-and-dai": ("john-jones-seryddwr", "david-davies-llandinam"), "llyfr-silin": ("john-barnard-jenkins",),
+    "remedies-eyes": ("john-jones-seryddwr",), "soar-y-mynydd": ("john-jones-seryddwr", "henry-richard"), "prisoners-of-war-in-wales": ("william-jones", "evan-james-williams"),
+    "gilwern-llanelly-hill": ("lewis-jones-patagonia",), "breconshire-commons-enclosure": ("william-jones",), "deiniol-williams": ("ieuan-evans",),
+    "lifeboat-rescues": ("owain-myfyr",), "window-tax": ("david-jones-artist",), "dolgarrog-1925": ("richard-roberts-engineer", "goronwy-owen"),
+    "revolution-1688-william-lloyd": ("richard-davies",), "corris-railway": ("edward-thomas",), "great-forest-of-brecknock": ("william-jones",),
+    "red-kites": ("william-jones",), "ynys-hir": ("mary-jones", "jonathan-davies"), "blue-books": ("henry-vaughan",), "wool-and-the-looms": ("thomas-williams-llanidan",),
+    "old-churches": ("william-salesbury",), "newport-ship": ("dewi-sant",),
+    "welsh-copper-chile": ("robert-owen",),
+}
+
+
+# ...and the right person where the story gives no year beside a name many people bore
+_THIS_PERSON = {"llanwddyn": "william-morgan", "gwenllian-morgan": "henry-vaughan"}
+
+
+def _names_person(p, x):
+    """Where this story first names this very person, or -1. A whole name only ("Henry VIII" is not Henry VII, "Saint Cadog" is
+    not Saint Cado, "Henry Vaughan Johnson" is not Henry Vaughan); a name many people bore ("William Jones") counts only
+    beside a year of that person's life, the same rule as the links in the text (src/mentions.py; outside audit, 22 Dec 2026, F010)."""
+    import mentions as MEN
+    name, base, own = p[3], 0, " ".join(str(b) for b in p[2:])
+    first, last = name.split()[0], name.split()[-1]
+    shared = len(name.split()) == 2 and first in _COMMON_FIRST and last in MEN.COMMON
+    life = MEN._life(p[2])
+    skip = MEN.NOT_IF.get(f"person-{p[0]}.html")
+    paras = [re.sub(r"\[\[[^\]]*\]\]", lambda c: " " * len(c.group(0)), t) for t in x.get("pEn", []) if isinstance(t, str)]
+    if skip and re.search(skip, " ".join(paras)):
+        return -1
+    if p[0] in _NOT_THIS_PERSON.get(x["id"], ()):
+        return -1
+    for t in paras:
+        for m in re.finditer(r"(?<![\w’'-])" + re.escape(name) + r"(?![\w-])", t):
+            after = t[m.end():m.end() + 40]
+            if re.match(r"\s+(?:[A-Z][a-zâêîôûŵŷ]|ab\s|ap\s|fab\s|ferch\s)", after):
+                continue
+            if shared:
+                of = re.match(r",? of ([A-Z][\w’'-]+)", after)
+                if of and of.group(1) not in own:
+                    continue
+                if not (of or life and any(life[0] - 5 <= int(y) <= life[1] + 5 for y in re.findall(r"(?<![\d£,.])(\d{4})(?![\d,])", t))):
+                    continue
+            return base + m.start()
+        base += len(t) + 1
+    return -1
+
+
 def story_person(x):
-    """The person a long read names first who has a page of their own (a full name of three words or more is surer)."""
+    """The person a long read names first who has a page of their own; none when no name is surely that person."""
     if not _RN_PEOPLE:
         _RN_PEOPLE.extend(p for p in D.PEOPLE if len(p[3]) >= 8 and " " in p[3])
     text = " ".join(t for t in x.get("pEn", []) if isinstance(t, str))
     best = None
     # The story's own people come first when a namesake matches the short form of their name: "David Jones" in the
     # drovers' pages is David Jones of Llandovery, not the painter (outside review, 7 Dec 2026).
+    if x["id"] in _THIS_PERSON:
+        return next((q for q in D.PEOPLE if q[0] == _THIS_PERSON[x["id"]]), None)
     named = set(x.get("people") or [])
     listed = [q for q in D.PEOPLE if q[0] in named]
     for q in listed:
@@ -3095,9 +3164,9 @@ def story_person(x):
         if i >= 0 and " " in q[3] and (best is None or i < best[0]):
             best = (i, q)
     for p in _RN_PEOPLE:
-        if p[0] not in named and any(q[3].startswith(p[3] + " ") for q in listed):
+        if p[0] in named or p[3] not in text or any(q[3].startswith(p[3] + " ") for q in listed):
             continue
-        i = text.find(p[3])
+        i = _names_person(p, x)
         if i >= 0 and (best is None or i < best[0]):
             best = (i, p)
     return best[1] if best else None
@@ -3380,7 +3449,7 @@ def mabinogion_page():
                  "The great stories of medieval Wales: the Four Branches of the Mabinogi, the native stories and the three romances, kept for six hundred years in the White Book and the Red Book.",
                  "Chwedlau mawr Cymru’r Oesoedd Canol: Pedair Cainc y Mabinogi, y chwedlau brodorol a’r tair rhamant, a gadwyd am chwe chan mlynedd yn y Llyfr Gwyn a’r Llyfr Coch.", art="book", extra=jump)
             + f'<section class="article"><div class="wrap narrow">{prose_bi(MB.INTRO_EN, MB.INTRO_CY)}'
-              f'<p class="l-links"><a class="btn solid" href="library-mabinogion.html">{bi("Read every tale in full, the Welsh beside the English", "Darllen pob chwedl yn llawn, y Gymraeg wrth ochr y Saesneg")} →</a> '
+              f'<p class="l-links"><a class="btn solid" href="library-mabinogion.html">{bi("Read every text in full, the Welsh beside the English", "Darllen pob chwedl yn llawn, y Gymraeg wrth ochr y Saesneg")} →</a> '
               f'<a class="btn" href="story-mabinogi.html">{bi("Long read: the books that kept the stories, and the woman who translated them", "Erthygl: y llyfrau a gadwodd y chwedlau, a’r wraig a’u cyfieithodd")} →</a> '
               f'<a class="btn" href="person-arthur.html">{bi("Arthur, King of the Britons", "Arthur, Brenin y Brythoniaid")} →</a> '
               f'<a class="btn" href="books.html#white">{bi("The White Book and the Red Book", "Y Llyfr Gwyn a’r Llyfr Coch")} →</a> '
@@ -4304,7 +4373,7 @@ def game_page(path, kind, era, title_en, title_cy, sub_en, sub_cy, art, desc, wi
     if kind == "map":   # a town with a history page of its own gets "Read about it" too (review list 6, no. 119)
         data["TWL"] = {r["en"]: TOWNP.href(r) for r in TOWNP.pages_rows()}
     main = (hero(era, f'<a href="index.html">{SITE}</a> / <a href="play.html">{bi("Play", "Chwarae")}</a>', "book", "Play", "Chwarae", title_en, title_cy, sub_en, sub_cy, art=art)
-            + f'<section class="game-sec"><div class="wrap narrow"><div class="g-root" id="g-root" data-game="{kind}"><noscript>This game needs JavaScript.</noscript></div>'
+            + f'<section class="game-sec"><div class="wrap narrow"><div class="g-root" id="g-root" data-game="{kind}"><noscript><p>{bi("This game needs JavaScript. Without it, read on in", "Mae angen JavaScript ar y gêm hon. Hebddo, darllenwch ymlaen yn")} <a href="timeline.html">{bi("the Timeline", "y Llinell Amser")}</a>, <a href="kings.html">{bi("the kings and princes", "y brenhinoedd a’r tywysogion")}</a>, <a href="questions.html">{bi("Quick Answers", "Atebion Cyflym")}</a> {bi("or", "neu")} <a href="browse.html">{bi("every page, A to Z", "bob tudalen, A i Y")}</a>.</p></noscript></div>'  # bilingual, with useful links (review list 9, no. 218)
               f'<p class="more-row"><a class="btn" href="play.html">← {bi("All games", "Pob gêm")}</a>'
               + (f' <a class="btn solid" href="family-history.html">{bi("Trace your own Welsh family", "Olrhain eich teulu Cymreig eich hun")} →</a>' if kind == "names" else "")
               + '</p></div></section>')
@@ -4405,6 +4474,12 @@ def _pic_clue(q):
     x = q.get("x") or ["", ""]
     if x[0] and not WQ._leaks(en, *x) and not WQ._leaks(cy, *x):
         return [f"A photograph of the place to name. Clue: {x[0]}", f"Llun o’r lle i’w enwi. Cliw: {x[1]}"]
+    # (review list 9, no. 214) the description would give the answer away: the kind of place and its part of Wales instead,
+    # from the site's own place data (found by the question's link, or by the answer's name if the link was dropped)
+    pid = (q.get("l") or "").split("#")[0][6:-5] if (q.get("l") or "").startswith("place-") else ""
+    pl = PLACE_BY_ID.get(pid) or next((p for p in D.PLACES if p["en"] == en), None)
+    if pl:
+        return WQ.region_clue(pl)
     kind = WQ._kind(en)
     return [f"A photograph of the place to name: a {kind.lower()} in Wales." if kind else "A photograph of the place to name, somewhere in Wales.",
             "Llun o’r lle i’w enwi, rhywle yng Nghymru."]
@@ -4425,7 +4500,7 @@ def quiz_week_files(pages):
                 del q["l"]
             if q.get("k") == "pic" and q.get("ph") and not q.get("alt"):   # a clue written by hand in quiz_weeks.json wins (audit, 11 Dec 2026)
                 q["alt"] = _pic_clue(q)   # a text clue, so the picture question can be answered without seeing it (site check 27 Nov 2026)
-        out[f"quiz/{k}.json"] = json.dumps(dict(w, wk=k), ensure_ascii=False, separators=(",", ":"))
+        out[f"quiz/{k}.json"] = json.dumps(dict(w, wk=k, v=WQ.version(w)), ensure_ascii=False, separators=(",", ":"))
         idx.append([k, w["n"]])
     out["quiz/index.json"] = json.dumps(dict(weeks=idx, lb=LEADERBOARD), separators=(",", ":"))
     return out
@@ -4463,7 +4538,7 @@ def journey_page():
     ]
     main = (hero("kings", f'<a href="index.html">{SITE}</a>', "crown", "Your journey", "Eich taith", "Your journey through Welsh history", "Eich taith drwy hanes Cymru",
                  "Track your progress across the pages listed here: the ages, people, places, stories and legends. Each one you read is ticked off. Selected people, places and legends are cards to collect in sets, and games earn badges. This page keeps your reading progress and collected cards on this device.", "Dilynwch eich cynnydd ar draws y tudalennau a restrir yma: yr oesoedd, y bobl, y lleoedd, y straeon a’r chwedlau. Caiff pob un a ddarllenwch ei thicio. Mae pobl, lleoedd a chwedlau dethol yn gardiau i’w casglu mewn setiau, ac mae gemau’n ennill bathodynnau. Mae’r dudalen hon yn cadw eich cynnydd darllen a’ch cardiau ar y ddyfais hon.", art="sword")
-            + f'<section><div class="wrap"><div id="journey-root"><noscript>Your journey needs JavaScript.</noscript></div></div></section>' + cards_section())
+            + f'<section><div class="wrap"><div id="journey-root"><noscript><p>{bi("Your journey needs JavaScript: it is kept in this browser. Without it, read on in", "Mae angen JavaScript ar eich taith: fe’i cedwir yn y porwr hwn. Hebddo, darllenwch ymlaen yn")} <a href="timeline.html">{bi("the Timeline", "y Llinell Amser")}</a>, <a href="kings.html">{bi("the kings and princes", "y brenhinoedd a’r tywysogion")}</a>, <a href="questions.html">{bi("Quick Answers", "Atebion Cyflym")}</a> {bi("or", "neu")} <a href="browse.html">{bi("every page, A to Z", "bob tudalen, A i Y")}</a>.</p></noscript></div></div></section>' + cards_section())  # bilingual noscript with links (review list 9, no. 218)
     extra = f'<script>var JOURNEY={json.dumps(groups, ensure_ascii=False, separators=(",", ":"))};</script>\n'
     return page("journey.html", "Your journey · History of Wales", "Track the pages you have visited and the badges you have earned on History of Wales.", main, era="kings", og_type="website", extra=extra)
 
@@ -5665,7 +5740,7 @@ def welsh_page():
                  f'<ul class="phr{" nums" if sid in ("numbers", "days") else ""}">{lis}</ul></div>')
     # a Hear button beside each example word that has a real recording (review list 8, no. 186)
     letters = "".join(f'<div><b lang="cy">{e(l)}</b><p><span>{bi(en, cy)}</span><em>{bi("as in", "fel yn")} <i lang="cy">{e(ex)}</i>'
-                      f'{hear_btn(ex, ex) if _audio_slug(ex) in AUDIO_FILES else ""}</em></p></div>' for l, en, cy, ex in CYM.LETTERS)
+                      f'{hear_btn(ex, CYM.say_of(ex)) if _audio_slug(ex) in AUDIO_FILES else ""}</em></p></div>' for l, en, cy, ex in CYM.LETTERS)  # the word's sound-it-out guide, not its spelling (review list 9, no. 222)
     credits = ""
     if CYM.AUDIO_CREDITS:
         credits = "<p>" + bi("Recordings:", "Recordiadau:") + " " + "; ".join(f'{e(f)}: <a href="{e(u)}">{e(who)}</a>, {e(lic)}' for f, (who, lic, u) in CYM.AUDIO_CREDITS.items()) + "</p>"
@@ -6566,7 +6641,7 @@ def ssr_place_card(pid="caernarfon"):
     p = next(x for x in D.PLACES if x["id"] == pid)
     E = ERA[p["era"]]
     ph = place_ph(pid)
-    art = (f'<div class="art has-photo"><img src="{e(ph[0])}" alt="{e(ph[2])}" referrerpolicy="no-referrer"></div>' if ph
+    art = (f'<div class="art has-photo"><img src="{e(ph[0])}" alt="{e(ph[2] + "‖" + ph[3])}" referrerpolicy="no-referrer"></div>' if ph
            else f'<div class="art"><svg aria-hidden="true"><use href="#i-{p["ill"]}"/></svg></div>')
     return (art + f'<div style="display:grid;gap:.3rem"><h3>{bi(p["en"], p["cy"])}</h3></div>'
             f'<div class="meta"><span><b>{bi(E["en"], E["cy"])}</b></span><span>{bi(p["year"], date_cy(p["year"]))}</span><span>{latlon_bi(p["lat"], p["lon"])}</span></div>'
@@ -6875,7 +6950,7 @@ _mp_hero = (f'<header class="era-hero has-art map-hero" id="top" data-era="medie
             f'<p class="lede"><span class="l-en" lang="en">{len(D.PLACES)} historic places on one map of Wales.<span class="lede-rest"> Choose a pin to read the story behind the place, switch to Kingdoms to watch the map of Wales change, or type your town to find the history near you.</span></span>'
             f'<span class="l-cy" lang="cy">{len(D.PLACES)} o leoedd hanesyddol ar un map o Gymru.<span class="lede-rest"> Dewiswch bin i ddarllen y stori y tu ôl i’r lle, newidiwch i’r teyrnasoedd i weld map Cymru’n newid, neu teipiwch eich tref i ganfod yr hanes yn eich ymyl.</span></span></p>'
             '<p class="map-other"><span class="l-en" lang="en">This map holds the famous places of Welsh history with their stories, and the old kingdoms. For every scheduled (protected) monument in Wales, see </span><span class="l-cy" lang="cy">Mae’r map hwn yn dangos lleoedd enwog hanes Cymru a’u hanes, a’r hen deyrnasoedd. Am bob heneb gofrestredig (warchodedig) yng Nghymru, gweler </span><a href="sites.html"><span class="l-en" lang="en">the Scheduled Monuments Map</span><span class="l-cy" lang="cy">y Map Henebion Cofrestredig</span></a>.</p>'
-            '<p class="more-row"><a class="btn" href="visit.html"><span class="l-en" lang="en">Plan a day out among them →</span><span class="l-cy" lang="cy">Cynlluniwch ddiwrnod allan yn eu plith →</span></a> <a class="btn" href="courts.html"><span class="l-en" lang="en">Wales in 3D →</span><span class="l-cy" lang="cy">Cymru mewn 3D →</span></a></p>__SEARCHFIELD__</div></header>')
+            '<p class="more-row"><a class="btn cream" href="visit.html"><span class="l-en" lang="en">Plan a day out among them →</span><span class="l-cy" lang="cy">Cynlluniwch ddiwrnod allan yn eu plith →</span></a> <a class="btn" href="courts.html"><span class="l-en" lang="en">Wales in 3D →</span><span class="l-cy" lang="cy">Cymru mewn 3D →</span></a></p>__SEARCHFIELD__</div></header>')
 map_fragment = app_page("map.html", "Map of Wales · History of Wales", f"An interactive map of Welsh history: {len(D.PLACES)} historic places with their stories, the kingdoms of Wales through time, and the history near you.",
                         _mp_hero, "map_section.html", "map.html", "#map")
 # With scripts off, map.html#kingdoms (the home page's Kingdoms card) opened the places map at Caernarfon (audit, 11 Dec 2026,
@@ -6999,6 +7074,27 @@ def menu_search_items(items):
             t, c, yen, ycy, ben, bcy = HUB_LINES.get(u, (en, cy, "Page", "Tudalen", en, cy))
             out.append(dict(k="page", t=t, c=c, u=u, y=[yen, ycy], b=[ben, bcy], e="modern"))
     return out
+
+
+def write_search(out, sx, mins=None):
+    """search.json, search-core.json and search-text.json. With mins (read_time.fix's minutes for every page), each long read's
+    "N min" is the time its own page shows, English and Cymraeg each counted on their own (item 23, 23 Dec 2026)."""
+    if mins:
+        for x in sx:
+            if x["k"] == "story" and re.fullmatch(r"\d+ min", x["y"][0]):
+                en, cy = mins.get(ROUTES.url_for(x["u"])), mins.get(ROUTES.url_for("cy/" + x["u"]))
+                if not en or not cy:
+                    raise SystemExit(f"Search: no reading time was counted for {x['u']} (write_search in build.py)")
+                x["y"] = [f"{en} min", f"{cy} mun"]
+    write(os.path.join(out, "search.json"), json.dumps(sx, ensure_ascii=False, separators=(",", ":")))
+    # search in two steps (site review, 4 Dec 2026): titles first, descriptions straight after (src/static/search.js load())
+    # Both files carry the same release mark "v" (evening site check, 4 Dec 2026, item 1): search.js asks for the titles
+    # fresh, asks for the descriptions under that mark, and only joins the two when the marks match.
+    core = [[x["k"], x["t"], x["c"], x["u"], x["y"], x["e"], x.get("w") or 0, x.get("a") or 0] for x in sx]
+    text = [x["b"] for x in sx]
+    sv = hashlib.sha1(json.dumps([core, text], ensure_ascii=False).encode()).hexdigest()[:10]
+    write(os.path.join(out, "search-core.json"), json.dumps({"v": sv, "r": core}, ensure_ascii=False, separators=(",", ":")))
+    write(os.path.join(out, "search-text.json"), json.dumps({"v": sv, "b": text}, ensure_ascii=False, separators=(",", ":")))
 
 
 def search_index():
@@ -7153,8 +7249,17 @@ def _link_label(h):
     return None
 
 
+_CASTLE_CY = {   # dates the rule below would leave half in English (second check, 22 Dec 2026)
+    "late 12th–13th century": "diwedd y 12fed ganrif–y 13eg ganrif", "by 1246; gatehouse c. 1262": "erbyn 1246; porthdy tua 1262",
+    "12th century and later": "y 12fed ganrif ac wedyn", "before 1136; by 1199, completed 1203": "cyn 1136; erbyn 1199, cwblhawyd 1203",
+    "late 11th century; named 1161": "diwedd yr 11eg ganrif; enwyd 1161", "late 11th or early 12th century": "diwedd yr 11eg ganrif neu ddechrau’r 12fed ganrif",
+    "11th century": "yr 11eg ganrif", "late 1100s": "diwedd y 1100au", "rebuilt 1830s": "ailgodwyd yn y 1830au"}
+
+
 def castle_date_cy(s):
     """A castle date such as 'late 12th–13th century' or '1093; keep c. 1200' in Welsh."""
+    if s in _CASTLE_CY:
+        return _CASTLE_CY[s]
     def part(t):
         t = t.strip()
         t = re.sub(r"(\d+)(?:st|nd|rd|th)", lambda m: CY_ORD.get(int(m.group(1)), m.group(1)), t)
@@ -7665,7 +7770,9 @@ def shared_assets(pages):
     # point at "#i-castle", but the Welsh pages have <base href="../">, so "#i-castle" meant the English home page and the
     # drawings came out blank on /cy/ (audit, November 2026). "sprite.svg#i-castle" works the same in both languages.
     for name, text in list(pages.items()):
-        pages[name] = text.replace(symbols + "\n", "").replace(symbols, "").replace('href="#i-', f'href="{SPRITE_URL}#i-')
+        pages[name] = text.replace(symbols + "\n", "").replace(symbols, "")
+        # only the drawings themselves (<use>): a contents-list link to a section whose id starts with "i-" is a link within the page
+        pages[name] = re.sub(r'(<use\b[^<>]*?href=")#i-', lambda m: f'{m.group(1)}{SPRITE_URL}#i-', pages[name])
     css = style + PRINT_CSS
     _css_braces(css)
     # smaller: rules no page or script can use left out, then comments and spare spaces (src/cssmin.py). Every page, every
@@ -7969,6 +8076,10 @@ def no_new_wikipedia():
 
 def main():
     no_new_wikipedia()
+    import source_checks as SRCCHK   # sources: one name, one source; no broken markers (Ifan, 22 Dec 2026)
+    SRCCHK.check_names()
+    import five as FIVE
+    _topups = FIVE.check_topups()   # history added to a woven page after it was woven (src/five.py)
     out = os.path.join(ROOT, "_site")
     SEO.remember_local(os.path.join(out, SEO.LASTMOD_FILE))   # in case the live copy cannot be read (src/seo.py)
     shutil.rmtree(out, ignore_errors=True)
@@ -8093,6 +8204,7 @@ def main():
     import mentions as MEN   # people and places named in a long read link to their pages (outside navigation review, Ifan 28 Nov 2026)
     MEN.setup(search_index(), pages)
     pages = {name: MEN.add(name, text, bi) for name, text in pages.items()}
+    MEN.PAGES.clear(); MEN._PAGE_TXT.clear()   # it kept a second copy of every page to the end of the build (memory, 22 Dec 2026)
     pages = {name: FORUM.news_box(name, text) for name, text in pages.items()}  # the latest YesCymru headlines on the Senedd and devolution pages (src/forum.py)
     if RP.MISSING:
         print("Reference pages: links left out because the page does not exist:", ", ".join(sorted(RP.MISSING)))
@@ -8111,7 +8223,6 @@ def main():
             pages[n] = pages[n].replace("__NPAGES_FMT__", f"{n_pages:,}").replace("__NPAGES__", str(n_pages))
     print(f"Pages on the site: {n_pages:,}")
     pages = {name: IB.ld(name, text) if name.endswith(".html") else text for name, text in pages.items()}   # hidden labels (src/inbrief.py)
-    pages = {name: FQ.ld(name, text) if name.endswith(".html") else text for name, text in pages.items()}   # FAQPage labels (src/faqs.py)
     pages = {name: AB.top_byline(name, text) if name.endswith(".html") and isinstance(text, str) else text for name, text in pages.items()}   # By ... · Updated ... at the top (src/about.py)
     pages = {name: unique_ids(name, text) if name.endswith(".html") else text for name, text in pages.items()}   # after the split: each language on its own
     pages = {name: CYR.fix_page(name, text) if isinstance(text, str) and name.endswith(".html") else text for name, text in pages.items()}   # Cymraeg and the Cymry (src/cymraeg_rule.py, Ifan 24 Nov 2026)
@@ -8135,12 +8246,21 @@ def main():
     print(CYL.report())
     pages = {name: SEO.retidy_descs(text) if isinstance(text, str) and name.endswith(".html") else text for name, text in pages.items()}   # the name rules above can make a description longer ("Môn" to "Anglesey"): cut it again to 160 (audit, 14 Dec 2026)
     pages = {name: re.sub(r'href="http://(creativecommons\.org|www\.nationalarchives\.gov\.uk|nationalarchives\.gov\.uk)', r'href="https://\1', text) if isinstance(text, str) and name.endswith(".html") else text for name, text in pages.items()}   # licence links straight to https (review, 4 Dec 2026)
+    import link_labels as LKL   # two buttons with one name say which page each opens (outside audit, 22 Dec 2026, F063)
+    pages = {name: LKL.fix_page(name, text) if isinstance(text, str) and name.endswith(".html") else text for name, text in pages.items()}
+    print(LKL.report())
     pages = {name: CONTENTS.add(name, text) if isinstance(text, str) else text for name, text in pages.items()}   # a contents list on long pages (src/contents.py)
     pages = WP.alt_ids(pages)   # the language switch keeps the section: each page's headings paired with its twin's (src/welshpages.py)
     pages = ALTFILL.fill(pages)   # real alt text on card pictures, curly apostrophes in captions (src/alt_fill.py, review 4 Dec 2026)
     if DUP_IDS:   # made unique after the split; listed so the source can be tidied one day
         print(f"Repeated ids made unique on {len(DUP_IDS)} page(s): " + ", ".join(sorted(DUP_IDS)[:8]) + (" …" if len(DUP_IDS) > 8 else ""))
+    import house_names as HN   # north/south Wales, Eryri and Yr Wyddfa in the notes, quotations and hidden labels (outside audit, 22 Dec 2026, F059 and F060)
+    HN.fix_notes(CITE.S)
+    print(f"Editions: {BL.fix_editions(CITE.S)} sources name the edition of the copy they open (src/booklinks.py)")
+    SRCCHK.bad_marks(pages, CITE.S)   # broken source markers, before they become chips (src/source_checks.py)
     pages = {name: CITE.render(text, cy=name.startswith("cy/")) for name, text in pages.items()}  # sources beside the claims
+    pages = {name: HN.fix_page(name, text) if isinstance(text, str) else text for name, text in pages.items()}
+    print(HN.report())
     pages = {name: CYR.fix_page(name, text) if isinstance(text, str) and name.endswith(".html") else text for name, text in pages.items()}   # again for the notes in the sources beside the claims
     pages = {name: AB.fix_report_links(name, text) if name.endswith(".html") else text for name, text in pages.items()}   # "Spotted a mistake?" names its own page and language (site check, 26 Nov 2026)
     _cyr_bad = CYR.check(pages)   # never "Cymry (the Cymry (the Welsh))", never the Cymry for the language (site check, 26 Nov 2026)
@@ -8157,6 +8277,9 @@ def main():
         print(f"Recordings with a different number of sections from their page ({len(_sc_warn)}; the player plays them whole, re-record only when Ifan says): " + ", ".join(_sc_warn[:8]) + (" …" if len(_sc_warn) > 8 else ""))
     pages = {name: PCR.add(text, cy=name.startswith("cy/")) for name, text in pages.items()}  # credits for card pictures (src/piccredits.py)
     pages = {name: LF.fix(text) if isinstance(text, str) else text for name, text in pages.items()}  # broken outside links mended (src/linkfix.py)
+    pages = {name: FQ.ld(name, text) if isinstance(text, str) and name.endswith(".html") else text for name, text in pages.items()}   # FAQPage labels, from the questions and answers as the reader sees them (src/faqs.py)
+    FQ.missing()
+    IB.check()   # home places and In Brief texts (src/inbrief.py)
     card_jobs = share_cards(pages) if CARDS_ON else {}   # a share picture for every page, in English and Cymraeg
     # the picture-credit rules left the body for site.css on 24 Nov 2026: the old fingerprint still saw them (src/seo.py)
     SEO.OLD_DOC_FIXES[:] = [('<section class="tight pic-cr"><div', f'<section class="tight pic-cr"><style>{PCR.CSS}</style><div')]
@@ -8237,19 +8360,10 @@ def main():
     write(os.path.join(out, "feed.xml"), ROUTES.rewrite_text(feed_xml(otd_rows()), pages, BASE_URL))
     write(os.path.join(out, "feed-cy.xml"), ROUTES.rewrite_text(feed_xml(otd_rows(), cy=True), pages, BASE_URL))
     write(os.path.join(out, "whatsnew.json"), json.dumps(WN.NEWS, ensure_ascii=False))
-    sx = search_index()
-    write(os.path.join(out, "search.json"), json.dumps(sx, ensure_ascii=False, separators=(",", ":")))
-    # search in two steps (site review, 4 Dec 2026): titles first, descriptions straight after (src/static/search.js load())
-    # Both files carry the same release mark "v" (evening site check, 4 Dec 2026, item 1): search.js asks for the titles
-    # fresh, asks for the descriptions under that mark, and only joins the two when the marks match.
-    _core = [[x["k"], x["t"], x["c"], x["u"], x["y"], x["e"], x.get("w") or 0, x.get("a") or 0] for x in sx]
-    _text = [x["b"] for x in sx]
-    _sv = hashlib.sha1(json.dumps([_core, _text], ensure_ascii=False).encode()).hexdigest()[:10]
-    write(os.path.join(out, "search-core.json"), json.dumps({"v": _sv, "r": _core}, ensure_ascii=False, separators=(",", ":")))
-    write(os.path.join(out, "search-text.json"), json.dumps({"v": _sv, "b": _text}, ensure_ascii=False, separators=(",", ":")))
+    write_search(out, search_index())   # written again once the reading times are known (after RT.fix below)
     write(os.path.join(out, "robots.txt"), SEO.robots(BASE_URL))
     import llms as LLMS   # /llms.txt and /llms-full.txt for AI tools (src/llms.py, Ifan 7 Dec 2026)
-    for _n, _t in zip(("llms.txt", "llms-full.txt"), LLMS.make(pages, BASE_URL)):
+    for _n, _t in LLMS.make(pages, BASE_URL).items():   # and the same two in Cymraeg under /cy/
         write(os.path.join(out, _n), _t)
         if _n == "llms.txt":   # the home page in Markdown for AI agents that ask for it (SKILLS.md, "Markdown for agents")
             write(os.path.join(out, "index.md"), _t)
@@ -8331,15 +8445,19 @@ def main():
         print("Pages still waiting for their picture (fetching now): " + ", ".join(sorted(set(PX.MISSING))))
     else:
         PX.check_missing()  # every page has a picture of its own, never its age's stock picture (src/pictures.py)
-    RT.fix(out)  # every "N min" label worked out from the page's own article text at 230 words a minute (src/read_time.py)
+    write_search(out, search_index(), RT.fix(out))  # every "N min" label, in search too, worked out from the page's own article text at 230 words a minute (src/read_time.py)
+    SCHK.restamp(out)  # the ?v= of the scripts the build makes, from their finished text (src/site_checks.py)
     SHORT.check(out)  # every content page at least a five-minute read (src/short_reads.py)
-    import keep_info as KEEP; KEEP.check(out)  # no page loses words, poem lines, quotes, references, citations, pictures or credits against src/page_keep.tsv (src/keep_info.py, Ifan 18 Dec 2026)
+    import keep_info as KEEP; keep_save = KEEP.check(out, defer=True)  # no page loses words, poem lines, quotes, references, citations, pictures or credits against src/page_keep.tsv (src/keep_info.py, Ifan 18 Dec 2026)
     AUDIT.check(out)  # the 5 Dec 2026 audit's checks: A–Z, What's New order, gallery buttons, Welsh 3D notes, quiz, death years, long reads, Cymraeg pairs (src/audit_checks.py)
+    SRCCHK.leftover(out)
     import release_checks as RELC; RELC.check(out)  # release checks: search marks, promoted pages in search, structured data, section/map links, castle years, print (src/release_checks.py, 7 Dec 2026)
     import shared_names as SHN; SHN.check(out)  # new links to a person/place name shared by two pages or places stop until confirmed (src/shared_names.py, Ifan 7 Dec 2026)
     TCHK.check(out)  # browser titles: none missing, repeated or cut mid-bracket (src/titlecheck.py)
     SCHK.cache_urls(out)   # a changed script always gets a new ?v= (src/site_checks.py, second 30 Nov 2026 review)
     count_files(out)   # Cloudflare's 20,000-file limit: warn early, stop before an upload would fail
+    keep_save()   # the saved page counts and approvals are written only now, after every check has passed (Ifan, 22 Dec 2026)
+    EP.save_addresses(); FIVE.save_topups(_topups)   # new event addresses and newly woven pages, only after a passing build
     print(f"Built {len(pages)} pages -> {out}")
 
 

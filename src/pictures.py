@@ -456,6 +456,41 @@ EXTRA = {
            "Iron Age chariot burials from mainland Europe, Neues Museum, Berlin", "Claddedigaethau cerbyd o Oes yr Haearn o dir mawr Ewrop, Neues Museum, Berlin"),
     "Caerau Fort and St. Mary's - geograph.org.uk - 2435273.jpg": ("Gareth James", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
            "Caerau hillfort and the ruined church of St Mary, on the hill above Ely in west Cardiff", "Bryngaer Caerau ac adfail eglwys y Santes Fair, ar y bryn uwchben Trelái yng ngorllewin Caerdydd"),
+    "Frongoch Internment Camp Memorial and field, Gwynedd 2026 05.jpg": ("Llywelyn2000", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",
+           "The memorial and the camp field at Frongoch, near Bala, in 2026", "Y gofeb a chae’r gwersyll yn Frongoch, ger y Bala, yn 2026"),
+    "Welsh Presbyterian Church, Princes Road, Liverpool (2).JPG": ("Rept0n1x", "CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0/",
+           "The Welsh chapel on Princes Road, Toxteth, Liverpool", "Capel y Cymry yn Princes Road, Toxteth, Lerpwl"),
+    "William Marshal, First Earl of Pembroke, in the Temple Church - geograph.org.uk - 8094569.jpg": ("Marathon", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+           "The effigy of William Marshal, Earl of Pembroke, in the Temple Church, London", "Delw William Marshal, Iarll Penfro, yn Eglwys y Deml, Llundain"),
+    "Llyfrgell Sant Deiniol and Gladstone's Library Hawarden Penarlâg 10.JPG": ("Llywelyn2000", "CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0/",
+           "Gladstone’s Library, Hawarden, in its red sandstone", "Llyfrgell Gladstone, Penarlâg, yn ei thywodfaen coch"),
+    # The seven discoveries of 22 December 2026 (src/lr_rossett_villa.py and the six beside it, all built with src/lrkit.py)
+    "Pulford Brook - geograph.org.uk - 4273300.jpg": ("Dave Dunford", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+           "Pulford Brook, beside the Roman villa at Rossett", "Nant Pulford, wrth y fila Rufeinig yn yr Orsedd"),
+    "Inlaid Wirral type Roman Brooch (FindID 250541).jpg": ("The Portable Antiquities Scheme, Sarah Pevely", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+           "A brooch of the Wirral type, with blue and yellow enamel still bright in its panels: one of this kind was found at Mancot", "Tlws o deip Cilgwri, a’r enamel glas a melyn yn dal yn llachar yn ei baneli: cafwyd un o’r math hwn ym Mancot"),
+    "Ingot3.jpg": ("Furius", "CC0", "https://creativecommons.org/publicdomain/zero/1.0/",
+           "A Roman pig of lead in the Grosvenor Museum, Chester, cast in AD 74 from the ores of the Deceangli of north-east Wales: the Ceredigion pigs are thirteen years younger", "Mochyn plwm Rhufeinig yn Amgueddfa Grosvenor, Caer, a gastiwyd yn 74 OC o fwynau’r Deceangli yng ngogledd-ddwyrain Cymru: mae moch Ceredigion dair blynedd ar ddeg yn iau"),
+    "Bute docks, Cardiff.jpeg": ("Unknown artist", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
+        "Ships at the quay in the Bute Docks, Cardiff, in 1853, a few years before William Hall came to the town",
+        "Llongau wrth y cei yn Nociau Bute, Caerdydd, yn 1853, ychydig flynyddoedd cyn i William Hall ddod i’r dref"),
+    "Llangorse lake from Cockit Hill - geograph.org.uk - 2779046.jpg": ("Chris Andrews", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+        "The royal estate of Llangors in one view, from Cockit Hill: the lake, its fields, and Bannau Brycheiniog behind",
+        "Ystad frenhinol Llan-gors mewn un olygfa, o Cockit Hill: y llyn, ei gaeau, a Bannau Brycheiniog y tu ôl"),
+    "Radyr Weir on the River Taff - geograph.org.uk - 7888213.jpg": ("Alan Hughes", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+        "Radyr weir on the Taff: in 1705 men were brought to court for taking salmon in this parish",
+        "Cored Radur ar afon Taf: yn 1705 dygwyd dynion i’r llys am ddal eogiaid yn y plwyf hwn"),
+    "Casa del Administrador de la Fundición de Guayacán - panoramio.jpg": ("Seba Flores", "CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0/",
+        "The administrator’s house of the Guayacán copper works, now a national monument of Chile",
+        "Tŷ gweinyddwr gwaith copr Guayacán, sydd bellach yn heneb genedlaethol yn Chile"),
+    "Goodwick Harbour and East Breakwater - geograph.org.uk - 2651630.jpg": ("Stuart Logan", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+           "Goodwick harbour and its breakwater today, built long after the little ship was lost", "Harbwr Wdig a’i forglawdd heddiw, a godwyd ymhell ar ôl colli’r llong fach"),
+    "Remains of Royal Fishing Weir - geograph.org.uk - 7439888.jpg": ("Kevin Waterhouse", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+           "The remains of the Rhos Fynach weir at low tide, the great neighbour of the Llanddulas trap", "Gweddillion cored Rhos Fynach ar drai, cymydog mawr cored Llanddulas"),
+    "Fonmon Castle - geograph.org.uk - 6834221.jpg": ("Gareth James", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+           "Fonmon Castle: the cemetery lies on its land to the west, and is some six centuries older than its walls", "Castell Ffwl-y-mwn: mae’r fynwent ar ei dir i’r gorllewin, ac yn rhyw chwe chanrif yn hŷn na’i furiau"),
+    "Llantysilio Mountain View - geograph.org.uk - 3049980.jpg": ("Glynn Burhouse", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+           "Llantysilio Mountain, on whose lower slopes the ring cairn was built four thousand years ago", "Mynydd Llandysilio, y codwyd y garnedd gylch ar ei lethrau isaf bedair mil o flynyddoedd yn ôl"),
     # The Ann Francis (src/lr_ann_francis.py): Margam Sands, where she was wrecked in 1583
     "Margam Sands at low tide - geograph.org.uk - 2313864.jpg": ("Gareth James", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
            "Margam Sands at low tide, where the Ann Francis was wrecked on 28 December 1583", "Traeth Margam ar drai, lle drylliwyd yr Ann Francis ar 28 Rhagfyr 1583"),
@@ -533,6 +568,165 @@ EXTRA = {
     "Brecon Castle (geograph 4250259).jpg": ("Philip Pankhurst", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
            "Brecon Castle, raised by Bernard de Neufmarché after Bleddyn ap Maenarch, the last king of Brycheiniog, fell in 1093",
            "Castell Aberhonddu, a godwyd gan Bernard de Neufmarché wedi i Bleddyn ap Maenarch, brenin olaf Brycheiniog, syrthio yn 1093"),
+    # Archaeologia Cambrensis page of 23 Dec 2026 (/mnt/project-files/arch-camb/day10/roath-keynsham-wire.txt)
+    "St Edeyrn's church, Llanedeyrn.jpg": ("Gareth James", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "St Edeyrn’s church, Llanedeyrn, in the heart of the old manor of Roath-Keynsham",
+           "Eglwys Sant Edern, Llanedern, yng nghanol hen faenor y Rhath-Keynsham"),
+    # Archaeologia Cambrensis page of 23 Dec 2026 (/mnt/project-files/arch-camb/day10/cwm-mael-sulien-wire.txt)
+    "Pentref Cwm ac Eglwys Sant Mael a Sant Sulien, Cwm ger Rhuddlan - Church of St Mael and St Sulien, Cwm SE of Rhuddlan, Denbighshire, Wales 43.jpg": ("Llywelyn2000", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0",
+           "The church of Mael and Sulien at Cwm from the air, from the south, with its bell-gable, porch and window of 1769",
+           "Eglwys Mael a Sulien yng Nghwm o’r awyr, o’r de, gyda’i chlochdy, ei chyntedd a ffenestr 1769"),
+    # Archaeologia Cambrensis page of 23 Dec 2026 (/mnt/project-files/arch-camb/day10/vairdre-book-wire.txt)
+    "St Brynach's Church, Nevern, Pembrokeshire - geograph.org.uk - 7310716.jpg": ("Jeff Gogarty", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "St Brynach’s Church, Nevern, where George Owen of Henllys, lord of Cemais, was buried in 1613",
+           "Eglwys Sant Brynach, Nanhyfer, lle claddwyd George Owen o Henllys, arglwydd Cemais, yn 1613"),
+    # Archaeologia Cambrensis page of 23 Dec 2026 (/mnt/project-files/arch-camb/day10/little-orme-hoard-wire.txt)
+    "Roman Coin, Follis of Constantine I (FindID 219207).jpg": ("Clwyd-Powys Archaeological Trust, Rod Trevaskus", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0",
+           "A bronze coin of Constantine I struck at London, with the sun god and SOLI INVICTO COMITI, the kind of coin found in the Little Orme hoard",
+           "Darn efydd Cystennin I a fathwyd yn Llundain, gyda duw’r haul a SOLI INVICTO COMITI, y math o ddarn a gafwyd yng nghelc Trwyn y Fuwch"),
+    # Archaeologia Cambrensis page of 23 Dec 2026 (/mnt/project-files/arch-camb/day10/skenfrith-cope-wire.txt)
+    "Skenfrith Cope - geograph.org.uk - 7729089.jpg": ("Phil Brandon Hunter", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "The back of the Skenfrith Cope in St Bridget’s Church: the Virgin borne up by angels, six-winged seraphim on wheels, fleurs-de-lys and double-headed eagles",
+           "Cefn Cop Ynysgynwraidd yn Eglwys Sant Ffraid: y Forwyn yn cael ei dwyn i fyny gan angylion, seraffiaid chwe adain ar olwynion, fflwr-dy-lis ac eryrod deuben"),
+    # Archaeologia Cambrensis page of 23 Dec 2026 (/tmp/van-wire.txt)
+    "Castell y Van - geograph.org.uk - 1729067.jpg": ("Colin Park", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "The Van, the Tudor house of the Lewises on its ridge east of Caerphilly",
+           "Y Fan, plasty Tuduraidd teulu Lewis ar ei grib i’r dwyrain o Gaerffili"),
+    # Archaeologia Cambrensis page of 23 Dec 2026 (/mnt/project-files/arch-camb/day10/bryn-y-beirdd-wire.txt)
+    "Carreg_Cennen_seen_from_the_southeast_-_geograph.org.uk_-_211604.jpg": ("Nigel Davies", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "Castell Carreg Cennen on its limestone crag above the river Cennen; Cwrt Bryn-y-beirdd faces it from the hillside across the valley",
+           "Castell Carreg Cennen ar ei graig galchfaen uwchben afon Cennen; mae Cwrt Bryn-y-beirdd yn ei wynebu o’r llethr dros y cwm"),
+    # Archaeologia Cambrensis page of 23 Dec 2026 (/mnt/project-files/arch-camb/day14/coelbren-wire.txt)
+    "Y Gaer Brecon - North Wall.JPG": ("ViennaUK", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0",
+           "The north wall of Y Gaer near Brecon, the fort at the northern end of the Sarn Helen that ran from Neath past Coelbren",
+           "Mur gogleddol Y Gaer ger Aberhonddu, y gaer ym mhen gogleddol y Sarn Helen a redai o Gastell-nedd heibio i’r Coelbren"),
+    # Archaeologia Cambrensis page of 23 Dec 2026 (/mnt/project-files/arch-camb/day14/cwmbrwyn-wire.txt)
+    "Laugharne from the castle (5842).jpg": ("Nilfanion", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0",
+           "Laugharne and the Taf estuary from the castle: Cwmbrwyn lay in this parish, three miles west of its church",
+           "Talacharn ac aber Taf o’r castell: roedd Cwmbrwyn yn y plwyf hwn, dair milltir i’r gorllewin o’i eglwys"),
+    # Archaeologia Cambrensis page of 23 Dec 2026 (/mnt/project-files/arch-camb/day14/monkton-wire.txt)
+    "Pembroke Castle - June 2011.jpg": ("JKMMX", "CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0",
+           "Pembroke Castle, Arnulf de Montgomery’s seat: his gift of 1098 gave the monks of Sées the church of St Nicholas on the hill across the water at Monkton",
+           "Castell Penfro, prif lys Arnulf de Montgomery: rhoddodd ei rodd yn 1098 eglwys Sant Nicolas ar y bryn dros y dŵr ym Monkton i fynachod Sées"),
+    # Archaeologia Cambrensis page of 23 Dec 2026 (/mnt/project-files/arch-camb/day12/cochwillan-wire.txt)
+    "Llys Hynafol Cochwillan Medieval Hall-House - geograph.org.uk - 824981.jpg": ("Eric Jones", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "Cochwillan, the fifteenth-century hall-house in the parish of Llanllechid, above the river Ogwen",
+           "Cochwillan, y neuadd-dŷ o’r bymthegfed ganrif ym mhlwyf Llanllechid, uwchben afon Ogwen"),
+    # Archaeologia Cambrensis page of 23 Dec 2026 (/mnt/project-files/arch-camb/day12/llangwyllog-wire.txt)
+    "Eglwys Llangwyllog - geograph.org.uk - 1360975.jpg": ("Eric Jones", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "The church of Cwyllog at Llangwyllog, in the centre of Anglesey, beside the stream where the hoard was found in 1854",
+           "Eglwys Cwyllog yn Llangwyllog, yng nghanol Môn, ger y nant lle cafwyd y celc yn 1854"),
+    # Archaeologia Cambrensis page of 23 Dec 2026 (/mnt/project-files/arch-camb/day13/cwmdeuddwr-wire.txt)
+    "St Bride's Church Cwmdaudwr, Powys, Wales - Eglwys y Santes Ffraid, Llansanffraid Cwmdeuddwr 20.jpg": ("Llywelyn2000", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0",
+           "St Bride’s Church, Llansantffraid Cwmdeuddwr, across the Wye from Rhayader, on the site of the church where the Lord Rhys confirmed his gifts to Strata Florida in 1184",
+           "Eglwys y Santes Ffraid, Llansanffraid Cwmdeuddwr, dros afon Gwy o Raeadr, ar safle’r eglwys lle cadarnhaodd yr Arglwydd Rhys ei roddion i Ystrad Fflur yn 1184"),
+    # Archaeologia Cambrensis page of 23 Dec 2026 (/mnt/project-files/arch-camb/day13/emral-wire.txt)
+    "Church of St Deiniol, Worthenbury - geograph.org.uk - 4620066.jpg": ("John Lord", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "St Deiniol’s Church, Worthenbury, built in 1736–39 to Richard Trubshaw’s design, with the box pews and hatchments of the Pulestons of Emral",
+           "Eglwys Deiniol, Worthenbury, a godwyd yn 1736–39 i gynllun Richard Trubshaw, gyda seddau bocs a deorynnau teulu Puleston o Emral"),
+    # Archaeologia Cambrensis page of 23 Dec 2026 (/mnt/project-files/arch-camb/day13/kerry-dykes-wire.txt)
+    "Wantyn Dyke from the forest edge - geograph.org.uk - 1066749.jpg": ("Richard Law", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "The upper part of Wantyn Dyke on the north side of Kerry Hill, looking down into the misty valley of the Caebitra",
+           "Rhan uchaf Clawdd Wanten ar ochr ogleddol Bryn Ceri, yn edrych i lawr i ddyffryn niwlog Caebitra"),
+    # Archaeologia Cambrensis page of 23 Dec 2026 (/mnt/project-files/arch-camb/day12/ednowain-wire.txt)
+    "Caerwys Sir y Fflint o'r awyr - Caerwys, Flintshire, Wales, from the air - July 2026 02.jpg": ("Llywelyn2000", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0",
+           "Caerwys from the air, below the Clwydian Hills where Ednowain Bendew’s court of Coed y Mynydd was remembered",
+           "Caerwys o’r awyr, islaw Bryniau Clwyd lle cofid llys Ednywain Bendew yng Nghoed y Mynydd"),
+    # Archaeologia Cambrensis page of 23 Dec 2026 (/mnt/project-files/arch-camb/day11/bulkeley-wire.txt)
+    "Beaumaris Courthouse.jpg": ("Necrothesp", "CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0/",
+           "The courthouse at Beaumaris, built in 1614, where the assizes and quarter sessions of Anglesey met",
+           "Llys Biwmares, a godwyd yn 1614, lle cyfarfu brawdlys a sesiwn chwarter Môn"),
+    # Archaeologia Cambrensis page of 23 Dec 2026 (/mnt/project-files/arch-camb/day11/burnt-mounds-wire.txt)
+    "Defences on Garn Goch - geograph.org.uk - 2958957.jpg": ("Philip Halling", "CC BY-SA 2.0", _BYSA + "2.0",
+        "The stone defences of Y Gaer Fawr on Garn Goch", "Amddiffynfeydd cerrig Y Gaer Fawr ar Garn Goch"),
+    # Archaeologia Cambrensis page of 23 Dec 2026 (/mnt/project-files/arch-camb/day11/talisman-wire.txt)
+    "Caernarfon Castle 1994.jpg": ("Herbert Ortner", "CC BY 4.0", "https://creativecommons.org/licenses/by/4.0",
+           "Caernarfon Castle seen across the harbour at the mouth of the River Seiont",
+           "Castell Caernarfon dros yr harbwr wrth geg afon Seiont"),
+    # Archaeologia Cambrensis page of 23 Dec 2026 (/mnt/project-files/arch-camb/day10/eliz-pembs-wire.txt)
+    "Haverfordwest - St Mary's Church - geograph.org.uk - 7012050.jpg": ("Colin Smith", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+           "St Mary’s Church at the top of High Street, Haverfordwest, whose chalice and old copes were sold in the 1560s",
+           "Eglwys y Santes Fair ar ben y Stryd Fawr, Hwlffordd, y gwerthwyd ei chwpan cymun a’i hen gapiau yn yr 1560au"),
+    # Archaeologia Cambrensis page of 23 Dec 2026 (/mnt/project-files/arch-camb/day10/llanegryn-wire.txt)
+    "Hugh Owen Bronyclydwr Apostol y Gogledd (Eglwys Llanegryn oddimewn).jpg": ("From Zachary Mather’s book on Hugh Owen of Bronyclydwr, 1899", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
+           "Inside Llanegryn church, looking east to the carved screen and rood loft, as pictured in a book on Hugh Owen of Bronyclydwr printed in 1899",
+           "Y tu mewn i eglwys Llanegryn, yn edrych tua’r dwyrain at y sgrin a’r groglofft gerfiedig, fel y’u darluniwyd mewn llyfr ar Hugh Owen o Fronyclydwr a argraffwyd yn 1899"),
+    # Archaeologia Cambrensis page of 23 Dec 2026 (/mnt/project-files/arch-camb/day10/old-radnor-wire.txt)
+    "Church of St Stephen, Old Radnor - geograph.org.uk - 4933318.jpg": ("Alan Murray-Rust", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "St Stephen’s church, Old Radnor, from the south-west: the fifteenth-century tower on the rock of Pencraig",
+           "Eglwys Sant Steffan, Pencraig, o’r de-orllewin: tŵr y bymthegfed ganrif ar graig Pencraig"),
+    # Archaeologia Cambrensis page of 23 Dec 2026 (/mnt/project-files/arch-camb/day9/blackfriars-wire.txt)
+    "Aerial view of Cardiff Castle.jpg": ("Clint Budd", "CC BY 2.0", "https://creativecommons.org/licenses/by/2.0",
+           "Cardiff Castle from the air, with the trees of Bute Park along its west wall, where the Black Friars stood",
+           "Castell Caerdydd o’r awyr, gyda choed Parc Bute ar hyd ei fur gorllewinol, lle safai’r Brodyr Duon"),
+    # Archaeologia Cambrensis page of 23 Dec 2026 (/mnt/project-files/arch-camb/day9/mansell-wire.txt)
+    "Margam Abbey (St. Mary the Virgin) (18924987732).jpg": ("Hugh Llewelyn", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "Margam Abbey church, where Sir Robert Mansell’s father and mother were buried",
+           "Eglwys Abaty Margam, lle claddwyd tad a mam Syr Robert Mansel"),
+    # Archaeologia Cambrensis page of 23 Dec 2026 (/mnt/project-files/arch-camb/day9/tremeirchion-wire.txt)
+    "Tomb of Dafydd Ddu Athro o Hiraddug - geograph.org.uk - 627722.jpg": ("Eirian Evans", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "The canopied tomb of the priest David in Tremeirchion church, held in the parish to be the tomb of Dafydd Ddu Hiraddug",
+           "Beddrod canopi yr offeiriad Dafydd yn eglwys Tremeirchion, a gedwir yn y plwyf yn feddrod Dafydd Ddu Hiraddug"),
+    # Archaeologia Cambrensis page of 23 Dec 2026 (/mnt/project-files/arch-camb/day8/hen-dre-wire.txt)
+    "View of the Rhondda from Penrhys, Rhondda Cynon Taf, Wales.jpg": ("Rosser1954", "CC BY 4.0", "https://creativecommons.org/licenses/by/4.0",
+           "The Rhondda Fawr from Penrhys, the valley of steep sides and high flat-topped hills where Hen Dre’r Gelli lies",
+           "Y Rhondda Fawr o Benrhys, cwm y llethrau serth a’r bryniau uchel gwastad lle gorwedd Hen Dre’r Gelli"),
+    # Archaeologia Cambrensis page of 23 Dec 2026 (/mnt/project-files/arch-camb/day8/holy-wells-wire.txt)
+    "St Winefride's Well, Wales - Ffynnon Gwenffrewi, Treffynnon, Sir y Fflint 52.jpg": ("Llywelyn2000", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0",
+           "St Winefride’s Well at Holywell, the well chapel and bathing pool below the parish church",
+           "Ffynnon Gwenfrewi yn Nhreffynnon, capel y ffynnon a’r pwll ymdrochi islaw eglwys y plwyf"),
+    # Archaeologia Cambrensis page of 23 Dec 2026 (/mnt/project-files/arch-camb/day8/slebech-wire.txt)
+    "Dedicated To The Knights Hospitaller At Slebech - geograph.org.uk - 4485617.jpg": ("Deborah Tilley", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "The roofless old church of St John the Baptist at Slebech, church of the Knights of St John, with its tower",
+           "Hen eglwys ddi-do Sant Ioan Fedyddiwr yn Slebets, eglwys Marchogion Sant Ioan, a’i thŵr"),
+    # Archaeologia Cambrensis page of 22 Dec 2026 (/mnt/project-files/arch-camb/day7/glyndwr-arms-wire.txt)
+    "Sceau de majesté de Owain Glyndŵr- Archives nationales - SC-D10136.jpg": ("Archives nationales (France)", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0",
+           "Owain Glyndŵr’s great seal, the face of majesty: the Prince of Wales enthroned, sceptre in hand, a cast in the national archives of France",
+           "Sêl fawr Owain Glyndŵr, wyneb y mawredd: Tywysog Cymru ar ei orsedd, teyrnwialen yn ei law, cast yn archifau cenedlaethol Ffrainc"),
+    # Archaeologia Cambrensis page of 22 Dec 2026 (/mnt/project-files/arch-camb/day7/radnor-bronze-wire.txt)
+    "Bronze Age rapier (incomplete) (FindID 745015).jpg": ("St Albans District Council, Julian Watters (Portable Antiquities Scheme)", "CC BY 2.0", "https://creativecommons.org/licenses/by/2.0",
+           "A Bronze Age rapier blade, from the front, the side and the back, with the two round notches at its butt that took the rivets of the handle",
+           "Llafn cleddyf main o Oes yr Efydd, o’r blaen, o’r ochr ac o’r cefn, gyda’r ddau hicyn crwn ar ei fôn a ddaliai hoelion y carn"),
+    # Archaeologia Cambrensis page of 22 Dec 2026 (/mnt/project-files/arch-camb/day7/tenby-mayors-wire.txt)
+    "Tenby Castle (6410).jpg": ("Nilfanion", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0",
+           "The ruins of Tenby Castle on Castle Hill, above the walled town the mayors and bailiffs governed",
+           "Adfeilion Castell Dinbych-y-pysgod ar Fryn y Castell, uwchben y dref gaerog a lywodraethai’r meiri a’r beilïaid"),
+    # Archaeologia Cambrensis page of 22 Dec 2026 (/mnt/project-files/arch-camb/day6/newton-nottage-wire.txt)
+    "Porthcawl - Newton Church - geograph.org.uk - 6997951.jpg": ("Colin Smith", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "St John the Baptist’s church at Newton, with its saddle-backed tower, the old parish church of Newton Nottage",
+           "Eglwys Sant Ioan Fedyddiwr yn y Drenewydd, a’i thŵr talcennog, hen eglwys plwyf Drenewydd yn Notais"),
+    # Archaeologia Cambrensis page of 22 Dec 2026 (/mnt/project-files/arch-camb/day6/old-quay-house-wire.txt)
+    "The harbour, Tenby - geograph.org.uk - 1016019.jpg": ("Humphrey Bolton", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "The harbour at Tenby, the town at the seaward end of the Ritec marsh",
+           "Yr harbwr yn Ninbych-y-pysgod, y dref ym mhen môr cors y Ritec"),
+    # Archaeologia Cambrensis page of 22 Dec 2026 (/mnt/project-files/arch-camb/day6/roman-coins-wire.txt)
+    "Segontium Roman Fort - geograph.org.uk - 1287434.jpg": ("JThomas", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "The low stone walls of the buildings inside Segontium, the Roman fort on the hill above Caernarfon",
+           "Muriau cerrig isel yr adeiladau y tu mewn i Segontium, y gaer Rufeinig ar y bryn uwchben Caernarfon"),
+    # Archaeologia Cambrensis page of 22 Dec 2026 (/mnt/project-files/arch-camb/day5/arvona-antiqua-wire.txt)
+    "Bethesda winter.jpg": ("Maniac Pony", "CC BY 2.5", "https://creativecommons.org/licenses/by/2.5",
+           "Bethesda in autumn, looking across the valley to the Penrhyn quarry and the mountains",
+           "Bethesda yn yr hydref, ar draws y dyffryn at chwarel y Penrhyn a’r mynyddoedd"),
+    # Archaeologia Cambrensis page of 22 Dec 2026 (/mnt/project-files/arch-camb/day5/extent-merioneth-wire.txt)
+    "Awyrlun_o_Gastell_y_Bere_yn_Hydref_2024_-_Aerial_image_of_Welsh_castle_Castell_y_Bere_near_Tywyn,_Gwynedd,_Wales_50.png": ("Llywelyn2000", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0",
+           "Castell y Bere from the air, autumn 2024: the Extent of Merioneth counts a ploughland around the castle of Bere",
+           "Castell y Bere o’r awyr, hydref 2024: mae Stent Meirionnydd yn cyfrif aradr o dir o amgylch castell y Bere"),
+    # Archaeologia Cambrensis page of 22 Dec 2026 (/mnt/project-files/arch-camb/day5/pryces-gunley-wire.txt)
+    "St Michael, Chirbury (geograph 2243475).jpg": ("John Salmon", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "St Michael’s Church, Chirbury, where Edward Prys of Gunley was buried in 1643",
+           "Eglwys Sant Mihangel, Chirbury, lle claddwyd Edward Prys o Gunley yn 1643"),
+    # Archaeologia Cambrensis page of 22 Dec 2026 (/mnt/project-files/arch-camb/day4/merddyn-gwyn-wire.txt)
+    "Lligwy Burial Chamber in Anglesey.jpg": ("Kate Heath", "CC BY 2.0", "https://creativecommons.org/licenses/by/2.0",
+           "Lligwy burial chamber near Moelfre, on the limestone north of Pentraeth, where pieces of beakers lay among the bones",
+           "Siambr gladdu Llugwy ger Moelfre, ar y calchfaen i’r gogledd o Bentraeth, lle gorweddai darnau o ficeri ymhlith yr esgyrn"),
+    # Archaeologia Cambrensis page of 22 Dec 2026 (/mnt/project-files/arch-camb/day4/hafod-adam-wire.txt)
+    "Ceiriog Ucha - Pont y Meibion - 20210422103210.jpg": ("GingerBeast", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0",
+           "The old stone bridge at Pontymeibion in Dyffryn Ceiriog, home of the poet Huw Morys, Eos Ceiriog",
+           "Yr hen bont gerrig ym Mhontymeibion yn Nyffryn Ceiriog, cartref y bardd Huw Morys, Eos Ceiriog"),
+    # Archaeologia Cambrensis page of 22 Dec 2026 (/mnt/project-files/arch-camb/day4/milford-forts-wire.txt)
+    "Remains of the East Blockhouse, Angle Peninsula - geograph.org.uk - 5287154.jpg": ("Chris Holifield", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "The remains of the East Blockhouse on the cliff above the mouth of Milford Haven, at Angle, begun in the reign of Henry VIII",
+           "Gweddillion y Blocdy Dwyreiniol ar y clogwyn uwchben ceg Aberdaugleddau, yn Angle, a ddechreuwyd yn nheyrnasiad Harri VIII"),
     # Archaeologia Cambrensis page of 22 Dec 2026 (src/lr_pembs_cliff_castles.py)
     "Deer Park Iron Age Promontory Fort - geograph.org.uk - 7038088.jpg": ("Sandy Gerrard", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
            "The great bank of the Deer Park promontory fort at Marloes, cut across the headland from the land",
@@ -1033,21 +1227,35 @@ def dress(path, era, html):
         return html
     end = html.find("</header>", m.end())
     seg = html[m.start():end]
-    if 'class="scene photo"' in seg:  # a legend with its own photograph already
-        return html
+    h1 = re.search(r"<h1[^>]*>(.*?)</h1>", seg, re.S)
+    word = max((len(w) for w in re.split(r"\s+|(?<=[-–])", re.sub(r"<[^>]+>|&\w+;", " ", h1.group(1)))), default=0) if h1 else 0
+    if word > 14:   # a very long word in the title: the phone title is sized to hold it whole (src/v6.css)
+        seg = seg.replace("<h1", f'<h1 style="--word:{word}"', 1)
+    if 'class="scene photo"' in seg:  # a legend with its own photograph already: only its details are added
+        own = re.search(r'src="legends/([\w-]+)\.webp"', seg)
+        if own and own.group(1) in A.LEGEND_PHOTOS and "hero-credit" not in seg:
+            k = seg.rfind("</div>")
+            seg = seg[:k] + credit("l:" + own.group(1)) + seg[k:]
+        return html[:m.start()] + seg + html[end:]
     ref = for_page(path, era)
     if not ref:
         MISSING.append(path)
         return html
     pic = hero_img(ref, frame=framed(path, ref))
-    pic = f'<div class="hero-art{" framed" if "hero-frame" in pic else ""}">{pic}</div>'
+    pic, cut, frame = pic.partition('<img class="hero-frame')
+    frame = cut + frame
+    pic = f'<div class="hero-art{" framed" if frame else ""}">{pic}</div>'
     if '<div class="hero-art">' in seg:
         seg = _ART.sub(lambda _: pic, seg, count=1)
     else:
         seg = _ILL.sub("", seg, count=1)
         seg = seg.replace(m.group(0), f'<header class="era-hero has-art{m.group(1)}"{m.group(2)}>{pic}', 1)
     k = seg.rfind("</div>")
-    seg = seg[:k] + credit(ref) + seg[k:]
+    if frame:   # the picture stands beside the words with its details straight under it (Ifan, 22 December 2026)
+        w = seg.index('<div class="wrap">') + len('<div class="wrap">')
+        seg = f'{seg[:w]}<div class="hero-words">{seg[w:k]}</div><div class="hero-fig">{frame}{credit(ref)}</div>{seg[k:]}'
+    else:
+        seg = seg[:k] + credit(ref) + seg[k:]
     return html[:m.start()] + seg + html[end:]
 
 
@@ -1090,7 +1298,7 @@ def small_fig(ref, cls="w10-pic"):
     """A small picture with its caption and credit, for inside a card or step."""
     p = _parse(ref)
     who = ", ".join(x for x in (_esc(p["by"]), _esc(p["lic"])) if x)
-    return (f'<figure class="{cls}"><img src="{p["small"]}" width="{p["w"]}" height="{p["h"]}" alt="{_esc(p["en"])}" loading="lazy" decoding="async" '
+    return (f'<figure class="{cls}"><img src="{p["small"]}" width="{p["w"]}" height="{p["h"]}" alt="{_esc(p["en"] + "‖" + p["cy"])}" loading="lazy" decoding="async" '
             f'style="object-position:{p["pos"]}"><figcaption>{_bi(_esc(p["en"]), _esc(p["cy"]))} · '
             f'<a href="{COMMONS}File:{_q(p["file"].replace(" ", "_"), safe="")}" target="_blank" rel="noopener">{who + ", " if who else ""}Wikimedia Commons</a></figcaption></figure>')
 

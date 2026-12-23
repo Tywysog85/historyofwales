@@ -179,7 +179,7 @@ ADD["legend:cantre"] = dict(
         "The CHERISH project found that about 5,000 years ago much of this land was a forest of pine and oak, drowned as "
         "the water rose and the great bog of Cors Fochno began to form. In 2022 researchers from Swansea University and "
         "the University of Oxford pointed to two round islands off Ceredigion on the Gough Map of about 1360, each about "
-        "half the size of Anglesey, and asked whether they could be the last of the lost land.[[cite:t3e-rcahmw-cantre]]",
+        "a quarter of the size of Anglesey, and asked whether they could be the last of the lost land.[[cite:t3e-rcahmw-cantre]]",
         "On the sea front at Borth now stands Maen y Clochydd, the Bell-ringer’s Stone, made by Ben Dearnley in 2014. It "
         "carries a bronze ship’s bell, a carving of the drowning of Maes Gwyddno and a couplet from J. J. Williams’ poem "
         "‘Clychau Cantre’r Gwaelod’. From the Black Book to the bell at Borth, the people of this coast have never let "
@@ -193,7 +193,7 @@ ADD["legend:cantre"] = dict(
         "wedi bod rhwng y tir a’r môr, a bod y llifddorau wedi’u gadael ar agor drwy feddwdod. Gosododd Gaer Wyddno ar "
         "ddarn o dir garw saith milltir i’r gorllewin-ogledd-orllewin o Aberystwyth, ar ben Sarn Gynfelyn.[[cite:g65-wcd-gwyddno]]",
         "Rhoddodd Iolo Morganwg y bai ar Seithennin, ac yn 1803 William Owen Pughe oedd y cyntaf i wneud Seithennin yn "
-        "geidwad y morgloddiau a’r llifddorau. Felly dim ond tua dau can mlynedd yn ôl y setlwyd y ffurf y dywedir yr "
+        "geidwad y morgloddiau a’r llifddorau. Felly dim ond tua dau gan mlynedd yn ôl y setlwyd y ffurf y dywedir yr "
         "hanes ynddi ar frig y dudalen hon, y mur, y dorau a’r ceidwad yn y wledd, ar ben y gerdd lawer hŷn am y forwyn "
         "a’r ffynnon.[[cite:g65-wcd-gwyddno]]",
         "Erbyn hynny yr oedd gan y tir a foddwyd le yn y geiriaduron daearyddol hefyd. Disgrifiodd Samuel Lewis dir o "
@@ -232,7 +232,7 @@ ADD["legend:cantre"] = dict(
         "Canfu prosiect CHERISH fod llawer o’r tir hwn tua 5,000 o flynyddoedd yn ôl yn goedwig o binwydd a derw, a "
         "foddwyd wrth i’r dŵr godi ac i gors fawr Cors Fochno ddechrau ffurfio. Yn 2022 tynnodd ymchwilwyr o Brifysgol "
         "Abertawe a Phrifysgol Rhydychen sylw at ddwy ynys gron oddi ar Geredigion ar Fap Gough o tua 1360, pob un tua "
-        "hanner maint Môn, a gofyn ai gweddillion olaf y tir coll y gallent fod.[[cite:t3e-rcahmw-cantre]]",
+        "chwarter maint Môn, a gofyn ai gweddillion olaf y tir coll y gallent fod.[[cite:t3e-rcahmw-cantre]]",
         "Ar lan y môr yn y Borth heddiw saif Maen y Clochydd, a wnaed gan Ben Dearnley yn 2014. Mae arno gloch llong o "
         "efydd, cerfiad o foddi Maes Gwyddno a chwpled o gerdd J. J. Williams, ‘Clychau Cantre’r Gwaelod’. O’r Llyfr Du "
         "i’r gloch yn y Borth, nid yw pobl yr arfordir hwn erioed wedi gadael i wlad Gwyddno fynd yn angof.[[cite:t3e-rcahmw-cantre]]",
@@ -552,9 +552,7 @@ ADD["event:The castles become World Heritage"] = dict(
         "finished.[[cite:g05-cadw-beaumaris]]",
         "## Four castles, one story",
         "Conwy rose fast, and its castle and town wall were largely complete by 1287. It passed to the town in 1865 and "
-        "to the care of the state in 1953.[[cite:g16-cadw-conwy]] So when UNESCO took the four into its list in 1986, it "
-        "honoured not only the stone of Master James, but every chapter written on it: the princes’ ground on which "
-        "they stand, the Welsh who rose against them, and Owain Glyndŵr, who held his court in one of them.",
+        "to the care of the state in 1953.[[cite:g16-cadw-conwy]]",
     ],
     cy=[
         "## Meistr James o Safwy",
@@ -580,9 +578,7 @@ ADD["event:The castles become World Heritage"] = dict(
         "Llan-faes erioed.[[cite:g05-cadw-beaumaris]]",
         "## Pedwar castell, un hanes",
         "Cododd Conwy yn gyflym, ac yr oedd ei gastell a mur y dref wedi’u cwblhau i raddau helaeth erbyn 1287. Aeth i "
-        "ddwylo’r dref yn 1865 ac i ofal y wladwriaeth yn 1953.[[cite:g16-cadw-conwy]] Felly pan gymerodd UNESCO y pedwar "
-        "i’w restr yn 1986, anrhydeddodd nid yn unig gerrig Meistr James, ond pob pennod a ysgrifennwyd arnynt: tir y "
-        "tywysogion y safant arno, y Cymry a gododd yn eu herbyn, ac Owain Glyndŵr, a gadwodd ei lys yn un ohonynt.",
+        "ddwylo’r dref yn 1865 ac i ofal y wladwriaeth yn 1953.[[cite:g16-cadw-conwy]]",
     ],
 )
 

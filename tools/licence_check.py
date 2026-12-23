@@ -75,11 +75,16 @@ def main():
             flags = [c["title"][9:] for c in p.get("categories", []) if WARN.search(c["title"])]
             if flags:
                 rec["flags"] = flags
+            rec["checked"] = time.strftime("%Y-%m-%d")   # when Commons was last asked (Ifan's list, 23 Dec 2026)
             out[name] = rec
         print(f"{min(i + 40, len(files))}/{len(files)}")
         time.sleep(1)
     json.dump(out, open(out_path, "w", encoding="utf-8"), ensure_ascii=False, indent=0, sort_keys=True)
     print("wrote", len(out), "credits")
+    # warnings nobody has looked at yet; the checked ones and what was found are in src/photo_provenance.json
+    seen = json.load(open(os.path.join(ROOT, "src", "photo_provenance.json"), encoding="utf-8"))
+    for n in sorted(k for k, v in out.items() if (v.get("flags") or v.get("gone") or v.get("nonfree")) and k not in seen):
+        print("CHECK BY HAND:", n, out[n].get("flags") or ("gone" if out[n].get("gone") else "not free"))
 
 
 if __name__ == "__main__":

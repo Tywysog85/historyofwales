@@ -400,7 +400,7 @@ _c("f28a-dickens", ("Dickens, The Uncommercial Traveller", "Dickens, The Uncomme
     "gymydog wrthrych tywyll cythryblus yn agos at y tir; aethant i lawr, cael y môr yn curo dros long fawr ddrylliedig, a "
     "rhoi’r rhybudd; daeth y chwarelwyr a’r pysgotwyr gwasgaredig yn rhedeg, a’u clerigwr yn eu plith, a chwythodd gwlân o’r "
     "llwyth i mewn gyda’r ewyn; nid oedd y bobl ddim cyfoethocach o’r llongddrylliad, gan ei bod yn dymor yr heigiau "
-    "penwaig. Roedd y clerigwr, y Parch. Stephen Roose Hughes o Lanallgo, wedi cael pedwar ar ddeg a deugain o’r boddedigion "
+    "penwaig. Roedd y clerigwr, y Parch. Stephen Roose Hughes o Lanallgo, wedi cael pedwar a deugain o’r boddedigion "
     "yn ei eglwys fach ar un pryd, a gweithiodd ar ei ben ei hun yn eu plith am oriau, yn torri botymau, gwallt a nodau "
     "oddi ar liain i helpu eu hadnabod; deuai ei wraig a’i ddwy chwaer-yng-nghyfraith i blith y cyrff i helpu’r galarwyr; "
     "gorweddai cant pedwar deg a phump o gyrff yn y fynwent bryd hynny; claddwyd y rhai anhysbys bedwar i fedd, pob un wedi’i "
@@ -868,7 +868,7 @@ ADD["event:The Royal Charter storm"] = dict(
         "Clywodd Dickens sut y gwelwyd y llongddrylliad gyntaf. Tua’r wawr, chwythwyd dyn a oedd yn byw ar y copa agosaf o’i wely gan y gwynt a oedd yn dechrau rhwygo’i do; dringodd ysgol gyda’i gymydog i achub ei dŷ, a gwelodd wrthrych tywyll cythryblus yn agos at y tir. Aeth y ddau i lawr, cael y môr yn curo dros long fawr ddrylliedig, a dringo’n ôl i fyny llwybrau caregog y pentref i roi’r rhybudd.[[cite:f28a-dickens]]",
         "Dros lethrau’r bryniau ac i lawr y ceunentydd daeth chwarelwyr a physgotwyr gwasgaredig y rhan honno o Gymru, a’u clerigwr yn eu plith, gan bwyso’n galed yn erbyn y gwynt, tra chwythai gwlân o lwyth y llong i’r lan gyda’r ewyn hallt. Nid oedd y bobl ddim cyfoethocach o’r llongddrylliad, dywedwyd wrth Dickens, gan ei bod yn dymor yr heigiau penwaig.[[cite:f28a-dickens]]",
         "## Rheithor Llanallgo",
-        "Y gŵr y daethai Dickens i’w weld oedd y clerigwr, Stephen Roose Hughes o Lanallgo. Roedd pedwar ar ddeg a deugain o’r boddedigion wedi gorwedd yn ei eglwys fach ar un pryd yn aros eu claddu, a bu ef yn gweithio ar ei ben ei hun yn eu plith am oriau, yn torri botymau, gwallt a nodau oddi ar liain, unrhyw beth a allai helpu teulu i adnabod eu heiddo, tra deuai ei wraig a’i ddwy chwaer-yng-nghyfraith i blith y meirw i helpu’r galarwyr.[[cite:f28a-dickens]]",
+        "Y gŵr y daethai Dickens i’w weld oedd y clerigwr, Stephen Roose Hughes o Lanallgo. Roedd pedwar a deugain o’r boddedigion wedi gorwedd yn ei eglwys fach ar un pryd yn aros eu claddu, a bu ef yn gweithio ar ei ben ei hun yn eu plith am oriau, yn torri botymau, gwallt a nodau oddi ar liain, unrhyw beth a allai helpu teulu i adnabod eu heiddo, tra deuai ei wraig a’i ddwy chwaer-yng-nghyfraith i blith y meirw i helpu’r galarwyr.[[cite:f28a-dickens]]",
         "Yn y fynwent gorweddai cant pedwar deg a phump o gyrff o’r llongddrylliad. Claddodd y rhai anhysbys bedwar i fedd, gan rifo pob un mewn cofrestr â rhif cyfatebol ar yr arch a’r bedd; claddodd y rhai a enwyd mewn beddau eu hunain, a phan adnabuwyd corff wedyn o’r gofrestr a’i ailgladdu, darllenodd y gwasanaeth claddu eilwaith.[[cite:f28a-dickens]]",
         "Gadawodd Dickens gan amau a wnaed gwasanaeth eu Meistr erioed yn well nag yn y llecyn llwm hwn ar arfordir garw Cymru.[[cite:f28a-dickens]] Felly mae pobl Moelfre a Llanallgo, a dynnodd y byw o’r môr, yn cael eu cofio hefyd am y gofal a roesant i’r meirw.",
     ],

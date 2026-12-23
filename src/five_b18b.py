@@ -945,7 +945,7 @@ ADD["town:town-tregaron"] = dict(
         "Llanio, a mound ringed by a moat, whose builder and purpose no one could say.[[cite:f18b-lewis-tregaron]]",
         "## The Chapelry of Strata Florida",
         "The parish of Tregaron reached far up into the hills, for it took in the chapelry of Caron-uwch-Clawdd, Strata "
-        "Florida.[[cite:f18b-lewis-tregaron]] There the Lord Rhys was buried in 1196, with many Welsh rulers and nobles; "
+        "Florida.[[cite:f18b-lewis-tregaron]] There many Welsh rulers and nobles were buried; "
         "there the chronicle of the princes was continued; and there Gutun Owain, poet, herald and historian of the "
         "fifteenth century, made his chief home. Among the hills near the border with Brecknock lies a cluster of six "
         "lakes, chief of them Llyn Teifi, where the Teifi rises.[[cite:f11a-lewis-caron]]",
@@ -981,7 +981,7 @@ ADD["town:town-tregaron"] = dict(
         "tomen â ffos o’i hamgylch, na allai neb ddweud pwy a’i cododd na pham.[[cite:f18b-lewis-tregaron]]",
         "## Capelaeth Ystrad Fflur",
         "Estynnai plwyf Tregaron ymhell i fyny i’r bryniau, oherwydd cynhwysai gapelaeth Caron-uwch-Clawdd, Ystrad "
-        "Fflur.[[cite:f18b-lewis-tregaron]] Yno claddwyd yr Arglwydd Rhys yn 1196, gyda llawer o reolwyr a phendefigion "
+        "Fflur.[[cite:f18b-lewis-tregaron]] Yno claddwyd llawer o reolwyr a phendefigion "
         "Cymru; yno parhawyd cronicl y tywysogion; ac yno y gwnaeth Gutun Owain, bardd, herodr a hanesydd y bymthegfed "
         "ganrif, ei brif gartref. Ymysg y bryniau ger y ffin â Brycheiniog mae clwstwr o chwe llyn, a’r pennaf ohonynt yw "
         "Llyn Teifi, lle mae Teifi’n tarddu.[[cite:f11a-lewis-caron]]",

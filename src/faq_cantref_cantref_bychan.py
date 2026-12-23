@@ -17,7 +17,7 @@ FAQ = {
         ("How did the Lord Rhys win the Cantref Bychan?",
          "The Norman Richard fitz Pons held the cantref from before 1116 from his castle at Llandovery, and his family, the Cliffords, lost it in the rising of 1136 and won it back in 1158. In 1162 the Lord Rhys took the castle of Llandovery, by 1165 the Cliffords were gone for good, and in 1171 Henry II recognised Rhys at Pembroke as the rightful holder of the Cantref Bychan.",
          "Sut yr enillodd yr Arglwydd Rhys y Cantref Bychan?",
-         "Daliai’r Norman Richard fitz Pons y cantref o’i gastell yn Llanymddyfri o cyn 1116, a chollodd ei deulu, y Cliffordiaid, ef yng ngwrthryfel 1136 a’i adennill yn 1158. Yn 1162 cipiodd yr Arglwydd Rhys gastell Llanymddyfri, erbyn 1165 roedd y Cliffordiaid wedi mynd am byth, ac yn 1171 cydnabu Harri II Rys ym Mhenfro yn ddeiliad cyfreithlon y Cantref Bychan."),
+         "Daliai’r Norman Richard fitz Pons y cantref o’i gastell yn Llanymddyfri ers cyn 1116, a chollodd ei deulu, y Cliffordiaid, ef yng ngwrthryfel 1136 a’i adennill yn 1158. Yn 1162 cipiodd yr Arglwydd Rhys gastell Llanymddyfri, erbyn 1165 roedd y Cliffordiaid wedi mynd am byth, ac yn 1171 cydnabu Harri II Rys ym Mhenfro yn ddeiliad cyfreithlon y Cantref Bychan."),
         ("Who were the Physicians of Myddfai?",
          "Rhiwallon the Physician and his sons Cadwgan, Gruffudd and Einion, physicians to Rhys Gryg, lord of Dinefwr, who gave them rank, lands and privileges at Myddfai. Their book of medicine was printed at Llandovery in 1861, and their descendants practised as physicians at Myddfai until the eighteenth century.",
          "Pwy oedd Meddygon Myddfai?",

@@ -105,7 +105,7 @@
        the go is finished and kept, not lost and not started again */
     if (S.cur && S.cur.wk === WEEK.wk && S.cur.ans && S.cur.ans.length >= WEEK.qs.length) {
       var fa = S.cur.ans.slice(0, WEEK.qs.length), fsc = scoreOf(WEEK, fa);
-      S = load(); if (!(S.w[WEEK.wk] && S.w[WEEK.wk].done)) S.w[WEEK.wk] = { ans: fa, secs: Math.round(+((S.cur || {}).secs) || 0), score: fsc, done: true }; delete S.cur; save(S);   /* no. 135 */
+      S = load(); if (!(S.w[WEEK.wk] && S.w[WEEK.wk].done)) S.w[WEEK.wk] = { v: WEEK.v, ans: fa, secs: Math.round(+((S.cur || {}).secs) || 0), score: fsc, done: true }; delete S.cur; save(S);   /* no. 135 */
       if (window.HC) { HC.flag("weekly"); if (fsc === 10) HC.flag("weekly10"); }
       count("weekly-score-" + fsc);
       return results();
@@ -125,7 +125,7 @@
   /* ---------- playing ---------- */
   var G = null;
   function begin(practice, week, cur) {
-    PRACTICE = practice; PLAYING = true;
+    PRACTICE = practice; PLAYING = true; BOARDN++;   /* any leaderboard request still on its way is dropped (no. 215) */
     G = { w: week || WEEK, i: 0, ans: [], secs: 0, t0: 0 };
     if (cur) { G.ans = cur.ans.slice(); G.secs = +cur.secs || 0; G.i = G.ans.length; }   /* carrying on an unfinished go (saved after each answer) */
     count(practice ? "weekly-practice" : "weekly-start");
@@ -146,11 +146,19 @@
       '<div class="wq-fb" aria-live="polite"></div></div>';
     /* a photo question's clock starts when the photo is on screen, not while it downloads; if it fails, its description
        shows in words with Try again, and the clock starts then (review list 6, no. 95) */
+    /* the answers wait for the photo (or its words, if it fails): no answer at zero seconds before anything is on screen;
+       and a photo that arrives late for an earlier question never starts the next question's clock (review list 9, no. 213) */
     G.t0 = performance.now();
-    var im = root.querySelector(".wq-ph img");
+    var im = root.querySelector(".wq-ph img"), myQ = G, myI = G.i;
     if (im && !(im.complete && im.naturalWidth)) {
       G.t0 = null;
-      var go = function () { if (G.t0 == null) G.t0 = performance.now(); };
+      var wait = root.querySelectorAll(".wq-ans button");
+      Array.prototype.forEach.call(wait, function (b) { b.disabled = true; });
+      var go = function () {
+        if (G !== myQ || G.i !== myI || G.t0 != null) return;
+        G.t0 = performance.now();
+        Array.prototype.forEach.call(wait, function (b) { if (b.isConnected) b.disabled = false; });
+      };
       im.addEventListener("load", go);
       im.addEventListener("error", function () {
         go();
@@ -167,6 +175,7 @@
     if (G.i > 0 && root.getBoundingClientRect().top < 0) root.scrollIntoView({ block: "start", behavior: motion() });
   }
   function answer(a) {
+    if (G.t0 == null) return;   /* the photo or its words are not on screen yet (no. 213) */
     var q = G.w.qs[G.i], ok = a === q.a;
     G.secs += G.t0 == null ? 0 : (performance.now() - G.t0) / 1000;
     G.ans.push(a);
@@ -196,7 +205,7 @@
     if (window.HC) { HC.flag("weekly"); if (score === 10) HC.flag("weekly10"); }
     count((PRACTICE ? "weekly-practice-" : "weekly-score-") + score);
     if (PRACTICE) return results(G.w, { ans: G.ans, secs: secs, score: score, done: true });
-    S = load(); if (!(S.w[G.w.wk] && S.w[G.w.wk].done)) { S.w[G.w.wk] = { ans: G.ans, secs: secs, score: score, done: true }; if (S.cur && S.cur.wk === G.w.wk) delete S.cur; save(S); }   /* no. 135 */
+    S = load(); if (!(S.w[G.w.wk] && S.w[G.w.wk].done)) { S.w[G.w.wk] = { v: G.w.v, ans: G.ans, secs: secs, score: score, done: true }; if (S.cur && S.cur.wk === G.w.wk) delete S.cur; save(S); }   /* no. 135 */
     results();
   }
 
@@ -267,7 +276,7 @@
       if (!nickOk(nick)) { err.textContent = T("Use 2 to 24 letters or numbers, with no web or email address.", "Defnyddiwch 2 i 24 llythyren neu rif, heb gyfeiriad gwe nac e-bost."); f.nick.focus(); return; }
       if (!S.pid) { err.textContent = T("Your score can’t be added from this browser just now.", "Does dim modd ychwanegu eich sgôr o’r porwr hwn ar hyn o bryd."); return; }
       var btn = f.querySelector("button"); btn.disabled = true; err.textContent = "";
-      fetch(LB + "/score", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ week: w.wk, pid: S.pid, nick: nick, ans: st.ans, secs: st.secs }) })
+      fetch(LB + "/score", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ week: w.wk, v: st.v, pid: S.pid, nick: nick, ans: st.ans, secs: st.secs }) })
         .then(function (res) { return res.json().catch(function () { return {}; }).then(function (j) { return { ok: res.ok, j: j || {} }; }); }).then(function (o) {
           var r = o.j;
           /* only a real answer from the leaderboard counts: a 200 for this week with this player's place on it (site check 27 Nov 2026) */
@@ -275,6 +284,7 @@
             btn.disabled = false;
             err.textContent = r.error === "nick" ? T("Please choose another nickname.", "Dewiswch lysenw arall, os gwelwch yn dda.") :
               r.error === "week" ? T("This week’s leaderboard has closed. A new quiz is out.", "Mae tabl yr wythnos hon wedi cau. Mae cwis newydd allan.") :
+              r.error === "version" ? T("A question in this week’s quiz has just been put right, and the leaderboard hasn’t caught up yet. Your score is safe on this device: please add it later today.", "Mae cwestiwn yng nghwis yr wythnos hon newydd ei gywiro, a dydy’r tabl ddim wedi dal i fyny eto. Mae’ch sgôr yn ddiogel ar y ddyfais hon: ychwanegwch hi yn nes ymlaen heddiw.") :
               T("That didn’t go through. Try again in a moment.", "Ni weithiodd hynny. Rhowch gynnig arall arni mewn munud.");
             return;
           }
@@ -284,9 +294,14 @@
         }).catch(function () { btn.disabled = false; err.textContent = T("That didn’t go through. Try again in a moment.", "Ni weithiodd hynny. Rhowch gynnig arall arni mewn munud."); });
     };
   }
+  /* only the newest leaderboard request is drawn, and never while a quiz is being played: a late answer for an older
+     request or an older week used to bring the board back mid-quiz (review list 9, no. 215) */
+  var BOARDN = 0;
   function showBoard(wk, st) {
     if (!LB) { board.hidden = true; return; }
-    get(LB + "/board?week=" + encodeURIComponent(wk) + "&pid=" + encodeURIComponent(S.pid)).then(function (r) { drawBoard(wk, r, st); }).catch(function () {
+    var my = ++BOARDN, stale = function () { return my !== BOARDN || PLAYING; };
+    get(LB + "/board?week=" + encodeURIComponent(wk) + "&pid=" + encodeURIComponent(S.pid)).then(function (r) { if (!stale()) drawBoard(wk, r, st); }).catch(function () {
+      if (stale()) return;
       /* the board could not be fetched: say so, with a button that only fetches it again (it never sends the score) (review list 7, no. 160) */
       board.innerHTML = '<h2 class="sub-h">' + T("This week’s leaderboard", "Tabl yr wythnos hon") + '</h2><p class="wq-sub" role="status">' +
         T("The leaderboard can’t be reached just now. Your result is safe on this device.", "Does dim modd cyrraedd y tabl ar hyn o bryd. Mae eich canlyniad yn ddiogel ar y ddyfais hon.") +

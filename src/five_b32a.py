@@ -1295,7 +1295,7 @@ ADD["event:Footprints in the Severn mud"] = dict(
         "## Neighbours Along the Coast",
         "The walkers in the Severn mud were not alone in Wales. The known camps of the Middle Stone Age cluster on the coasts, at "
         "Prestatyn, Rhuddlan, Rhyl, Trwyn Du, Burry Holms, Lydstep and Goldcliff, with hunting camps in the uplands at Waun "
-        "Fignen Felen and Llyn Brenig. The earliest dated site in Wales is The Nab Head in Pembrokeshire, about 10,500 years "
+        "Fignen Felen and Llyn Brenig. The earliest dated Middle Stone Age site in Wales is The Nab Head in Pembrokeshire, about 10,500 years "
         "old.[[cite:heneb-meso]] Beads of shale were made there, and a small carved figure found at The Nab Head is the most "
         "discussed piece of Middle Stone Age carving in Britain.[[cite:nab-intarch]]",
         "## The Cranes Come Home",
@@ -1321,7 +1321,7 @@ ADD["event:Footprints in the Severn mud"] = dict(
         "## Cymdogion ar hyd yr arfordir",
         "Nid oedd y cerddwyr yn llaid Hafren ar eu pen eu hunain yng Nghymru. Mae gwersylloedd hysbys Oes Ganol y Cerrig yn "
         "clystyru ar yr arfordiroedd, ym Mhrestatyn, Rhuddlan, y Rhyl, Trwyn Du, Burry Holms, Lydstep ac Allteuryn, gyda "
-        "gwersylloedd hela yn yr ucheldir yn Waun Fignen Felen a Llyn Brenig. Y safle cynharaf a ddyddiwyd yng Nghymru yw The "
+        "gwersylloedd hela yn yr ucheldir yn Waun Fignen Felen a Llyn Brenig. Y safle Oes Ganol y Cerrig cynharaf a ddyddiwyd yng Nghymru yw The "
         "Nab Head yn Sir Benfro, tua 10,500 o flynyddoedd oed.[[cite:heneb-meso]] Gwnaed gleiniau o siâl yno, ac mae ffigur bach "
         "cerfiedig a gafwyd yn The Nab Head yn un o’r darnau o gerfio o Oes Ganol y Cerrig y trafodir fwyaf arnynt ym "
         "Mhrydain.[[cite:nab-intarch]]",

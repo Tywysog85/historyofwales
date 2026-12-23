@@ -886,7 +886,7 @@ _c("f23c-lewis-stdavids", LEWS, "David’s (St.), city and parish, in A Topograp
     "fellows, with a house for each, John of Gaunt and Blanch his wife being reckoned joint founders; Bishop Edward Vaughan built "
     "the chapel of the Holy Trinity between St Mary’s chapel and the choir, and is said to have built St Justinian’s chapel about a "
     "mile from the city; the islands off the headland gave it its ancient name Octopitarum: seven rocks called ‘The Bishop and his "
-    "Clerks’ and Ramsey Island, about a mile from the mainland and three miles long; the cliffs were the resort of eligugs, "
+    "Clerks’ and Ramsey Island, about a mile from the mainland and about two miles long; the cliffs were the resort of eligugs, "
     "razor-bills and puffins and were once noted for their falcons.",
     "Yn y bumed ganrif mae’n ymddangos mai Mynyw oedd enw’r Cymry ar y lle, a ysgrifennir hefyd Menyw a Manyw, yn ôl pob tebyg o "
     "mân ac yw, coed yw bychain a fu unwaith yn niferus gerllaw; cedwir y ffurf Ladin Menevia yn nheitl yr esgobion, Episcopi "
@@ -931,7 +931,7 @@ ADD["town:town-st-davids"] = dict(
         "he is said to have built St Justinian’s chapel too, about a mile from the city.[[cite:f23c-lewis-stdavids]]",
         "## The Bishop and His Clerks",
         "Off the headland lie the islands that once gave it its old name, Octopitarum. There are eight of them: seven are bare rocks "
-        "called the Bishop and his Clerks, and the eighth is Ramsey, Ynys Dewi, about a mile from the shore and three miles long. Their "
+        "called the Bishop and his Clerks, and the eighth is Ramsey, Ynys Dewi, about a mile from the shore and about two miles long. Their "
         "cliffs, Lewis wrote, drew huge numbers of sea birds, eligugs, razorbills and puffins, and were once famous for their "
         "falcons.[[cite:f23c-lewis-stdavids]] Saint, bishop and clerks together, the smallest city in Britain carries its long story in "
         "its very names.",
@@ -963,7 +963,7 @@ ADD["town:town-st-davids"] = dict(
         "capel Sant Stinan hefyd, tua milltir o’r ddinas.[[cite:f23c-lewis-stdavids]]",
         "## Yr Esgob a’i Glerigwyr",
         "Oddi ar y penrhyn mae’r ynysoedd a roes iddo unwaith ei hen enw, Octopitarum. Mae wyth ohonynt: saith yn greigiau moel a elwir "
-        "yr Esgob a’i Glerigwyr, a’r wythfed yw Ynys Dewi, tua milltir o’r lan a thair milltir o hyd. Denai eu clogwyni, medd Lewis, "
+        "yr Esgob a’i Glerigwyr, a’r wythfed yw Ynys Dewi, tua milltir o’r lan a thua dwy filltir o hyd. Denai eu clogwyni, medd Lewis, "
         "heidiau enfawr o adar y môr, eligod, adar hyll a phalod, a buont unwaith yn enwog am eu hebogiaid.[[cite:f23c-lewis-stdavids]] "
         "Yn sant, esgob a chlerigwyr, mae dinas leiaf Prydain yn cario ei hanes hir yn ei henwau ei hun.",
     ],

@@ -10,8 +10,8 @@ from welshtexts_d import _mj, _MJ, _ARTHUR_W
 
 CITES = {
     "wt-mj-eagle": _mj("Mary Jones, Arthur and the eagle", "Mary Jones, Arthur a’r eryr", "Ymddiddan Arthur a’r Eryr", "eagle-w",
-                       "from Jesus College MS 3, after Ifor Williams, 1925", "o Lawysgrif Coleg Iesu 3, ar ôl Ifor Williams, 1925",
-                       "The Welsh of the dialogue, stanza by stanza.", "Cymraeg yr ymddiddan, fesul englyn."),
+                       "from Jesus College MS 20, after Ifor Williams, 1925", "o Lawysgrif Coleg Iesu 20, ar ôl Ifor Williams, 1925",
+                       "The Cymraeg text of the dialogue, stanza by stanza.", "Cymraeg yr ymddiddan, fesul englyn."),
     "wt-eliwlod-wiki": wp("Eliwlod", "Eliwlod", "Eliwlod son of Madog son of Uthr, nephew of Arthur, in the triads and the poems.",
                           "Eliwlod fab Madog fab Uthr, nai Arthur, yn y trioedd a’r cerddi."),
     "wt-mj-melwas": _mj("Mary Jones, Melwas", "Mary Jones, Melwas", "Ymddiddan Melwas a Gwenhwyfar", "melwas-w",
@@ -142,7 +142,7 @@ TEXTS = [
     dict(id="eagle", en="Arthur and the eagle", cy="Ymddiddan Arthur a’r Eryr", date="Copied about 1350", dateCy="Copïwyd tua 1350", era="medieval",
          sumEn="Arthur meets an eagle in the top of an oak, and it is his dead nephew Eliwlod, who answers his questions about God, faith and the Day of Judgement.",
          sumCy="Mae Arthur yn cyfarfod ag eryr ym mlaen derwen, a’i nai marw Eliwlod yw ef, sy’n ateb ei gwestiynau am Dduw, ffydd a Dydd y Farn.",
-         kept=("Jesus College, Oxford, MS 3", "Coleg Iesu, Rhydychen, Llawysgrif 3"), pic="p:eliwlod"),
+         kept=("Jesus College, Oxford, MS 20", "Coleg Iesu, Rhydychen, Llawysgrif 20"), pic="p:eliwlod"),
     dict(id="melwas", en="Melwas and Gwenhwyfar", cy="Ymddiddan Melwas a Gwenhwyfar", date="Copied in the 1500s and 1600s", dateCy="Copïwyd yn y 1500au a’r 1600au", era="medieval",
          sumEn="A war of words in englynion: a proud horseman and Gwenhwyfar test each other, with Cai the Tall as the measure of every hero.",
          sumCy="Brwydr eiriau mewn englynion: mae marchog balch a Gwenhwyfar yn profi ei gilydd, gyda Chai Hir yn llinyn mesur pob arwr.",
@@ -150,7 +150,7 @@ TEXTS = [
     dict(id="clywaid", en="The stanzas of ‘Have you heard?’", cy="Englynion y Clywaid", date="Made about 1200; copied about 1350 and 1400", dateCy="Fe’u lluniwyd tua 1200; copïwyd tua 1350 a 1400", era="medieval",
          sumEn="Seventy-three englynion of wise sayings, each one asking ‘Have you heard what … sang?’ and putting a proverb in the mouth of a saint or a hero.",
          sumCy="Saith deg tri o englynion doethineb, pob un yn gofyn ‘A glywaist ti a ganodd …?’ ac yn rhoi dihareb yng ngenau sant neu arwr.",
-         kept=("The Red Book of Talgarth and Jesus College MS 3", "Llyfr Coch Talgarth a Llawysgrif Coleg Iesu 3"), pic="book-talgarth.html"),
+         kept=("The Red Book of Talgarth and Jesus College MS 20", "Llyfr Coch Talgarth a Llawysgrif Coleg Iesu 20"), pic="book-talgarth.html"),
     dict(id="graves", en="The stanzas of the graves", cy="Englynion y Beddau", date="Made in the 800s or 900s; copied about 1250", dateCy="Fe’u lluniwyd yn y 800au neu’r 900au; copïwyd tua 1250", era="kings",
          sumEn="Where the heroes of the Britons lie: Dylan by the sea at Llanbeuno, Owain son of Urien at Llanforfael, Rhydderch the Generous at Abererch, and Arthur, whose grave is a wonder of the world.",
          sumCy="Lle mae arwyr y Brythoniaid yn gorwedd: Dylan wrth y môr yn Llanbeuno, Owain ab Urien yn Llanforfael, Rhydderch Hael yn Abererch, ac Arthur, y byddai ei fedd yn rhyfeddod y byd.",
@@ -175,16 +175,16 @@ TEXTS = [
          sumEn="The famous horses of the Island of Britain and the heroes who rode them, kept in threes in the Black Book of Carmarthen.",
          sumCy="Meirch enwog Ynys Prydain a’r arwyr a’u marchogodd, wedi’u cadw fesul tri yn Llyfr Du Caerfyrddin.",
          kept=("The Black Book of Carmarthen, Peniarth MS 16 and the Red Book of Hergest", "Llyfr Du Caerfyrddin, Llawysgrif Peniarth 16 a Llyfr Coch Hergest"), pic="p:owain-ab-urien"),
-    dict(id="knights", en="The twenty-four knights of Arthur’s court", cy="Pedwar marchog ar hugain llys Arthur", date="Written down about 1455", dateCy="Ysgrifennwyd tua 1455", era="medieval",
+    dict(id="knights", en="The twenty-four knights of Arthur’s court", cy="Pedwar marchog ar hugain llys Arthur", date="Copied in the later fifteenth century", dateCy="Copïwyd yn ail hanner y bymthegfed ganrif", era="medieval",
          sumEn="Eight triads of Arthur’s knights, each three famous for one gift: the golden-tongued, the knights of battle, the enchanters, the just and the counsellors.",
          sumCy="Wyth triawd o farchogion Arthur, pob tri’n enwog am un ddawn: y tafodau aur, marchogion y gad, y lledrithwyr, y cyfiawn a’r cynghorwyr.",
-         kept=("A manuscript of Gutun Owain, about 1455, and later copies", "Llawysgrif Gutun Owain, tua 1455, a chopïau diweddarach"), pic="p:gwalchmai"),
+         kept=("A manuscript of Gutun Owain, second half of the fifteenth century, and later copies", "Llawysgrif Gutun Owain, ail hanner y bymthegfed ganrif, a chopïau diweddarach"), pic="p:gwalchmai"),
 ]
 
 PAGES = {}
 
 PAGES["eagle"] = dict(pEn=[
-    "|| Copied | about 1350, in Jesus College, Oxford, MS 3",
+    "|| Copied | about 1350, in Jesus College, Oxford, MS 20",
     "|| Form | a dialogue in englynion, three lines each",
     "|| People | Arthur, and the eagle who was his nephew Eliwlod son of Madog son of Uthr",
     "The triads remember Eliwlod son of Madog son of Uthr as one of the three golden-tongued knights of Arthur’s court, whose words no king or lord could refuse.[[cite:g83-wcd-eliwlod]] In this poem he speaks after his death, in the shape of an eagle, and the gift of words is still his. The poem was edited by Ifor Williams in 1925 from a manuscript of about 1350 at Jesus College, Oxford.[[cite:wt-mj-eagle]]",
@@ -196,7 +196,7 @@ PAGES["eagle"] = dict(pEn=[
     "Then the king becomes the pupil. Arthur asks what is wrong to do, and the eagle answers: to plan evil and keep it long in the mind. He asks how to win God’s favour, and the eagle answers: to love God with an upright heart and ask only what is just. He asks who is mightiest, thinking of his own might, and the eagle tells the head of the battles of Cornwall that there is none mighty but God. To every question about his war-band, the Judgement and the way to heaven the eagle has a calm and certain answer.[[cite:wt-mj-eagle]]",
     "It is a poem of faith, but it is also a portrait of Arthur as the Welsh saw him: the great warlord of the Island of Britain, who rides out with his host and is called by his nephew ‘bear of men’ and ‘bear of a joyful host’, and who still bows his head to learn.",
 ], pCy=[
-    "|| Copïwyd | tua 1350, yn Llawysgrif Coleg Iesu, Rhydychen, 3",
+    "|| Copïwyd | tua 1350, yn Llawysgrif Coleg Iesu, Rhydychen, 20",
     "|| Ffurf | ymddiddan mewn englynion, tair llinell yr un",
     "|| Pobl | Arthur, a’r eryr a oedd yn nai iddo, Eliwlod fab Madog fab Uthr",
     "Mae’r trioedd yn cofio Eliwlod fab Madog fab Uthr fel un o dri marchog tafod aur llys Arthur, na allai na brenin nac arglwydd wrthod eu geiriau.[[cite:g83-wcd-eliwlod]] Yn y gerdd hon mae’n llefaru ar ôl ei farw, ar lun eryr, ac mae dawn y geiriau ganddo o hyd. Golygwyd y gerdd gan Ifor Williams yn 1925 o lawysgrif o tua 1350 yng Ngholeg Iesu, Rhydychen.[[cite:wt-mj-eagle]]",
@@ -237,7 +237,7 @@ PAGES["melwas"] = dict(pEn=[
 
 PAGES["clywaid"] = dict(pEn=[
     "|| Made | about 1200, by an unknown poet of south Wales",
-    "|| Copied | in Jesus College MS 3, about 1350, and the Red Book of Talgarth, about 1400",
+    "|| Copied | in Jesus College MS 20, about 1350, and the Red Book of Talgarth, about 1400",
     "|| Form | seventy-three englynion, each ending in a proverb",
     "Every stanza of this poem begins with the same question: A glyweist di a gant…? Have you heard what … sang? Then it names a saint, a king, a hero of the old stories, even a bird or a fish, and gives the proverb that he is said to have spoken.[[cite:wt-mj-clywaid,g45-mj-clyweid]]",
     "## Saints and heroes",
@@ -248,7 +248,7 @@ PAGES["clywaid"] = dict(pEn=[
     "The sayings are the plain wisdom of medieval Wales, set in englynion so they could be remembered. Beuno says that before death there is no use in running, so say your Paternoster and your Creed. Teilo says that it is not good to strive against God. The thrush says not to make your enemy your friend, and the fish, twisting among the weeds, that nature is stronger than teaching.[[cite:wt-mj-clywaid]]",
 ], pCy=[
     "|| Lluniwyd | tua 1200, gan fardd anhysbys o’r De",
-    "|| Copïwyd | yn Llawysgrif Coleg Iesu 3, tua 1350, ac yn Llyfr Coch Talgarth, tua 1400",
+    "|| Copïwyd | yn Llawysgrif Coleg Iesu 20, tua 1350, ac yn Llyfr Coch Talgarth, tua 1400",
     "|| Ffurf | saith deg tri o englynion, pob un yn gorffen â dihareb",
     "Mae pob englyn yn y gerdd hon yn dechrau â’r un cwestiwn: A glywaist ti a ganodd…? Yna mae’n enwi sant, brenin, arwr o’r hen chwedlau, hyd yn oed aderyn neu bysgodyn, ac yn rhoi’r ddihareb y dywedir iddo ei llefaru.[[cite:wt-mj-clywaid,g45-mj-clyweid]]",
     "## Saint ac arwyr",
@@ -288,10 +288,10 @@ PAGES["graves"] = dict(pEn=[
 PAGES["cynddylan"] = dict(pEn=[
     "|| Made | about 655, soon after the death of Cynddylan",
     "|| Copied | about 1631–34 by John Davies of Mallwyd, in NLW MS 4973",
-    "|| Form | an awdl of about seventy lines, each stanza ending with the same lament",
+    "|| Form | an awdl of approximately seventy lines with a recurring lament",
     "Cynddylan son of Cyndrwyn was a king in Powys in the seventh century, the brother of Heledd whose grief is the heart of the Songs of Heledd. This elegy is a different and older poem, made in Cynddylan’s own seventh century, before the Songs of Heledd, which puts it among the very oldest poems in Welsh.[[cite:g83-wcd-cynddylan,g10-nation-heledd]]",
     "## The refrain",
-    "Every stanza opens with the cry Mawredd gyminedd!, ‘greatness in battle!’, and ends with the same vow of mourning, so that the poem rises and falls like a funeral song.[[cite:wt-km-cynddylan]]",
+    "The recurring cry Mawredd gyminedd!, ‘greatness in battle!’, and the repeated vow of mourning give the poem the rise and fall of a funeral song.[[cite:wt-km-cynddylan]]",
     "!! cynddylan-oak",
     "## The sons of Cyndrwyn",
     "The poet names Cynddylan’s brothers, Rhiau, Rhirid, Rhiosedd and Rhygyfarch, and remembers their deeds: cattle driven home from the valley of the Taf, campaigns beyond the river Tern, and a great raid before Caer Lwytgoed, Lichfield, where Morial carried off fifteen hundred cattle and eighty horses with their harness. The poem shows Cynddylan as an ally of Penda, king of Mercia, and it is sung for a king of Dogfeiling in Gwynedd, which tells us how the kingdoms of the Britons stood together.[[cite:wt-km-cynddylan,g83-wcd-cynddylan]]",
@@ -301,10 +301,10 @@ PAGES["cynddylan"] = dict(pEn=[
 ], pCy=[
     "|| Lluniwyd | tua 655, yn fuan ar ôl marw Cynddylan",
     "|| Copïwyd | tua 1631–34 gan John Davies o Fallwyd, yn Llawysgrif LlGC 4973",
-    "|| Ffurf | awdl o tua saith deg llinell, pob pennill yn gorffen â’r un cwynfan",
+    "|| Ffurf | awdl o tua saith deg llinell gyda chwynfan a ailadroddir",
     "Roedd Cynddylan fab Cyndrwyn yn frenin ym Mhowys yn y seithfed ganrif, yn frawd i Heledd y mae ei galar yn galon Canu Heledd. Cerdd wahanol a hŷn yw’r farwnad hon, a luniwyd yn seithfed ganrif Cynddylan ei hun, cyn Canu Heledd, sy’n ei gosod ymhlith y cerddi hynaf un yn Gymraeg.[[cite:g83-wcd-cynddylan,g10-nation-heledd]]",
     "## Y byrdwn",
-    "Mae pob pennill yn agor â’r gri Mawredd gyminedd! ac yn gorffen â’r un adduned o alar, fel bod y gerdd yn codi ac yn disgyn fel cân angladd.[[cite:wt-km-cynddylan]]",
+    "Mae’r gri gyson Mawredd gyminedd! a’r adduned o alar a ailadroddir yn rhoi i’r gerdd rythm cân angladd.[[cite:wt-km-cynddylan]]",
     "!! cynddylan-oak",
     "## Meibion Cyndrwyn",
     "Mae’r bardd yn enwi brodyr Cynddylan, Rhiau, Rhirid, Rhiosedd a Rhygyfarch, ac yn cofio eu gwrhydri: gwartheg wedi’u gyrru adref o ddyffryn Taf, ymgyrchoedd tu hwnt i afon Tren, a chyrch mawr o flaen Caer Lwytgoed, lle dygodd Morial bymtheg cant o wartheg a phedwar ugain o feirch a’u harnais. Mae’r gerdd yn dangos Cynddylan yn gynghreiriad i Penda, brenin Mersia, ac fe’i cenir i frenin Dogfeiling yng Ngwynedd, sy’n dweud wrthym sut y safai teyrnasoedd y Brythoniaid gyda’i gilydd.[[cite:wt-km-cynddylan,g83-wcd-cynddylan]]",
@@ -396,7 +396,7 @@ PAGES["horses"] = dict(pEn=[
 ], people=["owain-ab-urien", "gwalchmai", "cai", "rhydderch-hael", "elidir-mwynfawr"], links=[("book-black.html", "The Black Book of Carmarthen", "Llyfr Du Caerfyrddin"), ("triads.html", "The Welsh Triads", "Trioedd Ynys Prydain"), ("text-knights.html", "The twenty-four knights of Arthur’s court", "Pedwar marchog ar hugain llys Arthur")])
 
 PAGES["knights"] = dict(pEn=[
-    "|| Written down | about 1455 by the poet Gutun Owain, and copied many times after",
+    "|| Written down | by the poet Gutun Owain in the second half of the fifteenth century, and copied many times after",
     "|| Form | eight triads, three knights in each",
     "|| Edited | by Rachel Bromwich, in Trioedd Ynys Prydein",
     "‘Twenty-four knights were in Arthur’s court, dwelling there always, and each had a gift beyond other men.’ So begins this list. It brings together heroes of the old Welsh stories, such as Peredur, with Galath and Bwrt, knights from the romances of the Holy Grail.[[cite:wt-mj-knights]]",
@@ -412,7 +412,7 @@ PAGES["knights"] = dict(pEn=[
     "## Arthur’s weapons",
     "The list ends by naming the holy weapons God had given Arthur: Rhongomiant his spear, Caledfwlch his sword and Carnwennan his dagger. With them, and with the faith and hope he had in his men, Arthur triumphed in every land.[[cite:wt-mj-knights]]",
 ], pCy=[
-    "|| Ysgrifennwyd | tua 1455 gan y bardd Gutun Owain, a chopïwyd lawer gwaith wedyn",
+    "|| Ysgrifennwyd | gan y bardd Gutun Owain yn ail hanner y bymthegfed ganrif, a chopïwyd lawer gwaith wedyn",
     "|| Ffurf | wyth triawd, tri marchog ym mhob un",
     "|| Golygwyd | gan Rachel Bromwich, yn Trioedd Ynys Prydein",
     "‘Pedwar marchog ar hugain oedd yn llys Arthur, yn trigo yno bob amser, a chan bob un ddawn y tu hwnt i ddynion eraill.’ Felly mae’r rhestr hon yn dechrau. Mae’n dwyn ynghyd arwyr yr hen chwedlau Cymraeg, megis Peredur, â Galath a Bwrt, marchogion o ramantau’r Greal Sanctaidd.[[cite:wt-mj-knights]]",

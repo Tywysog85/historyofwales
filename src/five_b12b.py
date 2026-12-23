@@ -70,7 +70,7 @@ ADD["book:peniarth-28"] = dict(
         "Vaughan was a scholar as well as a collector. He copied many old texts in his own hand, put Brut y Tywysogion, the Chronicle of the Princes, into English, and in British Antiquities Revived of 1662 argued against the claim that the princes of Deheubarth had stood above those of Gwynedd.[[cite:bk3-vaughan-dwb]]",
         "## From Hengwrt to Aberystwyth",
         "Vaughan’s library stayed at Hengwrt until 1859, when it passed by the will of Sir Robert Williames Vaughan to W. W. E. Wynne of Peniarth, and that is how this book and its fellows came to be called the Peniarth manuscripts. Wynne was a careful keeper of them. He searched and catalogued them, printed a catalogue in Archaeologia Cambrensis between 1861 and 1871, and gladly let trusted scholars come to read them.[[cite:bk3-vaughan-dwb,bk3-wynne-dwb]]",
-        "In 1905 Sir John Williams bought the right to the Hengwrt-Peniarth library for Aberystwyth, and that purchase was one of the deciding reasons why the National Library of Wales was set up there. So the picture of King Hywel came home to the national library of the land whose law he had made.[[cite:bk3-vaughan-dwb]]",
+        "In May 1904 Sir John Williams agreed to buy the right to the Hengwrt-Peniarth library for Aberystwyth, and that purchase was one of the deciding reasons why the National Library of Wales was set up there. So the picture of King Hywel came home to the national library of the land whose law he had made.[[cite:bk3-vaughan-dwb,ms-nlw-peniarth-1904]]",
         "And the old lawbooks still travel. Beside the Peniarth 28 drawings in the windows of the Hywel Dda Centre at Whitland, the National Library has given the centre a facsimile of the Boston Manuscript, a lawbook of the fourteenth century that came back to Wales after two centuries in America.[[cite:bk3-hywelcentre]]",
     ],
     cy=[
@@ -86,7 +86,7 @@ ADD["book:peniarth-28"] = dict(
         "Roedd Vaughan yn ysgolhaig yn ogystal â chasglwr. Copïodd lawer o hen destunau yn ei law ei hun, trodd Frut y Tywysogion i’r Saesneg, ac yn British Antiquities Revived yn 1662 dadleuodd yn erbyn yr honiad fod tywysogion Deheubarth wedi sefyll uwchlaw tywysogion Gwynedd.[[cite:bk3-vaughan-dwb]]",
         "## O’r Hengwrt i Aberystwyth",
         "Arhosodd llyfrgell Vaughan yn yr Hengwrt hyd 1859, pan aeth, drwy ewyllys Syr Robert Williames Vaughan, i W. W. E. Wynne o Beniarth, a dyna sut y daeth y llyfr hwn a’i gymheiriaid i gael eu galw’n llawysgrifau Peniarth. Roedd Wynne yn geidwad gofalus arnynt. Chwiliodd hwy a’u catalogio, argraffodd gatalog yn Archaeologia Cambrensis rhwng 1861 a 1871, a rhoddai groeso i ysgolheigion y gallai ymddiried ynddynt i ddod i’w darllen.[[cite:bk3-vaughan-dwb,bk3-wynne-dwb]]",
-        "Yn 1905 prynodd Syr John Williams yr hawl ar lyfrgell Hengwrt-Peniarth i Aberystwyth, ac roedd y pryniant hwnnw’n un o’r prif resymau pam y sefydlwyd Llyfrgell Genedlaethol Cymru yno. Felly daeth llun y Brenin Hywel adref i lyfrgell genedlaethol y wlad y lluniodd ei chyfraith.[[cite:bk3-vaughan-dwb]]",
+        "Ym mis Mai 1904 cytunodd Syr John Williams i brynu’r hawl ar lyfrgell Hengwrt-Peniarth i Aberystwyth, ac roedd y pryniant hwnnw’n un o’r prif resymau pam y sefydlwyd Llyfrgell Genedlaethol Cymru yno. Felly daeth llun y Brenin Hywel adref i lyfrgell genedlaethol y wlad y lluniodd ei chyfraith.[[cite:bk3-vaughan-dwb,ms-nlw-peniarth-1904]]",
         "Ac mae’r hen lyfrau cyfraith yn dal i deithio. Wrth ochr lluniau Peniarth 28 yn ffenestri Canolfan Hywel Dda yn Hendy-gwyn, rhoddodd y Llyfrgell Genedlaethol i’r ganolfan facsimili o Lawysgrif Boston, llyfr cyfraith o’r bedwaredd ganrif ar ddeg a ddaeth yn ôl i Gymru ar ôl dwy ganrif yn America.[[cite:bk3-hywelcentre]]",
     ],
 )
@@ -95,7 +95,7 @@ ADD["book:peniarth-28"] = dict(
 ADD["town:town-ruabon"] = dict(
     en=[
         "## Between Two Dykes",
-        "The story of Ruabon begins long before Wynnstay and the Football Association, with two great earthworks. The village grew up between the dykes of the old English kings, Offa’s Dyke about 600 metres to its west and Wat’s Dyke less than a mile to its east, and Samuel Lewis noted that near the village the two come within a quarter of a mile of each other.[[cite:g24-cpat-ruabon,g24-lewis-ruabon]]",
+        "The story of Ruabon begins long before Wynnstay and the Football Association, with two great earthworks. The village grew up between the dykes of the old English kings, Offa’s Dyke about a third of a mile to its west and Wat’s Dyke less than a mile to its east, and Samuel Lewis noted that near the village the two come within a quarter of a mile of each other.[[cite:g24-cpat-ruabon,g24-lewis-ruabon]]",
         "Offa was king of Mercia from AD 757 to 796, one of the most powerful of the early English kings. J. E. Lloyd traced his dyke from Treuddyn by Adwy’r Clawdd, ‘the Gap in the Dyke’, past Ruabon and through Chirk Castle Park, and on to Knighton, whose Welsh name, Tref-y-clawdd, means the town on the dyke. In AD 796, the year Offa died, a battle was fought at Rhuddlan.[[cite:f5c-lloyd1-offa]]",
         "The dyke did not hold the Cymry back for ever. In Flintshire, Lloyd showed, the Cymry won back the land, and English names were made Welsh: Preston became Prestatyn, Westbury became Gwespyr and Bishopstree became Bistre.[[cite:f5c-lloyd1-offa]]",
         "## Wynnstay and Its Park",
@@ -112,7 +112,7 @@ ADD["town:town-ruabon"] = dict(
     ],
     cy=[
         "## Rhwng dau glawdd",
-        "Mae stori Rhiwabon yn dechrau ymhell cyn Wynnstay a’r Gymdeithas Bêl-droed, gyda dau glawdd mawr. Tyfodd y pentref rhwng cloddiau hen frenhinoedd Lloegr, Clawdd Offa tua 600 metr i’r gorllewin a Chlawdd Wat lai na milltir i’r dwyrain, a nododd Samuel Lewis fod y ddau, ger y pentref, yn dod o fewn chwarter milltir i’w gilydd.[[cite:g24-cpat-ruabon,g24-lewis-ruabon]]",
+        "Mae stori Rhiwabon yn dechrau ymhell cyn Wynnstay a’r Gymdeithas Bêl-droed, gyda dau glawdd mawr. Tyfodd y pentref rhwng cloddiau hen frenhinoedd Lloegr, Clawdd Offa tua thraean milltir i’r gorllewin a Chlawdd Wat lai na milltir i’r dwyrain, a nododd Samuel Lewis fod y ddau, ger y pentref, yn dod o fewn chwarter milltir i’w gilydd.[[cite:g24-cpat-ruabon,g24-lewis-ruabon]]",
         "Roedd Offa yn frenin Mersia o 757 hyd 796 OC, un o’r grymusaf o frenhinoedd cynnar Lloegr. Olrheiniodd J. E. Lloyd ei glawdd o Dreuddyn heibio i Adwy’r Clawdd, heibio i Riwabon a thrwy Barc Castell y Waun, ac ymlaen i Drefyclawdd, y dref ar y clawdd. Yn 796 OC, y flwyddyn y bu farw Offa, ymladdwyd brwydr yn Rhuddlan.[[cite:f5c-lloyd1-offa]]",
         "Ni ddaliodd y clawdd y Cymry yn ôl am byth. Yn sir y Fflint, dangosodd Lloyd, enillodd y Cymry’r tir yn ôl, a throwyd enwau Saesneg yn Gymraeg: aeth Preston yn Brestatyn, Westbury yn Wespyr a Bishopstree yn Fistre.[[cite:f5c-lloyd1-offa]]",
         "## Wynnstay a’i barc",

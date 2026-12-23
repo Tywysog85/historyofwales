@@ -23,11 +23,11 @@ FAQ = {
     ],
     "town-usk.html": [
         ("What do the names Usk and Brynbuga mean?",
-         "Brynbuga is Buga’s hill. The English name comes from the river Usk, the Wysg, which Thomas Morgan read as wysg, a current.",
+         "The name Brynbuga means Buga’s hill. The English name comes from the river Usk, the Wysg, which Thomas Morgan read as wysg, a current.",
          "Beth yw ystyr yr enwau Brynbuga ac Usk?",
          "Bryn Buga yw Brynbuga. Daw’r enw Saesneg o afon Wysg, a ddarllenodd Thomas Morgan fel wysg, ffrwd."),
         ("Was there a Roman fortress at Usk?",
-         "Yes. Burrium was built about AD 55, probably by the Twentieth Legion, and covered about 48 acres. In the 70s AD the legions’ base moved down the river to Caerleon, and a smaller fort and a settlement lived on at Usk.",
+         "Yes. Burrium was built about AD 55, probably by the Twentieth Legion, and covered about 48 acres. In the AD 70s the legions’ base moved down the river to Caerleon, and a smaller fort and a settlement lived on at Usk.",
          "A oedd caer Rufeinig ym Mrynbuga?",
          "Oedd. Codwyd Burrium tua 55 OC, gan yr Ugeinfed Lleng yn ôl pob tebyg, ac roedd tua 48 erw. Yn yr 70au OC symudodd canolfan y llengoedd i lawr yr afon i Gaerllion, a pharhaodd caer lai a phentref ym Mrynbuga."),
         ("Who was Adam of Usk?",

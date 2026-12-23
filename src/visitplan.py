@@ -63,11 +63,14 @@ BARRIERS = [
     ((51.695, -5.160), (51.708, -4.945), [(51.709, -4.943)]),                      # Milford Haven: the Cleddau Bridge
     ((52.115, -4.700), (52.084, -4.663), [(52.083, -4.660)]),                      # Teifi: Cardigan
     ((53.300, -3.850), (53.226, -3.817), [(53.281, -3.827), (53.226, -3.812)]),    # Conwy: Conwy or Tal-y-cafn
+    ((53.300, -3.850), (53.336, -3.870), [(53.281, -3.827), (53.226, -3.812)]),    # and west of the Great Orme: Llandudno from the west goes by Conwy too
     # Menai: the two bridges. In three pieces, so Beaumaris and Penmon are on the Anglesey side (site check, 27 Nov 2026:
     # one straight line put Beaumaris on the mainland side and sent the 4-mile trip to Penmon round by the bridges)
     ((53.130, -4.330), (53.222, -4.163), [(53.222, -4.163), (53.216, -4.186)]),
     ((53.222, -4.163), (53.252, -4.090), [(53.222, -4.163), (53.216, -4.186)]),
     ((53.252, -4.090), (53.285, -3.930), [(53.222, -4.163), (53.216, -4.186)]),
+    # and on out to sea past Puffin Island, or Conwy and Llandudno to Penmon and Beaumaris went over the open water (audit 22 Dec 2026, F001)
+    ((53.285, -3.930), (53.420, -3.950), [(53.222, -4.163), (53.216, -4.186)]),
     # Uplands with no road across (outside audit, 21 Dec 2026, D02: Strata Florida to Claerwen was "25 min, 10 miles"; the
     # road is about 34 miles and 92 minutes, round by Rhayader). An upland line also carries a mountain-road factor on the
     # distance and extra minutes for slow single-track roads: (mouth, head, bridges, factor, extra minutes).
@@ -75,16 +78,22 @@ BARRIERS = [
     # The Black Mountains ridge between the Grwyne Fawr and the Vale of Ewyas (audit 21 Dec 2026, E01: Blaen-y-Cwm car park to
     # Llanthony is about 12.4 miles by road, round by Forest Coal Pit and the Gaer, not 5 miles over the hill)
     ((51.910, -3.058), (51.995, -3.075), [(51.893, -3.055)], 1.2, 0),
+    # The Sugar Loaf: the Grwyne Fawr road comes out east of it, so the way south is round by Abergavenny (audit 22 Dec 2026, F001:
+    # Blaen-y-Cwm car park to Big Pit is about 22 miles by road, not 16)
+    ((51.870, -3.120), (51.862, -3.078), [(51.818, -3.025)], 1.2, 0),
 ]
 
 
-def _via(a, b):
-    """The straight-line distance a journey must cover (round any barrier) and the extra minutes for slow mountain roads."""
-    d = _km(a, b)
+def _via(a, b, done=()):
+    """The straight-line distance a journey must cover (round every barrier it meets) and the extra minutes for slow mountain roads.
+    Each part of the way round one barrier is checked against the others (audit 22 Dec 2026, F001: Conwy to Penmon went round by
+    Conwy bridge, then straight over the Menai Strait: 16 miles for a road of 29)."""
     for br in BARRIERS:
-        if _cross(a, b, br[0], br[1]):
-            return min(_km(a, x) + _km(x, b) for x in br[2]) * (br[3] if len(br) > 3 else 1.0), (br[4] if len(br) > 4 else 0)
-    return d, 0
+        if br[2] not in done and _cross(a, b, br[0], br[1]):   # pieces of one strait share their bridges
+            legs = [(_via(a, x, (*done, br[2])), _via(x, b, (*done, br[2]))) for x in br[2]]
+            (d1, m1), (d2, m2) = min(legs, key=lambda q: q[0][0] + q[1][0])
+            return (d1 + d2) * (br[3] if len(br) > 3 else 1.0), m1 + m2 + (br[4] if len(br) > 4 else 0)
+    return _km(a, b), 0
 
 
 # ---------- the Cadw sites with no place page yet: Cadw's own page for each ----------
@@ -980,7 +989,9 @@ def pages():
             f'<fieldset><legend>{bi("What would you like to see?", "Beth hoffech chi ei weld?")}</legend><div class="vp-chips"><button type="button" class="vp-kall" aria-pressed="true">{bi("All", "Y cyfan")}</button>{kinds}</div></fieldset>'
             f'<div class="vp-opts"><label><input type="checkbox" name="free"> {bi("Free entry only", "Mynediad am ddim yn unig")}</label>'
             f'<label><input type="checkbox" name="out"> {bi("Include places you can only see from the road", "Cynnwys lleoedd y gallwch eu gweld o’r ffordd yn unig")}</label>'
-            f'<label>{bi("Set off at", "Cychwyn am")} <select name="t">{times}</select></label></div>'
+            f'<label>{bi("Set off at", "Cychwyn am")} <select name="t">{times}</select></label>'
+            # an optional visit date: the opening hours and closures are worked out for it (review list 9, 3rd list no. 24)
+            f'<label>{bi("Visit date", "Dyddiad yr ymweliad")} <input type="date" name="d"></label></div>'
             f'<p class="vp-go"><button type="submit" class="btn solid">{bi("Plan my day", "Cynllunio fy niwrnod")} →</button></p></form>'
             f'<noscript><p class="muted">{bi("The planner needs JavaScript. The ready-made days below work without it.", "Mae angen JavaScript ar y cynlluniwr. Mae’r diwrnodau parod isod yn gweithio hebddo.")}</p></noscript>'
             f'<div id="vp-out" class="vp-out" aria-live="polite"></div>')
@@ -1090,11 +1101,12 @@ CSS = """
 .vp-opts { display: flex; flex-wrap: wrap; gap: .7rem 1.6rem; color: var(--muted); font-size: .95rem }
 .vp-opts label { display: inline-flex; align-items: center; gap: .45rem; min-height: 44px }
 .vp-opts input[type=checkbox] { width: 1.15rem; height: 1.15rem; accent-color: var(--gold) }
-.vp-opts select { font: inherit; padding: .35rem .5rem; border-radius: 8px; background: var(--night); color: var(--ink); border: 1px solid var(--line) }
+.vp-opts select, .vp-opts input[type=date] { font: inherit; padding: .35rem .5rem; border-radius: 8px; background: var(--night); color: var(--ink); border: 1px solid var(--line) }
 .vp-go { margin: 0 }
 .vp-out:empty { display: none }
 .vp-out { margin-top: 1.6rem; scroll-margin-top: 5rem }
 .vp-day { display: grid; gap: 1rem }
+.vp-day > .vp-note { margin: -.4rem 0 0 }
 .vp-sum { display: flex; flex-wrap: wrap; gap: .3rem 1.4rem; align-items: baseline; margin: 0; font-size: 1.02rem }
 .vp-sum b { font-family: var(--f-display, inherit); font-size: 1.5rem; color: var(--gold) }
 .vp-sum span { color: var(--muted) }

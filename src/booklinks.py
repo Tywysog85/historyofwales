@@ -11,6 +11,8 @@ which libraries hold it and lets readers borrow a scan where there is one.
 Every address was opened and checked on 2026-11-13.
 """
 
+import re as _re
+
 BOOKS = [
     ("John Davies", "A History of Wales",
      "https://www.penguin.co.uk/books/25362/a-history-of-wales-by-john-davies/9780140284751"),
@@ -90,6 +92,73 @@ BOOKS = [
 ]
 
 
+# ---------- books in more than one volume (Ifan's list, 22 Dec 2026, item 31) ----------
+# Each volume has a link of its own under the book, with the edition of the copy it opens. The title pages of these scans
+# were read on 23 December 2026. The book's own first link stays
+# as it was. (author, title, [(volume, year or edition in English, in Cymraeg, url)])
+_IA = "https://archive.org/details/"
+VOLUMES = [
+    ("J. E. Lloyd", "A History of Wales from the Earliest Times to the Edwardian Conquest",
+     [("1", "1911", "1911", _IA + "historyofwalesfr01lloyuoft"),
+      ("2", "second edition, 1912", "ail argraffiad, 1912", _IA + "historyofwalesfr02lloyuoft")]),
+    ("S. Baring-Gould and John Fisher", "The Lives of the British Saints",
+     [("1", "1907", "1907", _IA + "livesofbritishsa01bariuoft"), ("2", "1908", "1908", _IA + "livesofbritishsa02bariuoft"),
+      ("3", "1911", "1911", _IA + "livesofbritishsa03bariuoft"), ("4", "1913", "1913", _IA + "livesofbritishsa04bariuoft")]),
+    ("W. F. Skene", "The Four Ancient Books of Wales",
+     [("1", "1868", "1868", _IA + "fourancientbooks01skenuoft"), ("2", "1868", "1868", _IA + "fourancientbooks02skenuoft")]),
+    ("John Rhys", "Celtic Folklore: Welsh and Manx",
+     [("1", "1901", "1901", "https://www.gutenberg.org/ebooks/55025"), ("2", "1901", "1901", "https://www.gutenberg.org/ebooks/55989")]),
+    ("Thomas Nicholas", "Annals and Antiquities of the Counties and County Families of Wales",
+     [("1", "1872", "1872", _IA + "annalsantiquitie01nichuoft"), ("2", "1872", "1872", _IA + "annalsantiquitie02nichuoft")]),
+    ("S. R. Meyrick", "Heraldic Visitations of Wales and Part of the Marches between the years 1586 and 1613, by Lewys Dwnn",
+     [("1", "1846", "1846", _IA + "heraldicvisitati_01dwnn"), ("2", "1846", "1846", _IA + "heraldicvisitati02dwnn")]),
+    ("Owen Jones", "The Myvyrian Archaiology of Wales",
+     [("1", "1801", "1801", _IA + "the-myvyrian-archaiology-of-wales-collec"), ("2", "1801", "1801", _IA + "myvyrianarchaio00iologoog"),
+      ("3", "1807", "1807", _IA + "myvyrianarchaio01iologoog")]),
+    ("Edward Williams (Iolo Morganwg)", "Poems, Lyric and Pastoral",
+     [("1", "1794", "1794", _IA + "poemslyricpastor01ioloiala"), ("2", "1794", "1794", _IA + "poemslyricpastor02ioloiala")]),
+]
+
+
+def volumes(author, title):
+    """[(volume, edition in English, in Cymraeg, url)] for a book in more than one volume, or []."""
+    for a, t, v in VOLUMES:
+        if t == title and author.startswith(a):
+            return v
+    return []
+
+
+# The scan of Lloyd's volume II that the site opens is the second edition, 1912; sources and lists that link to it called it
+# 1911. The year beside a link is always the year of the copy the link opens (never a silent change of edition).
+_LLOYD2 = "historyofwalesfr02lloy"
+
+
+def edition(url, text, cy=False, short=False):
+    """The text beside a link, with the edition of the copy it opens. A text that names both volumes is left as it is."""
+    if not url or _LLOYD2 not in url or not isinstance(text, str) or "1911" not in text or "1912" in text \
+            or _re.search(r"\b(vols?\.?|volumes?|cyf\.?|cyfrolau) ?(I|1)\b", text):
+        return text
+    return text.replace("1911", "1912" if short else "ail argraffiad, 1912" if cy else "second edition, 1912", 1)
+
+
+def fix_editions(sources):
+    """edition() on every source beside the claims whose link opens that scan (src/cites.py S); returns how many changed."""
+    n = 0
+    for c in sources.values():
+        u = c.get("url")
+        if not u or _LLOYD2 not in u:
+            continue
+        old = (c.get("short"), c.get("t"), c.get("by"))
+        for f in ("short", "t", "by"):
+            v = c.get(f)
+            both = " ".join(str(x) for x in old)   # a source on both volumes keeps its 1911
+            if _re.search(r"\bvols?\.? ?I\b(?! ?I)|\bcyf\.? ?I\b(?! ?I)", both):
+                break
+            c[f] = tuple(edition(u, x, i == 1, f == "short") for i, x in enumerate(v)) if isinstance(v, (tuple, list)) else edition(u, v, short=f == "short")
+        n += old != (c.get("short"), c.get("t"), c.get("by"))
+    return n
+
+
 def link(author, title):
     """The checked web page for this book, or "" if there is none here."""
     for a, t, u in BOOKS:
@@ -103,7 +172,6 @@ def link(author, title):
 # Amazon UK (new copies) and AbeBooks (new and second-hand, so out-of-print and old books are covered too).
 # They are search links built from the title and author, so they never go stale. No affiliate tags.
 from urllib.parse import quote_plus as _q
-import re as _re
 
 NO_BUY = {"The Bible", "Trysorfa y Plant", "The South Wales Coal Annual"}   # not books you can buy as such
 

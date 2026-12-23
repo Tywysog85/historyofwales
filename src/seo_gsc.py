@@ -4187,7 +4187,7 @@ TCSW19 = {"text-byd-a-bywyd.html": "Byd a Bywyd, gan Siôn Cent: ble mae Arthur 
         "text-glaswawd-taliesin.html": "Glaswawd Taliesin: brwydrau ar y Fenai a’r Gonwy",
         "text-glasynys.html": "Straeon y Tylwyth Teg gan Glasynys: tylwyth teg Eryri",
         "text-gnawd-gwynt.html": "Gnawd gwynt o’r deau: penillion yr hyn sy’n arferol",
-        "text-gofyn-march.html": "I ofyn march, gan Tudur Aled: cywydd gofyn",
+        "text-gofyn-march.html": "I ofyn march, gan Dudur Aled: cywydd gofyn",
         "text-gogoneddog-arglwydd.html": "Gogoneddog Arglwydd, henffych well: y greadigaeth yn bendithio",
         "text-gorhoffedd-hywel.html": "Gorhoffedd Hywel ab Owain Gwynedd: ei gariad at Wynedd",
         "text-gorwyn-blaen-onn.html": "Gorwyn blaen onn: penillion ‘Gorwyn blaen’",
@@ -4389,3 +4389,75 @@ TCSW20 = {"text-llygad-gwr-hywel-ap-madog.html": "Marwnad Hywel ap Madog gan Lyg
         "visit-valleys.html": "Y Cymoedd: Gwaith Haearn Blaenafon a’r Pwll Mawr"}
 assert all(len(v) <= 65 for v in list(TSW20.values()) + list(TCSW20.values()))
 T.update(TSW20); TC.update(TCSW20)
+
+# T56V: visited pages of 22 Dec 2026 evening (GoatCounter), grown pages with weak titles
+T56V = {"battle-st-fagans.html": "St Fagans 1648: The Largest Battle Ever Fought in Wales",
+        "event-the-parys-druid-pennies.html": "The Druid Pennies of Parys Mountain, 1787",
+        "event-dafydd-prince-of-wales.html": "Dafydd ap Llywelyn, Prince of Wales, 1240–1246"}
+TC56V = {"battle-st-fagans.html": "Sain Ffagan 1648: Y Frwydr Fwyaf Erioed yng Nghymru",
+         "event-the-parys-druid-pennies.html": "Ceiniogau Derwydd Mynydd Parys, 1787",
+         "event-dafydd-prince-of-wales.html": "Dafydd ap Llywelyn, Tywysog Cymru, 1240–1246"}
+assert all(len(v) <= 65 for v in list(T56V.values()) + list(TC56V.values()))
+T.update(T56V); TC.update(TC56V)
+
+# 23 Dec (Facebook-ready on-this-day page)
+T55S = {"event-the-first-million-pound-cheque.html": "The First Million-Pound Cheque: Cardiff’s Coal Exchange, 1904"}
+TC55S = {"event-the-first-million-pound-cheque.html": "Y siec filiwn punt gyntaf: Cyfnewidfa Lo Caerdydd, 1904"}
+assert all(len(v) <= 65 for v in list(T55S.values()) + list(TC55S.values()))
+T.update(T55S); TC.update(TC55S)
+
+# 23 Dec visited pages grown (searched-pages thread, batch 10)
+T23V = {"battle-shrewsbury.html": "Shrewsbury, 1069: When the Welsh Burnt the Conqueror’s Town"}
+TC23V = {"battle-shrewsbury.html": "Amwythig, 1069: Pan Losgodd y Cymry Dref y Concwerwr"}
+D23V = {"battle-shrewsbury.html": "In 1069 Bleddyn ap Cynfyn’s Welsh and Eadric the Wild besieged the Norman castle at Shrewsbury and burnt the town; then William’s winter march to Chester."}
+DC23V = {"battle-shrewsbury.html": "Yn 1069 gwarchaeodd gwŷr Bleddyn ap Cynfyn ac Eadric Wyllt ar gastell Normanaidd Amwythig a llosgi’r dref; yna ymdaith aeaf Gwilym i Gaer."}
+assert all(len(v) <= 65 for v in list(T23V.values()) + list(TC23V.values()))
+T.update(T23V); TC.update(TC23V); D.update(D23V); DC.update(DC23V)
+# T57V: new page of 23 Dec 2026 (a visitor searched for Rhirid Flaidd from the Mechain page)
+T57V = {"person-rhirid-flaidd.html": "Rhirid Flaidd: Lord of Penllyn and Patron of Cynddelw"}
+TC57V = {"person-rhirid-flaidd.html": "Rhirid Flaidd: Arglwydd Penllyn a Noddwr Cynddelw"}
+assert all(len(v) <= 65 for v in list(T57V.values()) + list(TC57V.values()))
+T.update(T57V); TC.update(TC57V)
+
+# 23 Dec visited pages grown (searched-pages thread, batch 11)
+T23W = {"battle-the-fall-of-rhodri-mawr.html": "Rhodri Mawr’s Fall, AD 878, and the Welsh Vengeance at Conwy",
+        "battle-helmand.html": "Welsh Guards in Helmand 2009: Panther’s Claw and Rupert Thorneloe",
+        "person-sons-of-iaen.html": "Sons of Iaen: Arthur’s Father’s Kin in Culhwch and Olwen"}
+TC23W = {"battle-the-fall-of-rhodri-mawr.html": "Cwymp Rhodri Mawr, 878 OC, a Dial Rhodri ar Afon Conwy",
+         "battle-helmand.html": "Y Gwarchodlu Cymreig yn Helmand 2009: Panther’s Claw a Thorneloe",
+         "person-sons-of-iaen.html": "Meibion Iaen: Tylwyth Tad Arthur yn Culhwch ac Olwen"}
+D23W = {"battle-the-fall-of-rhodri-mawr.html": "How Rhodri the Great, Welsh king of Gwynedd, Powys and Seisyllwg, fell to the English in AD 878, and how his son Anarawd avenged him on the Conwy in AD 881.",
+        "battle-helmand.html": "The Welsh Guards in Helmand, 2009: Operation Panther’s Claw on the Shamalan Canal, the death of Lt Col Rupert Thorneloe and the men who fell.",
+        "person-sons-of-iaen.html": "Six brothers of King Arthur’s court in Culhwch and Olwen, men of Caer Dathal in Arfon and kin of Arthur’s father, with their names, sister and Welsh pedigrees."}
+DC23W = {"battle-the-fall-of-rhodri-mawr.html": "Sut y syrthiodd Rhodri Fawr, brenin Gwynedd, Powys a Seisyllwg, i’r Saeson yn 878 OC, a sut y dialodd ei fab Anarawd amdano ar afon Conwy yn 881 OC.",
+         "battle-helmand.html": "Y Gwarchodlu Cymreig yn Helmand, 2009: Ymgyrch Panther’s Claw ar Gamlas Shamalan, marwolaeth yr Is-gyrnol Rupert Thorneloe a’r dynion a syrthiodd.",
+         "person-sons-of-iaen.html": "Chwe brawd o lys y Brenin Arthur yn Culhwch ac Olwen, gwŷr Caer Dathal yn Arfon a thylwyth tad Arthur: eu henwau, eu chwaer a’r achau Cymreig."}
+assert all(len(v) <= 65 for v in list(T23W.values()) + list(TC23W.values()))
+T.update(T23W); TC.update(TC23W); D.update(D23W); DC.update(DC23W)
+
+# 23 Dec grown pages (searched-pages thread, batch 12)
+T23X = {"person-carwyn-jones.html": "Carwyn Jones: First Minister of Wales 2009–2018, Later Lord Jones",
+        "person-asa.html": "Saint Asa (Asaph): First Welsh Bishop of Llanelwy, St Asaph",
+        "person-briog.html": "Saint Briog (Brioc): From Ceredigion to Saint-Brieuc in Brittany",
+        "person-cado.html": "Saint Cado (Cadwy, Cador): Prince of Cornwall at Arthur’s Side",
+        "person-caw-o-brydyn.html": "Caw of Prydyn: Father of Gildas and of a Welsh Holy Family"}
+TC23X = {"person-carwyn-jones.html": "Carwyn Jones: Prif Weinidog Cymru 2009–2018 a’r Arglwydd Jones",
+         "person-ceiriog.html": "Ceiriog (John Ceiriog Hughes): Bardd Caneuon Cymru a’r Hen Alawon",
+         "person-asa.html": "Sant Asa (Asaph): Esgob Cymreig Cyntaf Llanelwy",
+         "person-briog.html": "Sant Briog: O Geredigion i Sant-Brieg, Un o Seintiau Llydaw",
+         "person-cado.html": "Sant Cado (Cadwy, Cador): Tywysog Cernyw wrth Ochr Arthur",
+         "person-caw-o-brydyn.html": "Caw o Brydyn: Tad Gildas ac Un o Dair Gwelygordd y Saint"}
+D23X = {"person-carwyn-jones.html": "Carwyn Jones, Welsh-speaking barrister from Bridgend and First Minister of Wales 2009–2018: the 2011 referendum, the Welsh language law, organ donation and the Lords.",
+        "person-ceiriog.html": "Ceiriog, John Ceiriog Hughes (1832–1887), the poet of Llanarmon Dyffryn Ceiriog who gave Welsh words to the old harp airs: Manchester, Myfanwy Fychan, Alun Mabon.",
+        "person-asa.html": "Asa (Asaph), first Welsh bishop of Llanelwy: Cyndeyrn’s pupil, the coals in his apron, his cathedral, fair, poets and wells in Tegeingl.",
+        "person-briog.html": "Briog (Brioc) of Ceredigion, a founder saint of Brittany: Paris, Llandyfriog, the voyage by Cornwall, Rhiwal and the see of Saint-Brieuc.",
+        "person-cado.html": "Saint Cado, Cadwy son of Geraint of Devon and Cornwall: a saint of Llancarfan, Cato beside Arthur in the Life of Carannog, Cador of Cornwall in the Welsh chronicles.",
+        "person-caw-o-brydyn.html": "Caw of Prydyn, lord on the Clyde and father of Gildas: his saintly children in Anglesey and Wales, and his deeds at Arthur’s court in Culhwch and Olwen."}
+DC23X = {"person-carwyn-jones.html": "Carwyn Jones, bargyfreithiwr Cymraeg o Ben-y-bont a Phrif Weinidog Cymru 2009–2018: refferendwm 2011, Mesur y Gymraeg, rhoi organau a Thŷ’r Arglwyddi.",
+         "person-ceiriog.html": "Ceiriog, John Ceiriog Hughes (1832–1887), bardd Llanarmon Dyffryn Ceiriog a roddodd eiriau Cymraeg i hen alawon y delyn: Manceinion, Myfanwy Fychan, Alun Mabon.",
+         "person-asa.html": "Asa (Asaph), esgob Cymreig cyntaf Llanelwy: disgybl Cyndeyrn, y marwor yn ei ffedog, ei eglwys gadeiriol, ei ffair, y beirdd a’i ffynhonnau.",
+         "person-briog.html": "Briog o Geredigion, un o saith sant sefydlu Llydaw: Paris, Llandyfrïog, y fordaith drwy Gernyw, Rhiwal ac esgobaeth Sant-Brieg.",
+         "person-cado.html": "Sant Cado, Cadwy fab Geraint o Ddyfnaint a Chernyw: sant o Lancarfan, Cato wrth ochr Arthur ym Muchedd Carannog, Cador o Gernyw yng nghroniclau Cymru.",
+         "person-caw-o-brydyn.html": "Caw o Brydyn, arglwydd ar afon Clud a thad Gildas: ei blant sanctaidd ym Môn a Chymru, a’i gampau yn llys Arthur yn Culhwch ac Olwen."}
+assert all(len(v) <= 65 for v in list(T23X.values()) + list(TC23X.values()))
+T.update(T23X); TC.update(TC23X); D.update(D23X); DC.update(DC23X)

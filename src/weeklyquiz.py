@@ -2,7 +2,7 @@
 
 Each week is written once and then kept in src/quiz_weeks.json, so a week's questions and answers never change after it
 is made (the leaderboard scores against them). The build adds any missing weeks up to a year ahead; a week that has
-gone out is never rewritten. To change a question, edit quiz_weeks.json by hand.
+gone out is never rewritten. To change a question, edit quiz_weeks.json by hand, then run python3 src/weeklyquiz.py keys.
 
 Every question comes from what the site already says (On this day, the people, the places, Words to know, the stories),
 in English and Welsh, so the facts and the wording follow the site's own rules. A week has:
@@ -14,10 +14,11 @@ Nothing comes round again until everything of its kind has been used.
 
 The answer key for the leaderboard (worker/, a Cloudflare Worker) is written by `python3 src/weeklyquiz.py worker`.
 """
-import datetime, json, os, random, re, sys, zlib
+import datetime, hashlib, json, os, random, re, sys, zlib
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 WEEKS_FILE = os.path.join(HERE, "quiz_weeks.json")
+KEYS_FILE = os.path.join(HERE, "quiz_keys.json")
 HIDDEN_FILE = os.path.join(HERE, "quiz_hidden.json")   # nicknames taken off the leaderboard (Ifan's say)
 FIRST = datetime.date(2026, 11, 9)   # week 1 (a Monday)
 AHEAD = 53   # weeks written ahead of today
@@ -199,8 +200,11 @@ def q_who(P, rng, skip=()):
         wrong = rng.sample(same, min(len(same), 8))
         o, a = _opts(rng, p, wrong, lambda x: [x[3], x[4]])
         span, span_cy = p[2], _span_cy(p[2])
+        if not span_cy:   # dates with no Cymraeg here are left out of both languages, never shown in one only (23 Dec 2026)
+            span = ""
+        clue = [" · ".join(x for x in (span, bio_en) if x), " · ".join(x for x in (span_cy, bio_cy) if x)]
         return dict(k="who", h=["Which figure from Welsh history is this?", "Pa ffigwr o hanes Cymru yw hwn?"],
-                    t=[f"‘{p[5]}’", f"‘{p[6]}’"], c=[" · ".join(x for x in (span, bio_en) if x), " · ".join(x for x in (span_cy, bio_cy) if x)],
+                    t=[f"‘{p[5]}’", f"‘{p[6]}’"], **({"c": clue} if all(clue) else {}),
                     o=o, a=a, x=[p[7], p[8]], l=f"person-{p[0]}.html", p=P.page_pic_for(f"person-{p[0]}.html"))
     raise RuntimeError("no person")
 
@@ -210,6 +214,40 @@ def _kind(name):
         if w.lower() in name.lower():
             return w
     return ""
+
+
+# (review list 9, no. 214) a fallback clue for the picture question that narrows the place without naming it: its kind and
+# its part of Wales, worked out from the site's own map position (lat, lon) of the place
+_KIND_CY = {"Castle": "castell", "Abbey": "abaty", "Cathedral": "eglwys gadeiriol", "Cave": "ogof", "Priory": "priordy",
+            "Hall": "neuadd", "House": "tŷ", "Mine": "mwynglawdd", "Fort": "caer", "Chapel": "capel", "Church": "eglwys",
+            "Bridge": "pont", "Burial chamber": "siambr gladdu"}
+_ILL_KIND = {"castle": "Castle", "dolmen": "Burial chamber", "cave": "Cave", "fort": "Fort"}
+
+
+def _part_of_wales(lat, lon):
+    """(English, Cymraeg after "yn") for a point in Wales: north / mid / south, with west or east where it is clear."""
+    ns = "north" if lat >= 52.75 else ("south" if lat < 52.05 else "mid")
+    ew = "west" if lon < -3.95 else ("east" if lon > -3.35 else "")
+    en = {("north", "west"): "north-west Wales", ("north", "east"): "north-east Wales", ("north", ""): "north Wales",
+          ("south", "west"): "south-west Wales", ("south", "east"): "south-east Wales", ("south", ""): "south Wales",
+          ("mid", "west"): "western mid Wales", ("mid", "east"): "eastern mid Wales", ("mid", ""): "mid Wales"}[(ns, ew)]
+    cy = {("north", "west"): "yng ngogledd-orllewin Cymru", ("north", "east"): "yng ngogledd-ddwyrain Cymru",
+          ("north", ""): "yng ngogledd Cymru", ("south", "west"): "yn ne-orllewin Cymru", ("south", "east"): "yn ne-ddwyrain Cymru",
+          ("south", ""): "yn ne Cymru", ("mid", "west"): "yng ngorllewin canolbarth Cymru",
+          ("mid", "east"): "yn nwyrain canolbarth Cymru", ("mid", ""): "yng nghanolbarth Cymru"}[(ns, ew)]
+    return en, cy
+
+
+def region_clue(place):
+    """["A photograph of the place to name: a castle in north-west Wales.", "Llun o’r lle i’w enwi: castell yng ..."]
+    (review list 9, no. 214). The kind comes from the name or the map icon; never the name itself."""
+    kind = _kind(place["en"]) or _ILL_KIND.get(place.get("ill", ""), "")
+    en_part, cy_part = _part_of_wales(place["lat"], place["lon"])
+    if kind:
+        art = "an" if kind[0] in "AEIOU" else "a"
+        return [f"A photograph of the place to name: {art} {kind.lower()} in {en_part}.",
+                f"Llun o’r lle i’w enwi: {_KIND_CY[kind]} {cy_part}."]
+    return [f"A photograph of the place to name, somewhere in {en_part}.", f"Llun o’r lle i’w enwi, rhywle {cy_part}."]
 
 
 def q_pic(P, rng):
@@ -352,6 +390,78 @@ def load():
         return {}
 
 
+def version(w):
+    """The mark of a week's questions: it changes when an option or a right answer changes, so the leaderboard marks a go with
+    the key it was played on (item 38, 23 Dec 2026)."""
+    return hashlib.sha1(json.dumps([[q["o"], q["a"]] for q in w["qs"]], ensure_ascii=False).encode()).hexdigest()[:8]
+
+
+def keys():
+    """{Monday: {version: [right answers]}}: every version of a week ever published (src/quiz_keys.json)."""
+    try:
+        with open(KEYS_FILE, encoding="utf-8") as f:
+            return json.load(f)
+    except FileNotFoundError:
+        return {}
+
+
+def save_keys():
+    """After a correction to quiz_weeks.json: python3 src/weeklyquiz.py keys. Older versions stay, so goes already played keep their score."""
+    old, ws = keys(), load()
+    for k, w in ws.items():
+        old.setdefault(k, {})[version(w)] = [q["a"] for q in w["qs"]]
+    with open(KEYS_FILE, "w", encoding="utf-8", newline="\n") as f:
+        f.write("{\n" + ",\n".join(f"{json.dumps(k)}: {json.dumps(old[k], separators=(',', ':'))}" for k in sorted(old)) + "\n}\n")
+    print(f"src/quiz_keys.json: {sum(len(v) for v in old.values())} version(s) of {len(old)} weeks (commit it, then put the leaderboard up: SKILLS.md, 'The weekly quiz and its leaderboard')")
+
+
+def _two(x):
+    return isinstance(x, list) and len(x) == 2 and all(isinstance(s, str) and s.strip() for s in x)
+
+
+def problems(weeks, known=None):
+    """What is wrong with the quiz weeks, in words (item 37, 23 Dec 2026): dates, numbers, ten questions, four different options in
+    both languages, one right answer, and every question and explanation in English and Cymraeg."""
+    if not isinstance(weeks, dict) or not weeks:
+        return ["quiz_weeks.json holds no weeks"]
+    bad, known = [], keys() if known is None else known
+    for k, w in weeks.items():
+        try:
+            day = datetime.date.fromisoformat(k)
+        except ValueError:
+            bad.append(f"weekly quiz {k}: not a date"); continue
+        if day.weekday():
+            bad.append(f"weekly quiz {k}: not a Monday")
+        qs = w.get("qs") if isinstance(w, dict) else None
+        if not isinstance(qs, list):
+            bad.append(f"weekly quiz {k}: no questions"); continue
+        if w.get("n") != week_no(k):
+            bad.append(f"weekly quiz {k}: numbered {w.get('n')}, should be week {week_no(k)}")
+        if len(qs) != 10:
+            bad.append(f"weekly quiz {k}: {len(qs)} questions, not 10")
+        n0 = len(bad)
+        for i, q in enumerate(qs, 1):
+            at = f"weekly quiz {k}, question {i}"
+            if not isinstance(q, dict):
+                bad.append(f"{at}: not a question"); continue
+            o, a = q.get("o"), q.get("a")
+            for f, what in (("h", "question"), ("x", "explanation")):
+                if not _two(q.get(f)):
+                    bad.append(f"{at}: the {what} is missing in English or Cymraeg")
+            for f in ("t", "c", "tw"):
+                if q.get(f) and not _two(q[f]):
+                    bad.append(f"{at}: '{f}' is missing in English or Cymraeg")
+            if not isinstance(o, list) or len(o) != 4 or not all(_two(x) for x in o):
+                bad.append(f"{at}: needs four options, each in English and Cymraeg")
+            elif any(len({x[j].strip().casefold() for x in o}) < 4 for j in (0, 1)):
+                bad.append(f"{at}: two options are the same")
+            if type(a) is not int or not 0 <= a < 4:
+                bad.append(f"{at}: the right answer ({a!r}) is not one of the four options")
+        if len(bad) == n0 and k in known and version(w) not in known[k]:
+            bad.append(f"weekly quiz {k}: an option or answer has changed; run python3 src/weeklyquiz.py keys and commit src/quiz_keys.json, so the leaderboard marks it right")
+    return bad
+
+
 def ensure(P, today=None):
     """Add any missing weeks, from week 1 to AHEAD weeks after today; weeks already written are kept as they are."""
     weeks = load()
@@ -398,10 +508,15 @@ def hidden():
         return []
 
 
+if __name__ == "__main__" and sys.argv[1:] == ["keys"]:
+    save_keys()
 if __name__ == "__main__" and sys.argv[1:] == ["worker"]:
     # the answer key and the hidden nicknames for the leaderboard (worker/src/gen.json), made in deploy.yml before the worker goes up
     ws = load()
-    out = dict(keys={k: [q["a"] for q in w["qs"]] for k, w in ws.items()}, hidden=[h.lower() for h in hidden()])
+    vers = keys()
+    for k, w in ws.items():
+        vers.setdefault(k, {})[version(w)] = [q["a"] for q in w["qs"]]
+    out = dict(keys={k: [q["a"] for q in w["qs"]] for k, w in ws.items()}, vers=vers, hidden=[h.lower() for h in hidden()])
     path = os.path.join(os.path.dirname(HERE), "worker", "src", "gen.json")
     with open(path, "w", encoding="utf-8") as f:
         json.dump(out, f, separators=(",", ":"))

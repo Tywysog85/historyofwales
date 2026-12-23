@@ -58,6 +58,7 @@ FILES.append(importlib.import_module("person_long_fishlock"))  # Jess Fishlock, 
 for _sp in ("gerald_davies", "liza_burgess", "billy_boston", "ryan_giggs", "sophie_ingle", "maurice_turnbull", "percy_jones", "steve_jones_runner", "arthur_linton", "mervyn_davies", "jonathan_davies", "gareth_thomas_rugby", "ieuan_evans", "neil_jenkins", "arthur_gould", "leigh_halfpenny", "phil_woosnam"):  # top Welsh sportspeople, night 1 (15 Dec 2026; /mnt/project-files/sports/list.md)
     FILES.append(importlib.import_module("person_long_sport_" + _sp))
 FILES.append(importlib.import_module("person_long_fychan"))  # Llywelyn ap Gruffudd Fychan as one story (Ifan, 4 Dec 2026)
+FILES.append(importlib.import_module("person_long_rf"))  # Rhirid Flaidd, lord in Penllyn, patron of Cynddelw (23 Dec 2026; entry src/people2rf.py)
 FILES.append(importlib.import_module("saintpages"))  # every Welsh saint with a page (src/saintpages.py)
 
 LONG, CITES = {}, {}
@@ -146,6 +147,8 @@ def grow(short):
             LONG[k] = dict(LONG[k], en=list(LONG[k]["en"]) + list(v["en"]), cy=list(LONG[k]["cy"]) + list(v["cy"]))
             _FIVE_DONE.add(k)
     _five.weave(LONG, "person", "src/person_long_*.py")  # pages rewoven into one story (src/woven_*.py)
+    import woven_sd12b as _w12b  # Briog pictures in the text (five.weave carries no figs)
+    LONG["briog"]["figs"] = dict(LONG["briog"].get("figs") or {}, **_w12b.FIGS)
     import person_pics_sport as _pps  # pictures through the sports people's stories (Ifan, 14 Dec 2026)
     _pps.place(LONG)
     import person_pics_n01 as _pp1  # pictures in the text, night 1 (15 Dec 2026): 40 more people

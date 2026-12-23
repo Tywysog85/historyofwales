@@ -7,8 +7,10 @@
 #     nightly upload has already happened, stop ("nothing new").
 #     The first run of each day (after 00:00) always rebuilds and uploads, so the
 #     "on this day" anniversaries move on even when main has not changed.
-#  2. Drops the build's own local edits (src/quiz_weeks.json, src/added.json), then
-#     git pull --ff-only origin main (stops if refused, e.g. other local changes to tracked files).
+#  2. Puts this copy exactly on main (Reset-ToMain, 23 Dec 2026). Whatever differs is copied first: the lists the build
+#     writes itself (Test-Generated) quietly, keeping the newest 20 copies; anything else counts as a change made by
+#     hand, is never deleted, and is named in the log. If a change by hand cannot be copied, nothing is reset and
+#     the run stops and says so.
 #  3. python build.py with the same settings as tools/cloudflare_build.sh.
 #  4. Copies _site to _work\publish\site (so the 19:15 daily-update task, which rebuilds _site,
 #     can never change files halfway through an upload), then uploads that copy with wrangler,
@@ -68,15 +70,68 @@ $env:GOATCOUNTER     = 'historyofwales'
 $env:LEADERBOARD_URL = 'https://historyofwales-quiz.historyofwales.workers.dev'
 $env:EMAIL_FORM      = 'https://d28aeba3.sibforms.com/serve/MUIFAPDBYFv6E05HJ9Fc49REwHP6xPF5JvrfH99Y76JelFHFetBwPILzCw1nNHcZ93WkB4n_D-CU6XmIwEcjWdHFzPYuj5Lh9LzADGQZENmqLztJJ9mUtxe_b5oCuqXMoCHtjOiCLR69AEAhha6pzHRz8AneZ19ZGkT1IaNhZgFzHaYswONGHzrWF4mPjPPrbhianGIthb_Xl9MDAQ=='
 
-# Before any reset, keep a copy of what would be thrown away (audit 21 Dec 2026): saved-changes-<time>-<why>.patch next
-# to this script. Nothing on main is lost by a reset, but a change made by hand in this copy would be.
-function Save-Changes($why) {
-    $diff = git diff HEAD 2>$null
-    if ($diff) {
-        $f = Join-Path $Here "saved-changes-$(Get-Date -Format 'yyyyMMdd-HHmm')-$why.patch"
-        $diff | Set-Content $f -Encoding utf8
-        Log "Kept the changed files as $f before resetting."
+# The files the build and the tools write by themselves; every other changed file is a change made by hand (Ifan's
+# list, 22 Dec 2026, item 41).
+$Generated = 'src/quiz_weeks.json', 'src/added.json', 'src/short_reads_known.txt', 'src/page_keep.tsv',
+    'src/page_keep_ids.tsv', 'src/page_keep_ok.txt', 'src/event_addresses.tsv', 'src/woven_topups.tsv'
+function Test-Generated($file) { $Generated -contains $file }
+
+# Copies what a reset would throw away, next to this script. True when everything is safe.
+#   saved-changes-<time>-generated.patch   only the build's own lists (the newest 20 are kept)
+#   saved-changes-<time>-by-hand.patch     anything else (never deleted); put back with: git apply <file>
+#   saved-files-<time>\                    new files that main also has, which a reset would write over
+#   branch saved-<time>                    commits made here that main does not have
+# git writes the patch itself (--output), so Welsh letters and line endings are kept exactly.
+function Save-Changes {
+    $stamp = Get-Date -Format 'yyyyMMdd-HHmmss'
+    $ok = $true
+    git update-index -q --refresh 2>&1 | Out-Null   # a file only touched, not changed, does not count
+    $files = @(git -c core.quotepath=false diff --name-only HEAD 2>$null | Where-Object { $_ })
+    $hand = @($files | Where-Object { -not (Test-Generated $_) })
+    if ($files.Count -gt 0) {
+        $kind = if ($hand.Count -gt 0) { 'by-hand' } else { 'generated' }
+        $f = Join-Path $Here "saved-changes-$stamp-$kind.patch"
+        git diff --binary --output="$f" HEAD 2>&1 | Out-Null
+        $good = ($LASTEXITCODE -eq 0) -and (Test-Path $f) -and ((Get-Item $f).Length -gt 0)
+        if ($good) {
+            if ($hand.Count -gt 0) { Log "CHANGED BY HAND in the PC copy: $($hand.Count) file(s) ($(($hand | Select-Object -First 5) -join ', ')). Kept as $f (put back with: git apply)." }
+            else { Log "The build's own lists had changed ($($files -join ', ')); a copy is in $f." }
+        } else {
+            Log "Could not keep a copy of $($files.Count) changed file(s) ($(($files | Select-Object -First 5) -join ', '))."
+            if ($hand.Count -gt 0) { $ok = $false }
+        }
     }
+    $onMain = @{}
+    $new = @(git -c core.quotepath=false ls-files --others --exclude-standard 2>$null | Where-Object { $_ })
+    if ($new.Count -gt 0) {
+        git -c core.quotepath=false ls-tree -r --name-only origin/main 2>$null | ForEach-Object { $onMain[$_] = $true }
+        $clash = @($new | Where-Object { $onMain.ContainsKey($_) })
+        foreach ($n in $clash) {
+            $to = Join-Path (Join-Path $Here "saved-files-$stamp") $n
+            try {
+                New-Item -ItemType Directory -Force (Split-Path $to) -ErrorAction Stop | Out-Null
+                Copy-Item -LiteralPath (Join-Path $Repo $n) $to -ErrorAction Stop
+            } catch { Log "Could not keep a copy of $n."; $ok = $false }
+        }
+        if ($clash.Count -gt 0 -and $ok) { Log "Kept $($clash.Count) new file(s) that main also has in saved-files-$stamp." }
+    }
+    $ahead = @(git rev-list origin/main..HEAD 2>$null | Where-Object { $_ })
+    if ($ahead.Count -gt 0) {
+        git branch "saved-$stamp" HEAD 2>&1 | Out-Null
+        if ($LASTEXITCODE -eq 0) { Log "Kept $($ahead.Count) commit(s) made on the PC copy as the branch saved-$stamp." }
+        else { Log "Could not keep $($ahead.Count) commit(s) made on the PC copy."; $ok = $false }
+    }
+    Get-ChildItem $Here -Filter 'saved-changes-*-generated.patch' -ErrorAction SilentlyContinue |
+        Sort-Object Name -Descending | Select-Object -Skip 20 | Remove-Item -Force -ErrorAction SilentlyContinue
+    return $ok
+}
+
+# Puts the PC copy exactly on origin/main, with copies first. True when it is there.
+function Reset-ToMain {
+    if (-not (Save-Changes)) { return $false }
+    git reset --hard origin/main 2>&1 | Out-Null
+    if ($LASTEXITCODE -ne 0) { return $false }
+    return ((git rev-parse HEAD).Trim() -eq (git rev-parse origin/main).Trim())
 }
 
 function Log($msg) { "$(Get-Date -Format 'yyyy-MM-dd HH:mm:ss')  $msg" | Out-File -FilePath $Log -Append -Encoding utf8 }
@@ -155,15 +210,6 @@ try {
     if ($LASTEXITCODE -ne 0) { Log "git fetch failed: $($fetch -join ' | ')"; Status 'failed' 'Could not reach GitHub to get the latest work.' ''; return }
     $remote = (git rev-parse origin/main).Trim()
 
-    # This copy only ever mirrors main (threads work in their own copies under _work). Any changed tracked file is
-    # left over from a stopped update: put the copy back to main and carry on.
-    git checkout -- src/quiz_weeks.json src/added.json src/short_reads_known.txt 2>&1 | Out-Null
-    $dirty = @(git status --porcelain --untracked-files=no 2>$null)
-    if ($dirty.Count -gt 0) {
-        Log "Repairing the PC copy: $($dirty.Count) changed file(s) left over ($((($dirty | Select-Object -First 5) -join '; ').Trim())); resetting to main."
-        Save-Changes 'left-over'
-        git reset --hard origin/main 2>&1 | Out-Null
-    }
     $last   = if (Test-Path $LastFile) { (Get-Content $LastFile -Raw).Trim() } else { '' }
     $today  = Get-Date -Format 'yyyy-MM-dd'
     $doneToday = (Test-Path $DayFile) -and ((Get-Content $DayFile -Raw).Trim() -eq $today)
@@ -189,17 +235,12 @@ try {
     $reason = if ($remote -ne $last) { "main is at $($remote.Substring(0,8)), last published $(if ($last) { $last.Substring(0,8) } else { 'none' })" } else { 'first run of the day (anniversaries move on)' }
     Log "Publishing: $reason."
 
-    # The build writes src/quiz_weeks.json (new quiz weeks) and src/added.json; threads commit the same
-    # changes to main, so a local copy only blocks the pull (23 Nov 2026: 3 publishes missed). Drop them first.
-    # src/short_reads_known.txt too: the build prunes it and rewrites it with CRLF (23 Nov 2026, 13:14 publish blocked).
-    git checkout -- src/quiz_weeks.json src/added.json src/short_reads_known.txt 2>&1 | Out-Null
-    $pull = git pull --ff-only origin main 2>&1
-    if ($LASTEXITCODE -ne 0) {
-        # e.g. new files from a stopped update stand in the way: put the copy straight onto main instead.
-        Log "git pull refused ($((($pull | Select-Object -First 3) -join ' | ').Trim())); repairing: resetting the PC copy to main."
-        Save-Changes 'pull-refused'
-        git reset --hard origin/main 2>&1 | Out-Null
-        if ($LASTEXITCODE -ne 0 -or (git rev-parse HEAD).Trim() -ne $remote) { Log 'Repair failed; not publishing.'; Status 'failed' 'The PC copy would not update from GitHub, even after a repair.' $remote; return }
+    # This copy only ever mirrors main (threads work in their own copies under _work). Lists the last build wrote, files
+    # left over from a stopped update and anything changed by hand are copied first, then the copy goes onto main.
+    if (-not (Reset-ToMain)) {
+        Log 'The PC copy could not be put on main safely; nothing was reset or published. See the lines above.'
+        Status 'failed' 'The PC copy has changes that could not be copied to safety, or would not update from GitHub, so nothing was published.' $remote
+        return
     }
     $head = (git rev-parse HEAD).Trim()
 
@@ -220,6 +261,9 @@ try {
         # Add only (/E): never remove a photo before the new site is up (step 8).
         robocopy "$Repo\_photos" $PhotoCopy /E /NFL /NDL /NJH /NJS /NP /R:2 /W:5 | Out-Null
         if ($LASTEXITCODE -ge 8) { Log "Copying _photos failed (robocopy $LASTEXITCODE)."; Status 'failed' 'Copying the photos failed.' $head; return }
+        # The copy also keeps photos the new pages no longer use (step 8), so count what will really be sent.
+        $nPhotos = (Get-ChildItem $PhotoCopy -Recurse -File).Count
+        if ($nPhotos -gt 19900) { Log "Photos upload has $nPhotos files, over Cloudflare's limit."; Status 'failed' "The photos upload has $nPhotos files, too many for Cloudflare." $head; return }
         $photosOk = $false
         for ($try = 1; $try -le 4; $try++) {
             $pout = npx --yes $Wrangler pages deploy $PhotoCopy --project-name historyofwales-photos --branch main --commit-dirty=true --commit-hash $head 2>&1 | Out-String
@@ -301,7 +345,7 @@ try {
     Set-Content $DayFile $today
     # IndexNow (Bing, Yandex, Seznam, Naver, Yep): send only pages changed since the last good send.
     # indexnow-sent.json (next to this script) keeps what was sent; delete it to send every page again.
-    $ix = & $Python tools/indexnow.py https://historyofwales.cymru/ --state (Join-Path $Here 'indexnow-sent.json') 2>&1
+    $ix = & $Python tools/indexnow.py https://historyofwales.cymru/ --state (Join-Path $Here 'indexnow-sent.json') --commit $head 2>&1
     Log "IndexNow: $(($ix | Where-Object { $_ -match '\S' }) -join ' | ')"
 }
 catch { Log "Error: $_"; Status 'failed' "The publish stopped with an error: $_" '' }

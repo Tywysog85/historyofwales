@@ -236,7 +236,7 @@ LONG["Dinorwig quarry closes"] = dict(
     en=[
         "On 22 August 1969 the Dinorwig quarry above Llanberis closed, and its last 350 quarrymen were sent home for the last time. For almost two hundred years it had been one of the two largest slate quarries in the world.[[cite:g34-mw-dinorwig69]]",
         "|| Closed | 22 August 1969",
-        "|| Men at the end | About 300",
+        "|| Men at the end | About 350",
         "|| At its height | More than 3,000 men",
         "|| Worked from | A partnership lease of 1787; the landowner’s own management from 1809",
         "## A quarry of galleries",
@@ -251,7 +251,7 @@ LONG["Dinorwig quarry closes"] = dict(
     cy=[
         "Ar 22 Awst 1969 caeodd chwarel Dinorwig uwchben Llanberis, ac anfonwyd ei 350 chwarelwr olaf adref am y tro olaf. Am bron i ddau gan mlynedd bu’n un o ddwy chwarel lechi fwyaf y byd.[[cite:g34-mw-dinorwig69]]",
         "|| Caeodd | 22 Awst 1969",
-        "|| Dynion ar y diwedd | Tua 300",
+        "|| Dynion ar y diwedd | Tua 350",
         "|| Yn ei hanterth | Mwy na 3,000 o ddynion",
         "|| Gweithiwyd o | Prydles partneriaeth 1787; dan reolaeth y tirfeddiannwr ei hun o 1809",
         "## Chwarel o bonciau",

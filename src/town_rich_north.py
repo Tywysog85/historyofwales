@@ -212,7 +212,7 @@ LONG["town-menai-bridge"] = dict(rich=True, en=[
     "## Telford’s bridge",
     "Thomas Telford’s bridge, the largest suspension bridge in the world when it was finished, was built of Penmon stone, its span 130 feet longer than any bridge before it. It opened on 30 January 1826, a hundred feet above the water so that tall sailing ships could pass beneath, and cut the journey from London to Holyhead from 36 hours to 27.[[cite:g23-cadw-menaibridge,g13-pcw-menai,menai-graces]]",
     "## Tysilio’s island",
-    "On Ynys Tysilio, Church Island, stands the little church of Saint Tysilio, one of the most celebrated saints of Wales. It was built in the early 1400s, probably on the site of an older church, and the sea cuts it off at every tide.[[cite:g23-lewis-llandysilio,g23-menai-timeline]]",
+    "On Ynys Tysilio, Church Island, stands the little church of Saint Tysilio, one of the most celebrated saints of Wales. It was built in the early 1400s, probably on the site of an older church, and the causeway can still flood at the highest tides.[[cite:g23-lewis-llandysilio,g23-menai-timeline]]",
     "## Visiting",
     "Menai Heritage tells the story of the town and its two bridges, from the ferry house of 1688, now the Cambria Inn, to the promenade opened by David Lloyd George in 1904.[[cite:g23-menai-timeline]]",
 ], cy=[
@@ -225,7 +225,7 @@ LONG["town-menai-bridge"] = dict(rich=True, en=[
     "## Pont Telford",
     "Pont Thomas Telford oedd y bont grog fwyaf yn y byd pan orffennwyd hi, wedi’i chodi o gerrig Penmon, a’i rhychwant 130 troedfedd yn hwy nag unrhyw bont o’i blaen. Fe’i hagorwyd ar 30 Ionawr 1826, gan troedfedd uwchben y dŵr fel y gallai llongau hwyliau tal fynd odani, a thorrodd y daith o Lundain i Gaergybi o 36 awr i 27.[[cite:g23-cadw-menaibridge,g13-pcw-menai,menai-graces]]",
     "## Ynys Tysilio",
-    "Ar Ynys Tysilio saif eglwys fach Sant Tysilio, un o saint enwocaf Cymru. Fe’i codwyd ar ddechrau’r 1400au, ar safle eglwys hŷn mae’n debyg, ac mae’r môr yn ei hynysu gyda phob llanw.[[cite:g23-lewis-llandysilio,g23-menai-timeline]]",
+    "Ar Ynys Tysilio saif eglwys fach Sant Tysilio, un o saint enwocaf Cymru. Fe’i codwyd ar ddechrau’r 1400au, ar safle eglwys hŷn mae’n debyg, a gall y llanw uchaf orchuddio’r sarn o hyd.[[cite:g23-lewis-llandysilio,g23-menai-timeline]]",
     "## Ymweld",
     "Mae Treftadaeth Menai yn adrodd hanes y dref a’i dwy bont, o dŷ’r fferi yn 1688, Tafarn y Cambria heddiw, hyd at y promenâd a agorwyd gan David Lloyd George yn 1904.[[cite:g23-menai-timeline]]",
 ])
@@ -403,8 +403,11 @@ LONG["town-bala"] = dict(rich=True, en=[
     "In 1800 Mary Jones, fifteen years old and a weaver’s daughter, walked more than twenty miles barefoot from Llanfihangel-y-Pennant to buy a Welsh Bible from Thomas Charles of Bala. Her walk moved Charles to plead for more Welsh Bibles, and the British and Foreign Bible Society was founded in 1804.[[cite:g13-cam-maryjones,g12-cu-bala,pv-charles-dwb]]",
     "## Michael D. Jones and Tom Ellis",
     "Michael D. Jones, principal of the Independent College at Bala and father of the national awakening, played a leading part in the movement that founded Y Wladfa in Patagonia, where the Mimosa landed its settlers in 1865. Tom Ellis, MP for Meirionnydd and a leader in Welsh life, was born at Cefnddwysarn nearby; at Bala in 1890 he called for a legislative assembly for Wales, and his statue stands in the High Street.[[cite:pi-mdj-dwb,ib-walescom,pi-tell-dwb]]",
+    "## The Irish prisoners of 1916",
+    "In June 1916 trains full of Irish prisoners came through Bala on the way to Frongoch, a few miles up the Tryweryn valley. One evening that summer a large crowd met a party of them on the station platform to give them a friendly welcome. The camp emptied on 23 December, in time for Christmas.[[cite:lr-fro-torna,lr-fro-beas]]",
+    "-> story-frongoch-camp.html | Frongoch: Michael Collins and the Irish prisoners",
     "## Visiting",
-    "At the south-east end of the town rises Tomen y Bala, a high mound once crowned by a fort. The Calvinistic Methodist college was founded here in 1837, and the great yearly meeting of the Calvinistic Methodists of Wales, the Bala Association, was held in the town.[[cite:g23-lewis-bala]] Llyn Tegid, three and a half miles long, is the largest natural lake in Wales, popular for paddleboarding, canoeing, windsurfing and fishing, and it is one of only six places in Britain where the fish Coregonus lavaretus is found.[[cite:g23-eryri-tegid,g23-ramsar-tegid]]",
+    "At the south-east end of the town rises Tomen y Bala, a high mound once crowned by a fort. The Calvinistic Methodist college was founded here in 1837, and the great yearly meeting of the Calvinistic Methodists of Wales, the Bala Association, was held in the town.[[cite:g23-lewis-bala]] Llyn Tegid, three and a half miles long, is the largest natural lake in Wales, popular for paddleboarding, canoeing, windsurfing and fishing, and it is the only lake in Wales where the gwyniad, Coregonus lavaretus, occurs naturally.[[cite:g23-eryri-tegid,g23-ramsar-tegid]]",
 ], cy=[
     "Saif y Bala lle mae’r Ddyfrdwy’n llifo allan o Lyn Tegid.[[cite:g23-lewis-bala]] O’r dref fach hon y gweithiodd Thomas Charles dros y Beibl Cymraeg, yr arweiniodd Michael D. Jones y mudiad dros y Wladfa ym Mhatagonia, ac y galwodd Tom Ellis am gynulliad i Gymru.[[cite:pv-charles-dwb,pi-mdj-dwb,pi-tell-dwb]]",
     "|| Enw | Bala, lle mae afon yn llifo o lyn[[cite:g23-lewis-bala]]",
@@ -416,8 +419,11 @@ LONG["town-bala"] = dict(rich=True, en=[
     "Yn 1800 cerddodd Mary Jones, merch i wehyddion a hithau’n bymtheg oed, dros ugain milltir yn droednoeth o Lanfihangel-y-Pennant i brynu Beibl Cymraeg gan Thomas Charles o’r Bala. Symbylodd ei thaith Charles i bledio am ragor o Feiblau Cymraeg, a sefydlwyd y Feibl Gymdeithas Frutanaidd a Thramor yn 1804.[[cite:g13-cam-maryjones,g12-cu-bala,pv-charles-dwb]]",
     "## Michael D. Jones a Tom Ellis",
     "Bu Michael D. Jones, prifathro Coleg yr Annibynwyr yn y Bala a thad y deffroad cenedlaethol, yn flaenllaw yn y mudiad a sefydlodd y Wladfa ym Mhatagonia, lle glaniodd y Mimosa ei hymfudwyr yn 1865. Ganed Tom Ellis, aelod seneddol Meirionnydd ac un o arweinwyr bywyd Cymru, yng Nghefnddwysarn gerllaw; yn y Bala yn 1890 galwodd am gynulliad deddfwriaethol i Gymru, ac mae ei gerflun yn sefyll yn y Stryd Fawr.[[cite:pi-mdj-dwb,ib-walescom,pi-tell-dwb]]",
+    "## Carcharorion Iwerddon, 1916",
+    "Ym Mehefin 1916 daeth trenau’n llawn carcharorion o Iwerddon drwy’r Bala ar eu ffordd i Frongoch, ychydig filltiroedd i fyny cwm Tryweryn. Un noson yr haf hwnnw daeth tyrfa fawr i gwrdd â chriw ohonynt ar blatfform yr orsaf a’u croesawu’n gyfeillgar. Gwagiodd y gwersyll ar 23 Rhagfyr, mewn pryd i’r Nadolig.[[cite:lr-fro-torna,lr-fro-beas]]",
+    "-> story-frongoch-camp.html | Frongoch: Michael Collins a charcharorion Iwerddon",
     "## Ymweld",
-    "Ym mhen de-ddwyreiniol y dref cyfyd Tomen y Bala, twmpath uchel a fu unwaith yn gaer. Sefydlwyd coleg y Methodistiaid Calfinaidd yma yn 1837, a chynhelid cyfarfod blynyddol mawr Methodistiaid Calfinaidd Cymru, Cymdeithasfa’r Bala, yn y dref.[[cite:g23-lewis-bala]] Llyn Tegid, tair milltir a hanner o hyd, yw llyn naturiol mwyaf Cymru, poblogaidd am badlfyrddio, canŵio, hwylfyrddio a physgota, ac mae’n un o chwe lle’n unig ym Mhrydain lle mae’r pysgodyn Coregonus lavaretus i’w gael.[[cite:g23-eryri-tegid,g23-ramsar-tegid]]",
+    "Ym mhen de-ddwyreiniol y dref cyfyd Tomen y Bala, twmpath uchel a fu unwaith yn gaer. Sefydlwyd coleg y Methodistiaid Calfinaidd yma yn 1837, a chynhelid cyfarfod blynyddol mawr Methodistiaid Calfinaidd Cymru, Cymdeithasfa’r Bala, yn y dref.[[cite:g23-lewis-bala]] Llyn Tegid, tair milltir a hanner o hyd, yw llyn naturiol mwyaf Cymru, poblogaidd am badlfyrddio, canŵio, hwylfyrddio a physgota, a dyma’r unig lyn yng Nghymru lle ceir y gwyniad, Coregonus lavaretus, yn naturiol.[[cite:g23-eryri-tegid,g23-ramsar-tegid]]",
 ])
 
 LONG["town-pwllheli"] = dict(rich=True, en=[
@@ -432,7 +438,7 @@ LONG["town-pwllheli"] = dict(rich=True, en=[
     "## Cynan",
     "The poet Cynan was born in Pwllheli on 14 April 1895 and went to school in the town. He served in Salonika and France in the First World War, and his crown poem ‘Mab y Bwthyn’ (Caernarfon, 1921), the story of a young Welshman in that war, won immediate popularity. He was twice Archdruid, and in 1963 his native town made him an honorary freeman.[[cite:pm-cyna-dwb]]",
     "## Visiting",
-    "In the 1890s Solomon Andrews of Cardiff built the promenade, the roads and houses of the West End and a tramway to Llanbedrog, whose trams ran until a storm wrecked the track in 1927.[[cite:g23-coflein-pwllheli]] The market is still held each Wednesday, and the National Eisteddfod of 1925, the year Plaid was founded here, was held in the town.[[cite:g23-coflein-pwllheli,g23-canrif-1925]] Hafan Pwllheli, on the south side of Llŷn, is one of the finest marinas in Wales, with some of the best sailing waters in the UK.[[cite:g23-hafan]]",
+    "In the 1890s Solomon Andrews of Cardiff built the promenade, the roads and houses of the West End and a tramway to Llanbedrog, whose trams ran until a storm wrecked the track in 1927.[[cite:g23-coflein-pwllheli]] Hafan Pwllheli, on the south side of Llŷn, is one of the finest marinas in Wales, with some of the best sailing waters in the UK.[[cite:g23-hafan]]",
 ], cy=[
     "Pwllheli, y ‘pwll heli’, yw tref farchnad Llŷn. Mae wedi dal ei siarter ers 1355, ac yn 1925 gwelodd lansio Plaid Cymru.[[cite:g23-coflein-pwllheli,g14-dwb-valentine]]",
     "|| Siarter bwrdeistref | 1355[[cite:g23-coflein-pwllheli]]",
@@ -445,7 +451,7 @@ LONG["town-pwllheli"] = dict(rich=True, en=[
     "## Cynan",
     "Ganed y bardd Cynan ym Mhwllheli ar 14 Ebrill 1895 ac aeth i’r ysgol yn y dref. Gwasanaethodd yn Salonica ac yn Ffrainc yn y Rhyfel Byd Cyntaf, a daeth ei bryddest goronog ‘Mab y Bwthyn’ (Caernarfon, 1921), hanes llanc o Gymro yn y rhyfel hwnnw, yn boblogaidd ar unwaith. Bu’n Archdderwydd ddwywaith, ac yn 1963 gwnaeth ei dref enedigol ef yn rhyddfreiniwr.[[cite:pm-cyna-dwb]]",
     "## Ymweld",
-    "Yn yr 1890au cododd Solomon Andrews o Gaerdydd y promenâd, ffyrdd a thai’r West End a thramffordd i Lanbedrog, a redodd nes i storm ddryllio’r cledrau yn 1927.[[cite:g23-coflein-pwllheli]] Cynhelir y farchnad o hyd bob dydd Mercher, ac yn y dref y cynhaliwyd Eisteddfod Genedlaethol 1925, y flwyddyn y sefydlwyd Plaid yma.[[cite:g23-coflein-pwllheli,g23-canrif-1925]] Mae Hafan Pwllheli, ar ochr ddeheuol Llŷn, yn un o farinas gorau Cymru, gyda rhai o’r dyfroedd hwylio gorau yn y Deyrnas Unedig.[[cite:g23-hafan]]",
+    "Yn yr 1890au cododd Solomon Andrews o Gaerdydd y promenâd, ffyrdd a thai’r West End a thramffordd i Lanbedrog, a redodd nes i storm ddryllio’r cledrau yn 1927.[[cite:g23-coflein-pwllheli]] Mae Hafan Pwllheli, ar ochr ddeheuol Llŷn, yn un o farinas gorau Cymru, gyda rhai o’r dyfroedd hwylio gorau yn y Deyrnas Unedig.[[cite:g23-hafan]]",
 ])
 
 LONG["town-porthmadog"] = dict(rich=True, en=[
@@ -454,7 +460,7 @@ LONG["town-porthmadog"] = dict(rich=True, en=[
     "|| Slate shipped a year, 1840s | About 30,000 tons[[cite:g23-lewis-tremadog]]",
     "|| Harbour act | 1821[[cite:g23-lewis-tremadog]]",
     "## Madocks and the Cob",
-    "Madocks bought Tan-yr-Allt in 1798 and by 1800 had won nearly two thousand acres of Penmorfa marsh. Under an act of 1808 he built the Cob, almost a mile long and a hundred feet or more broad at its base, across the mouth of the Traeth Mawr; finished in 1811 at a cost of more than £100,000, it won over 2,700 acres from the sea. An act of 1821 let him make a harbour for ships of 300 tons, and Port Madoc grew up beside it. Tremadog takes its name from Ynys Madog, a rock by the town, though many link it with Madocks himself.[[cite:g23-lewis-tremadog]] Madocks, born in 1773, a Fellow of All Souls and a Radical member of Parliament, had read in Pennant’s Tours of the plans of Sir John Wynn of Gwydir to enclose Traeth Mawr; he planned a railway along the embankment to carry Ffestiniog slate to the port, a plan carried out by Samuel Holland, and he died in Paris in 1828.[[cite:g23-dwb-madocks]]",
+    "Madocks bought Tan-yr-Allt in 1798 and by 1800 had won nearly two thousand acres of Penmorfa marsh. Under an act of 1807 he built the Cob, almost a mile long and a hundred feet or more broad at its base, across the mouth of the Traeth Mawr; finished in 1811 at a cost of more than £100,000, it won over 2,700 acres from the sea. An act of 1821 let him make a harbour for ships of 300 tons, and Port Madoc grew up beside it. Tremadog takes its name from Ynys Madog, a rock by the town, though many link it with Madocks himself.[[cite:g23-lewis-tremadog]] Madocks, born in 1773, a Fellow of All Souls and a Radical member of Parliament, had read in Pennant’s Tours of the plans of Sir John Wynn of Gwydir to enclose Traeth Mawr; he planned a railway along the embankment to carry Ffestiniog slate to the port, a plan carried out by Samuel Holland, and he died in Paris in 1828.[[cite:g23-dwb-madocks]]",
     "## The Ffestiniog Railway",
     "The Ffestiniog Railway, the oldest independent railway company in the world, was authorised by Act of Parliament in 1832, and its loaded slate wagons ran down by gravity from the quarries round Blaenau to the harbour, the empty ones hauled back up by horses. Its first steam engines, Princess and Mountaineer, arrived in 1863. In 1864 it became the first narrow-gauge railway in Britain to receive permission to carry passengers, and its passenger trains began running in January 1865.[[cite:g23-coflein-ffrly,festrail-history]]",
     "## The port",
@@ -467,7 +473,7 @@ LONG["town-porthmadog"] = dict(rich=True, en=[
     "|| Llechi a allforid bob blwyddyn, 1840au | Tua 30,000 tunnell[[cite:g23-lewis-tremadog]]",
     "|| Deddf yr harbwr | 1821[[cite:g23-lewis-tremadog]]",
     "## Madocks a’r Cob",
-    "Prynodd Madocks Dan-yr-Allt yn 1798 ac erbyn 1800 roedd wedi ennill bron i ddwy fil o erwau o forfa Penmorfa. Dan ddeddf 1808 cododd y Cob, bron i filltir o hyd a chan troedfedd neu fwy o led wrth ei waelod, ar draws ceg y Traeth Mawr; fe’i gorffennwyd yn 1811 am fwy na £100,000, ac enillodd dros 2,700 o erwau o’r môr. Trwy ddeddf 1821 cafodd wneud harbwr i longau 300 tunnell, a thyfodd Port Madoc wrth ei ochr. Mae Tremadog yn cymryd ei henw o Ynys Madog, craig ger y dref, er bod llawer yn ei gysylltu â Madocks ei hun.[[cite:g23-lewis-tremadog]] Roedd Madocks, a aned yn 1773, yn Gymrawd All Souls ac yn Aelod Seneddol Radicalaidd, wedi darllen yn Nheithiau Pennant am gynlluniau Syr John Wynn o Wydir i gau’r Traeth Mawr; cynlluniodd reilffordd ar hyd y morglawdd i gario llechi Ffestiniog i’r porthladd, cynllun a wireddwyd gan Samuel Holland, a bu farw ym Mharis yn 1828.[[cite:g23-dwb-madocks]]",
+    "Prynodd Madocks Dan-yr-Allt yn 1798 ac erbyn 1800 roedd wedi ennill bron i ddwy fil o erwau o forfa Penmorfa. Dan ddeddf 1807 cododd y Cob, bron i filltir o hyd a chan troedfedd neu fwy o led wrth ei waelod, ar draws ceg y Traeth Mawr; fe’i gorffennwyd yn 1811 am fwy na £100,000, ac enillodd dros 2,700 o erwau o’r môr. Trwy ddeddf 1821 cafodd wneud harbwr i longau 300 tunnell, a thyfodd Port Madoc wrth ei ochr. Mae Tremadog yn cymryd ei henw o Ynys Madog, craig ger y dref, er bod llawer yn ei gysylltu â Madocks ei hun.[[cite:g23-lewis-tremadog]] Roedd Madocks, a aned yn 1773, yn Gymrawd All Souls ac yn Aelod Seneddol Radicalaidd, wedi darllen yn Nheithiau Pennant am gynlluniau Syr John Wynn o Wydir i gau’r Traeth Mawr; cynlluniodd reilffordd ar hyd y morglawdd i gario llechi Ffestiniog i’r porthladd, cynllun a wireddwyd gan Samuel Holland, a bu farw ym Mharis yn 1828.[[cite:g23-dwb-madocks]]",
     "## Rheilffordd Ffestiniog",
     "Awdurdodwyd Rheilffordd Ffestiniog, y cwmni rheilffordd annibynnol hynaf yn y byd, gan Ddeddf Seneddol yn 1832, a rholiai ei wagenni llawn llechi i lawr drwy ddisgyrchiant o’r chwareli o amgylch Blaenau i’r harbwr, a cheffylau’n tynnu’r rhai gwag yn ôl i fyny. Cyrhaeddodd ei pheiriannau stêm cyntaf, Princess a Mountaineer, yn 1863. Yn 1864 hi oedd y rheilffordd gul gyntaf ym Mhrydain i gael caniatâd i gario teithwyr, a dechreuodd ei threnau teithwyr redeg ym mis Ionawr 1865.[[cite:g23-coflein-ffrly,festrail-history]]",
     "## Y porthladd",
@@ -1611,6 +1617,7 @@ LONG["town-hawarden"] = dict(rich=True, en=[
     "Dafydd ap Gruffudd, brother of Llywelyn, began the last war here in 1282. After Llywelyn’s death he held out, writing as Prince of Wales.[[cite:g05-dwb-dafydd3,g05-lewis-hawarden,g05-lloyd-1282]]",
     "## Gladstone and Deiniol",
     "Hawarden Castle was the seat of the Glynne family, and here W. E. Gladstone founded a library for Christian learning, giving it some 25,000 of his own books. When he was over eighty he did much of the labour of carrying his books from the castle to their first home, an iron building a quarter of a mile away, with only his valet and a daughter to help. After his death the present building, by John Douglas, was opened on 14 October 1902 as the national memorial to Gladstone. Long called St Deiniol’s Library, it is now Gladstone’s Library, with over 150,000 volumes, the only residential library in the United Kingdom.[[cite:g05-lewis-hawarden,g24-cadw-stdeiniol,g04-bbc-gladstones,g24-gl-history]]",
+    "-> story-gladstones-library-hawarden.html | Gladstone’s Library: the Prime Minister who carried his books up the hill",
     "## Visiting",
     "Castell Ewloe stands in deep woodland above the Wepre Brook, in the care of Cadw, and is open all year.[[cite:g04-cadw-ewloe,g04-coflein-ewloe]]",
 ], cy=[
@@ -1626,6 +1633,7 @@ LONG["town-hawarden"] = dict(rich=True, en=[
     "Yma yn 1282 y dechreuodd Dafydd ap Gruffudd, brawd Llywelyn, y rhyfel olaf. Wedi marw Llywelyn daliodd ati, gan ysgrifennu fel Tywysog Cymru.[[cite:g05-dwb-dafydd3,g05-lewis-hawarden,g05-lloyd-1282]]",
     "## Gladstone a Deiniol",
     "Castell Penarlâg oedd cartref teulu’r Glynniaid, ac yma y sefydlodd W. E. Gladstone lyfrgell dysg Gristnogol, gan roi iddi ryw 25,000 o’i lyfrau ei hun. Pan oedd dros ei bedwar ugain gwnaeth lawer o’r llafur o gario’i lyfrau o’r castell i’w cartref cyntaf, adeilad haearn chwarter milltir i ffwrdd, gyda dim ond ei was a’i ferch i’w helpu. Ar ôl ei farw agorwyd yr adeilad presennol, gan John Douglas, ar 14 Hydref 1902 yn gofeb genedlaethol i Gladstone. Llyfrgell Sant Deiniol oedd ei henw am amser maith; Llyfrgell Gladstone yw hi bellach, gyda dros 150,000 o gyfrolau, yr unig lyfrgell breswyl yn y Deyrnas Unedig.[[cite:g05-lewis-hawarden,g24-cadw-stdeiniol,g04-bbc-gladstones,g24-gl-history]]",
+    "-> story-gladstones-library-hawarden.html | Llyfrgell Gladstone: y Prif Weinidog a gariodd ei lyfrau i fyny’r bryn",
     "## Ymweld",
     "Saif Castell Ewloe mewn coedwig ddofn uwchben Nant Gwepra, yng ngofal Cadw, ac mae ar agor drwy’r flwyddyn.[[cite:g04-cadw-ewloe,g04-coflein-ewloe]]",
 ])
@@ -1920,7 +1928,7 @@ LONG["town-rhosllannerchrugog"] = dict(rich=True, en=[
     "## The Stiwt",
     "The miners built their Institute, the Stiwt, in 1924–26, a hall of red brick and pale stone with a fine galleried auditorium. It closed in 1977 but was opened again, and today it is a theatre.[[cite:g24-coflein-stiwt]]",
     "## The Eisteddfod",
-    "The National Eisteddfod came to Rhos in 1945, and again in 1961 as the Eisteddfod of Dyffryn Maelor. The Stiwt, closed in 1977, has opened again as a theatre.[[cite:g24-eisteddfod-places,g24-coflein-stiwt]]",
+    "The National Eisteddfod came to Rhos in 1945, and again in 1961 as the Eisteddfod of Dyffryn Maelor.[[cite:g24-eisteddfod-places,g24-coflein-stiwt]]",
 ], cy=[
     "Pentref glowyr a chapeli uwchben Wrecsam yw Rhosllannerchrugog, neu Rhos i bawb. Cododd ei glowyr eu neuadd fawr eu hunain, y Stiwt, a daeth yr Eisteddfod Genedlaethol yma ddwywaith.[[cite:g24-coflein-stiwt,g24-coflein-rhos-chapels,g24-eisteddfod-places]]",
     "|| Y Stiwt | Sefydliad y Glowyr, codwyd 1924–26[[cite:g24-coflein-stiwt]]",
@@ -1935,7 +1943,7 @@ LONG["town-rhosllannerchrugog"] = dict(rich=True, en=[
     "## Y Stiwt",
     "Cododd y glowyr eu Sefydliad, y Stiwt, yn 1924–26, neuadd o frics coch a cherrig golau ag awditoriwm galerïog gwych. Caeodd yn 1977 ond fe’i hailagorwyd, a heddiw mae’n theatr.[[cite:g24-coflein-stiwt]]",
     "## Yr Eisteddfod",
-    "Daeth yr Eisteddfod Genedlaethol i Rosllannerchrugog yn 1945, ac eto yn 1961 fel Eisteddfod Dyffryn Maelor. Mae’r Stiwt, a gaeodd yn 1977, wedi ailagor yn theatr.[[cite:g24-eisteddfod-places,g24-coflein-stiwt]]",
+    "Daeth yr Eisteddfod Genedlaethol i Rosllannerchrugog yn 1945, ac eto yn 1961 fel Eisteddfod Dyffryn Maelor.[[cite:g24-eisteddfod-places,g24-coflein-stiwt]]",
 ])
 LONG["town-ruabon"] = dict(rich=True, en=[
     "Ruabon, Rhiwabon, takes its name from ‘Mabon’s hill’, and lies between Offa’s Dyke on its west and Wat’s Dyke on its east. A warrior-poet, a harper, a preacher and a historian have all made their name here.[[cite:g24-cpat-ruabon,pv-parry-dwb,pt-apjohn-dwb,g24-dwb-powel]]",

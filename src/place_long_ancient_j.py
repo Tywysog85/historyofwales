@@ -150,6 +150,7 @@ LONG["bodowyr-chambered-tomb"] = _page([
     ("The ground is moderate underfoot. Come on a clear day for the view of Eryri, and please never climb on the stones: three of them now carry a capstone that has stood for thousands of years.[[cite:d8s-cadw-bodowyr,d8s-coflein-bodowyr]]",
      "Mae’r tir yn gymedrol dan draed. Dewch ar ddiwrnod clir i weld Eryri, a pheidiwch byth â dringo ar y meini: mae tri ohonynt bellach yn cario maen capan sydd wedi sefyll ers miloedd o flynyddoedd.[[cite:d8s-cadw-bodowyr,d8s-coflein-bodowyr]]"),
     ("-> place-brynceliddu.html | Bryn Celli Ddu", "-> place-brynceliddu.html | Bryn Celli Ddu"),
+    ("-> place-henblas-and-the-stone-of-malltraeth.html | Henblas Burial Chamber", "-> place-henblas-and-the-stone-of-malltraeth.html | Siambr Gladdu Henblas"),
     ("-> place-barclodiad.html | Barclodiad y Gawres", "-> place-barclodiad.html | Barclodiad y Gawres"),
     ("-> place-presaddfed-chambered-tomb.html | Presaddfed Chambered Tomb", "-> place-presaddfed-chambered-tomb.html | Beddrod Siambr Presaddfed"),
     ("-> place-din-dryfol-chambered-tomb.html | Din Dryfol Chambered Tomb", "-> place-din-dryfol-chambered-tomb.html | Beddrod Siambr Din Dryfol"),

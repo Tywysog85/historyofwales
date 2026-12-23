@@ -1,0 +1,41 @@
+# -*- coding: utf-8 -*-
+"""Question-and-answer sets, batch pf1223d (23 December 2026): poem pages Llym awel and Cad Goddau, in English and Cymraeg."""
+
+FAQ = {
+    "text-llym-awel.html": [
+        ("Where is Llym awel kept?",
+         "Llym awel is kept in the Black Book of Carmarthen (Peniarth 1) at the National Library of Wales. It is poem 30 in W. F. Skene’s The Four Ancient Books of Wales (1868), which printed the Cymraeg from the manuscript with the English translation made by D. Silvan Evans of Llanymawddwy. The poem runs to 112 lines in Cymraeg.",
+         "Ble mae Llym awel yn cael ei chadw?",
+         "Mae Llym awel yn cael ei chadw yn Llyfr Du Caerfyrddin (Peniarth 1) yn Llyfrgell Genedlaethol Cymru. Hi yw cerdd 30 yn The Four Ancient Books of Wales (1868) W. F. Skene, a argraffodd y Gymraeg o’r llawysgrif gyda’r cyfieithiad Saesneg a wnaeth D. Silvan Evans o Lanymawddwy. Mae’r gerdd yn 112 o linellau yn Gymraeg."),
+        ("Who is the old man in the poem?",
+         "In the eighth verse the speaker says ‘Mi nidaw. anaw nim gad’, which Silvan Evans translated ‘I shall not go; — infirmity will not let me!’, while the warriors hasten to battle through the snow. It is the voice that Welsh tradition gives to Llywarch Hen, Llywarch the Old, the warrior of the Old North who outlived his sons.",
+         "Pwy yw’r hen ŵr yn y gerdd?",
+         "Yn yr wythfed englyn dywed y llefarydd ‘Mi nidaw. anaw nim gad’, tra bo’r cedwyr yn brysio i’r gad drwy’r eira: nid â ef, gan na’i gad nychdod. Dyma’r llais a rydd traddodiad Cymru i Lywarch Hen, rhyfelwr yr Hen Ogledd a oroesodd ei feibion."),
+        ("Who are Pelis and Owain?",
+         "In the second half of the poem the speaker travels with a companion called Pelis, asking him again and again what land they are in, and he would ride on whatever the snow. The journey has a lord, named in the Cymraeg as ‘Owein. reged am ryvaeth’, Owain of Rheged, son of Urien and the great hero of Rheged.",
+         "Pwy yw Pelis ac Owain?",
+         "Yn ail hanner y gerdd mae’r llefarydd yn teithio gyda chydymaith o’r enw Pelis, gan ofyn iddo dro ar ôl tro ym mha dir y maent, a byddai’n marchogaeth ymlaen beth bynnag fo’r eira. Mae arglwydd i’r daith, a enwir yn y Gymraeg yn ‘Owein. reged am ryvaeth’, Owain Rheged, mab Urien ac arwr mawr Rheged."),
+        ("How does the poem end?",
+         "The last six verses tell of the death of Mechydd, son of Llywarch: ‘Canisfonogion mugc. alataut mechit’, the staffiers of Mwg, men armed with staves, have slain him. The last verse is his praise, ‘Mechit mab llywarch. dihawarch / Vnben’, and the court poet Llywarch ap Llywelyn later used the same words of him, ‘Mab Llywarch ddihafarch’.",
+         "Sut mae’r gerdd yn diweddu?",
+         "Mae’r chwe englyn olaf yn adrodd marwolaeth Mechydd fab Llywarch: ‘Canisfonogion mugc. alataut mechit’, gan i ffonogion Mwg, gwŷr wedi’u harfogi â ffyn, ei ladd. Mawl iddo yw’r englyn olaf, ‘Mechit mab llywarch. dihawarch / Vnben’, a defnyddiodd y bardd llys Llywarch ap Llywelyn yr un geiriau amdano wedyn, ‘Mab Llywarch ddihafarch’."),
+    ],
+    "text-cad-goddau.html": [
+        ("Where is Cad Goddau kept?",
+         "Cad Goddau is poem 8 of the Book of Taliesin, Peniarth MS 2, the earliest copy of the poem. W. F. Skene printed it in The Four Ancient Books of Wales (1868) with the English translation of Robert Williams of Rhydycroesau. It is 248 lines in Cymraeg on this page, and at 249 lines in Marged Haycock’s edition of 2007 it is the second longest poem in the Book of Taliesin.",
+         "Ble mae Cad Goddau yn cael ei chadw?",
+         "Cad Goddau yw cerdd 8 Llyfr Taliesin, Peniarth 2, copi cynharaf y gerdd. Argraffodd W. F. Skene hi yn The Four Ancient Books of Wales (1868) gyda chyfieithiad Saesneg Robert Williams o Rydycroesau. Mae’n 248 o linellau yn Gymraeg ar y dudalen hon, ac ar 249 o linellau yn argraffiad Marged Haycock yn 2007 hi yw’r ail gerdd hwyaf yn Llyfr Taliesin."),
+        ("Which trees go to war in the poem?",
+         "When Gwydion has raised the Brython, the Lord answers through language and elements and the trees take their places: ‘Gwern blaen llin’, the alder at the head of the line; the willows and quicken trees late to the army; the birch late, ‘Namyn yr y vawred’; the elm that did not give a foot; the holly, the hero; and ‘Derw buanawr’, the oak before whom heaven and earth trembled.",
+         "Pa goed sy’n mynd i ryfel yn y gerdd?",
+         "Wedi i Wydion ddyrchafu’r Brython, mae’r Arglwydd yn ateb drwy iaith ac elfennau ac mae’r coed yn cymryd eu lle: ‘Gwern blaen llin’, y wernen ar flaen y llinell; yr helyg a’r criafol yn hwyr i’r fyddin; y fedwen yn hwyr, ‘Namyn yr y vawred’; y llwyfen na chiliodd droedfedd; y gelynnen, yr arwr; a ‘Derw buanawr’, y dderwen y crynai nef a daear o’i blaen."),
+        ("How was the poet made?",
+         "‘Nyt o vam athat / Pan ym digonat’: the voice says it was made not of mother and father but of primroses and blossoms of the hill, the flowers of trees, the flower of nettles and the water of the ninth wave. It was enchanted by Math and by Gwydion, and was with Dylan, ‘Gan dylan eil mor’, people of the Fourth Branch of the Mabinogi.",
+         "Sut y crëwyd y bardd?",
+         "‘Nyt o vam athat / Pan ym digonat’: dywed y llais na chafodd ei greu o fam a thad ond o friallu a blodau’r bryn, blodau’r coed, blodau danadl a dŵr y nawfed don. Fe’i swynwyd gan Fath a chan Wydion, a bu gyda Dylan, ‘Gan dylan eil mor’, pobl Pedwaredd Gainc y Mabinogi."),
+        ("What is the Battle of Achren?",
+         "A short prose account of Cad Goddau, with two englynion, was printed in The Myvyrian Archaiology of Wales in 1801. It tells of a white roebuck and a whelp brought from Annwn by Amathaon ap Don, who fought Arawn, king of Annwn, and of Gwydion guessing the name of a man who could not be overcome. Skene argued that the prose and the poem speak of different things.",
+         "Beth yw Brwydr Achren?",
+         "Argraffwyd hanes rhyddiaith byr am Gad Goddau, gyda dau englyn, yn The Myvyrian Archaiology of Wales yn 1801. Mae’n sôn am iyrchell wen a chenau a ddaeth o Annwn gydag Amaethon fab Dôn, a ymladdodd ag Arawn, brenin Annwn, ac am Wydion yn dyfalu enw gŵr na ellid ei orchfygu. Dadleuodd Skene fod y rhyddiaith a’r gerdd yn sôn am bethau gwahanol."),
+    ],
+}

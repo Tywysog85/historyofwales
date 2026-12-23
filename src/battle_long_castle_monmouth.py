@@ -49,6 +49,7 @@ LONG["grosmont1233"] = dict(
         "## Grosmont and Monmouth today",
         "Grosmont Castle stands on its big hill, the gros mont that gave it its name, as one of the Three Castles of Gwent with Skenfrith and White Castle. Its thirteenth-century gatehouse and round towers still rise above the ditch, and Cadw keeps it open, free, from ten in the morning to four in the afternoon.[[cite:mm-cadw-grosmont]] A few miles down the Monnow, the ruin of Monmouth Castle stands in a lane off the main street of the town where the Earl Marshal fought the twelve.[[cite:mm-cadw-visit]]",
         "-> place-monmouth-castle.html | Monmouth Castle",
+        "-> story-william-marshal-and-his-five-sons.html | William Marshal and his five sons",
         "-> battle-llywelyns-siege-of-brecon.html | Llywelyn’s siege of Brecon",
     ],
     cy=[
@@ -90,6 +91,7 @@ LONG["grosmont1233"] = dict(
         "## Y Grysmwnt a Threfynwy heddiw",
         "Saif Castell y Grysmwnt ar ei fryn mawr, y gros mont a roddodd ei enw iddo, yn un o Dri Chastell Gwent gydag Ynysgynwraidd a’r Castell Gwyn. Mae ei borthdy a’i dyrau crwn o’r drydedd ganrif ar ddeg yn dal i godi uwchben y ffos, ac mae Cadw yn ei gadw ar agor, am ddim, o ddeg y bore hyd bedwar y prynhawn.[[cite:mm-cadw-grosmont]] Ychydig filltiroedd i lawr afon Mynwy saif adfail Castell Trefynwy mewn lôn oddi ar brif stryd y dref lle ymladdodd yr Iarll Marshal â’r deuddeg.[[cite:mm-cadw-visit]]",
         "-> place-monmouth-castle.html | Castell Trefynwy",
+        "-> story-william-marshal-and-his-five-sons.html | William Marshal a’i bum mab",
         "-> battle-llywelyns-siege-of-brecon.html | Gwarchae Llywelyn ar Aberhonddu",
     ],
 )

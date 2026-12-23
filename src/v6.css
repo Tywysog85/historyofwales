@@ -444,7 +444,7 @@ html:not(.js) .marquee .track [aria-hidden="true"], html.rv-all .marquee:not(.mq
 .ph-credit { font-size: .8rem; color: var(--muted); margin-top: 1.2rem } .ph-credit a { color: inherit }
 .hero-art:has(image)::after { background: linear-gradient(90deg, rgba(11,14,22,.5), rgba(11,14,22,.15) 55%, rgba(11,14,22,.05)), linear-gradient(transparent 55%, var(--night)) } /* lighter veil where the art holds a picture (the dragons), so the picture is not dulled */
 .era-hero.has-art .wrap { width: 100%; padding-block: clamp(4.5rem, 7vw, 5.5rem) clamp(1.5rem, 3vw, 2.25rem) }  /* a smaller page head, so the story starts sooner (Ifan, 23 Nov 2026) */
-.era-hero.has-art h1 { font-size: clamp(2.3rem, 4.6vw, 3.6rem); max-width: 24ch; text-shadow: 0 2px 30px rgba(0,0,0,.5) }
+.era-hero.has-art h1 { font-size: clamp(2.3rem, 5.4vw, 4.2rem); max-width: 24ch; text-shadow: 0 2px 30px rgba(0,0,0,.5) }
 .era-hero.has-art .lede { color: #d5d7dd; font-size: clamp(1.05rem, 1.6vw, 1.25rem); max-width: 42rem }
 .era-hero h1 { animation: h-in .9s var(--ease) both }
 .era-hero .lede, .era-hero .span { animation: h-in .9s .12s var(--ease) both }
@@ -626,6 +626,8 @@ footer .big span { color: var(--red) }
 .j-list a::before { content: ""; width: 1rem; height: 1rem; border-radius: 50%; border: 1px solid var(--line); flex: none }
 .j-list a.seen { color: var(--ink) } .j-list a.seen::before { background: var(--e-modern); border-color: var(--e-modern); box-shadow: inset 0 0 0 3px var(--card) }
 .j-list a:hover { color: var(--dragon) }
+/* (review list 9, no. 224) a small visible tick on earned badges and pages read */
+.j-tick { font-style: normal; font-weight: 700; font-size: .8em; color: var(--e-modern); margin-left: .35em } .badge .j-tick { color: #a77d1c }
 .toast { position: fixed; left: 50%; bottom: calc(1.4rem + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); z-index: 60; background: var(--ink); color: var(--night); border-radius: 999px; padding: .7rem 1.2rem .7rem .8rem; display: flex; gap: .7rem; align-items: center; font-weight: 700; font-size: .92rem; box-shadow: 0 20px 50px rgba(0,0,0,.5); animation: toast 4.2s var(--ease) both; text-decoration: none; max-width: calc(100vw - 2rem) }
 .toast i { width: 1.9rem; height: 1.9rem; border-radius: 50%; background: radial-gradient(circle at 30% 25%, #f6dc85, #c79a2c); display: grid; place-items: center; font-style: normal; flex: none }
 @keyframes toast { 0% { opacity: 0; transform: translate(-50%, 20px) } 8%, 88% { opacity: 1; transform: translate(-50%, 0) } 100% { opacity: 0; transform: translate(-50%, 10px) } }
@@ -682,7 +684,7 @@ footer .big span { color: var(--red) }
   .era-hero.has-art { min-height: 0 }
   .era-hero.has-art .hero-art { bottom: auto; height: 15rem }
   .era-hero.has-art .wrap { padding-block: 6.5rem 1.4rem }
-  .era-hero.has-art h1 { font-size: clamp(2rem, 8.5vw, 2.7rem) }
+  .era-hero.has-art h1 { font-size: min(clamp(2.2rem, 9.9vw, 3.1rem), calc((100vw - 2rem) / (var(--word, 10) * .54))) }  /* --word: letters in the longest word (src/pictures.py), so a long place name is never cut in two */
   .era-hero.has-art .lede { font-size: 1.02rem }
 }
 /* the badge toast holds a link */
@@ -1296,7 +1298,6 @@ a:hover > .card-ban img, .wl-card:hover > .card-ban img { transform: scale(1.04)
   .map-hero.has-art .hero-art { height: 9rem }
   .map-hero.has-art .wrap { padding-block: 4.6rem .9rem; gap: .45rem }
   .map-hero .crumbs, .map-hero .span, .map-hero .lede-rest { display: none }
-  .map-hero.has-art h1 { font-size: 2.3rem }
   .map-hero.has-art .lede { font-size: .95rem; line-height: 1.4 }
   .map-hero .more-row { margin: .15rem 0 0 }
   .map-hero .more-row .btn { padding: .45rem .95rem; font-size: .86rem; min-height: 44px }

@@ -158,7 +158,7 @@ def _with_switch_js(doc):
 
 
 # href and the Copy link buttons' data-copy, so a Welsh page copies its Welsh address (outside review, Ifan 22 Dec 2026)
-_HEAD_IDS = re.compile(r'<h[2-4]\b[^>]*\sid="([^"]+)"')
+_HEAD_IDS = re.compile(r'<(h[2-4])\b[^>]*\sid="([^"]+)"')
 _LINK = re.compile(r'(\s(?:href|data-copy)=")([^"]*)(")')
 
 
@@ -254,6 +254,21 @@ _PAGE_KINDS = {"Article", "WebPage", "CollectionPage", "ProfilePage", "Map", "Ab
                "LearningResource", "Course", "Game", "DefinedTermSet", "ScholarlyArticle", "NewsArticle", "BlogPosting"}
 
 
+def _cy_fields(node, lang):
+    """(review list 9, no. 212) A JSON-LD entry may carry its Welsh words under "x-cy" (the Quick Answers' questions and
+    answers, the A–Y's terms, with the Welsh page's section addresses): on the Welsh page they replace the English ones,
+    on the English page they are dropped, so neither page shows "x-cy"."""
+    if isinstance(node, list):
+        for x in node:
+            _cy_fields(x, lang)
+    elif isinstance(node, dict):
+        cy = node.pop("x-cy", None)
+        for v in node.values():
+            _cy_fields(v, lang)
+        if lang == "cy" and isinstance(cy, dict):
+            node.update(cy)
+
+
 def _ld_lang(doc, lang, url, title=None, desc=None):
     """Each page's structured data in its own language (third outside review, 20 Nov 2026): the page's own entry says
     inLanguage "en-GB" on the English page and "cy" on the Welsh one, and on the Welsh page its headline (or name) and
@@ -264,6 +279,7 @@ def _ld_lang(doc, lang, url, title=None, desc=None):
             data = json.loads(raw)
         except ValueError:
             return m.group(0)
+        _cy_fields(data, lang)   # (review list 9, no. 212) nested Welsh fields ("x-cy") in on the Welsh page, out on the English
         nodes = data.get("@graph", [data]) if isinstance(data, dict) else []
         for n in nodes:
             if not isinstance(n, dict):
@@ -498,22 +514,48 @@ def _unique_titles(out, tidy_title):
                     out[name] = _set_title(out[name], tidy_title(new + _SUFFIX_CY))
 
 
+def pair_ids(en, cy):
+    """[(heading level, id), ...] of the two pages -> ({English id: Welsh id} where they differ, [ids with no partner]).
+    A section with the same id on both pages is the same section, wherever it stands; it is never paired with another. Between
+    two such sections, headings are paired in order, but only where both pages have the same run of heading levels. A section
+    one language has and the other has not is left without a partner, and the rest still pair (item 17, 23 Dec 2026)."""
+    shared = {i for _, i in en} & {i for _, i in cy}
+    def runs(hs):
+        out, last = {}, ""
+        for lv, i in hs:
+            if i in shared:
+                last = i
+            else:
+                out.setdefault(last, []).append((lv, i))
+        return out
+    a, b, pairs, lone = runs(en), runs(cy), {}, []
+    for k in dict.fromkeys([*a, *b]):
+        x, y = a.get(k, []), b.get(k, [])
+        if [lv for lv, _ in x] == [lv for lv, _ in y]:
+            pairs.update({i: j for (_, i), (_, j) in zip(x, y)})
+        else:
+            lone += [i for _, i in x + y]
+    return pairs, lone
+
+
 def alt_ids(pages):
     """18. Sections whose English and Welsh headings give them different ids (/en/ages/roman#roads-across-the-hills,
     /cy/oesoedd/roman#ffyrdd-dros-y-bryniau): each page gets the other language's id for each, so the language switch keeps
-    the reader's place (outside review, Ifan 22 Dec 2026). Run late in the build, once every heading has its final id;
-    only when both pages have the same number of headings, paired in order."""
+    the reader's place (outside review, Ifan 22 Dec 2026). Run late in the build, once every heading has its final id."""
+    alone = []
     for name in [n for n in pages if n.endswith(".html") and not n.startswith("cy/")]:
         en, cy = pages.get(name), pages.get("cy/" + name)
         if not isinstance(en, str) or not isinstance(cy, str):
             continue
         ids_en, ids_cy = _HEAD_IDS.findall(en), _HEAD_IDS.findall(cy)
-        if not ids_en or len(ids_en) != len(ids_cy):
-            continue
-        pairs = [(a, b) for a, b in zip(ids_en, ids_cy) if a != b]
+        pairs, lone = pair_ids(ids_en, ids_cy)
+        if lone:
+            alone.append(f"{name} ({', '.join(lone[:3])})")
         if not pairs:
             continue
         js = lambda m: "<script>window.HCalt=" + json.dumps(m, ensure_ascii=False, separators=(",", ":")) + "</script>\n</body>"
-        pages[name] = en.replace("</body>", js({a: b for a, b in pairs}), 1)
-        pages["cy/" + name] = cy.replace("</body>", js({b: a for a, b in pairs}), 1)
+        pages[name] = en.replace("</body>", js(pairs), 1)
+        pages["cy/" + name] = cy.replace("</body>", js({b: a for a, b in pairs.items()}), 1)
+    if alone:
+        print(f"Language switch: sections with no partner in the other language on {len(alone)} page(s), so the switch opens the top of the page there: {'; '.join(alone[:8])}")
     return pages

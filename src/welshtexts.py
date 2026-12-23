@@ -97,10 +97,24 @@ import welshtexts_full as _WF  # noqa: E402  whole texts added to pages that had
 FIGS = {**FIGS, **_WF.FIGS}
 for _k, (_en, _cy) in _WF.EXTRA.items():
     PAGES[_k] = dict(PAGES[_k], pEn=PAGES[_k]["pEn"] + _en, pCy=PAGES[_k]["pCy"] + _cy)
-if "sycharth" in PAGES:  # George Borrow printed his English verse version whole in Wild Wales, 1862 (fact-check p2-04, 7 Dec 2026)
-    PAGES["sycharth"] = dict(PAGES["sycharth"],
-        pEn=[x.replace("No English translation of it was printed before 1925, so", "George Borrow printed a free English verse version of it in Wild Wales in 1862, but no close English translation was printed before 1925, so") for x in PAGES["sycharth"]["pEn"]],
-        pCy=[x.replace("Ni argraffwyd cyfieithiad Saesneg ohono cyn 1925, felly", "Argraffodd George Borrow fersiwn Saesneg rhydd ar fydr ohono yn Wild Wales yn 1862, ond ni argraffwyd cyfieithiad Saesneg agos cyn 1925, felly") for x in PAGES["sycharth"]["pCy"]])
+# Older English versions credited before my own English (sycharth: fact-check p2-04, 7 Dec 2026; the rest read in the books, 22 Dec 2026)
+_OLDER = {
+    "sycharth": ("George Borrow printed a free English verse version of it in Wild Wales in 1862.",
+                 "Argraffodd George Borrow fersiwn Saesneg rhydd ar fydr ohono yn Wild Wales yn 1862."),
+    "third-triads": ("William Probert printed an English translation of these triads in The Ancient Laws of Cambria in 1823.[[cite:wpr-title]]",
+                     "Argraffodd William Probert gyfieithiad Saesneg o’r trioedd hyn yn The Ancient Laws of Cambria yn 1823.[[cite:wpr-title]]"),
+    "llafurwr": ("Alfred Perceval Graves printed an English verse version of it, The Labourer, in Welsh Poetry Old and New in 1912.[[cite:wf-graves-labourer]]",
+                 "Argraffodd Alfred Perceval Graves fersiwn Saesneg ar fydr ohono, The Labourer, yn Welsh Poetry Old and New yn 1912.[[cite:wf-graves-labourer]]"),
+}
+CITES["wf-graves-labourer"] = dict(
+    short=("Graves, Welsh Poetry Old and New, 1912", "Graves, Welsh Poetry Old and New, 1912"), t="The Labourer",
+    by=("Alfred Perceval Graves, Welsh Poetry Old and New in English Verse, Longmans, 1912", "Alfred Perceval Graves, Welsh Poetry Old and New in English Verse, Longmans, 1912"),
+    note=("Iolo Goch’s poem in English verse, pp. 34–36.", "Cerdd Iolo Goch ar fydr yn Saesneg, tt. 34–36."),
+    url="https://archive.org/details/welshpoetryoldne00graviala", lang="en")
+for _k, (_en, _cy) in _OLDER.items():
+    _a, _b = "The English beside it is my own: a plain", "Fy nghyfieithiad i yw’r Saesneg wrth ei ochr: trosiad plaen"
+    assert sum(_a in x for x in PAGES[_k]["pEn"]) == 1 and sum(_b in x for x in PAGES[_k]["pCy"]) == 1, f"welshtexts: {_k} has no 'my own English' line"
+    PAGES[_k] = dict(PAGES[_k], pEn=[x.replace(_a, f"{_en} {_a}") for x in PAGES[_k]["pEn"]], pCy=[x.replace(_b, f"{_cy} {_b}") for x in PAGES[_k]["pCy"]])
 if "marwnad-llywelyn" in PAGES:  # Richard Williams's abridged English verse in Edward Jones's Bardic Museum, 1809, p. 42 (Ifan, 10 Dec 2026)
     PAGES["marwnad-llywelyn"] = dict(PAGES["marwnad-llywelyn"],
         pEn=[x.replace("The English beside it is my own, made for this page: close and plain, and in the hardest lines a careful best reading.",
@@ -111,8 +125,9 @@ import treasures_text as _TT  # noqa: E402  the fuller page on the Thirteen Trea
 FIGS = {**FIGS, **_TT.FIGS}
 CITES = {**CITES, **_TT.CITES}
 REFS["text-treasures"] = dict(items=_TT.REFS + [i for i in REFS["text-treasures"]["items"] if i not in _TT.REFS])
-import ms_images as _MS  # noqa: E402  the manuscript pages themselves, for texts never printed before 1925
+import ms_images as _MS  # noqa: E402  photographs of the manuscript pages that hold the texts
 FIGS = {**FIGS, **_MS.FIGS}
+CITES = {**CITES, **_MS.CITES}
 for _k, (_en, _cy) in _MS.EXTRA.items():
     if _k == "treasures":  # printed in 1802; the page shows the manuscript in its own words (src/treasures_text.py)
         continue
@@ -300,8 +315,8 @@ GROUPS = [
                 ("Lewys Glyn Cothi’s lament for his son Siôn", "Marwnad Siôn y Glyn, gan Lewys Glyn Cothi", T("sion-y-glyn")),
                 ("Dafydd ab Edmwnd’s elegy for Siôn Eos", "Marwnad Siôn Eos, gan Dafydd ab Edmwnd", T("sion-eos")),
                 ("Dafydd Nanmor’s poem to Llio’s hair", "I wallt Llio, gan Dafydd Nanmor", T("gwallt-llio")),
-                ("Tudur Aled’s poem asking for a horse", "I ofyn march, gan Tudur Aled", T("gofyn-march")),
-                ("Tudur Aled’s Wheel of Truth", "Troell y Gwir, gan Tudur Aled", T("troell-y-gwir")),
+                ("Tudur Aled’s poem asking for a horse", "I ofyn march, gan Dudur Aled", T("gofyn-march")),
+                ("Tudur Aled’s Wheel of Truth", "Troell y Gwir, gan Dudur Aled", T("troell-y-gwir")),
                 ("Gruffudd Hiraethog’s song thrush", "Ceiliog Bronfraith, gan Gruffudd Hiraethog", T("ceiliog-bronfraith"))]),
     dict(id="genealogies", en="The family lines", cy="Yr achau", era="kings",
          items=[("The descent of the men of the North", "Bonedd Gwŷr y Gogledd", T("bonedd")),

@@ -17,7 +17,7 @@ ROWS = [
     dict(id="arth08guinnion", en="Castellum Guinnion", cy="Castell Guinnion", year=500, dEn="Before Badon", dCy="Cyn Baddon", geo=None, era="saints",
          sEn=_S_EN, sCy=_S_CY,
          tEn="Arthur’s eighth battle was fought at Castellum Guinnion, the White Fort, where he carried the image of Saint Mary on his shoulders and the enemy fled all day. W. F. Skene found it at Stow in Wedale, the ‘dale of woe’, whose church of St Mary kept fragments of the image through the Middle Ages.",
-         tCy="Ymladdwyd wythfed frwydr Arthur yng Nghastell Guinnion, y Gaer Wen, lle cariodd ddelw Sant Mair ar ei ysgwyddau a ffodd y gelyn drwy’r dydd. Canfu W. F. Skene hi yn Stow yn Wedale, ‘cwm y gwae’, a chadwodd ei heglwys i Fair ddarnau’r ddelw drwy’r Oesoedd Canol.",
+         tCy="Ymladdwyd wythfed frwydr Arthur yng Nghastell Guinnion, y Gaer Wen, lle cariodd ddelw’r Santes Fair ar ei ysgwyddau a ffodd y gelyn drwy’r dydd. Canfu W. F. Skene hi yn Stow yn Wedale, ‘cwm y gwae’, a chadwodd ei heglwys i Fair ddarnau’r ddelw drwy’r Oesoedd Canol.",
          see=_SEE, win="w"),
     dict(id="arth09legion", en="The City of the Legion", cy="Dinas y Lleng", year=500, dEn="Before Badon", dCy="Cyn Baddon", geo=None, era="saints",
          sEn=_S_EN, sCy=_S_CY,

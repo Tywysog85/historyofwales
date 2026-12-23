@@ -20,7 +20,7 @@ _c("f34a-lewis-llanbedrog", ("Lewis 1849", "Lewis 1849"),
     "mansion; places of worship for Calvinistic and Wesleyan Methodists and Independents, and four Sunday schools, one of "
     "the Church and three of the dissenters.",
     "Llanbedrog, sir Gaernarfon, 4 milltir i’r de-orllewin o Bwllheli, 512 o bobl; ar lan ogledd-orllewinol Bae Ceredigion "
-    "ger Ffordd Sant Tudwal, gyda bae bach ond diogel a oedd yn angorfa dda; y pentref mewn dyffryn hardd ymysg y bryniau; "
+    "ger angorfa Ynysoedd Sant Tudwal, gyda bae bach ond diogel a oedd yn angorfa dda; y pentref mewn dyffryn hardd ymysg y bryniau; "
     "ar un ohonynt, yn rhannol yn Llangian, ffynnon â mur o’i chwmpas, Ffynnon Dduw, a fu gynt yn uchel ei pharch at y "
     "gwynegon, lle byddai pobl y wlad o amgylch yn ymgynnull at chwaraeon; yr eglwys, a gysegrwyd i Sant Pedrog, mab "
     "Clement, Tywysog Cernyw, yn adeilad bach twt a atgyweiriwyd yn llwyr yn 1827, gyda darnau o hen wydr lliw yn rhai o’i "
@@ -234,7 +234,7 @@ ADD["person:dunod-fawr"] = dict(
         "[[cite:g64-wcd-dunod]]",
         "Roedd Arfderydd yn un o frwydrau mawr y Gogledd. Ymladdodd Gwenddoleu fab Ceidio yno yn erbyn Gwrgi a Pheredur, "
         "meibion Eliffer Gosgorddfawr, ‘ac efallai Rhydderch Hael’, a syrthiodd. Mae’r Trioedd yn cofio’r cwmwl llwch "
-        "enfawr a gododd ei lu, ac yn dweud i’w osgordd o un cant ar hugain o wŷr ymladd ymlaen am bythefnos a mis wedi "
+        "enfawr a gododd ei lu, ac yn dweud i’w osgordd o ddwy fil a chant o wŷr ymladd ymlaen am bythefnos a mis wedi "
         "lladd eu harglwydd, un o Dair Gosgordd Ffyddlon Ynys Prydain. Yn nhraddodiad Cymru Myrddin Wyllt oedd ei fardd."
         "[[cite:b3a-wcd-gwenddolau]]",
         "## Gwallog o Elfed",
@@ -530,7 +530,8 @@ ADD["person:owain-ap-hywel"] = dict(
         "in his book runs back to Voteporix of Dyfed, the king whom Gildas named Vortiporius.[[cite:b3c-lloyd-annals,"
         "g37-lloyd-vortipor]] That king’s own memorial survives. The Castell Dwyran stone, found in 1895 at "
         "Gwarmacwydd, is carved in Latin MEMORIA VOTEPORIGIS PROTICTORIS, the memorial of Voteporix the Protector, with "
-        "his name in ogham as well, and it is kept at the Carmarthenshire Museum at Abergwili.[[cite:st-voteporix,"
+        "his name in ogham as well, and it is kept at the Carmarthenshire Museum at Abergwili. The stone is Gwrthefyr’s "
+        "(Vortipor’s) by tradition; the name carved on it is spelled Voteporix in Latin and Votecorigas in ogham.[[cite:st-voteporix,"
         "st-cofgar]]",
         "So the king whose scholars wrote down the history of Wales could trace his mother’s line to a king whose stone "
         "still stands in Dyfed’s own museum, and his father’s line to Rhodri Mawr.[[cite:b3c-lloyd-annals]]",
@@ -560,7 +561,8 @@ ADD["person:owain-ap-hywel"] = dict(
         "yn mynd yn ôl at Voteporix o Ddyfed, y brenin a enwodd Gildas yn Vortiporius.[[cite:b3c-lloyd-annals,"
         "g37-lloyd-vortipor]] Mae cofeb y brenin hwnnw ei hun wedi goroesi. Mae carreg Castell Dwyran, a gafwyd yn 1895 yng "
         "Ngwarmacwydd, wedi’i cherfio yn Lladin MEMORIA VOTEPORIGIS PROTICTORIS, cofeb Voteporix yr Amddiffynnydd, gyda’i "
-        "enw mewn ogam hefyd, ac fe’i cedwir yn Amgueddfa Sir Gâr yn Abergwili.[[cite:st-voteporix,"
+        "enw mewn ogam hefyd, ac fe’i cedwir yn Amgueddfa Sir Gâr yn Abergwili. Carreg Gwrthefyr (Vortipor) yw hon yn ôl "
+        "traddodiad; sillefir yr enw a gerfiwyd arni yn Voteporix yn y Lladin ac yn Votecorigas yn yr ogam.[[cite:st-voteporix,"
         "st-cofgar]]",
         "Felly gallai’r brenin y cofnododd ei ysgolheigion hanes Cymru olrhain llinach ei fam at frenin y mae ei garreg yn "
         "sefyll o hyd yn amgueddfa Dyfed ei hun, a llinach ei dad at Rodri Mawr.[[cite:b3c-lloyd-annals]]",
@@ -635,7 +637,7 @@ ADD["person:pedrog"] = dict(
         "warchod y Brenin Harri, ac ymhlith Beuno, Padrig, Dwynwen a Phadarn mae’n enwi Pedrog.[[cite:lm-iolo-harri]]",
         "## Llanbedrog yn 1849",
         "Pan ddisgrifiodd Samuel Lewis Lanbedrog yn 1849, roedd yn blwyf o 512 o bobl (yn ôl cyfrifiad 1841) ar lan ogledd-orllewinol Bae "
-        "Ceredigion, ger Ffordd Sant Tudwal, 4 milltir i’r de-orllewin o Bwllheli, gyda bae bach ond diogel a roddai "
+        "Ceredigion, ger angorfa Ynysoedd Sant Tudwal, 4 milltir i’r de-orllewin o Bwllheli, gyda bae bach ond diogel a roddai "
         "angorfa dda. Gorweddai’r pentref mewn dyffryn hardd ymysg y bryniau, ac ar un ohonynt, yn rhannol yn Llangian, "
         "roedd ffynnon â mur o’i chwmpas o’r enw Ffynnon Dduw, y bu parch mawr gynt i’w dyfroedd at y gwynegon; arferai "
         "pobl y wlad o amgylch ymgynnull yno at chwaraeon. Wern Fawr oedd yr unig dŷ o bwys, plasty eang a hynafol, "

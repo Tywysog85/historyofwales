@@ -81,7 +81,8 @@ RULES = [   # (name, pattern, replacement); order matters
     ("spoken Welsh", re.compile(r"\b(spoken|written|colloquial|literary|everyday|printed|plain|standard|classical|biblical|fluent|perfect|marginal|good|broken|simple|rich|pure|correct) Welsh(?= (?:of|is|was|and|in|that|which|as|for)\b|\s*[.,;:]|\s*$)"), r"\1 Cymraeg"),
     ("2,600 Welsh", re.compile(r"\b(\d[\d,]*) Welsh(?= (?:of|were|had|who|in|under|from|fought|died|fell|marched|came)\b|\s*[.,;])"), r"\1 Cymry"),
     ("Old/Middle Welsh", re.compile(r"(?:(?<=[a-z,] )|(?<=^))(Old|Middle|Modern) Welsh(?=\s*[.,;:!?)’”]|\s*$| [a-z])"), r"\1 Cymraeg"),
-    ("Welsh + language noun", re.compile(r"\bWelsh (?=(?:" + LANG_NOUNS + r")\b)"), "Cymraeg "),
+    # a boxer's or a runner's "Welsh title" is won, not written (outside audit, 22 Dec 2026, F019)
+    ("Welsh + language noun", re.compile(r"\bWelsh (?=(?:" + LANG_NOUNS + r")\b)(?!title(?: (?:from|in (?:18|19|20)\d\d|at \d|by beating|fight|holder|belt)\b))(?!(?<=first Welsh )title\b)"), "Cymraeg "),
     ("Welsh name", re.compile(r"\b(the|The|its|Its|their|his|her|a|own|old|modern) Welsh name\b(?!s)"), r"\1 Cymraeg name"),
     ("Welsh name for", re.compile(r"\bWelsh names? for\b"), lambda m: m.group(0).replace("Welsh", "Cymraeg")),
     ("Welsh for", re.compile(r"\b(is|was|are|were|the|The|in|means|meaning|’s|old|Old|modern|plain|simply|just|literally) Welsh for\b"), r"\1 Cymraeg for"),
@@ -95,10 +96,16 @@ RULES = [   # (name, pattern, replacement); order matters
     ("the Welsh = the text (2)", re.compile(r"\b([Tt])he Welsh(?= (?:of (?:each|every) (?:poem|song|text|line|verse|stanza|englyn|charm|cure|remedy)"
                                             r"|on (?:this|these|that) pages?\b|of the (?:lawbook|(?:later|earlier|old|first|second|two|three|four|five|six) (?:\w+ )?(?:songs?|poems?|books?|texts?|lawbooks?|manuscripts?))"
                                             r"|with [^.;:]{0,40}?translation))"), r"\1he Cymraeg text"),
+    # ...and with a verb in the singular, or named by its poems and printer (outside audit, 22 Dec 2026, F013): "The Welsh opens
+    # Turpin's book", "the Welsh of all four poems", "the Welsh as Skene printed it" are the text; the people take a plural verb
+    ("the Welsh opens = the text", re.compile(r"\b([Tt])he Welsh(?= (?:(?:then |also |only |itself )?(?:adds|opens|begins|closes|ends|tells|says|gives|calls|keeps|lets|finds|explains|introduces|"
+                                              r"reads|puts|spells|shows|speaks|describes)\b"
+                                              r"|of (?:both|all (?:two|three|four|five|six|seven|eight|these|those|the)|most of (?:these|the)|each|every(?! part)|the (?:\w+ )?(?:awdl|cywydd|psalms?|hymns?|poems?|songs?|sections?|passages?|lines?))\b"
+                                              r"|as (?:\w+ |the books |the book )?print(?:s|ed)?\b|printed by\b))"), r"\1he Cymraeg text"),
     # the language, not the people (outside audit, 21 Dec 2026, D14): "hear the Welsh of a thousand years ago", "learn the Welsh of the Middle Ages"
     ("hear the Welsh", re.compile(r"\b(hear|hearing|learn|learning|study|studying|speak|speaking|understand|scraped away) the Welsh(?= of\b|\s*[.,;:!?)]|\s*$)"), r"\1 the Cymraeg"),
     # the people
-    ("the Welsh (people)", re.compile(r"(?<!edited )(?<!translated )(?<!printed )(?<!read )(?<!copied )\b([Tt])he Welsh(?!-)" + PEOPLE_NEXT), r"\1he Cymry"),
+    ("the Welsh (people)", re.compile(r"(?<!edited )(?<!translated )(?<!printed )(?<!read )(?<!copied )\b([Tt])he Welsh(?!-)(?! under-\d)" + PEOPLE_NEXT), r"\1he Cymry"),
     ("Welshmen", re.compile(r"\b(?<!The )(?<!’)Welshmen\b"), "Cymry"),
     ("Welshman", re.compile(r"\b(?<!The )(?<!’)Welshman\b"), "Cymro"),
     ("Welshwoman", re.compile(r"\b(?<!The )Welshwoman\b"), "Cymraes"),
@@ -116,7 +123,7 @@ COMPOUNDS = {}
 # printed titles of books named in running text, kept word for word (outside audit, 16 Dec 2026, M06)
 # "Wales and the Welsh" is the phrase people search for: the long read on the Cymry keeps it in its heading and text
 # (story-the-cymry.html, Ifan 20 Dec 2026); the longer title must stay first
-KEEP_TITLES = ["Wales and the Welsh in the Middle Ages", "Wales and the Welsh", "The Teaching of Welsh", "The Welsh in their History"]
+KEEP_TITLES = ["No Ordinary Convict: A Welshman called Rebecca", "Wales and the Welsh in the Middle Ages", "Wales and the Welsh", "The Teaching of Welsh", "The Welsh in their History"]
 
 
 def _put_titles(t):

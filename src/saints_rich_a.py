@@ -111,7 +111,7 @@ CITES["s3-llandeilo-gospels"] = dict(
           "price of a good horse, a gift recorded in the book by a Llandeilo scribe in the mid ninth century; it has been "
           "at Lichfield since the late tenth century; a digital copy was made with the British Library in a project launched "
           "at Llandeilo on St Teilo’s Day, 9 February 2004.",
-          "Llyfr efengylau o’r wythfed ganrif, a ddyddiwyd gan Peter Lord i tua 730, a fu am ryw ddau can mlynedd o ddechrau’r "
+          "Llyfr efengylau o’r wythfed ganrif, a ddyddiwyd gan Peter Lord i tua 730, a fu am ryw ddau gan mlynedd o ddechrau’r "
           "nawfed ganrif yn eiddo i gymuned Teilo yn Llandeilo Fawr; fe’i rhoddwyd i’r eglwys gan Gelli, a’i prynodd am bris "
           "ceffyl da, rhodd a gofnodwyd yn y llyfr gan ysgrifydd o Landeilo ganol y nawfed ganrif; bu yn Lichfield ers diwedd "
           "y ddegfed ganrif; gwnaed copi digidol gyda’r Llyfrgell Brydeinig mewn prosiect a lansiwyd yn Llandeilo ar Ddydd "
@@ -208,7 +208,7 @@ ADD["ystrad-tywi"] = dict(
     ],
     cy=[
         "## Llyfr efengylau a brynwyd am geffyl",
-        "Llyfr o’r wythfed ganrif yw Efengylau Teilo, a ddyddiwyd gan yr hanesydd celf Peter Lord i tua 730. Prynodd Cymro o’r enw Gelli ef am bris ceffyl da a’i roi i eglwys Teilo, ac yn y nawfed ganrif ysgrifennodd ysgrifydd o Landeilo hanes y rhodd yn y llyfr ei hun. Arhosodd yn Llandeilo Fawr am ryw ddau can mlynedd, a bu yn Lichfield ers diwedd y ddegfed ganrif. Ar Ddydd Gŵyl Teilo 2004 lansiwyd prosiect yn Llandeilo i greu copi digidol y gall ymwelwyr droi ei dudalennau.[[cite:s3-llandeilo-gospels]]",
+        "Llyfr o’r wythfed ganrif yw Efengylau Teilo, a ddyddiwyd gan yr hanesydd celf Peter Lord i tua 730. Prynodd Cymro o’r enw Gelli ef am bris ceffyl da a’i roi i eglwys Teilo, ac yn y nawfed ganrif ysgrifennodd ysgrifydd o Landeilo hanes y rhodd yn y llyfr ei hun. Arhosodd yn Llandeilo Fawr am ryw ddau gan mlynedd, a bu yn Lichfield ers diwedd y ddegfed ganrif. Ar Ddydd Gŵyl Teilo 2004 lansiwyd prosiect yn Llandeilo i greu copi digidol y gall ymwelwyr droi ei dudalennau.[[cite:s3-llandeilo-gospels]]",
         "## Ffair ac abaty",
         "Mynwent Teilo oedd calon y dref. Cynhaliwyd Ffair Teilo, a ganiatawyd gyntaf yn 1290, yno bob blwyddyn hyd ganol yr ugeinfed ganrif.[[cite:s3-llandeilo-ca]]",
         "Ger ei lys yn Ninefwr, sefydlodd yr Arglwydd Rhys dŷ canoniaid yn Nhalyllychau. Cymry oedd y brodyr, ac yn 1215 dewiswyd eu habad, Iorwerth, yn Esgob Tyddewi.[[cite:s3-lloyd2-talley]]",

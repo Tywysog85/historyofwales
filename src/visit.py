@@ -245,7 +245,7 @@ VISIT = {
     "botanic": V(("the National Botanic Garden of Wales", "Gardd Fotaneg Genedlaethol Cymru"), "", "", "ticket"),
     # ---------- the other places on the map ----------
     "pontnewydd": V("private", "", "", "outside", note=("The cave is not open to visitors.", "Nid yw’r ogof ar agor i ymwelwyr.")),
-    "paviland": V("land", "", "", "open", note=("Reached only at low tide over rough rocks below the Gower cliffs: check the tide times and take great care.", "Dim ond ar drai y gellir ei chyrraedd, dros greigiau garw dan glogwyni Gŵyr: gwiriwch amser y llanw a byddwch yn ofalus iawn.")),
+    "paviland": V("land", "", "", "open", note=("The approach involves a steep scramble over rocks at a very low tide. Cadw advises against direct public access to the cave.", "Rhaid dringo dros greigiau serth i gyrraedd yr ogof, a hynny pan fo’r llanw’n isel iawn. Mae Cadw yn cynghori’r cyhoedd i beidio â mynd at yr ogof.")),
     "orme": V(("Great Orme Mines", "Mwyngloddiau’r Gogarth"), "https://www.greatormemines.info/", "LL30 2XG", "ticket", note=("The mines are on the Great Orme above Llandudno; the tramway stops nearby. They close for the winter except a few December weekends, last entry 3:30 PM: check the opening dates on the mines’ own page.", "Mae’r mwyngloddiau ar y Gogarth uwchben Llandudno; mae’r dramffordd yn aros gerllaw. Maen nhw’n cau dros y gaeaf ac eithrio ambell benwythnos ym mis Rhagfyr, mynediad olaf 3:30 y prynhawn: gwelwch y dyddiadau agor ar dudalen y mwyngloddiau eu hunain.")),
     "stdavids": V(("St Davids Cathedral", "Eglwys Gadeiriol Tyddewi"), "https://stdavidscathedral.org.uk/visit-us", "", "church",
                   also=[("cadw", CADW + "st-davids-bishops-palace", "the Bishop’s Palace next door (paid)", "Llys yr Esgob drws nesaf (tâl)")]),
@@ -412,6 +412,11 @@ VISIT = {
                          note=("On the west side of Quay Hill inside Tenby’s old town, facing down Bridge Street, a short walk from the harbour, the castle headland and Tenby Museum; the National Trust cares for the house, so check its page for the season before you go.", "Ar ochr orllewinol Quay Hill yn hen dref Dinbych-y-pysgod, yn wynebu i lawr Bridge Street, dafliad carreg o’r harbwr, pentir y castell ac Amgueddfa Dinbych-y-pysgod; mae’r Ymddiriedolaeth Genedlaethol yn gofalu am y tŷ, felly gwiriwch ei thudalen am y tymor cyn mynd.")),
     "llanerchaeron": V("nt", NT + "llanerchaeron", "", "ticket",
                          note=("In the Aeron valley about 2 miles south-east of Aberaeron, reached off the A482; the National Trust cares for the house, the service court, the walled garden and the home farm. Check the official page for the season before you go.", "Yn nyffryn Aeron tua 2 filltir i’r de-ddwyrain o Aberaeron, oddi ar yr A482; mae’r Ymddiriedolaeth Genedlaethol yn gofalu am y tŷ, y cwrt gwasanaeth, yr ardd furiog a’r fferm. Gwiriwch y dudalen swyddogol am y tymor cyn mynd.")),
+    # day 14 (23 December 2026), from the Coflein and Cadw records in _research/day14/
+    "nanteos": V("private", "", "", "check",
+                 note=("At the end of a long private drive that leads north-east from the B4340 near Rhydyfelin, about 3 miles south-east of Aberystwyth. The house is privately owned, so check with the owners before you go.", "Ar ben dreif breifat hir sy’n arwain i’r gogledd-ddwyrain o’r B4340 ger Rhydyfelin, tua 3 milltir i’r de-ddwyrain o Aberystwyth. Mae’r tŷ mewn perchnogaeth breifat, felly gwiriwch gyda’r perchnogion cyn mynd.")),
+    "aberglasney": V(("the Aberglasney Restoration Trust", "Ymddiriedolaeth Adfer Aberglasne"), "https://aberglasney.org/", "", "ticket",
+                     note=("A few hundred yards west of Llangathen church, on the minor road between Llangathen and the A40 at Broad Oak, about 3½ miles west of Llandeilo. Check the official page for the season before you go.", "Ychydig gannoedd o lathenni i’r gorllewin o eglwys Llangathen, ar y ffordd fach rhwng Llangathen a’r A40 yn Broad Oak, tua 3½ milltir i’r gorllewin o Landeilo. Gwiriwch y dudalen swyddogol am y tymor cyn mynd.")),
 }
 
 import ages12 as _A12  # the places of the Age of Revival (src/ages12.py)

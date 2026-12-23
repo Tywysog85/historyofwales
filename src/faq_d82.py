@@ -324,7 +324,7 @@ FAQ = {
         ('Who descended from Dafydd Gam?',
          'Through his daughter Gwladys he was the forefather of the Herberts, Earls of Pembroke, and his sons’ line, the Games, led his county for two and a half centuries. Sir Walter Raleigh, writing two hundred years after Agincourt, compared him to Hannibal.',
          'Pwy a ddisgynnodd o Ddafydd Gam?',
-         'Drwy ei ferch Gwladys roedd yn gyndad i’r Herbertiaid, Ieirll Penfro, ac arweiniodd llinach ei feibion, y Gamiaid, ei sir am ddwy ganrif a hanner. Cymharodd Syr Walter Raleigh, yn ysgrifennu ddau can mlynedd wedi Agincourt, ef â Hannibal.'),
+         'Drwy ei ferch Gwladys roedd yn gyndad i’r Herbertiaid, Ieirll Penfro, ac arweiniodd llinach ei feibion, y Gamiaid, ei sir am ddwy ganrif a hanner. Cymharodd Syr Walter Raleigh, yn ysgrifennu ddau gan mlynedd wedi Agincourt, ef â Hannibal.'),
     ],
     'person-david-edward-hughes.html': [
         ('Who was David Edward Hughes?',

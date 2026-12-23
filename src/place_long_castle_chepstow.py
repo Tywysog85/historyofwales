@@ -439,6 +439,7 @@ LONG["chepstow"] = dict(
         "-> event-normans-at-chepstow.html | Normans at Chepstow, 1067: fitz Osbern and the kingdom of Gwent",
         "-> event-the-siege-of-chepstow.html | The siege of Chepstow, 1648",
         "-> battle-st-fagans.html | St Fagans, 1648",
+        "-> story-william-marshal-and-his-five-sons.html | William Marshal and his five sons",
         "-> person-jasper-tudor.html | Jasper Tudor",
     ],
     cy=[
@@ -506,6 +507,7 @@ LONG["chepstow"] = dict(
         "-> event-normans-at-chepstow.html | Y Normaniaid yng Nghas-gwent, 1067: fitz Osbern a theyrnas Gwent",
         "-> event-the-siege-of-chepstow.html | Gwarchae Cas-gwent, 1648",
         "-> battle-st-fagans.html | Sain Ffagan, 1648",
+        "-> story-william-marshal-and-his-five-sons.html | William Marshal a’i bum mab",
         "-> person-jasper-tudor.html | Siasbar Tudur",
     ],
 )

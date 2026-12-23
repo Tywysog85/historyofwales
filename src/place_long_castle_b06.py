@@ -870,7 +870,7 @@ LONG["swansea-castle"] = dict(
         "-> event-the-first-copper-works-at-swansea.html | The first copper works at Swansea",
     ],
     cy=[
-        "Yng nghanol Abertawe, rhwng siopau Sgwâr y Castell a’r ffordd brysur i lawr at y Strand, saif muriau hen gastell, a rhes o fwâu gosgeiddig ar eu pen. Mae’n hawdd cerdded heibio iddynt. Ac eto bu hon yn gaer o bwys mawr, ar ben clogwyn uwchben afon Tawe, yn gwarchod harbwr a’r brif ffordd ar hyd de Cymru.[[cite:g4a-cadw-swansea,cb06-cadw-sam-swansea]] Am ddau can mlynedd bu ymladd drosto dro ar ôl tro gan dywysogion Deheubarth a Gwynedd, a’i enw Cymraeg, Abertawe, aber afon Tawe, yw enw’r ddinas o hyd.[[cite:cb06-gir-swansea]]",
+        "Yng nghanol Abertawe, rhwng siopau Sgwâr y Castell a’r ffordd brysur i lawr at y Strand, saif muriau hen gastell, a rhes o fwâu gosgeiddig ar eu pen. Mae’n hawdd cerdded heibio iddynt. Ac eto bu hon yn gaer o bwys mawr, ar ben clogwyn uwchben afon Tawe, yn gwarchod harbwr a’r brif ffordd ar hyd de Cymru.[[cite:g4a-cadw-swansea,cb06-cadw-sam-swansea]] Am ddau gan mlynedd bu ymladd drosto dro ar ôl tro gan dywysogion Deheubarth a Gwynedd, a’i enw Cymraeg, Abertawe, aber afon Tawe, yw enw’r ddinas o hyd.[[cite:cb06-gir-swansea]]",
         "|| Saif | Yng nghanol Abertawe, ar hen lan orllewinol afon Tawe[[cite:cb06-cadw-lb-swansea]]",
         "|| Sefydlwyd | Tua 1106, gan Henry de Beaumont, Iarll Warwick[[cite:cb06-cadw-sam-swansea]]",
         "|| Yr hyn sydd ar ôl | Y ‘Castell Newydd’ o ddiwedd y 13eg a dechrau’r 14eg ganrif[[cite:cb06-cadw-sam-swansea]]",
@@ -921,7 +921,7 @@ LONG["swansea-castle"] = dict(
         "Gwelodd swyddfeydd papur newydd safle’r castell gamau cyntaf mab enwocaf Abertawe yn ddiweddarach. Cofnoda Cadw i Dylan Thomas ifanc weithio yno’n ohebydd.[[cite:g4a-cadw-swansea]]",
         "-> person-dylan-thomas.html | Dylan Thomas",
         "## Castell Abertawe heddiw",
-        "Mae adeiladau’r papur newydd wedi mynd, ac mae’r castell yn sefyll yn agored i’r awyr eto wrth Sgwâr y Castell, yng ngofal Cadw. Gall ymwelwyr ei weld o’r sgwâr a’i erddi, ond nid dringo arno.[[cite:g4a-cadw-swansea]] Ceidw Cadw yr olion yn adeilad rhestredig Gradd I ac yn heneb gofrestredig, a than y strydoedd o’u hamgylch mae ffosydd a muriau’r cestyll hŷn yn dal ynghudd.[[cite:cb06-cadw-lb-swansea,cb06-cadw-sam-oldcastle]] Adfail bach yw bellach, ond bu’n allwedd Gŵyr am ddau can mlynedd, ac o’i gwmpas tyfodd dinas Abertawe.",
+        "Mae adeiladau’r papur newydd wedi mynd, ac mae’r castell yn sefyll yn agored i’r awyr eto wrth Sgwâr y Castell, yng ngofal Cadw. Gall ymwelwyr ei weld o’r sgwâr a’i erddi, ond nid dringo arno.[[cite:g4a-cadw-swansea]] Ceidw Cadw yr olion yn adeilad rhestredig Gradd I ac yn heneb gofrestredig, a than y strydoedd o’u hamgylch mae ffosydd a muriau’r cestyll hŷn yn dal ynghudd.[[cite:cb06-cadw-lb-swansea,cb06-cadw-sam-oldcastle]] Adfail bach yw bellach, ond bu’n allwedd Gŵyr am ddau gan mlynedd, ac o’i gwmpas tyfodd dinas Abertawe.",
         "## Rhagor i’w ddarllen",
         "-> town-swansea.html | Abertawe",
         "-> event-the-swansea-blitz.html | Blitz Abertawe",

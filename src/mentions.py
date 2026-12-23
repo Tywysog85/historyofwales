@@ -11,6 +11,7 @@ must be two words or more, or one word of six letters or more, so short words th
 import html as _html
 import re
 
+_REC = {"en": {}, "cy": {}}   # page -> its record, for the names checked by hand
 _NAMES = {}   # "en" / "cy" -> (compiled regex, {name: (href, en, cy, kind)})
 SKIP_ONE_WORD = {"Britain", "Wales", "England", "Ireland", "Scotland", "London", "Europe", "Cymru", "Lloegr", "Prydain", "Iwerddon", "Rhufain",
                  "Rome", "France", "America", "Albion", "Normandy", "Brittany", "Valley", "Nelson", "Camber", "Montgomery", "Holywell", "Knighton", "Llydaw", "Llundain", "Gwynedd", "Powys", "Morgannwg", "Gwent", "Dyfed"}
@@ -31,17 +32,67 @@ GENERIC = {"town-bridgend.html": r"Ogmore|Ogwr|Glamorgan|Morgannwg|Coity|Coety|P
            # Castell Coch above Ystradfellte (Fforest Fawr) is not Burges's castle at Tongwynlais (fact-check n14-02)
            "place-castell-coch.html": r"Tongwynlais|Burges|Bute|Taff's Well|Taff’s Well|Ffynnon Taf",
            # whole-site audit, 16 Dec 2026, H04: Bethesda chapels are all over Wales: link the quarry town only in its own story
+           # "John Jones" is Tegid only where his bardic name is; the doctor of Myddfai, the farmer of Soar-y-mynydd and Shoni are others (22 Dec 2026, F009)
+           "person-tegid.html": r"Tegid|Ioan Tegid",
+           "place-coetan-arthur-st-davids-head.html": r"St David[’']?s?[’']? Head|Penmaen Dewi|Penmaendewi",   # Llŷn has a Coetan Arthur too
            "town-bethesda.html": r"Ogwen|Penrhyn|Llandygai|Llandegai|Bangor|Caernarfon|Arfon|quarry|quarrymen|chwarel|chwarelwyr",}
 # ...and towns not to link when the story is plainly about their namesake (whole-site audit, 16 Dec 2026, H04): Llanelli
 # (Llanelly) parish by Gilwern in Breconshire; Clydach by Gilwern or Clydach Vale in the Rhondda, not Clydach on the Tawe
 NOT_IF = {"town-llanelli.html": r"Gilwern|Llanelly|Clydach Gorge|Ceunant Clydach",
           # John Jones the astronomer is not John Jones, Shoni Sguborfawr of the Rebecca Riots (story-shoni-and-dai.html, 22 Dec 2026)
           "person-john-jones-seryddwr.html": r"Sguborfawr|Rebecca|Beca",
+          # Edward Thomas the Corris Railway man is not the poet, and Ieuan Evans the schools adviser is not the rugby wing (outside audit, 22 Dec 2026, F009/F010)
+          "person-edward-thomas.html": r"Corris Railway|Rheilffordd Corris",
+          "person-ieuan-evans.html": r"Deiniol Williams",
           # Steve Jones the geneticist is not Steve Jones the marathon runner (person-steve-jones-runner.html, 22 Dec 2026)
           "person-steve-jones.html": r"[Mm]arathon|[Aa]thlet|Nos Galan|[Rr]unner|[Rr]hedwr|[Rr]as ",
           # Sulien the Corwen saint is not Bishop Sulien of Llanbadarn, Rhygyfarch's father (17 Dec 2026)
           "person-sulien-sant.html": r"Llanbadarn|Rhygyfarch|[Bb]ishop Sulien|[Ee]sgob Sulien|St Davids|Tyddewi",
+          # Robert Owen the copperman who died at Guayacán in 1856 is not Robert Owen of Newtown (story-welsh-copper-chile.html, 23 Dec 2026)
+          "person-robert-owen.html": r"Robert Owen, (a copperman|gŵr copr)",
           "town-clydach.html": r"Gilwern|Llanelly|Brynmawr|Gelli-felen|Clydach Gorge|Ceunant Clydach|Clydach Ironworks|Gwaith Haearn Clydach|Rhondda|Tonypandy|Blaenclydach|Clydach Vale|Cwm Clydach"}
+# ...and a name that is only part of another one where it stands (outside audit, 22 Dec 2026, F009): the Ceiriog of the Ceiriog
+# valley, Glyn Ceiriog, Eos Ceiriog (Huw Morys) and Telynor Ceiriog is not the poet John Ceiriog Hughes
+NOT_AFTER = {"person-ceiriog.html": r"(?:\b(?:[Tt]he|[GgNn]*[Ll]yn|[DdNn]+[yh]*ffryn|Eos|Telynor|Harpist of|[Aa]fon|[Rr]iver|[Cc]wm|[Nn]ghwm|[Gg]wm))\s+$",
+             # Trahaearn ap Caradog, and the forts and towns called Caer Caradog, are not King Caradog (23 Dec 2026)
+             "person-caratacus.html": r"\b(?:ap|ab|[CG]aer|Nghaer|Chaer)\s+$"}
+# Names in one story checked against its own text (same audit): story -> {page the bare name would open: the right page, or None
+# for plain text}. The William Salesbury of Rug who held Denbigh Castle is not the translator of 1567, and so on.
+STORY = {
+    "story-elizabethan-pembrokeshire.html": {"person-john-penry.html": None},   # a Haverfordwest juror of 1559, not the preacher
+    "story-rhosnesni-hoard.html": {"town-bangor.html": None},   # Bangor-on-Dee
+    "story-civil-war-north-wales.html": {"person-william-salesbury.html": None, "person-robert-ap-gwilym-ddu.html": None},
+    "story-llyfr-silin.html": {"person-william-salesbury.html": None},
+    "story-war-in-the-valleys.html": {"person-william-salesbury.html": None},
+    "story-old-churches.html": {"person-william-salesbury.html": None},
+    "story-shoni-and-dai.html": {"person-david-davies-llandinam.html": None, "person-tegid.html": None},
+    "story-rebecca-riots.html": {"person-david-davies-llandinam.html": None, "person-tegid.html": None, "person-john-hughes-yuzovka.html": None},
+    "story-pontypool-folly.html": {"person-john-evans-waunfawr.html": None},   # the topographical writer
+    "story-first-welsh-town-charters.html": {"person-cynfelyn.html": None},
+    "story-gilwern-llanelly-hill.html": {"person-lewis-jones-patagonia.html": None},   # the blacksmith
+    "story-glyndwr-war.html": {"person-david-davies-llandinam.html": "person-lord-davies-llandinam.html"},   # who bought the Parliament House in 1906
+    "story-llandovery-college.html": {"person-david-jones-artist.html": "person-david-jones-llandovery.html"},
+    # Cymraeg "Caradog" is King Caradog only in his own story (23 Dec 2026): these are Caradog of Llancarfan, Caradog
+    # Freichfras, Caradog ab Iestyn, a king of Gwent, a prince of Powys, and the choir leader of the Crystal Palace
+    "story-ab-ithel-old-records.html": {"person-caratacus.html": None},
+    "story-bruts.html": {"person-caratacus.html": None},
+    "story-william-probert-ancient-laws.html": {"person-caratacus.html": None},
+    "story-lords-of-afan.html": {"person-caratacus.html": None},
+    "story-book-of-llandaff.html": {"person-caratacus.html": None},
+    "story-morgan-saxon-wars.html": {"person-caratacus.html": None},
+    "story-fferreg.html": {"person-caratacus.html": None},
+    "story-welsh-art-of-war.html": {"person-caratacus.html": None},   # Caradog ap Gruffudd at Mynydd Carn
+    "story-bulkeley-papers-baron-hill.html": {"person-william-jones.html": None},   # a servant in the wage list of 1706
+    "story-male-voice-choirs.html": {"person-caratacus.html": "person-caradog-griffith-rhys-jones.html"},
+    "story-celts.html": {"person-william-jones.html": None},   # Edward Lhuyd's helper, not the mathematician
+    "story-black-ox-bank.html": {"person-david-jones-artist.html": "person-david-jones-llandovery.html"},
+    "story-vairdre-book-george-owen.html": {"place-newport-castle-gwent.html": "place-newport-castle-pembrokeshire.html"},   # Newport in Cemais
+}
+# other names the stories use for a page (its title there is longer, or it is a bardic name)
+ALSO = {"Coetan Arthur": "place-coetan-arthur-st-davids-head.html", "Eos Ceiriog": "person-huw-morys.html",
+        "Carreg Coetan Arthur": "place-carreg-coetan-arthur-chambered-tomb.html", "Charreg Coetan Arthur": "place-carreg-coetan-arthur-chambered-tomb.html"}
+# one paragraph of a story: (story, name) -> (words the paragraph must hold, the right page)
+PARA = {("story-iolo.html", "Taliesin"): (r"\b1848\b", "person-taliesin-ab-iolo.html")}
 _ART = [""]
 # A calling named beside a shared name must match the person's own page: "the photographer John Thomas" is not the
 # harpist Pencerdd Gwalia, "the Reverend Robert Williams" is not the farmer-poet Robert ap Gwilym Ddu.
@@ -103,9 +154,14 @@ def setup(index, pages):
                 LIFE[x["u"]] = _life(x.get("y"))
                 b = x.get("b") or ""
                 BLURB[x["u"]] = (" ".join(b) if isinstance(b, list) else str(b)).lower()
+        for n, d in ALSO.items():
+            rec = next((r for r in names.values() if r[0] == d), None)
+            if rec:
+                names.setdefault(n, rec)
         alts = sorted(names, key=len, reverse=True)
         rx = re.compile(r"(?<![\w’'-])(" + "|".join(re.escape(a) for a in alts) + r")(?![\w-]|[’']r\b)") if alts else None
         _NAMES[lang] = (rx, names)
+        _REC[lang] = {r[0]: r for r in names.values()}
 
 
 _TAG = re.compile(r"(<[^>]+>)")
@@ -142,8 +198,30 @@ def _link_block(text, lang, own, seen):
 
 
 def _sub(part, lang, own, seen, rx, names, ctx=""):
+    seen_fixed = seen.setdefault("_fixed", set())
+
+    def link(m, h):
+        """A link to the page a checker chose for this name in this story."""
+        if (own, m.group(1)) in seen_fixed:
+            return m.group(0)
+        seen_fixed.add((own, m.group(1)))
+        if h != own and h in _REC[lang]:
+            seen[h] = _REC[lang][h]
+            return f'<a class="mention" href="{h}">{m.group(1)}</a>'
+        return m.group(0)
+
     def one(m):
         h = names[m.group(1)][0]
+        para = PARA.get((own, m.group(1)))
+        if para and re.search(para[0], ctx):
+            return link(m, para[1])
+        if h in STORY.get(own, {}):
+            to = STORY[own][h]
+            if not to:
+                return m.group(0)
+            return link(m, to)
+        if h in NOT_AFTER and re.search(NOT_AFTER[h], m.string[max(0, m.start() - 24):m.start()]):
+            return m.group(0)
         # never link a name that is only the start of a longer one: "Clydach" in "Clydach Vale" is another place
         if re.match(r"\s+[A-Z][a-zâêîôûŵŷ]|\s+(ab|ap|fab|ferch|verch)\s", m.string[m.end():m.end() + 8]) or h == own or h in seen:   # "Taliesin ab Iolo" is not Taliesin
             return m.group(0)
@@ -274,7 +352,7 @@ def add(name, text, bi):
         at = end
     out.append(text[at:])
     text = "".join(out)
-    found = list(seen["en"].items())[:14]
+    found = [kv for kv in seen["en"].items() if kv[0] != "_fixed"][:14]
     if len(found) < 2:
         return text
     order = {"person": 0, "town": 1, "place": 2}
