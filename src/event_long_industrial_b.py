@@ -542,7 +542,7 @@ LONG["The Education Act"] = dict(
         "Fees were still paid, though a board could pay them for poor children, even at a church school, and the church schools carried on beside the new board schools.[[cite:g33-act-1870,g33-parl-1902]]",
         "!! chepstow",
         "## School for every child",
-        "The 1870 Act allowed school boards to make local attendance by-laws, and the 1880 Act made attendance compulsory across England and Wales for children aged five to ten. By the 1890s more than 2,500 school boards had been formed in England and Wales, and they lasted until the Education Act of 1902 abolished them.[[cite:g21-bbc-intermediate,g33-parl-1902]]",
+        "The 1870 Act allowed school boards to make local attendance by-laws, and the 1880 Act made attendance compulsory across England and Wales for children aged five to ten. The school boards lasted until the Education Act of 1902 abolished them.[[cite:g21-bbc-intermediate,g33-parl-1902]]",
     ],
     cy=[
         "Ar 9 Awst 1870 cafodd y Ddeddf Addysg Elfennol gydsyniad brenhinol. Sefydlodd fyrddau ysgol, wedi’u hethol gan y trethdalwyr, lle bynnag nad oedd digon o leoedd ysgol.[[cite:g33-act-1870,g33-parl-1902]]",
@@ -557,7 +557,7 @@ LONG["The Education Act"] = dict(
         "Roedd ffioedd i’w talu o hyd, er y gallai bwrdd eu talu dros blant tlawd, hyd yn oed mewn ysgol eglwys, ac aeth ysgolion yr eglwys yn eu blaen ochr yn ochr ag ysgolion newydd y bwrdd.[[cite:g33-act-1870,g33-parl-1902]]",
         "!! chepstow",
         "## Ysgol i bob plentyn",
-        "Caniataodd Deddf 1870 i fyrddau ysgol wneud is-ddeddfau presenoldeb lleol, a gwnaeth Deddf 1880 bresenoldeb yn orfodol ledled Cymru a Lloegr i blant rhwng pump a deg oed. Erbyn y 1890au roedd dros 2,500 o fyrddau ysgol wedi’u ffurfio yng Nghymru a Lloegr, a pharhaon nhw nes i Ddeddf Addysg 1902 eu diddymu.[[cite:g21-bbc-intermediate,g33-parl-1902]]",
+        "Caniataodd Deddf 1870 i fyrddau ysgol wneud is-ddeddfau presenoldeb lleol, a gwnaeth Deddf 1880 bresenoldeb yn orfodol ledled Cymru a Lloegr i blant rhwng pump a deg oed. Parhaodd y byrddau ysgol nes i Ddeddf Addysg 1902 eu diddymu.[[cite:g21-bbc-intermediate,g33-parl-1902]]",
     ],
     refs=[JOHNES_NOT, ENCYC, JOHN_DAVIES],
 )
@@ -873,10 +873,6 @@ LONG["The Welsh Rugby Union"] = dict(
         "## Richard Mullock of Newport",
         "Richard Mullock of Newport, a founder of the Newport Athletic Club, had chosen the first Welsh team to play England, and he became the union’s first honorary secretary and treasurer.[[cite:g21-wru-about]]",
         "!! castle",
-        "## The first international",
-        "That match was played at Blackheath on 19 February 1881, against an England side that had been playing internationals for ten years, and Wales were well beaten.[[cite:g21-wru-about]]",
-        "## The game of a nation",
-        "Today the union’s home is the Millennium Stadium in Cardiff, built on the old Arms Park for the 1999 World Cup, with a seat for each of its 74,500 spectators.[[cite:g21-wru-about,g17-bbc-principality]]",
     ],
     cy=[
         "Ar 12 Mawrth 1881 cyfarfu un ar ddeg o glybiau yng Ngwesty’r Castell yng Nghastell-nedd a sefydlu’r Welsh Rugby Football Union, Undeb Rygbi Cymru heddiw.[[cite:g21-wru-about,g08-castlehotel-wru]]",
@@ -887,10 +883,6 @@ LONG["The Welsh Rugby Union"] = dict(
         "## Richard Mullock o Gasnewydd",
         "Richard Mullock o Gasnewydd, un o sylfaenwyr Clwb Athletau Casnewydd, a ddewisodd y tîm cyntaf o Gymru i chwarae yn erbyn Lloegr, a daeth yn ysgrifennydd a thrysorydd mygedol cyntaf yr undeb.[[cite:g21-wru-about]]",
         "!! castle",
-        "## Y gêm ryngwladol gyntaf",
-        "Chwaraewyd y gêm honno yn Blackheath ar 19 Chwefror 1881, yn erbyn tîm o Loegr a fu’n chwarae gemau rhyngwladol ers deng mlynedd, a chafodd Cymru gweir.[[cite:g21-wru-about]]",
-        "## Gêm y genedl",
-        "Heddiw cartref yr undeb yw Stadiwm y Mileniwm yng Nghaerdydd, a godwyd ar hen Barc yr Arfau ar gyfer Cwpan y Byd 1999, gyda sedd i bob un o’i 74,500 o wylwyr.[[cite:g21-wru-about,g17-bbc-principality]]",
     ],
     refs=[FIELDS_OF_PRAISE, ENCYC],
 )

@@ -427,6 +427,7 @@ LONG["hendre-waelod-and-llety-r-filiast"] = _page([
      "Wrth aber Conwy nid y castell na muriau’r dref yw adeiladau hynaf y wlad, ond dau fedd carreg. Wrth yr afon islaw Glan Conwy, mae maen capan mawr gogwyddog Hendre Waelod yn dal i orffwys ar ei bum maen unionsyth isel, â’i ddau faen tal y tu ôl iddo, yr Allor Moloch a fesurodd Robert Williams ac y daeth hynafiaethwyr Cymru i’w gweld yn 1882. Ar y Gogarth, mae Llety’r Filiast yn dal i gynnal rhan o’i faen capan yn erbyn y graig, ymhlith siafftiau’r mwynwyr copr a ddaeth ar ôl ei adeiladwyr. Rhyngddynt mae’r afon, y Creuddyn a dros bum mil o flynyddoedd o hanes y Cymry a’r Brythoniaid o’u blaen, ac mae’r ddau fedd wedi’u gwarchod i bawb a ddaw ar eu holau.[[cite:m10-cadw-hendre,m10-cadw-llety,m10-rw-moloch,m10-ac1882]]"),
     ("-> place-maen-y-bardd-and-the-stones-of-tal-y-fan.html | Maen y Bardd and the Stone Circles of Tal y Fan",
      "-> place-maen-y-bardd-and-the-stones-of-tal-y-fan.html | Maen y Bardd a Chylchoedd Cerrig Tal y Fan"),
+    ("-> place-hwylfar-ceirw-and-the-great-orme.html | Hwylfa’r Ceirw on the Great Orme", "-> place-hwylfar-ceirw-and-the-great-orme.html | Hwylfa’r Ceirw ar y Gogarth"),
     ("-> place-orme.html | Great Orme Mines",
      "-> place-orme.html | Mwyngloddiau’r Gogarth"),
     ("-> event-copper-from-the-great-orme.html | Copper from the Great Orme",

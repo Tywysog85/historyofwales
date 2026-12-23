@@ -27,11 +27,11 @@ def _w(en, cy, h=("Who it was for", "I bwy y canwyd hi")):
 
 _SONS_EN = ("Owain Goch, Llywelyn and Dafydd were sons of Gruffudd ap Llywelyn and grandsons of Llywelyn the Great. Llywelyn "
             "became prince of Wales; Owain, the eldest, was held at Dolbadarn for more than twenty years, freed in 1277, and died "
-            "about 1282; Llywelyn was killed near Cilmeri on 11 December 1282; and Dafydd, who led the Welsh after him, was taken "
+            "about 1282; Llywelyn was betrayed and killed near Cilmeri, by Builth, on 11 December 1282; and Dafydd, who led the Welsh after him, was taken "
             "in June 1283 and put to death by Edward I at Shrewsbury that October.")
 _SONS_CY = ("Roedd Owain Goch, Llywelyn a Dafydd yn feibion i Ruffudd ap Llywelyn ac yn wyrion i Lywelyn Fawr. Daeth Llywelyn yn "
             "dywysog Cymru; cadwyd Owain, yr hynaf, yn Nolbadarn am fwy nag ugain mlynedd, fe’i rhyddhawyd yn 1277, a bu farw tua "
-            "1282; lladdwyd Llywelyn ger Cilmeri ar 11 Rhagfyr 1282; a daliwyd Dafydd, a arweiniodd y Cymry ar ei ôl, ym mis "
+            "1282; bradychwyd Llywelyn a’i ladd ger Cilmeri, wrth Lanfair-ym-Muallt, ar 11 Rhagfyr 1282; a daliwyd Dafydd, a arweiniodd y Cymry ar ei ôl, ym mis "
             "Mehefin 1283, ac fe’i rhoddwyd i farwolaeth gan Edward I yn Amwythig y mis Hydref hwnnw.")
 
 _WHO = {
@@ -189,7 +189,7 @@ _P = {
         ["llywelyn-ap-gruffudd", "dafydd-ap-gruffudd", "gruffudd-ap-llywelyn-fawr"], "g:place-ybere"),
     "bleddyn-dafydd-ap-gruffudd": ("Bleddyn Fardd’s englynion for Dafydd ap Gruffudd", "Englynion Bleddyn Fardd i Ddafydd ap Gruffudd", "83", _DAF, _DAF, "dafydd", "bf",
         "‘Och uab duw dy leas’: a chain of englynion of grief for the last prince to fight on, the pride of the Welsh, the woe of Môn and Arfon.",
-        "‘Och uab duw dy leas’: cadwyn o englynion galar i’r tywysog olaf i ymladd ymlaen, balchder y Cymry, gwae Môn ac Arfon.",
+        "‘Och uab duw dy leas’: cadwyn o englynion galar i’r tywysog olaf i ddal ati i ymladd, balchder y Cymry, gwae Môn ac Arfon.",
         "‘Vy arglwyt’, my lord, the englynion begin, famous and high; ‘Och uab duw dy leas’, O Son of God, that you were killed. The poet grieves for his golden gift, his fair bearing, his honour, the honour the Welsh longed for; sorrow has come on the Welsh ‘Am ddauyt’, for Dafydd, son of Gruffudd. ‘Och’, alas, the englynion cry again and again: tears have changed the colour of my cheeks; alas for ever, to death; ‘Och veir’, Mary, for my great loss.",
         "‘Vy arglwyt cludlwyt clod adas vchel / Och uab duw dy leas’, mae’r englynion yn dechrau. Mae’r bardd yn galaru ‘Am eurdawn’, ‘Am arddelw tec am vrddas’, ‘adas eiddunvryd kymry’; daeth tristwch ‘Am ddauyt’, ‘Ap Gruffut’. ‘Och’, medd yr englynion dro ar ôl tro: ‘Ry due lliw vyg gruddyeu’; ‘Och veith och vyth hyd angheu’; ‘Och veir am y mawreir meu’.",
         "From grief his breast is torn, ‘Val yt hyll tec erchyll tonn’, as a wave breaks; Dafydd was a golden pillar without fear. Before Dafydd was struck down he was strong as the line of Merfyn, with swift horses and gifts of clothing for his poets: a Rhydderch for giving, ‘Eur disserch rydderch roddyon’, with the aim of Llŷr and the arms of the great men of Môn. ‘Gwae von ac aruon’, woe to Môn and Arfon who have lost their ruler. The killing of the king is a great blow to me, the poet ends, and it has taken from him his lord, ‘arglwyt’.",

@@ -80,6 +80,10 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+
+- **Keep-info "source gone" that isn't (23 Dec 2026):** the source-id check names a key as gone when the page still cites the same address under another key (the reference list shows it once). Check: the key's url (src/cites.py `S`) is still in the built page; then approve with `en/events/x | source key | date | same address still cited`. Adding the key to a sentence in a file that doesn't build that page does nothing: find the page's own file from the removed line (`git diff A B -- src | grep key`).
+- **Old Welsh customs, a source open from the cloud** (23 Dec 2026): Trefor Owen's *Welsh Folk Customs* in full text at `archive.org/download/in.gov.ignca.29074/29074_djvu.txt` (quote briefly); museum.wales refuses the cloud. To keep writing while a 30-minute build runs, commit and build in `git worktree add /tmp/bw <branch commit>`.
+- **When Wikimedia answers 429** (23 Dec 2026): wait, never hammer. For a Geograph picture the same file is on geograph.org.uk: open `/photo/<id>`, take the `s0.geograph.org.uk/…jpg` address and import it under its Commons name (point `get()` in `tools/fetch_photos.py` at the saved file). Search titles stop the build over 65 characters: count them first.
 - **Cymraeg book titles in questions and In Brief boxes** (23 Dec 2026): the English place-name rule can turn Lerpwl into Liverpool inside a title there; add the word before it to `KEEP_BEFORE` in `src/placename_rule.py`, then grep the built English pages for the title.
 - **Castles map: kinds in the address** (23 Dec 2026, audit A009): the chosen kinds sit in `?kinds=` (`src/static/castles.js`), so the language switch, Back and shared links keep the filter; “All” clears it. English words inside “…” on Cymraeg pages are left alone by `src/cy_dates_rule.py`.
 - **Rulers known only by 'died YYYY' after 1253** (23 Dec 2026, DWB day 14): add the id to `STAY_PRINCES` in `src/ages12.py`, or the build moves them to Glyndŵr's Wales. Worktree helpers must `cd` into their own worktree's `src/`, never the main checkout.

@@ -421,7 +421,7 @@ ADD["battle:edwin992"] = dict(
         "## Wedi Maredudd",
         "Pan fu farw Maredudd, ysgrifennodd Lloyd, dadwnaed ei waith yn llwyr. Aeth Gwynedd yn ôl at linach Idwal ym mherson "
         "Cynan ap Hywel, a fu’n teyrnasu yno am chwe blynedd, a disgynnodd llen dros hanes Deheubarth. Enillwyd y goron yn awr gan wŷr y tu allan i linach "
-        "uniongyrchol Rhodri Fawr: Aeddan ap Blegywryd; yna Llywelyn ap Seisyll, a gryfhaodd ei le drwy briodi Angharad ferch "
+        "uniongyrchol Rhodri Mawr: Aeddan ap Blegywryd; yna Llywelyn ap Seisyll, a gryfhaodd ei le drwy briodi Angharad ferch "
         "Maredudd; a Rhydderch ab Iestyn, brenin y de o 1023 hyd 1033.[[cite:f20c-lloyd1-maredudd]]",
         "Trechodd Llywelyn ap Seisyll Aeddan, ac yn Abergwili yn 1022 gorchfygodd Rain, Gwyddel a honnai ei fod yn fab i Faredudd. Byr fu ei gyfnod ar flaen Cymru, oherwydd bu farw yn 1023, ond dywed Lloyd i’w bobl ei gofio’n hir.[[cite:f20c-lloyd1-maredudd]]",
         "Felly dim ond wedi Rhydderch y daeth meibion Edwin i’w hetifeddiaeth, fel y mae’r dudalen hon yn adrodd. Tŷ Einion, a safodd yn "
@@ -912,11 +912,11 @@ _c("f20c-oh-macedonia2", ("Official history", "Yr hanes swyddogol"),
     "shadows’ on the 19th and the 22nd Division’s losses of 165 officers and 3,155 other ranks in two days; the Croix de "
     "Guerre shared by the 12th Argylls, the 12th Cheshire and the 7th South Wales Borderers; and the 8th South Wales "
     "Borderers’ attempts on the Signal Allemand on 24–25 September under Lieutenant-Colonel R. C. Dobbs.",
-    "Cyrch cwmni o’r 11eg Ffiwsilwyr Cymreig Brenhinol ar O.2 ar noson 6 Mai 1918 (tarianau corff, pilbocs concrit wedi’i "
-    "chwythu, 81 o golledion, dros hanner y fintai); cyrch y 7fed Gyffinwyr De Cymru ar O.3 ar 29 Mai cyn ymosodiad y Groegiaid "
-    "ar y Skra di Legen; yr hyn oedd ar ôl o’r 67ain Frigâd wedi 18 Medi; y brigadau ‘reduced to shadows’ ar y 19eg a "
+    "Cyrch cwmni o’r 11eg Ffiwsilwyr Brenhinol Cymreig ar O.2 ar noson 6 Mai 1918 (tarianau corff, pilbocs concrit wedi’i "
+    "chwythu, 81 o golledion, dros hanner y fintai); cyrch y 7fed Cyffinwyr De Cymru ar O.3 ar 29 Mai cyn ymosodiad y Groegiaid "
+    "ar y Skra di Legen; yr hyn oedd ar ôl o’r 67fed Frigâd wedi 18 Medi; y brigadau ‘reduced to shadows’ ar y 19eg a "
     "cholledion yr 22ain Adran o 165 o swyddogion a 3,155 o filwyr mewn deuddydd; y Croix de Guerre a rannwyd gan yr 12fed "
-    "Argylls, yr 12fed Swydd Gaer a’r 7fed Gyffinwyr De Cymru; ac ymdrechion yr 8fed Gyffinwyr De Cymru ar y Signal Allemand "
+    "Argylls, yr 12fed Swydd Gaer a’r 7fed Cyffinwyr De Cymru; ac ymdrechion yr 8fed Cyffinwyr De Cymru ar y Signal Allemand "
     "ar 24–25 Medi dan yr Is-gyrnol R. C. Dobbs."),
    "https://archive.org/details/military-operations-macedonia-vol-2")
 
@@ -962,30 +962,30 @@ ADD["battle:doiran1918"] = dict(
     cy=[
         "## Cyrchoedd y gwanwyn",
         "Diwedd misoedd lawer o galedi i’r frigâd Gymreig ar y bryniau i’r gorllewin o Lyn Dojran oedd mis Medi. Ar noson 6 Mai "
-        "1918 ymosododd cwmni o’r 11eg Ffiwsilwyr Cymreig Brenhinol ar gadarnle Bwlgaraidd a elwid yn O.2. Defnyddiwyd pob dyfais "
+        "1918 ymosododd cwmni o’r 11eg Ffiwsilwyr Brenhinol Cymreig ar gadarnle Bwlgaraidd a elwid yn O.2. Defnyddiwyd pob dyfais "
         "o ryfela’r ffosydd: gosodwyd llenni o dân o ynnau maes, morterau ffos a gynnau peiriant o gwmpas y safle, a gwisgai’r "
         "ymosodwyr darianau corff, a gafwyd yn ddefnyddiol.[[cite:f20c-oh-macedonia2]]",
         "Cyrhaeddasant eu prif nod, pilbocs concrit mawr, a’i chwythu â gwn-gotwm. Ond, fel mor aml ar y ffrynt honno, yr oedd y "
         "colledion yn drwm iawn: 81 o ddynion, mwy na hanner y fintai.[[cite:f20c-oh-macedonia2]]",
-        "Ar fore 29 Mai ymosododd y 7fed Gyffinwyr De Cymru ar O.3. Yr oedd yn un o’r peledu a’r cyrchoedd a gadwai’r gelyn i "
+        "Ar fore 29 Mai ymosododd y 7fed Cyffinwyr De Cymru ar O.3. Yr oedd yn un o’r peledu a’r cyrchoedd a gadwai’r gelyn i "
         "ddyfalu cyn ymosodiad y Groegiaid ar 30 Mai ar y Skra di Legen, lle heidiodd ynyswyr Adran yr Archipelago i fyny’r mynydd "
         "a’i gipio.[[cite:f20c-oh-macedonia2]]",
         "## Yr hyn oedd ar ôl o’r frigâd",
-        "Wedi 18 Medi cyfrifodd yr hanes swyddogol yr hyn oedd ar ôl o’r tri bataliwn Cymreig. Daeth yr 11eg Ffiwsilwyr Cymreig "
-        "Brenhinol o’r frwydr gyda thri swyddog a chant o filwyr heb eu clwyfo. Yr oedd gan yr 11eg Gymreig ei swyddog arweiniol "
-        "a deugain o ddynion ar ôl, bron bob un yn signalwyr a negeswyr. Yr oedd gan y 7fed Gyffinwyr De Cymru un swyddog, wedi’i "
+        "Wedi 18 Medi cyfrifodd yr hanes swyddogol yr hyn oedd ar ôl o’r tri bataliwn Cymreig. Daeth yr 11eg Ffiwsilwyr Brenhinol "
+        "Cymreig o’r frwydr gyda thri swyddog a chant o filwyr heb eu clwyfo. Yr oedd gan yr 11eg Gymreig ei swyddog arweiniol "
+        "a deugain o ddynion ar ôl, bron bob un yn signalwyr a negeswyr. Yr oedd gan y 7fed Cyffinwyr De Cymru un swyddog, wedi’i "
         "glwyfo’n ysgafn, a phymtheg a deugain o filwyr, ac aeth deg ar hugain o’r rheini i’r ysbyty wedyn wedi’u gwenwyno gan "
         "nwy.[[cite:f20c-oh-macedonia2]]",
-        "Adnewyddwyd yr ymosodiad drannoeth, ond yr oedd y 66ain a’r 67ain Frigâd, yng ngeiriau’r hanes, wedi’u ‘reduced to "
+        "Adnewyddwyd yr ymosodiad drannoeth, ond yr oedd y 66fed a’r 67fed Frigâd, yng ngeiriau’r hanes, wedi’u ‘reduced to "
         "shadows’, ac nid oeddynt yn ffit ond i ddal y llinell y pasiai milwyr ffres drwyddi. Yn y deuddydd collodd yr 22ain Adran "
         "a’r milwyr ynghlwm wrthi 165 o swyddogion a 3,155 o filwyr, a chollodd mwy nag un bataliwn dros saith deg y cant o’r "
         "dynion a aeth i’r frwydr.[[cite:f20c-oh-macedonia2]]",
         "## Anrhydedd prin, rhwng tri",
-        "Yr oedd y Croix de Guerre a roddwyd i’r 7fed Gyffinwyr De Cymru fel bataliwn, yng ngeiriau’r hanes swyddogol, yn ‘a "
+        "Yr oedd y Croix de Guerre a roddwyd i’r 7fed Cyffinwyr De Cymru fel bataliwn, yng ngeiriau’r hanes swyddogol, yn ‘a "
         "signal and, for British troops, a very rare distinction’. Fe’i rhannwyd â dau fataliwn arall yn unig am yr ymladd yn "
-        "Dojran: yr 12fed Swydd Gaer o’r 66ain Frigâd, a ymosododd wrth ochr y Cymry ar 18 Medi, a’r 12fed Argyll and "
+        "Dojran: yr 12fed Swydd Gaer o’r 66fed Frigâd, a ymosododd wrth ochr y Cymry ar 18 Medi, a’r 12fed Argyll and "
         "Sutherland Highlanders.[[cite:f20c-oh-macedonia2]]",
-        "## Yr 8fed Gyffinwyr yn yr ymlid",
+        "## Yr 8fed Cyffinwyr yn yr ymlid",
         "Pan giliodd y Bwlgariaid, dilynodd y Prydeinwyr hwy i’r mynyddoedd, ac yr oedd bataliwn Cymreig arall, yr 8fed "
         "Gyffinwyr De Cymru, yn yr ymlid. Ychydig cyn hanner nos ar 24 Medi ceisiodd hanner cant ohonynt gipio’r copa a elwid y "
         "Signal Allemand drwy syndod yn y tywyllwch, ond fe’u gwelwyd gan y gelyn a bu’n rhaid iddynt droi’n ôl.[[cite:f20c-oh-macedonia2]]",

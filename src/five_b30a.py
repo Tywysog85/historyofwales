@@ -772,7 +772,7 @@ ADD["event:Welsh made official"] = dict(
         "Official status was a beginning, not an end, and the Welsh Government set itself a far larger goal. Cymraeg 2050: A "
         "Million Welsh Speakers was launched on 11 July 2017 by the First Minister, Carwyn Jones, and the minister for the "
         "language, Alun Davies. It aims for a million speakers by 2050, and for the share who speak Cymraeg every day to rise "
-        "from 10 to 20 per cent. Welsh-medium education was to grow from 22 per cent of each year group to 30 per cent by 2031 "
+        "from 10 to 20 per cent. Education in Cymraeg was to grow from 22 per cent of each year group to 30 per cent by 2031 "
         "and 40 per cent by 2050, with 150 more nursery groups over ten years.[[cite:tb-c2050-gov]] By 2050, too, at least 70 "
         "per cent of learners should be able to say that they can speak Cymraeg when they leave school.[[cite:tx-c2050b-gov]]",
         "## From the Nursery to the Classroom",
@@ -1081,8 +1081,8 @@ ADD["event:Victory at Hyddgen"] = dict(
         "gathered for the bards were forbidden, and no meetings of the Cymry were to be held without leave.[[cite:wi-brad-1401laws]] "
         "Owain’s answer came on the mountain that summer.",
         "## How the Story Came Down",
-        "The Welsh account of the battle has its own history. The Annals of Owain Glyn Dŵr are kept in National Library of "
-        "Wales MS 135, written between 1556 and 1564 by the poet Gruffudd Hiraethog and believed to rest on a manuscript of "
+        "The Welsh account of the battle has its own history. The Annals of Owain Glyn Dŵr are kept in Peniarth MS 135 at the National Library of "
+        "Wales, written between 1556 and 1564 by the poet Gruffudd Hiraethog and believed to rest on a manuscript of "
         "1422. In its English they say that Owain ‘rose with 120 reckless men’, and that 1,500 men of the lowlands of "
         "Ceredigion, Rhos and Penfro came to the mountain to seize him, and that ‘no sooner did the English troops turn their "
         "backs in flight than 200 of them were slain’.[[cite:b3h-ogs-hyddgen-annals]]",
@@ -1111,7 +1111,7 @@ ADD["event:Victory at Hyddgen"] = dict(
         "beirdd, ac nid oedd cyfarfodydd i’w cynnal gan y Cymry heb ganiatâd.[[cite:wi-brad-1401laws]] Daeth ateb Owain ar y mynydd "
         "yr haf hwnnw.",
         "## Sut y daeth yr hanes i lawr",
-        "Mae gan yr hanes Cymreig am y frwydr ei hanes ei hun. Cedwir Annales Owain Glyndŵr yn Llawysgrif 135 Llyfrgell Genedlaethol "
+        "Mae gan yr hanes Cymreig am y frwydr ei hanes ei hun. Cedwir Annales Owain Glyndŵr yn Llawysgrif Peniarth 135 yn Llyfrgell Genedlaethol "
         "Cymru, a ysgrifennwyd rhwng 1556 a 1564 gan y bardd Gruffudd Hiraethog ac y credir ei bod yn seiliedig ar lawysgrif o "
         "1422. Yn ei geiriau Saesneg dywedant i Owain ‘rise with 120 reckless men’, ac i 1,500 o wŷr iseldir Ceredigion, Rhos a "
         "Phenfro ddod i’r mynydd i’w ddal, ac ‘no sooner did the English troops turn their backs in flight than 200 of them were "

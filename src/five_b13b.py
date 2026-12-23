@@ -267,7 +267,7 @@ _c("f13b-asser-79", _ASSER, "Asser’s Life of King Alfred, chapters 79–80", _
     "lordship.",
     "Daeth Asser i Wessex ‘o eithaf glannau Gorllewin Cymru’ a chyfarfod ag Alffred gyntaf yn llys brenhinol Dene yn "
     "Sussex; gofynnodd Alffred iddo adael y cyfan a feddai ar ochr ogleddol a gorllewinol Hafren gan addo mwy na’i werth "
-    "iddo; enwa Asser ‘yr Archesgob Nobis, fy ngherant’ o Dyddewi; ym mhennod 80 ‘perthynai holl wledydd y De i’r Brenin "
+    "iddo; enwa Asser ‘yr Archesgob Nobis, fy nghâr’ o Dyddewi; ym mhennod 80 ‘perthynai holl wledydd y De i’r Brenin "
     "Alffred’, a cheisiodd brenhinoedd Dyfed, Glywysing, Gwent a Brycheiniog ei arglwyddiaeth."),
    "https://archive.org/details/asserslifeofking00asseiala")
 
@@ -1007,7 +1007,7 @@ ADD["battle:meurig849"] = dict(
         "Mercia, and against the West Saxons whom the Mercians called to their aid, that the border kingdoms kept up "
         "the long struggle which the annals record year by year.[[cite:f13b-asser-14,b3b-lloyd-sea]]",
         "## Gwent in Meurig’s Day",
-        "The annal gives Meurig no kingdom, but this page ties him to Gwent, and Gwent in these years had a strong line "
+        "The annal gives Meurig no kingdom, but Gwent, on the Mercian border, in these years had a strong line "
         "of kings. In 848, the year before Meurig fell, Ithel, king of Gwent, was killed by the men of Brycheiniog, and "
         "he seems to have been the last of his line.[[cite:b3b-wcd-ithel,b3b-ac-meurig]]",
         "After him, it seems, came Meurig ab Arthfael, whom the historian Wendy Davies counts king of Gwent from 848 to "
@@ -1045,10 +1045,10 @@ ADD["battle:meurig849"] = dict(
         "wneud y clawdd mawr o fôr i fôr rhwng Cymru a Mersia’.[[cite:f13b-asser-14]]",
         "Ychwanegodd ei gyfieithydd, Albert Cook, fod y clawdd yn rhedeg o aber Dyfrdwy i aber Hafren. Ar hyd yr holl "
         "ffin honno wynebai teyrnasoedd y Cymry y Mersiaid, ac yn y cenedlaethau wedi Offa yn erbyn Mersia, ac yn erbyn "
-        "Gwŷr Wessex y galwai’r Mersiaid arnynt am help, y cynhaliodd teyrnasoedd y gororau’r frwydr hir a gofnodir gan "
+        "gwŷr Wessex y galwai’r Mersiaid arnynt am help, y cynhaliodd teyrnasoedd y gororau’r frwydr hir a gofnodir gan "
         "yr annalau flwyddyn ar ôl blwyddyn.[[cite:f13b-asser-14,b3b-lloyd-sea]]",
         "## Gwent yn nyddiau Meurig",
-        "Nid yw’r annal yn rhoi teyrnas i Feurig, ond mae’r dudalen hon yn ei gysylltu â Gwent, ac roedd gan Went yn y "
+        "Nid yw’r annal yn rhoi teyrnas i Feurig, ond roedd gan Went, ar ffin Mersia, yn y "
         "blynyddoedd hyn linach gref o frenhinoedd. Yn 848, y flwyddyn cyn i Feurig syrthio, lladdwyd Ithel, brenin Gwent, "
         "gan wŷr Brycheiniog, ac ymddengys mai ef oedd olaf ei linach.[[cite:b3b-wcd-ithel,b3b-ac-meurig]]",
         "Ar ei ôl, mae’n debyg, daeth Meurig ab Arthfael, y mae’r hanesydd Wendy Davies yn ei gyfrif yn frenin Gwent o 848 "
@@ -1074,7 +1074,7 @@ ADD["battle:meurig849"] = dict(
         "ond fe’i copïwyd o lyfr hŷn o ddiwedd y ddegfed ganrif: ach Owain ap Hywel Dda yw ei phrif ach, ac mae’r annalau’n "
         "dod i ben yn ei deyrnasiad ef.[[cite:g34-lloyd-harl]]",
         "Galwodd Asser, a ddaeth at Alffred ‘o eithaf glannau Gorllewin Cymru’, archesgob Tyddewi, Nobis, yn ‘fy "
-        "ngherant’. Dan 873 mae’r un annalau sy’n sôn am gwymp Meurig yn cofnodi ‘Bu farw Nobis yr esgob a Meurig’. "
+        "nghâr’. Dan 873 mae’r un annalau sy’n sôn am gwymp Meurig yn cofnodi ‘Bu farw Nobis yr esgob a Meurig’. "
         "Trwy ofal gwŷr dysgedig Cymru, a gofnododd farwolaethau eu pobl eu hunain flwyddyn ar ôl blwyddyn, cofir o hyd "
         "am y Meurig a syrthiodd i’r Saeson yn 849.[[cite:f13b-asser-79,b3b-ac-meurig]]",
     ],

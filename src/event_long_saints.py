@@ -619,7 +619,7 @@ LONG["The victory at Badon"] = dict(
 LONG["The school of Illtud"] = dict(
     top="g:place-llanilltud",
     en=[
-        "At Llanilltud Fawr, in the Vale of Glamorgan, Illtud gathered a school that is believed to be Britain’s earliest centre of learning. The saints who studied there carried the faith across Wales, Cornwall and Brittany.[[cite:g38-bbc-banwen,g08-dwb-illtud,ps-samson]]",
+        "At Llanilltud Fawr, in the Vale of Glamorgan, Illtud gathered a school, the oldest centre of learning in Britain. The saints who studied there carried the faith across Wales, Cornwall and Brittany.[[cite:g38-bbc-banwen,g08-dwb-illtud,ps-samson]]",
         "|| When | About 500",
         "|| Where | Llanilltud Fawr, Llantwit Major",
         "|| Pupils | Tradition names Dewi, Samson, Gildas and Paul Aurelian",
@@ -632,7 +632,7 @@ LONG["The school of Illtud"] = dict(
         "His school stood close to where St Illtud’s Church stands today, and the church keeps ancient carved stones. One cross, some eleven or twelve hundred years old, says that Samson set it up for his soul, and names Illtud among those it remembers. His feast is on 6 November.[[cite:g08-vale-stilltud,st-samson-cross,g28-liturgy-wales]]",
     ],
     cy=[
-        "Yn Llanilltud Fawr, ym Mro Morgannwg, casglodd Illtud ysgol y credir mai hi oedd canolfan ddysg gynharaf Prydain. Cariodd y seintiau a astudiodd yno’r ffydd ar draws Cymru, Cernyw a Llydaw.[[cite:g38-bbc-banwen,g08-dwb-illtud,ps-samson]]",
+        "Yn Llanilltud Fawr, ym Mro Morgannwg, casglodd Illtud ysgol, y ganolfan ddysg hynaf ym Mhrydain. Cariodd y seintiau a astudiodd yno’r ffydd ar draws Cymru, Cernyw a Llydaw.[[cite:g38-bbc-banwen,g08-dwb-illtud,ps-samson]]",
         "|| Pryd | Tua 500",
         "|| Ble | Llanilltud Fawr",
         "|| Disgyblion | Mae traddodiad yn enwi Dewi, Samson, Gildas a Pol Aurelian",
@@ -807,7 +807,7 @@ LONG["The synod at Llanddewi Brefi"] = dict(
         "|| Who | Dewi, with the bishops and teachers of Wales",
         "## The hill and the dove",
         "Rhygyfarch, son of Bishop Sulien, wrote the Life of Dewi about 1090. He tells of two synods against the teaching of Pelagius, one at Llanddewi Brefi and one at a place called Lucus Victoriae.[[cite:sa-dewi-dwb]]",
-        "When Dewi spoke at Brefi, the ground beneath him is said to have risen into a hill, so that everyone could hear him, and a white dove came down and settled on his shoulder. In art he is shown with a dove whispering in his ear. Welsh tradition also holds that Dyfrig gave up his see to Dewi at this synod.[[cite:g11-rees-dewi,g38-bg-david,g06-lewis-brefi]]",
+        "The ground rose into a hill beneath Dewi, and the dove stayed on his shoulder; in art he is shown with a dove whispering in his ear.[[cite:g11-rees-dewi,g38-bg-david,g06-lewis-brefi]]",
         "!! inside",
         "## The holy place of Dewi",
         "The meeting gave the place its name. Brefi became Llanddewi Brefi, ‘the holy place of Dewi at Brefi’. Long before Dewi, the Romans had a fort close by at Llanio, probably the Bremia named in an old Roman list of places.[[cite:g06-lewis-brefi,g06-heneb-bremia]]",
@@ -820,7 +820,7 @@ LONG["The synod at Llanddewi Brefi"] = dict(
         "|| Pwy | Dewi, gydag esgobion ac athrawon Cymru",
         "## Y bryn a’r golomen",
         "Ysgrifennodd Rhygyfarch, mab yr Esgob Sulien, Fuchedd Dewi tua 1090. Mae’n sôn am ddau synod yn erbyn dysgeidiaeth Pelagius, un yn Llanddewi Brefi ac un mewn lle o’r enw Lucus Victoriae.[[cite:sa-dewi-dwb]]",
-        "Pan siaradodd Dewi ym Mrefi, dywedir i’r ddaear godi’n fryn dano, fel y gallai pawb ei glywed, ac i golomen wen ddisgyn ac aros ar ei ysgwydd. Mewn celfyddyd fe’i dangosir â cholomen yn sibrwd yn ei glust. Mae traddodiad Cymru hefyd yn dal i Ddyfrig ildio’i esgobaeth i Ddewi yn y synod hwn.[[cite:g11-rees-dewi,g38-bg-david,g06-lewis-brefi]]",
+        "Cododd y ddaear yn fryn dan Ddewi, ac arhosodd y golomen ar ei ysgwydd; mewn celfyddyd fe’i dangosir â cholomen yn sibrwd yn ei glust.[[cite:g11-rees-dewi,g38-bg-david,g06-lewis-brefi]]",
         "!! inside",
         "## Llan Dewi",
         "Rhoddodd y cyfarfod ei enw i’r lle. Daeth Brefi yn Llanddewi Brefi, llan Dewi ym Mrefi. Ymhell cyn Dewi, roedd gan y Rhufeiniaid gaer gerllaw yn Llanio, Bremia yr hen restr Rufeinig o leoedd yn ôl pob tebyg.[[cite:g06-lewis-brefi,g06-heneb-bremia]]",
