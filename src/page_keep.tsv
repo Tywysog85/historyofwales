@@ -3580,10 +3580,6 @@ cy/testunau/einion-gwalchmai-peryf-nef	5941	22	0	94	3	270	7	1	28	35
 cy/testunau/einion-wan-dadolwch-dafydd	5875	23	0	86	3	257	7	1	30	30
 cy/testunau/einion-wan-gruffudd	6312	22	0	72	3	283	8	1	30	36
 cy/testunau/einion-wan-llywelyn	5571	22	0	58	3	267	7	1	31	32
-cy/testunau/einion-gwalchmai-peryf-nef	1911	14	0	94	3	30	7	1	5	2
-cy/testunau/einion-wan-dadolwch-dafydd	1892	14	0	86	3	48	7	1	6	5
-cy/testunau/einion-wan-gruffudd	1784	14	0	72	3	39	8	1	5	4
-cy/testunau/einion-wan-llywelyn	1586	14	0	58	3	48	7	1	6	5
 cy/testunau/einion-wan-madog	5509	23	0	48	3	235	6	1	22	33
 cy/testunau/einion-wan-marwnad-llywelyn	1946	14	0	110	3	48	6	1	6	5
 cy/testunau/einion-wan-marwnad-madog	5618	23	0	88	3	241	6	1	28	28
@@ -3816,10 +3812,6 @@ cy/testunau/prester	4875	20	0	0	1	191	7	1	35	16
 cy/testunau/prif-gyfarch-taliesin	4857	22	0	245	2	137	11	1	13	19
 cy/testunau/prydydd-moch-arwyrain-llywelyn	7148	25	0	152	5	286	10	1	42	30
 cy/testunau/prydydd-moch-arwyrain-rhodri	5084	25	0	140	4	154	7	1	18	19
-cy/testunau/prydydd-moch-arwyrain-rhodri-2	1948	15	0	100	4	44	7	1	5	5
-cy/testunau/prydydd-moch-awdl-rhodri	7650	25	0	32	4	327	7	1	50	30
-cy/testunau/prydydd-moch-bygwth-dafydd	4644	25	0	140	4	120	7	1	16	13
-cy/testunau/prydydd-moch-bygwth-gruffudd	2017	15	0	92	4	44	7	1	5	5
 cy/testunau/prydydd-moch-arwyrain-rhodri-2	6072	24	0	100	4	224	7	1	25	28
 cy/testunau/prydydd-moch-awdl-rhodri	7650	25	0	32	4	327	7	1	50	30
 cy/testunau/prydydd-moch-bygwth-dafydd	4644	25	0	140	4	120	7	1	16	13
@@ -3949,7 +3941,7 @@ cy/trefi/betws-y-coed	6400	27	0	0	4	331	18	1	47	36
 cy/trefi/blackwood	6081	30	0	0	4	250	18	1	38	24
 cy/trefi/blaenau-ffestiniog	6858	32	0	0	4	373	15	1	50	40
 cy/trefi/blaenavon	6350	26	0	0	4	375	16	1	49	43
-cy/trefi/bodelwyddan	3419	25	0	0	4	149	15	1	22	15
+cy/trefi/bodelwyddan	5434	26	0	0	4	269	18	1	44	26
 cy/trefi/borth	5641	25	1	0	4	241	13	1	39	23
 cy/trefi/brecon	5475	46	0	0	4	185	25	1	32	16
 cy/trefi/bridgend	6952	39	0	0	4	358	19	1	45	39
@@ -3990,7 +3982,7 @@ cy/trefi/cwmbran	5623	27	0	0	4	242	14	1	42	20
 cy/trefi/cwmgwili	6524	33	0	0	4	337	23	1	36	46
 cy/trefi/deganwy	6103	45	0	0	4	202	21	1	29	22
 cy/trefi/denbigh	7337	36	0	0	4	319	24	1	51	32
-cy/trefi/dinas-powys	3392	24	0	0	4	151	14	1	22	15
+cy/trefi/dinas-powys	5584	25	0	0	4	230	17	1	34	23
 cy/trefi/dolgellau	5209	35	0	0	4	199	12	1	32	18
 cy/trefi/dolwyddelan	6912	27	0	0	4	422	18	1	55	49
 cy/trefi/dowlais	7724	42	0	0	4	252	20	1	32	29
@@ -4042,7 +4034,7 @@ cy/trefi/llanfihangel-crucorney	6137	27	0	0	4	332	15	1	51	33
 cy/trefi/llanfihangel-yng-ngwynfa	5167	36	0	0	4	223	14	1	41	19
 cy/trefi/llanfyllin	4104	29	0	0	4	181	17	1	21	22
 cy/trefi/llangammarch-wells	9259	32	0	0	4	484	20	1	82	40
-cy/trefi/llangefni	3794	27	0	0	4	137	17	1	18	15
+cy/trefi/llangefni	5974	29	0	0	4	269	20	1	36	29
 cy/trefi/llangeitho	6246	27	0	0	4	350	19	1	44	42
 cy/trefi/llangernyw	5309	27	0	0	4	210	17	1	37	17
 cy/trefi/llangollen	7544	32	0	0	4	411	17	1	47	52
@@ -4060,7 +4052,7 @@ cy/trefi/llanuwchllyn	8476	31	0	0	4	474	21	1	58	57
 cy/trefi/llanwddyn	6722	27	0	0	4	378	15	1	46	45
 cy/trefi/llanwrtyd-wells	5796	36	0	0	4	251	13	1	38	24
 cy/trefi/llanybydder	6527	25	0	0	4	344	17	1	42	41
-cy/trefi/llanymynech	3626	28	0	0	4	138	16	1	17	16
+cy/trefi/llanymynech	5965	30	0	0	4	250	19	1	32	28
 cy/trefi/llanystumdwy	6134	29	0	0	4	304	19	1	41	34
 cy/trefi/loughor	6826	27	0	0	4	343	18	1	53	33
 cy/trefi/machynlleth	5210	43	0	0	4	231	14	1	34	23
@@ -4091,7 +4083,7 @@ cy/trefi/newborough	7546	28	0	0	4	428	14	1	53	51
 cy/trefi/newcastle-emlyn	6289	31	0	0	4	312	20	1	43	32
 cy/trefi/newport	6343	39	0	0	4	299	27	1	44	31
 cy/trefi/newport-pembrokeshire	6936	40	0	0	4	319	19	1	47	33
-cy/trefi/newtown	3896	33	0	0	4	157	20	1	22	17
+cy/trefi/newtown	6087	35	0	0	4	310	23	1	46	32
 cy/trefi/neyland	5014	24	0	0	4	250	16	1	46	20
 cy/trefi/ogmore-by-sea	6224	25	0	0	4	360	17	1	35	51
 cy/trefi/overton-on-dee	6648	30	0	0	4	391	14	1	44	52
@@ -4154,7 +4146,7 @@ cy/trefi/tredegar	5664	31	0	0	4	284	20	1	43	29
 cy/trefi/trefriw	6128	26	0	0	4	295	18	1	39	33
 cy/trefi/tregaron	6476	32	0	0	4	301	21	1	40	33
 cy/trefi/tregynon	6760	29	0	0	4	339	18	1	45	39
-cy/trefi/trehafod	3668	24	0	0	4	162	14	1	21	17
+cy/trefi/trehafod	5996	26	0	0	4	297	17	1	43	29
 cy/trefi/treharris	5251	25	0	0	4	292	17	1	44	32
 cy/trefi/treherbert	4914	27	0	0	4	215	18	1	40	18
 cy/trefi/trellech	6111	25	0	0	4	310	13	1	49	31
@@ -7736,10 +7728,6 @@ en/texts/einion-gwalchmai-peryf-nef	6147	22	0	94	3	270	7	1	28	35
 en/texts/einion-wan-dadolwch-dafydd	6478	23	0	86	3	257	7	1	30	30
 en/texts/einion-wan-gruffudd	6946	22	0	72	3	283	8	1	30	36
 en/texts/einion-wan-llywelyn	6063	22	0	58	3	267	7	1	31	32
-en/texts/einion-gwalchmai-peryf-nef	2036	14	0	94	3	30	7	1	5	2
-en/texts/einion-wan-dadolwch-dafydd	2033	14	0	86	3	48	7	1	6	5
-en/texts/einion-wan-gruffudd	1912	14	0	72	3	39	8	1	5	4
-en/texts/einion-wan-llywelyn	1707	14	0	58	3	48	7	1	6	5
 en/texts/einion-wan-madog	5816	23	0	48	3	235	6	1	22	33
 en/texts/einion-wan-marwnad-llywelyn	2100	14	0	110	3	48	6	1	6	5
 en/texts/einion-wan-marwnad-madog	5958	23	0	88	3	241	6	1	28	28
@@ -7972,10 +7960,6 @@ en/texts/prester	5620	20	0	0	1	191	7	1	35	16
 en/texts/prif-gyfarch-taliesin	4977	22	0	245	2	137	11	1	13	19
 en/texts/prydydd-moch-arwyrain-llywelyn	7734	25	0	152	5	286	10	1	42	30
 en/texts/prydydd-moch-arwyrain-rhodri	5317	25	0	140	4	154	7	1	18	19
-en/texts/prydydd-moch-arwyrain-rhodri-2	2066	15	0	100	4	44	7	1	5	5
-en/texts/prydydd-moch-awdl-rhodri	8430	25	0	32	4	327	7	1	50	30
-en/texts/prydydd-moch-bygwth-dafydd	4922	25	0	140	4	120	7	1	16	13
-en/texts/prydydd-moch-bygwth-gruffudd	2133	15	0	92	4	44	7	1	5	5
 en/texts/prydydd-moch-arwyrain-rhodri-2	6646	24	0	100	4	224	7	1	25	28
 en/texts/prydydd-moch-awdl-rhodri	8430	25	0	32	4	327	7	1	50	30
 en/texts/prydydd-moch-bygwth-dafydd	4922	25	0	140	4	120	7	1	16	13
@@ -8117,7 +8101,7 @@ en/towns/betws-y-coed	6863	27	0	0	4	331	18	1	47	36
 en/towns/blackwood	6354	30	0	0	4	250	18	1	38	24
 en/towns/blaenau-ffestiniog	6993	32	0	0	4	373	15	1	50	40
 en/towns/blaenavon	6894	26	0	0	4	375	16	1	49	43
-en/towns/bodelwyddan	3596	25	0	0	4	149	15	1	22	15
+en/towns/bodelwyddan	6181	26	0	0	4	269	18	1	44	26
 en/towns/borth	5916	25	1	0	4	241	13	1	39	23
 en/towns/brecon	5900	46	0	0	4	185	25	1	32	16
 en/towns/bridgend	7072	39	0	0	4	358	19	1	45	39
@@ -8158,7 +8142,7 @@ en/towns/cwmbran	6078	27	0	0	4	242	14	1	42	20
 en/towns/cwmgwili	6785	33	0	0	4	337	23	1	36	46
 en/towns/deganwy	6626	45	0	0	4	202	21	1	29	22
 en/towns/denbigh	7747	36	0	0	4	319	24	1	51	32
-en/towns/dinas-powys	3541	24	0	0	4	151	14	1	22	15
+en/towns/dinas-powys	6208	25	0	0	4	230	17	1	34	23
 en/towns/dolgellau	5695	35	0	0	4	199	12	1	32	18
 en/towns/dolwyddelan	7457	27	0	0	4	422	18	1	55	49
 en/towns/dowlais	7910	42	0	0	4	252	20	1	32	29
@@ -8210,7 +8194,7 @@ en/towns/llanfihangel-crucorney	6389	27	0	0	4	332	15	1	51	33
 en/towns/llanfihangel-yng-ngwynfa	5549	36	0	0	4	223	14	1	41	19
 en/towns/llanfyllin	4308	29	0	0	4	181	17	1	21	22
 en/towns/llangammarch-wells	9750	32	0	0	4	484	20	1	82	40
-en/towns/llangefni	4014	27	0	0	4	137	17	1	18	15
+en/towns/llangefni	6642	29	0	0	4	269	20	1	36	29
 en/towns/llangeitho	6790	27	0	0	4	350	19	1	44	42
 en/towns/llangernyw	5979	27	0	0	4	210	17	1	37	17
 en/towns/llangollen	7936	32	0	0	4	411	17	1	47	52
@@ -8228,7 +8212,7 @@ en/towns/llanuwchllyn	8972	31	0	0	4	474	21	1	58	57
 en/towns/llanwddyn	6869	27	0	0	4	378	15	1	46	45
 en/towns/llanwrtyd-wells	6064	36	0	0	4	251	13	1	38	24
 en/towns/llanybydder	6791	25	0	0	4	344	17	1	42	41
-en/towns/llanymynech	3804	28	0	0	4	138	16	1	17	16
+en/towns/llanymynech	6634	30	0	0	4	250	19	1	32	28
 en/towns/llanystumdwy	6866	29	0	0	4	304	19	1	41	34
 en/towns/loughor	7498	27	0	0	4	343	18	1	53	33
 en/towns/machynlleth	5626	43	0	0	4	231	14	1	34	23
@@ -8258,7 +8242,7 @@ en/towns/newborough	8050	28	0	0	4	428	14	1	53	51
 en/towns/newcastle-emlyn	7062	31	0	0	4	312	20	1	43	32
 en/towns/newport	6866	39	0	0	4	299	27	1	44	31
 en/towns/newport-pembrokeshire	7125	40	0	0	4	319	19	1	47	33
-en/towns/newtown	3991	33	0	0	4	157	20	1	22	17
+en/towns/newtown	6483	35	0	0	4	310	23	1	46	32
 en/towns/neyland	5369	24	0	0	4	250	16	1	46	20
 en/towns/ogmore-by-sea	6489	25	0	0	4	360	17	1	35	51
 en/towns/overton-on-dee	6908	30	0	0	4	391	14	1	44	52
@@ -8322,7 +8306,7 @@ en/towns/tredegar	5970	31	0	0	4	284	20	1	43	29
 en/towns/trefriw	6632	26	0	0	4	295	18	1	39	33
 en/towns/tregaron	7124	32	0	0	4	301	21	1	40	33
 en/towns/tregynon	7140	29	0	0	4	339	18	1	45	39
-en/towns/trehafod	3774	24	0	0	4	162	14	1	21	17
+en/towns/trehafod	6414	26	0	0	4	297	17	1	43	29
 en/towns/treharris	5975	25	0	0	4	292	17	1	44	32
 en/towns/treherbert	5117	27	0	0	4	215	18	1	40	18
 en/towns/trellech	6359	25	0	0	4	310	13	1	49	31
