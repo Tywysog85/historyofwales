@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-23", "Dyffryn, Maenclochog and Bedd Morris", "Dyffryn, Maenclochog a Bedd Morris",
+     "More Monuments of Wales below Preseli: the Dyffryn stone circle by the Syfynwy and the stones of Puncheston, the standing stones round Maenclochog, the village of the ringing stone, and Bedd Morris with the Parc-y-Meirw stone row above Cwm Gwaun.",
+     "Rhagor o Henebion Cymru islaw’r Preseli: cylch cerrig Dyffryn wrth y Syfynwy a meini Cas-mael, y meini hirion o amgylch Maenclochog, pentref y maen sy’n canu, a Bedd Morris gyda rhes feini Parc-y-Meirw uwchben Cwm Gwaun.",
+     "place-dyffryn-circle-and-the-stones-of-puncheston.html"),
     ("2026-12-23", "Tre-Wallter Llwyd, Trellyffaint and Ffyst Samson", "Tre-Wallter Llwyd, Trellyffaint a Ffyst Samson",
      "More Monuments of Wales from north Pembrokeshire: the great capstone of Tre-Wallter Llwyd and the tombs of Mathry, the cup-marked stones of Trellyffaint and Tre-Fael near Nevern, and Ffyst Samson with the standing stones of Pencaer.",
      "Rhagor o Henebion Cymru o ogledd Sir Benfro: maen capan mawr Tre-Wallter Llwyd a beddrodau Mathri, meini nodau cwpan Trellyffaint a Thre-Fael ger Nanhyfer, a Ffyst Samson gyda meini hirion Pen-caer.",
