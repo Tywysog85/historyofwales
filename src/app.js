@@ -769,7 +769,8 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     try { if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(done, failed); else failed(); } catch (e) { failed(); }
   }
   document.addEventListener("keydown", function (ev) {
-    if (ev.key === "Escape") closeChapter();
+    /* only the top window closes: not when search or the Menu is open over the chapter, or something above has taken this Escape (review list 9, 2nd list no. 11) */
+    if (ev.key === "Escape" && !ev.defaultPrevented) { var sxo = document.querySelector(".sx"), mno = document.getElementById("menu"); if (!(sxo && !sxo.hidden) && !(mno && !mno.hidden && !ov.contains(mno))) closeChapter(); }
     if (ev.key === "Tab" && !ov.hidden) {
       var f = $$("button, a[href]", ov); if (!f.length) return;
       var first = f[0], last = f[f.length - 1];
@@ -780,7 +781,9 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
   function route() {
     if (HERO && !HAS_MAP && /^#lle-/.test(location.hash)) { location.replace(hcGo("map.html" + location.hash)); return; }
     if (HERO && /[?&]field=/.test(location.search)) { location.replace(hcGo("people.html" + location.search)); return; }
-    if (HAS_MAP && /^#(kingdoms|teyrnasoedd)$/.test(location.hash)) { setMode("kg"); }
+    /* #kingdoms or #kingdoms-c1200 (#teyrnasoedd… on either language): the stage rides in the address (review list 9, no. 202) */
+    var kh = HAS_MAP && /^#(?:kingdoms|teyrnasoedd)(?:-(\w+))?$/.exec(location.hash);
+    if (kh) { if (kh[1]) D.KINGDOMS.forEach(function (k, n) { if (k.id === kh[1]) { kgStop(); kgStage = n; } }); setMode("kg"); }
     var m = /^#pennod-(\w+)/.exec(location.hash); if (m && ERA[m[1]]) { openChapter(m[1], false); return; }
     closeChapter();
     if (HERO && /^#(quiz|game)$/.test(location.hash)) { location.replace(hcGo("quiz.html" + location.hash)); return; }
@@ -1263,6 +1266,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     var inp = $("#kg-in"); inp.setAttribute("aria-valuetext", T(K.en, K.cy));
     if (!kgDrag) { inp.value = kgStage; kgFill(kgStage); }
     $("#kg-play").textContent = kgTimer ? T("Pause", "Oedi") : "▶ " + T("Play through time", "Chwarae drwy amser");
+    if (mode === "kg") modeUrl("kg");   /* each new stage goes into the address, for a refresh, a shared link or EN / CY (review list 9, no. 202) */
   }
   function kgText(card, K) {
     card.querySelector(".kg-stage").textContent = T(K.en, K.cy);
@@ -1357,7 +1361,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
   /* the address says which map is on show, so a refresh, a copied link or the EN / CY switch opens the same one (outside review, Ifan 22 Dec 2026) */
   function modeUrl(m) {
     if (!HAS_MAP || !history.replaceState) return;
-    var h = m === "kg" ? (lang === "cy" ? "#teyrnasoedd" : "#kingdoms") : (sel ? "#lle-" + sel : "");
+    var h = m === "kg" ? (lang === "cy" ? "#teyrnasoedd-" : "#kingdoms-") + D.KINGDOMS[kgStage].id : (sel ? "#lle-" + sel : "");   /* with the stage (review list 9, no. 202) */
     if (location.hash === h) return;
     try { history.replaceState(history.state, "", location.pathname + location.search + h); } catch (e) {}
   }
@@ -1650,7 +1654,8 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
      in the chosen age, oldest first. The list grows a few at a time and follows the age chips. ---------- */
   var TW = window.TOWNS || [], nearAt = null, NEAR_STEP = innerWidth < 700 ? 5 : 8, nearN = NEAR_STEP, nearOpen = false;
   function km(a, b, c, d) { var R = 6371, r = Math.PI / 180, x = Math.sin((c - a) * r / 2), y = Math.sin((d - b) * r / 2); return 2 * R * Math.asin(Math.sqrt(x * x + Math.cos(a * r) * Math.cos(c * r) * y * y)); }
-  function hwMi(k) { var m = Math.round(k * 0.621371); return m < 1 ? T("under a mile", "llai na milltir") : m + " " + (lang === "cy" ? (m < 3 ? "filltir" : "milltir") : (m === 1 ? "mile" : "miles")); }
+  /* straight-line distance, said so: "12 miles as the crow flies" (review list 9, no. 203) */
+  function hwMi(k) { var m = Math.round(k * 0.621371); return (m < 1 ? T("under a mile", "llai na milltir") : m + " " + (lang === "cy" ? (m < 3 ? "filltir" : "milltir") : (m === 1 ? "mile" : "miles"))) + T(" as the crow flies", " fel yr hed y frân"); }
   function findTown(q) { q = q.trim().toLowerCase(); if (!q) return null; var hit = null; TW.forEach(function (t) { if (!hit && (t[0].toLowerCase() === q || t[1].toLowerCase() === q)) hit = t; }); if (!hit) TW.forEach(function (t) { if (!hit && (t[0].toLowerCase().indexOf(q) === 0 || t[1].toLowerCase().indexOf(q) === 0)) hit = t; }); return hit; }
   function nearRows() {
     var rows = PLACES.filter(function (p) { return mapEra === "all" || p.era === mapEra; }).map(function (p) { return [nearAt ? km(nearAt.lat, nearAt.lon, p.lat, p.lon) : 0, p]; });
@@ -1663,7 +1668,9 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
   function yearNum(s) {
     var m = /(\d[\d,]*)(st|nd|rd|th)?/.exec(s || ""); if (!m) return /prehistoric/i.test(s) ? -3000 : /iron age/i.test(s) ? -500 : 1e5;
     var n = +m[1].replace(/,/g, ""); if (m[2]) n = n * 100 - 50;
-    return /^\s*BC/.test(s.slice(m.index + m[0].length)) ? -n : n;
+    /* BC also when it comes after a range or a "century": "c. 3600–3500 BC" -> -3600, "5th century BC" -> -450,
+       "c. 300 BC – AD 60" -> -300 (review list 9, no. 196) */
+    return /^(?:\s*centur(?:y|ies))?(?:\s*(?:[–—-]|to)\s*(?:c\.\s*)?\d[\d,]*(?:st|nd|rd|th)?(?:\s*centur(?:y|ies))?)?\s*BC/i.test(s.slice(m.index + m[0].length)) ? -n : n;
   }
   function renderNear() {
     if (!document.getElementById("near-list")) return;
@@ -1710,7 +1717,8 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     $("#near-form").addEventListener("submit", function (ev) {
       ev.preventDefault();
       var t = findTown($("#near-in").value);
-      if (!t) { nearAt = null; renderNear(); $("#near-msg").textContent = T("Sorry, I don’t know that town yet. Try a nearby larger town.", "Mae’n ddrwg gen i, dw i ddim yn adnabod y dref honno eto. Rhowch gynnig ar dref fwy gerllaw."); return; }
+      /* a town not found also puts the Plan a day out button and its line back (review list 9, no. 200) */
+      if (!t) { nearAt = null; nearPlanReset(); renderNear(); $("#near-msg").textContent = T("Sorry, I don’t know that town yet. Try a nearby larger town.", "Mae’n ddrwg gen i, dw i ddim yn adnabod y dref honno eto. Rhowch gynnig ar dref fwy gerllaw."); return; }
       $("#near-in").blur();  /* phones: put the keyboard away so the list shows */
       nearFound({ lat: t[2], lon: t[3], name: T(t[0], t[1]) });
       nearPlan(t[0], T(t[0], t[1]));

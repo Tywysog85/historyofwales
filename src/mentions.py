@@ -51,10 +51,13 @@ NOT_IF = {"town-llanelli.html": r"Gilwern|Llanelly|Clydach Gorge|Ceunant Clydach
           "town-clydach.html": r"Gilwern|Llanelly|Brynmawr|Gelli-felen|Clydach Gorge|Ceunant Clydach|Clydach Ironworks|Gwaith Haearn Clydach|Rhondda|Tonypandy|Blaenclydach|Clydach Vale|Cwm Clydach"}
 # ...and a name that is only part of another one where it stands (outside audit, 22 Dec 2026, F009): the Ceiriog of the Ceiriog
 # valley, Glyn Ceiriog, Eos Ceiriog (Huw Morys) and Telynor Ceiriog is not the poet John Ceiriog Hughes
-NOT_AFTER = {"person-ceiriog.html": r"(?:\b(?:[Tt]he|[GgNn]*[Ll]yn|[DdNn]+[yh]*ffryn|Eos|Telynor|Harpist of|[Aa]fon|[Rr]iver|[Cc]wm|[Nn]ghwm|[Gg]wm))\s+$"}
+NOT_AFTER = {"person-ceiriog.html": r"(?:\b(?:[Tt]he|[GgNn]*[Ll]yn|[DdNn]+[yh]*ffryn|Eos|Telynor|Harpist of|[Aa]fon|[Rr]iver|[Cc]wm|[Nn]ghwm|[Gg]wm))\s+$",
+             # Trahaearn ap Caradog, and the forts and towns called Caer Caradog, are not King Caradog (23 Dec 2026)
+             "person-caratacus.html": r"\b(?:ap|ab|[CG]aer|Nghaer|Chaer)\s+$"}
 # Names in one story checked against its own text (same audit): story -> {page the bare name would open: the right page, or None
 # for plain text}. The William Salesbury of Rug who held Denbigh Castle is not the translator of 1567, and so on.
 STORY = {
+    "story-elizabethan-pembrokeshire.html": {"person-john-penry.html": None},   # a Haverfordwest juror of 1559, not the preacher
     "story-rhosnesni-hoard.html": {"town-bangor.html": None},   # Bangor-on-Dee
     "story-civil-war-north-wales.html": {"person-william-salesbury.html": None, "person-robert-ap-gwilym-ddu.html": None},
     "story-llyfr-silin.html": {"person-william-salesbury.html": None},
@@ -67,6 +70,19 @@ STORY = {
     "story-gilwern-llanelly-hill.html": {"person-lewis-jones-patagonia.html": None},   # the blacksmith
     "story-glyndwr-war.html": {"person-david-davies-llandinam.html": "person-lord-davies-llandinam.html"},   # who bought the Parliament House in 1906
     "story-llandovery-college.html": {"person-david-jones-artist.html": "person-david-jones-llandovery.html"},
+    # Cymraeg "Caradog" is King Caradog only in his own story (23 Dec 2026): these are Caradog of Llancarfan, Caradog
+    # Freichfras, Caradog ab Iestyn, a king of Gwent, a prince of Powys, and the choir leader of the Crystal Palace
+    "story-ab-ithel-old-records.html": {"person-caratacus.html": None},
+    "story-bruts.html": {"person-caratacus.html": None},
+    "story-william-probert-ancient-laws.html": {"person-caratacus.html": None},
+    "story-lords-of-afan.html": {"person-caratacus.html": None},
+    "story-book-of-llandaff.html": {"person-caratacus.html": None},
+    "story-morgan-saxon-wars.html": {"person-caratacus.html": None},
+    "story-fferreg.html": {"person-caratacus.html": None},
+    "story-welsh-art-of-war.html": {"person-caratacus.html": None},   # Caradog ap Gruffudd at Mynydd Carn
+    "story-bulkeley-papers-baron-hill.html": {"person-william-jones.html": None},   # a servant in the wage list of 1706
+    "story-male-voice-choirs.html": {"person-caratacus.html": "person-caradog-griffith-rhys-jones.html"},
+    "story-celts.html": {"person-william-jones.html": None},   # Edward Lhuyd's helper, not the mathematician
     "story-black-ox-bank.html": {"person-david-jones-artist.html": "person-david-jones-llandovery.html"},
 }
 # other names the stories use for a page (its title there is longer, or it is a bardic name)

@@ -639,8 +639,8 @@ CITES["g08-cadw-loughor"] = dict(short=("Cadw", "Cadw"), t="Loughor Castle",
     url="https://cadw.gov.wales/visit/places-to-visit/loughor-castle", lang="en")
 CITES["g08-coflein-loughorviaduct"] = dict(short=("Coflein", "Coflein"), t="Loughor Railway Viaduct (NPRN 34728)",
     by=("RCAHMW, Coflein, 2011", "CBHC, Coflein, 2011"),
-    note=("The only surviving timber viaduct designed by I. K. Brunel and L. E. Fletcher, carrying the South Wales main line across the Loughor estuary; built in 1852 with eighteen spans of about 12 metres; since re-decked in wrought iron and then steel, though parts of the substructure are original.",
-          "Yr unig draphont bren sydd wedi goroesi a gynlluniwyd gan I. K. Brunel ac L. E. Fletcher, yn cario prif reilffordd y De dros aber Llwchwr; fe’i codwyd yn 1852 â deunaw rhychwant o tua 12 metr; ers hynny cafodd ddeciau newydd o haearn gyr ac yna dur, er bod rhannau o’r isadeiledd yn wreiddiol."),
+    note=("Recorded in 2011, before the new viaduct of 2013: the only surviving timber viaduct designed by I. K. Brunel and L. E. Fletcher, carrying the South Wales main line across the Loughor estuary; built in 1852 with eighteen spans of about 12 metres; since re-decked in wrought iron and then steel, though parts of the substructure are original.",
+          "Cofnod 2011, cyn y draphont newydd yn 2013: yr unig draphont bren a oedd wedi goroesi a gynlluniwyd gan I. K. Brunel ac L. E. Fletcher, yn cario prif reilffordd y De dros aber Llwchwr; fe’i codwyd yn 1852 â deunaw rhychwant o tua 12 metr; ers hynny cafodd ddeciau newydd o haearn gyr ac yna dur, er bod rhannau o’r isadeiledd yn wreiddiol."),
     url="https://coflein.gov.uk/en/site/34728", lang="en")
 CITES["g08-coflein-yspytty"] = dict(short=("Coflein", "Coflein"), t="Yspytty Tin Plate Works (NPRN 40511)",
     by=("A. N. Coward, RCAHMW, Coflein, 2019", "A. N. Coward, CBHC, Coflein, 2019"),

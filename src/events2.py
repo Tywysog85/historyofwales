@@ -291,7 +291,7 @@ EVENTS2 = [
   "Mae William Salesbury yn cyhoeddi A Dictionary in Englyshe and Welshe, y cyntaf o’i fath.", 0, "", "William_Salesbury"),
  ("tudor", 1557, 0, 0, "", "The equals sign", "Yr hafalnod",
   "Robert Recorde of Tenby invents the equals sign in his book The Whetstone of Witte, ‘bicause noe 2 thynges can be moare equalle’.",
-  "Mae Robert Recorde o Ddinbych-y-pysgod yn dyfeisio’r hafalnod yn ei lyfr The Whetstone of Witte, ‘am na all dim dau beth fod yn fwy cyfartal’.", 1, "", "Robert_Recorde"),
+  "Mae Robert Recorde o Ddinbych-y-pysgod yn dyfeisio’r hafalnod yn ei lyfr The Whetstone of Witte, ‘bicause noe 2 thynges can be moare equalle’ (am na all dau beth fod yn fwy cyfartal).", 1, "", "Robert_Recorde"),
  ("tudor", 1563, 0, 0, "", "An Act for the Bible in Welsh", "Deddf y Beibl Cymraeg",
   "Parliament orders the four Welsh bishops and Hereford to see the Bible and the Book of Common Prayer translated into Welsh.",
   "Mae’r Senedd yn gorchymyn i bedwar esgob Cymru ac esgob Henffordd sicrhau bod y Beibl a’r Llyfr Gweddi Gyffredin yn cael eu cyfieithu i’r Gymraeg.", 0, "", "Welsh_Bible"),

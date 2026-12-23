@@ -659,7 +659,7 @@ _c("r0412b-heneb-burrows", ("Heneb", "Heneb"), "Merthyr Mawr, Kenfig and Margam 
     "castell ac eglwys Sant Iago o boptu’r ffordd Rufeinig, Heol Las, Stryd Fawr Ordinhadau’r drydedd ganrif ar ddeg fwy "
     "na thebyg, â strydoedd unionsyth ac anheddau o fewn ac o’r tu allan i’w mur; corfforwyd erbyn 1147, ymosodwyd arni "
     "yn 1167 a 1183, rhagor o ddifrod yn y drydedd ganrif ar ddeg a gan Lywelyn Bren yn 1315; yn hanner cyntaf y "
-    "bedwaredd ganrif ar ddeg rhwng 142 a 144 o fwrdeisiaethau; wedi’i gadael i’r tywod erbyn 1470; rhwng 1471 a 1485 "
+    "bedwaredd ganrif ar ddeg rhwng 142 a 144 o leiniau bwrdais; wedi’i gadael i’r tywod erbyn 1470; rhwng 1471 a 1485 "
     "codwyd eglwys newydd Sant Iago yn y Pîl, yn rhannol â defnydd o Gynffig; y castell, a gloddiwyd yn 1924, a godwyd "
     "cyn 1135 yn dŵr mewn clos amlochrog â phalis pren a ffos, a’i ailgodi mewn carreg yn ddiweddarach, wedi 1183 fwy na "
     "thebyg, a’i newid yn 1232 a 1295, a’i ddatgymalu’n derfynol yn 1405; Pwll Cynffig yw’r darn mwyaf o ddŵr croyw "

@@ -53,8 +53,8 @@ FAQ = {
          "Ble y dechreuodd Diwygiad 1904?",
          "Ym Moriah, Casllwchwr. Ar 31 Hydref 1904 siaradodd Evan Roberts â’r bobl ifainc yn yr ysgoldy, hen gapel 1842, cyfarfod sy’n nodi un o ddechreuadau’r Diwygiad, a chynhaliwyd cyfarfodydd yr wythnos wedyn yn y capel newydd o 1898. Rhwng Tachwedd 1904 ac Ionawr 1906 lledodd y diwygiad drwy Gymru gyfan."),
         ("What is the Loughor Viaduct?",
-         "It is the railway viaduct of 1852 across the estuary, eighteen spans of about 12 metres, the only timber viaduct by I. K. Brunel and L. E. Fletcher that still stands. Its swing span was fixed in the 1800s and its deck renewed, but parts of the timber below are still the originals.",
+         "Brunel and Fletcher’s timber railway viaduct opened in 1852. A new viaduct replaced it in 2013, retaining the old stone abutments. Part of the old viaduct was re-erected on the west bank.",
          "Beth yw Traphont Casllwchwr?",
-         "Dyma draphont reilffordd 1852 ar draws yr aber, deunaw rhychwant o tua 12 metr, yr unig draphont bren gan I. K. Brunel ac L. E. Fletcher sy’n dal i sefyll. Gosodwyd ei rhychwant troi yn ei le yn y 1800au ac adnewyddwyd ei dec, ond mae rhannau o’r pren oddi tano yn dal yn wreiddiol."),
+         "Agorodd traphont reilffordd bren Brunel a Fletcher yn 1852. Daeth traphont newydd yn ei lle yn 2013, gan gadw’r hen ategweithiau carreg. Ailgodwyd rhan o’r hen draphont ar lan orllewinol yr aber."),
     ],
 }

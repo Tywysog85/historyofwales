@@ -219,7 +219,7 @@
     return 2 * R * Math.asin(Math.sqrt(a * a + Math.cos(lat1 * t) * Math.cos(lat2 * t) * o * o));
   }
   function select(i, fly) {
-    sel = i;
+    sel = i; nearOn = false;
     var r = rows[i], d = D.d[r[0]] || {}, g = D.g[r[5]], k = D.k[r[6]] || D.k[""];
     selG.setAttribute("transform", "translate(" + r[3] + " " + r[4] + ")");
     selRing.setAttribute("opacity", 1); selHalo.setAttribute("opacity", 1);
@@ -234,7 +234,7 @@
     h += "<dt>" + bi("What it is", "Beth yw e") + "</dt><dd>" + bi(k[0], k[1]) + "</dd>";
     h += "<dt>" + bi("Where", "Ble") + "</dt><dd>" + (r[13] ? esc(r[13]) + ", " : "") + bi(D.la[r[8]][0], D.la[r[8]][1]) + "</dd>";
     if (r[12]) h += "<dt>" + bi("Cadw number", "Rhif Cadw") + "</dt><dd>" + esc(r[12]) + "</dd>";
-    if (you) h += "<dt>" + bi("From you", "O’ch lle chi") + "</dt><dd>" + Math.round(kmFrom(you.lat, you.lon, r[9], r[10]) * 0.621371) + " " + bi("miles", "milltir") + "</dd>";
+    if (you) h += "<dt>" + bi("From you", "O’ch lle chi") + "</dt><dd>" + Math.round(kmFrom(you.lat, you.lon, r[9], r[10]) * 0.621371) + " " + bi("miles as the crow flies", "milltir fel yr hed y frân") + "</dd>";   /* straight-line (review list 9, no. 203) */
     h += "</dl>";
     if (d.n) h += '<p class="cm-note">' + bi(d.n, d.nc) + "</p>";
     else if (k[2] && r[6] !== "stone") h += '<p class="cm-note muted">' + bi(k[2], k[3]) + "</p>";
@@ -269,6 +269,7 @@
     });
     if (allChip) { allChip.classList.toggle("on", !any); allChip.setAttribute("aria-pressed", !any); }
     if (chipRow) chipRow.classList.toggle("is-all", !any);
+    if (nearOn && you) { showNear(false); drawLabels(); return; }   /* a Near list on show follows the chips, from the saved location (review list 9, no. 199) */
     selOutside();
     drawLabels();
   }
@@ -297,7 +298,9 @@
   var q = document.getElementById("cm-q"), res = document.getElementById("cm-res");
   function norm(s) { return String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[’'`]/g, ""); }
   /* the monuments map also sends each Cadw number (r[12]) and community (r[13]): a number such as MG006 finds its place (no. 137) */
-  var keys = rows.map(function (r) { return norm(r[1] + " " + r[2] + (r[12] ? " " + r[12] : "")); });
+  /* the community too, and every typed word may come from any part: "castell cricieth", "llan gwynedd" (review list 9, no. 201) */
+  var keys = rows.map(function (r) { return norm(r[1] + " " + r[2] + (r[12] ? " " + r[12] : "") + (r[13] ? " " + r[13] : "")); });
+  function hasAll(k, ws) { for (var j = 0; j < ws.length; j++) if (k.indexOf(ws[j]) < 0) return false; return true; }
   var hits = [], act = -1;
   // the results list has a name, the box says it opens it, and "no match" is a separate status message (outside audit, 28 Nov 2026)
   var resLab = function () { return cy() ? "Lleoedd sy’n cyfateb" : "Matching places"; };
@@ -315,9 +318,12 @@
     if (t.length >= 2) {
       /* every match first, then the best eight: the exact English or Welsh name, then names that start with the words,
          then the rest (review list 7, no. 128; it used to stop at 60 and could miss the very place typed) */
-      for (var i = 0; i < N; i++) if (keys[i].indexOf(t) >= 0) hits.push(i);
-      var rank = function (i) { var en = norm(rows[i][1]), cyn = norm(rows[i][2]); return en === t || cyn === t ? 0 : en.indexOf(t) === 0 || cyn.indexOf(t) === 0 ? 1 : 2; };
-      hits.sort(function (a, b) { return (rank(a) - rank(b)) || (rows[b][11] - rows[a][11]) || (keys[a].indexOf(t) - keys[b].indexOf(t)); });
+      var ws = t.split(/\s+/).filter(Boolean);
+      for (var i = 0; i < N; i++) if (keys[i].indexOf(t) >= 0 || hasAll(keys[i], ws)) hits.push(i);
+      /* exact name or exact Cadw number, then names starting with the words, then the whole phrase anywhere, then the words apart (no. 201) */
+      var rank = function (i) { var en = norm(rows[i][1]), cyn = norm(rows[i][2]), cd = rows[i][12] ? norm(rows[i][12]) : ""; return en === t || cyn === t || cd === t ? 0 : en.indexOf(t) === 0 || cyn.indexOf(t) === 0 ? 1 : keys[i].indexOf(t) >= 0 ? 2 : 3; };
+      var at = function (i) { var x = keys[i].indexOf(t); return x < 0 ? keys[i].indexOf(ws[0]) + 1000 : x; };
+      hits.sort(function (a, b) { return (rank(a) - rank(b)) || (rows[b][11] - rows[a][11]) || (at(a) - at(b)); });
       hits = hits.slice(0, 8);
     }
     act = -1; q.removeAttribute("aria-activedescendant");
@@ -343,16 +349,25 @@
   res.addEventListener("click", function (ev) { var li = ev.target.closest("li[data-i]"); if (li) pickHit(+li.getAttribute("data-i")); });
   document.addEventListener("click", function (ev) { if (!ev.target.closest(".cm-search")) { openRes(false); stat.hidden = true; } });
   function pickHit(i) {   // not "pick": that name is the chips' choice above (it broke choosing a search result)
-    openRes(false); stat.innerHTML = ""; stat.hidden = true; q.value = cy() ? rows[i][2] : rows[i][1]; q.blur();
+    openRes(false); stat.innerHTML = ""; stat.hidden = true; q.value = cy() ? rows[i][2] : rows[i][1];
     if (!shown[rows[i][5]]) document.querySelector('.cm-chip[data-g="' + rows[i][5] + '"]').click();
     toMapView(); select(i, true);
+    /* the keyboard moves on to the place's card, and screen readers hear which place it is, instead of q.blur() leaving
+       focus nowhere (review list 9, no. 205) */
+    var hd = card.querySelector("h2"); if (hd) { hd.setAttribute("tabindex", "-1"); hd.focus({ preventScroll: true }); }
+    say(bi(rows[i][1] + " is shown on the map.", rows[i][2] + " i’w weld ar y map."));
   }
+  var sayEl = document.createElement("p");
+  sayEl.setAttribute("role", "status"); sayEl.setAttribute("aria-live", "polite");
+  sayEl.style.cssText = "position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;margin:0";
+  res.parentNode.insertBefore(sayEl, stat.nextSibling);
+  function say(h) { sayEl.innerHTML = ""; setTimeout(function () { sayEl.innerHTML = h; }, 60); }
   function setPh() { q.placeholder = q.getAttribute(cy() ? "data-ph-cy" : "data-ph-en"); }
   setPh();
   new MutationObserver(function () { setPh(); drawLabels(); }).observe(html, { attributes: true, attributeFilter: ["class"] });
 
   /* ---------- near me ---------- */
-  var you = null;
+  var you = null, nearOn = false;
   function project(lat, lon) {   // the same projection as build.py and src/geo/map.json
     var P = D.P;
     return { x: (lon - P[0]) * P[2] * P[3], y: (P[1] - lat) * P[3] };
@@ -366,29 +381,38 @@
       /* a fix rougher than 3 km is only a guess from the internet connection: never pretend to know (24 Nov 2026) */
       if ((p.coords.accuracy || 0) > 3000) return nearMsg("Sorry, I couldn’t find where you really are. Your device only made a rough guess from your internet connection. Turn on Location in your device’s settings, or pick a castle on the map instead.", "Mae’n ddrwg gen i, methais â chanfod ble rydych chi go iawn. Dim ond amcan bras o’ch cysylltiad rhyngrwyd a roddodd eich dyfais. Trowch Leoliad ymlaen yng ngosodiadau’ch dyfais, neu dewiswch gastell ar y map yn lle hynny.");
       you = { lat: p.coords.latitude, lon: p.coords.longitude };
-      /* only the kinds chosen with the chips, with a way to widen it to every kind (review list 7, no. 130) */
-      var picked = Object.keys(pick).length > 0;
-      var list = rows.map(function (r, i) { return [kmFrom(you.lat, you.lon, r[9], r[10]), i]; }).filter(function (x) { return shown[rows[x[1]][5]]; }).sort(function (a, b) { return a[0] - b[0]; }).slice(0, 10);
-      if (!list.length) return nearMsg("None of the kinds you chose is on the map.", "Does dim un o’r mathau a ddewisoch ar y map.");
-      var pt = project(you.lat, you.lon);
-      youG.setAttribute("transform", "translate(" + pt.x + " " + pt.y + ")"); youG.setAttribute("opacity", 1);
-      var h = '<p class="eyebrow">' + bi("Near you", "Yn agos atoch") + "</p><h2>" + tx("near", "The ten castles nearest to you", "Y deg castell agosaf atoch") + '</h2><ol class="cm-near">';
-      list.forEach(function (x) { var r = rows[x[1]]; h += '<li><button type="button" class="cm-show" data-i="' + x[1] + '" style="--gc:' + D.g[r[5]][2] + '"><i></i>' + bi(r[1], r[2]) + "<small>" + (x[0] < 16 ? (x[0] * 0.621371).toFixed(1) : Math.round(x[0] * 0.621371)) + " " + bi("miles", "milltir") + "</small></button></li>"; });
-      h += "</ol>";
-      if (picked) h += '<p class="muted">' + bi("Only the kinds you chose are listed.", "Dim ond y mathau a ddewisoch a restrir.") + ' <button type="button" class="linkish" data-near-all>' + bi("Show every kind", "Dangos pob math") + "</button></p>";
-      if (list[0][0] > 60) h += '<p class="muted">' + tx("far", "You look to be a long way from Wales. Here are the nearest castles all the same.", "Mae’n ymddangos eich bod ymhell o Gymru. Dyma’r cestyll agosaf er hynny.") + "</p>";
-      card.innerHTML = h;
-      toMapView();
-      var far = rows[list[list.length - 1][1]];
-      if (list[0][0] < 60) flyTo(pt.x, pt.y, Math.max(40, Math.abs(far[3] - pt.x) * 2.6, Math.abs(far[4] - pt.y) * 2.6 / aspect()));
-      else flyTo(rows[list[0][1]][3], rows[list[0][1]][4], maxW() / 3);
+      showNear(true);
     }, function () {
       nearBtn.disabled = false;
       nearMsg("I could not get your location. Check that Location is turned on and allowed for this site.", "Methais gael eich lleoliad. Gwiriwch fod Lleoliad ymlaen ac wedi’i ganiatáu i’r wefan hon.");
     }, { enableHighAccuracy: true, timeout: 20000, maximumAge: 0 });   // a real fix, not a cached rough guess (23 Nov 2026)
   });
-  card.addEventListener("click", function (ev) { if (ev.target.closest("[data-near-all]") && allChip) { allChip.click(); nearBtn.click(); } });
-  function nearMsg(en, c) { card.innerHTML = '<p class="eyebrow">' + bi("Near you", "Yn agos atoch") + "</p><p>" + bi(en, c) + "</p>"; }
+  /* the Near list, drawn from the saved location (you): the button, the chips and "Show every kind" all use it, so changing
+     the kinds never asks for the location again (review list 9, no. 199) */
+  function showNear(fly) {
+      /* only the kinds chosen with the chips, with a way to widen it to every kind (review list 7, no. 130) */
+      var picked = Object.keys(pick).length > 0;
+      var list = rows.map(function (r, i) { return [kmFrom(you.lat, you.lon, r[9], r[10]), i]; }).filter(function (x) { return shown[rows[x[1]][5]]; }).sort(function (a, b) { return a[0] - b[0]; }).slice(0, 10);
+      if (!list.length) { nearMsg("None of the kinds you chose is on the map.", "Does dim un o’r mathau a ddewisoch ar y map."); nearOn = true; return; }
+      var pt = project(you.lat, you.lon);
+      youG.setAttribute("transform", "translate(" + pt.x + " " + pt.y + ")"); youG.setAttribute("opacity", 1);
+      var h = '<p class="eyebrow">' + bi("Near you", "Yn agos atoch") + "</p><h2>" + tx("near", "The ten castles nearest to you", "Y deg castell agosaf atoch") + '</h2><ol class="cm-near">';
+      list.forEach(function (x) { var r = rows[x[1]]; h += '<li><button type="button" class="cm-show" data-i="' + x[1] + '" style="--gc:' + D.g[r[5]][2] + '"><i></i>' + bi(r[1], r[2]) + "<small>" + (x[0] < 16 ? (x[0] * 0.621371).toFixed(1) : Math.round(x[0] * 0.621371)) + " " + bi("miles", "milltir") + "</small></button></li>"; });
+      h += "</ol>";
+      h += '<p class="muted">' + bi("Distances are as the crow flies.", "Mae’r pellteroedd fel yr hed y frân.") + "</p>";   /* straight-line (review list 9, no. 203) */
+      if (picked) h += '<p class="muted">' + bi("Only the kinds you chose are listed.", "Dim ond y mathau a ddewisoch a restrir.") + ' <button type="button" class="linkish" data-near-all>' + bi("Show every kind", "Dangos pob math") + "</button></p>";
+      if (list[0][0] > 60) h += '<p class="muted">' + tx("far", "You look to be a long way from Wales. Here are the nearest castles all the same.", "Mae’n ymddangos eich bod ymhell o Gymru. Dyma’r cestyll agosaf er hynny.") + "</p>";
+      card.innerHTML = h; nearOn = true;
+      if (sel >= 0) { selRing.setAttribute("opacity", shown[rows[sel][5]] ? 1 : 0); selHalo.setAttribute("opacity", shown[rows[sel][5]] ? 1 : 0); }
+      if (!fly) return;
+      toMapView();
+      var far = rows[list[list.length - 1][1]];
+      if (list[0][0] < 60) flyTo(pt.x, pt.y, Math.max(40, Math.abs(far[3] - pt.x) * 2.6, Math.abs(far[4] - pt.y) * 2.6 / aspect()));
+      else flyTo(rows[list[0][1]][3], rows[list[0][1]][4], maxW() / 3);
+  }
+  /* "Show every kind" widens the list from the saved location, never asking again (review list 9, no. 199) */
+  card.addEventListener("click", function (ev) { if (ev.target.closest("[data-near-all]") && allChip) { allChip.click(); var f = card.querySelector(".cm-show"); if (f) f.focus(); } });
+  function nearMsg(en, c) { nearOn = false; card.innerHTML = '<p class="eyebrow">' + bi("Near you", "Yn agos atoch") + "</p><p>" + bi(en, c) + "</p>"; }
 
   /* ---------- surprise me ---------- */
   document.getElementById("cm-rand").addEventListener("click", function () {

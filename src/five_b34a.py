@@ -20,7 +20,7 @@ _c("f34a-lewis-llanbedrog", ("Lewis 1849", "Lewis 1849"),
     "mansion; places of worship for Calvinistic and Wesleyan Methodists and Independents, and four Sunday schools, one of "
     "the Church and three of the dissenters.",
     "Llanbedrog, sir Gaernarfon, 4 milltir i’r de-orllewin o Bwllheli, 512 o bobl; ar lan ogledd-orllewinol Bae Ceredigion "
-    "ger Ffordd Sant Tudwal, gyda bae bach ond diogel a oedd yn angorfa dda; y pentref mewn dyffryn hardd ymysg y bryniau; "
+    "ger angorfa Ynysoedd Sant Tudwal, gyda bae bach ond diogel a oedd yn angorfa dda; y pentref mewn dyffryn hardd ymysg y bryniau; "
     "ar un ohonynt, yn rhannol yn Llangian, ffynnon â mur o’i chwmpas, Ffynnon Dduw, a fu gynt yn uchel ei pharch at y "
     "gwynegon, lle byddai pobl y wlad o amgylch yn ymgynnull at chwaraeon; yr eglwys, a gysegrwyd i Sant Pedrog, mab "
     "Clement, Tywysog Cernyw, yn adeilad bach twt a atgyweiriwyd yn llwyr yn 1827, gyda darnau o hen wydr lliw yn rhai o’i "
@@ -637,7 +637,7 @@ ADD["person:pedrog"] = dict(
         "warchod y Brenin Harri, ac ymhlith Beuno, Padrig, Dwynwen a Phadarn mae’n enwi Pedrog.[[cite:lm-iolo-harri]]",
         "## Llanbedrog yn 1849",
         "Pan ddisgrifiodd Samuel Lewis Lanbedrog yn 1849, roedd yn blwyf o 512 o bobl (yn ôl cyfrifiad 1841) ar lan ogledd-orllewinol Bae "
-        "Ceredigion, ger Ffordd Sant Tudwal, 4 milltir i’r de-orllewin o Bwllheli, gyda bae bach ond diogel a roddai "
+        "Ceredigion, ger angorfa Ynysoedd Sant Tudwal, 4 milltir i’r de-orllewin o Bwllheli, gyda bae bach ond diogel a roddai "
         "angorfa dda. Gorweddai’r pentref mewn dyffryn hardd ymysg y bryniau, ac ar un ohonynt, yn rhannol yn Llangian, "
         "roedd ffynnon â mur o’i chwmpas o’r enw Ffynnon Dduw, y bu parch mawr gynt i’w dyfroedd at y gwynegon; arferai "
         "pobl y wlad o amgylch ymgynnull yno at chwaraeon. Wern Fawr oedd yr unig dŷ o bwys, plasty eang a hynafol, "

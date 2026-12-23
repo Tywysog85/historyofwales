@@ -32,6 +32,8 @@ en/towns/pencader | citations 275->272 | 2026-12-22 | fact-check d22-01 read-thr
 cy/trefi/pencader | citations 275->272 | 2026-12-22 | fact-check d22-01 read-through (65941e9a, PR 1834): passage told twice cut; same sources still cited on the page (fact-check thread)
 en/towns/st-donats | citations 234->231 | 2026-12-22 | fact-check d22-01 read-through (65941e9a, PR 1834): passage told twice cut; same sources still cited on the page (fact-check thread)
 cy/trefi/st-donats | citations 234->231 | 2026-12-22 | fact-check d22-01 read-through (65941e9a, PR 1834): passage told twice cut; same sources still cited on the page (fact-check thread)
+cy/pobl/annie-hughes-griffiths | picture portread-annie-hughes-griffiths-portrait-05593e | 2026-12-23 | Ifan, 22 Dec 2026: swapped for the National Library portrait with a named photographer (its copyright record was unclear)
+en/people/annie-hughes-griffiths | picture portread-annie-hughes-griffiths-portrait-05593e | 2026-12-23 | Ifan, 22 Dec 2026: swapped for the National Library portrait with a named photographer (its copyright record was unclear)
 cy/pobl/paul-robeson | source pr-cadw | 2026-12-23 | the page showed another page's source by mistake because two sources shared one name; the right source now stands in its place, claims unchanged (item 29)
 en/people/paul-robeson | source pr-cadw | 2026-12-23 | the page showed another page's source by mistake because two sources shared one name; the right source now stands in its place, claims unchanged (item 29)
 cy/trefi/mountain-ash | source pr-cadw | 2026-12-23 | the page showed another page's source by mistake because two sources shared one name; the right source now stands in its place, claims unchanged (item 29)
