@@ -68,6 +68,7 @@ STORY = {
     "story-glyndwr-war.html": {"person-david-davies-llandinam.html": "person-lord-davies-llandinam.html"},   # who bought the Parliament House in 1906
     "story-llandovery-college.html": {"person-david-jones-artist.html": "person-david-jones-llandovery.html"},
     "story-black-ox-bank.html": {"person-david-jones-artist.html": "person-david-jones-llandovery.html"},
+    "story-vairdre-book-george-owen.html": {"place-newport-castle-gwent.html": "place-newport-castle-pembrokeshire.html"},   # Newport in Cemais
 }
 # other names the stories use for a page (its title there is longer, or it is a bardic name)
 ALSO = {"Coetan Arthur": "place-coetan-arthur-st-davids-head.html", "Eos Ceiriog": "person-huw-morys.html",

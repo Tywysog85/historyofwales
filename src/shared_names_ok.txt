@@ -46,3 +46,6 @@ en/places/sling-and-the-stones-of-arfon.html /en/people/dafydd-ddu-eryri
 en/long-reads/cochwillan-hall.html /en/people/william-herbert
 en/places/standing-stones-of-llanfechell.html /en/places/cantref-cemais-mon
 en/places/standing-stones-of-llanfechell.html /en/people/william-jones
+en/long-reads/church-of-mael-and-sulien-cwm.html /en/people/sulien-sant
+en/long-reads/vairdre-book-george-owen.html /en/places/cantref-cemais-dyfed
+en/long-reads/vairdre-book-george-owen.html /en/places/newport-castle-pembrokeshire
