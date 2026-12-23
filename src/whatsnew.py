@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-23", "Gwern y Cleppa, Garn Wen and Garn Turne", "Gwern y Cleppa, Garn Wen a Garn Turne",
+     "More Monuments of Wales: the Gwern y Cleppa long barrow in the old park of Ifor Hael, the row of Garn Wen tombs above Goodwick with the Pen-rhiw chamber, and Garn Turne with its neighbours at Wolfscastle.",
+     "Rhagor o Henebion Cymru: hirgrug Gwern y Cleppa yn hen barc Ifor Hael, rhes beddrodau Garn Wen uwchben Wdig gyda siambr Pen-rhiw, a Garn Turne a’i chymdogion yng Nghas-blaidd.",
+     "place-gwern-y-cleppa-long-barrow.html"),
     ("2026-12-23", "Gaer Llwyd, Heston Brake and the Tombs Above the Tawe", "Gaer Llwyd, Heston Brake a Beddrodau uwchben Tawe",
      "More Monuments of Wales: the Gaer Llwyd burial chamber in Gwent, the long barrows of Heston Brake and Thornwell by the Severn, and the great tombs of Carn Llechart and Pen-yr-Alltwen above the Tawe.",
      "Rhagor o Henebion Cymru: siambr gladdu Gaer Llwyd yng Ngwent, hirgrugau Heston Brake a Thornwell ger Hafren, a beddrodau mawr Carn Llechart a Phen-yr-Alltwen uwchben Tawe.",
