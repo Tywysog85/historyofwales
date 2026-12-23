@@ -179,7 +179,7 @@ ADD["legend:cantre"] = dict(
         "The CHERISH project found that about 5,000 years ago much of this land was a forest of pine and oak, drowned as "
         "the water rose and the great bog of Cors Fochno began to form. In 2022 researchers from Swansea University and "
         "the University of Oxford pointed to two round islands off Ceredigion on the Gough Map of about 1360, each about "
-        "half the size of Anglesey, and asked whether they could be the last of the lost land.[[cite:t3e-rcahmw-cantre]]",
+        "a quarter of the size of Anglesey, and asked whether they could be the last of the lost land.[[cite:t3e-rcahmw-cantre]]",
         "On the sea front at Borth now stands Maen y Clochydd, the Bell-ringer’s Stone, made by Ben Dearnley in 2014. It "
         "carries a bronze ship’s bell, a carving of the drowning of Maes Gwyddno and a couplet from J. J. Williams’ poem "
         "‘Clychau Cantre’r Gwaelod’. From the Black Book to the bell at Borth, the people of this coast have never let "
@@ -232,7 +232,7 @@ ADD["legend:cantre"] = dict(
         "Canfu prosiect CHERISH fod llawer o’r tir hwn tua 5,000 o flynyddoedd yn ôl yn goedwig o binwydd a derw, a "
         "foddwyd wrth i’r dŵr godi ac i gors fawr Cors Fochno ddechrau ffurfio. Yn 2022 tynnodd ymchwilwyr o Brifysgol "
         "Abertawe a Phrifysgol Rhydychen sylw at ddwy ynys gron oddi ar Geredigion ar Fap Gough o tua 1360, pob un tua "
-        "hanner maint Môn, a gofyn ai gweddillion olaf y tir coll y gallent fod.[[cite:t3e-rcahmw-cantre]]",
+        "chwarter maint Môn, a gofyn ai gweddillion olaf y tir coll y gallent fod.[[cite:t3e-rcahmw-cantre]]",
         "Ar lan y môr yn y Borth heddiw saif Maen y Clochydd, a wnaed gan Ben Dearnley yn 2014. Mae arno gloch llong o "
         "efydd, cerfiad o foddi Maes Gwyddno a chwpled o gerdd J. J. Williams, ‘Clychau Cantre’r Gwaelod’. O’r Llyfr Du "
         "i’r gloch yn y Borth, nid yw pobl yr arfordir hwn erioed wedi gadael i wlad Gwyddno fynd yn angof.[[cite:t3e-rcahmw-cantre]]",

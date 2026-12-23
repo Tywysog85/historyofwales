@@ -996,7 +996,7 @@ ADD["trail:first-peoples"] = dict(
     en=[
         "## The Red Lady’s Grave",
         "From the passage tombs of the first farmers, the trail goes back again to the oldest stop on the coast of "
-        "Gower. Goat’s Hole at Paviland is a limestone cleft 22 metres deep, reached only at low tide, and it may be the "
+        "Gower. Goat’s Hole at Paviland is a limestone cleft 22 metres deep, and it may be the "
         "richest cave in Britain for finds of the early Upper Palaeolithic, some 5,000 of them. William Buckland dug "
         "there first in 1823 and took the skeleton he found for a woman of Roman times. In 1912 William Sollas, also "
         "professor of geology at Oxford, dug again and showed that the body was a man’s, buried with worked ivory and "

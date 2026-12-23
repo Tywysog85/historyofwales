@@ -22,7 +22,7 @@ FAQ = {
         ("What does Henblas mean?",
          "Hen Blas: ‘hen’ is old or ancient and ‘plas’ a mansion or hall. The tomb stands on the estate of the old house of Henblas, home of Dafydd Llwyd, a descendant of Rhodri Mawr remembered as a bard and patron of bards, and later of Bishop Robert Morgan of Bangor.",
          "Beth yw ystyr Henblas?",
-         "Hen Blas: ystyr ‘hen’ yw hen neu hynafol ac ystyr ‘plas’ yw plasty neu neuadd. Saif y beddrod ar stad hen blas Henblas, cartref Dafydd Llwyd, un o ddisgynyddion Rhodri Mawr a gofid fel bardd a noddwr beirdd, ac yn ddiweddarach yr Esgob Robert Morgan o Fangor."),
+         "Hen Blas: ystyr ‘hen’ yw hen neu hynafol ac ystyr ‘plas’ yw plasty neu neuadd. Saif y beddrod ar stad hen blas Henblas, cartref Dafydd Llwyd, un o ddisgynyddion Rhodri Mawr a gofir fel bardd a noddwr beirdd, ac yn ddiweddarach yr Esgob Robert Morgan o Fangor."),
         ("How old are the monuments?",
          "Cadw dates Henblas to the Neolithic, about 4,400 to 2,900 BC, the age of the first farmers. The Malltraeth standing stone is probably of the Bronze Age, about 2,300 to 800 BC; it is 2.7 metres high and 1 metre square.",
          "Pa mor hen yw’r henebion?",

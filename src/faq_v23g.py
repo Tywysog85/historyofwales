@@ -17,9 +17,9 @@ FAQ = {
          "Pa lyfrau a enwyd ar ôl y Gelli Aur?",
          "Cyhoeddodd William Vaughan, brawd yr iarll cyntaf, Golden Grove yn 1600, llyfr lloffion o ddywediadau, ac enwodd Jeremy Taylor, a gafodd loches yn y tŷ wedi’r rhyfel, ei lyfr gweddïau beunyddiol yn The Golden Grove, a argraffwyd yn Llundain yn 1655. Ysgrifennodd Taylor Holy Living a Holy Dying yno hefyd."),
         ("What is Golden Grove used for today?",
-         "Carmarthen County Council leased the mansion in 1952 and it became a college of agriculture, now the Gelli Aur campus of the county’s college. The council bought the park in 1976, and it is kept as a country park, open to everyone.",
+         "Carmarthen County Council leased the mansion in 1952 and it became a college of agriculture. Coleg Sir Gâr now has a purpose-built campus and farm at Gelli Aur. The council bought the park in 1976. The public can visit the park at the Golden Grove Trust’s advertised times. The mansion is closed to the public.",
          "At beth y defnyddir y Gelli Aur heddiw?",
-         "Prydlesodd Cyngor Sir Gaerfyrddin y plasty yn 1952 a daeth yn goleg amaeth, heddiw campws Gelli Aur coleg y sir. Prynodd y cyngor y parc yn 1976, ac fe’i cedwir yn barc gwledig, yn agored i bawb."),
+         "Prydlesodd Cyngor Sir Gaerfyrddin y plasty yn 1952 a daeth yn goleg amaeth. Bellach mae gan Goleg Sir Gâr gampws pwrpasol a fferm yn y Gelli Aur. Prynodd y cyngor y parc yn 1976. Gall y cyhoedd ymweld â’r parc ar yr adegau a nodir gan Ymddiriedolaeth y Gelli Aur. Mae’r plasty ar gau i’r cyhoedd."),
     ],
     "person-arawn.html": [
         ("Who is Arawn in the Mabinogi?",

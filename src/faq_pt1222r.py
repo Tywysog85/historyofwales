@@ -82,8 +82,8 @@ FAQ = {
          "Sut y lluniwyd y gerdd?",
          "Mae ganddi naw pennill tair llinell. Mae pob pennill yn agor â’r gair Kalangaeaf, mae llinellau pob pennill yn gorffen ar un odl, ac mae pob pennill yn rhoi llun o’r tymor ac yna ddihareb, megis ‘gwae a ymdiret y estrawn’ a ‘gwell hegarwch nophryt’."),
         ("What did the laws of Wales say about the calends of winter?",
-         "In the law of Gwynedd the king’s chief huntsman hunted harts until the calends of winter, and wild swine from the ninth day of the calends of winter. The law for land was closed from the ninth of August until the ninth day after the calends of winter, and a colt was worth twelve pence from the calends of winter until the feast of St Bride.",
+         "In the law of Gwynedd the king’s chief huntsman hunted harts until the calends of winter, and wild swine from the ninth day of the calends of winter. The land was closed from the ninth of August until the ninth day after the calends of winter, and a colt was worth twelve pence from the calends of winter until the feast of St Bride.",
          "Beth a ddywedai cyfreithiau Cymru am galan gaeaf?",
-         "Yng nghyfraith Gwynedd heliai pencynydd y brenin hyddod hyd galan gaeaf, a baeddod gwyllt o’r nawfed dydd o galan gaeaf. Roedd cyfraith tir ynghau o’r nawfed o Awst hyd y nawfed dydd wedi calan gaeaf, ac roedd ebol yn werth deuddeg ceiniog o galan gaeaf hyd ŵyl Ffraid."),
+         "Yng nghyfraith Gwynedd heliai pencynydd y brenin hyddod hyd galan gaeaf, a baeddod gwyllt o’r nawfed dydd o galan gaeaf. Roedd y tir ar gau o’r nawfed o Awst hyd y nawfed dydd wedi calan gaeaf, ac roedd ebol yn werth deuddeg ceiniog o galan gaeaf hyd ŵyl Ffraid."),
     ],
 }
