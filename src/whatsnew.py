@@ -11,6 +11,18 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-23", "The Long Barrows of the Black Mountains", "Hirgrugiau’r Mynyddoedd Duon",
+     "Monuments of Wales reach Brycheiniog: the great stone long barrows of the first farmers round Talgarth and Llangors, Ty-Isaf, Cwm Fforest, Penywyrlod and Mynydd Troed, and their neighbours at Pipton, Ffostyll, Little Lodge and Pen-y-Wyrlod by Llanigon.",
+     "Mae Henebion Cymru yn cyrraedd Brycheiniog: hirgrugiau cerrig mawr y ffermwyr cyntaf o gwmpas Talgarth a Llan-gors, Tŷ-isaf, Cwm Fforest, Pen-y-wyrlod a Mynydd Troed, a’u cymdogion ym Mhipton, Ffostyll, Little Lodge a Phen-y-wyrlod ger Llanigon.",
+     "place-long-barrows-of-talgarth-and-llangors.html"),
+    ("2026-12-23", "The Inscribed Stones of Sealyham and Maenclochog, and the Penally Cross", "Meini Arysgrifedig Sealyham a Maenclochog, a Chroes Penalun",
+     "More Monuments of Wales from Pembrokeshire: the Latin and ogham stones of Hogtivis at Sealyham and Tigernacus at Llangwarren, the stones of the sons of Cavetus at Maenclochog with the crosses of Morvil and Velindre, and the carved cross of Penally with the Knightston stone and the Llan burial chamber.",
+     "Rhagor o Henebion Cymru o Sir Benfro: meini Lladin ac ogam Hogtivis yn Sealyham a Tigernacus yn Llangwarren, meini meibion Cavetus ym Maenclochog gyda chroesau Morfil a Felindre, a chroes gerfiedig Penalun gyda maen Knightston a siambr gladdu Llan.",
+     "place-penally-cross-knightston-and-llan.html"),
+    ("2026-12-23", "The Crosses of Eglwyswrw, Crymych and the Ogham Stones of Cilgerran", "Croesau Eglwyswrw, Crymych a Meini Ogam Cilgerran",
+     "More Monuments of Wales from north Pembrokeshire: the pillar crosses of Tre-Bwlch and the Cilgwyn stone below Preseli, the stones and crosses of Crymych, Glandwr and Boncath, and the ogham stones of Trenegussus at Cilgerran and Nettasagrus at Bridell.",
+     "Rhagor o Henebion Cymru o ogledd Sir Benfro: croesau piler Tre-Bwlch a maen Cilgwyn dan y Preseli, meini a chroesau Crymych, Glandŵr a Boncath, a meini ogam Trenegussus yng Nghilgerran a Nettasagrus ym Mridell.",
+     "place-ogham-stones-of-cilgerran-and-bridell.html"),
     ("2026-12-23", 'Seisyll Bryffwrch, Llywelyn Fardd and Elidir Sais', 'Seisyll Bryffwrch, Llywelyn Fardd ac Elidir Sais',
      'Nine more old poems now have their full story: Seisyll Bryffwrch’s elegy for Owain Gwynedd and his song to the Lord Rhys; Llywelyn Fardd’s awdlau to Llywelyn ab Iorwerth and to Owain, heir of southern Powys; and five poems of Elidir Sais, for Hywel ab Arthen, Rhodri ab Owain Gwynedd and Ednyfed Fychan, and two to God.',
      'Mae gan naw hen gerdd arall eu stori lawn: marwnad Seisyll Bryffwrch i Owain Gwynedd a’i gân i’r Arglwydd Rhys; awdlau Llywelyn Fardd i Lywelyn ab Iorwerth ac i Owain, etifedd de Powys; a phum cerdd gan Elidir Sais, i Hywel ab Arthen, Rhodri ab Owain Gwynedd ac Ednyfed Fychan, a dwy i Dduw.',

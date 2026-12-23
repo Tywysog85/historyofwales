@@ -317,6 +317,8 @@ LONG["stones-of-efailwen-and-the-taf"] = _page([
      "-> place-standing-stones-of-maenclochog.html | Meini Hirion Maenclochog"),
     ("-> place-dyffryn-circle-and-the-stones-of-puncheston.html | Dyffryn Stone Circle and the Stones of Puncheston",
      "-> place-dyffryn-circle-and-the-stones-of-puncheston.html | Cylch Cerrig Dyffryn a Meini Cas-mael"),
+    ("-> place-stones-and-crosses-of-crymych-and-boncath.html | Stones and Crosses of Crymych, Glandwr and Boncath",
+     "-> place-stones-and-crosses-of-crymych-and-boncath.html | Meini a Chroesau Crymych, Glandŵr a Boncath"),
     ("-> place-maen-llia-standing-stone.html | Maen Llia Standing Stone",
      "-> place-maen-llia-standing-stone.html | Maen Llia"),
     ("-> place-whitland-abbey.html | Whitland Abbey",

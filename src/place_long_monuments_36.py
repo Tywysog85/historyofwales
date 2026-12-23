@@ -374,6 +374,8 @@ LONG["standing-stones-of-mynachlog-ddu"] = _page([
      "-> town-mynachlog-ddu.html | Pentref Mynachlog-ddu"),
     ("-> town-crymych.html | Crymych",
      "-> town-crymych.html | Crymych"),
+    ("-> place-stones-and-crosses-of-crymych-and-boncath.html | Stones and Crosses of Crymych, Glandwr and Boncath",
+     "-> place-stones-and-crosses-of-crymych-and-boncath.html | Meini a Chroesau Crymych, Glandŵr a Boncath"),
 ])
 
 

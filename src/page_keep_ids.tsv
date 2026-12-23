@@ -1411,6 +1411,7 @@ cy/lleoedd/cricieth	p09966319 p4c832221 s096b0a6a s0ec4074e s33fe789d s3dffd478 
 cy/lleoedd/crickhowell-castle	p9f1d4c0e s40b39338 s60391637 s67cf3dfe s7326f8bb s9ebe4c70 sa127a22c sa501d61f sfef59766
 cy/lleoedd/cromlechs-coity-tythegston-creigiau	p063d6373 s02f6c83c s04988b5a s06392f1c s26e193f8 s3d83db6a s4c661be4 s526ad112 s62f2a314 s64c97689 s72126c11 s7dae9743 s7f4e7c31 s82baf69b s84d10e5e sa2ae792d sc131e5a6 sc168392a sd42eedea sdac576d2 se39c86f1 sec9eedbc
 cy/lleoedd/crosses-and-holy-well-of-cwm-gwaun	p8a5c7e47 p906dc352 s03708798 s0382b3f2 s1596f964 s183d3be2 s27b7a5ab s326fd511 s332790dd s33fc901a s34b56863 s3ed79b64 s5270ecf1 s6a314787 s71cc5ddf s7f00c241 s919b9450 sa9c92dd0 sb1b9faa1 sb77e67c4 sb97b795a scc167e07 sce9d2275 sd40272d2
+cy/lleoedd/crosses-of-eglwyswrw-and-nevern	pdbc416aa s1172545a s126d316e s183e2ec5 s1d400e90 s2a4d75bf s43b2aceb s4be5e084 s5a81d55e s65b534e5 s7b1461c3 s7c9e159c s822eafca s829693aa s8bba2514 s96f6e737 sa20dd97c saa5de17a sb271b4d1 sebdf5656
 cy/lleoedd/crug-eryr-castle	p4abedbd9 s2f832278 s551af331 s5d7b7205 s6787feb8 s8dbf7728 sa0c5b142 sca1b39a8 sd8639b92 sf2a93996
 cy/lleoedd/crug-hywel	s3ffc2b55 s48302f16 s4bdf8320 s9b4234c1 sa08c3b36 saf0c61f6 sb4c1b32c sc45a391b se13f9453 sf34fc0f6
 cy/lleoedd/cwmhir	s0ff4dee4 s13dcb94c s31a955fe s359d3ece s3e47953e s4542b83a s5751dea6 s64be80fe s6fc88c11 s7860cb04 s7aaf68bc sa2c452ec sb59ce409 sbaece92e sbda35a98 sd0f25686 sda7b1ad8 sdaaadd9e see408010 sf949853c
@@ -1513,6 +1514,8 @@ cy/lleoedd/henllan-chapel	s78e5c585 s79495aa5 s7ce8d549 s88a4f974 s99b853ba sb5c
 cy/lleoedd/heston-brake-and-thornwell-long-barrows	p1de000c4 p2a8ffb90 s0d03be10 s0fcc7e04 s2e604268 sab851a81 sab962af8 sac782126 sc15cea1f scd7966ce se59e6c5a sec9eedbc sfc061560
 cy/lleoedd/holt-castle	p660aee4b s17de7cc6 s1e6e1625 s25e54526 s263becd6 s3747219e s3ca669ae s593e1eed s66fd4c7d s67a7b33b s6fb09a3c s97bcf109 sc921a9aa sddbd61aa se6fae3d1 sf7d7905c sf9c0fb64 sfc3958c0
 cy/lleoedd/hwylfar-ceirw-and-the-great-orme	p1358445c p964192b8 s02c1cf05 s1872e8e5 s1a223416 s3c7e2040 s403d0500 s4917e54b s574cb2c0 s6be3d53e s6cc35fd3 s76151e91 saa9d91ab sb65d60f2 sf29e0ccd
+cy/lleoedd/inscribed-stones-of-maenclochog-and-morvil	p8df90787 pc93af62a s1247c393 s134025e0 s15fad801 s1750711f s204bb8cf s2664cf28 s4b52d400 s512cdb0e s519d4fa8 s63f889c0 s691c9ff7 s92fcebba s955c8e29 sbf6dc189 sd7354afd se952a0ad sf0bfee1c
+cy/lleoedd/inscribed-stones-of-sealyham-and-llangwarren	p45c0acf2 p4d689efc pf46e6d66 s04b7f8b8 s12cb43ab s141ec961 s3bcceffa s4cc71c6a s4f02bb5f s691c9ff7 s7663f8bf s7d71469c s94e23d4c s955c8e29 sa828589e sb58d8162 sc123d7d5 sd9bdcd7c se416f747
 cy/lleoedd/kenfig-castle	p22fc8e5e s0b65b313 s2ad5e427 s3f92bdab s41c3c6ba s41d4d8a6 s4dce72ab s669e7190 s74d255be s8fd701e8 s93b3c06a s979362a5 saa530c44 sbd51707e scd0811ab sdfa53beb sfede670b
 cy/lleoedd/kidwelly	s0b235548 s0ff20d93 s13165066 s1471d4d6 s15a6a6c8 s18b97817 s45ff29c2 s462ef52b s53a13f6c s5c30dfe8 s668c2fc3 s75499044 s84085295 s85e6300b s8ef9404b s90e05968 s94e0ab9e s983be22a s9cdff679 sa740af64 saf59dbba sbda35a98 sc5be4d74 sc819d524 sd20aa819 sd6820f52 sd713a2ae sd870eb22 sdc4de397 sdce0baa2 se259d3f7 se84dd7e3 se9846668 sebe450e1 sec6dc81e sedf7b826 sf2794b30 sf71ae26b sf92e293f
 cy/lleoedd/kidwelly-tinplate	s3c397d9c s69a6c46d s7c1c4f8b s81754169 s865f17cb s982d23d5 sa6a3d561 sa955fad6 se4a6c999 se8108fe7
@@ -1562,6 +1565,8 @@ cy/lleoedd/llys-nefyn	s37adbd66 s48d0748c s4a42c4b9 s4afd1b63 s505adc87 s5362bd3
 cy/lleoedd/llys-y-fran	s02b11bd8 s100795db s23d6bdfe s2cb1a0da s4d7c0013 s4fcd1e03 s5faa1f55 s74bfaf9e s7ceef71f s8b7eb4af s95eeb34c sa51d4ac6 sa8a38fac sd0359fc3 sd2578ad7 se8f0e5a9 se98a31f8 sf9980e91
 cy/lleoedd/llysrhosyr	s01cde68d s09d9da08 s123b6257 s2b7f1316 s3276ab96 s346e1e5a s3781c402 s39acbca3 s3f115ee3 s589dd6a4 s7e291d6d s990111a7 sa03e3de5 sb451edfa sbb032905 sce587897 se234e730 se3edef35 se708fdfb se9f8dbec sef287e85 sf63d4879 sfc911990
 cy/lleoedd/llywernog	p04e2ec01 p9201dbcc s01844c78 s038c8bcd s1c85e364 s4012735b s5e3708a4 s66c0fc00 s69efb30d s70aac3d1 s7a9a31f5 sa290e173 sdc320546 sded2e2b8
+cy/lleoedd/long-barrows-of-gwernyfed-and-llanigon	p8415150b pd6d2d2e9 s149c408f s185e9ce0 s1b36d7a1 s1d8d02e9 s44a817d4 s48d03158 s4f03ef2f s7bf6dacc s9ee91da7 sce6746f3 sd1f6f391 sd559db56
+cy/lleoedd/long-barrows-of-talgarth-and-llangors	p61d75f0b pa06f283f pb1d37bfb s0499c992 s0501f9b3 s13edc17e s172252bb s3a5fbe6d s3addb336 s44bf3cb5 s646594a2 s7a692f5a s82f879eb s8d035830 s8f1241e2 s944c04e8 s9dcc6626 sa1c03e9f saa2068a5 sd69c3453
 cy/lleoedd/loughor-castle	pe621e2a5 s13165066 s2c17e9a9 s4127b863 s532bfe87 s8dc9dffd s93c79bfe sc034d36f sd04db5fe sdd99d64c
 cy/lleoedd/machynlleth	p7b74cb13 s177d7262 s2138659e s278b77a0 s369fa420 s49b71a99 s4f6e10b0 s51e71eb2 s63eed2ff s679616b5 s6e4b569b s75afe3b1 s7dbf7c6a s8138f640 s8894f5b2 s982b9ba3 sa9af291b sa9ccaa82 sb93f9f8f sc632282c sd865afca se0d3d5c1 se3733c68 sedf7d24d sf46488a6
 cy/lleoedd/maen-chwyf-and-the-stones-of-rhosybol	p05dcb51c pdaa30d5e s04251596 s18ddade4 s257f6f9d s29de5bdf s2a1a9b67 s3c259005 s49ca5fd2 s5909d39d s5db35de0 s5fb36d89 s6621b503 s9ba53c4c sa2d71a5c sc799fb8a scac83355 sef56ef64 sf3c0bf4a
@@ -1613,6 +1618,7 @@ cy/lleoedd/newtown-textile-museum	s45646498 s5421ac83 s5b30e463 s5f1a9dfc s6c16b
 cy/lleoedd/nidum-roman-fort	p7c35e34b s0478184b s0bf7c874 s1139ba60 s11e7681d s1b5498ea s1b6cd157 s2c17e9a9 s3497a8d6 s413d49b6 s5489b0db s89825a2e sbd13177d sc120a3e3 sc606ca44 sc60bf83d sc7dd0b27 sd07af936 sdd99d64c sdf762ff1 sfd4a167a
 cy/lleoedd/north-wales-baptist-college	s03639d6c s154ec84b s3dd5fc50 s5028c569 s595f49b9 s5c1d908d s6dd26dc4 s7524547b s7a0ad9c3 s7ae4ac40 s7b75d072 s935531eb s94bbe73d sd2ebf969 sd347a05d sd483777b sda4d063a seeee5207
 cy/lleoedd/offasdyke	p2259c93b s7a536827 s8bb349f8 s9088965f s93c758b6 sbd54ce6b sd19bb63d sd2bc1f9a sdb821381 se52c1940 sed941f03 sfa41759c
+cy/lleoedd/ogham-stones-of-cilgerran-and-bridell	p3f62b1ec pc981d700 s140786e5 s19b0471d s1bcde0a3 s387f470a s394da058 s5babe471 s6825d724 s6d18e502 s849e48aa s88d3edf2 s8a98415a s98fa42d1 s9e9915be s9f3e2685 sb598bed0 sb9b9901d scff34ab5 se131aab7 seb91ed81 sf2ed95e7 sfc3d9756
 cy/lleoedd/ogmore-castle	p45a1f40b s0d309b9a s0d50ca8b s1bfcb2b5 s1e9bc431 s34a33b0e s3ea53776 s45ff29c2 s4b5bafda s4bf8c022 s5c30dfe8 s6b2e5f65 s71fc2b8d s7271c507 s75499044 s84085295 s93b3c06a sc0e8671e sc43d802e sc974904f sd9f52cfe seb02e166 sebe450e1 sedf7b826
 cy/lleoedd/old-beaupre-castle	p74e810e5 s2209b9d2 s259b4a04 s314ee095 s4906dde6 s66c66f5b s67a02852 s70e18e57 sb5a22bd3 sbd97a933 sdfc21e88 sf3818877 sfb675cba sfcc233ae
 cy/lleoedd/oriel-ynys-mon	s0471ef4e s14fb11f8 s16859749 s1dee93f1 s1ed11590 s260057ec s32bd2017 s3a5f2180 s3dd9ae2f s413d49b6 s43ea473a s4bcc75e8 s589dd6a4 s6fce2fb7 s793e961d s7c193058 s8354b0ff sbcd92a45 sd6d3a095 sdc86291a se2d56b2c se3edef35 sfa408095
@@ -1629,6 +1635,7 @@ cy/lleoedd/pen-dinas	s03896729 s2338fb84 s3c868c24 s711bb841 s98a2696e sa9be4831
 cy/lleoedd/pen-y-corddyn	s14588fe1 s219af95c s6294bcc0 s6af52cff s7dfdfb2b s93a7f0a2 s9550bcea s9b346775 sa58dc8d4 sc0398089 sd4bffa11 se303a60e
 cy/lleoedd/pen-y-crug	s668ad4dc sa27dabfb sbc07e9f2 sbc96945b sc500e95a sc9b65bc0 sd07dcfc9 sf98737b8
 cy/lleoedd/pen-y-gaer-llanbedr	s07aa600f s0fab0947 s3577d10a s4f2b95b4 s564c7bec s5e7adab2 s8261943c sb0f50b0a sb5268a87
+cy/lleoedd/penally-cross-knightston-and-llan	p6d6c3294 p8b800478 s0c63ce4d s0e01e27f s1ad54717 s2e28243b s4f65cda5 s6397dc9a s7ae4aebf s7b5c8676 s8b56c3ce s95fc403c sa8bed4cf sad512df7 scfdc1e92 sd14bd140 sdb8a981f sdeb4c884 sf3cc7f63
 cy/lleoedd/penarth-fawr	p4f1bd5cc s06ef6dd9 s18b51342 s297b8a2b s2fbdf508 s3aea4ba6 s49ca8a37 s64d1ae53 s7f7e78b8 s9b505ece sb995b8b2 sc4ef048a sce173b7e sdc9ac863 sf79ad34c sfb0f81a8
 cy/lleoedd/pencoed-castle	p1cb90104 s458e88a3 s701c4366 s8a80047f s956de582 s966f38cf se58d0da9
 cy/lleoedd/penfro	p1a6961f0 p6e1b8829 pbf729bff s15dad0af s1635cfbc s37390012 s4793dc61 s4976367b s4a84dd28 s4b731907 s4e02803c s54bafd90 s5f7b1bb4 s70bb6512 s72fb783c s7364a211 s7881ee3e s9507b12e s9ed3ab88 sa620f929 sb0a32627 sb4407fbc sb4783d83 sb9a63727 sba257611 sbce99f21 sbdc86d98 sbe3ba9ea sbffec509 sc9d5ea0d sd194196a sd1c00df5 see399e43 see5b018f sf7dbb74f sf8916b40 sf89f8076 sffbe869f
@@ -1702,6 +1709,7 @@ cy/lleoedd/stdavids	p057ae525 p17ffe9cb peca9dee1 s00f93352 s0a966564 s0d33a884 
 cy/lleoedd/stfagans	p1bdccd6d s1b6f8fce s2be791d8 s3257a82f s39a56508 s39bde471 s39e16a8e s3f115ee3 s6ead0915 s7925a28e s79e34557 s95260544 s994b6db4 sa9dff585 sb12de363 sb23be03e se84915a1 sebdda15d sec986a55 sf1e2c12e sf9d2ad2b
 cy/lleoedd/stilltud-church	s0290783f s03bdc3b9 s2db51229 s2e6d58f5 s39b31c4d s3a0f0130 s49ada132 s5277d25d s52989169 s58e32863 s5c3d89fe s6a9311e2 s7f9ab0c9 s88297aea s985b9cbc sa78a790b sa91c2e77 saac584bd saad5fa79 sb849caab sc249991d se17345cd
 cy/lleoedd/stnons	s0b0d1ea4 s1427c8e8 s6396b212 s69859fe5 s83941b5f s94b8e4a2 s9d9d219d sab505347 sb238c969 sb513baca sc6af2da7 se58b26e8 se772de09 sfcb36922
+cy/lleoedd/stones-and-crosses-of-crymych-and-boncath	p173dfa25 p3b4e161b s00502627 s0b6ad596 s18a717d2 s381afe04 s557e09ce s62550d26 s7a95c78f s9637ad3c s9cd35e5e sa2299bf0 sc2c312e2 sda4249cc sdfec199e
 cy/lleoedd/stones-and-crosses-of-dinas	p3412adce pa88922a4 s08ede3b8 s1ade2802 s33fc901a s34b56863 s4073e10c s72736c5c s7b3707c1 s7f00c241 s87cbb499 s885a5efe s919b9450 s9d90cca0 s9dc45ee5 saa189621 sb96caa1c sc311bd8d sc78d71a8 scc167e07 sd40272d2 sdf204386 sf487c0cc sf9debde9
 cy/lleoedd/stones-of-cynwyl-elfed-and-llangeler	p2f491e93 s0a7c61cd s0f8e8890 s30415395 s38b8efbe s3d83118b s67c256fa s69cc11b3 s797b2a7e s9ba5a18b sa44104d5 scb17f91f sd43a829c sd4cc8e13 sd6205133 se5c71b1b sea859ead sf04cf450 sf06fd24e sf0b3a55b sfb566d0d
 cy/lleoedd/stones-of-efailwen-and-the-taf	pe626a030 s153919c9 s199ddabb s2062b61a s30415395 s36d8fe1e s38b8efbe s3d83118b s4c392cad s611d2ea3 s67c256fa s6eb68e4d s7d2eb4b7 s868d8a17 sa44104d5 sb1b18826 sd43a829c sd6205133 sd7823375 sda32f37c se2434ad8 sf06fd24e
@@ -3220,7 +3228,6 @@ cy/testunau/meilir-moliant-i-dduw	s248bd662 s2a36ec03 s432a4384 s588a39bc s7e507
 cy/testunau/meilir-oedaf-oed	s07297a79 s432a4384 s588a39bc s82de3935 s86f6c56e s8bed9a5e s9d71cccd sb742544c sdda9ff46 se84a01ed se84b2e5e
 cy/testunau/meilir-awdl-weddi	s432a4384 se84b2e5e
 cy/testunau/meilir-divri-divroed	s0d2d3ca4 s1dcd0d18 s302514dd s432a4384 s542dd06a s5a82631a s9d71cccd sc5eace21 sd462a10c se6cd41af se84b2e5e seb9d8cd9 sf4d9b20e
-cy/testunau/meilir-divri-divroed	s432a4384 se84b2e5e
 cy/testunau/meilir-goreu-guaredret	s07297a79 s1dcd0d18 s248bd662 s2a495916 s302514dd s3ef63542 s432a4384 s542dd06a s73d5a764 s8bed9a5e s8e03b761 s8e54c47a sb281ad58 sc8c8d2e5 sd462a10c sdda9ff46 se6cd41af se834b4f4 se84a01ed se84b2e5e sec83c65f
 cy/testunau/meilir-moliant-i-dduw	s432a4384 se84b2e5e
 cy/testunau/meilir-oedaf-oed	s432a4384 se84b2e5e
@@ -6074,6 +6081,7 @@ en/places/cricieth	p09966319 p4c832221 s096b0a6a s0ec4074e s33fe789d s3dffd478 s
 en/places/crickhowell-castle	p9f1d4c0e s40b39338 s60391637 s67cf3dfe s7326f8bb s9ebe4c70 sa127a22c sa501d61f sfef59766
 en/places/cromlechs-coity-tythegston-creigiau	p063d6373 s02f6c83c s04988b5a s06392f1c s26e193f8 s3d83db6a s4c661be4 s526ad112 s62f2a314 s64c97689 s72126c11 s7dae9743 s7f4e7c31 s82baf69b s84d10e5e sa2ae792d sc131e5a6 sc168392a sd42eedea sdac576d2 se39c86f1 sec9eedbc
 en/places/crosses-and-holy-well-of-cwm-gwaun	p8a5c7e47 p906dc352 s03708798 s0382b3f2 s1596f964 s183d3be2 s27b7a5ab s326fd511 s332790dd s33fc901a s34b56863 s3ed79b64 s5270ecf1 s6a314787 s71cc5ddf s7f00c241 s919b9450 sa9c92dd0 sb1b9faa1 sb77e67c4 sb97b795a scc167e07 sce9d2275 sd40272d2
+en/places/crosses-of-eglwyswrw-and-nevern	pdbc416aa s1172545a s126d316e s183e2ec5 s1d400e90 s2a4d75bf s43b2aceb s4be5e084 s5a81d55e s65b534e5 s7b1461c3 s7c9e159c s822eafca s829693aa s8bba2514 s96f6e737 sa20dd97c saa5de17a sb271b4d1 sebdf5656
 en/places/crug-eryr-castle	p4abedbd9 s2f832278 s551af331 s5d7b7205 s6787feb8 s8dbf7728 sa0c5b142 sca1b39a8 sd8639b92 sf2a93996
 en/places/crug-hywel	s3ffc2b55 s48302f16 s4bdf8320 s9b4234c1 sa08c3b36 saf0c61f6 sb4c1b32c sc45a391b se13f9453 sf34fc0f6
 en/places/cwmhir	s0ff4dee4 s13dcb94c s31a955fe s359d3ece s3e47953e s4542b83a s5751dea6 s64be80fe s6fc88c11 s7860cb04 s7aaf68bc sa2c452ec sb59ce409 sbaece92e sbda35a98 sd0f25686 sda7b1ad8 sdaaadd9e see408010 sf949853c
@@ -6176,6 +6184,8 @@ en/places/henllan-chapel	s78e5c585 s79495aa5 s7ce8d549 s88a4f974 s99b853ba sb5cc
 en/places/heston-brake-and-thornwell-long-barrows	p1de000c4 p2a8ffb90 s0d03be10 s0fcc7e04 s2e604268 sab851a81 sab962af8 sac782126 sc15cea1f scd7966ce se59e6c5a sec9eedbc sfc061560
 en/places/holt-castle	p660aee4b s17de7cc6 s1e6e1625 s25e54526 s263becd6 s3747219e s3ca669ae s593e1eed s66fd4c7d s67a7b33b s6fb09a3c s97bcf109 sc921a9aa sddbd61aa se6fae3d1 sf7d7905c sf9c0fb64 sfc3958c0
 en/places/hwylfar-ceirw-and-the-great-orme	p1358445c p964192b8 s02c1cf05 s1872e8e5 s1a223416 s3c7e2040 s403d0500 s4917e54b s574cb2c0 s6be3d53e s6cc35fd3 s76151e91 saa9d91ab sb65d60f2 sf29e0ccd
+en/places/inscribed-stones-of-maenclochog-and-morvil	p8df90787 pc93af62a s1247c393 s134025e0 s15fad801 s1750711f s204bb8cf s2664cf28 s4b52d400 s512cdb0e s519d4fa8 s63f889c0 s691c9ff7 s92fcebba s955c8e29 sbf6dc189 sd7354afd se952a0ad sf0bfee1c
+en/places/inscribed-stones-of-sealyham-and-llangwarren	p45c0acf2 p4d689efc pf46e6d66 s04b7f8b8 s12cb43ab s141ec961 s3bcceffa s4cc71c6a s4f02bb5f s691c9ff7 s7663f8bf s7d71469c s94e23d4c s955c8e29 sa828589e sb58d8162 sc123d7d5 sd9bdcd7c se416f747
 en/places/kenfig-castle	p22fc8e5e s0b65b313 s2ad5e427 s3f92bdab s41c3c6ba s41d4d8a6 s4dce72ab s669e7190 s74d255be s8fd701e8 s93b3c06a s979362a5 saa530c44 sbd51707e scd0811ab sdfa53beb sfede670b
 en/places/kidwelly	s0b235548 s0ff20d93 s13165066 s1471d4d6 s15a6a6c8 s18b97817 s45ff29c2 s462ef52b s53a13f6c s5c30dfe8 s668c2fc3 s75499044 s84085295 s85e6300b s8ef9404b s90e05968 s94e0ab9e s983be22a s9cdff679 sa740af64 saf59dbba sbda35a98 sc5be4d74 sc819d524 sd20aa819 sd6820f52 sd713a2ae sd870eb22 sdc4de397 sdce0baa2 se259d3f7 se84dd7e3 se9846668 sebe450e1 sec6dc81e sedf7b826 sf2794b30 sf71ae26b sf92e293f
 en/places/kidwelly-tinplate	s3c397d9c s69a6c46d s7c1c4f8b s81754169 s865f17cb s982d23d5 sa6a3d561 sa955fad6 se4a6c999 se8108fe7
@@ -6225,6 +6235,8 @@ en/places/llys-nefyn	s37adbd66 s48d0748c s4a42c4b9 s4afd1b63 s505adc87 s5362bd3c
 en/places/llys-y-fran	s02b11bd8 s100795db s23d6bdfe s2cb1a0da s4d7c0013 s4fcd1e03 s5faa1f55 s74bfaf9e s7ceef71f s8b7eb4af s95eeb34c sa51d4ac6 sa8a38fac sd0359fc3 sd2578ad7 se8f0e5a9 se98a31f8 sf9980e91
 en/places/llysrhosyr	s01cde68d s09d9da08 s123b6257 s2b7f1316 s3276ab96 s346e1e5a s3781c402 s39acbca3 s3f115ee3 s589dd6a4 s7e291d6d s990111a7 sa03e3de5 sb451edfa sbb032905 sce587897 se234e730 se3edef35 se708fdfb se9f8dbec sef287e85 sf63d4879 sfc911990
 en/places/llywernog	p04e2ec01 p9201dbcc s01844c78 s038c8bcd s1c85e364 s4012735b s5e3708a4 s66c0fc00 s69efb30d s70aac3d1 s7a9a31f5 sa290e173 sdc320546 sded2e2b8
+en/places/long-barrows-of-gwernyfed-and-llanigon	p8415150b pd6d2d2e9 s149c408f s185e9ce0 s1b36d7a1 s1d8d02e9 s44a817d4 s48d03158 s4f03ef2f s7bf6dacc s9ee91da7 sce6746f3 sd1f6f391 sd559db56
+en/places/long-barrows-of-talgarth-and-llangors	p61d75f0b pa06f283f pb1d37bfb s0499c992 s0501f9b3 s13edc17e s172252bb s3a5fbe6d s3addb336 s44bf3cb5 s646594a2 s7a692f5a s82f879eb s8d035830 s8f1241e2 s944c04e8 s9dcc6626 sa1c03e9f saa2068a5 sd69c3453
 en/places/loughor-castle	pe621e2a5 s13165066 s2c17e9a9 s4127b863 s532bfe87 s8dc9dffd s93c79bfe sc034d36f sd04db5fe sdd99d64c
 en/places/machynlleth	p7b74cb13 s177d7262 s2138659e s278b77a0 s369fa420 s49b71a99 s4f6e10b0 s51e71eb2 s63eed2ff s679616b5 s6e4b569b s75afe3b1 s7dbf7c6a s8138f640 s8894f5b2 s982b9ba3 sa9af291b sa9ccaa82 sb93f9f8f sc632282c sd865afca se0d3d5c1 se3733c68 sedf7d24d sf46488a6
 en/places/maen-chwyf-and-the-stones-of-rhosybol	p05dcb51c pdaa30d5e s04251596 s18ddade4 s257f6f9d s29de5bdf s2a1a9b67 s3c259005 s49ca5fd2 s5909d39d s5db35de0 s5fb36d89 s6621b503 s9ba53c4c sa2d71a5c sc799fb8a scac83355 sef56ef64 sf3c0bf4a
@@ -6276,6 +6288,7 @@ en/places/newtown-textile-museum	s45646498 s5421ac83 s5b30e463 s5f1a9dfc s6c16bf
 en/places/nidum-roman-fort	p7c35e34b s0478184b s0bf7c874 s1139ba60 s11e7681d s1b5498ea s1b6cd157 s2c17e9a9 s3497a8d6 s413d49b6 s5489b0db s89825a2e sbd13177d sc120a3e3 sc606ca44 sc60bf83d sc7dd0b27 sd07af936 sdd99d64c sdf762ff1 sfd4a167a
 en/places/north-wales-baptist-college	s03639d6c s154ec84b s3dd5fc50 s5028c569 s595f49b9 s5c1d908d s6dd26dc4 s7524547b s7a0ad9c3 s7ae4ac40 s7b75d072 s935531eb s94bbe73d sd2ebf969 sd347a05d sd483777b sda4d063a seeee5207
 en/places/offasdyke	p2259c93b s7a536827 s8bb349f8 s9088965f s93c758b6 sbd54ce6b sd19bb63d sd2bc1f9a sdb821381 se52c1940 sed941f03 sfa41759c
+en/places/ogham-stones-of-cilgerran-and-bridell	p3f62b1ec pc981d700 s140786e5 s19b0471d s1bcde0a3 s387f470a s394da058 s5babe471 s6825d724 s6d18e502 s849e48aa s88d3edf2 s8a98415a s98fa42d1 s9e9915be s9f3e2685 sb598bed0 sb9b9901d scff34ab5 se131aab7 seb91ed81 sf2ed95e7 sfc3d9756
 en/places/ogmore-castle	p45a1f40b s0d309b9a s0d50ca8b s1bfcb2b5 s1e9bc431 s34a33b0e s3ea53776 s45ff29c2 s4b5bafda s4bf8c022 s5c30dfe8 s6b2e5f65 s71fc2b8d s7271c507 s75499044 s84085295 s93b3c06a sc0e8671e sc43d802e sc974904f sd9f52cfe seb02e166 sebe450e1 sedf7b826
 en/places/old-beaupre-castle	p74e810e5 s2209b9d2 s259b4a04 s314ee095 s4906dde6 s66c66f5b s67a02852 s70e18e57 sb5a22bd3 sbd97a933 sdfc21e88 sf3818877 sfb675cba sfcc233ae
 en/places/oriel-ynys-mon	s0471ef4e s14fb11f8 s16859749 s1dee93f1 s1ed11590 s260057ec s32bd2017 s3a5f2180 s3dd9ae2f s413d49b6 s43ea473a s4bcc75e8 s589dd6a4 s6fce2fb7 s793e961d s7c193058 s8354b0ff sbcd92a45 sd6d3a095 sdc86291a se2d56b2c se3edef35 sfa408095
@@ -6292,6 +6305,7 @@ en/places/pen-dinas	s03896729 s2338fb84 s3c868c24 s711bb841 s98a2696e sa9be4831 
 en/places/pen-y-corddyn	s14588fe1 s219af95c s6294bcc0 s6af52cff s7dfdfb2b s93a7f0a2 s9550bcea s9b346775 sa58dc8d4 sc0398089 sd4bffa11 se303a60e
 en/places/pen-y-crug	s668ad4dc sa27dabfb sbc07e9f2 sbc96945b sc500e95a sc9b65bc0 sd07dcfc9 sf98737b8
 en/places/pen-y-gaer-llanbedr	s07aa600f s0fab0947 s3577d10a s4f2b95b4 s564c7bec s5e7adab2 s8261943c sb0f50b0a sb5268a87
+en/places/penally-cross-knightston-and-llan	p6d6c3294 p8b800478 s0c63ce4d s0e01e27f s1ad54717 s2e28243b s4f65cda5 s6397dc9a s7ae4aebf s7b5c8676 s8b56c3ce s95fc403c sa8bed4cf sad512df7 scfdc1e92 sd14bd140 sdb8a981f sdeb4c884 sf3cc7f63
 en/places/penarth-fawr	p4f1bd5cc s06ef6dd9 s18b51342 s297b8a2b s2fbdf508 s3aea4ba6 s49ca8a37 s64d1ae53 s7f7e78b8 s9b505ece sb995b8b2 sc4ef048a sce173b7e sdc9ac863 sf79ad34c sfb0f81a8
 en/places/pencoed-castle	p1cb90104 s458e88a3 s701c4366 s8a80047f s956de582 s966f38cf se58d0da9
 en/places/penfro	p1a6961f0 p6e1b8829 pbf729bff s15dad0af s1635cfbc s37390012 s4793dc61 s4976367b s4a84dd28 s4b731907 s4e02803c s54bafd90 s5f7b1bb4 s70bb6512 s72fb783c s7364a211 s7881ee3e s9507b12e s9ed3ab88 sa620f929 sb0a32627 sb4407fbc sb4783d83 sb9a63727 sba257611 sbce99f21 sbdc86d98 sbe3ba9ea sbffec509 sc9d5ea0d sd194196a sd1c00df5 see399e43 see5b018f sf7dbb74f sf8916b40 sf89f8076 sffbe869f
@@ -6365,6 +6379,7 @@ en/places/stdavids	p057ae525 p17ffe9cb peca9dee1 s00f93352 s0a966564 s0d33a884 s
 en/places/stfagans	p1bdccd6d s1b6f8fce s2be791d8 s3257a82f s39a56508 s39bde471 s39e16a8e s3f115ee3 s6ead0915 s7925a28e s79e34557 s95260544 s994b6db4 sa9dff585 sb12de363 sb23be03e se84915a1 sebdda15d sec986a55 sf1e2c12e sf9d2ad2b
 en/places/stilltud-church	s0290783f s03bdc3b9 s2db51229 s2e6d58f5 s39b31c4d s3a0f0130 s49ada132 s5277d25d s52989169 s58e32863 s5c3d89fe s6a9311e2 s7f9ab0c9 s88297aea s985b9cbc sa78a790b sa91c2e77 saac584bd saad5fa79 sb849caab sc249991d se17345cd
 en/places/stnons	s0b0d1ea4 s1427c8e8 s6396b212 s69859fe5 s83941b5f s94b8e4a2 s9d9d219d sab505347 sb238c969 sb513baca sc6af2da7 se58b26e8 se772de09 sfcb36922
+en/places/stones-and-crosses-of-crymych-and-boncath	p173dfa25 p3b4e161b s00502627 s0b6ad596 s18a717d2 s381afe04 s557e09ce s62550d26 s7a95c78f s9637ad3c s9cd35e5e sa2299bf0 sc2c312e2 sda4249cc sdfec199e
 en/places/stones-and-crosses-of-dinas	p3412adce pa88922a4 s08ede3b8 s1ade2802 s33fc901a s34b56863 s4073e10c s72736c5c s7b3707c1 s7f00c241 s87cbb499 s885a5efe s919b9450 s9d90cca0 s9dc45ee5 saa189621 sb96caa1c sc311bd8d sc78d71a8 scc167e07 sd40272d2 sdf204386 sf487c0cc sf9debde9
 en/places/stones-of-cynwyl-elfed-and-llangeler	p2f491e93 s0a7c61cd s0f8e8890 s30415395 s38b8efbe s3d83118b s67c256fa s69cc11b3 s797b2a7e s9ba5a18b sa44104d5 scb17f91f sd43a829c sd4cc8e13 sd6205133 se5c71b1b sea859ead sf04cf450 sf06fd24e sf0b3a55b sfb566d0d
 en/places/stones-of-efailwen-and-the-taf	pe626a030 s153919c9 s199ddabb s2062b61a s30415395 s36d8fe1e s38b8efbe s3d83118b s4c392cad s611d2ea3 s67c256fa s6eb68e4d s7d2eb4b7 s868d8a17 sa44104d5 sb1b18826 sd43a829c sd6205133 sd7823375 sda32f37c se2434ad8 sf06fd24e
@@ -6832,7 +6847,6 @@ en/texts/meilir-moliant-i-dduw	s248bd662 s2a36ec03 s432a4384 s588a39bc s7e507192
 en/texts/meilir-oedaf-oed	s07297a79 s432a4384 s588a39bc s82de3935 s86f6c56e s8bed9a5e s9d71cccd sb742544c sdda9ff46 se84a01ed se84b2e5e
 en/texts/meilir-awdl-weddi	s432a4384 se84b2e5e
 en/texts/meilir-divri-divroed	s0d2d3ca4 s1dcd0d18 s302514dd s432a4384 s542dd06a s5a82631a s9d71cccd sc5eace21 sd462a10c se6cd41af se84b2e5e seb9d8cd9 sf4d9b20e
-en/texts/meilir-divri-divroed	s432a4384 se84b2e5e
 en/texts/meilir-goreu-guaredret	s07297a79 s1dcd0d18 s248bd662 s2a495916 s302514dd s3ef63542 s432a4384 s542dd06a s73d5a764 s8bed9a5e s8e03b761 s8e54c47a sb281ad58 sc8c8d2e5 sd462a10c sdda9ff46 se6cd41af se834b4f4 se84a01ed se84b2e5e sec83c65f
 en/texts/meilir-moliant-i-dduw	s432a4384 se84b2e5e
 en/texts/meilir-oedaf-oed	s432a4384 se84b2e5e
