@@ -456,6 +456,8 @@ EXTRA = {
            "Iron Age chariot burials from mainland Europe, Neues Museum, Berlin", "Claddedigaethau cerbyd o Oes yr Haearn o dir mawr Ewrop, Neues Museum, Berlin"),
     "Caerau Fort and St. Mary's - geograph.org.uk - 2435273.jpg": ("Gareth James", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
            "Caerau hillfort and the ruined church of St Mary, on the hill above Ely in west Cardiff", "Bryngaer Caerau ac adfail eglwys y Santes Fair, ar y bryn uwchben Trelái yng ngorllewin Caerdydd"),
+    "Frongoch Internment Camp Memorial and field, Gwynedd 2026 05.jpg": ("Llywelyn2000", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",
+           "The memorial and the camp field at Frongoch, near Bala, in 2026", "Y gofeb a chae’r gwersyll yn Frongoch, ger y Bala, yn 2026"),
     # The seven discoveries of 22 December 2026 (src/lr_rossett_villa.py and the six beside it, all built with src/lrkit.py)
     "Pulford Brook - geograph.org.uk - 4273300.jpg": ("Dave Dunford", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
            "Pulford Brook, the stream beside which the villa and its baths were built", "Nant Pulford, y nant y codwyd y fila a’i baddondy ar ei glan"),
