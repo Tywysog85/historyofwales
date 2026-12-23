@@ -19,7 +19,23 @@ const CASES = [
   ['cy/about', 'Amgueddfeydd', /amgueddfeydd|museums/, null], ['cy/about', 'Fforwm', /fforwm|forum/, null], ['cy/about', 'Siop', /siop|shop/, null],
   ['cy/about', 'Llysoedd Brenhinol', /llysoedd-brenhinol|royal-palaces/, null],
   ['cy/about', 'Fangor', /bangor/i, null],
-  ['en/about', 'Poems XC–CIV (Caniadau XC–CIV)', /seren-foreu-caniadau-90-104/, null], ['cy/about', 'Caniadau XC–CIV (Poems XC–CIV)', /seren-foreu-caniadau-90-104/, null], ['en/about', 'Llewellyn the Great', /llywelyn-fawr|llywelyn-the-great/, null], ['en/about', 'Caernarvon', /caernarfon/, null],
+  ['en/about', 'Poems XC–CIV (Caniadau XC–CIV)', /seren-foreu-caniadau-90-104/, null], ['cy/about', 'Caniadau XC–CIV (Poems XC–CIV)', /seren-foreu-caniadau-90-104/, null], ['en/about', 'Llewellyn the Great', /llywelyn-fawr|llywelyn-the-great/, null],
+  ['en/about', 'Caernarvon', /caernarfon/, null],
+  // family-tree spellings and names not typed in full (site searches, 23 Dec 2026)
+  ['en/about', 'gwellian verch', /(people|pobl)\/gwenllian$/, null],
+  ['cy/about', 'gwellian verch', /(people|pobl)\/gwenllian$/, null],
+  ['en/about', 'Nest vch Rhys', /nest/, null],
+  ['cy/about', 'Nest vch Rhys', /nest/, null],
+  ['en/about', 'gwenhwa', /gwenhwyfar/, null],
+  ['cy/about', 'gwenhwa', /gwenhwyfar/, null],
+  ['en/about', 'edy', /ednyfed-fychan/, null],
+  ['cy/about', 'edy', /ednyfed-fychan/, null],
+  ['en/about', 'Llywelyn ab Gruffudd', /llywelyn-ap-gruffudd$/, null],
+  ['cy/about', 'Llywelyn ab Gruffudd', /llywelyn-ap-gruffudd$/, null],
+  ['en/about', 'Llywelyn ap Iorwerth', /llywelyn-fawr/, null],
+  ['cy/about', 'Llywelyn ap Iorwerth', /llywelyn-fawr/, null],
+  ['en/about', 'tryweri', /tryweryn/, null],
+  ['cy/about', 'tryweri', /tryweryn/, null],
 ];
 (async () => {
   await new Promise(r => server.listen(PORT, r));
