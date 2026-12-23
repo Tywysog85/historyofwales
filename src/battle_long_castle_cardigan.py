@@ -303,7 +303,7 @@ LONG["cardigan1165"] = dict(
         "So by 1153 the old kingdom of Ceredigion was ruled again by the house of Dinefwr, the line of Rhys ap Tewdwr. Only the "
         "castle at the mouth of the Teifi was missing.[[cite:ct-lloyd-1145,pm-hywel-dwb]]",
         "## The castle that held out",
-        "Ceredigion had been won back from the house of Gwynedd by 1153, but one castle in it had never been Welsh. Cardigan, at "
+        "One castle in Ceredigion had never been Welsh. Cardigan, at "
         "the mouth of the Teifi, had held out against the victors of Crug Mawr in 1136, against a Danish fleet in 1138, and against "
         "Hywel and Cynan in 1145.[[cite:ct-lloyd-1136,ct-lloyd-1138,ct-lloyd-1145]] It could be supplied by sea, and its keeper "
         "Robert fitz Stephen held it for the Clares.[[cite:g04-dwb-cadwaladr,ct-lloyd-1145]]",
@@ -440,7 +440,7 @@ LONG["cardigan1165"] = dict(
         "Felly erbyn 1153 roedd hen deyrnas Ceredigion dan reolaeth tŷ Dinefwr eto, llinach Rhys ap Tewdwr. Dim ond y castell ar aber "
         "y Teifi oedd ar goll.[[cite:ct-lloyd-1145,pm-hywel-dwb]]",
         "## Y castell a ddaliodd",
-        "Roedd Ceredigion wedi’i hadennill oddi ar dŷ Gwynedd erbyn 1153, ond roedd un castell ynddi na fu erioed yn Gymreig. Daliasai "
+        "Roedd un castell yng Ngheredigion na fu erioed yn Gymreig. Daliasai "
         "Aberteifi, ar aber y Teifi, yn erbyn buddugwyr Crug Mawr yn 1136, yn erbyn llynges o Ddaniaid yn 1138, ac yn erbyn Hywel a "
         "Chynan yn 1145.[[cite:ct-lloyd-1136,ct-lloyd-1138,ct-lloyd-1145]] Gellid ei gyflenwi o’r môr, a daliai ei geidwad Robert fitz "
         "Stephen ef i’r Clariaid.[[cite:g04-dwb-cadwaladr,ct-lloyd-1145]]",

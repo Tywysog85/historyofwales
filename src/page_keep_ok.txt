@@ -64,3 +64,171 @@ en/towns/machynlleth   fact-check d21-05 read-through: repeated 1404 parliament 
 cy/trefi/machynlleth   fact-check d21-05 read-through: repeated 1404 parliament sentence cut (kept in intro)
 en/people/gwynog   d9 fact-check read-through: repeated Pennant Gwytherin line cut (PR 1800)
 cy/pobl/gwynog   d9 fact-check read-through: repeat cut (PR 1800)
+en/events/the-first-million-pound-cheque   fact-check d26-02 read-through: repeated 1862/1910/1913 coal figures and world coal price line cut (kept in earlier sections)
+cy/digwyddiadau/the-first-million-pound-cheque   fact-check d26-02 read-through: repeats cut
+en/events/the-first-welsh-book   fact-check d26-02 read-through: repeated Prayers section and collector/Arthur summary cut (kept in later sections)
+cy/digwyddiadau/the-first-welsh-book   fact-check d26-02 read-through: repeats cut
+en/events/the-first-welsh-earl   fact-check d26-02 read-through: repeated parentage line and Guto'r Glyn national-leader line cut (kept earlier)
+cy/digwyddiadau/the-first-welsh-earl   fact-check d26-02 read-through: repeats cut
+en/events/the-fort-of-segontium   fact-check d26-02 read-through: repeated Historia Brittonum tomb line and vicus/Mithras line cut (kept once each)
+cy/digwyddiadau/the-fort-of-segontium   fact-check d26-02 read-through: repeats cut
+en/events/the-free-wales-army-at-llyn-celyn   fact-check d26-02 read-through: repeated wires/chant/three-minutes, first-in-uniform and Cayo-Evans badge lines cut (kept earlier)
+cy/digwyddiadau/the-free-wales-army-at-llyn-celyn   fact-check d26-02 read-through: repeats cut
+en/events/the-free-wales-army-trial-ends   fact-check d26-02 read-through: repeated Coslett refused-English line and Afterwards section (books, funeral) cut (told in full later)
+cy/digwyddiadau/the-free-wales-army-trial-ends   fact-check d26-02 read-through: repeats cut
+en/events/the-french-land   fact-check d26-02 read-through: repeated 140 ships/troop numbers and eight-days-at-Woodbury lines cut (told in full elsewhere)
+cy/digwyddiadau/the-french-land   fact-check d26-02 read-through: repeats cut
+en/events/the-general-strike   fact-check d26-02 read-through: repeated TUC-called-off/six-months line cut (kept in The Miners Hold Out)
+cy/digwyddiadau/the-general-strike   fact-check d26-02 read-through: repeat cut
+en/events/the-glamorganshire-canal-opens   fact-check d26-02 read-through: repeated Ironmasters' Canal section and barge/cargo lines cut (told in opening sections)
+cy/digwyddiadau/the-glamorganshire-canal-opens   fact-check d26-02 read-through: repeats cut
+en/events/the-methodist-revival   fact-check d26-05 read-through: repeated birth date, Pryce Davies sermon and preached-across-Wales lines cut (kept in opening)
+cy/digwyddiadau/the-methodist-revival   fact-check d26-05 read-through: repeats cut
+en/events/the-evacuees-arrive   fact-check d26-01 read-through: repeated Nina Bawden / St Fagans lines cut (kept in Carrie's War section)
+cy/digwyddiadau/the-evacuees-arrive   fact-check d26-01 read-through: repeat cut
+en/events/the-faith-of-christ-reaches-britain   fact-check d26-01 read-through: repeated Tertullian and Bede Aaron-and-Julius lines cut (kept in First Bishops and Lamps of the Martyrs)
+cy/digwyddiadau/the-faith-of-christ-reaches-britain   fact-check d26-01 read-through: repeats cut
+en/events/the-ffestiniog-railway-opens   fact-check d26-01 read-through: closing repeat of 1832 Act, oldest company and Russia-India lines trimmed (kept in lede and 1870 section)
+cy/digwyddiadau/the-ffestiniog-railway-opens   fact-check d26-01 read-through: closing repeat trimmed
+en/events/the-first-chapel-at-llanfaches   fact-check d26-01 read-through: repeated Morgan Llwyd and Jessey 1639 lines cut (kept in lede and Morgan Llwyd section)
+cy/digwyddiadau/the-first-chapel-at-llanfaches   fact-check d26-01 read-through: repeats cut
+en/events/the-first-farmers   fact-check d26-01 read-through: repeated Graig Lwyd and Parc Bryn Cegin hall lines cut (kept in Axes for Britain and First Houses)
+cy/digwyddiadau/the-first-farmers   fact-check d26-01 read-through: repeats cut
+en/events/the-first-gorsedd   fact-check d26-01 read-through: repeated Gwyneddigion 1773-77 line and robe colours cut (kept in Stonemason and Nod Cyfrin sections)
+cy/digwyddiadau/the-first-gorsedd   fact-check d26-01 read-through: repeats cut
+en/events/the-first-iron   fact-check d26-01 read-through: twice-repeated 'from other parts of Britain and the Continent' lines cut (kept in Gifts to the Water)
+cy/digwyddiadau/the-first-iron   fact-check d26-01 read-through: repeats cut
+en/events/the-first-king-of-all-wales-falls   fact-check d26-01 read-through: repeated head-and-shield quote, After Gruffudd section and Bristol/Tostig line cut (kept in Chronicle, Kingdoms Again and Harold's Ships sections)
+cy/digwyddiadau/the-first-king-of-all-wales-falls   fact-check d26-01 read-through: repeats cut
+en/events/the-first-map-of-wales   fact-check d26-01 read-through: repeated 'first map of Wales as a region' and 'reprinted until 1741' sections cut (kept in lede and The Map)
+cy/digwyddiadau/the-first-map-of-wales   fact-check d26-01 read-through: repeats cut
+en/events/the-microphone   fact-check d26-05 read-through: repeated Bala/Bardstown, printing telegraph 1855/1860, death date, Hughes Medal, refused-patent and Stokes/induction lines cut (each kept once)
+cy/digwyddiadau/the-microphone   fact-check d26-05 read-through: repeats cut
+en/events/the-mills-of-the-west   fact-check d26-05 read-through: repeated 250-factories/23-mills line and 1976 museum line cut (kept in opening and Keeping the Craft Alive)
+cy/digwyddiadau/the-mills-of-the-west   fact-check d26-05 read-through: repeats cut
+en/events/the-miners-buy-tower   fact-check d26-05 read-through: repeated buy-out (239/£8,000/£2m), march-back balloon and last-deep-pit lines cut (kept in opening sections)
+cy/digwyddiadau/the-miners-buy-tower   fact-check d26-05 read-through: repeats cut
+en/events/the-mirror-of-the-first-ages   fact-check d26-05 read-through: repeated 1716/1740 and nineteenth-century framework line cut (kept in The Edition of 1740)
+cy/digwyddiadau/the-mirror-of-the-first-ages   fact-check d26-05 read-through: repeat cut
+en/events/the-mold-gold-cape   fact-check d26-05 read-through: repeated bronze-strips, plaque and man-or-woman lines cut (kept once each)
+cy/digwyddiadau/the-mold-gold-cape   fact-check d26-05 read-through: repeats cut
+en/events/the-mumbles-railway   fact-check d26-05 read-through: repeated 1804 limestone/coal, French's £20 and 1898 pier lines cut (kept once each)
+cy/digwyddiadau/the-mumbles-railway   fact-check d26-05 read-through: repeats cut
+en/events/the-national-wool-museum-is-founded   fact-check d26-05 read-through: repeated 23-factories line cut (kept in A Trade Worth Keeping)
+cy/digwyddiadau/the-national-wool-museum-is-founded   fact-check d26-05 read-through: repeat cut
+en/events/the-new-river   fact-check d26-05 read-through: repeated family, goldsmith, 1596 charter, MP 1603-28, 1617 lease, funding and 1619 company lines cut (kept in opening sections)
+cy/digwyddiadau/the-new-river   fact-check d26-05 read-through: repeats cut
+en/events/the-mines-royal-act-frees-the-mines-of-wales   fact-check d26-05 read-through: repeated Bushell mint clause and Lewis Morris re-introduction trimmed
+cy/digwyddiadau/the-mines-royal-act-frees-the-mines-of-wales   fact-check d26-05 read-through: repeats trimmed
+en/events/the-empire-games-in-cardiff   fact-check d26-00 read-through: repeated medal paragraph cut (one duplicate cite mark of the same source)
+cy/digwyddiadau/the-empire-games-in-cardiff   fact-check d26-00 read-through: repeated medal paragraph cut (one duplicate cite mark)
+en/events/the-guns-fall-silent   fact-check d26-03 read-through: repeated Compiègne and memorial-figures lines cut (one duplicate cite mark of the same source)
+cy/digwyddiadau/the-guns-fall-silent   fact-check d26-03 read-through: repeated lines cut (one duplicate cite mark)
+en/events/the-last-invasion-of-britain   fact-check d26-04 read-through: short opening sections (landing, Cawdor, memorial stone, Jemima, tapestry) cut, all told again in full below
+cy/digwyddiadau/the-last-invasion-of-britain   fact-check d26-04 read-through: repeats cut
+en/events/the-letters-come-to-epynt   fact-check d26-04 read-through: repeated St David's Day, Jim Griffiths, lambing, door and Waunlwyd lines cut; 'I do not think' opinion and empty 'end of a whole Welsh world' line replaced
+cy/digwyddiadau/the-letters-come-to-epynt   fact-check d26-04 read-through: repeats cut
+en/events/the-life-of-saint-david   fact-check d26-04 read-through: repeated 'do the little things' section cut (Welsh words kept in His Last Sermon)
+cy/digwyddiadau/the-life-of-saint-david   fact-check d26-04 read-through: repeat cut
+en/events/the-llanidloes-rising   fact-check d26-04 read-through: repeated 'among the first in Wales to ask for the vote' paragraph cut
+cy/digwyddiadau/the-llanidloes-rising   fact-check d26-04 read-through: repeat cut
+en/events/the-lord-rhys-dies   fact-check d26-04 read-through: third 'head and shield' quote and repeated Rhys Gryg burial line cut; 'buried there too' (wrongly read as Llandeilo) made clear
+cy/digwyddiadau/the-lord-rhys-dies   fact-check d26-04 read-through: repeats cut
+en/events/the-mabinogion-in-english   fact-check d26-04 read-through: repeated 'Tegid's copy of the Red Book' (twice) and 'first to see the Arthurian romances' lines cut
+cy/digwyddiadau/the-mabinogion-in-english   fact-check d26-04 read-through: repeats cut
+en/events/the-menai-bridge   fact-check d26-04 read-through: repeated 102-feet and iron-to-steel chain lines trimmed; 579 ft (clashing with 577 ft) dropped
+cy/digwyddiadau/the-menai-bridge   fact-check d26-04 read-through: repeats trimmed
+en/events/the-message-of-peace-and-goodwill   fact-check d26-04 read-through: repeated 1925 joint broadcast / 101 languages section and Morse-code line cut (kept later and in the lede source)
+cy/digwyddiadau/the-message-of-peace-and-goodwill   fact-check d26-04 read-through: repeats cut
+en/events/the-red-lady-is-found   fact-check d27-01 read-through: repeated 1822 first-finds and Oxford lines cut
+cy/digwyddiadau/the-red-lady-is-found   fact-check d27-01 read-through: repeated 1822 first-finds and Oxford lines cut
+en/events/the-senedd-building-opens   fact-check d27-01 read-through: repeated openness, funnel/heating, cedar and 2001 stop lines cut (told elsewhere on page)
+cy/digwyddiadau/the-senedd-building-opens   fact-check d27-01 read-through: repeated openness, funnel/heating, cedar and 2001 stop lines cut
+en/events/the-slate-museum-opens-at-llanberis   fact-check d27-01 read-through: repeated 'museum opened in 1972' line cut (told in lead and earlier section)
+cy/digwyddiadau/the-slate-museum-opens-at-llanberis   fact-check d27-01 read-through: repeated 1972 opening line cut
+en/events/the-new-testament-in-welsh   fact-check d27-00 read-through: repeated translators list, Prayer Book date, Printed in London and Morgan lines cut (kept in base)
+cy/digwyddiadau/the-new-testament-in-welsh   fact-check d27-00 read-through: repeats cut (kept in base)
+en/events/the-pennal-letter   fact-check d27-00 read-through: repeated French-support, 2000 loan, articles and date lines cut (kept elsewhere on page)
+cy/digwyddiadau/the-pennal-letter   fact-check d27-00 read-through: repeats cut (kept elsewhere on page)
+en/events/the-pillar-of-eliseg   fact-check d27-00 read-through: repeated Lhuyd 1696 and inscription lines cut (kept in base)
+cy/digwyddiadau/the-pillar-of-eliseg   fact-check d27-00 read-through: repeats cut (kept in base)
+en/events/the-psalms-in-song   fact-check d27-00 read-through: repeated burial, canon, school, Cynwal and reprint lines cut (kept in base)
+cy/digwyddiadau/the-psalms-in-song   fact-check d27-00 read-through: repeats cut (kept in base)
+en/events/the-quarrymens-union-is-founded   fact-check d27-00 read-through: repeated 1865 attempt, bargain, Parry, Arafon, Robert Jones and 1923 lines cut (kept in base)
+cy/digwyddiadau/the-quarrymens-union-is-founded   fact-check d27-00 read-through: repeats cut (kept in base)
+en/events/the-red-book-of-hergest   fact-check d27-00 read-through: repeated Hergest name, scribes, Ynysdawy, Maister of Brut and Wilkins 1701 lines cut (kept in base)
+cy/digwyddiadau/the-red-book-of-hergest   fact-check d27-00 read-through: repeats cut (kept in base)
+en/events/the-peak-of-coal   fact-check d27-00: 1920 Barry line corrected to 1913 and repeated 1913 output line merged (cites kept)
+cy/digwyddiadau/the-peak-of-coal   fact-check d27-00: Barry date corrected, repeat merged
+en/events/under-milk-wood   fact-check d27-04 read-through: 1972 film told twice (Film Hub Wales cite copy cut, film still sourced); 2014 BBC cast merged into one passage
+cy/digwyddiadau/under-milk-wood   fact-check d27-04 read-through: 1972 film told twice, first copy cut; 2014 cast merged
+en/events/victory-at-bryn-derwin   fact-check d27-04 read-through: repeated Woodstock, one-hour, Dafydd-freed and both-taken lines cut (each told again on the page)
+cy/digwyddiadau/victory-at-bryn-derwin   fact-check d27-04 read-through: repeated Woodstock, one-hour, Dafydd-freed and both-taken lines cut
+en/events/victory-at-hyddgen   fact-check d27-04 read-through: chronicle 120/1,500/200 account, 'great fame' and leader-of-all-Wales lines told 3-4 times, repeats cut
+cy/digwyddiadau/victory-at-hyddgen   fact-check d27-04 read-through: repeated chronicle, clod and arweinydd lines cut
+en/events/the-welsh-bible   fact-check d27-03 read-through: repeated birthplace, monk, bishoprics and death-date lines cut (kept earlier on page)
+cy/digwyddiadau/the-welsh-bible   fact-check d27-03 read-through: repeats cut (kept earlier on page)
+en/events/the-welsh-not   fact-check d27-03 read-through: repeated 'Welsh Note' name and 'no law forbade' lines cut (kept in same section)
+cy/digwyddiadau/the-welsh-not   fact-check d27-03 read-through: repeats cut
+en/events/the-welsh-office   fact-check d27-03 read-through: repeated 1965 founding and first-duties lines cut (kept in intro and earlier section)
+cy/digwyddiadau/the-welsh-office   fact-check d27-03 read-through: repeats cut
+en/events/the-welsh-revolt   fact-check d27-03 read-through: repeated Lloyd George opposition sentence cut (kept in base)
+cy/digwyddiadau/the-welsh-revolt   fact-check d27-03 read-through: repeat cut
+en/events/the-welsh-rugby-union   fact-check d27-03 read-through: repeated Blackheath match, stadium, Mullock secretary and Chambers lines cut (kept in base and later sections)
+cy/digwyddiadau/the-welsh-rugby-union   fact-check d27-03 read-through: repeats cut
+en/events/the-white-book-of-rhydderch   fact-check d27-03 read-through: repeated stories list, Strata Florida date, translations and Peniarth lines cut (kept in base)
+cy/digwyddiadau/the-white-book-of-rhydderch   fact-check d27-03 read-through: repeats cut
+en/events/the-wisest-of-kings   fact-check d27-03 read-through: repeated Lloyd 'gwledig' reading, seventh-century lettering and church-name lines cut (kept in base)
+cy/digwyddiadau/the-wisest-of-kings   fact-check d27-03 read-through: repeats cut
+en/events/thomas-button-in-hudson-bay   fact-check d27-03 read-through: duplicate 'New Wales' section, Mansel Island, 1616 and 1631 lines cut (kept in base and later sections)
+cy/digwyddiadau/thomas-button-in-hudson-bay   fact-check d27-03 read-through: repeats cut
+en/events/thomas-charless-schools   fact-check d27-03 read-through: repeated curacy, teachers, 1802 plea, Mary Jones, Geiriadur and Saunderson lines cut (kept in base and later sections)
+cy/digwyddiadau/thomas-charless-schools   fact-check d27-03 read-through: repeats cut
+en/events/tinopolis   fact-check d27-03 read-through: repeated McKinley rush ('As I have told above') and Yspitty 1957 lines cut (kept earlier on page)
+cy/digwyddiadau/tinopolis   fact-check d27-03 read-through: repeats cut
+en/events/tinplate-at-pontypool   fact-check d27-03: two-sided 'sources do not agree' sentence cut (EDITORIAL no-doubt rule) and repeated Capel line cut
+cy/digwyddiadau/tinplate-at-pontypool   fact-check d27-03: doubt sentence and repeat cut
+en/events/the-tryweryn-act   fact-check d27-02 read-through: repeated water-need, private-bill, vote and royal-assent lines cut, cites merged
+cy/digwyddiadau/the-tryweryn-act   fact-check d27-02 read-through: repeated water-need, private-bill, vote and royal-assent lines cut, cites merged
+en/events/victory-at-moel-y-don   fact-check d27-05 read-through: repeated base, heaviest-defeat and Peckham-answers lines cut (facts keep cites)
+cy/digwyddiadau/victory-at-moel-y-don   fact-check d27-05 read-through: repeated base, heaviest-defeat and Peckham-answers lines cut (facts keep cites)
+en/events/wales-and-france-make-a-treaty   fact-check d27-05 read-through: repeated 12 Jan 1405 ratification section cut (kept in Llanbadarn paragraph)
+cy/digwyddiadau/wales-and-france-make-a-treaty   fact-check d27-05 read-through: repeated 12 Jan 1405 ratification section cut (kept in Llanbadarn paragraph)
+en/events/wales-beat-the-all-blacks   fact-check d27-05 read-through: repeated 'Wales champions' line cut
+cy/digwyddiadau/wales-beat-the-all-blacks   fact-check d27-05 read-through: repeated 'Wales champions' line cut
+en/events/an-english-prince-of-wales   fact-check d23-01 read-through: second never-a-word-of-English quote and repeated 1301 creation line cut
+cy/digwyddiadau/an-english-prince-of-wales   fact-check d23-01 read-through: second never-a-word-of-English quote and repeated 1301 creation line cut
+en/events/copper-bolts-for-the-navy   fact-check d23-04 read-through: repeated largest-mines-in-the-world line cut
+cy/digwyddiadau/copper-bolts-for-the-navy   fact-check d23-04 read-through: repeated largest-mines-in-the-world line cut
+en/events/death-of-saint-david   fact-check d23-05 read-through: repeated Calixtus pilgrimage and Oengus feast lines cut
+cy/digwyddiadau/death-of-saint-david   fact-check d23-05 read-through: repeated Calixtus pilgrimage and Oengus feast lines cut
+en/events/dinorwig-quarry-closes   fact-check d23-05 read-through: repeated 1787 opening, Gilfach Ddu and World Heritage lines cut
+cy/digwyddiadau/dinorwig-quarry-closes   fact-check d23-05 read-through: repeated 1787 opening, Gilfach Ddu and World Heritage lines cut
+en/events/dafydd-ap-gwilym   fact-check d23-05 read-through: repeated Meredydd Evans launch line cut from closing paragraph
+cy/digwyddiadau/dafydd-ap-gwilym   fact-check d23-05 read-through: repeated Meredydd Evans launch line cut from closing paragraph
+en/events/macsen-wledig   fact-check d24-04: wrong Penmachno 'Maximus' line and repeated Eliseg line cut
+cy/digwyddiadau/macsen-wledig   fact-check d24-04: wrong Penmachno 'Maximus' line and repeated Eliseg line cut
+en/events/rebecca-rides   fact-check d25-01 read-through: Bolgoed gate night (6 July 1843) told twice, first telling cut
+cy/digwyddiadau/rebecca-rides   fact-check d25-01 read-through: Bolgoed repeat cut
+en/events/the-aberfan-tribunal-reports   fact-check d25-04 read-through: "terrifying tale of bungling ineptitude" quoted twice, short copy cut (full quote kept)
+cy/digwyddiadau/the-aberfan-tribunal-reports   fact-check d25-04 read-through: repeated quote cut
+en/events/the-annals-of-wales   fact-check d25-04 read-through: Badon cross quote given twice, short copy cut (full 516 quote kept)
+cy/digwyddiadau/the-annals-of-wales   fact-check d25-04 read-through: repeat trimmed
+en/events/welsh-made-official   fact-check d28-00 read-through: Helen Mary Jones "giant and historic leap" quoted twice, short copy cut (full quote kept)
+cy/digwyddiadau/welsh-made-official   fact-check d28-00 read-through: repeated quote cut
+en/events/william-at-st-davids   fact-check d28-00 read-through: second "two pilgrimages worth one to Rome" line cut
+cy/digwyddiadau/william-at-st-davids   fact-check d28-00 read-through: repeat cut
+en/events/y-gododdin   fact-check d28-00 read-through: Votadini/Manaw Gododdin/Cunedda told twice, first copy cut (later copy keeps its cite)
+cy/digwyddiadau/y-gododdin   fact-check d28-00 read-through: repeat cut
+en/events/yale   fact-check d28-00 read-through: Plas Grono/Wrexham church line told twice, first copy cut
+cy/digwyddiadau/yale   fact-check d28-00 read-through: repeat cut
+en/events/yes-to-devolution   fact-check d28-00 read-through: county results, White Paper and "Ron Davies led the Yes side" told twice, copies cut; empty line cut
+cy/digwyddiadau/yes-to-devolution   fact-check d28-00 read-through: repeats cut
+en/battles/camlan   fact-check d28-03 read-through: "Counsels of Camlan" section repeated the Unfortunate Counsels, Alan Fyrgan's war-band and Iddawg told earlier; cut (earlier copies keep their cites)
+cy/brwydrau/camlan   fact-check d28-03 read-through: repeated section cut
+en/battles/campstone-hill   fact-check d28-03 read-through: Abergavenny/eight days from the Hereford letter told twice, second copy cut
+cy/brwydrau/campstone-hill   fact-check d28-03 read-through: repeat cut
+en/battles/cardigan-and-cilgerran-taken   fact-check d28-03 read-through: "won back by 1153" told twice running, second trimmed
+cy/brwydrau/cardigan-and-cilgerran-taken   fact-check d28-03 read-through: repeat trimmed
+en/battles/catraeth   fact-check d28-03 read-through: "single medieval book" / "only one medieval copy" said twice running, first cut
+cy/brwydrau/catraeth   fact-check d28-03 read-through: repeat cut

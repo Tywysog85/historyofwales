@@ -310,7 +310,7 @@ ADD["event:The first iron"] = dict(
     en=[
         "## Twenty-One Treasures",
         "The workmen who deepened the lake brought up twenty-one things of bronze and iron in all.[[cite:g31-cvm-llynfawr]] Besides the sword, the spearhead and the sickle, there were chisels, socketed axes, a razor and the fittings of horse harness, all of the very beginning of the Iron Age, about 750 to 600 BC.[[cite:g31-nmw-llynfawr]]",
-        "The museum counts the sickle and the sword among the earliest iron objects made in Britain.[[cite:g31-nmw-llynfawr]] Archaeologists place the sword in the stage of the early Iron Age known across Europe as Hallstatt C.[[cite:fb-llynfawr-sword]] Some of the things in the hoard had come from other parts of Britain and from the Continent, so the people of the Rhigos were part of a world that reached far over the sea.[[cite:g31-nmw-llynfawr]]",
+        "The museum counts the sickle and the sword among the earliest iron objects made in Britain.[[cite:g31-nmw-llynfawr]] Archaeologists place the sword in the stage of the early Iron Age known across Europe as Hallstatt C.[[cite:fb-llynfawr-sword]]",
         "Each piece tells something of the people who laid it there. The harness speaks of horses and of those rich enough to keep them, the axes and chisels of woodwork and building, the sickle of the harvest, and the razor of the care people took over how they looked.[[cite:g31-nmw-llynfawr]]",
         "## The Cauldrons of the Lake",
         "The greatest things in the hoard were the two bronze cauldrons. One was found in 1913, in the peat at the bottom of the drained lake, by workmen who were clearing it away.[[cite:g31-nmw-llynfawr]] The second, with the iron sword, was the subject of its own report in the journal of the Society of Antiquaries of London.[[cite:fb-fox-llynfawr]]",
@@ -325,7 +325,7 @@ ADD["event:The first iron"] = dict(
     cy=[
         "## Un ar hugain o drysorau",
         "Cododd y gweithwyr a ddyfnhaodd y llyn un ar hugain o bethau o efydd a haearn i gyd.[[cite:g31-cvm-llynfawr]] Heblaw’r cleddyf, pen y waywffon a’r cryman, roedd cynion, bwyeill soced, rasel a darnau o harnais ceffyl, i gyd o ddechrau cyntaf Oes yr Haearn, tua 750 i 600 CC.[[cite:g31-nmw-llynfawr]]",
-        "Mae’r amgueddfa’n cyfrif y cryman a’r cleddyf ymhlith y pethau haearn cynharaf a wnaed ym Mhrydain.[[cite:g31-nmw-llynfawr]] Mae archaeolegwyr yn gosod y cleddyf yn y cyfnod o Oes yr Haearn gynnar a adwaenir ledled Ewrop fel Hallstatt C.[[cite:fb-llynfawr-sword]] Roedd rhai o bethau’r celc wedi dod o rannau eraill o Brydain ac o’r Cyfandir, felly roedd pobl y Rhigos yn rhan o fyd a ymestynnai ymhell dros y môr.[[cite:g31-nmw-llynfawr]]",
+        "Mae’r amgueddfa’n cyfrif y cryman a’r cleddyf ymhlith y pethau haearn cynharaf a wnaed ym Mhrydain.[[cite:g31-nmw-llynfawr]] Mae archaeolegwyr yn gosod y cleddyf yn y cyfnod o Oes yr Haearn gynnar a adwaenir ledled Ewrop fel Hallstatt C.[[cite:fb-llynfawr-sword]]",
         "Mae pob darn yn dweud rhywbeth am y bobl a’i gosododd yno. Mae’r harnais yn sôn am geffylau ac am rai digon cyfoethog i’w cadw, y bwyeill a’r cynion am waith coed ac adeiladu, y cryman am y cynhaeaf, a’r rasel am y gofal a gymerai pobl o’u golwg.[[cite:g31-nmw-llynfawr]]",
         "## Crochanau’r llyn",
         "Y pethau mwyaf yn y celc oedd y ddau grochan efydd. Cafwyd hyd i un yn 1913, yn y mawn ar waelod y llyn a ddraeniwyd, gan weithwyr a oedd yn ei glirio.[[cite:g31-nmw-llynfawr]] Bu’r ail, gyda’r cleddyf haearn, yn destun adroddiad ei hun yng nghylchgrawn Cymdeithas Hynafiaethwyr Llundain.[[cite:fb-fox-llynfawr]]",
@@ -708,7 +708,7 @@ ADD["battle:penmon971"] = dict(
 ADD["battle:catraeth"] = dict(
     en=[
         "## The Book of Aneirin",
-        "The poem that keeps the men of Catraeth alive has come down in a single medieval book. Y Gododdin survives in only one medieval copy, the Book of Aneirin; in Sir Ifor Williams’s edition, Canu Aneirin of 1938, it is a poem of 1,257 lines in 103 stanzas, and beside it the book holds four shorter poems, the Gorchanau.[[cite:tb10-jarman-intro]]",
+        "Y Gododdin survives in only one medieval copy, the Book of Aneirin; in Sir Ifor Williams’s edition, Canu Aneirin of 1938, it is a poem of 1,257 lines in 103 stanzas, and beside it the book holds four shorter poems, the Gorchanau.[[cite:tb10-jarman-intro]]",
         "The book is believed to have been written about 1265, on 38 pages of animal skin, in the last decades of the independent rule of the princes of Wales. It is owned by Cardiff Council and kept at the National Library of Wales, and it was the last of the Four Ancient Books of Wales to be put online.[[cite:g07-bbc-aneirin]]",
         "Two scribes wrote it. The first set down the words ‘This is Y Gododdin. Aneirin sang it’, and copied eighty-eight stanzas. The second, working from an older text, added more, and much of his part is still in Old Welsh spelling.[[cite:tb10-jarman-ms]]",
         "## The Name of Arthur",
@@ -724,7 +724,7 @@ ADD["battle:catraeth"] = dict(
     ],
     cy=[
         "## Llyfr Aneirin",
-        "Mewn un llyfr canoloesol y daeth y gerdd sy’n cadw gwŷr Catraeth yn fyw i lawr i’r oesoedd wedyn. Dim ond un copi canoloesol o’r Gododdin sydd ar glawr, Llyfr Aneirin; yn argraffiad Syr Ifor Williams, Canu Aneirin yn 1938, mae’n gerdd o 1,257 o linellau mewn 103 o benillion, ac wrth ei hochr mae’r llyfr yn cadw pedair cerdd fyrrach, y Gorchanau.[[cite:tb10-jarman-intro]]",
+        "Dim ond un copi canoloesol o’r Gododdin sydd ar glawr, Llyfr Aneirin; yn argraffiad Syr Ifor Williams, Canu Aneirin yn 1938, mae’n gerdd o 1,257 o linellau mewn 103 o benillion, ac wrth ei hochr mae’r llyfr yn cadw pedair cerdd fyrrach, y Gorchanau.[[cite:tb10-jarman-intro]]",
         "Credir i’r llyfr gael ei ysgrifennu tua 1265, ar 38 tudalen o groen anifail, yn negawdau olaf rheolaeth annibynnol tywysogion Cymru. Mae’n eiddo i Gyngor Caerdydd ac yn cael ei gadw yn Llyfrgell Genedlaethol Cymru, a hwn oedd yr olaf o Bedwar Llyfr Hynafol Cymru i’w roi ar-lein.[[cite:g07-bbc-aneirin]]",
         "Dau gopïydd a’i hysgrifennodd. Ysgrifennodd y cyntaf nodyn yn dweud mai hwn yw’r Gododdin ac mai Aneirin a’i canodd, a chopïo wyth deg wyth o benillion. Ychwanegodd yr ail, gan weithio o destun hŷn, ragor, ac mae llawer o’i ran ef yn dal mewn orgraff Hen Gymraeg.[[cite:tb10-jarman-ms]]",
         "## Enw Arthur",

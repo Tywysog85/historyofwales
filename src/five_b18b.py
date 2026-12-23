@@ -1683,7 +1683,7 @@ ADD["event:The National Wool Museum is founded"] = dict(
         "also walled the churchyard; and the churchyard was thought to lie on part of a Roman camp, for a pot of Roman "
         "coins and traces of an old road had been found nearby.[[cite:f18b-lewis-penboyr]]",
         "## A Village of the Mills",
-        "By the 1890s there were 23 woollen factories in and around Dre-fach Felindre. The mills made shirts, "
+        "In and around Dre-fach Felindre the mills made shirts, "
         "underwear and blankets, which were especially popular with the workers of the south Wales coalfield, and the "
         "village, living by industry rather than farming, came to share the outlook of the industrial valleys, with which "
         "it traded constantly.[[cite:f18b-mw-drefach]]",
@@ -1722,7 +1722,7 @@ ADD["event:The National Wool Museum is founded"] = dict(
         "gaeodd y fynwent â mur hefyd; a thybid bod y fynwent ar ran o wersyll Rhufeinig, oherwydd cafwyd pot o geiniogau "
         "Rhufeinig ac olion hen ffordd gerllaw.[[cite:f18b-lewis-penboyr]]",
         "## Pentref y Melinau",
-        "Erbyn y 1890au roedd 23 o ffatrïoedd gwlân yn Nre-fach Felindre a’r cyffiniau. Gwnâi’r melinau grysau, dillad isaf a "
+        "Yn Nre-fach Felindre a’r cyffiniau gwnâi’r melinau grysau, dillad isaf a "
         "blancedi, a oedd yn arbennig o boblogaidd gyda gweithwyr maes glo’r de, a daeth y pentref, a fyw ar ddiwydiant yn "
         "hytrach na ffermio, i rannu agwedd y cymoedd diwydiannol, y masnachai â hwy’n gyson.[[cite:f18b-mw-drefach]]",
         "Ffurfiodd gweithwyr y melinau gorau a bandiau. Enillodd y Band Arian, dan arweiniad Albert Evans, lawer o "

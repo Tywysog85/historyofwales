@@ -842,7 +842,7 @@ ADD["battle:aberllech"] = dict(
         "Before 1106 he had founded a borough at Brecon and given Battle Abbey the means to set up a cell there. A monk of Battle named Roger was given the church of St John the Evangelist near the castle, and with his fellow monk Walter he rebuilt it, until a priory stood there with Walter as its first prior.[[cite:f14b-lloyd2-brecon]]",
         "Bernard kept Talgarth, the old capital of Brycheiniog, in his own hands, and shared out much of the rest among his knights: Picard held Ystrad Yw Uchaf from Tretower in the vale of the Rhiangoll, Roger of Baskerville held land between Brecon and Talgarth, and later the Clifford family held Cantref Selyf from Bronllys above the Llynfi.[[cite:f14b-lloyd2-brecon]]",
         "## The Hill Country Holds",
-        "Yet the hills above stayed with the family of the victors. Their country, Lloyd wrote, was Buellt and the land between the Wye and the Severn, and from it, through Madog ab Idnerth, sprang the later princes of Maelienydd and Elfael. The sons of Idnerth had shown at Aber Llech that the Cymry of these lands would not be held without a fight.[[cite:f14b-lloyd2-1095]]",
+        "Yet the hills above stayed with the family of the victors. The sons of Idnerth had shown at Aber Llech that the Cymry of these lands would not be held without a fight.[[cite:f14b-lloyd2-1095]]",
     ],
     cy=[
         "## Y flwyddyn cynt",
@@ -858,7 +858,7 @@ ADD["battle:aberllech"] = dict(
         "Cyn 1106 roedd wedi sefydlu bwrdeistref yn Aberhonddu a rhoi i Abaty Battle y modd i sefydlu cell yno. Rhoddwyd eglwys Ioan Efengylydd ger y castell i fynach o Battle o’r enw Roger, a chyda’i gyd-fynach Walter fe’i hailadeiladodd, nes bod priordy’n sefyll yno a Walter yn brior cyntaf arno.[[cite:f14b-lloyd2-brecon]]",
         "Cadwodd Bernard Dalgarth, hen brifddinas Brycheiniog, yn ei ddwylo ei hun, a rhannu llawer o’r gweddill rhwng ei farchogion: daliai Picard Ystrad Yw Uchaf o Dretŵr yng nghwm Rhiangoll, daliai Roger o Baskerville dir rhwng Aberhonddu a Thalgarth, ac yn ddiweddarach daliai teulu Clifford Gantref Selyf o Fronllys uwchben y Llynfi.[[cite:f14b-lloyd2-brecon]]",
         "## Y bryniau’n dal",
-        "Eto arhosodd y bryniau uwchben gyda theulu’r buddugwyr. Eu gwlad, ysgrifennodd Lloyd, oedd Buellt a’r tir rhwng Gwy a Hafren, ac ohoni, drwy Fadog ab Idnerth, y daeth tywysogion diweddarach Maelienydd ac Elfael. Roedd meibion Idnerth wedi dangos yn Aber Llech na ellid dal Cymry’r tiroedd hyn heb frwydr.[[cite:f14b-lloyd2-1095]]",
+        "Eto arhosodd y bryniau uwchben gyda theulu’r buddugwyr. Roedd meibion Idnerth wedi dangos yn Aber Llech na ellid dal Cymry’r tiroedd hyn heb frwydr.[[cite:f14b-lloyd2-1095]]",
     ],
 )
 

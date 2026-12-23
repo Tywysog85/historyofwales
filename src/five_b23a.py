@@ -540,7 +540,7 @@ _c("f23a-cary1-1809", ("Cary and McCance", "Cary a McCance"),
     "the 23rd home; on 6 October conveyed in waggons from Middelburg to Flushing; to 10 January 1810, 9 NCOs and 100 rank "
     "and file died on service.",
     "Cafodd yr Is-gyrnol Wyatt fedal; gwasanaethodd yr Is-gapten Samuel Thorp wedyn yn Walcheren, fe’i clwyfwyd yn ddrwg "
-    "ddwywaith yn Albuera ac, yn gapten yn y 39ain, eto yn Toulouse yn 1814. Glaniodd y fataliwn yn Portsmouth ym mis "
+    "ddwywaith yn Albuera ac, yn gapten yn y 39ain, eto yn Toulouse yn 1814. Glaniodd y bataliwn yn Portsmouth ym mis "
     "Chwefror a gorymdeithio i Horsham, gan adael 109 yn sâl; partïon recriwtio i Stockport, Manceinion, Beccles, Belfast a "
     "Dundee; adolygiad 26 Mawrth gan yr Arglwydd Charles Somerset ac 11 Mai gan Iarll Dalhousie, a ysgrifennodd fod y dynion "
     "yn ifanc a chryf, neb wedi’i gosbi ers dychwelyd o Sbaen, ‘a very good steady battalion, well commanded and well "
@@ -584,33 +584,33 @@ ADD["battle:corunna1809"] = dict(
     ],
     cy=[
         "## Adref i Horsham",
-        "Roedd y fataliwn a ddaeth adref gyda’r allweddi wedi blino ond heb ei thorri. Glaniodd yn Portsmouth ym mis Chwefror "
-        "1809 a gorymdeithio i Horsham, gan adael 109 yn sâl yn Plymouth a Portsmouth, ac aeth ei phartïon recriwtio cyn "
-        "belled â Stockport, Manceinion, Beccles, Belfast a Dundee. Cafodd ei chadlywydd, yr Is-gyrnol Wyatt, yr anrhydedd "
+        "Roedd y bataliwn a ddaeth adref gyda’r allweddi wedi blino ond heb ei dorri. Glaniodd yn Portsmouth ym mis Chwefror "
+        "1809 a gorymdeithio i Horsham, gan adael 109 yn sâl yn Plymouth a Portsmouth, ac aeth ei bartïon recriwtio cyn "
+        "belled â Stockport, Manceinion, Beccles, Belfast a Dundee. Cafodd ei gadlywydd, yr Is-gyrnol Wyatt, yr anrhydedd "
         "o fedal am yr ymgyrch.[[cite:f23a-cary1-1809]]",
-        "Adolygwyd y fataliwn gan yr Arglwydd Charles Somerset ar 26 Mawrth, a chan Iarll Dalhousie ar 11 Mai. Ysgrifennodd "
-        "Dalhousie fod y dynion yn ifanc a chryf, yn hytrach yn dal nag fel arall, na chosbwyd yr un dyn ers i’r fataliwn "
-        "ddod adref o Sbaen, a’i bod yn ‘a very good steady battalion, well commanded and well officered’. Roedd adroddiad "
+        "Adolygwyd y bataliwn gan yr Arglwydd Charles Somerset ar 26 Mawrth, a chan Iarll Dalhousie ar 11 Mai. Ysgrifennodd "
+        "Dalhousie fod y dynion yn ifanc a chryf, yn hytrach yn dal nag fel arall, na chosbwyd yr un dyn ers i’r bataliwn "
+        "ddod adref o Sbaen, a’i fod yn ‘a very good steady battalion, well commanded and well officered’. Roedd adroddiad "
         "Mehefin yn dal i gyfrif 150 o’i dynion yn garcharorion rhyfel yn Sbaen.[[cite:f23a-cary1-1809]]",
         "## Walcheren",
         "Prin fu’r gorffwys. Yr haf hwnnw casglodd Prydain lu o 40,679 o ddynion dan Iarll Chatham i daro llongau a dociau "
         "Flushing, Antwerp ac ynys Walcheren, lle gobeithiai Napoleon godi llynges i gystadlu â Phrydain. Hwyliodd pum cwmni "
         "o’r 2il fataliwn, 22 swyddog, 31 is-swyddog a 403 o filwyr, yn y 4edd Adran dan yr Is-gadfridog Mackenzie Fraser, "
         "cadlywydd eu hadran yn Corunna.[[cite:f23a-cary1-1809]]",
-        "Y nod, eglura hanes y gatrawd, oedd gwneud afon Schelde yn amhosibl i longau rhyfel, oherwydd gyda’r Iseldiroedd a’r Schelde yn ei ddwylo gallai Napoleon godi llynges a gwneud Antwerp yn gystadleuydd i Lundain mewn masnach. Ar 31 Gorffennaf ad-drefnwyd y fyddin, ac ymunodd y fataliwn â’r canol dan yr Is-gadfridog yr Arglwydd Paget.[[cite:f23a-cary1-1809]]",
+        "Y nod, eglura hanes y gatrawd, oedd gwneud afon Schelde yn amhosibl i longau rhyfel, oherwydd gyda’r Iseldiroedd a’r Schelde yn ei ddwylo gallai Napoleon godi llynges a gwneud Antwerp yn gystadleuydd i Lundain mewn masnach. Ar 31 Gorffennaf ad-drefnwyd y fyddin, ac ymunodd y bataliwn â’r canol dan yr Is-gadfridog yr Arglwydd Paget.[[cite:f23a-cary1-1809]]",
         "Glaniasant ar Walcheren ddiwedd Gorffennaf. Daliodd garsiwn Iseldiraidd Veere tan oriau mân 1 Awst, ac yna caeodd "
         "y fyddin am Flushing. Dechreuodd y peledu o’r tir a’r môr am hanner awr wedi un brynhawn 13 Awst, a thrannoeth "
         "ildiodd y garsiwn Ffrengig o 4,379 o ddynion.[[cite:f23a-cary1-1809]]",
         "## Y dwymyn",
-        "Yna trawodd twymyn yr ynys. Erbyn 3 Medi roedd 244 o 398 o filwyr y fataliwn yn sâl, a thridiau’n ddiweddarach nid "
+        "Yna trawodd twymyn yr ynys. Erbyn 3 Medi roedd 244 o 398 o filwyr y bataliwn yn sâl, a thridiau’n ddiweddarach nid "
         "oedd yr un dyn yn holliach i wasanaethu. Anfonodd Syr Eyre Coote y gatrawd adref, ac ar 6 Hydref cludwyd y cwmnïau, "
         "yn rhy wan i orymdeithio, mewn wagenni o Middelburg i’r llongau yn Flushing. Erbyn 10 Ionawr 1810 roedd naw is-"
         "swyddog a chant o ddynion wedi marw ar wasanaeth.[[cite:f23a-cary1-1809]]",
         "## Gwŷr Corunna",
         "Gwasanaethodd llawer a orymdeithiodd drwy’r eira i Corunna ymlaen. Aeth yr Is-gapten Samuel Thorp, y soniai ei "
-        "lythyr o Astorga am deulu’r teiliwr a’i ferlyn, gyda’r fataliwn i Walcheren, fe’i clwyfwyd yn ddrwg ddwywaith yn "
+        "lythyr o Astorga am deulu’r teiliwr a’i ferlen, gyda’r bataliwn i Walcheren, fe’i clwyfwyd yn ddrwg ddwywaith yn "
         "Albuera yn 1811, ac yn gapten yn y 39ain fe’i clwyfwyd eto yn Toulouse yn 1814. Dyna’r math o wŷr oedd yn y gwarchodlu "
-        "ôl y cloes eu capten borth Corunna ar eu holau.[[cite:f23a-cary1-1809]]",
+        "ôl y clodd eu capten borth Corunna ar eu holau.[[cite:f23a-cary1-1809]]",
     ],
 )
 
@@ -844,7 +844,7 @@ ADD["event:Victory at Rhyd-y-groes"] = dict(
         "Even then the south was not settled. A new rival rose against him in Gruffudd ap Rhydderch, who could also look "
         "back to a father who had ruled with glory, and it was years before the king of Gwynedd ruled all Wales.[[cite:f23a-lloyd2-gruffudd]]",
         "## Where Was the Ford?",
-        "The place where it all began has never been fixed exactly. J. E. Lloyd wrote that Rhyd-y-groes was a ford on the "
+        "In Lloyd’s day the exact spot was still unknown. J. E. Lloyd wrote that Rhyd-y-groes was a ford on the "
         "Severn in the neighbourhood of Welshpool, ‘the situation of which cannot be more precisely indicated’.[[cite:f23a-lloyd2-ford]]",
         "The Dream of Rhonabwy puts the ford near Gungrog and Cefn Digoll, and because the battle was on the Severn, Lloyd "
         "ruled out a place of the same name east of Forden. He showed too why the battle cannot have been fought at Upton "
@@ -871,7 +871,7 @@ ADD["event:Victory at Rhyd-y-groes"] = dict(
         "Hyd yn oed wedyn nid oedd y de yn dawel. Cododd gwrthwynebydd newydd yn ei erbyn yng Ngruffudd ap Rhydderch, a allai "
         "yntau edrych yn ôl at dad a fu’n teyrnasu’n ogoneddus, a bu blynyddoedd cyn i frenin Gwynedd reoli Cymru gyfan.[[cite:f23a-lloyd2-gruffudd]]",
         "## Ble roedd y rhyd?",
-        "Ni phennwyd erioed yn union y man lle dechreuodd y cyfan. Ysgrifennodd J. E. Lloyd mai rhyd ar Hafren yng "
+        "Yn nyddiau Lloyd nid oedd neb eto’n gwybod yr union fan. Ysgrifennodd J. E. Lloyd mai rhyd ar Hafren yng "
         "nghymdogaeth y Trallwng oedd Rhyd-y-groes, ‘the situation of which cannot be more precisely indicated’.[[cite:f23a-lloyd2-ford]]",
         "Mae Breuddwyd Rhonabwy yn gosod y rhyd ger Gungrog a Chefn Digoll, a chan fod y frwydr ar Hafren, gwrthododd Lloyd "
         "le o’r un enw i’r dwyrain o Ffordun. Dangosodd hefyd pam na allai’r frwydr fod wedi’i hymladd yn Upton on Severn, "

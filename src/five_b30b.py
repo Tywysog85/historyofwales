@@ -598,7 +598,7 @@ ADD["event:The golden era begins"] = dict(
         "The golden years reached the clubs too. On 31 October 1972 Llanelli beat New Zealand during the All Blacks’ tour, and in that side was Ray Gravell of Kidwelly, who went on to win 23 caps for Wales, with two Grand Slams among them.[[cite:g03-bbc-gravell]]",
         "## The Last Slam of the Era",
         "The era closed as it had opened, with a Grand Slam. On 18 March 1978 Wales beat France in Cardiff to win it, and it was the last Wales match for both Gareth Edwards, who had won 53 caps in a row and scored a record 20 tries, and Phil Bennett, who scored two tries and a conversion that day.[[cite:otd-1978-slam]]",
-        "In those years Edwards won seven Five Nations titles and three Grand Slams, and in 2003 a poll of international players for Rugby World magazine voted him the greatest player of all time.[[cite:g16-wr-edwards-hof]]",
+        "In 2003 a poll of international players for Rugby World magazine voted Edwards the greatest player of all time.[[cite:g16-wr-edwards-hof]]",
         "The side that John Dawes led to the Grand Slam of 1971 had grown into the side of Gareth Edwards and Phil Bennett, and the golden era it began is still the measure of every Welsh team since.[[cite:otd-1978-slam,g16-wr-edwards-hof]]",
     ],
     cy=[
@@ -613,7 +613,7 @@ ADD["event:The golden era begins"] = dict(
         "Cyrhaeddodd y blynyddoedd aur y clybiau hefyd. Ar 31 Hydref 1972 curodd Llanelli Seland Newydd yn ystod taith y Crysau Duon, ac yn y tîm hwnnw roedd Ray Gravell o Gydweli, a aeth ymlaen i ennill 23 o gapiau dros Gymru, gyda dwy Gamp Lawn yn eu plith.[[cite:g03-bbc-gravell]]",
         "## Camp Lawn olaf yr oes",
         "Daeth yr oes i ben fel y dechreuodd, gyda Champ Lawn. Ar 18 Mawrth 1978 curodd Cymru Ffrainc yng Nghaerdydd i’w hennill, a dyna gêm olaf Gareth Edwards dros Gymru, wedi ennill 53 o gapiau yn olynol a sgorio record o 20 cais, a gêm olaf Phil Bennett, a sgoriodd ddau gais a throsiad y diwrnod hwnnw.[[cite:otd-1978-slam]]",
-        "Yn y blynyddoedd hynny enillodd Edwards saith o bencampwriaethau’r Pum Gwlad a thair Camp Lawn, ac yn 2003 pleidleisiodd chwaraewyr rhyngwladol mewn arolwg i gylchgrawn Rugby World mai ef oedd y chwaraewr gorau erioed.[[cite:g16-wr-edwards-hof]]",
+        "Yn 2003 pleidleisiodd chwaraewyr rhyngwladol mewn arolwg i gylchgrawn Rugby World mai Edwards oedd y chwaraewr gorau erioed.[[cite:g16-wr-edwards-hof]]",
         "Roedd y tîm a arweiniodd John Dawes i Gamp Lawn 1971 wedi tyfu’n dîm Gareth Edwards a Phil Bennett, ac mae’r oes aur a ddechreuodd yn fesur o hyd i bob tîm Cymru ers hynny.[[cite:otd-1978-slam,g16-wr-edwards-hof]]",
     ],
 )

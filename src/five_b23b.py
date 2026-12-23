@@ -246,7 +246,6 @@ ADD["event:The Llanidloes rising"] = dict(
         "He went on to work for Hetherington in London, and in later years he settled in Trinidad.[[cite:b3i-dwb-tpowell]]",
         "## The Charter and the Vote",
         "The Charter for which Llanidloes rose went to Parliament that same summer. On 14 June 1839 Thomas Attwood presented the National Petition to the House of Commons with 1,280,000 signatures.[[cite:nr-hansard-jun14]] Its six points were the vote for every man of twenty-one, equal electoral districts, the end of the property qualification for members of Parliament, the secret ballot, annual parliaments and the payment of members. Petitions went to Parliament again in 1842 and 1848, and later in the century many of the Chartists’ ideas were taken into the Reform Acts of 1867 and 1884.[[cite:g47-tna-chartism]]",
-        "Many of the six points were won in the end, and the weavers who stood at the Trewythen Arms in the spring of 1839 had been among the first in Wales to ask for them.",
     ],
     cy=[
         "## Hetherington yn dod i Ganolbarth Cymru",
@@ -260,7 +259,6 @@ ADD["event:The Llanidloes rising"] = dict(
         "Aeth ymlaen i weithio i Hetherington yn Llundain, ac yn ddiweddarach ymsefydlodd yn Trinidad.[[cite:b3i-dwb-tpowell]]",
         "## Y Siarter a’r bleidlais",
         "Aeth y Siarter y cododd Llanidloes drosti i’r Senedd yr un haf. Ar 14 Mehefin 1839 cyflwynodd Thomas Attwood y Ddeiseb Genedlaethol i Dŷ’r Cyffredin gyda 1,280,000 o lofnodion.[[cite:nr-hansard-jun14]] Ei chwe phwynt oedd pleidlais i bob dyn un ar hugain oed, etholaethau cyfartal, dileu’r cymhwyster eiddo i aelodau seneddol, y bleidlais gudd, seneddau blynyddol a thâl i aelodau. Aeth deisebau i’r Senedd eto yn 1842 a 1848, ac yn ddiweddarach yn y ganrif cymerwyd llawer o syniadau’r Siartwyr i mewn i Ddeddfau Diwygio 1867 a 1884.[[cite:g47-tna-chartism]]",
-        "Enillwyd llawer o’r chwe phwynt yn y diwedd, ac roedd y gwehyddion a safodd wrth y Trewythen Arms yng ngwanwyn 1839 ymhlith y cyntaf yng Nghymru i ofyn amdanynt.",
     ],
 )
 

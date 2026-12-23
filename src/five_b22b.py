@@ -130,7 +130,7 @@ ADD["battle:craigydorth"] = dict(
         "## The Road to Grosmont",
         "The men of Gwent who had chased the English to the gates of Monmouth were soon on the march again. Early in 1405 the renowned Rhys Gethin led eight thousand men through Glamorgan and, skirting Abergavenny, fell on Grosmont, in the valley of the Monnow, a border town of the lordship of Monmouth, and burned it.[[cite:b3h-brad-grosmont]]",
         "This time Prince Henry, now eighteen, was ready for him. On Wednesday 11 March the small force in Grosmont castle rode out, with Lord Talbot, William Newport and John Greindor, and drove the Welsh from the field. The prince wrote to his father that victory ‘is not in the multitude of people … but in the power of God’.[[cite:b3h-brad-grosmont]]",
-        "Grosmont had been a flourishing place, and it never recovered from the burning; in Camden’s time the lines of its old streets could still be traced under the turf of the fields. The struggle for Gwent that Craig y Dorth had opened would go on, between Owain and the young prince of Monmouth, for years to come.[[cite:b3h-brad-grosmont]]",
+        "Grosmont had been a flourishing place, and it never recovered from the burning; in Camden’s time the lines of its old streets could still be traced under the turf of the fields.[[cite:b3h-brad-grosmont]]",
     ],
     cy=[
         "## Y cyngor yn Tutbury",
@@ -145,7 +145,7 @@ ADD["battle:craigydorth"] = dict(
         "## Y ffordd i’r Grysmwnt",
         "Cyn hir roedd gwŷr Gwent a erlidiodd y Saeson hyd byrth Trefynwy ar gerdded eto. Yn gynnar yn 1405 arweiniodd yr enwog Rhys Gethin wyth mil o wŷr drwy Forgannwg ac, wedi osgoi’r Fenni, ymosododd ar y Grysmwnt, yn nyffryn Mynwy, un o drefi’r ffin yn arglwyddiaeth Trefynwy, a’i llosgi.[[cite:b3h-brad-grosmont]]",
         "Y tro hwn roedd y Tywysog Harri, deunaw oed bellach, yn barod amdano. Ddydd Mercher 11 Mawrth marchogodd y llu bychan yng nghastell y Grysmwnt allan, gyda’r Arglwydd Talbot, William Newport a John Greindor, a gyrru’r Cymry o’r maes. Ysgrifennodd y tywysog at ei dad nad yn lluosogrwydd y bobl y mae buddugoliaeth, ond yng ngallu Duw.[[cite:b3h-brad-grosmont]]",
-        "Bu’r Grysmwnt yn lle ffyniannus, ac ni ddaeth byth dros y llosgi; yn amser Camden gellid olrhain llinellau ei hen strydoedd dan dywarch y caeau o hyd. Âi’r frwydr am Went a agorwyd yng Nghraig y Dorth ymlaen, rhwng Owain a thywysog ifanc Trefynwy, am flynyddoedd i ddod.[[cite:b3h-brad-grosmont]]",
+        "Bu’r Grysmwnt yn lle ffyniannus, ac ni ddaeth byth dros y llosgi; yn amser Camden gellid olrhain llinellau ei hen strydoedd dan dywarch y caeau o hyd.[[cite:b3h-brad-grosmont]]",
     ],
 )
 

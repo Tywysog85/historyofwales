@@ -681,7 +681,7 @@ ADD["event:The Council at Ludlow falls silent"] = dict(
         "1502, it was Griffith who rode at the head of the procession to Worcester with the prince’s "
         "banner.[[cite:g39-cms-griffith]]",
         "## The Great Presidents",
-        "Under the Tudors the household of a prince became the government of a country. Caroline Skeel, the historian of the "
+        "Caroline Skeel, the historian of the "
         "Council, shows how it linked London with the shires, keeping watch over sheriffs and justices of the peace, and so "
         "helped the new order that Henry VIII made for Wales to work. Of all its presidents she counts Rowland Lee and Sir Henry "
         "Sidney, who held the office from 1559 to 1586, the most distinguished. Lee wrote in 1536 that good rule prevailed, "
@@ -706,7 +706,7 @@ ADD["event:The Council at Ludlow falls silent"] = dict(
         "Gruffudd yn ôl i Lwydlo gydag Arthur a’i briod, Catrin o Aragón, a phan fu farw’r tywysog yno yn 1502, Gruffudd a "
         "farchogodd ar flaen yr orymdaith i Gaerwrangon gyda baner y tywysog.[[cite:g39-cms-griffith]]",
         "## Y llywyddion mawr",
-        "Dan y Tuduriaid daeth llys tywysog yn llywodraeth gwlad. Mae Caroline Skeel, hanesydd y Cyngor, yn dangos sut y cysylltai "
+        "Mae Caroline Skeel, hanesydd y Cyngor, yn dangos sut y cysylltai "
         "Lundain â’r siroedd, gan gadw golwg ar siryfion ac ynadon heddwch, a thrwy hynny helpu’r drefn newydd a wnaeth Harri VIII "
         "i Gymru i weithio. O’i holl lywyddion mae’n cyfrif Rowland Lee a Syr Henry Sidney, a ddaliodd y swydd o 1559 hyd 1586, "
         "yn fwyaf nodedig. Ysgrifennodd Lee yn 1536 fod trefn dda yn teyrnasu, ‘for one cow keeps another, which was never "
@@ -860,9 +860,8 @@ ADD["event:Victory at Llandudoch"] = dict(
         "## After the Victory",
         "Rhys did not live long to enjoy his victory. In 1093, the chronicle says, ‘Rhys, son of Tewdwr, king of South Wales, "
         "was killed by the French, who inhabited Brecheiniog; and then fell the kingdom of the Britons’, and about the calends of "
-        "July the French came into Dyfed and Ceredigion and fortified the castles.[[cite:bt5-brut-1093]] At Llandudoch the "
-        "Norman lord of Cemais, Robert fitz Martin, gave Dogfael’s old church to the abbey of Tiron about 1113, and the house "
-        "that grew there had daughter houses on Caldey, at Pill and at Glascarreg in Wexford.[[cite:t3e-monasticwales-stdogmaels]] "
+        "July the French came into Dyfed and Ceredigion and fortified the castles.[[cite:bt5-brut-1093]] The abbey that grew at "
+        "Llandudoch had daughter houses on Caldey, at Pill and at Glascarreg in Wexford.[[cite:t3e-monasticwales-stdogmaels]] "
         "Yet the house of Tewdwr rose again: within a lifetime Rhys’s grandson, the Lord Rhys, built the castle of Aberteifi in "
         "stone and mortar, just up the estuary from the field of his grandfather’s victory.[[cite:g07-brut-1171]]",
     ],
@@ -886,8 +885,8 @@ ADD["event:Victory at Llandudoch"] = dict(
         "## Wedi’r fuddugoliaeth",
         "Ni chafodd Rhys fyw’n hir i fwynhau ei fuddugoliaeth. Yn 1093, medd y cronicl, lladdwyd Rhys ap Tewdwr, brenin y De, "
         "gan y Ffrancod a oedd yn byw ym Mrycheiniog, ac yna y syrthiodd teyrnas y Brytaniaid, a thua chalan Gorffennaf daeth y "
-        "Ffrancod i Ddyfed a Cheredigion a chadarnhau’r cestyll.[[cite:bt5-brut-1093]] Yn Llandudoch rhoddodd arglwydd Normanaidd "
-        "Cemais, Robert fitz Martin, hen eglwys Dogfael i abaty Tiron tua 1113, ac roedd gan y tŷ a dyfodd yno dai merch ar Ynys "
+        "Ffrancod i Ddyfed a Cheredigion a chadarnhau’r cestyll.[[cite:bt5-brut-1093]] Roedd gan yr abaty a dyfodd yn "
+        "Llandudoch dai merch ar Ynys "
         "Bŷr, ym Mhill ac yn Glascarreg yn Wexford.[[cite:t3e-monasticwales-stdogmaels]] Ond cododd tŷ Tewdwr eto: o "
         "fewn oes cododd ŵyr Rhys, yr Arglwydd Rhys, gastell Aberteifi o garreg a morter, ychydig i fyny’r aber o faes "
         "buddugoliaeth ei daid.[[cite:g07-brut-1171]]",

@@ -254,8 +254,8 @@ ADD["event:Wales women at the Euros"] = dict(
         "The last group game, on Sunday 13 July, was against England, the holders, at the Arena St.Gallen. Fishlock started, and in the first half she set up Angharad James for a shot that forced a save from Hannah Hampton. England won 6–1, but Wales scored again. In the 76th minute Fishlock carried the ball from just inside the England half and played a weighted pass for Hannah Cain to finish, the same Hannah Cain whose penalty had opened the scoring in Dublin. England went on to the knockout rounds, and the Welsh campaign was over.[[cite:f2a-uefa-eng]]",
         "The Wales supporters had travelled to Switzerland in their thousands. At the end the captain, Angharad James, thanked them and told them that the players had heard them. Rhian Wilkinson said plainly that Wales were not quite ready yet, but that they had to start somewhere.[[cite:f2a-uefa-eng]]",
         "## A generation inspired",
-        "UEFA’s own reporter wrote that the squad had inspired a generation of players, and that the progress made would be felt across Welsh women’s football for years to come.[[cite:f2a-uefa-eng]] For a team at its first major tournament, Switzerland was a beginning, not an end.",
-        "The journey had been a long one. The first Welsh women’s team, mostly teenage girls in a borrowed men’s kit, had played Ireland at Stebonheath in Llanelli in May 1973.[[cite:g18-faw-1973]] Fifty-two years later their successors walked out in Lucerne and St Gallen, with Y Wal Goch singing in the stands, and scored at a major tournament for the first time.[[cite:tx-ww-faw]]",
+        "UEFA’s own reporter wrote that the squad had inspired a generation of players, and that the progress made would be felt across Welsh women’s football for years to come.[[cite:f2a-uefa-eng]]",
+        "The journey had been a long one.[[cite:g18-faw-1973]] Fifty-two years after Stebonheath the successors of those first players walked out in Lucerne and St Gallen, with Y Wal Goch singing in the stands, and scored at a major tournament for the first time.[[cite:tx-ww-faw]]",
     ],
     cy=[
         "## Y ffordd i Ddulyn",
@@ -267,8 +267,8 @@ ADD["event:Wales women at the Euros"] = dict(
         "Roedd gêm olaf y grŵp, ddydd Sul 13 Gorffennaf, yn erbyn Lloegr, y deiliaid, yn Arena St.Gallen. Dechreuodd Fishlock, ac yn yr hanner cyntaf creodd gyfle i Angharad James am ergyd a orfododd Hannah Hampton i arbed. Enillodd Lloegr o 6–1, ond sgoriodd Cymru eto. Yn y 76fed munud cariodd Fishlock y bêl o ychydig y tu mewn i hanner Lloegr a rhoi pas berffaith i Hannah Cain orffen, yr un Hannah Cain y bu ei chic o’r smotyn yn agor y sgorio yn Nulyn. Aeth Lloegr ymlaen i’r rowndiau terfynol, ac roedd ymgyrch Cymru ar ben.[[cite:f2a-uefa-eng]]",
         "Roedd cefnogwyr Cymru wedi teithio i’r Swistir yn eu miloedd. Ar y diwedd diolchodd y capten, Angharad James, iddynt a dweud wrthynt fod y chwaraewyr wedi eu clywed. Dywedodd Rhian Wilkinson yn blaen nad oedd Cymru’n hollol barod eto, ond bod rhaid dechrau yn rhywle.[[cite:f2a-uefa-eng]]",
         "## Ysbrydoli cenhedlaeth",
-        "Ysgrifennodd gohebydd UEFA ei hun fod y garfan wedi ysbrydoli cenhedlaeth o chwaraewyr, ac y byddai’r cynnydd a wnaed i’w deimlo ar draws pêl-droed merched Cymru am flynyddoedd i ddod.[[cite:f2a-uefa-eng]] I dîm yn ei dwrnamaint mawr cyntaf, dechrau oedd y Swistir, nid diwedd.",
-        "Bu’n daith hir. Roedd tîm merched cyntaf Cymru, merched yn eu harddegau gan mwyaf mewn cit dynion wedi’i fenthyg, wedi chwarae Iwerddon ar Stebonheath yn Llanelli ym mis Mai 1973.[[cite:g18-faw-1973]] Hanner can mlynedd a dwy yn ddiweddarach camodd eu holynwyr allan yn Luzern a St Gallen, gyda’r Wal Goch yn canu yn yr eisteddle, a sgorio mewn twrnamaint mawr am y tro cyntaf.[[cite:tx-ww-faw]]",
+        "Ysgrifennodd gohebydd UEFA ei hun fod y garfan wedi ysbrydoli cenhedlaeth o chwaraewyr, ac y byddai’r cynnydd a wnaed i’w deimlo ar draws pêl-droed merched Cymru am flynyddoedd i ddod.[[cite:f2a-uefa-eng]]",
+        "Bu’n daith hir.[[cite:g18-faw-1973]] Hanner can mlynedd a dwy wedi Stebonheath camodd olynwyr y chwaraewyr cyntaf hynny allan yn Luzern a St Gallen, gyda’r Wal Goch yn canu yn yr eisteddle, a sgorio mewn twrnamaint mawr am y tro cyntaf.[[cite:tx-ww-faw]]",
     ],
 )
 

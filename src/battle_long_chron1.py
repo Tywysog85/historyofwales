@@ -45,7 +45,7 @@ LONG["abermenai1144"] = dict(
         "Before any battle was fought, the Brut says, Owain and Cadwaladr ‘were reconciled, as became brothers, and it was through the advice of the good men that they were pacified’.[[cite:ch1-brut-abermenai]] The quarrel in the family was mended in council, the Welsh way.",
         "That left the Dublin men with no war and no pay. They turned on the man who had hired them. Cadwaladr bought his freedom by promising them two thousand bondmen, in the words of the 1860 translation. The same translation says they ‘blinded’ him, but that is a slip: Cadwaladr lived for almost thirty years more, and fought beside his brother at Corwen in 1165 and at Rhuddlan in 1167. In Welsh the words for seizing a man and for blinding him, dal and dallu, are very close.[[cite:ch1-brut-abermenai,g04-dwb-cadwaladr]]",
         "## Owain’s answer",
-        "The king of Gwynedd would not have hired swords from overseas hold his brother to ransom on the shore of Môn.",
+        "The king of Gwynedd would not let hired swords from overseas hold his brother to ransom on the shore of Môn.",
         "> And when Owain heard it, and that his brother was free, he became outrageous against them, and attacked them without mercy; and when some were killed, and others taken and confined, they ignominiously escaped by flight to Dublin. | Brut y Tywysogion, the year 1143",
         "No Viking power ever took root in Wales, and Abermenai is one small reason why. A fleet that had come to make war in Gwynedd went home with nothing.[[cite:ch1-brut-abermenai]]",
         "## After Abermenai",
@@ -229,7 +229,7 @@ LONG["cynfael1147"] = dict(
         "> When Howel and Cynan found that, they made a violent attack upon the castle, and gained it by force; and hardly did the defenders of the castle escape through the aid of their friends, after some of their companions were killed, and others wounded. | Brut y Tywysogion, the year 1146",
         "The Welsh says they won it ‘y dreis’, by force.[[cite:ch1-brut-cynfael]] Where Cynfael stood is not certain; the chronicle places it only in Meirionnydd.",
         "## What followed",
-        "With Meirionnydd taken, the house of Gwynedd closed on Cadwaladr’s other lands. In 1148 he built a castle at Llanrhystud and gave his share of Ceredigion to his son Cadwgan; in 1149 Hywel captured his cousin Cadfan ap Cadwaladr and took his land and castle; and in 1151, the Brut says, Owain drove Cadwaladr out of Môn.[[cite:ch1-brut-llanrhystud]] He was in exile from 1152 until the peace of 1157.[[cite:g04-dwb-cadwaladr]]",
+        "With Meirionnydd taken, the house of Gwynedd closed on Cadwaladr’s other lands. In 1149 he built a castle at Llanrhystud and gave it, with his share of Ceredigion, to his son Cadfan; in 1150 Hywel captured his cousin Cadfan and took his land and castle; and in 1152 Owain drove Cadwaladr out of Môn.[[cite:ch1-brut-llanrhystud,g04-dwb-cadwaladr]] He was in exile from 1152 until the peace of 1157.[[cite:g04-dwb-cadwaladr]]",
         "The family was mended in the end. Cadwaladr stood beside Owain against Henry II at Corwen in 1165, helped him take Rhuddlan and Prestatyn in 1167, and was buried beside him at Bangor.[[cite:g04-dwb-cadwaladr]] Cynfael was a hard day between kinsmen, but the chronicle remembers it for the honour shown on both sides.",
     ],
     cy=[
@@ -248,7 +248,7 @@ LONG["cynfael1147"] = dict(
         "> A phan welas Howel a Chynan hynny dwyn kyrch kynbyruus yr kastell awnaethant, ac ennill a orugant y dreis. Ac o vreid y diegis ceitweit y castell drwy nerth y kyfeillon wedy llad rei oe kedymdeithon, a brathu ereill. | Brut y Tywysogion, Llyfr Coch Hergest, y flwyddyn 1146",
         "Drwy rym felly yr enillwyd ef.[[cite:ch1-brut-cynfael]] Nid yw’n sicr ble safai Cynfael; dim ond ym Meirionnydd y mae’r cronicl yn ei osod.",
         "## Yr hyn a ddilynodd",
-        "Wedi ennill Meirionnydd, caeodd teulu Gwynedd am diroedd eraill Cadwaladr. Yn 1148 cododd gastell yn Llanrhystud a rhoi ei gyfran o Geredigion i’w fab Cadwgan; yn 1149 daliodd Hywel ei gefnder Cadfan ap Cadwaladr a chymryd ei dir a’i gastell; ac yn 1151, medd y Brut, gyrrodd Owain Gadwaladr allan o Fôn.[[cite:ch1-brut-llanrhystud]] Bu’n alltud o 1152 hyd heddwch 1157.[[cite:g04-dwb-cadwaladr]]",
+        "Wedi ennill Meirionnydd, caeodd teulu Gwynedd am diroedd eraill Cadwaladr. Yn 1149 cododd gastell yn Llanrhystud a’i roi, gyda’i gyfran o Geredigion, i’w fab Cadfan; yn 1150 daliodd Hywel ei gefnder Cadfan a chymryd ei dir a’i gastell; ac yn 1152 gyrrodd Owain Gadwaladr allan o Fôn.[[cite:ch1-brut-llanrhystud,g04-dwb-cadwaladr]] Bu’n alltud o 1152 hyd heddwch 1157.[[cite:g04-dwb-cadwaladr]]",
         "Trwsiwyd y teulu yn y diwedd. Safodd Cadwaladr wrth ochr Owain yn erbyn Harri II yng Nghorwen yn 1165, ei helpu i gipio Rhuddlan a Phrestatyn yn 1167, ac fe’i claddwyd wrth ei ochr ym Mangor.[[cite:g04-dwb-cadwaladr]] Diwrnod caled rhwng perthnasau oedd Cynfael, ond mae’r cronicl yn ei gofio am yr anrhydedd a ddangoswyd ar y ddwy ochr.",
     ],
 )

@@ -93,7 +93,7 @@ LONG["caradog"] = dict(
         "Tacitus names no place, and the field has never been found for certain. Lloyd lists the hill-forts that have been put forward: the Gaer Ditches near Clun, Coxwall Knoll, Cefn Carnedd near Llanidloes and the Breiddin. The name Caer Caradog, borne by hill-forts in southern Shropshire, may keep a faint memory of the struggle.[[cite:g37-lloyd-conquest]]",
         "## The king before the emperor",
         "His fame went before him to Rome. The people were called out as if to a great show, and his brothers, wife and daughter were led past the emperor Claudius. The others begged for mercy, ‘not so the king’. Caradog told Claudius that he had had men and horses, arms and wealth, and asked: ‘If you Romans choose to lord it over the world, does it follow that the world is to accept slavery?’ The emperor pardoned him, his wife and his brothers.[[cite:ro-annals12,ro-speech]]",
-        "In Welsh he is Caradog, and the stand he made in the hills of the Ordovices is remembered as the first great battle for the freedom of Wales. The Silures, as the next page tells, fought on.[[cite:g37-lloyd-conquest]]",
+        "In Welsh he is Caradog, and the stand he made in the hills of the Ordovices is remembered as the first great battle for the freedom of Wales. The Silures fought on.[[cite:g37-lloyd-conquest]]",
     ],
     cy=[
         "Yn OC 51 safodd Caradog, y brenin a alwai’r Rhufeiniaid yn Caratacus, ei safiad olaf dros ryddid Prydain ym mynyddoedd Cymru. Collodd y frwydr, ond gwnaeth y modd yr ymladdodd hi, a’r geiriau a lefarodd yn Rhufain wedyn, ef yn un o Frythoniaid enwocaf pob oes.[[cite:b3a-tac12-caradog,ro-speech]]",
@@ -110,7 +110,7 @@ LONG["caradog"] = dict(
         "Nid yw Tacitus yn enwi lle, ac ni chafwyd hyd i’r maes yn sicr erioed. Mae Lloyd yn rhestru’r bryngaerau a gynigiwyd: y Gaer Ditches ger Clun, Coxwall Knoll, Cefn Carnedd ger Llanidloes a’r Breiddin. Efallai fod yr enw Caer Caradog, sydd ar fryngaerau yn ne Swydd Amwythig, yn cadw cof gwan am y frwydr.[[cite:g37-lloyd-conquest]]",
         "## Y brenin gerbron yr ymerawdwr",
         "Aeth ei glod o’i flaen i Rufain. Galwyd y bobl allan fel petai i sioe fawr, ac arweiniwyd ei frodyr, ei wraig a’i ferch heibio’r ymerawdwr Clawdiws. Ymbiliodd y lleill am drugaredd, ond nid felly’r brenin. Dywedodd Caradog wrth Glawdiws fod ganddo wŷr a meirch, arfau a chyfoeth, a gofynnodd: ‘Os dewiswch chwi Rufeiniaid arglwyddiaethu ar y byd, a ddilyn fod rhaid i’r byd dderbyn caethiwed?’ Rhoddodd yr ymerawdwr bardwn iddo ef, i’w wraig ac i’w frodyr.[[cite:ro-annals12,ro-speech]]",
-        "Yn Gymraeg Caradog yw ef, a chofir ei safiad ym mryniau’r Ordofigiaid fel brwydr fawr gyntaf rhyddid Cymru. Ymladdodd y Silwriaid ymlaen, fel y dywed y dudalen nesaf.[[cite:g37-lloyd-conquest]]",
+        "Yn Gymraeg Caradog yw ef, a chofir ei safiad ym mryniau’r Ordofigiaid fel brwydr fawr gyntaf rhyddid Cymru. Ymladdodd y Silwriaid ymlaen.[[cite:g37-lloyd-conquest]]",
     ],
 )
 

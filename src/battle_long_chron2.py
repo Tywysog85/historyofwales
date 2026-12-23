@@ -255,7 +255,7 @@ LONG["cefnrhestr1159"] = dict(
         "> After that they offered a truce to Rhys, which he accepted; and he permitted his men to return to their country. | Brut y Tywysogion, the year 1158",
         "It was not a defeat but a stand. Rhys kept his army, his name and his lands in Cantref Mawr, and the men he faced had to come to him with terms.",
         "## The road to 1165",
-        "Within a few years the king’s peace broke for good. In the rising of 1164 and 1165 Rhys took Ceredigion and Emlyn with Cardigan and Cilgerran, and after 1171 Henry II made him justice of South Wales, the leading Welsh ruler of his day.[[cite:g07-dwb-rhys]] The day on Cefn Rhestr, when an army of earls would not come up the hill, showed the king what kind of man he had to deal with.",
+        "Within a few years the king’s peace broke for good. In the rising of 1164 and 1165 Rhys took Ceredigion and Emlyn with Cardigan and Cilgerran, and after 1171 Henry II made him justice of South Wales, the leading Welsh ruler of his day.[[cite:g07-dwb-rhys]]",
     ],
     cy=[
         "Yn 1159 llosgodd yr Arglwydd Rhys y cestyll a gododd y Normaniaid ar draws Dyfed a gwarchae ar Gaerfyrddin. Daeth byddin fawr o bum iarll yn ei erbyn. Gosododd Rhys ei wŷr ar fynydd Cefn Rhestr, ac aeth yr ieirll, heb feiddio cyrchu’r lle yr oedd Rhys, adref a chynnig cadoediad iddo.[[cite:ch2-brut-1158]]",
@@ -277,7 +277,7 @@ LONG["cefnrhestr1159"] = dict(
         "> Odyna kynnic kygreir y Rys a orugant ac ynteu ae kymerth. A chenattau y wyr a wnaeth ymchoelut y gwlat. | Brut y Tywysogion, Llyfr Coch Hergest, y flwyddyn 1158",
         "Nid gorchfygiad oedd hyn ond safiad. Cadwodd Rhys ei fyddin, ei enw a’i diroedd yn y Cantref Mawr, a bu’n rhaid i’r gwŷr a wynebai ddod ato â thelerau.",
         "## Y ffordd i 1165",
-        "Ymhen ychydig flynyddoedd torrodd heddwch y brenin am byth. Yng ngwrthryfel 1164 a 1165 cymerodd Rhys Geredigion ac Emlyn gydag Aberteifi a Chilgerran, ac wedi 1171 gwnaeth Harri II ef yn ustus y Deheubarth, prif reolwr Cymreig ei ddydd.[[cite:g07-dwb-rhys]] Dangosodd y dydd ar Gefn Rhestr, pan na ddeuai byddin o ieirll i fyny’r bryn, i’r brenin pa fath o ŵr yr oedd yn ymwneud ag ef.",
+        "Ymhen ychydig flynyddoedd torrodd heddwch y brenin am byth. Yng ngwrthryfel 1164 a 1165 cymerodd Rhys Geredigion ac Emlyn gydag Aberteifi a Chilgerran, ac wedi 1171 gwnaeth Harri II ef yn ustus y Deheubarth, prif reolwr Cymreig ei ddydd.[[cite:g07-dwb-rhys]]",
     ],
 )
 

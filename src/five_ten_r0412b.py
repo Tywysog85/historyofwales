@@ -224,7 +224,7 @@ ADD["event:The Senedd building opens"] = dict(
         "of the high ideals to which public service aspires’; it was ‘accessible and welcoming to all’, it emphasised "
         "‘the openness of democracy’, and it showed ‘pride and confidence’ in the future of Wales. She asked the members "
         "to make the National Assembly ‘a true symbol of Wales’.[[cite:r0412b-queen-2006]]",
-        "Gifts came from far away. The Parliament of New South Wales gave the Assembly a mace, carried in by its own "
+        "The mace from New South Wales was carried in by that parliament’s own "
         "Serjeant-at-Arms, and the Presiding Officer gave the Queen the first gold striking of a new £5 coin, made by "
         "the Royal Mint at Llantrisant for her eightieth birthday. That year the national anthem, Hen Wlad fy Nhadau, "
         "was itself 150 years old, and it was played that day. In the evening the members went to the Wales "
@@ -232,7 +232,7 @@ ADD["event:The Senedd building opens"] = dict(
         "role.[[cite:r0412b-senedd-opening]]",
         "!! person-rhodri-morgan",
         "## A Building Taken to Heart",
-        "I think the best measure of a public building is whether the people come, and they did. On 18 January 2012, "
+        "The people came. On 18 January 2012, "
         "less than six years after the opening, the Senedd welcomed its millionth visitor, Samantha Hailes of Cardiff, "
         "who was met by the Presiding Officer, Rosemary Butler, and shown round. She called it ‘a stunning building in "
         "a perfect location’. Ivan Harbour, one of its architects, said that ‘The Senedd remains very close to us’, "
@@ -311,15 +311,15 @@ ADD["event:The Senedd building opens"] = dict(
         "ein hatgoffa o’r delfrydau uchel y mae gwasanaeth cyhoeddus yn anelu atynt’; roedd yn ‘hygyrch ac yn "
         "groesawgar i bawb’, yn pwysleisio ‘natur agored democratiaeth’, ac yn dangos ‘balchder a hyder’ yn nyfodol "
         "Cymru. Gofynnodd i’r aelodau wneud y Cynulliad Cenedlaethol ‘yn wir symbol o Gymru’.[[cite:r0412b-queen-2006]]",
-        "Daeth rhoddion o bell. Rhoddodd Senedd De Cymru Newydd fyrllysg i’r Cynulliad, a gariwyd i mewn gan ei "
-        "Rhingyll wrth Arfau ei hun, a rhoddodd y Llywydd i’r Frenhines y darn aur cyntaf o ddarn £5 newydd, a wnaed gan "
+        "Cariwyd y byrllysg o Dde Cymru Newydd i mewn gan Ringyll wrth Arfau’r senedd honno ei "
+        "hun, a rhoddodd y Llywydd i’r Frenhines y darn aur cyntaf o ddarn £5 newydd, a wnaed gan "
         "y Bathdy Brenhinol yn Llantrisant ar gyfer ei phen-blwydd yn bedwar ugain. Y flwyddyn honno roedd yr anthem "
         "genedlaethol, Hen Wlad fy Nhadau, ei hun yn 150 oed, a chwaraewyd hi y diwrnod hwnnw. Gyda’r nos aeth yr "
         "aelodau i Ganolfan Mileniwm Cymru gerllaw i glywed The Flying Dutchman gan Opera Cenedlaethol Cymru, a Bryn "
         "Terfel yn y brif ran.[[cite:r0412b-senedd-opening]]",
         "!! person-rhodri-morgan",
         "## Adeilad a Gymerwyd at y Galon",
-        "Credaf mai’r prawf gorau ar adeilad cyhoeddus yw a ddaw’r bobl iddo, a dod a wnaethant. Ar 18 Ionawr 2012, lai "
+        "Daeth y bobl. Ar 18 Ionawr 2012, lai "
         "na chwe blynedd wedi’r agoriad, croesawodd y Senedd ei miliynfed ymwelydd, Samantha Hailes o Gaerdydd, a "
         "gyfarchwyd gan y Llywydd, Rosemary Butler, a’i thywys o amgylch. Galwodd hi’r lle yn ‘adeilad syfrdanol mewn "
         "lleoliad perffaith’. Dywedodd Ivan Harbour, un o’i benseiri, fod y Senedd ‘yn agos iawn atom o hyd’, a bod "

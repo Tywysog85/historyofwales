@@ -362,7 +362,7 @@ ADD['battle:cynwrig1075'] = dict(
         'Nid ystyriai Gruffudd ei hun yn rhwym i Robert oherwydd y cymorth a gawsai. Wedi’i osod ar orsedd ei hynafiaid ar ôl Gwaed Erw, ymosododd ar y castell newydd yn Rhuddlan, dinistrio ei amddiffynfeydd allanol a dod adref ag ysbail werthfawr, er na syrthiodd y gorthwr cadarn.[[cite:f16a-lloyd2-1075]]',
         '## Ennill a cholli o fewn blwyddyn',
         'Ond nid oedd gwŷr Llŷn ac Eifionydd, lle bu Cynwrig yn arglwyddiaethu, yn rhwym wrth dŷ Gruffudd gan hen deyrngarwch ynyswyr Môn, a chodasant yn ei erbyn. Daeth Trahaearn yn ôl gyda chymorth Gwrgeneu ap Seisyll o Bowys.[[cite:f16a-lloyd2-1075]]',
-        'Cyfarfu Gruffudd â hwy ym Mron yr Erw uwchben Clynnog, wrth iddynt ddod i lawr o fwlch Bwlch Derwin, heb ddim ond ei ddilynwyr Daniaidd a gwŷr Môn ac Arfon. Gorchfygwyd ei wŷr, a dihangodd i Abermenai a’i gludo dros y môr i Ynysoedd y Moelrhoniaid ac ymlaen i Wexford.[[cite:f16a-lloyd2-1075]]',
+        'Cyfarfu Gruffudd â hwy ym Mron yr Erw uwchben Clynnog, wrth iddynt ddod i lawr o Fwlch Derwin, heb ddim ond ei ddilynwyr Daniaidd a gwŷr Môn ac Arfon. Gorchfygwyd ei wŷr, a dihangodd i Abermenai a’i gludo dros y môr i Ynysoedd y Moelrhoniaid ac ymlaen i Wexford.[[cite:f16a-lloyd2-1075]]',
         'O fewn terfynau’r flwyddyn gythryblus hon, ysgrifennodd Lloyd, yr oedd wedi ennill, mwynhau a cholli teyrnas. Y syndod yn Llŷn oedd ei cham cyntaf. Am chwe blynedd Trahaearn oedd prif reolwr Gwynedd, nes i ŵyr Iago ddod yn ôl a gorchfygu ei holl anawsterau o’r diwedd.[[cite:f16a-lloyd2-1075]]',
     ],
 )

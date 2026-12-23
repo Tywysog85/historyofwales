@@ -140,8 +140,8 @@ LONG["The first eisteddfod"] = dict(
         "1861.[[cite:in-1819-museum]]",
         "-> event-the-national-eisteddfod.html | The National Eisteddfod",
         "## Cardigan, town of the eisteddfod",
-        "Cardigan has never forgotten. When the National Eisteddfod came to the town in 1976, the chair went to Dic Jones for his "
-        "ode ‘Gwanwyn’, and his two great odes are counted among the finest poems the competition has ever produced.[[cite:g02-dwb-dicjones]] "
+        "Cardigan has never forgotten. When the National Eisteddfod came to the town in 1976, the adjudicators favoured Dic Jones’s "
+        "ode ‘Gwanwyn’, though it was ruled out because he had attended a meeting of the Eisteddfod’s Literary Committee; with his ‘Cynhaeaf’ of 1966, it is counted among the finest poems the competition has ever produced.[[cite:g02-dwb-dicjones]] "
         "Late in the 1950s Sir David James founded the Pantyfedwen eisteddfodau at Pontrhydfendigaid, Cardigan and Lampeter, to "
         "give competitors a step between the local eisteddfodau and the National.[[cite:g06-dwb-djjames]]",
         "When the restored castle opened in 2015, a remake of the first eisteddfod chair came home to it.[[cite:g02-bbc-cardigancastle]] "
@@ -277,8 +277,8 @@ LONG["The first eisteddfod"] = dict(
         "y Cymry.[[cite:in-1819-museum]] Cyfarfu’r Eisteddfod Genedlaethol a’r Orsedd gyntaf yn Aberdâr yn 1861.[[cite:in-1819-museum]]",
         "-> event-the-national-eisteddfod.html | Yr Eisteddfod Genedlaethol",
         "## Aberteifi, tref yr eisteddfod",
-        "Nid anghofiodd Aberteifi erioed. Pan ddaeth yr Eisteddfod Genedlaethol i’r dref yn 1976, aeth y gadair i Dic Jones am ei awdl "
-        "‘Gwanwyn’, a chyfrifir ei ddwy awdl fawr ymhlith y cerddi gorau a gynhyrchodd y gystadleuaeth erioed.[[cite:g02-dwb-dicjones]] "
+        "Nid anghofiodd Aberteifi erioed. Pan ddaeth yr Eisteddfod Genedlaethol i’r dref yn 1976, ffafriodd y beirniaid awdl Dic Jones, "
+        "‘Gwanwyn’, er iddi gael ei diarddel am iddo fod mewn cyfarfod o Bwyllgor Llên yr Eisteddfod; gyda’i ‘Cynhaeaf’ yn 1966, fe’i cyfrifir ymhlith y cerddi gorau a gynhyrchodd y gystadleuaeth erioed.[[cite:g02-dwb-dicjones]] "
         "Ddiwedd y 1950au sefydlodd Syr David James eisteddfodau Pantyfedwen ym Mhontrhydfendigaid, Aberteifi a Llanbedr Pont "
         "Steffan, i roi cam i gystadleuwyr rhwng yr eisteddfodau lleol a’r Genedlaethol.[[cite:g06-dwb-djjames]]",
         "Pan agorodd y castell wedi’i adfer yn 2015, daeth copi o gadair yr eisteddfod gyntaf adref iddo.[[cite:g02-bbc-cardigancastle]] "

@@ -1158,17 +1158,17 @@ ADD["battle:heavenfield"] = dict(
         "codi’r gobaith y gellid ennill Prydain yn ôl eto.[[cite:f26c-lloyd1-cadwallon]]",
         "## Carreg Cadfan",
         "Nid yw bedd Cadwallon ei hun yn hysbys, ond goroesodd carreg ei dad. Mae carreg fedd Cadfan, a fu’n hir yn gapan drws y de, "
-        "bellach y tu mewn i eglwys Llangadwaladr ym Môn. Darllen ei Lladin ‘Catamanus rex sapientisimus opinatisimus omnium regum’, "
+        "bellach y tu mewn i eglwys Llangadwaladr ym Môn. Dywed ei Lladin ‘Catamanus rex sapientisimus opinatisimus omnium regum’, "
         "Cadfan frenin, doethaf ac enwocaf o’r holl frenhinoedd.[[cite:f26c-lloyd1-cadwallon]]",
         "Darllenai Lloyd hi’n hawl i’r lle cyntaf ymhlith llywodraethwyr y Cymry. Mae ffurf yr enw a siâp y llythrennau’n pwyntio at y "
         "seithfed ganrif, a dywed traddodiad mai Cadwaladr, ŵyr Cadfan a mab Cadwallon, a sefydlodd yr eglwys.[[cite:f26c-lloyd1-cadwallon]]",
         "## Wedi Cantscaul",
         "Gosododd Lloyd yr ymladd olaf ar lannau nant a elwir heddiw Rowley Water, ryw ddeng milltir i’r de o’r Mur, lle daeth gwŷr "
-        "Oswallt ar wersyll y Cymry ar doriad dydd.[[cite:f26c-lloyd1-cadwallon]]",
+        "Oswald ar wersyll y Cymry ar doriad dydd.[[cite:f26c-lloyd1-cadwallon]]",
         "Wedi’r frwydr llywodraethwyd Gwynedd am gyfnod gan Gadafael fab Cynfedw, brenin nad oedd o linach Maelgwn. Roedd Cadwaladr, mab "
         "Cadwallon, yn blentyn o hyd yn ôl pob tebyg pan syrthiodd ei dad, ac ymddengys iddo aros yn hir am ei goron.[[cite:f26c-lloyd1-cadafael]]",
         "Nid oedd y rhyfel yn y gogledd ar ben. Yn 655, credai Lloyd, gorymdeithiodd y rhan fwyaf o arweinwyr y Cymry gyda Phenda ar "
-        "Fernicia, a chau’r Brenin Oswy yng nghaer Iudeu, ger Moryd Forth. Gorfodwyd ef i ildio trysorau’r brenin ac ysbail llawer "
+        "Fryneich, a chau’r Brenin Oswy yng nghaer Iudeu, ger Moryd Forth. Gorfodwyd ef i ildio trysorau’r brenin ac ysbail llawer "
         "buddugoliaeth ar y Brythoniaid.[[cite:f26c-lloyd1-cadafael]]",
         "Gwnaeth llawenydd y Cymry o adennill eu hen eiddo ‘Atbret Iudeu’ yn gofiadwy am hir. Ymhell wedi Cantscaul, roedd yr achos "
         "a arweiniodd Cadwallon yn fyw o hyd yng nghalonnau ei bobl.[[cite:f26c-lloyd1-cadafael]]"],

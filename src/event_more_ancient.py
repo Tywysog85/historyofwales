@@ -135,7 +135,7 @@ ADD["The first farmers"] = dict(en=[
     "## Axes for Britain",
     "Clearing the woods needed axes, and Wales made some of the best. Graig Lwyd above Penmaenmawr is one of the largest axe factories of the New Stone Age known in Wales, and its axes travelled as far as the Peak District, Yorkshire and the Midlands.[[cite:g40-coflein-graiglwyd]]",
     "## Places to gather",
-    "In time the farmers built great round gathering places, the henges. At Llandygai near Bangor, digs in 1966 and 1967 found two henges and a cursus.[[cite:g40-coflein-llandygai]] Later digs at Parc Bryn Cegin nearby found a great timber hall of the first farmers, in use around 3700 BC.[[cite:llandygai-kenney]]",
+    "In time the farmers built great round gathering places, the henges. At Llandygai near Bangor, digs in 1966 and 1967 found two henges and a cursus.[[cite:g40-coflein-llandygai]]",
     "And when Stonehenge was begun on Salisbury Plain, around 3000 BC, its first stones may have been bluestones from the Preseli hills of Wales.[[cite:waun-mawn,st-bluestones]] The first farmers of Wales left their mark far beyond their own land.",
 ], cy=[
     "## Dros y môr",
@@ -146,7 +146,7 @@ ADD["The first farmers"] = dict(en=[
     "## Bwyeill i Brydain",
     "Roedd angen bwyeill i glirio’r coed, a gwnaeth Cymru rai o’r goreuon. Mae Graig Lwyd uwchben Penmaenmawr yn un o’r ffatrïoedd bwyeill mwyaf o Oes Newydd y Cerrig y gwyddys amdanynt yng Nghymru, a theithiodd ei bwyeill cyn belled ag Ardal y Copaon, Swydd Efrog a Chanolbarth Lloegr.[[cite:g40-coflein-graiglwyd]]",
     "## Mannau i ymgynnull",
-    "Ymhen amser cododd y ffermwyr fannau ymgynnull crwn mawr, yr henebion cylch. Yn Llandygái ger Bangor, cafodd cloddiadau 1966 a 1967 ddwy heneb gylch a chwrsws.[[cite:g40-coflein-llandygai]] Cafodd cloddiadau diweddarach ym Mharc Bryn Cegin gerllaw neuadd bren fawr y ffermwyr cyntaf, a ddefnyddid tua 3700 CC.[[cite:llandygai-kenney]]",
+    "Ymhen amser cododd y ffermwyr fannau ymgynnull crwn mawr, yr henebion cylch. Yn Llandygái ger Bangor, cafodd cloddiadau 1966 a 1967 ddwy heneb gylch a chwrsws.[[cite:g40-coflein-llandygai]]",
     "A phan ddechreuwyd Côr y Cewri ar Wastadedd Caersallog, tua 3000 CC, efallai mai meini gleision o fryniau’r Preseli yng Nghymru oedd ei feini cyntaf.[[cite:waun-mawn,st-bluestones]] Gadawodd ffermwyr cyntaf Cymru eu hôl ymhell y tu hwnt i’w gwlad eu hunain.",
 ])
 
