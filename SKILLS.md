@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Castles map: kinds in the address** (23 Dec 2026, audit A009): the chosen kinds sit in `?kinds=` (`src/static/castles.js`), so the language switch, Back and shared links keep the filter; “All” clears it. English words inside “…” on Cymraeg pages are left alone by `src/cy_dates_rule.py`.
 - **Rulers known only by 'died YYYY' after 1253** (23 Dec 2026, DWB day 14): add the id to `STAY_PRINCES` in `src/ages12.py`, or the build moves them to Glyndŵr's Wales. Worktree helpers must `cd` into their own worktree's `src/`, never the main checkout.
 
 ### Page ideas from a Facebook page (23 Dec 2026)

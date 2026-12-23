@@ -135,7 +135,8 @@ def _oc(m):
 def _fix_text(s, date_cy):
     if "OC " in s:
         s = OC_FIRST.sub(_oc, s)
-    return LABEL.sub(lambda m: WHOLE.get(m.group(0)) or date_cy(m.group(0)).replace("tua y ", "tua’r "), s)
+    # "… in the 19th century”" is an English quotation inside a Cymraeg sentence: leave its words (audit, 23 Dec 2026, A041, C062)
+    return LABEL.sub(lambda m: m.group(0) if s[max(0, m.start() - 4):m.start()].lower() == "the " else WHOLE.get(m.group(0)) or date_cy(m.group(0)).replace("tua y ", "tua’r "), s)
 
 
 # The period pass is a single regex over the page's text pieces (a full walk of every cy page took the build 40 s more):

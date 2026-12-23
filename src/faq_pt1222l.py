@@ -52,7 +52,7 @@ FAQ = {
         ("Why does the poet pray for Elffin?",
          "In Hanes Taliesin, Elffin son of Gwyddno is held by Maelgwn in a prison of thirteen locks, and the young Taliesin comes to the court to free him. Thomas Stephens wrote that this occasion gave rise to the Song of Mead.",
          "Pam y mae’r bardd yn gweddïo dros Elffin?",
-         "Yn Hanes Taliesin, cedwir Elffin fab Gwyddno gan Faelgwn mewn carchar tair clo ar ddeg, ac mae’r Taliesin ifanc yn dod i’r llys i’w ryddhau. Ysgrifennodd Thomas Stephens mai’r achlysur hwn a esgorodd ar Ganu y Medd."),
+         "Yn Hanes Taliesin, cedwir Elffin fab Gwyddno gan Faelgwn mewn carchar tri chlo ar ddeg, ac mae’r Taliesin ifanc yn dod i’r llys i’w ryddhau. Ysgrifennodd Thomas Stephens mai’r achlysur hwn a esgorodd ar Ganu y Medd."),
         ("Why was mead so important?",
          "Mead was the drink of honour in the Welsh court: J. E. Lloyd lists a mead brewery among the buildings of the king’s court and a mead-brewer among its officers. The woodlands nurtured bees, which gave the medieval world its sweetness, and the poem praises the mead ‘Which the bees collect, and do not enjoy’.",
          "Pam yr oedd medd mor bwysig?",

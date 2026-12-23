@@ -19,7 +19,7 @@ FAQ = {
         ("What happened to Edward of Caernarfon when he was king?",
          "As King Edward II he fled into Wales in 1326 when Roger Mortimer and Queen Isabella rose against him. He stayed at Caerphilly Castle from 29 October to 2 November, moved on to Margam and Neath Abbey, and was captured near Llantrisant on 16 November 1326; he was put off the throne in 1327.",
          "Beth a ddigwyddodd i Edward o Gaernarfon pan oedd yn frenin?",
-         "Fel y Brenin Edward II ffodd i Gymru yn 1326 pan gododd Roger Mortimer a’r Frenhines Isabella yn ei erbyn. Arhosodd yng Nghastell Caerffili o 29 Hydref hyd 2 Tachwedd, symud ymlaen i Fargam ac Abaty Nedd, a’i ddal ger Llantrisant ar 16 Tachwedd 1326; fe’i diorseddwyd yn 1327."),
+         "Fel y Brenin Edward II ffodd i Gymru yn 1326 pan gododd Roger Mortimer a’r Frenhines Isabella yn ei erbyn. Arhosodd yng Nghastell Caerffili o 29 Hydref hyd 2 Tachwedd, symud ymlaen i Fargam ac Abaty Nedd, ac fe’i daliwyd ger Llantrisant ar 16 Tachwedd 1326; fe’i diorseddwyd yn 1327."),
     ],
     "battle-crogen.html": [
         ("What was the Battle of Crogen?",

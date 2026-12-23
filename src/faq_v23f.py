@@ -15,7 +15,7 @@ FAQ = {
         ("Why is Gwenddolau’s war band famous?",
          "The Triads count his war band of twenty-one hundred men as one of the Three Faithful War Bands of the Island of Britain, because after their lord was slain they fought on at Arfderydd for a fortnight and a month.",
          "Pam mae gosgordd Gwenddolau yn enwog?",
-         "Mae’r Trioedd yn cyfrif ei osgordd o un cant ar hugain yn un o Dair Gosgordd Ffyddlon Ynys Prydain, oherwydd wedi lladd eu harglwydd ymladdasant ymlaen yn Arfderydd am bythefnos a mis."),
+         "Mae’r Trioedd yn cyfrif ei osgordd o ddwy fil a chant o wŷr yn un o Dair Gosgordd Ffyddlon Ynys Prydain, oherwydd wedi lladd eu harglwydd ymladdasant ymlaen yn Arfderydd am bythefnos a mis."),
         ("What was the link between Gwenddolau and Myrddin?",
          "Welsh tradition holds that Myrddin was Gwenddolau’s bard. In the Black Book of Carmarthen Myrddin says that after Gwenddolau no lord honours him, and calls him the chief of the kings of the North. Geoffrey of Monmouth carried the story into his Life of Merlin, where Gwenddolau is Guennolous.",
          "Beth oedd y cysylltiad rhwng Gwenddolau a Myrddin?",

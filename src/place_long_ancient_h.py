@@ -83,7 +83,7 @@ CITES["d6s-coflein-plasgarden"] = src(
 # ======================================================================================================
 LONG["aberdulais-tin-works"] = dict(
     en=[
-        "Where the River Dulais drops through a narrow gorge just outside Neath, a waterfall has driven one industry after another for more than four hundred years. Copper was smelted here for the coin of Elizabeth I, and later the falls powered a tinplate works whose plates went all over the world. Today the National Trust cares for the falls and the ruins, and a great waterwheel turns again in its old pit.[[cite:d6s-nt-aberdulais,d6s-coflein-aberdulais]]",
+        "Where the River Dulais drops through a narrow gorge just outside Neath, a waterfall has driven one industry after another for more than four hundred years. Copper was smelted here for the coin of Elizabeth I, and later the falls powered a tinplate works whose plates went all over the world. Today the National Trust cares for the falls and the ruins, and since 1991 a great waterwheel has stood in the old wheel pit again.[[cite:d6s-nt-aberdulais,d6s-coflein-aberdulais]]",
         "|| Kind | A waterfall and the remains of a tinplate works, on a site used before it for copper, iron, corn and cloth[[cite:d6s-coflein-aberdulais,d6s-nt-aberdulais]]",
         "|| First works | Copper smelting, from 1584[[cite:k6-neathcopper,g27-britexp-aberdulais]]",
         "|| Tinplate | From 1830; the upper works closed about 1890, the lower works in 1939[[cite:d6s-coflein-aberdulais]]",
@@ -134,7 +134,7 @@ LONG["aberdulais-tin-works"] = dict(
         "-> event-tinopolis.html | Tinopolis",
     ],
     cy=[
-        "Lle mae afon Dulais yn disgyn drwy geunant cul ychydig y tu allan i Gastell-nedd, mae rhaeadr wedi gyrru un diwydiant ar ôl y llall ers dros bedwar can mlynedd. Toddwyd copr yma at arian bath Elisabeth I, ac yn ddiweddarach gyrrai’r rhaeadr waith tunplat a anfonai ei blatiau dros y byd i gyd. Heddiw mae’r Ymddiriedolaeth Genedlaethol yn gofalu am y rhaeadr a’r adfeilion, ac mae olwyn ddŵr fawr yn troi eto yn ei hen bwll.[[cite:d6s-nt-aberdulais,d6s-coflein-aberdulais]]",
+        "Lle mae afon Dulais yn disgyn drwy geunant cul ychydig y tu allan i Gastell-nedd, mae rhaeadr wedi gyrru un diwydiant ar ôl y llall ers dros bedwar can mlynedd. Toddwyd copr yma at arian bath Elisabeth I, ac yn ddiweddarach gyrrai’r rhaeadr waith tunplat a anfonai ei blatiau dros y byd i gyd. Heddiw mae’r Ymddiriedolaeth Genedlaethol yn gofalu am y rhaeadr a’r adfeilion, ac er 1991 mae olwyn ddŵr fawr yn sefyll eto yn hen bwll yr olwyn.[[cite:d6s-nt-aberdulais,d6s-coflein-aberdulais]]",
         "|| Math | Rhaeadr ac olion gwaith tunplat, ar safle a ddefnyddiwyd cyn hynny i gopr, haearn, ŷd a brethyn[[cite:d6s-coflein-aberdulais,d6s-nt-aberdulais]]",
         "|| Y gwaith cyntaf | Toddi copr, o 1584[[cite:k6-neathcopper,g27-britexp-aberdulais]]",
         "|| Tunplat | O 1830; caeodd y gwaith uchaf tua 1890, a’r gwaith isaf yn 1939[[cite:d6s-coflein-aberdulais]]",

@@ -285,14 +285,26 @@
       var ph = card.querySelector(".cm-photo"); card.insertBefore(note, ph ? ph.nextSibling : card.firstChild);   // below the photo, which fills the card's top edge
     } else if (!off && note) note.remove();
   }
+  /* the chosen kinds sit in the address (?kinds=1,3), so they stay when the reader turns to the other language, shares
+     the link or reloads (audit, 23 Dec 2026, A009) */
+  function keepKinds() {
+    var k = Object.keys(pick).join(","), rest = location.search.replace(/^\?/, "").split("&").filter(function (x) { return x && !/^kinds=/.test(x); });
+    if (k) rest.push("kinds=" + k);
+    try { history.replaceState(history.state, "", location.pathname + (rest.length ? "?" + rest.join("&") : "") + location.hash); } catch (e) { }
+  }
+  (function () {
+    var m = /[?&]kinds=([\d,]+)/.exec(location.search.replace(/%2C/gi, ","));
+    if (m) m[1].split(",").forEach(function (g) { if (g && document.querySelector('.cm-chip[data-g="' + +g + '"]')) pick[+g] = 1; });
+  })();
   Array.prototype.forEach.call(document.querySelectorAll(".cm-chip[data-g]"), function (b) {
     b.addEventListener("click", function () {
       var g = +b.getAttribute("data-g");
       if (pick[g]) delete pick[g]; else pick[g] = 1;
+      keepKinds();
       applyPick();
     });
   });
-  if (allChip) allChip.addEventListener("click", function () { pick = {}; applyPick(); });
+  if (allChip) allChip.addEventListener("click", function () { pick = {}; keepKinds(); applyPick(); });
 
   /* ---------- search ---------- */
   var q = document.getElementById("cm-q"), res = document.getElementById("cm-res");
@@ -439,6 +451,7 @@
 
   /* ---------- start ---------- */
   fit(); apply();
+  if (Object.keys(pick).length) applyPick();
   var lastW = map.clientWidth, lastH = map.clientHeight;
   new ResizeObserver(function () {
     if (map.clientWidth === lastW && map.clientHeight === lastH) return;

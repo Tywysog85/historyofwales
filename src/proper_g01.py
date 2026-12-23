@@ -125,8 +125,8 @@ CITES["g01-coflein-caerarianrhod"] = dict(short=("Coflein: Caer Arianrhod", "Cof
 CITES["g01-pembs-grassholm"] = dict(short=("Pembrokeshire Coast National Park", "Parc Cenedlaethol Arfordir Penfro"),
     t="Grassholm",
     by=("Pembrokeshire Coast National Park Authority", "Awdurdod Parc Cenedlaethol Arfordir Penfro"),
-    note=("Grassholm lies six miles off the Pembrokeshire coast: the most spectacular gannetry in southern Britain and the third largest in the northern hemisphere, with some 39,000 pairs breeding from April to September; owned since 1947 by the RSPB, the first reserve the Society ever bought; landing strictly forbidden.",
-          "Mae Gwales chwe milltir oddi ar arfordir Penfro: y huganfa fwyaf trawiadol yn ne Prydain a’r drydedd fwyaf yn hemisffer y gogledd, gyda rhyw 39,000 o barau’n nythu o Ebrill hyd Fedi; yn eiddo i’r RSPB ers 1947, y warchodfa gyntaf i’r Gymdeithas ei phrynu erioed; ni chaniateir glanio."),
+    note=("Grassholm lies six miles off the Pembrokeshire coast: the most spectacular gannetry in southern Britain and the third largest in the northern hemisphere, with some 39,000 pairs breeding from April to September; owned since 1947 by the RSPB, the first reserve the Society ever bought; landing strictly forbidden. The RSPB’s own surveys in 2025 recorded around 17,000 breeding pairs.",
+          "Mae Gwales chwe milltir oddi ar arfordir Penfro: y huganfa fwyaf trawiadol yn ne Prydain a’r drydedd fwyaf yn hemisffer y gogledd, gyda rhyw 39,000 o barau’n nythu o Ebrill hyd Fedi; yn eiddo i’r RSPB ers 1947, y warchodfa gyntaf i’r Gymdeithas ei phrynu erioed; ni chaniateir glanio. Cofnododd arolygon yr RSPB ei hun yn 2025 tua 17,000 o barau’n nythu."),
     url="https://www.pembrokeshirecoast.wales/things-to-do/pembrokeshires-islands/grassholm/", lang="en")
 CITES["g01-sfe-garner"] = dict(short=("The Encyclopedia of Science Fiction", "The Encyclopedia of Science Fiction"),
     t="Garner, Alan",
