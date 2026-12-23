@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-23", "Bedd yr Afanc, the Tombs of Dewisland and the Devil’s Quoit", "Bedd yr Afanc, Beddrodau Pebidiog a Choetan y Diafol",
+     "More Monuments of Wales from Pembrokeshire: Bedd yr Afanc and the Mountain burial chamber below Mynydd Preseli, five tombs of Dewisland round Solva and St Davids, and the Devil’s Quoit, Kingston, Burton and the Long Stone along the Milford Haven waterway.",
+     "Rhagor o Henebion Cymru o Sir Benfro: Bedd yr Afanc a siambr gladdu Mountain islaw Mynydd Preseli, pum beddrod Pebidiog o gwmpas Solfach a Thyddewi, a Choetan y Diafol, Kingston, Burton a’r Maen Hir ar hyd dyfrffordd Aberdaugleddau.",
+     "place-bedd-yr-afanc-and-mountain-tombs.html"),
     ("2026-12-23", "Ivor the Engine and the Top Left-Hand Corner of Wales", "Ivor the Engine: yr Injan Fach o Gymru a Ganai Fas",
      "A new long read: the fireman who woke the engines, the names out of Under Milk Wood, Idris the dragon and three notes on a bassoon.",
      "Erthygl hir newydd: y taniwr a ddeffrôi’r injans, yr enwau o Under Milk Wood, Idris y ddraig a thri nodyn ar fasŵn.",
