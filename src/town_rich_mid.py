@@ -724,6 +724,7 @@ LONG["town-ystradgynlais"] = dict(rich=True, en=[
     "Up the valley the world-famous opera singer Adelina Patti lived in a castle of her own, and in 1897 she opened the Grand Theatre in Swansea.[[cite:g02-wo-grandpatti]]",
     "## People",
     "The composer Daniel Protheroe was born at Ystradgynlais in 1866, and at only sixteen he led the town’s choir to the prize at the Llandeilo eisteddfod. The Josef Herman Art Foundation, founded in 2002, has its home in the town’s Welfare Hall.[[cite:g02-dwb-protheroe,g02-dwb-herman]]",
+    "-> story-dan-yr-ogof-caves.html | Dan yr Ogof: the brothers who took a coracle into the mountain",
 ], cy=[
     "Mae Ystradgynlais, ym mlaenau Cwm Tawe, yn dref o haearn a glo, ac am un mlynedd ar ddeg yn gartref i’r arlunydd Josef Herman.[[cite:g02-dwb-herman,pi-dthomas-dwb]]",
     "|| Geni Daniel Protheroe | 1866[[cite:g02-dwb-protheroe]]",
@@ -737,6 +738,7 @@ LONG["town-ystradgynlais"] = dict(rich=True, en=[
     "I fyny’r cwm roedd y gantores opera fyd-enwog Adelina Patti yn byw yn ei chastell ei hun, ac yn 1897 agorodd hi Theatr y Grand yn Abertawe.[[cite:g02-wo-grandpatti]]",
     "## Pobl",
     "Ganwyd y cyfansoddwr Daniel Protheroe yn Ystradgynlais yn 1866, ac yn ddim ond un ar bymtheg oed arweiniodd gôr y dref i’r wobr yn eisteddfod Llandeilo. Mae cartref Sefydliad Celf Josef Herman, a sefydlwyd yn 2002, yn Neuadd Les y dref.[[cite:g02-dwb-protheroe,g02-dwb-herman]]",
+    "-> story-dan-yr-ogof-caves.html | Dan yr Ogof: y brodyr a aeth â chwrwgl i berfedd y mynydd",
 ])
 
 # ---------- Ceredigion ----------

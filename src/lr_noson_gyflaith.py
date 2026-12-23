@@ -76,7 +76,7 @@ CITES = dict([
          "The holly, the cyflaith, the pudding and the geese.", "Y celyn, y cyflaith, y pwdin a’r gwyddau.", _NC),
 ])
 
-TITLE = "Noson Gyflaith: Toffee, Torches and Carols on a Welsh Christmas Eve"
+TITLE = "Noson Gyflaith: Toffee, Torches and a Welsh Christmas Eve"
 TITLE_CY = "Noson Gyflaith: Cyflaith, Ffaglau a Charolau ar Noswyl Nadolig"
 
 P_EN = _own([

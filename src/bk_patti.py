@@ -188,6 +188,7 @@ STORY = dict(id="adelina-patti-craig-y-nos", era="industrial", art="book", mins=
   people=[],
   places=[],
   links=[("town-ystradgynlais.html", "Ystradgynlais", "Ystradgynlais"),
+         ("story-dan-yr-ogof-caves.html", "Dan yr Ogof", "Dan yr Ogof"),
          ("town-swansea.html", "Swansea", "Abertawe"),
          ("town-brecon.html", "Brecon", "Aberhonddu"),
          ("town-pontardawe.html", "Pontardawe", "Pontardawe"),

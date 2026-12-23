@@ -1,0 +1,210 @@
+"""Dan yr Ogof: the caves under Cribarth and the brothers who explored them in 1912 (story-dan-yr-ogof-caves.html,
+/en/long-reads/dan-yr-ogof-caves, /cy/erthyglau/ogofau-dan-yr-ogof). For 27 December 2026.
+
+Read for this page (no Wikipedia): Ernest E. Roberts, "Dan-yr-Ogof and the Welsh Caves", Yorkshire Ramblers' Club Journal 7 (1938), from the
+men who went in with the Morgans; D. M. Judson, "Cave Exploration in South Wales", the same Journal (1968); People's Collection Wales (coracle
+panel; the Royal Commission's note on Ogof yr Esgyrn); the Cave Burial gazetteer (UBSS); Subterranea Britannica; Bannau Brycheiniog.
+Settled: the first exploration is JUNE 1912 (the brothers' own paper in the bottle), not 27 December; the Long Crawl was passed on 20 March 1966
+(Judson, who was there soon after), not 1963.
+"""
+from lrkit import SA2, SA4, fig, sources
+
+_O, _B, _W = "p", "b", "w"
+_src, _own = sources("lr-dyo-")
+_ROB = "https://www.yrc.org.uk/?p=4148"
+_JUD = "https://www.yrc.org.uk/?p=4340"
+_PCW = "https://casgliadywerin.cymru/sites/default/files/1058_0.pdf"
+_RC = "https://www.peoplescollection.wales/items/414709"
+_CB = "https://caveburial.ubss.org.uk/gazetteer/wales/ogofyresgyrn/"
+_SUB = "https://www.subbrit.org.uk/sites/dan-yr-ogof-caves/"
+_BB = "https://bannaubrycheiniog.org/cy/?p=2981"
+_SC = "https://www.showcaves.com/english/gb/showcaves/DanYrOgof.html"
+_BONE = "https://www.showcaves.com/english/gb/showcaves/Bone.html"
+
+FIGS = {
+    "dyo-angel": fig("Angel formation at Dan-yr-Ogof show cave - geograph.org.uk - 270150.jpg", "Nigel Davies", SA2,
+        "The Angel, one of the formations the Morgan brothers were the first to see",
+        "Yr Angel, un o’r ffurfiannau y brodyr Morgan oedd y cyntaf i’w gweld", 480, 640),
+    "dyo-cathedral": fig("Dan-Yr-Ogof show caves - Cathedral cave - geograph.org.uk - 1474294.jpg", "Peter Evans", SA2,
+        "A waterfall in the Cathedral Cave, one of the three caves open to visitors",
+        "Rhaeadr yn Ogof y Gadeirlan, un o’r tair ogof sydd ar agor i ymwelwyr", 640, 480),
+    "dyo-bone": fig("Dan-Yr-Ogof Show Caves - Bone Cave - geograph.org.uk - 56038.jpg", "Hywel Williams", SA2,
+        "The covered path by Ogof yr Esgyrn, the Bone Cave, where at least forty people were laid to rest",
+        "Y llwybr dan do ger Ogof yr Esgyrn, lle rhoddwyd o leiaf ddeugain o bobl i orffwys", 640, 480),
+}
+
+CITES = dict([
+    _src("rob", "Roberts, Dan-yr-Ogof and the Welsh Caves (1938)", "Roberts, Dan-yr-Ogof and the Welsh Caves (1938)", "Dan-yr-Ogof and the Welsh Caves",
+         "Ernest E. Roberts, Yorkshire Ramblers’ Club Journal, volume 7, no. 23, 1938", "Ernest E. Roberts, Yorkshire Ramblers’ Club Journal, cyfrol 7, rhif 23, 1938",
+         "The story of 1912 as Jeffrey Morgan told it, the paper in the bottle, the boats called Cymry and the discoveries of 1937, by a man who was there.",
+         "Hanes 1912 fel yr adroddodd Jeffrey Morgan ef, y papur yn y botel, y cychod o’r enw Cymry a darganfyddiadau 1937, gan ddyn a oedd yno.", _ROB),
+    _src("jud", "Judson, Cave Exploration in South Wales (1968)", "Judson, Cave Exploration in South Wales (1968)", "Cave Exploration in South Wales: Dan-yr-Ogof",
+         "D. M. Judson, Yorkshire Ramblers’ Club Journal, 1968", "D. M. Judson, Yorkshire Ramblers’ Club Journal, 1968",
+         "The show cave opened in 1939 and again in 1964, Eileen Davies in the Long Crawl, and the great passages of 1966 and 1967.",
+         "Agor yr ogof arddangos yn 1939 ac eto yn 1964, Eileen Davies yn y Long Crawl, a chynteddau mawr 1966 ac 1967.", _JUD),
+    _src("pcw", "People’s Collection Wales, Coracle Stories", "Casgliad y Werin Cymru, Coracle Stories", "Coracle Stories: Dan yr Ogof",
+         "People’s Collection Wales", "Casgliad y Werin Cymru",
+         "The search for the source of the Llynfell, the candles and the revolver, and the coracle bought at Carmarthen.",
+         "Y chwilio am darddiad afon Llynfell, y canhwyllau a’r llawddryll, a’r cwrwgl a brynwyd yng Nghaerfyrddin.", _PCW),
+    _src("rc", "Royal Commission, Ogof yr Esgyrn", "Y Comisiwn Brenhinol, Ogof yr Esgyrn", "Ogof-yr-Esgyrn; Bone Cave, Dan-yr-Ogof",
+         "RCAHMW, on People’s Collection Wales", "CBHC, ar Gasgliad y Werin Cymru",
+         "The caves beneath Cribarth, ten miles of passages, and the hearths and the forty people of the Bone Cave.",
+         "Yr ogofâu o dan Gribarth, deng milltir o gynteddau, ac aelwydydd a deugain o bobl Ogof yr Esgyrn.", _RC),
+    _src("cb", "Cave Burial gazetteer, Ogof yr Esgyrn", "Cave Burial, Ogof yr Esgyrn", "Cave Burial: Ogof-yr-Esgyrn",
+         "Graham Mullan, University of Bristol Spelaeological Society", "Graham Mullan, Cymdeithas Ogofeydd Prifysgol Bryste",
+         "The diggings from 1923 to 1979, fourteen adults and twenty-six children, and the radiocarbon dates.",
+         "Y cloddio rhwng 1923 ac 1979, pedwar ar ddeg o oedolion a chwech ar hugain o blant, a’r dyddiadau radiocarbon.", _CB),
+    _src("sub", "Subterranea Britannica, Dan yr Ogof", "Subterranea Britannica, Dan yr Ogof", "Dan-yr-Ogof Caves",
+         "Subterranea Britannica", "Subterranea Britannica",
+         "The river’s journey, the brothers’ candles, coracle and rope, and the formations they found.",
+         "Taith yr afon, canhwyllau, cwrwgl a rhaff y brodyr, a’r ffurfiannau a gawsant.", _SUB),
+    _src("bb", "Bannau Brycheiniog National Park, Dan yr Ogof", "Parc Cenedlaethol Bannau Brycheiniog, Dan yr Ogof", "Dan-yr-Ogof, the National Showcaves Centre for Wales",
+         "Bannau Brycheiniog National Park", "Parc Cenedlaethol Bannau Brycheiniog",
+         "The three caves open today and the forty-foot falls in the Dome of St Paul’s.",
+         "Y tair ogof sydd ar agor heddiw a’r rhaeadrau deugain troedfedd yng Nghromen Sant Paul.", _BB, "cy"),
+    _src("sc", "Showcaves.com, Dan yr Ogof", "Showcaves.com, Dan yr Ogof", "Dan-yr-Ogof: National Showcaves Centre for Wales",
+         "Jochen Duckeck, with text from Tony and Anne Oldham, Discovering Caves, 1972", "Jochen Duckeck, gyda thestun o Tony ac Anne Oldham, Discovering Caves, 1972",
+         "The arrows of sand or mud, the turbine in the river, and the Festival of Wales Trophy of 1966.",
+         "Y saethau tywod neu fwd, y tyrbin yn yr afon, a Thlws Gŵyl Cymru 1966.", _SC),
+    _src("bone", "Showcaves.com, Ogof yr Esgyrn", "Showcaves.com, Ogof yr Esgyrn", "Ogof yr Esgyrn",
+         "Jochen Duckeck, showcaves.com", "Jochen Duckeck, showcaves.com",
+         "The red deer bone, the silver rings, the Roman pottery and the bronze jewellery.",
+         "Asgwrn y carw coch, y modrwyau arian, y llestri Rhufeinig a’r tlysau efydd.", _BONE),
+])
+
+TITLE = "Dan yr Ogof: the Brothers Who Took a Coracle into the Mountain"
+TITLE_CY = "Dan yr Ogof: y Brodyr a Aeth â Chwrwgl i Berfedd y Mynydd"
+
+P_EN = _own([
+    "In May 1937 four cavers crawled through the dark under Cribarth, at the top of the Swansea valley, up through a hole and into a great chamber. Beyond it, on a ledge of rock, stood a bottle, carefully sealed, with a slip of paper inside. It said: ‘June 1912, J. L. Morgan, T. A. Morgan, Edwin Morgan, Morgan R. Williams (gamekeeper)’.[[rob]]",
+    "Three brothers from Abercrave and a gamekeeper had been that way a quarter of a century earlier. They had gone with candles, and they had taken a coracle.",
+    "Dan yr Ogof is one of the great caves of Wales. Ten miles of it have been explored so far.[[rc]] Its whole modern story runs from that June, when a family went to find out where the river on its own farm came from.",
+    "## The River That Comes Out of the Hill",
+    "The Llynfell has only a short run above ground. It pours out of a dark arch at the foot of the cliff, already full grown, and soon joins the Tawe.[[rob]] By the time it sees daylight it has travelled more than three and a half miles in the dark.[[sub]] The cave is made of limestone laid down some 315 million years ago.[[rc]]",
+    "The farm by the water has the name Dan yr Ogof, ‘beneath the cave’, and the cave took its name from the farm.[[rob]] The Morgans owned the land. The local people had stories about the hole in the cliff, with ghosts, goblins and evil spirits in it. Along with their candles the brothers took a revolver.[[pcw]]",
+    "## June 1912",
+    "They did not go in by the river. Anyone who tries that way is stopped after some eighty painful yards. The Morgans found a dry cave higher up the rock, and it led them into the great passages above the river.[[rob]]",
+    "They marked the way back with arrows of sand or mud.[[sc]] They climbed with a rope, by candlelight, with no map.[[sub]] The passage opened into halls that no one had explored before.[[rc]] There was the white column now called the Alabaster Pillar, the thin striped curtain that everyone calls the Rasher of Bacon, and the Angel.[[sub]]",
+    "!! dyo-angel",
+    "And then the floor was gone. In front of them lay a lake, running away into darkness, with the roar of a waterfall coming from somewhere ahead. They could go no further on foot.[[rob,pcw]]",
+    "## The Coracle",
+    "What does a Welshman do when he meets a lake inside a mountain? The brothers went to Carmarthen, to the river where coracles have been built and fished from for centuries, and bought one.[[pcw]] Nothing could have suited the job better. A coracle is made to be carried on one man’s back, and it will float in a few inches of water.",
+    "T. Ashwell Morgan, known as Tommy, went first. He paddled forty yards across the pool and then twenty yards up a tunnel against the stream, alone in a boat of laths and tarred calico, and landed near the foot of the waterfall. The other three drew the coracle back on a string and followed him. He climbed the fall, and saw another tunnel full of water beyond it. There they turned round.[[rob]]",
+    "They left their names in the bottle, on its ledge near the chamber they called the Cauldron.[[rob]] The lake has been called the Coracle Pool ever since.[[sc]] The men who came after them, with better lamps and proper boats, stood on the same little beach, listened to the same roar, and called the crossing of 1912 ‘a great effort’.[[rob]]",
+    "## A Boat Called Cymry",
+    "For twenty-four years nobody went further. Jeffrey Morgan kept hold of the cave and watched over it, so that nothing in it should be broken.[[rob,jud]] Then in September 1936 a Yorkshire caver called Ernest Roberts came down off the hills to the Gwyn Arms in Glyntawe, asked about the river, and was told that the owner and his brothers had been a long way in and had used a boat.[[rob]]",
+    "He was back in May 1937 with friends and a rubber boat that weighed seven pounds. It looked, he wrote, like a cross between a baby’s bath and a balloon tyre. They named it *Cymry*.[[rob]]",
+    "Jeffrey Morgan came up and told them the story of 1912, and gave them leave to explore. Ashwell Morgan came up from Swansea to go in with them. The rain had filled the cave so high that he could not recognise it at first. There were now three pools where he remembered one.[[rob]]",
+    "Roberts and his friends had come on the bottle by accident, two days earlier, while they were going round another way. They had come up into the Cauldron and gone on past very fine stalactites, and there it was. They climbed down a drop, went along to a waterfall that gushed out of the wall, and suddenly gave one shout, all four of them. They knew where they were. They had walked in a ring.[[rob]]",
+    "Ashwell Morgan’s old enthusiasm, says Roberts, blazed out. That summer he crossed the Coracle Pool again, twenty-five years after the first time, with a Miss Coote and his nephew Ashford Price, and went on up the second waterfall to a fourth lake. Dr Coote swam the whole way back.[[rob]]",
+    "Ashwell Morgan had two wooden ladders carried into the Cauldron as well, tied them together and set them against a wall thirty feet high. At the top was a narrow passage, and at the end of it another fine hall, the Red Chamber.[[rob]]",
+    "In September they came in force, with two rubber boats, *Cymry* and *Red Cymry*, and one of wood and canvas. Miss Coote noticed a cave opening by the last of the water, and ten of them went through it, as far as a great chamber full of boulders. The next day seven went further, to a low chamber hung with thin pencils of stone and a tall shaft with water falling down it.[[rob]] In October another party squeezed a good way along a very narrow passage beyond, until it was too tight to go on. They could hear water falling, far off. That passage was named the Long Crawl.[[jud]]",
+    "The way out could be harder than the way in. The seven, on 20 September, had five acetylene lamps between them, and by the time they were back at the boats only one was working, and that one feebly. They went home by candle and by feeble electric lamps. Out on the wide black water of the Coracle Pool, Roberts met the ferryman with his one small light, and thought of ships passing at sea.[[rob]]",
+    "Roberts wrote warmly of the welcome in the valley. David Price of the Gwyn Arms stored the tackle and came in with the boats, and Jeffrey Morgan gave everyone dinner. ‘We had put Wales on the map’, he said at the end.[[rob]] The Morgans had begun it, in June 1912, with a coracle.",
+    "## Lights On, Lights Off",
+    "Now other people could see what the brothers had seen. A new way in was made above the river, and in the summer of 1939 the first part of the cave was opened to the public.[[jud]] The light comes from the Llynfell itself. The Morgans bought a used water turbine from France, and the river that carved the halls now lights them.[[sc]]",
+    "It lasted a few weeks. War broke out in September, and the cave was closed. After the war came long arguments at law, and the doors did not open again until June 1964.[[jud]] Two years later it won the Festival of Wales Trophy as the outstanding attraction for visitors in the country.[[sc]]",
+    "!! dyo-cathedral",
+    "Two more caves beside it are open today. In the Cathedral Cave the path ends under the Dome of St Paul’s, where waterfalls drop forty feet into a lake.[[bb]] The other is Ogof yr Esgyrn, the Bone Cave, and it was in use thousands of years before any Morgan came to Dan yr Ogof.",
+    "## The Long Crawl",
+    "All this time, beyond the four lakes, there was a hole with a wind coming out of it. The cavers of the South Wales Caving Club talked about it all through the winter of 1965 in the Gwyn Arms. A strong wind in a cave means a great deal of cave behind it.[[jud]]",
+    "On Sunday, 20 March 1966, the water was low enough at last. It was Eileen Davies who went into the Long Crawl. She followed the sound of falling water round one bend after another, further than anyone had been, and came out at a hole in the roof of a large chamber with a floor of sand. She had no ladder with her, and had to turn back.[[jud]]",
+    "Rain kept them all out for three weeks. On Easter Tuesday, 12 April, she led a party of five through the crawl again, and this time they had a ladder. It put them down on a sandbank at the side of a wide passage. In front of them lay more than a mile and a half of cave that no one had ever walked in.[[jud]]",
+    "They gave it names as they went. The Grand Canyon led into Red Monk Hall, where pure white straws of stone hung from the roof, some of them ten feet long. There was a clear green lake, and a gallery so finely decorated that they called it Flabbergasm Chasm.[[jud]]",
+    "In September 1966 they climbed a high wall above the river and found the Great North Road, a river passage running nearly half a mile in an almost straight line under the mountain. In April 1967 a caver called Edwards looked up at the right moment, saw an opening in the roof that everyone had missed, and so they came to the Far North. At Easter 1968 a team camped underground for five nights to map it.[[jud]]",
+    "There may be more. The ten miles known today are only as far as people have managed to get.[[rc]]",
+    "## Snails and Flies",
+    "The same band of limestone runs under the whole head of the valley. Across the Tawe, below Penwyllt, is Ogof Ffynnon Ddu, the Cave of the Black Spring, and in that same year of 1966 the South Wales Caving Club broke through there too. On 24 July four divers swam under a flooded passage and came up in a cave nobody knew.[[jud]]",
+    "It went on and on. By the early summer of 1967 a trip to the far end and back was taking sixteen hours and more. Then some of the cavers, camping inside for thirty-eight hours, noticed snails and flies on the wall of a passage. Snails and flies do not live deep in a mountain. The surface had to be close. They measured with a magnetic device, and found that they were only fifteen or twenty feet below the grass. After one day’s digging there was a new way out to the open hill.[[jud]]",
+    "From that new door on the hill down to the old one by the river is a drop of more than 800 feet, all of it underground. It was the deepest cave system then known in Britain.[[jud]] Dan yr Ogof on one side of the Tawe and Ffynnon Ddu on the other put a quiet Breconshire valley among the great cave countries.",
+    "## The People of the Bone Cave",
+    "In the cliff above the river is the wide, square mouth of Ogof yr Esgyrn. In 1923 it was dug for the first time, and from 1938 to 1950 E. J. Mason led the digging there.[[cb]]",
+    "!! dyo-bone",
+    "He found that it had been a place to live and a place to bury the dead. There were hearths, and the bones of animals. There were silver rings, bone pins, Roman pottery and fine bronze jewellery.[[rc,bone]] And there were people: at least forty of them, fourteen grown men and women and twenty-six children and young people.[[cb]]",
+    "Two of the bones have been dated by radiocarbon, and they are more than 3,000 years old. That puts them in the Bronze Age, more than a thousand years before the Romans reached the Tawe.[[cb]] The families of the valley carried their children up to that cave, with the river sounding below. In Roman times people were still coming to it, and still leaving fine things there.[[rc,bone]]",
+    "When the Morgans lit their candles in 1912, then, they were not strangers to the place. The Cymry and their forebears had known this cliff for three thousand years. What the brothers did was to find the way on.",
+    "## Beside the Swansea Road",
+    "The caves stand beside the road from Swansea to Brecon, near Craig-y-nos, where the singer Adelina Patti had her castle. She was still living there when the Morgans went in with their coracle.[[sc]] Today they are the National Showcaves Centre for Wales, and the visitors’ path goes past the Rasher of Bacon, the Angel and the Alabaster Pillar.[[bb]]",
+    "The path stops well short of the end. Past the last lamp the lakes begin, and beyond the lakes is the Long Crawl. Only experienced cavers go there. But the crawl by which the brothers first wormed their way in can still be seen near the start.[[sc]] It is low, and it was dark, and they had no way of knowing what was at the other end. They went in to learn where their own river came from, and they opened the way for Wales to ten miles of a country that had never seen the light.",
+])
+
+P_CY = _own([
+    "Ym Mai 1937 cropiai pedwar ogofwr drwy’r tywyllwch o dan Gribarth, ym mhen uchaf Cwm Tawe, i fyny drwy dwll ac i mewn i siambr fawr. Y tu hwnt iddi, ar silff o graig, safai potel, wedi’i selio’n ofalus, a darn o bapur y tu mewn. Arno roedd: ‘June 1912, J. L. Morgan, T. A. Morgan, Edwin Morgan, Morgan R. Williams (gamekeeper)’.[[rob]]",
+    "Roedd tri brawd o Abercraf a chipar wedi bod y ffordd honno chwarter canrif ynghynt. Canhwyllau oedd ganddynt, ac aethant â chwrwgl gyda nhw.",
+    "Dan yr Ogof yw un o ogofâu mawr Cymru. Mae deng milltir ohoni wedi’u harchwilio hyd yn hyn.[[rc]] O’r mis Mehefin hwnnw y rhed ei holl hanes diweddar, pan aeth teulu i weld o ble y deuai’r afon ar eu fferm eu hunain.",
+    "## Yr afon sy’n dod allan o’r bryn",
+    "Taith fer sydd gan afon Llynfell uwchben y ddaear. Mae’n arllwys o fwa tywyll wrth droed y clogwyn, yn afon lawn yn barod, ac yn ymuno â Thawe’n fuan wedyn.[[rob]] Erbyn iddi weld golau dydd mae wedi teithio mwy na thair milltir a hanner yn y tywyllwch.[[sub]] Calchfaen a osodwyd i lawr ryw 315 miliwn o flynyddoedd yn ôl yw craig yr ogof.[[rc]]",
+    "Dan yr Ogof yw enw’r fferm ar lan y dŵr, ac o’r fferm y cafodd yr ogof ei henw.[[rob]] Y Morganiaid oedd biau’r tir. Roedd gan y bobl leol straeon am y twll yn y clogwyn, gyda bwganod, coblynnod ac ysbrydion drwg ynddo. Gyda’u canhwyllau aeth y brodyr â llawddryll.[[pcw]]",
+    "## Mehefin 1912",
+    "Nid ar hyd yr afon yr aethant i mewn. Caiff unrhyw un sy’n rhoi cynnig ar honno ei atal ar ôl rhyw bedwar ugain llath poenus. Cafodd y Morganiaid hyd i ogof sych yn uwch yn y graig, ac arweiniodd honno hwy i’r cynteddau mawr uwchben yr afon.[[rob]]",
+    "Marciwyd y ffordd yn ôl â saethau o dywod neu fwd.[[sc]] Roeddent yn dringo â rhaff, wrth olau cannwyll, heb fap.[[sub]] Agorodd y cyntedd yn neuaddau nad oedd neb wedi’u harchwilio o’r blaen.[[rc]] Yno roedd y golofn wen a elwir bellach yn Alabaster Pillar, y llen denau, resog y mae pawb yn ei galw’n Rasher of Bacon, a’r Angel.[[sub]]",
+    "!! dyo-angel",
+    "Ac yna daeth y llawr i ben. O’u blaen roedd llyn, yn ymestyn i’r tywyllwch, a rhu rhaeadr yn dod o rywle o’u blaen. Ni allent fynd ymhellach ar droed.[[rob,pcw]]",
+    "## Y cwrwgl",
+    "Beth wna Cymro pan ddaw ar draws llyn y tu mewn i fynydd? Aeth y brodyr i Gaerfyrddin, at yr afon lle bu gwneud cyryglau a physgota ohonynt ers canrifoedd, a phrynu un.[[pcw]] Ni allai dim fod wedi gweddu’n well i’r gwaith. Gwneir cwrwgl i’w gario ar gefn un dyn, ac mae’n arnofio mewn ychydig fodfeddi o ddŵr.",
+    "T. Ashwell Morgan, neu Tommy, aeth gyntaf. Rhwyfodd ddeugain llath ar draws y pwll ac yna ugain llath i fyny twnnel yn erbyn y llif, ar ei ben ei hun mewn cwch o eis a chalico wedi’i dario, a glanio yn ymyl troed y rhaeadr. Tynnodd y tri arall y cwrwgl yn ôl ar linyn a’i ddilyn. Dringodd y rhaeadr, a gweld twnnel arall llawn dŵr y tu hwnt iddi. Yno y troesant yn ôl.[[rob]]",
+    "Gadawsant eu henwau yn y botel, ar ei silff ger y siambr a alwent yn Cauldron, sef y Crochan.[[rob]] Coracle Pool, Pwll y Cwrwgl, fu enw’r llyn byth ers hynny.[[sc]] Safodd y dynion a ddaeth ar eu hôl, gyda gwell lampau a chychod iawn, ar yr un traeth bach, a gwrando ar yr un rhu, a galw croesiad 1912 yn ymdrech fawr.[[rob]]",
+    "## Cwch o’r enw Cymry",
+    "Am bedair blynedd ar hugain nid aeth neb ymhellach. Cadwodd Jeffrey Morgan yr ogof yn ei feddiant a gwylio drosti, rhag i ddim ynddi gael ei dorri.[[rob,jud]] Yna ym Medi 1936 daeth ogofwr o Swydd Efrog o’r enw Ernest Roberts i lawr o’r bryniau i’r Gwyn Arms yng Nglyntawe, holi am yr afon, a chlywed bod y perchennog a’i frodyr wedi bod ymhell i mewn ac wedi defnyddio cwch.[[rob]]",
+    "Roedd yn ôl ym Mai 1937 gyda chyfeillion a chwch rwber a bwysai saith pwys. Edrychai, meddai, fel croes rhwng bath babi a theiar balŵn. Rhoesant yr enw *Cymry* arno.[[rob]]",
+    "Daeth Jeffrey Morgan i fyny ac adrodd hanes 1912 wrthynt, a rhoi caniatâd iddynt archwilio. Daeth Ashwell Morgan i fyny o Abertawe i fynd i mewn gyda nhw. Roedd y glaw wedi llenwi’r ogof mor uchel fel na allai ei hadnabod ar y dechrau. Roedd tri phwll bellach lle cofiai ef un.[[rob]]",
+    "Ar ddamwain y daethai Roberts a’i gyfeillion ar draws y botel, ddeuddydd ynghynt, wrth fynd rownd ffordd arall. Daethent i fyny i’r Crochan a mynd ymlaen heibio i stalactidau cain iawn, ac yno yr oedd hi. Dringasant i lawr, mynd ymlaen at raeadr a lifai’n gryf o’r wal, ac yn sydyn rhoi un floedd, y pedwar ohonynt. Gwyddent ble yr oeddent. Roeddent wedi cerdded mewn cylch.[[rob]]",
+    "Fflamiodd hen frwdfrydedd Ashwell Morgan, meddai Roberts. Yr haf hwnnw croesodd y Coracle Pool eto, bum mlynedd ar hugain ar ôl y tro cyntaf, gyda Miss Coote a’i nai Ashford Price, a mynd ymlaen i fyny’r ail raeadr at bedwerydd llyn. Nofiodd Dr Coote yr holl ffordd yn ôl.[[rob]]",
+    "Trefnodd Ashwell Morgan i ddwy ysgol bren gael eu cario i’r Crochan hefyd, eu clymu wrth ei gilydd a’u gosod yn erbyn wal ddeg troedfedd ar hugain o uchder. Ar y brig roedd cyntedd cul, ac yn ei ben draw neuadd wych arall, y Red Chamber, sef y Siambr Goch.[[rob]]",
+    "Ym Medi daethant yn llu, gyda dau gwch rwber, *Cymry* a *Red Cymry*, ac un o bren a chynfas. Sylwodd Miss Coote ar geg ogof wrth ymyl yr olaf o’r dŵr, ac aeth deg ohonynt drwyddi, cyn belled â siambr fawr yn llawn clogfeini. Drannoeth aeth saith ymhellach, at siambr isel â phensiliau main o garreg yn hongian ynddi a siafft uchel â dŵr yn disgyn i lawr iddi.[[rob]] Ym mis Hydref gwasgodd criw arall gryn bellter ar hyd cyntedd cul iawn y tu hwnt, nes ei fod yn rhy dynn i fynd ymlaen. Clywent ddŵr yn disgyn yn y pellter. Y Long Crawl, y Cropian Hir, fu’r enw ar hwnnw.[[jud]]",
+    "Gallai’r ffordd allan fod yn anos na’r ffordd i mewn. Pum lamp asetylen oedd gan y saith ar 20 Medi, ac erbyn iddynt gyrraedd y cychod yn ôl dim ond un oedd yn gweithio, a honno’n wan. Aethant allan wrth olau cannwyll a lampau trydan gwan. Allan ar ddŵr llydan, du y Coracle Pool cyfarfu Roberts â’r cychwr â’i un golau bach, a meddwl am longau’n mynd heibio i’w gilydd ar y môr.[[rob]]",
+    "Ysgrifennodd Roberts yn gynnes am y croeso yn y cwm. Cadwodd David Price o’r Gwyn Arms yr offer a dod i mewn gyda’r cychod, a rhoddodd Jeffrey Morgan ginio i bawb. Roeddent wedi rhoi Cymru ar y map, meddai ar y diwedd.[[rob]] Y Morganiaid oedd wedi dechrau’r gwaith, ym Mehefin 1912, gyda chwrwgl.",
+    "## Golau ymlaen, golau i ffwrdd",
+    "Bellach câi pobl eraill weld yr hyn a welsai’r brodyr. Gwnaed ffordd newydd i mewn uwchben yr afon, ac yn haf 1939 agorwyd rhan gyntaf yr ogof i’r cyhoedd.[[jud]] O afon Llynfell ei hun y daw’r golau. Prynodd y Morganiaid dyrbin dŵr ail-law o Ffrainc, a’r afon a gerfiodd y neuaddau sydd yn eu goleuo bellach.[[sc]]",
+    "Ychydig wythnosau y parhaodd. Daeth y rhyfel ym mis Medi, a chaewyd yr ogof. Wedi’r rhyfel daeth dadleuon hir yn y gyfraith, ac nid agorodd y drysau eto tan Fehefin 1964.[[jud]] Ddwy flynedd yn ddiweddarach enillodd Dlws Gŵyl Cymru fel atyniad gorau’r wlad i ymwelwyr.[[sc]]",
+    "!! dyo-cathedral",
+    "Mae dwy ogof arall gerllaw ar agor heddiw. Yn Ogof y Gadeirlan daw’r llwybr i ben o dan Gromen Sant Paul, lle mae rhaeadrau’n disgyn deugain troedfedd i lyn.[[bb]] Ogof yr Esgyrn yw’r llall, ac roedd pobl yn ei defnyddio filoedd o flynyddoedd cyn i’r un Morgan ddod ar gyfyl y lle.",
+    "## Y Cropian Hir",
+    "Drwy hyn i gyd, y tu hwnt i’r pedwar llyn, roedd twll a gwynt yn dod allan ohono. Bu ogofwyr Clwb Ogofeydd De Cymru yn siarad amdano drwy aeaf 1965 yn y Gwyn Arms. Mae gwynt cryf mewn ogof yn golygu bod llawer iawn o ogof y tu ôl iddo.[[jud]]",
+    "Ar ddydd Sul, 20 Mawrth 1966, roedd y dŵr yn ddigon isel o’r diwedd. Eileen Davies a aeth i’r Long Crawl. Dilynodd sŵn y dŵr yn disgyn rownd un tro ar ôl y llall, ymhellach nag y bu neb, a dod allan wrth dwll yn nho siambr fawr a llawr o dywod iddi. Doedd ganddi ddim ysgol, a bu’n rhaid iddi droi’n ôl.[[jud]]",
+    "Cadwodd y glaw hwy i gyd allan am dair wythnos. Ar ddydd Mawrth y Pasg, 12 Ebrill, arweiniodd griw o bump drwy’r cropian eto, a’r tro hwn roedd ysgol ganddynt. Daeth honno â hwy i lawr ar fanc tywod wrth ymyl cyntedd llydan. O’u blaen roedd mwy na milltir a hanner o ogof nad oedd neb erioed wedi cerdded ynddi.[[jud]]",
+    "Rhoesant enwau iddi wrth fynd. Arweiniai’r Grand Canyon i Red Monk Hall, lle crogai gwellt gwyn pur o garreg o’r to, rhai ohonynt yn ddeg troedfedd o hyd. Roedd yno lyn gwyrdd clir, a galeri mor gain ei haddurn nes iddynt ei galw’n Flabbergasm Chasm.[[jud]]",
+    "Ym Medi 1966 dringwyd wal uchel uwchben yr afon a chael y Great North Road, cyntedd afon sy’n rhedeg am bron hanner milltir mewn llinell a oedd bron yn syth o dan y mynydd. Yn Ebrill 1967 edrychodd ogofwr o’r enw Edwards i fyny ar yr eiliad iawn, gweld agoriad yn y to nad oedd neb wedi sylwi arno, ac felly y daethant i’r Far North. Adeg y Pasg 1968 gwersyllodd tîm dan ddaear am bum noson i’w fapio.[[jud]]",
+    "Efallai fod rhagor. Nid yw’r deng milltir sy’n hysbys heddiw ond cyn belled ag y mae pobl wedi llwyddo i fynd.[[rc]]",
+    "## Malwod a phryfed",
+    "Mae’r un haen o galchfaen yn rhedeg o dan holl ben uchaf y cwm. Yr ochr draw i Dawe, islaw Penwyllt, mae Ogof Ffynnon Ddu, ac yn yr un flwyddyn, 1966, torrodd Clwb Ogofeydd De Cymru drwodd yno hefyd. Ar 24 Gorffennaf nofiodd pedwar deifiwr o dan gyntedd dan ddŵr a chodi mewn ogof na wyddai neb amdani.[[jud]]",
+    "Âi ymlaen ac ymlaen. Erbyn dechrau haf 1967 roedd taith i’r pen draw ac yn ôl yn cymryd un awr ar bymtheg a mwy. Yna sylwodd rhai o’r ogofwyr, a oedd yn gwersylla y tu mewn am dri deg wyth awr, ar falwod a phryfed ar wal un cyntedd. Nid yw malwod a phryfed yn byw’n ddwfn mewn mynydd. Rhaid bod yr wyneb yn agos. Mesurwyd â dyfais fagnetig, a chael nad oeddent ond pymtheg neu ugain troedfedd o dan y borfa. Ar ôl un diwrnod o gloddio roedd ffordd newydd allan i’r mynydd agored.[[jud]]",
+    "O’r drws newydd hwnnw ar y bryn i lawr i’r hen un ar lan yr afon mae disgyniad o fwy nag 800 troedfedd, y cyfan dan ddaear. Hon oedd y gyfundrefn ogofâu ddyfnaf y gwyddid amdani ym Mhrydain ar y pryd.[[jud]] Rhoddodd Dan yr Ogof ar un ochr i Dawe a Ffynnon Ddu ar y llall gwm tawel yn Sir Frycheiniog ymhlith gwledydd mawr yr ogofâu.",
+    "## Pobl Ogof yr Esgyrn",
+    "Yn y clogwyn uwchben yr afon mae ceg lydan, sgwâr Ogof yr Esgyrn. Yn 1923 y cloddiwyd hi am y tro cyntaf, ac o 1938 hyd 1950 E. J. Mason fu’n arwain y cloddio yno.[[cb]]",
+    "!! dyo-bone",
+    "Gwelodd iddi fod yn lle i fyw ac yn lle i gladdu’r meirw. Roedd aelwydydd yno, ac esgyrn anifeiliaid. Roedd modrwyau arian, pinnau asgwrn, llestri Rhufeinig a thlysau efydd cain.[[rc,bone]] Ac roedd pobl yno: o leiaf ddeugain ohonynt, pedwar ar ddeg o ddynion a merched mewn oed a chwech ar hugain o blant a phobl ifanc.[[cb]]",
+    "Dyddiwyd dau o’r esgyrn drwy radiocarbon, ac maent yn fwy na 3,000 o flynyddoedd oed. Mae hynny’n eu rhoi yn Oes yr Efydd, fwy na mil o flynyddoedd cyn i’r Rhufeiniaid gyrraedd Tawe.[[cb]] Cariai teuluoedd y cwm eu plant i fyny i’r ogof honno, a’r afon i’w chlywed islaw. Yn oes y Rhufeiniaid roedd pobl yn dal i ddod iddi, ac yn dal i adael pethau cain yno.[[rc,bone]]",
+    "Pan gyneuodd y Morganiaid eu canhwyllau yn 1912, felly, nid dieithriaid i’r lle oeddent. Roedd y Cymry a’u cyndeidiau wedi adnabod y clogwyn hwn ers tair mil o flynyddoedd. Yr hyn a wnaeth y brodyr oedd dod o hyd i’r ffordd ymlaen.",
+    "## Ar ffordd Abertawe",
+    "Saif yr ogofâu ar y ffordd o Abertawe i Aberhonddu, ger Craig-y-nos, lle roedd castell y gantores Adelina Patti. Roedd hi’n dal i fyw yno pan aeth y Morganiaid i mewn â’u cwrwgl.[[sc]] Heddiw dyma Ganolfan Ogofâu Arddangos Cenedlaethol Cymru, ac â llwybr yr ymwelwyr heibio i’r Rasher of Bacon, yr Angel a’r Alabaster Pillar.[[bb]]",
+    "Daw’r llwybr i ben ymhell cyn y pen draw. Heibio i’r lamp olaf mae’r llynnoedd yn dechrau, a thu hwnt i’r llynnoedd mae’r Long Crawl. Dim ond ogofwyr profiadol sy’n mynd yno. Ond mae’r twll y gwingodd y brodyr drwyddo gyntaf i’w weld o hyd ger y dechrau.[[sc]] Mae’n isel, ac roedd yn dywyll, ac ni wyddent beth oedd yn y pen arall. Aethant i mewn i gael gwybod o ble y deuai eu hafon eu hunain, ac agorasant y ffordd i Gymru at ddeng milltir o wlad na welsai olau erioed.",
+])
+
+STORY = dict(id="dan-yr-ogof-caves", era="modern", art="book", mins=11, figs=FIGS, people=[], places=[],
+  links=[("story-adelina-patti-craig-y-nos.html", "Adelina Patti at Craig-y-nos", "Adelina Patti yng Nghraig-y-nos")],
+  en=TITLE, cy=TITLE_CY,
+  sumEn="In June 1912 three brothers from Abercrave went into the mountain behind their farm with candles, a rope and a coracle. The story of Dan yr Ogof: the bottle on the ledge, the boat called Cymry, Eileen Davies in the Long Crawl, and the people of the Bone Cave three thousand years ago.",
+  sumCy="Ym Mehefin 1912 aeth tri brawd o Abercraf i mewn i’r mynydd y tu ôl i’w fferm gyda chanhwyllau, rhaff a chwrwgl. Hanes Dan yr Ogof: y botel ar y silff, y cwch o’r enw Cymry, Eileen Davies yn y Cropian Hir, a phobl Ogof yr Esgyrn dair mil o flynyddoedd yn ôl.",
+  pEn=P_EN, pCy=P_CY)
+
+WIRE = {"dan-yr-ogof-caves": dict(cy_slug="ogofau-dan-yr-ogof", picture="c:Dan yr Ogof caves (9085).jpg",
+    related=["adelina-patti-craig-y-nos"], subjects=["buildings", "modern"], dwb=[],
+    refs=[
+      (_O, "Ernest E. Roberts", "Dan-yr-Ogof and the Welsh Caves", "Yorkshire Ramblers’ Club Journal 7, no. 23, 1938",
+       "1912 and 1937 from the men who were there.", "1912 ac 1937 gan y dynion a oedd yno.", _ROB),
+      (_O, "D. M. Judson", "Cave Exploration in South Wales", "Yorkshire Ramblers’ Club Journal, 1968",
+       "The show cave, the Long Crawl and the passages beyond.", "Yr ogof arddangos, y Cropian Hir a’r cynteddau y tu hwnt.", _JUD),
+      (_O, "People’s Collection Wales", "Coracle Stories: Dan yr Ogof", "casgliadywerin.cymru",
+       "The coracle from Carmarthen.", "Y cwrwgl o Gaerfyrddin.", _PCW),
+      (_O, "Royal Commission on the Ancient and Historical Monuments of Wales", "Ogof-yr-Esgyrn; Bone Cave", "People’s Collection Wales",
+       "The Bone Cave and the cave system.", "Ogof yr Esgyrn a’r gyfundrefn ogofâu.", _RC),
+      (_O, "Graham Mullan", "Cave Burial: Ogof-yr-Esgyrn", "University of Bristol Spelaeological Society",
+       "The excavations, the burials and the dates.", "Y cloddio, y claddedigaethau a’r dyddiadau.", _CB),
+      (_O, "Subterranea Britannica", "Dan-yr-Ogof Caves", "subbrit.org.uk",
+       "The river and the formations.", "Yr afon a’r ffurfiannau.", _SUB),
+      (_O, "Bannau Brycheiniog National Park", "Dan-yr-Ogof", "bannaubrycheiniog.org",
+       "The three caves open to visitors.", "Y tair ogof sydd ar agor i ymwelwyr.", _BB),
+      (_O, "Showcaves.com", "Dan-yr-Ogof and Ogof yr Esgyrn", "with text from Tony and Anne Oldham, Discovering Caves, 1972",
+       "The turbine, the trophy and the finds.", "Y tyrbin, y tlws a’r darganfyddiadau.", _SC),
+    ])}
