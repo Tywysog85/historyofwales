@@ -3531,6 +3531,15 @@ cy/testunau/guto-r-glyn-valle-crucis	9043	21	0	680	4	166	7	1	24	18
 cy/testunau/gwagedd	6656	23	0	180	3	231	8	1	38	22
 cy/testunau/gwaith-argoed-llwyfain	6120	23	0	56	2	229	10	1	22	32
 cy/testunau/gwaith-gwenystrad	3336	15	0	72	2	90	8	1	11	10
+cy/testunau/gwalchmai-arwyrain-madog	1628	14	0	72	3	49	8	1	6	5
+cy/testunau/gwalchmai-dafydd	1774	14	0	88	3	40	9	1	5	4
+cy/testunau/gwalchmai-efa	5829	22	0	50	3	222	5	1	23	29
+cy/testunau/gwalchmai-marwnad-madog	3464	19	0	338	3	53	7	1	6	6
+cy/testunau/gwalchmai-o-hil-eneas	1881	14	0	76	3	49	9	1	6	5
+cy/testunau/gwalchmai-o-hil-gruffudd	6114	22	0	52	3	222	8	1	22	29
+cy/testunau/gwalchmai-o-hil-iago	6577	23	0	16	3	295	7	1	24	45
+cy/testunau/gwalchmai-o-hil-rhun	5982	23	0	8	3	219	9	1	23	28
+cy/testunau/gwalchmai-rhodri	2385	14	0	178	3	44	6	1	5	5
 cy/testunau/gwalchmai-arwyrain-madog	7250	22	0	72	3	267	8	1	26	36
 cy/testunau/gwalchmai-dafydd	6672	22	0	88	3	243	9	1	26	31
 cy/testunau/gwalchmai-efa	5829	22	0	50	3	222	5	1	23	29
@@ -3627,6 +3636,7 @@ cy/testunau/llywarch-a-gwen	3443	21	0	178	2	76	8	1	13	5
 cy/testunau/llywarch-a-maen	2710	16	0	48	2	84	8	1	12	8
 cy/testunau/llywelyn-fardd-arwyrain-owain	6983	24	0	166	5	266	8	1	39	28
 cy/testunau/llywelyn-fardd-brawd	2051	13	0	124	4	30	6	1	5	2
+cy/testunau/llywelyn-fardd-cadfan	7278	21	0	360	4	201	6	1	32	19
 cy/testunau/llywelyn-fardd-cadfan	7620	26	0	360	4	201	6	1	32	19
 cy/testunau/llywelyn-fardd-cedifor	4999	27	0	104	5	140	7	1	22	11
 cy/testunau/llywelyn-fardd-llywelyn	1727	15	0	44	5	48	8	1	6	5
@@ -7579,6 +7589,15 @@ en/texts/guto-r-glyn-valle-crucis	9580	21	0	680	4	166	7	1	24	18
 en/texts/gwagedd	7019	23	0	180	3	231	8	1	38	22
 en/texts/gwaith-argoed-llwyfain	6590	23	0	56	2	229	10	1	22	32
 en/texts/gwaith-gwenystrad	3563	15	0	72	2	90	8	1	11	10
+en/texts/gwalchmai-arwyrain-madog	1742	14	0	72	3	49	8	1	6	5
+en/texts/gwalchmai-dafydd	1848	14	0	88	3	40	9	1	5	4
+en/texts/gwalchmai-efa	6236	22	0	50	3	222	5	1	23	29
+en/texts/gwalchmai-marwnad-madog	3568	19	0	338	3	53	7	1	6	6
+en/texts/gwalchmai-o-hil-eneas	2015	14	0	76	3	49	9	1	6	5
+en/texts/gwalchmai-o-hil-gruffudd	6739	22	0	52	3	222	8	1	22	29
+en/texts/gwalchmai-o-hil-iago	7200	23	0	16	3	295	7	1	24	45
+en/texts/gwalchmai-o-hil-rhun	6650	23	0	8	3	219	9	1	23	28
+en/texts/gwalchmai-rhodri	2461	14	0	178	3	44	6	1	5	5
 en/texts/gwalchmai-arwyrain-madog	7889	22	0	72	3	267	8	1	26	36
 en/texts/gwalchmai-dafydd	7322	22	0	88	3	243	9	1	26	31
 en/texts/gwalchmai-efa	6236	22	0	50	3	222	5	1	23	29
@@ -7675,6 +7694,7 @@ en/texts/llywarch-a-gwen	3721	21	0	178	2	76	8	1	13	5
 en/texts/llywarch-a-maen	2933	16	0	48	2	84	8	1	12	8
 en/texts/llywelyn-fardd-arwyrain-owain	7583	24	0	166	5	266	8	1	39	28
 en/texts/llywelyn-fardd-brawd	2150	13	0	124	4	30	6	1	5	2
+en/texts/llywelyn-fardd-cadfan	7670	21	0	360	4	201	6	1	32	19
 en/texts/llywelyn-fardd-cadfan	8027	26	0	360	4	201	6	1	32	19
 en/texts/llywelyn-fardd-cedifor	5434	27	0	104	5	140	7	1	22	11
 en/texts/llywelyn-fardd-llywelyn	1846	15	0	44	5	48	8	1	6	5

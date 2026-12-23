@@ -992,14 +992,20 @@ DUP_IDS = []   # pages whose ids repeated (made unique below); the build reports
 
 
 def unique_ids(path, html):
-    """Every id once per page: a repeat becomes name-2, name-3..., so #links still reach the first one (outside review, 20 Nov 2026)."""
+    """Every id once per page: a repeat becomes name-2, name-3..., so #links still reach the first one (outside review, 20 Nov 2026).
+    A number already used by another id on the page is passed over, so an id written as name-2 keeps its address (item 18, 23 Dec 2026)."""
     seen = {}
+    parts = re.split(r"(<script\b.*?</script>)", html, flags=re.S)   # ids written inside scripts are left alone
+    taken = {m.group(2) for x in parts if not x.startswith("<script") for m in _ID.finditer(x)}
     def fix(m):
         k = m.group(2)
         n = seen.get(k, 0) + 1
+        if n > 1:
+            while f"{k}-{n}" in taken:
+                n += 1
+            taken.add(f"{k}-{n}")
         seen[k] = n
         return m.group(0) if n == 1 else f"{m.group(1)}{k}-{n}{m.group(3)}"
-    parts = re.split(r"(<script\b.*?</script>)", html, flags=re.S)   # ids written inside scripts are left alone
     out = "".join(x if x.startswith("<script") else _ID.sub(fix, x) for x in parts)
     if out != html:
         DUP_IDS.append(path)
@@ -4478,7 +4484,7 @@ def quiz_week_files(pages):
                 del q["l"]
             if q.get("k") == "pic" and q.get("ph") and not q.get("alt"):   # a clue written by hand in quiz_weeks.json wins (audit, 11 Dec 2026)
                 q["alt"] = _pic_clue(q)   # a text clue, so the picture question can be answered without seeing it (site check 27 Nov 2026)
-        out[f"quiz/{k}.json"] = json.dumps(dict(w, wk=k), ensure_ascii=False, separators=(",", ":"))
+        out[f"quiz/{k}.json"] = json.dumps(dict(w, wk=k, v=WQ.version(w)), ensure_ascii=False, separators=(",", ":"))
         idx.append([k, w["n"]])
     out["quiz/index.json"] = json.dumps(dict(weeks=idx, lb=LEADERBOARD), separators=(",", ":"))
     return out
@@ -7054,6 +7060,27 @@ def menu_search_items(items):
     return out
 
 
+def write_search(out, sx, mins=None):
+    """search.json, search-core.json and search-text.json. With mins (read_time.fix's minutes for every page), each long read's
+    "N min" is the time its own page shows, English and Cymraeg each counted on their own (item 23, 23 Dec 2026)."""
+    if mins:
+        for x in sx:
+            if x["k"] == "story" and re.fullmatch(r"\d+ min", x["y"][0]):
+                en, cy = mins.get(ROUTES.url_for(x["u"])), mins.get(ROUTES.url_for("cy/" + x["u"]))
+                if not en or not cy:
+                    raise SystemExit(f"Search: no reading time was counted for {x['u']} (write_search in build.py)")
+                x["y"] = [f"{en} min", f"{cy} mun"]
+    write(os.path.join(out, "search.json"), json.dumps(sx, ensure_ascii=False, separators=(",", ":")))
+    # search in two steps (site review, 4 Dec 2026): titles first, descriptions straight after (src/static/search.js load())
+    # Both files carry the same release mark "v" (evening site check, 4 Dec 2026, item 1): search.js asks for the titles
+    # fresh, asks for the descriptions under that mark, and only joins the two when the marks match.
+    core = [[x["k"], x["t"], x["c"], x["u"], x["y"], x["e"], x.get("w") or 0, x.get("a") or 0] for x in sx]
+    text = [x["b"] for x in sx]
+    sv = hashlib.sha1(json.dumps([core, text], ensure_ascii=False).encode()).hexdigest()[:10]
+    write(os.path.join(out, "search-core.json"), json.dumps({"v": sv, "r": core}, ensure_ascii=False, separators=(",", ":")))
+    write(os.path.join(out, "search-text.json"), json.dumps({"v": sv, "b": text}, ensure_ascii=False, separators=(",", ":")))
+
+
 def search_index():
     def yl(ev):
         return [year_label(ev), year_label(ev, True)]
@@ -8307,16 +8334,7 @@ def main():
     write(os.path.join(out, "feed.xml"), ROUTES.rewrite_text(feed_xml(otd_rows()), pages, BASE_URL))
     write(os.path.join(out, "feed-cy.xml"), ROUTES.rewrite_text(feed_xml(otd_rows(), cy=True), pages, BASE_URL))
     write(os.path.join(out, "whatsnew.json"), json.dumps(WN.NEWS, ensure_ascii=False))
-    sx = search_index()
-    write(os.path.join(out, "search.json"), json.dumps(sx, ensure_ascii=False, separators=(",", ":")))
-    # search in two steps (site review, 4 Dec 2026): titles first, descriptions straight after (src/static/search.js load())
-    # Both files carry the same release mark "v" (evening site check, 4 Dec 2026, item 1): search.js asks for the titles
-    # fresh, asks for the descriptions under that mark, and only joins the two when the marks match.
-    _core = [[x["k"], x["t"], x["c"], x["u"], x["y"], x["e"], x.get("w") or 0, x.get("a") or 0] for x in sx]
-    _text = [x["b"] for x in sx]
-    _sv = hashlib.sha1(json.dumps([_core, _text], ensure_ascii=False).encode()).hexdigest()[:10]
-    write(os.path.join(out, "search-core.json"), json.dumps({"v": _sv, "r": _core}, ensure_ascii=False, separators=(",", ":")))
-    write(os.path.join(out, "search-text.json"), json.dumps({"v": _sv, "b": _text}, ensure_ascii=False, separators=(",", ":")))
+    write_search(out, search_index())   # written again once the reading times are known (after RT.fix below)
     write(os.path.join(out, "robots.txt"), SEO.robots(BASE_URL))
     import llms as LLMS   # /llms.txt and /llms-full.txt for AI tools (src/llms.py, Ifan 7 Dec 2026)
     for _n, _t in zip(("llms.txt", "llms-full.txt"), LLMS.make(pages, BASE_URL)):
@@ -8401,7 +8419,7 @@ def main():
         print("Pages still waiting for their picture (fetching now): " + ", ".join(sorted(set(PX.MISSING))))
     else:
         PX.check_missing()  # every page has a picture of its own, never its age's stock picture (src/pictures.py)
-    RT.fix(out)  # every "N min" label worked out from the page's own article text at 230 words a minute (src/read_time.py)
+    write_search(out, search_index(), RT.fix(out))  # every "N min" label, in search too, worked out from the page's own article text at 230 words a minute (src/read_time.py)
     SHORT.check(out)  # every content page at least a five-minute read (src/short_reads.py)
     import keep_info as KEEP; keep_save = KEEP.check(out, defer=True)  # no page loses words, poem lines, quotes, references, citations, pictures or credits against src/page_keep.tsv (src/keep_info.py, Ifan 18 Dec 2026)
     AUDIT.check(out)  # the 5 Dec 2026 audit's checks: A–Z, What's New order, gallery buttons, Welsh 3D notes, quiz, death years, long reads, Cymraeg pairs (src/audit_checks.py)
