@@ -23,7 +23,7 @@ PEOPLE = [
     _p("ffraid", "d. c. 525", "Saint Ffraid", "Santes Ffraid", "The abbess of Kildare honoured in seventeen Welsh churches",
        "Abades Kildare a anrhydeddir mewn dwy ar bymtheg o eglwysi Cymru",
        "Sant Ffraid Leian, Brigid of Kildare, one of the best-loved saints of medieval Wales. Welsh tradition holds that she crossed the sea on a green turf and founded Llansanffraid Glan Conwy, where she turned rushes into the smelts of the Conwy.",
-       "Sant Ffraid Leian, Brigid o Kildare, un o seintiau anwylaf Cymru’r Oesoedd Canol. Yn ôl traddodiad Cymru croesodd y môr ar dywarchen werdd a sefydlu Llansanffraid Glan Conwy, lle trodd frwyn yn frwyniaid afon Conwy."),
+       "Santes Ffraid Leian, Brigid o Kildare, un o seintiau anwylaf Cymru’r Oesoedd Canol. Yn ôl traddodiad Cymru croesodd y môr ar dywarchen werdd a sefydlu Llansanffraid Glan Conwy, lle trodd frwyn yn frwyniaid afon Conwy."),
     _p("ciwa", "fl. 5th century", "Saint Ciwa", "Santes Ciwa", "The virgin saint of Llangiwa in Gwent",
        "Santes wyryf Llangiwa yng Ngwent",
        "The virgin saint of Llangiwa (Llangua) in Gwent, kept on 8 February in the Welsh calendars. She is the Saint Kew of Cornwall, and the Lives of the British Saints hold that she was Cuach, foster-mother of Saint Ciaran.",
