@@ -5,13 +5,13 @@ English and Cymraeg."""
 FAQ = {
     "town-menai-bridge.html": [
         ("What does the name Porthaethwy mean?",
-         "Porthaethwy joins porth, a port or landing place, to the name of the Daethwy, the old people of this corner of Môn: the port of the Daethwy. It is still the town’s name in Cymraeg; the English name Menai Bridge came into use only many years after Telford’s bridge was finished.",
+         "Porthaethwy joins porth, a port or landing place, to the name of the Daethwy, the old people of this corner of Môn: the port of the Daethwy. It is still the town’s name in Cymraeg; the English name Porthaethwy came into use only many years after Telford’s bridge was finished.",
          "Beth yw ystyr yr enw Porthaethwy?",
          "Mae Porthaethwy’n cyplysu porth, man glanio, ag enw’r Daethwy, hen bobl y gornel hon o Fôn: porth y Daethwy. Dyma enw’r dref yn Gymraeg o hyd; dim ond flynyddoedd lawer wedi gorffen pont Telford y daeth yr enw Saesneg Menai Bridge i arfer."),
         ("Who was Tysilio, and how old is his church?",
-         "Tysilio was a son of Brochwel, prince of Powys, taught at Meifod by the abbot Gwyddfarch, who withdrew to the shore of the Menai and founded the church of Llandysilio. The little church on Ynys Tysilio, cut off by every tide, was built in the early 1400s and keeps its cruck roof of that century.",
+         "Tysilio was a son of Brochwel, prince of Powys, taught at Meifod by the abbot Gwyddfarch, who withdrew to the shore of the Menai and founded the church of Llandysilio. The little church on Ynys Tysilio was built in the early 1400s and keeps its cruck roof of that century. The present causeway can occasionally flood at high tide.",
          "Pwy oedd Tysilio, a pha mor hen yw ei eglwys?",
-         "Mab i Frochwel, tywysog Powys, oedd Tysilio, a ddysgwyd ym Meifod gan yr abad Gwyddfarch, ac a giliodd i lan y Fenai a sefydlu eglwys Llandysilio. Codwyd yr eglwys fach ar Ynys Tysilio, a ynysir gan bob llanw, ar ddechrau’r 1400au, ac mae’n cadw ei tho cypledd o’r ganrif honno."),
+         "Mab i Frochwel, tywysog Powys, oedd Tysilio, a ddysgwyd ym Meifod gan yr abad Gwyddfarch, ac a giliodd i lan y Fenai a sefydlu eglwys Llandysilio. Codwyd yr eglwys fach ar Ynys Tysilio ar ddechrau’r 1400au, ac mae’n cadw ei tho cypledd o’r ganrif honno. Weithiau gall y llanw uchel orchuddio’r sarn bresennol."),
         ("When did Telford’s Menai Suspension Bridge open?",
          "It opened on 30 January 1826, after building began in 1818. It was the largest suspension bridge in the world when it was finished, a hundred feet above the water, with a span 130 feet longer than any bridge before it, and it cut the journey from London to Holyhead from 36 hours to 27.",
          "Pryd yr agorodd Pont y Borth Telford?",

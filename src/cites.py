@@ -54,7 +54,7 @@ S = {
         short=("Dictionary of Welsh Biography", "Y Bywgraffiadur"),
         t="Recorde, Robert (c. 1512–1558)", by=("Dictionary of Welsh Biography, National Library of Wales", "Y Bywgraffiadur Cymreig, Llyfrgell Genedlaethol Cymru"),
         note=("Born at Tenby; his algebra book The Whetstone of Witte (1557) brought in the sign =, “because no two things can be more equal”.",
-              "Ganed yn Ninbych-y-pysgod; yn ei lyfr algebra The Whetstone of Witte (1557) daeth yr arwydd =, “am na all dim dau beth fod yn fwy hafal”."),
+              "Ganed yn Ninbych-y-pysgod; yn ei lyfr algebra The Whetstone of Witte (1557) daeth yr arwydd =, “am na all dau beth fod yn fwy hafal”."),
         url="https://biography.wales/article/s11-RECO-ROB-1558", url_cy="https://bywgraffiadur.cymru/article/s11-RECO-ROB-1558"),
     "dwb-wjones": dict(
         short=("Dictionary of Welsh Biography", "Y Bywgraffiadur"),

@@ -17,9 +17,9 @@ FAQ = {
          "Pwy oedd Jemima Fawr?",
          "Cododd Jemima Nicholas, Jemima Fawr, bicfforch a dal deuddeg o filwyr Ffrengig yn 1797. Cafodd bensiwn am oes, mae ei charreg fedd ym mynwent y Santes Fair yn ei galw’n ‘the Welsh heroine who boldly marched to meet the French invaders’, ac yn 2024 cafodd ei hanrhydeddu â phlac porffor."),
         ("When did Fishguard Harbour open?",
-         "The Great Western Railway took over the line in 1889, and the new harbour opened in 1906, when the Irish boats moved here from Neyland. Atlantic liners such as the Mauretania called, and passengers took a special train to London, 262 miles away, in under five hours.",
+         "The Great Western Railway took over the line in 1898, and the new harbour opened in 1906, when the Irish boats moved here from Neyland. Atlantic liners such as the Mauretania called, and passengers took a special train to London, 262 miles away, in under five hours.",
          "Pryd yr agorodd Harbwr Abergwaun?",
-         "Cymerodd y Great Western Railway y lein drosodd yn 1889, ac agorodd yr harbwr newydd yn 1906, pan symudodd llongau Iwerddon yma o Neyland. Galwai llongau mawr yr Iwerydd fel y Mauretania, a châi teithwyr drên arbennig i Lundain, 262 milltir i ffwrdd, mewn llai na phum awr."),
+         "Cymerodd Rheilffordd y Great Western  y lein drosodd yn 1898, ac agorodd yr harbwr newydd yn 1906, pan symudodd llongau Iwerddon yma o Neyland. Galwai llongau mawr yr Iwerydd fel y Mauretania, a châi teithwyr drên arbennig i Lundain, 262 milltir i ffwrdd, mewn llai na phum awr."),
     ],
     "town-pontrhydfendigaid.html": [
         ("What does Pontrhydfendigaid mean?",
