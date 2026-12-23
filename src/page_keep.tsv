@@ -259,7 +259,7 @@ cy/brwydrau/shrewsbury-1403	2481	19	0	0	0	99	8	1
 cy/brwydrau/slaughter-in-gwent	3557	23	0	0	3	122	9	1
 cy/brwydrau/st-davids-burned	3220	23	1	0	3	158	7	1
 cy/brwydrau/st-davids-raided-by-the-english	4140	21	1	0	3	172	6	1
-cy/brwydrau/st-fagans	3589	22	0	0	3	190	7	1
+cy/brwydrau/st-fagans	6599	27	0	0	3	453	9	1
 cy/brwydrau/stalling-down-bryn-owain	7790	34	1	0	3	293	9	1
 cy/brwydrau/strathcarron	3524	23	1	0	3	142	9	1
 cy/brwydrau/strathclyde-laid-waste	3378	19	0	0	3	146	6	1
@@ -344,6 +344,7 @@ cy/chwedlau/culhwch	5854	31	0	0	5	234	14	1
 cy/chwedlau/dragons	6989	25	0	0	5	367	12	1
 cy/chwedlau/dwynwen	7047	32	0	0	4	339	9	1
 cy/chwedlau/gelert	6884	30	0	0	3	294	13	2
+cy/chwedlau/gelert	6885	30	0	0	3	294	13	2
 cy/chwedlau/gwenffrewi	6922	34	0	0	3	258	10	1
 cy/chwedlau/lludd	5572	32	0	0	5	226	13	1
 cy/chwedlau/llynyfan	5797	21	0	0	1	242	12	2
@@ -432,7 +433,7 @@ cy/digwyddiadau/cyfarthfa	3280	31	0	0	4	172	16	1
 cy/digwyddiadau/cymru-fydd	6881	32	0	0	4	348	15	1
 cy/digwyddiadau/dafydd-ap-gwilym	9554	38	0	0	12	522	20	1
 cy/digwyddiadau/dafydd-fights-on	8004	40	1	0	6	381	14	1
-cy/digwyddiadau/dafydd-prince-of-wales	4396	29	0	0	3	198	11	1
+cy/digwyddiadau/dafydd-prince-of-wales	6983	29	0	0	3	388	11	1
 cy/digwyddiadau/death-at-cilmeri	6780	43	1	0	3	244	14	1
 cy/digwyddiadau/death-of-saint-david	4269	34	1	0	5	209	13	1
 cy/digwyddiadau/deiniol-at-bangor	4708	26	0	0	4	225	11	1
@@ -732,7 +733,7 @@ cy/digwyddiadau/the-new-river	2839	30	0	0	3	113	13	1
 cy/digwyddiadau/the-new-testament-in-welsh	3645	30	0	0	3	182	13	1
 cy/digwyddiadau/the-nhs	6170	29	0	0	3	331	13	1
 cy/digwyddiadau/the-normans-leave-mon	4598	24	0	0	4	147	10	1
-cy/digwyddiadau/the-parys-druid-pennies	3411	28	0	0	3	154	14	1
+cy/digwyddiadau/the-parys-druid-pennies	5954	31	0	0	3	368	14	1
 cy/digwyddiadau/the-peak-of-coal	3594	27	0	0	4	208	12	1
 cy/digwyddiadau/the-pennal-letter	5682	44	0	0	3	277	14	1
 cy/digwyddiadau/the-penrhyn-lockout	6629	43	0	0	4	382	16	1
@@ -2317,6 +2318,8 @@ cy/mabinogion/rhonabwy	5417	25	1	0	6	205	11	1
 cy/mabinogion/taliesin	5541	25	1	0	7	148	13	1
 cy/oesoedd/ancient	8199	42	0	0	6	284	73	1
 cy/oesoedd/britons	5736	66	0	0	7	19	109	1
+cy/oesoedd/ancient	8177	42	0	0	6	284	72	1
+cy/oesoedd/britons	5689	66	0	0	7	19	107	1
 cy/oesoedd/glyndwr	16885	104	0	0	9	565	112	1
 cy/oesoedd/industrial	14862	220	0	0	6	132	259	1
 cy/oesoedd/kings	5512	85	0	0	7	0	108	1
@@ -2383,6 +2386,7 @@ cy/pobl/bertrand-russell	5416	23	1	0	1	328	16	1
 cy/pobl/betsi-cadwaladr	6460	26	0	0	3	252	26	1
 cy/pobl/betty-campbell	6309	24	1	0	1	371	25	1
 cy/pobl/beuno	6525	35	0	0	5	212	41	1
+cy/pobl/beuno	6527	35	0	0	5	212	41	1
 cy/pobl/bill-frost	6597	22	1	0	1	385	16	1
 cy/pobl/billy-boston	6785	29	3	0	1	596	17	1
 cy/pobl/billy-hughes	5390	22	0	0	1	316	16	1
@@ -2525,7 +2529,7 @@ cy/pobl/dafydd-benfras	7388	31	2	0	9	329	17	1
 cy/pobl/dafydd-ddu-eryri	5500	23	0	0	3	221	15	1
 cy/pobl/dafydd-elis-thomas	4229	22	1	0	1	289	16	1
 cy/pobl/dafydd-gam	7258	32	2	0	9	322	21	1
-cy/pobl/dafydd-iwan	4053	25	1	0	1	267	28	1
+cy/pobl/dafydd-iwan	6742	29	1	0	1	437	30	1
 cy/pobl/dafydd-llwyd-mathafarn	7551	23	0	0	7	330	16	1
 cy/pobl/dafydd-nanmor	5326	25	1	0	7	221	18	1
 cy/pobl/dafydd-wigley	3947	21	0	0	1	270	17	1
@@ -2798,7 +2802,7 @@ cy/pobl/ioan-gruffudd	3742	23	0	0	1	184	25	1
 cy/pobl/iolo-goch	6722	44	0	0	4	221	33	1
 cy/pobl/iolo-morganwg	10898	79	0	0	4	287	58	1
 cy/pobl/iorwerth-drwyndwn	10533	25	0	0	9	514	17	1
-cy/pobl/iorwerth-peate	4073	30	0	0	1	184	23	1
+cy/pobl/iorwerth-peate	5923	32	0	0	1	286	24	1
 cy/pobl/isaac-carter	6317	34	0	0	4	249	18	1
 cy/pobl/isaac-roberts	6647	33	0	0	1	298	15	1
 cy/pobl/isho	5318	31	2	0	1	230	7	1
@@ -2840,7 +2844,7 @@ cy/pobl/john-gibson	3450	23	0	0	3	138	15	1
 cy/pobl/john-guest	5784	25	0	0	3	279	16	1
 cy/pobl/john-hanbury	3320	26	0	0	5	151	18	1
 cy/pobl/john-henry-vivian	7118	25	0	0	2	472	24	1
-cy/pobl/john-hughes-yuzovka	3576	24	0	0	3	154	17	1
+cy/pobl/john-hughes-yuzovka	6813	25	0	0	3	488	18	1
 cy/pobl/john-jones-seryddwr	5520	32	0	0	1	187	16	1
 cy/pobl/john-meurig-thomas	6436	22	0	0	1	460	14	1
 cy/pobl/john-morris-jones	3269	26	1	0	1	103	20	1
@@ -2909,7 +2913,7 @@ cy/pobl/llywarch-hen	5458	34	0	0	4	149	61	1
 cy/pobl/llywel	3618	18	1	0	1	163	15	1
 cy/pobl/llywelyn-ap-gruffudd	15618	69	3	0	8	537	148	1
 cy/pobl/llywelyn-ap-gruffudd-fychan	10121	31	0	0	5	523	18	1
-cy/pobl/llywelyn-ap-seisyll	4881	32	0	0	3	129	55	1
+cy/pobl/llywelyn-ap-seisyll	6995	34	0	0	3	242	57	1
 cy/pobl/llywelyn-bren	9278	39	1	0	6	459	28	1
 cy/pobl/llywelyn-fawr	13651	62	1	0	7	486	132	1
 cy/pobl/llywelyn-sant	3560	13	2	0	1	135	13	1
@@ -2956,7 +2960,7 @@ cy/pobl/mark-williams-snooker	6453	34	0	0	1	396	18	1
 cy/pobl/martin-evans	3656	19	0	0	1	192	26	1
 cy/pobl/martyn-lloyd-jones	3011	21	2	0	1	85	15	1
 cy/pobl/mary-dillwyn	3697	23	0	0	1	177	16	1
-cy/pobl/mary-hopkin	4092	20	0	0	1	182	26	1
+cy/pobl/mary-hopkin	6376	24	0	0	1	348	26	1
 cy/pobl/mary-jones	6092	41	1	0	3	223	29	1
 cy/pobl/math	4415	36	0	0	5	93	73	1
 cy/pobl/matholwch	3931	34	0	0	5	69	71	1
@@ -3021,7 +3025,7 @@ cy/pobl/owain-cyfeiliog	8804	44	1	0	10	317	74	1
 cy/pobl/owain-ddantgwyn	6434	25	0	0	9	344	12	1
 cy/pobl/owain-foel	5886	32	0	0	2	216	48	1
 cy/pobl/owain-glyndwr	10381	74	0	0	6	269	96	1
-cy/pobl/owain-gwynedd	6166	58	1	0	10	12	103	1
+cy/pobl/owain-gwynedd	6135	58	1	0	10	12	103	1
 cy/pobl/owain-lawgoch	7015	43	1	0	9	209	68	1
 cy/pobl/owain-myfyr	6031	32	1	0	3	229	23	1
 cy/pobl/owain-tudur	5714	28	1	0	4	216	28	1
@@ -3066,7 +3070,7 @@ cy/pobl/ralph-steadman	6428	22	0	0	1	479	13	1
 cy/pobl/ray-gravell	7645	24	0	0	1	483	19	1
 cy/pobl/ray-milland	5616	36	0	0	1	322	26	1
 cy/pobl/ray-reardon	6326	23	0	0	1	357	26	1
-cy/pobl/raymond-williams	3127	21	0	0	1	146	16	1
+cy/pobl/raymond-williams	6247	22	0	0	1	433	16	1
 cy/pobl/red-lady-of-paviland	6840	34	1	0	2	264	9	1
 cy/pobl/rhain	3226	17	1	0	1	135	11	1
 cy/pobl/rhiainfellt	3981	26	0	0	7	116	44	1
@@ -3111,7 +3115,7 @@ cy/pobl/robert-owen	6593	29	0	0	4	358	21	1
 cy/pobl/robert-recorde	5491	40	1	0	4	203	31	1
 cy/pobl/robert-vaughan-hengwrt	5348	25	0	0	5	262	20	1
 cy/pobl/roger-williams	3793	21	0	0	4	145	16	1
-cy/pobl/ron-davies	4229	26	0	0	1	272	19	1
+cy/pobl/ron-davies	6303	29	0	0	1	384	20	1
 cy/pobl/ross-lovegrove	3807	20	0	0	1	235	16	1
 cy/pobl/rowan-williams	3632	23	0	0	1	275	16	1
 cy/pobl/rowland-jones	5819	24	1	0	7	310	20	1
@@ -3161,7 +3165,7 @@ cy/pobl/stanley-baker	2835	20	1	0	1	82	16	1
 cy/pobl/stater-king-of-dyfed	7537	36	0	0	7	242	76	1
 cy/pobl/stepney-davies	5905	23	0	0	1	276	16	1
 cy/pobl/stereophonics	6437	30	0	0	7	468	15	1
-cy/pobl/steve-jones	3500	21	0	0	1	212	16	1
+cy/pobl/steve-jones	5665	23	0	0	1	360	17	1
 cy/pobl/steve-jones-runner	5742	31	2	0	1	328	17	1
 cy/pobl/steve-robinson	4474	21	2	0	3	332	16	1
 cy/pobl/stinan	4982	27	1	0	1	160	14	1
@@ -3189,7 +3193,7 @@ cy/pobl/tegid	5158	34	0	0	5	132	76	1
 cy/pobl/tegiwg	3443	16	1	0	1	119	12	1
 cy/pobl/tegla	5297	30	1	0	1	132	15	1
 cy/pobl/tegwyn	2975	17	3	0	1	129	14	1
-cy/pobl/teilo	8082	45	0	0	6	264	51	1
+cy/pobl/teilo	8072	45	0	0	6	264	51	1
 cy/pobl/tenoi	7102	21	2	0	1	342	13	1
 cy/pobl/terry-matthews	7140	26	1	0	1	506	17	1
 cy/pobl/teulyddog	3113	15	2	0	1	156	14	1
@@ -3303,6 +3307,7 @@ cy/seintiau/ystrad-tywi	3198	35	0	0	14	57	24	1
 cy/testunau/achau-owain	4678	20	0	160	4	132	7	1
 cy/testunau/ad-duw-meiddad	5045	24	0	83	5	229	7	1
 cy/testunau/addaon	6890	22	0	0	2	319	9	1
+cy/testunau/addaon	6874	22	0	0	2	319	9	1
 cy/testunau/addfwynau-taliesin	5225	24	0	116	5	248	7	1
 cy/testunau/am-ei-blant	3182	16	0	151	2	79	8	1
 cy/testunau/amaethon	5681	22	0	18	3	243	8	1
@@ -3599,6 +3604,7 @@ cy/testunau/lewys-glyn-cothi-powys	6611	20	0	528	4	73	6	1
 cy/testunau/lewys-glyn-cothi-women-patrons	6839	20	0	516	6	128	7	1
 cy/testunau/lhuyd	5552	28	0	16	4	75	10	1
 cy/testunau/llafurwr	4986	20	0	168	3	119	7	1
+cy/testunau/llafurwr	4980	20	0	168	3	119	7	1
 cy/testunau/llath-moesen	4928	24	0	85	5	216	7	1
 cy/testunau/lleucu-llwyd	4420	21	0	228	3	100	8	1
 cy/testunau/lluest-cadwallon	3693	17	0	112	2	144	9	1
@@ -3889,6 +3895,12 @@ cy/trefi/goodwick	6292	28	0	0	4	355	18	1
 cy/trefi/gorseinon	6834	37	0	0	4	292	17	1
 cy/trefi/greenfield	5709	28	0	0	4	250	18	1
 cy/trefi/gresford	7098	28	0	0	4	382	18	1
+cy/trefi/guilsfield	6191	26	0	0	4	292	17	1
+cy/trefi/greenfield	5713	28	0	0	4	250	18	1
+cy/trefi/gresford	7098	28	0	0	4	382	18	1
+cy/trefi/guilsfield	6191	26	0	0	4	292	17	1
+cy/trefi/greenfield	5709	28	0	0	4	250	18	1
+cy/trefi/gresford	7098	28	0	0	4	382	18	1
 cy/trefi/guilsfield	6162	26	0	0	4	292	17	1
 cy/trefi/harlech	7591	44	0	0	4	287	23	1
 cy/trefi/haverfordwest	7083	30	0	0	4	287	16	1
@@ -4009,7 +4021,7 @@ cy/trefi/raglan	4395	31	0	0	4	204	16	1
 cy/trefi/rhayader	6440	33	0	0	4	310	14	1
 cy/trefi/rhosllannerchrugog	6387	27	0	0	4	330	17	1
 cy/trefi/rhossili	4174	28	0	0	4	202	13	1
-cy/trefi/rhuddlan	4442	32	0	0	4	196	16	1
+cy/trefi/rhuddlan	4440	32	0	0	4	196	16	1
 cy/trefi/rhyl	7172	30	0	0	4	391	17	1
 cy/trefi/rhymney	5664	40	0	0	4	199	17	1
 cy/trefi/ruabon	4666	26	0	0	4	220	14	1
@@ -4084,6 +4096,8 @@ en/3d/strata-florida	321	1	0	0	0	0	2	1
 en/3d/sycharth	370	1	0	0	0	0	2	1
 en/ages/ancient	8314	42	0	0	6	292	73	1
 en/ages/britons	6087	66	0	0	7	19	109	1
+en/ages/ancient	8287	42	0	0	6	292	72	1
+en/ages/britons	6033	66	0	0	7	19	107	1
 en/ages/glyndwr	18142	104	0	0	9	574	112	1
 en/ages/industrial	15091	220	0	0	6	132	259	1
 en/ages/kings	5791	85	0	0	7	0	108	1
@@ -4310,7 +4324,7 @@ en/battles/shrewsbury-1403	2797	19	0	0	0	99	8	1
 en/battles/slaughter-in-gwent	3897	23	0	0	3	122	9	1
 en/battles/st-davids-burned	3486	23	1	0	3	158	7	1
 en/battles/st-davids-raided-by-the-english	4454	21	1	0	3	172	6	1
-en/battles/st-fagans	3695	22	0	0	3	190	7	1
+en/battles/st-fagans	6776	27	0	0	3	453	9	1
 en/battles/stalling-down-bryn-owain	7913	34	1	0	3	293	9	1
 en/battles/strathcarron	3804	23	1	0	3	142	9	1
 en/battles/strathclyde-laid-waste	3795	19	0	0	3	146	6	1
@@ -4505,7 +4519,7 @@ en/events/cyfarthfa	3356	31	0	0	4	172	16	1
 en/events/cymru-fydd	7469	32	0	0	4	348	15	1
 en/events/dafydd-ap-gwilym	10219	38	0	0	12	522	20	1
 en/events/dafydd-fights-on	8505	40	1	0	6	381	14	1
-en/events/dafydd-prince-of-wales	4772	29	0	0	3	198	11	1
+en/events/dafydd-prince-of-wales	8279	29	0	0	3	388	11	1
 en/events/death-at-cilmeri	7366	43	1	0	3	244	14	1
 en/events/death-of-saint-david	4726	34	1	0	5	209	13	1
 en/events/deiniol-at-bangor	5014	26	0	0	4	225	11	1
@@ -4805,7 +4819,7 @@ en/events/the-new-river	2969	30	0	0	3	113	13	1
 en/events/the-new-testament-in-welsh	3898	30	0	0	3	182	13	1
 en/events/the-nhs	6378	29	0	0	3	331	13	1
 en/events/the-normans-leave-mon	4880	24	0	0	4	147	10	1
-en/events/the-parys-druid-pennies	3602	28	0	0	3	154	14	1
+en/events/the-parys-druid-pennies	6172	31	0	0	3	368	14	1
 en/events/the-peak-of-coal	3758	27	0	0	4	208	12	1
 en/events/the-pennal-letter	6266	44	0	0	3	277	14	1
 en/events/the-penrhyn-lockout	7092	43	0	0	4	382	16	1
@@ -4933,6 +4947,7 @@ en/legends/culhwch	6286	31	0	0	5	234	14	1
 en/legends/dragons	7428	25	0	0	5	367	12	1
 en/legends/dwynwen	7492	32	0	0	4	339	9	1
 en/legends/gelert	7413	30	0	0	3	294	13	2
+en/legends/gelert	7414	30	0	0	3	294	13	2
 en/legends/gwenffrewi	7276	34	0	0	3	258	10	1
 en/legends/lludd	6197	32	0	0	5	226	13	1
 en/legends/llynyfan	6502	21	0	0	1	242	12	2
@@ -5866,6 +5881,7 @@ en/people/bertrand-russell	5795	23	1	0	1	328	16	1
 en/people/betsi-cadwaladr	6801	26	0	0	3	252	26	1
 en/people/betty-campbell	6523	24	1	0	1	371	25	1
 en/people/beuno	6988	35	0	0	5	212	41	1
+en/people/beuno	6990	35	0	0	5	212	41	1
 en/people/bill-frost	6866	22	1	0	1	385	16	1
 en/people/billy-boston	7210	29	3	0	1	600	17	1
 en/people/billy-hughes	5824	22	0	0	1	320	16	1
@@ -6008,7 +6024,7 @@ en/people/dafydd-benfras	8175	31	2	0	9	329	17	1
 en/people/dafydd-ddu-eryri	6034	23	0	0	3	221	15	1
 en/people/dafydd-elis-thomas	4576	22	1	0	1	289	16	1
 en/people/dafydd-gam	7738	32	2	0	9	322	21	1
-en/people/dafydd-iwan	4164	25	1	0	1	267	28	1
+en/people/dafydd-iwan	7119	29	1	0	1	437	30	1
 en/people/dafydd-llwyd-mathafarn	8570	23	0	0	7	330	16	1
 en/people/dafydd-nanmor	5684	25	1	0	7	221	18	1
 en/people/dafydd-wigley	4028	21	0	0	1	270	17	1
@@ -6281,7 +6297,7 @@ en/people/ioan-gruffudd	3873	23	0	0	1	184	25	1
 en/people/iolo-goch	7217	44	0	0	4	221	33	1
 en/people/iolo-morganwg	11685	79	0	0	4	287	58	1
 en/people/iorwerth-drwyndwn	11313	25	0	0	9	514	17	1
-en/people/iorwerth-peate	4375	30	0	0	1	184	23	1
+en/people/iorwerth-peate	6427	32	0	0	1	286	24	1
 en/people/isaac-carter	6614	34	0	0	4	249	18	1
 en/people/isaac-roberts	6881	33	0	0	1	298	15	1
 en/people/isho	5670	31	2	0	1	230	7	1
@@ -6323,7 +6339,7 @@ en/people/john-gibson	3620	23	0	0	3	138	15	1
 en/people/john-guest	6128	25	0	0	3	279	16	1
 en/people/john-hanbury	3486	26	0	0	5	151	18	1
 en/people/john-henry-vivian	7349	25	0	0	2	472	24	1
-en/people/john-hughes-yuzovka	3684	24	0	0	3	154	17	1
+en/people/john-hughes-yuzovka	7274	25	0	0	3	488	18	1
 en/people/john-jones-seryddwr	5686	32	0	0	1	187	16	1
 en/people/john-meurig-thomas	6888	22	0	0	1	460	14	1
 en/people/john-morris-jones	3487	26	1	0	1	103	20	1
@@ -6390,9 +6406,9 @@ en/people/llygadrudd-emys	8140	37	0	0	8	240	74	1
 en/people/llyr-merini	3860	17	3	0	1	204	7	1
 en/people/llywarch-hen	5965	34	0	0	4	149	61	1
 en/people/llywel	3805	18	1	0	1	163	15	1
-en/people/llywelyn-ap-gruffudd	16991	69	3	0	8	537	148	1
-en/people/llywelyn-ap-gruffudd-fychan	10590	31	0	0	5	523	18	1
-en/people/llywelyn-ap-seisyll	5252	32	0	0	3	129	55	1
+en/people/llywelyn-ap-gruffudd	16990	69	3	0	8	537	148	1
+en/people/llywelyn-ap-gruffudd-fychan	10589	31	0	0	5	523	18	1
+en/people/llywelyn-ap-seisyll	7834	34	0	0	3	242	57	1
 en/people/llywelyn-bren	9850	39	1	0	6	459	28	1
 en/people/llywelyn-fawr	14900	62	1	0	7	486	132	1
 en/people/llywelyn-sant	3853	13	2	0	1	135	13	1
@@ -6439,7 +6455,7 @@ en/people/mark-williams-snooker	6367	34	0	0	1	396	18	1
 en/people/martin-evans	3792	19	0	0	1	192	26	1
 en/people/martyn-lloyd-jones	3186	21	2	0	1	85	15	1
 en/people/mary-dillwyn	3853	23	0	0	1	177	16	1
-en/people/mary-hopkin	4117	20	0	0	1	182	26	1
+en/people/mary-hopkin	6524	24	0	0	1	348	26	1
 en/people/mary-jones	6255	41	1	0	3	223	29	1
 en/people/math	4817	36	0	0	5	93	73	1
 en/people/matholwch	4344	34	0	0	5	69	71	1
@@ -6504,7 +6520,7 @@ en/people/owain-cyfeiliog	9494	44	1	0	10	317	74	1
 en/people/owain-ddantgwyn	6923	25	0	0	9	344	12	1
 en/people/owain-foel	6818	32	0	0	2	216	48	1
 en/people/owain-glyndwr	11106	74	0	0	6	269	96	1
-en/people/owain-gwynedd	6518	58	1	0	10	12	103	1
+en/people/owain-gwynedd	6474	58	1	0	10	12	103	1
 en/people/owain-lawgoch	7522	43	1	0	9	209	68	1
 en/people/owain-myfyr	6461	32	1	0	3	229	23	1
 en/people/owain-tudur	6081	28	1	0	4	216	28	1
@@ -6549,7 +6565,7 @@ en/people/ralph-steadman	6642	22	0	0	1	479	13	1
 en/people/ray-gravell	7588	24	0	0	1	483	19	1
 en/people/ray-milland	5678	36	0	0	1	322	26	1
 en/people/ray-reardon	6499	23	0	0	1	357	26	1
-en/people/raymond-williams	3242	21	0	0	1	146	16	1
+en/people/raymond-williams	6438	22	0	0	1	433	16	1
 en/people/red-lady-of-paviland	6949	34	1	0	2	264	9	1
 en/people/rhain	3398	17	1	0	1	135	11	1
 en/people/rhiainfellt	4328	26	0	0	7	116	44	1
@@ -6594,7 +6610,7 @@ en/people/robert-owen	7161	29	0	0	4	358	21	1
 en/people/robert-recorde	5769	40	1	0	4	203	31	1
 en/people/robert-vaughan-hengwrt	5817	25	0	0	5	262	20	1
 en/people/roger-williams	4054	21	0	0	4	145	16	1
-en/people/ron-davies	4311	26	0	0	1	272	19	1
+en/people/ron-davies	6977	29	0	0	1	384	20	1
 en/people/ross-lovegrove	3917	20	0	0	1	235	16	1
 en/people/rowan-williams	3772	23	0	0	1	275	16	1
 en/people/rowland-jones	6176	24	1	0	7	310	20	1
@@ -6644,7 +6660,7 @@ en/people/stanley-baker	2875	20	1	0	1	82	16	1
 en/people/stater-king-of-dyfed	8361	36	0	0	7	242	76	1
 en/people/stepney-davies	6001	23	0	0	1	276	16	1
 en/people/stereophonics	6397	30	0	0	7	468	15	1
-en/people/steve-jones	3649	21	0	0	1	212	16	1
+en/people/steve-jones	6088	23	0	0	1	360	17	1
 en/people/steve-jones-runner	5740	31	2	0	1	328	17	1
 en/people/steve-robinson	4492	21	2	0	3	332	16	1
 en/people/stinan	5210	27	1	0	1	160	14	1
@@ -6672,7 +6688,7 @@ en/people/tegid	5505	34	0	0	5	132	76	1
 en/people/tegiwg	3642	16	1	0	1	119	12	1
 en/people/tegla	5380	30	1	0	1	132	15	1
 en/people/tegwyn	3118	17	3	0	1	129	14	1
-en/people/teilo	8545	45	0	0	6	264	51	1
+en/people/teilo	8536	45	0	0	6	264	51	1
 en/people/tenoi	7589	21	2	0	1	342	13	1
 en/people/terry-matthews	7265	26	1	0	1	506	17	1
 en/people/teulyddog	3344	15	2	0	1	156	14	1
@@ -7342,6 +7358,10 @@ en/teachers/tudor	3080	27	1	0	0	0	11	1
 en/texts/achau-owain	4974	20	0	160	4	132	7	1
 en/texts/ad-duw-meiddad	5250	24	0	83	5	229	7	1
 en/texts/addaon	7492	22	0	0	2	319	9	1
+en/teachers/tudor	3208	27	1	0	0	0	11	1
+en/texts/achau-owain	4974	20	0	160	4	132	7	1
+en/texts/ad-duw-meiddad	5250	24	0	83	5	229	7	1
+en/texts/addaon	7487	22	0	0	2	319	9	1
 en/texts/addfwynau-taliesin	5433	24	0	116	5	248	7	1
 en/texts/am-ei-blant	3350	16	0	151	2	79	8	1
 en/texts/amaethon	6230	22	0	18	3	243	8	1
@@ -7638,6 +7658,7 @@ en/texts/lewys-glyn-cothi-powys	7129	20	0	528	4	73	6	1
 en/texts/lewys-glyn-cothi-women-patrons	7314	20	0	516	6	128	7	1
 en/texts/lhuyd	5771	28	0	16	4	75	10	1
 en/texts/llafurwr	5338	20	0	168	3	119	7	1
+en/texts/llafurwr	5327	20	0	168	3	119	7	1
 en/texts/llath-moesen	5156	24	0	85	5	216	7	1
 en/texts/lleucu-llwyd	4621	21	0	228	3	100	8	1
 en/texts/lluest-cadwallon	4055	17	0	112	2	144	9	1
@@ -7926,6 +7947,9 @@ en/towns/deganwy	6619	45	0	0	4	202	21	1
 en/towns/denbigh	7747	36	0	0	4	319	24	1
 en/towns/dinas-powys	3507	24	0	0	4	151	14	1
 en/towns/dolgellau	5555	35	0	0	4	199	12	1
+en/towns/dolgellau	5694	35	0	0	4	199	12	1
+en/towns/dolwyddelan	7463	27	0	0	4	422	18	1
+en/towns/dolgellau	5695	35	0	0	4	199	12	1
 en/towns/dolwyddelan	7462	27	0	0	4	422	18	1
 en/towns/dowlais	7910	42	0	0	4	252	20	1
 en/towns/dyffryn-ardudwy	3739	26	0	0	4	174	15	1
@@ -7938,6 +7962,12 @@ en/towns/flint	3952	29	0	0	4	141	17	1
 en/towns/gelligaer	5753	28	0	0	4	233	19	1
 en/towns/goodwick	6669	28	0	0	4	355	18	1
 en/towns/gorseinon	7204	37	0	0	4	292	17	1
+en/towns/greenfield	6118	28	0	0	4	250	18	1
+en/towns/gresford	7615	28	0	0	4	382	18	1
+en/towns/guilsfield	6634	26	0	0	4	292	17	1
+en/towns/greenfield	6121	28	0	0	4	250	18	1
+en/towns/gresford	7615	28	0	0	4	382	18	1
+en/towns/guilsfield	6634	26	0	0	4	292	17	1
 en/towns/greenfield	6118	28	0	0	4	250	18	1
 en/towns/gresford	7615	28	0	0	4	382	18	1
 en/towns/guilsfield	6598	26	0	0	4	292	17	1
@@ -8060,7 +8090,7 @@ en/towns/raglan	4841	31	0	0	4	204	16	1
 en/towns/rhayader	6890	33	0	0	4	310	14	1
 en/towns/rhosllannerchrugog	7242	27	0	0	4	330	17	1
 en/towns/rhossili	4292	28	0	0	4	202	13	1
-en/towns/rhuddlan	4753	32	0	0	4	196	16	1
+en/towns/rhuddlan	4751	32	0	0	4	196	16	1
 en/towns/rhyl	7350	30	0	0	4	391	17	1
 en/towns/rhymney	5881	40	0	0	4	199	17	1
 en/towns/ruabon	4881	26	0	0	4	220	14	1
