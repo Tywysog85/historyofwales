@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-23", 'Einion Wan, Einion ap Gwalchmai and Meilir', 'Einion Wan, Einion ap Gwalchmai a Meilir',
+     'Nine more old poems now have their full story: Einion Wan’s poems to Llywelyn the Great, to his sons Gruffudd and Dafydd, and his elegy for Madog ap Gruffudd of Powys Fadog; Einion ap Gwalchmai’s two awdlau to God; and Meilir ap Gwalchmai’s praise of God, his creed and his prayer.',
+     'Mae gan naw hen gerdd arall eu stori lawn: cerddi Einion Wan i Lywelyn Fawr, i’w feibion Gruffudd a Dafydd, a’i farwnad i Fadog ap Gruffudd o Bowys Fadog; dwy awdl Einion ap Gwalchmai i Dduw; a moliant Meilir ap Gwalchmai i Dduw, ei gredo a’i weddi.',
+     'text-einion-wan-dadolwch-dafydd.html'),
     ("2026-12-23", 'Poems for Llywelyn, Iorwerth and Madog', 'Cerddi i Lywelyn, Iorwerth a Madog',
      'Six more old poems now have their full story: Seisyll Bryffwrch’s elegy for Iorwerth, father of Llywelyn the Great; Gwgon Brydydd’s englynion and Einion ap Gwalchmai’s awdl to Llywelyn; two religious poems of Meilir ap Gwalchmai; and Einion Wan’s praise of Madog ap Gruffudd of Powys. Two pages of Guto’r Glyn and Goronwy Owen’s Cywydd y Farn Fawr gained an In Brief box and questions.',
      'Mae gan chwe hen gerdd arall eu stori lawn: marwnad Seisyll Bryffwrch i Iorwerth, tad Llywelyn Fawr; englynion Gwgon Brydydd ac awdl Einion ap Gwalchmai i Lywelyn; dwy gerdd grefyddol gan Feilir ap Gwalchmai; a mawl Einion Wan i Fadog ap Gruffudd o Bowys. Cafodd dwy dudalen gan Guto’r Glyn a Chywydd y Farn Fawr Goronwy Owen flwch Yn Gryno a chwestiynau.',
@@ -4790,6 +4794,7 @@ if WAITING:
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "2026-12-23|text-einion-wan-dadolwch-dafydd.html": ['texts/einion-wan-llywelyn', 'texts/einion-gwalchmai-adef-nef', 'texts/einion-wan-gruffudd', 'texts/einion-wan-dadolwch-dafydd', 'texts/einion-wan-marwnad-madog', 'texts/meilir-moliant-i-dduw', 'texts/meilir-oedaf-oed', 'texts/meilir-awdl-weddi', 'texts/einion-gwalchmai-peryf-nef'],
     "2026-12-23|text-seisyll-marwnad-iorwerth.html": ['texts/seisyll-marwnad-iorwerth', 'texts/meilir-divri-divroed', 'texts/gwgon-brydydd-llywelyn', 'texts/einion-gwalchmai-llywelyn', 'texts/meilir-reen-riedauc', 'texts/einion-wan-madog', 'texts/guto-r-glyn-oswestry-powys', 'texts/goronwy-owen-farn-fawr', 'texts/guto-r-glyn-soldiers-raglan'],
     "2026-12-23|text-benfras-marwnad-llywelyn.html": ['texts/benfras-marwnad-tri', 'texts/benfras-marwnad-gruffudd-ab-ednyfed', 'texts/benfras-cynnydd-llywelyn', 'texts/benfras-mab-duw', 'texts/benfras-marwnad-llywelyn', 'texts/meilir-goreu-guaredret', 'texts/guto-r-glyn-valle-crucis', 'texts/tudur-aled-marwnadau', 'texts/tudur-aled-ial'],
     "2026-12-23|text-benfras-moliant-llywelyn.html": ['texts/benfras-englynion-angau', 'texts/benfras-saesneg', 'texts/benfras-moliant-llywelyn', 'texts/benfras-gwr-a-wnaeth', 'texts/awdl-cymryd-crefydd', 'texts/benfras-hanbych-well', 'texts/iolo-goch-prayers', 'texts/goronwy-owen-awen', 'texts/lewys-glyn-cothi-jasper-tudor'],
