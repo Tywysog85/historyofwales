@@ -94,7 +94,7 @@ BOOKS = {
 
 def _note(b):
     name_en, name_cy, (c1, c2), tr_en, tr_cy = BOOKS[b][:5]
-    en = (f"The Cymraeg is printed as W. F. Skene printed it from {name_en} in 1868, in the old spelling of the scribe; the "
+    en = (f"The Welsh is printed as W. F. Skene printed it from {name_en} in 1868, in the old spelling of the scribe; the "
           "misreadings of the old scanned copies have been put right by comparing five scans of the same page. The English "
           f"beside it is the translation printed by Skene, made by {tr_en}. It keeps close to the words, and in the hardest "
           f"lines it can only guess, so scholars today read some lines differently.[[cite:{c1},{c2}]]")
