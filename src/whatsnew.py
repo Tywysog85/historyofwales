@@ -23,6 +23,10 @@ NEWS = [
      "A new long read: the botanist from a mining village above Blackwood who taught Britain’s police to read pollen, spores and hedges.",
      "Erthygl hir newydd: y fotanegydd o bentref glofaol uwchlaw Coed-duon a ddysgodd heddlu Prydain i ddarllen paill, sborau a chloddiau.",
      "story-patricia-wiltshire.html"),
+    ("2026-12-23", 'Prydydd y Moch and the House of Cynan', 'Prydydd y Moch a Thŷ Cynan',
+     'Six more poems of Prydydd y Moch now have their full story: his praise of Llywelyn ab Iorwerth against England, his blessing on Llywelyn and his poem of the Elwy, and his poems for the sons of Cynan ab Owain Gwynedd, Gruffudd, Hywel and Maredudd. Three more poem pages by Lewys Glyn Cothi, for Powys, for the family of Dafydd Gam and for the women who helped him, gained an In Brief box and questions.',
+     'Mae gan chwe cherdd arall gan Brydydd y Moch eu stori lawn: ei foliant i Lywelyn ab Iorwerth yn erbyn Lloegr, ei fendith ar Lywelyn a’i gerdd am Elwy, a’i gerddi i feibion Cynan ab Owain Gwynedd, Gruffudd, Hywel a Maredudd. Cafodd tair tudalen arall gan Lewys Glyn Cothi, i Bowys, i deulu Dafydd Gam ac i’r gwragedd a’i helpodd, flwch Yn Gryno a chwestiynau.',
+     'text-prydydd-moch-llywelyn-lloegr.html'),
     ("2026-12-23", "Gwern y Cleppa, Garn Wen and Garn Turne", "Gwern y Cleppa, Garn Wen a Garn Turne",
      "More Monuments of Wales: the Gwern y Cleppa long barrow in the old park of Ifor Hael, the row of Garn Wen tombs above Goodwick with the Pen-rhiw chamber, and Garn Turne with its neighbours at Wolfscastle.",
      "Rhagor o Henebion Cymru: hirgrug Gwern y Cleppa yn hen barc Ifor Hael, rhes beddrodau Garn Wen uwchben Wdig gyda siambr Pen-rhiw, a Garn Turne a’i chymdogion yng Nghas-blaidd.",
@@ -4782,6 +4786,7 @@ if WAITING:
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "2026-12-23|text-prydydd-moch-llywelyn-lloegr.html": ['texts/prydydd-moch-llywelyn-lloegr', 'texts/prydydd-moch-marwnad-hywel', 'texts/prydydd-moch-gruffudd-ap-cynan', 'texts/prydydd-moch-llywelyn-bendith', 'texts/prydydd-moch-llywelyn-elwy', 'texts/prydydd-moch-marwnad-maredudd', 'texts/lewys-glyn-cothi-women-patrons', 'texts/lewys-glyn-cothi-powys', 'texts/lewys-glyn-cothi-dafydd-gam'],
     "2026-12-23|text-prydydd-moch-haearn-twym.html": ['texts/prydydd-moch-cyfarch-dafydd', 'texts/prydydd-moch-gruffudd-ap-llywelyn', 'texts/prydydd-moch-haearn-twym', 'texts/prydydd-moch-marwnad-gruffudd-ap-hywel', 'texts/prydydd-moch-llywelyn-treisfawr', 'texts/prydydd-moch-marwnad-iorwerth', 'texts/lewys-glyn-cothi-elegies', 'texts/goronwy-owen-mon', 'texts/lewys-glyn-cothi-dinefwr'],
     "2026-12-23|text-daniel-marwnad-owain.html": ['texts/daniel-marwnad-owain', 'texts/gwilym-ryfel-dadolwch', 'texts/hywel-rhuddlan', 'texts/prydydd-moch-englyn-bleddyn', 'texts/prydydd-moch-croeso-gruffudd', 'texts/prydydd-moch-awdl-rhodri', 'texts/lewys-glyn-cothi-caio-elfael', 'texts/lewys-glyn-cothi-horses-gifts', 'texts/dafydd-nanmor-tywyn'],
     "2026-12-23|text-hywel-caraf-gaer-wen.html": ['texts/hywel-caraf-gaer-falch', 'texts/hywel-asswynaf', 'texts/hywel-caraf-gaer-wen', 'texts/hywel-caraf-amser-haf', 'texts/owain-cyfeiliog-cylch', 'texts/gwynfardd-rhys', 'texts/ann-griffiths-pilgrim', 'texts/iolo-goch-himself', 'texts/iolo-goch-st-asaph'],
