@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-23", "The Crosses of Eglwyswrw, Crymych and the Ogham Stones of Cilgerran", "Croesau Eglwyswrw, Crymych a Meini Ogam Cilgerran",
+     "More Monuments of Wales from north Pembrokeshire: the pillar crosses of Tre-Bwlch and the Cilgwyn stone below Preseli, the stones and crosses of Crymych, Glandwr and Boncath, and the ogham stones of Trenegussus at Cilgerran and Nettasagrus at Bridell.",
+     "Rhagor o Henebion Cymru o ogledd Sir Benfro: croesau piler Tre-Bwlch a maen Cilgwyn dan y Preseli, meini a chroesau Crymych, Glandŵr a Boncath, a meini ogam Trenegussus yng Nghilgerran a Nettasagrus ym Mridell.",
+     "place-ogham-stones-of-cilgerran-and-bridell.html"),
     ("2026-12-23", "Dinas, the Crosses of Cwm Gwaun and Rhos y Clegyrn", "Dinas, Croesau Cwm Gwaun a Rhos y Clegyrn",
      "More Monuments of Wales from north Pembrokeshire: the standing stones and ringed cross of Dinas with the finger stone of Trellwyn, the pillar crosses and vaulted holy well of the Cwm Gwaun churches, and Rhos y Clegyrn with the old crosses of Pencaer.",
      "Rhagor o Henebion Cymru o ogledd Sir Benfro: meini hirion a chroes fodrwyog Dinas gyda maen bys Trellwyn, croesau piler a ffynnon sanctaidd gromennog eglwysi Cwm Gwaun, a Rhos y Clegyrn gyda hen groesau Pen-caer.",

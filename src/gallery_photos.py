@@ -2,6 +2,9 @@
 # (Welsh captions: tools/gallery_cy.json; left out: tools/gallery_skip.json).
 # id -> (Commons file name, author, licence, licence link, what it shows EN, CY, width, height)
 GALLERY = {
+ # Monuments of Wales, batch 22: pictures in the text (src/place_long_monuments_42.py, _43.py), 23 December 2026
+ 'mon-hermon-stone': ('Maenhir ger Hermon - Standing stone near Hermon - geograph.org.uk - 7711753.jpg', 'Alan Richards', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The standing stone near Hermon in the parish of Llanfyrnach', 'Y maen hir ger Hermon ym mhlwyf Llanfyrnach', 900, 675),
+ 'mon-bridell-church': ('Bridell Parish Church - geograph.org.uk - 650500.jpg', 'Dylan Moore', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'Bridell parish church, where the ogham pillar stands in the churchyard', 'Eglwys plwyf Bridell, lle saif y golofn ogam yn y fynwent', 640, 464),
  # Monuments of Wales, batch 21: pictures in the text (src/place_long_monuments_40.py), 23 December 2026
  'mon-dinas-stone': ('Dinas standing stone - geograph.org.uk - 489921.jpg', 'ceridwen', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The standing stone by Dinas Cross, tapering to its point', 'Y maen hir ger Dinas, yn meinhau i’w flaen', 640, 480),
  'mon-pontfaen-crosses': ('Cross-incised stones, Pontfaen - geograph.org.uk - 3486562.jpg', 'Dylan Moore', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The two pillar crosses in Pontfaen churchyard, Cwm Gwaun', 'Y ddwy groes biler ym mynwent Pont-faen, Cwm Gwaun', 732, 1000),
