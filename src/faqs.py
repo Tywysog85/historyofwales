@@ -4,7 +4,7 @@ so AI tools and search engines can quote clear answers (Ifan, 7 Dec 2026).
 Data: src/faq_*.py files, each with FAQ = {"<old page name>": [(q_en, a_en, q_cy, a_cy), ...]}, one file per batch.
 Every page grown to 10 minutes (and every new 10-minute page) gets 4–5 questions (Ifan, 7 Dec 2026; SKILLS.md).
 The box goes just before the Share / Read Next box (<!--read-next-->), else before the author strip at the foot.
-build.py calls add() before the English/Cymraeg split and ld() after it.
+build.py calls add() before the English/Cymraeg split and ld() on the finished pages.
 """
 import glob, html, importlib, json, os, re
 
@@ -44,15 +44,34 @@ def add(name, text):
 _LD = re.compile(r'(<script type="application/ld\+json">)(.*?)(</script>)', re.S)
 
 
-def _cyr(t):
-    """The hidden labels use the same words the page shows ("Cymraeg", src/cymraeg_rule.py), as Google asks (site check 7 Dec)."""
-    import cymraeg_rule
-    return t if "<" in t else cymraeg_rule.fix_text(t)
+_BOX = re.compile(r'<div class="faq-box".*?</div>', re.S)
+_QA = re.compile(r"<h3\b[^>]*>(.*?)</h3>\s*<p\b[^>]*>(.*?)</p>", re.S)
+
+
+def _words(h):
+    """The words a reader sees: no tags, no source chips, one space."""
+    h = re.sub(r'<span class="cite-w">.*?</span></span>|<button\b.*?</button>', "", h, flags=re.S)
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", h))).strip()
+
+
+def shown(text):
+    """[(question, answer)] as they stand in the page's box, in the page's own language."""
+    m = _BOX.search(text)
+    return [(_words(q), _words(a)) for q, a in _QA.findall(m.group(0))] if m else []
+
+
+MISSING = []   # pages with questions written for them but no box on the page: the build stops (missing())
 
 
 def ld(name, text):
-    cy = name.startswith("cy/")
-    qs = FAQ.get(name[3:] if cy else name)
+    """The hidden FAQPage labels, made from the questions and answers the reader sees on the finished page, so the two can
+    never differ (Ifan's list, 22 Dec 2026, item 35). build.py calls it after every rule that changes the words."""
+    want = FAQ.get(name[3:] if name.startswith("cy/") else name)
+    if not want:
+        return text
+    qs = shown(text)
+    if len(qs) != len(want) or not all(q and a for q, a in qs):
+        MISSING.append(f"{name}: {len(qs)} of {len(want)} questions")
     m = _LD.search(text) if qs else None
     if not m:
         return text
@@ -63,6 +82,12 @@ def ld(name, text):
     if "@graph" not in data:
         return text
     data["@graph"].append({"@type": "FAQPage", "mainEntity": [
-        {"@type": "Question", "name": q[2] if cy else _cyr(q[0]), "acceptedAnswer": {"@type": "Answer", "text": q[3] if cy else _cyr(q[1])}} for q in qs]})
+        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in qs]})
     new = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     return text[:m.start(2)] + new + text[m.end(2):]
+
+
+def missing():
+    if MISSING:
+        raise SystemExit(f"QUESTIONS NOT ON THE PAGE: {len(MISSING)} page(s) have questions in src/faq_*.py that a reader would not see "
+                         "(src/faqs.py):\n  " + "\n  ".join(MISSING[:40]))

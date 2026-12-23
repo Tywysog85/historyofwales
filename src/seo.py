@@ -441,6 +441,12 @@ def _fingerprint3(doc):
     s = _drop_blocks(s, "section", "pinfo")
     s = _drop_blocks(s, "div", "buy-books")
     s = _drop_blocks(s, "span", "by-top")   # "By ... · Updated ..." at the top (src/about.py top_byline): not the page's words
+    # which copy of a book a source link opens (volume links, "second edition, 1912" for "1911"): notes on the source, not
+    # new history, so 3,000 pages do not all say "Updated 23 December" for it (src/booklinks.py, 23 Dec 2026)
+    s = _drop_blocks(s, "span", "ref-n ref-vols")
+    s = s.replace("second edition, 1912", "1911").replace("ail argraffiad, 1912", "1911")
+    s = re.sub(r"(Lloyd[^<]{0,40}?)1912", r"\g<1>1911", s)   # the name on its source button
+    s = re.sub(r'(<span class="ref-d">\()<span class="l-(?:en|cy)" lang="(?:en|cy)">([^<]*(?:second edition|ail argraffiad)[^<]*)</span>\)', r"\1\2)", s)
     return _fingerprint2(s)
 
 
@@ -593,4 +599,4 @@ def robots(base):
     sig = "# Content Signals: search = may show in search results; ai-input = may be quoted in AI answers; ai-train = AI models may learn from it.\n"
     return (f"{sig}User-agent: *\nContent-Signal: {CONTENT_SIGNAL}\nAllow: /\nDisallow: /{LASTMOD_FILE}\n\n"
             f"# AI tools are welcome to read and cite this site.\n{ai}Content-Signal: {CONTENT_SIGNAL}\nAllow: /\n"
-            f"Disallow: /{LASTMOD_FILE}\n\nSitemap: {base}sitemap.xml\n# For AI tools: {base}llms.txt\n")
+            f"Disallow: /{LASTMOD_FILE}\n\nSitemap: {base}sitemap.xml\n# For AI tools: {base}llms.txt (Cymraeg: {base}cy/llms.txt)\n")

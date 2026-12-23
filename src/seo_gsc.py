@@ -4413,3 +4413,8 @@ D23V = {"battle-shrewsbury.html": "In 1069 Bleddyn ap Cynfyn’s Welsh and Eadri
 DC23V = {"battle-shrewsbury.html": "Yn 1069 gwarchaeodd gwŷr Bleddyn ap Cynfyn ac Eadric Wyllt ar gastell Normanaidd Amwythig a llosgi’r dref; yna ymdaith aeaf Gwilym i Gaer."}
 assert all(len(v) <= 65 for v in list(T23V.values()) + list(TC23V.values()))
 T.update(T23V); TC.update(TC23V); D.update(D23V); DC.update(DC23V)
+# T57V: new page of 23 Dec 2026 (a visitor searched for Rhirid Flaidd from the Mechain page)
+T57V = {"person-rhirid-flaidd.html": "Rhirid Flaidd: Lord of Penllyn and Patron of Cynddelw"}
+TC57V = {"person-rhirid-flaidd.html": "Rhirid Flaidd: Arglwydd Penllyn a Noddwr Cynddelw"}
+assert all(len(v) <= 65 for v in list(T57V.values()) + list(TC57V.values()))
+T.update(T57V); TC.update(TC57V)
