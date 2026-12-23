@@ -254,6 +254,8 @@ LONG["llech-y-drybedd-nevern"] = _page([
      "-> place-pentreifan.html | Pentre Ifan"),
     ("-> place-bedd-yr-afanc-and-mountain-tombs.html | Bedd yr Afanc and the Mountain Burial Chamber",
      "-> place-bedd-yr-afanc-and-mountain-tombs.html | Bedd yr Afanc a Siambr Gladdu Mountain"),
+    ("-> place-trellyffaint-and-the-cup-marked-stones.html | Trellyffaint and the Cup-Marked Stones",
+     "-> place-trellyffaint-and-the-cup-marked-stones.html | Trellyffaint a’r Meini Nodau Cwpan"),
     ("-> place-carreg-coetan-arthur-chambered-tomb.html | Carreg Coetan Arthur, Newport",
      "-> place-carreg-coetan-arthur-chambered-tomb.html | Carreg Coetan Arthur, Trefdraeth"),
     ("-> place-cerrig-y-gof-newport.html | Cerrig y Gof, Newport",

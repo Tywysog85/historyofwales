@@ -330,6 +330,8 @@ LONG["garn-wen-and-pen-rhiw-tombs-of-goodwick"] = _page([
      "-> place-garn-gilfach-pencaer.html | Garn Gilfach, Pencaer"),
     ("-> place-carregsamson.html | Carreg Samson, Abercastle",
      "-> place-carregsamson.html | Carreg Samson, Abercastell"),
+    ("-> place-ffyst-samson-and-the-stones-of-pencaer.html | Ffyst Samson and the Stones of Pencaer",
+     "-> place-ffyst-samson-and-the-stones-of-pencaer.html | Ffyst Samson a Meini Pen-caer"),
     ("-> place-cerrig-y-gof-newport.html | Cerrig y Gof",
      "-> place-cerrig-y-gof-newport.html | Cerrig y Gof"),
     ("-> place-carreg-coetan-arthur-chambered-tomb.html | Carreg Coetan Arthur, Newport",

@@ -520,6 +520,8 @@ LONG["tombs-of-dewisland"] = _page([
      "-> place-coetan-arthur-st-davids-head.html | Coetan Arthur, Penmaen Dewi"),
     ("-> place-carregsamson.html | Carreg Samson, Abercastle",
      "-> place-carregsamson.html | Carreg Samson, Abercastell"),
+    ("-> place-tre-wallter-llwyd-and-the-tombs-of-mathry.html | Tre-Wallter Llwyd and the Tombs of Mathry",
+     "-> place-tre-wallter-llwyd-and-the-tombs-of-mathry.html | Tre-Wallter Llwyd a Beddrodau Mathri"),
     ("-> place-garn-wen-and-pen-rhiw-tombs-of-goodwick.html | Garn Wen and Pen-rhiw, Goodwick",
      "-> place-garn-wen-and-pen-rhiw-tombs-of-goodwick.html | Garn Wen a Phen-rhiw, Wdig"),
     ("-> place-garn-turne-and-the-tombs-of-wolfscastle.html | Garn Turne and the Tombs of Wolfscastle",

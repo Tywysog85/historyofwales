@@ -1459,6 +1459,7 @@ cy/lleoedd/ewloe	s0597db82 s3337311e s3462249c s3703e156 s382a187a s40278ef1 s4f
 cy/lleoedd/farming-colleges-of-wales	s0a28b2c1 s0bc64ee7 s290a07ff s3daab73f s5028c569 s542f4dd0 s56bc3559 s7b87e3cc s83ed387a s863d59d9 s87bac197 s9b1f9386 sb9e288df sbb6d81e6 sc5689ce6 sea7ca0a8
 cy/lleoedd/ffestiniog-stwlan	s2b4268c8 s454a8561 s7811145d s7e5a67cd s9e6c075d sad7bd68a sb43d38a0 scfe23042 sfcecc9fb sfda758ff
 cy/lleoedd/ffridd-faldwyn	s05618734 s0fd5bf86 s2f8bec10 s568ae490 scf9137a8
+cy/lleoedd/ffyst-samson-and-the-stones-of-pencaer	p037d5892 pf750b30d s016510c0 s07c4b99b s18e5c516 s240ba4c0 s28f8472b s53e1240a s5abe4078 s82a8f305 s90c3588d s915387a3 s9fca85ba sa33dc84f saf9cb42a sb10a7cdf sbe459dd1 sc71c0577 sd2679f34 sd2d73938 se75db61d sed7a5729
 cy/lleoedd/fishguard	p24e74515 p90065922 s0348af0e s17cc3261 s19d7dd4a s1b491b43 s2df36782 s39273687 s397a315d s47e28000 s4e33c6ec s6de90b77 s70156d08 s72eb71f1 s74464e58 s78f943da s80ffa615 s842e70c9 s85851726 s88d879ee s8b8aae7e s917db4a6 s99ef1727 saa7744e8 sb0416e22 sceee64ef se87e9814 sf3c6be2f
 cy/lleoedd/flint-castle	p8ebd0c81 s0787d609 s202f65af s35db9c52 s40f5679c s437aeb8b s50625219 s54b89164 s5638c399 s58390e68 s5f49cd3e s6090e6d7 s64501021 s6a147acf s82135e17 s8a94ba6d s90a99b76 s9461e9eb sa66e7e5f safd01a38 sb99f76b2 sbaff2bbc sc6f0bfcb sd051f036 sd1ff013b sd51ecbe4 sdb829a76 se408f1de sec482d07 sf3f958e4 sf5ab8d6b sf7570c7e sf7e37829 sfcf9bfc4
 cy/lleoedd/foel-drygarn	s0680eac9 s307aa9da s59aeb5d0 s60e607c9 s622c6732 s827c59b9 sc3a1f23e sc9ef5d01
@@ -1720,12 +1721,14 @@ cy/lleoedd/tombs-of-eifionydd	p441ee172 p7700f259 p9027804f s24b0a8d8 s2f5c4243 
 cy/lleoedd/tomenymur	s058fe73c s299427bc s413d49b6 s5c051785 s6aa0a2b5 s6eecf350 s8513f717 s8749f9bd s875a8f48 s881c733a s9f68486c sa3cdc707 saa2aca4b saff585a8 sb0464c2b sbcf1fbb4 scebcb5d1 sd27ee461 sf17d4375
 cy/lleoedd/tonypandy	p551f4dd0 s079073dd s0a36658b s0bb05cf8 s1031be8a s1f302e23 s1fb6b308 s385c6c5b s394e4641 s46610ea1 s541e91a8 s5f192c48 s67c3755b s7a8cc7c6 s7dcd5f83 s8c51edc6 s954aa460 s9c076df8 s9df05de0 sc111d7cc sc15cc1f0 sd5bfc1b6 sd6b89db6 sd78848b7 sdcf5802b sdf3546d5
 cy/lleoedd/trawsfynydd	s1a65ce36 s2b4268c8 s52c72dde s56422992 s59229714 s696e7a4d s6eee3886 s82c1c6ef s8749f9bd s952e70c3 sb0464c2b sb6a24acb sbd0137aa sebea8e52 sf53c9eaf sf8a430c7
+cy/lleoedd/tre-wallter-llwyd-and-the-tombs-of-mathry	p8e6ba8de s1279d700 s2df1ca07 s33b8f22d s4297264e s4fd19324 s6813bba0 s88fbe682 s89fd5355 sb10a7cdf sb58d8162 sb91a27b4 sbe8a29e0 sf8241707
 cy/lleoedd/tredegar-house	p58d6029d s30a626a0 s335d773f s42c071c6 s4967b772 s5ecdbfab s7f11e2d5 sa7948354 sa9d88752 sac2c3cdf sb84a39aa sbe5129a4 sc3bae153 sd2a0f9d0 sd30c903a se8b18fd3
 cy/lleoedd/trefeca	pe62285a1 s31edd150 s410b5f70 s5b31162e s5b7cecae s88ce82b3 s8ac2509b sa3aa870b sa6016a52 sa815bf72 sa83dc281 sb786878c sc148054f sd1e8009d sd86fc8a7 sd9398463 sde80b4a8 sf34536d2 sf6ac2b50
 cy/lleoedd/trefeca-college	s2444319a s2e73fc04 s51c425a2 s76ed66aa s78d3e227 s93eaeefc sa3dc33ca sc3842122 sc4a22def sccfd6d0b sd86fc8a7 sdb2fec36 sdb7fdf6b se8bf12ac sf1e2eaa7 sf5298e67
 cy/lleoedd/trefflemin	p28fa5461 s05cbbc2d s2d9ff7bd s41097739 s42f9b722 s56e23cd1 s5e84e4cf s77fcfd0f s7a862a40 sdc974597
 cy/lleoedd/treffynnon	p347606bd s10fa2b29 s298070ee s4b2685aa s4e073045 s4e083662 s4f02119b s541c4a0e s69691fc1 s77af3905 s7f6a9778 s8c4fb655 s9f348bfe sa9f3383d sb1d8ca2e sbe46e8ca sc7dcad8f scc08be05 sda8cadd3
 cy/lleoedd/trefignath-chambered-tomb	p32c5eabb s1883cbd9 s23118c99 s4c85a34f s6bdd8e93 s81e938c7 s947411af s996a196e s9b07b2c3 sa256e25f saeb41739 sb10a7cdf sb72ea215 se552b250
+cy/lleoedd/trellyffaint-and-the-cup-marked-stones	p2cb7b794 s126d316e s38d3b1f6 s4cb7e201 s4fd19324 s7d752107 s8859a273 s88fbe682 s8bba2514 saa5de17a sb10a7cdf see182a9b sefd02e6e sff1488f4
 cy/lleoedd/trerceiri	p3a42c8f2 s01fa12f9 s0f042a1f s2b5f3431 s33733571 s38080396 s4c00c1df s6e345042 s8a70439c sa22660ff safa8023f scaf5e625
 cy/lleoedd/tretower	p19b343c2 s11605570 s20ab4b8a s23c824de s29808a5d s2fbdf508 s368a26f7 s3749d56f s3ab3990d s3bcf19ac s47cca8ef s4b0dbf4a s6c596122 s855692b5 s9138c354 s92e6ab01 s94e9cab9 s9ba91133 sa38ec109 se1cad391 sf0c29013 sfb0f81a8 sff6f8782
 cy/lleoedd/trinity-college-carmarthen	s004f9fbe s01fde323 s0a5f096a s1926c3dc s3834a7e6 s56f2100c s701f7da2 s74b9bc72 s7fd0e10e se26a42fe sf59ee3b2 sf81f75b6
@@ -2022,7 +2025,7 @@ cy/pobl/cynfor	s24411622 s25f59d75 s3f5bf478 s5a7cc92a s751656d3 sd68bbe68
 cy/pobl/cynfran	p5699941e pdd1aaccf s24bc95b4 s2fff49c1 s619b8965 sa11ff3ba sb360a6dd sd5f1ec7f sea3960a7 sf8d54fca sf995e64c sfd541bca
 cy/pobl/cynfyw	s03b1b981 s191e5c53 s231471b5 s45802edc s4e8ae851 s732ac9f8 s7440187b s80a49c5f s891112fd s8a45fcc6 s9aad66c3 sa83a7ff9 sca991a42 se5dc8234 sf19ed697
 cy/pobl/cyngar	p30e4114c p36810bc5 pb445869c s04eb0d54 s2aea19e7 s46a68fa9 s6febf29b s7af7a8d6 s7cd012e8 s8855d92d s9e638e19 s9ee34af0 sabb37cd7 se3ea3e48
-cy/pobl/cyngen	p05d19f1d s126d40d9 s23571487 s34fd5739 s42f5bdb6 s5c451069 s7a536827 s7af38de6 s9dc541e2 sa0383d4c sa7b0b1d2 sb811793a sc7a2a9ef sc8bd975c sc9525a9c scdea9cfc sd8aab670 sd914f3f5 sda623f9c sdb821381 se45c9127 se53e486b sed6dfdea
+cy/pobl/cyngen	p05d19f1d p25a500f3 p8f387c72 pe91daa82 s0735fc88 s126d40d9 s234dc1d4 s23571487 s34fd5739 s42c0cd91 s42f5bdb6 s5c451069 s7a536827 s7af38de6 s8b45976c s9dc541e2 sa0383d4c sa6b33a75 sa7b0b1d2 sb39a6971 sb811793a sbf4b8220 sc7a2a9ef sc8bd975c sc9525a9c scca58068 scdea9cfc sd8aab670 sd914f3f5 sda623f9c sdb821381 se45c9127 se53e486b sed6dfdea
 cy/pobl/cynhafal	p44f2b32e peb56bf8f pfc1f76d0 s11183788 s14104fcc s39efc8ad s45200ba9 s46434e25 s48d850cd s61e14eb8 s6c89e6bf s89893a19 s93b65659 s9c0b87f4 s9e4e3712 s9f557bf1 sadf8711f sd1991599 se24b29c8 se5888a10
 cy/pobl/cynheiddon	s05d2c8dc s5a5b4841 s5ae151c2 s8d9de836 s92fb4075 sade9dc64 sce37e231 sea970b77
 cy/pobl/cynidr	p1b88590f p51f282b6 p9eec3ff8 s04a4430e s2e7404c3 s58242c77 s630d11f5 s6a74318d s6d35ea8b s7d95239c s9bae1e96 sbc23ccac sc2a24d36 sf04c16c2
@@ -2036,8 +2039,8 @@ cy/pobl/cynwyl	s4f752f03 s857b10f8 sa1dead98 sfe5ffc9f
 cy/pobl/cynyr	s0248c8a1 s108a071d s1d8c28ff s267d093e s2ed48e13 s354f3820 s3e91fb4a s46263b29 s67da483e s6a947466 s778303fa s77af6e3d s810a8a7e sae1957b3 scbba422f sf171a39a sf9d220bc
 cy/pobl/cywair	s0226c9c8 s055ac02d s06f71d1f s3f741e84 s5a25d8f8 s5ebe4e84 s98c54b58 sa0eafda5
 cy/pobl/cywryd-gwent	p21836047 p3e05c49c p845fd462 s0babd91d s0be2f42d s4082c688 s41330b47 s4dda32c8 s732cb387 s77872ee7 s7d890d7b s80575dc9 s854d6e67 s904c26c4 s92bcbabc s9dee3be2 sa4cecc84 sc11c79db sd8864368 se30118b5 sfef1a2fe
-cy/pobl/d-a-thomas	p304b30fe s1be9fd89 s3954dccd s46c5a2cb s596f92e0 s60a2833a s64d1ae53 s69e974e0 s87b52d4d s8c51edc6 s9165fcf9 s92faa03d sba5f653c sd207088a sd5cc8983
-cy/pobl/d-j-williams	p68272926 s2e21d9e2 s4217dd18 s590f4ba8 s5914c32d sb1c7b347 sb56677fa sb96f4a10 sbdeac6c7 se87e9814 sf6f01500 sfb7347f9
+cy/pobl/d-a-thomas	p10220155 p304b30fe p534ae836 p551f4dd0 s0e50ea1a s1be9fd89 s3954dccd s42207462 s46c5a2cb s540edfb2 s54a7d713 s596f92e0 s60a2833a s64d1ae53 s69e974e0 s6b7b9b7d s87b52d4d s89499d32 s8c51edc6 s9165fcf9 s92faa03d sba5f653c sc685fe2f scb0bc25c sd207088a sd5cc8983 sf90ecd30
+cy/pobl/d-j-williams	p0f99a6f0 p24e74515 p68272926 p7cba8be0 s08837a72 s1187aa88 s2e21d9e2 s4168c931 s4217dd18 s4ed5b263 s590f4ba8 s5914c32d s71270a31 s7bd7acfe s851de1ac sb1c7b347 sb56677fa sb96f4a10 sbad8bf86 sbdeac6c7 sd43520f1 sd43bd8e8 sd9118679 se7e11005 se87e9814 sf6f01500 sfa68e315 sfb7347f9
 cy/pobl/dafydd-ab-edmwnd	pc0b123a1 s16d2f742 s6798e257 s92898684 s9321e02f s99676b8d scb487778 sd88388b0 sd9da650e se7ffda67
 cy/pobl/dafydd-ab-ifan-ab-einion	pd77597d2 s0f24c679 s1812bb89 s251a5421 s32a05640 s4b50bc84 s4b946c6b s7c944d66 s7ec34a5f sa8294ed1 sb5265a28 sba299831 sc0a5ea8e sd3b956e7 sdfb2cef3 se8ab46a0 sf492982a sf6ccea54
 cy/pobl/dafydd-ab-owain-gwynedd	p85ff7d23 s011b6740 s04037a24 s10fbc6cb s226e1ce9 s300699c1 s330ed51b s3fc6ac0c s432a4384 s450ce244 s4e69d0cc s5d42c46e s6114ac98 s612379a7 s76c6c041 s81789b42 s8c44c325 s96191785 s967fa749 s9a5574a6 s9d52e439 saf5dfbe1 sb7d05be8 sbb673110 sc006bc05 sca5fd1dd sd47239d0 sdaf52332 se8220eb6 sec8562cd
@@ -2045,7 +2048,7 @@ cy/pobl/dafydd-ap-gruffudd	p0f80eaf7 p995225e3 pe0e3a50b pedc63fab s13785aa3 s1a
 cy/pobl/dafydd-ap-gwilym	p8e791dc2 pbe73c7df pded2e9e5 s15b82b23 s4c239ad6 s532af047 s5d74efeb s98038181 sab666f89 sab80f59a sb2501b10 sc7b92343 sccacfe81 sde15a579 sdf2b8527 sef287e85 sfbb68cb3
 cy/pobl/dafydd-ap-llywelyn	p25b3bf4c p2c485a45 p7503ab36 pe63c4ff7 s080002b4 s0b233db5 s12b1c26d s318aa5a3 s31d02121 s37bc2d4f s41efcad6 s469ce7a7 s4f4c5b3d s5751dea6 s5c2859a2 s649c2147 s65541fe1 s65e0049f s7b90867b s8e934b18 s968e24b8 sa03e3de5 sa16f30ae sa28b9dd0 sa2cfde52 sb7980cd6 sb89cc126 sdce7e272 sde9b7c75 sea5a4795 sf213a7c3
 cy/pobl/dafydd-benfras	p0e5a05dd p416e3ee9 p79c098a0 pebda57bc s0c339622 s318aa5a3 s31d02121 s3b03cf48 s432a4384 s432e672b s5751dea6 s857456d8 s8b4a0c39 sa16f30ae sb89cc126 sd1ca1dac sd389457f sdaf52332 sdf6f12ff se205dcc4 se84b2e5e sebf330c2 see93c233 sf373ec0b
-cy/pobl/dafydd-ddu-eryri	p18b23b29 s2a264fdb s4b00ca81 s5264daac s5ace2da1 s77fcfd0f s7b4059e5 s8e54c47a s9c83fbf3 sde80b4a8 se9130f6f
+cy/pobl/dafydd-ddu-eryri	p18b23b29 p827106ae p9cda4a4b pbe73c7df s156ae4a3 s178b5a2a s2a264fdb s4b00ca81 s5264daac s5ace2da1 s676698ae s6895e899 s77fcfd0f s7b4059e5 s8e54c47a s9c83fbf3 sa82fc2bb sc2147774 sde80b4a8 se9130f6f
 cy/pobl/dafydd-elis-thomas	p7a8f059e s035cad3a s2131dc4c s22c079a6 s2b20a170 s2bd2c0a7 s41867a7a s661bdd04 s6e37414a s7e4e310f s82ab46c4 s9f519808 sa1cf8191 sa372b663 sb0daaaad sbb62c403 sea5a4795 secde11b9
 cy/pobl/dafydd-gam	p3b251bfc p60b68806 p8af9797e pb2e5aeb9 pbd18866e s0a315b3f s21e79222 s363bcda3 s4e00e9c4 s6c596122 s808c0408 s8a0763e6 s8c4da1db s946ac4db sa36d220e sa4e962be sb94072c4 sc31c089e sff6f8782
 cy/pobl/dafydd-iwan	p18fba343 p59955a4e p9cda4a4b s2011239e s533be4e8 s5bc49fb7 s63c15b7b s6b7339c0 s7f384cad s9a5af043 s9dc486c9 sa71f3c6c sabd05755 sbe1d72fa sc2f77c1a sc89d0aa5 scd2e5475 scd3a41be scf712c14 sd2345cdf sd86988e9 sdde6d071 sf4bb23d3 sfb3c654c
@@ -2054,8 +2057,8 @@ cy/pobl/dafydd-nanmor	p9c6e9b5b s0c21a671 s30b1f9f0 s4b946c6b s64526b42 s72fb783
 cy/pobl/dafydd-wigley	pc02b90d2 s041825df s0de8da41 s13372f11 s18611d7c s53b260ab s58489bda s604f3d62 s69335993 s707e380b s8c6671f9 s98eae548 s998188cb sa3d1a06a sbbdffc1c sc3713fe7 sc421e1f6 sd727f6b5 sdc428b65 se24cdc0a sf18dddf1 sf6e4e425
 cy/pobl/dai-rees	p37026d55 p37c78e5c pcc807642 s0c989f31 s12de1325 s1d1e4321 s5b446b0d saf717c00 sca3e9d1c
 cy/pobl/daniel-james-gwyrosydd	pf889727d s1c41c34b s1f030629 s1f0c2a24 s23b8f850 s23fcd604 s2af510b4 s3fc4fcac s48db3975 s4c6ef116 s50dcd038 s54ba279d s70783b35 s78b3106b s82a71c37 s87042f81 s89467de3 s92257a18 sa180a013 sbf8e350f sc361c7e6 sd5555c9a sd63d3834 se6ea1bd9 sf0ce92ee sf52aebef
-cy/pobl/daniel-owen	pad208aee s16cdf4dd s29253a46 s4651d87a s6cfe4dea s83217cce sba712201 se2a9167f
-cy/pobl/daniel-rowland	pd3a95859 s116ffaf6 s2be3a722 s35c70723 s4d2abfe4 s54be7204 s59181149 s77e0f677 s864d17f1 sa36ca9f6 sa815bf72 sb5a4c3de scdae85b4 sd5313b1b sddce6e90
+cy/pobl/daniel-owen	p1e3d6b93 pad208aee pb823fb79 pe34d1231 s16cdf4dd s29253a46 s4651d87a s6cfe4dea s83217cce sba712201 se2a9167f sf983e8e8
+cy/pobl/daniel-rowland	pa9722d8c pd3a95859 pd6fe93e8 pe62285a1 pf467f325 s116ffaf6 s2be3a722 s35c70723 s4ab19e11 s4d2abfe4 s54be7204 s57fd66c6 s59181149 s5a474adb s77e0f677 s864d17f1 sa36ca9f6 sa815bf72 saff5cebd sb5a4c3de scdae85b4 sd5313b1b sddce6e90
 cy/pobl/dannie-abse	p17a5e702 s177dd697 s1ab862d3 s2905649e s29d91bc9 s30740b9c s381e68e8 s3e916d96 s443eb8f7 s6b83f237
 cy/pobl/david-brunt	p972446e5 s1c25ecd6 s61f6bf8c sea10bec8 see3a1c61
 cy/pobl/david-davies-llandinam	p14aaf62b s0ba277e1 s26c97e94 s37308a25 s3a955c6b s77334bf6 s80a0b130 s8569d741 se1bb725d
@@ -2843,23 +2846,23 @@ cy/testunau/armes-prydein-fawr	s20bc9d0c s24fd49ef s4a6b1d7d s50077082 s6546149c
 cy/testunau/armes-prydein-fechan	s0797223e s1bb9cf14 s20bc9d0c s50077082 s77ca4478 sc210a713 scd38dd15 sf7044161
 cy/testunau/asswynaf	s0828ccd2 s0a3c64b8 s138bb080 s174cec7a s1e40f136 s204ba2bb s25b1326b s352969fe s4ea7987c s578571ff s5b341b91 s7c719036 s85c53880 s8a4abb00 sa243c90f sb0198214 sb133d023 sc665a913 se2fcb9ae se6b02fa6 sf1bc68a0 sfb3d7e3e
 cy/testunau/auguries	p87d52362 pb4f2f433 s04249529 s07da2ef7 s0a32d336 s0d2404c8 s1e7f344a s2e5fb613 s336d1305 s463eb97a s5cb2820c s76c4bb4c s898e2897 s8ac3ea81 sab80f59a scb6895b8 se834b4f4 se85d4d42
-cy/testunau/awdl-cymryd-crefydd	s432a4384 se84b2e5e
+cy/testunau/awdl-cymryd-crefydd	s0d7e99c5 s248bd662 s28c865ad s432a4384 s635da9e0 s88b3b32c sa935ea09 sb7980cd6 sdc708ca9 se84a01ed se84b2e5e seb9d8cd9 sf55d47a3
 cy/testunau/baglawg-byddin	s0ce745db s0d0b08ab s26e254d1 s2b3e0cc0 s4854b352 s5fe49e19 s928c2fa4 sa37d34bc sb1e84309 sd365a7c7 sde234ca8 se8e805ff se9952548 sf93d856d
 cy/testunau/bardic	s0a2ac4be s0f7bdcdc s0fdf618f s207ea71e s2db1f2a7 s31546b86 s4c048ef3 s548269d6 s5c683a7d s6512ea84 s74a29be7 s7bedf4fc s80e2e8cf s9616f943 s981debad s99803854 saeb6b968 saf2aeb31 sb7fff248 sc0eb4c9b sd0a5b4a9 se5559a1f sf2575c75
 cy/testunau/bendith-y-wenwas	s138bb080 s1e40f136 s1f792318 s4f19a9d3 s578571ff s5b341b91 s9f6c2cd8 sb9026be1 sbdc8408e sbf338aad sc665a913 sf1eb2a1f
 cy/testunau/benfras	s18c99ea7 s3ef63542 s56c41dc5 s5acbb2f0 s609c12bf s60ad595d s64be80fe s857456d8 sa2cfde52 sa45e94ff sb89cc126 sc2c81646 sce991c91 sd1ca1dac sd8caf734 sdaf52332 sdc708ca9 se3838aed se433d6d3 se834b4f4 seef08d94
 cy/testunau/benfras-cynnydd-llywelyn	s432a4384 sb005b0dc sd778093e sdaaf14e3 se84b2e5e
-cy/testunau/benfras-englynion-angau	s432a4384 sdaaf14e3 se84b2e5e
-cy/testunau/benfras-gwr-a-wnaeth	s432a4384 s9e9494af sce09595d sd778093e sdaaf14e3 se84b2e5e
-cy/testunau/benfras-hanbych-well	s432a4384 s9e9494af sd778093e sdaaf14e3 se84b2e5e
+cy/testunau/benfras-englynion-angau	s18fb8ed5 s28c865ad s2a495916 s3ef63542 s4037c6b3 s432a4384 s4c94d8a6 s56c41dc5 s5acbb2f0 s5ce168fc s84955881 s8bed9a5e s8e54c47a s93979606 s956b2c08 sb70207c7 sb89cc126 sbb310c11 sd1ca1dac sdaaf14e3 se3838aed se834b4f4 se84b2e5e
+cy/testunau/benfras-gwr-a-wnaeth	s240a8d6b s28c865ad s432a4384 s43af59d7 s4e9a04d1 s84a648d2 s86d63679 s9e9494af sc404a519 sce09595d sd778093e sdaaf14e3 sdaf52332 sdc708ca9 se84b2e5e
+cy/testunau/benfras-hanbych-well	s28c865ad s2a495916 s432a4384 s4e9a04d1 s86d63679 s9e9494af sc8c8d2e5 sd778093e sdaaf14e3 se84b2e5e sec83c65f sf55d47a3
 cy/testunau/benfras-mab-duw	s432a4384 s9e9494af sd778093e sdaaf14e3 se84b2e5e
 cy/testunau/benfras-marwnad-dafydd	p85d0eabc s171e8bf7 s187fa585 s28bba840 s32e967d6 s432a4384 s4c8e1f16 s7aa9d219 s8a1f6687 s8a646f55 sb4f91bc7 scc4a2172 sd778093e sdaaf14e3 sdbcdea17 se3838aed se84b2e5e sfd85bf13 sff3c20d5
 cy/testunau/benfras-marwnad-gruffudd	s432a4384 sd778093e sdaaf14e3 se84b2e5e
 cy/testunau/benfras-marwnad-gruffudd-ab-ednyfed	s2838fb73 s432a4384 sdaaf14e3 se84b2e5e
 cy/testunau/benfras-marwnad-llywelyn	s432a4384 s9e9494af sd778093e sdaaf14e3 se84b2e5e
 cy/testunau/benfras-marwnad-tri	s432a4384 sd778093e sdaaf14e3 se84b2e5e
-cy/testunau/benfras-moliant-llywelyn	s432a4384 sb005b0dc sd778093e sdaaf14e3 se84b2e5e
-cy/testunau/benfras-saesneg	s432a4384 sdaaf14e3 se84b2e5e
+cy/testunau/benfras-moliant-llywelyn	s16900394 s2a495916 s4037c6b3 s426da175 s432a4384 s4c94d8a6 s549603ec s64be80fe s6e83916a sb005b0dc sc955eb1a sce09595d sd778093e sdaaf14e3 sdaf52332 sdc708ca9 se84b2e5e seef08d94 sf55d47a3
+cy/testunau/benfras-saesneg	s0d7e99c5 s28c865ad s2b0f6ce8 s318aa5a3 s432a4384 s4bd13282 s549603ec sa45e94ff sbb310c11 sc8c8d2e5 sdaaf14e3 se3838aed se84b2e5e sef524c1b sef621ec5 sf55d47a3 sf6d88664
 cy/testunau/bid-goch-crib-ceiliog	s26e254d1 s2b3e0cc0 s4854b352 s5fe49e19 s64fda1e1 s928c2fa4 s92bda923 sa37d34bc sb1e84309 sd365a7c7 sde234ca8 se8e805ff se9952548
 cy/testunau/bidiau	s0a32d336 s0dcf6654 s193ecf9c s4854b352 s4e9a04d1 s5ace2da1 s5b763445 sbf338aad sdfc339a7 se3d81382
 cy/testunau/bleddyn	s18c99ea7 s2ed7813f s3cbdd93f s4037c6b3 s432a4384 s44500316 s517ce282 s6ec52d05 s8e03b761 s960b2bc7 sa2cfde52 sb89cc126 sbdb6e322 sbf067235 scd2de1ef sd1ca1dac sd6fed7c1 se834b4f4 se84b2e5e
@@ -3228,6 +3231,12 @@ cy/testunau/preiddeu-annwfn	s0a32d336 s0e3f392c s183cc88d s1d53566f s27d600a6 s4
 cy/testunau/prester	s0b216359 s23e70357 s27740984 s6396b212 sebf9fb1a see85de8d sefb39fab sf50c8f6e sfb48ab77
 cy/testunau/prif-gyfarch-taliesin	s15805530 s557d5e32 s5d687bab s874a65a5 s92bda923 sb3d73d6c scd38dd15 sf7044161
 cy/testunau/prydydd-moch-arwyrain-llywelyn	pd991de15 s02855960 s1466c8a4 s185a6f95 s187fa585 s347e96d5 s3e11fb16 s40b3b3d7 s432a4384 s81789b42 s8836bb96 s9e9494af sbb673110 scc4a2172 sd778093e se121dc20 se25a76cf se5eb20d7 se84b2e5e
+cy/testunau/prydydd-moch-arwyrain-rhodri	s05a2e99c s432a4384 s562363d6 sa62f979b sc2020c90 sd778093e sdad57490 se121dc20 se84b2e5e
+cy/testunau/prydydd-moch-arwyrain-rhodri-2	s432a4384 sd778093e se121dc20 se84b2e5e
+cy/testunau/prydydd-moch-awdl-rhodri	s08fe1857 s321dcb71 s432a4384 s56dac267 s5f10a0b3 s74a18226 s7576043d s81f99abd s8e54c47a s8f7f4f58 s9a1a3a58 sa6967d69 sb3f50b7c sbcba0dff sc006bc05 scc4a0bb0 scd30b2d8 sd4ed9c8d sd55a9ced sd778093e se121dc20 se2242d7c se84b2e5e sebf330c2 sf43c2221 sf819eb6b
+cy/testunau/prydydd-moch-bygwth-dafydd	s15f8fa43 s432a4384 s4bfbf02a sa98a8866 sd778093e sdad57490 se121dc20 se1bc11cb se84b2e5e
+cy/testunau/prydydd-moch-bygwth-gruffudd	s432a4384 sd778093e se121dc20 se84b2e5e
+cy/testunau/prydydd-moch-canu-bychan	s432a4384 s956e137f s9e9494af sa98a8866 sc0c0737d sd778093e sdad57490 se121dc20 se84b2e5e
 cy/testunau/prydydd-moch-arwyrain-rhodri	s432a4384 sd778093e se121dc20 se84b2e5e
 cy/testunau/prydydd-moch-arwyrain-rhodri-2	s321dcb71 s3f15096b s432a4384 s5f10a0b3 s6dcf23ac s74a18226 s83c03252 sb73fc08a sc006bc05 sd55a9ced sd778093e se121dc20 se2242d7c se84b2e5e sebf330c2
 cy/testunau/prydydd-moch-awdl-rhodri	s08fe1857 s321dcb71 s432a4384 s56dac267 s5f10a0b3 s74a18226 s7576043d s81f99abd s8e54c47a s8f7f4f58 s9a1a3a58 sa6967d69 sb3f50b7c sbcba0dff sc006bc05 scc4a0bb0 scd30b2d8 sd4ed9c8d sd55a9ced sd778093e se121dc20 se2242d7c se84b2e5e sebf330c2 sf43c2221 sf819eb6b
@@ -3242,7 +3251,7 @@ cy/testunau/prydydd-moch-cyfarch-dafydd	s15f8fa43 s330ed51b s432a4384 s53547bf2 
 cy/testunau/prydydd-moch-englyn-bleddyn	s08fe1857 s117e9156 s360b08f0 s432a4384 s5f10a0b3 s660c59cf s7576043d s81f99abd s8e54c47a s8e5df8c7 s8f7f4f58 s96191785 s9a1a3a58 sa16f30ae sa31fd3d2 sa6967d69 sc95e3eae se121dc20 se2242d7c se84b2e5e sebf330c2 sf43c2221
 cy/testunau/prydydd-moch-englynion-llywelyn	s432a4384 s43e3a52e s4f20ebc1 s53547bf2 s5cae15db s5f10a0b3 s6b51d6c0 s6dcf23ac s702dc7ee s8e5df8c7 s8e78436f s9e9494af sbfae578d sc95e3eae sc9cf9e92 sd778093e se121dc20 se84b2e5e sf43c2221
 cy/testunau/prydydd-moch-gruffudd-ap-cynan	s06d5c3d9 s09f96917 s1af8a939 s1ded1a78 s2466e6a8 s432a4384 s660c59cf s6c19814d s8bed9a5e s981debad sa62f979b sa6967d69 sa935ea09 saeb6b968 sb0088fa2 sb0643e93 sd778093e se121dc20 se84b2e5e seceb180b
-cy/testunau/prydydd-moch-gruffudd-ap-hywel	s432a4384 se121dc20 se84b2e5e
+cy/testunau/prydydd-moch-gruffudd-ap-hywel	s09b8795c s432a4384 saac398aa sc65c1a17 sd16dcb96 se121dc20 se84b2e5e
 cy/testunau/prydydd-moch-gruffudd-ap-llywelyn	s32e967d6 s432a4384 s53547bf2 s5cae15db s6995ed23 s821c1f87 s8e54c47a s8f7f4f58 sd778093e se121dc20 se2242d7c se3334de0 se84b2e5e sebf330c2 sedc5a3b0
 cy/testunau/prydydd-moch-gwenllian	s03001ce5 s0d4eced7 s2a27bdc5 s321c0443 s432a4384 s56ff69cf s6dcf23ac s79d36915 s7be1f30f s8e54c47a saac398aa sac362c2c sd778093e se121dc20 se84b2e5e sf5a025f7
 cy/testunau/prydydd-moch-haearn-twym	s19590c4a s3e28c06c s432a4384 s53547bf2 s81f99abd s8e54c47a s8f7f4f58 sc65c1a17 sd16dcb96 sd55a9ced se121dc20 se2242d7c se84b2e5e sebf330c2 sedc5a3b0
@@ -3252,8 +3261,8 @@ cy/testunau/prydydd-moch-llywelyn-elwy	s186fd5a9 s1a754e8c s1af8a939 s215439c4 s
 cy/testunau/prydydd-moch-llywelyn-lloegr	s069f248c s09f96917 s215439c4 s3ac86a33 s42ae74b1 s432a4384 s4bd13282 s4c048ef3 s4e9a04d1 s4eb1c269 s50e69b71 s5f10a0b3 s8b4e5141 s8e54c47a s981debad s9c18ab7c s9e9494af sa6967d69 sb274cdf7 sc0de8434 sc42f4e5b sc9e0a6c9 sd2d818e6 sd778093e se121dc20 se84b2e5e see93c233 sf43c2221
 cy/testunau/prydydd-moch-llywelyn-milfyrdd	s24af4b5c s37bc2d4f s432a4384 s5b67fe3f s84d59d3a s95e5927d s96191785 s9e9494af s9fc5ba6e sb2dec550 sc20fd297 sc56d80dd sceaf6137 sd778093e sdaf52332 se121dc20 se834b4f4 se84b2e5e
 cy/testunau/prydydd-moch-llywelyn-treisfawr	s06974acc s330ed51b s432a4384 s53547bf2 s5cae15db s8143baab s81f99abd s8e54c47a s8e5df8c7 s8e78436f s8f7f4f58 s9e9494af sd778093e se121dc20 se2242d7c se84b2e5e sebf330c2
-cy/testunau/prydydd-moch-madog-ap-gruffudd	s432a4384 sd778093e se121dc20 se84b2e5e
-cy/testunau/prydydd-moch-marwnad-gruffudd	s432a4384 sd778093e se121dc20 se84b2e5e
+cy/testunau/prydydd-moch-madog-ap-gruffudd	s432a4384 s4f4d9e28 s8bcf4ee2 s934e46c0 sa4e1f881 sd778093e se121dc20 se84b2e5e sf64aae0c
+cy/testunau/prydydd-moch-marwnad-gruffudd	s061a1306 s1448cbc1 s38073b0b s432a4384 s45629a82 s660c59cf sa935ea09 sb0088fa2 sc42f4e5b sd778093e se121dc20 se84b2e5e
 cy/testunau/prydydd-moch-marwnad-gruffudd-ap-hywel	s06974acc s432a4384 s53547bf2 s81f99abd s8e54c47a s8e5df8c7 s8f7f4f58 saac398aa sc65c1a17 sd16dcb96 sd8fcd61d se121dc20 se2242d7c se84b2e5e sebf330c2
 cy/testunau/prydydd-moch-marwnad-hywel	s06d5c3d9 s09f96917 s13dcb94c s14f7ebf8 s1b719b39 s4073892d s42ae74b1 s432a4384 s45629a82 s4e9a04d1 s8aee0880 s8b4e5141 s981debad sa62f979b sa6967d69 sa935ea09 sb0088fa2 sb0643e93 sc42f4e5b sd778093e se121dc20 se84b2e5e seceb180b see408010 see93c233 sf43c2221 sf889ad5f
 cy/testunau/prydydd-moch-marwnad-iorwerth	s06974acc s432a4384 s53547bf2 s5cae15db s81f99abd s821c1f87 s8e54c47a s8e5df8c7 s8e78436f s8f7f4f58 sd16dcb96 sd5fa65a1 se121dc20 se2242d7c se84b2e5e sebf330c2
@@ -3391,7 +3400,7 @@ cy/trefi/cowbridge	p744a68a6 pb41c0d64 pd0c7e2eb s0274ffa8 s03215941 s263277fd s
 cy/trefi/criccieth	s096b0a6a s0ec4074e s10bc3b5a s43149f42 s64d1ae53 s65b23732 s6e9883d2 s73aed857 s7f7e78b8 s81de078a s89a791e8 s8ab84458 s8f506a11 s93db97b6 s982b9ba3 s9bb070df sa68b2158 sa9aef5de sd8c8c3eb sde9b7c75 se0469e9a se49852d9 seb7eb475
 cy/trefi/crickhowell	s0424bce1 s0f9e2727 s1f8e9f91 s32d5d47a s3ab3990d s47cca8ef s7dea1a59 s8716d060 s94e9cab9 sa22660ff sa38ec109 se8c8e7f1
 cy/trefi/crumlin	s21a4ac0f s27a7bafa s33b60137 s37695d94 s39fbc304 s3d1d0995 s3f283218 s5b4ca38a s76752975 s797ff0ee s7a4ebb18 s7fbadb56 s806ee95e s9e2ab61a sa3fd2653 saad023a3 sacfa4530 sb43ccd18 sb70eef41 se5a8a817 se617364f sf8e4a89e
-cy/trefi/crymych	s24aa4b4f s30a499d1 s321e79ba s4641091c s49f57c55 s4c1ad182 s53f6503a s56c7bf5e s615eedf6 s65ad3587 s7d2eb4b7 s84d3359c s94bd72cc s97b80740 sa0d8a025 sa14f4e27 sb00a3754 sbffc32c0 sd87dca7e sd9118679 se2434ad8 sed697d1b
+cy/trefi/crymych	p3ec2327c p7fc861c7 p9c575045 s14edde29 s24aa4b4f s30a499d1 s321e79ba s4641091c s49f57c55 s4b8826f1 s4c1ad182 s53f6503a s56c7bf5e s5ad196e3 s615eedf6 s65ad3587 s7d2eb4b7 s84d3359c s94bd72cc s97b80740 sa0d8a025 sa14f4e27 sb00a3754 sbdc1d748 sbffc32c0 sc3d27ba5 scf57de27 sd87dca7e sd9118679 se2434ad8 se47cd66b sed697d1b sf95f420c
 cy/trefi/cwmbran	s024a2090 s0287218a s1a3481c3 s1e1522b6 s3cc38f4c s3dbf821a s3ebd3b43 s4e8312d5 s65df9c25 s7be1f30f s8d36f998 s90b33cc2 sbaf3caaf sd676711d se129ddae seae93871 sf0f9d251 sfae2e6cf
 cy/trefi/cwmgwili	p086f12d3 p72a7010e p7a011b68 pa0fc7c59 pbca0d91c pfa338c7c s05589fbe s18135cbc s2e157061 s2f84e9fa s32ce6ddf s3368e5b5 s3787b221 s3c8d8f06 s47619baa s59cab64b s7b59fd14 s7f0f63b5 sa5386d84 sc1aaf5c8 sc2328884 scda479c6 se4d5073d seaf206eb seb19e0b9 sec9e7192
 cy/trefi/deganwy	s15805530 s469ce7a7 s46a917ec s4c0c87c9 s55a29ca0 s649c2147 s65bf6aaa s6c19814d s7c011ba6 s9746a7b1 sb541c3fb sc993072d scb6f97d4
@@ -3428,7 +3437,7 @@ cy/trefi/lampeter	s13966c1d s29461510 s2d77701a s41635930 s4ddd7071 s50ba94fb s5
 cy/trefi/laugharne	p2b7ae6a2 p71890350 pf53f3f02 s114bb8e5 s133e2413 s1e20d483 s1e9e1d13 s358e7d57 s381ad4ec s530ace3b s53b1e5c3 s551f3647 s6a499371 s7eba3de1 sa130c679 sd77b09ee se004ce77 sed19005b sefd905c8 sfae574a0 sfd4231ce
 cy/trefi/llanarthne	s0390e77f s104f0aa5 s21a21642 s2eda7aee s46b7b42d s47f0289a s5f6cb5cf s63d002a7 s6856d920 s7db30ce6 s98706525 saefa6382 sdb03dd8e
 cy/trefi/llanbadarn-fawr	s02803aac s166dc6a6 s6853670e s8d92c440 s9201655c s94e8ab5f saf1b70d1 saf5ea2ea sb81bcdfb sc0d2bffd sc5f15e0d scb1b3371 sf5f554e3 sfbb68cb3
-cy/trefi/llanberis	s09f375e2 s160fcfc6 s3655980d s50005a8f s55e17102 s7eba209f s8e65f0d0 s96a2161e sbb6228e6 sbdb6e322 sc753f689 sd557e02d se152a2d5 sea49b68c sf8b86117
+cy/trefi/llanberis	p10d63bd3 p7eb0442d pbc76065c s03b9b2e5 s09f375e2 s160fcfc6 s3212983c s3655980d s49783523 s4dd01683 s50005a8f s55e17102 s6978e12a s698ed727 s6bcf69f3 s7eba209f s8e65f0d0 s8fe103d9 s96a2161e sabda7cad sbb6228e6 sbdb6e322 sbe77d507 sc753f689 sd557e02d se152a2d5 se9f7da68 sea49b68c sf8b86117
 cy/trefi/llancarfan	s0290783f s13d1a6ee s193616fd s2b1d42ab s2cc88a15 s30d67dbb s4db6923b s57d229e0 s95925439 sa848fee7 sa91c2e77 sbd097951 seb1cd9b9 sf64e98f1 sfdab022c
 cy/trefi/llandaff	s01f77588 s184eabc5 s1c202ee6 s2196ecd6 s4547ee76 s5f96fb0c s69368987 s6a2c5086 s733b705f s746b9381 s77b8a7df s94d5b12c s9bdc38df sb43c8351 sbe48d4a1 scdc9d292 sd8864368 sdbdf8d73 sed4fc22e sf3748b1d sf4febbba sfc90cba8
 cy/trefi/llanddewi-brefi	p143cd2e7 p44b78925 pfe489e50 s0d09f227 s12370676 s13ea5ee2 s1ad245a7 s1d862747 s2642a1d6 s29bfc5de s336d1305 s394e4b86 s407d907c s6396b212 s765fc409 s9ed7d5b8 sa395edde sbd5445a4 sdc516025 sdcff7de5 se05bd5fb sebf9fb1a sf48a5bb7 sf697ed04 sf83da153 sf8dfc90a
@@ -3450,7 +3459,7 @@ cy/trefi/llanfyllin	s02979681 s10d4e8b7 s10eb0998 s1b399a70 s23cdca32 s2cbd9697 
 cy/trefi/llangammarch-wells	p05476586 p29bbb172 p3c7a3607 pff43111f s05d977a9 s18d681ee s1e7da23e s22ba70dc s23ac1feb s24e62e6f s25525426 s32355f8e s403fa0e2 s414fd3b3 s4c011657 s4e39d444 s4efd89a2 s5213f6f9 s52c32ab9 s5460dae8 s5c7508e9 s624f9087 s72fb36af s791e4eb0 s795faef9 s7ddd0bae s827561f8 s8f06e41f s92be591c s97e38aee s9c1ddbca sb1622427 sb8dbae1e sbbb6eaf5 scf597163 se4595283 se8767ebd sf0dcae5c sf171f216 sf3fc3843 sf48d4bc6 sfa71ec85 sfaace7a5
 cy/trefi/llangefni	s2aea19e7 s38fa1c31 s8855d92d s955e55bf sb250b7c0 sbea80ee5 sc2fe9761 se02ec8f2 se8d84b56 sf0d0659d sf5a37e9f
 cy/trefi/llangeitho	p9c53d1e1 pc8052291 pda706053 s1e8d9efc s206a1a82 s2be3a722 s2ce4a06e s35c70723 s4d2abfe4 s55bcbe6d s59181149 s724b614d s7bba9382 s864d17f1 s8b2a436c sa104688b sb5a4c3de sb5cc5cff sbf397169 sd5313b1b sf158f5fc
-cy/trefi/llangernyw	s222b894b s3a39f32b s3cc6bae6 s5d8b018c s9a706d31 scb685750 sed228bfd sf7ceab22
+cy/trefi/llangernyw	p046d92e5 p3f066410 p6f1467e9 s0278156c s027ffaa1 s222b894b s3a39f32b s3cc6bae6 s5d8b018c s5de1d4d2 s743b0445 s8b09dba2 s98add755 s9a706d31 sbcd6d449 scb685750 sed228bfd sf7ceab22
 cy/trefi/llangollen	s074fac58 s29f7fcd4 s2eea3c73 s34dc5cf2 s3ce39d6c s429af97d s454c5afe s4a97e8cc s55d27b32 s76b7d91f s7af38de6 s89fe769a s8fa0cfa4 s933d6e56 s97853b77 s99676b8d sa7b0b1d2 saa9afb7a scdbad94c sd7df1377 sd96573ab sdb821381 sdcad2206 sde5de95a se274ddf4 sebde3e7a
 cy/trefi/llangrannog	p443f0237 p95283083 s0129aa1a s18a12c8d s2a2a607b s346dd1e0 s3f0196e4 s5432772c s64331de8 s8324237a sa54eaf31 sb4d8e91c scb5351e0 scc3aac6a sd100170e sd417feda se027b482 sec3601b2 sece5ac8a sf9b76528
 cy/trefi/llanidloes	s08c39e0e s0e384120 s19bc546e s31a955fe s356ed197 s3ad77be3 s43bee21d s796c64fa s887f43d0 s88d0ae00 s9070df1a sa82c6bfc saa110547 sabd38fe9 sb7ef849e sc93265a9 sd1e5ba68 sdb9b7d2d sdea1e211 se4005ae1
@@ -3459,7 +3468,7 @@ cy/trefi/llanrhaeadr-ym-mochnant	s04a56633 s2408250e s386f23c7 s63ac309e s66fba5
 cy/trefi/llanrwst	s06577ea8 s0e0b1e56 s16835795 s22c079a6 s386f23c7 s39864f1e s40c250cb s4ccd5f29 s6095a471 s63c3d3ef s6bc6445e s76672b62 s8bf3d94d s920b4abd s991b5b22 s9c7e3bf0 sa5c3f10b sc2fa392b sd458cb27 se17c833f sea5a4795 seb8c0251 sebf09646
 cy/trefi/llansanffraid-glan-conwy	p019b6155 s064c0988 s1325c1d1 s17fcabf0 s26804c11 s3de1ff58 s6768b122 s87b77c7c s8edd682a sa85b0542 saf371fa3 sb2938190 sc1bf969e scff269b2 sef536261 sef6cef9d sf676ba0c sfeb4c41e
 cy/trefi/llansteffan	s065f9a7d s2846f362 s47f0289a s50c1a88a s5acfe72b s7118eb62 s7228050c s9f36b64b sac155d16 sb121e9a3 sbd7e8a6c sbda4fe9c
-cy/trefi/llanthony	s0a5a9e57 s76d82df9 s7dbf329a s82ba9fe9 sbaacd801 sd11835a5 sd6c9067d sdd4c0f22 se4a63e4e se9c8604d
+cy/trefi/llanthony	p1e3ddaa7 p8f31bcf7 pb8fe45d8 s0a5a9e57 s305e5a2c s3b1e0c8e s436a5a32 s4ebb816f s76d82df9 s798401e1 s7dbf329a s82ba9fe9 s9d42d8a8 sb21ed684 sbaacd801 sd11835a5 sd6c9067d sdd4c0f22 se4a63e4e se9c8604d
 cy/trefi/llantrisant	s1ba7b1ad s2371808b s40e4cada s427dfaf3 s455d1b40 s515b9699 s54654d7e s58deb798 s5c58b318 s6124299f s670ea55a s6b079a30 s8bf5bd5b s983f4206 s9cf8b824 saa902171 saef928c3 saf33d71c sbedf13b6 sd2f88ab6 se7856b8d seb155665
 cy/trefi/llantwit-major	p2bc12f12 p9965ba2c pc6a648ec s0264549e s03bdc3b9 s06f6f177 s0ec40e4b s16880e87 s23f731da s29d18158 s2bec19de s39b31c4d s3d738b8b s52632567 s58b3f015 s5c3d89fe s5dbf0bef s632fbc4b s7d8791e6 s90d26cc1 s920af829 s9278399e s935ae001 sa78a790b sb849caab sb866712e sdc4e7cc0 se7b387f5
 cy/trefi/llanuwchllyn	p707a778c p8575c808 p9c1905f8 s0501ab84 s051ce498 s09b6d3b0 s09c6ebbf s1c266907 s2a79922b s2b76118b s2df0023c s314d0ea2 s3fea1aa0 s4c16cebd s5189c15e s794a7161 s7cb91165 s80e6651f s83ea0112 s84580286 s89d8f242 s97fdd6f1 sa3c76f4b sa3fe93db sa57780d5 sa5ab087d sb3698aa5 sd24a8c92 sd7dbc341 sdd30e6e3 sddca012d se66127d0 sfba6fa6b
@@ -3494,7 +3503,7 @@ cy/trefi/nelson	p3667625f p684363f1 p9425f427 s01c4d2e0 s1b0f1f06 s38a4f9f0 s3ff
 cy/trefi/nevern	pe3f51bbf s08fcdacd s183bc526 s387f470a s3a705b69 s41814f3f s43e69bb8 s4d2da767 s4e247889 s592e2751 s67c7aa52 s88d568ae s930efb9c s99f30cac sac85e9e4 sb9b9901d sc1067e28 scaff00a7 sd06a8bf5 sde4a8ffd sf236275f sf8d90af7
 cy/trefi/new-quay	p046a8b2b p2f187459 pd17ef253 s001414dd s135398c0 s34c635b7 s390ca553 s3f9c5b67 s41afb866 s4c61b715 s5228b7b0 s56592dd6 s5d642804 s5f21e01e s5fddeb5d s606f723b s6d6fb163 s6e1c29d8 s6e90a1d3 s7d9c5a4b s8c4d2918 s9bdcb331 sab3e06ff sfea214ff
 cy/trefi/newborough	s01cde68d s077cad71 s0eec1c83 s0fddbdc8 s123b6257 s25cf9adb s2a0193ed s2b7f1316 s3276ab96 s394b269c s3f115ee3 s589dd6a4 s5d62bc88 s7133e1f0 s7c5ed67e s7c84de9b s803aa4d6 s81f4ac2d s8be96f30 s9cffcb88 sa8dff87f sbaf43d2f sc4ac2755 sdc26e39a se3edef35 se9f8dbec sf5a37e9f sfc911990
-cy/trefi/newcastle-emlyn	s1e20d453 s2bb6c12f s3dadc63c s3ff85b25 s40543827 s4127b863 s47f0289a s48e79f86 s7f4c8765 s9c7e9067 sa11cdc8e sbfe343ac sc2c93275 sc74d45d1 sfc009892
+cy/trefi/newcastle-emlyn	p2ebb01a6 p418497c8 pae7c7e0c s03980816 s17213971 s1e20d453 s2bb6c12f s3dadc63c s3ff85b25 s40543827 s4127b863 s468f24c1 s47f0289a s48e79f86 s71ccfc61 s7f4c8765 s93089459 s9c7e9067 sa11cdc8e sa414fa4d saf6f52ce sb1ffe823 sbfe343ac sc2c93275 sc74d45d1 sd0aa8716 sf297700b sfa54fce3 sfc009892 sfc86442a
 cy/trefi/newport	p22191d75 p222b3779 pe184673e s099ef4f2 s0ae8a3b1 s0e927524 s243b7b90 s32623090 s3ddeacfc s423e82a6 s5960542b s59f48fec s5ecdbfab s6fbd2a40 s74a58016 s77a9da3a s8a821ddf sdba72617 se5b4b785 se67b5b11 sf123a0f9 sfc77db6c
 cy/trefi/newport-pembrokeshire	pc19e46b4 pe3f51bbf s00a15bb6 s1723a2c8 s1bcf0431 s1d8aa791 s2f7ee12b s3dea2529 s402f9a0e s4e247889 s5742effd s5b7709b1 s64218dde s67c7aa52 s6cdfee82 s7982f1ac s81629021 s8e51ac58 s928d24b7 sa2fecd45 sb5231c2a sbb8ed15c sca75d433 scab80d98
 cy/trefi/newtown	s1140cdfc s2056abab s5421ac83 s5b30e463 s5f1a9dfc s6c16bf1d s70e4d229 sa535d913 sab0055c6 sb879baf5 sc2833690 sd5b53f7b sd74b34df
@@ -3559,7 +3568,7 @@ cy/trefi/trawsfynydd	pc152b8cf s018d92b4 s03dd716f s0c252e51 s1c6661c5 s22003a83
 cy/trefi/tredegar	p3e1c3833 p5894e53c p92fb7424 s180855cf s19cf2920 s321b0024 s335d773f s3cc38f4c s3ced45ac s4a1370fe s526949c1 s5413a937 s7ff9ff1f s9b16145e sb41f3ff1 sc1f996b2 sca5c0a47 scd6aeedf sd5bbbb51 sdf4d5da8 se8b18fd3
 cy/trefi/trefriw	p114c2e55 p2aebe26f p8b63849f s0eb46e68 s11d2db74 s208955fd s3cc6bae6 s3f1ff263 s4a07c168 s4b6902ef s4e9a04d1 s80c1e134 s98987df8 s9a23d545 sac66e994 sbfddaf1f sc1baf1a3 sc4ec3be3 sddfd0179 sdee38507 se3cae1ff se6de8871 sece71a62 sf96f5bda
 cy/trefi/tregaron	s030d74c6 s0f302ec8 s182cf41f s382dcdc7 s4e92194b s6d305fc1 s7813db54 s87781007 s93e3108d sa0fe5820 sab80f59a sdc5258a6
-cy/trefi/tregynon	s21cd72f9 s3112c86b s3f7f5157 s494439d4 s5ee49e6c s628adff6 s87a9da6b s8a23dfd3 sb57d9c7d sd8613a50 sebf330c2 sec77e2fe
+cy/trefi/tregynon	p6bf92024 p83bf90bf pf2766e7d s024a41b2 s063dc027 s21cd72f9 s247e2e60 s3112c86b s3f7f5157 s494439d4 s5ee49e6c s628adff6 s68a868f5 s87a9da6b s8a23dfd3 s92c808b8 sa83248e7 sb3f3ea39 sb57d9c7d scc792b22 sd8613a50 sebf330c2 sec77e2fe
 cy/trefi/trehafod	s19470ee6 s3f128c71 s598e5ace s69ef7bc5 s7534669f s865aec6e s943e240c s98d72a3c sb9479a21 sc8f6115a sd995c4f5 sdc2f447d sdfda7ced se7222eac sfdbe1d55
 cy/trefi/treharris	p7f8ae5c3 pb9343084 pc0431833 s0398be39 s0f208165 s34bc8422 s6c794001 s93ab63f3 s98404887 s9c6bddb4 sa88e1e81 sa9e53a6b sc4035000
 cy/trefi/treherbert	p3f356538 p83ed656f pc75af6f9 s24c22e87 s671d6a58 s789af731 s8d5ff44f s9001f40d sb80076a0 scb4dee4a sd8007796 se698aa44 sf5549fb4
@@ -5022,7 +5031,7 @@ en/people/cynfor	s24411622 s25f59d75 s3f5bf478 s5a7cc92a s751656d3 sd68bbe68
 en/people/cynfran	p5699941e pdd1aaccf s24bc95b4 s2fff49c1 s619b8965 sa11ff3ba sb360a6dd sd5f1ec7f sea3960a7 sf8d54fca sf995e64c sfd541bca
 en/people/cynfyw	s03b1b981 s191e5c53 s231471b5 s45802edc s4e8ae851 s732ac9f8 s7440187b s80a49c5f s891112fd s8a45fcc6 s9aad66c3 sa83a7ff9 sca991a42 se5dc8234 sf19ed697
 en/people/cyngar	p30e4114c p36810bc5 pb445869c s04eb0d54 s2aea19e7 s46a68fa9 s6febf29b s7af7a8d6 s7cd012e8 s8855d92d s9e638e19 s9ee34af0 sabb37cd7 se3ea3e48
-en/people/cyngen	p05d19f1d s126d40d9 s23571487 s34fd5739 s42f5bdb6 s5c451069 s7a536827 s7af38de6 s9dc541e2 sa0383d4c sa7b0b1d2 sb811793a sc7a2a9ef sc8bd975c sc9525a9c scdea9cfc sd8aab670 sd914f3f5 sda623f9c sdb821381 se45c9127 se53e486b sed6dfdea
+en/people/cyngen	p05d19f1d p25a500f3 p8f387c72 pe91daa82 s0735fc88 s126d40d9 s234dc1d4 s23571487 s34fd5739 s42c0cd91 s42f5bdb6 s5c451069 s7a536827 s7af38de6 s8b45976c s9dc541e2 sa0383d4c sa6b33a75 sa7b0b1d2 sb39a6971 sb811793a sbf4b8220 sc7a2a9ef sc8bd975c sc9525a9c scca58068 scdea9cfc sd8aab670 sd914f3f5 sda623f9c sdb821381 se45c9127 se53e486b sed6dfdea
 en/people/cynhafal	p44f2b32e peb56bf8f pfc1f76d0 s11183788 s14104fcc s39efc8ad s45200ba9 s46434e25 s48d850cd s61e14eb8 s6c89e6bf s89893a19 s93b65659 s9c0b87f4 s9e4e3712 s9f557bf1 sadf8711f sd1991599 se24b29c8 se5888a10
 en/people/cynheiddon	s05d2c8dc s5a5b4841 s5ae151c2 s8d9de836 s92fb4075 sade9dc64 sce37e231 sea970b77
 en/people/cynidr	p1b88590f p51f282b6 p9eec3ff8 s04a4430e s2e7404c3 s58242c77 s630d11f5 s6a74318d s6d35ea8b s7d95239c s9bae1e96 sbc23ccac sc2a24d36 sf04c16c2
@@ -5036,8 +5045,8 @@ en/people/cynwyl	s4f752f03 s857b10f8 sa1dead98 sfe5ffc9f
 en/people/cynyr	s0248c8a1 s108a071d s1d8c28ff s267d093e s2ed48e13 s354f3820 s3e91fb4a s46263b29 s67da483e s6a947466 s778303fa s77af6e3d s810a8a7e sae1957b3 scbba422f sf171a39a sf9d220bc
 en/people/cywair	s0226c9c8 s055ac02d s06f71d1f s3f741e84 s5a25d8f8 s5ebe4e84 s98c54b58 sa0eafda5
 en/people/cywryd-gwent	p21836047 p3e05c49c p845fd462 s0babd91d s0be2f42d s4082c688 s41330b47 s4dda32c8 s732cb387 s77872ee7 s7d890d7b s80575dc9 s854d6e67 s904c26c4 s92bcbabc s9dee3be2 sa4cecc84 sc11c79db sd8864368 se30118b5 sfef1a2fe
-en/people/d-a-thomas	p304b30fe s1be9fd89 s3954dccd s46c5a2cb s596f92e0 s60a2833a s64d1ae53 s69e974e0 s87b52d4d s8c51edc6 s9165fcf9 s92faa03d sba5f653c sd207088a sd5cc8983
-en/people/d-j-williams	p68272926 s2e21d9e2 s4217dd18 s590f4ba8 s5914c32d sb1c7b347 sb56677fa sb96f4a10 sbdeac6c7 se87e9814 sf6f01500 sfb7347f9
+en/people/d-a-thomas	p10220155 p304b30fe p534ae836 p551f4dd0 s0e50ea1a s1be9fd89 s3954dccd s42207462 s46c5a2cb s540edfb2 s54a7d713 s596f92e0 s60a2833a s64d1ae53 s69e974e0 s6b7b9b7d s87b52d4d s89499d32 s8c51edc6 s9165fcf9 s92faa03d sba5f653c sc685fe2f scb0bc25c sd207088a sd5cc8983 sf90ecd30
+en/people/d-j-williams	p0f99a6f0 p24e74515 p68272926 p7cba8be0 s08837a72 s1187aa88 s2e21d9e2 s4168c931 s4217dd18 s4ed5b263 s590f4ba8 s5914c32d s71270a31 s7bd7acfe s851de1ac sb1c7b347 sb56677fa sb96f4a10 sbad8bf86 sbdeac6c7 sd43520f1 sd43bd8e8 sd9118679 se7e11005 se87e9814 sf6f01500 sfa68e315 sfb7347f9
 en/people/dafydd-ab-edmwnd	pc0b123a1 s16d2f742 s6798e257 s92898684 s9321e02f s99676b8d scb487778 sd88388b0 sd9da650e se7ffda67
 en/people/dafydd-ab-ifan-ab-einion	pd77597d2 s0f24c679 s1812bb89 s251a5421 s32a05640 s4b50bc84 s4b946c6b s7c944d66 s7ec34a5f sa8294ed1 sb5265a28 sba299831 sc0a5ea8e sd3b956e7 sdfb2cef3 se8ab46a0 sf492982a sf6ccea54
 en/people/dafydd-ab-owain-gwynedd	p85ff7d23 s011b6740 s04037a24 s10fbc6cb s226e1ce9 s300699c1 s330ed51b s3fc6ac0c s432a4384 s450ce244 s4e69d0cc s5d42c46e s6114ac98 s612379a7 s76c6c041 s81789b42 s8c44c325 s96191785 s967fa749 s9a5574a6 s9d52e439 saf5dfbe1 sb7d05be8 sbb673110 sc006bc05 sca5fd1dd sd47239d0 sdaf52332 se8220eb6 sec8562cd
@@ -5045,7 +5054,7 @@ en/people/dafydd-ap-gruffudd	p0f80eaf7 p995225e3 pe0e3a50b pedc63fab s13785aa3 s
 en/people/dafydd-ap-gwilym	p8e791dc2 pbe73c7df pded2e9e5 s15b82b23 s4c239ad6 s532af047 s5d74efeb s98038181 sab666f89 sab80f59a sb2501b10 sc7b92343 sccacfe81 sde15a579 sdf2b8527 sef287e85 sfbb68cb3
 en/people/dafydd-ap-llywelyn	p25b3bf4c p2c485a45 p7503ab36 pe63c4ff7 s080002b4 s0b233db5 s12b1c26d s318aa5a3 s31d02121 s37bc2d4f s41efcad6 s469ce7a7 s4f4c5b3d s5751dea6 s5c2859a2 s649c2147 s65541fe1 s65e0049f s7b90867b s8e934b18 s968e24b8 sa03e3de5 sa16f30ae sa28b9dd0 sa2cfde52 sb7980cd6 sb89cc126 sdce7e272 sde9b7c75 sea5a4795 sf213a7c3
 en/people/dafydd-benfras	p0e5a05dd p416e3ee9 p79c098a0 pebda57bc s0c339622 s318aa5a3 s31d02121 s3b03cf48 s432a4384 s432e672b s5751dea6 s857456d8 s8b4a0c39 sa16f30ae sb89cc126 sd1ca1dac sd389457f sdaf52332 sdf6f12ff se205dcc4 se84b2e5e sebf330c2 see93c233 sf373ec0b
-en/people/dafydd-ddu-eryri	p18b23b29 s2a264fdb s4b00ca81 s5264daac s5ace2da1 s77fcfd0f s7b4059e5 s8e54c47a s9c83fbf3 sde80b4a8 se9130f6f
+en/people/dafydd-ddu-eryri	p18b23b29 p827106ae p9cda4a4b pbe73c7df s156ae4a3 s178b5a2a s2a264fdb s4b00ca81 s5264daac s5ace2da1 s676698ae s6895e899 s77fcfd0f s7b4059e5 s8e54c47a s9c83fbf3 sa82fc2bb sc2147774 sde80b4a8 se9130f6f
 en/people/dafydd-elis-thomas	p7a8f059e s035cad3a s2131dc4c s22c079a6 s2b20a170 s2bd2c0a7 s41867a7a s661bdd04 s6e37414a s7e4e310f s82ab46c4 s9f519808 sa1cf8191 sa372b663 sb0daaaad sbb62c403 sea5a4795 secde11b9
 en/people/dafydd-gam	p3b251bfc p60b68806 p8af9797e pb2e5aeb9 pbd18866e s0a315b3f s21e79222 s363bcda3 s4e00e9c4 s6c596122 s808c0408 s8a0763e6 s8c4da1db s946ac4db sa36d220e sa4e962be sb94072c4 sc31c089e sff6f8782
 en/people/dafydd-iwan	p18fba343 p59955a4e p9cda4a4b s2011239e s533be4e8 s5bc49fb7 s63c15b7b s6b7339c0 s7f384cad s9a5af043 s9dc486c9 sa71f3c6c sabd05755 sbe1d72fa sc2f77c1a sc89d0aa5 scd2e5475 scd3a41be scf712c14 sd2345cdf sd86988e9 sdde6d071 sf4bb23d3 sfb3c654c
@@ -5054,8 +5063,8 @@ en/people/dafydd-nanmor	p9c6e9b5b s0c21a671 s30b1f9f0 s4b946c6b s64526b42 s72fb7
 en/people/dafydd-wigley	pc02b90d2 s041825df s0de8da41 s13372f11 s18611d7c s53b260ab s58489bda s604f3d62 s69335993 s707e380b s8c6671f9 s98eae548 s998188cb sa3d1a06a sbbdffc1c sc3713fe7 sc421e1f6 sd727f6b5 sdc428b65 se24cdc0a sf18dddf1 sf6e4e425
 en/people/dai-rees	p37026d55 p37c78e5c pcc807642 s0c989f31 s12de1325 s1d1e4321 s5b446b0d saf717c00 sca3e9d1c
 en/people/daniel-james-gwyrosydd	pf889727d s1c41c34b s1f030629 s1f0c2a24 s23b8f850 s23fcd604 s2af510b4 s3fc4fcac s48db3975 s4c6ef116 s50dcd038 s54ba279d s70783b35 s78b3106b s82a71c37 s87042f81 s89467de3 s92257a18 sa180a013 sbf8e350f sc361c7e6 sd5555c9a sd63d3834 se6ea1bd9 sf0ce92ee sf52aebef
-en/people/daniel-owen	pad208aee s16cdf4dd s29253a46 s4651d87a s6cfe4dea s83217cce sba712201 se2a9167f
-en/people/daniel-rowland	pd3a95859 s116ffaf6 s2be3a722 s35c70723 s4d2abfe4 s54be7204 s59181149 s77e0f677 s864d17f1 sa36ca9f6 sa815bf72 sb5a4c3de scdae85b4 sd5313b1b sddce6e90
+en/people/daniel-owen	p1e3d6b93 pad208aee pb823fb79 pe34d1231 s16cdf4dd s29253a46 s4651d87a s6cfe4dea s83217cce sba712201 se2a9167f sf983e8e8
+en/people/daniel-rowland	pa9722d8c pd3a95859 pd6fe93e8 pe62285a1 pf467f325 s116ffaf6 s2be3a722 s35c70723 s4ab19e11 s4d2abfe4 s54be7204 s57fd66c6 s59181149 s5a474adb s77e0f677 s864d17f1 sa36ca9f6 sa815bf72 saff5cebd sb5a4c3de scdae85b4 sd5313b1b sddce6e90
 en/people/dannie-abse	p17a5e702 s177dd697 s1ab862d3 s2905649e s29d91bc9 s30740b9c s381e68e8 s3e916d96 s443eb8f7 s6b83f237
 en/people/david-brunt	p972446e5 s1c25ecd6 s61f6bf8c sea10bec8 see3a1c61
 en/people/david-davies-llandinam	p14aaf62b s0ba277e1 s26c97e94 s37308a25 s3a955c6b s77334bf6 s80a0b130 s8569d741 se1bb725d
@@ -6061,6 +6070,7 @@ en/places/ewloe	s0597db82 s3337311e s3462249c s3703e156 s382a187a s40278ef1 s4f7
 en/places/farming-colleges-of-wales	s0a28b2c1 s0bc64ee7 s290a07ff s3daab73f s5028c569 s542f4dd0 s56bc3559 s7b87e3cc s83ed387a s863d59d9 s87bac197 s9b1f9386 sb9e288df sbb6d81e6 sc5689ce6 sea7ca0a8
 en/places/ffestiniog-stwlan	s2b4268c8 s454a8561 s7811145d s7e5a67cd s9e6c075d sad7bd68a sb43d38a0 scfe23042 sfcecc9fb sfda758ff
 en/places/ffridd-faldwyn	s05618734 s0fd5bf86 s2f8bec10 s568ae490 scf9137a8
+en/places/ffyst-samson-and-the-stones-of-pencaer	p037d5892 pf750b30d s016510c0 s07c4b99b s18e5c516 s240ba4c0 s28f8472b s53e1240a s5abe4078 s82a8f305 s90c3588d s915387a3 s9fca85ba sa33dc84f saf9cb42a sb10a7cdf sbe459dd1 sc71c0577 sd2679f34 sd2d73938 se75db61d sed7a5729
 en/places/fishguard	p24e74515 p90065922 s0348af0e s17cc3261 s19d7dd4a s1b491b43 s2df36782 s39273687 s397a315d s47e28000 s4e33c6ec s6de90b77 s70156d08 s72eb71f1 s74464e58 s78f943da s80ffa615 s842e70c9 s85851726 s88d879ee s8b8aae7e s917db4a6 s99ef1727 saa7744e8 sb0416e22 sceee64ef se87e9814 sf3c6be2f
 en/places/flint-castle	p8ebd0c81 s0787d609 s202f65af s35db9c52 s40f5679c s437aeb8b s50625219 s54b89164 s5638c399 s58390e68 s5f49cd3e s6090e6d7 s64501021 s6a147acf s82135e17 s8a94ba6d s90a99b76 s9461e9eb sa66e7e5f safd01a38 sb99f76b2 sbaff2bbc sc6f0bfcb sd051f036 sd1ff013b sd51ecbe4 sdb829a76 se408f1de sec482d07 sf3f958e4 sf5ab8d6b sf7570c7e sf7e37829 sfcf9bfc4
 en/places/foel-drygarn	s0680eac9 s307aa9da s59aeb5d0 s60e607c9 s622c6732 s827c59b9 sc3a1f23e sc9ef5d01
@@ -6322,12 +6332,14 @@ en/places/tombs-of-eifionydd	p441ee172 p7700f259 p9027804f s24b0a8d8 s2f5c4243 s
 en/places/tomenymur	s058fe73c s299427bc s413d49b6 s5c051785 s6aa0a2b5 s6eecf350 s8513f717 s8749f9bd s875a8f48 s881c733a s9f68486c sa3cdc707 saa2aca4b saff585a8 sb0464c2b sbcf1fbb4 scebcb5d1 sd27ee461 sf17d4375
 en/places/tonypandy	p551f4dd0 s079073dd s0a36658b s0bb05cf8 s1031be8a s1f302e23 s1fb6b308 s385c6c5b s394e4641 s46610ea1 s541e91a8 s5f192c48 s67c3755b s7a8cc7c6 s7dcd5f83 s8c51edc6 s954aa460 s9c076df8 s9df05de0 sc111d7cc sc15cc1f0 sd5bfc1b6 sd6b89db6 sd78848b7 sdcf5802b sdf3546d5
 en/places/trawsfynydd	s1a65ce36 s2b4268c8 s52c72dde s56422992 s59229714 s696e7a4d s6eee3886 s82c1c6ef s8749f9bd s952e70c3 sb0464c2b sb6a24acb sbd0137aa sebea8e52 sf53c9eaf sf8a430c7
+en/places/tre-wallter-llwyd-and-the-tombs-of-mathry	p8e6ba8de s1279d700 s2df1ca07 s33b8f22d s4297264e s4fd19324 s6813bba0 s88fbe682 s89fd5355 sb10a7cdf sb58d8162 sb91a27b4 sbe8a29e0 sf8241707
 en/places/tredegar-house	p58d6029d s30a626a0 s335d773f s42c071c6 s4967b772 s5ecdbfab s7f11e2d5 sa7948354 sa9d88752 sac2c3cdf sb84a39aa sbe5129a4 sc3bae153 sd2a0f9d0 sd30c903a se8b18fd3
 en/places/trefeca	pe62285a1 s31edd150 s410b5f70 s5b31162e s5b7cecae s88ce82b3 s8ac2509b sa3aa870b sa6016a52 sa815bf72 sa83dc281 sb786878c sc148054f sd1e8009d sd86fc8a7 sd9398463 sde80b4a8 sf34536d2 sf6ac2b50
 en/places/trefeca-college	s2444319a s2e73fc04 s51c425a2 s76ed66aa s78d3e227 s93eaeefc sa3dc33ca sc3842122 sc4a22def sccfd6d0b sd86fc8a7 sdb2fec36 sdb7fdf6b se8bf12ac sf1e2eaa7 sf5298e67
 en/places/trefflemin	p28fa5461 s05cbbc2d s2d9ff7bd s41097739 s42f9b722 s56e23cd1 s5e84e4cf s77fcfd0f s7a862a40 sdc974597
 en/places/treffynnon	p347606bd s10fa2b29 s298070ee s4b2685aa s4e073045 s4e083662 s4f02119b s541c4a0e s69691fc1 s77af3905 s7f6a9778 s8c4fb655 s9f348bfe sa9f3383d sb1d8ca2e sbe46e8ca sc7dcad8f scc08be05 sda8cadd3
 en/places/trefignath-chambered-tomb	p32c5eabb s1883cbd9 s23118c99 s4c85a34f s6bdd8e93 s81e938c7 s947411af s996a196e s9b07b2c3 sa256e25f saeb41739 sb10a7cdf sb72ea215 se552b250
+en/places/trellyffaint-and-the-cup-marked-stones	p2cb7b794 s126d316e s38d3b1f6 s4cb7e201 s4fd19324 s7d752107 s8859a273 s88fbe682 s8bba2514 saa5de17a sb10a7cdf see182a9b sefd02e6e sff1488f4
 en/places/trerceiri	p3a42c8f2 s01fa12f9 s0f042a1f s2b5f3431 s33733571 s38080396 s4c00c1df s6e345042 s8a70439c sa22660ff safa8023f scaf5e625
 en/places/tretower	p19b343c2 s11605570 s20ab4b8a s23c824de s29808a5d s2fbdf508 s368a26f7 s3749d56f s3ab3990d s3bcf19ac s47cca8ef s4b0dbf4a s6c596122 s855692b5 s9138c354 s92e6ab01 s94e9cab9 s9ba91133 sa38ec109 se1cad391 sf0c29013 sfb0f81a8 sff6f8782
 en/places/trinity-college-carmarthen	s004f9fbe s01fde323 s0a5f096a s1926c3dc s3834a7e6 s56f2100c s701f7da2 s74b9bc72 s7fd0e10e se26a42fe sf59ee3b2 sf81f75b6
@@ -6395,23 +6407,23 @@ en/texts/armes-prydein-fawr	s20bc9d0c s24fd49ef s4a6b1d7d s50077082 s6546149c s7
 en/texts/armes-prydein-fechan	s0797223e s1bb9cf14 s20bc9d0c s50077082 s77ca4478 sc210a713 scd38dd15 sf7044161
 en/texts/asswynaf	s0828ccd2 s0a3c64b8 s138bb080 s174cec7a s1e40f136 s204ba2bb s25b1326b s352969fe s4ea7987c s578571ff s5b341b91 s7c719036 s85c53880 s8a4abb00 sa243c90f sb0198214 sb133d023 sc665a913 se2fcb9ae se6b02fa6 sf1bc68a0 sfb3d7e3e
 en/texts/auguries	p87d52362 pb4f2f433 s04249529 s07da2ef7 s0a32d336 s0d2404c8 s1e7f344a s2e5fb613 s336d1305 s463eb97a s5cb2820c s76c4bb4c s898e2897 s8ac3ea81 sab80f59a scb6895b8 se834b4f4 se85d4d42
-en/texts/awdl-cymryd-crefydd	s432a4384 se84b2e5e
+en/texts/awdl-cymryd-crefydd	s0d7e99c5 s248bd662 s28c865ad s432a4384 s635da9e0 s88b3b32c sa935ea09 sb7980cd6 sdc708ca9 se84a01ed se84b2e5e seb9d8cd9 sf55d47a3
 en/texts/baglawg-byddin	s0ce745db s0d0b08ab s26e254d1 s2b3e0cc0 s4854b352 s5fe49e19 s928c2fa4 sa37d34bc sb1e84309 sd365a7c7 sde234ca8 se8e805ff se9952548 sf93d856d
 en/texts/bardic	s0a2ac4be s0f7bdcdc s0fdf618f s207ea71e s2db1f2a7 s31546b86 s4c048ef3 s548269d6 s5c683a7d s6512ea84 s74a29be7 s7bedf4fc s80e2e8cf s9616f943 s981debad s99803854 saeb6b968 saf2aeb31 sb7fff248 sc0eb4c9b sd0a5b4a9 se5559a1f sf2575c75
 en/texts/bendith-y-wenwas	s138bb080 s1e40f136 s1f792318 s4f19a9d3 s578571ff s5b341b91 s9f6c2cd8 sb9026be1 sbdc8408e sbf338aad sc665a913 sf1eb2a1f
 en/texts/benfras	s18c99ea7 s3ef63542 s56c41dc5 s5acbb2f0 s609c12bf s60ad595d s64be80fe s857456d8 sa2cfde52 sa45e94ff sb89cc126 sc2c81646 sce991c91 sd1ca1dac sd8caf734 sdaf52332 sdc708ca9 se3838aed se433d6d3 se834b4f4 seef08d94
 en/texts/benfras-cynnydd-llywelyn	s432a4384 sb005b0dc sd778093e sdaaf14e3 se84b2e5e
-en/texts/benfras-englynion-angau	s432a4384 sdaaf14e3 se84b2e5e
-en/texts/benfras-gwr-a-wnaeth	s432a4384 s9e9494af sce09595d sd778093e sdaaf14e3 se84b2e5e
-en/texts/benfras-hanbych-well	s432a4384 s9e9494af sd778093e sdaaf14e3 se84b2e5e
+en/texts/benfras-englynion-angau	s18fb8ed5 s28c865ad s2a495916 s3ef63542 s4037c6b3 s432a4384 s4c94d8a6 s56c41dc5 s5acbb2f0 s5ce168fc s84955881 s8bed9a5e s8e54c47a s93979606 s956b2c08 sb70207c7 sb89cc126 sbb310c11 sd1ca1dac sdaaf14e3 se3838aed se834b4f4 se84b2e5e
+en/texts/benfras-gwr-a-wnaeth	s240a8d6b s28c865ad s432a4384 s43af59d7 s4e9a04d1 s84a648d2 s86d63679 s9e9494af sc404a519 sce09595d sd778093e sdaaf14e3 sdaf52332 sdc708ca9 se84b2e5e
+en/texts/benfras-hanbych-well	s28c865ad s2a495916 s432a4384 s4e9a04d1 s86d63679 s9e9494af sc8c8d2e5 sd778093e sdaaf14e3 se84b2e5e sec83c65f sf55d47a3
 en/texts/benfras-mab-duw	s432a4384 s9e9494af sd778093e sdaaf14e3 se84b2e5e
 en/texts/benfras-marwnad-dafydd	p85d0eabc s171e8bf7 s187fa585 s28bba840 s32e967d6 s432a4384 s4c8e1f16 s7aa9d219 s8a1f6687 s8a646f55 sb4f91bc7 scc4a2172 sd778093e sdaaf14e3 sdbcdea17 se3838aed se84b2e5e sfd85bf13 sff3c20d5
 en/texts/benfras-marwnad-gruffudd	s432a4384 sd778093e sdaaf14e3 se84b2e5e
 en/texts/benfras-marwnad-gruffudd-ab-ednyfed	s2838fb73 s432a4384 sdaaf14e3 se84b2e5e
 en/texts/benfras-marwnad-llywelyn	s432a4384 s9e9494af sd778093e sdaaf14e3 se84b2e5e
 en/texts/benfras-marwnad-tri	s432a4384 sd778093e sdaaf14e3 se84b2e5e
-en/texts/benfras-moliant-llywelyn	s432a4384 sb005b0dc sd778093e sdaaf14e3 se84b2e5e
-en/texts/benfras-saesneg	s432a4384 sdaaf14e3 se84b2e5e
+en/texts/benfras-moliant-llywelyn	s16900394 s2a495916 s4037c6b3 s426da175 s432a4384 s4c94d8a6 s549603ec s64be80fe s6e83916a sb005b0dc sc955eb1a sce09595d sd778093e sdaaf14e3 sdaf52332 sdc708ca9 se84b2e5e seef08d94 sf55d47a3
+en/texts/benfras-saesneg	s0d7e99c5 s28c865ad s2b0f6ce8 s318aa5a3 s432a4384 s4bd13282 s549603ec sa45e94ff sbb310c11 sc8c8d2e5 sdaaf14e3 se3838aed se84b2e5e sef524c1b sef621ec5 sf55d47a3 sf6d88664
 en/texts/bid-goch-crib-ceiliog	s26e254d1 s2b3e0cc0 s4854b352 s5fe49e19 s64fda1e1 s928c2fa4 s92bda923 sa37d34bc sb1e84309 sd365a7c7 sde234ca8 se8e805ff se9952548
 en/texts/bidiau	s0a32d336 s0dcf6654 s193ecf9c s4854b352 s4e9a04d1 s5ace2da1 s5b763445 sbf338aad sdfc339a7 se3d81382
 en/texts/bleddyn	s18c99ea7 s2ed7813f s3cbdd93f s4037c6b3 s432a4384 s44500316 s517ce282 s6ec52d05 s8e03b761 s960b2bc7 sa2cfde52 sb89cc126 sbdb6e322 sbf067235 scd2de1ef sd1ca1dac sd6fed7c1 se834b4f4 se84b2e5e
@@ -6780,6 +6792,12 @@ en/texts/preiddeu-annwfn	s0a32d336 s0e3f392c s183cc88d s1d53566f s27d600a6 s401a
 en/texts/prester	s0b216359 s23e70357 s27740984 s6396b212 sebf9fb1a see85de8d sefb39fab sf50c8f6e sfb48ab77
 en/texts/prif-gyfarch-taliesin	s15805530 s557d5e32 s5d687bab s874a65a5 s92bda923 sb3d73d6c scd38dd15 sf7044161
 en/texts/prydydd-moch-arwyrain-llywelyn	pd991de15 s02855960 s1466c8a4 s185a6f95 s187fa585 s347e96d5 s3e11fb16 s40b3b3d7 s432a4384 s81789b42 s8836bb96 s9e9494af sbb673110 scc4a2172 sd778093e se121dc20 se25a76cf se5eb20d7 se84b2e5e
+en/texts/prydydd-moch-arwyrain-rhodri	s05a2e99c s432a4384 s562363d6 sa62f979b sc2020c90 sd778093e sdad57490 se121dc20 se84b2e5e
+en/texts/prydydd-moch-arwyrain-rhodri-2	s432a4384 sd778093e se121dc20 se84b2e5e
+en/texts/prydydd-moch-awdl-rhodri	s08fe1857 s321dcb71 s432a4384 s56dac267 s5f10a0b3 s74a18226 s7576043d s81f99abd s8e54c47a s8f7f4f58 s9a1a3a58 sa6967d69 sb3f50b7c sbcba0dff sc006bc05 scc4a0bb0 scd30b2d8 sd4ed9c8d sd55a9ced sd778093e se121dc20 se2242d7c se84b2e5e sebf330c2 sf43c2221 sf819eb6b
+en/texts/prydydd-moch-bygwth-dafydd	s15f8fa43 s432a4384 s4bfbf02a sa98a8866 sd778093e sdad57490 se121dc20 se1bc11cb se84b2e5e
+en/texts/prydydd-moch-bygwth-gruffudd	s432a4384 sd778093e se121dc20 se84b2e5e
+en/texts/prydydd-moch-canu-bychan	s432a4384 s956e137f s9e9494af sa98a8866 sc0c0737d sd778093e sdad57490 se121dc20 se84b2e5e
 en/texts/prydydd-moch-arwyrain-rhodri	s432a4384 sd778093e se121dc20 se84b2e5e
 en/texts/prydydd-moch-arwyrain-rhodri-2	s321dcb71 s3f15096b s432a4384 s5f10a0b3 s6dcf23ac s74a18226 s83c03252 sb73fc08a sc006bc05 sd55a9ced sd778093e se121dc20 se2242d7c se84b2e5e sebf330c2
 en/texts/prydydd-moch-awdl-rhodri	s08fe1857 s321dcb71 s432a4384 s56dac267 s5f10a0b3 s74a18226 s7576043d s81f99abd s8e54c47a s8f7f4f58 s9a1a3a58 sa6967d69 sb3f50b7c sbcba0dff sc006bc05 scc4a0bb0 scd30b2d8 sd4ed9c8d sd55a9ced sd778093e se121dc20 se2242d7c se84b2e5e sebf330c2 sf43c2221 sf819eb6b
@@ -6794,7 +6812,7 @@ en/texts/prydydd-moch-cyfarch-dafydd	s15f8fa43 s330ed51b s432a4384 s53547bf2 s74
 en/texts/prydydd-moch-englyn-bleddyn	s08fe1857 s117e9156 s360b08f0 s432a4384 s5f10a0b3 s660c59cf s7576043d s81f99abd s8e54c47a s8e5df8c7 s8f7f4f58 s96191785 s9a1a3a58 sa16f30ae sa31fd3d2 sa6967d69 sc95e3eae se121dc20 se2242d7c se84b2e5e sebf330c2 sf43c2221
 en/texts/prydydd-moch-englynion-llywelyn	s432a4384 s43e3a52e s4f20ebc1 s53547bf2 s5cae15db s5f10a0b3 s6b51d6c0 s6dcf23ac s702dc7ee s8e5df8c7 s8e78436f s9e9494af sbfae578d sc95e3eae sc9cf9e92 sd778093e se121dc20 se84b2e5e sf43c2221
 en/texts/prydydd-moch-gruffudd-ap-cynan	s06d5c3d9 s09f96917 s1af8a939 s1ded1a78 s2466e6a8 s432a4384 s660c59cf s6c19814d s8bed9a5e s981debad sa62f979b sa6967d69 sa935ea09 saeb6b968 sb0088fa2 sb0643e93 sd778093e se121dc20 se84b2e5e seceb180b
-en/texts/prydydd-moch-gruffudd-ap-hywel	s432a4384 se121dc20 se84b2e5e
+en/texts/prydydd-moch-gruffudd-ap-hywel	s09b8795c s432a4384 saac398aa sc65c1a17 sd16dcb96 se121dc20 se84b2e5e
 en/texts/prydydd-moch-gruffudd-ap-llywelyn	s32e967d6 s432a4384 s53547bf2 s5cae15db s6995ed23 s821c1f87 s8e54c47a s8f7f4f58 sd778093e se121dc20 se2242d7c se3334de0 se84b2e5e sebf330c2 sedc5a3b0
 en/texts/prydydd-moch-gwenllian	s03001ce5 s0d4eced7 s2a27bdc5 s321c0443 s432a4384 s56ff69cf s6dcf23ac s79d36915 s7be1f30f s8e54c47a saac398aa sac362c2c sd778093e se121dc20 se84b2e5e sf5a025f7
 en/texts/prydydd-moch-haearn-twym	s19590c4a s3e28c06c s432a4384 s53547bf2 s81f99abd s8e54c47a s8f7f4f58 sc65c1a17 sd16dcb96 sd55a9ced se121dc20 se2242d7c se84b2e5e sebf330c2 sedc5a3b0
@@ -6804,8 +6822,8 @@ en/texts/prydydd-moch-llywelyn-elwy	s186fd5a9 s1a754e8c s1af8a939 s215439c4 s3ac
 en/texts/prydydd-moch-llywelyn-lloegr	s069f248c s09f96917 s215439c4 s3ac86a33 s42ae74b1 s432a4384 s4bd13282 s4c048ef3 s4e9a04d1 s4eb1c269 s50e69b71 s5f10a0b3 s8b4e5141 s8e54c47a s981debad s9c18ab7c s9e9494af sa6967d69 sb274cdf7 sc0de8434 sc42f4e5b sc9e0a6c9 sd2d818e6 sd778093e se121dc20 se84b2e5e see93c233 sf43c2221
 en/texts/prydydd-moch-llywelyn-milfyrdd	s24af4b5c s37bc2d4f s432a4384 s5b67fe3f s84d59d3a s95e5927d s96191785 s9e9494af s9fc5ba6e sb2dec550 sc20fd297 sc56d80dd sceaf6137 sd778093e sdaf52332 se121dc20 se834b4f4 se84b2e5e
 en/texts/prydydd-moch-llywelyn-treisfawr	s06974acc s330ed51b s432a4384 s53547bf2 s5cae15db s8143baab s81f99abd s8e54c47a s8e5df8c7 s8e78436f s8f7f4f58 s9e9494af sd778093e se121dc20 se2242d7c se84b2e5e sebf330c2
-en/texts/prydydd-moch-madog-ap-gruffudd	s432a4384 sd778093e se121dc20 se84b2e5e
-en/texts/prydydd-moch-marwnad-gruffudd	s432a4384 sd778093e se121dc20 se84b2e5e
+en/texts/prydydd-moch-madog-ap-gruffudd	s432a4384 s4f4d9e28 s8bcf4ee2 s934e46c0 sa4e1f881 sd778093e se121dc20 se84b2e5e sf64aae0c
+en/texts/prydydd-moch-marwnad-gruffudd	s061a1306 s1448cbc1 s38073b0b s432a4384 s45629a82 s660c59cf sa935ea09 sb0088fa2 sc42f4e5b sd778093e se121dc20 se84b2e5e
 en/texts/prydydd-moch-marwnad-gruffudd-ap-hywel	s06974acc s432a4384 s53547bf2 s81f99abd s8e54c47a s8e5df8c7 s8f7f4f58 saac398aa sc65c1a17 sd16dcb96 sd8fcd61d se121dc20 se2242d7c se84b2e5e sebf330c2
 en/texts/prydydd-moch-marwnad-hywel	s06d5c3d9 s09f96917 s13dcb94c s14f7ebf8 s1b719b39 s4073892d s42ae74b1 s432a4384 s45629a82 s4e9a04d1 s8aee0880 s8b4e5141 s981debad sa62f979b sa6967d69 sa935ea09 sb0088fa2 sb0643e93 sc42f4e5b sd778093e se121dc20 se84b2e5e seceb180b see408010 see93c233 sf43c2221 sf889ad5f
 en/texts/prydydd-moch-marwnad-iorwerth	s06974acc s432a4384 s53547bf2 s5cae15db s81f99abd s821c1f87 s8e54c47a s8e5df8c7 s8e78436f s8f7f4f58 sd16dcb96 sd5fa65a1 se121dc20 se2242d7c se84b2e5e sebf330c2
@@ -6951,7 +6969,7 @@ en/towns/cowbridge	p744a68a6 pb41c0d64 pd0c7e2eb s0274ffa8 s03215941 s263277fd s
 en/towns/criccieth	s096b0a6a s0ec4074e s10bc3b5a s43149f42 s64d1ae53 s65b23732 s6e9883d2 s73aed857 s7f7e78b8 s81de078a s89a791e8 s8ab84458 s8f506a11 s93db97b6 s982b9ba3 s9bb070df sa68b2158 sa9aef5de sd8c8c3eb sde9b7c75 se0469e9a se49852d9 seb7eb475
 en/towns/crickhowell	s0424bce1 s0f9e2727 s1f8e9f91 s32d5d47a s3ab3990d s47cca8ef s7dea1a59 s8716d060 s94e9cab9 sa22660ff sa38ec109 se8c8e7f1
 en/towns/crumlin	s21a4ac0f s27a7bafa s33b60137 s37695d94 s39fbc304 s3d1d0995 s3f283218 s5b4ca38a s76752975 s797ff0ee s7a4ebb18 s7fbadb56 s806ee95e s9e2ab61a sa3fd2653 saad023a3 sacfa4530 sb43ccd18 sb70eef41 se5a8a817 se617364f sf8e4a89e
-en/towns/crymych	s24aa4b4f s30a499d1 s321e79ba s4641091c s49f57c55 s4c1ad182 s53f6503a s56c7bf5e s615eedf6 s65ad3587 s7d2eb4b7 s84d3359c s94bd72cc s97b80740 sa0d8a025 sa14f4e27 sb00a3754 sbffc32c0 sd87dca7e sd9118679 se2434ad8 sed697d1b
+en/towns/crymych	p3ec2327c p7fc861c7 p9c575045 s14edde29 s24aa4b4f s30a499d1 s321e79ba s4641091c s49f57c55 s4b8826f1 s4c1ad182 s53f6503a s56c7bf5e s5ad196e3 s615eedf6 s65ad3587 s7d2eb4b7 s84d3359c s94bd72cc s97b80740 sa0d8a025 sa14f4e27 sb00a3754 sbdc1d748 sbffc32c0 sc3d27ba5 scf57de27 sd87dca7e sd9118679 se2434ad8 se47cd66b sed697d1b sf95f420c
 en/towns/cwmbran	s024a2090 s0287218a s1a3481c3 s1e1522b6 s3cc38f4c s3dbf821a s3ebd3b43 s4e8312d5 s65df9c25 s7be1f30f s8d36f998 s90b33cc2 sbaf3caaf sd676711d se129ddae seae93871 sf0f9d251 sfae2e6cf
 en/towns/cwmgwili	p086f12d3 p72a7010e p7a011b68 pa0fc7c59 pbca0d91c pfa338c7c s05589fbe s18135cbc s2e157061 s2f84e9fa s32ce6ddf s3368e5b5 s3787b221 s3c8d8f06 s47619baa s59cab64b s7b59fd14 s7f0f63b5 sa5386d84 sc1aaf5c8 sc2328884 scda479c6 se4d5073d seaf206eb seb19e0b9 sec9e7192
 en/towns/deganwy	s15805530 s469ce7a7 s46a917ec s4c0c87c9 s55a29ca0 s649c2147 s65bf6aaa s6c19814d s7c011ba6 s9746a7b1 sb541c3fb sc993072d scb6f97d4
@@ -6988,7 +7006,7 @@ en/towns/lampeter	s13966c1d s29461510 s2d77701a s41635930 s4ddd7071 s50ba94fb s5
 en/towns/laugharne	p2b7ae6a2 p71890350 pf53f3f02 s114bb8e5 s133e2413 s1e20d483 s1e9e1d13 s358e7d57 s381ad4ec s530ace3b s53b1e5c3 s551f3647 s6a499371 s7eba3de1 sa130c679 sd77b09ee se004ce77 sed19005b sefd905c8 sfae574a0 sfd4231ce
 en/towns/llanarthne	s0390e77f s104f0aa5 s21a21642 s2eda7aee s46b7b42d s47f0289a s5f6cb5cf s63d002a7 s6856d920 s7db30ce6 s98706525 saefa6382 sdb03dd8e
 en/towns/llanbadarn-fawr	s02803aac s166dc6a6 s6853670e s8d92c440 s9201655c s94e8ab5f saf1b70d1 saf5ea2ea sb81bcdfb sc0d2bffd sc5f15e0d scb1b3371 sf5f554e3 sfbb68cb3
-en/towns/llanberis	s09f375e2 s160fcfc6 s3655980d s50005a8f s55e17102 s7eba209f s8e65f0d0 s96a2161e sbb6228e6 sbdb6e322 sc753f689 sd557e02d se152a2d5 sea49b68c sf8b86117
+en/towns/llanberis	p10d63bd3 p7eb0442d pbc76065c s03b9b2e5 s09f375e2 s160fcfc6 s3212983c s3655980d s49783523 s4dd01683 s50005a8f s55e17102 s6978e12a s698ed727 s6bcf69f3 s7eba209f s8e65f0d0 s8fe103d9 s96a2161e sabda7cad sbb6228e6 sbdb6e322 sbe77d507 sc753f689 sd557e02d se152a2d5 se9f7da68 sea49b68c sf8b86117
 en/towns/llancarfan	s0290783f s13d1a6ee s193616fd s2b1d42ab s2cc88a15 s30d67dbb s4db6923b s57d229e0 s95925439 sa848fee7 sa91c2e77 sbd097951 seb1cd9b9 sf64e98f1 sfdab022c
 en/towns/llandaff	s01f77588 s184eabc5 s1c202ee6 s2196ecd6 s4547ee76 s5f96fb0c s69368987 s6a2c5086 s733b705f s746b9381 s77b8a7df s94d5b12c s9bdc38df sb43c8351 sbe48d4a1 scdc9d292 sd8864368 sdbdf8d73 sed4fc22e sf3748b1d sf4febbba sfc90cba8
 en/towns/llanddewi-brefi	p143cd2e7 p44b78925 pfe489e50 s0d09f227 s12370676 s13ea5ee2 s1ad245a7 s1d862747 s2642a1d6 s29bfc5de s336d1305 s394e4b86 s407d907c s6396b212 s765fc409 s9ed7d5b8 sa395edde sbd5445a4 sdc516025 sdcff7de5 se05bd5fb sebf9fb1a sf48a5bb7 sf697ed04 sf83da153 sf8dfc90a
@@ -7010,7 +7028,7 @@ en/towns/llanfyllin	s02979681 s10d4e8b7 s10eb0998 s1b399a70 s23cdca32 s2cbd9697 
 en/towns/llangammarch-wells	p05476586 p29bbb172 p3c7a3607 pff43111f s05d977a9 s18d681ee s1e7da23e s22ba70dc s23ac1feb s24e62e6f s25525426 s32355f8e s403fa0e2 s414fd3b3 s4c011657 s4e39d444 s4efd89a2 s5213f6f9 s52c32ab9 s5460dae8 s5c7508e9 s624f9087 s72fb36af s791e4eb0 s795faef9 s7ddd0bae s827561f8 s8f06e41f s92be591c s97e38aee s9c1ddbca sb1622427 sb8dbae1e sbbb6eaf5 scf597163 se4595283 se8767ebd sf0dcae5c sf171f216 sf3fc3843 sf48d4bc6 sfa71ec85 sfaace7a5
 en/towns/llangefni	s2aea19e7 s38fa1c31 s8855d92d s955e55bf sb250b7c0 sbea80ee5 sc2fe9761 se02ec8f2 se8d84b56 sf0d0659d sf5a37e9f
 en/towns/llangeitho	p9c53d1e1 pc8052291 pda706053 s1e8d9efc s206a1a82 s2be3a722 s2ce4a06e s35c70723 s4d2abfe4 s55bcbe6d s59181149 s724b614d s7bba9382 s864d17f1 s8b2a436c sa104688b sb5a4c3de sb5cc5cff sbf397169 sd5313b1b sf158f5fc
-en/towns/llangernyw	s222b894b s3a39f32b s3cc6bae6 s5d8b018c s9a706d31 scb685750 sed228bfd sf7ceab22
+en/towns/llangernyw	p046d92e5 p3f066410 p6f1467e9 s0278156c s027ffaa1 s222b894b s3a39f32b s3cc6bae6 s5d8b018c s5de1d4d2 s743b0445 s8b09dba2 s98add755 s9a706d31 sbcd6d449 scb685750 sed228bfd sf7ceab22
 en/towns/llangollen	s074fac58 s29f7fcd4 s2eea3c73 s34dc5cf2 s3ce39d6c s429af97d s454c5afe s4a97e8cc s55d27b32 s76b7d91f s7af38de6 s89fe769a s8fa0cfa4 s933d6e56 s97853b77 s99676b8d sa7b0b1d2 saa9afb7a scdbad94c sd7df1377 sd96573ab sdb821381 sdcad2206 sde5de95a se274ddf4 sebde3e7a
 en/towns/llangrannog	p443f0237 p95283083 s0129aa1a s18a12c8d s2a2a607b s346dd1e0 s3f0196e4 s5432772c s64331de8 s8324237a sa54eaf31 sb4d8e91c scb5351e0 scc3aac6a sd100170e sd417feda se027b482 sec3601b2 sece5ac8a sf9b76528
 en/towns/llanidloes	s08c39e0e s0e384120 s19bc546e s31a955fe s356ed197 s3ad77be3 s43bee21d s796c64fa s887f43d0 s88d0ae00 s9070df1a sa82c6bfc saa110547 sabd38fe9 sb7ef849e sc93265a9 sd1e5ba68 sdb9b7d2d sdea1e211 se4005ae1
@@ -7019,7 +7037,7 @@ en/towns/llanrhaeadr-ym-mochnant	s04a56633 s2408250e s386f23c7 s63ac309e s66fba5
 en/towns/llanrwst	s06577ea8 s0e0b1e56 s16835795 s22c079a6 s386f23c7 s39864f1e s40c250cb s4ccd5f29 s6095a471 s63c3d3ef s6bc6445e s76672b62 s8bf3d94d s920b4abd s991b5b22 s9c7e3bf0 sa5c3f10b sc2fa392b sd458cb27 se17c833f sea5a4795 seb8c0251 sebf09646
 en/towns/llansanffraid-glan-conwy	p019b6155 s064c0988 s1325c1d1 s17fcabf0 s26804c11 s3de1ff58 s6768b122 s87b77c7c s8edd682a sa85b0542 saf371fa3 sb2938190 sc1bf969e scff269b2 sef536261 sef6cef9d sf676ba0c sfeb4c41e
 en/towns/llansteffan	s065f9a7d s2846f362 s47f0289a s50c1a88a s5acfe72b s7118eb62 s7228050c s9f36b64b sac155d16 sb121e9a3 sbd7e8a6c sbda4fe9c
-en/towns/llanthony	s0a5a9e57 s76d82df9 s7dbf329a s82ba9fe9 sbaacd801 sd11835a5 sd6c9067d sdd4c0f22 se4a63e4e se9c8604d
+en/towns/llanthony	p1e3ddaa7 p8f31bcf7 pb8fe45d8 s0a5a9e57 s305e5a2c s3b1e0c8e s436a5a32 s4ebb816f s76d82df9 s798401e1 s7dbf329a s82ba9fe9 s9d42d8a8 sb21ed684 sbaacd801 sd11835a5 sd6c9067d sdd4c0f22 se4a63e4e se9c8604d
 en/towns/llantrisant	s1ba7b1ad s2371808b s40e4cada s427dfaf3 s455d1b40 s515b9699 s54654d7e s58deb798 s5c58b318 s6124299f s670ea55a s6b079a30 s8bf5bd5b s983f4206 s9cf8b824 saa902171 saef928c3 saf33d71c sbedf13b6 sd2f88ab6 se7856b8d seb155665
 en/towns/llantwit-major	p2bc12f12 p9965ba2c pc6a648ec s0264549e s03bdc3b9 s06f6f177 s0ec40e4b s16880e87 s23f731da s29d18158 s2bec19de s39b31c4d s3d738b8b s52632567 s58b3f015 s5c3d89fe s5dbf0bef s632fbc4b s7d8791e6 s90d26cc1 s920af829 s9278399e s935ae001 sa78a790b sb849caab sb866712e sdc4e7cc0 se7b387f5
 en/towns/llanuwchllyn	p707a778c p8575c808 p9c1905f8 s0501ab84 s051ce498 s09b6d3b0 s09c6ebbf s1c266907 s2a79922b s2b76118b s2df0023c s314d0ea2 s3fea1aa0 s4c16cebd s5189c15e s794a7161 s7cb91165 s80e6651f s83ea0112 s84580286 s89d8f242 s97fdd6f1 sa3c76f4b sa3fe93db sa57780d5 sa5ab087d sb3698aa5 sd24a8c92 sd7dbc341 sdd30e6e3 sddca012d se66127d0 sfba6fa6b
@@ -7053,7 +7071,7 @@ en/towns/nelson	p3667625f p684363f1 p9425f427 s01c4d2e0 s1b0f1f06 s38a4f9f0 s3ff
 en/towns/nevern	pe3f51bbf s08fcdacd s183bc526 s387f470a s3a705b69 s41814f3f s43e69bb8 s4d2da767 s4e247889 s592e2751 s67c7aa52 s88d568ae s930efb9c s99f30cac sac85e9e4 sb9b9901d sc1067e28 scaff00a7 sd06a8bf5 sde4a8ffd sf236275f sf8d90af7
 en/towns/new-quay	p046a8b2b p2f187459 pd17ef253 s001414dd s135398c0 s34c635b7 s390ca553 s3f9c5b67 s41afb866 s4c61b715 s5228b7b0 s56592dd6 s5d642804 s5f21e01e s5fddeb5d s606f723b s6d6fb163 s6e1c29d8 s6e90a1d3 s7d9c5a4b s8c4d2918 s9bdcb331 sab3e06ff sfea214ff
 en/towns/newborough	s01cde68d s077cad71 s0eec1c83 s0fddbdc8 s123b6257 s25cf9adb s2a0193ed s2b7f1316 s3276ab96 s394b269c s3f115ee3 s589dd6a4 s5d62bc88 s7133e1f0 s7c5ed67e s7c84de9b s803aa4d6 s81f4ac2d s8be96f30 s9cffcb88 sa8dff87f sbaf43d2f sc4ac2755 sdc26e39a se3edef35 se9f8dbec sf5a37e9f sfc911990
-en/towns/newcastle-emlyn	s1e20d453 s2bb6c12f s3dadc63c s3ff85b25 s40543827 s4127b863 s47f0289a s48e79f86 s7f4c8765 s9c7e9067 sa11cdc8e sbfe343ac sc2c93275 sc74d45d1 sfc009892
+en/towns/newcastle-emlyn	p2ebb01a6 p418497c8 pae7c7e0c s03980816 s17213971 s1e20d453 s2bb6c12f s3dadc63c s3ff85b25 s40543827 s4127b863 s468f24c1 s47f0289a s48e79f86 s71ccfc61 s7f4c8765 s93089459 s9c7e9067 sa11cdc8e sa414fa4d saf6f52ce sb1ffe823 sbfe343ac sc2c93275 sc74d45d1 sd0aa8716 sf297700b sfa54fce3 sfc009892 sfc86442a
 en/towns/newport	p22191d75 p222b3779 pe184673e s099ef4f2 s0ae8a3b1 s0e927524 s243b7b90 s32623090 s3ddeacfc s423e82a6 s5960542b s59f48fec s5ecdbfab s6fbd2a40 s74a58016 s77a9da3a s8a821ddf sdba72617 se5b4b785 se67b5b11 sf123a0f9 sfc77db6c
 en/towns/newport-pembrokeshire	pc19e46b4 pe3f51bbf s00a15bb6 s1723a2c8 s1bcf0431 s1d8aa791 s2f7ee12b s3dea2529 s402f9a0e s4e247889 s5742effd s5b7709b1 s64218dde s67c7aa52 s6cdfee82 s7982f1ac s81629021 s8e51ac58 s928d24b7 sa2fecd45 sb5231c2a sbb8ed15c sca75d433 scab80d98
 en/towns/newtown	s1140cdfc s2056abab s5421ac83 s5b30e463 s5f1a9dfc s6c16bf1d s70e4d229 sa535d913 sab0055c6 sb879baf5 sc2833690 sd5b53f7b sd74b34df
@@ -7119,7 +7137,7 @@ en/towns/trawsfynydd	pc152b8cf s018d92b4 s03dd716f s0c252e51 s1c6661c5 s22003a83
 en/towns/tredegar	p3e1c3833 p5894e53c p92fb7424 s180855cf s19cf2920 s321b0024 s335d773f s3cc38f4c s3ced45ac s4a1370fe s526949c1 s5413a937 s7ff9ff1f s9b16145e sb41f3ff1 sc1f996b2 sca5c0a47 scd6aeedf sd5bbbb51 sdf4d5da8 se8b18fd3
 en/towns/trefriw	p114c2e55 p2aebe26f p8b63849f s0eb46e68 s11d2db74 s208955fd s3cc6bae6 s3f1ff263 s4a07c168 s4b6902ef s4e9a04d1 s80c1e134 s98987df8 s9a23d545 sac66e994 sbfddaf1f sc1baf1a3 sc4ec3be3 sddfd0179 sdee38507 se3cae1ff se6de8871 sece71a62 sf96f5bda
 en/towns/tregaron	s030d74c6 s0f302ec8 s182cf41f s382dcdc7 s4e92194b s6d305fc1 s7813db54 s87781007 s93e3108d sa0fe5820 sab80f59a sdc5258a6
-en/towns/tregynon	s21cd72f9 s3112c86b s3f7f5157 s494439d4 s5ee49e6c s628adff6 s87a9da6b s8a23dfd3 sb57d9c7d sd8613a50 sebf330c2 sec77e2fe
+en/towns/tregynon	p6bf92024 p83bf90bf pf2766e7d s024a41b2 s063dc027 s21cd72f9 s247e2e60 s3112c86b s3f7f5157 s494439d4 s5ee49e6c s628adff6 s68a868f5 s87a9da6b s8a23dfd3 s92c808b8 sa83248e7 sb3f3ea39 sb57d9c7d scc792b22 sd8613a50 sebf330c2 sec77e2fe
 en/towns/trehafod	s19470ee6 s3f128c71 s598e5ace s69ef7bc5 s7534669f s865aec6e s943e240c s98d72a3c sb9479a21 sc8f6115a sd995c4f5 sdc2f447d sdfda7ced se7222eac sfdbe1d55
 en/towns/treharris	p7f8ae5c3 pb9343084 pc0431833 s0398be39 s0f208165 s34bc8422 s6c794001 s93ab63f3 s98404887 s9c6bddb4 sa88e1e81 sa9e53a6b sc4035000
 en/towns/treherbert	p3f356538 p83ed656f pc75af6f9 s24c22e87 s671d6a58 s789af731 s8d5ff44f s9001f40d sb80076a0 scb4dee4a sd8007796 se698aa44 sf5549fb4
