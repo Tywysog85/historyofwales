@@ -4,9 +4,14 @@ name: Build and deploy to Cloudflare Pages
 # the day's anniversaries (first run of the day), share pictures (historyofwales-cards), IndexNow (its own sent-list)
 # and version.txt (SKILLS.md, "Publishing"). The daily 04:15 run was dropped: the PC already covers it, src/quiz_weeks.json
 # runs a year ahead, threads commit src/added.json. Run it by hand ("Run workflow") to put the site up from GitHub
-# if the PC is down, or to put up the quiz Worker after worker/ changes.
+# if the PC is down (untick worker_only), or to put up the quiz and forum Worker after worker/ changes (worker_only, the default).
 on:
   workflow_dispatch:
+    inputs:
+      worker_only:   # the everyday choice after a worker/ or quiz answer change: about a minute, and the site itself is left to the PC
+        description: "Only the quiz leaderboard and forum Worker (leave the website alone)"
+        type: boolean
+        default: true
 
 permissions:
   contents: read
@@ -35,6 +40,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Install Pillow (for the share pictures)
+        if: ${{ !inputs.worker_only }}
         run: pip install pillow
       # The weekly quiz leaderboard (worker/, a Cloudflare Worker on the free plan). It goes up only once the
       # CLOUDFLARE_API_TOKEN secret is set (SKILLS.md, "The weekly quiz and its leaderboard"). Without it, or if this
@@ -81,6 +87,7 @@ jobs:
           echo "acc=$acc" >> "$GITHUB_OUTPUT"
       # The share pictures (cards/) are kept between builds, so only new or changed ones are drawn (see make_cards()).
       - name: Restore the share pictures made last time
+        if: ${{ !inputs.worker_only }}
         uses: actions/cache/restore@v4
         with:
           path: .cache/cards
@@ -88,6 +95,7 @@ jobs:
           restore-keys: share-cards-
       - name: Build site
         id: build
+        if: ${{ !inputs.worker_only }}
         run: python3 build.py
         env:
           LEADERBOARD_URL: ${{ steps.lb.outputs.url }}
@@ -105,7 +113,7 @@ jobs:
       # and writes the weekly quiz a year ahead (src/quiz_weeks.json, a new week each Monday).
       # If a change forgot to commit those files, save them back here so they stay put. Never stops the deploy.
       - name: Save when new items were added
-        if: github.ref == 'refs/heads/main'
+        if: github.ref == 'refs/heads/main' && !inputs.worker_only
         continue-on-error: true
         run: |
           if [ -n "$(git status --porcelain -- src/added.json src/quiz_weeks.json)" ]; then
@@ -120,7 +128,7 @@ jobs:
       # addresses answered.
       - name: Put the site on Cloudflare Pages
         id: cloudflare
-        if: env.CF_TOKEN != '' && github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch'
+        if: env.CF_TOKEN != '' && github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && !inputs.worker_only
         continue-on-error: true
         run: tools/cloudflare_pages.sh main
         env:

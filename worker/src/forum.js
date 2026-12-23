@@ -61,18 +61,28 @@ export class Forum extends DurableObject {
     return { ok: true, waiting: true };
   }
 
-  queue() {
+  /* what waits, and what is on the forum: 40 at a time, newest first, older ones by page (before = the id to start under) or by
+     words in the message, its title or the name (item 28, 23 Dec 2026) */
+  queue(q = "", before = 0) {
+    const like = "%" + q.replace(/[\\%_]/g, (c) => "\\" + c) + "%";
     const wait = this.sql.exec(`SELECT p.id, p.topic, p.cat, p.title, p.name, p.body, p.at, t.title AS on_title FROM p
       LEFT JOIN p t ON t.id = p.topic WHERE p.status = 'wait' ORDER BY p.at`).toArray();
     const live = this.sql.exec(`SELECT p.id, p.topic, p.cat, p.title, p.name, p.body, p.at, t.title AS on_title FROM p
-      LEFT JOIN p t ON t.id = p.topic WHERE p.status = 'ok' ORDER BY p.at DESC LIMIT 40`).toArray();
-    return { wait, live };
+      LEFT JOIN p t ON t.id = p.topic WHERE p.status = 'ok' AND (? = 0 OR p.id < ?)
+      AND (? = '' OR p.body LIKE ? ESCAPE '\\' OR p.title LIKE ? ESCAPE '\\' OR p.name LIKE ? ESCAPE '\\') ORDER BY p.id DESC LIMIT 41`,
+      before, before, q, like, like, like).toArray();
+    const more = live.length > 40;
+    if (more) live.pop();
+    return { wait, live, more, q, before, total: this.sql.exec("SELECT COUNT(*) AS n FROM p WHERE status = 'ok'").one().n };
   }
 
   act(id, act) {
     if (!["ok", "gone"].includes(act)) return { error: "bad" };
+    if (!(id > 0) || !this.sql.exec("SELECT id FROM p WHERE id = ?", id).toArray()[0]) return { error: "missing" };
     this.sql.exec("UPDATE p SET status = ? WHERE id = ?", act, id);
     if (act === "gone") this.sql.exec("UPDATE p SET status = 'gone' WHERE topic = ?", id);   // a topic taken off takes its replies
+    const now = this.sql.exec("SELECT status FROM p WHERE id = ?", id).toArray()[0];   // said to be done only once it is
+    if (!now || now.status !== act) return { error: "failed" };
     return { ok: true };
   }
 }
@@ -122,7 +132,9 @@ export async function forum(req, env, url, h) {
   }
   if (p === "/forum/admin" && req.method === "GET") {
     if (!same(url.searchParams.get("key") || "", env.FORUM_KEY)) return new Response("Not found", { status: 404 });
-    return new Response(adminPage(await stub.queue()), { headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store",
+    const key = url.searchParams.get("key"), q = tidy(url.searchParams.get("q"), 80), before = parseInt(url.searchParams.get("before"), 10);
+    const link = Object.assign((o) => "?" + new URLSearchParams({ key, ...o }), { key });
+    return new Response(adminPage(await stub.queue(q, before > 0 ? before : 0), link), { headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store",
       "X-Robots-Tag": "noindex", "Referrer-Policy": "no-referrer" } });
   }
   if (p === "/forum/admin" && req.method === "POST") {
@@ -135,7 +147,7 @@ export async function forum(req, env, url, h) {
 }
 
 /* Ifan's moderation page: big buttons, plain words, works on a phone. */
-function adminPage(q) {
+function adminPage(q, link) {
   const when = (ms) => new Date(ms).toLocaleString("en-GB", { timeZone: "Europe/London", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
   const card = (m, live) => `<article id="m${m.id}"><p class="k">${esc(m.topic ? "Reply to: " + (m.on_title || "") : "New topic in " + (CATS[m.cat] || ["?"])[0])}</p>
     ${m.title ? `<h3>${esc(m.title)}</h3>` : ""}<p class="w">From <b>${esc(m.name)}</b>, ${when(m.at)}</p><div class="b">${esc(m.body).replace(/\n/g, "<br>")}</div>
@@ -147,22 +159,30 @@ body{font:17px/1.5 system-ui,sans-serif;margin:0;background:#f6f3ec;color:#1d1d1
 h1{font-size:1.6rem;margin:.5rem 0}h2{margin:2rem 0 .6rem;font-size:1.25rem}article{background:#fff;border:1px solid #ddd;border-left:6px solid #c8102e;border-radius:12px;padding:1rem;margin:0 0 1rem}
 .k{margin:0;color:#666;font-size:.9rem}h3{margin:.3rem 0}.w{margin:.2rem 0 .6rem;color:#444}.b{white-space:normal;background:#faf8f3;border-radius:8px;padding:.7rem}
 .btns{display:flex;flex-wrap:wrap;gap:.6rem;margin:.8rem 0 0}button{font:inherit;font-weight:700;min-height:48px;padding:.5rem 1.1rem;border-radius:999px;border:2px solid;cursor:pointer}
-.ok{background:#1e7d32;border-color:#1e7d32;color:#fff}.no{background:#fff;border-color:#b3261e;color:#b3261e}.none{color:#555}.done{opacity:.45}
+.ok{background:#1e7d32;border-color:#1e7d32;color:#fff}.no{background:#fff;border-color:#b3261e;color:#b3261e}.none{color:#555}form{display:flex;flex-wrap:wrap;gap:.6rem;margin:.8rem 0}input[type=search]{font:inherit;flex:1 1 14rem;min-height:48px;padding:.4rem .9rem;border:2px solid #767676;border-radius:999px;box-sizing:border-box}.go{background:#fff;border-color:#1d1d1d;color:#1d1d1d}.err{color:#b3261e;font-weight:700;flex-basis:100%;margin:0}.nav a{display:inline-block;padding:.7rem 0;margin-right:1.4rem;font-weight:700;color:#8a0f1f}.done{opacity:.45}
 </style></head><body><main><h1>Forum messages to check</h1>
 <p>${q.wait.length ? `<b>${q.wait.length}</b> waiting. Read each one, then press <b>Approve</b> to put it on the forum, or <b>Turn it down</b>.` : "Nothing is waiting. Every message has been checked."}</p>
 ${q.wait.map((m) => card(m, false)).join("")}
-<h2>On the forum now (newest 40)</h2><p class="none">If something here should not be on the forum, press "Take it off the forum".</p>
-${q.live.map((m) => card(m, true)).join("") || '<p class="none">Nothing yet.</p>'}
+<h2 id="live">On the forum now (${q.total} in all)</h2><p class="none">If something here should not be on the forum, press "Take it off the forum".</p>
+<form method="get" action="#live"><input type="hidden" name="key" value="${esc(link.key)}"><input type="search" name="q" value="${esc(q.q)}" aria-label="Find a message by its words or a name" placeholder="Words or a name"><button class="go">Find</button></form>
+<p class="none">${q.q ? `Messages with "${esc(q.q)}"${q.before ? ", older ones" : ""}, newest first.` : q.before ? "Older messages, newest first." : "The newest messages."}</p>
+${q.live.map((m) => card(m, true)).join("") || `<p class="none">${q.q ? "No message matches. Try fewer words." : "Nothing here."}</p>`}
+<p class="nav">${q.more ? `<a href="${esc(link(Object.assign({ before: q.live[q.live.length - 1].id }, q.q ? { q: q.q } : {})))}#live">Older messages →</a>` : ""}${q.q || q.before ? `<a href="${esc(link({}))}#live">Back to the newest</a>` : ""}</p>
 </main><script>
 var key = new URLSearchParams(location.search).get("key");
 document.addEventListener("click", function (ev) {
   var b = ev.target.closest("button[data-act]"); if (!b) return;
   b.disabled = true;
   fetch(location.pathname, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ key: key, id: b.dataset.id, act: b.dataset.act }) })
-    .then(function (r) { return r.json(); }).then(function (r) {
-      var a = document.getElementById("m" + b.dataset.id);
+    .then(function (r) { return r.json(); }).catch(function () { return { error: "net" }; }).then(function (r) {
+      var a = document.getElementById("m" + b.dataset.id), old = a.querySelector(".err"); if (old) old.remove();
       if (r.ok) { a.classList.add("done"); a.querySelector(".btns").textContent = b.dataset.act === "ok" ? "✓ Approved. It is on the forum now." : "✗ Taken off. Nobody can see it."; }
-      else { b.disabled = false; alert("That did not work. Try again in a minute."); }
+      else {
+        var p = document.createElement("p"); p.className = "err"; p.setAttribute("role", "alert");
+        p.textContent = r.error === "missing" ? "This message is no longer there. Reload the page to see the newest list." :
+          r.error === "net" ? "That did not go through. Check your connection and press the button again." : "That did not work, and nothing has changed. Press the button again in a minute.";
+        a.querySelector(".btns").prepend(p); b.disabled = false;
+      }
     });
 });
 </script></body></html>`;
