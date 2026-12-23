@@ -2482,7 +2482,7 @@ cy/pobl/celer	2984	22	3	0	1	119	9	1	21	10
 cy/pobl/celynin	4460	20	1	0	1	211	11	1	32	22
 cy/pobl/ceneu	3567	18	0	0	1	160	12	1	16	22
 cy/pobl/cennydd	3165	20	0	0	4	123	16	1	20	12
-cy/pobl/ceredig-ap-gwallog	4583	26	0	0	7	160	47	1	20	18
+cy/pobl/ceredig-ap-gwallog	6925	30	0	0	7	306	50	1	42	34
 cy/pobl/ceri-richards	5683	36	0	0	1	299	17	1	51	27
 cy/pobl/ceridwen	8872	36	0	0	3	391	74	1	44	49
 cy/pobl/cerys-matthews	7791	29	0	0	1	420	28	1	30	66
@@ -2490,7 +2490,7 @@ cy/pobl/cewydd	5603	32	1	0	1	184	18	1	31	17
 cy/pobl/charles-edwards	6934	28	0	0	5	322	20	1	61	25
 cy/pobl/charlotte-church	6356	24	0	0	1	419	25	1	51	49
 cy/pobl/christmas-evans	6249	23	1	0	4	253	17	1	38	26
-cy/pobl/cigfa	4181	35	0	0	5	88	70	1	15	8
+cy/pobl/cigfa	6737	36	0	0	5	244	72	1	33	28
 cy/pobl/ciwa	5897	28	0	0	1	177	12	1	38	11
 cy/pobl/ciwg	3284	17	2	0	1	180	14	1	19	24
 cy/pobl/clara-novello-davies	7630	22	0	0	1	422	18	1	53	53
@@ -2500,8 +2500,8 @@ cy/pobl/cliff-morgan	3564	20	1	0	1	139	16	1	20	16
 cy/pobl/clive-granger	5648	23	0	0	1	294	27	1	38	37
 cy/pobl/clive-sullivan	6043	33	0	0	1	325	17	1	61	27
 cy/pobl/clough-williams-ellis	7453	38	0	0	1	446	19	1	45	63
-cy/pobl/clydno-eidyn	4903	31	0	0	4	144	47	1	15	19
-cy/pobl/clydog	3240	18	1	0	1	104	14	1	20	8
+cy/pobl/clydno-eidyn	7663	34	0	0	4	286	49	1	33	37
+cy/pobl/clydog	7739	23	1	0	1	274	17	1	42	27
 cy/pobl/clydwyn	3159	19	2	0	1	149	11	1	18	18
 cy/pobl/coel-hen	6408	41	0	0	5	212	57	1	30	23
 cy/pobl/colin-jackson	6054	26	0	0	1	352	31	1	57	35
@@ -2519,8 +2519,8 @@ cy/pobl/cybi	8422	34	0	0	5	369	35	1	36	53
 cy/pobl/cydfan-ap-arthur	6066	35	0	0	8	216	73	1	30	23
 cy/pobl/cyfelach	2783	15	3	0	1	91	11	1	14	9
 cy/pobl/cymorth	3231	14	1	0	1	144	9	1	15	19
-cy/pobl/cynan	2671	23	0	0	1	92	15	1	21	4
-cy/pobl/cynan-garwyn	4646	24	0	0	3	176	26	1	22	21
+cy/pobl/cynan	6479	24	0	0	1	275	18	1	47	22
+cy/pobl/cynan-garwyn	7830	25	0	0	3	381	29	1	47	48
 cy/pobl/cynan-meiriadog	7487	34	0	0	7	236	75	1	23	33
 cy/pobl/cynbryd	3517	16	1	0	1	134	10	1	17	16
 cy/pobl/cynddelw	4471	28	0	0	4	116	30	1	19	10
@@ -5996,7 +5996,7 @@ en/people/celer	3222	22	3	0	1	119	9	1	21	10
 en/people/celynin	4745	20	1	0	1	211	11	1	32	22
 en/people/ceneu	3867	18	0	0	1	160	12	1	16	22
 en/people/cennydd	3364	20	0	0	4	123	16	1	20	12
-en/people/ceredig-ap-gwallog	5093	26	0	0	7	160	47	1	20	18
+en/people/ceredig-ap-gwallog	7632	30	0	0	7	306	50	1	42	34
 en/people/ceri-richards	6048	36	0	0	1	299	17	1	51	27
 en/people/ceridwen	9825	36	0	0	3	391	74	1	44	49
 en/people/cerys-matthews	7970	29	0	0	1	420	28	1	30	66
@@ -6004,7 +6004,7 @@ en/people/cewydd	6071	32	1	0	1	184	18	1	31	17
 en/people/charles-edwards	7552	28	0	0	5	322	20	1	61	25
 en/people/charlotte-church	6495	24	0	0	1	419	25	1	51	49
 en/people/christmas-evans	6612	23	1	0	4	253	17	1	38	26
-en/people/cigfa	4518	35	0	0	5	88	70	1	15	8
+en/people/cigfa	7333	36	0	0	5	244	72	1	33	28
 en/people/ciwa	6115	28	0	0	1	177	12	1	38	11
 en/people/ciwg	3647	17	2	0	1	180	14	1	19	24
 en/people/clara-novello-davies	8124	22	0	0	1	422	18	1	53	53
@@ -6014,8 +6014,8 @@ en/people/cliff-morgan	3662	20	1	0	1	139	16	1	20	16
 en/people/clive-granger	6030	23	0	0	1	294	27	1	38	37
 en/people/clive-sullivan	6132	33	0	0	1	325	17	1	61	27
 en/people/clough-williams-ellis	7686	38	0	0	1	446	19	1	45	63
-en/people/clydno-eidyn	5376	31	0	0	4	144	47	1	15	19
-en/people/clydog	3424	18	1	0	1	104	14	1	20	8
+en/people/clydno-eidyn	8499	34	0	0	4	286	49	1	33	37
+en/people/clydog	8356	23	1	0	1	274	17	1	42	27
 en/people/clydwyn	3385	19	2	0	1	149	11	1	18	18
 en/people/coel-hen	6927	41	0	0	5	212	57	1	30	23
 en/people/colin-jackson	6001	26	0	0	1	352	31	1	57	35
@@ -6033,8 +6033,8 @@ en/people/cybi	8713	34	0	0	5	369	35	1	36	53
 en/people/cydfan-ap-arthur	6715	35	0	0	8	216	73	1	30	23
 en/people/cyfelach	3025	15	3	0	1	91	11	1	14	9
 en/people/cymorth	3406	14	1	0	1	144	9	1	15	19
-en/people/cynan	2952	23	0	0	1	92	15	1	21	4
-en/people/cynan-garwyn	5005	24	0	0	3	176	26	1	22	21
+en/people/cynan	7125	24	0	0	1	275	18	1	47	22
+en/people/cynan-garwyn	8472	25	0	0	3	381	29	1	47	48
 en/people/cynan-meiriadog	8033	34	0	0	7	236	75	1	23	33
 en/people/cynbryd	3721	16	1	0	1	134	10	1	17	16
 en/people/cynddelw	5001	28	0	0	4	116	30	1	19	10
