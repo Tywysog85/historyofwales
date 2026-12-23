@@ -4518,3 +4518,13 @@ DC23Z = {"person-cynan.html": "Y bardd o Bwllheli a enillodd dair Coron a Chadai
          "person-cigfa.html": "Cigfa, gwraig Pryderi ac arglwyddes Arberth yn y Mabinogi: y niwl ar Orsedd Arberth, ei hymddiriedaeth ym Manawydan, Lloegr, a’r llygoden ar y crocbren."}
 assert all(len(v) <= 65 for v in list(T23Z.values()) + list(TC23Z.values()))
 T.update(T23Z); TC.update(TC23Z); D.update(D23Z); DC.update(DC23Z)
+
+# 23 Dec 2026 evening, searched-pages batch 15
+T24A = {"person-daniel-owen.html": "Daniel Owen: The Tailor of Mold and the Great Welsh Novelist"}
+TC24A = {}
+D24A = {"person-d-a-thomas.html": "D. A. Thomas, Viscount Rhondda (1856–1918): Aberdare coal owner, MP for Merthyr, builder of the Cambrian Combine and the Food Controller who brought in rationing.",
+        "person-daniel-owen.html": "Daniel Owen (1836–1895), the tailor of Mold and greatest Welsh novelist: the Argoed flood, Rhys Lewis, Enoc Huws, Gwen Tomos and his statue in Mold."}
+DC24A = {"person-d-a-thomas.html": "D. A. Thomas, Is-iarll Rhondda (1856–1918): perchennog glo o Aberdâr, AS Merthyr, adeiladydd y Cambrian Combine a’r Rheolwr Bwyd a ddaeth â dogni.",
+         "person-daniel-owen.html": "Daniel Owen (1836–1895), teiliwr yr Wyddgrug a’r nofelydd Cymraeg mwyaf: gorlif yr Argoed, Rhys Lewis, Enoc Huws, Gwen Tomos a’i gerflun yn yr Wyddgrug."}
+assert all(len(v) <= 65 for v in list(T24A.values()) + list(TC24A.values()))
+T.update(T24A); TC.update(TC24A); D.update(D24A); DC.update(DC24A)
