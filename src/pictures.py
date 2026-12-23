@@ -1811,6 +1811,11 @@ PAGE["person-gareth-thomas-rugby.html"] = "c:Millennium Stadium - Stadiwm y Mile
 PAGE["person-ieuan-evans.html"] = "c:Ieuan Evans (cropped).jpg@50% 20%"
 PAGE["person-neil-jenkins.html"] = "c:Sardis Road - Pontypridd.jpg@50% 40%"
 PAGE["person-arthur-gould.html"] = "c:Arthur 'Monkey' Gould portrait.jpg@50% 20%"
+EXTRA["Cardiff_Arms_Park_(25551339775).jpg"] = ("Jeremy Segrott", "CC BY 2.0", _BY + "2.0",
+    "Cardiff Arms Park, home of Cardiff RFC, the club Jim Sullivan joined at sixteen in 1920",
+    "Parc yr Arfau, cartref Clwb Rygbi Caerdydd, y clwb yr ymunodd Jim Sullivan ag ef yn un ar bymtheg oed yn 1920")
+PAGE["person-jim-sullivan.html"] = "c:Cardiff_Arms_Park_(25551339775).jpg@50% 40%"
+PAGE["person-scott-gibbs.html"] = "c:Millennium Stadium - Stadiwm y Mileniwm (8062048904).jpg@50% 50%"
 PAGE["sport.html"] = "c:Cardiff Bay Rugby Codebreakers - geograph.org.uk - 8355595.jpg@50% 40%"
 PAGE["person-jay-harris.html"] = "g:buil-swansea-guildhall"
 PAGE["person-liam-williams.html"] = "g:place-tonypandy"
