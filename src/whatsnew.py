@@ -9,6 +9,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-12-23", 'Six Poems of Cynddelw Brydydd Mawr', 'Chwe Cherdd gan Gynddelw Brydydd Mawr',
+     'Six more poems of Cynddelw Brydydd Mawr now have their full story: his englynion for the horn of Llywelyn ap Madog, three englynion and the war-band verses for Madog ap Maredudd, his contest with Seisyll Bryffwrch for the chief poet’s chair of Powys, his elegy for Owain Fychan, and his praise of Madog. Three more old poems, among them the Gwarchan of Maelderw, gained an In Brief box and questions.',
+     'Mae gan chwe cherdd arall gan Gynddelw Brydydd Mawr eu stori lawn: ei englynion i gorn Llywelyn ap Madog, tri englyn a chân y teulu i Fadog ap Maredudd, ei ymryson â Seisyll Bryffwrch am gadair pencerdd Powys, ei farwnad i Owain Fychan, a’i foliant i Fadog. Cafodd tair hen gerdd arall, yn eu plith Gwarchan Maelderw, flwch Yn Gryno a chwestiynau.',
+     'text-cynddelw-amryson.html'),
     ("2026-12-23", 'Six More Old Poems: Gwalchmai and Cynddelw', 'Chwe Hen Gerdd Arall: Gwalchmai a Chynddelw',
      'Six more old Welsh poems now have their full story: Gwalchmai’s praise of Madog ap Maredudd of Powys, his Dream, his poems to Dafydd and Rhodri, sons of Owain Gwynedd, his praise of Owain “of the line of Aeneas”, and Cynddelw’s awdl to Owain Fychan of Mechain. Three more poem pages, among them the song to Cadfan of Tywyn, gained an In Brief box and questions.',
      'Mae gan chwe hen gerdd Gymraeg arall eu stori lawn: moliant Gwalchmai i Fadog ap Maredudd o Bowys, ei Freuddwyd, ei gerddi i Ddafydd a Rhodri, meibion Owain Gwynedd, ei foliant i Owain “o hil Eneas”, ac awdl Cynddelw i Owain Fychan o Fechain. Cafodd tair tudalen arall, yn eu plith y gân i Gadfan o Dywyn, flwch Yn Gryno a chwestiynau.',
@@ -4628,6 +4632,7 @@ NEWS.sort(key=lambda n: n[0], reverse=True)
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "2026-12-23|text-cynddelw-amryson.html": ['texts/cynddelw-corn-llywelyn', 'texts/cynddelw-tri-englyn-madog', 'texts/cynddelw-teulu-madog', 'texts/cynddelw-amryson', 'texts/cynddelw-marwnad-owain-fychan', 'texts/cynddelw-arwyrain-madog', 'texts/am-ei-blant', 'texts/gwarchan-maelderw', 'texts/gwawd-lludd-y-mawr'],
     "2026-12-23|text-gwalchmai-arwyrain-madog.html": ['texts/gwalchmai-arwyrain-madog', 'texts/breuddwyd-gwalchmai', 'texts/gwalchmai-dafydd', 'texts/gwalchmai-o-hil-eneas', 'texts/gwalchmai-rhodri', 'texts/cynddelw-awdl-owain-fychan', 'texts/llygad-gwr-bymhawdl', 'texts/llywelyn-fardd-cadfan', 'texts/gwyn-ap-nudd-gwyddno'],
     "2026-12-23|text-meilyr-mynydd-carn.html": ['texts/mochdaw-byd', 'texts/baglawg-byddin', 'texts/mor-yw-gwael-gweled', 'texts/llynges-fon', 'texts/gnawd-gwynt', 'texts/bid-goch-crib-ceiliog', 'texts/gosymddaith-llefoed', 'texts/gwalchmai-o-hil-rhun', 'texts/meilyr-mynydd-carn', 'texts/gwalchmai-o-hil-iago', 'texts/gwalchmai-efa', 'texts/gwalchmai-o-hil-gruffudd'],
     "2026-12-22|text-calan-gaeaf.html": ['texts/meigant', 'texts/ardwyreaf', 'texts/duw-yn-cymorth', 'texts/nac-im-adneirun', 'texts/bendith-y-wenwas', 'texts/deus-ren', 'texts/cyntaf-gair', 'texts/kynaenad-keluit', 'texts/moli-duw', 'texts/brenhin-guirthvin', 'texts/mal-rhod-yn-troi', 'texts/calan-gaeaf'],
