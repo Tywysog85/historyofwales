@@ -394,7 +394,7 @@ window.HCfoldOnPhones = function (els, query) {
   var ids = []; try { ids = JSON.parse(get("hc-news-seen-ids") || "[]"); } catch (e) {}
   if (!Array.isArray(ids)) ids = [];
   var slug = function (h) { return String(h || "").replace(/[?#].*$/, "").replace(/\.html$/, "").replace(/^.*\//, ""); };   /* the same id whether the link reads "x.html", "/x" or "/cy/x" */
-  var nid = function (li) { var a = li.querySelector("a[href]"); return li.getAttribute("data-date") + "|" + slug(a ? a.getAttribute("href") : ""); };
+  var nid = function (li) { var a = li.querySelector("a[href]"); return li.getAttribute("data-date") + "|" + slug(li.getAttribute("data-nid") || (a ? a.getAttribute("href") : "")); };   /* data-nid: the build's own link name, never rewritten, so it matches data-news-id */
   var isNew = function (dt, id) { return dt > seen || (dt === seen && ids.length > 0 && ids.indexOf(id) < 0); };
   var items = d.querySelectorAll(".news-item[data-date]");
   Array.prototype.forEach.call(items, function (li) { if (isNew(li.getAttribute("data-date"), nid(li))) li.classList.add("is-new"); });
