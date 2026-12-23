@@ -405,6 +405,7 @@ LONG["hendrefor-and-the-stones-of-cwm-cadnant"] = _page([
      "## Rhagor i’w Ddarllen"),
     ("-> place-beaumaris.html | Beaumaris Castle",
      "-> place-beaumaris.html | Castell Biwmares"),
+    ("-> place-standing-stones-of-east-anglesey.html | The Standing Stones of Llanddyfnan and Llanddona", "-> place-standing-stones-of-east-anglesey.html | Meini Hirion Llanddyfnan a Llanddona"),
     ("-> town-beaumaris.html | Beaumaris",
      "-> town-beaumaris.html | Biwmares"),
     ("-> town-menai-bridge.html | Menai Bridge",
