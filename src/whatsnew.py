@@ -11,6 +11,18 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-23", "Ivor the Engine and the Top Left-Hand Corner of Wales", "Ivor the Engine: yr Injan Fach o Gymru a Ganai Fas",
+     "A new long read: the fireman who woke the engines, the names out of Under Milk Wood, Idris the dragon and three notes on a bassoon.",
+     "Erthygl hir newydd: y taniwr a ddeffrôi’r injans, yr enwau o Under Milk Wood, Idris y ddraig a thri nodyn ar faswn.",
+     "story-ivor-the-engine-wales.html"),
+    ("2026-12-23", "Nos Galan: The Mountain Ash Race That Ran into the New Year", "Rasys Nos Galan: Aberpennar, Guto a’r Ras Hanner Nos",
+     "A new long read: the boy who knew where Guto Nyth Brân was buried, the teacher who listened, and the torch that comes down from Llanwonno every New Year’s Eve.",
+     "Erthygl hir newydd: y bachgen a wyddai ble’r oedd bedd Guto Nyth Brân, yr athro a wrandawodd, a’r ffagl a ddaw i lawr o Lanwynno bob Nos Galan.",
+     "story-nos-galan-races.html"),
+    ("2026-12-23", "Patricia Wiltshire: The Pollen Detective from Cefn Fforest", "Patricia Wiltshire: Ditectif y Paill o Gefn Fforest",
+     "A new long read: the botanist from a mining village above Blackwood who taught Britain’s police to read pollen, spores and hedges.",
+     "Erthygl hir newydd: y fotanegydd o bentref glofaol uwchlaw Coed-duon a ddysgodd heddlu Prydain i ddarllen paill, sborau a chloddiau.",
+     "story-patricia-wiltshire.html"),
     ("2026-12-23", "Gaer Llwyd, Heston Brake and the Tombs Above the Tawe", "Gaer Llwyd, Heston Brake a Beddrodau uwchben Tawe",
      "More Monuments of Wales: the Gaer Llwyd burial chamber in Gwent, the long barrows of Heston Brake and Thornwell by the Severn, and the great tombs of Carn Llechart and Pen-yr-Alltwen above the Tawe.",
      "Rhagor o Henebion Cymru: siambr gladdu Gaer Llwyd yng Ngwent, hirgrugau Heston Brake a Thornwell ger Hafren, a beddrodau mawr Carn Llechart a Phen-yr-Alltwen uwchben Tawe.",

@@ -1,4 +1,4 @@
-"""Ivor the Engine: a long read (story-ivor-the-engine-wales.html, /en/long-reads/ivor-the-engine-wales, /cy/erthyglau/ivor-yr-injan).
+"""Ivor the Engine: a long read (story-ivor-the-engine-wales.html, /en/long-reads/ivor-the-engine-wales, /cy/erthyglau/ivor-the-engine-cymru).
 For 28 December 2026.
 
 Read for this page (no Wikipedia): the Smallfilms site's own pages (History, People, Films, Books, All Aboard, BBC 2W, 50th anniversary);

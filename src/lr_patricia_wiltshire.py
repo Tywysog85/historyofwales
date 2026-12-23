@@ -124,16 +124,16 @@ P_EN = _own([
 P_CY = _own([
     "Cae mawr iawn oedd hwn yn Swydd Hertford, a hen glawdd o’i amgylch i gyd. Gwyddai’r heddlu ymhle yn y cae hwnnw y cafwyd hyd i gorff. Ni wyddai’r wraig fach a gerddai wrth ochr y clawdd, ac roedd wedi gofyn iddynt beidio â dweud wrthi.[[cbc]]",
     "Ni fu yno erioed yn ei bywyd. Y cwbl a welsai oedd ychydig lwch o gar. Aeth yn ei blaen gan edrych ar y clawdd, ac nid yma yr oedd, nac yma chwaith. Yna safodd. Credai, meddai hi, mai dyma’r lle.[[cbc]]",
-    "A dyna’r lle. Ni synnwyd neb yn fwy na hi ei hun, meddai Patricia Wiltshire.[[cbc]] Yn 1994 oedd hynny, ac roedd dros ei hanner cant. Ar deithiau cerdded gyda’i mam-gu, o gwmpas pentref glofaol uwchlaw’r Coed-duon, y dysgodd ei phlanhigion cyntaf.",
+    "A dyna’r lle. Ni synnwyd neb yn fwy na hi ei hun, meddai Patricia Wiltshire.[[cbc]] Yn 1994 oedd hynny, ac roedd dros ei hanner cant. Ar deithiau cerdded gyda’i mam-gu, o gwmpas pentref glofaol uwchlaw Coed-duon, y dysgodd ei phlanhigion cyntaf.",
     "|| Pwy | Yr Athro Patricia Wiltshire, botanegydd, ecolegydd a phalynolegydd",
-    "|| O ble | Cefn Fforest, ger y Coed-duon, yng Nghwm Sirhywi",
+    "|| O ble | Cefn Fforest, ger Coed-duon, yng Nghwm Sirhywi",
     "|| Enwog am | Dod â phaill, sborau a phlanhigion i mewn i waith yr heddlu",
     "|| Achos cyntaf | Swydd Hertford, 1994",
     "|| Ers hynny | Mwy na 300 o ymchwiliadau, gyda phob heddlu ym Mhrydain",
     "|| Llyfrau | Traces (2019) a The Natural History of Crime",
     "## Vera May",
-    "Pentref glofaol bach oedd Cefn Fforest.[[did,mun]] Saif ar y tir uchel uwchben y Coed-duon, yn yr hen Sir Fynwy, ac mae wedi magu dau bencampwr byd mewn bocsio. Yn y 1940au a’r 1950au gallai plentyn gerdded allan o’r stryd a bod ar y mynydd mewn ychydig funudau, ac ni phoenai neb i ble’r oedd hi wedi mynd.[[ott]]",
-    "-> town-blackwood.html | Y Coed-duon a Chwm Sirhywi",
+    "Pentref glofaol bach oedd Cefn Fforest.[[did,mun]] Saif ar y tir uchel uwchben Coed-duon, yn yr hen Sir Fynwy, ac mae wedi magu dau bencampwr byd mewn bocsio. Yn y 1940au a’r 1950au gallai plentyn gerdded allan o’r stryd a bod ar y mynydd mewn ychydig funudau, ac ni phoenai neb i ble’r oedd hi wedi mynd.[[ott]]",
+    "-> town-blackwood.html | Coed-duon a Chwm Sirhywi",
     "Vera May Tiley oedd enw ei mam-gu. Garddwraig dda oedd hi, yn rhyfela â phob pla a ddôi’n agos at ei llysiau, a ganddi hi y dysgodd Patricia beth sy’n mynd o’i le ar blanhigion a sut i dyfu bwyd. Pan aent am dro, aent yn araf. Dangosai ei mam-gu nyth aderyn iddi, neu bryfyn. Dangosai iddi beth y gellid ei fwyta: dail ifanc y ddraenen wen, a chraf y geifr.[[mun,times]] Gwyddai pa blanhigion oedd yn wenwynig hefyd.[[sur]]",
     "Roedd digon o amser at ddysgu felly, gan nad oedd llawer o ysgol. Pan oedd Patricia yn saith oed llosgwyd hi’n ddrwg mewn damwain yn y gegin, a bu mewn rhwymynnau am ddwy flynedd. Yna daeth niwmonia, y frech goch, y pas a broncitis.[[mun]] Am ddwy o’r blynyddoedd hynny anfonwyd hi at ei mam-gu yn y Rhyl, yn y gobaith y gwnâi awyr y môr les i’w brest.[[sur]]",
     "Yr hyn a gafodd yn lle ysgol oedd set o wyddoniaduron i blant. Darllenodd hwy o glawr i glawr: trydan, Shakespeare, cyfansoddiad America, sut i wau. Maent ganddi o hyd.[[times,sur]]",
@@ -177,14 +177,14 @@ P_CY = _own([
     "Yn 2025, a hithau’n ddwy a phedwar ugain, aeth gohebydd o’r Times i’w gweld gartref yn Surrey. Roedd dau ficrosgop yn y stydi a llyfrau ar bridd a bacteria hyd y nenfwd. Cafodd de ganddi, a bara brith o’i gwaith ei hun. Roedd ei hacen, ysgrifennodd, mor gryf ag erioed.[[times]] Dywedodd nad oes ganddi fwriad rhoi’r gorau iddi.[[sur]]",
     "Cafodd Lauren Laverne hi ar Desert Island Discs, ar BBC Radio 4, a soniodd am y pentref a’r planhigion.[[did]]",
     "Stori Gymreig iawn ydyw, o edrych arni. Dyna’r plentyn galluog a gedwid gartref o’r ysgol â brest wan. Dyna’r fam-gu heb lythrennau ar ôl ei henw a wyddai ddefnydd pob deilen ar y bryn, a’r llyfrau a ddarllenwyd yn ddarnau wrth y tân. Dyna’r ysgol ramadeg, a’r trên i Lundain. Daeth cannoedd allan o’r cymoedd fel hyn a mynd ymlaen i ddysgu ac i iacháu. Aeth un ohonynt ymlaen i edrych ar y ddaear.",
-    "Mae’r ddraenen wen yn dal i ddeilio ar y llethrau uwchlaw’r Coed-duon tua diwedd mis Mawrth, ac mae craf y geifr yn y mannau gwlyb wrth yr afon. Gellir dysgu plentyn i adnabod y ddau mewn un prynhawn. Y cwbl sydd ei angen yw rhywun i gerdded yn araf.",
+    "Mae’r ddraenen wen yn dal i ddeilio ar y llethrau uwchlaw Coed-duon tua diwedd mis Mawrth, ac mae craf y geifr yn y mannau gwlyb wrth yr afon. Gellir dysgu plentyn i adnabod y ddau mewn un prynhawn. Y cwbl sydd ei angen yw rhywun i gerdded yn araf.",
 ])
 
 STORY = dict(id="patricia-wiltshire", era="modern", art="book", mins=11, figs=FIGS, people=[], places=[],
-  links=[("town-blackwood.html", "Blackwood", "Y Coed-duon"), ("town-rhyl.html", "Rhyl", "Y Rhyl")],
+  links=[("town-blackwood.html", "Blackwood", "Coed-duon"), ("town-rhyl.html", "Rhyl", "Y Rhyl")],
   en=TITLE, cy=TITLE_CY,
   sumEn="Patricia Wiltshire learned her plants from her grandmother in the mining village of Cefn Fforest, near Blackwood. In 1994 the police asked her to look at the dust in a car. The story of the Welsh botanist who taught Britain’s detectives to read pollen.",
-  sumCy="Gan ei mam-gu ym mhentref glofaol Cefn Fforest, ger y Coed-duon, y dysgodd Patricia Wiltshire am blanhigion. Yn 1994 gofynnodd yr heddlu iddi edrych ar y llwch mewn car. Hanes y fotanegydd o Gymru a ddysgodd dditectifs Prydain i ddarllen paill.",
+  sumCy="Gan ei mam-gu ym mhentref glofaol Cefn Fforest, ger Coed-duon, y dysgodd Patricia Wiltshire am blanhigion. Yn 1994 gofynnodd yr heddlu iddi edrych ar y llwch mewn car. Hanes y fotanegydd o Gymru a ddysgodd dditectifs Prydain i ddarllen paill.",
   pEn=P_EN, pCy=P_CY)
 
 WIRE = {"patricia-wiltshire": dict(cy_slug="patricia-wiltshire", picture="c:Blackwood from the air.jpg",
