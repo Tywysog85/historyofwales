@@ -115,7 +115,7 @@ ADD["battle:pilckem"] = dict(
         "The ground of Artillery Wood was taken by the Guards Division on that same 31 July 1917, the first day of the Third Ypres offensive. After the war Hedd Wyn was laid to rest there, in Plot II, Row F, Grave 11.[[cite:f19b-cwgc-artillerywood]]",
         "In the same cemetery lies another poet killed by shellfire that day, the Irishman Francis Ledwidge, so that two poets of two small nations rest in the same ground.[[cite:f19b-cwgc-artillerywood]]",
         "## The Shepherd Who Was a Man of Peace",
-        "Hedd Wyn had not gone to war gladly. He was a Christian pacifist and had not enlisted, and only when conscription came in 1916, and the family had to send one son, did he volunteer, to spare his younger brother Robert.[[cite:g52-visitwales-heddwyn]]",
+        "Hedd Wyn had not gone to war gladly. He was a Christian pacifist, and he had not enlisted before conscription came in 1916.[[cite:g52-visitwales-heddwyn]]",
         "In March 1917 he was let home to help with the ploughing at Yr Ysgwrn, and it was then that he began Yr Arwr, the awdl he would post from France. He had begun writing poems at eleven and mastered cynghanedd at twelve, and he had gone on writing after leaving school at fourteen to work on the farm.[[cite:g52-visitwales-heddwyn]]",
         "## Passchendaele",
         "The battle that began on Pilckem Ridge is remembered as Passchendaele, and 31 July was its first day.[[cite:g14-conv-heddwyn]] Other men of Wales who would help to shape its future were caught in it. Lewis Valentine of Llanddulas, serving with the Royal Army Medical Corps, was badly gassed at Passchendaele on 23 October 1917 while he was treating the wounded.[[cite:f20c-dwb-valentine]]",
@@ -130,7 +130,7 @@ ADD["battle:pilckem"] = dict(
         "Cipiwyd tir Artillery Wood gan Adran y Gwarchodlu ar yr un 31 Gorffennaf 1917, diwrnod cyntaf trydedd frwydr Ypres. Wedi’r rhyfel rhoddwyd Hedd Wyn i orffwys yno, yn Llain II, Rhes F, Bedd 11.[[cite:f19b-cwgc-artillerywood]]",
         "Yn yr un fynwent gorwedd bardd arall a laddwyd gan ffrwydron y diwrnod hwnnw, y Gwyddel Francis Ledwidge, fel bod dau fardd o ddwy genedl fechan yn gorffwys yn yr un ddaear.[[cite:f19b-cwgc-artillerywood]]",
         "## Y bugail a oedd yn ŵr heddwch",
-        "Nid yn llawen yr aeth Hedd Wyn i ryfel. Heddychwr Cristnogol ydoedd ac nid oedd wedi ymrestru, a dim ond pan ddaeth gorfodaeth filwrol yn 1916, a’r teulu’n gorfod anfon un mab, y gwirfoddolodd, i arbed ei frawd iau Robert.[[cite:g52-visitwales-heddwyn]]",
+        "Nid yn llawen yr aeth Hedd Wyn i ryfel. Heddychwr Cristnogol ydoedd, ac nid oedd wedi ymrestru cyn i orfodaeth filwrol ddod yn 1916.[[cite:g52-visitwales-heddwyn]]",
         "Ym mis Mawrth 1917 cafodd ddod adref i helpu gyda’r aredig yn Yr Ysgwrn, a dyna pryd y dechreuodd Yr Arwr, yr awdl a anfonai o Ffrainc. Roedd wedi dechrau barddoni yn un ar ddeg oed a meistroli’r gynghanedd yn ddeuddeg, a daliodd ati i farddoni wedi gadael yr ysgol yn bedair ar ddeg i weithio ar y fferm.[[cite:g52-visitwales-heddwyn]]",
         "## Passchendaele",
         "Cofir y frwydr a ddechreuodd ar Gefn Pilckem fel Passchendaele, a 31 Gorffennaf oedd ei diwrnod cyntaf.[[cite:g14-conv-heddwyn]] Cafodd gwŷr eraill o Gymru, a fyddai’n helpu i lunio’i dyfodol, eu dal ynddi. Cafodd Lewis Valentine o Landdulas, a wasanaethai gyda Chorfflu Meddygol y Fyddin, ei nwyo’n ddrwg yn Passchendaele ar 23 Hydref 1917 wrth iddo drin y clwyfedigion.[[cite:f20c-dwb-valentine]]",
@@ -463,7 +463,7 @@ ADD["event:Camlann"] = dict(
 
 ADD["battle:moelydon"] = dict(
     en=[
-        "## The Answer of Snowdon",
+        "## The Answer of Eryri",
         "The archbishop’s own letter book keeps the answers that ended his mission. In his register are the replies of Llywelyn, his council and the men of Snowdon, written in November 1282.[[cite:ct-peckham]]",
         "Peckham’s terms offered Llywelyn an estate in England if he gave up Wales, and the crusade for Dafydd. Llywelyn would not abandon the people his forefathers had protected since ‘the days of Kamber son of Brutus’.[[cite:ct-hurlock]]",
         "## South to the Irfon",

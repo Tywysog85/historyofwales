@@ -1194,7 +1194,7 @@ _c("f23a-cary1-minden", ("Cary and McCance", "Cary a McCance"),
 ADD["battle:minden1759"] = dict(
     en=[
         "## The Fortress Surrenders",
-        "The roses were for the day after as well. On the morning of 2 August the commandant of Minden, M. Dagieu of the "
+        "The fortress of Minden itself was still in French hands. On the morning of 2 August the commandant of Minden, M. Dagieu of the "
         "Régiment d’Aquitaine, offered to surrender the fortress, and at noon Ferdinand took it over, with a great store of "
         "baggage, supplies and stores of every kind.[[cite:f23a-cary1-minden]]",
         "For several days the Hereditary Prince of Brunswick kept up the pursuit, but the French got away without serious "
@@ -1226,7 +1226,7 @@ ADD["battle:minden1759"] = dict(
     ],
     cy=[
         "## Y gaer yn ildio",
-        "Roedd y rhosynnau i’r diwrnod wedyn hefyd. Fore 2 Awst cynigiodd cadlywydd Minden, M. Dagieu o’r Régiment "
+        "Roedd caer Minden ei hun yn nwylo’r Ffrancod o hyd. Fore 2 Awst cynigiodd cadlywydd Minden, M. Dagieu o’r Régiment "
         "d’Aquitaine, ildio’r gaer, ac am hanner dydd cymerodd Ferdinand hi drosodd, gyda storfa fawr o fagiau, cyflenwadau a "
         "nwyddau o bob math.[[cite:f23a-cary1-minden]]",
         "Am rai dyddiau parhaodd Tywysog Etifeddol Brunswick i ymlid, ond dihangodd y Ffrancod heb golled fawr, ac eithrio "
@@ -1245,7 +1245,7 @@ ADD["battle:minden1759"] = dict(
         "## O flaen Wesel",
         "Yr hydref hwnnw aeth y 23ain gyda naw bataliwn Prydeinig arall i warchae Wesel, canolfan byddin Ffrainc ar y Rhein. "
         "Ar nos 15 Hydref gorymdeithiodd y Tywysog Etifeddol i synnu’r llu Ffrengig a ddeuai i achub y dref, a oedd yn "
-        "gwersylla y tu ôl i leiandy Campen ger Rheinberg. Rhoes y saethu rybudd, ac o bump y bore tan hanner dydd ceisiodd "
+        "gwersylla y tu ôl i mynachlog Campen ger Rheinberg. Rhoes y saethu rybudd, ac o bump y bore tan hanner dydd ceisiodd "
         "ei wŷr yn ofer yrru’r Ffrancod o goedwig, nes i’r milwyr traed wario’u holl ffrwydron a chilio.[[cite:f23a-cary1-minden]]",
         "Collodd y 23ain ddau ringyll a phedwar ar bymtheg o ddynion yn farw a mwy na chant wedi’u clwyfo, a chymerwyd yr "
         "Is-gyrnol Pole, a arweiniodd y gatrawd ym Minden, yn garcharor.[[cite:f23a-cary1-minden]]",

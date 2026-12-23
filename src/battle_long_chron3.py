@@ -208,7 +208,7 @@ LONG["brecon1233"] = dict(
         "Brycheiniog was the land the Norman Bernard of Neufmarché entered in the 1080s, between the Black Mountains and the Wye, taking Talgarth, ‘the Welsh capital of the district’.[[cite:bt5-lloyd-brecon]] Rhys ap Tewdwr, the last king of all Deheubarth, fell fighting the Normans near Brecon in 1093; that battle has its own page.[[cite:bt5-brut-1093]]",
         "## Llywelyn in 1233",
         "By 1233 Llywelyn was the leading prince of Wales. He had lost Carmarthen, Cardigan and Montgomery in 1223, gained Builth in 1229 and taken Cardigan again in 1231, and after 1230 he styled himself ‘Prince of Aberffraw and Lord of Snowdon’.[[cite:g05-dwb-llew1]] His great campaign of 1231 has its own page.",
-        "Two years before, he had destroyed the castle of Maes Hyfaidd, Painscastle; in 1233 Richard, the king’s brother, repaired it.[[cite:ch3-brut-1233]] Llywelyn answered in Brycheiniog.",
+        "Two years before, he had destroyed the castle of Maes Hyfaidd, Radnor; in 1233 Richard, the king’s brother, repaired it.[[cite:ch3-brut-1233]] Llywelyn answered in Brycheiniog.",
         "## A month before Brecon",
         "> And he fought against the castle of Aberhodni for a month, with missiles and engines, and in the end desisted, after reducing all the town to ashes. | Brut y Tywysogion, the year 1233, " + AB,
         "The Welsh of the Red Book names the engines: ‘gyt a blifieu a magneleu’, with catapults and mangonels.[[cite:ch3-brut-1233]] This was a proper siege, of the kind the Welsh princes had learned to wage with the same machines as their enemies.",

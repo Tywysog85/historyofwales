@@ -964,7 +964,7 @@ BATTLES += [
    "Ymladdodd y Ffiwsilwyr drwy’r brwydrau caled ar hyd afon Tugela yn Ne Affrica a ddaeth â gwarchae hir Ladysmith i ben.",
    [], "o"),
  B("driefontein1900", "Driefontein", "Driefontein", 1900, "10 March 1900 · away", "10 Mawrth 1900 · dramor", None, "industrial",
-   "The Welch Regiment against the Boers", "Y Gatrawd Gymreig yn erbyn y Boeriaid",
+   "The Welsh Regiment against the Boers", "Y Gatrawd Gymreig yn erbyn y Boeriaid",
    "On the march to Bloemfontein the Welch Regiment led the charge that drove the Boers from their ridge at Driefontein, at heavy cost.",
    "Ar yr orymdaith i Bloemfontein arweiniodd y Gatrawd Gymreig y rhuthr a yrrodd y Boeriaid oddi ar eu crib yn Driefontein, ar gost drom.",
    [], "o"),

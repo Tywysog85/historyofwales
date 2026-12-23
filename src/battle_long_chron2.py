@@ -104,7 +104,7 @@ LONG["ial1157"] = dict(
     en=[
         "In 1157, as Henry II’s great army went home from Gwynedd, Iorwerth Goch ap Maredudd of Powys came back to the castle Owain Gwynedd had built in Iâl and burned it. With that, Powys had its land of Iâl back.[[cite:ch2-brut-1156,pm-madogm-dwb]]",
         "## Iâl",
-        "Iâl, the land of the upper Alun between the Vale of Clwyd and the Dee, was part of Powys, and lay right on its border with Gwynedd.[[cite:pm-madogm-dwb]] In 1149, the Brut says, Owain Gwynedd ‘built a castle in Yale’, and the Dictionary of Welsh Biography tells us he took Tegeingl and Iâl that year.[[cite:ch2-brut-1156,g04-dwb-owaingwynedd]]",
+        "Iâl, the land of the upper Alun between the Vale of Clwyd and the Dee, was part of Powys, and lay right on its border with Gwynedd.[[cite:pm-madogm-dwb]] In 1149, the Brut says, Owain Gwynedd ‘built a castle in Yale’, and the Dictionary of Welsh Biography records that he took Tegeingl and Iâl that year.[[cite:ch2-brut-1156,g04-dwb-owaingwynedd]]",
         "That castle was Tomen y Rhodwydd, at the south end of the Vale of Clwyd. Madog ap Maredudd, the last king of all Powys, felt its threat, and for a time he lost his lands in Iâl.[[cite:pm-madogm-dwb]]",
         "## The brothers of Powys",
         "Madog was the son of Maredudd ap Bleddyn ap Cynfyn, and ruled Powys from 1132. His great concern, above all in 1149 to 1157, was the defence of Powys against Owain Gwynedd.[[cite:pm-madogm-dwb]] In 1149 he and Earl Ranulf of Chester rose against Owain, and their men were beaten at Coleshill.[[cite:ch1-brut-carmarthen]]",

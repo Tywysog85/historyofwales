@@ -103,10 +103,10 @@ LONG["cardigan1145"] = dict(
         "The Normans of the south-west were not finished. The same year, the Brut goes on, Hugh de Mortimer seized Rhys ap Hywel "
         "and put him in prison, and Earl Gilbert, son of Gilbert, came into Dyfed, subdued the country and built the castle of "
         "Carmarthen and another in the land of the son of Uchdryd.[[cite:ch1-brut-cardigan]]",
-        "The answer came quickly, and Hywel was part of it. In 1145 Cadell ap Gruffudd of Deheubarth took the castle of "
+        "The answer came quickly, and Hywel was part of it. In 1146 Cadell ap Gruffudd of Deheubarth took the castle of "
         "Dinweileir, and soon afterwards he and Hywel ab Owain overcame the castle of Carmarthen ‘in a severe struggle’.[[cite:ct-brut-1145]] "
-        "When the French and Flemings came suddenly to win it back, the young Maredudd ap Gruffudd, its keeper, urged his men on "
-        "and drove them off. Then Cadell and his brothers Maredudd and Rhys took Llansteffan, where Maredudd pushed back the "
+        "Then Cadell and his brothers Maredudd and Rhys took Llansteffan. When the French and Flemings came suddenly to win it back, "
+        "the young Maredudd ap Gruffudd, its keeper, urged his men on and pushed back the "
         "scaling ladders so that the attackers fell into the ditch.[[cite:ct-brut-1145]]",
         "The Rhys of that day was the boy who would one day hold Cardigan as his own: Rhys ap Gruffudd, the Lord Rhys, who first "
         "fought under his brother Cadell at the age of thirteen in 1146.[[cite:pm-rhys-dwb]] The Dictionary of Welsh Biography "
@@ -122,7 +122,7 @@ LONG["cardigan1145"] = dict(
         "## Lord of all Ceredigion",
         "For a short while Hywel held the whole country. In 1149 Cadwaladr gave his share of Ceredigion and his new castle at "
         "Llanrhystud to his son Cadfan, and in 1150 Hywel took them, so that he was now lord of the whole province.[[cite:ct-lloyd-1145]] "
-        "In the same year he took the new castle at Llanrhystud by force.[[cite:pm-hywel-dwb]]",
+        "The new castle at Llanrhystud he won by force.[[cite:pm-hywel-dwb]]",
         "But the princes of Deheubarth had long been waiting for their chance. Cadell, Maredudd and Rhys, the sons of Gruffudd "
         "ap Rhys, claimed the ancient lands of their house and took from Hywel all he held south of the Aeron. In 1151 they won "
         "most of the north as well and rebuilt Ystrad Meurig, and two years later the reconquest was complete.[[cite:ct-lloyd-1145]] "
@@ -195,7 +195,7 @@ LONG["cardigan1145"] = dict(
         "Mae Lloyd yn galw rhan Hywel yn swydd o berygl a oedd yn addas iawn i roi ei ddewrder ar brawf.[[cite:ct-lloyd-1138]] Safai "
         "castell Aberteifi yn ei chanol, a bob blwyddyn atgoffai ef nad oedd gwaith 1136 wedi’i orffen eto.",
         "## Hywel y tywysog-fardd",
-        "Roedd Hywel ab Owain Gwynedd yn fab i Owain o Pyfog, Gwyddeles. Bu ganddo ran flaenllaw yng ngafael ei dad ar Geredigion am "
+        "Roedd Hywel ab Owain Gwynedd yn fab i Owain o Byfog, Gwyddeles. Bu ganddo ran flaenllaw yng ngafael ei dad ar Geredigion am "
         "fwy na dwsin o flynyddoedd.[[cite:pm-hywel-dwb]]",
         "Ond fel bardd y mae Cymru’n ei gofio fwyaf. Mae’r Bywgraffiadur yn ei alw’n brif fardd telynegol ei ddydd, yn rhydd o’r "
         "cyfyngiadau a rwymai feirdd proffesiynol y llys. Canodd am gariad ac am harddwch naturiol ei Wynedd ei hun, ac mae wyth o’i "
@@ -232,24 +232,24 @@ LONG["cardigan1145"] = dict(
         "## Y Normaniaid yn dychwelyd i Ddyfed",
         "Nid oedd Normaniaid y de-orllewin wedi gorffen. Yr un flwyddyn, medd y Brut, cipiodd Hugh de Mortimer Rys ap Hywel a’i garcharu, "
         "a daeth yr Iarll Gilbert, fab Gilbert, i Ddyfed, darostwng y wlad a chodi castell Caerfyrddin ac un arall yn nhir mab Uchdryd.[[cite:ch1-brut-cardigan]]",
-        "Daeth yr ateb yn fuan, ac roedd Hywel yn rhan ohono. Yn 1145 cipiodd Cadell ap Gruffudd o Ddeheubarth gastell Dinweileir, ac yn "
-        "fuan wedyn gorchfygodd ef a Hywel ab Owain gastell Caerfyrddin mewn brwydr galed.[[cite:ct-brut-1145]] Pan ddaeth y Ffrancod a’r "
-        "Fflemingiaid yn sydyn i’w ennill yn ôl, anogodd Maredudd ap Gruffudd ifanc, ei geidwad, ei wŷr a’u gyrru ymaith. Yna cipiodd "
-        "Cadell a’i frodyr Maredudd a Rhys Lansteffan, lle gwthiodd Maredudd yr ysgolion yn ôl nes i’r ymosodwyr gwympo i’r ffos.[[cite:ct-brut-1145]]",
+        "Daeth yr ateb yn fuan, ac roedd Hywel yn rhan ohono. Yn 1146 cipiodd Cadell ap Gruffudd o Ddeheubarth gastell Dinweileir, ac yn "
+        "fuan wedyn gorchfygodd ef a Hywel ab Owain gastell Caerfyrddin mewn brwydr galed.[[cite:ct-brut-1145]] Yna cipiodd Cadell a’i "
+        "frodyr Maredudd a Rhys Lansteffan. Pan ddaeth y Ffrancod a’r Fflemingiaid yn sydyn i’w ennill yn ôl, anogodd Maredudd ap Gruffudd ifanc, "
+        "ei geidwad, ei wŷr a gwthio’r ysgolion yn ôl nes i’r ymosodwyr gwympo i’r ffos.[[cite:ct-brut-1145]]",
         "Y Rhys hwnnw oedd y bachgen a fyddai un dydd yn dal Aberteifi’n eiddo iddo’i hun: Rhys ap Gruffudd, yr Arglwydd Rhys, a "
         "ymladdodd gyntaf dan ei frawd Cadell yn dair ar ddeg oed yn 1146.[[cite:pm-rhys-dwb]] Dywed y Bywgraffiadur i Hywel ymuno â "
         "Chadell yn 1146 yn erbyn Normaniaid Gorllewin Cymru, ac iddynt gyda’i gilydd gipio Caerfyrddin, Llansteffan a Chas-wis.[[cite:pm-hywel-dwb]]",
         "## Castell Cynfael",
         "Yn 1147 marchogodd Hywel a Chynan gyda’i gilydd eto, y tro hwn yn y gogledd. Daethant i Feirionnydd yn erbyn eu hewythr "
-        "Cadwaladr, galw allan wŷr y wlad a giliasai i noddfa’r eglwysi, a pharchu noddfa’r eglwysi wrth wneud hynny.[[cite:ch1-brut-cynfael]] "
+        "Cadwaladr, galw allan wŷr y wlad a giliasai i noddfa’r eglwysi, a pharchu’r noddfa honno wrth wneud hynny.[[cite:ch1-brut-cynfael]] "
         "Yna troesant yn erbyn castell Cadwaladr yng Nghynfael.",
         "Ei geidwad oedd Morfran, abad y Tŷ Gwyn, na fynnai dalu gwrogaeth iddynt er bygythion nac er rhoddion, ‘kanys gwell oed gantaw "
         "y uarw yn aduwyn no dwyn y vuched yn dwyllodrus’. Ymosododd y brodyr yn ffyrnig ar y castell a’i ennill drwy drais, a phrin y "
         "dihangodd ei amddiffynwyr gyda chymorth eu cyfeillion.[[cite:ch1-brut-cynfael]]",
         "## Arglwydd Ceredigion gyfan",
         "Am ychydig daliai Hywel y wlad gyfan. Yn 1149 rhoddodd Cadwaladr ei ran o Geredigion a’i gastell newydd yn Llanrhystud i’w fab "
-        "Cadfan, ac yn 1150 cipiodd Hywel hwy, fel ei fod bellach yn arglwydd y dalaith gyfan.[[cite:ct-lloyd-1145]] Yr un flwyddyn "
-        "cymerodd y castell newydd yn Llanrhystud drwy rym.[[cite:pm-hywel-dwb]]",
+        "Cadfan, ac yn 1150 cipiodd Hywel hwy, fel ei fod bellach yn arglwydd y dalaith gyfan.[[cite:ct-lloyd-1145]] Drwy rym yr "
+        "enillodd y castell newydd yn Llanrhystud.[[cite:pm-hywel-dwb]]",
         "Ond bu tywysogion Deheubarth yn disgwyl eu cyfle ers tro. Hawliodd Cadell, Maredudd a Rhys, meibion Gruffudd ap Rhys, hen "
         "diroedd eu tŷ a chymryd oddi ar Hywel y cyfan a ddaliai i’r de o Aeron. Yn 1151 enillasant y rhan fwyaf o’r gogledd hefyd ac "
         "ailgodi Ystrad Meurig, a dwy flynedd wedyn roedd yr adennill yn gyflawn.[[cite:ct-lloyd-1145]] Erbyn 1153 roedd Ceredigion yn "

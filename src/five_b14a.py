@@ -295,7 +295,7 @@ ADD["battle:ial1157"] = dict(
         "oedd y lle; Castell Cefn Du oedd ei enw iddo, a chlywsai iddo berthyn i Owain Glyndŵr, camgymeriad am Owain Gwynedd "
         "yn ddiau. Yn 1693 ymwelodd y Parch. John Lloyd o Ruthun ag ef ac anfon disgrifiad ohono at Edward Lhuyd. Yn "
         "ddiweddarach eto rhannwyd Buddugre rhwng arglwydd y cwmwd a mynaich Glyn y Groes.[[cite:f14a-lloyd2-ial]]",
-        "## Iorwerth Goch",
+        "## Iorwerth, Penteulu Madog",
         "Casglodd Lloyd yr hyn sy’n hysbys am y gŵr a’i llosgodd. Mab Maredudd o Bowys oedd Iorwerth Goch, a dywed y "
         "rhamant Breuddwyd Rhonabwy nad oedd ganddo dir ei hun yn amser ei frawd Madog, ond iddo wasanaethu fel penteulu, "
         "capten gosgordd y llys.[[cite:f14a-lloyd2-1157]]",
@@ -303,7 +303,7 @@ ADD["battle:ial1157"] = dict(
         "ngeiriau’r bardd Gwalchmai, o gopa Pumlumon hyd byrth Caer, ac o oleuadau Bangor uchel ei tho hyd derfyn "
         "Meirionnydd; Bangor Is-coed yw Bangor y gerdd.[[cite:f14a-lloyd2-ial]]",
         "Yn haf 1157 roedd gan Harri II o’i blaid dywysogion Gogledd Cymru a safai yn erbyn Owain: ei frawd Cadwaladr, "
-        "Madog, brawd Madog, Iorwerth Goch, a Hywel o Arwystli. Wedi i’r brenin fynd adref, trawodd Iorwerth y castell a "
+        "Madog, Iorwerth Goch, brawd Madog, a Hywel o Arwystli. Wedi i’r brenin fynd adref, trawodd Iorwerth y castell a "
         "godwyd yn 1149 yn arwydd o oruchafiaeth Gwynedd, a chyda hynny collodd Owain yr hyn a enillasai’n ddiweddar rhwng "
         "Clwyd a Dyfrdwy.[[cite:f14a-lloyd2-1157]]",
         "## Y cymylau’n cilio",
