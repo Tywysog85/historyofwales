@@ -66,6 +66,8 @@ for _m in FILES:
 import five as _five  # noqa: E402
 _five.append(LONG, "battle", "src/battle_long_*.py")
 _five.weave(LONG, "battle", "src/battle_long_*.py")  # pages rewoven into one story (src/woven_*.py)
+import woven_sd11b as _wsd11b  # noqa: E402  Helmand 2009 pictures in the text (five.weave carries no figs)
+LONG["helmand2009"]["figs"] = dict(LONG["helmand2009"].get("figs") or {}, **_wsd11b.FIGS)
 
 
 def check(by_id):

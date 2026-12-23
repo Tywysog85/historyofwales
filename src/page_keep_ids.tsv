@@ -45,7 +45,7 @@ cy/brwydrau/brunanburh	s1890b90f s4313c01c s63b3b137 s809d25d2 s831832d8 s9818d8
 cy/brwydrau/bryn-derwin	s080002b4 s18c99ea7 s2aa86ac1 s2ed7813f s31d02121 s339206fc s37bc2d4f s4d924001 s50005a8f s50f901d0 s5751dea6 s5c2859a2 s64be80fe s675d80d9 s6ec52d05 s7bbbd904 s857456d8 s8b4a0c39 s922c2547 s93a02270 sbda35a98 sbdb6e322 sce991c91 se01e7d55 sf373ec0b
 cy/brwydrau/bryn-glas-pilleth	p3a01041c s120a50da s1602ff1e s165a823a s201cb57e s2348ef42 s4508af72 s8af373e3 s8bd52e20 s909fa6b3 s913a08c5 sca8e957e scae2f181 sdb653b49 sdb86c6dd sdcad2206 sed14f20b sf94557a4
 cy/brwydrau/bryn-onnen	p1ee61c3c p2d6ff52e s11d817f8 s1da4b50e s26a80011 s2760cac4 s393010a8 s3ef157f9 s42f5bdb6 s6becfe33 s79a4f160 s88fdce5a s8a577306 s8d1f0aa1 s90a04ba4 s967a4fb8 sa0383d4c sab321daa sc222c970 sc5d0581a sd161c7ab se162da5a see50ac16
-cy/brwydrau/builth-taken	p29bbb172 s0a8881d1 s16aa7427 s1fded5a4 s32232f92 s37bc2d4f s3b03cf48 s655118ef s657088b6 s80b2ca9b s97e38aee sa2790072 sa903bb8e sae73b973 sbf067235 sc180e8d1 scbf30a9f sce945b58 sd616327d sf373ec0b
+cy/brwydrau/builth-taken	p29bbb172 p79429d87 s0a8881d1 s16aa7427 s1fded5a4 s32232f92 s32947527 s37bc2d4f s3b03cf48 s655118ef s657088b6 s6f7bdd58 s80b2ca9b s97e38aee sa2790072 sa903bb8e sae73b973 sbf067235 sc180e8d1 scbf30a9f sce945b58 sd616327d sf17ff224 sf373ec0b
 cy/brwydrau/bunker-hill	s629f2ce3 s6587642a s8a2a9547 sbf2807b8
 cy/brwydrau/buttington	s1296edf6 s531fd75e s5cbafd13 s738ba968 sdef531eb sef9d62f0
 cy/brwydrau/cadwallons-last-battle	s1faa754a s3ec9d93d s4ef13e18 s822b7fb9 sf42dcced
@@ -137,7 +137,7 @@ cy/brwydrau/harlech-the-last-castle	s057ca2a1 s1f73fc8a s2e5139b7 s3b2093c7 s4d1
 cy/brwydrau/harolds-war-on-gruffudd-ap-llywelyn	s0b1ec70d s18218a9b s1ad7efbc s1d717fd3 s25a53d9a s27cfc3aa s3a3eebda s52324c64 s5c960e79 s6bfd0b7d s6f3574f9 s73c3b8de s77dc633a s7ab6dbc9 s84ab794e s93d6de6b s9608c539 s9bae1e96 sc7da2db5 scbf2050a scda9048b sdd44c25b se3e4f8cf sfb517954
 cy/brwydrau/hawarden	p376b8b43 p8ef80322 s0529f68c s0787d609 s30f4fd9a s35db9c52 s40f5679c s50625219 s54b89164 s5638c399 s57182b06 s5751dea6 s64501021 s6e0c7eec s90a99b76 sbaff2bbc sbdb6e322 sc0db03ee sc6537837 scdf9b7b9 sd1ff013b sdb829a76 sf7570c7e sfccb22f4
 cy/brwydrau/hehil-garth-maelog-and-pencon	s35dc355c s4ebd7bdb s6accc6e3 s6fe31e3f s9d3f6a94 se2b005f1
-cy/brwydrau/helmand	s4213bbd0 s594047aa s5ba7aa7e s9733c2f3 sa0a67f1f saa9a0f09 sc67e57fc
+cy/brwydrau/helmand	p8084011f p8310d25a s006ef7ca s17eda211 s1b312985 s29a2fbbf s4213bbd0 s451f16f5 s594047aa s5ba7aa7e s63a4417a s641f796c s8b966f5f s9733c2f3 sa0a67f1f saa9a0f09 sc67e57fc
 cy/brwydrau/henry-i-invades-gwynedd-and-powys	s1fc3a86d s4e41e720 s5bc79e01 s7d8d3988 s805ed169 se3fd909e sf8904b31
 cy/brwydrau/hereford	s16358030 s3ef157f9 s41e9b99a s51a7a565 s9d4b2d89 sb4555aca scca58068 sd8e3c5db se10caafc
 cy/brwydrau/hereford-1055	s0b1ec70d s18218a9b s25a53d9a s27cfc3aa s39420e6d s3a3eebda s73c3b8de s7ab6dbc9 s998cb4e6 s9bae1e96 sabed236a sc4ba5b82 sfb517954
@@ -253,7 +253,7 @@ cy/brwydrau/the-fall-of-cynwrig-ap-rhiwallon	s4168186f s4e4c8a98 s6f587d27 s922c
 cy/brwydrau/the-fall-of-degannwy	p019b6155 s0ac4cd39 s240a0e2f s3314ad3e s34fd5739 s412ade63 s42f5bdb6 s469ce7a7 s649c2147 s6f7bb80e s7a536827 s7ee0b375 s8d1f0aa1 s9dc541e2 sbdf859b4 scb6f97d4 sd8e3c5db sd914f3f5 sdef531eb se53e486b
 cy/brwydrau/the-fall-of-idwal-foel	s05870734 s1403710a s1890b90f s35943a57 s4313c01c s831832d8 sa9739bee sb65eb645 sba94025a sc885989e se6c2a8ef sf4fd7098 sfb75cbde
 cy/brwydrau/the-fall-of-meurig-of-gwent	s0233077f s06f11e4b s0ac4cd39 s3b9a082b s42f5bdb6 s6287efaa s8d1f0aa1 sc222c970 se68c2e26 seee3a1ed sf1d3dcfc sfc5ef9e4
-cy/brwydrau/the-fall-of-rhodri-mawr	s0233077f s0afa7c7d s153f55da s234dc1d4 s36c04569 s42f5bdb6 s5cbafd13 s8d1f0aa1 sa0383d4c sa27331ad saaa1d066 sd5204692 sdc3ef895 sdef531eb se162da5a see50ac16 sf1dd3ae5 sfdabf501
+cy/brwydrau/the-fall-of-rhodri-mawr	p0bb34ad5 p1ee61c3c p2d6ff52e p4595585f s0233077f s08bde372 s0afa7c7d s12f352db s153f55da s234dc1d4 s36c04569 s42f5bdb6 s5cbafd13 s65fe7f31 s7ff5283c s8d1f0aa1 sa0383d4c sa27331ad sa5630fbd saaa1d066 sb3ba924b sd45b8bca sd5204692 sdc3ef895 sdef531eb se150f33f se162da5a seabb40a2 see50ac16 sf1dd3ae5 sfdabf501
 cy/brwydrau/the-first-norman-raids	s116986b5 s18ace9d4 s275f9776 s324350c9 s33eb1b8d s37dc45c8 s65300b40 s937960a0 sa4fc150e sb4407fbc sb82bbcba sc2500993 scb8bc481 sd0c22ba2 sdf98ee56 se3a7911e se70112cd se927e7c5 seb8e87b6 sef38e86e sf72a1f08
 cy/brwydrau/the-flemings-take-rhos	s0126d5a7 s020377d1 s1b39fcc6 s4479632a s471f5a2e s47467381 s4b973c50 s536aca59 s593f7197 s7b96eb65 s7dbf329a s8c6ff5f3 s978a86e5 sa335d425 sb2675301 sbce99f21 sbffec509 sc3fd66ba sd4e0678f seb9f4efc sf0e0463a sf55e5c6f sf8904b31
 cy/brwydrau/the-four-battles-of-the-dubglas	s00df15a0 s07d0027a s0a81523a s16e1f17c s2d01eb02 s3ea1e4ac s62366040 s6f5e5553 s8ab2241b s8e375a98 sd7e468a2 sdc2ff571 se5658cf9 sf45d2f3c sfb30b2bc
@@ -2650,7 +2650,7 @@ cy/pobl/sion-dafydd-rhys	p76681ca6 s135327a2 s2703be92 s41e41633 s5dd72b91 s7fc3
 cy/pobl/sir-john-owen	p0145b5a0 s0982c8b2 s3b2093c7 s6dc34ba7 s9734a001 sa2b7d21c sb44999d4 sc2fd615e sf2ef271e
 cy/pobl/sir-john-williams	p0f99a6f0 p68192c96 p9288b651 s07da2ef7 s0a3c64b8 s147b5b4f s1ef18542 s284a2dd8 s2d54c38e s30c24966 s387167c1 s465c5459 s53f35c38 s578571ff s5d4f8925 s66282ff6 s8820a807 sa0c71c57 sa42d4f2c sad366828 sbf338aad sc24035ff sc665a913 scdf8c0b2 sdb89e7f6 sfc141eb1
 cy/pobl/siwan	p85d0eabc s09d9da08 s14d4d383 s24669eb7 s2ef285b7 s318aa5a3 s37bc2d4f s3c3571fd s4f4c5b3d s603c3606 s65541fe1 s7ae1e124 s7c9cb451 sa0782358 saf0e6ac2 sb349ece3 sd18c6ca1 se74fccf9
-cy/pobl/sons-of-iaen	p1e76385e p79c098a0 p8763df95 s0a125d05 s94a7a53a sb88895d3 sc5294758 se1cff817
+cy/pobl/sons-of-iaen	p1e76385e p79c098a0 p8763df95 s0695740f s0a125d05 s1f107c57 s2966af34 s463eb97a s8f9f3253 s94a7a53a s9a6ed96b sb88895d3 sc5294758 se1cff817 sf58dc438
 cy/pobl/sophie-ingle	p21ba2a2b p5d597dcc p7f111f68 s11240cd5 s1f3399a1 s1f931de8 s22ed4582 s2ae08c20 s32278240 s385e5dca s39166352 s4092d62f s4d03ebc1 s5cb9b982 s5d2307af s61d05eea s725130b4 s76209ea1 s82fd7c97 s8b523cbf s8e6f3797 s98e49c8e s9cbde057 sac009362 sb849e7b3 sc371ee60 sc585736c sc652060c sc7e7fc92 scaa03f72 scdf100df
 cy/pobl/spencer-davis	p03c91b86 p10247767 pba155cff pdd2e64e0 s00fd658f s0a6e7147 s1ef19143 s4181822e s6076066c s70588a99 s88c59754 s8b6b052c s90bf5f7c sa3685597 sa5b3b6c6 sace7cf20 sb2b4e71c scbc09fe5 scd79fdc5 sd04fa7b0 sf96e352b sfc918dee sffbf627b
 cy/pobl/stanley-baker	p50a620d7 s8424da1c s90ec05a2 sbea55015
@@ -3578,7 +3578,7 @@ en/battles/brunanburh	s1890b90f s4313c01c s63b3b137 s809d25d2 s831832d8 s9818d84
 en/battles/bryn-derwin	s080002b4 s18c99ea7 s2aa86ac1 s2ed7813f s31d02121 s339206fc s37bc2d4f s4d924001 s50005a8f s50f901d0 s5751dea6 s5c2859a2 s64be80fe s675d80d9 s6ec52d05 s7bbbd904 s857456d8 s8b4a0c39 s922c2547 s93a02270 sbda35a98 sbdb6e322 sce991c91 se01e7d55 sf373ec0b
 en/battles/bryn-glas-pilleth	p3a01041c s120a50da s1602ff1e s165a823a s201cb57e s2348ef42 s4508af72 s8af373e3 s8bd52e20 s909fa6b3 s913a08c5 sca8e957e scae2f181 sdb653b49 sdb86c6dd sdcad2206 sed14f20b sf94557a4
 en/battles/bryn-onnen	p1ee61c3c p2d6ff52e s11d817f8 s1da4b50e s26a80011 s2760cac4 s393010a8 s3ef157f9 s42f5bdb6 s6becfe33 s79a4f160 s88fdce5a s8a577306 s8d1f0aa1 s90a04ba4 s967a4fb8 sa0383d4c sab321daa sc222c970 sc5d0581a sd161c7ab se162da5a see50ac16
-en/battles/builth-taken	p29bbb172 s0a8881d1 s16aa7427 s1fded5a4 s32232f92 s37bc2d4f s3b03cf48 s655118ef s657088b6 s80b2ca9b s97e38aee sa2790072 sa903bb8e sae73b973 sbf067235 sc180e8d1 scbf30a9f sce945b58 sd616327d sf373ec0b
+en/battles/builth-taken	p29bbb172 p79429d87 s0a8881d1 s16aa7427 s1fded5a4 s32232f92 s32947527 s37bc2d4f s3b03cf48 s655118ef s657088b6 s6f7bdd58 s80b2ca9b s97e38aee sa2790072 sa903bb8e sae73b973 sbf067235 sc180e8d1 scbf30a9f sce945b58 sd616327d sf17ff224 sf373ec0b
 en/battles/bunker-hill	s629f2ce3 s6587642a s8a2a9547 sbf2807b8
 en/battles/buttington	s1296edf6 s531fd75e s5cbafd13 s738ba968 sdef531eb sef9d62f0
 en/battles/cadwallons-last-battle	s1faa754a s3ec9d93d s4ef13e18 s822b7fb9 sf42dcced
@@ -3670,7 +3670,7 @@ en/battles/harlech-the-last-castle	s057ca2a1 s1f73fc8a s2e5139b7 s3b2093c7 s4d19
 en/battles/harolds-war-on-gruffudd-ap-llywelyn	s0b1ec70d s18218a9b s1ad7efbc s1d717fd3 s25a53d9a s27cfc3aa s3a3eebda s52324c64 s5c960e79 s6bfd0b7d s6f3574f9 s73c3b8de s77dc633a s7ab6dbc9 s84ab794e s93d6de6b s9608c539 s9bae1e96 sc7da2db5 scbf2050a scda9048b sdd44c25b se3e4f8cf sfb517954
 en/battles/hawarden	p376b8b43 p8ef80322 s0529f68c s0787d609 s30f4fd9a s35db9c52 s40f5679c s50625219 s54b89164 s5638c399 s57182b06 s5751dea6 s64501021 s6e0c7eec s90a99b76 sbaff2bbc sbdb6e322 sc0db03ee sc6537837 scdf9b7b9 sd1ff013b sdb829a76 sf7570c7e sfccb22f4
 en/battles/hehil-garth-maelog-and-pencon	s35dc355c s4ebd7bdb s6accc6e3 s6fe31e3f s9d3f6a94 se2b005f1
-en/battles/helmand	s4213bbd0 s594047aa s5ba7aa7e s9733c2f3 sa0a67f1f saa9a0f09 sc67e57fc
+en/battles/helmand	p8084011f p8310d25a s006ef7ca s17eda211 s1b312985 s29a2fbbf s4213bbd0 s451f16f5 s594047aa s5ba7aa7e s63a4417a s641f796c s8b966f5f s9733c2f3 sa0a67f1f saa9a0f09 sc67e57fc
 en/battles/henry-i-invades-gwynedd-and-powys	s1fc3a86d s4e41e720 s5bc79e01 s7d8d3988 s805ed169 se3fd909e sf8904b31
 en/battles/hereford	s16358030 s3ef157f9 s41e9b99a s51a7a565 s9d4b2d89 sb4555aca scca58068 sd8e3c5db se10caafc
 en/battles/hereford-1055	s0b1ec70d s18218a9b s25a53d9a s27cfc3aa s39420e6d s3a3eebda s73c3b8de s7ab6dbc9 s998cb4e6 s9bae1e96 sabed236a sc4ba5b82 sfb517954
@@ -3786,7 +3786,7 @@ en/battles/the-fall-of-cynwrig-ap-rhiwallon	s4168186f s4e4c8a98 s6f587d27 s922c2
 en/battles/the-fall-of-degannwy	p019b6155 s0ac4cd39 s240a0e2f s3314ad3e s34fd5739 s412ade63 s42f5bdb6 s469ce7a7 s649c2147 s6f7bb80e s7a536827 s7ee0b375 s8d1f0aa1 s9dc541e2 sbdf859b4 scb6f97d4 sd8e3c5db sd914f3f5 sdef531eb se53e486b
 en/battles/the-fall-of-idwal-foel	s05870734 s1403710a s1890b90f s35943a57 s4313c01c s831832d8 sa9739bee sb65eb645 sba94025a sc885989e se6c2a8ef sf4fd7098 sfb75cbde
 en/battles/the-fall-of-meurig-of-gwent	s0233077f s06f11e4b s0ac4cd39 s3b9a082b s42f5bdb6 s6287efaa s8d1f0aa1 sc222c970 se68c2e26 seee3a1ed sf1d3dcfc sfc5ef9e4
-en/battles/the-fall-of-rhodri-mawr	s0233077f s0afa7c7d s153f55da s234dc1d4 s36c04569 s42f5bdb6 s5cbafd13 s8d1f0aa1 sa0383d4c sa27331ad saaa1d066 sd5204692 sdc3ef895 sdef531eb se162da5a see50ac16 sf1dd3ae5 sfdabf501
+en/battles/the-fall-of-rhodri-mawr	p0bb34ad5 p1ee61c3c p2d6ff52e p4595585f s0233077f s08bde372 s0afa7c7d s12f352db s153f55da s234dc1d4 s36c04569 s42f5bdb6 s5cbafd13 s65fe7f31 s7ff5283c s8d1f0aa1 sa0383d4c sa27331ad sa5630fbd saaa1d066 sb3ba924b sd45b8bca sd5204692 sdc3ef895 sdef531eb se150f33f se162da5a seabb40a2 see50ac16 sf1dd3ae5 sfdabf501
 en/battles/the-first-norman-raids	s116986b5 s18ace9d4 s275f9776 s324350c9 s33eb1b8d s37dc45c8 s65300b40 s937960a0 sa4fc150e sb4407fbc sb82bbcba sc2500993 scb8bc481 sd0c22ba2 sdf98ee56 se3a7911e se70112cd se927e7c5 seb8e87b6 sef38e86e sf72a1f08
 en/battles/the-flemings-take-rhos	s0126d5a7 s020377d1 s1b39fcc6 s4479632a s471f5a2e s47467381 s4b973c50 s536aca59 s593f7197 s7b96eb65 s7dbf329a s8c6ff5f3 s978a86e5 sa335d425 sb2675301 sbce99f21 sbffec509 sc3fd66ba sd4e0678f seb9f4efc sf0e0463a sf55e5c6f sf8904b31
 en/battles/the-four-battles-of-the-dubglas	s00df15a0 s07d0027a s0a81523a s16e1f17c s2d01eb02 s3ea1e4ac s62366040 s6f5e5553 s8ab2241b s8e375a98 sd7e468a2 sdc2ff571 se5658cf9 sf45d2f3c sfb30b2bc
@@ -5631,7 +5631,7 @@ en/people/sion-dafydd-rhys	p76681ca6 s135327a2 s2703be92 s41e41633 s5dd72b91 s7f
 en/people/sir-john-owen	p0145b5a0 s0982c8b2 s3b2093c7 s6dc34ba7 s9734a001 sa2b7d21c sb44999d4 sc2fd615e sf2ef271e
 en/people/sir-john-williams	p0f99a6f0 p68192c96 p9288b651 s07da2ef7 s0a3c64b8 s147b5b4f s1ef18542 s284a2dd8 s2d54c38e s30c24966 s387167c1 s465c5459 s53f35c38 s578571ff s5d4f8925 s66282ff6 s8820a807 sa0c71c57 sa42d4f2c sad366828 sbf338aad sc24035ff sc665a913 scdf8c0b2 sdb89e7f6 sfc141eb1
 en/people/siwan	p85d0eabc s09d9da08 s14d4d383 s24669eb7 s2ef285b7 s318aa5a3 s37bc2d4f s3c3571fd s4f4c5b3d s603c3606 s65541fe1 s7ae1e124 s7c9cb451 sa0782358 saf0e6ac2 sb349ece3 sd18c6ca1 se74fccf9
-en/people/sons-of-iaen	p1e76385e p79c098a0 p8763df95 s0a125d05 s94a7a53a sb88895d3 sc5294758 se1cff817
+en/people/sons-of-iaen	p1e76385e p79c098a0 p8763df95 s0695740f s0a125d05 s1f107c57 s2966af34 s463eb97a s8f9f3253 s94a7a53a s9a6ed96b sb88895d3 sc5294758 se1cff817 sf58dc438
 en/people/sophie-ingle	p21ba2a2b p5d597dcc p7f111f68 s11240cd5 s1f3399a1 s1f931de8 s22ed4582 s2ae08c20 s32278240 s385e5dca s39166352 s4092d62f s4d03ebc1 s5cb9b982 s5d2307af s61d05eea s725130b4 s76209ea1 s82fd7c97 s8b523cbf s8e6f3797 s98e49c8e s9cbde057 sac009362 sb849e7b3 sc371ee60 sc585736c sc652060c sc7e7fc92 scaa03f72 scdf100df
 en/people/spencer-davis	p03c91b86 p10247767 pba155cff pdd2e64e0 s00fd658f s0a6e7147 s1ef19143 s4181822e s6076066c s70588a99 s88c59754 s8b6b052c s90bf5f7c sa3685597 sa5b3b6c6 sace7cf20 sb2b4e71c scbc09fe5 scd79fdc5 sd04fa7b0 sf96e352b sfc918dee sffbf627b
 en/people/stanley-baker	p50a620d7 s8424da1c s90ec05a2 sbea55015

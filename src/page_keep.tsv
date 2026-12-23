@@ -68,7 +68,7 @@ cy/brwydrau/brunanburh	3646	19	1	0	3	190	7	1	22	25
 cy/brwydrau/bryn-derwin	8646	29	2	0	3	452	9	1	58	54
 cy/brwydrau/bryn-glas-pilleth	6669	39	1	0	4	255	11	1	35	28
 cy/brwydrau/bryn-onnen	8504	30	0	0	3	366	8	1	53	39
-cy/brwydrau/builth-taken	6242	32	1	0	3	322	9	1	48	33
+cy/brwydrau/builth-taken	7122	25	1	0	3	355	10	1	53	36
 cy/brwydrau/bunker-hill	3037	18	0	0	3	120	5	1	20	11
 cy/brwydrau/buttington	2721	17	1	0	0	118	7	1	23	9
 cy/brwydrau/cadwallons-last-battle	2334	19	0	0	0	118	7	1	24	8
@@ -160,7 +160,7 @@ cy/brwydrau/harlech-the-last-castle	7554	30	0	0	3	436	7	1	69	44
 cy/brwydrau/harolds-war-on-gruffudd-ap-llywelyn	9140	29	1	0	5	395	8	1	50	47
 cy/brwydrau/hawarden	8646	30	1	0	3	389	11	1	51	45
 cy/brwydrau/hehil-garth-maelog-and-pencon	3342	21	0	0	3	136	7	1	18	16
-cy/brwydrau/helmand	3017	19	0	0	3	120	5	1	20	11
+cy/brwydrau/helmand	5674	23	0	0	3	256	8	1	39	26
 cy/brwydrau/henry-i-invades-gwynedd-and-powys	3051	20	0	0	3	132	7	1	21	13
 cy/brwydrau/hereford	3694	19	1	0	3	158	6	1	21	18
 cy/brwydrau/hereford-1055	5146	21	1	0	3	242	7	1	37	24
@@ -276,7 +276,7 @@ cy/brwydrau/the-fall-of-cynwrig-ap-rhiwallon	3982	21	0	0	3	181	7	1	29	18
 cy/brwydrau/the-fall-of-degannwy	7303	33	1	0	3	314	10	1	42	36
 cy/brwydrau/the-fall-of-idwal-foel	4057	23	0	0	3	155	9	1	16	20
 cy/brwydrau/the-fall-of-meurig-of-gwent	4138	18	1	0	3	216	6	1	24	28
-cy/brwydrau/the-fall-of-rhodri-mawr	6341	22	0	0	3	218	9	1	26	26
+cy/brwydrau/the-fall-of-rhodri-mawr	9888	27	0	0	3	444	13	1	48	59
 cy/brwydrau/the-first-norman-raids	4869	20	1	0	3	245	6	1	36	24
 cy/brwydrau/the-flemings-take-rhos	6683	25	2	0	3	296	7	1	42	31
 cy/brwydrau/the-four-battles-of-the-dubglas	5911	25	0	0	0	265	9	1	33	32
@@ -3172,7 +3172,7 @@ cy/pobl/sion-dafydd-rhys	5481	28	0	0	4	233	18	1	40	21
 cy/pobl/sir-john-owen	3661	30	1	0	5	135	23	1	26	10
 cy/pobl/sir-john-williams	6971	33	0	0	1	316	21	1	46	32
 cy/pobl/siwan	7692	36	3	0	7	391	58	1	58	42
-cy/pobl/sons-of-iaen	5297	34	0	0	9	118	74	1	25	7
+cy/pobl/sons-of-iaen	6946	34	0	0	9	202	74	1	39	14
 cy/pobl/sophie-ingle	7787	37	2	0	5	499	19	1	55	66
 cy/pobl/spencer-davis	6608	27	0	0	7	542	16	1	81	58
 cy/pobl/stanley-baker	2818	20	1	0	1	82	16	1	17	6
@@ -4137,7 +4137,7 @@ en/battles/brunanburh	3854	19	1	0	3	190	7	1	22	25
 en/battles/bryn-derwin	9349	29	2	0	3	452	9	1	58	54
 en/battles/bryn-glas-pilleth	7183	39	1	0	4	255	11	1	35	28
 en/battles/bryn-onnen	9131	30	0	0	3	366	8	1	53	39
-en/battles/builth-taken	6667	32	1	0	3	322	9	1	48	33
+en/battles/builth-taken	7649	25	1	0	3	355	10	1	53	36
 en/battles/bunker-hill	3023	18	0	0	3	120	5	1	20	11
 en/battles/buttington	2913	17	1	0	0	118	7	1	23	9
 en/battles/cadwallons-last-battle	2651	19	0	0	0	118	7	1	24	8
@@ -4229,7 +4229,7 @@ en/battles/harlech-the-last-castle	8155	30	0	0	3	436	7	1	69	44
 en/battles/harolds-war-on-gruffudd-ap-llywelyn	9624	29	1	0	5	395	8	1	50	47
 en/battles/hawarden	9096	30	1	0	3	389	11	1	51	45
 en/battles/hehil-garth-maelog-and-pencon	3590	21	0	0	3	136	7	1	18	16
-en/battles/helmand	3073	19	0	0	3	120	5	1	20	11
+en/battles/helmand	5889	23	0	0	3	256	8	1	39	26
 en/battles/henry-i-invades-gwynedd-and-powys	3282	20	0	0	3	132	7	1	21	13
 en/battles/hereford	4014	19	1	0	3	158	6	1	21	18
 en/battles/hereford-1055	5475	21	1	0	3	242	7	1	37	24
@@ -4345,7 +4345,7 @@ en/battles/the-fall-of-cynwrig-ap-rhiwallon	4541	21	0	0	3	181	7	1	29	18
 en/battles/the-fall-of-degannwy	8062	33	1	0	3	314	10	1	42	36
 en/battles/the-fall-of-idwal-foel	4253	23	0	0	3	155	9	1	16	20
 en/battles/the-fall-of-meurig-of-gwent	4587	18	1	0	3	216	6	1	24	28
-en/battles/the-fall-of-rhodri-mawr	6982	22	0	0	3	218	9	1	26	26
+en/battles/the-fall-of-rhodri-mawr	10846	27	0	0	3	444	13	1	48	59
 en/battles/the-first-norman-raids	5330	20	1	0	3	245	6	1	36	24
 en/battles/the-flemings-take-rhos	7454	25	2	0	3	296	7	1	42	31
 en/battles/the-four-battles-of-the-dubglas	6530	25	0	0	0	265	9	1	33	32
@@ -6673,7 +6673,7 @@ en/people/sion-dafydd-rhys	5802	28	0	0	4	233	18	1	40	21
 en/people/sir-john-owen	4080	30	1	0	5	135	23	1	26	10
 en/people/sir-john-williams	7459	33	0	0	1	316	21	1	46	32
 en/people/siwan	8206	36	3	0	7	391	58	1	58	42
-en/people/sons-of-iaen	5720	34	0	0	9	118	74	1	25	7
+en/people/sons-of-iaen	7419	34	0	0	9	202	74	1	39	14
 en/people/sophie-ingle	7576	37	2	0	5	499	19	1	55	66
 en/people/spencer-davis	6559	27	0	0	7	542	16	1	81	58
 en/people/stanley-baker	2861	20	1	0	1	82	16	1	17	6
