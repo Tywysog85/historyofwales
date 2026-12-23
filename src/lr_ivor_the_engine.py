@@ -90,7 +90,7 @@ P_EN = _own([
     "!! iv-tanybwlch",
     "-> story-corris-railway.html | The Corris Railway",
     "And there was Dylan Thomas. Under Milk Wood was first heard on the radio in 1954. Postgate was ‘intoxicated’ by Thomas’s work, and went about with a copy of the play in his pocket.[[bbc,ani]] In Thomas’s small town by the sea, as in a good many real Welsh villages where half the people were called Jones or Evans, a man’s work was hung on the end of his name. Thomas has his Organ Morgan. Postgate took the hint, and so we have Jones the Steam, Evans the Song, Owen the Signal, Mr Hughes the Gasworks and Dai Station.[[ani,ppl,tvh]]",
-    "-> story-dylan-under-milk-wood.html | Under Milk Wood",
+    "-> event-under-milk-wood.html | Under Milk Wood",
     "There was still no story. It came to him in the bath. What would a Welsh engine want? It would want to sing in the choir, ‘obviously’, he said, and from then on everything fell into place.[[bbc]]",
     "Once he and Firmin had made up the railway, they stuck to it. They drew a map, with the viaducts, the bridges, the tunnels, the coal mine and the gasworks all fixed in their places, and after that nobody was allowed to cheat. If Ivor was going to Grumbly Town, he had to go through Tan-y-Gwlch.[[hist]]",
     "## Three Notes",
@@ -153,7 +153,7 @@ P_CY = _own([
     "!! iv-tanybwlch",
     "-> story-corris-railway.html | Rheilffordd Corris",
     "Ac yna Dylan Thomas. Clywyd Under Milk Wood gyntaf ar y radio yn 1954. Roedd Postgate wedi meddwi ar waith Thomas, meddai, a cherddai o gwmpas â chopi o’r ddrama yn ei boced.[[bbc,ani]] Yn nhref fach Thomas ar lan y môr, fel mewn llawer pentref go iawn yng Nghymru lle’r oedd hanner y bobl yn Jones neu’n Evans, rhoddid gwaith dyn wrth gynffon ei enw. Organ Morgan sydd gan Thomas. Cymerodd Postgate yr awgrym, a dyna sut y cawsom Jones the Steam, Evans the Song, Owen the Signal, Mr Hughes the Gasworks a Dai Station.[[ani,ppl,tvh]]",
-    "-> story-dylan-under-milk-wood.html | Under Milk Wood",
+    "-> event-under-milk-wood.html | Under Milk Wood",
     "Nid oedd stori eto. Daeth honno iddo yn y bath. Beth fyddai ar injan o Gymru ei eisiau? Canu yn y côr, wrth gwrs, ac o’r funud honno syrthiodd popeth i’w le.[[bbc]]",
     "Wedi iddo ef a Firmin ddyfeisio’r rheilffordd, cadwasant ati. Lluniwyd map, a’r traphontydd, y pontydd, y twneli, y pwll glo a’r gwaith nwy i gyd yn sefydlog yn eu lle, ac wedi hynny ni châi neb dwyllo. Os oedd Ivor yn mynd i Grumbly Town, roedd yn rhaid iddo fynd drwy Tan-y-Gwlch.[[hist]]",
     "## Tri Nodyn",
@@ -197,7 +197,7 @@ P_CY = _own([
 ])
 
 STORY = dict(id="ivor-the-engine-wales", era="modern", art="book", mins=11, figs=FIGS, people=["dylan-thomas"], places=[],
-  links=[("story-dylan-under-milk-wood.html", "Under Milk Wood", "Under Milk Wood"),
+  links=[("event-under-milk-wood.html", "Under Milk Wood", "Under Milk Wood"),
          ("story-male-voice-choirs.html", "The Welsh Male Voice Choirs", "Corau Meibion Cymru"),
          ("story-vale-of-rheidol-railway.html", "The Vale of Rheidol Railway", "Rheilffordd Cwm Rheidol"),
          ("story-corris-railway.html", "The Corris Railway", "Rheilffordd Corris")],
@@ -207,7 +207,7 @@ STORY = dict(id="ivor-the-engine-wales", era="modern", art="book", mins=11, figs
   pEn=P_EN, pCy=P_CY)
 
 WIRE = {"ivor-the-engine-wales": dict(cy_slug="ivor-the-engine-cymru", picture="c:Ffestiniog Railway at Tan-y-Bwlch - geograph.org.uk - 3451783.jpg",
-    related=["male-voice-choirs", "dylan-under-milk-wood", "vale-of-rheidol-railway", "corris-railway"], subjects=["modern"], dwb=[],
+    related=["male-voice-choirs", "vale-of-rheidol-railway", "corris-railway"], subjects=["modern"], dwb=[],
     refs=[
       (_O, "Smallfilms (Oliver Postgate and Peter Firmin)", "Ivor the Engine: History, People, Films and Books", "smallfilms.co.uk",
        "The makers’ own account.", "Hanes y crewyr eu hunain.", _SF),
