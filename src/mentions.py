@@ -86,6 +86,7 @@ STORY = {
     "story-male-voice-choirs.html": {"person-caratacus.html": "person-caradog-griffith-rhys-jones.html"},
     "story-celts.html": {"person-william-jones.html": None},   # Edward Lhuyd's helper, not the mathematician
     "story-black-ox-bank.html": {"person-david-jones-artist.html": "person-david-jones-llandovery.html"},
+    "story-vairdre-book-george-owen.html": {"place-newport-castle-gwent.html": "place-newport-castle-pembrokeshire.html"},   # Newport in Cemais
 }
 # other names the stories use for a page (its title there is longer, or it is a bardic name)
 ALSO = {"Coetan Arthur": "place-coetan-arthur-st-davids-head.html", "Eos Ceiriog": "person-huw-morys.html",

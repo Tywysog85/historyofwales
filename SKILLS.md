@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Rulers known only by 'died YYYY' after 1253** (23 Dec 2026, DWB day 14): add the id to `STAY_PRINCES` in `src/ages12.py`, or the build moves them to Glyndŵr's Wales. Worktree helpers must `cd` into their own worktree's `src/`, never the main checkout.
 
 ### Page ideas from a Facebook page (23 Dec 2026)
 Built-in browser on Ifan's PC, Ifan signs in. Use the page's own Filters > Go to date, read about 70 posts, then jump again (one long scroll gets very slow). Read only, slow pace, topics only. Compare with `/mnt/project-files/facebook-topics/idx.py` + `cmp.py` (search patterns over the built `_site`); results in the same folder.
