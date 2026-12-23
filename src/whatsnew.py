@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-23", 'Dafydd Benfras’s Elegies and Meilir’s Poem', 'Marwnadau Dafydd Benfras a Cherdd Meilyr',
+     'Six more old poems now have their full story: Dafydd Benfras’s elegy for Llywelyn the Great and his two sons, his elegies for Gruffudd ab Ednyfed and for Llywelyn the Great, his poem on the rise of Llywelyn ap Gruffudd and his awdl to God and to Llywelyn, and Meilir ap Gwalchmai’s “Do not blame God”. Guto’r Glyn’s Valle Crucis poems and two pages of Tudur Aled gained an In Brief box and questions.',
+     'Mae gan chwe hen gerdd arall eu stori lawn: marwnad Dafydd Benfras i Lywelyn Fawr a’i ddau fab, ei farwnadau i Ruffudd ab Ednyfed ac i Lywelyn Fawr, ei gerdd ar gynnydd Llywelyn ap Gruffudd a’i awdl i Dduw ac i Lywelyn, ac awdl Meilir ap Gwalchmai i Dduw. Cafodd cerddi Glyn y Groes Guto’r Glyn a dwy dudalen gan Dudur Aled flwch Yn Gryno a chwestiynau.',
+     'text-benfras-marwnad-llywelyn.html'),
     ("2026-12-23", "Jerry the Tyke: The Cardiff Dog Who Took Felix the Cat’s Place", "Jerry the Tyke: Y Ci o Gaerdydd a Gymerodd Le Felix the Cat",
      "A new long read: the two cinema projectionists of 1925 who drew the first cartoon series made in Wales, and the dog who argued with his maker.",
      "Erthygl hir newydd: dau dafluniwr sinema 1925 a luniodd y gyfres gartŵn gyntaf a wnaed yng Nghymru, a’r ci a ddadleuai â’i grëwr.",
@@ -4892,6 +4896,7 @@ if WAITING:
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "2026-12-23|text-benfras-marwnad-llywelyn.html": ['texts/benfras-marwnad-tri', 'texts/benfras-marwnad-gruffudd-ab-ednyfed', 'texts/benfras-cynnydd-llywelyn', 'texts/benfras-mab-duw', 'texts/benfras-marwnad-llywelyn', 'texts/meilir-goreu-guaredret', 'texts/guto-r-glyn-valle-crucis', 'texts/tudur-aled-marwnadau', 'texts/tudur-aled-ial'],
     "2026-12-23|text-benfras-moliant-llywelyn.html": ['texts/benfras-englynion-angau', 'texts/benfras-saesneg', 'texts/benfras-moliant-llywelyn', 'texts/benfras-gwr-a-wnaeth', 'texts/awdl-cymryd-crefydd', 'texts/benfras-hanbych-well', 'texts/iolo-goch-prayers', 'texts/goronwy-owen-awen', 'texts/lewys-glyn-cothi-jasper-tudor'],
     "2026-12-23|text-prydydd-moch-marwnad-gruffudd.html": ['texts/prydydd-moch-marwnad-gruffudd', 'texts/prydydd-moch-arwyrain-rhodri', 'texts/prydydd-moch-canu-bychan', 'texts/prydydd-moch-bygwth-dafydd', 'texts/prydydd-moch-madog-ap-gruffudd', 'texts/prydydd-moch-gruffudd-ap-hywel', 'texts/tudur-aled-rhoddion', 'texts/iolo-goch-owain-tudur', 'texts/iolo-goch-kings-captains'],
     "2026-12-23|text-prydydd-moch-gwenllian.html": ['texts/prydydd-moch-llywelyn-duw-ren', 'texts/prydydd-moch-gwenllian', 'texts/prydydd-moch-arwyrain-rhodri-2', 'texts/prydydd-moch-bygwth-gruffudd', 'texts/prydydd-moch-rhodri-antyrron', 'texts/prydydd-moch-englynion-llywelyn', 'texts/pantycelyn-long-poems', 'texts/lewys-glyn-cothi-chester-outlaw', 'texts/lewys-glyn-cothi-gwynedd'],
