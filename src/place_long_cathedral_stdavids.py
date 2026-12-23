@@ -227,7 +227,7 @@ LONG["stdavids"] = dict(
         "stained glass about 1920.[[cite:sdc-cadw-full]] Because of their care, the building that Peter de Leia began in 1180 "
         "still stands whole.",
         "## The Smallest City",
-        "It is the cathedral that makes St Davids a city. The little place of a few streets had long been called a city, and on 1 June 1995 its city status was restored, and St Davids is once more the smallest city in "
+        "It is the cathedral that makes St Davids a city. The little place of a few streets had long been called a city, and in 1994 its city status was restored, and St Davids is once more the smallest city in "
         "Britain.[[cite:g11-stdavids-city,g11-visitwales-stdavids]] In 1982 the Queen came here for the first Royal Maundy "
         "ever held at St Davids, and the Dean presented her with a medal to mark the day.[[cite:fin2-rct-maundy]]",
         "## The Cathedral Today",
@@ -396,7 +396,7 @@ LONG["stdavids"] = dict(
         "newydd â gwydr lliw tua 1920.[[cite:sdc-cadw-full]] Oherwydd eu gofal, mae’r adeilad a ddechreuodd Peter de Leia yn "
         "1180 yn dal i sefyll yn gyfan.",
         "## Y Ddinas Leiaf",
-        "Yr eglwys gadeiriol sy’n gwneud Tyddewi’n ddinas. Galwyd y lle bach hwn o ychydig strydoedd yn ddinas ers amser maith, ac ar 1 Mehefin 1995 adferwyd ei statws dinas, ac mae Tyddewi unwaith eto’n "
+        "Yr eglwys gadeiriol sy’n gwneud Tyddewi’n ddinas. Galwyd y lle bach hwn o ychydig strydoedd yn ddinas ers amser maith, ac yn 1994 adferwyd ei statws dinas, ac mae Tyddewi unwaith eto’n "
         "ddinas leiaf Prydain.[[cite:g11-stdavids-city,g11-visitwales-stdavids]] Yn 1982 daeth y Frenhines yma i’r Cablyd "
         "Brenhinol cyntaf erioed a gynhaliwyd yn Nhyddewi, a chyflwynodd y Deon fedal iddi i nodi’r dydd.[[cite:fin2-rct-maundy]]",
         "## Yr Eglwys Gadeiriol Heddiw",

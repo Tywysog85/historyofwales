@@ -35,9 +35,9 @@ FAQ = {
          "Beth a ddigwyddodd ar Fynydd Sylen?",
          "Ar 25 Awst 1843 cyfarfu dros 3,000 o ddynion ar ben Mynydd Sylen ym mhlwyf Llanelli i osod allan eu cwynion mewn modd cyfreithlon a heddychlon. Parhaodd y cyfarfod bedair awr a gorffen â bloeddiadau i’r cadeirydd, i Hugh Williams ac i’r Frenhines."),
         ("What did Rebecca win?",
-         "A commission was appointed on 7 October 1843, and the Act for the turnpike trusts of South Wales became law on 9 August 1844. County roads boards took over the roads, the same tolls were taken at every gate in a county, one toll cleared seven miles, and lime paid only half toll.",
+         "A commission was appointed on 7 October 1843, and the Act for the turnpike trusts of South Wales became law on 9 August 1844. County roads boards took over the roads, the same tolls were taken at every gate in a county, one toll covered gates up to seven miles away by turnpike road in the same county for the rest of the day, and lime paid only half toll.",
          "Beth a enillodd Beca?",
-         "Penodwyd comisiwn ar 7 Hydref 1843, a daeth y Ddeddf ar gyfer ymddiriedolaethau tyrpeg De Cymru yn gyfraith ar 9 Awst 1844. Cymerodd byrddau ffyrdd sirol y ffyrdd drosodd, codwyd yr un tollau ym mhob clwyd mewn sir, clirai un doll saith milltir, a hanner toll yn unig a dalai calch."),
+         "Penodwyd comisiwn ar 7 Hydref 1843, a daeth y Ddeddf ar gyfer ymddiriedolaethau tyrpeg De Cymru yn gyfraith ar 9 Awst 1844. Cymerodd byrddau ffyrdd sirol y ffyrdd drosodd, codwyd yr un tollau ym mhob clwyd mewn sir, roedd un doll yn ddigon am weddill y dydd wrth glwydi hyd at saith milltir i ffwrdd ar hyd ffyrdd tyrpeg yn yr un sir, a hanner toll yn unig a dalai calch."),
     ],
     "place-aberdulais-tin-works.html": [
         ("What was made at Aberdulais?",
@@ -53,8 +53,8 @@ FAQ = {
          "Pryd y caeodd y gwaith tunplat?",
          "Gadawyd y gwaith uchaf tua 1890, blwyddyn tariff McKinley America a drawodd y fasnach Gymreig, a daliodd y gwaith isaf ati hyd 1939."),
         ("Who looks after Aberdulais today?",
-         "The National Trust has cared for the falls and the works since 1980, and Cadw scheduled the tinplate works as an ancient monument on 21 August 1995. Its waterwheel, more than eight metres across, makes clean electricity from the river.",
+         "The National Trust has cared for the falls and the works since 1980, and Cadw scheduled the tinplate works as an ancient monument on 21 August 1995. Its waterwheel, more than eight metres across, was built to generate electricity from the river.",
          "Pwy sy’n gofalu am Aberdulais heddiw?",
-         "Mae’r Ymddiriedolaeth Genedlaethol wedi gofalu am y rhaeadr a’r gwaith er 1980, a rhestrodd Cadw y gwaith tunplat yn heneb ar 21 Awst 1995. Mae ei olwyn ddŵr, dros wyth metr ar draws, yn gwneud trydan glân o’r afon."),
+         "Mae’r Ymddiriedolaeth Genedlaethol wedi gofalu am y rhaeadr a’r gwaith er 1980, a rhestrodd Cadw y gwaith tunplat yn heneb ar 21 Awst 1995. Codwyd ei olwyn ddŵr, dros wyth metr ar draws, yn 1991 i wneud trydan glân o’r afon."),
     ],
 }

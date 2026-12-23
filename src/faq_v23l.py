@@ -29,7 +29,7 @@ FAQ = {
         ("What were Dwynwen’s three wishes?",
          "After Maelon Dafodrill was turned to ice, God granted her three wishes. She asked that Maelon be thawed and set free, that through her God would watch over all true lovers, and that she herself would never marry. All three were granted.",
          "Beth oedd tri dymuniad Dwynwen?",
-         "Wedi troi Maelon Dafodrill yn iâ, caniataodd Duw dri dymuniad iddi. Gofynnodd i Faelon gael ei ddadmer a’i ryddhau, i Dduw, drwyddi hi, wylio dros bob gwir gariad, ac na fyddai hi ei hun byth yn priodi. Caniatawyd y tri."),
+         "Wedi i Faelon Dafodrill gael ei droi’n iâ, caniataodd Duw dri dymuniad iddi. Gofynnodd i Faelon gael ei ddadmer a’i ryddhau, i Dduw, drwyddi hi, wylio dros bob gwir gariad, ac na fyddai hi ei hun byth yn priodi. Caniatawyd y tri."),
         ("What happened at her well on Llanddwyn?",
          "Lovers came to Ffynnon Fair to learn their fortune from the eels in the water. About 1800 William Williams of Llandegai wrote that an old woman from Newborough spread the lover’s handkerchief on the water and read the future from the eels that came out from the sides of the well.",
          "Beth a ddigwyddai wrth ei ffynnon ar Landdwyn?",

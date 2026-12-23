@@ -1,0 +1,41 @@
+# -*- coding: utf-8 -*-
+"""Question-and-answer sets, batch sd12b (23 December 2026): the saints Asa and Briog, in English and Cymraeg."""
+
+FAQ = {
+    "person-asa.html": [
+        ("Why is the city of St Asaph named after Asa?",
+         "Asa followed his master Cyndeyrn as bishop of the church on the Elwy and was the first Welsh bishop of the see. The diocese and the city took their English name, St Asaph, from him; in Cymraeg they have always been Llanelwy, the church on the Elwy.",
+         "Pam mae dinas Llanelwy yn dwyn enw Asa yn Saesneg?",
+         "Olynodd Asa ei feistr Cyndeyrn yn esgob yr eglwys ar Elwy, a ef oedd esgob Cymreig cyntaf yr esgobaeth. Cafodd yr esgobaeth a’r ddinas eu henw Saesneg, St Asaph, ohono ef; yn Gymraeg Llanelwy, yr eglwys ar Elwy, fu eu henw erioed."),
+        ("What is the story of the coals in Asa’s apron?",
+         "On a winter day Cyndeyrn came out of the icy river frozen and sent the boy Asa for fire. Having nothing to carry the coals in, Asa held out his garment, and brought the live coals back in his apron without the cloth being burned. From that day Cyndeyrn held him the dearest of all his disciples.",
+         "Beth yw hanes y marwor yn ffedog Asa?",
+         "Ar ddiwrnod o aeaf daeth Cyndeyrn allan o’r afon rewllyd wedi fferru ac anfonodd y bachgen Asa i nôl tân. Heb ddim i gario’r marwor ynddo, estynnodd Asa ei wisg, a dod â’r marwor byw yn ôl yn ei ffedog heb i’r brethyn losgi. O’r diwrnod hwnnw daliai Cyndeyrn mai ef oedd yr anwylaf o’i holl ddisgyblion."),
+        ("When is Saint Asa’s feast day?",
+         "His day is 1 May, the day of his death, which by tradition was in 596. In the Catholic calendar for Wales he is now remembered on 5 May. In the Middle Ages a fair was held at St Asaph on his feast, confirmed by Bishop Dafydd ab Bleddyn in 1321.",
+         "Pryd mae gŵyl Sant Asa?",
+         "Ei ddydd yw 1 Mai, dydd ei farw, a hynny yn 596 yn ôl traddodiad. Yng nghalendr Catholig Cymru fe’i cofir bellach ar 5 Mai. Yn yr Oesoedd Canol cynhelid ffair yn Llanelwy ar ei ŵyl, a gadarnhawyd gan yr Esgob Dafydd ab Bleddyn yn 1321."),
+        ("Where is Ffynnon Asa?",
+         "His greatest well, Ffynnon Asa, is in the parish of Cwm. It was counted the second largest well in Wales after Saint Winefride’s, said to yield seven tons of water a minute, and its stream falls as a waterfall at Dyserth. Another Ffynnon Asa, at Llechryd in Llannefydd, is the source of the brook Afon Asa.",
+         "Ble mae Ffynnon Asa?",
+         "Mae ei ffynnon fwyaf, Ffynnon Asa, ym mhlwyf Cwm. Cyfrifwyd hi’n ail ffynnon fwyaf Cymru wedi Ffynnon Wenfrewi, a dywedid ei bod yn rhoi saith tunnell o ddŵr y funud, ac mae ei nant yn disgyn yn rhaeadr yn Nyserth. Mae Ffynnon Asa arall, yn Llechryd ym mhlwyf Llannefydd, yn darddiad i’r nant Afon Asa."),
+    ],
+    "person-briog.html": [
+        ("Where was Saint Briog born?",
+         "His Latin Life says he was born in Corotica, Ceredigion, and that his first name was Briomaglus. His parents were Cerp and Eldruda, who became Christians after an angel appeared to them before he was born. His foundation in Wales is Llandyfrïog, on the Teifi.",
+         "Ble ganed Sant Briog?",
+         "Dywed ei Fuchedd Ladin iddo gael ei eni yn Corotica, Ceredigion, ac mai Briomaglus oedd ei enw cyntaf. Ei rieni oedd Cerp ac Eldruda, a ddaeth yn Gristnogion wedi i angel ymddangos iddynt cyn ei eni. Ei sefydliad yng Nghymru yw Llandyfrïog, ar lan Teifi."),
+        ("How did Briog reach Brittany?",
+         "When he was old he sailed with a hundred and sixty-eight followers in one vessel. They put into harbour in Cornwall, where his church of St Breock stands, and there the lord Conan was baptised. From Cornwall he sailed on to the Port d’Ach in Finistère, founded a monastery at Tréguier and at last settled on the Gouet.",
+         "Sut y cyrhaeddodd Briog Lydaw?",
+         "Pan oedd yn hen hwyliodd gyda chant chwe deg ac wyth o ddilynwyr mewn un llong. Aethant i harbwr yng Nghernyw, lle saif ei eglwys yn St Breock, ac yno bedyddiwyd yr arglwydd Conan. O Gernyw hwyliodd ymlaen i Borth Ach yn Finistère, sefydlu mynachlog yn Tréguier ac ymsefydlu o’r diwedd ar y Gouet."),
+        ("Who was Rhiwal?",
+         "Rhiwal, son of Deroch, led the Britons who settled on that coast of Brittany and in time ruled all Domnonia. He found in Briog a kinsman, called him ‘my cousin Briocius’, gave him the Champ de Rouvre on the Gouet, and on his deathbed left him all his lands at Lishillon.",
+         "Pwy oedd Rhiwal?",
+         "Arweiniodd Rhiwal fab Deroch y Brythoniaid a ymsefydlodd ar y glannau hynny yn Llydaw, ac ymhen amser llywodraethodd Domnonia gyfan. Cafodd yn Briog berthynas, a’i alw’n gefnder iddo, rhoddodd iddo’r Champ de Rouvre ar y Gouet, ac ar ei wely angau gadawodd iddo ei holl diroedd yn Lishillon."),
+        ("Where is Saint Briog buried?",
+         "He died at ninety on the Gouet, where his monastery grew into the see of Saint-Brieuc. In the tenth century, when the Northmen were ravaging Brittany, his body was carried to Angers, and there on 23 July 1166 it was solemnly translated in the presence of Henry II of England.",
+         "Ble mae Sant Briog wedi’i gladdu?",
+         "Bu farw yn ddeg a phedwar ugain ar y Gouet, lle tyfodd ei fynachlog yn esgobaeth Sant-Brieg. Yn y ddegfed ganrif, pan oedd y Llychlynwyr yn anrheithio Llydaw, cludwyd ei gorff i Angers, ac yno ar 23 Gorffennaf 1166 fe’i symudwyd yn ddefodol ym mhresenoldeb Harri II o Loegr."),
+    ],
+}

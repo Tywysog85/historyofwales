@@ -630,7 +630,7 @@ ADD["town-goodwick"] = dict(en=[
     "## The light on the breakwater",
     "The breakwater was later lengthened to about 850 metres, with a lighthouse at its end. A notice to mariners in the County Echo of 12 April 1906 promised a red light flashing every five seconds, 46 feet above high water, of about 5,700 candle power and seen twelve miles away in clear weather, and a fog bell ringing every ten seconds.[[cite:t3b-coflein-fglight]]",
     "## An ocean port",
-    "The Great Western Railway opened Fishguard and Goodwick station in 1899 and planned more than a ferry harbour: a terminal for the Atlantic liners on the East Breakwater, reached by a new line of two miles with a deep cutting and two tunnels. The silt of the bay ended the plan, and the East Breakwater was left unfinished.[[cite:g03-herald-fgport]]",
+    "The Great Western Railway opened Goodwick station in 1899. It was renamed Fishguard and Goodwick in 1904. The company planned more than a ferry harbour: a terminal for the Atlantic liners on the East Breakwater, reached by a new line of two miles with a deep cutting and two tunnels. The silt of the bay ended the plan, and the East Breakwater was left unfinished.[[cite:g03-herald-fgport]]",
     "## London in five hours",
     "A guide to the port of 1913 told travellers from America that London was 262 miles away and reached in under five hours, with a single short stop at Cardiff. Their luggage was labelled ‘London, via Fishguard’ in white on purple, and at the quay by the station lay the turbine steamers to Rosslare.[[cite:g03-herald-fgport]]",
 ], cy=[
@@ -639,7 +639,7 @@ ADD["town-goodwick"] = dict(en=[
     "## Y golau ar y morglawdd",
     "Estynnwyd y morglawdd wedyn i tua 850 metr, gyda goleudy ar ei ben. Addawodd hysbysiad i forwyr yn y County Echo ar 12 Ebrill 1906 olau coch yn fflachio bob pum eiliad, 46 troedfedd uwchlaw’r penllanw, o tua 5,700 o ganhwyllau ac i’w weld ddeuddeng milltir i ffwrdd mewn tywydd clir, a chloch niwl yn canu bob deg eiliad.[[cite:t3b-coflein-fglight]]",
     "## Porthladd y cefnfor",
-    "Agorodd Rheilffordd y Great Western orsaf Abergwaun ac Wdig yn 1899 a chynllunio mwy na harbwr fferi: terfynfa i longau mawr yr Iwerydd ar y Morglawdd Dwyreiniol, a lein newydd o ddwy filltir ati gyda thorlan ddofn a dau dwnnel. Rhoddodd llaid y bae ben ar y cynllun, a gadawyd y Morglawdd Dwyreiniol heb ei orffen.[[cite:g03-herald-fgport]]",
+    "Agorodd Rheilffordd y Great Western orsaf Wdig yn 1899. Ailenwyd yr orsaf yn Abergwaun ac Wdig yn 1904. Cynlluniodd y cwmni fwy na harbwr fferi: terfynfa i longau mawr yr Iwerydd ar y Morglawdd Dwyreiniol, a lein newydd o ddwy filltir ati gyda thorlan ddofn a dau dwnnel. Rhoddodd llaid y bae ben ar y cynllun, a gadawyd y Morglawdd Dwyreiniol heb ei orffen.[[cite:g03-herald-fgport]]",
     "## Llundain mewn pum awr",
     "Dywedai arweinlyfr i’r porthladd yn 1913 wrth deithwyr o America fod Llundain 262 milltir i ffwrdd a’i chyrraedd mewn llai na phum awr, gydag un arhosiad byr yng Nghaerdydd. Labelid eu bagiau ‘London, via Fishguard’ mewn gwyn ar borffor, ac wrth y cei ger yr orsaf gorweddai’r agerlongau tyrbin i Rosslare.[[cite:g03-herald-fgport]]",
 ])

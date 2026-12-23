@@ -15,7 +15,7 @@ FAQ = {
         ("Why is the blade from near Cwm Elan special?",
          "Banks saw that it was too wide for a dagger and must have been fixed crosswise on a staff. That is a halberd, and in 1881 John Evans, in his survey of the bronzes of Britain, called it ‘the only Welsh example which I have to mention’, closely resembling the halberds of Ireland and Scotland.",
          "Pam mae’r llafn o ymyl Cwm Elan yn arbennig?",
-         "Gwelodd Banks ei fod yn rhy lydan i fod yn ddagr a’i fod wedi’i osod ar draws coes hir. Halbard yw hynny, ac yn 1881 galwodd John Evans, yn ei arolwg o efydd Prydain, ef yr unig enghraifft Gymreig a oedd ganddo i’w nodi, yn debyg iawn i halbardau Iwerddon a’r Alban."),
+         "Gwelodd Banks ei fod yn rhy lydan i fod yn ddagr a’i fod wedi’i osod ar draws coes hir. Halbard yw hynny, ac yn 1881 disgrifiodd John Evans ef, yn ei arolwg o efydd Prydain, fel yr unig enghraifft Gymreig a oedd ganddo i’w nodi, yn debyg iawn i halbardau Iwerddon a’r Alban."),
         ("Is the Castle Tump at Newchurch a Bronze Age mound?",
          "No. Cadw schedules it as Dolbedwin Castle Mound, a possible motte of the Middle Ages, about 38 metres across and up to 6 metres high. The bronze dagger found at its foot was far older than the mound.",
          "Ai crug o Oes yr Efydd yw’r Castle Tump yn Newchurch?",

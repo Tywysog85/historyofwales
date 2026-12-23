@@ -326,7 +326,7 @@ ADD["person:stanley-baker"] = dict(
         "Child in the House in 1956, and then gave him his first lead, as Tom Yately in Hell Drivers, opposite Patrick McGoohan "
         "and William Hartnell. The two men worked so well together that they set up Diamond Films.[[cite:f16c-dwb-baker]]",
         "By then he was in demand on both sides of the camera. There was even talk of him playing James Bond, though the part "
-        "went to his friend Sean Connery. Accident, the film that won the Grand Prix at Cannes, was written by Harold Pinter, "
+        "went to his friend Sean Connery. Accident, the film that shared the Jury’s Special Grand Prix at Cannes, was written by Harold Pinter, "
         "and Stanley was a producer of The Italian Job, though his name was not in its credits.[[cite:f16c-dwb-baker]]",
         "## The Last Season",
         "Welsh television audiences saw him only now and then until the last ten years of his life, and then he gave them his "
@@ -363,7 +363,7 @@ ADD["person:stanley-baker"] = dict(
         "â Patrick McGoohan a William Hartnell. Gweithiodd y ddau mor dda gyda’i gilydd nes iddynt sefydlu Diamond "
         "Films.[[cite:f16c-dwb-baker]]",
         "Erbyn hynny roedd galw amdano ar ddwy ochr y camera. Bu sôn hyd yn oed am iddo chwarae James Bond, er mai i’w gyfaill "
-        "Sean Connery yr aeth y rhan. Harold Pinter a ysgrifennodd Accident, y ffilm a enillodd y Grand Prix yn Cannes, ac "
+        "Sean Connery yr aeth y rhan. Harold Pinter a ysgrifennodd Accident, y ffilm a gyd-enillodd Grand Prix Arbennig y Rheithgor yn Cannes, ac "
         "roedd Stanley yn un o gynhyrchwyr The Italian Job, er nad oedd ei enw yn y credydau.[[cite:f16c-dwb-baker]]",
         "## Y tymor olaf",
         "Anaml y gwelai gwylwyr teledu Cymru ef tan ddeng mlynedd olaf ei oes, ac yna rhoddodd iddynt ei orau. Darlledwyd How "

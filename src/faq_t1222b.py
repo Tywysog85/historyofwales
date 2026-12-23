@@ -15,7 +15,7 @@ FAQ = {
         ("When was Capel Gwynfil built?",
          "Rowland built his first chapel, of clom and thatch, in 1760 and a larger one, 45 feet square, in 1764. The present Capel Gwynfil was built in 1813–15 and remodelled in 1861–3 by John Lumley of Aberystwyth; it is listed Grade II* as one of the historic centres of Welsh Methodism.",
          "Pryd y codwyd Capel Gwynfil?",
-         "Cododd Rowland ei gapel cyntaf, o glom a gwellt, yn 1760 ac un mwy, 45 troedfedd sgwâr, yn 1764. Codwyd Capel Gwynfil presennol yn 1813–15 a’i ailwampio yn 1861–3 gan John Lumley o Aberystwyth; mae wedi’i restru’n Radd II* fel un o ganolfannau hanesyddol Methodistiaeth Cymru."),
+         "Cododd Rowland ei gapel cyntaf, o glom a gwellt, yn 1760 ac un mwy, 45 troedfedd bob ochr, yn 1764. Codwyd Capel Gwynfil presennol yn 1813–15 a’i ailwampio yn 1861–3 gan John Lumley o Aberystwyth; mae wedi’i restru’n Radd II* fel un o ganolfannau hanesyddol Methodistiaeth Cymru."),
         ("Who made the statue of Daniel Rowland?",
          "Edward Griffiths of Chester made the near life-size white marble statue in 1883, at a cost of £600. It stands in the forecourt of Capel Gwynfil, facing the road to Aberystwyth, and its pedestal carries a verse in Cymraeg beginning ‘O Nefoedd! Nefoedd! Nefoedd!’",
          "Pwy a wnaeth gerflun Daniel Rowland?",

@@ -17,9 +17,9 @@ FAQ = {
          "Pa iarll o Gymro a gafodd Gil-y-coed gan Edward IV?",
          "Rhoddodd Edward IV Gil-y-coed, gyda llawer o diroedd eraill, i William Herbert o Raglan, Iarll Penfro, am ei wasanaeth mawr. Wedi i Herbert gael ei gymryd yn garcharor a’i ddienyddio wedi brwydr Edgecote, ger Banbury, yn 1469, aeth yn ôl i’r Goron, ac yn y diwedd fe’i hunwyd â Dugiaeth Caerhirfryn."),
         ("Who owns Caldicot Castle today?",
-         "J. R. Cobb bought the castle in 1885 and rebuilt parts of it as his home. His family lived there until 1963, when Chepstow Rural District Council bought it at the urging of its clerk, T. T. Birbeck. It passed to Monmouth District Council in 1974 and to Monmouthshire County Council in 1996, and it stands free to all in a country park of 55 acres.",
+         "J. R. Cobb bought the castle in 1885 and rebuilt parts of it as his home. His family lived there until 1963, when Chepstow Rural District Council bought it at the urging of its clerk, T. T. Birbeck. It passed to Monmouth District Council in 1974 and to Monmouthshire County Council in 1996, and it stands in a country park of 55 acres. The castle has its own opening hours.",
          "Pwy sy’n berchen ar Gastell Cil-y-coed heddiw?",
-         "Prynodd J. R. Cobb y castell yn 1885 ac ailgodi rhannau ohono’n gartref. Bu ei deulu’n byw yno hyd 1963, pan brynodd Cyngor Dosbarth Gwledig Cas-gwent ef ar anogaeth ei glerc, T. T. Birbeck. Aeth i Gyngor Dosbarth Trefynwy yn 1974 ac i Gyngor Sir Fynwy yn 1996, ac mae’n agored i bawb am ddim mewn parc gwledig o 55 erw."),
+         "Prynodd J. R. Cobb y castell yn 1885 ac ailgododd rannau ohono’n gartref. Bu ei deulu’n byw yno hyd 1963, pan brynodd Cyngor Dosbarth Gwledig Cas-gwent ef ar anogaeth ei glerc, T. T. Birbeck. Aeth i Gyngor Dosbarth Trefynwy yn 1974 ac i Gyngor Sir Fynwy yn 1996, ac mae’n sefyll mewn parc gwledig o 55 erw. Mae gan y castell ei oriau agor ei hun."),
     ],
     "town-wrexham.html": [
         ("Where does the name Wrexham come from?",

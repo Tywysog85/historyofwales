@@ -125,10 +125,10 @@ CITES = dict([
        "https://caerphilly.observer/news/1007779/olympic-gold-medallist-lauren-price-mbe-shortlisted-for-st-david-awards/"),
     _c("sf21b7-dwb-frost", ("DWB", "Y Bywgraffiadur"), "FROST, JOHN (1784-1877), Chartist leader",
        ("Dictionary of Welsh Biography, National Library of Wales", "Y Bywgraffiadur Cymreig, Llyfrgell Genedlaethol Cymru"),
-       ("At a secret meeting at the Coach and Horses Inn in Blackwood, on Friday 2 November 1839, it was decided to hold a "
+       ("At a secret meeting at the Coach and Horses Inn in Blackwood, on Friday 1 November 1839, it was decided to hold a "
         "demonstration at Newport in the early hours of Monday morning, the marchers to come in three groups: one led by "
         "Frost from Blackwood, one under Zephaniah Williams from Ebbw Vale and one from Pontypool under William Jones.",
-        "Mewn cyfarfod cudd yn nhafarn y Coach and Horses yn y Coed-duon, ddydd Gwener 2 Tachwedd 1839, penderfynwyd cynnal "
+        "Mewn cyfarfod cudd yn nhafarn y Coach and Horses yn y Coed-duon, ddydd Gwener 1 Tachwedd 1839, penderfynwyd cynnal "
         "gwrthdystiad yng Nghasnewydd yn oriau mân fore Llun, a’r gorymdeithwyr i ddod mewn tair mintai: un dan Frost o’r "
         "Coed-duon, un dan Zephaniah Williams o Lynebwy ac un o Bont-y-pŵl dan William Jones."),
        "https://biography.wales/article/s-FROS-JOH-1784"),
@@ -432,8 +432,8 @@ P_ROBBIE = [
      '## Gwyliau Teuluol'),
     ('Robbie Regan grew up in Cefn Fforest, a village above Blackwood in the Sirhowy valley.[[cite:bx-rr-wb]] As a boy he had no interest in sport at all. Boxing found him almost by accident. On a family holiday he met the trainer Dai Gardiner, a friend of his uncle, and the stories Gardiner told so caught the imagination of Robbie and his brother that the two of them decided to try the gym for themselves.[[cite:bx-rr-bn,bx-rr-fp]]',
      'Magwyd Robbie Regan yng Nghefn Fforest, pentref uwchben Coed-duon yng nghwm Sirhywi.[[cite:bx-rr-wb]] Yn fachgen nid oedd ganddo ddiddordeb o gwbl mewn chwaraeon. Daeth bocsio o hyd iddo bron ar ddamwain. Ar wyliau teuluol cyfarfu â’r hyfforddwr Dai Gardiner, ffrind i’w ewythr, a chydiodd y straeon a adroddai Gardiner gymaint yn nychymyg Robbie a’i frawd nes i’r ddau benderfynu rhoi cynnig ar y gampfa eu hunain.[[cite:bx-rr-bn,bx-rr-fp]]'),
-    ('Blackwood, below the village, has its own place in the story of Wales. At a secret meeting at the Coach and Horses Inn in Blackwood on Friday 2 November 1839 the Chartists resolved to march on Newport, and John Frost led his column from Blackwood itself, while Zephaniah Williams marched from Ebbw Vale and William Jones from Pontypool.[[cite:sf21b7-dwb-frost]]',
-     'Mae gan y Coed-duon, islaw’r pentref, ei le ei hun yn stori Cymru. Mewn cyfarfod cudd yn nhafarn y Coach and Horses yn y Coed-duon ddydd Gwener 2 Tachwedd 1839 penderfynodd y Siartwyr orymdeithio ar Gasnewydd, ac arweiniodd John Frost ei golofn o’r Coed-duon ei hun, tra gorymdeithiai Zephaniah Williams o Lynebwy a William Jones o Bont-y-pŵl.[[cite:sf21b7-dwb-frost]]'),
+    ('Blackwood, below the village, has its own place in the story of Wales. At a secret meeting at the Coach and Horses Inn in Blackwood on Friday 1 November 1839 the Chartists resolved to march on Newport, and John Frost led his column from Blackwood itself, while Zephaniah Williams marched from Ebbw Vale and William Jones from Pontypool.[[cite:sf21b7-dwb-frost]]',
+     'Mae gan y Coed-duon, islaw’r pentref, ei le ei hun yn stori Cymru. Mewn cyfarfod cudd yn nhafarn y Coach and Horses yn y Coed-duon ddydd Gwener 1 Tachwedd 1839 penderfynodd y Siartwyr orymdeithio ar Gasnewydd, ac arweiniodd John Frost ei golofn o’r Coed-duon ei hun, tra gorymdeithiai Zephaniah Williams o Lynebwy a William Jones o Bont-y-pŵl.[[cite:sf21b7-dwb-frost]]'),
     ('!! blackwood',
      '!! blackwood'),
     ('> Me and my brother went to the gym. He didn’t stick with it, but as soon as I hit the bag, it felt so natural. I said to myself, ‘This is what I want to do.’ | Robbie Regan[[cite:bx-rr-bn]]',
