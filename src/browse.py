@@ -11,6 +11,7 @@ import re
 import battlepages as BP
 import placename_rule as PR
 import cymraeg_rule as CR
+import refpages as RP  # (review list 9, no. 211) one Welsh alphabet for the site
 
 g = {}
 
@@ -26,9 +27,9 @@ KINDS = [
     ("texts", "Old books and texts", "Hen lyfrau a thestunau", lambda x: x["k"] in ("text", "book")),
     ("more", "Kings, saints, visits and more", "Brenhinoedd, seintiau, ymweliadau a mwy", lambda x: True),
 ]
-CY_DIGRAPHS = ("ch", "dd", "ff", "ll", "ph", "rh", "th")
-# the Welsh alphabet, with the letters it borrows (k, q, v, x, z) put where a Welsh reader would look for them
-CY_ORDER = ["a", "b", "c", "ch", "d", "dd", "e", "f", "ff", "g", "h", "i", "j", "k", "l", "ll", "m", "n", "o", "p", "ph", "q", "r", "rh", "s", "t", "th", "u", "v", "w", "x", "y", "z"]
+CY_DIGRAPHS = ("ch", "dd", "ff", "ng", "ll", "ph", "rh", "th")
+# (review list 9, no. 211) the Welsh alphabet is the one the A–Y uses (refpages CY_ABC, with "ng" and its n+g exceptions)
+CY_ORDER = RP.CY_ABC
 
 
 def setup(build_globals):
@@ -59,20 +60,13 @@ def _letter_en(k):
 def _letter_cy(k):
     if not k or not k[0].isalpha():
         return "#"
-    return (k[:2] if k[:2] in CY_DIGRAPHS else k[0]).capitalize()
+    ls = RP.cy_letters(k)   # (review list 9, no. 211) Ch, Dd, Ng ... as one letter, Llan-gollen kept under Ll
+    return ls[0].capitalize() if ls else "#"
 
 
 def _cy_sort(k):
-    """Sort Welsh by the Welsh alphabet: every letter (digraphs count as one) turned into its place in CY_ORDER."""
-    out, i = [], 0
-    while i < len(k):
-        two = k[i:i + 2]
-        if two in CY_DIGRAPHS:
-            out.append(CY_ORDER.index(two)); i += 2; continue
-        c = k[i]
-        out.append(CY_ORDER.index(c) if c in CY_ORDER else (100 + ord(c)))
-        i += 1
-    return out
+    """Sort Welsh by the Welsh alphabet: the A–Y's own key (refpages.cy_sort_key), so both lists agree (review list 9, no. 211)."""
+    return RP.cy_sort_key(k)
 
 
 def items(index, pages):
