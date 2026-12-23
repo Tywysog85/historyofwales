@@ -27,9 +27,9 @@ FAQ = {
     ],
     "place-standing-stones-of-maenclochog.html": [
         ("Which monuments are on this page?",
-         "Four scheduled Bronze Age standing stones round Maenclochog: Budloy (PE342), the Cornel-Bach pair (PE286), Galchen-Fach (PE287) and Mynydd Crwn (PE500). Cadw dates standing stones to about 2300–800 BC.",
+         "Four scheduled Bronze Age standing stones round Maenclochog: Budloy (PE342), the Cornel-Bach pair (PE286), Galchen-Fach (PE287) and Mynydd Crwn (PE500). Cadw dates standing stones to about 2300–800 BC. Four more scheduled standing stones are on the page too: Temple Druid (PE522), the stones south of and near Prysg Farm (PE409, PE118) and the stone 300 m west-north-west of Cilmoor (PE521).",
          "Pa henebion sydd ar y dudalen hon?",
-         "Pedwar maen hir cofrestredig o’r Oes Efydd o amgylch Maenclochog: Budloy (PE342), pâr Cornel-Bach (PE286), Galchen-Fach (PE287) a Mynydd Crwn (PE500). Mae Cadw yn dyddio meini hirion i tua 2300–800 CC."),
+         "Pedwar maen hir cofrestredig o’r Oes Efydd o amgylch Maenclochog: Budloy (PE342), pâr Cornel-Bach (PE286), Galchen-Fach (PE287) a Mynydd Crwn (PE500). Mae Cadw yn dyddio meini hirion i tua 2300–800 CC. Mae pedwar maen hir cofrestredig arall ar y dudalen hefyd: Temple Druid (PE522), y meini i’r de o Fferm Prysg ac yn ei hymyl (PE409, PE118) a’r maen 300 m i’r gorllewin-gogledd-orllewin o Cilmoor (PE521)."),
         ("Why is the village called Maenclochog?",
          "The name means the ringing stone. Richard Fenton wrote in 1811 that it came from two large stones near the road side, south-west of the church, that rang, broken and removed by his time. Samuel Lewis in 1834 wrote of one great stone poised on three small uprights that sounded like a bell when struck, blown up with gunpowder by people hoping for treasure.",
          "Pam y gelwir y pentref yn Maenclochog?",
@@ -46,5 +46,9 @@ FAQ = {
          "Fenton recorded a great cromlech above Temple Druid, its capstone over thirteen feet across, destroyed by 1811. The Royal Commission heard of a destroyed cromlech at Prysg, and at Eithbed, three-quarters of a mile from the village, where there had been three circles and probably three cromlechs, two circles were destroyed in 1905 and 1909 and the cromlechs left in ruins; W. Done Bushell wrote in 1909 that stones of one circle had been blown up and used to build a wall.",
          "Beth a gollwyd o amgylch Maenclochog?",
          "Cofnododd Fenton gromlech fawr uwchben Temple Druid, a’i maen capan dros dair troedfedd ar ddeg ar draws, wedi’i dinistrio erbyn 1811. Clywodd y Comisiwn Brenhinol am gromlech a ddinistriwyd ym Mhrysg, ac yn Eithbed, dri chwarter milltir o’r pentref, lle bu tri chylch a thair cromlech yn ôl pob tebyg, dinistriwyd dau gylch yn 1905 a 1909 a gadawyd y cromlechi’n adfeilion; ysgrifennodd W. Done Bushell yn 1909 fod meini un cylch wedi’u chwythu a’u defnyddio i godi wal."),
+        ("What are the Temple Druid, Prysg and Cilmoor stones?",
+         "Four more Bronze Age standing stones near Maenclochog, three to its east and one to its south-south-west, scheduled by Cadw. The Temple Druid stone, 1.8 metres tall with a pointed top, stands in the grounds of a private house on the farm Fenton said was once called Bwlch y clawdd. Near Prysg Farm stand a stone 2 metres high and, about 170 yards to its south-west, one 1.8 metres high; the stone 300 metres west-north-west of Cilmoor is 1.65 metres tall, leans slightly west, and Cadw calls it an important local landmark.",
+         "Beth yw meini Temple Druid, Prysg a Cilmoor?",
+         "Pedwar maen hir arall o’r Oes Efydd ger Maenclochog, tri i’r dwyrain ohono ac un i’r de-de-orllewin, wedi’u cofrestru gan Cadw. Saif maen Temple Druid, 1.8 metr o uchder a’i frig yn bigfain, yn nhir tŷ preifat ar y fferm a alwyd gynt yn Bwlch y clawdd, yn ôl Fenton. Ger Fferm Prysg saif maen 2 fetr o uchder a, thua 170 llathen i’r de-orllewin ohono, un 1.8 metr o uchder; mae’r maen 300 metr i’r gorllewin-gogledd-orllewin o Cilmoor yn 1.65 metr o uchder, yn gwyro ychydig tua’r gorllewin, ac mae Cadw yn ei alw’n dirnod lleol pwysig."),
     ],
 }

@@ -526,6 +526,8 @@ LONG["tombs-of-dewisland"] = _page([
      "-> person-dewi-sant.html | Dewi Sant"),
     ("-> place-coetan-arthur-st-davids-head.html | Coetan Arthur, St Davids Head",
      "-> place-coetan-arthur-st-davids-head.html | Coetan Arthur, Penmaen Dewi"),
+    ("-> place-standing-stones-and-crosses-of-dewisland.html | Standing Stones, Crosses and the Well of Dewisland",
+     "-> place-standing-stones-and-crosses-of-dewisland.html | Meini Hirion, Croesau a Ffynnon Pebidiog"),
     ("-> place-carregsamson.html | Carreg Samson, Abercastle",
      "-> place-carregsamson.html | Carreg Samson, Abercastell"),
     ("-> place-tre-wallter-llwyd-and-the-tombs-of-mathry.html | Tre-Wallter Llwyd and the Tombs of Mathry",

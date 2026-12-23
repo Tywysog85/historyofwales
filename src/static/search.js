@@ -22,13 +22,18 @@
     mining: "mine mines miners colliery collieries coal glo", miners: "miner mining colliery coal glowyr", colliery: "collieries pit coal glofa", coalfield: "coal glo maes",
     glo: "glofa glofeydd glowyr glowr", glowyr: "glowr glo", mwyngloddio: "mwynglawdd mwyngloddiau", castles: "castle castell cestyll", cestyll: "castell", women: "woman menywod merched", menywod: "menyw merched",
     law: "cyfraith", laws: "cyfraith cyfreithiau", king: "brenin", prince: "tywysog", castle: "castell", battle: "brwydr", chapel: "capel", welsh: "cymraeg cymru wales", wales: "cymru welsh" };
+  /* Family trees write "daughter of" in many ways (site searches, 23 Dec 2026: "gwellian verch"): each is read as "ferch". Never the
+     first word, so "ver" or "merch" on its own is still searched as typed. "ap" and "ab" are one word in the same way (AP below). */
+  var FERCH = { verch: 1, vch: 1, verz: 1, verc: 1, uerch: 1, vergh: 1, fch: 1, ver: 1, merch: 1 };
+  var AP = { ap: "ab", ab: "ap" };
+  var otherAp = function (p) { return p.split(" ").map(function (w) { return AP[w] || w; }).join(" "); };
   /* Names people search by that are not in the page's title: that page goes first ("Llewelyn the Last", site searches 29 Nov 2026).
      Keys are the plain words after the old spellings above are put right, with "the" and "of" taken out. */
   var PIN = { "newport shipwreck": "story-newport-ship.html", "newport ship wreck": "story-newport-ship.html", "newport wreck": "story-newport-ship.html", "llongddrylliad casnewydd": "story-newport-ship.html",
     "llywelyn last": "person-llywelyn-ap-gruffudd.html", "llywelyn last prince": "person-llywelyn-ap-gruffudd.html", "last prince": "person-llywelyn-ap-gruffudd.html",
     "last prince wales": "person-llywelyn-ap-gruffudd.html", "llywelyn ein llyw olaf": "person-llywelyn-ap-gruffudd.html", "ein llyw olaf": "person-llywelyn-ap-gruffudd.html",
     "llyw olaf": "person-llywelyn-ap-gruffudd.html", "tywysog olaf": "person-llywelyn-ap-gruffudd.html", "llywelyn olaf": "person-llywelyn-ap-gruffudd.html",
-    "llywelyn great": "person-llywelyn-fawr.html", "eisteddfod": "story-eisteddfod.html", "yr eisteddfod": "story-eisteddfod.html",
+    "llywelyn great": "person-llywelyn-fawr.html", "llywelyn ap iorwerth": "person-llywelyn-fawr.html", "eisteddfod": "story-eisteddfod.html", "yr eisteddfod": "story-eisteddfod.html",
     "llysoedd brenhinol": "royal-palaces.html", "royal palaces": "royal-palaces.html" };   /* the hub before the new "Royal Seats" pages (7 Dec 2026) */
   /* Soft, nasal and aspirate mutations undone, so "Gaerdydd", "Nghymru" or "Fangor" find Caerdydd, Cymru and Bangor. */
   var MUT = [["ngh", "c"], ["mh", "p"], ["nh", "t"], ["ng", "g"], ["ch", "c"], ["ph", "p"], ["th", "t"], ["dd", "d"], ["f", "b m"], ["g", "c"], ["b", "p"], ["d", "t"], ["l", "ll"], ["r", "rh"], ["m", "b"], ["n", "d"], ["", "g"]];
@@ -146,7 +151,7 @@
       prep(x);
       x.n.split(" ").forEach(function (w) { if (w.length > 3) v[w] = 1; });
       x.tt = [" " + plain(x.t) + " ", " " + plain(x.c) + " "];
-      (x.tt[0] + x.tt[1]).split(" ").forEach(function (w) { if (w) tv2[w] = 1; });
+      (x.tt[0] + x.tt[1]).split(" ").forEach(function (w) { if (w) tv2[w] = (tv2[w] || 0) + 1; });
     });
     tv = tv2; vocab = Object.keys(v); data = d; ver = j.v; at = Date.now(); textFailed = false;
     full = later ? null : texts(d, j.v, 2);   // a kept copy waits for the fresh titles before asking for its descriptions
@@ -191,7 +196,9 @@
   var WEAK = 0.25;
   function score(x, alts) {  // alts: the spellings one query word may take; best one counts
     var best = -1;
-    alts.forEach(function (w) {
+    alts.forEach(function (w, i) {
+      /* "ap" and "ab" as part of a name count only as whole words, never the start of "Aberffraw" or "April" */
+      if (alts.whole <= i) { var a = (" " + x.n + " ").indexOf(" " + w + " ") >= 0 ? 12 : wb(x.m, w) === 3 ? 3 : -1; if (a > best) best = a; return; }
       /* a whole word counts most; a short word (3 letters or fewer) at the start of a longer one counts little, so "glo" finds
          coal before Cyngen Glodrydd (outside review, 28 Nov 2026, item 9) */
       var s = (" " + x.n + " ").indexOf(" " + w + " ") >= 0 ? 12 : (x.n.indexOf(w) === 0 || x.n.indexOf(" " + w) >= 0) ? (w.length > 3 ? 10 : 1.5) : x.n.indexOf(w) >= 0 ? (w.length > 3 ? WEAK : -1) : x.m.indexOf(w) < 0 ? -1 : w.length > 3 ? [WEAK, 2, 3][wb(x.m, w) === 3 ? 2 : wb(x.m, w) > 0 ? 1 : 0] : wb(x.m, w);
@@ -242,6 +249,19 @@
     return full.map(function (r) { return r[1]; });
   }
   function hits(alts) { if (!data) return true; for (var i = 0; i < data.length; i++) if (score(data[i], alts) >= 0) return true; return false; }
+  /* A slip in a name not yet typed in full ("gwenhwa" for Gwenhwyfar, "edy" for Ednyfed; site searches, 23 Dec 2026): the word is
+     held against the first letters of the words in titles, the first letter always the same. Three letters are too few to allow
+     more than one letter left out. The nearest wins, then the word in most titles. */
+  function begun(w, max) {
+    var best = null, bd = max + 1;
+    Object.keys(tv).forEach(function (v) {
+      if (v[0] !== w[0] || v.length <= w.length) return;
+      var more = v.slice(0, w.length + 1), d = edits(w, more, 1);
+      if (w.length > 3) d = Math.min(d, edits(w, v.slice(0, w.length), 1));
+      if (d < bd || (d === bd && best && tv[v] > tv[best])) { bd = d; best = v; }
+    });
+    return best && bd <= max ? [best, bd] : null;
+  }
   var vague = false;  // the search held only joining words
   var fixed = null;  // the spelling search used instead of what was typed, shown above the results
   var missed = null;  // [words that matched nothing, words searched instead]
@@ -251,15 +271,22 @@
     vague = false;
     if (words.length > 2) words = words.filter(function (w) { return w !== "and" && w !== "ac" && w !== "a"; });
     if (!words.length) { vague = true; return []; }   /* only joining words ("and ac a"): nothing to find, and the reader is told (review list 8, no. 175) */   /* "cybi and tudno" finds both saints: a joining word between names is not a word to find (19 Dec 2026) */   /* a word typed twice is one word to find */  /* "Glyndŵr?" and "\"Glyndŵr\"" find the same as Glyndŵr (site review, 4 Dec 2026) */
-    var groups = words.map(function (w) { var a = [w]; if (ALIAS[w]) a = a.concat(ALIAS[w].split(" ")); return a; });
-    var swapped = [], rep = words.slice();   /* the whole phrase as searched, each slip put right (review list 6, no. 104) */
+    var groups = words.map(function (w, i) {
+      var a = [w];
+      if (AP[w]) { a.push(AP[w]); a.whole = i === words.length - 1 ? 1 : 0; return a; }   // the last word may be unfinished: "ab" on the way to "Aberystwyth"
+      if (i && FERCH[w]) return [w, "ferch"];
+      if (ALIAS[w]) a = a.concat(ALIAS[w].split(" ")); return a;
+    });
+    var swapped = [], rep = words.map(function (w, i) { return i && FERCH[w] ? "ferch" : w; });   /* the whole phrase as searched, each slip put right (review list 6, no. 104) */
     groups = groups.map(function (alts, gi) {
+      if (alts.whole >= 0) return alts;
       if (hits(alts)) return alts.concat(unmutate(alts[0]).filter(function (u) { return tv[u]; }));  // "Fangor" also finds Bangor
-      var w = alts[0], um = unmutate(w).filter(function (u) { return hits([u]); });
+      var w = alts[0], um = unmutate(w).filter(function (u) { return w.length > 3 ? hits([u]) : tv[u]; });
       if (um.length) { swapped.push(um[0]); rep[gi] = um[0]; return um; }
-      if (w.length < 4) { alts.dead = 1; return alts; }
-      var max = w.length >= 6 ? 2 : 1, near = null, nd = max + 1;
-      vocab.forEach(function (v) { var d = edits(w, v, max); if (d < nd) { nd = d; near = v; } });
+      if (w.length < 3) { alts.dead = 1; return alts; }
+      var max = w.length >= 6 ? 2 : 1, near = null, nd = max + 1, bg;
+      if (w.length > 3) vocab.forEach(function (v) { var d = edits(w, v, max); if (d < nd) { nd = d; near = v; } });
+      if (nd > 1 && (bg = begun(w, 1))) near = bg[0];
       if (near) { swapped.push(near); rep[gi] = near; return [near]; }
       alts.dead = 1; return alts;
     });
@@ -270,11 +297,12 @@
       missed = [words.filter(function (w, i) { return groups[i].dead; }).join(" "), live.map(function (a) { return a[0]; }).join(" ")];
       words = words.filter(function (w, i) { return !groups[i].dead; }); groups = live; q = words.join(" ");
     }
-    var typed = plain(q), meant = plain(groups.map(function (a, i) { return a[0] !== words[i] ? a[0] : a[1] || a[0]; }).join(" "));
+    var typed = plain(q), meant = plain(groups.map(function (a, i) { return a[0] !== words[i] || a.whole >= 0 ? a[0] : a[1] || a[0]; }).join(" "));
     meant = meant.replace(/ (the|of) /g, " ");  // "Llewellyn the Great" means Llywelyn Fawr
     var phrases = [typed, meant], w0 = typed.split(" ")[0];
     unmutate(w0).forEach(function (u) { phrases.push(u + typed.slice(w0.length)); });  // "Lywelyn ap Gruffudd" means Llywelyn
-    var pin = PIN[meant] || PIN[typed] || PIN[meant.replace(/^(the|yr|y) /, "")];
+    phrases = phrases.concat(phrases.map(otherAp));   // "Llywelyn ab Gruffudd" is Llywelyn ap Gruffudd
+    var pin = PIN[meant] || PIN[meant.replace(/ ab /g, " ap ")] || PIN[typed] || PIN[meant.replace(/^(the|yr|y) /, "")];
     var out = run(groups, phrases);
     if (pin) { var at = -1; for (var i = 0; i < data.length; i++) if (data[i].u === pin) { at = i; break; }
       if (at >= 0) out = [data[at]].concat(out.filter(function (x) { return x !== data[at]; })); }
