@@ -4399,3 +4399,9 @@ TC56V = {"battle-st-fagans.html": "Sain Ffagan 1648: Y Frwydr Fwyaf Erioed yng N
          "event-dafydd-prince-of-wales.html": "Dafydd ap Llywelyn, Tywysog Cymru, 1240–1246"}
 assert all(len(v) <= 65 for v in list(T56V.values()) + list(TC56V.values()))
 T.update(T56V); TC.update(TC56V)
+
+# 23 Dec (Facebook-ready on-this-day page)
+T55S = {"event-the-first-million-pound-cheque.html": "The First Million-Pound Cheque: Cardiff’s Coal Exchange, 1904"}
+TC55S = {"event-the-first-million-pound-cheque.html": "Y siec filiwn punt gyntaf: Cyfnewidfa Lo Caerdydd, 1904"}
+assert all(len(v) <= 65 for v in list(T55S.values()) + list(TC55S.values()))
+T.update(T55S); TC.update(TC55S)
