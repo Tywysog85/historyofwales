@@ -3,7 +3,7 @@
   {
    "id": "1",
    "en": "History: the genealogy of Iestyn ap Gwrgan and the kings of Glamorgan",
-   "cy": "Hanes: gwehelyth Iestyn ap Gwrgan a brenhinoedd Morganwg",
+   "cy": "Hanes: gwehelyth Iestyn ap Gwrgan a brenhinoedd Morgannwg",
    "welsh": [
     "## Gwehelyth Iestyn ab Gwrgan",
     "Iestyn, ab Gwrgan, ab Ithel, ab Owain, ab Morgan hen, yr hwn a elwid yn ei oes Morgan Mawr, ab Hywel, ab Rhys, ab Arthfael, ab Gweirydd, ab Brochfael, ab Meyryg, ab Arthfael, ab Rhys, ab Einydd, ab Morgan, ab Adras, ab Meyryg, ab Tewdric, ab Teithfallt, ab Nynaw, ab Brân, ab Edric, ab Creirwy, ab Meyryg, ab Meirchion, ab Gwrgan frỳch, ab Arthfael, ab Einydd, ab Gorddyfwn, ab Goryc, (alias Goria,) ab Eirchion fawdfilwr, ab Ywain, ab Cyllin, ab Caradog, ab Brân, ab Llỳr, ab Baran, ab Ceri hir lyngwyn, ab Caid, ab Arch, ab Meirion, ab Ceraint, ab Greidiol, ab Dingad, ab Anyn, ab Alafon, ab Brywlais, ab Ceraint feddw, ab Berwyn, ab Morgan, ab Bleddyn, ab Rhûn ab Idwal, ab Llywarch, ab Calchwynydd, ab Enir fardd, ab Ithel, ab Llariau, ab Tewged, ab Llyfeinydd, ab Peredur, ab Gweyrydd, ab Ithon, ab Cymryw, ab Brwth, ab Selys hen, ab Annyn Dro, ab Prydain, ab Aedd Mawr.",
@@ -1390,6 +1390,10 @@
    "id": "6",
    "en": "The saints: genealogies of the British saints",
    "cy": "Y saint: achau saint Ynys Prydain",
+   "labEn": [
+    "The English of the editors who finished the book (1848)",
+    "Saesneg y golygyddion a orffennodd y llyfr (1848)"
+   ],
    "welsh": [
     "## Achau Saint Ynys Prydain",
     "1, Bran Fendigaid ap Llỳr Llediaith a fu'r cyntaf o genedl y Cymry a droswyd i'r ffydd yng Nghrist, ai welygordd ef a fu yn un o dair Grwelygordd Saint Ynys Prydain.",
@@ -2005,6 +2009,10 @@
    "id": "7",
    "en": "The saints: the genealogies and families of the saints",
    "cy": "Y saint: achau a gwelygorddau’r saint",
+   "labEn": [
+    "The English of the editors who finished the book (1848)",
+    "Saesneg y golygyddion a orffennodd y llyfr (1848)"
+   ],
    "welsh": [
     "## Achau a Gwelygorddau Saint Ynys Prydain",
     "O Lyfr Hir Thomas Truman o Bant Lliwydd, Plwyf Llansannwr, ym Morganwg. O ba un ai ysgrifenwyd gennyf fi",
@@ -2706,6 +2714,10 @@
    "id": "8",
    "en": "The saints: another copy, memoranda and festivals",
    "cy": "Y saint: copi arall, man-gofion a gwyliau",
+   "labEn": [
+    "The English of the editors who finished the book (1848)",
+    "Saesneg y golygyddion a orffennodd y llyfr (1848)"
+   ],
    "welsh": [
     "## Achau Saint Ynys Prydain (dadysgrif Iolo Morganwg)",
     "Myfi, — Taliesin ab Iolo Morganwg, — a dynnais yr Achau a Gwelygorddau uchod, o Ddadysgrif fy Nhad, yn llwyr fal ag a'u cefaîs yno. — 1841.",
@@ -3302,6 +3314,10 @@
    "id": "9",
    "en": "Fables: the fables of Cadog the Wise",
    "cy": "Damhegion: damhegion Catwg Ddoeth",
+   "labEn": [
+    "The English of the editors who finished the book (1848)",
+    "Saesneg y golygyddion a orffennodd y llyfr (1848)"
+   ],
    "welsh": [
     "## I. Dammeg y Wadd a’r Hedydd",
     "Y Wadd ar un bore teg o Fai tesog ysblennydd a ganfu'r hedydd yn entyrch awyr yn canu goslef gorfoledd; gwae fy nhynged, ebe hi, na bawn hedydd ag nid Gwadd, cawn esgyn ehangder dirwystr yr wybren lle ni chawn am lluddiafn fy nhaith, ag yng ngoleuni ryddler nwyfre cawn gaim fy ngwala gan lawenydd bodd calon; lle ydd wyf yn awr yn gorfod ymdrafferthu yn clodio'r ffordd ydd af drwy'r ddaear galed garegog lieb fymryn yn rydd o'y ffordd y Cerddwyf. lle nid oes na golen na gweled na dim ond llwyrdeb tywyllwch im ymbalfalu'n galedgamp drwyddo, a chyda bod y gair oi phen gwelai walch yn gafaelu ar yr hedydd ag yn ei lladd ai bwytta, yna gan feddwl gwell y dywed y Wad, clod i Dduw fy mod-yn wadd mewn diogelwch er maint fy nbrafferth am helbul, am bod yngliudd dan ddaear a thywyllwch lle nid oes o walch nag i arall o reipus am gwel, nid gwynfyd heb ddiogelwch, nid diogelwch heb drafferth.",
@@ -3410,6 +3426,10 @@
    "id": "10",
    "en": "Fables: the ancient fables",
    "cy": "Damhegion: yr hen ddamhegion",
+   "labEn": [
+    "The English of the editors who finished the book (1848)",
+    "Saesneg y golygyddion a orffennodd y llyfr (1848)"
+   ],
    "welsh": [
     "## Hen Ddammegion. I. Dammeg Cenfigen yn llosgi ei hun",
     "Talhaiarn, Bardd ydoedd a gwr dysgedig a chall a da oedd efe. a mab oedd iddo ai enw ef oedd Tanwyn a gwedi rhoddi dysg ac achlesu dawn ac awen yn y mab hynny hyd onid oed yn wr gwybodus a chelfydd a fedrai ar bob doethineb a gwybodau daionus yn gyfun a phob cydwybodolder a dwyfolder, a phob harddwch ymddwyn parth ac at Ddyw a Dyn. efe a elwis Dalbaiarn ei fab atto ar ddiwarnod. ac a ddywed wrtho fel hyn. Fy mab Tanwyn fy unig am hanwyl fab ydwyd. mi ath gerais ac ath feithrinais fal y gweddai i dad parth ag at fab a garai'n anwyl. mi a'th athrawiaethais ymhob celfyddyd a gwybodaeth daionus ac ymhob ymddwyn gweddus ac aHh wnelai fal y barnwn yn wr a fedrai ddaioni a gwasanaeth Tth wlad ath genedl ac i bob byw or byd. ac a'th wnelai yn wr a garai bob deddfol dy feddu yn wr wrth achos gwr a gwlad a chenedl. ac yn benna dim yn a gai fodd Duw yn y byd hynn ac yn y byd a ddaw. gweli gan hynny imi wneuthur fy rhan a chy wiro fy nyled tuag attaf. ac yn awr fy mab anwyl nid oes gennyf na thai na thir, itti. nac aur nac arian na gwisgoedd gwychion na meirch na thlysau o ba ryw bynnag.",
@@ -3543,8 +3563,12 @@
   },
   {
    "id": "11",
-   "en": "Tales, the prediction of Gildas, and the princes and poets",
+   "en": "Stories, the prediction of Gildas, and the princes and poets",
    "cy": "Chwedlau, dewiniaeth Gildas, a’r tywysogion a’r beirdd",
+   "labEn": [
+    "The English of the editors who finished the book (1848)",
+    "Saesneg y golygyddion a orffennodd y llyfr (1848)"
+   ],
    "welsh": [
     "## Cyfarwyddyd am Garadawc ap Bran, a Charchar Oeth ac Anoeth",
     "Pan oedd Caradawc ap Bran ap Llyr Llediaith yn rhyfelu a Gwyr Rhufain ag yn eu lladd yn aruthr, rhai o'r Gwyr hynny yn ddianghedion a ddywedasant wrth eu Hymerawdr nas gellid na gobwyll na gobaith y gellid Haw uchaf a gorfod ar Garadawc ap Bran gyhyd ag y safaint y Coedydd ar llwyni caeadbell yng Nghyfoetheu Caradawc ai Gymry nid amgen na Phendefigaeth Essyllwg, sef ebynt yn y coedydd ar gelltydd caeadlwyn yn ymgudd ydynt ym mraint ag ansawdd Gwylltfilod, ag nis gellir na golwg' na chraff arnynt mal au lladder yny bwynt rif gwenyn o gwch yn birddydd haf tesog ag yn ddiarwybod am ein pennau ni y Caisariaid gan ein lladd yn lleibiau; sef ydd attebwys yr ymherawdr myn fy Enw mawr am Tynghedfen, ni hir safant y coedydd ynghyfoethau Caradawc ai Gymry. mi a ddanfonaf Tr wlad honno Ganlleng om goreugwyr Cad a Rhyfel a gosgymmon Tân Gwyllt yn lle arfau minogion, ag a ddodaf ar dan holl Goedydd Gyfoetheu Caradawc ai Genedl o Gymry au Ciwdodau. ar geiriau hynny a ddaethant i Glyw Caradawc ap Bran ai wyr, sef y dywedasant gymmain un a llais a lief mal o un genau, Bach yw gennym gadw ein gwlad ag amgen na chadernyd corph a chalon, gan hynny llosgwn ein coedydd gyhyd a chyfled y gwelir dalen ou twf, hyd nas galler brigyn i grogi chwannen o geulan Hafren hyd yn afon Tywy hyd a lied y Cerddynt Gyfoetheu Essyllwg, Cyrch a dardan yr holl diroedd ar ein helw an henw.",
@@ -3722,6 +3746,10 @@
    "id": "12",
    "en": "The Coelbren, the chairs of song, charters and proverbs",
    "cy": "Y Coelbren, cadeiriau cerdd, siarteri a diarhebion",
+   "labEn": [
+    "The English of the editors who finished the book (1848)",
+    "Saesneg y golygyddion a orffennodd y llyfr (1848)"
+   ],
    "welsh": [
     "## Coelbren y Beirdd: Yr Hen Awgrymau",
     "Cyn amser Beli mawr ab Manogan nid oedd amgen na deg llythyren ar deg awgrymau gelwid nid amgen nac a, p, c, e, t, i, I, r, o, s — gwedi hynnv cafad m, ac w, a gwedi hynny pedwair eraill au rlioi yn unarbymtheg ar ddatrin a gosteg gwlad a chenedl. Gwedi dyfod y ffydd yng Nghrist dau lythyren eraill nid amgen U a D. ac yn amser y brenin Arthur doded ugain llythyren gyssefin fal yn awr. o gyngor Taliesin Ben Beirdd Bardd Teulu Urien Rheged. ac ar ddosparth y deunaw y trefnwyd O, I, U, sef Enw aflafar Duw. cyn hynny o drefn O, I, O, ydoedd. herwydd yr un ar bymtheg ag o brif awgrymau nid oes hyd yn awr amgen nac ugain Llythyren neu ugain awgrym. a Cheraint Fardd glas a ddosparthes ugain Llythyren a phedair. fal y mae yr awr honn a'r pedair yn adlawiaid — wedi hynny o gymhwyllig ymbwyll Beirdd ac Athrawon o Feirdd Cadeiriogion dygwyd ar fraint ac arfer, gan wellhau y goelbren. ddeunaw llythyren ar ar hugain. arwỳdd, eisioes nid oes ar ddu a gwyn amgen na'r pedair awgrym ar hugain.",
@@ -4162,6 +4190,10 @@
    "id": "13",
    "en": "Poetry: the songs of Rhys Goch ap Rhiccert and the sayings of the wise",
    "cy": "Barddoniaeth: caneuon Rhys Goch ap Rhiccert a chwedlau’r doethion",
+   "labEn": [
+    "The English of the editors who finished the book (1848)",
+    "Saesneg y golygyddion a orffennodd y llyfr (1848)"
+   ],
    "welsh": [
     "## Rhys Goch ap Rhiccert: I. Can Serch",
     "1 Gorthrwm a thrwm a thrist fyddaf,\nNi charaf un tro tra fo gauaf,\nOni ddel mai glasai glosydd\nA gwyrddlen penn pob glwys irwydd\nMae immi glas urddas gwyrddail,\nCalon hoywfron hyfryd adail.",
@@ -4886,6 +4918,10 @@
    "id": "14",
    "en": "Poetry: the Crowned Babe and Siôn Cent",
    "cy": "Barddoniaeth: y Coronog Faban a Siôn Cent",
+   "labEn": [
+    "The English of the editors who finished the book (1848)",
+    "Saesneg y golygyddion a orffennodd y llyfr (1848)"
+   ],
    "welsh": [
     "## Proffwydoliaeth y Coronog Fab",
     "1. Coronog Faban medd Aneurin",
@@ -5267,6 +5303,10 @@
    "id": "15",
    "en": "Poetry: the saints, the Virgin, King Henry, the fishing net and the Greal",
    "cy": "Barddoniaeth: y saint, Mair, y Brenin Harri, y rhwyd a’r Greal",
+   "labEn": [
+    "The English of the editors who finished the book (1848)",
+    "Saesneg y golygyddion a orffennodd y llyfr (1848)"
+   ],
    "welsh": [
     "## Cywydd Illtud Sant",
     "[O Ysgrif yn Haw Thomas ab Ievan o Dre'r bryn, plwyf Llan: grallo ym Morganwg, cylch 1670.]",
