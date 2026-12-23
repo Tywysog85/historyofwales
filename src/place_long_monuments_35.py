@@ -339,6 +339,8 @@ LONG["bedd-morris-and-the-stones-of-cwm-gwaun"] = _page([
      "-> place-trellyffaint-and-the-cup-marked-stones.html | Trellyffaint a’r Meini Nodau Cwpan"),
     ("-> place-gors-fawr-stone-circle.html | Gors Fawr Stone Circle",
      "-> place-gors-fawr-stone-circle.html | Cylch Cerrig Gors Fawr"),
+    ("-> place-waun-mawn-and-the-stones-of-tafarn-y-bwlch.html | Waun Mawn and the Stones of Tafarn-y-Bwlch",
+     "-> place-waun-mawn-and-the-stones-of-tafarn-y-bwlch.html | Waun Mawn a Meini Tafarn-y-Bwlch"),
     ("-> story-calennig.html | Calennig and Hen Galan",
      "-> story-calennig.html | Calennig a’r Hen Galan"),
     ("-> town-newport-pembrokeshire.html | Newport, Pembrokeshire",

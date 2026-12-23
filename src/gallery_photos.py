@@ -2,6 +2,8 @@
 # (Welsh captions: tools/gallery_cy.json; left out: tools/gallery_skip.json).
 # id -> (Commons file name, author, licence, licence link, what it shows EN, CY, width, height)
 GALLERY = {
+ # Monuments of Wales, batch 19: pictures in the text (src/place_long_monuments_36.py), 23 December 2026
+ 'mon-tafarn-y-bwlch': ('Meinihirion Tafarn y Bwlch - Tafarn y Bwlch Standing Stones - geograph.org.uk - 7863560.jpg', 'Alan Richards', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The Tafarn-y-Bwlch standing stones beside the mountain road over Preseli', 'Meini hirion Tafarn-y-Bwlch wrth ffordd y mynydd dros y Preseli', 500, 375),
  # Monuments of Wales, batch 18: pictures in the text (src/place_long_monuments_34.py, _35.py), 23 December 2026
  'mon-cornel-bach': ('Cornel Bach standing stones, Maenclochog - geograph.org.uk - 692696.jpg', 'ceridwen', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The Cornel-Bach standing stones in their field behind the street of Maenclochog', 'Meini hirion Cornel-Bach yn eu cae y tu ôl i stryd Maenclochog', 500, 375),
  'mon-parc-y-meirw': ('Parc y Meirw megalithic alignment - geograph.org.uk - 211769.jpg', 'ceridwen', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The Parc-y-Meirw stone row along the field bank above Cwm Gwaun', 'Rhes feini Parc-y-Meirw ar hyd clawdd y cae uwchben Cwm Gwaun', 330, 247),
