@@ -18,6 +18,6 @@ FAQ = {
         ("How is Bleddyn ap Cynfyn remembered?",
          "Bleddyn ruled Gwynedd and Powys until he was slain in 1075. Brut y Tywysogion calls him the mildest and most clement of kings, a defender of widows, orphans and the weak. He was one of the few princes who amended the laws of Hywel Dda, and the line he founded ruled Powys until the fourteenth century.",
          "Sut y cofir Bleddyn ap Cynfyn?",
-         "Rheolodd Bleddyn Wynedd a Phowys nes ei ladd yn 1075. Geilw Brut y Tywysogion ef y mwyaf tirion a thrugarog o’r brenhinoedd, amddiffynnydd gweddwon, plant amddifad a’r gwan. Roedd yn un o’r ychydig dywysogion a ddiwygiodd gyfreithiau Hywel Dda, a rheolodd y llinach a sefydlodd Bowys hyd y bedwaredd ganrif ar ddeg."),
+         "Rheolodd Bleddyn Wynedd a Phowys nes ei ladd yn 1075. Geilw Brut y Tywysogion ef y mwyaf tirion a thrugarog o’r brenhinoedd, amddiffynnydd gweddwon, plant amddifad a’r gwan. Roedd yn un o’r ychydig dywysogion a ddiwygiodd gyfreithiau Hywel Dda, a rheolodd y llinach a sefydlodd ef Bowys hyd y bedwaredd ganrif ar ddeg."),
     ],
 }

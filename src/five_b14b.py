@@ -846,7 +846,7 @@ ADD["battle:aberllech"] = dict(
         "Before 1106 he had founded a borough at Brecon and given Battle Abbey the means to set up a cell there. A monk of Battle named Roger was given the church of St John the Evangelist near the castle, and with his fellow monk Walter he rebuilt it, until a priory stood there with Walter as its first prior.[[cite:f14b-lloyd2-brecon]]",
         "Bernard kept Talgarth, the old capital of Brycheiniog, in his own hands, and shared out much of the rest among his knights: Picard held Ystrad Yw Uchaf from Tretower in the vale of the Rhiangoll, Roger of Baskerville held land between Brecon and Talgarth, and later the Clifford family held Cantref Selyf from Bronllys above the Llynfi.[[cite:f14b-lloyd2-brecon]]",
         "## The Hill Country Holds",
-        "Yet the hills above stayed with the family of the victors. Their country, Lloyd wrote, was Buellt and the land between the Wye and the Severn, and from it, through Madog ab Idnerth, sprang the later princes of Maelienydd and Elfael. The sons of Idnerth had shown at Aber Llech that the Cymry of these lands would not be held without a fight.[[cite:f14b-lloyd2-1095]]",
+        "Yet the hills above stayed with the family of the victors. The sons of Idnerth had shown at Aber Llech that the Cymry of these lands would not be held without a fight.[[cite:f14b-lloyd2-1095]]",
     ],
     cy=[
         "## Y flwyddyn cynt",
@@ -862,7 +862,7 @@ ADD["battle:aberllech"] = dict(
         "Cyn 1106 roedd wedi sefydlu bwrdeistref yn Aberhonddu a rhoi i Abaty Battle y modd i sefydlu cell yno. Rhoddwyd eglwys Ioan Efengylydd ger y castell i fynach o Battle o’r enw Roger, a chyda’i gyd-fynach Walter fe’i hailadeiladodd, nes bod priordy’n sefyll yno a Walter yn brior cyntaf arno.[[cite:f14b-lloyd2-brecon]]",
         "Cadwodd Bernard Dalgarth, hen brifddinas Brycheiniog, yn ei ddwylo ei hun, a rhannu llawer o’r gweddill rhwng ei farchogion: daliai Picard Ystrad Yw Uchaf o Dretŵr yng nghwm Rhiangoll, daliai Roger o Baskerville dir rhwng Aberhonddu a Thalgarth, ac yn ddiweddarach daliai teulu Clifford Gantref Selyf o Fronllys uwchben y Llynfi.[[cite:f14b-lloyd2-brecon]]",
         "## Y bryniau’n dal",
-        "Eto arhosodd y bryniau uwchben gyda theulu’r buddugwyr. Eu gwlad, ysgrifennodd Lloyd, oedd Buellt a’r tir rhwng Gwy a Hafren, ac ohoni, drwy Fadog ab Idnerth, y daeth tywysogion diweddarach Maelienydd ac Elfael. Roedd meibion Idnerth wedi dangos yn Aber Llech na ellid dal Cymry’r tiroedd hyn heb frwydr.[[cite:f14b-lloyd2-1095]]",
+        "Eto arhosodd y bryniau uwchben gyda theulu’r buddugwyr. Roedd meibion Idnerth wedi dangos yn Aber Llech na ellid dal Cymry’r tiroedd hyn heb frwydr.[[cite:f14b-lloyd2-1095]]",
     ],
 )
 
@@ -971,7 +971,7 @@ ADD["battle:hiraethwy1034"] = dict(
         "Gydag ef, ysgrifennodd Lloyd, nid oedd gan linach Hywel Dda neb ar ôl ar y pryd i’w roi yn ei le, a gallai fod wedi ymddangos bod ffordd glir o flaen Gruffudd ap Llywelyn.[[cite:f14b-lloyd2-hywel]]",
         "## Mab Rhydderch",
         "Ond cododd tŷ arall Hiraethwy eto yn awr. Y flwyddyn wedi Aber Tywi daeth cystadleuydd newydd ymlaen: Gruffudd, mab Rhydderch ab Iestyn, a allai, fel Gruffudd ap Llywelyn, alw ar gof tad a fu’n teyrnasu’n ogoneddus.[[cite:f14b-lloyd2-hywel]]",
-        "Yn Erging a Gwent Uchaf yr oedd tiroedd ei deulu, ac eto cododd deimlad Deheubarth gyfan o’i blaid, a thyfodd y mudiad mor gryf nes i Ruffudd ap Llywelyn geisio cymorth y Saeson yn 1046. Aeth yr Iarll Swegen, mab Godwine, gydag ef drwy dde Cymru i’w ddarostwng.[[cite:f14b-lloyd2-hywel]]",
+        "Yn Erging a Gwent Uchaf yr oedd tiroedd ei deulu, ac eto cododd teimlad Deheubarth gyfan o’i blaid, a thyfodd y mudiad mor gryf nes i Ruffudd ap Llywelyn geisio cymorth y Saeson yn 1046. Aeth yr Iarll Swegen, mab Godwine, gydag ef drwy dde Cymru i’w ddarostwng.[[cite:f14b-lloyd2-hywel]]",
         "Mae Llyfr Llandaf yn cofio’r Gruffudd hwn hefyd. Wrth ochr rhodd ei dad ger Llanfocha, mae’n dangos ‘Grifud rex morcanhuc filius riderch’, y Brenin Gruffudd o Forgannwg, mab Rhydderch, yn dyst i rodd arall i’r Esgob Joseff, o dir ar lan afon Mynwy gyferbyn â Llanoronwy.[[cite:f14b-lloyd2-hywel]]",
         "Ni pharhaodd yr heddwch a ddilynodd. Y flwyddyn ganlynol syrthiodd uchelwyr Ystrad Tywi, mor anhydrin ag erioed yn eu hannibyniaeth, fel y dywedodd Lloyd, yn sydyn ar osgordd brenin y gogledd a lladd 140 ohonynt. Torrwyd ei awdurdod yn y de am y tro, ac am yr wyth mlynedd nesaf Gruffudd ap Rhydderch a deyrnasai fel brenin Deheubarth.[[cite:f14b-lloyd2-hywel]]",
         "## Brenin y de",

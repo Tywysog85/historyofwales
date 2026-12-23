@@ -578,7 +578,7 @@ ADD["battle:camddwr"] = dict(
         "Ychwanegodd Lloyd ei fod yn un o’r ychydig iawn o dywysogion Cymru y gwyddys iddynt ddiwygio cyfraith Hywel, prawf cadarn o’i ofal dros ei bobl, ac iddo sefydlu llinach ym Mhowys a barhaodd hyd y bedwaredd ganrif ar ddeg.[[cite:f15a-lloyd2-carn]]",
         "## Rhyd-y-Meirch",
         "Ble yn union yr ymladdwyd y Camddwr, nid yw’r cronicl yn dweud. Ond gosododd Samuel Lewis, gan ysgrifennu yn 1849, y frwydr ym mhlwyf Llanddewi Brefi, lle gelwid un drefgordd yn Doethïe-Camddwr ar ôl y nant.[[cite:f15a-lewis-brefi]]",
-        "Yno, meddai, croesodd meibion Cadwgan y Camddwr wrth ryd a elwid o hyd yn Rhyd-y-Meirch, ac ar y lan orllewinol roedd olion amddiffynfa o’r enw Castell, a godwyd gan Rhys a Rhydderch y pryd hwnnw.[[cite:f15a-lewis-brefi]]",
+        "Yno, meddai, croesodd meibion Cadwgan y Camddwr wrth ryd a elwid o hyd yn Rhyd-y-Meirch, ac ar y lan orllewinol roedd olion amddiffynfa o’r enw Castell, a godwyd gan Rys a Rhydderch y pryd hwnnw.[[cite:f15a-lewis-brefi]]",
         "Os oedd Lewis yn iawn, safodd tywysogion y de wrth nant fynydd droellog yng nghanol Ceredigion, heb fod ymhell o’r bryn lle pregethodd Dewi, a chadwodd enwau’r rhyd a’r gaer y cof am y flwyddyn lawn honno am bron wyth gan mlynedd.[[cite:f15a-lewis-brefi]][[cite:b3e-morgan-camddwr]]",
     ],
 )

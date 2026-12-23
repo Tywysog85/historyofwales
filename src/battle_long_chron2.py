@@ -104,7 +104,7 @@ LONG["ial1157"] = dict(
     en=[
         "In 1157, as Henry II’s great army went home from Gwynedd, Iorwerth Goch ap Maredudd of Powys came back to the castle Owain Gwynedd had built in Iâl and burned it. With that, Powys had its land of Iâl back.[[cite:ch2-brut-1156,pm-madogm-dwb]]",
         "## Iâl",
-        "Iâl, the land of the upper Alun between the Vale of Clwyd and the Dee, was part of Powys, and lay right on its border with Gwynedd.[[cite:pm-madogm-dwb]] In 1149, the Brut says, Owain Gwynedd ‘built a castle in Yale’, and the Dictionary of Welsh Biography tells us he took Tegeingl and Iâl that year.[[cite:ch2-brut-1156,g04-dwb-owaingwynedd]]",
+        "Iâl, the land of the upper Alun between the Vale of Clwyd and the Dee, was part of Powys, and lay right on its border with Gwynedd.[[cite:pm-madogm-dwb]] In 1149, the Brut says, Owain Gwynedd ‘built a castle in Yale’, and the Dictionary of Welsh Biography records that he took Tegeingl and Iâl that year.[[cite:ch2-brut-1156,g04-dwb-owaingwynedd]]",
         "That castle was Tomen y Rhodwydd, at the south end of the Vale of Clwyd. Madog ap Maredudd, the last king of all Powys, felt its threat, and for a time he lost his lands in Iâl.[[cite:pm-madogm-dwb]]",
         "## The brothers of Powys",
         "Madog was the son of Maredudd ap Bleddyn ap Cynfyn, and ruled Powys from 1132. His great concern, above all in 1149 to 1157, was the defence of Powys against Owain Gwynedd.[[cite:pm-madogm-dwb]] In 1149 he and Earl Ranulf of Chester rose against Owain, and their men were beaten at Coleshill.[[cite:ch1-brut-carmarthen]]",
@@ -255,7 +255,7 @@ LONG["cefnrhestr1159"] = dict(
         "> After that they offered a truce to Rhys, which he accepted; and he permitted his men to return to their country. | Brut y Tywysogion, the year 1158",
         "It was not a defeat but a stand. Rhys kept his army, his name and his lands in Cantref Mawr, and the men he faced had to come to him with terms.",
         "## The road to 1165",
-        "Within a few years the king’s peace broke for good. In the rising of 1164 and 1165 Rhys took Ceredigion and Emlyn with Cardigan and Cilgerran, and after 1171 Henry II made him justice of South Wales, the leading Welsh ruler of his day.[[cite:g07-dwb-rhys]] The day on Cefn Rhestr, when an army of earls would not come up the hill, showed the king what kind of man he had to deal with.",
+        "Within a few years the king’s peace broke for good. In the rising of 1164 and 1165 Rhys took Ceredigion and Emlyn with Cardigan and Cilgerran, and after 1171 Henry II made him justice of South Wales, the leading Welsh ruler of his day.[[cite:g07-dwb-rhys]]",
     ],
     cy=[
         "Yn 1159 llosgodd yr Arglwydd Rhys y cestyll a gododd y Normaniaid ar draws Dyfed a gwarchae ar Gaerfyrddin. Daeth byddin fawr o bum iarll yn ei erbyn. Gosododd Rhys ei wŷr ar fynydd Cefn Rhestr, ac aeth yr ieirll, heb feiddio cyrchu’r lle yr oedd Rhys, adref a chynnig cadoediad iddo.[[cite:ch2-brut-1158]]",
@@ -277,7 +277,7 @@ LONG["cefnrhestr1159"] = dict(
         "> Odyna kynnic kygreir y Rys a orugant ac ynteu ae kymerth. A chenattau y wyr a wnaeth ymchoelut y gwlat. | Brut y Tywysogion, Llyfr Coch Hergest, y flwyddyn 1158",
         "Nid gorchfygiad oedd hyn ond safiad. Cadwodd Rhys ei fyddin, ei enw a’i diroedd yn y Cantref Mawr, a bu’n rhaid i’r gwŷr a wynebai ddod ato â thelerau.",
         "## Y ffordd i 1165",
-        "Ymhen ychydig flynyddoedd torrodd heddwch y brenin am byth. Yng ngwrthryfel 1164 a 1165 cymerodd Rhys Geredigion ac Emlyn gydag Aberteifi a Chilgerran, ac wedi 1171 gwnaeth Harri II ef yn ustus y Deheubarth, prif reolwr Cymreig ei ddydd.[[cite:g07-dwb-rhys]] Dangosodd y dydd ar Gefn Rhestr, pan na ddeuai byddin o ieirll i fyny’r bryn, i’r brenin pa fath o ŵr yr oedd yn ymwneud ag ef.",
+        "Ymhen ychydig flynyddoedd torrodd heddwch y brenin am byth. Yng ngwrthryfel 1164 a 1165 cymerodd Rhys Geredigion ac Emlyn gydag Aberteifi a Chilgerran, ac wedi 1171 gwnaeth Harri II ef yn ustus y Deheubarth, prif reolwr Cymreig ei ddydd.[[cite:g07-dwb-rhys]]",
     ],
 )
 

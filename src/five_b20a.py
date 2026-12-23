@@ -678,7 +678,7 @@ ADD["battle:mynyw1012"] = dict(
         "In those years men from outside the old royal line of Rhodri Mawr took power in the south and in the north. One of "
         "them, Aeddan ap Blegywryd, ruled for some years, though nobody knows how many, until Llywelyn ap Seisyll overcame "
         "him in 1018.[[cite:f20a-lloyd1-veil]]",
-        "The raid of Entris and Ubis on Mynyw fell in those dark years, when the history of Deheubarth is hidden from us, "
+        "The raid of Entris and Ubis on Mynyw fell in those dark years, when the history of Deheubarth is hidden, "
         "and the chronicle names no king of the south who came to the defence of the church.[[cite:f20a-lloyd1-veil]][[cite:b3d-brut-1011]]",
         "## Llywelyn ap Seisyll",
         "The man who brought order back to the south was Llywelyn ap Seisyll. Nothing is known of his father, but his mother "
@@ -715,7 +715,7 @@ ADD["battle:mynyw1012"] = dict(
         "Yn y blynyddoedd hynny cipiodd dynion y tu allan i hen linach frenhinol Rhodri Mawr rym yn y de ac yn y gogledd. "
         "Teyrnasodd un ohonynt, Aeddan ap Blegywryd, am rai blynyddoedd, er na ŵyr neb faint, nes i Lywelyn ap Seisyll ei "
         "orchfygu yn 1018.[[cite:f20a-lloyd1-veil]]",
-        "Yn y blynyddoedd tywyll hynny y daeth cyrch Entris ac Ybis ar Fynyw, pan yw hanes Deheubarth ynghudd rhagom, ac "
+        "Yn y blynyddoedd tywyll hynny y daeth cyrch Entris ac Ybis ar Fynyw, pan yw hanes Deheubarth ynghudd, ac "
         "nid yw’r cronicl yn enwi’r un brenin o’r de a ddaeth i amddiffyn yr eglwys.[[cite:f20a-lloyd1-veil]][[cite:b3d-brut-1011]]",
         "## Llywelyn ap Seisyll",
         "Llywelyn ap Seisyll a ddaeth â threfn yn ôl i’r de. Ni wyddys dim am ei dad, ond roedd ei fam Prawst, yn ôl yr "
@@ -1049,7 +1049,7 @@ ADD["battle:driefontein1900"] = dict(
     cy=[
         "## Poplars Grove",
         "Roedd y ffordd i Driefontein wedi mynd drwy Poplars Grove. Yno gyrrwyd y Boeriaid o safle cryf, ac ysgrifennodd "
-        "Doyle mai’r peth gorau ar ochr Prydain y diwrnod hwnnw oedd ymdaith Chweched Adran Kelly-Kenny, adran Catrawd Cymru "
+        "Doyle mai’r peth gorau ar ochr Prydain y diwrnod hwnnw oedd ymdaith Chweched Adran Kelly-Kenny, adran y Gatrawd Gymreig "
         "ei hun, a gerddodd am ddeg awr heb fawr o seibiant.[[cite:f20a-doyle-bloem]][[cite:b3l-abw-welsh]]",
         "Roedd yr Arglwydd Roberts wedi ennill deuddeg neu bymtheg milltir ar y ffordd i Bloemfontein, ac wedi dangos am y "
         "tro cyntaf cyn lleied y gallai byddin y Boeriaid ei wneud mewn tir agored, lle gallai niferoedd gyfrif. Costiodd y "
@@ -1077,7 +1077,7 @@ ADD["battle:driefontein1900"] = dict(
         "Doyle, daeth rhyddhau Kimberley, Paardeberg, Poplars Grove a Driefontein, ac yna ddeugain milltir o gerdded mewn "
         "deuddydd.[[cite:f20a-doyle-bloem]]",
         "## Y Cymry ar y blaen",
-        "Bu Catrawd Cymru ar flaen y cyfan, yn Paardeberg, yn Poplars Grove ac ar y grib yn Driefontein, lle daliai, yng "
+        "Bu’r Gatrawd Gymreig ar flaen y cyfan, yn Paardeberg, yn Poplars Grove ac ar y grib yn Driefontein, lle daliai, yng "
         "ngeiriau Stirling, safle o anrhydedd. Agorodd y dynion a syrthiodd yno ym Mawrth 1900 y ffordd a ddilynodd y fyddin "
         "gyfan i Bloemfontein.[[cite:b3l-abw-welsh]][[cite:f20a-doyle-bloem]]",
     ],

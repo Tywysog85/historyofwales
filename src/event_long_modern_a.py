@@ -556,8 +556,6 @@ LONG["The message of peace and goodwill"] = dict(
         "The first message, then called the Children’s World Wireless Message, went out on 28 June 1922 at the suggestion of the Rev. Gwilym Davies. It was broadcast from the wireless station at Leafield, after plans to send it from Caernarfon fell through, and from the newly equipped Eiffel Tower.[[cite:g35-wcia-peace,ma-peace-nlw]]",
         "In 1924 it was broadcast by the BBC for the first time. Today it is put into more than 50 languages and shared every 18 May.[[cite:ma-peace-nlw,g35-urdd-peacehistory]]",
         "!! carmarthen",
-        "## The Urdd and the world",
-        "In 1925 the Urdd and the League of Nations broadcast it together. The centenary message of 2022 was put into 101 languages.[[cite:ma-urdd-history]]",
     ],
     cy=[
         "Yn 1922 anfonodd plant Cymru eu neges gyntaf o heddwch ac ewyllys da at blant y byd. Mae wedi mynd allan bob blwyddyn ers hynny, yn ddi-feth.[[cite:ma-peace-nlw,wr-urdd]]",
@@ -569,8 +567,6 @@ LONG["The message of peace and goodwill"] = dict(
         "Aeth y neges gyntaf, a elwid bryd hynny yn Children’s World Wireless Message, allan ar 28 Mehefin 1922 ar awgrym y Parch. Gwilym Davies. Fe’i darlledwyd o’r orsaf ddiwifr yn Leafield, wedi i’r cynllun i’w hanfon o Gaernarfon fethu, ac o Dŵr Eiffel, a oedd newydd gael offer diwifr.[[cite:g35-wcia-peace,ma-peace-nlw]]",
         "Yn 1924 fe’i darlledwyd gan y BBC am y tro cyntaf. Heddiw caiff ei throi i fwy na 50 o ieithoedd a’i rhannu bob 18 Mai.[[cite:ma-peace-nlw,g35-urdd-peacehistory]]",
         "!! carmarthen",
-        "## Yr Urdd a’r byd",
-        "Yn 1925 darlledodd yr Urdd a Chynghrair y Cenhedloedd hi ar y cyd. Rhoddwyd neges y canmlwyddiant yn 2022 mewn 101 o ieithoedd.[[cite:ma-urdd-history]]",
     ],
     refs=[ENCYC, JOHN_DAVIES],
 )

@@ -198,8 +198,8 @@ ADD["battle:cyngen850"] = dict(
         "or his brother, Gwriad were killed by the English. When the English were routed some years later, the victory "
         "was hailed as ‘God’s vengeance for the slaughter of Rhodri’.[[cite:f14a-lloyd1-merfyn]]",
         "The Northmen came again and again, but they left few marks on the land. Lloyd noted that between Bardsey and "
-        "Fishguard there is not one place-name of Norse origin, unless Harlech is one.[[cite:f14a-lloyd1-merfyn]] The coast "
-        "where Cyngen fell stayed in the hands of the Cymry, and the kings who came after him made sure of it.",
+        "Fishguard there is not one place-name of Norse origin, unless Harlech is one.[[cite:f14a-lloyd1-merfyn]] The coasts "
+        "the heathen raided stayed in the hands of the Cymry, and the kings who came after him made sure of it.",
     ],
     cy=[
         "## Powys yn nyddiau Cyngen",
@@ -234,7 +234,7 @@ ADD["battle:cyngen850"] = dict(
         "‘dial Duw am ladd Rhodri’.[[cite:f14a-lloyd1-merfyn]]",
         "Daeth y Llychlynwyr dro ar ôl tro, ond prin oedd yr olion a adawsant ar y tir. Nododd Lloyd nad oes yr un enw lle o "
         "darddiad Llychlynnaidd rhwng Enlli ac Abergwaun, oni bai fod Harlech yn un.[[cite:f14a-lloyd1-merfyn]] Arhosodd y "
-        "glannau lle cwympodd Cyngen yn nwylo’r Cymry, a gofalodd y brenhinoedd a ddaeth ar ei ôl am hynny.",
+        "glannau a ysbeiliodd y paganiaid yn nwylo’r Cymry, a gofalodd y brenhinoedd a ddaeth ar ei ôl am hynny.",
     ],
 )
 
@@ -295,7 +295,7 @@ ADD["battle:ial1157"] = dict(
         "oedd y lle; Castell Cefn Du oedd ei enw iddo, a chlywsai iddo berthyn i Owain Glyndŵr, camgymeriad am Owain Gwynedd "
         "yn ddiau. Yn 1693 ymwelodd y Parch. John Lloyd o Ruthun ag ef ac anfon disgrifiad ohono at Edward Lhuyd. Yn "
         "ddiweddarach eto rhannwyd Buddugre rhwng arglwydd y cwmwd a mynaich Glyn y Groes.[[cite:f14a-lloyd2-ial]]",
-        "## Iorwerth Goch",
+        "## Iorwerth, Penteulu Madog",
         "Casglodd Lloyd yr hyn sy’n hysbys am y gŵr a’i llosgodd. Mab Maredudd o Bowys oedd Iorwerth Goch, a dywed y "
         "rhamant Breuddwyd Rhonabwy nad oedd ganddo dir ei hun yn amser ei frawd Madog, ond iddo wasanaethu fel penteulu, "
         "capten gosgordd y llys.[[cite:f14a-lloyd2-1157]]",
@@ -303,7 +303,7 @@ ADD["battle:ial1157"] = dict(
         "ngeiriau’r bardd Gwalchmai, o gopa Pumlumon hyd byrth Caer, ac o oleuadau Bangor uchel ei tho hyd derfyn "
         "Meirionnydd; Bangor Is-coed yw Bangor y gerdd.[[cite:f14a-lloyd2-ial]]",
         "Yn haf 1157 roedd gan Harri II o’i blaid dywysogion Gogledd Cymru a safai yn erbyn Owain: ei frawd Cadwaladr, "
-        "Madog, brawd Madog, Iorwerth Goch, a Hywel o Arwystli. Wedi i’r brenin fynd adref, trawodd Iorwerth y castell a "
+        "Madog, Iorwerth Goch, brawd Madog, a Hywel o Arwystli. Wedi i’r brenin fynd adref, trawodd Iorwerth y castell a "
         "godwyd yn 1149 yn arwydd o oruchafiaeth Gwynedd, a chyda hynny collodd Owain yr hyn a enillasai’n ddiweddar rhwng "
         "Clwyd a Dyfrdwy.[[cite:f14a-lloyd2-1157]]",
         "## Y cymylau’n cilio",
