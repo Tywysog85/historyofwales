@@ -6,7 +6,27 @@ import html
 import os
 import re
 
-TT = re.compile(r"<title>(.*?)</title>", re.S)
+TT = re.compile(r"<title\b[^>]*>(.*?)</title>", re.S | re.I)
+_META = re.compile(r"<meta\b[^>]*>", re.I)
+_SKIP = re.compile(r"<!--.*?-->|<(script|style)\b.*?</\1\s*>", re.S | re.I)
+
+
+def head(s):
+    """The page's <head> without its scripts, styles and comments, so words inside them are never taken for tags."""
+    s = _SKIP.sub("", s)
+    return re.split(r"</head\s*>|<body\b", s, maxsplit=1, flags=re.I)[0]
+
+
+def left_out(h):
+    """True for a page that search engines are told to leave out, or that only forwards: read from its own <meta> tags,
+    never from the word "noindex" somewhere in the page (Ifan, 22 Dec 2026, item 46)."""
+    for m in _META.findall(h):
+        a = {k.lower(): v.lower() for k, _q, v in re.findall(r"""([\w-]+)\s*=\s*(["'])(.*?)\2""", m, re.S)}
+        if a.get("name") in ("robots", "googlebot") and re.search(r"\b(?:noindex|none)\b", a.get("content", "")):
+            return True
+        if a.get("http-equiv") == "refresh":
+            return True
+    return False
 
 
 def check(out):
@@ -17,8 +37,8 @@ def check(out):
                 continue
             p = os.path.relpath(os.path.join(d, f), out).replace(os.sep, "/")
             with open(os.path.join(d, f), encoding="utf-8") as fh:
-                s = fh.read(40000)   # the home page's title comes after a long inline script (was 6000: a false "no title")
-            if 'http-equiv="refresh"' in s or "noindex" in s or "google-site-verification" in s or f.startswith(("google", "yandex")):
+                s = head(fh.read())
+            if left_out(s) or f.startswith(("google", "yandex")):   # google…, yandex…: ownership files, not pages
                 continue
             m = TT.search(s)
             if not m or not m.group(1).strip():

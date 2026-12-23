@@ -403,6 +403,9 @@ LONG["town-bala"] = dict(rich=True, en=[
     "In 1800 Mary Jones, fifteen years old and a weaver’s daughter, walked more than twenty miles barefoot from Llanfihangel-y-Pennant to buy a Welsh Bible from Thomas Charles of Bala. Her walk moved Charles to plead for more Welsh Bibles, and the British and Foreign Bible Society was founded in 1804.[[cite:g13-cam-maryjones,g12-cu-bala,pv-charles-dwb]]",
     "## Michael D. Jones and Tom Ellis",
     "Michael D. Jones, principal of the Independent College at Bala and father of the national awakening, played a leading part in the movement that founded Y Wladfa in Patagonia, where the Mimosa landed its settlers in 1865. Tom Ellis, MP for Meirionnydd and a leader in Welsh life, was born at Cefnddwysarn nearby; at Bala in 1890 he called for a legislative assembly for Wales, and his statue stands in the High Street.[[cite:pi-mdj-dwb,ib-walescom,pi-tell-dwb]]",
+    "## The Irish prisoners of 1916",
+    "In June 1916 trains full of Irish prisoners came through Bala on the way to Frongoch, a few miles up the Tryweryn valley. One evening that summer a large crowd met a party of them on the station platform to give them a friendly welcome. The camp emptied on 23 December, in time for Christmas.[[cite:lr-fro-torna,lr-fro-beas]]",
+    "-> story-frongoch-camp.html | Frongoch: Michael Collins and the Irish prisoners",
     "## Visiting",
     "At the south-east end of the town rises Tomen y Bala, a high mound once crowned by a fort. The Calvinistic Methodist college was founded here in 1837, and the great yearly meeting of the Calvinistic Methodists of Wales, the Bala Association, was held in the town.[[cite:g23-lewis-bala]] Llyn Tegid, three and a half miles long, is the largest natural lake in Wales, popular for paddleboarding, canoeing, windsurfing and fishing, and it is one of only six places in Britain where the fish Coregonus lavaretus is found.[[cite:g23-eryri-tegid,g23-ramsar-tegid]]",
 ], cy=[
@@ -416,6 +419,9 @@ LONG["town-bala"] = dict(rich=True, en=[
     "Yn 1800 cerddodd Mary Jones, merch i wehyddion a hithau’n bymtheg oed, dros ugain milltir yn droednoeth o Lanfihangel-y-Pennant i brynu Beibl Cymraeg gan Thomas Charles o’r Bala. Symbylodd ei thaith Charles i bledio am ragor o Feiblau Cymraeg, a sefydlwyd y Feibl Gymdeithas Frutanaidd a Thramor yn 1804.[[cite:g13-cam-maryjones,g12-cu-bala,pv-charles-dwb]]",
     "## Michael D. Jones a Tom Ellis",
     "Bu Michael D. Jones, prifathro Coleg yr Annibynwyr yn y Bala a thad y deffroad cenedlaethol, yn flaenllaw yn y mudiad a sefydlodd y Wladfa ym Mhatagonia, lle glaniodd y Mimosa ei hymfudwyr yn 1865. Ganed Tom Ellis, aelod seneddol Meirionnydd ac un o arweinwyr bywyd Cymru, yng Nghefnddwysarn gerllaw; yn y Bala yn 1890 galwodd am gynulliad deddfwriaethol i Gymru, ac mae ei gerflun yn sefyll yn y Stryd Fawr.[[cite:pi-mdj-dwb,ib-walescom,pi-tell-dwb]]",
+    "## Carcharorion Iwerddon, 1916",
+    "Ym Mehefin 1916 daeth trenau’n llawn carcharorion o Iwerddon drwy’r Bala ar eu ffordd i Frongoch, ychydig filltiroedd i fyny cwm Tryweryn. Un noson yr haf hwnnw daeth tyrfa fawr i gwrdd â chriw ohonynt ar blatfform yr orsaf a’u croesawu’n gyfeillgar. Gwagiodd y gwersyll ar 23 Rhagfyr, mewn pryd i’r Nadolig.[[cite:lr-fro-torna,lr-fro-beas]]",
+    "-> story-frongoch-camp.html | Frongoch: Michael Collins a charcharorion Iwerddon",
     "## Ymweld",
     "Ym mhen de-ddwyreiniol y dref cyfyd Tomen y Bala, twmpath uchel a fu unwaith yn gaer. Sefydlwyd coleg y Methodistiaid Calfinaidd yma yn 1837, a chynhelid cyfarfod blynyddol mawr Methodistiaid Calfinaidd Cymru, Cymdeithasfa’r Bala, yn y dref.[[cite:g23-lewis-bala]] Llyn Tegid, tair milltir a hanner o hyd, yw llyn naturiol mwyaf Cymru, poblogaidd am badlfyrddio, canŵio, hwylfyrddio a physgota, ac mae’n un o chwe lle’n unig ym Mhrydain lle mae’r pysgodyn Coregonus lavaretus i’w gael.[[cite:g23-eryri-tegid,g23-ramsar-tegid]]",
 ])

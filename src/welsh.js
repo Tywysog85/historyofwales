@@ -134,13 +134,21 @@
       var go = b.getAttribute("data-wotd-go");
       back = Math.max(0, Math.min(7, back + +go)); draw(go);
     });
-    cards.push(function (k) { back = k; draw("1"); });
+    cards.push({ go: function (k) { back = k; draw("1"); },
+      /* a new day: a card showing today's word changes to the new one; a word the reader stepped back to stays, now a day older;
+         the keyboard's place is kept only if it was already on this card's arrows (item 43, 23 Dec 2026) */
+      day: function (days) {
+        var f = document.activeElement, on = f && el.contains(f) ? f.getAttribute("data-wotd-go") : null;
+        if (back) back = back + days > 7 ? 0 : back + days;
+        draw(on);
+      } });
     draw();
   });
   /* the last seven days, as a list (welsh.html) */
   /* each day in the list carries its real date, and the list is drawn again just after midnight, so a page left open
      overnight never shows a word against the wrong day (review list 8, no. 188) */
   var dayNo = function (d) { return Math.round(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5); };
+  var weeks = [], shown = dayNo(new Date());
   [].forEach.call(document.querySelectorAll("[data-wotd-week]"), function (el) {
     function week() {
     var h = "";
@@ -151,13 +159,20 @@
     el.innerHTML = h;
     }
     week();
-    (function tick() { var n = new Date(), m = new Date(n.getFullYear(), n.getMonth(), n.getDate() + 1, 0, 0, 5); setTimeout(function () { week(); cards.forEach(function (go) { go(0); }); tick(); }, m - n); })();
+    weeks.push(week);
     el.addEventListener("click", function (ev) {
       var b = ev.target.closest("[data-wotd-pick]"); if (!b) return;
       var k = Math.max(0, Math.min(7, dayNo(new Date()) - +b.getAttribute("data-wotd-pick")));
-      cards.forEach(function (go) { go(k); });
+      cards.forEach(function (c) { c.go(k); });
       var c = document.querySelector("[data-wotd]");
       if (c && c.scrollIntoView) c.scrollIntoView({ block: "nearest", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
     });
   });
+  /* the day has changed: just after midnight, or when a tab left open is looked at again; on the home page as well as Learn Welsh */
+  function newDay() { var n = dayNo(new Date()), by = n - shown; if (!by) return; shown = n; weeks.forEach(function (w) { w(); }); cards.forEach(function (c) { c.day(by); }); }
+  if (cards.length || weeks.length) {
+    (function tick() { var n = new Date(), m = new Date(n.getFullYear(), n.getMonth(), n.getDate() + 1, 0, 0, 5); setTimeout(function () { newDay(); tick(); }, m - n); })();
+    document.addEventListener("visibilitychange", function () { if (!document.hidden) newDay(); });
+    window.addEventListener("pageshow", function (ev) { if (ev.persisted) newDay(); });
+  }
 })();
