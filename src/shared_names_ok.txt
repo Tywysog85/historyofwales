@@ -46,6 +46,8 @@ en/places/sling-and-the-stones-of-arfon.html /en/people/dafydd-ddu-eryri
 en/long-reads/cochwillan-hall.html /en/people/william-herbert
 en/places/standing-stones-of-llanfechell.html /en/places/cantref-cemais-mon
 en/places/standing-stones-of-llanfechell.html /en/people/william-jones
+en/long-reads/vairdre-book-george-owen.html /en/places/cantref-cemais-dyfed
+en/long-reads/vairdre-book-george-owen.html /en/places/newport-castle-pembrokeshire
 # Cymraeg links, each read in its sentence on 23 Dec 2026 when the check began to read Cymraeg pages too
 cy/a-z.html /cy/pobl/caratacus
 cy/battles.html /cy/pobl/caratacus
@@ -106,3 +108,6 @@ cy/pobl/index.html /cy/pobl/caradog-griffith-rhys-jones
 cy/pobl/talhaiarn.html /cy/pobl/caradog-griffith-rhys-jones
 cy/questions.html /cy/pobl/caratacus x2
 cy/wales-in-10.html /cy/pobl/caratacus
+cy/erthyglau/eglwys-mael-a-sulien-cwm.html /cy/pobl/sulien-sant x3
+cy/erthyglau/llyfr-vairdre-george-owen.html /cy/trefi/rhuddlan
+en/long-reads/church-of-mael-and-sulien-cwm.html /en/people/sulien-sant x3

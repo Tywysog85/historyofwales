@@ -234,7 +234,7 @@ ADD["person:dunod-fawr"] = dict(
         "[[cite:g64-wcd-dunod]]",
         "Roedd Arfderydd yn un o frwydrau mawr y Gogledd. Ymladdodd Gwenddoleu fab Ceidio yno yn erbyn Gwrgi a Pheredur, "
         "meibion Eliffer Gosgorddfawr, ‘ac efallai Rhydderch Hael’, a syrthiodd. Mae’r Trioedd yn cofio’r cwmwl llwch "
-        "enfawr a gododd ei lu, ac yn dweud i’w osgordd o un cant ar hugain o wŷr ymladd ymlaen am bythefnos a mis wedi "
+        "enfawr a gododd ei lu, ac yn dweud i’w osgordd o ddwy fil a chant o wŷr ymladd ymlaen am bythefnos a mis wedi "
         "lladd eu harglwydd, un o Dair Gosgordd Ffyddlon Ynys Prydain. Yn nhraddodiad Cymru Myrddin Wyllt oedd ei fardd."
         "[[cite:b3a-wcd-gwenddolau]]",
         "## Gwallog o Elfed",

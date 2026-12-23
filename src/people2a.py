@@ -264,7 +264,7 @@ PEOPLE = [
     "Gosododd ei ramadeg Lladin o’r Gymraeg, Antiquae Linguae Britannicae Rudimenta, 1621, a’i eiriadur mawr Cymraeg–Lladin, 1632, safonau’r Gymraeg ysgrifenedig am dri chan mlynedd. Helpodd hefyd i baratoi Beibl diwygiedig 1620 a ddarllenwyd gan bobl Cymru hyd yr ugeinfed ganrif."]),
  P("thomas-button", "tudor", "c. 1575–1634", "Sir Thomas Button", "Syr Thomas Button", "Explorer of Hudson Bay", "Fforiwr Bae Hudson", "Thomas_Button", "explore",
    "Sailor from St Lythans in the Vale of Glamorgan who led the 1612 voyage that explored the west of Hudson Bay, in search of the North-West Passage.",
-   "Morwr o Sain Lythan ym Mro Morgannwg a arweiniodd fordaith 1612 a fforiodd orllewin Bae Hudson, yn chwilio am y Fynedfa Ogledd-orllewinol.",
+   "Morwr o Sain Lythan ym Mro Morgannwg a arweiniodd fordaith 1612 a fforiodd orllewin Bae Hudson, yn chwilio am Dramwyfa’r Gogledd-orllewin.",
    ["Thomas Button of Dyffryn, St Lythans, was a sea captain in the service of Henry, Prince of Wales. In 1612 he led two ships into Hudson Bay to find the passage to Asia and to search for Henry Hudson, who had been lost there.",
     "He sailed right across the bay, and his crews were the first Europeans to reach its western shore. They wintered at the mouth of a river he named the Nelson, and he charted the coast, naming it New Wales. He later became admiral of the king’s ships on the Irish coast."],
    ["Capten llong yng ngwasanaeth Harri, Tywysog Cymru, oedd Thomas Button o’r Dyffryn, Sain Lythan. Yn 1612 arweiniodd ddwy long i Fae Hudson i chwilio am y fynedfa i Asia ac am Henry Hudson, a gollwyd yno.",

@@ -315,7 +315,7 @@ LONG["ybala"] = dict(
         "## Sons and daughters of Bala",
         "Betsi Cadwaladr, who nursed in the Crimean War, was born at Penrhiw near Bala in 1789, and the poet and scholar John Jones, Ioan Tegid, was born in the town in 1792. Tom Ellis, MP for Meirionnydd, born at nearby Cefnddwysarn, called at Bala in 1890 for a legislative assembly for Wales.[[cite:pi-betsi-dwb,pi-tegid-dwb,pi-tell-dwb]]",
         "## Visiting",
-        "The National Eisteddfod came to Y Bala in 1967, 1997 and 2009, and in front of Capel Tegid stands the statue of Thomas Charles, put up in 1875. Llyn Tegid is one of only six places in Britain for the rare gwyniad, and the Bala Lake Railway runs along its shore from Llanuwchllyn.[[cite:g73-eisteddfod-places,g78-james-walk,g23-ramsar-tegid,g25-blr]]",
+        "The National Eisteddfod came to Y Bala in 1967, 1997 and 2009, and in front of Capel Tegid stands the statue of Thomas Charles, put up in 1875. Llyn Tegid is the only lake in Wales where the rare gwyniad occurs naturally, and the Bala Lake Railway runs along its shore from Llanuwchllyn.[[cite:g73-eisteddfod-places,g78-james-walk,g23-ramsar-tegid,g25-blr]]",
     ],
     cy=[
         "Saif y Bala ym mhen gogleddol Llyn Tegid, llyn naturiol mwyaf Cymru, lle mae Dyfrdwy’n llifo allan ohono; ystyr yr enw, meddir, yw ‘llifo allan’. Tref Thomas Charles a phen taith Mary Jones oedd hi, a arweiniodd ei thaith at sefydlu Cymdeithas y Beibl Brydeinig a Thramor.[[cite:g23-lewis-bala,g23-ramsar-tegid,rv-charles-dwb,g13-cadw-maryjones]]",
@@ -333,7 +333,7 @@ LONG["ybala"] = dict(
         "## Meibion a merched y Bala",
         "Ganed Betsi Cadwaladr, a fu’n nyrsio yn Rhyfel y Crimea, ym Mhenrhiw ger y Bala yn 1789, a ganed y bardd a’r ysgolhaig John Jones, Ioan Tegid, yn y dref yn 1792. Galwodd Tom Ellis, AS Meirionnydd, a aned yng Nghefnddwysarn gerllaw, yn y Bala yn 1890 am gynulliad deddfwriaethol i Gymru.[[cite:pi-betsi-dwb,pi-tegid-dwb,pi-tell-dwb]]",
         "## Ymweld",
-        "Daeth yr Eisteddfod Genedlaethol i’r Bala yn 1967, 1997 a 2009, ac o flaen Capel Tegid saif cerflun Thomas Charles, a godwyd yn 1875. Mae Llyn Tegid yn un o ddim ond chwe lle ym Mhrydain i’r gwyniad prin, ac mae Rheilffordd Llyn Tegid yn rhedeg ar hyd ei lan o Lanuwchllyn.[[cite:g73-eisteddfod-places,g78-james-walk,g23-ramsar-tegid,g25-blr]]",
+        "Daeth yr Eisteddfod Genedlaethol i’r Bala yn 1967, 1997 a 2009, ac o flaen Capel Tegid saif cerflun Thomas Charles, a godwyd yn 1875. Llyn Tegid yw’r unig lyn yng Nghymru lle ceir y gwyniad prin yn naturiol, ac mae Rheilffordd Llyn Tegid yn rhedeg ar hyd ei lan o Lanuwchllyn.[[cite:g73-eisteddfod-places,g78-james-walk,g23-ramsar-tegid,g25-blr]]",
     ],
 )
 

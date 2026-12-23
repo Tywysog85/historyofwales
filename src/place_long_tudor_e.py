@@ -273,4 +273,6 @@ LONG["llanerchaeron"] = _page([
      "-> place-plas-newydd-anglesey.html | Plas Newydd, Môn, a ailgodwyd yn yr un blynyddoedd"),
     ("-> place-aberystwyth-university.html | Aberystwyth University and the Old College",
      "-> place-aberystwyth-university.html | Prifysgol Aberystwyth a’r Hen Goleg"),
+    ("-> place-nanteos.html | Nanteos, the Palladian house of the Powells near Aberystwyth",
+     "-> place-nanteos.html | Nanteos, tŷ Palladaidd y Powelliaid ger Aberystwyth"),
 ])

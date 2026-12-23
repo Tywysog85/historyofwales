@@ -7,6 +7,7 @@ A new pair is added to EN or CY; the build prints any row that still has two but
 import re
 
 EN = {
+    "place-clynnog.html": "St Beuno’s Church, Clynnog Fawr", "town-clynnog-fawr.html": "Clynnog Fawr (village)",
     "place-hendygwyn.html": "Whitland (historic site)", "town-whitland.html": "Whitland (town)",
     "place-caerwent.html": "Caerwent (Roman site)", "town-caerwent.html": "Caerwent (town)",
     "place-caerleon.html": "Caerleon (Roman site)", "town-caerleon.html": "Caerleon (town)",
@@ -23,6 +24,7 @@ EN = {
     "story-glyndwr.html": "Owain Glyndŵr (long read)", "person-owain-glyndwr.html": "Owain Glyndŵr (biography)",
 }
 CY = {
+    "place-clynnog.html": "Eglwys Beuno Sant, Clynnog Fawr", "town-clynnog-fawr.html": "Clynnog Fawr (pentref)",
     "place-caerwent.html": "Caer-went (safle Rhufeinig)", "town-caerwent.html": "Caer-went (tref)",
     "place-caerleon.html": "Caerllion (safle Rhufeinig)", "town-caerleon.html": "Caerllion (tref)",
     "town-llanwrtyd-wells.html": "Llanwrtyd (tref)", "story-llanwrtyd-wells.html": "Llanwrtyd (erthygl)",

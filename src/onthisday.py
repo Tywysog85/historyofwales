@@ -1674,6 +1674,13 @@ OTD += [
   "", "otd-gwilym-gwent"),
 ]
 
+OTD += [  # day 14 Dictionary people (23 December 2026, src/person_long_kings_f.py)
+ ("12-07", 1269, "died", "Gruffudd ap Madog", "Gruffudd ap Madog",
+  "Gruffudd ap Madog, lord of Powys Fadog and of Dinas Brân, dies on the same day as his brother Madog Fychan. The two are buried at Valle Crucis, the abbey their father founded.",
+  "Bu farw Gruffudd ap Madog, arglwydd Powys Fadog a Dinas Brân, ar yr un dydd â’i frawd Madog Fychan. Claddwyd y ddau yng Nglyn y Groes, yr abaty a sefydlodd eu tad.",
+  "person-gruffudd-ap-madog.html", "db2-brut-gruffudd"),
+]
+
 # The Welsh overseas (src/overseas.py): Edwyn Cynrig Roberts, Aaron Jenkins.
 from overseas import OTD as _OV_OTD, OTD_CITES as _OV_CITES  # noqa: E402
 OTD += _OV_OTD
