@@ -235,7 +235,7 @@ TOWNS = {
   T("New Quay", "Cei Newydd", "the new quay", "y cei newydd",
     "A shipbuilding village; Dylan Thomas lived here in 1944–45 and it helped shape Llareggub in Under Milk Wood.",
     "Pentref adeiladu llongau; bu Dylan Thomas yn byw yma yn 1944–45 a helpodd i lunio Llareggub yn Under Milk Wood.", ["person-dylan-thomas.html"]),
-  T("Tregaron", "Tregaron", "town on the river Caron", "tref ar afon Caron",
+  T("Tregaron", "Tregaron", "the town of Caron, the bishop-saint of its church (tref + Caron)", "tref Caron, esgob a sant ei heglwys (tref + Caron)",
     "A drovers’ town and the home of Henry Richard, the Apostle of Peace. Near the abbey of Strata Florida.",
     "Tref y porthmyn a chartref Henry Richard, Apostol Heddwch. Ger abaty Ystrad Fflur.", ["person-henry-richard.html", "place-strataflorida.html", "story-black-ox-bank.html", "story-drovers-roads.html", "story-long-drove.html", "story-red-kites.html", "story-soar-y-mynydd.html"]),
   T("Llanbadarn Fawr", "Llanbadarn Fawr", "Padarn’s great church", "llan fawr Padarn",
