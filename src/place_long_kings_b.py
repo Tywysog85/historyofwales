@@ -77,6 +77,7 @@ LONG["llangorse-crannog"] = dict(
         "The textile and the other finds are cared for by Amgueddfa Cymru. The island itself still sits quietly in the lake, the royal home of an old Welsh kingdom.[[cite:d1s-mw-textile,d1s-mw-palace]]",
         "-> town-brecon.html | Brecon, Aberhonddu",
         "-> town-talgarth.html | Talgarth, the royal seat of Brycheiniog",
+        "-> story-llywarch-hens-dyke.html | Llywarch Hen’s Dyke, the boundary of the royal estate beside the lake",
     ],
     cy=[
         "Ychydig oddi ar lan ogleddol Llyn Syfaddan, ger Aberhonddu, mae ynys fach o’r enw Ynys Bwlc. Nid ynys naturiol mohoni. Fe’i codwyd â llaw yn ynys frenhinol i frenhinoedd Brycheiniog yn yr 890au, a dyma’r unig grannog y gwyddys amdano yng Nghymru.[[cite:d1s-mw-textile,d1s-mw-palace,d1s-coflein-llangors]]",
@@ -123,4 +124,5 @@ LONG["llangorse-crannog"] = dict(
         "Mae’r tecstil a’r darganfyddiadau eraill yng ngofal Amgueddfa Cymru. Mae’r ynys ei hun yn dal i eistedd yn dawel yn y llyn, cartref brenhinol hen deyrnas Gymreig.[[cite:d1s-mw-textile,d1s-mw-palace]]",
         "-> town-brecon.html | Aberhonddu",
         "-> town-talgarth.html | Talgarth, sedd frenhinol Brycheiniog",
+        "-> story-llywarch-hens-dyke.html | Clawdd Llywarch Hen, terfyn yr ystad frenhinol wrth y llyn",
     ])
