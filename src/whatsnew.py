@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-24", "Standing Stones of Tregaron, Llech Gron and Llech Idris", "Meini Hirion Tregaron, Llech Gron a Llech Idris",
+     "More Monuments of Wales: the standing stones of the Ceredigion uplands round Tregaron and Strata Florida, from Nantymaen by the Camddwr to Cefn Cnwcheithinog and Carreg Samson; Llech Gron, the great tilted stone near Llansantffraed, with the stones of Llangwyryfon, Penbryn and Rhydlewis; and Llech Idris above the Afon Gain with the standing stones of Meirionnydd, from Cadair Idris to Llandderfel.",
+     "Rhagor o Henebion Cymru: meini hirion bryniau Ceredigion o gwmpas Tregaron ac Ystrad Fflur, o Nantymaen ger y Camddwr i Gefn Cnwcheithinog a Charreg Samson; Llech Gron, y maen mawr gogwyddol ger Llansanffraid, gyda meini Llangwyryfon, Penbryn a Rhydlewis; a Llech Idris uwchben Afon Gain gyda meini hirion Meirionnydd, o Gadair Idris i Landderfel.",
+     "place-llech-idris-and-the-standing-stones-of-meirionnydd.html"),
     ("2026-12-24", "The Death Ray Man of a Swansea Mountain", "Dyn y Pelydr Marwol ar Fynydd ger Abertawe",
      "A new long read: Harry Grindell Matthews spoke to an aeroplane over Cardiff in 1911, wrote on the clouds in 1930, and built his laboratory at Tor Clawdd, above Clydach.",
      "Erthygl hir newydd: Siaradodd Harry Grindell Matthews ag awyren uwchben Caerdydd yn 1911, ysgrifennodd ar y cymylau yn 1930, a chododd ei labordy yn Nhor Clawdd, uwchben Clydach.",

@@ -1,0 +1,10 @@
+"""In Brief for the monuments page, batch 34, part 74 (24 Dec 2026): the standing stones of Tregaron and the Ceredigion
+uplands (text in src/place_long_monuments_74.py; every fact here is from that page and its Cadw, Lewis and Meyrick
+sources)."""
+
+BRIEF = {
+    "place-standing-stones-of-tregaron-and-the-ceredigion-uplands.html": dict(
+        en="Four scheduled standing stones in the uplands of Ceredigion east of Tregaron: Carreg Samson above the Marchnant in Ysbyty Ystwyth (CD235), Bryn Eithinog by Strata Florida (CD190), Nantymaen in the valley of the Camddwr (CD243), and Cefn Cnwcheithinog on a ridge above Llanddewi Brefi (CD241). Cadw dates all four probably to the Bronze Age, c. 2300–800 BC. Nantymaen is the largest, 3 metres long as it lay when scheduled; its upper 1.5 metres cracked off in about 2014. Bryn Eithinog is a block of white quartz beside a Bronze Age ring cairn, and Cefn Cnwcheithinog, 1.6 metres high, keeps its packing stones. From Carreg Samson in the north to Cefn Cnwcheithinog in the south is 12.9 miles.",
+        cy="Pedwar maen hir cofrestredig ar ucheldir Ceredigion i’r dwyrain o Dregaron: Carreg Samson uwchben y Marchnant yn Ysbyty Ystwyth (CD235), Bryn Eithinog ger Ystrad Fflur (CD190), Nantymaen yn nyffryn y Camddwr (CD243), a Chefn Cnwcheithinog ar grib uwchben Llanddewi Brefi (CD241). Mae Cadw yn dyddio’r pedwar i’r Oes Efydd yn ôl pob tebyg, tua 2300–800 CC. Nantymaen yw’r mwyaf, 3 metr o hyd fel y gorweddai pan gofrestrwyd ef; craciodd ei 1.5 metr uchaf i ffwrdd tua 2014. Bloc o gwarts gwyn wrth ymyl carnedd gylch o’r Oes Efydd yw Bryn Eithinog, ac mae Cefn Cnwcheithinog, 1.6 metr o uchder, yn cadw ei gerrig cynnal. O Garreg Samson yn y gogledd i Gefn Cnwcheithinog yn y de mae 12.9 milltir.",
+        about=dict(jobTitle=None, events=[], alternateName=["Nantymaen Standing Stone", "Bryn Eithinog Standing Stone", "Cefn Cnwcheithinog Standing Stone", "Carreg Samson, Ysbyty Ystwyth"], homeLocation=["Tregaron", "Strata Florida", "Ysbyty Ystwyth", "Llanddewi Brefi", "Ceredigion"])),
+}
