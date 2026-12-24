@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-24", "Hirfaen, Ffos-y-Maen and the Stone Rows of Hiraethog", "Hirfaen, Ffos-y-Maen a Rhesi Meini Hiraethog",
+     "More Monuments of Wales: the standing stones of Llanegwad, Llanpumsaint and Llanwinio in the heart of Carmarthenshire, from the white quartz of Llech Ciste to Maen Gwyn Hir, raised again in 1991; Hirfaen, the sixteen-foot pillar on the hill above the Teifi, with the Pant-teg stone by Llanybydder; and the stone rows of Hafod-y-dre and Nant Heilyn on Hiraethog, with the great slab of Carreg-y-llech at Treuddyn.",
+     "Rhagor o Henebion Cymru: meini hirion Llanegwad, Llanpumsaint a Llanwinio yng nghanol Sir Gaerfyrddin, o gwarts gwyn Llech Ciste i Faen Gwyn Hir, a godwyd eto yn 1991; Hirfaen, y piler un droedfedd ar bymtheg ar y bryn uwchben Teifi, gyda maen Pant-teg ger Llanybydder; a rhesi meini Hafod-y-dre a Nant Heilyn ar Hiraethog, gyda llech fawr Carreg-y-llech yn Nhreuddyn.",
+     "place-hirfaen-and-the-standing-stones-of-the-teifi.html"),
     ("2026-12-24", "Porthmadog: the Page Has Grown", "Porthmadog: Mae’r Dudalen wedi Tyfu",
      "The page on Porthmadog has grown into a full story with new photos: Madocks and the Cob, the planned town of Tremadog, the slate port and the Ffestiniog Railway.",
      "Mae’r dudalen am Borthmadog wedi tyfu’n stori lawn gyda lluniau newydd: Madocks a’r Cob, tref gynlluniedig Tremadog, porthladd y llechi a Rheilffordd Ffestiniog.",

@@ -1,0 +1,9 @@
+"""In Brief for the monuments page, batch 35, part 78 (24 Dec 2026): Hirfaen and the standing stones of the Teifi
+(text in src/place_long_monuments_78.py; every fact here is from that page and its Cadw, Meyrick and Lewis sources)."""
+
+BRIEF = {
+    "place-hirfaen-and-the-standing-stones-of-the-teifi.html": dict(
+        en="Two scheduled standing stones of the Teifi country round Lampeter: Hirfaen (CM028), 3.2 miles east-south-east of Lampeter in the hills of Llanfair Clydogau and Llanycrwys, and Pant-teg (CM196), 2.7 miles south-east of Llanybydder. Cadw dates both probably to the Bronze Age, c. 2300–800 BC. Hirfaen stands 16 feet high, about 4.9 metres, and tapers to an uneven chisel-shaped top; Samuel Rush Meyrick gave the same height in 1808 and named it Hir vaen gwyddog. A manor’s boundaries printed in his book name it ‘a great stone called Hîr-vaen’, beside Carreg tair croes, the stone of three crosses. Pant-teg is a tapering stone over 3 metres high, 2 metres by 0.8 metres.",
+        cy="Dau faen hir cofrestredig yng ngwlad Teifi o gwmpas Llanbedr Pont Steffan: yr Hirfaen (CM028), 3.2 milltir i’r dwyrain-de-ddwyrain o Lanbedr ym mryniau Llanfair Clydogau a Llan-y-crwys, a Phant-teg (CM196), 2.7 milltir i’r de-ddwyrain o Lanybydder. Mae Cadw yn dyddio’r ddau i’r Oes Efydd yn ôl pob tebyg, tua 2300–800 CC. Mae’r Hirfaen yn 16 troedfedd o uchder, tua 4.9 metr, ac yn meinhau i frig anwastad ar ffurf cŷn; rhoddodd Samuel Rush Meyrick yr un uchder yn 1808 a’i enwi’n Hir vaen gwyddog. Mae terfynau maenor a argraffwyd yn ei lyfr yn ei enwi’n ‘faen mawr o’r enw Hîr-vaen’, wrth ymyl Carreg Tair Croes. Maen dros 3 metr o uchder sy’n meinhau tua’r brig yw Pant-teg, 2 fetr wrth 0.8 metr.",
+        about=dict(jobTitle=None, events=[], alternateName=["Hirfaen Standing Stone", "Hir vaen Gwyddog", "Pant-Teg Standing Stone"], homeLocation=["Lampeter", "Llanfair Clydogau", "Llanycrwys", "Cellan", "Llanybydder", "Ceredigion", "Carmarthenshire"])),
+}
