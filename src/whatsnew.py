@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-24", "Rhos y Beddau, Kerry Hill and the Circles of Clwyd", "Rhos y Beddau, Bryniau Ceri a Chylchoedd Clwyd",
+     "More Monuments of Wales: the circle and stone avenue of Rhos y Beddau above Llangynog, with the cairn above Lake Vyrnwy; the long cairn of Cwmbiga under Pumlumon, the Kerry Hill circle and the Neolithic cursus by Welshpool; and the stone circles of Clocaenog, the Eglwyseg rocks and Cynwyd.",
+     "Rhagor o Henebion Cymru: cylch a rhodfa feini Rhos y Beddau uwchben Llangynog, gyda’r garnedd uwchben Llyn Efyrnwy; carnedd hir Cwmbiga dan Bumlumon, cylch Bryniau Ceri a’r cwrsws Neolithig ger y Trallwng; a chylchoedd cerrig Clocaenog, creigiau Eglwyseg a Chynwyd.",
+     "place-rhos-y-beddau-and-the-stones-of-the-tanat-and-vyrnwy.html"),
     ("2026-12-24", 'Erddig Castle: the Page Has Grown', 'Castell Erddig: Mae’r Dudalen wedi Tyfu',
      "The page on Erddig Castle has grown: the motte and bailey on Wat’s Dyke near Wrexham, Earl Hugh of Chester and the manor of Gresford, the princes of Powys Fadog who held Maelor, Wristleham in the Pipe Roll, and the Yorkes’ park around it today.",
      'Mae’r dudalen ar Gastell Erddig wedi tyfu: y mwnt a beili ar Glawdd Wat ger Wrecsam, Iarll Hugh o Gaer a maenor Gresffordd, tywysogion Powys Fadog a ddaliai Faelor, Wristleham yn y Pipe Roll, a pharc y teulu Yorke o’i gwmpas heddiw.',
