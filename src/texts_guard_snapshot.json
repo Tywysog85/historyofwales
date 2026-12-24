@@ -20821,11 +20821,14 @@
 "Gwychwlad o gad a gedwis",
 "Mab ywein bro goeluein brys",
 "Maredut aestromrut troch / Par awchlym wych lith gwyach",
-"Oesawc varchawc veirch gydueid"
+"Oesawc varchawc veirch gydueid",
+"o dir Maredudd ab Owain"
 ],
 "en": [
 "Gwychwlad o gad a gedwis",
-"Oesawc varchawc veirch gydueid"
+"Oesawc varchawc veirch gydueid",
+"of the land of Maredudd ab Owain",
+"virtually a Welsh parliament, the first of its kind"
 ]
 },
 "refs": [
@@ -20842,7 +20845,7 @@
 "|| Poet | Y Prydydd Bychan"
 ],
 "tail": "8cf22b66b1d9f3ad",
-"text": "d3bddc5d6984648b"
+"text": "7c55933f5e6f6bfb"
 },
 "pb-maredudd-fragment": {
 "bangs": [
@@ -20852,20 +20855,39 @@
 "cites": {
 "gg-anwyl": "a9fd96a838df03d8",
 "gg-lloyd2": "1f5fec91be41fde1",
-"gg-myv": "872873369d0a2fba"
+"gg-myv": "872873369d0a2fba",
+"td2611p-huws-compiler": "281dc5ce626a2d79",
+"td2611p-huws-found": "cab76f99782176cc"
 },
 "figs": {
 "gg-pb-maredudd-fragment": "6170f4431a6745b2"
 },
 "quotes": {
 "cy": [
+"Canuau y Prydydd Bychan",
+"Eglynyon a gant y Prydydd Bychan y Varedut vab Ywein",
+"Elegy on the same 261",
 "Kyrch a due uy llyw llew gwyth / Kad vt uaredut valch deith",
-"Oet aerdreic penn eic pann aeth / Oet agro pennuro pan doeth"
+"O L. D. D.",
+"O Lyfr Dr Davies",
+"Oet aerdreic penn eic pann aeth / Oet agro pennuro pan doeth",
+"To the same 260",
+"Verses to Maredudd ab Owain 261",
+"allan o hen lyfr ar femrwn",
+"finis 16 April, 1617; totum scripsi ego J. Davies"
 ],
 "en": [
+"Canuau y Prydydd Bychan",
+"Eglynyon a gant y Prydydd Bychan y Varedut vab Ywein",
+"Elegy on the same 261",
 "Kyrch a due uy llyw llew gwyth",
+"O L. D. D.",
+"O Lyfr Dr Davies",
 "Oet aerdreic penn eic pann aeth",
-"Oet agro pennuro pan doeth"
+"Oet agro pennuro pan doeth",
+"To the same 260",
+"Verses to Maredudd ab Owain 261",
+"finis 16 April, 1617; totum scripsi ego J. Davies"
 ]
 },
 "refs": [
@@ -20882,7 +20904,7 @@
 "|| Poet | Y Prydydd Bychan"
 ],
 "tail": "8cf22b66b1d9f3ad",
-"text": "1423b310818c9213"
+"text": "159034dd01f3c9ae"
 },
 "pb-maredudd-gwalch": {
 "bangs": [
@@ -20899,20 +20921,43 @@
 },
 "quotes": {
 "cy": [
+"Ac y kyrchassant Ros. ac y llosgassant y wlat oll eithyr Hawlfford",
 "Aeth mab ywein prein prifglod",
 "Didwn y eir ual creir cred",
 "Difraw y law ar lafyn rut",
 "Gwalch yssym amyl y niuer / Gwalch eurgalch aergun gyuor / Gwalch dewrualch o lin dewdwr",
+"Gwyr rif syr yssyt yn y gad",
 "Llew ny ad lloegyr",
+"Llew ny ad lloegyr yny wnc",
+"Llew tir teyrnuro dewdwr",
 "Mut mwynfut mygyr gwaerut gwalch",
 "Ny bu le ar lawr dyued / Ny bei sathyr gan y seithgad",
 "Nys geill seis na threis na thranc",
-"Twn y bar dreic anwar drud"
+"O lin rys ab Tewdwr",
+"Oet amhyl am amlaen deulu",
+"Tranc ar bob franc",
+"Twn y bar dreic anwar drud",
+"y kymerassant Varedud ab Owein y gyt ac wynt"
 ],
 "en": [
+"Ac y kyrchassant Ros. ac y llosgassant y wlat oll eithyr Hawlfford",
+"Aeth mab ywein prein prifglod",
 "Didwn y eir ual creir cred",
+"Gwyr rif syr yssyt yn y gad",
+"His name will live in Welsh history as that of the greatest of the princes of Deheubarth, whose long and persistent struggle against the Anglo-Norman power was the chief means of keeping alive in South Wales the idea of Welsh nationality and independence.",
+"Llew ny ad lloegyr yny wnc",
+"Llew tir teyrnuro dewdwr",
+"Mut mwynfut mygyr gwaerut gwalch",
 "Ny bu le ar lawr dyued",
-"Nys geill seis na threis na thranc"
+"Ny bu le ar lawr dyued / Ny bei sathyr gan y seithgad",
+"Nys geill seis na threis na thranc",
+"O lin rys ab Tewdwr",
+"Oet amhyl am amlaen deulu",
+"Tranc ar bob franc",
+"lived long and gloriously",
+"of the line of Tewdwr",
+"the French, driven out of all their holds, wandered hither and thither like birds",
+"they took Maredudd ab Owain with them"
 ]
 },
 "refs": [
@@ -20929,7 +20974,7 @@
 "|| Poet | Y Prydydd Bychan"
 ],
 "tail": "8cf22b66b1d9f3ad",
-"text": "df042ab13cf2c44d"
+"text": "31555430ef0a50f4"
 },
 "pb-maredudd-oesuyrr": {
 "bangs": [
@@ -20948,16 +20993,21 @@
 "cy": [
 "Ath gynnhar wlad yth gynnhoes",
 "Hil ywein hawl fynnu / Pob gwlad",
+"Kymreisc wystlon a wystlir",
 "Kymry ae dyry roc dir",
 "Oesuyrr dy alon aesuriw varedut",
 "Pwyll mab vthyr rwyf aruthr riw",
 "Teruysc lloegyr y gelwir / Kymreisc wystlon a wystlir",
-"Yn llu yth weled yn llithyaw branhes / A bryneich yn cwytaw"
+"Yn llu yth weled yn llithyaw branhes / A bryneich yn cwytaw",
+"gwyr Dewyr a Bryneich"
 ],
 "en": [
 "Ath gynnhar wlad yth gynnhoes",
 "Kymreisc wystlon a wystlir",
-"Teruysc lloegyr y gelwir"
+"Kymry ae dyry roc dir",
+"Teruysc lloegyr y gelwir",
+"gwyr Dewyr a Bryneich",
+"until it was not strange that they believed their arms to be under the special blessing of heaven"
 ]
 },
 "refs": [
@@ -20974,7 +21024,7 @@
 "|| Poet | Y Prydydd Bychan"
 ],
 "tail": "8cf22b66b1d9f3ad",
-"text": "cd9a40f97f5433ff"
+"text": "54c019329581c317"
 },
 "pb-maredudd-prut": {
 "bangs": [
@@ -20993,20 +21043,35 @@
 "cy": [
 "Diffeith pob gwlad gad gynnyt",
 "Dreic vnbynn aervyn arwr",
+"Eglynyon a gant y P. B. y Varedut vab Ywein",
 "Eryr cadyr dewrwyr kadarn",
 "Eurbost cad aerbyst kedyrn",
 "Gwledic doeth kyuoeth kyfa",
+"Gwr yw uy llyw",
 "Gwr yw uy llyw gorllawen",
+"Gwrt yn ryuel ae elyn",
 "Gwrth gas wrth y gassogyon",
 "Kymreisc walch balch bennadur",
 "Mab ywein mawrdwryf arraet",
-"Maredut ut prut praflu / Kefeis nyd kyfyg dy vro"
+"Maredut ut prut praflu",
+"Maredut ut prut praflu / Kefeis nyd kyfyg dy vro",
+"Maredut vt prut &c.",
+"nyd kyfyg dy vro"
 ],
 "en": [
+"Eglynyon a gant y P. B. y Varedut vab Ywein",
 "Eryr cadyr dewrwyr kadarn",
+"Eurbost cad aerbyst kedyrn",
+"Gwr yw uy llyw",
+"Gwr yw uy llyw gorllawen",
+"Gwrt yn ryuel ae elyn",
 "Gwrth gas wrth y gassogyon",
 "Kefeis nyd kyfyg dy vro",
-"Maredut ut prut praflu"
+"Maredut ut prut praflu",
+"Maredut vt prut &c.",
+"The contention with the poetasters",
+"nyd kyfyg dy vro",
+"on a contention with poetasters"
 ]
 },
 "refs": [
@@ -21023,7 +21088,7 @@
 "|| Poet | Y Prydydd Bychan"
 ],
 "tail": "8cf22b66b1d9f3ad",
-"text": "7fee4e8c125d38a8"
+"text": "980e12574aea25c5"
 },
 "pb-marwnad-bleddyn": {
 "bangs": [
@@ -21407,23 +21472,39 @@
 },
 "quotes": {
 "cy": [
+"Aerdreic oet benn eic",
 "Aerdreic oet benn eic ban aeth",
+"Doeth y ueirt byd y gyd gwyn",
+"Elegy on the same",
 "Gwr kymrwyn y dwyn gwawr kymry neud marw / Ywein prein neud prit wely",
 "Hidyl uyt deigr o hiraeth",
+"Marwnad y Ywein m. Gruffut. Y P. Bychan ae Cant",
 "Meith bias yn was ac yn wr",
+"Metgyrn am gylch teyrn tec",
+"Oet aergwyn oet oergwyn",
 "Oet aergwyn oet oergwyn was",
+"Oet amhyl oet amlwc",
 "Teyrnllyw nyd byw neud bed",
 "Vy by arglwyt rwyt rut glet ry golleis",
 "Vy naf poed nef y diwet",
-"vur glyw a gwlet"
+"vur glyw a gwlet",
+"yn was ac yn wr"
 ],
 "en": [
+"Aerdreic oet benn eic",
+"Doeth y ueirt byd y gyd gwyn",
+"Elegy on the same",
 "Gwr kymrwyn y dwyn gwawr kymry neud marw",
 "Hidyl uyt deigr o hiraeth",
+"Marwnad y Ywein m. Gruffut. Y P. Bychan ae Cant",
 "Meith bias yn was ac yn wr",
+"Metgyrn am gylch teyrn tec",
+"Oet aergwyn oet oergwyn",
+"Oet amhyl oet amlwc",
 "Teyrnllyw nyd byw neud bed",
 "Vy naf poed nef y diwet",
-"Ywein prein neud prit wely"
+"Ywein prein neud prit wely",
+"yn was ac yn wr"
 ]
 },
 "refs": [
@@ -21440,7 +21521,7 @@
 "|| Poet | Y Prydydd Bychan"
 ],
 "tail": "8cf22b66b1d9f3ad",
-"text": "cc680507f6092cd6"
+"text": "59728e379d613b2f"
 },
 "pb-marwnad-rhys-ap-llywelyn": {
 "bangs": [
@@ -21640,17 +21721,28 @@
 },
 "quotes": {
 "cy": [
+"Diofnawc uarchawc ueirch fraeth",
+"Doeth id yth wlad",
 "Doeth id yth wlad leityad leifyn / Trethoet tros uoroet",
 "Dragon a volafy naf ner / Dreic ddiogel y gelwir",
+"Eglynyon a gant y Prydydd Bychan y Ywein uab Gruffut uab Rys",
 "Lloegyr distryw cadarnllyw coeth",
+"Raeadyr gwaed am draed am drwyn … Rwyf gawr awytvawr Ywein",
 "Rwyf gawr awytuawr ywein",
+"To Owain ab Grufudd ab Rhys",
 "Treul ked rwyf dyfed rac dy ofyn",
 "Ywein borthyad brein bronddor",
 "Ywein rutlein rot edmyc / Ged ysgein gad ddiysgoc"
 ],
 "en": [
+"Diofnawc uarchawc ueirch fraeth",
+"Doeth id yth wlad",
 "Doeth id yth wlad leityad leifyn",
+"Eglynyon a gant y Prydydd Bychan y Ywein uab Gruffut uab Rys",
+"Raeadyr gwaed am draed am drwyn … Rwyf gawr awytvawr Ywein",
 "Rwyf gawr awytuawr ywein",
+"To Owain ab Grufudd ab Rhys",
+"Treul ked rwyf dyfed rac dy ofyn",
 "Ywein rutlein rot edmyc"
 ]
 },
@@ -21668,7 +21760,7 @@
 "|| Poet | Y Prydydd Bychan"
 ],
 "tail": "8cf22b66b1d9f3ad",
-"text": "9d293adf5a6d562e"
+"text": "c4478e2f1bb8c1f5"
 },
 "pb-owain-goch": {
 "bangs": [

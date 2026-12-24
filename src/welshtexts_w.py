@@ -39,11 +39,11 @@ _WHO = {
                    "claddwyd yng nghabidyldy’r mynachod yn Ystrad Fflur." + _L),
     "owain": _w("Owain ap Gruffudd was a son of Gruffudd ap Rhys and a grandson of the Lord Rhys. With his brother Rhys Ieuanc "
                 "he won back lands in Deheubarth, and when Rhys died in 1222 Owain took a share of his lands. The chronicle "
-                "calls him wise, generous and praiseworthy. He died at Strata Florida in January 1235 and was buried beside his "
+                "calls him wise, generous and praiseworthy. He died at Strata Florida in January 1236 and was buried beside his "
                 "brother in the chapter house of the monks. His son was Maredudd ab Owain." + _L,
                 "Roedd Owain ap Gruffudd yn fab i Ruffudd ap Rhys ac yn ŵyr i’r Arglwydd Rhys. Gyda’i frawd Rhys Ieuanc "
                 "enillodd diroedd yn y Deheubarth yn ôl, a phan fu farw Rhys yn 1222 cafodd Owain ran o’i diroedd. Mae’r "
-                "cronicl yn ei alw’n ddoeth, yn hael ac yn glodfawr. Bu farw yn Ystrad Fflur ym mis Ionawr 1235 ac fe’i "
+                "cronicl yn ei alw’n ddoeth, yn hael ac yn glodfawr. Bu farw yn Ystrad Fflur ym mis Ionawr 1236 ac fe’i "
                 "claddwyd wrth ochr ei frawd yng nghabidyldy’r mynachod. Ei fab oedd Maredudd ab Owain." + _L),
     "morgan": _w("Morgan was a son of the Lord Rhys. The chronicle says that at the end of 1251 he died at Strata Florida, "
                  "after taking the habit of a monk. The poem calls him the son of Rhys, ‘Mab rys’, of the golden line of the "
@@ -129,10 +129,10 @@ _POETS = {
 }
 
 _D = {"22": ("Made in 1222", "Fe’i lluniwyd yn 1222"),
-      "mar": ("Made between 1235 and 1265", "Fe’i lluniwyd rhwng 1235 a 1265"),
+      "mar": ("Made between 1236 and 1265", "Fe’i lluniwyd rhwng 1236 a 1265"),
       "65": ("Made in 1265", "Fe’i lluniwyd yn 1265"),
-      "own": ("Made before 1235", "Fe’i lluniwyd cyn 1235"),
-      "35": ("Made in 1235", "Fe’i lluniwyd yn 1235"),
+      "own": ("Made before 1236", "Fe’i lluniwyd cyn 1236"),
+      "35": ("Made in 1236", "Fe’i lluniwyd yn 1236"),
       "34": ("Made in 1234", "Fe’i lluniwyd yn 1234"),
       "51": ("Made in 1251", "Fe’i lluniwyd yn 1251"),
       "pb": ("Made between about 1220 and 1270", "Fe’i lluniwyd rhwng tua 1220 a 1270"),

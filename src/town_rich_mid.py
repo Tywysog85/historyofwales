@@ -100,6 +100,7 @@ LONG["town-brecon"] = dict(rich=True, en=[
     "Dafydd Gam, son of Llywelyn ap Hywel Fychan of Pen-pont, fell at Agincourt, and for two and a half centuries his kin, the Games, were prominent in Brecknock. Hugh Price, born at Brecon, founded Jesus College, Oxford, in 1571, the first college in Oxford after the Reformation, and was buried in Brecon priory.[[cite:bt3-gam-dwb,g02-dwb-hughprice]]",
     "## The cathedral",
     "The priory church became a cathedral in 1923, when the diocese of Swansea and Brecon was made. Cadw lists it Grade I for its very fine Early English and later work, and with the buildings around it, it makes one of the most complete groups of church buildings in Wales.[[cite:g02-cadw-breconcathedral]]",
+    "-> story-richard-maybery-flying-ace.html | Richard Maybery, the Brecon flying ace",
 ], cy=[
     "Saif Aberhonddu lle mae’r Honddu’n cwrdd â’r Wysg, prif dref Brycheiniog, y deyrnas a gafodd ei henw o Frychan.[[cite:g02-gerald-hay-brecon,g02-dwb-brychan]]",
     "|| Enw Cymraeg | Aberhonddu, ‘ceg yr Honddu’[[cite:g02-gerald-hay-brecon]]",
@@ -115,6 +116,7 @@ LONG["town-brecon"] = dict(rich=True, en=[
     "Syrthiodd Dafydd Gam, mab Llywelyn ap Hywel Fychan o Ben-pont, yn Agincourt, ac am ddwy ganrif a hanner bu ei dylwyth, y Games, yn flaenllaw ym Mrycheiniog. Sefydlodd Hugh Price, a aned yn Aberhonddu, Goleg Iesu, Rhydychen, yn 1571, y coleg cyntaf yn Rhydychen wedi’r Diwygiad, ac fe’i claddwyd ym mhriordy Aberhonddu.[[cite:bt3-gam-dwb,g02-dwb-hughprice]]",
     "## Yr eglwys gadeiriol",
     "Daeth eglwys y priordy yn eglwys gadeiriol yn 1923, pan grëwyd esgobaeth Abertawe ac Aberhonddu. Mae Cadw wedi’i rhestru’n Radd I am ei gwaith Seisnig Cynnar a diweddarach gwych, a chyda’r adeiladau o’i chwmpas mae’n un o’r grwpiau mwyaf cyflawn o adeiladau eglwysig yng Nghymru.[[cite:g02-cadw-breconcathedral]]",
+    "-> story-richard-maybery-flying-ace.html | Richard Maybery, y peilot o Aberhonddu",
 ])
 LONG["town-welshpool"] = dict(rich=True, en=[
     "Welshpool, Y Trallwng, was made a borough by the princes of Powys, perhaps as early as the 1240s, and above it stands Powis Castle, which began as a Welsh stronghold, not as the castle of a Norman baron.[[cite:g02-cpat-welshpool,g02-cadw-powis]]",
