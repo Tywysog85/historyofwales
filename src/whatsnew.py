@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-24", "The Stone Circles of Montgomeryshire, Ceredigion and Radnorshire", "Cylchoedd Cerrig Maldwyn, Ceredigion a Maesyfed",
+     "More Monuments of Wales, ten Bronze Age stone circles on three new pages: Cerrig Caerau and Lled Croen yr Ych above Llanbrynmair, with Llyn y Tarw and Cefn Llydan; Moel y Llyn, Hirnant and Bryn y Gorlan in the hills of Ceredigion; and Cefn Wylfre, Gelli Hill, Fowler’s Arm Chair and Banc y Celyn round the Wye and the Ithon.",
+     "Rhagor o Henebion Cymru, deg cylch cerrig o’r Oes Efydd ar dair tudalen newydd: Cerrig Caerau a Lled Croen yr Ych uwchben Llanbrynmair, gyda Llyn y Tarw a Chefn Llydan; Moel y Llyn, Hirnant a Bryn y Gorlan ym mryniau Ceredigion; a Chefn Wylfre, Gelli Hill, Fowler’s Arm Chair a Banc y Celyn o gwmpas Gwy ac Ieithon.",
+     "place-stone-circles-of-llanbrynmair-and-llyn-y-tarw.html"),
     ("2026-12-24", "Meini Gwyr, the Tombs of Gower and Graig Fawr", "Meini Gwŷr, Beddrodau Gŵyr a Graig Fawr",
      "More Monuments of Wales: Meini Gwyr, the embanked stone circle by Llanglydwen that Edward Lhuyd saw and old writers called Buarth Arthur, with the henges of Castell Garw and Ffynnon Newydd; the tombs of Gower at Cefn Bryn, in the dunes of Penmaen and on Rhossili Down; and the tombs of Graig Fawr above Pontarddulais and Coed-y-Cwm by St Nicholas.",
      "Rhagor o Henebion Cymru: Meini Gwŷr, y cylch cerrig ar glawdd ger Llanglydwen a welodd Edward Lhuyd ac a alwodd hen awduron yn Fuarth Arthur, gyda chylchoedd Castell Garw a Ffynnon Newydd; beddrodau Gŵyr ar Gefn Bryn, yn nhwyni Penmaen ac ar Fryn Rhosili; a beddrodau Graig Fawr uwchben Pontarddulais a Choed-y-cwm ger Sain Nicolas.",
