@@ -2,6 +2,12 @@
 # (Welsh captions: tools/gallery_cy.json; left out: tools/gallery_skip.json).
 # id -> (Commons file name, author, licence, licence link, what it shows EN, CY, width, height)
 GALLERY = {
+# Monuments of Wales, batch 39: pictures in the text (src/place_long_monuments_89.py, _90.py, _91.py), 24 December 2026
+ 'mon-lluest-uchaf-row': ('Lluest Uchaf prehistoric stone row - geograph.org.uk - 6413606.jpg', 'Sandy Gerrard', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The Lluest Uchaf stone row in the Trannon hills', 'Rhes feini Lluest Uchaf ym mryniau Trannon', 1024, 838),
+ 'mon-stone-east-of-four-stones': ('The Hindwell Stone - geograph.org.uk - 4326090.jpg', 'paul wood', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The low stone east of the Four Stones, near Walton', 'Y maen isel i’r dwyrain o’r Pedwar Maen, ger Walton', 1078, 736),
+ 'mon-craig-rhiwnant-stone': ('Standing stone - geograph.org.uk - 733358.jpg', 'John Horner', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The standing stone above Craig Rhiwnant, looking to Drygarn Fawr', 'Y maen hir uwchben Craig Rhiwnant, yn edrych tua Drygarn Fawr', 640, 480),
+ 'mon-carneddau-stone': ('Standing stone on the Carneddau - geograph.org.uk - 827243.jpg', 'Philip Halling', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The Carneddau standing stone in its boundary wall, near Llanelwedd', 'Maen hir y Carneddau yn ei wal ffin, ger Llanelwedd', 640, 426),
+ 'mon-llwyn-y-wrach-stone': ('Maenhir Llwyn y Wrach - Llwyn y Wrach standing stone - geograph.org.uk - 7781247.jpg', 'Alan Richards', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The Llwyn-y-wrach standing stone on Aberedw Hill', 'Maen hir Llwyn-y-wrach ar Fryn Aberedw', 1024, 768),
 # Monuments of Wales, batch 38: pictures in the text (src/place_long_monuments_87.py, _88.py), 24 December 2026
  'mon-pant-serthfa-row': ('Pant Serthfa prehistoric stone row - geograph.org.uk - 6413427.jpg', 'Sandy Gerrard', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The Pant Serthfa stone row, above Dyffryn Crawnon', 'Rhes feini Pant Serthfa, uwchlaw Dyffryn Crawnon', 1024, 576),
  'mon-maen-richard': ('Maen Richard - geograph.org.uk - 7960811.jpg', 'Alan Hughes', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'Maen Richard on Mynydd Epynt', 'Maen Richard ar Fynydd Epynt', 1280, 960),

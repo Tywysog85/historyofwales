@@ -1,0 +1,31 @@
+"""Questions People Ask for the monuments page, batch 39, part 91 (24 Dec 2026): the standing stones of Llanwrthwl,
+Llanelwedd and Aberedw, from the page's own text (place_long_monuments_91.py)."""
+
+FAQ = {
+    "place-standing-stones-of-llanwrthwl-llanelwedd-and-aberedw.html": [
+        ("Where are the standing stones of Llanwrthwl, Llanelwedd and Aberedw?",
+         "Along the upper Wye. The Llanwrthwl churchyard stone is 2.8 miles south of Rhayader; the Crugian Bach stone and the Craig Rhiwnant stone are 2.8 and 6.0 miles west-south-west of it in the hills above the Elan. The Carneddau stone is 2.0 miles north-east of Builth Wells, and Llwyn-y-wrach is 2.7 miles east-south-east of Builth Wells on Aberedw Hill.",
+         "Ble mae meini hirion Llanwrthwl, Llanelwedd ac Aberedw?",
+         "Ar hyd Gwy uchaf. Mae maen mynwent Llanwrthwl 2.8 milltir i’r de o Raeadr Gwy; mae maen Crugian Bach a maen Craig Rhiwnant 2.8 a 6.0 milltir i’r gorllewin-de-orllewin ohono yn y bryniau uwchben Elan. Mae maen Carneddau 2.0 milltir i’r gogledd-ddwyrain o Lanfair-ym-Muallt, ac mae Llwyn-y-wrach 2.7 milltir i’r dwyrain-de-ddwyrain o Lanfair-ym-Muallt ar Fryn Aberedw."),
+        ("Is the stone in Llanwrthwl churchyard a broken cross?",
+         "Theophilus Jones and Samuel Lewis both asked whether it was a maen hir or the shaft of a cross. Cadw’s record answers that there is no evidence the stone was once higher, and that it carries no inscription or decoration, suggesting a prehistoric origin. It is a slab of sandstone conglomerate 1.82 metres high beside the south porch of St Gwrthwl’s Church.",
+         "Ai croes doredig yw’r maen ym mynwent Llanwrthwl?",
+         "Gofynnodd Theophilus Jones a Samuel Lewis ill dau ai maen hir ydoedd ynteu coes croes. Ateb cofnod Cadw yw nad oes tystiolaeth fod y maen yn uwch ar un adeg, ac nad oes arno arysgrif nac addurn, sy’n awgrymu tarddiad cynhanesyddol. Slab o dywodfaen cymysgfaen 1.82 metr o uchder ydyw, wrth gyntedd deheuol Eglwys Sant Gwrthwl."),
+        ("Did the fallen stone by Crugian Bach once stand?",
+         "Cadw records rounded stones partly underlying the 3.55-metre sandstone block, probably indicating that it formerly stood upright in that position, about 100 metres east-south-east of the Crugian Bach stone circle.",
+         "A fu’r maen gorwedd ger Crugian Bach yn sefyll unwaith?",
+         "Mae Cadw yn cofnodi cerrig crwn yn rhannol dan y bloc tywodfaen 3.55 metr, sy’n dangos yn ôl pob tebyg ei fod unwaith yn sefyll yn unionsyth yn y fan honno, tua 100 metr i’r dwyrain-de-ddwyrain o gylch cerrig Crugian Bach."),
+        ("What was found at the base of the Craig Rhiwnant stone?",
+         "Peat cutting revealed a mound of packing stones around its base. The stone is 1.4 metres high, roughly triangular in cross section, and stands on a ridge top 2.2 miles south-south-east of the Claerwen dam.",
+         "Beth a gafwyd wrth fôn maen Craig Rhiwnant?",
+         "Datgelodd torri mawn dwmpath o gerrig cynnal o gwmpas ei fôn. Mae’r maen yn 1.4 metr o uchder, yn fras yn drionglog ei drawstoriad, ac yn sefyll ar ben cefnen 2.2 milltir i’r de-de-ddwyrain o argae Claerwen."),
+        ("Why is the Carneddau stone a boundary marker?",
+         "Cadw records that the 2.3-metre stone has been used as a boundary marker. In 1859 Jonathan Williams described ‘a huge square stone, placed erect in the ground, which now serves as a boundary between the parishes of Llanelwedd and Llanfaredd’, about a quarter of a mile from the hill of Carneddau.",
+         "Pam mae maen Carneddau yn nod terfyn?",
+         "Mae Cadw yn cofnodi i’r maen 2.3 metr gael ei ddefnyddio fel nod terfyn. Yn 1859 disgrifiodd Jonathan Williams faen sgwâr anferth, wedi’i osod ar ei sefyll yn y ddaear, sydd yn awr yn derfyn rhwng plwyfi Llanelwedd a Llanfaredd, tua chwarter milltir o fryn Carneddau."),
+        ("What links Llwyn-y-wrach with Llywelyn ap Gruffudd?",
+         "The stone stands on Aberedw Hill, 1.2 miles north of Aberedw Castle. Samuel Lewis wrote that the prince summoned his adherents to a private conference at the castle and was surprised there, news of his arrival having been treacherously given away; he recorded that the prince is said to have called the people of the place the ‘Traitors of Aberedw’.",
+         "Beth sy’n cysylltu Llwyn-y-wrach â Llywelyn ap Gruffudd?",
+         "Saif y maen ar Fryn Aberedw, 1.2 milltir i’r gogledd o Gastell Aberedw. Ysgrifennodd Samuel Lewis i’r tywysog alw ei ddilynwyr i gynhadledd gudd yn y castell ac iddo gael ei synnu yno, wedi i rywrai fradychu ei ddyfodiad; cofnododd y dywedir mai’r tywysog a alwodd bobl y lle yn ‘Bradwyr Aberedw’."),
+    ],
+}

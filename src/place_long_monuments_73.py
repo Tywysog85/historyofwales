@@ -326,6 +326,8 @@ LONG["standing-stones-of-llandrindod-glascwm-and-radnor-forest"] = _page([
 
     ("-> town-llandrindod-wells.html | Llandrindod Wells",
      "-> town-llandrindod-wells.html | Llandrindod"),
+    ("-> place-four-stones-of-old-radnor-and-the-stones-of-the-wye.html | The Four Stones of Old Radnor and the Stones of the Wye",
+     "-> place-four-stones-of-old-radnor-and-the-stones-of-the-wye.html | Pedwar Maen Pencraig a Meini Gwy"),
     ("-> place-court-stones-and-the-standing-stones-of-glascwm.html | The Court Stones and the Standing Stones of Glascwm",
      "-> place-court-stones-and-the-standing-stones-of-glascwm.html | Meini Court a Meini Hirion Glasgwm"),
     ("-> place-cefnllys-castle.html | Cefnllys Castle",
