@@ -1,0 +1,25 @@
+"""FAQ for Miles of Gloucester (src/lr_miles_of_gloucester.py)."""
+FAQ = {
+    "story-miles-of-gloucester.html": [
+        ("Who was Miles of Gloucester?",
+         "He was a Norman lord, sheriff of Gloucester and a constable of the king. He held Brycheiniog from 1121, was made Earl of Hereford in 1141, and died on Christmas Eve 1143.",
+         "Pwy oedd Miles o Gaerloyw?",
+         "Arglwydd Normanaidd oedd ef, siryf Caerloyw ac un o gwnstabliaid y brenin. Daliai Frycheiniog o 1121, gwnaed ef yn Iarll Henffordd yn 1141, a bu farw ar Noswyl Nadolig 1143."),
+        ("How did Miles become lord of Brecon?",
+         "By marriage. In the spring of 1121 Henry I gave him Sybil, the daughter of Bernard de Neufmarché, with part of Bernard’s land at once and the rest when Bernard died. Sybil was descended from King Gruffudd ap Llywelyn.",
+         "Sut y daeth Miles yn arglwydd Aberhonddu?",
+         "Drwy briodas. Yng ngwanwyn 1121 rhoddodd Harri I iddo Sybil, merch Bernard de Neufmarché, gyda rhan o dir Bernard ar unwaith a’r gweddill ar ei farwolaeth. Roedd Sybil yn disgyn o’r Brenin Gruffudd ap Llywelyn."),
+        ("Why would the birds of Llangorse Lake not sing for him?",
+         "An old saying held that they would sing only for the natural prince of the country. Miles and Payn fitz John commanded them in vain. When Gruffudd ap Rhys had prayed, the birds beat the water with their wings and proclaimed him.",
+         "Pam na chanai adar Llyn Syfaddan iddo?",
+         "Yn ôl hen ddywediad, i dywysog naturiol y wlad yn unig y canent. Rhoddodd Miles a Payn fitz John orchymyn iddynt yn ofer. Wedi i Gruffudd ap Rhys weddïo, curodd yr adar y dŵr â’u hadenydd a’i gyhoeddi."),
+        ("How did Miles of Gloucester die?",
+         "He was hunting deer in the Forest of Dean on 24 December 1143 when one of his own men shot at a stag and the arrow struck him in the breast.",
+         "Sut y bu farw Miles o Gaerloyw?",
+         "Roedd yn hela ceirw yn Fforest y Ddena ar 24 Rhagfyr 1143 pan saethodd un o’i wŷr ei hun at hydd, a tharo Miles yn ei fron."),
+        ("Where is Miles of Gloucester buried?",
+         "In the chapter house of Llanthony Secunda, the priory he founded beside Gloucester in 1136 for the canons of Llanthony in the Honddu valley. Three bishops settled the quarrel over his body on 28 December 1143.",
+         "Ble mae Miles o Gaerloyw wedi’i gladdu?",
+         "Yng nghabidyldy Llanthony Secunda, y priordy a sefydlodd ger Caerloyw yn 1136 i ganoniaid Llanddewi Nant Hodni. Tri esgob a dorrodd y ddadl dros ei gorff ar 28 Rhagfyr 1143."),
+    ],
+}

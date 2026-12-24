@@ -1017,6 +1017,7 @@ cy/erthyglau/gwisg-gymreig	4406	24	0	0	0	168	9	1	30	14
 cy/erthyglau/gwlan-gwlanen-a-r-gwyddiau	8001	24	0	0	0	396	10	1	45	50
 cy/erthyglau/gwreiddiau-cymreig-cromwell	6041	26	0	0	0	203	12	1	37	17
 cy/erthyglau/gwrgant-farfdrwch-a-morydd	5871	25	0	0	0	240	8	1	57	12
+cy/erthyglau/gwylliaid-cochion-mawddwy	4578	24	0	0	0	314	8	1	54	28
 cy/erthyglau/haearn-a-thunplat	7740	23	0	0	0	451	12	1	52	55
 cy/erthyglau/hafod-adam-dyffryn-ceiriog	5617	29	0	0	0	183	10	1	43	9
 cy/erthyglau/hafod-uchtryd	8022	26	2	0	0	602	5	1	101	57
@@ -1103,6 +1104,7 @@ cy/erthyglau/merched-glyndwr	6090	26	0	0	0	293	11	1	32	40
 cy/erthyglau/meredith-jones-mapiwr-aberhonddu	5047	22	0	0	0	170	8	1	29	16
 cy/erthyglau/merthyr-a-dowlais-yn-1849	6748	26	0	0	0	181	7	1	23	22
 cy/erthyglau/merthyr-rising	10133	34	2	0	0	589	13	1	38	100
+cy/erthyglau/miles-o-gaerloyw	4892	22	0	0	0	332	8	1	61	29
 cy/erthyglau/mwynglawdd	7901	28	0	0	0	521	5	1	76	56
 cy/erthyglau/mynwent-llancatal	4369	21	0	0	0	169	9	1	41	9
 cy/erthyglau/nansi-richards-telynores-maldwyn	5619	26	0	0	0	319	9	1	63	25
@@ -5804,6 +5806,7 @@ en/long-reads/meredith-jones-mapmaker	5143	22	0	0	0	170	8	1	29	16
 en/long-reads/merthyr-and-dowlais-1849	6852	26	0	0	0	181	7	1	23	22
 en/long-reads/merthyr-rising	10564	34	2	0	0	601	13	1	39	102
 en/long-reads/mid-wales-railway	7807	25	0	0	0	519	5	1	76	58
+en/long-reads/miles-of-gloucester	5164	22	0	0	0	332	8	1	61	29
 en/long-reads/minera-lead-mountain	7968	28	0	0	0	512	5	1	76	54
 en/long-reads/moated-manor-sites	6235	24	0	0	0	181	7	1	25	21
 en/long-reads/monkton-priory-pembroke	8963	25	0	0	0	362	9	1	64	33
@@ -5854,6 +5857,7 @@ en/long-reads/radnor-forest-churches	8135	26	0	0	0	531	5	1	83	54
 en/long-reads/radnorshire-bronze-tools	6545	23	0	0	0	243	9	1	45	18
 en/long-reads/radnorshire-cymraeg	4333	21	0	0	0	111	8	1	23	7
 en/long-reads/rebecca-riots	7442	26	2	0	0	395	12	1	51	47
+en/long-reads/red-bandits-of-mawddwy	4863	24	0	0	0	314	8	1	54	28
 en/long-reads/red-kites	7356	24	1	0	0	506	6	1	69	60
 en/long-reads/relicks-of-the-welsh-bards	5891	24	0	0	0	211	10	1	36	20
 en/long-reads/remedies-bites-and-burns	7010	26	0	0	0	177	5	1	31	14
@@ -7606,7 +7610,7 @@ en/teachers/britons	3567	27	1	0	0	31	11	1	2	5
 en/teachers/glyndwr	2584	27	1	0	0	0	11	1	0	0
 en/teachers/industrial	2843	27	1	0	0	9	11	1	1	1
 en/teachers/kings	2824	27	1	0	0	0	11	1	0	0
-en/teachers/medieval	3349	27	1	0	0	0	11	1	0	0
+en/teachers/medieval	3232	27	1	0	0	0	11	1	0	0
 en/teachers/modern	2667	27	1	0	0	0	11	1	0	0
 en/teachers/revival	2991	27	1	0	0	0	11	1	0	0
 en/teachers/roman	3276	27	1	0	0	0	11	1	0	0
