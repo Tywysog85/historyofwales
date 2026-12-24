@@ -4634,3 +4634,15 @@ DC24E = {"book-jesus-20.html": "Llyfr bach Cymraeg o tua 1400 â’r casgliad ca
          "town-prestatyn.html": "Prestatyn: baddondy Rhufeinig o tua 120 OC, Gruffudd ap Llywelyn, y castell a ddinistriodd Owain Gwynedd yn 1167, Llwybr Clawdd Offa a’r dref glan môr."}
 assert all(len(v) <= 65 for v in list(T24E.values()) + list(TC24E.values()))
 T.update(T24E); TC.update(TC24E); D.update(D24E); DC.update(DC24E)
+
+# 24 Dec 2026: night run v25 titles
+T24F = {"person-duffy.html": "Duffy: Nefyn Singer of Rockferry, Mercy and Three Brits, 2009",
+        "person-dic-aberdaron.html": "Dic Aberdaron: Self-Taught Master of Fifteen Languages, 1779–1843"}
+TC24F = {"person-duffy.html": "Duffy: Cantores Rockferry a Mercy o Nefyn, Tair Brit yn 2009",
+         "person-dic-aberdaron.html": "Dic Aberdaron: ieithydd hunanddysgedig pymtheg iaith, 1779–1843"}
+D24F = {"person-duffy.html": "Singer from Nefyn who came second on Wawffactor; her album Rockferry was Britain’s best seller of 2008, winning a Grammy and three Brits.",
+        "person-dic-aberdaron.html": "Dic Aberdaron (1779–1843), carpenter’s son of Aberdaron who taught himself Latin, Greek and Hebrew, worked at Dover for Hebrew lessons and compiled a Hebrew lexicon."}
+DC24F = {"person-duffy.html": "Cantores o Nefyn a ddaeth yn ail ar Wawffactor; Rockferry oedd albwm mwyaf poblogaidd Prydain yn 2008, gan ennill Grammy a thair Brit.",
+         "person-dic-aberdaron.html": "Dic Aberdaron (1779–1843), mab i saer o Aberdaron a ddysgodd iddo’i hun Ladin, Groeg a Hebraeg, a weithiodd yn Dover am wersi Hebraeg ac a luniodd eiriadur Hebraeg."}
+assert all(len(v) <= 65 for v in list(T24F.values()) + list(TC24F.values()))
+T.update(T24F); TC.update(TC24F); D.update(D24F); DC.update(DC24F)
