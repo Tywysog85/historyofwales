@@ -279,6 +279,8 @@ LONG["stone-circles-of-the-ceredigion-hills"] = _page([
 
     ("-> place-cerrig-duon-stone-circle.html | Cerrig Duon Stone Circle",
      "-> place-cerrig-duon-stone-circle.html | Cylch Cerrig Duon"),
+    ("-> place-standing-stones-of-tregaron-and-the-ceredigion-uplands.html | The Standing Stones of Tregaron and the Ceredigion Uplands",
+     "-> place-standing-stones-of-tregaron-and-the-ceredigion-uplands.html | Meini Hirion Tregaron a Bryniau Ceredigion"),
     ("-> place-buwch-ar-llo-and-the-standing-stones-of-north-ceredigion.html | Buwch a’r Llo and the Standing Stones of North Ceredigion",
      "-> place-buwch-ar-llo-and-the-standing-stones-of-north-ceredigion.html | Buwch a’r Llo a Meini Hirion Gogledd Ceredigion"),
     ("-> place-gors-fawr-stone-circle.html | Gors Fawr Stone Circle",
