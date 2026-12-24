@@ -1,0 +1,31 @@
+"""Questions People Ask for the monuments page, batch 38, part 87 (24 Dec 2026): the standing stones of Llangynidr,
+Talybont and Llanhamlach, from the page's own text (src/place_long_monuments_87.py)."""
+
+FAQ = {
+    "place-standing-stones-of-llangynidr-talybont-and-llanhamlach.html": [
+        ("Where are the standing stones of Llangynidr, Talybont and Llanhamlach?",
+         "In the Vale of Usk between Crickhowell and Brecon, and on the limestone ground south of it. Gileston, the pin of the page, is 5.2 miles east-south-east of Brecon and 7.0 miles west-north-west of Crickhowell. The five run 7.4 miles from Carreg Waun Llech in the south-east to the Peterstone at Llanhamlach in the north-west; Lower Neuadd, the most westerly, is 6.6 miles south of Brecon.",
+         "Ble mae meini hirion Llangynidr, Tal-y-bont a Llanhamlach?",
+         "Yn Nyffryn Wysg rhwng Crucywel ac Aberhonddu, ac ar y tir calchfaen i’r de ohono. Mae Gileston, pin y dudalen, 5.2 milltir i’r dwyrain-de-ddwyrain o Aberhonddu a 7.0 milltir i’r gorllewin-gogledd-orllewin o Grucywel. Mae’r pump yn rhedeg 7.4 milltir o Garreg Waun Llech yn y de-ddwyrain i’r Peterstone yn Llanhamlach yn y gogledd-orllewin; mae Lower Neuadd, y mwyaf gorllewinol, 6.6 milltir i’r de o Aberhonddu."),
+        ("How old are the stones?",
+         "Cadw dates the four standing stones, Carreg Waun Llech, Gileston, Lower Neuadd and the Peterstone, probably to the Bronze Age, c. 2300–800 BC. Cadw’s summary gives no date for the Pant Serthfa stone row.",
+         "Pa mor hen yw’r meini?",
+         "Mae Cadw yn dyddio’r pedwar maen hir, Carreg Waun Llech, Gileston, Lower Neuadd a’r Peterstone, i’r Oes Efydd yn ôl pob tebyg, tua 2300–800 CC. Nid yw crynodeb Cadw yn dyddio rhes gerrig Pant Serthfa."),
+        ("Which is the tallest stone?",
+         "Gileston: a block of conglomerate 3 metres high, 2.3 metres wide at the base and 1.1 metres wide at the top, with a ledge half way up its east side, in a meadow close to the Usk. Carreg Waun Llech, a weathered limestone block, is 2.62 metres high.",
+         "Pa un yw’r maen talaf?",
+         "Gileston: bloc o gyd-dyrfaen 3 metr o uchder, 2.3 metr o led wrth y bôn ac 1.1 metr o led ar y brig, a silff hanner ffordd i fyny’r ochr ddwyreiniol, mewn dôl yn agos at afon Wysg. Mae Carreg Waun Llech, bloc o galchfaen hindreuliedig, yn 2.62 metr o uchder."),
+        ("What is the Pant Serthfa stone row?",
+         "A row about 3.2 metres long on the leading edge of the Pant Serthfa terrace, below the crags of Clo Cadno and overlooking Dyffryn Crawnon. It has four stones aligned from north to south: three upright or recumbent slabs, and a large limestone boulder at the north end.",
+         "Beth yw rhes gerrig Pant Serthfa?",
+         "Rhes tua 3.2 metr o hyd ar ymyl flaen teras Pant Serthfa, islaw clogwyni Clo Cadno ac uwchlaw Dyffryn Crawnon. Mae ynddi bedwar maen mewn llinell o’r gogledd i’r de: tri slab unionsyth neu ar eu gorwedd, a chlogfaen mawr o galchfaen yn y pen gogleddol."),
+        ("What is unusual about the Peterstone?",
+         "It stands 1.45 metres high on the grass verge close to the A40 at Llanhamlach, and its surfaces have been artificially smoothed and its edges bevelled; Cadw says these are probably later additions to the stone.",
+         "Beth sy’n anarferol am y Peterstone?",
+         "Mae’n sefyll 1.45 metr o uchder ar y llain laswellt yn agos at yr A40 yn Llanhamlach, ac mae ei arwynebau wedi’u llyfnhau gan ddyn a’i ymylon wedi’u befelu; mae Cadw yn dweud mai ychwanegiadau diweddarach at y maen yw’r rhain yn ôl pob tebyg."),
+        ("What does the name Llanhamlach mean?",
+         "Samuel Lewis wrote in 1834 that the name signifies the ‘church on many flat stones’, in allusion to the strata of the rock on which the church is built and the fragments of slate in the churchyard.",
+         "Beth yw ystyr yr enw Llanhamlach?",
+         "Ysgrifennodd Samuel Lewis yn 1834 mai ystyr yr enw yw ‘eglwys ar lawer o gerrig gwastad’, gan gyfeirio at haenau’r graig y codwyd yr eglwys arni a’r darnau o lechfaen ym mynwent yr eglwys."),
+    ],
+}

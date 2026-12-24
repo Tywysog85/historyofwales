@@ -173,3 +173,4 @@
 2026-12-24 pb-maredudd-prut: Owain ap Gruffudd ap Rhys died January 1236, not 1235 (Brut in Myvyrian 1870; DWB s-PRYD-BYC-1220); dates moved to 1236 | accepted: [refs] title, date or 'kept in' line changed
 2026-12-24 pb-marwnad-owain-ap-gruffudd: Owain ap Gruffudd ap Rhys died January 1236, not 1235 (Brut in Myvyrian 1870; DWB s-PRYD-BYC-1220); dates moved to 1236 | accepted: [refs] title, date or 'kept in' line changed
 2026-12-24 pb-owain-ap-gruffudd: Owain ap Gruffudd ap Rhys died January 1236, not 1235 (Brut in Myvyrian 1870; DWB s-PRYD-BYC-1220); dates moved to 1236 | accepted: [refs] title, date or 'kept in' line changed
+2026-12-24 geraint-fab-erbin: Ifan's no-doubt rule: removed the old line 'Other historians may see it differently.' (EN) and its CY twin; the line carries no fact | accepted: 
