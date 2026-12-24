@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-24", "Carreg Bica, Buwch a’r Llo and the Stones of Llanbedr", "Carreg Bica, Buwch a’r Llo a Meini Llanbedr",
+     "More Monuments of Wales: Carreg Bica, the 4.3-metre stone on Mynydd Drumau, with the standing stones of Briton Ferry, Cilybebyll and Margam; Buwch a’r Llo, the cow and calf stones in the hills east of Aberystwyth, with Garn Lwyd, Garrig Hir and Garrig yr Wyn; and the tall stones of Llanbedr, Hengaeau and the old way of Fonlief Hir above Harlech.",
+     "Rhagor o Henebion Cymru: Carreg Bica, y maen 4.3 metr ar Fynydd Drumau, gyda meini hirion Llansawel, Cilybebyll a Margam; Buwch a’r Llo, meini’r fuwch a’r llo yn y bryniau i’r dwyrain o Aberystwyth, gyda Garn Lwyd, Garrig Hir a Garrig yr Wyn; a meini tal Llanbedr, Hengaeau a hen ffordd Fonlief Hir uwchben Harlech.",
+     "place-carreg-bica-and-the-standing-stones-of-neath-and-margam.html"),
     ("2026-12-24", "Grey Hill, Eglwys Gwyddelod and the Stone Rows of Arthog", "Grey Hill, Eglwys Gwyddelod a Rhesi Cerrig Arthog",
      "More Monuments of Wales: the stone circle and tall stones of Grey Hill above Wentwood, with the standing stones of Llangybi, Rogiet and the Druidstone; the little circle of Eglwys Gwyddelod above the old road from Pennal, with Croes Faen and Waen Fach; and the stone rows and standing stones along the old road through the hills above Arthog and Llynnau Cregennen.",
      "Rhagor o Henebion Cymru: cylch cerrig a meini tal Grey Hill uwchben Coed Gwent, gyda meini hirion Llangybi, Rogiet a’r Druidstone; cylch bach Eglwys Gwyddelod uwchben yr hen ffordd o Bennal, gyda Chroes Faen a Waen Fach; a rhesi cerrig a meini hirion yr hen ffordd drwy’r bryniau uwchben Arthog a Llynnau Cregennan.",

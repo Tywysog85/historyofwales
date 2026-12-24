@@ -1298,6 +1298,7 @@ cy/lleoedd/bryn-yr-hen-bobl-and-the-tombs-of-plas-newydd	9064	36	0	0	6	428	12	1	
 cy/lleoedd/brynceliddu	3977	36	0	0	6	178	25	1	14	28
 cy/lleoedd/brynllywarch-academy	6631	33	2	0	4	335	9	1	38	44
 cy/lleoedd/builth-castle	10676	38	0	0	10	540	12	1	92	50
+cy/lleoedd/buwch-ar-llo-and-the-standing-stones-of-north-ceredigion	8484	35	0	0	7	597	11	1	51	87
 cy/lleoedd/bwlch-y-ddeufaen-and-the-old-road	7223	34	0	0	7	427	10	1	49	56
 cy/lleoedd/caer-castell	3622	25	0	0	10	182	10	1	35	15
 cy/lleoedd/caer-gai	5862	29	0	0	5	336	11	1	52	33
@@ -1381,6 +1382,7 @@ cy/lleoedd/carn-menyn-bluestones	4992	26	0	0	6	273	11	1	41	28
 cy/lleoedd/carn-wnda-llanwnda	6543	35	0	0	6	362	10	1	62	34
 cy/lleoedd/carndochan-castle	5500	32	0	0	10	275	10	1	60	17
 cy/lleoedd/carneddau-hengwm-and-the-circles-of-ardudwy	9054	36	0	0	6	418	11	1	47	54
+cy/lleoedd/carreg-bica-and-the-standing-stones-of-neath-and-margam	8267	35	0	0	7	529	11	1	46	77
 cy/lleoedd/carreg-coetan-arthur-chambered-tomb	4795	27	0	0	6	234	10	1	38	21
 cy/lleoedd/carregcennen	11529	42	2	0	10	582	12	1	46	91
 cy/lleoedd/carreghofa-castle	3973	23	0	0	10	225	10	1	37	22
@@ -1477,7 +1479,7 @@ cy/lleoedd/domen-castell-welshpool	4497	24	0	0	10	278	10	1	44	29
 cy/lleoedd/domen-fawr-tafolwern	4905	23	0	0	10	325	10	1	47	37
 cy/lleoedd/dowlais-ironworks	9377	34	0	0	4	440	11	1	60	49
 cy/lleoedd/druids-circle-penmaenmawr	4165	24	0	0	7	218	9	1	36	19
-cy/lleoedd/drumau	3062	22	0	0	7	122	8	1	16	14
+cy/lleoedd/drumau	3060	22	0	0	7	122	9	1	16	14
 cy/lleoedd/dryslwyn	6888	37	0	0	10	475	9	1	64	55
 cy/lleoedd/dyffryn-ardudwy-chambered-tomb	4491	25	0	0	6	246	9	1	37	24
 cy/lleoedd/dyffryn-circle-and-the-stones-of-puncheston	8682	33	0	0	7	506	10	1	62	59
@@ -1741,6 +1743,7 @@ cy/lleoedd/standing-stones-of-east-anglesey	8467	34	0	0	7	560	11	1	60	73
 cy/lleoedd/standing-stones-of-eifionydd	5795	31	0	0	7	321	10	1	39	39
 cy/lleoedd/standing-stones-of-glynllifon	7343	32	0	0	7	403	10	1	43	54
 cy/lleoedd/standing-stones-of-hayscastle-and-wolfscastle	10483	34	0	0	7	697	10	1	56	104
+cy/lleoedd/standing-stones-of-llanbedr-and-fonlief-hir	9567	34	0	0	7	539	10	1	50	81
 cy/lleoedd/standing-stones-of-llanfechell	8003	31	0	0	7	420	11	1	52	48
 cy/lleoedd/standing-stones-of-maenclochog	9921	34	0	0	7	680	12	1	61	104
 cy/lleoedd/standing-stones-of-myddfai-dyffryn-cennen-and-caeo	7827	31	0	0	7	453	13	1	40	67
@@ -2406,7 +2409,7 @@ cy/mabinogion/pwyll	3686	29	1	0	8	33	12	1	7	2
 cy/mabinogion/rhonabwy	5417	25	1	0	6	205	11	1	34	19
 cy/mabinogion/taliesin	5541	25	1	0	7	148	13	1	19	17
 cy/oesoedd/ancient	8727	42	0	0	6	284	95	1	28	36
-cy/oesoedd/britons	6631	66	0	0	7	19	142	1	1	3
+cy/oesoedd/britons	6697	66	0	0	7	19	145	1	1	3
 cy/oesoedd/glyndwr	16895	104	0	0	9	565	112	1	46	79
 cy/oesoedd/industrial	14864	220	0	0	6	132	259	1	13	17
 cy/oesoedd/kings	5512	85	0	0	7	0	108	1	0	0
@@ -4183,7 +4186,7 @@ en/3d/pentre-ifan	304	1	0	0	0	0	2	1	0	0
 en/3d/strata-florida	321	1	0	0	0	0	2	1	0	0
 en/3d/sycharth	370	1	0	0	0	0	2	1	0	0
 en/ages/ancient	8901	42	0	0	6	292	95	1	29	37
-en/ages/britons	7052	66	0	0	7	19	142	1	1	3
+en/ages/britons	7125	66	0	0	7	19	145	1	1	3
 en/ages/glyndwr	18151	104	0	0	9	574	112	1	47	80
 en/ages/industrial	15093	220	0	0	6	132	259	1	13	17
 en/ages/kings	5791	85	0	0	7	0	108	1	0	0
@@ -6966,6 +6969,7 @@ en/places/bryn-yr-hen-bobl-and-the-tombs-of-plas-newydd	8997	36	0	0	6	428	12	1	4
 en/places/brynceliddu	4135	36	0	0	6	178	25	1	14	28
 en/places/brynllywarch-academy	6915	33	2	0	4	335	9	1	38	44
 en/places/builth-castle	11491	38	0	0	10	540	12	1	92	50
+en/places/buwch-ar-llo-and-the-standing-stones-of-north-ceredigion	8692	35	0	0	7	597	11	1	51	87
 en/places/bwlch-y-ddeufaen-and-the-old-road	7301	34	0	0	7	427	10	1	49	56
 en/places/caer-castell	3906	25	0	0	10	182	10	1	35	15
 en/places/caer-gai	6199	29	0	0	5	336	11	1	52	33
@@ -7049,6 +7053,7 @@ en/places/carn-menyn-bluestones	5027	26	0	0	6	273	11	1	41	28
 en/places/carn-wnda-llanwnda	6603	35	0	0	6	362	10	1	62	34
 en/places/carndochan-castle	5681	32	0	0	10	275	10	1	60	17
 en/places/carneddau-hengwm-and-the-circles-of-ardudwy	9110	36	0	0	6	421	11	1	48	54
+en/places/carreg-bica-and-the-standing-stones-of-neath-and-margam	8523	35	0	0	7	529	11	1	46	77
 en/places/carreg-coetan-arthur-chambered-tomb	4852	27	0	0	6	234	10	1	38	21
 en/places/carregcennen	12323	42	2	0	10	582	12	1	46	91
 en/places/carreghofa-castle	4222	23	0	0	10	225	10	1	37	22
@@ -7145,7 +7150,7 @@ en/places/domen-castell-welshpool	4719	24	0	0	10	278	10	1	44	29
 en/places/domen-fawr-tafolwern	5133	23	0	0	10	325	10	1	47	37
 en/places/dowlais-ironworks	9727	34	0	0	4	440	11	1	60	49
 en/places/druids-circle-penmaenmawr	4277	24	0	0	7	218	9	1	36	19
-en/places/drumau	3205	22	0	0	7	122	8	1	16	14
+en/places/drumau	3202	22	0	0	7	122	9	1	16	14
 en/places/dryslwyn	7301	37	0	0	10	475	9	1	64	55
 en/places/dyffryn-ardudwy-chambered-tomb	4628	25	0	0	6	246	9	1	37	24
 en/places/dyffryn-circle-and-the-stones-of-puncheston	8825	33	0	0	7	509	10	1	63	59
@@ -7409,6 +7414,7 @@ en/places/standing-stones-of-east-anglesey	8459	34	0	0	7	560	11	1	60	73
 en/places/standing-stones-of-eifionydd	5933	31	0	0	7	321	10	1	39	39
 en/places/standing-stones-of-glynllifon	7487	32	0	0	7	403	10	1	43	54
 en/places/standing-stones-of-hayscastle-and-wolfscastle	10493	34	0	0	7	697	10	1	56	104
+en/places/standing-stones-of-llanbedr-and-fonlief-hir	9772	34	0	0	7	539	10	1	50	81
 en/places/standing-stones-of-llanfechell	8013	31	0	0	7	420	11	1	52	48
 en/places/standing-stones-of-maenclochog	9834	34	0	0	7	680	12	1	61	104
 en/places/standing-stones-of-myddfai-dyffryn-cennen-and-caeo	7996	31	0	0	7	453	13	1	40	67

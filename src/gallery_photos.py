@@ -2,6 +2,9 @@
 # (Welsh captions: tools/gallery_cy.json; left out: tools/gallery_skip.json).
 # id -> (Commons file name, author, licence, licence link, what it shows EN, CY, width, height)
 GALLERY = {
+# Monuments of Wales, batch 32: pictures in the text (src/place_long_monuments_68.py, _69.py), 24 December 2026
+ 'mon-tyn-y-cellar-stone': ("Ty'n y Cellar Standing Stone, Margam, NPT, Oct 2013 (3b).JPG", 'RobinLeicester', 'CC BY-SA 3.0', 'https://creativecommons.org/licenses/by-sa/3.0', 'The Ty’n-y-Cellar standing stone at Margam', 'Maen hir Ty’n-y-Cellar ym Margam', 1000, 750),
+ 'mon-garrig-yr-wyn': ('Cerrig yr Wyn - geograph.org.uk - 36425.jpg', 'Nigel Callaghan', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'One of the two stones of Garrig yr Wyn, looking west down the valley of the Nant Silo', 'Un o ddau faen Garrig yr Wyn, yn edrych i’r gorllewin i lawr cwm Nant Silo', 640, 480),
 # Monuments of Wales, batch 31: pictures in the text (src/place_long_monuments_65.py, _66.py, _67.py), 24 December 2026
  'mon-grey-hill-stone': ('Standing stone on Gray Hill, Wentwood - geograph.org.uk - 3199491.jpg', 'Jeremy Bolwell', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'One of the two tall standing stones beside the Grey Hill circle, above Wentwood', 'Un o’r ddau faen hir tal wrth gylch Grey Hill, uwchben Coed Gwent', 640, 480),
  'mon-rogiet-stone': ('Llanfihangel Rogiet Standing Stone - geograph.org.uk - 1086843.jpg', 'Michael Murray', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The Rogiet standing stone, beside the M4 embankment', 'Maen hir Rogiet, wrth arglawdd yr M4', 640, 441),
