@@ -3969,7 +3969,7 @@ cy/trefi/buckley	6446	29	0	0	4	331	14	1	44	38
 cy/trefi/builth-wells	5961	37	0	0	4	276	15	1	47	25
 cy/trefi/burry-port	5100	30	0	0	4	232	14	1	43	19
 cy/trefi/caergwrle	6434	30	0	0	4	327	18	1	48	34
-cy/trefi/caerleon	4330	38	0	0	4	201	21	1	21	26
+cy/trefi/caerleon	7353	35	0	0	4	401	24	1	45	51
 cy/trefi/caernarfon	6384	42	0	0	4	318	28	1	43	35
 cy/trefi/caerphilly	8433	43	0	0	4	356	21	1	44	40
 cy/trefi/caerwent	6767	30	0	0	4	303	20	1	41	33
@@ -3985,9 +3985,9 @@ cy/trefi/chirk	7036	28	0	0	4	365	18	1	41	46
 cy/trefi/clydach	5923	26	0	0	4	350	16	1	48	39
 cy/trefi/clynnog-fawr	6347	28	0	0	4	274	18	1	36	34
 cy/trefi/coedpoeth	6508	25	0	0	4	351	16	1	46	39
-cy/trefi/colwyn-bay	3761	27	0	0	4	167	15	1	20	21
+cy/trefi/colwyn-bay	6629	30	0	0	4	370	18	1	46	45
 cy/trefi/connahs-quay	6654	26	0	0	4	348	14	1	54	33
-cy/trefi/conwy	5631	35	0	0	4	226	25	1	23	28
+cy/trefi/conwy	7816	40	0	0	4	370	28	1	46	43
 cy/trefi/corwen	7285	44	0	0	4	265	17	1	37	28
 cy/trefi/cowbridge	6827	27	0	0	4	367	18	1	48	45
 cy/trefi/criccieth	6608	39	0	0	4	297	17	1	42	31
@@ -4008,7 +4008,7 @@ cy/trefi/ebbw-vale	5969	24	0	0	4	305	14	1	42	33
 cy/trefi/ferndale	5315	28	0	0	4	234	18	1	39	23
 cy/trefi/fishguard	7195	30	0	0	4	395	19	1	52	45
 cy/trefi/flemingston	7338	41	0	0	4	372	15	1	50	42
-cy/trefi/flint	3815	29	0	0	4	141	17	1	21	14
+cy/trefi/flint	6050	31	0	0	4	260	20	1	44	23
 cy/trefi/gelligaer	5524	28	0	0	4	233	19	1	38	22
 cy/trefi/goodwick	6390	28	0	0	4	373	18	1	49	43
 cy/trefi/gorseinon	6834	37	0	0	4	292	17	1	41	29
@@ -4109,7 +4109,7 @@ cy/trefi/penarth	6645	28	0	0	4	359	15	1	48	40
 cy/trefi/pencader	6000	40	0	0	4	272	14	1	40	28
 cy/trefi/penclawdd	6293	27	1	0	4	274	18	1	40	27
 cy/trefi/penmachno	5812	27	0	0	4	305	17	1	39	35
-cy/trefi/penmaenmawr	3600	30	0	0	4	146	17	1	22	15
+cy/trefi/penmaenmawr	5856	31	0	0	4	241	20	1	36	24
 cy/trefi/penmynydd	6307	33	0	0	4	362	21	1	39	48
 cy/trefi/pennal	5801	36	0	0	4	256	14	1	34	30
 cy/trefi/penrhyndeudraeth	6068	30	0	0	4	315	20	1	47	31
@@ -4156,7 +4156,7 @@ cy/trefi/talysarn	5790	28	0	0	4	294	15	1	31	39
 cy/trefi/tenby	7512	34	0	0	4	320	25	1	43	35
 cy/trefi/tintern	6714	28	0	0	4	418	19	1	56	47
 cy/trefi/tongwynlais	6962	28	0	0	4	368	17	1	48	42
-cy/trefi/tonypandy	3943	27	0	0	4	157	15	1	25	15
+cy/trefi/tonypandy	6028	29	0	0	4	258	18	1	47	21
 cy/trefi/trawsfynydd	8750	38	0	0	4	380	16	1	49	43
 cy/trefi/tredegar	5664	31	0	0	4	284	20	1	43	29
 cy/trefi/trefriw	6128	26	0	0	4	295	18	1	39	33
@@ -8145,7 +8145,7 @@ en/towns/buckley	6706	29	0	0	4	331	14	1	44	38
 en/towns/builth-wells	6349	37	0	0	4	276	15	1	47	25
 en/towns/burry-port	5222	30	0	0	4	232	14	1	43	19
 en/towns/caergwrle	6691	30	0	0	4	327	18	1	48	34
-en/towns/caerleon	4540	38	0	0	4	201	21	1	21	26
+en/towns/caerleon	7747	35	0	0	4	401	24	1	45	51
 en/towns/caernarfon	6604	42	0	0	4	318	28	1	43	35
 en/towns/caerphilly	8968	43	0	0	4	356	21	1	44	40
 en/towns/caerwent	7108	30	0	0	4	303	20	1	41	33
@@ -8161,9 +8161,9 @@ en/towns/chirk	7609	28	0	0	4	365	18	1	41	46
 en/towns/clydach	6150	26	0	0	4	350	16	1	48	39
 en/towns/clynnog-fawr	6681	28	0	0	4	274	18	1	36	34
 en/towns/coedpoeth	6993	25	0	0	4	351	16	1	46	39
-en/towns/colwyn-bay	3940	27	0	0	4	167	15	1	20	21
+en/towns/colwyn-bay	7037	30	0	0	4	370	18	1	46	45
 en/towns/connahs-quay	6920	26	0	0	4	348	14	1	54	33
-en/towns/conwy	6001	35	0	0	4	226	25	1	23	28
+en/towns/conwy	8541	40	0	0	4	370	28	1	46	43
 en/towns/corwen	7724	44	0	0	4	265	17	1	37	28
 en/towns/cowbridge	6965	27	0	0	4	367	18	1	48	45
 en/towns/criccieth	6933	39	0	0	4	297	17	1	42	31
@@ -8184,7 +8184,7 @@ en/towns/ebbw-vale	6501	24	0	0	4	305	14	1	42	33
 en/towns/ferndale	5529	28	0	0	4	234	18	1	39	23
 en/towns/fishguard	7399	30	0	0	4	395	19	1	52	45
 en/towns/flemingston	7666	41	0	0	4	372	15	1	50	42
-en/towns/flint	4060	29	0	0	4	141	17	1	21	14
+en/towns/flint	6386	31	0	0	4	260	20	1	44	23
 en/towns/gelligaer	5789	28	0	0	4	233	19	1	38	22
 en/towns/goodwick	6769	28	0	0	4	373	18	1	49	43
 en/towns/gorseinon	7204	37	0	0	4	292	17	1	41	29
@@ -8284,7 +8284,7 @@ en/towns/penarth	6938	28	0	0	4	359	15	1	48	40
 en/towns/pencader	6351	40	0	0	4	272	14	1	40	28
 en/towns/penclawdd	6541	27	1	0	4	274	18	1	40	27
 en/towns/penmachno	6517	27	0	0	4	305	17	1	39	35
-en/towns/penmaenmawr	3763	30	0	0	4	146	17	1	22	15
+en/towns/penmaenmawr	6163	31	0	0	4	241	20	1	36	24
 en/towns/penmynydd	7223	33	0	0	4	362	21	1	39	48
 en/towns/pennal	6221	36	0	0	4	256	14	1	34	30
 en/towns/penrhyndeudraeth	6853	30	0	0	4	315	20	1	47	31
@@ -8332,7 +8332,7 @@ en/towns/talysarn	6606	28	0	0	4	294	15	1	31	39
 en/towns/tenby	7885	34	0	0	4	320	25	1	43	35
 en/towns/tintern	6982	28	0	0	4	418	19	1	56	47
 en/towns/tongwynlais	7265	28	0	0	4	368	17	1	48	42
-en/towns/tonypandy	4024	27	0	0	4	157	15	1	25	15
+en/towns/tonypandy	6183	29	0	0	4	258	18	1	47	21
 en/towns/trawsfynydd	9205	38	0	0	4	380	16	1	49	43
 en/towns/tredegar	5970	31	0	0	4	284	20	1	43	29
 en/towns/trefriw	6632	26	0	0	4	295	18	1	39	33
