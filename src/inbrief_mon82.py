@@ -1,0 +1,10 @@
+"""In Brief for the monuments page, batch 36, part 82 (24 Dec 2026): the Court stones and the standing stones of
+Glascwm (text in src/place_long_monuments_82.py; every fact here is from that page and its Cadw and Jonathan Williams
+sources)."""
+
+BRIEF = {
+    "place-court-stones-and-the-standing-stones-of-glascwm.html": dict(
+        en="Five scheduled monuments in the hills of Glascwm in old Radnorshire: the Court standing stone (RD225), the Court stone row on Gilwern Hill (RD224), the Cwm standing stone (RD229), the Cwm-Maerdy standing stone near the Fedw circle (RD113) and the Ffrwd standing stone on the Careg-wiber Bank (RD238), 3.8 miles from end to end. Cadw dates all five probably to the Bronze Age, c. 2300–800 BC. The Court stone is the tallest, a massive leaning block 2.2 metres high with a small boggy pool round its base. The Court row holds at least four stones in 6 metres, three of them fallen, with a fallen slab 18 metres away that is probably part of it. Jonathan Williams recorded the parish of Glascwm in 1859, with its camps, barrows and a great erect stone seven feet broad near the Bryn-llwyd barrow.",
+        cy="Pum heneb gofrestredig ym mryniau Glasgwm yn hen sir Faesyfed: maen hir Court (RD225), rhes feini Court ar Gilwern (RD224), maen hir Cwm (RD229), maen hir Cwm-Maerdy ger cylch y Fedw (RD113) a maen hir Ffrwd ar y Careg-wiber Bank (RD238), 3.8 milltir o un pen i’r llall. Mae Cadw yn dyddio’r pump i’r Oes Efydd yn ôl pob tebyg, tua 2300–800 CC. Maen Court yw’r talaf, bloc anferth 2.2 metr o uchder sy’n gwyro, a phwll bach corsiog o gwmpas ei fôn. Mae yn rhes Court o leiaf bedwar maen mewn 6 metr, a thri ohonynt wedi syrthio, a slab wedi syrthio 18 metr i ffwrdd sy’n perthyn iddi yn ôl pob tebyg. Cofnododd Jonathan Williams blwyf Glasgwm yn 1859, gyda’i wersylloedd, ei grugiau a maen mawr ar ei sefyll, saith troedfedd o led, ger crug Bryn-llwyd.",
+        about=dict(jobTitle=None, events=[], alternateName=["Court Standing Stone", "Court Stone Row", "Cwm Standing Stone", "Cwm-Maerdy Standing Stone", "Ffrwd Standing Stone"], homeLocation=["Glascwm", "Gilwern Hill", "Radnorshire", "Powys"])),
+}

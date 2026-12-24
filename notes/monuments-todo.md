@@ -214,7 +214,7 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 - [x] Y Capel Stone Circle (Dwyriw; Stone Circle; SAM MG179; 52.58901,-3.47847) [A]
 
 ### Swansea
-- [ ] Newton henge, cropmark (Port Eynon; Henge; SAM GM580; 51.57106,-4.24371) [A]
+- [x] Newton henge, cropmark (Port Eynon; Henge; SAM GM580; 51.57106,-4.24371) [A]
 
 ## Standing stones, stone rows and cup-marked stones (273)
 
@@ -230,8 +230,8 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 
 ### Carmarthenshire
 - [x] Berrisbrook Standing Stones (Cilycwm; Standing Stone; SAM CM182; 52.02230,-3.87248) [A?]
-- [ ] Bryn Maen Standing Stone (Llannon; Standing Stone; SAM CM192; 51.74088,-4.09388) [A?]
-- [ ] Bryn-y-Rhyd Standing Stone (Llanedi; Standing Stone; SAM CM193; 51.75610,-4.04671) [A?]
+- [x] Bryn Maen Standing Stone (Llannon; Standing Stone; SAM CM192; 51.74088,-4.09388) [A?]
+- [x] Bryn-y-Rhyd Standing Stone (Llanedi; Standing Stone; SAM CM193; 51.75610,-4.04671) [A?]
 - [x] Bryngwyn Standing Stone (Cyngor Bro Dyffryn Cennen; Standing Stone; SAM CM155; 51.88473,-3.93293) [A?]
 - [x] Capel Nebo Standing Stone (Cilymaenllwyd; Standing Stone; SAM CM159; 51.89608,-4.70690) [A?] /en/places/stones-of-efailwen-and-the-taf (shared page)
 - [x] Carreg Wen Standing Stone (Cynwyl Elfed; Standing Stone; SAM CM317; 51.97447,-4.39262) [A?] /en/places/stones-of-cynwyl-elfed-and-llangeler (shared page)
@@ -454,18 +454,18 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 - [ ] Carreg Waun Llech Prehistoric Standing Stone (Llangynidr; Standing Stone; SAM BR272; 51.84870,-3.21525) [A?]
 - [ ] Carreg Wen Prehistoric Standing Stone (Llanidloes Without; Standing Stone; SAM MG252; 52.48231,-3.72543) [A?]
 - [ ] Cefn Llanerchi Standing Stones (Rhayader; Stone Alignment; SAM RD198; 52.25869,-3.61539) [A?]
-- [ ] Court standing stone (Glascwm; Standing Stone; SAM RD225; 52.20209,-3.34076) [A?]
-- [ ] Court stone row (Glascwm; Stone Row; SAM RD224; 52.20325,-3.33441) [A?]
+- [x] Court standing stone (Glascwm; Standing Stone; SAM RD225; 52.20209,-3.34076) [A?]
+- [x] Court stone row (Glascwm; Stone Row; SAM RD224; 52.20325,-3.33441) [A?]
 - [ ] Cwm Henwen standing stone (Llywel; Standing Stone; SAM BR346; 51.94982,-3.70434) [A?]
 - [ ] Cwm Irfon Standing Stone (Llanwrtyd Wells; Standing Stone; SAM BR264; 52.13507,-3.66930) [A?]
-- [ ] Cwm standing stone (Glascwm; Standing Stone; SAM RD229; 52.19765,-3.31554) [A?]
+- [x] Cwm standing stone (Glascwm; Standing Stone; SAM RD229; 52.19765,-3.31554) [A?]
 - [ ] Cwm y Saeson Standing Stone (St. Harmon; Standing Stone; SAM RD119; 52.38073,-3.54291) [A?]
-- [ ] Cwm-Maerdy Standing Stone (Glascwm; Standing Stone; SAM RD113; 52.22065,-3.25739) [A?]
+- [x] Cwm-Maerdy Standing Stone (Glascwm; Standing Stone; SAM RD113; 52.22065,-3.25739) [A?]
 - [ ] Cwrt-y-Gollen Standing Stone (The Vale of Grwyney; Standing Stone; SAM BR113; 51.84506,-3.11555) [A?]
 - [ ] Dorwen standing stone (Ystradgynlais; Standing Stone; SAM BR333; 51.81327,-3.78134) [A?]
 - [ ] Esgair Draenllwyn Stone Setting (Carno; Stone Setting; SAM MG297; 52.54279,-3.57887) [A?]
 - [ ] Fennifach Standing Stone (Yscir; Standing Stone; SAM BR189; 51.96140,-3.43172) [A?]
-- [ ] Ffrwd standing stone (Penybont; Standing Stone; SAM RD238; 52.23001,-3.33315) [A?]
+- [x] Ffrwd standing stone (Penybont; Standing Stone; SAM RD238; 52.23001,-3.33315) [A?]
 - [ ] Fuallt Standing Stone (Abbey Cwmhir; Standing Stone; SAM RD193; 52.40474,-3.43469) [A?]
 - [ ] Gileston Standing Stone (Talybont-on-Usk; Standing Stone; SAM BR140; 51.90518,-3.28533) [A?]
 - [ ] Great Oak Road standing stone (Crickhowell; Standing Stone; SAM BR301; 51.85931,-3.13152) [A?]
@@ -514,12 +514,12 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 - [ ] Waunewydd standing stone (Cray; Standing Stone; SAM BR336; 51.89748,-3.63727) [A?]
 
 ### Swansea
-- [ ] Bon y Maen Standing Stone (Bonymaen; Standing Stone; SAM GM177; 51.64044,-3.91116) [A?]
-- [ ] Burry Lesser Standing Stone (Port Eynon; Standing Stone; SAM GM150; 51.58848,-4.22128) [A?]
-- [ ] Burry Menhir (Port Eynon; Standing Stone; SAM GM134; 51.58857,-4.21858) [A?]
-- [ ] Burry Standing Stone (Port Eynon; Standing Stone; SAM GM191; 51.58059,-4.21122) [A?]
-- [ ] Cockett standing stone (Cockett; Standing Stone; SAM GM582; 51.63510,-3.98773) [A?]
-- [ ] Lower Greyhound Inn Standing Stones (Llanrhidian Lower; Standing Stone; SAM GM152; 51.60630,-4.18831) [A?]
+- [x] Bon y Maen Standing Stone (Bonymaen; Standing Stone; SAM GM177; 51.64044,-3.91116) [A?]
+- [x] Burry Lesser Standing Stone (Port Eynon; Standing Stone; SAM GM150; 51.58848,-4.22128) [A?]
+- [x] Burry Menhir (Port Eynon; Standing Stone; SAM GM134; 51.58857,-4.21858) [A?]
+- [x] Burry Standing Stone (Port Eynon; Standing Stone; SAM GM191; 51.58059,-4.21122) [A?]
+- [x] Cockett standing stone (Cockett; Standing Stone; SAM GM582; 51.63510,-3.98773) [A?]
+- [x] Lower Greyhound Inn Standing Stones (Llanrhidian Lower; Standing Stone; SAM GM152; 51.60630,-4.18831) [A?]
 - [ ] Sampson's Jack (Llanrhidian Lower; Standing Stone; SAM GM133; 51.60746,-4.20129) [A?]
 - [ ] Standing Stone on Ty'r Coed Farm (Llanrhidian Lower; Standing Stone; SAM GM151; 51.60325,-4.20250) [B]
 

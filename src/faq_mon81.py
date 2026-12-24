@@ -1,0 +1,31 @@
+"""Questions People Ask for the monuments page, batch 36, part 81 (24 Dec 2026): the standing stones of Llannon,
+Llanedi and Swansea, from the page's own text (src/place_long_monuments_81.py)."""
+
+FAQ = {
+    "place-standing-stones-of-llannon-llanedi-and-swansea.html": [
+        ("Where are the standing stones of Llannon, Llanedi and Swansea?",
+         "Between the Gwili, the Loughor and the Tawe. Bryn Maen is 4.9 miles north-east of Llanelli, and Bryn-y-Rhyd 2.3 miles east-north-east of it. The Cockett stone is 2.2 miles west-north-west of Swansea Castle, and the Bonymaen stone 3.3 miles east of Cockett, east of the Tawe. From Bryn Maen to Bonymaen is 10.5 miles.",
+         "Ble mae meini hirion Llannon, Llanedi ac Abertawe?",
+         "Rhwng Gwili, Llwchwr a Thawe. Mae Bryn Maen 4.9 milltir i’r gogledd-ddwyrain o Lanelli, a Bryn-y-Rhyd 2.3 milltir i’r dwyrain-gogledd-ddwyrain ohono. Mae maen Cocyd 2.2 milltir i’r gorllewin-gogledd-orllewin o Gastell Abertawe, a maen Bôn-y-maen 3.3 milltir i’r dwyrain o Gocyd, i’r dwyrain o Dawe. O Fryn Maen i Fôn-y-maen mae 10.5 milltir."),
+        ("How old are the stones?",
+         "Cadw dates all four to the Bronze Age, c. 2300–800 BC: probably so for Bryn Maen, Cockett and Bonymaen, and thought to be so for Bryn-y-Rhyd.",
+         "Pa mor hen yw’r meini?",
+         "Mae Cadw yn dyddio’r pedwar i’r Oes Efydd, tua 2300–800 CC: yn ôl pob tebyg ar gyfer Bryn Maen, Cocyd a Bôn-y-maen, a chredir hynny ar gyfer Bryn-y-Rhyd."),
+        ("Which is the tallest stone?",
+         "Bryn Maen in Llannon, about 4 metres high, with a rectangular cross-section 1 metre by half a metre. It stands on flat ground on a low hill on the east side of the Gwili valley.",
+         "Pa un yw’r maen talaf?",
+         "Bryn Maen yn Llannon, tua 4 metr o uchder, a’i drawstoriad yn betryal, metr wrth hanner metr. Saif ar dir gwastad ar fryn isel ar ochr ddwyreiniol dyffryn Gwili."),
+        ("What do the names mean?",
+         "Bryn is a hill, maen a stone, rhyd a ford and bôn a base, so Bryn Maen reads ‘stone hill’, Bryn-y-Rhyd ‘the hill of the ford’ and Bon-y-maen ‘the base of the stone’.",
+         "Beth yw ystyr yr enwau?",
+         "Bryn yw bryn, maen yw carreg, rhyd yw lle bas i groesi afon a bôn yw gwaelod, felly mae Bryn Maen yn darllen ‘bryn y maen’, Bryn-y-Rhyd ‘bryn y rhyd’ a Bôn-y-maen ‘gwaelod y maen’."),
+        ("What is the Cockett stone made of?",
+         "Cadw records it as a slab of quartz conglomerate set on end, 1.2 metres high, 1.2 metres thick from east to west and 0.4 metres wide. Cadw names the same stone for the Burry Menhir near Port Eynon in Gower.",
+         "O beth y gwnaed maen Cocyd?",
+         "Mae Cadw yn ei gofnodi fel slab o gyd-dyrfaen cwarts wedi’i osod ar ei ben, 1.2 metr o uchder, 1.2 metr o drwch o’r dwyrain i’r gorllewin a 0.4 metr o led. Mae Cadw yn enwi’r un garreg ar gyfer Maen Hir Burry ger Porth Einon yng Ngŵyr."),
+        ("Who was born in Llanedi?",
+         "Samuel Lewis recorded in 1834 that the Rev. John Walters, author of Dissertations on the Welsh Language and a Welsh and English Dictionary, was born in 1721 at a cottage near Forest Hall in Llanedi parish, the parish of the Bryn-y-Rhyd stone.",
+         "Pwy a aned yn Llanedi?",
+         "Cofnododd Samuel Lewis yn 1834 i’r Parch. John Walters, awdur Dissertations on the Welsh Language a geiriadur Cymraeg a Saesneg, gael ei eni yn 1721 mewn bwthyn ger Forest Hall ym mhlwyf Llanedi, plwyf maen Bryn-y-Rhyd."),
+    ],
+}

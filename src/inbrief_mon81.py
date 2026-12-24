@@ -1,0 +1,10 @@
+"""In Brief for the monuments page, batch 36, part 81 (24 Dec 2026): the standing stones of Llannon, Llanedi and
+Swansea (text in src/place_long_monuments_81.py; every fact here is from that page and its Cadw, Lewis, Lives of the
+British Saints and Ministry of Works sources)."""
+
+BRIEF = {
+    "place-standing-stones-of-llannon-llanedi-and-swansea.html": dict(
+        en="Four scheduled standing stones between the Gwili, the Loughor and the Tawe: Bryn Maen in Llannon (CM192), Bryn-y-Rhyd in Llanedi (CM193), and the Cockett (GM582) and Bonymaen (GM177) stones in Swansea, 10.5 miles from end to end. Cadw dates all four to the Bronze Age, c. 2300–800 BC. Bryn Maen, the tallest, stands about 4 metres high on a low hill above the Gwili. Bryn-y-Rhyd is a broad slab 2.1 metres wide with a layered face, which Cadw thinks was of religious or ceremonial significance. The Cockett stone is a slab of quartz conglomerate as thick as it is tall, and the Bonymaen stone is a sandstone pillar leaning slightly south, already on the Ministry of Works list of 1961.",
+        cy="Pedwar maen hir cofrestredig rhwng Gwili, Llwchwr a Thawe: Bryn Maen yn Llannon (CM192), Bryn-y-Rhyd yn Llanedi (CM193), a meini Cocyd (GM582) a Bôn-y-maen (GM177) yn Abertawe, 10.5 milltir o un pen i’r llall. Mae Cadw yn dyddio’r pedwar i’r Oes Efydd, tua 2300–800 CC. Saif Bryn Maen, y talaf, tua 4 metr o uchder ar fryn isel uwchben Gwili. Slab llydan 2.1 metr o led a’i wyneb yn haenog yw Bryn-y-Rhyd, a chred Cadw fod iddo arwyddocâd crefyddol neu seremonïol. Slab o gyd-dyrfaen cwarts cyn drwched ag y mae o uchel yw maen Cocyd, a cholofn dywodfaen sy’n gwyro ychydig tua’r de yw maen Bôn-y-maen, a oedd eisoes ar restr y Weinyddiaeth Gwaith yn 1961.",
+        about=dict(jobTitle=None, events=[], alternateName=["Bryn Maen Standing Stone", "Bryn-y-Rhyd Standing Stone", "Cockett standing stone", "Bon y Maen Standing Stone"], homeLocation=["Llannon", "Llanedi", "Cockett", "Bonymaen", "Swansea", "Carmarthenshire"])),
+}
