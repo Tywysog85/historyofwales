@@ -148,7 +148,7 @@ TOWNS = {
   T("Mold", "Yr Wyddgrug", "the conspicuous mound (gwydd + crug); Mold is from Norman French mont hault, high hill", "y crug amlwg; daw Mold o’r Ffrangeg mont hault, bryn uchel",
     "The famous gold cape, made about 3,900 years ago, was found here in 1833. The novelist Daniel Owen lived and wrote here.",
     "Cafwyd y fantell aur enwog, a wnaed tua 3,900 o flynyddoedd yn ôl, yma yn 1833. Bu’r nofelydd Daniel Owen yn byw ac yn ysgrifennu yma.", ["place-mold.html", "person-daniel-owen.html"]),
-  T("Hawarden", "Penarlâg", "Welsh: an old name, perhaps ‘the height above the plain’; English from Old English, ‘high enclosure’", "hen enw, efallai ‘y pen uwch y gwastad’",
+  T("Hawarden", "Penarlâg", "Welsh: an old name, perhaps ‘high land of the cattle’ (pennardd and alaf); English from Old English, ‘high enclosure’", "hen enw, efallai ‘tir uchel y gwartheg’ (pennardd ac alaf)",
     "Dafydd ap Gruffudd attacked Hawarden castle on Palm Sunday 1282 and began the last war of the princes. Gladstone’s library is here.",
     "Ymosododd Dafydd ap Gruffudd ar gastell Penarlâg ar Sul y Blodau 1282 a dechrau rhyfel olaf y tywysogion. Mae llyfrgell Gladstone yma.", ["person-dafydd-ap-gruffudd.html", "battles.html"]),
   T("Buckley", "Bwcle", "from Old English, ‘beech clearing’ or ‘buck’s clearing’", "o’r Hen Saesneg, ‘llannerch ffawydd’",

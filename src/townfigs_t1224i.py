@@ -1,0 +1,32 @@
+FIGS = {}
+from townfigs import fig  # noqa: E402
+
+FIGS.update({
+    "rhossili-inner-head": fig("rhossili", "3213016", "Rob Farrow", 640, 480,
+                               "The Inner Head of Worm’s Head, seen across the water from the rocky shore",
+                               "Y Pen Mewnol, Pen Pyrod, ar draws y dŵr o’r lan greigiog"),
+    "rhossili-st-mary": fig("rhossili", "4357768", "Jo and Steve Turner", 640, 427,
+                            "St Mary’s church, Rhossili, with its saddleback tower, seen from the churchyard",
+                            "Eglwys y Santes Fair, Rhosili, a’i thŵr to cyfrwy, o’r fynwent"),
+    "rhossili-helvetia": fig("rhossili", "7017469", "Eirian Evans", 640, 480,
+                             "Walkers gathered round the ribs of the Helvetia on the sands of Rhossili Bay",
+                             "Cerddwyr o gwmpas asennau’r Helvetia ar draeth Bae Rhosili"),
+    "hawarden-old-keep": fig("hawarden", "3941420", "Jeff Buck", 640, 452,
+                             "The round keep of Hawarden Old Castle on its mound",
+                             "Gorthwr crwn Hen Gastell Penarlâg ar ei domen"),
+    "hawarden-st-deiniol": fig("hawarden", "790261", "Philip Halling", 426, 640,
+                               "St Deiniol’s church, Hawarden, with its battlemented tower and spire, from the churchyard",
+                               "Eglwys Sant Deiniol, Penarlâg, a’i thŵr murfylchog a’i meindwr, o’r fynwent"),
+    "hawarden-gladstones-library": fig("hawarden", "2724160", "Eirian Evans", 640, 480,
+                                       "Gladstone’s Library, Hawarden, the red sandstone building by John Douglas",
+                                       "Llyfrgell Gladstone, Penarlâg, adeilad tywodfaen coch John Douglas"),
+    "tywyn-st-cadfan": fig("tywyn", "7440519", "Philip Halling", 640, 480,
+                           "St Cadfan’s church, Tywyn, with its battlemented central tower",
+                           "Eglwys Sant Cadfan, Tywyn, a’i thŵr canol murfylchog"),
+    "tywyn-cadfan-stone": fig("tywyn", "8047580", "David Medcalf", 360, 640,
+                              "The Cadfan Stone, carved with a cross, inside St Cadfan’s church, Tywyn",
+                              "Carreg Cadfan, â chroes wedi’i cherfio arni, yn eglwys Sant Cadfan, Tywyn"),
+    "tywyn-wharf": fig("tywyn", "1657439", "Dan Quine", 640, 429,
+                       "Tywyn Wharf station, the western end of the Talyllyn Railway",
+                       "Gorsaf Wharf, Tywyn, pen gorllewinol Rheilffordd Talyllyn"),
+})
