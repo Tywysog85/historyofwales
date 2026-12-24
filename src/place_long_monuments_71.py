@@ -307,6 +307,8 @@ LONG["standing-stones-of-llangyndeyrn-and-kidwelly"] = _page([
 
     ("-> place-stones-of-mynydd-llangyndeyrn.html | The Cromlechs and Standing Stones of Mynydd Llangyndeyrn",
      "-> place-stones-of-mynydd-llangyndeyrn.html | Cromlechi a Meini Hirion Mynydd Llangyndeyrn"),
+    ("-> place-standing-stones-of-llannon-llanedi-and-swansea.html | The Standing Stones of Llannon, Llanedi and Swansea",
+     "-> place-standing-stones-of-llannon-llanedi-and-swansea.html | Meini Hirion Llannon, Llanedi ac Abertawe"),
     ("-> place-banc-y-betws.html | Banc y Betws Castle Mound",
      "-> place-banc-y-betws.html | Tomen Banc y Betws"),
     ("-> place-kidwelly.html | Kidwelly Castle",

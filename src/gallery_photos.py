@@ -2,6 +2,13 @@
 # (Welsh captions: tools/gallery_cy.json; left out: tools/gallery_skip.json).
 # id -> (Commons file name, author, licence, licence link, what it shows EN, CY, width, height)
 GALLERY = {
+# Monuments of Wales, batch 37: pictures in the text (src/place_long_monuments_84.py, _85.py), 24 December 2026
+ 'mon-saith-maen-row': ('Saith Maen, WSW prehistoric stone row - geograph.org.uk - 6413698.jpg', 'Sandy Gerrard', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The small stones of the Saith Maen row on the moor above Llanafanfawr', 'Meini bach rhes Saith Maen ar y rhos uwchben Llanafan Fawr', 1000, 612),
+ 'mon-rhos-y-gelynnen-row': ('Rhos y Gelynnen prehistoric stone row - geograph.org.uk - 6413686.jpg', 'Sandy Gerrard', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The Rhos y Gelynnen stone row, near Rhayader', 'Rhes feini Rhos y Gelynnen, ger Rhaeadr Gwy', 1000, 588),
+# Monuments of Wales, batch 36: pictures in the text (src/place_long_monuments_81.py, _82.py), 24 December 2026
+ 'mon-bon-y-maen-stone': ('Bronze Age Standing Stone - geograph.org.uk - 7405661.jpg', 'Adrian Dust', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The Bon y Maen standing stone by the road at Bonymaen, Swansea', 'Maen hir Bôn-y-maen wrth y ffordd ym Môn-y-maen, Abertawe', 750, 1000),
+ 'mon-court-stone-row': ('Court 2 prehistoric stone row - geograph.org.uk - 6413543.jpg', 'Sandy Gerrard', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The fallen stones of the Court stone row on Gilwern Hill, Glascwm', 'Meini syrthiedig rhes feini Court ar fryn Gilwern, Glasgwm', 1000, 539),
+ 'mon-cwm-maerdy-stone': ('Standing stone near Cwmmaerdy - geograph.org.uk - 1059672.jpg', 'Graham Horn', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The Cwm-Maerdy standing stone on its low rise, leaning west', 'Maen hir Cwm-Maerdy ar ei godiad isel, yn gwyro tua’r gorllewin', 640, 427),
 # Monuments of Wales, batch 33: pictures in the text (src/place_long_monuments_71.py, _73.py), 24 December 2026
  'mon-clos-teg-stone': ('Maenhir - Standing Stone - geograph.org.uk - 4809375.jpg', 'Alan Richards', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'One of the Clos-teg standing stones near Banc y Betws, Llangyndeyrn', 'Un o feini hirion Clos-teg ger Banc y Betws, Llangyndeyrn', 640, 480),
  'mon-broomy-hill-south': ('Maenhir ar gwrs golff - Standing stone on a golf course - geograph.org.uk - 6411733.jpg', 'Alan Richards', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The southern Broomy Hill standing stone, on the golf course above Llandrindod Wells', 'Maen hir deheuol Broomy Hill, ar y cwrs golff uwchben Llandrindod', 1000, 750),
