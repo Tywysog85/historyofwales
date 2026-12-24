@@ -1,0 +1,10 @@
+"""In Brief for the monuments page, batch 33, part 72 (24 Dec 2026): the standing stones of St Clears, Laugharne and
+Llangynog (text in place_long_monuments_72.py; every fact here is from that page and its Cadw, Lewis and Brut
+sources)."""
+
+BRIEF = {
+    "place-standing-stones-of-st-clears-laugharne-and-llangynog.html": dict(
+        en="Four scheduled standing-stone monuments between St Clears and Laugharne in Carmarthenshire, each dated by Cadw probably to the Bronze Age, c. 2300–800 BC: Delacorse Uchaf, Laugharne Township (CM310), Lower Court, St Clears (CM146), the Meini Llwydion group at Llangynog (CM054) and Trefenty, St Clears (CM145). The Meini Llwydion, ‘the grey stones’, are a pair: an upright stone 1.7 metres high rising to a pointed top, and a boulder 2.5 metres long now lying on the ground. The Lower Court stone leans to the west, the Trefenty stone has a bluntly pointed top, and Delacorse Uchaf is a slab only 0.20 metres thick. The four sites lie in a band two miles long, and the tomb of Twlc y Filiast is 2.0 miles north-east of the Meini Llwydion.",
+        cy="Pedair heneb gofrestredig o feini hirion rhwng Sanclêr a Thalacharn yn Sir Gaerfyrddin, pob un wedi’i dyddio gan Cadw i’r Oes Efydd yn ôl pob tebyg, tua 2300–800 CC: Delacorse Uchaf, Trefgordd Talacharn (CM310), Lower Court, Sanclêr (CM146), grŵp y Meini Llwydion yn Llangynog (CM054) a Threfenty, Sanclêr (CM145). Pâr yw’r Meini Llwydion, ‘y meini llwyd’: maen unionsyth 1.7 metr o uchder yn codi i frig pigfain, a chlogfaen 2.5 metr o hyd sydd bellach yn gorwedd ar y ddaear. Mae maen Lower Court yn pwyso tua’r gorllewin, mae gan faen Trefenty frig pŵl a phigfain, ac mae Delacorse Uchaf yn slab dim ond 0.20 metr o drwch. Mae’r pedwar safle mewn llain ddwy filltir o hyd, ac mae beddrod Twlc y Filiast 2.0 milltir i’r gogledd-ddwyrain o’r Meini Llwydion.",
+        about=dict(jobTitle=None, events=[], alternateName=["Meini Llwydion, Llangynog", "Lower Court Standing Stone", "Trefenty Standing Stone", "Delacorse Uchaf Standing Stone"], homeLocation=["St Clears", "Laugharne", "Llangynog", "Llanfihangel Abercywyn", "Carmarthenshire"])),
+}
