@@ -24445,16 +24445,33 @@
 "figs": {},
 "quotes": {
 "cy": [
+"Pan aeth llu i Lychlyn",
 "Tair gwraig a gafas bryd Efa yn dri thraean",
 "Teir gwraged a gauas pryt Eua yn dri thraean: Diadema…",
 "Tri dyn a gafas gadernid Adda: Ercwlff gadarn, ac Ector gadarn, a Samson gadarn.",
-"Tri dyn a gauas kedernit Adaf: Ercwlf gadarn, ac Ector gadarn, a Sompson gadarn…"
+"Tri dyn a gauas kedernit Adaf: Ercwlf gadarn, ac Ector gadarn, a Sompson gadarn…",
+"Tri dynyon a gawssant gampeu Adaf a doethineb Adaf",
+"Trioedd Ynys Prydain: allan o’r Llyvyr Coch o Hergest",
+"kyn gadarnet oedynt yll tri ac Adaf ehun",
+"o arch a gorchymun y vaester nyt amgen Hopkyn uab thomas uab einawn",
+"the second of the Archaiology of Wales",
+"y llyuyr hwnn a yscriuennwys howel vychan uab howel goch o uuellt"
 ],
 "en": [
+"Pan aeth llu i Lychlyn",
 "Teir gwraged a gauas pryt Eua yn dri thraean: Diadema…",
 "Three men had the strength of Adam: Hercules the strong, and Hector the strong, and Samson the strong.",
 "Three women had the beauty of Eve in three thirds",
-"Tri dyn a gauas kedernit Adaf: Ercwlf gadarn, ac Ector gadarn, a Sompson gadarn…"
+"Tri dyn a gauas kedernit Adaf: Ercwlf gadarn, ac Ector gadarn, a Sompson gadarn…",
+"Tri dynyon a gawssant gampeu Adaf a doethineb Adaf",
+"Trioedd Ynys Prydain: allan o’r Llyvyr Coch o Hergest",
+"amongst the most valuable and curious productions preserved in the Welsh language",
+"condense more information into a small compass",
+"kyn gadarnet oedynt yll tri ac Adaf ehun",
+"o arch a gorchymun y vaester nyt amgen Hopkyn uab thomas uab einawn",
+"the second of the Archaiology of Wales",
+"to gather into one book the classics of Welsh literature",
+"y llyuyr hwnn a yscriuennwys howel vychan uab howel goch o uuellt"
 ]
 },
 "refs": [
@@ -24463,13 +24480,13 @@
 ],
 "rows": [
 "|| Agor | ‘Tri dyn a gauas kedernit Adaf: Ercwlf gadarn, ac Ector gadarn, a Sompson gadarn…’",
-"|| Argraffwyd | y geiriau agoriadol a chloi yn unig, yn Adroddiad Gwenogvryn Evans ar Lawysgrifau Cymraeg, 1902",
+"|| Argraffwyd | yn llawn yn y Myvyrian Archaiology, cyf. II, 1801 (ail argraffiad 1870, t. 395), a chan John Rhys a J. Gwenogvryn Evans, The Text of the Mabinogion, 1887, t. 297",
 "|| Cedwir yn | Llyfr Coch Hergest, colofn 588, o linell 27",
 "|| Ends | ‘Teir gwraged a gauas pryt Eua yn dri thraean: Diadema…’",
 "|| Gorffen | ‘Teir gwraged a gauas pryt Eua yn dri thraean: Diadema…’",
 "|| Kept in | the Red Book of Hergest, column 588, from line 27",
 "|| Opens | ‘Tri dyn a gauas kedernit Adaf: Ercwlf gadarn, ac Ector gadarn, a Sompson gadarn…’",
-"|| Printed | the opening and closing words only, in Gwenogvryn Evans’s Report on Welsh Manuscripts, 1902"
+"|| Printed | in full in the Myvyrian Archaiology, vol. II, 1801 (second edition 1870, p. 395), and by John Rhys and J. Gwenogvryn Evans, The Text of the Mabinogion, 1887, p. 297"
 ],
 "tail": null,
 "text": "f4edaec2d1170d20"
