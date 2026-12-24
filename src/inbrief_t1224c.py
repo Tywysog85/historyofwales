@@ -1,0 +1,24 @@
+# -*- coding: utf-8 -*-
+"""In Brief boxes for three town pages grown to ten minutes on 24 December 2026 (batch t1224c): Porthmadog,
+Llancarfan and Llandudno."""
+
+BRIEF = {
+    "town-porthmadog.html": dict(
+        en="Porthmadog was won from the sea. William Madocks built the Cob across the Traeth Mawr between 1808 and 1811 and laid out Tremadog beside it, with its market hall, coaching inn, the Grade I Capel Peniel of 1808–9 and St Mary’s Church of 1811. An Act of 1821 gave him a harbour, named Portmadoc after him; Porthmadog means Madocks’ port. The Ffestiniog Railway, completed in 1836, brought down the slate of Blaenau, and exports rose from 11,396 tons in 1825 to 168,947 tons in 1884. The town gave Wales the poet Eifion Wyn, and Tremadog was the birthplace of T. E. Lawrence.",
+        cy="Enillwyd Porthmadog o’r môr. Cododd William Madocks y Cob ar draws y Traeth Mawr rhwng 1808 ac 1811 a chynllunio Tremadog wrth ei ochr, gyda’i neuadd farchnad, ei thafarn goetsys, Capel Peniel (Gradd I) o 1808–9 ac Eglwys y Santes Fair o 1811. Rhoddodd Deddf 1821 harbwr iddo, a enwyd yn Portmadoc ar ei ôl; ystyr Porthmadog yw porth Madocks. Daeth Rheilffordd Ffestiniog, a gwblhawyd yn 1836, â llechi Blaenau i lawr, a chododd yr allforion o 11,396 tunnell yn 1825 i 168,947 tunnell yn 1884. Rhoddodd y dref y bardd Eifion Wyn i Gymru, ac yn Nhremadog y ganed T. E. Lawrence.",
+        about=dict(jobTitle=None, events=[("Madocks builds the Cob across the Traeth Mawr", "1811", "Porthmadog"), ("Act of Parliament for Porthmadog harbour", "1821", "Porthmadog"), ("Ffestiniog Railway completed", "1836-04", "Porthmadog"), ("Birth of the poet Eifion Wyn", "1867-05-02", "Porthmadog")],
+                   alternateName=["Portmadoc", "Port Madoc"], homeLocation=None),
+    ),
+    "town-llancarfan.html": dict(
+        en="Llancarfan, in the Vale of Glamorgan, is where Cadog founded his clas in the 500s, one of the great schools of early Wales; the Irish saint Cainnech was taught here. Its old name was Nant Carfan, and Llancarfan means the church on the Carfan stream. Danes raided it in AD 988, and the Normans gave its revenues to St Peter’s Abbey, Gloucester, yet Lifris and Caradog of Llancarfan wrote their Lives of the saints in these years. St Cadog’s Church, Grade I, keeps wall paintings of the 1480s or 1490s, unveiled in 2013, and Iolo Morganwg was born in the parish in 1747.",
+        cy="Llancarfan, ym Mro Morgannwg, yw’r lle y sefydlodd Cadog ei glas yn y 500au, un o ysgolion mawr Cymru gynnar; yma y dysgwyd y sant Gwyddelig Cainnech. Nant Carfan oedd ei hen enw, ac ystyr Llancarfan yw’r eglwys ar nant Carfan. Ysbeiliodd y Daniaid hi yn 988 OC, a rhoddodd y Normaniaid ei refeniw i Abaty Sant Pedr, Caerloyw, ond ysgrifennodd Lifris a Charadog o Lancarfan eu Bucheddau’r seintiau yn y blynyddoedd hyn. Mae Eglwys Sant Cadog, Gradd I, yn cadw murluniau o’r 1480au neu’r 1490au, a ddadorchuddiwyd yn 2013, a ganwyd Iolo Morganwg yn y plwyf yn 1747.",
+        about=dict(jobTitle=None, events=[("Cadog founds his clas", "0500", "Llancarfan"), ("Danes raid Llancarfan", "0988", "Llancarfan"), ("Birth of Iolo Morganwg in the parish", "1747-03-10", "Llancarfan"), ("Medieval wall paintings unveiled", "2013-12", "Llancarfan")],
+                   alternateName=["Nant Carfan", "Nancarban"], homeLocation=None),
+    ),
+    "town-llandudno.html": dict(
+        en="Llandudno, ‘the church of Saint Tudno’, lies between the Great Orme and the Little Orme. Bronze Age miners dug copper under the Orme about 1600 to 1400 BC, and Tudno built his church on its northern slope in the 500s. The bishops of Bangor held a manor here, and in 1587 Y Drych Cristianogawl, the first book published in Wales, was printed in a cave on the Little Orme. The Mostyn family planned the resort after 1846: Holy Trinity was consecrated in 1874, the pier opened in 1877, the Marine Drive in 1878 and the Great Orme Tramway in 1902.",
+        cy="Gorwedd Llandudno, ‘eglwys Sant Tudno’, rhwng y Gogarth Fawr a’r Gogarth Fach. Cloddiodd mwynwyr yr Oes Efydd gopr dan y Gogarth tua 1600 i 1400 CC, a chododd Tudno ei eglwys ar ei lethr gogleddol yn y 500au. Roedd gan esgobion Bangor faenor yma, ac yn 1587 argraffwyd Y Drych Cristianogawl, y llyfr cyntaf i’w gyhoeddi yng Nghymru, mewn ogof ar y Gogarth Fach. Cynlluniodd teulu Mostyn y dref wyliau wedi 1846: cysegrwyd y Drindod Sanctaidd yn 1874, agorodd y pier yn 1877, y Marine Drive yn 1878 a Thramffordd y Gogarth yn 1902.",
+        about=dict(jobTitle=None, events=[("Y Drych Cristianogawl printed in a cave on the Little Orme", "1587-02", "Llandudno"), ("Holy Trinity Church consecrated", "1874-07-29", "Llandudno"), ("Llandudno Pier opens", "1877-08-01", "Llandudno"), ("Great Orme Tramway opens", "1902-07-31", "Llandudno")],
+                   alternateName=[], homeLocation=None),
+    ),
+}
