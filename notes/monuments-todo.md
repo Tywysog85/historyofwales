@@ -157,9 +157,9 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 - [ ] Stone Setting on Waun Llwyd (Llanddeusant; Stone Circle; SAM CM260; 51.90530,-3.73311) [A]
 
 ### Ceredigion
-- [ ] Ffridd Newydd, Stone Circle c.600m NW of (Ceulanamaesmawr; Stone Circle; SAM CD234; 52.50275,-3.91534) [B]
-- [ ] Stone Circle and Associated Structures on Bryn y Gorlan (Llanddewi Brefi; Stone Circle; SAM CD136; 52.17636,-3.83044) [A]
-- [ ] Stone Circle and Round Cairns, Hirnant (Blaenrheidol; Stone Circle; SAM CD014; 52.43864,-3.83563) [A]
+- [x] Ffridd Newydd, Stone Circle c.600m NW of (Ceulanamaesmawr; Stone Circle; SAM CD234; 52.50275,-3.91534) [B]
+- [x] Stone Circle and Associated Structures on Bryn y Gorlan (Llanddewi Brefi; Stone Circle; SAM CD136; 52.17636,-3.83044) [A]
+- [x] Stone Circle and Round Cairns, Hirnant (Blaenrheidol; Stone Circle; SAM CD014; 52.43864,-3.83563) [A]
 
 ### Conwy
 - [x] Bryn Derwydd stone circle (Penmaenmawr; Stone Circle; SAM CN339; 53.25731,-3.90185) [A] /en/places/maen-y-bardd-and-the-stones-of-tal-y-fan (shared page)
@@ -191,18 +191,18 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 - [x] Dyffryn Stone Circle (Puncheston; Stone Circle; SAM PE120; 51.92063,-4.82364) [A]
 
 ### Powys
-- [ ] Banc y Celyn Stone Circle (Erwood; Stone Circle; SAM BR206; 52.10718,-3.38606) [A]
-- [ ] Ceffig Caerau Stone Circle (Llanbrynmair; Stone Circle; SAM MG066; 52.59122,-3.62107) [A]
-- [ ] Cefn Llydan Circle (Tregynon; Stone Circle; SAM MG260; 52.56443,-3.39230) [A]
-- [ ] Cefn Wylfre Stone Circle and Round Barrow (Glascwm; Stone Circle; SAM RD177; 52.15111,-3.25829) [A]
+- [x] Banc y Celyn Stone Circle (Erwood; Stone Circle; SAM BR206; 52.10718,-3.38606) [A]
+- [x] Ceffig Caerau Stone Circle (Llanbrynmair; Stone Circle; SAM MG066; 52.59122,-3.62107) [A]
+- [x] Cefn Llydan Circle (Tregynon; Stone Circle; SAM MG260; 52.56443,-3.39230) [A]
+- [x] Cefn Wylfre Stone Circle and Round Barrow (Glascwm; Stone Circle; SAM RD177; 52.15111,-3.25829) [A]
 - [ ] Crugian Bach stone circle (Llanwrthwl; Stone Circle; SAM BR274; 52.24943,-3.56656) [A]
 - [ ] Cursus, Llwyn-Wron (revealed by aerial photography) (Welshpool; Cursus; SAM MG167; 52.63534,-3.15898) [A]
 - [ ] Cwm Rhiwiau Stone Circle (Llangynog; Stone Circle; SAM MG263; 52.86423,-3.39883) [A]
-- [ ] Fowler's Arm Chair Stone Circle & Round Cairns, Banc Du (Abbey Cwmhir; Stone Circle; SAM RD039; 52.40210,-3.41018) [A]
-- [ ] Gelli Hill Stone Circle (Glascwm; Stone Circle; SAM RD028; 52.21632,-3.32524) [A]
+- [x] Fowler's Arm Chair Stone Circle & Round Cairns, Banc Du (Abbey Cwmhir; Stone Circle; SAM RD039; 52.40210,-3.41018) [A]
+- [x] Gelli Hill Stone Circle (Glascwm; Stone Circle; SAM RD028; 52.21632,-3.32524) [A]
 - [ ] Kerry Hill Stone Circle (Kerry; Stone Circle; SAM MG055; 52.46667,-3.24099) [A]
-- [ ] Lled Croen-yr-Ych Stone Circle (Llanbrynmair; Stone Circle; SAM MG068; 52.59177,-3.61931) [A]
-- [ ] Llyn y Tarw ritual complex (Aberhafesp; Stone Circle; SAM MG258; 52.56729,-3.43932) [A]
+- [x] Lled Croen-yr-Ych Stone Circle (Llanbrynmair; Stone Circle; SAM MG068; 52.59177,-3.61931) [A]
+- [x] Llyn y Tarw ritual complex (Aberhafesp; Stone Circle; SAM MG258; 52.56729,-3.43932) [A]
 - [ ] Lorfa stone circle (Ystradgynlais; Stone Circle; SAM BR388; 51.82027,-3.76274) [A]
 - [ ] Mynydd Bach-Trecastell Stone Circles (Llywel; Stone Circle; SAM BR069; 51.96591,-3.69975) [A]
 - [ ] Nant Tarw Stone Circles (Llywel; Stone Circle; SAM BR070; 51.91859,-3.71879) [A]
