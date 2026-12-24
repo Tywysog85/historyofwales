@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Red Book prose pages, full text** (24 Dec 2026): pages with no printed text (red-*) can be grown from the Welsh Prose 1300–1425 transcriptions, `rhyddiaithganoloesol.caerdydd.ac.uk/en/ms-page.php?ms=Jesus111&page=<folio>` (folio, column and hand of every piece in `tei-header.php?ms=Jesus111`), and Rhys and Evans's Red Book texts (1887 Mabinogion, 1890 Bruts, archive.org) marked by column.
 - **Daily Facebook-subject pages** (24 Dec 2026): three writers (2–3 pages each), then two separate checkers, then one wiring script. Wikimedia answers "429" unless the width is a listed size (330, 500, 960, 1280): ask again a few minutes later, and never keep the 330/500 copy. Old mounted prints: crop the photograph out of its white card before saving.
 - **Batch file names** (24 Dec 2026): two threads can pick the same faq_/inbrief_ name on one day (fb24a). Use your own prefix (daily Facebook subjects: `fbs<day>`).
 - **Welsh “a’r”, “i’r”, “o’r” in English headings stay small** (24 Dec 2026): `src/titlecase.py` NAME_SMALL now holds them, so “Buwch a’r Llo” no longer becomes “Buwch A’r Llo”. Add any other apostrophe Welsh small word there.
