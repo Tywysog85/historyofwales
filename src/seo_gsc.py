@@ -4690,3 +4690,31 @@ DC24G = {"battle-dyrham.html": "Yn 577 lladdodd Sacsoniaid y Gorllewin dri breni
          "place-sling-and-the-stones-of-arfon.html": "Siambr gladdu Sling, ‘yr hen allor’ ger Llandygai, a meini hirion o Oes yr Efydd yng Nghoed Nant-y-garth ger Pentir ac ym Mharc y Gleision."}
 assert all(len(v) <= 65 for v in list(T24G.values()) + list(TC24G.values()))
 T.update(T24G); TC.update(TC24G); D.update(D24G); DC.update(DC24G)
+
+# 24 Dec 2026 evening: Ifan's visited-pages screenshot titles
+T24H = {'person-harri-tudur.html': 'Harri Tudur, Henry VII: From Pembroke Castle to Bosworth, 1485',
+    'battle-red-hill-beaumaris.html': 'Red Hill, Beaumaris, 1648: Anglesey’s Last Stand for the King',
+    'place-nanteos.html': 'Nanteos, Aberystwyth: The Powells’ Mansion and the Holy Grail',
+    'place-cantref-penfro.html': 'The Cantref of Pembroke: Land’s End of Dyfed, Tenby to Carew',
+    'place-gaer-llwyd-burial-chamber.html': 'Gaer Llwyd Burial Chamber: The Neolithic Tomb Near Newchurch',
+    'place-garn-turne-and-the-tombs-of-wolfscastle.html': 'Garn Turne: The 80-Tonne Capstone and the Tombs of Wolfscastle'}
+TC24H = {'person-harri-tudur.html': 'Harri Tudur, Harri VII: O Gastell Penfro i Bosworth, 1485',
+    'battle-red-hill-beaumaris.html': 'Red Hill, Biwmares, 1648: Safiad Olaf Môn dros y Brenin',
+    'place-nanteos.html': 'Nanteos ger Aberystwyth: Plasty’r Powelliaid a’r Greal Sanctaidd',
+    'place-cantref-penfro.html': 'Cantref Penfro: pen draw Dyfed, o Ddinbych-y-pysgod i Gaeriw',
+    'place-gaer-llwyd-burial-chamber.html': 'Siambr Gladdu Gaer Llwyd: beddrod Neolithig ger yr Eglwys Newydd',
+    'place-garn-turne-and-the-tombs-of-wolfscastle.html': 'Garn Turne: maen capan 80 tunnell a beddrodau Cas-blaidd'}
+D24H = {'person-harri-tudur.html': 'Harri Tudur, born at Pembroke Castle in 1457, landed at Mill Bay on 7 August 1485 and won the crown at Bosworth: the Welsh king who founded the Tudors.',
+    'battle-red-hill-beaumaris.html': 'In October 1648 the men of Anglesey rose for Charles I and met General Mytton’s army below Red Hill, Beaumaris: the last stand of the Civil War in Wales.',
+    'place-nanteos.html': 'Nanteos, the Grade I Palladian house of the Powell family near Aberystwyth, built 1739–57, with its gilded music room and the cup long kept as the Holy Grail.',
+    'place-cantref-penfro.html': 'The cantref of Pembroke, Dyfed’s land’s end south of Milford Haven: its three commotes, Tenby, Penally, Caldey, Pembroke Castle of 1093, Carew and Manorbier.',
+    'place-gaer-llwyd-burial-chamber.html': 'Gaer Llwyd, the ‘grey cairn’ near Newchurch between Usk and Chepstow: a Neolithic tomb of about 4,400–2,900 BC, saved from the road builders and scheduled today.',
+    'place-garn-turne-and-the-tombs-of-wolfscastle.html': 'Garn Turne near Wolfscastle, Pembrokeshire: a Neolithic tomb whose 80-tonne capstone fell as it was raised about 3790–3640 BC, with Parc-y-Llyn and Colston.'}
+DC24H = {'person-harri-tudur.html': 'Ganed Harri Tudur yng Nghastell Penfro yn 1457; glaniodd ym Mae Mill ar 7 Awst 1485 ac enillodd y goron yn Bosworth: y Cymro a sefydlodd linach y Tuduriaid.',
+    'battle-red-hill-beaumaris.html': 'Ym mis Hydref 1648 cododd gwŷr Môn dros Siarl I a wynebu byddin y Cadfridog Mytton islaw Red Hill, Biwmares: safiad olaf y Rhyfel Cartref yng Nghymru.',
+    'place-nanteos.html': 'Nanteos, plasty Paladaidd Gradd I teulu Powel ger Aberystwyth, a godwyd 1739–57, gyda’i ystafell gerdd euraid a’r cwpan a gadwyd yno’n hir fel y Greal Sanctaidd.',
+    'place-cantref-penfro.html': 'Cantref Penfro, pen draw Dyfed i’r de o Aberdaugleddau: ei dri chwmwd, Dinbych-y-pysgod, Penalun, Ynys Bŷr, Castell Penfro 1093, Caeriw a Maenorbŷr.',
+    'place-gaer-llwyd-burial-chamber.html': 'Gaer Llwyd ger yr Eglwys Newydd ar y Cefn, rhwng Brynbuga a Chas-gwent: beddrod Neolithig o tua 4,400–2,900 CC, a achubwyd rhag adeiladwyr y ffordd.',
+    'place-garn-turne-and-the-tombs-of-wolfscastle.html': 'Garn Turne ger Cas-blaidd, Sir Benfro: beddrod Neolithig y syrthiodd ei faen capan 80 tunnell wrth ei godi tua 3790–3640 CC, gyda Pharc-y-Llyn a Cholston.'}
+assert all(len(v) <= 65 for v in list(T24H.values()) + list(TC24H.values()))
+T.update(T24H); TC.update(TC24H); D.update(D24H); DC.update(DC24H)
