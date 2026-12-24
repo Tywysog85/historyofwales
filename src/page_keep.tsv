@@ -1484,6 +1484,7 @@ cy/lleoedd/dyffryn-circle-and-the-stones-of-puncheston	8682	33	0	0	7	506	10	1	62
 cy/lleoedd/dyfi-furnace	5475	42	0	0	4	287	11	1	47	28
 cy/lleoedd/dyserth-castle	7215	32	0	0	10	353	11	1	63	30
 cy/lleoedd/east-orchard-castle	6296	28	0	0	9	409	10	1	58	48
+cy/lleoedd/eglwys-gwyddelod-and-the-stones-of-tywyn	6498	33	0	0	7	337	11	1	35	46
 cy/lleoedd/eigiau	4443	36	0	0	7	236	10	1	44	18
 cy/lleoedd/elan	3810	30	0	0	6	160	15	1	26	15
 cy/lleoedd/electric-mountain	6198	35	0	0	7	474	8	1	64	55
@@ -1520,6 +1521,7 @@ cy/lleoedd/gors-fawr-stone-circle	6373	27	0	0	7	359	9	1	50	40
 cy/lleoedd/graig-fawr-and-coed-y-cwm-tombs	7475	33	0	0	6	328	12	1	38	42
 cy/lleoedd/green-castle-llangain	4320	24	0	0	10	241	10	1	40	23
 cy/lleoedd/greenfield	6400	31	0	0	4	385	12	1	54	44
+cy/lleoedd/grey-hill-and-the-standing-stones-of-gwent	8424	34	0	0	7	511	12	1	47	73
 cy/lleoedd/grosmont-castle	8433	36	0	0	10	454	11	1	63	52
 cy/lleoedd/grwyne-fawr	5450	38	0	0	7	347	9	1	61	32
 cy/lleoedd/gwal-y-filiast-llanglydwen	6304	37	0	0	6	370	9	1	63	37
@@ -1753,6 +1755,7 @@ cy/lleoedd/stone-circles-of-llanbrynmair-and-llyn-y-tarw	7871	31	0	0	7	375	12	1	
 cy/lleoedd/stone-circles-of-radnor-and-builth	8264	35	0	0	7	460	12	1	44	64
 cy/lleoedd/stone-circles-of-the-ceredigion-hills	7670	33	0	0	7	361	12	1	37	48
 cy/lleoedd/stone-circles-of-the-usk-headwaters	8123	31	0	0	7	435	12	1	45	58
+cy/lleoedd/stone-rows-of-arthog-and-cregennen	10218	34	0	0	7	678	13	1	44	114
 cy/lleoedd/stones-and-crosses-of-crymych-and-boncath	8015	36	0	0	7	392	11	1	54	45
 cy/lleoedd/stones-and-crosses-of-dinas	9857	34	0	0	7	569	11	1	48	87
 cy/lleoedd/stones-of-cynwyl-elfed-and-llangeler	8028	33	0	0	6	416	10	1	45	57
@@ -2403,7 +2406,7 @@ cy/mabinogion/pwyll	3686	29	1	0	8	33	12	1	7	2
 cy/mabinogion/rhonabwy	5417	25	1	0	6	205	11	1	34	19
 cy/mabinogion/taliesin	5541	25	1	0	7	148	13	1	19	17
 cy/oesoedd/ancient	8727	42	0	0	6	284	95	1	28	36
-cy/oesoedd/britons	6546	66	0	0	7	19	139	1	1	3
+cy/oesoedd/britons	6631	66	0	0	7	19	142	1	1	3
 cy/oesoedd/glyndwr	16895	104	0	0	9	565	112	1	46	79
 cy/oesoedd/industrial	14864	220	0	0	6	132	259	1	13	17
 cy/oesoedd/kings	5512	85	0	0	7	0	108	1	0	0
@@ -3971,7 +3974,7 @@ cy/trefi/cwmgwili	6524	33	0	0	4	337	23	1	36	46
 cy/trefi/deganwy	6103	45	0	0	4	202	21	1	29	22
 cy/trefi/denbigh	7337	36	0	0	4	319	24	1	51	32
 cy/trefi/dinas-powys	5584	25	0	0	4	230	17	1	34	23
-cy/trefi/dolgellau	5209	35	0	0	4	199	12	1	32	18
+cy/trefi/dolgellau	5245	35	0	0	4	199	13	1	32	18
 cy/trefi/dolwyddelan	6912	27	0	0	4	422	18	1	55	49
 cy/trefi/dowlais	7724	42	0	0	4	252	20	1	32	29
 cy/trefi/dyffryn-ardudwy	7505	27	0	0	4	371	18	1	55	36
@@ -4043,7 +4046,7 @@ cy/trefi/llanybydder	6527	25	0	0	4	344	17	1	42	41
 cy/trefi/llanymynech	5965	30	0	0	4	250	19	1	32	28
 cy/trefi/llanystumdwy	6134	29	0	0	4	304	19	1	41	34
 cy/trefi/loughor	6826	27	0	0	4	343	18	1	53	33
-cy/trefi/machynlleth	5210	43	0	0	4	231	14	1	34	23
+cy/trefi/machynlleth	5241	43	0	0	4	231	15	1	34	23
 cy/trefi/maesteg	5980	27	0	0	4	318	14	1	51	31
 cy/trefi/manorbier	5880	28	0	0	4	309	14	1	35	41
 cy/trefi/map-enwau-lleoedd	11329	272	0	0	6	278	9	1	41	26
@@ -4083,7 +4086,7 @@ cy/trefi/penclawdd	6293	27	1	0	4	274	18	1	40	27
 cy/trefi/penmachno	5812	27	0	0	4	305	17	1	39	35
 cy/trefi/penmaenmawr	3600	30	0	0	4	146	17	1	22	15
 cy/trefi/penmynydd	6307	33	0	0	4	362	21	1	39	48
-cy/trefi/pennal	5753	36	0	0	4	256	13	1	34	30
+cy/trefi/pennal	5801	36	0	0	4	256	14	1	34	30
 cy/trefi/penrhyndeudraeth	6068	30	0	0	4	315	20	1	47	31
 cy/trefi/penygroes	6097	27	0	0	4	306	19	1	37	36
 cy/trefi/pontardawe	6469	28	0	0	4	379	19	1	47	46
@@ -4139,7 +4142,7 @@ cy/trefi/treharris	5251	25	0	0	4	292	17	1	44	32
 cy/trefi/treherbert	4914	27	0	0	4	215	18	1	40	18
 cy/trefi/trellech	6111	25	0	0	4	310	13	1	49	31
 cy/trefi/treorchy	5899	28	0	0	4	259	14	1	35	28
-cy/trefi/tywyn	4231	27	0	0	4	211	12	1	30	22
+cy/trefi/tywyn	4423	27	0	0	4	211	14	1	30	22
 cy/trefi/usk	5924	28	0	0	4	281	18	1	36	32
 cy/trefi/valley	6277	28	0	0	4	321	18	1	44	34
 cy/trefi/welshpool	7008	26	0	0	4	399	13	1	47	49
@@ -4180,7 +4183,7 @@ en/3d/pentre-ifan	304	1	0	0	0	0	2	1	0	0
 en/3d/strata-florida	321	1	0	0	0	0	2	1	0	0
 en/3d/sycharth	370	1	0	0	0	0	2	1	0	0
 en/ages/ancient	8901	42	0	0	6	292	95	1	29	37
-en/ages/britons	6962	66	0	0	7	19	139	1	1	3
+en/ages/britons	7052	66	0	0	7	19	142	1	1	3
 en/ages/glyndwr	18151	104	0	0	9	574	112	1	47	80
 en/ages/industrial	15093	220	0	0	6	132	259	1	13	17
 en/ages/kings	5791	85	0	0	7	0	108	1	0	0
@@ -7149,6 +7152,7 @@ en/places/dyffryn-circle-and-the-stones-of-puncheston	8825	33	0	0	7	509	10	1	63	
 en/places/dyfi-furnace	5531	42	0	0	4	287	11	1	47	28
 en/places/dyserth-castle	7628	32	0	0	10	353	11	1	63	30
 en/places/east-orchard-castle	6633	28	0	0	9	409	10	1	58	48
+en/places/eglwys-gwyddelod-and-the-stones-of-tywyn	6778	33	0	0	7	337	11	1	35	46
 en/places/eigiau	4528	36	0	0	7	236	10	1	44	18
 en/places/elan	3899	30	0	0	6	160	15	1	26	15
 en/places/electric-mountain	6255	35	0	0	7	474	8	1	64	55
@@ -7185,6 +7189,7 @@ en/places/gors-fawr-stone-circle	6530	27	0	0	7	359	9	1	50	40
 en/places/graig-fawr-and-coed-y-cwm-tombs	7794	33	0	0	6	328	12	1	38	42
 en/places/green-castle-llangain	4416	24	0	0	10	241	10	1	40	23
 en/places/greenfield	6793	31	0	0	4	385	12	1	54	44
+en/places/grey-hill-and-the-standing-stones-of-gwent	8644	34	0	0	7	511	12	1	47	73
 en/places/grosmont-castle	8826	36	0	0	10	454	11	1	63	52
 en/places/grwyne-fawr	5638	38	0	0	7	347	9	1	61	32
 en/places/gwal-y-filiast-llanglydwen	6518	37	0	0	6	370	9	1	63	37
@@ -7418,6 +7423,7 @@ en/places/stone-circles-of-llanbrynmair-and-llyn-y-tarw	8175	31	0	0	7	375	12	1	3
 en/places/stone-circles-of-radnor-and-builth	8451	35	0	0	7	460	12	1	44	64
 en/places/stone-circles-of-the-ceredigion-hills	7991	33	0	0	7	361	12	1	37	48
 en/places/stone-circles-of-the-usk-headwaters	8351	31	0	0	7	435	12	1	45	58
+en/places/stone-rows-of-arthog-and-cregennen	10384	34	0	0	7	678	13	1	44	114
 en/places/stones-and-crosses-of-crymych-and-boncath	8081	36	0	0	7	392	11	1	54	45
 en/places/stones-and-crosses-of-dinas	9926	34	0	0	7	569	11	1	48	87
 en/places/stones-of-cynwyl-elfed-and-llangeler	8091	33	0	0	6	416	10	1	45	57
@@ -8119,7 +8125,7 @@ en/towns/cwmgwili	6785	33	0	0	4	337	23	1	36	46
 en/towns/deganwy	6626	45	0	0	4	202	21	1	29	22
 en/towns/denbigh	7747	36	0	0	4	319	24	1	51	32
 en/towns/dinas-powys	6208	25	0	0	4	230	17	1	34	23
-en/towns/dolgellau	5695	35	0	0	4	199	12	1	32	18
+en/towns/dolgellau	5734	35	0	0	4	199	13	1	32	18
 en/towns/dolwyddelan	7457	27	0	0	4	422	18	1	55	49
 en/towns/dowlais	7910	42	0	0	4	252	20	1	32	29
 en/towns/dyffryn-ardudwy	8165	27	0	0	4	371	18	1	55	36
@@ -8191,7 +8197,7 @@ en/towns/llanybydder	6791	25	0	0	4	344	17	1	42	41
 en/towns/llanymynech	6634	30	0	0	4	250	19	1	32	28
 en/towns/llanystumdwy	6866	29	0	0	4	304	19	1	41	34
 en/towns/loughor	7498	27	0	0	4	343	18	1	53	33
-en/towns/machynlleth	5626	43	0	0	4	231	14	1	34	23
+en/towns/machynlleth	5659	43	0	0	4	231	15	1	34	23
 en/towns/maesteg	6311	27	0	0	4	318	14	1	51	31
 en/towns/manorbier	6266	28	0	0	4	309	14	1	35	41
 en/towns/margam	4244	28	0	0	4	185	15	1	23	22
@@ -8230,7 +8236,7 @@ en/towns/penclawdd	6541	27	1	0	4	274	18	1	40	27
 en/towns/penmachno	6517	27	0	0	4	305	17	1	39	35
 en/towns/penmaenmawr	3763	30	0	0	4	146	17	1	22	15
 en/towns/penmynydd	7223	33	0	0	4	362	21	1	39	48
-en/towns/pennal	6172	36	0	0	4	256	13	1	34	30
+en/towns/pennal	6221	36	0	0	4	256	14	1	34	30
 en/towns/penrhyndeudraeth	6853	30	0	0	4	315	20	1	47	31
 en/towns/penygroes	6642	27	0	0	4	306	19	1	37	36
 en/towns/place-name-map	12851	272	0	0	6	278	9	1	41	26
@@ -8287,7 +8293,7 @@ en/towns/treharris	5975	25	0	0	4	292	17	1	44	32
 en/towns/treherbert	5117	27	0	0	4	215	18	1	40	18
 en/towns/trellech	6359	25	0	0	4	310	13	1	49	31
 en/towns/treorchy	6582	28	0	0	4	263	14	1	35	29
-en/towns/tywyn	4536	27	0	0	4	211	12	1	30	22
+en/towns/tywyn	4749	27	0	0	4	211	14	1	30	22
 en/towns/usk	6553	28	0	0	4	281	18	1	36	32
 en/towns/valley	6781	28	0	0	4	321	18	1	44	34
 en/towns/welshpool	7580	26	0	0	4	399	13	1	47	49
