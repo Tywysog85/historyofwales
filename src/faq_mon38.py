@@ -27,9 +27,9 @@ FAQ = {
     ],
     "place-harold-stone-and-the-stones-of-rhos.html": [
         ("Which monuments are on this page?",
-         "Five scheduled sites in Rhos, west Pembrokeshire: the Harold Stone, The Havens (PE362); the Standing Stones near Upper Lodge (PE134); Hang Stone Davey near Lamber Smithy (PE078); the Standing Stone 290 m South of Mabesgate (PE113); and the Standing Stone NNW of Sandy Haven House (PE358).",
+         "Five scheduled sites in Rhos, west Pembrokeshire: the Harold Stone, The Havens (PE362); the Standing Stones near Upper Lodge (PE134); Hang Stone Davey near Lamber Smithy (PE078); the Standing Stone 290 m South of Mabesgate (PE113); and the Standing Stone NNW of Sandy Haven House (PE358). Just outside Rhos, across the Western Cleddau by Haverfordwest, the page also tells Higgons Well, Uzmaston, Boulston and Slebech (PE430), a medieval holy well.",
          "Pa henebion sydd ar y dudalen hon?",
-         "Pum safle cofrestredig yn Rhos, gorllewin Sir Benfro: Maen Harold, The Havens (PE362); y Meini Hirion ger Upper Lodge (PE134); Hang Stone Davey ger Gefail Lamber (PE078); y Maen Hir 290 m i’r De o Mabesgate (PE113); a’r Maen Hir i’r Gogledd-gogledd-orllewin o Sandy Haven House (PE358)."),
+         "Pum safle cofrestredig yn Rhos, gorllewin Sir Benfro: Maen Harold, The Havens (PE362); y Meini Hirion ger Upper Lodge (PE134); Hang Stone Davey ger Gefail Lamber (PE078); y Maen Hir 290 m i’r De o Mabesgate (PE113); a’r Maen Hir i’r Gogledd-gogledd-orllewin o Sandy Haven House (PE358). Ychydig y tu allan i Rhos, yr ochr draw i Gleddau Wen ger Hwlffordd, mae’r dudalen hefyd yn adrodd hanes Higgons Well, Uzmaston, Boulston a Slebets (PE430), ffynnon sanctaidd ganoloesol."),
         ("How big is the Harold Stone?",
          "Cadw records it as 5 ft 6 in high, 3 ft 3 in wide and 2 ft 6 in thick, in the garden of the bungalow called St Catherine’s. The Royal Commission in 1925 gave it as 74 inches high, 23 inches broad and 16 inches wide, on the west side of Haroldston Hill.",
          "Pa mor fawr yw Maen Harold?",
@@ -50,5 +50,9 @@ FAQ = {
          "A fine of 1373 describes the church of Haroldston West as St Aidan in Villa Haroldi by the sea. The stone itself is far older: Cadw dates it as probably Bronze Age, about 2300–800 BC, eighteen centuries and more before Harold’s war on Gruffudd ap Llywelyn in 1063.",
          "Pa mor hen yw enw Harold?",
          "Mae gweithred tir (fine) o 1373 yn disgrifio eglwys Haroldston West fel St Aidan yn Villa Haroldi ger y môr. Mae’r maen ei hun yn llawer hŷn: mae Cadw yn ei ddyddio i’r Oes Efydd yn ôl pob tebyg, tua 2300–800 CC, ddeunaw canrif a mwy cyn rhyfel Harold yn erbyn Gruffudd ap Llywelyn yn 1063."),
+        ("What is Higgon’s Well?",
+         "A holy well 0.6 miles east-south-east of the centre of Haverfordwest, in the parish of Uzmaston, which Cadw records as of great repute in the medieval period. A vaulted building of millstone grit, 3 metres long, 2.5 metres wide and 2 metres high to the top of the vault, covers a rectangular pool fed by a stream from the east, and the water leaves by an arched entrance on the west. The Royal Commission in 1925 called it a well and well-chapel ‘of great repute and popularity in medieval times’ and printed two sketches of it by Charles Norris of Tenby.",
+         "Beth yw Higgon’s Well?",
+         "Ffynnon sanctaidd 0.6 milltir i’r dwyrain-de-ddwyrain o ganol Hwlffordd, ym mhlwyf Uzmaston, y mae Cadw yn ei chofnodi fel un o fri mawr yn yr Oesoedd Canol. Mae adeilad â chromen o grut melinfaen, 3 metr o hyd, 2.5 metr o led a 2 fetr o uchder i ben y gromen, yn gorchuddio pwll petryal a fwydir gan nant o’r dwyrain, ac mae’r dŵr yn gadael trwy fynedfa fwaog ar y gorllewin. Galwodd y Comisiwn Brenhinol yn 1925 hi yn ffynnon a chapel ffynnon ‘of great repute and popularity in medieval times’ ac argraffodd ddau fraslun ohoni gan Charles Norris o Ddinbych-y-pysgod."),
     ],
 }

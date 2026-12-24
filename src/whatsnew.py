@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-23", "Gwernvale, Beddau Folau and the Cists of Rhayader", "Gwernvale, Beddau Folau a Chistiau Rhaeadr Gwy",
+     "More Monuments of Wales from Brycheiniog and Radnorshire: the Gwernvale long cairn by Crickhowell, used for some five hundred years, with Garn Coch and the great capstone of Bailey Bach, and the tombs of Beddau Folau and Clyro Court with the moorland cists above the Elan. The cross of Martin's Haven and Higgon's Well join their Pembrokeshire pages.",
+     "Rhagor o Henebion Cymru o Frycheiniog a Maesyfed: carnedd hir Gwernvale ger Crucywel, a ddefnyddiwyd am ryw bum can mlynedd, gyda Garn Goch a maen capan mawr Bailey Bach, a beddrodau Beddau Folau a Clyro Court gyda chistiau’r rhostir uwchben Elan. Mae croes Martin's Haven a Ffynnon Higgon yn ymuno â’u tudalennau yn Sir Benfro.",
+     "place-gwernvale-garn-coch-and-bailey-bach.html"),
     ("2026-12-23", 'Elidir Sais, Llygad Gŵr and Llywelyn Fardd', 'Elidir Sais, Llygad Gŵr a Llywelyn Fardd',
      'Nine more old poems now have their full story: Elidir Sais’s poem of reconciliation to Llywelyn the Great and three of his poems to God, on Llywelyn, the Judgement and the days of Holy Week; Llygad Gŵr’s awdlau to the lords of Powys Fadog, Gruffudd and Llywelyn of Maelor; and Llywelyn Fardd’s Fifteen Signs before Judgement Day and his englynion to Owain Fychan.',
      'Mae gan naw hen gerdd arall eu stori lawn: cerdd gymod Elidir Sais i Lywelyn Fawr a thair o’i gerddi i Dduw, ar Lywelyn, y Farn a dyddiau’r Wythnos Fawr; awdlau Llygad Gŵr i arglwyddi Powys Fadog, Gruffudd a Llywelyn o Faelor; a Phymtheg Arwydd Dydd y Farn gan Lywelyn Fardd a’i englynion i Owain Fychan.',

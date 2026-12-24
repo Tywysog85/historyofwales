@@ -252,6 +252,8 @@ LONG["long-barrows-of-talgarth-and-llangors"] = _page([
      "-> story-great-stone-tombs-of-wales.html | Beddrodau Mawr Cerrig Cymru"),
     ("-> place-long-barrows-of-gwernyfed-and-llanigon.html | The Long Barrows of Pipton, Ffostyll, Little Lodge and Pen-y-Wyrlod",
      "-> place-long-barrows-of-gwernyfed-and-llanigon.html | Hirgrugiau Pipton, Ffostyll, Little Lodge a Phen-y-wyrlod"),
+    ("-> place-gwernvale-garn-coch-and-bailey-bach.html | Gwernvale, Garn Coch and Bailey Bach",
+     "-> place-gwernvale-garn-coch-and-bailey-bach.html | Gwernvale, Garn Goch a Bailey Bach"),
     ("-> place-castell-dinas-talgarth.html | Castell Dinas above the Rhiangoll",
      "-> place-castell-dinas-talgarth.html | Castell Dinas uwchben Rhiangoll"),
     ("-> place-talgarth.html | Talgarth and Llys Brychan",
