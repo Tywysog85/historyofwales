@@ -93,7 +93,7 @@ TOWNS = {
     "Lle magwyd David Lloyd George, ym mwthyn ei ewythr; mae wedi’i gladdu wrth yr afon yma.", ["person-lloyd-george.html"], (52.9180, -4.2730)),
  ],
  "Conwy": [
-  T("Conwy", "Conwy", "named after the river Conwy, perhaps ‘the reedy one’", "ar ôl afon Conwy, efallai ‘yr un gorsiog’",
+  T("Conwy", "Conwy", "named after the river Conwy, ‘the chief river’", "ar ôl afon Conwy, ‘y brif afon’",
     "Llywelyn the Great was buried at the abbey of Aberconwy here in 1240. Edward I moved the monks and built his castle and walled town in 1283.",
     "Claddwyd Llywelyn Fawr yn abaty Aberconwy yma yn 1240. Symudodd Edward I y mynachod a chodi ei gastell a’i dref gaerog yn 1283.", ["place-conwy.html", "person-llywelyn-fawr.html", "story-dolgarrog-1925.html"]),
   T("Llandudno", "Llandudno", "church of Saint Tudno", "llan Tudno",
@@ -139,7 +139,7 @@ TOWNS = {
     "Yn nhiroedd Owain Glyndŵr, y mae ei gerflun yn marchogaeth yn y sgwâr. Cynhaliwyd yr eisteddfod fodern gyntaf a oedd yn agored i’r cyhoedd yma yn 1789.", ["person-owain-glyndwr.html"]),
  ],
  "Flintshire": [
-  T("Flint", "Y Fflint", "from the hard rock (Old French flint) the castle stands on", "o’r graig galed (fflint) y saif y castell arni",
+  T("Flint", "Y Fflint", "from the hard rock (flint) the castle stands on", "o’r graig galed (fflint) y saif y castell arni",
     "Edward I began Flint Castle in 1277 and laid out a new town beside it, defended by earth banks and a ditch.",
     "Dechreuodd Edward I Gastell y Fflint yn 1277 a gosod tref newydd wrth ei ymyl, wedi’i hamddiffyn gan gloddiau pridd a ffos.", ["castles.html"]),
   T("Holywell", "Treffynnon", "the town of the well", "tref y ffynnon",
