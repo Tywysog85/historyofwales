@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-24", "Maen Serth, Saith Maen and the Stones of Llywel", "Maen Serth, Saith Maen a Meini Llywel",
+     "More Monuments of Wales: the standing stones of Llywel and the Cray below Mynydd Bach Trecastle and the Black Mountain; Saith Maen, the little row on the moor above Llanafanfawr, with the stones of Hafen, Capel Rhos and Dol-y-felin; and Maen Serth on Esgair Dderw, the cross-cut stone tied by tradition to Einion Clud, lord of Elfael, with the stone rows of the hills by Rhayader.",
+     "Rhagor o Henebion Cymru: meini hirion Llywel a Chrai islaw Mynydd Bach Trecastell a’r Mynydd Du; Saith Maen, y rhes fach ar y rhos uwchben Llanafan Fawr, gyda meini Hafen, Capel Rhos a Dol-y-felin; a Maen Serth ar Esgair Dderw, y maen â chroes a gysylltir gan draddodiad ag Einion Clud, arglwydd Elfael, gyda rhesi meini’r bryniau ger Rhaeadr Gwy.",
+     "place-maen-serth-and-the-stone-rows-of-rhayader.html"),
     ("2026-12-24", "The Burry Stones, Bryn Maen and the Court Stones", "Meini Burry, Bryn Maen a Meini Court",
      "More Monuments of Wales: the Burry stones of west Gower, the great menhir that fell in 1947 and was dug in 1948, with the ring of Newton henge and the Greyhound stones of Llanrhidian; Bryn Maen, four metres tall above the Gwili, with Bryn-y-Rhyd and the stones of Cockett and Bonymaen in Swansea; and the Court stone and row on Gilwern Hill with the standing stones of Glascwm.",
      "Rhagor o Henebion Cymru: meini Burry yng ngorllewin Gŵyr, y maen mawr a syrthiodd yn 1947 ac a gloddiwyd yn 1948, gyda chylch henge Newton a meini’r Greyhound yn Llanrhidian; Bryn Maen, pedwar metr o uchder uwchben y Gwili, gyda Bryn-y-Rhyd a meini Cocyd a Bôn-y-maen yn Abertawe; a maen a rhes Court ar fryn Gilwern gyda meini hirion Glasgwm.",

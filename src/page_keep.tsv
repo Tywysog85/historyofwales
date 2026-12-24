@@ -1621,6 +1621,7 @@ cy/lleoedd/machynlleth	6536	46	0	0	9	285	13	1	30	38
 cy/lleoedd/maen-cattwg-and-the-cup-marked-stones-of-glamorgan	8088	31	0	0	6	455	10	1	42	68
 cy/lleoedd/maen-chwyf-and-the-stones-of-rhosybol	8014	36	0	0	6	515	10	1	54	71
 cy/lleoedd/maen-llia-standing-stone	6624	34	0	0	7	410	10	1	66	39
+cy/lleoedd/maen-serth-and-the-stone-rows-of-rhayader	9295	33	0	0	7	523	11	1	46	73
 cy/lleoedd/maen-y-bardd-and-the-stones-of-tal-y-fan	6962	34	0	0	6	358	11	1	49	41
 cy/lleoedd/maenachwyfan	3756	30	0	0	7	157	18	1	19	19
 cy/lleoedd/maenceti	3489	27	0	0	6	120	10	1	17	13
@@ -1730,6 +1731,7 @@ cy/lleoedd/royal-welsh-college-of-music-and-drama	5882	32	2	0	7	372	9	1	42	49
 cy/lleoedd/rudbaxton-rath	6974	28	0	0	9	393	10	1	63	39
 cy/lleoedd/ruperra-castle	3268	25	1	0	4	144	10	1	39	5
 cy/lleoedd/ruthin-castle	8520	35	1	0	10	515	9	1	74	58
+cy/lleoedd/saith-maen-and-the-standing-stones-of-llanafanfawr	8058	33	0	0	7	500	11	1	44	76
 cy/lleoedd/school-of-dewi-at-st-davids	7168	34	1	0	7	364	8	1	36	52
 cy/lleoedd/segontium	7144	54	0	0	5	282	25	1	31	38
 cy/lleoedd/senedd	5461	46	0	0	5	279	22	1	22	42
@@ -1761,6 +1763,7 @@ cy/lleoedd/standing-stones-of-llanegwad-llanpumsaint-and-llanwinio	8391	32	0	0	7
 cy/lleoedd/standing-stones-of-llanfechell	8003	31	0	0	7	420	11	1	52	48
 cy/lleoedd/standing-stones-of-llangyndeyrn-and-kidwelly	8356	32	0	0	7	621	11	1	47	100
 cy/lleoedd/standing-stones-of-llannon-llanedi-and-swansea	9310	32	0	0	7	612	11	1	39	104
+cy/lleoedd/standing-stones-of-llywel-and-the-cray	9488	35	0	0	7	557	10	1	48	79
 cy/lleoedd/standing-stones-of-maenclochog	9921	34	0	0	7	680	12	1	61	104
 cy/lleoedd/standing-stones-of-myddfai-dyffryn-cennen-and-caeo	7827	31	0	0	7	453	13	1	40	67
 cy/lleoedd/standing-stones-of-mynachlog-ddu	8822	34	0	0	7	539	9	1	52	76
@@ -2428,7 +2431,7 @@ cy/mabinogion/pwyll	3686	29	1	0	8	33	12	1	7	2
 cy/mabinogion/rhonabwy	5417	25	1	0	6	205	11	1	34	19
 cy/mabinogion/taliesin	5541	25	1	0	7	148	13	1	19	17
 cy/oesoedd/ancient	8727	42	0	0	6	284	95	1	28	36
-cy/oesoedd/britons	7006	66	0	0	7	19	157	1	1	3
+cy/oesoedd/britons	7084	66	0	0	7	19	160	1	1	3
 cy/oesoedd/glyndwr	16895	104	0	0	9	565	112	1	46	79
 cy/oesoedd/industrial	14864	220	0	0	6	132	259	1	13	17
 cy/oesoedd/kings	5512	85	0	0	7	0	108	1	0	0
@@ -4046,13 +4049,13 @@ cy/trefi/llanfairpwllgwyngyll	5908	26	0	0	4	268	15	1	45	23
 cy/trefi/llanfihangel-crucorney	6137	27	0	0	4	332	15	1	51	33
 cy/trefi/llanfihangel-yng-ngwynfa	5200	36	0	0	4	223	15	1	41	19
 cy/trefi/llanfyllin	6284	29	0	0	4	284	20	1	41	29
-cy/trefi/llangammarch-wells	9259	32	0	0	4	484	20	1	82	40
+cy/trefi/llangammarch-wells	9292	32	0	0	4	484	21	1	82	40
 cy/trefi/llangefni	5974	29	0	0	4	269	20	1	36	29
 cy/trefi/llangeitho	6246	27	0	0	4	350	19	1	44	42
 cy/trefi/llangernyw	5309	27	0	0	4	210	17	1	37	17
 cy/trefi/llangollen	7544	32	0	0	4	411	17	1	47	52
 cy/trefi/llangrannog	5935	29	0	0	4	315	18	1	42	36
-cy/trefi/llanidloes	5503	30	0	0	4	253	16	1	39	24
+cy/trefi/llanidloes	5530	30	0	0	4	253	17	1	39	24
 cy/trefi/llanover	5370	36	0	0	4	244	15	1	40	23
 cy/trefi/llanrhaeadr-ym-mochnant	6459	39	0	0	4	356	17	1	45	42
 cy/trefi/llanrwst	6254	37	0	0	4	270	16	1	42	25
@@ -4063,7 +4066,7 @@ cy/trefi/llantrisant	6429	38	0	0	4	329	18	1	45	36
 cy/trefi/llantwit-major	6260	31	0	0	4	369	20	1	45	45
 cy/trefi/llanuwchllyn	8476	31	0	0	4	474	21	1	58	57
 cy/trefi/llanwddyn	6772	27	0	0	4	378	16	1	46	45
-cy/trefi/llanwrtyd-wells	5826	36	0	0	4	251	14	1	38	24
+cy/trefi/llanwrtyd-wells	5859	36	0	0	4	251	15	1	38	24
 cy/trefi/llanybydder	6527	25	0	0	4	344	17	1	42	41
 cy/trefi/llanymynech	5965	30	0	0	4	250	19	1	32	28
 cy/trefi/llanystumdwy	6134	29	0	0	4	304	19	1	41	34
@@ -4205,7 +4208,7 @@ en/3d/pentre-ifan	304	1	0	0	0	0	2	1	0	0
 en/3d/strata-florida	321	1	0	0	0	0	2	1	0	0
 en/3d/sycharth	370	1	0	0	0	0	2	1	0	0
 en/ages/ancient	8901	42	0	0	6	292	95	1	29	37
-en/ages/britons	7473	66	0	0	7	19	157	1	1	3
+en/ages/britons	7551	66	0	0	7	19	160	1	1	3
 en/ages/glyndwr	18151	104	0	0	9	574	112	1	47	80
 en/ages/industrial	15093	220	0	0	6	132	259	1	13	17
 en/ages/kings	5791	85	0	0	7	0	108	1	0	0
@@ -7311,6 +7314,7 @@ en/places/machynlleth	6957	46	0	0	9	285	13	1	30	38
 en/places/maen-cattwg-and-the-cup-marked-stones-of-glamorgan	8029	31	0	0	6	455	10	1	42	68
 en/places/maen-chwyf-and-the-stones-of-rhosybol	8046	36	0	0	6	515	10	1	54	71
 en/places/maen-llia-standing-stone	6866	34	0	0	7	410	10	1	66	39
+en/places/maen-serth-and-the-stone-rows-of-rhayader	9719	33	0	0	7	523	11	1	46	73
 en/places/maen-y-bardd-and-the-stones-of-tal-y-fan	6997	34	0	0	6	358	11	1	49	41
 en/places/maenachwyfan	3864	30	0	0	7	157	18	1	19	19
 en/places/maenceti	3576	27	0	0	6	120	10	1	17	13
@@ -7420,6 +7424,7 @@ en/places/royal-welsh-college-of-music-and-drama	6040	32	2	0	7	372	9	1	42	49
 en/places/rudbaxton-rath	7937	28	0	0	9	393	10	1	63	39
 en/places/ruperra-castle	3399	25	1	0	4	144	10	1	39	5
 en/places/ruthin-castle	9015	35	1	0	10	515	9	1	74	58
+en/places/saith-maen-and-the-standing-stones-of-llanafanfawr	8241	33	0	0	7	500	11	1	44	76
 en/places/school-of-dewi-at-st-davids	7775	34	1	0	7	364	8	1	36	52
 en/places/segontium	7532	54	0	0	5	282	25	1	31	38
 en/places/senedd	5578	46	0	0	5	279	22	1	22	42
@@ -7451,6 +7456,7 @@ en/places/standing-stones-of-llanegwad-llanpumsaint-and-llanwinio	8540	32	0	0	7	
 en/places/standing-stones-of-llanfechell	8013	31	0	0	7	420	11	1	52	48
 en/places/standing-stones-of-llangyndeyrn-and-kidwelly	8397	32	0	0	7	621	11	1	47	100
 en/places/standing-stones-of-llannon-llanedi-and-swansea	9938	32	0	0	7	612	11	1	39	104
+en/places/standing-stones-of-llywel-and-the-cray	9848	35	0	0	7	557	10	1	48	79
 en/places/standing-stones-of-maenclochog	9834	34	0	0	7	680	12	1	61	104
 en/places/standing-stones-of-myddfai-dyffryn-cennen-and-caeo	7996	31	0	0	7	453	13	1	40	67
 en/places/standing-stones-of-mynachlog-ddu	8921	34	0	0	7	539	9	1	52	76
@@ -8219,13 +8225,13 @@ en/towns/llanfairpwllgwyngyll	6243	26	0	0	4	268	15	1	45	23
 en/towns/llanfihangel-crucorney	6389	27	0	0	4	332	15	1	51	33
 en/towns/llanfihangel-yng-ngwynfa	5589	36	0	0	4	223	15	1	41	19
 en/towns/llanfyllin	6732	29	0	0	4	284	20	1	41	29
-en/towns/llangammarch-wells	9750	32	0	0	4	484	20	1	82	40
+en/towns/llangammarch-wells	9781	32	0	0	4	484	21	1	82	40
 en/towns/llangefni	6642	29	0	0	4	269	20	1	36	29
 en/towns/llangeitho	6790	27	0	0	4	350	19	1	44	42
 en/towns/llangernyw	5979	27	0	0	4	210	17	1	37	17
 en/towns/llangollen	7936	32	0	0	4	411	17	1	47	52
 en/towns/llangrannog	6378	29	0	0	4	315	18	1	42	36
-en/towns/llanidloes	5718	30	0	0	4	253	16	1	39	24
+en/towns/llanidloes	5744	30	0	0	4	253	17	1	39	24
 en/towns/llanover	5863	36	0	0	4	244	15	1	40	23
 en/towns/llanrhaeadr-ym-mochnant	6818	39	0	0	4	356	17	1	45	42
 en/towns/llanrwst	6729	37	0	0	4	270	16	1	42	25
@@ -8236,7 +8242,7 @@ en/towns/llantrisant	6853	38	0	0	4	329	18	1	45	36
 en/towns/llantwit-major	6785	31	0	0	4	369	20	1	45	45
 en/towns/llanuwchllyn	8972	31	0	0	4	474	21	1	58	57
 en/towns/llanwddyn	6916	27	0	0	4	378	16	1	46	45
-en/towns/llanwrtyd-wells	6095	36	0	0	4	251	14	1	38	24
+en/towns/llanwrtyd-wells	6126	36	0	0	4	251	15	1	38	24
 en/towns/llanybydder	6791	25	0	0	4	344	17	1	42	41
 en/towns/llanymynech	6634	30	0	0	4	250	19	1	32	28
 en/towns/llanystumdwy	6866	29	0	0	4	304	19	1	41	34
