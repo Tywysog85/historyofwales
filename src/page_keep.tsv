@@ -92,7 +92,7 @@ cy/brwydrau/catraeth	4707	23	2	0	3	187	9	1	23	21
 cy/brwydrau/cefn-digoll	3227	20	1	0	0	161	8	1	19	20
 cy/brwydrau/cefn-rhestr-the-earls-turn-back	2918	24	4	0	3	96	9	1	15	9
 cy/brwydrau/cefnllys-taken	5747	26	1	0	3	241	8	1	46	19
-cy/brwydrau/ceri	6362	31	1	0	3	261	8	1	38	28
+cy/brwydrau/ceri	6425	32	1	0	3	261	9	1	38	28
 cy/brwydrau/cetill	7782	26	1	0	3	330	8	1	48	36
 cy/brwydrau/chester	3614	22	0	0	3	122	9	1	13	16
 cy/brwydrau/cilcennin-the-night-attack	7734	26	1	0	3	359	9	1	52	37
@@ -1442,6 +1442,7 @@ cy/lleoedd/crosses-and-holy-well-of-cwm-gwaun	10089	33	0	0	7	527	11	1	44	80
 cy/lleoedd/crosses-of-eglwyswrw-and-nevern	8454	33	0	0	7	464	10	1	47	66
 cy/lleoedd/crug-eryr-castle	4136	21	0	0	10	247	10	1	38	26
 cy/lleoedd/crug-hywel	5057	33	0	0	7	234	9	1	39	22
+cy/lleoedd/cwmbiga-kerry-hill-and-the-llwyn-wron-cursus	8051	33	0	0	6	363	13	1	35	53
 cy/lleoedd/cwmhir	6840	47	0	0	10	304	13	1	42	34
 cy/lleoedd/cwmystwyth	6265	31	0	0	7	339	12	1	47	38
 cy/lleoedd/cyfarthfa-castle	3757	26	0	0	6	212	10	1	32	21
@@ -1701,6 +1702,7 @@ cy/lleoedd/prestatyn-castle	4559	22	0	0	10	263	9	1	45	25
 cy/lleoedd/rhaglan	10138	45	2	0	4	567	26	1	70	71
 cy/lleoedd/rhayader-castle	4334	25	0	0	10	251	11	1	38	27
 cy/lleoedd/rhondda-heritage-park	8155	25	0	0	6	465	12	1	61	53
+cy/lleoedd/rhos-y-beddau-and-the-stones-of-the-tanat-and-vyrnwy	8159	34	0	0	7	325	13	1	37	42
 cy/lleoedd/rhos-y-clegyrn-and-the-crosses-of-pencaer	10000	35	0	0	7	550	10	1	69	67
 cy/lleoedd/rhuddlan	16014	46	0	0	9	751	25	1	67	105
 cy/lleoedd/roch-castle	5116	23	0	0	10	252	10	1	46	22
@@ -1740,6 +1742,7 @@ cy/lleoedd/stdavids	10279	66	0	0	7	492	41	1	56	63
 cy/lleoedd/stfagans	7036	54	0	0	4	277	31	1	25	40
 cy/lleoedd/stilltud-church	6395	36	0	0	7	354	9	1	51	37
 cy/lleoedd/stnons	4142	29	0	0	7	224	9	1	28	27
+cy/lleoedd/stone-circles-of-clocaenog-eglwyseg-and-cynwyd	8533	35	0	0	7	407	13	1	45	54
 cy/lleoedd/stone-circles-of-llanbrynmair-and-llyn-y-tarw	7871	31	0	0	7	375	12	1	35	55
 cy/lleoedd/stone-circles-of-radnor-and-builth	8264	35	0	0	7	460	12	1	44	64
 cy/lleoedd/stone-circles-of-the-ceredigion-hills	7670	33	0	0	7	361	12	1	37	48
@@ -2391,8 +2394,8 @@ cy/mabinogion/peredur	4948	26	1	0	6	132	12	1	23	11
 cy/mabinogion/pwyll	3686	29	1	0	8	33	12	1	7	2
 cy/mabinogion/rhonabwy	5417	25	1	0	6	205	11	1	34	19
 cy/mabinogion/taliesin	5541	25	1	0	7	148	13	1	19	17
-cy/oesoedd/ancient	8662	42	0	0	6	284	92	1	28	36
-cy/oesoedd/britons	6378	66	0	0	7	19	133	1	1	3
+cy/oesoedd/ancient	8684	42	0	0	6	284	93	1	28	36
+cy/oesoedd/britons	6432	66	0	0	7	19	135	1	1	3
 cy/oesoedd/glyndwr	16895	104	0	0	9	565	112	1	46	79
 cy/oesoedd/industrial	14864	220	0	0	6	132	259	1	13	17
 cy/oesoedd/kings	5512	85	0	0	7	0	108	1	0	0
@@ -4006,7 +4009,7 @@ cy/trefi/llanfair-caereinion	6653	35	0	0	4	273	13	1	37	29
 cy/trefi/llanfairfechan	6415	28	0	0	4	329	17	1	33	45
 cy/trefi/llanfairpwllgwyngyll	5908	26	0	0	4	268	15	1	45	23
 cy/trefi/llanfihangel-crucorney	6137	27	0	0	4	332	15	1	51	33
-cy/trefi/llanfihangel-yng-ngwynfa	5167	36	0	0	4	223	14	1	41	19
+cy/trefi/llanfihangel-yng-ngwynfa	5200	36	0	0	4	223	15	1	41	19
 cy/trefi/llanfyllin	4104	29	0	0	4	181	17	1	21	22
 cy/trefi/llangammarch-wells	9259	32	0	0	4	484	20	1	82	40
 cy/trefi/llangefni	5974	29	0	0	4	269	20	1	36	29
@@ -4024,7 +4027,7 @@ cy/trefi/llanthony	6563	28	0	0	4	279	18	1	44	27
 cy/trefi/llantrisant	6429	38	0	0	4	329	18	1	45	36
 cy/trefi/llantwit-major	6260	31	0	0	4	369	20	1	45	45
 cy/trefi/llanuwchllyn	8476	31	0	0	4	474	21	1	58	57
-cy/trefi/llanwddyn	6722	27	0	0	4	378	15	1	46	45
+cy/trefi/llanwddyn	6772	27	0	0	4	378	16	1	46	45
 cy/trefi/llanwrtyd-wells	5796	36	0	0	4	251	13	1	38	24
 cy/trefi/llanybydder	6527	25	0	0	4	344	17	1	42	41
 cy/trefi/llanymynech	5965	30	0	0	4	250	19	1	32	28
@@ -4166,8 +4169,8 @@ en/3d/harlech	305	1	0	0	0	0	2	1	0	0
 en/3d/pentre-ifan	304	1	0	0	0	0	2	1	0	0
 en/3d/strata-florida	321	1	0	0	0	0	2	1	0	0
 en/3d/sycharth	370	1	0	0	0	0	2	1	0	0
-en/ages/ancient	8824	42	0	0	6	292	92	1	29	37
-en/ages/britons	6779	66	0	0	7	19	133	1	1	3
+en/ages/ancient	8848	42	0	0	6	292	93	1	29	37
+en/ages/britons	6843	66	0	0	7	19	135	1	1	3
 en/ages/glyndwr	18151	104	0	0	9	574	112	1	47	80
 en/ages/industrial	15093	220	0	0	6	132	259	1	13	17
 en/ages/kings	5791	85	0	0	7	0	108	1	0	0
@@ -4227,7 +4230,7 @@ en/battles/catraeth	5006	23	2	0	3	187	9	1	23	21
 en/battles/cefn-digoll	3708	20	1	0	0	161	8	1	19	20
 en/battles/cefn-rhestr-the-earls-turn-back	3336	24	4	0	3	96	9	1	15	9
 en/battles/cefnllys-taken	6150	26	1	0	3	241	8	1	46	19
-en/battles/ceri	6787	31	1	0	3	261	8	1	38	28
+en/battles/ceri	6854	32	1	0	3	261	9	1	38	28
 en/battles/cetill	8485	26	1	0	3	330	8	1	48	36
 en/battles/chester	3844	22	0	0	3	122	9	1	13	16
 en/battles/cilcennin-the-night-attack	8731	26	1	0	3	359	9	1	52	37
@@ -7092,6 +7095,7 @@ en/places/crosses-and-holy-well-of-cwm-gwaun	10197	33	0	0	7	527	11	1	44	80
 en/places/crosses-of-eglwyswrw-and-nevern	8332	33	0	0	7	464	10	1	47	66
 en/places/crug-eryr-castle	4352	21	0	0	10	247	10	1	38	26
 en/places/crug-hywel	5238	33	0	0	7	234	9	1	39	22
+en/places/cwmbiga-kerry-hill-and-the-llwyn-wron-cursus	8423	33	0	0	6	359	13	1	35	52
 en/places/cwmhir	7332	47	0	0	10	304	13	1	42	34
 en/places/cwmystwyth	6602	31	0	0	7	339	12	1	47	38
 en/places/cyfarthfa-castle	3875	26	0	0	6	212	10	1	32	21
@@ -7351,6 +7355,7 @@ en/places/prestatyn-castle	5020	22	0	0	10	263	9	1	45	25
 en/places/rhaglan	11028	45	2	0	4	567	26	1	70	71
 en/places/rhayader-castle	4640	25	0	0	10	251	11	1	38	27
 en/places/rhondda-heritage-park	8405	25	0	0	6	465	12	1	61	53
+en/places/rhos-y-beddau-and-the-stones-of-the-tanat-and-vyrnwy	8765	34	0	0	7	325	13	1	37	42
 en/places/rhos-y-clegyrn-and-the-crosses-of-pencaer	9925	35	0	0	7	550	10	1	69	67
 en/places/rhuddlan	16738	46	0	0	9	751	25	1	67	105
 en/places/roch-castle	5291	23	0	0	10	252	10	1	46	22
@@ -7390,6 +7395,7 @@ en/places/stdavids	10841	66	0	0	7	492	41	1	56	63
 en/places/stfagans	7334	54	0	0	4	277	31	1	25	40
 en/places/stilltud-church	6837	36	0	0	7	354	9	1	51	37
 en/places/stnons	4369	29	0	0	7	224	9	1	28	27
+en/places/stone-circles-of-clocaenog-eglwyseg-and-cynwyd	8730	35	0	0	7	407	13	1	45	54
 en/places/stone-circles-of-llanbrynmair-and-llyn-y-tarw	8175	31	0	0	7	375	12	1	35	55
 en/places/stone-circles-of-radnor-and-builth	8451	35	0	0	7	460	12	1	44	64
 en/places/stone-circles-of-the-ceredigion-hills	7991	33	0	0	7	361	12	1	37	48
@@ -8141,7 +8147,7 @@ en/towns/llanfair-caereinion	7153	35	0	0	4	273	13	1	37	29
 en/towns/llanfairfechan	6610	28	0	0	4	329	17	1	33	45
 en/towns/llanfairpwllgwyngyll	6243	26	0	0	4	268	15	1	45	23
 en/towns/llanfihangel-crucorney	6389	27	0	0	4	332	15	1	51	33
-en/towns/llanfihangel-yng-ngwynfa	5549	36	0	0	4	223	14	1	41	19
+en/towns/llanfihangel-yng-ngwynfa	5589	36	0	0	4	223	15	1	41	19
 en/towns/llanfyllin	4308	29	0	0	4	181	17	1	21	22
 en/towns/llangammarch-wells	9750	32	0	0	4	484	20	1	82	40
 en/towns/llangefni	6642	29	0	0	4	269	20	1	36	29
@@ -8159,7 +8165,7 @@ en/towns/llanthony	6877	28	0	0	4	279	18	1	44	27
 en/towns/llantrisant	6853	38	0	0	4	329	18	1	45	36
 en/towns/llantwit-major	6785	31	0	0	4	369	20	1	45	45
 en/towns/llanuwchllyn	8972	31	0	0	4	474	21	1	58	57
-en/towns/llanwddyn	6869	27	0	0	4	378	15	1	46	45
+en/towns/llanwddyn	6916	27	0	0	4	378	16	1	46	45
 en/towns/llanwrtyd-wells	6064	36	0	0	4	251	13	1	38	24
 en/towns/llanybydder	6791	25	0	0	4	344	17	1	42	41
 en/towns/llanymynech	6634	30	0	0	4	250	19	1	32	28

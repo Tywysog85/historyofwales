@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-24", "Rhos y Beddau, Kerry Hill and the Circles of Clwyd", "Rhos y Beddau, Bryniau Ceri a Chylchoedd Clwyd",
+     "More Monuments of Wales: the circle and stone avenue of Rhos y Beddau above Llangynog, with the cairn above Lake Vyrnwy; the long cairn of Cwmbiga under Pumlumon, the Kerry Hill circle and the Neolithic cursus by Welshpool; and the stone circles of Clocaenog, the Eglwyseg rocks and Cynwyd.",
+     "Rhagor o Henebion Cymru: cylch a rhodfa feini Rhos y Beddau uwchben Llangynog, gyda’r garnedd uwchben Llyn Efyrnwy; carnedd hir Cwmbiga dan Bumlumon, cylch Bryniau Ceri a’r cwrsws Neolithig ger y Trallwng; a chylchoedd cerrig Clocaenog, creigiau Eglwyseg a Chynwyd.",
+     "place-rhos-y-beddau-and-the-stones-of-the-tanat-and-vyrnwy.html"),
     ("2026-12-24", "The Stone Circles of Montgomeryshire, Ceredigion and Radnorshire", "Cylchoedd Cerrig Maldwyn, Ceredigion a Maesyfed",
      "More Monuments of Wales, ten Bronze Age stone circles on three new pages: Cerrig Caerau and Lled Croen yr Ych above Llanbrynmair, with Llyn y Tarw and Cefn Llydan; Moel y Llyn, Hirnant and Bryn y Gorlan in the hills of Ceredigion; and Cefn Wylfre, Gelli Hill, Fowler’s Arm Chair and Banc y Celyn round the Wye and the Ithon.",
      "Rhagor o Henebion Cymru, deg cylch cerrig o’r Oes Efydd ar dair tudalen newydd: Cerrig Caerau a Lled Croen yr Ych uwchben Llanbrynmair, gyda Llyn y Tarw a Chefn Llydan; Moel y Llyn, Hirnant a Bryn y Gorlan ym mryniau Ceredigion; a Chefn Wylfre, Gelli Hill, Fowler’s Arm Chair a Banc y Celyn o gwmpas Gwy ac Ieithon.",
