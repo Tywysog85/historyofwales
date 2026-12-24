@@ -1462,7 +1462,7 @@ cy/lleoedd/eliseg	pe91daa82 s074fac58 s112d5a64 s14a9b4b8 s23571487 s328596e3 s4
 cy/lleoedd/enlli	p20d0d08f pf0dc3f2c s0a88cd3f s0e0c03be s1420fa95 s26d4ce7f s2be14848 s43a7b78d s494a20d5 s508b5c9d s5bd0c2fb s61d4dfc9 s657bdeb0 s66f9a8c2 s677d5b4e s74e86ac2 s75460a6e s81e6dd0d s8aee0880 sa50e8648 sacc3bca3 saeff9abb sb4a5aefa sbca63914 sc1d84a8b sc5397471 sc9636a80 sd2f14b90 sd881093f se15bdac8 se20e020d sec98f928 sf8f15787
 cy/lleoedd/epynt	p53f551ee s028d462e s0cba1f7f s1186cb8c s131aa545 s198dc42b s24aa4b4f s31192940 s31c8166f s345a309c s3840bc6c s57f27fa9 s58ce9a31 s6c04d8ef s8299cc49 s85cef8df s90a6b832 s9c8fded7 sa8dcbed6 sac082275 sc4d96924 sc840b330 sd53fbfa1 se5e92f0a sea075783 seeed7f51 sfaace7a5 sfc319030
 cy/lleoedd/erddig	s10e3b8eb s3525d4de s3e1f77f8 s589411b3 s7b290bf0 sa8042119 sb198e454 sbccd4e64 sc0921ab1 sd8cae124 sf7f62818
-cy/lleoedd/erddig-castle	pcfa4ff84 s295a8863 s5402d307 s88d77215 sa316adc1 sdb73b254 sfab58bd4
+cy/lleoedd/erddig-castle	p2259c93b p6907f170 pcfa4ff84 s1f2b9d84 s295a8863 s3c7d77fb s4410d6a0 s5402d307 s7b290bf0 s88d77215 sa316adc1 sa8042119 sc0921ab1 sd536779c sdb73b254 sddbd61aa sf9c0fb64 sfab58bd4 sfbb7d517
 cy/lleoedd/ewenny-priory	p3044f846 s0ff20d93 s1dc5cde9 s1e9bc431 s1ea7a640 s4547ee76 s4a9ae984 s4ba3dd7a s5eaa9eff s71fc2b8d s7271c507 s75499044 s78f11b59 s7dbf329a s827ea84e s95eacce1 s9924c0bc sbf2d3182 sc43d802e sd9f52cfe sef96fffb sf2794b30
 cy/lleoedd/ewloe	s0597db82 s3337311e s3462249c s3703e156 s382a187a s40278ef1 s4f79e7c3 s55a29ca0 s56d7d990 s573f3261 s5c8aa366 s7526c7bf s77863af9 s967fa749 s9b8bf095 sb1ac5665 sbc16bc4c sc6f0bfcb sc89a4555 scdf9b7b9 se69e9490 se6a2e87b sefdd1042 sf0396524
 cy/lleoedd/farming-colleges-of-wales	s0a28b2c1 s0bc64ee7 s290a07ff s3daab73f s5028c569 s542f4dd0 s56bc3559 s7b87e3cc s83ed387a s863d59d9 s87bac197 s9b1f9386 sb9e288df sbb6d81e6 sc5689ce6 sea7ca0a8
@@ -1834,7 +1834,7 @@ cy/llyfrau/drych	s2b526721 s54829ab3 s5e592ef0 s624f9087 s9322bc9d saacdd7a8 sfa
 cy/llyfrau/gwyn-hergest	s2627d253 s621085bc s74db338a s855692b5 s904ad490 sebbb9a09 sf62ed473 sf6d55a19
 cy/llyfrau/hendregadredd	p8cf3b294 pa1a623b9 s011b6740 s07da2ef7 s0a32d336 s24af4b5c s3917d7dd s4037c6b3 s432a4384 s53dd8c0a s5cb2820c s6c7b648b s87a9da6b s8a4abb00 s8e03b761 s960b2bc7 s9fc5ba6e sa16f30ae sa45e94ff sc20fd297 sc6552067 sc7b92343 sd1ca1dac sd6bed169 sdaf52332 se834b4f4 se84b2e5e sebf330c2 sf3ca5b5c
 cy/llyfrau/historia	pea66a131 s16aacdf9 s664f3001 s69b8e803 sa25aebe1 scdf8d7d7 sd8426572 sf68a5982
-cy/llyfrau/jesus-20	pb7ad37a7 s0928a897 s16696492 s2a450d57 s3df23ad3 s648dc968 s668f292a s88b5bd43 s98e7efd1 sa0383d4c saac4ccab sc08d521a se0997f62 se61b5d8c
+cy/llyfrau/jesus-20	p295ef22d p2d6ff52e pb7ad37a7 s0928a897 s16696492 s169754e5 s2a450d57 s3df23ad3 s648dc968 s668f292a s88b5bd43 s8f9e2e0d s988d9bef s98e7efd1 sa0383d4c sa7146bd4 saac4ccab sc08d521a sc0b7db4f se0997f62 se61b5d8c sf2e002cc
 cy/llyfrau/juvencus	s0cf538c7 s33ea5104 s500e49ac s8d4b4dc3 saac4ccab sc421de7e sd9d763ab sdb92ae13 se10cdd50 se7f3ca75
 cy/llyfrau/laws	p9601b3f7 s0b50422a s24fd49ef s2ed44df3 s32f1eb6a s432e672b s636d8acb s661c3a14 sa56c34d6 sacfcb137
 cy/llyfrau/lewys-glyn-cothi	p4f70804e s3a093fd8 s621085bc s6a2dd4f1 s904ad490 sebbb9a09
@@ -3477,7 +3477,7 @@ cy/trefi/llandudno	s120a5582 s1f92458f s26d4e1e2 s3966b86e s3bd566d3 s465999a9 s
 cy/trefi/llandybie	p008870c4 p4b5fcc64 p508db45e s184ffa61 s1b48fa93 s26b1bebd s429af97d s47f0289a s4e435515 s527639f0 s59cab64b s84d88f28 s89d2273e s90c169c3 s9a2c6e88 sb22b3489 sce9b32e3 sdb9eb850 sf991d3fb sff4c46e4
 cy/trefi/llandysul	p1b2b048c p37206a50 pd5bba8a8 s0403f230 s22149558 s6e37414a s6ea281b2 s73b39a86 s7d469a91 s89410723 s8ccc274b s957accf2 sbb62c403 sc4bc0d95 sc6c76f66 sce38387c sdd078822 se5113d79 sea0ea262
 cy/trefi/llanelli	s004fce1a s14caa83d s1645a295 s1893b5e9 s451cb003 s4a359cb5 s561a74db s58db7d47 s60c341f0 s6908ccbd s6e297956 sa758b131 sac21f76f sb6fbd724 sc354e1f7 sd7b05e1a se9a8e1f1 sec342804 sefa5d21f
-cy/trefi/llanfaches	s12ab49c4 s2e3db567 s35a4e671 s411b6426 s47ae3669 s96da954f sa2021fba sa43e52cc sb302a7b3 sd4e13889
+cy/trefi/llanfaches	p09e01141 p41edfd94 s12ab49c4 s2e3db567 s35a4e671 s411b6426 s47ae3669 s786508da s87c439cd s96da954f sa2021fba sa43e52cc sa4d53d0a sb302a7b3 sb6c557ed sd4e13889 seb33d2dc
 cy/trefi/llanfair-caereinion	s021cbb41 s08b06980 s0c329c17 s0f38e743 s14c5535f s389947a2 s3a955c6b s46e1c696 s486e2470 s4f0f0e9b s50d8c59f s5f0e3c01 s74e9192b s7e777a8d s874a65a5 sa5224cba sb3d73d6c sb70f3b4f sc603cfe5 sf16ee2ab sfd378205
 cy/trefi/llanfairfechan	pc4a8cef8 pca9ae3bd pec399e09 s03c2f0db s1327b62f s322fdb22 s32db83ca s340c698f s42aa022f s49699492 s5617146b s7a2092d5 s7bb448aa s7bc2869b s8648dc21 s871a36d7 s891242cf s8b7876b2 s9b5b7853 sa12f2377 sab116840 sadc3d55c saf8c9442 sd377a206 sf641d50f sf76c689d
 cy/trefi/llanfairpwllgwyngyll	p517eee27 s04ee7459 s218863ca s3cd3ebfc s3f012b0c s443de66a s4dd44be9 s859e4f3d s8ee70bca s9173ab77 sa0de4bf5 sa296cb74 sb3c024a5 sb4ab4690 sc99a75f2 sd4fd739b sda7907f5 sdd7e1933 sdef92972 sf032c921 sf4e69363
@@ -3932,7 +3932,7 @@ en/books/drych	s2b526721 s54829ab3 s5e592ef0 s624f9087 s9322bc9d saacdd7a8 sfa71
 en/books/gwyn-hergest	s2627d253 s621085bc s74db338a s855692b5 s904ad490 sebbb9a09 sf62ed473 sf6d55a19
 en/books/hendregadredd	p8cf3b294 pa1a623b9 s011b6740 s07da2ef7 s0a32d336 s24af4b5c s3917d7dd s4037c6b3 s432a4384 s53dd8c0a s5cb2820c s6c7b648b s87a9da6b s8a4abb00 s8e03b761 s960b2bc7 s9fc5ba6e sa16f30ae sa45e94ff sc20fd297 sc6552067 sc7b92343 sd1ca1dac sd6bed169 sdaf52332 se834b4f4 se84b2e5e sebf330c2 sf3ca5b5c
 en/books/historia	pea66a131 s16aacdf9 s664f3001 s69b8e803 sa25aebe1 scdf8d7d7 sd8426572 sf68a5982
-en/books/jesus-20	pb7ad37a7 s0928a897 s16696492 s2a450d57 s3df23ad3 s648dc968 s668f292a s88b5bd43 s98e7efd1 sa0383d4c saac4ccab sc08d521a se0997f62 se61b5d8c
+en/books/jesus-20	p295ef22d p2d6ff52e pb7ad37a7 s0928a897 s16696492 s169754e5 s2a450d57 s3df23ad3 s648dc968 s668f292a s88b5bd43 s8f9e2e0d s988d9bef s98e7efd1 sa0383d4c sa7146bd4 saac4ccab sc08d521a sc0b7db4f se0997f62 se61b5d8c sf2e002cc
 en/books/juvencus	s0cf538c7 s33ea5104 s500e49ac s8d4b4dc3 saac4ccab sc421de7e sd9d763ab sdb92ae13 se10cdd50 se7f3ca75
 en/books/laws	p9601b3f7 s0b50422a s24fd49ef s2ed44df3 s32f1eb6a s432e672b s636d8acb s661c3a14 sa56c34d6 sacfcb137
 en/books/lewys-glyn-cothi	p4f70804e s3a093fd8 s621085bc s6a2dd4f1 s904ad490 sebbb9a09
@@ -6102,7 +6102,7 @@ en/places/eliseg	pe91daa82 s074fac58 s112d5a64 s14a9b4b8 s23571487 s328596e3 s42
 en/places/enlli	p20d0d08f pf0dc3f2c s0a88cd3f s0e0c03be s1420fa95 s26d4ce7f s2be14848 s43a7b78d s494a20d5 s508b5c9d s5bd0c2fb s61d4dfc9 s657bdeb0 s66f9a8c2 s677d5b4e s74e86ac2 s75460a6e s81e6dd0d s8aee0880 sa50e8648 sacc3bca3 saeff9abb sb4a5aefa sbca63914 sc1d84a8b sc5397471 sc9636a80 sd2f14b90 sd881093f se15bdac8 se20e020d sec98f928 sf8f15787
 en/places/epynt	p53f551ee s028d462e s0cba1f7f s1186cb8c s131aa545 s198dc42b s24aa4b4f s31192940 s31c8166f s345a309c s3840bc6c s57f27fa9 s58ce9a31 s6c04d8ef s8299cc49 s85cef8df s90a6b832 s9c8fded7 sa8dcbed6 sac082275 sc4d96924 sc840b330 sd53fbfa1 se5e92f0a sea075783 seeed7f51 sfaace7a5 sfc319030
 en/places/erddig	s10e3b8eb s3525d4de s3e1f77f8 s589411b3 s7b290bf0 sa8042119 sb198e454 sbccd4e64 sc0921ab1 sd8cae124 sf7f62818
-en/places/erddig-castle	pcfa4ff84 s295a8863 s5402d307 s88d77215 sa316adc1 sdb73b254 sfab58bd4
+en/places/erddig-castle	p2259c93b p6907f170 pcfa4ff84 s1f2b9d84 s295a8863 s3c7d77fb s4410d6a0 s5402d307 s7b290bf0 s88d77215 sa316adc1 sa8042119 sc0921ab1 sd536779c sdb73b254 sddbd61aa sf9c0fb64 sfab58bd4 sfbb7d517
 en/places/ewenny-priory	p3044f846 s0ff20d93 s1dc5cde9 s1e9bc431 s1ea7a640 s4547ee76 s4a9ae984 s4ba3dd7a s5eaa9eff s71fc2b8d s7271c507 s75499044 s78f11b59 s7dbf329a s827ea84e s95eacce1 s9924c0bc sbf2d3182 sc43d802e sd9f52cfe sef96fffb sf2794b30
 en/places/ewloe	s0597db82 s3337311e s3462249c s3703e156 s382a187a s40278ef1 s4f79e7c3 s55a29ca0 s56d7d990 s573f3261 s5c8aa366 s7526c7bf s77863af9 s967fa749 s9b8bf095 sb1ac5665 sbc16bc4c sc6f0bfcb sc89a4555 scdf9b7b9 se69e9490 se6a2e87b sefdd1042 sf0396524
 en/places/farming-colleges-of-wales	s0a28b2c1 s0bc64ee7 s290a07ff s3daab73f s5028c569 s542f4dd0 s56bc3559 s7b87e3cc s83ed387a s863d59d9 s87bac197 s9b1f9386 sb9e288df sbb6d81e6 sc5689ce6 sea7ca0a8
@@ -7074,7 +7074,7 @@ en/towns/llandudno	s120a5582 s1f92458f s26d4e1e2 s3966b86e s3bd566d3 s465999a9 s
 en/towns/llandybie	p008870c4 p4b5fcc64 p508db45e s184ffa61 s1b48fa93 s26b1bebd s429af97d s47f0289a s4e435515 s527639f0 s59cab64b s84d88f28 s89d2273e s90c169c3 s9a2c6e88 sb22b3489 sce9b32e3 sdb9eb850 sf991d3fb sff4c46e4
 en/towns/llandysul	p1b2b048c p37206a50 pd5bba8a8 s0403f230 s22149558 s6e37414a s6ea281b2 s73b39a86 s7d469a91 s89410723 s8ccc274b s957accf2 sbb62c403 sc4bc0d95 sc6c76f66 sce38387c sdd078822 se5113d79 sea0ea262
 en/towns/llanelli	s004fce1a s14caa83d s1645a295 s1893b5e9 s451cb003 s4a359cb5 s561a74db s58db7d47 s60c341f0 s6908ccbd s6e297956 sa758b131 sac21f76f sb6fbd724 sc354e1f7 sd7b05e1a se9a8e1f1 sec342804 sefa5d21f
-en/towns/llanfaches	s12ab49c4 s2e3db567 s35a4e671 s411b6426 s47ae3669 s96da954f sa2021fba sa43e52cc sb302a7b3 sd4e13889
+en/towns/llanfaches	p09e01141 p41edfd94 s12ab49c4 s2e3db567 s35a4e671 s411b6426 s47ae3669 s786508da s87c439cd s96da954f sa2021fba sa43e52cc sa4d53d0a sb302a7b3 sb6c557ed sd4e13889 seb33d2dc
 en/towns/llanfair-caereinion	s021cbb41 s08b06980 s0c329c17 s0f38e743 s14c5535f s389947a2 s3a955c6b s46e1c696 s486e2470 s4f0f0e9b s50d8c59f s5f0e3c01 s74e9192b s7e777a8d s874a65a5 sa5224cba sb3d73d6c sb70f3b4f sc603cfe5 sf16ee2ab sfd378205
 en/towns/llanfairfechan	pc4a8cef8 pca9ae3bd pec399e09 s03c2f0db s1327b62f s322fdb22 s32db83ca s340c698f s42aa022f s49699492 s5617146b s7a2092d5 s7bb448aa s7bc2869b s8648dc21 s871a36d7 s891242cf s8b7876b2 s9b5b7853 sa12f2377 sab116840 sadc3d55c saf8c9442 sd377a206 sf641d50f sf76c689d
 en/towns/llanfairpwllgwyngyll	p517eee27 s04ee7459 s218863ca s3cd3ebfc s3f012b0c s443de66a s4dd44be9 s859e4f3d s8ee70bca s9173ab77 sa0de4bf5 sa296cb74 sb3c024a5 sb4ab4690 sc99a75f2 sd4fd739b sda7907f5 sdd7e1933 sdef92972 sf032c921 sf4e69363
