@@ -231,6 +231,8 @@ LONG["carreg-lwyd-and-the-stone-rows-of-carno"] = _page([
      "Mae bryniau Carno yn cario holl hanes hir Cymru o fewn ychydig filltiroedd. Ar yr ucheldir gorllewinol gosododd pobl yr Oes Efydd res ddwbl Carreg Lwyd, ei charneddau pâr a’i chylch, wrth ymyl y garnedd wen fawr y cludwyd ei cherrig filltir ac y gorweddai ei meirw gyda fflint ac efydd. Islaw, gyrrodd y Rhufeiniaid eu ffordd i fyny’r dyffryn drwy Garno, heibio i’r gwersyll a ddaliai’r garnedd a roddodd ei enw i’r lle; saif eglwys Marchogion Sant Ioan ger yr hen glawdd; ac yng Ngharno ymladdodd meibion Idwal a meibion Hywel am benarglwyddiaeth y Gogledd. Ymhellach i’r dwyrain, mae’r maen hir a’r rhes o bymtheg yn sefyll yn y bryniau i’r gogledd o Gaersŵs, y dywedid mai cartref arglwyddi Arwystli ydoedd. Mae Cadw yn gwarchod y chwech yn awr, ac ar y rhostir uwchben Carno mae’r meini’n cadw eu lle ymhlith yr enwau a roddodd y Cymry i’r tir: carn a charnedd, gwyn a llwyd, carreg a hir.[[cite:" + _ALL + "," + _DAV + "," + _MOR + "," + _INV + "," + _LEW + "," + _LCS + "]]"),
     ("-> place-stone-circles-of-llanbrynmair-and-llyn-y-tarw.html | The Stone Circles of Llanbrynmair and Llyn y Tarw",
      "-> place-stone-circles-of-llanbrynmair-and-llyn-y-tarw.html | Cylchoedd Cerrig Llanbrynmair a Llyn y Tarw"),
+    ("-> place-hyddgen-stone-row-and-the-standing-stones-of-arwystli.html | The Hyddgen Stone Row and the Standing Stones of Arwystli",
+     "-> place-hyddgen-stone-row-and-the-standing-stones-of-arwystli.html | Rhes Feini Hyddgen a Meini Hirion Arwystli"),
     ("-> place-caersws-roman-fort.html | Caersws Roman Fort",
      "-> place-caersws-roman-fort.html | Caer Rufeinig Caersŵs"),
     ("-> place-cantref-arwystli.html | The Cantref of Arwystli",

@@ -226,7 +226,7 @@ cy/brwydrau/mount-agned	4607	25	2	0	0	218	9	1	29	23
 cy/brwydrau/mount-badon-mynydd-baddon	5050	33	1	0	0	188	10	1	26	20
 cy/brwydrau/mount-carno	3965	17	1	0	3	174	6	1	23	19
 cy/brwydrau/mynydd-carn	5269	28	1	0	4	270	12	1	41	28
-cy/brwydrau/mynydd-hyddgen	6289	33	2	0	3	294	7	1	44	31
+cy/brwydrau/mynydd-hyddgen	6340	34	2	0	3	294	8	1	44	31
 cy/brwydrau/namur	5998	27	0	0	3	199	6	1	35	17
 cy/brwydrau/narberth-and-wiston	7143	28	1	0	3	321	11	1	50	30
 cy/brwydrau/nevern-castle-taken	4187	23	1	0	3	220	9	1	27	25
@@ -1565,6 +1565,7 @@ cy/lleoedd/heston-brake-and-thornwell-long-barrows	7526	30	0	0	6	293	11	1	49	27
 cy/lleoedd/hirfaen-and-the-standing-stones-of-the-teifi	7406	32	0	0	7	461	10	1	47	65
 cy/lleoedd/holt-castle	7763	31	0	0	10	408	9	1	57	46
 cy/lleoedd/hwylfar-ceirw-and-the-great-orme	6854	30	0	0	7	371	11	1	54	43
+cy/lleoedd/hyddgen-stone-row-and-the-standing-stones-of-arwystli	8564	29	0	0	7	401	12	1	34	57
 cy/lleoedd/inscribed-stones-of-maenclochog-and-morvil	8266	33	0	0	7	330	11	1	54	30
 cy/lleoedd/inscribed-stones-of-sealyham-and-llangwarren	8073	33	0	0	7	358	12	1	55	35
 cy/lleoedd/kenfig-castle	6365	33	0	0	10	347	11	1	61	31
@@ -1622,6 +1623,7 @@ cy/lleoedd/long-barrows-of-gwernyfed-and-llanigon	8964	34	0	0	6	426	11	1	42	61
 cy/lleoedd/long-barrows-of-talgarth-and-llangors	7967	30	0	0	6	475	12	1	39	75
 cy/lleoedd/loughor-castle	3801	25	0	0	10	208	9	1	35	20
 cy/lleoedd/machynlleth	6536	46	0	0	9	285	13	1	30	38
+cy/lleoedd/maen-beuno-and-the-standing-stones-of-mochnant	9323	32	0	0	7	409	11	1	37	61
 cy/lleoedd/maen-cattwg-and-the-cup-marked-stones-of-glamorgan	8088	31	0	0	6	455	10	1	42	68
 cy/lleoedd/maen-chwyf-and-the-stones-of-rhosybol	8014	36	0	0	6	515	10	1	54	71
 cy/lleoedd/maen-llia-standing-stone	6624	34	0	0	7	410	10	1	66	39
@@ -1774,6 +1776,7 @@ cy/lleoedd/standing-stones-of-maenclochog	9921	34	0	0	7	680	12	1	61	104
 cy/lleoedd/standing-stones-of-myddfai-dyffryn-cennen-and-caeo	7827	31	0	0	7	453	13	1	40	67
 cy/lleoedd/standing-stones-of-mynachlog-ddu	8822	34	0	0	7	539	9	1	52	76
 cy/lleoedd/standing-stones-of-st-clears-laugharne-and-llangynog	8492	35	0	0	7	579	10	1	44	92
+cy/lleoedd/standing-stones-of-st-harmon-abbey-cwmhir-and-llanwrtyd	8171	30	0	0	7	469	10	1	39	70
 cy/lleoedd/standing-stones-of-the-alaw	6901	35	0	0	7	371	11	1	56	38
 cy/lleoedd/standing-stones-of-tregaron-and-the-ceredigion-uplands	8916	34	0	0	7	576	10	1	54	81
 cy/lleoedd/stdavids	10279	66	0	0	7	492	41	1	56	63
@@ -2437,7 +2440,7 @@ cy/mabinogion/pwyll	3686	29	1	0	8	33	12	1	7	2
 cy/mabinogion/rhonabwy	5417	25	1	0	6	205	11	1	34	19
 cy/mabinogion/taliesin	5541	25	1	0	7	148	13	1	19	17
 cy/oesoedd/ancient	8727	42	0	0	6	284	95	1	28	36
-cy/oesoedd/britons	7222	66	0	0	7	19	166	1	1	3
+cy/oesoedd/britons	7293	66	0	0	7	19	169	1	1	3
 cy/oesoedd/glyndwr	16895	104	0	0	9	565	112	1	46	79
 cy/oesoedd/industrial	14864	220	0	0	6	132	259	1	13	17
 cy/oesoedd/kings	5512	85	0	0	7	0	108	1	0	0
@@ -3975,7 +3978,7 @@ cy/trefi/buckley	6446	29	0	0	4	331	14	1	44	38
 cy/trefi/builth-wells	5961	37	0	0	4	276	15	1	47	25
 cy/trefi/burry-port	5100	30	0	0	4	232	14	1	43	19
 cy/trefi/caergwrle	6434	30	0	0	4	327	18	1	48	34
-cy/trefi/caerleon	4330	38	0	0	4	201	21	1	21	26
+cy/trefi/caerleon	7353	35	0	0	4	401	24	1	45	51
 cy/trefi/caernarfon	6384	42	0	0	4	318	28	1	43	35
 cy/trefi/caerphilly	8433	43	0	0	4	356	21	1	44	40
 cy/trefi/caerwent	6767	30	0	0	4	303	20	1	41	33
@@ -3991,9 +3994,9 @@ cy/trefi/chirk	7036	28	0	0	4	365	18	1	41	46
 cy/trefi/clydach	5923	26	0	0	4	350	16	1	48	39
 cy/trefi/clynnog-fawr	6347	28	0	0	4	274	18	1	36	34
 cy/trefi/coedpoeth	6508	25	0	0	4	351	16	1	46	39
-cy/trefi/colwyn-bay	3761	27	0	0	4	167	15	1	20	21
+cy/trefi/colwyn-bay	6629	30	0	0	4	370	18	1	46	45
 cy/trefi/connahs-quay	6654	26	0	0	4	348	14	1	54	33
-cy/trefi/conwy	5631	35	0	0	4	226	25	1	23	28
+cy/trefi/conwy	7816	40	0	0	4	370	28	1	46	43
 cy/trefi/corwen	7285	44	0	0	4	265	17	1	37	28
 cy/trefi/cowbridge	6827	27	0	0	4	367	18	1	48	45
 cy/trefi/criccieth	6608	39	0	0	4	297	17	1	42	31
@@ -4014,7 +4017,7 @@ cy/trefi/ebbw-vale	5969	24	0	0	4	305	14	1	42	33
 cy/trefi/ferndale	5315	28	0	0	4	234	18	1	39	23
 cy/trefi/fishguard	7195	30	0	0	4	395	19	1	52	45
 cy/trefi/flemingston	7338	41	0	0	4	372	15	1	50	42
-cy/trefi/flint	3815	29	0	0	4	141	17	1	21	14
+cy/trefi/flint	6050	31	0	0	4	260	20	1	44	23
 cy/trefi/gelligaer	5524	28	0	0	4	233	19	1	38	22
 cy/trefi/goodwick	6390	28	0	0	4	373	18	1	49	43
 cy/trefi/gorseinon	6834	37	0	0	4	292	17	1	41	29
@@ -4115,7 +4118,7 @@ cy/trefi/penarth	6645	28	0	0	4	359	15	1	48	40
 cy/trefi/pencader	6000	40	0	0	4	272	14	1	40	28
 cy/trefi/penclawdd	6293	27	1	0	4	274	18	1	40	27
 cy/trefi/penmachno	5812	27	0	0	4	305	17	1	39	35
-cy/trefi/penmaenmawr	3600	30	0	0	4	146	17	1	22	15
+cy/trefi/penmaenmawr	5856	31	0	0	4	241	20	1	36	24
 cy/trefi/penmynydd	6307	33	0	0	4	362	21	1	39	48
 cy/trefi/pennal	5801	36	0	0	4	256	14	1	34	30
 cy/trefi/penrhyndeudraeth	6068	30	0	0	4	315	20	1	47	31
@@ -4162,7 +4165,7 @@ cy/trefi/talysarn	5790	28	0	0	4	294	15	1	31	39
 cy/trefi/tenby	7512	34	0	0	4	320	25	1	43	35
 cy/trefi/tintern	6714	28	0	0	4	418	19	1	56	47
 cy/trefi/tongwynlais	6962	28	0	0	4	368	17	1	48	42
-cy/trefi/tonypandy	3943	27	0	0	4	157	15	1	25	15
+cy/trefi/tonypandy	6028	29	0	0	4	258	18	1	47	21
 cy/trefi/trawsfynydd	8750	38	0	0	4	380	16	1	49	43
 cy/trefi/tredegar	5664	31	0	0	4	284	20	1	43	29
 cy/trefi/trefriw	6128	26	0	0	4	295	18	1	39	33
@@ -4214,7 +4217,7 @@ en/3d/pentre-ifan	304	1	0	0	0	0	2	1	0	0
 en/3d/strata-florida	321	1	0	0	0	0	2	1	0	0
 en/3d/sycharth	370	1	0	0	0	0	2	1	0	0
 en/ages/ancient	8901	42	0	0	6	292	95	1	29	37
-en/ages/britons	7706	66	0	0	7	19	166	1	1	3
+en/ages/britons	7784	66	0	0	7	19	169	1	1	3
 en/ages/glyndwr	18151	104	0	0	9	574	112	1	47	80
 en/ages/industrial	15093	220	0	0	6	132	259	1	13	17
 en/ages/kings	5791	85	0	0	7	0	108	1	0	0
@@ -4408,7 +4411,7 @@ en/battles/mount-agned	5135	25	2	0	0	218	9	1	29	23
 en/battles/mount-badon-mynydd-baddon	5612	33	1	0	0	188	10	1	26	20
 en/battles/mount-carno	4326	17	1	0	3	174	6	1	23	19
 en/battles/mynydd-carn	5875	28	1	0	4	270	12	1	41	28
-en/battles/mynydd-hyddgen	6554	33	2	0	3	294	7	1	44	31
+en/battles/mynydd-hyddgen	6619	34	2	0	3	294	8	1	44	31
 en/battles/namur	6106	27	0	0	3	199	6	1	35	17
 en/battles/narberth-and-wiston	7741	28	1	0	3	321	11	1	50	30
 en/battles/nevern-castle-taken	4477	23	1	0	3	220	9	1	27	25
@@ -7264,6 +7267,7 @@ en/places/heston-brake-and-thornwell-long-barrows	7516	30	0	0	6	293	11	1	49	27
 en/places/hirfaen-and-the-standing-stones-of-the-teifi	7410	32	0	0	7	461	10	1	47	65
 en/places/holt-castle	8053	31	0	0	10	408	9	1	57	46
 en/places/hwylfar-ceirw-and-the-great-orme	7021	30	0	0	7	371	11	1	54	43
+en/places/hyddgen-stone-row-and-the-standing-stones-of-arwystli	9032	29	0	0	7	401	12	1	34	57
 en/places/inscribed-stones-of-maenclochog-and-morvil	8371	33	0	0	7	330	11	1	54	30
 en/places/inscribed-stones-of-sealyham-and-llangwarren	8235	33	0	0	7	358	12	1	55	35
 en/places/kenfig-castle	6709	33	0	0	10	347	11	1	61	31
@@ -7321,6 +7325,7 @@ en/places/long-barrows-of-gwernyfed-and-llanigon	9141	34	0	0	6	426	11	1	42	61
 en/places/long-barrows-of-talgarth-and-llangors	8178	30	0	0	6	475	12	1	39	75
 en/places/loughor-castle	4151	25	0	0	10	208	9	1	35	20
 en/places/machynlleth	6957	46	0	0	9	285	13	1	30	38
+en/places/maen-beuno-and-the-standing-stones-of-mochnant	10125	32	0	0	7	409	11	1	37	61
 en/places/maen-cattwg-and-the-cup-marked-stones-of-glamorgan	8029	31	0	0	6	455	10	1	42	68
 en/places/maen-chwyf-and-the-stones-of-rhosybol	8046	36	0	0	6	515	10	1	54	71
 en/places/maen-llia-standing-stone	6866	34	0	0	7	410	10	1	66	39
@@ -7473,6 +7478,7 @@ en/places/standing-stones-of-maenclochog	9834	34	0	0	7	680	12	1	61	104
 en/places/standing-stones-of-myddfai-dyffryn-cennen-and-caeo	7996	31	0	0	7	453	13	1	40	67
 en/places/standing-stones-of-mynachlog-ddu	8921	34	0	0	7	539	9	1	52	76
 en/places/standing-stones-of-st-clears-laugharne-and-llangynog	8623	35	0	0	7	579	10	1	44	92
+en/places/standing-stones-of-st-harmon-abbey-cwmhir-and-llanwrtyd	8655	30	0	0	7	469	10	1	39	70
 en/places/standing-stones-of-the-alaw	7037	35	0	0	7	371	11	1	56	38
 en/places/standing-stones-of-tregaron-and-the-ceredigion-uplands	9156	34	0	0	7	576	10	1	54	81
 en/places/stdavids	10841	66	0	0	7	492	41	1	56	63
@@ -8157,7 +8163,7 @@ en/towns/buckley	6706	29	0	0	4	331	14	1	44	38
 en/towns/builth-wells	6349	37	0	0	4	276	15	1	47	25
 en/towns/burry-port	5222	30	0	0	4	232	14	1	43	19
 en/towns/caergwrle	6691	30	0	0	4	327	18	1	48	34
-en/towns/caerleon	4540	38	0	0	4	201	21	1	21	26
+en/towns/caerleon	7747	35	0	0	4	401	24	1	45	51
 en/towns/caernarfon	6604	42	0	0	4	318	28	1	43	35
 en/towns/caerphilly	8968	43	0	0	4	356	21	1	44	40
 en/towns/caerwent	7108	30	0	0	4	303	20	1	41	33
@@ -8173,9 +8179,9 @@ en/towns/chirk	7609	28	0	0	4	365	18	1	41	46
 en/towns/clydach	6150	26	0	0	4	350	16	1	48	39
 en/towns/clynnog-fawr	6681	28	0	0	4	274	18	1	36	34
 en/towns/coedpoeth	6993	25	0	0	4	351	16	1	46	39
-en/towns/colwyn-bay	3940	27	0	0	4	167	15	1	20	21
+en/towns/colwyn-bay	7037	30	0	0	4	370	18	1	46	45
 en/towns/connahs-quay	6920	26	0	0	4	348	14	1	54	33
-en/towns/conwy	6001	35	0	0	4	226	25	1	23	28
+en/towns/conwy	8541	40	0	0	4	370	28	1	46	43
 en/towns/corwen	7724	44	0	0	4	265	17	1	37	28
 en/towns/cowbridge	6965	27	0	0	4	367	18	1	48	45
 en/towns/criccieth	6933	39	0	0	4	297	17	1	42	31
@@ -8196,7 +8202,7 @@ en/towns/ebbw-vale	6501	24	0	0	4	305	14	1	42	33
 en/towns/ferndale	5529	28	0	0	4	234	18	1	39	23
 en/towns/fishguard	7399	30	0	0	4	395	19	1	52	45
 en/towns/flemingston	7666	41	0	0	4	372	15	1	50	42
-en/towns/flint	4060	29	0	0	4	141	17	1	21	14
+en/towns/flint	6386	31	0	0	4	260	20	1	44	23
 en/towns/gelligaer	5789	28	0	0	4	233	19	1	38	22
 en/towns/goodwick	6769	28	0	0	4	373	18	1	49	43
 en/towns/gorseinon	7204	37	0	0	4	292	17	1	41	29
@@ -8296,7 +8302,7 @@ en/towns/penarth	6938	28	0	0	4	359	15	1	48	40
 en/towns/pencader	6351	40	0	0	4	272	14	1	40	28
 en/towns/penclawdd	6541	27	1	0	4	274	18	1	40	27
 en/towns/penmachno	6517	27	0	0	4	305	17	1	39	35
-en/towns/penmaenmawr	3763	30	0	0	4	146	17	1	22	15
+en/towns/penmaenmawr	6163	31	0	0	4	241	20	1	36	24
 en/towns/penmynydd	7223	33	0	0	4	362	21	1	39	48
 en/towns/pennal	6221	36	0	0	4	256	14	1	34	30
 en/towns/penrhyndeudraeth	6853	30	0	0	4	315	20	1	47	31
@@ -8344,7 +8350,7 @@ en/towns/talysarn	6606	28	0	0	4	294	15	1	31	39
 en/towns/tenby	7885	34	0	0	4	320	25	1	43	35
 en/towns/tintern	6982	28	0	0	4	418	19	1	56	47
 en/towns/tongwynlais	7265	28	0	0	4	368	17	1	48	42
-en/towns/tonypandy	4024	27	0	0	4	157	15	1	25	15
+en/towns/tonypandy	6183	29	0	0	4	258	18	1	47	21
 en/towns/trawsfynydd	9205	38	0	0	4	380	16	1	49	43
 en/towns/tredegar	5970	31	0	0	4	284	20	1	43	29
 en/towns/trefriw	6632	26	0	0	4	295	18	1	39	33
