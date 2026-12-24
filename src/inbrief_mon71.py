@@ -1,0 +1,10 @@
+"""In Brief for the monuments page, batch 33, part 71 (24 Dec 2026): the standing stones of Llangyndeyrn and Kidwelly
+(text in src/place_long_monuments_71.py; every fact here is from that page and its Cadw, Lewis, Anwyl and Daven Jones
+sources)."""
+
+BRIEF = {
+    "place-standing-stones-of-llangyndeyrn-and-kidwelly.html": dict(
+        en="Four scheduled standing-stone monuments down the valley of the Gwendraeth Fach in Carmarthenshire: the Clos-teg pair (CM123), Pen Celli (CM122) and Gwempa (CM316) in Llangyndeyrn, and Pen-lan-uchaf by Kidwelly (CM197). Cadw dates them probably to the Bronze Age, c. 2300–800 BC, and Gwempa probably to the Early Bronze Age, c. 2300–1200 BC. Pen Celli is the tallest, 11 feet high and 4 feet broad and thick. Pen-lan-uchaf stands on a knoll overlooking the river, 0.8 miles from Kidwelly Castle, a weathered stone notable for its quartz, with possible packing stones at its foot. D. Daven Jones recorded in 1908 that a field outside Kidwelly was still called Y Maenllwyd Mawr, ‘the great hoary stone’, though no trace of the stone was left.",
+        cy="Pedair heneb gofrestredig o feini hirion i lawr dyffryn y Wendraeth Fach yn Sir Gaerfyrddin: pâr Clos-teg (CM123), Pen Celli (CM122) a Gwempa (CM316) yn Llangyndeyrn, a Phen-lan-uchaf ger Cydweli (CM197). Mae Cadw yn eu dyddio i’r Oes Efydd yn ôl pob tebyg, tua 2300–800 CC, a Gwempa i’r Oes Efydd Gynnar yn ôl pob tebyg, tua 2300–1200 CC. Pen Celli yw’r talaf, 11 troedfedd o uchder a 4 troedfedd o led a thrwch. Saif Pen-lan-uchaf ar bonc sy’n edrych dros yr afon, 0.8 milltir o Gastell Cydweli, maen wedi hindreulio ac yn nodedig am ei gwarts, â cherrig cynnal posibl wrth ei droed. Cofnododd D. Daven Jones yn 1908 fod cae y tu allan i Gydweli yn dal i gael ei alw’n Y Maenllwyd Mawr, y maen llwyd mawr, er nad oedd ôl o’r maen ar ôl.",
+        about=dict(jobTitle=None, events=[], alternateName=["Clos-Teg Standing Stones", "Pen Celli Standing Stone", "Gwempa Standing Stone", "Pen-Lan-Uchaf Standing Stone", "Y Maenllwyd Mawr"], homeLocation=["Llangyndeyrn", "Kidwelly", "Gwendraeth Fach", "Carmarthen", "Carmarthenshire"])),
+}

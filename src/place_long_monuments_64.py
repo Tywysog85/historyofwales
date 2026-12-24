@@ -257,6 +257,8 @@ LONG["maen-cattwg-and-the-cup-marked-stones-of-glamorgan"] = _page([
 
     ("-> town-gelligaer.html | Gelligaer",
      "-> town-gelligaer.html | Gelli-gaer"),
+    ("-> place-carreg-bica-and-the-standing-stones-of-neath-and-margam.html | Carreg Bica and the Standing Stones of Neath and Margam",
+     "-> place-carreg-bica-and-the-standing-stones-of-neath-and-margam.html | Carreg Bica a Meini Hirion Castell-nedd a Margam"),
     ("-> person-cadog.html | Saint Cadog",
      "-> person-cadog.html | Sant Cadog"),
     ("-> person-gwladys.html | Saint Gwladys",
