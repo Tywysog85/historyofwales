@@ -2741,10 +2741,10 @@ cy/pobl/elen-luyddog	8028	49	0	0	7	193	86	1	22	25
 cy/pobl/eleri	5969	29	4	0	1	216	12	1	36	19
 cy/pobl/elfan	5155	29	2	0	7	230	9	1	35	23
 cy/pobl/elfed	6238	36	0	0	5	369	19	1	82	22
-cy/pobl/elffin	4732	29	1	0	3	117	77	1	14	15
+cy/pobl/elffin	7163	33	1	0	3	230	79	1	27	31
 cy/pobl/elfoddw	4875	30	0	0	3	240	31	1	23	34
 cy/pobl/elgar	3270	18	2	0	1	93	13	1	15	8
-cy/pobl/elidir-mwynfawr	4788	26	0	0	7	161	46	1	19	19
+cy/pobl/elidir-mwynfawr	7405	31	0	0	7	319	49	1	48	33
 cy/pobl/eliffer-gosgorddfawr	5014	30	0	0	4	162	46	1	16	21
 cy/pobl/elihu-yale	6094	33	1	0	4	276	17	1	31	36
 cy/pobl/elined	6077	23	1	0	1	194	9	1	38	14
@@ -2861,7 +2861,7 @@ cy/pobl/gwyar	6779	36	0	0	9	223	75	1	23	30
 cy/pobl/gwyddalus	3402	19	0	0	1	135	9	1	27	10
 cy/pobl/gwyddelan	6830	21	0	0	1	292	12	1	37	36
 cy/pobl/gwyddfarch	5197	37	0	0	1	181	14	1	42	10
-cy/pobl/gwyddno-garanhir	5963	36	0	0	5	154	78	1	16	20
+cy/pobl/gwyddno-garanhir	7977	38	0	0	5	241	81	1	26	32
 cy/pobl/gwyddyn	2637	18	0	0	1	93	10	1	22	5
 cy/pobl/gwydion	4065	38	1	0	5	51	80	1	13	2
 cy/pobl/gwydre	4614	25	1	0	13	114	72	1	16	12
@@ -3127,7 +3127,7 @@ cy/pobl/michael-moritz	3927	19	0	0	1	239	16	1	20	36
 cy/pobl/michael-sheen	7532	26	0	0	1	406	26	1	38	58
 cy/pobl/mike-peters	7258	22	0	0	1	512	16	1	58	69
 cy/pobl/mor	2967	17	0	0	1	96	5	1	17	8
-cy/pobl/mordaf-hael	6523	25	0	0	7	243	50	1	22	33
+cy/pobl/mordaf-hael	8737	31	0	0	7	330	52	1	38	41
 cy/pobl/mordeyrn	3115	17	2	0	1	108	6	1	19	9
 cy/pobl/morfydd-owen	3789	23	0	0	1	196	17	1	22	26
 cy/pobl/morgan-ab-owain	10307	26	0	0	8	505	19	1	55	67
@@ -3151,7 +3151,7 @@ cy/pobl/nicole-cooke	6793	24	0	0	1	471	27	1	61	53
 cy/pobl/nidan	2847	19	1	0	1	88	10	1	16	8
 cy/pobl/noethon	2926	16	1	0	1	90	14	1	12	10
 cy/pobl/non	4011	25	0	0	5	141	32	1	19	16
-cy/pobl/nudd-hael	4799	25	0	0	7	164	50	1	17	21
+cy/pobl/nudd-hael	7775	31	0	0	7	341	52	1	40	42
 cy/pobl/olwen	5966	46	0	0	4	105	144	1	11	13
 cy/pobl/om-edwards	3752	27	1	0	1	137	29	1	18	16
 cy/pobl/onbrawst	6317	27	0	0	13	185	84	1	17	25
@@ -3223,7 +3223,7 @@ cy/pobl/rhun-ab-urien	8440	31	0	0	7	317	47	1	40	37
 cy/pobl/rhun-ap-maelgwn	4039	26	0	0	6	138	30	1	14	19
 cy/pobl/rhychwyn	6314	21	1	0	1	280	15	1	38	33
 cy/pobl/rhydderch-ab-ieuan-llwyd	5208	35	0	0	5	131	77	1	12	18
-cy/pobl/rhydderch-hael	5302	34	0	0	3	208	60	1	16	33
+cy/pobl/rhydderch-hael	8729	37	0	0	3	410	62	1	46	54
 cy/pobl/rhygyfarch	4001	31	0	0	7	123	39	1	12	16
 cy/pobl/rhys-ap-maredudd	7570	30	2	0	7	400	16	1	57	44
 cy/pobl/rhys-ap-tewdwr	10399	50	0	0	5	321	82	1	27	49
@@ -6276,10 +6276,10 @@ en/people/elen-luyddog	8678	49	0	0	7	193	86	1	22	25
 en/people/eleri	6360	29	4	0	1	216	12	1	36	19
 en/people/elfan	6233	29	2	0	7	230	9	1	35	23
 en/people/elfed	6873	36	0	0	5	368	19	1	82	22
-en/people/elffin	5123	29	1	0	3	117	77	1	14	15
+en/people/elffin	7671	33	1	0	3	230	79	1	27	31
 en/people/elfoddw	5303	30	0	0	3	240	31	1	23	34
 en/people/elgar	3487	18	2	0	1	93	13	1	15	8
-en/people/elidir-mwynfawr	5193	26	0	0	7	161	46	1	19	19
+en/people/elidir-mwynfawr	8032	31	0	0	7	319	49	1	48	33
 en/people/eliffer-gosgorddfawr	5497	30	0	0	4	162	46	1	16	21
 en/people/elihu-yale	6375	33	1	0	4	276	17	1	31	36
 en/people/elined	6390	23	1	0	1	194	9	1	38	14
@@ -6396,7 +6396,7 @@ en/people/gwyar	7389	36	0	0	9	223	75	1	23	30
 en/people/gwyddalus	3584	19	0	0	1	135	9	1	27	10
 en/people/gwyddelan	7270	21	0	0	1	292	12	1	37	36
 en/people/gwyddfarch	5720	37	0	0	1	181	14	1	42	10
-en/people/gwyddno-garanhir	6388	36	0	0	5	154	78	1	16	20
+en/people/gwyddno-garanhir	8520	38	0	0	5	241	81	1	26	32
 en/people/gwyddyn	2860	18	0	0	1	93	10	1	22	5
 en/people/gwydion	4420	38	1	0	5	51	80	1	13	2
 en/people/gwydre	5010	25	1	0	13	114	72	1	16	12
@@ -6662,7 +6662,7 @@ en/people/michael-moritz	3906	19	0	0	1	239	16	1	20	36
 en/people/michael-sheen	7798	26	0	0	1	406	26	1	38	58
 en/people/mike-peters	7524	22	0	0	1	512	16	1	58	69
 en/people/mor	3157	17	0	0	1	96	5	1	17	8
-en/people/mordaf-hael	7171	25	0	0	7	243	50	1	22	33
+en/people/mordaf-hael	9672	31	0	0	7	330	52	1	38	41
 en/people/mordeyrn	3279	17	2	0	1	108	6	1	19	9
 en/people/morfydd-owen	3894	23	0	0	1	196	17	1	22	26
 en/people/morgan-ab-owain	10944	26	0	0	8	505	19	1	55	67
@@ -6686,7 +6686,7 @@ en/people/nicole-cooke	6768	24	0	0	1	471	27	1	61	53
 en/people/nidan	3058	19	1	0	1	88	10	1	16	8
 en/people/noethon	3172	16	1	0	1	90	14	1	12	10
 en/people/non	4256	25	0	0	5	141	32	1	19	16
-en/people/nudd-hael	5411	25	0	0	7	164	50	1	17	21
+en/people/nudd-hael	8580	31	0	0	7	341	52	1	40	42
 en/people/olwen	6392	46	0	0	4	105	144	1	11	13
 en/people/om-edwards	4023	27	1	0	1	137	29	1	18	16
 en/people/onbrawst	6832	27	0	0	13	185	84	1	17	25
@@ -6758,7 +6758,7 @@ en/people/rhun-ab-urien	9094	31	0	0	7	317	47	1	40	37
 en/people/rhun-ap-maelgwn	4396	26	0	0	6	138	30	1	14	19
 en/people/rhychwyn	6699	21	1	0	1	280	15	1	38	33
 en/people/rhydderch-ab-ieuan-llwyd	5610	35	0	0	5	131	77	1	12	18
-en/people/rhydderch-hael	5730	34	0	0	3	208	60	1	16	33
+en/people/rhydderch-hael	9397	37	0	0	3	410	62	1	46	54
 en/people/rhygyfarch	4218	31	0	0	7	123	39	1	12	16
 en/people/rhys-ap-maredudd	8230	30	2	0	7	400	16	1	57	44
 en/people/rhys-ap-tewdwr	11326	50	0	0	5	321	82	1	27	49

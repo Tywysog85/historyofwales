@@ -4718,3 +4718,27 @@ DC24H = {'person-harri-tudur.html': 'Ganed Harri Tudur yng Nghastell Penfro yn 1
     'place-garn-turne-and-the-tombs-of-wolfscastle.html': 'Garn Turne ger Cas-blaidd, Sir Benfro: beddrod Neolithig y syrthiodd ei faen capan 80 tunnell wrth ei godi tua 3790–3640 CC, gyda Pharc-y-Llyn a Cholston.'}
 assert all(len(v) <= 65 for v in list(T24H.values()) + list(TC24H.values()))
 T.update(T24H); TC.update(TC24H); D.update(D24H); DC.update(DC24H)
+
+# 24 Dec 2026 late: Ifan's two visited-pages screenshots
+T24I = {'person-rhydderch-hael.html': 'Rhydderch Hael: King of Strathclyde and Victor of Arfderydd',
+    'person-nudd-hael.html': 'Nudd Hael: King of the North, One of the Three Generous Men',
+    'person-cunedda.html': 'Cunedda Wledig: Founder of Gwynedd, From Manaw Gododdin',
+    'person-arthwys-ap-mar.html': 'Arthwys ap Mar: King of the Old North, Forefather of Four Lines',
+    'story-was-iolo-a-forger.html': 'Was Iolo Morganwg a Forger? The Case Against Him and For Him'}
+TC24I = {'person-rhydderch-hael.html': 'Rhydderch Hael: Brenin Ystrad Clud a Buddugwr Arfderydd',
+    'person-nudd-hael.html': 'Nudd Hael: Brenin o’r Gogledd, Un o Dri Hael Ynys Prydain',
+    'person-cunedda.html': 'Cunedda Wledig: Sylfaenydd Gwynedd, o Fanaw Gododdin',
+    'person-arthwys-ap-mar.html': 'Arthwys ap Mar: Brenin yr Hen Ogledd, Cyndad Pedair Llinach',
+    'story-was-iolo-a-forger.html': 'Ai ffugiwr oedd Iolo Morganwg? Yr achos yn ei erbyn ac o’i blaid'}
+D24I = {'person-rhydderch-hael.html': 'Rhydderch the Generous, king of Ystrad Clud on Dumbarton Rock: victor of Arfderydd in 573, Urien’s ally, friend of Columba, patron of Cyndeyrn and one of the Three Generous Men.',
+    'person-nudd-hael.html': 'Nudd son of Senyllt, a sixth-century king of the North and cousin of Rhydderch Hael, who rode to Arfon for Elidir; grandfather of saints, praised by the poets as ‘a second Nudd’.',
+    'person-cunedda.html': 'Cunedda Wledig came south from Manaw Gododdin on the Forth with his sons, drove the Irish out of north-west Wales and founded the royal house of Gwynedd.',
+    'person-arthwys-ap-mar.html': 'A king of the Old North about AD 500, son of Mar son of Ceneu son of Coel Hen, through whom the Bonedd traces Eliffer, Gwenddolau, Clydno Eidyn and Pabo Post Prydain.',
+    'story-was-iolo-a-forger.html': 'Did Iolo Morganwg forge old Welsh texts? The five charges and the evidence, set beside the case for him: the manuscripts he saved, the Gorsedd and his genius.'}
+DC24I = {'person-rhydderch-hael.html': 'Rhydderch Hael, brenin Ystrad Clud ar Graig Dumbarton: buddugwr Arfderydd yn 573, cynghreiriad Urien, cyfaill Columba, noddwr Cyndeyrn ac un o Dri Hael Ynys Prydain.',
+    'person-nudd-hael.html': 'Nudd fab Senyllt, brenin o’r Gogledd yn y chweched ganrif a chefnder Rhydderch Hael, a farchogodd i Arfon dros Elidir; taid i saint, a ganmolwyd gan y beirdd fel ‘ail Nudd’.',
+    'person-cunedda.html': 'Daeth Cunedda Wledig i’r de o Fanaw Gododdin ar y Forth gyda’i feibion, gyrru’r Gwyddyl o ogledd-orllewin Cymru a sefydlu llinach frenhinol Gwynedd.',
+    'person-arthwys-ap-mar.html': 'Brenin yr Hen Ogledd tua 500 OC, mab Mar fab Ceneu fab Coel Hen, a thrwyddo yr olrheinia’r Bonedd Eliffer, Gwenddolau, Clydno Eidyn a Pabo Post Prydain.',
+    'story-was-iolo-a-forger.html': 'A ffugiodd Iolo Morganwg hen destunau Cymraeg? Y pum cyhuddiad a’r dystiolaeth, ochr yn ochr â’r achos drosto: y llawysgrifau a achubodd, yr Orsedd a’i athrylith.'}
+assert all(len(v) <= 65 for v in list(T24I.values()) + list(TC24I.values()))
+T.update(T24I); TC.update(TC24I); D.update(D24I); DC.update(DC24I)

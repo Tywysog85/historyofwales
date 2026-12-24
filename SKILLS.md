@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Bartrum's WCD as one text file** (24 Dec 2026): archive.org serves A Welsh Classical Dictionary as a single ~2.6 MB djvu.txt; download once and `grep '^NAME'` for entries (cite keys can add `#from=` anchors). maryjones.us now shows a bot check and canmore.org.uk is blocked from the cloud.
 - **Reading a long phone screenshot** (24 Dec 2026): a 270×7235 GoatCounter capture is unreadable whole; cut it into 900-px strips with PIL and upscale each 3× (`crop`, `resize(LANCZOS)`), then read the strips one by one.
 - **Check a site search without a build** (24 Dec 2026): serve `_site` on a port, open any page in Playwright, wait for `window.HCsearch`, then `await HCsearch.find('words')` returns the ranked results (`t`, `u`) exactly as the search box shows them.
 - **Monument page age (24 Dec 2026):** a page's age in the breadcrumb comes from the era in its PLACES row (`src/ages12.py` place_era): prehistoric monuments "ancient", early medieval stones and crosses "saints", later crosses "medieval"; "ancient" with no BC year falls into Bronze and Iron Age Britons. The loaders in place_long.py, photos.py and places2.py now read monuments files 01–399.
