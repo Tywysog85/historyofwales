@@ -251,6 +251,8 @@ LONG["stone-circles-of-the-usk-headwaters"] = _page([
 
     ("-> place-cerrig-duon-stone-circle.html | Cerrig Duon Stone Circle",
      "-> place-cerrig-duon-stone-circle.html | Cylch Cerrig Duon"),
+    ("-> place-standing-stones-of-myddfai-dyffryn-cennen-and-caeo.html | The Standing Stones of Myddfai, Dyffryn Cennen and Caeo",
+     "-> place-standing-stones-of-myddfai-dyffryn-cennen-and-caeo.html | Meini Hirion Myddfai, Dyffryn Cennen a Chaeo"),
     ("-> place-ty-illtyd-and-the-circles-of-brycheiniog.html | Ty Illtyd and the Stone Circles of Brycheiniog",
      "-> place-ty-illtyd-and-the-circles-of-brycheiniog.html | Tŷ Illtud a Chylchoedd Cerrig Brycheiniog"),
     ("-> place-maen-llia-standing-stone.html | Maen Llia",

@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-24", "Standing Stones of Cilycwm, Myddfai and Maen Cattwg", "Meini Hirion Cil-y-cwm, Myddfai a Maen Cattwg",
+     "More Monuments of Wales: the standing stones of Cilycwm and the line of cairns and stones across Mynydd Mallaen; the stones of Mynydd Myddfai, Bryngwyn, Ffairfach and Nant Cilgwyn round the middle Tywi; and Maen Cattwg on Gelligaer common, with its forty or so cup marks, and the cup-marked stones of Glamorgan.",
+     "Rhagor o Henebion Cymru: meini hirion Cil-y-cwm a’r llinell o garneddau a meini ar draws Mynydd Mallaen; meini Mynydd Myddfai, Bryngwyn, Ffair-fach a Nant Cilgwyn o gwmpas canol Tywi; a Maen Cattwg ar gomin Gelli-gaer, gyda’i ryw ddeugain nod cwpan, a meini cwpanog Morgannwg.",
+     "place-standing-stones-of-cilycwm-and-mynydd-mallaen.html"),
     ("2026-12-24", "New Page: Jasmine Joyce", "Tudalen Newydd: Jasmine Joyce", "The wing from St Davids who became the first Welsh rugby player at the Olympic Games, the first British rugby player at three Games, and one of Wales’s first full-time professional women players.", "Yr asgellwraig o Dyddewi a ddaeth y chwaraewr rygbi cyntaf o Gymru yn y Gemau Olympaidd, y chwaraewr rygbi cyntaf o Brydain mewn tri Gemau, ac un o chwaraewyr proffesiynol llawn amser cyntaf menywod Cymru.", "person-jasmine-joyce.html"),
     ("2026-12-24", "New Page: George North", "Tudalen Newydd: George North", "The wing from Anglesey who scored two tries on his Wales debut at eighteen, won Grand Slams in 2012 and 2019, scored a famous Lions try in Brisbane and won 121 caps for Wales.", "Yr asgellwr o Ynys Môn a sgoriodd ddau gais yn ei gêm gyntaf i Gymru yn ddeunaw oed, a enillodd Gampau Llawn yn 2012 a 2019, a sgoriodd gais enwog i’r Llewod yn Brisbane ac a enillodd 121 o gapiau i Gymru.", "person-george-north.html"),
     ("2026-12-24", "Stone Circles of the Usk, Ty Illtyd and Six Stones", "Cylchoedd Wysg, Tŷ Illtud a Six Stones",
