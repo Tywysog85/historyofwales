@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Reading a long phone screenshot** (24 Dec 2026): a 270×7235 GoatCounter capture is unreadable whole; cut it into 900-px strips with PIL and upscale each 3× (`crop`, `resize(LANCZOS)`), then read the strips one by one.
 - **Check a site search without a build** (24 Dec 2026): serve `_site` on a port, open any page in Playwright, wait for `window.HCsearch`, then `await HCsearch.find('words')` returns the ranked results (`t`, `u`) exactly as the search box shows them.
 - **Monument page age (24 Dec 2026):** a page's age in the breadcrumb comes from the era in its PLACES row (`src/ages12.py` place_era): prehistoric monuments "ancient", early medieval stones and crosses "saints", later crosses "medieval"; "ancient" with no BC year falls into Bronze and Iron Age Britons. The loaders in place_long.py, photos.py and places2.py now read monuments files 01–399.
 - **Red Book prose pages, full text** (24 Dec 2026): pages with no printed text (red-*) can be grown from the Welsh Prose 1300–1425 transcriptions, `rhyddiaithganoloesol.caerdydd.ac.uk/en/ms-page.php?ms=Jesus111&page=<folio>` (folio, column and hand of every piece in `tei-header.php?ms=Jesus111`), and Rhys and Evans's Red Book texts (1887 Mabinogion, 1890 Bruts, archive.org) marked by column.

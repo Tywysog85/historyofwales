@@ -33,7 +33,7 @@ cy/brenhinoedd/dyfed	6801	48	1	0	8	260	10	1	32	28
 cy/brenhinoedd/efrog	7129	24	0	0	7	329	7	1	39	39
 cy/brenhinoedd/elfed	5659	24	0	0	7	276	8	1	39	29
 cy/brenhinoedd/ergyng	8083	32	0	0	6	394	5	1	46	49
-cy/brenhinoedd/glywysing	4469	39	0	0	6	112	10	1	14	12
+cy/brenhinoedd/glywysing	7578	45	0	0	6	258	12	1	32	28
 cy/brenhinoedd/gododdin	6270	32	0	0	7	217	9	1	26	23
 cy/brenhinoedd/gwent	7788	44	0	0	6	269	13	1	30	32
 cy/brenhinoedd/gwy-a-hafren	8660	44	0	0	6	332	7	1	45	35
@@ -42,7 +42,7 @@ cy/brenhinoedd/meirionnydd	6649	28	0	0	8	302	7	1	43	30
 cy/brenhinoedd/powys	8800	60	0	0	6	322	15	1	27	46
 cy/brenhinoedd/rheged	5674	32	0	0	7	192	13	1	30	18
 cy/brenhinoedd/rhos	6452	26	0	0	8	257	11	1	35	28
-cy/brenhinoedd/ystrad-clud	2823	28	0	0	7	96	10	1	14	10
+cy/brenhinoedd/ystrad-clud	6261	33	0	0	7	235	12	1	33	25
 cy/brwydrau/aber-tywi	4438	22	1	0	3	163	8	1	22	18
 cy/brwydrau/aberafan-castle-stormed	3517	24	2	0	3	129	8	1	23	10
 cy/brwydrau/aberconwy	8161	30	1	0	3	376	11	1	34	55
@@ -3147,7 +3147,7 @@ cy/pobl/neil-kinnock	3965	19	0	0	1	254	16	1	25	36
 cy/pobl/nennius	6844	52	0	0	13	75	104	1	15	5
 cy/pobl/nest	9167	43	0	0	6	318	72	1	30	45
 cy/pobl/neville-southall	3918	21	0	0	1	250	24	1	25	36
-cy/pobl/nicole-cooke	3817	24	0	0	1	244	27	1	25	34
+cy/pobl/nicole-cooke	6793	24	0	0	1	471	27	1	61	53
 cy/pobl/nidan	2847	19	1	0	1	88	10	1	16	8
 cy/pobl/noethon	2926	16	1	0	1	90	14	1	12	10
 cy/pobl/non	4011	25	0	0	5	141	32	1	19	16
@@ -3168,7 +3168,7 @@ cy/pobl/owain-gwynedd	6164	58	1	0	10	12	103	1	2	1
 cy/pobl/owain-lawgoch	7015	43	1	0	9	209	68	1	34	21
 cy/pobl/owain-myfyr	6015	32	1	0	3	229	23	1	23	31
 cy/pobl/owain-tudur	5749	28	1	0	4	216	28	1	19	30
-cy/pobl/pabo-post-prydain	4568	30	0	0	4	118	46	1	13	15
+cy/pobl/pabo-post-prydain	7708	32	0	0	4	286	48	1	28	40
 cy/pobl/padarn	4745	34	0	0	5	142	39	1	17	18
 cy/pobl/padrig-ab-alfryd	3124	17	1	0	1	95	5	1	17	8
 cy/pobl/pantycelyn	7147	39	1	0	4	271	23	1	35	31
@@ -3219,7 +3219,7 @@ cy/pobl/rhodri-ab-owain-gwynedd	9593	24	0	0	8	531	16	1	65	66
 cy/pobl/rhodri-mawr	7994	56	1	0	7	173	87	1	24	18
 cy/pobl/rhodri-morgan	3431	23	1	0	1	155	16	1	19	19
 cy/pobl/rhonabwy	4606	34	0	0	4	119	78	1	17	13
-cy/pobl/rhun-ab-urien	5185	28	0	0	7	171	45	1	23	18
+cy/pobl/rhun-ab-urien	8440	31	0	0	7	317	47	1	40	37
 cy/pobl/rhun-ap-maelgwn	4039	26	0	0	6	138	30	1	14	19
 cy/pobl/rhychwyn	6314	21	1	0	1	280	15	1	38	33
 cy/pobl/rhydderch-ab-ieuan-llwyd	5208	35	0	0	5	131	77	1	12	18
@@ -5058,7 +5058,7 @@ en/kings/dyfed	7398	48	1	0	8	260	10	1	32	28
 en/kings/efrog	7932	24	0	0	7	329	7	1	39	39
 en/kings/elfed	6380	24	0	0	7	276	8	1	39	29
 en/kings/ergyng	8634	32	0	0	6	394	5	1	46	49
-en/kings/glywysing	4919	39	0	0	6	112	10	1	14	12
+en/kings/glywysing	8388	45	0	0	6	258	12	1	32	28
 en/kings/gododdin	6741	32	0	0	7	217	9	1	26	23
 en/kings/gwent	8531	44	0	0	6	269	13	1	30	32
 en/kings/gwy-a-hafren	9509	44	0	0	6	332	7	1	45	35
@@ -5067,7 +5067,7 @@ en/kings/meirionnydd	7181	28	0	0	8	302	7	1	43	30
 en/kings/powys	9695	60	0	0	6	322	15	1	27	46
 en/kings/rheged	6273	32	0	0	7	192	13	1	30	18
 en/kings/rhos	7079	26	0	0	8	257	11	1	35	28
-en/kings/ystrad-clud	3094	28	0	0	7	96	10	1	14	10
+en/kings/ystrad-clud	7081	33	0	0	7	235	12	1	33	25
 en/legends/afanc	6060	23	0	0	1	231	12	1	33	24
 en/legends/arthur	6628	28	0	0	5	237	12	2	31	26
 en/legends/blodeuwedd	5846	26	0	0	5	258	10	2	42	24
@@ -6682,7 +6682,7 @@ en/people/neil-kinnock	4049	19	0	0	1	254	16	1	25	36
 en/people/nennius	7475	52	0	0	13	75	104	1	15	5
 en/people/nest	9893	43	0	0	6	318	72	1	30	45
 en/people/neville-southall	3945	21	0	0	1	250	24	1	25	36
-en/people/nicole-cooke	3822	24	0	0	1	244	27	1	25	34
+en/people/nicole-cooke	6768	24	0	0	1	471	27	1	61	53
 en/people/nidan	3058	19	1	0	1	88	10	1	16	8
 en/people/noethon	3172	16	1	0	1	90	14	1	12	10
 en/people/non	4256	25	0	0	5	141	32	1	19	16
@@ -6703,7 +6703,7 @@ en/people/owain-gwynedd	6516	58	1	0	10	12	103	1	2	1
 en/people/owain-lawgoch	7522	43	1	0	9	209	68	1	34	21
 en/people/owain-myfyr	6439	32	1	0	3	229	23	1	23	31
 en/people/owain-tudur	6121	28	1	0	4	216	28	1	19	30
-en/people/pabo-post-prydain	4906	30	0	0	4	118	46	1	13	15
+en/people/pabo-post-prydain	8250	32	0	0	4	286	48	1	28	40
 en/people/padarn	5026	34	0	0	5	142	39	1	17	18
 en/people/padrig-ab-alfryd	3278	17	1	0	1	95	5	1	17	8
 en/people/pantycelyn	7458	39	1	0	4	271	23	1	35	31
@@ -6754,7 +6754,7 @@ en/people/rhodri-ab-owain-gwynedd	10632	24	0	0	8	531	16	1	65	66
 en/people/rhodri-mawr	8526	56	1	0	7	173	87	1	24	18
 en/people/rhodri-morgan	3535	23	1	0	1	155	16	1	19	19
 en/people/rhonabwy	5001	34	0	0	4	119	78	1	17	13
-en/people/rhun-ab-urien	5536	28	0	0	7	171	45	1	23	18
+en/people/rhun-ab-urien	9094	31	0	0	7	317	47	1	40	37
 en/people/rhun-ap-maelgwn	4396	26	0	0	6	138	30	1	14	19
 en/people/rhychwyn	6699	21	1	0	1	280	15	1	38	33
 en/people/rhydderch-ab-ieuan-llwyd	5610	35	0	0	5	131	77	1	12	18

@@ -11,6 +11,21 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-24", 'Pabo Post Prydain: the Page Has Grown', 'Pabo Post Prydain: Mae’r Dudalen wedi Tyfu',
+     'The page on Pabo Post Prydain has grown: the king of the Old North remembered at Llanbabo in Anglesey, where a fourteenth-century slab shows him crowned, and grandfather of the saints Deiniol, Asa and Tysilio.',
+     'Mae’r dudalen ar Pabo Post Prydain wedi tyfu: brenin yr Hen Ogledd a gofir yn Llanbabo ym Môn, lle mae llechfaen o’r bedwaredd ganrif ar ddeg yn ei ddangos â choron, a thaid y saint Deiniol, Asa a Thysilio.', 'person-pabo-post-prydain.html'),
+    ("2026-12-24", 'Rhun ab Urien: the Page Has Grown', 'Rhun ab Urien: Mae’r Dudalen wedi Tyfu',
+     'The page on Rhun ab Urien has grown: the son of Urien of Rheged who, by the History of the Britons, baptised Edwin, king of Northumbria, at Easter in 627, and spent forty days baptising his people.',
+     'Mae’r dudalen ar Rhun ab Urien wedi tyfu: mab Urien Rheged a fedyddiodd Edwin, brenin Northumbria, adeg y Pasg 627 yn ôl Hanes y Brythoniaid, gan dreulio deugain diwrnod yn bedyddio’i bobl.', 'person-rhun-ab-urien.html'),
+    ("2026-12-24", 'Kings of Alt Clut and Strathclyde: the Page Has Grown', 'Brenhinoedd Alt Clut ac Ystrad Clud: Mae’r Dudalen wedi Tyfu',
+     'The page on the kings of Alt Clut and Strathclyde has grown: the Rock of the Clyde at Dumbarton, Rhydderch Hael, Owain son of Beli, the siege of 870 and Owain Foel at Carham in 1018.',
+     'Mae’r dudalen ar frenhinoedd Alt Clut ac Ystrad Clud wedi tyfu: Craig Clud yn Dumbarton, Rhydderch Hael, Owain fab Beli, gwarchae 870 ac Owain Foel yn Carham yn 1018.', 'kings-ystrad-clud.html'),
+    ("2026-12-24", 'Kings of Glywysing and Morgannwg: the Page Has Grown', 'Brenhinoedd Glywysing a Morgannwg: Mae’r Dudalen wedi Tyfu',
+     'The page on the kings of Glywysing and Morgannwg has grown: Saint Cadog at Llancarfan, Illtud’s school at Llantwit Major, Morgan Mwynfawr, Hywel ap Rhys and King Alfred, and Iestyn ap Gwrgant.',
+     'Mae’r dudalen ar frenhinoedd Glywysing a Morgannwg wedi tyfu: Sant Cadog yn Llancarfan, ysgol Illtud yn Llanilltud Fawr, Morgan Mwynfawr, Hywel ap Rhys a’r Brenin Alffred, ac Iestyn ap Gwrgant.', 'kings-glywysing.html'),
+    ("2026-12-24", 'Nicole Cooke: the Page Has Grown', 'Nicole Cooke: Mae’r Dudalen wedi Tyfu',
+     'The page on Nicole Cooke has grown: the rider from Wick who won Commonwealth gold for Wales in 2002, the women’s Tour de France twice, and Olympic and world titles in the same year, 2008.',
+     'Mae’r dudalen ar Nicole Cooke wedi tyfu: y seiclwraig o Wig a enillodd aur y Gymanwlad dros Gymru yn 2002, Tour de France y merched ddwywaith, a theitlau’r Gemau Olympaidd a’r byd yn yr un flwyddyn, 2008.', 'person-nicole-cooke.html'),
     ("2026-12-24", 'Saint Rhychwyn: the Page Has Grown', 'Sant Rhychwyn: Mae’r Dudalen wedi Tyfu',
      'The page on Saint Rhychwyn has grown: the son of Helig ap Glannog, Llanrhychwyn above Trefriw, called Llywelyn’s Old Church, and its glass of 1533 showing Saint David and Saint Rhychwyn side by side.',
      'Mae’r dudalen ar Sant Rhychwyn wedi tyfu: mab Helig ap Glannog, Llanrhychwyn uwchben Trefriw, a elwir yn Hen Eglwys Llywelyn, a’i gwydr o 1533 yn dangos Dewi Sant a Sant Rhychwyn ochr yn ochr.', 'person-rhychwyn.html'),
