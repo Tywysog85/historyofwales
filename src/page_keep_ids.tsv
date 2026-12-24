@@ -2108,33 +2108,33 @@ cy/pobl/david-brunt	p007e71d3 p0f99a6f0 p31fd62e9 p972446e5 s18fca738 s1c25ecd6 
 cy/pobl/david-davies-llandinam	p14aaf62b s0ba277e1 s26c97e94 s37308a25 s3a955c6b s77334bf6 s80a0b130 s8569d741 se1bb725d
 cy/pobl/david-edward-hughes	p1e3d6b93 pb44d4011 s18e27337 s2b921627 s7502fa89 s9fb80368 sa77a7b2f sa8812fc9 sc31c1003 sc85ee35c scf9b2758 sf7db7c27
 cy/pobl/david-emanuel	p01e058c1 p8f260f9d padb98bcb s0cbcfc2c s14a39b7e s220a77cd s2dbb36fa s39b9aefb s3c5c91b2 s422f97ba s45f9b723 s4d8b3caa s66aedfe8 s7848af6d s7b76a7c4 s7bf534d1 s8062681d sa0ba5c84 sb059f48a sb0dfc066 sb6c23176 sc2bcca4e sd59bfc87 sd65d4bdf se94d8c9c sec2c5680 sede1709a seefaf0f7 sf6ff01d5
-cy/pobl/david-griffiths-missionary	p22c112be s0cc5662f s36eb6ab9 s466cd794 sbdc87a8f sbf40f9ab sf166a571 sfc7969d0
-cy/pobl/david-jones-artist	p65f6033e s167aa459 s6f96b673 s94e275fb sb783ab42 sd67a1457 sf2faba19
-cy/pobl/david-jones-llandovery	p7093faa1 paa9f4edb pacc65183 s1c351552 s1d235898 s21ca1a14 s24afe6c2 s3acf3cb5 s5c030eb9 s6540e987 s872d4ead s8870a891 s941d163c sbf7dee77 sdb055bd3 sfcef2d30 sfda45f78
-cy/pobl/david-jones-madagascar	p9bfe38fe s03d81a2d s0cc5662f s0ff3b39c s9062ad67 sbdc87a8f sbf40f9ab sc307d69f sca991a42 sd2cc8dca sdd30e6e3 sea025262 sfc7969d0
-cy/pobl/david-powel	p2ef83158 s0928a897 s2703be92 s30214e7a s5ccada1e s5d42c46e s660910d7 s668f292a s6d7aa7d3 s86700c99 s92d05ef0 s9aee6e8f sc494a914 se0997f62 sf15dfe11 sf4044526 sf7193f61 sff52b414
-cy/pobl/david-roberts-swimmer	p4999aa00 p7bc7e76d s09e307ef s0ea5c0bc s34ab2563 s445094d9 s455d1b40 s47b31f29 s63f7731a s7ec1210d s84c3139a sa84be385 sc6c57b74 sd27e89c8 se4ab27be sff595513
-cy/pobl/david-thomas-iron	p5200f790 s024eacbe s1db61dd5 s6f68b6fb s8e9684f7 sb5bcb22f sc1643bed sda9d7874
+cy/pobl/david-griffiths-missionary	p22c112be p7b74cb13 pad24ab05 s0cc5662f s1cf7fd2c s2e515b14 s36eb6ab9 s466cd794 s889cd451 sa7d2e46d sb616ff81 sbdc87a8f sbf40f9ab sf166a571 sfc7969d0
+cy/pobl/david-jones-artist	p347606bd p65f6033e pcf3c714e s167aa459 s6f96b673 s864911bf s94e275fb sb04fcfdd sb783ab42 sd67a1457 sf2faba19
+cy/pobl/david-jones-llandovery	p7093faa1 paa9f4edb pacc65183 s1c351552 s1d235898 s21ca1a14 s24afe6c2 s3acf3cb5 s5c030eb9 s6540e987 s83c9d306 s872d4ead s8870a891 s941d163c saa09d812 sbf7dee77 sdb055bd3 sfcef2d30 sfda45f78
+cy/pobl/david-jones-madagascar	p231a1eec p35ebbc1e p9bfe38fe s03d81a2d s0cc5662f s0ff3b39c s46e87329 s9062ad67 sbdc87a8f sbf40f9ab sc307d69f sca991a42 sd2cc8dca sdd30e6e3 sea025262 sfaa161dd sfc7969d0
+cy/pobl/david-powel	p231a1eec p2ef83158 pd8369ed8 s0928a897 s2703be92 s30214e7a s5ccada1e s5d42c46e s660910d7 s668f292a s6d7aa7d3 s86700c99 s92d05ef0 s9aee6e8f sa5299d98 sc494a914 sc747190c se0997f62 sf15dfe11 sf4044526 sf7193f61 sf8e5a5b3 sfaa161dd sff52b414
+cy/pobl/david-roberts-swimmer	p4999aa00 p7bc7e76d pd8b44199 s032831a5 s09e307ef s0ea5c0bc s0ecf5e17 s1c60b106 s34ab2563 s445094d9 s455d1b40 s47b31f29 s4e36d331 s63f7731a s6b2e0b96 s7ec1210d s7f64f96b s84c3139a sa84be385 sc6c57b74 sd27e89c8 sd78ec887 se29a05d0 se4ab27be sff595513
+cy/pobl/david-thomas-iron	p1aeba9e3 p5200f790 pbbda3de6 s024eacbe s0ee29ea7 s1db61dd5 s6f68b6fb s81a4cc9d s8e9684f7 sb5bcb22f sbdbc9e19 sc1643bed sda9d7874 se78f2fff sf9f045ca
 cy/pobl/deifer	p25b3bf4c p2a37d45d p7cd35190 s470dfc83 s5098a8ed s5f13b46d s795a8c5c s7a4e5842 s82211fdd s834427e0 s842ab91d sa9f3383d sab1367d3 sb90b0c4f sc046a736 sdf2f5c84
 cy/pobl/deiniol	p1b89e570 p20d0d08f p52075616 s110e627a s237d99b2 s2af309a2 s3f501ac1 s43a7b78d s54bd7c35 s5bd0c2fb s867f6512 s908df192 saae89839 sb0b98b05 sd98184b4 se20e020d se37b102b se4c31d29 seb2958a5 sfef38566
-cy/pobl/deiniol-the-younger	s0788a7cf s09f59bc8 s1ff64b8f s55707b5f s647e6cbe s6effcc25 s793b8b05 s9d459dd8 sb62201a1 sdd33dc58 sea49b68c
+cy/pobl/deiniol-the-younger	p1b89e570 peba13518 pf33b9c5e s0363a7fa s0788a7cf s09f59bc8 s0b94d90d s125a3428 s1b42dae1 s1e15fa93 s1ff64b8f s2eb5b541 s3770bd3a s45294619 s55707b5f s5dfe84d5 s647e6cbe s6effcc25 s793b8b05 s7c916a1a s93392602 s973686ff s9d459dd8 sa1dead98 sa994192c sab1ca33c sb62201a1 sc4980296 sdd33dc58 se14dc2f0 se4c31d29 sea49b68c sea533a8f sea7a24a3 sfca1ad39
 cy/pobl/dennis-coslett	p51e5209f pdfbf412d s0dd8666d s2bda4590 s2fd01fb6 s428730de s54e9c245 s9f31f268 sa4eecba8
 cy/pobl/derfel	p46cf3760 p985ec71a pbbf56947 s032fa21f s06112a6e s12d90185 s28679411 s4169d78f s92c815d1 s9883641e sa31b2651 sc06817b9 sf5e46b85
 cy/pobl/desmond-llewelyn	p0417ede9 p09a56b8f p28b3c3fc p37fe30e8 s02d48b10 s1244e871 s23467562 s24e1f8f7 s2e359fb3 s43d642a4 s4c57a2d1 s65b990f9 s6a98befd s74b9816c s8d76f399 sfb2fc598
 cy/pobl/dewi-sant	p0f6029f2 p5e84882e s48bf86b8 s529e8b05 sb0736c56 sb42bb481 sccb86be9 sd571bc9d sd8dba8a2 sf67fe342
-cy/pobl/dewi-wyn-o-eifion	p809634ee s0363a7fa s18b51342 s2a264fdb s37b07ba9 s3a22c172 s43d97f93 s4bd13282 s64d1ae53 s7b4059e5 s87b57852 s8e54c47a s970712d3 s9af583c3 sc6c76f66 sc87d441f sd806b863 sdc9ac863 se0f389f7
-cy/pobl/dic-aberdaron	p62e8e7a9 s3153a767 s3f149a3e s8895b36a sb36b1bc9 sb757a3ef sba028475 sbb8cc0b7 sc9636a80
+cy/pobl/dewi-wyn-o-eifion	p05a755ca p809634ee pc8528a38 s010e50a3 s0363a7fa s0b94d90d s18b51342 s29d38a9b s2a264fdb s37b07ba9 s39ecb2f9 s3a22c172 s43d97f93 s4bd13282 s5ca2448d s64d1ae53 s7b4059e5 s87b57852 s8e54c47a s970712d3 s97eb5b66 s9af583c3 sbedf0a5d sc6c76f66 sc87d441f sd806b863 sdc9ac863 se0f389f7
+cy/pobl/dic-aberdaron	p20d0d08f p62e8e7a9 pd8369ed8 pf0dc3f2c s1c166776 s3153a767 s38861b94 s3f149a3e s648dd803 s8895b36a s8c74c68d sb36b1bc9 sb757a3ef sba028475 sbb8cc0b7 sc9636a80
 cy/pobl/dic-penderyn	p102545a2 p45873bb5 p56c12dbc p8f886e4d s04cb5bb8 s13323dcc s1439f925 s20deb85e s49c3441d s4a3699b9 s5e983d02 s72d4e843 s78217a37 s7d8d028e s83e85973 sa674fdf0 sb710746a sbc47cf94 sc153a8df sc6ad3c91 sce6acb76 scffd52c2 sd8ac73bd sdd474116 sf392c02f
-cy/pobl/dingad-ab-brychan	s0740043a s09e7a28e s20150b70 s20c022de s3970c3c8 s71f71d9f sc587003b se4e0df91 sea951003 sf58cf71f
-cy/pobl/doged	s0317f3a9 s18f80cb5 s25213e33 s7f7bfe98 sc21e8356 sf5a655b6
-cy/pobl/dogfael	paf783a5f s0d900b72 s259bf88a s476937f0 s49178950 s7213f6fb s7f4ef4a6 s87fda4d3 s8e8b10e5 s9d011d41 sa795934c sb0c60aac sb6941970 sbedade29 sd37401db
-cy/pobl/dogfan	s63ac309e s8cdc2b76 s8d934785 s9f527035 sa0f1c7c3 sa88acd4a sc5b825b7 sc823543a sdf8fdd65 sef3137a7 sf80662c5 sf8b9bd04 sfd581dfa
-cy/pobl/dona	s0b94d90d s12d2ea6b s25168542 s3770bd3a s4453eef2 s58bb3e1f s6cb45017 s780b676c se0521f76
+cy/pobl/dingad-ab-brychan	p20a4c376 p572fd628 s0740043a s09e7a28e s20150b70 s20c022de s21e14a85 s22efe168 s289b3518 s3336dad6 s37878a60 s3970c3c8 s67251a2a s68e068c5 s71f71d9f s7dcd2357 s83c9d306 sc587003b se4e0df91 sea951003 sf58cf71f
+cy/pobl/doged	p59955a4e p8d74394a pd8369ed8 s0317f3a9 s12d5611d s18f80cb5 s25213e33 s2611918a s328596e3 s3ff99e01 s61752ff4 s6c19814d s7f7bfe98 s82a68b73 sc21e8356 sd760f2aa sf5a655b6
+cy/pobl/dogfael	p4d689efc p65e00119 paf783a5f pb035bd61 s0d900b72 s259bf88a s37a318da s3a6ed29c s476937f0 s49178950 s4d0c16f5 s52d5a2e4 s66f039d1 s6825d724 s69a5d8bf s69b4865b s7213f6fb s7d71469c s7f4ef4a6 s87fda4d3 s8e8b10e5 s9d011d41 sa795934c sae24a769 sb0c60aac sb598bed0 sb6941970 sbedade29 sc123d7d5 sc340a18f sd0c22ba2 sd37401db sdb584c1f sdc6f72ee
+cy/pobl/dogfan	p231a1eec p2a29d98b pe3ff0670 s63ac309e s8cdc2b76 s8d934785 s8fc06093 s956eb46f s9d504e0c s9dd1de5a s9f527035 sa0f1c7c3 sa88acd4a sc5b825b7 sc823543a sdf8fdd65 sdf971c86 sef3137a7 sf80662c5 sf8b9bd04 sfd581dfa
+cy/pobl/dona	p1b89e570 pd5d39d1b s0b94d90d s102ce9bb s12d2ea6b s25168542 s3770bd3a s4453eef2 s51140c9b s58bb3e1f s686de770 s6cb45017 s780b676c s8138a5e9 s90d1075a sab83b03c sb1fa635a sc1343a87 sc753de2b sd5be9be2 se0521f76 sfc9997f1 sfcdf2fa8
 cy/pobl/donald-davies	pa0d346fe s317b7a30 s3ad10f3d s3c783d5b s4246f0a7 s4a657ec8 s53adcf24 s68f2e3d3 s70123253 s7ef2ecbe s9913bcc5 sd595acc9 sded2a6fa
 cy/pobl/donna-lewis	p5f1c314e p92b3e131 pf9b7c849 s196639e3 s4b03790d s4b7f8195 s8bc0771a s92288b6f sbc9590e2 sd595b201 sd64356f8 se1bda616 se2d3e8be se3c67642 sf2f259dc
-cy/pobl/duffy	p08e00747 s04ee713b s187140c5 s4f66e674 s5362bd3c s62e02fac s6440834e s78959b8f s7e8d6825 sd8c8c3eb se20e020d sf468f631 sf522b08d sfbc546f4
-cy/pobl/dunod-fawr	p99f90c00 s0190597a s0f6173ca s15f801d1 s18007e98 s214f78f2 s43a7b78d s54bd7c35 s5bd0c2fb s7b0797a7 s85f15e2c s971e400d s9c134519 sadf4438f scccc0c83 sce960158 sf0399100 sfc3cc22c
-cy/pobl/dunwyd	s3c119028 s3de64955 s585e32e6 s5ff740c7 s62608694 s6f57dd79 s9c7d098c sea6dfef2
+cy/pobl/duffy	p08e00747 p3a42c8f2 p7be9bce5 s04ee713b s187140c5 s4f66e674 s5362bd3c s62e02fac s6440834e s78959b8f s7e8d6825 sd8c8c3eb se20e020d sf468f631 sf522b08d sfbc546f4
+cy/pobl/dunod-fawr	p09d0b4e1 p99f90c00 pd5d39d1b s0190597a s0f6173ca s15f801d1 s18007e98 s214f78f2 s43a7b78d s54bd7c35 s5bd0c2fb s7b0797a7 s85f15e2c s971e400d s9c134519 sadf4438f scccc0c83 sce960158 se20e020d sf0399100 sfc3cc22c
+cy/pobl/dunwyd	pd8b44199 pf591154e s3c119028 s3de64955 s585e32e6 s59699914 s5ff740c7 s62608694 s6f57dd79 s729c3628 s9c7d098c sb63a19f3 sb9358fd2 sea6dfef2 sed64ab90
 cy/pobl/duran-ap-arthur	p00815e0c p57bceafd pf8d6be90 s05cf741f s1c25fe8b s2a552be1 s45f52994 s4c6d4ae2 s5875bb25 s587acb73 s6ff45851 sa0b3a43c sa731e318 saef9a968 sb6b2c18f sb9c41134 sdfc7b8eb sf9567125
 cy/pobl/dwynwen	pdd1aaccf pea929645 s00b8c162 s01cde68d s0de55a11 s123b6257 s2a0193ed s44fd6637 s477057b0 s5f1f46ad s6300e43b s6698274b s69f3aab1 s7133e1f0 s7b3d8f97 s7c84de9b s835a2684 sc4ac2755 sda1ce65d sf666c47f
 cy/pobl/dyfan	p623c5341 s1e9efcc6 s25127387 s25f28752 s2adc8d4a s35e93d39 s4f37e769 s5292bfa0 s5b562d3f s60a477eb s6d2d9533 s704b1649 s798a4c2c s7b713408 s82d70c4d s9882f2df s9f7ff10b sb8538d0d sd84bcc94 sf623b2fa sfb2bd23c
@@ -5115,33 +5115,33 @@ en/people/david-brunt	p007e71d3 p0f99a6f0 p31fd62e9 p972446e5 s18fca738 s1c25ecd
 en/people/david-davies-llandinam	p14aaf62b s0ba277e1 s26c97e94 s37308a25 s3a955c6b s77334bf6 s80a0b130 s8569d741 se1bb725d
 en/people/david-edward-hughes	p1e3d6b93 pb44d4011 s18e27337 s2b921627 s7502fa89 s9fb80368 sa77a7b2f sa8812fc9 sc31c1003 sc85ee35c scf9b2758 sf7db7c27
 en/people/david-emanuel	p01e058c1 p8f260f9d padb98bcb s0cbcfc2c s14a39b7e s220a77cd s2dbb36fa s39b9aefb s3c5c91b2 s422f97ba s45f9b723 s4d8b3caa s66aedfe8 s7848af6d s7b76a7c4 s7bf534d1 s8062681d sa0ba5c84 sb059f48a sb0dfc066 sb6c23176 sc2bcca4e sd59bfc87 sd65d4bdf se94d8c9c sec2c5680 sede1709a seefaf0f7 sf6ff01d5
-en/people/david-griffiths-missionary	p22c112be s0cc5662f s36eb6ab9 s466cd794 sbdc87a8f sbf40f9ab sf166a571 sfc7969d0
-en/people/david-jones-artist	p65f6033e s167aa459 s6f96b673 s94e275fb sb783ab42 sd67a1457 sf2faba19
-en/people/david-jones-llandovery	p7093faa1 paa9f4edb pacc65183 s1c351552 s1d235898 s21ca1a14 s24afe6c2 s3acf3cb5 s5c030eb9 s6540e987 s872d4ead s8870a891 s941d163c sbf7dee77 sdb055bd3 sfcef2d30 sfda45f78
-en/people/david-jones-madagascar	p9bfe38fe s03d81a2d s0cc5662f s0ff3b39c s9062ad67 sbdc87a8f sbf40f9ab sc307d69f sca991a42 sd2cc8dca sdd30e6e3 sea025262 sfc7969d0
-en/people/david-powel	p2ef83158 s0928a897 s2703be92 s30214e7a s5ccada1e s5d42c46e s660910d7 s668f292a s6d7aa7d3 s86700c99 s92d05ef0 s9aee6e8f sc494a914 se0997f62 sf15dfe11 sf4044526 sf7193f61 sff52b414
-en/people/david-roberts-swimmer	p4999aa00 p7bc7e76d s09e307ef s0ea5c0bc s34ab2563 s445094d9 s455d1b40 s47b31f29 s63f7731a s7ec1210d s84c3139a sa84be385 sc6c57b74 sd27e89c8 se4ab27be sff595513
-en/people/david-thomas-iron	p5200f790 s024eacbe s1db61dd5 s6f68b6fb s8e9684f7 sb5bcb22f sc1643bed sda9d7874
+en/people/david-griffiths-missionary	p22c112be p7b74cb13 pad24ab05 s0cc5662f s1cf7fd2c s2e515b14 s36eb6ab9 s466cd794 s889cd451 sa7d2e46d sb616ff81 sbdc87a8f sbf40f9ab sf166a571 sfc7969d0
+en/people/david-jones-artist	p347606bd p65f6033e pcf3c714e s167aa459 s6f96b673 s864911bf s94e275fb sb04fcfdd sb783ab42 sd67a1457 sf2faba19
+en/people/david-jones-llandovery	p7093faa1 paa9f4edb pacc65183 s1c351552 s1d235898 s21ca1a14 s24afe6c2 s3acf3cb5 s5c030eb9 s6540e987 s83c9d306 s872d4ead s8870a891 s941d163c saa09d812 sbf7dee77 sdb055bd3 sfcef2d30 sfda45f78
+en/people/david-jones-madagascar	p231a1eec p35ebbc1e p9bfe38fe s03d81a2d s0cc5662f s0ff3b39c s46e87329 s9062ad67 sbdc87a8f sbf40f9ab sc307d69f sca991a42 sd2cc8dca sdd30e6e3 sea025262 sfaa161dd sfc7969d0
+en/people/david-powel	p231a1eec p2ef83158 pd8369ed8 s0928a897 s2703be92 s30214e7a s5ccada1e s5d42c46e s660910d7 s668f292a s6d7aa7d3 s86700c99 s92d05ef0 s9aee6e8f sa5299d98 sc494a914 sc747190c se0997f62 sf15dfe11 sf4044526 sf7193f61 sf8e5a5b3 sfaa161dd sff52b414
+en/people/david-roberts-swimmer	p4999aa00 p7bc7e76d pd8b44199 s032831a5 s09e307ef s0ea5c0bc s0ecf5e17 s1c60b106 s34ab2563 s445094d9 s455d1b40 s47b31f29 s4e36d331 s63f7731a s6b2e0b96 s7ec1210d s7f64f96b s84c3139a sa84be385 sc6c57b74 sd27e89c8 sd78ec887 se29a05d0 se4ab27be sff595513
+en/people/david-thomas-iron	p1aeba9e3 p5200f790 pbbda3de6 s024eacbe s0ee29ea7 s1db61dd5 s6f68b6fb s81a4cc9d s8e9684f7 sb5bcb22f sbdbc9e19 sc1643bed sda9d7874 se78f2fff sf9f045ca
 en/people/deifer	p25b3bf4c p2a37d45d p7cd35190 s470dfc83 s5098a8ed s5f13b46d s795a8c5c s7a4e5842 s82211fdd s834427e0 s842ab91d sa9f3383d sab1367d3 sb90b0c4f sc046a736 sdf2f5c84
 en/people/deiniol	p1b89e570 p20d0d08f p52075616 s110e627a s237d99b2 s2af309a2 s3f501ac1 s43a7b78d s54bd7c35 s5bd0c2fb s867f6512 s908df192 saae89839 sb0b98b05 sd98184b4 se20e020d se37b102b se4c31d29 seb2958a5 sfef38566
-en/people/deiniol-the-younger	s0788a7cf s09f59bc8 s1ff64b8f s55707b5f s647e6cbe s6effcc25 s793b8b05 s9d459dd8 sb62201a1 sdd33dc58 sea49b68c
+en/people/deiniol-the-younger	p1b89e570 peba13518 pf33b9c5e s0363a7fa s0788a7cf s09f59bc8 s0b94d90d s125a3428 s1b42dae1 s1e15fa93 s1ff64b8f s2eb5b541 s3770bd3a s45294619 s55707b5f s5dfe84d5 s647e6cbe s6effcc25 s793b8b05 s7c916a1a s93392602 s973686ff s9d459dd8 sa1dead98 sa994192c sab1ca33c sb62201a1 sc4980296 sdd33dc58 se14dc2f0 se4c31d29 sea49b68c sea533a8f sea7a24a3 sfca1ad39
 en/people/dennis-coslett	p51e5209f pdfbf412d s0dd8666d s2bda4590 s2fd01fb6 s428730de s54e9c245 s9f31f268 sa4eecba8
 en/people/derfel	p46cf3760 p985ec71a pbbf56947 s032fa21f s06112a6e s12d90185 s28679411 s4169d78f s92c815d1 s9883641e sa31b2651 sc06817b9 sf5e46b85
 en/people/desmond-llewelyn	p0417ede9 p09a56b8f p28b3c3fc p37fe30e8 s02d48b10 s1244e871 s23467562 s24e1f8f7 s2e359fb3 s43d642a4 s4c57a2d1 s65b990f9 s6a98befd s74b9816c s8d76f399 sfb2fc598
 en/people/dewi-sant	p0f6029f2 p5e84882e s48bf86b8 s529e8b05 sb0736c56 sb42bb481 sccb86be9 sd571bc9d sd8dba8a2 sf67fe342
-en/people/dewi-wyn-o-eifion	p809634ee s0363a7fa s18b51342 s2a264fdb s37b07ba9 s3a22c172 s43d97f93 s4bd13282 s64d1ae53 s7b4059e5 s87b57852 s8e54c47a s970712d3 s9af583c3 sc6c76f66 sc87d441f sd806b863 sdc9ac863 se0f389f7
-en/people/dic-aberdaron	p62e8e7a9 s3153a767 s3f149a3e s8895b36a sb36b1bc9 sb757a3ef sba028475 sbb8cc0b7 sc9636a80
+en/people/dewi-wyn-o-eifion	p05a755ca p809634ee pc8528a38 s010e50a3 s0363a7fa s0b94d90d s18b51342 s29d38a9b s2a264fdb s37b07ba9 s39ecb2f9 s3a22c172 s43d97f93 s4bd13282 s5ca2448d s64d1ae53 s7b4059e5 s87b57852 s8e54c47a s970712d3 s97eb5b66 s9af583c3 sbedf0a5d sc6c76f66 sc87d441f sd806b863 sdc9ac863 se0f389f7
+en/people/dic-aberdaron	p20d0d08f p62e8e7a9 pd8369ed8 pf0dc3f2c s1c166776 s3153a767 s38861b94 s3f149a3e s648dd803 s8895b36a s8c74c68d sb36b1bc9 sb757a3ef sba028475 sbb8cc0b7 sc9636a80
 en/people/dic-penderyn	p102545a2 p45873bb5 p56c12dbc p8f886e4d s04cb5bb8 s13323dcc s1439f925 s20deb85e s49c3441d s4a3699b9 s5e983d02 s72d4e843 s78217a37 s7d8d028e s83e85973 sa674fdf0 sb710746a sbc47cf94 sc153a8df sc6ad3c91 sce6acb76 scffd52c2 sd8ac73bd sdd474116 sf392c02f
-en/people/dingad-ab-brychan	s0740043a s09e7a28e s20150b70 s20c022de s3970c3c8 s71f71d9f sc587003b se4e0df91 sea951003 sf58cf71f
-en/people/doged	s0317f3a9 s18f80cb5 s25213e33 s7f7bfe98 sc21e8356 sf5a655b6
-en/people/dogfael	paf783a5f s0d900b72 s259bf88a s476937f0 s49178950 s7213f6fb s7f4ef4a6 s87fda4d3 s8e8b10e5 s9d011d41 sa795934c sb0c60aac sb6941970 sbedade29 sd37401db
-en/people/dogfan	s63ac309e s8cdc2b76 s8d934785 s9f527035 sa0f1c7c3 sa88acd4a sc5b825b7 sc823543a sdf8fdd65 sef3137a7 sf80662c5 sf8b9bd04 sfd581dfa
-en/people/dona	s0b94d90d s12d2ea6b s25168542 s3770bd3a s4453eef2 s58bb3e1f s6cb45017 s780b676c se0521f76
+en/people/dingad-ab-brychan	p20a4c376 p572fd628 s0740043a s09e7a28e s20150b70 s20c022de s21e14a85 s22efe168 s289b3518 s3336dad6 s37878a60 s3970c3c8 s67251a2a s68e068c5 s71f71d9f s7dcd2357 s83c9d306 sc587003b se4e0df91 sea951003 sf58cf71f
+en/people/doged	p59955a4e p8d74394a pd8369ed8 s0317f3a9 s12d5611d s18f80cb5 s25213e33 s2611918a s328596e3 s3ff99e01 s61752ff4 s6c19814d s7f7bfe98 s82a68b73 sc21e8356 sd760f2aa sf5a655b6
+en/people/dogfael	p4d689efc p65e00119 paf783a5f pb035bd61 s0d900b72 s259bf88a s37a318da s3a6ed29c s476937f0 s49178950 s4d0c16f5 s52d5a2e4 s66f039d1 s6825d724 s69a5d8bf s69b4865b s7213f6fb s7d71469c s7f4ef4a6 s87fda4d3 s8e8b10e5 s9d011d41 sa795934c sae24a769 sb0c60aac sb598bed0 sb6941970 sbedade29 sc123d7d5 sc340a18f sd0c22ba2 sd37401db sdb584c1f sdc6f72ee
+en/people/dogfan	p231a1eec p2a29d98b pe3ff0670 s63ac309e s8cdc2b76 s8d934785 s8fc06093 s956eb46f s9d504e0c s9dd1de5a s9f527035 sa0f1c7c3 sa88acd4a sc5b825b7 sc823543a sdf8fdd65 sdf971c86 sef3137a7 sf80662c5 sf8b9bd04 sfd581dfa
+en/people/dona	p1b89e570 pd5d39d1b s0b94d90d s102ce9bb s12d2ea6b s25168542 s3770bd3a s4453eef2 s51140c9b s58bb3e1f s686de770 s6cb45017 s780b676c s8138a5e9 s90d1075a sab83b03c sb1fa635a sc1343a87 sc753de2b sd5be9be2 se0521f76 sfc9997f1 sfcdf2fa8
 en/people/donald-davies	pa0d346fe s317b7a30 s3ad10f3d s3c783d5b s4246f0a7 s4a657ec8 s53adcf24 s68f2e3d3 s70123253 s7ef2ecbe s9913bcc5 sd595acc9 sded2a6fa
 en/people/donna-lewis	p5f1c314e p92b3e131 pf9b7c849 s196639e3 s4b03790d s4b7f8195 s8bc0771a s92288b6f sbc9590e2 sd595b201 sd64356f8 se1bda616 se2d3e8be se3c67642 sf2f259dc
-en/people/duffy	p08e00747 s04ee713b s187140c5 s4f66e674 s5362bd3c s62e02fac s6440834e s78959b8f s7e8d6825 sd8c8c3eb se20e020d sf468f631 sf522b08d sfbc546f4
-en/people/dunod-fawr	p99f90c00 s0190597a s0f6173ca s15f801d1 s18007e98 s214f78f2 s43a7b78d s54bd7c35 s5bd0c2fb s7b0797a7 s85f15e2c s971e400d s9c134519 sadf4438f scccc0c83 sce960158 sf0399100 sfc3cc22c
-en/people/dunwyd	s3c119028 s3de64955 s585e32e6 s5ff740c7 s62608694 s6f57dd79 s9c7d098c sea6dfef2
+en/people/duffy	p08e00747 p3a42c8f2 p7be9bce5 s04ee713b s187140c5 s4f66e674 s5362bd3c s62e02fac s6440834e s78959b8f s7e8d6825 sd8c8c3eb se20e020d sf468f631 sf522b08d sfbc546f4
+en/people/dunod-fawr	p09d0b4e1 p99f90c00 pd5d39d1b s0190597a s0f6173ca s15f801d1 s18007e98 s214f78f2 s43a7b78d s54bd7c35 s5bd0c2fb s7b0797a7 s85f15e2c s971e400d s9c134519 sadf4438f scccc0c83 sce960158 se20e020d sf0399100 sfc3cc22c
+en/people/dunwyd	pd8b44199 pf591154e s3c119028 s3de64955 s585e32e6 s59699914 s5ff740c7 s62608694 s6f57dd79 s729c3628 s9c7d098c sb63a19f3 sb9358fd2 sea6dfef2 sed64ab90
 en/people/duran-ap-arthur	p00815e0c p57bceafd pf8d6be90 s05cf741f s1c25fe8b s2a552be1 s45f52994 s4c6d4ae2 s5875bb25 s587acb73 s6ff45851 sa0b3a43c sa731e318 saef9a968 sb6b2c18f sb9c41134 sdfc7b8eb sf9567125
 en/people/dwynwen	pdd1aaccf pea929645 s00b8c162 s01cde68d s0de55a11 s123b6257 s2a0193ed s44fd6637 s477057b0 s5f1f46ad s6300e43b s6698274b s69f3aab1 s7133e1f0 s7b3d8f97 s7c84de9b s835a2684 sc4ac2755 sda1ce65d sf666c47f
 en/people/dyfan	p623c5341 s1e9efcc6 s25127387 s25f28752 s2adc8d4a s35e93d39 s4f37e769 s5292bfa0 s5b562d3f s60a477eb s6d2d9533 s704b1649 s798a4c2c s7b713408 s82d70c4d s9882f2df s9f7ff10b sb8538d0d sd84bcc94 sf623b2fa sfb2bd23c
