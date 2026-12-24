@@ -1,0 +1,18 @@
+# -*- coding: utf-8 -*-
+"""In Brief boxes for two pages grown to ten minutes on 23 December 2026 (batch sd19b): Dylan Eil Ton and Pwyll
+Pendefig Dyfed."""
+
+BRIEF = {
+    "person-dylan-ail-don.html": dict(
+        en="Dylan Eil Ton, Dylan Son of the Wave, was the first son of Arianrhod daughter of Dôn in the Fourth Branch of the Mabinogi, born at Math’s court at Caer Dathyl in Arfon as his mother stepped over Math’s wand; his brother was Lleu Llaw Gyffes. As soon as he was baptised he made for the sea and swam as well as the best fish, and no wave ever broke beneath him. He died by a blow of his uncle Gofannon the smith, one of the Three Ill-Fated Blows. The Book of Taliesin holds his Death-song, and the Stanzas of the Graves in the Black Book of Carmarthen place his grave at Llanfeuno, which is Clynnog in Arfon. In 1914 the poet Dylan Thomas was named after him.",
+        cy="Dylan Eil Ton oedd mab cyntaf Arianrhod ferch Dôn ym Mhedwaredd Gainc y Mabinogi, a aned yn llys Math yng Nghaer Dathyl yn Arfon wrth i’w fam gamu dros hudlath Math; ei frawd oedd Lleu Llaw Gyffes. Cyn gynted ag y bedyddiwyd ef aeth am y môr a nofio cystal â’r pysgodyn gorau, ac ni thorrodd ton erioed dano. Bu farw drwy ergyd ei ewythr Gofannon y gof, un o’r Tair Anfad Ergyd. Mae Llyfr Taliesin yn cadw ei Farwnad, ac mae Englynion y Beddau yn Llyfr Du Caerfyrddin yn gosod ei fedd yn Llanfeuno, sef Clynnog yn Arfon. Yn 1914 enwyd y bardd Dylan Thomas ar ei ôl.",
+        about=dict(jobTitle=None, events=[("Born at Caer Dathyl, in the Fourth Branch of the Mabinogi", None, "Caer Dathyl"),
+                                          ("The poet Dylan Thomas is named after him", "1914", "Swansea")],
+                   alternateName=["Dylan Eil Ton", "Dylan Son of the Wave", "Dylan ail Don"], homeLocation=["Clynnog"])),
+    "person-pwyll.html": dict(
+        en="Pwyll Pendefig Dyfed, Pwyll Prince of Dyfed, is the hero of the First Branch of the Mabinogi: lord of the seven cantrefs of Dyfed, with his chief court at Arberth, now Narberth. Hunting in Glyn Cuch, he wronged Arawn, king of Annwn, and made it right by ruling Annwn in Arawn’s shape for a year, keeping faith with Arawn’s queen and striking Hafgan a single blow; ever after he was called Pen Annwn. He won Rhiannon daughter of Hefeydd Hen at Gorsedd Arberth, outwitted Gwawl son of Clud with the bag, and stood by her when their lost son was blamed on her. The boy came home from Gwent with Teyrnon and was named Pryderi, who ruled Dyfed after Pwyll. His story survives in the White Book of Rhydderch and the Red Book of Hergest.",
+        cy="Pwyll Pendefig Dyfed yw arwr Cainc Gyntaf y Mabinogi: arglwydd saith cantref Dyfed, a’i brif lys yn Arberth. Wrth hela yng Nglyn Cuch gwnaeth gam ag Arawn, brenin Annwn, a’i unioni drwy lywodraethu Annwn ym mhryd Arawn am flwyddyn, gan gadw ffydd â brenhines Arawn a tharo Hafgan un ergyd; byth wedyn fe’i galwyd yn Ben Annwn. Enillodd Riannon ferch Hefeydd Hen ar Orsedd Arberth, trechu Gwawl fab Clud â’r god, a sefyll gyda hi pan roddwyd y bai arni am golli eu mab. Daeth y bachgen adref o Went gyda Teyrnon a’i enwi’n Bryderi, a lywodraethodd Ddyfed ar ôl Pwyll. Mae ei hanes ar glawr yn Llyfr Gwyn Rhydderch a Llyfr Coch Hergest.",
+        about=dict(jobTitle="Prince of Dyfed", events=[("A year ruling Annwn in Arawn’s shape, in the First Branch of the Mabinogi", None, "Annwn"),
+                                                       ("Wins Rhiannon at Gorsedd Arberth", None, "Narberth")],
+                   alternateName=["Pwyll Pendefig Dyfed", "Pwyll Pen Annwn"], homeLocation=["Narberth"])),
+}

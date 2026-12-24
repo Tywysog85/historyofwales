@@ -152,9 +152,9 @@ FAQ = {
          "Sut daeth y gwrthryfel i ben?",
          "Ym mis Mawrth 1295 arweiniodd Madog lu i Bowys a chwrdd ag iarll Warwick ym Maes Moydog. Dihangodd i fryniau Eryri ac ildio i John de Havering ddiwedd Gorffennaf neu ddechrau Awst 1295. Aed ag ef i Lundain, ac ni wyddys beth fu ei hanes wedyn."),
         ("Why was Beaumaris Castle built?",
-         "After the rising, in 1295, Edward I began Beaumaris in Anglesey, the last of his castles in Wales. Madog’s revolt also held Edward down in Wales through the winter of 1294 and 1295, and the Scots made their treaty with France that October.",
+         "In April 1295, while the rising was still being put down, Edward I began Beaumaris in Anglesey, the last of his castles in Wales. Madog’s revolt also held Edward down in Wales through the winter of 1294 and 1295, and the Scots made their treaty with France that October.",
          "Pam y codwyd Castell Biwmares?",
-         "Wedi’r gwrthryfel, yn 1295, dechreuodd Edward I godi Biwmares ym Môn, yr olaf o’i gestyll yng Nghymru. Cadwodd gwrthryfel Madog Edward yng Nghymru drwy aeaf 1294 a 1295 hefyd, a gwnaeth yr Albanwyr eu cytundeb â Ffrainc y mis Hydref hwnnw."),
+         "Ym mis Ebrill 1295, a’r gwrthryfel heb ei drechu eto, dechreuodd Edward I godi Biwmares ym Môn, yr olaf o’i gestyll yng Nghymru. Cadwodd gwrthryfel Madog Edward yng Nghymru drwy aeaf 1294 a 1295 hefyd, a gwnaeth yr Albanwyr eu cytundeb â Ffrainc y mis Hydref hwnnw."),
     ],
     "event-maredudd-ransoms-his-people.html": [
         ("Who raided Anglesey and carried off its people?",

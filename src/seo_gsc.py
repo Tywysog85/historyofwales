@@ -4566,3 +4566,36 @@ DC24C = {"person-stanley-baker.html": "Syr Stanley Baker o Lynrhedynog: mab y gl
          "person-dafydd-elis-thomas.html": "Yr Aelod Seneddol ieuengaf yn 1974, arweinydd Plaid Cymru, cadeirydd Bwrdd yr Iaith a Llywydd cyntaf y Cynulliad, 1999–2011."}
 assert all(len(v) <= 65 for v in list(T24C.values()) + list(TC24C.values()))
 T.update(T24C); TC.update(TC24C); D.update(D24C); DC.update(DC24C)
+
+# 24 Dec 2026 early, batches 18 and 19 (Ifan's visited pages first)
+T24D = {"battle-inkerman.html": "Battle of Inkerman, 1854: Hugh Rowlands and the First Welsh VC",
+        "event-the-druids-of-mon.html": "The Druids of Anglesey, AD 60: Môn’s Stand Against Rome",
+        "person-dylan-ail-don.html": "Dylan Eil Ton: Son of the Wave, Fourth Branch of the Mabinogi",
+        "person-pwyll.html": "Pwyll, Prince of Dyfed: Head of Annwn in the First Branch",
+        "person-dafydd-nanmor.html": "Dafydd Nanmor: Poet of the Tudors and Master of the Cywydd",
+        "person-dannie-abse.html": "Dannie Abse: Cardiff Poet and Chest Doctor, 1923–2014",
+        "person-david-brunt.html": "Sir David Brunt: Staylittle’s Father of Meteorology",
+        "person-david-emanuel.html": "David Emanuel: Bridgend Designer of Diana’s Wedding Dress, 1981"}
+TC24D = {"battle-inkerman.html": "Brwydr Inkerman, 1854: Croes Victoria gyntaf Cymru",
+         "person-dylan-ail-don.html": "Dylan Eil Ton: mab y Don ym Mhedwaredd Gainc y Mabinogi",
+         "person-pwyll.html": "Pwyll Pendefig Dyfed: Pen Annwn yng Nghainc Gyntaf y Mabinogi",
+         "person-dafydd-nanmor.html": "Dafydd Nanmor: bardd y Tuduriaid a meistr y cywydd",
+         "person-dafydd-wigley.html": "Dafydd Wigley: AS Caernarfon, Plaid Cymru a Deddf Personau Anabl",
+         "person-dai-rees.html": "Dai Rees: y capten o Gymro a enillodd Gwpan Ryder 1957",
+         "person-dannie-abse.html": "Dannie Abse: bardd o Gaerdydd a meddyg y frest, 1923–2014",
+         "person-david-brunt.html": "Syr David Brunt: Tad Meteoroleg o Benffordd-las",
+         "person-david-emanuel.html": "David Emanuel: Cynllunydd Ffrog Briodas Diana o Ben-y-bont"}
+D24D = {"battle-inkerman.html": "Inkerman, 5 November 1854: the 41st Welch Regiment in the fog above Sevastopol, and Hugh Rowlands of Llanrug, the first Welshman to win the Victoria Cross.",
+        "event-the-druids-of-mon.html": "In AD 60 the Druids of Anglesey stood on the Menai shore against Rome’s legions. The story from Tacitus, Caesar and the Llyn Cerrig Bach hoard.",
+        "person-dafydd-nanmor.html": "Dafydd Nanmor (c. 1420–1490), poet from Nanmor near Beddgelert: Gwen o’r Ddôl, the feasts of Y Tywyn by the Teifi, the Tudors and the Book of Aneirin.",
+        "person-dannie-abse.html": "Dannie Abse of Cardiff, chest doctor in London for over thirty years and one of Wales’s best-loved poets, author of The Presence, Wales Book of the Year 2008.",
+        "person-david-brunt.html": "Sir David Brunt (1886–1965) of Staylittle, the farm worker’s son who became Britain’s first professor of meteorology; the Brunt Ice Shelf bears his name.",
+        "person-david-emanuel.html": "David Emanuel, the Bridgend-born designer who with Elizabeth Emanuel made Lady Diana Spencer’s 1981 wedding dress: the dress, couture and his 2026 MBE."}
+DC24D = {"battle-inkerman.html": "Inkerman, 5 Tachwedd 1854: y 41ain Gatrawd Gymreig yn y niwl uwchben Sevastopol, a Hugh Rowlands o Lanrug, y Cymro cyntaf i ennill Croes Victoria.",
+         "event-the-druids-of-mon.html": "Yn 60 OC safodd Derwyddon Môn ar lan y Fenai yn erbyn llengoedd Rhufain. Yr hanes o Tacitus, Cesar a chelc Llyn Cerrig Bach.",
+         "person-dafydd-nanmor.html": "Dafydd Nanmor (tua 1420–1490), bardd o Nanmor ger Beddgelert: Gwen o’r Ddôl, gwleddoedd y Tywyn ar lan Teifi, y Tuduriaid a Llyfr Aneirin.",
+         "person-dannie-abse.html": "Dannie Abse o Gaerdydd, meddyg y frest yn Llundain am dros ddeng mlynedd ar hugain ac un o feirdd mwyaf annwyl Cymru, awdur The Presence, Llyfr y Flwyddyn Cymru 2008.",
+         "person-david-brunt.html": "Syr David Brunt (1886–1965) o Benffordd-las, mab gwas fferm a ddaeth yn athro meteoroleg cyntaf Prydain; enwyd Sgafell Iâ Brunt ar ei ôl.",
+         "person-david-emanuel.html": "David Emanuel o Ben-y-bont ar Ogwr, a gynlluniodd gydag Elizabeth Emanuel ffrog briodas y Fonesig Diana Spencer yn 1981: y ffrog, couture a’i MBE."}
+assert all(len(v) <= 65 for v in list(T24D.values()) + list(TC24D.values()))
+T.update(T24D); TC.update(TC24D); D.update(D24D); DC.update(DC24D)

@@ -167,6 +167,11 @@ def grow(short):
     LONG["mary-dillwyn"]["figs"] = dict(LONG["mary-dillwyn"].get("figs") or {}, **_w16b.FIGS)
     import woven_sd17a as _w17a  # Stanley Baker picture in the text, batch 17a
     LONG["stanley-baker"]["figs"] = dict(LONG["stanley-baker"].get("figs") or {}, **_w17a.FIGS)
+    import woven_sd19b as _w19b  # Pwyll picture in the text, batch 19b
+    LONG["pwyll"]["figs"] = dict(LONG["pwyll"].get("figs") or {}, **_w19b.FIGS)
+    import woven_sd18c as _w18c  # Brunt and Emanuel pictures in the text, batch 18c
+    for _k in ("david-brunt", "david-emanuel"):
+        LONG[_k]["figs"] = dict(LONG[_k].get("figs") or {}, **_w18c.FIGS)
     import person_pics_sport as _pps  # pictures through the sports people's stories (Ifan, 14 Dec 2026)
     _pps.place(LONG)
     import person_pics_n01 as _pp1  # pictures in the text, night 1 (15 Dec 2026): 40 more people
