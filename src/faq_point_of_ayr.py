@@ -11,7 +11,7 @@ FAQ = {
          "Pwy oedd ceidwad goleudy’r Parlwr Du?",
          "Samuel Brooks a gadwodd y goleuni o 1825 hyd 1856, gan fyw gyda’i wraig Emma mewn bwthyn ceidwad yn y twyni. Ym mis Mawrth 1849 bedyddiwyd Elias Morris o Abergele yn y môr wrth y goleudy a chysgodd yn nhŷ’r teulu Brooks. Yn 1856 ymfudodd Samuel ac Emma i Utah; bu farw Emma cyn croesi’r gwastadeddau, a bu farw Samuel yn Salt Lake City ar 5 Hydref 1856."),
         ("Who were the Mostyns of Talacre?",
-         "The Roman Catholic branch of the Mostyn family, descended from Peter, son of Richard ap Hywel of Mostyn, who presided at the first eisteddfod of Caerwys in 1523. A house stood at Talacre by 1634, and Sir Edward Mostyn was made a baronet in 1670. Their family stood close to Holywell, on a chain of Catholic safe houses, and the present house was built for Sir Edward Mostyn in 1824–9.",
+         "The Roman Catholic branch of the Mostyn family, descended from Peter, son of Richard ap Hywel of Mostyn, who presided at the first eisteddfod of Caerwys in 1523. A house stood at Talacre by 1634, and Sir Edward Mostyn was made a baronet in 1670. Their home stood close to Holywell, on a chain of Catholic safe houses, and the present house was built for Sir Edward Mostyn in 1824–9.",
          "Pwy oedd Mostyniaid Talacre?",
          "Cangen Gatholig teulu Mostyn, yn disgyn o Peter, mab Richard ap Hywel o Fostyn, a lywyddodd eisteddfod gyntaf Caerwys yn 1523. Roedd tŷ yn Nhalacre erbyn 1634, a gwnaed Syr Edward Mostyn yn farwnig yn 1670. Safai eu cartref yn agos at Dreffynnon, ar gadwyn o dai diogel Catholig, a chodwyd y plasty presennol i Syr Edward Mostyn yn 1824–9."),
         ("When did Talacre become an abbey?",
