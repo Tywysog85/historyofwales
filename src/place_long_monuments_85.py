@@ -318,6 +318,8 @@ LONG["maen-serth-and-the-stone-rows-of-rhayader"] = _page([
 
     ("-> town-rhayader.html | Rhayader",
      "-> town-rhayader.html | Rhaeadr Gwy"),
+    ("-> place-standing-stones-of-llanwrthwl-llanelwedd-and-aberedw.html | The Standing Stones of Llanwrthwl, Llanelwedd and Aberedw",
+     "-> place-standing-stones-of-llanwrthwl-llanelwedd-and-aberedw.html | Meini Hirion Llanwrthwl, Llanelwedd ac Aberedw"),
     ("-> place-rhayader-castle.html | Rhayader Castle",
      "-> place-rhayader-castle.html | Castell Rhaeadr Gwy"),
     ("-> place-cantref-elfael.html | The Cantref of Elfael",
