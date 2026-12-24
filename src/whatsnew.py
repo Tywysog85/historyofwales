@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-24", "The Fish Stone, the Battle Stone and the Stones of the Usk", "Y Fish Stone, Maen Battle a Meini Wysg",
+     "More Monuments of Wales: the Fish Stone at Penmyarth, 4.5 metres tall beside the Usk, with Llwyn-y-fedwen, Cwrt y Gollen and the other stones of Crickhowell and Cwmdu; Carreg Waun Llech, the Pant Serthfa row, Gileston and the Peterstone at Llangynidr, Talybont and Llanhamlach; and the Battle stone on its mound, Maen Richard on Mynydd Epynt and the two stones of Mynydd Illtud by Brecon.",
+     "Rhagor o Henebion Cymru: y Fish Stone ym Mhenmyarth, 4.5 metr o uchder ger afon Wysg, gyda Llwyn-y-fedwen, Cwrt y Gollen a meini eraill Crucywel a Chwm-du; Carreg Waun Llech, rhes Pant Serthfa, Gileston a’r Peterstone yn Llangynidr, Tal-y-bont a Llanhamlach; a maen Battle ar ei dwmpath, Maen Richard ar Fynydd Epynt a dau faen Mynydd Illtud ger Aberhonddu.",
+     "place-fish-stone-and-the-standing-stones-of-crickhowell.html"),
     ("2026-12-24", "Llandeilo: the Page Has Grown", "Llandeilo: Mae’r Dudalen wedi Tyfu",
      "The page on Llandeilo has grown into a full story with new photos: Teilo’s church and Gospels, Dinefwr court of the south, the battle of 1282 and the great bridge over the Tywi.",
      "Mae’r dudalen am Landeilo wedi tyfu’n stori lawn gyda lluniau newydd: eglwys ac Efengylau Teilo, Dinefwr llys y de, brwydr 1282 a’r bont fawr dros Dywi.",

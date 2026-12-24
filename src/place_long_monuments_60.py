@@ -193,6 +193,8 @@ LONG["ty-illtyd-and-the-circles-of-brycheiniog"] = _page([
      "Gwyddai Lewis yr un enw. Fe’i gelwir fel arfer gan ysgrifenwyr yn Dŷ Illtud, neu gell Sant Illtud, ysgrifennodd, a chymerodd y croesau a’r llythrennau ar y meini yn nodau pererinion ac ymwelwyr, wedi’u gadael yn gofeb iddynt eu hunain. Felly cofiwyd y bryn i’r dwyrain o Aberhonddu fel tŷ’r sant ers dyddiau Gerallt, ac mae’r croesau bach ar feini’r siambr yn rhan o’r hanes hir hwnnw. Adroddir hanes llawn y sant, y gell a’r dynion a ddaeth i ddarllen y croesau yn fy erthygl hir ar Dŷ Illtud.[[cite:" + _LH + "," + _GER + "]]"),
     ("-> story-ty-illtud.html | Tŷ Illtud: The Saint’s House on the Hill",
      "-> story-ty-illtud.html | Tŷ Illtud: Tŷ’r Sant ar y Bryn"),
+    ("-> place-battle-stone-maen-richard-and-the-stones-of-brecon.html | The Battle Stone, Maen Richard and the Stones of Brecon",
+     "-> place-battle-stone-maen-richard-and-the-stones-of-brecon.html | Maen Battle, Maen Richard a Meini Aberhonddu"),
     ("-> place-stone-circles-of-the-usk-headwaters.html | The Stone Circles of the Usk Headwaters",
      "-> place-stone-circles-of-the-usk-headwaters.html | Cylchoedd Cerrig Blaenau Wysg a’r Mynydd Du"),
 
