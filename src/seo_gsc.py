@@ -4547,6 +4547,13 @@ DC24B = {"battle-gwerthrynion-castle-taken.html": "Ym mis Gorffennaf 1202 gorfod
 assert all(len(v) <= 65 for v in list(T24B.values()) + list(TC24B.values()))
 T.update(T24B); TC.update(TC24B); D.update(D24B); DC.update(DC24B)
 
+# Gwenllian ferch Rhys, wife of Ednyfed Fychan (new page, 23 December 2026; src/people2gr.py)
+TGR = {"person-gwenllian-ferch-rhys.html": "Gwenllian ferch Rhys: Ednyfed Fychan’s Wife, Tudor Foremother"}
+TCGR = {"person-gwenllian-ferch-rhys.html": "Gwenllian ferch Rhys: gwraig Ednyfed Fychan, hynafiad y Tuduriaid"}
+DGR = {"person-gwenllian-ferch-rhys.html": "Gwenllian verch Rhys (died 1236), daughter of the Lord Rhys, married Ednyfed Fychan. Her parents, her children, the Farewell song and the Tudor line."}
+DCGR = {"person-gwenllian-ferch-rhys.html": "Gwenllian ferch Rhys (bu farw 1236), merch yr Arglwydd Rhys a gwraig Ednyfed Fychan: ei rhieni, ei phlant, cân y Ffarwel a llinach y Tuduriaid."}
+assert all(len(v) <= 65 for v in list(TGR.values()) + list(TCGR.values()))
+T.update(TGR); TC.update(TCGR); D.update(DGR); DC.update(DCGR)
 # 24 Dec 2026 early, searched-pages batch 17 (old texts are never "tales")
 T24C = {"person-stanley-baker.html": "Sir Stanley Baker: Ferndale Miner’s Son Who Made Zulu, 1964",
         "person-cynon-ap-clydno.html": "Cynon Son of Clydno: Hero of Y Gododdin and Owain’s Fountain",

@@ -338,6 +338,8 @@ LONG["standing-stones-of-hayscastle-and-wolfscastle"] = _page([
      "-> place-dyffryn-circle-and-the-stones-of-puncheston.html | Cylch Cerrig Dyffryn a Meini Cas-mael"),
     ("-> place-cantref-pebidiog.html | The Cantref of Pebidiog",
      "-> place-cantref-pebidiog.html | Cantref Pebidiog"),
+    ("-> place-inscribed-stones-of-sealyham-and-llangwarren.html | The Inscribed Stones of Sealyham, Llangwarren and Mathry",
+     "-> place-inscribed-stones-of-sealyham-and-llangwarren.html | Meini Arysgrifedig Sealyham, Llangwarren a Mathri"),
     ("-> town-haverfordwest.html | Haverfordwest",
      "-> town-haverfordwest.html | Hwlffordd"),
     ("-> town-fishguard.html | Fishguard",

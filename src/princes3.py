@@ -101,7 +101,8 @@ LONG["gwenllian-ferch-llywelyn"] = (
   "-> person-llywelyn-ap-gruffudd.html | Llywelyn ap Gruffudd, her father",
   "-> person-eleanor-de-montfort.html | Eleanor de Montfort, her mother",
   "-> person-dafydd-ap-gruffudd.html | Dafydd ap Gruffudd, her uncle",
-  "-> person-owain-lawgoch.html | Owain Lawgoch, heir of her family"],
+  "-> person-owain-lawgoch.html | Owain Lawgoch, heir of her family",
+  "-> person-gwenllian-ferch-rhys.html | Gwenllian ferch Rhys, mother of her father’s steward Goronwy"],
  ["Gwenllian ferch Llywelyn oedd unig blentyn Llywelyn ap Gruffudd, Tywysog Cymru olaf o’n gwaed ein hunain, ac Eleanor de Montfort, Tywysoges Cymru ac Arglwyddes Eryri. Fe’i ganed yn dywysoges Cymru ym mis Mehefin 1282, yng nghanol y rhyfel olaf dros ryddid Cymru. O fewn blwyddyn roedd ei mam yn farw, ei thad wedi syrthio yng Nghilmeri a’i hewythr Dafydd wedi’i ddal. Cariwyd hi allan o Gymru’n faban a’i chadw am weddill ei hoes mewn priordy ymhlith corsydd swydd Lincoln, fel na allai’r un fyddin Gymreig fyth ymgasglu dan ei henw. Bu fyw yno am bum deg pedair blynedd. Am ganrifoedd bu bron yn angof, a heddiw mae Cymru’n ei chofio eto fel Gwenllian, ei thywysoges goll.",
   "|| Ganed | Mehefin 1282, yn llys brenhinol Abergwyngregyn",
   "|| Tad | Llywelyn ap Gruffudd, Tywysog Cymru",
@@ -157,7 +158,8 @@ LONG["gwenllian-ferch-llywelyn"] = (
   "-> person-llywelyn-ap-gruffudd.html | Llywelyn ap Gruffudd, ei thad",
   "-> person-eleanor-de-montfort.html | Eleanor de Montfort, ei mam",
   "-> person-dafydd-ap-gruffudd.html | Dafydd ap Gruffudd, ei hewythr",
-  "-> person-owain-lawgoch.html | Owain Lawgoch, etifedd ei theulu"],
+  "-> person-owain-lawgoch.html | Owain Lawgoch, etifedd ei theulu",
+  "-> person-gwenllian-ferch-rhys.html | Gwenllian ferch Rhys, mam Goronwy, distain ei thad"],
 )
 
 LONG["owain-lawgoch"] = (

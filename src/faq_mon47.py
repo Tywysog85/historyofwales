@@ -1,0 +1,31 @@
+"""Questions People Ask for the monuments page, batch 24, part 47 (23 Dec 2026): the long barrows of Pipton, Ffostyll,
+Little Lodge and Pen-y-Wyrlod, Llanigon, from the page's own text (src/place_long_monuments_47.py)."""
+
+FAQ = {
+    "place-long-barrows-of-gwernyfed-and-llanigon.html": [
+        ("Where are these long barrows?",
+         "Between Talgarth, Glasbury and Hay-on-Wye in Brycheiniog (Powys), at the northern foot of the Black Mountains. Ffostyll lies at the head of a valley running down to the Afon Llynfi; Pipton is on the hill between the Llynfi and the Wye, 1.9 miles north-west of Ffostyll; Little Lodge is 2.0 miles north of Ffostyll; and Pen-y-Wyrlod is on the common above Llanigon, 1.5 miles south of Hay Castle.",
+         "Ble mae’r hirgrugiau hyn?",
+         "Rhwng Talgarth, y Clas-ar-Wy a’r Gelli Gandryll ym Mrycheiniog (Powys), wrth droed gogleddol y Mynyddoedd Duon. Mae Ffostyll ym mhen uchaf cwm sy’n rhedeg i lawr at Afon Llynfi; mae Pipton ar y bryn rhwng Llynfi a Gwy, 1.9 milltir i’r gogledd-orllewin o Ffostyll; mae Little Lodge 2.0 filltir i’r gogledd o Ffostyll; ac mae Pen-y-wyrlod ar y comin uwchben Llanigon, 1.5 milltir i’r de o Gastell y Gelli."),
+        ("Is Pen-y-Wyrlod at Llanigon the same as Penywyrlod near Talgarth?",
+         "No. They are two places, 6.9 miles apart. The great Penywyrlod long cairn near Talgarth (BR175) was found in 1972 and is told on the Long Barrows of Talgarth page. Pen-y-Wyrlod in Llanigon parish (BR012) is a small barrow near Hay that was dug in 1920 and 1921.",
+         "Ai’r un lle yw Pen-y-wyrlod yn Llanigon a Phen-y-wyrlod ger Talgarth?",
+         "Nage. Dau le ydynt, 6.9 milltir oddi wrth ei gilydd. Darganfuwyd carnedd hir fawr Pen-y-wyrlod ger Talgarth (BR175) yn 1972, ac adroddir ei hanes ar dudalen Hirgrugiau Talgarth. Hirgrug bach ger y Gelli yw Pen-y-wyrlod ym mhlwyf Llanigon (BR012), a gloddiwyd yn 1920 a 1921."),
+        ("What did Carnhuanawc write about Ffostyll?",
+         "In his Hanes Cymru of 1842, written in Cymraeg, Thomas Price (Carnhuanawc) called the mounds on the farm he spelt Ffos-y-tyll, in Llanelieu parish, the most notable graves he had seen in Wales. The greatest was 45 yards long, and one stone cist, lately broken up for its slabs, had been 10 feet long, 5 wide and 8 deep.",
+         "Beth a ysgrifennodd Carnhuanawc am Ffostyll?",
+         "Yn ei Hanes Cymru yn 1842 galwodd Thomas Price (Carnhuanawc) y twmpathau ar y fferm a sillafodd yn Ffos-y-tyll, ym mhlwyf Llanelieu, y beddrodau mwyaf nodedig a welsai yng Nghymru. Roedd y mwyaf yn 45 llath o hyd, ac roedd un gistfaen, a dorrwyd yn ddiweddar er mwyn ei llechau, wedi bod yn 10 troedfedd o hyd, 5 o led ac 8 o ddyfnder."),
+        ("What was found inside the Ffostyll barrows?",
+         "C. E. Vulliamy found the remains of not fewer than nine people, of both sexes and various ages, in the southern chamber in 1921, with burnt animal bones and three pieces of flint. Cadw records that the northern barrow’s east chamber held six or seven people, two of them children, with bones of horse, dog, ox and pig, flints and pottery.",
+         "Beth a gafwyd y tu mewn i hirgrugiau Ffostyll?",
+         "Cafodd C. E. Vulliamy weddillion dim llai na naw o bobl, o’r ddau ryw ac o bob oed, yn y siambr ddeheuol yn 1921, gydag esgyrn anifeiliaid llosg a thri darn o fflint. Mae Cadw yn cofnodi bod siambr ddwyreiniol yr hirgrug gogleddol yn dal chwech neu saith o bobl, dau ohonynt yn blant, gydag esgyrn ceffyl, ci, ych a mochyn, fflintiau a chrochenwaith."),
+        ("What kind of tomb is Pipton?",
+         "H. N. Savory excavated it in 1950 and found a well-preserved, laterally chambered Cotswold-Severn tomb: wedge-shaped, with horns at its north end enclosing a forecourt and a false portal, and two chambers inside the cairn, one reached by a passage from the west side. The closed cist chamber held the remains of five people.",
+         "Pa fath o feddrod yw Pipton?",
+         "Cloddiodd H. N. Savory ef yn 1950 a chael beddrod Cotswold-Hafren wedi’i gadw’n dda â siambrau yn ei ochrau: ar ffurf lletem, â chyrn yn ei ben gogleddol yn amgáu blaengwrt a phorth ffug, a dwy siambr o fewn y garnedd, un a gyrhaeddid ar hyd cyntedd o’r ochr orllewinol. Roedd y siambr gist gaeedig yn dal gweddillion pump o bobl."),
+        ("Why was a Roman-period coin found at Pen-y-Wyrlod?",
+         "A coin of Crispus, of AD 317–326, lay about a foot and a half below the surface in the main chamber, near the spot where A. F. Gwynne of Glasbury found dozens of small blue glass beads. The beads were judged not earlier than the second century AD. They show that the chamber was opened again long after its builders’ time.",
+         "Pam y cafwyd darn arian o’r cyfnod Rhufeinig ym Mhen-y-wyrlod?",
+         "Gorweddai darn arian o gyfnod Crispus, o 317–326 OC, tua troedfedd a hanner dan yr wyneb yn y brif siambr, ger y fan lle cafodd A. F. Gwynne o’r Clas-ar-Wy ddwsinau o leiniau gwydr bach glas. Barnwyd nad oedd y gleiniau yn gynharach na’r ail ganrif OC. Maent yn dangos bod y siambr wedi’i hagor eto ymhell ar ôl oes ei hadeiladwyr."),
+    ],
+}

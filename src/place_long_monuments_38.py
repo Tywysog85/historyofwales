@@ -42,6 +42,11 @@ the town; Sandy Haven stone to Mabesgate 1.4 mi WSW; Sandy Haven stone to Milfor
 House rules (EDITORIAL.md): Britons and Cymry; Cymraeg and the Cymry on English pages; miles, metres and feet only for
 sizes; the site speaks as "I" and never says how "I" feels; no opening times or prices. New sources have the prefix
 m38-. No Wikipedia.
+Growth, 23 Dec 2026 (batch 25): a section on Higgons Well (PE430, 51.79700, -4.95741), from Cadw’s record, the 1925
+Inventory, p. 403, no. 1135A and fig. 330 (OCR also reads 11854 and 380/880; the figure caption and list order give
+330 and 1135A), and Lewis (1834), vol. 2, ‘Uzmaston’; new keys m38g-. Distances: 0.6 mi ESE of Haverfordwest centre,
+4.1 mi E of Hang Stone Davey. The Inventory gives the Uzmaston church as St David’s and Lewis as St Ismael’s: neither
+is used. Uzmaston is in Dungleddy, not Rhos (Lewis), so the well is told as across the Western Cleddau from Rhos.
 Each page is written as (English, Cymraeg) pairs, so the two languages always pair up line by line.
 """
 from person_long_common import src
@@ -91,6 +96,9 @@ _FPE = "m38-fenton-perrot"
 _LIS = "m38-lewis-ishmaels"
 _LWW = "m38-lewis-walton"
 _GRH = "m38-gpc-rhos"
+_HW = "m38g-cadw-higgonswell"
+_IHG = "m38g-inv-higgonswell"
+_LUZ = "m38g-lewis-uzmaston"
 # reused keys
 _GER = "rh-gerald-harold"
 _ASC = "b3d-asc-1063"
@@ -248,6 +256,24 @@ CITES[_GRH] = src(
     "rhos, enw benywaidd, lluosog rhosydd, mewn enwau lleoedd (cymharer y Gernyweg Rose, Roose, Rouse): ehangder o dir agored (uchel) heb ei drin sydd yn aml yn gorsiog ac yn orchuddiedig â grug; rhostir; gwastadedd. William Salesbury, 1547: ‘Ros ne rosfa A hethe’; John Davies, 1632: ‘Rhôs, Planities irrigua’.",
     url=_GPCU + "90050", lang="cy")
 
+CITES[_HW] = src(
+    "Cadw: PE430", "Cadw: PE430", "Higgons Well, Uzmaston, Boulston and Slebech, scheduled monument PE430", *_CADW,
+    "Cadw’s description: a holy well, a site of religious significance and of great repute in the medieval period. A rectangular vaulted building of millstone grit, 3 m long, 2.5 m wide and 2 m high to the top of the vault, covers the well, a rectangular pool fed by a stream from the east; the water leaves by an arched entrance on the west side. Against the east gable are the ruined north and east walls of what was probably a small chapel.",
+    "Disgrifiad Cadw: ffynnon sanctaidd, safle o arwyddocâd crefyddol ac o fri mawr yn yr Oesoedd Canol. Mae adeilad petryal â chromen, o grut melinfaen, 3 m o hyd, 2.5 m o led a 2 m o uchder i ben y gromen, yn gorchuddio’r ffynnon, pwll petryal a fwydir gan nant o’r dwyrain; mae’r dŵr yn gadael trwy fynedfa fwaog ar yr ochr orllewinol. Yn erbyn y talcen dwyreiniol mae muriau gogleddol a dwyreiniol adfeiliedig yr hyn a oedd, yn ôl pob tebyg, yn gapel bach.",
+    url=_AM + "129961-higgons-well-uzmaston-boulston-and-slebech")
+CITES[_IHG] = src(
+    "RCAHMW Inventory, Pembroke, 1925, no. 1135A", "Rhestr CBHC, Penfro, 1925, rhif 1135A",
+    _INV + "p. 403, no. 1135A, ‘Higgon’s Well’, parish of Uzmaston, with fig. 330, i and ii", *_INVBY,
+    "Division V (Miscellaneous—Wells). ‘Higgon’s Well (6 in. Ord. Surv. sheet, Pem. 27 N.E.; lat. 51° 47′ 47″). A farm, a short mile to the south-east of the town of Haverfordwest, where formerly stood a well and well-chapel of great repute and popularity in medieval times, but of which few memories now continue. Fortunately Charles Norris, of Tenby, made two charming sketches of the interior of the well-chapel and of the outlet for the escaping water which we are glad to reproduce.’ Fig. 330: ‘UZMASTON. Higgon’s Well, Haverfordwest (No. 1135a). i. Exterior, showing outlet. ii. Interior of well-chamber.’",
+    "Adran V (Amrywiol—Ffynhonnau). ‘Higgon’s Well (6 in. Ord. Surv. sheet, Pem. 27 N.E.; lat. 51° 47′ 47″). A farm, a short mile to the south-east of the town of Haverfordwest, where formerly stood a well and well-chapel of great repute and popularity in medieval times, but of which few memories now continue. Fortunately Charles Norris, of Tenby, made two charming sketches of the interior of the well-chapel and of the outlet for the escaping water which we are glad to reproduce.’ Ffig. 330: ‘UZMASTON. Higgon’s Well, Haverfordwest (No. 1135a). i. Exterior, showing outlet. ii. Interior of well-chamber.’",
+    url=_IA + "bwb_KV-186-425")
+CITES[_LUZ] = src(
+    "Lewis, 1834: Uzmaston", "Lewis, 1834: Uzmaston",
+    "Samuel Lewis, A Topographical Dictionary of Wales, vol. 2 (London, 1834), ‘Uzmaston’", *_LEW,
+    "‘a parish in the hundred of Dungleddy, county of Pembroke, South Wales’, ‘containing 525 inhabitants. This parish, commonly called “Ismiston,” is situated on the Western Cleddy river, and comprises a moderate extent of enclosed and cultivated land’; ‘the inhabitants are chiefly employed in agriculture.’",
+    "‘a parish in the hundred of Dungleddy, county of Pembroke, South Wales’, ‘containing 525 inhabitants. This parish, commonly called “Ismiston,” is situated on the Western Cleddy river, and comprises a moderate extent of enclosed and cultivated land’; ‘the inhabitants are chiefly employed in agriculture.’",
+    url=_IA + "topographicaldic12lewi")
+
 
 # ---------- page 1: the Devil's Quoits of Stackpole ----------
 LONG["devils-quoits-of-stackpole"] = _page([
@@ -388,6 +414,8 @@ LONG["devils-quoits-of-stackpole"] = _page([
      "-> person-gerallt-gymro.html | Gerallt Gymro"),
     ("-> person-teilo.html | Saint Teilo",
      "-> person-teilo.html | Sant Teilo"),
+    ("-> place-penally-cross-knightston-and-llan.html | The Penally Cross, the Knightston Stone and Llan",
+     "-> place-penally-cross-knightston-and-llan.html | Croes Penalun, Maen Knightston a Llan"),
     ("-> town-pembroke.html | The Town of Pembroke",
      "-> town-pembroke.html | Tref Penfro"),
 ])
@@ -395,22 +423,22 @@ LONG["devils-quoits-of-stackpole"] = _page([
 
 # ---------- page 2: the Harold Stone and the standing stones of Rhos ----------
 LONG["harold-stone-and-the-stones-of-rhos"] = _page([
-    ("Rhos is the old cantref of Dyfed between the Western Cleddau and St Brides Bay, running south to the northern shore of Milford Haven. Five of its prehistoric and early stones are protected by law: the Harold Stone above Broad Haven, the pair of stones near Upper Lodge, the cross-carved Hang Stone Davey near Lamber, and two great standing stones in the parish of St Ishmael’s, south of Mabesgate and near Sandy Haven." + _c(_P2, _LWW, _LIS),
-     "Rhos yw hen gantref Dyfed rhwng Cleddau Wen a Bae Sain Ffraid, yn ymestyn i’r de at lan ogleddol Aberdaugleddau. Mae pump o’i meini cynhanesyddol a chynnar wedi’u gwarchod gan y gyfraith: Maen Harold uwchben Aberllydan, y pâr o feini ger Upper Lodge, Hang Stone Davey a’i groes gerfiedig ger Lamber, a dau faen hir mawr ym mhlwyf Llanisan-yn-Rhos, i’r de o Mabesgate a ger Sandy Haven." + _c(_P2, _LWW, _LIS)),
+    ("Rhos is the old cantref of Dyfed between the Western Cleddau and St Brides Bay, running south to the northern shore of Milford Haven. Five of its prehistoric and early stones are protected by law: the Harold Stone above Broad Haven, the pair of stones near Upper Lodge, the cross-carved Hang Stone Davey near Lamber, and two great standing stones in the parish of St Ishmael’s, south of Mabesgate and near Sandy Haven. Just across the Western Cleddau, beside Haverfordwest, a sixth protected site keeps a later story: Higgon’s Well, a holy well of great repute in the Middle Ages." + _c(_P2, _LWW, _LIS, _HW),
+     "Rhos yw hen gantref Dyfed rhwng Cleddau Wen a Bae Sain Ffraid, yn ymestyn i’r de at lan ogleddol Aberdaugleddau. Mae pump o’i meini cynhanesyddol a chynnar wedi’u gwarchod gan y gyfraith: Maen Harold uwchben Aberllydan, y pâr o feini ger Upper Lodge, Hang Stone Davey a’i groes gerfiedig ger Lamber, a dau faen hir mawr ym mhlwyf Llanisan-yn-Rhos, i’r de o Mabesgate a ger Sandy Haven. Yr ochr draw i Gleddau Wen, ger Hwlffordd, mae chweched safle gwarchodedig yn cadw stori ddiweddarach: Higgon’s Well, ffynnon sanctaidd o fri mawr yn yr Oesoedd Canol." + _c(_P2, _LWW, _LIS, _HW)),
     ("Cadw dates the standing stones as probably Bronze Age, about 2300–800 BC, and the cross on the Hang Stone as probably medieval. The Harold Stone carries the name of the English earl who made war on Gruffudd ap Llywelyn in 1063; the stone is far older than its name." + _c(_P2, _ASC),
      "Mae Cadw yn dyddio’r meini hirion i’r Oes Efydd yn ôl pob tebyg, tua 2300–800 CC, a’r groes ar yr Hang Stone i’r Oesoedd Canol yn ôl pob tebyg. Mae Maen Harold yn dwyn enw’r iarll Seisnig a ryfelodd yn erbyn Gruffudd ap Llywelyn yn 1063; mae’r maen yn llawer hŷn na’i enw." + _c(_P2, _ASC)),
-    ("|| Kind | Bronze Age standing stones (four sites, one a pair) and a cross-carved stone" + _c(_P2),
-     "|| Math | Meini hirion o’r Oes Efydd (pedwar safle, un yn bâr) a maen â chroes wedi’i cherfio arno" + _c(_P2)),
-    ("|| Monuments | Harold Stone, The Havens (PE362); Standing Stones near Upper Lodge (PE134); Hang Stone Davey near Lamber Smithy (PE078); Standing Stone 290 m South of Mabesgate (PE113); Standing Stone NNW of Sandy Haven House (PE358)" + _c(_P2),
-     "|| Henebion | Maen Harold, The Havens (PE362); Meini Hirion ger Upper Lodge (PE134); Hang Stone Davey ger Gefail Lamber (PE078); Maen Hir 290 m i’r De o Mabesgate (PE113); Maen Hir i’r Gogledd-gogledd-orllewin o Sandy Haven House (PE358)" + _c(_P2)),
-    ("|| Where | The Havens (Broad Haven and Lamber) and St Ishmael’s, in Rhos, west Pembrokeshire" + _c(_P2),
-     "|| Ble | The Havens (Aberllydan a Lamber) a Llanisan-yn-Rhos, yn Rhos, gorllewin Sir Benfro" + _c(_P2)),
-    ("|| Date | Standing stones probably Bronze Age, about 2300–800 BC; the cross probably medieval (Cadw)" + _c(_P2),
-     "|| Dyddiad | Meini hirion o’r Oes Efydd yn ôl pob tebyg, tua 2300–800 CC; y groes o’r Oesoedd Canol yn ôl pob tebyg (Cadw)" + _c(_P2)),
+    ("|| Kind | Bronze Age standing stones (four sites, one a pair) and a cross-carved stone; a medieval holy well, Higgon’s Well" + _c(_P2, _HW),
+     "|| Math | Meini hirion o’r Oes Efydd (pedwar safle, un yn bâr) a maen â chroes wedi’i cherfio arno; ffynnon sanctaidd ganoloesol, Higgon’s Well" + _c(_P2, _HW)),
+    ("|| Monuments | Harold Stone, The Havens (PE362); Standing Stones near Upper Lodge (PE134); Hang Stone Davey near Lamber Smithy (PE078); Standing Stone 290 m South of Mabesgate (PE113); Standing Stone NNW of Sandy Haven House (PE358); Higgons Well, Uzmaston, Boulston and Slebech (PE430)" + _c(_P2, _HW),
+     "|| Henebion | Maen Harold, The Havens (PE362); Meini Hirion ger Upper Lodge (PE134); Hang Stone Davey ger Gefail Lamber (PE078); Maen Hir 290 m i’r De o Mabesgate (PE113); Maen Hir i’r Gogledd-gogledd-orllewin o Sandy Haven House (PE358); Higgons Well, Uzmaston, Boulston a Slebets (PE430)" + _c(_P2, _HW)),
+    ("|| Where | The Havens (Broad Haven and Lamber) and St Ishmael’s, in Rhos, west Pembrokeshire; Higgon’s Well in Uzmaston, by Haverfordwest, across the Western Cleddau" + _c(_P2, _HW, _LUZ),
+     "|| Ble | The Havens (Aberllydan a Lamber) a Llanisan-yn-Rhos, yn Rhos, gorllewin Sir Benfro; Higgon’s Well yn Uzmaston, ger Hwlffordd, yr ochr draw i Gleddau Wen" + _c(_P2, _HW, _LUZ)),
+    ("|| Date | Standing stones probably Bronze Age, about 2300–800 BC; the cross probably medieval (Cadw); Higgon’s Well of great repute in the medieval period (Cadw)" + _c(_P2, _HW),
+     "|| Dyddiad | Meini hirion o’r Oes Efydd yn ôl pob tebyg, tua 2300–800 CC; y groes o’r Oesoedd Canol yn ôl pob tebyg (Cadw); Higgon’s Well o fri mawr yn yr Oesoedd Canol (Cadw)" + _c(_P2, _HW)),
     ("|| Tallest | Mabesgate, 3 m high, 2.3 m wide and 2 m deep, of hard red sandstone (Cadw)" + _c(_MB),
      "|| Talaf | Mabesgate, 3 m o uchder, 2.3 m o led a 2 m o ddyfnder, o dywodfaen coch caled (Cadw)" + _c(_MB)),
-    ("|| Other names | Haroldston Maenhir (the Harold Stone, 1925); Long Stone (Sandy Haven House and Mabes gate Farm, 1925)" + _c(_IHW, _IIS),
-     "|| Enwau eraill | Haroldston Maenhir (Maen Harold, 1925); Long Stone (Sandy Haven House a Fferm Mabes gate, 1925)" + _c(_IHW, _IIS)),
+    ("|| Other names | Haroldston Maenhir (the Harold Stone, 1925); Long Stone (Sandy Haven House and Mabes gate Farm, 1925); Higgon’s Well (1925; Cadw: Higgons Well)" + _c(_IHW, _IIS, _IHG),
+     "|| Enwau eraill | Haroldston Maenhir (Maen Harold, 1925); Long Stone (Sandy Haven House a Fferm Mabes gate, 1925); Higgon’s Well (1925; Cadw: Higgons Well)" + _c(_IHW, _IIS, _IHG)),
 
     ("## Where Is Rhos?",
      "## Ble Mae Rhos?"),
@@ -477,8 +505,23 @@ LONG["harold-stone-and-the-stones-of-rhos"] = _page([
     ("Near Lamber Smithy, in the hedge bank on the south side of the road, stands a stone of another kind. Cadw records a boulder 1 m high, 0.6 m wide and 0.2 m deep, upright but sloping back towards the hedge, with a cross incised on its back, the north face. Cadw dates the carving as probably medieval." + _c(_HD),
      "Ger Gefail Lamber, yn y clawdd ar ochr ddeheuol y ffordd, saif maen o fath arall. Mae Cadw yn cofnodi clogfaen 1 m o uchder, 0.6 m o led a 0.2 m o ddyfnder, yn unionsyth ond yn gogwyddo’n ôl tua’r clawdd, â chroes wedi’i thorri ar ei gefn, yr wyneb gogleddol. Mae Cadw yn dyddio’r cerfio i’r Oesoedd Canol yn ôl pob tebyg." + _c(_HD)),
     ("!! mon-hang-stone-davey", "!! mon-hang-stone-davey"),
-    ("It is the one Christian monument on this page, cut on a stone many centuries after the standing stones were raised. The name Hang Stone Davey is recorded by Cadw; none of the sources read for this page tells its story, and none is made up here." + _c(_HD, _P2),
-     "Hon yw’r unig heneb Gristnogol ar y dudalen hon, wedi’i thorri ar faen ganrifoedd lawer wedi codi’r meini hirion. Cadw sy’n cofnodi’r enw Hang Stone Davey; nid yw’r un o’r ffynonellau a ddarllenwyd ar gyfer y dudalen hon yn adrodd ei stori, ac ni ddyfeisir un yma." + _c(_HD, _P2)),
+    ("It is the one Christian monument of Rhos on this page, cut on a stone many centuries after the standing stones were raised. The name Hang Stone Davey is recorded by Cadw; none of the sources read for this page tells its story, and none is made up here." + _c(_HD, _P2),
+     "Hon yw’r unig heneb Gristnogol yn Rhos ar y dudalen hon, wedi’i thorri ar faen ganrifoedd lawer wedi codi’r meini hirion. Cadw sy’n cofnodi’r enw Hang Stone Davey; nid yw’r un o’r ffynonellau a ddarllenwyd ar gyfer y dudalen hon yn adrodd ei stori, ac ni ddyfeisir un yma." + _c(_HD, _P2)),
+
+    ("## Higgon’s Well by Haverfordwest",
+     "## Higgon’s Well ger Hwlffordd"),
+    ("From Hang Stone Davey the land runs east to the Western Cleddau and the town of Haverfordwest. Just across the river, 0.6 miles east-south-east of the centre of the town and 4.1 miles east of Hang Stone Davey, is a monument of another kind: Higgons Well, as Cadw spells it, a holy well protected by law as a scheduled monument. Cadw records it as a site of religious significance and of great repute in the medieval period." + _c(_HW, _HD),
+     "O Hang Stone Davey mae’r tir yn rhedeg tua’r dwyrain at Gleddau Wen a thref Hwlffordd. Yr ochr draw i’r afon, 0.6 milltir i’r dwyrain-de-ddwyrain o ganol y dref a 4.1 milltir i’r dwyrain o Hang Stone Davey, mae heneb o fath arall: Higgons Well, fel y’i sillefir gan Cadw, ffynnon sanctaidd a warchodir gan y gyfraith fel heneb gofrestredig. Mae Cadw yn ei chofnodi fel safle o arwyddocâd crefyddol ac o fri mawr yn yr Oesoedd Canol." + _c(_HW, _HD)),
+    ("The well stands in the parish of Uzmaston, which lies outside Rhos. Samuel Lewis set it in 1834 ‘in the hundred of Dungleddy’, and wrote: ‘This parish, commonly called “Ismiston,” is situated on the Western Cleddy river, and comprises a moderate extent of enclosed and cultivated land’." + _c(_LUZ, _IHG),
+     "Saif y ffynnon ym mhlwyf Uzmaston, sydd y tu allan i Rhos. Fe’i gosododd Samuel Lewis yn 1834 ‘in the hundred of Dungleddy’, sef cantref Daugleddau, ac ysgrifennodd: ‘This parish, commonly called “Ismiston,” is situated on the Western Cleddy river, and comprises a moderate extent of enclosed and cultivated land’." + _c(_LUZ, _IHG)),
+    ("A rectangular vaulted building of millstone grit covers the well. Cadw records it as 3 metres long, 2.5 metres wide and 2 metres high to the top of the vault. Inside is a rectangular pool, fed by a stream from the east, and the water leaves by an arched entrance on the west side. Against the east gable stand the ruined north and east walls of what was probably a small chapel." + _c(_HW),
+     "Mae adeilad petryal â chromen, o grut melinfaen, yn gorchuddio’r ffynnon. Mae Cadw yn ei gofnodi’n 3 metr o hyd, 2.5 metr o led a 2 fetr o uchder i ben y gromen. Y tu mewn mae pwll petryal, a fwydir gan nant o’r dwyrain, ac mae’r dŵr yn gadael trwy fynedfa fwaog ar yr ochr orllewinol. Yn erbyn y talcen dwyreiniol saif muriau gogleddol a dwyreiniol adfeiliedig yr hyn a oedd, yn ôl pob tebyg, yn gapel bach." + _c(_HW)),
+    ("The Royal Commission listed it in 1925 as Higgon’s Well, among the wells of Pembrokeshire: ‘A farm, a short mile to the south-east of the town of Haverfordwest, where formerly stood a well and well-chapel of great repute and popularity in medieval times, but of which few memories now continue.’" + _c(_IHG),
+     "Rhestrodd y Comisiwn Brenhinol hi yn 1925 fel Higgon’s Well, ymysg ffynhonnau Sir Benfro: ‘A farm, a short mile to the south-east of the town of Haverfordwest, where formerly stood a well and well-chapel of great repute and popularity in medieval times, but of which few memories now continue.’" + _c(_IHG)),
+    ("In place of a long description, the Commission printed two drawings. ‘Fortunately Charles Norris, of Tenby, made two charming sketches of the interior of the well-chapel and of the outlet for the escaping water which we are glad to reproduce.’ They appear as its figure 330: the exterior, showing the outlet, and the interior of the well-chamber. Norris’s two subjects are the two parts that Cadw’s record describes: the vaulted house over the pool, and the opening on the west where the water leaves." + _c(_IHG, _HW),
+     "Yn lle disgrifiad hir, argraffodd y Comisiwn ddau lun. ‘Fortunately Charles Norris, of Tenby, made two charming sketches of the interior of the well-chapel and of the outlet for the escaping water which we are glad to reproduce.’ Ymddangosant fel ei ffigur 330: y tu allan, yn dangos yr allfa, a thu mewn siambr y ffynnon. Dau bwnc Norris yw’r ddwy ran y mae cofnod Cadw yn eu disgrifio: y tŷ â chromen dros y pwll, a’r agoriad ar y gorllewin lle mae’r dŵr yn gadael." + _c(_IHG, _HW)),
+    ("Higgon’s Well belongs to the same Christian centuries as the cross on Hang Stone Davey. The standing stones of Rhos were raised in the Bronze Age; in the Middle Ages the well and its chapel by Haverfordwest won great repute, and the vaulted house of millstone grit still covers the pool." + _c(_HD, _P2, _HW, _IHG),
+     "Mae Higgon’s Well yn perthyn i’r un canrifoedd Cristnogol â’r groes ar Hang Stone Davey. Codwyd meini hirion Rhos yn yr Oes Efydd; yn yr Oesoedd Canol enillodd y ffynnon a’i chapel ger Hwlffordd fri mawr, ac mae’r tŷ â chromen o grut melinfaen yn dal i orchuddio’r pwll." + _c(_HD, _P2, _HW, _IHG)),
 
     ("## The Long Stones of St Ishmael’s",
      "## Meini Hirion Llanisan-yn-Rhos"),
@@ -507,8 +550,8 @@ LONG["harold-stone-and-the-stones-of-rhos"] = _page([
 
     ("## Five Stones Across Rhos",
      "## Pum Maen ar Draws Rhos"),
-    ("From Broad Haven to Sandy Haven, five scheduled sites mark the land of Rhos: the Harold Stone on the west side of Haroldston Hill, cleaned of its lichen by Fenton, as he told in 1811; the pair near Upper Lodge, where a circle of boulders went into garden walls; the cross-cut boulder of Hang Stone Davey by Lamber; the great red sandstone block south of Mabesgate; and the Long Stone above Sandy Haven." + _c(_P2, _FHW, _IHW),
-     "O Aberllydan i Sandy Haven, mae pum safle cofrestredig yn nodi gwlad Rhos: Maen Harold ar ochr orllewinol Bryn Haroldston, a lanhawyd o’i gen gan Fenton, fel yr adroddodd yn 1811; y pâr ger Upper Lodge, lle aeth cylch o glogfeini yn waliau gardd; clogfaen croesog Hang Stone Davey ger Lamber; y bloc mawr o dywodfaen coch i’r de o Mabesgate; a’r Maen Hir uwchben Sandy Haven." + _c(_P2, _FHW, _IHW)),
+    ("From Broad Haven to Sandy Haven, five scheduled sites mark the land of Rhos: the Harold Stone on the west side of Haroldston Hill, cleaned of its lichen by Fenton, as he told in 1811; the pair near Upper Lodge, where a circle of boulders went into garden walls; the cross-cut boulder of Hang Stone Davey by Lamber; the great red sandstone block south of Mabesgate; and the Long Stone above Sandy Haven. Just beyond Rhos, across the Western Cleddau, Higgon’s Well keeps the later story of the medieval centuries under its vault of millstone grit." + _c(_P2, _FHW, _IHW, _HW),
+     "O Aberllydan i Sandy Haven, mae pum safle cofrestredig yn nodi gwlad Rhos: Maen Harold ar ochr orllewinol Bryn Haroldston, a lanhawyd o’i gen gan Fenton, fel yr adroddodd yn 1811; y pâr ger Upper Lodge, lle aeth cylch o glogfeini yn waliau gardd; clogfaen croesog Hang Stone Davey ger Lamber; y bloc mawr o dywodfaen coch i’r de o Mabesgate; a’r Maen Hir uwchben Sandy Haven. Ychydig y tu hwnt i Rhos, yr ochr draw i Gleddau Wen, mae Higgon’s Well yn cadw stori ddiweddarach yr Oesoedd Canol dan ei chromen o grut melinfaen." + _c(_P2, _FHW, _IHW, _HW)),
     ("The Harold of the name sailed round Wales in 1063 against Gruffudd ap Llywelyn, ‘king over all the Welsh nation’, and the name of Harold stood at Villa Haroldi by the sea by 1373. The stones are older by eighteen centuries and more. They were raised by the Britons of the Bronze Age, and they still stand in the fields and hedges of Rhos, on the land between St Brides Bay and Milford Haven." + _c(_ASC, _IHW, _P2),
      "Hwyliodd yr Harold yn yr enw o amgylch Cymru yn 1063 yn erbyn Gruffudd ap Llywelyn, ‘brenin dros holl genedl y Cymry’, ac roedd enw Harold yn Villa Haroldi ger y môr erbyn 1373. Mae’r meini’n hŷn o ddeunaw canrif a mwy. Brythoniaid yr Oes Efydd a’u cododd, ac maent yn dal i sefyll yng nghaeau a chloddiau Rhos, ar y tir rhwng Bae Sain Ffraid ac Aberdaugleddau." + _c(_ASC, _IHW, _P2)),
 
@@ -542,8 +585,8 @@ PLACES = [
      "Tri maen hir o’r Oes Efydd yn Ystagbwll yn ne Sir Benfro, meini Sampson Cross, Fferm Ystagbwll a Chwningar Ystagbwll, a elwir gyda’i gilydd yn Goetanau’r Diafol."),
     ("harold-stone-and-the-stones-of-rhos", "The Harold Stone and the Standing Stones of Rhos", "Maen Harold a Meini Hirion Rhos", "ancient", 51.79011, -5.10214,
      "Bronze Age", "stone", "",
-     "The Harold Stone above Broad Haven, the Upper Lodge pair, the cross-carved Hang Stone Davey near Lamber and the great standing stones of Mabesgate and Sandy Haven in St Ishmael’s, in Rhos, west Pembrokeshire.",
-     "Maen Harold uwchben Aberllydan, pâr Upper Lodge, Hang Stone Davey a’i groes gerfiedig ger Lamber a meini hirion mawr Mabesgate a Sandy Haven yn Llanisan-yn-Rhos, yn Rhos, gorllewin Sir Benfro."),
+     "The Harold Stone above Broad Haven, the Upper Lodge pair, the cross-carved Hang Stone Davey near Lamber and the great standing stones of Mabesgate and Sandy Haven in St Ishmael’s, in Rhos, west Pembrokeshire, with the medieval holy well of Higgon’s Well by Haverfordwest.",
+     "Maen Harold uwchben Aberllydan, pâr Upper Lodge, Hang Stone Davey a’i groes gerfiedig ger Lamber a meini hirion mawr Mabesgate a Sandy Haven yn Llanisan-yn-Rhos, yn Rhos, gorllewin Sir Benfro, gyda ffynnon sanctaidd ganoloesol Higgon’s Well ger Hwlffordd."),
 ]
 
 PHOTOS = {
