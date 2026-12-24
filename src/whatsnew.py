@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-24", "Standing Stones of Llangyndeyrn, St Clears and Llandrindod", "Meini Hirion Llangyndeyrn, Sanclêr a Llandrindod",
+     "More Monuments of Wales: the standing stones of the Gwendraeth Fach, from Pen Celli and the Clos-teg pair to Gwempa and Pen-lan-uchaf above Kidwelly; the Meini Llwydion of Llangynog with the stones of St Clears and Laugharne; and the stones and stone rows of the Radnorshire hills, from Broomy Hill above Llandrindod Wells to Bryn y Maen, Bryntwppa and the Begwns.",
+     "Rhagor o Henebion Cymru: meini hirion y Wendraeth Fach, o Ben Celli a phâr Clos-teg i Wempa a Phen-lan-uchaf uwchben Cydweli; Meini Llwydion Llangynog gyda meini Sanclêr a Thalacharn; a meini a rhesi meini bryniau Maesyfed, o Broomy Hill uwchben Llandrindod i Fryn y Maen, Bryntwppa a’r Begwns.",
+     "place-standing-stones-of-llangyndeyrn-and-kidwelly.html"),
     ("2026-12-24", "Carreg Bica, Buwch a’r Llo and the Stones of Llanbedr", "Carreg Bica, Buwch a’r Llo a Meini Llanbedr",
      "More Monuments of Wales: Carreg Bica, the 4.3-metre stone on Mynydd Drumau, with the standing stones of Briton Ferry, Cilybebyll and Margam; Buwch a’r Llo, the cow and calf stones in the hills east of Aberystwyth, with Garn Lwyd, Garrig Hir and Garrig yr Wyn; and the tall stones of Llanbedr, Hengaeau and the old way of Fonlief Hir above Harlech.",
      "Rhagor o Henebion Cymru: Carreg Bica, y maen 4.3 metr ar Fynydd Drumau, gyda meini hirion Llansawel, Cilybebyll a Margam; Buwch a’r Llo, meini’r fuwch a’r llo yn y bryniau i’r dwyrain o Aberystwyth, gyda Garn Lwyd, Garrig Hir a Garrig yr Wyn; a meini tal Llanbedr, Hengaeau a hen ffordd Fonlief Hir uwchben Harlech.",

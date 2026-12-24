@@ -412,6 +412,8 @@ LONG["stones-of-mynydd-llangyndeyrn"] = _page([
      "O’r mynydd i’r caeau uwchben Cydweli, mae’r meini hyn yn adrodd stori hir mewn un cornel bach o Gymru. Cododd y ffermwyr cyntaf ddwy siambr ochr yn ochr dan graig Mynydd Llangyndeyrn, ac yn Oes yr Efydd codwyd maen tal yn y tir islaw, ger Halfway House. Rhoddodd y Cymry a ddaeth ar eu hôl enwau ar y beddau sy’n eu cysylltu â meini mawr Cymru gyfan: Bwrdd Arthur, a Gwâl y Filiast. Rhoddodd Sant Cyndeyrn ei enw i’r plwyf, rhoddodd hen blasty Llechdwnni ei enw i’r meini islaw iddo, ac mae’r gyfraith heddiw yn gwarchod pob maen. Mae Bwrdd Arthur yn dal i sefyll ar ei fryn uwchben y Wendraeth, fel y gwnaeth ers miloedd o flynyddoedd.[[cite:" + _ALL3 + ",m08-lbs-cyndeyrn,m08-jones-llechdwnny]]"),
     ("-> place-morfa-bychan-burial-chambers.html | The Morfa Bychan Burial Chambers, Pendine",
      "-> place-morfa-bychan-burial-chambers.html | Siambrau Claddu Morfa Bychan, Pentywyn"),
+    ("-> place-standing-stones-of-llangyndeyrn-and-kidwelly.html | The Standing Stones of Llangyndeyrn and Kidwelly",
+     "-> place-standing-stones-of-llangyndeyrn-and-kidwelly.html | Meini Hirion Llangyndeyrn a Chydweli"),
     ("-> place-gwal-y-filiast-llanglydwen.html | Gwal y Filiast, Dolwilym",
      "-> place-gwal-y-filiast-llanglydwen.html | Gwâl y Filiast, Dolwilym"),
     ("-> place-twlc-y-filiast-llangynog.html | Twlc y Filiast, Llangynog",

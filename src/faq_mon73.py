@@ -1,0 +1,31 @@
+"""Questions People Ask for the monuments page, batch 33, part 73 (24 Dec 2026): the standing stones of Llandrindod,
+Glascwm and Radnor Forest, from the page's own text (src/place_long_monuments_73.py)."""
+
+FAQ = {
+    "place-standing-stones-of-llandrindod-glascwm-and-radnor-forest.html": [
+        ("Where are the Broomy Hill standing stones?",
+         "South-east of Llandrindod Wells. Two stand in the community of Llandrindod Wells, 0.2 miles apart, and the third, 0.3 miles south-south-west of the pin stone, is in the community of Disserth and Trecoed. Cefnllys Castle is 1.5 miles to the north-east and the Gelli Hill stone circle 1.6 miles to the east-south-east.",
+         "Ble mae meini hirion Broomy Hill?",
+         "I’r de-ddwyrain o Landrindod. Saif dau yng nghymuned Llandrindod, 0.2 milltir oddi wrth ei gilydd, ac mae’r trydydd, 0.3 milltir i’r de-de-orllewin o faen y pin, yng nghymuned Diserth a Thre’r-coed. Mae Castell Cefn-llys 1.5 milltir i’r gogledd-ddwyrain a chylch cerrig Gelli Hill 1.6 milltir i’r dwyrain-de-ddwyrain."),
+        ("Which is the tallest stone on the page?",
+         "The northern stone on Broomy Hill, 1.3 metres high, 1 metre thick and 0.7 metres wide. A strip of quartz runs up through its centre and shows most clearly on the south-east face, and Cadw records at least two long slabs lying in the field bank just to its south that very likely once stood upright with it.",
+         "Pa un yw’r maen talaf ar y dudalen?",
+         "Maen y gogledd ar Broomy Hill, 1.3 metr o uchder, 1 metr o drwch a 0.7 metr o led. Mae stribed o gwarts yn rhedeg i fyny drwy ei ganol ac i’w weld gliriaf ar yr wyneb de-ddwyreiniol, ac mae Cadw yn cofnodi o leiaf ddau slab hir yn gorwedd yng nghlawdd y cae ychydig i’r de ohono a oedd, yn debygol iawn, unwaith yn sefyll gydag ef."),
+        ("What is the Bryn y Maen alignment?",
+         "A row of five low stones to the south-west of the round barrow of Bryn y Maen, in the community of New Radnor. Cadw letters them A to E from the south; two lie flat, the tallest (C) is about 0.8 metres high, and together the spacings give a row about 16.8 metres long from south-west to north-east. Its record also carries the name Four Stones, but it is a different monument from the Four Stones by Old Radnor.",
+         "Beth yw rhes feini Bryn y Maen?",
+         "Rhes o bum maen isel i’r de-orllewin o grug crwn Bryn y Maen, yng nghymuned Maesyfed. Mae Cadw yn rhoi llythrennau A i E iddynt o’r de; mae dau’n gorwedd, mae’r talaf (C) oddeutu 0.8 metr o uchder, a gyda’i gilydd mae’r pellterau’n rhoi rhes tua 16.8 metr o hyd o’r de-orllewin i’r gogledd-ddwyrain. Mae ei gofnod hefyd yn rhoi’r enw Four Stones, ond mae’n heneb wahanol i’r Pedwar Maen ger Pencraig."),
+        ("What is the Bryntwppa stone row?",
+         "Three stones in a line from east-south-east to west-north-west at the edge of a field of improved pasture in Glascwm, 1.1 miles west of Colwyn Castle. The largest, at the east-south-east end, is 0.9 metres high; the central stone is the tallest at 1.05 metres; the smallest, at the west-north-west end, is 0.65 metres high.",
+         "Beth yw rhes feini Bryntwppa?",
+         "Tri maen mewn llinell o’r dwyrain-de-ddwyrain i’r gorllewin-gogledd-orllewin ar ymyl cae o borfa wedi’i gwella yng Nglasgwm, 1.1 milltir i’r gorllewin o Gastell Colwyn. Mae’r mwyaf, ar y pen dwyrain-de-ddwyreiniol, yn 0.9 metr o uchder; y maen canol yw’r talaf, yn 1.05 metr; mae’r lleiaf, ar y pen gorllewin-gogledd-orllewinol, yn 0.65 metr o uchder."),
+        ("What does Begwns mean?",
+         "Beacons. Lewis Davies wrote in 1912 that the heights between Painscastle and Glasbury are called Begwns or Beacons, a name that shows their use when beacon fires were the quickest way to raise the alarm in war. The Begwns standing stone, a split block about 1.2 metres high, stands below the summit of a knoll 1.1 miles south-west of Painscastle.",
+         "Beth yw ystyr Begwns?",
+         "Goleufeydd, Beacons. Ysgrifennodd Lewis Davies yn 1912 mai Begwns neu Beacons yw enw’r ucheldir rhwng Castell-paen a’r Clas-ar-Wy, enw sy’n dangos eu defnydd pan oedd coelcerthi’n ffordd gyflymaf i godi’r larwm adeg rhyfel. Saif maen hir y Begwns, bloc hollt tua 1.2 metr o uchder, islaw copa bryncyn 1.1 milltir i’r de-orllewin o Gastell-paen."),
+        ("How old are these standing stones?",
+         "Cadw dates all six monuments probably to the Bronze Age, c. 2300–800 BC, the same age as the stone circles of Gelli Hill, the Fedw, Six Stones and Cefn Wylfre in the same hills.",
+         "Pa mor hen yw’r meini hirion hyn?",
+         "Mae Cadw yn dyddio’r chwe heneb i’r Oes Efydd yn ôl pob tebyg, tua 2300–800 CC, yr un oes â chylchoedd cerrig Gelli Hill, y Fedw, Six Stones a Chefn Wylfre yn yr un bryniau."),
+    ],
+}

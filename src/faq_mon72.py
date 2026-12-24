@@ -1,0 +1,31 @@
+"""Questions People Ask for the monuments page, batch 33, part 72 (24 Dec 2026): the standing stones of St Clears,
+Laugharne and Llangynog, from the page's own text (place_long_monuments_72.py)."""
+
+FAQ = {
+    "place-standing-stones-of-st-clears-laugharne-and-llangynog.html": [
+        ("Where are the standing stones of St Clears, Laugharne and Llangynog?",
+         "In Carmarthenshire, between St Clears and Laugharne, in a band about two miles long from north to south. The Meini Llwydion are 2.6 miles east-south-east of St Clears; Lower Court is 0.7 miles north-west of them, Trefenty 0.6 miles west-south-west, and Delacorse Uchaf 1.5 miles south-south-west, 0.7 miles north-north-east of Laugharne Castle.",
+         "Ble mae meini hirion Sanclêr, Talacharn a Llangynog?",
+         "Yn Sir Gaerfyrddin, rhwng Sanclêr a Thalacharn, mewn llain tua dwy filltir o hyd o’r gogledd i’r de. Mae’r Meini Llwydion 2.6 milltir i’r dwyrain-de-ddwyrain o Sanclêr; mae Lower Court 0.7 milltir i’r gogledd-orllewin ohonynt, Trefenty 0.6 milltir i’r gorllewin-de-orllewin, a Delacorse Uchaf 1.5 milltir i’r de-de-orllewin, 0.7 milltir i’r gogledd-gogledd-ddwyrain o Gastell Talacharn."),
+        ("What does Meini Llwydion mean?",
+         "The grey stones. Maen is a stone, plural meini, and llwydion is the plural of llwyd, grey; Ellis Davies wrote in 1929 that stones of this name are ‘common all over Wales’. They are not the Meini Llwydion burial chamber of Llangain, which is a different monument.",
+         "Beth yw ystyr Meini Llwydion?",
+         "Y meini llwyd. Ystyr maen yw carreg, a’i luosog yw meini, a lluosog llwyd yw llwydion; ysgrifennodd Ellis Davies yn 1929 fod meini o’r enw hwn yn gyffredin drwy Gymru. Nid siambr gladdu Meini Llwydion yn Llan-gain ydynt, sy’n heneb wahanol."),
+        ("What are the Meini Llwydion like?",
+         "A pair of stones. The north-eastern stone is 1.7 metres high, 1 metre wide and 0.8 metres deep, triangular in cross section and rising to a pointed top; the south-western stone is an irregular boulder, now recumbent, 2.5 metres long with a cross section of about 1.6 by 1.6 metres.",
+         "Sut le yw’r Meini Llwydion?",
+         "Pâr o feini. Mae’r maen gogledd-ddwyreiniol yn 1.7 metr o uchder, 1 metr o led a 0.8 metr o ddyfnder, yn drionglog ei drawstoriad ac yn codi i frig pigfain; clogfaen afreolaidd yw’r maen de-orllewinol, yn gorwedd erbyn hyn, 2.5 metr o hyd a’i drawstoriad tua 1.6 wrth 1.6 metr."),
+        ("What are the other three stones?",
+         "Lower Court, semi-recumbent and leaning to the west, 2.5 metres long, 2 metres wide and 1.5 metres deep; Trefenty, 1.3 metres high, 1.4 metres wide and 1 metre deep with a bluntly pointed top; and Delacorse Uchaf, 1.2 metres high, 1.6 metres wide and only 0.20 metres thick.",
+         "Beth yw’r tri maen arall?",
+         "Lower Court, yn lled-orweddog ac yn pwyso tua’r gorllewin, 2.5 metr o hyd, 2 fetr o led ac 1.5 metr o ddyfnder; Trefenty, 1.3 metr o uchder, 1.4 metr o led ac 1 metr o ddyfnder â brig pŵl a phigfain; a Delacorse Uchaf, 1.2 metr o uchder, 1.6 metr o led a dim ond 0.20 metr o drwch."),
+        ("How old are the stones?",
+         "Cadw dates all four monuments the same way: each probably dates to the Bronze Age, c. 2300–800 BC. Cadw records no dig and no finds at any of them.",
+         "Pa mor hen yw’r meini?",
+         "Mae Cadw yn dyddio’r pedair heneb yn yr un ffordd: pob un o’r Oes Efydd yn ôl pob tebyg, tua 2300–800 CC. Nid yw Cadw yn cofnodi cloddio na darganfyddiadau yn yr un ohonynt."),
+        ("What happened at St Clears and Laugharne in 1215?",
+         "Brut y Tywysogion records that after Llywelyn ab Iorwerth and the Welsh princes took Carmarthen, ‘they demolished the castles of Llanstephan and Talacharn and St. Clare’. Samuel Lewis wrote in 1834 that the castle of St Clears ‘was taken and partially demolished by Llewelyn ab Iorwerth’ in that year.",
+         "Beth ddigwyddodd yn Sanclêr a Thalacharn yn 1215?",
+         "Mae Brut y Tywysogion yn cofnodi, wedi i Lywelyn ab Iorwerth a thywysogion Cymru gipio Caerfyrddin, iddynt ddymchwel cestyll Llansteffan, Talacharn a Sanclêr. Ysgrifennodd Samuel Lewis yn 1834 fod castell Sanclêr wedi’i gipio a’i chwalu’n rhannol gan Lywelyn ab Iorwerth y flwyddyn honno."),
+    ],
+}

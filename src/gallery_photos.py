@@ -2,6 +2,11 @@
 # (Welsh captions: tools/gallery_cy.json; left out: tools/gallery_skip.json).
 # id -> (Commons file name, author, licence, licence link, what it shows EN, CY, width, height)
 GALLERY = {
+# Monuments of Wales, batch 33: pictures in the text (src/place_long_monuments_71.py, _73.py), 24 December 2026
+ 'mon-clos-teg-stone': ('Maenhir - Standing Stone - geograph.org.uk - 4809375.jpg', 'Alan Richards', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'One of the Clos-teg standing stones near Banc y Betws, Llangyndeyrn', 'Un o feini hirion Clos-teg ger Banc y Betws, Llangyndeyrn', 640, 480),
+ 'mon-broomy-hill-south': ('Maenhir ar gwrs golff - Standing stone on a golf course - geograph.org.uk - 6411733.jpg', 'Alan Richards', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The southern Broomy Hill standing stone, on the golf course above Llandrindod Wells', 'Maen hir deheuol Broomy Hill, ar y cwrs golff uwchben Llandrindod', 1000, 750),
+ 'mon-bryn-y-maen-row': ('Four Stones stone alignment - geograph.org.uk - 3116404.jpg', 'Jeremy Bolwell', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The Bryn y Maen stone row, the Four Stones, below Gwaunceste Hill', 'Rhes feini Bryn y Maen, y Pedwar Maen, islaw Gwaunceste', 640, 480),
+ 'mon-bryntwppa-row': ('Bryntwppa prehistoric stone row - geograph.org.uk - 6413442.jpg', 'Sandy Gerrard', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The three stones of the Bryntwppa row in Glascwm', 'Tri maen rhes Bryntwppa yng Nglasgwm', 1000, 584),
 # Monuments of Wales, batch 32: pictures in the text (src/place_long_monuments_68.py, _69.py), 24 December 2026
  'mon-tyn-y-cellar-stone': ("Ty'n y Cellar Standing Stone, Margam, NPT, Oct 2013 (3b).JPG", 'RobinLeicester', 'CC BY-SA 3.0', 'https://creativecommons.org/licenses/by-sa/3.0', 'The Ty’n-y-Cellar standing stone at Margam', 'Maen hir Ty’n-y-Cellar ym Margam', 1000, 750),
  'mon-garrig-yr-wyn': ('Cerrig yr Wyn - geograph.org.uk - 36425.jpg', 'Nigel Callaghan', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'One of the two stones of Garrig yr Wyn, looking west down the valley of the Nant Silo', 'Un o ddau faen Garrig yr Wyn, yn edrych i’r gorllewin i lawr cwm Nant Silo', 640, 480),

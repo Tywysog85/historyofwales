@@ -276,6 +276,8 @@ LONG["six-stones-the-fedw-and-y-capel-circles"] = _page([
 
     ("-> place-stone-circles-of-radnor-and-builth.html | The Stone Circles of Radnorshire and Builth",
      "-> place-stone-circles-of-radnor-and-builth.html | Cylchoedd Cerrig Maesyfed a Buellt"),
+    ("-> place-standing-stones-of-llandrindod-glascwm-and-radnor-forest.html | The Standing Stones of Llandrindod, Glascwm and Radnor Forest",
+     "-> place-standing-stones-of-llandrindod-glascwm-and-radnor-forest.html | Meini Hirion Llandrindod, Glasgwm a Fforest Clud"),
     ("-> place-stone-circles-of-llanbrynmair-and-llyn-y-tarw.html | The Stone Circles of Llanbrynmair and Llyn y Tarw",
      "-> place-stone-circles-of-llanbrynmair-and-llyn-y-tarw.html | Cylchoedd Cerrig Llanbrynmair a Llyn y Tarw"),
     ("-> place-llanllugan-llanllyr.html | Llanllugan and Llanllyr Nunneries",
