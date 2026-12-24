@@ -1000,12 +1000,12 @@ cy/erthyglau/fila-rufeinig-yr-orsedd	4432	22	0	0	0	190	10	1	46	10
 cy/erthyglau/firsts	10657	21	0	0	0	538	8	1	52	67
 cy/erthyglau/fwa	7046	26	0	0	0	316	8	1	33	43
 cy/erthyglau/fychaniaid-corsygedol	7156	28	0	0	0	352	9	1	58	34
-cy/erthyglau/george-auger-cardiff-giant	4441	20	0	0	0	345	5	1	58	32
+cy/erthyglau/george-auger-cardiff-giant	4466	20	0	0	0	348	5	1	59	32
 cy/erthyglau/gildas-a-saint-oes-arthur	6297	27	0	0	0	200	10	1	26	23
 cy/erthyglau/gilwern-a-bryn-llanelli	5510	25	0	0	0	162	7	1	30	13
 cy/erthyglau/glyndwr	5842	23	0	0	0	268	6	1	32	31
 cy/erthyglau/gorsafoedd-coll-cymru	6463	25	0	0	0	361	5	1	45	43
-cy/erthyglau/griffith-park-griffith-j-griffith	4859	23	0	0	0	492	8	1	75	54
+cy/erthyglau/griffith-park-griffith-j-griffith	5120	23	0	0	0	526	8	1	78	59
 cy/erthyglau/grindell-matthews-tor-clawdd	5182	22	0	0	0	470	7	1	68	52
 cy/erthyglau/gwaith-haearn-clydach	6050	24	0	0	0	173	7	1	26	18
 cy/erthyglau/gweirydd	5114	25	0	0	0	150	8	1	34	8
@@ -1017,6 +1017,7 @@ cy/erthyglau/gwisg-gymreig	4406	24	0	0	0	168	9	1	30	14
 cy/erthyglau/gwlan-gwlanen-a-r-gwyddiau	8001	24	0	0	0	396	10	1	45	50
 cy/erthyglau/gwreiddiau-cymreig-cromwell	6041	26	0	0	0	203	12	1	37	17
 cy/erthyglau/gwrgant-farfdrwch-a-morydd	5871	25	0	0	0	240	8	1	57	12
+cy/erthyglau/gwylliaid-cochion-mawddwy	4578	24	0	0	0	314	8	1	54	28
 cy/erthyglau/haearn-a-thunplat	7740	23	0	0	0	451	12	1	52	55
 cy/erthyglau/hafod-adam-dyffryn-ceiriog	5617	29	0	0	0	183	10	1	43	9
 cy/erthyglau/hafod-uchtryd	8022	26	2	0	0	602	5	1	101	57
@@ -1103,6 +1104,7 @@ cy/erthyglau/merched-glyndwr	6090	26	0	0	0	293	11	1	32	40
 cy/erthyglau/meredith-jones-mapiwr-aberhonddu	5047	22	0	0	0	170	8	1	29	16
 cy/erthyglau/merthyr-a-dowlais-yn-1849	6748	26	0	0	0	181	7	1	23	22
 cy/erthyglau/merthyr-rising	10133	34	2	0	0	589	13	1	38	100
+cy/erthyglau/miles-o-gaerloyw	4892	22	0	0	0	332	8	1	61	29
 cy/erthyglau/mwynglawdd	7901	28	0	0	0	521	5	1	76	56
 cy/erthyglau/mynwent-llancatal	4369	21	0	0	0	169	9	1	41	9
 cy/erthyglau/nansi-richards-telynores-maldwyn	5619	26	0	0	0	319	9	1	63	25
@@ -3960,7 +3962,7 @@ cy/trefi/aberffraw	6252	32	0	0	4	319	23	1	45	34
 cy/trefi/abergavenny	5923	26	0	0	4	249	17	1	41	22
 cy/trefi/abergele	6063	37	0	0	4	220	17	1	42	16
 cy/trefi/abermule	7275	41	0	0	4	323	16	1	45	33
-cy/trefi/aberystwyth	5804	42	0	0	4	247	29	1	26	30
+cy/trefi/aberystwyth	7570	42	0	0	4	337	32	1	36	42
 cy/trefi/amlwch	6112	28	0	0	4	280	19	1	35	34
 cy/trefi/ammanford	5986	29	0	0	4	292	16	1	44	31
 cy/trefi/bala	6986	35	0	0	4	337	23	1	44	39
@@ -4035,7 +4037,7 @@ cy/trefi/gresford	7098	28	0	0	4	382	18	1	37	55
 cy/trefi/guilsfield	6191	26	0	0	4	292	17	1	36	34
 cy/trefi/harlech	7594	44	0	0	4	287	23	1	38	31
 cy/trefi/haverfordwest	7218	30	0	0	4	287	16	1	48	27
-cy/trefi/hawarden	4765	27	0	0	4	186	14	1	23	23
+cy/trefi/hawarden	6369	28	0	0	4	271	17	1	43	28
 cy/trefi/hay-on-wye	5492	36	0	0	4	187	13	1	35	15
 cy/trefi/hirwaun	7208	42	0	0	4	353	18	1	48	39
 cy/trefi/holt	5983	35	0	0	4	251	13	1	43	22
@@ -4093,7 +4095,7 @@ cy/trefi/machynlleth	5241	43	0	0	4	231	15	1	34	23
 cy/trefi/maesteg	5980	27	0	0	4	318	14	1	51	31
 cy/trefi/manorbier	5880	28	0	0	4	309	14	1	35	41
 cy/trefi/map-enwau-lleoedd	11329	272	0	0	6	278	9	1	41	26
-cy/trefi/margam	4032	28	0	0	4	185	15	1	23	22
+cy/trefi/margam	6222	27	0	0	4	334	18	1	36	46
 cy/trefi/meifod	6882	29	0	0	4	310	16	1	49	29
 cy/trefi/menai-bridge	6566	30	0	0	4	372	19	1	40	50
 cy/trefi/merthyr-tydfil	8161	51	0	0	4	321	31	1	38	37
@@ -4136,7 +4138,7 @@ cy/trefi/pontardawe	6469	28	0	0	4	379	19	1	47	46
 cy/trefi/pontarddulais	5072	26	0	0	4	232	17	1	33	25
 cy/trefi/pontrhydfendigaid	6283	32	0	0	4	338	22	1	43	41
 cy/trefi/pontrhydyfen	5915	27	0	0	4	293	17	1	47	28
-cy/trefi/pontyberem	3616	22	0	0	4	162	14	1	24	17
+cy/trefi/pontyberem	5276	25	0	0	4	217	17	1	29	24
 cy/trefi/pontypool	5660	36	0	0	4	275	16	1	50	22
 cy/trefi/pontypridd	8776	43	0	0	4	417	23	1	52	49
 cy/trefi/port-eynon	7027	32	0	0	4	340	15	1	42	39
@@ -4151,7 +4153,7 @@ cy/trefi/pwllheli	7104	32	0	0	4	361	21	1	50	38
 cy/trefi/raglan	7466	29	0	0	4	390	19	1	55	43
 cy/trefi/rhayader	6440	33	0	0	4	310	14	1	40	35
 cy/trefi/rhosllannerchrugog	6387	27	0	0	4	330	17	1	42	38
-cy/trefi/rhossili	4260	28	0	0	4	202	14	1	21	27
+cy/trefi/rhossili	5931	26	0	0	4	281	17	1	39	31
 cy/trefi/rhuddlan	6338	32	0	0	4	337	19	1	47	37
 cy/trefi/rhyl	7172	30	0	0	4	391	17	1	51	44
 cy/trefi/rhymney	5664	40	0	0	4	199	17	1	38	16
@@ -4185,7 +4187,7 @@ cy/trefi/treharris	5251	25	0	0	4	292	17	1	44	32
 cy/trefi/treherbert	4914	27	0	0	4	215	18	1	40	18
 cy/trefi/trellech	6111	25	0	0	4	310	13	1	49	31
 cy/trefi/treorchy	5899	28	0	0	4	259	14	1	35	28
-cy/trefi/tywyn	4423	27	0	0	4	211	14	1	30	22
+cy/trefi/tywyn	6803	28	0	0	4	341	17	1	45	37
 cy/trefi/usk	5924	28	0	0	4	281	18	1	36	32
 cy/trefi/valley	6277	28	0	0	4	321	18	1	44	34
 cy/trefi/welshpool	7008	26	0	0	4	399	13	1	47	49
@@ -5706,7 +5708,7 @@ en/long-reads/frongoch-camp	5202	24	1	0	0	321	8	1	57	28
 en/long-reads/future-generations-act-2015	7036	24	0	0	0	319	8	1	31	45
 en/long-reads/fwa	7252	26	0	0	0	316	8	1	33	43
 en/long-reads/gentry-houses	5632	22	0	0	0	289	11	1	53	25
-en/long-reads/george-auger-cardiff-giant	4489	20	0	0	0	345	5	1	58	32
+en/long-reads/george-auger-cardiff-giant	4517	20	0	0	0	348	5	1	59	32
 en/long-reads/gerald-description-of-wales	6058	26	0	0	0	153	9	1	31	10
 en/long-reads/gesail-gyfarch-stone	6667	26	0	0	0	234	10	1	58	10
 en/long-reads/gilwern-llanelly-hill	5593	25	0	0	0	162	7	1	30	13
@@ -5724,7 +5726,7 @@ en/long-reads/grange-of-cwmdeuddwr	7321	27	0	0	0	288	9	1	68	14
 en/long-reads/great-church-rebuilding	6353	22	0	0	0	162	9	1	20	17
 en/long-reads/great-forest-of-brecknock	6138	23	0	0	0	171	8	1	25	16
 en/long-reads/great-stone-tombs-of-wales	6845	24	0	0	0	335	12	1	30	48
-en/long-reads/griffith-park-griffith-j-griffith	5028	23	0	0	0	492	8	1	75	54
+en/long-reads/griffith-park-griffith-j-griffith	5310	23	0	0	0	526	8	1	78	59
 en/long-reads/grindell-matthews-tor-clawdd	5285	22	0	0	0	470	7	1	68	52
 en/long-reads/gweirydd	5508	25	0	0	0	150	8	1	34	8
 en/long-reads/gwenllian-morgan	6333	25	0	0	0	262	9	1	48	22
@@ -5810,6 +5812,7 @@ en/long-reads/meredith-jones-mapmaker	5143	22	0	0	0	170	8	1	29	16
 en/long-reads/merthyr-and-dowlais-1849	6852	26	0	0	0	181	7	1	23	22
 en/long-reads/merthyr-rising	10564	34	2	0	0	601	13	1	39	102
 en/long-reads/mid-wales-railway	7807	25	0	0	0	519	5	1	76	58
+en/long-reads/miles-of-gloucester	5164	22	0	0	0	332	8	1	61	29
 en/long-reads/minera-lead-mountain	7968	28	0	0	0	512	5	1	76	54
 en/long-reads/moated-manor-sites	6235	24	0	0	0	181	7	1	25	21
 en/long-reads/monkton-priory-pembroke	8963	25	0	0	0	362	9	1	64	33
@@ -5860,6 +5863,7 @@ en/long-reads/radnor-forest-churches	8135	26	0	0	0	531	5	1	83	54
 en/long-reads/radnorshire-bronze-tools	6545	23	0	0	0	243	9	1	45	18
 en/long-reads/radnorshire-cymraeg	4333	21	0	0	0	111	8	1	23	7
 en/long-reads/rebecca-riots	7442	26	2	0	0	395	12	1	51	47
+en/long-reads/red-bandits-of-mawddwy	4863	24	0	0	0	314	8	1	54	28
 en/long-reads/red-kites	7356	24	1	0	0	506	6	1	69	60
 en/long-reads/relicks-of-the-welsh-bards	5891	24	0	0	0	211	10	1	36	20
 en/long-reads/remedies-bites-and-burns	7010	26	0	0	0	177	5	1	31	14
@@ -7618,7 +7622,7 @@ en/teachers/britons	3567	27	1	0	0	31	11	1	2	5
 en/teachers/glyndwr	2584	27	1	0	0	0	11	1	0	0
 en/teachers/industrial	2843	27	1	0	0	9	11	1	1	1
 en/teachers/kings	2824	27	1	0	0	0	11	1	0	0
-en/teachers/medieval	3349	27	1	0	0	0	11	1	0	0
+en/teachers/medieval	3232	27	1	0	0	0	11	1	0	0
 en/teachers/modern	2667	27	1	0	0	0	11	1	0	0
 en/teachers/revival	2991	27	1	0	0	0	11	1	0	0
 en/teachers/roman	3276	27	1	0	0	0	11	1	0	0
@@ -8154,7 +8158,7 @@ en/towns/aberffraw	6913	32	0	0	4	319	23	1	45	34
 en/towns/abergavenny	6514	26	0	0	4	249	17	1	41	22
 en/towns/abergele	6393	37	0	0	4	220	17	1	42	16
 en/towns/abermule	7867	41	0	0	4	323	16	1	45	33
-en/towns/aberystwyth	5998	42	0	0	4	247	29	1	26	30
+en/towns/aberystwyth	7957	42	0	0	4	337	32	1	36	42
 en/towns/amlwch	6770	28	0	0	4	280	19	1	35	34
 en/towns/ammanford	6353	29	0	0	4	292	16	1	44	31
 en/towns/bala	7408	35	0	0	4	337	23	1	44	39
@@ -8229,7 +8233,7 @@ en/towns/gresford	7615	28	0	0	4	382	18	1	37	55
 en/towns/guilsfield	6634	26	0	0	4	292	17	1	36	34
 en/towns/harlech	7916	44	0	0	4	287	23	1	38	31
 en/towns/haverfordwest	7527	30	0	0	4	287	16	1	48	27
-en/towns/hawarden	5030	27	0	0	4	186	14	1	23	23
+en/towns/hawarden	6891	28	0	0	4	271	17	1	43	28
 en/towns/hay-on-wye	5649	36	0	0	4	187	13	1	35	15
 en/towns/hirwaun	7415	42	0	0	4	353	18	1	48	39
 en/towns/holt	6144	35	0	0	4	251	13	1	43	22
@@ -8286,7 +8290,7 @@ en/towns/loughor	7498	27	0	0	4	343	18	1	53	33
 en/towns/machynlleth	5659	43	0	0	4	231	15	1	34	23
 en/towns/maesteg	6311	27	0	0	4	318	14	1	51	31
 en/towns/manorbier	6266	28	0	0	4	309	14	1	35	41
-en/towns/margam	4244	28	0	0	4	185	15	1	23	22
+en/towns/margam	6570	27	0	0	4	334	18	1	36	46
 en/towns/meifod	7854	29	0	0	4	318	16	1	50	30
 en/towns/menai-bridge	6927	30	0	0	4	372	19	1	40	50
 en/towns/merthyr-tydfil	8555	51	0	0	4	321	31	1	38	37
@@ -8330,7 +8334,7 @@ en/towns/pontardawe	7185	28	0	0	4	379	19	1	47	46
 en/towns/pontarddulais	5470	26	0	0	4	232	17	1	33	25
 en/towns/pontrhydfendigaid	6757	32	0	0	4	338	22	1	43	41
 en/towns/pontrhydyfen	6311	27	0	0	4	293	17	1	47	28
-en/towns/pontyberem	3725	22	0	0	4	162	14	1	24	17
+en/towns/pontyberem	5403	25	0	0	4	217	17	1	29	24
 en/towns/pontypool	5897	36	0	0	4	275	16	1	50	22
 en/towns/pontypridd	9094	43	0	0	4	417	23	1	52	49
 en/towns/port-eynon	7361	32	0	0	4	340	15	1	42	39
@@ -8345,7 +8349,7 @@ en/towns/pwllheli	7606	32	0	0	4	361	21	1	50	38
 en/towns/raglan	8272	29	0	0	4	390	19	1	55	43
 en/towns/rhayader	6890	33	0	0	4	310	14	1	40	35
 en/towns/rhosllannerchrugog	7242	27	0	0	4	330	17	1	42	38
-en/towns/rhossili	4403	28	0	0	4	202	14	1	21	27
+en/towns/rhossili	6158	26	0	0	4	281	17	1	39	31
 en/towns/rhuddlan	6986	32	0	0	4	337	19	1	47	37
 en/towns/rhyl	7350	30	0	0	4	391	17	1	51	44
 en/towns/rhymney	5881	40	0	0	4	199	17	1	38	16
@@ -8379,7 +8383,7 @@ en/towns/treharris	5975	25	0	0	4	292	17	1	44	32
 en/towns/treherbert	5117	27	0	0	4	215	18	1	40	18
 en/towns/trellech	6359	25	0	0	4	310	13	1	49	31
 en/towns/treorchy	6582	28	0	0	4	263	14	1	35	29
-en/towns/tywyn	4749	27	0	0	4	211	14	1	30	22
+en/towns/tywyn	7286	28	0	0	4	341	17	1	45	37
 en/towns/usk	6553	28	0	0	4	281	18	1	36	32
 en/towns/valley	6781	28	0	0	4	321	18	1	44	34
 en/towns/welshpool	7580	26	0	0	4	399	13	1	47	49

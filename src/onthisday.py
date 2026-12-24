@@ -576,6 +576,9 @@ OTD = [
  ("10-07", 1567, "ev", "The New Testament in Welsh", "Y Testament Newydd yn Gymraeg",
   "William Salesbury’s Welsh New Testament is published, paving the way for the 1588 Bible.",
   "Cyhoeddir Testament Newydd Cymraeg William Salesbury, gan baratoi’r ffordd at Feibl 1588.", "person-william-morgan.html"),
+ ("10-12", 1555, "died", "Baron Lewis Owen", "Y Barwn Lewis Owen",
+  "The Red Bandits of Mawddwy kill the sheriff of Merioneth at the place still called Llidiart y Barwn, the Baron’s Gate.",
+  "Gwylliaid Cochion Mawddwy yn lladd siryf Meirionnydd yn y fan a elwir o hyd yn Llidiart y Barwn.", "story-red-bandits-of-mawddwy.html"),
  ("10-13", 2017, "died", "Betty Campbell", "Betty Campbell",
   "Wales’s first black head teacher dies. Her statue in Cardiff was the first to a named Welsh woman.",
   "Bu farw pennaeth du cyntaf Cymru. Ei cherflun yng Nghaerdydd oedd y cyntaf i fenyw go iawn o Gymru.", "person-betty-campbell.html"),
@@ -1385,6 +1388,12 @@ CITES.update({
 })
 
 OTD += [
+ ("12-24", 1143, "died", "Miles of Gloucester", "Miles o Gaerloyw",
+  "The lord of Brecon, the man the birds of Llangorse Lake would not sing for, is killed by an arrow while hunting in the Forest of Dean.",
+  "Lladdwyd arglwydd Aberhonddu, y gŵr na chanai adar Llyn Syfaddan iddo, gan saeth wrth hela yn Fforest y Ddena.", "story-miles-of-gloucester.html"),
+ ("12-24", 1554, "ev", "The Christmas Eve raid on the Red Bandits", "Cyrch Noswyl Nadolig ar y Gwylliaid Cochion",
+  "Baron Lewis Owen and John Wynn ap Maredudd of Gwydir seize more than eighty outlaws in the woods of Mawddwy.",
+  "Y Barwn Lewis Owen a John Wynn ap Maredudd o Wydir yn dal dros bedwar ugain o herwyr yng nghoed Mawddwy.", "story-red-bandits-of-mawddwy.html"),
  ("12-24", 1968, "died", "Gwenallt", "Gwenallt",
   "The poet Gwenallt dies. Twice winner of the National Eisteddfod Chair, he was one of the great Welsh poets of the twentieth century.",
   "Bu farw’r bardd Gwenallt. Enillodd Gadair yr Eisteddfod Genedlaethol ddwywaith, ac roedd yn un o feirdd Cymraeg mawr yr ugeinfed ganrif.",

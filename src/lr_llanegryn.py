@@ -57,6 +57,7 @@ STORY = dict(id="llanegryn-and-its-rood-screen", era="tudor", art="cross", mins=
   people=["lewys-glyn-cothi", "robert-vaughan-hengwrt", "mered"],
   places=["cymer", "ybere"],
   links=[("place-cymer.html", "Cymer Abbey", "Abaty Cymer"),
+         ("story-red-bandits-of-mawddwy.html", "The Red Bandits of Mawddwy", "Gwylliaid Cochion Mawddwy"),
          ("story-hengwrt-library.html", "The Hengwrt Library: How the Old Books of Wales Were Saved", "Llyfrgell Hengwrt: Sut yr Achubwyd Hen Lyfrau Cymru"),
          ("book-peniarth.html", "The Peniarth Manuscripts", "Llawysgrifau Peniarth"),
          ("story-extent-of-merioneth.html", "The Extent of Merioneth", "Stent Meirionnydd"),

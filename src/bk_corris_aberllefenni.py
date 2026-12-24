@@ -234,6 +234,7 @@ STORY = dict(id="corris-aberllefenni", era="industrial", art="book", mins=12, fi
   people=["owain-lawgoch", "john-rhys"],
   places=[],
   links=[("story-corris-railway.html", "The Corris Railway", "Rheilffordd Corris"),
+         ("story-red-bandits-of-mawddwy.html", "The Red Bandits of Mawddwy", "Gwylliaid Cochion Mawddwy"),
          ("story-slate-roofing-the-world.html", "Slate: how Wales roofed the world", "Llechi: sut y toiodd Cymru’r byd"),
          ("story-chapels.html", "The chapels of Wales", "Capeli Cymru"),
          ("story-world.html", "Wales and the world", "Cymru a’r byd"),
