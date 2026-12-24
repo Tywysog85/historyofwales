@@ -239,6 +239,8 @@ LONG["stone-circles-of-llanbrynmair-and-llyn-y-tarw"] = _page([
 
     ("-> place-domen-fawr-tafolwern.html | Domen Fawr, Tafolwern",
      "-> place-domen-fawr-tafolwern.html | Domen Fawr, Tafolwern"),
+    ("-> place-carreg-lwyd-and-the-stone-rows-of-carno.html | Carreg Lwyd and the Stone Rows of Carno",
+     "-> place-carreg-lwyd-and-the-stone-rows-of-carno.html | Carreg Lwyd a Rhesi Meini Carno"),
     ("-> person-owain-cyfeiliog.html | Owain Cyfeiliog, Prince and Poet",
      "-> person-owain-cyfeiliog.html | Owain Cyfeiliog, Tywysog a Bardd"),
     ("-> place-caersws-roman-fort.html | Caersws Roman Fort",
