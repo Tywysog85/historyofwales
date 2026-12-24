@@ -88,8 +88,8 @@ CITES = dict([
     _fare("cyf", "512811", "toffee", "cyflaith", "Cyflaith (Toffee)", "From Pennant, Montgomeryshire, with the account of Noson Gyflaith.", "O Bennant, Sir Drefaldwyn, gyda hanes Noson Gyflaith."),
 ])
 
-TITLE = "Traditional Welsh Recipes: Cawl, Welsh Cakes, Bara Brith, Rarebit and More"
-TITLE_CY = "Ryseitiau Traddodiadol Cymru: Cawl, Pice ar y Maen, Bara Brith a Mwy"
+TITLE = "Traditional Welsh Recipes: Cawl, Welsh Cakes and Bara Brith"
+TITLE_CY = "Ryseitiau Traddodiadol Cymru: Cawl, Pice ar y Maen a Bara Brith"
 
 _T = [
  ("Here are the dishes of Wales with everything you need to cook them. Twenty of the thirty were written down by Minwel Tibbott of the Welsh Folk Museum, who went round the country from 1969 asking women, most of them in their eighties, how they made things, and noted where each recipe came from.[[wf]] They are plain, cheap and very good. The rest are the versions cooked in Wales now, with the amounts taken from cooks who have tested them. Under each one it says where it comes from.",
