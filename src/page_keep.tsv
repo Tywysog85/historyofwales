@@ -19,7 +19,7 @@ cy/athrawon/glyndwr	2542	27	1	0	0	0	11	1	0	0
 cy/athrawon/industrial	2817	27	1	0	0	9	11	1	1	1
 cy/athrawon/kings	2703	27	1	0	0	0	11	1	0	0
 cy/athrawon/medieval	3199	27	1	0	0	0	11	1	0	0
-cy/athrawon/modern	2667	27	1	0	0	0	11	1	0	0
+cy/athrawon/modern	2768	27	1	0	0	0	11	1	0	0
 cy/athrawon/revival	2991	27	1	0	0	0	11	1	0	0
 cy/athrawon/roman	3329	27	1	0	0	0	11	1	0	0
 cy/athrawon/saints	3042	27	1	0	0	0	11	1	0	0
@@ -849,6 +849,7 @@ cy/erthyglau/arferion-nadolig-cymru	4340	24	1	0	0	201	8	1	37	16
 cy/erthyglau/arglwyddi-afan	8135	28	0	0	0	451	10	1	84	39
 cy/erthyglau/arian-a-phlwm	7525	23	0	0	0	366	12	1	36	47
 cy/erthyglau/arlywyddion-o-dras-gymreig	6067	25	0	0	0	172	6	1	19	21
+cy/erthyglau/aros-yn-y-pwll-nine-mile-point	6999	27	0	0	0	414	6	1	81	32
 cy/erthyglau/arthur	6612	20	0	0	0	270	6	1	29	32
 cy/erthyglau/arthur-ac-epig-gilgamesh	4831	24	0	0	0	106	9	1	22	7
 cy/erthyglau/arthur-ii-athrwys-fab-meurig	5977	28	3	0	0	196	14	1	36	15
@@ -1217,6 +1218,7 @@ cy/erthyglau/y-genhinen-bedr	4188	22	1	0	0	127	8	1	21	11
 cy/erthyglau/y-gymraeg-ar-hebraeg	7002	27	1	0	0	243	12	1	37	25
 cy/erthyglau/y-gymraeg-ym-mrycheiniog	5730	24	0	0	0	162	9	1	27	14
 cy/erthyglau/y-llen-lwch-a-r-fad-felen	8093	26	0	0	0	405	17	1	33	61
+cy/erthyglau/y-parlwr-du-a-thalacre	8959	30	0	0	0	642	6	1	107	64
 cy/erthyglau/y-pedair-cainc-o-newydd	5842	26	0	0	0	145	7	1	28	11
 cy/erthyglau/y-rhyfel-cartref	9471	24	0	0	0	477	8	1	49	61
 cy/erthyglau/y-rhyfel-yn-y-cymoedd	7272	24	0	0	0	346	8	1	55	32
@@ -1263,7 +1265,7 @@ cy/lleoedd/barclodiad	3335	34	0	0	6	165	14	1	16	24
 cy/lleoedd/barland-motte	4452	22	0	0	10	260	10	1	35	30
 cy/lleoedd/barry-castle	4035	24	0	0	10	215	10	1	33	23
 cy/lleoedd/barry-training-college	5736	29	1	0	7	346	9	1	47	42
-cy/lleoedd/basingwerk	8473	37	0	0	10	644	9	1	74	87
+cy/lleoedd/basingwerk	8563	38	0	0	10	644	10	1	74	87
 cy/lleoedd/beaumaris	12526	47	1	0	9	664	25	1	73	88
 cy/lleoedd/bedd-morris-and-the-stones-of-cwm-gwaun	8743	35	0	0	7	511	11	1	69	59
 cy/lleoedd/bedd-yr-afanc-and-mountain-tombs	6672	33	0	0	6	315	10	1	41	38
@@ -1358,7 +1360,7 @@ cy/lleoedd/cantref-rhosyr	7238	36	0	0	9	414	9	1	72	38
 cy/lleoedd/cantref-rhufoniog	6797	34	0	0	7	341	9	1	63	30
 cy/lleoedd/cantref-selyf	8543	33	0	0	7	457	9	1	72	49
 cy/lleoedd/cantref-talgarth	8947	35	0	0	7	431	8	1	75	41
-cy/lleoedd/cantref-tegeingl	6913	36	0	0	7	372	9	1	62	36
+cy/lleoedd/cantref-tegeingl	7040	38	0	0	7	372	10	1	62	36
 cy/lleoedd/cantref-tewdos	8228	34	0	0	7	372	9	1	63	35
 cy/lleoedd/cantref-uwch-aeron	8153	33	1	0	10	429	9	1	66	46
 cy/lleoedd/capel-garmon-chambered-tomb	4277	24	0	0	6	207	9	1	35	18
@@ -2882,7 +2884,7 @@ cy/pobl/iorwerth-peate	5923	32	0	0	1	286	24	1	37	33
 cy/pobl/isaac-carter	6317	34	0	0	4	249	18	1	37	25
 cy/pobl/isaac-roberts	6707	33	0	0	1	298	15	1	48	29
 cy/pobl/isho	5275	31	2	0	1	230	7	1	36	23
-cy/pobl/islwyn	3259	22	0	0	1	143	17	1	18	18
+cy/pobl/islwyn	3440	23	0	0	1	143	18	1	18	18
 cy/pobl/ismael	3651	18	2	0	1	186	14	1	22	23
 cy/pobl/ivor-allchurch	6422	33	0	0	1	323	16	1	52	30
 cy/pobl/ivor-novello	4148	21	0	0	1	204	17	1	22	28
@@ -2901,7 +2903,7 @@ cy/pobl/jay-harris	4451	23	2	0	1	315	15	1	61	26
 cy/pobl/jemima-nicholas	5856	33	0	0	4	221	18	1	32	24
 cy/pobl/jess-fishlock	7853	37	0	0	5	483	16	1	48	67
 cy/pobl/jim-driscoll	6550	22	1	0	3	581	16	1	65	80
-cy/pobl/jim-griffiths	3146	27	1	0	1	103	20	1	23	6
+cy/pobl/jim-griffiths	3317	28	1	0	1	103	21	1	23	6
 cy/pobl/jim-sullivan	6916	31	4	0	1	556	17	1	52	85
 cy/pobl/jimmy-wilde	8096	32	1	0	2	553	19	1	64	74
 cy/pobl/joe-calzaghe	8539	24	0	0	2	631	27	1	66	85
@@ -5760,6 +5762,7 @@ en/long-reads/neglected-british-history	5648	25	1	0	0	166	6	1	28	15
 en/long-reads/nest	6851	25	0	0	0	196	11	1	22	22
 en/long-reads/newport-ship	8596	27	1	0	0	504	10	1	73	56
 en/long-reads/newton-nottage	8987	28	0	0	0	326	9	1	69	22
+en/long-reads/nine-mile-point-stay-down	6980	27	0	0	0	414	6	1	81	32
 en/long-reads/nos-galan-races	5040	22	0	0	0	278	8	1	56	20
 en/long-reads/odyssey-in-the-atlantic	6309	21	0	0	0	187	9	1	33	15
 en/long-reads/old-churches	6104	23	0	0	0	355	13	1	61	32
@@ -5783,6 +5786,7 @@ en/long-reads/pirate-kingdom-carausius	5543	26	0	0	0	175	7	1	32	15
 en/long-reads/place-names-2026	4484	23	2	0	0	157	7	1	25	14
 en/long-reads/plague-at-haverfordwest	7031	29	0	0	0	247	8	1	60	12
 en/long-reads/poets-of-brycheiniog	6161	21	0	0	0	204	9	1	38	16
+en/long-reads/point-of-ayr-talacre	9223	30	0	0	0	642	6	1	107	64
 en/long-reads/pontypool-folly	6135	24	0	0	0	412	6	1	71	39
 en/long-reads/prisoners-of-war-in-wales	7725	28	0	0	0	347	6	1	47	38
 en/long-reads/protest	8497	19	0	0	0	408	6	1	47	50
@@ -6404,7 +6408,7 @@ en/people/iorwerth-peate	6427	32	0	0	1	286	24	1	37	33
 en/people/isaac-carter	6614	34	0	0	4	249	18	1	37	25
 en/people/isaac-roberts	6954	33	0	0	1	298	15	1	48	29
 en/people/isho	5634	31	2	0	1	230	7	1	36	23
-en/people/islwyn	3506	22	0	0	1	143	17	1	18	18
+en/people/islwyn	3678	23	0	0	1	143	18	1	18	18
 en/people/ismael	3940	18	2	0	1	186	14	1	22	23
 en/people/ivor-allchurch	6410	33	0	0	1	323	16	1	52	30
 en/people/ivor-novello	4266	21	0	0	1	204	17	1	22	28
@@ -6423,7 +6427,7 @@ en/people/jay-harris	4506	23	2	0	1	315	15	1	61	26
 en/people/jemima-nicholas	5988	33	0	0	4	221	18	1	32	24
 en/people/jess-fishlock	7731	37	0	0	5	483	16	1	48	67
 en/people/jim-driscoll	6672	22	1	0	3	581	16	1	65	80
-en/people/jim-griffiths	3276	27	1	0	1	103	20	1	23	6
+en/people/jim-griffiths	3438	28	1	0	1	103	21	1	23	6
 en/people/jim-sullivan	7028	31	4	0	1	556	17	1	52	85
 en/people/jimmy-wilde	8145	32	1	0	2	553	19	1	64	74
 en/people/joe-calzaghe	8557	24	0	0	2	631	27	1	66	85
@@ -6913,7 +6917,7 @@ en/places/barclodiad	3500	34	0	0	6	165	14	1	16	24
 en/places/barland-motte	4822	22	0	0	10	260	10	1	35	30
 en/places/barry-castle	4331	24	0	0	10	215	10	1	33	23
 en/places/barry-training-college	6082	29	1	0	7	346	9	1	47	42
-en/places/basingwerk	8763	37	0	0	10	644	9	1	74	87
+en/places/basingwerk	8882	38	0	0	10	644	10	1	74	87
 en/places/beaumaris	13193	47	1	0	9	664	25	1	73	88
 en/places/bedd-morris-and-the-stones-of-cwm-gwaun	8782	35	0	0	7	511	11	1	69	59
 en/places/bedd-yr-afanc-and-mountain-tombs	6857	33	0	0	6	315	10	1	41	38
@@ -7008,7 +7012,7 @@ en/places/cantref-rhosyr	7887	36	0	0	9	414	9	1	72	38
 en/places/cantref-rhufoniog	7498	34	0	0	7	341	9	1	63	30
 en/places/cantref-selyf	9440	33	0	0	7	457	9	1	72	49
 en/places/cantref-talgarth	9835	35	0	0	7	431	8	1	75	41
-en/places/cantref-tegeingl	7426	36	0	0	7	372	9	1	62	36
+en/places/cantref-tegeingl	7584	38	0	0	7	372	10	1	62	36
 en/places/cantref-tewdos	9182	34	0	0	7	372	9	1	63	35
 en/places/cantref-uwch-aeron	8869	33	1	0	10	429	9	1	66	46
 en/places/capel-garmon-chambered-tomb	4308	24	0	0	6	207	9	1	35	18
@@ -7501,7 +7505,7 @@ en/teachers/glyndwr	2584	27	1	0	0	0	11	1	0	0
 en/teachers/industrial	2843	27	1	0	0	9	11	1	1	1
 en/teachers/kings	2824	27	1	0	0	0	11	1	0	0
 en/teachers/medieval	3349	27	1	0	0	0	11	1	0	0
-en/teachers/modern	2663	27	1	0	0	0	11	1	0	0
+en/teachers/modern	2752	27	1	0	0	0	11	1	0	0
 en/teachers/revival	2991	27	1	0	0	0	11	1	0	0
 en/teachers/roman	3276	27	1	0	0	0	11	1	0	0
 en/teachers/saints	3140	27	1	0	0	0	11	1	0	0
