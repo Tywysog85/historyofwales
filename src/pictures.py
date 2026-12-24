@@ -429,6 +429,8 @@ _BY = "https://creativecommons.org/licenses/by/"
 _BYSA = "https://creativecommons.org/licenses/by-sa/"
 _PD = "https://creativecommons.org/publicdomain/mark/1.0/"
 EXTRA = {
+    "Disused lighthouse at Talacre - geograph.org.uk - 4308580.jpg": ("Gary Rogers", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/", "The Point of Ayr lighthouse of 1776 on the sands at Talacre, at the mouth of the Dee", "Goleudy’r Parlwr Du o 1776 ar y tywod yn Nhalacre, yng ngheg afon Dyfrdwy"),
+    "Plaque recording the site of Nine Mile Point Colliery Workmen's Institute, Cwmfelinfach - geograph.org.uk - 2836836.jpg": ("Jaggery", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/", "Plaque marking the site of the Nine Mile Point Colliery Workmen’s Institute, Cwmfelinfach", "Plac yn nodi safle Neuadd y Gweithwyr Glofa Nine Mile Point, Cwmfelin-fach"),
     "Trees and Folly Tower - geograph.org.uk - 1997643.jpg": ("David Roberts", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/", "The Folly Tower on the ridge above Pontypool, rebuilt by the people of the town and opened in 1994", "Tŵr y Ffoli ar y grib uwchben Pont-y-pŵl, a ailgodwyd gan bobl y dref ac a agorwyd yn 1994"),
     "A path through Cosmeston Medieval Village - geograph.org.uk - 3273508.jpg": ("Jaggery", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/", "A path through the rebuilt village at Cosmeston, near Penarth, set in the year 1350", "Llwybr drwy’r pentref a ailgodwyd yn Cosmeston, ger Penarth, wedi’i osod yn y flwyddyn 1350"),
     "Capel Ffynnon Fair (St. Mary's Well Chapel) - geograph.org.uk - 1949437.jpg": ("Joseph Jones", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/", "The ivy-grown gable of the ruined well chapel at Ffynnon Fair, Cefn Meiriadog, among the trees by the river Elwy", "Talcen eiddewog capel adfeiliedig y ffynnon yn Ffynnon Fair, Cefn Meiriadog, ymhlith y coed ar lan afon Elwy"),
@@ -1820,6 +1822,12 @@ EXTRA["Cardiff_Arms_Park_(25551339775).jpg"] = ("Jeremy Segrott", "CC BY 2.0", _
     "Parc yr Arfau, cartref Clwb Rygbi Caerdydd, y clwb yr ymunodd Jim Sullivan ag ef yn un ar bymtheg oed yn 1920")
 PAGE["person-jim-sullivan.html"] = "c:Cardiff_Arms_Park_(25551339775).jpg@50% 40%"
 PAGE["person-scott-gibbs.html"] = "c:Millennium Stadium - Stadiwm y Mileniwm (8062048904).jpg@50% 50%"
+EXTRA["George North.jpg"] = ("Liamwarrender", "CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0/",
+    "George North at Folly Farm, Pembrokeshire", "George North yn Folly Farm, Sir Benfro")
+PAGE["person-george-north.html"] = "c:George North.jpg@50% 20%"
+EXTRA["St David's Cathedral and Bishop's Palace from the south-east - geograph.org.uk - 2824026.jpg"] = ("Christopher Hilton", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+    "St Davids Cathedral and the Bishop’s Palace, in the home city of Jasmine Joyce", "Eglwys Gadeiriol Tyddewi a Llys yr Esgob, yn ninas enedigol Jasmine Joyce")
+PAGE["person-jasmine-joyce.html"] = "c:St David's Cathedral and Bishop's Palace from the south-east - geograph.org.uk - 2824026.jpg@50% 40%"
 PAGE["sport.html"] = "c:Cardiff Bay Rugby Codebreakers - geograph.org.uk - 8355595.jpg@50% 40%"
 PAGE["person-jay-harris.html"] = "g:buil-swansea-guildhall"
 PAGE["person-liam-williams.html"] = "g:place-tonypandy"

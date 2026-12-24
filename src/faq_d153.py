@@ -126,7 +126,7 @@ FAQ = {
         ("Who was Peter Davis?",
          "Peter Davis, a Yorkshireman who had been warden of Lundy and Fair Isle, moved to Ceredigion in 1966. He was Kite Recorder for Wales for more than thirty years and later one of the founders of the Welsh Kite Trust. Between 1968 and 1993, 647 young kites left Welsh nests wearing rings.",
          "Pwy oedd Peter Davis?",
-         "Symudodd Peter Davis, gŵr o Swydd Efrog a fu’n warden ar Ynys Wair a Fair Isle, i Geredigion yn 1966. Bu’n Gofnodydd y Barcud i Gymru am fwy na deng mlynedd ar hugain, ac yn ddiweddarach yn un o sylfaenwyr Ymddiriedolaeth Barcud Cymru. Rhwng 1968 a 1993 gadawodd 647 o farcutiaid ifanc nythod Cymru yn gwisgo modrwyau."),
+         "Symudodd Peter Davis, gŵr o Swydd Efrog a fu’n warden ar Ynys Wair a Fair Isle, i Geredigion yn 1966. Bu’n Gofnodydd y Barcud i Gymru am fwy na deng mlynedd ar hugain, ac yn ddiweddarach yn un o sylfaenwyr Ymddiriedolaeth Barcutiaid Cymru. Rhwng 1968 a 1993 gadawodd 647 o farcutiaid ifanc nythod Cymru yn gwisgo modrwyau."),
         ("Is the red kite the national bird of Wales?",
          "In a vote in 2007 more than a third of those who voted chose the red kite as the favourite bird of Wales; the robin came second with 15 per cent and the barn owl third with 11. Since then the kite has been called the national bird of Wales, and today there are more than a thousand pairs in Wales.",
          "Ai’r barcud coch yw aderyn cenedlaethol Cymru?",

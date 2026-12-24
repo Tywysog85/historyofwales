@@ -32,7 +32,7 @@ ADD = {
  "Denbighshire": [
   T("Prestatyn", "Prestatyn", "the priests’ farm, from Old English", "fferm yr offeiriaid, o’r Hen Saesneg",
     "A Roman bath house stood here beside the sea, and Offa’s Dyke Path begins on its beach. A village of lead miners and fishermen that became a seaside town.",
-    "Safai baddondy Rhufeinig yma ger y môr, ac mae Llwybr Clawdd Offa’n dechrau ar ei thraeth. Pentref mwynwyr plwm a physgotwyr a ddaeth yn dref glan môr.", [], (53.3370, -3.4070)),
+    "Safai baddondy Rhufeinig yma ger y môr, ac mae Llwybr Clawdd Offa’n dechrau ar ei thraeth. Pentref mwynwyr plwm a physgotwyr a ddaeth yn dref glan môr.", ["story-point-of-ayr-talacre.html"], (53.3370, -3.4070)),
  ],
  "Flintshire": [
   T("Shotton", "Shotton", "the farm on the steep slope, from Old English", "y fferm ar y llethr serth, o’r Hen Saesneg",
