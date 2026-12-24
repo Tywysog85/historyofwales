@@ -173,6 +173,8 @@ def grow(short):
     import woven_sd18c as _w18c  # Brunt and Emanuel pictures in the text, batch 18c
     for _k in ("david-brunt", "david-emanuel"):
         LONG[_k]["figs"] = dict(LONG[_k].get("figs") or {}, **_w18c.FIGS)
+    import woven_v25f as _w25f  # Dunwyd: St Donat's Castle picture in the text, night run v25
+    LONG["dunwyd"]["figs"] = dict(LONG["dunwyd"].get("figs") or {}, **_w25f.FIGS)
     import person_pics_sport as _pps  # pictures through the sports people's stories (Ifan, 14 Dec 2026)
     _pps.place(LONG)
     import person_pics_n01 as _pp1  # pictures in the text, night 1 (15 Dec 2026): 40 more people
