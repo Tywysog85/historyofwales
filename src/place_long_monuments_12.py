@@ -192,6 +192,8 @@ LONG["monuments-of-llandrillo"] = _page([
      "## Rhagor i’w Ddarllen"),
     ("-> town-corwen.html | Corwen",
      "-> town-corwen.html | Corwen"),
+    ("-> place-stone-circles-of-clocaenog-eglwyseg-and-cynwyd.html | The Stone Circles of Clocaenog, Eglwyseg and Cynwyd",
+     "-> place-stone-circles-of-clocaenog-eglwyseg-and-cynwyd.html | Cylchoedd Cerrig Clocaenog, Eglwyseg a Chynwyd"),
     ("-> town-bala.html | Bala",
      "-> town-bala.html | Y Bala"),
     ("-> place-capel-garmon-chambered-tomb.html | Capel Garmon Chambered Tomb",
