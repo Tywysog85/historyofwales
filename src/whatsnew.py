@@ -11,6 +11,18 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-24", 'Erddig Castle: the Page Has Grown', 'Castell Erddig: Mae’r Dudalen wedi Tyfu',
+     "The page on Erddig Castle has grown: the motte and bailey on Wat’s Dyke near Wrexham, Earl Hugh of Chester and the manor of Gresford, the princes of Powys Fadog who held Maelor, Wristleham in the Pipe Roll, and the Yorkes’ park around it today.",
+     'Mae’r dudalen ar Gastell Erddig wedi tyfu: y mwnt a beili ar Glawdd Wat ger Wrecsam, Iarll Hugh o Gaer a maenor Gresffordd, tywysogion Powys Fadog a ddaliai Faelor, Wristleham yn y Pipe Roll, a pharc y teulu Yorke o’i gwmpas heddiw.',
+     'place-erddig-castle.html'),
+    ("2026-12-24", 'Llanfaches: the Page Has Grown', 'Llanfaches: Mae’r Dudalen wedi Tyfu',
+     "The page on Llanfaches has grown: the Roman hoard by the road to Caerwent, the church of St Dubricius, William Wroth and the gathered church of 1639, the first Nonconformist church in Wales, Walter Cradock and Morgan Llwyd, and the Tabernacle's last service in 2025.",
+     'Mae’r dudalen ar Lanfaches wedi tyfu: y celc Rhufeinig ger y ffordd i Gaer-went, eglwys Dyfrig Sant, William Wroth ac eglwys gynull 1639, yr eglwys Anghydffurfiol gyntaf yng Nghymru, Walter Cradoc a Morgan Llwyd, a gwasanaeth olaf y Tabernacl yn 2025.',
+     'town-llanfaches.html'),
+    ("2026-12-24", 'Jesus College 20: the Page Has Grown', 'Coleg Iesu 20: Mae’r Dudalen wedi Tyfu',
+     "The page on Jesus College 20, the little Welsh book of about 1400, has grown: the daughters of Brychan, the lines from Macsen and Cunedda, Rhodri Mawr and the princes, Gerald of Wales on the bards’ books of descent, and how the genealogies reached print in 1887.",
+     'Mae tudalen Coleg Iesu 20, y llyfr bach Cymraeg o tua 1400, wedi tyfu: merched Brychan, llinachau Macsen a Chunedda, Rhodri Mawr a’r tywysogion, Gerallt Gymro ar lyfrau achau’r beirdd, a sut y daeth yr achau i brint yn 1887.',
+     'book-jesus-20.html'),
     ("2026-12-24", "The Stone Circles of Montgomeryshire, Ceredigion and Radnorshire", "Cylchoedd Cerrig Maldwyn, Ceredigion a Maesyfed",
      "More Monuments of Wales, ten Bronze Age stone circles on three new pages: Cerrig Caerau and Lled Croen yr Ych above Llanbrynmair, with Llyn y Tarw and Cefn Llydan; Moel y Llyn, Hirnant and Bryn y Gorlan in the hills of Ceredigion; and Cefn Wylfre, Gelli Hill, Fowler’s Arm Chair and Banc y Celyn round the Wye and the Ithon.",
      "Rhagor o Henebion Cymru, deg cylch cerrig o’r Oes Efydd ar dair tudalen newydd: Cerrig Caerau a Lled Croen yr Ych uwchben Llanbrynmair, gyda Llyn y Tarw a Chefn Llydan; Moel y Llyn, Hirnant a Bryn y Gorlan ym mryniau Ceredigion; a Chefn Wylfre, Gelli Hill, Fowler’s Arm Chair a Banc y Celyn o gwmpas Gwy ac Ieithon.",
