@@ -1554,7 +1554,7 @@ ADD["town:town-rhymney"] = dict(
         "with Sonny Terry.[[cite:f10b-nc-rhymney]]",
         "The song was taken up by the Byrds, Bob Dylan, Judy Collins, John Denver and many more, and in 2014 the Rhyl band "
         "the Alarm sang it with the BBC National Orchestra of Wales. Davies himself named the General Strike, and the "
-        "disaster at Senghennydd in 1913, when 439 men and boys died lower down the valley, among the things that moved "
+        "disaster at Senghenydd in 1913, when 439 men and boys died lower down the valley, among the things that moved "
         "him to write.[[cite:f10b-nc-rhymney]] Yet the hills above the town were in his poems too: in ‘The Curlews of Blaen Rhymni’ he remembered walking alone on the mountain way, listening ‘To curlew calling curlew in hollows far away’. ‘Any subject which has not man at its core is anathema to me,’ he wrote in his diary, and the people of Rhymney were always at the heart of his work.[[cite:f10b-nc-rhymney]]",
         "## Thomas Jones, a Son of Rhymney",
         "Rhymney also gave Wales one of its great public servants. Thomas Jones was born in the town on 27 September "

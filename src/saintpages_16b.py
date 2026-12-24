@@ -29,27 +29,27 @@ _LIBREES = ("W. J. Rees, Lives of the Cambro British Saints (1853), the old text
 _ID = "saints-of-anglesey"
 _EN = "The Saints of Anglesey"
 _CY = "Saint Môn"
-_SEN = ("Six saints of Môn known by their churches: Anef of Coedana and Caian of Tregaian, of the family of Caw; "
-        "Llecheu, a son of Brychan; Bigail of Llanfigel; Cynfarwy of Llechgynfarwy; and Rhwydrys of Llanrhwydrys, "
-        "son of a king of Connaught.")
-_SCY = ("Chwe sant o Fôn a adwaenir wrth eu heglwysi: Anef o Goedana a Chaian o Dregaian, o deulu Caw; Llecheu, un o "
-        "feibion Brychan; Bigail o Lanfigel; Cynfarwy o Lechgynfarwy; a Rhwydrys o Lanrhwydrys, mab i frenin "
-        "Connacht.")
+_SEN = ("Seven saints of Môn known by their churches: Anef of Coedana and Caian of Tregaian, of the family of Caw; "
+        "Llecheu, a son of Brychan; Bigail of Llanfigel; Cynfarwy of Llechgynfarwy; Rhwydrys of Llanrhwydrys, "
+        "son of a king of Connaught; and Euddog of Llaneuddog.")
+_SCY = ("Saith sant o Fôn a adwaenir wrth eu heglwysi: Anef o Goedana a Chaian o Dregaian, o deulu Caw; Llecheu, un o "
+        "feibion Brychan; Bigail o Lanfigel; Cynfarwy o Lechgynfarwy; Rhwydrys o Lanrhwydrys, mab i frenin "
+        "Connacht; ac Euddog o Laneuddog.")
 
 PEOPLE = [
     P(_ID, "saints", "fl. 6th century", _EN, _CY,
-      "Six saints of the churches of Môn",
-      "Chwe sant eglwysi Môn",
+      "Seven saints of the churches of Môn",
+      "Saith sant eglwysi Môn",
       "", "faith", _SEN, _SCY, [_SEN], [_SCY]),
 ]
 
 LONG = {
     _ID: dict(en=[
-        "Môn, the island of Anglesey, is a land of small churches, and many of them keep the names of saints known to the genealogies and the calendars and to little else. This page gathers six of them. Anef of Coedana and Caian of Tregaian are counted among the children of Caw, the family that came from the North and settled in Môn, and Llecheu, a son of Brychan, is linked with Tregaian too. Bigail is the saint of Llanfigel, Cynfarwy of Llechgynfarwy, and Rhwydrys, the son of a king of Connaught, of Llanrhwydrys in the far north-west. Their churches, their feast days, a standing stone, rocks in the sea and a small island keep them in the record.[[cite:sp-anglesey-anef,sp-anglesey-caian,sp-anglesey-llecheu,sp-anglesey-bigail,sp-anglesey-cynfarwy,sp-anglesey-rhwydrys]]",
-        "|| Saints | Anef of Coedana; Bigail of Llanfigel; Caian of Tregaian; Cynfarwy of Llechgynfarwy; Llecheu of Tregaian; Rhwydrys of Llanrhwydrys",
-        "|| Other forms | Ane; Bigel, Bugail; Cynwarwy; Rhwydrus",
+        "Môn, the island of Anglesey, is a land of small churches, and many of them keep the names of saints known to the genealogies and the calendars and to little else. This page gathers seven of them. Anef of Coedana and Caian of Tregaian are counted among the children of Caw, the family that came from the North and settled in Môn, and Llecheu, a son of Brychan, is linked with Tregaian too. Bigail is the saint of Llanfigel, Cynfarwy of Llechgynfarwy, and Rhwydrys, the son of a king of Connaught, of Llanrhwydrys in the far north-west. Euddog had a chapel at Llaneuddog, near Traeth Dulas. Their churches, their feast days, a standing stone, rocks in the sea and a small island keep them in the record.[[cite:sp-anglesey-anef,sp-anglesey-caian,sp-anglesey-llecheu,sp-anglesey-bigail,sp-anglesey-cynfarwy,sp-anglesey-rhwydrys,sp-saints-of-anglesey-add-euddog]]",
+        "|| Saints | Anef of Coedana; Bigail of Llanfigel; Caian of Tregaian; Cynfarwy of Llechgynfarwy; Euddog of Llaneuddog; Llecheu of Tregaian; Rhwydrys of Llanrhwydrys",
+        "|| Other forms | Ane; Bigel, Bugail; Cynwarwy; Eiddog; Rhwydrus",
         "|| Families | Anef and Caian, sons of Caw; Caian and Llecheu, sons of Brychan in other lists; Cynfarwy, son of Awy ab Llehenog; Rhwydrys, son of Rhwydrim, king of Connaught",
-        "|| Churches | Coedana, under Llangwyllog; Llanfigel, under Llanfachraeth; Tregaian, under Llangefni; Llechgynfarwy; Llanrhwydrys, under Llanfairynghornwy",
+        "|| Churches | Coedana, under Llangwyllog; Llanfigel, under Llanfachraeth; Tregaian, under Llangefni; Llechgynfarwy; Llanrhwydrys, under Llanfairynghornwy; Llaneuddog, in Llanwenllwyfo",
         "|| Feast days | Cynfarwy, 7 or 8 November; Caian, 25 September, with the wake at Tregaian on 1 or 15 November; Rhwydrys, All Saints’ Day; Bigail, 1 November",
         "|| Stones and islands | Maen Llechgynfarwy; Maen Bigel; Ynys Bigel, the West Mouse",
         "## The Children of Caw",
@@ -88,17 +88,19 @@ LONG = {
         "Rhwydrys, or Rhwydrus, was the son of Rhwydrim, also written Rhwydrhieni or Rhodrem, king of Connaught in Ireland. He is the patron of Llanrhwydrys, a church under Llanfairynghornwy in the far north-west of Anglesey, where his festival was kept on All Saints’ Day, or on the first Sunday in November.[[cite:sp-anglesey-rhwydrys]]",
         "Henry Rowlands, in his Mona Antiqua, held that he came from Ireland to Anglesey at the same time as Saint Rhuddlad, the patron of Llanrhyddlad, a church at the foot of Moel Rhyddlad, one of the highest hills of the island. Rhuddlad’s festival, 4 September, stands in the calendars in Peniarth MS. 172, Additional MS. 14,882, the Iolo Manuscripts, Allwydd Paradwys and the Prymers of 1618 and 1633.[[cite:sp-anglesey-rhwydrys]]",
         "In the Valor Ecclesiasticus of 1535 the church is called Llan Rodris. Sir John Rhŷs traced the saint’s name to an early form, Redo-rostus. Hugh Owen, in Yr Henafiaethydd, printed at Amlwch in 1890, set down the account told in the district, that the church was founded by an old fisherman of the place named Rhys, whose net, rhwyd, of his own making, brought him greater hauls than those of all the other fishermen.[[cite:sp-anglesey-rhwydrys]]",
+        "## Saint Euddog of Llaneuddog",
+        "Euddog, also written Eiddog, had a chapel called Llaneuddog near Traeth Dulas, in the parish of Llanwenllwyfo, in Anglesey. When the Lives of the British Saints were written nothing of the chapel was left, but a farm close by still bore the name Llaneiddog or Llanoiddog. A poem written about 1600 calls on Euddog as one of the saints of Anglesey.[[cite:sp-saints-of-anglesey-add-euddog]]",
         "## Cybi and Seiriol",
         "These small churches stand in the island of the two great saints of Môn, Cybi and Seiriol, who each have a page of their own on this site. The Life of Cybi tells how King Maelgwn, after a contest he could not win against the servant of God, ‘granted his castle to Almighty God, and holy Cybi, as an offering of perpetual alms’, and that there Cybi ‘slept with Christ in great honour’. Seiriol’s church was at Penmon, in the east of the island, and the Prior of Penmon was one of the three spiritual lords of Anglesey.[[cite:sp-anglesey-cybilife,sp-anglesey-seiriol]]",
         "Anglesey tradition holds that Cybi and Seiriol used to meet at midday at the wells of Clorach, in the parish of Llandyfrydog, about midway between Holyhead and Penmon. Cybi, walking east in the morning and west in the afternoon, always had the sun in his face and grew tanned, while Seiriol walked with his back to the sun and kept his fair skin, and so they are called Seiriol Wyn, the Fair, and Cybi Felyn, the Tawny. The two wells, Ffynnon Gybi and Ffynnon Seiriol, stood opposite each other on either side of the road from Llanerchymedd, about a mile and a half east of the village, and people went to them for the cure of many diseases. Ffynnon Gybi was filled up about 1840, when a new bridge was built.[[cite:sp-anglesey-cybi,sp-anglesey-seiriol]]",
         "## One Island, Many Saints",
-        "Together the six saints of this page show how thickly Môn was sown with holy places. Sons of Caw, given land by the kings of Gwynedd, sons of Brychan, a son of a king of Connaught and a saint whose name is also written Bugail, the shepherd, each left a name on the island: on the chapel of Coedana and the chapel of Tregaian, on the stone of Llechgynfarwy, on rocks and an island in the western sea, and on the church of Llanrhwydrys. The Welsh calendars, Browne Willis and Angharad Llwyd kept their days, and their names still stand on the map of Anglesey.[[cite:sp-anglesey-anef,sp-anglesey-caian,sp-anglesey-llecheu,sp-anglesey-bigail,sp-anglesey-cynfarwy,sp-anglesey-rhwydrys]]",
+        "Together the seven saints of this page show how thickly Môn was sown with holy places. Sons of Caw, given land by the kings of Gwynedd, sons of Brychan, a son of a king of Connaught and a saint whose name is also written Bugail, the shepherd, each left a name on the island: on the chapel of Coedana and the chapel of Tregaian, on the stone of Llechgynfarwy, on rocks and an island in the western sea, on the church of Llanrhwydrys, and on the farm of Llaneiddog by Traeth Dulas. The Welsh calendars, Browne Willis and Angharad Llwyd kept their days, and their names still stand on the map of Anglesey.[[cite:sp-anglesey-anef,sp-anglesey-caian,sp-anglesey-llecheu,sp-anglesey-bigail,sp-anglesey-cynfarwy,sp-anglesey-rhwydrys,sp-saints-of-anglesey-add-euddog]]",
     ], cy=[
-        "Mae Môn yn wlad o eglwysi bychain, ac mae llawer ohonynt yn cadw enwau saint a adwaenir gan yr achau a’r calendrau a phrin ddim arall. Mae’r dudalen hon yn casglu chwech ohonynt. Cyfrifir Anef o Goedana a Chaian o Dregaian ymhlith plant Caw, y teulu a ddaeth o’r Gogledd ac a ymsefydlodd ym Môn, a chysylltir Llecheu, un o feibion Brychan, â Thregaian hefyd. Bigail yw sant Llanfigel, Cynfarwy sant Llechgynfarwy, a Rhwydrys, mab i frenin Connacht, sant Llanrhwydrys ym mhen pellaf y gogledd-orllewin. Mae eu heglwysi, eu dyddiau gŵyl, maen hir, creigiau yn y môr ac ynys fechan yn eu cadw ar gof.[[cite:sp-anglesey-anef,sp-anglesey-caian,sp-anglesey-llecheu,sp-anglesey-bigail,sp-anglesey-cynfarwy,sp-anglesey-rhwydrys]]",
-        "|| Saint | Anef o Goedana; Bigail o Lanfigel; Caian o Dregaian; Cynfarwy o Lechgynfarwy; Llecheu o Dregaian; Rhwydrys o Lanrhwydrys",
-        "|| Ffurfiau eraill | Ane; Bigel, Bugail; Cynwarwy; Rhwydrus",
+        "Mae Môn yn wlad o eglwysi bychain, ac mae llawer ohonynt yn cadw enwau saint a adwaenir gan yr achau a’r calendrau a phrin ddim arall. Mae’r dudalen hon yn casglu saith ohonynt. Cyfrifir Anef o Goedana a Chaian o Dregaian ymhlith plant Caw, y teulu a ddaeth o’r Gogledd ac a ymsefydlodd ym Môn, a chysylltir Llecheu, un o feibion Brychan, â Thregaian hefyd. Bigail yw sant Llanfigel, Cynfarwy sant Llechgynfarwy, a Rhwydrys, mab i frenin Connacht, sant Llanrhwydrys ym mhen pellaf y gogledd-orllewin. Roedd gan Euddog gapel yn Llaneuddog, ger Traeth Dulas. Mae eu heglwysi, eu dyddiau gŵyl, maen hir, creigiau yn y môr ac ynys fechan yn eu cadw ar gof.[[cite:sp-anglesey-anef,sp-anglesey-caian,sp-anglesey-llecheu,sp-anglesey-bigail,sp-anglesey-cynfarwy,sp-anglesey-rhwydrys,sp-saints-of-anglesey-add-euddog]]",
+        "|| Saint | Anef o Goedana; Bigail o Lanfigel; Caian o Dregaian; Cynfarwy o Lechgynfarwy; Euddog o Laneuddog; Llecheu o Dregaian; Rhwydrys o Lanrhwydrys",
+        "|| Ffurfiau eraill | Ane; Bigel, Bugail; Cynwarwy; Eiddog; Rhwydrus",
         "|| Teuluoedd | Anef a Chaian, meibion Caw; Caian a Llecheu, meibion Brychan mewn rhestrau eraill; Cynfarwy, mab Awy ab Llehenog; Rhwydrys, mab Rhwydrim, brenin Connacht",
-        "|| Eglwysi | Coedana, dan Langwyllog; Llanfigel, dan Lanfachraeth; Tregaian, dan Langefni; Llechgynfarwy; Llanrhwydrys, dan Lanfairynghornwy",
+        "|| Eglwysi | Coedana, dan Langwyllog; Llanfigel, dan Lanfachraeth; Tregaian, dan Langefni; Llechgynfarwy; Llanrhwydrys, dan Lanfairynghornwy; Llaneuddog, ym mhlwyf Llanwenllwyfo",
         "|| Dyddiau gŵyl | Cynfarwy, 7 neu 8 Tachwedd; Caian, 25 Medi, a’r wylmabsant yn Nhregaian ar 1 neu 15 Tachwedd; Rhwydrys, Gŵyl yr Holl Saint; Bigail, 1 Tachwedd",
         "|| Meini ac ynysoedd | Maen Llechgynfarwy; Maen Bigel; Ynys Bigel, y West Mouse",
         "## Plant Caw",
@@ -137,11 +139,13 @@ LONG = {
         "Roedd Rhwydrys, neu Rhwydrus, yn fab i Rhwydrim, a ysgrifennir hefyd Rhwydrhieni neu Rhodrem, brenin Connacht yn Iwerddon. Ef yw nawddsant Llanrhwydrys, eglwys dan Lanfairynghornwy ym mhen pellaf gogledd-orllewin Môn, lle cedwid ei ŵyl ar Ŵyl yr Holl Saint, neu ar y Sul cyntaf o Dachwedd.[[cite:sp-anglesey-rhwydrys]]",
         "Barnodd Henry Rowlands, yn ei Mona Antiqua, iddo ddod o Iwerddon i Fôn yr un pryd â Sant Rhuddlad, nawddsant Llanrhyddlad, eglwys wrth droed Moel Rhyddlad, un o fryniau uchaf yr ynys. Mae gŵyl Rhuddlad, 4 Medi, yn y calendrau yn llawysgrif Peniarth 172, Llawysgrif Ychwanegol 14,882, Llawysgrifau Iolo, Allwydd Paradwys a Phrymerau 1618 a 1633.[[cite:sp-anglesey-rhwydrys]]",
         "Yn y Valor Ecclesiasticus yn 1535 gelwir yr eglwys yn Llan Rodris. Olrheiniodd Syr John Rhŷs enw’r sant i ffurf gynnar, Redo-rostus. Cofnododd Hugh Owen, yn Yr Henafiaethydd, a argraffwyd yn Amlwch yn 1890, yr hanes a adroddid yn yr ardal, mai hen bysgotwr o’r lle o’r enw Rhys a sefydlodd yr eglwys, a bod ei rwyd, o’i waith ei hun, yn dal mwy o bysgod na rhwydau’r holl bysgotwyr eraill.[[cite:sp-anglesey-rhwydrys]]",
+        "## Sant Euddog o Laneuddog",
+        "Roedd gan Euddog, a ysgrifennir hefyd Eiddog, gapel o’r enw Llaneuddog ger Traeth Dulas, ym mhlwyf Llanwenllwyfo, ym Môn. Pan ysgrifennwyd y Lives of the British Saints nid oedd dim o’r capel ar ôl, ond roedd fferm gerllaw yn dal i ddwyn yr enw Llaneiddog neu Llanoiddog. Mae cerdd a ysgrifennwyd tua 1600 yn galw ar Euddog fel un o saint Môn.[[cite:sp-saints-of-anglesey-add-euddog]]",
         "## Cybi a Seiriol",
         "Saif yr eglwysi bychain hyn yn ynys dau sant mawr Môn, Cybi a Seiriol, sydd â thudalen yr un ar y wefan hon. Mae Buchedd Cybi yn adrodd sut y rhoddodd y Brenin Maelgwn, wedi ymryson na allai ei ennill yn erbyn gwas Duw, ei gaer i Dduw Hollalluog ac i Gybi sanctaidd yn offrwm o elusen dragwyddol, ac mai yno yr hunodd Cybi gyda Christ mewn anrhydedd mawr. Roedd eglwys Seiriol ym Mhenmon, yn nwyrain yr ynys, ac roedd Prior Penmon yn un o dri arglwydd ysbrydol Môn.[[cite:sp-anglesey-cybilife,sp-anglesey-seiriol]]",
         "Yn ôl traddodiad Môn byddai Cybi a Seiriol yn cyfarfod ganol dydd wrth ffynhonnau Clorach, ym mhlwyf Llandyfrydog, tua hanner ffordd rhwng Caergybi a Phenmon. Roedd Cybi, wrth gerdded tua’r dwyrain yn y bore a thua’r gorllewin yn y prynhawn, â’r haul yn ei wyneb bob amser a daeth yn felynddu, tra cerddai Seiriol â’i gefn at yr haul a chadw ei groen golau, ac felly y’u gelwir yn Seiriol Wyn a Chybi Felyn. Safai’r ddwy ffynnon, Ffynnon Gybi a Ffynnon Seiriol, gyferbyn â’i gilydd bob ochr i’r ffordd o Lannerch-y-medd, tua milltir a hanner i’r dwyrain o’r pentref, ac âi pobl atynt i wella o lawer o glefydau. Llanwyd Ffynnon Gybi tua 1840, pan godwyd pont newydd.[[cite:sp-anglesey-cybi,sp-anglesey-seiriol]]",
         "## Un Ynys, Llawer o Saint",
-        "Gyda’i gilydd mae chwe sant y dudalen hon yn dangos mor drwchus yr heuwyd Môn â lleoedd sanctaidd. Gadawodd meibion Caw, a gafodd dir gan frenhinoedd Gwynedd, meibion Brychan, mab i frenin Connacht a sant yr ysgrifennir ei enw hefyd yn Bugail, bob un enw ar yr ynys: ar gapel Coedana a chapel Tregaian, ar faen Llechgynfarwy, ar greigiau ac ynys yn y môr gorllewinol, ac ar eglwys Llanrhwydrys. Cadwodd calendrau Cymru, Browne Willis ac Angharad Llwyd eu dyddiau, ac mae eu henwau’n dal ar fap Môn.[[cite:sp-anglesey-anef,sp-anglesey-caian,sp-anglesey-llecheu,sp-anglesey-bigail,sp-anglesey-cynfarwy,sp-anglesey-rhwydrys]]",
+        "Gyda’i gilydd mae saith sant y dudalen hon yn dangos mor drwchus yr heuwyd Môn â lleoedd sanctaidd. Gadawodd meibion Caw, a gafodd dir gan frenhinoedd Gwynedd, meibion Brychan, mab i frenin Connacht a sant yr ysgrifennir ei enw hefyd yn Bugail, bob un enw ar yr ynys: ar gapel Coedana a chapel Tregaian, ar faen Llechgynfarwy, ar greigiau ac ynys yn y môr gorllewinol, ar eglwys Llanrhwydrys, ac ar fferm Llaneiddog ger Traeth Dulas. Cadwodd calendrau Cymru, Browne Willis ac Angharad Llwyd eu dyddiau, ac mae eu henwau’n dal ar fap Môn.[[cite:sp-anglesey-anef,sp-anglesey-caian,sp-anglesey-llecheu,sp-anglesey-bigail,sp-anglesey-cynfarwy,sp-anglesey-rhwydrys,sp-saints-of-anglesey-add-euddog]]",
     ], refs=[BARING]),
 }
 
@@ -210,6 +214,10 @@ CITES["sp-anglesey-cybilife"] = dict(short=("Lives of the Welsh Saints: Cybi", "
     note=("King Maelgwn reigned over the provinces of North Wales; his hound chased a goat to the cottage of Saint Cybi; ‘there arose a contest between king Maelgwn and Saint Cybi; but he could not resist the servant of God. And therefore he granted his castle to Almighty God, and holy Cybi, as an offering of perpetual alms, who there slept with Christ in great honour, on the sixth of the Ides of November.’",
           "Roedd y Brenin Maelgwn yn teyrnasu ar daleithiau Gogledd Cymru; erlidiodd ei gi afr hyd at gaban Cybi Sant; bu ymryson rhwng y Brenin Maelgwn a Chybi Sant, ond ni allai wrthsefyll gwas Duw, ac am hynny rhoddodd ei gaer i Dduw Hollalluog ac i Gybi sanctaidd yn offrwm o elusen dragwyddol, ac yno yr hunodd gyda Christ mewn anrhydedd mawr, ar y chweched o Idau Tachwedd."),
     url=_HOW + "lives-of-the-saints-cybi", url_cy=_HOWCY + "lives-of-the-saints-cybi", lang="en")
+
+_c("sp-saints-of-anglesey-add-euddog", "The Lives of the British Saints, vol. II, pp. 467–468: S. Euddog, Confessor", _LBS2,
+   "There was formerly a chapel called Llaneuddog, near Traeth Dulas, in the parish of Llanwenllwyfo, Anglesey; it stood near a farm still called Llaneiddog or Llanoiddog, but there are now no remains of it; S. Euddog or Eiddog is invoked as one of the saints of Anglesey in a poem written circa 1600 (Yr Haul, 1882, p. 561).",
+   "Roedd gynt gapel o’r enw Llaneuddog, ger Traeth Dulas, ym mhlwyf Llanwenllwyfo, Môn; safai ger fferm a elwir o hyd yn Llaneiddog neu Llanoiddog, ond nid oes dim ohono ar ôl bellach; gelwir ar Sant Euddog neu Eiddog fel un o saint Môn mewn cerdd a ysgrifennwyd tua 1600 (Yr Haul, 1882, t. 561).")
 
 REGION = {
     _ID: dict(region="gwynedd", feast=None, places=[], y=550),
