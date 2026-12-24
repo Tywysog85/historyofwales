@@ -1,13 +1,15 @@
-"""In Brief boxes for the two Facebook-topic pages of 24 December (writer A)."""
+# -*- coding: utf-8 -*-
+"""In Brief box for a page Ifan posts on Facebook on 24 December 2026 (Writer A): Gwenallt, David James Jones
+(1899–1968), poet, who died at Aberystwyth on 24 December 1968."""
+
 BRIEF = {
-    "story-grindell-matthews-tor-clawdd.html": dict(
-        en="Harry Grindell Matthews (1880–1941) was the inventor whom the newspapers called Death Ray Matthews. In September 1911 he spoke by wireless to an aeroplane flying from Ely, in Cardiff, and in 1912 the Western Mail printed a message spoken into his apparatus at Newport. He showed his ray to the government in 1924, and wrote on the clouds over Hampstead in 1930. From 1934 he lived and worked at Tor Clawdd, on the mountain above Clydach, north of Swansea, and he died there on 11 September 1941.",
-        cy="Harry Grindell Matthews (1880–1941) oedd y dyfeisiwr a alwai’r papurau’n Death Ray Matthews. Ym mis Medi 1911 siaradodd drwy’r diwifr ag awyren a hedfanai o Drelái, Caerdydd, ac yn 1912 argraffodd y Western Mail neges a lefarwyd i mewn i’w beiriant yng Nghasnewydd. Dangosodd ei belydr i’r llywodraeth yn 1924, ac ysgrifennodd ar y cymylau uwchben Hampstead yn 1930. O 1934 bu’n byw ac yn gweithio yn Nhor Clawdd, ar y mynydd uwchben Clydach, i’r gogledd o Abertawe, ac yno y bu farw ar 11 Medi 1941.",
-        about=dict(jobTitle="Inventor and electrical engineer", events=[("Grindell Matthews speaks by wireless to an aeroplane in flight", "1911", "Cardiff"), ("Grindell Matthews builds his laboratory at Tor Clawdd", "1934", "Clydach")],
-                   alternateName=["Harry Grindell Matthews", "Harry Grindell-Matthews", "Death Ray Matthews", "Tor Clawdd"], homeLocation="Tor Clawdd, Clydach, Swansea")),
-    "story-george-auger-cardiff-giant.html": dict(
-        en="George Auger, the Cardiff Giant, was born William Henry Auger at 48 Gough Street, in Temperance Town beside Cardiff station, on 27 December 1881. His mother came from Llanwenarth, near Abergavenny. He went to New York with Barnum and Bailey’s circus in 1904, then wrote a play, Jack the Giant Killer, and starred in it. In November 1908 he brought it home to the Cardiff Empire. He led the Wallabies out at Newport that December, and played at Maesteg in April 1909. He died in New York in 1922.",
-        cy="Ganed George Auger, Cawr Caerdydd, yn William Henry Auger yn 48 Gough Street, yn Temperance Town wrth ymyl gorsaf Caerdydd, ar 27 Rhagfyr 1881. O Lanwenarth, ger y Fenni, y dôi ei fam. Aeth i Efrog Newydd gyda syrcas Barnum a Bailey yn 1904, yna ysgrifennodd ddrama, Jack the Giant Killer, a chwarae’r brif ran ynddi. Ym mis Tachwedd 1908 daeth â hi adref i’r Empire yng Nghaerdydd. Arweiniodd y Wallabies i’r cae yng Nghasnewydd y mis Rhagfyr hwnnw, a pherfformiodd ym Maesteg ym mis Ebrill 1909. Bu farw yn Efrog Newydd yn 1922.",
-        about=dict(jobTitle="Actor and playwright", events=[("George Auger plays the Cardiff Empire in Jack the Giant Killer", "1908", "Cardiff")],
-                   alternateName=["George Auger", "William Henry Auger", "Captain George Auger", "The Cardiff Giant"], homeLocation=None)),
+    "person-gwenallt.html": dict(
+        en="Gwenallt, David James Jones (1899–1968), was one of the great Cymraeg poets of the twentieth century. Born in Pontardawe on 18 May 1899 and raised in Allt-wen, the son of a tinplate worker from Rhydcymerau in Carmarthenshire, he went to Wormwood Scrubs and Dartmoor as a conscientious objector in 1917–19. He won the National Eisteddfod Chair at Swansea in 1926 with Y Mynach and at Bangor in 1931 with Breuddwyd y Bardd, and his Y Sant was judged the best at Treorchy in 1928. His books Ysgubau’r Awen, Cnoi Cil, Eples, Gwreiddiau and Y Coed speak of Wales, of industry and of faith. He taught at Aberystwyth from 1927 to 1966, was the first editor of Taliesin in 1961, and died at Aberystwyth on 24 December 1968.",
+        cy="Roedd Gwenallt, David James Jones (1899–1968), yn un o feirdd Cymraeg mawr yr ugeinfed ganrif. Fe’i ganed ym Mhontardawe ar 18 Mai 1899 a’i fagu yn yr Allt-wen, yn fab i weithiwr alcam o Rydcymerau yn Sir Gaerfyrddin, ac aeth i Wormwood Scrubs a Dartmoor yn wrthwynebydd cydwybodol yn 1917–19. Enillodd Gadair yr Eisteddfod Genedlaethol yn Abertawe yn 1926 ag Y Mynach ac ym Mangor yn 1931 â Breuddwyd y Bardd, a barnwyd ei awdl Y Sant yn orau yn Nhreorci yn 1928. Mae ei gyfrolau Ysgubau’r Awen, Cnoi Cil, Eples, Gwreiddiau ac Y Coed yn sôn am Gymru, am ddiwydiant ac am ffydd. Bu’n dysgu yn Aberystwyth o 1927 hyd 1966, ef oedd golygydd cyntaf Taliesin yn 1961, a bu farw yn Aberystwyth ar 24 Rhagfyr 1968.",
+        about=dict(jobTitle="Poet, critic and scholar; reader in Welsh at Aberystwyth", alternateName=["David James Jones", "D. Gwenallt Jones"],
+                   homeLocation=["Pontardawe", "Allt-wen", "Aberystwyth"],
+                   events=[("Gwenallt is born", "1899-05-18", "Pontardawe"),
+                           ("Gwenallt wins the National Eisteddfod Chair with Y Mynach", "1926", "Swansea"),
+                           ("Gwenallt wins the National Eisteddfod Chair with Breuddwyd y Bardd", "1931", "Bangor"),
+                           ("Gwenallt dies", "1968-12-24", "Aberystwyth")])),
 }

@@ -12,7 +12,7 @@ Welsh name words in English headings (ap, ab, ferch, y, yr) stay small: "Rhys ap
 import re
 
 SMALL = set("a an the and but or nor for yet as at by in of on per to via vs v from into onto with upon than".split())
-NAME_SMALL = set("ap ab ferch verch fab vab y yr ’r 'r de du la le van von der da fy dy ei ein eich eu yn ar o ac ag â gan gyda mewn dros heb".split())   # Welsh small words, in names and Welsh phrases
+NAME_SMALL = set("ap ab ferch verch fab vab y yr ’r 'r a’r a'r i’r i'r o’r o'r de du la le van von der da fy dy ei ein eich eu yn ar o ac ag â gan gyda mewn dros heb".split())   # Welsh small words, in names and Welsh phrases
 NAME_WORD = re.compile(r"(?<=[A-Za-zÀ-ÿŵŷ]) (Ferch|Verch|Ap|Ab|Fab|Vab) (?=[A-ZÀ-ÝŴŶ])")
 
 
