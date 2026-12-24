@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-24", "Saith Maen, the Tegernacus Stone and Sampson's Jack", "Saith Maen, Maen Tegernacus a Sampson's Jack",
+     "More Monuments of Wales: Saith Maen, the row of seven stones above the upper Tawe, with the Dorwen stone above the Twrch; the stone on Gelligaer Common, the site of the Tegernacus stone on Cefn y Brithdir and the Nant Crew pillar of Vaynor; and Sampson's Jack, 3.2 metres tall below Cefn Bryn in Gower, with its neighbour at Ty'r Coed.",
+     "Rhagor o Henebion Cymru: Saith Maen, y rhes o saith maen uwchben blaen Tawe, gyda maen Dorwen uwchben y Twrch; y maen ar Gomin Gelli-gaer, safle maen Tegernacus ar Gefn y Brithdir a cholofn Nant Crew yn y Faenor; a Sampson's Jack, 3.2 metr o uchder islaw Cefn Bryn yng Ngŵyr, gyda’i gymydog yn Nhy'r Coed.",
+     "place-saith-maen-and-the-dorwen-stone-of-the-upper-tawe.html"),
     ("2026-12-24", 'The Red Book of Hergest: Gildas, Proverbs, Husbandry and the Image of the World', 'Llyfr Coch Hergest: Gildas, Diarhebion, Hwsmonaeth a Delw y Byd',
      'The last ten short pieces of the Red Book of Hergest now have their full story: the Welsh Image of the World and the distance to heaven, the chronicle from Adam to 1318 with the wars of Madog ap Llywelyn and Llywelyn Bren, the hosts that went to Llychlyn, the sayings of Gildas and of Saint Augustine, the three strong men, the proverbs of Hen Gyrys of Iâl, the Welsh book of husbandry and the bardic grammar of the master poets. Every poem and old text on the site is now a full read.',
      'Mae gan ddeg darn byr olaf Llyfr Coch Hergest eu stori lawn: Delw y Byd Cymraeg a’r pellter i’r nef, y cronicl o Adda hyd 1318 gyda rhyfeloedd Madog ap Llywelyn a Llywelyn Bren, y lluoedd a aeth i Lychlyn, dywediadau Gildas a Sant Awstin, y tri dyn cadarn, diarhebion Hen Gyrys o Iâl, y llyfr hwsmonaeth Cymraeg a gramadeg y penceirddiaid. Mae pob cerdd a hen destun ar y wefan bellach yn ddarlleniad llawn.',

@@ -288,6 +288,8 @@ LONG["saith-maen-and-the-standing-stones-of-llanafanfawr"] = _page([
 
     ("-> story-llanafan-fawr.html | Llanafan Fawr",
      "-> story-llanafan-fawr.html | Llanafan Fawr"),
+    ("-> place-saith-maen-and-the-dorwen-stone-of-the-upper-tawe.html | Saith Maen and the Dorwen Stone of the Upper Tawe",
+     "-> place-saith-maen-and-the-dorwen-stone-of-the-upper-tawe.html | Saith Maen a Maen Dorwen ym Mlaen Tawe"),
     ("-> person-afan-buellt.html | Saint Afan Buellt",
      "-> person-afan-buellt.html | Afan Buellt Sant"),
     ("-> place-cantref-buellt.html | The Cantref of Buellt",

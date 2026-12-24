@@ -2,6 +2,9 @@
 # (Welsh captions: tools/gallery_cy.json; left out: tools/gallery_skip.json).
 # id -> (Commons file name, author, licence, licence link, what it shows EN, CY, width, height)
 GALLERY = {
+# Monuments of Wales, batch 41: pictures in the text (src/place_long_monuments_95.py, _96.py), 24 December 2026
+ 'mon-dorwen-stone': ('Dorwen standing stone - geograph.org.uk - 4533926.jpg', 'Nigel Davies', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The Dorwen standing stone above the Afon Twrch', 'Maen hir Dorwen uwchben Afon Twrch', 1200, 900),
+ 'mon-tegernacus-replica': ('Replica of the Tegernacus Stone - geograph.org.uk - 4776750.jpg', 'Gareth James', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'A replica of the Tegernacus stone on Cefn y Brithdir', 'Copi o faen Tegernacus ar Gefn y Brithdir', 1280, 960),
 # Monuments of Wales, batch 40: pictures in the text (src/place_long_monuments_92.py, _94.py), 24 December 2026
  'mon-hyddgen-row': ('Afon Hyddgen stone row - geograph.org.uk - 5682704.jpg', 'Sandy Gerrard', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The Afon Hyddgen stone row below Pumlumon', 'Rhes feini Afon Hyddgen islaw Pumlumon', 1264, 1000),
  'mon-hyddgen-covenant-stone': ("One of Owain Glyndwr's Covenant Stones in the valley of the Hyddgen - geograph.org.uk - 5398617.jpg", 'Jeremy Bolwell', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'One of the Covenant Stones in the Hyddgen valley', 'Un o Gerrig y Cyfamod yng nghwm Hyddgen', 640, 480),
