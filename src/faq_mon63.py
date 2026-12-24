@@ -1,0 +1,31 @@
+"""Questions People Ask for the monuments page, batch 30, part 63 (24 Dec 2026): the standing stones of Myddfai,
+Dyffryn Cennen and Caeo, from the page's own text (src/place_long_monuments_63.py)."""
+
+FAQ = {
+    "place-standing-stones-of-myddfai-dyffryn-cennen-and-caeo.html": [
+        ("Where are the standing stones of Myddfai, Dyffryn Cennen and Caeo?",
+         "In the middle of Carmarthenshire, round the middle Tywi. The pair on Mynydd Myddfai is the eastern-most, near the headwaters of the Usk; Bryngwyn is 9.2 miles to its west-south-west and Ffairfach 2.8 miles further on, both by Llandeilo in the community of Dyffryn Cennen; Nant Cilgwyn, in Cynwyl Gaeo, is 9.1 miles north of Bryngwyn.",
+         "Ble mae meini hirion Myddfai, Dyffryn Cennen a Chaeo?",
+         "Yng nghanol Sir Gaerfyrddin, o gwmpas canol Dyffryn Tywi. Y pâr ar Fynydd Myddfai yw’r mwyaf dwyreiniol, ger blaenau Wysg; mae Bryngwyn 9.2 milltir i’r gorllewin-de-orllewin ohono a Ffair-fach 2.8 milltir ymhellach, y ddau ger Llandeilo yng nghymuned Dyffryn Cennen; mae Nant Cilgwyn, yng Nghynwyl Gaeo, 9.1 milltir i’r gogledd o Fryngwyn."),
+        ("How old are the stones?",
+         "Cadw dates Bryngwyn, Ffairfach and Nant Cilgwyn probably to the Bronze Age, c. 2300–800 BC. Its record of the pair on Mynydd Myddfai gives no date.",
+         "Pa mor hen yw’r meini?",
+         "Mae Cadw yn dyddio Bryngwyn, Ffair-fach a Nant Cilgwyn i’r Oes Efydd yn ôl pob tebyg, tua 2300–800 CC. Nid yw ei gofnod am y pâr ar Fynydd Myddfai yn rhoi dyddiad."),
+        ("What are the stones on Mynydd Myddfai like?",
+         "They are a pair. The south-west stone is low and broad, 1.6 metres high, 2.5 metres wide and 0.7 metres deep, with a pointed top. The north-east stone is a flat slab 2.2 metres high, 1.1 metres wide and only 0.1 metres deep, set in the same direction as the other; it is the tallest stone on the page.",
+         "Sut rai yw’r meini ar Fynydd Myddfai?",
+         "Pâr ydynt. Mae’r maen de-orllewinol yn isel ac yn llydan, 1.6 metr o uchder, 2.5 metr o led a 0.7 metr o ddyfnder, â brig pigfain. Mae’r maen gogledd-ddwyreiniol yn slab gwastad 2.2 metr o uchder, 1.1 metr o led a dim ond 0.1 metr o ddyfnder, wedi’i osod i’r un cyfeiriad â’r llall; dyma’r maen talaf ar y dudalen."),
+        ("What happened to the Bryngwyn stone?",
+         "Cadw records that the 2.1-metre pillar was broken about 0.5 metres above its base and has been repaired. It stands 2.5 miles east of Llandeilo, with Garn Goch 1.7 miles to the north-east and Carreg Cennen castle 2.1 miles to the south.",
+         "Beth ddigwyddodd i faen Bryngwyn?",
+         "Mae Cadw yn cofnodi i’r golofn 2.1 metr dorri tua 0.5 metr uwchben ei bôn ac iddi gael ei thrwsio. Saif 2.5 milltir i’r dwyrain o Landeilo, â Garn Goch 1.7 milltir i’r gogledd-ddwyrain a chastell Carreg Cennen 2.1 milltir i’r de."),
+        ("What does Cadw say about the Nant Cilgwyn stone?",
+         "It is a fine quartzitic standing stone, 1.1 metres high, 1 metre thick and 0.7 metres wide, in pasture on the slopes above and north of the Nant Cilgwyn. Cadw adds that such standing stones are assumed to have had some form of religious or ceremonial function. It stands 2.3 miles south of Pumsaint, in the parish of the Dolaucothi gold mines.",
+         "Beth mae Cadw yn ei ddweud am faen Nant Cilgwyn?",
+         "Maen hir cwartsitig gwych ydyw, 1.1 metr o uchder, 1 metr o drwch a 0.7 metr o led, mewn porfa ar y llethrau uwchben Nant Cilgwyn ac i’r gogledd ohoni. Mae Cadw yn ychwanegu y tybir bod gan feini hirion o’r fath ryw swyddogaeth grefyddol neu seremonïol. Saif 2.3 milltir i’r de o Bumsaint, ym mhlwyf mwyngloddiau aur Dolaucothi."),
+        ("What did Samuel Lewis write about Myddfai?",
+         "In 1834 Lewis wrote that in the thirteenth century Myddfai was much frequented by physicians, among them Rhiwallon, who with his three sons made his name by a manuscript treatise on the practice of physic, and that tradition said his descendants practised medicine there till within the memory of people living at the start of the nineteenth century. He also recorded two tumuli in Monks’ Field and thirty small silver coins found near Dol Hywel chapel in 1807.",
+         "Beth ysgrifennodd Samuel Lewis am Fyddfai?",
+         "Yn 1834 ysgrifennodd Lewis fod meddygon yn cyrchu’n fawr i Fyddfai yn y drydedd ganrif ar ddeg, yn eu plith Rhiwallon, a wnaeth enw iddo’i hun, gyda’i dri mab, â llawysgrif ar arfer meddygaeth, a bod traddodiad yn dweud i’w ddisgynyddion arfer meddygaeth yno hyd o fewn cof pobl a oedd yn fyw ar ddechrau’r bedwaredd ganrif ar bymtheg. Cofnododd hefyd ddau dwmpath yng Nghae’r Mynachod a deg ar hugain o ddarnau arian bach a gafwyd ger capel Dôl Hywel yn 1807."),
+    ],
+}

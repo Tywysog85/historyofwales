@@ -1,0 +1,31 @@
+"""Questions People Ask for the monuments page, batch 28, part 58 (24 Dec 2026): the stone circles of Clocaenog,
+Eglwyseg and Cynwyd, from the page's own text (src/place_long_monuments_58.py)."""
+
+FAQ = {
+    "place-stone-circles-of-clocaenog-eglwyseg-and-cynwyd.html": [
+        ("Where are the stone circles of Clocaenog, Eglwyseg and Cynwyd?",
+         "Bryn Beddau circle and the Maen Llwyd standing stone are in the Clocaenog forest, 5.8 miles south-west of Ruthin Castle. Creigiau Eglwyseg circle is on the mountain above the Eglwyseg rocks, 2.1 miles north-north-east of Llangollen and 1.3 miles north-north-east of Castell Dinas Brân. Nant Croes-y-wernen circle is on a knoll in the hills of Cynwyd, 2.9 miles south-south-east of Corwen.",
+         "Ble mae cylchoedd cerrig Clocaenog, Eglwyseg a Chynwyd?",
+         "Mae cylch Bryn Beddau a’r Maen Llwyd yng nghoedwig Clocaenog, 5.8 milltir i’r de-orllewin o Gastell Rhuthun. Mae cylch Creigiau Eglwyseg ar y mynydd uwchben creigiau Eglwyseg, 2.1 milltir i’r gogledd-gogledd-ddwyrain o Langollen ac 1.3 milltir i’r gogledd-gogledd-ddwyrain o Gastell Dinas Brân. Mae cylch Nant Croes-y-wernen ar gnwc ym mryniau Cynwyd, 2.9 milltir i’r de-de-ddwyrain o Gorwen."),
+        ("What does Bryn Beddau mean?",
+         "Bryn y Beddau means the Hill of Graves. Gibson’s edition of Camden’s Britannia, drawing on Edward Lhuyd’s notes, gave the name for the place where the inscribed stone of Clocaenog lay, and J. Lloyd wrote to Lhuyd that ‘The hills abt it have several circles of stones’. Edward Charles, a native of Clocaenog, recorded that people still called that part of the mountain Maen y Beddau.",
+         "Beth yw ystyr Bryn Beddau?",
+         "Bryn lle mae beddau: ‘bryn’ yw bryncyn neu fynydd bach, a ‘beddau’ yw lluosog ‘bedd’. Rhoddodd argraffiad Gibson o Britannia Camden, gan dynnu ar nodiadau Edward Lhuyd, yr enw i’r man lle gorweddai maen arysgrifedig Clocaenog, ac ysgrifennodd J. Lloyd at Lhuyd fod sawl cylch cerrig ar y bryniau o’i gwmpas. Cofnododd Edward Charles, brodor o Glocaenog, fod pobl yn dal i alw’r rhan honno o’r mynydd yn Faen y Beddau."),
+        ("What is the inscribed stone of Clocaenog?",
+         "A massive block of sandstone with inscriptions in ogam and Latin, found on the summit of Bryn-y-Beddau at the grave called Bedd Emlyn. Ellis Davies and R. A. S. Macalister read the Latin as SIMILINI TOVISACI; TOVISACI is the ancestor of the Cymraeg word tywysog, a leader or prince. Lord Bagot moved it to Pool Park about 1813, and it is now in the national collection of Wales.",
+         "Beth yw maen arysgrifedig Clocaenog?",
+         "Bloc mawr o dywodfaen ag arysgrifau mewn ogam a Lladin, a gafwyd ar gopa Bryn y Beddau wrth y bedd a elwir yn Fedd Emlyn. Darllenodd Ellis Davies ac R. A. S. Macalister y Lladin fel SIMILINI TOVISACI; TOVISACI yw hynafiad y gair Cymraeg tywysog, arweinydd neu dywysog. Symudodd yr Arglwydd Bagot ef i Pool Park tua 1813, ac mae bellach yng nghasgliad cenedlaethol Cymru."),
+        ("How big is the Eglwyseg stone circle?",
+         "Cadw records a broken ring of large stones about 16 metres across, with 38 stones in the main circle, a slight bank outside about 1.2 metres wide and 0.3 metres high, and a hollow in the centre. Ellis Davies counted about 40 stones on and near the edge and nearly 30 inside, after the Rev. D. J. Bowen of Ruabon Grammar School and his older pupils cleared the heather in 1926.",
+         "Pa mor fawr yw cylch cerrig Eglwyseg?",
+         "Mae Cadw yn cofnodi cylch toredig o feini mawr tua 16 metr ar draws, â 38 maen yn y prif gylch, clawdd bychan y tu allan tua 1.2 metr o led a 0.3 metr o uchder, a phant yn y canol. Cyfrifodd Ellis Davies tua 40 maen ar yr ymyl ac yn agos ati a bron i 30 y tu mewn, wedi i’r Parch. D. J. Bowen o Ysgol Ramadeg Rhiwabon a’i ddisgyblion hŷn glirio’r grug yn 1926."),
+        ("What is the story of Preseb y Fuwch Frech?",
+         "Preseb y Fuwch Frech, the crib of the freckled cow, was a ring of 15 or 16 stones within less than half a mile of the Clocaenog inscribed stone. Elias Owen recorded that the cow, mother of the Ychen Bannog, filled every pail brought to her with milk until a wicked hag milked her dry with a sieve, after which she left the country and was never seen again.",
+         "Beth yw stori Preseb y Fuwch Frech?",
+         "Cylch o 15 neu 16 maen o fewn llai na hanner milltir i faen arysgrifedig Clocaenog oedd Preseb y Fuwch Frech. Cofnododd Elias Owen fod y fuwch, mam yr Ychen Bannog, yn llenwi pob piser a ddygid ati â llaeth nes i wrach faleisus ei godro’n sych i ogr, ac wedi hynny gadawodd y wlad ac ni welwyd hi byth wedyn."),
+        ("What is Nant Croes-y-wernen circle like?",
+         "Cadw calls it a fine stone circle, about 9.5 metres across, on a knoll south of the Nant Croes-y-wernen, surrounded on all sides by hills, with a break on the west-north-west looking down the valley of the Afon Trystion. Four long, thin slabs still stand and more stones lie under the turf. The Moel Ty-Uchaf circles lie 2.9 miles to the west-south-west.",
+         "Sut le yw cylch Nant Croes-y-wernen?",
+         "Mae Cadw yn ei alw’n gylch cerrig gwych, tua 9.5 metr ar draws, ar gnwc i’r de o Nant Croes-y-wernen, â bryniau o’i gwmpas ar bob tu, a bwlch ar y gorllewin-ogledd-orllewin yn edrych i lawr dyffryn Afon Trystion. Mae pedwar slab hir, tenau yn dal i sefyll ac mae rhagor o feini dan y dywarchen. Mae cylchoedd Moel Ty Uchaf 2.9 milltir i’r gorllewin-de-orllewin."),
+    ],
+}
