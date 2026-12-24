@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-24", 'Taliesin, Urien and the Gododdin', 'Taliesin, Urien a’r Gododdin',
+     'Twelve more old poems now have their full story: Taliesin’s songs to Urien Rheged and his spoils, Mabgyfreu Taliesin and Cadair Teyrnon, the elegy for Cunedda, the gwarchanau of Tudfwlch and Cynfelyn from the Book of Aneirin, the elegy for Geraint son of Erbin at Llongborth, the Song of the Old Man and the dialogue of Myrddin and Taliesin.',
+     'Mae gan ddeuddeg cerdd arall eu stori lawn: caneuon Taliesin i Urien Rheged a’i ysbail, Mabgyfreu Taliesin a Chadair Teyrnon, marwnad Cunedda, gwarchanau Tudfwlch a Chynfelyn o Lyfr Aneirin, marwnad Geraint fab Erbin yn Llongborth, Cân yr Henwr ac ymddiddan Myrddin a Thaliesin.',
+     'text-geraint-fab-erbin.html'),
     ("2026-12-24", "The Fish Stone, the Battle Stone and the Stones of the Usk", "Y Fish Stone, Maen Battle a Meini Wysg",
      "More Monuments of Wales: the Fish Stone at Penmyarth, 4.5 metres tall beside the Usk, with Llwyn-y-fedwen, Cwrt y Gollen and the other stones of Crickhowell and Cwmdu; Carreg Waun Llech, the Pant Serthfa row, Gileston and the Peterstone at Llangynidr, Talybont and Llanhamlach; and the Battle stone on its mound, Maen Richard on Mynydd Epynt and the two stones of Mynydd Illtud by Brecon.",
      "Rhagor o Henebion Cymru: y Fish Stone ym Mhenmyarth, 4.5 metr o uchder ger afon Wysg, gyda Llwyn-y-fedwen, Cwrt y Gollen a meini eraill Crucywel a Chwm-du; Carreg Waun Llech, rhes Pant Serthfa, Gileston a’r Peterstone yn Llangynidr, Tal-y-bont a Llanhamlach; a maen Battle ar ei dwmpath, Maen Richard ar Fynydd Epynt a dau faen Mynydd Illtud ger Aberhonddu.",
@@ -5289,6 +5293,7 @@ if WAITING:
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "2026-12-24|text-geraint-fab-erbin.html": ['texts/marwnad-cunedda', 'texts/cadair-teyrnon', 'texts/gwarchan-tudfwlch', 'texts/gwarchan-cynfelyn', 'texts/mabgyfreu-taliesin', 'texts/yspeil-taliesin', 'texts/canu-i-urien', 'texts/anrheg-urien', 'texts/geraint-fab-erbin', 'texts/can-yr-henwr', 'texts/ymddiddan-myrddin-thaliesin', 'texts/pei-lleas-urien'],
     "2026-12-24|text-pb-marwnad-rhys-gryg.html": ['texts/pb-maredudd-fragment', 'texts/pb-maredudd-aestromrut', 'texts/pb-maredudd-prut', 'texts/pb-maredudd-oesuyrr', 'texts/pb-maredudd-gwalch', 'texts/pb-marwnad-maredudd', 'texts/pb-marwnad-morgan', 'texts/pb-marwnad-bleddyn', 'texts/pb-marwnad-llywelyn-ap-rhys', 'texts/pb-marwnad-blegywryd', 'texts/pb-marwnad-rhys-ap-llywelyn', 'texts/pb-marwnad-madog', 'texts/pb-marwnad-rhys-gryg', 'texts/pb-marwnad-gwen', 'texts/pb-marwnad-rhys-foel-samson', 'texts/pb-marwnad-rhys-ieuanc', 'texts/pb-owain-ap-gruffudd', 'texts/pb-marwnad-cynan', 'texts/pb-owain-goch', 'texts/pb-marwnad-owain-ap-gruffudd', 'texts/einion-ap-madog-gruffudd'],
     "2026-12-24|text-bleddyn-dafydd-ap-gruffudd.html": ['texts/bleddyn-goronwy-ab-ednyfed', 'texts/bleddyn-marwysgafn', 'texts/bleddyn-dafydd-benfras', 'texts/bleddyn-gruffudd-ap-iorwerth', 'texts/bleddyn-hywel-ap-goronwy', 'texts/bleddyn-rhys-ap-maredudd', 'texts/bleddyn-owain-ap-gruffudd', 'texts/bleddyn-dafydd-ap-gruffudd'],
     "2026-12-23|text-phylip-englynion-rhys-ieuanc.html": ['texts/phylip-marwnad-rhys-ieuanc', 'texts/phylip-englynion-rhys-ieuanc', 'texts/phylip-rhys-gryg', 'texts/gruffudd-ap-gwrgenau-englynion', 'texts/einion-wan-marwnad-llywelyn', 'texts/einion-gwalchmai-marwnad-nest', 'texts/einion-gwalchmai-duw-dewin', 'texts/meilir-awdl-i-dduw'],
