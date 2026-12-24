@@ -29,9 +29,6 @@ FIGS = {
     "obw-mountain": fig("Bill Williams' Mountain (Boston Public Library).jpg", "Alexander Gardner, 1867–68", PD,
         "Bill Williams Mountain, Arizona, photographed by Alexander Gardner in 1867–68, fewer than twenty years after it was put on the map",
         "Mynydd Bill Williams, Arizona, mewn ffotograff gan Alexander Gardner yn 1867–68, lai nag ugain mlynedd ar ôl ei roi ar y map", 1500, 1006),
-    "obw-dunes": fig("Alpenglow on Snowy Star Dune and Crestone Peaks (31601451293).jpg", "National Park Service, Patrick Myers", PD,
-        "Snow on the Great Sand Dunes and the Sangre de Cristo mountains, Colorado, today a national park",
-        "Eira ar y Twyni Tywod Mawr a mynyddoedd Sangre de Cristo, Colorado, sydd heddiw’n barc cenedlaethol", 4608, 3456),
 }
 
 CITES = dict([
@@ -121,7 +118,6 @@ P_EN = _own([
     "In the autumn of 1848 John Charles Frémont set out to find a way for a railway over the Rocky Mountains, and to find it in winter, to prove that trains could run all the year. The snow came early. One guide, Dick Wootton, looked at the mountains and turned back. ‘There is too much snow ahead for me,’ he said.[[fav]]",
     "Old Bill was at Pueblo, on the Arkansas River. He was sixty-one. He had been wounded that summer, when he rode with the army against the Utes and the Apache. He had lived among the Utes, and now he could not go back to them.[[fav,sha]] He hesitated over Frémont’s plan. But few men knew the mountains as he did, and in the end he said that he would go.[[fav]]",
     "They crossed the Sangre de Cristo mountains at the beginning of December, and came down by the great sand hills into the valley of the Rio Grande. The thermometer fell to seventeen below zero Fahrenheit.[[fav]]",
-    "!! obw-dunes",
     "Now Williams told Frémont to go round. There was a good trail to the south, below the San Juan Mountains. Frémont wanted to go straight on. He put another man in front.[[fav]] An army man at Taos saw Old Bill’s notebook afterwards, and in it he had written: ‘I wanted to go one way and Fremont will go another, and right here our troubles will commence.’[[fav]]",
     "They did. On 17 December they were stuck in the snow at twelve thousand feet, and the mules were dying. On Christmas Day Frémont sent four men for help, and Old Bill was one. It was a hundred and sixty miles to the settlements. They had a blanket each, some frozen meat, a pound of sugar and a few candles. One of them, Henry King, died on the way.[[fav]] Of the thirty-two men who had been in those mountains, eleven never came out.[[fav]]",
     "Frémont put the blame on his guide. The men of the mountains did not. Antoine Leroux, a famous guide himself, said that Williams’s knowledge of that country was perfect. Dick Wootton had sat with him at a hundred camp fires. Williams knew every pass, he said, and if Frémont had taken his advice ‘he would never have run into the death trap’.[[fav]]",
@@ -188,7 +184,6 @@ P_CY = _own([
     "Yn hydref 1848 cychwynnodd John Charles Frémont i chwilio am ffordd i reilffordd dros y Mynyddoedd Creigiog, a hynny yn y gaeaf, i brofi y gallai trenau redeg drwy’r flwyddyn. Daeth yr eira’n gynnar. Edrychodd un tywysydd, Dick Wootton, ar y mynyddoedd a throi’n ôl. Roedd gormod o eira o’i flaen iddo ef, meddai.[[fav]]",
     "Yn Pueblo, ar lan Afon Arkansas, yr oedd Old Bill. Roedd yn un a thrigain oed. Cawsai ei glwyfo yr haf hwnnw, wrth farchogaeth gyda’r fyddin yn erbyn yr Ute a’r Apache. Bu’n byw ymhlith yr Ute, ac yn awr ni allai fynd yn ôl atynt.[[fav,sha]] Petrusodd ynghylch cynllun Frémont. Ond ychydig a adwaenai’r mynyddoedd fel ef, ac yn y diwedd dywedodd yr âi.[[fav]]",
     "Croesasant fynyddoedd Sangre de Cristo ddechrau Rhagfyr, a dod i lawr heibio i’r bryniau tywod mawr i ddyffryn y Rio Grande. Disgynnodd y thermomedr i ddwy ar bymtheg o raddau Fahrenheit o dan sero.[[fav]]",
-    "!! obw-dunes",
     "Yn awr dywedodd Williams wrth Frémont am fynd o amgylch. Roedd llwybr da i’r de, islaw Mynyddoedd San Juan. Mynnai Frémont fynd yn syth ymlaen. Rhoddodd ddyn arall ar y blaen.[[fav]] Gwelodd un o ddynion y fyddin yn Taos lyfr nodiadau Old Bill wedyn, ac ynddo roedd wedi ysgrifennu ei fod ef am fynd un ffordd ac y byddai Fremont yn mynd ffordd arall, ac mai yn y fan honno y dechreuai eu trafferthion.[[fav]]",
     "Felly y bu. Ar 17 Rhagfyr roeddent yn sownd yn yr eira ddeuddeng mil o droedfeddi i fyny, a’r mulod yn marw. Ddydd Nadolig anfonodd Frémont bedwar dyn am gymorth, ac Old Bill yn un ohonynt. Roedd cant a thrigain o filltiroedd i’r trefi agosaf. Roedd ganddynt flanced yr un, ychydig gig wedi rhewi, pwys o siwgr ac ychydig ganhwyllau. Bu farw un ohonynt, Henry King, ar y ffordd.[[fav]] O’r deuddeg ar hugain o ddynion a fu yn y mynyddoedd hynny, ni ddaeth un ar ddeg allan byth.[[fav]]",
     "Rhoddodd Frémont y bai ar ei dywysydd. Nid felly gwŷr y mynyddoedd. Dywedodd Antoine Leroux, tywysydd enwog ei hun, fod gwybodaeth Williams o’r wlad honno’n berffaith. Bu Dick Wootton yn eistedd gydag ef wrth gant o danau gwersyll. Adwaenai Williams bob bwlch, meddai, a phe bai Frémont wedi derbyn ei gyngor ni fuasai byth wedi rhedeg i’r fagl angau honno.[[fav]]",
@@ -212,7 +207,7 @@ STORY = dict(id="old-bill-williams-mountain-man", era="modern", art="book", mins
   sumCy="O deuluoedd Cymreig ar y ddwy ochr yr hanai William Sherley Williams. Pregethwr a adwaenid gan yr ieir oedd ef, mab-yng-nghyfraith i’r Osage, a thrapiwr a’i galwai ei hun yn Brif Drapiwr. Mae mynydd, afon a thref yn Arizona wedi’u henwi ar ei ôl.",
   pEn=P_EN, pCy=P_CY)
 
-WIRE = {"old-bill-williams-mountain-man": dict(cy_slug="old-bill-williams-mountain-man", picture="c:Bill Williams' Mountain (Boston Public Library).jpg",
+WIRE = {"old-bill-williams-mountain-man": dict(cy_slug="old-bill-williams-mountain-man", picture="c:Alpenglow on Snowy Star Dune and Crestone Peaks (31601451293).jpg",
     related=["madog"], subjects=["modern", "overseas"], dwb=[],
     refs=[
       (_B, "Alpheus H. Favour", "Old Bill Williams, Mountain Man", "University of North Carolina Press, Chapel Hill, 1936",

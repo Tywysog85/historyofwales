@@ -1,10 +1,6 @@
 """Griffith J. Griffith (1850-1919) of Bettws, near Bridgend, who gave Los Angeles Griffith Park: a long read
 (story-griffith-park-griffith-j-griffith.html, /en/long-reads/griffith-park-griffith-j-griffith, /cy/erthyglau/griffith-park-griffith-j-griffith).
 
-Two paragraphs in each language are marked "# HOLD: Ifan deciding" (September 1903, and his prison reform work). They stand alone: lift out the
-paragraph under each HOLD line, with the cites cdc and cri and their two refs, and the page still reads through. Nothing else on the page, in the
-summary, the In Brief box or the FAQ mentions either.
-
 Read for this page (no Wikipedia): J. M. Guinn, Historical and Biographical Record of Los Angeles, 1901; An Illustrated History of Los Angeles
 County, 1889; Harris Newmark, Sixty Years in Southern California, 1916; City of Los Angeles Recreation and Parks; Griffith Observatory (history,
 and the Griffith exhibit); Hadley Meares for PBS SoCal; UCLA; the city's landmark report on the park, 2008; the park marker; the Pacific Coast
@@ -32,8 +28,6 @@ _CAD = "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullRepo
 _BRA = "https://biography.wales/article/s-BRAD-JOH-1706"
 _GEN = "https://www.genuki.org.uk/big/wal/GLA/Bettws"
 _MW = "https://www.measuringworth.com/datasets/exchangepound/"
-_CDC = "https://www.cdcr.ca.gov/insidecdcr/2019/05/23/unlocking-history-las-griffith-park-observatory-bear-name-of-early-1900s-san-quentin-inmate/"
-_CRI = "https://archive.org/details/crimecriminals00prisuoft"
 
 FIGS = {
     "gjg-portrait": fig("Griffith J. Griffith.png", "Men of California, ed. Wellington Wolfe, 1901", PD,
@@ -96,13 +90,6 @@ CITES = dict([
     _src("mw", "MeasuringWorth: dollar and pound, 1884–1930", "MeasuringWorth: y ddoler a’r bunt, 1884–1930", "Exchange Rates Between the US Dollar and the British Pound",
          "MeasuringWorth", "MeasuringWorth",
          "The rates for 1884, 1912 and 1930: 4.85, 4.87 and 4.86 dollars to the pound.", "Cyfraddau 1884, 1912 a 1930: 4.85, 4.87 a 4.86 doler i’r bunt.", _MW),
-    # HOLD: Ifan deciding (these two sources go with the held paragraphs)
-    _src("cdc", "California Department of Corrections, 2019", "Adran Gywiriadau Califfornia, 2019", "Unlocking History",
-         "California Department of Corrections and Rehabilitation, 23 May 2019", "Adran Gywiriadau ac Adsefydlu Califfornia, 23 Mai 2019",
-         "The events of September 1903, the trial, and San Quentin.", "Digwyddiadau Medi 1903, yr achos, a San Quentin.", _CDC),
-    _src("cri", "Crime and Criminals, 1910", "Crime and Criminals, 1910", "Crime and Criminals",
-         "Prison Reform League, Los Angeles, 1910", "Prison Reform League, Los Angeles, 1910",
-         "The League’s book on prisons, with his own chapter.", "Llyfr y Gynghrair ar garchardai, gyda’i bennod ef ei hun.", _CRI),
 ])
 
 TITLE = "Griffith Park: The Farm Boy from Bettws and His Gift to LA"
@@ -154,10 +141,6 @@ P_EN = _own([
     "!! gjg-river",
     "It was the largest piece of land that any city in the world had ever been given for a park, the history of 1901 says, and the only one with a mountain in it.[[gui]] A street in the city was named Griffith Avenue.[[gui]] ‘It was in the Christmas season of 1896,’ wrote the merchant Harris Newmark, that Griffith ‘so generously filled the stocking of Los Angeles’.[[new]]",
     "There was a great sandstone rock in the hills, with a cliff on its north side. It was the place where he liked to take visitors when he showed them the park, and people called it Griffith’s Altar. It is Bee Rock now.[[chc]] He worked for his neighbours in other ways as well. He was an officer of the Citizens’ League, which wanted honest government in the city. In 1897 he went all the way to Washington to speak for the fruit growers of southern California, and he got them what they had asked for.[[gui]]",
-    # HOLD: Ifan deciding
-    "In September 1903, at a hotel in Santa Monica, he shot his wife. Christina Griffith escaped through a window, and lived, but she lost an eye. She told the court plainly what he had done. In 1904 he was sentenced to two years in prison, and he was sent to San Quentin. She was granted a divorce, and made her home with her sister’s family. She died in 1948.[[cdc,pbs]]",
-    # HOLD: Ifan deciding
-    "He came out of San Quentin in 1906, and worked for better prisons. He was secretary and treasurer of the Prison Reform League, and wrote a chapter of its book, Crime and Criminals, about what he had seen.[[cdc,cri]] A prisoner should be set free, he wrote, in conditions that gave him ‘at least a fair chance of becoming a useful member of the community’.[[cdc]]",
     "## The Pleasure Ground of the People",
     "A park is no use if nobody can get to it. In 1910 there was still no proper road, and the council said again that it had no money for one. Griffith wrote a small book, Parks, Boulevards and Playgrounds. He put in photographs of people carting away the park’s gravel, and of other people’s horses eating its grass.[[pbs]]",
     "He wrote there what parks are for. ‘They are the pleasure ground of the people,’ he wrote. ‘Nothing conduces more to the public health.’[[pbs]] They should be open to everybody, ‘where neither race, creed nor color could be excluded’.[[mar]] Those words are on the marker at the park today.",
@@ -224,10 +207,6 @@ P_CY = _own([
     "!! gjg-river",
     "Dyna’r darn mwyaf o dir a gawsai unrhyw ddinas yn y byd erioed at barc, medd hanes 1901, a’r unig un â mynydd ynddo.[[gui]] Enwyd stryd yn y ddinas yn Griffith Avenue.[[gui]] Yn nhymor Nadolig 1896, ysgrifennodd y masnachwr Harris Newmark, y llanwodd Griffith hosan Los Angeles mor hael.[[new]]",
     "Roedd craig fawr o dywodfaen yn y bryniau, a chlogwyn ar ei hochr ogleddol. Yno yr hoffai fynd ag ymwelwyr pan ddangosai’r parc iddynt, a Griffith’s Altar, Allor Griffith, y’i gelwid. Bee Rock ydyw bellach.[[chc]] Gweithiai dros ei gymdogion mewn ffyrdd eraill hefyd. Roedd yn swyddog o’r Citizens’ League, a fynnai lywodraeth onest yn y ddinas. Yn 1897 aeth yr holl ffordd i Washington i siarad dros dyfwyr ffrwythau de Califfornia, a chael iddynt yr hyn a ofynasent.[[gui]]",
-    # HOLD: Ifan deciding
-    "Ym mis Medi 1903, mewn gwesty yn Santa Monica, saethodd ei wraig. Dihangodd Christina Griffith drwy ffenestr, a byw, ond collodd lygad. Dywedodd yn blaen wrth y llys beth a wnaethai. Yn 1904 dedfrydwyd ef i ddwy flynedd o garchar, ac i San Quentin yr anfonwyd ef. Cafodd hi ysgariad, a gwnaeth ei chartref gyda theulu ei chwaer. Bu farw yn 1948.[[cdc,pbs]]",
-    # HOLD: Ifan deciding
-    "Daeth ef allan o San Quentin yn 1906, a gweithio dros garchardai gwell. Ef oedd ysgrifennydd a thrysorydd y Prison Reform League, ac ysgrifennodd bennod o’i llyfr, Crime and Criminals, am yr hyn a welodd.[[cdc,cri]] Dylid rhyddhau carcharor, ysgrifennodd, dan amodau a roddai iddo o leiaf gyfle teg i ddod yn aelod defnyddiol o’r gymuned.[[cdc]]",
     "## Maes Pleser y Bobl",
     "Nid oes diben i barc os na all neb ei gyrraedd. Yn 1910 nid oedd ffordd iawn iddo o hyd, a dywedodd y cyngor eto nad oedd ganddo arian at un. Ysgrifennodd Griffith lyfr bach, Parks, Boulevards and Playgrounds. Rhoddodd ynddo luniau o bobl yn cario graean y parc ymaith, ac o geffylau pobl eraill yn bwyta ei borfa.[[pbs]]",
     "Ysgrifennodd ynddo beth yw diben parciau. Maes pleser y bobl ydynt, meddai, ac nid oes dim yn gwneud mwy o les i iechyd y cyhoedd.[[pbs]] Dylent fod yn agored i bawb, heb gau neb allan oherwydd hil, cred na lliw.[[mar]] Mae’r geiriau hynny ar yr arwydd yn y parc heddiw.",
@@ -272,10 +251,4 @@ WIRE = {"griffith-park-griffith-j-griffith": dict(cy_slug="griffith-park-griffit
        "His letter to the council and his book on parks.", "Ei lythyr at y cyngor a’i lyfr ar barciau.", _PBS),
       (_O, "Cadw", "Church of St David, Bettws", "listed building report 18626",
        "The church and the poets of his home parish.", "Eglwys a beirdd ei blwyf genedigol.", _CAD),
-      # HOLD: Ifan deciding (goes with the held paragraphs)
-      (_O, "California Department of Corrections and Rehabilitation", "Unlocking History", "23 May 2019",
-       "The events of 1903 and San Quentin.", "Digwyddiadau 1903 a San Quentin.", _CDC),
-      # HOLD: Ifan deciding (goes with the held paragraphs)
-      (_B, "Prison Reform League", "Crime and Criminals", "Los Angeles, 1910",
-       "With his chapter on San Quentin.", "Gyda’i bennod ar San Quentin.", _CRI),
     ])}

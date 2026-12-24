@@ -62,6 +62,7 @@ LONG["town-swansea"] = dict(rich=True, en=[
     "On 1 January 1814 Joseph Harris, Gomer, brought out Seren Gomer in Swansea, the first weekly newspaper in Welsh. In those same years the Swansea Pottery made fine porcelain to the recipe of William Billingsley; a gilded plate of 1814–1817, marked ‘Swansea’, is in the Victoria and Albert Museum today.[[cite:k8-seren-nlw,g08-vam-swanseaplate]]",
     "## Dylan’s town",
     "Dylan Thomas was born on 27 October 1914 at 5 Cwmdonkin Drive, and worked as a young reporter on the South Wales Daily Post. His first book, 18 Poems, came out in December 1934. Prince Charles announced on 3 July 1969 that Swansea was to be a city.[[cite:pm-dyth-dwb,g08-bbc-swcity]]",
+    "-> story-grindell-matthews-tor-clawdd.html | Grindell Matthews, the death ray man of Tor Clawdd",
 ], cy=[
     "Abertawe, aber afon Tawe, yw ail ddinas fwyaf Cymru. Yn yr 1800au hi oedd prif ganolfan toddi copr y byd, a ganed Dylan Thomas yma yn 1914.[[cite:g08-bbc-swcity,swansea-copper,pm-dyth-dwb]]",
     "|| Seren Gomer | 1814, y wythnosolyn Cymraeg cyntaf[[cite:k8-seren-nlw]]",
@@ -79,6 +80,7 @@ LONG["town-swansea"] = dict(rich=True, en=[
     "Ar 1 Ionawr 1814 cyhoeddodd Joseph Harris, Gomer, Seren Gomer yn Abertawe, y papur newydd wythnosol cyntaf yn Gymraeg. Yn yr un blynyddoedd gwnâi Crochendy Abertawe borslen cain yn ôl rysáit William Billingsley; mae plât goreuredig o 1814–1817, a ‘Swansea’ arno, yn Amgueddfa Victoria ac Albert heddiw.[[cite:k8-seren-nlw,g08-vam-swanseaplate]]",
     "## Tref Dylan",
     "Ganed Dylan Thomas ar 27 Hydref 1914 yn 5 Cwmdonkin Drive, a gweithiodd yn ohebydd ifanc ar y South Wales Daily Post. Daeth ei lyfr cyntaf, 18 Poems, allan ym mis Rhagfyr 1934. Cyhoeddodd y Tywysog Charles ar 3 Gorffennaf 1969 fod Abertawe i fod yn ddinas.[[cite:pm-dyth-dwb,g08-bbc-swcity]]",
+    "-> story-grindell-matthews-tor-clawdd.html | Grindell Matthews, dyn y pelydr marwol yn Nhor Clawdd",
 ])
 
 LONG["town-mumbles"] = dict(rich=True, en=[
@@ -276,6 +278,8 @@ LONG["town-clydach"] = dict(rich=True, en=[
     "Before the canal was built the Swansea valley was farming country. The industries that grew up along it made towns and villages of places such as Clydach, Pontardawe and Ystalyfera.[[cite:g08-scs-history]]",
     "## The Mond today",
     "The Mond stands between the canal and the Tawe, behind a modest two-storey front of red brick, and opposite its main gate stands a statue of Ludwig Mond.[[cite:g08-coflein-mond]]",
+    "-> story-grindell-matthews-tor-clawdd.html | Grindell Matthews, the death ray man of Tor Clawdd",
+    "-> story-rhys-williams-hollywood-actor.html | Rhys Williams of Clydach, Dai Bando in How Green Was My Valley",
 ], cy=[
     "Mae Clydach, ar y Tawe uwchben Abertawe, wedi puro nicel ers 1902 yng ngwaith Cwmni Nicel Mond, a elwir gan bawb yn syml y Mond.[[cite:g08-coflein-mond]]",
     "|| Purfa nicel | 1902[[cite:g08-coflein-mond]]",
@@ -291,6 +295,8 @@ LONG["town-clydach"] = dict(rich=True, en=[
     "Cyn codi’r gamlas cwm amaethyddol oedd cwm Tawe. Y diwydiannau a dyfodd ar ei hyd a wnaeth drefi a phentrefi o leoedd fel Clydach, Pontardawe ac Ystalyfera.[[cite:g08-scs-history]]",
     "## Y Mond heddiw",
     "Saif y Mond rhwng y gamlas a’r Tawe, y tu ôl i ffrynt cymedrol deulawr o frics coch, a gyferbyn â’i brif glwyd saif cerflun o Ludwig Mond.[[cite:g08-coflein-mond]]",
+    "-> story-grindell-matthews-tor-clawdd.html | Grindell Matthews, dyn y pelydr marwol yn Nhor Clawdd",
+    "-> story-rhys-williams-hollywood-actor.html | Rhys Williams o Glydach, Dai Bando yn How Green Was My Valley",
 ])
 
 LONG["town-morriston"] = dict(rich=True, en=[
@@ -677,6 +683,7 @@ LONG["town-bridgend"] = dict(rich=True, en=[
     "The designer David Emanuel comes from Bridgend, and with Elizabeth Emanuel he designed the wedding dress of Diana, Princess of Wales, in 1981. Carwyn Jones, a fluent Welsh speaker who was brought up here, was elected for Bridgend in 1999 and became First Minister of Wales in December 2009.[[cite:g08-bbc-emanuel,g08-bbc-cjones,g08-aber-cjones]]",
     "The town has given Wales great sportsmen too. John Peter Rhys Williams, JPR, was born in Bridgend in 1949 and went to Bridgend Boys’ Grammar School. He won his first cap for Wales at nineteen, played in the Grand Slam side of 1971 and in the Lions teams that won in New Zealand that year and in South Africa three years later, and after his great days for Wales he still turned out for Bridgend while he worked as a surgeon.[[cite:g59-cf-jpr]]",
     "From the ford between two castles to the seat of a First Minister, Bridgend has always been a meeting place: of the Vale and the valleys, of the old Welsh learning and the new ideas of Richard Price, of farmers at the corn market and the thousands who came to Waterton in the war. And the Old Bridge, a scheduled monument of Wales, still stands at its heart, where the town began at the ford.",
+    "-> story-griffith-park-griffith-j-griffith.html | Griffith Park, the gift of a farm boy from Bettws",
 ], cy=[
     "Mae Pen-y-bont ar Ogwr, pen y bont ar afon Ogwr, wedi bod yn dref farchnad ers yr unfed ganrif ar bymtheg. Ganed Richard Price, yr athronydd y darllenwyd ei Civil Liberty ar draws America yn 1776, yn Nhynton, Llangeinwyr, yn yr un sir, Morgannwg, ac roedd ei dad yn weinidog ym Mhen-y-bont.[[cite:g08-visitbridgend,pv-price-dwb]]",
     "|| Tref farchnad | ers yr 16eg ganrif[[cite:g08-visitbridgend]]",
@@ -726,6 +733,7 @@ LONG["town-bridgend"] = dict(rich=True, en=[
     "Mae’r dylunydd David Emanuel yn hanu o Ben-y-bont, a chydag Elizabeth Emanuel cynlluniodd ffrog briodas Diana, Tywysoges Cymru, yn 1981. Etholwyd Carwyn Jones, siaradwr Cymraeg rhugl a fagwyd yma, dros Ben-y-bont yn 1999, a daeth yn Brif Weinidog Cymru ym mis Rhagfyr 2009.[[cite:g08-bbc-emanuel,g08-bbc-cjones,g08-aber-cjones]]",
     "Mae’r dref wedi rhoi mabolgampwyr mawr i Gymru hefyd. Ganed John Peter Rhys Williams, JPR, ym Mhen-y-bont yn 1949 ac aeth i Ysgol Ramadeg y Bechgyn Pen-y-bont. Enillodd ei gap cyntaf dros Gymru yn bedair ar bymtheg oed, chwaraeodd yn nhîm y Gamp Lawn yn 1971 ac yn nhimau’r Llewod a enillodd yn Seland Newydd y flwyddyn honno ac yn Ne Affrica dair blynedd yn ddiweddarach, ac wedi’i ddyddiau mawr dros Gymru bu’n dal i chwarae i Ben-y-bont tra oedd yn gweithio fel llawfeddyg.[[cite:g59-cf-jpr]]",
     "O’r rhyd rhwng dau gastell hyd at sedd Prif Weinidog, bu Pen-y-bont erioed yn fan cyfarfod: rhwng y Fro a’r cymoedd, rhwng hen ddysg Cymru a syniadau newydd Richard Price, rhwng ffermwyr marchnad yr ŷd a’r miloedd a ddaeth i Waterton yn y rhyfel. Ac mae’r Hen Bont, heneb gofrestredig o Gymru, yn dal i sefyll yn ei chalon, lle dechreuodd y dref wrth y rhyd.",
+    "-> story-griffith-park-griffith-j-griffith.html | Parc Griffith, rhodd bachgen fferm o’r Betws",
 ])
 
 LONG["town-maesteg"] = dict(rich=True, en=[
@@ -743,6 +751,7 @@ LONG["town-maesteg"] = dict(rich=True, en=[
     "The painter Christopher Williams was born in Commercial Street, Maesteg, on 7 January 1873, and six of his paintings hang in the town hall. The poet Vernon Watkins was born here on 27 June 1906.[[cite:g08-bbc-cwilliams,pm-vwat-dwb]]",
     "## Two hundred years",
     "In 2026 Maesteg celebrates two hundred years as a town, and Maesteg 200, a group of its people and businesses, is marking the bicentenary with events and an exhibition on the town’s heritage.[[cite:g08-maesteg200]]",
+    "-> story-george-auger-cardiff-giant.html | George Auger, the Cardiff Giant, at Maesteg",
 ], cy=[
     "Mae Maesteg, y maes teg, yn dyddio ei geni i 24 Mawrth 1826, pan arwyddodd Cwmni Haearn a Glo newydd Maesteg brydles Maesteg Uchaf. Canwyd yr anthem genedlaethol, Hen Wlad Fy Nhadau, yma yn festri Capel Tabor yn 1856, wythnos wedi ei llunio.[[cite:g08-maesteg200,g08-bbc-anthem]]",
     "|| Tref ers | 1826[[cite:g08-maesteg200]]",
@@ -758,6 +767,7 @@ LONG["town-maesteg"] = dict(rich=True, en=[
     "Ganed yr arlunydd Christopher Williams yn Commercial Street, Maesteg, ar 7 Ionawr 1873, ac mae chwech o’i luniau yn neuadd y dref. Ganed y bardd Vernon Watkins yma ar 27 Mehefin 1906.[[cite:g08-bbc-cwilliams,pm-vwat-dwb]]",
     "## Dau gan mlynedd",
     "Yn 2026 mae Maesteg yn dathlu dau gan mlynedd yn dref, ac mae Maesteg 200, grŵp o’i phobl a’i busnesau, yn nodi’r daucanmlwyddiant â digwyddiadau ac arddangosfa ar dreftadaeth y dref.[[cite:g08-maesteg200]]",
+    "-> story-george-auger-cardiff-giant.html | George Auger, Cawr Caerdydd, ym Maesteg",
 ])
 
 LONG["town-ogmore-by-sea"] = dict(rich=True, en=[
@@ -1075,6 +1085,7 @@ LONG["town-cardiff"] = dict(rich=True, en=[
     "The first broadcast in Wales went out from Cardiff on 13 February 1923. The national stadium opened in 1999, and on 1 March 2006 the Senedd building opened, built with Welsh slate and with Members’ desks of Welsh oak. In 2021 one in eight people in the city could speak Welsh, and Cardiff saw the largest rise in the share of Welsh speakers of any county since 2011.[[cite:g08-bbc-walesbh,g08-bbc-stadiumpitch,g08-senedd-siambr,g08-gov-census2021]]",
     "## Its people",
     "Ivor Novello was born on Cowbridge Road in 1893, and Betty Campbell of Butetown became the first black head teacher in Wales.[[cite:pm-inov-dwb,pm-bcam-dwb]]",
+    "-> story-george-auger-cardiff-giant.html | George Auger, the Cardiff Giant",
 ], cy=[
     "Tyfodd Caerdydd, y gaer ar y Taf, o gaer Rufeinig a chastell Normanaidd yn un o borthladdoedd prysuraf y byd, ac ers 1955 hi yw prifddinas Cymru. Yma mae’r Senedd, yr Amgueddfa Genedlaethol a’r stadiwm cenedlaethol.[[cite:g08-coflein-cdfroman,g08-coflein-cdfcastle,g08-bbc-qadock,g08-hansard-capital,g08-senedd-siambr,g08-museum-1922,g08-bbc-stadiumpitch]]",
     "|| Dinas | 1905[[cite:g08-visitcardiff]]",
@@ -1096,6 +1107,7 @@ LONG["town-cardiff"] = dict(rich=True, en=[
     "Aeth y darllediad cyntaf yng Nghymru allan o Gaerdydd ar 13 Chwefror 1923. Agorodd y stadiwm cenedlaethol yn 1999, ac ar 1 Mawrth 2006 agorodd adeilad y Senedd, wedi’i godi â llechi Cymru a chyda desgiau’r Aelodau o dderw Cymru. Yn 2021 gallai un o bob wyth o bobl y ddinas siarad Cymraeg, a gwelodd Caerdydd y cynnydd mwyaf yng nghyfran y siaradwyr Cymraeg o unrhyw sir ers 2011.[[cite:g08-bbc-walesbh,g08-bbc-stadiumpitch,g08-senedd-siambr,g08-gov-census2021]]",
     "## Ei phobl",
     "Ganed Ivor Novello ar Heol y Bont-faen yn 1893, a daeth Betty Campbell o Butetown yn brifathrawes ddu gyntaf Cymru.[[cite:pm-inov-dwb,pm-bcam-dwb]]",
+    "-> story-george-auger-cardiff-giant.html | George Auger, Cawr Caerdydd",
 ])
 
 LONG["town-llandaff"] = dict(rich=True, en=[
@@ -1744,6 +1756,7 @@ LONG["town-merthyr-tydfil"] = dict(rich=True, en=[
     "William Crawshay II built Cyfarthfa Castle above his works in 1824–5, to the design of Robert Lugar, at a cost of £30,000. Merthyr Corporation bought it in 1909, and today its grand rooms are the town’s museum and art gallery.[[cite:g09-cadw-cyfarthfa]]",
     "## Merthyr’s people",
     "Joseph Parry, whose hymn tune Aberystwyth has become a classic, was born in Merthyr on 21 May 1841. John Hughes of Merthyr built ironworks in the Donets basin and the town of Hughesoffka, named after him, Samuel Griffith of Merthyr became chief justice of Queensland, and in 1900 the town sent Keir Hardie to Parliament, the first Labour member from Wales.[[cite:pi-jpar-dwb,pi-jhughes-dwb,pi-sgrif-dwb,ic-agor-time]]",
+    "-> story-alan-david-actor.html | Alan David, the Merthyr actor",
 ], cy=[
     "Mae Merthyr Tudful yn cymryd ei henw oddi wrth Tudful, merch y Brenin Brychan. Gwnaeth ei phedwar gwaith haearn mawr hi’n dref fwyaf Cymru rhwng 1800 a 1860, a daeth Dowlais yn waith haearn mwyaf y byd.[[cite:g09-morgan-placenames,g09-mw-rhydycar,cadw-dowlais]]",
     "|| Gwaith Haearn Dowlais | 1759[[cite:mr-ggat]]",
@@ -1761,6 +1774,7 @@ LONG["town-merthyr-tydfil"] = dict(rich=True, en=[
     "Cododd William Crawshay II Gastell Cyfarthfa uwchben ei waith yn 1824–5, i gynllun Robert Lugar, ar gost o £30,000. Prynodd Corfforaeth Merthyr ef yn 1909, a heddiw ei ystafelloedd crand yw amgueddfa ac oriel gelf y dref.[[cite:g09-cadw-cyfarthfa]]",
     "## Pobl Merthyr",
     "Ganed Joseph Parry, y daeth ei emyn-dôn Aberystwyth yn glasur, ym Merthyr ar 21 Mai 1841. Cododd John Hughes o Ferthyr waith haearn ym masn Donets a thref Hughesoffka, a enwyd ar ei ôl, daeth Samuel Griffith o Ferthyr yn brif ustus Queensland, ac yn 1900 anfonodd y dref Keir Hardie i’r Senedd, yr aelod Llafur cyntaf o Gymru.[[cite:pi-jpar-dwb,pi-jhughes-dwb,pi-sgrif-dwb,ic-agor-time]]",
+    "-> story-alan-david-actor.html | Alan David, yr actor o Ferthyr",
 ])
 
 LONG["town-aberfan"] = dict(rich=True, en=[

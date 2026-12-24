@@ -123,6 +123,12 @@ READS = [  # (link, label EN, label CY, title EN, title CY, line EN, line CY)
     ("family-history.html", "Guide", "Canllaw", "Finding your Welsh family", "Dod o hyd i’ch teulu Cymreig",
      "For the great-grandchildren of the Welsh who left: how to trace a family back to Wales.",
      "I or-wyrion y Cymry a adawodd: sut i olrhain teulu’n ôl i Gymru."),
+    ("story-griffith-park-griffith-j-griffith.html", "Los Angeles, 1896", "Los Angeles, 1896", "Griffith Park: the farm boy from Bettws", "Parc Griffith: bachgen fferm o Fetws",
+     "At Christmas in 1896 a man from a farm near Bridgend gave the people of Los Angeles five square miles of mountain for a park, and he left the money for its famous observatory.",
+     "Adeg Nadolig 1896 rhoddodd gŵr o fferm ger Pen-y-bont ar Ogwr bum milltir sgwâr o fynydd yn barc i bobl Los Angeles, a gadawodd yr arian at ei harsyllfa enwog."),
+    ("story-old-bill-williams-mountain-man.html", "The Rocky Mountains, 1787–1849", "Y Mynyddoedd Creigiog, 1787–1849", "Old Bill Williams, mountain man of a Welsh family", "Old Bill Williams, gŵr y mynyddoedd o deulu Cymreig",
+     "The red-headed preacher who lived among the Osage, trapped beaver in the Rocky Mountains and gave his name to a mountain in Arizona.",
+     "Y pregethwr pengoch a fu’n byw ymhlith yr Osage, a drapiai afancod yn y Mynyddoedd Creigiog ac a roddodd ei enw i fynydd yn Arizona."),
 ]
 
 PEOPLE = [  # the five of Y Wladfa first, then others who crossed the sea
