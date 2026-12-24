@@ -1820,6 +1820,12 @@ EXTRA["Cardiff_Arms_Park_(25551339775).jpg"] = ("Jeremy Segrott", "CC BY 2.0", _
     "Parc yr Arfau, cartref Clwb Rygbi Caerdydd, y clwb yr ymunodd Jim Sullivan ag ef yn un ar bymtheg oed yn 1920")
 PAGE["person-jim-sullivan.html"] = "c:Cardiff_Arms_Park_(25551339775).jpg@50% 40%"
 PAGE["person-scott-gibbs.html"] = "c:Millennium Stadium - Stadiwm y Mileniwm (8062048904).jpg@50% 50%"
+EXTRA["George North.jpg"] = ("Liamwarrender", "CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0/",
+    "George North at Folly Farm, Pembrokeshire", "George North yn Folly Farm, Sir Benfro")
+PAGE["person-george-north.html"] = "c:George North.jpg@50% 20%"
+EXTRA["St David's Cathedral and Bishop's Palace from the south-east - geograph.org.uk - 2824026.jpg"] = ("Christopher Hilton", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+    "St Davids Cathedral and the Bishop’s Palace, in the home city of Jasmine Joyce", "Eglwys Gadeiriol Tyddewi a Llys yr Esgob, yn ninas enedigol Jasmine Joyce")
+PAGE["person-jasmine-joyce.html"] = "c:St David's Cathedral and Bishop's Palace from the south-east - geograph.org.uk - 2824026.jpg@50% 40%"
 PAGE["sport.html"] = "c:Cardiff Bay Rugby Codebreakers - geograph.org.uk - 8355595.jpg@50% 40%"
 PAGE["person-jay-harris.html"] = "g:buil-swansea-guildhall"
 PAGE["person-liam-williams.html"] = "g:place-tonypandy"

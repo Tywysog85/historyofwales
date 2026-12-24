@@ -59,8 +59,8 @@ GROW["blaenavon"] = dict(en=[
     "Blaenafon stands at the head of the valley of the Afon Lwyd, in one of the most exposed parts of the Gwent uplands, and even the lowest part of the town lies 300 metres above the sea.[[cite:g72-ggat-blaenavon]]",
     "## The ironmasters",
     "The ironworks of 1789, whose partners included the ironmasters Thomas Hill and Samuel Hopkins, was an early coke-fired works. Its bank of furnaces was built into the hillside so that they could be charged from above, while the molten iron ran off at their feet into the casting houses, and some time after 1839 a water balance lift was built to raise trams of iron to the tramroad for the forge at Garnddyrys and the canal.[[cite:g72-ggat-blaenavon,g09-cadw-stpeter]]",
-    "## A school in a brother’s memory",
-    "Thomas Hill and Samuel Hopkins built St Peter’s Church in 1804 and gave it to the parish, and Thomas Hill lies in a vault beside it. Beside the church stand the school buildings, in the same mock-Gothic style, built and endowed in 1816 in memory of Samuel Hopkins for the education of the ironworkers.[[cite:g09-cadw-stpeter,g72-ggat-blaenavon]]",
+    "## A school in Hopkins’s memory",
+    "The two ironmasters gave St Peter’s Church to the parish, and Thomas Hill lies in a vault beside it. Beside the church stand the school buildings, in the same mock-Gothic style, built and endowed in 1816 in memory of Samuel Hopkins for the education of the ironworkers.[[cite:g09-cadw-stpeter,g72-ggat-blaenavon]]",
     "## Books and rugby",
     "In 2003 Blaenafon became a book town, following Hay-on-Wye. Among the rugby players born here was Ken Jones, who began with his local side and was an Olympic athlete as well, winning silver in the relay in 1948.[[cite:g72-bbc-booktown,g09-bbc-kenjones,g15-whof-kenjones]]",
 ], cy=[
@@ -68,8 +68,8 @@ GROW["blaenavon"] = dict(en=[
     "Saif Blaenafon ym mlaen dyffryn yr Afon Lwyd, yn un o rannau mwyaf agored ucheldir Gwent, ac mae hyd yn oed rhan isaf y dref 300 metr uwchben y môr.[[cite:g72-ggat-blaenavon]]",
     "## Y meistri haearn",
     "Roedd gwaith haearn 1789, a’r meistri haearn Thomas Hill a Samuel Hopkins ymhlith ei bartneriaid, yn waith golosg cynnar. Codwyd ei res o ffwrneisi yn y llethr er mwyn eu llwytho oddi uchod, tra rhedai’r haearn tawdd wrth eu traed i’r tai castio, a rywbryd wedi 1839 codwyd lifft cydbwysedd dŵr i godi dramiau o haearn at y dramffordd i efail Garnddyrys a’r gamlas.[[cite:g72-ggat-blaenavon,g09-cadw-stpeter]]",
-    "## Ysgol er cof am frawd",
-    "Cododd Thomas Hill a Samuel Hopkins Eglwys Sant Pedr yn 1804 a’i rhoi i’r plwyf, ac mae Thomas Hill yn gorwedd mewn claddgell wrth ei hochr. Wrth ymyl yr eglwys saif adeiladau’r ysgol, yn yr un arddull Gothig ffug, a godwyd ac a waddolwyd yn 1816 er cof am Samuel Hopkins i addysgu’r gweithwyr haearn.[[cite:g09-cadw-stpeter,g72-ggat-blaenavon]]",
+    "## Ysgol er cof am Hopkins",
+    "Rhoddodd y ddau feistr haearn Eglwys Sant Pedr i’r plwyf, ac mae Thomas Hill yn gorwedd mewn claddgell wrth ei hochr. Wrth ymyl yr eglwys saif adeiladau’r ysgol, yn yr un arddull Gothig ffug, a godwyd ac a waddolwyd yn 1816 er cof am Samuel Hopkins i addysgu’r gweithwyr haearn.[[cite:g09-cadw-stpeter,g72-ggat-blaenavon]]",
     "## Llyfrau a rygbi",
     "Yn 2003 daeth Blaenafon yn dref lyfrau, gan ddilyn y Gelli Gandryll. Ymhlith y chwaraewyr rygbi a aned yma roedd Ken Jones, a ddechreuodd gyda’r tîm lleol ac a oedd hefyd yn athletwr Olympaidd, gan ennill arian yn y ras gyfnewid yn 1948.[[cite:g72-bbc-booktown,g09-bbc-kenjones,g15-whof-kenjones]]",
 ])

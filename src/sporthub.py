@@ -13,7 +13,7 @@ def setup(build_globals):
 
 GROUPS = [  # (heading EN, heading CY, person ids, newest first)
     ("Rugby Union", "Rygbi’r Undeb",
-     ["scott-gibbs", "leigh-halfpenny", "arthur-gould", "neil-jenkins", "ieuan-evans", "gareth-thomas-rugby", "mervyn-davies", "gerald-davies", "liza-burgess", "gareth-edwards", "barry-john", "jpr-williams", "phil-bennett", "gwyn-nicholls",
+     ["jasmine-joyce", "george-north", "scott-gibbs", "leigh-halfpenny", "arthur-gould", "neil-jenkins", "ieuan-evans", "gareth-thomas-rugby", "mervyn-davies", "gerald-davies", "liza-burgess", "gareth-edwards", "barry-john", "jpr-williams", "phil-bennett", "gwyn-nicholls",
       "cliff-morgan", "ray-gravell", "shane-williams", "alun-wyn-jones", "sam-warburton",
       "jonathan-davies"]),  # (review list 9, no. 207) he won Wales caps in union before league: card in both groups
     ("Rugby League", "Rygbi’r Gynghrair", ["jim-sullivan", "jonathan-davies", "billy-boston", "clive-sullivan"]),
