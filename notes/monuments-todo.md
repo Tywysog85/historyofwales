@@ -121,10 +121,10 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 - [x] Bailey Bach Round Cairn and Cist (Merthyr Cynog; Cist burial; SAM BR207; 52.04333,-3.41508) [A]
 - [x] Beddau Folau Chambered Tomb (Rhayader; Chambered Tomb; SAM RD202; 52.28148,-3.58170) [A]
 - [x] Cefn Troedrhiw-drain cist (Rhayader; Cist burial; SAM RD214; 52.28687,-3.63147) [A]
-- [ ] Chambered Cairn above Afon y Dolau Gwynion, NE of Lake Vyrnwy (Llanwddyn; Chambered round cairn; SAM MG227; 52.79569,-3.45563) [B]
+- [x] Chambered Cairn above Afon y Dolau Gwynion, NE of Lake Vyrnwy (Llanwddyn; Chambered round cairn; SAM MG227; 52.79569,-3.45563) [B]
 - [x] Clyro Court chambered tomb (Clyro; Chambered Tomb; SAM RD203; 52.08107,-3.15096) [A]
 - [x] Cwm Fforest Long Barrow (Talgarth; Chambered long barrow; SAM BR007; 51.95753,-3.19001) [A]
-- [ ] Cwmbiga long cairn (Llanidloes Without; Long Cairn; SAM MG323; 52.48725,-3.67498) [A]
+- [x] Cwmbiga long cairn (Llanidloes Without; Long Cairn; SAM MG323; 52.48725,-3.67498) [A]
 - [x] Ffostyll Long Barrows (Talgarth; Chambered long barrow; SAM BR002; 52.00653,-3.19751) [A]
 - [x] Garn Coch (Llangattock; Chambered Long Cairn; SAM BR028; 51.85244,-3.14505) [A]
 - [x] Gwernvale chambered cairn (Crickhowell; Chambered long barrow; SAM BR016; 51.86599,-3.14710) [A]
@@ -168,10 +168,10 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 - [x] Cerrig Pryfaid Stone Circle (Caerhun; Stone Circle; SAM CN130; 53.22367,-3.91191) [A] /en/places/maen-y-bardd-and-the-stones-of-tal-y-fan (shared page)
 
 ### Denbighshire
-- [ ] Bryn Beddau Stone Circle (Clocaenog; Stone Circle; SAM DE245; 53.06189,-3.42316) [A]
-- [ ] Creigiau Eglwyseg Stone Circle (Llantysilio; Stone Circle; SAM DE080; 52.99792,-3.15146) [A]
+- [x] Bryn Beddau Stone Circle (Clocaenog; Stone Circle; SAM DE245; 53.06189,-3.42316) [A]
+- [x] Creigiau Eglwyseg Stone Circle (Llantysilio; Stone Circle; SAM DE080; 52.99792,-3.15146) [A]
 - [x] Moel Ty-Uchaf Circles (Llandrillo; Stone Circle; SAM ME013; 52.92314,-3.40602) [A] /en/places/monuments-of-llandrillo (shared page)
-- [ ] Nant Croes-y-wernen stone circle (Cynwyd; Stone Circle; SAM DE300; 52.94138,-3.34354) [A]
+- [x] Nant Croes-y-wernen stone circle (Cynwyd; Stone Circle; SAM DE300; 52.94138,-3.34354) [A]
 - [x] Tyfos Stone Circle (Llandrillo; Stone Circle; SAM ME024; 52.93738,-3.44697) [A] /en/places/monuments-of-llandrillo (shared page)
 
 ### Flintshire
@@ -196,18 +196,18 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 - [x] Cefn Llydan Circle (Tregynon; Stone Circle; SAM MG260; 52.56443,-3.39230) [A]
 - [x] Cefn Wylfre Stone Circle and Round Barrow (Glascwm; Stone Circle; SAM RD177; 52.15111,-3.25829) [A]
 - [ ] Crugian Bach stone circle (Llanwrthwl; Stone Circle; SAM BR274; 52.24943,-3.56656) [A]
-- [ ] Cursus, Llwyn-Wron (revealed by aerial photography) (Welshpool; Cursus; SAM MG167; 52.63534,-3.15898) [A]
-- [ ] Cwm Rhiwiau Stone Circle (Llangynog; Stone Circle; SAM MG263; 52.86423,-3.39883) [A]
+- [x] Cursus, Llwyn-Wron (revealed by aerial photography) (Welshpool; Cursus; SAM MG167; 52.63534,-3.15898) [A]
+- [x] Cwm Rhiwiau Stone Circle (Llangynog; Stone Circle; SAM MG263; 52.86423,-3.39883) [A]
 - [x] Fowler's Arm Chair Stone Circle & Round Cairns, Banc Du (Abbey Cwmhir; Stone Circle; SAM RD039; 52.40210,-3.41018) [A]
 - [x] Gelli Hill Stone Circle (Glascwm; Stone Circle; SAM RD028; 52.21632,-3.32524) [A]
-- [ ] Kerry Hill Stone Circle (Kerry; Stone Circle; SAM MG055; 52.46667,-3.24099) [A]
+- [x] Kerry Hill Stone Circle (Kerry; Stone Circle; SAM MG055; 52.46667,-3.24099) [A]
 - [x] Lled Croen-yr-Ych Stone Circle (Llanbrynmair; Stone Circle; SAM MG068; 52.59177,-3.61931) [A]
 - [x] Llyn y Tarw ritual complex (Aberhafesp; Stone Circle; SAM MG258; 52.56729,-3.43932) [A]
 - [ ] Lorfa stone circle (Ystradgynlais; Stone Circle; SAM BR388; 51.82027,-3.76274) [A]
 - [ ] Mynydd Bach-Trecastell Stone Circles (Llywel; Stone Circle; SAM BR069; 51.96591,-3.69975) [A]
 - [ ] Nant Tarw Stone Circles (Llywel; Stone Circle; SAM BR070; 51.91859,-3.71879) [A]
 - [ ] Remains of Blaenau Stone Circle (Llanigon; Stone Circle; SAM BR167; 52.02940,-3.11021) [A]
-- [ ] Rhos-y-Beddau Stone Circle, Avenue and Cairn (Llanrhaeadr-ym-Mochnant; Stone Circle; SAM MG032; 52.86130,-3.39978) [A]
+- [x] Rhos-y-Beddau Stone Circle, Avenue and Cairn (Llanrhaeadr-ym-Mochnant; Stone Circle; SAM MG032; 52.86130,-3.39978) [A]
 - [ ] Six Stones Stone Circle (Glascwm; Stone Circle; SAM RD026; 52.15707,-3.22506) [A]
 - [ ] Stone Circle and Round Cairn W of Ynyshir (Trallong; Stone Circle; SAM BR068; 52.03210,-3.57441) [B]
 - [ ] The Fedw Stone Circle 360m W of Llanboidy Wood (Glascwm; Stone Circle; SAM RD027; 52.21321,-3.25538) [B]
@@ -297,7 +297,7 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 - [ ] Nant Heilyn Stone Setting (Pentrefoelas; Stone Setting; SAM DE284; 53.08523,-3.60863) [A?]
 
 ### Denbighshire
-- [ ] Maen Llwyd Standing Stone (Clocaenog; Standing Stone; SAM DE255; 53.06009,-3.42194) [A?]
+- [x] Maen Llwyd Standing Stone (Clocaenog; Standing Stone; SAM DE255; 53.06009,-3.42194) [A?]
 
 ### Flintshire
 - [ ] Carreg-y-llech standing stone (Treuddyn; Standing Stone; SAM FL207; 53.11708,-3.12383) [A?]
@@ -489,7 +489,7 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 - [ ] Neuadd-Glan-Gwy Standing Stone (Glasbury; Standing Stone; SAM RD128; 52.06197,-3.27572) [A?]
 - [ ] Pant Serthfa stone row (Llangynidr; Stone Row; SAM BR374; 51.84221,-3.28096) [A?]
 - [ ] Pegwn Mawr, Standing Stone 620m NNE of (Llandinam; Standing Stone; SAM MG333; 52.42553,-3.43266) [B]
-- [ ] Pen Cerrig Standing Stone (Llangynog; Standing Stone; SAM MG300; 52.83864,-3.48025) [A?]
+- [x] Pen Cerrig Standing Stone (Llangynog; Standing Stone; SAM MG300; 52.83864,-3.48025) [A?]
 - [ ] Pen-y-bont Standing Stone (Llanafanfawr; Standing Stone; SAM BR265; 52.21152,-3.44582) [A?]
 - [ ] Penmyarth Standing Stone (Llanfihangel Cwmdu with Bwlch and Cathedine; Standing Stone; SAM BR133; 51.87131,-3.18825) [A?]
 - [ ] Recumbent Standing Stone 100m E of Crugian Bach Stone Circle (Llanwrthwl; Standing Stone; SAM BR421; 52.24966,-3.56508) [B]

@@ -4606,3 +4606,31 @@ DC24D = {"battle-inkerman.html": "Inkerman, 5 Tachwedd 1854: y 41ain Gatrawd Gym
          "person-david-emanuel.html": "David Emanuel o Ben-y-bont ar Ogwr, a gynlluniodd gydag Elizabeth Emanuel ffrog briodas y Fonesig Diana Spencer yn 1981: y ffrog, couture a’i MBE."}
 assert all(len(v) <= 65 for v in list(T24D.values()) + list(TC24D.values()))
 T.update(T24D); TC.update(TC24D); D.update(D24D); DC.update(DC24D)
+
+# 24 Dec 2026: batch 20 (Ifan's 23 Dec visited list) + sharper titles for visited pages
+T24E = {"book-jesus-20.html": "Jesus College MS 20: The Welsh Genealogies of Kings and Saints",
+        "town-llanfaches.html": "Llanfaches: The First Nonconformist Church in Wales, 1639",
+        "person-arawn.html": "Arawn, King of Annwn: Pwyll, the Hunt and the Welsh Otherworld",
+        "person-helena.html": "Saint Helena: Constantine’s Mother, the True Cross and Welsh Elen",
+        "person-gwenhwyfar.html": "Gwenhwyfar, Arthur’s Queen: Guinevere in the Welsh Stories",
+        "town-prestatyn.html": "Prestatyn History: Roman Bath-House, Offa’s Dyke and the Seaside"}
+TC24E = {"book-jesus-20.html": "Coleg Iesu 20: achau brenhinoedd a seintiau Cymru, tua 1400",
+         "town-llanfaches.html": "Llanfaches: yr eglwys Anghydffurfiol gyntaf yng Nghymru, 1639",
+         "person-arawn.html": "Arawn, brenin Annwn: Pwyll, yr helfa a’r Arallfyd yn y Mabinogi",
+         "person-helena.html": "Santes Elen: mam Cystennin Fawr, y Wir Groes ac Elen ferch Coel",
+         "person-gwenhwyfar.html": "Gwenhwyfar, brenhines Arthur, yn yr hen storïau Cymraeg",
+         "town-prestatyn.html": "Hanes Prestatyn: baddondy Rhufeinig, Clawdd Offa a glan y môr"}
+D24E = {"book-jesus-20.html": "A little Welsh book of about 1400 with the largest medieval collection of Welsh genealogies: Brychan, Cunedda, Macsen, Rhodri Mawr and Llywelyn.",
+        "town-llanfaches.html": "Llanfaches, near Caerwent: William Wroth’s gathered church of 1639, the first Nonconformist church in Wales, Walter Cradock, the Tabernacle and its last service in 2025.",
+        "person-arawn.html": "Arawn, king of Annwn in the First Branch of the Mabinogi: his white hounds with red ears, the year he changed places with Pwyll, and the fight at the ford.",
+        "person-helena.html": "Helena, mother of Constantine the Great: the pilgrim empress who found the True Cross, and Elen daughter of Coel in the Welsh Brut.",
+        "person-gwenhwyfar.html": "Gwenhwyfar, Arthur’s queen and the first lady of the Island of Britain in Culhwch and Olwen: the Triads, Melwas, Caerleon and her Welsh name.",
+        "town-prestatyn.html": "Prestatyn: a Roman bath-house of about AD 120, Gruffudd ap Llywelyn, the castle Owain Gwynedd destroyed in 1167, Offa’s Dyke Path and the seaside town."}
+DC24E = {"book-jesus-20.html": "Llyfr bach Cymraeg o tua 1400 â’r casgliad canoloesol mwyaf o achau Cymreig: Brychan, Cunedda, Macsen, Rhodri Mawr a Llywelyn ab Iorwerth.",
+         "town-llanfaches.html": "Llanfaches, ger Caer-went: eglwys gynull William Wroth yn 1639, yr eglwys Anghydffurfiol gyntaf yng Nghymru, Walter Cradoc, y Tabernacl a’i gwasanaeth olaf yn 2025.",
+         "person-arawn.html": "Arawn, brenin Annwn yn y Gainc Gyntaf: ei gŵn gwynion clustgoch, y flwyddyn y cyfnewidiodd le â Phwyll, a’r frwydr yn y rhyd.",
+         "person-helena.html": "Elen, mam Cystennin Fawr: yr ymerodres bererin a gafodd y Wir Groes, ac Elen ferch Coel ym Mrut Cymru.",
+         "person-gwenhwyfar.html": "Gwenhwyfar, brenhines Arthur a phennaf rhiain Ynys Prydain yn Culhwch ac Olwen: y Trioedd, Melwas, Caerllion a’i henw.",
+         "town-prestatyn.html": "Prestatyn: baddondy Rhufeinig o tua 120 OC, Gruffudd ap Llywelyn, y castell a ddinistriodd Owain Gwynedd yn 1167, Llwybr Clawdd Offa a’r dref glan môr."}
+assert all(len(v) <= 65 for v in list(T24E.values()) + list(TC24E.values()))
+T.update(T24E); TC.update(TC24E); D.update(D24E); DC.update(DC24E)
