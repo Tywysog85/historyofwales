@@ -11,6 +11,18 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-24", 'Erddig Castle: the Page Has Grown', 'Castell Erddig: Mae’r Dudalen wedi Tyfu',
+     "The page on Erddig Castle has grown: the motte and bailey on Wat’s Dyke near Wrexham, Earl Hugh of Chester and the manor of Gresford, the princes of Powys Fadog who held Maelor, Wristleham in the Pipe Roll, and the Yorkes’ park around it today.",
+     'Mae’r dudalen ar Gastell Erddig wedi tyfu: y mwnt a beili ar Glawdd Wat ger Wrecsam, Iarll Hugh o Gaer a maenor Gresffordd, tywysogion Powys Fadog a ddaliai Faelor, Wristleham yn y Pipe Roll, a pharc y teulu Yorke o’i gwmpas heddiw.',
+     'place-erddig-castle.html'),
+    ("2026-12-24", 'Llanfaches: the Page Has Grown', 'Llanfaches: Mae’r Dudalen wedi Tyfu',
+     "The page on Llanfaches has grown: the Roman hoard by the road to Caerwent, the church of St Dubricius, William Wroth and the gathered church of 1639, the first Nonconformist church in Wales, Walter Cradock and Morgan Llwyd, and the Tabernacle's last service in 2025.",
+     'Mae’r dudalen ar Lanfaches wedi tyfu: y celc Rhufeinig ger y ffordd i Gaer-went, eglwys Dyfrig Sant, William Wroth ac eglwys gynull 1639, yr eglwys Anghydffurfiol gyntaf yng Nghymru, Walter Cradoc a Morgan Llwyd, a gwasanaeth olaf y Tabernacl yn 2025.',
+     'town-llanfaches.html'),
+    ("2026-12-24", 'Jesus College 20: the Page Has Grown', 'Coleg Iesu 20: Mae’r Dudalen wedi Tyfu',
+     "The page on Jesus College 20, the little Welsh book of about 1400, has grown: the daughters of Brychan, the lines from Macsen and Cunedda, Rhodri Mawr and the princes, Gerald of Wales on the bards’ books of descent, and how the genealogies reached print in 1887.",
+     'Mae tudalen Coleg Iesu 20, y llyfr bach Cymraeg o tua 1400, wedi tyfu: merched Brychan, llinachau Macsen a Chunedda, Rhodri Mawr a’r tywysogion, Gerallt Gymro ar lyfrau achau’r beirdd, a sut y daeth yr achau i brint yn 1887.',
+     'book-jesus-20.html'),
     ("2026-12-24", "Meini Gwyr, the Tombs of Gower and Graig Fawr", "Meini Gwŷr, Beddrodau Gŵyr a Graig Fawr",
      "More Monuments of Wales: Meini Gwyr, the embanked stone circle by Llanglydwen that Edward Lhuyd saw and old writers called Buarth Arthur, with the henges of Castell Garw and Ffynnon Newydd; the tombs of Gower at Cefn Bryn, in the dunes of Penmaen and on Rhossili Down; and the tombs of Graig Fawr above Pontarddulais and Coed-y-Cwm by St Nicholas.",
      "Rhagor o Henebion Cymru: Meini Gwŷr, y cylch cerrig ar glawdd ger Llanglydwen a welodd Edward Lhuyd ac a alwodd hen awduron yn Fuarth Arthur, gyda chylchoedd Castell Garw a Ffynnon Newydd; beddrodau Gŵyr ar Gefn Bryn, yn nhwyni Penmaen ac ar Fryn Rhosili; a beddrodau Graig Fawr uwchben Pontarddulais a Choed-y-cwm ger Sain Nicolas.",
