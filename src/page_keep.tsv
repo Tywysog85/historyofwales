@@ -3927,7 +3927,7 @@ cy/trefi/barmouth	5838	26	0	0	4	239	16	1	40	21
 cy/trefi/barry	7758	41	0	0	4	382	21	1	49	42
 cy/trefi/beaumaris	8043	43	0	0	4	321	17	1	49	32
 cy/trefi/beddgelert	7913	27	1	0	4	329	18	1	47	34
-cy/trefi/bethesda	4517	32	0	0	4	255	22	1	26	33
+cy/trefi/bethesda	6729	36	0	0	4	391	25	1	47	46
 cy/trefi/betws-y-coed	6400	27	0	0	4	331	18	1	47	36
 cy/trefi/blackwood	6081	30	0	0	4	250	18	1	38	24
 cy/trefi/blaenau-ffestiniog	6858	32	0	0	4	373	15	1	50	40
@@ -4022,6 +4022,8 @@ cy/trefi/llanfair-caereinion	6653	35	0	0	4	273	13	1	37	29
 cy/trefi/llanfairfechan	6415	28	0	0	4	329	17	1	33	45
 cy/trefi/llanfairpwllgwyngyll	5908	26	0	0	4	268	15	1	45	23
 cy/trefi/llanfihangel-crucorney	6137	27	0	0	4	332	15	1	51	33
+cy/trefi/llanfihangel-yng-ngwynfa	5167	36	0	0	4	223	14	1	41	19
+cy/trefi/llanfyllin	6284	29	0	0	4	284	20	1	41	29
 cy/trefi/llanfihangel-yng-ngwynfa	5200	36	0	0	4	223	15	1	41	19
 cy/trefi/llanfyllin	4104	29	0	0	4	181	17	1	21	22
 cy/trefi/llangammarch-wells	9259	32	0	0	4	484	20	1	82	40
@@ -4055,9 +4057,9 @@ cy/trefi/meifod	6882	29	0	0	4	310	16	1	49	29
 cy/trefi/menai-bridge	6566	30	0	0	4	372	19	1	40	50
 cy/trefi/merthyr-tydfil	8161	51	0	0	4	321	31	1	38	37
 cy/trefi/milford-haven	6795	41	0	0	4	323	17	1	44	33
-cy/trefi/moelfre	3858	25	0	0	4	165	15	1	25	15
+cy/trefi/moelfre	6220	26	0	0	4	271	18	1	43	24
 cy/trefi/mold	7628	33	0	0	4	346	23	1	41	44
-cy/trefi/monmouth	3354	30	0	0	4	166	16	1	20	20
+cy/trefi/monmouth	5976	31	0	0	4	319	19	1	43	35
 cy/trefi/montgomery	6632	44	0	0	4	288	17	1	36	32
 cy/trefi/morriston	5152	38	0	0	4	232	15	1	35	23
 cy/trefi/mountain-ash	8012	30	0	0	4	380	16	1	47	44
@@ -4149,7 +4151,7 @@ cy/trefi/welshpool	7008	26	0	0	4	399	13	1	47	49
 cy/trefi/whitland	6468	39	0	0	4	237	20	1	40	21
 cy/trefi/wrexham	5854	34	0	0	4	254	20	1	42	24
 cy/trefi/y-felinheli	5145	35	0	0	4	283	15	1	41	30
-cy/trefi/ysbyty-ifan	3444	25	1	0	4	166	14	1	28	15
+cy/trefi/ysbyty-ifan	5729	25	1	0	4	292	17	1	52	24
 cy/trefi/ystradgynlais	5810	35	0	0	4	232	14	1	37	22
 cy/ymweld/brecon	1874	29	0	0	0	0	26	1	0	0
 cy/ymweld/cardiff	1623	28	0	0	0	0	25	1	0	0
@@ -8078,7 +8080,7 @@ en/towns/barmouth	6391	26	0	0	4	239	16	1	40	21
 en/towns/barry	7946	41	0	0	4	382	21	1	49	42
 en/towns/beaumaris	8405	43	0	0	4	321	17	1	49	32
 en/towns/beddgelert	8444	27	1	0	4	329	18	1	47	34
-en/towns/bethesda	4682	32	0	0	4	255	22	1	26	33
+en/towns/bethesda	7375	36	0	0	4	391	25	1	47	46
 en/towns/betws-y-coed	6863	27	0	0	4	331	18	1	47	36
 en/towns/blackwood	6354	30	0	0	4	250	18	1	38	24
 en/towns/blaenau-ffestiniog	6993	32	0	0	4	373	15	1	50	40
@@ -8173,6 +8175,8 @@ en/towns/llanfair-caereinion	7153	35	0	0	4	273	13	1	37	29
 en/towns/llanfairfechan	6610	28	0	0	4	329	17	1	33	45
 en/towns/llanfairpwllgwyngyll	6243	26	0	0	4	268	15	1	45	23
 en/towns/llanfihangel-crucorney	6389	27	0	0	4	332	15	1	51	33
+en/towns/llanfihangel-yng-ngwynfa	5549	36	0	0	4	223	14	1	41	19
+en/towns/llanfyllin	6732	29	0	0	4	284	20	1	41	29
 en/towns/llanfihangel-yng-ngwynfa	5589	36	0	0	4	223	15	1	41	19
 en/towns/llanfyllin	4308	29	0	0	4	181	17	1	21	22
 en/towns/llangammarch-wells	9750	32	0	0	4	484	20	1	82	40
@@ -8205,9 +8209,9 @@ en/towns/meifod	7854	29	0	0	4	318	16	1	50	30
 en/towns/menai-bridge	6927	30	0	0	4	372	19	1	40	50
 en/towns/merthyr-tydfil	8555	51	0	0	4	321	31	1	38	37
 en/towns/milford-haven	7229	41	0	0	4	323	17	1	44	33
-en/towns/moelfre	4039	25	0	0	4	165	15	1	25	15
+en/towns/moelfre	6696	26	0	0	4	271	18	1	43	24
 en/towns/mold	7806	33	0	0	4	346	23	1	41	44
-en/towns/monmouth	3489	30	0	0	4	166	16	1	20	20
+en/towns/monmouth	6762	31	0	0	4	319	19	1	43	35
 en/towns/montgomery	7312	44	0	0	4	288	17	1	36	32
 en/towns/morriston	5435	38	0	0	4	232	15	1	35	23
 en/towns/mountain-ash	8491	30	0	0	4	380	16	1	47	44
@@ -8300,7 +8304,7 @@ en/towns/welshpool	7580	26	0	0	4	399	13	1	47	49
 en/towns/whitland	6914	39	0	0	4	237	20	1	40	21
 en/towns/wrexham	6152	34	0	0	4	254	20	1	42	24
 en/towns/y-felinheli	5577	35	0	0	4	283	15	1	41	30
-en/towns/ysbyty-ifan	3620	25	1	0	4	166	14	1	28	15
+en/towns/ysbyty-ifan	6492	25	1	0	4	292	17	1	52	24
 en/towns/ystradgynlais	6045	35	0	0	4	232	14	1	37	22
 en/trails/arthur	3241	21	0	0	0	120	16	1	17	12
 en/trails/castles	6412	28	0	0	0	259	15	1	33	27
