@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-24", "Carreg Bica, Buwch a’r Llo and the Stones of Llanbedr", "Carreg Bica, Buwch a’r Llo a Meini Llanbedr",
+     "More Monuments of Wales: Carreg Bica, the 4.3-metre stone on Mynydd Drumau, with the standing stones of Briton Ferry, Cilybebyll and Margam; Buwch a’r Llo, the cow and calf stones in the hills east of Aberystwyth, with Garn Lwyd, Garrig Hir and Garrig yr Wyn; and the tall stones of Llanbedr, Hengaeau and the old way of Fonlief Hir above Harlech.",
+     "Rhagor o Henebion Cymru: Carreg Bica, y maen 4.3 metr ar Fynydd Drumau, gyda meini hirion Llansawel, Cilybebyll a Margam; Buwch a’r Llo, meini’r fuwch a’r llo yn y bryniau i’r dwyrain o Aberystwyth, gyda Garn Lwyd, Garrig Hir a Garrig yr Wyn; a meini tal Llanbedr, Hengaeau a hen ffordd Fonlief Hir uwchben Harlech.",
+     "place-carreg-bica-and-the-standing-stones-of-neath-and-margam.html"),
     ("2026-12-24", 'David Griffiths: the Page Has Grown', 'David Griffiths: Mae’r Dudalen wedi Tyfu',
      'The page on David Griffiths has grown: the missionary from Gwynfe who went out to Madagascar in 1820, opened schools at Antananarivo and helped translate the whole Bible into Malagasy.',
      'Mae’r dudalen ar David Griffiths wedi tyfu: y cenhadwr o Wynfe a aeth i Fadagasgar yn 1820, a agorodd ysgolion yn Antananarivo ac a helpodd i gyfieithu’r Beibl cyfan i’r Falagaseg.',

@@ -320,6 +320,8 @@ LONG["carneddau-hengwm-and-the-circles-of-ardudwy"] = _page([
      "## Rhagor i’w Ddarllen"),
     ("-> place-tombs-of-dyffryn-ardudwy-and-llanfair.html | Tombs and Stone Circle of Dyffryn Ardudwy and Llanfair",
      "-> place-tombs-of-dyffryn-ardudwy-and-llanfair.html | Siambrau Claddu a Chylch Cerrig Dyffryn Ardudwy a Llanfair"),
+    ("-> place-standing-stones-of-llanbedr-and-fonlief-hir.html | The Standing Stones of Llanbedr and Fonlief Hir",
+     "-> place-standing-stones-of-llanbedr-and-fonlief-hir.html | Meini Hirion Llanbedr a Fonlief Hir"),
     ("-> place-eglwys-gwyddelod-and-the-stones-of-tywyn.html | Eglwys Gwyddelod and the Stones of Tywyn and Llanegryn",
      "-> place-eglwys-gwyddelod-and-the-stones-of-tywyn.html | Eglwys Gwyddelod a Meini Hirion Tywyn a Llanegryn"),
     ("-> place-stone-rows-of-arthog-and-cregennen.html | The Stone Rows and Standing Stones of Arthog and Cregennen",
