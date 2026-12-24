@@ -1,0 +1,41 @@
+# -*- coding: utf-8 -*-
+"""Question-and-answer sets, batch sd18b (23 December 2026): Dai Rees and Dannie Abse, in English and Cymraeg."""
+
+FAQ = {
+    "person-dai-rees.html": [
+        ("Where did Dai Rees learn to play golf?",
+         "At the Leys Golf Club in the Vale of Glamorgan, where his father was the professional and his mother a steward; he began to play at five. In 1925 the family moved to Aberdare, and in 1929 he started his career there as his father’s assistant.",
+         "Ble dysgodd Dai Rees chwarae golff?",
+         "Yng Nghlwb Golff y Leys ym Mro Morgannwg, lle’r oedd ei dad yn broffesiynol a’i fam yn stiward; dechreuodd chwarae yn bump oed. Yn 1925 symudodd y teulu i Aberdâr, ac yn 1929 dechreuodd ei yrfa yno yn gynorthwyydd i’w dad."),
+        ("What happened at Lindrick in 1957?",
+         "Dai Rees captained Great Britain against the United States in the Ryder Cup. After losing three of the four foursomes, his team won the singles by six and a half points to one and a half, and the Cup by seven and a half to four and a half. Rees won both his matches, beating Ed Furgol by seven and six. It was the only American defeat between 1933 and 1985.",
+         "Beth a ddigwyddodd yn Lindrick yn 1957?",
+         "Bu Dai Rees yn gapten Prydain Fawr yn erbyn yr Unol Daleithiau yng Nghwpan Ryder. Wedi colli tair o’r pedair gêm parau, enillodd ei dîm y gemau sengl o chwe phwynt a hanner i bwynt a hanner, a’r Cwpan o saith a hanner i bedwar a hanner. Enillodd Rees ei ddwy gêm, gan guro Ed Furgol o saith a chwech. Dyma’r unig dro i’r Americanwyr golli rhwng 1933 a 1985."),
+        ("Did Dai Rees ever win the Open?",
+         "No, but he came very close three times. He was runner-up to Ben Hogan at Carnoustie in 1953, to Peter Thomson at Royal Birkdale in 1954 and to Arnold Palmer at Royal Birkdale in 1961, when he finished one stroke behind.",
+         "A enillodd Dai Rees y Bencampwriaeth Agored erioed?",
+         "Naddo, ond daeth yn agos iawn deirgwaith. Daeth yn ail i Ben Hogan yn Carnoustie yn 1953, i Peter Thomson yn Royal Birkdale yn 1954 ac i Arnold Palmer yn Royal Birkdale yn 1961, pan orffennodd un ergyd ar ei ôl."),
+        ("What honours did Dai Rees receive?",
+         "He was voted BBC Sports Personality of the Year in 1957, only the fourth winner of the award, and was made a CBE in 1958 for his services to golf. He captained the Ryder Cup team five times and the PGA team from 1967 to 1976.",
+         "Pa anrhydeddau a gafodd Dai Rees?",
+         "Pleidleisiwyd ef yn Bersonoliaeth Chwaraeon y Flwyddyn y BBC yn 1957, dim ond y pedwerydd i ennill y wobr, a gwnaed ef yn CBE yn 1958 am ei wasanaeth i golff. Bu’n gapten tîm Cwpan Ryder bum gwaith a thîm y PGA o 1967 hyd 1976."),
+    ],
+    "person-dannie-abse.html": [
+        ("Was Dannie Abse a doctor as well as a poet?",
+         "Yes. He trained at King’s College London and Westminster Hospital, qualified in 1950, served as a medical officer in the RAF, and from 1954 was in charge of a chest clinic in London. His collected poems White Coat, Purple Coat (1989) take their title from his two callings.",
+         "Oedd Dannie Abse yn feddyg yn ogystal â bardd?",
+         "Oedd. Hyfforddodd yng Ngholeg y Brenin, Llundain, ac Ysbyty Westminster, cymhwysodd yn 1950, gwasanaethodd yn swyddog meddygol yn yr Awyrlu Brenhinol, ac o 1954 bu â gofal clinig y frest yn Llundain. Mae ei gerddi casgledig White Coat, Purple Coat (1989) yn cymryd eu teitl o’i ddwy alwedigaeth."),
+        ("Which Welsh places appear in his poems?",
+         "Cardiff above all, in poems such as ‘Return to Cardiff’ and ‘The Game’, about Cardiff City at Ninian Park; Ogmore-by-Sea, where he had a second home from 1972; and Caerleon. His choice of poems of Wales, Welsh Retrospective (1997), is read in Welsh schools.",
+         "Pa leoedd yng Nghymru sydd yn ei gerddi?",
+         "Caerdydd yn bennaf, mewn cerddi fel ‘Return to Cardiff’ a ‘The Game’, am Ddinas Caerdydd ym Mharc Ninian; Aberogwr, lle bu ganddo ail gartref o 1972; a Chaerllion. Darllenir ei ddetholiad o gerddi Cymru, Welsh Retrospective (1997), yn ysgolion Cymru."),
+        ("What is The Presence?",
+         "A memoir of the year after his wife Joan was killed in a car accident on the M4 near Bridgend in June 2005, made from the journal he kept. It was published in 2007 and won Wales Book of the Year in 2008.",
+         "Beth yw The Presence?",
+         "Atgofion o’r flwyddyn wedi i’w wraig Joan gael ei lladd mewn damwain car ar yr M4 ger Pen-y-bont ar Ogwr ym mis Mehefin 2005, a luniwyd o’r dyddiadur a gadwodd. Fe’i cyhoeddwyd yn 2007 ac enillodd Lyfr y Flwyddyn Cymru yn 2008."),
+        ("How is Dannie Abse remembered in Cardiff?",
+         "A tree was dedicated to him in the memorial garden at Cardiff City Stadium on 9 April 2015, honouring his lifelong support of the Bluebirds, and in 2015 a plaque was unveiled at his childhood home in Cardiff.",
+         "Sut y cofir Dannie Abse yng Nghaerdydd?",
+         "Cysegrwyd coeden iddo yng ngardd goffa Stadiwm Dinas Caerdydd ar 9 Ebrill 2015, i anrhydeddu ei gefnogaeth oes i’r Adar Gleision, ac yn 2015 dadorchuddiwyd plac ar gartref ei blentyndod yng Nghaerdydd."),
+    ],
+}

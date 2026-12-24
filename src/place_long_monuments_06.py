@@ -297,6 +297,8 @@ LONG["stones-of-efailwen-and-the-taf"] = _page([
      "## Rhagor i’w Ddarllen"),
     ("-> place-gwal-y-filiast-llanglydwen.html | Gwal y Filiast, Llanglydwen",
      "-> place-gwal-y-filiast-llanglydwen.html | Gwâl y Filiast, Llanglydwen"),
+    ("-> place-meini-gwyr-castell-garw-and-ffynnon-newydd.html | Meini Gwyr, Castell Garw and Ffynnon Newydd",
+     "-> place-meini-gwyr-castell-garw-and-ffynnon-newydd.html | Meini Gwŷr, Castell Garw a Ffynnon Newydd"),
     ("-> place-stones-of-cynwyl-elfed-and-llangeler.html | The Cromlechs and Standing Stones of Cynwyl Elfed and Llangeler",
      "-> place-stones-of-cynwyl-elfed-and-llangeler.html | Cromlechi a Meini Hirion Cynwyl Elfed a Llangeler"),
     ("-> place-stones-of-llansteffan-and-llangain.html | The Cromlechs and Standing Stones of Llansteffan and Llangain",
