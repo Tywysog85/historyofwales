@@ -80,6 +80,8 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+
+- **Welsh recipes and food history** (24 Dec 2026): museum.wales blocks the cloud, but the same Welsh Fare recipes by Minwel Tibbott are open on People's Collection Wales (`/story/513776`, one item a recipe, `/items/<id>`). Recipe pages: `src/lr_welsh_recipes.py` (amounts as `||` rows, method in our own words, never the source's sentences or photos); allergens and oven heats are part of the second fact-check.
 - **Reading a long phone screenshot** (24 Dec 2026): a 270×7235 GoatCounter capture is unreadable whole; cut it into 900-px strips with PIL and upscale each 3× (`crop`, `resize(LANCZOS)`), then read the strips one by one.
 - **Check a site search without a build** (24 Dec 2026): serve `_site` on a port, open any page in Playwright, wait for `window.HCsearch`, then `await HCsearch.find('words')` returns the ranked results (`t`, `u`) exactly as the search box shows them.
 - **Monument page age (24 Dec 2026):** a page's age in the breadcrumb comes from the era in its PLACES row (`src/ages12.py` place_era): prehistoric monuments "ancient", early medieval stones and crosses "saints", later crosses "medieval"; "ancient" with no BC year falls into Bronze and Iron Age Britons. The loaders in place_long.py, photos.py and places2.py now read monuments files 01–399.

@@ -490,6 +490,11 @@ EXTRA = {
            "The figure of a cave diver at the water’s edge in the show caves of Dan yr Ogof", "Ffigur deifiwr ogofâu ar lan y dŵr yn ogofâu arddangos Dan yr Ogof"),
     "Hendre'r ywydd open hearth.jpg": ("Sionk", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",
            "The open hearth of Hendre’r-ywydd Uchaf, a farmhouse from the Vale of Clwyd now at St Fagans", "Aelwyd agored Hendre’r-ywydd Uchaf, ffermdy o Ddyffryn Clwyd sydd bellach yn Sain Ffagan"),
+    # Welsh food and Welsh recipes, 24 December 2026 (src/lr_welsh_food.py, src/lr_welsh_recipes.py)
+    "Welsh cakes on a bake stone.jpg": ("Vouliagmeni", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",
+           "Welsh cakes on the bakestone", "Pice ar y maen"),
+    "Bara Brith (3320696816).jpg": ("zingyyellow...!", "CC BY 2.0", "https://creativecommons.org/licenses/by/2.0/",
+           "Bara brith, sliced for tea", "Bara brith, wedi’i sleisio at y te"),
     # The seven discoveries of 22 December 2026 (src/lr_rossett_villa.py and the six beside it, all built with src/lrkit.py)
     "Pulford Brook - geograph.org.uk - 4273300.jpg": ("Dave Dunford", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
            "Pulford Brook, beside the Roman villa at Rossett", "Nant Pulford, wrth y fila Rufeinig yn yr Orsedd"),

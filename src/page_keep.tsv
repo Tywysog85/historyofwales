@@ -19,7 +19,7 @@ cy/athrawon/glyndwr	2542	27	1	0	0	0	11	1	0	0
 cy/athrawon/industrial	2817	27	1	0	0	9	11	1	1	1
 cy/athrawon/kings	2703	27	1	0	0	0	11	1	0	0
 cy/athrawon/medieval	3199	27	1	0	0	0	11	1	0	0
-cy/athrawon/modern	2768	27	1	0	0	0	11	1	0	0
+cy/athrawon/modern	2678	27	1	0	0	0	11	1	0	0
 cy/athrawon/revival	2991	27	1	0	0	0	11	1	0	0
 cy/athrawon/roman	3329	27	1	0	0	0	11	1	0	0
 cy/athrawon/saints	3042	27	1	0	0	0	11	1	0	0
@@ -886,6 +886,7 @@ cy/erthyglau/brwydrau-arthur	5280	22	2	0	0	159	22	1	26	15
 cy/erthyglau/brycheiniog-yn-dal-ei-dir	5776	24	0	0	0	226	8	1	38	19
 cy/erthyglau/bryngaer-caerau	6299	24	1	0	0	352	10	1	52	37
 cy/erthyglau/bryngaerau-cymru	10291	25	0	0	0	498	16	1	55	62
+cy/erthyglau/bwyd-traddodiadol-cymru	4863	22	1	0	0	309	9	1	39	32
 cy/erthyglau/bythynnod	4885	24	0	0	0	268	10	1	42	26
 cy/erthyglau/bywyd-bob-dydd-cymru-yr-oesoedd-canol-cynnar	6911	25	0	0	0	176	10	1	31	16
 cy/erthyglau/cad-goddeu-brwydr-y-coed	9141	29	1	0	0	454	12	1	52	58
@@ -1153,6 +1154,7 @@ cy/erthyglau/rhys-williams-hollywood-actor	4986	22	0	0	0	437	7	1	69	44
 cy/erthyglau/rice-rees-a-seintiau-cymru	5502	26	1	0	0	232	6	1	31	26
 cy/erthyglau/richard-deacon-a-madog	4388	27	2	0	0	201	5	1	24	26
 cy/erthyglau/richard-maybery-flying-ace	4734	22	0	0	0	303	5	1	56	25
+cy/erthyglau/ryseitiau-cymreig	6460	54	0	0	0	336	10	1	40	36
 cy/erthyglau/safleoedd-ffosedig	6074	24	0	0	0	181	7	1	25	21
 cy/erthyglau/shoni-a-dai	6729	27	3	0	0	298	5	1	43	31
 cy/erthyglau/siarteri-cyntaf-trefi-cymru	6581	25	0	0	0	261	9	1	53	17
@@ -1790,7 +1792,7 @@ cy/lleoedd/standing-stones-of-st-harmon-abbey-cwmhir-and-llanwrtyd	8171	30	0	0	7
 cy/lleoedd/standing-stones-of-the-alaw	6901	35	0	0	7	371	11	1	56	38
 cy/lleoedd/standing-stones-of-tregaron-and-the-ceredigion-uplands	8916	34	0	0	7	576	10	1	54	81
 cy/lleoedd/stdavids	10279	66	0	0	7	492	41	1	56	63
-cy/lleoedd/stfagans	7036	54	0	0	4	277	31	1	25	40
+cy/lleoedd/stfagans	7182	56	0	0	4	277	33	1	25	40
 cy/lleoedd/stilltud-church	6395	36	0	0	7	354	9	1	51	37
 cy/lleoedd/stnons	4142	29	0	0	7	224	9	1	28	27
 cy/lleoedd/stone-circles-of-clocaenog-eglwyseg-and-cynwyd	8533	35	0	0	7	407	13	1	45	54
@@ -2794,7 +2796,7 @@ cy/pobl/geraint-fab-erbin	7172	39	0	0	5	146	150	1	14	20
 cy/pobl/geraint-h-jenkins	4765	24	3	0	5	305	14	1	43	34
 cy/pobl/geraint-thomas	4175	26	0	0	1	232	28	1	19	35
 cy/pobl/gerald-davies	6179	32	1	0	1	489	16	1	50	73
-cy/pobl/gerallt-gymro	6528	61	3	0	10	39	87	1	7	3
+cy/pobl/gerallt-gymro	6604	62	3	0	10	39	88	1	7	3
 cy/pobl/gildas	7417	62	0	0	6	129	119	1	15	16
 cy/pobl/gilfaethwy	3790	35	0	0	5	60	70	1	12	4
 cy/pobl/gillian-clarke	6549	36	0	0	1	406	25	1	44	56
@@ -3013,7 +3015,7 @@ cy/pobl/kelly-jones	6476	21	0	0	1	375	16	1	28	61
 cy/pobl/ken-follett	6270	23	0	0	1	335	16	1	48	35
 cy/pobl/kyffin-williams	2982	26	0	0	1	109	17	1	20	9
 cy/pobl/lady-charlotte-guest	7131	48	0	0	5	153	87	1	21	17
-cy/pobl/lady-llanover	6557	32	0	0	4	309	29	1	43	34
+cy/pobl/lady-llanover	6633	33	0	0	4	309	30	1	43	34
 cy/pobl/lady-rhondda	3575	23	0	0	1	140	25	1	22	14
 cy/pobl/laura-ashley	3481	19	0	0	1	184	16	1	19	27
 cy/pobl/lauren-price	8317	24	0	0	1	602	31	1	62	80
@@ -5929,6 +5931,7 @@ en/long-reads/timber-houses-powys	6431	24	0	0	0	180	8	1	28	17
 en/long-reads/tithe-war	6861	29	0	0	0	320	8	1	54	29
 en/long-reads/tolkien-and-cymraeg	5491	24	0	0	0	249	8	1	32	26
 en/long-reads/tomen-castle-radnor-forest	7940	23	0	0	0	426	8	1	65	44
+en/long-reads/traditional-welsh-food	5017	22	1	0	0	309	9	1	39	32
 en/long-reads/tredegar-and-ebbw-1850	6805	29	0	0	0	186	8	1	35	16
 en/long-reads/trellech-lost-town	7535	30	0	0	0	505	6	1	86	49
 en/long-reads/tremeirchion-and-dafydd-ddu	7149	24	0	0	0	277	9	1	60	19
@@ -5967,6 +5970,7 @@ en/long-reads/welsh-medieval-towns	6291	24	0	0	0	168	8	1	24	16
 en/long-reads/welsh-names-return	4791	25	3	0	0	200	10	1	30	19
 en/long-reads/welsh-not	7779	30	6	0	0	239	10	1	21	32
 en/long-reads/welsh-presidents	6088	25	0	0	0	172	6	1	19	21
+en/long-reads/welsh-recipes	6344	54	0	0	0	336	10	1	40	36
 en/long-reads/welsh-regiments-1944	7596	26	0	0	0	392	11	1	52	41
 en/long-reads/welsh-revival	7202	26	2	0	0	360	9	1	32	48
 en/long-reads/welsh-surnames	6017	28	1	0	0	251	7	1	43	23
@@ -6329,7 +6333,7 @@ en/people/geraint-fab-erbin	7556	39	0	0	5	146	150	1	14	20
 en/people/geraint-h-jenkins	5027	24	3	0	5	305	14	1	43	34
 en/people/geraint-thomas	4096	26	0	0	1	232	28	1	19	35
 en/people/gerald-davies	6323	32	1	0	1	489	16	1	50	73
-en/people/gerallt-gymro	7094	61	3	0	10	39	87	1	7	3
+en/people/gerallt-gymro	7175	62	3	0	10	39	88	1	7	3
 en/people/gildas	7965	62	0	0	6	129	119	1	15	16
 en/people/gilfaethwy	4055	35	0	0	5	60	70	1	12	4
 en/people/gillian-clarke	6675	36	0	0	1	406	25	1	44	56
@@ -6548,7 +6552,7 @@ en/people/kelly-jones	6504	21	0	0	1	375	16	1	28	61
 en/people/ken-follett	6440	23	0	0	1	335	16	1	48	35
 en/people/kyffin-williams	3326	26	0	0	1	109	17	1	20	9
 en/people/lady-charlotte-guest	7534	48	0	0	5	153	87	1	21	17
-en/people/lady-llanover	7055	32	0	0	4	309	29	1	43	34
+en/people/lady-llanover	7136	33	0	0	4	309	30	1	43	34
 en/people/lady-rhondda	3751	23	0	0	1	140	25	1	22	14
 en/people/laura-ashley	3541	19	0	0	1	184	16	1	19	27
 en/people/lauren-price	8329	24	0	0	1	602	31	1	62	80
@@ -7503,7 +7507,7 @@ en/places/standing-stones-of-st-harmon-abbey-cwmhir-and-llanwrtyd	8655	30	0	0	7	
 en/places/standing-stones-of-the-alaw	7037	35	0	0	7	371	11	1	56	38
 en/places/standing-stones-of-tregaron-and-the-ceredigion-uplands	9156	34	0	0	7	576	10	1	54	81
 en/places/stdavids	10841	66	0	0	7	492	41	1	56	63
-en/places/stfagans	7334	54	0	0	4	277	31	1	25	40
+en/places/stfagans	7480	56	0	0	4	277	33	1	25	40
 en/places/stilltud-church	6837	36	0	0	7	354	9	1	51	37
 en/places/stnons	4369	29	0	0	7	224	9	1	28	27
 en/places/stone-circles-of-clocaenog-eglwyseg-and-cynwyd	8730	35	0	0	7	407	13	1	45	54
