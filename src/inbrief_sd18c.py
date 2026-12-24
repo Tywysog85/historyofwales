@@ -1,0 +1,20 @@
+# -*- coding: utf-8 -*-
+"""In Brief boxes for two person pages grown to ten minutes on 23 December 2026 (batch sd18c): Sir David Brunt and
+David Emanuel."""
+
+BRIEF = {
+    "person-david-brunt.html": dict(
+        en="Sir David Brunt was born at Staylittle, Montgomeryshire, on 17 June 1886, a farm worker’s son who had his first lessons in Welsh, and grew up at Llanhilleth after his family moved to the coalfield in 1896. After first-class degrees at Aberystwyth and Cambridge he forecast the weather for the army in the First World War, and from 1934 to 1952 he was Britain’s first full-time professor of meteorology, at Imperial College. His Physical and Dynamical Meteorology (1934) made the weather a science of mathematics, and the Brunt–Väisälä frequency carries his name. Secretary of the Royal Society from 1948 to 1957, knighted in 1949, he set in motion its Antarctic expedition, and the Brunt Ice Shelf, where its Halley Bay station was founded in 1956, is named after him. He died on 5 February 1965.",
+        cy="Ganed Syr David Brunt ym Mhenffordd-las, sir Drefaldwyn, ar 17 Mehefin 1886, yn fab i was fferm a gafodd ei wersi cyntaf yn Gymraeg, a magwyd ef yn Llanhiledd wedi i’w deulu symud i’r maes glo yn 1896. Wedi graddau dosbarth cyntaf yn Aberystwyth a Chaergrawnt bu’n darogan y tywydd i’r fyddin yn y Rhyfel Byd Cyntaf, ac o 1934 hyd 1952 ef oedd athro llawn-amser cyntaf meteoroleg ym Mhrydain, yn y Coleg Imperial. Gwnaeth ei Physical and Dynamical Meteorology (1934) y tywydd yn wyddor fathemategol, ac mae amledd Brunt–Väisälä yn dwyn ei enw. Yn ysgrifennydd y Gymdeithas Frenhinol o 1948 hyd 1957 ac yn farchog o 1949, ef a gychwynnodd ei halldaith i’r Antarctig, ac enwyd Sgafell Iâ Brunt, lle sefydlwyd ei gorsaf Halley Bay yn 1956, ar ei ôl. Bu farw ar 5 Chwefror 1965.",
+        about=dict(jobTitle="Meteorologist", events=[("Born at Staylittle", "1886-06-17", "Staylittle"),
+                                                      ("Physical and Dynamical Meteorology published", "1934", "Cambridge"),
+                                                      ("Halley Bay station founded on the Brunt Ice Shelf", "1956-01-16", "Brunt Ice Shelf")],
+                   alternateName=["Syr David Brunt"], homeLocation=["Staylittle", "Llanhilleth"])),
+    "person-david-emanuel.html": dict(
+        en="David Emanuel was born in Bridgend on 17 November 1952. He studied at the Cardiff School of Art, at Harrow, where he met Elizabeth, and with her at the Royal College of Art, and in 1977 they founded the fashion house Emanuel in London. In 1981 they made the wedding dress Lady Diana Spencer wore at St Paul’s Cathedral on 29 July: ivory silk taffeta and antique lace, 10,000 pearls and sequins and a 25-foot train, seen by more than 700 million people. In 1990 he founded David Emanuel Couture, and in 2000 he designed Catherine Zeta-Jones’s wedding dress. He hosts Say Yes to the Dress: UK, and in 2026 he was made an MBE for his work with Macmillan Cancer Support.",
+        cy="Ganed David Emanuel ym Mhen-y-bont ar Ogwr ar 17 Tachwedd 1952. Astudiodd yn Ysgol Gelf Caerdydd, yn Harrow, lle cyfarfu ag Elizabeth, a chyda hi yn y Coleg Celf Brenhinol, ac yn 1977 sefydlasant y tŷ ffasiwn Emanuel yn Llundain. Yn 1981 gwnaethant y ffrog briodas a wisgodd y Fonesig Diana Spencer yn Eglwys Gadeiriol Sant Paul ar 29 Gorffennaf: taffeta sidan ifori a les hynafol, 10,000 o berlau a secwinau a chynffon 25 troedfedd, a welwyd gan dros 700 miliwn o bobl. Yn 1990 sefydlodd David Emanuel Couture, ac yn 2000 cynlluniodd ffrog briodas Catherine Zeta-Jones. Mae’n cyflwyno Say Yes to the Dress: UK, ac yn 2026 fe’i gwnaed yn MBE am ei waith gyda Macmillan Cancer Support.",
+        about=dict(jobTitle="Fashion designer", events=[("Born in Bridgend", "1952-11-17", "Bridgend"),
+                                                        ("Wedding dress of Lady Diana Spencer worn at St Paul’s Cathedral", "1981-07-29", "London"),
+                                                        ("Made an MBE", "2026-06", "London")],
+                   alternateName=None, homeLocation=["Bridgend"])),
+}
