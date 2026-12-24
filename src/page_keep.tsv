@@ -1556,6 +1556,7 @@ cy/lleoedd/hendy-castle	6345	29	0	0	10	279	9	1	42	28
 cy/lleoedd/hendygwyn	4806	35	0	0	7	233	16	1	16	37
 cy/lleoedd/henllan-chapel	3026	26	0	0	7	196	11	1	31	20
 cy/lleoedd/heston-brake-and-thornwell-long-barrows	7526	30	0	0	6	293	11	1	49	27
+cy/lleoedd/hirfaen-and-the-standing-stones-of-the-teifi	7406	32	0	0	7	461	10	1	47	65
 cy/lleoedd/holt-castle	7763	31	0	0	10	408	9	1	57	46
 cy/lleoedd/hwylfar-ceirw-and-the-great-orme	6854	30	0	0	7	371	11	1	54	43
 cy/lleoedd/inscribed-stones-of-maenclochog-and-morvil	8266	33	0	0	7	330	11	1	54	30
@@ -1754,6 +1755,7 @@ cy/lleoedd/standing-stones-of-glynllifon	7343	32	0	0	7	403	10	1	43	54
 cy/lleoedd/standing-stones-of-hayscastle-and-wolfscastle	10483	34	0	0	7	697	10	1	56	104
 cy/lleoedd/standing-stones-of-llanbedr-and-fonlief-hir	9567	34	0	0	7	539	10	1	50	81
 cy/lleoedd/standing-stones-of-llandrindod-glascwm-and-radnor-forest	10080	33	0	0	7	654	13	1	46	104
+cy/lleoedd/standing-stones-of-llanegwad-llanpumsaint-and-llanwinio	8391	32	0	0	7	500	10	1	41	77
 cy/lleoedd/standing-stones-of-llanfechell	8003	31	0	0	7	420	11	1	52	48
 cy/lleoedd/standing-stones-of-llangyndeyrn-and-kidwelly	8356	32	0	0	7	621	11	1	47	100
 cy/lleoedd/standing-stones-of-maenclochog	9921	34	0	0	7	680	12	1	61	104
@@ -1772,6 +1774,7 @@ cy/lleoedd/stone-circles-of-radnor-and-builth	8264	35	0	0	7	460	12	1	44	64
 cy/lleoedd/stone-circles-of-the-ceredigion-hills	7670	33	0	0	7	361	12	1	37	48
 cy/lleoedd/stone-circles-of-the-usk-headwaters	8123	31	0	0	7	435	12	1	45	58
 cy/lleoedd/stone-rows-of-arthog-and-cregennen	10218	34	0	0	7	678	13	1	44	114
+cy/lleoedd/stone-rows-of-hiraethog-and-carreg-y-llech	9304	38	0	0	7	512	10	1	59	69
 cy/lleoedd/stones-and-crosses-of-crymych-and-boncath	8015	36	0	0	7	392	11	1	54	45
 cy/lleoedd/stones-and-crosses-of-dinas	9857	34	0	0	7	569	11	1	48	87
 cy/lleoedd/stones-of-cynwyl-elfed-and-llangeler	8028	33	0	0	6	416	10	1	45	57
@@ -2422,7 +2425,7 @@ cy/mabinogion/pwyll	3686	29	1	0	8	33	12	1	7	2
 cy/mabinogion/rhonabwy	5417	25	1	0	6	205	11	1	34	19
 cy/mabinogion/taliesin	5541	25	1	0	7	148	13	1	19	17
 cy/oesoedd/ancient	8727	42	0	0	6	284	95	1	28	36
-cy/oesoedd/britons	6836	66	0	0	7	19	151	1	1	3
+cy/oesoedd/britons	6934	66	0	0	7	19	154	1	1	3
 cy/oesoedd/glyndwr	16895	104	0	0	9	565	112	1	46	79
 cy/oesoedd/industrial	14864	220	0	0	6	132	259	1	13	17
 cy/oesoedd/kings	5512	85	0	0	7	0	108	1	0	0
@@ -4199,7 +4202,7 @@ en/3d/pentre-ifan	304	1	0	0	0	0	2	1	0	0
 en/3d/strata-florida	321	1	0	0	0	0	2	1	0	0
 en/3d/sycharth	370	1	0	0	0	0	2	1	0	0
 en/ages/ancient	8901	42	0	0	6	292	95	1	29	37
-en/ages/britons	7278	66	0	0	7	19	151	1	1	3
+en/ages/britons	7393	66	0	0	7	19	154	1	1	3
 en/ages/glyndwr	18151	104	0	0	9	574	112	1	47	80
 en/ages/industrial	15093	220	0	0	6	132	259	1	13	17
 en/ages/kings	5791	85	0	0	7	0	108	1	0	0
@@ -7240,6 +7243,7 @@ en/places/hendy-castle	6816	29	0	0	10	279	9	1	42	28
 en/places/hendygwyn	5102	35	0	0	7	233	16	1	16	37
 en/places/henllan-chapel	3179	26	0	0	7	196	11	1	31	20
 en/places/heston-brake-and-thornwell-long-barrows	7516	30	0	0	6	293	11	1	49	27
+en/places/hirfaen-and-the-standing-stones-of-the-teifi	7410	32	0	0	7	461	10	1	47	65
 en/places/holt-castle	8053	31	0	0	10	408	9	1	57	46
 en/places/hwylfar-ceirw-and-the-great-orme	7021	30	0	0	7	371	11	1	54	43
 en/places/inscribed-stones-of-maenclochog-and-morvil	8371	33	0	0	7	330	11	1	54	30
@@ -7438,6 +7442,7 @@ en/places/standing-stones-of-glynllifon	7487	32	0	0	7	403	10	1	43	54
 en/places/standing-stones-of-hayscastle-and-wolfscastle	10493	34	0	0	7	697	10	1	56	104
 en/places/standing-stones-of-llanbedr-and-fonlief-hir	9772	34	0	0	7	539	10	1	50	81
 en/places/standing-stones-of-llandrindod-glascwm-and-radnor-forest	10517	33	0	0	7	654	13	1	46	104
+en/places/standing-stones-of-llanegwad-llanpumsaint-and-llanwinio	8540	32	0	0	7	500	10	1	41	77
 en/places/standing-stones-of-llanfechell	8013	31	0	0	7	420	11	1	52	48
 en/places/standing-stones-of-llangyndeyrn-and-kidwelly	8397	32	0	0	7	621	11	1	47	100
 en/places/standing-stones-of-maenclochog	9834	34	0	0	7	680	12	1	61	104
@@ -7456,6 +7461,7 @@ en/places/stone-circles-of-radnor-and-builth	8451	35	0	0	7	460	12	1	44	64
 en/places/stone-circles-of-the-ceredigion-hills	7991	33	0	0	7	361	12	1	37	48
 en/places/stone-circles-of-the-usk-headwaters	8351	31	0	0	7	435	12	1	45	58
 en/places/stone-rows-of-arthog-and-cregennen	10384	34	0	0	7	678	13	1	44	114
+en/places/stone-rows-of-hiraethog-and-carreg-y-llech	9709	38	0	0	7	512	10	1	59	69
 en/places/stones-and-crosses-of-crymych-and-boncath	8081	36	0	0	7	392	11	1	54	45
 en/places/stones-and-crosses-of-dinas	9926	34	0	0	7	569	11	1	48	87
 en/places/stones-of-cynwyl-elfed-and-llangeler	8091	33	0	0	6	416	10	1	45	57

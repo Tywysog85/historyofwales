@@ -349,6 +349,8 @@ LONG["standing-stones-of-tregaron-and-the-ceredigion-uplands"] = _page([
 
     ("-> town-tregaron.html | The Town of Tregaron",
      "-> town-tregaron.html | Tref Tregaron"),
+    ("-> place-hirfaen-and-the-standing-stones-of-the-teifi.html | Hirfaen and the Standing Stones of the Teifi",
+     "-> place-hirfaen-and-the-standing-stones-of-the-teifi.html | Hirfaen a Meini Hirion Dyffryn Teifi"),
     ("-> place-llech-gron-and-the-standing-stones-of-the-ceredigion-coast.html | Llech Gron and the Standing Stones of the Ceredigion Coast",
      "-> place-llech-gron-and-the-standing-stones-of-the-ceredigion-coast.html | Llech Gron a Meini Hirion Arfordir Ceredigion"),
     ("-> place-strataflorida.html | Strata Florida Abbey",

@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-24", "Hirfaen, Ffos-y-Maen and the Stone Rows of Hiraethog", "Hirfaen, Ffos-y-Maen a Rhesi Meini Hiraethog",
+     "More Monuments of Wales: the standing stones of Llanegwad, Llanpumsaint and Llanwinio in the heart of Carmarthenshire, from the white quartz of Llech Ciste to Maen Gwyn Hir, raised again in 1991; Hirfaen, the sixteen-foot pillar on the hill above the Teifi, with the Pant-teg stone by Llanybydder; and the stone rows of Hafod-y-dre and Nant Heilyn on Hiraethog, with the great slab of Carreg-y-llech at Treuddyn.",
+     "Rhagor o Henebion Cymru: meini hirion Llanegwad, Llanpumsaint a Llanwinio yng nghanol Sir Gaerfyrddin, o gwarts gwyn Llech Ciste i Faen Gwyn Hir, a godwyd eto yn 1991; Hirfaen, y piler un droedfedd ar bymtheg ar y bryn uwchben Teifi, gyda maen Pant-teg ger Llanybydder; a rhesi meini Hafod-y-dre a Nant Heilyn ar Hiraethog, gyda llech fawr Carreg-y-llech yn Nhreuddyn.",
+     "place-hirfaen-and-the-standing-stones-of-the-teifi.html"),
     ("2026-12-24", "Standing Stones of Tregaron, Llech Gron and Llech Idris", "Meini Hirion Tregaron, Llech Gron a Llech Idris",
      "More Monuments of Wales: the standing stones of the Ceredigion uplands round Tregaron and Strata Florida, from Nantymaen by the Camddwr to Cefn Cnwcheithinog and Carreg Samson; Llech Gron, the great tilted stone near Llansantffraed, with the stones of Llangwyryfon, Penbryn and Rhydlewis; and Llech Idris above the Afon Gain with the standing stones of Meirionnydd, from Cadair Idris to Llandderfel.",
      "Rhagor o Henebion Cymru: meini hirion bryniau Ceredigion o gwmpas Tregaron ac Ystrad Fflur, o Nantymaen ger y Camddwr i Gefn Cnwcheithinog a Charreg Samson; Llech Gron, y maen mawr gogwyddol ger Llansanffraid, gyda meini Llangwyryfon, Penbryn a Rhydlewis; a Llech Idris uwchben Afon Gain gyda meini hirion Meirionnydd, o Gadair Idris i Landderfel.",

@@ -238,18 +238,18 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 - [x] Clos-Teg Standing Stones (Llangyndeyrn; Standing Stone; SAM CM123; 51.81267,-4.24124) [A?]
 - [x] Delacorse Uchaf Standing Stone (Laugharne Township; Standing Stone; SAM CM310; 51.77826,-4.45483) [A?]
 - [x] Ffairfach standing stone (Cyngor Bro Dyffryn Cennen; Standing Stone; SAM CM325; 51.87600,-3.99678) [A?]
-- [ ] Ffos-y-Maen Standing Stone (Llanpumsaint; Standing Stone; SAM CM189; 51.93056,-4.30739) [A?]
+- [x] Ffos-y-Maen Standing Stone (Llanpumsaint; Standing Stone; SAM CM189; 51.93056,-4.30739) [A?]
 - [x] Gareg Hir Standing Stone (Cynwyl Elfed; Standing Stone; SAM CM202; 51.97867,-4.32213) [A?] /en/places/stones-of-cynwyl-elfed-and-llangeler (shared page)
 - [x] Garreg Wen Standing Stone (Cynwyl Elfed; Standing Stone; SAM CM314; 51.95256,-4.42940) [A?] /en/places/stones-of-cynwyl-elfed-and-llangeler (shared page)
 - [x] Group of Standing Stones NE of Llechdwnni (Llandyfaelog; Standing Stone; SAM CM060; 51.76797,-4.27352) [B] /en/places/stones-of-mynydd-llangyndeyrn (shared page)
 - [x] Gwempa Standing Stone (Llangyndeyrn; Standing Stone; SAM CM316; 51.77715,-4.25525) [A?]
-- [ ] Hirfaen Standing Stone (Llanycrwys; Standing Stone; SAM CM028; 52.09932,-4.00936) [A?]
+- [x] Hirfaen Standing Stone (Llanycrwys; Standing Stone; SAM CM028; 52.09932,-4.00936) [A?]
 - [x] Is-Coed Standing Stone (St. Ishmael; Standing Stone; SAM CM199; 51.77585,-4.34834) [A?] /en/places/stones-of-llansteffan-and-llangain (shared page)
 - [x] Is-Coed-Uchaf Standing Stone (Llandyfaelog; Standing Stone; SAM CM198; 51.78652,-4.34065) [A?] /en/places/stones-of-llansteffan-and-llangain (shared page)
-- [ ] Llech Ciste Standing Stone (Llanegwad; Standing Stone; SAM CM043; 51.93364,-4.16246) [A?]
+- [x] Llech Ciste Standing Stone (Llanegwad; Standing Stone; SAM CM043; 51.93364,-4.16246) [A?]
 - [x] Lower Court Standing Stone (St. Clears; Standing Stone; SAM CM146; 51.80663,-4.45583) [A?]
 - [x] Maen Bach Standing Stone (Cilycwm; Standing Stone; SAM CM300; 52.08939,-3.85396) [A?]
-- [ ] Maen Gwyn Hir (Llanwinio; Standing Stone; SAM CM094; 51.94193,-4.56308) [A?]
+- [x] Maen Gwyn Hir (Llanwinio; Standing Stone; SAM CM094; 51.94193,-4.56308) [A?]
 - [x] Maen Llwyd Standing Stone (Llansteffan; Standing Stone; SAM CM064; 51.79648,-4.37927) [A?] /en/places/stones-of-llansteffan-and-llangain (shared page)
 - [x] Maen Melyn Standing Stone (Llansteffan; Standing Stone; SAM CM063; 51.78937,-4.39798) [A?] /en/places/stones-of-llansteffan-and-llangain (shared page)
 - [x] Maen Pica (Clynderwen; Standing Stone; SAM CM158; 51.89429,-4.71663) [A?] /en/places/stones-of-efailwen-and-the-taf (shared page)
@@ -258,7 +258,7 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 - [x] Mynydd Mallaen Standing Stone (Cilycwm; Standing Stone; SAM CM301; 52.08630,-3.84667) [A?]
 - [x] Mynydd Myddfai Standing Stones (Myddfai; Standing Stone; SAM CM041; 51.94113,-3.73711) [A?]
 - [x] Nant Cilgwyn standing stone (Cynwyl Gaeo; Standing Stone; SAM CM361; 52.01543,-3.95081) [A?]
-- [ ] Pant-Teg Standing Stone (Llanybydder; Standing Stone; SAM CM196; 52.04554,-4.11170) [A?]
+- [x] Pant-Teg Standing Stone (Llanybydder; Standing Stone; SAM CM196; 52.04554,-4.11170) [A?]
 - [x] Pen Celli Standing Stone (Llangyndeyrn; Standing Stone; SAM CM122; 51.80103,-4.26470) [A?]
 - [x] Pen-Lan-Uchaf Standing Stone (Kidwelly; Standing Stone; SAM CM197; 51.75117,-4.30171) [A?]
 - [x] Standing Stone & Round Cairns S of Tyle-Pengam (Llanddeusant; Standing Stone; SAM CM181; 51.88835,-3.79585) [B] /en/places/monuments-of-llandovery-and-llangadog (shared page)
@@ -289,18 +289,18 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 
 ### Conwy
 - [x] Bwlch y Ddeufaen Standing Stones (Caerhun; Standing Stone; SAM CN129; 53.22765,-3.92730) [A?] /en/places/bwlch-y-ddeufaen-and-the-old-road (shared page)
-- [ ] Hafod-y-Dre Stone Rows and Cairn (Pentrefoelas; Stone Alignment; SAM DE095; 53.06896,-3.66498) [A?]
+- [x] Hafod-y-Dre Stone Rows and Cairn (Pentrefoelas; Stone Alignment; SAM DE095; 53.06896,-3.66498) [A?]
 - [x] Hafotty Standing Stone (Henryd; Standing Stone; SAM CN116; 53.25682,-3.87844) [A?] /en/places/bwlch-y-ddeufaen-and-the-old-road (shared page)
 - [x] Hwylfa'r Ceirw Stone Alignment (Llandudno; Stone Alignment; SAM CN132; 53.33928,-3.85543) [A?] /en/places/hwylfar-ceirw-and-the-great-orme
 - [x] Maen Crwn standing stone (Penmaenmawr; Standing Stone; SAM CN340; 53.25671,-3.90370) [A?] /en/places/bwlch-y-ddeufaen-and-the-old-road (shared page)
 - [x] Maen Penddu (Henryd; Standing Stone; SAM CN126; 53.24417,-3.89118) [A?] /en/places/bwlch-y-ddeufaen-and-the-old-road (shared page)
-- [ ] Nant Heilyn Stone Setting (Pentrefoelas; Stone Setting; SAM DE284; 53.08523,-3.60863) [A?]
+- [x] Nant Heilyn Stone Setting (Pentrefoelas; Stone Setting; SAM DE284; 53.08523,-3.60863) [A?]
 
 ### Denbighshire
 - [x] Maen Llwyd Standing Stone (Clocaenog; Standing Stone; SAM DE255; 53.06009,-3.42194) [A?]
 
 ### Flintshire
-- [ ] Carreg-y-llech standing stone (Treuddyn; Standing Stone; SAM FL207; 53.11708,-3.12383) [A?]
+- [x] Carreg-y-llech standing stone (Treuddyn; Standing Stone; SAM FL207; 53.11708,-3.12383) [A?]
 
 ### Gwynedd
 - [x] Afon Arthog Standing Stone (Arthog; Standing Stone; SAM ME234; 52.69970,-3.99064) [A?]

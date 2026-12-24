@@ -1,0 +1,31 @@
+"""Questions People Ask for the monuments page, batch 35, part 77 (24 Dec 2026): the standing stones of Llanegwad,
+Llanpumsaint and Llanwinio, from the page's own text (src/place_long_monuments_77.py)."""
+
+FAQ = {
+    "place-standing-stones-of-llanegwad-llanpumsaint-and-llanwinio.html": [
+        ("Where are the standing stones of Llanegwad, Llanpumsaint and Llanwinio?",
+         "Across Carmarthenshire, almost on one line from east to west. Llech Ciste is 8.1 miles north-east of Carmarthen, Ffos-y-Maen 5.2 miles north of Carmarthen, and Maen Gwyn Hir 12.5 miles west-north-west of Carmarthen, near the Pembrokeshire border. From the first to the last is 17.1 miles.",
+         "Ble mae meini hirion Llanegwad, Llanpumsaint a Llanwinio?",
+         "Ar draws Sir Gaerfyrddin, bron ar un llinell o’r dwyrain i’r gorllewin. Mae Llech Ciste 8.1 milltir i’r gogledd-ddwyrain o Gaerfyrddin, Ffos-y-Maen 5.2 milltir i’r gogledd o Gaerfyrddin, a Maen Gwyn Hir 12.5 milltir i’r gorllewin-gogledd-orllewin o Gaerfyrddin, ger ffin Sir Benfro. O’r cyntaf i’r olaf mae 17.1 milltir."),
+        ("How old are the stones?",
+         "Cadw dates all three probably to the Bronze Age, c. 2300–800 BC.",
+         "Pa mor hen yw’r meini?",
+         "Mae Cadw yn dyddio’r tri i’r Oes Efydd yn ôl pob tebyg, tua 2300–800 CC."),
+        ("What was found at Ffos-y-Maen?",
+         "The stone fell in 1963 and was set up again. The excavation made at that time found an irregular cobbled area about 3 to 3.3 metres across round the stone’s socket, and a hollow half a metre to the north that held charcoal.",
+         "Beth a gafwyd yn Ffos-y-Maen?",
+         "Syrthiodd y maen yn 1963 ac fe’i codwyd eto. Cafodd y cloddio a wnaed bryd hynny hyd i ddarn afreolaidd o gerrig crynion tua 3 i 3.3 metr ar draws o gwmpas soced y maen, a phant hanner metr i’r gogledd a oedd yn dal golosg."),
+        ("What happened to Maen Gwyn Hir?",
+         "It was overturned around 1866 to ease ploughing and became buried. It was found again in 1987, and after a dig in 1991 located its probable original socket, it was set up again there. The Ministry of Works list of 1961 already named it, twenty-six years before it was found again.",
+         "Beth ddigwyddodd i Faen Gwyn Hir?",
+         "Fe’i dymchwelwyd tua 1866 i hwyluso aredig, ac fe’i claddwyd. Fe’i darganfuwyd eto yn 1987, ac ar ôl i gloddio yn 1991 ddod o hyd i’w soced wreiddiol debygol, fe’i codwyd yno eto. Roedd rhestr y Weinyddiaeth Gwaith yn 1961 eisoes yn ei enwi, chwe blynedd ar hugain cyn ei ddarganfod eto."),
+        ("What do the names mean?",
+         "Maen Gwyn Hir is the white long stone, from maen, stone, gwyn, white, and hir, long or tall; Cadw records it as white quartz. Ffos-y-Maen is the ditch of the stone, from ffos, a ditch or trench, and maen. Llech, in Llech Ciste, is a slab of stone.",
+         "Beth yw ystyr yr enwau?",
+         "Maen Gwyn Hir yw’r maen gwyn hir, o maen, gwyn a hir; mae Cadw yn ei gofnodi fel cwarts gwyn. Ffos-y-Maen yw ffos y maen, o ffos, sianel neu ffos a gloddiwyd, a maen. Slab o garreg yw llech, yn Llech Ciste."),
+        ("Which saints belong to the three parishes?",
+         "Llanegwad is the church of Egwad, named as founder of Llanegwad and Llanfynydd. Llanpumsaint is the church of the Five Saints, the brothers Gwyn, Gwyno, Gwynoro, Celynin and Ceitho. Llanwinio is the church of Gwynio, a martyr killed on his way to Cil Sant; the old note says Ffynnon Gwnio sprang up where his head fell.",
+         "Pa seintiau sy’n perthyn i’r tri phlwyf?",
+         "Llanegwad yw eglwys Egwad, a enwir yn sylfaenydd Llanegwad a Llanfynydd. Llanpumsaint yw eglwys y Pum Sant, y brodyr Gwyn, Gwyno, Gwynoro, Celynin a Cheitho. Llanwinio yw eglwys Gwynio, merthyr a laddwyd ar ei ffordd i Gil Sant, a tharddodd Ffynnon Gwnio, medd yr hen nodyn, lle syrthiodd ei ben."),
+    ],
+}

@@ -228,6 +228,8 @@ LONG["monuments-of-the-upper-conwy"] = _page([
      "## Rhagor i’w Ddarllen"),
     ("-> place-capel-garmon-chambered-tomb.html | Capel Garmon Chambered Tomb",
      "-> place-capel-garmon-chambered-tomb.html | Beddrod Siambr Capel Garmon"),
+    ("-> place-stone-rows-of-hiraethog-and-carreg-y-llech.html | The Stone Rows of Hiraethog and Carreg-y-llech",
+     "-> place-stone-rows-of-hiraethog-and-carreg-y-llech.html | Rhesi Meini Hiraethog a Charreg-y-llech"),
     ("-> place-maen-y-bardd-and-the-stones-of-tal-y-fan.html | Maen y Bardd and the Stone Circles of Tal y Fan",
      "-> place-maen-y-bardd-and-the-stones-of-tal-y-fan.html | Maen y Bardd a Chylchoedd Cerrig Tal y Fan"),
     ("-> place-druids-circle-penmaenmawr.html | The Druids’ Circle, Penmaenmawr",
