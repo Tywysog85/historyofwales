@@ -4651,3 +4651,42 @@ T24N = {'book-vespasian.html': 'The Lives of the Welsh Saints: Vespasian A XIV, 
 TC24N = {'book-vespasian.html': 'Bucheddau saint Cymru: Gwynllyw, Cadog a sylfaenwyr yr eglwysi', 'book-testament.html': 'Y Testament Newydd a’r Llyfr Gweddi, 1567: William Salesbury', 'book-talgarth.html': 'Llyfr Coch Talgarth: chwaer Llyfr Coch Hergest', 'book-ricemarch-psalter.html': 'Sallwyr Rhygyfarch: salmau a chalendr o Lanbadarn Fawr', 'book-peniarth-28.html': 'Peniarth 28: Llyfr Cyfraith Lladin Hywel Dda a’i Luniau', 'book-peniarth-17.html': 'Peniarth 17: Copi Hynaf Hanes Gruffudd ap Cynan', 'book-gwyn-hergest.html': 'Llyfr Gwyn Hergest: llyfr mawr Lewys Glyn Cothi a losgwyd', 'book-drych.html': 'Drych y Prif Oesoedd: hanes y Cymry gan Theophilus Evans', 'book-de-trinitate.html': 'Awstin Ieuan ap Sulien: Ar y Drindod o Lanbadarn Fawr', 'book-boston.html': 'Llawysgrif Boston: llyfr poced cyfraith Dyfed', 'book-cwta-cyfarwydd.html': 'Y Cwta Cyfarwydd, tua 1445: llyfr y daroganau'}
 assert all(len(v) <= 65 for v in list(T24N.values()) + list(TC24N.values()))
 T.update(T24N); TC.update(TC24N)
+# 24 Dec 2026: Ifan's visited-pages figures (titles ending "· History of Wales" made sharp)
+T24G = {"battle-dyrham.html": "Battle of Dyrham, 577: Three British Kings Fall Near Bath",
+        "person-cadwallon.html": "Cadwallon ap Cadfan: King of Gwynedd Who Defeated Edwin, AD 633",
+        "person-percy-jones.html": "Percy Jones: Wales’ First World Boxing Champion, 1914",
+        "person-charlotte-church.html": "Charlotte Church: Voice of an Angel, the Singer from Llandaff",
+        "story-war-in-the-valleys.html": "Civil War in Wales, 1642–1647: Montgomery, Raglan and Harlech",
+        "person-edwyn-cynrig-roberts.html": "Edwyn Cynrig Roberts: Pioneer of the Welsh Colony in Patagonia",
+        "story-the-van-and-the-lewises.html": "The Van, Caerphilly: Tudor House of the Lewises of Van",
+        "place-long-barrows-of-talgarth-and-llangors.html": "Long Barrows of Talgarth and Llangors: Penywyrlod and Ty-Isaf",
+        "place-sling-and-the-stones-of-arfon.html": "Sling Burial Chamber and the Standing Stones of Arfon"}
+TC24G = {"battle-dyrham.html": "Brwydr Dyrham, 577: Tri Brenin Brythonig yn Syrthio",
+         "person-cadwallon.html": "Cadwallon ap Cadfan: brenin Gwynedd a drechodd Edwin, 633 OC",
+         "person-percy-jones.html": "Percy Jones: pencampwr bocsio byd cyntaf Cymru, 1914",
+         "person-charlotte-church.html": "Charlotte Church: y gantores o Landaf a Voice of an Angel",
+         "story-war-in-the-valleys.html": "Y Rhyfel Cartref yng Nghymru, 1642–1647: Trefaldwyn a Harlech",
+         "person-edwyn-cynrig-roberts.html": "Edwyn Cynrig Roberts: arloeswr y Wladfa ym Mhatagonia",
+         "story-the-van-and-the-lewises.html": "Y Fan, Caerffili: plasty Tuduraidd teulu Lewis y Fan",
+         "place-long-barrows-of-talgarth-and-llangors.html": "Hirgrugiau Talgarth a Llan-gors: Penywyrlod a Thy-Isaf",
+         "place-sling-and-the-stones-of-arfon.html": "Siambr gladdu Sling a meini hirion Arfon, Llandygai"}
+D24G = {"battle-dyrham.html": "In 577 the West Saxons slew three British kings at Dyrham near Bath and took Gloucester, Cirencester and Bath, cutting the Britons of Wales off from Cornwall.",
+        "person-cadwallon.html": "Cadwallon ap Cadfan, king of Gwynedd from about AD 625, joined Penda of Mercia to defeat and kill Edwin of Northumbria at Hatfield Chase in AD 633.",
+        "person-percy-jones.html": "Percy Jones of the Rhondda beat Bill Ladbury on 26 January 1914 to become flyweight champion of the world, Wales’ first, then served with the Welsh Bantams.",
+        "person-charlotte-church.html": "Born in Llandaff in 1986, Charlotte Church topped the classical chart at twelve with Voice of an Angel, then turned to pop with Crazy Chick in 2005.",
+        "story-war-in-the-valleys.html": "The first Civil War in Wales, 1642–1647: Laugharne in the south-west, the battle below Montgomery Castle, the king at Raglan, and Harlech the last to fall.",
+        "person-edwyn-cynrig-roberts.html": "Born near Cilcain in Flintshire in 1837 and raised in Wisconsin, Edwyn Cynrig Roberts campaigned for a Welsh colony and went ahead to Patagonia in 1865.",
+        "story-the-van-and-the-lewises.html": "The Van near Caerphilly, home of the Lewises, heirs of the lords of Senghennydd and Ifor Bach, rebuilt 1583–1594 with stones from Caerphilly Castle.",
+        "place-long-barrows-of-talgarth-and-llangors.html": "Four Neolithic long barrows below the Black Mountains: Ty-Isaf, Cwm Fforest, Mynydd Troed and Penywyrlod, found in 1972 and dated to about 3750 BC.",
+        "place-sling-and-the-stones-of-arfon.html": "Sling burial chamber, ‘yr hen allor’ near Llandygai, and the Bronze Age standing stones of Coed Nant-y-garth near Pentir and Parc y Gleision."}
+DC24G = {"battle-dyrham.html": "Yn 577 lladdodd Sacsoniaid y Gorllewin dri brenin Brythonig yn Nyrham ger Caerfaddon a chipio Caerloyw, Caerceri a Chaerfaddon, gan dorri Brythoniaid Cymru oddi wrth Gernyw.",
+         "person-cadwallon.html": "Cadwallon ap Cadfan, brenin Gwynedd o tua 625 OC, a ymunodd â Phenda o Mersia i drechu a lladd Edwin o Northumbria yn Hatfield Chase yn 633 OC.",
+         "person-percy-jones.html": "Curodd Percy Jones o’r Rhondda Bill Ladbury ar 26 Ionawr 1914 i fod yn bencampwr pwysau pry’r byd, y cyntaf o Gymru, cyn gwasanaethu gyda’r Welsh Bantams.",
+         "person-charlotte-church.html": "Ganed Charlotte Church yn Llandaf yn 1986; aeth Voice of an Angel i frig y siart glasurol pan oedd yn ddeuddeg, a throdd at bop gyda Crazy Chick yn 2005.",
+         "story-war-in-the-valleys.html": "Rhyfel Cartref cyntaf Cymru, 1642–1647: Laugharne yn y de-orllewin, y frwydr islaw Castell Trefaldwyn, y brenin yn Rhaglan, a Harlech yr olaf i syrthio.",
+         "person-edwyn-cynrig-roberts.html": "Ganed Edwyn Cynrig Roberts ger Cilcain yn sir y Fflint yn 1837 a’i fagu yn Wisconsin; ymgyrchodd dros wladfa Gymreig ac aeth o’r blaen i Batagonia yn 1865.",
+         "story-the-van-and-the-lewises.html": "Y Fan ger Caerffili, cartref teulu Lewis, etifeddion arglwyddi Senghennydd ac Ifor Bach, a ailgodwyd 1583–1594 â cherrig o Gastell Caerffili.",
+         "place-long-barrows-of-talgarth-and-llangors.html": "Pedwar hirgrug Neolithig dan y Mynyddoedd Duon: Ty-Isaf, Cwm Fforest, Mynydd Troed a Phenywyrlod, a ganfuwyd yn 1972 ac a ddyddiwyd i tua 3750 CC.",
+         "place-sling-and-the-stones-of-arfon.html": "Siambr gladdu Sling, ‘yr hen allor’ ger Llandygai, a meini hirion o Oes yr Efydd yng Nghoed Nant-y-garth ger Pentir ac ym Mharc y Gleision."}
+assert all(len(v) <= 65 for v in list(T24G.values()) + list(TC24G.values()))
+T.update(T24G); TC.update(TC24G); D.update(D24G); DC.update(DC24G)

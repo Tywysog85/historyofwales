@@ -175,6 +175,8 @@ def grow(short):
         LONG[_k]["figs"] = dict(LONG[_k].get("figs") or {}, **_w18c.FIGS)
     import woven_v25f as _w25f  # Dunwyd: St Donat's Castle picture in the text, night run v25
     LONG["dunwyd"]["figs"] = dict(LONG["dunwyd"].get("figs") or {}, **_w25f.FIGS)
+    import woven_vis24b as _wv24b  # Sir Thomas Lewis: Llangorse Lake picture in the text (visited pages 24 Dec)
+    LONG["thomas-lewis"]["figs"] = dict(LONG["thomas-lewis"].get("figs") or {}, **_wv24b.FIGS)
     import person_pics_sport as _pps  # pictures through the sports people's stories (Ifan, 14 Dec 2026)
     _pps.place(LONG)
     import person_pics_n01 as _pp1  # pictures in the text, night 1 (15 Dec 2026): 40 more people
