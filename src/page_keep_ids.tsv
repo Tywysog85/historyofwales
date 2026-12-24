@@ -2213,6 +2213,7 @@ cy/pobl/gavin-rees	p51a10bc8 p8d14b796 s0846a985 s2afc38d7 s7f9c392b s80f50a2c s
 cy/pobl/geoffrey-of-monmouth	p7edf641c p8e8771be pdf9f1e9b sdd206f7c
 cy/pobl/george-douglas-pennant	p0c21967e p864b2a3b pb941c0fb s03bf6835 s05162338 s08685b81 s0a8cd53d s1b0b5ceb s223d1d6d s24a640b6 s2f4c0c64 s33038e0f s493fc36c s506ddd2b s5792af74 s5b5809a4 s61dc7720 s6cd83a41 s7c5b67df s85fd07d2 s94483fd6 s983c3339 sa7615399 sb33d1d15 sc359e60a sc5a4682c sc9005a96 sdce821ee sdd8fecba seccbcc8d sf33bd38d sf846b4bc
 cy/pobl/george-herbert	p1467259a p19beaa4e p59083cf9 p9407d65c s01377cb7 s1569c0dc s17fdcb32 s243f615e s5060cd16 s536cd074 s5cf3ef07 s6dc34ba7 s77863af9 s78f5874d s7f8f5a08 s828e718d s84a80689 s9668c0bc sa3ada5be sa3e71ee1 sb6e8ced4 sb73afb43 sba2f4fb6 sbf1e8574 sc2f4ec52 sd451ac50 sf7b0c4b4
+cy/pobl/george-north	p735df5c4 pcaa3e0b7 pec55dbf9 s0a2b8a0a s1d4ba5f9 s201784ad s33ef5a40 s342c848c s36047395 s73a6acbf s7b88ece8 s82f3309e s87d49bb2 s91c6df22 sa03e1aa1 sa7c87c6d sbc821b81 sc4b06ac1 sd85c2646 sf266d169
 cy/pobl/george-owen-henllys	pf487264a s00a15bb6 s1883cbd9 s6f7947d5 s87781007 s955aea55 s99f30cac s9dc2195e saaf54a8b se617d97e
 cy/pobl/geraint-evans	pa408a8e3 s541f7f75 s7835b877 s82e54874 s9bac217f sa97e4fa4 sc18ac75c
 cy/pobl/geraint-fab-erbin	p9f0de860 s246dc3b3 s3b39a5fb s5a0a4862 s60db2127 s6ca4a8c7 s6df0bfdf s732cb387 s8535526a sa72501ba sc092d9c2 se02ec8f2 see85313c
@@ -2381,6 +2382,7 @@ cy/pobl/james-mansergh	p032a7de5 s09c18dc6 s10ed8447 s31099541 s3792e12f s41b4bc
 cy/pobl/james-of-st-george	pd496a28c s0d9ea136 s1592f888 s398ea0f1 s40b0a324 s4b946c6b s5c5a5e98 s5c823e34 s6134f19d s6a147acf s80982f78 s8990d92b s8c6671f9 s9461e9eb s9dadcbdf sa2e7ef6f sad7f0b8d safd5552b sba7775ba sc248bfaf sd051f036 sd3f86ce3 sd8211cea sdf5fa246
 cy/pobl/jan-morris	pc9334ae9 s168f06c8 s210ce265 s37367866 s3e756f80 s4cb414d8 s707b5e21 s8c8f3abf saf6573e2 se9d0b59c see99b728 sfe01e0a9 sfe88f819
 cy/pobl/jane-williams-ysgafell	p2d246349 p3dc8cd14 s00587332 s3a5d706a s3aa08c0c s69b9fb98 s8d7fc153 s943c3777 s99873ba1 s9d13ec82 sb1fb2922 sbba05ffe sbe9ab275 sfc77db6c sffd9f807
+cy/pobl/jasmine-joyce	p12c9abc7 pb79c9f8d pc09d8acc s049e897e s130c42cb s254cbdc2 s2c8166c6 s36f6a6e4 s3a79477e s46bb9c09 s4716efb0 s48de3ac5 s512382a7 s54d10f8c s5c8e60ee s74fd4c78 s77d85503 s7b826f09 s82acd3c8 s8b849595 s8bfecfb8 s923dfb17 s9d425b31 sad9e915f scc680e4a sea5bee76 sfddabfd7
 cy/pobl/jasper-tudor	pc9871d37 s09f95cd3 s104c18a0 s15dad0af s3b72f0ef s4abad678 s65b2e5b1 s70bb6512 s72b94826 s72fb783c s7881ee3e s7ec34a5f s9ed3ab88 s9f13e864 sa620f929 sb9a63727 sbe3ba9ea sc65462db sd4513276 sd59b4367 se1a888cc sebbb9a09 sed4fc22e see5b018f sf3bfa573 sf438b2ce sf8916b40 sf89f8076
 cy/pobl/jay-harris	p531be14e s0846a985 s396447f8 s77563fdd s7f9c392b s864c9b14 s9b6c5927 s9ef6bdad sbe9ded87 sc0f69d14 sec370635 sf182d1a0
 cy/pobl/jemima-nicholas	p24e74515 p90065922 s17cc3261 s19d7dd4a s1b491b43 s2219efb7 s5b5e796f s6de90b77 s70156d08 s7d574d86 s88d879ee s99ef1727 saa7744e8 sceee64ef
@@ -5216,6 +5218,7 @@ en/people/gavin-rees	p51a10bc8 p8d14b796 s0846a985 s2afc38d7 s7f9c392b s80f50a2c
 en/people/geoffrey-of-monmouth	p7edf641c p8e8771be pdf9f1e9b sdd206f7c
 en/people/george-douglas-pennant	p0c21967e p864b2a3b pb941c0fb s03bf6835 s05162338 s08685b81 s0a8cd53d s1b0b5ceb s223d1d6d s24a640b6 s2f4c0c64 s33038e0f s493fc36c s506ddd2b s5792af74 s5b5809a4 s61dc7720 s6cd83a41 s7c5b67df s85fd07d2 s94483fd6 s983c3339 sa7615399 sb33d1d15 sc359e60a sc5a4682c sc9005a96 sdce821ee sdd8fecba seccbcc8d sf33bd38d sf846b4bc
 en/people/george-herbert	p1467259a p19beaa4e p59083cf9 p9407d65c s01377cb7 s1569c0dc s17fdcb32 s243f615e s5060cd16 s536cd074 s5cf3ef07 s6dc34ba7 s77863af9 s78f5874d s7f8f5a08 s828e718d s84a80689 s9668c0bc sa3ada5be sa3e71ee1 sb6e8ced4 sb73afb43 sba2f4fb6 sbf1e8574 sc2f4ec52 sd451ac50 sf7b0c4b4
+en/people/george-north	p735df5c4 pcaa3e0b7 pec55dbf9 s0a2b8a0a s1d4ba5f9 s201784ad s33ef5a40 s342c848c s36047395 s73a6acbf s7b88ece8 s82f3309e s87d49bb2 s91c6df22 sa03e1aa1 sa7c87c6d sbc821b81 sc4b06ac1 sd85c2646 sf266d169
 en/people/george-owen-henllys	pf487264a s00a15bb6 s1883cbd9 s6f7947d5 s87781007 s955aea55 s99f30cac s9dc2195e saaf54a8b se617d97e
 en/people/geraint-evans	pa408a8e3 s541f7f75 s7835b877 s82e54874 s9bac217f sa97e4fa4 sc18ac75c
 en/people/geraint-fab-erbin	p9f0de860 s246dc3b3 s3b39a5fb s5a0a4862 s60db2127 s6ca4a8c7 s6df0bfdf s732cb387 s8535526a sa72501ba sc092d9c2 se02ec8f2 see85313c
@@ -5384,6 +5387,7 @@ en/people/james-mansergh	p032a7de5 s09c18dc6 s10ed8447 s31099541 s3792e12f s41b4
 en/people/james-of-st-george	pd496a28c s0d9ea136 s1592f888 s398ea0f1 s40b0a324 s4b946c6b s5c5a5e98 s5c823e34 s6134f19d s6a147acf s80982f78 s8990d92b s8c6671f9 s9461e9eb s9dadcbdf sa2e7ef6f sad7f0b8d safd5552b sba7775ba sc248bfaf sd051f036 sd3f86ce3 sd8211cea sdf5fa246
 en/people/jan-morris	pc9334ae9 s168f06c8 s210ce265 s37367866 s3e756f80 s4cb414d8 s707b5e21 s8c8f3abf saf6573e2 se9d0b59c see99b728 sfe01e0a9 sfe88f819
 en/people/jane-williams-ysgafell	p2d246349 p3dc8cd14 s00587332 s3a5d706a s3aa08c0c s69b9fb98 s8d7fc153 s943c3777 s99873ba1 s9d13ec82 sb1fb2922 sbba05ffe sbe9ab275 sfc77db6c sffd9f807
+en/people/jasmine-joyce	p12c9abc7 pb79c9f8d pc09d8acc s049e897e s130c42cb s254cbdc2 s2c8166c6 s36f6a6e4 s3a79477e s46bb9c09 s4716efb0 s48de3ac5 s512382a7 s54d10f8c s5c8e60ee s74fd4c78 s77d85503 s7b826f09 s82acd3c8 s8b849595 s8bfecfb8 s923dfb17 s9d425b31 sad9e915f scc680e4a sea5bee76 sfddabfd7
 en/people/jasper-tudor	pc9871d37 s09f95cd3 s104c18a0 s15dad0af s3b72f0ef s4abad678 s65b2e5b1 s70bb6512 s72b94826 s72fb783c s7881ee3e s7ec34a5f s9ed3ab88 s9f13e864 sa620f929 sb9a63727 sbe3ba9ea sc65462db sd4513276 sd59b4367 se1a888cc sebbb9a09 sed4fc22e see5b018f sf3bfa573 sf438b2ce sf8916b40 sf89f8076
 en/people/jay-harris	p531be14e s0846a985 s396447f8 s77563fdd s7f9c392b s864c9b14 s9b6c5927 s9ef6bdad sbe9ded87 sc0f69d14 sec370635 sf182d1a0
 en/people/jemima-nicholas	p24e74515 p90065922 s17cc3261 s19d7dd4a s1b491b43 s2219efb7 s5b5e796f s6de90b77 s70156d08 s7d574d86 s88d879ee s99ef1727 saa7744e8 sceee64ef

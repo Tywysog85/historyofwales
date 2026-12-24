@@ -253,6 +253,8 @@ SEE = {
     "ieuan-evans": ["gerald-davies", "jonathan-davies", "gareth-thomas-rugby", "shane-williams", "phil-bennett"],
     "neil-jenkins": ["jonathan-davies", "phil-bennett", "barry-john", "gareth-thomas-rugby", "sam-warburton"],
     "arthur-gould": ["gwyn-nicholls", "billy-meredith", "maurice-turnbull", "gerald-davies", "cliff-morgan"],
+    "george-north": ["shane-williams", "leigh-halfpenny", "scott-gibbs", "ieuan-evans", "gareth-thomas-rugby"],
+    "jasmine-joyce": ["liza-burgess", "sophie-ingle", "jess-fishlock", "george-north", "leigh-halfpenny"],
     "jim-sullivan": ["billy-boston", "clive-sullivan", "jonathan-davies", "neil-jenkins", "leigh-halfpenny"],
     "scott-gibbs": ["neil-jenkins", "ieuan-evans", "jonathan-davies", "gareth-thomas-rugby", "gerald-davies"],
     "arthur-linton": ["geraint-thomas", "nicole-cooke", "freddie-welsh", "jim-driscoll", "percy-jones"],
