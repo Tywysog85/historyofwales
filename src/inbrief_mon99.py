@@ -1,0 +1,10 @@
+"""In Brief for the monuments page, batch 42, part 99 (24 Dec 2026): the Coychurch crosses and the stones of Nottage
+and Pyle (text in place_long_monuments_99.py; every fact here is from that page and its Cadw, Westwood, Knight, Lewis
+and Lives of the British Saints sources)."""
+
+BRIEF = {
+    "place-coychurch-crosses-and-the-stones-of-nottage-and-pyle.html": dict(
+        en="Four scheduled monuments between Bridgend and Porthcawl in Glamorgan. Inside St Crallo’s Church at Coychurch (Llangrallo) stand two composite pillar-crosses of the tenth or eleventh century (GM213), both carved with the name Ebissar; the larger, 3.12 metres high with a ringed head, was shattered when the crossing tower fell in 1877 and was repaired, and both were moved indoors in the 1960s. Outside the south porch stands a churchyard cross on hexagonal steps, 5.4 metres high in all (GM212). At Nottage Court by Porthcawl stands an inscribed stone that Cadw dates probably to the Roman period (GM040). At Pyle a stone with a very faint incised cross, probably medieval, stands in a front garden (GM036).",
+        cy="Pedair heneb gofrestredig rhwng Pen-y-bont ar Ogwr a Phorthcawl ym Morgannwg. Y tu mewn i Eglwys Sant Crallo yn Llangrallo saif dwy groes biler gyfansawdd o’r ddegfed neu’r unfed ganrif ar ddeg (GM213), a’r enw Ebissar wedi’i gerfio ar y ddwy; chwalwyd y fwyaf, 3.12 metr o uchder a phen â chylch, pan gwympodd y tŵr canol yn 1877, ac fe’i trwsiwyd, a symudwyd y ddwy i mewn yn y 1960au. Y tu allan i’r porth deheuol saif croes fynwent ar risiau chweochrog, 5.4 metr o uchder i gyd (GM212). Yn Nottage Court ger Porthcawl saif carreg arysgrifenedig y mae Cadw yn ei dyddio i’r cyfnod Rhufeinig yn ôl pob tebyg (GM040). Yn Y Pîl saif carreg â chroes wan iawn wedi’i thorri arni, ganoloesol yn ôl pob tebyg, mewn gardd flaen (GM036).",
+        about=dict(jobTitle=None, events=[], alternateName=["Ebissar crosses", "Croesau Ebissar", "Coychurch churchyard cross", "Nottage Court inscribed stone", "Pyle incised stone"], homeLocation=["Coychurch", "Llangrallo", "Nottage", "Porthcawl", "Pyle", "Cynffig", "Glamorgan"])),
+}

@@ -2,6 +2,13 @@
 # (Welsh captions: tools/gallery_cy.json; left out: tools/gallery_skip.json).
 # id -> (Commons file name, author, licence, licence link, what it shows EN, CY, width, height)
 GALLERY = {
+# Monuments of Wales, batch 43: pictures in the text (src/place_long_monuments_101.py, _102.py, _103.py), 24 December 2026
+ 'mon-bedwas-cross': ('Remains of a medieval churchyard cross in Bedwas - geograph.org.uk - 6039154.jpg', 'Jaggery', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The remains of the churchyard cross by St Barrwg’s Church, Bedwas', 'Gweddillion croes y fynwent ger Eglwys Sant Barrwg, Bedwas', 768, 1024),
+ 'mon-llanpumsaint-cross-stone': ("'Cross Stone' in the churchyard, Llanpumsaint - geograph.org.uk - 6139463.jpg", 'Humphrey Bolton', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The ring-cross stone in the churchyard at Llanpumsaint', 'Y garreg â chroes gylch ym mynwent Llanpumsaint', 2000, 1481),
+ 'mon-parciau-stone': ('Carreg Qvenvendani Stone - geograph.org.uk - 4375572.jpg', 'Alan Richards', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The inscribed stone of Quenvendanus in Parc y Maen, north of Parciau', 'Carreg arysgrifenedig Quenvendanus ym Mharc y Maen, i’r gogledd o Parciau', 640, 453),
+# Monuments of Wales, batch 42: pictures in the text (src/place_long_monuments_99.py, _100.py), 24 December 2026
+ 'mon-pyle-cross-stone': ('Old Wayside Cross - moved by Marlas Road, Pyle Parish - geograph.org.uk - 6043826.jpg', 'Milestone Society', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The cross-carved Pyle stone by Marlas Road, Pyle', 'Carreg Pil, â chroes wedi’i cherfio arni, wrth Heol Marlas, y Pîl', 538, 638),
+ 'mon-penmachno-pillar-stone': ("Inscribed memorial stones St Tudclud's Church Penmachno (4) - geograph.org.uk - 1839342.jpg", 'Richard Hoare', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'One of the inscribed stones kept in St Tudclud’s Church, Penmachno', 'Un o’r cerrig arysgrifenedig a gedwir yn Eglwys Sant Tudclud, Penmachno', 750, 1000),
 # Monuments of Wales, batch 41: pictures in the text (src/place_long_monuments_95.py, _96.py), 24 December 2026
  'mon-dorwen-stone': ('Dorwen standing stone - geograph.org.uk - 4533926.jpg', 'Nigel Davies', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The Dorwen standing stone above the Afon Twrch', 'Maen hir Dorwen uwchben Afon Twrch', 1200, 900),
  'mon-tegernacus-replica': ('Replica of the Tegernacus Stone - geograph.org.uk - 4776750.jpg', 'Gareth James', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'A replica of the Tegernacus stone on Cefn y Brithdir', 'Copi o faen Tegernacus ar Gefn y Brithdir', 1280, 960),

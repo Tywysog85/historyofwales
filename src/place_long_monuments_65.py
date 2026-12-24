@@ -299,6 +299,8 @@ LONG["grey-hill-and-the-standing-stones-of-gwent"] = _page([
 
     ("-> place-caerwent.html | Caerwent (Roman site)",
      "-> place-caerwent.html | Caer-went (safle Rhufeinig)"),
+    ("-> place-churchyard-crosses-of-bedwas-bedwellty-and-st-mellons.html | The Churchyard Crosses of Bedwas, Bedwellty and St Mellons",
+     "-> place-churchyard-crosses-of-bedwas-bedwellty-and-st-mellons.html | Croesau Mynwentydd Bedwas, Bedwellte a Llaneirwg"),
     ("-> town-caerwent.html | Caerwent (town)",
      "-> town-caerwent.html | Caer-went (tref)"),
     ("-> place-llanmelin.html | Llanmelin Wood hillfort",

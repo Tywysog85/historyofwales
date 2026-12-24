@@ -1,0 +1,31 @@
+"""Questions People Ask for the monuments page, batch 43, part 101 (24 Dec 2026): the churchyard crosses of Bedwas,
+Bedwellty and St Mellons, from the page's own text (place_long_monuments_101.py)."""
+
+FAQ = {
+    "place-churchyard-crosses-of-bedwas-bedwellty-and-st-mellons.html": [
+        ("What is left of the Bedwas churchyard cross?",
+         "Cadw records a base 0.5 metres high and about 1 metre across, with a band of ball decoration, and above it a short tapering stone pillar 0.45 metres high; the remains stand about 1 metre high. Elizabeth Mitchell in 1893 called it ‘a very handsome octagonal base, with three ball flowers on each panel’, with about 18 inches of the shaft left, and gave its ballflower to the fourteenth century.",
+         "Beth sydd ar ôl o groes mynwent Bedwas?",
+         "Mae Cadw yn cofnodi bôn 0.5 metr o uchder a thua 1 metr ar draws, â band o addurn peli, ac uwch ei ben biler carreg byr meinhaol 0.45 metr o uchder; mae’r gweddillion tua 1 metr o uchder. Yn 1893 galwodd Elizabeth Mitchell ef yn fôn wythochrog hardd iawn, â thair pelen-flodyn ar bob panel, a thua 18 modfedd o’r goes ar ôl, a rhoddodd ei pheli-blodau i’r bedwaredd ganrif ar ddeg."),
+        ("Who was St Barrwg of Bedwas?",
+         "Baring-Gould and Fisher identify him as Barruc, a monk and disciple of St Cadog. The Life of St Cadog tells that he drowned on an errand to fetch his master’s book, and that his body was washed ashore at Barry and buried on the island, which bears his name. The Iolo Manuscripts credit him with founding Barry and Penmark, Rice Rees added Bedwas, and there is a Ffynnon Farrwg near the church there.",
+         "Pwy oedd Sant Barrwg o Fedwas?",
+         "Mae Baring-Gould a Fisher yn ei uniaethu â Barruc, mynach a disgybl i Sant Cadog. Mae Buchedd Cadog yn adrodd iddo foddi ar neges i nôl llyfr ei feistr, ac i’w gorff gael ei olchi i’r lan yn y Barri a’i gladdu ar yr ynys, sy’n dwyn ei enw. Mae Llawysgrifau Iolo yn rhoi iddo sefydlu’r Barri a Phen-marc, ychwanegodd Rice Rees Fedwas, ac mae Ffynnon Farrwg ger yr eglwys yno."),
+        ("Why does the Bedwellty cross carry a sundial?",
+         "Mitchell wrote in 1893 that part of the shaft had been recut and used to carry a sundial. Cadw records a chamfered sundial shaft 0.95 metres high on a medieval socket-stone, dated 1722, and an inscription on the east face of the socket-stone recording the restoration of the cross in 1925. The whole stands on three steps 2.8 metres square at ground level.",
+         "Pam mae croes Bedwellte yn dal deial haul?",
+         "Ysgrifennodd Mitchell yn 1893 fod rhan o’r goes wedi’i thorri eto a’i defnyddio i ddal deial haul. Mae Cadw yn cofnodi coes deial haul siamffrog 0.95 metr o uchder ar faen soced canoloesol, wedi’i dyddio i 1722, ac arysgrif ar wyneb dwyreiniol y maen soced yn cofnodi adfer y groes yn 1925. Saif y cyfan ar dri gris 2.8 metr sgwâr ar lefel y ddaear."),
+        ("Why is St Mellons called Llaneirwg in Welsh?",
+         "Baring-Gould and Fisher wrote that the church was once dedicated to St Lleirwg, as Llanleirwg, later Llaneirwg, and that Latin documents have called it the church of St Melanus since at least the thirteenth century. Lleirwg, or Lleurwg, is a Welsh form of the name of Lucius, the king of the Britons who sent to Rome for teachers of the faith. William Coxe in 1801 read Eirwg as meaning ‘golden’.",
+         "Pam y gelwir St Mellons yn Llaneirwg yn Gymraeg?",
+         "Ysgrifennodd Baring-Gould a Fisher fod yr eglwys wedi’i chysegru gynt i Sant Lleirwg, fel Llanleirwg, Llaneirwg yn ddiweddarach, a bod dogfennau Lladin wedi’i galw’n eglwys Sant Melanus ers o leiaf y drydedd ganrif ar ddeg. Mae Lleirwg, neu Lleurwg, yn ffurf Gymraeg ar enw Lucius, brenin y Brythoniaid a anfonodd i Rufain am athrawon y ffydd. Yn 1801 darllenodd William Coxe Eirwg fel ‘euraid’."),
+        ("Who was St Mellon?",
+         "His Life, as Baring-Gould and Fisher tell it, makes Mellonius a native of Cardiff, born about 257, who carried the tribute of the Britons to Rome, was converted there under Pope Stephen I, and on his way home became the first bishop of Rouen, ruling the church there fifty-one years until his death in 311. Browne Willis gave his feast at St Mellons as 10 October.",
+         "Pwy oedd Sant Mellon?",
+         "Mae ei Fuchedd, fel yr adroddir hi gan Baring-Gould a Fisher, yn gwneud Mellonius yn frodor o Gaerdydd, a aned tua 257, a gludodd deyrnged y Brythoniaid i Rufain, a gafodd dröedigaeth yno dan y Pab Steffan I, ac ar ei ffordd adref a ddaeth yn esgob cyntaf Rouen, gan lywodraethu’r eglwys yno am hanner can mlynedd ac un hyd ei farw yn 311. Rhoddodd Browne Willis ei ŵyl yn Llaneirwg ar 10 Hydref."),
+        ("Why have so few churchyard crosses in Gwent kept their heads?",
+         "Mitchell wrote that in 1643 an order was issued for the destruction of churchyard crosses, with committees of magistrates in every county to carry it out. Of the 79 churchyard crosses she found in Monmouthshire, only the cross at Kilgwrrwg still had its ancient head, and very few kept more than a small part of their original shaft.",
+         "Pam mai cyn lleied o groesau mynwent Gwent a gadwodd eu pennau?",
+         "Ysgrifennodd Mitchell fod gorchymyn wedi’i roi yn 1643 i ddinistrio croesau mynwent, gyda phwyllgorau o ynadon ym mhob sir i’w weithredu. O’r 79 croes mynwent a gafodd hi yn Sir Fynwy, dim ond croes Cilgwrrwg oedd yn dal â’i phen hynafol, ac ychydig iawn a gadwodd fwy na rhan fach o’u coes wreiddiol."),
+    ],
+}

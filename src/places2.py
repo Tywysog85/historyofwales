@@ -453,7 +453,7 @@ for _i in range(1, 41):
     MORE_PLACES.extend(_p(*_t) for _t in getattr(_m, "PLACES", []))
 
 # The monuments of Wales (Ifan, 13 December 2026): src/place_long_monuments_NN.py may carry PLACES and PHOTOS
-for _i in range(1, 100):
+for _i in range(1, 400):
     try:
         _m = _il.import_module("place_long_monuments_%02d" % _i)
     except ModuleNotFoundError as _err:

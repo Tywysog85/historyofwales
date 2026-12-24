@@ -1,0 +1,31 @@
+"""Questions People Ask for the monuments page, batch 43, part 102 (24 Dec 2026): the inscribed stones of Cenarth,
+Llanfihangel-ar-Arth and Llanpumsaint, from the page's own text (place_long_monuments_102.py)."""
+
+FAQ = {
+    "place-inscribed-stones-of-cenarth-llanfihangel-ar-arth-and-llanpumsaint.html": [
+        ("What does the Cenarth stone say?",
+         "It carries a Latin inscription in Roman capitals, in two vertical lines on its flattened south-west face: CURCAGNI / FILI ANDAGELLI, ‘of Curcagnus, son of Andagellus’. Cadw dates it probably to the fifth to early sixth centuries AD. The stone is 1.5 metres high and stands in St Llawddog’s churchyard, south-west of the church near the porch.",
+         "Beth mae carreg Cenarth yn ei ddweud?",
+         "Mae arni arysgrif Ladin mewn priflythrennau Rhufeinig, mewn dwy linell fertigol ar ei hwyneb gwastad de-orllewinol: CURCAGNI / FILI ANDAGELLI, ‘eiddo Curcagnus, fab Andagellus’. Dyddia Cadw hi i’r bumed ganrif hyd ddechrau’r chweched ganrif OC yn ôl pob tebyg. Mae’r garreg yn 1.5 metr o uchder ac yn sefyll ym mynwent Sant Llawddog, i’r de-orllewin o’r eglwys ger y porth."),
+        ("Why is it called the Gellidywyll stone?",
+         "Because it stood for many years in the grounds of Gellidywyll, a mansion about two miles from Newcastle Emlyn. G. E. Robinson wrote in 1876 that a late owner had moved it there to mark the grave of a favourite horse. Before that, Lewis Morris had copied the inscription in 1743 on a stone by the roadside at Bwlch y Clawdd, in the parish of Maenclochog in Pembrokeshire. The stone was moved to Cenarth churchyard in 1896.",
+         "Pam y’i gelwir yn garreg Gellidywyll?",
+         "Am iddi sefyll am flynyddoedd lawer yn nhir Gellidywyll, plasty tua dwy filltir o Gastellnewydd Emlyn. Ysgrifennodd G. E. Robinson yn 1876 fod perchennog diweddar wedi’i symud yno i nodi bedd hoff geffyl. Cyn hynny roedd Lewis Morris wedi copïo’r arysgrif yn 1743 ar garreg wrth ochr y ffordd ym Mwlch y Clawdd, ym mhlwyf Maenclochog yn Sir Benfro. Symudwyd y garreg i fynwent Cenarth yn 1896."),
+        ("Was Curcagnus part of a family remembered on other stones?",
+         "J. E. Lloyd wrote that he was. At the ruined church of Llandeilo near Maenclochog, stones to Andagellus son of Cavetus and to Coimagnus son of Cavetus, presumably his brother, came to light in 1889; Lloyd called the Cenarth stone, originally found in the same neighbourhood, the record of ‘a third member of this family’.",
+         "A oedd Curcagnus yn aelod o deulu a gofféir ar feini eraill?",
+         "Oedd, yn ôl J. E. Lloyd. Yn eglwys adfeiliedig Llandeilo ger Maenclochog daeth meini i Andagellus fab Cavetus ac i Coimagnus fab Cavetus, ei frawd yn ôl pob tebyg, i’r golwg yn 1889; galwodd Lloyd garreg Cenarth, a gafwyd yn wreiddiol yn yr un gymdogaeth, yn gofnod o drydydd aelod o’r teulu hwn."),
+        ("Who was Saint Llawddog?",
+         "The saint of Cenarth, called Lleuddad in north Wales. The Lives of the British Saints make him the son of Dingad ab Nudd Hael, king of Bryn Buga (Usk); his Life says he turned down his father’s kingdom and followed Cadfan as abbot of Bardsey. Four churches are dedicated to him, Cilgerran, Cenarth, Penboyr and Llanllawddog, and Gerald of Wales named Cenarth Mawr as his ancient residence, beside the salmon leap of the Teifi.",
+         "Pwy oedd Sant Llawddog?",
+         "Sant Cenarth, a elwir yn Lleuddad yn y gogledd. Yn ôl Lives of the British Saints roedd yn fab i Dingad ap Nudd Hael, brenin Bryn Buga; dywed ei Fuchedd iddo wrthod teyrnas ei dad a dilyn Cadfan yn abad Enlli. Mae pedair eglwys wedi’u cysegru iddo, Cilgerran, Cenarth, Penboyr a Llanllawddog, ac enwodd Gerallt Gymro Genarth Mawr yn hen gartref iddo, wrth naid eogiaid Teifi."),
+        ("What are the stones in St Michael’s Church, Llanfihangel-ar-Arth?",
+         "Two stones mortared into the vestry floor. The stone of Ulcagnus, 0.95 metres high and probably of the sixth century AD, reads HICIACIT / VLCAGNVSFIVS / SENOMAGL, ‘Here lies Ulcagnus, son of Senomaglus’; in 1869 it stood near the west end of the church in the churchyard. Beside it is a gravestone 1.7 metres high, of the ninth to eleventh century, carved with a shallow Latin cross with four bars and small crosses in the spaces between.",
+         "Beth yw’r cerrig yn Eglwys Sant Mihangel, Llanfihangel-ar-Arth?",
+         "Dwy garreg wedi’u morteru i lawr y festri. Mae carreg Ulcagnus, 0.95 metr o uchder ac o’r chweched ganrif OC yn ôl pob tebyg, yn darllen HICIACIT / VLCAGNVSFIVS / SENOMAGL, ‘Yma y gorwedd Ulcagnus, fab Senomaglus’; yn 1869 safai ger pen gorllewinol yr eglwys yn y fynwent. Wrth ei hochr mae carreg fedd 1.7 metr o uchder, o’r nawfed i’r unfed ganrif ar ddeg, ac arni groes Ladin fas â phedwar bar a chroesau bach yn y bylchau."),
+        ("What is the Llanpumsaint cross stone?",
+         "A small slab 0.6 metres high standing 2.75 metres south of the church of the Five Saints at Llanpumsaint, with a ring cross cut on its west face; Cadw dates it probably to the medieval period. Westwood, from a rubbing by the Reverend Aaron Roberts, described a small cross with equal limbs inside a circle, with a slender stem below it.",
+         "Beth yw carreg y groes yn Llanpumsaint?",
+         "Slab bach 0.6 metr o uchder yn sefyll 2.75 metr i’r de o eglwys y Pum Sant yn Llanpumsaint, â chroes gylch wedi’i thorri ar ei hwyneb gorllewinol; dyddia Cadw hi i’r cyfnod canoloesol yn ôl pob tebyg. Disgrifiodd Westwood, o rwbiad gan y Parchedig Aaron Roberts, groes fach â breichiau cyfartal o fewn cylch, a choes fain oddi tani."),
+    ],
+}

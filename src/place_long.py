@@ -54,7 +54,7 @@ for _c in HILLFORTS:
 
 # The monuments of Wales (Ifan, 13 December 2026): cromlechs, standing stones, circles, inscribed stones, crosses,
 # holy wells, five or so a file: place_long_monuments_NN.py, each with LONG, CITES and optional PLACES and PHOTOS
-for _i in range(1, 100):
+for _i in range(1, 400):
     try:
         FILES.append(importlib.import_module("place_long_monuments_%02d" % _i))
     except ModuleNotFoundError as _err:

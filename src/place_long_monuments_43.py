@@ -331,7 +331,7 @@ LONG["ogham-stones-of-cilgerran-and-bridell"] = _page([
 ])
 
 PLACES = [
-    ("ogham-stones-of-cilgerran-and-bridell", "The Ogham Stones of Cilgerran and Bridell", "Meini Ogam Cilgerran a Bridell", "ancient", 52.05628, -4.64052,
+    ("ogham-stones-of-cilgerran-and-bridell", "The Ogham Stones of Cilgerran and Bridell", "Meini Ogam Cilgerran a Bridell", "saints", 52.05628, -4.64052,
      "Early medieval", "cross", "",
      "Two scheduled inscribed stones south of Cardigan: the stone of Trenegussus in Cilgerran churchyard, in Latin and ogham, and the ogham pillar of Nettasagrus with its ringed cross at Bridell.",
      "Dau faen arysgrifedig cofrestredig i’r de o Aberteifi: maen Trenegussus ym mynwent Cilgerran, mewn Lladin ac ogam, a philer ogam Nettasagrus â’i groes mewn cylch ym Mridell."),

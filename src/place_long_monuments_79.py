@@ -305,6 +305,8 @@ LONG["stone-rows-of-hiraethog-and-carreg-y-llech"] = _page([
 
     ("-> place-stone-rows-of-arthog-and-cregennen.html | The Stone Rows and Standing Stones of Arthog and Cregennen",
      "-> place-stone-rows-of-arthog-and-cregennen.html | Rhesi Cerrig a Meini Hirion Arthog a Chregennen"),
+    ("-> place-inscribed-stones-of-penmachno-and-voelas.html | The Inscribed Stones of Penmachno and Voelas",
+     "-> place-inscribed-stones-of-penmachno-and-voelas.html | Cerrig Arysgrifenedig Penmachno a Foelas"),
     ("-> place-stone-circles-of-clocaenog-eglwyseg-and-cynwyd.html | The Stone Circles of Clocaenog, Eglwyseg and Cynwyd",
      "-> place-stone-circles-of-clocaenog-eglwyseg-and-cynwyd.html | Cylchoedd Cerrig Clocaenog, Eglwyseg a Chynwyd"),
     ("-> event-the-mold-gold-cape.html | The Mold Gold Cape",

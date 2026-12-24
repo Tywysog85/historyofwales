@@ -515,11 +515,11 @@ LONG["inscribed-stones-of-maenclochog-and-morvil"] = _page([
 ])
 
 PLACES = [
-    ("inscribed-stones-of-sealyham-and-llangwarren", "The Inscribed Stones of Sealyham, Llangwarren and Mathry", "Meini Arysgrifedig Sealyham, Llangwarren a Mathri", "ancient", 51.91333, -4.95469,
+    ("inscribed-stones-of-sealyham-and-llangwarren", "The Inscribed Stones of Sealyham, Llangwarren and Mathry", "Meini Arysgrifedig Sealyham, Llangwarren a Mathri", "saints", 51.91333, -4.95469,
      "Early medieval", "cross", "",
      "Three scheduled monuments of north Pembrokeshire: the stone of Hogtivis son of Demetus at St Dogwell’s, the Latin and ogham stone of Tigernacus Dobagnus at Llangwarren, and two cross-carved gravestones in Mathry churchyard wall.",
      "Tair heneb gofrestredig yng ngogledd Sir Benfro: maen Hogtivis fab Demetus yn Llantydewi, maen Lladin ac ogam Tigernacus Dobagnus yn Llangwarren, a dwy garreg fedd â chroesau yn wal mynwent Mathri."),
-    ("inscribed-stones-of-maenclochog-and-morvil", "The Inscribed Stones of Maenclochog, Morvil and Velindre", "Meini Arysgrifedig Maenclochog, Morfil a Felindre", "ancient", 51.91194, -4.78828,
+    ("inscribed-stones-of-maenclochog-and-morvil", "The Inscribed Stones of Maenclochog, Morvil and Velindre", "Meini Arysgrifedig Maenclochog, Morfil a Felindre", "saints", 51.91194, -4.78828,
      "Early medieval", "cross", "",
      "Three scheduled monuments round Maenclochog: the stones of Andagellus and Coimagnus, sons of Cavetus, from St Teilo’s church at Llandeilo, the two churchyard crosses of Morvil, and the cross-carved gatepost at Velindre.",
      "Tair heneb gofrestredig o gwmpas Maenclochog: meini Andagellus a Coimagnus, meibion Cavetus, o eglwys Teilo yn Llandeilo, dwy groes mynwent Morfil, a’r postyn llidiart â chroes yn Felindre."),

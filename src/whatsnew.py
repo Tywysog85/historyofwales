@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-24", "The Crosses of Bedwas, Bedwellty and St Mellons, and the Stones of Cenarth and Llanglydwen", "Croesau Bedwas, Bedwellte a Llaneirwg, a Cherrig Cenarth a Llanglydwen",
+     "More Monuments of Wales: the old churchyard crosses of Bedwas, Bedwellty and St Mellons; the inscribed stones of Curcagnus son of Andagellus at Cenarth and Ulcagnus son of Senomaglus at Llanfihangel-ar-Arth, with the ring-cross stone of Llanpumsaint; and the wheel cross of Llanglydwen, the stone of Quenvendanus at Parciau and the field of the holy stones at Llansadurnen.",
+     "Rhagor o Henebion Cymru: hen groesau mynwentydd Bedwas, Bedwellte a Llaneirwg; cerrig arysgrifenedig Curcagnus fab Andagellus yng Nghenarth ac Ulcagnus fab Senomaglus yn Llanfihangel-ar-Arth, gyda charreg croes gylch Llanpumsaint; a chroes olwyn Llanglydwen, carreg Quenvendanus ym Mharciau a chae’r cerrig santaidd yn Llansadwrnen.",
+     "place-inscribed-stones-of-cenarth-llanfihangel-ar-arth-and-llanpumsaint.html"),
     ("2026-12-24", "Saith Maen, the Tegernacus Stone and Sampson's Jack", "Saith Maen, Maen Tegernacus a Sampson's Jack",
      "More Monuments of Wales: Saith Maen, the row of seven stones above the upper Tawe, with the Dorwen stone above the Twrch; the stone on Gelligaer Common, the site of the Tegernacus stone on Cefn y Brithdir and the Nant Crew pillar of Vaynor; and Sampson's Jack, 3.2 metres tall below Cefn Bryn in Gower, with its neighbour at Ty'r Coed.",
      "Rhagor o Henebion Cymru: Saith Maen, y rhes o saith maen uwchben blaen Tawe, gyda maen Dorwen uwchben y Twrch; y maen ar Gomin Gelli-gaer, safle maen Tegernacus ar Gefn y Brithdir a cholofn Nant Crew yn y Faenor; a Sampson's Jack, 3.2 metr o uchder islaw Cefn Bryn yng Ngŵyr, gyda’i gymydog yn Nhy'r Coed.",
