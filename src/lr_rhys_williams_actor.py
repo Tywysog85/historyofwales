@@ -8,7 +8,7 @@ Landazuri); Reel Classics; Time, 24 November 1941; Emanuel Levy; The Movie Datab
 Henry IV, Part 1 and Richard II. Clydach: the site's own sources (Coflein, Swansea Canal Society).
 Birthday: 31 December 1897, as the Broadway database gives it (The Movie Database has 30 December).
 Left out: the Broadway database calls him a brother of ‘Tom Emlyn Williams’; no second source was found. Nothing was found on his
-early years or how he came to America, and the page says nothing about them. TCM gives the set's cost as 110,000 dollars; at 4.03
+early years or how he came to America, and the page says nothing about them. TCM gives the set's cost as 110,000 dollars; at 4.03 (pounds-ok: notes for writers)
 dollars to the pound that is about £27,000.
 """
 from lrkit import SA2, PD, fig, sources

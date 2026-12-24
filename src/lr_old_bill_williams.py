@@ -62,7 +62,7 @@ CITES = dict([
          "The Osage historian who came of Bill Williams’s family.", "Hanesydd yr Osage a hanai o deulu Bill Williams.", _OKH),
     _src("mw", "MeasuringWorth: dollar and pound, 1825", "MeasuringWorth: y ddoler a’r bunt, 1825", "Exchange Rates Between the US Dollar and the British Pound",
          "MeasuringWorth", "MeasuringWorth",
-         "The rate for 1825, 4.83 dollars to the pound.", "Cyfradd 1825, 4.83 doler i’r bunt.", _MW),
+         "The rate for 1825, 4.83 dollars to the pound.", "Cyfradd 1825, 4.83 doler i’r bunt.", _MW),  # pounds-ok: the exchange rate itself
 ])
 
 TITLE = "Old Bill Williams: Mountain Man of a Welsh Family"

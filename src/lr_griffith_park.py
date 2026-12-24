@@ -89,7 +89,7 @@ CITES = dict([
          "Three hundred and six people in 1801, five miles north of Bridgend.", "Tri chant a chwech o bobl yn 1801, bum milltir i’r gogledd o Ben-y-bont.", _GEN),
     _src("mw", "MeasuringWorth: dollar and pound, 1884–1930", "MeasuringWorth: y ddoler a’r bunt, 1884–1930", "Exchange Rates Between the US Dollar and the British Pound",
          "MeasuringWorth", "MeasuringWorth",
-         "The rates for 1884, 1912 and 1930: 4.85, 4.87 and 4.86 dollars to the pound.", "Cyfraddau 1884, 1912 a 1930: 4.85, 4.87 a 4.86 doler i’r bunt.", _MW),
+         "The rates for 1884, 1912 and 1930: 4.85, 4.87 and 4.86 dollars to the pound.", "Cyfraddau 1884, 1912 a 1930: 4.85, 4.87 a 4.86 doler i’r bunt.", _MW),  # pounds-ok: the exchange rate itself
 ])
 
 TITLE = "Griffith Park: The Farm Boy from Bettws and His Gift to LA"
