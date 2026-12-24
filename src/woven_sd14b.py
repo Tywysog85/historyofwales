@@ -23,6 +23,12 @@ def _c(key, short, t, by, note, url):
 
 
 CITES = dict([
+    _c("sp-cynan-garwyn-add-enghenedl", ("Lives of the British Saints", "Lives of the British Saints"), "The Lives of the British Saints, vol. II, pp. 455–456: S. Enghenedl, Confessor",
+       ("S. Baring-Gould and John Fisher, Honourable Society of Cymmrodorion, 1907–13 (Internet Archive)",
+        "S. Baring-Gould a John Fisher, Anrhydeddus Gymdeithas y Cymmrodorion, 1907–13 (Internet Archive)"),
+       ("Enghenedl was the son of Cynan Garwyn, prince of Powys, the son of Brochwel Ysgythrog; he had a brother, Selyf Sarffgadau, who succeeded his father; he is the patron of Llanynghenedl, under Llanfachraeth, in Anglesey; his festival is Quinquagesima Sunday.",
+        "Roedd Enghenedl yn fab i Gynan Garwyn, tywysog Powys, mab Brochwel Ysgithrog; roedd ganddo frawd, Selyf Sarffgadau, a ddilynodd ei dad; ef yw nawddsant Llanynghenedl, dan Lanfachraeth, ym Môn; ei ŵyl yw Sul Ynyd."),
+       "https://archive.org/details/livesofbritishsa02bariuoft"),
     _c("sd14b7-lloyd-north", ("J. E. Lloyd, History of Wales, pp. 165–169", "J. E. Lloyd, History of Wales, tt. 165–169"),
        "A History of Wales from the Earliest Times to the Edwardian Conquest, vol. I, pp. 165 and 168–169",
        ("John Edward Lloyd (London, 1911)", "John Edward Lloyd (Llundain, 1911)"),
@@ -104,6 +110,8 @@ _CYNAN = [
      "Heblaw Selyf ac Eiludd, mae triawd yn enwi mab arall, Dinogad.[[cite:f20a-wcd-cynan]]"),
     ("Dinogad rode the horse Cethin Cyflym, Swift Roan, counted among the Three Coursing Horses of the Island of Britain, and another triad says that on it he alone overtook Cornan, the horse of the sons of Eliffer, when they rode to see the battle-fog over the host of Gwenddoleu at Arderydd.[[cite:f20a-wcd-cynan]]",
      "Marchogai Dinogad y march Cethin Cyflym, un o Dri Rhedegfarch Ynys Prydain, ac mae triawd arall yn adrodd mai ef yn unig a oddiweddodd Cornan, march meibion Eliffer, arno pan aethant i weld y mygedorth uwchben llu Gwenddoleu yn Arfderydd.[[cite:f20a-wcd-cynan]]"),
+    ("Another son, Enghenedl, is counted among the saints of Wales. He is the patron of Llanynghenedl, under Llanfachraeth in Anglesey, and his festival is kept on Quinquagesima Sunday, the Sunday before Lent.[[cite:sp-cynan-garwyn-add-enghenedl]]",
+     "Rhifir mab arall, Enghenedl, ymhlith saint Cymru. Ef yw nawddsant Llanynghenedl, dan Lanfachraeth ym Môn, a chedwir ei ŵyl ar Sul Ynyd, y Sul cyn y Grawys.[[cite:sp-cynan-garwyn-add-enghenedl]]"),
     ("A later pedigree names a daughter, Tandreg Ddu, the wife of Cadfan ap Iago of Gwynedd and the mother of Cadwallon, so that, by that pedigree, the great king Cadwallon of Gwynedd was Cynan’s grandson.[[cite:f20a-wcd-cynan]]",
      "Mae ach ddiweddarach yn enwi merch, Tandreg Ddu, gwraig Cadfan ab Iago o Wynedd a mam Cadwallon, fel bod Cadwallon, brenin mawr Gwynedd, yn ôl yr ach honno, yn ŵyr i Gynan.[[cite:f20a-wcd-cynan]]"),
     ("The Life of Saint Beuno carries Cynan’s deathbed gift into that same house of Gwynedd. King Cadfan gave Beuno much land, and after Cadfan’s death Beuno went to his son Cadwallon, king after him, and asked for land to pray and dwell in. Cadwallon gave him Gwaredog in Arfon, and Beuno gave the king in return the gold gift ‘which Conan the son of Brochwel, when he was about to die, had given to him’, worth sixty cows.[[cite:sp-llorcan-wyddel-beuno]] In the end it was Gwyddaint, Cadwallon’s cousin, who gave Beuno Clynnog for ever, for his own soul and the soul of his cousin Cadwallon, and there Beuno built the church that became the greatest of his houses.[[cite:sp-llorcan-wyddel-beuno,ps-beuno]]",

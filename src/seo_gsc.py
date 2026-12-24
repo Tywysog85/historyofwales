@@ -2276,7 +2276,7 @@ TSW4 = {"person-marchell.html": "Saint Marchell, Patron of Eglwys Wen (Llanfarch
         "person-rhychwyn.html": "Saint Rhychwyn and Llanrhychwyn, Llywelyn’s Old Church",
         "person-robert-ap-gwilym-ddu.html": "Robert ap Gwilym Ddu of Betws Fawr: Master of the Englyn",
         "person-sadwrn-of-henllan.html": "Saint Sadwrn of Henllan, Who Prayed with Gwenfrewi",
-        "person-saints-of-brycheiniog.html": "Four Saints of Brycheiniog: Llangasty, Llanthetty and Llanwrtyd",
+        "person-saints-of-brycheiniog.html": "Six Saints of Brycheiniog: Llangasty, Llanfilo and Llanwrtyd",
         "person-saints-of-cardiff-and-gwent.html": "The Saints of Caerau, Llanishen and St Arvans, Cardiff and Gwent",
         "person-saints-of-ceredigion.html": "The Saints of Llanwenog, Llangeitho and Cilcennin, Ceredigion",
         "person-saints-of-dyffryn-clwyd.html": "The Saints of the Vale of Clwyd: Caenog and Meddwid of Clocaenog",
