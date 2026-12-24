@@ -144,7 +144,7 @@ TOWNS = {
     "Dechreuodd Edward I Gastell y Fflint yn 1277 a gosod tref newydd wrth ei ymyl, wedi’i hamddiffyn gan gloddiau pridd a ffos.", ["castles.html"]),
   T("Holywell", "Treffynnon", "the town of the well", "tref y ffynnon",
     "St Winefride’s Well has drawn pilgrims for over 1,300 years, and is called the Lourdes of Wales.",
-    "Mae Ffynnon Gwenfrewi wedi denu pererinion am dros 1,300 o flynyddoedd, a’i galw’n Lourdes Cymru.", ["place-treffynnon.html", "legend-gwenffrewi.html", "place-greenfield.html"]),
+    "Mae Ffynnon Gwenfrewi wedi denu pererinion am dros 1,300 o flynyddoedd, a’i galw’n Lourdes Cymru.", ["place-treffynnon.html", "legend-gwenffrewi.html", "place-greenfield.html", "story-point-of-ayr-talacre.html"]),
   T("Mold", "Yr Wyddgrug", "the conspicuous mound (gwydd + crug); Mold is from Norman French mont hault, high hill", "y crug amlwg; daw Mold o’r Ffrangeg mont hault, bryn uchel",
     "The famous gold cape, made about 3,900 years ago, was found here in 1833. The novelist Daniel Owen lived and wrote here.",
     "Cafwyd y fantell aur enwog, a wnaed tua 3,900 o flynyddoedd yn ôl, yma yn 1833. Bu’r nofelydd Daniel Owen yn byw ac yn ysgrifennu yma.", ["place-mold.html", "person-daniel-owen.html"]),
@@ -401,7 +401,7 @@ TOWNS = {
  "Caerphilly": [
   T("Caerphilly", "Caerffili", "Ffili’s fort", "caer Ffili",
     "Its castle, begun by Gilbert de Clare in 1268 against Llywelyn ap Gruffudd, is the largest in Wales.",
-    "Ei gastell, a ddechreuwyd gan Gilbert de Clare yn 1268 yn erbyn Llywelyn ap Gruffudd, yw’r mwyaf yng Nghymru.", ["place-caerffili.html"]),
+    "Ei gastell, a ddechreuwyd gan Gilbert de Clare yn 1268 yn erbyn Llywelyn ap Gruffudd, yw’r mwyaf yng Nghymru.", ["place-caerffili.html", "story-nine-mile-point-stay-down.html"]),
   T("Senghenydd", "Senghennydd", "named after the old commote of Senghennydd", "ar ôl hen gwmwd Senghennydd",
     "On 14 October 1913, 439 men and boys died in the Universal colliery, the worst mining disaster in British history.",
     "Ar 14 Hydref 1913 bu farw 439 o ddynion a bechgyn yng nglofa’r Universal, y drychineb lofaol waethaf yn hanes Prydain.", ["place-senghennydd.html"], (51.6110, -3.2810)),
@@ -410,7 +410,7 @@ TOWNS = {
     "Tref lo yng Nghwm Rhymni.", []),
   T("Blackwood", "Coed-duon", "the black wood", "coed duon",
     "The Chartists met at the Coach and Horses here to plan the march on Newport in 1839.",
-    "Cyfarfu’r Siartwyr yn y Coach and Horses yma i gynllunio’r orymdaith ar Gasnewydd yn 1839.", ["a-z.html#az-chartists"]),
+    "Cyfarfu’r Siartwyr yn y Coach and Horses yma i gynllunio’r orymdaith ar Gasnewydd yn 1839.", ["a-z.html#az-chartists", "story-nine-mile-point-stay-down.html"]),
  ],
  "Blaenau Gwent": [
   T("Tredegar", "Tredegar", "named after the Morgans of Tredegar House, from Tref Degar", "ar ôl teulu Morgan Tŷ Tredegar",
