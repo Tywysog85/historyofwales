@@ -312,6 +312,8 @@ LONG["standing-stones-of-llanbedr-and-fonlief-hir"] = _page([
 
     ("-> place-tombs-of-dyffryn-ardudwy-and-llanfair.html | Tombs and Stone Circle of Dyffryn Ardudwy and Llanfair",
      "-> place-tombs-of-dyffryn-ardudwy-and-llanfair.html | Siambrau Claddu a Chylch Cerrig Dyffryn Ardudwy a Llanfair"),
+    ("-> place-llech-idris-and-the-standing-stones-of-meirionnydd.html | Llech Idris and the Standing Stones of Meirionnydd",
+     "-> place-llech-idris-and-the-standing-stones-of-meirionnydd.html | Llech Idris a Meini Hirion Meirionnydd"),
     ("-> place-dyffryn-ardudwy-chambered-tomb.html | Dyffryn Ardudwy Chambered Tomb",
      "-> place-dyffryn-ardudwy-chambered-tomb.html | Beddrod Siambr Dyffryn Ardudwy"),
     ("-> place-carneddau-hengwm-and-the-circles-of-ardudwy.html | Carneddau Hengwm and the Stone Circles of Ardudwy",

@@ -287,6 +287,10 @@ LONG["buwch-ar-llo-and-the-standing-stones-of-north-ceredigion"] = _page([
 
     ("-> place-stone-circles-of-the-ceredigion-hills.html | The Stone Circles of the Ceredigion Hills",
      "-> place-stone-circles-of-the-ceredigion-hills.html | Cylchoedd Cerrig Bryniau Ceredigion"),
+    ("-> place-standing-stones-of-tregaron-and-the-ceredigion-uplands.html | The Standing Stones of Tregaron and the Ceredigion Uplands",
+     "-> place-standing-stones-of-tregaron-and-the-ceredigion-uplands.html | Meini Hirion Tregaron a Bryniau Ceredigion"),
+    ("-> place-llech-gron-and-the-standing-stones-of-the-ceredigion-coast.html | Llech Gron and the Standing Stones of the Ceredigion Coast",
+     "-> place-llech-gron-and-the-standing-stones-of-the-ceredigion-coast.html | Llech Gron a Meini Hirion Arfordir Ceredigion"),
     ("-> place-llywernog.html | Llywernog Silver-Lead Mine",
      "-> place-llywernog.html | Mwynfa Arian a Phlwm Llywernog"),
     ("-> place-nant-y-moch.html | Nant-y-moch and the Rheidol Scheme",

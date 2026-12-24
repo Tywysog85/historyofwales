@@ -1594,6 +1594,8 @@ cy/lleoedd/llanymddyfri	9335	41	2	0	9	554	9	1	74	65
 cy/lleoedd/llanymynech-hill	5703	32	0	0	7	308	10	1	58	26
 cy/lleoedd/llanystumdwy	5162	31	0	0	7	267	10	1	28	37
 cy/lleoedd/llawhaden-castle	5177	34	0	0	10	283	10	1	57	20
+cy/lleoedd/llech-gron-and-the-standing-stones-of-the-ceredigion-coast	9090	34	0	0	7	470	10	1	42	67
+cy/lleoedd/llech-idris-and-the-standing-stones-of-meirionnydd	7850	34	0	0	7	447	10	1	35	68
 cy/lleoedd/llech-y-drybedd-nevern	8452	36	0	0	6	387	9	1	69	36
 cy/lleoedd/llechwedd	4109	29	0	0	6	217	10	1	23	29
 cy/lleoedd/lligwy-burial-chamber	4197	22	0	0	6	227	9	1	37	20
@@ -1752,6 +1754,7 @@ cy/lleoedd/standing-stones-of-myddfai-dyffryn-cennen-and-caeo	7827	31	0	0	7	453	
 cy/lleoedd/standing-stones-of-mynachlog-ddu	8822	34	0	0	7	539	9	1	52	76
 cy/lleoedd/standing-stones-of-st-clears-laugharne-and-llangynog	8492	35	0	0	7	579	10	1	44	92
 cy/lleoedd/standing-stones-of-the-alaw	6901	35	0	0	7	371	11	1	56	38
+cy/lleoedd/standing-stones-of-tregaron-and-the-ceredigion-uplands	8916	34	0	0	7	576	10	1	54	81
 cy/lleoedd/stdavids	10279	66	0	0	7	492	41	1	56	63
 cy/lleoedd/stfagans	7036	54	0	0	4	277	31	1	25	40
 cy/lleoedd/stilltud-church	6395	36	0	0	7	354	9	1	51	37
@@ -2412,7 +2415,7 @@ cy/mabinogion/pwyll	3686	29	1	0	8	33	12	1	7	2
 cy/mabinogion/rhonabwy	5417	25	1	0	6	205	11	1	34	19
 cy/mabinogion/taliesin	5541	25	1	0	7	148	13	1	19	17
 cy/oesoedd/ancient	8727	42	0	0	6	284	95	1	28	36
-cy/oesoedd/britons	6761	66	0	0	7	19	148	1	1	3
+cy/oesoedd/britons	6836	66	0	0	7	19	151	1	1	3
 cy/oesoedd/glyndwr	16895	104	0	0	9	565	112	1	46	79
 cy/oesoedd/industrial	14864	220	0	0	6	132	259	1	13	17
 cy/oesoedd/kings	5512	85	0	0	7	0	108	1	0	0
@@ -3911,7 +3914,7 @@ cy/testunau/yr-afallennau	7417	22	0	176	3	266	10	1	22	39
 cy/testunau/yr-oianau	6996	22	0	428	3	126	10	1	14	16
 cy/testunau/yspeil-taliesin	3351	16	0	96	2	76	10	1	12	6
 cy/testunau/ystorie	4813	21	0	0	1	201	9	1	40	14
-cy/trefi/aberaeron	4723	26	0	0	4	250	10	1	49	19
+cy/trefi/aberaeron	4752	26	0	0	4	250	11	1	49	19
 cy/trefi/abercarn	4058	33	0	0	4	141	18	1	28	11
 cy/trefi/abercynon	5193	26	0	0	4	243	16	1	45	19
 cy/trefi/aberdare	7902	42	0	0	4	391	17	1	44	46
@@ -3980,7 +3983,7 @@ cy/trefi/cwmgwili	6524	33	0	0	4	337	23	1	36	46
 cy/trefi/deganwy	6103	45	0	0	4	202	21	1	29	22
 cy/trefi/denbigh	7337	36	0	0	4	319	24	1	51	32
 cy/trefi/dinas-powys	5584	25	0	0	4	230	17	1	34	23
-cy/trefi/dolgellau	5245	35	0	0	4	199	13	1	32	18
+cy/trefi/dolgellau	5273	35	0	0	4	199	14	1	32	18
 cy/trefi/dolwyddelan	6912	27	0	0	4	422	18	1	55	49
 cy/trefi/dowlais	7724	42	0	0	4	252	20	1	32	29
 cy/trefi/dyffryn-ardudwy	7505	27	0	0	4	371	18	1	55	36
@@ -4075,7 +4078,7 @@ cy/trefi/neath	7456	41	0	0	4	336	22	1	39	41
 cy/trefi/nefyn	7945	27	0	0	4	400	16	1	55	43
 cy/trefi/nelson	6032	32	0	0	4	290	19	1	50	25
 cy/trefi/nevern	6102	37	0	0	4	272	16	1	36	31
-cy/trefi/new-quay	5527	26	0	0	4	312	14	1	44	34
+cy/trefi/new-quay	5538	26	0	0	4	312	15	1	44	34
 cy/trefi/newborough	7546	28	0	0	4	428	14	1	53	51
 cy/trefi/newcastle-emlyn	6289	31	0	0	4	312	20	1	43	32
 cy/trefi/newport	6343	39	0	0	4	299	27	1	44	31
@@ -4189,7 +4192,7 @@ en/3d/pentre-ifan	304	1	0	0	0	0	2	1	0	0
 en/3d/strata-florida	321	1	0	0	0	0	2	1	0	0
 en/3d/sycharth	370	1	0	0	0	0	2	1	0	0
 en/ages/ancient	8901	42	0	0	6	292	95	1	29	37
-en/ages/britons	7197	66	0	0	7	19	148	1	1	3
+en/ages/britons	7278	66	0	0	7	19	151	1	1	3
 en/ages/glyndwr	18151	104	0	0	9	574	112	1	47	80
 en/ages/industrial	15093	220	0	0	6	132	259	1	13	17
 en/ages/kings	5791	85	0	0	7	0	108	1	0	0
@@ -7268,6 +7271,8 @@ en/places/llanymddyfri	9908	41	2	0	9	554	9	1	74	65
 en/places/llanymynech-hill	5843	32	0	0	7	308	10	1	58	26
 en/places/llanystumdwy	5396	31	0	0	7	267	10	1	28	37
 en/places/llawhaden-castle	5450	34	0	0	10	283	10	1	57	20
+en/places/llech-gron-and-the-standing-stones-of-the-ceredigion-coast	9447	34	0	0	7	470	10	1	42	67
+en/places/llech-idris-and-the-standing-stones-of-meirionnydd	8202	34	0	0	7	447	10	1	35	68
 en/places/llech-y-drybedd-nevern	8576	36	0	0	6	387	9	1	69	36
 en/places/llechwedd	4146	29	0	0	6	217	10	1	23	29
 en/places/lligwy-burial-chamber	4298	22	0	0	6	227	9	1	37	20
@@ -7426,6 +7431,7 @@ en/places/standing-stones-of-myddfai-dyffryn-cennen-and-caeo	7996	31	0	0	7	453	1
 en/places/standing-stones-of-mynachlog-ddu	8921	34	0	0	7	539	9	1	52	76
 en/places/standing-stones-of-st-clears-laugharne-and-llangynog	8623	35	0	0	7	579	10	1	44	92
 en/places/standing-stones-of-the-alaw	7037	35	0	0	7	371	11	1	56	38
+en/places/standing-stones-of-tregaron-and-the-ceredigion-uplands	9156	34	0	0	7	576	10	1	54	81
 en/places/stdavids	10841	66	0	0	7	492	41	1	56	63
 en/places/stfagans	7334	54	0	0	4	277	31	1	25	40
 en/places/stilltud-church	6837	36	0	0	7	354	9	1	51	37
@@ -8068,7 +8074,7 @@ en/topics/science	9943	33	0	0	12	376	32	1	36	48
 en/topics/sport	7825	31	0	0	3	228	30	1	30	24
 en/topics/war	6835	31	0	0	9	123	24	1	11	16
 en/topics/women	4582	23	0	0	6	130	43	1	13	16
-en/towns/aberaeron	5243	26	0	0	4	250	10	1	49	19
+en/towns/aberaeron	5273	26	0	0	4	250	11	1	49	19
 en/towns/abercarn	4264	33	0	0	4	141	18	1	28	11
 en/towns/abercynon	5464	26	0	0	4	243	16	1	45	19
 en/towns/aberdare	8246	42	0	0	4	391	17	1	44	46
@@ -8137,7 +8143,7 @@ en/towns/cwmgwili	6785	33	0	0	4	337	23	1	36	46
 en/towns/deganwy	6626	45	0	0	4	202	21	1	29	22
 en/towns/denbigh	7747	36	0	0	4	319	24	1	51	32
 en/towns/dinas-powys	6208	25	0	0	4	230	17	1	34	23
-en/towns/dolgellau	5734	35	0	0	4	199	13	1	32	18
+en/towns/dolgellau	5766	35	0	0	4	199	14	1	32	18
 en/towns/dolwyddelan	7457	27	0	0	4	422	18	1	55	49
 en/towns/dowlais	7910	42	0	0	4	252	20	1	32	29
 en/towns/dyffryn-ardudwy	8165	27	0	0	4	371	18	1	55	36
@@ -8231,7 +8237,7 @@ en/towns/neath	7863	41	0	0	4	336	22	1	39	41
 en/towns/nefyn	8277	27	0	0	4	400	16	1	55	43
 en/towns/nelson	6639	32	0	0	4	290	19	1	50	25
 en/towns/nevern	6387	37	0	0	4	272	16	1	36	31
-en/towns/new-quay	5857	26	0	0	4	312	14	1	44	34
+en/towns/new-quay	5874	26	0	0	4	312	15	1	44	34
 en/towns/newborough	8050	28	0	0	4	428	14	1	53	51
 en/towns/newcastle-emlyn	7062	31	0	0	4	312	20	1	43	32
 en/towns/newport	6866	39	0	0	4	299	27	1	44	31
