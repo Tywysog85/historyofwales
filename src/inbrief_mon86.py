@@ -1,0 +1,10 @@
+"""In Brief for the monuments page, batch 38, part 86 (24 Dec 2026): the Fish Stone and the standing stones of
+Crickhowell (text in place_long_monuments_86.py; every fact here is from that page and its Cadw, Lewis, Hamper,
+White, Lloyd, Woolhope and Evans sources)."""
+
+BRIEF = {
+    "place-fish-stone-and-the-standing-stones-of-crickhowell.html": dict(
+        en="Six scheduled standing stones in the Usk valley round Crickhowell: the Fish Stone at Penmyarth (BR133), Llwyn-y-Fedwen (BR112) and a stone north of Tretower (BR273) in Cwmdu, Great Oak Road in Crickhowell (BR301), and Cwrt y Gollen (BR113) and Golden Grove (BR171) in the Vale of Grwyney. Cadw dates them all probably to the Bronze Age, c. 2300–800 BC. The Fish Stone, 4.5 metres high close to the north bank of the Usk, is named for its shape, ‘which resembles an upright fish’; Llwyn-y-Fedwen, 4.2 metres of erratic limestone, is ‘amongst the tallest standing stones in Wales’. Theophilus Jones read the 4-metre stone of Cwrt y Gollen, the Court of the Hazel, as a boundary mark between Gwent and Brecknock.",
+        cy="Chwe maen hir cofrestredig yn nyffryn Wysg o gwmpas Crucywel: y Fish Stone ym Mhenmyarth (BR133), Llwyn-y-fedwen (BR112) a maen i’r gogledd o Dretŵr (BR273) yng Nghwm-du, Great Oak Road yng Nghrucywel (BR301), a Chwrt y Gollen (BR113) a Golden Grove (BR171) yn Nyffryn Grwyne. Mae Cadw yn eu dyddio i gyd i’r Oes Efydd yn ôl pob tebyg, tua 2300–800 CC. Mae’r Fish Stone (y maen pysgodyn), 4.5 metr o uchder yn agos at lan ogleddol Wysg, wedi’i enwi o’i siâp, sy’n debyg i bysgodyn ar ei sefyll; mae Llwyn-y-fedwen, 4.2 metr o galchfaen dieithr, ymhlith y meini hirion talaf yng Nghymru. Darllenodd Theophilus Jones faen 4 metr Cwrt y Gollen, Llys y Gollen, fel nod ffin rhwng Gwent a Brycheiniog.",
+        about=dict(jobTitle=None, events=[], alternateName=["Fish Stone", "Penmyarth Standing Stone", "Llwyn-y-Fedwen Standing Stone", "Cwrt-y-Gollen Standing Stone", "Great Oak Road standing stone", "Standing Stone N of Golden Grove", "Standing Stone North of Tretower"], homeLocation=["Crickhowell", "Cwmdu", "Tretower", "Vale of Grwyney", "Brecknockshire"])),
+}
