@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-24", "Seventeen more early saints placed on their pages", "Dau sant ar bymtheg arall ar eu tudalennau",
+     "Seventeen more early saints of Wales are now told on their family and area pages: among them Belyau of Llanfilo on the Saints of Brycheiniog, Tydiwg of Dixton on the Saints of Cardiff and Gwent, Cwyan of Llanguian on the Saints of Gower, Euddog of Llaneuddog on the Saints of Anglesey, Bishop Cynog on the Padarn page, Buan of Bodfuan on the Llywarch Hen page and Gwainerth of St Weonard’s on the Dyfrig page.",
+     "Mae dau sant ar bymtheg arall o seintiau cynnar Cymru bellach ar dudalennau eu teuluoedd a’u hardaloedd: yn eu plith Belyau Llanfilo ar dudalen Saint Brycheiniog, Tydiwg Llandydiwg ar dudalen Saint Caerdydd a Gwent, Cwyan Llanguian ar dudalen Saint Gŵyr, Euddog Llaneuddog ar dudalen Saint Môn, yr Esgob Cynog ar dudalen Padarn, Buan Bodfuan ar dudalen Llywarch Hen a Gwainerth St Weonard’s ar dudalen Dyfrig.",
+     "person-saints-of-brycheiniog.html"),
     ("2026-12-24", "Rhos y Beddau, Kerry Hill and the Circles of Clwyd", "Rhos y Beddau, Bryniau Ceri a Chylchoedd Clwyd",
      "More Monuments of Wales: the circle and stone avenue of Rhos y Beddau above Llangynog, with the cairn above Lake Vyrnwy; the long cairn of Cwmbiga under Pumlumon, the Kerry Hill circle and the Neolithic cursus by Welshpool; and the stone circles of Clocaenog, the Eglwyseg rocks and Cynwyd.",
      "Rhagor o Henebion Cymru: cylch a rhodfa feini Rhos y Beddau uwchben Llangynog, gyda’r garnedd uwchben Llyn Efyrnwy; carnedd hir Cwmbiga dan Bumlumon, cylch Bryniau Ceri a’r cwrsws Neolithig ger y Trallwng; a chylchoedd cerrig Clocaenog, creigiau Eglwyseg a Chynwyd.",
@@ -5034,6 +5038,7 @@ if WAITING:
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "2026-12-24|person-saints-of-brycheiniog.html": ['people/saints-of-brycheiniog', 'people/saints-of-cardiff-and-gwent', 'people/saints-of-gower-and-glamorgan', 'people/saints-of-anglesey', 'people/saints-of-north-pembrokeshire', 'people/padarn', 'people/llywarch-hen', 'people/dyfrig', 'people/deiniol', 'people/celynin'],
     "2026-12-23|text-llygad-gwr-deirawdl.html": ['texts/elidir-dadolwch-llywelyn', 'texts/elidir-awdl-dduwiol', 'texts/elidir-jerusalem', 'texts/elidir-holy-week', 'texts/llygad-gwr-llywelyn-maelor', 'texts/llygad-gwr-gruffudd-maelor', 'texts/llygad-gwr-deirawdl', 'texts/llywelyn-fardd-brawd', 'texts/llywelyn-fardd-owain-fychan'],
     "2026-12-23|text-elidir-ednyfed-fychan.html": ['texts/seisyll-marwnad-owain', 'texts/seisyll-arglwydd-rhys', 'texts/llywelyn-fardd-llywelyn', 'texts/llywelyn-fardd-owain-gwenwynwyn', 'texts/elidir-hywel-ab-arthen', 'texts/elidir-gogonawl-arglwydd', 'texts/elidir-rhodri-ab-owain', 'texts/elidir-ednyfed-fychan', 'texts/elidir-mawr-o-wr'],
     "2026-12-23|text-einion-wan-dadolwch-dafydd.html": ['texts/einion-wan-llywelyn', 'texts/einion-gwalchmai-adef-nef', 'texts/einion-wan-gruffudd', 'texts/einion-wan-dadolwch-dafydd', 'texts/einion-wan-marwnad-madog', 'texts/meilir-moliant-i-dduw', 'texts/meilir-oedaf-oed', 'texts/meilir-awdl-weddi', 'texts/einion-gwalchmai-peryf-nef'],
