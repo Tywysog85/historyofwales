@@ -1488,7 +1488,7 @@ cy/lleoedd/eliseg	7918	36	1	0	7	392	15	1	38	57
 cy/lleoedd/enlli	9311	48	0	0	7	443	21	1	61	48
 cy/lleoedd/epynt	7911	52	0	0	7	356	21	1	49	39
 cy/lleoedd/erddig	3446	28	0	0	4	219	8	1	22	31
-cy/lleoedd/erddig-castle	3442	22	0	0	10	193	10	1	39	15
+cy/lleoedd/erddig-castle	6581	27	0	0	10	351	12	1	60	33
 cy/lleoedd/ewenny-priory	6563	33	0	0	10	317	9	1	48	32
 cy/lleoedd/ewloe	7557	38	0	0	10	460	8	1	61	54
 cy/lleoedd/farming-colleges-of-wales	6219	29	1	0	7	251	8	1	35	28
@@ -1740,6 +1740,9 @@ cy/lleoedd/stdavids	10279	66	0	0	7	492	41	1	56	63
 cy/lleoedd/stfagans	7036	54	0	0	4	277	31	1	25	40
 cy/lleoedd/stilltud-church	6395	36	0	0	7	354	9	1	51	37
 cy/lleoedd/stnons	4142	29	0	0	7	224	9	1	28	27
+cy/lleoedd/stone-circles-of-llanbrynmair-and-llyn-y-tarw	7871	31	0	0	7	375	12	1	35	55
+cy/lleoedd/stone-circles-of-radnor-and-builth	8264	35	0	0	7	460	12	1	44	64
+cy/lleoedd/stone-circles-of-the-ceredigion-hills	7670	33	0	0	7	361	12	1	37	48
 cy/lleoedd/stones-and-crosses-of-crymych-and-boncath	8015	36	0	0	7	392	11	1	54	45
 cy/lleoedd/stones-and-crosses-of-dinas	9857	34	0	0	7	569	11	1	48	87
 cy/lleoedd/stones-of-cynwyl-elfed-and-llangeler	8028	33	0	0	6	416	10	1	45	57
@@ -1868,7 +1871,7 @@ cy/llyfrau/drych	2938	22	0	0	8	101	7	1	15	10
 cy/llyfrau/gwyn-hergest	3052	19	0	0	1	89	8	1	14	8
 cy/llyfrau/hendregadredd	7039	24	0	0	8	322	14	1	43	34
 cy/llyfrau/historia	3297	20	0	0	8	84	11	1	14	7
-cy/llyfrau/jesus-20	4620	19	0	0	2	133	10	1	16	16
+cy/llyfrau/jesus-20	7825	22	0	0	2	274	12	1	31	36
 cy/llyfrau/juvencus	5252	23	0	0	8	217	6	1	36	21
 cy/llyfrau/laws	3109	20	0	0	8	100	8	1	13	11
 cy/llyfrau/lewys-glyn-cothi	2924	22	0	0	4	106	8	1	15	12
@@ -2389,7 +2392,7 @@ cy/mabinogion/pwyll	3686	29	1	0	8	33	12	1	7	2
 cy/mabinogion/rhonabwy	5417	25	1	0	6	205	11	1	34	19
 cy/mabinogion/taliesin	5541	25	1	0	7	148	13	1	19	17
 cy/oesoedd/ancient	8662	42	0	0	6	284	92	1	28	36
-cy/oesoedd/britons	6301	66	0	0	7	19	130	1	1	3
+cy/oesoedd/britons	6378	66	0	0	7	19	133	1	1	3
 cy/oesoedd/glyndwr	16895	104	0	0	9	565	112	1	46	79
 cy/oesoedd/industrial	14864	220	0	0	6	132	259	1	13	17
 cy/oesoedd/kings	5512	85	0	0	7	0	108	1	0	0
@@ -3999,6 +4002,7 @@ cy/trefi/llandybie	5265	28	0	0	4	289	19	1	45	29
 cy/trefi/llandysul	6163	27	0	0	4	246	17	1	42	21
 cy/trefi/llanelli	5610	32	0	0	4	240	18	1	33	26
 cy/trefi/llanfaches	5639	29	0	0	4	215	20	1	34	20
+cy/trefi/llanfaches	6001	31	0	0	4	310	19	1	48	32
 cy/trefi/llanfair-caereinion	6653	35	0	0	4	273	13	1	37	29
 cy/trefi/llanfairfechan	6415	28	0	0	4	329	17	1	33	45
 cy/trefi/llanfairpwllgwyngyll	5908	26	0	0	4	268	15	1	45	23
@@ -4011,7 +4015,7 @@ cy/trefi/llangeitho	6246	27	0	0	4	350	19	1	44	42
 cy/trefi/llangernyw	5309	27	0	0	4	210	17	1	37	17
 cy/trefi/llangollen	7544	32	0	0	4	411	17	1	47	52
 cy/trefi/llangrannog	5935	29	0	0	4	315	18	1	42	36
-cy/trefi/llanidloes	5474	30	0	0	4	253	15	1	39	24
+cy/trefi/llanidloes	5503	30	0	0	4	253	16	1	39	24
 cy/trefi/llanover	5370	36	0	0	4	244	15	1	40	23
 cy/trefi/llanrhaeadr-ym-mochnant	6459	39	0	0	4	356	17	1	45	42
 cy/trefi/llanrwst	6254	37	0	0	4	270	16	1	42	25
@@ -4164,7 +4168,7 @@ en/3d/pentre-ifan	304	1	0	0	0	0	2	1	0	0
 en/3d/strata-florida	321	1	0	0	0	0	2	1	0	0
 en/3d/sycharth	370	1	0	0	0	0	2	1	0	0
 en/ages/ancient	8824	42	0	0	6	292	92	1	29	37
-en/ages/britons	6693	66	0	0	7	19	130	1	1	3
+en/ages/britons	6779	66	0	0	7	19	133	1	1	3
 en/ages/glyndwr	18151	104	0	0	9	574	112	1	47	80
 en/ages/industrial	15093	220	0	0	6	132	259	1	13	17
 en/ages/kings	5791	85	0	0	7	0	108	1	0	0
@@ -4484,7 +4488,7 @@ en/books/drych	3259	22	0	0	8	101	7	1	15	10
 en/books/gwyn-hergest	3318	19	0	0	1	89	8	1	14	8
 en/books/hendregadredd	7568	24	0	0	8	322	14	1	43	34
 en/books/historia	3644	20	0	0	8	84	11	1	14	7
-en/books/jesus-20	5005	19	0	0	2	133	10	1	16	16
+en/books/jesus-20	8474	22	0	0	2	274	12	1	31	36
 en/books/juvencus	5483	23	0	0	8	217	6	1	36	21
 en/books/laws	3500	20	0	0	8	100	8	1	13	11
 en/books/lewys-glyn-cothi	3115	22	0	0	4	106	8	1	15	12
@@ -7135,7 +7139,7 @@ en/places/eliseg	8524	36	1	0	7	392	15	1	38	57
 en/places/enlli	9653	48	0	0	7	443	21	1	61	48
 en/places/epynt	8258	52	0	0	7	356	21	1	49	39
 en/places/erddig	3569	28	0	0	4	219	8	1	22	31
-en/places/erddig-castle	3620	22	0	0	10	193	10	1	39	15
+en/places/erddig-castle	7009	27	0	0	10	351	12	1	60	33
 en/places/ewenny-priory	7086	33	0	0	10	314	9	1	47	32
 en/places/ewloe	7877	38	0	0	10	460	8	1	61	54
 en/places/farming-colleges-of-wales	6633	29	1	0	7	251	8	1	35	28
@@ -7387,6 +7391,9 @@ en/places/stdavids	10841	66	0	0	7	492	41	1	56	63
 en/places/stfagans	7334	54	0	0	4	277	31	1	25	40
 en/places/stilltud-church	6837	36	0	0	7	354	9	1	51	37
 en/places/stnons	4369	29	0	0	7	224	9	1	28	27
+en/places/stone-circles-of-llanbrynmair-and-llyn-y-tarw	8175	31	0	0	7	375	12	1	35	55
+en/places/stone-circles-of-radnor-and-builth	8451	35	0	0	7	460	12	1	44	64
+en/places/stone-circles-of-the-ceredigion-hills	7991	33	0	0	7	361	12	1	37	48
 en/places/stones-and-crosses-of-crymych-and-boncath	8081	36	0	0	7	392	11	1	54	45
 en/places/stones-and-crosses-of-dinas	9926	34	0	0	7	569	11	1	48	87
 en/places/stones-of-cynwyl-elfed-and-llangeler	8091	33	0	0	6	416	10	1	45	57
@@ -8131,6 +8138,7 @@ en/towns/llandybie	6123	28	0	0	4	289	19	1	45	29
 en/towns/llandysul	6525	27	0	0	4	246	17	1	42	21
 en/towns/llanelli	5842	32	0	0	4	240	18	1	33	26
 en/towns/llanfaches	6145	29	0	0	4	215	20	1	34	20
+en/towns/llanfaches	6355	31	0	0	4	310	19	1	48	32
 en/towns/llanfair-caereinion	7153	35	0	0	4	273	13	1	37	29
 en/towns/llanfairfechan	6610	28	0	0	4	329	17	1	33	45
 en/towns/llanfairpwllgwyngyll	6243	26	0	0	4	268	15	1	45	23
@@ -8143,7 +8151,7 @@ en/towns/llangeitho	6790	27	0	0	4	350	19	1	44	42
 en/towns/llangernyw	5979	27	0	0	4	210	17	1	37	17
 en/towns/llangollen	7936	32	0	0	4	411	17	1	47	52
 en/towns/llangrannog	6378	29	0	0	4	315	18	1	42	36
-en/towns/llanidloes	5686	30	0	0	4	253	15	1	39	24
+en/towns/llanidloes	5718	30	0	0	4	253	16	1	39	24
 en/towns/llanover	5863	36	0	0	4	244	15	1	40	23
 en/towns/llanrhaeadr-ym-mochnant	6818	39	0	0	4	356	17	1	45	42
 en/towns/llanrwst	6729	37	0	0	4	270	16	1	42	25

@@ -24,13 +24,4 @@ FIGS.update({
     "llanfyllin-y-dolydd": fig("llanfyllin", "6259148", "John H Darch", 640, 480,
                                "The Master’s House of Y Dolydd, the Llanfyllin Union Workhouse of 1838, seen from the boys’ courtyard",
                                "Tŷ’r Meistr yn Y Dolydd, Tloty Undeb Llanfyllin o 1838, o iard y bechgyn"),
-    "llanfaches-st-dubritius": fig("llanfaches", "118612", "Colin Bates", 640, 481,
-                                   "St Dubritius Church, Llanfaches, with its low saddleback-roofed tower behind the churchyard wall",
-                                   "Eglwys Sant Dyfrig, Llanfaches, a’i thŵr isel â tho cyfrwy y tu ôl i fur y fynwent"),
-    "llanfaches-tabernacle": fig("llanfaches", "3360389", "Jaggery", 640, 480,
-                                 "The Tabernacle chapel and chapelyard, Llanfaches, with the Wroth Memorial Hall of 1924 at its west end",
-                                 "Capel y Tabernacl a’i fynwent, Llanfaches, a Neuadd Goffa Wroth o 1924 ar ei ben gorllewinol"),
-    "llanfaches-turnpike": fig("llanfaches", "3782406", "Jaggery", 640, 432,
-                               "The old turnpike cottage at the junction of Pike Road, near Llanfaches, with its pointed Gothic windows and doorway",
-                               "Yr hen dollty ar gyffordd Pike Road, ger Llanfaches, a’i ffenestri a’i ddrws Gothig pigfain"),
 })
