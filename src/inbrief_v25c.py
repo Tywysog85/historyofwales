@@ -1,0 +1,21 @@
+# -*- coding: utf-8 -*-
+"""In Brief boxes for three pages grown to ten minutes on 24 December 2026 (batch v25c): David Thomas the
+ironmaster, Saint Deiniol the Younger (Deiniolen) and Dewi Wyn o Eifion. Every fact agrees with src/woven_v25c.py."""
+
+BRIEF = {
+    "person-david-thomas-iron.html": dict(
+        en="David Thomas was born on 3 November 1794 at Ty-llwyd farm, Cadoxton, near Neath. He learned his trade at the Neath Abbey ironworks from 1812, and from 1817 ran the furnaces at Ynyscedwyn in the Swansea valley, where in 1837, with George Crane, he made iron with anthracite and the hot blast. In 1839 he sailed for Pennsylvania, and on 4 July 1840 cast the first iron from the first lasting anthracite furnace in the United States, at Catasauqua. Remembered as Father Thomas, he died there on 20 June 1882.",
+        cy="Ganed David Thomas ar 3 Tachwedd 1794 ar fferm Ty-llwyd, Llangatwg, ger Castell-nedd. Dysgodd ei grefft yng ngwaith haearn Abaty Nedd o 1812, ac o 1817 bu’n gofalu am ffwrneisi Ynyscedwyn yng Nghwm Tawe, lle gwnaeth haearn â glo carreg a’r chwyth poeth gyda George Crane yn 1837. Yn 1839 hwyliodd i Bennsylvania, ac ar 4 Gorffennaf 1840 bwriodd yr haearn cyntaf o’r ffwrnais glo carreg barhaol gyntaf yn yr Unol Daleithiau, yn Catasauqua. Fe’i cofir fel Tad Thomas, a bu farw yno ar 20 Mehefin 1882.",
+        about=dict(jobTitle="Ironmaster", events=[("Joins the Neath Abbey ironworks", "1812", "Neath Abbey"), ("Hot-blast anthracite iron at Ynyscedwyn", "1837-02-05", "Ystradgynlais"), ("First iron from the Crane furnace", "1840-07-04", "Catasauqua")],
+                   alternateName=["Father Thomas", "Dai Tyllwyd"], homeLocation=["Cadoxton-juxta-Neath", "Catasauqua"])),
+    "person-deiniol-the-younger.html": dict(
+        en="Saint Deiniol the Younger, also called Deiniolfab and Deiniolen, was the son of Saint Deiniol, first bishop of Bangor, and grandson of Dunawd, abbot of Bangor Is-coed. Brought up in the great monastery on the Dee, he went to Gwynedd after its destruction and ruled the college of Bangor in the time of Cadwaladr Fendigaid. He founded the churches of Llanddaniel Fab in Anglesey and Llanddeiniolen in Arfon, each with its holy well, and his feast is 22 November.",
+        cy="Roedd Deiniol Fab, a elwir hefyd yn Ddeiniolen, yn fab i Ddeiniol Sant, esgob cyntaf Bangor, ac yn ŵyr i Ddunawd, abad Bangor Is-coed. Fe’i magwyd yn y fynachlog fawr ar Ddyfrdwy, ac wedi ei dinistrio aeth i Wynedd a llywio côr Bangor yn amser Cadwaladr Fendigaid. Sefydlodd eglwysi Llanddaniel Fab ym Môn a Llanddeiniolen yn Arfon, pob un â’i ffynnon sanctaidd, a’i ŵyl yw 22 Tachwedd.",
+        about=dict(jobTitle="Abbot of Bangor", events=[],
+                   alternateName=["Deiniolfab", "Deiniolen", "Deiniol Fab"], homeLocation=["Bangor", "Llanddaniel Fab", "Llanddeiniolen"])),
+    "person-dewi-wyn-o-eifion.html": dict(
+        en="David Owen, Dewi Wyn o Eifion, was a farmer-poet of Eifionydd, born at Gaerwen, Llanystumdwy, in June 1784 and taught the poet’s craft by his neighbour Robert ap Gwilym Ddu. He won the Gwyneddigion medal at twenty-one and the Tremadog prize in 1811. His awdl ‘Elusengarwch’ at Denbigh in 1819 lost the prize, though most poets of Wales held it should have won, and his englynion on the Menai Bridge (1832) became a pattern for the century. He died on 17 January 1841 and lies at Llangybi.",
+        cy="Roedd David Owen, Dewi Wyn o Eifion, yn fardd-amaethwr o Eifionydd, a aned yn y Gaerwen, Llanystumdwy, ym Mehefin 1784 ac a ddysgodd grefft y bardd gan ei gymydog Robert ap Gwilym Ddu. Enillodd fedal y Gwyneddigion yn un ar hugain oed a gwobr Tremadog yn 1811. Collodd ei awdl ‘Elusengarwch’ y wobr yn Ninbych yn 1819, er mai barn y rhan fwyaf o feirdd Cymru oedd mai hi a ddylai ennill, a bu ei englynion i Bont y Borth (1832) yn batrwm i’r ganrif. Bu farw ar 17 Ionawr 1841 ac mae’n gorwedd yn Llangybi.",
+        about=dict(jobTitle="Farmer and poet", events=[("Prize at the Tremadog eisteddfod", "1811", "Tremadog"), ("‘Elusengarwch’ at the Denbigh eisteddfod", "1819", "Denbigh"), ("Englynion on the Menai Suspension Bridge", "1832", "Menai Bridge")],
+                   alternateName=["Dewi Wyn o Eifion", "David Owen"], homeLocation=["Llanystumdwy"])),
+}

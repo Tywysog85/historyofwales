@@ -1,0 +1,25 @@
+# -*- coding: utf-8 -*-
+"""In Brief boxes for three pages grown to ten minutes on 24 December 2026 (batch v25f): Duffy, Dunod Fawr and
+Saint Dunwyd. Every fact agrees with the woven text in src/woven_v25f.py."""
+
+BRIEF = {
+    "person-duffy.html": dict(
+        en="Duffy, Aimée Ann Duffy, was born in Bangor and grew up in Nefyn on Llŷn, an old centre of the princes of Gwynedd famous for its herring and its 150 beach-built ships. She came second on the Cymraeg talent show Wawffactor in 2003 and signed with A&M Records in 2004. Her album Rockferry, released in March 2008, was Britain’s best-selling album of 2008, with 1.685 million copies, and Mercy went to number one. In February 2009 she won a Grammy and three Brit Awards, the first woman to win three Brits in one night. After a long break she sang again at Hoxton Hall, London, on 5 July 2026.",
+        cy="Ganed Duffy, Aimée Ann Duffy, ym Mangor a chafodd ei magu yn Nefyn yn Llŷn, hen ganolfan tywysogion Gwynedd a oedd yn enwog am ei phenwaig a’r 150 o longau a godwyd ar ei thraeth. Daeth yn ail ar y sioe dalent Gymraeg Wawffactor yn 2003 ac arwyddodd gydag A&M Records yn 2004. Ei halbwm Rockferry, a ddaeth allan ym Mawrth 2008, oedd yr albwm a werthodd orau ym Mhrydain yn 2008, gydag 1.685 miliwn o gopïau, ac aeth Mercy i rif un. Yn Chwefror 2009 enillodd Grammy a thair Gwobr Brit, y fenyw gyntaf i ennill tair Brit mewn un noson. Wedi egwyl hir canodd eto yn Hoxton Hall, Llundain, ar 5 Gorffennaf 2026.",
+        about=dict(jobTitle="Singer", events=[("Second on Wawffactor", "2003", "Wales"),
+                                             ("Rockferry released", "2008-03", "London"),
+                                             ("Three Brit Awards", "2009-02-18", "London"),
+                                             ("Concert at Hoxton Hall", "2026-07-05", "London")],
+                   alternateName=["Aimée Ann Duffy", "Aimée Duffy"], homeLocation=["Nefyn"])),
+    "person-dunod-fawr.html": dict(
+        en="Dunod Fawr, Dunod son of Pabo Post Prydain, was a king of the Britons of the North of the line of Coel Hen, whose people were remembered in the Pennines at Dunutinga. The Triads name him one of the Three Pillars of Battle of the Island of Britain, with Gwallog son of Lleënog and Cynfelyn Drwsgl, and one of the seven who rode the horse Corfan at Arfderydd, a battle the Welsh Annals set in 573. His son was Saint Deiniol, founder and first bishop of Bangor, and the Lives of the British Saints make Dunod the founder and first abbot of Bangor Is-coed. The Welsh Annals record his death in 595.",
+        cy="Roedd Dunod Fawr, Dunod fab Pabo Post Prydain, yn frenin ar Frythoniaid y Gogledd o linach Coel Hen, a chofid ei bobl yn y Pennines yn Dunutinga. Mae’r Trioedd yn ei enwi’n un o Dri Phost Cad Ynys Prydain, gyda Gwallog fab Lleënog a Chynfelyn Drwsgl, ac yn un o’r saith a farchogodd y march Corfan yn Arfderydd, brwydr a osodir gan Flwyddnodau Cymru yn 573. Ei fab oedd Sant Deiniol, sylfaenydd ac esgob cyntaf Bangor, ac mae The Lives of the British Saints yn gwneud Dunod yn sylfaenydd ac abad cyntaf Bangor Is-coed. Mae Blwyddnodau Cymru’n cofnodi ei farw yn 595.",
+        about=dict(jobTitle="King of the Britons of the North", events=[("Battle of Arfderydd", "573", None),
+                                                                          ("Death of King Dunod", "595", None)],
+                   alternateName=["Dunod son of Pabo", "Dunod ap Pabo", "Dunod Fwr", "Saint Dunawd"], homeLocation=["Dunutinga", "Bangor Is-coed"])),
+    "person-dunwyd.html": dict(
+        en="Saint Dunwyd is the saint of two churches in the Vale of Glamorgan, both called Llanddunwyd: St Donat’s on the coast near Llanilltud Fawr and Welsh St Donats near Cowbridge. A tradition of Welsh St Donats makes him a companion of Saint Cadog and Saint Tathan, who helped him build his church and then founded Pendoylan with him where their oxen stopped. The Iolo Manuscripts give St Donat’s to Catwardd of Illtud’s college and call it Llanwerydd. The coast church began in the twelfth century, the Welsh St Donats church is first mentioned in 1173, and Browne Willis gives 7 August as his feast.",
+        cy="Dunwyd Sant yw sant dwy eglwys ym Mro Morgannwg, y ddwy’n dwyn yr enw Llanddunwyd: San Dunwyd ar yr arfordir ger Llanilltud Fawr a Llanddunwyd ger y Bont-faen. Mae traddodiad Llanddunwyd ger y Bont-faen yn ei wneud yn gydymaith i Gadog Sant a Thathan Sant, a’i helpodd i godi ei eglwys ac yna sefydlu Pendeulwyn gydag ef lle safodd eu hychen. Mae Llawysgrifau Iolo yn rhoi San Dunwyd i Gatwardd o gôr Illtud ac yn ei galw’n Llanwerydd. Dechreuodd eglwys yr arfordir yn y ddeuddegfed ganrif, sonnir gyntaf am eglwys Llanddunwyd ger y Bont-faen yn 1173, ac mae Browne Willis yn rhoi 7 Awst yn ŵyl iddo.",
+        about=dict(jobTitle="Saint", events=[("Welsh St Donats church first mentioned", "1173", "Welsh St Donats")],
+                   alternateName=["Dunwyd", "Dynwyd", "Saint Donat"], homeLocation=["St Donat’s", "Welsh St Donats"])),
+}
