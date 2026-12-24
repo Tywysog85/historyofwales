@@ -138,21 +138,21 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 - [x] Ty-Isaf Long Barrow (Talgarth; Chambered long barrow; SAM BR006; 51.95398,-3.19182) [A]
 
 ### Swansea
-- [ ] Cefn Bryn Burial Chamber (Ilston; Chambered Long Cairn; SAM GM167; 51.57811,-4.15514) [A]
+- [x] Cefn Bryn Burial Chamber (Ilston; Chambered Long Cairn; SAM GM167; 51.57811,-4.15514) [A]
 - [x] Parc le Breos Chambered Tomb (Ilston; Chambered Long Cairn; SAM GM122; 51.58833,-4.11275) [A] already: parclebreos
-- [ ] Penmaen Burrows Burial Chamber (Ilston; Chambered Tomb; SAM GM123; 51.57276,-4.12029) [A]
-- [ ] Sweyne's Howe chambered cairns (Llangennith, Llanmadoc and Cheriton; Chambered Tomb; SAM GM027; 51.58528,-4.28015) [A]
-- [ ] Two Burial Chambers on Graig Fawr (Pontardulais; Chambered Tomb; SAM GM513; 51.73727,-4.01647) [A]
+- [x] Penmaen Burrows Burial Chamber (Ilston; Chambered Tomb; SAM GM123; 51.57276,-4.12029) [A]
+- [x] Sweyne's Howe chambered cairns (Llangennith, Llanmadoc and Cheriton; Chambered Tomb; SAM GM027; 51.58528,-4.28015) [A]
+- [x] Two Burial Chambers on Graig Fawr (Pontardulais; Chambered Tomb; SAM GM513; 51.73727,-4.01647) [A]
 
 ### Vale of Glamorgan
-- [ ] Coed-y-Cwm Chambered Cairn (St. Nicholas and Bonvilston; Chambered Tomb; SAM GM116; 51.45564,-3.32400) [A]
+- [x] Coed-y-Cwm Chambered Cairn (St. Nicholas and Bonvilston; Chambered Tomb; SAM GM116; 51.45564,-3.32400) [A]
 
 ## Stone circles, henges and cursus (47)
 
 ### Carmarthenshire
-- [ ] Castell Garw (Cilymaenllwyd; Henge; SAM CM245; 51.90977,-4.69506) [A]
-- [ ] Ffynnon-Newydd Standing Stones (Llanegwad; Henge; SAM CM042; 51.86876,-4.18822) [A]
-- [ ] Meini Gwyr (Cilymaenllwyd; Henge; SAM CM051; 51.90685,-4.70311) [A]
+- [x] Castell Garw (Cilymaenllwyd; Henge; SAM CM245; 51.90977,-4.69506) [A]
+- [x] Ffynnon-Newydd Standing Stones (Llanegwad; Henge; SAM CM042; 51.86876,-4.18822) [A]
+- [x] Meini Gwyr (Cilymaenllwyd; Henge; SAM CM051; 51.90685,-4.70311) [A]
 - [x] Stone Circle 200m SW of Cerrig Cynant (Llanfair-ar-y-Bryn; Stone Circle; SAM CM225; 52.08260,-3.75093) [B] /en/places/monuments-of-llandovery-and-llangadog (shared page)
 - [ ] Stone Setting on Waun Llwyd (Llanddeusant; Stone Circle; SAM CM260; 51.90530,-3.73311) [A]
 
