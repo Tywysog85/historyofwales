@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-24", "Grey Hill, Eglwys Gwyddelod and the Stone Rows of Arthog", "Grey Hill, Eglwys Gwyddelod a Rhesi Cerrig Arthog",
+     "More Monuments of Wales: the stone circle and tall stones of Grey Hill above Wentwood, with the standing stones of Llangybi, Rogiet and the Druidstone; the little circle of Eglwys Gwyddelod above the old road from Pennal, with Croes Faen and Waen Fach; and the stone rows and standing stones along the old road through the hills above Arthog and Llynnau Cregennen.",
+     "Rhagor o Henebion Cymru: cylch cerrig a meini tal Grey Hill uwchben Coed Gwent, gyda meini hirion Llangybi, Rogiet a’r Druidstone; cylch bach Eglwys Gwyddelod uwchben yr hen ffordd o Bennal, gyda Chroes Faen a Waen Fach; a rhesi cerrig a meini hirion yr hen ffordd drwy’r bryniau uwchben Arthog a Llynnau Cregennan.",
+     "place-grey-hill-and-the-standing-stones-of-gwent.html"),
     ("2026-12-24", "Standing Stones of Cilycwm, Myddfai and Maen Cattwg", "Meini Hirion Cil-y-cwm, Myddfai a Maen Cattwg",
      "More Monuments of Wales: the standing stones of Cilycwm and the line of cairns and stones across Mynydd Mallaen; the stones of Mynydd Myddfai, Bryngwyn, Ffairfach and Nant Cilgwyn round the middle Tywi; and Maen Cattwg on Gelligaer common, with its forty or so cup marks, and the cup-marked stones of Glamorgan.",
      "Rhagor o Henebion Cymru: meini hirion Cil-y-cwm a’r llinell o garneddau a meini ar draws Mynydd Mallaen; meini Mynydd Myddfai, Bryngwyn, Ffair-fach a Nant Cilgwyn o gwmpas canol Tywi; a Maen Cattwg ar gomin Gelli-gaer, gyda’i ryw ddeugain nod cwpan, a meini cwpanog Morgannwg.",
