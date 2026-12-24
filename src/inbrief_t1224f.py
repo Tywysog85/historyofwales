@@ -1,0 +1,21 @@
+# -*- coding: utf-8 -*-
+"""In Brief boxes for three town pages grown to ten minutes on 24 December 2026 (batch t1224f): Llanbadarn Fawr,
+Rhuddlan and Abergavenny. Every fact agrees with the woven text in src/woven_t1224f.py."""
+
+BRIEF = {
+    "town-llanbadarn-fawr.html": dict(
+        en="Llanbadarn Fawr, ‘Padarn’s great church’, near Aberystwyth, grew round the church Padarn founded in the mid 500s, the seat of a bishop until about AD 720. Sulien the Wise, born here in 1011, and his sons made it a famous school: Rhygyfarch wrote his Life of St David about 1090, and a Llanbadarn cleric kept the chronicle now in Brut y Tywysogion. Dafydd ap Gwilym was born in the parish, William Morgan was its vicar, and its books came home to the National Library of Wales in 2026.",
+        cy="Tyfodd Llanbadarn Fawr, ‘llan fawr Padarn’, ger Aberystwyth, o gwmpas yr eglwys a sefydlodd Padarn yng nghanol y 500au, sedd esgob hyd tua 720 OC. Gwnaeth Sulien Ddoeth, a aned yma yn 1011, a’i feibion hi’n ysgol enwog: ysgrifennodd Rhygyfarch ei Fuchedd Dewi tua 1090, a chadwodd un o glerigwyr Llanbadarn y cronicl sydd bellach ym Mrut y Tywysogion. Ganed Dafydd ap Gwilym yn y plwyf, bu William Morgan yn ficer arno, a daeth ei lyfrau adref i Lyfrgell Genedlaethol Cymru yn 2026.",
+        about=dict(jobTitle=None, events=[("Birth of Sulien at Llanbadarn", "1011", "Llanbadarn Fawr"), ("Rhygyfarch writes the Life of St David", "1090", "Llanbadarn Fawr"), ("Town of Llanbadarn Gaerog made a free borough", "1277-12-28", "Aberystwyth"), ("Restoration of St Padarn’s Church by J. P. Seddon", "1868", "Llanbadarn Fawr")],
+                   alternateName=None, homeLocation=None)),
+    "town-rhuddlan.html": dict(
+        en="Rhuddlan, ‘the red bank’, on the river Clwyd, was the royal seat of Llywelyn ap Seisyll from 1015 and of his son Gruffudd ap Llywelyn until Harold’s attack at Christmastide 1063. Robert of Rhuddlan raised the castle mound of Twthill in 1073, Owain Gwynedd took the castle in 1167 and Llywelyn the Great in 1214. Edward I began his concentric castle in 1277, diverting the Clwyd for ships, and made the Statute of Rhuddlan here in 1284.",
+        cy="Rhuddlan, ‘y lan goch’, ar afon Clwyd, oedd llys brenhinol Llywelyn ap Seisyll o 1015 a’i fab Gruffudd ap Llywelyn hyd ymosodiad Harold adeg y Nadolig 1063. Cododd Robert o Ruddlan domen Twthill yn 1073, cipiodd Owain Gwynedd y castell yn 1167 a Llywelyn Fawr yn 1214. Dechreuodd Edward I ei gastell consentrig yn 1277, gan ddargyfeirio afon Clwyd i longau, a gwnaeth Statud Rhuddlan yma yn 1284.",
+        about=dict(jobTitle=None, events=[("Harold attacks Gruffudd ap Llywelyn’s court", "1063", "Rhuddlan"), ("Owain Gwynedd takes Rhuddlan castle", "1167", "Rhuddlan"), ("Edward I begins Rhuddlan Castle", "1277", "Rhuddlan"), ("Statute of Rhuddlan", "1284", "Rhuddlan")],
+                   alternateName=None, homeLocation=None)),
+    "town-abergavenny.html": dict(
+        en="Abergavenny, Y Fenni, grew from Gobannium, a Roman fort above the meeting of the Usk and the Gavenny, built by AD 60. Hamelin de Ballon built the castle and founded the priory before 1100; the men of Gwent stormed the castle in 1182, seven years after the massacre of 1175. St Mary’s Priory Church holds the Jesse figure and the tomb of Sir William ap Thomas and Gwladus. Saint David Lewis was born here in 1617, and the Cymreigyddion held ten eisteddfodau between 1834 and 1853.",
+        cy="Tyfodd y Fenni o Gobannium, caer Rufeinig uwchben cyfarfod Wysg a Gafenni, a godwyd erbyn 60 OC. Cododd Hamelin de Ballon y castell a sefydlu’r priordy cyn 1100; ymosododd gwŷr Gwent ar y castell yn 1182, saith mlynedd wedi cyflafan 1175. Yn Eglwys Priordy’r Santes Fair mae ffigur Jesse a beddrod Syr William ap Thomas a Gwladus. Ganed Sant David Lewis yma yn 1617, a chynhaliodd y Cymreigyddion ddeg eisteddfod rhwng 1834 a 1853.",
+        about=dict(jobTitle=None, events=[("Massacre at Abergavenny Castle", "1175", "Abergavenny"), ("Men of Gwent take Abergavenny Castle", "1182", "Abergavenny"), ("Birth of David Lewis", "1617", "Abergavenny"), ("Town Hall and Market Hall built", "1869", "Abergavenny")],
+                   alternateName=["Y Fenni", "Gobannium"], homeLocation=None)),
+}

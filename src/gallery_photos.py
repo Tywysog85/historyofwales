@@ -2,6 +2,9 @@
 # (Welsh captions: tools/gallery_cy.json; left out: tools/gallery_skip.json).
 # id -> (Commons file name, author, licence, licence link, what it shows EN, CY, width, height)
 GALLERY = {
+# Monuments of Wales, batch 37: pictures in the text (src/place_long_monuments_84.py, _85.py), 24 December 2026
+ 'mon-saith-maen-row': ('Saith Maen, WSW prehistoric stone row - geograph.org.uk - 6413698.jpg', 'Sandy Gerrard', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The small stones of the Saith Maen row on the moor above Llanafanfawr', 'Meini bach rhes Saith Maen ar y rhos uwchben Llanafan Fawr', 1000, 612),
+ 'mon-rhos-y-gelynnen-row': ('Rhos y Gelynnen prehistoric stone row - geograph.org.uk - 6413686.jpg', 'Sandy Gerrard', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The Rhos y Gelynnen stone row, near Rhayader', 'Rhes feini Rhos y Gelynnen, ger Rhaeadr Gwy', 1000, 588),
 # Monuments of Wales, batch 36: pictures in the text (src/place_long_monuments_81.py, _82.py), 24 December 2026
  'mon-bon-y-maen-stone': ('Bronze Age Standing Stone - geograph.org.uk - 7405661.jpg', 'Adrian Dust', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The Bon y Maen standing stone by the road at Bonymaen, Swansea', 'Maen hir Bôn-y-maen wrth y ffordd ym Môn-y-maen, Abertawe', 750, 1000),
  'mon-court-stone-row': ('Court 2 prehistoric stone row - geograph.org.uk - 6413543.jpg', 'Sandy Gerrard', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The fallen stones of the Court stone row on Gilwern Hill, Glascwm', 'Meini syrthiedig rhes feini Court ar fryn Gilwern, Glasgwm', 1000, 539),
