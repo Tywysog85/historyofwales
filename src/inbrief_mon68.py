@@ -1,0 +1,10 @@
+"""In Brief for the monuments page, batch 32, part 68 (24 Dec 2026): Carreg Bica and the standing stones of Neath and
+Margam (text in src/place_long_monuments_68.py; every fact here is from that page and its Cadw, Lewis, Evans and Gray
+sources)."""
+
+BRIEF = {
+    "place-carreg-bica-and-the-standing-stones-of-neath-and-margam.html": dict(
+        en="Four scheduled standing-stone monuments of the Neath and Margam country, each dated by Cadw probably to the Bronze Age, c. 2300–800 BC: Carreg Bica on Mynydd Drumau (GM382), Carreg Hir at Pen-rhiw-tyn, Briton Ferry (GM170), the pair of stones west of Cefncelfi in Cilybebyll (GM342), and the stone at Ty’n-y-Cellar, Margam (GM179). Carreg Bica, ‘the Pointed Stone’, is a slab of local sandstone 4.3 metres high, and a charter of 1203 named it as a mark on the boundary between Gower and Glamorgan. Carreg Hir, a boulder of Pennant sandstone 2.8 metres high, stands on a low mound. Thomas Gray wrote in 1909 that Ty’n-y-Cellar is Tyddyn-y-Seler, the homestead assigned to the cellarer of Margam Abbey.",
+        cy="Pedair heneb gofrestredig o feini hirion yng ngwlad Castell-nedd a Margam, pob un wedi’i dyddio gan Cadw i’r Oes Efydd yn ôl pob tebyg, tua 2300–800 CC: Carreg Bica ar Fynydd Drumau (GM382), Carreg Hir ym Mhen-rhiw-tyn, Llansawel (GM170), y pâr o feini i’r gorllewin o Gefncelfi yng Nghilybebyll (GM342), a’r maen yn Nhy’n-y-Cellar, Margam (GM179). Slab o dywodfaen lleol 4.3 metr o uchder yw Carreg Bica, y Maen Pigfain, ac enwodd siarter 1203 hi’n nod ar y ffin rhwng Gŵyr a Morgannwg. Saif Carreg Hir, clogfaen o dywodfaen Pennant 2.8 metr o uchder, ar dwmpath isel. Ysgrifennodd Thomas Gray yn 1909 mai Tyddyn-y-Seler yw Ty’n-y-Cellar, y tyddyn a neilltuwyd i seleriwr Abaty Margam.",
+        about=dict(jobTitle=None, events=[], alternateName=["Carreg Bica", "Maen Bredwan", "Maen Bradwen", "Hoat Stone", "Carreg Hir, Briton Ferry", "Cefncelfi Standing Stones", "Ty’n-y-Cellar Standing Stone"], homeLocation=["Mynydd Drumau", "Skewen", "Neath", "Briton Ferry", "Cilybebyll", "Margam", "Kenfig", "Glamorgan"])),
+}

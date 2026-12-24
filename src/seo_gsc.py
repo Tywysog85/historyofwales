@@ -4634,3 +4634,20 @@ DC24E = {"book-jesus-20.html": "Llyfr bach Cymraeg o tua 1400 â’r casgliad ca
          "town-prestatyn.html": "Prestatyn: baddondy Rhufeinig o tua 120 OC, Gruffudd ap Llywelyn, y castell a ddinistriodd Owain Gwynedd yn 1167, Llwybr Clawdd Offa a’r dref glan môr."}
 assert all(len(v) <= 65 for v in list(T24E.values()) + list(TC24E.values()))
 T.update(T24E); TC.update(TC24E); D.update(D24E); DC.update(DC24E)
+
+# 24 Dec 2026: night run v25 titles
+T24F = {"person-duffy.html": "Duffy: Nefyn Singer of Rockferry, Mercy and Three Brits, 2009",
+        "person-dic-aberdaron.html": "Dic Aberdaron: Self-Taught Master of Fifteen Languages, 1779–1843"}
+TC24F = {"person-duffy.html": "Duffy: Cantores Rockferry a Mercy o Nefyn, Tair Brit yn 2009",
+         "person-dic-aberdaron.html": "Dic Aberdaron: ieithydd hunanddysgedig pymtheg iaith, 1779–1843"}
+D24F = {"person-duffy.html": "Singer from Nefyn who came second on Wawffactor; her album Rockferry was Britain’s best seller of 2008, winning a Grammy and three Brits.",
+        "person-dic-aberdaron.html": "Dic Aberdaron (1779–1843), carpenter’s son of Aberdaron who taught himself Latin, Greek and Hebrew, worked at Dover for Hebrew lessons and compiled a Hebrew lexicon."}
+DC24F = {"person-duffy.html": "Cantores o Nefyn a ddaeth yn ail ar Wawffactor; Rockferry oedd albwm mwyaf poblogaidd Prydain yn 2008, gan ennill Grammy a thair Brit.",
+         "person-dic-aberdaron.html": "Dic Aberdaron (1779–1843), mab i saer o Aberdaron a ddysgodd iddo’i hun Ladin, Groeg a Hebraeg, a weithiodd yn Dover am wersi Hebraeg ac a luniodd eiriadur Hebraeg."}
+assert all(len(v) <= 65 for v in list(T24F.values()) + list(TC24F.values()))
+T.update(T24F); TC.update(TC24F); D.update(D24F); DC.update(DC24F)
+# 24 Dec 2026: nightly grow run n24 (15 book pages woven to 10+ minutes)
+T24N = {'book-vespasian.html': 'The Lives of the Welsh Saints: Vespasian A XIV, Monmouth Priory', 'book-testament.html': 'The Welsh New Testament and Prayer Book of 1567: Salesbury', 'book-talgarth.html': 'The Red Book of Talgarth: Hywel Fychan’s Book of the Faith', 'book-ricemarch-psalter.html': 'The Rhygyfarch Psalter: Llanbadarn Fawr’s Psalms, c. 1079', 'book-peniarth-28.html': 'Peniarth 28: Hywel Dda’s Latin Lawbook and Its Drawings', 'book-peniarth-17.html': 'Peniarth 17: Oldest Copy of the Life of Gruffudd ap Cynan', 'book-gwyn-hergest.html': 'White Book of Hergest: Lewys Glyn Cothi’s Lost Great Book', 'book-drych.html': 'Drych y Prif Oesoedd, 1716: Theophilus Evans’s History', 'book-de-trinitate.html': 'Ieuan ap Sulien’s Augustine: a Llanbadarn Book of 1090', 'book-boston.html': 'The Boston Manuscript: Hywel Dda’s Law Home from America', 'book-cwta-cyfarwydd.html': 'Y Cwta Cyfarwydd, c. 1445: the Book of Welsh Prophecy'}
+TC24N = {'book-vespasian.html': 'Bucheddau saint Cymru: Gwynllyw, Cadog a sylfaenwyr yr eglwysi', 'book-testament.html': 'Y Testament Newydd a’r Llyfr Gweddi, 1567: William Salesbury', 'book-talgarth.html': 'Llyfr Coch Talgarth: chwaer Llyfr Coch Hergest', 'book-ricemarch-psalter.html': 'Sallwyr Rhygyfarch: salmau a chalendr o Lanbadarn Fawr', 'book-peniarth-28.html': 'Peniarth 28: Llyfr Cyfraith Lladin Hywel Dda a’i Luniau', 'book-peniarth-17.html': 'Peniarth 17: Copi Hynaf Hanes Gruffudd ap Cynan', 'book-gwyn-hergest.html': 'Llyfr Gwyn Hergest: llyfr mawr Lewys Glyn Cothi a losgwyd', 'book-drych.html': 'Drych y Prif Oesoedd: hanes y Cymry gan Theophilus Evans', 'book-de-trinitate.html': 'Awstin Ieuan ap Sulien: Ar y Drindod o Lanbadarn Fawr', 'book-boston.html': 'Llawysgrif Boston: llyfr poced cyfraith Dyfed', 'book-cwta-cyfarwydd.html': 'Y Cwta Cyfarwydd, tua 1445: llyfr y daroganau'}
+assert all(len(v) <= 65 for v in list(T24N.values()) + list(TC24N.values()))
+T.update(T24N); TC.update(TC24N)
