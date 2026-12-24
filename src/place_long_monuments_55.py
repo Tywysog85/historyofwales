@@ -275,6 +275,10 @@ LONG["stone-circles-of-radnor-and-builth"] = _page([
 
     ("-> place-aberedw-castle.html | Aberedw Castle and the Last Days of Llywelyn",
      "-> place-aberedw-castle.html | Castell Aberedw a Dyddiau Olaf Llywelyn"),
+    ("-> place-saith-maen-and-the-standing-stones-of-llanafanfawr.html | Saith Maen and the Standing Stones of Llanafanfawr",
+     "-> place-saith-maen-and-the-standing-stones-of-llanafanfawr.html | Saith Maen a Meini Hirion Llanafan Fawr"),
+    ("-> place-maen-serth-and-the-stone-rows-of-rhayader.html | Maen Serth and the Stone Rows of Rhayader",
+     "-> place-maen-serth-and-the-stone-rows-of-rhayader.html | Maen Serth a Rhesi Meini Rhaeadr Gwy"),
     ("-> place-standing-stones-of-llandrindod-glascwm-and-radnor-forest.html | The Standing Stones of Llandrindod, Glascwm and Radnor Forest",
      "-> place-standing-stones-of-llandrindod-glascwm-and-radnor-forest.html | Meini Hirion Llandrindod, Glasgwm a Fforest Clud"),
     ("-> place-stone-circles-of-the-usk-headwaters.html | The Stone Circles of the Usk Headwaters",
