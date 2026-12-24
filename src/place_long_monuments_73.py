@@ -326,6 +326,8 @@ LONG["standing-stones-of-llandrindod-glascwm-and-radnor-forest"] = _page([
 
     ("-> town-llandrindod-wells.html | Llandrindod Wells",
      "-> town-llandrindod-wells.html | Llandrindod"),
+    ("-> place-court-stones-and-the-standing-stones-of-glascwm.html | The Court Stones and the Standing Stones of Glascwm",
+     "-> place-court-stones-and-the-standing-stones-of-glascwm.html | Meini Court a Meini Hirion Glasgwm"),
     ("-> place-cefnllys-castle.html | Cefnllys Castle",
      "-> place-cefnllys-castle.html | Castell Cefn-llys"),
     ("-> place-castell-collen.html | Castell Collen Roman Fort",

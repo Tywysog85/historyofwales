@@ -255,6 +255,8 @@ LONG["tombs-of-gower-cefn-bryn-penmaen-and-sweynes-howe"] = _page([
 
     ("-> place-maenceti.html | Maen Ceti, Arthur’s Stone",
      "-> place-maenceti.html | Maen Ceti"),
+    ("-> place-burry-stones-and-newton-henge-gower.html | The Burry Stones and Newton Henge, Gower",
+     "-> place-burry-stones-and-newton-henge-gower.html | Meini Burry a Henge Newton, Gŵyr"),
     ("-> place-parclebreos.html | Parc le Breos Burial Chamber",
      "-> place-parclebreos.html | Siambr Gladdu Parc le Breos"),
     ("-> place-paviland.html | Paviland Cave",
