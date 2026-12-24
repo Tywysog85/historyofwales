@@ -1,0 +1,8 @@
+"""In Brief box for Miles of Gloucester (src/lr_miles_of_gloucester.py)."""
+BRIEF = {
+    "story-miles-of-gloucester.html": dict(
+        en="Miles of Gloucester was a Norman lord, sheriff of Gloucester and royal constable, who received Brycheiniog when he married Sybil, daughter of Bernard de Neufmarché, in 1121. Gerald of Wales told how the birds of Llangorse Lake would not sing for him but proclaimed Gruffudd ap Rhys. In 1136 he brought Richard fitz Gilbert’s widow out of Cardigan Castle. He founded Llanthony Secunda beside Gloucester, fought for the Empress Matilda, and was made Earl of Hereford in 1141. An arrow killed him while he was hunting in the Forest of Dean on Christmas Eve 1143.",
+        cy="Arglwydd Normanaidd oedd Miles o Gaerloyw, siryf Caerloyw a chwnstabl y brenin, a gafodd Frycheiniog wrth briodi Sybil, merch Bernard de Neufmarché, yn 1121. Adroddodd Gerallt Gymro sut na chanai adar Llyn Syfaddan iddo ef, ond iddynt gyhoeddi Gruffudd ap Rhys. Yn 1136 daeth â gweddw Richard fitz Gilbert allan o Gastell Aberteifi. Sefydlodd Llanthony Secunda ger Caerloyw, ymladdodd dros yr Ymerodres Matilda, a gwnaed ef yn Iarll Henffordd yn 1141. Lladdwyd ef gan saeth wrth hela yn Fforest y Ddena ar Noswyl Nadolig 1143.",
+        about=dict(jobTitle=None, events=[("Miles of Gloucester marries Sybil and receives Brycheiniog", "1121", "Brecon"), ("Miles brings the lady of Ceredigion out of Cardigan Castle", "1136", "Cardigan")],
+                   alternateName=["Miles, Earl of Hereford", "Milo Fitzwalter", "Milo of Gloucester", "Miles FitzWalter of Gloucester"], homeLocation=None)),
+}

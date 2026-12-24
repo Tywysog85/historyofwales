@@ -11,6 +11,14 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+("2026-12-24", "Miles of Gloucester and the Birds of Llangorse Lake", "Miles o Gaerloyw ac Adar Llyn Syfaddan",
+ "He held Brecon Castle and the king’s charter, but the birds of Llangorse Lake would sing only for a true prince of Wales. An arrow killed him on Christmas Eve 1143.",
+ "Daliai Gastell Aberhonddu a siarter y brenin, ond i wir dywysog Cymru’n unig y canai adar Llyn Syfaddan. Lladdwyd ef gan saeth ar Noswyl Nadolig 1143.",
+ "story-miles-of-gloucester.html"),
+("2026-12-24", "The Red Bandits of Mawddwy", "Gwylliaid Cochion Mawddwy",
+ "On Christmas Eve 1554 a judge from Dolgellau seized more than eighty outlaws in the dark woods above Mallwyd. The next October they were waiting for him on the road home.",
+ "Ar Noswyl Nadolig 1554 daliodd barnwr o Ddolgellau dros bedwar ugain o herwyr yn y coed tywyll uwchben Mallwyd. Y mis Hydref wedyn roeddent yn aros amdano ar y ffordd adref.",
+ "story-red-bandits-of-mawddwy.html"),
 ("2026-12-24", "Rhossili: the Page Has Grown", "Rhosili: Mae’r Dudalen wedi Tyfu",
  "The page on Rhossili has grown into a full story with new photos: Paviland and the Ice Age hunters, Worm’s Head, the Norman doorway and Edgar Evans of the Antarctic.",
  "Mae’r dudalen am Rosili wedi tyfu’n stori lawn gyda lluniau newydd: Pafiland a helwyr Oes yr Iâ, Pen Pyrod, y drws Normanaidd ac Edgar Evans o’r Antarctig.",

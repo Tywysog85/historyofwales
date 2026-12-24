@@ -1,0 +1,25 @@
+"""FAQ for the Red Bandits of Mawddwy (src/lr_red_bandits.py)."""
+FAQ = {
+    "story-red-bandits-of-mawddwy.html": [
+        ("Who were the Red Bandits of Mawddwy?",
+         "They were a band of outlaws, the Gwylliaid Cochion Mawddwy, who lived in the woods around Dinas Mawddwy, Mallwyd and the Dugoed in the 16th century. They drove off whole herds of cattle in the middle of the day.",
+         "Pwy oedd Gwylliaid Cochion Mawddwy?",
+         "Mintai o herwyr oeddent, a oedd yn byw yn y coed o gwmpas Dinas Mawddwy, Mallwyd a’r Dugoed yn yr 16eg ganrif. Gyrrent wartheg ymaith yn yrroedd cyfain ganol dydd."),
+        ("Why were they called the Red Bandits?",
+         "For their red hair. A letter printed in 1854 remembers them as tall, strong men with red hair who spoke Cymraeg. They were also called Gwylliaid y Dugoed, after the dark wood where they lived.",
+         "Pam y’u gelwid yn Wylliaid Cochion?",
+         "Am eu gwallt coch. Mewn llythyr a argraffwyd yn 1854 fe’u cofir yn ddynion tal, cryf, gwallt coch a siaradai Gymraeg. Gwylliaid y Dugoed oedd enw arall arnynt, ar ôl y coed tywyll lle roeddent yn byw."),
+        ("What happened on Christmas Eve 1554?",
+         "Baron Lewis Owen, sheriff of Merioneth, and John Wynn ap Maredudd of Gwydir went into the woods with a body of armed men and seized more than eighty outlaws. They were tried at once, and the valley says that they were hanged at Collfryn.",
+         "Beth a ddigwyddodd ar Noswyl Nadolig 1554?",
+         "Aeth y Barwn Lewis Owen, siryf Meirionnydd, a John Wynn ap Maredudd o Wydir i’r coed gyda mintai o wŷr arfog a dal dros bedwar ugain o herwyr. Fe’u barnwyd yn y fan, a dywedir yn y cwm mai yng Nghollfryn y crogwyd hwy."),
+        ("Who killed Baron Lewis Owen?",
+         "Men of the band who had escaped the raid. They felled trees across the road, shot at him with arrows and killed him on 12 October 1555. Dinas Mawddwy keeps four of their names, among them John Goch ap Gruffudd ap Huw.",
+         "Pwy a laddodd y Barwn Lewis Owen?",
+         "Gwŷr o’r fintai a oedd wedi dianc rhag y cyrch. Cwympasant goed ar draws y ffordd, saethu ato a’i ladd ar 12 Hydref 1555. Mae Dinas Mawddwy’n cadw pedwar o’u henwau, yn eu plith John Goch ap Gruffudd ap Huw."),
+        ("Where is Llidiart y Barwn?",
+         "Llidiart y Barwn, the Baron’s Gate, is in the valley of the Dugoed east of Mallwyd, between the trees and Nant yr Ehedydd. The Cwm Dugoed and Clywedog path, thirteen miles long, starts from the Brigands Inn at Mallwyd and passes the places in the story.",
+         "Ble mae Llidiart y Barwn?",
+         "Yng nghwm y Dugoed, i’r dwyrain o Fallwyd, rhwng y coed a Nant yr Ehedydd. Mae llwybr Cwm Dugoed a Chlywedog, tair milltir ar ddeg o hyd, yn cychwyn o’r Brigands Inn ym Mallwyd ac yn mynd heibio i leoedd yr hanes."),
+    ],
+}
