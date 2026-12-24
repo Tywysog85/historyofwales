@@ -1,0 +1,10 @@
+"""In Brief for the monuments page, batch 40, part 93 (24 Dec 2026): the standing stones of St Harmon, Abbey Cwmhir and
+Llanwrtyd (text in place_long_monuments_93.py; every fact here is from that page and its Cadw, Williams, Lewis, Davies,
+Gerald, Jones and Lloyd sources)."""
+
+BRIEF = {
+    "place-standing-stones-of-st-harmon-abbey-cwmhir-and-llanwrtyd.html": dict(
+        en="Four scheduled standing stones of mid Wales: Cwm y Saeson in St Harmon (RD119), Llyn Dwr by Abbey Cwmhir (RD160), and the Cambrian Factory (BR132) and Cwm Irfon (BR264) stones at Llanwrtyd Wells, all probably of the Bronze Age (c. 2300–800 BC). Cwm y Saeson is a broad slab about 1.8 metres high with a second stone lying at its foot, and a local tradition recorded in 1913 suggested another 12 standing stones in its valley. The Llyn Dwr stone stands less than 100 metres from a prominent Bronze Age cairn, 1.1 miles from Abbey Cwmhir, where Llywelyn ap Gruffudd was buried in 1282. The Cambrian Factory stone, 2.4 metres high on a ridge, is the tallest of the four, and the Cwm Irfon stone stands in a field bank with a smaller stone 2.3 metres to its north.",
+        cy="Pedwar maen hir cofrestredig yng nghanolbarth Cymru: Cwm y Saeson yn Llanarmon (RD119), Llyn Dŵr ger Abaty Cwm-hir (RD160), a meini’r Cambrian Factory (BR132) a Chwm Irfon (BR264) yn Llanwrtyd, i gyd o’r Oes Efydd yn ôl pob tebyg (tua 2300–800 CC). Slab llydan tua 1.8 metr o uchder yw Cwm y Saeson, ac ail faen yn gorwedd wrth ei droed, ac awgrymai traddodiad lleol a gofnodwyd yn 1913 fod 12 maen hir arall yn ei gwm. Saif maen Llyn Dŵr lai na 100 metr o garnedd amlwg o’r Oes Efydd, 1.1 milltir o Abaty Cwm-hir, lle claddwyd Llywelyn ap Gruffudd yn 1282. Maen y Cambrian Factory, 2.4 metr o uchder ar gefnen, yw’r talaf o’r pedwar, ac mae maen Cwm Irfon yn sefyll mewn clawdd cae a maen llai 2.3 metr i’r gogledd ohono.",
+        about=dict(jobTitle=None, events=[], alternateName=["Cwm y Saeson Standing Stone", "Llyn Dwr Standing Stone", "Cambrian Factory Standing Stone", "Cwm Irfon Standing Stone"], homeLocation=["St Harmon", "Abbey Cwmhir", "Llanwrtyd Wells", "Radnorshire", "Breconshire"])),
+}

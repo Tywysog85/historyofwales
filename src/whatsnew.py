@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-24", "The Hyddgen Stone Row, Maen Beuno and the Stones of St Harmon", "Rhes Feini Hyddgen, Maen Beuno a Meini Llanarmon",
+     "More Monuments of Wales: the stone row by the Afon Hyddgen below Pumlumon, near the Covenant Stones of Owain Glyndŵr's victory of 1401, with Carreg Wen, Rhos-Dyrnog and the stones of Llandinam; the Cwm y Saeson stones at St Harmon, the stone by Llyn Dwr above Abbey Cwmhir and the stones of Llanwrtyd; and Maen Beuno by Berriew, the tall pillar of Maes-Mochnant and the Mynydd Dyfnant alignment.",
+     "Rhagor o Henebion Cymru: y rhes feini ger Afon Hyddgen islaw Pumlumon, ger Cerrig y Cyfamod a buddugoliaeth Owain Glyndŵr yn 1401, gyda Charreg Wen, Rhos-Dyrnog a meini Llandinam; meini Cwm y Saeson yn Llanarmon, y maen ger Llyn Dŵr uwchben Abaty Cwm-hir a meini Llanwrtyd; a Maen Beuno ger Aberriw, colofn dal Maes-Mochnant a rhes Mynydd Dyfnant.",
+     "place-hyddgen-stone-row-and-the-standing-stones-of-arwystli.html"),
     ("2026-12-24", "The Four Stones, Carreg Lwyd and the Stones of Aberedw", "Y Pedwar Maen, Carreg Lwyd a Meini Aberedw",
      "More Monuments of Wales: the Four Stones of Old Radnor, four great boulders in a rough square in the Vale of Radnor, with the cup-marked rock at Llannerch and the stones of the Wye at Glasbury and Bronllys; Carreg Lwyd, the double stone row on the hills above Carno, with Lluest Uchaf and the settings of Bryn yr Aran and Esgair Draenllwyn; and the stone in Llanwrthwl churchyard, the Carneddau stone at Llanelwedd and Llwyn-y-wrach on Aberedw Hill.",
      "Rhagor o Henebion Cymru: Pedwar Maen Pencraig, pedwar clogfaen mawr mewn sgwâr bras yn Nyffryn Maesyfed, gyda’r graig â phantiau cwpan yn Llannerch a meini Gwy yn y Clas-ar-Wy a Bronllys; Carreg Lwyd, y rhes feini ddwbl ar y bryniau uwchben Carno, gyda Lluest Uchaf a threfniadau Bryn yr Aran ac Esgair Draenllwyn; a’r maen ym mynwent Llanwrthwl, maen y Carneddau yn Llanelwedd a Llwyn-y-wrach ar Fryn Aberedw.",

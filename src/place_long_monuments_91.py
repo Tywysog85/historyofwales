@@ -320,6 +320,8 @@ LONG["standing-stones-of-llanwrthwl-llanelwedd-and-aberedw"] = _page([
 
     ("-> place-maen-serth-and-the-stone-rows-of-rhayader.html | Maen Serth and the Stone Rows of Rhayader",
      "-> place-maen-serth-and-the-stone-rows-of-rhayader.html | Maen Serth a Rhesi Meini Rhaeadr Gwy"),
+    ("-> place-standing-stones-of-st-harmon-abbey-cwmhir-and-llanwrtyd.html | The Standing Stones of St Harmon, Abbey Cwmhir and Llanwrtyd",
+     "-> place-standing-stones-of-st-harmon-abbey-cwmhir-and-llanwrtyd.html | Meini Hirion Llanarmon, Abaty Cwm-hir a Llanwrtyd"),
     ("-> place-ty-illtyd-and-the-circles-of-brycheiniog.html | Ty Illtyd and the Stone Circles of Brycheiniog",
      "-> place-ty-illtyd-and-the-circles-of-brycheiniog.html | Tŷ Illtud a Chylchoedd Cerrig Brycheiniog"),
     ("-> place-standing-stones-of-llandrindod-glascwm-and-radnor-forest.html | Standing Stones of Llandrindod, Glascwm and Radnor Forest",
