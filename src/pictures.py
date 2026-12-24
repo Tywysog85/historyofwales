@@ -471,7 +471,7 @@ EXTRA = {
     "The statue of Guto Nyth Bran aka Gruffydd Morgan. Mountain Ash, Rhondda Cynon Taf.jpg": ("Rosser1954", "CC BY 4.0", "https://creativecommons.org/licenses/by/4.0/",
            "The statue of Guto Nyth Brân in Mountain Ash, with a dog running beside him: the Nos Galan races finish beside it", "Cerflun Guto Nyth Brân yn Aberpennar, a chi yn rhedeg wrth ei ochr: wrth ei ymyl y mae rasys Nos Galan yn gorffen"),
     "Queen Street, Cardiff (4641724).jpg": ("Martin Ridley, National Library of Wales", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
-           "Queen Street, Cardiff, about 1905, the street where Jerry the Tyke’s makers would later show his films", "Heol y Frenhines, Caerdydd, tua 1905, y stryd lle byddai crewyr Jerry the Tyke yn dangos ei ffilmiau’n ddiweddarach"),
+           "Queen Street, Cardiff, about 1905", "Heol y Frenhines, Caerdydd, tua 1905"),
     "A Sunday morning chat with Sali Mali and Sam Tân on Y Maes - geograph.org.uk - 294937.jpg": ("Eric Jones", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
            "Sam Tân and Sali Mali meet the children on Y Maes in Caernarfon", "Sam Tân a Sali Mali yn cwrdd â’r plant ar y Maes yng Nghaernarfon"),
     "Ffestiniog Railway at Tan-y-Bwlch - geograph.org.uk - 3451783.jpg": ("Gareth James", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
