@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-24", 'Bleddyn Fardd, Phylip Brydydd and Hywel Foel', 'Bleddyn Fardd, Phylip Brydydd a Hywel Foel',
+     'Thirteen more old poems now have their full story: Bleddyn Fardd’s elegies for Llywelyn ap Gruffudd, his brother Dafydd and the three sons of Gruffudd; Phylip Brydydd’s poems at the courts of Rhys Gryg and Rhys Ieuanc; Hywel Foel’s plea for Owain Goch held at Dolbadarn; and poems by Llygad Gŵr, Gwernen and Gruffudd ab yr Ynad Coch.',
+     'Mae gan dair cerdd ar ddeg arall eu stori lawn: marwnadau Bleddyn Fardd i Lywelyn ap Gruffudd, i’w frawd Dafydd ac i dri mab Gruffudd; cerddi Phylip Brydydd yn llysoedd Rhys Gryg a Rhys Ieuanc; cais Hywel Foel dros Owain Goch yng ngharchar Dolbadarn; a cherddi gan Lygad Gŵr, Gwernen a Gruffudd ab yr Ynad Coch.',
+     'text-bleddyn-marwnad-llywelyn.html'),
     ("2026-12-24", 'Erddig Castle: the Page Has Grown', 'Castell Erddig: Mae’r Dudalen wedi Tyfu',
      "The page on Erddig Castle has grown: the motte and bailey on Wat’s Dyke near Wrexham, Earl Hugh of Chester and the manor of Gresford, the princes of Powys Fadog who held Maelor, Wristleham in the Pipe Roll, and the Yorkes’ park around it today.",
      'Mae’r dudalen ar Gastell Erddig wedi tyfu: y mwnt a beili ar Glawdd Wat ger Wrecsam, Iarll Hugh o Gaer a maenor Gresffordd, tywysogion Powys Fadog a ddaliai Faelor, Wristleham yn y Pipe Roll, a pharc y teulu Yorke o’i gwmpas heddiw.',
@@ -5030,6 +5034,7 @@ if WAITING:
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "2026-12-24|text-bleddyn-marwnad-llywelyn.html": ['texts/bleddyn-dafydd-ap-gruffudd-powys', 'texts/bleddyn-owain-goch', 'texts/bleddyn-marwnad-dafydd', 'texts/bleddyn-marwnad-llywelyn', 'texts/bleddyn-tri-meib-gruffudd', 'texts/phylip-dadolwch-rhys-gryg', 'texts/phylip-amrysson', 'texts/phylip-llanbadarn', 'texts/gruffudd-ap-gwrgenau-gruffudd-ap-cynan', 'texts/llygad-gwr-hywel-ap-madog', 'texts/gwernen-englynion', 'texts/gyc-yn-enw-domini', 'texts/hywel-foel-dillwg'],
     "2026-12-23|text-llygad-gwr-deirawdl.html": ['texts/elidir-dadolwch-llywelyn', 'texts/elidir-awdl-dduwiol', 'texts/elidir-jerusalem', 'texts/elidir-holy-week', 'texts/llygad-gwr-llywelyn-maelor', 'texts/llygad-gwr-gruffudd-maelor', 'texts/llygad-gwr-deirawdl', 'texts/llywelyn-fardd-brawd', 'texts/llywelyn-fardd-owain-fychan'],
     "2026-12-23|text-elidir-ednyfed-fychan.html": ['texts/seisyll-marwnad-owain', 'texts/seisyll-arglwydd-rhys', 'texts/llywelyn-fardd-llywelyn', 'texts/llywelyn-fardd-owain-gwenwynwyn', 'texts/elidir-hywel-ab-arthen', 'texts/elidir-gogonawl-arglwydd', 'texts/elidir-rhodri-ab-owain', 'texts/elidir-ednyfed-fychan', 'texts/elidir-mawr-o-wr'],
     "2026-12-23|text-einion-wan-dadolwch-dafydd.html": ['texts/einion-wan-llywelyn', 'texts/einion-gwalchmai-adef-nef', 'texts/einion-wan-gruffudd', 'texts/einion-wan-dadolwch-dafydd', 'texts/einion-wan-marwnad-madog', 'texts/meilir-moliant-i-dduw', 'texts/meilir-oedaf-oed', 'texts/meilir-awdl-weddi', 'texts/einion-gwalchmai-peryf-nef'],
