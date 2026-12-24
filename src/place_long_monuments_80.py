@@ -295,6 +295,8 @@ LONG["burry-stones-and-newton-henge-gower"] = _page([
 
     ("-> town-port-eynon.html | Port Eynon",
      "-> town-port-eynon.html | Porth Einon"),
+    ("-> place-sampsons-jack-and-the-standing-stones-of-west-gower.html | Sampson's Jack and the Standing Stones of West Gower",
+     "-> place-sampsons-jack-and-the-standing-stones-of-west-gower.html | Sampson's Jack a Meini Hirion Gorllewin Gŵyr"),
     ("-> place-standing-stones-of-llannon-llanedi-and-swansea.html | The Standing Stones of Llannon, Llanedi and Swansea",
      "-> place-standing-stones-of-llannon-llanedi-and-swansea.html | Meini Hirion Llannon, Llanedi ac Abertawe"),
     ("-> town-rhossili.html | Rhossili",

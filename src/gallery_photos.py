@@ -2,6 +2,14 @@
 # (Welsh captions: tools/gallery_cy.json; left out: tools/gallery_skip.json).
 # id -> (Commons file name, author, licence, licence link, what it shows EN, CY, width, height)
 GALLERY = {
+# Monuments of Wales, batch 41: pictures in the text (src/place_long_monuments_95.py, _96.py), 24 December 2026
+ 'mon-dorwen-stone': ('Dorwen standing stone - geograph.org.uk - 4533926.jpg', 'Nigel Davies', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The Dorwen standing stone above the Afon Twrch', 'Maen hir Dorwen uwchben Afon Twrch', 1200, 900),
+ 'mon-tegernacus-replica': ('Replica of the Tegernacus Stone - geograph.org.uk - 4776750.jpg', 'Gareth James', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'A replica of the Tegernacus stone on Cefn y Brithdir', 'Copi o faen Tegernacus ar Gefn y Brithdir', 1280, 960),
+# Monuments of Wales, batch 40: pictures in the text (src/place_long_monuments_92.py, _94.py), 24 December 2026
+ 'mon-hyddgen-row': ('Afon Hyddgen stone row - geograph.org.uk - 5682704.jpg', 'Sandy Gerrard', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The Afon Hyddgen stone row below Pumlumon', 'Rhes feini Afon Hyddgen islaw Pumlumon', 1264, 1000),
+ 'mon-hyddgen-covenant-stone': ("One of Owain Glyndwr's Covenant Stones in the valley of the Hyddgen - geograph.org.uk - 5398617.jpg", 'Jeremy Bolwell', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'One of the Covenant Stones in the Hyddgen valley', 'Un o Gerrig y Cyfamod yng nghwm Hyddgen', 640, 480),
+ 'mon-rhos-dyrnog-stone': ('Carreg y Noddfa - geograph.org.uk - 7864786.jpg', 'Mike Parker', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The Rhos-Dyrnog standing stone, Carreg y Noddfa', 'Maen hir Rhos-Dyrnog, Carreg y Noddfa', 1024, 768),
+ 'mon-maes-mochnant-stone': ('Standing Stone - geograph.org.uk - 692539.jpg', 'J Scott', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The Maes-Mochnant standing stone, near Llanrhaeadr-ym-Mochnant', 'Maen hir Maes-Mochnant, ger Llanrhaeadr-ym-Mochnant', 382, 640),
 # Monuments of Wales, batch 39: pictures in the text (src/place_long_monuments_89.py, _90.py, _91.py), 24 December 2026
  'mon-lluest-uchaf-row': ('Lluest Uchaf prehistoric stone row - geograph.org.uk - 6413606.jpg', 'Sandy Gerrard', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The Lluest Uchaf stone row in the Trannon hills', 'Rhes feini Lluest Uchaf ym mryniau Trannon', 1024, 838),
  'mon-stone-east-of-four-stones': ('The Hindwell Stone - geograph.org.uk - 4326090.jpg', 'paul wood', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The low stone east of the Four Stones, near Walton', 'Y maen isel i’r dwyrain o’r Pedwar Maen, ger Walton', 1078, 736),
