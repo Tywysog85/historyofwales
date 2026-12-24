@@ -396,7 +396,7 @@ FAQ = {
         ('Where can the Brecon Forest Tramroad still be seen?',
          'The best place is Penwyllt, where stone sleeper blocks, each with its hole for an iron spike, still lie in the track outside the row of quarrymen’s cottages, now the home of the South Wales Caving Club. Much of the line can be followed from Coelbren by Penwyllt and Crai to Sennybridge.',
          'Ble gellir gweld Tramffordd Fforest Brycheiniog o hyd?',
-         'Y lle gorau yw Penwyllt, lle mae blociau slipars carreg, pob un â’i dwll i hoelen haearn, yn dal i orwedd yn y trac y tu allan i res bythynnod y chwarelwyr, sydd bellach yn gartref i Glwb Ogofa De Cymru. Gellir dilyn llawer o’r lein o Goelbren heibio Penwyllt a Chrai i Bontsenni.'),
+         'Y lle gorau yw Penwyllt, lle mae blociau slipars carreg, pob un â’i dwll i hoelen haearn, yn dal i orwedd yn y trac y tu allan i res bythynnod y chwarelwyr, sydd bellach yn gartref i Glwb Ogofâu De Cymru. Gellir dilyn llawer o’r lein o Goelbren heibio Penwyllt a Chrai i Bontsenni.'),
     ],
     'story-brecon-priory-monasteries.html': [
         ('What were the clas churches of Brycheiniog?',

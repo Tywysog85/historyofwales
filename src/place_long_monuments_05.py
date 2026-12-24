@@ -270,6 +270,8 @@ LONG["cromlechs-coity-tythegston-creigiau"] = _page([
      "## Rhagor i’w Ddarllen"),
     ("-> place-tinkinswood.html | Tinkinswood",
      "-> place-tinkinswood.html | Tinkinswood"),
+    ("-> place-maen-cattwg-and-the-cup-marked-stones-of-glamorgan.html | Maen Cattwg and the Cup-Marked Stones of Glamorgan",
+     "-> place-maen-cattwg-and-the-cup-marked-stones-of-glamorgan.html | Maen Cattwg a Meini Cwpanog Morgannwg"),
     ("-> place-carn-llechart-and-pen-yr-alltwen.html | Carn Llechart and Pen-yr-Alltwen", "-> place-carn-llechart-and-pen-yr-alltwen.html | Carn Llechart a Phen-yr-Alltwen"),
      ("-> place-gaer-llwyd-burial-chamber.html | Gaer Llwyd Burial Chamber", "-> place-gaer-llwyd-burial-chamber.html | Siambr Gladdu Gaer Llwyd"),
     ("-> place-st-lythans-chambered-tomb.html | St Lythans Chambered Tomb",
