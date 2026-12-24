@@ -1273,6 +1273,7 @@ cy/lleoedd/barland-motte	4452	22	0	0	10	260	10	1	35	30
 cy/lleoedd/barry-castle	4035	24	0	0	10	215	10	1	33	23
 cy/lleoedd/barry-training-college	5736	29	1	0	7	346	9	1	47	42
 cy/lleoedd/basingwerk	8563	38	0	0	10	644	10	1	74	87
+cy/lleoedd/battle-stone-maen-richard-and-the-stones-of-brecon	8046	32	0	0	7	422	11	1	37	59
 cy/lleoedd/beaumaris	12526	47	1	0	9	664	25	1	73	88
 cy/lleoedd/bedd-morris-and-the-stones-of-cwm-gwaun	8743	35	0	0	7	511	11	1	69	59
 cy/lleoedd/bedd-yr-afanc-and-mountain-tombs	6672	33	0	0	6	315	10	1	41	38
@@ -1510,6 +1511,7 @@ cy/lleoedd/farming-colleges-of-wales	6219	29	1	0	7	251	8	1	35	28
 cy/lleoedd/ffestiniog-stwlan	5528	38	0	0	7	379	8	1	67	36
 cy/lleoedd/ffridd-faldwyn	5580	37	0	0	7	267	10	1	51	23
 cy/lleoedd/ffyst-samson-and-the-stones-of-pencaer	9426	36	0	0	6	507	11	1	64	62
+cy/lleoedd/fish-stone-and-the-standing-stones-of-crickhowell	9568	33	0	0	7	603	10	1	46	94
 cy/lleoedd/fishguard	7355	33	0	0	4	479	11	1	51	66
 cy/lleoedd/flint-castle	12535	38	0	0	10	644	11	1	79	80
 cy/lleoedd/foel-drygarn	5665	35	0	0	7	225	9	1	51	13
@@ -1762,6 +1764,7 @@ cy/lleoedd/standing-stones-of-llandrindod-glascwm-and-radnor-forest	10080	33	0	0
 cy/lleoedd/standing-stones-of-llanegwad-llanpumsaint-and-llanwinio	8391	32	0	0	7	500	10	1	41	77
 cy/lleoedd/standing-stones-of-llanfechell	8003	31	0	0	7	420	11	1	52	48
 cy/lleoedd/standing-stones-of-llangyndeyrn-and-kidwelly	8356	32	0	0	7	621	11	1	47	100
+cy/lleoedd/standing-stones-of-llangynidr-talybont-and-llanhamlach	8265	32	0	0	7	504	11	1	38	78
 cy/lleoedd/standing-stones-of-llannon-llanedi-and-swansea	9310	32	0	0	7	612	11	1	39	104
 cy/lleoedd/standing-stones-of-llywel-and-the-cray	9488	35	0	0	7	557	10	1	48	79
 cy/lleoedd/standing-stones-of-maenclochog	9921	34	0	0	7	680	12	1	61	104
@@ -2431,7 +2434,7 @@ cy/mabinogion/pwyll	3686	29	1	0	8	33	12	1	7	2
 cy/mabinogion/rhonabwy	5417	25	1	0	6	205	11	1	34	19
 cy/mabinogion/taliesin	5541	25	1	0	7	148	13	1	19	17
 cy/oesoedd/ancient	8727	42	0	0	6	284	95	1	28	36
-cy/oesoedd/britons	7084	66	0	0	7	19	160	1	1	3
+cy/oesoedd/britons	7154	66	0	0	7	19	163	1	1	3
 cy/oesoedd/glyndwr	16895	104	0	0	9	565	112	1	46	79
 cy/oesoedd/industrial	14864	220	0	0	6	132	259	1	13	17
 cy/oesoedd/kings	5512	85	0	0	7	0	108	1	0	0
@@ -4208,7 +4211,7 @@ en/3d/pentre-ifan	304	1	0	0	0	0	2	1	0	0
 en/3d/strata-florida	321	1	0	0	0	0	2	1	0	0
 en/3d/sycharth	370	1	0	0	0	0	2	1	0	0
 en/ages/ancient	8901	42	0	0	6	292	95	1	29	37
-en/ages/britons	7551	66	0	0	7	19	160	1	1	3
+en/ages/britons	7627	66	0	0	7	19	163	1	1	3
 en/ages/glyndwr	18151	104	0	0	9	574	112	1	47	80
 en/ages/industrial	15093	220	0	0	6	132	259	1	13	17
 en/ages/kings	5791	85	0	0	7	0	108	1	0	0
@@ -6966,6 +6969,7 @@ en/places/barland-motte	4822	22	0	0	10	260	10	1	35	30
 en/places/barry-castle	4331	24	0	0	10	215	10	1	33	23
 en/places/barry-training-college	6082	29	1	0	7	346	9	1	47	42
 en/places/basingwerk	8882	38	0	0	10	644	10	1	74	87
+en/places/battle-stone-maen-richard-and-the-stones-of-brecon	8514	32	0	0	7	422	11	1	37	59
 en/places/beaumaris	13193	47	1	0	9	664	25	1	73	88
 en/places/bedd-morris-and-the-stones-of-cwm-gwaun	8782	35	0	0	7	511	11	1	69	59
 en/places/bedd-yr-afanc-and-mountain-tombs	6857	33	0	0	6	315	10	1	41	38
@@ -7203,6 +7207,7 @@ en/places/farming-colleges-of-wales	6633	29	1	0	7	251	8	1	35	28
 en/places/ffestiniog-stwlan	5662	38	0	0	7	379	8	1	67	36
 en/places/ffridd-faldwyn	5728	37	0	0	7	267	10	1	51	23
 en/places/ffyst-samson-and-the-stones-of-pencaer	9415	36	0	0	6	507	11	1	64	62
+en/places/fish-stone-and-the-standing-stones-of-crickhowell	9858	33	0	0	7	603	10	1	46	94
 en/places/fishguard	7743	33	0	0	4	487	11	1	52	67
 en/places/flint-castle	12891	38	0	0	10	644	11	1	79	80
 en/places/foel-drygarn	5707	35	0	0	7	225	9	1	51	13
@@ -7455,6 +7460,7 @@ en/places/standing-stones-of-llandrindod-glascwm-and-radnor-forest	10517	33	0	0	
 en/places/standing-stones-of-llanegwad-llanpumsaint-and-llanwinio	8540	32	0	0	7	500	10	1	41	77
 en/places/standing-stones-of-llanfechell	8013	31	0	0	7	420	11	1	52	48
 en/places/standing-stones-of-llangyndeyrn-and-kidwelly	8397	32	0	0	7	621	11	1	47	100
+en/places/standing-stones-of-llangynidr-talybont-and-llanhamlach	8541	32	0	0	7	504	11	1	38	78
 en/places/standing-stones-of-llannon-llanedi-and-swansea	9938	32	0	0	7	612	11	1	39	104
 en/places/standing-stones-of-llywel-and-the-cray	9848	35	0	0	7	557	10	1	48	79
 en/places/standing-stones-of-maenclochog	9834	34	0	0	7	680	12	1	61	104

@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-24", "The Fish Stone, the Battle Stone and the Stones of the Usk", "Y Fish Stone, Maen Battle a Meini Wysg",
+     "More Monuments of Wales: the Fish Stone at Penmyarth, 4.5 metres tall beside the Usk, with Llwyn-y-fedwen, Cwrt y Gollen and the other stones of Crickhowell and Cwmdu; Carreg Waun Llech, the Pant Serthfa row, Gileston and the Peterstone at Llangynidr, Talybont and Llanhamlach; and the Battle stone on its mound, Maen Richard on Mynydd Epynt and the two stones of Mynydd Illtud by Brecon.",
+     "Rhagor o Henebion Cymru: y Fish Stone ym Mhenmyarth, 4.5 metr o uchder ger afon Wysg, gyda Llwyn-y-fedwen, Cwrt y Gollen a meini eraill Crucywel a Chwm-du; Carreg Waun Llech, rhes Pant Serthfa, Gileston a’r Peterstone yn Llangynidr, Tal-y-bont a Llanhamlach; a maen Battle ar ei dwmpath, Maen Richard ar Fynydd Epynt a dau faen Mynydd Illtud ger Aberhonddu.",
+     "place-fish-stone-and-the-standing-stones-of-crickhowell.html"),
     ("2026-12-24", "Maen Serth, Saith Maen and the Stones of Llywel", "Maen Serth, Saith Maen a Meini Llywel",
      "More Monuments of Wales: the standing stones of Llywel and the Cray below Mynydd Bach Trecastle and the Black Mountain; Saith Maen, the little row on the moor above Llanafanfawr, with the stones of Hafen, Capel Rhos and Dol-y-felin; and Maen Serth on Esgair Dderw, the cross-cut stone tied by tradition to Einion Clud, lord of Elfael, with the stone rows of the hills by Rhayader.",
      "Rhagor o Henebion Cymru: meini hirion Llywel a Chrai islaw Mynydd Bach Trecastell a’r Mynydd Du; Saith Maen, y rhes fach ar y rhos uwchben Llanafan Fawr, gyda meini Hafen, Capel Rhos a Dol-y-felin; a Maen Serth ar Esgair Dderw, y maen â chroes a gysylltir gan draddodiad ag Einion Clud, arglwydd Elfael, gyda rhesi meini’r bryniau ger Rhaeadr Gwy.",

@@ -1,0 +1,10 @@
+"""In Brief for the monuments page, batch 38, part 87 (24 Dec 2026): the standing stones of Llangynidr, Talybont and
+Llanhamlach (text in src/place_long_monuments_87.py; every fact here is from that page and its Cadw, Lewis, Evans and
+Jones sources)."""
+
+BRIEF = {
+    "place-standing-stones-of-llangynidr-talybont-and-llanhamlach.html": dict(
+        en="Five scheduled monuments of the Vale of Usk between Crickhowell and Brecon: Carreg Waun Llech (BR272) on the boundary of Llangattock and Llangynidr, the Pant Serthfa stone row (BR374) above Dyffryn Crawnon, Gileston (BR140) by the Usk near Talybont-on-Usk, Lower Neuadd (BR239) in Llanfrynach, and the Peterstone (BR268) at Llanhamlach. Cadw dates the four standing stones probably to the Bronze Age, c. 2300–800 BC; its summary gives no date for the row. Gileston, a block of conglomerate 3 metres high, is the tallest; Carreg Waun Llech is a weathered limestone block 2.62 metres high. The five run 7.4 miles from Carreg Waun Llech to the Peterstone, and Ty Illtyd long barrow is 0.6 miles from the Peterstone.",
+        cy="Pum heneb gofrestredig yn Nyffryn Wysg rhwng Crucywel ac Aberhonddu: Carreg Waun Llech (BR272) ar y ffin rhwng Llangatwg a Llangynidr, rhes gerrig Pant Serthfa (BR374) uwchlaw Dyffryn Crawnon, Gileston (BR140) wrth afon Wysg ger Tal-y-bont ar Wysg, Lower Neuadd (BR239) yn Llanfrynach, a’r Peterstone (BR268) yn Llanhamlach. Mae Cadw yn dyddio’r pedwar maen hir i’r Oes Efydd yn ôl pob tebyg, tua 2300–800 CC; nid yw ei grynodeb yn dyddio’r rhes. Gileston, bloc o gyd-dyrfaen 3 metr o uchder, yw’r talaf; bloc o galchfaen hindreuliedig 2.62 metr o uchder yw Carreg Waun Llech. Mae’r pump yn rhedeg 7.4 milltir o Garreg Waun Llech i’r Peterstone, ac mae hirgrug Tŷ Illtud 0.6 milltir o’r Peterstone.",
+        about=dict(jobTitle=None, events=[], alternateName=["Carreg Waun Llech Standing Stone", "Pant Serthfa stone row", "Gileston Standing Stone", "Lower Neuadd Standing Stone", "The Peterstone"], homeLocation=["Llangynidr", "Talybont-on-Usk", "Llanfrynach", "Llanhamlach", "Brecknockshire"])),
+}
