@@ -1600,6 +1600,7 @@ cy/lleoedd/long-barrows-of-gwernyfed-and-llanigon	8964	34	0	0	6	426	11	1	42	61
 cy/lleoedd/long-barrows-of-talgarth-and-llangors	7967	30	0	0	6	475	12	1	39	75
 cy/lleoedd/loughor-castle	3801	25	0	0	10	208	9	1	35	20
 cy/lleoedd/machynlleth	6536	46	0	0	9	285	13	1	30	38
+cy/lleoedd/maen-cattwg-and-the-cup-marked-stones-of-glamorgan	8088	31	0	0	6	455	10	1	42	68
 cy/lleoedd/maen-chwyf-and-the-stones-of-rhosybol	8014	36	0	0	6	515	10	1	54	71
 cy/lleoedd/maen-llia-standing-stone	6624	34	0	0	7	410	10	1	66	39
 cy/lleoedd/maen-y-bardd-and-the-stones-of-tal-y-fan	6962	34	0	0	6	358	11	1	49	41
@@ -1731,12 +1732,14 @@ cy/lleoedd/st-michaels-college-llandaff	5741	30	1	0	6	298	8	1	27	46
 cy/lleoedd/st-quintins-castle	6600	29	0	0	10	353	9	1	67	28
 cy/lleoedd/stadiwm	7807	46	0	0	5	519	15	1	53	67
 cy/lleoedd/standing-stones-and-crosses-of-dewisland	8510	33	0	0	7	459	11	1	46	62
+cy/lleoedd/standing-stones-of-cilycwm-and-mynydd-mallaen	8316	33	0	0	7	539	12	1	41	82
 cy/lleoedd/standing-stones-of-east-anglesey	8467	34	0	0	7	560	11	1	60	73
 cy/lleoedd/standing-stones-of-eifionydd	5795	31	0	0	7	321	10	1	39	39
 cy/lleoedd/standing-stones-of-glynllifon	7343	32	0	0	7	403	10	1	43	54
 cy/lleoedd/standing-stones-of-hayscastle-and-wolfscastle	10483	34	0	0	7	697	10	1	56	104
 cy/lleoedd/standing-stones-of-llanfechell	8003	31	0	0	7	420	11	1	52	48
 cy/lleoedd/standing-stones-of-maenclochog	9921	34	0	0	7	680	12	1	61	104
+cy/lleoedd/standing-stones-of-myddfai-dyffryn-cennen-and-caeo	7827	31	0	0	7	453	13	1	40	67
 cy/lleoedd/standing-stones-of-mynachlog-ddu	8822	34	0	0	7	539	9	1	52	76
 cy/lleoedd/standing-stones-of-the-alaw	6901	35	0	0	7	371	11	1	56	38
 cy/lleoedd/stdavids	10279	66	0	0	7	492	41	1	56	63
@@ -2397,8 +2400,8 @@ cy/mabinogion/peredur	4948	26	1	0	6	132	12	1	23	11
 cy/mabinogion/pwyll	3686	29	1	0	8	33	12	1	7	2
 cy/mabinogion/rhonabwy	5417	25	1	0	6	205	11	1	34	19
 cy/mabinogion/taliesin	5541	25	1	0	7	148	13	1	19	17
-cy/oesoedd/ancient	8705	42	0	0	6	284	94	1	28	36
-cy/oesoedd/britons	6488	66	0	0	7	19	137	1	1	3
+cy/oesoedd/ancient	8727	42	0	0	6	284	95	1	28	36
+cy/oesoedd/britons	6546	66	0	0	7	19	139	1	1	3
 cy/oesoedd/glyndwr	16895	104	0	0	9	565	112	1	46	79
 cy/oesoedd/industrial	14864	220	0	0	6	132	259	1	13	17
 cy/oesoedd/kings	5512	85	0	0	7	0	108	1	0	0
@@ -3991,7 +3994,7 @@ cy/trefi/holywell	6063	30	0	0	4	343	18	1	47	40
 cy/trefi/kenfig	6152	36	0	0	4	281	13	1	46	26
 cy/trefi/kidwelly	6246	31	0	0	4	322	22	1	42	38
 cy/trefi/knighton	5026	36	0	0	4	222	12	1	35	21
-cy/trefi/lampeter	5513	26	0	0	4	272	12	1	39	29
+cy/trefi/lampeter	5557	26	0	0	4	272	13	1	39	29
 cy/trefi/laugharne	6300	29	0	0	4	297	19	1	40	34
 cy/trefi/llanarthne	5934	28	0	0	4	344	18	1	52	36
 cy/trefi/llanbadarn-fawr	3976	35	0	0	4	147	24	1	19	16
@@ -4031,7 +4034,7 @@ cy/trefi/llantrisant	6429	38	0	0	4	329	18	1	45	36
 cy/trefi/llantwit-major	6260	31	0	0	4	369	20	1	45	45
 cy/trefi/llanuwchllyn	8476	31	0	0	4	474	21	1	58	57
 cy/trefi/llanwddyn	6772	27	0	0	4	378	16	1	46	45
-cy/trefi/llanwrtyd-wells	5796	36	0	0	4	251	13	1	38	24
+cy/trefi/llanwrtyd-wells	5826	36	0	0	4	251	14	1	38	24
 cy/trefi/llanybydder	6527	25	0	0	4	344	17	1	42	41
 cy/trefi/llanymynech	5965	30	0	0	4	250	19	1	32	28
 cy/trefi/llanystumdwy	6134	29	0	0	4	304	19	1	41	34
@@ -4172,8 +4175,8 @@ en/3d/harlech	305	1	0	0	0	0	2	1	0	0
 en/3d/pentre-ifan	304	1	0	0	0	0	2	1	0	0
 en/3d/strata-florida	321	1	0	0	0	0	2	1	0	0
 en/3d/sycharth	370	1	0	0	0	0	2	1	0	0
-en/ages/ancient	8875	42	0	0	6	292	94	1	29	37
-en/ages/britons	6900	66	0	0	7	19	137	1	1	3
+en/ages/ancient	8901	42	0	0	6	292	95	1	29	37
+en/ages/britons	6962	66	0	0	7	19	139	1	1	3
 en/ages/glyndwr	18151	104	0	0	9	574	112	1	47	80
 en/ages/industrial	15093	220	0	0	6	132	259	1	13	17
 en/ages/kings	5791	85	0	0	7	0	108	1	0	0
@@ -7256,6 +7259,7 @@ en/places/long-barrows-of-gwernyfed-and-llanigon	9141	34	0	0	6	426	11	1	42	61
 en/places/long-barrows-of-talgarth-and-llangors	8178	30	0	0	6	475	12	1	39	75
 en/places/loughor-castle	4151	25	0	0	10	208	9	1	35	20
 en/places/machynlleth	6957	46	0	0	9	285	13	1	30	38
+en/places/maen-cattwg-and-the-cup-marked-stones-of-glamorgan	8029	31	0	0	6	455	10	1	42	68
 en/places/maen-chwyf-and-the-stones-of-rhosybol	8046	36	0	0	6	515	10	1	54	71
 en/places/maen-llia-standing-stone	6866	34	0	0	7	410	10	1	66	39
 en/places/maen-y-bardd-and-the-stones-of-tal-y-fan	6997	34	0	0	6	358	11	1	49	41
@@ -7387,12 +7391,14 @@ en/places/st-michaels-college-llandaff	5901	30	1	0	6	298	8	1	27	46
 en/places/st-quintins-castle	6964	29	0	0	10	353	9	1	67	28
 en/places/stadiwm	7705	46	0	0	5	519	15	1	53	67
 en/places/standing-stones-and-crosses-of-dewisland	8709	33	0	0	7	459	11	1	46	62
+en/places/standing-stones-of-cilycwm-and-mynydd-mallaen	8450	33	0	0	7	539	12	1	41	82
 en/places/standing-stones-of-east-anglesey	8459	34	0	0	7	560	11	1	60	73
 en/places/standing-stones-of-eifionydd	5933	31	0	0	7	321	10	1	39	39
 en/places/standing-stones-of-glynllifon	7487	32	0	0	7	403	10	1	43	54
 en/places/standing-stones-of-hayscastle-and-wolfscastle	10493	34	0	0	7	697	10	1	56	104
 en/places/standing-stones-of-llanfechell	8013	31	0	0	7	420	11	1	52	48
 en/places/standing-stones-of-maenclochog	9834	34	0	0	7	680	12	1	61	104
+en/places/standing-stones-of-myddfai-dyffryn-cennen-and-caeo	7996	31	0	0	7	453	13	1	40	67
 en/places/standing-stones-of-mynachlog-ddu	8921	34	0	0	7	539	9	1	52	76
 en/places/standing-stones-of-the-alaw	7037	35	0	0	7	371	11	1	56	38
 en/places/stdavids	10841	66	0	0	7	492	41	1	56	63
@@ -8132,7 +8138,7 @@ en/towns/holywell	6501	30	0	0	4	343	18	1	47	40
 en/towns/kenfig	6403	36	0	0	4	281	13	1	46	26
 en/towns/kidwelly	6771	31	0	0	4	322	22	1	42	38
 en/towns/knighton	5261	36	0	0	4	222	12	1	35	21
-en/towns/lampeter	6094	26	0	0	4	272	12	1	39	29
+en/towns/lampeter	6141	26	0	0	4	272	13	1	39	29
 en/towns/laugharne	6483	29	0	0	4	297	19	1	40	34
 en/towns/llanarthne	6554	28	0	0	4	344	18	1	52	36
 en/towns/llanbadarn-fawr	4207	35	0	0	4	147	24	1	19	16
@@ -8172,7 +8178,7 @@ en/towns/llantrisant	6853	38	0	0	4	329	18	1	45	36
 en/towns/llantwit-major	6785	31	0	0	4	369	20	1	45	45
 en/towns/llanuwchllyn	8972	31	0	0	4	474	21	1	58	57
 en/towns/llanwddyn	6916	27	0	0	4	378	16	1	46	45
-en/towns/llanwrtyd-wells	6064	36	0	0	4	251	13	1	38	24
+en/towns/llanwrtyd-wells	6095	36	0	0	4	251	14	1	38	24
 en/towns/llanybydder	6791	25	0	0	4	344	17	1	42	41
 en/towns/llanymynech	6634	30	0	0	4	250	19	1	32	28
 en/towns/llanystumdwy	6866	29	0	0	4	304	19	1	41	34

@@ -2,6 +2,12 @@
 # (Welsh captions: tools/gallery_cy.json; left out: tools/gallery_skip.json).
 # id -> (Commons file name, author, licence, licence link, what it shows EN, CY, width, height)
 GALLERY = {
+# Monuments of Wales, batch 30: pictures in the text (src/place_long_monuments_62.py, _63.py), 24 December 2026
+ 'mon-troedrhiwhir-stone': ('Gwenffrwd Menhir or Troed-rhiw-hir Standing Stone - geograph.org.uk - 7577378.jpg', 'Adrian Dust', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The Troedrhiwhir standing stone in its sheepfold above the Gwenfrwdd', 'Maen hir Troedrhiwhir yn ei gorlan uwchben y Gwenfrwdd', 750, 1000),
+ 'mon-mynydd-mallaen-stone': ('Mynydd Mallaen Standing Stone - geograph.org.uk - 8435669.jpg', 'Hugh Venables', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The Mynydd Mallaen standing stone on the open moor', 'Maen hir Mynydd Mallaen ar y rhos agored', 1000, 666),
+ 'mon-bryngwyn-stone': ('Bryngwyn or Sythfaen Standing Stone - geograph.org.uk - 3571732.jpg', 'Adrian Dust', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The Bryngwyn standing stone near Llandeilo, broken and mended', 'Maen hir Bryngwyn ger Llandeilo, wedi’i dorri a’i drwsio', 480, 640),
+ 'mon-ffairfach-stone': ('Ffairfach Standing Stone - geograph.org.uk - 2531035.jpg', 'Nigel Davies', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The Ffairfach standing stone, with Llandeilo beyond', 'Maen hir Ffair-fach, gyda Llandeilo y tu hwnt', 1000, 750),
+ 'mon-nant-cilgwyn-stone': ('Maenhir Nant Cilgwyn - Nant Cilgwyn Standing Stone - geograph.org.uk - 7201730.jpg', 'Alan Richards', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The quartzite standing stone above the Nant Cilgwyn in the hills of Caeo', 'Y maen hir cwarts uwchben Nant Cilgwyn ym mryniau Caeo', 1000, 750),
 # Monuments of Wales, batch 29: pictures in the text (src/place_long_monuments_59.py, _60.py, _61.py), 24 December 2026
  'mon-mynydd-bach-trecastell': ('Mynydd Bach - Stone Circle (geograph 6421749).jpg', 'Adrian Dust', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'One of the two stone circles on Mynydd Bach Trecastell', 'Un o’r ddau gylch cerrig ar Fynydd Bach Trecastell', 1000, 340),
  'mon-lorfa-circle': ('Cylch cerrig Llorfa - Llorfa stone circle - geograph.org.uk - 7581272.jpg', 'Alan Richards', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The small stone circle of Lorfa, above the Vale of Tawe', 'Cylch cerrig bach Lorfa, uwchben Cwm Tawe', 1000, 750),

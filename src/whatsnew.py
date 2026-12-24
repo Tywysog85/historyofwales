@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-24", "Standing Stones of Cilycwm, Myddfai and Maen Cattwg", "Meini Hirion Cil-y-cwm, Myddfai a Maen Cattwg",
+     "More Monuments of Wales: the standing stones of Cilycwm and the line of cairns and stones across Mynydd Mallaen; the stones of Mynydd Myddfai, Bryngwyn, Ffairfach and Nant Cilgwyn round the middle Tywi; and Maen Cattwg on Gelligaer common, with its forty or so cup marks, and the cup-marked stones of Glamorgan.",
+     "Rhagor o Henebion Cymru: meini hirion Cil-y-cwm a’r llinell o garneddau a meini ar draws Mynydd Mallaen; meini Mynydd Myddfai, Bryngwyn, Ffair-fach a Nant Cilgwyn o gwmpas canol Tywi; a Maen Cattwg ar gomin Gelli-gaer, gyda’i ryw ddeugain nod cwpan, a meini cwpanog Morgannwg.",
+     "place-standing-stones-of-cilycwm-and-mynydd-mallaen.html"),
     ("2026-12-24", "Stone Circles of the Usk, Ty Illtyd and Six Stones", "Cylchoedd Wysg, Tŷ Illtud a Six Stones",
      "More Monuments of Wales: the stone circles of Mynydd Bach Trecastell, Nant Tarw, Waun Llwyd and Lorfa where the Usk begins; the chambered tomb of Ty Illtyd above Llanhamlach with the circles of Brycheiniog; and the Six Stones, Fedw and Y Capel circles of Radnorshire and Montgomeryshire.",
      "Rhagor o Henebion Cymru: cylchoedd cerrig Mynydd Bach Trecastell, Nant Tarw, Waun Llwyd a Lorfa lle mae Wysg yn codi; siambr gladdu Tŷ Illtud uwchben Llanhamlach gyda chylchoedd Brycheiniog; a chylchoedd Six Stones, y Fedw ac Y Capel ym Maesyfed a Threfaldwyn.",
