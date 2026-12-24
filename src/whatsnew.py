@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-24", "Stone Circles of the Usk, Ty Illtyd and Six Stones", "Cylchoedd Wysg, Tŷ Illtud a Six Stones",
+     "More Monuments of Wales: the stone circles of Mynydd Bach Trecastell, Nant Tarw, Waun Llwyd and Lorfa where the Usk begins; the chambered tomb of Ty Illtyd above Llanhamlach with the circles of Brycheiniog; and the Six Stones, Fedw and Y Capel circles of Radnorshire and Montgomeryshire.",
+     "Rhagor o Henebion Cymru: cylchoedd cerrig Mynydd Bach Trecastell, Nant Tarw, Waun Llwyd a Lorfa lle mae Wysg yn codi; siambr gladdu Tŷ Illtud uwchben Llanhamlach gyda chylchoedd Brycheiniog; a chylchoedd Six Stones, y Fedw ac Y Capel ym Maesyfed a Threfaldwyn.",
+     "place-stone-circles-of-the-usk-headwaters.html"),
     ("2026-12-24", "Seventeen more early saints placed on their pages", "Dau sant ar bymtheg arall ar eu tudalennau",
      "Seventeen more early saints of Wales are now told on their family and area pages: among them Belyau of Llanfilo on the Saints of Brycheiniog, Tydiwg of Dixton on the Saints of Cardiff and Gwent, Cwyan of Llanguian on the Saints of Gower, Euddog of Llaneuddog on the Saints of Anglesey, Bishop Cynog on the Padarn page, Buan of Bodfuan on the Llywarch Hen page and Gwainerth of St Weonard’s on the Dyfrig page.",
      "Mae dau sant ar bymtheg arall o seintiau cynnar Cymru bellach ar dudalennau eu teuluoedd a’u hardaloedd: yn eu plith Belyau Llanfilo ar dudalen Saint Brycheiniog, Tydiwg Llandydiwg ar dudalen Saint Caerdydd a Gwent, Cwyan Llanguian ar dudalen Saint Gŵyr, Euddog Llaneuddog ar dudalen Saint Môn, yr Esgob Cynog ar dudalen Padarn, Buan Bodfuan ar dudalen Llywarch Hen a Gwainerth St Weonard’s ar dudalen Dyfrig.",

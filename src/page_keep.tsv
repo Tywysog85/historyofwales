@@ -1715,6 +1715,7 @@ cy/lleoedd/school-of-dewi-at-st-davids	7168	34	1	0	7	364	8	1	36	52
 cy/lleoedd/segontium	7144	54	0	0	5	282	25	1	31	38
 cy/lleoedd/senedd	5461	46	0	0	5	279	22	1	22	42
 cy/lleoedd/senghennydd	4081	35	0	0	6	162	21	1	21	19
+cy/lleoedd/six-stones-the-fedw-and-y-capel-circles	9958	36	0	0	7	493	11	1	40	78
 cy/lleoedd/skenfrith-castle	6859	34	0	0	10	310	10	1	61	23
 cy/lleoedd/slate-museum	5887	32	0	0	7	428	8	1	52	55
 cy/lleoedd/sling-and-the-stones-of-arfon	6313	33	0	0	6	322	10	1	43	37
@@ -1746,6 +1747,7 @@ cy/lleoedd/stone-circles-of-clocaenog-eglwyseg-and-cynwyd	8533	35	0	0	7	407	13	1
 cy/lleoedd/stone-circles-of-llanbrynmair-and-llyn-y-tarw	7871	31	0	0	7	375	12	1	35	55
 cy/lleoedd/stone-circles-of-radnor-and-builth	8264	35	0	0	7	460	12	1	44	64
 cy/lleoedd/stone-circles-of-the-ceredigion-hills	7670	33	0	0	7	361	12	1	37	48
+cy/lleoedd/stone-circles-of-the-usk-headwaters	8123	31	0	0	7	435	12	1	45	58
 cy/lleoedd/stones-and-crosses-of-crymych-and-boncath	8015	36	0	0	7	392	11	1	54	45
 cy/lleoedd/stones-and-crosses-of-dinas	9857	34	0	0	7	569	11	1	48	87
 cy/lleoedd/stones-of-cynwyl-elfed-and-llangeler	8028	33	0	0	6	416	10	1	45	57
@@ -1795,6 +1797,7 @@ cy/lleoedd/tudor-merchants-house-tenby	6116	32	0	0	4	307	12	1	58	23
 cy/lleoedd/twlc-y-filiast-llangynog	6565	27	0	0	6	345	10	1	52	35
 cy/lleoedd/twmbarlwm	5862	34	0	0	7	265	11	1	46	23
 cy/lleoedd/twthill-castle	6487	35	0	0	10	342	9	1	55	34
+cy/lleoedd/ty-illtyd-and-the-circles-of-brycheiniog	9100	31	0	0	6	485	11	1	40	75
 cy/lleoedd/ty-mawr-standing-stone	6137	25	0	0	7	378	10	1	52	42
 cy/lleoedd/ty-newydd-chambered-tomb	5851	23	0	0	6	317	10	1	44	34
 cy/lleoedd/tyddyn-bleiddyn-and-ffynnon-fair-cefn	6999	31	0	0	6	352	9	1	46	45
@@ -2394,8 +2397,8 @@ cy/mabinogion/peredur	4948	26	1	0	6	132	12	1	23	11
 cy/mabinogion/pwyll	3686	29	1	0	8	33	12	1	7	2
 cy/mabinogion/rhonabwy	5417	25	1	0	6	205	11	1	34	19
 cy/mabinogion/taliesin	5541	25	1	0	7	148	13	1	19	17
-cy/oesoedd/ancient	8684	42	0	0	6	284	93	1	28	36
-cy/oesoedd/britons	6432	66	0	0	7	19	135	1	1	3
+cy/oesoedd/ancient	8705	42	0	0	6	284	94	1	28	36
+cy/oesoedd/britons	6488	66	0	0	7	19	137	1	1	3
 cy/oesoedd/glyndwr	16895	104	0	0	9	565	112	1	46	79
 cy/oesoedd/industrial	14864	220	0	0	6	132	259	1	13	17
 cy/oesoedd/kings	5512	85	0	0	7	0	108	1	0	0
@@ -4169,8 +4172,8 @@ en/3d/harlech	305	1	0	0	0	0	2	1	0	0
 en/3d/pentre-ifan	304	1	0	0	0	0	2	1	0	0
 en/3d/strata-florida	321	1	0	0	0	0	2	1	0	0
 en/3d/sycharth	370	1	0	0	0	0	2	1	0	0
-en/ages/ancient	8848	42	0	0	6	292	93	1	29	37
-en/ages/britons	6843	66	0	0	7	19	135	1	1	3
+en/ages/ancient	8875	42	0	0	6	292	94	1	29	37
+en/ages/britons	6900	66	0	0	7	19	137	1	1	3
 en/ages/glyndwr	18151	104	0	0	9	574	112	1	47	80
 en/ages/industrial	15093	220	0	0	6	132	259	1	13	17
 en/ages/kings	5791	85	0	0	7	0	108	1	0	0
@@ -7368,6 +7371,7 @@ en/places/school-of-dewi-at-st-davids	7775	34	1	0	7	364	8	1	36	52
 en/places/segontium	7532	54	0	0	5	282	25	1	31	38
 en/places/senedd	5578	46	0	0	5	279	22	1	22	42
 en/places/senghennydd	4234	35	0	0	6	162	21	1	21	19
+en/places/six-stones-the-fedw-and-y-capel-circles	10286	36	0	0	7	493	11	1	40	78
 en/places/skenfrith-castle	7006	34	0	0	10	310	10	1	61	23
 en/places/slate-museum	6168	32	0	0	7	428	8	1	52	55
 en/places/sling-and-the-stones-of-arfon	6351	33	0	0	6	322	10	1	43	37
@@ -7399,6 +7403,7 @@ en/places/stone-circles-of-clocaenog-eglwyseg-and-cynwyd	8730	35	0	0	7	407	13	1	
 en/places/stone-circles-of-llanbrynmair-and-llyn-y-tarw	8175	31	0	0	7	375	12	1	35	55
 en/places/stone-circles-of-radnor-and-builth	8451	35	0	0	7	460	12	1	44	64
 en/places/stone-circles-of-the-ceredigion-hills	7991	33	0	0	7	361	12	1	37	48
+en/places/stone-circles-of-the-usk-headwaters	8351	31	0	0	7	435	12	1	45	58
 en/places/stones-and-crosses-of-crymych-and-boncath	8081	36	0	0	7	392	11	1	54	45
 en/places/stones-and-crosses-of-dinas	9926	34	0	0	7	569	11	1	48	87
 en/places/stones-of-cynwyl-elfed-and-llangeler	8091	33	0	0	6	416	10	1	45	57
@@ -7448,6 +7453,7 @@ en/places/tudor-merchants-house-tenby	6327	32	0	0	4	307	12	1	58	23
 en/places/twlc-y-filiast-llangynog	6879	27	0	0	6	345	10	1	52	35
 en/places/twmbarlwm	6242	34	0	0	7	265	11	1	46	23
 en/places/twthill-castle	6907	35	0	0	10	342	9	1	55	34
+en/places/ty-illtyd-and-the-circles-of-brycheiniog	9399	31	0	0	6	485	11	1	40	75
 en/places/ty-mawr-standing-stone	6319	25	0	0	7	378	10	1	52	42
 en/places/ty-newydd-chambered-tomb	5952	23	0	0	6	317	10	1	44	34
 en/places/tyddyn-bleiddyn-and-ffynnon-fair-cefn	7247	31	0	0	6	352	9	1	46	45

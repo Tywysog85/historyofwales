@@ -2,6 +2,11 @@
 # (Welsh captions: tools/gallery_cy.json; left out: tools/gallery_skip.json).
 # id -> (Commons file name, author, licence, licence link, what it shows EN, CY, width, height)
 GALLERY = {
+# Monuments of Wales, batch 29: pictures in the text (src/place_long_monuments_59.py, _60.py, _61.py), 24 December 2026
+ 'mon-mynydd-bach-trecastell': ('Mynydd Bach - Stone Circle (geograph 6421749).jpg', 'Adrian Dust', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'One of the two stone circles on Mynydd Bach Trecastell', 'Un o’r ddau gylch cerrig ar Fynydd Bach Trecastell', 1000, 340),
+ 'mon-lorfa-circle': ('Cylch cerrig Llorfa - Llorfa stone circle - geograph.org.uk - 7581272.jpg', 'Alan Richards', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The small stone circle of Lorfa, above the Vale of Tawe', 'Cylch cerrig bach Lorfa, uwchben Cwm Tawe', 1000, 750),
+ 'mon-manest-court': ('Manest Court - geograph.org.uk - 382105.jpg', 'Gerry Lewis', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'Manest Court, the farm of Mannest above Llanhamlach, on whose land Ty Illtyd lies', 'Manest Court, fferm Mannest uwchben Llanhamlach, y mae Tŷ Illtud ar ei thir', 640, 425),
+ 'mon-y-capel-circle': ('Stone circle on the hill crown - geograph.org.uk - 6941649.jpg', 'Jeremy Bolwell', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'Y Capel stone circle on the crown of the hill south-west of Llanllugan', 'Cylch cerrig Y Capel ar gopa’r bryn i’r de-orllewin o Lanllugan', 640, 480),
 # Monuments of Wales, batch 28: pictures in the text (src/place_long_monuments_56.py, _57.py, _58.py), 24 December 2026
  'mon-rhos-y-beddau-row': ('Rhos y Beddau prehistoric stone row - geograph.org.uk - 6413642.jpg', 'Sandy Gerrard', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The avenue of stones at Rhos y Beddau, running up the valley from the circle', 'Rhodfa’r meini yn Rhos y Beddau, yn rhedeg i fyny’r cwm o’r cylch', 1000, 579),
  'mon-upper-tanat': ('Upper reaches of the Afon Tanat - geograph.org.uk - 8002905.jpg', 'Richard Law', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The young Tanat in the moorland near Pen Cerrig, above Pennant Melangell', 'Y Danad ifanc yn y rhostir ger Pen Cerrig, uwchben Pennant Melangell', 1000, 750),
