@@ -35,16 +35,6 @@ texts/prydydd-moch-canu-dafydd
 texts/prydydd-moch-canu-i-dduw
 texts/prydydd-moch-canu-mawr
 texts/prydydd-moch-rhys-gryg
-texts/red-awstin
-texts/red-cronicl
-texts/red-delw
-texts/red-diarhebion
-texts/red-gildas
-texts/red-gramadeg
-texts/red-hwsmonaeth
-texts/red-llychlyn
-texts/red-nef
-texts/red-tri-dyn
 texts/walter-map
 visit/brecon
 visit/cardiff

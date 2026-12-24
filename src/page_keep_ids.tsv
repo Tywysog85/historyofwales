@@ -3347,16 +3347,16 @@ cy/testunau/prydydd-moch-marwnad-iorwerth	s06974acc s432a4384 s53547bf2 s5cae15d
 cy/testunau/prydydd-moch-marwnad-maredudd	s094655dd s13dcb94c s1448cbc1 s2466e6a8 s432a4384 s4bd13282 s4e9a04d1 s621fd889 s660c59cf s87eef8e2 s8a4abb00 s8aee0880 s8b4e5141 s8bed9a5e s8e54c47a s981debad sa62f979b sa6967d69 sa935ea09 saeb6b968 sb0088fa2 sc02843b2 sc311f84e sc42f4e5b sd778093e se121dc20 se84b2e5e seceb180b see408010 sf43c2221
 cy/testunau/prydydd-moch-rhodri-antyrron	s432a4384 s43e3a52e s4f20ebc1 s5f10a0b3 s6dcf23ac s702dc7ee s83c03252 sb73fc08a sbfae578d sc006bc05 sd778093e se121dc20 se2242d7c se3f68af1 se84b2e5e
 cy/testunau/prydydd-moch-rhys-gryg	s432a4384 sd778093e se121dc20 se84b2e5e
-cy/testunau/red-awstin	s765ced86
-cy/testunau/red-cronicl	s765ced86
-cy/testunau/red-delw	s765ced86
-cy/testunau/red-diarhebion	s765ced86
-cy/testunau/red-gildas	s765ced86
-cy/testunau/red-gramadeg	s765ced86
-cy/testunau/red-hwsmonaeth	s765ced86
-cy/testunau/red-llychlyn	s765ced86
-cy/testunau/red-nef	s765ced86
-cy/testunau/red-tri-dyn	s765ced86
+cy/testunau/red-awstin	s1a5538cd s1f7102ec s22756391 s263a1d26 s6f72c368 s74364e30 s765ced86 s841e9b69 sb1e84309 sd322e4a3
+cy/testunau/red-cronicl	s049dd9e5 s0a1766fa s137c8631 s1769ec7f s4a8594f1 s500a6a17 s5d6cb7d9 s765ced86 s88021da1 s99b719ea sa2790072 sa45e94ff sb39f58f8 sc0f1369c se9120de4 sf5261e96
+cy/testunau/red-delw	s049dd9e5 s0880f6f8 s0a1766fa s1e7f344a s41bd9ac8 s500a6a17 s6b14dd6a s765ced86 sa45e94ff sab47b8af sb39f58f8 sc0f1369c sd34d56c5
+cy/testunau/red-diarhebion	s0df3ef50 s20f6675d s41d57b2e s41f202a3 s45c7d907 s4b86b0f4 s740ff4aa s765ced86 s9d31a08d sb39f58f8 sd3aa00f7 secda1600 sfb49626c
+cy/testunau/red-gildas	s18615aa5 s2611918a s263a1d26 s27ac9cbb s3c9e6aba s57e67a83 s58ec5724 s6c7b648b s6e7b3b71 s74364e30 s765ced86 s841e9b69 s8bb4244e sa81a4ee9 sb1e84309 sdb71c885 sfd416649 sfedbbbaa
+cy/testunau/red-gramadeg	s0d6e0e34 s1597d0af s21784003 s41f202a3 s41f848f6 s4b86b0f4 s51f9ce47 s5c683a7d s765ced86 s9d31a08d s9db0f2e7 sacae407a se74984f5 sec3159d2
+cy/testunau/red-hwsmonaeth	s0df3ef50 s4b86b0f4 s4fc4801c s5694d33c s765ced86 sb0de530f sb39f58f8 sd3aa00f7 sda23523b sfeeb42a9
+cy/testunau/red-llychlyn	s049dd9e5 s0880f6f8 s0a1766fa s12ab5f0f s500a6a17 s5d6cb7d9 s765ced86 s88021da1 s8ca9adcd s9015b292 s95eb1bdd sa45e94ff sb39f58f8
+cy/testunau/red-nef	s18615aa5 s22756391 s263a1d26 s4c734e43 s74364e30 s765ced86 s841e9b69 s8bb4244e sb1e84309 sd322e4a3 sd8fe26f7 sfc918342
+cy/testunau/red-tri-dyn	s1a5538cd s263a1d26 s284a2dd8 s4c734e43 s6b2091a2 s6f72c368 s74364e30 s765ced86 s8f7f4f58 sb1e84309 sc3044480
 cy/testunau/rhagoriaeth-gwallawg	s0a32d336 s1d13f030 s2646a90f s378d1778 s557d5e32 s55b75dcd s5d687bab s68e266e5 s8aff2754 sa6e2d17f sa7533f22 sb1656beb sb30fbbfa sb8bc506e sc13b217e scd38dd15 sd8aad6ae se97170f8 sf7044161
 cy/testunau/rhieingerdd-efa	s011b6740 s0cba1f7f s0e29bf73 s345a309c s3f3c67f1 s4037c6b3 s432a4384 s5073df77 s5b763445 s8299cc49 s8a4abb00 s8db023e1 s8e03b761 s9142360a sba12d146 sc3e06fdb sda8f3bf7 se78ce16c se84b2e5e se99c8d01 sebf330c2 seefb6c56 sfaace7a5
 cy/testunau/rhydyrchafwy-duw	s0f8f31bc s439105df s557d5e32 s5b8460d5 s9cc929d7 sa13ae11b scd38dd15 sd1d3defd sdb107a6f sf7044161
@@ -6986,16 +6986,16 @@ en/texts/prydydd-moch-marwnad-iorwerth	s06974acc s432a4384 s53547bf2 s5cae15db s
 en/texts/prydydd-moch-marwnad-maredudd	s094655dd s13dcb94c s1448cbc1 s2466e6a8 s432a4384 s4bd13282 s4e9a04d1 s621fd889 s660c59cf s87eef8e2 s8a4abb00 s8aee0880 s8b4e5141 s8bed9a5e s8e54c47a s981debad sa62f979b sa6967d69 sa935ea09 saeb6b968 sb0088fa2 sc02843b2 sc311f84e sc42f4e5b sd778093e se121dc20 se84b2e5e seceb180b see408010 sf43c2221
 en/texts/prydydd-moch-rhodri-antyrron	s432a4384 s43e3a52e s4f20ebc1 s5f10a0b3 s6dcf23ac s702dc7ee s83c03252 sb73fc08a sbfae578d sc006bc05 sd778093e se121dc20 se2242d7c se3f68af1 se84b2e5e
 en/texts/prydydd-moch-rhys-gryg	s432a4384 sd778093e se121dc20 se84b2e5e
-en/texts/red-awstin	s765ced86
-en/texts/red-cronicl	s765ced86
-en/texts/red-delw	s765ced86
-en/texts/red-diarhebion	s765ced86
-en/texts/red-gildas	s765ced86
-en/texts/red-gramadeg	s765ced86
-en/texts/red-hwsmonaeth	s765ced86
-en/texts/red-llychlyn	s765ced86
-en/texts/red-nef	s765ced86
-en/texts/red-tri-dyn	s765ced86
+en/texts/red-awstin	s1a5538cd s1f7102ec s22756391 s263a1d26 s6f72c368 s74364e30 s765ced86 s841e9b69 sb1e84309 sd322e4a3
+en/texts/red-cronicl	s049dd9e5 s0a1766fa s137c8631 s1769ec7f s4a8594f1 s500a6a17 s5d6cb7d9 s765ced86 s88021da1 s99b719ea sa2790072 sa45e94ff sb39f58f8 sc0f1369c se9120de4 sf5261e96
+en/texts/red-delw	s049dd9e5 s0880f6f8 s0a1766fa s1e7f344a s41bd9ac8 s500a6a17 s6b14dd6a s765ced86 sa45e94ff sab47b8af sb39f58f8 sc0f1369c sd34d56c5
+en/texts/red-diarhebion	s0df3ef50 s20f6675d s41d57b2e s41f202a3 s45c7d907 s4b86b0f4 s740ff4aa s765ced86 s9d31a08d sb39f58f8 sd3aa00f7 secda1600 sfb49626c
+en/texts/red-gildas	s18615aa5 s2611918a s263a1d26 s27ac9cbb s3c9e6aba s57e67a83 s58ec5724 s6c7b648b s6e7b3b71 s74364e30 s765ced86 s841e9b69 s8bb4244e sa81a4ee9 sb1e84309 sdb71c885 sfd416649 sfedbbbaa
+en/texts/red-gramadeg	s0d6e0e34 s1597d0af s21784003 s41f202a3 s41f848f6 s4b86b0f4 s51f9ce47 s5c683a7d s765ced86 s9d31a08d s9db0f2e7 sacae407a se74984f5 sec3159d2
+en/texts/red-hwsmonaeth	s0df3ef50 s4b86b0f4 s4fc4801c s5694d33c s765ced86 sb0de530f sb39f58f8 sd3aa00f7 sda23523b sfeeb42a9
+en/texts/red-llychlyn	s049dd9e5 s0880f6f8 s0a1766fa s12ab5f0f s500a6a17 s5d6cb7d9 s765ced86 s88021da1 s8ca9adcd s9015b292 s95eb1bdd sa45e94ff sb39f58f8
+en/texts/red-nef	s18615aa5 s22756391 s263a1d26 s4c734e43 s74364e30 s765ced86 s841e9b69 s8bb4244e sb1e84309 sd322e4a3 sd8fe26f7 sfc918342
+en/texts/red-tri-dyn	s1a5538cd s263a1d26 s284a2dd8 s4c734e43 s6b2091a2 s6f72c368 s74364e30 s765ced86 s8f7f4f58 sb1e84309 sc3044480
 en/texts/rhagoriaeth-gwallawg	s0a32d336 s1d13f030 s2646a90f s378d1778 s557d5e32 s55b75dcd s5d687bab s68e266e5 s8aff2754 sa6e2d17f sa7533f22 sb1656beb sb30fbbfa sb8bc506e sc13b217e scd38dd15 sd8aad6ae se97170f8 sf7044161
 en/texts/rhieingerdd-efa	s011b6740 s0cba1f7f s0e29bf73 s345a309c s3f3c67f1 s4037c6b3 s432a4384 s5073df77 s5b763445 s8299cc49 s8a4abb00 s8db023e1 s8e03b761 s9142360a sba12d146 sc3e06fdb sda8f3bf7 se78ce16c se84b2e5e se99c8d01 sebf330c2 seefb6c56 sfaace7a5
 en/texts/rhydyrchafwy-duw	s0f8f31bc s439105df s557d5e32 s5b8460d5 s9cc929d7 sa13ae11b scd38dd15 sd1d3defd sdb107a6f sf7044161
