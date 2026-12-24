@@ -2,6 +2,10 @@
 # (Welsh captions: tools/gallery_cy.json; left out: tools/gallery_skip.json).
 # id -> (Commons file name, author, licence, licence link, what it shows EN, CY, width, height)
 GALLERY = {
+# Monuments of Wales, batch 38: pictures in the text (src/place_long_monuments_87.py, _88.py), 24 December 2026
+ 'mon-pant-serthfa-row': ('Pant Serthfa prehistoric stone row - geograph.org.uk - 6413427.jpg', 'Sandy Gerrard', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The Pant Serthfa stone row, above Dyffryn Crawnon', 'Rhes feini Pant Serthfa, uwchlaw Dyffryn Crawnon', 1024, 576),
+ 'mon-maen-richard': ('Maen Richard - geograph.org.uk - 7960811.jpg', 'Alan Hughes', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'Maen Richard on Mynydd Epynt', 'Maen Richard ar Fynydd Epynt', 1280, 960),
+ 'mon-mynydd-illtud-stone': ('Mynydd Illtud Standing Stone - geograph.org.uk - 6740997.jpg', 'Sandy Gerrard', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The standing stone on Mynydd Illtud', 'Y maen hir ar Fynydd Illtud', 1280, 720),
 # Monuments of Wales, batch 37: pictures in the text (src/place_long_monuments_84.py, _85.py), 24 December 2026
  'mon-saith-maen-row': ('Saith Maen, WSW prehistoric stone row - geograph.org.uk - 6413698.jpg', 'Sandy Gerrard', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The small stones of the Saith Maen row on the moor above Llanafanfawr', 'Meini bach rhes Saith Maen ar y rhos uwchben Llanafan Fawr', 1000, 612),
  'mon-rhos-y-gelynnen-row': ('Rhos y Gelynnen prehistoric stone row - geograph.org.uk - 6413686.jpg', 'Sandy Gerrard', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The Rhos y Gelynnen stone row, near Rhayader', 'Rhes feini Rhos y Gelynnen, ger Rhaeadr Gwy', 1000, 588),

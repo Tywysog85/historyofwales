@@ -293,6 +293,10 @@ LONG["standing-stones-of-llywel-and-the-cray"] = _page([
 
     ("-> place-stone-circles-of-the-usk-headwaters.html | The Stone Circles of the Usk Headwaters",
      "-> place-stone-circles-of-the-usk-headwaters.html | Cylchoedd Cerrig Blaenau Wysg a’r Mynydd Du"),
+    ("-> place-fish-stone-and-the-standing-stones-of-crickhowell.html | The Fish Stone and the Standing Stones of Crickhowell",
+     "-> place-fish-stone-and-the-standing-stones-of-crickhowell.html | Y Fish Stone a Meini Hirion Crucywel"),
+    ("-> place-standing-stones-of-llangynidr-talybont-and-llanhamlach.html | The Standing Stones of Llangynidr, Talybont and Llanhamlach",
+     "-> place-standing-stones-of-llangynidr-talybont-and-llanhamlach.html | Meini Hirion Llangynidr, Tal-y-bont a Llanhamlach"),
     ("-> place-cerrig-duon-stone-circle.html | Cerrig Duon Stone Circle",
      "-> place-cerrig-duon-stone-circle.html | Cylch Cerrig Duon"),
     ("-> place-maen-llia-standing-stone.html | Maen Llia",
