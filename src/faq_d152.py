@@ -234,7 +234,7 @@ FAQ = {
         ("What was special about Builth Road station?",
          "Builth Road, a mile and a quarter north of Builth Wells, stood on two levels where the London and North Western Railway’s Central Wales line crossed the Mid-Wales on a bridge. The Mid-Wales platforms were at the Low Level and the Central Wales platforms at the High Level, and a lift carried luggage, parcels and mail between them.",
          "Beth oedd yn arbennig am orsaf Builth Road?",
-         "Safai Builth Road, filltir a chwarter i’r gogledd o Lanfair-ym-Muallt, ar ddwy lefel, lle croesai lein Canol Cymru y London and North Western Railway dros y Mid-Wales ar bont. Roedd platfformau’r Mid-Wales ar y Lefel Isel a phlatfformau lein Canol Cymru ar y Lefel Uchel, a chariai lifft fagiau, parseli a phost rhyngddynt."),
+         "Safai Builth Road, filltir a chwarter i’r gogledd o Lanfair-ym-Muallt, ar ddwy lefel, lle croesai lein Calon Cymru y London and North Western Railway dros y Mid-Wales ar bont. Roedd platfformau’r Mid-Wales ar y Lefel Isel a phlatfformau lein Calon Cymru ar y Lefel Uchel, a chariai lifft fagiau, parseli a phost rhyngddynt."),
         ("Which kings travelled on the Mid-Wales Railway?",
          "In July 1904 King Edward VII and Queen Alexandra travelled over the line to Rhayader to open the Birmingham waterworks in the Elan Valley. In July 1920 King George V travelled down it to Talgarth to open the Welsh National Memorial institution there, the last royal journey on the Cambrian.",
          "Pa frenhinoedd a deithiodd ar Reilffordd Canolbarth Cymru?",
