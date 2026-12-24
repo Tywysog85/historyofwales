@@ -1,0 +1,10 @@
+"""In Brief for the monuments page, batch 26, part 52 (24 Dec 2026): the tombs of Graig Fawr, Pontarddulais, and
+Coed-y-Cwm, St Nicholas and Bonvilston (text in src/place_long_monuments_52.py; every fact here is from that page and
+its Cadw and Lewis sources)."""
+
+BRIEF = {
+    "place-graig-fawr-and-coed-y-cwm-tombs.html": dict(
+        en="Two scheduled Neolithic chambered tomb sites of Glamorgan share this page, 35.5 miles apart: the Two Burial Chambers on Graig Fawr by Pontarddulais (GM513) and Coed-y-Cwm Chambered Cairn in the Vale of Glamorgan (GM116). On Graig Fawr, near the river Loughor, two tombs lie less than 3 metres apart, likely under a single mound, and Cadw dates them to about 4,400 to 2,900 BC. Tomb A has two chambers of large upright stones with a possible capstone nearby; Tomb B has two chambers, one of upright stones and one of boulder walling. Coed-y-Cwm lies 0.7 miles west-north-west of Tinkinswood: its ruined chamber is a pitted stone about 2.7 metres long, tilted to the south-west and propped on small stones, with two smaller stones south of it.",
+        cy="Mae dau safle beddrodau siambr Neolithig cofrestredig ym Morgannwg yn rhannu’r dudalen hon, 35.5 milltir oddi wrth ei gilydd: y Ddwy Siambr Gladdu ar Graig Fawr ger Pontarddulais (GM513) a Charnedd Siambr Coed-y-cwm ym Mro Morgannwg (GM116). Ar Graig Fawr, yn agos at afon Llwchwr, mae dau feddrod lai na 3 metr oddi wrth ei gilydd, dan un twmpath yn ôl pob tebyg, ac mae Cadw yn eu dyddio i tua 4,400 i 2,900 CC. Mae gan Feddrod A ddwy siambr o feini mawr unionsyth a maen capan posibl gerllaw; mae gan Feddrod B ddwy siambr, un o feini unionsyth ac un o walio clogfeini. Mae Coed-y-cwm 0.7 milltir i’r gorllewin-gogledd-orllewin o Tinkinswood: maen tyllog tua 2.7 metr o hyd yw ei siambr adfeiliedig, yn gogwyddo tua’r de-orllewin ac wedi’i bropio ar gerrig bach, gyda dau faen llai i’r de ohono.",
+        about=dict(jobTitle=None, events=[], alternateName=["Two Burial Chambers on Graig Fawr", "Graig Fawr burial chambers", "Coed-y-Cwm Chambered Cairn"], homeLocation=["Pontarddulais", "St Nicholas"])),
+}

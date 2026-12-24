@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-24", "Meini Gwyr, the Tombs of Gower and Graig Fawr", "Meini Gwŷr, Beddrodau Gŵyr a Graig Fawr",
+     "More Monuments of Wales: Meini Gwyr, the embanked stone circle by Llanglydwen that Edward Lhuyd saw and old writers called Buarth Arthur, with the henges of Castell Garw and Ffynnon Newydd; the tombs of Gower at Cefn Bryn, in the dunes of Penmaen and on Rhossili Down; and the tombs of Graig Fawr above Pontarddulais and Coed-y-Cwm by St Nicholas.",
+     "Rhagor o Henebion Cymru: Meini Gwŷr, y cylch cerrig ar glawdd ger Llanglydwen a welodd Edward Lhuyd ac a alwodd hen awduron yn Fuarth Arthur, gyda chylchoedd Castell Garw a Ffynnon Newydd; beddrodau Gŵyr ar Gefn Bryn, yn nhwyni Penmaen ac ar Fryn Rhosili; a beddrodau Graig Fawr uwchben Pontarddulais a Choed-y-cwm ger Sain Nicolas.",
+     "place-meini-gwyr-castell-garw-and-ffynnon-newydd.html"),
     ("2026-12-23", "Gwernvale, Beddau Folau and the Cists of Rhayader", "Gwernvale, Beddau Folau a Chistiau Rhaeadr Gwy",
      "More Monuments of Wales from Brycheiniog and Radnorshire: the Gwernvale long cairn by Crickhowell, used for some five hundred years, with Garn Coch and the great capstone of Bailey Bach, and the tombs of Beddau Folau and Clyro Court with the moorland cists above the Elan. The cross of Martin's Haven and Higgon's Well join their Pembrokeshire pages.",
      "Rhagor o Henebion Cymru o Frycheiniog a Maesyfed: carnedd hir Gwernvale ger Crucywel, a ddefnyddiwyd am ryw bum can mlynedd, gyda Garn Goch a maen capan mawr Bailey Bach, a beddrodau Beddau Folau a Clyro Court gyda chistiau’r rhostir uwchben Elan. Mae croes Martin's Haven a Ffynnon Higgon yn ymuno â’u tudalennau yn Sir Benfro.",
