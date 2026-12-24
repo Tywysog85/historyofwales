@@ -134,7 +134,7 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 - [x] Pen-y-Wyrlod Long Barrow (Llanigon; Chambered long barrow; SAM BR012; 52.05176,-3.13195) [A]
 - [x] Penywyrlod Chambered Tomb (Talgarth; Chambered Long Cairn; SAM BR175; 51.97602,-3.23813) [A]
 - [x] Pipton Long Barrow (Bronllys; Long Cairn; SAM BR029; 52.02747,-3.22518) [A]
-- [ ] Ty Illtyd Long Barrow (Llanfrynach; Chambered long barrow; SAM BR011; 51.92855,-3.31263) [A]
+- [x] Ty Illtyd Long Barrow (Llanfrynach; Chambered long barrow; SAM BR011; 51.92855,-3.31263) [A]
 - [x] Ty-Isaf Long Barrow (Talgarth; Chambered long barrow; SAM BR006; 51.95398,-3.19182) [A]
 
 ### Swansea
@@ -154,7 +154,7 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 - [x] Ffynnon-Newydd Standing Stones (Llanegwad; Henge; SAM CM042; 51.86876,-4.18822) [A]
 - [x] Meini Gwyr (Cilymaenllwyd; Henge; SAM CM051; 51.90685,-4.70311) [A]
 - [x] Stone Circle 200m SW of Cerrig Cynant (Llanfair-ar-y-Bryn; Stone Circle; SAM CM225; 52.08260,-3.75093) [B] /en/places/monuments-of-llandovery-and-llangadog (shared page)
-- [ ] Stone Setting on Waun Llwyd (Llanddeusant; Stone Circle; SAM CM260; 51.90530,-3.73311) [A]
+- [x] Stone Setting on Waun Llwyd (Llanddeusant; Stone Circle; SAM CM260; 51.90530,-3.73311) [A]
 
 ### Ceredigion
 - [x] Ffridd Newydd, Stone Circle c.600m NW of (Ceulanamaesmawr; Stone Circle; SAM CD234; 52.50275,-3.91534) [B]
@@ -195,7 +195,7 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 - [x] Ceffig Caerau Stone Circle (Llanbrynmair; Stone Circle; SAM MG066; 52.59122,-3.62107) [A]
 - [x] Cefn Llydan Circle (Tregynon; Stone Circle; SAM MG260; 52.56443,-3.39230) [A]
 - [x] Cefn Wylfre Stone Circle and Round Barrow (Glascwm; Stone Circle; SAM RD177; 52.15111,-3.25829) [A]
-- [ ] Crugian Bach stone circle (Llanwrthwl; Stone Circle; SAM BR274; 52.24943,-3.56656) [A]
+- [x] Crugian Bach stone circle (Llanwrthwl; Stone Circle; SAM BR274; 52.24943,-3.56656) [A]
 - [x] Cursus, Llwyn-Wron (revealed by aerial photography) (Welshpool; Cursus; SAM MG167; 52.63534,-3.15898) [A]
 - [x] Cwm Rhiwiau Stone Circle (Llangynog; Stone Circle; SAM MG263; 52.86423,-3.39883) [A]
 - [x] Fowler's Arm Chair Stone Circle & Round Cairns, Banc Du (Abbey Cwmhir; Stone Circle; SAM RD039; 52.40210,-3.41018) [A]
@@ -203,15 +203,15 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 - [x] Kerry Hill Stone Circle (Kerry; Stone Circle; SAM MG055; 52.46667,-3.24099) [A]
 - [x] Lled Croen-yr-Ych Stone Circle (Llanbrynmair; Stone Circle; SAM MG068; 52.59177,-3.61931) [A]
 - [x] Llyn y Tarw ritual complex (Aberhafesp; Stone Circle; SAM MG258; 52.56729,-3.43932) [A]
-- [ ] Lorfa stone circle (Ystradgynlais; Stone Circle; SAM BR388; 51.82027,-3.76274) [A]
-- [ ] Mynydd Bach-Trecastell Stone Circles (Llywel; Stone Circle; SAM BR069; 51.96591,-3.69975) [A]
-- [ ] Nant Tarw Stone Circles (Llywel; Stone Circle; SAM BR070; 51.91859,-3.71879) [A]
-- [ ] Remains of Blaenau Stone Circle (Llanigon; Stone Circle; SAM BR167; 52.02940,-3.11021) [A]
+- [x] Lorfa stone circle (Ystradgynlais; Stone Circle; SAM BR388; 51.82027,-3.76274) [A]
+- [x] Mynydd Bach-Trecastell Stone Circles (Llywel; Stone Circle; SAM BR069; 51.96591,-3.69975) [A]
+- [x] Nant Tarw Stone Circles (Llywel; Stone Circle; SAM BR070; 51.91859,-3.71879) [A]
+- [x] Remains of Blaenau Stone Circle (Llanigon; Stone Circle; SAM BR167; 52.02940,-3.11021) [A]
 - [x] Rhos-y-Beddau Stone Circle, Avenue and Cairn (Llanrhaeadr-ym-Mochnant; Stone Circle; SAM MG032; 52.86130,-3.39978) [A]
-- [ ] Six Stones Stone Circle (Glascwm; Stone Circle; SAM RD026; 52.15707,-3.22506) [A]
-- [ ] Stone Circle and Round Cairn W of Ynyshir (Trallong; Stone Circle; SAM BR068; 52.03210,-3.57441) [B]
-- [ ] The Fedw Stone Circle 360m W of Llanboidy Wood (Glascwm; Stone Circle; SAM RD027; 52.21321,-3.25538) [B]
-- [ ] Y Capel Stone Circle (Dwyriw; Stone Circle; SAM MG179; 52.58901,-3.47847) [A]
+- [x] Six Stones Stone Circle (Glascwm; Stone Circle; SAM RD026; 52.15707,-3.22506) [A]
+- [x] Stone Circle and Round Cairn W of Ynyshir (Trallong; Stone Circle; SAM BR068; 52.03210,-3.57441) [B]
+- [x] The Fedw Stone Circle 360m W of Llanboidy Wood (Glascwm; Stone Circle; SAM RD027; 52.21321,-3.25538) [B]
+- [x] Y Capel Stone Circle (Dwyriw; Stone Circle; SAM MG179; 52.58901,-3.47847) [A]
 
 ### Swansea
 - [ ] Newton henge, cropmark (Port Eynon; Henge; SAM GM580; 51.57106,-4.24371) [A]

@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-24", "Stone Circles of the Usk, Ty Illtyd and Six Stones", "Cylchoedd Wysg, Tŷ Illtud a Six Stones",
+     "More Monuments of Wales: the stone circles of Mynydd Bach Trecastell, Nant Tarw, Waun Llwyd and Lorfa where the Usk begins; the chambered tomb of Ty Illtyd above Llanhamlach with the circles of Brycheiniog; and the Six Stones, Fedw and Y Capel circles of Radnorshire and Montgomeryshire.",
+     "Rhagor o Henebion Cymru: cylchoedd cerrig Mynydd Bach Trecastell, Nant Tarw, Waun Llwyd a Lorfa lle mae Wysg yn codi; siambr gladdu Tŷ Illtud uwchben Llanhamlach gyda chylchoedd Brycheiniog; a chylchoedd Six Stones, y Fedw ac Y Capel ym Maesyfed a Threfaldwyn.",
+     "place-stone-circles-of-the-usk-headwaters.html"),
     ("2026-12-24", "Rhos y Beddau, Kerry Hill and the Circles of Clwyd", "Rhos y Beddau, Bryniau Ceri a Chylchoedd Clwyd",
      "More Monuments of Wales: the circle and stone avenue of Rhos y Beddau above Llangynog, with the cairn above Lake Vyrnwy; the long cairn of Cwmbiga under Pumlumon, the Kerry Hill circle and the Neolithic cursus by Welshpool; and the stone circles of Clocaenog, the Eglwyseg rocks and Cynwyd.",
      "Rhagor o Henebion Cymru: cylch a rhodfa feini Rhos y Beddau uwchben Llangynog, gyda’r garnedd uwchben Llyn Efyrnwy; carnedd hir Cwmbiga dan Bumlumon, cylch Bryniau Ceri a’r cwrsws Neolithig ger y Trallwng; a chylchoedd cerrig Clocaenog, creigiau Eglwyseg a Chynwyd.",
