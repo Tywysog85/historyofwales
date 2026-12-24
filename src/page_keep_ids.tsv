@@ -2910,18 +2910,18 @@ cy/testunau/benfras-saesneg	s0d7e99c5 s28c865ad s2b0f6ce8 s318aa5a3 s432a4384 s4
 cy/testunau/bid-goch-crib-ceiliog	s26e254d1 s2b3e0cc0 s4854b352 s5fe49e19 s64fda1e1 s928c2fa4 s92bda923 sa37d34bc sb1e84309 sd365a7c7 sde234ca8 se8e805ff se9952548
 cy/testunau/bidiau	s0a32d336 s0dcf6654 s193ecf9c s4854b352 s4e9a04d1 s5ace2da1 s5b763445 sbf338aad sdfc339a7 se3d81382
 cy/testunau/bleddyn	s18c99ea7 s2ed7813f s3cbdd93f s4037c6b3 s432a4384 s44500316 s517ce282 s6ec52d05 s8e03b761 s960b2bc7 sa2cfde52 sb89cc126 sbdb6e322 sbf067235 scd2de1ef sd1ca1dac sd6fed7c1 se834b4f4 se84b2e5e
-cy/testunau/bleddyn-dafydd-ap-gruffudd	s432a4384 sd778093e se84b2e5e
+cy/testunau/bleddyn-dafydd-ap-gruffudd	s24af4b5c s2b56f051 s3525466b s3f28786b s412ade63 s432a4384 s517ce282 s55e17102 s667555ca s7370792e s81d4321a s8bb3f015 s8e65f0d0 sc1321641 sc7f32ec1 sd778093e se84b2e5e
 cy/testunau/bleddyn-dafydd-ap-gruffudd-powys	s432a4384 sd778093e se84b2e5e se99c8d01
-cy/testunau/bleddyn-dafydd-benfras	s432a4384 sdaaf14e3 se84b2e5e
-cy/testunau/bleddyn-goronwy-ab-ednyfed	s2838fb73 s432a4384 sd778093e se84b2e5e
-cy/testunau/bleddyn-gruffudd-ap-iorwerth	s432a4384 se84b2e5e
-cy/testunau/bleddyn-hywel-ap-goronwy	s432a4384 se84b2e5e
+cy/testunau/bleddyn-dafydd-benfras	s217aac03 s28c865ad s3dbf70d2 s3fdc14a6 s432a4384 s4b6e6a9e s7022d8cd s956b2c08 sc424625a sdaaf14e3 sdc50132b sdc6e90b6 se84b2e5e sf55d47a3
+cy/testunau/bleddyn-goronwy-ab-ednyfed	s1986f7e8 s1ff3f5b1 s2838fb73 s432a4384 s570084eb s60cdc9ac s779ff660 s98c3c9d2 s9ceaf622 s9d2d1c53 sa9856834 sd778093e sdc6e90b6 se84b2e5e
+cy/testunau/bleddyn-gruffudd-ap-iorwerth	s1c6c910b s432a4384 s779ff660 s7c3d4068 s83b90590 s9ceaf622 sb087132a sdc50132b sdc6e90b6 sdfe8e0e7 se84b2e5e sebf330c2 sf55d47a3 sf5ffb3bd
+cy/testunau/bleddyn-hywel-ap-goronwy	s24af4b5c s2b56f051 s3f28786b s432a4384 s517ce282 s5700f70a s81d4321a s8bed9a5e s91cfa773 sab80f59a sbc1e8cbe sbfd981a6 sc7f32ec1 se84b2e5e
 cy/testunau/bleddyn-marwnad-dafydd	s432a4384 sd778093e se84b2e5e
 cy/testunau/bleddyn-marwnad-llywelyn	s432a4384 sb005b0dc sd778093e se84b2e5e
-cy/testunau/bleddyn-marwysgafn	s432a4384 se84b2e5e
-cy/testunau/bleddyn-owain-ap-gruffudd	s432a4384 sd778093e se84b2e5e
+cy/testunau/bleddyn-marwysgafn	s1c6c910b s432a4384 s52f33750 s54700cc3 s7c3d4068 s9c536b87 s9ceaf622 sa9856834 sadcd8a8b sdc50132b sdc6e90b6 se84b2e5e
+cy/testunau/bleddyn-owain-ap-gruffudd	s19bcddb0 s24af4b5c s29843314 s2b56f051 s3525466b s412ade63 s432a4384 s5134d029 s517ce282 s667555ca s81d4321a sc1321641 sc32a554e sc7f32ec1 sd778093e se84b2e5e
 cy/testunau/bleddyn-owain-goch	s432a4384 sd778093e se84b2e5e
-cy/testunau/bleddyn-rhys-ap-maredudd	s432a4384 sd778093e se84b2e5e
+cy/testunau/bleddyn-rhys-ap-maredudd	s0d9c6fa3 s17625595 s1aaac50e s24af4b5c s2b56f051 s352969fe s432a4384 s5134d029 s517ce282 s60bd75b2 s8bed9a5e s9171687b sbfd981a6 sc7f32ec1 sd778093e se84b2e5e
 cy/testunau/bleddyn-tri-meib-gruffudd	s432a4384 sb005b0dc sd778093e se84b2e5e
 cy/testunau/bonedd	s0531a497 s1e10880c s23ff5450 s3719cfda s489c4a22 s4cbbbc04 s6179b624 s823a104e s85f15e2c s971e400d sa40159f0 sc15ddf66 sd3efa74e sf9a5796f sfd2d88d0
 cy/testunau/bown	s07da2ef7 s1ad1c9c0 s288d9670 s5256fe47 s9c20f040 sa147b627 sf0e2fbdb sfdd5a366
@@ -3042,15 +3042,15 @@ cy/testunau/eg-gorffowys	s557d5e32 s6179b624 scd38dd15 sf7044161
 cy/testunau/einion-ap-gwgon-llywelyn	s432a4384 s9e9494af sce09595d sd778093e se84b2e5e
 cy/testunau/einion-ap-madog-gruffudd	s432a4384 sd778093e se84b2e5e
 cy/testunau/einion-gwalchmai-adef-nef	s0d2d3ca4 s2c63571a s2f888e02 s432a4384 s5637e5ff s58baa3c0 s5cd2f7e1 s6087da1c s60f5481d s8a4abb00 s9d71cccd sa0196001 sbf641a1b sc5eace21 sc840a137 se834b4f4 se84b2e5e sf4d9b20e
-cy/testunau/einion-gwalchmai-duw-dewin	s432a4384 se84b2e5e
+cy/testunau/einion-gwalchmai-duw-dewin	s19d8ee94 s2e87b55a s2f888e02 s432a4384 s542dd06a s5ae29057 s5ef81ff1 sab35c8ff sb1d70ffe sce560834 se84b2e5e sf42f9c91
 cy/testunau/einion-gwalchmai-llywelyn	s1dcd0d18 s2f888e02 s32142412 s3ac86a33 s432a4384 s4b6e6a9e s5cd2f7e1 s60f5481d s73d5a764 s956b2c08 s9d71cccd s9e9494af saeff9abb sc5eace21 sc840a137 sd778093e se6cd41af se84b2e5e sebf330c2 sf5ce4565
-cy/testunau/einion-gwalchmai-marwnad-nest	s432a4384 sce09595d se84b2e5e
+cy/testunau/einion-gwalchmai-marwnad-nest	s091d9232 s2e87b55a s2f888e02 s302514dd s432a4384 s557b3d03 s5cd2f7e1 s60f5481d s9f5571e9 sab35c8ff sc840a137 sce09595d se84b2e5e
 cy/testunau/einion-gwalchmai-peryf-nef	s018042e7 s091d9232 s2a36ec03 s2f888e02 s3493a3bc s3ef63542 s432a4384 s588a39bc s5ae29057 s5cd2f7e1 s6371b049 s8700e311 s8e03b761 sce560834 sd50872d7 se834b4f4 se84b2e5e
 cy/testunau/einion-wan-dadolwch-dafydd	s080d2062 s1b4c68d2 s1c93b7ea s1eebbe61 s28bba840 s2c63571a s372a6c4f s42a0e232 s432a4384 s6816f6cc s8a4abb00 s8e83b74e s92e88da2 s9d71cccd sa0196001 sbab47e7c sd778093e se834b4f4 se84b2e5e sf82252be
 cy/testunau/einion-wan-gruffudd	s080d2062 s1b4c68d2 s2c63571a s326c303b s372a6c4f s3ed797d7 s42a0e232 s432a4384 s6816f6cc s69951c21 s6cc1b4f6 s8a4abb00 s92e88da2 s9d71cccd sa0196001 sd778093e se834b4f4 se84b2e5e sf82252be
 cy/testunau/einion-wan-llywelyn	s0c8839f9 s1b4c68d2 s1c93b7ea s1eebbe61 s2c63571a s432a4384 s5637e5ff s6816f6cc s806c6a2e s82f48d4d s8a4abb00 s92e88da2 s9e9494af sa0196001 sd778093e se834b4f4 se84b2e5e
 cy/testunau/einion-wan-madog	s02918a1f s26db1f43 s432a4384 s4f4d9e28 s8bcf4ee2 s92e88da2 s934e46c0 s9d71cccd sa4e1f881 sd778093e se84b2e5e sebf330c2 sec501db4 sf82252be sf94d02a0
-cy/testunau/einion-wan-marwnad-llywelyn	s432a4384 s9e9494af sd778093e se84b2e5e
+cy/testunau/einion-wan-marwnad-llywelyn	s1b4c68d2 s1eebbe61 s2339fbef s2c63571a s432a4384 s52b15618 s9d71cccd s9e9494af sd778093e sdc83ad85 se84b2e5e sf82252be
 cy/testunau/einion-wan-marwnad-madog	s0c8839f9 s26db1f43 s2c63571a s3ed797d7 s432a4384 s5637e5ff s69951c21 s6d323911 s8a4abb00 s92e88da2 s99946f1a s9d71cccd sa0196001 sbf641a1b sd778093e se834b4f4 se84b2e5e
 cy/testunau/eiri	s16e2d8c0 s263a1d26 s370f8c7c s7ab9b4ec s927835f1 sb1e84309 sd329754c sd76a4d43 sdf0f4a7e se3d81382 sf4dc2aa2
 cy/testunau/elaeth	s138bb080 s46347769 s5b341b91 s79bc2169 s7cac9bdc sa681a8e6 sa7bd6bcb sb3ddc414 sc9e0a6c9 se6e12cf7 see3fd398
@@ -3084,7 +3084,7 @@ cy/testunau/gorwyn-blaen-onn	s26e254d1 s7b3ab5e7 s8aefab07 s9d103c41 sa03bf1ef s
 cy/testunau/gosymddaith-llefoed	s1e8143ab s26e254d1 s92bda923 sa37d34bc saaa83add sb39f58f8 sc3044480
 cy/testunau/graves	s0109dc34 s138bb080 s5b341b91 se09effb0 sed8f7ed3 sfcef7694
 cy/testunau/greal	s006a54d5 s1d53566f s264dd0f6 s26b7c7de s541b2af9 saee9f276 saff9958e sbf338aad scfc7df72 se711c374 sfa25a938
-cy/testunau/gruffudd-ap-gwrgenau-englynion	s432a4384 se84b2e5e
+cy/testunau/gruffudd-ap-gwrgenau-englynion	s20d33071 s24af4b5c s2a9cf1b8 s3e22db66 s3f28786b s432a4384 s7080666f s7e6b2d28 sc32a554e se84b2e5e sebe4a841 sedec63c8 sfa72875d sfb3e3718
 cy/testunau/gruffudd-ap-gwrgenau-gruffudd-ap-cynan	s432a4384 sd778093e se84b2e5e
 cy/testunau/guto-r-glyn-oswestry-powys	s312060ef s3c3d5ae2 s4227425e s89cfe0af sae5d544c sd1abd854 se98b9771 sf7ce9eac
 cy/testunau/guto-r-glyn-soldiers-raglan	s026cd071 s1058f381 s3924c4b7 s50ba8405 s5645ea11 s5ffae515 s6b80d994 saeed0c2b sc4853736 sce3436d7 sf90f9437
@@ -3212,7 +3212,7 @@ cy/testunau/marwnad-y-milfeib	s557d5e32 s5d687bab s62f7d1ae sc2034c86 scd38dd15 
 cy/testunau/marwysgafn-cynddelw	s0e29bf73 s1fea0a4e s432a4384 s52757c4d s5341c1d9 s578571ff s73ce1cac s9063c48c se721073e se84b2e5e
 cy/testunau/marwysgafn-meilyr	s0ebe82fe s210e2a12 s26fb330a s3ef63542 s4037c6b3 s432a4384 s4fc3dd92 s52856781 s56c41dc5 s6f587d27 s805ed169 s8e03b761 s914156fb s9e059f6c sa3889f0e sad6c585a sc5397471 sd1ca1dac sdda9d85c se834b4f4 se84b2e5e
 cy/testunau/meigant	s138bb080 s1e40f136 s578571ff s5b341b91 s5d7ace56 s6b698880 s8158a5fc s9f6c2cd8 sb9026be1 sbdc8408e sbf338aad sc606ac80 sc665a913 sf1eb2a1f
-cy/testunau/meilir-awdl-i-dduw	s432a4384 se84b2e5e
+cy/testunau/meilir-awdl-i-dduw	s07297a79 s432a4384 s4b06ff1b s5a82631a sab35c8ff sc5eace21 sca864575 sd462a10c se84b2e5e
 cy/testunau/meilir-awdl-weddi	s2a36ec03 s3ef63542 s432a4384 s588a39bc s5acbb2f0 s82de3935 s8cc94010 s8e03b761 s9d71cccd sc5eace21 sc8c8d2e5 se834b4f4 se84b2e5e
 cy/testunau/meilir-divri-divroed	s0d2d3ca4 s1dcd0d18 s302514dd s432a4384 s542dd06a s5a82631a s9d71cccd sc5eace21 sd462a10c se6cd41af se84b2e5e seb9d8cd9 sf4d9b20e
 cy/testunau/meilir-goreu-guaredret	s07297a79 s1dcd0d18 s248bd662 s2a495916 s302514dd s3ef63542 s432a4384 s542dd06a s73d5a764 s8bed9a5e s8e03b761 s8e54c47a sb281ad58 sc8c8d2e5 sd462a10c sdda9ff46 se6cd41af se834b4f4 se84a01ed se84b2e5e sec83c65f
@@ -3266,10 +3266,10 @@ cy/testunau/pen-urien	s0cf538c7 s257f555d s26e254d1 s92bda923 sa37d34bc
 cy/testunau/pen54	p7a5e124a s023bf663 s0a32d336 s149d1c38 s25c4f5de s3478546d s5315cee9 s71310fee s73b82d4f s770cd07d s856c68f8 s8af2e0d8 sb0b57c02 sbf0c6906 sc6470379 sc9e0a6c9 scc3fb228 scea457b4 sd8107efe
 cy/testunau/phylip-amrysson	s432a4384 se84b2e5e
 cy/testunau/phylip-dadolwch-rhys-gryg	s432a4384 sd778093e se84b2e5e
-cy/testunau/phylip-englynion-rhys-ieuanc	s432a4384 sd778093e se84b2e5e
+cy/testunau/phylip-englynion-rhys-ieuanc	s021d88a1 s0ea778bc s3f28786b s432a4384 s488220c9 sa37d620d sb8110215 sc4ae898d sd778093e se84b2e5e sebe4a841 sf2f974db sf404f00f sfa72875d sfb3e3718 sfd0f74a5
 cy/testunau/phylip-llanbadarn	s432a4384 sd778093e se84b2e5e
-cy/testunau/phylip-marwnad-rhys-ieuanc	s432a4384 sd778093e se84b2e5e
-cy/testunau/phylip-rhys-gryg	s432a4384 sd778093e se84b2e5e
+cy/testunau/phylip-marwnad-rhys-ieuanc	s0173562e s021d88a1 s1c3e8dd0 s2a9cf1b8 s3f28786b s432a4384 s5576e0a1 sa36ff4e9 sa37d620d sb8110215 sd1c87269 sd778093e se84b2e5e sebe4a841 seea2e7ce sf404f00f sf9f232b1 sfa72875d sfd0f74a5
+cy/testunau/phylip-rhys-gryg	s021d88a1 s1c3e8dd0 s2c4a9366 s3f28786b s432a4384 s9171687b sa37d620d sa6967d69 sb103fba1 sb8110215 scd30b2d8 sd778093e se84b2e5e sebe4a841 seea2e7ce sf2f974db sf404f00f sf9f232b1 sfa72875d sfb3e3718 sfc070482 sfd0f74a5 sfddf1e4b
 cy/testunau/plaau-yr-aifft	s085c134f s30aff3b6 s36947e1d s439105df s557d5e32 s6faa5740 sb968d4d3 scd38dd15 sdb107a6f se5566404 sf7044161
 cy/testunau/preiddeu-annwfn	s0a32d336 s0e3f392c s183cc88d s1d53566f s27d600a6 s401a4975 s68fc93a8 s95dcd063 saffa57ba sb84f1fbe sc0194175 sc6eb72ce scd38dd15 sce8e6716 sdf333bdf sf7044161
 cy/testunau/prester	s0b216359 s23e70357 s27740984 s6396b212 sebf9fb1a see85de8d sefb39fab sf50c8f6e sfb48ab77
@@ -6509,18 +6509,18 @@ en/texts/benfras-saesneg	s0d7e99c5 s28c865ad s2b0f6ce8 s318aa5a3 s432a4384 s4bd1
 en/texts/bid-goch-crib-ceiliog	s26e254d1 s2b3e0cc0 s4854b352 s5fe49e19 s64fda1e1 s928c2fa4 s92bda923 sa37d34bc sb1e84309 sd365a7c7 sde234ca8 se8e805ff se9952548
 en/texts/bidiau	s0a32d336 s0dcf6654 s193ecf9c s4854b352 s4e9a04d1 s5ace2da1 s5b763445 sbf338aad sdfc339a7 se3d81382
 en/texts/bleddyn	s18c99ea7 s2ed7813f s3cbdd93f s4037c6b3 s432a4384 s44500316 s517ce282 s6ec52d05 s8e03b761 s960b2bc7 sa2cfde52 sb89cc126 sbdb6e322 sbf067235 scd2de1ef sd1ca1dac sd6fed7c1 se834b4f4 se84b2e5e
-en/texts/bleddyn-dafydd-ap-gruffudd	s432a4384 sd778093e se84b2e5e
+en/texts/bleddyn-dafydd-ap-gruffudd	s24af4b5c s2b56f051 s3525466b s3f28786b s412ade63 s432a4384 s517ce282 s55e17102 s667555ca s7370792e s81d4321a s8bb3f015 s8e65f0d0 sc1321641 sc7f32ec1 sd778093e se84b2e5e
 en/texts/bleddyn-dafydd-ap-gruffudd-powys	s432a4384 sd778093e se84b2e5e se99c8d01
-en/texts/bleddyn-dafydd-benfras	s432a4384 sdaaf14e3 se84b2e5e
-en/texts/bleddyn-goronwy-ab-ednyfed	s2838fb73 s432a4384 sd778093e se84b2e5e
-en/texts/bleddyn-gruffudd-ap-iorwerth	s432a4384 se84b2e5e
-en/texts/bleddyn-hywel-ap-goronwy	s432a4384 se84b2e5e
+en/texts/bleddyn-dafydd-benfras	s217aac03 s28c865ad s3dbf70d2 s3fdc14a6 s432a4384 s4b6e6a9e s7022d8cd s956b2c08 sc424625a sdaaf14e3 sdc50132b sdc6e90b6 se84b2e5e sf55d47a3
+en/texts/bleddyn-goronwy-ab-ednyfed	s1986f7e8 s1ff3f5b1 s2838fb73 s432a4384 s570084eb s60cdc9ac s779ff660 s98c3c9d2 s9ceaf622 s9d2d1c53 sa9856834 sd778093e sdc6e90b6 se84b2e5e
+en/texts/bleddyn-gruffudd-ap-iorwerth	s1c6c910b s432a4384 s779ff660 s7c3d4068 s83b90590 s9ceaf622 sb087132a sdc50132b sdc6e90b6 sdfe8e0e7 se84b2e5e sebf330c2 sf55d47a3 sf5ffb3bd
+en/texts/bleddyn-hywel-ap-goronwy	s24af4b5c s2b56f051 s3f28786b s432a4384 s517ce282 s5700f70a s81d4321a s8bed9a5e s91cfa773 sab80f59a sbc1e8cbe sbfd981a6 sc7f32ec1 se84b2e5e
 en/texts/bleddyn-marwnad-dafydd	s432a4384 sd778093e se84b2e5e
 en/texts/bleddyn-marwnad-llywelyn	s432a4384 sb005b0dc sd778093e se84b2e5e
-en/texts/bleddyn-marwysgafn	s432a4384 se84b2e5e
-en/texts/bleddyn-owain-ap-gruffudd	s432a4384 sd778093e se84b2e5e
+en/texts/bleddyn-marwysgafn	s1c6c910b s432a4384 s52f33750 s54700cc3 s7c3d4068 s9c536b87 s9ceaf622 sa9856834 sadcd8a8b sdc50132b sdc6e90b6 se84b2e5e
+en/texts/bleddyn-owain-ap-gruffudd	s19bcddb0 s24af4b5c s29843314 s2b56f051 s3525466b s412ade63 s432a4384 s5134d029 s517ce282 s667555ca s81d4321a sc1321641 sc32a554e sc7f32ec1 sd778093e se84b2e5e
 en/texts/bleddyn-owain-goch	s432a4384 sd778093e se84b2e5e
-en/texts/bleddyn-rhys-ap-maredudd	s432a4384 sd778093e se84b2e5e
+en/texts/bleddyn-rhys-ap-maredudd	s0d9c6fa3 s17625595 s1aaac50e s24af4b5c s2b56f051 s352969fe s432a4384 s5134d029 s517ce282 s60bd75b2 s8bed9a5e s9171687b sbfd981a6 sc7f32ec1 sd778093e se84b2e5e
 en/texts/bleddyn-tri-meib-gruffudd	s432a4384 sb005b0dc sd778093e se84b2e5e
 en/texts/bonedd	s0531a497 s1e10880c s23ff5450 s3719cfda s489c4a22 s4cbbbc04 s6179b624 s823a104e s85f15e2c s971e400d sa40159f0 sc15ddf66 sd3efa74e sf9a5796f sfd2d88d0
 en/texts/bown	s07da2ef7 s1ad1c9c0 s288d9670 s5256fe47 s9c20f040 sa147b627 sf0e2fbdb sfdd5a366
@@ -6641,15 +6641,15 @@ en/texts/eg-gorffowys	s557d5e32 s6179b624 scd38dd15 sf7044161
 en/texts/einion-ap-gwgon-llywelyn	s432a4384 s9e9494af sce09595d sd778093e se84b2e5e
 en/texts/einion-ap-madog-gruffudd	s432a4384 sd778093e se84b2e5e
 en/texts/einion-gwalchmai-adef-nef	s0d2d3ca4 s2c63571a s2f888e02 s432a4384 s5637e5ff s58baa3c0 s5cd2f7e1 s6087da1c s60f5481d s8a4abb00 s9d71cccd sa0196001 sbf641a1b sc5eace21 sc840a137 se834b4f4 se84b2e5e sf4d9b20e
-en/texts/einion-gwalchmai-duw-dewin	s432a4384 se84b2e5e
+en/texts/einion-gwalchmai-duw-dewin	s19d8ee94 s2e87b55a s2f888e02 s432a4384 s542dd06a s5ae29057 s5ef81ff1 sab35c8ff sb1d70ffe sce560834 se84b2e5e sf42f9c91
 en/texts/einion-gwalchmai-llywelyn	s1dcd0d18 s2f888e02 s32142412 s3ac86a33 s432a4384 s4b6e6a9e s5cd2f7e1 s60f5481d s73d5a764 s956b2c08 s9d71cccd s9e9494af saeff9abb sc5eace21 sc840a137 sd778093e se6cd41af se84b2e5e sebf330c2 sf5ce4565
-en/texts/einion-gwalchmai-marwnad-nest	s432a4384 sce09595d se84b2e5e
+en/texts/einion-gwalchmai-marwnad-nest	s091d9232 s2e87b55a s2f888e02 s302514dd s432a4384 s557b3d03 s5cd2f7e1 s60f5481d s9f5571e9 sab35c8ff sc840a137 sce09595d se84b2e5e
 en/texts/einion-gwalchmai-peryf-nef	s018042e7 s091d9232 s2a36ec03 s2f888e02 s3493a3bc s3ef63542 s432a4384 s588a39bc s5ae29057 s5cd2f7e1 s6371b049 s8700e311 s8e03b761 sce560834 sd50872d7 se834b4f4 se84b2e5e
 en/texts/einion-wan-dadolwch-dafydd	s080d2062 s1b4c68d2 s1c93b7ea s1eebbe61 s28bba840 s2c63571a s372a6c4f s42a0e232 s432a4384 s6816f6cc s8a4abb00 s8e83b74e s92e88da2 s9d71cccd sa0196001 sbab47e7c sd778093e se834b4f4 se84b2e5e sf82252be
 en/texts/einion-wan-gruffudd	s080d2062 s1b4c68d2 s2c63571a s326c303b s372a6c4f s3ed797d7 s42a0e232 s432a4384 s6816f6cc s69951c21 s6cc1b4f6 s8a4abb00 s92e88da2 s9d71cccd sa0196001 sd778093e se834b4f4 se84b2e5e sf82252be
 en/texts/einion-wan-llywelyn	s0c8839f9 s1b4c68d2 s1c93b7ea s1eebbe61 s2c63571a s432a4384 s5637e5ff s6816f6cc s806c6a2e s82f48d4d s8a4abb00 s92e88da2 s9e9494af sa0196001 sd778093e se834b4f4 se84b2e5e
 en/texts/einion-wan-madog	s02918a1f s26db1f43 s432a4384 s4f4d9e28 s8bcf4ee2 s92e88da2 s934e46c0 s9d71cccd sa4e1f881 sd778093e se84b2e5e sebf330c2 sec501db4 sf82252be sf94d02a0
-en/texts/einion-wan-marwnad-llywelyn	s432a4384 s9e9494af sd778093e se84b2e5e
+en/texts/einion-wan-marwnad-llywelyn	s1b4c68d2 s1eebbe61 s2339fbef s2c63571a s432a4384 s52b15618 s9d71cccd s9e9494af sd778093e sdc83ad85 se84b2e5e sf82252be
 en/texts/einion-wan-marwnad-madog	s0c8839f9 s26db1f43 s2c63571a s3ed797d7 s432a4384 s5637e5ff s69951c21 s6d323911 s8a4abb00 s92e88da2 s99946f1a s9d71cccd sa0196001 sbf641a1b sd778093e se834b4f4 se84b2e5e
 en/texts/eiri	s16e2d8c0 s263a1d26 s370f8c7c s7ab9b4ec s927835f1 sb1e84309 sd329754c sd76a4d43 sdf0f4a7e se3d81382 sf4dc2aa2
 en/texts/elaeth	s138bb080 s46347769 s5b341b91 s79bc2169 s7cac9bdc sa681a8e6 sa7bd6bcb sb3ddc414 sc9e0a6c9 se6e12cf7 see3fd398
@@ -6683,7 +6683,7 @@ en/texts/gorwyn-blaen-onn	s26e254d1 s7b3ab5e7 s8aefab07 s9d103c41 sa03bf1ef sa37
 en/texts/gosymddaith-llefoed	s1e8143ab s26e254d1 s92bda923 sa37d34bc saaa83add sb39f58f8 sc3044480
 en/texts/graves	s0109dc34 s138bb080 s5b341b91 se09effb0 sed8f7ed3 sfcef7694
 en/texts/greal	s006a54d5 s1d53566f s264dd0f6 s26b7c7de s541b2af9 saee9f276 saff9958e sbf338aad scfc7df72 se711c374 sfa25a938
-en/texts/gruffudd-ap-gwrgenau-englynion	s432a4384 se84b2e5e
+en/texts/gruffudd-ap-gwrgenau-englynion	s20d33071 s24af4b5c s2a9cf1b8 s3e22db66 s3f28786b s432a4384 s7080666f s7e6b2d28 sc32a554e se84b2e5e sebe4a841 sedec63c8 sfa72875d sfb3e3718
 en/texts/gruffudd-ap-gwrgenau-gruffudd-ap-cynan	s432a4384 sd778093e se84b2e5e
 en/texts/guto-r-glyn-oswestry-powys	s312060ef s3c3d5ae2 s4227425e s89cfe0af sae5d544c sd1abd854 se98b9771 sf7ce9eac
 en/texts/guto-r-glyn-soldiers-raglan	s026cd071 s1058f381 s3924c4b7 s50ba8405 s5645ea11 s5ffae515 s6b80d994 saeed0c2b sc4853736 sce3436d7 sf90f9437
@@ -6811,7 +6811,7 @@ en/texts/marwnad-y-milfeib	s557d5e32 s5d687bab s62f7d1ae sc2034c86 scd38dd15 se4
 en/texts/marwysgafn-cynddelw	s0e29bf73 s1fea0a4e s432a4384 s52757c4d s5341c1d9 s578571ff s73ce1cac s9063c48c se721073e se84b2e5e
 en/texts/marwysgafn-meilyr	s0ebe82fe s210e2a12 s26fb330a s3ef63542 s4037c6b3 s432a4384 s4fc3dd92 s52856781 s56c41dc5 s6f587d27 s805ed169 s8e03b761 s914156fb s9e059f6c sa3889f0e sad6c585a sc5397471 sd1ca1dac sdda9d85c se834b4f4 se84b2e5e
 en/texts/meigant	s138bb080 s1e40f136 s578571ff s5b341b91 s5d7ace56 s6b698880 s8158a5fc s9f6c2cd8 sb9026be1 sbdc8408e sbf338aad sc606ac80 sc665a913 sf1eb2a1f
-en/texts/meilir-awdl-i-dduw	s432a4384 se84b2e5e
+en/texts/meilir-awdl-i-dduw	s07297a79 s432a4384 s4b06ff1b s5a82631a sab35c8ff sc5eace21 sca864575 sd462a10c se84b2e5e
 en/texts/meilir-awdl-weddi	s2a36ec03 s3ef63542 s432a4384 s588a39bc s5acbb2f0 s82de3935 s8cc94010 s8e03b761 s9d71cccd sc5eace21 sc8c8d2e5 se834b4f4 se84b2e5e
 en/texts/meilir-divri-divroed	s0d2d3ca4 s1dcd0d18 s302514dd s432a4384 s542dd06a s5a82631a s9d71cccd sc5eace21 sd462a10c se6cd41af se84b2e5e seb9d8cd9 sf4d9b20e
 en/texts/meilir-goreu-guaredret	s07297a79 s1dcd0d18 s248bd662 s2a495916 s302514dd s3ef63542 s432a4384 s542dd06a s73d5a764 s8bed9a5e s8e03b761 s8e54c47a sb281ad58 sc8c8d2e5 sd462a10c sdda9ff46 se6cd41af se834b4f4 se84a01ed se84b2e5e sec83c65f
@@ -6865,10 +6865,10 @@ en/texts/pen-urien	s0cf538c7 s257f555d s26e254d1 s92bda923 sa37d34bc
 en/texts/pen54	p7a5e124a s023bf663 s0a32d336 s149d1c38 s25c4f5de s3478546d s5315cee9 s71310fee s73b82d4f s770cd07d s856c68f8 s8af2e0d8 sb0b57c02 sbf0c6906 sc6470379 sc9e0a6c9 scc3fb228 scea457b4 sd8107efe
 en/texts/phylip-amrysson	s432a4384 se84b2e5e
 en/texts/phylip-dadolwch-rhys-gryg	s432a4384 sd778093e se84b2e5e
-en/texts/phylip-englynion-rhys-ieuanc	s432a4384 sd778093e se84b2e5e
+en/texts/phylip-englynion-rhys-ieuanc	s021d88a1 s0ea778bc s3f28786b s432a4384 s488220c9 sa37d620d sb8110215 sc4ae898d sd778093e se84b2e5e sebe4a841 sf2f974db sf404f00f sfa72875d sfb3e3718 sfd0f74a5
 en/texts/phylip-llanbadarn	s432a4384 sd778093e se84b2e5e
-en/texts/phylip-marwnad-rhys-ieuanc	s432a4384 sd778093e se84b2e5e
-en/texts/phylip-rhys-gryg	s432a4384 sd778093e se84b2e5e
+en/texts/phylip-marwnad-rhys-ieuanc	s0173562e s021d88a1 s1c3e8dd0 s2a9cf1b8 s3f28786b s432a4384 s5576e0a1 sa36ff4e9 sa37d620d sb8110215 sd1c87269 sd778093e se84b2e5e sebe4a841 seea2e7ce sf404f00f sf9f232b1 sfa72875d sfd0f74a5
+en/texts/phylip-rhys-gryg	s021d88a1 s1c3e8dd0 s2c4a9366 s3f28786b s432a4384 s9171687b sa37d620d sa6967d69 sb103fba1 sb8110215 scd30b2d8 sd778093e se84b2e5e sebe4a841 seea2e7ce sf2f974db sf404f00f sf9f232b1 sfa72875d sfb3e3718 sfc070482 sfd0f74a5 sfddf1e4b
 en/texts/plaau-yr-aifft	s085c134f s30aff3b6 s36947e1d s439105df s557d5e32 s6faa5740 sb968d4d3 scd38dd15 sdb107a6f se5566404 sf7044161
 en/texts/preiddeu-annwfn	s0a32d336 s0e3f392c s183cc88d s1d53566f s27d600a6 s401a4975 s68fc93a8 s95dcd063 saffa57ba sb84f1fbe sc0194175 sc6eb72ce scd38dd15 sce8e6716 sdf333bdf sf7044161
 en/texts/prester	s0b216359 s23e70357 s27740984 s6396b212 sebf9fb1a see85de8d sefb39fab sf50c8f6e sfb48ab77

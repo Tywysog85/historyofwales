@@ -11,6 +11,14 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-24", 'Bleddyn Fardd, Poet of the Last Princes', 'Bleddyn Fardd, Bardd y Tywysogion Olaf',
+     'Eight poems of Bleddyn Fardd now have their full story: his elegies for Goronwy ab Ednyfed, the steward of Gwynedd, for Hywel ap Goronwy and for the poet Dafydd Benfras; his englynion for Gruffudd ap Iorwerth of Anglesey and for Owain and Dafydd, the brothers of Llywelyn ap Gruffudd; his awdl to Rhys ap Maredudd of Ystrad Tywi; and his deathbed poem.',
+     'Mae gan wyth cerdd gan Fleddyn Fardd eu stori lawn: ei farwnadau i Oronwy ab Ednyfed, distain Gwynedd, i Hywel ap Goronwy ac i’r bardd Dafydd Benfras; ei englynion i Ruffudd ap Iorwerth o Fôn ac i Owain a Dafydd, brodyr Llywelyn ap Gruffudd; ei awdl i Rys ap Maredudd o Ystrad Tywi; a’i farwysgafn.',
+     'text-bleddyn-dafydd-ap-gruffudd.html'),
+    ("2026-12-23", 'Phylip Brydydd for Rhys Ieuanc and Rhys Gryg', 'Phylip Brydydd i Rys Ieuanc a Rhys Gryg',
+     'Eight more old poems now have their full story: Phylip Brydydd’s elegy and englynion for Rhys Ieuanc and his awdl to Rhys Gryg; Gruffudd ap Gwrgenau’s englynion of grief for his dead companions; Einion Wan’s elegy for Llywelyn the Great; Einion ap Gwalchmai’s elegy for Nest and his awdl to God; and Meilir ap Gwalchmai’s awdl to God.',
+     'Mae gan wyth hen gerdd arall eu stori lawn: marwnad ac englynion Phylip Brydydd i Rys Ieuanc a’i awdl i Rys Gryg; englynion galar Gruffudd ap Gwrgenau i’w gymdeithion marw; marwnad Einion Wan i Lywelyn Fawr; marwnad Einion ap Gwalchmai i Nest a’i awdl i Dduw; ac awdl Meilir ap Gwalchmai i Dduw.',
+     'text-phylip-englynion-rhys-ieuanc.html'),
     ("2026-12-24", 'Point of Ayr and Talacre', 'Y Parlwr Du a Thalacre',
      'A new long read on the lighthouse of 1776 on the sands of the Dee, the Catholic Mostyns and the nuns of Talacre Abbey, and the last deep coal mine of north Wales.',
      'Erthygl hir newydd am oleudy 1776 ar dywod afon Dyfrdwy, y Mostyniaid Catholig a lleianod Abaty Talacre, a phwll glo dwfn olaf gogledd Cymru.',
@@ -5056,6 +5064,8 @@ if WAITING:
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "2026-12-24|text-bleddyn-dafydd-ap-gruffudd.html": ['texts/bleddyn-goronwy-ab-ednyfed', 'texts/bleddyn-marwysgafn', 'texts/bleddyn-dafydd-benfras', 'texts/bleddyn-gruffudd-ap-iorwerth', 'texts/bleddyn-hywel-ap-goronwy', 'texts/bleddyn-rhys-ap-maredudd', 'texts/bleddyn-owain-ap-gruffudd', 'texts/bleddyn-dafydd-ap-gruffudd'],
+    "2026-12-23|text-phylip-englynion-rhys-ieuanc.html": ['texts/phylip-marwnad-rhys-ieuanc', 'texts/phylip-englynion-rhys-ieuanc', 'texts/phylip-rhys-gryg', 'texts/gruffudd-ap-gwrgenau-englynion', 'texts/einion-wan-marwnad-llywelyn', 'texts/einion-gwalchmai-marwnad-nest', 'texts/einion-gwalchmai-duw-dewin', 'texts/meilir-awdl-i-dduw'],
     "2026-12-24|person-saints-of-brycheiniog.html": ['people/saints-of-brycheiniog', 'people/saints-of-cardiff-and-gwent', 'people/saints-of-gower-and-glamorgan', 'people/saints-of-anglesey', 'people/saints-of-north-pembrokeshire', 'people/padarn', 'people/llywarch-hen', 'people/dyfrig', 'people/deiniol', 'people/celynin'],
     "2026-12-23|text-llygad-gwr-deirawdl.html": ['texts/elidir-dadolwch-llywelyn', 'texts/elidir-awdl-dduwiol', 'texts/elidir-jerusalem', 'texts/elidir-holy-week', 'texts/llygad-gwr-llywelyn-maelor', 'texts/llygad-gwr-gruffudd-maelor', 'texts/llygad-gwr-deirawdl', 'texts/llywelyn-fardd-brawd', 'texts/llywelyn-fardd-owain-fychan'],
     "2026-12-23|text-elidir-ednyfed-fychan.html": ['texts/seisyll-marwnad-owain', 'texts/seisyll-arglwydd-rhys', 'texts/llywelyn-fardd-llywelyn', 'texts/llywelyn-fardd-owain-gwenwynwyn', 'texts/elidir-hywel-ab-arthen', 'texts/elidir-gogonawl-arglwydd', 'texts/elidir-rhodri-ab-owain', 'texts/elidir-ednyfed-fychan', 'texts/elidir-mawr-o-wr'],
