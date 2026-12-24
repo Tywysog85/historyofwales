@@ -1,0 +1,42 @@
+# -*- coding: utf-8 -*-
+"""Question-and-answer sets, batch sd19a (23 December 2026): the battle of Inkerman (1854) and The Druids of Môn,
+in English and Cymraeg (src/woven_sd19a.py)."""
+
+FAQ = {
+    "battle-inkerman.html": [
+        ("Why is Inkerman called ‘the soldiers’ battle’?",
+         "It was fought in thick fog on 5 November 1854, and the soldiers, cut off from one another in the mist, were thrown on their own initiative. The fight was carried by battalions, companies and small parties of men, each left to its own courage, as some 42,000 Russians struck the British Second Division of only 2,700 men on Home Ridge.",
+         "Pam y gelwir Inkerman yn ‘frwydr y milwyr’?",
+         "Fe’i hymladdwyd mewn niwl trwchus ar 5 Tachwedd 1854, ac roedd y milwyr, wedi’u gwahanu yn y niwl, wedi’u gadael i’w crebwyll eu hunain. Cariwyd y frwydr gan fataliynau, cwmnïau a minteioedd bychain o wŷr, pob un wedi’i adael i’w ddewrder ei hun, wrth i tua 42,000 o Rwsiaid daro Ail Adran Prydain, dim ond 2,700 o wŷr, ar Home Ridge."),
+        ("What did the 41st, the Welch Regiment, do at Inkerman?",
+         "Under Brigadier Adams the 41st went at five Russian battalions in extended order and drove the whole column back to the Tchernaya. Adams then held the Sandbag Battery with 700 men, with the Guards beside him, against 7,000. The 41st lost eleven officers and 156 men.",
+         "Beth a wnaeth y 41ain, y Gatrawd Gymreig, yn Inkerman?",
+         "Dan y Brigadydd Adams aeth y 41ain am bum bataliwn Rwsiaidd yn wasgaredig a gyrru’r golofn gyfan yn ôl i afon Tchernaya. Yna daliodd Adams y Sandbag Battery â 700 o wŷr, gyda’r Gwarchodlu wrth ei ochr, yn erbyn 7,000. Collodd y 41ain un ar ddeg o swyddogion a 156 o wŷr."),
+        ("Who was the first Welshman to win the Victoria Cross?",
+         "Captain Hugh Rowlands of Plastirion, Llanrug, of the 41st. At Inkerman he went to the rescue of Colonel Haly of the 47th, who was wounded and surrounded, and held the ground of his advanced picket; he was badly wounded in the arm. He was named in the London Gazette on 24 February 1857, rose to be a general, and lies at Llanrug.",
+         "Pwy oedd y Cymro cyntaf i ennill Croes Victoria?",
+         "Y Capten Hugh Rowlands o Blastirion, Llanrug, o’r 41ain. Yn Inkerman aeth i achub y Cyrnol Haly o’r 47ain, a oedd wedi’i glwyfo ac wedi’i amgylchynu, a daliodd dir ei wylwyr blaen; fe’i clwyfwyd yn ddrwg yn ei fraich. Fe’i henwyd yn y London Gazette ar 24 Chwefror 1857, cododd i fod yn gadfridog, ac mae’n gorwedd yn Llanrug."),
+        ("Where are Hugh Rowlands’s medals today?",
+         "His medals, with the first Victoria Cross won by a Cymro, are kept by the regimental museum at Cardiff Castle. Caernarfon gave him a Sword of Honour in its castle when he came home from the Crimea.",
+         "Ble mae medalau Hugh Rowlands heddiw?",
+         "Cedwir ei fedalau, gyda’r Groes Victoria gyntaf a enillodd Cymro, gan amgueddfa’r gatrawd yng Nghastell Caerdydd. Rhoddodd Caernarfon Gleddyf Anrhydedd iddo yn ei chastell pan ddaeth adref o’r Crimea."),
+    ],
+    "event-the-druids-of-mon.html": [
+        ("Who were the Druids?",
+         "The learned order of the Britons: teachers, judges, keepers of the old wisdom and priests. Julius Caesar wrote that their learning was believed to have begun in Britain, that the young of Gaul crossed the sea to study it here, and that some pupils stayed twenty years, learning verses by heart.",
+         "Pwy oedd y Derwyddon?",
+         "Urdd ddysgedig y Brythoniaid: athrawon, barnwyr, ceidwaid yr hen ddoethineb ac offeiriaid. Ysgrifennodd Iŵl Cesar y credid mai ym Mhrydain y dechreuodd eu dysg, fod ieuenctid Gâl yn croesi’r môr i’w hastudio yma, a bod rhai disgyblion yn aros ugain mlynedd, yn dysgu penillion ar gof."),
+        ("What happened when Rome attacked Môn in AD 60?",
+         "Suetonius Paulinus carried his foot soldiers across the Menai in flat-bottomed boats while his cavalry forded or swam. On the shore, Tacitus says, the warriors, the women in black with torches and the Druids lifting their hands to heaven made the soldiers stand still, as if their limbs were paralysed. Rome crossed and cut down the groves, but Boudica’s rising called Paulinus away at once.",
+         "Beth a ddigwyddodd pan ymosododd Rhufain ar Fôn yn 60 OC?",
+         "Cludodd Suetonius Paulinus ei wŷr traed dros y Fenai mewn cychod gwaelod gwastad tra croesai ei wŷr meirch drwy’r rhydau neu nofio. Ar y lan, medd Tacitus, gwnaeth y rhyfelwyr, y gwragedd mewn du â ffaglau a’r Derwyddon yn codi eu dwylo i’r nef i’r milwyr sefyll yn llonydd, fel petai eu haelodau wedi’u parlysu. Croesodd Rhufain a thorri’r llwyni, ond galwodd gwrthryfel Buddug Paulinus ymaith ar unwaith."),
+        ("How did Rome finally take Môn?",
+         "Under Agricola, Tacitus’s father-in-law. Having no fleet, he sent picked auxiliaries who knew the shallows to swim the strait with their arms and horses; the people of Môn, watching for ships, were surprised and gave up the island. Agricola founded the fort of Segontium at Caernarfon in AD 77, and Rome held it until about AD 394.",
+         "Sut y cipiodd Rhufain Fôn yn y diwedd?",
+         "Dan Agricola, tad-yng-nghyfraith Tacitus. Heb lynges, anfonodd gynorthwywyr dethol a adwaenai’r rhydau i nofio’r culfor gyda’u harfau a’u ceffylau; synnwyd pobl Môn, a oedd yn gwylio am longau, ac ildiasant yr ynys. Sefydlodd Agricola gaer Segontium yng Nghaernarfon yn 77 OC, a daliodd Rhufain hi hyd tua 394 OC."),
+        ("What was found at Llyn Cerrig Bach?",
+         "Some 180 pieces of Iron Age metalwork, found in 1942 and 1943 while RAF Valley was being built: swords, spears, a shield boss, a bronze trumpet, cauldrons, gang chains, iron currency bars and chariot parts. Amgueddfa Cymru reads them as offerings made at a holy place between about 300 BC and AD 100.",
+         "Beth a gafwyd yn Llyn Cerrig Bach?",
+         "Tua 180 o ddarnau o waith metel Oes yr Haearn, a gafwyd yn 1942 a 1943 wrth godi RAF Y Fali: cleddyfau, gwaywffyn, both tarian, utgorn efydd, crochanau, cadwyni caethion, barrau haearn a ddefnyddid fel arian a darnau cerbydau rhyfel. Mae Amgueddfa Cymru yn eu darllen fel offrymau a wnaed mewn man sanctaidd rhwng tua 300 CC a 100 OC."),
+    ],
+}
