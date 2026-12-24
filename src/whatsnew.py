@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-24", "The Hyddgen Stone Row, Maen Beuno and the Stones of St Harmon", "Rhes Feini Hyddgen, Maen Beuno a Meini Llanarmon",
+     "More Monuments of Wales: the stone row by the Afon Hyddgen below Pumlumon, near the Covenant Stones of Owain Glyndŵr's victory of 1401, with Carreg Wen, Rhos-Dyrnog and the stones of Llandinam; the Cwm y Saeson stones at St Harmon, the stone by Llyn Dwr above Abbey Cwmhir and the stones of Llanwrtyd; and Maen Beuno by Berriew, the tall pillar of Maes-Mochnant and the Mynydd Dyfnant alignment.",
+     "Rhagor o Henebion Cymru: y rhes feini ger Afon Hyddgen islaw Pumlumon, ger Cerrig y Cyfamod a buddugoliaeth Owain Glyndŵr yn 1401, gyda Charreg Wen, Rhos-Dyrnog a meini Llandinam; meini Cwm y Saeson yn Llanarmon, y maen ger Llyn Dŵr uwchben Abaty Cwm-hir a meini Llanwrtyd; a Maen Beuno ger Aberriw, colofn dal Maes-Mochnant a rhes Mynydd Dyfnant.",
+     "place-hyddgen-stone-row-and-the-standing-stones-of-arwystli.html"),
 ("2026-12-24", "Penmaenmawr: the Page Has Grown", "Penmaenmawr: Mae’r Dudalen wedi Tyfu",
  "The page on Penmaenmawr has grown into a full story with new photos: the axe makers of Graig Lwyd, the Druids’ Circle, St Seiriol, the quarries and Gladstone’s resort.",
  "Mae’r dudalen am Benmaenmawr wedi tyfu’n stori lawn gyda lluniau newydd: bwyeill Graig Lwyd, Cylch y Derwyddon, Seiriol Sant, y chwareli a chyrchfan Gladstone.",
