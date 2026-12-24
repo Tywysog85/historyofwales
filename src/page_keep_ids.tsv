@@ -2273,7 +2273,7 @@ cy/pobl/gwalchmai-ap-meilyr	pde77baa5 s000aa07f s011b6740 s0e880e0f s0fcad553 s3
 cy/pobl/gwallog	p3d457e4d s15f801d1 s30b4a17d s431a6c58 s46564dcb s5287134a s5ad4c5ee s5d687bab sa24a7ccf sb478e4c1 sd2d818e6 se13a6532 se8b3e4f8
 cy/pobl/gwallter-mechain	p791a42f5 s0cc19187 s12fafc5d s1713f7de s386f23c7 s38e3b476 s460e0c8f s4e9a04d1 s717587d5 s7b4059e5 s7f7329ba s818bb0c8 s8e54c47a s943c82a8 s9af583c3 sdb6a52e3 se7ad6750 sf3d6b297
 cy/pobl/gwen-john	p1aa17138 p38ee7103 p44ebc9e8 s0b2e5b6d s31ba629c s60dfc6ff s63ffe24b s6d133c3d s88ee59ee s8d4a5905 s9bac6c4d sa33f6851 sdd7f8e2c sedadf8a2
-cy/pobl/gwenallt	pc652bfaf s1aae9773 s5914c32d s80b47121 s85e16c3c s9021a718 sb1c7b347
+cy/pobl/gwenallt	pc652bfaf s1aae9773 s2d42f3f2 s3d281690 s49b68722 s5914c32d s80b47121 s85e16c3c s9021a718 sb1c7b347 sd509d6e2
 cy/pobl/gwenasedd	s19c506bb s2f178172 s3103d78f s389a9208 s399f989a s781e673c s8747d7d2 sd8521af2 sdc200064 se0f1442c
 cy/pobl/gwenddolau	p50985282 s0953bb49 s23ff5450 s39906212 s55b0de24 s6d808510 s7370792e s7972b6bc s823a104e s85f15e2c s9c18ab7c sa434996e sa80dbb4f saa5b0966 sae51ec5c sb7adaadd sdf66e6a9 sdf9885f6 se33396f2 se37b102b sebe71004 sf32f8b0d
 cy/pobl/gwendoline-margaret-davies	p38ee7103 pc8f6a798 s0f9d9aac s3112c86b s3977082f s46badc32 s4734398f s494439d4 s521a032f s7533a896 s7977f70b s87a9da6b sb6035ad3 sb7ef849e sb9ff85e9 sd8613a50 sddbd6f3b
@@ -2837,7 +2837,7 @@ cy/pobl/w-j-parry	p54cbd416 p8aa41d0f s05162338 s0fadd3f7 s1285f882 s24a640b6 s2
 cy/pobl/w-llewelyn-williams	p351dcd5b s0f4ae732 s1e6520b1 s3e18eb71 s660f0c6e s757538e5 s87465f59 sa57780d5 sadb687fc safed91d9 sceeb2608 se32fd58c sfe5e6ea5
 cy/pobl/waldo-williams	p4bf89b2f s1aae9773 s24aa4b4f s2c52e217 s31c8166f s3e8b1a45 s73fc0b85 s750dbba2 s7ab20c75 s7d2eb4b7 sa0d8a025 sbd5caece sca04a7b6 sd87dca7e sd9118679 sed697d1b sf6f01500
 cy/pobl/walford-davies	pde9d5fcc s2cd27a2c s4e4bfe38 s7533a896 s839792c4 s83ed387a s87a9da6b s8aa3bd0e s92257a18 s96d7c9b6 sa37b6ff2 sa8f1c2ec sb6035ad3 sd8613a50 sddbd6f3b
-cy/pobl/walter-cradock	pa2dd2a97 s217c9a41 s28823eed s2e3db567 s38b3863f s3bd566d3 s3ee101b2 s83a99f10 s96da954f sa43e52cc sd4e13889 sf13cce18
+cy/pobl/walter-cradock	pa2dd2a97 s0d12b3b6 s153ce01b s217c9a41 s28823eed s2e3db567 s38b3863f s3bd566d3 s3ee101b2 s4ff364ac s59e49350 s74064a8c s83a99f10 s96da954f sa43e52cc sa9e23455 sd4e13889 sf13cce18
 cy/pobl/walter-map	p51db8b1b s363bdddc s3fec7997 s5111c6f2 s538b8ebb s7494f3e9 s76d168a2 s8521d68c sb8e8eb53 sc99603c6 sf9be6b89
 cy/pobl/william-ap-thomas	p12c56fbc s21724d5b s270dd3b9 s35d8905b s360e842e s3a093fd8 s78a3efec s83df27c2 s93d44b8f sdfa5f95f se0fbfe41 se8941242 sf850148d sff6f8782
 cy/pobl/william-betham	p2b235178 s1b63a2ae s67cec1c9 s81e2859b s84fe25ef s973689ec sb7d5c291
@@ -5280,7 +5280,7 @@ en/people/gwalchmai-ap-meilyr	pde77baa5 s000aa07f s011b6740 s0e880e0f s0fcad553 
 en/people/gwallog	p3d457e4d s15f801d1 s30b4a17d s431a6c58 s46564dcb s5287134a s5ad4c5ee s5d687bab sa24a7ccf sb478e4c1 sd2d818e6 se13a6532 se8b3e4f8
 en/people/gwallter-mechain	p791a42f5 s0cc19187 s12fafc5d s1713f7de s386f23c7 s38e3b476 s460e0c8f s4e9a04d1 s717587d5 s7b4059e5 s7f7329ba s818bb0c8 s8e54c47a s943c82a8 s9af583c3 sdb6a52e3 se7ad6750 sf3d6b297
 en/people/gwen-john	p1aa17138 p38ee7103 p44ebc9e8 s0b2e5b6d s31ba629c s60dfc6ff s63ffe24b s6d133c3d s88ee59ee s8d4a5905 s9bac6c4d sa33f6851 sdd7f8e2c sedadf8a2
-en/people/gwenallt	pc652bfaf s1aae9773 s5914c32d s80b47121 s85e16c3c s9021a718 sb1c7b347
+en/people/gwenallt	pc652bfaf s1aae9773 s2d42f3f2 s3d281690 s49b68722 s5914c32d s80b47121 s85e16c3c s9021a718 sb1c7b347 sd509d6e2
 en/people/gwenasedd	s19c506bb s2f178172 s3103d78f s389a9208 s399f989a s781e673c s8747d7d2 sd8521af2 sdc200064 se0f1442c
 en/people/gwenddolau	p50985282 s0953bb49 s23ff5450 s39906212 s55b0de24 s6d808510 s7370792e s7972b6bc s823a104e s85f15e2c s9c18ab7c sa434996e sa80dbb4f saa5b0966 sae51ec5c sb7adaadd sdf66e6a9 sdf9885f6 se33396f2 se37b102b sebe71004 sf32f8b0d
 en/people/gwendoline-margaret-davies	p38ee7103 pc8f6a798 s0f9d9aac s3112c86b s3977082f s46badc32 s4734398f s494439d4 s521a032f s7533a896 s7977f70b s87a9da6b sb6035ad3 sb7ef849e sb9ff85e9 sd8613a50 sddbd6f3b
@@ -5844,7 +5844,7 @@ en/people/w-j-parry	p54cbd416 p8aa41d0f s05162338 s0fadd3f7 s1285f882 s24a640b6 
 en/people/w-llewelyn-williams	p351dcd5b s0f4ae732 s1e6520b1 s3e18eb71 s660f0c6e s757538e5 s87465f59 sa57780d5 sadb687fc safed91d9 sceeb2608 se32fd58c sfe5e6ea5
 en/people/waldo-williams	p4bf89b2f s1aae9773 s24aa4b4f s2c52e217 s31c8166f s3e8b1a45 s73fc0b85 s750dbba2 s7ab20c75 s7d2eb4b7 sa0d8a025 sbd5caece sca04a7b6 sd87dca7e sd9118679 sed697d1b sf6f01500
 en/people/walford-davies	pde9d5fcc s2cd27a2c s4e4bfe38 s7533a896 s839792c4 s83ed387a s87a9da6b s8aa3bd0e s92257a18 s96d7c9b6 sa37b6ff2 sa8f1c2ec sb6035ad3 sd8613a50 sddbd6f3b
-en/people/walter-cradock	pa2dd2a97 s217c9a41 s28823eed s2e3db567 s38b3863f s3bd566d3 s3ee101b2 s83a99f10 s96da954f sa43e52cc sd4e13889 sf13cce18
+en/people/walter-cradock	pa2dd2a97 s0d12b3b6 s153ce01b s217c9a41 s28823eed s2e3db567 s38b3863f s3bd566d3 s3ee101b2 s4ff364ac s59e49350 s74064a8c s83a99f10 s96da954f sa43e52cc sa9e23455 sd4e13889 sf13cce18
 en/people/walter-map	p51db8b1b s363bdddc s3fec7997 s5111c6f2 s538b8ebb s7494f3e9 s76d168a2 s8521d68c sb8e8eb53 sc99603c6 sf9be6b89
 en/people/william-ap-thomas	p12c56fbc s21724d5b s270dd3b9 s35d8905b s360e842e s3a093fd8 s78a3efec s83df27c2 s93d44b8f sdfa5f95f se0fbfe41 se8941242 sf850148d sff6f8782
 en/people/william-betham	p2b235178 s1b63a2ae s67cec1c9 s81e2859b s84fe25ef s973689ec sb7d5c291
