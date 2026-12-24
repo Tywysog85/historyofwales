@@ -11,6 +11,14 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-24", 'Point of Ayr and Talacre', 'Y Parlwr Du a Thalacre',
+     'A new long read on the lighthouse of 1776 on the sands of the Dee, the Catholic Mostyns and the nuns of Talacre Abbey, and the last deep coal mine of north Wales.',
+     'Erthygl hir newydd am oleudy 1776 ar dywod afon Dyfrdwy, y Mostyniaid Catholig a lleianod Abaty Talacre, a phwll glo dwfn olaf gogledd Cymru.',
+     "story-point-of-ayr-talacre.html"),
+    ("2026-12-24", 'The Stay-Down at Nine Mile Point', 'Aros yn y Pwll yn Nine Mile Point',
+     'A new long read on the colliers of Cwmfelinfach who stayed underground for up to 177 hours in October 1935 to keep the company union out of their pit, while 30,000 miners across the coalfield came out beside them.',
+     'Erthygl hir newydd am lowyr Cwmfelin-fach a arhosodd dan ddaear am hyd at 177 awr ym mis Hydref 1935 i gadw’r undeb cwmni o’u pwll, tra daeth 30,000 o lowyr ar draws y maes glo allan wrth eu hochr.',
+     "story-nine-mile-point-stay-down.html"),
     ("2026-12-24", 'Erddig Castle: the Page Has Grown', 'Castell Erddig: Mae’r Dudalen wedi Tyfu',
      "The page on Erddig Castle has grown: the motte and bailey on Wat’s Dyke near Wrexham, Earl Hugh of Chester and the manor of Gresford, the princes of Powys Fadog who held Maelor, Wristleham in the Pipe Roll, and the Yorkes’ park around it today.",
      'Mae’r dudalen ar Gastell Erddig wedi tyfu: y mwnt a beili ar Glawdd Wat ger Wrecsam, Iarll Hugh o Gaer a maenor Gresffordd, tywysogion Powys Fadog a ddaliai Faelor, Wristleham yn y Pipe Roll, a pharc y teulu Yorke o’i gwmpas heddiw.',
