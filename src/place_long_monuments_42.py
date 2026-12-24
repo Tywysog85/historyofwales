@@ -568,11 +568,11 @@ LONG["stones-and-crosses-of-crymych-and-boncath"] = _page([
 ])
 
 PLACES = [
-    ("crosses-of-eglwyswrw-and-nevern", "The Crosses of Eglwyswrw, Cilgwyn and Nevern", "Croesau Eglwyswrw, Cilgwyn a Nanhyfer", "ancient", 51.98113, -4.78818,
+    ("crosses-of-eglwyswrw-and-nevern", "The Crosses of Eglwyswrw, Cilgwyn and Nevern", "Croesau Eglwyswrw, Cilgwyn a Nanhyfer", "medieval", 51.98113, -4.78818,
      "Medieval", "cross", "",
      "Four scheduled monuments of Eglwyswrw and Nevern: the wheel-headed pillar crosses of Tre-Bwlch, the Penparke pillar stone, the cross-carved stone found at Cilgwyn in 2009, and the Trefaes standing stone above Moylegrove.",
      "Pedair heneb gofrestredig yn Eglwyswrw a Nanhyfer: croesau piler pen-olwyn Tre-Bwlch, maen piler Penparke, y maen â chroes a gafwyd yng Nghilgwyn yn 2009, a maen hir Trefaes uwchben Trewyddel."),
-    ("stones-and-crosses-of-crymych-and-boncath", "Stones and Crosses of Crymych, Glandwr and Boncath", "Meini a Chroesau Crymych, Glandŵr a Boncath", "ancient", 51.92626, -4.63241,
+    ("stones-and-crosses-of-crymych-and-boncath", "Stones and Crosses of Crymych, Glandwr and Boncath", "Meini a Chroesau Crymych, Glandŵr a Boncath", "saints", 51.92626, -4.63241,
      "Early medieval", "cross", "",
      "Four scheduled monuments of the upper Taf: the Llanfyrnach standing stones, the Rhyd-y-Gath cross, the ogham stone with two crosses at Glandwr chapel, and Maen Colman near Boncath.",
      "Pedair heneb gofrestredig y Taf uchaf: meini hirion Llanfyrnach, croes Rhyd-y-Gath, y maen ogam â dwy groes wrth gapel Glandŵr, a Maen Colman ger Boncath."),

@@ -327,7 +327,7 @@ LONG["penally-cross-knightston-and-llan"] = _page([
 ])
 
 PLACES = [
-    ("penally-cross-knightston-and-llan", "The Penally Cross, the Knightston Stone and Llan", "Croes Penalun, Maen Knightston a Llan", "ancient", 51.65971, -4.72279,
+    ("penally-cross-knightston-and-llan", "The Penally Cross, the Knightston Stone and Llan", "Croes Penalun, Maen Knightston a Llan", "saints", 51.65971, -4.72279,
      "Early medieval", "cross", "",
      "Three scheduled monuments of south-east Pembrokeshire: the wheel-headed cross in Teilo’s church at Penally, the Bronze Age Knightston standing stone north of Tenby, and the Neolithic Llan burial chamber at Lampeter Velfrey.",
      "Tair heneb gofrestredig yn ne-ddwyrain Sir Benfro: y groes ben olwyn yn eglwys Teilo ym Mhenalun, maen hir Knightston o’r Oes Efydd i’r gogledd o Ddinbych-y-pysgod, a siambr gladdu Neolithig Llan yn Llanbedr Felffre."),

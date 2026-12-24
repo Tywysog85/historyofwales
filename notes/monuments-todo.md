@@ -526,31 +526,31 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 ## Inscribed stones and early crosses (150)
 
 ### Bridgend
-- [ ] Coychurch Churchyard Cross (Coychurch Lower; Cross; SAM GM212; 51.50604,-3.52931) [B]
-- [ ] Cross in Tythegston Churchyard (Merthyr Mawr; Cross; SAM GM214; 51.49669,-3.64713) [B]
-- [ ] Early Medieval Composite Pillar-Crosses at St Crallo’s Church, Coychurch (Coychurch Lower; Cross shaft; SAM GM213; 51.50616,-3.52944) [A]
-- [ ] Merthyr Mawr Churchyard Cross (Merthyr Mawr; Cross; SAM GM226; 51.48532,-3.61026) [B]
-- [ ] Merthyr Mawr Inscribed Stones (now in St Rogue's Chapel) (Merthyr Mawr; Cross; SAM GM026; 51.49075,-3.60205) [A]
-- [ ] Nottage Court Inscribed Stone (Porthcawl; Inscribed Stone; SAM GM040; 51.49001,-3.70050) [A]
-- [ ] Pre-Norman Stones in Churchyard (Merthyr Mawr; Cross base; SAM GM169; 51.48569,-3.61039) [B]
-- [ ] Pyle Incised Stone (Cynffig; Cross-marked stone; SAM GM036; 51.52752,-3.69895) [A]
+- [x] Coychurch Churchyard Cross (Coychurch Lower; Cross; SAM GM212; 51.50604,-3.52931) [B]
+- [x] Cross in Tythegston Churchyard (Merthyr Mawr; Cross; SAM GM214; 51.49669,-3.64713) [B]
+- [x] Early Medieval Composite Pillar-Crosses at St Crallo’s Church, Coychurch (Coychurch Lower; Cross shaft; SAM GM213; 51.50616,-3.52944) [A]
+- [x] Merthyr Mawr Churchyard Cross (Merthyr Mawr; Cross; SAM GM226; 51.48532,-3.61026) [B]
+- [x] Merthyr Mawr Inscribed Stones (now in St Rogue's Chapel) (Merthyr Mawr; Cross; SAM GM026; 51.49075,-3.60205) [A]
+- [x] Nottage Court Inscribed Stone (Porthcawl; Inscribed Stone; SAM GM040; 51.49001,-3.70050) [A]
+- [x] Pre-Norman Stones in Churchyard (Merthyr Mawr; Cross base; SAM GM169; 51.48569,-3.61039) [B]
+- [x] Pyle Incised Stone (Cynffig; Cross-marked stone; SAM GM036; 51.52752,-3.69895) [A]
 
 ### Caerphilly
-- [ ] Bedwas Churchyard Cross (Bedwas, Trethomas and Machen; Cross; SAM MM143; 51.59543,-3.19806) [B]
+- [x] Bedwas Churchyard Cross (Bedwas, Trethomas and Machen; Cross; SAM MM143; 51.59543,-3.19806) [B]
 - [x] Site of Tegernacus Stone (Darran Valley; Inscribed Stone; SAM GM339; 51.71568,-3.24985) [A]
-- [ ] St. Sannan's Churchayrd Cross, Bedwellty (Argoed; Cross; SAM MM310; 51.69514,-3.20735) [A]
+- [x] St. Sannan's Churchayrd Cross, Bedwellty (Argoed; Cross; SAM MM310; 51.69514,-3.20735) [A]
 
 ### Cardiff
-- [ ] St Mellons Churchyard Cross (Old St. Mellons; Cross; SAM MM121; 51.52579,-3.11338) [B]
+- [x] St Mellons Churchyard Cross (Old St. Mellons; Cross; SAM MM121; 51.52579,-3.11338) [B]
 
 ### Carmarthenshire
-- [ ] Cross-Incised Stone in Churchyard (Llanpumsaint; Cross-marked stone; SAM CM165; 51.93743,-4.30181) [B]
+- [x] Cross-Incised Stone in Churchyard (Llanpumsaint; Cross-marked stone; SAM CM165; 51.93743,-4.30181) [B]
 - [ ] Cross-Marked Stone at Cilymaenllwyd House (Llanelli Rural; Cross-marked stone; SAM CM217; 51.69137,-4.20663) [B]
-- [ ] Inscribed Stone & Early Gravestones in St Michael's Church (Llanfihangel-ar-Arth; Inscribed Stone; SAM CM071; 52.03613,-4.25217) [B]
-- [ ] Inscribed Stone N of Parciau Farmhouse (Henllanfallteg; Inscribed Stone; SAM CM069; 51.84754,-4.64705) [B]
-- [ ] Inscribed Stone in St Llawddog's Churchyard, Cenarth (Cenarth; Inscribed Stone; SAM CM072; 52.04475,-4.52374) [B]
-- [ ] Llanglydwen Churchyard Cross (Cilymaenllwyd; Cross; SAM CM160; 51.90793,-4.65516) [B]
-- [ ] Llansadurnen Cross-Incised Stone & Other Stones (Llanddowror; Cross-marked stone; SAM CM136; 51.76749,-4.50904) [A]
+- [x] Inscribed Stone & Early Gravestones in St Michael's Church (Llanfihangel-ar-Arth; Inscribed Stone; SAM CM071; 52.03613,-4.25217) [B]
+- [x] Inscribed Stone N of Parciau Farmhouse (Henllanfallteg; Inscribed Stone; SAM CM069; 51.84754,-4.64705) [B]
+- [x] Inscribed Stone in St Llawddog's Churchyard, Cenarth (Cenarth; Inscribed Stone; SAM CM072; 52.04475,-4.52374) [B]
+- [x] Llanglydwen Churchyard Cross (Cilymaenllwyd; Cross; SAM CM160; 51.90793,-4.65516) [B]
+- [x] Llansadurnen Cross-Incised Stone & Other Stones (Llanddowror; Cross-marked stone; SAM CM136; 51.76749,-4.50904) [A]
 - [ ] St Canna's Chair (Henllanfallteg; Inscribed Stone; SAM PE148; 51.83750,-4.64734) [A]
 
 ### Ceredigion
@@ -561,10 +561,10 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 - [ ] Sculptured Stone in Church (Llangybi; Decorated stone; SAM CD064; 52.14102,-4.08877) [B]
 
 ### Conwy
-- [ ] Brohomagli Stone (Now In Voelas Hall) (Pentrefoelas; Inscribed Stone; SAM DE096; 53.04851,-3.71661) [A]
-- [ ] Dol Tre Beddau: Site of Discovery of Brohomaglus Stone (Pentrefoelas; Inscribed Stone; SAM DE239; 53.04649,-3.70369) [A]
+- [x] Brohomagli Stone (Now In Voelas Hall) (Pentrefoelas; Inscribed Stone; SAM DE096; 53.04851,-3.71661) [A]
+- [x] Dol Tre Beddau: Site of Discovery of Brohomaglus Stone (Pentrefoelas; Inscribed Stone; SAM DE239; 53.04649,-3.70369) [A]
 - [ ] Group of Four Inscribed Stones in Gwytherin Churchyard (Llangernyw; Inscribed Stone; SAM DE150; 53.13850,-3.68070) [B]
-- [ ] Six Inscribed Stones in St Tudclud's Church, Penmachno (Bro Machno; Inscribed Stone; SAM CN182; 53.03885,-3.80620) [A]
+- [x] Six Inscribed Stones in St Tudclud's Church, Penmachno (Bro Machno; Inscribed Stone; SAM CN182; 53.03885,-3.80620) [A]
 - [ ] Two Cross-Incised Stones in St Digain's Churchyard, Llangernyw (Llangernyw; Cross-marked stone; SAM DE161; 53.19209,-3.68513) [B]
 
 ### Denbighshire

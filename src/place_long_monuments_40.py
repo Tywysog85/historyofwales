@@ -604,7 +604,7 @@ PLACES = [
      "Bronze Age", "stone", "",
      "Five scheduled monuments between Fishguard and Newport: the Bronze Age standing stones of Dinas Cross, Ty-Meini and Trellwyn above Cwm Gwaun, and the ringed cross that hangs a gate near Penwaun.",
      "Pum heneb gofrestredig rhwng Abergwaun a Threfdraeth: meini hirion Dinas, Tŷ-meini a Threllwyn uwchben Cwm Gwaun o’r Oes Efydd, a’r groes gylch sy’n dal llidiart ger Pen-waun."),
-    ("crosses-and-holy-well-of-cwm-gwaun", "The Pillar Crosses and Holy Well of Cwm Gwaun", "Croesau Piler a Ffynnon Sanctaidd Cwm Gwaun", "ancient", 51.98552, -4.93309,
+    ("crosses-and-holy-well-of-cwm-gwaun", "The Pillar Crosses and Holy Well of Cwm Gwaun", "Croesau Piler a Ffynnon Sanctaidd Cwm Gwaun", "medieval", 51.98552, -4.93309,
      "Medieval", "cross", "",
      "The cross-carved pillar-stones of the churches of Cwm Gwaun, Brynach’s Pontfaen and Dewi’s Llanychllwydog and Llanllawer, a cross found in a chimney, and the vaulted holy well of Llanllawer.",
      "Meini piler â chroesau eglwysi Cwm Gwaun, Pont-faen Brynach a Llanychllwydog a Llanllawer Dewi, croes a gafwyd mewn simnai, a ffynnon sanctaidd fwaog Llanllawer."),

@@ -11,6 +11,14 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-24", "The Crosses of Bedwas, Bedwellty and St Mellons, and the Stones of Cenarth and Llanglydwen", "Croesau Bedwas, Bedwellte a Llaneirwg, a Cherrig Cenarth a Llanglydwen",
+     "More Monuments of Wales: the old churchyard crosses of Bedwas, Bedwellty and St Mellons; the inscribed stones of Curcagnus son of Andagellus at Cenarth and Ulcagnus son of Senomaglus at Llanfihangel-ar-Arth, with the ring-cross stone of Llanpumsaint; and the wheel cross of Llanglydwen, the stone of Quenvendanus at Parciau and the field of the holy stones at Llansadurnen.",
+     "Rhagor o Henebion Cymru: hen groesau mynwentydd Bedwas, Bedwellte a Llaneirwg; cerrig arysgrifenedig Curcagnus fab Andagellus yng Nghenarth ac Ulcagnus fab Senomaglus yn Llanfihangel-ar-Arth, gyda charreg croes gylch Llanpumsaint; a chroes olwyn Llanglydwen, carreg Quenvendanus ym Mharciau a chae’r cerrig santaidd yn Llansadwrnen.",
+     "place-inscribed-stones-of-cenarth-llanfihangel-ar-arth-and-llanpumsaint.html"),
+    ("2026-12-24", "The Crosses of Merthyr Mawr and Coychurch, and the Stones of Penmachno", "Croesau Merthyr Mawr a Llangrallo, a Cherrig Penmachno",
+     "More Monuments of Wales: the early Christian crosses of Merthyr Mawr by the Ogmore, among them the cross of Conbelanus in St Roque's chapel; the two pillar-crosses of Ebissar at St Crallo's Church, Coychurch, with the stones of Nottage and Pyle; and the six early stones of St Tudclud's Church, Penmachno, among them Cantiorix, citizen of Gwynedd, with the Brohomaglus stone of Voelas.",
+     "Rhagor o Henebion Cymru: croesau Cristnogol cynnar Merthyr Mawr ger Ogwr, yn eu plith croes Conbelanus yng nghapel San Roque; dwy groes biler Ebissar yn Eglwys Sant Crallo, Llangrallo, gyda meini Notais a’r Pîl; a chwe charreg gynnar Eglwys Sant Tudclud, Penmachno, yn eu plith Cantiorix, dinesydd Gwynedd, gyda charreg Brohomaglus yn Foelas.",
+     "place-inscribed-stones-of-penmachno-and-voelas.html"),
 ("2026-12-24", "Miles of Gloucester and the Birds of Llangorse Lake", "Miles o Gaerloyw ac Adar Llyn Syfaddan",
  "He held Brecon Castle and the king’s charter, but the birds of Llangorse Lake would sing only for a true prince of Wales. An arrow killed him on Christmas Eve 1143.",
  "Daliai Gastell Aberhonddu a siarter y brenin, ond i wir dywysog Cymru’n unig y canai adar Llyn Syfaddan. Lladdwyd ef gan saeth ar Noswyl Nadolig 1143.",

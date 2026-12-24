@@ -37,7 +37,7 @@ GROUPS = [  # (heading EN, heading CY, place ids, newest first)
       "carn-menyn-bluestones", "castell-bryngwyn-prehistoric-enclosure"]),
     # (review list 9, no. 208) the inscribed stones and crosses, from pages already on the site
     ("Inscribed Stones and Crosses", "Cerrig Arysgrifenedig a Chroesau",
-     ["carewcross", "maenachwyfan", "eliseg", "margam", "nanhyfer"]),
+     ["churchyard-crosses-of-bedwas-bedwellty-and-st-mellons", "inscribed-stones-of-cenarth-llanfihangel-ar-arth-and-llanpumsaint", "stones-and-crosses-of-llanglydwen-henllanfallteg-and-llansadurnen", "inscribed-stones-and-crosses-of-merthyr-mawr", "coychurch-crosses-and-the-stones-of-nottage-and-pyle", "inscribed-stones-of-penmachno-and-voelas", "carewcross", "maenachwyfan", "eliseg", "margam", "nanhyfer"]),
 ]
 
 READS = [  # (link, label EN, label CY, title EN, title CY, line EN, line CY)

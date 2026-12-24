@@ -292,6 +292,8 @@ LONG["standing-stones-of-llanegwad-llanpumsaint-and-llanwinio"] = _page([
 
     ("-> town-carmarthen.html | The Town of Carmarthen",
      "-> town-carmarthen.html | Tref Caerfyrddin"),
+    ("-> place-inscribed-stones-of-cenarth-llanfihangel-ar-arth-and-llanpumsaint.html | Inscribed Stones of Cenarth, Llanfihangel-ar-Arth, Llanpumsaint",
+     "-> place-inscribed-stones-of-cenarth-llanfihangel-ar-arth-and-llanpumsaint.html | Cerrig Arysgrifenedig Cenarth, Llanfihangel-ar-Arth, Llanpumsaint"),
     ("-> town-llandeilo.html | The Town of Llandeilo",
      "-> town-llandeilo.html | Tref Llandeilo"),
     ("-> town-llanarthne.html | Llanarthne and Middleton Hall",
