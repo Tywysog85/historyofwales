@@ -59,7 +59,7 @@ PLACES = {
  "caerffili": ("Caerffili", "Ffili’s fort", "caer Ffili"),
  "penfro": ("Penfro", "land’s end (pen + bro)", "pen draw’r tir (pen + bro)"),
  "sycharth": ("Sycharth", "probably the dry enclosure or hill (sych + garth)", "y garth sych yn ôl pob tebyg (sych + garth)"),
- "rhaglan": ("Rhaglan", "the rampart or bank in front (rhag + glan)", "y glan o’r blaen (rhag + glan)"),
+ "rhaglan": ("Rhaglan", "the place before the bank (rhag + glan)", "y lle o flaen y lan (rhag + glan)"),
  "llanfaches": ("Llanfaches", "the church of Saint Maches", "eglwys Maches Sant"),
  "ybala": ("Y Bala", "the outlet of a lake, where the Dee leaves Llyn Tegid", "lle mae Dyfrdwy’n llifo o Lyn Tegid"),
  "parys": ("Mynydd Parys", "Parys’s mountain, after Robert Parys, who held the land in the 1400s", "mynydd Parys, ar ôl Robert Parys, a ddaliai’r tir yn y 1400au"),

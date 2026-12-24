@@ -624,7 +624,7 @@ ADD["book:historia"] = dict(
         "Yn nes ymlaen try’r Hanes at y gogledd ac at Wynedd. Yn y dyddiau pan ymladdai Dutigirn yn ddewr yn erbyn yr Eingl, meddai, roedd "
         "Talhaearn Tad Awen yn enwog am ei farddoniaeth, a Neirin, a Thaliesin, a Bluchbard, a Chian a elwid Gwenith Gwawd, yn enwog i "
         "gyd yr un pryd ym marddoniaeth y Brythoniaid.[[cite:f15b-hb-cunedda]]",
-        "Yn yr un bennod saif y brenin mawr Maelgwn, a deyrnasai ar y Brythoniaid yng Ngwynedd am fod ei hendaid Cunedda wedi dod gyda’i "
+        "Yn yr un bennod saif y brenin mawr Maelgwn, a deyrnasai ar y Brythoniaid yng Ngwynedd am fod ei orhendaid Cunedda wedi dod gyda’i "
         "ddeuddeg mab o Fanaw Gododdin, gant a deugain a chwech o flynyddoedd cyn teyrnasiad Maelgwn, a gyrru allan y Scotiaid, na "
         "ddaethant byth yn ôl i fyw yno. Ychwanega pennod gynharach i Gunedda a’i feibion yrru meibion Liethan o Ddyfed, Gŵyr a "
         "Chydweli.[[cite:f15b-hb-cunedda]]",

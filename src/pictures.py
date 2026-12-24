@@ -466,6 +466,14 @@ EXTRA = {
            "Gladstone’s Library, Hawarden, in its red sandstone", "Llyfrgell Gladstone, Penarlâg, yn ei thywodfaen coch"),
     "Christmas Truce 1914 IWM Q 50719.jpg": ("Harold Burge Robson, Imperial War Museums (Q 50719)", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
            "British and German soldiers together in no man’s land during the Christmas truce of 1914", "Milwyr Prydain a’r Almaen gyda’i gilydd yn nhir neb yn ystod cadoediad Nadolig 1914"),
+    "The statue of Guto Nyth Bran aka Gruffydd Morgan. Mountain Ash, Rhondda Cynon Taf.jpg": ("Rosser1954", "CC BY 4.0", "https://creativecommons.org/licenses/by/4.0/",
+           "The statue of Guto Nyth Brân in Mountain Ash, with a dog running beside him: the Nos Galan races finish beside it", "Cerflun Guto Nyth Brân yn Aberpennar, a chi yn rhedeg wrth ei ochr: wrth ei ymyl y mae rasys Nos Galan yn gorffen"),
+    "Queen Street, Cardiff (4641724).jpg": ("Martin Ridley, National Library of Wales", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
+           "Queen Street, Cardiff, about 1905, the street where Jerry the Tyke’s makers would later show his films", "Heol y Frenhines, Caerdydd, tua 1905, y stryd lle byddai crewyr Jerry the Tyke yn dangos ei ffilmiau’n ddiweddarach"),
+    "A Sunday morning chat with Sali Mali and Sam Tân on Y Maes - geograph.org.uk - 294937.jpg": ("Eric Jones", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+           "Sam Tân and Sali Mali meet the children on Y Maes in Caernarfon", "Sam Tân a Sali Mali yn cwrdd â’r plant ar y Maes yng Nghaernarfon"),
+    "Ffestiniog Railway at Tan-y-Bwlch - geograph.org.uk - 3451783.jpg": ("Gareth James", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+           "The Ffestiniog Railway at Tan-y-Bwlch, one of the small railways of Merioneth that lie behind Ivor’s", "Rheilffordd Ffestiniog yn Nhan-y-Bwlch, un o reilffyrdd bach Meirionnydd sydd y tu ôl i un Ivor"),
     "Dan yr Ogof caves (9085).jpg": ("Nilfanion", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",
            "The figure of a cave diver at the water’s edge in the show caves of Dan yr Ogof", "Ffigur deifiwr ogofâu ar lan y dŵr yn ogofâu arddangos Dan yr Ogof"),
     "Hendre'r ywydd open hearth.jpg": ("Sionk", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -1807,6 +1815,11 @@ PAGE["person-gareth-thomas-rugby.html"] = "c:Millennium Stadium - Stadiwm y Mile
 PAGE["person-ieuan-evans.html"] = "c:Ieuan Evans (cropped).jpg@50% 20%"
 PAGE["person-neil-jenkins.html"] = "c:Sardis Road - Pontypridd.jpg@50% 40%"
 PAGE["person-arthur-gould.html"] = "c:Arthur 'Monkey' Gould portrait.jpg@50% 20%"
+EXTRA["Cardiff_Arms_Park_(25551339775).jpg"] = ("Jeremy Segrott", "CC BY 2.0", _BY + "2.0",
+    "Cardiff Arms Park, home of Cardiff RFC, the club Jim Sullivan joined at sixteen in 1920",
+    "Parc yr Arfau, cartref Clwb Rygbi Caerdydd, y clwb yr ymunodd Jim Sullivan ag ef yn un ar bymtheg oed yn 1920")
+PAGE["person-jim-sullivan.html"] = "c:Cardiff_Arms_Park_(25551339775).jpg@50% 40%"
+PAGE["person-scott-gibbs.html"] = "c:Millennium Stadium - Stadiwm y Mileniwm (8062048904).jpg@50% 50%"
 PAGE["sport.html"] = "c:Cardiff Bay Rugby Codebreakers - geograph.org.uk - 8355595.jpg@50% 40%"
 PAGE["person-jay-harris.html"] = "g:buil-swansea-guildhall"
 PAGE["person-liam-williams.html"] = "g:place-tonypandy"

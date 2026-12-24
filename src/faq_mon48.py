@@ -1,0 +1,31 @@
+"""Questions People Ask for the monuments page, batch 25, part 48 (23 Dec 2026): Gwernvale, Garn Coch and Bailey Bach,
+from the page's own text (src/place_long_monuments_48.py)."""
+
+FAQ = {
+    "place-gwernvale-garn-coch-and-bailey-bach.html": [
+        ("Where are Gwernvale, Garn Coch and Bailey Bach?",
+         "Gwernvale lies beside the A40 on the western edge of Crickhowell, 0.7 miles north-west of Crickhowell Castle. Garn Coch lies 0.9 miles south of it, across the Usk at Llangattock. Bailey Bach lies at the end of a moorland ridge in the community of Honddu Isaf, 6.7 miles north of Brecon and 16.7 miles north-west of Gwernvale.",
+         "Ble mae Gwernvale, Garn Goch a Bailey Bach?",
+         "Mae Gwernvale wrth yr A40 ar ymyl orllewinol Crucywel, 0.7 milltir i’r gogledd-orllewin o Gastell Crucywel. Mae Garn Goch 0.9 milltir i’r de ohoni, dros afon Wysg yn Llangatwg. Mae Bailey Bach ym mhen crib ar y rhostir yng nghymuned Honddu Isaf, 6.7 milltir i’r gogledd o Aberhonddu ac 16.7 milltir i’r gogledd-orllewin o Gwernvale."),
+        ("How old is the Gwernvale long cairn?",
+         "Radiocarbon dates from the dig of 1977–78 show that the tomb was in use for around 500 years, from 3750 BC to 3200 BC. Beneath it lay the pits and grain of a farmers’ settlement, and below that microliths left by late Mesolithic hunters between 5900 and 5600 BC.",
+         "Pa mor hen yw carnedd hir Gwernvale?",
+         "Mae dyddiadau radiocarbon o gloddio 1977–78 yn dangos bod y beddrod yn cael ei ddefnyddio am tua 500 mlynedd, o 3750 CC i 3200 CC. Oddi tano roedd pydewau a grawn anheddiad ffermwyr, ac o dan hynny ficrolithau a adawyd gan helwyr y cyfnod Mesolithig hwyr rhwng 5900 a 5600 CC."),
+        ("How was Gwernvale built?",
+         "It is a stone-built long cairn, trapezoidal and 45 metres long, aligned north-west to south-east. Horns at the south-east end frame a forecourt with a false portal stone, and four stone chambers were entered from the sides, three from the south and one from the north. Britnell and Savory placed it in the Cotswold-Severn family of tombs.",
+         "Sut y codwyd Gwernvale?",
+         "Carnedd hir o gerrig yw hi, ar ffurf trapesiwm a 45 metr o hyd, yn rhedeg o’r gogledd-orllewin i’r de-ddwyrain. Mae cyrn yn y pen de-ddwyreiniol yn fframio blaengwrt â maen porth ffug, a chyrhaeddid pedair siambr garreg o’r ochrau, tair o’r de ac un o’r gogledd. Gosododd Britnell a Savory hi yn nheulu Cotswold-Hafren o feddrodau."),
+        ("Who opened Gwernvale in 1803?",
+         "Sir Richard Colt Hoare. His diary for Saturday 26 May 1803 records opening a cromlech by the turnpike road near Crickhowell; the upper stone, ten feet long, was removed, and they found no burial, only a few pieces of charcoal. Theophilus Jones gave the year of the opening as 1804. The capstone never went back.",
+         "Pwy a agorodd Gwernvale yn 1803?",
+         "Syr Richard Colt Hoare. Mae ei ddyddiadur am ddydd Sadwrn 26 Mai 1803 yn cofnodi agor cromlech wrth ffordd y tyrpeg ger Crucywel; symudwyd y maen uchaf, deg troedfedd o hyd, ac ni chawsant gladdedigaeth, dim ond ychydig ddarnau o siarcol. Rhoddodd Theophilus Jones flwyddyn yr agor fel 1804. Ni ddychwelodd y maen capan fyth."),
+        ("What was found at Garn Coch?",
+         "Cadw records that the site was investigated in 1874, when the burial of an adult man and traces of charcoal were found. A report in the Gentleman’s Magazine in 1847, which Crawford took to refer to Garn Goch, told of workmen in Llangattock Park finding a stone cist with human bones, among them an arm bone, part of a skull and a row of teeth.",
+         "Beth a gafwyd yn Garn Goch?",
+         "Mae Cadw yn cofnodi i’r safle gael ei archwilio yn 1874, pan gafwyd claddedigaeth dyn mewn oed ac olion siarcol. Soniodd adroddiad yn y Gentleman’s Magazine yn 1847, y barnodd Crawford ei fod yn cyfeirio at Garn Goch, am weithwyr ym Mharc Llangatwg yn cael cist garreg ag esgyrn dynol, yn eu plith asgwrn braich, rhan o benglog a rhes o ddannedd."),
+        ("What is Bailey Bach?",
+         "A stone cist in a round cairn, probably of the Bronze Age (c. 2300–800 BC). Two upright slabs hold up an enormous capstone 2.65 metres long, 1.35 metres wide and up to 0.4 metres thick, over a small chamber 1.5 metres by 1 metre. It lies in the hill country that Lewis described in the parish of Merthyr Cynog, named after Cynog, son of Brychan.",
+         "Beth yw Bailey Bach?",
+         "Cist garreg mewn carnedd gron, o’r Oes Efydd yn ôl pob tebyg (tua 2300–800 CC). Mae dau slab unionsyth yn dal maen capan enfawr 2.65 metr o hyd, 1.35 metr o led a hyd at 0.4 metr o drwch, dros siambr fach 1.5 metr wrth 1 metr. Mae yn y wlad fryniog a ddisgrifiodd Lewis ym mhlwyf Merthyr Cynog, a enwyd ar ôl Cynog, mab Brychan."),
+    ],
+}

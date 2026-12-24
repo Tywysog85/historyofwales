@@ -132,6 +132,8 @@ import people2am5b as _AM5B
 ALL = ALL + _AM5B.PEOPLE  # Arthwys ap Mar, king of the Old North, 23 December 2026 (src/people2am5b.py)
 import people2rf as _RF
 ALL = ALL + _RF.PEOPLE  # Rhirid Flaidd, lord in Penllyn, patron of Cynddelw, 23 December 2026 (src/people2rf.py)
+import people2gr as _GR
+ALL = ALL + _GR.PEOPLE  # Gwenllian ferch Rhys, wife of Ednyfed Fychan, 23 December 2026 (src/people2gr.py)
 import people2z as _Z
 ALL = ALL + _Z.PEOPLE  # Thomas Stephens, Ieuan Gwyllt, Talhaiarn, Allen Raine, Abraham Matthews, David Jones, Dictionary research of 7 December 2026 (src/people2z.py)
 import people2t as _T
@@ -145,7 +147,7 @@ import people2sp_liza_burgess as _SP_LIZA_BURGESS
 ALL = ALL + _SP_LIZA_BURGESS.PEOPLE  # sport pages night 1, 15 December 2026 (src/people2sp_liza_burgess.py)
 import people2sp_billy_boston as _SP_BILLY_BOSTON
 ALL = ALL + _SP_BILLY_BOSTON.PEOPLE  # sport pages night 1, 15 December 2026 (src/people2sp_billy_boston.py)
-for _sp in ("ryan_giggs", "sophie_ingle", "maurice_turnbull", "percy_jones", "steve_jones_runner", "arthur_linton", "mervyn_davies", "jonathan_davies", "gareth_thomas_rugby", "ieuan_evans", "neil_jenkins", "arthur_gould", "leigh_halfpenny", "phil_woosnam"):  # sport pages nights 2-4, 17, 19 and 22 December 2026
+for _sp in ("ryan_giggs", "sophie_ingle", "maurice_turnbull", "percy_jones", "steve_jones_runner", "arthur_linton", "mervyn_davies", "jonathan_davies", "gareth_thomas_rugby", "ieuan_evans", "neil_jenkins", "arthur_gould", "leigh_halfpenny", "phil_woosnam", "jim_sullivan", "scott_gibbs"):  # sport pages nights 2-4, 17, 19 and 22 December 2026
     ALL = ALL + __import__("people2sp_" + _sp).PEOPLE
 
 # tuples in the site's people format: (slug, era, dates, nameEn, nameCy, epithetEn, epithetCy, bioEn, bioCy, wikipediaTitle)
