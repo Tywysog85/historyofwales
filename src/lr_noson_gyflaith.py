@@ -210,7 +210,7 @@ STORY = dict(id="welsh-christmas-customs", era="industrial", art="book", mins=12
   pEn=P_EN, pCy=P_CY)
 
 WIRE = {"welsh-christmas-customs": dict(cy_slug="arferion-nadolig-cymru", picture="c:Hendre'r ywydd open hearth.jpg",
-    related=["mari-lwyd", "calennig", "the-carol-at-caerwys"], subjects=["faith"], dwb=[],
+    related=["mari-lwyd", "calennig", "the-carol-at-caerwys", "welsh-recipes"], subjects=["faith"], dwb=[],
     refs=[
       (_B, "Trefor M. Owen", "Welsh Folk Customs", "National Museum of Wales, Cardiff, 1959",
        "The standard account of the Welsh Christmas season.", "Yr hanes safonol am dymor y Nadolig yng Nghymru.", _OWEN),
