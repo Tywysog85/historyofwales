@@ -1,0 +1,52 @@
+# -*- coding: utf-8 -*-
+"""Question-and-answer sets, batch pt1224m (24 December 2026): Hywel Foel's 'Gwr ysyt yn twr', the awdl 'Moli Duw'
+and Taliesin's Gwaith Gwenystrad, in English and Cymraeg."""
+
+FAQ = {
+    "text-hywel-foel-twr.html": [
+        ("Who is the man in the tower?",
+         "He is Owain Goch, Owain the Red, the eldest son of Gruffudd ap Llywelyn. After the battle of Bryn Derwin in 1255 he was held in the castle of Dolbadarn, near Llanberis, for more than twenty years, until the peace of 1277 set him free with lands in Llŷn. Hywel Foel sang this awdl for his freedom while he was held.",
+         "Pwy yw’r gŵr yn y tŵr?",
+         "Owain Goch, mab hynaf Gruffudd ap Llywelyn. Wedi brwydr Bryn Derwin yn 1255 fe’i cadwyd yng nghastell Dolbadarn, ger Llanberis, am fwy nag ugain mlynedd, nes i heddwch 1277 ei ryddhau gyda thiroedd yn Llŷn. Canodd Hywel Foel yr awdl hon am ei ryddid tra oedd yn gaeth."),
+        ("Why does almost every line begin with ‘Gwr’?",
+         "‘Gwr’ means a man. Eighteen of the first twenty lines open on it, and the other two on ‘Gwreit’ and ‘Gwreitlyw’, so the first twenty lines make one long portrait of the prisoner. Then the same word turns to God, ‘Gwr a beris lloer’, the one who made the moon, and ‘Gwr a beris heul’, the one who made the sun, before the prayer begins.",
+         "Pam y mae bron pob llinell yn dechrau â ‘Gwr’?",
+         "Mae deunaw o’r ugain llinell gyntaf yn agor ar ‘Gwr’, a’r ddwy arall ar ‘Gwreit’ a ‘Gwreitlyw’, fel bod yr ugain llinell gyntaf yn un portread hir o’r carcharor. Yna mae’r un gair yn troi at Dduw, ‘Gwr a beris lloer’ a ‘Gwr a beris heul’, cyn i’r weddi ddechrau."),
+        ("How does the poet argue for Owain’s release?",
+         "In seven lines that begin ‘Gan’, since, he recalls that God forgave those who set him on the Cross, went to the grave, rose again and redeemed the world by his five wounds, and then asks why one brother should not forgive another. The poem ends in praise of Llywelyn, a lion beyond the sea and a dragon of arms.",
+         "Sut y mae’r bardd yn dadlau dros ryddhau Owain?",
+         "Mewn saith llinell sy’n dechrau â ‘Gan’, mae’n cofio i Dduw faddau i’r rhai a’i gosododd ar y Groes, mynd i’r bedd, atgyfodi a phrynu’r byd â’i bum archoll, ac yna’n gofyn pam na faddeuai brawd i frawd. Mae’r gerdd yn gorffen gan foli Llywelyn, llew dros y môr a draig arfau."),
+        ("Who was Hywel Foel?",
+         "Hywel Foel ap Griffri ap Pwyll Wyddel was one of the last of the Poets of the Princes; only his two awdlau for Owain Goch survive. Thomas Stephens took from the name Pwyll Wyddel, Pwyll the Irishman, that the family was of Irish descent, and wrote that Hywel had more talent than many of the poets of his time.",
+         "Pwy oedd Hywel Foel?",
+         "Roedd Hywel Foel ap Griffri ap Pwyll Wyddel yn un o’r olaf o Feirdd y Tywysogion; dim ond ei ddwy awdl i Owain Goch sydd wedi goroesi. Casglodd Thomas Stephens o’r enw Pwyll Wyddel fod y teulu o dras Wyddelig, ac ysgrifennodd fod gan Hywel fwy o ddawn na llawer o feirdd ei oes."),
+    ],
+    "text-gyc-moli-duw.html": [
+        ("Where is ‘Moli Duw’ kept?",
+         "In two great books. The Myvyrian Archaiology printed it at the head of the work of Gruffudd ab yr Ynad Coch, on page 267 of the 1870 edition, and the same awdl stands in the Black Book of Carmarthen as its ninth poem, beginning on folio 15a. W. F. Skene printed the Black Book copy in 1868.",
+         "Ble y cedwir ‘Moli Duw’?",
+         "Mewn dau lyfr mawr. Argraffodd y Myvyrian Archaiology hi ar ben gwaith Gruffudd ab yr Ynad Coch, ar dudalen 267 o argraffiad 1870, ac mae’r un awdl yn sefyll yn Llyfr Du Caerfyrddin yn nawfed gerdd y llyfr, yn dechrau ar ffolio 15a. Argraffodd W. F. Skene gopi’r Llyfr Du yn 1868."),
+        ("What does the poem teach?",
+         "It praises God at the beginning and the end, asks Mary and the archangel Michael to plead for mercy, warns the proud and the miser that their end will be bitter, pictures the grave, old age and the spring, and closes with the company of the saints and a prayer for the way to the gate of Christ.",
+         "Beth y mae’r gerdd yn ei ddysgu?",
+         "Mae’n moli Duw ar y dechrau a’r diwedd, yn gofyn i Fair a’r archangel Mihangel eiriol am drugaredd, yn rhybuddio’r balch a’r cybydd y bydd eu diwedd yn chwerw, yn darlunio’r bedd, henaint a’r gwanwyn, ac yn cau â chwmni’r saint a gweddi am y ffordd i borth Crist."),
+        ("How is the awdl built?",
+         "It has sixty lines, and forty-eight of them end on the one rhyme ‘-edd’. Four lines end on ‘diwedd’, the end, and five on the word for mercy, ‘trugaredd’, in its changing forms; three short lines bring in Latin, a licence the bards were allowed.",
+         "Sut y mae’r awdl wedi’i hadeiladu?",
+         "Mae ganddi chwe deg o linellau, a phedwar deg wyth ohonynt yn gorffen ar yr un odl, ‘-edd’. Mae pedair llinell yn gorffen ar ‘diwedd’, a phump ar ‘trugaredd’ yn ei ffurfiau newidiol; mae tair llinell fer yn dwyn Lladin i mewn, trwydded a ganiateid i’r beirdd."),
+    ],
+    "text-gwaith-gwenystrad.html": [
+        ("What happens in Gwaith Gwenystrad?",
+         "Urien’s men rise at dawn around their king, the host of Prydain falls on the enemy like a roaring wave, the beaten men drop their arms at the ford and wail on the gravel bank of Garanwynyon, and Urien charges his foes at the white stone of Galystem. Taliesin ends with his vow to praise Urien until old age and death.",
+         "Beth sy’n digwydd yng Ngwaith Gwenystrad?",
+         "Mae gwŷr Urien yn codi ar doriad dydd o amgylch eu brenin, mae llu Prydain yn disgyn ar y gelyn fel ton yn rhuo, mae’r gorchfygedig yn gollwng eu harfau wrth y rhyd ac yn cwyno ar dorlan raean Garanwynyon, ac mae Urien yn rhuthro ar ei elynion wrth faen gwyn Galystem. Mae Taliesin yn gorffen â’i adduned i foli Urien hyd henaint ac angau."),
+        ("Why does Taliesin keep saying ‘I saw’?",
+         "He sings as a witness. Five times the poem says ‘gweleis’, I saw, and each time a new picture opens, from the first clash to the king’s charge. The rhyme changes with each scene too, from ‘-yd’ at the dawn to ‘-en’ at the white stone and the vow.",
+         "Pam y mae Taliesin yn dal i ddweud ‘gweleis’?",
+         "Mae’n canu fel tyst. Bum gwaith y dywed y gerdd ‘gweleis’, a phob tro mae darlun newydd yn agor, o’r gwrthdaro cyntaf hyd ruthr y brenin. Mae’r odl yn newid gyda phob golygfa hefyd, o ‘-yd’ ar doriad dydd i ‘-en’ wrth y maen gwyn a’r adduned."),
+        ("How did the poem come to be printed?",
+         "It is kept in the Book of Taliesin, beginning on folio 26b. Edward Jones printed it in 1784 and Owen Pughe in 1789 and 1790; W. F. Skene printed it in 1868 with the English of Robert Williams of Rhydycroesau. Sharon Turner used it as history in 1799, and Thomas Stephens set it first among Taliesin’s historical poems.",
+         "Sut y daeth y gerdd i’w hargraffu?",
+         "Fe’i cedwir yn Llyfr Taliesin, yn dechrau ar ffolio 26b. Argraffodd Edward Jones hi yn 1784 ac Owen Pughe yn 1789 a 1790; argraffodd W. F. Skene hi yn 1868 gyda Saesneg Robert Williams o Rydycroesau. Defnyddiodd Sharon Turner hi fel hanes yn 1799, a gosododd Thomas Stephens hi’n gyntaf ymhlith cerddi hanesyddol Taliesin."),
+    ],
+}

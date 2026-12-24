@@ -23,9 +23,7 @@ texts/glasynys
 texts/gosymddaith-llefoed
 texts/graves
 texts/gwalchmai-marwnad-madog
-texts/gyc-moli-duw
 texts/hirlas
-texts/hywel-foel-twr
 texts/iolo-poems
 texts/lleucu-llwyd
 texts/llygad-gwr-bymhawdl
