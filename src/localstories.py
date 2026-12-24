@@ -50,6 +50,8 @@ STORIES = [
     ("first-welsh-town-charters", "flintshire"), ("ednowain-bendew", "flintshire"), ("holy-wells-1846", "flintshire"),
     ("cosmeston-lost-village", "vale"),
     ("pontypool-folly", "torfaen"),
+    ("point-of-ayr-talacre", "flintshire"),
+    ("nine-mile-point-stay-down", "caerphilly"),
     ("dolgarrog-1925", "conwy"),
     ("nantyglo-round-towers", "blaenau-gwent"),
     ("aberfan", "merthyr"), ("merthyr-rising", "merthyr"),

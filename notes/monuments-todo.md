@@ -179,13 +179,13 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 
 ### Gwynedd
 - [x] Cerrig Arthur Stone Circle (Barmouth; Stone Circle; SAM ME114; 52.75023,-4.02869) [A] /en/places/carneddau-hengwm-and-the-circles-of-ardudwy (shared page)
-- [ ] Eglwys Gwyddelod Stone Circle (Tywyn; Stone Circle; SAM ME229; 52.58280,-3.97520) [A]
+- [x] Eglwys Gwyddelod Stone Circle (Tywyn; Stone Circle; SAM ME229; 52.58280,-3.97520) [A]
 - [x] Henge Monument and Cursus (Llandygai; Cursus; SAM CN153; 53.21665,-4.10441) [A] /en/events/the-henges-of-llandygai (already a 10-minute page)
 - [x] Hengwm Stone Circles (Dyffryn Ardudwy; Stone Circle; SAM ME136; 52.77163,-4.05217) [A] /en/places/carneddau-hengwm-and-the-circles-of-ardudwy (shared page)
 - [x] Llecheiddior Stone Circle (Dyffryn Ardudwy; Stone Circle; SAM ME129; 52.77540,-4.06034) [A] /en/places/tombs-of-dyffryn-ardudwy-and-llanfair (shared page)
 
 ### Monmouthshire
-- [ ] Grey Hill Stone Circle (Caerwent; Stone Circle; SAM MM031; 51.63798,-2.81368) [A]
+- [x] Grey Hill Stone Circle (Caerwent; Stone Circle; SAM MM031; 51.63798,-2.81368) [A]
 
 ### Pembrokeshire
 - [x] Dyffryn Stone Circle (Puncheston; Stone Circle; SAM PE120; 51.92063,-4.82364) [A]
@@ -219,25 +219,25 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 ## Standing stones, stone rows and cup-marked stones (273)
 
 ### Bridgend
-- [ ] Bridgend Standing Stone (Bridgend; Standing Stone; SAM GM145; 51.50387,-3.58321) [A?]
-- [ ] Cefn Cross Standing Stone (Cefn Cribwr; Standing Stone; SAM GM241; 51.53137,-3.62481) [A?]
+- [x] Bridgend Standing Stone (Bridgend; Standing Stone; SAM GM145; 51.50387,-3.58321) [A?]
+- [x] Cefn Cross Standing Stone (Cefn Cribwr; Standing Stone; SAM GM241; 51.53137,-3.62481) [A?]
 
 ### Caerphilly
-- [ ] Maen Cattwg (cup-marked stone) (Gelligaer; Cup Marked Stone; SAM GM176; 51.66879,-3.26370) [A?]
-- [ ] Pant Ffos-yr-hebog Cup-Marked Stone (Darran Valley; Cup Marked Stone; SAM GM641; 51.71377,-3.28087) [A?]
-- [ ] Prehistoric Rock Art at Tai’r Waun Isaf (Nelson; Cup Marked Stone; SAM GM637; 51.63288,-3.29849) [A?]
-- [ ] Prehistoric Rock Art on Mynydd Eglwysilan Common (Nelson; Cup Marked Stone; SAM GM628; 51.62281,-3.28920) [A?]
+- [x] Maen Cattwg (cup-marked stone) (Gelligaer; Cup Marked Stone; SAM GM176; 51.66879,-3.26370) [A?]
+- [x] Pant Ffos-yr-hebog Cup-Marked Stone (Darran Valley; Cup Marked Stone; SAM GM641; 51.71377,-3.28087) [A?]
+- [x] Prehistoric Rock Art at Tai’r Waun Isaf (Nelson; Cup Marked Stone; SAM GM637; 51.63288,-3.29849) [A?]
+- [x] Prehistoric Rock Art on Mynydd Eglwysilan Common (Nelson; Cup Marked Stone; SAM GM628; 51.62281,-3.28920) [A?]
 
 ### Carmarthenshire
-- [ ] Berrisbrook Standing Stones (Cilycwm; Standing Stone; SAM CM182; 52.02230,-3.87248) [A?]
+- [x] Berrisbrook Standing Stones (Cilycwm; Standing Stone; SAM CM182; 52.02230,-3.87248) [A?]
 - [ ] Bryn Maen Standing Stone (Llannon; Standing Stone; SAM CM192; 51.74088,-4.09388) [A?]
 - [ ] Bryn-y-Rhyd Standing Stone (Llanedi; Standing Stone; SAM CM193; 51.75610,-4.04671) [A?]
-- [ ] Bryngwyn Standing Stone (Cyngor Bro Dyffryn Cennen; Standing Stone; SAM CM155; 51.88473,-3.93293) [A?]
+- [x] Bryngwyn Standing Stone (Cyngor Bro Dyffryn Cennen; Standing Stone; SAM CM155; 51.88473,-3.93293) [A?]
 - [x] Capel Nebo Standing Stone (Cilymaenllwyd; Standing Stone; SAM CM159; 51.89608,-4.70690) [A?] /en/places/stones-of-efailwen-and-the-taf (shared page)
 - [x] Carreg Wen Standing Stone (Cynwyl Elfed; Standing Stone; SAM CM317; 51.97447,-4.39262) [A?] /en/places/stones-of-cynwyl-elfed-and-llangeler (shared page)
 - [ ] Clos-Teg Standing Stones (Llangyndeyrn; Standing Stone; SAM CM123; 51.81267,-4.24124) [A?]
 - [ ] Delacorse Uchaf Standing Stone (Laugharne Township; Standing Stone; SAM CM310; 51.77826,-4.45483) [A?]
-- [ ] Ffairfach standing stone (Cyngor Bro Dyffryn Cennen; Standing Stone; SAM CM325; 51.87600,-3.99678) [A?]
+- [x] Ffairfach standing stone (Cyngor Bro Dyffryn Cennen; Standing Stone; SAM CM325; 51.87600,-3.99678) [A?]
 - [ ] Ffos-y-Maen Standing Stone (Llanpumsaint; Standing Stone; SAM CM189; 51.93056,-4.30739) [A?]
 - [x] Gareg Hir Standing Stone (Cynwyl Elfed; Standing Stone; SAM CM202; 51.97867,-4.32213) [A?] /en/places/stones-of-cynwyl-elfed-and-llangeler (shared page)
 - [x] Garreg Wen Standing Stone (Cynwyl Elfed; Standing Stone; SAM CM314; 51.95256,-4.42940) [A?] /en/places/stones-of-cynwyl-elfed-and-llangeler (shared page)
@@ -248,16 +248,16 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 - [x] Is-Coed-Uchaf Standing Stone (Llandyfaelog; Standing Stone; SAM CM198; 51.78652,-4.34065) [A?] /en/places/stones-of-llansteffan-and-llangain (shared page)
 - [ ] Llech Ciste Standing Stone (Llanegwad; Standing Stone; SAM CM043; 51.93364,-4.16246) [A?]
 - [ ] Lower Court Standing Stone (St. Clears; Standing Stone; SAM CM146; 51.80663,-4.45583) [A?]
-- [ ] Maen Bach Standing Stone (Cilycwm; Standing Stone; SAM CM300; 52.08939,-3.85396) [A?]
+- [x] Maen Bach Standing Stone (Cilycwm; Standing Stone; SAM CM300; 52.08939,-3.85396) [A?]
 - [ ] Maen Gwyn Hir (Llanwinio; Standing Stone; SAM CM094; 51.94193,-4.56308) [A?]
 - [x] Maen Llwyd Standing Stone (Llansteffan; Standing Stone; SAM CM064; 51.79648,-4.37927) [A?] /en/places/stones-of-llansteffan-and-llangain (shared page)
 - [x] Maen Melyn Standing Stone (Llansteffan; Standing Stone; SAM CM063; 51.78937,-4.39798) [A?] /en/places/stones-of-llansteffan-and-llangain (shared page)
 - [x] Maen Pica (Clynderwen; Standing Stone; SAM CM158; 51.89429,-4.71663) [A?] /en/places/stones-of-efailwen-and-the-taf (shared page)
 - [ ] Meini Llwydion Group of Standing Stones (Llangynog; Standing Stone; SAM CM054; 51.79878,-4.44581) [A?]
 - [ ] Mynydd Llangyndeyrn Round Cairns (Llangyndeyrn; Standing Stone; SAM CM203; 51.79750,-4.19830) [A?]
-- [ ] Mynydd Mallaen Standing Stone (Cilycwm; Standing Stone; SAM CM301; 52.08630,-3.84667) [A?]
-- [ ] Mynydd Myddfai Standing Stones (Myddfai; Standing Stone; SAM CM041; 51.94113,-3.73711) [A?]
-- [ ] Nant Cilgwyn standing stone (Cynwyl Gaeo; Standing Stone; SAM CM361; 52.01543,-3.95081) [A?]
+- [x] Mynydd Mallaen Standing Stone (Cilycwm; Standing Stone; SAM CM301; 52.08630,-3.84667) [A?]
+- [x] Mynydd Myddfai Standing Stones (Myddfai; Standing Stone; SAM CM041; 51.94113,-3.73711) [A?]
+- [x] Nant Cilgwyn standing stone (Cynwyl Gaeo; Standing Stone; SAM CM361; 52.01543,-3.95081) [A?]
 - [ ] Pant-Teg Standing Stone (Llanybydder; Standing Stone; SAM CM196; 52.04554,-4.11170) [A?]
 - [ ] Pen Celli Standing Stone (Llangyndeyrn; Standing Stone; SAM CM122; 51.80103,-4.26470) [A?]
 - [ ] Pen-Lan-Uchaf Standing Stone (Kidwelly; Standing Stone; SAM CM197; 51.75117,-4.30171) [A?]
@@ -268,8 +268,8 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 - [x] Standing Stone NNW of Clomendy (Llangain; Standing Stone; SAM CM184; 51.80905,-4.34119) [B] /en/places/stones-of-llansteffan-and-llangain (shared page)
 - [x] Standing Stone S of Llwyn-Du Farm (Llangadog; Standing Stone; SAM CM180; 51.90269,-3.92638) [B] /en/places/monuments-of-llandovery-and-llangadog (shared page)
 - [ ] Trefenty Standing Stone (St. Clears; Standing Stone; SAM CM145; 51.79577,-4.45987) [A?]
-- [ ] Troedrhiwhir standing stone (Cilycwm; Standing Stone; SAM CM353; 52.10964,-3.81936) [A?]
-- [ ] Ty Newydd Standing Stone (Cilycwm; Standing Stone; SAM CM292; 52.09891,-3.78708) [A?]
+- [x] Troedrhiwhir standing stone (Cilycwm; Standing Stone; SAM CM353; 52.10964,-3.81936) [A?]
+- [x] Ty Newydd Standing Stone (Cilycwm; Standing Stone; SAM CM292; 52.09891,-3.78708) [A?]
 - [x] Yr Allor (Cilymaenllwyd; Standing Stone; SAM CM052; 51.90687,-4.70605) [A?] /en/places/stones-of-efailwen-and-the-taf (shared page)
 
 ### Ceredigion
@@ -303,31 +303,31 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 - [ ] Carreg-y-llech standing stone (Treuddyn; Standing Stone; SAM FL207; 53.11708,-3.12383) [A?]
 
 ### Gwynedd
-- [ ] Afon Arthog Standing Stone (Arthog; Standing Stone; SAM ME234; 52.69970,-3.99064) [A?]
-- [ ] Afon Arthog cup-marked rock (Arthog; Cup Marked Stone; SAM ME235; 52.70019,-3.98091) [A?]
-- [ ] Bryn Seward Standing Stones and Field System with Associated Cairns (Arthog; Stone Alignment; SAM ME083; 52.68626,-4.03429) [A?]
+- [x] Afon Arthog Standing Stone (Arthog; Standing Stone; SAM ME234; 52.69970,-3.99064) [A?]
+- [x] Afon Arthog cup-marked rock (Arthog; Cup Marked Stone; SAM ME235; 52.70019,-3.98091) [A?]
+- [x] Bryn Seward Standing Stones and Field System with Associated Cairns (Arthog; Stone Alignment; SAM ME083; 52.68626,-4.03429) [A?]
 - [x] Coed Nant-y-garth, standing stone to N of (Pentir; Standing Stone; SAM CN375; 53.19149,-4.18390) [B] /en/places/sling-and-the-stones-of-arfon (shared page)
-- [ ] Croes Faen Standing Stone (Tywyn; Standing Stone; SAM ME088; 52.59351,-4.07280) [A?]
+- [x] Croes Faen Standing Stone (Tywyn; Standing Stone; SAM ME088; 52.59351,-4.07280) [A?]
 - [ ] Dolddeuli Standing Stone (Brithdir and Llanfachreth; Standing Stone; SAM ME226; 52.79717,-3.74260) [A?]
 - [x] Fach-goch, standing stone to SSE of (Dolbenmaen; Standing Stone; SAM CN386; 52.94859,-4.13216) [B] /en/places/standing-stones-of-eifionydd (shared page)
 - [ ] Fonlief Hir Standing Stones (Llanfair; Standing Stone; SAM ME057; 52.86285,-4.07657) [A?]
 - [x] Four Crosses Standing Stone (Llannor; Standing Stone; SAM CN105; 52.92450,-4.38134) [A?] /en/places/tombs-and-stones-of-four-crosses (shared page)
 - [x] Glynllifon standing stone (Llandwrog; Standing Stone; SAM CN356; 53.07507,-4.30367) [A?] /en/places/standing-stones-of-glynllifon (shared page)
 - [x] Graianog Standing Stone & Round Cairns (Clynnog; Standing Stone; SAM CN098; 53.01733,-4.30453) [A?] /en/places/standing-stones-of-eifionydd (shared page)
-- [ ] Group of Standing Stones 810m South West of Bryn Seward (Llangelynin; Stone Alignment; SAM ME084; 52.68144,-4.04676) [B]
+- [x] Group of Standing Stones 810m South West of Bryn Seward (Llangelynin; Stone Alignment; SAM ME084; 52.68144,-4.04676) [B]
 - [ ] Hengaeau Standing Stone (Llanfair; Standing Stone; SAM ME207; 52.84005,-4.10324) [A?]
 - [ ] Llanbedr Standing Stones (Llanbedr; Standing Stone; SAM ME056; 52.82190,-4.10381) [A?]
 - [x] Llangwnadl Standing Stone (Tudweiliog; Standing Stone; SAM CN114; 52.86034,-4.66268) [A?] /en/places/tombs-and-stones-of-west-llyn (shared page)
 - [ ] Llech Idris (Trawsfynydd; Standing Stone; SAM ME072; 52.86222,-3.88624) [A?]
 - [ ] Llyn Gafr Standing Stone (Dolgellau; Standing Stone; SAM ME219; 52.71026,-3.90524) [A?]
-- [ ] Llynnau Cregennen Standing Stone (Arthog; Standing Stone; SAM ME068; 52.70565,-3.98197) [A?]
+- [x] Llynnau Cregennen Standing Stone (Arthog; Standing Stone; SAM ME068; 52.70565,-3.98197) [A?]
 - [ ] Maen Llwyd Standing Stones (Trawsfynydd; Standing Stone; SAM ME115; 52.87863,-3.92259) [A?]
 - [x] Maen Llwyd in Glynllifon (Llandwrog; Standing Stone; SAM CN143; 53.06192,-4.32203) [A?] /en/places/standing-stones-of-glynllifon (shared page)
 - [ ] Maen y Rhos Standing Stone (Llandderfel; Standing Stone; SAM ME228; 52.94773,-3.53929) [A?]
 - [x] Moel Gwynus Standing Stone (Pistyll; Standing Stone; SAM CN394; 52.95028,-4.46351) [A?] /en/places/tombs-and-stones-of-four-crosses (shared page)
 - [x] Nant y Gledrydd Standing Stone (Tudweiliog; Standing Stone; SAM CN395; 52.89874,-4.53888) [A?] /en/places/tombs-and-stones-of-west-llyn (shared page)
 - [x] Parc y Gleision Standing Stone (Llanrug; Standing Stone; SAM CN392; 53.13351,-4.17318) [A?] /en/places/sling-and-the-stones-of-arfon (shared page)
-- [ ] Parth-y-Gwyddwch, Standing Stones 150m N of (Llangelynin; Standing Stone; SAM ME259; 52.67252,-4.07010) [B]
+- [x] Parth-y-Gwyddwch, Standing Stones 150m N of (Llangelynin; Standing Stone; SAM ME259; 52.67252,-4.07010) [B]
 - [x] Penbryn Mawr standing stone (Llanllyfni; Standing Stone; SAM CN373; 53.05974,-4.29984) [A?] /en/places/standing-stones-of-glynllifon (shared page)
 - [x] Sarn Meyllteyrn churchyard standing stone (Botwnnog; Standing Stone; SAM CN382; 52.86406,-4.62017) [B] /en/places/tombs-and-stones-of-west-llyn (shared page)
 - [x] Standing Stone N of Bettws Fawr (Llanystumdwy; Standing Stone; SAM CN154; 52.94083,-4.28607) [B] /en/places/tombs-of-eifionydd (shared page)
@@ -335,8 +335,8 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 - [x] Standing Stone S of Cerrig-y-Cledd (Barmouth; Standing Stone; SAM ME139; 52.75761,-4.01244) [B] /en/places/carneddau-hengwm-and-the-circles-of-ardudwy (shared page)
 - [x] Tirgwyn Standing Stones (Llannor; Standing Stone; SAM CN097; 52.92391,-4.46465) [A?] /en/places/tombs-and-stones-of-four-crosses (shared page)
 - [x] Tyddyn Mawr, standing stone to SSW of (Llanaelhaearn; Standing Stone; SAM CN384; 52.97429,-4.33834) [B] /en/places/standing-stones-of-eifionydd (shared page)
-- [ ] Waen Bant Standing Stone (Arthog; Standing Stone; SAM ME125; 52.70012,-3.99666) [A?]
-- [ ] Waen Fach Standing Stone (Llanegryn; Standing Stone; SAM ME223; 52.62335,-4.07787) [A?]
+- [x] Waen Bant Standing Stone (Arthog; Standing Stone; SAM ME125; 52.70012,-3.99666) [A?]
+- [x] Waen Fach Standing Stone (Llanegryn; Standing Stone; SAM ME223; 52.62335,-4.07787) [A?]
 
 ### Isle of Anglesey
 - [x] Bodewryd Standing Stone (Mechell; Standing Stone; SAM AN078; 53.38464,-4.39779) [A?] /en/places/standing-stones-of-llanfechell (shared page)
@@ -367,8 +367,8 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 - [ ] Nant Crew Inscribed Stone (now in Cefn Coed Church) (Vaynor; Standing Stone; SAM BR145; 51.76294,-3.40348) [A?]
 
 ### Monmouthshire
-- [ ] Llangibby Bottom Standing Stone (Llangybi; Standing Stone; SAM MM106; 51.66281,-2.89712) [A?]
-- [ ] Standing Stone 252m South of Bencroft Lane (Rogiet; Standing Stone; SAM MM068; 51.58596,-2.80213) [B]
+- [x] Llangibby Bottom Standing Stone (Llangybi; Standing Stone; SAM MM106; 51.66281,-2.89712) [A?]
+- [x] Standing Stone 252m South of Bencroft Lane (Rogiet; Standing Stone; SAM MM068; 51.58596,-2.80213) [B]
 
 ### Neath Port Talbot
 - [ ] Carreg Bica Standing Stone (Dyffryn Clydach; Standing Stone; SAM GM382; 51.67939,-3.84571) [A?]
@@ -377,7 +377,7 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 - [ ] Ty'n-y-Cellar Standing Stone (Margam; Standing Stone; SAM GM179; 51.53982,-3.72821) [A?]
 
 ### Newport
-- [ ] Druidstone Standing Stone (Michaelstone-y-Fedw; Standing Stone; SAM MM032; 51.54464,-3.09575) [A?]
+- [x] Druidstone Standing Stone (Michaelstone-y-Fedw; Standing Stone; SAM MM032; 51.54464,-3.09575) [A?]
 
 ### Pembrokeshire
 - [x] Bedd Morris Standing Stone (Cwm Gwaun; Standing Stone; SAM PE361; 51.99221,-4.85879) [A?]
