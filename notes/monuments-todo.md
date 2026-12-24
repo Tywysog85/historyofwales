@@ -363,8 +363,8 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 - [x] Werthyr standing stone (Amlwch; Standing Stone; SAM AN150; 53.40875,-4.38562) [A?] /en/places/standing-stones-of-llanfechell (shared page)
 
 ### Merthyr Tydfil
-- [ ] Gelligaer Common Standing Stone (Bedlinog; Standing Stone; SAM GM221; 51.72213,-3.29942) [A?]
-- [ ] Nant Crew Inscribed Stone (now in Cefn Coed Church) (Vaynor; Standing Stone; SAM BR145; 51.76294,-3.40348) [A?]
+- [x] Gelligaer Common Standing Stone (Bedlinog; Standing Stone; SAM GM221; 51.72213,-3.29942) [A?]
+- [x] Nant Crew Inscribed Stone (now in Cefn Coed Church) (Vaynor; Standing Stone; SAM BR145; 51.76294,-3.40348) [A?]
 
 ### Monmouthshire
 - [x] Llangibby Bottom Standing Stone (Llangybi; Standing Stone; SAM MM106; 51.66281,-2.89712) [A?]
@@ -462,7 +462,7 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 - [x] Cwm y Saeson Standing Stone (St. Harmon; Standing Stone; SAM RD119; 52.38073,-3.54291) [A?]
 - [x] Cwm-Maerdy Standing Stone (Glascwm; Standing Stone; SAM RD113; 52.22065,-3.25739) [A?]
 - [x] Cwrt-y-Gollen Standing Stone (The Vale of Grwyney; Standing Stone; SAM BR113; 51.84506,-3.11555) [A?]
-- [ ] Dorwen standing stone (Ystradgynlais; Standing Stone; SAM BR333; 51.81327,-3.78134) [A?]
+- [x] Dorwen standing stone (Ystradgynlais; Standing Stone; SAM BR333; 51.81327,-3.78134) [A?]
 - [x] Esgair Draenllwyn Stone Setting (Carno; Stone Setting; SAM MG297; 52.54279,-3.57887) [A?]
 - [x] Fennifach Standing Stone (Yscir; Standing Stone; SAM BR189; 51.96140,-3.43172) [A?]
 - [x] Ffrwd standing stone (Penybont; Standing Stone; SAM RD238; 52.23001,-3.33315) [A?]
@@ -495,7 +495,7 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 - [x] Recumbent Standing Stone 100m E of Crugian Bach Stone Circle (Llanwrthwl; Standing Stone; SAM BR421; 52.24966,-3.56508) [B]
 - [x] Rhos y Gelynnen Stone Row (Rhayader; Stone Row; SAM RD195; 52.25492,-3.60507) [A?]
 - [x] Rhos-Dyrnog Standing Stone (Glantwymyn; Standing Stone; SAM MG147; 52.59031,-3.73190) [A?]
-- [ ] Saith Maen (Tawe-Uchaf; Stone Alignment; SAM BR072; 51.82493,-3.69483) [A?]
+- [x] Saith Maen (Tawe-Uchaf; Stone Alignment; SAM BR072; 51.82493,-3.69483) [A?]
 - [x] Saith-Maen Standing Stones (Llanafanfawr; Stone Row; SAM BR065; 52.23100,-3.53980) [A?]
 - [x] Standing Stone 400m ENE of Four Stones (Old Radnor; Standing Stone; SAM RD064; 52.24141,-3.10108) [B]
 - [x] Standing Stone E of Llangoed Wood (Bronllys; Standing Stone; SAM BR086; 52.04764,-3.28039) [B]
@@ -520,8 +520,8 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 - [x] Burry Standing Stone (Port Eynon; Standing Stone; SAM GM191; 51.58059,-4.21122) [A?]
 - [x] Cockett standing stone (Cockett; Standing Stone; SAM GM582; 51.63510,-3.98773) [A?]
 - [x] Lower Greyhound Inn Standing Stones (Llanrhidian Lower; Standing Stone; SAM GM152; 51.60630,-4.18831) [A?]
-- [ ] Sampson's Jack (Llanrhidian Lower; Standing Stone; SAM GM133; 51.60746,-4.20129) [A?]
-- [ ] Standing Stone on Ty'r Coed Farm (Llanrhidian Lower; Standing Stone; SAM GM151; 51.60325,-4.20250) [B]
+- [x] Sampson's Jack (Llanrhidian Lower; Standing Stone; SAM GM133; 51.60746,-4.20129) [A?]
+- [x] Standing Stone on Ty'r Coed Farm (Llanrhidian Lower; Standing Stone; SAM GM151; 51.60325,-4.20250) [B]
 
 ## Inscribed stones and early crosses (150)
 
@@ -537,7 +537,7 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 
 ### Caerphilly
 - [ ] Bedwas Churchyard Cross (Bedwas, Trethomas and Machen; Cross; SAM MM143; 51.59543,-3.19806) [B]
-- [ ] Site of Tegernacus Stone (Darran Valley; Inscribed Stone; SAM GM339; 51.71568,-3.24985) [A]
+- [x] Site of Tegernacus Stone (Darran Valley; Inscribed Stone; SAM GM339; 51.71568,-3.24985) [A]
 - [ ] St. Sannan's Churchayrd Cross, Bedwellty (Argoed; Cross; SAM MM310; 51.69514,-3.20735) [A]
 
 ### Cardiff

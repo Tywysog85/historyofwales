@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-24", "Saith Maen, the Tegernacus Stone and Sampson's Jack", "Saith Maen, Maen Tegernacus a Sampson's Jack",
+     "More Monuments of Wales: Saith Maen, the row of seven stones above the upper Tawe, with the Dorwen stone above the Twrch; the stone on Gelligaer Common, the site of the Tegernacus stone on Cefn y Brithdir and the Nant Crew pillar of Vaynor; and Sampson's Jack, 3.2 metres tall below Cefn Bryn in Gower, with its neighbour at Ty'r Coed.",
+     "Rhagor o Henebion Cymru: Saith Maen, y rhes o saith maen uwchben blaen Tawe, gyda maen Dorwen uwchben y Twrch; y maen ar Gomin Gelli-gaer, safle maen Tegernacus ar Gefn y Brithdir a cholofn Nant Crew yn y Faenor; a Sampson's Jack, 3.2 metr o uchder islaw Cefn Bryn yng Ngŵyr, gyda’i gymydog yn Nhy'r Coed.",
+     "place-saith-maen-and-the-dorwen-stone-of-the-upper-tawe.html"),
     ("2026-12-24", "The Hyddgen Stone Row, Maen Beuno and the Stones of St Harmon", "Rhes Feini Hyddgen, Maen Beuno a Meini Llanarmon",
      "More Monuments of Wales: the stone row by the Afon Hyddgen below Pumlumon, near the Covenant Stones of Owain Glyndŵr's victory of 1401, with Carreg Wen, Rhos-Dyrnog and the stones of Llandinam; the Cwm y Saeson stones at St Harmon, the stone by Llyn Dwr above Abbey Cwmhir and the stones of Llanwrtyd; and Maen Beuno by Berriew, the tall pillar of Maes-Mochnant and the Mynydd Dyfnant alignment.",
      "Rhagor o Henebion Cymru: y rhes feini ger Afon Hyddgen islaw Pumlumon, ger Cerrig y Cyfamod a buddugoliaeth Owain Glyndŵr yn 1401, gyda Charreg Wen, Rhos-Dyrnog a meini Llandinam; meini Cwm y Saeson yn Llanarmon, y maen ger Llyn Dŵr uwchben Abaty Cwm-hir a meini Llanwrtyd; a Maen Beuno ger Aberriw, colofn dal Maes-Mochnant a rhes Mynydd Dyfnant.",
