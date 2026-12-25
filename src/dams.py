@@ -42,6 +42,8 @@ PLACES = [
  ("usk-reservoir", "Usk Reservoir", "Cronfa Wysg", "modern", 51.9459, -3.6997, "1955", "arches", "", "An earth dam built 1950–1955 for Swansea at the head of the Usk valley near Trecastle, opened by Queen Elizabeth II on 6 August 1955.", "Argae pridd a godwyd 1950–1955 i Abertawe ym mhen cwm Wysg ger Trecastell, a agorwyd gan y Frenhines Elizabeth II ar 6 Awst 1955."),
  ("crai-reservoir", "Crai Reservoir", "Cronfa Crai", "modern", 51.8820, -3.6232, "1907", "arches", "", "A masonry dam built about 1898–1907 by Swansea Corporation in the upper Crai valley, Fforest Fawr, sending mountain water through a tunnel and pipeline to Swansea.", "Argae maen a godwyd tua 1898–1907 gan Gorfforaeth Abertawe yng nghwm uchaf Crai, Fforest Fawr, yn anfon dŵr y mynydd drwy dwnnel a phibell i Abertawe."),
  ("grwyne-fawr", "Grwyne Fawr Reservoir", "Cronfa Grwyne Fawr", "modern", 51.9686, -3.1224, "1928", "arches", "", "A masonry dam built 1912–1928 for the Abertillery and District Water Board, 1,790 feet up in the Black Mountains, with a navvy village and railway in the valley below.", "Argae maen a godwyd 1912–1928 i Fwrdd Dŵr Abertyleri a’r Cylch, 1,790 troedfedd i fyny yn y Mynyddoedd Duon, gyda phentref llafurwyr a rheilffordd yn y cwm islaw."),
+ ("lliw-reservoirs", "Upper and Lower Lliw Reservoirs", "Cronfeydd Lliw Uchaf a Lliw Isaf", "industrial", 51.7130, -3.9550, "1867", "arches", "", "Two Victorian reservoirs above Felindre, built by Swansea to bring clean water to Copperopolis, with the domed valve tower of 1886–94 at the Upper Lliw.", "Dwy gronfa Fictoraidd uwchben Felindre, a godwyd gan Abertawe i ddod â dŵr glân i Gopropolis, gyda thŵr falfiau cromennog 1886–94 yn Lliw Uchaf."),
+ ("llyn-fawr", "Llyn Fawr, Rhigos", "Llyn Fawr, y Rhigos", "modern", 51.7305, -3.5585, "1909", "arches", "", "A natural glacial lake under Craig y Llyn, made a reservoir for the Rhondda from 1909, whose peat gave up the hoard that names the Llyn Fawr phase of the Iron Age.", "Llyn rhewlifol naturiol dan Graig y Llyn, a wnaed yn gronfa ddŵr i’r Rhondda o 1909, ac y rhoddodd ei fawn y celc sy’n enwi cyfnod Llyn Fawr yn Oes yr Haearn."),
 ]
 
 _DRV = ("story-drowned-valleys.html", "Water and the drowned valleys: from Vyrnwy and Cwm Elan to Capel Celyn",
@@ -87,6 +89,10 @@ LINKS = {
                     ("place-usk-reservoir.html", "Usk Reservoir", "Cronfa Wysg"), ("place-taf-fawr.html", "The Taf Fawr reservoirs", "Cronfeydd Taf Fawr")],
  "grwyne-fawr": [_HUB, _DRV, ("town-abergavenny.html", "Abergavenny", "Y Fenni"), ("town-crickhowell.html", "Crickhowell", "Crucywel"),
                  ("place-llanthony.html", "Llanthony", "Llanddewi Nant Hodni"), ("place-talybont-reservoir.html", "Talybont Reservoir", "Cronfa Talybont")],
+ "lliw-reservoirs": [_HUB, ("town-swansea.html", "Swansea", "Abertawe"), ("story-copperopolis.html", "Copperopolis", "Copropolis"), ("story-cholera-in-wales.html", "Cholera in Wales", "Y Colera yng Nghymru"),
+                     ("place-crai-reservoir.html", "Crai Reservoir", "Cronfa Crai"), ("place-usk-reservoir.html", "Usk Reservoir", "Cronfa Wysg")],
+ "llyn-fawr": [_HUB, ("town-treherbert.html", "Treherbert", "Treherbert"), ("town-hirwaun.html", "Hirwaun", "Hirwaun"),
+               ("story-first-britons.html", "Where the first Britons came from", "O ble daeth y Brythoniaid cyntaf"), ("place-taf-fechan.html", "Taf Fechan reservoirs", "Cronfeydd Taf Fechan")],
 }
 PEOPLE = {"brianne": ["twm-sion-cati", "henry-richard"]}
 
@@ -125,6 +131,12 @@ FIGS = {
  "grwyne-fawr": ("Grwyne Fawr reservoir dam (geograph 3590130).jpg", "Gareth James", *_SA2,
                  "The Grwyne Fawr dam high in the Black Mountains",
                  "Argae Grwyne Fawr yn uchel yn y Mynyddoedd Duon", 3382, 2534),
+ "lliw-reservoirs": ("The embankment of Lower Lliw reservoir (geograph 3005144).jpg", "john bristow", *_SA2,
+                     "The embankment of the Lower Lliw reservoir above Felindre",
+                     "Arglawdd cronfa Lliw Isaf uwchben Felindre", 1785, 1151),
+ "llyn-fawr": ("LlynFawr.jpg", "Garan Thomas", *_SA4,
+               "Llyn Fawr under the cliffs of Craig y Llyn",
+               "Llyn Fawr dan glogwyni Craig y Llyn", 4000, 3000),
  "taf-fechan": ("Pontsticill Reservoir spillway and tower - geograph.org.uk - 2957202.jpg", "David Purchase", *_SA2,
                 "The spillway and Gothic valve tower of Pontsticill reservoir in the Taf Fechan valley",
                 "Gorlifan a thŵr falfiau Gothig cronfa Pontsticill yng nghwm Taf Fechan", 2592, 1944),

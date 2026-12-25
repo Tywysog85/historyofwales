@@ -420,3 +420,7 @@ en/ages/britons | pictures 175->165 | 2026-12-24 | early medieval stones and cro
 cy/oesoedd/britons | pictures 175->165 | 2026-12-24 | early medieval stones and crosses moved from Bronze and Iron Age Britons to the Age of Saints and the Middle Ages, where their pictures now show
 en/long-reads/welsh-names-return | pictures 10->9 | 2026-12-25 | related card now Llygad Gŵr, whose photo is being fetched
 cy/erthyglau/yr-enwau-cymraeg-adref | pictures 10->9 | 2026-12-25 | related card now Llygad Gŵr, whose photo is being fetched
+en/places/lliw-reservoirs | references 7->6 | 2026-12-25 | new page moved from Twentieth-Century to Victorian Wales, so the age-page reference changed
+cy/lleoedd/lliw-reservoirs | references 7->6 | 2026-12-25 | new page moved from Twentieth-Century to Victorian Wales, so the age-page reference changed
+en/ages/modern | pictures 284->283 | 2026-12-25 | the Lliw reservoirs (built 1862-94) moved to the Victorian age page
+cy/oesoedd/modern | pictures 284->283 | 2026-12-25 | the Lliw reservoirs (built 1862-94) moved to the Victorian age page
