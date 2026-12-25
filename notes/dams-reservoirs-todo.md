@@ -34,8 +34,8 @@ Every new page: a 10-minute read (2,200+ English words) in English and Cymraeg, 
 - [x] Usk Reservoir (1955, for Swansea), live 16 Dec: /en/places/usk-reservoir
 - [x] Crai (Cray) Reservoir (1907, for Swansea), live 21 Dec: /en/places/crai-reservoir
 - [x] Grwyne Fawr (1912–1928; high in the Black Mountains, the navvies' village), live 21 Dec: /en/places/grwyne-fawr
-- [ ] Llyn Fawr, Rhigos (1912; the Late Bronze Age / Early Iron Age hoard found while it was dug)
-- [ ] Upper and Lower Lliw (1860s–1890s, for Swansea)
+- [x] Llyn Fawr, Rhigos (1912; the Late Bronze Age / Early Iron Age hoard found while it was dug)
+- [x] Upper and Lower Lliw (1860s–1890s, for Swansea)
 - [ ] Ystradfellte Reservoir (1914)
 - [ ] Lluest-wen and the Rhondda reservoirs (and the worry after Aberfan)
 - [ ] Llanishen and Lisvane, Cardiff (1880s; the local campaign to save them)

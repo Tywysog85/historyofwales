@@ -1614,6 +1614,8 @@ cy/lleoedd/llech-idris-and-the-standing-stones-of-meirionnydd	p9a127400 s0c37149
 cy/lleoedd/llech-y-drybedd-nevern	p0cdd3fab s126d316e s35f69e58 s38e3b476 s3e8391e9 s4e247889 s643a60b8 s6a9e7489 s7d752107 sa35bc82c saa5de17a sb21e3bcc sb4766967 sd06a8bf5 sf7474901
 cy/lleoedd/llechwedd	s057e6947 s1c0d873b s5d053d97 s6d59a971 s6ef513b3 s71f3ca5e s787a2be2 s80a3d73a s94483fd6 s95f8b0b8 s9f4d05ed sa6bcc07b sc421e1f6 scb4db971 sd557e02d sec03ff64
 cy/lleoedd/lligwy-burial-chamber	p19666b6c s1883cbd9 s29071fe3 s37014ccf s4953144b s533b90d4 s6bdd8e93 s6e551cb1 s803c6966 s8c0c0ab9 s996a196e sa577c2a7 sb10a7cdf sb72ea215
+cy/lleoedd/lliw-reservoirs	s009d63ca s0b54ab76 s1b724e0b s1c31e3d6 s234a3acd s2df4155e s360759e3 s377bf2e2 s43e50072 s688f5ab1 s71a108ce s766fb0dc s809a8ef1 s82d81c45 s84f27b44 s8f48926f s9a22a7f6 s9d6b9b70 sb6399ec6 scb8cd195 scec169b9 sdc85a5de sde4961ba sf4856f8d sf660fdad
+cy/lleoedd/llyn-fawr	s0622c1b2 s1b8b90b9 s36e743b6 s3971d657 s41df6ee9 s43d1f09b s50ebdabd s515cf4c9 s6f5e853e s711a0b38 s71563eac s7c2c2b63 s81d31bb9 sa428a3dc sa637eddf sbdfd8b18 seefe2032
 cy/lleoedd/llys-gwenllian	p8b732eae s002df9bb s06767820 s13510fdf s1b92717a s2c433755 s388b9c26 s39a88326 s5317cf05 s6981e71a s739142a3 s7ffdb931 s859a5f30 s9331ffb6 sa4677d62 saf94a7a9 sb5c77206 sc9a3cfa2 se4727fc4
 cy/lleoedd/llys-nefyn	s37adbd66 s48d0748c s4a42c4b9 s4afd1b63 s505adc87 s5362bd3c s5e809b08 s670bca53 s6e345042 s74b7d6be s88c4fb5a s8c44c325 scaf5e625 sda81fdda
 cy/lleoedd/llys-y-fran	s02b11bd8 s100795db s23d6bdfe s2cb1a0da s4d7c0013 s4fcd1e03 s5faa1f55 s74bfaf9e s7ceef71f s8b7eb4af s95eeb34c sa51d4ac6 sa8a38fac sd0359fc3 sd2578ad7 se8f0e5a9 se98a31f8 sf9980e91
@@ -6341,6 +6343,8 @@ en/places/llech-idris-and-the-standing-stones-of-meirionnydd	p9a127400 s0c371491
 en/places/llech-y-drybedd-nevern	p0cdd3fab s126d316e s35f69e58 s38e3b476 s3e8391e9 s4e247889 s643a60b8 s6a9e7489 s7d752107 sa35bc82c saa5de17a sb21e3bcc sb4766967 sd06a8bf5 sf7474901
 en/places/llechwedd	s057e6947 s1c0d873b s5d053d97 s6d59a971 s6ef513b3 s71f3ca5e s787a2be2 s80a3d73a s94483fd6 s95f8b0b8 s9f4d05ed sa6bcc07b sc421e1f6 scb4db971 sd557e02d sec03ff64
 en/places/lligwy-burial-chamber	p19666b6c s1883cbd9 s29071fe3 s37014ccf s4953144b s533b90d4 s6bdd8e93 s6e551cb1 s803c6966 s8c0c0ab9 s996a196e sa577c2a7 sb10a7cdf sb72ea215
+en/places/lliw-reservoirs	s009d63ca s0b54ab76 s1b724e0b s1c31e3d6 s234a3acd s2df4155e s360759e3 s377bf2e2 s43e50072 s688f5ab1 s71a108ce s766fb0dc s809a8ef1 s82d81c45 s84f27b44 s8f48926f s9a22a7f6 s9d6b9b70 sb6399ec6 scb8cd195 scec169b9 sdc85a5de sde4961ba sf4856f8d sf660fdad
+en/places/llyn-fawr	s0622c1b2 s1b8b90b9 s36e743b6 s3971d657 s41df6ee9 s43d1f09b s50ebdabd s515cf4c9 s6f5e853e s711a0b38 s71563eac s7c2c2b63 s81d31bb9 sa428a3dc sa637eddf sbdfd8b18 seefe2032
 en/places/llys-gwenllian	p8b732eae s002df9bb s06767820 s13510fdf s1b92717a s2c433755 s388b9c26 s39a88326 s5317cf05 s6981e71a s739142a3 s7ffdb931 s859a5f30 s9331ffb6 sa4677d62 saf94a7a9 sb5c77206 sc9a3cfa2 se4727fc4
 en/places/llys-nefyn	s37adbd66 s48d0748c s4a42c4b9 s4afd1b63 s505adc87 s5362bd3c s5e809b08 s670bca53 s6e345042 s74b7d6be s88c4fb5a s8c44c325 scaf5e625 sda81fdda
 en/places/llys-y-fran	s02b11bd8 s100795db s23d6bdfe s2cb1a0da s4d7c0013 s4fcd1e03 s5faa1f55 s74bfaf9e s7ceef71f s8b7eb4af s95eeb34c sa51d4ac6 sa8a38fac sd0359fc3 sd2578ad7 se8f0e5a9 se98a31f8 sf9980e91
