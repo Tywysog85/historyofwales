@@ -308,7 +308,7 @@ LONG["Nest and the night at Cenarth Bychan"] = dict(
         "The king’s men set Welsh princes against Owain and Cadwgan, and Owain fled to Ireland. Nest’s sons and grandsons went on to great things: her son David became bishop of St Davids, and her grandson was Gerald of Wales.[[cite:g07-brut-1109,g07-webb-nesta,pm-nest-dwb]]",
     ],
     cy=[
-        "Roedd Nest yn ferch i Rys ap Tewdwr, brenin y Deheubarth. Tua 1100 priododd â Gerallt, distain Penfro. Un Nadolig, daeth ei pherthynas Owain ap Cadwgan amdani.[[cite:pm-nest-dwb,me-brut-ithel]]",
+        "Roedd Nest yn ferch i Rys ap Tewdwr, brenin Deheubarth. Tua 1100 priododd â Gerallt, distain Penfro. Un Nadolig, daeth ei pherthynas Owain ap Cadwgan amdani.[[cite:pm-nest-dwb,me-brut-ithel]]",
         "|| Pwy | Nest ferch Rhys ac Owain ap Cadwgan",
         "|| Ble | Cenarth Bychan, efallai Cilgerran",
         "|| Ei gŵr | Gerallt o Windsor, ceidwad Penfro",
