@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-25", "The Stones of Llanwnnws, Llanllyr, Llanilar, Penbryn, Gwytherin and Llangernyw", "Cerrig Llanwnnws, Llanllŷr, Llanilar, Penbryn, Gwytherin a Llangernyw",
+     "More Monuments of Wales: the cross stone of Hiroidil son of Carotinn at Llanwnnws, the land-gift stone of Llanllyr and the carved Castle Hill stone at Llanilar; the stone of Corbalengus the Ordovician at Dyffryn Bern, Penbryn, with the carved stone of Silian; and the row of four stones at Gwytherin, home of Gwenfrewi, with the cross stones of St Digain's, Llangernyw.",
+     "Rhagor o Henebion Cymru: carreg groes Hiroidil fab Carotinn yn Llanwnnws, carreg rhodd tir Llanllŷr a charreg gerfiedig Castle Hill yn Llanilar; carreg Corbalengus yr Ordoficiad yn Nyffryn Bern, Penbryn, gyda charreg gerfiedig Silian; a’r rhes o bedair carreg yng Ngwytherin, cartref Gwenfrewi, gyda cherrig croes Sant Digain, Llangernyw.",
+     "place-corbalengus-stone-of-penbryn-and-the-silian-stone.html"),
     ("2026-12-25", "Beddgelert Priory", "Priordy Beddgelert",
      "A new page on Beddgelert Priory, one of the oldest religious houses of Wales: the early community in Eryri, the canons of the Valley of St Mary of Snowdon, the charters of the princes of Gwynedd and the church that still stands.",
      "Tudalen newydd am Briordy Beddgelert, un o dai crefydd hynaf Cymru: y gymuned gynnar yn Eryri, canoniaid Dyffryn y Santes Fair, siarteri tywysogion Gwynedd a’r eglwys sy’n sefyll o hyd.",

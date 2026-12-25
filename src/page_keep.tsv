@@ -1458,6 +1458,7 @@ cy/lleoedd/coleg-cymraeg-cenedlaethol	5424	32	2	0	7	250	8	1	37	27
 cy/lleoedd/coleg-harlech	6528	31	0	0	7	372	9	1	50	44
 cy/lleoedd/colwyn-castle	5397	33	0	0	10	314	9	1	64	23
 cy/lleoedd/conwy	12680	52	0	0	9	547	34	1	42	83
+cy/lleoedd/corbalengus-stone-of-penbryn-and-the-silian-stone	10106	34	0	0	7	530	9	1	70	63
 cy/lleoedd/court-stones-and-the-standing-stones-of-glascwm	8908	34	0	0	7	583	12	1	41	94
 cy/lleoedd/coychurch-crosses-and-the-stones-of-nottage-and-pyle	7047	33	0	0	7	314	11	1	41	36
 cy/lleoedd/crai-reservoir	5218	34	0	0	7	351	9	1	50	40
@@ -1583,6 +1584,8 @@ cy/lleoedd/hwylfar-ceirw-and-the-great-orme	6854	30	0	0	7	371	11	1	54	43
 cy/lleoedd/hyddgen-stone-row-and-the-standing-stones-of-arwystli	8564	29	0	0	7	401	12	1	34	57
 cy/lleoedd/inscribed-stones-and-crosses-of-merthyr-mawr	8706	30	0	0	7	412	10	1	42	59
 cy/lleoedd/inscribed-stones-of-cenarth-llanfihangel-ar-arth-and-llanpumsaint	9281	32	0	0	7	411	11	1	55	46
+cy/lleoedd/inscribed-stones-of-gwytherin-and-llangernyw	10034	32	0	0	7	368	11	1	50	41
+cy/lleoedd/inscribed-stones-of-llanwnnws-llanllyr-and-llanilar	8907	34	3	0	7	448	10	1	52	58
 cy/lleoedd/inscribed-stones-of-maenclochog-and-morvil	8280	32	0	0	7	330	11	1	54	30
 cy/lleoedd/inscribed-stones-of-penmachno-and-voelas	8483	33	0	0	7	419	11	1	40	61
 cy/lleoedd/inscribed-stones-of-sealyham-and-llangwarren	8079	32	0	0	7	358	12	1	55	35
@@ -2478,7 +2481,7 @@ cy/oesoedd/medieval	9768	111	0	0	10	9	280	1	1	1
 cy/oesoedd/modern	14042	249	0	0	7	9	282	1	1	1
 cy/oesoedd/revival	7407	118	0	0	4	0	131	1	0	0
 cy/oesoedd/roman	13914	80	1	0	5	459	75	1	54	53
-cy/oesoedd/saints	27158	392	0	0	7	0	416	1	0	0
+cy/oesoedd/saints	27224	392	0	0	7	0	419	1	0	0
 cy/oesoedd/today	7513	129	0	0	5	28	120	1	3	3
 cy/oesoedd/tudor	6811	113	0	0	4	9	118	1	1	1
 cy/pobl/a-g-edwards	7208	23	0	0	3	336	16	1	62	26
@@ -4136,7 +4139,7 @@ cy/trefi/neath	7456	41	0	0	4	336	22	1	39	41
 cy/trefi/nefyn	7945	27	0	0	4	400	16	1	55	43
 cy/trefi/nelson	6032	32	0	0	4	290	19	1	50	25
 cy/trefi/nevern	6102	37	0	0	4	272	16	1	36	31
-cy/trefi/new-quay	5538	26	0	0	4	312	15	1	44	34
+cy/trefi/new-quay	5561	26	0	0	4	312	16	1	44	34
 cy/trefi/newborough	7546	28	0	0	4	428	14	1	53	51
 cy/trefi/newcastle-emlyn	6289	31	0	0	4	312	20	1	43	32
 cy/trefi/newport	6343	39	0	0	4	299	27	1	44	31
@@ -4261,7 +4264,7 @@ en/ages/medieval	10239	111	0	0	10	9	280	1	1	1
 en/ages/modern	13987	249	0	0	7	9	282	1	1	1
 en/ages/revival	7645	118	0	0	4	9	131	1	1	1
 en/ages/roman	14461	80	1	0	5	459	75	1	54	53
-en/ages/saints	29352	392	0	0	7	0	416	1	0	0
+en/ages/saints	29429	392	0	0	7	0	419	1	0	0
 en/ages/today	7265	129	0	0	5	28	120	1	3	3
 en/ages/tudor	6963	113	0	0	4	9	118	1	1	1
 en/battles/aber-tywi	4907	22	1	0	3	163	8	1	22	18
@@ -7199,6 +7202,7 @@ en/places/coleg-cymraeg-cenedlaethol	5521	32	2	0	7	250	8	1	37	27
 en/places/coleg-harlech	6906	31	0	0	7	377	9	1	50	45
 en/places/colwyn-castle	5718	33	0	0	10	314	9	1	64	23
 en/places/conwy	13613	52	0	0	9	547	34	1	42	83
+en/places/corbalengus-stone-of-penbryn-and-the-silian-stone	10552	34	0	0	7	530	9	1	70	63
 en/places/court-stones-and-the-standing-stones-of-glascwm	9463	34	0	0	7	583	12	1	41	94
 en/places/coychurch-crosses-and-the-stones-of-nottage-and-pyle	7483	33	0	0	7	314	11	1	41	36
 en/places/crai-reservoir	5411	34	0	0	7	351	9	1	50	40
@@ -7324,6 +7328,8 @@ en/places/hwylfar-ceirw-and-the-great-orme	7021	30	0	0	7	371	11	1	54	43
 en/places/hyddgen-stone-row-and-the-standing-stones-of-arwystli	9032	29	0	0	7	401	12	1	34	57
 en/places/inscribed-stones-and-crosses-of-merthyr-mawr	8953	30	0	0	7	412	10	1	42	59
 en/places/inscribed-stones-of-cenarth-llanfihangel-ar-arth-and-llanpumsaint	9730	32	0	0	7	411	11	1	55	46
+en/places/inscribed-stones-of-gwytherin-and-llangernyw	10635	32	0	0	7	368	11	1	50	41
+en/places/inscribed-stones-of-llanwnnws-llanllyr-and-llanilar	9344	34	3	0	7	448	10	1	52	58
 en/places/inscribed-stones-of-maenclochog-and-morvil	8413	32	0	0	7	330	11	1	54	30
 en/places/inscribed-stones-of-penmachno-and-voelas	8829	33	0	0	7	419	11	1	40	61
 en/places/inscribed-stones-of-sealyham-and-llangwarren	8264	32	0	0	7	358	12	1	55	35
@@ -8353,7 +8359,7 @@ en/towns/neath	7863	41	0	0	4	336	22	1	39	41
 en/towns/nefyn	8277	27	0	0	4	400	16	1	55	43
 en/towns/nelson	6639	32	0	0	4	290	19	1	50	25
 en/towns/nevern	6387	37	0	0	4	272	16	1	36	31
-en/towns/new-quay	5874	26	0	0	4	312	15	1	44	34
+en/towns/new-quay	5901	26	0	0	4	312	16	1	44	34
 en/towns/newborough	8050	28	0	0	4	428	14	1	53	51
 en/towns/newcastle-emlyn	7062	31	0	0	4	312	20	1	43	32
 en/towns/newport	6866	39	0	0	4	299	27	1	44	31
