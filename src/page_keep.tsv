@@ -1765,6 +1765,7 @@ cy/lleoedd/st-davids-college-lampeter	5912	28	0	0	6	326	8	1	34	46
 cy/lleoedd/st-dogmaels-abbey	8618	36	0	0	10	620	9	1	74	79
 cy/lleoedd/st-donats-castle	5659	33	0	0	10	268	9	1	64	14
 cy/lleoedd/st-fagans-castle	7094	30	0	0	4	445	10	1	69	46
+cy/lleoedd/st-illtyds-motte	6382	22	0	0	10	275	10	1	52	22
 cy/lleoedd/st-lythans-chambered-tomb	6532	28	0	0	6	348	9	1	56	32
 cy/lleoedd/st-michaels-college-llandaff	5741	30	1	0	6	298	8	1	27	46
 cy/lleoedd/st-quintins-castle	6600	29	0	0	10	353	9	1	67	28
@@ -1826,6 +1827,7 @@ cy/lleoedd/talley	7574	40	0	0	10	576	9	1	55	87
 cy/lleoedd/talybont-reservoir	4919	32	0	0	7	280	8	1	53	22
 cy/lleoedd/tenby-castle	8643	33	0	0	10	450	10	1	68	44
 cy/lleoedd/tenby-museum	6202	33	0	0	6	427	8	1	68	45
+cy/lleoedd/tinboeth-castle	4962	20	0	0	10	301	10	1	47	30
 cy/lleoedd/tinkinswood	3604	32	0	0	6	158	12	1	18	20
 cy/lleoedd/tintern	8624	43	0	0	10	532	25	1	52	76
 cy/lleoedd/tombs-and-stones-of-four-crosses	7887	33	0	0	6	407	10	1	45	50
@@ -1860,6 +1862,7 @@ cy/lleoedd/tymawr	3316	28	0	0	7	145	8	1	22	14
 cy/lleoedd/tymawrwybrnant	6894	44	0	0	4	383	11	1	41	51
 cy/lleoedd/university-of-south-wales	6623	29	1	0	7	359	9	1	38	48
 cy/lleoedd/university-of-wales-trinity-saint-david	6873	28	0	0	7	436	9	1	49	57
+cy/lleoedd/upton-castle	5019	22	0	0	9	309	10	1	47	32
 cy/lleoedd/usk-castle	6438	35	0	0	10	304	10	1	56	26
 cy/lleoedd/usk-reservoir	5532	32	0	0	7	389	8	1	52	47
 cy/lleoedd/vallecrucis	8832	41	0	0	10	478	12	1	53	64
@@ -2454,10 +2457,10 @@ cy/mabinogion/rhonabwy	5417	25	1	0	6	205	11	1	34	19
 cy/mabinogion/taliesin	5541	25	1	0	7	148	13	1	19	17
 cy/oesoedd/ancient	8727	42	0	0	6	284	95	1	28	36
 cy/oesoedd/britons	7160	66	0	0	7	19	165	1	1	3
-cy/oesoedd/glyndwr	16895	104	0	0	9	565	112	1	46	79
+cy/oesoedd/glyndwr	16919	104	0	0	9	565	113	1	46	79
 cy/oesoedd/industrial	14864	220	0	0	6	132	259	1	13	17
 cy/oesoedd/kings	5512	85	0	0	7	0	108	1	0	0
-cy/oesoedd/medieval	9731	111	0	0	10	9	278	1	1	1
+cy/oesoedd/medieval	9768	111	0	0	10	9	280	1	1	1
 cy/oesoedd/modern	14042	249	0	0	7	9	282	1	1	1
 cy/oesoedd/revival	7407	118	0	0	4	0	131	1	0	0
 cy/oesoedd/roman	13914	80	1	0	5	459	75	1	54	53
@@ -4231,10 +4234,10 @@ en/3d/strata-florida	321	1	0	0	0	0	2	1	0	0
 en/3d/sycharth	370	1	0	0	0	0	2	1	0	0
 en/ages/ancient	8901	42	0	0	6	292	95	1	29	37
 en/ages/britons	7631	66	0	0	7	19	165	1	1	3
-en/ages/glyndwr	18151	104	0	0	9	574	112	1	47	80
+en/ages/glyndwr	18174	104	0	0	9	574	113	1	47	80
 en/ages/industrial	15093	220	0	0	6	132	259	1	13	17
 en/ages/kings	5791	85	0	0	7	0	108	1	0	0
-en/ages/medieval	10201	111	0	0	10	9	278	1	1	1
+en/ages/medieval	10239	111	0	0	10	9	280	1	1	1
 en/ages/modern	13987	249	0	0	7	9	282	1	1	1
 en/ages/revival	7645	118	0	0	4	9	131	1	1	1
 en/ages/roman	14461	80	1	0	5	459	75	1	54	53
@@ -7480,6 +7483,7 @@ en/places/st-davids-college-lampeter	6041	28	0	0	6	326	8	1	34	46
 en/places/st-dogmaels-abbey	9208	36	0	0	10	620	9	1	74	79
 en/places/st-donats-castle	5936	33	0	0	10	268	9	1	64	14
 en/places/st-fagans-castle	7536	30	0	0	4	445	10	1	69	46
+en/places/st-illtyds-motte	6954	22	0	0	10	275	10	1	52	22
 en/places/st-lythans-chambered-tomb	6635	28	0	0	6	348	9	1	56	32
 en/places/st-michaels-college-llandaff	5901	30	1	0	6	298	8	1	27	46
 en/places/st-quintins-castle	6964	29	0	0	10	353	9	1	67	28
@@ -7541,6 +7545,7 @@ en/places/talley	7922	40	0	0	10	576	9	1	55	87
 en/places/talybont-reservoir	5083	32	0	0	7	280	8	1	53	22
 en/places/tenby-castle	9108	33	0	0	10	450	10	1	68	44
 en/places/tenby-museum	6373	33	0	0	6	427	8	1	68	45
+en/places/tinboeth-castle	5424	20	0	0	10	301	10	1	47	30
 en/places/tinkinswood	3687	32	0	0	6	158	12	1	18	20
 en/places/tintern	9025	43	0	0	10	532	25	1	52	76
 en/places/tombs-and-stones-of-four-crosses	7882	33	0	0	6	407	10	1	45	50
@@ -7575,6 +7580,7 @@ en/places/tymawr	3379	28	0	0	7	145	8	1	22	14
 en/places/tymawrwybrnant	7283	44	0	0	4	383	11	1	41	51
 en/places/university-of-south-wales	6910	29	1	0	7	359	9	1	38	48
 en/places/university-of-wales-trinity-saint-david	7052	28	0	0	7	436	9	1	49	57
+en/places/upton-castle	5742	22	0	0	9	309	10	1	47	32
 en/places/usk-castle	6961	35	0	0	10	304	10	1	56	26
 en/places/usk-reservoir	5638	32	0	0	7	389	8	1	52	47
 en/places/vallecrucis	9381	41	0	0	10	478	12	1	53	64
