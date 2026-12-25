@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **legislation.gov.uk as clean XML** (25 Dec 2026): `https://www.legislation.gov.uk/<type>/<year>/<num>/enacted/data.xml` (or `/notes/data.xml`) opens with plain curl and gives Act text, Royal Assent and Measure dates; gov.wales pages that 403 to curl open with a browser user-agent; senedd.wales/media and research.senedd.wales PDFs download fine.
 - **Bartrum's WCD as one text file** (24 Dec 2026): archive.org serves A Welsh Classical Dictionary as a single ~2.6 MB djvu.txt; download once and `grep '^NAME'` for entries (cite keys can add `#from=` anchors). maryjones.us now shows a bot check and canmore.org.uk is blocked from the cloud.
 - **Welsh recipes and food history** (24 Dec 2026): museum.wales blocks the cloud, but the same Welsh Fare recipes by Minwel Tibbott are open on People's Collection Wales (`/story/513776`, one item a recipe, `/items/<id>`). Recipe pages: `src/lr_welsh_recipes.py` (amounts as `||` rows, method in our own words, never the source's sentences or photos); allergens and oven heats are part of the second fact-check.
 - **Reading a long phone screenshot** (24 Dec 2026): a 270×7235 GoatCounter capture is unreadable whole; cut it into 900-px strips with PIL and upscale each 3× (`crop`, `resize(LANCZOS)`), then read the strips one by one.

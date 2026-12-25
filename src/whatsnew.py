@@ -11,6 +11,14 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-25", "New Long Read: The Organ Donation Act 2013", "Erthygl Newydd: Deddf Rhoi Organau 2013",
+     "How Wales became the first country of the UK to bring in deemed consent for organ donation: the Human Transplantation (Wales) Act 2013, from the first consultation to 1 December 2015, and how England and Scotland followed.",
+     "Sut y daeth Cymru’r wlad gyntaf yn y DU i gyflwyno cydsyniad tybiedig i roi organau: Deddf Trawsblannu Dynol (Cymru) 2013, o’r ymgynghoriad cyntaf hyd 1 Rhagfyr 2015, a sut y dilynodd Lloegr a’r Alban.",
+     "story-organ-donation-act-2013.html"),
+    ("2026-12-25", "New Long Read: The Government of Wales Act 2006", "Erthygl Newydd: Deddf Llywodraeth Cymru 2006",
+     "The Act that split the Welsh Government from the Assembly, gave Wales its Measures, and set out the road to full law-making powers won in the referendum of 3 March 2011.",
+     "Y Ddeddf a wahanodd Lywodraeth Cymru oddi wrth y Cynulliad, a roddodd ei Fesurau i Gymru, ac a osododd y ffordd i’r pwerau deddfu llawn a enillwyd yn refferendwm 3 Mawrth 2011.",
+     "story-government-of-wales-act-2006.html"),
     ("2026-12-24", 'Elidir Mwynfawr: the Page Has Grown', 'Elidir Mwynfawr: Mae’r Dudalen wedi Tyfu',
      'The page on Elidir Mwynfawr has grown: the prince of the North who married Eurgain, daughter of Maelgwn Gwynedd, came to claim Gwynedd and fell at Aber Mewydus, and the fourteen privileges the men of Arfon won.',
      'Mae’r dudalen ar Elidir Mwynfawr wedi tyfu: tywysog o’r Gogledd a briododd Eurgain ferch Maelgwn Gwynedd, a ddaeth i hawlio Gwynedd ac a syrthiodd yn Aber Mewydus, a’r pedair braint ar ddeg a enillodd gwŷr Arfon.', 'person-elidir-mwynfawr.html'),
