@@ -404,6 +404,7 @@ LONG["rhondda-heritage-park"] = dict(
         "-> event-the-peak-of-coal.html | The peak of coal",
         "-> event-senghenydd.html | Senghenydd",
         "-> event-the-miners-strike.html | The miners’ strike",
+        "-> story-nick-evans-painter.html | Nick Evans, who showed his paintings here",
     ],
     cy=[
         "Yn Nhrehafod, lle mae cwm Rhondda yn agor tua Phontypridd, mae dwy ffrâm ben pwll haearn yn sefyll o hyd uwchben siafftiau Glofa Lewis Merthyr. Am dros gan mlynedd aeth dynion i lawr yma i dorri’r glo ager a wnaeth y Rhondda’n enwog drwy’r byd. Heddiw Parc Treftadaeth Cwm Rhondda yw’r lofa, ac mae glowyr a fu’n gweithio yn y cymoedd hyn yn arwain ymwelwyr i stori’r Glo Du.[[cite:d5s-coflein-lm,d5s-rct-heritage]]",
@@ -463,6 +464,7 @@ LONG["rhondda-heritage-park"] = dict(
         "-> event-the-peak-of-coal.html | Anterth y glo",
         "-> event-senghenydd.html | Senghennydd",
         "-> event-the-miners-strike.html | Streic y glowyr",
+        "-> story-nick-evans-painter.html | Nick Evans, a ddangosodd ei baentiadau yma",
     ],
 )
 

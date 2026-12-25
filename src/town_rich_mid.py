@@ -1246,6 +1246,7 @@ LONG["town-fishguard"] = dict(rich=True, en=[
     "The surrender was agreed at the Royal Oak on the Square. For the two hundredth anniversary in 1997, 78 volunteers sewed the Last Invasion Tapestry, 100 feet long, and it is shown free in the library in the Town Hall, just across from the Royal Oak.[[cite:g03-fgtc-history,g03-bbc-jemima-2006]]",
     "## The liners",
     "In the early 1900s the Great Western Railway made Fishguard a port for the Atlantic liners, the nearest British port to New York, and passengers landing here took a special train to London, 262 miles away, in under five hours.[[cite:g03-herald-fgport]]",
+    "-> story-john-sparkes-comedian.html | John Sparkes, from Siadwel to Peppa Pig",
 ], cy=[
     "Abergwaun yw’r dref lle gyrrodd pobl Sir Benfro y goresgyniad olaf ar dir mawr Prydain ymaith ym mis Chwefror 1797.[[cite:g03-bbc-wreck,g03-wo-tate]]",
     "|| Enw Norseg | Fiskigarðr, ‘cored bysgod’[[cite:g03-fgtc-history]]",
@@ -1261,6 +1262,7 @@ LONG["town-fishguard"] = dict(rich=True, en=[
     "Cytunwyd ar yr ildio yn y Royal Oak ar y Sgwâr. I nodi’r daucanmlwyddiant yn 1997, gwnïodd 78 o wirfoddolwyr Dapestri’r Goresgyniad Olaf, 100 troedfedd o hyd, ac fe’i dangosir am ddim yn y llyfrgell yn Neuadd y Dref, gyferbyn â’r Royal Oak.[[cite:g03-fgtc-history,g03-bbc-jemima-2006]]",
     "## Y llongau mawr",
     "Ar ddechrau’r 1900au gwnaeth Rheilffordd y Great Western Abergwaun yn borthladd i longau mawr yr Iwerydd, y porthladd Prydeinig agosaf at Efrog Newydd, a châi teithwyr a laniai yma drên arbennig i Lundain, 262 milltir i ffwrdd, mewn llai na phum awr.[[cite:g03-herald-fgport]]",
+    "-> story-john-sparkes-comedian.html | John Sparkes, o Siadwel i Peppa Pig",
 ])
 LONG["town-tenby"] = dict(rich=True, en=[
     "Tenby, Dinbych-y-pysgod, was praised in a Welsh poem of the 800s as the fortress of the kings of Dyfed, and its medieval walls, among the most important in Britain, still ring the old town.[[cite:g03-dark-etmic,g03-cadw-tenby-walls]]",

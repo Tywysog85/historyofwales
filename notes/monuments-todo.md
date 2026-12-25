@@ -554,18 +554,18 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 - [ ] St Canna's Chair (Henllanfallteg; Inscribed Stone; SAM PE148; 51.83750,-4.64734) [A]
 
 ### Ceredigion
-- [ ] Castle Hill Sculptured Stone (Moved into Llanilar Church) (Llanilar; Inscribed Stone; SAM CD113; 52.35660,-4.02228) [A]
-- [ ] Dyffryn-Bern Inscribed Stone (Penbryn; Inscribed Stone; SAM CD049; 52.13407,-4.50133) [A]
-- [ ] Llan-Llyr Inscribed Stone (Llanfihangel Ystrad; Cross-marked stone; SAM CD112; 52.18190,-4.13191) [A]
-- [ ] Llanwnnws Inscribed Stone in Church (Ystrad Meurig; Cross-marked stone; SAM CD111; 52.30786,-3.92993) [B]
-- [ ] Sculptured Stone in Church (Llangybi; Decorated stone; SAM CD064; 52.14102,-4.08877) [B]
+- [x] Castle Hill Sculptured Stone (Moved into Llanilar Church) (Llanilar; Inscribed Stone; SAM CD113; 52.35660,-4.02228) [A]
+- [x] Dyffryn-Bern Inscribed Stone (Penbryn; Inscribed Stone; SAM CD049; 52.13407,-4.50133) [A]
+- [x] Llan-Llyr Inscribed Stone (Llanfihangel Ystrad; Cross-marked stone; SAM CD112; 52.18190,-4.13191) [A]
+- [x] Llanwnnws Inscribed Stone in Church (Ystrad Meurig; Cross-marked stone; SAM CD111; 52.30786,-3.92993) [B]
+- [x] Sculptured Stone in Church (Llangybi; Decorated stone; SAM CD064; 52.14102,-4.08877) [B]
 
 ### Conwy
 - [x] Brohomagli Stone (Now In Voelas Hall) (Pentrefoelas; Inscribed Stone; SAM DE096; 53.04851,-3.71661) [A]
 - [x] Dol Tre Beddau: Site of Discovery of Brohomaglus Stone (Pentrefoelas; Inscribed Stone; SAM DE239; 53.04649,-3.70369) [A]
-- [ ] Group of Four Inscribed Stones in Gwytherin Churchyard (Llangernyw; Inscribed Stone; SAM DE150; 53.13850,-3.68070) [B]
+- [x] Group of Four Inscribed Stones in Gwytherin Churchyard (Llangernyw; Inscribed Stone; SAM DE150; 53.13850,-3.68070) [B]
 - [x] Six Inscribed Stones in St Tudclud's Church, Penmachno (Bro Machno; Inscribed Stone; SAM CN182; 53.03885,-3.80620) [A]
-- [ ] Two Cross-Incised Stones in St Digain's Churchyard, Llangernyw (Llangernyw; Cross-marked stone; SAM DE161; 53.19209,-3.68513) [B]
+- [x] Two Cross-Incised Stones in St Digain's Churchyard, Llangernyw (Llangernyw; Cross-marked stone; SAM DE161; 53.19209,-3.68513) [B]
 
 ### Denbighshire
 - [ ] Blaen-y-Cwm Inscribed Stone (Now in Llandrillo Church) (Llandrillo; Inscribed Stone; SAM ME066; 52.92230,-3.43791) [A]

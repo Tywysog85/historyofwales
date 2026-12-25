@@ -1,0 +1,8 @@
+"""In Brief box for the 25 December batch of Facebook pages, writer c (src/lr_st_kevin_1952.py)."""
+BRIEF = {
+    "story-aer-lingus-st-kevin-eryri-1952.html": dict(
+        en="On the evening of 10 January 1952 the Aer Lingus Dakota St Kevin, flying from Northolt to Dublin, was lost in Cwm Edno, between Nant Gwynant and Dolwyddelan in Eryri. All twenty passengers and three crew died. It was the airline’s first fatal accident. Goronwy Williams, a farmer, ran almost a mile to a telephone and was first at the place, and by midnight about a hundred people were working there. The court of inquiry found that a powerful down-current on the lee side of Yr Wyddfa had carried the aircraft into great turbulence, where control was lost, and that nobody was to blame.",
+        cy="Gyda’r nos ar 10 Ionawr 1952 collwyd y St Kevin, Dakota Aer Lingus ar ei ffordd o Northolt i Ddulyn, yng Nghwm Edno, rhwng Nant Gwynant a Dolwyddelan yn Eryri. Bu farw pob un o’r ugain teithiwr a’r criw o dri. Hon oedd damwain angheuol gyntaf y cwmni. Rhedodd Goronwy Williams, ffermwr, bron filltir at ffôn, ac ef oedd y cyntaf yn y fan, ac erbyn hanner nos roedd tua chant o bobl yn gweithio yno. Dyfarnodd y llys ymchwilio fod cerrynt cryf o aer yn disgyn ar ochr gysgodol yr Wyddfa wedi cludo’r awyren i gynnwrf mawr, lle collwyd rheolaeth arni, ac nad oedd bai ar neb.",
+        about=dict(jobTitle=None, events=[("The loss of the Aer Lingus Dakota St Kevin", "1952-01-10", "Cwm Edno, Eryri")],
+                   alternateName=["1952 Aer Lingus accident", "EI-AFL", "Saint Kevin air disaster", "Cwm Edno air crash", "Snowdonia air crash 1952"], homeLocation=None)),
+}

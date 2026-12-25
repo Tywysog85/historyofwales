@@ -1,0 +1,228 @@
+"""Eleanor Vachell, botanist of Cardiff: a long read (story-eleanor-vachell-botanist.html). For 8 January 2027.
+
+Read for this page (no Wikipedia): H. A. Hyde and J. E. Lousley, Watsonia 1 (1950), 325-7; review of The Botanist, Watsonia 26 (2007), 411; E. Vachell's own reports, B.E.C. Report 1924, 606-9, and 1927, 455-8;
+G. C. Druce, B.E.C. Reports 1924, 1926 and 1927; Cardiff Naturalists' Society, 150th anniversary page; Robert Krulwich, National Geographic, 2016 (quotes the diary);
+Cathays Cemetery page on C. T. Vachell; Dictionary of Women Worldwide.
+Date: every source read gives only the year 1879; 8 January was seen only on Wikipedia and is NOT on the page. Presidency of the Society: 1936-37 (the Society's own page;
+the Dictionary of Women Worldwide gives 1932-33, which was the Section). museum.wales would not open, so the museum's own ghost orchid article is not cited.
+The Druce of the ghost orchid telephone call is Francis Druce (the museum’s own article, quoting the diary for 28 May 1926, and National Geographic); Dr G. C. Druce is
+another man, who saw the two specimens on 27 May. The diary book is dated 2005 by the Society and 2006 by Watsonia and the museum, so the page gives no year.
+"""
+from lrkit import SA2, SA3, PD, fig, sources
+
+_O, _B, _W = "p", "b", "w"
+_src, _own = sources("lr-ev-")
+_WAT = "https://bsbi.org/assets/documents/journals/Watsonia/Vol1/Wats1p324.pdf"
+_REV = "https://bsbi.org/assets/documents/journals/Watsonia/Vol26/Wats26p409.pdf"
+_CNS = "https://cardiffnaturalists.org.uk/htmfiles/150th-03.htm"
+_NG = "https://www.nationalgeographic.com/science/article/search-for-rare-british-ghost-orchid"
+_B24 = "https://archive.bsbi.org.uk/BEC_1924_Vol_7_pt_3.pdf"
+_B26 = "https://archive.bsbi.org.uk/BEC_1926_Vol_8_pt_1.pdf"
+_B27 = "https://archive.bsbi.org.uk/BEC_1927_Vol_8_pt_3.pdf"
+_LIL = "https://www.first-nature.com/flowers/gagea-serotina.php"
+_CTV = "https://cathayscemetery.coffeecup.com/charlestanfieldvachell.html"
+_DWW = "https://www.encyclopedia.com/women/dictionaries-thesauruses-pictures-and-press-releases/vachell-eleanor-1879-1948"
+
+FIGS = {
+    "ev-orchid": fig("Epipogium aphyllum (as Epipogium gmelinii, spelled Epipogon gmelini) - Curtis' 80 (Ser. 3 no. 10) pl. 4821 (1854).jpg", "Walter Hood Fitch", PD,
+        "The ghost orchid, drawn by Walter Hood Fitch in 1854. It was Fitch’s drawings of British plants that Eleanor Vachell coloured in",
+        "Tegeirian yr ysbryd, a dynnwyd gan Walter Hood Fitch yn 1854. Darluniau Fitch o blanhigion Prydain a liwiai Eleanor Vachell", 2096, 3559),
+    "ev-llanberis": fig("Llanberis from above.JPG", "Midway", PD,
+        "Llanberis and Llyn Padarn from the foot of the Llanberis Path. The botanists stayed here for six days in 1924",
+        "Llanberis a Llyn Padarn o waelod Llwybr Llanberis. Yma yr arhosodd y botanegwyr am chwe diwrnod yn 1924", 1280, 960),
+    "ev-kenfig": fig("Kenfig Pool - geograph.org.uk - 3141848.jpg", "David Lewis", SA2,
+        "Kenfig Pool among the dunes, where Eleanor Vachell brought the Botanical Society in June 1927",
+        "Pwll Cynffig ymhlith y twyni, lle daeth Eleanor Vachell â’r Gymdeithas Fotanegol ym Mehefin 1927", 500, 294),
+}
+
+CITES = dict([
+    _src("wat", "H. A. Hyde and J. E. Lousley, Watsonia, 1950", "H. A. Hyde a J. E. Lousley, Watsonia, 1950", "Eleanor Vachell (1879–1948)",
+         "H. A. Hyde and J. E. Lousley, Watsonia 1 (1950), 325–327, Botanical Society of the British Isles", "H. A. Hyde a J. E. Lousley, Watsonia 1 (1950), 325–327, Cymdeithas Fotanegol Ynysoedd Prydain",
+         "Her schooling, the first lesson at Killarney, the painted Bentham, the committees, the Western Mail, two wars and the bequest.",
+         "Ei haddysg, y wers gyntaf yn Killarney, lliwio’r Bentham, y pwyllgorau, y Western Mail, dau ryfel a’r gymynrodd.", _WAT),
+    _src("rev", "Watsonia, review of The Botanist, 2007", "Watsonia, adolygiad o The Botanist, 2007", "The Botanist. The botanical diary of Eleanor Vachell (1879–1948)",
+         "Book review, Watsonia 26 (2007), 411, Botanical Society of the British Isles", "Adolygiad, Watsonia 26 (2007), 411, Cymdeithas Fotanegol Ynysoedd Prydain",
+         "The diary of 200,000 words, the Trudgeleers, the motor cars, Lochnagar and Ben Lawers.",
+         "Y dyddiadur o 200,000 o eiriau, y Trudgeleers, y ceir, Lochnagar a Ben Lawers.", _REV),
+    _src("cns", "Cardiff Naturalists’ Society, 150th anniversary", "Cymdeithas Naturiaethwyr Caerdydd, 150 mlwyddiant", "Eleanor Vachell, 64th President",
+         "Cardiff Naturalists’ Society, from words by Sally Whyman, Botany Curator, National Museum Cardiff", "Cymdeithas Naturiaethwyr Caerdydd, o eiriau gan Sally Whyman, Curadur Botaneg, Amgueddfa Genedlaethol Caerdydd",
+         "Her years in the Society, the herbarium of 6,705 specimens, the war years, the competition of 1919 and the dandelion.",
+         "Ei blynyddoedd yn y Gymdeithas, y llysieufa o 6,705 o sbesimenau, blynyddoedd y rhyfel, cystadleuaeth 1919 a dant y llew.", _CNS),
+    _src("ng", "National Geographic, 2016", "National Geographic, 2016", "The Rarest Plant in Britain Makes a Ghostly Appearance",
+         "Robert Krulwich, National Geographic, 2016", "Robert Krulwich, National Geographic, 2016",
+         "The hunt of May 1926, with lines from the diary in the museum at Cardiff.", "Helfa Mai 1926, gyda llinellau o’r dyddiadur yn yr amgueddfa yng Nghaerdydd.", _NG),
+    _src("nw", "Eleanor Vachell, north Wales, 1924", "Eleanor Vachell, gogledd Cymru, 1924", "The Visit to North Wales of Some of the Members of the Botanical Society and Exchange Club in 1924",
+         "E. Vachell, Report of the Botanical Society and Exchange Club for 1924, 606–609", "E. Vachell, Report of the Botanical Society and Exchange Club for 1924, 606–609",
+         "Six days at Llanberis, in her own words.", "Chwe diwrnod yn Llanberis, yn ei geiriau ei hun.", _B24),
+    _src("gl", "Eleanor Vachell, Glamorgan, 1927", "Eleanor Vachell, Morgannwg, 1927", "Meeting of Some of the Botanical Society of the British Isles in Glamorgan, 1927",
+         "E. Vachell, Report of the Botanical Society and Exchange Club for 1927, 455–458", "E. Vachell, Report of the Botanical Society and Exchange Club for 1927, 455–458",
+         "Four days from Cardiff to Gower and Kenfig, in her own words.", "Pedwar diwrnod o Gaerdydd i Gŵyr a Chynffig, yn ei geiriau ei hun.", _B27),
+    _src("d26", "G. C. Druce, Report for 1926", "G. C. Druce, Adroddiad 1926", "Report for 1926", "G. C. Druce, Botanical Society and Exchange Club of the British Isles", "G. C. Druce, Botanical Society and Exchange Club of the British Isles",
+         "The ghost orchid in the Oxfordshire wood, and the goosefoot from Barry named after her.", "Tegeirian yr ysbryd yn y goedwig yn Swydd Rydychen, a throed yr ŵydd o’r Barri a enwyd ar ei hôl.", _B26),
+    _src("d27", "G. C. Druce, Report for 1927", "G. C. Druce, Adroddiad 1927", "Report for 1927", "G. C. Druce, Botanical Society and Exchange Club of the British Isles", "G. C. Druce, Botanical Society and Exchange Club of the British Isles",
+         "The new place for the fen orchid in Glamorgan, and Dr Druce’s visit to see it.", "Y lle newydd i degeirian y fign galchog ym Morgannwg, ac ymweliad y Dr Druce i’w weld.", _B27),
+    _src("lil", "First Nature, Snowdon lily", "First Nature, lili’r Wyddfa", "Gagea (formerly Lloydia) serotina, Snowdon Lily", "First Nature", "First Nature",
+         "First recorded by Edward Lhuyd and named after him; in Britain only in the mountains of Eryri.", "Cofnodwyd gyntaf gan Edward Lhuyd a’i enwi ar ei ôl; ym Mhrydain, dim ond ym mynyddoedd Eryri.", _LIL),
+    _src("ctv", "Cathays Cemetery, Charles Tanfield Vachell", "Mynwent Cathays, Charles Tanfield Vachell", "Charles Tanfield Vachell (1848–1914)", "Cathays Cemetery heritage pages", "Tudalennau treftadaeth Mynwent Cathays",
+         "Her father, the doctor of Park Place, and the Flora of Glamorgan.", "Ei thad, y meddyg o Blas y Parc, a’r Flora of Glamorgan.", _CTV),
+    _src("dww", "Dictionary of Women Worldwide", "Dictionary of Women Worldwide", "Vachell, Eleanor (1879–1948)", "Dictionary of Women Worldwide, on Encyclopedia.com", "Dictionary of Women Worldwide, ar Encyclopedia.com",
+         "The only woman, for a time, on the museum’s court and council; the lords-and-ladies of Dinas Powys.", "Yr unig fenyw, am gyfnod, ar lys a chyngor yr amgueddfa; pidyn y gog Dinas Powys.", _DWW),
+])
+
+TITLE = "Eleanor Vachell: The Cardiff Woman Who Hunted Every Wild Flower"
+TITLE_CY = "Eleanor Vachell: Y Wraig o Gaerdydd a Heliai Bob Blodyn Gwyllt"
+
+P_EN = _own([
+    "One morning in May 1926 the telephone rang in the house of Francis Druce. It was the British Museum. Had he heard any news of the ghost orchid? He had better than news. He had one, fresh from the wood, standing in a vase.[[ng]]",
+    "The ghost orchid is about as tall as a thumb. It has no leaves, and no green in it anywhere. It comes up in deep shade among the dead leaves, and then it may not be seen again for twenty years.[[ng]] The museum wanted a specimen. Druce sent word to a friend from Cardiff.",
+    "‘Excitement knew no bounds,’ Eleanor Vachell wrote in her diary. A taxi was hurriedly summoned, and they were off to the wood.[[ng]]",
+    "|| Who | Eleanor Vachell, botanist",
+    "|| Born | Cardiff, 1879",
+    "|| Died | 6 December 1948",
+    "|| Her aim | To see every British plant growing wild; only thirteen were left at the end",
+    "|| In the Western Mail | A note on wild flowers every week for more than 27 years",
+    "|| First | Woman member of the Cardiff Naturalists’ Biological and Geological Section, 1903; woman President of the Society, 1936–37",
+    "|| Left to Wales | A herbarium of 6,705 pressed plants, now in the National Museum",
+    "## The Girl with the Vase",
+    "They spread out through the trees and found nothing. So they asked about in the neighbourhood, and were sent to the girl who had made the discovery. She was at home. She had a second stem, and it was in a vase too.[[ng]]",
+    "Would she give it to the nation? She would not. ‘In vain did Mr. Druce plead with her to part with it,’ says the diary, ‘but she was adamant!’[[ng]] She did take them to the very spot, and the grown-up people went down on their knees and searched. A few days afterwards Eleanor Vachell came back and dug down to the little roots to see if any more buds were on the way. There were none. The orchid had finished for the year.[[ng]]",
+    "!! ev-orchid",
+    "Two specimens were seen in an Oxfordshire wood that May, both of them very small.[[d26]] It was a great deal of trouble to take over something the size of a thumb. But she had been taking that sort of trouble since she was ten.",
+    "## A Lesson at Killarney",
+    "She was born in Cardiff in 1879, the eldest child of Dr Charles Tanfield Vachell and his wife Winifred.[[wat]] Her father was a physician in the town, and he had been a field botanist since his own schooldays at Hereford. He helped to set up the Cardiff Naturalists’ Society, was its secretary for ten years and four times its president, and had a hand in the botanic garden at Roath Park.[[ctv]]",
+    "He gave Eleanor her first lesson on a holiday at Killarney, when she was ten years old. When she was twelve she was given two things: a copy of Johns’ Flowers of the Field, and a botanical diary to write in.[[wat]] She outgrew Johns. She kept on with the diary almost to the end of her life.[[wat]]",
+    "She went to a small school in Cardiff, and then away to Malvern and to Brighton. In the holidays she was out with her father. Every spring the family stayed at Southerndown, on the Glamorgan coast, and the two of them went looking for plants in Scotland, Ireland, Brittany, Norway and Switzerland.[[wat]] What they brought home they pressed, dried and labelled.",
+    "## Painting the Bentham",
+    "Very early on she gave herself a task, and she called it painting her Bentham.[[wat]] George Bentham had written a handbook of the British flora, and Walter Hood Fitch had drawn a picture of every plant for it.[[cns]] She would colour them in. But there was a rule. She could only colour a plant when she had seen it herself, growing where it belonged.[[wat]]",
+    "There were about 1,800 of them.[[cns]] She went after them into almost every corner of the British Isles, and H. A. Hyde, the Keeper of Botany at the National Museum, thought that few people of her time can have had a better knowledge of British plants in their own places.[[wat]]",
+    "She was a born competitor as well. In 1919 she entered a contest to find the greatest number of flowers in one year. She won it, with 492.[[cns]]",
+    "## A Flora for Glamorgan",
+    "In 1903 the Cardiff Naturalists’ Society took on a great piece of work at Dr Vachell’s urging: a complete account of the plants of Glamorgan. Father and daughter were its secretaries together.[[ctv,wat]] That same year she became the first woman to be elected to the Society’s Biological and Geological Section.[[cns]]",
+    "The Flora of Glamorgan came out in parts between 1906 and 1910.[[ctv]] After that somebody had to keep the record up to date, and write down every new plant and every new place. She was the Recorder for the rest of her life.[[wat]] From her own county alone she gathered more than 2,200 specimens.[[cns]]",
+    "Her father died in 1914, at the family home in Park Place.[[ctv]] He had been one of the makers of the National Museum of Wales, and for much of the time the chairman of its management committee.[[cns]] He did not see the white building in Cathays Park finished. She did, and she had a part in what went into it.",
+    "-> place-national-museum-cardiff.html | National Museum Cardiff",
+    "## The War, and the Empty Chair",
+    "The museum had chosen its first Keeper of Botany, a plant ecologist called Cyril Mortimer Green. Before he could begin he joined the Royal Sussex Regiment, in October 1914. He was killed in 1917.[[cns]]",
+    "So all through the war there was nobody to look after the plants. Eleanor Vachell stepped in. She was already working at the 3rd Western General Hospital in Cardiff, as a volunteer, and she divided her time strictly between the hospital and the collections. Her brother Eustace was away with the Royal Monmouthshire Engineers, in France and at the Dardanelles.[[cns]] He came home.",
+    "In 1917 she was elected a Fellow of the Linnean Society of London.[[wat]] Women had been let in only twelve years before.[[cns]] She joined the museum’s Court of Governors in 1919 and its Council in 1925, and was twice chairman of its Science Committee.[[wat]] For a time she was the only woman there.[[dww]] The Cardiff Naturalists point out that she left no record of its mattering to her that she was first at so many things.[[cns]]",
+    "## ‘I Am Dr Druce’",
+    "One day in 1916 a visitor walked into the Vachells’ house in Cardiff and announced, ‘I am Dr Druce.’[[wat]] George Claridge Druce was the secretary of the Botanical Exchange Club, and he drew people after him. From that day she was one of the band.",
+    "They went to Scotland, Ireland and Teesdale. Four of the women were her regular companions, and with her they called themselves the Trudgeleers.[[rev]] She climbed Lochnagar seven times. In 1921 she went up Ben Lawers in weather so bad that nobody saw a single plant, and came to the cairn on the summit crawling through the mist, with her collecting tin in her teeth. Two days later she went up again, and saw nearly everything.[[rev]]",
+    "It is all in the diary, some 200,000 words of it, and she tells it in the third person, as though these things had happened to somebody else.[[rev]]",
+    "## Six Days at Llanberis",
+    "In the last week of May 1924 about twenty botanists came to Llanberis, and it was Eleanor Vachell who wrote the report. A special train took them up to the highest station on Yr Wyddfa on a perfect morning. They walked back down as far as Clogwyn, had their lunch, and then went along the foot of the great cliffs of Clogwyn Du’r Arddu, looking in the cracks for purple saxifrage and moss campion.[[nw]]",
+    "!! ev-llanberis",
+    "Two days later they went up from Llyn Idwal to look for the plant that grows in Eryri and nowhere else in Britain. She calls it Lloydia. It is named after Edward Lhuyd, the great Welsh scholar who first recorded it, and most people know it as the Snowdon lily.[[nw,lil]]",
+    "The clouds came down. Those who could not manage the scree dropped out and went home. The rest climbed on through a dense mist, and when it opened for a few seconds they found that they were a long way off their course, among loose stones near the top of the Glyderau. But they had seen where they were. They came down over the rocks again, and there it was: a few plants of it, she wrote, ‘unmistakable, but not as yet in flower’.[[nw]] Then they went down to Ogwen Cottage for tea after the wet walk.",
+    "## The Clyno, and Glamorgan on Show",
+    "In 1921 she had begun to write for the Western Mail, a note on a wild flower every week. Later she spoke on the wireless from Cardiff. Out of what she earned she saved up, and by 1927 she had enough for a motor car, a third-hand Clyno.[[rev,wat]]",
+    "That June the Botanical Society came to Glamorgan, fresh from Somerset, and she was in charge. She was anxious, she says, whether her county could possibly show them as many rare plants.[[gl]] She gave them four days of it. On the Friday they drove along the coast from Llantwit Major to Southerndown, and crossed the stepping stones under Ogmore Castle. At Hensol the gates were locked, and the bus could not turn round. They ran about the castle until they found the caretaker and the key. On the Saturday they were in Gower, and that evening one of the ladies was still not tired, so she was taken to see the flowers on the banks of the Taff in Cardiff when it was almost too dark to see them.[[gl]]",
+    "On the Sunday they came to Kenfig. She told them about the old borough under the sand, which had once sent its members to Parliament, and about the law that made its people plant marram grass to hold the dunes. She showed them the pool. The sandhills were bright with marsh orchids.[[gl]]",
+    "!! ev-kenfig",
+    "-> story-kenfig-under-the-sand.html | Kenfig, the town under the sand",
+    "They finished the day at Splott, among the heaps of ballast that the ships had thrown out, where foreign grains and poppies came up between the stones.[[gl]] In the morning she saw them off. The local field-botanist, she wrote, ‘said good-bye to a somewhat jaded, but, she hopes, contented little party who took their places in the London train’.[[gl]]",
+    "Kenfig’s rarest plant is the fen orchid.[[cite:knf-nrw]] That same year she and a friend, Miss Insole, found it in a new place in Glamorgan. In August she and a Miss David took Dr Druce out to the sandhills to see it, and he counted about a hundred plants.[[d27]]",
+    "## Her Name on a Dandelion",
+    "She did not only look for beautiful things. She worked at the plants that make other people give up, and sent them away to the few who could name them. In the 1930s she sent dandelions to Gustav Dahlstedt, the Scandinavian who knew most about them. One from Wales was new to him, and he called it Taraxacum vachellii.[[cns]] Botanists have since joined it to another kind.[[cns]] Druce had already named a goosefoot after her, a cross that they had come upon at Barry in October 1926.[[d26]] And around Dinas Powys she noted the Italian lords-and-ladies, which is a rare plant.[[dww]]",
+    "Then there was the mudwort, a very small plant that lives on wet mud. There are two kinds in Glamorgan. She thought that some of the plants were neither the one nor the other, and she took the matter to Dr Kathleen Blackburn. Together they showed that the two had crossed, and they published it in 1939.[[wat,cns]] She found time as well to write about the leek, and how it came to be the emblem of Wales.[[wat]]",
+    "-> story-the-leek.html | The leek, the emblem of Wales",
+    "In 1936 the Cardiff Naturalists made her their President.[[cns]] She was the first woman to hold the office, and when Hyde wrote about her in 1950 there had still been no other.[[wat]] She was always ready to lecture to societies. She was always pleased to help young botanists, and followed how they got on.[[wat]]",
+    "## The Last Note",
+    "When war came again she put the plants aside. She was Deputy Chairman of the Women’s Land Army for Glamorgan, and she ran the library at Rookwood, the hospital at Llandaff.[[wat]] She was close on seventy when she went to Gower to look for plants with two botanists from the Society, at the beginning of September 1948.[[wat]]",
+    "It rained, and the going was hard. She was as keen as either of them, and stopped for nothing. Only when it was nearly over did she mention that she was to see a specialist. J. E. Lousley, who was there, understood then that she had said nothing because she did not want to spoil it for them. They had found some good things on that trip, and it gave her great pleasure.[[wat]]",
+    "Her note went on appearing in the Western Mail. She dictated the last one from her bed. She died on 6 December 1948.[[wat]]",
+    "She left her life’s work to the National Museum of Wales: the pressed plants, 6,705 of them, that she and her father had gathered, the books, the notes and the diary, and £500 to look after them. The collection was to be known by both their names, as the C. T. and E. Vachell Herbarium.[[wat,cns]] When the Cardiff Naturalists’ Society kept its 150th anniversary, one of her plants was chosen to stand for her. It was the common poppy, for the war years.[[cns]] The diary has since been printed.[[cns]] A reviewer said that he knew of hardly anything that gave so vividly the enjoyment of hunting plants in Britain and Ireland.[[rev]]",
+    "And there is the Bentham. Out of some 1,800 plants there were thirteen that she had not coloured when she died.[[cns,wat]] One was the lady’s slipper orchid, which she had tried for harder than almost anything.[[rev]] The rule was that she must have seen it growing. So she left it white.",
+])
+
+P_CY = _own([
+    "Un bore ym mis Mai 1926 canodd y ffôn yn nhŷ Francis Druce. Yr Amgueddfa Brydeinig oedd yno. A oedd wedi clywed rhyw newydd am degeirian yr ysbryd, y ‘ghost orchid’? Roedd ganddo well na newydd. Roedd ganddo un, yn ffres o’r goedwig, yn sefyll mewn fâs.[[ng]]",
+    "Tua’r un uchder â bawd yw tegeirian yr ysbryd. Nid oes iddo ddail, na dim gwyrdd yn unman. Daw i fyny yn y cysgod dwfn ymhlith y dail crin, ac yna gall ugain mlynedd fynd heibio cyn ei weld eto.[[ng]] Roedd ar yr amgueddfa eisiau sbesimen. Anfonodd Druce air at gyfaill o Gaerdydd.",
+    "Nid oedd pall ar y cyffro, ysgrifennodd Eleanor Vachell yn ei dyddiadur. Galwyd tacsi ar frys, ac i ffwrdd â hwy i’r goedwig.[[ng]]",
+    "|| Pwy | Eleanor Vachell, botanegydd",
+    "|| Ganed | Caerdydd, 1879",
+    "|| Bu farw | 6 Rhagfyr 1948",
+    "|| Ei nod | Gweld pob planhigyn ym Mhrydain yn tyfu’n wyllt; dim ond tri ar ddeg oedd ar ôl yn y diwedd",
+    "|| Yn y Western Mail | Nodyn ar flodau gwyllt bob wythnos am fwy na 27 mlynedd",
+    "|| Y gyntaf | Y fenyw gyntaf yn Adran Fiolegol a Daearegol Naturiaethwyr Caerdydd, 1903; y fenyw gyntaf yn Llywydd y Gymdeithas, 1936–37",
+    "|| Gadawodd i Gymru | Llysieufa o 6,705 o blanhigion wedi’u gwasgu, yn yr Amgueddfa Genedlaethol erbyn hyn",
+    "## Y Ferch â’r Fâs",
+    "Aethant ar wasgar drwy’r coed heb gael dim. Felly holasant yn y gymdogaeth, a’u hanfon at y ferch a wnaethai’r darganfyddiad. Roedd hi gartref. Roedd ganddi ail goesyn, ac roedd hwnnw mewn fâs hefyd.[[ng]]",
+    "A roddai hi ef i’r genedl? Na wnâi. Yn ofer y plediodd Mr Druce arni i’w ildio, medd y dyddiadur; ni syflai hi ddim.[[ng]] Ond aeth â hwy i’r union fan, ac aeth y bobl mewn oed ar eu gliniau i chwilio. Ychydig ddyddiau wedyn daeth Eleanor Vachell yn ôl a chloddio at y gwreiddiau mân i weld a oedd rhagor o flagur ar y ffordd. Nid oedd yr un. Roedd y tegeirian wedi gorffen am y flwyddyn.[[ng]]",
+    "!! ev-orchid",
+    "Gwelwyd dau sbesimen mewn coedwig yn Swydd Rydychen y mis Mai hwnnw, a’r ddau’n fach iawn.[[d26]] Roedd yn drafferth fawr i’w chymryd dros rywbeth o faint bawd. Ond roedd hi wedi bod yn cymryd y math hwnnw o drafferth er pan oedd yn ddeg oed.",
+    "## Gwers yn Killarney",
+    "Ganed hi yng Nghaerdydd yn 1879, plentyn hynaf y Dr Charles Tanfield Vachell a’i wraig Winifred.[[wat]] Meddyg yn y dref oedd ei thad, a bu’n fotanegydd maes er ei ddyddiau ysgol ei hun yn Henffordd. Helpodd i sefydlu Cymdeithas Naturiaethwyr Caerdydd, bu’n ysgrifennydd iddi am ddeng mlynedd ac yn llywydd bedair gwaith, a bu ganddo law yn yr ardd fotaneg ym Mharc y Rhath.[[ctv]]",
+    "Ef a roddodd ei gwers gyntaf i Eleanor, ar wyliau yn Killarney, a hithau’n ddeg oed. Yn ddeuddeg oed cafodd ddau beth: copi o Flowers of the Field gan Johns, a dyddiadur botanegol i ysgrifennu ynddo.[[wat]] Tyfodd yn rhy fawr i Johns. Daliodd ati â’r dyddiadur bron hyd ddiwedd ei hoes.[[wat]]",
+    "Aeth i ysgol fach yng Nghaerdydd, ac yna oddi cartref i Malvern ac i Brighton. Yn y gwyliau byddai allan gyda’i thad. Bob gwanwyn arhosai’r teulu yn Southerndown, ar arfordir Morgannwg, ac aeth y ddau i chwilio am blanhigion yn yr Alban, Iwerddon, Llydaw, Norwy a’r Swistir.[[wat]] Byddent yn gwasgu, sychu a labelu’r hyn a ddygent adref.",
+    "## Lliwio’r Bentham",
+    "Yn gynnar iawn rhoddodd dasg iddi hi ei hun, a’i galw’n beintio ei Bentham.[[wat]] Roedd George Bentham wedi ysgrifennu llawlyfr ar fflora Prydain, a Walter Hood Fitch wedi tynnu llun pob planhigyn iddo.[[cns]] Byddai hi’n eu lliwio. Ond roedd rheol. Ni châi liwio planhigyn nes iddi ei weld â’i llygaid ei hun, yn tyfu yn ei gynefin.[[wat]]",
+    "Roedd tua 1,800 ohonynt.[[cns]] Aeth ar eu hôl i bron bob cwr o Ynysoedd Prydain, a barnai H. A. Hyde, Ceidwad Botaneg yr Amgueddfa Genedlaethol, mai prin oedd y bobl yn ei hoes hi a wyddai’n well am blanhigion Prydain yn eu cynefin.[[wat]]",
+    "Roedd cystadlu yn ei gwaed hefyd. Yn 1919 rhoddodd gynnig ar gystadleuaeth i gael y nifer mwyaf o flodau mewn blwyddyn. Hi a enillodd, gyda 492.[[cns]]",
+    "## Fflora i Forgannwg",
+    "Yn 1903 ymgymerodd Cymdeithas Naturiaethwyr Caerdydd â gwaith mawr ar anogaeth y Dr Vachell: cofnod cyflawn o blanhigion Morgannwg. Y tad a’r ferch oedd yr ysgrifenyddion ar y cyd.[[ctv,wat]] Yr un flwyddyn hi oedd y fenyw gyntaf i’w hethol i Adran Fiolegol a Daearegol y Gymdeithas.[[cns]]",
+    "Daeth y Flora of Glamorgan allan yn rhannau rhwng 1906 a 1910.[[ctv]] Wedi hynny roedd yn rhaid i rywun gadw’r cofnod yn gyfoes, a nodi pob planhigyn newydd a phob lle newydd. Hi oedd y Cofnodydd am weddill ei hoes.[[wat]] O’i sir ei hun yn unig casglodd fwy na 2,200 o sbesimenau.[[cns]]",
+    "Bu farw ei thad yn 1914, yng nghartref y teulu ym Mhlas y Parc.[[ctv]] Bu’n un o sylfaenwyr Amgueddfa Genedlaethol Cymru, ac am lawer o’r amser yn gadeirydd ei phwyllgor rheoli.[[cns]] Ni welodd orffen yr adeilad gwyn ym Mharc Cathays. Fe’i gwelodd hi, a bu ganddi ran yn yr hyn a aeth i mewn iddo.",
+    "-> place-national-museum-cardiff.html | Amgueddfa Genedlaethol Caerdydd",
+    "## Y Rhyfel, a’r Gadair Wag",
+    "Roedd yr amgueddfa wedi dewis ei Cheidwad Botaneg cyntaf, ecolegydd planhigion o’r enw Cyril Mortimer Green. Cyn iddo gael dechrau ymunodd â’r Royal Sussex Regiment, ym mis Hydref 1914. Lladdwyd ef yn 1917.[[cns]]",
+    "Felly drwy gydol y rhyfel nid oedd neb i ofalu am y planhigion. Camodd Eleanor Vachell i’r bwlch. Roedd eisoes yn gweithio yn 3rd Western General Hospital Caerdydd, yn wirfoddolwraig, a rhannai ei hamser yn fanwl rhwng yr ysbyty a’r casgliadau. Roedd ei brawd Eustace i ffwrdd gyda Pheirianwyr Brenhinol Sir Fynwy, yn Ffrainc ac yn y Dardanelles.[[cns]] Daeth ef adref.",
+    "Yn 1917 etholwyd hi’n Gymrawd o Gymdeithas Linneaidd Llundain.[[wat]] Dim ond deuddeng mlynedd ynghynt y derbyniwyd menywod gyntaf.[[cns]] Ymunodd â Llys Llywodraethwyr yr amgueddfa yn 1919 a’i Chyngor yn 1925, a bu ddwywaith yn gadeirydd ei Phwyllgor Gwyddoniaeth.[[wat]] Am gyfnod hi oedd yr unig fenyw yno.[[dww]] Mae Naturiaethwyr Caerdydd yn sylwi na nododd hi yn unman fod bod yn gyntaf mewn cynifer o bethau yn bwysig iddi.[[cns]]",
+    "## Y Dr Druce wrth y Drws",
+    "Un diwrnod yn 1916 cerddodd ymwelydd i mewn i dŷ’r Vachells yng Nghaerdydd a chyhoeddi mai ef oedd y Dr Druce.[[wat]] George Claridge Druce oedd ysgrifennydd y Botanical Exchange Club, a thynnai bobl ar ei ôl. O’r diwrnod hwnnw roedd hithau’n un o’r criw.",
+    "Aethant i’r Alban, Iwerddon a Teesdale. Pedair o’r menywod oedd ei chymdeithion cyson, a chyda hi galwent eu hunain y Trudgeleers.[[rev]] Dringodd Lochnagar seithwaith. Yn 1921 aeth i fyny Ben Lawers mewn tywydd mor ddrwg fel na welodd neb yr un planhigyn, a chyrraedd y garnedd ar y copa gan gropian drwy’r niwl, a’i thun casglu rhwng ei dannedd. Ddeuddydd yn ddiweddarach aeth i fyny eto, a gweld bron bopeth.[[rev]]",
+    "Mae’r cyfan yn y dyddiadur, rhyw 200,000 o eiriau ohono, ac yn y trydydd person y mae’n ei adrodd, fel pe bai’r pethau hyn wedi digwydd i rywun arall.[[rev]]",
+    "## Chwe Diwrnod yn Llanberis",
+    "Yn wythnos olaf Mai 1924 daeth tuag ugain o fotanegwyr i Lanberis, ac Eleanor Vachell a ysgrifennodd yr adroddiad. Aeth trên arbennig â hwy i fyny i’r orsaf uchaf ar yr Wyddfa ar fore perffaith. Cerddasant yn ôl i lawr cyn belled â Chlogwyn, cael eu cinio, ac yna mynd ar hyd troed clogwyni mawr Clogwyn Du’r Arddu, gan chwilio’r holltau am dormaen porffor a gludlys mwsoglaidd.[[nw]]",
+    "!! ev-llanberis",
+    "Ddeuddydd wedyn aethant i fyny o Lyn Idwal i chwilio am y planhigyn sy’n tyfu yn Eryri ac yn unman arall ym Mhrydain. Lloydia yw ei henw hi arno. Ar ôl Edward Lhuyd y’i henwyd, yr ysgolhaig mawr o Gymro a’i cofnododd gyntaf, ac fel lili’r Wyddfa y mae’r rhan fwyaf yn ei adnabod.[[nw,lil]]",
+    "Daeth y cymylau i lawr. Gadawodd y rhai na fedrent y sgri a mynd adref. Dringodd y lleill ymlaen drwy niwl trwchus, a phan agorodd am ychydig eiliadau gwelsant eu bod ymhell oddi ar eu llwybr, ymhlith cerrig rhydd ger copa’r Glyderau. Ond roeddent wedi gweld ymhle’r oeddent. Daethant i lawr dros y creigiau eto, a dyna lle’r oedd: ychydig blanhigion ohono, yn ddigamsyniol, ysgrifennodd, ond heb flodeuo eto.[[nw]] Yna i lawr â hwy i Fwthyn Ogwen i gael te ar ôl y daith wlyb.",
+    "## Y Clyno, a Morgannwg ar ei Gorau",
+    "Yn 1921 roedd wedi dechrau ysgrifennu i’r Western Mail, nodyn ar flodyn gwyllt bob wythnos. Yn ddiweddarach siaradai ar y radio o Gaerdydd. Cynilodd o’r hyn a enillai, ac erbyn 1927 roedd ganddi ddigon i brynu car, Clyno trydydd llaw.[[rev,wat]]",
+    "Y mis Mehefin hwnnw daeth y Gymdeithas Fotanegol i Forgannwg, yn syth o Wlad yr Haf, a hi oedd yng ngofal popeth. Roedd yn pryderu, meddai, a allai ei sir ddangos cynifer o blanhigion prin iddynt.[[gl]] Rhoddodd bedwar diwrnod ohoni iddynt. Ddydd Gwener aethant ar hyd yr arfordir o Lanilltud Fawr i Southerndown, a chroesi’r cerrig camu dan Gastell Ogwr. Yn Hensol roedd y gatiau ar glo, ac ni allai’r bws droi’n ôl. Buont yn rhedeg o gwmpas y castell nes cael hyd i’r gofalwr a’r allwedd. Ddydd Sadwrn roeddent yng Ngŵyr, a’r noson honno nid oedd un o’r gwragedd wedi blino eto, felly aed â hi i weld y blodau ar lannau Taf yng Nghaerdydd a hithau bron yn rhy dywyll i’w gweld.[[gl]]",
+    "Ddydd Sul daethant i Gynffig. Dywedodd wrthynt am yr hen fwrdeistref dan y tywod, a anfonai ei haelodau i’r Senedd gynt, ac am y gyfraith a barai i’w phobl blannu moresg i ddal y twyni. Dangosodd y pwll iddynt. Roedd y twyni’n ddisglair gan degeirianau’r gors.[[gl]]",
+    "!! ev-kenfig",
+    "-> story-kenfig-under-the-sand.html | Cynffig, y dref dan y tywod",
+    "Gorffenasant y dydd yn y Sblot, ymhlith y tomenni balast a daflwyd o’r llongau, lle tyfai ydau a phabïau tramor rhwng y cerrig.[[gl]] Yn y bore ffarweliodd â hwy. Criw bach braidd yn flinedig oeddent, ysgrifennodd y botanegydd lleol, ond bodlon, gobeithiai, yn cymryd eu lle ar y trên i Lundain.[[gl]]",
+    "Planhigyn prinnaf Cynffig yw tegeirian y fign galchog.[[cite:knf-nrw]] Yr un flwyddyn cafodd hi a chyfeilles, Miss Insole, hyd iddo mewn lle newydd ym Morgannwg. Ym mis Awst aeth hi a rhyw Miss David â’r Dr Druce allan i’r twyni i’w weld, a chyfrifodd ef tua chant o blanhigion.[[d27]]",
+    "## Ei Henw ar Ddant y Llew",
+    "Nid am bethau hardd yn unig y chwiliai. Gweithiai ar y planhigion sy’n gwneud i bobl eraill roi’r gorau iddi, a’u hanfon at yr ychydig a allai eu henwi. Yn y 1930au anfonodd ddant y llew at Gustav Dahlstedt, y Sgandinafiad a wyddai fwyaf amdanynt. Roedd un o Gymru yn newydd iddo, a galwodd ef yn Taraxacum vachellii.[[cns]] Mae botanegwyr wedi’i uno â math arall ers hynny.[[cns]] Roedd Druce eisoes wedi enwi troed yr ŵydd ar ei hôl, croesiad y daethant ar ei draws yn y Barri ym mis Hydref 1926.[[d26]] Ac o gwmpas Dinas Powys nododd bidyn y gog yr Eidal, sy’n blanhigyn prin.[[dww]]",
+    "Yna dyna’r lleidlys, planhigyn bach iawn sy’n byw ar fwd gwlyb. Mae dau fath ym Morgannwg. Credai hi nad oedd rhai o’r planhigion na’r naill na’r llall, ac aeth â’r mater at y Dr Kathleen Blackburn. Dangosodd y ddwy gyda’i gilydd fod y ddau fath wedi croesi, a chyhoeddasant hynny yn 1939.[[wat,cns]] Cafodd amser hefyd i ysgrifennu am y genhinen, a sut y daeth yn arwydd Cymru.[[wat]]",
+    "-> story-the-leek.html | Y genhinen, arwydd Cymru",
+    "Yn 1936 gwnaeth Naturiaethwyr Caerdydd hi’n Llywydd.[[cns]] Hi oedd y fenyw gyntaf yn y swydd, a phan ysgrifennodd Hyde amdani yn 1950 ni fuasai’r un arall o hyd.[[wat]] Roedd bob amser yn barod i ddarlithio i gymdeithasau. Roedd yn dda ganddi helpu botanegwyr ifainc, a dilynai eu hynt.[[wat]]",
+    "## Y Nodyn Olaf",
+    "Pan ddaeth rhyfel eto rhoddodd y planhigion o’r neilltu. Bu’n Ddirprwy Gadeirydd Byddin Dir y Merched ym Morgannwg, ac yn rhedeg y llyfrgell yn Rookwood, yr ysbyty yn Llandaf.[[wat]] Roedd yn tynnu at ei deg a thrigain pan aeth i Ŵyr i chwilio am blanhigion gyda dau fotanegydd o’r Gymdeithas, ddechrau Medi 1948.[[wat]]",
+    "Bu’n bwrw glaw, a’r cerdded yn galed. Roedd hi mor frwd â’r ddau arall, ac ni safai am ddim. Dim ond pan oedd bron ar ben y soniodd ei bod i weld arbenigwr. Deallodd J. E. Lousley, a oedd yno, na ddywedasai hi ddim am nad oedd am ddifetha’r peth iddynt. Cawsent hyd i ambell beth da ar y daith honno, a rhoes hynny bleser mawr iddi.[[wat]]",
+    "Daliai ei nodyn i ymddangos yn y Western Mail. Yn ei gwely yr arddywedodd yr un olaf. Bu farw ar 6 Rhagfyr 1948.[[wat]]",
+    "Gadawodd waith ei hoes i Amgueddfa Genedlaethol Cymru: y planhigion gwasgedig, 6,705 ohonynt, a gasglwyd ganddi hi a’i thad, y llyfrau, y nodiadau a’r dyddiadur, a £500 i ofalu amdanynt. Roedd y casgliad i’w alw wrth enwau’r ddau, sef Llysieufa C. T. ac E. Vachell.[[wat,cns]] Pan ddathlodd Cymdeithas Naturiaethwyr Caerdydd ei 150 mlwyddiant, dewiswyd un o’i phlanhigion i’w chynrychioli. Y pabi coch oedd hwnnw, er cof am flynyddoedd y rhyfel.[[cns]] Argraffwyd y dyddiadur ers hynny.[[cns]] Dywedodd adolygydd na wyddai am fawr ddim a gyfleai mor fyw y mwynhad o hela planhigion ym Mhrydain ac Iwerddon.[[rev]]",
+    "A dyna’r Bentham. O ryw 1,800 o blanhigion roedd tri ar ddeg heb eu lliwio ganddi pan fu farw.[[cns,wat]] Un ohonynt oedd esgid Mair, y tegeirian y ceisiasai’n galetach amdano na bron dim.[[rev]] Y rheol oedd bod yn rhaid iddi fod wedi’i weld yn tyfu. Felly gadawodd ef yn wyn.",
+])
+
+STORY = dict(id="eleanor-vachell-botanist", era="modern", art="book", mins=11, figs=FIGS, people=[], places=[],
+  links=[("town-cardiff.html", "Cardiff", "Caerdydd"), ("place-national-museum-cardiff.html", "National Museum Cardiff", "Amgueddfa Genedlaethol Caerdydd"),
+         ("story-kenfig-under-the-sand.html", "Kenfig, the town under the sand", "Cynffig, y dref dan y tywod")],
+  en=TITLE, cy=TITLE_CY,
+  sumEn="Eleanor Vachell of Cardiff set out to see every wild flower in Britain and colour it in her book. She hunted the ghost orchid by taxi, found the Snowdon lily in the mist, kept the national museum’s plants through a war, and left 6,705 of her own to Wales.",
+  sumCy="Aeth Eleanor Vachell o Gaerdydd ati i weld pob blodyn gwyllt ym Mhrydain a’i liwio yn ei llyfr. Heliodd degeirian yr ysbryd mewn tacsi, cafodd lili’r Wyddfa yn y niwl, gofalodd am blanhigion yr amgueddfa drwy ryfel, a gadawodd 6,705 o’i rhai ei hun i Gymru.",
+  pEn=P_EN, pCy=P_CY)
+
+WIRE = {"eleanor-vachell-botanist": dict(cy_slug="eleanor-vachell-botanegydd", picture="c:Amgueddfa Genedlaethol Caerdydd.JPG",
+    related=[], subjects=["modern"], dwb=[],
+    refs=[
+      (_O, "H. A. Hyde and J. E. Lousley", "Eleanor Vachell (1879–1948)", "Watsonia 1 (1950), 325–327",
+       "Her life, by the Keeper of Botany at the National Museum.", "Ei bywyd, gan Geidwad Botaneg yr Amgueddfa Genedlaethol.", _WAT),
+      (_O, "E. Vachell", "The Visit to North Wales of Some of the Members in 1924", "Botanical Society and Exchange Club, Report for 1924, 606–609",
+       "Llanberis and the Snowdon lily.", "Llanberis a lili’r Wyddfa.", _B24),
+      (_O, "E. Vachell", "Meeting of Some of the Botanical Society in Glamorgan, 1927", "Botanical Society and Exchange Club, Report for 1927, 455–458",
+       "Kenfig, Gower and Splott.", "Cynffig, Gŵyr a’r Sblot.", _B27),
+      (_O, "G. C. Druce", "Report for 1926", "Botanical Society and Exchange Club of the British Isles",
+       "The ghost orchid in Oxfordshire, and the goosefoot from Barry.", "Tegeirian yr ysbryd yn Swydd Rydychen, a throed yr ŵydd o’r Barri.", _B26),
+      (_O, "Cardiff Naturalists’ Society", "Eleanor Vachell, 64th President", "150th anniversary pages",
+       "The herbarium, the war years and the dandelion.", "Y llysieufa, blynyddoedd y rhyfel a dant y llew.", _CNS),
+      (_O, "Watsonia", "Review of The Botanist", "Watsonia 26 (2007), 411",
+       "The diary and the motor cars.", "Y dyddiadur a’r ceir.", _REV),
+      (_O, "Robert Krulwich", "The Rarest Plant in Britain Makes a Ghostly Appearance", "National Geographic, 2016",
+       "The hunt of 1926, from the diary.", "Helfa 1926, o’r dyddiadur.", _NG),
+      (_W, "M. Forty and T. Rich (eds)", "The Botanist: The Botanical Diary of Eleanor Vachell (1879–1948)", "National Museum of Wales, Cardiff",
+       "The diary itself.", "Y dyddiadur ei hun.", None),
+    ])}
