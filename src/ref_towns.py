@@ -123,7 +123,7 @@ TOWNS = {
     "Owain Glyndŵr began his rising by burning the town of his enemy Reginald Grey on 18 September 1400.",
     "Dechreuodd Owain Glyndŵr ei wrthryfel drwy losgi tref ei elyn Reginald Grey ar 18 Medi 1400.", ["person-owain-glyndwr.html", "story-glyndwr.html"]),
   T("St Asaph", "Llanelwy", "church on the river Elwy", "llan ar afon Elwy",
-    "A cathedral city founded, by tradition, by Kentigern and Asaff in the 500s. William Morgan was bishop here.",
+    "A cathedral city founded, by tradition, by Kentigern and Asaph in the 500s. William Morgan was bishop here.",
     "Dinas eglwys gadeiriol a sefydlwyd, yn ôl traddodiad, gan Gyndeyrn ac Asaff yn y 500au. Bu William Morgan yn esgob yma.", ["person-william-morgan.html", "story-ffynnon-fair-cefn.html"]),
   T("Llangollen", "Llangollen", "church of Saint Collen", "llan Collen",
     "Under Castell Dinas Brân and near the Pillar of Eliseg and Valle Crucis abbey. The International Musical Eisteddfod has met here since 1947.",
