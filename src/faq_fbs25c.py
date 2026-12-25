@@ -1,0 +1,25 @@
+"""FAQ for the 25 December batch of Facebook pages, writer c (src/lr_st_kevin_1952.py)."""
+FAQ = {
+    "story-aer-lingus-st-kevin-eryri-1952.html": [
+        ("What happened to the Aer Lingus aeroplane St Kevin?",
+         "It was lost in Cwm Edno, in Eryri, soon after 7.12 in the evening on 10 January 1952, on its way from Northolt in London to Dublin. All 23 aboard died: twenty passengers and a crew of three. It was the first fatal accident Aer Lingus had known.",
+         "Beth ddigwyddodd i’r St Kevin, awyren Aer Lingus?",
+         "Fe’i collwyd yng Nghwm Edno, yn Eryri, yn fuan ar ôl 7.12 yr hwyr ar 10 Ionawr 1952, ar ei ffordd o Northolt yn Llundain i Ddulyn. Bu farw pob un o’r 23 ar ei bwrdd: ugain o deithwyr a chriw o dri. Hon oedd damwain angheuol gyntaf Aer Lingus."),
+        ("Where did the St Kevin crash?",
+         "In Cwm Edno, a boggy hollow between Nant Gwynant and Dolwyddelan, below the pass of Bwlch y Rhediad. Early reports gave the place as Moel Siabod, which is a mile and a half away.",
+         "Ymhle y disgynnodd y St Kevin?",
+         "Yng Nghwm Edno, pant corsiog rhwng Nant Gwynant a Dolwyddelan, islaw Bwlch y Rhediad. Moel Siabod a enwyd yn yr adroddiadau cyntaf, ond mae’r mynydd hwnnw filltir a hanner i ffwrdd."),
+        ("What caused the loss of the St Kevin?",
+         "The court of inquiry of April 1952 found that a powerful down-current of air on the lee side of Yr Wyddfa had forced the aircraft into very great turbulence, where control was lost through one or another of several possible causes. It found no wrongful act or default by anyone.",
+         "Beth a achosodd golli’r St Kevin?",
+         "Dyfarnodd y llys ymchwilio yn Ebrill 1952 fod cerrynt cryf o aer yn disgyn ar ochr gysgodol yr Wyddfa wedi gwthio’r awyren i gynnwrf mawr iawn, lle collwyd rheolaeth arni drwy’r naill neu’r llall o amryw o achosion posibl. Dyfarnodd hefyd nad oedd gweithred ar fai nac esgeulustod gan neb."),
+        ("Where are the victims of the St Kevin buried?",
+         "Nine who could not be identified were buried together at Llanbeblig, Caernarfon, on 29 January 1952, and the stone bears twelve names. Others were taken home to Ireland. The ground at Cwm Edno was consecrated on 17 January 1952.",
+         "Ymhle y claddwyd y rhai a gollwyd ar y St Kevin?",
+         "Claddwyd naw na ellid eu hadnabod gyda’i gilydd yn Llanbeblig, Caernarfon, ar 29 Ionawr 1952, ac mae deuddeg enw ar y garreg. Aethpwyd ag eraill adref i Iwerddon. Cysegrwyd y tir yng Nghwm Edno ar 17 Ionawr 1952."),
+        ("Is there a memorial to the St Kevin in Eryri?",
+         "Yes. A plaque is set on an outcrop of rock near the bog in Cwm Edno, and a small tree planted by the captain’s widow grows close by. John Ellis Roberts, head warden of the National Park, climbed there every year on 10 January.",
+         "A oes cofeb i’r St Kevin yn Eryri?",
+         "Oes. Mae plac ar frigiad o graig ger y gors yng Nghwm Edno, a choeden fach a blannodd gweddw’r capten yn tyfu gerllaw. Dringai John Ellis Roberts, prif warden y Parc Cenedlaethol, yno bob blwyddyn ar 10 Ionawr."),
+    ],
+}

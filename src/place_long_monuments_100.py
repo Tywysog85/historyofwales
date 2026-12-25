@@ -238,6 +238,8 @@ LONG["inscribed-stones-of-penmachno-and-voelas"] = _page([
      "Gyda’i gilydd maen nhw’n dangos pobl Gristnogol yng Ngwynedd a ysgrifennai eu meirw i’r maen yn Lladin, a alwai eu hunain yn ddinasyddion, a gadwai ynadon ac a gyfrifai eu blynyddoedd gyda’r byd Cristnogol ehangach, tra bo’r enwau a gerfient, Maglos a Brohomaglus, yn byw ymlaen yn yr enwau Cymraeg Mael a Brochmael. Mae’r meini’n dal i gadw’r enwau hynny yn eglwys Penmachno ac yn Neuadd Foelas, ym mlaenau Conwy.[[cite:" + _R77 + "," + _WV + "," + _PM + "," + _BR + "]]"),
     ("-> story-inscribed.html | The Early Inscribed Stones of Wales",
      "-> story-inscribed.html | Meini Arysgrifedig Cynnar Cymru"),
+    ("-> place-inscribed-stones-of-gwytherin-and-llangernyw.html | The Inscribed Stones of Gwytherin and Llangernyw",
+     "-> place-inscribed-stones-of-gwytherin-and-llangernyw.html | Cerrig Arysgrifenedig Gwytherin a Llangernyw"),
     ("-> story-stones.html | The Standing Stones of Wales",
      "-> story-stones.html | Meini Hirion Cymru"),
     ("-> place-cantref-arllechwedd.html | The Cantref of Arllechwedd",

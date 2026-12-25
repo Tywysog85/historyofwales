@@ -2,6 +2,8 @@
 # (Welsh captions: tools/gallery_cy.json; left out: tools/gallery_skip.json).
 # id -> (Commons file name, author, licence, licence link, what it shows EN, CY, width, height)
 GALLERY = {
+# Monuments of Wales, batch 44: pictures in the text (src/place_long_monuments_106.py), 25 December 2026
+ 'mon-llangernyw-cross-stones': ('Two inscribed stones at St Digain’s Church, Llangernyw - geograph.org.uk - 6169394.jpg', 'Meirion', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The two cross-carved stones by St Digain’s Church, Llangernyw', 'Y ddwy garreg â chroesau ger Eglwys Sant Digain, Llangernyw', 1200, 1600),
 # Monuments of Wales, batch 43: pictures in the text (src/place_long_monuments_101.py, _102.py, _103.py), 24 December 2026
  'mon-bedwas-cross': ('Remains of a medieval churchyard cross in Bedwas - geograph.org.uk - 6039154.jpg', 'Jaggery', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The remains of the churchyard cross by St Barrwg’s Church, Bedwas', 'Gweddillion croes y fynwent ger Eglwys Sant Barrwg, Bedwas', 768, 1024),
  'mon-llanpumsaint-cross-stone': ("'Cross Stone' in the churchyard, Llanpumsaint - geograph.org.uk - 6139463.jpg", 'Humphrey Bolton', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The ring-cross stone in the churchyard at Llanpumsaint', 'Y garreg â chroes gylch ym mynwent Llanpumsaint', 2000, 1481),

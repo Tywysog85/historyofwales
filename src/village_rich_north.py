@@ -341,6 +341,7 @@ LONG["town-beddgelert"] = dict(rich=True, en=[
     "Tradition writes that Llywelyn the Great came here to hunt, and that his faithful greyhound Gelert killed a wolf that had come for his infant son. Llywelyn, finding the cradle overturned and the dog’s mouth bloody, killed Gelert in his anger before he found the child alive and the wolf dead. He buried Gelert with honour, and two grey stones in a field beside the churchyard are pointed out as his grave.[[cite:g25-morgan-placenames]]",
     "## The railway",
     "The rebuilt Welsh Highland Railway came back to Beddgelert in 2009, and since 2011 its trains have run through the village between Caernarfon and Porthmadog, on the longest heritage railway in the UK.[[cite:g25-festrail-whr]]",
+    "-> story-aer-lingus-st-kevin-eryri-1952.html | The St Kevin, lost in Eryri in 1952",
 ], cy=[
     "Ysgrifennwyd Beddgelert gyntaf, fel Bekelert, yn 1258.[[cite:g25-hpn-bekelert]] Mae rhai yn olrhain yr enw i Sant Celert, sant o’r 600au a gofir hefyd yn Llangeler.[[cite:g25-morgan-placenames]]",
     "|| Cofnod cyntaf yr enw | 1258[[cite:g25-hpn-bekelert]]",
@@ -354,6 +355,7 @@ LONG["town-beddgelert"] = dict(rich=True, en=[
     "Yn ôl traddodiad daeth Llywelyn Fawr yma i hela, a lladdodd ei filgi ffyddlon Gelert flaidd a ddaeth am ei fab bach. Pan welodd Llywelyn y crud wedi’i droi a cheg y ci’n waedlyd, lladdodd Gelert yn ei ddicter cyn cael y plentyn yn fyw a’r blaidd yn farw. Claddodd Gelert yn anrhydeddus, a dangosir dwy garreg lwyd mewn cae ger y fynwent fel ei fedd.[[cite:g25-morgan-placenames]]",
     "## Y rheilffordd",
     "Daeth Rheilffordd Eryri a ailgodwyd yn ôl i Feddgelert yn 2009, ac ers 2011 mae ei threnau’n rhedeg drwy’r pentref rhwng Caernarfon a Phorthmadog, ar y rheilffordd dreftadaeth hiraf yn y DU.[[cite:g25-festrail-whr]]",
+    "-> story-aer-lingus-st-kevin-eryri-1952.html | Y St Kevin, a gollwyd yn Eryri yn 1952",
 ])
 
 LONG["town-dyffryn-ardudwy"] = dict(rich=True, en=[

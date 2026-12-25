@@ -244,6 +244,7 @@ LONG["national-museum-cardiff"] = dict(
         "From the building in Cathays Park a whole family of museums has grown. Amgueddfa Cymru now has seven: National Museum Cardiff, St Fagans National Museum of History, Big Pit National Coal Museum at Blaenafon, the National Slate Museum at Llanberis, the National Waterfront Museum at Swansea, the National Wool Museum at Dre-fach Felindre and the National Roman Legion Museum at Caerleon. All of them are free to enter.[[cite:mw-seven]] I have given each one its own page in the Museums section of this site.",
         "## Visiting National Museum Cardiff",
         "The museum stands in Cathays Park, beside City Hall, a short walk from the castle and the centre of Cardiff; its postcode is CF10 3NP. It is free to enter, and open from ten in the morning until four in the afternoon, though it is best to book a free ticket and check the times before you go.[[cite:nmc-visit]] Allow a whole day, for the art upstairs and the Evolution of Wales below, and leave time to stand in the great hall under the dome.",
+        "-> story-eleanor-vachell-botanist.html | Eleanor Vachell, who kept the museum’s plants",
     ],
     cy=[
         "Ym Mharc Cathays, yng nghanol Caerdydd, mae adeilad gwyn mawr o garreg Portland yn wynebu lawntiau Gerddi’r Orsedd dan gromen blwm. Dyma Amgueddfa Genedlaethol Caerdydd, y gyntaf a’r fwyaf o saith amgueddfa genedlaethol Cymru. Fe’i sefydlwyd drwy siarter frenhinol yn 1907 a’i hagor yn 1922, ac mae’n dal celf y genedl o bum can mlynedd, o’r Hen Feistri i’r Argraffiadwyr Ffrengig a roddwyd gan y chwiorydd Davies, a’i hanes natur, o graig y lleuad a deinosoriaid Esblygiad Cymru i’r crwban lledraidd mwyaf a gafwyd erioed.[[cite:nmc-open,nmc-art,nmc-nat,nmc-evo]]",
@@ -288,6 +289,7 @@ LONG["national-museum-cardiff"] = dict(
         "O’r adeilad ym Mharc Cathays mae teulu cyfan o amgueddfeydd wedi tyfu. Mae gan Amgueddfa Cymru saith bellach: Amgueddfa Genedlaethol Caerdydd, Sain Ffagan Amgueddfa Werin Cymru, Big Pit Amgueddfa Lofaol Cymru ym Mlaenafon, Amgueddfa Lechi Cymru yn Llanberis, Amgueddfa Genedlaethol y Glannau yn Abertawe, Amgueddfa Wlân Cymru yn Dre-fach Felindre ac Amgueddfa Lleng Rufeinig Cymru yng Nghaerllion. Mae pob un am ddim.[[cite:mw-seven]] Rwyf wedi rhoi ei thudalen ei hun i bob un yn adran Amgueddfeydd y wefan hon.",
         "## Ymweld ag Amgueddfa Genedlaethol Caerdydd",
         "Saif yr amgueddfa ym Mharc Cathays, wrth Neuadd y Ddinas, dro byr o’r castell a chanol Caerdydd; ei chod post yw CF10 3NP. Mae am ddim, ac ar agor o ddeg y bore hyd bedwar y prynhawn, ond mae’n well archebu tocyn am ddim a gwirio’r amseroedd cyn mynd.[[cite:nmc-visit]] Rhowch ddiwrnod cyfan iddi, i’r gelf i fyny’r grisiau ac Esblygiad Cymru islaw, a gadewch amser i sefyll yn y neuadd fawr dan y gromen.",
+        "-> story-eleanor-vachell-botanist.html | Eleanor Vachell, a ofalodd am blanhigion yr amgueddfa",
     ],
     refs=[
         ("w", "Amgueddfa Cymru", "National Museum Cardiff", "Amgueddfa Cymru – Museum Wales",
