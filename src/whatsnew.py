@@ -11,6 +11,14 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-25", "Beddgelert Priory", "Priordy Beddgelert",
+     "A new page on Beddgelert Priory, one of the oldest religious houses of Wales: the early community in Eryri, the canons of the Valley of St Mary of Snowdon, the charters of the princes of Gwynedd and the church that still stands.",
+     "Tudalen newydd am Briordy Beddgelert, un o dai crefydd hynaf Cymru: y gymuned gynnar yn Eryri, canoniaid Dyffryn y Santes Fair, siarteri tywysogion Gwynedd a’r eglwys sy’n sefyll o hyd.",
+     "place-beddgelert-priory.html"),
+    ("2026-12-25", "Ynys Seiriol", "Ynys Seiriol",
+     "A new page on Ynys Seiriol, the island of Saint Seiriol off Penmon: his monastery, the grave of Maelgwn Gwynedd, the twelfth-century tower, the hermits Gerald of Wales wrote of and the signal station of 1841.",
+     "Tudalen newydd am Ynys Seiriol ger Penmon: mynachlog Seiriol, bedd Maelgwn Gwynedd, y tŵr o’r ddeuddegfed ganrif, y meudwyaid y soniodd Gerallt Gymro amdanynt a gorsaf signalau 1841.",
+     "place-ynys-seiriol.html"),
     ("2026-12-24", 'Elidir Mwynfawr: the Page Has Grown', 'Elidir Mwynfawr: Mae’r Dudalen wedi Tyfu',
      'The page on Elidir Mwynfawr has grown: the prince of the North who married Eurgain, daughter of Maelgwn Gwynedd, came to claim Gwynedd and fell at Aber Mewydus, and the fourteen privileges the men of Arfon won.',
      'Mae’r dudalen ar Elidir Mwynfawr wedi tyfu: tywysog o’r Gogledd a briododd Eurgain ferch Maelgwn Gwynedd, a ddaeth i hawlio Gwynedd ac a syrthiodd yn Aber Mewydus, a’r pedair braint ar ddeg a enillodd gwŷr Arfon.', 'person-elidir-mwynfawr.html'),
