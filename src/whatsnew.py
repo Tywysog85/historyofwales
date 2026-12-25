@@ -11,6 +11,8 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ('2026-12-25', 'Cyfarthfa: the Page Has Grown', 'Cyfarthfa: Mae’r Dudalen wedi Tyfu', 'The page on Cyfarthfa has grown: Anthony Bacon’s lease of 1765, Richard Crawshay and Watkin George’s great wheel, Pont-y-Cafnau, the Merthyr Rising of 1831 and the Cyfarthfa Band.', 'Mae’r dudalen ar Gyfarthfa wedi tyfu: les Anthony Bacon yn 1765, Richard Crawshay ac olwyn fawr Watkin George, Pont-y-Cafnau, Gwrthryfel Merthyr 1831 a Band Cyfarthfa.', 'event-cyfarthfa.html'),
+    ('2026-12-25', 'The Welsh Bible: the Page Has Grown', 'Y Beibl Cymraeg: Mae’r Dudalen wedi Tyfu', 'The page on the Welsh Bible of 1588 has grown: William Salesbury’s New Testament of 1567, the Act of 1563, William Morgan’s years at Llanrhaeadr and Richard Parry’s Bible of 1620.', 'Mae’r dudalen ar Feibl Cymraeg 1588 wedi tyfu: Testament Newydd William Salesbury yn 1567, Deddf 1563, blynyddoedd William Morgan yn Llanrhaeadr a Beibl Richard Parry yn 1620.', 'event-the-welsh-bible.html'),
     ("2026-12-25", "The Night the St Kevin Was Lost in Eryri", "Y Noson y Collwyd y St Kevin yn Eryri",
      "A new long read: on 10 January 1952 an Aer Lingus Dakota came down in Cwm Edno with 23 aboard. The farmer who ran for help, the hundred who climbed in the dark, and the stone and tree that keep the memory.",
      "Erthygl hir newydd: ar 10 Ionawr 1952 daeth Dakota Aer Lingus i lawr yng Nghwm Edno â 23 ar ei bwrdd. Y ffermwr a redodd am gymorth, y cant a ddringodd yn y tywyllwch, a’r garreg a’r goeden sy’n cadw’r cof.",

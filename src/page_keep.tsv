@@ -19,7 +19,7 @@ cy/athrawon/glyndwr	2542	27	1	0	0	0	11	1	0	0
 cy/athrawon/industrial	2817	27	1	0	0	9	11	1	1	1
 cy/athrawon/kings	2703	27	1	0	0	0	11	1	0	0
 cy/athrawon/medieval	3199	27	1	0	0	0	11	1	0	0
-cy/athrawon/modern	2794	27	1	0	0	0	11	1	0	0
+cy/athrawon/modern	2687	27	1	0	0	0	11	1	0	0
 cy/athrawon/revival	2991	27	1	0	0	0	11	1	0	0
 cy/athrawon/roman	3329	27	1	0	0	0	11	1	0	0
 cy/athrawon/saints	3042	27	1	0	0	0	11	1	0	0
@@ -428,7 +428,7 @@ cy/digwyddiadau/counties-with-welsh-names	5239	27	0	0	3	241	12	1	36	25
 cy/digwyddiadau/cranogwen-edits-y-frythones	3345	29	0	0	3	217	13	1	30	24
 cy/digwyddiadau/cunedda-comes-to-gwynedd	3588	29	0	0	5	154	11	1	22	17
 cy/digwyddiadau/cwmbran	6396	27	0	0	2	345	12	1	47	39
-cy/digwyddiadau/cyfarthfa	3280	31	0	0	4	172	16	1	23	19
+cy/digwyddiadau/cyfarthfa	7243	33	0	0	4	385	17	1	55	41
 cy/digwyddiadau/cymru-fydd	6881	32	0	0	4	348	15	1	53	35
 cy/digwyddiadau/dafydd-ap-gwilym	9539	38	0	0	12	522	20	1	53	71
 cy/digwyddiadau/dafydd-fights-on	8006	40	1	0	6	381	14	1	31	58
@@ -775,7 +775,7 @@ cy/digwyddiadau/the-visions-of-the-sleeping-bard	5958	30	0	0	3	283	14	1	60	18
 cy/digwyddiadau/the-wales-coast-path	5851	27	0	0	2	306	12	1	41	34
 cy/digwyddiadau/the-wales-millennium-centre	3628	28	0	0	2	214	12	1	22	28
 cy/digwyddiadau/the-war-of-1282-begins	7714	29	0	0	3	293	14	1	36	34
-cy/digwyddiadau/the-welsh-bible	4700	36	0	0	4	287	17	1	38	33
+cy/digwyddiadau/the-welsh-bible	6015	33	0	0	4	382	18	1	57	40
 cy/digwyddiadau/the-welsh-not	6186	28	0	0	4	304	13	1	42	32
 cy/digwyddiadau/the-welsh-office	3269	30	0	0	3	107	13	1	21	8
 cy/digwyddiadau/the-welsh-revolt	3249	25	0	0	4	160	11	1	23	17
@@ -1898,10 +1898,8 @@ cy/lleoedd/wrexham-university	6053	28	1	0	6	382	9	1	48	48
 cy/lleoedd/y-bwlwarcau	5085	35	0	0	7	239	9	1	43	20
 cy/lleoedd/ybala	8167	31	0	0	4	378	13	1	43	47
 cy/lleoedd/ybere	9020	39	0	0	10	427	18	1	68	42
-cy/lleoedd/ygaer	3844	31	0	0	5	150	10	1	21	16
-cy/lleoedd/ynys-seiriol	7386	36	0	0	10	438	8	1	56	54
-cy/lleoedd/yrysgwrn	4147	27	0	0	7	231	9	1	21	34
 cy/lleoedd/ygaer	8113	31	0	0	5	375	13	1	44	47
+cy/lleoedd/ynys-seiriol	7386	36	0	0	10	438	8	1	56	54
 cy/lleoedd/yrysgwrn	8099	27	0	0	7	529	11	1	48	78
 cy/lleoedd/ystrad-meurig	5605	31	1	0	4	274	9	1	36	34
 cy/lleoedd/ystumgwern	6649	36	0	0	9	265	9	1	48	21
@@ -2479,10 +2477,7 @@ cy/oesoedd/britons	7160	66	0	0	7	19	165	1	1	3
 cy/oesoedd/glyndwr	16919	104	0	0	9	565	113	1	46	79
 cy/oesoedd/industrial	14864	220	0	0	6	132	259	1	13	17
 cy/oesoedd/kings	5512	85	0	0	7	0	108	1	0	0
-cy/oesoedd/medieval	9781	111	0	0	10	9	280	1	1	1
-cy/oesoedd/medieval	9731	111	0	0	10	9	278	1	1	1
-cy/oesoedd/modern	14172	251	0	0	7	9	284	1	1	1
-cy/oesoedd/medieval	9768	111	0	0	10	9	280	1	1	1
+cy/oesoedd/medieval	9818	111	0	0	10	9	282	1	1	1
 cy/oesoedd/modern	14172	251	0	0	7	9	284	1	1	1
 cy/oesoedd/revival	7407	118	0	0	4	0	131	1	0	0
 cy/oesoedd/roman	13914	80	1	0	5	459	75	1	54	53
@@ -4261,10 +4256,7 @@ en/ages/britons	7631	66	0	0	7	19	165	1	1	3
 en/ages/glyndwr	18174	104	0	0	9	574	113	1	47	80
 en/ages/industrial	15093	220	0	0	6	132	259	1	13	17
 en/ages/kings	5791	85	0	0	7	0	108	1	0	0
-en/ages/medieval	10256	111	0	0	10	9	280	1	1	1
-en/ages/medieval	10201	111	0	0	10	9	278	1	1	1
-en/ages/modern	14110	251	0	0	7	9	284	1	1	1
-en/ages/medieval	10239	111	0	0	10	9	280	1	1	1
+en/ages/medieval	10294	111	0	0	10	9	282	1	1	1
 en/ages/modern	14110	251	0	0	7	9	284	1	1	1
 en/ages/revival	7645	118	0	0	4	9	131	1	1	1
 en/ages/roman	14461	80	1	0	5	459	75	1	54	53
@@ -4678,7 +4670,7 @@ en/events/counties-with-welsh-names	5484	27	0	0	3	241	12	1	36	25
 en/events/cranogwen-edits-y-frythones	3559	29	0	0	3	217	13	1	30	24
 en/events/cunedda-comes-to-gwynedd	3879	29	0	0	5	154	11	1	22	17
 en/events/cwmbran	6514	27	0	0	2	345	12	1	47	39
-en/events/cyfarthfa	3356	31	0	0	4	172	16	1	23	19
+en/events/cyfarthfa	7415	33	0	0	4	385	17	1	55	41
 en/events/cymru-fydd	7469	32	0	0	4	348	15	1	53	35
 en/events/dafydd-ap-gwilym	10201	38	0	0	12	522	20	1	53	71
 en/events/dafydd-fights-on	8508	40	1	0	6	381	14	1	31	58
@@ -5025,7 +5017,7 @@ en/events/the-visions-of-the-sleeping-bard	6284	30	0	0	3	283	14	1	60	18
 en/events/the-wales-coast-path	5856	27	0	0	2	306	12	1	41	34
 en/events/the-wales-millennium-centre	3769	28	0	0	2	214	12	1	22	28
 en/events/the-war-of-1282-begins	8505	29	0	0	3	293	14	1	36	34
-en/events/the-welsh-bible	5002	36	0	0	4	287	17	1	38	33
+en/events/the-welsh-bible	6441	33	0	0	4	382	18	1	57	40
 en/events/the-welsh-not	6577	28	0	0	4	304	13	1	42	32
 en/events/the-welsh-office	3431	30	0	0	3	107	13	1	21	8
 en/events/the-welsh-revolt	3341	25	0	0	4	160	11	1	23	17
@@ -7645,10 +7637,8 @@ en/places/wrexham-university	6233	28	1	0	6	382	9	1	48	48
 en/places/y-bwlwarcau	5244	35	0	0	7	239	9	1	43	20
 en/places/ybala	8609	31	0	0	4	378	13	1	43	47
 en/places/ybere	9331	39	0	0	10	427	18	1	68	42
-en/places/ygaer	4027	31	0	0	5	150	10	1	21	16
-en/places/ynys-seiriol	7694	36	0	0	10	438	8	1	56	54
-en/places/yrysgwrn	4372	27	0	0	7	231	9	1	21	34
 en/places/ygaer	8761	31	0	0	5	375	13	1	44	47
+en/places/ynys-seiriol	7694	36	0	0	10	438	8	1	56	54
 en/places/yrysgwrn	8552	27	0	0	7	529	11	1	48	78
 en/places/ystrad-meurig	5853	31	1	0	4	274	9	1	36	34
 en/places/ystumgwern	7181	36	0	0	9	265	9	1	48	21
@@ -7681,7 +7671,7 @@ en/teachers/glyndwr	2584	27	1	0	0	0	11	1	0	0
 en/teachers/industrial	2843	27	1	0	0	9	11	1	1	1
 en/teachers/kings	2824	27	1	0	0	0	11	1	0	0
 en/teachers/medieval	3232	27	1	0	0	0	11	1	0	0
-en/teachers/modern	2763	27	1	0	0	0	11	1	0	0
+en/teachers/modern	2666	27	1	0	0	0	11	1	0	0
 en/teachers/revival	2991	27	1	0	0	0	11	1	0	0
 en/teachers/roman	3276	27	1	0	0	0	11	1	0	0
 en/teachers/saints	3140	27	1	0	0	0	11	1	0	0
