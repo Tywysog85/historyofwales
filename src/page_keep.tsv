@@ -1624,6 +1624,8 @@ cy/lleoedd/llech-idris-and-the-standing-stones-of-meirionnydd	7850	34	0	0	7	447	
 cy/lleoedd/llech-y-drybedd-nevern	8452	36	0	0	6	387	9	1	69	36
 cy/lleoedd/llechwedd	4109	29	0	0	6	217	10	1	23	29
 cy/lleoedd/lligwy-burial-chamber	4197	22	0	0	6	227	9	1	37	20
+cy/lleoedd/lliw-reservoirs	7229	33	0	0	7	477	9	1	61	57
+cy/lleoedd/llyn-fawr	6757	33	0	0	7	509	8	1	71	58
 cy/lleoedd/llys-gwenllian	6121	29	0	0	10	355	9	1	58	34
 cy/lleoedd/llys-nefyn	5612	32	0	0	10	234	9	1	37	23
 cy/lleoedd/llys-y-fran	5498	32	0	0	7	418	8	1	65	43
@@ -2458,7 +2460,7 @@ cy/oesoedd/glyndwr	16895	104	0	0	9	565	112	1	46	79
 cy/oesoedd/industrial	14864	220	0	0	6	132	259	1	13	17
 cy/oesoedd/kings	5512	85	0	0	7	0	108	1	0	0
 cy/oesoedd/medieval	9731	111	0	0	10	9	278	1	1	1
-cy/oesoedd/modern	14042	249	0	0	7	9	282	1	1	1
+cy/oesoedd/modern	14081	249	0	0	7	9	284	1	1	1
 cy/oesoedd/revival	7407	118	0	0	4	0	131	1	0	0
 cy/oesoedd/roman	13914	80	1	0	5	459	75	1	54	53
 cy/oesoedd/saints	27158	392	0	0	7	0	416	1	0	0
@@ -4235,7 +4237,7 @@ en/ages/glyndwr	18151	104	0	0	9	574	112	1	47	80
 en/ages/industrial	15093	220	0	0	6	132	259	1	13	17
 en/ages/kings	5791	85	0	0	7	0	108	1	0	0
 en/ages/medieval	10201	111	0	0	10	9	278	1	1	1
-en/ages/modern	13987	249	0	0	7	9	282	1	1	1
+en/ages/modern	14029	249	0	0	7	9	284	1	1	1
 en/ages/revival	7645	118	0	0	4	9	131	1	1	1
 en/ages/roman	14461	80	1	0	5	459	75	1	54	53
 en/ages/saints	29352	392	0	0	7	0	416	1	0	0
@@ -7339,6 +7341,8 @@ en/places/llech-idris-and-the-standing-stones-of-meirionnydd	8202	34	0	0	7	447	1
 en/places/llech-y-drybedd-nevern	8576	36	0	0	6	387	9	1	69	36
 en/places/llechwedd	4146	29	0	0	6	217	10	1	23	29
 en/places/lligwy-burial-chamber	4298	22	0	0	6	227	9	1	37	20
+en/places/lliw-reservoirs	7564	33	0	0	7	477	9	1	61	57
+en/places/llyn-fawr	6899	33	0	0	7	509	8	1	71	58
 en/places/llys-gwenllian	6622	29	0	0	10	355	9	1	58	34
 en/places/llys-nefyn	6005	32	0	0	10	234	9	1	37	23
 en/places/llys-y-fran	5638	32	0	0	7	418	8	1	65	43
