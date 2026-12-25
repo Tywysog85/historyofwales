@@ -11,6 +11,8 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-25", "New Page: Bleddyn Williams", "Tudalen Newydd: Bleddyn Williams", "The Prince of Centres from Taff’s Well, who scored 185 tries for Cardiff, captained the Lions in New Zealand in 1950 and led both Cardiff and Wales to victory over the All Blacks in 1953.", "Tywysog y Canolwyr o Ffynnon Taf, a sgoriodd 185 cais i Gaerdydd, a fu’n gapten y Llewod yn Seland Newydd yn 1950 ac a arweiniodd Gaerdydd a Chymru i fuddugoliaeth dros y Crysau Duon yn 1953.", "person-bleddyn-williams.html"),
+    ("2026-12-25", "New Page: Carwyn James", "Tudalen Newydd: Carwyn James", "Carwyn James of Cefneithin, the schoolmaster who coached the 1971 Lions to the only Lions series win in New Zealand and Llanelli to their 9–3 win over the All Blacks in 1972.", "Carwyn James o Gefneithin, yr ysgolfeistr a hyfforddodd Lewod 1971 i’r unig gyfres i’r Llewod ei hennill yn Seland Newydd a Llanelli i guro’r Crysau Duon 9–3 yn 1972.", "person-carwyn-james.html"),
     ("2026-12-25", "New Long Read: The Organ Donation Act 2013", "Erthygl Newydd: Deddf Rhoi Organau 2013",
      "How Wales became the first country of the UK to bring in deemed consent for organ donation: the Human Transplantation (Wales) Act 2013, from the first consultation to 1 December 2015, and how England and Scotland followed.",
      "Sut y daeth Cymru’r wlad gyntaf yn y DU i gyflwyno cydsyniad tybiedig i roi organau: Deddf Trawsblannu Dynol (Cymru) 2013, o’r ymgynghoriad cyntaf hyd 1 Rhagfyr 2015, a sut y dilynodd Lloegr a’r Alban.",

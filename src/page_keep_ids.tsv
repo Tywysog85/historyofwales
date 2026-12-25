@@ -2012,6 +2012,7 @@ cy/pobl/billy-hughes	p1acbd02e s092a15c6 s0eb922be s465999a9 s531fef90 s553d3460
 cy/pobl/billy-meredith	p2623a549 p5fc7d30a p886d43ef pd17d9d4c s1be59c0f s36ff7193 s59fcfb54 s68f580be s789811b3 sa65243d2 sc1dcadae sd9d57feb se4a41302
 cy/pobl/blanche-parry	pe6b6b21a s076c7a86 s3874d627 s65dd1d57 s6d509d45 s6d7aa7d3 s9fb437b5 sa9b4b8f8
 cy/pobl/bleddyn-ap-cynfyn	p626a01dd s0348af0e s18ace9d4 s1bc31bb1 s1e33a3bc s2fb0b830 s325eb69c s368d989b s40584758 s57160fc6 s7c0e5cd4 s7dc5fbb9 s8676c766 s8db023e1 sa4fc150e sab20bc66 sb64d5868 sb82bbcba sd065df7d sd41d0aae sdc9738aa se3e4f8cf se40838c1 se80a7437 sf0115c17 sf7bad034
+cy/pobl/bleddyn-williams	p12c9abc7 p4d42b99e p64f0f8b8 p853b36af s1ad7c656 s3bab200f s42a75293 s49261922 s49f715f6 s4c7c6f07 s73ef2513 s8b8bab59 s8f0c09ef s9ef38c0d sb01c35a3 sd1ebf61d se5d8c727 seaae2740 sf0f67b18
 cy/pobl/bleiddian	s35315e42 s4f229086 s5b792950 s763d9f23 s86c4f2b0 s9de9af33 s9e5220df saf6a1b4e sc749835f sc94eed0b scdc84dff sd297ad94 sf60ab05a
 cy/pobl/blodeuwedd	p50a74268 s09406c19 s22003a83 s24669eb7 s25bd7520 s2a4df60f s3a897655 s3b1b4aaa s43e00804 s62359752 s73776acd s881c733a s91d72eaf sa3cdc707 sd52563fb sd581cab5 sff724e51
 cy/pobl/boda-and-bodfan	s3ebf36b4 s9d7cc6c4 s9e52a952 sb6637d08 sd73b4060
@@ -2054,6 +2055,7 @@ cy/pobl/carannog	p25362eb4 s25fe0506 s4d0c16f5 s8fb5dd61 sa69d171e sd56c9cb4
 cy/pobl/caratacus	p797b79aa pa3e70b80 s09bf8437 s11e7681d s196c12be s29200c76 s58c37f1c s68e1ed9f s69590f3f s78d72771 s8852d243 s8b6e60db sc07ebb3d sc60bf83d se43c1abb sf9a4bf76
 cy/pobl/carbery-pryse	p88eaa3df s0eb0af5c s1082b5c9 s6210728f s64a74f7a s8202ff50 s83c2792d s8c0fa0df s9163d2cc s9c18ef42 sb4211a83 sbaa1de5a seebb167e sfc0623b5
 cy/pobl/carnhuanawc	p8ff8b730 s67779235 s67ecc4b6 s6d607a4b s71733204 s966c17ff s98dbdca0 s9e530ea9 sdeab674c se8d21dba sf5591e12 sffd9f807
+cy/pobl/carwyn-james	p3a9c15c8 p6f859eb9 p9d9d2f37 s085098bd s36fa3679 s3c2c8ea2 s49b41fc2 s780c4ab0 s7f149597 s88a80e52 sbca82a55 sfdacc7f1
 cy/pobl/carwyn-jones	p0c7d80ee p0f99a6f0 pc88c6226 pe62d4118 s19062a95 s1915f41b s21d2683b s244a06cf s27099321 s2c39bc07 s3442463c s4865ed93 s56442d91 s5dda5df2 s6a7feb95 s73ff91fc s7534373b s772d3277 s807b0309 s82250020 s8291e932 s85267aa4 s914dfc7b s9e7af12a saa97bd74 sad20a6ab saefd064c sb3602a86 sb4d86e3e sc7961e42 sd0d3b80b sd59bfc87 se9376371 sea0611c6 sf30aed40 sf92c533d
 cy/pobl/caswallon	p0475a34d pbf218429 s139a8b3f s1bb9cf14 s217be7a5 s22bc4b26 s33a0d041 s5ff25a40 s7552f755 s8852d243 s8a426dd3 s95e5927d s983e41da sab783eec sb0fa095e sb5e5c14b sc801e048 sdd206f7c se260507a se2c40d6f sf9705f15
 cy/pobl/cathan	s03a74a90 s60dcea97 s6cf87079 s7981ce60 sa492a838 sbe51ed45 sc9493dab sfdb96855
@@ -5034,6 +5036,7 @@ en/people/billy-hughes	p1acbd02e s092a15c6 s0eb922be s465999a9 s531fef90 s553d34
 en/people/billy-meredith	p2623a549 p5fc7d30a p886d43ef pd17d9d4c s1be59c0f s36ff7193 s59fcfb54 s68f580be s789811b3 sa65243d2 sc1dcadae sd9d57feb se4a41302
 en/people/blanche-parry	pe6b6b21a s076c7a86 s3874d627 s65dd1d57 s6d509d45 s6d7aa7d3 s9fb437b5 sa9b4b8f8
 en/people/bleddyn-ap-cynfyn	p626a01dd s0348af0e s18ace9d4 s1bc31bb1 s1e33a3bc s2fb0b830 s325eb69c s368d989b s40584758 s57160fc6 s7c0e5cd4 s7dc5fbb9 s8676c766 s8db023e1 sa4fc150e sab20bc66 sb64d5868 sb82bbcba sd065df7d sd41d0aae sdc9738aa se3e4f8cf se40838c1 se80a7437 sf0115c17 sf7bad034
+en/people/bleddyn-williams	p12c9abc7 p4d42b99e p64f0f8b8 p853b36af s1ad7c656 s3bab200f s42a75293 s49261922 s49f715f6 s4c7c6f07 s73ef2513 s8b8bab59 s8f0c09ef s9ef38c0d sb01c35a3 sd1ebf61d se5d8c727 seaae2740 sf0f67b18
 en/people/bleiddian	s35315e42 s4f229086 s5b792950 s763d9f23 s86c4f2b0 s9de9af33 s9e5220df saf6a1b4e sc749835f sc94eed0b scdc84dff sd297ad94 sf60ab05a
 en/people/blodeuwedd	p50a74268 s09406c19 s22003a83 s24669eb7 s25bd7520 s2a4df60f s3a897655 s3b1b4aaa s43e00804 s62359752 s73776acd s881c733a s91d72eaf sa3cdc707 sd52563fb sd581cab5 sff724e51
 en/people/boda-and-bodfan	s3ebf36b4 s9d7cc6c4 s9e52a952 sb6637d08 sd73b4060
@@ -5076,6 +5079,7 @@ en/people/carannog	p25362eb4 s25fe0506 s4d0c16f5 s8fb5dd61 sa69d171e sd56c9cb4
 en/people/caratacus	p797b79aa pa3e70b80 s09bf8437 s11e7681d s196c12be s29200c76 s58c37f1c s68e1ed9f s69590f3f s78d72771 s8852d243 s8b6e60db sc07ebb3d sc60bf83d se43c1abb sf9a4bf76
 en/people/carbery-pryse	p88eaa3df s0eb0af5c s1082b5c9 s6210728f s64a74f7a s8202ff50 s83c2792d s8c0fa0df s9163d2cc s9c18ef42 sb4211a83 sbaa1de5a seebb167e sfc0623b5
 en/people/carnhuanawc	p8ff8b730 s67779235 s67ecc4b6 s6d607a4b s71733204 s966c17ff s98dbdca0 s9e530ea9 sdeab674c se8d21dba sf5591e12 sffd9f807
+en/people/carwyn-james	p3a9c15c8 p6f859eb9 p9d9d2f37 s085098bd s36fa3679 s3c2c8ea2 s49b41fc2 s780c4ab0 s7f149597 s88a80e52 sbca82a55 sfdacc7f1
 en/people/carwyn-jones	p0c7d80ee p0f99a6f0 pc88c6226 pe62d4118 s19062a95 s1915f41b s21d2683b s244a06cf s27099321 s2c39bc07 s3442463c s4865ed93 s56442d91 s5dda5df2 s6a7feb95 s73ff91fc s7534373b s772d3277 s807b0309 s82250020 s8291e932 s85267aa4 s914dfc7b s9e7af12a saa97bd74 sad20a6ab saefd064c sb3602a86 sb4d86e3e sc7961e42 sd0d3b80b sd59bfc87 se9376371 sea0611c6 sf30aed40 sf92c533d
 en/people/caswallon	p0475a34d pbf218429 s139a8b3f s1bb9cf14 s217be7a5 s22bc4b26 s33a0d041 s5ff25a40 s7552f755 s8852d243 s8a426dd3 s95e5927d s983e41da sab783eec sb0fa095e sb5e5c14b sc801e048 sdd206f7c se260507a se2c40d6f sf9705f15
 en/people/cathan	s03a74a90 s60dcea97 s6cf87079 s7981ce60 sa492a838 sbe51ed45 sc9493dab sfdb96855
