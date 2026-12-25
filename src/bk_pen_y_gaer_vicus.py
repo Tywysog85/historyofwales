@@ -197,7 +197,7 @@ STORY = dict(id="pen-y-gaer-roman-fort", era="roman", art="fort", mins=12, figs=
 WIRE = {
     "pen-y-gaer-roman-fort": dict(cy_slug="caer-rufeinig-pen-y-gaer",
         picture="g:anci-y-gaer",
-        related=["caradog", "stones", "great-forest-of-brecknock"],
+        related=["caradog", "beating-the-bounds-tretower-crickhowell", "stones", "great-forest-of-brecknock"],
         subjects=["britons", "buildings"], dwb=[],
         refs=[(_B, "Nigel W. Jones and Richard Hankinson, with Hilary Cool, Wendy Owen, Mark Walters, Janet Webster and Peter Webster",
                "Pen-y-Gaer Roman Vicus: Excavation and Survey 2006–2012", "Brycheiniog 47 (2016), 91–136",
