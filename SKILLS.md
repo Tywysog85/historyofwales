@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Old translations that say "chieftain"; DWB years after a work** (25 Dec 2026): when a quoted old English translation (Iolo MSS, LBS) says "chieftain" for a Welsh lord, print it as "[lord]" in square brackets so the change is marked and `src/chieftain_rule.py` passes. In the DWB a year in brackets after a programme or book, e.g. "Prix Italia for Joey (1974)", dates the work, not the award: take the award year from a source that gives it.
 
 - **Finding weak search titles by pattern, then reading the rest as a list** (25 Dec 2026): pull every built `<title>` into a list, flag templates (": Battle", "· The Old Welsh Texts", ": History and Name"/"hanes a’r enw"), name-plus-year and name-only titles; read the rest as an EN|CY twin table (titles only) for clumsy/vague/mistranslated ones; second-check fixes against h1+lede. New titles go in `TSWR`/`TCSWR` in `src/seo_gsc.py`. Gotcha: EN years before 1000 need "AD" (writers forget it).
 - **Cadw scheduled-monument reports** (25 Dec 2026): `https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=<n>` works from the cloud (ids are internal, not the BR/GM codes; scan a range and filter by place). Taking a picture out after a build changes `page_keep.tsv`: `git checkout` it and rebuild, never commit the older count.
