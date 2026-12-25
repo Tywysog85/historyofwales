@@ -80,6 +80,8 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+
+- **Finding weak search titles by pattern, then reading the rest as a list** (25 Dec 2026): pull every built `<title>` into a list, flag templates (": Battle", "· The Old Welsh Texts", ": History and Name"/"hanes a’r enw"), name-plus-year and name-only titles; read the rest as an EN|CY twin table (titles only) for clumsy/vague/mistranslated ones; second-check fixes against h1+lede. New titles go in `TSWR`/`TCSWR` in `src/seo_gsc.py`. Gotcha: EN years before 1000 need "AD" (writers forget it).
 - **Cadw full reports open again; Monmouthshire is in Lewis's England volume** (25 Dec 2026): Cadw scheduled-monument (`/reports/sam/FullReport?lang=en&id=<RecordNumber>`) and listed-building (`/reports/listedbuilding/FullReport?lang=en&id=<number>`) reports loaded from the cloud again on 25 Dec; Samuel Lewis puts Monmouthshire places in the *Topographical Dictionary of England* on BHO (`/topographical-dict/england/`), not the Wales one. Regnal-year dates: 7 Henry IV began 30 Sept 1405, so check printed years against the regnal year.
 - **Myddfai Welsh § numbers** (25 Dec 2026): in the 1861 print the later book's Welsh and English section numbers match; only `src/library_texts/meddygon-myddfai.json` runs one apart in places, so check the Welsh in the print (djvu text, or the scan pages for the Red Book) before writing "English only".
 - **Bartrum's WCD as one text file** (24 Dec 2026): archive.org serves A Welsh Classical Dictionary as a single ~2.6 MB djvu.txt; download once and `grep '^NAME'` for entries (cite keys can add `#from=` anchors). maryjones.us now shows a bot check and canmore.org.uk is blocked from the cloud.
