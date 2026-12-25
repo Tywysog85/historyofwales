@@ -184,13 +184,16 @@ PICS = {
 }
 
 
+BAD = []   # every phrase that fails, so one build lists them all
+
+
 def _spot(doc, phrase, page):
     """The end of the one paragraph of the page's story that holds the phrase (tags inside the paragraph ignored)."""
     hits = [m.end() for m in re.finditer(r"<p\b[^>]*>(.*?)</p>", doc, re.S)
             if phrase in html.unescape(re.sub(r"<[^>]+>", "", m.group(1)))]
     if len(hits) != 1:
-        raise SystemExit(f"src/page_pics.py: {page}: {len(hits)} paragraphs hold '{phrase}' (one is needed)")
-    return hits[0]
+        BAD.append(f"{page}: {len(hits)} paragraphs hold '{phrase}' (one is needed)")
+    return hits[0] if hits else 0
 
 
 def place(pages, lit_fig):
@@ -202,4 +205,6 @@ def place(pages, lit_fig):
         for at, f in sorted(spots, key=lambda s: -s[0]):
             doc = doc[:at] + lit_fig(f, "lr-fig") + doc[at:]
         pages[page] = doc
+    if BAD:
+        raise SystemExit("src/page_pics.py: " + "; ".join(BAD))
     return pages
