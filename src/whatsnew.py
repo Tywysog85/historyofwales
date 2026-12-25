@@ -11,6 +11,14 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-25", "Fevers, Agues and the Plague: Cures of the Physicians of Myddfai", "Twymyn, Cryd a’r Pla: Meddyginiaethau Meddygon Myddfai",
+     "A new long read in the Welsh Remedies section: the Physicians of Myddfai’s cures for the five fevers of the Red Book, the ague and the pestilence, which their Welsh text calls y fad felen, with the fever charms of later Welsh country life.",
+     "Erthygl newydd yn yr adran Meddyginiaethau Cymreig: meddyginiaethau Meddygon Myddfai at bum twymyn y Llyfr Coch, y cryd a’r haint a eilw eu testun Cymraeg yn fad felen, gyda swynion twymyn cefn gwlad Cymru yn ddiweddarach.",
+     "story-remedies-fevers-agues-and-plague.html"),
+    ("2026-12-25", "Liver, Kidneys, the Stone and Dropsy: Cures from Myddfai", "Afu, Arennau, y Garreg a’r Dyfrglwyf: Meddyginiaethau Myddfai",
+     "A new long read in the Welsh Remedies section: how the Physicians of Myddfai read the urine in a glass by the sun, ranked the liver, kidney and heart together, and treated jaundice, the stone and the dropsy, with the cures of later Welsh country life.",
+     "Erthygl newydd yn yr adran Meddyginiaethau Cymreig: sut y darllenai Meddygon Myddfai y dŵr mewn gwydr wrth yr haul, y gosodent yr afu, yr aren a’r galon ynghyd, ac y trinient y clefyd melyn, y garreg a’r dyfrglwyf, gyda meddyginiaethau cefn gwlad Cymru yn ddiweddarach.",
+     "story-remedies-liver-kidneys-and-stone.html"),
     ("2026-12-24", 'Elidir Mwynfawr: the Page Has Grown', 'Elidir Mwynfawr: Mae’r Dudalen wedi Tyfu',
      'The page on Elidir Mwynfawr has grown: the prince of the North who married Eurgain, daughter of Maelgwn Gwynedd, came to claim Gwynedd and fell at Aber Mewydus, and the fourteen privileges the men of Arfon won.',
      'Mae’r dudalen ar Elidir Mwynfawr wedi tyfu: tywysog o’r Gogledd a briododd Eurgain ferch Maelgwn Gwynedd, a ddaeth i hawlio Gwynedd ac a syrthiodd yn Aber Mewydus, a’r pedair braint ar ddeg a enillodd gwŷr Arfon.', 'person-elidir-mwynfawr.html'),
