@@ -121,3 +121,4 @@ cy/lleoedd/trellyffaint-and-the-cup-marked-stones.html /cy/lleoedd/cantref-cemai
 en/places/trellyffaint-and-the-cup-marked-stones.html /en/places/cantref-cemais-dyfed
 cy/lleoedd/inscribed-stones-of-maenclochog-and-morvil.html /cy/lleoedd/cantref-cemais-dyfed
 en/places/inscribed-stones-of-maenclochog-and-morvil.html /en/places/cantref-cemais-dyfed
+cy/lleoedd/corbalengus-stone-of-penbryn-and-the-silian-stone.html /cy/pobl/caratacus
