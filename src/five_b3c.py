@@ -862,8 +862,7 @@ ADD["town:town-st-asaph"] = dict(
         "marks for the building. But the move was never made, perhaps because no one would leave the place that held the "
         "ashes of Saint Asaph, and in 1284 the building that forms the main part of today’s cathedral was "
         "raised.[[cite:f3c-lewis-stasaph2]] So the church on the Elwy stayed where Cyndeyrn and Asaph had founded it, and "
-        "it stands there still, the heart of one of the smallest cities in Britain, where William Morgan would one day be "
-        "bishop.",
+        "it stands there still.",
     ],
     cy=[
         "## Asaff a’r esgobion cyntaf",
@@ -894,8 +893,7 @@ ADD["town:town-st-asaph"] = dict(
         "sedd i Ruddlan, lle gallai’r castell ei hamddiffyn, a chynigiodd Edward I safle a mil o farciau at yr adeiladu. Ond "
         "ni symudwyd erioed, efallai am na fynnai neb adael y lle a gadwai lwch Sant Asaff, ac yn 1284 codwyd yr adeilad sy’n "
         "brif ran yr eglwys gadeiriol heddiw.[[cite:f3c-lewis-stasaph2]] Felly arhosodd yr eglwys ar Elwy lle sefydlodd "
-        "Cyndeyrn ac Asaff hi, ac yno y saif o hyd, calon un o ddinasoedd lleiaf Prydain, lle byddai William Morgan un dydd "
-        "yn esgob.",
+        "Cyndeyrn ac Asaff hi, ac yno y saif o hyd.",
     ],
 )
 
