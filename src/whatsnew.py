@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-25", "Two reservoirs: Llyn Fawr and the Lliw", "Dwy gronfa: Llyn Fawr a Lliw",
+     "Two new ten-minute pages in English and Cymraeg: Llyn Fawr under Craig y Llyn, made a reservoir for the Rhondda from 1909, whose peat gave up the bronze and iron hoard that names the start of the Iron Age in Britain, and the Lower and Upper Lliw above Felindre, built by Swansea from 1862 to 1894 to bring clean water to Copperopolis.",
+     "Dwy dudalen deg munud newydd yn Saesneg a Chymraeg: Llyn Fawr dan Graig y Llyn, a wnaed yn gronfa i’r Rhondda o 1909, ac y rhoddodd ei fawn y celc efydd a haearn sy’n enwi dechrau Oes yr Haearn ym Mhrydain, a Lliw Isaf a Lliw Uchaf uwchben Felindre, a godwyd gan Abertawe rhwng 1862 a 1894 i ddod â dŵr glân i Gopropolis.",
+     "place-llyn-fawr.html"),
     ("2026-12-24", 'Elidir Mwynfawr: the Page Has Grown', 'Elidir Mwynfawr: Mae’r Dudalen wedi Tyfu',
      'The page on Elidir Mwynfawr has grown: the prince of the North who married Eurgain, daughter of Maelgwn Gwynedd, came to claim Gwynedd and fell at Aber Mewydus, and the fourteen privileges the men of Arfon won.',
      'Mae’r dudalen ar Elidir Mwynfawr wedi tyfu: tywysog o’r Gogledd a briododd Eurgain ferch Maelgwn Gwynedd, a ddaeth i hawlio Gwynedd ac a syrthiodd yn Aber Mewydus, a’r pedair braint ar ddeg a enillodd gwŷr Arfon.', 'person-elidir-mwynfawr.html'),
@@ -5440,6 +5444,7 @@ if WAITING:
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "2026-12-25|place-llyn-fawr.html": ['places/llyn-fawr', 'places/lliw-reservoirs'],
     "2026-12-24|text-red-delw.html": ['texts/red-nef', 'texts/red-tri-dyn', 'texts/red-awstin', 'texts/red-gildas', 'texts/red-diarhebion', 'texts/red-hwsmonaeth', 'texts/red-gramadeg', 'texts/red-llychlyn', 'texts/red-cronicl', 'texts/red-delw'],
     "2026-12-24|text-marwnad-uthr-pendragon.html": ['texts/hywel-foel-twr', 'texts/gyc-moli-duw', 'texts/gwaith-gwenystrad', 'texts/dadolwch-urien', 'texts/cadair-ceridwen', 'texts/taliesin-ac-ugnach', 'texts/marwnad-uthr-pendragon', 'texts/enwau-meibion-llywarch', 'texts/trawsganu-cynan-garwyn', 'texts/lluest-cadwallon'],
     "2026-12-24|text-pais-dinogad.html": ['texts/marwnad-dylan', 'texts/mic-dinbych', 'texts/gwarchan-adebon', 'texts/armes-prydein-fechan', 'texts/pais-dinogad', 'texts/ymarwar-lludd-bychan', 'texts/marwnad-owain', 'texts/eg-gorffowys', 'texts/llywarch-a-maen', 'texts/y-bedwenni', 'texts/seithennin', 'texts/urien-yrechwydd'],
