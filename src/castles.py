@@ -247,9 +247,9 @@ add("Q24660542", "welsh", "The lords of Afan", "Arglwyddi Afan", "12th–13th ce
     "The stone court of the heirs of Iestyn ap Gwrgant above Cwm Baglan.", "Llys carreg etifeddion Iestyn ap Gwrgant uwchben Cwm Baglan.",
     ["place-plas-baglan.html", "story-lords-of-afan.html"])
 add("Q24183410", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "",
-    "A castle mound beside St Illtyd’s church, Llanhilleth, high above the Ebbw Fach.", "Tomen castell wrth eglwys Sant Illtud, Llanhiledd, yn uchel uwchben Ebwy Fach.",
+    "A castle mound beside St Illtyd’s church, Llanhilleth, high above the Ebbw.", "Tomen castell wrth eglwys Sant Illtud, Llanhiledd, yn uchel uwchben afon Ebwy.",
     ["place-st-illtyds-motte.html"])
-add("Q7808013", "other", "The Mortimers", "Y Mortimeriaid", "late 13th century",
+add("Q7808013", "norman", "The Mortimers", "Y Mortimeriaid", "late 13th century",
     "A stone castle set inside an Iron Age hillfort above the Ithon in Maelienydd.", "Castell carreg o fewn bryngaer o Oes yr Haearn uwchben Ieithon ym Maelienydd.",
     ["place-tinboeth-castle.html"])
 add("Q21999745", "other", "The Malefant family", "Teulu Malefant", "late 13th century",
@@ -504,7 +504,6 @@ add("Q4667054", "norman", "Walter Hakelutel", "Walter Hakelutel", "1280s",
     "Welsh tradition holds that Llywelyn ap Gruffudd sheltered in a cave near Aberedw on the eve of his death in December 1282.",
     "Yn ôl traddodiad Cymru cysgododd Llywelyn ap Gruffudd mewn ogof ger Aberedw y noson cyn ei farw yn Rhagfyr 1282.",
     ["place-aberedw-castle.html", "person-llywelyn-ap-gruffudd.html", "place-cilmeri.html"])
-add("Q7808013", "norman", "The Mortimers", "Teulu Mortimer", "13th century", "", "")
 add("Q6912480", "norman", "Gilbert de Clare", "Gilbert de Clare", "1288",
     "Built high on a hillfort above Merthyr, on land claimed by two lords.", "Fe’i codwyd yn uchel ar fryngaer uwchben Merthyr, ar dir a hawliwyd gan ddau arglwydd.",
     ["place-morlais-castle.html"])
