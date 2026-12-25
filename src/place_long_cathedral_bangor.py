@@ -141,6 +141,7 @@ LONG["bangor"] = dict(
         "cathedral of Bangor. It had a dangerous life. It was lost in the troubles of the early fifteenth century and given "
         "back to the church in 1485, carried away again in the Civil War, and recovered once more by Bishop Humphreys.[[cite:f27c-lewis-bangor]] "
         "It is the greatest treasure of the cathedral.",
+        "-> person-anian-bishop-of-bangor.html | Anian, bishop of Bangor 1267–1305",
         "## Owain Glyndŵr and Dean Dafydd Daron",
         "In the rising of Owain Glyndŵr, Bangor stood at the very heart of the cause. The plans of the rising, Lewis wrote, are "
         "said to have been made chiefly in the house of Dafydd Daron, dean of Bangor, and Owain set his own bishop, Llywelyn "
@@ -271,6 +272,7 @@ LONG["bangor"] = dict(
         "gadeiriol Bangor. Cafodd fywyd peryglus. Fe’i collwyd yn helyntion dechrau’r bymthegfed ganrif a’i roi’n ôl i’r eglwys "
         "yn 1485, ei gludo ymaith eto yn y Rhyfel Cartref, a’i adfer unwaith eto gan yr Esgob Humphreys.[[cite:f27c-lewis-bangor]] "
         "Dyma drysor mwyaf yr eglwys gadeiriol.",
+        "-> person-anian-bishop-of-bangor.html | Anian, esgob Bangor 1267–1305",
         "## Owain Glyndŵr a’r Deon Dafydd Daron",
         "Yng ngwrthryfel Owain Glyndŵr safai Bangor yng nghalon yr achos. Dywedir, ysgrifennodd Lewis, i gynlluniau’r gwrthryfel "
         "gael eu gwneud yn bennaf yn nhŷ Dafydd Daron, deon Bangor, a gosododd Owain ei esgob ei hun, Llywelyn Byford, yn yr "

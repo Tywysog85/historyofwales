@@ -1,0 +1,34 @@
+# -*- coding: utf-8 -*-
+"""In Brief summaries, batch dd15a (25 December 2026): three Poets of the Princes and a bishop of Bangor from the
+Dictionary of Welsh Biography research of day 15, Elidir Sais, Llygad Gŵr, Bleddyn Fardd and Anian, bishop of Bangor
+(pages in src/person_long_medieval_d.py, entries in src/people2zm.py). Every fact is from those pages and their sources."""
+
+BRIEF = {
+    "person-elidir-sais.html": dict(
+        en="Elidir Sais (flourished 1195–1246) was one of the Poets of the Princes, a son of the court poet Gwalchmai ap Meilyr of Anglesey. His byname Sais means Englishman, but the poet Gwilym Ddu says he sprang from the wise men of Anglesey. He mourned Rhodri ab Owain Gwynedd in 1195, stood by Rhodri’s brother Dafydd, sang a poem of reconciliation to Llywelyn the Great and wept at the grave of Ednyfed Fychan in 1246. Most of his poems are songs to God, one of them grieving for Jerusalem taken by Saladin, and he called himself a poet to God for as long as he lived.",
+        cy="Roedd Elidir Sais (yn ei flodau 1195–1246) yn un o Feirdd y Tywysogion, yn fab i’r bardd llys Gwalchmai ap Meilyr o Fôn. Ystyr ei lysenw yw gŵr o Loegr, ond dywed y bardd Gwilym Ddu ei fod yn ŵr o ddoethion Môn. Galarodd am Rodri ab Owain Gwynedd yn 1195, safodd gyda Dafydd, brawd Rhodri, canodd ddadolwch i Lywelyn Fawr ac wylodd wrth fedd Ednyfed Fychan yn 1246. Caneuon i Dduw yw’r rhan fwyaf o’i gerddi, un ohonynt yn galaru am Gaersalem a gipiwyd gan Saladin, a galwai ei hun yn fardd i Dduw tra byddai byw.",
+        about=dict(jobTitle="Court poet", alternateName=["Elidir fab Gwalchmai", "Elidir ap Gwalchmai"], homeLocation=["Anglesey", "Gwynedd"],
+                   events=[("Sings his elegy for Rhodri ab Owain Gwynedd", "1195", "Gwynedd"),
+                           ("Sings his englynion for Ednyfed Fychan", "1246", "Gwynedd")])),
+    "person-llygad-gwr.html": dict(
+        en="Llygad Gŵr (flourished about 1268) was one of the Poets of the Princes, linked by the poet Gwilym Ddu with Hendwr in Llandrillo, Edeirnion. He sang to the lords of Powys Fadog, Gruffudd ap Madog, his brother Hywel and his son Llywelyn, who kept the border and stood by Llywelyn ap Gruffudd. His five awdlau to Llywelyn ap Gruffudd, Prince of Wales, see Wales as one from Pulford to Kidwelly, give the prince the three crowns of Aberffraw, Dinefwr and Mathrafal, liken him to Arthur and call him ‘the true king of Wales’. The Dictionary of Welsh Biography calls them the most nationalist Welsh poetry before Glyndŵr.",
+        cy="Roedd Llygad Gŵr (yn ei flodau tua 1268) yn un o Feirdd y Tywysogion, a gysylltir gan y bardd Gwilym Ddu â Hendwr yn Llandrillo, Edeirnion. Canodd i arglwyddi Powys Fadog, Gruffudd ap Madog, ei frawd Hywel a’i fab Llywelyn, a gadwai’r ffin ac a safai gyda Llywelyn ap Gruffudd. Mae ei bum awdl i Lywelyn ap Gruffudd, Tywysog Cymru, yn gweld Cymru’n un o Hwlffordd i Gydweli, yn rhoi i’r tywysog dair taleith Aberffraw, Dinefwr a Mathrafal, yn ei gymharu ag Arthur ac yn ei alw’n ‘wir Frenin Cymru’. Mae’r Bywgraffiadur yn eu galw’n ganu mwyaf cenedlaethol y Gymraeg cyn Glyndŵr.",
+        about=dict(jobTitle="Court poet", alternateName=["Llygad Gwr"], homeLocation=["Hendwr", "Llandrillo", "Edeirnion"],
+                   events=[("Flourishes as a poet of Powys Fadog and of Llywelyn ap Gruffudd", "1268", "Edeirnion")])),
+    "person-bleddyn-fardd.html": dict(
+        en="Bleddyn Fardd (flourished 1268–1283) was one of the last of the Poets of the Princes. He sang chiefly to the sons of Gruffudd ap Llywelyn and the lords of Gwynedd, with one ode to Rhys ap Maredudd of Dryslwyn. His earliest dated poem is his elegy for Goronwy ab Ednyfed in 1268, and he mourned the poet Dafydd Benfras. After Llywelyn ap Gruffudd was betrayed and killed near Builth in December 1282 he sang the elegy that calls the prince ‘a man who was killed for us’, and in 1283 he mourned Dafydd and the three sons of Gruffudd together. Thirteen of his odes are kept in the Hendregadredd Manuscript.",
+        cy="Roedd Bleddyn Fardd (yn ei flodau 1268–1283) yn un o’r olaf o Feirdd y Tywysogion. Canai yn arbennig i feibion Gruffudd ap Llywelyn ac i uchelwyr Gwynedd, gydag un awdl i Rys ap Maredudd o’r Dryslwyn. Ei gerdd gynharaf a ddyddiwyd yw ei farwnad i Oronwy ab Ednyfed yn 1268, a galarodd am y bardd Dafydd Benfras. Wedi i Lywelyn ap Gruffudd gael ei fradychu a’i ladd ger Buallt ym mis Rhagfyr 1282 canodd y farwnad sy’n galw’r tywysog yn ‘Gwr a las drosom’, ac yn 1283 galarodd am Ddafydd a thri mab Gruffudd ynghyd. Cedwir 13 o’i awdlau yn Llawysgrif Hendregadredd.",
+        about=dict(jobTitle="Court poet", alternateName=["Bleddyn Vardd", "Bleddyn the poet"], homeLocation=["Gwynedd"],
+                   events=[("Sings his elegy for Goronwy ab Ednyfed", "1268", "Gwynedd"),
+                           ("Sings his elegy for Llywelyn ap Gruffudd", "1282", "Gwynedd"),
+                           ("Mourns the three sons of Gruffudd after Dafydd’s death", "1283", "Gwynedd")])),
+    "person-anian-bishop-of-bangor.html": dict(
+        en="Anian, bishop of Bangor, was archdeacon of Anglesey when he was chosen bishop in 1267 and consecrated at Canterbury. He was confessor to Llywelyn ap Gruffudd, Prince of Wales, his arbiter with the earl of Gloucester in 1268, and a peacemaker between the prince and his brothers Dafydd and Rhodri. In the wars of 1277 and 1282 he went to the king’s side, and after 1283 he brought his church through the new order. He held a synod in 1291, recorded in his Pontifical, still a treasure of the see, began rebuilding the cathedral, swore fealty to Edward of Caernarfon in 1301 and is last heard of in May 1305.",
+        cy="Roedd Anian, esgob Bangor, yn archddiacon Môn pan ddewiswyd ef yn esgob yn 1267 a’i gysegru yng Nghaergaint. Bu’n gyffeswr i Lywelyn ap Gruffudd, Tywysog Cymru, yn gymrodeddwr iddo gydag iarll Gloucester yn 1268, ac yn gymodwr rhwng y tywysog a’i frodyr Dafydd a Rhodri. Yn rhyfeloedd 1277 a 1282 aeth at y brenin, ac wedi 1283 dygodd ei eglwys drwy’r drefn newydd. Cynhaliodd synod yn 1291, a gofnodwyd yn ei Pontifical, sy’n drysor yr esgobaeth o hyd, dechreuodd ailgodi’r eglwys gadeiriol, talodd wrogaeth i Edward o Gaernarfon yn 1301, ac ni chlywir sôn amdano wedi mis Mai 1305.",
+        about=dict(jobTitle="Bishop of Bangor", alternateName=["Anian of Bangor", "Master Anian"], homeLocation=["Bangor", "Anglesey"],
+                   events=[("Chosen bishop of Bangor and consecrated at Canterbury", "1267", "Bangor"),
+                           ("Arbiter for Llywelyn ap Gruffudd in Cantref Selyf", "1268-09-27", "Cantref Selyf"),
+                           ("Holds a synod at Llanfair Garthbrannan", "1291-07", "Bangor"),
+                           ("Swears fealty at Conwy to the new Prince of Wales", "1301-04-28", "Conwy"),
+                           ("Last heard of", "1305-05", "Bangor")])),
+}
