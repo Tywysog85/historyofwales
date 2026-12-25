@@ -38,8 +38,8 @@ Before writing, measure the live page (src/short_reads.words): some were grown t
 - [ ] Grace Dieu (new; no picture on the site yet: fetch one first, then write)
 - [x] Caldey, Ynys Bŷr (new; old priory and the monks' abbey of today) — 21 Dec, place-caldey-island
 - [x] Llanllugan and Llanllyr, the nunneries (new, one page) — 21 Dec, place-llanllugan-llanllyr
-- [ ] Beddgelert (new)
-- [ ] Ynys Seiriol, Puffin Island (new, or with Penmon)
+- [x] Beddgelert (new) — 25 Dec, place-beddgelert-priory
+- [x] Ynys Seiriol, Puffin Island (new, own page) — 25 Dec, place-ynys-seiriol
 
 ## Priories: 3 on the site, about 15 to add
 - [ ] Ewenny (places/ewenny-priory, 1,369)

@@ -1262,6 +1262,7 @@ cy/lleoedd/beaumaris	p13122368 p3dde6d9d pb725ce84 s09d9da08 s14d4d383 s1592f888
 cy/lleoedd/bedd-morris-and-the-stones-of-cwm-gwaun	p711912c3 pd5bb993c s1596f964 s1ade2802 s3428bc5e s485771a5 s52a6ed7b s6e06927f s7ef1c774 s7faf98c3 s86e9b4f5 s8e4b0407 s919b9450 sa3e5fff5 sa40c7ede sb67b10f5 sc311bd8d scc722aed sd2001f9b sfdc9b3a9
 cy/lleoedd/bedd-yr-afanc-and-mountain-tombs	p5fc21dc6 s011add9b s0e4ad1ec s432f4933 s4724e59c s530c1ec3 s822eafca s8aa8ff98 s8ec401b1 s98afab9f saeb4ebd1 sb80136a3 sd9118679
 cy/lleoedd/beddau-folau-clyro-and-the-cists-of-rhayader	p004f00df pebb6baf1 s48359f97 s8037f6c0 s80eb22a7 s82f71e0e s98a3b574 s9e115757 sb55c8990 sbdb021a3 sc40f2a45 sc9b65bc0 sca8a6563 sd69c3453 sedb113ff see0bc37f
+cy/lleoedd/beddgelert-priory	s01beb091 s0a933240 s0b758d03 s28244e64 s4151115a s44b3ea0f s4c224af7 s6db833d6 s74ea799b s80971b97 s950f0d61 s96d45ba4 sa4d9f4e5 sa6d691a0 sad112052 sc5b42f69
 cy/lleoedd/benton-castle	p62f94ef5 s1e1ae359 s21cc8fb1 s3678c087 s8a80c536 sed515728
 cy/lleoedd/bersham-ironworks	pbb8bf1ff s1d464a29 s2b1b4fa9 s39819159 s4fa4822f s6215b6c7 s78f13296 s7ce3450b s9d25bda8 s9f73f588 sa997ce98 sbd513064 sc4759b8b sf264415d
 cy/lleoedd/bethlehem	pe84b166b s01b43afa s0e0f325f s0e571322 s2c115290 s5b5809a4 s75b48ef3 s8f33a3a2 s97cd5673 sa6274c73 sd11d8d32 sd293449d sdbab4512 sf86020c3
@@ -1862,6 +1863,9 @@ cy/lleoedd/wrexham-university	s0ab785de s35bff5e3 s6be8a616 s74f6dcf1 s754de1ae 
 cy/lleoedd/y-bwlwarcau	s070934c4 s25c10d5a s3bcabb41 s46b14ee3 s4de09414 s6aeb6403 s7dd95975 sbbbfa193 sc1ddd2c6 sd7727743
 cy/lleoedd/ybala	p0486a52b p1e3d6b93 p4058800d p621b8c97 s04aa0dbc s09a181d7 s0bd85382 s0e3cc1d8 s116ffaf6 s2a948e40 s34a581ca s38e3b476 s5a25d8f8 s6def0007 s6e663253 s70cb75d9 s7309ded0 s76a89315 s7b3861ce s83052723 s8b8aae7e s9d13ec82 sa0eafda5 sb3698aa5 sb38a39e8 sc196a187 sc24759d4 sd0ae9edc sdd30e6e3 sfba50226 sffbc0ba5
 cy/lleoedd/ybere	pd32d45ca s2096cb05 s2c7b1089 s4e6a780a s5ea15527 s63bcfb7b s6aa99c38 s6bf59c86 s6e663253 s71a00de2 s7309ded0 s73ebee69 s753fc6b9 s86e8991b sbdb6e322 sd0918170 sd0ae9edc sd3f82a8b sdd84eb12 se13d74bc sef85fa91 sf2de0576 sf8c74f14 sfc6f9195 sfe6c7732
+cy/lleoedd/ygaer	s0de55a11 s2363df8f s4112a9c9 s95eacce1 s9809a1ba sa01e84fa sbe9b7080 sc2afe64b sc2f58a78 sdbb195e3
+cy/lleoedd/ynys-seiriol	s069ea407 s0c5582e5 s1072b151 s13799941 s4445aa9e s8474b693 s8bd298b8 s9a10dfe6 sa36da0b7 sab022394 sabfeb6ae sc37ea52b sdac85948 se4c587a2 se993bb58 seff05b56 sfac4a118
+cy/lleoedd/yrysgwrn	p30937827 s0c252e51 s403d064c s41fa893c s46ee7db4 s5541cc8a s56795a4a s5ce9dd5a s743e9e27 s861d4b74 s8a9de78c saa2aca4b sd2ac50a5 sd784e50a sf0bf1f2e sf3b06753
 cy/lleoedd/ygaer	p78e3a046 p797b79aa p7a5e124a s03c8115e s0b120015 s0de55a11 s1c607ee5 s2363df8f s28e9b986 s316c883f s4112a9c9 s4498705f s668ad4dc s95eacce1 s9809a1ba sa01e84fa sa08f1410 sb8ca4ddc sbe9b7080 sbfc24e95 sc064a223 sc2afe64b sc2f58a78 sc9c6c13b sd793e6ff sdbb195e3 sdea17426 sf77b9f19
 cy/lleoedd/yrysgwrn	p304f29d8 p30937827 pc152b8cf s03dd716f s0c252e51 s1b4e763d s2c17fc3b s403d064c s41b11083 s41fa893c s46ee7db4 s5541cc8a s56795a4a s5ce9dd5a s62839ade s698b791d s6eee3886 s743e9e27 s861d4b74 s8a9de78c s8e4fb2e4 s91e36092 saa2aca4b sad82f26e sb8a1f94b sbba4e760 sc05461b9 sc2c6f8d9 sd2ac50a5 sd784e50a sd9ce0982 sf0bf1f2e sf3b06753 sfed7e6f2
 cy/lleoedd/ystrad-meurig	s09943b37 s5ab20d58 s66c211c4 s83a7be5b sc41fd473 scbc79eab sd65053cd seed5a7bf
@@ -5978,6 +5982,7 @@ en/places/beaumaris	p13122368 p3dde6d9d pb725ce84 s09d9da08 s14d4d383 s1592f888 
 en/places/bedd-morris-and-the-stones-of-cwm-gwaun	p711912c3 pd5bb993c s1596f964 s1ade2802 s3428bc5e s485771a5 s52a6ed7b s6e06927f s7ef1c774 s7faf98c3 s86e9b4f5 s8e4b0407 s919b9450 sa3e5fff5 sa40c7ede sb67b10f5 sc311bd8d scc722aed sd2001f9b sfdc9b3a9
 en/places/bedd-yr-afanc-and-mountain-tombs	p5fc21dc6 s011add9b s0e4ad1ec s432f4933 s4724e59c s530c1ec3 s822eafca s8aa8ff98 s8ec401b1 s98afab9f saeb4ebd1 sb80136a3 sd9118679
 en/places/beddau-folau-clyro-and-the-cists-of-rhayader	p004f00df pebb6baf1 s48359f97 s8037f6c0 s80eb22a7 s82f71e0e s98a3b574 s9e115757 sb55c8990 sbdb021a3 sc40f2a45 sc9b65bc0 sca8a6563 sd69c3453 sedb113ff see0bc37f
+en/places/beddgelert-priory	s01beb091 s0a933240 s0b758d03 s28244e64 s4151115a s44b3ea0f s4c224af7 s6db833d6 s74ea799b s80971b97 s950f0d61 s96d45ba4 sa4d9f4e5 sa6d691a0 sad112052 sc5b42f69
 en/places/benton-castle	p62f94ef5 s1e1ae359 s21cc8fb1 s3678c087 s8a80c536 sed515728
 en/places/bersham-ironworks	pbb8bf1ff s1d464a29 s2b1b4fa9 s39819159 s4fa4822f s6215b6c7 s78f13296 s7ce3450b s9d25bda8 s9f73f588 sa997ce98 sbd513064 sc4759b8b sf264415d
 en/places/bethlehem	pe84b166b s01b43afa s0e0f325f s0e571322 s2c115290 s5b5809a4 s75b48ef3 s8f33a3a2 s97cd5673 sa6274c73 sd11d8d32 sd293449d sdbab4512 sf86020c3
@@ -6578,6 +6583,9 @@ en/places/wrexham-university	s0ab785de s35bff5e3 s6be8a616 s74f6dcf1 s754de1ae s
 en/places/y-bwlwarcau	s070934c4 s25c10d5a s3bcabb41 s46b14ee3 s4de09414 s6aeb6403 s7dd95975 sbbbfa193 sc1ddd2c6 sd7727743
 en/places/ybala	p0486a52b p1e3d6b93 p4058800d p621b8c97 s04aa0dbc s09a181d7 s0bd85382 s0e3cc1d8 s116ffaf6 s2a948e40 s34a581ca s38e3b476 s5a25d8f8 s6def0007 s6e663253 s70cb75d9 s7309ded0 s76a89315 s7b3861ce s83052723 s8b8aae7e s9d13ec82 sa0eafda5 sb3698aa5 sb38a39e8 sc196a187 sc24759d4 sd0ae9edc sdd30e6e3 sfba50226 sffbc0ba5
 en/places/ybere	pd32d45ca s2096cb05 s2c7b1089 s4e6a780a s5ea15527 s63bcfb7b s6aa99c38 s6bf59c86 s6e663253 s71a00de2 s7309ded0 s73ebee69 s753fc6b9 s86e8991b sbdb6e322 sd0918170 sd0ae9edc sd3f82a8b sdd84eb12 se13d74bc sef85fa91 sf2de0576 sf8c74f14 sfc6f9195 sfe6c7732
+en/places/ygaer	s0de55a11 s2363df8f s4112a9c9 s95eacce1 s9809a1ba sa01e84fa sbe9b7080 sc2afe64b sc2f58a78 sdbb195e3
+en/places/ynys-seiriol	s069ea407 s0c5582e5 s1072b151 s13799941 s4445aa9e s8474b693 s8bd298b8 s9a10dfe6 sa36da0b7 sab022394 sabfeb6ae sc37ea52b sdac85948 se4c587a2 se993bb58 seff05b56 sfac4a118
+en/places/yrysgwrn	p30937827 s0c252e51 s403d064c s41fa893c s46ee7db4 s5541cc8a s56795a4a s5ce9dd5a s743e9e27 s861d4b74 s8a9de78c saa2aca4b sd2ac50a5 sd784e50a sf0bf1f2e sf3b06753
 en/places/ygaer	p78e3a046 p797b79aa p7a5e124a s03c8115e s0b120015 s0de55a11 s1c607ee5 s2363df8f s28e9b986 s316c883f s4112a9c9 s4498705f s668ad4dc s95eacce1 s9809a1ba sa01e84fa sa08f1410 sb8ca4ddc sbe9b7080 sbfc24e95 sc064a223 sc2afe64b sc2f58a78 sc9c6c13b sd793e6ff sdbb195e3 sdea17426 sf77b9f19
 en/places/yrysgwrn	p304f29d8 p30937827 pc152b8cf s03dd716f s0c252e51 s1b4e763d s2c17fc3b s403d064c s41b11083 s41fa893c s46ee7db4 s5541cc8a s56795a4a s5ce9dd5a s62839ade s698b791d s6eee3886 s743e9e27 s861d4b74 s8a9de78c s8e4fb2e4 s91e36092 saa2aca4b sad82f26e sb8a1f94b sbba4e760 sc05461b9 sc2c6f8d9 sd2ac50a5 sd784e50a sd9ce0982 sf0bf1f2e sf3b06753 sfed7e6f2
 en/places/ystrad-meurig	s09943b37 s5ab20d58 s66c211c4 s83a7be5b sc41fd473 scbc79eab sd65053cd seed5a7bf
