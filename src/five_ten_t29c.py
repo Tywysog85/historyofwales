@@ -717,7 +717,7 @@ ADD["person:john-jones-seryddwr"] = dict(
         "farm boy laying two Testaments side by side.",
         "He was honest with Smiles about how hard it had been. The love of music, he said, was ‘choked within me by too "
         "much work with the cattle, and by other farm labor. In a word, I had but little fair weather in my search for "
-        "knowledge.’ And he owned, with a smile I can still hear, that one thing often enticed him from another, ‘some "
+        "knowledge.’ And he owned, with a smile, that one thing often enticed him from another, ‘some "
         "fair Eve often standing with an apple in hand, tempting me to taste of that.’ So the years on the farms went by "
         "until illness sent him to Bangor at about thirty, where he lodged at Fwn Deg and found his place on the quay. The "
         "studies of his boyhood had only been waiting.[[cite:t29c-smiles]]",
@@ -780,7 +780,7 @@ ADD["person:john-jones-seryddwr"] = dict(
         "oedd Owen Owen, cefnder i’w fam, a gadwai ysgol mewn capel ym mhentref Dwyran, ac y dywedid amdano na chafodd "
         "erioed fwy na chwarter blwyddyn o ysgol ei hun. Aeth John ato yn saith oed ac aros am ryw "
         "flwyddyn.[[cite:t29c-smiles]]",
-        "Wedyn aeth am ychydig i ysgol hen bregethwr yng nghapel Brynsiencyn, lle dysgodd ychydig, er iddo gofio’r athro "
+        "Wedyn aeth am ychydig i ysgol hen bregethwr yng nghapel Brynsiencyn, lle na ddysgodd fawr ddim, er iddo gofio’r athro "
         "yn dweud unwaith wrth y plant eraill fod John yn mynd drwy ei wers fach fel coets. Pan oedd tua deuddeg oed bu farw "
         "ei dad, a chydag ef, meddai, aeth bron y cyfan o’r ychydig a ddysgasai; aeth i weithio i’r "
         "ffermwyr.[[cite:t29c-smiles]]",
@@ -791,8 +791,8 @@ ADD["person:john-jones-seryddwr"] = dict(
         "Groeg a’r Beibl Hebraeg ar fwrdd ei frecwast, a’r chwe geiriadur ar hugain, gyda bachgen fferm yn gosod dau "
         "Destament ochr yn ochr.",
         "Roedd yn onest â Smiles am mor anodd y bu. Tagwyd ei gariad at gerddoriaeth, meddai, gan ormod o waith gyda’r "
-        "gwartheg a llafur fferm arall; ychydig o dywydd teg a gafodd wrth chwilio am wybodaeth. A chyfaddefodd, gyda "
-        "gwên y gallaf ei chlywed o hyd, fod un peth yn aml yn ei ddenu oddi wrth y llall, rhyw Efa deg yn sefyll ag afal "
+        "gwartheg a llafur fferm arall; ychydig o dywydd teg a gafodd wrth chwilio am wybodaeth. A chyfaddefodd, dan wenu, "
+        "fod un peth yn aml yn ei ddenu oddi wrth y llall, rhyw Efa deg yn sefyll ag afal "
         "yn ei llaw yn ei demtio i’w brofi. Felly aeth y blynyddoedd ar y ffermydd heibio nes i salwch ei yrru i Fangor tua "
         "deg ar hugain oed, lle lletyai yn Fwn Deg a chael ei le ar y cei. Dim ond aros yr oedd astudiaethau ei "
         "blentyndod.[[cite:t29c-smiles]]",

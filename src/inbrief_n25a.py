@@ -1,0 +1,26 @@
+# -*- coding: utf-8 -*-
+"""In Brief boxes for the pages grown to ten minutes in batch n25a (25 December 2026): the books of the law, the Black
+Book of Basingwerk, Gweledigaetheu y Bardd Cwsc and Melangell (src/woven_n25a.py)."""
+
+BRIEF = {
+    "book-laws.html": dict(
+        en="The laws of Wales were the laws of Hywel Dda, king of almost all Wales, set down at Tŷ Gwyn ar Daf about AD 945. About forty medieval lawbooks survive in three families: Cyfnerth for the south-east, Blegywryd for Dyfed and Iorwerth for Gwynedd. The oldest in Welsh is the Black Book of Chirk, of about 1250; Peniarth 28, in Latin, is painted with the officers of the king’s court. Aneurin Owen printed the laws in 1841, and they lasted in Wales until the middle of the 1500s.",
+        cy="Cyfraith Cymru oedd cyfraith Hywel Dda, brenin bron Cymru gyfan, a osodwyd ar glawr yn Nhŷ Gwyn ar Daf tua 945 OC. Mae tua deugain o lyfrau cyfraith canoloesol wedi goroesi, yn Gymraeg ac yn Lladin, mewn tri theulu: Cyfnerth i’r de-ddwyrain, Blegywryd i Ddyfed ac Iorwerth i Wynedd. Yr hynaf yn Gymraeg yw Llyfr Du’r Waun, o tua 1250; mae Peniarth 28, yn Lladin, wedi’i beintio â swyddogion llys y brenin. Argraffodd Aneurin Owen y cyfreithiau yn 1841, a pharhaent yng Nghymru hyd ganol y 1500au.",
+        about=dict(jobTitle=None, events=[("Hywel Dda’s law set down at Tŷ Gwyn ar Daf", "0945", "Whitland"), ("Aneurin Owen prints Ancient Laws and Institutes of Wales", "1841", "London")],
+                   alternateName=["Cyfraith Hywel", "The Laws of Hywel Dda", "Llyfrau’r gyfraith"], homeLocation=None)),
+    "book-basingwerk.html": dict(
+        en="The Black Book of Basingwerk, Llyfr Du Basing, is a fifteenth-century history of the Cymry from the fall of Troy to 1461, in Cymraeg. An older scribe began it, and the poet and herald Gutun Owain of Dudleston wrote pages 89 to 308, carrying the Brut on to his own day. It was kept at the Cistercian abbey of Basingwerk, near Holywell, where Abbot Thomas Pennant welcomed the poets, and it still has its medieval wooden boards. It is now NLW MS 7006D at the National Library of Wales.",
+        cy="Hanes o’r bymthegfed ganrif yw Llyfr Du Basing, hanes y Cymry o gwymp Caerdroea hyd 1461, yn Gymraeg. Copïydd hŷn a’i dechreuodd, ac ysgrifennodd y bardd a’r herodr Gutun Owain o Ddudlust dudalennau 89 hyd 308, gan ddwyn y Brut ymlaen hyd ei oes ei hun. Fe’i cadwyd yn abaty Sistersaidd Dinas Basing, ger Treffynnon, lle croesawai’r Abad Thomas Pennant y beirdd, ac mae ganddo o hyd ei gloriau pren canoloesol. LlGC 7006D yn Llyfrgell Genedlaethol Cymru yw ef heddiw.",
+        about=dict(jobTitle=None, events=[("Basingwerk Abbey founded", "1131", "Basingwerk"), ("The Black Book’s chronicle carried on to 1461", "1461", "Basingwerk")],
+                   alternateName=["Llyfr Du Basing", "NLW MS 7006D", "Black Book of Basingwerk"], homeLocation=None)),
+    "book-bardd-cwsc.html": dict(
+        en="Gweledigaetheu y Bardd Cwsc, the Visions of the Sleeping Bard, was printed in London in 1703 without its author’s name. Ellis Wynne of Y Lasynys, near Harlech, wrote it, taking the idea of Quevedo’s visions and making it wholly Welsh: a poet asleep on a mountain is shown the City of Destruction, the court of Death and the parliament of Hell. Wynne became parson of Llanfair and died in 1734. By 1932 the book had appeared in at least thirty-two editions.",
+        cy="Argraffwyd Gweledigaetheu y Bardd Cwsc yn Llundain yn 1703 heb enw’r awdur arno. Ellis Wynne o’r Lasynys, ger Harlech, a’i hysgrifennodd, gan gymryd syniad gweledigaethau Quevedo a’i wneud yn gwbl Gymreig: dangosir i fardd sy’n cysgu ar fynydd Ddinas Ddihenydd, llys Angau a senedd Uffern. Daeth Wynne yn berson Llanfair a bu farw yn 1734. Erbyn 1932 roedd y llyfr wedi ymddangos mewn o leiaf deuddeg argraffiad ar hugain.",
+        about=dict(jobTitle=None, events=[("Gweledigaetheu y Bardd Cwsc printed", "1703", "London"), ("Ellis Wynne’s name first printed on the title", "1806", "Merthyr Tydfil")],
+                   alternateName=["Gweledigaethau y Bardd Cwsg", "The Visions of the Sleeping Bard", "Y Bardd Cwsg"], homeLocation=None)),
+    "legend-melangell.html": dict(
+        en="Melangell, Monacella in Latin, lived as a hermit at Pennant at the head of the Tanat valley, and her Life tells that in AD 604 Brochwel Ysgithrog, king of Powys, found her sheltering a hunted hare and gave her the valley as a sanctuary for ever. Her shrine of about 1160–1170, broken up after 1561, was rebuilt in the church in 1989–92. Hares there are called ŵyn Melangell, Melangell’s lambs, and her feast is kept on 27 May.",
+        cy="Bu Melangell, Monacella yn Lladin, yn byw fel meudwy ym Mhennant ym mhen dyffryn Tanat, a dywed ei Buchedd i Frochwel Ysgithrog, brenin Powys, ei chael yn 604 OC yn cysgodi ysgyfarnog dan helfa a rhoi’r cwm iddi’n noddfa am byth. Ailgodwyd ei chysegrfa o tua 1160–1170, a ddatgymalwyd wedi 1561, yn yr eglwys yn 1989–92. Gelwir ysgyfarnogod yno yn ŵyn Melangell, a chedwir ei gŵyl ar 27 Mai.",
+        about=dict(jobTitle=None, events=[("Brochwel Ysgithrog gives Melangell the valley", "0604", "Pennant Melangell"), ("Melangell’s shrine rebuilt in the church", "1989", "Pennant Melangell")],
+                   alternateName=["Monacella", "Santes Melangell", "Saint Melangell"], homeLocation=None)),
+}
