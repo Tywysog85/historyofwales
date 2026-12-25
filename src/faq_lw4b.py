@@ -1,0 +1,30 @@
+"""Questions People Ask for the long read The Government of Wales Act 2006 (25 December 2026), from the page's own text."""
+
+FAQ = {
+    "story-government-of-wales-act-2006.html": [
+        ("What was the Government of Wales Act 2006?",
+         "An Act of the UK Parliament, given Royal Assent on 25 July 2006, that rebuilt the way Wales is governed. It separated the Welsh Assembly Government from the National Assembly for Wales, gave the Assembly the power to make laws called Assembly Measures, and held full law-making powers ready for a referendum.",
+         "Beth oedd Deddf Llywodraeth Cymru 2006?",
+         "Deddf gan Senedd y DU, a gafodd Gydsyniad Brenhinol ar 25 Gorffennaf 2006, a ailadeiladodd y ffordd y llywodraethir Cymru. Gwahanodd Lywodraeth Cynulliad Cymru oddi wrth Gynulliad Cenedlaethol Cymru, rhoddodd i’r Cynulliad y pŵer i wneud cyfreithiau o’r enw Mesurau’r Cynulliad, a chadwodd bwerau deddfu llawn yn barod am refferendwm."),
+        ("Why was the 2006 Act needed?",
+         "The 1998 Act made the Assembly one corporate body, with no separation between government and legislature and no power to make primary laws. The Richard Commission, appointed in July 2002 and chaired by Lord Richard of Ammanford, reported in March 2004 that Wales should have a law-making Assembly with a separate executive. The White Paper Better Governance for Wales followed in June 2005.",
+         "Pam yr oedd angen Deddf 2006?",
+         "Gwnaeth Deddf 1998 y Cynulliad yn un corff corfforaethol, heb wahaniad rhwng y llywodraeth a’r ddeddfwrfa a heb bŵer i wneud cyfreithiau sylfaenol. Adroddodd Comisiwn Richard, a benodwyd ym mis Gorffennaf 2002 dan gadeiryddiaeth yr Arglwydd Richard o Rydaman, ym mis Mawrth 2004 y dylai fod gan Gymru Gynulliad deddfwriaethol gyda gweithrediaeth ar wahân. Dilynodd y Papur Gwyn Trefn Lywodraethu Well i Gymru ym mis Mehefin 2005."),
+        ("What were Assembly Measures?",
+         "Laws made by the National Assembly for Wales under Part 3 of the 2006 Act, from 2007 to 2011, on matters added to twenty fields by Legislative Competence Orders or Acts of Parliament. The first was the NHS Redress (Wales) Measure 2008; the Welsh Language (Wales) Measure 2011 gave Cymraeg official status in Wales.",
+         "Beth oedd Mesurau’r Cynulliad?",
+         "Cyfreithiau a wnaed gan Gynulliad Cenedlaethol Cymru dan Ran 3 o Ddeddf 2006, rhwng 2007 a 2011, ar faterion a ychwanegwyd at ugain maes drwy Orchmynion Cymhwysedd Deddfwriaethol neu Ddeddfau Seneddol. Y cyntaf oedd Mesur GIG (Iawn) (Cymru) 2008; rhoddodd Mesur y Gymraeg (Cymru) 2011 statws swyddogol i’r Gymraeg yng Nghymru."),
+        ("Who is the Counsel General?",
+         "The legal adviser to the Welsh Government and its representative in the courts, an office created by section 49 of the 2006 Act. The Counsel General is appointed by the Crown on the First Minister’s recommendation, with the agreement of the Assembly, and need not be a member of it.",
+         "Pwy yw’r Cwnsler Cyffredinol?",
+         "Cynghorydd cyfreithiol Llywodraeth Cymru a’i chynrychiolydd yn y llysoedd, swydd a grëwyd gan adran 49 o Ddeddf 2006. Penodir y Cwnsler Cyffredinol gan y Goron ar argymhelliad y Prif Weinidog, gyda chytundeb y Cynulliad, ac nid oes rhaid iddo fod yn aelod ohono."),
+        ("What was the result of the 2011 referendum?",
+         "On 3 March 2011, 517,132 people voted yes and 297,380 voted no: 63.49 per cent for yes, given by the Senedd’s research service as 63.5 per cent, on a turnout of 35.6 per cent. Yes won in 21 of the 22 local authority areas, and Part 4 of the 2006 Act came into force on 5 May 2011.",
+         "Beth oedd canlyniad refferendwm 2011?",
+         "Ar 3 Mawrth 2011 pleidleisiodd 517,132 o bobl Ie a 297,380 Na: 63.49 y cant dros Ie, a roddwyd gan wasanaeth ymchwil y Senedd fel 63.5 y cant, gyda 35.6 y cant yn pleidleisio. Enillodd Ie mewn 21 o’r 22 ardal awdurdod lleol, a daeth Rhan 4 o Ddeddf 2006 i rym ar 5 Mai 2011."),
+        ("How have later Acts changed the 2006 Act?",
+         "The Wales Act 2014 made Assembly terms five years, renamed the Welsh Assembly Government the Welsh Government and devolved tax and borrowing powers. The Wales Act 2017 declared the Assembly and the Welsh Government a permanent part of the UK’s constitutional arrangements and brought in the reserved powers model from April 2018. The Senedd and Elections (Wales) Act 2020 renamed the Assembly Senedd Cymru and gave the vote at 16.",
+         "Sut y mae Deddfau diweddarach wedi newid Deddf 2006?",
+         "Gwnaeth Deddf Cymru 2014 dymor y Cynulliad yn bum mlynedd, ailenwi Llywodraeth Cynulliad Cymru yn Llywodraeth Cymru a datganoli pwerau trethu a benthyca. Datganodd Deddf Cymru 2017 fod y Cynulliad a Llywodraeth Cymru yn rhan barhaol o drefniadau cyfansoddiadol y DU a chyflwyno’r model cadw pwerau o fis Ebrill 2018. Ailenwodd Deddf Senedd ac Etholiadau (Cymru) 2020 y Cynulliad yn Senedd Cymru a rhoi’r bleidlais yn 16 oed."),
+    ],
+}
