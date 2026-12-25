@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-25", "Three More Castles: St Illtyd’s Motte, Tinboeth and Upton", "Tri Chastell Arall: Mwnt Sant Illtud, Tinboeth ac Upton",
+     "Five-minute reads in English and Cymraeg: St Illtyd’s Motte, the castle mound right beside the old church of St Illtyd at Llanhilleth, high above the Ebbw; Castell Tinboeth above the Ithon in Maelienydd, a stone castle set inside an Iron Age hillfort; and Upton Castle above a creek of Milford Haven, the house of the Malefants, whose heiress married into the line of Gruffudd ap Nicolas.",
+     "Darlleniadau pum munud yn Saesneg a Chymraeg: Mwnt Sant Illtud, tomen y castell wrth ymyl hen eglwys Sant Illtud yn Llanhiledd, yn uchel uwchben Ebwy; Castell Tinboeth uwchben Ieithon ym Maelienydd, castell carreg o fewn bryngaer o Oes yr Haearn; a Chastell Upton uwchben cilfach o Aberdaugleddau, cartref y Malefantiaid, y priododd eu haeres i linach Gruffudd ap Nicolas.",
+     "place-tinboeth-castle.html"),
     ("2026-12-24", 'Elidir Mwynfawr: the Page Has Grown', 'Elidir Mwynfawr: Mae’r Dudalen wedi Tyfu',
      'The page on Elidir Mwynfawr has grown: the prince of the North who married Eurgain, daughter of Maelgwn Gwynedd, came to claim Gwynedd and fell at Aber Mewydus, and the fourteen privileges the men of Arfon won.',
      'Mae’r dudalen ar Elidir Mwynfawr wedi tyfu: tywysog o’r Gogledd a briododd Eurgain ferch Maelgwn Gwynedd, a ddaeth i hawlio Gwynedd ac a syrthiodd yn Aber Mewydus, a’r pedair braint ar ddeg a enillodd gwŷr Arfon.', 'person-elidir-mwynfawr.html'),
@@ -5480,6 +5484,7 @@ GROUPS = {
     "2026-12-22|person-melangell.html": ['people/melangell', 'people/gwynllyw'],
     '2026-12-21|person-iorwerth-drwyndwn.html': ['people/iorwerth-drwyndwn', 'people/rhodri-ab-owain-gwynedd', 'people/morgan-ab-owain', 'places/tudor-merchants-house-tenby', 'places/llanerchaeron'],
     "2026-12-21|text-padarn.html": ['texts/demensuris', 'texts/march', 'texts/padarn', 'texts/oil', 'texts/eiri', 'texts/crane', 'texts/bardic', 'texts/auguries', 'texts/braint', 'texts/mostyn', 'texts/branhorn', 'texts/peirian', 'texts/elaeth', 'texts/coronog', 'texts/bidiau', 'texts/amlyn', 'texts/troelus'],
+    "2026-12-25|place-tinboeth-castle.html|Three More Castles: St Illtyd’s Motte, Tinboeth and Upton": ['places/st-illtyds-motte', 'places/tinboeth-castle', 'places/upton-castle'],
     "2026-12-21|place-plas-baglan.html|Three More Castles: Plas Baglan, Prestatyn and Rudbaxton Rath": ['places/plas-baglan', 'places/prestatyn-castle', 'places/rudbaxton-rath'],
     "2026-12-17|place-hendy-castle.html": ['places/hendy-castle', 'people/gredifael'],
     "2026-12-17|person-saints-of-gower-and-glamorgan.html": ['people/saints-of-gower-and-glamorgan', 'people/saints-of-cardiff-and-gwent', 'people/saints-of-north-pembrokeshire', 'people/saints-of-dyffryn-clwyd', 'people/saints-of-llandeilo-fawr'],
