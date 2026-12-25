@@ -125,8 +125,8 @@ Done entries (with live addresses) moved word for word to `notes/archive/coflein
 - [x] Hafod Estate (Ceredigion): estate of Thomas Johnes (already had a page: /en/places/hafod, checked 23 Dec)
 - [x] Nanteos (Ceredigion): mansion (/en/places/nanteos, 23 Dec)
 - [x] Aberglasney (Carmarthenshire): house and gardens (/en/places/aberglasney, 23 Dec)
-- [ ] Gregynog (Powys): house and press
-- [ ] Plas yn Rhiw (Gwynedd): house
+- [x] Gregynog (Powys): house and press (/en/places/gregynog, 25 Dec)
+- [x] Plas yn Rhiw (Gwynedd): house (/en/places/plas-yn-rhiw, 25 Dec)
 - [ ] Portmeirion (Gwynedd): village by Clough Williams-Ellis
 - [ ] Bodelwyddan Castle and the Marble Church (Denbighshire): house and church
 - [ ] Bodnant (Conwy): garden

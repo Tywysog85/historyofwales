@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **people2 wiring order** (25 Dec 2026): people added at the very end of `src/people2.py` are not picked up by `data.PEOPLE`; put each new `import people2X` / `ALL = ALL + ...` pair straight after the latest pair. Coordinates from Cadw grid refs: work them out properly (a hand guess was 0.7 miles off).
 - **Word counter misses poem boxes** (25 Dec 2026): `short_reads.words()` on a poem page leaves out the verse boxes, so poem pages (e.g. texts/marwnad-llywelyn, 755 counted) can look short while the page shows "10 minutes"; check the shown minutes and `/mnt/project-files/poems-to-ten/done.txt` before calling a poem page short.
 - **Link buttons inside long-page text** (25 Dec 2026, dams): a line `"-> place-usk-reservoir.html | The Usk Reservoir"` in a LONG `en`/`cy` list becomes one button in the text (build.py, `startswith("-> ")`); pair it in both lists. Commons 429 for writers: reuse a picture already in `src/photo_files.json` / `src/commons_credits.json`.
 - **Pictures in the text on any kind of page** (25 Dec 2026): `src/page_pics.py` PICS[page] = (English phrase, Cymraeg phrase, `fig(...)`) puts each picture straight after the paragraph holding its phrase, on long reads, towns, ages, battles, places and people alike, without touching the page's own file; the build stops if a phrase is missing or stands twice. A 429 from upload.wikimedia.org carries `retry-after: 600`: wait the full ten minutes, since asking again sooner only brings 330 px copies.

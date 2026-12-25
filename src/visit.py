@@ -419,6 +419,11 @@ VISIT = {
                  note=("At the end of a long private drive that leads north-east from the B4340 near Rhydyfelin, about 3 miles south-east of Aberystwyth. The house is privately owned, so check with the owners before you go.", "Ar ben dreif breifat hir sy’n arwain i’r gogledd-ddwyrain o’r B4340 ger Rhydyfelin, tua 3 milltir i’r de-ddwyrain o Aberystwyth. Mae’r tŷ mewn perchnogaeth breifat, felly gwiriwch gyda’r perchnogion cyn mynd.")),
     "aberglasney": V(("the Aberglasney Restoration Trust", "Ymddiriedolaeth Adfer Aberglasne"), "https://aberglasney.org/", "", "ticket",
                      note=("A few hundred yards west of Llangathen church, on the minor road between Llangathen and the A40 at Broad Oak, about 3½ miles west of Llandeilo. Check the official page for the season before you go.", "Ychydig gannoedd o lathenni i’r gorllewin o eglwys Llangathen, ar y ffordd fach rhwng Llangathen a’r A40 yn Broad Oak, tua 3½ milltir i’r gorllewin o Landeilo. Gwiriwch y dudalen swyddogol am y tymor cyn mynd.")),
+    # day 15 (25 December 2026), from the Coflein and Cadw records in _research/day15/
+    "gregynog": V(("the Gregynog Trust", "Ymddiriedolaeth Gregynog"), "", "", "check",
+                  note=("In a large park about a mile south-west of St Cynon’s church in Tregynon, near Newtown. Check the arrangements for visiting the house and grounds before you go.", "Mewn parc mawr tua milltir i’r de-orllewin o eglwys Sant Cynon yn Nhregynon, ger y Drenewydd. Gwiriwch y trefniadau ar gyfer ymweld â’r tŷ a’r tiroedd cyn mynd.")),
+    "plas-yn-rhiw": V("nt", "", "", "check",
+                      note=("On the hillside some two-thirds of a mile east-north-east of Rhiw, just off the road down to Porth Neigwl, in the community of Aberdaron. The National Trust cares for the house, so check its arrangements for the season before you go.", "Ar y llethr rhyw ddwy ran o dair o filltir i’r dwyrain-ogledd-ddwyrain o’r Rhiw, ychydig oddi ar y ffordd i lawr i Borth Neigwl, yng nghymuned Aberdaron. Mae’r Ymddiriedolaeth Genedlaethol yn gofalu am y tŷ, felly gwiriwch ei threfniadau am y tymor cyn mynd.")),
 }
 
 import ages12 as _A12  # the places of the Age of Revival (src/ages12.py)

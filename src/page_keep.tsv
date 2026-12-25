@@ -1255,7 +1255,7 @@ cy/erthyglau/yr-ann-francis	4965	22	0	0	0	199	11	1	27	23
 cy/erthyglau/yr-awen	4499	24	2	0	0	94	11	1	10	11
 cy/erthyglau/yr-eglwys-a-ddywedodd-na	5436	24	0	0	0	203	8	1	40	15
 cy/erthyglau/yr-eglwys-gyntaf	5857	23	2	0	0	294	14	1	39	30
-cy/erthyglau/yr-enwau-cymraeg-adref	4571	25	3	0	0	200	10	1	30	19
+cy/erthyglau/yr-enwau-cymraeg-adref	4584	25	3	0	0	200	10	1	30	19
 cy/erthyglau/yr-odyseia-yn-yr-iwerydd	6107	21	0	0	0	187	9	1	33	15
 cy/erthyglau/yr-oes-aur	10938	28	2	0	0	433	12	1	40	55
 cy/erthyglau/yr-ymryson-am-yr-orsedd-wedi-arthur	6618	26	0	0	0	240	10	1	27	32
@@ -1557,6 +1557,7 @@ cy/lleoedd/gors-fawr-stone-circle	6373	27	0	0	7	359	9	1	50	40
 cy/lleoedd/graig-fawr-and-coed-y-cwm-tombs	7475	33	0	0	6	328	12	1	38	42
 cy/lleoedd/green-castle-llangain	4320	24	0	0	10	241	10	1	40	23
 cy/lleoedd/greenfield	6400	31	0	0	4	385	12	1	54	44
+cy/lleoedd/gregynog	5109	33	0	0	4	284	9	1	33	37
 cy/lleoedd/grey-hill-and-the-standing-stones-of-gwent	8424	34	0	0	7	511	12	1	47	73
 cy/lleoedd/grosmont-castle	8433	36	0	0	10	454	11	1	63	52
 cy/lleoedd/grwyne-fawr	5450	38	0	0	7	347	9	1	61	32
@@ -1745,6 +1746,7 @@ cy/lleoedd/pilleth	6536	43	1	0	9	383	10	1	45	49
 cy/lleoedd/plas-baglan	7797	30	0	0	10	463	9	1	71	47
 cy/lleoedd/plas-newydd-anglesey	7308	35	0	0	4	419	10	1	72	39
 cy/lleoedd/plas-newydd-llangollen	5307	25	0	0	4	355	10	1	56	37
+cy/lleoedd/plas-yn-rhiw	5546	31	0	0	4	250	9	1	32	29
 cy/lleoedd/plasmawr	3333	32	1	0	4	194	10	1	19	28
 cy/lleoedd/pontcysyllte	4702	35	0	0	6	232	21	1	22	32
 cy/lleoedd/pontnewydd	3927	32	0	0	6	222	20	1	20	32
@@ -2479,10 +2481,11 @@ cy/oesoedd/britons	7212	66	0	0	7	19	167	1	1	3
 cy/oesoedd/glyndwr	16919	104	0	0	9	565	113	1	46	79
 cy/oesoedd/industrial	14893	220	0	0	6	132	260	1	13	17
 cy/oesoedd/kings	5512	85	0	0	7	0	108	1	0	0
+cy/oesoedd/medieval	10039	115	0	0	10	9	286	1	1	1
 cy/oesoedd/medieval	9818	111	0	0	10	9	282	1	1	1
 cy/oesoedd/modern	14191	251	0	0	7	9	285	1	1	1
 cy/oesoedd/modern	14172	251	0	0	7	9	284	1	1	1
-cy/oesoedd/revival	7407	118	0	0	4	0	131	1	0	0
+cy/oesoedd/revival	7450	118	0	0	4	0	133	1	0	0
 cy/oesoedd/roman	13914	80	1	0	5	459	75	1	54	53
 cy/oesoedd/saints	27224	392	0	0	7	0	419	1	0	0
 cy/oesoedd/today	7513	129	0	0	5	28	120	1	3	3
@@ -2510,6 +2513,7 @@ cy/pobl/andrew-vicari	5430	23	0	0	1	290	19	1	44	30
 cy/pobl/aneirin	7385	56	1	0	3	156	124	1	17	21
 cy/pobl/aneurin-bevan	6161	36	0	0	1	254	22	1	36	28
 cy/pobl/angharad-llwyd	7692	26	0	0	3	296	18	1	50	26
+cy/pobl/anian-bishop-of-bangor	5462	24	0	0	4	251	15	1	41	24
 cy/pobl/ann-griffiths	6463	41	1	0	5	287	29	1	39	33
 cy/pobl/annie-hughes-griffiths	6453	24	0	0	1	335	17	1	45	38
 cy/pobl/anthony-hopkins	6407	25	2	0	1	380	24	1	51	44
@@ -2549,6 +2553,7 @@ cy/pobl/billy-hughes	5390	22	0	0	1	316	16	1	50	32
 cy/pobl/billy-meredith	5931	23	1	0	1	410	24	1	56	49
 cy/pobl/blanche-parry	5548	24	4	0	4	243	17	1	47	20
 cy/pobl/bleddyn-ap-cynfyn	8891	35	0	0	4	292	63	1	26	41
+cy/pobl/bleddyn-fardd	4841	26	0	0	4	247	16	1	41	23
 cy/pobl/bleddyn-williams	7082	32	3	0	1	506	18	1	44	81
 cy/pobl/bleiddian	3635	16	2	0	1	180	10	1	16	26
 cy/pobl/blodeuwedd	7142	39	1	0	5	259	71	1	33	30
@@ -2759,11 +2764,11 @@ cy/pobl/eigion	5958	21	1	0	1	205	15	1	23	26
 cy/pobl/eigr	7293	35	0	0	5	203	86	1	18	29
 cy/pobl/eileen-beasley	7537	23	1	0	1	499	16	1	42	79
 cy/pobl/eilian	5952	23	0	0	7	204	19	1	27	24
-cy/pobl/einion-ap-gwalchmai	4780	24	0	0	4	247	15	1	40	24
+cy/pobl/einion-ap-gwalchmai	4815	24	0	0	4	247	16	1	40	24
 cy/pobl/einion-frenin	5517	33	2	0	1	182	17	1	27	19
 cy/pobl/elaeth	3021	15	3	0	1	99	13	1	14	10
 cy/pobl/elaine-morgan	4887	25	0	0	1	228	28	1	39	23
-cy/pobl/eleanor-de-montfort	6766	43	1	0	5	204	59	1	33	20
+cy/pobl/eleanor-de-montfort	6808	43	1	0	5	204	60	1	33	20
 cy/pobl/elen-luyddog	8028	49	0	0	7	193	86	1	22	25
 cy/pobl/eleri	5969	29	4	0	1	216	12	1	36	19
 cy/pobl/elfan	5155	29	2	0	7	230	9	1	35	23
@@ -2772,6 +2777,7 @@ cy/pobl/elffin	7163	33	1	0	3	230	79	1	27	31
 cy/pobl/elfoddw	4875	30	0	0	3	240	31	1	23	34
 cy/pobl/elgar	3270	18	2	0	1	93	13	1	15	8
 cy/pobl/elidir-mwynfawr	7405	31	0	0	7	319	49	1	48	33
+cy/pobl/elidir-sais	4145	23	0	0	4	203	15	1	34	20
 cy/pobl/eliffer-gosgorddfawr	5014	30	0	0	4	162	46	1	16	21
 cy/pobl/elihu-yale	6094	33	1	0	4	276	17	1	31	36
 cy/pobl/elined	6077	23	1	0	1	194	9	1	38	14
@@ -3072,6 +3078,7 @@ cy/pobl/llwchaiarn	5947	26	7	0	1	210	9	1	32	19
 cy/pobl/llwyd-ap-iwan	4101	20	0	0	1	209	16	1	27	24
 cy/pobl/llwyd-fab-cil-coed	4560	34	0	0	5	121	70	1	20	11
 cy/pobl/llwyddog	3157	19	3	0	1	135	9	1	17	17
+cy/pobl/llygad-gwr	3781	23	0	0	4	183	15	1	29	18
 cy/pobl/llygadrudd-emys	7375	37	0	0	8	240	74	1	27	31
 cy/pobl/llyr-merini	3578	17	3	0	1	204	7	1	17	31
 cy/pobl/llywarch-hen	5661	35	0	0	4	158	62	1	17	21
@@ -3080,7 +3087,7 @@ cy/pobl/llywelyn-ap-gruffudd	15858	71	3	0	8	537	150	1	61	67
 cy/pobl/llywelyn-ap-gruffudd-fychan	10121	31	0	0	5	523	18	1	62	66
 cy/pobl/llywelyn-ap-seisyll	6995	34	0	0	3	242	57	1	30	28
 cy/pobl/llywelyn-bren	9358	40	1	0	6	459	29	1	58	57
-cy/pobl/llywelyn-fawr	14080	65	1	0	7	486	135	1	40	71
+cy/pobl/llywelyn-fawr	14124	65	1	0	7	486	136	1	40	71
 cy/pobl/llywelyn-sant	3557	13	2	0	1	135	13	1	16	16
 cy/pobl/llywelyn-sion	2731	19	2	0	3	106	19	1	24	6
 cy/pobl/lord-davies-llandinam	5047	27	4	0	7	268	16	1	48	24
@@ -3256,7 +3263,7 @@ cy/pobl/rhys-ap-maredudd	7570	30	2	0	7	400	16	1	57	44
 cy/pobl/rhys-ap-tewdwr	10399	50	0	0	5	321	82	1	27	49
 cy/pobl/rhys-ap-thomas	4005	29	0	0	4	136	31	1	15	18
 cy/pobl/rhys-davies	6967	25	0	0	1	418	16	1	47	54
-cy/pobl/rhys-gryg	7975	44	4	0	6	342	62	1	41	43
+cy/pobl/rhys-gryg	8069	44	4	0	6	342	63	1	41	43
 cy/pobl/rhys-gwilym-ap-tudur	9243	31	0	0	11	515	16	1	46	75
 cy/pobl/rhys-prichard	3415	26	1	0	3	134	21	1	17	16
 cy/pobl/richard-amerike	3814	25	0	0	4	160	27	1	18	21
@@ -3981,7 +3988,7 @@ cy/trefi/aberaeron	4752	26	0	0	4	250	11	1	49	19
 cy/trefi/abercarn	4058	33	0	0	4	141	18	1	28	11
 cy/trefi/abercynon	5193	26	0	0	4	243	16	1	45	19
 cy/trefi/aberdare	7902	42	0	0	4	391	17	1	44	46
-cy/trefi/aberdaron	8871	30	0	0	4	444	14	1	52	53
+cy/trefi/aberdaron	8886	30	0	0	4	444	15	1	52	53
 cy/trefi/aberdulais	6034	26	0	0	4	345	17	1	48	38
 cy/trefi/aberdyfi	6642	30	0	0	4	343	18	1	42	41
 cy/trefi/aberfan	6382	30	0	0	4	353	18	1	52	36
@@ -4259,10 +4266,11 @@ en/ages/britons	7681	66	0	0	7	19	167	1	1	3
 en/ages/glyndwr	18174	104	0	0	9	574	113	1	47	80
 en/ages/industrial	15125	220	0	0	6	132	260	1	13	17
 en/ages/kings	5791	85	0	0	7	0	108	1	0	0
+en/ages/medieval	10532	115	0	0	10	9	286	1	1	1
 en/ages/medieval	10294	111	0	0	10	9	282	1	1	1
 en/ages/modern	14130	251	0	0	7	9	285	1	1	1
 en/ages/modern	14110	251	0	0	7	9	284	1	1	1
-en/ages/revival	7645	118	0	0	4	9	131	1	1	1
+en/ages/revival	7691	118	0	0	4	9	133	1	1	1
 en/ages/roman	14461	80	1	0	5	459	75	1	54	53
 en/ages/saints	29429	392	0	0	7	0	419	1	0	0
 en/ages/today	7265	129	0	0	5	28	120	1	3	3
@@ -6005,7 +6013,7 @@ en/long-reads/welsh-in-flanders-1297	6476	26	0	0	0	156	7	1	24	14
 en/long-reads/welsh-longhouse	6959	25	0	0	0	357	11	1	47	41
 en/long-reads/welsh-manors-hay-pencelli	7207	26	0	0	0	222	7	1	33	23
 en/long-reads/welsh-medieval-towns	6291	24	0	0	0	168	8	1	24	16
-en/long-reads/welsh-names-return	4791	25	3	0	0	200	10	1	30	19
+en/long-reads/welsh-names-return	4810	25	3	0	0	200	10	1	30	19
 en/long-reads/welsh-not	7779	30	6	0	0	239	10	1	21	32
 en/long-reads/welsh-presidents	6088	25	0	0	0	172	6	1	19	21
 en/long-reads/welsh-recipes	6344	54	0	0	0	336	10	1	40	36
@@ -6062,6 +6070,7 @@ en/people/andrew-vicari	5939	23	0	0	1	290	19	1	44	30
 en/people/aneirin	8001	56	1	0	3	156	124	1	17	21
 en/people/aneurin-bevan	6397	36	0	0	1	254	22	1	36	28
 en/people/angharad-llwyd	8795	26	0	0	3	296	18	1	50	26
+en/people/anian-bishop-of-bangor	6027	24	0	0	4	251	15	1	41	24
 en/people/ann-griffiths	6625	41	1	0	5	287	29	1	39	33
 en/people/annie-hughes-griffiths	6856	24	0	0	1	335	17	1	45	38
 en/people/anthony-hopkins	6540	25	2	0	1	380	24	1	51	44
@@ -6101,6 +6110,7 @@ en/people/billy-hughes	5824	22	0	0	1	320	16	1	50	33
 en/people/billy-meredith	6197	23	1	0	1	410	24	1	56	49
 en/people/blanche-parry	5849	24	4	0	4	243	17	1	47	20
 en/people/bleddyn-ap-cynfyn	9880	35	0	0	4	292	63	1	26	41
+en/people/bleddyn-fardd	5450	26	0	0	4	247	16	1	41	23
 en/people/bleddyn-williams	7030	32	3	0	1	506	18	1	44	81
 en/people/bleiddian	3860	16	2	0	1	180	10	1	16	26
 en/people/blodeuwedd	7835	39	1	0	5	259	71	1	33	30
@@ -6311,11 +6321,11 @@ en/people/eigion	6130	21	1	0	1	205	15	1	23	26
 en/people/eigr	7781	35	0	0	5	203	86	1	18	29
 en/people/eileen-beasley	7758	23	1	0	1	499	16	1	42	79
 en/people/eilian	6292	23	0	0	7	204	19	1	27	24
-en/people/einion-ap-gwalchmai	5207	24	0	0	4	247	15	1	40	24
+en/people/einion-ap-gwalchmai	5242	24	0	0	4	247	16	1	40	24
 en/people/einion-frenin	5910	33	2	0	1	182	17	1	27	19
 en/people/elaeth	3281	15	3	0	1	99	13	1	14	10
 en/people/elaine-morgan	5165	25	0	0	1	228	28	1	39	23
-en/people/eleanor-de-montfort	7172	43	1	0	5	204	59	1	33	20
+en/people/eleanor-de-montfort	7217	43	1	0	5	204	60	1	33	20
 en/people/elen-luyddog	8678	49	0	0	7	193	86	1	22	25
 en/people/eleri	6360	29	4	0	1	216	12	1	36	19
 en/people/elfan	6233	29	2	0	7	230	9	1	35	23
@@ -6324,6 +6334,7 @@ en/people/elffin	7671	33	1	0	3	230	79	1	27	31
 en/people/elfoddw	5303	30	0	0	3	240	31	1	23	34
 en/people/elgar	3487	18	2	0	1	93	13	1	15	8
 en/people/elidir-mwynfawr	8032	31	0	0	7	319	49	1	48	33
+en/people/elidir-sais	4646	23	0	0	4	203	15	1	34	20
 en/people/eliffer-gosgorddfawr	5497	30	0	0	4	162	46	1	16	21
 en/people/elihu-yale	6375	33	1	0	4	276	17	1	31	36
 en/people/elined	6390	23	1	0	1	194	9	1	38	14
@@ -6624,6 +6635,7 @@ en/people/llwchaiarn	6381	26	7	0	1	210	9	1	32	19
 en/people/llwyd-ap-iwan	4373	20	0	0	1	209	16	1	27	24
 en/people/llwyd-fab-cil-coed	4866	34	0	0	5	121	70	1	20	11
 en/people/llwyddog	3345	19	3	0	1	135	9	1	17	17
+en/people/llygad-gwr	4335	23	0	0	4	183	15	1	29	18
 en/people/llygadrudd-emys	8140	37	0	0	8	240	74	1	27	31
 en/people/llyr-merini	3881	17	3	0	1	204	7	1	17	31
 en/people/llywarch-hen	6214	35	0	0	4	158	62	1	17	21
@@ -6632,7 +6644,7 @@ en/people/llywelyn-ap-gruffudd	17247	71	3	0	8	537	150	1	61	67
 en/people/llywelyn-ap-gruffudd-fychan	10590	31	0	0	5	523	18	1	62	66
 en/people/llywelyn-ap-seisyll	7834	34	0	0	3	242	57	1	30	28
 en/people/llywelyn-bren	9937	40	1	0	6	459	29	1	58	57
-en/people/llywelyn-fawr	15314	65	1	0	7	486	135	1	40	71
+en/people/llywelyn-fawr	15362	65	1	0	7	486	136	1	40	71
 en/people/llywelyn-sant	3849	13	2	0	1	135	13	1	16	16
 en/people/llywelyn-sion	2911	19	2	0	3	106	19	1	24	6
 en/people/lord-davies-llandinam	5400	27	4	0	7	268	16	1	48	24
@@ -6808,7 +6820,7 @@ en/people/rhys-ap-maredudd	8230	30	2	0	7	400	16	1	57	44
 en/people/rhys-ap-tewdwr	11326	50	0	0	5	321	82	1	27	49
 en/people/rhys-ap-thomas	4204	29	0	0	4	136	31	1	15	18
 en/people/rhys-davies	7061	25	0	0	1	418	16	1	47	54
-en/people/rhys-gryg	8594	44	4	0	6	342	62	1	41	43
+en/people/rhys-gryg	8689	44	4	0	6	342	63	1	41	43
 en/people/rhys-gwilym-ap-tudur	9701	31	0	0	11	515	16	1	46	75
 en/people/rhys-prichard	3693	26	1	0	3	134	21	1	17	16
 en/people/richard-amerike	3908	25	0	0	4	160	27	1	18	21
@@ -7300,6 +7312,7 @@ en/places/gors-fawr-stone-circle	6530	27	0	0	7	359	9	1	50	40
 en/places/graig-fawr-and-coed-y-cwm-tombs	7794	33	0	0	6	328	12	1	38	42
 en/places/green-castle-llangain	4416	24	0	0	10	241	10	1	40	23
 en/places/greenfield	6793	31	0	0	4	385	12	1	54	44
+en/places/gregynog	5229	33	0	0	4	284	9	1	33	37
 en/places/grey-hill-and-the-standing-stones-of-gwent	8644	34	0	0	7	511	12	1	47	73
 en/places/grosmont-castle	8826	36	0	0	10	454	11	1	63	52
 en/places/grwyne-fawr	5638	38	0	0	7	347	9	1	61	32
@@ -7488,6 +7501,7 @@ en/places/pilleth	6949	43	1	0	9	383	10	1	45	49
 en/places/plas-baglan	9517	30	0	0	10	463	9	1	71	47
 en/places/plas-newydd-anglesey	7984	35	0	0	4	419	10	1	72	39
 en/places/plas-newydd-llangollen	5529	25	0	0	4	355	10	1	56	37
+en/places/plas-yn-rhiw	5822	31	0	0	4	250	9	1	32	29
 en/places/plasmawr	3696	32	1	0	4	194	10	1	19	28
 en/places/pontcysyllte	4764	35	0	0	6	232	21	1	22	32
 en/places/pontnewydd	3960	32	0	0	6	222	20	1	20	32
@@ -8204,7 +8218,7 @@ en/towns/aberaeron	5273	26	0	0	4	250	11	1	49	19
 en/towns/abercarn	4264	33	0	0	4	141	18	1	28	11
 en/towns/abercynon	5464	26	0	0	4	243	16	1	45	19
 en/towns/aberdare	8246	42	0	0	4	391	17	1	44	46
-en/towns/aberdaron	9417	30	0	0	4	444	14	1	52	53
+en/towns/aberdaron	9437	30	0	0	4	444	15	1	52	53
 en/towns/aberdulais	6285	26	0	0	4	345	17	1	48	38
 en/towns/aberdyfi	7231	30	0	0	4	343	18	1	42	41
 en/towns/aberfan	6875	30	0	0	4	353	18	1	52	36
