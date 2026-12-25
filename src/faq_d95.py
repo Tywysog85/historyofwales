@@ -402,9 +402,9 @@ FAQ = {
          "Pwy oedd Iago Prytherch?",
          "Iago Prytherch oedd y ffermwr mynydd tawel o ucheldir Cymru a ddaeth yn fyw yn llyfr cyntaf R. S. Thomas, The Stones of the Field (1946). Ymgorfforai amynedd y tir a dyfalbarhad cnotiog coeden, a cherddodd trwy ryw hanner dwsin o’i lyfrau."),
         ("Where did R. S. Thomas live and die?",
-         "He served at Eglwys-fach from 1954 and at Aberdaron from 1967 to 1978, then retired to Sarn Rhiw, looking over Porth Neigwl in Llŷn. He died at Pentrefelin, near Criccieth, on 25 September 2000, and his ashes lie by the door of St John’s Church, Porthmadog.",
+         "He served at Eglwys-fach from 1954 and at Aberdaron from 1967 to 1978, then retired to Sarn y Plas, looking over Porth Neigwl in Llŷn. He died at Pentrefelin, near Criccieth, on 25 September 2000, and his ashes lie by the door of St John’s Church, Porthmadog.",
          "Ble y bu R. S. Thomas yn byw a marw?",
-         "Gwasanaethodd yn Eglwys-fach o 1954 ac yn Aberdaron o 1967 hyd 1978, yna ymddeolodd i Sarn Rhiw, yn edrych dros Borth Neigwl yn Llŷn. Bu farw ym Mhentrefelin, ger Cricieth, ar 25 Medi 2000, ac mae ei lwch wrth ddrws Eglwys Sant Ioan, Porthmadog."),
+         "Gwasanaethodd yn Eglwys-fach o 1954 ac yn Aberdaron o 1967 hyd 1978, yna ymddeolodd i Sarn y Plas, yn edrych dros Borth Neigwl yn Llŷn. Bu farw ym Mhentrefelin, ger Cricieth, ar 25 Medi 2000, ac mae ei lwch wrth ddrws Eglwys Sant Ioan, Porthmadog."),
     ],
     "person-r-w-morgan.html": [
         ("Who was R. W. Morgan?",
