@@ -426,7 +426,7 @@ LONG["john-jones-seryddwr"] = dict(
         "|| Bardic name | Ioan Bryngwyn Bach",
         "|| Work | Farm servant; slate loader at Port Penrhyn, Bangor, from 1848",
         "|| Telescopes | Two of his own making, among them ‘Jumbo’",
-        "|| Languages | Welsh, English, Greek and Hebrew",
+        "|| Languages | Cymraeg, English, Greek and Hebrew",
         "|| Died | 1898, Bangor",
         "## A boy of Dwyran",
         "John Jones was born in 1818 at Bryngwyn Bach, near Dwyran in Anglesey. He had only a little schooling, at Dwyran and Brynsiencyn, and when his father died, when John was about twelve, he had to go to work as a farm servant.[[cite:pi-jjser-dwb,g48-jonesbryn-jjones]]",

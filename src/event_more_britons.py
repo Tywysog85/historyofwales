@@ -31,11 +31,11 @@ ADD["The Banc Tynddol sun-disc"] = dict(en=[
 
 ADD["Copper from the Great Orme"] = dict(en=[
     "## Opened to the world",
-    "The tunnels were found in 1987, during a scheme to landscape part of the Great Orme, and today the Great Orme Mines are open to visitors. The tour takes in a visitor centre with a short film, 200 metres of the old workings underground, down two levels of the mine where the air stays between 5 and 8 °C, and a walk on the surface round the smelting shelter and the opencast mine.[[cite:g40-gom-site]]",
+    "The tour of the Great Orme Mines takes in a visitor centre with a short film, 200 metres of the old workings underground, down two levels of the mine where the air stays between 5 and 8 °C, and a walk on the surface round the smelting shelter and the opencast mine.[[cite:g40-gom-site]]",
     "The rock itself is limestone about 330 million years old, and it is in its cracks that the copper ores formed.[[cite:orme-geol]]",
 ], cy=[
     "## Ar agor i’r byd",
-    "Cafwyd hyd i’r twneli yn 1987, yn ystod cynllun i dirlunio rhan o’r Gogarth, a heddiw mae Mwyngloddiau’r Gogarth ar agor i ymwelwyr. Mae’r daith yn cynnwys canolfan ymwelwyr gyda ffilm fer, 200 metr o’r hen weithfeydd dan ddaear, i lawr dwy lefel o’r mwynglawdd lle mae’r aer yn aros rhwng 5 ac 8 °C, a thaith ar yr wyneb o gwmpas y lloches doddi a’r mwynglawdd agored.[[cite:g40-gom-site]]",
+    "Mae’r daith o gwmpas Mwyngloddiau’r Gogarth yn cynnwys canolfan ymwelwyr gyda ffilm fer, 200 metr o’r hen weithfeydd dan ddaear, i lawr dwy lefel o’r mwynglawdd lle mae’r aer yn aros rhwng 5 ac 8 °C, a thaith ar yr wyneb o gwmpas y lloches doddi a’r mwynglawdd agored.[[cite:g40-gom-site]]",
     "Calchfaen tua 330 miliwn o flynyddoedd oed yw’r graig ei hun, ac yn ei holltau y ffurfiodd mwynau’r copr.[[cite:orme-geol]]",
 ])
 
