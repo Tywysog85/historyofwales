@@ -72,11 +72,11 @@ G = {
         "Every verse begins ‘Bright the tops’ of a tree or plant: ‘Bright are the ash-tops’, ‘Bright are the willow-tops; "
         "playful the fish / In the lake’, ‘Bright the tops of the furze’, ‘Bright the tops of the apple-tree’, ‘Bright the "
         "tops of the broom; let the lover make assignations’. The sayings that follow are some of the finest in the "
-        "language: ‘Nature is superior to learning’, ‘The greatest blemish is ill-manners’, and ‘Happy is he "
+        "language: ‘Nature is superior to learning’, ‘It is the act of the wise to love with sincerity’, and ‘Happy is he "
         "who sees the one he loves.’" + _C,
         "Mae pob pennill yn dechrau ‘Gorwyn blaen’: ‘Gorwyn blaen onn’, ‘Gorwyn blaen helic eilic pysc ynllynn’, ‘Gorwynblaen "
         "eithin’, ‘Gorwyn blaen auall’, ‘Gorwyn blaen banadyl. / Kynnadyl yserchawc’. Mae’r dywediadau sy’n dilyn ymhlith y "
-        "goreuon yn yr iaith: ‘Gnawt gan gywir eir kyvan’, ‘Gwaethaf anaf yw anuoes’, ac ‘Awyl agar gwynn yuyt.’" + _C),
+        "goreuon yn yr iaith: ‘Gweithret call yw caru yn iawn’, ‘Gwaethaf anaf yw anuoes’, ac ‘Awyl agar gwynn yuyt.’" + _C),
     "mal-rhod-yn-troi": (
         "It is a prophecy made for the Cymry in a time of hardship, to give them hope. It complains of heavy taxes and the "
         "treachery of the chiefs of Lloegr, and it promises that the men of Gwynedd will go south in happiness. Its "
