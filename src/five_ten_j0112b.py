@@ -175,7 +175,7 @@ ADD["place:enlli"] = dict(
         "Cadfan’s island was the best end a man could hope for. The poet of the greatest king of his age did not ask to "
         "lie at Aberffraw, beside the court he had served, but across the Swnt, with the twenty thousand.",
         "## Ribbons and a Crown",
-        "Long after the canons had gone, the island kept a kingdom of its own. William Bingley, in his North Wales of "
+        "Long after the canons had gone, the island kept a kingdom of its own. William Bingley, in his book on north Wales of "
         "1804, told of the grandest day the islanders had ever seen. About eight years before, the owner, Lord Newborough, "
         "had come over with Lady Newborough and some forty guests in fishing smacks from Porthor. Marquees were pitched, "
         "the whole company dined in the open air, and then all the islanders were gathered in a circle. Lady Newborough "
@@ -281,7 +281,7 @@ ADD["place:enlli"] = dict(
         "mhridd ynys Cadfan oedd y diwedd gorau y gallai dyn obeithio amdano. Ni ofynnodd bardd brenin mwyaf ei oes am "
         "gael gorwedd yn Aberffraw, wrth ymyl y llys a wasanaethodd, ond dros y Swnt, gyda’r ugain mil.",
         "## Rhubanau a Choron",
-        "Ymhell wedi i’r canoniaid fynd, cadwodd yr ynys deyrnas ei hun. Adroddodd William Bingley, yn ei North Wales "
+        "Ymhell wedi i’r canoniaid fynd, cadwodd yr ynys deyrnas ei hun. Adroddodd William Bingley, yn ei lyfr ar ogledd Cymru "
         "yn 1804, am y diwrnod mwyaf a welodd yr ynyswyr erioed. Ryw wyth mlynedd ynghynt, roedd y perchennog, yr "
         "Arglwydd Newborough, wedi dod drosodd gyda’r Arglwyddes Newborough a rhyw ddeugain o westeion mewn smaciau "
         "pysgota o Borthor. Codwyd pebyll mawr, ciniawodd y cwmni cyfan yn yr awyr agored, ac yna casglwyd yr holl "
