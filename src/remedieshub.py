@@ -13,6 +13,12 @@ def setup(build_globals):
 
 # (link, label EN, label CY, title EN, title CY, line EN, line CY), newest first
 CURES = [
+    ("story-remedies-fevers-agues-and-plague.html", "Long read", "Erthygl", "Fevers, Agues and the Plague", "Twymyn, Cryd a’r Pla",
+     "The Red Book’s five fevers, the ague and the pestilence the Welsh text calls y fad felen.",
+     "Pum twymyn y Llyfr Coch, y cryd a’r haint a eilw’r testun Cymraeg yn fad felen."),
+    ("story-remedies-liver-kidneys-and-stone.html", "Long read", "Erthygl", "Liver, Kidneys, the Stone and Dropsy", "Afu, Arennau, y Garreg a’r Dyfrglwyf",
+     "Reading the urine in a glass by the sun, and the cures for jaundice, the stone and the dropsy.",
+     "Darllen y dŵr mewn gwydr wrth yr haul, a’r meddyginiaethau at y clefyd melyn, y garreg a’r dyfrglwyf."),
     ("story-remedies-stomach-and-bowels.html", "Long read", "Erthygl", "Stomach, Bowels and Worms", "Stumog, Coluddion a Llyngyr",
      "Centaury for the appetite, sloes for the flux and a clyster named for Rhiwallon himself.",
      "Canri at chwant bwyd, eirin duon bach rhag y gwaedlif a chwistrell a enwir ar ôl Rhiwallon ei hun."),
