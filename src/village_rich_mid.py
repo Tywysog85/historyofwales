@@ -121,6 +121,7 @@ LONG["town-tregynon"] = dict(rich=True, en=[
     "Their paintings, among them works by Monet, Renoir, Cézanne and Van Gogh, went to the National Museum of Wales in Cardiff, and made its collection one of international importance.[[cite:pm-gmd-artuk,pm-gmd-dwb]]",
     "## For the nation",
     "In 1960 Margaret transferred Gregynog to the University of Wales, and she lived there as a tenant until her death in 1963.[[cite:pm-gmd-marg,rv8-coflein-gregynog]] St Cynon’s church in the village keeps its roof beams of the 1400s.[[cite:g06-nct-tregynon]]",
+    "-> place-gregynog.html | Gregynog Hall, the house of the Davies sisters",
 ], cy=[
     "Tregynon, y mae ei heglwys wedi’i chysegru i Gynon, yw pentref Gregynog, cartref y chwiorydd Gwendoline a Margaret Davies.[[cite:g06-cadw-pg-gregynog,g06-nct-tregynon]]",
     "|| Y chwiorydd yn dod i Gregynog | 1920[[cite:g06-cadw-pg-gregynog]]",
@@ -133,6 +134,7 @@ LONG["town-tregynon"] = dict(rich=True, en=[
     "Aeth eu lluniau, yn eu plith gweithiau gan Monet, Renoir, Cézanne a Van Gogh, i Amgueddfa Genedlaethol Cymru yng Nghaerdydd, gan wneud ei chasgliad yn un o bwys rhyngwladol.[[cite:pm-gmd-artuk,pm-gmd-dwb]]",
     "## I’r genedl",
     "Yn 1960 trosglwyddodd Margaret Gregynog i Brifysgol Cymru, a bu’n byw yno fel tenant hyd ei marw yn 1963.[[cite:pm-gmd-marg,rv8-coflein-gregynog]] Mae eglwys Sant Cynon yn y pentref yn cadw trawstiau ei tho o’r 1400au.[[cite:g06-nct-tregynon]]",
+    "-> place-gregynog.html | Neuadd Gregynog, cartref y chwiorydd Davies",
 ])
 
 LONG["town-llanwddyn"] = dict(rich=True, en=[

@@ -192,6 +192,9 @@ PLACE_PHOTOS.update({
  # day 14 (23 December 2026): the houses (src/place_long_revival_c.py), pictures from _research/day14/pictures.json
  "nanteos": ("The Nanteos Mansion, old Nanteos Estate, Aberystwyth, Ceredigion.jpg", "Nanteos, the Palladian house of the Powell family near Aberystwyth, built in 1739–57", "Nanteos, tŷ Palladaidd teulu Powell ger Aberystwyth, a godwyd yn 1739–57", "Rosser1954, CC BY-SA 4.0"),
  "aberglasney": ("Aberglasney House - geograph.org.uk - 536730.jpg", "Aberglasney House, beside Llangathen in the Tywi valley", "Tŷ Aberglasne, ger Llangathen yn nyffryn Tywi", "Trevor Rickard, CC BY-SA 2.0"),
+    # day 15 (25 December 2026): the houses (src/place_long_revival_d.py), pictures from _research/day15/pictures.json
+    "gregynog": ("Gregynog Hall, Tregynon, near Newtown, Powys, Wales, UK.jpg", "Gregynog Hall at Tregynon, near Newtown, the home of Gwendoline and Margaret Davies from 1920", "Neuadd Gregynog yn Nhregynon, ger y Drenewydd, cartref Gwendoline a Margaret Davies o 1920", "Broneirion, CC BY-SA 3.0"),
+    "plas-yn-rhiw": ("Plas yn Rhiw, National Trust.jpg", "Plas yn Rhiw on the hillside of Llŷn, with its veranda of 1820", "Plas yn Rhiw ar lethr Llŷn, â’i feranda o 1820", "AndyScott, CC BY-SA 4.0"),
 })
 
 # Group B castles: each src/place_long_castle_bNN.py may carry PHOTOS = {place id: (file, caption en, caption cy, credit)}
