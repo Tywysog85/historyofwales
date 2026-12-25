@@ -114,7 +114,7 @@ PICS = {
          fig('The interior of Tinkinswood burial chamber (geograph 2426689).jpg', 'Jeremy Bolwell', SA2,
              'The chamber of Tinkinswood in the Vale of Glamorgan under its huge capstone, photographed 2011',
              'Siambr Tinkinswood ym Mro Morgannwg dan ei chapfaen enfawr, tynnwyd 2011', 640, 480)),
-        ("On Anglesey the farmers looked across the Irish Sea", "Ar Ynys Môn edrychai’r ffermwyr dros Fôr Iwerddon, priffordd brysur ar",
+        ("the farmers looked across the Irish Sea", "Ar Ynys Môn edrychai’r ffermwyr dros Fôr Iwerddon, priffordd brysur ar",
          fig('Bryn Celli Ddu Burial Chamber 20171019 west side with replica of pattern stone.jpg', 'Otter', SA4,
              'The passage tomb of Bryn Celli Ddu on Anglesey, with the copy of its patterned stone, photographed 2017',
              'Beddrod cyntedd Bryn Celli Ddu ar Ynys Môn, gyda’r copi o’i garreg batrymog, tynnwyd 2017', 1506, 1000)),

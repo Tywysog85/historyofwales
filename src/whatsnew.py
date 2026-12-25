@@ -11,6 +11,18 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-25", "Three More Castles: St Illtyd’s Motte, Tinboeth and Upton", "Tri Chastell Arall: Mwnt Sant Illtud, Tinboeth ac Upton",
+     "Five-minute reads in English and Cymraeg: St Illtyd’s Motte, the castle mound right beside the old church of St Illtyd at Llanhilleth, high above the Ebbw; Castell Tinboeth above the Ithon in Maelienydd, a stone castle set inside an Iron Age hillfort; and Upton Castle above a creek of Milford Haven, the house of the Malefants, whose heiress married into the line of Gruffudd ap Nicolas.",
+     "Darlleniadau pum munud yn Saesneg a Chymraeg: Mwnt Sant Illtud, tomen y castell wrth ymyl hen eglwys Sant Illtud yn Llanhiledd, yn uchel uwchben Ebwy; Castell Tinboeth uwchben Ieithon ym Maelienydd, castell carreg o fewn bryngaer o Oes yr Haearn; a Chastell Upton uwchben cilfach o Aberdaugleddau, cartref y Malefantiaid, y priododd eu haeres i linach Gruffudd ap Nicolas.",
+     "place-tinboeth-castle.html"),
+    ("2026-12-25", "Fevers, Agues and the Plague: Cures of the Physicians of Myddfai", "Twymyn, Cryd a’r Pla: Meddyginiaethau Meddygon Myddfai",
+     "A new long read in the Welsh Remedies section: the Physicians of Myddfai’s cures for the five fevers of the Red Book, the ague and the pestilence, which their Welsh text calls y fad felen, with the fever charms of later Welsh country life.",
+     "Erthygl newydd yn yr adran Meddyginiaethau Cymreig: meddyginiaethau Meddygon Myddfai at bum twymyn y Llyfr Coch, y cryd a’r haint a eilw eu testun Cymraeg yn fad felen, gyda swynion twymyn cefn gwlad Cymru yn ddiweddarach.",
+     "story-remedies-fevers-agues-and-plague.html"),
+    ("2026-12-25", "Liver, Kidneys, the Stone and Dropsy: Cures from Myddfai", "Afu, Arennau, y Garreg a’r Dyfrglwyf: Meddyginiaethau Myddfai",
+     "A new long read in the Welsh Remedies section: how the Physicians of Myddfai read the urine in a glass by the sun, ranked the liver, kidney and heart together, and treated jaundice, the stone and the dropsy, with the cures of later Welsh country life.",
+     "Erthygl newydd yn yr adran Meddyginiaethau Cymreig: sut y darllenai Meddygon Myddfai y dŵr mewn gwydr wrth yr haul, y gosodent yr afu, yr aren a’r galon ynghyd, ac y trinient y clefyd melyn, y garreg a’r dyfrglwyf, gyda meddyginiaethau cefn gwlad Cymru yn ddiweddarach.",
+     "story-remedies-liver-kidneys-and-stone.html"),
     ("2026-12-24", 'Elidir Mwynfawr: the Page Has Grown', 'Elidir Mwynfawr: Mae’r Dudalen wedi Tyfu',
      'The page on Elidir Mwynfawr has grown: the prince of the North who married Eurgain, daughter of Maelgwn Gwynedd, came to claim Gwynedd and fell at Aber Mewydus, and the fourteen privileges the men of Arfon won.',
      'Mae’r dudalen ar Elidir Mwynfawr wedi tyfu: tywysog o’r Gogledd a briododd Eurgain ferch Maelgwn Gwynedd, a ddaeth i hawlio Gwynedd ac a syrthiodd yn Aber Mewydus, a’r pedair braint ar ddeg a enillodd gwŷr Arfon.', 'person-elidir-mwynfawr.html'),
@@ -5480,6 +5492,7 @@ GROUPS = {
     "2026-12-22|person-melangell.html": ['people/melangell', 'people/gwynllyw'],
     '2026-12-21|person-iorwerth-drwyndwn.html': ['people/iorwerth-drwyndwn', 'people/rhodri-ab-owain-gwynedd', 'people/morgan-ab-owain', 'places/tudor-merchants-house-tenby', 'places/llanerchaeron'],
     "2026-12-21|text-padarn.html": ['texts/demensuris', 'texts/march', 'texts/padarn', 'texts/oil', 'texts/eiri', 'texts/crane', 'texts/bardic', 'texts/auguries', 'texts/braint', 'texts/mostyn', 'texts/branhorn', 'texts/peirian', 'texts/elaeth', 'texts/coronog', 'texts/bidiau', 'texts/amlyn', 'texts/troelus'],
+    "2026-12-25|place-tinboeth-castle.html|Three More Castles: St Illtyd’s Motte, Tinboeth and Upton": ['places/st-illtyds-motte', 'places/tinboeth-castle', 'places/upton-castle'],
     "2026-12-21|place-plas-baglan.html|Three More Castles: Plas Baglan, Prestatyn and Rudbaxton Rath": ['places/plas-baglan', 'places/prestatyn-castle', 'places/rudbaxton-rath'],
     "2026-12-17|place-hendy-castle.html": ['places/hendy-castle', 'people/gredifael'],
     "2026-12-17|person-saints-of-gower-and-glamorgan.html": ['people/saints-of-gower-and-glamorgan', 'people/saints-of-cardiff-and-gwent', 'people/saints-of-north-pembrokeshire', 'people/saints-of-dyffryn-clwyd', 'people/saints-of-llandeilo-fawr'],

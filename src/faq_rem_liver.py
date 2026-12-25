@@ -1,0 +1,30 @@
+"""Questions People Ask for the long read Liver, Kidneys, the Stone and Dropsy: Cures from Myddfai (25 December 2026), from the page's own text."""
+
+FAQ = {
+    "story-remedies-liver-kidneys-and-stone.html": [
+        ("How did the Physicians of Myddfai read the urine?",
+         "The Red Book of Hergest says the urine should ‘be collected in a glass vessel, and left to settle till the second hour, when, by the light of the sun, the physician should judge the indications thereof’. Its colour, cloud and sediment showed which humour ruled the body, and the book lists thirty signs, ending ‘A clear urine indicates a healthy condition’.",
+         "Sut y darllenai Meddygon Myddfai y dŵr?",
+         "Yn ôl Llyfr Coch Hergest rhaid casglu’r dŵr ‘y mywn llestyr gwydyr, ae adu y orffowys hyt yr eil awr’, ac yna ei farnu ‘wrth paladyr yr heul’. Dangosai ei liw, ei gwmwl a’i waddod pa hylif oedd drechaf yn y corff, ac mae’r llyfr yn rhestru deg arwydd ar hugain, gan orffen gyda dŵr gloyw yn arwydd o iechyd."),
+        ("What does ‘Whilst the urine is clear, let the physician beg’ mean?",
+         "It is one of the old Welsh medical sayings printed in the preface of 1861, in Cymraeg ‘Tra phiswyf yn loyw, cardotted y meddyg’. While a person’s water runs clear they are healthy, and the physician has no work.",
+         "Beth yw ystyr ‘Tra phiswyf yn loyw, cardotted y meddyg’?",
+         "Mae’n un o’r hen ddywediadau meddygol Cymraeg a argraffwyd yn rhagair 1861. Tra bo dŵr rhywun yn loyw mae’n iach, ac nid oes gwaith i’r meddyg."),
+        ("Which organs did the Physicians call incurable?",
+         "The Red Book names ‘three thick incurable organs; the liver, kidney, and heart’, in the Welsh ‘auu, ac aren, a challon’, because once disease affected one of them ‘no relief can be given’. It also says ‘Ascites cannot be cured’, the swelling of the belly with water.",
+         "Pa organau a alwai’r Meddygon yn anesgor?",
+         "Mae’r Llyfr Coch yn enwi ‘y tri thew anesgor: auu, ac aren, a challon’, am na ellid eu gwaredu unwaith y deuai clwyf ar un ohonynt. Mae hefyd yn dweud am chwyddo’r bol â dŵr: ‘Bolwyst lynn ny ellir gwaret idi’."),
+        ("How did they treat jaundice?",
+         "The later book boiled the leaves growing on the hawthorn and the mistletoe in white wine or old ale, three times a day, and baked a large apple filled with the juice of the ox-eye daisy and saffron. For black jaundice, ‘Clefyd yr arch’ in the Welsh, they gave the dried tail of a salmon in ale.",
+         "Sut y trinient y clefyd melyn?",
+         "Berwai’r llyfr diweddarach y llysiau a dyf ar frig yr ysbyddaid a’r uchelwydd mewn gwin gwyn neu hen gwrw, deirgwaith y dydd am naw bore, a phobai afal mawr wedi’i lanw â sudd yr aspygan a saffrwm. At y clefyd du, ‘Clefyd yr arch’, rhoddent gynffon eog wedi’i sychu mewn cwrw."),
+        ("What did the Physicians use for the stone?",
+         "Above all saxifrage, in Cymraeg ‘tormaen’, the stone-breaker, which the Red Book says ‘will break the stone, and promote the passing of water’. They also cut out a hard stone on the left side, gave a powder of hare’s blood and skin, which they tested on a stone in water, and made ‘The blue confection’ from butterwort, watercress and a red cock.",
+         "Beth a ddefnyddiai’r Meddygon at y garreg?",
+         "Y tormaen yn anad dim, sydd, yn ôl y Llyfr Coch, yn torri’r maen ac yn peri piso. Torrent garreg galed allan o’r ochr chwith hefyd, rhoddent bowdr o waed a chroen ysgyfarnog, a brofent ar garreg mewn dŵr, a gwnaent ‘glas gyflaith y llech’ o’r dodded felen, berwr y ffynhonnau a cheiliog coch."),
+        ("What did later Welsh country people use for the liver and jaundice?",
+         "Marie Trevelyan (1909) records dandelion leaves and flowers for liver affections, a gold coin in a pewter mug of clear mead for jaundice, looked at while the Lord’s Prayer was said nine times, and an oatmeal charm for the liver over three visits to a healer.",
+         "Beth a ddefnyddiai pobl cefn gwlad Cymru at yr afu a’r clefyd melyn yn ddiweddarach?",
+         "Mae Marie Trevelyan (1909) yn cofnodi dail a blodau dant y llew at glefydau’r afu, darn aur mewn mwg piwter o fedd gloyw at y clefyd melyn, yn edrych arno tra dywedid Gweddi’r Arglwydd naw gwaith, a swyn blawd ceirch at yr afu dros dri ymweliad ag iachawr."),
+    ],
+}
