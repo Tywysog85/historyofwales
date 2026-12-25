@@ -868,6 +868,7 @@ cy/erthyglau/beirdd-brycheiniog	5988	21	0	0	0	204	9	1	38	16
 cy/erthyglau/beli-a-bran	6273	26	0	0	0	198	7	1	44	11
 cy/erthyglau/beth-petai-cymru-wedi-cadw-ei-chyfoeth	9755	26	0	0	0	500	10	1	58	59
 cy/erthyglau/bill-cooper-ar-ol-y-dilyw	4153	25	0	0	0	171	6	1	38	10
+cy/erthyglau/blaen-cwm-hepste	7769	27	0	0	0	278	7	1	32	35
 cy/erthyglau/bleddyn-ap-maenarch	3734	22	0	0	0	102	9	1	26	4
 cy/erthyglau/bleiddud	4824	23	0	0	0	178	8	1	33	15
 cy/erthyglau/blits-cymru	6035	26	0	0	0	318	11	1	52	28
@@ -944,6 +945,7 @@ cy/erthyglau/creiriau-beirdd-cymru	5393	24	0	0	0	211	10	1	36	20
 cy/erthyglau/croes-naid	5135	26	0	0	0	238	5	1	37	24
 cy/erthyglau/croniclydd-cwm-hir	5773	24	0	0	0	135	8	1	21	12
 cy/erthyglau/crug-merddyn-gwyn	6147	28	0	0	0	282	8	1	64	15
+cy/erthyglau/curo-ffiniau-tretwr-a-chrucywel	6286	24	0	0	0	185	6	1	35	15
 cy/erthyglau/cwrt-bryn-y-beirdd	6815	26	0	0	0	300	10	1	68	16
 cy/erthyglau/cyfoeth-y-gorllewin	5623	28	0	0	0	184	17	1	20	21
 cy/erthyglau/cymdeithas-amaethyddol-brycheiniog	4608	22	0	0	0	170	10	1	43	7
@@ -993,6 +995,7 @@ cy/erthyglau/ffermydd-bannau-brycheiniog	6285	26	0	0	0	153	7	1	29	11
 cy/erthyglau/fferreg	5674	25	0	0	0	220	7	1	40	17
 cy/erthyglau/ffoli-pont-y-pwl	6102	24	0	0	0	412	6	1	71	39
 cy/erthyglau/fforest-fawr-brycheiniog	5804	23	0	0	0	171	8	1	25	16
+cy/erthyglau/ffrynt-cartref-brycheiniog	7603	27	0	0	0	202	8	1	32	19
 cy/erthyglau/ffynhonnau-sanctaidd-1846	8580	27	0	0	0	263	9	1	45	22
 cy/erthyglau/ffynnon-fair-cefn-meiriadog	6462	28	0	0	0	384	5	1	72	33
 cy/erthyglau/ffyrdd-mor-yr-iwerydd	6385	26	0	0	0	312	11	1	30	42
@@ -5595,6 +5598,7 @@ en/long-reads/artorius-rex-discovered	6344	27	0	0	0	195	9	1	27	22
 en/long-reads/arvona-antiqua	8298	25	0	0	0	285	9	1	57	19
 en/long-reads/atlantic-sea-roads	6608	26	0	0	0	312	11	1	30	42
 en/long-reads/b-l-coombes	5814	26	0	0	0	198	8	1	28	21
+en/long-reads/beating-the-bounds-tretower-crickhowell	6406	24	0	0	0	185	6	1	35	15
 en/long-reads/beli-and-bran	6945	26	0	0	0	198	7	1	44	11
 en/long-reads/bill-cooper-after-the-flood	4593	25	0	0	0	171	6	1	38	10
 en/long-reads/black-friars-of-cardiff	7403	24	0	0	0	312	8	1	59	24
@@ -5611,6 +5615,7 @@ en/long-reads/brecon-forest-tramroad	6993	27	0	0	0	446	6	1	77	42
 en/long-reads/brecon-priory-monasteries	7414	25	0	0	0	265	8	1	34	28
 en/long-reads/brecon-priory-woollen-mill	6944	25	0	0	0	180	7	1	50	5
 en/long-reads/breconshire-commons-enclosure	5223	23	0	0	0	131	7	1	26	9
+en/long-reads/breconshire-home-front	7681	27	0	0	0	202	8	1	32	19
 en/long-reads/british-church-said-no	5993	24	0	0	0	203	8	1	40	15
 en/long-reads/brittany	7041	31	5	0	0	80	16	1	8	10
 en/long-reads/brut-chronicles-of-england	5795	24	0	0	0	135	8	1	29	8
@@ -5942,6 +5947,7 @@ en/long-reads/tudor-forts-milford-haven	6933	23	0	0	0	260	9	1	52	19
 en/long-reads/two-king-arthurs	5353	24	2	0	0	131	11	1	17	14
 en/long-reads/ty-illtud	7258	25	0	0	0	288	10	1	68	14
 en/long-reads/unconquered	11069	24	0	0	0	419	9	1	49	47
+en/long-reads/upper-hepste-valley	7845	27	0	0	0	278	7	1	32	35
 en/long-reads/vairdre-book-george-owen	6907	26	0	0	0	270	8	1	51	22
 en/long-reads/vale-of-rheidol-railway	6218	29	0	0	0	387	9	1	58	42
 en/long-reads/valleys-to-the-wells	6809	26	0	0	0	405	6	1	66	38

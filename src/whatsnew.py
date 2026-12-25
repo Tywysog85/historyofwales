@@ -11,6 +11,14 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-25", "New Long Read: Rural Breconshire at War", "Erthygl Newydd: Cefn Gwlad Brycheiniog yn y Rhyfel",
+     "How Breconshire’s farms and villages fed the nation in 1939–45: the war agricultural committee, the plough-up, the Land Girls, the evacuees and the rose-hip pickers.",
+     "Sut y bwydodd ffermydd a phentrefi Brycheiniog y genedl yn 1939–45: y pwyllgor amaeth rhyfel, yr aredig, Merched y Tir, y faciwîs a chasglwyr egroes.",
+     "story-breconshire-home-front.html"),
+    ("2026-12-25", "New Long Read: The Upper Hepste Valley", "Erthygl Newydd: Blaen Cwm Hepste",
+     "A Bronze Age landscape high in Bannau Brycheiniog: cairns, hut circles and old shelters, with a companion page on the beating of the bounds of Tretower and Crickhowell in 1863 and 1864.",
+     "Tirwedd o’r Oes Efydd yn uchel ym Mannau Brycheiniog: carneddau, cytiau crwn a hen lochesi, gydag erthygl gydymaith am guro ffiniau Tretŵr a Chrucywel yn 1863 a 1864.",
+     "story-upper-hepste-valley.html"),
     ("2026-12-24", 'Elidir Mwynfawr: the Page Has Grown', 'Elidir Mwynfawr: Mae’r Dudalen wedi Tyfu',
      'The page on Elidir Mwynfawr has grown: the prince of the North who married Eurgain, daughter of Maelgwn Gwynedd, came to claim Gwynedd and fell at Aber Mewydus, and the fourteen privileges the men of Arfon won.',
      'Mae’r dudalen ar Elidir Mwynfawr wedi tyfu: tywysog o’r Gogledd a briododd Eurgain ferch Maelgwn Gwynedd, a ddaeth i hawlio Gwynedd ac a syrthiodd yn Aber Mewydus, a’r pedair braint ar ddeg a enillodd gwŷr Arfon.', 'person-elidir-mwynfawr.html'),
@@ -5485,6 +5493,7 @@ GROUPS = {
     "2026-12-17|person-saints-of-gower-and-glamorgan.html": ['people/saints-of-gower-and-glamorgan', 'people/saints-of-cardiff-and-gwent', 'people/saints-of-north-pembrokeshire', 'people/saints-of-dyffryn-clwyd', 'people/saints-of-llandeilo-fawr'],
     '2026-12-16|person-nansi-richards.html': ['people/cledwyn-hughes', 'people/nansi-richards', 'people/wynford-vaughan-thomas', 'people/owain-ap-cadwgan', 'places/plas-newydd-anglesey', 'places/aberconwy-house'],
     "place-roch-castle.html": ['places/roch-castle', 'places/st-clears-castle', 'places/rhayader-castle'],
+    "story-upper-hepste-valley.html": ['long-reads/upper-hepste-valley', 'long-reads/beating-the-bounds-tretower-crickhowell'],
     "story-arthurian-dynasty-glamorgan.html": ['long-reads/arthurian-dynasty-glamorgan', 'long-reads/saints-of-arthurs-age'],
     "story-welsh-manors-hay-pencelli.html": ['long-reads/welsh-manors-hay-pencelli', 'long-reads/breconshire-commons-enclosure', 'long-reads/gilwern-llanelly-hill'],
     "story-gwenllian-morgan.html": ['long-reads/gwenllian-morgan', 'long-reads/evan-jones-tyn-y-pant', 'long-reads/brecon-priory-woollen-mill', 'long-reads/meredith-jones-mapmaker', 'long-reads/deiniol-williams', 'people/thomas-coke'],
