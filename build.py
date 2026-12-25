@@ -8216,6 +8216,7 @@ def main():
     unique_titles_en(pages)
     pages = LOCS.backlinks(pages)  # "More local stories" at the end of each long read on the Local Stories hub
     pages = ARCH.backlinks(pages)  # "Explore all the archives" on the pages the Archives hub links to (src/archives.py)
+    import page_pics as PPIC; pages = PPIC.place(pages, lit_fig)   # pictures in the text of long reads, towns, ages, battles... (src/page_pics.py, 25 Dec 2026)
     pages = WP.split(pages, BASE_URL, LANG_BOOT, LANG_TOGGLE, SEO.tidy_title, SEO.tidy_desc)  # English pages and their Welsh twins in cy/
     # the number of pages on the site, in the home page's row of figures (Ifan, 26 Nov 2026): every page a reader can open, English and Cymraeg
     n_pages = sum(1 for n, t in pages.items() if n.endswith(".html") and isinstance(t, str) and n not in ("404.html", "cy/404.html") and "<main" in t and 'name="robots" content="noindex' not in t)   # "<main": not the Google and Yandex check files

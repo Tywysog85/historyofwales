@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Pictures in the text on any kind of page** (25 Dec 2026): `src/page_pics.py` PICS[page] = (English phrase, Cymraeg phrase, `fig(...)`) puts each picture straight after the paragraph holding its phrase, on long reads, towns, ages, battles, places and people alike, without touching the page's own file; the build stops if a phrase is missing or stands twice. A 429 from upload.wikimedia.org carries `retry-after: 600`: wait the full ten minutes, since asking again sooner only brings 330 px copies.
 - **Bartrum's WCD as one text file** (24 Dec 2026): archive.org serves A Welsh Classical Dictionary as a single ~2.6 MB djvu.txt; download once and `grep '^NAME'` for entries (cite keys can add `#from=` anchors). maryjones.us now shows a bot check and canmore.org.uk is blocked from the cloud.
 - **Welsh recipes and food history** (24 Dec 2026): museum.wales blocks the cloud, but the same Welsh Fare recipes by Minwel Tibbott are open on People's Collection Wales (`/story/513776`, one item a recipe, `/items/<id>`). Recipe pages: `src/lr_welsh_recipes.py` (amounts as `||` rows, method in our own words, never the source's sentences or photos); allergens and oven heats are part of the second fact-check.
 - **Reading a long phone screenshot** (24 Dec 2026): a 270×7235 GoatCounter capture is unreadable whole; cut it into 900-px strips with PIL and upscale each 3× (`crop`, `resize(LANCZOS)`), then read the strips one by one.
