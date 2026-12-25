@@ -4742,3 +4742,9 @@ DC24I = {'person-rhydderch-hael.html': 'Rhydderch Hael, brenin Ystrad Clud ar Gr
     'story-was-iolo-a-forger.html': 'A ffugiodd Iolo Morganwg hen destunau Cymraeg? Y pum cyhuddiad a’r dystiolaeth, ochr yn ochr â’r achos drosto: y llawysgrifau a achubodd, yr Orsedd a’i athrylith.'}
 assert all(len(v) <= 65 for v in list(T24I.values()) + list(TC24I.values()))
 T.update(T24I); TC.update(TC24I); D.update(D24I); DC.update(DC24I)
+
+# 25 Dec 2026 grow run (n25a): sharp titles for grown book pages
+T25N = {'book-laws.html': 'The Books of the Law: The Manuscripts of Hywel Dda’s Laws', 'book-basingwerk.html': 'The Black Book of Basingwerk: Gutun Owain’s History to 1461', 'book-bardd-cwsc.html': 'The Sleeping Bard (1703): Ellis Wynne’s Visions of Wales'}
+TC25N = {'book-laws.html': 'Llyfrau’r Gyfraith: Llawysgrifau Cyfraith Hywel Dda', 'book-basingwerk.html': 'Llyfr Du Basing: hanes y Cymry hyd 1461 yn llaw Gutun Owain', 'book-bardd-cwsc.html': 'Gweledigaetheu y Bardd Cwsc, 1703: gwaith Ellis Wynne o’r Lasynys'}
+assert all(len(v) <= 65 for v in list(T25N.values()) + list(TC25N.values()))
+T.update(T25N); TC.update(TC25N)

@@ -42,7 +42,7 @@ cy/brenhinoedd/meirionnydd	6649	28	0	0	8	302	7	1	43	30
 cy/brenhinoedd/powys	8800	60	0	0	6	322	15	1	27	46
 cy/brenhinoedd/rheged	5674	32	0	0	7	192	13	1	30	18
 cy/brenhinoedd/rhos	6452	26	0	0	8	257	11	1	35	28
-cy/brenhinoedd/ystrad-clud	6261	33	0	0	7	235	12	1	33	25
+cy/brenhinoedd/ystrad-clud	6831	34	0	0	7	286	12	1	42	30
 cy/brwydrau/aber-tywi	4438	22	1	0	3	163	8	1	22	18
 cy/brwydrau/aberafan-castle-stormed	3517	24	2	0	3	129	8	1	23	10
 cy/brwydrau/aberconwy	8161	30	1	0	3	376	11	1	34	55
@@ -338,7 +338,7 @@ cy/chwedlau/afanc	5463	23	0	0	1	231	12	1	33	24
 cy/chwedlau/arthur	6080	28	0	0	5	237	12	2	31	26
 cy/chwedlau/blodeuwedd	5438	26	0	0	5	258	10	2	42	24
 cy/chwedlau/branwen	4966	36	0	0	6	185	10	2	34	15
-cy/chwedlau/cadair	3379	19	0	0	2	165	12	1	22	18
+cy/chwedlau/cadair	6731	24	0	0	2	345	14	1	44	40
 cy/chwedlau/cantre	7801	26	0	0	3	298	13	2	39	33
 cy/chwedlau/culhwch	5854	31	0	0	5	234	14	1	37	24
 cy/chwedlau/dragons	6970	25	0	0	5	367	12	1	42	45
@@ -349,7 +349,7 @@ cy/chwedlau/lludd	5572	32	0	0	5	226	13	1	35	23
 cy/chwedlau/llynyfan	5797	21	0	0	1	242	12	2	40	22
 cy/chwedlau/macsen	8410	27	0	0	5	413	13	1	45	53
 cy/chwedlau/manawydan	5764	30	0	0	5	282	9	1	41	29
-cy/chwedlau/melangell	2976	21	0	0	3	121	8	1	20	11
+cy/chwedlau/melangell	8369	24	0	0	3	364	10	1	56	35
 cy/chwedlau/owain	7097	34	0	0	4	313	12	1	36	37
 cy/chwedlau/pwyll	6573	26	0	0	5	296	9	1	36	36
 cy/chwedlau/taliesin	6433	24	0	0	5	286	13	2	39	32
@@ -1879,8 +1879,8 @@ cy/lleoedd/wrexham-university	6053	28	1	0	6	382	9	1	48	48
 cy/lleoedd/y-bwlwarcau	5085	35	0	0	7	239	9	1	43	20
 cy/lleoedd/ybala	8167	31	0	0	4	378	13	1	43	47
 cy/lleoedd/ybere	9020	39	0	0	10	427	18	1	68	42
-cy/lleoedd/ygaer	3844	31	0	0	5	150	10	1	21	16
-cy/lleoedd/yrysgwrn	4147	27	0	0	7	231	9	1	21	34
+cy/lleoedd/ygaer	8113	31	0	0	5	375	13	1	44	47
+cy/lleoedd/yrysgwrn	8099	27	0	0	7	529	11	1	48	78
 cy/lleoedd/ystrad-meurig	5605	31	1	0	4	274	9	1	36	34
 cy/lleoedd/ystumgwern	6649	36	0	0	9	265	9	1	48	21
 cy/llwybrau-ysgol/arthur	2682	27	0	0	13	0	11	1	0	0
@@ -1916,8 +1916,8 @@ cy/llwybrau/women	4443	26	0	0	6	103	15	1	12	12
 cy/llwybrau/world	2977	21	0	0	0	103	15	1	15	10
 cy/llyfrau/aneirin	5715	32	1	0	8	165	9	1	28	14
 cy/llyfrau/annales	7120	29	0	0	2	263	12	1	36	27
-cy/llyfrau/bardd-cwsc	2666	23	0	0	8	81	7	1	16	6
-cy/llyfrau/basingwerk	2842	22	0	0	4	99	9	1	14	10
+cy/llyfrau/bardd-cwsc	7768	23	0	0	8	330	9	1	44	38
+cy/llyfrau/basingwerk	8005	24	0	0	4	366	11	1	40	46
 cy/llyfrau/bible	3574	22	0	0	8	155	10	1	20	17
 cy/llyfrau/black	6572	23	0	0	8	211	14	1	31	22
 cy/llyfrau/boston	5720	22	0	0	3	285	10	1	38	31
@@ -1934,7 +1934,7 @@ cy/llyfrau/hendregadredd	7039	24	0	0	8	322	14	1	43	34
 cy/llyfrau/historia	5522	23	0	0	8	159	13	1	28	13
 cy/llyfrau/jesus-20	7825	22	0	0	2	274	12	1	31	36
 cy/llyfrau/juvencus	5252	23	0	0	8	217	6	1	36	21
-cy/llyfrau/laws	3109	20	0	0	8	100	8	1	13	11
+cy/llyfrau/laws	6607	24	0	0	8	250	10	1	31	28
 cy/llyfrau/lewys-glyn-cothi	6589	24	0	0	4	257	10	1	34	29
 cy/llyfrau/llanbeblig	6053	25	0	0	2	299	11	1	46	31
 cy/llyfrau/llandaf	6533	24	0	0	8	259	11	1	33	29
@@ -4534,8 +4534,8 @@ en/battles/y-dalar-hir	3972	20	1	0	0	162	6	1	24	17
 en/battles/ystrad-peithyll	3383	23	0	0	3	134	9	1	21	14
 en/books/aneirin	6048	32	1	0	8	165	9	1	28	14
 en/books/annales	7699	29	0	0	2	263	12	1	36	27
-en/books/bardd-cwsc	2872	23	0	0	8	81	7	1	16	6
-en/books/basingwerk	3059	22	0	0	4	99	9	1	14	10
+en/books/bardd-cwsc	8281	23	0	0	8	330	9	1	44	38
+en/books/basingwerk	8655	24	0	0	4	366	11	1	40	46
 en/books/bible	3857	22	0	0	8	155	10	1	20	17
 en/books/black	7034	23	0	0	8	211	14	1	31	22
 en/books/boston	6203	22	0	0	3	285	10	1	38	31
@@ -4552,7 +4552,7 @@ en/books/hendregadredd	7568	24	0	0	8	322	14	1	43	34
 en/books/historia	6179	23	0	0	8	159	13	1	28	13
 en/books/jesus-20	8474	22	0	0	2	274	12	1	31	36
 en/books/juvencus	5483	23	0	0	8	217	6	1	36	21
-en/books/laws	3500	20	0	0	8	100	8	1	13	11
+en/books/laws	7181	24	0	0	8	250	10	1	31	28
 en/books/lewys-glyn-cothi	7078	24	0	0	4	257	10	1	34	29
 en/books/llanbeblig	6545	25	0	0	2	299	11	1	46	31
 en/books/llandaf	7180	24	0	0	8	259	11	1	33	29
@@ -5069,12 +5069,12 @@ en/kings/meirionnydd	7181	28	0	0	8	302	7	1	43	30
 en/kings/powys	9695	60	0	0	6	322	15	1	27	46
 en/kings/rheged	6273	32	0	0	7	192	13	1	30	18
 en/kings/rhos	7079	26	0	0	8	257	11	1	35	28
-en/kings/ystrad-clud	7081	33	0	0	7	235	12	1	33	25
+en/kings/ystrad-clud	7680	34	0	0	7	286	12	1	42	30
 en/legends/afanc	6060	23	0	0	1	231	12	1	33	24
 en/legends/arthur	6628	28	0	0	5	237	12	2	31	26
 en/legends/blodeuwedd	5846	26	0	0	5	258	10	2	42	24
 en/legends/branwen	5498	36	0	0	6	185	10	2	34	15
-en/legends/cadair	3536	19	0	0	2	165	12	1	22	18
+en/legends/cadair	7014	24	0	0	2	345	14	1	44	40
 en/legends/cantre	8220	26	0	0	3	298	13	2	39	33
 en/legends/culhwch	6289	31	0	0	5	234	14	1	37	24
 en/legends/dragons	7420	25	0	0	5	367	12	1	42	45
@@ -5085,7 +5085,7 @@ en/legends/lludd	6197	32	0	0	5	226	13	1	35	23
 en/legends/llynyfan	6502	21	0	0	1	242	12	2	40	22
 en/legends/macsen	8907	27	0	0	5	413	13	1	45	53
 en/legends/manawydan	6134	30	0	0	5	282	9	1	41	29
-en/legends/melangell	3106	21	0	0	3	121	8	1	20	11
+en/legends/melangell	9001	24	0	0	3	364	10	1	56	35
 en/legends/owain	7681	34	0	0	4	313	12	1	36	37
 en/legends/pwyll	6934	26	0	0	5	296	9	1	36	36
 en/legends/taliesin	7113	24	0	0	5	286	13	2	39	32
@@ -7594,8 +7594,8 @@ en/places/wrexham-university	6233	28	1	0	6	382	9	1	48	48
 en/places/y-bwlwarcau	5244	35	0	0	7	239	9	1	43	20
 en/places/ybala	8609	31	0	0	4	378	13	1	43	47
 en/places/ybere	9331	39	0	0	10	427	18	1	68	42
-en/places/ygaer	4027	31	0	0	5	150	10	1	21	16
-en/places/yrysgwrn	4372	27	0	0	7	231	9	1	21	34
+en/places/ygaer	8761	31	0	0	5	375	13	1	44	47
+en/places/yrysgwrn	8552	27	0	0	7	529	11	1	48	78
 en/places/ystrad-meurig	5853	31	1	0	4	274	9	1	36	34
 en/places/ystumgwern	7181	36	0	0	9	265	9	1	48	21
 en/saints/brycheiniog	3562	28	0	0	14	78	16	1	14	6
