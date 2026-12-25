@@ -6350,3 +6350,8 @@ TCSWR2 = {"person-anthony-hopkins.html": "Syr Anthony Hopkins: actor o Bort Talb
         "person-elaine-morgan.html": "Elaine Morgan: sgriptiwr ac awdur The Descent of Woman"}
 assert all(len(v) <= 65 for v in list(TSWR2.values()) + list(TCSWR2.values()))
 T.update(TSWR2); TC.update(TCSWR2)
+# 25 Dec 2026 grow run (n25a): sharp titles for grown book pages
+T25N = {'book-laws.html': 'The Books of the Law: The Manuscripts of Hywel Dda’s Laws', 'book-basingwerk.html': 'The Black Book of Basingwerk: Gutun Owain’s History to 1461', 'book-bardd-cwsc.html': 'The Sleeping Bard (1703): Ellis Wynne’s Visions of Wales'}
+TC25N = {'book-laws.html': 'Llyfrau’r Gyfraith: Llawysgrifau Cyfraith Hywel Dda', 'book-basingwerk.html': 'Llyfr Du Basing: hanes y Cymry hyd 1461 yn llaw Gutun Owain', 'book-bardd-cwsc.html': 'Gweledigaetheu y Bardd Cwsc, 1703: gwaith Ellis Wynne o’r Lasynys'}
+assert all(len(v) <= 65 for v in list(T25N.values()) + list(TC25N.values()))
+T.update(T25N); TC.update(TC25N)

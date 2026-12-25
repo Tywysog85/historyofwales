@@ -19,7 +19,7 @@ cy/athrawon/glyndwr	2542	27	1	0	0	0	11	1	0	0
 cy/athrawon/industrial	2817	27	1	0	0	9	11	1	1	1
 cy/athrawon/kings	2703	27	1	0	0	0	11	1	0	0
 cy/athrawon/medieval	3199	27	1	0	0	0	11	1	0	0
-cy/athrawon/modern	2678	27	1	0	0	0	11	1	0	0
+cy/athrawon/modern	2794	27	1	0	0	0	11	1	0	0
 cy/athrawon/revival	2991	27	1	0	0	0	11	1	0	0
 cy/athrawon/roman	3329	27	1	0	0	0	11	1	0	0
 cy/athrawon/saints	3042	27	1	0	0	0	11	1	0	0
@@ -42,7 +42,7 @@ cy/brenhinoedd/meirionnydd	6649	28	0	0	8	302	7	1	43	30
 cy/brenhinoedd/powys	8800	60	0	0	6	322	15	1	27	46
 cy/brenhinoedd/rheged	5674	32	0	0	7	192	13	1	30	18
 cy/brenhinoedd/rhos	6452	26	0	0	8	257	11	1	35	28
-cy/brenhinoedd/ystrad-clud	6261	33	0	0	7	235	12	1	33	25
+cy/brenhinoedd/ystrad-clud	6831	34	0	0	7	286	12	1	42	30
 cy/brwydrau/aber-tywi	4438	22	1	0	3	163	8	1	22	18
 cy/brwydrau/aberafan-castle-stormed	3517	24	2	0	3	129	8	1	23	10
 cy/brwydrau/aberconwy	8161	30	1	0	3	376	11	1	34	55
@@ -311,7 +311,7 @@ cy/brwydrau/the-siege-of-pembroke	7474	35	1	0	5	378	9	1	61	37
 cy/brwydrau/the-siege-of-pembroke-1648	6508	35	3	0	3	365	8	1	68	31
 cy/brwydrau/the-siege-of-raglan	7594	37	2	0	3	395	9	1	68	36
 cy/brwydrau/the-siege-of-rhuddlan	9618	34	1	0	5	475	8	1	55	59
-cy/brwydrau/the-siege-of-ynys-lannog	4121	24	0	0	3	135	9	1	16	17
+cy/brwydrau/the-siege-of-ynys-lannog	4045	23	0	0	3	135	9	1	16	17
 cy/brwydrau/the-siege-of-ynys-metcaut-lindisfarne	5913	31	1	0	3	242	9	1	36	25
 cy/brwydrau/the-silures-defeat-a-legion	3911	22	0	0	3	125	7	1	16	14
 cy/brwydrau/the-slaughter-of-the-severn	6756	26	1	0	3	312	7	1	37	39
@@ -338,7 +338,7 @@ cy/chwedlau/afanc	5463	23	0	0	1	231	12	1	33	24
 cy/chwedlau/arthur	6080	28	0	0	5	237	12	2	31	26
 cy/chwedlau/blodeuwedd	5438	26	0	0	5	258	10	2	42	24
 cy/chwedlau/branwen	4966	36	0	0	6	185	10	2	34	15
-cy/chwedlau/cadair	3379	19	0	0	2	165	12	1	22	18
+cy/chwedlau/cadair	6731	24	0	0	2	345	14	1	44	40
 cy/chwedlau/cantre	7801	26	0	0	3	298	13	2	39	33
 cy/chwedlau/culhwch	5854	31	0	0	5	234	14	1	37	24
 cy/chwedlau/dragons	6970	25	0	0	5	367	12	1	42	45
@@ -349,7 +349,7 @@ cy/chwedlau/lludd	5572	32	0	0	5	226	13	1	35	23
 cy/chwedlau/llynyfan	5797	21	0	0	1	242	12	2	40	22
 cy/chwedlau/macsen	8410	27	0	0	5	413	13	1	45	53
 cy/chwedlau/manawydan	5764	30	0	0	5	282	9	1	41	29
-cy/chwedlau/melangell	2976	21	0	0	3	121	8	1	20	11
+cy/chwedlau/melangell	8369	24	0	0	3	364	10	1	56	35
 cy/chwedlau/owain	7097	34	0	0	4	313	12	1	36	37
 cy/chwedlau/pwyll	6573	26	0	0	5	296	9	1	36	36
 cy/chwedlau/taliesin	6433	24	0	0	5	286	13	2	39	32
@@ -868,6 +868,7 @@ cy/erthyglau/beirdd-brycheiniog	5988	21	0	0	0	204	9	1	38	16
 cy/erthyglau/beli-a-bran	6273	26	0	0	0	198	7	1	44	11
 cy/erthyglau/beth-petai-cymru-wedi-cadw-ei-chyfoeth	9755	26	0	0	0	500	10	1	58	59
 cy/erthyglau/bill-cooper-ar-ol-y-dilyw	4153	25	0	0	0	171	6	1	38	10
+cy/erthyglau/blaen-cwm-hepste	7769	27	0	0	0	278	7	1	32	35
 cy/erthyglau/bleddyn-ap-maenarch	3734	22	0	0	0	102	9	1	26	4
 cy/erthyglau/bleiddud	4824	23	0	0	0	178	8	1	33	15
 cy/erthyglau/blits-cymru	6035	26	0	0	0	318	11	1	52	28
@@ -944,6 +945,7 @@ cy/erthyglau/creiriau-beirdd-cymru	5393	24	0	0	0	211	10	1	36	20
 cy/erthyglau/croes-naid	5135	26	0	0	0	238	5	1	37	24
 cy/erthyglau/croniclydd-cwm-hir	5773	24	0	0	0	135	8	1	21	12
 cy/erthyglau/crug-merddyn-gwyn	6147	28	0	0	0	282	8	1	64	15
+cy/erthyglau/curo-ffiniau-tretwr-a-chrucywel	6286	24	0	0	0	185	6	1	35	15
 cy/erthyglau/cwrt-bryn-y-beirdd	6815	26	0	0	0	300	10	1	68	16
 cy/erthyglau/cyfoeth-y-gorllewin	5623	28	0	0	0	184	17	1	20	21
 cy/erthyglau/cymdeithas-amaethyddol-brycheiniog	4608	22	0	0	0	170	10	1	43	7
@@ -963,6 +965,8 @@ cy/erthyglau/david-powel-a-hanes-cambria	4864	26	0	0	0	171	5	1	32	14
 cy/erthyglau/david-samwell-llawfeddyg-cook	4511	24	1	0	0	155	8	1	35	9
 cy/erthyglau/deddf-cenedlaethau-r-dyfodol-2015	6703	24	0	0	0	319	8	1	31	45
 cy/erthyglau/deddf-llywodraeth-cymru-1998	6828	24	0	0	0	391	9	1	37	58
+cy/erthyglau/deddf-llywodraeth-cymru-2006	8542	26	0	0	0	409	6	1	39	59
+cy/erthyglau/deddf-rhoi-organau-2013	8067	27	0	0	0	398	6	1	40	56
 cy/erthyglau/deiniol-williams-addysg-brycheiniog	4695	23	0	0	0	132	8	1	32	6
 cy/erthyglau/disgrifiad-gerallt-o-gymru	5537	26	0	0	0	153	9	1	31	10
 cy/erthyglau/diwedd-y-daith	6116	22	0	0	0	348	9	1	47	36
@@ -993,6 +997,7 @@ cy/erthyglau/ffermydd-bannau-brycheiniog	6285	26	0	0	0	153	7	1	29	11
 cy/erthyglau/fferreg	5674	25	0	0	0	220	7	1	40	17
 cy/erthyglau/ffoli-pont-y-pwl	6102	24	0	0	0	412	6	1	71	39
 cy/erthyglau/fforest-fawr-brycheiniog	5804	23	0	0	0	171	8	1	25	16
+cy/erthyglau/ffrynt-cartref-brycheiniog	7603	27	0	0	0	202	8	1	32	19
 cy/erthyglau/ffynhonnau-sanctaidd-1846	8580	27	0	0	0	263	9	1	45	22
 cy/erthyglau/ffynnon-fair-cefn-meiriadog	6462	28	0	0	0	384	5	1	72	33
 cy/erthyglau/ffyrdd-mor-yr-iwerydd	6385	26	0	0	0	312	11	1	30	42
@@ -1284,6 +1289,7 @@ cy/lleoedd/beaumaris	12526	47	1	0	9	664	25	1	73	88
 cy/lleoedd/bedd-morris-and-the-stones-of-cwm-gwaun	8743	35	0	0	7	511	11	1	69	59
 cy/lleoedd/bedd-yr-afanc-and-mountain-tombs	6672	33	0	0	6	315	10	1	41	38
 cy/lleoedd/beddau-folau-clyro-and-the-cists-of-rhayader	7439	32	0	0	6	401	11	1	43	53
+cy/lleoedd/beddgelert-priory	6786	34	0	0	10	386	9	1	60	40
 cy/lleoedd/benton-castle	3330	24	0	0	10	138	10	1	30	9
 cy/lleoedd/bersham-ironworks	5109	28	0	0	4	342	11	1	56	33
 cy/lleoedd/bethlehem	4943	26	0	0	7	280	10	1	43	29
@@ -1452,6 +1458,7 @@ cy/lleoedd/coleg-cymraeg-cenedlaethol	5424	32	2	0	7	250	8	1	37	27
 cy/lleoedd/coleg-harlech	6528	31	0	0	7	372	9	1	50	44
 cy/lleoedd/colwyn-castle	5397	33	0	0	10	314	9	1	64	23
 cy/lleoedd/conwy	12680	52	0	0	9	547	34	1	42	83
+cy/lleoedd/corbalengus-stone-of-penbryn-and-the-silian-stone	10106	34	0	0	7	530	9	1	70	63
 cy/lleoedd/court-stones-and-the-standing-stones-of-glascwm	8908	34	0	0	7	583	12	1	41	94
 cy/lleoedd/coychurch-crosses-and-the-stones-of-nottage-and-pyle	7047	33	0	0	7	314	11	1	41	36
 cy/lleoedd/crai-reservoir	5218	34	0	0	7	351	9	1	50	40
@@ -1577,6 +1584,8 @@ cy/lleoedd/hwylfar-ceirw-and-the-great-orme	6854	30	0	0	7	371	11	1	54	43
 cy/lleoedd/hyddgen-stone-row-and-the-standing-stones-of-arwystli	8564	29	0	0	7	401	12	1	34	57
 cy/lleoedd/inscribed-stones-and-crosses-of-merthyr-mawr	8706	30	0	0	7	412	10	1	42	59
 cy/lleoedd/inscribed-stones-of-cenarth-llanfihangel-ar-arth-and-llanpumsaint	9281	32	0	0	7	411	11	1	55	46
+cy/lleoedd/inscribed-stones-of-gwytherin-and-llangernyw	10034	32	0	0	7	368	11	1	50	41
+cy/lleoedd/inscribed-stones-of-llanwnnws-llanllyr-and-llanilar	8907	34	3	0	7	448	10	1	52	58
 cy/lleoedd/inscribed-stones-of-maenclochog-and-morvil	8280	32	0	0	7	330	11	1	54	30
 cy/lleoedd/inscribed-stones-of-penmachno-and-voelas	8483	33	0	0	7	419	11	1	40	61
 cy/lleoedd/inscribed-stones-of-sealyham-and-llangwarren	8079	32	0	0	7	358	12	1	55	35
@@ -1754,7 +1763,7 @@ cy/lleoedd/saith-maen-and-the-standing-stones-of-llanafanfawr	8058	33	0	0	7	500	
 cy/lleoedd/sampsons-jack-and-the-standing-stones-of-west-gower	8358	33	0	0	7	492	10	1	39	81
 cy/lleoedd/school-of-dewi-at-st-davids	7168	34	1	0	7	364	8	1	36	52
 cy/lleoedd/segontium	7144	54	0	0	5	282	25	1	31	38
-cy/lleoedd/senedd	5461	46	0	0	5	279	22	1	22	42
+cy/lleoedd/senedd	5696	48	0	0	5	279	24	1	22	42
 cy/lleoedd/senghennydd	4081	35	0	0	6	162	21	1	21	19
 cy/lleoedd/six-stones-the-fedw-and-y-capel-circles	9958	36	0	0	7	493	11	1	40	78
 cy/lleoedd/skenfrith-castle	6859	34	0	0	10	310	10	1	61	23
@@ -1885,7 +1894,10 @@ cy/lleoedd/y-bwlwarcau	5085	35	0	0	7	239	9	1	43	20
 cy/lleoedd/ybala	8167	31	0	0	4	378	13	1	43	47
 cy/lleoedd/ybere	9020	39	0	0	10	427	18	1	68	42
 cy/lleoedd/ygaer	3844	31	0	0	5	150	10	1	21	16
+cy/lleoedd/ynys-seiriol	7386	36	0	0	10	438	8	1	56	54
 cy/lleoedd/yrysgwrn	4147	27	0	0	7	231	9	1	21	34
+cy/lleoedd/ygaer	8113	31	0	0	5	375	13	1	44	47
+cy/lleoedd/yrysgwrn	8099	27	0	0	7	529	11	1	48	78
 cy/lleoedd/ystrad-meurig	5605	31	1	0	4	274	9	1	36	34
 cy/lleoedd/ystumgwern	6649	36	0	0	9	265	9	1	48	21
 cy/llwybrau-ysgol/arthur	2682	27	0	0	13	0	11	1	0	0
@@ -1921,8 +1933,8 @@ cy/llwybrau/women	4443	26	0	0	6	103	15	1	12	12
 cy/llwybrau/world	2977	21	0	0	0	103	15	1	15	10
 cy/llyfrau/aneirin	5715	32	1	0	8	165	9	1	28	14
 cy/llyfrau/annales	7120	29	0	0	2	263	12	1	36	27
-cy/llyfrau/bardd-cwsc	2666	23	0	0	8	81	7	1	16	6
-cy/llyfrau/basingwerk	2842	22	0	0	4	99	9	1	14	10
+cy/llyfrau/bardd-cwsc	7768	23	0	0	8	330	9	1	44	38
+cy/llyfrau/basingwerk	8005	24	0	0	4	366	11	1	40	46
 cy/llyfrau/bible	3574	22	0	0	8	155	10	1	20	17
 cy/llyfrau/black	6572	23	0	0	8	211	14	1	31	22
 cy/llyfrau/boston	5720	22	0	0	3	285	10	1	38	31
@@ -1939,7 +1951,7 @@ cy/llyfrau/hendregadredd	7039	24	0	0	8	322	14	1	43	34
 cy/llyfrau/historia	5522	23	0	0	8	159	13	1	28	13
 cy/llyfrau/jesus-20	7825	22	0	0	2	274	12	1	31	36
 cy/llyfrau/juvencus	5252	23	0	0	8	217	6	1	36	21
-cy/llyfrau/laws	3109	20	0	0	8	100	8	1	13	11
+cy/llyfrau/laws	6607	24	0	0	8	250	10	1	31	28
 cy/llyfrau/lewys-glyn-cothi	6589	24	0	0	4	257	10	1	34	29
 cy/llyfrau/llanbeblig	6053	25	0	0	2	299	11	1	46	31
 cy/llyfrau/llandaf	6533	24	0	0	8	259	11	1	33	29
@@ -2462,11 +2474,14 @@ cy/oesoedd/britons	7160	66	0	0	7	19	165	1	1	3
 cy/oesoedd/glyndwr	16919	104	0	0	9	565	113	1	46	79
 cy/oesoedd/industrial	14864	220	0	0	6	132	259	1	13	17
 cy/oesoedd/kings	5512	85	0	0	7	0	108	1	0	0
+cy/oesoedd/medieval	9781	111	0	0	10	9	280	1	1	1
+cy/oesoedd/medieval	9731	111	0	0	10	9	278	1	1	1
+cy/oesoedd/modern	14172	251	0	0	7	9	284	1	1	1
 cy/oesoedd/medieval	9768	111	0	0	10	9	280	1	1	1
 cy/oesoedd/modern	14042	249	0	0	7	9	282	1	1	1
 cy/oesoedd/revival	7407	118	0	0	4	0	131	1	0	0
 cy/oesoedd/roman	13914	80	1	0	5	459	75	1	54	53
-cy/oesoedd/saints	27158	392	0	0	7	0	416	1	0	0
+cy/oesoedd/saints	27224	392	0	0	7	0	419	1	0	0
 cy/oesoedd/today	7513	129	0	0	5	28	120	1	3	3
 cy/oesoedd/tudor	6811	113	0	0	4	9	118	1	1	1
 cy/pobl/a-g-edwards	7208	23	0	0	3	336	16	1	62	26
@@ -2531,6 +2546,7 @@ cy/pobl/billy-hughes	5390	22	0	0	1	316	16	1	50	32
 cy/pobl/billy-meredith	5931	23	1	0	1	410	24	1	56	49
 cy/pobl/blanche-parry	5548	24	4	0	4	243	17	1	47	20
 cy/pobl/bleddyn-ap-cynfyn	8891	35	0	0	4	292	63	1	26	41
+cy/pobl/bleddyn-williams	7082	32	3	0	1	506	18	1	44	81
 cy/pobl/bleiddian	3635	16	2	0	1	180	10	1	16	26
 cy/pobl/blodeuwedd	7142	39	1	0	5	259	71	1	33	30
 cy/pobl/boda-and-bodfan	3414	16	1	0	1	165	12	1	25	18
@@ -2573,7 +2589,9 @@ cy/pobl/carannog	6995	32	0	0	4	251	86	1	25	38
 cy/pobl/caratacus	8781	56	1	0	5	287	99	1	42	31
 cy/pobl/carbery-pryse	5595	25	0	0	3	266	18	1	46	24
 cy/pobl/carnhuanawc	7267	38	0	0	4	184	79	1	35	14
+cy/pobl/carwyn-james	5772	30	2	0	1	291	18	1	41	33
 cy/pobl/carwyn-jones	7053	28	0	0	1	399	23	1	41	52
+cy/pobl/carwyn-jones	7146	29	0	0	1	399	24	1	41	52
 cy/pobl/caswallon	7960	48	1	0	5	279	78	1	38	31
 cy/pobl/cathan	3115	19	1	0	1	133	13	1	18	15
 cy/pobl/catherine-zeta-jones	8568	30	0	0	1	409	28	1	28	64
@@ -2961,7 +2979,7 @@ cy/pobl/james-cowles-prichard	6211	32	0	0	3	277	16	1	56	20
 cy/pobl/james-dean-bradfield	7149	22	0	0	1	389	15	1	42	50
 cy/pobl/james-mansergh	6769	30	0	0	7	451	17	1	58	56
 cy/pobl/james-of-st-george	7134	33	0	0	4	468	11	1	80	42
-cy/pobl/jan-morris	5655	34	1	0	1	190	25	1	23	24
+cy/pobl/jan-morris	5674	34	1	0	1	190	26	1	23	24
 cy/pobl/jane-williams-ysgafell	3943	20	0	0	5	176	17	1	24	19
 cy/pobl/jasmine-joyce	6794	32	3	0	5	465	18	1	53	62
 cy/pobl/jasper-tudor	8712	44	1	0	3	478	34	1	79	45
@@ -3099,7 +3117,7 @@ cy/pobl/margaret-price	3602	18	0	0	1	231	14	1	34	26
 cy/pobl/marged-ferch-ifan	3370	21	1	0	3	116	16	1	19	11
 cy/pobl/maria-jane-williams	5049	23	0	0	4	212	16	1	42	15
 cy/pobl/marina-diamandis	7422	29	2	0	5	505	19	1	59	66
-cy/pobl/mark-drakeford	6476	24	1	0	1	423	18	1	46	56
+cy/pobl/mark-drakeford	6600	25	1	0	1	423	19	1	46	56
 cy/pobl/mark-hughes	3937	21	0	0	1	210	24	1	22	29
 cy/pobl/mark-williams-snooker	6453	34	0	0	1	396	18	1	51	46
 cy/pobl/martin-evans	3654	19	0	0	1	192	26	1	22	25
@@ -3224,7 +3242,7 @@ cy/pobl/rhiannon	4237	37	0	0	5	84	73	1	13	8
 cy/pobl/rhirid-flaidd	6861	25	1	0	7	315	19	1	41	36
 cy/pobl/rhodri-ab-owain-gwynedd	9593	24	0	0	8	531	16	1	65	66
 cy/pobl/rhodri-mawr	7994	56	1	0	7	173	87	1	24	18
-cy/pobl/rhodri-morgan	3431	23	1	0	1	155	16	1	19	19
+cy/pobl/rhodri-morgan	3558	24	1	0	1	155	17	1	19	19
 cy/pobl/rhonabwy	4606	34	0	0	4	119	78	1	17	13
 cy/pobl/rhun-ab-urien	8440	31	0	0	7	317	47	1	40	37
 cy/pobl/rhun-ap-maelgwn	4039	26	0	0	6	138	30	1	14	19
@@ -4121,7 +4139,7 @@ cy/trefi/neath	7456	41	0	0	4	336	22	1	39	41
 cy/trefi/nefyn	7945	27	0	0	4	400	16	1	55	43
 cy/trefi/nelson	6032	32	0	0	4	290	19	1	50	25
 cy/trefi/nevern	6102	37	0	0	4	272	16	1	36	31
-cy/trefi/new-quay	5538	26	0	0	4	312	15	1	44	34
+cy/trefi/new-quay	5561	26	0	0	4	312	16	1	44	34
 cy/trefi/newborough	7546	28	0	0	4	428	14	1	53	51
 cy/trefi/newcastle-emlyn	6289	31	0	0	4	312	20	1	43	32
 cy/trefi/newport	6343	39	0	0	4	299	27	1	44	31
@@ -4239,11 +4257,14 @@ en/ages/britons	7631	66	0	0	7	19	165	1	1	3
 en/ages/glyndwr	18174	104	0	0	9	574	113	1	47	80
 en/ages/industrial	15093	220	0	0	6	132	259	1	13	17
 en/ages/kings	5791	85	0	0	7	0	108	1	0	0
+en/ages/medieval	10256	111	0	0	10	9	280	1	1	1
+en/ages/medieval	10201	111	0	0	10	9	278	1	1	1
+en/ages/modern	14110	251	0	0	7	9	284	1	1	1
 en/ages/medieval	10239	111	0	0	10	9	280	1	1	1
 en/ages/modern	13987	249	0	0	7	9	282	1	1	1
 en/ages/revival	7645	118	0	0	4	9	131	1	1	1
 en/ages/roman	14461	80	1	0	5	459	75	1	54	53
-en/ages/saints	29352	392	0	0	7	0	416	1	0	0
+en/ages/saints	29429	392	0	0	7	0	419	1	0	0
 en/ages/today	7265	129	0	0	5	28	120	1	3	3
 en/ages/tudor	6963	113	0	0	4	9	118	1	1	1
 en/battles/aber-tywi	4907	22	1	0	3	163	8	1	22	18
@@ -4514,7 +4535,7 @@ en/battles/the-siege-of-pembroke	8005	35	1	0	5	378	9	1	61	37
 en/battles/the-siege-of-pembroke-1648	6698	35	3	0	3	365	8	1	68	31
 en/battles/the-siege-of-raglan	8376	37	2	0	3	395	9	1	68	36
 en/battles/the-siege-of-rhuddlan	10464	34	1	0	5	475	8	1	55	59
-en/battles/the-siege-of-ynys-lannog	4432	24	0	0	3	135	9	1	16	17
+en/battles/the-siege-of-ynys-lannog	4371	23	0	0	3	135	9	1	16	17
 en/battles/the-siege-of-ynys-metcaut-lindisfarne	6261	31	1	0	3	242	9	1	36	25
 en/battles/the-silures-defeat-a-legion	4248	22	0	0	3	125	7	1	16	14
 en/battles/the-slaughter-of-the-severn	7798	26	1	0	3	312	7	1	37	39
@@ -4539,8 +4560,8 @@ en/battles/y-dalar-hir	3972	20	1	0	0	162	6	1	24	17
 en/battles/ystrad-peithyll	3383	23	0	0	3	134	9	1	21	14
 en/books/aneirin	6048	32	1	0	8	165	9	1	28	14
 en/books/annales	7699	29	0	0	2	263	12	1	36	27
-en/books/bardd-cwsc	2872	23	0	0	8	81	7	1	16	6
-en/books/basingwerk	3059	22	0	0	4	99	9	1	14	10
+en/books/bardd-cwsc	8281	23	0	0	8	330	9	1	44	38
+en/books/basingwerk	8655	24	0	0	4	366	11	1	40	46
 en/books/bible	3857	22	0	0	8	155	10	1	20	17
 en/books/black	7034	23	0	0	8	211	14	1	31	22
 en/books/boston	6203	22	0	0	3	285	10	1	38	31
@@ -4557,7 +4578,7 @@ en/books/hendregadredd	7568	24	0	0	8	322	14	1	43	34
 en/books/historia	6179	23	0	0	8	159	13	1	28	13
 en/books/jesus-20	8474	22	0	0	2	274	12	1	31	36
 en/books/juvencus	5483	23	0	0	8	217	6	1	36	21
-en/books/laws	3500	20	0	0	8	100	8	1	13	11
+en/books/laws	7181	24	0	0	8	250	10	1	31	28
 en/books/lewys-glyn-cothi	7078	24	0	0	4	257	10	1	34	29
 en/books/llanbeblig	6545	25	0	0	2	299	11	1	46	31
 en/books/llandaf	7180	24	0	0	8	259	11	1	33	29
@@ -5074,12 +5095,12 @@ en/kings/meirionnydd	7181	28	0	0	8	302	7	1	43	30
 en/kings/powys	9695	60	0	0	6	322	15	1	27	46
 en/kings/rheged	6273	32	0	0	7	192	13	1	30	18
 en/kings/rhos	7079	26	0	0	8	257	11	1	35	28
-en/kings/ystrad-clud	7081	33	0	0	7	235	12	1	33	25
+en/kings/ystrad-clud	7680	34	0	0	7	286	12	1	42	30
 en/legends/afanc	6060	23	0	0	1	231	12	1	33	24
 en/legends/arthur	6628	28	0	0	5	237	12	2	31	26
 en/legends/blodeuwedd	5846	26	0	0	5	258	10	2	42	24
 en/legends/branwen	5498	36	0	0	6	185	10	2	34	15
-en/legends/cadair	3536	19	0	0	2	165	12	1	22	18
+en/legends/cadair	7014	24	0	0	2	345	14	1	44	40
 en/legends/cantre	8220	26	0	0	3	298	13	2	39	33
 en/legends/culhwch	6289	31	0	0	5	234	14	1	37	24
 en/legends/dragons	7420	25	0	0	5	367	12	1	42	45
@@ -5090,7 +5111,7 @@ en/legends/lludd	6197	32	0	0	5	226	13	1	35	23
 en/legends/llynyfan	6502	21	0	0	1	242	12	2	40	22
 en/legends/macsen	8907	27	0	0	5	413	13	1	45	53
 en/legends/manawydan	6134	30	0	0	5	282	9	1	41	29
-en/legends/melangell	3106	21	0	0	3	121	8	1	20	11
+en/legends/melangell	9001	24	0	0	3	364	10	1	56	35
 en/legends/owain	7681	34	0	0	4	313	12	1	36	37
 en/legends/pwyll	6934	26	0	0	5	296	9	1	36	36
 en/legends/taliesin	7113	24	0	0	5	286	13	2	39	32
@@ -5600,6 +5621,7 @@ en/long-reads/artorius-rex-discovered	6344	27	0	0	0	195	9	1	27	22
 en/long-reads/arvona-antiqua	8298	25	0	0	0	285	9	1	57	19
 en/long-reads/atlantic-sea-roads	6608	26	0	0	0	312	11	1	30	42
 en/long-reads/b-l-coombes	5814	26	0	0	0	198	8	1	28	21
+en/long-reads/beating-the-bounds-tretower-crickhowell	6406	24	0	0	0	185	6	1	35	15
 en/long-reads/beli-and-bran	6945	26	0	0	0	198	7	1	44	11
 en/long-reads/bill-cooper-after-the-flood	4593	25	0	0	0	171	6	1	38	10
 en/long-reads/black-friars-of-cardiff	7403	24	0	0	0	312	8	1	59	24
@@ -5616,6 +5638,7 @@ en/long-reads/brecon-forest-tramroad	6993	27	0	0	0	446	6	1	77	42
 en/long-reads/brecon-priory-monasteries	7414	25	0	0	0	265	8	1	34	28
 en/long-reads/brecon-priory-woollen-mill	6944	25	0	0	0	180	7	1	50	5
 en/long-reads/breconshire-commons-enclosure	5223	23	0	0	0	131	7	1	26	9
+en/long-reads/breconshire-home-front	7681	27	0	0	0	202	8	1	32	19
 en/long-reads/british-church-said-no	5993	24	0	0	0	203	8	1	40	15
 en/long-reads/brittany	7041	31	5	0	0	80	16	1	8	10
 en/long-reads/brut-chronicles-of-england	5795	24	0	0	0	135	8	1	29	8
@@ -5728,6 +5751,7 @@ en/long-reads/golden-age	11863	28	2	0	0	433	12	1	40	55
 en/long-reads/gomer-to-khumry	8460	29	1	0	0	327	15	1	32	41
 en/long-reads/goodwick-wreck	4192	23	1	0	0	188	9	1	44	10
 en/long-reads/government-of-wales-act-1998	7099	24	0	0	0	391	9	1	37	58
+en/long-reads/government-of-wales-act-2006	8704	26	0	0	0	409	6	1	39	59
 en/long-reads/grand-slam-years-1970s	5585	29	0	0	0	159	7	1	24	15
 en/long-reads/grange-of-cwmdeuddwr	7321	27	0	0	0	288	9	1	68	14
 en/long-reads/great-church-rebuilding	6353	22	0	0	0	162	9	1	20	17
@@ -5841,6 +5865,7 @@ en/long-reads/old-churches	6104	23	0	0	0	355	13	1	61	32
 en/long-reads/old-fields-of-north-wales	6434	23	0	0	0	153	8	1	19	16
 en/long-reads/old-quay-house-penally	8446	28	0	0	0	369	11	1	76	24
 en/long-reads/old-radnor-church	8435	26	0	0	0	391	9	1	72	32
+en/long-reads/organ-donation-act-2013	8014	27	0	0	0	398	6	1	40	56
 en/long-reads/owain-glyndwr-arms-and-seals	6621	25	0	0	0	266	10	1	45	25
 en/long-reads/patricia-wiltshire	4612	20	0	0	0	340	4	1	51	38
 en/long-reads/patrick	3763	25	3	0	0	48	5	1	8	4
@@ -5949,6 +5974,7 @@ en/long-reads/tudor-forts-milford-haven	6933	23	0	0	0	260	9	1	52	19
 en/long-reads/two-king-arthurs	5353	24	2	0	0	131	11	1	17	14
 en/long-reads/ty-illtud	7258	25	0	0	0	288	10	1	68	14
 en/long-reads/unconquered	11069	24	0	0	0	419	9	1	49	47
+en/long-reads/upper-hepste-valley	7845	27	0	0	0	278	7	1	32	35
 en/long-reads/vairdre-book-george-owen	6907	26	0	0	0	270	8	1	51	22
 en/long-reads/vale-of-rheidol-railway	6218	29	0	0	0	387	9	1	58	42
 en/long-reads/valleys-to-the-wells	6809	26	0	0	0	405	6	1	66	38
@@ -6070,6 +6096,7 @@ en/people/billy-hughes	5824	22	0	0	1	320	16	1	50	33
 en/people/billy-meredith	6197	23	1	0	1	410	24	1	56	49
 en/people/blanche-parry	5849	24	4	0	4	243	17	1	47	20
 en/people/bleddyn-ap-cynfyn	9880	35	0	0	4	292	63	1	26	41
+en/people/bleddyn-williams	7030	32	3	0	1	506	18	1	44	81
 en/people/bleiddian	3860	16	2	0	1	180	10	1	16	26
 en/people/blodeuwedd	7835	39	1	0	5	259	71	1	33	30
 en/people/boda-and-bodfan	3591	16	1	0	1	165	12	1	25	18
@@ -6112,7 +6139,9 @@ en/people/carannog	7461	32	0	0	4	251	86	1	25	38
 en/people/caratacus	9427	56	1	0	5	287	99	1	42	31
 en/people/carbery-pryse	6385	25	0	0	3	266	18	1	46	24
 en/people/carnhuanawc	7917	38	0	0	4	184	79	1	35	14
+en/people/carwyn-james	5996	30	2	0	1	291	18	1	41	33
 en/people/carwyn-jones	7181	28	0	0	1	399	23	1	41	52
+en/people/carwyn-jones	7264	29	0	0	1	399	24	1	41	52
 en/people/caswallon	8459	48	1	0	5	279	78	1	38	31
 en/people/cathan	3331	19	1	0	1	133	13	1	18	15
 en/people/catherine-zeta-jones	8771	30	0	0	1	409	28	1	28	64
@@ -6500,7 +6529,7 @@ en/people/james-cowles-prichard	6442	32	0	0	3	277	16	1	56	20
 en/people/james-dean-bradfield	7165	22	0	0	1	389	15	1	42	50
 en/people/james-mansergh	6777	30	0	0	7	451	17	1	58	56
 en/people/james-of-st-george	7225	33	0	0	4	468	11	1	80	42
-en/people/jan-morris	5810	34	1	0	1	190	25	1	23	24
+en/people/jan-morris	5828	34	1	0	1	190	26	1	23	24
 en/people/jane-williams-ysgafell	4250	20	0	0	5	176	17	1	24	19
 en/people/jasmine-joyce	6490	32	3	0	5	465	18	1	53	62
 en/people/jasper-tudor	9284	44	1	0	3	478	34	1	79	45
@@ -6638,7 +6667,7 @@ en/people/margaret-price	3876	18	0	0	1	231	14	1	34	26
 en/people/marged-ferch-ifan	3611	21	1	0	3	116	16	1	19	11
 en/people/maria-jane-williams	5969	23	0	0	4	212	16	1	42	15
 en/people/marina-diamandis	7450	29	2	0	5	505	19	1	59	66
-en/people/mark-drakeford	6668	24	1	0	1	423	18	1	46	56
+en/people/mark-drakeford	6787	25	1	0	1	423	19	1	46	56
 en/people/mark-hughes	3954	21	0	0	1	210	24	1	22	29
 en/people/mark-williams-snooker	6367	34	0	0	1	396	18	1	51	46
 en/people/martin-evans	3789	19	0	0	1	192	26	1	22	25
@@ -6763,7 +6792,7 @@ en/people/rhiannon	4566	37	0	0	5	84	73	1	13	8
 en/people/rhirid-flaidd	7419	25	1	0	7	315	19	1	41	36
 en/people/rhodri-ab-owain-gwynedd	10632	24	0	0	8	531	16	1	65	66
 en/people/rhodri-mawr	8526	56	1	0	7	173	87	1	24	18
-en/people/rhodri-morgan	3535	23	1	0	1	155	16	1	19	19
+en/people/rhodri-morgan	3673	24	1	0	1	155	17	1	19	19
 en/people/rhonabwy	5001	34	0	0	4	119	78	1	17	13
 en/people/rhun-ab-urien	9094	31	0	0	7	317	47	1	40	37
 en/people/rhun-ap-maelgwn	4396	26	0	0	6	138	30	1	14	19
@@ -7004,6 +7033,7 @@ en/places/beaumaris	13193	47	1	0	9	664	25	1	73	88
 en/places/bedd-morris-and-the-stones-of-cwm-gwaun	8782	35	0	0	7	511	11	1	69	59
 en/places/bedd-yr-afanc-and-mountain-tombs	6857	33	0	0	6	315	10	1	41	38
 en/places/beddau-folau-clyro-and-the-cists-of-rhayader	7680	32	0	0	6	401	11	1	43	53
+en/places/beddgelert-priory	7107	34	0	0	10	386	9	1	60	40
 en/places/benton-castle	3536	24	0	0	10	138	10	1	30	9
 en/places/bersham-ironworks	5244	28	0	0	4	342	11	1	56	33
 en/places/bethlehem	5010	26	0	0	7	280	10	1	43	29
@@ -7172,6 +7202,7 @@ en/places/coleg-cymraeg-cenedlaethol	5521	32	2	0	7	250	8	1	37	27
 en/places/coleg-harlech	6906	31	0	0	7	377	9	1	50	45
 en/places/colwyn-castle	5718	33	0	0	10	314	9	1	64	23
 en/places/conwy	13613	52	0	0	9	547	34	1	42	83
+en/places/corbalengus-stone-of-penbryn-and-the-silian-stone	10552	34	0	0	7	530	9	1	70	63
 en/places/court-stones-and-the-standing-stones-of-glascwm	9463	34	0	0	7	583	12	1	41	94
 en/places/coychurch-crosses-and-the-stones-of-nottage-and-pyle	7483	33	0	0	7	314	11	1	41	36
 en/places/crai-reservoir	5411	34	0	0	7	351	9	1	50	40
@@ -7297,6 +7328,8 @@ en/places/hwylfar-ceirw-and-the-great-orme	7021	30	0	0	7	371	11	1	54	43
 en/places/hyddgen-stone-row-and-the-standing-stones-of-arwystli	9032	29	0	0	7	401	12	1	34	57
 en/places/inscribed-stones-and-crosses-of-merthyr-mawr	8953	30	0	0	7	412	10	1	42	59
 en/places/inscribed-stones-of-cenarth-llanfihangel-ar-arth-and-llanpumsaint	9730	32	0	0	7	411	11	1	55	46
+en/places/inscribed-stones-of-gwytherin-and-llangernyw	10635	32	0	0	7	368	11	1	50	41
+en/places/inscribed-stones-of-llanwnnws-llanllyr-and-llanilar	9344	34	3	0	7	448	10	1	52	58
 en/places/inscribed-stones-of-maenclochog-and-morvil	8413	32	0	0	7	330	11	1	54	30
 en/places/inscribed-stones-of-penmachno-and-voelas	8829	33	0	0	7	419	11	1	40	61
 en/places/inscribed-stones-of-sealyham-and-llangwarren	8264	32	0	0	7	358	12	1	55	35
@@ -7474,7 +7507,7 @@ en/places/saith-maen-and-the-standing-stones-of-llanafanfawr	8241	33	0	0	7	500	1
 en/places/sampsons-jack-and-the-standing-stones-of-west-gower	8709	33	0	0	7	492	10	1	39	81
 en/places/school-of-dewi-at-st-davids	7775	34	1	0	7	364	8	1	36	52
 en/places/segontium	7532	54	0	0	5	282	25	1	31	38
-en/places/senedd	5578	46	0	0	5	279	22	1	22	42
+en/places/senedd	5799	48	0	0	5	279	24	1	22	42
 en/places/senghennydd	4234	35	0	0	6	162	21	1	21	19
 en/places/six-stones-the-fedw-and-y-capel-circles	10286	36	0	0	7	493	11	1	40	78
 en/places/skenfrith-castle	7006	34	0	0	10	310	10	1	61	23
@@ -7605,7 +7638,10 @@ en/places/y-bwlwarcau	5244	35	0	0	7	239	9	1	43	20
 en/places/ybala	8609	31	0	0	4	378	13	1	43	47
 en/places/ybere	9331	39	0	0	10	427	18	1	68	42
 en/places/ygaer	4027	31	0	0	5	150	10	1	21	16
+en/places/ynys-seiriol	7694	36	0	0	10	438	8	1	56	54
 en/places/yrysgwrn	4372	27	0	0	7	231	9	1	21	34
+en/places/ygaer	8761	31	0	0	5	375	13	1	44	47
+en/places/yrysgwrn	8552	27	0	0	7	529	11	1	48	78
 en/places/ystrad-meurig	5853	31	1	0	4	274	9	1	36	34
 en/places/ystumgwern	7181	36	0	0	9	265	9	1	48	21
 en/saints/brycheiniog	3562	28	0	0	14	78	16	1	14	6
@@ -7637,7 +7673,7 @@ en/teachers/glyndwr	2584	27	1	0	0	0	11	1	0	0
 en/teachers/industrial	2843	27	1	0	0	9	11	1	1	1
 en/teachers/kings	2824	27	1	0	0	0	11	1	0	0
 en/teachers/medieval	3232	27	1	0	0	0	11	1	0	0
-en/teachers/modern	2667	27	1	0	0	0	11	1	0	0
+en/teachers/modern	2763	27	1	0	0	0	11	1	0	0
 en/teachers/revival	2991	27	1	0	0	0	11	1	0	0
 en/teachers/roman	3276	27	1	0	0	0	11	1	0	0
 en/teachers/saints	3140	27	1	0	0	0	11	1	0	0
@@ -8323,7 +8359,7 @@ en/towns/neath	7863	41	0	0	4	336	22	1	39	41
 en/towns/nefyn	8277	27	0	0	4	400	16	1	55	43
 en/towns/nelson	6639	32	0	0	4	290	19	1	50	25
 en/towns/nevern	6387	37	0	0	4	272	16	1	36	31
-en/towns/new-quay	5874	26	0	0	4	312	15	1	44	34
+en/towns/new-quay	5901	26	0	0	4	312	16	1	44	34
 en/towns/newborough	8050	28	0	0	4	428	14	1	53	51
 en/towns/newcastle-emlyn	7062	31	0	0	4	312	20	1	43	32
 en/towns/newport	6866	39	0	0	4	299	27	1	44	31

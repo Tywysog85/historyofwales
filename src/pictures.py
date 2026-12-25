@@ -1843,6 +1843,10 @@ PAGE["person-george-north.html"] = "c:George North.jpg@50% 20%"
 EXTRA["St David's Cathedral and Bishop's Palace from the south-east - geograph.org.uk - 2824026.jpg"] = ("Christopher Hilton", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
     "St Davids Cathedral and the Bishop’s Palace, in the home city of Jasmine Joyce", "Eglwys Gadeiriol Tyddewi a Llys yr Esgob, yn ninas enedigol Jasmine Joyce")
 PAGE["person-jasmine-joyce.html"] = "c:St David's Cathedral and Bishop's Palace from the south-east - geograph.org.uk - 2824026.jpg@50% 40%"
+PAGE["person-carwyn-james.html"] = "c:Stradey Park.jpg@50% 50%"
+EXTRA["Bleddyn Williams 1950.jpg"] = ("Crown Studios, Wellington", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
+    "Bleddyn Williams on the 1950 Lions tour of New Zealand and Australia", "Bleddyn Williams ar daith y Llewod i Seland Newydd ac Awstralia yn 1950")
+PAGE["person-bleddyn-williams.html"] = "c:Bleddyn Williams 1950.jpg@50% 20%"
 PAGE["sport.html"] = "c:Cardiff Bay Rugby Codebreakers - geograph.org.uk - 8355595.jpg@50% 40%"
 PAGE["person-jay-harris.html"] = "g:buil-swansea-guildhall"
 PAGE["person-liam-williams.html"] = "g:place-tonypandy"
@@ -1996,3 +2000,13 @@ EXTRA["Locomotive 8 'Llywelyn' at Aberystwyth, Vale of Rheidol Railway - geograp
     "No. 8 Llywelyn at Aberystwyth, Vale of Rheidol Railway", "Rhif 8 Llywelyn yn Aberystwyth, Rheilffordd Cwm Rheidol")
 PAGE["person-leigh-halfpenny.html"] = "c:Six Nations 2013 Italy v Wales - 8501070979.jpg@50% 20%"
 PAGE["person-phil-woosnam.html"] = "c:Embankment, Roman Fort, Caersws - geograph.org.uk - 4623774.jpg@50% 40%"
+
+# Abbeys night 5 (25 Dec 2026): Beddgelert Priory and Ynys Seiriol (src/place_long_cathedral_<id>.py)
+EXTRA.update({
+    "Beddgelert from Mynydd Sygun.jpg": ("Andrea Hope", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+        "Beddgelert from Mynydd Sygun, the village that grew around the priory of the Valley of St Mary of Snowdon", "Beddgelert o Fynydd Sygun, y pentref a dyfodd o gwmpas priordy Dyffryn y Santes Fair yn Eryri"),
+    "Puffin Island (Ynys Seiriol), Anglesey.JPG": ("Bencherlite", "CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0/",
+        "Ynys Seiriol off Penmon, with the tower of Saint Seiriol’s church on its top", "Ynys Seiriol ger Penmon, a thŵr eglwys Seiriol Sant ar ei chopa"),
+})
+PAGE["place-beddgelert-priory.html"] = "c:Beddgelert from Mynydd Sygun.jpg"
+PAGE["place-ynys-seiriol.html"] = "c:Puffin Island (Ynys Seiriol), Anglesey.JPG"

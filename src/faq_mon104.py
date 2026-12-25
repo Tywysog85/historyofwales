@@ -1,0 +1,31 @@
+"""Questions People Ask for the monuments page, batch 44, part 104 (24 Dec 2026): the inscribed stones of Llanwnnws,
+Llanllyr and Llanilar, from the page's own text (place_long_monuments_104.py)."""
+
+FAQ = {
+    "place-inscribed-stones-of-llanwnnws-llanllyr-and-llanilar.html": [
+        ("What does the Llanwnnws stone say?",
+         "Beside a carved ring-cross it has the Greek letters XPS, ‘Christ’, and a Latin inscription that Cadw prints as Q(u)icunq(ue) / expli/cau(er)it / h(oc) no(men) / det b/ene/dixione/m pro ani/ma Hiroid/il filius / Caro/tinn: ‘Whosoever shall have read (lit. unfolded) this name may he give a blessing for the soul of Hiroidil son of Carotinn’. Cadw dates it probably to the ninth century. It stands in the porch of Llanwnnws church, near Ystrad Meurig.",
+         "Beth mae carreg Llanwnnws yn ei ddweud?",
+         "Wrth ymyl croes gylch gerfiedig mae arni’r llythrennau Groeg XPS, ‘Crist’, ac arysgrif Ladin a argraffa Cadw fel Q(u)icunq(ue) / expli/cau(er)it / h(oc) no(men) / det b/ene/dixione/m pro ani/ma Hiroid/il filius / Caro/tinn: ‘Pwy bynnag a ddarllenodd (yn llythrennol, a ddatododd) yr enw hwn, rhoed fendith dros enaid Hiroidil fab Carotinn’. Dyddia Cadw hi i’r nawfed ganrif yn ôl pob tebyg. Saif ym mhorth eglwys Llanwnnws, ger Ystrad Meurig."),
+        ("Who was Hiroidil?",
+         "A man with a name of the Cymry. Sir John Rhys explained in 1877 that the writers of that age often wrote rh as r, which explains ‘the spelling of Hir-hoidl, as Hiroidil in the Gwnnws inscription’. Hir is the ordinary Cymraeg word for ‘long’. The people of the parish tied the stone to a man named Caradog, who they said perished at Pwll Caradog below the church hill.",
+         "Pwy oedd Hiroidil?",
+         "Gŵr ag enw o eiddo’r Cymry. Esboniodd Syr John Rhŷs yn 1877 fod ysgrifenwyr yr oes honno’n aml yn ysgrifennu rh fel r, sy’n esbonio sillafu Hir-hoidl fel Hiroidil yn arysgrif Gwnnws. Hir yw’r gair Cymraeg cyffredin. Cysylltai pobl y plwyf y garreg â gŵr o’r enw Caradog, a fu farw, meddent, ym Mhwll Caradog islaw bryn yr eglwys."),
+        ("What does the Llanllyr stone record?",
+         "A gift of land. Cadw prints its four lines as TESQUITUS DITOC / MADOMNUAC O / AON FILIUS ASA / ITGEN DEDIT, ‘The tesquitus of Ditoc (which) Aon son of Asa Itgen gave to Madomnuac’, tesquitus probably meaning a plot of land. Cadw dates it probably to the later eighth or earlier ninth century. Sir John Rhys, who read it in 1894 and 1895, took the giver as Occon son of Asaitgen and tesquitus as ‘a small desert or waste’.",
+         "Beth mae carreg Llanllŷr yn ei gofnodi?",
+         "Rhodd o dir. Argraffa Cadw ei phedair llinell fel TESQUITUS DITOC / MADOMNUAC O / AON FILIUS ASA / ITGEN DEDIT, ‘Tesquitus Ditoc (a) roddodd Aon fab Asa Itgen i Madomnuac’, a tesquitus yn golygu llain o dir yn ôl pob tebyg. Dyddia Cadw hi i ddiwedd yr wythfed ganrif neu ddechrau’r nawfed yn ôl pob tebyg. Cymerodd Syr John Rhŷs, a’i darllenodd yn 1894 ac 1895, mai Occon fab Asaitgen oedd y rhoddwr, ac mai diffeithdir bach oedd tesquitus."),
+        ("Who was Madomnuac?",
+         "Sir John Rhys took him to be the Modomnoc of Rhygyfarch’s Life of Saint David, a pupil of Dewi, who, these writings and the Irish Calendar of Oengus say, first took bees to Ireland, had his place at Tipra Fachtnai in Ossory and was remembered on 13 February. Before Rhys, J. O. Westwood had read the name as ‘maclonin’.",
+         "Pwy oedd Madomnuac?",
+         "Cymerodd Syr John Rhŷs mai ef oedd Modomnoc Buchedd Dewi gan Rygyfarch, disgybl i Ddewi, a aeth, yn ôl yr ysgrifeniadau hyn a Chalendr Oengus o Iwerddon, â gwenyn i Iwerddon gyntaf, a oedd â’i le yn Tipra Fachtnai yn Ossory ac a gofid ar 13 Chwefror. Cyn Rhŷs roedd J. O. Westwood wedi darllen yr enw fel ‘maclonin’."),
+        ("Where did the Llanilar stone come from?",
+         "Meyrick recorded it in 1808 at Maes Mynach, near Cwm Mynach, in the parish of Llanfihangel Ystrad; by 1878 it lay by the roadside near the mill at the entrance to that little valley, about six miles north-west of Lampeter. Cadw notes that Maes Mynach might refer to the farm at Cribyn. By 1956 it lay in front of Castle Hill house at Llanilar, and in 1958 it was moved into Llanilar church, where it stands against the east wall of the porch.",
+         "O ble daeth carreg Llanilar?",
+         "Cofnododd Meyrick hi yn 1808 ym Maes Mynach, ger Cwm Mynach, ym mhlwyf Llanfihangel Ystrad; erbyn 1878 gorweddai wrth ochr y ffordd ger y felin wrth fynedfa’r cwm bach hwnnw, tua chwe milltir i’r gogledd-orllewin o Lanbedr Pont Steffan. Noda Cadw y gallai Maes Mynach gyfeirio at y fferm yng Nghribyn. Erbyn 1956 gorweddai o flaen tŷ Castle Hill yn Llanilar, ac yn 1958 symudwyd hi i eglwys Llanilar, lle saif yn erbyn mur dwyreiniol y porth."),
+        ("Which saints gave their names to Llanwnnws and Llanilar?",
+         "Llanwnnws is the church of Saint Gwynws, whom the Demetian Calendar keeps on 13 December with his brother Gwynen; Edward Lhuyd wrote that Ffynnon Wnws was famous for curing the eyes. Llanilar is the church of Saint Ilar, remembered there as Ilar Bysgotwr, Ilar the Fisherman; Lewis and Meyrick gave its dedication as Saint Hilary.",
+         "Pa saint a roddodd eu henwau i Lanwnnws a Llanilar?",
+         "Eglwys Sant Gwynws yw Llanwnnws, a gedwir gan Galendr Dyfed ar 13 Rhagfyr gyda’i frawd Gwynen; ysgrifennodd Edward Lhuyd fod Ffynnon Wnws yn enwog am wella llygaid. Eglwys Sant Ilar yw Llanilar, a gofir yno fel Ilar Bysgotwr; rhoddodd Lewis a Meyrick ei chysegriad i Sant Hilari."),
+    ],
+}
