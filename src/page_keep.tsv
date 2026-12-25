@@ -2458,7 +2458,7 @@ cy/oesoedd/glyndwr	16895	104	0	0	9	565	112	1	46	79
 cy/oesoedd/industrial	14864	220	0	0	6	132	259	1	13	17
 cy/oesoedd/kings	5512	85	0	0	7	0	108	1	0	0
 cy/oesoedd/medieval	9731	111	0	0	10	9	278	1	1	1
-cy/oesoedd/modern	14042	249	0	0	7	9	282	1	1	1
+cy/oesoedd/modern	14172	251	0	0	7	9	284	1	1	1
 cy/oesoedd/revival	7407	118	0	0	4	0	131	1	0	0
 cy/oesoedd/roman	13914	80	1	0	5	459	75	1	54	53
 cy/oesoedd/saints	27158	392	0	0	7	0	416	1	0	0
@@ -2526,6 +2526,7 @@ cy/pobl/billy-hughes	5390	22	0	0	1	316	16	1	50	32
 cy/pobl/billy-meredith	5931	23	1	0	1	410	24	1	56	49
 cy/pobl/blanche-parry	5548	24	4	0	4	243	17	1	47	20
 cy/pobl/bleddyn-ap-cynfyn	8891	35	0	0	4	292	63	1	26	41
+cy/pobl/bleddyn-williams	7082	32	3	0	1	506	18	1	44	81
 cy/pobl/bleiddian	3635	16	2	0	1	180	10	1	16	26
 cy/pobl/blodeuwedd	7142	39	1	0	5	259	71	1	33	30
 cy/pobl/boda-and-bodfan	3414	16	1	0	1	165	12	1	25	18
@@ -2568,6 +2569,7 @@ cy/pobl/carannog	6995	32	0	0	4	251	86	1	25	38
 cy/pobl/caratacus	8781	56	1	0	5	287	99	1	42	31
 cy/pobl/carbery-pryse	5595	25	0	0	3	266	18	1	46	24
 cy/pobl/carnhuanawc	7267	38	0	0	4	184	79	1	35	14
+cy/pobl/carwyn-james	5772	30	2	0	1	291	18	1	41	33
 cy/pobl/carwyn-jones	7053	28	0	0	1	399	23	1	41	52
 cy/pobl/caswallon	7960	48	1	0	5	279	78	1	38	31
 cy/pobl/cathan	3115	19	1	0	1	133	13	1	18	15
@@ -2956,7 +2958,7 @@ cy/pobl/james-cowles-prichard	6211	32	0	0	3	277	16	1	56	20
 cy/pobl/james-dean-bradfield	7149	22	0	0	1	389	15	1	42	50
 cy/pobl/james-mansergh	6769	30	0	0	7	451	17	1	58	56
 cy/pobl/james-of-st-george	7134	33	0	0	4	468	11	1	80	42
-cy/pobl/jan-morris	5655	34	1	0	1	190	25	1	23	24
+cy/pobl/jan-morris	5674	34	1	0	1	190	26	1	23	24
 cy/pobl/jane-williams-ysgafell	3943	20	0	0	5	176	17	1	24	19
 cy/pobl/jasmine-joyce	6794	32	3	0	5	465	18	1	53	62
 cy/pobl/jasper-tudor	8712	44	1	0	3	478	34	1	79	45
@@ -4235,7 +4237,7 @@ en/ages/glyndwr	18151	104	0	0	9	574	112	1	47	80
 en/ages/industrial	15093	220	0	0	6	132	259	1	13	17
 en/ages/kings	5791	85	0	0	7	0	108	1	0	0
 en/ages/medieval	10201	111	0	0	10	9	278	1	1	1
-en/ages/modern	13987	249	0	0	7	9	282	1	1	1
+en/ages/modern	14110	251	0	0	7	9	284	1	1	1
 en/ages/revival	7645	118	0	0	4	9	131	1	1	1
 en/ages/roman	14461	80	1	0	5	459	75	1	54	53
 en/ages/saints	29352	392	0	0	7	0	416	1	0	0
@@ -6063,6 +6065,7 @@ en/people/billy-hughes	5824	22	0	0	1	320	16	1	50	33
 en/people/billy-meredith	6197	23	1	0	1	410	24	1	56	49
 en/people/blanche-parry	5849	24	4	0	4	243	17	1	47	20
 en/people/bleddyn-ap-cynfyn	9880	35	0	0	4	292	63	1	26	41
+en/people/bleddyn-williams	7030	32	3	0	1	506	18	1	44	81
 en/people/bleiddian	3860	16	2	0	1	180	10	1	16	26
 en/people/blodeuwedd	7835	39	1	0	5	259	71	1	33	30
 en/people/boda-and-bodfan	3591	16	1	0	1	165	12	1	25	18
@@ -6105,6 +6108,7 @@ en/people/carannog	7461	32	0	0	4	251	86	1	25	38
 en/people/caratacus	9427	56	1	0	5	287	99	1	42	31
 en/people/carbery-pryse	6385	25	0	0	3	266	18	1	46	24
 en/people/carnhuanawc	7917	38	0	0	4	184	79	1	35	14
+en/people/carwyn-james	5996	30	2	0	1	291	18	1	41	33
 en/people/carwyn-jones	7181	28	0	0	1	399	23	1	41	52
 en/people/caswallon	8459	48	1	0	5	279	78	1	38	31
 en/people/cathan	3331	19	1	0	1	133	13	1	18	15
@@ -6493,7 +6497,7 @@ en/people/james-cowles-prichard	6442	32	0	0	3	277	16	1	56	20
 en/people/james-dean-bradfield	7165	22	0	0	1	389	15	1	42	50
 en/people/james-mansergh	6777	30	0	0	7	451	17	1	58	56
 en/people/james-of-st-george	7225	33	0	0	4	468	11	1	80	42
-en/people/jan-morris	5810	34	1	0	1	190	25	1	23	24
+en/people/jan-morris	5828	34	1	0	1	190	26	1	23	24
 en/people/jane-williams-ysgafell	4250	20	0	0	5	176	17	1	24	19
 en/people/jasmine-joyce	6490	32	3	0	5	465	18	1	53	62
 en/people/jasper-tudor	9284	44	1	0	3	478	34	1	79	45

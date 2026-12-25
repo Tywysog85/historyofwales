@@ -11,6 +11,8 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-25", "New Page: Bleddyn Williams", "Tudalen Newydd: Bleddyn Williams", "The Prince of Centres from Taff’s Well, who scored 185 tries for Cardiff, captained the Lions in New Zealand in 1950 and led both Cardiff and Wales to victory over the All Blacks in 1953.", "Tywysog y Canolwyr o Ffynnon Taf, a sgoriodd 185 cais i Gaerdydd, a fu’n gapten y Llewod yn Seland Newydd yn 1950 ac a arweiniodd Gaerdydd a Chymru i fuddugoliaeth dros y Crysau Duon yn 1953.", "person-bleddyn-williams.html"),
+    ("2026-12-25", "New Page: Carwyn James", "Tudalen Newydd: Carwyn James", "Carwyn James of Cefneithin, the schoolmaster who coached the 1971 Lions to the only Lions series win in New Zealand and Llanelli to their 9–3 win over the All Blacks in 1972.", "Carwyn James o Gefneithin, yr ysgolfeistr a hyfforddodd Lewod 1971 i’r unig gyfres i’r Llewod ei hennill yn Seland Newydd a Llanelli i guro’r Crysau Duon 9–3 yn 1972.", "person-carwyn-james.html"),
     ("2026-12-24", 'Elidir Mwynfawr: the Page Has Grown', 'Elidir Mwynfawr: Mae’r Dudalen wedi Tyfu',
      'The page on Elidir Mwynfawr has grown: the prince of the North who married Eurgain, daughter of Maelgwn Gwynedd, came to claim Gwynedd and fell at Aber Mewydus, and the fourteen privileges the men of Arfon won.',
      'Mae’r dudalen ar Elidir Mwynfawr wedi tyfu: tywysog o’r Gogledd a briododd Eurgain ferch Maelgwn Gwynedd, a ddaeth i hawlio Gwynedd ac a syrthiodd yn Aber Mewydus, a’r pedair braint ar ddeg a enillodd gwŷr Arfon.', 'person-elidir-mwynfawr.html'),
