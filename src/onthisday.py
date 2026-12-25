@@ -626,7 +626,7 @@ OTD = [
   "Noswyl y gaeaf, pan fyddai ysbrydion ar grwydr a’r Hwch Ddu Gwta yn hela’r olaf adref.", "symbols.html"),
  ("10-31", 1972, "ev", "Llanelli beat the All Blacks", "Llanelli’n curo’r Crysau Duon",
   "Llanelli beat New Zealand 9–3 at Stradey Park. ‘The pubs ran dry.’",
-  "Mae Llanelli’n curo Seland Newydd 9–3 ar Barc y Strade. ‘Aeth y tafarnau’n sych.’", ""),
+  "Mae Llanelli’n curo Seland Newydd 9–3 ar Barc y Strade. ‘Aeth y tafarnau’n sych.’", "person-carwyn-james.html"),
 
  # ---------- November / Tachwedd ----------
  ("11-01", None, "custom", "Calan Gaeaf", "Calan Gaeaf",
