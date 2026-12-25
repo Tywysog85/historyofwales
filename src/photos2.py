@@ -194,6 +194,8 @@ PERSON_PHOTOS_MORE = {
  'scott-gibbs': ('Millennium Stadium - Stadiwm y Mileniwm (8062048904).jpg', 'The Millennium Stadium, Cardiff', 'Stadiwm y Mileniwm, Caerdydd', 'Peter Broster, CC BY 2.0'),
  'george-north': ('George North.jpg', 'George North at Folly Farm, Pembrokeshire', 'George North yn Folly Farm, Sir Benfro', 'Liamwarrender, CC BY-SA 3.0'),
  'jasmine-joyce': ("St David's Cathedral and Bishop's Palace from the south-east - geograph.org.uk - 2824026.jpg", 'St Davids Cathedral and the Bishop’s Palace, in the home city of Jasmine Joyce', 'Eglwys Gadeiriol Tyddewi a Llys yr Esgob, yn ninas enedigol Jasmine Joyce', 'Christopher Hilton, CC BY-SA 2.0'),
+ 'carwyn-james': ('Stradey Park.jpg', 'Stradey Park, Llanelli, where Carwyn James’s Llanelli beat the All Blacks 9–3 in 1972', 'Parc y Strade, Llanelli, lle curodd Llanelli Carwyn James y Crysau Duon 9–3 yn 1972', 'AlexJ, public domain'),
+ 'bleddyn-williams': ('Bleddyn Williams 1950.jpg', 'Bleddyn Williams on the 1950 Lions tour of New Zealand and Australia', 'Bleddyn Williams ar daith y Llewod i Seland Newydd ac Awstralia yn 1950', 'Crown Studios, Wellington, public domain'),
  'lauren-price': ('Lauren_Price_in_2021.png', 'Lauren Price', 'Lauren Price', 'National Lottery Good Causes, CC BY 3.0'),
  'red-lady-of-paviland': ('Red_Lady_of_Paviland_from_feet.jpg', 'The bones of the Red Lady, stained with ochre', 'Esgyrn y Ddynes Goch, wedi’u lliwio ag ocr', 'Ethan Doyle White, CC BY-SA 3.0'),
  'caswallon': ('Cassivellaunus,_New_York_Public_Library,_version2.jpg', 'Cassivellaunus, from an old print', 'Caswallon, o hen brint', 'New York Public Library, CC BY-SA 4.0'),

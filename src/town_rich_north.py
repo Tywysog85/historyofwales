@@ -187,6 +187,7 @@ LONG["town-llanfairpwllgwyngyll"] = dict(rich=True, en=[
     "Telford’s suspension bridge opened in 1826 and transformed the coach road between London and Holyhead, and Robert Stephenson’s Britannia Bridge carried the railway across the strait from 1850.[[cite:g23-menai-timeline,g23-coflein-britannia]]",
     "## Visiting",
     "On a crag above the village stands the tall column raised by the people of Anglesey and Caernarfonshire to Henry William, Marquess of Anglesey, for his deeds in Spain and at Waterloo.[[cite:g23-lewis-llanfairpwll]]",
+    "-> story-gary-jones-stargate-actor.html | The Stargate actor who can say the long name",
 ], cy=[
     "Saif Llanfairpwll ar Fôn uwchben Afon Menai, ar ffordd Caergybi a’r rheilffordd i’r ynys.[[cite:g23-lewis-llanfairpwll,g23-coflein-britannia]] Yma y sefydlwyd cangen gyntaf Sefydliad y Merched ym Mhrydain, yn 1915.[[cite:llanfair-bangor,llanfair-coflein]]",
     "|| Enw | Llanfair, o eglwys y Santes Fair, a Phwllgwyngyll[[cite:g23-lewis-llanfairpwll]]",
@@ -200,6 +201,7 @@ LONG["town-llanfairpwllgwyngyll"] = dict(rich=True, en=[
     "Agorodd pont grog Telford yn 1826 gan weddnewid ffordd y goets rhwng Llundain a Chaergybi, a chariodd Pont Britannia Robert Stephenson y rheilffordd dros yr afon o 1850.[[cite:g23-menai-timeline,g23-coflein-britannia]]",
     "## Ymweld",
     "Ar graig uwchben y pentref saif y golofn uchel a gododd pobl Môn a Sir Gaernarfon i Henry William, Ardalydd Môn, am ei gampau yn Sbaen ac yn Waterloo.[[cite:g23-lewis-llanfairpwll]]",
+    "-> story-gary-jones-stargate-actor.html | Yr actor o Stargate sy’n gallu dweud yr enw hir",
 ])
 
 LONG["town-menai-bridge"] = dict(rich=True, en=[
@@ -1106,6 +1108,7 @@ LONG["town-dolwyddelan"] = dict(rich=True, en=[
     "The village takes its name from Gwyddelan, a missionary from Ireland who came about 600 and, tradition says, set up a preaching cross nearby. About 1500 Maredudd ab Ieuan, who had lived at the castle, built the present church, which keeps glass of the 1500s and a handbell of about 800.[[cite:g24-hp-dolwyddelan]]",
     "## Visiting",
     "The castle keep, restored in 1848–50, looks down the valley. Up the Lledr, Pont Sarn-Ddu, a long clapper bridge of eight spans, carries the old road from Ffestiniog over the river, and its piers may be medieval or older.[[cite:g05-cadw-dolwyddelan,g24-cadw-sarnddu]]",
+    "-> story-aer-lingus-st-kevin-eryri-1952.html | The St Kevin, lost in Eryri in 1952",
 ], cy=[
     "Gorwedd Dolwyddelan yn Nyffryn Lledr ymhlith mynyddoedd Eryri. Yma, yn fwyaf tebyg, y ganed Llywelyn Fawr, ac mae ei gastell yn dal ar ei grib uwchben y ffordd.[[cite:g05-cadw-dolwyddelan,ct-coflein-tomen,ct-coflein-dolwyddelan]]",
     "|| Enw | ‘Dôl Gwyddelan’[[cite:g24-hp-dolwyddelan]]",
@@ -1119,6 +1122,7 @@ LONG["town-dolwyddelan"] = dict(rich=True, en=[
     "Daw enw’r pentref o Wyddelan, cenhadwr o Iwerddon a ddaeth tua 600 ac a gododd, yn ôl traddodiad, groes bregethu gerllaw. Tua 1500 cododd Maredudd ab Ieuan, a fu’n byw yn y castell, yr eglwys bresennol, sy’n cadw gwydr o’r 1500au a chloch law o tua 800.[[cite:g24-hp-dolwyddelan]]",
     "## Ymweld",
     "Mae gorthwr y castell, a adferwyd yn 1848–50, yn edrych i lawr y dyffryn. I fyny afon Lledr mae Pont Sarn-Ddu, pont glapr hir o wyth rhychwant, yn cario’r hen ffordd o Ffestiniog dros yr afon, a gall ei phileri fod yn ganoloesol neu’n hŷn.[[cite:g05-cadw-dolwyddelan,g24-cadw-sarnddu]]",
+    "-> story-aer-lingus-st-kevin-eryri-1952.html | Y St Kevin, a gollwyd yn Eryri yn 1952",
 ])
 
 LONG["town-penmaenmawr"] = dict(rich=True, en=[

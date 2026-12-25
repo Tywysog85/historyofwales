@@ -270,7 +270,7 @@ LONG["thomas-button"] = dict(
         "Sir Thomas died in April 1634. His daughters married into the great families of Pembrokeshire: Elizabeth married John Poyer and Ann married Rowland Laugharne. On the map of Canada the Nelson River and Mansel Island still carry the names he gave them.[[cite:pt-button-dwb,g69-mhs-button]]",
     ],
     cy=[
-        "Hwyliodd Syr Thomas Button o Sain Leitan ym Mro Morgannwg ar draws Bae Hudson yn 1612 a fforio’i lan orllewinol, ymhlith yr Ewropeaid cyntaf erioed i gyrraedd yr hyn sydd heddiw’n Manitoba. Gaeafodd wrth geg yr afon a enwodd yn Nelson ac enwodd y tir yn New Wales, ac am weddill ei oes gwasanaethodd fel Llyngesydd llongau’r Brenin ar arfordir Iwerddon.[[cite:pt-button-dwb,g69-mhs-button,g69-dcb-button]]",
+        "Hwyliodd Syr Thomas Button o Sain Lythan ym Mro Morgannwg ar draws Bae Hudson yn 1612 a fforio’i lan orllewinol, ymhlith yr Ewropeaid cyntaf erioed i gyrraedd yr hyn sydd heddiw’n Manitoba. Gaeafodd wrth geg yr afon a enwodd yn Nelson ac enwodd y tir yn New Wales, ac am weddill ei oes gwasanaethodd fel Llyngesydd llongau’r Brenin ar arfordir Iwerddon.[[cite:pt-button-dwb,g69-mhs-button,g69-dcb-button]]",
         "|| Ganed | Tua 1575, Bro Morgannwg",
         "|| Ei dad | Miles Button, siryf Morgannwg",
         "|| Ei longau | Resolution a Discovery, 1612",
@@ -278,7 +278,7 @@ LONG["thomas-button"] = dict(
         "|| Ei swydd | Llyngesydd llongau’r Brenin yn Iwerddon",
         "|| Bu farw | Ebrill 1634",
         "## Teulu Button o Worleton",
-        "Roedd Thomas yn bedwerydd mab Miles Button, siryf Morgannwg dair gwaith, a Margaret, merch Edward Lewis o’r Fan; nid yw dyddiad ei eni’n hysbys. Daliai’r teulu Worleton ym mhlwyf Sain Leitan, ger y tŷ a elwir heddiw’n Dyffryn, ym Mro Morgannwg. Aeth i’r môr yn ŵr ifanc, tua 1589.[[cite:pt-button-dwb]]",
+        "Roedd Thomas yn bedwerydd mab Miles Button, siryf Morgannwg dair gwaith, a Margaret, merch Edward Lewis o’r Fan; nid yw dyddiad ei eni’n hysbys. Daliai’r teulu Worleton ym mhlwyf Sain Lythan, ger y tŷ a elwir heddiw’n Dyffryn, ym Mro Morgannwg. Aeth i’r môr yn ŵr ifanc, tua 1589.[[cite:pt-button-dwb]]",
         "## Teulu a chyfeillion",
         "Priododd Mary, merch Syr Walter Rice o Ddinefwr. Helpodd ei gyd-Gymro a’i berthynas, morwr mawr Morgannwg Syr Robert Mansel, trysorydd y llynges, ef i’w swyddi. Gwnaeth Thomas a Mary eu cartref yng Nghaerdydd a bu iddynt saith o blant.[[cite:pt-button-dwb,g69-dcb-button]]",
         "## Chwilio am Hudson",

@@ -63,6 +63,8 @@ LONG["town-swansea"] = dict(rich=True, en=[
     "## Dylan’s town",
     "Dylan Thomas was born on 27 October 1914 at 5 Cwmdonkin Drive, and worked as a young reporter on the South Wales Daily Post. His first book, 18 Poems, came out in December 1934. Prince Charles announced on 3 July 1969 that Swansea was to be a city.[[cite:pm-dyth-dwb,g08-bbc-swcity]]",
     "-> story-grindell-matthews-tor-clawdd.html | Grindell Matthews, the death ray man of Tor Clawdd",
+    "-> story-gary-jones-stargate-actor.html | Gary Jones, the man who opened the Stargate",
+    "-> story-john-sparkes-comedian.html | John Sparkes, from Siadwel to Peppa Pig",
 ], cy=[
     "Abertawe, aber afon Tawe, yw ail ddinas fwyaf Cymru. Yn yr 1800au hi oedd prif ganolfan toddi copr y byd, a ganed Dylan Thomas yma yn 1914.[[cite:g08-bbc-swcity,swansea-copper,pm-dyth-dwb]]",
     "|| Seren Gomer | 1814, y wythnosolyn Cymraeg cyntaf[[cite:k8-seren-nlw]]",
@@ -81,6 +83,8 @@ LONG["town-swansea"] = dict(rich=True, en=[
     "## Tref Dylan",
     "Ganed Dylan Thomas ar 27 Hydref 1914 yn 5 Cwmdonkin Drive, a gweithiodd yn ohebydd ifanc ar y South Wales Daily Post. Daeth ei lyfr cyntaf, 18 Poems, allan ym mis Rhagfyr 1934. Cyhoeddodd y Tywysog Charles ar 3 Gorffennaf 1969 fod Abertawe i fod yn ddinas.[[cite:pm-dyth-dwb,g08-bbc-swcity]]",
     "-> story-grindell-matthews-tor-clawdd.html | Grindell Matthews, dyn y pelydr marwol yn Nhor Clawdd",
+    "-> story-gary-jones-stargate-actor.html | Gary Jones, y dyn a agorai’r Stargate",
+    "-> story-john-sparkes-comedian.html | John Sparkes, o Siadwel i Peppa Pig",
 ])
 
 LONG["town-mumbles"] = dict(rich=True, en=[
@@ -98,6 +102,7 @@ LONG["town-mumbles"] = dict(rich=True, en=[
     "The Oystermouth Railway was set up under an Act of 1804 to carry coal and limestone, and on 25 March 1807 Benjamin French began carrying passengers on it, the first regular passenger service by rail. The cars were drawn by horses at first, then by steam from 1876 and by electricity from 1929, until the line closed in 1959–60.[[cite:g08-coflein-mumblesrly,guinness-mumbles,tfw-mumbles]]",
     "## Lighthouse and pier",
     "The lighthouse on the outer of the two islands off the head was finished and lit in 1794. The pier opened in 1898 at the end of the railway, and the lifeboat has gone out from Mumbles since 1866.[[cite:g08-trinity-mumbles,g08-coflein-mumblespier,g08-rnli-swansea1875]]",
+    "-> story-john-sparkes-comedian.html | John Sparkes, from Siadwel to Peppa Pig",
 ], cy=[
     "Tyfodd y Mwmbwls ar Fae Abertawe islaw Castell Ystum Llwynarth. Ym mis Mawrth 1807, cludodd cerbyd a dynnwyd gan geffyl ar ei rheilffordd y teithwyr cyntaf yn y byd i dalu am daith ar reilffordd.[[cite:g08-coflein-oystermouth,g08-coflein-mumblesrly,tfw-mumbles]]",
     "|| Rheilffordd deithwyr gyntaf | 1807[[cite:g08-coflein-mumblesrly,tfw-mumbles,guinness-mumbles]]",
@@ -113,6 +118,7 @@ LONG["town-mumbles"] = dict(rich=True, en=[
     "Sefydlwyd Rheilffordd Ystumllwynarth dan Ddeddf 1804 i gario glo a chalchfaen, ac ar 25 Mawrth 1807 dechreuodd Benjamin French gario teithwyr arni, y gwasanaeth teithwyr rheolaidd cyntaf ar reilffordd. Tynnid y cerbydau gan geffylau i ddechrau, yna gan ager o 1876 a chan drydan o 1929, nes i’r lein gau yn 1959–60.[[cite:g08-coflein-mumblesrly,guinness-mumbles,tfw-mumbles]]",
     "## Goleudy a phier",
     "Gorffennwyd a goleuwyd y goleudy ar yr allanol o’r ddwy ynys ger y pentir yn 1794. Agorodd y pier yn 1898 ar ben y rheilffordd, ac mae’r bad achub wedi mynd allan o’r Mwmbwls ers 1866.[[cite:g08-trinity-mumbles,g08-coflein-mumblespier,g08-rnli-swansea1875]]",
+    "-> story-john-sparkes-comedian.html | John Sparkes, o Siadwel i Peppa Pig",
 ])
 
 LONG["town-rhossili"] = dict(rich=True, en=[
@@ -1086,6 +1092,7 @@ LONG["town-cardiff"] = dict(rich=True, en=[
     "## Its people",
     "Ivor Novello was born on Cowbridge Road in 1893, and Betty Campbell of Butetown became the first black head teacher in Wales.[[cite:pm-inov-dwb,pm-bcam-dwb]]",
     "-> story-george-auger-cardiff-giant.html | George Auger, the Cardiff Giant",
+    "-> story-eleanor-vachell-botanist.html | Eleanor Vachell, the Cardiff botanist",
 ], cy=[
     "Tyfodd Caerdydd, y gaer ar y Taf, o gaer Rufeinig a chastell Normanaidd yn un o borthladdoedd prysuraf y byd, ac ers 1955 hi yw prifddinas Cymru. Yma mae’r Senedd, yr Amgueddfa Genedlaethol a’r stadiwm cenedlaethol.[[cite:g08-coflein-cdfroman,g08-coflein-cdfcastle,g08-bbc-qadock,g08-hansard-capital,g08-senedd-siambr,g08-museum-1922,g08-bbc-stadiumpitch]]",
     "|| Dinas | 1905[[cite:g08-visitcardiff]]",
@@ -1108,6 +1115,7 @@ LONG["town-cardiff"] = dict(rich=True, en=[
     "## Ei phobl",
     "Ganed Ivor Novello ar Heol y Bont-faen yn 1893, a daeth Betty Campbell o Butetown yn brifathrawes ddu gyntaf Cymru.[[cite:pm-inov-dwb,pm-bcam-dwb]]",
     "-> story-george-auger-cardiff-giant.html | George Auger, Cawr Caerdydd",
+    "-> story-eleanor-vachell-botanist.html | Eleanor Vachell, y botanegydd o Gaerdydd",
 ])
 
 LONG["town-llandaff"] = dict(rich=True, en=[
@@ -1356,6 +1364,7 @@ LONG["town-aberdare"] = dict(rich=True, en=[
     "The poet Alun Lewis was born at Cwmaman, and Teddy Morgan, who scored the winning try against New Zealand in 1905, was brought up at Abernant.[[cite:pm-alew-nlw,ic-nzhistory,g08-cvhs-chron,g08-bbc-plaques]]",
     "The valley has given Wales many more. David Alfred Thomas, the coal owner and Liberal who became Lord Rhondda, was of Ysgubor-wen near Aberdare, and his daughter Margaret, Lady Rhondda, fought for votes for women, ran the Newport branch of the suffragettes for five years and went to Usk gaol for the cause in 1913.[[cite:pm-lrh-dwb]] The golfer Dai Rees, who grew up in Aberdare where his father was the club professional, led Britain to victory in the Ryder Cup of 1957 and was named BBC Sports Personality of the Year.[[cite:g55-wo-drees]] The actor Ioan Gruffudd was born at Llwydcoed in 1973 and went to Ysgol Gynradd Gymraeg Aberdâr,[[cite:p3d-herald-igru]] and Kelly Jones and Stuart Cable of the Stereophonics grew up in the same street in Cwmaman.[[cite:g67-bbc-stereo-cable]]",
     "From the poets of Duffryn to the Côr Mawr at the Crystal Palace, from the red flag at Hirwaun to the first National Eisteddfod and Tarian y Gweithiwr, Aberdare has always sung, argued and written in Welsh. It was built by iron and coal, but it was made by its people: the ironworkers and colliers, the preachers and printers, the singers and the teachers. Their voices still carry down the valley of the Cynon.",
+    "-> story-nick-evans-painter.html | Nick Evans, the engine driver who painted the pit",
 ], cy=[
     "Tyfodd Aberdâr, lle mae’r Dâr yn cwrdd â’r Cynon, ar haearn a glo yn dref o gorau, capeli a phapurau newydd Cymraeg. Cyfarfu’r Eisteddfod Genedlaethol gyntaf yn y gyfres fodern yma yn 1861.[[cite:g08-cvhs-chron,in-1819-museum]]",
     "|| Enw wedi’i gofnodi | Aberdar 1203, Aberdaar 1349, Aberdayer 1536–39, Aberdare 1578[[cite:pn-morgan-aberdar]]",
@@ -1405,6 +1414,7 @@ LONG["town-aberdare"] = dict(rich=True, en=[
     "Ganed y bardd Alun Lewis yng Nghwmaman, a magwyd Teddy Morgan, a sgoriodd y cais buddugol yn erbyn Seland Newydd yn 1905, yn Abernant.[[cite:pm-alew-nlw,ic-nzhistory,g08-cvhs-chron,g08-bbc-plaques]]",
     "Mae’r cwm wedi rhoi llawer mwy i Gymru. Roedd David Alfred Thomas, y perchennog glo a’r Rhyddfrydwr a ddaeth yn Arglwydd Rhondda, o Ysgubor-wen ger Aberdâr, a brwydrodd ei ferch Margaret, Arglwyddes Rhondda, dros y bleidlais i fenywod, gan redeg cangen Casnewydd o’r swffragetiaid am bum mlynedd a mynd i garchar Brynbuga dros yr achos yn 1913.[[cite:pm-lrh-dwb]] Arweiniodd y golffiwr Dai Rees, a fagwyd yn Aberdâr lle roedd ei dad yn broffesiynol y clwb, Brydain i fuddugoliaeth yng Nghwpan Ryder 1957 a chafodd ei enwi’n Bersonoliaeth Chwaraeon y Flwyddyn y BBC.[[cite:g55-wo-drees]] Ganed yr actor Ioan Gruffudd yn Llwydcoed yn 1973 ac aeth i Ysgol Gynradd Gymraeg Aberdâr,[[cite:p3d-herald-igru]] a magwyd Kelly Jones a Stuart Cable o’r Stereophonics yn yr un stryd yng Nghwmaman.[[cite:g67-bbc-stereo-cable]]",
     "O feirdd y Dyffryn i’r Côr Mawr yn y Palas Grisial, o’r faner goch yn Hirwaun i’r Eisteddfod Genedlaethol gyntaf a Tharian y Gweithiwr, mae Aberdâr erioed wedi canu, dadlau ac ysgrifennu yn Gymraeg. Fe’i codwyd gan haearn a glo, ond ei phobl a’i gwnaeth: y gweithwyr haearn a’r glowyr, y pregethwyr a’r argraffwyr, y cantorion a’r athrawon. Mae eu lleisiau’n dal i gario i lawr Cwm Cynon.",
+    "-> story-nick-evans-painter.html | Nick Evans, y gyrrwr trên a beintiodd y pwll glo",
 ])
 
 LONG["town-tonypandy"] = dict(rich=True, en=[
