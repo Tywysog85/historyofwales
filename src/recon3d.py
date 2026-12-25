@@ -226,27 +226,31 @@ RECONS = [
                ("Cadw, listed building record 10934", "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=10934"),
                ("Siân Rees and Chris Caple, the Cadw guide to Dinefwr and Dryslwyn, at Castles of Wales", "https://www.castlewales.com/dryslwyn.html"),
                ("The figures adapt Lee Perry-Smith’s Infinite 3D Head Scan (CC BY 3.0)", "https://creativecommons.org/licenses/by/3.0/")]),
-    dict(id="cwmhir", place="cwmhir", era="medieval", mb=214, group="abbey",
+    dict(id="cwmhir", place="cwmhir", era="medieval", mb=375, group="abbey",
          title=("Abbey Cwmhir in 1282", "Abaty Cwm-hir yn 1282"),
-         card=("Walk into the great nave of Abbey Cwmhir, fourteen bays long, in the summer of 1282, the year Llywelyn ap Gruffudd was killed.",
-               "Cerddwch i mewn i gorff mawr Abaty Cwm-hir, pedwar bae ar ddeg o hyd, yn haf 1282, y flwyddyn y lladdwyd Llywelyn ap Gruffudd."),
+         card=("Walk into the great nave of Abbey Cwmhir, fourteen bays long, in 1282, and stand with the monks at the burial of Llywelyn ap Gruffudd.",
+               "Cerddwch i mewn i gorff mawr Abaty Cwm-hir, pedwar bae ar ddeg o hyd, yn 1282, a sefwch gyda’r mynaich wrth gladdu Llywelyn ap Gruffudd."),
          about=[
              ("I made this 3D reconstruction of Abbey Cwmhir myself. It shows the abbey in the summer of 1282, a few months before "
-              "Llywelyn ap Gruffudd was killed: the abbey grounds in their valley above the Clywedog Brook, the west door, the nave of "
-              "fourteen bays with its clustered piers and carved capitals, the wall that closed off the monks’ choir, and the cloister "
-              "to the south.",
+              "Llywelyn ap Gruffudd was killed: the abbey grounds in their valley above the Clywedog Brook, the west door beneath its "
+              "bell, the nave of fourteen bays with its clustered piers and carved capitals, the wall that closed off the monks’ choir, "
+              "the brothers singing in their oak stalls, the open chant book, and the cloister and refectory to the south. The last stop "
+              "moves to December 1282, when the monks buried Llywelyn here and gathered by candlelight before the high altar.",
               "Gwnes i’r ailgread 3D hwn o Abaty Cwm-hir fy hun. Mae’n dangos yr abaty yn haf 1282, ychydig fisoedd cyn lladd "
-              "Llywelyn ap Gruffudd: tir yr abaty yn ei ddyffryn uwchben Nant Clywedog, y drws gorllewinol, corff yr eglwys o bedwar "
-              "bae ar ddeg gyda’i phileri clwstwr a’i phennau colofn cerfiedig, y mur a gaeai gôr y mynaich, a’r clas i’r de."),
-             ("The nave, about 75 metres long, follows the arcade bases and wall shafts that survive and the surveys of the site, and the "
-              "piers and capitals follow the five arches and six capitals taken to St Idloes church in Llanidloes. The carved doorway "
-              "copies the worn stone thought to show the Ascension, though no one knows where it first stood. The roof, the windows, the "
-              "way the east end was closed, the cloister buildings, the monks and the furnishings are my reconstruction.",
-              "Mae corff yr eglwys, tua 75 metr o hyd, yn dilyn gwaelodion yr arcêd a’r siafftiau sydd wedi goroesi ac arolygon o’r "
-              "safle, ac mae’r pileri a phennau’r colofnau yn dilyn y pum bwa a’r chwe phen colofn a aeth i eglwys Sant Idloes yn "
-              "Llanidloes. Mae’r drws cerfiedig yn copïo’r garreg dreuliedig y credir ei bod yn dangos yr Esgyniad, er na ŵyr neb lle "
-              "y safai gyntaf. Fy ailgread i yw’r to, y ffenestri, y ffordd y caewyd y pen dwyreiniol, adeiladau’r clas, y mynaich "
-              "a’r dodrefn."),
+              "Llywelyn ap Gruffudd: tir yr abaty yn ei ddyffryn uwchben Nant Clywedog, y drws gorllewinol o dan ei gloch, corff yr "
+              "eglwys o bedwar bae ar ddeg gyda’i phileri clwstwr a’i phennau colofn cerfiedig, y mur a gaeai gôr y mynaich, y brodyr "
+              "yn canu yn eu seddau derw, y llyfr siant agored, a’r clas a’r ffreutur i’r de. Mae’r arhosfan olaf yn symud i Ragfyr "
+              "1282, pan gladdodd y mynaich Lywelyn yma ac ymgasglu yng ngolau canhwyllau o flaen yr allor uchel."),
+             ("The nave, about 250 feet long and the longest in Wales, follows the arcade bases and wall shafts that survive and the "
+              "surveys of the site, and the piers and capitals follow the five arches and six capitals taken to St Idloes church in "
+              "Llanidloes. The carved doorway copies the worn stone that Cadw reads as the Ascension of Christ. The valley sides and "
+              "the brook follow the ground today. The roof, the windows, the way the east end was closed, the cloister buildings, the "
+              "monks and the furnishings are my reconstruction.",
+              "Mae corff yr eglwys, tua 250 troedfedd o hyd a’r hiraf yng Nghymru, yn dilyn gwaelodion yr arcêd a’r siafftiau sydd wedi "
+              "goroesi ac arolygon o’r safle, ac mae’r pileri a phennau’r colofnau yn dilyn y pum bwa a’r chwe phen colofn a aeth i "
+              "eglwys Sant Idloes yn Llanidloes. Mae’r drws cerfiedig yn copïo’r garreg dreuliedig y mae Cadw yn ei darllen fel "
+              "Esgyniad Crist. Mae ochrau’r cwm a’r nant yn dilyn y tir heddiw. Fy ailgread i yw’r to, y ffenestri, y ffordd y caewyd "
+              "y pen dwyreiniol, adeiladau’r clas, y mynaich a’r dodrefn."),
          ],
          srcs=[("Cadw, listed building record 8717", "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=8717"),
                ("Cadw, scheduled monument record 2578", "https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?id=2578&lang=en"),
