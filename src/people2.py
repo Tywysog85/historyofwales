@@ -110,6 +110,8 @@ import people2zk as _ZK
 ALL = ALL + _ZK.PEOPLE  # Hywel ap Goronwy, 21 December 2026 (src/people2zk.py)
 import people2zl as _ZL
 ALL = ALL + _ZL.PEOPLE  # Dafydd ab Owain Gwynedd, Owain Brogyntyn, Gruffudd ap Madog, Einion ap Gwalchmai, 23 December 2026 (src/people2zl.py)
+import people2zm as _ZM
+ALL = ALL + _ZM.PEOPLE  # Elidir Sais, Llygad Gŵr, Bleddyn Fardd, Anian bishop of Bangor, 25 December 2026 (src/people2zm.py)
 import people2am1a as _AM1A
 ALL = ALL + _AM1A.PEOPLE  # Amlawdd Wledig and Gwrfoddw Hen, 22 December 2026 (src/people2am1a.py)
 import people2am1b as _AM1B

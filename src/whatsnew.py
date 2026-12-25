@@ -11,6 +11,9 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-25", 'Poets and a Bishop of the Last Princes, and Two Houses Sisters Gave to Wales', 'Beirdd ac Esgob y Tywysogion Olaf, a Dau Dŷ a Roddodd Chwiorydd i Gymru',
+     'Four new people from the age of the princes: the poets Elidir Sais, Llygad Gŵr, who called Llywelyn ap Gruffudd ‘the true king of Wales’, and Bleddyn Fardd, who mourned him as ‘a man who was killed for us’, and Anian, bishop of Bangor and Llywelyn’s confessor; and two houses that sisters gave to Wales: Gregynog Hall at Tregynon, home of the Gregynog Press, and Plas yn Rhiw on Llŷn, the Lewis family’s manor of 1634 that the three Keating sisters rescued.',
+     'Pedwar o bobl newydd o oes y tywysogion: y beirdd Elidir Sais, Llygad Gŵr, a alwodd Lywelyn ap Gruffudd yn ‘wir Frenin Cymru’, a Bleddyn Fardd, a ganodd amdano ‘Gwr a las drosom’, ac Anian, esgob Bangor a chyffeswr Llywelyn; a dau dŷ a roddodd chwiorydd i Gymru: Neuadd Gregynog yn Nhregynon, cartref Gwasg Gregynog, a Phlas yn Rhiw yn Llŷn, maenordy teulu Lewis o 1634 a achubwyd gan y tair chwaer Keating.', 'person-llygad-gwr.html'),
     ("2026-12-24", 'Elidir Mwynfawr: the Page Has Grown', 'Elidir Mwynfawr: Mae’r Dudalen wedi Tyfu',
      'The page on Elidir Mwynfawr has grown: the prince of the North who married Eurgain, daughter of Maelgwn Gwynedd, came to claim Gwynedd and fell at Aber Mewydus, and the fourteen privileges the men of Arfon won.',
      'Mae’r dudalen ar Elidir Mwynfawr wedi tyfu: tywysog o’r Gogledd a briododd Eurgain ferch Maelgwn Gwynedd, a ddaeth i hawlio Gwynedd ac a syrthiodd yn Aber Mewydus, a’r pedair braint ar ddeg a enillodd gwŷr Arfon.', 'person-elidir-mwynfawr.html'),
@@ -5440,6 +5443,7 @@ if WAITING:
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    '2026-12-25|person-llygad-gwr.html': ['people/elidir-sais', 'people/llygad-gwr', 'people/bleddyn-fardd', 'people/anian-bishop-of-bangor', 'places/gregynog', 'places/plas-yn-rhiw'],
     "2026-12-24|text-red-delw.html": ['texts/red-nef', 'texts/red-tri-dyn', 'texts/red-awstin', 'texts/red-gildas', 'texts/red-diarhebion', 'texts/red-hwsmonaeth', 'texts/red-gramadeg', 'texts/red-llychlyn', 'texts/red-cronicl', 'texts/red-delw'],
     "2026-12-24|text-marwnad-uthr-pendragon.html": ['texts/hywel-foel-twr', 'texts/gyc-moli-duw', 'texts/gwaith-gwenystrad', 'texts/dadolwch-urien', 'texts/cadair-ceridwen', 'texts/taliesin-ac-ugnach', 'texts/marwnad-uthr-pendragon', 'texts/enwau-meibion-llywarch', 'texts/trawsganu-cynan-garwyn', 'texts/lluest-cadwallon'],
     "2026-12-24|text-pais-dinogad.html": ['texts/marwnad-dylan', 'texts/mic-dinbych', 'texts/gwarchan-adebon', 'texts/armes-prydein-fechan', 'texts/pais-dinogad', 'texts/ymarwar-lludd-bychan', 'texts/marwnad-owain', 'texts/eg-gorffowys', 'texts/llywarch-a-maen', 'texts/y-bedwenni', 'texts/seithennin', 'texts/urien-yrechwydd'],

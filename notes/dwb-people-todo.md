@@ -40,10 +40,10 @@ Done entries (with live addresses) moved word for word to `notes/archive/dwb-peo
 - [x] Owain Brogyntyn (fl. 1160–1215): lord in Powys (/en/people/owain-brogyntyn, 23 Dec)
 - [x] Gruffudd ap Madog (d. 1269): lord of Powys Fadog (/en/people/gruffudd-ap-madog, 23 Dec)
 - [x] Einion ap Gwalchmai (fl. 1203–1223): poet of the princes (/en/people/einion-ap-gwalchmai, 23 Dec)
-- [ ] Elidir Sais (fl. 1195–1246): poet of the princes
-- [ ] Llygad Gŵr (fl. 1258–1293): poet of Llywelyn ap Gruffudd
-- [ ] Bleddyn Fardd (fl. 1258–1284): poet of the princes
-- [ ] Anian (bishop of Bangor) (d. 1306): bishop
+- [x] Elidir Sais (fl. 1195–1246): poet of the princes (/en/people/elidir-sais, 25 Dec)
+- [x] Llygad Gŵr (fl. 1258–1293): poet of Llywelyn ap Gruffudd (/en/people/llygad-gwr, 25 Dec)
+- [x] Bleddyn Fardd (fl. 1258–1284): poet of the princes (/en/people/bleddyn-fardd, 25 Dec)
+- [x] Anian (bishop of Bangor) (d. 1306): bishop (/en/people/anian-bishop-of-bangor, 25 Dec)
 - [ ] Goronwy ab Ednyfed (d. 1268): seneschal of Llywelyn ap Gruffudd
 - [ ] Morgan ap Maredudd (fl. 1294): leader in Glamorgan in 1294
 - [ ] John of Wales (Johannes Wallensis) (d. c. 1285): Franciscan scholar
