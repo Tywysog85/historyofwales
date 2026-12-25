@@ -70,18 +70,18 @@ GROW["llanilltud"] = dict(en=[
 
 GROW["enlli"] = dict(en=[
     "## The island itself",
-    "Enlli covers about 190 hectares and lies some two miles off Llŷn, beyond the headland of Pen y Cil. Its eastern side, Mynydd Enlli, rises steeply from the sea to about 160 metres, while the western side is low, flat farmland, cut into fields by straight banks, with the farmhouses strung along the foot of the mountain.[[cite:g74-heneb-bardsey]]",
+    "Enlli covers about 470 acres and lies some two miles off Llŷn, beyond the headland of Pen y Cil. Its eastern side, Mynydd Enlli, rises steeply from the sea to about 160 metres, while the western side is low, flat farmland, cut into fields by straight banks, with the farmhouses strung along the foot of the mountain.[[cite:g74-heneb-bardsey]]",
     "## The kings of Enlli",
-    "In the nineteenth and early twentieth centuries the little community on the island had its own line of kings of Enlli, among them John Williams II and Love Pritchard.[[cite:fin3-dp-enlli]]",
+    "Of all the island’s kings, the names best remembered are John Williams II and Love Pritchard, the last of the line.[[cite:fin3-dp-enlli]]",
     "## A haven for wildlife",
     "Enlli is a National Nature Reserve and a Site of Special Scientific Interest, important both in Wales and far beyond for its wildlife, and the Bardsey Bird and Field Observatory works on the island.[[cite:g79-enlli-trust2008,fin3-dp-enlli]]",
     "## Farms and fields",
     "After 1537 the island was left to pirates and raiders until farming and fishing families settled there in the middle of the eighteenth century.[[cite:fin3-dp-enlli]] In 1752 it came to Sir John Wynn of Glynllifon, whose family kept it for some two hundred years, and the neat fields and farmhouses of its western plain are the work of careful Victorian estate management.[[cite:fin3-heneb-bardsey]]",
 ], cy=[
     "## Yr ynys ei hun",
-    "Mae Enlli tua 190 hectar ac yn gorwedd rhyw ddwy filltir oddi ar Lŷn, y tu hwnt i drwyn Pen y Cil. Mae ei hochr ddwyreiniol, Mynydd Enlli, yn codi’n serth o’r môr i tua 160 metr, a’r ochr orllewinol yn dir fferm isel, gwastad, wedi’i rannu’n gaeau gan gloddiau syth, a’r ffermdai ar hyd troed y mynydd.[[cite:g74-heneb-bardsey]]",
+    "Mae Enlli tua 470 erw ac yn gorwedd rhyw ddwy filltir oddi ar Lŷn, y tu hwnt i drwyn Pen y Cil. Mae ei hochr ddwyreiniol, Mynydd Enlli, yn codi’n serth o’r môr i tua 160 metr, a’r ochr orllewinol yn dir fferm isel, gwastad, wedi’i rannu’n gaeau gan gloddiau syth, a’r ffermdai ar hyd troed y mynydd.[[cite:g74-heneb-bardsey]]",
     "## Brenhinoedd Enlli",
-    "Yn y bedwaredd ganrif ar bymtheg a dechrau’r ugeinfed roedd gan y gymuned fach ar yr ynys ei llinach ei hun o frenhinoedd Enlli, yn eu plith John Williams II a Love Pritchard.[[cite:fin3-dp-enlli]]",
+    "O holl frenhinoedd yr ynys, yr enwau a gofir orau yw John Williams II a Love Pritchard, yr olaf o’r llinach.[[cite:fin3-dp-enlli]]",
     "## Hafan i fywyd gwyllt",
     "Mae Enlli yn Warchodfa Natur Genedlaethol ac yn Safle o Ddiddordeb Gwyddonol Arbennig, yn bwysig yng Nghymru a thu hwnt am ei bywyd gwyllt, ac mae Gwylfa Adar a Maes Enlli yn gweithio ar yr ynys.[[cite:g79-enlli-trust2008,fin3-dp-enlli]]",
     "## Ffermydd a chaeau",

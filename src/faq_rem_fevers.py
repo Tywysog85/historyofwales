@@ -1,0 +1,30 @@
+"""Questions People Ask for the long read Fevers, Agues and the Plague: Cures of the Physicians of Myddfai (25 December 2026), from the page's own text."""
+
+FAQ = {
+    "story-remedies-fevers-agues-and-plague.html": [
+        ("What fevers did the Physicians of Myddfai name?",
+         "The Red Book of Hergest names four fevers ‘deriving their origin from the summer’: latent fever, intermittent fever, ephemeral fever and inflammatory fever. The fifth, typhus, ‘proceeds from the brain’. The Welsh begins ‘Pedeir teirthon yssyd ac a hanyw y boned or haf’. The later book adds the black fever, which Pughe explains as typhus.",
+         "Pa dwymynau a enwodd Meddygon Myddfai?",
+         "Mae Llyfr Coch Hergest yn enwi pedair twymyn sy’n tarddu o’r haf: ‘Pedeir teirthon yssyd ac a hanyw y boned or haf’. Yn Saesneg Pughe, ‘latent fever, intermittent fever, ephemeral fever, and inflammatory fever’; mae’r bumed, y teiffws, yn dod o’r ymennydd. Mae’r llyfr diweddarach yn ychwanegu’r mwyth du, a eglurir gan Pughe fel teiffws."),
+        ("How did the Physicians treat the ague?",
+         "The Red Book gave dandelion and fumitory in water first thing in the morning and wormwood at noon, with whey in place of milk, and put the patient in a bath of herbs when the fit came on. It also gave rue in wine, coriander and plantain gathered while saying the pater noster. The later book gave betony, year-old broom and sage in strong ale for the tertian ague, betony and plantain juice, and water flag boiled in ale, taken ‘before the ague fit’.",
+         "Sut y triniai’r Meddygon y cryd?",
+         "Rhoddai’r Llyfr Coch ddant y llew a mwg y ddaear mewn dŵr y peth cyntaf yn y bore a wermod ganol dydd, maidd yn lle llaeth, a rhoi’r claf mewn bath o lysiau pan ddeuai’r pwl. Rhoddai hefyd ruw mewn gwin, coriander a llydan y ffordd a gasglwyd wrth ddweud y pader. Rhoddai’r llyfr diweddarach gribau Sant Ffraid, banadl blwydd a’r geidwad mewn cwrw cadarn at y cryd tridiau, sudd cribau Sant Ffraid a llydan y ffordd, a gellesg wedi’i ferwi mewn cwrw, ‘o flaen y cryd’."),
+        ("What is y fad felen?",
+         "Y fad felen, the yellow pestilence, is the Welsh name for the great sickness of the 6th century, the Yellow Plague that took King Maelgwn Gwynedd. The later Myddfai book names it in Cymraeg among the epidemics its rue and honey would guard against: ‘ai chwys, ai cornwyd, ai brech, ai mwyth du ai’r fad felen y bo’ (§ 678).",
+         "Beth yw’r fad felen?",
+         "Y fad felen yw’r enw Cymraeg ar haint fawr y 6ed ganrif, y pla a ddug y Brenin Maelgwn Gwynedd. Mae llyfr diweddarach Myddfai yn ei henwi ymhlith yr heintiau y gwarchodai ei rhuw a’i fêl rhagddynt: ‘ai chwys, ai cornwyd, ai brech, ai mwyth du ai’r fad felen y bo’ (§ 678)."),
+        ("How did the Myddfai book guard against the plague?",
+         "With preservatives taken while the pestilence lasted: an ointment of suet, lard and rue rubbed on the whole body; rue and honey every morning fasting; washes of sage and vinegar, or sea water, every day; marigold in wine or ale, ‘a good preservative against the foreign pestilence, called the plague’; a mattress of dried wood sage, rosemary, sage, red mint and southernwood to sleep on for an hour each morning; and a confection of rue, sage and betony every two hours.",
+         "Sut y gwarchodai llyfr Myddfai rhag y pla?",
+         "Â moddion i’w cymryd tra parhâi’r echrysaint: eli o wêr, bloneg a rhuw wedi’i rwbio ar yr holl gorff; rhuw a mêl bob bore ar stumog wag; golchion o’r geidwad a gwin egr, neu ddŵr y môr, bob dydd; y rhuddos mewn gwin neu gwrw, ‘rhag yr echrysaint ffrengig, a elwir y plag’; matres o lysiau sych i gysgu arni am awr bob bore; a chyffaith o ruw, y geidwad a chribau Sant Ffraid bob dwyawr."),
+        ("Which herb did the book say kept the ague away for a year?",
+         "Betony. Among the virtues of herbs at the end of the later book it says: ‘It is good for the ague when it comes, and if taken in its absence, it will not attack a man that year.’ The Welsh reads ‘os cymmerir cyn y del y cryd, ni ddaw y flwyddyn honno’ (§ 788).",
+         "Pa lysieuyn a gadwai’r cryd draw am flwyddyn, yn ôl y llyfr?",
+         "Cribau Sant Ffraid. Ymhlith rhinweddau’r llysiau ar ddiwedd y llyfr diweddarach mae’n dweud: ‘A da yw rhag y cryd a ddaw, ag os cymmerir cyn y del y cryd, ni ddaw y flwyddyn honno’ (§ 788)."),
+        ("What were the fever charms of the Welsh countryside?",
+         "Marie Trevelyan records that a sufferer from the ague went silently, without crossing water, to a hollow willow, breathed into it three times, stopped the hole and went home without a word. For fever, three pieces of bread stolen from a neighbour were put in nutshells and buried by a churchyard wall with the line ‘Fever, fever, go to the wall’. Elias Owen gives a Welsh verse on the black cat that keeps the house from fever.",
+         "Beth oedd swynion twymyn cefn gwlad Cymru?",
+         "Mae Marie Trevelyan yn cofnodi yr âi’r claf â’r cryd yn ddistaw, heb groesi dŵr, at helygen wag, anadlu iddi deirgwaith, cau’r twll a mynd adref heb air. At dwymyn, rhoddid tri thamaid o fara wedi’u dwyn o dŷ cymydog mewn cregyn cnau a’u claddu wrth wal y fynwent gyda’r llinell ‘Fever, fever, go to the wall’. Mae Elias Owen yn rhoi pennill Cymraeg am y gath ddu sy’n cadw’r tŷ rhag twymyn."),
+    ],
+}

@@ -279,7 +279,7 @@ ADD["person:tom-parry-jones"] = dict(
         "na thri chant o wirfoddolwyr ifanc i dair ar ddeg ar hugain o wledydd.[[cite:tg3011b-wcia]]",
         "Roedd yn gefnogwr cryf i UNICEF, asiantaeth plant y Cenhedloedd Unedig, a’r Ganolfan yn asiantaeth swyddogol iddi yng "
         "Nghymru o 1974 hyd 1996. Am bron i ugain mlynedd, o 1978 hyd 1997, bu’n ymddiriedolwr i Ymgyrch Rhyddid rhag Newyn, a "
-        "redid o’r un adeilad ac a roddodd fwy na miliwn o bunnoedd i saith ar hugain a deugain o brosiectau dramor. Aeth yr "
+        "redid o’r un adeilad ac a roddodd fwy na miliwn o bunnoedd i pum deg saith o brosiectau dramor. Aeth yr "
         "£20,000 a gododd ei hediad o amgylch y byd i Mali a Bangladesh at yr un achos.[[cite:tg3011b-wcia]]",
         "Pan aeth adref i’r gogledd yn y 1990au ni adawodd y gwaith hwnnw ar ôl: helpodd i ffurfio cangen o Gymdeithas y "
         "Cenhedloedd Unedig ym Mangor. Gorffennodd cyfarwyddwr y Ganolfan am chwarter canrif, W. R. Davies, ei deyrnged yn syml: "

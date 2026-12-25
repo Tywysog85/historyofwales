@@ -22,7 +22,8 @@ GROUPS = [
                           "place-st-dogmaels-abbey.html", "place-enlli.html",
                           "place-whitland-abbey.html", "place-strata-marcella.html",
                           "place-aberconwy-abbey.html", "place-llantarnam-abbey.html",
-                          "place-caldey-island.html", "place-llanllugan-llanllyr.html"]),
+                          "place-caldey-island.html", "place-llanllugan-llanllyr.html",
+                          "place-beddgelert-priory.html", "place-ynys-seiriol.html"]),
     ("Priories", "Priordai", ["place-ewenny-priory.html", "place-llanthony.html", "place-penmon.html"]),
     ("Churches and Chapels", "Eglwysi a Chapeli", ["place-stilltud-church.html", "place-llanbedr-mynydd.html", "story-first-home.html", "story-old-churches.html", "story-chapels.html"]),
 ]

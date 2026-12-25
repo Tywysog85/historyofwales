@@ -37,6 +37,9 @@ GROUPS = [  # (heading EN, heading CY, cards: (page, title EN, title CY, year, l
         ("story-government-of-wales-act-1998.html", "The Government of Wales Act 1998", "Deddf Llywodraeth Cymru 1998", "1998",
          "The Act that created the National Assembly for Wales, the first elected body to govern Wales.",
          "Y Ddeddf a greodd Gynulliad Cenedlaethol Cymru, y corff etholedig cyntaf i lywodraethu Cymru."),
+        ("story-government-of-wales-act-2006.html", "The Government of Wales Act 2006", "Deddf Llywodraeth Cymru 2006", "2006",
+         "The Act that split the Assembly from the Welsh Government, gave Wales Measures, and opened the road to full law-making in 2011.",
+         "Y Ddeddf a wahanodd y Cynulliad oddi wrth Lywodraeth Cymru, a roddodd Fesurau i Gymru, ac a agorodd y ffordd i bwerau deddfu llawn yn 2011."),
     ]),
     ("The Votes That Built the Senedd", "Y Pleidleisiau a Adeiladodd y Senedd", [
         ("event-yes-to-devolution.html", "The Vote for Devolution", "Y Bleidlais dros Ddatganoli", "1997",
@@ -50,6 +53,9 @@ GROUPS = [  # (heading EN, heading CY, cards: (page, title EN, title CY, year, l
          "O Gymru Fydd i Senedd Cymru: hanes cyfan Cymru’n ennill ei senedd ei hun yn ôl."),
     ]),
     ("The Senedd and Its Laws", "Y Senedd a’i Chyfreithiau", [
+        ("story-organ-donation-act-2013.html", "The Organ Donation Act", "Deddf Rhoi Organau", "2013",
+         "The Human Transplantation (Wales) Act, which made Wales the first country of the UK to bring in deemed consent for organ donation.",
+         "Deddf Trawsblannu Dynol (Cymru), a wnaeth Gymru’r wlad gyntaf yn y DU i gyflwyno cydsyniad tybiedig i roi organau."),
         ("story-future-generations-act-2015.html", "The Future Generations Act", "Deddf Cenedlaethau’r Dyfodol", "2015",
          "The Senedd law that binds public bodies in Wales to think of the people not yet born, with seven well-being goals.",
          "Cyfraith y Senedd sy’n rhwymo cyrff cyhoeddus Cymru i feddwl am y bobl sydd heb eu geni eto, gyda saith nod llesiant."),
@@ -105,6 +111,8 @@ KIND = {
     "event-yes-to-devolution.html": ("Referendum", "Refferendwm"),
     "event-the-first-assembly-election.html": ("Election", "Etholiad"),
     "story-long-road-to-the-senedd.html": ("Long read", "Erthygl"),
+    "story-government-of-wales-act-2006.html": ("Act of Parliament", "Deddf Seneddol"),
+    "story-organ-donation-act-2013.html": ("Assembly Act", "Deddf y Cynulliad"),
     "story-future-generations-act-2015.html": ("Senedd Act", "Deddf y Senedd"),
     "event-senedd-cymru.html": ("Senedd Act", "Deddf y Senedd"),
     "event-votes-at-sixteen.html": ("Senedd Act", "Deddf y Senedd"),

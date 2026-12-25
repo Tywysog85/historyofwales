@@ -168,20 +168,20 @@ GROW["llanddowror"] = dict(en=[
 
 GROW["pantycelyn"] = dict(en=[
     "## Curate of Llanwrtyd",
-    "Williams was educated at Llwyn-llwyd Academy with a view to becoming a doctor, but there he heard Howel Harris preach in Talgarth churchyard and was converted. Ordained deacon in 1740, he was curate to Theophilus Evans at Llanwrtyd, Llanfihangel and Llanddewi Abergwesyn until 1743, and then spent his life travelling and preaching from one end of Wales to the other.[[cite:pw-pan-dwb,g12-dwb-pantycelyn]]",
+    "His medical studies were at Llwyn-llwyd Academy, and the sermon that changed him was preached by Howell Harris in Talgarth churchyard. Ordained deacon in 1740, he was curate to Theophilus Evans at Llanwrtyd, Llanfihangel and Llanddewi Abergwesyn until 1743, and then spent his life travelling and preaching from one end of Wales to the other.[[cite:pw-pan-dwb,g12-dwb-pantycelyn]]",
     "## Hymns in two languages",
     "After Aleluia, in parts from 1744, came Hosanna i Fab Dafydd, Caniadau y rhai sydd ar y Môr o Wydr in 1762, Gloria in Excelsis and the last little collections of 1781, 1782 and 1787, with English hymns in Hosannah to the Son of David in 1759 and Gloria in Excelsis in 1772. ‘Arglwydd, arwain trwy’r anialwch’, first printed in 1762, went into English in 1771 as ‘Guide me, O thou great Jehovah’.[[cite:g12-dwb-pantycelyn,g03-hymnology-guideme]]",
     "## The crocodile of the Nile",
     "His prose ranged widely, from Pantheologia, a history of all the religions of the world published in parts between 1762 and 1778, to Crocodil Afon yr Aipht in 1767, Tri Wyr o Sodom, a kind of novel, in 1768, and a guide to marriage in 1777. His name is on nearly ninety books.[[cite:pw-pan-dwb,g12-dwb-pantycelyn]]",
     "## Saunders Lewis’s Williams",
-    "In 1927 Saunders Lewis published Williams Pantycelyn, his study of the hymn writer as the first romantic poet of Wales. Williams died on 11 January 1791 and was buried at Llanfair-ar-y-bryn.[[cite:g12-dwb-pantycelyn,pw-pan-dwb]]",
+    "In 1927 Saunders Lewis published Williams Pantycelyn, his study of the hymn writer as the first romantic poet of Wales, more than a century after Williams was buried at Llanfair-ar-y-bryn.[[cite:g12-dwb-pantycelyn,pw-pan-dwb]]",
 ], cy=[
     "## Curad Llanwrtyd",
-    "Cafodd Williams ei addysg yn Academi Llwyn-llwyd gyda’r bwriad o fod yn feddyg, ond yno clywodd Howel Harris yn pregethu ym mynwent Talgarth a chael tröedigaeth. Wedi ei urddo’n ddiacon yn 1740, bu’n gurad i Theophilus Evans yn Llanwrtyd, Llanfihangel a Llanddewi Abergwesyn hyd 1743, ac yna treuliodd ei oes yn teithio ac yn pregethu o un pen i Gymru i’r llall.[[cite:pw-pan-dwb,g12-dwb-pantycelyn]]",
+    "Yn Academi Llwyn-llwyd y bu’n astudio i fod yn feddyg, ac ym mynwent Talgarth y pregethodd Howell Harris y bregeth a’i newidiodd. Wedi ei urddo’n ddiacon yn 1740, bu’n gurad i Theophilus Evans yn Llanwrtyd, Llanfihangel a Llanddewi Abergwesyn hyd 1743, ac yna treuliodd ei oes yn teithio ac yn pregethu o un pen i Gymru i’r llall.[[cite:pw-pan-dwb,g12-dwb-pantycelyn]]",
     "## Emynau mewn dwy iaith",
     "Wedi Aleluia, fesul rhan o 1744, daeth Hosanna i Fab Dafydd, Caniadau y rhai sydd ar y Môr o Wydr yn 1762, Gloria in Excelsis a’r casgliadau bach olaf yn 1781, 1782 a 1787, ag emynau Saesneg yn Hosannah to the Son of David yn 1759 a Gloria in Excelsis yn 1772. Aeth ‘Arglwydd, arwain trwy’r anialwch’, a argraffwyd gyntaf yn 1762, i’r Saesneg yn 1771 fel ‘Guide me, O thou great Jehovah’.[[cite:g12-dwb-pantycelyn,g03-hymnology-guideme]]",
     "## Crocodil afon yr Aifft",
     "Roedd ei ryddiaith yn eang ei chwmpas, o Pantheologia, hanes holl grefyddau’r byd a gyhoeddwyd fesul rhan rhwng 1762 a 1778, i Crocodil Afon yr Aipht yn 1767, Tri Wyr o Sodom, math o nofel, yn 1768, a chyfarwyddwr priodas yn 1777. Mae ei enw ar bron i naw deg o lyfrau.[[cite:pw-pan-dwb,g12-dwb-pantycelyn]]",
     "## Williams Saunders Lewis",
-    "Yn 1927 cyhoeddodd Saunders Lewis Williams Pantycelyn, ei astudiaeth o’r emynydd fel bardd rhamantaidd cyntaf Cymru. Bu farw Williams ar 11 Ionawr 1791 a’i gladdu yn Llanfair-ar-y-bryn.[[cite:g12-dwb-pantycelyn,pw-pan-dwb]]",
+    "Yn 1927 cyhoeddodd Saunders Lewis Williams Pantycelyn, ei astudiaeth o’r emynydd fel bardd rhamantaidd cyntaf Cymru, fwy na chanrif wedi claddu Williams yn Llanfair-ar-y-bryn.[[cite:g12-dwb-pantycelyn,pw-pan-dwb]]",
 ])
