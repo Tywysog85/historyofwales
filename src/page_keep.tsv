@@ -1089,6 +1089,7 @@ cy/erthyglau/maenor-y-rhath-keynsham	6074	25	0	0	0	222	8	1	60	7
 cy/erthyglau/maesyronnen	6047	27	0	0	0	427	6	1	98	25
 cy/erthyglau/map-ser-gorllewin-cymru	4397	24	0	0	0	90	7	1	28	1
 cy/erthyglau/mari-lwyd	5199	25	2	0	0	229	9	1	40	20
+cy/erthyglau/meddyginiaethau-afu-arennau-a-charreg	6290	26	0	0	0	234	5	1	39	21
 cy/erthyglau/meddyginiaethau-brathiadau-a-llosgiadau	5672	26	0	0	0	177	5	1	31	14
 cy/erthyglau/meddyginiaethau-brest-a-chalon	5718	27	0	0	0	167	5	1	26	15
 cy/erthyglau/meddyginiaethau-clustiau-dannedd-a-gwddf	6055	27	0	0	0	207	5	1	33	18
@@ -1097,6 +1098,7 @@ cy/erthyglau/meddyginiaethau-llygaid	5711	25	0	0	0	175	5	1	30	15
 cy/erthyglau/meddyginiaethau-ocsimel	5909	28	0	0	0	215	6	1	36	18
 cy/erthyglau/meddyginiaethau-pen-a-chwsg	6031	25	0	0	0	190	6	1	28	18
 cy/erthyglau/meddyginiaethau-stumog-a-choluddion	6431	27	0	0	0	220	5	1	36	20
+cy/erthyglau/meddyginiaethau-twymyn-cryd-a-phla	5870	27	0	0	0	184	5	1	28	17
 cy/erthyglau/meini-anghofiedig-y-brenhinoedd-arwrol	5686	26	0	0	0	180	7	1	30	16
 cy/erthyglau/meini-ar-haul	7573	27	0	0	0	380	17	1	43	46
 cy/erthyglau/meiri-dinbych-y-pysgod	7958	26	0	0	0	430	9	1	57	51
@@ -1276,7 +1278,7 @@ cy/lleoedd/barclodiad	3335	34	0	0	6	165	14	1	16	24
 cy/lleoedd/barland-motte	4452	22	0	0	10	260	10	1	35	30
 cy/lleoedd/barry-castle	4035	24	0	0	10	215	10	1	33	23
 cy/lleoedd/barry-training-college	5736	29	1	0	7	346	9	1	47	42
-cy/lleoedd/basingwerk	8563	38	0	0	10	644	10	1	74	87
+cy/lleoedd/basingwerk	8590	39	0	0	10	644	11	1	74	87
 cy/lleoedd/battle-stone-maen-richard-and-the-stones-of-brecon	8046	32	0	0	7	422	11	1	37	59
 cy/lleoedd/beaumaris	12526	47	1	0	9	664	25	1	73	88
 cy/lleoedd/bedd-morris-and-the-stones-of-cwm-gwaun	8743	35	0	0	7	511	11	1	69	59
@@ -1613,7 +1615,7 @@ cy/lleoedd/llanmelin	6924	40	0	0	7	307	13	1	43	33
 cy/lleoedd/llanrhaeadr	7596	32	0	0	4	398	19	1	51	47
 cy/lleoedd/llansteffan-castle	7161	35	0	0	10	356	12	1	61	31
 cy/lleoedd/llantarnam-abbey	8635	33	0	0	10	565	9	1	61	75
-cy/lleoedd/llanthony	4957	32	1	0	10	214	12	1	24	27
+cy/lleoedd/llanthony	4987	33	1	0	10	214	13	1	24	27
 cy/lleoedd/llantrisant-castle	7063	33	0	0	10	378	10	1	63	36
 cy/lleoedd/llanymddyfri	9335	41	2	0	9	554	9	1	74	65
 cy/lleoedd/llanymynech-hill	5703	32	0	0	7	308	10	1	58	26
@@ -3109,7 +3111,7 @@ cy/pobl/math	4392	36	0	0	5	93	73	1	17	7
 cy/pobl/matholwch	3931	34	0	0	5	69	71	1	15	4
 cy/pobl/maurice-turnbull	6727	31	2	0	1	552	17	1	50	87
 cy/pobl/max-boyce	6021	30	1	0	1	330	19	1	43	39
-cy/pobl/meddygon-myddfai	7740	41	0	0	3	276	23	1	35	32
+cy/pobl/meddygon-myddfai	7922	43	0	0	3	276	25	1	35	32
 cy/pobl/medrawd	7588	50	1	0	5	195	89	1	25	23
 cy/pobl/medwy	5777	26	2	0	7	266	8	1	34	31
 cy/pobl/megan-lloyd-george	6349	27	1	0	1	334	21	1	32	49
@@ -5875,7 +5877,9 @@ en/long-reads/remedies-bites-and-burns	7010	26	0	0	0	177	5	1	31	14
 en/long-reads/remedies-chest-and-heart	7120	27	0	0	0	167	5	1	26	15
 en/long-reads/remedies-ears-teeth-and-throat	7823	27	0	0	0	207	5	1	33	18
 en/long-reads/remedies-eyes	7180	25	0	0	0	175	5	1	30	15
+en/long-reads/remedies-fevers-agues-and-plague	7639	27	0	0	0	184	5	1	28	17
 en/long-reads/remedies-head-and-sleep	7324	25	0	0	0	190	6	1	28	18
+en/long-reads/remedies-liver-kidneys-and-stone	7725	26	0	0	0	234	5	1	39	21
 en/long-reads/remedies-oxymel	6822	28	0	0	0	215	6	1	36	18
 en/long-reads/remedies-stomach-and-bowels	8073	27	0	0	0	220	5	1	36	20
 en/long-reads/remedies-wounds	7339	25	0	0	0	222	5	1	34	20
@@ -6646,7 +6650,7 @@ en/people/math	4788	36	0	0	5	93	73	1	17	7
 en/people/matholwch	4344	34	0	0	5	69	71	1	15	4
 en/people/maurice-turnbull	6658	31	2	0	1	552	17	1	50	87
 en/people/max-boyce	6109	30	1	0	1	330	19	1	43	39
-en/people/meddygon-myddfai	8390	41	0	0	3	276	23	1	35	32
+en/people/meddygon-myddfai	8578	43	0	0	3	276	25	1	35	32
 en/people/medrawd	8135	50	1	0	5	195	89	1	25	23
 en/people/medwy	7167	26	2	0	7	266	8	1	34	31
 en/people/megan-lloyd-george	6768	27	1	0	1	334	21	1	32	49
@@ -6994,7 +6998,7 @@ en/places/barclodiad	3500	34	0	0	6	165	14	1	16	24
 en/places/barland-motte	4822	22	0	0	10	260	10	1	35	30
 en/places/barry-castle	4331	24	0	0	10	215	10	1	33	23
 en/places/barry-training-college	6082	29	1	0	7	346	9	1	47	42
-en/places/basingwerk	8882	38	0	0	10	644	10	1	74	87
+en/places/basingwerk	8912	39	0	0	10	644	11	1	74	87
 en/places/battle-stone-maen-richard-and-the-stones-of-brecon	8514	32	0	0	7	422	11	1	37	59
 en/places/beaumaris	13193	47	1	0	9	664	25	1	73	88
 en/places/bedd-morris-and-the-stones-of-cwm-gwaun	8782	35	0	0	7	511	11	1	69	59
@@ -7331,7 +7335,7 @@ en/places/llanmelin	7277	40	0	0	7	307	13	1	43	33
 en/places/llanrhaeadr	8029	32	0	0	4	398	19	1	51	47
 en/places/llansteffan-castle	7536	35	0	0	10	356	12	1	61	31
 en/places/llantarnam-abbey	9694	33	0	0	10	565	9	1	61	75
-en/places/llanthony	5090	32	1	0	10	214	12	1	24	27
+en/places/llanthony	5109	33	1	0	10	214	13	1	24	27
 en/places/llantrisant-castle	7477	33	0	0	10	378	10	1	63	36
 en/places/llanymddyfri	9908	41	2	0	9	554	9	1	74	65
 en/places/llanymynech-hill	5843	32	0	0	7	308	10	1	58	26

@@ -1062,6 +1062,7 @@ cy/erthyglau/maenor-y-rhath-keynsham	p6b9cf0ca pc2f1c2b7 pdb16a905 s38770f0e s4f
 cy/erthyglau/maesyronnen	s3acaa48d s6ee9806e s8e643e40 sc33cd083 sc90916db sd09d9c09 sdce0eb4d
 cy/erthyglau/map-ser-gorllewin-cymru	p8d31e471 pe3f51bbf saf75e83e
 cy/erthyglau/mari-lwyd	p1bdccd6d p572fd628 pd8b44199 s1ec35579 s25b6aa70 s3649573d s38634ca1 s3b1cac2d s477e1ed8 s542bbc65 s6ca90376 sb7bf328f sd4b01c3b seca05a81 sf79c6d55
+cy/erthyglau/meddyginiaethau-afu-arennau-a-charreg	s12295c35 s1c02271c s3c97e5ea s46875cc7 s671f299c s75d6c0cb s7c79bdd9 s83712e1e s9cd2dc1b sab7ea6e0 sd264a715 sf364547a sf56e7e8f sfe50e077
 cy/erthyglau/meddyginiaethau-brathiadau-a-llosgiadau	s076f1f91 s22788bce s2c1d2a52 s2c52c9ad s30c12d0b s5d91550d s6231cfc2 s66dbef6c s6a21e44c s6ee4fd68 s78620ada s7ef00f35 s80d2f4b6 sb1504897
 cy/erthyglau/meddyginiaethau-brest-a-chalon	s09d0a5f3 s0ec54ad4 s104dcda6 s163b1eb0 s1d20f3e9 s3ac7a72f s63cc8e06 s6802657c s738297e5 s84fd86f8 s9d5d6c95 sae489885 sc96026cb sda53f725
 cy/erthyglau/meddyginiaethau-clustiau-dannedd-a-gwddf	s03139e5b s0380c80c s22d2d455 s2d698d32 s4412d0e1 s5e78b6b1 s7e44b2f8 s96359fe6 s9685fcdf s9f9ff7de sab82253f sb976f7d7 scbfe2a6b scfbf1871 sd56480c5 sd5dd7ac8 se7b753b1 sed46194a
@@ -1070,6 +1071,7 @@ cy/erthyglau/meddyginiaethau-llygaid	s216bee99 s38a50115 s5a4fbfa4 s7ed79838 s88
 cy/erthyglau/meddyginiaethau-ocsimel	s12d9b0ae s3241d166 s4b2cadbb s503b5af3 s5601c571 s57f85c0e s695f4481 s6a17d81b s72f847a3 saf160302 sb4a24204 sb942c8e5 sbd8811f5 sc5ef7814 sc6f62d27 se2b76b18 sf7071537
 cy/erthyglau/meddyginiaethau-pen-a-chwsg	s0282a151 s1dba7fd0 s33f2a900 s3788240d s42cf5b1e s5716fed8 s84c2f5b7 s8e697520 s93796538 sb78bffe9 scf9194da sd24d6688 sd6041896 seb294f26 sf0564a23 sf8be80b0
 cy/erthyglau/meddyginiaethau-stumog-a-choluddion	s0061ee10 s1a597d53 s3042ad05 s665157db s68f49094 s7522b86f s9aa22df2 s9ed93738 sa4053ebf sab3f0d44 sb77c4dda sb89401a5 se203092c sf163f780
+cy/erthyglau/meddyginiaethau-twymyn-cryd-a-phla	s07551369 s0a386b69 s0bf0de0a s0d5b50ae s2331020a s3e5f184a s4d7f4454 s7d67fa95 sa4a823f9 sa6a164c3 saaa0a9df sbb0e4588 scf7d5ca9 sd0b5cc75 sfd3c8600
 cy/erthyglau/meini-anghofiedig-y-brenhinoedd-arwrol	p2fd41c3c pd8b44199 s00021c9a s03303d26 s0956964d s1f5cb5af s2fbbe082 s5cf2fd72 s5e87e512 s758e064d s7b55a139 sbd0198a1 sd180f345 sefcf7bcd
 cy/erthyglau/meini-ar-haul	p06c04f72 p13a87ac5 p19b1b5d2 p65287f22 p6c90e63c p6f318478 p807de806 pa98b03c9 pb2414178 pb29a3e88 pba0e5a34 pf42b8769 s0512ff2f s0ab69d3e s14fb4e1e s2c713a46 s33f61d33 s45c8dd5e s4efb06a9 s5061b3ab s6bdd8e93 s6e382c18 s70ad8af6 s72d3b8b1 s78b4d0ff s859ca5c0 s87c7ac6b s9532bc9a s97f6782c s9c14c663 s9e507877 sa019b4aa sa3dfe80b sb00a3754 sb05cfa87 sbffc32c0 sc32b4c06 sca04a7b6 scb7f6a03 sd4895fcf sd5d2836d sdd33dc58 sdf7f4fcd sfca02ea4
 cy/erthyglau/meiri-dinbych-y-pysgod	p441ecf9b p4551591a p717917f4 pc4cc716f s04ca6883 s0b9e1db5 s0ba14e28 s0dfaaf63 s18a38403 s21f14285 s29354e5b s322a0cab s35164d6b s486e004d s4c8257fa s55c39c78 s5ad997e0 s63d9d9c3 s72b94826 s9cc079fa sa903bb8e sad767a8d sb115ddeb sc4dbacac se7e0afb7 sed7bfc34
@@ -4835,7 +4837,9 @@ en/long-reads/remedies-bites-and-burns	s076f1f91 s22788bce s2c1d2a52 s2c52c9ad s
 en/long-reads/remedies-chest-and-heart	s09d0a5f3 s0ec54ad4 s104dcda6 s163b1eb0 s1d20f3e9 s3ac7a72f s63cc8e06 s6802657c s738297e5 s84fd86f8 s9d5d6c95 sae489885 sc96026cb sda53f725
 en/long-reads/remedies-ears-teeth-and-throat	s03139e5b s0380c80c s22d2d455 s2d698d32 s4412d0e1 s5e78b6b1 s7e44b2f8 s96359fe6 s9685fcdf s9f9ff7de sab82253f sb976f7d7 scbfe2a6b scfbf1871 sd56480c5 sd5dd7ac8 se7b753b1 sed46194a
 en/long-reads/remedies-eyes	s216bee99 s38a50115 s5a4fbfa4 s7ed79838 s88169656 s97ba6b77 s9824f432 s99e18c76 sab506e44 sab6830de sc8b236d8
+en/long-reads/remedies-fevers-agues-and-plague	s07551369 s0a386b69 s0bf0de0a s0d5b50ae s2331020a s3e5f184a s4d7f4454 s7d67fa95 sa4a823f9 sa6a164c3 saaa0a9df sbb0e4588 scf7d5ca9 sd0b5cc75 sfd3c8600
 en/long-reads/remedies-head-and-sleep	s0282a151 s1dba7fd0 s33f2a900 s3788240d s42cf5b1e s5716fed8 s84c2f5b7 s8e697520 s93796538 sb78bffe9 scf9194da sd24d6688 sd6041896 seb294f26 sf0564a23 sf8be80b0
+en/long-reads/remedies-liver-kidneys-and-stone	s12295c35 s1c02271c s3c97e5ea s46875cc7 s671f299c s75d6c0cb s7c79bdd9 s83712e1e s9cd2dc1b sab7ea6e0 sd264a715 sf364547a sf56e7e8f sfe50e077
 en/long-reads/remedies-oxymel	s12d9b0ae s3241d166 s4b2cadbb s503b5af3 s5601c571 s57f85c0e s695f4481 s6a17d81b s72f847a3 saf160302 sb4a24204 sb942c8e5 sbd8811f5 sc5ef7814 sc6f62d27 se2b76b18 sf7071537
 en/long-reads/remedies-stomach-and-bowels	s0061ee10 s1a597d53 s3042ad05 s665157db s68f49094 s7522b86f s9aa22df2 s9ed93738 sa4053ebf sab3f0d44 sb77c4dda sb89401a5 se203092c sf163f780
 en/long-reads/remedies-wounds	s08f32f48 s11d23e88 s177ad92f s3865409d s48ad2557 s4a29406a s553f8380 s58320ca9 s6377c494 s6afd7c26 s6b5811c8 s778b88f6 s84a06379 s91d6271b safc1e4bf sb15b2ce5 sba8f928a sbca5e8ac sc1006135 sda90edeb
