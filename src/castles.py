@@ -246,6 +246,15 @@ add("Q2630723", "welsh", "Sir William ap Thomas and his son William Herbert, Ear
 add("Q24660542", "welsh", "The lords of Afan", "Arglwyddi Afan", "12th–13th century",
     "The stone court of the heirs of Iestyn ap Gwrgant above Cwm Baglan.", "Llys carreg etifeddion Iestyn ap Gwrgant uwchben Cwm Baglan.",
     ["place-plas-baglan.html", "story-lords-of-afan.html"])
+add("Q24183410", "other", "Builder unknown", "Ni wyddys pwy a’i cododd", "",
+    "A castle mound beside St Illtyd’s church, Llanhilleth, high above the Ebbw Fach.", "Tomen castell wrth eglwys Sant Illtud, Llanhiledd, yn uchel uwchben Ebwy Fach.",
+    ["place-st-illtyds-motte.html"])
+add("Q7808013", "other", "The Mortimers", "Y Mortimeriaid", "late 13th century",
+    "A stone castle set inside an Iron Age hillfort above the Ithon in Maelienydd.", "Castell carreg o fewn bryngaer o Oes yr Haearn uwchben Ieithon ym Maelienydd.",
+    ["place-tinboeth-castle.html"])
+add("Q21999745", "other", "The Malefant family", "Teulu Malefant", "late 13th century",
+    "The castle-house of the Malefants above a creek of Milford Haven, later home of the Bowens.", "Plasty castellog y Malefantiaid uwchben cilfach o Aberdaugleddau, yn ddiweddarach cartref y Boweniaid.",
+    ["place-upton-castle.html"])
 add("Q7838880", "welsh", "Sir Roger Vaughan", "Syr Roger Vaughan", "15th century",
     "A Welsh gentleman’s courtyard house beside the older castle. The Vaughans of Tretower were patrons of the Welsh poets.",
     "Tŷ cwrt bonheddwr o Gymro wrth ymyl yr hen gastell. Roedd Fychaniaid Tretŵr yn noddwyr i feirdd Cymru.")
