@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-25", "Abbey Cwmhir in 3D: The Monks’ Choir and Llywelyn’s Burial", "Abaty Cwm-hir mewn 3D: Côr y Mynaich a Chladdu Llywelyn",
+     "My finished 3D model of Abbey Cwmhir in 1282 is here: the longest nave in Wales, the brothers singing in their oak stalls, the open chant book, the refectory pulpit, and the candlelit burial of Llywelyn ap Gruffudd before the high altar in December.",
+     "Mae fy model 3D gorffenedig o Abaty Cwm-hir yn 1282 yma: corff eglwys hiraf Cymru, y brodyr yn canu yn eu seddau derw, y llyfr siant agored, pulpud y ffreutur, a chladdu Llywelyn ap Gruffudd yng ngolau canhwyllau o flaen yr allor uchel ym mis Rhagfyr.",
+     "court-cwmhir.html"),
     ("2026-12-25", 'Poets and a Bishop of the Last Princes, and Two Houses Sisters Gave to Wales', 'Beirdd ac Esgob y Tywysogion Olaf, a Dau Dŷ a Roddodd Chwiorydd i Gymru',
      'Four new people from the age of the princes: the poets Elidir Sais, Llygad Gŵr, who called Llywelyn ap Gruffudd ‘the true king of Wales’, and Bleddyn Fardd, who mourned him as ‘a man who was killed for us’, and Anian, bishop of Bangor and Llywelyn’s confessor; and two houses that sisters gave to Wales: Gregynog Hall at Tregynon, home of the Gregynog Press, and Plas yn Rhiw on Llŷn, the Lewis family’s manor of 1634 that the three Keating sisters rescued.',
      'Pedwar o bobl newydd o oes y tywysogion: y beirdd Elidir Sais, Llygad Gŵr, a alwodd Lywelyn ap Gruffudd yn ‘wir Frenin Cymru’, a Bleddyn Fardd, a ganodd amdano ‘Gwr a las drosom’, ac Anian, esgob Bangor a chyffeswr Llywelyn; a dau dŷ a roddodd chwiorydd i Gymru: Neuadd Gregynog yn Nhregynon, cartref Gwasg Gregynog, a Phlas yn Rhiw yn Llŷn, maenordy teulu Lewis o 1634 a achubwyd gan y tair chwaer Keating.', 'person-llygad-gwr.html'),

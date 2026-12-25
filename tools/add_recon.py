@@ -141,6 +141,21 @@ TEXT_FIXES = {
         ("four floor slabs are illustrative.", "four floor slabs are reconstructed."),
         ("The scene imagines a prince kneeling", "The scene shows a prince kneeling"),
         ("arrangement of the altar are interpretations.", "arrangement of the altar are reconstructed.")],
+    "cwmhir": [  # no doubt words in the site's voice (Ifan's rule); his model and app.js stay word for word (25 Dec 2026)
+        ("The pointed outline of the blocked arch follows the nave arches by analogy. The short windows over the cloister, the open west doors and the broken tops of the eastern walls are interpretations.",
+         "The pointed outline of the blocked arch follows the nave arches. The short windows over the cloister, the open west doors and the broken tops of the eastern walls are reconstructed."),
+        ("Their placement here is illustrative, as is the thin limewash",
+         "Their placement here is reconstructed, as is the thin limewash"),
+        ("Its design is illustrative.",
+         "Its design is reconstructed."),
+        ("The depth is estimated.",
+         "The depth is reconstructed."),
+        ("The brook follows its approximate position today. The later lake may have altered its course. The bends",
+         "The brook follows its position today. The bends"),
+        ("the planting along the brook are my interpretation.",
+         "the planting along the brook are reconstructed."),
+        ("the candlelit gathering in December are illustrative.",
+         "the candlelit gathering in December are reconstructed.")],
     "glyndyfrdwy": [  # no doubt words in the site's voice (Ifan's rule); his model and app.js stay word for word (23 Dec 2026)
         ("The island gateway, palisade and detached kitchen show one possible household layout.",
          "The island gateway, palisade and detached kitchen are reconstructed."),
@@ -255,6 +270,16 @@ def fix_stops(code):
                           r"let{end:\1,target:\2}=\3(\4);\5(\4),\6.fov===(\4.fov??41)&&(\6.fov=__hwStop(\6.fov,\4.fov??41,\1,\4)),"
                           r"\6.updateProjectionMatrix(),__hwCam.on=!1,\6.position.copy(\1)", code, count=1)
         n += 2 * k
+    # Viewers of 25 Dec 2026 (Cwmhir) set a stop's fov (and the near plane that goes with it) in a helper that also runs on
+    # resize, after the jump: the wider phone view goes in the helper (not for the stops he pulls back himself on a phone),
+    # and the land check is switched off just before the jump.
+    code, k = re.subn(r"(function \w+\((\w+)\)\{let (\w+)=\2\.fov\?\?\d+,(\w+)=(\w+)\.aspect<\.9&&[^;]*;\5\.fov=\4\?[^;]*):\3;",
+                      r'\1:\5.aspect<.9&&["abbey","west"].includes(\2.id)?\3:__hwFov(\3);', code, count=1)
+    n += 2 * k
+    if k:
+        code, k = re.subn(r"(\w+=(\w+),)(\w+\.position\.copy\(\2\),\w+\.target\.copy\(\w+\),\w+\(\w+\),)",
+                          r"\1__hwCam.on=!1,\3", code, count=1)
+        n += k
     # Any jump to a stop must never be pulled back by the land check (Caerphilly sets the view by its title, 25 Nov 2026).
     code, k = re.subn(r"([\w$]+)\.updateProjectionMatrix\(\),(\1\.position\.copy\([\w$]+\),[\w$]+\.target\.copy\()",
                       r"\1.updateProjectionMatrix(),__hwCam.on=!1,\2", code)
