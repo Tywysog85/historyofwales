@@ -199,7 +199,8 @@ P_EN = _own([a for a, b in _T])
 P_CY = _own([b for a, b in _T])
 
 STORY = dict(id="cartoons-made-in-wales", era="modern", art="book", mins=11, figs=FIGS, people=[], places=[],
-  links=[("story-jerry-the-tyke.html", "Jerry the Tyke", "Jerry the Tyke"),
+  links=[("story-john-sparkes-comedian.html", "John Sparkes, from Siadwel to Peppa Pig", "John Sparkes, o Siadwel i Peppa Pig"),
+         ("story-jerry-the-tyke.html", "Jerry the Tyke", "Jerry the Tyke"),
          ("event-s4c-goes-on-air.html", "S4C Goes on Air, 1982", "S4C ar yr Awyr, 1982"),
          ("story-ivor-the-engine-wales.html", "Ivor the Engine", "Ivor the Engine"),
          ("event-gwynfor-and-s4c.html", "Gwynfor and S4C", "Gwynfor ac S4C")],
