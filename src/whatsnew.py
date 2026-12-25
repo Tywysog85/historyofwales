@@ -13,6 +13,10 @@ import daily
 NEWS = [
     ('2026-12-25', 'Cyfarthfa: the Page Has Grown', 'Cyfarthfa: Mae’r Dudalen wedi Tyfu', 'The page on Cyfarthfa has grown: Anthony Bacon’s lease of 1765, Richard Crawshay and Watkin George’s great wheel, Pont-y-Cafnau, the Merthyr Rising of 1831 and the Cyfarthfa Band.', 'Mae’r dudalen ar Gyfarthfa wedi tyfu: les Anthony Bacon yn 1765, Richard Crawshay ac olwyn fawr Watkin George, Pont-y-Cafnau, Gwrthryfel Merthyr 1831 a Band Cyfarthfa.', 'event-cyfarthfa.html'),
     ('2026-12-25', 'The Welsh Bible: the Page Has Grown', 'Y Beibl Cymraeg: Mae’r Dudalen wedi Tyfu', 'The page on the Welsh Bible of 1588 has grown: William Salesbury’s New Testament of 1567, the Act of 1563, William Morgan’s years at Llanrhaeadr and Richard Parry’s Bible of 1620.', 'Mae’r dudalen ar Feibl Cymraeg 1588 wedi tyfu: Testament Newydd William Salesbury yn 1567, Deddf 1563, blynyddoedd William Morgan yn Llanrhaeadr a Beibl Richard Parry yn 1620.', 'event-the-welsh-bible.html'),
+    ("2026-12-25", "Two reservoirs: Llyn Fawr and the Lliw", "Dwy gronfa: Llyn Fawr a Lliw",
+     "Two new ten-minute pages in English and Cymraeg: Llyn Fawr under Craig y Llyn, made a reservoir for the Rhondda from 1909, whose peat gave up the bronze and iron hoard that names the start of the Iron Age in Britain, and the Lower and Upper Lliw above Felindre, built by Swansea from 1862 to 1894 to bring clean water to Copperopolis.",
+     "Dwy dudalen deg munud newydd yn Saesneg a Chymraeg: Llyn Fawr dan Graig y Llyn, a wnaed yn gronfa i’r Rhondda o 1909, ac y rhoddodd ei fawn y celc efydd a haearn sy’n enwi dechrau Oes yr Haearn ym Mhrydain, a Lliw Isaf a Lliw Uchaf uwchben Felindre, a godwyd gan Abertawe rhwng 1862 a 1894 i ddod â dŵr glân i Gopropolis.",
+     "place-llyn-fawr.html"),
     ("2026-12-25", "The Night the St Kevin Was Lost in Eryri", "Y Noson y Collwyd y St Kevin yn Eryri",
      "A new long read: on 10 January 1952 an Aer Lingus Dakota came down in Cwm Edno with 23 aboard. The farmer who ran for help, the hundred who climbed in the dark, and the stone and tree that keep the memory.",
      "Erthygl hir newydd: ar 10 Ionawr 1952 daeth Dakota Aer Lingus i lawr yng Nghwm Edno â 23 ar ei bwrdd. Y ffermwr a redodd am gymorth, y cant a ddringodd yn y tywyllwch, a’r garreg a’r goeden sy’n cadw’r cof.",
@@ -5526,6 +5530,7 @@ if WAITING:
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "2026-12-25|place-llyn-fawr.html": ['places/llyn-fawr', 'places/lliw-reservoirs'],
     "2026-12-24|text-red-delw.html": ['texts/red-nef', 'texts/red-tri-dyn', 'texts/red-awstin', 'texts/red-gildas', 'texts/red-diarhebion', 'texts/red-hwsmonaeth', 'texts/red-gramadeg', 'texts/red-llychlyn', 'texts/red-cronicl', 'texts/red-delw'],
     "2026-12-24|text-marwnad-uthr-pendragon.html": ['texts/hywel-foel-twr', 'texts/gyc-moli-duw', 'texts/gwaith-gwenystrad', 'texts/dadolwch-urien', 'texts/cadair-ceridwen', 'texts/taliesin-ac-ugnach', 'texts/marwnad-uthr-pendragon', 'texts/enwau-meibion-llywarch', 'texts/trawsganu-cynan-garwyn', 'texts/lluest-cadwallon'],
     "2026-12-24|text-pais-dinogad.html": ['texts/marwnad-dylan', 'texts/mic-dinbych', 'texts/gwarchan-adebon', 'texts/armes-prydein-fechan', 'texts/pais-dinogad', 'texts/ymarwar-lludd-bychan', 'texts/marwnad-owain', 'texts/eg-gorffowys', 'texts/llywarch-a-maen', 'texts/y-bedwenni', 'texts/seithennin', 'texts/urien-yrechwydd'],

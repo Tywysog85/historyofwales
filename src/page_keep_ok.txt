@@ -418,3 +418,7 @@ en/towns/newport-pembrokeshire | citations 319->311, claims 47->46, sources 33->
 cy/trefi/newport-pembrokeshire | citations 319->311, claims 47->46, sources 33->32 | 2026-12-24 | recheck r1-01 read-through: repeated lines cut and the closing paragraph moved to the end; the kiln line and its BBC source put back, so every source stays on the page
 en/ages/britons | pictures 175->165 | 2026-12-24 | early medieval stones and crosses moved from Bronze and Iron Age Britons to the Age of Saints and the Middle Ages, where their pictures now show
 cy/oesoedd/britons | pictures 175->165 | 2026-12-24 | early medieval stones and crosses moved from Bronze and Iron Age Britons to the Age of Saints and the Middle Ages, where their pictures now show
+en/places/lliw-reservoirs | references 7->6 | 2026-12-25 | new page moved from Twentieth-Century to Victorian Wales, so the age-page reference changed
+cy/lleoedd/lliw-reservoirs | references 7->6 | 2026-12-25 | new page moved from Twentieth-Century to Victorian Wales, so the age-page reference changed
+en/ages/modern | pictures 284->283 | 2026-12-25 | the Lliw reservoirs (built 1862-94) moved to the Victorian age page
+cy/oesoedd/modern | pictures 284->283 | 2026-12-25 | the Lliw reservoirs (built 1862-94) moved to the Victorian age page

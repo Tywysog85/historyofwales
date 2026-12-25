@@ -343,7 +343,7 @@ LONG["kings-quoit-manorbier"] = _page([
     ("-> story-great-stone-tombs-of-wales.html | The Great Stone Tombs of Wales",
      "-> story-great-stone-tombs-of-wales.html | Beddrodau Mawr Carreg Cymru"),
     ("-> place-tinkinswood.html | Tinkinswood",
-     "-> place-tinkinswood.html | Llwyneliddon"),
+     "-> place-tinkinswood.html | Tinkinswood"),
     ("-> place-st-lythans-chambered-tomb.html | St Lythans Chambered Tomb",
      "-> place-st-lythans-chambered-tomb.html | Siambr Gladdu Sain Nicolas"),
 ])

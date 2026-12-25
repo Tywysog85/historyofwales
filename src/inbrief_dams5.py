@@ -1,0 +1,12 @@
+# -*- coding: utf-8 -*-
+"""In Brief boxes for the dams and reservoirs written on 25 December 2026."""
+BRIEF = {
+  "place-lliw-reservoirs.html": dict(
+      en="The Lliw reservoirs lie in the Lliw valley above Felindre, north of Swansea. The Lower Lliw was authorised in 1860, begun in 1862 and filled in October 1867, to give clean water to a town struck by cholera. The Upper Lliw followed in 1886–1894, at a cost of £116,000, under the engineer Ralph Henry Wyrill. Its domed sandstone valve tower is listed Grade II. Today Dŵr Cymru Welsh Water treats the water at Felindre and pumps it across south Wales.",
+      cy="Mae cronfeydd Lliw yng nghwm Lliw uwchben Felindre, i’r gogledd o Abertawe. Awdurdodwyd Lliw Isaf yn 1860, ei dechrau yn 1862 a’i llenwi ym mis Hydref 1867, i roi dŵr glân i dref a drawyd gan y colera. Dilynodd Lliw Uchaf yn 1886–1894, am £116,000, dan y peiriannydd Ralph Henry Wyrill. Mae ei thŵr falfiau cromennog o dywodfaen yn rhestredig Gradd II. Heddiw mae Dŵr Cymru yn trin y dŵr yn Felindre a’i bwmpio ar draws de Cymru.",
+      about=dict(events=[("Lower Lliw Reservoir filled", "1867", "Felindre, Swansea"), ("Upper Lliw Reservoir finished", "1894", "Cwmlliw, Swansea")], homeLocation=["Felindre, Swansea"])),
+  "place-llyn-fawr.html": dict(
+      en="Llyn Fawr is a natural glacial lake about 1,200 feet up under the cliffs of Craig y Llyn, the highest point in Glamorgan. From May 1909 it was raised 25 feet behind an embankment to hold 200 million gallons for the Rhondda, its water carried through a tunnel a mile and a quarter long to Tynewydd. Deepening the lake in 1911–1913 uncovered a hoard of 21 bronze and iron objects of about 750–600 BC, among the first iron made in Britain, now in Amgueddfa Cymru.",
+      cy="Llyn rhewlifol naturiol yw Llyn Fawr, tua 1,200 troedfedd i fyny dan glogwyni Craig y Llyn, man uchaf Morgannwg. O fis Mai 1909 fe’i codwyd 25 troedfedd y tu ôl i arglawdd i ddal 200 miliwn o alwyni i’r Rhondda, a’i ddŵr yn cael ei gario drwy dwnnel milltir a chwarter o hyd i Dynewydd. Wrth ddyfnhau’r llyn yn 1911–1913 daeth celc o 21 o wrthrychau efydd a haearn o tua 750–600 CC i’r golwg, ymhlith yr haearn cyntaf a wnaed ym Mhrydain, sydd heddiw yn Amgueddfa Cymru.",
+      about=dict(events=[("Llyn Fawr made a reservoir for the Rhondda", "1909", "Rhigos"), ("Llyn Fawr hoard found in the peat", "1911", "Rhigos")], homeLocation=["Rhigos"])),
+}
