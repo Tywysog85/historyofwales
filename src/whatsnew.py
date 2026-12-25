@@ -11,6 +11,14 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-25", "New Long Read: The Organ Donation Act 2013", "Erthygl Newydd: Deddf Rhoi Organau 2013",
+     "How Wales became the first country of the UK to bring in deemed consent for organ donation: the Human Transplantation (Wales) Act 2013, from the first consultation to 1 December 2015, and how England and Scotland followed.",
+     "Sut y daeth Cymru’r wlad gyntaf yn y DU i gyflwyno cydsyniad tybiedig i roi organau: Deddf Trawsblannu Dynol (Cymru) 2013, o’r ymgynghoriad cyntaf hyd 1 Rhagfyr 2015, a sut y dilynodd Lloegr a’r Alban.",
+     "story-organ-donation-act-2013.html"),
+    ("2026-12-25", "New Long Read: The Government of Wales Act 2006", "Erthygl Newydd: Deddf Llywodraeth Cymru 2006",
+     "The Act that split the Welsh Government from the Assembly, gave Wales its Measures, and set out the road to full law-making powers won in the referendum of 3 March 2011.",
+     "Y Ddeddf a wahanodd Lywodraeth Cymru oddi wrth y Cynulliad, a roddodd ei Fesurau i Gymru, ac a osododd y ffordd i’r pwerau deddfu llawn a enillwyd yn refferendwm 3 Mawrth 2011.",
+     "story-government-of-wales-act-2006.html"),
     ("2026-12-25", "Three More Castles: St Illtyd’s Motte, Tinboeth and Upton", "Tri Chastell Arall: Mwnt Sant Illtud, Tinboeth ac Upton",
      "Five-minute reads in English and Cymraeg: St Illtyd’s Motte, the castle mound right beside the old church of St Illtyd at Llanhilleth, high above the Ebbw; Castell Tinboeth above the Ithon in Maelienydd, a stone castle set inside an Iron Age hillfort; and Upton Castle above a creek of Milford Haven, the house of the Malefants, whose heiress married into the line of Gruffudd ap Nicolas.",
      "Darlleniadau pum munud yn Saesneg a Chymraeg: Mwnt Sant Illtud, tomen y castell wrth ymyl hen eglwys Sant Illtud yn Llanhiledd, yn uchel uwchben Ebwy; Castell Tinboeth uwchben Ieithon ym Maelienydd, castell carreg o fewn bryngaer o Oes yr Haearn; a Chastell Upton uwchben cilfach o Aberdaugleddau, cartref y Malefantiaid, y priododd eu haeres i linach Gruffudd ap Nicolas.",
