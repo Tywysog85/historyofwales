@@ -1,0 +1,31 @@
+"""Questions People Ask for the monuments page, batch 49, part 119 (26 Dec 2026): the churchyard crosses of Llanwern,
+Goldcliff, Marshfield, Machen, Henllys and Llantarnam, from the page's own text (place_long_monuments_119.py)."""
+
+FAQ = {
+    "place-churchyard-crosses-of-llanwern-marshfield-machen-and-llantarnam.html": [
+        ("Which crosses does this page tell?",
+         "Six scheduled medieval churchyard crosses round Newport: St Mary’s, Llanwern (MM324); St Mary Magdalene’s, Goldcliff (MM313); St Mary’s, Marshfield (MM311); St Michael’s, Machen (MM305); St Peter’s, Henllys (MM309); and the churchyard cross at Llantarnam (MM136). Elizabeth Harcourt Mitchell gave each of them its own entry in The Crosses of Monmouthshire in 1893.",
+         "Pa groesau y mae’r dudalen hon yn eu hadrodd?",
+         "Chwe chroes mynwent ganoloesol gofrestredig o gwmpas Casnewydd: y Santes Fair, Llanwern (MM324); y Santes Fair Fadlen, Allteuryn (MM313); y Santes Fair, Maerun (MM311); Sant Mihangel, Machen (MM305); Sant Pedr, Henllys (MM309); a chroes y fynwent yn Llantarnam (MM136). Rhoddodd Elizabeth Harcourt Mitchell ei chofnod ei hun i bob un ohonynt yn The Crosses of Monmouthshire yn 1893."),
+        ("What is unusual about the Goldcliff cross?",
+         "Cadw calls it ‘a very unusual example of a medieval cross’: it stands on a round mound of earth some 3.5 m across and 0.60 m high, held in by a rough rubble wall, with a socket-stone and an octagonal shaft 0.94 m high on top. Mitchell wrote in 1893 that its steps, ‘probably four in number’, had been overlaid with rubbish and turf, forming a mound about 4 feet high.",
+         "Beth sy’n anarferol am groes Allteuryn?",
+         "Mae Cadw yn ei galw’n enghraifft anarferol iawn o groes ganoloesol: saif ar dwmpath crwn o bridd tua 3.5 m ar draws a 0.60 m o uchder, wedi’i ddal gan fur rwbel garw, â charreg soced a choes wythochrog 0.94 m o uchder ar ei ben. Ysgrifennodd Mitchell yn 1893 fod ei grisiau, pedwar ohonynt yn ôl pob tebyg, wedi’u gorchuddio â rwbel a thywarch, gan ffurfio twmpath tua 4 troedfedd o uchder."),
+        ("What is carved on the Marshfield cross?",
+         "Cadw records an octagonal socket-stone, probably of the fifteenth century, with carved quatrefoil decoration on each face, carrying 0.37 m of the original shaft and a modern cross erected as a war memorial in 1991. Mitchell saw a quatrefoil in one of the panels and wrote that ‘all the work is indistinct and weather-worn’.",
+         "Beth sydd wedi’i gerfio ar groes Maerun?",
+         "Mae Cadw yn cofnodi carreg soced wythochrog, o’r bymthegfed ganrif yn ôl pob tebyg, ag addurn pedeirdalen wedi’i gerfio ar bob wyneb, yn cynnal 0.37 m o’r goes wreiddiol a chroes fodern a godwyd yn gofeb ryfel yn 1991. Gwelodd Mitchell bedeirdalen ar un o’r paneli ac ysgrifennodd fod yr holl waith yn aneglur ac wedi hindreulio."),
+        ("What did Mitchell say about the Machen cross?",
+         "She described part of a shaft fixed in a base ‘which has probably been tampered with, as it is sloped in an unusual manner’, standing on two steps on the south side of the church. Cadw records an octagonal shaft 0.88 m high in a square, chamfered socket-stone on two rubble-built steps 2.0 m square, recorded in its present position in 1893.",
+         "Beth a ddywedodd Mitchell am groes Machen?",
+         "Disgrifiodd ran o goes wedi’i gosod mewn bôn yr ymyrrwyd ag ef yn ôl pob tebyg, gan ei fod yn goleddu mewn modd anarferol, yn sefyll ar ddau ris ar ochr ddeheuol yr eglwys. Mae Cadw yn cofnodi coes wythochrog 0.88 m o uchder mewn carreg soced sgwâr, siamffrog, ar ddau ris o rwbel 2.0 m sgwâr, a gofnodwyd yn ei safle presennol yn 1893."),
+        ("How has the Llantarnam cross changed since 1893?",
+         "Mitchell saw a great deal of the shaft on four steps, ‘surmounted by a ball, substituted, it is needless to say, in modern times, for the cross’. Cadw today records the original socket-stone and the lower 1.8 m of the octagonal shaft, with modern steps beneath and a modern cross above.",
+         "Sut mae croes Llantarnam wedi newid ers 1893?",
+         "Gwelodd Mitchell lawer o’r goes ar bedwar gris, ac arni belen a roddwyd, afraid dweud, yn y cyfnod modern yn lle’r groes. Heddiw mae Cadw yn cofnodi’r garreg soced wreiddiol a’r 1.8 m isaf o’r goes wythochrog, â grisiau modern oddi tani a chroes fodern uwchben."),
+        ("Where did the name Llantarnam come from?",
+         "William Coxe wrote in 1801 that the river of the vale, usually called the Avon Lwyd, had the original name Torfaen, ‘or the breaker of stones’, and that the church, seated not far from its banks, ‘is called from its position, Lan Torfaen, which is corrupted into Lantarnam.’",
+         "O ble y daeth yr enw Llantarnam?",
+         "Ysgrifennodd William Coxe yn 1801 mai Torfaen, sef torrwr cerrig, oedd enw gwreiddiol afon y dyffryn, a elwid fel arfer yn Afon Lwyd, ac mai Lan Torfaen yw enw’r eglwys, a saif heb fod ymhell o’i glannau, o’i safle, ac i hwnnw gael ei lygru, meddai, yn Lantarnam."),
+    ],
+}

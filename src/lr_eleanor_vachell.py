@@ -4,7 +4,7 @@ Read for this page (no Wikipedia): H. A. Hyde and J. E. Lousley, Watsonia 1 (195
 G. C. Druce, B.E.C. Reports 1924, 1926 and 1927; Cardiff Naturalists' Society, 150th anniversary page; Robert Krulwich, National Geographic, 2016 (quotes the diary);
 Cathays Cemetery page on C. T. Vachell; Dictionary of Women Worldwide.
 Date: every source read gives only the year 1879; 8 January was seen only on Wikipedia and is NOT on the page. Presidency of the Society: 1936-37 (the Society's own page;
-the Dictionary of Women Worldwide gives 1932-33, which was the Section). museum.wales would not open, so the museum's own ghost orchid article is not cited.
+the Dictionary of Women Worldwide gives 1932-33, which was the Section). The museum's own ghost orchid article (museum.wales, quoting the diary) was read through search extracts only, 26 Dec 2026, as the site refuses the cloud.
 The Druce of the ghost orchid telephone call is Francis Druce (the museum’s own article, quoting the diary for 28 May 1926, and National Geographic); Dr G. C. Druce is
 another man, who saw the two specimens on 27 May. The diary book is dated 2005 by the Society and 2006 by Watsonia and the museum, so the page gives no year.
 """
@@ -16,6 +16,7 @@ _WAT = "https://bsbi.org/assets/documents/journals/Watsonia/Vol1/Wats1p324.pdf"
 _REV = "https://bsbi.org/assets/documents/journals/Watsonia/Vol26/Wats26p409.pdf"
 _CNS = "https://cardiffnaturalists.org.uk/htmfiles/150th-03.htm"
 _NG = "https://www.nationalgeographic.com/science/article/search-for-rare-british-ghost-orchid"
+_MUS = "https://museum.wales/blog/1024/The-Ghost-Orchid-one-of-Britains-rarest-plants-/"
 _B24 = "https://archive.bsbi.org.uk/BEC_1924_Vol_7_pt_3.pdf"
 _B26 = "https://archive.bsbi.org.uk/BEC_1926_Vol_8_pt_1.pdf"
 _B27 = "https://archive.bsbi.org.uk/BEC_1927_Vol_8_pt_3.pdf"
@@ -51,6 +52,10 @@ CITES = dict([
     _src("ng", "National Geographic, 2016", "National Geographic, 2016", "The Rarest Plant in Britain Makes a Ghostly Appearance",
          "Robert Krulwich, National Geographic, 2016", "Robert Krulwich, National Geographic, 2016",
          "The hunt of May 1926, with lines from the diary in the museum at Cardiff.", "Helfa Mai 1926, gyda llinellau o’r dyddiadur yn yr amgueddfa yng Nghaerdydd.", _NG),
+    _src("mus", "Amgueddfa Cymru, The Ghost Orchid", "Amgueddfa Cymru, The Ghost Orchid", "The Ghost Orchid: one of Britain’s rarest plants",
+         "Amgueddfa Cymru – Museum Wales", "Amgueddfa Cymru",
+         "Quotes her diary: on 28 May 1926 Mr Wilmott of the British Museum telephoned Francis Druce; the orchid had been found in Oxfordshire by a young girl and shown to Dr George Claridge Druce and Mrs Wedgwood; a taxi was summoned to take her and Francis Druce to the museum for the particulars. The entry for 2 June tells of the tiny rootlets.",
+         "Yn dyfynnu ei dyddiadur: ar 28 Mai 1926 ffoniodd Mr Wilmott o’r Amgueddfa Brydeinig Francis Druce; roedd merch ifanc wedi dod o hyd i’r tegeirian yn Swydd Rydychen a’i ddangos i’r Dr George Claridge Druce a Mrs Wedgwood; galwyd tacsi i fynd â hi a Francis Druce i’r amgueddfa i gael y manylion. Mae cofnod 2 Mehefin yn sôn am y gwreiddiau mân.", _MUS),
     _src("nw", "Eleanor Vachell, north Wales, 1924", "Eleanor Vachell, gogledd Cymru, 1924", "The Visit to North Wales of Some of the Members of the Botanical Society and Exchange Club in 1924",
          "E. Vachell, Report of the Botanical Society and Exchange Club for 1924, 606–609", "E. Vachell, Report of the Botanical Society and Exchange Club for 1924, 606–609",
          "Six days at Llanberis, in her own words.", "Chwe diwrnod yn Llanberis, yn ei geiriau ei hun.", _B24),
@@ -73,9 +78,9 @@ TITLE = "Eleanor Vachell: The Cardiff Woman Who Hunted Every Wild Flower"
 TITLE_CY = "Eleanor Vachell: Y Wraig o Gaerdydd a Heliai Bob Blodyn Gwyllt"
 
 P_EN = _own([
-    "One morning in May 1926 the telephone rang in the house of Francis Druce. It was the British Museum. Had he heard any news of the ghost orchid? He had better than news. He had one, fresh from the wood, standing in a vase.[[ng]]",
-    "The ghost orchid is about as tall as a thumb. It has no leaves, and no green in it anywhere. It comes up in deep shade among the dead leaves, and then it may not be seen again for twenty years.[[ng]] The museum wanted a specimen. Druce sent word to a friend from Cardiff.",
-    "‘Excitement knew no bounds,’ Eleanor Vachell wrote in her diary. A taxi was hurriedly summoned, and they were off to the wood.[[ng]]",
+    "On 28 May 1926 the telephone rang for Francis Druce. It was Mr Wilmott of the British Museum, and he had news. The ghost orchid had been found in Oxfordshire by a young girl, and it had been shown to Dr George Claridge Druce and Mrs Wedgwood.[[mus]]",
+    "The ghost orchid is about as tall as a thumb. It has no leaves, and no green in it anywhere. It comes up in deep shade among the dead leaves, and then it may not be seen again for twenty years.[[ng]] The museum wanted a specimen. With Francis Druce was a friend from Cardiff.",
+    "‘Excitement knew no bounds,’ Eleanor Vachell wrote in her diary. A taxi was hurriedly summoned to take her and Francis Druce to the British Museum for the particulars, and then they were off to the wood.[[mus,ng]]",
     "|| Who | Eleanor Vachell, botanist",
     "|| Born | Cardiff, 1879",
     "|| Died | 6 December 1948",
@@ -84,8 +89,8 @@ P_EN = _own([
     "|| First | Woman member of the Cardiff Naturalists’ Biological and Geological Section, 1903; woman President of the Society, 1936–37",
     "|| Left to Wales | A herbarium of 6,705 pressed plants, now in the National Museum",
     "## The Girl with the Vase",
-    "They spread out through the trees and found nothing. So they asked about in the neighbourhood, and were sent to the girl who had made the discovery. She was at home. She had a second stem, and it was in a vase too.[[ng]]",
-    "Would she give it to the nation? She would not. ‘In vain did Mr. Druce plead with her to part with it,’ says the diary, ‘but she was adamant!’[[ng]] She did take them to the very spot, and the grown-up people went down on their knees and searched. A few days afterwards Eleanor Vachell came back and dug down to the little roots to see if any more buds were on the way. There were none. The orchid had finished for the year.[[ng]]",
+    "They spread out through the trees and found nothing. So they asked about in the neighbourhood, and were sent to the girl who had made the discovery. She was at home. She had a second stem, and it was in a vase.[[ng]]",
+    "Would she give it to the nation? She would not. ‘In vain did Mr. Druce plead with her to part with it,’ says the diary, ‘but she was adamant!’[[ng]] She did take them to the very spot, and the grown-up people went down on their knees and searched. On 2 June Eleanor Vachell went back and dug down to the tiny rootlets to see if any more buds were on the way. There were none. The orchid had finished for the year.[[mus,ng]]",
     "!! ev-orchid",
     "Two specimens were seen in an Oxfordshire wood that May, both of them very small.[[d26]] It was a great deal of trouble to take over something the size of a thumb. But she had been taking that sort of trouble since she was ten.",
     "## A Lesson at Killarney",
@@ -136,9 +141,9 @@ P_EN = _own([
 ])
 
 P_CY = _own([
-    "Un bore ym mis Mai 1926 canodd y ffôn yn nhŷ Francis Druce. Yr Amgueddfa Brydeinig oedd yno. A oedd wedi clywed rhyw newydd am degeirian yr ysbryd, y ‘ghost orchid’? Roedd ganddo well na newydd. Roedd ganddo un, yn ffres o’r goedwig, yn sefyll mewn fâs.[[ng]]",
-    "Tua’r un uchder â bawd yw tegeirian yr ysbryd. Nid oes iddo ddail, na dim gwyrdd yn unman. Daw i fyny yn y cysgod dwfn ymhlith y dail crin, ac yna gall ugain mlynedd fynd heibio cyn ei weld eto.[[ng]] Roedd ar yr amgueddfa eisiau sbesimen. Anfonodd Druce air at gyfaill o Gaerdydd.",
-    "Nid oedd pall ar y cyffro, ysgrifennodd Eleanor Vachell yn ei dyddiadur. Galwyd tacsi ar frys, ac i ffwrdd â hwy i’r goedwig.[[ng]]",
+    "Ar 28 Mai 1926 canodd y ffôn i Francis Druce. Mr Wilmott o’r Amgueddfa Brydeinig oedd yno, ac roedd ganddo newyddion. Roedd merch ifanc wedi dod o hyd i degeirian yr ysbryd, y ‘ghost orchid’, yn Swydd Rydychen, ac roedd wedi’i ddangos i’r Dr George Claridge Druce a Mrs Wedgwood.[[mus]]",
+    "Tua’r un uchder â bawd yw tegeirian yr ysbryd. Nid oes iddo ddail, na dim gwyrdd yn unman. Daw i fyny yn y cysgod dwfn ymhlith y dail crin, ac yna gall ugain mlynedd fynd heibio cyn ei weld eto.[[ng]] Roedd ar yr amgueddfa eisiau sbesimen. Gyda Francis Druce roedd cyfaill o Gaerdydd.",
+    "Nid oedd pall ar y cyffro, ysgrifennodd Eleanor Vachell yn ei dyddiadur. Galwyd tacsi ar frys i fynd â hi a Francis Druce i’r Amgueddfa Brydeinig i gael y manylion, ac yna i ffwrdd â hwy i’r goedwig.[[mus,ng]]",
     "|| Pwy | Eleanor Vachell, botanegydd",
     "|| Ganed | Caerdydd, 1879",
     "|| Bu farw | 6 Rhagfyr 1948",
@@ -147,8 +152,8 @@ P_CY = _own([
     "|| Y gyntaf | Y fenyw gyntaf yn Adran Fiolegol a Daearegol Naturiaethwyr Caerdydd, 1903; y fenyw gyntaf yn Llywydd y Gymdeithas, 1936–37",
     "|| Gadawodd i Gymru | Llysieufa o 6,705 o blanhigion wedi’u gwasgu, yn yr Amgueddfa Genedlaethol erbyn hyn",
     "## Y Ferch â’r Fâs",
-    "Aethant ar wasgar drwy’r coed heb gael dim. Felly holasant yn y gymdogaeth, a’u hanfon at y ferch a wnaethai’r darganfyddiad. Roedd hi gartref. Roedd ganddi ail goesyn, ac roedd hwnnw mewn fâs hefyd.[[ng]]",
-    "A roddai hi ef i’r genedl? Na wnâi. Yn ofer y plediodd Mr Druce arni i’w ildio, medd y dyddiadur; ni syflai hi ddim.[[ng]] Ond aeth â hwy i’r union fan, ac aeth y bobl mewn oed ar eu gliniau i chwilio. Ychydig ddyddiau wedyn daeth Eleanor Vachell yn ôl a chloddio at y gwreiddiau mân i weld a oedd rhagor o flagur ar y ffordd. Nid oedd yr un. Roedd y tegeirian wedi gorffen am y flwyddyn.[[ng]]",
+    "Aethant ar wasgar drwy’r coed heb gael dim. Felly holasant yn y gymdogaeth, a’u hanfon at y ferch a wnaethai’r darganfyddiad. Roedd hi gartref. Roedd ganddi ail goesyn, ac roedd hwnnw mewn fâs.[[ng]]",
+    "A roddai hi ef i’r genedl? Na wnâi. Yn ofer y plediodd Mr Druce arni i’w ildio, medd y dyddiadur; ni syflai hi ddim.[[ng]] Ond aeth â hwy i’r union fan, ac aeth y bobl mewn oed ar eu gliniau i chwilio. Ar 2 Mehefin aeth Eleanor Vachell yn ôl a chloddio at y gwreiddiau mân i weld a oedd rhagor o flagur ar y ffordd. Nid oedd yr un. Roedd y tegeirian wedi gorffen am y flwyddyn.[[mus,ng]]",
     "!! ev-orchid",
     "Gwelwyd dau sbesimen mewn coedwig yn Swydd Rydychen y mis Mai hwnnw, a’r ddau’n fach iawn.[[d26]] Roedd yn drafferth fawr i’w chymryd dros rywbeth o faint bawd. Ond roedd hi wedi bod yn cymryd y math hwnnw o drafferth er pan oedd yn ddeg oed.",
     "## Gwers yn Killarney",

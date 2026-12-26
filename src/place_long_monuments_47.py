@@ -286,6 +286,8 @@ LONG["long-barrows-of-gwernyfed-and-llanigon"] = _page([
      "-> place-parclebreos.html | Parc le Breos Cwm"),
     ("-> place-capel-garmon-chambered-tomb.html | Capel Garmon Chambered Tomb",
      "-> place-capel-garmon-chambered-tomb.html | Siambr Gladdu Capel Garmon"),
+    ("-> place-st-meiligs-cross-and-the-crosses-of-llowes-cwmdu-and-partrishow.html | St Meilig’s Cross and the Crosses of Cwmdu and Partrishow",
+     "-> place-st-meiligs-cross-and-the-crosses-of-llowes-cwmdu-and-partrishow.html | Croes Meilig a Chroesau Llowes, Cwm-du a Phatrisio"),
 ])
 
 PLACES = [

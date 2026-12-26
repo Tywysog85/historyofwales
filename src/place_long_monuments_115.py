@@ -338,6 +338,10 @@ LONG["crosses-of-mitchel-troy-penallt-kilgwrrwg-and-st-arvans"] = _page([
      "-> place-churchyard-crosses-of-llanarth-bettws-newydd-and-raglan.html | Croesau Mynwent Llanarth, Betws Newydd a Rhaglan"),
     ("-> place-churchyard-crosses-of-llanover-llanwenarth-and-cwmyoy.html | Churchyard Crosses of Llanover, Llanwenarth and Cwmyoy",
      "-> place-churchyard-crosses-of-llanover-llanwenarth-and-cwmyoy.html | Croesau Mynwent Llanofer, Llanwenarth a Chwm-iou"),
+    ("-> place-churchyard-crosses-of-dingestow-llangovan-and-trellech.html | Churchyard Crosses of Dingestow, Llangovan and Trellech",
+     "-> place-churchyard-crosses-of-dingestow-llangovan-and-trellech.html | Croesau Mynwent Llanddingad, Llangofen a Thryleg"),
+    ("-> place-churchyard-crosses-of-magor-undy-portskewett-and-penterry.html | Churchyard Crosses of Magor, Undy, Portskewett and Penterry",
+     "-> place-churchyard-crosses-of-magor-undy-portskewett-and-penterry.html | Croesau Mynwent Magwyr, Gwndy, Porthsgiwed a Phenterri"),
 ])
 
 PLACES = [

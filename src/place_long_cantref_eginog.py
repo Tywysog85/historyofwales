@@ -183,7 +183,7 @@ CITES["cf-egin-cadw-loughor"] = src(
 CITES["cf-egin-cadw-weobley"] = src(
     "Cadw, More about Weobley Castle", "Cadw, Rhagor am Gastell Weble", "More about Weobley Castle",
     "Cadw (Welsh Government), visitor pages ‘Weobley Castle’ and ‘More about Weobley Castle’", "Cadw (Llywodraeth Cymru), tudalennau ymwelwyr ‘Castell Weble’ a ‘Rhagor am Gastell Weble’",
-    "Weobley stands on the coast of the Gower peninsula, overlooking marshes and mudflats with the Llwchwr estuary beyond; the fortified manor house was raised in stages some 700 years ago by the de la Bere family, stewards to the lords of Gower. Weobley passed to Sir Rhys [ap Thomas] at the end of the fifteenth century; though his main seat was at Carew, he upgraded his manor house beside the mudflats, adding in particular the two-storey porch block to give a more stately entrance to the hall and private rooms.",
+    "Weobley stands on the coast of the Gower peninsula, overlooking marshes and mudflats with the Loughor estuary beyond; the fortified manor house was raised in stages some 700 years ago by the de la Bere family, stewards to the lords of Gower. Weobley passed to Sir Rhys [ap Thomas] at the end of the fifteenth century; though his main seat was at Carew, he upgraded his manor house beside the mudflats, adding in particular the two-storey porch block to give a more stately entrance to the hall and private rooms.",
     "Saif Weble ar arfordir penrhyn Gŵyr, uwchlaw corsydd a gwastadeddau llaid ac aber Llwchwr y tu hwnt; codwyd y maenordy caerog fesul cam tua 700 mlynedd yn ôl gan deulu de la Bere, stiwardiaid arglwyddi Gŵyr. Aeth Weble i Syr Rhys [ap Thomas] ar ddiwedd y bymthegfed ganrif; er mai yng Nghaeriw yr oedd ei brif gartref, gwellodd ei faenordy ger y gwastadeddau llaid, gan ychwanegu’n arbennig y cyntedd deulawr i roi mynedfa urddasol i’r neuadd.",
     url="https://cadw.gov.wales/more-about-weobley-castle")
 
@@ -329,7 +329,7 @@ LONG["cantref-eginog"] = dict(
         "In the rising of Owain Glyndŵr, Swansea was burnt by his men.[[cite:cf-egin-lewis-swansea]] Kidwelly’s great gatehouse held: in Cadw’s words, ‘Even the forces of Owain Glyndŵr couldn’t break through.’[[cite:cf-egin-cadw-kidwelly]]",
         "-> person-owain-glyndwr.html | Owain Glyndŵr",
         "-> battle-kidwelly.html | Kidwelly Castle, 1403",
-        "After Bosworth, Henry VII granted the castle and lordship of Kidwelly to Sir Rhys ap Thomas, whose help had won him the throne.[[cite:cf-egin-lewis-kidwelly]] In Gower Sir Rhys also held Weobley, the fortified manor house above the marshes of the Llwchwr estuary that the de la Bere family, stewards to the lords of Gower, had raised in stages. Cadw records that he improved it, adding a two-storey porch to give a grander entrance to the hall.[[cite:cf-egin-cadw-weobley]]",
+        "After Bosworth, Henry VII granted the castle and lordship of Kidwelly to Sir Rhys ap Thomas, whose help had won him the throne.[[cite:cf-egin-lewis-kidwelly]] In Gower Sir Rhys also held Weobley, the fortified manor house above the marshes of the Loughor estuary that the de la Bere family, stewards to the lords of Gower, had raised in stages. Cadw records that he improved it, adding a two-storey porch to give a grander entrance to the hall.[[cite:cf-egin-cadw-weobley]]",
         "-> person-rhys-ap-thomas.html | Sir Rhys ap Thomas",
         "-> place-weobley-castle.html | Weobley Castle",
         "## Two Counties",

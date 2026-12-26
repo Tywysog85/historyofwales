@@ -315,6 +315,8 @@ LONG["churchyard-crosses-of-bedwas-bedwellty-and-st-mellons"] = _page([
      "-> place-churchyard-crosses-of-llanarth-bettws-newydd-and-raglan.html | Croesau Mynwent Llanarth, Betws Newydd a Rhaglan"),
     ("-> place-churchyard-crosses-of-llanover-llanwenarth-and-cwmyoy.html | Churchyard Crosses of Llanover, Llanwenarth and Cwmyoy",
      "-> place-churchyard-crosses-of-llanover-llanwenarth-and-cwmyoy.html | Croesau Mynwent Llanofer, Llanwenarth a Chwm-iou"),
+    ("-> place-churchyard-crosses-of-llanwern-marshfield-machen-and-llantarnam.html | Crosses of Llanwern, Marshfield, Machen and Llantarnam",
+     "-> place-churchyard-crosses-of-llanwern-marshfield-machen-and-llantarnam.html | Croesau Mynwent Llanwern, Maerun, Machen a Llantarnam"),
 ])
 
 PLACES = [

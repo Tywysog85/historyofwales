@@ -127,3 +127,5 @@ en/places/churchyard-crosses-of-llanarth-bettws-newydd-and-raglan.html /en/peopl
 cy/erthyglau/dwnrhefn.html /cy/pobl/caratacus
 cy/erthyglau/y-farteg-a-gwaith-haearn-british.html /cy/pobl/william-jones-chartist x2
 en/long-reads/varteg-british-ironworks.html /en/people/william-jones-chartist x2
+en/places/churchyard-crosses-of-llanwern-marshfield-machen-and-llantarnam.html /en/places/newport-castle-gwent
+cy/lleoedd/churchyard-crosses-of-llanwern-marshfield-machen-and-llantarnam.html /cy/lleoedd/newport-castle-gwent
