@@ -1094,6 +1094,7 @@ cy/erthyglau/merthyr-rising	p45873bb5 p5190e4c6 p5d482368 p6b366228 p87fc8292 p8
 cy/erthyglau/miles-o-gaerloyw	p04a4eea7 p1403dd1c pf2e0ed07 s0478ce25 s11f26f5e s1b33e792 s1e8eee92 s233ad086 s32fc7f98 s4fbb1274 sa1f1a091 sca9b104a sec3df8aa sf08fac78 sf8cfd2dc
 cy/erthyglau/mwynglawdd	s1eac8efc s23c5fe70 s3b4cecd0 s3c246601 s40292f6f s4b109a7f s502ab963 s58de357d s5ffbf7b0 s601cf557 s648e3cea s75a5b59a s7ba41c6f s85fdab9d s8a16d0f8 s973e9707 s99c6b87e sb42b3df7 sb791fdd8 sca301e1e se2847477 se6470de5 se8c8950d sece73919 sf8c172a1
 cy/erthyglau/mynwent-llancatal	p0ad082b8 p18a13a43 p372c20d0 p8add9c80 s4cd4c892 s83c24317 s95ca161b sa9b56ec9
+cy/erthyglau/mynydd-helygain	s17fff19f s30d80aa4 s40cb287c s45930468 s6450298f s8b5a28f3 s8e65d32a sad4c53f3 sb284b61b sc88c18af scf8acfa3 sd3650dfe sdf622882 se5197ff3 sed35cc5d
 cy/erthyglau/nansi-richards-telynores-maldwyn	p9abbb4b4 pc072d10e pf1ff12b8 s05345aa4 s0e1506df s59114a06 s6f33979d s8ac59073 s949aafad sa708363b sa855e7dd sb783c61b sf3ad5a0b sf7ac693d sf8bfaeda
 cy/erthyglau/nant-gwrtheyrn-y-pentref	s047e2692 s33733571 s379a279b s6155175c s6f18b66c s74616e78 s92f1d424 s9a6bc54c s9ab1f043 sa07fd011 sb50849c7 sc44ef4a3 scd501fc4 scf323179 sd94b85ae se5ae6062 se69dab45 sec85defc seed37bca sf98a275e sfbe259bf
 cy/erthyglau/nest	p20a4c376 p295ef22d p6b4affe3 p8a927c0b pb035bd61 pb9bf6083 s0adfb6d5 s258bd2fd s31687166 s43cac768 s43e69bb8 s4976367b s49be4fdd s53ac2b6d s72e5df8d s7364a211 s88fb6ecd s96ec66d9 s975565ef sabbddd45 sbffec509 sc98870da scdc1b6e7 see399e43 sf8904b31 sfb05fab9 sfe45ce75
@@ -4737,6 +4738,7 @@ en/long-reads/gwenllian-morgan	p7a5e124a p9288b651 padd153f8 s30084234 s4d946d8c
 en/long-reads/gwrgant-and-morydd	p797b79aa pe82dd694 s01ff04a5 s054a21d0 s349b4e59 sa8de43a2 sb4075874 sc3469324 sd62dd9ba sef519d81
 en/long-reads/hafod-adam-dyffryn-ceiriog	p12cd6e76 p6e38ecb2 p86d9fc16 pe0d7482f s18f582b2 s2d8ba89c s812de706 s89c9063d sc6312a7d sd396a7f9 sd75dbe46 se82ff970 sf30da08f
 en/long-reads/hafod-uchtryd	s0e095790 s1333ecb1 s15a28b8c s1e6fb1bb s49977ff2 s4dc3bb73 s5bc4eea8 s738ffba3 s759153f2 s78085937 s78d67519 s7f187c56 s83c5244d s861a0e38 s871bbf59 s9187d3cc s96dfb3aa s98780166 s9b822d48 sa0e04618 sa39d1ba2 sb6132e8f sbd74eacd sc74a7d77 sfac612d8 sfad3d8eb sfe545e74 sfef74583 sff75a3e6
+en/long-reads/halkyn-mountain	s17fff19f s30d80aa4 s40cb287c s45930468 s6450298f s8b5a28f3 s8e65d32a sad4c53f3 sb284b61b sc88c18af scf8acfa3 sd3650dfe sdf622882 se5197ff3 sed35cc5d
 en/long-reads/hall-houses	p259341f5 p40f4e149 p50c79395 pa8a7248c pc3652fa9 pf7add063 s041ea4cc s145d3fd8 s1c43f0e1 s23c824de s297b8a2b s2fbdf508 s3aea4ba6 s5b79c9f6 sa6eb6eb5 sb9d13fea sc4ef048a sce173b7e sf0c29013 sf79ad34c sfb0f81a8
 en/long-reads/hen-dre-r-gelli	p03f094b1 p1faf9ff9 p946a7bce s21532208 s55baf726 s61a69807 s8c437a6c s9c32fd19 sd42d76fa sdc786c03 sdce24b70 se5157a18 sfeb010d1
 en/long-reads/hen-ogledd	p09d0b4e1 p200084ca p48515ee3 p7bd9f617 p95087ee0 pbed3d70c pd5d39d1b pfe7754c5 s008c1225 s0df661bc s1040c155 s211bdaff s23235dce s30b7b840 s5ad4c5ee s669f213c s7b0797a7 s85f15e2c sa719c170 sd7928922 se19427c3 sf0d60372 sf3425b76
