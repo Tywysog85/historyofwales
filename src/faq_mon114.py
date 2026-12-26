@@ -1,0 +1,31 @@
+"""Questions People Ask for the monuments page, batch 47, part 114 (26 Dec 2026): the churchyard crosses of Llanover,
+Llanwenarth and Cwmyoy, from the page's own text (place_long_monuments_114.py)."""
+
+FAQ = {
+    "place-churchyard-crosses-of-llanover-llanwenarth-and-cwmyoy.html": [
+        ("Which seven crosses does this page cover?",
+         "St Bartholomew’s Churchyard Cross, Llanover (MM307); St Bridget’s Churchyard Cross, Llansantffraed (MM312); Llangattock nigh Usk Churchyard Cross (MM123); Llanvihangel nigh Usk Churchyard Cross (MM124); Llanthewy Rhytherch Churchyard Cross-Base (MM117); Llanwenarth Churchyard Cross-Base (MM118); and Cwmyoy Churchyard Cross (MM142). The first five are in the community of Llanover, Llanwenarth is 1.5 miles west of Abergavenny, and Cwmyoy is 5.5 miles north of Abergavenny in the Vale of Ewyas.",
+         "Pa saith croes y mae’r dudalen hon yn eu hadrodd?",
+         "Croes Mynwent Sant Bartholomew, Llanofer (MM307); Croes Mynwent Santes Ffraid, Llansanffraid (MM312); Croes Mynwent Llangatwg Dyffryn Wysg (MM123); Croes Mynwent Llanfihangel Dyffryn Wysg (MM124); Sylfaen Croes Mynwent Llanddewi Rhydderch (MM117); Sylfaen Croes Mynwent Llanwenarth (MM118); a Chroes Mynwent Cwm-iou (MM142). Mae’r pump cyntaf yng nghymuned Llanofer, mae Llanwenarth filltir a hanner i’r gorllewin o’r Fenni, ac mae Cwm-iou 5.5 milltir i’r gogledd o’r Fenni yng Nghwm Ewias."),
+        ("How old are the crosses?",
+         "Cadw describes the octagonal shafts at Llanover and Llansantffraed as medieval, and dates the other five probably to the early medieval or medieval period. The Llanover and Llansantffraed crosses were recorded in their present positions in 1893. Later work was added to several: a Victorian shaft at Llansantffraed, a crucifix of 1923 at Llanthewy Rhytherch, steps rebuilt in 1998 at Llanvihangel, and the War Memorial inscriptions at Llanwenarth.",
+         "Pa mor hen yw’r croesau?",
+         "Mae Cadw yn disgrifio coesau wythochrog Llanofer a Llansanffraid yn rhai canoloesol, ac yn dyddio’r pump arall i’r cyfnod canoloesol cynnar neu’r canol oesoedd yn ôl pob tebyg. Cofnodwyd croesau Llanofer a Llansanffraid yn eu safleoedd presennol yn 1893. Ychwanegwyd gwaith diweddarach at sawl un: coes Fictoraidd yn Llansanffraid, croeshoeliad o 1923 yn Llanddewi Rhydderch, grisiau a ailgodwyd yn 1998 yn Llanfihangel, ac arysgrifau’r Gofeb Ryfel yn Llanwenarth."),
+        ("Which saints do the churches remember?",
+         "Llanover was first the church of Saint Gofor, a hermit of Gwent, and is now St Bartholomew’s; Llangattock nigh Usk is a church of Cadog, Llanvihangel of Michael, Llansantffraed of Ffraid (Brigid), Llanthewy Rhytherch of Dewi, and Cwmyoy is the church of St Martin. The Lives of the British Saints list Llangattock among Cadog’s churches, Llansantffraed among Ffraid’s and Llanddewi Rhydderch among Dewi’s.",
+         "Pa saint y mae’r eglwysi’n eu cofio?",
+         "Eglwys Sant Gofor, meudwy o Went, oedd Llanofer gyntaf, a Sant Bartholomew yw hi bellach; eglwys Cadog yw Llangatwg Dyffryn Wysg, eglwys Mihangel yw Llanfihangel, eglwys Ffraid yw Llansanffraid, eglwys Dewi yw Llanddewi Rhydderch, ac eglwys Sant Martin yw Cwm-iou. Mae The Lives of the British Saints yn rhestru Llangatwg ymhlith eglwysi Cadog, Llansanffraid ymhlith eglwysi Ffraid a Llanddewi Rhydderch ymhlith eglwysi Dewi."),
+        ("What is the link between the Llanover cross and Lady Llanover?",
+         "The cross stands in the churchyard of St Bartholomew’s, the parish church of Llanover. Lady Llanover, Gwenynen Gwent, born at Tŷ Uchaf in 1802, insisted on services in Cymraeg in that church and had Cymraeg taught in the two Llanover schools. Her husband, Benjamin Hall, Lord Llanover, was laid in the family tomb at St Bartholomew’s in 1867, and she was buried in the family vault there in January 1896.",
+         "Beth yw’r cysylltiad rhwng croes Llanofer a’r Arglwyddes Llanofer?",
+         "Saif y groes ym mynwent eglwys Sant Bartholomew, eglwys plwyf Llanofer. Mynnodd yr Arglwyddes Llanofer, Gwenynen Gwent, a aned yn Nhŷ Uchaf yn 1802, wasanaethau Cymraeg yn yr eglwys honno, a threfnodd i’r Gymraeg gael ei dysgu yn nwy ysgol Llanofer. Rhoddwyd ei gŵr, Benjamin Hall, Arglwydd Llanofer, ym meddrod y teulu yn eglwys Sant Bartholomew yn 1867, a chladdwyd hithau yng nghladdgell y teulu yno ym mis Ionawr 1896."),
+        ("What happened at a churchyard cross?",
+         "Elias Owen recorded in 1886 that people were anxious to be buried in the shadow of the churchyard cross, and that at Derwen and other parishes of the Vale of Clwyd the parish clerk stood on the upper step of the cross after morning service to proclaim the news: tithes, auctions, sports and the sheep on the hills. The Rector of Derwen told him that the same thing once took place in south Wales.",
+         "Beth a ddigwyddai wrth groes y fynwent?",
+         "Cofnododd Elias Owen yn 1886 fod pobl yn awyddus i’w claddu yng nghysgod croes y fynwent, ac yn Nerwen a phlwyfi eraill Dyffryn Clwyd y safai clochydd y plwyf ar ris uchaf y groes wedi’r gwasanaeth bore i gyhoeddi’r newyddion: y degwm, arwerthiannau, chwaraeon a’r defaid ar y bryniau. Dywedodd rheithor Derwen wrtho fod yr un peth yn digwydd gynt yn y de."),
+        ("What is known of Cwmyoy church?",
+         "Cadw records that the church of St Martin at Cwmyoy goes back to the twelfth century and that its medieval tower is twisted and leans towards the south-west because the ground beneath it is unstable. The church was under Llanthony Priory until 1538 and was in the diocese of St Davids until 1844. Its churchyard cross stands 3.5 metres high on four steps, with a socket stone a metre on every side.",
+         "Beth a wyddys am eglwys Cwm-iou?",
+         "Mae Cadw yn cofnodi bod eglwys Sant Martin yng Nghwm-iou yn mynd yn ôl i’r ddeuddegfed ganrif a bod ei thŵr canoloesol wedi troi ac yn gwyro tua’r de-orllewin oherwydd bod y tir oddi tano yn ansad. Roedd yr eglwys dan Briordy Llanddewi Nant Hodni hyd 1538 ac yn esgobaeth Tyddewi hyd 1844. Saif croes ei mynwent 3.5 metr o uchder ar bedair gris, a maen soced metr ar bob ochr."),
+    ],
+}

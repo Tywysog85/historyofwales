@@ -1,0 +1,31 @@
+"""Questions People Ask for the monuments page, batch 46, part 112 (26 Dec 2026): the inscribed stones of Llanfaelog,
+Aberffraw and Llangaffo, from the page's own text (place_long_monuments_112.py)."""
+
+FAQ = {
+    "place-inscribed-stones-of-llanfaelog-aberffraw-and-llangaffo.html": [
+        ("What does the Bodfeddan stone say?",
+         "Cadw reads its two lines, running downwards on the north side, as CVNOGVS- / HIC IACET, ‘the Stone of Cunogus(s)us / He lies here’, and dates it to the late fifth or sixth century. J. O. Westwood read it CVNOGVSI HIC IACIT, in Roman capitals. The stone is 2.0 m high, its top and upper south side broken off, and it may still stand where it was first set up.",
+         "Beth sydd ar garreg Bodfeddan?",
+         "Mae Cadw yn darllen ei dwy linell, sy’n rhedeg i lawr ar yr ochr ogleddol, yn CVNOGVS- / HIC IACET, ‘Carreg Cunogus(s)us / Yma y gorwedd’, ac yn ei dyddio i ddiwedd y bumed ganrif neu’r chweched. Darllenodd J. O. Westwood hi yn CVNOGVSI HIC IACIT, mewn priflythrennau Rhufeinig. Mae’r garreg yn 2.0 m o uchder, a’i phen a rhan uchaf ei hochr ddeheuol wedi’u torri i ffwrdd, a gall fod yn dal i sefyll lle y’i codwyd gyntaf."),
+        ("Who found the Bodfeddan stone?",
+         "In July 1880 John Rhys wrote in Archaeologia Cambrensis that it had been discovered near Ty Croes Station about two years before by Dr Evans of Llanerchymedd. J. O. Westwood thanked Rhys for the discovery and placed the stone in front of a cottage called Maenhir on the farm of Bodfeddan, about two miles from Ty Croes station.",
+         "Pwy a gafodd garreg Bodfeddan?",
+         "Yng Ngorffennaf 1880 ysgrifennodd John Rhŷs yn Archaeologia Cambrensis iddi gael ei darganfod ger gorsaf Tŷ Croes tua dwy flynedd ynghynt gan Dr Evans o Lannerch-y-medd. Diolchodd J. O. Westwood i Rhŷs am y darganfyddiad a gosod y garreg o flaen bwthyn o’r enw Maenhir ar fferm Bodfeddan, tua dwy filltir o orsaf Tŷ Croes."),
+        ("Where does the name Cunogusus come from?",
+         "Cadw notes that the name may be Irish in origin and may survive in the name of the nearby settlement of Pencarnisiog. John Rhys was sure that Cynws, a man named in the Anglesey pedigrees, is the modern form of the name, and J. E. Lloyd counted the Bodfeddan name among Irish names found on stones carved in Latin alone.",
+         "O ble y daw’r enw Cunogusus?",
+         "Mae Cadw yn nodi y gall yr enw fod yn Wyddelig o ran tarddiad ac y gall oroesi yn enw’r pentref cyfagos, Pencarnisiog. Roedd John Rhŷs yn sicr mai Cynws, gŵr a enwir yn achau Môn, yw ffurf ddiweddar yr enw, a chyfrifodd J. E. Lloyd enw Bodfeddan ymhlith enwau Gwyddeleg a geir ar feini a naddwyd mewn Lladin yn unig."),
+        ("What is the Pen-sieri stone?",
+         "It is a pillar 1.6 m long and 0.4 to 0.46 m square, cut with one word in a vertical line, MAILIS-, ‘(the stone) of Mail’, which Cadw dates to the fifth century AD. It was once a lintel in a window of the house called Pensieri Bach and is thought to have stood first in a field near Llanfaelog; when the house was pulled down it was moved about 1.2 miles south to a restored pig-sty at Trecastell.",
+         "Beth yw carreg Pen-sieri?",
+         "Piler 1.6 m o hyd a 0.4 i 0.46 m yn sgwâr ydyw, ag un gair wedi’i naddu arno mewn llinell fertigol, MAILIS-, ‘(carreg) Mail’, a ddyddir gan Cadw i’r bumed ganrif OC. Bu unwaith yn gapan ffenestr yn y tŷ a elwid Pensieri Bach, a chredir iddi sefyll gyntaf mewn cae ger Llanfaelog; pan dynnwyd y tŷ i lawr fe’i symudwyd tua 1.2 milltir i’r de i dwlc mochyn a adferwyd yn Nhrecastell."),
+        ("What carved stones are at Llangaffo?",
+         "Cadw lists six cross-cut slabs, a fragment of an inscribed slab, a cross shaft, a fragment of decorated stone, a corbel with a carved head, part of a quernstone and other carved pieces in the churchyard. With more stones in the church and four at Llangeinwen, the collection may point to a local workshop of carvers, possibly centred on Llangaffo, the early Christian site of Merthyr Caffo. Westwood described a tomb-stone 6 feet long with a cross over the north door and a cross used as a sun-dial in the churchyard.",
+         "Pa feini cerfiedig sydd yn Llangaffo?",
+         "Mae Cadw yn rhestru chwe llech â chroesau arnynt, darn o lech ag arysgrif, coes croes, darn o garreg addurnedig, corbel â phen wedi’i gerfio, rhan o faen melin llaw a darnau cerfiedig eraill yn y fynwent. Gyda rhagor o feini yn yr eglwys a phedwar yn Llangeinwen, gall y casgliad ddangos bod gweithdy cerfwyr lleol, wedi’i ganoli efallai yn Llangaffo, safle Cristnogol cynnar Merthyr Caffo. Disgrifiodd Westwood garreg fedd 6 troedfedd o hyd â chroes arni uwchben y drws gogleddol a chroes a ddefnyddid yn ddeial haul yn y fynwent."),
+        ("Who were Maelog and Caffo?",
+         "They were two sons of Caw and brothers of Gildas who followed Saint Cybi. Maelog founded Llanfaelog on lands Maelgwn Gwynedd gave to Cybi in Anglesey. Caffo carried fire unburnt in the lap of his habit, and was killed by the shepherds of Rhosyr at the place called Merthyr Caffo, which is now Llangaffo.",
+         "Pwy oedd Maelog a Chaffo?",
+         "Dau fab i Gaw a brodyr i Gildas oeddent, a ddilynodd Gybi Sant. Sefydlodd Maelog Lanfaelog ar diroedd a roddodd Maelgwn Gwynedd i Gybi ym Môn. Cariodd Caffo dân heb ei losgi yng nghôl ei wisg, a lladdwyd ef gan fugeiliaid Rhosyr yn y lle a elwid Merthyr Caffo, sef Llangaffo heddiw."),
+    ],
+}

@@ -123,3 +123,4 @@ cy/lleoedd/inscribed-stones-of-maenclochog-and-morvil.html /cy/lleoedd/cantref-c
 en/places/inscribed-stones-of-maenclochog-and-morvil.html /en/places/cantref-cemais-dyfed
 cy/lleoedd/corbalengus-stone-of-penbryn-and-the-silian-stone.html /cy/pobl/caratacus
 en/long-reads/upper-hepste-valley.html /en/places/castell-coch-ystradfellte
+en/places/churchyard-crosses-of-llanarth-bettws-newydd-and-raglan.html /en/people/william-herbert

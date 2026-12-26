@@ -1,0 +1,31 @@
+"""Questions People Ask for the monuments page, batch 46, part 111 (26 Dec 2026): the inscribed stones of Llanaelhaearn,
+Dolbenmaen and Talsarnau, from the page's own text (place_long_monuments_111.py)."""
+
+FAQ = {
+    "place-inscribed-stones-of-llanaelhaearn-dolbenmaen-and-talsarnau.html": [
+        ("What does the Wleder stone at Llanfihangel-y-traethau say?",
+         "Cadw gives the Latin in Nash-Williams’s translation: ‘Here is the tomb of Wleder, the mother of Odelau, who first built this church in the time of King Owain.’ Westwood set it out as +HOC (or perhaps HIC) EST SEPULCRUM WLEDER MATRIS ODELEU QUI PRIMUM EDIFICAVIT HANC ECCLESIAM IN TEMPORE WINI REGIS. The inscription runs down all four faces of a narrow pillar 1.6 m high, and Cadw says it is still very clear.",
+         "Beth sydd ar garreg Wleder yn Llanfihangel-y-traethau?",
+         "Mae Cadw yn rhoi’r Lladin yng nghyfieithiad Nash-Williams: ‘Dyma fedd Wleder, mam Odelau, a adeiladodd yr eglwys hon gyntaf yn amser y Brenin Owain.’ Gosododd Westwood hi fel +HOC (neu efallai HIC) EST SEPULCRUM WLEDER MATRIS ODELEU QUI PRIMUM EDIFICAVIT HANC ECCLESIAM IN TEMPORE WINI REGIS. Mae’r arysgrif yn rhedeg i lawr pedwar wyneb piler cul 1.6 m o uchder, ac mae Cadw yn dweud ei bod yn eglur iawn o hyd."),
+        ("Who was the King Owain on the Wleder stone?",
+         "Owain Gwynedd, king of Gwynedd. Cadw dates the stone to the twelfth century, for Owain reigned 1137–70. In 1849 Thomas Wakeman named the king as ‘probably Owen Gwynedd, between 1137 and 1169’, and John Rhys, who first thought of Owain son of Hywel Dda, came to the same view.",
+         "Pwy oedd y Brenin Owain ar garreg Wleder?",
+         "Owain Gwynedd, brenin Gwynedd. Mae Cadw yn dyddio’r garreg i’r ddeuddegfed ganrif, gan i Owain deyrnasu 1137–70. Yn 1849 enwodd Thomas Wakeman y brenin fel Owain Gwynedd yn ôl pob tebyg, rhwng 1137 a 1169, a daeth John Rhŷs, a feddyliodd yn gyntaf am Owain fab Hywel Dda, i’r un farn."),
+        ("What is written on the Llystyn Gwyn stone?",
+         "Cadw reads a Latin inscription, ICORI FILIVS / POTENTI / NI, ‘Icorix, the son of Potentius’, in the top right corner, and an Ogham inscription, ICORIGAS, ‘of Icorix’, along the upper right side. The Latin is still visible, but the Ogham is barely discernible. The stone, 1.05 m by 1.06 m and 0.33 m thick, is built into the south wall of the farmyard at Llystyn Gwyn near Bryncir.",
+         "Beth sydd wedi’i ysgrifennu ar garreg Llystyn Gwyn?",
+         "Mae Cadw yn darllen arysgrif Ladin, ICORI FILIVS / POTENTI / NI, ‘Icorix, mab Potentius’, yn y gornel dde uchaf, ac arysgrif Ogam, ICORIGAS, ‘eiddo Icorix’, ar hyd yr ochr dde uchaf. Mae’r Lladin i’w gweld o hyd, ond prin y gellir gweld yr Ogam. Mae’r garreg, 1.05 m wrth 1.06 m ac yn 0.33 m o drwch, wedi’i chodi i fur deheuol y buarth yn Llystyn Gwyn ger Bryncir."),
+        ("Which inscribed stones are at Llanaelhaearn?",
+         "Two are scheduled: a small upright stone, 0.95 m high, dug up in the churchyard in 1923, which reads MELITV, and part of an inscribed stone built into the outside of the south wall of the churchyard, which keeps only the letter M. Inside the church stands the pillar of Aliortus, ALIORTVS ELMETIACO HIC IACET, set there about 1865.",
+         "Pa gerrig arysgrifenedig sydd yn Llanaelhaearn?",
+         "Mae dwy wedi’u cofrestru: carreg fach unionsyth, 0.95 m o uchder, a godwyd o’r ddaear yn y fynwent yn 1923, sy’n darllen MELITV, a rhan o garreg arysgrifenedig wedi’i chodi i ochr allan mur deheuol y fynwent, sy’n cadw’r llythyren M yn unig. Yn yr eglwys saif piler Aliortus, ALIORTVS ELMETIACO HIC IACET, a osodwyd yno tua 1865."),
+        ("How was the Wleder stone described in 1848?",
+         "T. L. D. Jones Parry of Madryn described it in a letter dated 8 April 1848, printed in Archaeologia Cambrensis that July with a drawing made with J. O. Westwood. He found it ‘about six yards due west of the church’, ‘about six feet high’, and judged from the letters that it was of the twelfth century; Westwood added that it was of the Norman period and its setting ‘one of the most picturesque I ever saw’.",
+         "Sut y disgrifiwyd carreg Wleder yn 1848?",
+         "Disgrifiodd T. L. D. Jones Parry o Fadryn hi mewn llythyr dyddiedig 8 Ebrill 1848, a argraffwyd yn Archaeologia Cambrensis y mis Gorffennaf hwnnw gyda llun a wnaed gyda J. O. Westwood. Cafodd hi tua chwe llath i’r gorllewin o’r eglwys, tua chwe troedfedd o uchder, a barnu o’r llythrennau ei bod o’r ddeuddegfed ganrif; ychwanegodd Westwood ei bod o’r cyfnod Normanaidd a’i lleoliad yn un o’r rhai harddaf a welodd erioed."),
+        ("Where are the three places?",
+         "Llanaelhaearn is under Yr Eifl, 6.0 miles north of Pwllheli. Llystyn Gwyn is near Bryncir in Eifionydd, 5.9 miles east of Llanaelhaearn. Llanfihangel-y-traethau is in Ardudwy, 9.4 miles south-east of Llystyn Gwyn and 2.7 miles north-north-east of Harlech Castle, in the parish Samuel Lewis set on the southern bank of the Traeth Bach.",
+         "Ble mae’r tri lle?",
+         "Mae Llanaelhaearn dan yr Eifl, 6.0 milltir i’r gogledd o Bwllheli. Mae Llystyn Gwyn ger Bryncir yn Eifionydd, 5.9 milltir i’r dwyrain o Lanaelhaearn. Mae Llanfihangel-y-traethau yn Ardudwy, 9.4 milltir i’r de-ddwyrain o Lystyn Gwyn a 2.7 milltir i’r gogledd-ogledd-ddwyrain o Gastell Harlech, yn y plwyf a osododd Samuel Lewis ar lan ddeheuol y Traeth Bach."),
+    ],
+}
