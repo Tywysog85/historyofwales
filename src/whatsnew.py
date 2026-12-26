@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-26", 'Halkyn Mountain: the Miners’ Common', 'Mynydd Helygain: Comin y Mwynwyr',
+     'A new long read on two thousand years of lead on Halkyn Mountain, from a Roman pig of lead and the free miners of Tegeingl to the ten-mile Milwr Tunnel, the Welsh chapels and the graziers of today.',
+     'Erthygl hir newydd am ddwy fil o flynyddoedd o blwm ar Fynydd Helygain, o fochyn plwm Rhufeinig a mwynwyr rhydd Tegeingl i Dwnnel Milwr deng milltir o hyd, y capeli Cymraeg a phorwyr heddiw.',
+     "story-halkyn-mountain.html"),
     ("2026-12-26", "New Page: Gus Risman", "Tudalen Newydd: Gus Risman", "The boy from Tiger Bay who captained Wales and Great Britain, led the 1946 Indomitables to the Ashes and lifted the Challenge Cup at Wembley at forty-one.", "Y bachgen o Tiger Bay a fu’n gapten Cymru a Phrydain Fawr, a arweiniodd yr Indomitables at y Lludw yn 1946 ac a gododd y Gwpan Her yn Wembley yn un a deugain oed.", "person-gus-risman.html"),
     ("2026-12-26", "New Page: J. J. Williams", "Tudalen Newydd: J. J. Williams", "The sprinter from Nantyffyllon who ran for Wales at the 1970 Commonwealth Games, then won two Grand Slams on the wing for Wales and scored four Test tries for the unbeaten 1974 Lions.", "Y sbrintiwr o Nantyffyllon a redodd dros Gymru yng Ngemau’r Gymanwlad 1970, ac wedyn a enillodd ddwy Gamp Lawn ar yr asgell i Gymru a sgorio pedwar cais prawf i Lewod di-guro 1974.", "person-jj-williams.html"),
     ("2026-12-26", "Eight more early saints on their area pages", "Wyth sant cynnar arall ar dudalennau eu hardaloedd",
