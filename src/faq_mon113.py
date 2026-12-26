@@ -1,0 +1,31 @@
+"""Questions People Ask for the monuments page, batch 47, part 113 (26 Dec 2026): the churchyard crosses of Llanarth,
+Bettws Newydd and Raglan and the cross on Croes Lwyd Farm, from the page's own text (place_long_monuments_113.py)."""
+
+FAQ = {
+    "place-churchyard-crosses-of-llanarth-bettws-newydd-and-raglan.html": [
+        ("What is carved on the Raglan churchyard cross?",
+         "Cadw records a band of small shields round the top of the original base, two more shields on the north-east and north-west sides, a panel of a hollowed shallow arch with a trefoil-shaped hollow above it on the north side, and a circle with a rounded cross on the east, west and south sides. Elizabeth Harcourt Mitchell wrote in 1893 that ‘The interesting carved base has a cavity for relics.’ The steps and the shaft are modern.",
+         "Beth sydd wedi’i gerfio ar groes mynwent Rhaglan?",
+         "Mae Cadw yn cofnodi rhes o darianau bychain o amgylch brig y bôn gwreiddiol, dwy darian arall ar yr ochrau gogledd-ddwyreiniol a gogledd-orllewinol, panel o fwa bas cafnog â phant ar ffurf trefoil uwch ei ben ar yr ochr ogleddol, a chylch â chroes gron ar yr ochrau dwyreiniol, gorllewinol a deheuol. Ysgrifennodd Elizabeth Harcourt Mitchell yn 1893 fod ceudod i greiriau yn y bôn cerfiedig diddorol. Mae’r grisiau a’r goes yn fodern."),
+        ("Why is the Croes Lwyd cross special?",
+         "It still has its head. Cadw describes an octagonal shaft 1.2 m high with a worn, short-armed cross on top, carved from a single piece of stone, and counts it among the few crosses in south-east Wales whose shaft and head came through the Reformation. Mitchell called it ‘the only wayside cross I have found with a head’.",
+         "Pam y mae croes Croes Lwyd yn arbennig?",
+         "Mae ei phen arni o hyd. Mae Cadw yn disgrifio coes wythochrog 1.2 m o uchder â chroes dreuliedig fer ei breichiau ar ei phen, wedi’i cherfio o un darn o garreg, ac yn ei chyfrif ymhlith yr ychydig groesau yn ne-ddwyrain Cymru y daeth eu coes a’u pen drwy’r Diwygiad Protestannaidd. Dywedodd Mitchell mai hon oedd yr unig groes ymyl ffordd a gafodd hi â phen arni."),
+        ("How did the Croes Lwyd cross come to be in a cottage garden?",
+         "Mitchell printed the farm’s story, told by Mr Jeffreys of Cross Llwyd Farm through Miss Crawley: a man living at the Blue Broom moved the cross from its base at the cross roads to his garden, had no luck from that moment, and cast it down on a piece of waste ground; later Mr Farr, a pig-jobber, built cottages there and enclosed the waste and the cross with it. The Rev. Arthur Wyatt thought it came from Kyrig or Doves Cross on the Raglan to Usk road, but Mitchell found its stem too large for that base.",
+         "Sut y daeth croes Croes Lwyd i ardd bwthyn?",
+         "Argraffodd Mitchell hanes y fferm, a adroddwyd gan Mr Jeffreys o Fferm Croes Llwyd drwy Miss Crawley: symudodd gŵr a oedd yn byw yn y Blue Broom y groes o’i bôn wrth y groesffordd i’w ardd, ni chafodd lwc o’r funud honno, a bwriodd hi i lawr ar ddarn o dir diffaith; yn ddiweddarach cododd Mr Farr, porthmon moch, fythynnod yno a chau’r tir diffaith a’r groes gydag ef. Credai’r Parch. Arthur Wyatt iddi ddod o Kyrig neu Doves Cross ar y ffordd o Raglan i Frynbuga, ond cafodd Mitchell fod ei choes yn rhy fawr i’r bôn hwnnw."),
+        ("What is carved on the Bettws Newydd cross?",
+         "Cadw records a St George’s cross on the north side and a St Andrew’s cross on the west, each in relief in a recessed panel, four bosses in a diamond pattern on the south, and two diamonds of four bosses on the east. Mitchell read the sides as St George’s Cross, St Andrew’s Cross, a large quatrefoil and two small quatrefoils.",
+         "Beth sydd wedi’i gerfio ar groes Betws Newydd?",
+         "Mae Cadw yn cofnodi croes San Siôr ar yr ochr ogleddol a chroes Sant Andreas ar y gorllewin, y naill a’r llall yn boglynnog mewn panel cilfachog, pedwar bwlyn ar ffurf diemwnt ar y de, a dau ddiemwnt o bedwar bwlyn ar y dwyrain. Darllenodd Mitchell yr ochrau fel croes San Siôr, croes Sant Andreas, pedwardalen fawr a dwy bedwardalen fach."),
+        ("What does the Book of Llandaff say about Llanarth?",
+         "It calls Llanarth Lann Garth and tells how King Iddon, son of Ynyr Gwent, gave it with all its land, once Saint Dyfrig’s, to Teilo and the church of Llandaff, going round its bounds with the Gospel book on his back while the clergy carried crosses. In 1848 Samuel Lewis found the living still in the patronage of the Bishop, Archdeacon and Chapter of Llandaff.",
+         "Beth y mae Llyfr Llandaf yn ei ddweud am Lanarth?",
+         "Mae’n galw Llanarth yn Lann Garth ac yn adrodd sut y rhoddodd y Brenin Iddon, mab Ynyr Gwent, hi a’i holl dir, a fu’n eiddo i Sant Dyfrig, i Teilo ac eglwys Llandaf, gan fynd o amgylch ei therfynau â llyfr yr Efengyl ar ei gefn a’r clerigwyr yn cario croesau. Yn 1848 cafodd Samuel Lewis fod y fywoliaeth yn dal yn nawdd Esgob, Archddiacon a Chabidwl Llandaf."),
+        ("What was a churchyard cross used for?",
+         "Mitchell wrote that people wished to be buried near it, that it was the goal of processions, that ‘the words of life were often heard from its steps’, and that it was hung with garlands on festival days. Bargains were struck beneath it, the parish clerk proclaimed the news from its steps, and the lowest step served as a seat for the village elders. In 1643 an order was issued for the destruction of the crosses.",
+         "I beth y defnyddid croes mynwent?",
+         "Ysgrifennodd Mitchell fod pobl yn dymuno cael eu claddu yn ei hymyl, mai hi oedd nod y gorymdeithiau, y clywid geiriau’r bywyd yn aml o’i grisiau, ac y’i haddurnid â garlantau ar ddyddiau gŵyl. Tarwyd bargeinion dani, cyhoeddai clochydd y plwyf y newyddion o’i grisiau, a’r gris isaf oedd sedd henuriaid y pentref. Yn 1643 rhoddwyd gorchymyn i ddinistrio’r croesau."),
+    ],
+}
