@@ -124,3 +124,6 @@ en/places/inscribed-stones-of-maenclochog-and-morvil.html /en/places/cantref-cem
 cy/lleoedd/corbalengus-stone-of-penbryn-and-the-silian-stone.html /cy/pobl/caratacus
 en/long-reads/upper-hepste-valley.html /en/places/castell-coch-ystradfellte
 en/places/churchyard-crosses-of-llanarth-bettws-newydd-and-raglan.html /en/people/william-herbert
+cy/erthyglau/dwnrhefn.html /cy/pobl/caratacus
+cy/erthyglau/y-farteg-a-gwaith-haearn-british.html /cy/pobl/william-jones-chartist x2
+en/long-reads/varteg-british-ironworks.html /en/people/william-jones-chartist x2
