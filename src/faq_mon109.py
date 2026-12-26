@@ -1,0 +1,31 @@
+"""Questions People Ask for the monuments page, batch 45, part 109 (26 Dec 2026): the inscribed stones of Bardsey,
+Llangian and Aberdaron, from the page's own text (place_long_monuments_109.py)."""
+
+FAQ = {
+    "place-inscribed-stones-of-bardsey-llangian-and-aberdaron.html": [
+        ("What do the Senacus and Veracius stones say?",
+         "Cadw reads the first SENACVS / PRSB / HIC IACIT / CVM MULTITV / DNEM / FRATRVM, ‘Senacus, priest, lies here with many brethren’, with a later line PRES?BI lower down, and the second VERACIVS / PBR / HIC / IACIT, ‘Veracius, priest, lies here’. PRSB and PBR are two shortenings of presbyter, a priest. Cadw dates both probably to the late fifth or early sixth century.",
+         "Beth sydd ar gerrig Senacus a Veracius?",
+         "Mae Cadw yn darllen y gyntaf SENACVS / PRSB / HIC IACIT / CVM MULTITV / DNEM / FRATRVM, ‘Yma y gorwedd Senacus, offeiriad, gyda llawer o frodyr’, â llinell ddiweddarach PRES?BI yn is i lawr, a’r ail VERACIVS / PBR / HIC / IACIT, ‘Yma y gorwedd Veracius, offeiriad’. Dwy ffordd o fyrhau presbyter, offeiriad, yw PRSB a PBR. Mae Cadw yn dyddio’r ddwy i ddiwedd y bumed ganrif neu ddechrau’r chweched yn ôl pob tebyg."),
+        ("Where were the two priests’ stones found?",
+         "Cadw records that they were found together in the eighteenth century near the farm now called Gors, beneath Mynydd Anelog. Charles Wynne told Westwood that they had stood in what was thought to be the burial-ground of an old church at Gors, and that they were moved for safety to the lawn of his house at Cefn Amwlch. About 1990 they were brought into St Hywyn’s Church at Aberdaron.",
+         "Ble y cafwyd cerrig y ddau offeiriad?",
+         "Mae Cadw yn cofnodi iddynt gael eu canfod gyda’i gilydd yn y ddeunawfed ganrif ger y fferm a elwir heddiw y Gors, islaw Mynydd Anelog. Dywedodd Charles Wynne wrth Westwood eu bod wedi sefyll yn yr hyn y tybid oedd mynwent hen eglwys yn y Gors, a’u bod wedi’u symud er diogelwch i lawnt ei dŷ yng Nghefnamwlch. Tua 1990 daethpwyd â hwy i Eglwys Sant Hywyn yn Aberdaron."),
+        ("Who was Melus of Llangian?",
+         "The stone in St Cian’s churchyard reads MELI MEDICI / FILI MARTINI / IACIT: ‘(The stone) of Melus the doctor, son of Martinus. He lies here.’ It is the only early Christian stone in Britain that names a doctor. Cadw dates it probably to the fifth to mid-sixth centuries AD, and John Rhys noted that Mel occurs as the name of a disciple of Saint Patrick.",
+         "Pwy oedd Melus o Langian?",
+         "Mae’r garreg ym mynwent Sant Cian yn darllen MELI MEDICI / FILI MARTINI / IACIT: ‘(Carreg) Melus y meddyg, mab Martinus. Yma y gorwedd.’ Dyma’r unig garreg Gristnogol gynnar ym Mhrydain sy’n enwi meddyg. Mae Cadw yn ei dyddio i’r bumed ganrif hyd ganol y chweched OC yn ôl pob tebyg, a nododd John Rhŷs fod Mel i’w gael fel enw disgybl i Badrig Sant."),
+        ("Who first read the Llangian stone?",
+         "T. L. D. Jones Parry of Madryn had the earth cleared from its foot and took rubbings, and his reading was printed in Archaeologia Cambrensis in April 1848. He found the stone neatly paved round, and while digging turned up a copper token of the Parys Mountain Mining Company. J. O. Westwood wrote that its letters, entirely Roman capitals, were a positive proof of its great age.",
+         "Pwy a ddarllenodd garreg Llangian gyntaf?",
+         "Cliriodd T. L. D. Jones Parry o Fadryn y pridd oddi wrth ei throed a chymryd rhwbiadau, ac argraffwyd ei ddarlleniad yn Archaeologia Cambrensis yn Ebrill 1848. Cafodd y garreg wedi’i phalmantu’n daclus o’i chwmpas, ac wrth gloddio cafwyd tocyn copr Cwmni Mwyngloddio Mynydd Parys. Ysgrifennodd J. O. Westwood fod ei llythrennau, priflythrennau Rhufeinig yn unig, yn brawf pendant o’i hoed mawr."),
+        ("What stones are in the chapel on Bardsey Island?",
+         "Two scheduled stones are kept there. One is the base of a decorated grave-marker of the tenth or eleventh century AD, carved with a ring-knot in interlace and the lower part of a figure in a pleated garment, with the letters ESILLI (?) MAR:QUENO on its right edge. The other is a stone cut with a cross 0.45 m long, probably medieval.",
+         "Pa gerrig sydd yn y capel ar Ynys Enlli?",
+         "Cedwir dwy garreg gofrestredig yno. Un yw bôn carreg fedd addurnedig o’r ddegfed neu’r unfed ganrif ar ddeg OC, wedi’i cherfio â chwlwm-cylch mewn plethwaith a rhan isaf ffigur mewn gwisg bletiog, a’r llythrennau ESILLI (?) MAR:QUENO ar ei hymyl dde. Y llall yw carreg â chroes 0.45 m o hyd wedi’i thorri arni, o’r canol oesoedd yn ôl pob tebyg."),
+        ("Why is Bardsey called the isle of saints?",
+         "Thomas Pennant wrote that the island once gave in life a refuge to 20,000 saints, and after death graves to as many of their bodies, so that it might well be called Insula Sanctorum, the Isle of Saints. Pilgrims took boat for it from Aberdaron, whose church was dedicated to Saint Hywyn, and Pennant’s boatmen stopped rowing to pull off their hats and pray.",
+         "Pam y gelwir Enlli yn ynys y saint?",
+         "Ysgrifennodd Thomas Pennant fod yr ynys gynt wedi rhoi noddfa mewn bywyd i 20,000 o saint, a beddau wedi marw i gynifer o’u cyrff, fel mai priodol ei galw’n Insula Sanctorum, Ynys y Saint. Cymerai pererinion gwch iddi o Aberdaron, a’i heglwys wedi’i chysegru i Sant Hywyn, a pheidiodd cychwyr Pennant â rhwyfo i dynnu eu hetiau a gweddïo."),
+    ],
+}

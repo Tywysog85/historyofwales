@@ -1,0 +1,10 @@
+# -*- coding: utf-8 -*-
+"""In Brief box for the new Gus Risman page (26 December 2026)."""
+
+BRIEF = {
+    "person-gus-risman.html": dict(
+        en="Gus Risman was born on 21 March 1911 in Sophia Street, Tiger Bay, Cardiff, the son of a Latvian seaman, and grew up in Barry. He signed for Salford in 1929, won three Championships with them and captained the side that won the Challenge Cup at Wembley in 1938. He won 18 caps for Wales and 17 for Great Britain, was on the winning side in five Ashes series, and in 1946 captained the Indomitables, who kept the Ashes in Australia without losing a Test. As player-manager of Workington Town he won the Championship in 1951 and, at forty-one, the Challenge Cup in 1952. He played 873 first-class games and scored more than 4,000 points, and died on 17 October 1994.",
+        cy="Ganed Gus Risman ar 21 Mawrth 1911 yn Stryd Sophia, Tiger Bay, Caerdydd, yn fab i forwr o Latfia, a’i fagu yn y Barri. Arwyddodd i Salford yn 1929, enillodd dair Pencampwriaeth gyda nhw a bu’n gapten y tîm a enillodd y Gwpan Her yn Wembley yn 1938. Enillodd 18 cap i Gymru a 17 i Brydain Fawr, roedd ar yr ochr fuddugol mewn pum cyfres y Lludw, ac yn 1946 bu’n gapten yr Indomitables, a gadwodd y Lludw yn Awstralia heb golli gêm brawf. Yn chwaraewr-reolwr Workington Town enillodd y Bencampwriaeth yn 1951 ac, yn un a deugain oed, y Gwpan Her yn 1952. Chwaraeodd 873 o gemau dosbarth cyntaf a sgorio mwy na 4,000 o bwyntiau, a bu farw ar 17 Hydref 1994.",
+        about=dict(jobTitle="Rugby league player", events=[("First cap for Wales, against England", "1931-03-18", "Huddersfield"), ("Captains Salford to the Challenge Cup", "1938-05-07", "Wembley"), ("Captains Great Britain in the third Ashes Test of the Indomitables tour", "1946-07-20", "Sydney"), ("Workington Town win the Championship final", "1951-05-12", "Manchester"), ("Captains Workington Town to the Challenge Cup", "1952-04-19", "Wembley")],
+                   alternateName=["Augustus John Ferdinand Risman"], homeLocation=["Butetown, Cardiff", "Barry"])),
+}

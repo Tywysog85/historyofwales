@@ -321,6 +321,8 @@ LONG["stone-circles-of-clocaenog-eglwyseg-and-cynwyd"] = _page([
      "-> place-gors-fawr-stone-circle.html | Cylch Cerrig Gors Fawr"),
     ("-> story-stones.html | The Standing Stones of Wales",
      "-> story-stones.html | Meini Hirion Cymru"),
+    ("-> place-crosses-of-corwen-derwen-llandrillo-and-llanrhudd.html | The Crosses of Corwen, Derwen, Llandrillo and Llanrhudd",
+     "-> place-crosses-of-corwen-derwen-llandrillo-and-llanrhudd.html | Croesau Corwen, Derwen, Llandrillo a Llanrhudd"),
 ])
 
 PLACES = [

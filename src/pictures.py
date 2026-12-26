@@ -429,6 +429,7 @@ _BY = "https://creativecommons.org/licenses/by/"
 _BYSA = "https://creativecommons.org/licenses/by-sa/"
 _PD = "https://creativecommons.org/publicdomain/mark/1.0/"
 EXTRA = {
+    "Common Land, Halkyn Mountain - geograph.org.uk - 628000.jpg": ("Eirian Evans", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/", "Common land on Halkyn Mountain, Flintshire, among the humps and hollows of the old lead workings", "Tir comin ar Fynydd Helygain, Sir y Fflint, ymhlith twmpathau a phantiau’r hen weithfeydd plwm"),
     "Disused lighthouse at Talacre - geograph.org.uk - 4308580.jpg": ("Gary Rogers", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/", "The Point of Ayr lighthouse of 1776 on the sands at Talacre, at the mouth of the Dee", "Goleudy’r Parlwr Du o 1776 ar y tywod yn Nhalacre, yng ngheg afon Dyfrdwy"),
     "Plaque recording the site of Nine Mile Point Colliery Workmen's Institute, Cwmfelinfach - geograph.org.uk - 2836836.jpg": ("Jaggery", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/", "Plaque marking the site of the Nine Mile Point Colliery Workmen’s Institute, Cwmfelinfach", "Plac yn nodi safle Neuadd y Gweithwyr Glofa Nine Mile Point, Cwmfelin-fach"),
     "Trees and Folly Tower - geograph.org.uk - 1997643.jpg": ("David Roberts", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/", "The Folly Tower on the ridge above Pontypool, rebuilt by the people of the town and opened in 1994", "Tŵr y Ffoli ar y grib uwchben Pont-y-pŵl, a ailgodwyd gan bobl y dref ac a agorwyd yn 1994"),
@@ -1864,6 +1865,8 @@ PAGE["person-carwyn-james.html"] = "c:Stradey Park.jpg@50% 50%"
 EXTRA["Bleddyn Williams 1950.jpg"] = ("Crown Studios, Wellington", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
     "Bleddyn Williams on the 1950 Lions tour of New Zealand and Australia", "Bleddyn Williams ar daith y Llewod i Seland Newydd ac Awstralia yn 1950")
 PAGE["person-bleddyn-williams.html"] = "c:Bleddyn Williams 1950.jpg@50% 20%"
+PAGE["person-jj-williams.html"] = "c:Stradey Park.jpg@50% 50%"
+PAGE["person-gus-risman.html"] = "c:Cardiff Bay Rugby Codebreakers (3).jpg@50% 25%"
 PAGE["sport.html"] = "c:Cardiff Bay Rugby Codebreakers - geograph.org.uk - 8355595.jpg@50% 40%"
 PAGE["person-jay-harris.html"] = "g:buil-swansea-guildhall"
 PAGE["person-liam-williams.html"] = "g:place-tonypandy"
