@@ -169,7 +169,8 @@ P_CY = _own([
 ])
 
 STORY = dict(id="aberystwyth-storm-1938", era="modern", art="book", mins=11, figs=FIGS, people=[], places=[],
-  links=[("town-aberystwyth.html", "Aberystwyth", "Aberystwyth")],
+  links=[("story-rhayader-coldest-night-1940.html", "The coldest night ever recorded in Wales", "Y noson oeraf a gofnodwyd yng Nghymru"),
+         ("town-aberystwyth.html", "Aberystwyth", "Aberystwyth")],
   en=TITLE, cy=TITLE_CY,
   sumEn="On the night of 14 January 1938 a ninety-mile-an-hour gale broke the promenade at Aberystwyth, damaged the houses of Victoria Terrace and cut the pier in two. The story of that night, the family saved by the crew of a train, and the town that built its seafront again.",
   sumCy="Noson 14 Ionawr 1938 torrodd gwynt naw deg milltir yr awr y promenâd yn Aberystwyth, difrodi tai Victoria Terrace a hollti’r pier yn ddau. Hanes y noson honno, y teulu a achubwyd gan griw trên, a’r dref a ailgododd ei glan môr.",
