@@ -19,7 +19,7 @@ cy/athrawon/glyndwr	2542	27	1	0	0	0	11	1	0	0
 cy/athrawon/industrial	2904	27	1	0	0	9	11	1	1	1
 cy/athrawon/kings	2703	27	1	0	0	0	11	1	0	0
 cy/athrawon/medieval	3199	27	1	0	0	0	11	1	0	0
-cy/athrawon/modern	2594	27	1	0	0	0	11	1	0	0
+cy/athrawon/modern	2686	27	1	0	0	0	11	1	0	0
 cy/athrawon/revival	2991	27	1	0	0	0	11	1	0	0
 cy/athrawon/roman	3329	27	1	0	0	0	11	1	0	0
 cy/athrawon/saints	3042	27	1	0	0	0	11	1	0	0
@@ -838,6 +838,7 @@ cy/erthyglau/abergwesyn	7652	28	0	0	0	461	6	1	63	51
 cy/erthyglau/acton-griscom-a-sieffre	4279	25	0	0	0	166	6	1	36	10
 cy/erthyglau/adelina-patti-craig-y-nos	5755	28	0	0	0	168	9	1	28	14
 cy/erthyglau/aer-lingus-st-kevin-eryri-1952	5067	19	0	0	0	387	4	1	64	39
+cy/erthyglau/agatha-christie-cymru	4219	22	0	0	0	407	7	1	63	41
 cy/erthyglau/ai-ffugiwr-oedd-iolo	8020	47	0	0	0	423	6	1	61	44
 cy/erthyglau/ailgodi-mawr-eglwysi-cymru	6317	22	0	0	0	162	9	1	20	17
 cy/erthyglau/alan-david-actor	5377	22	0	0	0	479	6	1	61	56
@@ -975,6 +976,7 @@ cy/erthyglau/deiniol-williams-addysg-brycheiniog	4695	23	0	0	0	132	8	1	32	6
 cy/erthyglau/disgrifiad-gerallt-o-gymru	5537	26	0	0	0	153	9	1	31	10
 cy/erthyglau/diwedd-y-daith	6116	22	0	0	0	348	9	1	47	36
 cy/erthyglau/dolgarrog-1925	7641	32	0	0	0	622	6	1	93	67
+cy/erthyglau/dr-richard-griffiths-glo-rhondda	4788	21	0	0	0	382	6	1	71	32
 cy/erthyglau/drenewydd-yn-notais	7061	28	0	0	0	326	9	1	69	22
 cy/erthyglau/druids	8970	27	5	0	0	434	14	1	49	55
 cy/erthyglau/dull-y-cymry-o-ryfela	5886	24	0	0	0	138	7	1	20	13
@@ -1173,6 +1175,7 @@ cy/erthyglau/richard-deacon-a-madog	4388	27	2	0	0	201	5	1	24	26
 cy/erthyglau/richard-maybery-flying-ace	4734	22	0	0	0	303	5	1	56	25
 cy/erthyglau/ryseitiau-cymreig	6541	54	0	0	0	345	10	1	41	37
 cy/erthyglau/safleoedd-ffosedig	6074	24	0	0	0	181	7	1	25	21
+cy/erthyglau/sam-tan-pontypandy	4887	20	0	0	0	360	5	1	64	31
 cy/erthyglau/shoni-a-dai	6729	27	3	0	0	298	5	1	43	31
 cy/erthyglau/siarteri-cyntaf-trefi-cymru	6581	25	0	0	0	261	9	1	53	17
 cy/erthyglau/siarteri-llandaf	5275	24	0	0	0	167	9	1	28	15
@@ -1182,6 +1185,7 @@ cy/erthyglau/smithett-lewis-joseff-glastonbury	4386	26	2	0	0	173	6	1	27	18
 cy/erthyglau/soar-y-mynydd	6517	25	0	0	0	467	6	1	64	54
 cy/erthyglau/stent-meirionnydd	5738	23	0	0	0	279	9	1	67	13
 cy/erthyglau/stones	11812	37	3	0	0	437	41	1	39	58
+cy/erthyglau/storm-aberystwyth-1938	4789	19	0	0	0	463	5	1	70	48
 cy/erthyglau/sutton-hoo-brenin-brythonig	7402	27	0	0	0	269	5	1	33	31
 cy/erthyglau/swynoglys-aur-caernarfon	5256	24	0	0	0	174	9	1	40	9
 cy/erthyglau/syr-robert-mansel	5901	25	0	0	0	267	9	1	75	7
@@ -1190,6 +1194,7 @@ cy/erthyglau/tai-dadeni-morgannwg-a-gwent	6880	25	0	0	0	202	8	1	29	23
 cy/erthyglau/tai-ffram-bren-powys	6246	24	0	0	0	180	8	1	28	17
 cy/erthyglau/tai-hir-buallt	8908	26	0	0	0	364	14	1	57	34
 cy/erthyglau/tai-teras	4455	22	1	0	0	214	10	1	37	20
+cy/erthyglau/tanchwa-glofa-dinas-1879	4317	21	0	0	0	289	5	1	69	15
 cy/erthyglau/temlau-wedi-eu-gosod-gan-y-ser	6409	23	0	0	0	189	8	1	24	23
 cy/erthyglau/terry-cobner-pontypool-captain	5526	20	0	0	0	516	7	1	70	59
 cy/erthyglau/terry-williams-drymiwr	3951	21	0	0	0	298	6	1	65	20
@@ -1240,6 +1245,7 @@ cy/erthyglau/y-dreth-ffenestri	7474	26	0	0	0	277	5	1	42	26
 cy/erthyglau/y-fan-a-theulu-lewis	7489	25	0	0	0	390	10	1	96	17
 cy/erthyglau/y-ffordd-hir-i-r-senedd	5178	24	0	0	0	211	8	1	42	16
 cy/erthyglau/y-ffrynt-cartref	6986	28	0	0	0	347	11	1	51	33
+cy/erthyglau/y-frech-wen-de-cymru-1962	5008	21	0	0	0	391	6	1	67	35
 cy/erthyglau/y-frenhines-marsia	4826	23	0	0	0	171	9	1	40	9
 cy/erthyglau/y-gaer-rufeinig-ger-crymych	6734	27	0	0	0	328	14	1	35	44
 cy/erthyglau/y-geiriaduron-cymraeg	7450	28	0	0	0	276	14	1	30	34
@@ -5619,9 +5625,11 @@ en/library/wynne-history-wales-trahaearn-and-gruffudd-ap-cynan	9577	10	0	0	0	0	5
 en/long-reads/ab-ithel-old-records	5862	27	2	0	0	219	6	1	28	26
 en/long-reads/aberfan	5407	26	3	0	0	190	7	1	12	31
 en/long-reads/abergwesyn	7775	28	0	0	0	461	6	1	63	51
+en/long-reads/aberystwyth-storm-1938	4974	19	0	0	0	463	5	1	70	48
 en/long-reads/acton-griscom-geoffrey	4698	25	0	0	0	166	6	1	36	10
 en/long-reads/adelina-patti-craig-y-nos	6029	28	0	0	0	168	9	1	28	14
 en/long-reads/aer-lingus-st-kevin-eryri-1952	5138	19	0	0	0	387	4	1	64	39
+en/long-reads/agatha-christie-wales	4366	22	0	0	0	407	7	1	63	41
 en/long-reads/alan-david-actor	5536	22	0	0	0	479	6	1	61	56
 en/long-reads/andragathius	5739	27	2	0	0	148	12	1	27	12
 en/long-reads/aneurin-owen-ancient-laws	5139	26	1	0	0	186	6	1	34	15
@@ -5717,8 +5725,10 @@ en/long-reads/dan-yr-ogof-caves	4072	20	0	0	0	230	6	1	51	14
 en/long-reads/david-powel-historie-of-cambria	5765	26	0	0	0	171	5	1	32	14
 en/long-reads/david-samwell	4940	24	1	0	0	155	8	1	35	9
 en/long-reads/deiniol-williams	4969	23	0	0	0	132	8	1	32	6
+en/long-reads/dinas-colliery-explosion-1879	4307	21	0	0	0	289	5	1	69	15
 en/long-reads/discovery-of-the-ark-of-the-covenant	5568	23	0	0	0	144	9	1	23	14
 en/long-reads/dolgarrog-1925	7801	32	0	0	0	622	6	1	93	67
+en/long-reads/dr-richard-griffiths-rhondda-coal	4927	21	0	0	0	382	6	1	71	32
 en/long-reads/drovers-roads	5836	24	0	0	0	292	13	1	38	31
 en/long-reads/drowned-valleys	5914	27	0	0	0	295	13	1	42	31
 en/long-reads/druids	9642	27	5	0	0	434	14	1	49	55
@@ -5747,6 +5757,7 @@ en/long-reads/farmsteads-of-bannau-brycheiniog	6332	26	0	0	0	153	7	1	29	11
 en/long-reads/fferreg	5966	25	0	0	0	220	7	1	40	17
 en/long-reads/ffynnon-fair-cefn	6890	28	0	0	0	384	5	1	72	33
 en/long-reads/fields-hafod-and-hendre	7747	25	0	0	0	222	9	1	32	21
+en/long-reads/fireman-sam-tan-wales	4988	20	0	0	0	360	5	1	64	31
 en/long-reads/first-britons	6362	25	1	0	0	239	13	1	29	27
 en/long-reads/first-church	6313	23	2	0	0	294	14	1	39	30
 en/long-reads/first-home	8952	27	0	0	0	361	7	1	44	41
@@ -5960,6 +5971,7 @@ en/long-reads/sir-robert-mansell	6808	25	0	0	0	267	9	1	75	7
 en/long-reads/skenfrith-cope	6441	26	0	0	0	195	10	1	51	7
 en/long-reads/slate-roofing-the-world	18108	30	0	0	0	1049	17	1	99	143
 en/long-reads/slebech-commandery	7872	24	0	0	0	297	10	1	73	13
+en/long-reads/smallpox-south-wales-1962	4879	21	0	0	0	391	6	1	67	35
 en/long-reads/smithett-lewis-joseph-glastonbury	4997	26	2	0	0	173	6	1	27	18
 en/long-reads/snowdonia-house	6608	27	0	0	0	201	8	1	34	18
 en/long-reads/soar-y-mynydd	6900	25	0	0	0	467	6	1	64	54
@@ -7708,7 +7720,7 @@ en/school-trails/two-llywelyns	2501	26	0	0	8	0	12	1	0	0
 en/teachers/ancient	2266	22	0	0	0	0	6	1	0	0
 en/teachers/britons	3567	27	1	0	0	31	11	1	2	5
 en/teachers/glyndwr	2584	27	1	0	0	0	11	1	0	0
-en/teachers/industrial	2843	27	1	0	0	9	11	1	1	1
+en/teachers/industrial	2933	27	1	0	0	9	11	1	1	1
 en/teachers/kings	2824	27	1	0	0	0	11	1	0	0
 en/teachers/medieval	3232	27	1	0	0	0	11	1	0	0
 en/teachers/modern	2585	27	1	0	0	0	11	1	0	0
