@@ -70,7 +70,7 @@ cy/brwydrau/bryn-glas-pilleth	6669	39	1	0	4	255	11	1	35	28
 cy/brwydrau/bryn-onnen	8504	30	0	0	3	366	8	1	53	39
 cy/brwydrau/builth-taken	7122	25	1	0	3	355	10	1	53	36
 cy/brwydrau/bunker-hill	3037	18	0	0	3	120	5	1	20	11
-cy/brwydrau/buttington	2721	17	1	0	0	118	7	1	23	9
+cy/brwydrau/buttington	5041	22	1	0	0	239	10	1	47	18
 cy/brwydrau/cadwallons-last-battle	2334	19	0	0	0	118	7	1	24	8
 cy/brwydrau/cadwgan-in-dyfed	4948	20	2	0	3	184	6	1	27	19
 cy/brwydrau/caereinion-castle	6040	26	2	0	3	286	9	1	43	30
@@ -89,7 +89,7 @@ cy/brwydrau/castell-y-bere	7187	32	0	0	5	349	9	1	57	33
 cy/brwydrau/castellum-guinnion	4126	25	0	0	0	172	9	1	32	14
 cy/brwydrau/cat-coit-celidon-coed-celyddon	4186	25	2	0	0	207	12	1	23	27
 cy/brwydrau/catraeth	4707	23	2	0	3	187	9	1	23	21
-cy/brwydrau/cefn-digoll	3227	20	1	0	0	161	8	1	19	20
+cy/brwydrau/cefn-digoll	7324	24	1	0	0	362	11	1	42	45
 cy/brwydrau/cefn-rhestr-the-earls-turn-back	2918	24	4	0	3	96	9	1	15	9
 cy/brwydrau/cefnllys-taken	5747	26	1	0	3	241	8	1	46	19
 cy/brwydrau/ceri	6425	32	1	0	3	261	9	1	38	28
@@ -447,7 +447,7 @@ cy/digwyddiadau/escape-from-tenby	7668	30	0	0	3	437	13	1	55	51
 cy/digwyddiadau/euro-2016	3874	24	0	0	2	231	11	1	27	27
 cy/digwyddiadau/fire-at-penyberth	7365	30	0	0	4	465	15	1	50	64
 cy/digwyddiadau/football-association-of-wales	7723	29	0	0	3	454	11	1	64	49
-cy/digwyddiadau/footprints-in-the-severn-mud	3627	25	0	0	4	176	11	1	23	19
+cy/digwyddiadau/footprints-in-the-severn-mud	5754	28	0	0	4	307	11	1	49	29
 cy/digwyddiadau/frances-hoggan-doctor	5647	44	0	0	4	283	13	1	52	24
 cy/digwyddiadau/freddie-welsh-world-champion	3279	30	0	0	4	240	13	1	31	30
 cy/digwyddiadau/free-prescriptions	5563	27	0	0	2	297	10	1	48	28
@@ -744,7 +744,7 @@ cy/digwyddiadau/the-quarrymens-union-is-founded	3554	30	0	0	4	184	12	1	21	23
 cy/digwyddiadau/the-red-book-of-hergest	5190	31	0	0	4	232	11	1	22	32
 cy/digwyddiadau/the-red-dragon-made-official	5676	26	0	0	2	256	11	1	35	28
 cy/digwyddiadau/the-red-lady-is-found	3260	28	0	0	3	182	13	1	24	21
-cy/digwyddiadau/the-red-lady-of-paviland	3678	28	0	0	5	171	13	1	18	23
+cy/digwyddiadau/the-red-lady-of-paviland	5904	30	0	0	5	334	14	1	48	38
 cy/digwyddiadau/the-ricemarch-psalter	6424	33	0	0	3	345	16	1	53	35
 cy/digwyddiadau/the-rising-of-rhys-ap-maredudd	8403	40	0	0	4	575	13	1	57	83
 cy/digwyddiadau/the-royal-charter-storm	6253	27	0	0	3	327	13	1	46	37
@@ -2951,7 +2951,7 @@ cy/pobl/howell-harris	7211	46	2	0	4	215	31	1	26	26
 cy/pobl/hugh-griffith	4239	25	0	0	1	222	26	1	27	28
 cy/pobl/hugh-myddelton	2937	23	0	0	4	109	17	1	16	12
 cy/pobl/hugh-owen	3076	26	0	0	3	83	20	1	16	6
-cy/pobl/hugh-owen-thomas	3140	22	0	0	1	117	17	1	19	11
+cy/pobl/hugh-owen-thomas	6681	25	0	0	1	301	19	1	47	31
 cy/pobl/humphrey-llwyd	7975	46	0	0	4	369	44	1	67	31
 cy/pobl/huw-morys	6101	26	0	0	4	229	18	1	37	21
 cy/pobl/huw-t-edwards	8130	37	0	0	6	358	16	1	78	22
@@ -3245,7 +3245,7 @@ cy/pobl/phil-woosnam	7948	34	3	0	1	651	19	1	82	82
 cy/pobl/philip-jones-griffiths	5250	30	2	0	1	234	16	1	52	13
 cy/pobl/pol	5782	35	1	0	4	195	26	1	33	18
 cy/pobl/pryce-pryce-jones	3588	22	0	0	1	161	17	1	17	21
-cy/pobl/pryderi	4417	33	0	0	5	102	78	1	14	12
+cy/pobl/pryderi	6427	38	0	0	5	199	81	1	30	22
 cy/pobl/prydydd-y-moch	3850	27	0	0	4	86	19	1	15	7
 cy/pobl/pwyll	6404	42	0	0	5	219	78	1	34	21
 cy/pobl/r-j-derfel	3578	20	0	0	5	152	16	1	23	15
@@ -4316,7 +4316,7 @@ en/battles/bryn-glas-pilleth	7183	39	1	0	4	255	11	1	35	28
 en/battles/bryn-onnen	9131	30	0	0	3	366	8	1	53	39
 en/battles/builth-taken	7649	25	1	0	3	355	10	1	53	36
 en/battles/bunker-hill	3023	18	0	0	3	120	5	1	20	11
-en/battles/buttington	2913	17	1	0	0	118	7	1	23	9
+en/battles/buttington	5394	22	1	0	0	239	10	1	47	18
 en/battles/cadwallons-last-battle	2651	19	0	0	0	118	7	1	24	8
 en/battles/cadwgan-in-dyfed	5449	20	2	0	3	184	6	1	27	19
 en/battles/caereinion-castle	6776	26	2	0	3	286	9	1	43	30
@@ -4335,7 +4335,7 @@ en/battles/castell-y-bere	7381	32	0	0	5	352	9	1	58	33
 en/battles/castellum-guinnion	4622	25	0	0	0	172	9	1	32	14
 en/battles/cat-coit-celidon-coed-celyddon	4739	25	2	0	0	207	12	1	23	27
 en/battles/catraeth	5006	23	2	0	3	187	9	1	23	21
-en/battles/cefn-digoll	3708	20	1	0	0	161	8	1	19	20
+en/battles/cefn-digoll	8121	24	1	0	0	362	11	1	42	45
 en/battles/cefn-rhestr-the-earls-turn-back	3336	24	4	0	3	96	9	1	15	9
 en/battles/cefnllys-taken	6150	26	1	0	3	241	8	1	46	19
 en/battles/ceri	6854	32	1	0	3	261	9	1	38	28
@@ -4715,7 +4715,7 @@ en/events/escape-from-tenby	8251	30	0	0	3	437	13	1	55	51
 en/events/euro-2016	3791	24	0	0	2	231	11	1	27	27
 en/events/fire-at-penyberth	7914	30	0	0	4	465	15	1	50	64
 en/events/football-association-of-wales	7615	29	0	0	3	454	11	1	64	49
-en/events/footprints-in-the-severn-mud	3633	25	0	0	4	176	11	1	23	19
+en/events/footprints-in-the-severn-mud	5753	28	0	0	4	307	11	1	49	29
 en/events/frances-hoggan-doctor	5848	44	0	0	4	283	13	1	52	24
 en/events/freddie-welsh-world-champion	3493	30	0	0	4	240	13	1	31	30
 en/events/free-prescriptions	5794	27	0	0	2	297	10	1	48	28
@@ -5012,7 +5012,7 @@ en/events/the-quarrymens-union-is-founded	3765	30	0	0	4	184	12	1	21	23
 en/events/the-red-book-of-hergest	5514	31	0	0	4	232	11	1	22	32
 en/events/the-red-dragon-made-official	6130	26	0	0	2	256	11	1	35	28
 en/events/the-red-lady-is-found	3357	28	0	0	3	182	13	1	24	21
-en/events/the-red-lady-of-paviland	3790	28	0	0	5	171	13	1	18	23
+en/events/the-red-lady-of-paviland	6113	30	0	0	5	334	14	1	48	38
 en/events/the-ricemarch-psalter	6952	33	0	0	3	345	16	1	53	35
 en/events/the-rising-of-rhys-ap-maredudd	8851	40	0	0	4	575	13	1	57	83
 en/events/the-royal-charter-storm	6397	27	0	0	3	327	13	1	46	37
@@ -6521,7 +6521,7 @@ en/people/howell-harris	7575	46	2	0	4	215	31	1	26	26
 en/people/hugh-griffith	4292	25	0	0	1	222	26	1	27	28
 en/people/hugh-myddelton	3044	23	0	0	4	109	17	1	16	12
 en/people/hugh-owen	3263	26	0	0	3	83	20	1	16	6
-en/people/hugh-owen-thomas	3261	22	0	0	1	117	17	1	19	11
+en/people/hugh-owen-thomas	6997	25	0	0	1	301	19	1	47	31
 en/people/humphrey-llwyd	8705	46	0	0	4	369	44	1	67	31
 en/people/huw-morys	6616	26	0	0	4	229	18	1	37	21
 en/people/huw-t-edwards	8684	37	0	0	6	358	16	1	78	22
@@ -6815,7 +6815,7 @@ en/people/phil-woosnam	8035	34	3	0	1	651	19	1	82	82
 en/people/philip-jones-griffiths	5539	30	2	0	1	234	16	1	52	13
 en/people/pol	6137	35	1	0	4	195	26	1	33	18
 en/people/pryce-pryce-jones	3829	22	0	0	1	161	17	1	17	21
-en/people/pryderi	4817	33	0	0	5	102	78	1	14	12
+en/people/pryderi	6932	38	0	0	5	199	81	1	30	22
 en/people/prydydd-y-moch	4239	27	0	0	4	86	19	1	15	7
 en/people/pwyll	6991	42	0	0	5	219	78	1	34	21
 en/people/r-j-derfel	3842	20	0	0	5	152	16	1	23	15
