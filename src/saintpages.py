@@ -1,5 +1,5 @@
 """Every Welsh saint with a page of their own (Ifan, 18 November 2026: "i want all the welsh saints mentioned on the
-site, a page for each"). The master list is notes/saints-master.md. Each batch is a file src/saintpages_<n>.py with:
+site, a page for each"). The master list is notes/archive/saints-master.md. Each batch is a file src/saintpages_<n>.py with:
   PEOPLE  people2a.P(...) entries (era "saints", field "faith")
   LONG    person id -> dict(en, cy, refs) in the person_long format (src/person_long.py)
   CITES   source chips in the src/cites.py format (keys start "sp-")

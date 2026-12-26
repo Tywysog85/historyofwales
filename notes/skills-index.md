@@ -712,3 +712,7 @@ Line numbers are fixed: the archive does not change except for entries added at 
 
 - people2 wiring order, poem boxes in word counts, link buttons in long text, page_pics, "chieftain" in old translations, weak titles by pattern, Cadw reports, legislation.gov.uk XML, Myddfai § numbers, Bartrum WCD, Welsh recipes, long phone screenshots, search check without build, monument page age, Red Book prose, daily Facebook-subject pages, batch file names, check built words, a’r/i’r/o’r, writers outside the build, mixed-kind grows, short_reads_known conflicts, cite keys hyphens, top-ups on woven pages, Commons 429 canvas, Latin death notices, search verch/ap, hero captions, Geograph without key, cartoons pages (pairs, PC photos, EXTRA), Sycharth and Glyndyfrdwy swaps, checker-cut source keys, old journals: lines 3881–3918
 - SKILLS.md short forms of 21–22 Dec (battles, audit fixes, filters, conflict lines, photo_files.json, planner, sweeps, allow-lists, worktrees, Commons, sources), moved 25 Dec: lines 3922–3936
+
+**New skills section as of 26 December 2026, 3 PM (word for word)**
+
+- Number-word What's New titles, factplaces text not woven, writers' worktree and added.json, holiday closing dates, Bing cumulative CSV, Old Style dates, Commons 429, shared saint pages woven, owner-approved verse box, food and custom sources, lost landscapes for 3D, Cwmhir swap, short forms of 22–25 Dec, offensive adverts in photos, Five savings SAVING line, sticky red buttons: lines 3938–3981
