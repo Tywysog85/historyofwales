@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-26", 'Tintern Wireworks', 'Gwaith Gwifrau Tyndyrn',
+     'A new long read on the Angidy valley behind Tintern Abbey, where Britain’s first water-powered wire mill turned in 1566 and the first brass in Britain was made in 1568, and on its furnace, forges, ponds and Wireworks Bridge, at work until 1901.',
+     'Erthygl hir newydd am gwm Angidy y tu ôl i Abaty Tyndyrn, lle trodd y felin wifrau gyntaf ym Mhrydain a yrrid gan ddŵr yn 1566 ac y gwnaed y pres cyntaf ym Mhrydain yn 1568, ac am ei ffwrnais, ei gefeiliau, ei byllau a Phont y Gwaith Gwifrau, ar waith hyd 1901.',
+     "story-tintern-wireworks.html"),
     ("2026-12-26", 'St Illtyd’s on the Mountain, Llanhilleth', 'Sant Illtud ar y Mynydd, Llanhiledd',
      'A new long read on the Old Church on the ridge above Llanhilleth, the oldest standing building in Blaenau Gwent: the white monks of Llantarnam, Wesley’s visit in 1740, the coal valley below, the closures and its saving in 1990.',
      'Erthygl hir newydd am yr Hen Eglwys ar y grib uwchben Llanhiledd, yr adeilad hynaf sy’n sefyll ym Mlaenau Gwent: mynachod gwyn Llantarnam, ymweliad Wesley yn 1740, cwm y glo islaw, y cau a’i hachub yn 1990.',
