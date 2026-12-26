@@ -63,7 +63,7 @@ TOWNS = {
     "Codwyd gan William Madocks wedi i’w forglawdd mawr, y Cob, gael ei orffen yn 1811. Cariodd ei llongau lechi Ffestiniog o amgylch y byd.", ["topic-industry.html"]),
   T("Blaenau Ffestiniog", "Blaenau Ffestiniog", "the uplands of Ffestiniog", "blaenau Ffestiniog",
     "A town of slate, which roofed the world in the 1800s and still speaks Welsh. Its quarries are part of the slate World Heritage Site.",
-    "Tref y llechi, a doeodd y byd yn yr 1800au ac sy’n dal i siarad Cymraeg. Mae ei chwareli’n rhan o Safle Treftadaeth y Byd y llechi.", ["a-z.html#az-slate"]),
+    "Tref y llechi, a doeodd y byd yn yr 1800au ac sy’n dal i siarad Cymraeg. Mae ei chwareli’n rhan o Safle Treftadaeth y Byd y llechi.", ["a-z.html#az-slate", "story-cwmorthin-lost-quarry-village.html"]),
   T("Llanberis", "Llanberis", "church of Saint Peris", "llan Peris",
     "At the foot of Yr Wyddfa, beside the Dinorwig quarry and Dolbadarn, the castle of the princes of Gwynedd.",
     "Wrth droed yr Wyddfa, ger chwarel Dinorwig a Dolbadarn, castell tywysogion Gwynedd.", ["place-dolbadarn.html", "place-dinorwig.html"]),
