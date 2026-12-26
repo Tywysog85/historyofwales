@@ -1,0 +1,25 @@
+"""Questions People Ask for the goose blood tart page (src/lr_goose_blood_tart.py), 26 December 2026, from the page's own text."""
+FAQ = {
+    "story-goose-blood-tart.html": [
+        ("What is goose blood tart?",
+         "A sweet Christmas tart from Montgomeryshire, called cacen waed gwyddau in Cymraeg. Goose blood that has been boiled and rubbed into crumbs is mixed with currants, brown sugar, suet, spice and golden syrup, and baked between two layers of pastry.",
+         "Beth yw cacen waed gwyddau?",
+         "Cacen Nadolig felys o Sir Drefaldwyn, goose blood tart yn Saesneg. Cymysgir gwaed gwyddau, wedi’i ferwi a’i rwbio’n friwsion, â chyrens, siwgr brown, siwet, sbeis a thriog melyn, a’i grasu rhwng dwy haen o grwst."),
+        ("Where in Wales was goose blood tart made?",
+         "In four places in the west of Montgomeryshire, now in Powys: Trefeglwys, Staylittle, Llanbrynmair and Llangurig. Amgueddfa Cymru has not found it anywhere else in Wales so far.",
+         "Ble yng Nghymru y gwneid cacen waed gwyddau?",
+         "Mewn pedwar lle yng ngorllewin Sir Drefaldwyn, ym Mhowys heddiw: Trefeglwys, Penffordd-las, Llanbryn-mair a Llangurig. Hyd yma nid yw Amgueddfa Cymru wedi’i chael yn unman arall yng Nghymru."),
+        ("What does goose blood tart taste like?",
+         "Sweet and spicy, with currants, much like mincemeat in a crust. Annie Levy, who made her own version of the tart in Montgomeryshire at the start of 2014, wrote that the filling was something like chocolate.",
+         "Sut flas sydd ar gacen waed gwyddau?",
+         "Blas melys a sbeislyd, gyda chyrens, yn debyg i friwgig melys mewn crwst. Ysgrifennodd Annie Levy, a wnaeth ei fersiwn ei hun yn Sir Drefaldwyn ddechrau 2014, fod y llenwad yn debyg i siocled."),
+        ("Why was it made at Christmas?",
+         "Because that was when the farms killed their geese, for their own table and for the Christmas market. Using the blood meant that nothing was wasted.",
+         "Pam y’i gwneid adeg y Nadolig?",
+         "Am mai dyna pryd y lladdai’r ffermydd eu gwyddau, at eu bwrdd eu hunain ac at farchnad y Nadolig. Drwy ddefnyddio’r gwaed nid âi dim yn wastraff."),
+        ("Did people in Wales eat goose at Christmas?",
+         "Yes, for centuries. Turkey was a food for the rich, and it did not take the place of the goose in the Welsh countryside until the second half of the 1900s. In some parts goose was still the Christmas dinner in the 1980s.",
+         "A oedd pobl Cymru’n bwyta gŵydd adeg y Nadolig?",
+         "Oeddent, am ganrifoedd. Bwyd y cyfoethog oedd y twrci, ac ni chymerodd le’r ŵydd yng nghefn gwlad Cymru tan ail hanner y 1900au. Mewn rhai rhannau gŵydd oedd y cinio Nadolig o hyd yn y 1980au."),
+    ],
+}

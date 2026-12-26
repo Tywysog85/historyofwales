@@ -505,6 +505,9 @@ EXTRA = {
            "Welsh cakes on the bakestone", "Pice ar y maen"),
     "Bara Brith (3320696816).jpg": ("zingyyellow...!", "CC BY 2.0", "https://creativecommons.org/licenses/by/2.0/",
            "Bara brith, sliced for tea", "Bara brith, wedi’i sleisio at y te"),
+    # Goose blood tart, 26 December 2026 (src/lr_goose_blood_tart.py)
+    "BrEcOnBUFFpair.jpg": ("Breconbuffbreeder", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",
+           "A goose and gander of the Brecon Buff, Wales’s own breed", "Gŵydd a chlacwydd o frid Brycheiniog, y Brecon Buff, brid Cymru ei hun"),
     # The seven discoveries of 22 December 2026 (src/lr_rossett_villa.py and the six beside it, all built with src/lrkit.py)
     "Pulford Brook - geograph.org.uk - 4273300.jpg": ("Dave Dunford", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
            "Pulford Brook, beside the Roman villa at Rossett", "Nant Pulford, wrth y fila Rufeinig yn yr Orsedd"),

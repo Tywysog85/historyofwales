@@ -85,6 +85,7 @@ CITES = dict([
     _fare("ber", "513455", "Aberffraw cakes", "cacennau ’Berffro", "‘Berffro Cakes", "Two, four and six ounces, pressed into a scallop shell, from Bryngwran.", "Dwy, pedair a chwe owns, wedi’u gwasgu i gragen fylchog, o Fryngwran."),
     _wales("abe", "aberffraw-biscuit", "Aberffraw biscuits", "cacennau Aberffraw"),
     _fare("gin", "513282", "gingerbread", "bara sinsir", "Gingerbread (Llanybyther, Carmarthenshire)", "From Llanybydder.", "O Lanybydder."),
+    _fare("gbt", "512968", "goose blood tart", "cacen waed gwyddau", "Goose Blood Tart", "From Trefeglwys, Montgomeryshire.", "O Drefeglwys, Sir Drefaldwyn."),
     _fare("cyf", "512811", "toffee", "cyflaith", "Cyflaith (Toffee)", "From Pennant, Montgomeryshire, with the account of Noson Gyflaith.", "O Bennant, Sir Drefaldwyn, gyda hanes Noson Gyflaith."),
 ])
 
@@ -292,6 +293,9 @@ _T = [
  ("|| From | Pennant, Montgomeryshire[[cyf]]", "|| O | Pennant, Sir Drefaldwyn[[cyf]]"),
  ("This makes enough for a houseful, so halve it for a family. Melt the sugar in the water over a low heat, stirring until every grain has gone, which takes twenty minutes or more. Take it off the heat and stir in the lemon juice and the softened butter. Then boil it briskly for about fifteen minutes, and do not stir. Test it by letting a teaspoonful fall into cold water. If it goes hard at once, it is done. Pour it on to a big buttered dish, and leave what sticks to the pan, because scraping it can turn the whole batch back to sugar. When it has cooled just enough to be handled safely, butter your hands well, take a piece and pull it, fold it and pull it again until it turns gold. Cut it up before it sets. Boiling sugar burns badly, so keep children away from the pan and let them join in for the pulling.",
   "Mae hyn yn ddigon i lond tŷ, felly gwnewch ei hanner i deulu. Toddwch y siwgr yn y dŵr dros wres isel, gan droi nes bod pob gronyn wedi mynd, sy’n cymryd ugain munud neu fwy. Tynnwch ef oddi ar y gwres a throi’r sudd lemwn a’r menyn meddal i mewn. Yna berwch ef yn ffyrnig am ryw bymtheg munud, a pheidio â’i droi. Profwch ef drwy ollwng llwy de ohono i ddŵr oer. Os yw’n caledu ar unwaith, mae’n barod. Tywalltwch ef ar ddysgl fawr wedi’i hiro â menyn, a gadael yr hyn sy’n glynu wrth y badell, oherwydd gall ei grafu droi’r cyfan yn ôl yn siwgr. Pan fydd wedi oeri ddigon i’w drin yn ddiogel, rhowch fenyn yn dda ar eich dwylo, cymryd darn a’i dynnu, ei blygu a’i dynnu eto nes iddo droi’n euraid. Torrwch ef cyn iddo setio. Mae siwgr berwedig yn llosgi’n ddrwg, felly cadwch blant draw oddi wrth y badell a gadael iddynt ymuno pan ddaw’n amser tynnu."),
+ ("One of the Christmas recipes Minwel Tibbott wrote down has a page of its own. It is the goose blood tart of Trefeglwys, Staylittle, Llanbrynmair and Llangurig in Montgomeryshire: blood boiled until it sets, rubbed into crumbs, mixed with currants, brown sugar, suet, spice and golden syrup, and baked between two layers of pastry.[[gbt]]",
+  "Mae gan un o’r ryseitiau Nadolig a gofnododd Minwel Tibbott ei thudalen ei hun. Cacen waed gwyddau Trefeglwys, Penffordd-las, Llanbryn-mair a Llangurig yn Sir Drefaldwyn yw hi: gwaed wedi’i ferwi nes iddo galedu, ei rwbio’n friwsion, ei gymysgu â chyrens, siwgr brown, siwet, sbeis a thriog melyn, a’i grasu rhwng dwy haen o grwst.[[gbt]]"),
+ ("-> story-goose-blood-tart.html | Goose blood tart: the recipe and its story", "-> story-goose-blood-tart.html | Cacen waed gwyddau: y rysáit a’i hanes"),
  ("-> story-welsh-christmas-customs.html | Noson Gyflaith and the old Welsh Christmas", "-> story-welsh-christmas-customs.html | Noson Gyflaith a hen Nadolig y Cymry"),
  ("-> story-the-leek.html | The leek, the emblem of Wales", "-> story-the-leek.html | Y genhinen, arwydd Cymru"),
  ("## Whose Recipe Is Right?", "## Rysáit Pwy Sy’n Iawn?"),
@@ -313,7 +317,7 @@ STORY = dict(id="welsh-recipes", era="modern", art="book", mins=20, figs=FIGS, p
   pEn=P_EN, pCy=P_CY)
 
 WIRE = {"welsh-recipes": dict(cy_slug="ryseitiau-cymreig", picture="c:Bara Brith (3320696816).jpg",
-    related=["traditional-welsh-food", "welsh-christmas-customs", "the-leek"], subjects=[], dwb=[],
+    related=["traditional-welsh-food", "goose-blood-tart", "welsh-christmas-customs", "the-leek"], subjects=[], dwb=[],
     refs=[
       (_B, "S. Minwel Tibbott", "Welsh Fare", "Welsh Folk Museum, 1976 (People’s Collection Wales)", "The village recipes on this page, and many more.", "Ryseitiau’r pentrefi ar y dudalen hon, a llawer mwy.", _WF),
       (_O, "Augusta Hall, Lady Llanover", "Good Cookery Illustrated", "London, 1867 (archive.org)", "Caws Wedi ei Bobi.", "Caws Wedi ei Bobi.", _LLA),

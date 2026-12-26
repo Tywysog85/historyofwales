@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Local food and custom pages** (26 Dec 2026, goose blood tart): the museum's Welsh Fare recipes are each a People's Collection Wales item (readable from the cloud); museum.wales itself only opens in the PC's built-in browser. Montgomeryshire Collections are on archive.org as plain text (`_djvu.txt`): grep them for parish customs, tithes and leases.
 - **Rebuilding a lost landscape for a 3D model** (25 Dec 2026, Epynt 1940): 1 m Welsh Government laser survey (OGL) + NLS six-inch maps laid on it; smooth later roads and platforms out with a Laplace fill; hand over 16-bit height PNG (value / 100 = m), buildings CSV, lines JSON. 1930s ploughed land: Land Utilisation Survey (non-commercial only). Scripts `/mnt/project-files/3d-reviews/epynt-1940/plan-25dec/how/`.
 Added 23–25 Dec (full text archive lines 3881–3918):
 - Wiring: new `import people2X` pairs go straight after the latest one, not at the end of `src/people2.py`; cite keys only small letters, figures, hyphens; a woven page shows only its woven text (test with `five`); daily Facebook-subject batches use their own prefix (`fbs<day>`); mixed-kind grows use `tools/page_lines.py <kind> <id>` and WOVEN `<kind>:<id>`; pages as `(en, cy)` pairs (`src/lr_jerry_the_tyke.py`).
