@@ -595,7 +595,7 @@ add("Q11135409", "later", "The Prichard family, Welsh gentry", "Teulu Prichard, 
 add("Q3403319", "later", "Sir Rice Mansel", "Syr Rice Mansel", "1520s–1530s",
     "A Tudor courtyard house dressed as a castle, above Oxwich Bay.", "Tŷ cwrt Tuduraidd ar wedd castell, uwchben Bae Oxwich.", ["place-oxwich-castle.html"])
 add("Q7983096", "later", "The de la Bere family", "Teulu de la Bere", "13th–14th century",
-    "A fortified manor looking over the Llwchwr estuary.", "Maenor gaerog yn edrych dros aber afon Llwchwr.",
+    "A fortified manor looking over the Loughor estuary.", "Maenor gaerog yn edrych dros aber afon Llwchwr.",
     ["place-weobley-castle.html", "person-rhys-ap-thomas.html"])
 add("Q15199454", "later", "The bishops of Llandaff", "Esgobion Llandaf", "13th century", "", "",
     ["place-llandaff-bishops-palace.html", "place-llandaf.html"])

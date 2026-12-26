@@ -1282,6 +1282,7 @@ LONG["town-pontypridd"] = dict(rich=True, en=[
     "-> story-cardiff-last-trolleybus-1970.html | Cardiff’s last trolleybus, 1970",
     "-> story-dr-richard-griffiths-rhondda-coal.html | Dr Richard Griffiths and his tramroad",
     "-> story-fireman-sam-tan-wales.html | Fireman Sam: how Wales gave the world Sam Tân",
+    "-> story-leighton-rees-darts-champion.html | Leighton Rees, the first darts champion of the world",
 ], cy=[
     "Mae Pontypridd yn enwog am y bont a gododd William Edwards ym Mhont-y-tŷ-pridd, ac yma yn 1856 yr ysgrifennodd Evan James a’i fab James James Hen Wlad Fy Nhadau, anthem genedlaethol Cymru.[[cite:pv-wedwards-dwb,pi-ejames-dwb,g08-bbc-anthem]]",
     "|| Yr Hen Bont | cytundeb 1746, gorffen 1756[[cite:pv-wedwards-dwb,g61-cadw-pontypridd]]",
@@ -1327,6 +1328,7 @@ LONG["town-pontypridd"] = dict(rich=True, en=[
     "-> story-cardiff-last-trolleybus-1970.html | Bws troli olaf Caerdydd, 1970",
     "-> story-dr-richard-griffiths-rhondda-coal.html | Dr Richard Griffiths a’i dramffordd",
     "-> story-fireman-sam-tan-wales.html | Sam Tân: arwr Pontypandy",
+    "-> story-leighton-rees-darts-champion.html | Leighton Rees, pencampwr dartiau cyntaf y byd",
 ])
 
 LONG["town-aberdare"] = dict(rich=True, en=[
@@ -1448,6 +1450,7 @@ LONG["town-tonypandy"] = dict(rich=True, en=[
     "The writer Rhys Davies was born at Clydach Vale nearby, the son of a Tonypandy grocer, and Tommy Farr, the Tonypandy Terror, went the full fifteen rounds with Joe Louis for the world heavyweight title in 1937.[[cite:pm-rdav-nlw,pm-tfar-hof,pm-tfar-rct]]",
     "-> story-dinas-colliery-explosion-1879.html | The Dinas Colliery explosion, 1879",
     "-> story-fireman-sam-tan-wales.html | Fireman Sam: how Wales gave the world Sam Tân",
+    "-> story-glyndwr-michael-man-who-never-was.html | Glyndwr Michael, The Man Who Never Was",
 ], cy=[
     "Cymerodd Tonypandy, yn y Rhondda Fawr, ei henw o bandy a thyfodd yn fan siopa a chwrdd prysur i’r pentrefi glofaol o’i chwmpas. Yn 1910 safodd ei glowyr gyda’i gilydd yn un o anghydfodau mawr hanes Cymru.[[cite:g08-rct-tonypandy,g08-bbc-tonypandyblog]]",
     "|| Pandy | 1738[[cite:g08-rct-tonypandy]]",
@@ -1463,6 +1466,7 @@ LONG["town-tonypandy"] = dict(rich=True, en=[
     "Ganed y llenor Rhys Davies yng Nghwm Clydach gerllaw, yn fab i groser o Donypandy, ac aeth Tommy Farr, y Tonypandy Terror, y pymtheg rownd llawn gyda Joe Louis am deitl pwysau trwm y byd yn 1937.[[cite:pm-rdav-nlw,pm-tfar-hof,pm-tfar-rct]]",
     "-> story-dinas-colliery-explosion-1879.html | Tanchwa Glofa Dinas, 1879",
     "-> story-fireman-sam-tan-wales.html | Sam Tân: arwr Pontypandy",
+    "-> story-glyndwr-michael-man-who-never-was.html | Glyndwr Michael, Y Dyn Na Fu Erioed",
 ])
 
 LONG["town-treorchy"] = dict(rich=True, en=[
@@ -1609,6 +1613,7 @@ LONG["town-mountain-ash"] = dict(rich=True, en=[
     "-> story-nos-galan-races.html | Nos Galan: the race that ran into the New Year",
     "## Elaine Morgan",
     "The writer and evolutionary theorist Elaine Morgan made her home in Mountain Ash, and in March 2022 a statue of her was unveiled in the town, the second raised by Monumental Welsh Women.[[cite:g08-bbc-elainemorgan,g08-guardian-mww,pm-emor-dwb]]",
+    "-> story-leighton-rees-darts-champion.html | Leighton Rees, the first darts champion of the world",
 ], cy=[
     "Tyfodd Aberpennar, wrth aber y Pennar yng nghwm Cynon, yn hen blwyf Llanwynno, plwyf Guto Nyth Brân, rhedwr mawr Cymru’r ddeunawfed ganrif. Bob Nos Galan mae ras ffordd Nos Galan yn dal i dynnu tyrfaoedd mawr.[[cite:g08-cvhs-ma,g09-dwb-guto]]",
     "|| Bwrdd Iechyd Lleol | 1867[[cite:g08-cvhs-ma]]",
@@ -1625,6 +1630,7 @@ LONG["town-mountain-ash"] = dict(rich=True, en=[
     "-> story-nos-galan-races.html | Nos Galan: y ras a redodd i’r Flwyddyn Newydd",
     "## Elaine Morgan",
     "Gwnaeth yr awdur a’r ddamcaniaethwraig esblygiad Elaine Morgan ei chartref yn Aberpennar, ac ym mis Mawrth 2022 dadorchuddiwyd cerflun ohoni yn y dref, yr ail a godwyd gan Monumental Welsh Women.[[cite:g08-bbc-elainemorgan,g08-guardian-mww,pm-emor-dwb]]",
+    "-> story-leighton-rees-darts-champion.html | Leighton Rees, pencampwr dartiau cyntaf y byd",
 ])
 
 LONG["town-ferndale"] = dict(rich=True, en=[
@@ -1799,6 +1805,7 @@ LONG["town-merthyr-tydfil"] = dict(rich=True, en=[
     "## Merthyr’s people",
     "Joseph Parry, whose hymn tune Aberystwyth has become a classic, was born in Merthyr on 21 May 1841. John Hughes of Merthyr built ironworks in the Donets basin and the town of Hughesoffka, named after him, Samuel Griffith of Merthyr became chief justice of Queensland, and in 1900 the town sent Keir Hardie to Parliament, the first Labour member from Wales.[[cite:pi-jpar-dwb,pi-jhughes-dwb,pi-sgrif-dwb,ic-agor-time]]",
     "-> story-alan-david-actor.html | Alan David, the Merthyr actor",
+    "-> story-richard-davies-actor-dowlais.html | Richard Davies, actor from Dowlais",
 ], cy=[
     "Mae Merthyr Tudful yn cymryd ei henw oddi wrth Tudful, merch y Brenin Brychan. Gwnaeth ei phedwar gwaith haearn mawr hi’n dref fwyaf Cymru rhwng 1800 a 1860, a daeth Dowlais yn waith haearn mwyaf y byd.[[cite:g09-morgan-placenames,g09-mw-rhydycar,cadw-dowlais]]",
     "|| Gwaith Haearn Dowlais | 1759[[cite:mr-ggat]]",
@@ -1817,6 +1824,7 @@ LONG["town-merthyr-tydfil"] = dict(rich=True, en=[
     "## Pobl Merthyr",
     "Ganed Joseph Parry, y daeth ei emyn-dôn Aberystwyth yn glasur, ym Merthyr ar 21 Mai 1841. Cododd John Hughes o Ferthyr waith haearn ym masn Donets a thref Hughesoffka, a enwyd ar ei ôl, daeth Samuel Griffith o Ferthyr yn brif ustus Queensland, ac yn 1900 anfonodd y dref Keir Hardie i’r Senedd, yr aelod Llafur cyntaf o Gymru.[[cite:pi-jpar-dwb,pi-jhughes-dwb,pi-sgrif-dwb,ic-agor-time]]",
     "-> story-alan-david-actor.html | Alan David, yr actor o Ferthyr",
+    "-> story-richard-davies-actor-dowlais.html | Richard Davies, actor o Ddowlais",
 ])
 
 LONG["town-aberfan"] = dict(rich=True, en=[
@@ -1860,6 +1868,7 @@ LONG["town-dowlais"] = dict(rich=True, en=[
     "Charlotte married the ironmaster Josiah John Guest in 1833 and took an active part in the works and in the welfare of its people. Within days of coming to Dowlais she began to learn Welsh, and her Mabinogion, the old Welsh stories in English, began to appear in 1838 and came out together in three volumes in 1849.[[cite:pi-cguest-dwb]]",
     "## Gwyn Alf Williams",
     "The historian Gwyn Alf Williams was born at Pen-y-wern in Dowlais in 1925.[[cite:pm-gaw-dwb]]",
+    "-> story-richard-davies-actor-dowlais.html | Richard Davies, actor from Dowlais",
 ], cy=[
     "Ar y bryn uwchben Merthyr, Dowlais oedd cartref gwaith haearn mwyaf y byd yn y bedwaredd ganrif ar bymtheg. Helpodd y Fonesig Charlotte Guest i redeg y gwaith ac, o’i chartref yma, rhoddodd y Mabinogion yn Saesneg i’r byd.[[cite:cadw-dowlais,pi-cguest-dwb]]",
     "|| Sefydlu’r gwaith haearn | 1759[[cite:mr-ggat]]",
@@ -1873,6 +1882,7 @@ LONG["town-dowlais"] = dict(rich=True, en=[
     "Priododd Charlotte y meistr haearn Josiah John Guest yn 1833 a chymryd rhan weithgar yn y gwaith ac yn lles ei bobl. O fewn dyddiau i ddod i Ddowlais dechreuodd ddysgu Cymraeg, a dechreuodd ei Mabinogion, yr hen straeon Cymraeg yn Saesneg, ymddangos yn 1838 a daethant allan gyda’i gilydd mewn tair cyfrol yn 1849.[[cite:pi-cguest-dwb]]",
     "## Gwyn Alf Williams",
     "Ganed yr hanesydd Gwyn Alf Williams ym Mhen-y-wern, Dowlais, yn 1925.[[cite:pm-gaw-dwb]]",
+    "-> story-richard-davies-actor-dowlais.html | Richard Davies, actor o Ddowlais",
 ])
 
 LONG["town-treharris"] = dict(rich=True, en=[
@@ -2019,6 +2029,7 @@ LONG["town-bargoed"] = dict(rich=True, en=[
     "The Hanbury Road English Baptist chapel was built in 1906 to hold a thousand people, at a cost of £3,000. It is listed Grade II* as a remarkably complete chapel of the early twentieth century, keeping its very large organ and all its furnishings.[[cite:g09-cadw-hanbury]]",
     "## People of Bargoed",
     "The composer Alun Hoddinott was born in Bargoed, and Morgan Phillips, who was brought up here and left school at twelve to work at a colliery, rose to be general secretary of the Labour Party.[[cite:pm-ahod-dwb,g09-dwb-phillips]]",
+    "-> story-glyndwr-michael-man-who-never-was.html | Glyndwr Michael, The Man Who Never Was",
 ], cy=[
     "Mae Bargod yn cymryd ei enw o afon Bargod, enw a olygai ffin neu gyffin i ddechrau; yn llawn Pont-aber-Bargod ydyw, y bont lle mae’r Bargod yn llifo i afon Rhymni. Dechreuwyd suddo am lo yma yn 1897, ac erbyn 1910 y lofa oedd y fwyaf yng nghwm Rhymni.[[cite:g09-morgan-placenames,g09-coflein-bargoed]]",
     "|| Cwblhau siafftiau’r lofa | 1903[[cite:g09-coflein-bargoed]]",
@@ -2032,6 +2043,7 @@ LONG["town-bargoed"] = dict(rich=True, en=[
     "Codwyd capel Bedyddwyr Saesneg Hanbury Road yn 1906 i ddal mil o bobl, ar gost o £3,000. Mae’n rhestredig Gradd II* fel capel hynod gyflawn o ddechrau’r ugeinfed ganrif, sydd wedi cadw’i organ fawr iawn a’i holl gelfi.[[cite:g09-cadw-hanbury]]",
     "## Pobl Bargod",
     "Ganed y cyfansoddwr Alun Hoddinott ym Margod, a chododd Morgan Phillips, a fagwyd yma ac a adawodd yr ysgol yn ddeuddeg oed i weithio mewn glofa, i fod yn ysgrifennydd cyffredinol y Blaid Lafur.[[cite:pm-ahod-dwb,g09-dwb-phillips]]",
+    "-> story-glyndwr-michael-man-who-never-was.html | Glyndwr Michael, Y Dyn Na Fu Erioed",
 ])
 
 LONG["town-blackwood"] = dict(rich=True, en=[
@@ -2138,6 +2150,7 @@ LONG["town-tredegar"] = dict(rich=True, en=[
     "Aneurin Bevan was born at 32 Charles Street on 15 November 1897 and began work underground in 1911. When he built the National Health Service he told the Medical Aid Society: ‘You have shown us the way and by your very efficiency you have brought about your own cessation.’[[cite:pm-abev-dwb,g09-conv-tredegar]]",
     "## The great block of coal",
     "At the Yard Level John Jones, Colier Mawr, cut the largest block of coal ever mined, for the Great Exhibition of 1851. The block originally weighed 20 tons. A five-ton piece broke off during transport, and the remaining 15 tons were put on display at Bedwellty Park, where it can still be seen.[[cite:g09-bg-homfray,rv8-cadw-coalblock]]",
+    "-> story-samuel-ellis-ellis-island.html | Samuel Ellis and Ellis Island",
 ], cy=[
     "Tyfodd Tredegar o Waith Haearn Tredegar, a sefydlwyd yn 1801 ar dir a gafwyd ar brydles gan Syr Charles Morgan o Barc Tredegar ac a enwyd er anrhydedd iddo, ac erbyn 1841 cyflogai’r gwaith fwy na 2,700 o bobl. Dechreuodd y Cylch yn ei chanol fel sgwâr ar ddechrau’r bedwaredd ganrif ar bymtheg.[[cite:g09-bg-homfray,g09-cadw-tredegarclock]]",
     "|| Ffwrnais chwyth gyntaf | 1801[[cite:g09-bg-homfray]]",
@@ -2152,6 +2165,7 @@ LONG["town-tredegar"] = dict(rich=True, en=[
     "Ganed Aneurin Bevan yn 32 Charles Street ar 15 Tachwedd 1897 a dechreuodd weithio dan ddaear yn 1911. Pan gododd y Gwasanaeth Iechyd Gwladol dywedodd wrth y Gymdeithas Cymorth Meddygol: ‘Chi a ddangosodd y ffordd i ni, a thrwy eich effeithlonrwydd eich hunain daethoch â’ch diwedd eich hunain.’[[cite:pm-abev-dwb,g09-conv-tredegar]]",
     "## Y talp mawr o lo",
     "Yn Lefel yr Iard torrodd John Jones, y Colier Mawr, y talp mwyaf o lo a gloddiwyd erioed, ar gyfer Arddangosfa Fawr 1851. Pwysai’r talp ugain tunnell yn wreiddiol. Torrodd darn pum tunnell i ffwrdd wrth ei gludo, a gosodwyd y pymtheg tunnell oedd yn weddill i’w dangos ym Mharc Bedwellte, lle mae i’w weld o hyd.[[cite:g09-bg-homfray,rv8-cadw-coalblock]]",
+    "-> story-samuel-ellis-ellis-island.html | Samuel Ellis ac Ynys Ellis",
 ])
 
 LONG["town-ebbw-vale"] = dict(rich=True, en=[
@@ -2283,6 +2297,7 @@ LONG["town-pontypool"] = dict(rich=True, en=[
     "## The town today",
     "From iron and tinplate to rugby, politics and the cinema, the people of this small town on the Afon Lwyd have made their mark on Wales and on the world. Walk down Crane Street today, past the chapel where Thomas Thomas preached, through the gates of the Hanburys’ park and up to the Shell Grotto, and you walk through three hundred years of that story. The furnaces and forges are gone, but the town that made the first tinplate in Britain, that marched for the vote in 1839 and that gave Wales its most famous front row still stands proud in its valley below Mynydd Maen. Come and see it for yourself.",
     "-> story-terry-cobner-pontypool-captain.html | Terry Cobner, captain of Pontypool",
+    "-> story-william-jones-monmouth-almshouses.html | William Jones and the Monmouth almshouses",
 ], cy=[
     "Bu Pont-y-pŵl yn fro haearn ers oes y Rhufeiniaid. Cymerodd Richard Hanbury waith haearn bychan yma yn 1578, a chododd yr Hanburys ffortiwn y dref ar haearn a thunplat, gan gadw’r gwaith hyd 1860.[[cite:g09-coflein-pontypool]]",
     "|| Gwaith haearn Hanbury | 1578[[cite:g09-coflein-pontypool]]",
@@ -2326,6 +2341,7 @@ LONG["town-pontypool"] = dict(rich=True, en=[
     "## Y dref heddiw",
     "O haearn a thunplat i rygbi, gwleidyddiaeth a’r sinema, mae pobl y dref fach hon ar yr Afon Lwyd wedi gadael eu hôl ar Gymru ac ar y byd. Cerddwch i lawr Crane Street heddiw, heibio i’r capel lle pregethai Thomas Thomas, drwy byrth parc yr Hanburys ac i fyny at y Groto Cregyn, ac rydych yn cerdded drwy dri chan mlynedd o’r hanes hwnnw. Mae’r ffwrneisi a’r gefeiliau wedi mynd, ond mae’r dref a wnaeth y tunplat cyntaf ym Mhrydain, a orymdeithiodd dros y bleidlais yn 1839 ac a roddodd i Gymru ei rheng flaen enwocaf yn dal i sefyll yn falch yn ei chwm islaw Mynydd Maen. Dewch i’w gweld drosoch eich hun.",
     "-> story-terry-cobner-pontypool-captain.html | Terry Cobner, capten Pont-y-pŵl",
+    "-> story-william-jones-monmouth-almshouses.html | William Jones ac elusendai Trefynwy",
 ])
 
 
@@ -2406,6 +2422,7 @@ LONG["town-monmouth"] = dict(rich=True, en=[
     "## Nelson and Charles Rolls",
     "Admiral Nelson is among the famous names linked with the town, and Charles Rolls, co-founder of the Rolls-Royce car firm, who grew up at the Hendre nearby, has his statue in Agincourt Square.[[cite:g09-ggat-wye011,g09-cadw-shirehall-mon]]",
     "-> story-christmas-truce-1914-wales.html | The Christmas truce of 1914 and the postman from Monmouth",
+    "-> story-william-jones-monmouth-almshouses.html | William Jones and the Monmouth almshouses",
 ], cy=[
     "Credir mai Trefynwy, lle mae Gwy a Mynwy’n cwrdd, oedd y gaer Rufeinig Blestium. Sefydlodd William fitz Osbern ei chastell cyn 1071, a than Ddeddf Uno 1535 daeth Trefynwy’n dref sirol sir newydd Fynwy.[[cite:g09-ggat-wye011,g09-cadw-monmouthcastle]]",
     "|| Castell | cyn 1071[[cite:g09-ggat-wye011]]",
@@ -2420,6 +2437,7 @@ LONG["town-monmouth"] = dict(rich=True, en=[
     "## Nelson a Charles Rolls",
     "Mae’r Llyngesydd Nelson ymhlith yr enwau enwog sy’n gysylltiedig â’r dref, ac mae cerflun o Charles Rolls, cyd-sylfaenydd cwmni ceir Rolls-Royce, a fagwyd yn yr Hendre gerllaw, yn Sgwâr Agincourt.[[cite:g09-ggat-wye011,g09-cadw-shirehall-mon]]",
     "-> story-christmas-truce-1914-wales.html | Cadoediad Nadolig 1914 a’r postmon o Drefynwy",
+    "-> story-william-jones-monmouth-almshouses.html | William Jones ac elusendai Trefynwy",
 ])
 
 LONG["town-abergavenny"] = dict(rich=True, en=[
@@ -2496,6 +2514,8 @@ LONG["town-chepstow"] = dict(rich=True, en=[
     "## The gateway of Wales",
     "The old castle has found new work in our own time. In 2013 its walls became a film set for the fiftieth anniversary of Doctor Who, when David Tennant and Matt Smith filmed there while the castle stayed open to visitors.[[cite:fin3-argus-chepstow]] And when the Church in Wales chose a new archbishop, it was at Chepstow that its Electoral College met and elected Cherry Vann, Bishop of Monmouth, the first woman to lead the Church in Wales.[[cite:g14-bbc-vann2025]]",
     "Chepstow stands where Wales begins. Travellers from England have crossed the Wye under its castle for centuries, and the town has seen the kings of Gwent, the Marshals and the Herberts, Jasper and Harri Tudur, Kemeys and Cromwell, Turner and Brunel. It has kept its walls, its gate and its great castle on the cliff, and it greets everyone who comes into Wales by this road with one of the first Norman stone castles in Wales, standing proud above the river.",
+    "-> story-william-the-conqueror-and-wales.html | William the Conqueror and Wales",
+    "-> story-jack-anthony-grand-national-jockey.html | Jack Anthony, three times winner of the Grand National",
 ], cy=[
     "Saif Cas-gwent, castell Gwent, ar dro yn afon Gwy, sy’n llifo mewn hanner cylch o gwmpas y dref a’i chastell. Striguil oedd enw ei harglwyddiaeth Normanaidd.[[cite:g09-ggat-wye003]]",
     "|| Dechrau’r castell | 1067[[cite:g09-cadw-chepstow]]",
@@ -2542,6 +2562,8 @@ LONG["town-chepstow"] = dict(rich=True, en=[
     "## Porth Cymru",
     "Mae’r hen gastell wedi cael gwaith newydd yn ein hoes ni. Yn 2013 daeth ei furiau’n set ffilm ar gyfer hanner canmlwyddiant Doctor Who, pan fu David Tennant a Matt Smith yn ffilmio yno tra oedd y castell ar agor i ymwelwyr.[[cite:fin3-argus-chepstow]] A phan ddewisodd yr Eglwys yng Nghymru archesgob newydd, yng Nghas-gwent y cyfarfu ei Choleg Etholiadol ac ethol Cherry Vann, Esgob Mynwy, y fenyw gyntaf i arwain yr Eglwys yng Nghymru.[[cite:g14-bbc-vann2025]]",
     "Saif Cas-gwent lle mae Cymru’n dechrau. Mae teithwyr o Loegr wedi croesi’r Gwy dan ei chastell ers canrifoedd, ac mae’r dref wedi gweld brenhinoedd Gwent, y Marshaliaid a’r Herbertiaid, Siasbar a Harri Tudur, Kemeys a Cromwell, Turner a Brunel. Mae wedi cadw ei muriau, ei phorth a’i chastell mawr ar y clogwyn, ac mae’n cyfarch pawb sy’n dod i Gymru ar hyd y ffordd hon ag un o’r cestyll carreg Normanaidd cyntaf yng Nghymru, yn sefyll yn falch uwchben yr afon.",
+    "-> story-william-the-conqueror-and-wales.html | Gwilym Goncwerwr a Chymru",
+    "-> story-jack-anthony-grand-national-jockey.html | Jack Anthony, enillydd y Grand National deirgwaith",
 ])
 
 LONG["town-caerleon"] = dict(rich=True, en=[

@@ -426,7 +426,7 @@ _s("cb06-brut-1217", "Brut y Tywysogion", "Brut y Tywysogion", "Brut y Tywysogio
    "the English settlers so that they had no hope of returning, and placed Welshmen to dwell in the lands.",
    "Arweiniodd Llywelyn ei fyddin i Ŵyr dros y Mynydd Du; daeth Reginald de Breos gyda chwe marchog i’w roi ei hun yn nwylo "
    "Llywelyn; yn ddiweddarach y flwyddyn honno chwalodd Rhys Gryg gastell Sein Henydd a holl gestyll Gŵyr, gyrrodd allan y "
-   "gwladychwyr Saesneg fel nad oedd gobaith iddynt ddychwelyd, a gosododd Gymry i fyw yn y tiroedd.",
+   "gwladychwyr o Loegr fel nad oedd gobaith iddynt ddychwelyd, a gosododd Gymry i fyw yn y tiroedd.",
    _AO + "brutytywysogiono00cara")
 _s("cb06-brut-1221", "Brut y Tywysogion", "Brut y Tywysogion", "Brut y Tywysogion, s.a. 1221, pp. 310–311", *_BRUT,
    "About the feast of St Nicholas, John de Breos repaired the castle of Abertawe and Sein Henydd ‘by the permission and "
@@ -446,7 +446,7 @@ _s("cb06-lloyd-gower", "Lloyd, History of Wales", "Lloyd, Hanes Cymru", "A Histo
    "Cyn y Normaniaid, ‘nid oedd Abertawe, yn ôl pob tebyg, ond darn o dywod, cynefin gwylan a chwtiad’; dengys ei ffurfiau "
    "Saesneg cynnar, Sweinesie, Sweynesia, Sweynese, mai ‘ey’ (ynys) rhyw Sweyn o Norseman yw’r enw, nid ‘swan’ na ‘sea’; "
    "Hywel ap Goronwy a ddaliai Ŵyr, ac wedi ei farw rhoddodd Harri I ef i’w gyfaill Iarll Henry o Warwick, ‘a osododd ganol yr "
-   "arglwyddiaeth yn aber Tawe a thrwy hynny sefydlu Abertawe’; newidiodd gwladychwyr Saesneg yr hanner deheuol, a thyfodd y "
+   "arglwyddiaeth yn aber Tawe a thrwy hynny sefydlu Abertawe’; newidiodd gwladychwyr o Loegr yr hanner deheuol, a thyfodd y "
    "gwahaniaeth rhwng Gŵyr Gymraeg a Gŵyr Saesneg; bu farw’r Iarll Henry yn 1119 a’i ddilyn gan ei fab Roger.",
    _AO + "historyofwalesfr02lloyuoft")
 _s("cb06-lloyd-swansea-wars", "Lloyd, History of Wales", "Lloyd, Hanes Cymru",
@@ -878,7 +878,7 @@ LONG["swansea-castle"] = dict(
         "|| Gwarchodir | Rhestredig Gradd I, a henebion cofrestredig GM012 a GM441[[cite:cb06-cadw-lb-swansea,cb06-cadw-sam-swansea,cb06-cadw-sam-oldcastle]]",
         "## Abertawe",
         "Cyn i’r Normaniaid ddod, ysgrifennodd J. E. Lloyd, nid oedd y fan lle saif Abertawe, yn ôl pob tebyg, ond darn o dywod, ‘cynefin gwylan a chwtiad’.[[cite:cb06-lloyd-gower]] Mae ei henw Saesneg yn hŷn na’r castell. Dengys y sillafiadau cynnar, Sweinesie a Sweynese, mai ‘ey’, ynys neu draeth, morwr Norseg o’r enw Sweyn ydoedd, ac nad oes a wnelo ddim ag elyrch na’r môr.[[cite:cb06-lloyd-gower]] Mae’r enw Cymraeg yn adrodd stori symlach. Ysgrifennodd Gerallt Gymro mai Abertawe y gelwid castell ‘Sweynsei’ yn Gymraeg, ‘cwymp afon Tawe i’r môr’.[[cite:cb06-gir-swansea]]",
-        "Tir Cymreig oedd Gŵyr, rhan o deyrnas Deheubarth. Wedi i’r Normaniaid dorri i mewn i’r de, Hywel ap Goronwy a ddaliai Ŵyr am gyfnod, ac wedi ei farw rhoddodd Harri I hi i’w gyfaill Henry de Beaumont, Iarll Warwick.[[cite:cb06-lloyd-gower]] Mae Cadw yn dyddio’r rhodd i tua 1106.[[cite:cb06-cadw-sam-swansea]] ‘Gosododd yr iarll ganol yr arglwyddiaeth yn aber Tawe a thrwy hynny sefydlu Abertawe’. Daeth gwladychwyr Saesneg i hanner deheuol Gŵyr, ac felly y tyfodd y gwahaniaeth, a barhaodd am ganrifoedd, rhwng Gŵyr Gymraeg yn y bryniau a Gŵyr Saesneg ar y penrhyn.[[cite:cb06-lloyd-gower]]",
+        "Tir Cymreig oedd Gŵyr, rhan o deyrnas Deheubarth. Wedi i’r Normaniaid dorri i mewn i’r de, Hywel ap Goronwy a ddaliai Ŵyr am gyfnod, ac wedi ei farw rhoddodd Harri I hi i’w gyfaill Henry de Beaumont, Iarll Warwick.[[cite:cb06-lloyd-gower]] Mae Cadw yn dyddio’r rhodd i tua 1106.[[cite:cb06-cadw-sam-swansea]] ‘Gosododd yr iarll ganol yr arglwyddiaeth yn aber Tawe a thrwy hynny sefydlu Abertawe’. Daeth gwladychwyr o Loegr i hanner deheuol Gŵyr, ac felly y tyfodd y gwahaniaeth, a barhaodd am ganrifoedd, rhwng Gŵyr Gymraeg yn y bryniau a Gŵyr Saesneg ar y penrhyn.[[cite:cb06-lloyd-gower]]",
         "## Y castell cyntaf",
         "Dewisodd yr iarll ei safle’n dda. Safai’r castell ar grib o raean, ac afon Tawe fordwyol islaw iddo i’r dwyrain, lle rhed y Strand heddiw. Oddi yno rheolai’r groesfan isaf ar yr afon, y brif ffordd o’r dwyrain i’r gorllewin ar draws de Cymru, a harbwr da.[[cite:cb06-cadw-sam-oldcastle,cb06-cadw-sam-swansea]] Mwnt a beili oedd y castell cyntaf, twmpath pridd a buarth â ffens bren. Nid oes dim ohono’n sefyll heddiw, ond mae cloddio wedi dod o hyd i ochr orllewinol ei ffos ddofn, i’r gogledd o’r olion a welwn yn awr.[[cite:cb06-cadw-sam-oldcastle]]",
         "## Gruffudd ap Rhys yn taro",
