@@ -1,0 +1,21 @@
+# -*- coding: utf-8 -*-
+"""In Brief boxes for three pages grown to ten minutes on 26 December 2026 (batch v27e): Saint Erfyl of Llanerfyl,
+Saint Eurgain of Northop, and Evan James and James James. Every fact is from the woven text in src/woven_v27e.py."""
+
+BRIEF = {
+    "person-erfyl.html": dict(
+        en="Erfyl is the holy woman of Llanerfyl, in the vale of the Banwy in Caereinion, Powys, the only church in Wales dedicated to her. Her feast is on 6 July in the Welsh calendars from the fifteenth century, and Lewis Glyn Cothi called her ‘Urvul ddoeth’, wise Erfyl. Her parish held her to be a daughter of Saint Padarn and took the stone of Rustece, a girl of thirteen buried in the fifth or sixth century, for her grave. Her church, recorded in 1254 and rebuilt in 1870, keeps a fifteenth-century shrine and reliquary, and her holy well gave water for the parish baptisms.",
+        cy="Erfyl yw santes Llanerfyl, yn nyffryn Banwy yng Nghaereinion, Powys, yr unig eglwys yng Nghymru a gysegrwyd iddi. Mae ei gŵyl ar 6 Gorffennaf yng nghalendrau Cymru o’r bymthegfed ganrif, a galwodd Lewys Glyn Cothi hi’n ‘Urvul ddoeth’. Credai ei phlwyf ei bod yn ferch i Sant Padarn, a chymerai garreg Rustece, merch dair ar ddeg oed a gladdwyd yn y bumed neu’r chweched ganrif, yn garreg ei bedd. Mae ei heglwys, a gofnodwyd yn 1254 ac a ailgodwyd yn 1870, yn cadw cysegrfa a chreirfa o’r bymthegfed ganrif, a rhoddai ei ffynnon sanctaidd ddŵr i fedyddiadau’r plwyf.",
+        about=dict(jobTitle="Saint", events=[("Llanerfyl recorded as Capella de Llanuruyl", "1254", "Llanerfyl"), ("Old church rebuilt", "1870", "Llanerfyl")],
+                   alternateName=["Eurfyl", "Erful", "Urful"], homeLocation=["Llanerfyl"])),
+    "person-eurgain.html": dict(
+        en="Eurgain was a daughter of Maelgwn Gwynedd, king of Gwynedd, and sister of King Rhun, and the wife of Elidyr Mwynfawr of the Men of the North, carried with him on the horse Du y Moroedd in the Triads. She is the saint of Llaneurgain, Northop in Flintshire, where her feast is kept with Saint Peter’s on 29 June. Her church, recorded in 1254 and 1291, has a Perpendicular tower dated 1571 and the effigies of Ithel ap Bleddyn and Leucu, who died in 1382, and Cadw lists it in Grade I.",
+        cy="Roedd Eurgain yn ferch i Faelgwn Gwynedd, brenin Gwynedd, ac yn chwaer i’r Brenin Rhun, ac yn wraig i Elidyr Mwynfawr o Wŷr y Gogledd, a gariwyd gydag ef ar y march Du y Moroedd yn y Trioedd. Hi yw santes Llaneurgain yn Sir y Fflint, lle cedwir ei gŵyl gyda gŵyl Pedr ar 29 Mehefin. Mae gan ei heglwys, a gofnodwyd yn 1254 a 1291, dŵr Perpendicwlar â’r dyddiad 1571 a delwau Ithel ap Bleddyn a Leucu, a fu farw yn 1382, ac mae Cadw yn ei rhestru yn Radd I.",
+        about=dict(jobTitle="Saint", events=[("Northop church tower completed", "1571", "Northop")],
+                   alternateName=["Eurgen"], homeLocation=["Northop"])),
+    "person-evan-james.html": dict(
+        en="Evan James (1809–1878), a weaver of Pontypridd, wrote the words of Hen Wlad Fy Nhadau, and his son James James (1833–1902), a harpist, wrote the tune in January 1856, naming it Glan Rhondda. Elizabeth John first sang it in Capel Tabor, Maesteg; Owain Alaw printed it in Gems of Welsh Melody in 1860, and Llew Llwyfo sang it at Chester in 1866. On 16 December 1905 it became the first anthem sung before an international match, and in 1930 a memorial by Sir William Goscombe John was unveiled in Ynysangharad Park.",
+        cy="Ysgrifennodd Evan James (1809–1878), gwehydd o Bontypridd, eiriau Hen Wlad Fy Nhadau, a chyfansoddodd ei fab James James (1833–1902), telynor, yr alaw yn Ionawr 1856, gan ei henwi’n Glan Rhondda. Elizabeth John a’i canodd gyntaf yng Nghapel Tabor, Maesteg; argraffodd Owain Alaw hi yn Gems of Welsh Melody yn 1860, a chanodd Llew Llwyfo hi yng Nghaer yn 1866. Ar 16 Rhagfyr 1905 hi oedd yr anthem gyntaf i’w chanu cyn gêm ryngwladol, ac yn 1930 dadorchuddiwyd cofeb gan Syr William Goscombe John ym Mharc Ynysangharad.",
+        about=dict(jobTitle="Poet and harpist", events=[("Hen Wlad Fy Nhadau composed", "1856-01", "Pontypridd"), ("First anthem sung before an international match", "1905-12-16", "Cardiff"), ("Memorial unveiled in Ynysangharad Park", "1930-07-23", "Pontypridd")],
+                   alternateName=["Ieuan ap Iago", "Iago ap Ieuan"], homeLocation=["Pontypridd"])),
+}
