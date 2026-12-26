@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-26", "Eight more early saints on their area pages", "Wyth sant cynnar arall ar dudalennau eu hardaloedd",
+     "Eight more early saints of Wales are now told on their area pages: Tenni of Llandenny and Tysoi of Llansoy on the Saints of Cardiff and Gwent, Gwrthwl of Llanwrthwl and Tyfalle of Llandefalle on the Saints of Brycheiniog, Gwenllwyfo of Llanwenllwyfo and Morhaiarn of Trewalchmai on the Saints of Anglesey, Samled of Llansamlet on the Saints of Gower, and Mynno of Moylgrove among the saints of north Pembrokeshire.",
+     "Mae wyth sant cynnar arall o Gymru bellach ar dudalennau eu hardaloedd: Tenni Llandenni a Tysoi Llansoe ar dudalen Saint Caerdydd a Gwent, Gwrthwl Llanwrthwl a Tyfalle Llandyfalle ar dudalen Saint Brycheiniog, Gwenllwyfo Llanwenllwyfo a Morhaiarn Trewalchmai ar dudalen Saint Môn, Samled Llansamlet ar dudalen Saint Gŵyr, a Mynno Trewyddel ymhlith saint gogledd Sir Benfro.",
+     "person-saints-of-cardiff-and-gwent.html"),
     ("2026-12-26", "Goose Blood Tart, the Christmas Treat of Four Montgomeryshire Villages", "Cacen Waed Gwyddau, Danteithfwyd Nadolig Pedwar Pentref ym Maldwyn",
      "A new long read: the sweet Christmas tart of Trefeglwys, Staylittle, Llanbrynmair and Llangurig, made with goose blood, currants and golden syrup and found nowhere else in Wales, with the recipe, the geese that paid the rent and the goose that broke a man out of prison.",
      "Darn hir newydd: cacen Nadolig felys Trefeglwys, Penffordd-las, Llanbryn-mair a Llangurig, o waed gwyddau, cyrens a thriog melyn, na chafwyd mohoni yn unman arall yng Nghymru, gyda’r rysáit, y gwyddau a dalai’r rhent a’r ŵydd a ryddhaodd ddyn o’r carchar.",
@@ -5541,6 +5545,7 @@ if WAITING:
 # The pages in each grouped line ("Thirty more pages made fuller"), listed under it on What’s new so each can be opened
 # (site check, 24 Nov 2026). Key: the line's link. Each page as its address, without /en/.
 GROUPS = {
+    "2026-12-26|person-saints-of-cardiff-and-gwent.html": ['people/saints-of-cardiff-and-gwent', 'people/saints-of-brycheiniog', 'people/saints-of-anglesey', 'people/saints-of-gower-and-glamorgan', 'people/saints-of-north-pembrokeshire'],
     '2026-12-25|person-llygad-gwr.html': ['people/elidir-sais', 'people/llygad-gwr', 'people/bleddyn-fardd', 'people/anian-bishop-of-bangor', 'places/gregynog', 'places/plas-yn-rhiw'],
     "2026-12-25|place-llyn-fawr.html": ['places/llyn-fawr', 'places/lliw-reservoirs'],
     "2026-12-24|text-red-delw.html": ['texts/red-nef', 'texts/red-tri-dyn', 'texts/red-awstin', 'texts/red-gildas', 'texts/red-diarhebion', 'texts/red-hwsmonaeth', 'texts/red-gramadeg', 'texts/red-llychlyn', 'texts/red-cronicl', 'texts/red-delw'],

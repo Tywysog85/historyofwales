@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Shared saint pages can be woven too** (26 Dec 2026): saints-of-brycheiniog, -gower-and-glamorgan, -north-pembrokeshire, -dyffryn-clwyd and -llandeilo-fawr show only `woven_v15c/v18c/v23j.py`, so top-ups in `saintpages_*.py` showed only in the summary. Find any base paragraph missing from its woven page: compare `person_long.LONG[id]["en"]` with `five.WOVEN["person:"+id]["en"]` (first 70 characters), then copy the (en, cy) pair into the woven list (three list formats: tuple lines, double-quoted tuples, separate EN and CY lists).
 - **Local food and custom pages** (26 Dec 2026, goose blood tart): the museum's Welsh Fare recipes are each a People's Collection Wales item (readable from the cloud); museum.wales itself only opens in the PC's built-in browser. Montgomeryshire Collections are on archive.org as plain text (`_djvu.txt`): grep them for parish customs, tithes and leases.
 - **Rebuilding a lost landscape for a 3D model** (25 Dec 2026, Epynt 1940): 1 m Welsh Government laser survey (OGL) + NLS six-inch maps laid on it; smooth later roads and platforms out with a Laplace fill; hand over 16-bit height PNG (value / 100 = m), buildings CSV, lines JSON. 1930s ploughed land: Land Utilisation Survey (non-commercial only). Scripts `/mnt/project-files/3d-reviews/epynt-1940/plan-25dec/how/`.
 Added 23–25 Dec (full text archive lines 3881–3918):
