@@ -6355,3 +6355,19 @@ T25N = {'book-laws.html': 'The Books of the Law: The Manuscripts of Hywel Dda’
 TC25N = {'book-laws.html': 'Llyfrau’r Gyfraith: Llawysgrifau Cyfraith Hywel Dda', 'book-basingwerk.html': 'Llyfr Du Basing: hanes y Cymry hyd 1461 yn llaw Gutun Owain', 'book-bardd-cwsc.html': 'Gweledigaetheu y Bardd Cwsc, 1703: gwaith Ellis Wynne o’r Lasynys'}
 assert all(len(v) <= 65 for v in list(T25N.values()) + list(TC25N.values()))
 T.update(T25N); TC.update(TC25N)
+
+# Night run v27 (26 Dec 2026): the Plague at Haverfordwest (coordinator, titles thread closed) and two grown pages
+T26A = {'story-plague-at-haverfordwest.html': 'The Plague at Haverfordwest, 1651–52: A County Saves Its Town',
+        'person-elfoddw.html': 'Elfoddw: Chief Bishop of Gwynedd and the Easter of 768',
+        'person-elis-gruffydd.html': 'Elis Gruffydd: The Soldier of Calais and His Chronicle, 1552'}
+TC26A = {'story-plague-at-haverfordwest.html': 'Y Pla yn Hwlffordd, 1651–52: y Sir a Achubodd y Dref',
+         'person-elfoddw.html': 'Elfoddw: Prif Esgob Gwynedd a Phasg 768',
+         'person-elis-gruffydd.html': 'Elis Gruffydd: Milwr Calais a’i Gronicl Mawr, 1552'}
+D26A = {'story-plague-at-haverfordwest.html': 'In October 1651 the plague reached Haverfordwest from Milford Haven. Over a year the town buried over two hundred, fed four hundred poor a week, and the county sent bread, cheese and money.',
+        'person-elfoddw.html': 'Elfoddw, chief bishop of Gwynedd (died 809), who in 768 brought the Britons to keep the Roman Easter by persuasion, and the teacher of Nennius.',
+        'person-elis-gruffydd.html': 'Flintshire soldier who joined the Calais garrison in 1529 and wrote the Chronicle of the Six Ages, the longest narrative work in Welsh, keeping Hanes Taliesin.'}
+DC26A = {'story-plague-at-haverfordwest.html': 'Yn Hydref 1651 cyrhaeddodd y pla Hwlffordd o Aberdaugleddau. Mewn blwyddyn claddodd y dref dros ddau gant, bwydodd bedwar cant o dlodion bob wythnos, ac anfonodd y sir fara, caws ac arian.',
+         'person-elfoddw.html': 'Elfoddw, prif esgob Gwynedd (bu farw 809), a ddaeth â’r Brythoniaid yn 768 i gadw Pasg Rhufain drwy berswâd, ac athro Nennius.',
+         'person-elis-gruffydd.html': 'Milwr o sir y Fflint a ymunodd â garsiwn Calais yn 1529 ac a ysgrifennodd Gronicl y Chwech Oes, y gwaith naratif hiraf yn Gymraeg, sy’n cadw Hanes Taliesin.'}
+assert all(len(v) <= 65 for v in list(T26A.values()) + list(TC26A.values()))
+T.update(T26A); TC.update(TC26A); D.update(D26A); DC.update(DC26A)
