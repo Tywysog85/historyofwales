@@ -1,0 +1,31 @@
+"""Questions People Ask for the monuments page, batch 48, part 117 (26 Dec 2026): the churchyard crosses of Dingestow,
+Llangovan and Trellech, from the page's own text (place_long_monuments_117.py)."""
+
+FAQ = {
+    "place-churchyard-crosses-of-dingestow-llangovan-and-trellech.html": [
+        ("How old is the Dingestow churchyard cross?",
+         "Cadw dates it to the early fifteenth century, because of the pyramid-and-bar stops carved at the corners of its octagonal socket-stone, their bars worked in relief with a cable. The octagonal medieval shaft survives to 1.35 metres, on three steps 2.41 metres square, with a modern cross-head on top. Elizabeth Harcourt Mitchell recorded it in 1893 as a handsome cross on the south side of the church.",
+         "Pa mor hen yw croes mynwent Llanddingad?",
+         "Mae Cadw yn ei dyddio i ddechrau’r bymthegfed ganrif, oherwydd y stopiau pyramid-a-bar a gerfiwyd ar gorneli ei maen soced wythochrog, a’u barrau wedi’u gweithio mewn cerfwedd â rhaff. Erys y goes ganoloesol wythochrog hyd at 1.35 metr, ar dri gris 2.41 metr sgwâr, â phen croes modern ar ei phen. Cofnododd Elizabeth Harcourt Mitchell hi yn 1893 fel croes hardd ar ochr ddeheuol yr eglwys."),
+        ("Which saint is Dingestow named after?",
+         "Dingad. The Lives of the British Saints records that the church was formerly called in Welsh Llanddingad and Llaningad, and that the Book of Llandaff names it Merthir Dincat, Ecclesia Dincat and Landinegat. Of the two saints named Dingad, the book gives the church probably to Dingad son of Nudd Hael, whom the Welsh Life of his son Lleuddad calls king of Bryn Buga, that is Usk.",
+         "Ar ôl pa sant yr enwyd Llanddingad?",
+         "Dingad. Mae The Lives of the British Saints yn cofnodi mai Llanddingad a Llaningad oedd enw’r eglwys gynt yn Gymraeg, a bod Llyfr Llandaf yn ei henwi’n Merthir Dincat, Ecclesia Dincat a Landinegat. O’r ddau sant o’r enw Dingad, mae’r llyfr yn rhoi’r eglwys, yn ôl pob tebyg, i Ddingad fab Nudd Hael, a elwir yn frenin Brynbuga ym Muchedd Gymraeg ei fab Lleuddad."),
+        ("What is written on the Tregaer cross?",
+         "Cadw records that the risers of the lowest step are carved into three panels under an overhanging wave moulding, and that the middle panels on the north and south sides carry the inscription I.H.S. Mitchell thought the three steps peculiar and apparently later than the shaft and base, and in 1893 found them very dilapidated and thrown out of the horizontal line.",
+         "Beth sydd wedi’i ysgrifennu ar groes Tregaer?",
+         "Mae Cadw yn cofnodi bod codwyr y gris isaf wedi’u cerfio’n dri phanel dan fowldin ton bargodol, a bod yr arysgrif I.H.S. ar y paneli canol ar yr ochrau gogleddol a deheuol. Barnai Mitchell fod y tri gris yn hynod ac yn ddiweddarach, yn ôl pob golwg, na’r goes a’r bôn, ac yn 1893 cafodd hwy’n adfeiliedig iawn ac wedi’u taflu o’r llinell lorweddol."),
+        ("Why was the Llandenny cross restored in 1884?",
+         "Mitchell copied the metal plate on its base: on Easter Day 1884, the last time he worshipped in the church, Richard, 2nd Baron Raglan, expressed a wish to restore the cross; his sudden death prevented it, and his wife and children carried it out in 1884. Cadw records the shaft and head as dating to 1884, on three medieval steps 3.00 metres square.",
+         "Pam yr adferwyd croes Llandenni yn 1884?",
+         "Copïodd Mitchell y plât metel ar ei bôn: ar Sul y Pasg 1884, y tro olaf iddo addoli yn yr eglwys, mynegodd Richard, ail Farwn Raglan, ei ddymuniad i adfer y groes; rhwystrodd ei farwolaeth sydyn hynny, a’i wraig a’i blant a’i cyflawnodd yn 1884. Mae Cadw yn cofnodi’r goes a’r pen fel rhai o 1884, ar dri gris canoloesol 3.00 metr sgwâr."),
+        ("What does Pen-y-clawdd mean?",
+         "William Coxe wrote in 1801 that the name signifies the head of the dike, and that it implies a great causeway reached that point of the hill. He took the road from Usk to Monmouth by Pen-y-clawdd to follow the Roman road at least as far as the church, which stands on a summit. Mitchell praised the restored cross there as made in the ancient manner, with a well-cut figure on the cross.",
+         "Beth yw ystyr Pen-y-clawdd?",
+         "Ysgrifennodd William Coxe yn 1801 mai pen y clawdd yw ystyr yr enw, a’i fod yn awgrymu bod sarn fawr yn cyrraedd y fan honno ar y bryn. Barnai fod y ffordd o Frynbuga i Drefynwy drwy Ben-y-clawdd yn dilyn y ffordd Rufeinig o leiaf cyn belled â’r eglwys, sy’n sefyll ar gopa. Canmolodd Mitchell y groes a adferwyd yno fel un a wnaed yn y dull hynafol, â ffigur wedi’i dorri’n dda ar y groes."),
+        ("What is the cross-base near Trellech?",
+         "A cross-base standing in the north-west corner of a crossroads, by the side of the road, 0.7 miles south of Harold’s Stones. Cadw dates it probably to the early medieval or medieval period: about 1 metre high, on two steps, with a block 0.4 metres high and 0.6 metres square whose dished top holds a rectangular socket, and an arrow shape cut into the top of its south side.",
+         "Beth yw’r bôn croes ger Tryleg?",
+         "Bôn croes sy’n sefyll yng nghornel ogledd-orllewinol croesffordd, yn ymyl y ffordd, 0.7 milltir i’r de o Gerrig Harold. Mae Cadw yn ei ddyddio, yn ôl pob tebyg, i’r cyfnod canoloesol cynnar neu ganoloesol: tua 1 metr o uchder, ar ddau ris, â bloc 0.4 metr o uchder a 0.6 metr sgwâr y mae soced petryal yn ei frig pantiog, a siâp saeth wedi’i dorri ym mrig ei ochr ddeheuol."),
+    ],
+}

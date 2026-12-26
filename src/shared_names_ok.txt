@@ -124,3 +124,5 @@ en/places/inscribed-stones-of-maenclochog-and-morvil.html /en/places/cantref-cem
 cy/lleoedd/corbalengus-stone-of-penbryn-and-the-silian-stone.html /cy/pobl/caratacus
 en/long-reads/upper-hepste-valley.html /en/places/castell-coch-ystradfellte
 en/places/churchyard-crosses-of-llanarth-bettws-newydd-and-raglan.html /en/people/william-herbert
+en/places/churchyard-crosses-of-llanwern-marshfield-machen-and-llantarnam.html /en/places/newport-castle-gwent
+cy/lleoedd/churchyard-crosses-of-llanwern-marshfield-machen-and-llantarnam.html /cy/lleoedd/newport-castle-gwent

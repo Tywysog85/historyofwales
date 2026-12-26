@@ -316,6 +316,8 @@ LONG["battle-stone-maen-richard-and-the-stones-of-brecon"] = _page([
      "-> town-brecon.html | Aberhonddu"),
     ("-> story-stones.html | The Standing Stones of Wales",
      "-> story-stones.html | Meini Hirion Cymru"),
+    ("-> place-maen-madoc-and-the-early-stones-of-defynnog-and-llanfrynach.html | Maen Madoc and the Early Stones of Defynnog and Llanfrynach",
+     "-> place-maen-madoc-and-the-early-stones-of-defynnog-and-llanfrynach.html | Maen Madog a Cherrig Cynnar Defynnog a Llanfrynach"),
 ])
 
 PLACES = [
