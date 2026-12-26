@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-26", "Goose Blood Tart, the Christmas Treat of Four Montgomeryshire Villages", "Cacen Waed Gwyddau, Danteithfwyd Nadolig Pedwar Pentref ym Maldwyn",
+     "A new long read: the sweet Christmas tart of Trefeglwys, Staylittle, Llanbrynmair and Llangurig, made with goose blood, currants and golden syrup and found nowhere else in Wales, with the recipe, the geese that paid the rent and the goose that broke a man out of prison.",
+     "Darn hir newydd: cacen Nadolig felys Trefeglwys, Penffordd-las, Llanbryn-mair a Llangurig, o waed gwyddau, cyrens a thriog melyn, na chafwyd mohoni yn unman arall yng Nghymru, gyda’r rysáit, y gwyddau a dalai’r rhent a’r ŵydd a ryddhaodd ddyn o’r carchar.",
+     "story-goose-blood-tart.html"),
     ("2026-12-25", "Abbey Cwmhir in 3D: The Monks’ Choir and Llywelyn’s Burial", "Abaty Cwm-hir mewn 3D: Côr y Mynaich a Chladdu Llywelyn",
      "My finished 3D model of Abbey Cwmhir in 1282 is here: the longest nave in Wales, the brothers singing in their oak stalls, the open chant book, the refectory pulpit, and the candlelit burial of Llywelyn ap Gruffudd before the high altar in December.",
      "Mae fy model 3D gorffenedig o Abaty Cwm-hir yn 1282 yma: corff eglwys hiraf Cymru, y brodyr yn canu yn eu seddau derw, y llyfr siant agored, pulpud y ffreutur, a chladdu Llywelyn ap Gruffudd yng ngolau canhwyllau o flaen yr allor uchel ym mis Rhagfyr.",
