@@ -11,6 +11,8 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ('2026-12-26', 'John Williams of Ystrad Meurig', 'John Williams o Ystrad Meurig', 'The schoolmaster’s son from Ystrad Meurig who taught Walter Scott’s son at Lampeter, became the first rector of the Edinburgh Academy, read the burial service over Scott and came home to lead Llandovery College. He died on 27 December 1858.', 'Mab yr ysgolfeistr o Ystrad Meurig a ddysgodd fab Walter Scott yn Llanbedr Pont Steffan, a ddaeth yn rheithor cyntaf Academi Caeredin, a ddarllenodd y gwasanaeth claddu dros Scott ac a ddaeth adref i arwain Coleg Llanymddyfri. Bu farw ar 27 Rhagfyr 1858.', 'story-john-williams-ystrad-meurig.html'),
+    ('2026-12-26', 'Cadrawd, the Blacksmith of Llangynwyd', 'Cadrawd, Gof Llangynwyd', 'The blacksmith of the Old Parish above Maesteg, born on 28 December 1846, who wrote down the words, weather signs, Mari Lwyd verses and tribannau of Glamorgan.', 'Gof yr Hen Blwyf uwchlaw Maesteg, a aned ar 28 Rhagfyr 1846, a gofnododd eiriau, arwyddion tywydd, penillion y Fari Lwyd a thribannau Morgannwg.', 'story-cadrawd.html'),
 ("2026-12-26", "Burry Port: the Page Has Grown", "Porth Tywyn: Mae’r Dudalen wedi Tyfu",
  "The page on Burry Port has grown into a full story with new photos: Cefn Sidan’s wrecks, the harbours, the copper works and Amelia Earhart.",
  "Mae’r dudalen am Borth Tywyn wedi tyfu’n stori lawn gyda lluniau newydd: llongddrylliadau Cefn Sidan, yr harbyrau, y gwaith copr ac Amelia Earhart.",
