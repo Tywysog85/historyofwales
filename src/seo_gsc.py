@@ -135,7 +135,7 @@ D = {   # English search descriptions
     "event-the-welsh-tract.html": "In 1682 Welsh Quakers bought 40,000 acres in Pennsylvania. Bryn Mawr, Merion and Radnor still carry their names. The story of the Welsh Tract.",
     "story-longbow.html": "Gwent was famed for its archers and their bows long before Crécy and Agincourt. How Welsh archers made the longbow famous, from Gerald of Wales to the Hundred Years War.",
     "town-bridgend.html": "Bridgend, Pen-y-bont ar Ogwr: the market town on the Ogmore between the castles of Newcastle and Coity. Its history and what its name means.",
-    "town-chepstow.html": "Chepstow castle, begun in 1067, is the oldest surviving stone castle in Britain. The history of Chepstow (Cas-gwent) on the Wye, and what its name means.",
+    "town-chepstow.html": "Chepstow castle, begun in 1067, is the oldest surviving post-Roman stone castle in Britain. The history of Chepstow (Cas-gwent) on the Wye, and what its name means.",
     "town-pontypool.html": "Pontypool became famous for japanned tinware in the 18th century and for its international rugby forwards in the 20th. The history of Pont-y-pŵl, Torfaen.",
     "town-blaenau-ffestiniog.html": "The slate town that roofed the world in the 1800s, and still speaks Welsh. Blaenau Ffestiniog’s quarries, people and World Heritage story.",
     "town-rhayader.html": "The Lord Rhys built a castle at Rhayader in 1177 and Rebecca broke its toll gates in 1843. The history of Rhaeadr Gwy, the first town on the Wye.",

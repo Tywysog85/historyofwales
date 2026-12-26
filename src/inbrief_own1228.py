@@ -1,0 +1,8 @@
+"""In Brief box for the 28 December own page (src/lr_cadrawd.py)."""
+BRIEF = {
+    "story-cadrawd.html": dict(
+        en="Cadrawd, Thomas Christopher Evans, was born on 28 December 1846 at Llangynwyd, above Maesteg, the son of the parish clerk. He worked as a blacksmith, twice in Pittsburgh, but spent most of his life in the Old Parish. He wrote down its old words, weather signs, Mari Lwyd verses and customs in his History of Llangynwyd Parish (1887), and won at the National Eisteddfod at Aberdare in 1885 with the fullest printed collection of the tribannau of Glamorgan. He died on 24 July 1918, and his name is cut on the Hopcyn Cross in the village.",
+        cy="Ganed Cadrawd, Thomas Christopher Evans, ar 28 Rhagfyr 1846 yn Llangynwyd, uwchlaw Maesteg, yn fab i glerc y plwyf. Gof ydoedd, a bu’n gweithio ddwywaith yn Pittsburgh, ond yn yr Hen Blwyf y treuliodd y rhan helaethaf o’i oes. Cofnododd ei hen eiriau, arwyddion ei dywydd, penillion y Fari Lwyd a’i arferion yn ei History of Llangynwyd Parish (1887), ac enillodd yn Eisteddfod Genedlaethol Aberdâr yn 1885 gyda’r casgliad llawnaf a argraffwyd o dribannau Morgannwg. Bu farw ar 24 Gorffennaf 1918, ac mae ei enw wedi’i dorri ar Groes Hopcyn yn y pentref.",
+        about=dict(jobTitle="Blacksmith, antiquary and collector of folklore", events=[("Cadrawd is born at Llangynwyd", "1846-12-28", "Llangynwyd"), ("Cadrawd wins at the National Eisteddfod, Aberdare", "1885", "Aberdare"), ("History of Llangynwyd Parish is published", "1887", "Llanelli")],
+                   alternateName=["Cadrawd", "Thomas Christopher Evans", "T. C. Evans (Cadrawd)", "the blacksmith of Llangynwyd"], homeLocation="Llangynwyd")),
+}
