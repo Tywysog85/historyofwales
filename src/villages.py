@@ -271,7 +271,7 @@ ADD = {
   T("Six Bells", "Six Bells", "named after the Six Bells inn", "wedi’i enwi ar ôl tafarn y Six Bells",
     "On 28 June 1960 forty-five men were killed by an explosion at the Arael Griffin colliery. Since 2010 the Guardian, a 20-metre memorial with a 12.6-metre figure of a miner, has stood over the valley in their memory.",
     "Ar 28 Mehefin 1960 lladdwyd pedwar deg pump o ddynion gan ffrwydrad yng nglofa Arael Griffin. Ers 2010 mae’r Gwarcheidwad, cofeb 20 metr â ffigur 12.6 metr o löwr, wedi sefyll uwchben y cwm er cof amdanynt.",
-    ["topic-industry.html"], (51.7229, -3.1274)),
+    ["topic-industry.html", "story-st-illtyds-llanhilleth.html"], (51.7229, -3.1274)),
  ],
  "Monmouthshire": [
   T("Llanover", "Llanofer", "the church of Gofor, an early saint", "eglwys Gofor, sant cynnar",

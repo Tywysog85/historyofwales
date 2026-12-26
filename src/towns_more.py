@@ -148,7 +148,7 @@ ADD = {
     "Trawyd glo ager cyntaf y Rhondda Fach yma yn 1862, a thyfodd y dref o amgylch ei phyllau.", ["topic-industry.html"], (51.6600, -3.4480)),
   T("Porth", "Y Porth", "the gateway, where the two Rhondda valleys meet", "y porth, lle mae dau gwm Rhondda’n cwrdd",
     "Where the Rhondda Fawr and the Rhondda Fach meet, the gateway to both valleys and their market town.",
-    "Lle mae’r Rhondda Fawr a’r Rhondda Fach yn cwrdd, porth y ddau gwm a’u tref farchnad.", ["story-llanwonno.html"], (51.6130, -3.4060)),
+    "Lle mae’r Rhondda Fawr a’r Rhondda Fach yn cwrdd, porth y ddau gwm a’u tref farchnad.", ["story-llanwonno.html", "story-tynewydd-inundation-1877.html"], (51.6130, -3.4060)),
   T("Hirwaun", "Hirwaun", "the long moor (hir + gwaun)", "y waun hir",
     "In the Merthyr Rising of 1831 the red flag was raised at Hirwaun. The miners of Tower Colliery, the last deep-shaft pit in the Welsh valleys, bought it themselves and ran it from 1995 until 2008.",
     "Yng Ngwrthryfel Merthyr yn 1831 codwyd y faner goch yn Hirwaun. Prynodd glowyr Glofa’r Tŵr, y pwll siafft dwfn olaf yng nghymoedd Cymru, y lofa eu hunain a’i gweithio o 1995 tan 2008.", ["topic-industry.html"], (51.7400, -3.5100)),
