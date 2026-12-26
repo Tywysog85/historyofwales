@@ -393,7 +393,7 @@ TOWNS = {
  "Merthyr Tydfil": [
   T("Merthyr Tydfil", "Merthyr Tudful", "the martyrium (holy place) of Saint Tudful", "merthyr Tudful, ei lle sanctaidd",
     "The iron capital of the world in the early 1800s. In the Merthyr Rising of 1831 the red flag was raised for the first time in Britain.",
-    "Prifddinas haearn y byd ddechrau’r 1800au. Yng Ngwrthryfel Merthyr yn 1831 codwyd y faner goch am y tro cyntaf ym Mhrydain.", ["place-merthyr.html", "person-dic-penderyn.html"]),
+    "Prifddinas haearn y byd ddechrau’r 1800au. Yng Ngwrthryfel Merthyr yn 1831 codwyd y faner goch am y tro cyntaf ym Mhrydain.", ["place-merthyr.html", "person-dic-penderyn.html", "story-vaynor-taf-fechan.html"]),
   T("Aberfan", "Aberfan", "mouth of the river Fan", "aber afon Fan",
     "On 21 October 1966 a coal tip slid onto the village school; 144 died, 116 of them children.",
     "Ar 21 Hydref 1966 llithrodd tomen lo ar ysgol y pentref; bu farw 144, 116 ohonynt yn blant.", ["place-aberfan.html"], (51.6950, -3.3460)),

@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-26", 'Vaynor, the Church on the Taf Fechan', 'Y Faenor, yr Eglwys ar Daf Fechan',
+     "Vaynor, the church on the Taf Fechan: the ruined tower of St Gwynno's, Robert Thompson Crawshay's church of 1870 and his grave, the Pontsarn and Cefn Coed viaducts, the chapels of Cefn Coed and the Cymraeg of the parish.",
+     "Y Faenor, yr eglwys ar Daf Fechan: tŵr adfeiliedig eglwys Sant Gwynno, eglwys Robert Thompson Crawshay o 1870 a'i fedd, traphontydd Pontsarn a Chefncoedycymer, capeli Cefncoedycymer a Chymraeg y plwyf.",
+     "story-vaynor-taf-fechan.html"),
     ("2026-12-26", 'Cwmorthin: the Lost Quarry Village', 'Cwmorthin: Pentref Coll y Chwarel',
      'Cwmorthin: the Lost Quarry Village – the slate quarry above Tanygrisiau, its terrace of quarrymen’s homes, its two chapels and the great collapse of 1884.',
      'Cwmorthin: Pentref Coll y Chwarel – y chwarel lechi uwchben Tanygrisiau, ei rhes o gartrefi’r chwarelwyr, ei dau gapel a chwymp mawr 1884.',
