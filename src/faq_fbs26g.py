@@ -1,0 +1,25 @@
+"""FAQ for the 26 December batch of Facebook pages, writer g (src/lr_fireman_sam.py)."""
+FAQ = {
+    "story-fireman-sam-tan-wales.html": [
+        ("When was Fireman Sam first shown?",
+         "On 1 November 1987, on S4C, in Cymraeg, as Sam Tân. It was the channel’s fifth birthday. The English version was first shown by the BBC on 17 November 1987.",
+         "Pryd y dangoswyd Sam Tân gyntaf?",
+         "Ar 1 Tachwedd 1987, ar S4C, yn Gymraeg. Pen-blwydd y sianel yn bump oed oedd hi. Dangoswyd y fersiwn Saesneg gyntaf gan y BBC ar 17 Tachwedd 1987."),
+        ("Who created Fireman Sam?",
+         "Two firemen at Clerkenwell in London, Dave Jones and Dave Gingell, had the idea. Mike Young, who created SuperTed, took them to Rob Lee of Cardiff, who drew the characters and Pontypandy, and Nia Ceidiog of Wrexham wrote the scripts.",
+         "Pwy a greodd Sam Tân?",
+         "Dau ddyn tân yn Clerkenwell yn Llundain, Dave Jones a Dave Gingell, a gafodd y syniad. Aeth Mike Young, crëwr SuperTed, â hwy at Rob Lee o Gaerdydd, a luniodd y cymeriadau a Phontypandy, a Nia Ceidiog o Wrecsam a ysgrifennodd y sgriptiau."),
+        ("Is Pontypandy a real place?",
+         "No. Rob Lee made the name out of three real towns in south Wales: Pontypridd, Tonypandy and Pontypool.",
+         "A yw Pontypandy yn lle go iawn?",
+         "Nac ydyw. Lluniodd Rob Lee yr enw o dair tref go iawn yn y de: Pontypridd, Tonypandy a Phont-y-pŵl."),
+        ("Who was the voice of Sam Tân?",
+         "Gareth Lewis, who played Meic Pierce in Pobol y Cwm, was the voice in Cymraeg in the first four series, and John Alderton was the voice in English. John Sparkes of Swansea was Sam in English later on, and Richard Elfyn is one of the voices in Cymraeg in the computer films.",
+         "Pwy oedd llais Sam Tân?",
+         "Gareth Lewis, a chwaraeai Meic Pierce yn Pobol y Cwm, oedd y llais Cymraeg yn y pedair cyfres gyntaf, a John Alderton oedd y llais Saesneg. John Sparkes o Abertawe oedd Sam yn Saesneg yn ddiweddarach, ac mae Richard Elfyn yn un o’r lleisiau Cymraeg yn y ffilmiau cyfrifiadurol."),
+        ("Who sang the Fireman Sam song?",
+         "Mal Pope of Swansea, who was paid £250 for it. Ben Heneghan and Ian Lawson wrote the tune and Robin Lyons the words.",
+         "Pwy a ganodd gân Sam Tân?",
+         "Mal Pope o Abertawe, a £250 a gafodd amdani. Ben Heneghan ac Ian Lawson a gyfansoddodd y dôn, a Robin Lyons y geiriau."),
+    ],
+}

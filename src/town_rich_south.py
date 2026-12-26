@@ -692,6 +692,7 @@ LONG["town-bridgend"] = dict(rich=True, en=[
     "The town has given Wales great sportsmen too. John Peter Rhys Williams, JPR, was born in Bridgend in 1949 and went to Bridgend Boys’ Grammar School. He won his first cap for Wales at nineteen, played in the Grand Slam side of 1971 and in the Lions teams that won in New Zealand that year and in South Africa three years later, and after his great days for Wales he still turned out for Bridgend while he worked as a surgeon.[[cite:g59-cf-jpr]]",
     "From the ford between two castles to the seat of a First Minister, Bridgend has always been a meeting place: of the Vale and the valleys, of the old Welsh learning and the new ideas of Richard Price, of farmers at the corn market and the thousands who came to Waterton in the war. And the Old Bridge, a scheduled monument of Wales, still stands at its heart, where the town began at the ford.",
     "-> story-griffith-park-griffith-j-griffith.html | Griffith Park, the gift of a farm boy from Bettws",
+    "-> story-smallpox-south-wales-1962.html | The smallpox outbreak of 1962",
 ], cy=[
     "Mae Pen-y-bont ar Ogwr, pen y bont ar afon Ogwr, wedi bod yn dref farchnad ers yr unfed ganrif ar bymtheg. Ganed Richard Price, yr athronydd y darllenwyd ei Civil Liberty ar draws America yn 1776, yn Nhynton, Llangeinwyr, yn yr un sir, Morgannwg, ac roedd ei dad yn weinidog ym Mhen-y-bont.[[cite:g08-visitbridgend,pv-price-dwb]]",
     "|| Tref farchnad | ers yr 16eg ganrif[[cite:g08-visitbridgend]]",
@@ -742,6 +743,7 @@ LONG["town-bridgend"] = dict(rich=True, en=[
     "Mae’r dref wedi rhoi mabolgampwyr mawr i Gymru hefyd. Ganed John Peter Rhys Williams, JPR, ym Mhen-y-bont yn 1949 ac aeth i Ysgol Ramadeg y Bechgyn Pen-y-bont. Enillodd ei gap cyntaf dros Gymru yn bedair ar bymtheg oed, chwaraeodd yn nhîm y Gamp Lawn yn 1971 ac yn nhimau’r Llewod a enillodd yn Seland Newydd y flwyddyn honno ac yn Ne Affrica dair blynedd yn ddiweddarach, ac wedi’i ddyddiau mawr dros Gymru bu’n dal i chwarae i Ben-y-bont tra oedd yn gweithio fel llawfeddyg.[[cite:g59-cf-jpr]]",
     "O’r rhyd rhwng dau gastell hyd at sedd Prif Weinidog, bu Pen-y-bont erioed yn fan cyfarfod: rhwng y Fro a’r cymoedd, rhwng hen ddysg Cymru a syniadau newydd Richard Price, rhwng ffermwyr marchnad yr ŷd a’r miloedd a ddaeth i Waterton yn y rhyfel. Ac mae’r Hen Bont, heneb gofrestredig o Gymru, yn dal i sefyll yn ei chalon, lle dechreuodd y dref wrth y rhyd.",
     "-> story-griffith-park-griffith-j-griffith.html | Parc Griffith, rhodd bachgen fferm o’r Betws",
+    "-> story-smallpox-south-wales-1962.html | Y frech wen yn 1962",
 ])
 
 LONG["town-maesteg"] = dict(rich=True, en=[
@@ -903,6 +905,7 @@ LONG["town-cowbridge"] = dict(rich=True, en=[
     "Iolo Morganwg kept a shop in Cowbridge for a short while, and there he sold East Indian sugar instead of West Indian sugar grown by enslaved people. On 21 March 1795 he held the first Gorsedd of the bards in Wales on Stalling Down, just outside the town, and a primary school here, Ysgol Iolo Morganwg, bears his name today.[[cite:lp-trefflemin-dwb,g08-pcw-iolo,g08-estyn-iolo]]",
     "## The grammar school",
     "Sir Edward and Sir John Stradling of St Donats founded Cowbridge Grammar School beside the church in 1608. Among its pupils were the poet Alun Lewis and the actor Anthony Hopkins, and in 1830 the Town Hall moved into the old prison.[[cite:g08-pcw-cowgrammar,pm-alew-dwb,g08-pcw-cowappraisal]]",
+    "-> story-agatha-christie-wales.html | Agatha Christie in Wales",
 ], cy=[
     "Tref gaerog ganoloesol ym Mro Morgannwg yw’r Bont-faen, gyda phorth canoloesol, ysgol ramadeg o 1608 a siop Iolo Morganwg.[[cite:g08-coflein-cowbridge,g08-pcw-cowgrammar,lp-trefflemin-dwb]]",
     "|| Siarter bwrdeistref | 13 Mawrth 1254[[cite:g08-pcw-cowcharters]]",
@@ -916,6 +919,7 @@ LONG["town-cowbridge"] = dict(rich=True, en=[
     "Cadwai Iolo Morganwg siop yn y Bont-faen am gyfnod byr, ac yno gwerthai siwgr o India’r Dwyrain yn lle siwgr India’r Gorllewin a dyfwyd gan gaethweision. Ar 21 Mawrth 1795 cynhaliodd Orsedd gyntaf y beirdd yng Nghymru ar Fryn Owain (Stalling Down), ychydig y tu allan i’r dref, ac mae ysgol gynradd yma, Ysgol Iolo Morganwg, yn dwyn ei enw heddiw.[[cite:lp-trefflemin-dwb,g08-pcw-iolo,g08-estyn-iolo]]",
     "## Yr ysgol ramadeg",
     "Sefydlodd Syr Edward a Syr John Stradling o Sain Dunwyd Ysgol Ramadeg y Bont-faen wrth yr eglwys yn 1608. Ymhlith ei disgyblion roedd y bardd Alun Lewis a’r actor Anthony Hopkins, ac yn 1830 symudodd Neuadd y Dref i’r hen garchar.[[cite:g08-pcw-cowgrammar,pm-alew-dwb,g08-pcw-cowappraisal]]",
+    "-> story-agatha-christie-wales.html | Agatha Christie yng Nghymru",
 ])
 
 LONG["town-barry"] = dict(rich=True, en=[
@@ -1276,6 +1280,8 @@ LONG["town-pontypridd"] = dict(rich=True, en=[
     "## The town today",
     "The pits have gone, the hillsides are green again, and the people of the valleys now travel further for their work. Pontypridd is still the market town of the old mining villages around it, a busy place of shops and markets.[[cite:t10t3-ponty-museum]] Walk over William Edwards’s bridge, past the town museum at its foot, and on to Ynysangharad Park and the memorial to Evan and James James, and you walk through the story of a small town that gave Wales its song.",
     "-> story-cardiff-last-trolleybus-1970.html | Cardiff’s last trolleybus, 1970",
+    "-> story-dr-richard-griffiths-rhondda-coal.html | Dr Richard Griffiths and his tramroad",
+    "-> story-fireman-sam-tan-wales.html | Fireman Sam: how Wales gave the world Sam Tân",
 ], cy=[
     "Mae Pontypridd yn enwog am y bont a gododd William Edwards ym Mhont-y-tŷ-pridd, ac yma yn 1856 yr ysgrifennodd Evan James a’i fab James James Hen Wlad Fy Nhadau, anthem genedlaethol Cymru.[[cite:pv-wedwards-dwb,pi-ejames-dwb,g08-bbc-anthem]]",
     "|| Yr Hen Bont | cytundeb 1746, gorffen 1756[[cite:pv-wedwards-dwb,g61-cadw-pontypridd]]",
@@ -1319,6 +1325,8 @@ LONG["town-pontypridd"] = dict(rich=True, en=[
     "## Y dref heddiw",
     "Mae’r pyllau wedi mynd, mae’r llethrau’n wyrdd eto, ac mae pobl y cymoedd bellach yn teithio ymhellach i’w gwaith. Pontypridd yw tref farchnad yr hen bentrefi glofaol o’i chwmpas o hyd, lle prysur o siopau a marchnadoedd.[[cite:t10t3-ponty-museum]] Cerddwch dros bont William Edwards, heibio i amgueddfa’r dref wrth ei throed, ac ymlaen i Barc Ynysangharad a’r gofeb i Evan a James James, ac fe gerddwch drwy hanes tref fechan a roddodd ei chân i Gymru.",
     "-> story-cardiff-last-trolleybus-1970.html | Bws troli olaf Caerdydd, 1970",
+    "-> story-dr-richard-griffiths-rhondda-coal.html | Dr Richard Griffiths a’i dramffordd",
+    "-> story-fireman-sam-tan-wales.html | Sam Tân: arwr Pontypandy",
 ])
 
 LONG["town-aberdare"] = dict(rich=True, en=[
@@ -1438,6 +1446,8 @@ LONG["town-tonypandy"] = dict(rich=True, en=[
     "The first free library in the Rhondda opened in Tonypandy, above a furniture shop in Dunraven Street, and the Methodist Central Hall, opened in 1923 with seats for a thousand, stood at the lower end of the town until 1985.[[cite:g08-rct-tonypandy]]",
     "## Its people",
     "The writer Rhys Davies was born at Clydach Vale nearby, the son of a Tonypandy grocer, and Tommy Farr, the Tonypandy Terror, went the full fifteen rounds with Joe Louis for the world heavyweight title in 1937.[[cite:pm-rdav-nlw,pm-tfar-hof,pm-tfar-rct]]",
+    "-> story-dinas-colliery-explosion-1879.html | The Dinas Colliery explosion, 1879",
+    "-> story-fireman-sam-tan-wales.html | Fireman Sam: how Wales gave the world Sam Tân",
 ], cy=[
     "Cymerodd Tonypandy, yn y Rhondda Fawr, ei henw o bandy a thyfodd yn fan siopa a chwrdd prysur i’r pentrefi glofaol o’i chwmpas. Yn 1910 safodd ei glowyr gyda’i gilydd yn un o anghydfodau mawr hanes Cymru.[[cite:g08-rct-tonypandy,g08-bbc-tonypandyblog]]",
     "|| Pandy | 1738[[cite:g08-rct-tonypandy]]",
@@ -1451,6 +1461,8 @@ LONG["town-tonypandy"] = dict(rich=True, en=[
     "Agorodd llyfrgell rydd gyntaf y Rhondda yn Nhonypandy, uwchben siop gelfi yn Stryd Dunraven, a safodd Neuadd Ganolog y Methodistiaid, a agorwyd yn 1923 gyda seddau i fil, ym mhen isaf y dref hyd 1985.[[cite:g08-rct-tonypandy]]",
     "## Ei phobl",
     "Ganed y llenor Rhys Davies yng Nghwm Clydach gerllaw, yn fab i groser o Donypandy, ac aeth Tommy Farr, y Tonypandy Terror, y pymtheg rownd llawn gyda Joe Louis am deitl pwysau trwm y byd yn 1937.[[cite:pm-rdav-nlw,pm-tfar-hof,pm-tfar-rct]]",
+    "-> story-dinas-colliery-explosion-1879.html | Tanchwa Glofa Dinas, 1879",
+    "-> story-fireman-sam-tan-wales.html | Sam Tân: arwr Pontypandy",
 ])
 
 LONG["town-treorchy"] = dict(rich=True, en=[
@@ -1467,6 +1479,7 @@ LONG["town-treorchy"] = dict(rich=True, en=[
     "## A son of the town",
     "Donald Davies, a pioneer of digital computing and of the packet switching that carries data across networks, was born in Treorchy on 7 June 1924.[[cite:pm-ddav-dwb]]",
     "-> story-leslie-dilley-star-wars-oscars.html | Leslie Dilley, from the Rhondda to Star Wars",
+    "-> story-smallpox-south-wales-1962.html | The smallpox outbreak of 1962",
 ], cy=[
     "Tref y gân yw Treorci, yn y Rhondda Fawr uchaf. Canodd ei chôr meibion i’r Frenhines Victoria yng Nghastell Windsor, ac yn 2020 enwyd ei stryd brysur yn stryd fawr orau’r Deyrnas Unedig.[[cite:g08-bbc-treorchychoir,g08-guardian-treorchy]]",
     "|| Sefydlu’r côr meibion | 1883[[cite:g08-bbc-treorchychoir]]",
@@ -1481,6 +1494,7 @@ LONG["town-treorchy"] = dict(rich=True, en=[
     "## Un o feibion y dref",
     "Ganed Donald Davies, un o arloeswyr cyfrifiadura digidol a’r packet switching sy’n cario data ar draws rhwydweithiau, yn Nhreorci ar 7 Mehefin 1924.[[cite:pm-ddav-dwb]]",
     "-> story-leslie-dilley-star-wars-oscars.html | Leslie Dilley, o’r Rhondda i Star Wars",
+    "-> story-smallpox-south-wales-1962.html | Y frech wen yn 1962",
 ])
 
 LONG["town-llantrisant"] = dict(rich=True, en=[
@@ -1626,6 +1640,7 @@ LONG["town-ferndale"] = dict(rich=True, en=[
     "The town had a busy shopping centre around The Strand, the Workmen’s General Hospital and Eye Infirmary of 1891, Darran Park and its lake, an open-air swimming pool and the Workmen’s Institute and Library.[[cite:g09-rct-ferndale]]",
     "## Stanley Baker",
     "The actor Sir Stanley Baker was born at 32 Albany Street on 28 February 1928. A teacher at Ferndale school saw his gift, and at fourteen he was on the screen.[[cite:pm-sbak-dwb]]",
+    "-> story-smallpox-south-wales-1962.html | The smallpox outbreak of 1962",
 ], cy=[
     "Yng Nglynrhedynog, yn y Rhondda Fach, yr oedd glofa glo ager gyntaf y Rhondda, a suddwyd yn 1857. Mewn cytiau pren y bu’r glowyr cyntaf yn byw, ac yn y 1870au cododd cwmni’r lofa’r terasau hir o dai cerrig i’r teuluoedd a ddaeth i weithio’i phyllau.[[cite:g09-gro-ferndale,g09-rct-ferndale,g09-ggat-rhondda020]]",
     "|| Siafft lo gyntaf | 1857[[cite:g09-gro-ferndale]]",
@@ -1639,6 +1654,7 @@ LONG["town-ferndale"] = dict(rich=True, en=[
     "Roedd gan y dref ganolfan siopa brysur o gwmpas The Strand, Ysbyty Cyffredinol y Gweithwyr a’r Clafdy Llygaid (1891), Parc Darran a’i lyn, pwll nofio awyr agored a Sefydliad a Llyfrgell y Gweithwyr.[[cite:g09-rct-ferndale]]",
     "## Stanley Baker",
     "Ganed yr actor Syr Stanley Baker yn 32 Albany Street ar 28 Chwefror 1928. Gwelodd athro yn ysgol Glynrhedynog ei ddawn, ac yn bedair ar ddeg oed roedd ar y sgrin.[[cite:pm-sbak-dwb]]",
+    "-> story-smallpox-south-wales-1962.html | Y frech wen yn 1962",
 ])
 
 LONG["town-porth"] = dict(rich=True, en=[
@@ -1657,6 +1673,8 @@ LONG["town-porth"] = dict(rich=True, en=[
     "Nyth-brân, the crow’s nest, was the farm in Llanwynno parish, above Hafod, where Griffith Morgan, the runner Guto Nyth Brân, was raised; he was born in 1700 at Llwyncelyn, the farm next to it.[[cite:g09-dwb-guto]]",
     "## Its people",
     "The novelist Gwyn Thomas was born in the Rhondda and went to school at Cymer and at Porth County School, which had opened on 22 September 1896 as the Rhondda Intermediate School.[[cite:pm-gwth-nlw,g09-rct-porth]]",
+    "-> story-dinas-colliery-explosion-1879.html | The Dinas Colliery explosion, 1879",
+    "-> story-dr-richard-griffiths-rhondda-coal.html | Dr Richard Griffiths and his tramroad",
 ], cy=[
     "Y Porth yw porth y Rhondda, wrth fynedfa’r Rhondda Fawr a’r Rhondda Fach. Roedd yn un o ardaloedd cyntaf y cwm i’w diwydiannu, a ganed Guto Nyth Brân ar fferm gerllaw.[[cite:g09-rct-porth,g09-dwb-guto]]",
     "|| Capel y Cymer | 1743[[cite:g09-cadw-cymmer]]",
@@ -1673,6 +1691,8 @@ LONG["town-porth"] = dict(rich=True, en=[
     "Nyth-brân oedd y fferm ym mhlwyf Llanwynno, uwchben yr Hafod, lle magwyd Griffith Morgan, y rhedwr Guto Nyth Brân; fe’i ganed yn 1700 yn Llwyncelyn, y fferm drws nesaf.[[cite:g09-dwb-guto]]",
     "## Ei phobl",
     "Ganed y nofelydd Gwyn Thomas yn y Rhondda ac aeth i’r ysgol yn y Cymer ac yn Ysgol Sir y Porth, a agorwyd ar 22 Medi 1896 fel Ysgol Ganolraddol y Rhondda.[[cite:pm-gwth-nlw,g09-rct-porth]]",
+    "-> story-dinas-colliery-explosion-1879.html | Tanchwa Glofa Dinas, 1879",
+    "-> story-dr-richard-griffiths-rhondda-coal.html | Dr Richard Griffiths a’i dramffordd",
 ])
 
 LONG["town-hirwaun"] = dict(rich=True, en=[

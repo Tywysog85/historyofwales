@@ -31,6 +31,7 @@ LONG["town-holyhead"] = dict(rich=True, en=[
     "In 1821 George IV landed here on his way to Ireland, and the arch of Mona marble at the head of the Admiralty Pier was raised in 1822–24 to mark his visit.[[cite:g23-cadw-georgeiv,g23-lewis-holyhead]] By 1849 the steam packets crossed to Kingstown in about four hours, where the voyage had often taken twenty hours or more. The great breakwater was built between 1848 and 1873.[[cite:g23-lewis-holyhead,g23-coflein-breakwater]]",
     "## Visiting",
     "South Stack lighthouse, first lit in 1809, stands on its own rock, cut off from Holy Island by thirty metres of rough sea.[[cite:g23-trinity-southstack]] In the town the Ucheldre Centre holds exhibitions, plays, music and films.[[cite:g23-ucheldre]]",
+    "-> story-agatha-christie-wales.html | Agatha Christie in Wales",
 ], cy=[
     "Saif Caergybi ar Ynys Gybi ym mhen gorllewinol Môn, porthladd Iwerddon. Ystyr ei henw yw caer Cybi, y sant a ymgartrefodd o fewn muriau’r gaer Rufeinig.[[cite:g23-lewis-holyhead,ps-cybi]]",
     "|| Enw | Caergybi, ‘caer Cybi’[[cite:ps-cybi]]",
@@ -44,6 +45,7 @@ LONG["town-holyhead"] = dict(rich=True, en=[
     "Yn 1821 glaniodd Siôr IV yma ar ei ffordd i Iwerddon, a chodwyd y bwa o farmor Môn ym mhen Pier y Morlys yn 1822–24 i nodi ei ymweliad.[[cite:g23-cadw-georgeiv,g23-lewis-holyhead]] Erbyn 1849 croesai’r llongau stêm i Kingstown mewn tua phedair awr, lle cymerai’r fordaith ugain awr neu fwy yn aml cyn hynny. Codwyd y morglawdd mawr rhwng 1848 ac 1873.[[cite:g23-lewis-holyhead,g23-coflein-breakwater]]",
     "## Ymweld",
     "Saif goleudy Ynys Lawd, a oleuwyd gyntaf yn 1809, ar ei graig ei hun, wedi’i thorri oddi wrth Ynys Gybi gan ddeg metr ar hugain o fôr garw.[[cite:g23-trinity-southstack]] Yn y dref mae Canolfan Ucheldre yn cynnal arddangosfeydd, dramâu, cerddoriaeth a ffilmiau.[[cite:g23-ucheldre]]",
+    "-> story-agatha-christie-wales.html | Agatha Christie yng Nghymru",
 ])
 
 CITES["tw-beaumaris-wiki"] = wp("Beaumaris", "Beaumaris",

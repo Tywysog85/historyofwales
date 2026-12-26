@@ -1,0 +1,45 @@
+# -*- coding: utf-8 -*-
+"""In-text Geograph photos for four town pages grown on 24 December 2026 (batch t1224l): Burry Port, Morriston,
+Blaenau Ffestiniog and Brymbo. Each photo was checked on Geograph for its place (title, description and position) and
+looked at before use."""
+FIGS = {}  # set first: townfigs imports this file back while it loads
+from townfigs import fig  # noqa: E402
+
+FIGS.update({
+    "burry-port-lighthouse": fig("burry-port", "3383027", "Jaggery", 640, 480,
+        "The harbour light of 1842 on the west breakwater of the outer harbour, Burry Port",
+        "Golau harbwr 1842 ar forglawdd gorllewinol yr harbwr allanol, Porth Tywyn"),
+    "burry-port-stmary": fig("burry-port", "5827500", "Jaggery", 640, 548,
+        "St Mary’s Church, Burry Port, finished in 1877 with the Elkington family as its patrons",
+        "Eglwys y Santes Fair, Porth Tywyn, a orffennwyd yn 1877 gyda theulu Elkington yn noddwyr"),
+    "burry-port-earhart": fig("burry-port", "3612060", "Jaggery", 589, 640,
+        "The Amelia Earhart monument on Stepney Road, Burry Port, with the tablet that tells the story of the flight",
+        "Cofeb Amelia Earhart ar Heol Stepney, Porth Tywyn, gyda’r llechen sy’n adrodd hanes yr hediad"),
+    "morriston-morriscastle": fig("morriston", "3879098", "Alan Richards", 640, 416,
+        "The ruined towers of Morris Castle, built between 1768 and 1775 to house colliers and their families",
+        "Tyrau adfeiliedig Castell Morris, a godwyd rhwng 1768 ac 1775 yn gartref i lowyr a’u teuluoedd"),
+    "morriston-stjohn": fig("morriston", "5969725", "Jaggery", 640, 526,
+        "St John’s Church, Morriston, on its island at the crossroads of Woodfield Street and Morfydd Street",
+        "Eglwys Sant Ioan, Treforys, ar ei hynys ar groesffordd Stryd Woodfield a Stryd Morfydd"),
+    "morriston-tabernacl": fig("morriston", "6194311", "Jaggery", 436, 640,
+        "Capel y Tabernacl, Morriston, built in 1870–72, with its columned front beside its tower",
+        "Capel y Tabernacl, Treforys, a godwyd yn 1870–72, gyda’i ffryntiad colofnog wrth ymyl ei thŵr"),
+    "blaenau-ffestiniog-tips": fig("blaenau-ffestiniog", "170583", "E Gammie", 640, 424,
+        "Slate tips at Blaenau Ffestiniog in 1984, with inclines and a zigzag path across their slopes",
+        "Tomennydd llechi ym Mlaenau Ffestiniog yn 1984, gydag incleins a llwybr igam-ogam ar draws eu llethrau"),
+    "blaenau-ffestiniog-jerusalem": fig("blaenau-ffestiniog", "589455", "Eric Jones", 640, 574,
+        "Jerusalem Independent Chapel, Blaenau Ffestiniog, built in 1868, with its doorway in the gable end",
+        "Capel Annibynwyr Jerwsalem, Blaenau Ffestiniog, a godwyd yn 1868, gyda’i ddrws yn y talcen"),
+    "blaenau-ffestiniog-station": fig("blaenau-ffestiniog", "56443", "Anthony Brunning", 640, 480,
+        "A Ffestiniog Railway steam train at Blaenau Ffestiniog station, with the mountains behind the town",
+        "Trên stêm Rheilffordd Ffestiniog yng ngorsaf Blaenau Ffestiniog, gyda’r mynyddoedd y tu ôl i’r dref"),
+    "brymbo-stmary": fig("brymbo", "623442", "Eirian Evans", 640, 480,
+        "St Mary’s Church, Brymbo, built in 1871–2 to the design of T. H. Wyatt",
+        "Eglwys y Santes Fair, Brymbo, a godwyd yn 1871–2 i gynllun T. H. Wyatt"),
+    "brymbo-steelworks-1962": fig("brymbo", "3735088", "Ben Brooksbank", 640, 359,
+        "Brymbo Steelworks behind the railway lines at Brymbo Middle signal box in 1962",
+        "Gwaith Dur Brymbo y tu ôl i’r rheilffyrdd ger blwch signalau Brymbo Middle yn 1962"),
+    "brymbo-heritage": fig("brymbo", "881996", "Stephen Dewhirst", 640, 148,
+        "Wilkinson’s old blast furnace, ‘Old No. 1’, at the heart of the old Brymbo works in 2008",
+        "Hen ffwrnais chwyth Wilkinson, ‘Old No. 1’, yng nghanol hen waith Brymbo yn 2008"),
+})
