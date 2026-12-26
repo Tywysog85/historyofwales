@@ -60,7 +60,7 @@ FAQ = {
         ("What happened to Weobley in the rising of Owain Glyndŵr?",
          "On 2 May 1410 a jury at Hereford found that the site of the manor was worth nothing at all a year, because its houses and buildings had been destroyed by attacks of the Welsh rebels. It was the worst damage in the castle’s history.",
          "Beth ddigwyddodd i Weble yng ngwrthryfel Owain Glyndŵr?",
-         "Ar 2 Mai 1410 cafodd rheithgor yn Henffordd nad oedd safle’r faenor yn werth dim o gwbl y flwyddyn, am fod ei dai a’i adeiladau wedi’u dinistrio gan ymosodiadau gwrthryfelwyr Cymru. Hwn oedd y difrod gwaethaf yn hanes y castell."),
+         "Ar 2 Mai 1410 canfu rheithgor yn Henffordd nad oedd safle’r faenor yn werth dim o gwbl y flwyddyn, am fod ei dai a’i adeiladau wedi’u dinistrio gan ymosodiadau gwrthryfelwyr Cymru. Hwn oedd y difrod gwaethaf yn hanes y castell."),
         ("What did Sir Rhys ap Thomas add?",
          "Sir Rhys ap Thomas of Dinefwr, who joined Henry Tudor in 1485, gave the Great Hall a two-storey porch, so that guests came in from the court by a grander door, and the middle part of the south range is also his work.",
          "Beth a ychwanegodd Syr Rhys ap Thomas?",

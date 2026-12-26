@@ -457,7 +457,7 @@ _s("cb21-cadw-weobley-sam", "Cadw scheduled monument GM010", "Heneb gofrestredig
    _SAM + "137")
 _s("cb21-cadw-weobley-visit", "Cadw, Weobley Castle", "Cadw, Castell Weble",
    "Weobley Castle: visit page and ‘More about Weobley Castle’", *_CADW,
-   "On the windswept north coast of Gower, overlooking marshes and mudflats with the Llwchwr estuary beyond; ‘this fortified "
+   "On the windswept north coast of Gower, overlooking marshes and mudflats with the Loughor estuary beyond; ‘this fortified "
    "manor house was raised in stages by the wealthy de la Bere family, stewards to the lords of Gower’; the grand hall, "
    "guest chambers with indoor latrines and the lord’s solar suggest considerable splendour, while the watchtower, "
    "crenellated wall-tops and a south-west tower raised to battlement height show that these were still dangerous times; "
@@ -781,8 +781,8 @@ LONG["st-quintins-castle"] = dict(
 # =====================================================================
 LONG["weobley-castle"] = dict(
     en=[
-        "Weobley Castle sits on the edge of a steep green scarp on the north coast of Gower, looking out over the salt marshes of Llanrhidian and the wide sands of the Llwchwr estuary.[[cite:cb21-cadw-weobley,cb21-cadw-weobley-visit]] It is not a great fortress but a fortified manor house, built round a square court by a family of knights in the fourteenth century, and its northern rooms still stand almost to their full height.[[cite:cb21-cadw-weobley]] Cadw calls it an exceptionally well preserved house of a medieval lord, ‘of predominantly domestic rather than military character’, and it was later the property of one of the great Welshmen of the age, Sir Rhys ap Thomas.[[cite:cb21-cadw-weobley]]",
-        "|| Stands | On a scarp above Llanrhidian Marsh and the Llwchwr estuary, Gower[[cite:cb21-cadw-weobley]]",
+        "Weobley Castle sits on the edge of a steep green scarp on the north coast of Gower, looking out over the salt marshes of Llanrhidian and the wide sands of the Loughor estuary.[[cite:cb21-cadw-weobley,cb21-cadw-weobley-visit]] It is not a great fortress but a fortified manor house, built round a square court by a family of knights in the fourteenth century, and its northern rooms still stand almost to their full height.[[cite:cb21-cadw-weobley]] Cadw calls it an exceptionally well preserved house of a medieval lord, ‘of predominantly domestic rather than military character’, and it was later the property of one of the great Welshmen of the age, Sir Rhys ap Thomas.[[cite:cb21-cadw-weobley]]",
+        "|| Stands | On a scarp above Llanrhidian Marsh and the Loughor estuary, Gower[[cite:cb21-cadw-weobley]]",
         "|| Built | In stages from about 1304 to 1327, by David de la Bere[[cite:cb21-cadw-weobley]]",
         "|| Later owner | Sir Rhys ap Thomas, who added the porch and chapel range[[cite:cb21-cadw-weobley]]",
         "|| Old names | Webbeley, Webley, Wybley[[cite:cb21-cartae-1397,cb21-cartae-1410,cb21-cartae-1558]]",
@@ -822,7 +822,7 @@ LONG["weobley-castle"] = dict(
         "## The House Today",
         "The castle fell into decay, and since 1911 it has been in the care of the State.[[cite:cb21-cadw-weobley]] The buildings are of local limestone, roughly coursed, with dressings of better stone.[[cite:cb21-cadw-weobley]] The north side, perched on the edge of the scarp, stands nearly to its full height except for the roofs, ‘a most impressive mass’; the south side survives only at ground level, though the whole plan can be traced.[[cite:cb21-cadw-weobley]]",
         "You come in through the west gatehouse, two storeys high, with large arched doors to the outside and to the court.[[cite:cb21-cadw-weobley]] The hall door at its south-east corner still has the hole for the wooden bar that barred it.[[cite:cb21-cadw-weobley]] The east window of the hall has stone mullions and a transom, with five-lobed heads to its top lights and rebates for shutters.[[cite:cb21-cadw-weobley]] In the kitchen below, part of the floor is cobbled, with hollows for drains, and there are fireplaces in two walls; this room may at first have been the hall itself.[[cite:cb21-cadw-weobley]] The solar has been given a new roof and now holds an exhibition on the castle and the other old monuments of Gower.[[cite:cb21-cadw-weobley]]",
-        "The view is the thing most people remember. It must be much as the de la Beres saw it seven hundred years ago: the marshes and mudflats, the wild Llwchwr estuary, and Carmarthenshire beyond.[[cite:cb21-cadw-weobley-visit]] Across the water lies Llanelli, and from the lookout at the top of the stair turret the whole estuary is spread out below.[[cite:cb21-lewis-llanrhidian,cb21-cadw-weobley]]",
+        "The view is the thing most people remember. It must be much as the de la Beres saw it seven hundred years ago: the marshes and mudflats, the wild Loughor estuary, and Carmarthenshire beyond.[[cite:cb21-cadw-weobley-visit]] Across the water lies Llanelli, and from the lookout at the top of the stair turret the whole estuary is spread out below.[[cite:cb21-lewis-llanrhidian,cb21-cadw-weobley]]",
         "## More to Read",
         "-> place-pennard-castle.html | Pennard Castle",
         "-> place-oystermouth-castle.html | Oystermouth Castle",
@@ -989,7 +989,7 @@ PHOTOS = {
                       "Castell Pen-hŵ o fynwent Sant Ioan Fedyddiwr", "Brassknocker, CC BY-SA 4.0"),
     "st-quintins-castle": ("Castel Cowbridge - panoramio.jpg", "The ruins of St Quintin's Castle, Llanblethian, near Cowbridge",
                            "Adfeilion Castell Llanfleiddan ger y Bont-faen", "cowbridgeguide.co.uk, CC BY 3.0"),
-    "weobley-castle": ("Weobley Castle - geograph.org.uk - 265918.jpg", "Weobley Castle with the Llwchwr estuary beyond",
+    "weobley-castle": ("Weobley Castle - geograph.org.uk - 265918.jpg", "Weobley Castle with the Loughor estuary beyond",
                        "Castell Weble ac aber Llwchwr y tu hwnt", "Jennifer Luther Thomas, CC BY-SA 2.0"),
     "newport-castle-gwent": ("Newport Castle.jpg", "Newport Castle on the bank of the River Usk",
                              "Castell Casnewydd ar lan afon Wysg", "Owain (English Wikipedia), CC BY-SA 2.5"),

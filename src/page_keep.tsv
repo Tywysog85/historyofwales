@@ -898,6 +898,7 @@ cy/erthyglau/bywyd-bob-dydd-cymru-yr-oesoedd-canol-cynnar	6911	25	0	0	0	176	10	1
 cy/erthyglau/cacen-waed-gwyddau	4009	23	0	0	0	231	9	1	39	19
 cy/erthyglau/cad-goddeu-brwydr-y-coed	9141	29	1	0	0	454	12	1	52	58
 cy/erthyglau/cadoediad-nadolig-1914-cymru	4616	24	1	0	0	277	8	1	57	20
+cy/erthyglau/cadrawd	4152	25	0	0	0	215	7	1	46	13
 cy/erthyglau/caeau-hafod-a-hendre	7521	25	0	0	0	222	9	1	32	21
 cy/erthyglau/caer-rufeinig-coelbren	6130	25	0	0	0	210	9	1	48	11
 cy/erthyglau/caer-rufeinig-pen-y-gaer	6435	26	0	0	0	205	8	1	35	19
@@ -972,7 +973,7 @@ cy/erthyglau/david-samwell-llawfeddyg-cook	4511	24	1	0	0	155	8	1	35	9
 cy/erthyglau/deddf-cenedlaethau-r-dyfodol-2015	6703	24	0	0	0	319	8	1	31	45
 cy/erthyglau/deddf-llywodraeth-cymru-1998	6828	24	0	0	0	391	9	1	37	58
 cy/erthyglau/deddf-llywodraeth-cymru-2006	8542	26	0	0	0	409	6	1	39	59
-cy/erthyglau/deddf-rhoi-organau-2013	8067	27	0	0	0	398	6	1	40	56
+cy/erthyglau/deddf-rhoi-organau-2013	8194	27	0	0	0	412	6	1	41	58
 cy/erthyglau/deiniol-williams-addysg-brycheiniog	4695	23	0	0	0	132	8	1	32	6
 cy/erthyglau/disgrifiad-gerallt-o-gymru	5537	26	0	0	0	153	9	1	31	10
 cy/erthyglau/diwedd-y-daith	6116	22	0	0	0	348	9	1	47	36
@@ -990,7 +991,7 @@ cy/erthyglau/eglwys-pencraig-maesyfed	7078	26	0	0	0	391	9	1	72	32
 cy/erthyglau/eglwysi-fforest-clud	7904	26	0	0	0	531	5	1	83	54
 cy/erthyglau/eira-mawr-1881-cymru	4045	18	0	0	0	200	6	1	41	14
 cy/erthyglau/eisteddfod	11855	46	1	0	0	587	20	1	59	77
-cy/erthyglau/eleanor-vachell-botanegydd	4519	23	0	0	0	311	6	1	66	21
+cy/erthyglau/eleanor-vachell-botanegydd	4651	23	0	0	0	327	6	1	66	24
 cy/erthyglau/elen-a-r-wir-groes	5173	25	0	0	0	135	8	1	31	7
 cy/erthyglau/elidir-war	5415	24	0	0	0	248	7	1	58	13
 cy/erthyglau/emral-a-theulu-puleston	7297	23	1	0	0	442	9	1	64	50
@@ -1065,6 +1066,7 @@ cy/erthyglau/john-lewis-llynwene-a-hanes-prydain-fawr	4353	26	0	0	0	144	5	1	25	1
 cy/erthyglau/john-morris-ac-oes-arthur	4830	25	0	0	0	248	7	1	38	24
 cy/erthyglau/john-sparkes-comedian	4840	22	0	0	0	433	7	1	59	49
 cy/erthyglau/john-williams-a-madog	6045	27	2	0	0	234	5	1	41	19
+cy/erthyglau/john-williams-ystrad-meurig	6332	24	0	0	0	397	7	1	72	34
 cy/erthyglau/joseph	3509	26	1	0	0	33	7	1	7	2
 cy/erthyglau/language	7303	23	0	0	0	384	7	1	46	42
 cy/erthyglau/learning	7395	23	0	0	0	354	6	1	42	39
@@ -3407,7 +3409,7 @@ cy/pobl/teulyddog	3113	15	2	0	1	156	14	1	25	16
 cy/pobl/tewdrig	9192	56	0	0	4	280	100	1	30	38
 cy/pobl/teyrnog	5249	29	1	0	1	160	13	1	35	10
 cy/pobl/teyrnon	4298	34	0	0	5	84	71	1	14	7
-cy/pobl/theophilus-evans	6353	40	1	0	6	210	25	1	27	25
+cy/pobl/theophilus-evans	6432	41	1	0	6	210	26	1	27	25
 cy/pobl/theophilus-jones	6121	34	4	0	3	177	20	1	39	10
 cy/pobl/thomas-bushell	3146	25	0	0	3	158	21	1	23	17
 cy/pobl/thomas-button	6255	39	0	0	4	222	30	1	39	20
@@ -5693,6 +5695,7 @@ en/long-reads/builth-longhouses	8975	26	0	0	0	364	14	1	57	34
 en/long-reads/bulkeley-papers-baron-hill	7510	24	0	0	0	228	9	1	56	10
 en/long-reads/burnt-mounds-of-south-wales	6921	27	0	0	0	261	10	1	63	12
 en/long-reads/cad-goddeu	9442	29	1	0	0	415	12	1	52	49
+en/long-reads/cadrawd	4467	25	0	0	0	215	7	1	46	13
 en/long-reads/cae-mickney-and-presaddfed-urns	7072	26	0	0	0	279	8	1	63	15
 en/long-reads/caerau-hillfort	6424	24	1	0	0	352	10	1	52	37
 en/long-reads/caernarfon-gold-talisman	6196	24	0	0	0	174	9	1	40	9
@@ -5755,7 +5758,7 @@ en/long-reads/earlier-madoc	5176	26	2	0	0	124	12	1	23	10
 en/long-reads/ednowain-bendew	7779	25	0	0	0	337	9	1	83	15
 en/long-reads/efrog	6500	23	0	0	0	323	7	1	55	32
 en/long-reads/eisteddfod	12610	46	1	0	0	587	20	1	59	77
-en/long-reads/eleanor-vachell-botanist	4676	23	0	0	0	311	6	1	66	21
+en/long-reads/eleanor-vachell-botanist	4808	23	0	0	0	327	6	1	66	24
 en/long-reads/elidir-the-compassionate	5780	24	0	0	0	248	7	1	58	13
 en/long-reads/elizabethan-pembrokeshire	8353	24	0	0	0	270	9	1	58	18
 en/long-reads/empress-helen-true-cross	5529	25	0	0	0	135	8	1	31	7
@@ -5839,6 +5842,7 @@ en/long-reads/john-lewis-history-of-great-britain	5208	26	0	0	0	144	5	1	25	12
 en/long-reads/john-morris-age-of-arthur	5218	25	0	0	0	248	7	1	38	24
 en/long-reads/john-sparkes-comedian	5052	22	0	0	0	433	7	1	59	49
 en/long-reads/john-williams-madog-enquiry	6450	27	2	0	0	234	5	1	41	19
+en/long-reads/john-williams-ystrad-meurig	6559	24	0	0	0	397	7	1	72	34
 en/long-reads/joseph	3827	26	1	0	0	33	7	1	7	2
 en/long-reads/kenfig-under-the-sand	8253	26	0	0	0	349	6	1	65	28
 en/long-reads/kerry-hill-dykes	8889	23	0	0	0	273	10	1	44	26
@@ -5922,7 +5926,7 @@ en/long-reads/old-churches	6104	23	0	0	0	355	13	1	61	32
 en/long-reads/old-fields-of-north-wales	6434	23	0	0	0	153	8	1	19	16
 en/long-reads/old-quay-house-penally	8446	28	0	0	0	369	11	1	76	24
 en/long-reads/old-radnor-church	8435	26	0	0	0	391	9	1	72	32
-en/long-reads/organ-donation-act-2013	8014	27	0	0	0	398	6	1	40	56
+en/long-reads/organ-donation-act-2013	8129	27	0	0	0	412	6	1	41	58
 en/long-reads/owain-glyndwr-arms-and-seals	6621	25	0	0	0	266	10	1	45	25
 en/long-reads/owen-edwards-s4c	6387	22	0	0	0	403	6	1	78	32
 en/long-reads/patricia-wiltshire	4612	20	0	0	0	340	4	1	51	38
@@ -6987,7 +6991,7 @@ en/people/teulyddog	3344	15	2	0	1	156	14	1	25	16
 en/people/tewdrig	10073	56	0	0	4	280	100	1	30	38
 en/people/teyrnog	5591	29	1	0	1	160	13	1	35	10
 en/people/teyrnon	4584	34	0	0	5	84	71	1	14	7
-en/people/theophilus-evans	7004	40	1	0	6	210	25	1	27	25
+en/people/theophilus-evans	7091	41	1	0	6	210	26	1	27	25
 en/people/theophilus-jones	6954	34	4	0	3	177	20	1	39	10
 en/people/thomas-bushell	3315	25	0	0	3	158	21	1	23	17
 en/people/thomas-button	6733	39	0	0	4	222	30	1	39	20
@@ -8560,7 +8564,3 @@ en/visit/stdavids	1727	29	0	0	0	0	26	1	0	0
 en/visit/teifi	1768	29	0	0	0	0	26	1	0	0
 en/visit/tywi	1866	29	0	0	0	0	26	1	0	0
 en/visit/valleys	2185	33	0	0	0	0	29	1	0	0
-cy/erthyglau/cadrawd	4152	25	0	0	0	215	7	1	46	13
-cy/erthyglau/john-williams-ystrad-meurig	6332	24	0	0	0	397	7	1	72	34
-en/long-reads/cadrawd	4467	25	0	0	0	215	7	1	46	13
-en/long-reads/john-williams-ystrad-meurig	6559	24	0	0	0	397	7	1	72	34
