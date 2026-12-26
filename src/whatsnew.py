@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-26", 'Halkyn Mountain: the Miners’ Common', 'Mynydd Helygain: Comin y Mwynwyr',
+     'A new long read on two thousand years of lead on Halkyn Mountain, from a Roman pig of lead and the free miners of Tegeingl to the ten-mile Milwr Tunnel, the Welsh chapels and the graziers of today.',
+     'Erthygl hir newydd am ddwy fil o flynyddoedd o blwm ar Fynydd Helygain, o fochyn plwm Rhufeinig a mwynwyr rhydd Tegeingl i Dwnnel Milwr deng milltir o hyd, y capeli Cymraeg a phorwyr heddiw.',
+     "story-halkyn-mountain.html"),
     ("2026-12-26", "Goose Blood Tart, the Christmas Treat of Four Montgomeryshire Villages", "Cacen Waed Gwyddau, Danteithfwyd Nadolig Pedwar Pentref ym Maldwyn",
      "A new long read: the sweet Christmas tart of Trefeglwys, Staylittle, Llanbrynmair and Llangurig, made with goose blood, currants and golden syrup and found nowhere else in Wales, with the recipe, the geese that paid the rent and the goose that broke a man out of prison.",
      "Darn hir newydd: cacen Nadolig felys Trefeglwys, Penffordd-las, Llanbryn-mair a Llangurig, o waed gwyddau, cyrens a thriog melyn, na chafwyd mohoni yn unman arall yng Nghymru, gyda’r rysáit, y gwyddau a dalai’r rhent a’r ŵydd a ryddhaodd ddyn o’r carchar.",
