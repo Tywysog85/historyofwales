@@ -6,8 +6,8 @@ vol. III pp. 19–20 (Fflewyn), 148–149 (Gredifael), 290 (Iddon) and 405 (Mael
 363–364 (Ynyr Gwent); in the site library, the Account of Brychan, Bonedd y Saint, the Life of Saint Beuno, the Book
 of Llandaff (chapters III and V), the Iolo Manuscripts and Enwogion Cymru; Cadw's listing of St Gredifael's church
 (chip g80-cadw-penmynydd-church). Baring-Gould's own doubts are left out (EDITORIAL.md).
-Gwrthwl (LBS vol. III p. 214) has no page: "Of this saint nothing is known"; he is known only by the name of his
-church, Llanwrthwl, a place-name in Caio and the feast of 2 March."""
+Gwrthwl (LBS vol. III p. 214) is told on the shared page saints-of-brycheiniog (src/saintpages_15b.py): his
+church, Llanwrthwl, the place-names in Caio and the feast of 2 March."""
 from people2a import P
 from refs2 import BARING
 

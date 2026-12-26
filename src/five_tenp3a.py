@@ -189,10 +189,10 @@ _c("t3pa-morris-1277", _MO_S, _MO_T + ", pp. 111–112 and 121–123", _MO_BY,
    _MO)
 _c("t3pa-morris-1282", _MO_S, _MO_T + ", pp. 171–172", _MO_BY,
    ("In 1282 Roger Mortimer garrisoned his four chief castles at his own expense: Cefnllys and Dolforwyn each with "
-    "eight horse and twenty foot, Dinbod with five horse and thirty foot, and Radnor with four horse and twelve "
+    "eight horse and twenty foot, Dunawd with five horse and thirty foot, and Radnor with four horse and twelve "
     "foot.",
     "Yn 1282 gosododd Roger Mortimer wŷr yn ei bedwar prif gastell ar ei gost ei hun: Cefnllys a Dolforwyn bob un "
-    "ag wyth marchog ac ugain o wŷr traed, Dinbod â phump marchog a deg ar hugain o wŷr traed, a Maesyfed â "
+    "ag wyth marchog ac ugain o wŷr traed, Dunawd â phump marchog a deg ar hugain o wŷr traed, a Maesyfed â "
     "phedwar marchog a deuddeg o wŷr traed."),
    _MO)
 _c("t3pa-morris-llandovery", _MO_S, _MO_T + ", pp. 125, 146–147, 169, 174 and 313", _MO_BY,

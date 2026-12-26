@@ -533,7 +533,7 @@ ADD["battle:dinasnewydd921"] = dict(
         "## Rheolwr Cymru gyfan",
         "Tra bu Idwal Foel fyw, teyrnasai dau ŵyr Rhodri ochr yn ochr, Idwal yn y gogledd a Hywel yn y de. Yn 942 OC cododd "
         "Idwal yn erbyn Edmund, brenin newydd Lloegr, a syrthiodd ef a’i frawd Elisedd mewn brwydr.[[cite:f20a-lloyd1-hywel]]",
-        "Wedi hynny daeth Hywel yn yr hyn a’i gelwir yn y llyfrau cyfraith, rheolwr Cymru gyfan drwy ras Duw. Roedd y "
+        "Wedi hynny daeth Hywel yn yr hyn y’i gelwir yn y llyfrau cyfraith, rheolwr Cymru gyfan drwy ras Duw. Roedd y "
         "deyrnas a ffurfiwyd ym mlynyddoedd Dinas Newydd wedi tyfu’n deyrnas y brenin y mae cyfreithiau Cymru’n dwyn ei enw "
         "o hyd.[[cite:f20a-lloyd1-hywel]]",
         "## Dechrau teyrnasiad mawr",
