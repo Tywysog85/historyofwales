@@ -11,6 +11,22 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+("2026-12-26", "Llanover: the Page Has Grown", "Llanofer: Mae’r Dudalen wedi Tyfu",
+ "The page on Llanover has grown into a full story with new photos: Saint Gofor’s church, Lady Llanover, Benjamin Hall and Big Ben.",
+ "Mae’r dudalen am Lanofer wedi tyfu’n stori lawn gyda lluniau newydd: eglwys Gofor Sant, Arglwyddes Llanofer, Benjamin Hall a Big Ben.",
+ "town-llanover.html"),
+("2026-12-26", "Machynlleth: the Page Has Grown", "Machynlleth: Mae’r Dudalen wedi Tyfu",
+ "The page on Machynlleth has grown into a full story with new photos: Owain Glyndŵr’s parliament, the Royal House, the clock tower and Y Plas.",
+ "Mae’r dudalen am Fachynlleth wedi tyfu’n stori lawn gyda lluniau newydd: senedd Owain Glyndŵr, y Tŷ Brenhinol, y tŵr cloc a’r Plas.",
+ "town-machynlleth.html"),
+("2026-12-26", "Y Felinheli: the Page Has Grown", "Y Felinheli: Mae’r Dudalen wedi Tyfu",
+ "The page on Y Felinheli has grown into a full story with new photos: Llanfair-is-gaer church, the victory of Moel-y-don and the slate port.",
+ "Mae’r dudalen am Y Felinheli wedi tyfu’n stori lawn gyda lluniau newydd: eglwys Llanfair-is-gaer, buddugoliaeth Moel-y-don a’r porthladd llechi.",
+ "town-y-felinheli.html"),
+("2026-12-26", "Neath: the Page Has Grown", "Castell-nedd: Mae’r Dudalen wedi Tyfu",
+ "The page on Neath has grown into a full story with new photos: Roman Nidum, the abbey, the Welsh victories of 1136 and the ironworks.",
+ "Mae’r dudalen am Gastell-nedd wedi tyfu’n stori lawn gyda lluniau newydd: Nidum Rufeinig, yr abaty, buddugoliaethau Cymreig 1136 a’r gweithfeydd haearn.",
+ "town-neath.html"),
     ("2026-12-26", "Goose Blood Tart, the Christmas Treat of Four Montgomeryshire Villages", "Cacen Waed Gwyddau, Danteithfwyd Nadolig Pedwar Pentref ym Maldwyn",
      "A new long read: the sweet Christmas tart of Trefeglwys, Staylittle, Llanbrynmair and Llangurig, made with goose blood, currants and golden syrup and found nowhere else in Wales, with the recipe, the geese that paid the rent and the goose that broke a man out of prison.",
      "Darn hir newydd: cacen Nadolig felys Trefeglwys, Penffordd-las, Llanbryn-mair a Llangurig, o waed gwyddau, cyrens a thriog melyn, na chafwyd mohoni yn unman arall yng Nghymru, gyda’r rysáit, y gwyddau a dalai’r rhent a’r ŵydd a ryddhaodd ddyn o’r carchar.",
