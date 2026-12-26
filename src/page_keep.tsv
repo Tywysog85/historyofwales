@@ -16,7 +16,7 @@ cy/3d/sycharth	359	1	0	0	0	0	2	1	0	0
 cy/athrawon/ancient	2288	22	0	0	0	0	6	1	0	0
 cy/athrawon/britons	3480	27	1	0	0	31	11	1	2	5
 cy/athrawon/glyndwr	2542	27	1	0	0	0	11	1	0	0
-cy/athrawon/industrial	2817	27	1	0	0	9	11	1	1	1
+cy/athrawon/industrial	2904	27	1	0	0	9	11	1	1	1
 cy/athrawon/kings	2703	27	1	0	0	0	11	1	0	0
 cy/athrawon/medieval	3199	27	1	0	0	0	11	1	0	0
 cy/athrawon/modern	2687	27	1	0	0	0	11	1	0	0
@@ -1120,6 +1120,7 @@ cy/erthyglau/merthyr-rising	10133	34	2	0	0	589	13	1	38	100
 cy/erthyglau/miles-o-gaerloyw	4892	22	0	0	0	332	8	1	61	29
 cy/erthyglau/mwynglawdd	7901	28	0	0	0	521	5	1	76	56
 cy/erthyglau/mynwent-llancatal	4369	21	0	0	0	169	9	1	41	9
+cy/erthyglau/mynydd-helygain	7376	25	0	0	0	364	6	1	65	32
 cy/erthyglau/nansi-richards-telynores-maldwyn	5619	26	0	0	0	319	9	1	63	25
 cy/erthyglau/nant-gwrtheyrn-y-pentref	7389	29	0	0	0	541	6	1	86	55
 cy/erthyglau/nest	6302	25	0	0	0	196	11	1	22	22
@@ -1388,7 +1389,7 @@ cy/lleoedd/cantref-rhosyr	7238	36	0	0	9	414	9	1	72	38
 cy/lleoedd/cantref-rhufoniog	6797	34	0	0	7	341	9	1	63	30
 cy/lleoedd/cantref-selyf	8543	33	0	0	7	457	9	1	72	49
 cy/lleoedd/cantref-talgarth	8947	35	0	0	7	431	8	1	75	41
-cy/lleoedd/cantref-tegeingl	7040	38	0	0	7	372	10	1	62	36
+cy/lleoedd/cantref-tegeingl	7153	39	0	0	7	372	11	1	62	36
 cy/lleoedd/cantref-tewdos	8228	34	0	0	7	372	9	1	63	35
 cy/lleoedd/cantref-uwch-aeron	8153	33	1	0	10	429	9	1	66	46
 cy/lleoedd/capel-garmon-chambered-tomb	4277	24	0	0	6	207	9	1	35	18
@@ -1475,6 +1476,8 @@ cy/lleoedd/cricieth	11762	33	2	0	10	700	10	1	81	88
 cy/lleoedd/crickhowell-castle	5881	31	0	0	10	283	9	1	63	18
 cy/lleoedd/cromlechs-coity-tythegston-creigiau	8927	34	0	0	6	456	10	1	66	50
 cy/lleoedd/crosses-and-holy-well-of-cwm-gwaun	10246	33	0	0	10	527	11	1	44	80
+cy/lleoedd/crosses-and-stones-of-whitford-rhuddlan-and-trelawnyd	7470	29	0	0	10	280	12	1	40	30
+cy/lleoedd/crosses-of-corwen-derwen-llandrillo-and-llanrhudd	11481	31	0	0	10	514	12	1	56	72
 cy/lleoedd/crosses-of-eglwyswrw-and-nevern	8605	33	0	0	10	464	10	1	47	66
 cy/lleoedd/crug-eryr-castle	4136	21	0	0	10	247	10	1	38	26
 cy/lleoedd/crug-hywel	5057	33	0	0	7	234	9	1	39	22
@@ -1569,7 +1572,7 @@ cy/lleoedd/gwrych-castle	5301	27	0	0	6	279	9	1	46	27
 cy/lleoedd/gwydir-castle	6946	31	0	0	4	391	10	1	64	39
 cy/lleoedd/gwynedd-commote-courts	7619	32	0	0	10	357	9	1	45	39
 cy/lleoedd/hafod	3691	32	0	0	6	247	13	1	25	34
-cy/lleoedd/halkyn-castle	3406	19	0	0	6	167	10	1	33	12
+cy/lleoedd/halkyn-castle	3544	21	0	0	6	167	11	1	33	12
 cy/lleoedd/harlech	11617	50	1	0	9	651	32	1	77	80
 cy/lleoedd/harold-stone-and-the-stones-of-rhos	11261	34	0	0	7	689	11	1	47	117
 cy/lleoedd/harolds-stones-trellech	4119	27	0	0	7	259	10	1	36	29
@@ -1590,6 +1593,7 @@ cy/lleoedd/holt-castle	7763	31	0	0	10	408	9	1	57	46
 cy/lleoedd/hwylfar-ceirw-and-the-great-orme	6854	30	0	0	7	371	11	1	54	43
 cy/lleoedd/hyddgen-stone-row-and-the-standing-stones-of-arwystli	8564	29	0	0	7	401	12	1	34	57
 cy/lleoedd/inscribed-stones-and-crosses-of-merthyr-mawr	8706	30	0	0	7	412	10	1	42	59
+cy/lleoedd/inscribed-stones-of-bardsey-llangian-and-aberdaron	9631	30	0	0	7	414	12	1	53	46
 cy/lleoedd/inscribed-stones-of-cenarth-llanfihangel-ar-arth-and-llanpumsaint	9281	32	0	0	7	411	11	1	55	46
 cy/lleoedd/inscribed-stones-of-gwytherin-and-llangernyw	10034	32	0	0	7	368	11	1	50	41
 cy/lleoedd/inscribed-stones-of-llanwnnws-llanllyr-and-llanilar	8907	34	3	0	7	448	10	1	52	58
@@ -1672,7 +1676,7 @@ cy/lleoedd/merthyr	7385	44	0	0	6	286	31	1	15	47
 cy/lleoedd/moel-arthur	6614	33	0	0	7	476	9	1	80	48
 cy/lleoedd/moel-hiraddug	6682	34	0	0	7	460	9	1	81	43
 cy/lleoedd/moel-y-gaer-llanbedr	5274	32	0	0	7	238	10	1	31	30
-cy/lleoedd/moel-y-gaer-rhosesmor	5258	33	0	0	7	281	9	1	59	19
+cy/lleoedd/moel-y-gaer-rhosesmor	5371	34	0	0	7	281	10	1	59	19
 cy/lleoedd/mold	8235	36	0	0	7	451	21	1	44	63
 cy/lleoedd/mold-castle	6572	34	0	0	10	378	9	1	60	38
 cy/lleoedd/monmouth-castle	12393	35	1	0	10	713	9	1	91	84
@@ -2482,11 +2486,13 @@ cy/oesoedd/britons	7212	66	0	0	7	19	167	1	1	3
 cy/oesoedd/glyndwr	16919	104	0	0	9	565	113	1	46	79
 cy/oesoedd/industrial	14893	220	0	0	6	132	260	1	13	17
 cy/oesoedd/kings	5512	85	0	0	7	0	108	1	0	0
+cy/oesoedd/medieval	10080	115	0	0	10	9	288	1	1	1
+cy/oesoedd/modern	14191	251	0	0	7	9	285	1	1	1
 cy/oesoedd/medieval	10039	115	0	0	10	9	286	1	1	1
 cy/oesoedd/modern	14311	253	0	0	7	9	287	1	1	1
 cy/oesoedd/revival	7450	118	0	0	4	0	133	1	0	0
 cy/oesoedd/roman	13914	80	1	0	5	459	75	1	54	53
-cy/oesoedd/saints	27224	392	0	0	7	0	419	1	0	0
+cy/oesoedd/saints	27245	392	0	0	7	0	420	1	0	0
 cy/oesoedd/today	7513	129	0	0	5	28	120	1	3	3
 cy/oesoedd/tudor	6811	113	0	0	4	9	118	1	1	1
 cy/pobl/a-g-edwards	7208	23	0	0	3	336	16	1	62	26
@@ -2751,7 +2757,7 @@ cy/pobl/edmwnd-prys	6588	31	0	0	3	385	28	1	37	55
 cy/pobl/ednyfed-fychan	6827	28	0	0	5	254	24	1	35	28
 cy/pobl/edward-bowen	6356	25	0	0	1	348	17	1	53	37
 cy/pobl/edward-hughes-kinmel	6382	27	0	0	2	392	21	1	56	43
-cy/pobl/edward-lhuyd	5648	49	1	0	4	108	39	1	7	17
+cy/pobl/edward-lhuyd	5777	50	1	0	4	108	40	1	7	17
 cy/pobl/edward-thomas	6700	25	1	0	5	379	18	1	76	27
 cy/pobl/edwen	5946	21	1	0	1	235	9	1	28	30
 cy/pobl/edwyn-cynrig-roberts	6158	31	0	0	6	271	20	1	60	17
@@ -2871,7 +2877,7 @@ cy/pobl/gwenasedd	3327	15	0	0	1	161	13	1	14	24
 cy/pobl/gwenddolau	7773	35	0	0	5	288	61	1	32	37
 cy/pobl/gwendoline-margaret-davies	6777	37	0	0	1	387	18	1	46	51
 cy/pobl/gwenfaen	3306	16	0	0	1	150	13	1	16	20
-cy/pobl/gwenfrewi	4980	29	0	0	5	159	30	1	18	21
+cy/pobl/gwenfrewi	5116	30	0	0	5	159	31	1	18	21
 cy/pobl/gwenhwyfar	9593	46	0	0	7	333	86	1	30	46
 cy/pobl/gwenllian	9888	46	0	0	7	481	82	1	63	56
 cy/pobl/gwenllian-ferch-llywelyn	7966	38	0	0	10	254	73	1	35	27
@@ -3989,7 +3995,7 @@ cy/trefi/aberaeron	4752	26	0	0	4	250	11	1	49	19
 cy/trefi/abercarn	4058	33	0	0	4	141	18	1	28	11
 cy/trefi/abercynon	5193	26	0	0	4	243	16	1	45	19
 cy/trefi/aberdare	7902	42	0	0	4	391	17	1	44	46
-cy/trefi/aberdaron	8886	30	0	0	4	444	15	1	52	53
+cy/trefi/aberdaron	8933	30	0	0	4	444	16	1	52	53
 cy/trefi/aberdulais	6034	26	0	0	4	345	17	1	48	38
 cy/trefi/aberdyfi	6642	30	0	0	4	343	18	1	42	41
 cy/trefi/aberfan	6382	30	0	0	4	353	18	1	52	36
@@ -4267,11 +4273,13 @@ en/ages/britons	7681	66	0	0	7	19	167	1	1	3
 en/ages/glyndwr	18174	104	0	0	9	574	113	1	47	80
 en/ages/industrial	15125	220	0	0	6	132	260	1	13	17
 en/ages/kings	5791	85	0	0	7	0	108	1	0	0
+en/ages/medieval	10577	115	0	0	10	9	288	1	1	1
+en/ages/modern	14130	251	0	0	7	9	285	1	1	1
 en/ages/medieval	10532	115	0	0	10	9	286	1	1	1
 en/ages/modern	14241	253	0	0	7	9	287	1	1	1
 en/ages/revival	7691	118	0	0	4	9	133	1	1	1
 en/ages/roman	14461	80	1	0	5	459	75	1	54	53
-en/ages/saints	29429	392	0	0	7	0	419	1	0	0
+en/ages/saints	29453	392	0	0	7	0	420	1	0	0
 en/ages/today	7265	129	0	0	5	28	120	1	3	3
 en/ages/tudor	6963	113	0	0	4	9	118	1	1	1
 en/battles/aber-tywi	4907	22	1	0	3	163	8	1	22	18
@@ -5775,6 +5783,7 @@ en/long-reads/gwenllian-morgan	6333	25	0	0	0	262	9	1	48	22
 en/long-reads/gwrgant-and-morydd	6305	25	0	0	0	240	8	1	57	12
 en/long-reads/hafod-adam-dyffryn-ceiriog	6520	29	0	0	0	183	10	1	43	9
 en/long-reads/hafod-uchtryd	8959	26	2	0	0	602	5	1	101	57
+en/long-reads/halkyn-mountain	7471	25	0	0	0	364	6	1	65	32
 en/long-reads/hall-houses	5706	22	1	0	0	290	11	1	39	34
 en/long-reads/hen-dre-r-gelli	7828	28	0	0	0	189	9	1	36	16
 en/long-reads/hen-ogledd	6429	29	3	0	0	154	13	1	20	16
@@ -6309,7 +6318,7 @@ en/people/edmwnd-prys	7142	31	0	0	3	385	28	1	37	55
 en/people/ednyfed-fychan	7402	28	0	0	5	254	24	1	35	28
 en/people/edward-bowen	6814	25	0	0	1	348	17	1	53	37
 en/people/edward-hughes-kinmel	6728	27	0	0	2	392	21	1	56	43
-en/people/edward-lhuyd	5929	49	1	0	4	108	39	1	7	17
+en/people/edward-lhuyd	6054	50	1	0	4	108	40	1	7	17
 en/people/edward-thomas	7215	25	1	0	5	379	18	1	76	27
 en/people/edwen	6393	21	1	0	1	235	9	1	28	30
 en/people/edwyn-cynrig-roberts	6672	31	1	0	6	271	20	1	60	17
@@ -6429,7 +6438,7 @@ en/people/gwenasedd	3662	15	0	0	1	161	13	1	14	24
 en/people/gwenddolau	8438	35	0	0	5	288	61	1	32	37
 en/people/gwendoline-margaret-davies	6904	37	0	0	1	387	18	1	46	51
 en/people/gwenfaen	3501	16	0	0	1	150	13	1	16	20
-en/people/gwenfrewi	5104	29	0	0	5	159	30	1	18	21
+en/people/gwenfrewi	5234	30	0	0	5	159	31	1	18	21
 en/people/gwenhwyfar	10486	46	0	0	7	333	86	1	30	46
 en/people/gwenllian	10666	46	0	0	7	481	82	1	63	56
 en/people/gwenllian-ferch-llywelyn	8516	38	0	0	10	254	73	1	35	27
@@ -7144,7 +7153,7 @@ en/places/cantref-rhosyr	7887	36	0	0	9	414	9	1	72	38
 en/places/cantref-rhufoniog	7498	34	0	0	7	341	9	1	63	30
 en/places/cantref-selyf	9440	33	0	0	7	457	9	1	72	49
 en/places/cantref-talgarth	9835	35	0	0	7	431	8	1	75	41
-en/places/cantref-tegeingl	7584	38	0	0	7	372	10	1	62	36
+en/places/cantref-tegeingl	7673	39	0	0	7	372	11	1	62	36
 en/places/cantref-tewdos	9182	34	0	0	7	372	9	1	63	35
 en/places/cantref-uwch-aeron	8869	33	1	0	10	429	9	1	66	46
 en/places/capel-garmon-chambered-tomb	4308	24	0	0	6	207	9	1	35	18
@@ -7231,6 +7240,8 @@ en/places/cricieth	12346	33	2	0	10	700	10	1	81	88
 en/places/crickhowell-castle	6168	31	0	0	10	283	9	1	63	18
 en/places/cromlechs-coity-tythegston-creigiau	8880	34	0	0	6	456	10	1	66	50
 en/places/crosses-and-holy-well-of-cwm-gwaun	10361	33	0	0	10	527	11	1	44	80
+en/places/crosses-and-stones-of-whitford-rhuddlan-and-trelawnyd	7969	29	0	0	10	280	12	1	40	30
+en/places/crosses-of-corwen-derwen-llandrillo-and-llanrhudd	12135	31	0	0	10	514	12	1	56	72
 en/places/crosses-of-eglwyswrw-and-nevern	8490	33	0	0	10	464	10	1	47	66
 en/places/crug-eryr-castle	4352	21	0	0	10	247	10	1	38	26
 en/places/crug-hywel	5238	33	0	0	7	234	9	1	39	22
@@ -7325,7 +7336,7 @@ en/places/gwrych-castle	5458	27	0	0	6	279	9	1	46	27
 en/places/gwydir-castle	7637	31	0	0	4	391	10	1	64	39
 en/places/gwynedd-commote-courts	8192	32	0	0	10	357	9	1	45	39
 en/places/hafod	3801	32	0	0	6	247	13	1	25	34
-en/places/halkyn-castle	3608	19	0	0	6	167	10	1	33	12
+en/places/halkyn-castle	3732	21	0	0	6	167	11	1	33	12
 en/places/harlech	12041	50	1	0	9	651	32	1	77	80
 en/places/harold-stone-and-the-stones-of-rhos	11199	34	0	0	7	689	11	1	47	117
 en/places/harolds-stones-trellech	4218	27	0	0	7	259	10	1	36	29
@@ -7346,6 +7357,7 @@ en/places/holt-castle	8053	31	0	0	10	408	9	1	57	46
 en/places/hwylfar-ceirw-and-the-great-orme	7021	30	0	0	7	371	11	1	54	43
 en/places/hyddgen-stone-row-and-the-standing-stones-of-arwystli	9032	29	0	0	7	401	12	1	34	57
 en/places/inscribed-stones-and-crosses-of-merthyr-mawr	8953	30	0	0	7	412	10	1	42	59
+en/places/inscribed-stones-of-bardsey-llangian-and-aberdaron	9951	30	0	0	7	414	12	1	53	46
 en/places/inscribed-stones-of-cenarth-llanfihangel-ar-arth-and-llanpumsaint	9730	32	0	0	7	411	11	1	55	46
 en/places/inscribed-stones-of-gwytherin-and-llangernyw	10635	32	0	0	7	368	11	1	50	41
 en/places/inscribed-stones-of-llanwnnws-llanllyr-and-llanilar	9344	34	3	0	7	448	10	1	52	58
@@ -7428,7 +7440,7 @@ en/places/merthyr	7702	44	0	0	6	286	31	1	15	47
 en/places/moel-arthur	6858	33	0	0	7	476	9	1	80	48
 en/places/moel-hiraddug	6963	34	0	0	7	460	9	1	81	43
 en/places/moel-y-gaer-llanbedr	5451	32	0	0	7	238	10	1	31	30
-en/places/moel-y-gaer-rhosesmor	5260	33	0	0	7	281	9	1	59	19
+en/places/moel-y-gaer-rhosesmor	5352	34	0	0	7	281	10	1	59	19
 en/places/mold	8461	36	0	0	7	451	21	1	44	63
 en/places/mold-castle	6846	34	0	0	10	378	9	1	60	38
 en/places/monmouth-castle	13324	35	1	0	10	713	9	1	91	84
@@ -8220,7 +8232,7 @@ en/towns/aberaeron	5273	26	0	0	4	250	11	1	49	19
 en/towns/abercarn	4264	33	0	0	4	141	18	1	28	11
 en/towns/abercynon	5464	26	0	0	4	243	16	1	45	19
 en/towns/aberdare	8246	42	0	0	4	391	17	1	44	46
-en/towns/aberdaron	9437	30	0	0	4	444	15	1	52	53
+en/towns/aberdaron	9475	30	0	0	4	444	16	1	52	53
 en/towns/aberdulais	6285	26	0	0	4	345	17	1	48	38
 en/towns/aberdyfi	7231	30	0	0	4	343	18	1	42	41
 en/towns/aberfan	6875	30	0	0	4	353	18	1	52	36
