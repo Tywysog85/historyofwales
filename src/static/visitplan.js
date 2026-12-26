@@ -141,7 +141,9 @@
   }
   function hrs(s) { return s.h ? s.h[WIN ? 1 : 0] : null; }
   /* shut on the day: a winter weekday closure (h[2], November to March) or one that holds all year (h[3]) (evening audit, 14 Dec 2026) */
-  function shutToday(s) { return !!(s.h && ((WIN2 && s.h[2] && s.h[2].indexOf(TODAY) >= 0) || (s.h[3] && s.h[3].indexOf(TODAY) >= 0) || (s.h[4] && s.h[4].length && s.h[4].indexOf(MON) < 0))); }   /* h[4]: the months it opens (no. 39) */
+  /* h[5]: closed dates, "MM-DD" every year or "YYYY-MM-DD..YYYY-MM-DD" once (SHUT_DATES; audit, 26 Dec 2026, H01) */
+  function shutDate(s) { return !!(s.h && s.h[5]) && s.h[5].some(function (x) { return x.length === 5 ? VDATE.slice(5) === x : VDATE >= x.slice(0, 10) && VDATE <= x.slice(12); }); }
+  function shutToday(s) { return shutDate(s) || !!(s.h && ((WIN2 && s.h[2] && s.h[2].indexOf(TODAY) >= 0) || (s.h[3] && s.h[3].indexOf(TODAY) >= 0) || (s.h[4] && s.h[4].length && s.h[4].indexOf(MON) < 0))); }   /* h[4]: the months it opens (no. 39) */
   function sim(route, start, t0, len) {
     var t = t0, prev = start, lunch = D.L[len][5], rows = [];
     route.forEach(function (j) {
@@ -318,8 +320,8 @@
       road += d; mi += m;
       if (d) lis.push('<li class="vp-drive">' + T(d + " min drive, about " + m + (m > 1 ? " miles" : " mile"), d + " munud yn y car, tua " + m + " milltir") + "</li>");
       if (r.pre != null) lis.push('<li class="vp-mark vp-lunch"><time>' + hm(r.pre) + "</time><span>" + T("Lunch break, " + LUNCH + " min", "Egwyl ginio, " + LUNCH + " munud") + "</span></li>");
-      if (r.wait) lis.push('<li class="vp-drive">' + T("Opens at " + hm(h[0]) + ": about " + dur(r.wait) + " to wait", "Yn agor am " + hm(h[0]) + ": tua " + dur(r.wait) + " i aros") + "</li>");
-      lis.push(stopLi(s, n + 1, r.ta, r.tl, r.late ? h : null));
+      if (r.wait && !shutToday(s)) lis.push('<li class="vp-drive">' + T("Opens at " + hm(h[0]) + ": about " + dur(r.wait) + " to wait", "Yn agor am " + hm(h[0]) + ": tua " + dur(r.wait) + " i aros") + "</li>");
+      lis.push(stopLi(s, n + 1, r.ta, r.tl, r.late && !shutToday(s) ? h : null));   /* closed that day: only the closed note */
       if (r.post != null) lis.push('<li class="vp-mark vp-lunch"><time>' + hm(r.post) + "</time><span>" + T("Lunch break, " + LUNCH + " min", "Egwyl ginio, " + LUNCH + " munud") + "</span></li>");
     });
     var d = drive(prev, start), m = miles(roadKm(prev, start));

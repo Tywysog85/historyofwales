@@ -163,9 +163,6 @@ EXTRA = {
                         "Caer Rufeinig, gorthwr Normanaidd a phalas breuddwydiol o oes Victoria yng nghanol y brifddinas.", "cast-cardiff-castle", 120, 4),
     # "x-tredegar" stood here: since day 7 (7 Dec 2026) Tredegar House has its own place page (place-tredegar-house.html)
     # and Visiting box (src/visit.py), so the planner takes it from there, linked to the page, instead of twice.
-    "x-llanerchaeron": ("Llanerchaeron", "Llanerchaeron", 52.2167, -4.2183, "culture", ("the National Trust", "yr Ymddiriedolaeth Genedlaethol"),
-                        NT + "llanerchaeron", "SA48 8DG", "ticket", "A Welsh gentry estate of the 1790s by John Nash, with its home farm and walled gardens.",
-                        "Ystâd bonedd Cymreig o’r 1790au gan John Nash, gyda’i fferm a’i gerddi muriog.", None, 105, 2.5),
     "x-carew": ("Carew Castle", "Castell Caeriw", 51.6985, -4.8302, "castles", ("the Pembrokeshire Coast National Park", "Parc Cenedlaethol Arfordir Penfro"),
                 "https://www.pembrokeshirecoast.wales/carew-castle/", "SA70 8SL", "ticket",
                 "A castle that became a great Tudor house: Sir Rhys ap Thomas held his famous tournament here in 1507.",
@@ -186,7 +183,7 @@ KIND_FIX = {"celyn": "culture", "pontypridd-old-bridge": "work", "mold": "early"
             "c-old-beaupre-castle": "castles", "c-pont-minllyn": "work", "c-st-hilarys-chapel": "faith"}
 # Old stop ids kept for shared links: the same place under its one id (audit, 12 Dec 2026, item 3)
 ALIASES = {"x-museumcardiff": "national-museum-cardiff", "x-aberdulais": "aberdulais-tin-works", "x-waterfront": "waterfront-museum",
-           "c-dyfi-furnace": "dyfi-furnace", "x-plasnewydd": "plas-newydd-anglesey"}
+           "c-dyfi-furnace": "dyfi-furnace", "x-plasnewydd": "plas-newydd-anglesey", "x-llanerchaeron": "llanerchaeron"}
 NOT_A_STOP = {"enlli", "epynt", "penygwryd", "cerrigbach", "pontnewydd", "offasdyke",
               "electric-mountain"}   # the visitor centre closed in 2018 and was demolished (whole-site audit, 16 Dec 2026, H06)
 # How long to spend, where the rule of thumb is wrong (minutes)
@@ -255,7 +252,7 @@ HOURS = {
     "aberdulais-tin-works": ((600, 930, 1020), (600, 0, 0)),
     "penrhyn": ((600, 930, 1020), (600, 0, 0)),
     "plas-newydd-anglesey": ((600, 930, 1020), (600, 0, 0)),
-    "x-llanerchaeron": ((600, 930, 1020), (600, 0, 0)),
+    "llanerchaeron": ((600, 930, 1020), (600, 0, 0)),
     "tenby-museum": ((600, 900, 960), (600, 840, 930)),
     "rhondda-heritage-park": ((600, 900, 990), (600, 900, 990)),
     # whole-site audit, 16 Dec 2026, H01 (official pages checked that day): Dolaucothi gold mine closed for the winter
@@ -288,7 +285,8 @@ WINTER_SHUT = {"castellhenllys": [1, 2], "tretower": [1, 2], "cricieth": [1, 2, 
                "aberconwy-house": [0, 1, 2, 3]}
 # Weekdays a place is shut all year (0 = Sunday): Swansea Museum and National Museum Cardiff on Mondays (except bank
 # holidays), Rhondda Heritage Park on Sundays and Mondays (evening audit, 14 Dec 2026; official pages checked that day).
-WEEK_SHUT = {"margam": [1, 2, 4, 5], "swansea-museum": [1], "national-museum-cardiff": [1], "rhondda-heritage-park": [0, 1]}
+# The National Library and the Senedd open Monday to Saturday (their own visit pages, 26 Dec 2026).
+WEEK_SHUT = {"library": [0], "senedd": [0], "margam": [1, 2, 4, 5], "swansea-museum": [1], "national-museum-cardiff": [1], "rhondda-heritage-park": [0, 1]}
 
 
 # Places open only in some months (1 = January), from the same official pages as HOURS above: the planner's winter runs
@@ -297,12 +295,50 @@ WEEK_SHUT = {"margam": [1, 2, 4, 5], "swansea-museum": [1], "national-museum-car
 OPEN_MONTHS = {"margam": [4, 5, 6, 7, 8, 9], "penarth-fawr": [4, 5, 6, 7, 8, 9]}
 
 
+# Dates a place is shut whatever the weekday (audit, 26 Dec 2026, H01: the planner sent people to Blaenavon Ironworks and
+# Llanthony Priory on 26 December, when Cadw shuts them). "MM-DD" = that date every year; "YYYY-MM-DD..YYYY-MM-DD" = one closed
+# spell. Read on each place's official page on 26 Dec 2026. A Cadw site that says "Open all year" with no closed dates is not listed.
+_CADW_SHUT = ["12-24", "12-25", "12-26", "01-01"]   # "Closed 24, 25, 26 December and 1 January"
+SHUT_DATES = {i: _CADW_SHUT for i in """
+pentreifan caernarfon harlech blaenavon caerleon chepstow tintern strataflorida conwy beaumaris caerwent
+segontium dinefwr ybere rhaglan ewenny-priory capel-garmon-chambered-tomb lligwy-burial-chamber
+din-dryfol-chambered-tomb ty-newydd-chambered-tomb castell-bryngwyn-prehistoric-enclosure dolwyddelan
+cricieth dryslwyn kidwelly vallecrucis neathabbey llanthony cymer ygaer dinlligwy tinkinswood tretower
+c-castell-bronllys c-castell-caergwrle c-castell-coch c-castell-cilgerran c-castell-coety c-denbigh-castle
+c-denbigh-friary-church c-denbigh-town-walls c-flint-castle c-grosmont-castle c-lamphey-bishops-palace
+c-castell-llansteffan c-llawhaden-castle c-montgomery-castle c-newcastle-castle c-ogmore-castle
+c-old-beaupre-castle c-llanblethian-castle c-tregwehelydd-standing-stone c-weobley-castle c-white-castle
+c-wiston-castle
+""".split()}
+SHUT_DATES.update({
+    "carregcennen": ["12-25"],   # Cadw: closed Christmas Day only
+    # Amgueddfa Cymru: closed 24 to 26 December and 1 January (its winter notices for Big Pit, St Fagans and the Wool Museum)
+    **{i: _CADW_SHUT for i in ("bigpit", "stfagans", "waterfront-museum", "national-museum-cardiff", "roman-legion-museum", "x-wool")},
+    # the National Trust's day-by-day calendars
+    "erddig": ["12-25", "12-26"], "powis": ["12-25", "12-26"],
+    "chirk": ["12-25", "12-26", "01-01", "2027-01-04..2027-01-22"],
+    "tredegar-house": ["12-24", "12-25", "12-26", "2027-01-01..2027-02-05"],
+    "tymawrwybrnant": ["12-25", "2026-12-24..2027-03-25"],
+    "tudor-merchants-house-tenby": ["12-25", "12-26", "2026-12-24..2027-02-10"],
+    "plas-yn-rhiw": ["12-25", "12-26", "2026-12-24..2027-03-16"],
+    "x-cardiffcastle": ["12-25", "12-26", "01-01", "2027-01-04..2027-01-10"],
+    "x-carew": ["12-25", "12-26", "2026-12-19..2026-12-27",   # and shut at weekends from 4 January to 5 February
+                "2027-01-09..2027-01-10", "2027-01-16..2027-01-17", "2027-01-23..2027-01-24", "2027-01-30..2027-01-31"],
+    "penfro": ["12-25", "12-26", "01-01"],
+    "botanic": ["12-24", "12-25"], "aberglasney": ["12-25"], "llechwedd": ["12-25", "12-26"],
+    "library": ["12-25", "12-26", "01-01"], "senedd": ["12-25", "12-26", "01-01"],
+})
+
+
 def hours(pid, who, entry):
-    """(summer, winter) opening hours as (opens, last entry, closes), plus the winter closed weekdays where there are any,
-    or None when the place has no set hours."""
+    """(summer, winter) opening hours as (opens, last entry, closes), plus the closed weekdays, open months and closed dates
+    where there are any, or None when the place has no set hours."""
     h = _hours(pid, who, entry)
-    if h and (pid in WINTER_SHUT or pid in WEEK_SHUT or pid in OPEN_MONTHS):   # [2] winter closed weekdays, [3] closed weekdays all year, [4] open months (visitplan.js)
-        return h + (WINTER_SHUT.get(pid, []), WEEK_SHUT.get(pid, []), OPEN_MONTHS.get(pid, []))
+    shut = SHUT_DATES.get(pid, [])
+    if h and not shut and LIKE.get(entry, entry) in ("ticket", "partfree", "estate"):
+        shut = ["12-25"]   # a staffed place with no dates of its own given: never planned for Christmas Day
+    if h and (shut or pid in WINTER_SHUT or pid in WEEK_SHUT or pid in OPEN_MONTHS):   # [2] winter closed weekdays, [3] closed weekdays all year, [4] open months, [5] closed dates (visitplan.js)
+        return h + (WINTER_SHUT.get(pid, []), WEEK_SHUT.get(pid, []), OPEN_MONTHS.get(pid, []), shut)
     return h
 
 
