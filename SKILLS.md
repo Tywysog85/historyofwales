@@ -82,6 +82,8 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 
 The full wording of everything below: archive from line 3938 to its end ("New skills section as of 26 December 2026"), and older sections through `notes/skills-index.md`.
 
+- **Fetch pictures before the build** (26 Dec 2026): list Commons file names one a line in `tools/photos_wanted.txt` (not in git) and run `python3 tools/fetch_photos.py` against the last `_site`, so the first build passes; on a 429 wait 2 minutes and retry one file. If a build stops only at the last step (shared names), check with `cd src && python3 -c "import shared_names as S; S.check('../_site')"`, but rebuild before merging: `keep_save()` runs after it.
+
 **Standing: Five savings (Ifan, 8 Dec 2026).** The SAVING line, pasted into every scheduled task prompt and every send_later a run books for itself: "SAVING (Ifan 8 Dec): one build, then test, open and fact-check only the pages this run changed (no whole-site checks); briefs one page, on disk in /mnt/project-files/<job>/; pictures, photos, audio, research fetches and stats go to the PC job queue (tools/pc_jobs.json); one PR; resolve the thread when the work is live." Builds stay in the cloud, one per job.
 
 - **Briefs that grow every night** (26 Dec): the monuments writer brief had reached 27 KB because each batch copied the last one and added its lessons. Keep one standing brief, fold a new lesson into its rule, and put the night's own pages in the helper's task.
