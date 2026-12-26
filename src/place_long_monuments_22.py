@@ -327,6 +327,8 @@ LONG["henblas-and-the-stone-of-malltraeth"] = _page([
      "-> story-great-stone-tombs-of-wales.html | Beddau Mawr Carreg Cymru"),
     ("-> story-stones.html | Standing Stones",
      "-> story-stones.html | Meini Hirion"),
+    ("-> place-inscribed-stones-of-llanfaelog-aberffraw-and-llangaffo.html | Inscribed Stones of Llanfaelog, Aberffraw and Llangaffo",
+     "-> place-inscribed-stones-of-llanfaelog-aberffraw-and-llangaffo.html | Cerrig Arysgrifenedig Llanfaelog, Aberffraw a Llangaffo"),
 ])
 
 

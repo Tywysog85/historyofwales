@@ -232,7 +232,7 @@ STORY = dict(id="mari-lwyd", era="revival", art="book", mins=11, figs={},
 
 WIRE = {
     "mari-lwyd": dict(cy_slug="mari-lwyd", picture="c:Mari Lwyd at Llangynwyd in the early 20th century.jpg",
-        related=["chapels", "eisteddfod", "cottages"],
+        related=["chapels", "eisteddfod", "cottages", "cadrawd"],
         subjects=[], dwb=[],
         refs=[(_W, "Amgueddfa Cymru – Museum Wales", "Winter Folklore and Tradition: The Mari Lwyd", "online",
                "The national museum’s account of the Mari, her party, the pwnco and her return.",

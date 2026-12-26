@@ -111,7 +111,7 @@ PERSON_PHOTOS_MORE = {
  'jimmy-wilde': ('Jimmy_Wilde.jpg', 'Jimmy Wilde', 'Jimmy Wilde', 'Bain News Service, Public domain'),
  'saunders-lewis': ('Saunders_Lewis_(1520397).jpg', 'Saunders Lewis', 'Saunders Lewis', 'Geoff Charles, CC BY-SA 4.0'),
  'ivor-novello': ('Ivor_Novello.jpg', 'Ivor Novello', 'Ivor Novello', 'Bain News Service, restored by Adam Cuerden, Public domain'),
- 'ifan-ab-owen-edwards': ('Owen_Edwards_yn_olynu_ei_dad_yn_yr_Urdd_(1493170).jpg', 'Ifan ab Owen Edwards with his son Owen at the Urdd', 'Ifan ab Owen Edwards gyda’i fab Owen yn yr Urdd', 'Geoff Charles, CC BY-SA 4.0'),
+ 'ifan-ab-owen-edwards': ('Owen_Edwards_yn_olynu_ei_dad_yn_yr_Urdd_(1493170).jpg', 'Ifan ab Owen Edwards, founder of the Urdd', 'Ifan ab Owen Edwards, sylfaenydd yr Urdd', 'Geoff Charles, CC BY-SA 4.0'),
  'waldo-williams': ('Waldo_Williams_yn_ei_henaint_2.jpg', 'Waldo Williams', 'Waldo Williams', 'Hogyncymru, CC BY-SA 4.0'),
  'ray-milland': ('Ray_Milland_by_A._L._Whitey_Schafer,_1947.jpg', 'Ray Milland', 'Ray Milland', 'Whitey Schafer, Public domain'),
  'edward-bowen': ('Edward_George_Bowen_at_Parkes_Observatory,_c._1961.jpg', 'Edward ‘Taffy’ Bowen', 'Edward ‘Taffy’ Bowen', 'CSIRO Radio Astronomy Image Archive, CC BY 4.0'),
