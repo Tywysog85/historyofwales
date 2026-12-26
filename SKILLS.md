@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Owner-approved word in a verse box** (25 Dec 2026): the old-text guard never takes a verse-box change through `accept`; for one Ifan approved himself, `python3 tools/texts_guard.py owner-fig <page> <fig> "<reason + his message id>"` re-saves only that box and refuses if anything else changed.
 - **Local food and custom pages** (26 Dec 2026, goose blood tart): the museum's Welsh Fare recipes are each a People's Collection Wales item (readable from the cloud); museum.wales itself only opens in the PC's built-in browser. Montgomeryshire Collections are on archive.org as plain text (`_djvu.txt`): grep them for parish customs, tithes and leases.
 - **Rebuilding a lost landscape for a 3D model** (25 Dec 2026, Epynt 1940): 1 m Welsh Government laser survey (OGL) + NLS six-inch maps laid on it; smooth later roads and platforms out with a Laplace fill; hand over 16-bit height PNG (value / 100 = m), buildings CSV, lines JSON. 1930s ploughed land: Land Utilisation Survey (non-commercial only). Scripts `/mnt/project-files/3d-reviews/epynt-1940/plan-25dec/how/`.
 Added 23–25 Dec (full text archive lines 3881–3918):

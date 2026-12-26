@@ -33,9 +33,9 @@ LONG["penweddig1153"] = dict(
     cy=[
         "Yn gynnar yn 1153 arweiniodd y brodyr Maredudd a Rhys ap Gruffudd o Ddeheubarth eu byddinoedd i Benweddig, cantref gogleddol Ceredigion, a bwrw i lawr gastell olaf Hywel ab Owain Gwynedd yno. Gyda hynny, roedd Ceredigion yn gyfan eto dan deulu Deheubarth.[[cite:ch2-brut-1152,pm-hywel-dwb]]",
         "## Penweddig",
-        "Hen deyrnas oedd Ceredigion, a Phenweddig oedd ei rhan ogleddol. Hwn oedd y rhan agosaf at Wynedd, a’r olaf i’w ddal gan wŷr y gogledd.",
+        "Hen deyrnas oedd Ceredigion, a Phenweddig oedd ei rhan ogleddol. Hon oedd y rhan agosaf at Wynedd, a’r olaf i’w dal gan wŷr y gogledd.",
         "## Dau deulu, un tylwyth",
-        "Yn 1136 roedd Owain Gwynedd a’i frawd Cadwaladr wedi ennill Ceredigion yn ôl oddi ar y Normaniaid, ac am ryw bedair blynedd ar ddeg fe’i rheolwyd o Wynedd. Rhoddodd Owain ei de i’w fab Hywel yn 1139.[[cite:g04-dwb-cadwaladr,pm-hywel-dwb]]",
+        "Yn 1136 roedd Owain Gwynedd a’i frawd Cadwaladr wedi ennill Ceredigion yn ôl oddi ar y Normaniaid, ac am ryw bedair blynedd ar ddeg fe’i rheolwyd o Wynedd. Rhoddodd Owain ei rhan ddeheuol i’w fab Hywel yn 1139.[[cite:g04-dwb-cadwaladr,pm-hywel-dwb]]",
         "Ond meibion Gruffudd ap Rhys, Cadell, Maredudd a Rhys, oedd etifeddion brenhinoedd Deheubarth, y perthynai Ceredigion iddynt gynt, ac roedd eu mam Gwenllian yn chwaer i Owain Gwynedd ei hun.[[cite:g81-dwb-gwenllian,g04-dwb-grhys]] Yn 1150 cymerasant Geredigion gyfan oddi ar Hywel ond un castell, ym Mhengwern yn Llanfihangel, ac ennill Llanrhystud wedi hir ymladd. Trawodd Hywel yn ôl, cipio Llanrhystud drwy rym a’i losgi.[[cite:ch1-brut-llanrhystud]]",
         "## Bwrw’r castell i lawr",
         "Yn awr daeth y brodyr tua’r gogledd i orffen y gwaith.",
