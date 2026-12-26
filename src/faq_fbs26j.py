@@ -1,0 +1,25 @@
+"""FAQ for src/lr_owen_edwards_s4c.py."""
+FAQ = {
+    "story-owen-edwards-s4c.html": [
+        ("Who was the first Director of S4C?",
+         "Owen Edwards, who had been Controller of BBC Wales. He was chosen after interviews in Cardiff on 6 March 1981, started work on 6 April, and led the channel until 1989.",
+         "Pwy oedd Cyfarwyddwr cyntaf S4C?",
+         "Owen Edwards, a fuasai’n Rheolwr BBC Cymru. Fe’i dewiswyd wedi cyfweliadau yng Nghaerdydd ar 6 Mawrth 1981, dechreuodd ar ei waith ar 6 Ebrill, ac arweiniodd y sianel hyd 1989."),
+        ("Was Owen Edwards of S4C related to O. M. Edwards?",
+         "Yes. He was his grandson, and the son of Sir Ifan ab Owen Edwards, who founded the Urdd in 1922. He was born on 26 December 1933, seventy-five years to the day after his grandfather.",
+         "A oedd Owen Edwards, S4C, yn perthyn i O. M. Edwards?",
+         "Oedd. Roedd yn ŵyr iddo, ac yn fab i Syr Ifan ab Owen Edwards, a sefydlodd yr Urdd yn 1922. Fe’i ganed ar 26 Rhagfyr 1933, bymtheng mlynedd a thrigain i’r diwrnod ar ôl ei daid."),
+        ("What did Owen Edwards say on S4C’s first night?",
+         "Standing in the entrance hall in Sophia Close, Cardiff, he welcomed viewers in Cymraeg and then in English. It is easy to light a fire on an old hearth, he said, but S4C meant to light a bonfire on a new one.",
+         "Beth a ddywedodd Owen Edwards ar noson gyntaf S4C?",
+         "Ac yntau’n sefyll yn y cyntedd yng Nghlos Soffia, Caerdydd, croesawodd y gwylwyr yn Gymraeg ac yna yn Saesneg. ‘Hawdd cynnau tân ar hen aelwyd,’ meddai, ‘ond ein bwriad ni ydi cynnau coelcerth ar aelwyd newydd.’"),
+        ("What was Heddiw?",
+         "Heddiw, which means ‘Today’, was the BBC’s daily programme of news and current affairs in Cymraeg, the first of its kind in the language. Owen Edwards presented it from 1961, and reported for it from Aberfan in 1966.",
+         "Beth oedd Heddiw?",
+         "Rhaglen ddyddiol y BBC o newyddion a materion cyfoes yn Gymraeg oedd Heddiw, y gyntaf o’i bath yn yr iaith. Owen Edwards a’i cyflwynai o 1961, a bu’n gohebu iddi o Aberfan yn 1966."),
+        ("Which school did Owen Edwards go to?",
+         "He was one of the first seven pupils of the Welsh school at Aberystwyth, which opened in September 1939. Later he went to Leighton Park, near Reading, and to Lincoln College, Oxford, where he read law.",
+         "I ba ysgol yr aeth Owen Edwards?",
+         "Roedd yn un o saith disgybl cyntaf yr ysgol Gymraeg yn Aberystwyth, a agorodd ym mis Medi 1939. Wedyn aeth i Leighton Park, ger Reading, ac i Goleg Lincoln, Rhydychen, lle’r astudiodd y gyfraith."),
+    ],
+}

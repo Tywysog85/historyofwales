@@ -1,0 +1,25 @@
+"""FAQ for the 28 December own page (src/lr_cadrawd.py)."""
+FAQ = {
+    "story-cadrawd.html": [
+        ("Who was Cadrawd?",
+         "Cadrawd was the bardic name of Thomas Christopher Evans, a blacksmith of Llangynwyd, above Maesteg in Glamorgan. He collected the old words, sayings, weather signs, verses and customs of his parish and of Glamorgan, and wrote the History of Llangynwyd Parish (1887).",
+         "Pwy oedd Cadrawd?",
+         "Cadrawd oedd enw barddol Thomas Christopher Evans, gof yn Llangynwyd, uwchlaw Maesteg ym Morgannwg. Casglodd hen eiriau, dywediadau, arwyddion tywydd, penillion ac arferion ei blwyf a Morgannwg, ac ysgrifennodd History of Llangynwyd Parish (1887)."),
+        ("When was Cadrawd born?",
+         "He was born on 28 December 1846 at Llangynwyd, the son of Thomas Evans, the parish clerk, and his wife Jane. He died on 24 July 1918 and is buried in Llangynwyd churchyard, beside the grave of Samuel Jones of Brynllywarch.",
+         "Pryd y ganed Cadrawd?",
+         "Fe’i ganed ar 28 Rhagfyr 1846 yn Llangynwyd, yn fab i Thomas Evans, clerc y plwyf, a Jane ei wraig. Bu farw ar 24 Gorffennaf 1918 ac mae’n gorwedd ym mynwent Llangynwyd, yn ymyl bedd Samuel Jones, Brynllywarch."),
+        ("What did Cadrawd win at the National Eisteddfod?",
+         "At Aberdare in 1885 he won first prize with a great collection of the folklore of Glamorgan. It was printed in the volume of the Eisteddfod’s competitions and holds the fullest collection of Glamorgan tribannau ever printed. He also won the gold medal of the National Eisteddfod.",
+         "Beth enillodd Cadrawd yn yr Eisteddfod Genedlaethol?",
+         "Yn Aberdâr yn 1885 enillodd y wobr gyntaf gyda chasgliad helaeth o lên gwerin Morgannwg. Fe’i hargraffwyd yng nghyfrol cyfansoddiadau’r eisteddfod, ac mae ynddo’r casgliad llawnaf o dribannau Morgannwg a argraffwyd erioed. Enillodd hefyd fedal aur yr Eisteddfod Genedlaethol."),
+        ("What did Cadrawd write about the Mari Lwyd?",
+         "In his History of Llangynwyd Parish he described the Mari Lwyd as it was done in the parish: a horse’s head with ribbons and a white sheet, a party of quick rhymers, a battle of verses at the barred door, and the wassail bowl with eighteen handles once the singers won. He printed the verses sung in the parish.",
+         "Beth ysgrifennodd Cadrawd am y Fari Lwyd?",
+         "Yn ei History of Llangynwyd Parish disgrifiodd y Fari Lwyd fel y’i gwneid yn y plwyf: pen ceffyl â rhubanau a chynfas wen, parti o rigymwyr parod, brwydr penillion wrth y drws bolltiog, a’r fowlen wasael â deunaw dolen pan enillai’r cantorion. Argraffodd y penillion a genid yn y plwyf."),
+        ("Where is Cadrawd remembered?",
+         "His name is cut on the Hopcyn Cross at Llangynwyd, raised in 1927–8 to the design of Christopher Williams, among the worthies of Tir Iarll. Much of his collection went to the National Museum of Wales, and his papers are in the National Library of Wales, the Cardiff library and St Fagans.",
+         "Ble y cofir Cadrawd?",
+         "Mae ei enw wedi’i dorri ar Groes Hopcyn yn Llangynwyd, a godwyd yn 1927–8 i gynllun Christopher Williams, ymysg enwogion Tir Iarll. Aeth llawer o’i gasgliad i Amgueddfa Genedlaethol Cymru, ac mae ei bapurau yn Llyfrgell Genedlaethol Cymru, llyfrgell Caerdydd a Sain Ffagan."),
+    ],
+}

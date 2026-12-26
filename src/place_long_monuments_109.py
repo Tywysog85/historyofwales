@@ -318,6 +318,8 @@ LONG["inscribed-stones-of-bardsey-llangian-and-aberdaron"] = _page([
      "-> person-john-rhys.html | Syr John Rhŷs"),
     ("-> story-inscribed.html | The Early Inscribed Stones of Wales",
      "-> story-inscribed.html | Meini Arysgrifedig Cynnar Cymru"),
+    ("-> place-cross-stones-of-nefyn-pistyll-and-llangybi.html | Cross Stones of Nefyn, Pistyll and Llangybi",
+     "-> place-cross-stones-of-nefyn-pistyll-and-llangybi.html | Cerrig Croes Nefyn, Pistyll a Llangybi"),
 ])
 
 PLACES = [

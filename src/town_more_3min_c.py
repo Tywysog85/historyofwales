@@ -1225,8 +1225,8 @@ CITES["t3c-cadw-monshirehall"] = dict(short=CADW_LB, t="The Shire Hall, Monmouth
           "Codwyd yn 1724 ar safle neuadd o 1571, i gynllun Philip Fisher o Fryste mae’n debyg, a oedd yn byw yn Nhrefynwy ac nad oedd ond dwy ar hugain oed; ychwanegwyd cerflun Harri V gan Charles Peart yn 1792; yn ystafell y llys y bu achos y Siartwyr a orymdeithiodd ar Gasnewydd yn 1839 dan arweiniad John Frost."),
     url="https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=2228", lang="en")
 CITES["t3c-ggat-monmouth"] = dict(short=GGAT, t="Lower Wye Valley HLCA011: Monmouth", by=GGAT,
-    note=("St Mary’s Church stands on the site of the 8th-century church of St Cadoc; in 1673 Henry Somerset, later first Duke of Beaufort, built Great Castle House on the castle site; in 1875 it became the headquarters of the Royal Monmouthshire Royal Engineers (Militia), whose origins go back to 1539; Henry VI formally made Monmouth a borough in 1447; in 1616 William Jones endowed almshouses and a grammar school, bringing the influence of the Haberdashers’ Company.",
-          "Saif Eglwys y Santes Fair ar safle eglwys Sant Cadog o’r 8fed ganrif; yn 1673 cododd Henry Somerset, Dug cyntaf Beaufort yn ddiweddarach, Dŷ Mawr y Castell ar safle’r castell; yn 1875 daeth yn bencadlys Peirianwyr Brenhinol Mynwy Brenhinol (Milisia), sy’n olrhain eu tarddiad i 1539; rhoddodd Harri VI statws bwrdeistref yn ffurfiol i Drefynwy yn 1447; yn 1616 gwaddolodd William Jones elusendai ac ysgol ramadeg, gan ddod â dylanwad Cwmni’r Haberdashers."),
+    note=("St Mary’s Church stands on the site of the 8th-century church of St Cadoc; in 1673 Henry Somerset, later first Duke of Beaufort, built Great Castle House on the castle site; in 1875 it became the headquarters of the Royal Monmouthshire Royal Engineers (Militia), whose origins go back to 1539; Henry VI formally made Monmouth a borough in 1447; in 1613 and 1614 William Jones endowed almshouses and a grammar school, bringing the influence of the Haberdashers’ Company.",
+          "Saif Eglwys y Santes Fair ar safle eglwys Sant Cadog o’r 8fed ganrif; yn 1673 cododd Henry Somerset, Dug cyntaf Beaufort yn ddiweddarach, Dŷ Mawr y Castell ar safle’r castell; yn 1875 daeth yn bencadlys Peirianwyr Brenhinol Mynwy Brenhinol (Milisia), sy’n olrhain eu tarddiad i 1539; rhoddodd Harri VI statws bwrdeistref yn ffurfiol i Drefynwy yn 1447; yn 1613 a 1614 gwaddolodd William Jones elusendai ac ysgol ramadeg, gan ddod â dylanwad Cwmni’r Haberdashers."),
     url="https://www.ggat.org.uk/cadw/historic_landscape/wye_valley/english/wyevalley_011.htm", lang="en")
 
 ADD["town-monmouth"] = dict(en=[
@@ -1237,7 +1237,7 @@ ADD["town-monmouth"] = dict(en=[
     "## Great Castle House",
     "In 1673 Henry Somerset, later the first Duke of Beaufort, built Great Castle House on the castle site. Since 1875 it has been the home of the Royal Monmouthshire Royal Engineers, a regiment whose roots go back to 1539, and it holds a museum of their history.[[cite:t3c-ggat-monmouth]]",
     "## Borough and school",
-    "St Mary’s Church stands where the church of St Cadog stood in the 700s. Henry VI formally made Monmouth a borough in 1447, and in 1616 William Jones endowed almshouses and a grammar school, beginning the long link between the town and the Haberdashers’ Company.[[cite:t3c-ggat-monmouth]]",
+    "St Mary’s Church stands where the church of St Cadog stood in the 700s. Henry VI formally made Monmouth a borough in 1447, and in 1613 and 1614 William Jones endowed almshouses and a grammar school, beginning the long link between the town and the Haberdashers’ Company.[[cite:t3c-ggat-monmouth,lr-wj-war]]",
 ], cy=[
     "## Y porth ar Fynwy",
     "Dros y canrifoedd bu tŵr porth Pont Mynwy yn dollborth, yn ystafell warchod, yn garchar ac yn dŷ cywiro, ac yn 1705 fe’i gwnaed yn gartref deulawr. Bu milwyr yn gwylio ynddo am y tro olaf yn 1839, blwyddyn gwrthryfel y Siartwyr. Lledwyd y bont yn 1819, ac ers 2004 mae ar gau i draffig.[[cite:t3c-cadw-monnowbridge]]",
@@ -1246,7 +1246,7 @@ ADD["town-monmouth"] = dict(en=[
     "## Tŷ Mawr y Castell",
     "Yn 1673 cododd Henry Somerset, Dug cyntaf Beaufort yn ddiweddarach, Dŷ Mawr y Castell ar safle’r castell. Er 1875 bu’n gartref i Beirianwyr Brenhinol Mynwy Brenhinol, catrawd sy’n olrhain ei gwreiddiau i 1539, ac mae ynddo amgueddfa o’u hanes.[[cite:t3c-ggat-monmouth]]",
     "## Bwrdeistref ac ysgol",
-    "Saif Eglwys y Santes Fair lle safai eglwys Sant Cadog yn y 700au. Rhoddodd Harri VI statws bwrdeistref yn ffurfiol i Drefynwy yn 1447, ac yn 1616 gwaddolodd William Jones elusendai ac ysgol ramadeg, gan ddechrau’r cysylltiad hir rhwng y dref a Chwmni’r Haberdashers.[[cite:t3c-ggat-monmouth]]",
+    "Saif Eglwys y Santes Fair lle safai eglwys Sant Cadog yn y 700au. Rhoddodd Harri VI statws bwrdeistref yn ffurfiol i Drefynwy yn 1447, ac yn 1613 a 1614 gwaddolodd William Jones elusendai ac ysgol ramadeg, gan ddechrau’r cysylltiad hir rhwng y dref a Chwmni’r Haberdashers.[[cite:t3c-ggat-monmouth,lr-wj-war]]",
 ])
 
 # ---------------------------------------------------------------- Aberfan

@@ -183,6 +183,8 @@ def grow(short):
     import woven_v27c as _wv27c  # Elli, Ellis Wynne: Commons pictures in the text (night run v27)
     for _k in ("elli", "ellis-wynne"):
         LONG[_k]["figs"] = dict(LONG[_k].get("figs") or {}, **_wv27c.FIGS)
+    import woven_vis26a as _wvis26a  # Hugh Owen Thomas: Bodedern church picture in the text (visited pages 26 Dec)
+    LONG["hugh-owen-thomas"]["figs"] = dict(LONG["hugh-owen-thomas"].get("figs") or {}, **_wvis26a.FIGS)
     import person_pics_sport as _pps  # pictures through the sports people's stories (Ifan, 14 Dec 2026)
     _pps.place(LONG)
     import person_pics_n01 as _pp1  # pictures in the text, night 1 (15 Dec 2026): 40 more people

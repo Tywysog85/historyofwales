@@ -1,0 +1,31 @@
+"""Questions People Ask for the monuments page, batch 47, part 115 (26 Dec 2026): the crosses of Mitchel Troy,
+Penallt, Kilgwrrwg and St Arvans, from the page's own text (place_long_monuments_115.py)."""
+
+FAQ = {
+    "place-crosses-of-mitchel-troy-penallt-kilgwrrwg-and-st-arvans.html": [
+        ("What is carved on the Mitchel Troy cross?",
+         "Cadw records a shaft about 2.7 m high, made of three stones, whose chamfered sides are carved in relief from bottom to top with balls, each cut with three circles. Elizabeth Harcourt Mitchell saw ‘something like a man’s head and a shield alternately’ and thought the device possibly ball-flower ornament, very much weathered, alternately with shield. She believed the cross to be of the fourteenth century.",
+         "Beth sydd wedi’i gerfio ar groes Llanfihangel Troddi?",
+         "Mae Cadw yn cofnodi coes tua 2.7 m o uchder, o dair carreg, a’i hochrau siamffrog wedi’u cerfio mewn cerfwedd o’r gwaelod i’r brig â pheli, a thri chylch wedi’u naddu ym mhob un. Gwelodd Elizabeth Harcourt Mitchell rywbeth tebyg i ben dyn a tharian bob yn ail, a barnodd mai addurn pelen-flodyn ydoedd efallai, wedi treulio’n fawr, bob yn ail â tharian. Credai fod y groes o’r bedwaredd ganrif ar ddeg."),
+        ("Why is the Kilgwrrwg cross special?",
+         "Mitchell wrote that after the order of 1643 to destroy churchyard crosses, only one churchyard cross in the archdeaconry kept its ancient head, at Kilgwrrwg, probably because the whole cross is very hard and cut out of one piece, and perhaps because it bore no carved figures. Cadw records it as carved from a single piece of stone, about 2 m high, roughly carved and unadorned, with arms about 0.5 m across.",
+         "Pam mae croes Cilgwrrwg yn arbennig?",
+         "Ysgrifennodd Mitchell mai dim ond un groes mynwent yn yr archddiaconiaeth a gadwodd ei phen hynafol wedi gorchymyn 1643 i ddinistrio croesau’r mynwentydd, sef yng Nghilgwrrwg, yn ôl pob tebyg am fod y groes gyfan yn galed iawn ac wedi’i naddu o un darn, ac efallai am nad oedd ffigurau wedi’u cerfio arni. Mae Cadw yn ei chofnodi wedi’i naddu o un darn o garreg, tua 2 m o uchder, wedi’i naddu’n arw a heb addurn, â breichiau tua 0.5 m ar draws."),
+        ("What does the Penallt cross look like?",
+         "Cadw records a cross 2.1 m high in all on three steps, 3 m square at the bottom, with a block 0.5 m high whose large rounded corner stops turn it from square to octagonal, and an octagonal shaft 0.6 m high. Mitchell called it ‘A handsome base on three steps on the South side of Penalt Church.’",
+         "Sut olwg sydd ar groes Penallt?",
+         "Mae Cadw yn cofnodi croes 2.1 m o uchder i gyd ar dri gris, 3 m sgwâr ar y gwaelod, â bloc 0.5 m o uchder y mae ei stopiau crwn mawr ar y corneli yn ei droi o sgwâr i wythochrog, a choes wythochrog 0.6 m o uchder. Galwodd Mitchell hi’n fôn hardd ar dri gris ar ochr ddeheuol eglwys Penallt."),
+        ("How old is the St Arvans cross-slab?",
+         "Cadw dates it as probably of the late tenth or early eleventh century AD, which makes it the oldest dated carving of the four monuments on the page. It was found during the restoration of the church in the 1880s and now stands on a plinth at the west end of the south aisle of St Arvan’s Church.",
+         "Pa mor hen yw llech groes Sain Arfan?",
+         "Mae Cadw yn ei dyddio i ddiwedd y ddegfed ganrif neu ddechrau’r unfed ganrif ar ddeg OC yn ôl pob tebyg, sy’n ei gwneud yn gerfiad hynaf pedair heneb y dudalen o ran dyddiad. Fe’i cafwyd wrth adfer yr eglwys yn y 1880au, ac mae bellach yn sefyll ar blinth ym mhen gorllewinol eil ddeheuol Eglwys Sant Arfan."),
+        ("What is carved on the St Arvans slab?",
+         "Its principal face has a Latin ring-cross above a shaft of plaitwork, with four panels of flying, robed figures on each side. The reverse has a second ring-cross above a plain shaft with interlace on each side and a pair of seated figures facing each other at the foot, and one edge carries a band of T-fret.",
+         "Beth sydd wedi’i gerfio ar lech Sain Arfan?",
+         "Ar ei phrif wyneb mae croes gylch Ladin uwchben coes o waith pleth, â phedwar panel o ffigurau hedegog mewn gwisgoedd llaes o boptu iddi. Ar y cefn mae ail groes gylch uwchben coes blaen â gwaith cydblethu o boptu iddi a phâr o ffigurau eistedd wyneb yn wyneb wrth ei throed, ac ar un ymyl mae band o batrwm T."),
+        ("What was a churchyard cross used for?",
+         "Mitchell wrote that people wished to be buried near it, that it was the goal of processions, that the words of life were often heard from its steps and that it was hung with garlands on festival days. Bargains were struck beneath it, the parish clerk proclaimed the news from its steps after the morning service, and the lowest step served as a seat for the village elders.",
+         "Beth oedd diben croes mynwent?",
+         "Ysgrifennodd Mitchell fod pobl yn dymuno cael eu claddu yn ei hymyl, mai hi oedd nod y gorymdeithiau, y clywid geiriau’r bywyd yn aml o’i grisiau ac y’i haddurnid â garlantau ar ddyddiau gŵyl. Tarwyd bargeinion dani, cyhoeddai clochydd y plwyf y newyddion o’i grisiau wedi gwasanaeth y bore, a sedd i henuriaid y pentref oedd y gris isaf."),
+    ],
+}

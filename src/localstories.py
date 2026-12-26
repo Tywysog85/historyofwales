@@ -28,6 +28,8 @@ COUNTIES = [("powys", "Powys", "Powys"), ("anglesey", "Anglesey", "Ynys Môn"), 
 
 # (long read id, county key): the order within a county is the order of the cards
 STORIES = [
+    ("leighton-rees-darts-champion", "rhondda"), ("rhayader-coldest-night-1940", "powys"), ("lucy-herbert-powis-castle-bruges", "powys"),
+    ("boyd-dawkins-cave-hunter", "powys"), ("ted-lewis-machynlleth-baseball", "powys"), ("william-jones-monmouth-almshouses", "monmouthshire"),
     ("agatha-christie-wales", "vale"), ("dinas-colliery-explosion-1879", "rhondda"), ("dr-richard-griffiths-rhondda-coal", "rhondda"),
     ("smallpox-south-wales-1962", "bridgend"), ("aberystwyth-storm-1938", "ceredigion"),
     ("terry-cobner-pontypool-captain", "torfaen"), ("terry-williams-drummer", "swansea"), ("leslie-dilley-star-wars-oscars", "rhondda"),
@@ -37,6 +39,7 @@ STORIES = [
     ("grindell-matthews-tor-clawdd", "swansea"), ("george-auger-cardiff-giant", "cardiff"), ("alan-david-actor", "merthyr"), ("rhys-williams-hollywood-actor", "swansea"),
     ("richard-maybery-flying-ace", "powys"), ("griffith-park-griffith-j-griffith", "bridgend"), ("red-bandits-of-mawddwy", "gwynedd"), ("miles-of-gloucester", "powys"),
     ("nos-galan-races", "rhondda"), ("patricia-wiltshire", "caerphilly"),
+    ("john-williams-ystrad-meurig", "ceredigion"), ("cadrawd", "bridgend"),
     ("epynt", "powys"), ("dan-yr-ogof-caves", "powys"), ("kerry-hill-dykes", "powys"), ("grange-of-cwmdeuddwr", "powys"), ("old-radnor-church", "powys"), ("radnorshire-bronze-tools", "powys"), ("pryces-of-gunley", "powys"), ("tomen-castle-radnor-forest", "powys"), ("epynt-inns", "powys"), ("epynt-last-week", "powys"), ("ynys-hir", "powys"), ("radnorshire-cymraeg", "powys"), ("bleddyn-ap-maenarch", "powys"), ("llywel-stone", "powys"), ("ty-illtud", "powys"), ("penrhys", "rhondda"), ("hen-dre-r-gelli", "rhondda"), ("ystafell-fach-stone", "powys"), ("llangurig", "powys"), ("llyfr-silin", "powys"), ("hiring-fairs", "powys"), ("brecknock-agricultural-society", "powys"), ("builth-longhouses", "powys"), ("llanwrtyd-wells", "powys"), ("llanafan-fawr", "powys"), ("abergwesyn", "powys"), ("erwood", "powys"), ("brecon-forest-tramroad", "powys"), ("red-kites", "powys"), ("mid-wales-railway", "powys"), ("maesyronnen", "powys"), ("radnor-forest-churches", "powys"), ("nansi-richards", "powys"), ("valleys-to-the-wells", "powys"), ("llanwddyn", "powys"), ("drowned-valleys", "powys"), ("drovers-roads", "powys"),
     ("timber-houses-powys", "powys"), ("wool-and-the-looms", "powys"), ("llywarch-hens-dyke", "powys"),
     # the seven discoveries of 22 December 2026
