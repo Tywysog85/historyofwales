@@ -3,9 +3,9 @@
 FAQ = {
     "story-albion-colliery-cilfynydd-1894.html": [
         ("How many died in the Albion Colliery explosion?",
-         "290 men and boys. At the inquest a figure of 295 underground emerged, and only five of them came out alive: sixteen men were brought to the surface alive, but only five survived. The youngest, People’s Collection Wales records, was thirteen and the oldest sixty. Only Senghenydd in 1913 took more lives in a colliery in Wales.",
+         "290 men and boys. At the inquest it emerged that 295 had been underground, and only five of them came out alive: sixteen men were brought to the surface alive, but only five survived. The youngest, People’s Collection Wales records, was thirteen and the oldest sixty. Only Senghenydd in 1913 took more lives in a colliery in Wales.",
          "Faint a fu farw yn nhanchwa Glofa’r Albion?",
-         "290 o ddynion a bechgyn. Yn y cwest daeth ffigur o 295 dan ddaear i’r golwg, a dim ond pump ohonynt a ddaeth allan yn fyw: codwyd un ar bymtheg o ddynion i’r wyneb yn fyw, ond dim ond pump a oroesodd. Roedd yr ieuengaf, yn ôl Casgliad y Werin Cymru, yn dair ar ddeg a’r hynaf yn drigain. Dim ond Senghennydd yn 1913 a laddodd fwy mewn glofa yng Nghymru."),
+         "290 o ddynion a bechgyn. Yn y cwest daeth i’r amlwg fod 295 wedi bod dan ddaear, a dim ond pump ohonynt a ddaeth allan yn fyw: codwyd un ar bymtheg o ddynion i’r wyneb yn fyw, ond dim ond pump a oroesodd. Roedd yr ieuengaf, yn ôl Casgliad y Werin Cymru, yn dair ar ddeg a’r hynaf yn drigain. Dim ond Senghennydd yn 1913 a laddodd fwy mewn glofa yng Nghymru."),
         ("What caused the explosion at Cilfynydd in 1894?",
          "Firedamp exploded on the Groves level and lit the coal dust along the roadways. The jury found an explosion of gas accelerated and extended by coal dust. J. Roskill’s report to the Home Secretary found that the blasting of timbers had lit an accumulation of gas, made more likely by blasting during shifts, too little watering and a new Saturday shift pattern.",
          "Beth a achosodd y danchwa yng Nghilfynydd yn 1894?",
