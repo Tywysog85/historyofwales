@@ -1240,6 +1240,12 @@ place:stnons	five_b26c	434	woven
 place:talacharn	five_b28b	446	woven
 place:tinkinswood	five_b32a	421	woven
 place:tredegar-house	-	0	woven
+battle:buttington	five_b26c	412	woven
+battle:cefndigoll	five_b26a	528	woven
+event:Footprints in the Severn mud	five_b32a	375	woven
+event:The Red Lady of Paviland	five_b33a	275	woven
+person:hugh-owen-thomas	five_b22a	493	woven
+person:pryderi	five_b30c	405	woven
 place:penrhosfeilw-standing-stones	-	0	woven
 place:penrhyn-quarry	five_b33c	277	woven
 place:penygwryd	five_b7a	646	woven
