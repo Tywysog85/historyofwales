@@ -284,7 +284,7 @@ FAQ = {
         ("Why did Gwynedd hold Ceredigion?",
          "In 1136 Owain Gwynedd and his brother Cadwaladr won Ceredigion back from the Normans, and for some fourteen years it was ruled from Gwynedd. Owain gave the south of it to his son Hywel in 1139, a soldier who is also remembered as a fine poet of love and of Gwynedd.",
          "Pam roedd Gwynedd yn dal Ceredigion?",
-         "Yn 1136 enillodd Owain Gwynedd a’i frawd Cadwaladr Geredigion yn ôl oddi wrth y Normaniaid, ac am ryw bedair blynedd ar ddeg fe’i rheolwyd o Wynedd. Rhoddodd Owain ei de i’w fab Hywel yn 1139, milwr a gofir hefyd fel bardd cain serch a Gwynedd."),
+         "Yn 1136 enillodd Owain Gwynedd a’i frawd Cadwaladr Geredigion yn ôl oddi wrth y Normaniaid, ac am ryw bedair blynedd ar ddeg fe’i rheolwyd o Wynedd. Rhoddodd Owain ei rhan ddeheuol i’w fab Hywel yn 1139, milwr a gofir hefyd fel bardd cain serch a Gwynedd."),
         ("What else did Maredudd and Rhys win in 1153?",
          "The same year the brothers took Tenby castle by a night plot after breaking the gate, and in May they attacked the castle of Aberavon, killed the garrison and burned it. Maredudd died in 1154 in the twenty-fifth year of his age, and Rhys went on to become the Lord Rhys.",
          "Beth arall a enillodd Maredudd a Rhys yn 1153?",

@@ -2,6 +2,7 @@
 python3 tools/texts_guard.py snapshot                 save every page's print (only from a clean main, by hand)
 python3 tools/texts_guard.py check                    run the guard without a build
 python3 tools/texts_guard.py accept <id> "<reason>"   re-save one page after the second checker proved a fact wrong
+python3 tools/texts_guard.py owner-fig <id> <fig> "<reason>"   re-save ONE verse box only, for a word change Ifan himself approved (name his message in the reason)
 """
 import datetime
 import json
@@ -35,5 +36,18 @@ elif cmd == "accept" and len(sys.argv) > 3:
     with open(G.LOG, "a", encoding="utf-8") as f:
         f.write(f"{datetime.date.today()} {pid}: {why} | accepted: " + "; ".join(f"[{p}] {d}" for p, d in bad) + "\n")
     print(f"accepted {pid} ({len(bad)} changes), logged in src/texts_guard_log.txt")
+elif cmd == "owner-fig" and len(sys.argv) > 4:
+    pid, fig, why = sys.argv[2], sys.argv[3], " ".join(sys.argv[4:])
+    snap = json.load(open(G.SNAP, encoding="utf-8"))
+    if pid not in snap or pid not in now or fig not in snap[pid]["figs"] or fig not in now[pid]["figs"]:
+        sys.exit(f"no verse box {fig} on page {pid}")
+    other = [b for b in G.losses(snap[pid], now[pid], W.PAGES[pid]) if not (b[0] == "figs" and f" {fig} " in b[1])]
+    if other:
+        sys.exit("REFUSED: more than this one verse box changed:\n" + "\n".join(f"  [{p}] {d}" for p, d in other))
+    snap[pid]["figs"][fig] = now[pid]["figs"][fig]
+    json.dump(snap, open(G.SNAP, "w", encoding="utf-8"), ensure_ascii=False, indent=0, sort_keys=True)
+    with open(G.LOG, "a", encoding="utf-8") as f:
+        f.write(f"{datetime.date.today()} {pid}: OWNER-APPROVED verse box {fig}: {why}\n")
+    print(f"accepted verse box {fig} on {pid}, logged in src/texts_guard_log.txt")
 else:
     sys.exit(__doc__)
