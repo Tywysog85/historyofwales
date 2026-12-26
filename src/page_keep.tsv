@@ -2715,6 +2715,7 @@ cy/pobl/david-thomas-iron	6547	25	0	0	3	282	18	1	46	28
 cy/pobl/deifer	6119	29	2	0	1	212	11	1	40	16
 cy/pobl/deiniol	8334	40	0	0	6	336	68	1	46	39
 cy/pobl/deiniol-the-younger	8775	22	1	0	1	431	11	1	55	49
+cy/pobl/deiniol-the-younger	3937	17	1	0	1	219	8	1	31	24
 cy/pobl/dennis-coslett	5662	26	1	0	7	292	17	1	37	38
 cy/pobl/derfel	5430	32	1	0	1	170	17	1	31	14
 cy/pobl/desmond-llewelyn	5944	35	0	0	1	333	18	1	54	34
@@ -2739,6 +2740,7 @@ cy/pobl/dyfnog	5716	24	1	0	1	231	13	1	45	19
 cy/pobl/dyfnwal-hen	6185	30	0	0	7	275	46	1	39	29
 cy/pobl/dyfnwal-moelmud	6204	42	1	0	3	160	20	1	33	11
 cy/pobl/dyfrig	6592	42	0	0	6	231	97	1	27	31
+cy/pobl/dyfrig	5748	40	0	0	6	174	94	1	20	23
 cy/pobl/dyfrwyr	6031	28	1	0	1	213	17	1	31	22
 cy/pobl/dylan-ail-don	6538	38	0	0	5	181	74	1	27	18
 cy/pobl/dylan-thomas	5950	48	0	0	1	250	35	1	32	29
@@ -3202,6 +3204,7 @@ cy/pobl/owain-lawgoch	7015	43	1	0	9	209	68	1	34	21
 cy/pobl/owain-myfyr	6015	32	1	0	3	229	23	1	23	31
 cy/pobl/owain-tudur	5749	28	1	0	4	216	28	1	19	30
 cy/pobl/pabo-post-prydain	7708	32	0	0	4	286	48	1	28	40
+cy/pobl/pabo-post-prydain	4568	30	0	0	4	118	46	1	13	15
 cy/pobl/padarn	4745	34	0	0	5	142	39	1	17	18
 cy/pobl/padrig-ab-alfryd	3124	17	1	0	1	95	5	1	17	8
 cy/pobl/pantycelyn	7147	39	1	0	4	271	23	1	35	31
@@ -6271,6 +6274,7 @@ en/people/david-thomas-iron	7045	25	0	0	3	282	18	1	46	28
 en/people/deifer	6616	29	2	0	1	212	11	1	40	16
 en/people/deiniol	8865	40	0	0	6	336	68	1	46	39
 en/people/deiniol-the-younger	9506	22	1	0	1	431	11	1	55	49
+en/people/deiniol-the-younger	4173	17	1	0	1	219	8	1	31	24
 en/people/dennis-coslett	5799	26	1	0	7	292	17	1	37	38
 en/people/derfel	5819	32	1	0	1	170	17	1	31	14
 en/people/desmond-llewelyn	6073	35	0	0	1	333	18	1	54	34
@@ -6295,6 +6299,7 @@ en/people/dyfnog	5881	24	1	0	1	231	13	1	45	19
 en/people/dyfnwal-hen	6803	30	0	0	7	275	46	1	39	29
 en/people/dyfnwal-moelmud	6717	42	1	0	3	160	20	1	33	11
 en/people/dyfrig	7062	42	0	0	6	231	97	1	27	31
+en/people/dyfrig	6157	40	0	0	6	174	94	1	20	23
 en/people/dyfrwyr	6571	28	1	0	1	213	17	1	31	22
 en/people/dylan-ail-don	6979	38	0	0	5	181	74	1	27	18
 en/people/dylan-thomas	6097	48	0	0	1	250	35	1	32	29
@@ -6758,6 +6763,7 @@ en/people/owain-lawgoch	7522	43	1	0	9	209	68	1	34	21
 en/people/owain-myfyr	6439	32	1	0	3	229	23	1	23	31
 en/people/owain-tudur	6121	28	1	0	4	216	28	1	19	30
 en/people/pabo-post-prydain	8250	32	0	0	4	286	48	1	28	40
+en/people/pabo-post-prydain	4906	30	0	0	4	118	46	1	13	15
 en/people/padarn	5026	34	0	0	5	142	39	1	17	18
 en/people/padrig-ab-alfryd	3278	17	1	0	1	95	5	1	17	8
 en/people/pantycelyn	7458	39	1	0	4	271	23	1	35	31
