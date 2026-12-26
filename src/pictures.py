@@ -531,6 +531,18 @@ EXTRA = {
            "Penmaenmawr and Foel Lus", "Penmaenmawr a’r Foel Lus"),
     "PowisCastle.jpg": ("Alexander Forst-Rakoczy", "CC BY-SA 2.0 AT", "https://creativecommons.org/licenses/by-sa/2.0/at/deed.en",
            "Powis Castle, near Welshpool", "Castell Powys, ger y Trallwng"),
+    "Aberbargoed, Commercial Street.jpg": ("Robin Drayton", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+           "Commercial Street, Aberbargoed", "Commercial Street, Aberbargod"),
+    "Guest Memorial Library, Dowlais, Merthyr Tydfil - Wide.jpg": ("Varitek", "CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0/",
+           "The Guest Memorial Library, Dowlais", "Llyfrgell Goffa Guest, Dowlais"),
+    "Rhyl Lifeboat Memorial - geograph.org.uk - 4890523.jpg": ("Gerald England", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+           "The lifeboat memorial at Rhyl", "Cofeb y bad achub yn y Rhyl"),
+    "Rhyl Clock Tower - geograph.org.uk - 4958739.jpg": ("Jeff Buck", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+           "The Clock Tower at Rhyl", "Tŵr y Cloc yn y Rhyl"),
+    "The Berwyns from Foel Cwm Sian Llwyd - geograph.org.uk - 647905.jpg": ("Bill Rowley", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+           "The Berwyn mountains from Foel Cwm Siân Llwyd", "Mynyddoedd y Berwyn o Foel Cwm Siân Llwyd"),
+    "St Dogwells Church - geograph.org.uk - 3733447.jpg": ("Dylan Moore", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+           "The church at St Dogwells, Pembrokeshire", "Eglwys Llantydewi, Sir Benfro"),
     "Dan yr Ogof caves (9085).jpg": ("Nilfanion", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",
            "The figure of a cave diver at the water’s edge in the show caves of Dan yr Ogof", "Ffigur deifiwr ogofâu ar lan y dŵr yn ogofâu arddangos Dan yr Ogof"),
     "Hendre'r ywydd open hearth.jpg": ("Sionk", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -1831,7 +1843,7 @@ PAGE["person-gavin-rees.html"] = "c:Gavin Rees.jpg@50% 30%"
 PAGE["person-lee-selby.html"] = "c:Lee Selby 2015 (cropped).png@50% 20%"
 PAGE["person-joe-cordina.html"] = "c:Joe Cordina (2016).jpg@50% 20%"
 EXTRA["View to Carmarthen Bay from Llansaint - geograph.org.uk - 7426785.jpg"] = ("Eirian Evans", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
-    "Carmarthen Bay from Llansaint, where Gerald Davies was born", "Bae Caerfyrddin o Lansaint, lle ganed Gerald Davies")
+    "Carmarthen Bay from Llansaint", "Bae Caerfyrddin o Lansaint")
 EXTRA["Pontypool Park rugby ground.jpg"] = ("Jaggery", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
     "Pontypool Park, where Liza Burgess led Wales in their first women’s international in 1987",
     "Parc Pont-y-pŵl, lle arweiniodd Liza Burgess Gymru yn eu gêm ryngwladol gyntaf i fenywod yn 1987")

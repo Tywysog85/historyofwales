@@ -412,6 +412,7 @@ LONG["town-bala"] = dict(rich=True, en=[
     "-> story-frongoch-camp.html | Frongoch: Michael Collins and the Irish prisoners",
     "## Visiting",
     "At the south-east end of the town rises Tomen y Bala, a high mound once crowned by a fort. The Calvinistic Methodist college was founded here in 1837, and the great yearly meeting of the Calvinistic Methodists of Wales, the Bala Association, was held in the town.[[cite:g23-lewis-bala]] Llyn Tegid, three and a half miles long, is the largest natural lake in Wales, popular for paddleboarding, canoeing, windsurfing and fishing, and it is the only lake in Wales where the gwyniad, Coregonus lavaretus, occurs naturally.[[cite:g23-eryri-tegid,g23-ramsar-tegid]]",
+    "-> story-berwyn-mountain-1974.html | The Berwyn Mountain incident of 1974",
 ], cy=[
     "Saif y Bala lle mae’r Ddyfrdwy’n llifo allan o Lyn Tegid.[[cite:g23-lewis-bala]] O’r dref fach hon y gweithiodd Thomas Charles dros y Beibl Cymraeg, yr arweiniodd Michael D. Jones y mudiad dros y Wladfa ym Mhatagonia, ac y galwodd Tom Ellis am gynulliad i Gymru.[[cite:pv-charles-dwb,pi-mdj-dwb,pi-tell-dwb]]",
     "|| Enw | Bala, lle mae afon yn llifo o lyn[[cite:g23-lewis-bala]]",
@@ -428,6 +429,7 @@ LONG["town-bala"] = dict(rich=True, en=[
     "-> story-frongoch-camp.html | Frongoch: Michael Collins a charcharorion Iwerddon",
     "## Ymweld",
     "Ym mhen de-ddwyreiniol y dref cyfyd Tomen y Bala, twmpath uchel a fu unwaith yn gaer. Sefydlwyd coleg y Methodistiaid Calfinaidd yma yn 1837, a chynhelid cyfarfod blynyddol mawr Methodistiaid Calfinaidd Cymru, Cymdeithasfa’r Bala, yn y dref.[[cite:g23-lewis-bala]] Llyn Tegid, tair milltir a hanner o hyd, yw llyn naturiol mwyaf Cymru, poblogaidd am badlfyrddio, canŵio, hwylfyrddio a physgota, a dyma’r unig lyn yng Nghymru lle ceir y gwyniad, Coregonus lavaretus, yn naturiol.[[cite:g23-eryri-tegid,g23-ramsar-tegid]]",
+    "-> story-berwyn-mountain-1974.html | Digwyddiad y Berwyn, 1974",
 ])
 
 LONG["town-pwllheli"] = dict(rich=True, en=[
@@ -1546,6 +1548,7 @@ LONG["town-rhyl"] = dict(rich=True, en=[
     "As the resort grew, a great pier 2,355 feet long, designed by James Brunlees, was built in 1867, with steamer trips to Liverpool and other resorts, and a Bijou pavilion was added in 1891. In 1910 the town reclaimed land at the mouth of the Clwyd for an amusement park round a 31-acre boating lake, the Marine Lake, and its miniature railway opened on 1 May 1911. In 1932 the steel bowspring Foryd Bridge, a striking landmark, opened over the mouth of the river.[[cite:g24-coflein-rhylpier,g24-coflein-marinelake,g24-cadw-foryd]]",
     "## Visiting",
     "The sands still make a fine promenade, with views over the Vale of Clwyd, the Clwydian hills and the Great Orme. Steamers from Liverpool once landed visitors every day at the Foryd pier, near the mouth of the Clwyd.[[cite:g24-lewis-rhyl]]",
+    "-> story-rhyl-lifeboat-disaster-1853.html | The Rhyl lifeboat disaster, 1853",
 ], cy=[
     "Tyfodd y Rhyl ar yr arfordir ym mhen isaf Dyffryn Clwyd, a daeth yn un o fannau ymdrochi mawr y gogledd. Yma, yn 1956, yr agorodd yr ysgol uwchradd Gymraeg gyntaf yng Nghymru ei drysau.[[cite:g24-lewis-rhyl,g16-bbccy-glanclwyd50]]",
     "|| Cyrchfan glan môr | Tyfodd ar ôl 1826[[cite:g24-lewis-rhyl]]",
@@ -1560,6 +1563,7 @@ LONG["town-rhyl"] = dict(rich=True, en=[
     "Wrth i’r gyrchfan dyfu, codwyd pier mawr 2,355 troedfedd o hyd, ar gynllun James Brunlees, yn 1867, gyda theithiau stemar i Lerpwl a chyrchfannau eraill, ac ychwanegwyd pafiliwn y Bijou yn 1891. Yn 1910 adferodd y dref dir ger aber afon Clwyd ar gyfer parc difyrion o gwmpas llyn cychod 31 erw, y Marine Lake, ac agorodd ei reilffordd fach ar 1 Mai 1911. Yn 1932 agorodd Pont y Foryd, pont fwa ddur drawiadol, dros aber yr afon.[[cite:g24-coflein-rhylpier,g24-coflein-marinelake,g24-cadw-foryd]]",
     "## Ymweld",
     "Mae’r traeth yn dal yn bromenâd braf, gyda golygfeydd dros Ddyffryn Clwyd, bryniau Clwyd a’r Gogarth. Ar un adeg byddai llongau stêm o Lerpwl yn glanio ymwelwyr bob dydd ym mhier y Foryd, ger aber y Clwyd.[[cite:g24-lewis-rhyl]]",
+    "-> story-rhyl-lifeboat-disaster-1853.html | Trychineb bad achub y Rhyl, 1853",
 ])
 
 LONG["town-prestatyn"] = dict(rich=True, en=[
@@ -1608,6 +1612,7 @@ LONG["town-corwen"] = dict(rich=True, en=[
     "## Visiting",
     "Since 2007 a great life-size bronze of Owain Glyndŵr on horseback, by Colin Spofforth, has stood in the square on an eight-ton plinth of polished granite, across the road from the Owain Glyndŵr Hotel. Owain had a home at Carrog, near Corwen, and in 1404 envoys from overseas and from Scotland watched him crowned Prince of Wales at Machynlleth. The National Eisteddfod came to Corwen in 1919.[[cite:g12-newales-statue,g24-hp-corwenstatue,g24-eisteddfod-places]]",
     "-> story-rhayader-coldest-night-1940.html | The coldest night ever recorded in Wales",
+    "-> story-berwyn-mountain-1974.html | The Berwyn Mountain incident of 1974",
 ], cy=[
     "Gorwedd Corwen yn nyffryn Dyfrdwy yn Edeirnion, ger Glyndyfrdwy, arglwyddiaeth tad Owain Glyndŵr. Mae Owain ar ei farch bellach yn marchogaeth uwchben y sgwâr.[[cite:g24-cpat-corwen,gl-owain-dwb,g12-newales-statue]]",
     "|| Cyhoeddi Owain yn Dywysog Cymru | 16 Medi 1400[[cite:ct-nation-llys,g19-bradley-1400]]",
@@ -1622,6 +1627,7 @@ LONG["town-corwen"] = dict(rich=True, en=[
     "## Ymweld",
     "Er 2007 mae cerflun efydd mawr maint llawn o Owain Glyndŵr ar gefn ei farch, gan Colin Spofforth, wedi sefyll ar y sgwâr ar blinth wyth tunnell o wenithfaen caboledig, ar draws y ffordd i Westy Owain Glyndŵr. Roedd gan Owain gartref yng Ngharrog, ger Corwen, ac yn 1404 gwyliodd cenhadon o dramor ac o’r Alban ei goroni’n Dywysog Cymru ym Machynlleth. Daeth yr Eisteddfod Genedlaethol i Gorwen yn 1919.[[cite:g12-newales-statue,g24-hp-corwenstatue,g24-eisteddfod-places]]",
     "-> story-rhayader-coldest-night-1940.html | Y noson oeraf a gofnodwyd yng Nghymru",
+    "-> story-berwyn-mountain-1974.html | Digwyddiad y Berwyn, 1974",
 ])
 CITES["tw-caergwrle-wiki"] = wp("Caergwrle Castle", "Caergwrle_Castle",
                           "Caergwrle Castle, Castell Caergwrle, in the village of Caergwrle in Flintshire, on the south-west corner of a steep hill near the border, with views far into Cheshire; begun in 1277 by Dafydd ap Gruffudd, who held the lordship of Hope; when the English forces arrived on 16 June 1282, Dafydd had already withdrawn and left it; in February 1283 Edward I gave it to his queen, Eleanor of Castile, and a market town was planned below it; an accidental fire broke out on 27 August 1283 and the castle was never rebuilt; known in scholarly texts as ‘Queen’s Hope’; Grade I listed, in the care of Cadw, which since 2024 has used the Welsh name Castell Caergwrle in English too.",
