@@ -212,9 +212,9 @@ FAQ = {
     ],
     "town-chepstow.html": [
         ("How old is Chepstow Castle?",
-         "Chepstow Castle was begun in 1067 by William fitz Osbern, earl of Hereford, and it is the oldest surviving stone castle in Britain. It was one of the first Norman strongholds in Wales, and Roman tile was reused in its Great Tower.",
+         "Chepstow Castle was begun in 1067 by William fitz Osbern, earl of Hereford, and it is the oldest surviving post-Roman stone castle in Britain. It was one of the first Norman strongholds in Wales, and Roman tile was reused in its Great Tower.",
          "Pa mor hen yw Castell Cas-gwent?",
-         "Dechreuwyd Castell Cas-gwent yn 1067 gan William fitz Osbern, iarll Henffordd, a dyma’r castell carreg hynaf sydd wedi goroesi ym Mhrydain. Roedd yn un o’r cadarnleoedd Normanaidd cyntaf yng Nghymru, ac ailddefnyddiwyd teils Rhufeinig yn ei Dŵr Mawr."),
+         "Dechreuwyd Castell Cas-gwent yn 1067 gan William fitz Osbern, iarll Henffordd, a dyma’r castell carreg ôl-Rufeinig hynaf sydd wedi goroesi ym Mhrydain. Roedd yn un o’r cadarnleoedd Normanaidd cyntaf yng Nghymru, ac ailddefnyddiwyd teils Rhufeinig yn ei Dŵr Mawr."),
         ("What does Cas-gwent mean?",
          "Cas-gwent means the castle in Gwent, for the town stands at a bend in the Wye near the Severn, in the old land of the kings of Gwent. The English name, Chepstow, comes from Old English and means market place. Its Norman lordship was called Striguil.",
          "Beth yw ystyr Cas-gwent?",
