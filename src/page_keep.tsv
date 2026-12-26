@@ -1873,7 +1873,7 @@ cy/lleoedd/tre-wallter-llwyd-and-the-tombs-of-mathry	8341	34	0	0	6	392	10	1	50	4
 cy/lleoedd/tredegar-house	5464	27	0	0	4	241	11	1	39	23
 cy/lleoedd/trefeca	6863	32	1	0	4	451	11	1	57	57
 cy/lleoedd/trefeca-college	5913	32	1	0	4	328	8	1	33	47
-cy/lleoedd/trefflemin	5457	32	0	0	4	332	12	1	41	42
+cy/lleoedd/trefflemin	5577	32	0	0	4	335	12	1	42	42
 cy/lleoedd/treffynnon	7714	34	0	0	7	400	22	1	44	54
 cy/lleoedd/trefignath-chambered-tomb	6648	31	0	0	7	280	11	1	49	24
 cy/lleoedd/trellyffaint-and-the-cup-marked-stones	6750	33	0	0	6	261	10	1	46	22
@@ -2492,8 +2492,6 @@ cy/oesoedd/glyndwr	16919	104	0	0	9	565	113	1	46	79
 cy/oesoedd/industrial	14893	220	0	0	6	132	260	1	13	17
 cy/oesoedd/kings	5512	85	0	0	7	0	108	1	0	0
 cy/oesoedd/medieval	10080	115	0	0	10	9	288	1	1	1
-cy/oesoedd/modern	14191	251	0	0	7	9	285	1	1	1
-cy/oesoedd/medieval	10039	115	0	0	10	9	286	1	1	1
 cy/oesoedd/modern	14311	253	0	0	7	9	287	1	1	1
 cy/oesoedd/revival	7450	118	0	0	4	0	133	1	0	0
 cy/oesoedd/roman	13914	80	1	0	5	459	75	1	54	53
@@ -4279,8 +4277,6 @@ en/ages/glyndwr	18174	104	0	0	9	574	113	1	47	80
 en/ages/industrial	15125	220	0	0	6	132	260	1	13	17
 en/ages/kings	5791	85	0	0	7	0	108	1	0	0
 en/ages/medieval	10577	115	0	0	10	9	288	1	1	1
-en/ages/modern	14130	251	0	0	7	9	285	1	1	1
-en/ages/medieval	10532	115	0	0	10	9	286	1	1	1
 en/ages/modern	14241	253	0	0	7	9	287	1	1	1
 en/ages/revival	7691	118	0	0	4	9	133	1	1	1
 en/ages/roman	14461	80	1	0	5	459	75	1	54	53
@@ -7642,7 +7638,7 @@ en/places/tre-wallter-llwyd-and-the-tombs-of-mathry	8474	34	0	0	6	392	10	1	50	47
 en/places/tredegar-house	5695	27	0	0	4	241	11	1	39	23
 en/places/trefeca	7314	32	1	0	4	451	11	1	57	57
 en/places/trefeca-college	6153	32	1	0	4	328	8	1	33	47
-en/places/trefflemin	5877	32	0	0	4	332	12	1	41	42
+en/places/trefflemin	5998	32	0	0	4	335	12	1	42	42
 en/places/treffynnon	8044	34	0	0	7	400	22	1	44	54
 en/places/trefignath-chambered-tomb	7258	31	0	0	7	280	11	1	49	24
 en/places/trellyffaint-and-the-cup-marked-stones	6821	33	0	0	6	261	10	1	46	22
