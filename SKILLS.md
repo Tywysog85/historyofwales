@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Holiday closing dates in Plan a Day Out** (26 Dec 2026): `SHUT_DATES` in `src/visitplan.py` ("MM-DD" every year, or "YYYY-MM-DD..YYYY-MM-DD" once); refresh the one-off spells each autumn. Cadw pages read with plain curl ("Closed 24, 25, 26 December and 1 January"); National Trust pages hold a day-by-day calendar in the page code (`"2026-12-26":{"status":...`), sometimes after a retry. Then `python3 tools/visit_check.py`.
 - **Bing keyword CSV is cumulative; check a WOVEN key before naming it** (26 Dec 2026): Bing's keyword file adds up showings over time, so a big "shown, no clicks" row may be from before a title fix; check the live title first. A page's WOVEN key can differ from its address (Cefn Digoll is `battle:cefndigoll`, set by `KEEP_SLUG`); grep the old page's key before writing.
 - **Old Style dates in parish registers** (26 Dec 2026): a register date from 1 January to 24 March before 1752 (e.g. "14 Feb. 1702") is Old Style; write it as the next year (14 February 1703), as the site already does for births and Oxford entries. British History Online blocks plain curl from the cloud, but WebFetch reads it.
 - **Commons pictures when the cloud is rate-limited** (26 Dec 2026): upload.wikimedia.org gave 4 pictures then 429s (originals and thumbs alike); the rest came through the PC browser (imageinfo thumburl, drawn to a canvas, toDataURL JPEG, read out in 240,000-character pieces). Try the cloud first, switch after the first 429.

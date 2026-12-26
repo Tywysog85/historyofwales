@@ -18,7 +18,7 @@ FAQ = {
         ("Who first read the Llangian stone?",
          "T. L. D. Jones Parry of Madryn had the earth cleared from its foot and took rubbings, and his reading was printed in Archaeologia Cambrensis in April 1848. He found the stone neatly paved round, and while digging turned up a copper token of the Parys Mountain Mining Company. J. O. Westwood wrote that its letters, entirely Roman capitals, were a positive proof of its great age.",
          "Pwy a ddarllenodd garreg Llangian gyntaf?",
-         "Cliriodd T. L. D. Jones Parry o Fadryn y pridd oddi wrth ei throed a chymryd rhwbiadau, ac argraffwyd ei ddarlleniad yn Archaeologia Cambrensis yn Ebrill 1848. Cafodd y garreg wedi’i phalmantu’n daclus o’i chwmpas, ac wrth gloddio cafwyd tocyn copr Cwmni Mwyngloddio Mynydd Parys. Ysgrifennodd J. O. Westwood fod ei llythrennau, priflythrennau Rhufeinig yn unig, yn brawf pendant o’i hoed mawr."),
+         "Cliriodd T. L. D. Jones Parry o Fadryn y pridd oddi wrth ei throed a chymryd rhwbiadau, ac argraffwyd ei ddarlleniad yn Archaeologia Cambrensis yn Ebrill 1848. Gwelodd balmant taclus o amgylch y garreg, ac wrth gloddio cafwyd tocyn copr Cwmni Mwyngloddio Mynydd Parys. Ysgrifennodd J. O. Westwood fod ei llythrennau, priflythrennau Rhufeinig yn unig, yn brawf pendant o’i hoed mawr."),
         ("What stones are in the chapel on Bardsey Island?",
          "Two scheduled stones are kept there. One is the base of a decorated grave-marker of the tenth or eleventh century AD, carved with a ring-knot in interlace and the lower part of a figure in a pleated garment, with the letters ESILLI (?) MAR:QUENO on its right edge. The other is a stone cut with a cross 0.45 m long, probably medieval.",
          "Pa gerrig sydd yn y capel ar Ynys Enlli?",
