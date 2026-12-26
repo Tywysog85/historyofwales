@@ -69,6 +69,7 @@ LONG["town-machynlleth"] = dict(rich=True, en=[
     "The building on Maengwyn Street that carries the story was largely rebuilt by David Davies of Llandinam and reopened in 1912. Its exhibition includes a mural of the battle of Hyddgen, and Cadw listed it Grade I for its great importance to Welsh history.[[cite:g02-cadw-senedddy,k5-ogs-parliaments]]",
     "## Visiting",
     "The tall clock tower is the town’s emblem, and the whole Dyfi valley around it is a UNESCO biosphere.[[cite:g02-bbc-machclock,g02-dyfibiosphere]]",
+    "-> story-ted-lewis-machynlleth-baseball.html | Ted Lewis, the Machynlleth boy who pitched for Boston",
 ], cy=[
     "Mae Machynlleth, yn nyffryn Dyfi, yn galw ei hun yn hen brifddinas Cymru. Yma yn 1404 y cynhaliodd Owain Glyndŵr senedd, a choronwyd ef yn Dywysog Cymru gerbron cenhadon o Ffrainc, yr Alban a Chastîl.[[cite:g02-bbc-machclock,g02-bbc-wales-ch10]]",
     "|| Senedd Owain | 1404[[cite:k5-ogs-parliaments]]",
@@ -84,6 +85,7 @@ LONG["town-machynlleth"] = dict(rich=True, en=[
     "Ailgododd David Davies o Landinam yr adeilad ar Heol Maengwyn sy’n cario’r hanes i raddau helaeth, ac ailagorodd yn 1912. Mae murlun o frwydr Hyddgen yn ei arddangosfa, a rhestrodd Cadw ef yn Radd I am ei bwysigrwydd mawr i hanes Cymru.[[cite:g02-cadw-senedddy,k5-ogs-parliaments]]",
     "## Ymweld",
     "Y tŵr cloc tal yw arwydd y dref, ac mae dyffryn Dyfi cyfan o’i chwmpas yn fiosffer UNESCO.[[cite:g02-bbc-machclock,g02-dyfibiosphere]]",
+    "-> story-ted-lewis-machynlleth-baseball.html | Ted Lewis, y bachgen o Fachynlleth a fu’n daflwr i Boston",
 ])
 LONG["town-brecon"] = dict(rich=True, en=[
     "Brecon, Aberhonddu, stands where the Honddu meets the Usk, the chief town of Brycheiniog, the kingdom that takes its name from Brychan.[[cite:g02-gerald-hay-brecon,g02-dwb-brychan]]",
@@ -131,6 +133,8 @@ LONG["town-welshpool"] = dict(rich=True, en=[
     "St Mary’s church goes back to the laying out of the town in the middle of the 13th century, and its tower keeps work of that time. Adam of Usk lived here for some years as a poor chaplain before his pardon in 1411, and William Morgan, who gave the Welsh their Bible, was vicar here from 1575 to 1579.[[cite:g02-cpat-welshpool-church,pg-adam-dwb,pt-morgan-dwb]]",
     "## Market, railway and trail",
     "A market was recorded here in 1252, and in the 1530s Leland called it the best market in Powysland. The Welshpool and Llanfair Light Railway runs west from Raven Square, and Glyndŵr’s Way, which starts at the Town Clock in Knighton, ends 135 miles later at the canal in Welshpool.[[cite:g02-cpat-welshpool,g02-wllr,g02-nt-glyndwrsway]]",
+    "-> story-boyd-dawkins-cave-hunter.html | Boyd Dawkins, the cave hunter from Buttington",
+    "-> story-lucy-herbert-powis-castle-bruges.html | Lucy Herbert, prioress at Bruges",
 ], cy=[
     "Gwnaed y Trallwng yn fwrdeistref gan dywysogion Powys, efallai mor gynnar â’r 1240au, ac uwch ei ben saif Castell Powys, a ddechreuodd yn gadarnle Cymreig, nid yn gastell barwn Normanaidd.[[cite:g02-cpat-welshpool,g02-cadw-powis]]",
     "|| Enw Cymraeg | Y Trallwng, Trallu’g yn 1253–4[[cite:g02-cpat-welshpool]]",
@@ -144,6 +148,8 @@ LONG["town-welshpool"] = dict(rich=True, en=[
     "Mae eglwys y Santes Fair yn mynd yn ôl i gynllunio’r dref tua chanol y 13eg ganrif, ac mae ei thŵr yn cadw gwaith o’r cyfnod hwnnw. Bu Adda o Frynbuga yn byw yma am rai blynyddoedd yn gaplan tlawd cyn ei bardwn yn 1411, a bu William Morgan, a roddodd eu Beibl i’r Cymry, yn ficer yma o 1575 hyd 1579.[[cite:g02-cpat-welshpool-church,pg-adam-dwb,pt-morgan-dwb]]",
     "## Marchnad, rheilffordd a llwybr",
     "Cofnodwyd marchnad yma yn 1252, ac yn y 1530au galwodd Leland hi’n farchnad orau Powys. Mae Rheilffordd Ysgafn y Trallwng a Llanfair yn rhedeg tua’r gorllewin o Raven Square, ac mae Llwybr Glyndŵr, sy’n cychwyn wrth Gloc y Dref yn Nhrefyclo, yn gorffen 135 milltir yn ddiweddarach wrth y gamlas yn y Trallwng.[[cite:g02-cpat-welshpool,g02-wllr,g02-nt-glyndwrsway]]",
+    "-> story-boyd-dawkins-cave-hunter.html | Boyd Dawkins, yr heliwr ogofâu",
+    "-> story-lucy-herbert-powis-castle-bruges.html | Lucy Herbert, priores yn Brugge",
 ])
 LONG["town-newtown"] = dict(rich=True, en=[
     "Newtown, Y Drenewydd, was also known as Llanfair-yng-Nghedewain. It is the birthplace of Robert Owen, and from here Pryce Pryce-Jones sent out the catalogues that made him a world pioneer of mail order.[[cite:g02-hpn-newtown,pi-owen-dwb,g02-bbc-ppj-2020]]",
@@ -584,6 +590,7 @@ LONG["town-rhayader"] = dict(rich=True, en=[
     "Long before any of this, people of wealth lived in these hills. In 1899 James Marston, trying to rouse a fox on Gwastedyn Hill above the town, found a Roman gold ring, bracelet and necklet of the first or second century, and in 1954 John Smith, a ploughboy of seventeen, turned up gold torcs of the Bronze Age. Both treasures have since been shown together in the town’s own museum, CARAD.[[cite:g02-bbc-rhayadergold]]",
     "## Rhayader today",
     "Rhayader is still the market town of the upper Wye, the place where the farmers of the hills come to buy and sell, and the starting point for the thousands who visit the lakes and dams of the Elan valley. Its clock tower stands at the crossroads where Lewis saw the market house, its four streets still run to the four points of the compass, and above the river the rock-cut ditch of the Lord Rhys’s castle still marks the place where the town began, more than eight hundred years ago.[[cite:t10t3-lewis-rhayader,g02-coflein-rhayadercastle]]",
+    "-> story-rhayader-coldest-night-1940.html | The coldest night ever recorded in Wales",
 ], cy=[
     "Saif Rhaeadr Gwy uwchben rhaeadr afon Gwy wrth borth Cwm Elan. Mae ei hanes yn dechrau gyda chastell yr Arglwydd Rhys.[[cite:g02-gerald-rhayader,g02-coflein-rhayadercastle,g02-brut-rhayader,g02-powys-elan]]",
     "|| Castell yr Arglwydd Rhys | 1177[[cite:g02-brut-rhayader,g02-coflein-rhayadercastle]]",
@@ -627,6 +634,7 @@ LONG["town-rhayader"] = dict(rich=True, en=[
     "Ymhell cyn hyn i gyd, roedd pobl gyfoethog yn byw yn y bryniau hyn. Yn 1899 cafodd James Marston, wrth geisio codi llwynog ar Fryn Gwastedyn uwchben y dref, fodrwy, breichled a choler aur Rufeinig o’r ganrif gyntaf neu’r ail, ac yn 1954 trodd John Smith, aradrwr ifanc dwy ar bymtheg oed, dorchau aur o’r Oes Efydd i’r golau. Ers hynny dangoswyd y ddau drysor gyda’i gilydd yn amgueddfa’r dref ei hun, CARAD.[[cite:g02-bbc-rhayadergold]]",
     "## Rhaeadr heddiw",
     "Rhaeadr yw tref farchnad blaenau Gwy o hyd, y lle y daw ffermwyr y bryniau i brynu a gwerthu, a’r man cychwyn i’r miloedd sy’n ymweld â llynnoedd ac argaeau Cwm Elan. Saif tŵr ei chloc ar y groesffordd lle gwelodd Lewis neuadd y farchnad, mae ei phedair stryd yn dal i redeg i bedwar pwynt y cwmpawd, ac uwchlaw’r afon mae ffos graig castell yr Arglwydd Rhys yn dal i nodi’r fan lle dechreuodd y dref, fwy nag wyth can mlynedd yn ôl.[[cite:t10t3-lewis-rhayader,g02-coflein-rhayadercastle]]",
+    "-> story-rhayader-coldest-night-1940.html | Y noson oeraf a gofnodwyd yng Nghymru",
 ])
 LONG["town-llanfyllin"] = dict(rich=True, en=[
     "Llanfyllin, named after the seventh-century St Myllin, is a market town of Maldwyn on the River Cain, and at Dolwar Fach, in the parish of Llanfihangel-yng-Ngwynfa, was born the hymn-writer Ann Griffiths.[[cite:g02-coflein-llanfyllin,pv-anng-dwb]]",
@@ -791,6 +799,7 @@ LONG["town-aberystwyth"] = dict(rich=True, en=[
     "## Visiting",
     "The cliff railway up Constitution Hill opened on 1 August 1896. It cost £60,000 and climbs 400 feet, and it is the only railway of its kind built in Wales and the second longest in Britain.[[cite:g02-cadw-clifrailway]]",
     "-> story-aberystwyth-storm-1938.html | Aberystwyth’s great storm of 1938",
+    "-> story-owen-edwards-s4c.html | Owen Edwards, the first Director of S4C",
 ], cy=[
     "Mae Aberystwyth, lle mae’r Rheidol a’r Ystwyth yn cyrraedd Bae Ceredigion, yn gartref i Lyfrgell Genedlaethol Cymru ac i’r coleg a dalodd pobl Cymru amdano eu hunain.[[cite:g02-aber-history,pi-sjw-dwb,g02-coflein-pendinas]]",
     "|| Bryngaer Pen Dinas | y fwyaf yng Ngheredigion[[cite:g02-coflein-pendinas]]",
@@ -814,6 +823,7 @@ LONG["town-aberystwyth"] = dict(rich=True, en=[
     "## Ymweld",
     "Agorodd y rheilffordd glogwyn i fyny Craig Glais ar 1 Awst 1896. Costiodd £60,000 ac mae’n dringo 400 troedfedd, a hi yw’r unig reilffordd o’i bath a godwyd yng Nghymru a’r ail hiraf ym Mhrydain.[[cite:g02-cadw-clifrailway]]",
     "-> story-aberystwyth-storm-1938.html | Storm fawr Aberystwyth, 1938",
+    "-> story-owen-edwards-s4c.html | Owen Edwards, cyfarwyddwr cyntaf S4C",
 ])
 LONG["town-cardigan"] = dict(rich=True, en=[
     "Cardigan, Aberteifi, stands where the tidal Teifi parts Ceredigion from Pembrokeshire. Here the Lord Rhys rebuilt the castle in stone and held the first recorded eisteddfod.[[cite:g02-cardigancastle-history,g02-brut-cardigan]]",
@@ -1091,6 +1101,7 @@ LONG["town-st-davids"] = dict(rich=True, en=[
     "The present cathedral was built between 1180 and 1220 by Bishop Peter de Leia. Bishop Henry de Gower added the rood screen, and between 1328 and 1347 he turned the bishop’s house beside it into a great palace. Edmund Tudor, father of Henry VII, lies in the presbytery, in a tomb provided by Henry VIII.[[cite:g02-cadw-stdavidscathedral,g02-cadw-stdavidspalace,pt-harri-dwb]]",
     "## The city",
     "The charters that would have proved St Davids a city had long been lost, but in July 1994 it was announced that the Queen would make it a city for its venerable Christian traditions, and on 1 June 1995 she presented the Letters Patent at a service in the cathedral, where they are now kept in the Treasury.[[cite:g02-stdavids-city]]",
+    "-> story-william-the-conqueror-and-wales.html | William the Conqueror and Wales",
 ], cy=[
     "Tyddewi, tŷ Dewi, yw dinas leiaf Prydain, a dyfodd o amgylch mynachlog Dewi ei hun.[[cite:g02-visitwales-stdavids,g02-cadw-stdavidscathedral]]",
     "|| Pererindodau | dwy i Dyddewi gyfwerth ag un i Rufain, trwy ddyfarniad y Pab Calixtus II[[cite:sa-dewi-dwb,g02-cadw-stdavidspalace]]",
@@ -1106,6 +1117,7 @@ LONG["town-st-davids"] = dict(rich=True, en=[
     "Codwyd yr eglwys gadeiriol bresennol rhwng 1180 a 1220 gan yr Esgob Peter de Leia. Ychwanegodd yr Esgob Henry de Gower y groglen, a rhwng 1328 a 1347 trodd dŷ’r esgob gerllaw yn balas mawr. Gorwedd Edmwnd Tudur, tad Harri VII, yn y gangell, mewn beddrod a roddwyd gan Harri VIII.[[cite:g02-cadw-stdavidscathedral,g02-cadw-stdavidspalace,pt-harri-dwb]]",
     "## Y ddinas",
     "Roedd y siarteri a fyddai wedi profi mai dinas oedd Tyddewi wedi’u colli ers tro, ond ym mis Gorffennaf 1994 cyhoeddwyd y byddai’r Frenhines yn ei gwneud yn ddinas oherwydd ei thraddodiadau Cristnogol hybarch, ac ar 1 Mehefin 1995 cyflwynodd y Llythyrau Patent mewn gwasanaeth yn yr eglwys gadeiriol, lle cedwir hwy bellach yn y Drysorfa.[[cite:g02-stdavids-city]]",
+    "-> story-william-the-conqueror-and-wales.html | Gwilym Goncwerwr a Chymru",
 ])
 LONG["town-pembroke"] = dict(rich=True, en=[
     "Pembroke, Penfro, grew up along its ridge beside the great castle on its rock above the river, where in 1457 Henry Tudor was born.[[cite:g03-cadw-pembroke-castle,lp-penfro-coflein,pt-harri-dwb]]",

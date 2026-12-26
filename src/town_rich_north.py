@@ -760,6 +760,7 @@ LONG["town-nefyn"] = dict(rich=True, en=[
     "John Parry, the blind harpist, was born at Bryn Cynan near Nefyn about 1710. He became one of the finest harpists in the kingdom, playing in London, Cambridge, Oxford and Dublin, and his Antient British Music of 1742 was the first of three books that did Wales great service.[[cite:pv-parry-dwb]] Nefyn was one of the six Caernarfon Boroughs, rural, Welsh-speaking and Liberal, whose heavy poll in 1890 sent Lloyd George to Parliament by eighteen votes.[[cite:g21-jhl-boroughs]]",
     "## Visiting",
     "The singer Duffy comes from Nefyn, and her first album, Rockferry, was the biggest-selling album in the UK in 2008.[[cite:g23-bbc-duffy2008,g23-bbc-duffy2009]] Between 1770 and 1860, 150 ships were built on Nefyn beach, and the people of the town are still called Penwaig Nefyn, Nefyn herring, after the fishing that made it famous over a century ago.[[cite:g23-llyn-maritime]]",
+    "-> story-great-blizzard-1881-wales.html | The great blizzard of January 1881",
 ], cy=[
     "Gorwedd Nefyn ar arfordir gogleddol Llŷn. Glaniodd Gruffudd ap Cynan, brenin Gwynedd, yma yn 1094 i ennill ei deyrnas yn ôl, a chysgodd Gerallt Gymro yma yn 1188 ar ei daith drwy Lŷn.[[cite:g11-lloyd-struggle,g23-gerald-gwynedd]] Mae ei heglwys, mae’n debyg, yn dwyn enw Nefyn, merch Brychan Brycheiniog a santes o’r bumed ganrif.[[cite:g23-morgan-placenames]] Erbyn yr unfed ganrif ar ddeg safai castell mwnt a beili yma, ac roedd Nefyn yn un o ganolfannau gweinyddol tywysogion Gwynedd; erbyn 1293 roedd ganddi 93 o drethdalwyr, a thua’u hanner yn berchen ar rwyd bysgota neu gwch.[[cite:g23-llyn-maritime]]",
     "|| Gruffudd ap Cynan yn glanio | 1094[[cite:g11-lloyd-struggle]]",
@@ -773,6 +774,7 @@ LONG["town-nefyn"] = dict(rich=True, en=[
     "Ganwyd John Parry, y telynor dall, ym Mryn Cynan ger Nefyn tua 1710. Daeth yn un o delynorion gorau’r deyrnas, gan ganu yn Llundain, Caergrawnt, Rhydychen a Dulyn, a’i Antient British Music yn 1742 oedd y cyntaf o dri llyfr a wnaeth wasanaeth mawr i Gymru.[[cite:pv-parry-dwb]] Roedd Nefyn yn un o chwe Bwrdeistref Caernarfon, gwledig, Cymraeg a Rhyddfrydol, a’u pleidlais drom yn 1890 a anfonodd Lloyd George i’r Senedd o ddeunaw pleidlais.[[cite:g21-jhl-boroughs]]",
     "## Ymweld",
     "Daw’r gantores Duffy o Nefyn, a’i halbwm cyntaf, Rockferry, oedd yr albwm a werthodd orau yn y Deyrnas Unedig yn 2008.[[cite:g23-bbc-duffy2008,g23-bbc-duffy2009]] Rhwng 1770 a 1860 adeiladwyd 150 o longau ar draeth Nefyn, ac mae pobl y dref yn dal i gael eu galw’n Benwaig Nefyn, ar ôl y pysgota a’i gwnaeth yn enwog dros ganrif yn ôl.[[cite:g23-llyn-maritime]]",
+    "-> story-great-blizzard-1881-wales.html | Eira mawr Ionawr 1881",
 ])
 
 LONG["town-aberdaron"] = dict(rich=True, en=[
@@ -950,6 +952,7 @@ LONG["town-conwy"] = dict(rich=True, en=[
     "Robert Wynn, the third son of a local landowner, served Tudor diplomats at the royal courts of Europe, and with his fortune he built Plas Mawr in stages between 1576 and 1585. It is the finest surviving Elizabethan town house in Britain, and his initials R.W. run all through its painted plasterwork.[[cite:g23-cadw-plasmawr-visit,g23-cadw-plasmawr]]",
     "## Visiting",
     "The castle and walls are a World Heritage Site. Aberconwy House, built in 1417–20, is the only medieval merchant’s house left in the town, the smallest house in Britain stands on the quay, and Telford’s bridge and the railway from Chester to Holyhead cross the river below the castle.[[cite:mc-castles-unesco,g23-visitwales-conwy,lp-conwy-coflein,d12s-coflein-aberconwy]] Cadw lists the walls, built in 1283–6 under James of St George, at Grade I as the most complete medieval town wall in Wales.[[cite:g23-cadw-conwywalls]]",
+    "-> story-great-blizzard-1881-wales.html | The great blizzard of January 1881",
 ], cy=[
     "Saif Conwy o fewn ei chylch di-dor o furiau, 0.8 milltir o amgylch, wrth aber afon Conwy. Cyn i’r castell ddod, yma roedd Abaty Aberconwy, lle claddwyd Llywelyn Fawr.[[cite:g23-cadw-conwy-visit,g05-monwales-aberconwy]] Caer Gyffin oedd hen enw’r lle.[[cite:g23-lewis-conwy,g23-morgan-placenames]]",
     "|| Enw | O’r afon: cyn a wy, ‘prif afon’[[cite:g23-lewis-conwy,g23-morgan-placenames]]",
@@ -963,6 +966,7 @@ LONG["town-conwy"] = dict(rich=True, en=[
     "Bu Robert Wynn, trydydd mab tirfeddiannwr lleol, yng ngwasanaeth diplomyddion y Tuduriaid yn llysoedd brenhinol Ewrop, a chyda’i gyfoeth cododd Blas Mawr fesul cam rhwng 1576 ac 1585. Dyma’r tŷ tref Elisabethaidd gorau sydd wedi goroesi ym Mhrydain, ac mae ei lythrennau R.W. ar hyd ei waith plastr lliwgar.[[cite:g23-cadw-plasmawr-visit,g23-cadw-plasmawr]]",
     "## Ymweld",
     "Mae’r castell a’r muriau yn Safle Treftadaeth y Byd. Tŷ Aberconwy, a godwyd yn 1417–20, yw’r unig dŷ masnachwr canoloesol sydd ar ôl yn y dref, mae’r tŷ lleiaf ym Mhrydain ar y cei, ac mae pont Telford a rheilffordd Caer i Gaergybi yn croesi’r afon islaw’r castell.[[cite:mc-castles-unesco,g23-visitwales-conwy,lp-conwy-coflein,d12s-coflein-aberconwy]] Mae Cadw yn rhestru’r muriau, a godwyd yn 1283–6 dan James o St George, yn Radd I fel y mur tref canoloesol mwyaf cyflawn yng Nghymru.[[cite:g23-cadw-conwywalls]]",
+    "-> story-great-blizzard-1881-wales.html | Eira mawr Ionawr 1881",
 ])
 
 LONG["town-llandudno"] = dict(rich=True, en=[
@@ -1140,6 +1144,7 @@ LONG["town-penmaenmawr"] = dict(rich=True, en=[
     "Quarrying of the hard stone began in 1830, first for setts and from 1896 for crushed roadstone and railway ballast, and the quarry is still at work. Its old inclines, the Pencoed storage bins and the clock face of the Graiglwyd workings can be seen from the main road.[[cite:g24-coflein-penquarry]]",
     "## Visiting",
     "In the summer of 1890 William Gladstone, then over eighty, met an old woman carrying her week’s provisions up the mountain from Llanfairfechan, and carried her heavy basket to her cottage near the summit. She did not know who he was, ‘but I do know that he is a kind gentleman, whoever he is’.[[cite:g24-pcw-penypenmaen]]",
+    "-> story-great-blizzard-1881-wales.html | The great blizzard of January 1881",
 ], cy=[
     "Mae Penmaenmawr yn cael ei enw o’r mynydd mawr uwch ei ben. Cariwyd bwyeill carreg a wnaed ar ei lethrau yn y cyfnod cynhanesyddol ledled Cymru a Lloegr, ac er 1830 chwarelwyd ei graig igneaidd galed, microdiorit a werthwyd ers tro fel gwenithfaen, ar gyfer setiau, cerrig ffordd a balast rheilffordd.[[cite:g24-lewis-llanfairfechan,gl-portal,g24-coflein-penquarry,g24-bgs-igneous]]",
     "|| Mynydd | Penmaen Mawr, 1,549 troedfedd[[cite:g24-lewis-llanfairfechan]]",
@@ -1153,6 +1158,7 @@ LONG["town-penmaenmawr"] = dict(rich=True, en=[
     "Dechreuwyd chwarelu’r garreg galed yn 1830, ar gyfer setiau i ddechrau ac o 1896 ar gyfer cerrig ffordd mân a balast rheilffordd, ac mae’r chwarel yn dal i weithio. Gellir gweld ei hen incleiniau, biniau storio Pencoed ac wyneb cloc gweithfeydd Graiglwyd o’r briffordd.[[cite:g24-coflein-penquarry]]",
     "## Ymweld",
     "Yn haf 1890 cyfarfu William Gladstone, dros ei bedwar ugain oed, â hen wraig a oedd yn cario nwyddau’r wythnos i fyny’r mynydd o Lanfairfechan, a chariodd ei basged drom i’w bwthyn ger y copa. Nid oedd hi’n gwybod pwy oedd ef, ‘ond mi wn ei fod yn ŵr bonheddig caredig, pwy bynnag ydyw’.[[cite:g24-pcw-penypenmaen]]",
+    "-> story-great-blizzard-1881-wales.html | Eira mawr Ionawr 1881",
 ])
 
 LONG["town-llanfairfechan"] = dict(rich=True, en=[
@@ -1293,6 +1299,7 @@ LONG["town-st-asaph"] = dict(rich=True, en=[
     "In the north transept of the cathedral is the Translators’ Chapel. William Salesbury, chief translator of the first Welsh New Testament, and Bishop William Morgan, who gave Wales the whole Bible, were the great translators of the scriptures into Welsh. Outside stands the Translators’ Memorial, raised by national subscription for the three hundredth anniversary of Morgan’s Bible and unveiled on 22 April 1892, a Gothic tower with statues of Morgan and those who helped him.[[cite:g24-cadw-stasaph-cathedral,pt-sales-dwb,pt-morgan-dwb,g24-cadw-translators]]",
     "## Visiting",
     "Inside the cathedral are the medieval effigy of a bishop, probably Anian II, the stoutest upholder ever seen of the rights of his see, and choir stalls of the late 15th century, the only canopied stalls of their kind left in Wales. Ysgol Glan Clwyd, the first Welsh-medium secondary school in Wales, has been in the city since 1969, and in 1972 the composer William Mathias founded the North Wales Music Festival here, directing it until his death in 1992.[[cite:g24-cadw-stasaph-cathedral,g24-stasaph-history,g16-bbccy-glanclwyd50,mx-glanclwyd-heads,g24-dwb-mathias]]",
+    "-> story-boyd-dawkins-cave-hunter.html | Boyd Dawkins, the cave hunter from Buttington",
 ], cy=[
     "Llanelwy yw un o’r dinasoedd lleiaf ym Mhrydain, ac mae ei hanes fel eglwys yn mynd yn ôl ryw bedwar can mlynedd ar ddeg. Yma y bu William Morgan, a roddodd y Beibl cyfan yn Gymraeg i Gymru, yn esgob.[[cite:g24-catholic-enc-asaph,g24-stasaph-cathedral-site,g09-bbc-stasaph,pt-morgan-dwb]]",
     "|| Enw | Llanelwy, ‘eglwys ar afon Elwy’[[cite:g24-catholic-enc-asaph,g24-stasaph-cathedral-site]]",
@@ -1306,6 +1313,7 @@ LONG["town-st-asaph"] = dict(rich=True, en=[
     "Yn nhransept gogleddol yr eglwys gadeiriol mae Capel y Cyfieithwyr. William Salesbury, prif gyfieithydd y Testament Newydd Cymraeg cyntaf, a’r Esgob William Morgan, a roddodd y Beibl cyfan i Gymru, oedd prif gyfieithwyr yr ysgrythurau i’r Gymraeg. Y tu allan saif Cofeb y Cyfieithwyr, a godwyd drwy danysgrifiad cenedlaethol ar drichanmlwyddiant Beibl Morgan ac a ddadorchuddiwyd ar 22 Ebrill 1892, tŵr Gothig gyda cherfluniau o Morgan a’r rhai a’i helpodd.[[cite:g24-cadw-stasaph-cathedral,pt-sales-dwb,pt-morgan-dwb,g24-cadw-translators]]",
     "## Ymweld",
     "Yn yr eglwys gadeiriol mae delw ganoloesol esgob, Anian II yn ôl pob tebyg, y cynhaliwr cadarnaf a welwyd erioed ar hawliau ei esgobaeth, a seddau côr o ddiwedd y 15fed ganrif, yr unig seddau canopïog o’u bath sydd ar ôl yng Nghymru. Mae Ysgol Glan Clwyd, yr ysgol uwchradd Gymraeg gyntaf yng Nghymru, wedi bod yn y ddinas ers 1969, ac yn 1972 sefydlodd y cyfansoddwr William Mathias Ŵyl Gerdd Gogledd Cymru yma, gan ei chyfarwyddo hyd ei farw yn 1992.[[cite:g24-cadw-stasaph-cathedral,g24-stasaph-history,g16-bbccy-glanclwyd50,mx-glanclwyd-heads,g24-dwb-mathias]]",
+    "-> story-boyd-dawkins-cave-hunter.html | Boyd Dawkins, yr heliwr ogofâu",
 ])
 
 LONG["town-rhuddlan"] = dict(rich=True, en=[
@@ -1321,6 +1329,7 @@ LONG["town-rhuddlan"] = dict(rich=True, en=[
     "Edward I began his castle in 1277, with a diamond-shaped inner ward, and had the meandering Clwyd deepened and diverted so that supplies could come to it by water. In 1284 he made the Statute of Rhuddlan here, which shaped the government of Wales until 1535.[[cite:g24-cadw-rhuddlan-visit,g05-cadw-rhuddlan-more]]",
     "## Visiting",
     "The castle stands by the river, and just to the south is Twthill, the site of the earlier castle. The grid of streets of Edward’s new town can still be made out.[[cite:lp-rhuddlan-coflein,g24-cadw-rhuddlan-visit]]",
+    "-> story-william-the-conqueror-and-wales.html | William the Conqueror and Wales",
 ], cy=[
     "Saif Rhuddlan, ‘y lan goch’, ar afon Clwyd. Yma roedd llys a chadarnle’r brenin nerthol Gruffudd ap Llywelyn, nes i’r Iarll Harold ymosod arno adeg y Nadolig 1063.[[cite:g19-cadw-rhuddlan-2017,k3-gruffudd-dwb]]",
     "|| Enw | Rhudd a glan[[cite:g19-cadw-rhuddlan-2017]]",
@@ -1334,6 +1343,7 @@ LONG["town-rhuddlan"] = dict(rich=True, en=[
     "Dechreuodd Edward I ei gastell yn 1277, â ward fewnol ar ffurf diemwnt, a pheri dyfnhau a dargyfeirio afon Clwyd droellog fel y gallai cyflenwadau ddod ato ar ddŵr. Yn 1284 gwnaeth Statud Rhuddlan yma, a fu’n llunio llywodraeth Cymru hyd 1535.[[cite:g24-cadw-rhuddlan-visit,g05-cadw-rhuddlan-more]]",
     "## Ymweld",
     "Saif y castell ger yr afon, ac ychydig i’r de mae Twthill, safle’r castell cynharach. Gellir gweld o hyd grid strydoedd tref newydd Edward.[[cite:lp-rhuddlan-coflein,g24-cadw-rhuddlan-visit]]",
+    "-> story-william-the-conqueror-and-wales.html | Gwilym Goncwerwr a Chymru",
 ])
 
 LONG["town-llangollen"] = dict(rich=True, en=[
@@ -1597,6 +1607,7 @@ LONG["town-corwen"] = dict(rich=True, en=[
     "The church of St Mael and St Sulien was first named in 1220, and an old standing stone, Carreg y Big yn y Fach Rewlyd, is built into its porch. Tradition says the stone chose where the church would stand.[[cite:g24-cpat-corwen]]",
     "## Visiting",
     "Since 2007 a great life-size bronze of Owain Glyndŵr on horseback, by Colin Spofforth, has stood in the square on an eight-ton plinth of polished granite, across the road from the Owain Glyndŵr Hotel. Owain had a home at Carrog, near Corwen, and in 1404 envoys from overseas and from Scotland watched him crowned Prince of Wales at Machynlleth. The National Eisteddfod came to Corwen in 1919.[[cite:g12-newales-statue,g24-hp-corwenstatue,g24-eisteddfod-places]]",
+    "-> story-rhayader-coldest-night-1940.html | The coldest night ever recorded in Wales",
 ], cy=[
     "Gorwedd Corwen yn nyffryn Dyfrdwy yn Edeirnion, ger Glyndyfrdwy, arglwyddiaeth tad Owain Glyndŵr. Mae Owain ar ei farch bellach yn marchogaeth uwchben y sgwâr.[[cite:g24-cpat-corwen,gl-owain-dwb,g12-newales-statue]]",
     "|| Cyhoeddi Owain yn Dywysog Cymru | 16 Medi 1400[[cite:ct-nation-llys,g19-bradley-1400]]",
@@ -1610,6 +1621,7 @@ LONG["town-corwen"] = dict(rich=True, en=[
     "Enwir eglwys Sant Mael a Sant Sulien gyntaf yn 1220, ac mae hen faen hir, Carreg y Big yn y Fach Rewlyd, wedi’i gosod yn ei chyntedd. Yn ôl traddodiad, y maen a ddewisodd ble y safai’r eglwys.[[cite:g24-cpat-corwen]]",
     "## Ymweld",
     "Er 2007 mae cerflun efydd mawr maint llawn o Owain Glyndŵr ar gefn ei farch, gan Colin Spofforth, wedi sefyll ar y sgwâr ar blinth wyth tunnell o wenithfaen caboledig, ar draws y ffordd i Westy Owain Glyndŵr. Roedd gan Owain gartref yng Ngharrog, ger Corwen, ac yn 1404 gwyliodd cenhadon o dramor ac o’r Alban ei goroni’n Dywysog Cymru ym Machynlleth. Daeth yr Eisteddfod Genedlaethol i Gorwen yn 1919.[[cite:g12-newales-statue,g24-hp-corwenstatue,g24-eisteddfod-places]]",
+    "-> story-rhayader-coldest-night-1940.html | Y noson oeraf a gofnodwyd yng Nghymru",
 ])
 CITES["tw-caergwrle-wiki"] = wp("Caergwrle Castle", "Caergwrle_Castle",
                           "Caergwrle Castle, Castell Caergwrle, in the village of Caergwrle in Flintshire, on the south-west corner of a steep hill near the border, with views far into Cheshire; begun in 1277 by Dafydd ap Gruffudd, who held the lordship of Hope; when the English forces arrived on 16 June 1282, Dafydd had already withdrawn and left it; in February 1283 Edward I gave it to his queen, Eleanor of Castile, and a market town was planned below it; an accidental fire broke out on 27 August 1283 and the castle was never rebuilt; known in scholarly texts as ‘Queen’s Hope’; Grade I listed, in the care of Cadw, which since 2024 has used the Welsh name Castell Caergwrle in English too.",

@@ -296,6 +296,8 @@ LONG["standing-stones-of-eifionydd"] = _page([
      "-> story-stones.html | Meini Hirion Cymru"),
     ("-> story-great-stone-tombs-of-wales.html | The Great Stone Tombs of Wales",
      "-> story-great-stone-tombs-of-wales.html | Beddrodau Cerrig Mawr Cymru"),
+    ("-> place-inscribed-stones-of-llanaelhaearn-dolbenmaen-and-talsarnau.html | Inscribed Stones of Llanaelhaearn, Dolbenmaen and Talsarnau",
+     "-> place-inscribed-stones-of-llanaelhaearn-dolbenmaen-and-talsarnau.html | Cerrig Arysgrifenedig Llanaelhaearn, Dolbenmaen a Thalsarnau"),
 ])
 
 

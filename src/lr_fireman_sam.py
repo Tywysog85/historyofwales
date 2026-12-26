@@ -215,7 +215,8 @@ P_CY = _own([
 ])
 
 STORY = dict(id="fireman-sam-tan-wales", era="modern", art="book", mins=11, figs=FIGS, people=[], places=[],
-  links=[("story-cartoons-made-in-wales.html", "The cartoons made in Wales", "Y cartwnau a wnaed yng Nghymru"),
+  links=[("story-owen-edwards-s4c.html", "Owen Edwards, the first Director of S4C", "Owen Edwards, cyfarwyddwr cyntaf S4C"),
+         ("story-cartoons-made-in-wales.html", "The cartoons made in Wales", "Y cartwnau a wnaed yng Nghymru"),
          ("story-john-sparkes-comedian.html", "John Sparkes", "John Sparkes"),
          ("event-s4c-goes-on-air.html", "S4C goes on the air", "S4C yn mynd ar yr awyr")],
   en=TITLE, cy=TITLE_CY,

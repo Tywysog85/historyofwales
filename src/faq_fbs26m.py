@@ -1,0 +1,25 @@
+"""FAQ for src/lr_samuel_ellis.py."""
+FAQ = {
+    "story-samuel-ellis-ellis-island.html": [
+        ("Who was Ellis Island named after?",
+         "Samuel Ellis, a merchant of 1 Greenwich Street, Manhattan. He bought the island on 18 November 1774 and still had it when he died in 1794.",
+         "Ar ôl pwy yr enwyd Ynys Ellis?",
+         "Samuel Ellis, masnachwr o 1 Greenwich Street, Manhattan. Prynodd yr ynys ar 18 Tachwedd 1774, ac roedd yn dal yn eiddo iddo pan fu farw yn 1794."),
+        ("Was Samuel Ellis Welsh?",
+         "Yes. People’s Collection Wales calls him a Welshman who owned an inn on the island. The papers in America do not name the town he came from.",
+         "Ai Cymro oedd Samuel Ellis?",
+         "Ie. Cymro a oedd yn berchen tafarn ar yr ynys yw ef yn ôl Casgliad y Werin Cymru. Nid yw’r papurau yn America yn enwi’r dref y daeth ohoni."),
+        ("Did another Welshman own Ellis Island?",
+         "Yes. Thomas Lloyd of Dolobran in Montgomeryshire, and his wife Patience, bought it on 23 April 1686, almost ninety years before Samuel Ellis.",
+         "A fu Cymro arall yn berchen ar Ynys Ellis?",
+         "Do. Prynodd Thomas Lloyd o Ddolobran yn Sir Drefaldwyn, a’i wraig Patience, hi ar 23 Ebrill 1686, bron i naw deg mlynedd cyn Samuel Ellis."),
+        ("How many Welsh people went to America when Ellis Island was open?",
+         "The clerks counted 52,848 Welsh immigrants between 1899 and 1931. That is for every port in the United States, not Ellis Island alone.",
+         "Faint o Gymry a aeth i America pan oedd Ynys Ellis ar agor?",
+         "Cyfrifodd y clercod 52,848 o fewnfudwyr o Gymry rhwng 1899 ac 1931. Mae hynny ar gyfer holl borthladdoedd yr Unol Daleithiau, nid Ynys Ellis yn unig."),
+        ("Which Welshman was in charge of American immigration?",
+         "James J. Davis, born at Tredegar on 27 October 1873. He was Secretary of Labor from 1921, and the immigration stations came under his department.",
+         "Pa Gymro a fu’n gyfrifol am fewnfudo i America?",
+         "James J. Davis, a aned yn Nhredegar ar 27 Hydref 1873. Bu’n Ysgrifennydd Llafur o 1921, ac o dan ei adran ef yr oedd y gorsafoedd mewnfudo."),
+    ],
+}
