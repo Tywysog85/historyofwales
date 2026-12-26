@@ -28,6 +28,8 @@ COUNTIES = [("powys", "Powys", "Powys"), ("anglesey", "Anglesey", "Ynys Môn"), 
 
 # (long read id, county key): the order within a county is the order of the cards
 STORIES = [
+    ("terry-cobner-pontypool-captain", "torfaen"), ("terry-williams-drummer", "swansea"), ("leslie-dilley-star-wars-oscars", "rhondda"),
+    ("barry-flanagan-hare-sculptor", "denbighshire"), ("cardiff-last-trolleybus-1970", "cardiff"),
     ("gary-jones-stargate-actor", "swansea"), ("john-sparkes-comedian", "swansea"), ("eleanor-vachell-botanist", "cardiff"),
     ("nick-evans-painter", "rhondda"), ("aer-lingus-st-kevin-eryri-1952", "conwy"),
     ("grindell-matthews-tor-clawdd", "swansea"), ("george-auger-cardiff-giant", "cardiff"), ("alan-david-actor", "merthyr"), ("rhys-williams-hollywood-actor", "swansea"),
