@@ -847,7 +847,7 @@ cy/erthyglau/anheddiad-rhufeinig-mancot	3929	21	0	0	0	171	10	1	42	8
 cy/erthyglau/annibyniaeth-y-cwestiynau-mawr	5873	26	0	0	0	204	8	1	33	19
 cy/erthyglau/arch-y-cyfamod-yng-nghymru	6949	24	0	0	0	246	8	1	26	33
 cy/erthyglau/arfau-a-seliau-owain-glyndwr	6034	25	0	0	0	266	10	1	45	25
-cy/erthyglau/arferion-nadolig-cymru	4340	24	1	0	0	201	8	1	37	16
+cy/erthyglau/arferion-nadolig-cymru	4408	24	1	0	0	210	8	1	38	17
 cy/erthyglau/arglwyddi-afan	8135	28	0	0	0	451	10	1	84	39
 cy/erthyglau/arian-a-phlwm	7525	23	0	0	0	366	12	1	36	47
 cy/erthyglau/arlywyddion-o-dras-gymreig	6067	25	0	0	0	172	6	1	19	21
@@ -891,6 +891,7 @@ cy/erthyglau/bryngaerau-cymru	10291	25	0	0	0	498	16	1	55	62
 cy/erthyglau/bwyd-traddodiadol-cymru	4863	22	1	0	0	309	9	1	39	32
 cy/erthyglau/bythynnod	4885	24	0	0	0	268	10	1	42	26
 cy/erthyglau/bywyd-bob-dydd-cymru-yr-oesoedd-canol-cynnar	6911	25	0	0	0	176	10	1	31	16
+cy/erthyglau/cacen-waed-gwyddau	4009	23	0	0	0	231	9	1	39	19
 cy/erthyglau/cad-goddeu-brwydr-y-coed	9141	29	1	0	0	454	12	1	52	58
 cy/erthyglau/cadoediad-nadolig-1914-cymru	4616	24	1	0	0	277	8	1	57	20
 cy/erthyglau/caeau-hafod-a-hendre	7521	25	0	0	0	222	9	1	32	21
@@ -1166,7 +1167,7 @@ cy/erthyglau/rhys-williams-hollywood-actor	4986	22	0	0	0	437	7	1	69	44
 cy/erthyglau/rice-rees-a-seintiau-cymru	5502	26	1	0	0	232	6	1	31	26
 cy/erthyglau/richard-deacon-a-madog	4388	27	2	0	0	201	5	1	24	26
 cy/erthyglau/richard-maybery-flying-ace	4734	22	0	0	0	303	5	1	56	25
-cy/erthyglau/ryseitiau-cymreig	6460	54	0	0	0	336	10	1	40	36
+cy/erthyglau/ryseitiau-cymreig	6541	54	0	0	0	345	10	1	41	37
 cy/erthyglau/safleoedd-ffosedig	6074	24	0	0	0	181	7	1	25	21
 cy/erthyglau/shoni-a-dai	6729	27	3	0	0	298	5	1	43	31
 cy/erthyglau/siarteri-cyntaf-trefi-cymru	6581	25	0	0	0	261	9	1	53	17
@@ -1813,7 +1814,7 @@ cy/lleoedd/standing-stones-of-st-harmon-abbey-cwmhir-and-llanwrtyd	8171	30	0	0	7
 cy/lleoedd/standing-stones-of-the-alaw	6901	35	0	0	7	371	11	1	56	38
 cy/lleoedd/standing-stones-of-tregaron-and-the-ceredigion-uplands	8916	34	0	0	7	576	10	1	54	81
 cy/lleoedd/stdavids	10279	66	0	0	7	492	41	1	56	63
-cy/lleoedd/stfagans	7182	56	0	0	4	277	33	1	25	40
+cy/lleoedd/stfagans	7239	57	0	0	4	277	34	1	25	40
 cy/lleoedd/stilltud-church	6395	36	0	0	7	354	9	1	51	37
 cy/lleoedd/stnons	4142	29	0	0	7	224	9	1	28	27
 cy/lleoedd/stone-circles-of-clocaenog-eglwyseg-and-cynwyd	8533	35	0	0	7	407	13	1	45	54
@@ -2969,7 +2970,7 @@ cy/pobl/ioan-gruffudd	3731	23	0	0	1	184	26	1	20	24
 cy/pobl/iolo-goch	6722	44	0	0	4	221	33	1	32	22
 cy/pobl/iolo-morganwg	10972	80	0	0	4	287	59	1	27	39
 cy/pobl/iorwerth-drwyndwn	10540	25	0	0	9	514	17	1	54	66
-cy/pobl/iorwerth-peate	5923	32	0	0	1	286	24	1	37	33
+cy/pobl/iorwerth-peate	5976	33	0	0	1	286	25	1	37	33
 cy/pobl/isaac-carter	6317	34	0	0	4	249	18	1	37	25
 cy/pobl/isaac-roberts	6707	33	0	0	1	298	15	1	48	29
 cy/pobl/isho	5275	31	2	0	1	230	7	1	36	23
@@ -5757,6 +5758,7 @@ en/long-reads/glyndwrs-daughters	6226	26	0	0	0	293	11	1	32	40
 en/long-reads/golden-age	11863	28	2	0	0	433	12	1	40	55
 en/long-reads/gomer-to-khumry	8460	29	1	0	0	327	15	1	32	41
 en/long-reads/goodwick-wreck	4192	23	1	0	0	188	9	1	44	10
+en/long-reads/goose-blood-tart	4207	23	0	0	0	231	9	1	39	19
 en/long-reads/government-of-wales-act-1998	7099	24	0	0	0	391	9	1	37	58
 en/long-reads/government-of-wales-act-2006	8704	26	0	0	0	409	6	1	39	59
 en/long-reads/grand-slam-years-1970s	5585	29	0	0	0	159	7	1	24	15
@@ -6001,7 +6003,7 @@ en/long-reads/wealth-of-the-west	5845	28	0	0	0	184	17	1	20	21
 en/long-reads/welsh-and-hebrew	7562	27	1	0	0	243	12	1	37	25
 en/long-reads/welsh-art-of-war	6074	24	0	0	0	138	7	1	20	13
 en/long-reads/welsh-at-cassino	5482	30	0	0	0	305	10	1	47	31
-en/long-reads/welsh-christmas-customs	4533	24	1	0	0	201	8	1	37	16
+en/long-reads/welsh-christmas-customs	4602	24	1	0	0	210	8	1	38	17
 en/long-reads/welsh-copper-chile	4989	24	1	0	0	243	11	1	54	15
 en/long-reads/welsh-costume	4714	24	0	0	0	168	9	1	30	14
 en/long-reads/welsh-dictionaries	7919	28	0	0	0	276	14	1	30	34
@@ -6012,7 +6014,7 @@ en/long-reads/welsh-medieval-towns	6291	24	0	0	0	168	8	1	24	16
 en/long-reads/welsh-names-return	4810	25	3	0	0	200	10	1	30	19
 en/long-reads/welsh-not	7779	30	6	0	0	239	10	1	21	32
 en/long-reads/welsh-presidents	6088	25	0	0	0	172	6	1	19	21
-en/long-reads/welsh-recipes	6344	54	0	0	0	336	10	1	40	36
+en/long-reads/welsh-recipes	6414	54	0	0	0	345	10	1	41	37
 en/long-reads/welsh-regiments-1944	7596	26	0	0	0	392	11	1	52	41
 en/long-reads/welsh-revival	7202	26	2	0	0	360	9	1	32	48
 en/long-reads/welsh-surnames	6017	28	1	0	0	251	7	1	43	23
@@ -6524,7 +6526,7 @@ en/people/ioan-gruffudd	3858	23	0	0	1	184	26	1	20	24
 en/people/iolo-goch	7217	44	0	0	4	221	33	1	32	22
 en/people/iolo-morganwg	11759	80	0	0	4	287	59	1	27	39
 en/people/iorwerth-drwyndwn	11328	25	0	0	9	514	17	1	54	66
-en/people/iorwerth-peate	6427	32	0	0	1	286	24	1	37	33
+en/people/iorwerth-peate	6479	33	0	0	1	286	25	1	37	33
 en/people/isaac-carter	6614	34	0	0	4	249	18	1	37	25
 en/people/isaac-roberts	6954	33	0	0	1	298	15	1	48	29
 en/people/isho	5634	31	2	0	1	230	7	1	36	23
@@ -7564,7 +7566,7 @@ en/places/standing-stones-of-st-harmon-abbey-cwmhir-and-llanwrtyd	8655	30	0	0	7	
 en/places/standing-stones-of-the-alaw	7037	35	0	0	7	371	11	1	56	38
 en/places/standing-stones-of-tregaron-and-the-ceredigion-uplands	9156	34	0	0	7	576	10	1	54	81
 en/places/stdavids	10841	66	0	0	7	492	41	1	56	63
-en/places/stfagans	7480	56	0	0	4	277	33	1	25	40
+en/places/stfagans	7538	57	0	0	4	277	34	1	25	40
 en/places/stilltud-church	6837	36	0	0	7	354	9	1	51	37
 en/places/stnons	4369	29	0	0	7	224	9	1	28	27
 en/places/stone-circles-of-clocaenog-eglwyseg-and-cynwyd	8730	35	0	0	7	407	13	1	45	54
