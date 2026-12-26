@@ -58,6 +58,7 @@ STORIES = [
     ("pontypool-folly", "torfaen"),
     ("point-of-ayr-talacre", "flintshire"),
     ("nine-mile-point-stay-down", "caerphilly"),
+    ("st-illtyds-llanhilleth", "blaenau-gwent"),
     ("tynewydd-inundation-1877", "rhondda"),
     ("dunraven-castle-on-the-cliff", "vale"),
     ("albion-colliery-cilfynydd-1894", "rhondda"),

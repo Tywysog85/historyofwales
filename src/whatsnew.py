@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-26", 'St Illtyd’s on the Mountain, Llanhilleth', 'Sant Illtud ar y Mynydd, Llanhiledd',
+     'A new long read on the Old Church on the ridge above Llanhilleth, the oldest standing building in Blaenau Gwent: the white monks of Llantarnam, Wesley’s visit in 1740, the coal valley below, the closures and its saving in 1990.',
+     'Erthygl hir newydd am yr Hen Eglwys ar y grib uwchben Llanhiledd, yr adeilad hynaf sy’n sefyll ym Mlaenau Gwent: mynachod gwyn Llantarnam, ymweliad Wesley yn 1740, cwm y glo islaw, y cau a’i hachub yn 1990.',
+     "story-st-illtyds-llanhilleth.html"),
     ("2026-12-26", 'The Tynewydd Inundation, 1877', 'Llif Tynewydd, 1877',
      'A new long read on how colliers cut through 38 yards of coal to bring five men out alive from the flooded Tynewydd Colliery at Porth in April 1877, a rescue that won the first Albert Medals for bravery on land.',
      'Erthygl hir newydd am sut y torrodd glowyr drwy 38 llath o lo i ddod â phump o ddynion allan yn fyw o Lofa Tynewydd dan ddŵr yn y Porth ym mis Ebrill 1877, achub a enillodd y Medalau Albert cyntaf am ddewrder ar dir.',
