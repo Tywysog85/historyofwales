@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-26", "The Crosses of Corwen, Derwen, Trelawnyd and the Stones of Bardsey", "Croesau Corwen, Derwen, Trelawnyd a Cherrig Enlli",
+     "More Monuments of Wales: the old cross in Corwen churchyard by the church of Mael and Sulien, the carved lantern cross of Derwen, the Blaen-y-cwm stone at Llandrillo and St Meugan's cross at Llanrhudd; the Downing stone of a good and noble woman at Whitford, the cross on the mound at Criccin and the Trelawnyd cross; and the stones of the priests Senacus and Veracius at Aberdaron, Melus the doctor at Llangian and the carved stones in the chapel on Bardsey, the island of twenty thousand saints.",
+     "Rhagor o Henebion Cymru: yr hen groes ym mynwent Corwen ger eglwys Mael a Sulien, croes lusern gerfiedig Derwen, carreg Blaen-y-cwm yn Llandrillo a chroes Sant Meugan yn Llanrhudd; carreg Downing i wraig dda a bonheddig yn Chwitffordd, y groes ar y twmpath yng Nghriccin a chroes Trelawnyd; a cherrig yr offeiriaid Senacus a Veracius yn Aberdaron, Melus y meddyg yn Llangian a’r cerrig cerfiedig yn y capel ar Enlli, ynys yr ugain mil o saint.",
+     "place-inscribed-stones-of-bardsey-llangian-and-aberdaron.html"),
     ("2026-12-26", "Goose Blood Tart, the Christmas Treat of Four Montgomeryshire Villages", "Cacen Waed Gwyddau, Danteithfwyd Nadolig Pedwar Pentref ym Maldwyn",
      "A new long read: the sweet Christmas tart of Trefeglwys, Staylittle, Llanbrynmair and Llangurig, made with goose blood, currants and golden syrup and found nowhere else in Wales, with the recipe, the geese that paid the rent and the goose that broke a man out of prison.",
      "Darn hir newydd: cacen Nadolig felys Trefeglwys, Penffordd-las, Llanbryn-mair a Llangurig, o waed gwyddau, cyrens a thriog melyn, na chafwyd mohoni yn unman arall yng Nghymru, gyda’r rysáit, y gwyddau a dalai’r rhent a’r ŵydd a ryddhaodd ddyn o’r carchar.",

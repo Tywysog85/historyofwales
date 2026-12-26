@@ -80,6 +80,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Commons pictures when the cloud is rate-limited** (26 Dec 2026): upload.wikimedia.org gave 4 pictures then 429s (originals and thumbs alike); the rest came through the PC browser (imageinfo thumburl, drawn to a canvas, toDataURL JPEG, read out in 240,000-character pieces). Try the cloud first, switch after the first 429.
 - **Local food and custom pages** (26 Dec 2026, goose blood tart): the museum's Welsh Fare recipes are each a People's Collection Wales item (readable from the cloud); museum.wales itself only opens in the PC's built-in browser. Montgomeryshire Collections are on archive.org as plain text (`_djvu.txt`): grep them for parish customs, tithes and leases.
 - **Rebuilding a lost landscape for a 3D model** (25 Dec 2026, Epynt 1940): 1 m Welsh Government laser survey (OGL) + NLS six-inch maps laid on it; smooth later roads and platforms out with a Laplace fill; hand over 16-bit height PNG (value / 100 = m), buildings CSV, lines JSON. 1930s ploughed land: Land Utilisation Survey (non-commercial only). Scripts `/mnt/project-files/3d-reviews/epynt-1940/plan-25dec/how/`.
 Added 23–25 Dec (full text archive lines 3881–3918):

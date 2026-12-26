@@ -37,7 +37,7 @@ GROUPS = [  # (heading EN, heading CY, place ids, newest first)
       "carn-menyn-bluestones", "castell-bryngwyn-prehistoric-enclosure"]),
     # (review list 9, no. 208) the inscribed stones and crosses, from pages already on the site
     ("Inscribed Stones and Crosses", "Cerrig Arysgrifenedig a Chroesau",
-     ["inscribed-stones-of-llanwnnws-llanllyr-and-llanilar", "corbalengus-stone-of-penbryn-and-the-silian-stone", "inscribed-stones-of-gwytherin-and-llangernyw", "churchyard-crosses-of-bedwas-bedwellty-and-st-mellons", "inscribed-stones-of-cenarth-llanfihangel-ar-arth-and-llanpumsaint", "stones-and-crosses-of-llanglydwen-henllanfallteg-and-llansadurnen", "inscribed-stones-and-crosses-of-merthyr-mawr", "coychurch-crosses-and-the-stones-of-nottage-and-pyle", "inscribed-stones-of-penmachno-and-voelas", "carewcross", "maenachwyfan", "eliseg", "margam", "nanhyfer"]),
+     ["crosses-of-corwen-derwen-llandrillo-and-llanrhudd", "crosses-and-stones-of-whitford-rhuddlan-and-trelawnyd", "inscribed-stones-of-bardsey-llangian-and-aberdaron", "inscribed-stones-of-llanwnnws-llanllyr-and-llanilar", "corbalengus-stone-of-penbryn-and-the-silian-stone", "inscribed-stones-of-gwytherin-and-llangernyw", "churchyard-crosses-of-bedwas-bedwellty-and-st-mellons", "inscribed-stones-of-cenarth-llanfihangel-ar-arth-and-llanpumsaint", "stones-and-crosses-of-llanglydwen-henllanfallteg-and-llansadurnen", "inscribed-stones-and-crosses-of-merthyr-mawr", "coychurch-crosses-and-the-stones-of-nottage-and-pyle", "inscribed-stones-of-penmachno-and-voelas", "carewcross", "maenachwyfan", "eliseg", "margam", "nanhyfer"]),
 ]
 
 READS = [  # (link, label EN, label CY, title EN, title CY, line EN, line CY)
