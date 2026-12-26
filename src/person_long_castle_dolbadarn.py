@@ -69,6 +69,9 @@ LONG["llywelyn-ap-gruffudd"] = dict(
         "J. E. Lloyd ended his great history of Wales with Llywelyn’s death, and with these words: it was for a far distant generation to see that the last Prince had not lived in vain, but by his life’s work had helped to build solidly the enduring fabric of Welsh nationality.[[cite:b3g-lloyd-1283]]",
         "-> person-dafydd-ap-gruffudd.html | Dafydd ap Gruffudd, who fought on",
         "-> event-death-at-cilmeri.html | Death at Cilmeri, 1282",
+        "-> person-llygad-gwr.html | Llygad Gŵr, who called him the true king of Wales",
+        "-> person-bleddyn-fardd.html | Bleddyn Fardd, who sang his elegy",
+        "-> person-anian-bishop-of-bangor.html | Anian, bishop of Bangor, his confessor",
     ],
     cy=[
         "Llywelyn ap Gruffudd yw Llywelyn ein Llyw Olaf. Ef yw’r unig dywysog o Gymro a gydnabuwyd erioed drwy gytundeb gan goron Lloegr yn Dywysog Cymru. Enillodd yn ôl diroedd ei daid Llywelyn Fawr, casglodd arglwyddi Cymru o dano, ac am gyfnod rheolodd Dywysogaeth Cymru a ymestynnai o Fôn hyd ymyl Gwent. Pan ddaeth Edward I â holl rym Lloegr, ni fynnai Llywelyn ildio’i bobl, a syrthiodd ger Cilmeri ar 11 Rhagfyr 1282. Mae Cymru wedi cofio’r diwrnod hwnnw byth wedyn.[[cite:g05-dwb-llew2,g05-lloyd-1267]]",
@@ -126,6 +129,9 @@ LONG["llywelyn-ap-gruffudd"] = dict(
         "Gorffennodd J. E. Lloyd ei hanes mawr am Gymru gyda marw Llywelyn, a chyda’r geiriau hyn: i genhedlaeth bell y perthynai gweld na fu’r Tywysog olaf fyw yn ofer, ond iddo drwy waith ei oes helpu i adeiladu’n gadarn wead parhaol cenedligrwydd Cymru.[[cite:b3g-lloyd-1283]]",
         "-> person-dafydd-ap-gruffudd.html | Dafydd ap Gruffudd, a ymladdodd ymlaen",
         "-> event-death-at-cilmeri.html | Marw yng Nghilmeri, 1282",
+        "-> person-llygad-gwr.html | Llygad Gŵr, a’i galwodd yn wir Frenin Cymru",
+        "-> person-bleddyn-fardd.html | Bleddyn Fardd, a ganodd ei farwnad",
+        "-> person-anian-bishop-of-bangor.html | Anian, esgob Bangor, ei gyffeswr",
     ],
 )
 
@@ -181,6 +187,7 @@ LONG["dafydd-ap-gruffudd"] = dict(
         "## The last prince of Aberffraw",
         "With Dafydd ended the rule of the princes of the house of Aberffraw in Wales, but not their story. His brother Rhodri’s grandson was Owain Lawgoch, Yevain de Galles, who won a great name as a soldier in the service of the king of France and knew himself the true heir of the two Llywelyns. In 1372 he set out with a fleet to claim their title, after a proclamation setting out his right, and got as far as Guernsey. After him came Owain Glyndŵr.[[cite:g19-dwb-rhodri,g19-dwb-thomasrhodri,g05-dwb-lawgoch]] Dafydd’s own claim to be remembered is his courage. He struck the first blow of the last war, he took up the title of Prince of Wales when his brother fell, and he kept it in the mountains of Eryri, in the castles of his grandfather, for six months against the whole power of England.[[cite:g05-dwb-dafydd3,g07-dwb-dafyddg]]",
         "-> person-llywelyn-ap-gruffudd.html | Llywelyn ap Gruffudd, Prince of Wales",
+        "-> person-bleddyn-fardd.html | Bleddyn Fardd, who mourned him in 1283",
     ],
     cy=[
         "Dafydd ap Gruffudd, brawd Llywelyn ein Llyw Olaf, a drawodd ergyd gyntaf rhyfel olaf tywysogion Cymru. Wedi i Lywelyn syrthio ger Cilmeri, cymerodd Dafydd y teitl Tywysog Cymru ac ymladd ymlaen o fynyddoedd Eryri am chwe mis arall, o Ddolwyddelan, o Gastell y Bere ac yn olaf oll o Ddolbadarn. Ef oedd tywysog olaf tŷ Aberffraw i reoli yng Nghymru. Dywed y Bywgraffiadur fod ei fywyd yn dangos gŵr o ddewrder eithriadol a swyn personol.[[cite:g05-dwb-dafydd3,g07-dwb-dafyddg]]",
@@ -231,5 +238,6 @@ LONG["dafydd-ap-gruffudd"] = dict(
         "## Tywysog olaf Aberffraw",
         "Gyda Dafydd daeth rheolaeth tywysogion tŷ Aberffraw yng Nghymru i ben, ond nid eu hanes. Ŵyr ei frawd Rhodri oedd Owain Lawgoch, Yevain de Galles, a enillodd enw mawr fel milwr yng ngwasanaeth brenin Ffrainc ac a wyddai mai ef oedd gwir etifedd y ddau Lywelyn. Yn 1372 hwyliodd gyda llynges i hawlio eu teitl, wedi cyhoeddiad yn gosod allan ei hawl, a chyrraedd cyn belled ag Ynys y Garn. Ar ei ôl ef daeth Owain Glyndŵr.[[cite:g19-dwb-rhodri,g19-dwb-thomasrhodri,g05-dwb-lawgoch]] Ei ddewrder yw hawl Dafydd ei hun i’w gofio. Trawodd ergyd gyntaf y rhyfel olaf, cymerodd y teitl Tywysog Cymru pan syrthiodd ei frawd, a chadwodd ef ym mynyddoedd Eryri, yng nghestyll ei daid, am chwe mis yn erbyn holl rym Lloegr.[[cite:g05-dwb-dafydd3,g07-dwb-dafyddg]]",
         "-> person-llywelyn-ap-gruffudd.html | Llywelyn ap Gruffudd, Tywysog Cymru",
+        "-> person-bleddyn-fardd.html | Bleddyn Fardd, a alarodd amdano yn 1283",
     ],
 )

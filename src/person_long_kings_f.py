@@ -444,6 +444,7 @@ _EIN = [
      "Mae englyn a adroddir gydag un o’r chwedlau am Einion yn ei enwi’n blaen yn fab Gwalchmai ap Meilyr.[[cite:d14a-einn]]"),
     ("-> person-gwalchmai-ap-meilyr.html | Gwalchmai ap Meilyr, his father", "-> person-gwalchmai-ap-meilyr.html | Gwalchmai ap Meilyr, ei dad"),
     ("-> person-meilyr-brydydd.html | Meilyr Brydydd, his grandfather", "-> person-meilyr-brydydd.html | Meilyr Brydydd, ei daid"),
+    ("-> person-elidir-sais.html | Elidir Sais, his brother, poet to God", "-> person-elidir-sais.html | Elidir Sais, ei frawd, bardd i Dduw"),
     ("## At the Courts of the Princes", "## Yn Llysoedd y Tywysogion"),
     ("Einion’s own poems show that he had been prominent at the courts of the Welsh princes.[[cite:d14a-einn]] The greatest of them in his day was Llywelyn ab Iorwerth, Llywelyn Fawr, who between 1199 and 1203 restored the undivided rule of his grandfather Owain Gwynedd over all Gwynedd.[[cite:n187-dwb-llywelyn]]",
      "Mae cerddi Einion ei hun yn dangos iddo fod yn amlwg yn llysoedd tywysogion Cymru.[[cite:d14a-einn]] Y mwyaf ohonynt yn ei ddydd oedd Llywelyn ab Iorwerth, Llywelyn Fawr, a adferodd rhwng 1199 a 1203 reolaeth gyfan ei daid Owain Gwynedd dros Wynedd i gyd.[[cite:n187-dwb-llywelyn]]"),

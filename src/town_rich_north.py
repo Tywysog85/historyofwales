@@ -187,6 +187,7 @@ LONG["town-llanfairpwllgwyngyll"] = dict(rich=True, en=[
     "Telford’s suspension bridge opened in 1826 and transformed the coach road between London and Holyhead, and Robert Stephenson’s Britannia Bridge carried the railway across the strait from 1850.[[cite:g23-menai-timeline,g23-coflein-britannia]]",
     "## Visiting",
     "On a crag above the village stands the tall column raised by the people of Anglesey and Caernarfonshire to Henry William, Marquess of Anglesey, for his deeds in Spain and at Waterloo.[[cite:g23-lewis-llanfairpwll]]",
+    "-> story-gary-jones-stargate-actor.html | The Stargate actor who can say the long name",
 ], cy=[
     "Saif Llanfairpwll ar Fôn uwchben Afon Menai, ar ffordd Caergybi a’r rheilffordd i’r ynys.[[cite:g23-lewis-llanfairpwll,g23-coflein-britannia]] Yma y sefydlwyd cangen gyntaf Sefydliad y Merched ym Mhrydain, yn 1915.[[cite:llanfair-bangor,llanfair-coflein]]",
     "|| Enw | Llanfair, o eglwys y Santes Fair, a Phwllgwyngyll[[cite:g23-lewis-llanfairpwll]]",
@@ -200,6 +201,7 @@ LONG["town-llanfairpwllgwyngyll"] = dict(rich=True, en=[
     "Agorodd pont grog Telford yn 1826 gan weddnewid ffordd y goets rhwng Llundain a Chaergybi, a chariodd Pont Britannia Robert Stephenson y rheilffordd dros yr afon o 1850.[[cite:g23-menai-timeline,g23-coflein-britannia]]",
     "## Ymweld",
     "Ar graig uwchben y pentref saif y golofn uchel a gododd pobl Môn a Sir Gaernarfon i Henry William, Ardalydd Môn, am ei gampau yn Sbaen ac yn Waterloo.[[cite:g23-lewis-llanfairpwll]]",
+    "-> story-gary-jones-stargate-actor.html | Yr actor o Stargate sy’n gallu dweud yr enw hir",
 ])
 
 LONG["town-menai-bridge"] = dict(rich=True, en=[
@@ -782,6 +784,7 @@ LONG["town-aberdaron"] = dict(rich=True, en=[
     "The old church, dedicated to Saint Hywyn, a saint of Enlli, was once a collegiate church with the right of sanctuary. Its northern aisle is the older, entered by a round-headed Romanesque doorway in the west wall.[[cite:g23-lewis-aberdaron]] Aberdaron had its own clas, whose sanctuary was respected: in 1115 the young Gruffudd ap Rhys, heir of Deheubarth, took refuge with it, and from Aberdaron he crossed Cardigan Bay to rise against the Norman castles of the south.[[cite:g23-lloyd-aberdaron]] Cadw holds that Hywyn founded the clas between the fifth and seventh centuries, that Gruffudd ap Cynan, king of Gwynedd, probably rebuilt the church early in the twelfth, and that it was still a clas served by canons in 1252; it is listed Grade I as one of the major churches of Llŷn.[[cite:g23-cadw-sthywyn]]",
     "## Dic Aberdaron and R. S. Thomas",
     "Dic Aberdaron, Richard Robert Jones, the son of a carpenter and boat-builder of the parish, was baptised at St Hywyn’s in 1779. He had an exceptional gift for languages, learning Latin, Greek and Hebrew, and Spanish and Italian besides, and in 1831 and 1832 he worked on his Welsh-Greek-Hebrew dictionary. The poet R. S. Thomas was vicar of St Hywyn’s from 1967 to 1978, at the furthest tip of Llŷn, which he called a bough suspended between sea and sky.[[cite:pi-dic-dwb,pm-rst-dwb]]",
+    "-> place-plas-yn-rhiw.html | Plas yn Rhiw, up the coast at Rhiw",
     "## Visiting",
     "Aberdaron was long a village of fishermen, who in 1849 sailed every week to Liverpool with pigs, poultry and eggs and came home with coal.[[cite:g23-lewis-aberdaron]] Enlli is the first place in Europe to be named an International Dark Sky Sanctuary.[[cite:g23-golwg-enlli]]",
 ], cy=[
@@ -795,6 +798,7 @@ LONG["town-aberdaron"] = dict(rich=True, en=[
     "Roedd yr hen eglwys, a gysegrwyd i Sant Hywyn, sant o Enlli, yn eglwys golegol gynt gyda braint noddfa. Yr eil ogleddol yw’r hynaf, gyda drws Romanésg â phen crwn yn y mur gorllewinol.[[cite:g23-lewis-aberdaron]] Roedd gan Aberdaron ei chlas ei hun, a pherchid ei noddfa: yn 1115 cafodd Gruffudd ap Rhys ifanc, etifedd Deheubarth, loches gydag ef, ac o Aberdaron croesodd Fae Ceredigion i godi yn erbyn cestyll y Normaniaid yn y de.[[cite:g23-lloyd-aberdaron]] Yn ôl Cadw sefydlodd Hywyn y clas rhwng y bumed a’r seithfed ganrif, ailgododd Gruffudd ap Cynan, brenin Gwynedd, yr eglwys ar ddechrau’r ddeuddegfed yn ôl pob tebyg, ac roedd yn dal yn glas dan ofal canoniaid yn 1252; mae wedi’i rhestru’n Radd I fel un o brif eglwysi Llŷn.[[cite:g23-cadw-sthywyn]]",
     "## Dic Aberdaron ac R. S. Thomas",
     "Bedyddiwyd Dic Aberdaron, Richard Robert Jones, mab i saer ac adeiladydd cychod o’r plwyf, yn eglwys Sant Hywyn yn 1779. Roedd ganddo ddawn eithriadol at ieithoedd, gan ddysgu Lladin, Groeg a Hebraeg, a Sbaeneg ac Eidaleg hefyd, ac yn 1831 a 1832 bu’n gweithio ar ei eiriadur Cymraeg-Groeg-Hebraeg. Bu’r bardd R. S. Thomas yn ficer Sant Hywyn o 1967 hyd 1978, ar flaen eithaf Llŷn, a alwodd yn gangen yn crogi rhwng môr ac awyr.[[cite:pi-dic-dwb,pm-rst-dwb]]",
+    "-> place-plas-yn-rhiw.html | Plas yn Rhiw, i fyny’r arfordir yn y Rhiw",
     "## Ymweld",
     "Bu Aberdaron yn bentref pysgotwyr ers tro, ac yn 1849 hwylient bob wythnos i Lerpwl gyda moch, dofednod ac wyau a dod adref â glo.[[cite:g23-lewis-aberdaron]] Enlli yw’r lle cyntaf yn Ewrop i’w henwi’n Noddfa Awyr Dywyll Ryngwladol.[[cite:g23-golwg-enlli]]",
 ])
@@ -1104,6 +1108,7 @@ LONG["town-dolwyddelan"] = dict(rich=True, en=[
     "The village takes its name from Gwyddelan, a missionary from Ireland who came about 600 and, tradition says, set up a preaching cross nearby. About 1500 Maredudd ab Ieuan, who had lived at the castle, built the present church, which keeps glass of the 1500s and a handbell of about 800.[[cite:g24-hp-dolwyddelan]]",
     "## Visiting",
     "The castle keep, restored in 1848–50, looks down the valley. Up the Lledr, Pont Sarn-Ddu, a long clapper bridge of eight spans, carries the old road from Ffestiniog over the river, and its piers may be medieval or older.[[cite:g05-cadw-dolwyddelan,g24-cadw-sarnddu]]",
+    "-> story-aer-lingus-st-kevin-eryri-1952.html | The St Kevin, lost in Eryri in 1952",
 ], cy=[
     "Gorwedd Dolwyddelan yn Nyffryn Lledr ymhlith mynyddoedd Eryri. Yma, yn fwyaf tebyg, y ganed Llywelyn Fawr, ac mae ei gastell yn dal ar ei grib uwchben y ffordd.[[cite:g05-cadw-dolwyddelan,ct-coflein-tomen,ct-coflein-dolwyddelan]]",
     "|| Enw | ‘Dôl Gwyddelan’[[cite:g24-hp-dolwyddelan]]",
@@ -1117,6 +1122,7 @@ LONG["town-dolwyddelan"] = dict(rich=True, en=[
     "Daw enw’r pentref o Wyddelan, cenhadwr o Iwerddon a ddaeth tua 600 ac a gododd, yn ôl traddodiad, groes bregethu gerllaw. Tua 1500 cododd Maredudd ab Ieuan, a fu’n byw yn y castell, yr eglwys bresennol, sy’n cadw gwydr o’r 1500au a chloch law o tua 800.[[cite:g24-hp-dolwyddelan]]",
     "## Ymweld",
     "Mae gorthwr y castell, a adferwyd yn 1848–50, yn edrych i lawr y dyffryn. I fyny afon Lledr mae Pont Sarn-Ddu, pont glapr hir o wyth rhychwant, yn cario’r hen ffordd o Ffestiniog dros yr afon, a gall ei phileri fod yn ganoloesol neu’n hŷn.[[cite:g05-cadw-dolwyddelan,g24-cadw-sarnddu]]",
+    "-> story-aer-lingus-st-kevin-eryri-1952.html | Y St Kevin, a gollwyd yn Eryri yn 1952",
 ])
 
 LONG["town-penmaenmawr"] = dict(rich=True, en=[

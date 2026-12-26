@@ -110,6 +110,8 @@ import people2zk as _ZK
 ALL = ALL + _ZK.PEOPLE  # Hywel ap Goronwy, 21 December 2026 (src/people2zk.py)
 import people2zl as _ZL
 ALL = ALL + _ZL.PEOPLE  # Dafydd ab Owain Gwynedd, Owain Brogyntyn, Gruffudd ap Madog, Einion ap Gwalchmai, 23 December 2026 (src/people2zl.py)
+import people2zm as _ZM
+ALL = ALL + _ZM.PEOPLE  # Elidir Sais, Llygad Gŵr, Bleddyn Fardd, Anian bishop of Bangor, 25 December 2026 (src/people2zm.py)
 import people2am1a as _AM1A
 ALL = ALL + _AM1A.PEOPLE  # Amlawdd Wledig and Gwrfoddw Hen, 22 December 2026 (src/people2am1a.py)
 import people2am1b as _AM1B
@@ -147,7 +149,7 @@ import people2sp_liza_burgess as _SP_LIZA_BURGESS
 ALL = ALL + _SP_LIZA_BURGESS.PEOPLE  # sport pages night 1, 15 December 2026 (src/people2sp_liza_burgess.py)
 import people2sp_billy_boston as _SP_BILLY_BOSTON
 ALL = ALL + _SP_BILLY_BOSTON.PEOPLE  # sport pages night 1, 15 December 2026 (src/people2sp_billy_boston.py)
-for _sp in ("ryan_giggs", "sophie_ingle", "maurice_turnbull", "percy_jones", "steve_jones_runner", "arthur_linton", "mervyn_davies", "jonathan_davies", "gareth_thomas_rugby", "ieuan_evans", "neil_jenkins", "arthur_gould", "leigh_halfpenny", "phil_woosnam", "jim_sullivan", "scott_gibbs", "george_north", "jasmine_joyce"):  # sport pages nights 2-4, 17, 19 and 22 December 2026
+for _sp in ("ryan_giggs", "sophie_ingle", "maurice_turnbull", "percy_jones", "steve_jones_runner", "arthur_linton", "mervyn_davies", "jonathan_davies", "gareth_thomas_rugby", "ieuan_evans", "neil_jenkins", "arthur_gould", "leigh_halfpenny", "phil_woosnam", "jim_sullivan", "scott_gibbs", "george_north", "jasmine_joyce", "carwyn_james", "bleddyn_williams"):  # sport pages nights 2-4, 17, 19 and 22 December 2026
     ALL = ALL + __import__("people2sp_" + _sp).PEOPLE
 
 # tuples in the site's people format: (slug, era, dates, nameEn, nameCy, epithetEn, epithetCy, bioEn, bioCy, wikipediaTitle)

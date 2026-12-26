@@ -86,7 +86,7 @@ EXTRA = {
  "holy-capel-celyn-memorial": ("holy", "Capel Celyn memorial chapel", "Capel coffa Capel Celyn", "place-celyn.html"),
  "holy-llanbadarn": ("holy", "Llanbadarn Fawr church", "Eglwys Llanbadarn Fawr", None),
  "anci-maen-ceti": ("ancient", "Maen Ceti, Arthur’s Stone", "Maen Ceti, Carreg Arthur", "person-arthur.html"),
- "anci-tinkinswood": ("ancient", "Tinkinswood burial chamber", "Siambr gladdu Llwyneliddon", None),
+ "anci-tinkinswood": ("ancient", "Tinkinswood burial chamber", "Siambr gladdu Tinkinswood", None),
  "anci-barclodiad": ("ancient", "Barclodiad y Gawres", "Barclodiad y Gawres", None),
  "anci-carreg-samson": ("ancient", "Carreg Samson", "Carreg Samson", None),
  "anci-din-lligwy": ("ancient", "Din Lligwy", "Din Lligwy", None),

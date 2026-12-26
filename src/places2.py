@@ -253,6 +253,12 @@ MORE_PLACES = [
  _p("llanllugan-llanllyr", "Llanllugan and Llanllyr Nunneries", "Lleiandai Llanllugan a Llanllŷr", "medieval", 52.6113, -3.4318, "1190", "cross", "",
     "The two Cistercian nunneries of medieval Wales: Llanllugan in Cydewain, founded by Maredudd ap Rhobert, and Llanllyr by the Aeron, founded by the Lord Rhys.",
     "Dau leiandy Sistersaidd Cymru’r Oesoedd Canol: Llanllugan yng Nghedewain, a sefydlwyd gan Faredudd ap Rhobert, a Llanllŷr ar lan Aeron, a sefydlwyd gan yr Arglwydd Rhys."),
+ _p("beddgelert-priory", "Beddgelert Priory", "Priordy Beddgelert", "medieval", 53.0111, -4.1026, "1230", "cross", "",
+    "One of the oldest religious houses of Wales, in the heart of Eryri: an early Welsh community that became the Augustinian priory of the Valley of St Mary of Snowdon under Llywelyn the Great; its church still stands in Beddgelert.",
+    "Un o dai crefydd hynaf Cymru, yng nghanol Eryri: cymuned Gymreig gynnar a ddaeth yn briordy Awstinaidd Dyffryn y Santes Fair yn Eryri dan Lywelyn Fawr; mae ei heglwys yn sefyll ym Meddgelert o hyd."),
+ _p("ynys-seiriol", "Ynys Seiriol (Puffin Island)", "Ynys Seiriol", "medieval", 53.3197, -4.0275, "6th century", "cross", "",
+    "The island of Saint Seiriol off Penmon, Anglesey, with the ruined twelfth-century tower of his church, where tradition places the grave of Maelgwn Gwynedd.",
+    "Ynys Seiriol Sant ger Penmon, Ynys Môn, gydag adfail tŵr ei eglwys o’r ddeuddegfed ganrif, lle mae traddodiad yn gosod bedd Maelgwn Gwynedd."),
  _p("swansea-rc-cathedral", "St Joseph’s Cathedral, Swansea", "Eglwys Gadeiriol Sant Joseff, Abertawe", "industrial", 51.6326, -3.9438, "1888", "cross", "",
     "The Catholic cathedral on Greenhill in Swansea, built by the Benedictines to designs of Pugin and Pugin in 1886–88, now co-cathedral of the Archdiocese of Cardiff-Menevia.",
     "Yr eglwys gadeiriol Gatholig ar Greenhill yn Abertawe, a godwyd gan y Benedictiaid ar gynlluniau Pugin a Pugin yn 1886–88, yn awr yn gyd-eglwys gadeiriol Archesgobaeth Caerdydd-Mynyw."),
@@ -437,7 +443,13 @@ MORE_PLACES = [
     "Tŷ Palladaidd teulu Powell ger Aberystwyth, a godwyd yn 1739–57 ar safle Neuadd Lawdden ac a ehangwyd yn y 1840au gan Coultart a Haycock, â’i risiau o tua 1750 a’i ystafell gerdd Rococo euraid: Gradd I, prif dŷ Sioraidd y rhanbarth sydd wedi goroesi, a chartref Cwpan Nanteos am gyhyd."),
  _p("aberglasney", "Aberglasney", "Aberglasne", "revival", 51.880, -4.062, "c. 1600", "crown", "",
     "A house and garden beside Llangathen in the Tywi valley, under Grongar Hill: Bishop Rudd’s house of about 1600 with its arcaded cloister court, the Queen Anne mansion of the Dyers, the family of the poet John Dyer, and the Philippses’ loggia and yews, brought back from ruin by the Aberglasney Restoration Trust.",
-    "Tŷ a gardd ger Llangathen yn nyffryn Tywi, dan Fryn Grongar: tŷ’r Esgob Rudd o tua 1600 â’i gwrt clwysog arcêd, plasty’r Dyeriaid, teulu’r bardd John Dyer, yn null y Frenhines Anne, a logia a choed yw teulu Philipps, a achubwyd o’u hadfeilion gan Ymddiriedolaeth Adfer Aberglasne.")
+    "Tŷ a gardd ger Llangathen yn nyffryn Tywi, dan Fryn Grongar: tŷ’r Esgob Rudd o tua 1600 â’i gwrt clwysog arcêd, plasty’r Dyeriaid, teulu’r bardd John Dyer, yn null y Frenhines Anne, a logia a choed yw teulu Philipps, a achubwyd o’u hadfeilion gan Ymddiriedolaeth Adfer Aberglasne."),
+ _p("gregynog", "Gregynog Hall", "Neuadd Gregynog", "revival", 52.567, -3.352, "c. 1840", "crown", "",
+    "The black-and-white house in the parkland of Tregynon near Newtown, seat of the Blayneys and Hanbury-Tracys, rebuilt from about 1840 in brick clad in concrete painted to look timber-framed, with its carved Blayney Room of 1636: from 1920 the home of Gwendoline and Margaret Davies, with their Music Room and the Gregynog Press.",
+    "Y plasty du a gwyn ym mharcdir Tregynon ger y Drenewydd, cartref teulu Blayney a theulu Hanbury-Tracy, a ailgodwyd o tua 1840 mewn brics wedi’u gorchuddio â choncrit wedi’i baentio i edrych fel ffrâm bren, ag Ystafell Blayney gerfiedig o 1636: o 1920 cartref Gwendoline a Margaret Davies, â’u Hystafell Gerdd a Gwasg Gregynog."),
+ _p("plas-yn-rhiw", "Plas yn Rhiw", "Plas yn Rhiw", "revival", 52.823, -4.619, "1634", "crown", "",
+    "A small stone manor house on the hillside of Llŷn above Porth Neigwl, built for John Lewis, whose family claimed descent from Merfyn Frych, carved with the date 1634 and given its Regency front and veranda in 1820: rescued from emptiness by the three Keating sisters in 1939 and given by them to the National Trust in 1946 and 1952.",
+    "Maenordy carreg bach ar lethr Llŷn uwchben Porth Neigwl, a godwyd i John Lewis, a’i deulu’n hawlio disgyn o Ferfyn Frych, â’r dyddiad 1634 wedi’i gerfio arno, a gafodd ei ffrynt a’i feranda Rhaglywiaeth yn 1820: achubwyd ef rhag gwacter gan y tair chwaer Keating yn 1939 a’i roi ganddynt i’r Ymddiriedolaeth Genedlaethol yn 1946 a 1952.")
 ]
 
 # Group B castles (Ifan, 23 November 2026): each src/place_long_castle_bNN.py may carry its new places as
