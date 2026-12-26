@@ -65,6 +65,7 @@ LONG["town-swansea"] = dict(rich=True, en=[
     "-> story-grindell-matthews-tor-clawdd.html | Grindell Matthews, the death ray man of Tor Clawdd",
     "-> story-gary-jones-stargate-actor.html | Gary Jones, the man who opened the Stargate",
     "-> story-john-sparkes-comedian.html | John Sparkes, from Siadwel to Peppa Pig",
+    "-> story-terry-williams-drummer.html | Terry Williams, the drummer behind Money for Nothing",
 ], cy=[
     "Abertawe, aber afon Tawe, yw ail ddinas fwyaf Cymru. Yn yr 1800au hi oedd prif ganolfan toddi copr y byd, a ganed Dylan Thomas yma yn 1914.[[cite:g08-bbc-swcity,swansea-copper,pm-dyth-dwb]]",
     "|| Seren Gomer | 1814, y wythnosolyn Cymraeg cyntaf[[cite:k8-seren-nlw]]",
@@ -85,6 +86,7 @@ LONG["town-swansea"] = dict(rich=True, en=[
     "-> story-grindell-matthews-tor-clawdd.html | Grindell Matthews, dyn y pelydr marwol yn Nhor Clawdd",
     "-> story-gary-jones-stargate-actor.html | Gary Jones, y dyn a agorai’r Stargate",
     "-> story-john-sparkes-comedian.html | John Sparkes, o Siadwel i Peppa Pig",
+    "-> story-terry-williams-drummer.html | Terry Williams, y drymiwr a agorodd Money for Nothing",
 ])
 
 LONG["town-mumbles"] = dict(rich=True, en=[
@@ -1093,6 +1095,7 @@ LONG["town-cardiff"] = dict(rich=True, en=[
     "Ivor Novello was born on Cowbridge Road in 1893, and Betty Campbell of Butetown became the first black head teacher in Wales.[[cite:pm-inov-dwb,pm-bcam-dwb]]",
     "-> story-george-auger-cardiff-giant.html | George Auger, the Cardiff Giant",
     "-> story-eleanor-vachell-botanist.html | Eleanor Vachell, the Cardiff botanist",
+    "-> story-cardiff-last-trolleybus-1970.html | Cardiff’s last trolleybus, 1970",
 ], cy=[
     "Tyfodd Caerdydd, y gaer ar y Taf, o gaer Rufeinig a chastell Normanaidd yn un o borthladdoedd prysuraf y byd, ac ers 1955 hi yw prifddinas Cymru. Yma mae’r Senedd, yr Amgueddfa Genedlaethol a’r stadiwm cenedlaethol.[[cite:g08-coflein-cdfroman,g08-coflein-cdfcastle,g08-bbc-qadock,g08-hansard-capital,g08-senedd-siambr,g08-museum-1922,g08-bbc-stadiumpitch]]",
     "|| Dinas | 1905[[cite:g08-visitcardiff]]",
@@ -1116,6 +1119,7 @@ LONG["town-cardiff"] = dict(rich=True, en=[
     "Ganed Ivor Novello ar Heol y Bont-faen yn 1893, a daeth Betty Campbell o Butetown yn brifathrawes ddu gyntaf Cymru.[[cite:pm-inov-dwb,pm-bcam-dwb]]",
     "-> story-george-auger-cardiff-giant.html | George Auger, Cawr Caerdydd",
     "-> story-eleanor-vachell-botanist.html | Eleanor Vachell, y botanegydd o Gaerdydd",
+    "-> story-cardiff-last-trolleybus-1970.html | Bws troli olaf Caerdydd, 1970",
 ])
 
 LONG["town-llandaff"] = dict(rich=True, en=[
@@ -1271,6 +1275,7 @@ LONG["town-pontypridd"] = dict(rich=True, en=[
     "Sir Geraint Evans was born in Cilfynydd in 1922, the son of a miner, and worked in a clothes shop in Pontypridd before he became one of the great opera singers of the world, famous above all for his Falstaff.[[cite:pm-gev-dwb]] Elaine Morgan was born in Hopkinstown in 1920, the daughter of a colliery pumpsman, and was the first girl from her school to go to Oxford; she became the leading Welsh screenwriter of her generation.[[cite:pm-emor-dwb]] Caradog, Griffith Rhys Jones, who led the great choir of south Wales to victory at the Crystal Palace in 1872, spent his last years in Pontypridd and died there in 1897.[[cite:pi-carad-dwb]]",
     "## The town today",
     "The pits have gone, the hillsides are green again, and the people of the valleys now travel further for their work. Pontypridd is still the market town of the old mining villages around it, a busy place of shops and markets.[[cite:t10t3-ponty-museum]] Walk over William Edwards’s bridge, past the town museum at its foot, and on to Ynysangharad Park and the memorial to Evan and James James, and you walk through the story of a small town that gave Wales its song.",
+    "-> story-cardiff-last-trolleybus-1970.html | Cardiff’s last trolleybus, 1970",
 ], cy=[
     "Mae Pontypridd yn enwog am y bont a gododd William Edwards ym Mhont-y-tŷ-pridd, ac yma yn 1856 yr ysgrifennodd Evan James a’i fab James James Hen Wlad Fy Nhadau, anthem genedlaethol Cymru.[[cite:pv-wedwards-dwb,pi-ejames-dwb,g08-bbc-anthem]]",
     "|| Yr Hen Bont | cytundeb 1746, gorffen 1756[[cite:pv-wedwards-dwb,g61-cadw-pontypridd]]",
@@ -1313,6 +1318,7 @@ LONG["town-pontypridd"] = dict(rich=True, en=[
     "Ganed Syr Geraint Evans yng Nghilfynydd yn 1922, yn fab i löwr, a gweithiodd mewn siop ddillad ym Mhontypridd cyn dod yn un o gantorion opera mawr y byd, yn enwog yn anad dim am ei Falstaff.[[cite:pm-gev-dwb]] Ganed Elaine Morgan yn Hopkinstown yn 1920, yn ferch i bwmpiwr glofa, a hi oedd y ferch gyntaf o’i hysgol i fynd i Rydychen; daeth yn brif sgriptwraig Gymreig ei chenhedlaeth.[[cite:pm-emor-dwb]] Treuliodd Caradog, Griffith Rhys Jones, a arweiniodd gôr mawr y de i fuddugoliaeth yn y Palas Grisial yn 1872, ei flynyddoedd olaf ym Mhontypridd a bu farw yno yn 1897.[[cite:pi-carad-dwb]]",
     "## Y dref heddiw",
     "Mae’r pyllau wedi mynd, mae’r llethrau’n wyrdd eto, ac mae pobl y cymoedd bellach yn teithio ymhellach i’w gwaith. Pontypridd yw tref farchnad yr hen bentrefi glofaol o’i chwmpas o hyd, lle prysur o siopau a marchnadoedd.[[cite:t10t3-ponty-museum]] Cerddwch dros bont William Edwards, heibio i amgueddfa’r dref wrth ei throed, ac ymlaen i Barc Ynysangharad a’r gofeb i Evan a James James, ac fe gerddwch drwy hanes tref fechan a roddodd ei chân i Gymru.",
+    "-> story-cardiff-last-trolleybus-1970.html | Bws troli olaf Caerdydd, 1970",
 ])
 
 LONG["town-aberdare"] = dict(rich=True, en=[
@@ -1365,6 +1371,7 @@ LONG["town-aberdare"] = dict(rich=True, en=[
     "The valley has given Wales many more. David Alfred Thomas, the coal owner and Liberal who became Lord Rhondda, was of Ysgubor-wen near Aberdare, and his daughter Margaret, Lady Rhondda, fought for votes for women, ran the Newport branch of the suffragettes for five years and went to Usk gaol for the cause in 1913.[[cite:pm-lrh-dwb]] The golfer Dai Rees, who grew up in Aberdare where his father was the club professional, led Britain to victory in the Ryder Cup of 1957 and was named BBC Sports Personality of the Year.[[cite:g55-wo-drees]] The actor Ioan Gruffudd was born at Llwydcoed in 1973 and went to Ysgol Gynradd Gymraeg Aberdâr,[[cite:p3d-herald-igru]] and Kelly Jones and Stuart Cable of the Stereophonics grew up in the same street in Cwmaman.[[cite:g67-bbc-stereo-cable]]",
     "From the poets of Duffryn to the Côr Mawr at the Crystal Palace, from the red flag at Hirwaun to the first National Eisteddfod and Tarian y Gweithiwr, Aberdare has always sung, argued and written in Welsh. It was built by iron and coal, but it was made by its people: the ironworkers and colliers, the preachers and printers, the singers and the teachers. Their voices still carry down the valley of the Cynon.",
     "-> story-nick-evans-painter.html | Nick Evans, the engine driver who painted the pit",
+    "-> story-cardiff-last-trolleybus-1970.html | Cardiff’s last trolleybus, 1970",
 ], cy=[
     "Tyfodd Aberdâr, lle mae’r Dâr yn cwrdd â’r Cynon, ar haearn a glo yn dref o gorau, capeli a phapurau newydd Cymraeg. Cyfarfu’r Eisteddfod Genedlaethol gyntaf yn y gyfres fodern yma yn 1861.[[cite:g08-cvhs-chron,in-1819-museum]]",
     "|| Enw wedi’i gofnodi | Aberdar 1203, Aberdaar 1349, Aberdayer 1536–39, Aberdare 1578[[cite:pn-morgan-aberdar]]",
@@ -1415,6 +1422,7 @@ LONG["town-aberdare"] = dict(rich=True, en=[
     "Mae’r cwm wedi rhoi llawer mwy i Gymru. Roedd David Alfred Thomas, y perchennog glo a’r Rhyddfrydwr a ddaeth yn Arglwydd Rhondda, o Ysgubor-wen ger Aberdâr, a brwydrodd ei ferch Margaret, Arglwyddes Rhondda, dros y bleidlais i fenywod, gan redeg cangen Casnewydd o’r swffragetiaid am bum mlynedd a mynd i garchar Brynbuga dros yr achos yn 1913.[[cite:pm-lrh-dwb]] Arweiniodd y golffiwr Dai Rees, a fagwyd yn Aberdâr lle roedd ei dad yn broffesiynol y clwb, Brydain i fuddugoliaeth yng Nghwpan Ryder 1957 a chafodd ei enwi’n Bersonoliaeth Chwaraeon y Flwyddyn y BBC.[[cite:g55-wo-drees]] Ganed yr actor Ioan Gruffudd yn Llwydcoed yn 1973 ac aeth i Ysgol Gynradd Gymraeg Aberdâr,[[cite:p3d-herald-igru]] a magwyd Kelly Jones a Stuart Cable o’r Stereophonics yn yr un stryd yng Nghwmaman.[[cite:g67-bbc-stereo-cable]]",
     "O feirdd y Dyffryn i’r Côr Mawr yn y Palas Grisial, o’r faner goch yn Hirwaun i’r Eisteddfod Genedlaethol gyntaf a Tharian y Gweithiwr, mae Aberdâr erioed wedi canu, dadlau ac ysgrifennu yn Gymraeg. Fe’i codwyd gan haearn a glo, ond ei phobl a’i gwnaeth: y gweithwyr haearn a’r glowyr, y pregethwyr a’r argraffwyr, y cantorion a’r athrawon. Mae eu lleisiau’n dal i gario i lawr Cwm Cynon.",
     "-> story-nick-evans-painter.html | Nick Evans, y gyrrwr trên a beintiodd y pwll glo",
+    "-> story-cardiff-last-trolleybus-1970.html | Bws troli olaf Caerdydd, 1970",
 ])
 
 LONG["town-tonypandy"] = dict(rich=True, en=[
@@ -1458,6 +1466,7 @@ LONG["town-treorchy"] = dict(rich=True, en=[
     "The National Eisteddfod came to Treorchy in 1928, and there Caradog Prichard won the Crown for the second year running, on his way to being the only poet ever crowned three years in a row. In 1957, at the Miners’ Eisteddfod in Porthcawl, the Treorchy Male Voice Choir answered Paul Robeson, who sang to Wales down the transatlantic telephone, with Y Delyn Aur.[[cite:pm-cprc-dwb,g08-swan-robeson]]",
     "## A son of the town",
     "Donald Davies, a pioneer of digital computing and of the packet switching that carries data across networks, was born in Treorchy on 7 June 1924.[[cite:pm-ddav-dwb]]",
+    "-> story-leslie-dilley-star-wars-oscars.html | Leslie Dilley, from the Rhondda to Star Wars",
 ], cy=[
     "Tref y gân yw Treorci, yn y Rhondda Fawr uchaf. Canodd ei chôr meibion i’r Frenhines Victoria yng Nghastell Windsor, ac yn 2020 enwyd ei stryd brysur yn stryd fawr orau’r Deyrnas Unedig.[[cite:g08-bbc-treorchychoir,g08-guardian-treorchy]]",
     "|| Sefydlu’r côr meibion | 1883[[cite:g08-bbc-treorchychoir]]",
@@ -1471,6 +1480,7 @@ LONG["town-treorchy"] = dict(rich=True, en=[
     "Daeth yr Eisteddfod Genedlaethol i Dreorci yn 1928, ac yno enillodd Caradog Prichard y Goron am yr ail flwyddyn yn olynol, ar ei ffordd i fod yr unig fardd erioed a goronwyd dair blynedd yn olynol. Yn 1957, yn Eisteddfod y Glowyr ym Mhorthcawl, atebodd Côr Meibion Treorci Paul Robeson, a ganai i Gymru dros y ffôn ar draws yr Iwerydd, gyda Y Delyn Aur.[[cite:pm-cprc-dwb,g08-swan-robeson]]",
     "## Un o feibion y dref",
     "Ganed Donald Davies, un o arloeswyr cyfrifiadura digidol a’r packet switching sy’n cario data ar draws rhwydweithiau, yn Nhreorci ar 7 Mehefin 1924.[[cite:pm-ddav-dwb]]",
+    "-> story-leslie-dilley-star-wars-oscars.html | Leslie Dilley, o’r Rhondda i Star Wars",
 ])
 
 LONG["town-llantrisant"] = dict(rich=True, en=[
@@ -1706,6 +1716,7 @@ LONG["town-abercynon"] = dict(rich=True, en=[
     "The Taff Vale Railway, with Brunel as its chief engineer, opened between Cardiff and Merthyr in 1841, the first major locomotive railway in Wales. The Dowlais Iron Company opened Abercynon Colliery in 1889 to serve its steelworks at Cardiff.[[cite:g09-coflein-tvr,g09-bbc-abercynon-colliery]]",
     "## The shrine",
     "In 1925 miners who had no work built the shrine and grotto on the bank of the Taff. The writer George Ewart Evans, who recorded the old ways of country life, was born in Abercynon in 1909, and his ashes were scattered on the hills above it.[[cite:g09-bbc-shrine,g09-dwb-gee]]",
+    "-> story-barry-flanagan-hare-sculptor.html | The Leaping Hare, and the sculptor who read it",
 ], cy=[
     "Abercynon, lle mae’r Cynon yn cwrdd â’r Taf, oedd pen y daith i’r siwrnai reilffordd ager gyntaf yn y byd. Ar 21 Chwefror 1804 tynnodd injan Richard Trevithick ddeg tunnell o haearn a saith deg o ddynion yma o Benydarren ym Merthyr.[[cite:g09-mw-trevithick,graces-penydarren]]",
     "|| Taith Trevithick | 21 Chwefror 1804[[cite:g09-mw-trevithick]]",
@@ -1719,6 +1730,7 @@ LONG["town-abercynon"] = dict(rich=True, en=[
     "Agorodd Rheilffordd Dyffryn Taf, gyda Brunel yn brif beiriannydd, rhwng Caerdydd a Merthyr yn 1841, y rheilffordd locomotif fawr gyntaf yng Nghymru. Agorodd Cwmni Haearn Dowlais Lofa Abercynon yn 1889 i wasanaethu ei waith dur yng Nghaerdydd.[[cite:g09-coflein-tvr,g09-bbc-abercynon-colliery]]",
     "## Y gysegrfa",
     "Yn 1925 cododd glowyr di-waith y gysegrfa a’r groto ar lan y Taf. Ganed y llenor George Ewart Evans, a gofnododd hen ffyrdd bywyd cefn gwlad, yn Abercynon yn 1909, a gwasgarwyd ei lwch ar y bryniau uwch ei ben.[[cite:g09-bbc-shrine,g09-dwb-gee]]",
+    "-> story-barry-flanagan-hare-sculptor.html | The Leaping Hare, a’r cerflunydd a’i darllenodd",
 ])
 
 LONG["town-treherbert"] = dict(rich=True, en=[
@@ -2191,6 +2203,7 @@ LONG["town-blaenavon"] = dict(rich=True, en=[
     "Big Pit, one of the two key sites of the World Heritage Site, is now Big Pit National Coal Museum, cared for by Amgueddfa Cymru, and among its treasures are Albert Medals won by the Tynewydd rescuers of 1877.[[cite:g09-cadw-blaenavon-whs,g09-mw-tynewydd]]",
     "## Ken Jones",
     "Ken Jones began his rugby with Blaenavon, won an Olympic silver medal in the relay in 1948 and 44 caps for Wales, and was Wales’ record cap holder for nearly twenty years.[[cite:g09-bbc-kenjones]]",
+    "-> story-terry-cobner-pontypool-captain.html | Terry Cobner, captain of Pontypool",
 ], cy=[
     "Blaenafon, blaen yr afon, yw un o’r enghreifftiau gorau yn y byd o dirwedd a wnaed gan gloddio a gwneud haearn. Daeth ei gwaith haearn, ei glo a’i thref gyda’i gilydd yn Safle Treftadaeth y Byd yn 2000, yn dangos mai de Cymru oedd prif gynhyrchydd haearn a glo’r byd yn y 19g.[[cite:g09-cadw-blaenavon-whs,unesco-blaenavon]]",
     "|| Eglwys San Pedr | 1804[[cite:g09-cadw-stpeter]]",
@@ -2204,6 +2217,7 @@ LONG["town-blaenavon"] = dict(rich=True, en=[
     "Mae’r Pwll Mawr, un o ddau brif safle’r Safle Treftadaeth y Byd, bellach yn Amgueddfa Lofaol Genedlaethol y Pwll Mawr, dan ofal Amgueddfa Cymru, ac ymhlith ei thrysorau mae Medalau Albert a enillwyd gan achubwyr Tynewydd yn 1877.[[cite:g09-cadw-blaenavon-whs,g09-mw-tynewydd]]",
     "## Ken Jones",
     "Dechreuodd Ken Jones chwarae rygbi gyda Blaenafon, enillodd fedal arian Olympaidd yn y ras gyfnewid yn 1948 a 44 o gapiau dros Gymru, a bu’n dal record capiau Cymru am bron i ugain mlynedd.[[cite:g09-bbc-kenjones]]",
+    "-> story-terry-cobner-pontypool-captain.html | Terry Cobner, capten Pont-y-pŵl",
 ])
 
 LONG["town-pontypool"] = dict(rich=True, en=[
@@ -2248,6 +2262,7 @@ LONG["town-pontypool"] = dict(rich=True, en=[
     "The actor Luke Evans was born in Pontypool in 1979, and at seventeen he won a scholarship to drama school in London. His first big break on the stage was as Billy in the original West End production of Taboo, and he went on to play in Miss Saigon, Avenue Q and Rent. In 2010, his breakthrough year in film, he appeared in Robin Hood, Clash of the Titans and Tamara Drewe.[[cite:g67-bbcw-levn]]",
     "## The town today",
     "From iron and tinplate to rugby, politics and the cinema, the people of this small town on the Afon Lwyd have made their mark on Wales and on the world. Walk down Crane Street today, past the chapel where Thomas Thomas preached, through the gates of the Hanburys’ park and up to the Shell Grotto, and you walk through three hundred years of that story. The furnaces and forges are gone, but the town that made the first tinplate in Britain, that marched for the vote in 1839 and that gave Wales its most famous front row still stands proud in its valley below Mynydd Maen. Come and see it for yourself.",
+    "-> story-terry-cobner-pontypool-captain.html | Terry Cobner, captain of Pontypool",
 ], cy=[
     "Bu Pont-y-pŵl yn fro haearn ers oes y Rhufeiniaid. Cymerodd Richard Hanbury waith haearn bychan yma yn 1578, a chododd yr Hanburys ffortiwn y dref ar haearn a thunplat, gan gadw’r gwaith hyd 1860.[[cite:g09-coflein-pontypool]]",
     "|| Gwaith haearn Hanbury | 1578[[cite:g09-coflein-pontypool]]",
@@ -2290,6 +2305,7 @@ LONG["town-pontypool"] = dict(rich=True, en=[
     "Ganed yr actor Luke Evans ym Mhont-y-pŵl yn 1979, ac yn ddwy ar bymtheg oed enillodd ysgoloriaeth i ysgol ddrama yn Llundain. Daeth ei gyfle mawr cyntaf ar y llwyfan fel Billy yng nghynhyrchiad gwreiddiol y West End o Taboo, ac aeth ymlaen i chwarae yn Miss Saigon, Avenue Q a Rent. Yn 2010, blwyddyn ei lwyddiant mawr ym myd ffilm, ymddangosodd yn Robin Hood, Clash of the Titans a Tamara Drewe.[[cite:g67-bbcw-levn]]",
     "## Y dref heddiw",
     "O haearn a thunplat i rygbi, gwleidyddiaeth a’r sinema, mae pobl y dref fach hon ar yr Afon Lwyd wedi gadael eu hôl ar Gymru ac ar y byd. Cerddwch i lawr Crane Street heddiw, heibio i’r capel lle pregethai Thomas Thomas, drwy byrth parc yr Hanburys ac i fyny at y Groto Cregyn, ac rydych yn cerdded drwy dri chan mlynedd o’r hanes hwnnw. Mae’r ffwrneisi a’r gefeiliau wedi mynd, ond mae’r dref a wnaeth y tunplat cyntaf ym Mhrydain, a orymdeithiodd dros y bleidlais yn 1839 ac a roddodd i Gymru ei rheng flaen enwocaf yn dal i sefyll yn falch yn ei chwm islaw Mynydd Maen. Dewch i’w gweld drosoch eich hun.",
+    "-> story-terry-cobner-pontypool-captain.html | Terry Cobner, capten Pont-y-pŵl",
 ])
 
 
