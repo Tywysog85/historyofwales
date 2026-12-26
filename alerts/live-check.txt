@@ -1,5 +1,29 @@
-2026-12-16 04:51 GitHub live check: pages missing from historyofwales.cymru
-  missing daily picture: /en/today
-  missing daily picture: /en/today
-  missing daily picture: /cy/today
-  missing daily picture: /cy/today
+2026-12-26 16:18 GitHub live check: pages missing or broken on historyofwales.cymru (compared with main at 2bde8c5)
+missing: /cy/erthyglau/cwmorthin-pentref-coll-y-chwarel
+missing: /cy/erthyglau/dwnrhefn
+missing: /cy/erthyglau/gwaith-gwifrau-tyndyrn
+missing: /cy/erthyglau/llif-tynewydd-1877
+missing: /cy/erthyglau/sant-illtud-llanhiledd
+missing: /cy/erthyglau/tanchwa-glofa-albion-cilfynydd-1894
+missing: /cy/erthyglau/y-faenor
+missing: /cy/erthyglau/y-farteg-a-gwaith-haearn-british
+missing: /cy/lleoedd/churchyard-crosses-of-dingestow-llangovan-and-trellech
+missing: /cy/lleoedd/churchyard-crosses-of-llanvetherine-llanvapley-and-llanfoist
+missing: /cy/lleoedd/churchyard-crosses-of-llanwern-marshfield-machen-and-llantarnam
+missing: /cy/lleoedd/churchyard-crosses-of-magor-undy-portskewett-and-penterry
+missing: /cy/lleoedd/maen-madoc-and-the-early-stones-of-defynnog-and-llanfrynach
+missing: /cy/lleoedd/st-meiligs-cross-and-the-crosses-of-llowes-cwmdu-and-partrishow
+missing: /en/long-reads/albion-colliery-cilfynydd-1894
+missing: /en/long-reads/cwmorthin-lost-quarry-village
+missing: /en/long-reads/dunraven-castle-on-the-cliff
+missing: /en/long-reads/st-illtyds-llanhilleth
+missing: /en/long-reads/tintern-wireworks
+missing: /en/long-reads/tynewydd-inundation-1877
+missing: /en/long-reads/varteg-british-ironworks
+missing: /en/long-reads/vaynor-taf-fechan
+missing: /en/places/churchyard-crosses-of-dingestow-llangovan-and-trellech
+missing: /en/places/churchyard-crosses-of-llanvetherine-llanvapley-and-llanfoist
+missing: /en/places/churchyard-crosses-of-llanwern-marshfield-machen-and-llantarnam
+missing: /en/places/churchyard-crosses-of-magor-undy-portskewett-and-penterry
+missing: /en/places/maen-madoc-and-the-early-stones-of-defynnog-and-llanfrynach
+missing: /en/places/st-meiligs-cross-and-the-crosses-of-llowes-cwmdu-and-partrishow
