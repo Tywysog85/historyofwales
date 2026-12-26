@@ -1553,6 +1553,7 @@ LONG["town-pembroke-dock"] = dict(rich=True, en=[
     "In the Second World War the famous Sunderland flying boats were based here, housed in the eastern hangar of the old Royal Dockyard.[[cite:g13-bbc-starwars]] Two of the dockyard hangars are now listed buildings, and so is the old Dockyard Chapel at the end of the dockyard’s formal avenue, listed Grade II*.[[cite:g03-blb-pdock]]",
     "## The Millennium Falcon",
     "In the winter of 1979 the only full-size Millennium Falcon, for The Empire Strikes Back, was built in secret in that same eastern hangar.[[cite:g13-bbc-starwars]]",
+    "-> story-leslie-dilley-star-wars-oscars.html | Leslie Dilley, who won an Oscar for Star Wars",
 ], cy=[
     "Tyfodd Doc Penfro ger pentref pysgota Paterchurch wedi i’r Llynges Frenhinol sefydlu ei hiard longau yma yn 1814.[[cite:g03-rmg-pdock]]",
     "|| Agor yr iard longau | 1814[[cite:g03-rmg-pdock]]",
@@ -1568,6 +1569,7 @@ LONG["town-pembroke-dock"] = dict(rich=True, en=[
     "Yn yr Ail Ryfel Byd roedd awyrennau môr enwog y Sunderland wedi’u lleoli yma, yn hangar dwyreiniol yr hen Iard Longau Frenhinol.[[cite:g13-bbc-starwars]] Mae dau o hangarau’r iard bellach yn adeiladau rhestredig, ac felly hefyd hen Gapel yr Iard Longau ym mhen rhodfa ffurfiol yr iard, sydd wedi’i restru’n Radd II*.[[cite:g03-blb-pdock]]",
     "## Y Millennium Falcon",
     "Yng ngaeaf 1979 adeiladwyd yr unig Millennium Falcon maint llawn, ar gyfer The Empire Strikes Back, yn gyfrinachol yn yr un hangar dwyreiniol hwnnw.[[cite:g13-bbc-starwars]]",
+    "-> story-leslie-dilley-star-wars-oscars.html | Leslie Dilley, a enillodd Oscar am Star Wars",
 ])
 LONG["town-neyland"] = dict(rich=True, en=[
     "Neyland, once called New Milford, grew up where Brunel brought the railway to the waters of Milford Haven in 1856, and he is counted the founder of the town.[[cite:g03-neyland-history]]",
@@ -1837,6 +1839,7 @@ LONG["town-llanelli"] = dict(rich=True, en=[
     "On 31 October 1972 Llanelli beat the touring All Blacks 9–3. Ray Gravell, aged 21, played for Llanelli that day, and at his funeral at Stradey Park in 2007 the scoreboard showed that score once more, in Welsh.[[cite:g03-bbc-gravell,g03-bbc-gravell-funeral]]",
     "## Sosban Fach",
     "Sosban Fach is the anthem of Stradey Park, where rugby was played for 129 years. At the last game, on 24 October 2008, the Scarlets beat Bristol before a full house, and two choirs sang Sosban Fach and Hen Wlad fy Nhadau before the move to Parc y Scarlets.[[cite:g03-bbc-stradey-2008]]",
+    "-> story-cardiff-last-trolleybus-1970.html | Cardiff’s last trolleybus, 1970",
 ], cy=[
     "Tref arfordirol a enwyd ar ôl Sant Elli yw Llanelli, lle siaredir y Gymraeg yn eang, tref a fu’n gysylltiedig erioed â thunplat, dur a glo, a chartref y Sgarlets.[[cite:g03-dwb-elli,g03-llanellitc]]",
     "|| Plas Llanelli | 1714[[cite:g03-cadw-llanellyhouse]]",
@@ -1852,6 +1855,7 @@ LONG["town-llanelli"] = dict(rich=True, en=[
     "Ar 31 Hydref 1972 curodd Llanelli’r Crysau Duon ar daith 9–3. Chwaraeodd Ray Gravell, yn 21 oed, i Lanelli y diwrnod hwnnw, ac yn ei angladd ar Barc y Strade yn 2007 dangosodd y sgorfwrdd y sgôr honno unwaith eto, yn Gymraeg.[[cite:g03-bbc-gravell,g03-bbc-gravell-funeral]]",
     "## Sosban Fach",
     "Sosban Fach yw anthem Parc y Strade, lle chwaraewyd rygbi am 129 o flynyddoedd. Yn y gêm olaf, ar 24 Hydref 2008, curodd y Sgarlets Fryste o flaen torf lawn, a chanodd dau gôr Sosban Fach a Hen Wlad fy Nhadau cyn y symud i Barc y Scarlets.[[cite:g03-bbc-stradey-2008]]",
+    "-> story-cardiff-last-trolleybus-1970.html | Bws troli olaf Caerdydd, 1970",
 ])
 LONG["town-laugharne"] = dict(rich=True, en=[
     "Laugharne, Talacharn, on the estuary of the Taf, keeps the towers of its medieval castle, and was the last home of Dylan Thomas.[[cite:g03-cadw-laugharne-castle,g03-cadw-boathouse]]",

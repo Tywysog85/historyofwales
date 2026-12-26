@@ -177,6 +177,12 @@ def grow(short):
     LONG["dunwyd"]["figs"] = dict(LONG["dunwyd"].get("figs") or {}, **_w25f.FIGS)
     import woven_vis24b as _wv24b  # Sir Thomas Lewis: Llangorse Lake picture in the text (visited pages 24 Dec)
     LONG["thomas-lewis"]["figs"] = dict(LONG["thomas-lewis"].get("figs") or {}, **_wv24b.FIGS)
+    import woven_v27a as _wv27a  # Elfoddw, Elgar: Commons pictures in the text (night run v27)
+    for _k in ("elfoddw", "elgar"):
+        LONG[_k]["figs"] = dict(LONG[_k].get("figs") or {}, **_wv27a.FIGS)
+    import woven_v27c as _wv27c  # Elli, Ellis Wynne: Commons pictures in the text (night run v27)
+    for _k in ("elli", "ellis-wynne"):
+        LONG[_k]["figs"] = dict(LONG[_k].get("figs") or {}, **_wv27c.FIGS)
     import person_pics_sport as _pps  # pictures through the sports people's stories (Ifan, 14 Dec 2026)
     _pps.place(LONG)
     import person_pics_n01 as _pp1  # pictures in the text, night 1 (15 Dec 2026): 40 more people

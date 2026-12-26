@@ -1564,6 +1564,7 @@ LONG["town-prestatyn"] = dict(rich=True, en=[
     "In 1167 Owain Gwynedd, with Cadwaladr and the Lord Rhys, took the castle from the English and destroyed it, and all Tegeingl came under Owain’s rule.[[cite:g24-lewis-prestatyn,g04-bj-1164]]",
     "## Visiting",
     "The Chester and Holyhead railway brought a station here in 1848, and the town has a fine sandy beach. Since 1971 walkers have started or finished the Offa’s Dyke Path here.[[cite:g24-lewis-prestatyn,g11-nt-offa]]",
+    "-> story-barry-flanagan-hare-sculptor.html | Barry Flanagan, the sculptor of hares",
 ], cy=[
     "Gorwedd Prestatyn ar lan Môr Iwerddon, ym mhen gogleddol Llwybr Clawdd Offa. Bu unwaith yn arglwyddiaeth â chastell, a thaflodd Owain Gwynedd y castell hwnnw i lawr yn 1167.[[cite:g24-lewis-prestatyn,g11-nt-offa]]",
     "|| Cwmwd | Rhoddodd ei enw i gwmwd Prestatyn[[cite:g24-lewis-prestatyn]]",
@@ -1578,6 +1579,7 @@ LONG["town-prestatyn"] = dict(rich=True, en=[
     "Yn 1167 cipiodd Owain Gwynedd, gyda Chadwaladr a’r Arglwydd Rhys, y castell oddi ar y Saeson a’i ddinistrio, a daeth Tegeingl gyfan dan reolaeth Owain.[[cite:g24-lewis-prestatyn,g04-bj-1164]]",
     "## Ymweld",
     "Daeth rheilffordd Caer a Chaergybi â gorsaf yma yn 1848, ac mae gan y dref draeth tywodlyd braf. Er 1971 mae cerddwyr wedi dechrau neu orffen Llwybr Clawdd Offa yma.[[cite:g24-lewis-prestatyn,g11-nt-offa]]",
+    "-> story-barry-flanagan-hare-sculptor.html | Barry Flanagan, cerflunydd yr ysgyfarnogod",
 ])
 
 LONG["town-corwen"] = dict(rich=True, en=[
