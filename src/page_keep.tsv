@@ -1760,8 +1760,6 @@ cy/lleoedd/north-wales-baptist-college	6301	31	0	0	6	284	8	1	33	36
 cy/lleoedd/offasdyke	4129	35	0	0	7	151	17	1	23	15
 cy/lleoedd/ogham-stones-of-cilgerran-and-bridell	9983	37	0	0	7	552	11	1	85	58
 cy/lleoedd/ogmore-castle	6143	30	0	0	10	423	10	1	61	45
-cy/lleoedd/old-beaupre-castle	5217	29	0	0	9	270	10	1	50	22
-cy/lleoedd/ogmore-castle	6009	28	0	0	10	423	9	1	61	45
 cy/lleoedd/old-beaupre-castle	6567	32	0	0	9	303	12	1	59	23
 cy/lleoedd/oriel-ynys-mon	6703	34	0	0	7	440	8	1	66	46
 cy/lleoedd/orme	3584	37	0	0	7	134	27	1	17	17
@@ -3431,7 +3429,6 @@ cy/pobl/teulyddog	3113	15	2	0	1	156	14	1	25	16
 cy/pobl/tewdrig	9192	56	0	0	4	280	100	1	30	38
 cy/pobl/teyrnog	5249	29	1	0	1	160	13	1	35	10
 cy/pobl/teyrnon	4298	34	0	0	5	84	71	1	14	7
-cy/pobl/theophilus-evans	6433	41	1	0	6	210	26	1	27	25
 cy/pobl/theophilus-evans	6432	41	1	0	6	210	26	1	27	25
 cy/pobl/theophilus-jones	6121	34	4	0	3	177	20	1	39	10
 cy/pobl/thomas-bushell	3146	25	0	0	3	158	21	1	23	17
@@ -7028,7 +7025,6 @@ en/people/teulyddog	3344	15	2	0	1	156	14	1	25	16
 en/people/tewdrig	10073	56	0	0	4	280	100	1	30	38
 en/people/teyrnog	5591	29	1	0	1	160	13	1	35	10
 en/people/teyrnon	4584	34	0	0	5	84	71	1	14	7
-en/people/theophilus-evans	7092	41	1	0	6	210	26	1	27	25
 en/people/theophilus-evans	7091	41	1	0	6	210	26	1	27	25
 en/people/theophilus-jones	6954	34	4	0	3	177	20	1	39	10
 en/people/thomas-bushell	3315	25	0	0	3	158	21	1	23	17
@@ -7573,8 +7569,6 @@ en/places/north-wales-baptist-college	6665	31	0	0	6	284	8	1	33	36
 en/places/offasdyke	4300	35	0	0	7	151	17	1	23	15
 en/places/ogham-stones-of-cilgerran-and-bridell	10337	37	0	0	7	552	11	1	85	58
 en/places/ogmore-castle	6478	30	0	0	10	423	10	1	61	45
-en/places/old-beaupre-castle	5377	29	0	0	9	270	10	1	50	22
-en/places/ogmore-castle	6354	28	0	0	10	423	9	1	61	45
 en/places/old-beaupre-castle	6935	32	0	0	9	303	12	1	59	23
 en/places/oriel-ynys-mon	7109	34	0	0	7	440	8	1	66	46
 en/places/orme	3675	37	0	0	7	134	27	1	17	17
