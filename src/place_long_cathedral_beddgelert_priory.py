@@ -125,13 +125,13 @@ CITES["bdg-mw-fire"] = src(
     "year Bishop Anian of Bangor asked for alms to repair the priory, which he said had ‘accidentally’ been damaged by fire; "
     "in November 1284 the prior acknowledged receipt of £50 awarded by Edward I for damage in the war of 1282–83 (events 409, "
     "411). From about 1286 the house was called ‘the priory of the Valley St Mary of Snowdon’, as Bishop Anian called it in "
-    "April 1286, when he issued an inspeximus of the priory’s charters and granted forty days’ penance to all who had given "
+    "April 1286, when he issued an inspeximus of the priory’s charters and granted a remission of forty days’ penance to all who had given "
     "alms or helped the community (events 196, 725).",
     "Difrodwyd y priordy gan dân yn ystod ymgyrch Edward I yn 1283, a dinistriwyd ei gofnodion cynnar; y flwyddyn ganlynol "
     "gofynnodd yr Esgob Anian o Fangor am elusen i drwsio’r priordy, a ddifrodwyd gan dân ‘yn ddamweiniol’, meddai; ym mis "
     "Tachwedd 1284 cydnabu’r prior iddo dderbyn £50 a ddyfarnwyd gan Edward I am ddifrod rhyfel 1282–83 (digwyddiadau 409, "
     "411). O tua 1286 gelwid y tŷ yn ‘briordy Dyffryn y Santes Fair yn Eryri’, fel y’i galwodd yr Esgob Anian ym mis Ebrill "
-    "1286, pan gadarnhaodd siarteri’r priordy a rhoi deugain diwrnod o benyd i bawb a roddodd elusen neu a helpodd y gymuned "
+    "1286, pan gadarnhaodd siarteri’r priordy a maddau deugain diwrnod o benyd i bawb a roddodd elusen neu a helpodd y gymuned "
     "(digwyddiadau 196, 725).",
     url=_MW + "event/409")
 
@@ -395,8 +395,8 @@ LONG["beddgelert-priory"] = dict(
         "The war of 1282–83 reached Eryri itself, and in 1283, during Edward I’s campaign, fire swept through the priory. Its "
         "charters and records were destroyed, which is why its early history is so hard to tell.[[cite:bdg-mw-fire]] Bishop "
         "Anian of Bangor said the fire had been an accident. In November 1284 the prior acknowledged £50 from the king for the "
-        "damage of the war, and in April 1286 Anian issued an inspeximus confirming the priory’s charters and granted forty "
-        "days’ penance to everyone who gave alms or other help to the canons.[[cite:bdg-mw-fire]] In his letter he called the "
+        "damage of the war, and in April 1286 Anian issued an inspeximus confirming the priory’s charters and granted a "
+        "remission of forty days’ penance to everyone who gave alms or other help to the canons.[[cite:bdg-mw-fire]] In his letter he called the "
         "house ‘the priory of the Valley of St Mary of Snowdon’, the name it bore from then on.[[cite:bdg-mw-fire]]",
         "Cadw judges that the church itself was probably unharmed, and that the rebuilding after Anian’s appeal was of the "
         "canons’ own buildings around it.[[cite:bdg-cadw-church]] Lewis, writing in 1849, put it more simply: the priory "
@@ -467,7 +467,7 @@ LONG["beddgelert-priory"] = dict(
         "-> person-gerallt-gymro.html | Gerald of Wales, who described the clerics of Eryri",
         "-> place-dinasemrys.html | Dinas Emrys, up the valley",
         "-> place-aberconwy-abbey.html | Aberconwy Abbey, Llywelyn’s Cistercian house",
-        "-> place-enlli.html | Bardsey, the one house Anian placed before it",
+        "-> place-enlli.html | Bardsey, one of the two houses Anian placed before Beddgelert",
         "-> place-penmon.html | Penmon, another clas that became a priory",
         "-> place-ynys-seiriol.html | Ynys Seiriol (Puffin Island), the twin house of Penmon",
         "-> churches.html | Cathedrals, abbeys and churches of Wales",
@@ -485,7 +485,7 @@ LONG["beddgelert-priory"] = dict(
         "|| Diddymu | Ionawr 1536, yna i Chertsey a Bisham[[cite:bdg-mw-dissol]]",
         "|| Yr eglwys heddiw | Y Santes Fair, rhestredig Gradd II*, ei gwaith canoloesol o tua 1220–30 gan mwyaf[[cite:bdg-cadw-church]]",
         "## Tŷ wrth Droed Eryri",
-        "Mae plwyf Beddgelert ymhlith y mwyaf yng Nghymru. Mesurodd Samuel Lewis ef yn 26,716 erw o borfa a defaid mynydd, yn "
+        "Mae plwyf Beddgelert ymhlith y mwyaf yng Nghymru. Mesurodd Samuel Lewis ef yn 26,716 erw o borfa a thir pori defaid ar y mynydd, yn "
         "cyrraedd copa’r Wyddfa ac yn cynnwys Moel Hebog, Mynydd Mawr a rhan o Foel Siabod.[[cite:bdg-lewis]] Saif y pentref "
         "yn ei ganol, lle mae dwy afon yn uno, ar y ffordd sy’n dod i lawr Nant Gwynant o’r bylchau uchel tua’r môr. "
         "Ysgrifennodd Lewis mai Llan-Ybor oedd hen enw’r plwyf, ac ar lan Llyn Gwynant cafodd adfeilion capel bach, Capel Nant "
@@ -523,7 +523,7 @@ LONG["beddgelert-priory"] = dict(
         "Ar ddechrau’r drydedd ganrif ar ddeg cymerodd yr hen gymuned wedd newydd. Dyddia Monastic Wales y newid i’r cyfnod cyn "
         "1240, rhwng 1210 a 1230 yn fwyaf tebyg, pan oedd y tŷ dan nawdd Llywelyn ab Iorwerth, tywysog "
         "Gwynedd.[[cite:bdg-mw-site,bdg-mw-found]] Derbyniodd y clerigwyr reol Awstin Sant a dod yn ganoniaid rheolaidd, "
-        "offeiriaid a fyw gyda’i gilydd dan reol ac a wasanaethai’r eglwysi plwyf yn eu gofal. Awgryma Monastic Wales mai "
+        "offeiriaid a oedd yn byw gyda’i gilydd dan reol ac a wasanaethai’r eglwysi plwyf yn eu gofal. Awgryma Monastic Wales mai "
         "dyfodiad y mynaich gwynion i Aberconwy, abaty Sistersaidd mawr Llywelyn, a barodd i wŷr Beddgelert dderbyn rheol eu "
         "hunain, ac i’r priordy newydd gadw holl diroedd yr hen glas.[[cite:bdg-mw-found]]",
         "Daeth yr un newid i hen eglwysi eraill Gwynedd yn y drydedd ganrif ar ddeg. Daeth Penmon ac Ynys Seiriol, Enlli a Beddgelert "
@@ -560,7 +560,7 @@ LONG["beddgelert-priory"] = dict(
         "Cyrhaeddodd rhyfel 1282–83 Eryri ei hun, ac yn 1283, yn ystod ymgyrch Edward I, ysgubodd tân drwy’r priordy. "
         "Dinistriwyd ei siarteri a’i gofnodion, a dyna pam y mae ei hanes cynnar mor anodd ei adrodd.[[cite:bdg-mw-fire]] "
         "Dywedodd yr Esgob Anian o Fangor mai damwain oedd y tân. Ym mis Tachwedd 1284 cydnabu’r prior £50 gan y brenin am "
-        "ddifrod y rhyfel, ac ym mis Ebrill 1286 cadarnhaodd Anian siarteri’r priordy a rhoi deugain diwrnod o benyd i bawb a "
+        "ddifrod y rhyfel, ac ym mis Ebrill 1286 cadarnhaodd Anian siarteri’r priordy a maddau deugain diwrnod o benyd i bawb a "
         "roddai elusen neu gymorth arall i’r canoniaid.[[cite:bdg-mw-fire]] Yn ei lythyr galwodd y tŷ yn ‘briordy Dyffryn y "
         "Santes Fair yn Eryri’, yr enw a ddygai o hynny ymlaen.[[cite:bdg-mw-fire]]",
         "Barn Cadw yw na niweidiwyd yr eglwys ei hun, mae’n debyg, ac mai adeiladau’r canoniaid o’i chwmpas a ailgodwyd wedi "
@@ -627,7 +627,7 @@ LONG["beddgelert-priory"] = dict(
         "-> person-gerallt-gymro.html | Gerallt Gymro, a ddisgrifiodd glerigwyr Eryri",
         "-> place-dinasemrys.html | Dinas Emrys, i fyny’r dyffryn",
         "-> place-aberconwy-abbey.html | Abaty Aberconwy, tŷ Sistersaidd Llywelyn",
-        "-> place-enlli.html | Enlli, yr unig dŷ a osododd Anian o’i flaen",
+        "-> place-enlli.html | Enlli, un o’r ddau dŷ a osododd Anian o flaen Beddgelert",
         "-> place-penmon.html | Penmon, clas arall a ddaeth yn briordy",
         "-> place-ynys-seiriol.html | Ynys Seiriol, tŷ gefell Penmon",
         "-> churches.html | Eglwysi cadeiriol, abatai ac eglwysi Cymru",
