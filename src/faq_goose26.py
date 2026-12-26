@@ -20,6 +20,6 @@ FAQ = {
         ("Did people in Wales eat goose at Christmas?",
          "Yes, for centuries. Turkey was a food for the rich, and it did not take the place of the goose in the Welsh countryside until the second half of the 1900s. In some parts goose was still the Christmas dinner in the 1980s.",
          "A oedd pobl Cymru’n bwyta gŵydd adeg y Nadolig?",
-         "Oeddent, am ganrifoedd. Bwyd y cyfoethog oedd y twrci, ac ni chymerodd le’r ŵydd yng nghefn gwlad Cymru tan ail hanner yr 1900au. Mewn rhai rhannau gŵydd oedd y cinio Nadolig o hyd yn y 1980au."),
+         "Oeddent, am ganrifoedd. Bwyd y cyfoethog oedd y twrci, ac ni chymerodd le’r ŵydd yng nghefn gwlad Cymru tan ail hanner y 1900au. Mewn rhai rhannau gŵydd oedd y cinio Nadolig o hyd yn y 1980au."),
     ],
 }
