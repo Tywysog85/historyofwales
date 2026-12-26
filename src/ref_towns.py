@@ -423,10 +423,10 @@ TOWNS = {
  "Torfaen": [
   T("Blaenavon", "Blaenafon", "the source of the river (Afon Lwyd)", "blaen yr afon",
     "Its ironworks and Big Pit are a World Heritage Site. Here in 1878 Gilchrist and Thomas found how to make steel from phosphoric ore.",
-    "Mae ei gwaith haearn a’r Pwll Mawr yn Safle Treftadaeth y Byd. Yma yn 1878 darganfu Gilchrist a Thomas sut i wneud dur o fwyn ffosfforig.", ["place-blaenavon.html"]),
+    "Mae ei gwaith haearn a’r Pwll Mawr yn Safle Treftadaeth y Byd. Yma yn 1878 darganfu Gilchrist a Thomas sut i wneud dur o fwyn ffosfforig.", ["place-blaenavon.html", "story-varteg-british-ironworks.html"]),
   T("Pontypool", "Pont-y-pŵl", "the bridge at the pool", "y bont wrth y pwll",
     "Pontypool became famous for japanned tinware in the 18th century and for its international rugby forwards in the 20th.",
-    "Yn enwog am ei llestri tun lacr yn y 1700au ac am ei blaenwyr rheng flaen byth ers hynny.", ["story-pontypool-folly.html"]),
+    "Yn enwog am ei llestri tun lacr yn y 1700au ac am ei blaenwyr rheng flaen byth ers hynny.", ["story-pontypool-folly.html", "story-varteg-british-ironworks.html"]),
   T("Cwmbran", "Cwmbrân", "the valley of the crow (or of the river Brân)", "cwm y frân",
     "The first new town in Wales, founded in 1949.",
     "Y dref newydd gyntaf yng Nghymru, a sefydlwyd yn 1949.", []),

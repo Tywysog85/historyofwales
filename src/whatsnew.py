@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-26", 'The Varteg and the British Ironworks', 'Y Farteg a Gwaith Haearn y British',
+     'The Varteg and the British Ironworks: the iron and coal villages on the mountain above Abersychan, from the first Varteg furnace of 1803 to the rare air furnace and engine house that still stand at the British.',
+     'Y Farteg a Gwaith Haearn y British: pentrefi haearn a glo y mynydd uwchben Abersychan, o ffwrnais gyntaf y Farteg yn 1803 hyd y ffwrnais aer brin a’r tŷ injan sy’n dal i sefyll yn y British.',
+     "story-varteg-british-ironworks.html"),
     ("2026-12-26", 'Vaynor, the Church on the Taf Fechan', 'Y Faenor, yr Eglwys ar Daf Fechan',
      "Vaynor, the church on the Taf Fechan: the ruined tower of St Gwynno's, Robert Thompson Crawshay's church of 1870 and his grave, the Pontsarn and Cefn Coed viaducts, the chapels of Cefn Coed and the Cymraeg of the parish.",
      "Y Faenor, yr eglwys ar Daf Fechan: tŵr adfeiliedig eglwys Sant Gwynno, eglwys Robert Thompson Crawshay o 1870 a'i fedd, traphontydd Pontsarn a Chefncoedycymer, capeli Cefncoedycymer a Chymraeg y plwyf.",
