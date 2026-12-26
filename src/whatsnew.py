@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-26", "The Crosses of Corwen, Derwen, Trelawnyd and the Stones of Bardsey", "Croesau Corwen, Derwen, Trelawnyd a Cherrig Enlli",
+     "More Monuments of Wales: the old cross in Corwen churchyard by the church of Mael and Sulien, the carved lantern cross of Derwen, the Blaen-y-cwm stone at Llandrillo and St Meugan's cross at Llanrhudd; the Downing stone of a good and noble woman at Whitford, the cross on the mound at Criccin and the Trelawnyd cross; and the stones of the priests Senacus and Veracius at Aberdaron, Melus the doctor at Llangian and the carved stones in the chapel on Bardsey, the island of twenty thousand saints.",
+     "Rhagor o Henebion Cymru: yr hen groes ym mynwent Corwen ger eglwys Mael a Sulien, croes lusern gerfiedig Derwen, carreg Blaen-y-cwm yn Llandrillo a chroes Sant Meugan yn Llanrhudd; carreg Downing i wraig dda a bonheddig yn Chwitffordd, y groes ar y twmpath yng Nghriccin a chroes Trelawnyd; a cherrig yr offeiriaid Senacus a Veracius yn Aberdaron, Melus y meddyg yn Llangian a’r cerrig cerfiedig yn y capel ar Enlli, ynys yr ugain mil o saint.",
+     "place-inscribed-stones-of-bardsey-llangian-and-aberdaron.html"),
     ("2026-12-26", 'Halkyn Mountain: the Miners’ Common', 'Mynydd Helygain: Comin y Mwynwyr',
      'A new long read on two thousand years of lead on Halkyn Mountain, from a Roman pig of lead and the free miners of Tegeingl to the ten-mile Milwr Tunnel, the Welsh chapels and the graziers of today.',
      'Erthygl hir newydd am ddwy fil o flynyddoedd o blwm ar Fynydd Helygain, o fochyn plwm Rhufeinig a mwynwyr rhydd Tegeingl i Dwnnel Milwr deng milltir o hyd, y capeli Cymraeg a phorwyr heddiw.',

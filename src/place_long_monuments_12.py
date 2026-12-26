@@ -212,6 +212,8 @@ LONG["monuments-of-llandrillo"] = _page([
      "-> place-maenceti.html | Maen Ceti"),
     ("-> story-great-stone-tombs-of-wales.html | The Great Stone Tombs of Wales",
      "-> story-great-stone-tombs-of-wales.html | Beddau Mawr Carreg Cymru"),
+    ("-> place-crosses-of-corwen-derwen-llandrillo-and-llanrhudd.html | The Crosses of Corwen, Derwen, Llandrillo and Llanrhudd",
+     "-> place-crosses-of-corwen-derwen-llandrillo-and-llanrhudd.html | Croesau Corwen, Derwen, Llandrillo a Llanrhudd"),
 ])
 
 

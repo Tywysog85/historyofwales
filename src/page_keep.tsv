@@ -1476,6 +1476,8 @@ cy/lleoedd/cricieth	11762	33	2	0	10	700	10	1	81	88
 cy/lleoedd/crickhowell-castle	5881	31	0	0	10	283	9	1	63	18
 cy/lleoedd/cromlechs-coity-tythegston-creigiau	8927	34	0	0	6	456	10	1	66	50
 cy/lleoedd/crosses-and-holy-well-of-cwm-gwaun	10246	33	0	0	10	527	11	1	44	80
+cy/lleoedd/crosses-and-stones-of-whitford-rhuddlan-and-trelawnyd	7470	29	0	0	10	280	12	1	40	30
+cy/lleoedd/crosses-of-corwen-derwen-llandrillo-and-llanrhudd	11481	31	0	0	10	514	12	1	56	72
 cy/lleoedd/crosses-of-eglwyswrw-and-nevern	8605	33	0	0	10	464	10	1	47	66
 cy/lleoedd/crug-eryr-castle	4136	21	0	0	10	247	10	1	38	26
 cy/lleoedd/crug-hywel	5057	33	0	0	7	234	9	1	39	22
@@ -1591,6 +1593,7 @@ cy/lleoedd/holt-castle	7763	31	0	0	10	408	9	1	57	46
 cy/lleoedd/hwylfar-ceirw-and-the-great-orme	6854	30	0	0	7	371	11	1	54	43
 cy/lleoedd/hyddgen-stone-row-and-the-standing-stones-of-arwystli	8564	29	0	0	7	401	12	1	34	57
 cy/lleoedd/inscribed-stones-and-crosses-of-merthyr-mawr	8706	30	0	0	7	412	10	1	42	59
+cy/lleoedd/inscribed-stones-of-bardsey-llangian-and-aberdaron	9631	30	0	0	7	414	12	1	53	46
 cy/lleoedd/inscribed-stones-of-cenarth-llanfihangel-ar-arth-and-llanpumsaint	9281	32	0	0	7	411	11	1	55	46
 cy/lleoedd/inscribed-stones-of-gwytherin-and-llangernyw	10034	32	0	0	7	368	11	1	50	41
 cy/lleoedd/inscribed-stones-of-llanwnnws-llanllyr-and-llanilar	8907	34	3	0	7	448	10	1	52	58
@@ -2483,11 +2486,13 @@ cy/oesoedd/britons	7212	66	0	0	7	19	167	1	1	3
 cy/oesoedd/glyndwr	16919	104	0	0	9	565	113	1	46	79
 cy/oesoedd/industrial	14893	220	0	0	6	132	260	1	13	17
 cy/oesoedd/kings	5512	85	0	0	7	0	108	1	0	0
+cy/oesoedd/medieval	10080	115	0	0	10	9	288	1	1	1
+cy/oesoedd/modern	14191	251	0	0	7	9	285	1	1	1
 cy/oesoedd/medieval	10039	115	0	0	10	9	286	1	1	1
 cy/oesoedd/modern	14311	253	0	0	7	9	287	1	1	1
 cy/oesoedd/revival	7450	118	0	0	4	0	133	1	0	0
 cy/oesoedd/roman	13914	80	1	0	5	459	75	1	54	53
-cy/oesoedd/saints	27224	392	0	0	7	0	419	1	0	0
+cy/oesoedd/saints	27245	392	0	0	7	0	420	1	0	0
 cy/oesoedd/today	7513	129	0	0	5	28	120	1	3	3
 cy/oesoedd/tudor	6811	113	0	0	4	9	118	1	1	1
 cy/pobl/a-g-edwards	7208	23	0	0	3	336	16	1	62	26
@@ -3990,7 +3995,7 @@ cy/trefi/aberaeron	4752	26	0	0	4	250	11	1	49	19
 cy/trefi/abercarn	4058	33	0	0	4	141	18	1	28	11
 cy/trefi/abercynon	5193	26	0	0	4	243	16	1	45	19
 cy/trefi/aberdare	7902	42	0	0	4	391	17	1	44	46
-cy/trefi/aberdaron	8886	30	0	0	4	444	15	1	52	53
+cy/trefi/aberdaron	8933	30	0	0	4	444	16	1	52	53
 cy/trefi/aberdulais	6034	26	0	0	4	345	17	1	48	38
 cy/trefi/aberdyfi	6642	30	0	0	4	343	18	1	42	41
 cy/trefi/aberfan	6382	30	0	0	4	353	18	1	52	36
@@ -4268,11 +4273,13 @@ en/ages/britons	7681	66	0	0	7	19	167	1	1	3
 en/ages/glyndwr	18174	104	0	0	9	574	113	1	47	80
 en/ages/industrial	15125	220	0	0	6	132	260	1	13	17
 en/ages/kings	5791	85	0	0	7	0	108	1	0	0
+en/ages/medieval	10577	115	0	0	10	9	288	1	1	1
+en/ages/modern	14130	251	0	0	7	9	285	1	1	1
 en/ages/medieval	10532	115	0	0	10	9	286	1	1	1
 en/ages/modern	14241	253	0	0	7	9	287	1	1	1
 en/ages/revival	7691	118	0	0	4	9	133	1	1	1
 en/ages/roman	14461	80	1	0	5	459	75	1	54	53
-en/ages/saints	29429	392	0	0	7	0	419	1	0	0
+en/ages/saints	29453	392	0	0	7	0	420	1	0	0
 en/ages/today	7265	129	0	0	5	28	120	1	3	3
 en/ages/tudor	6963	113	0	0	4	9	118	1	1	1
 en/battles/aber-tywi	4907	22	1	0	3	163	8	1	22	18
@@ -7233,6 +7240,8 @@ en/places/cricieth	12346	33	2	0	10	700	10	1	81	88
 en/places/crickhowell-castle	6168	31	0	0	10	283	9	1	63	18
 en/places/cromlechs-coity-tythegston-creigiau	8880	34	0	0	6	456	10	1	66	50
 en/places/crosses-and-holy-well-of-cwm-gwaun	10361	33	0	0	10	527	11	1	44	80
+en/places/crosses-and-stones-of-whitford-rhuddlan-and-trelawnyd	7969	29	0	0	10	280	12	1	40	30
+en/places/crosses-of-corwen-derwen-llandrillo-and-llanrhudd	12135	31	0	0	10	514	12	1	56	72
 en/places/crosses-of-eglwyswrw-and-nevern	8490	33	0	0	10	464	10	1	47	66
 en/places/crug-eryr-castle	4352	21	0	0	10	247	10	1	38	26
 en/places/crug-hywel	5238	33	0	0	7	234	9	1	39	22
@@ -7348,6 +7357,7 @@ en/places/holt-castle	8053	31	0	0	10	408	9	1	57	46
 en/places/hwylfar-ceirw-and-the-great-orme	7021	30	0	0	7	371	11	1	54	43
 en/places/hyddgen-stone-row-and-the-standing-stones-of-arwystli	9032	29	0	0	7	401	12	1	34	57
 en/places/inscribed-stones-and-crosses-of-merthyr-mawr	8953	30	0	0	7	412	10	1	42	59
+en/places/inscribed-stones-of-bardsey-llangian-and-aberdaron	9951	30	0	0	7	414	12	1	53	46
 en/places/inscribed-stones-of-cenarth-llanfihangel-ar-arth-and-llanpumsaint	9730	32	0	0	7	411	11	1	55	46
 en/places/inscribed-stones-of-gwytherin-and-llangernyw	10635	32	0	0	7	368	11	1	50	41
 en/places/inscribed-stones-of-llanwnnws-llanllyr-and-llanilar	9344	34	3	0	7	448	10	1	52	58
@@ -8222,7 +8232,7 @@ en/towns/aberaeron	5273	26	0	0	4	250	11	1	49	19
 en/towns/abercarn	4264	33	0	0	4	141	18	1	28	11
 en/towns/abercynon	5464	26	0	0	4	243	16	1	45	19
 en/towns/aberdare	8246	42	0	0	4	391	17	1	44	46
-en/towns/aberdaron	9437	30	0	0	4	444	15	1	52	53
+en/towns/aberdaron	9475	30	0	0	4	444	16	1	52	53
 en/towns/aberdulais	6285	26	0	0	4	345	17	1	48	38
 en/towns/aberdyfi	7231	30	0	0	4	343	18	1	42	41
 en/towns/aberfan	6875	30	0	0	4	353	18	1	52	36

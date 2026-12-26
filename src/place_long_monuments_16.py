@@ -308,6 +308,8 @@ LONG["tombs-and-stones-of-west-llyn"] = _page([
      "-> place-maenceti.html | Maen Ceti, Gŵyr"),
     ("-> story-great-stone-tombs-of-wales.html | The Great Stone Tombs of Wales",
      "-> story-great-stone-tombs-of-wales.html | Beddrodau Meini Mawr Cymru"),
+    ("-> place-inscribed-stones-of-bardsey-llangian-and-aberdaron.html | Inscribed Stones of Bardsey, Llangian and Aberdaron",
+     "-> place-inscribed-stones-of-bardsey-llangian-and-aberdaron.html | Cerrig Arysgrifenedig Enlli, Llangian ac Aberdaron"),
 ])
 
 
