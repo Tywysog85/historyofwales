@@ -898,6 +898,7 @@ cy/erthyglau/bywyd-bob-dydd-cymru-yr-oesoedd-canol-cynnar	6911	25	0	0	0	176	10	1
 cy/erthyglau/cacen-waed-gwyddau	4009	23	0	0	0	231	9	1	39	19
 cy/erthyglau/cad-goddeu-brwydr-y-coed	9141	29	1	0	0	454	12	1	52	58
 cy/erthyglau/cadoediad-nadolig-1914-cymru	4616	24	1	0	0	277	8	1	57	20
+cy/erthyglau/cadrawd	4152	25	0	0	0	215	7	1	46	13
 cy/erthyglau/caeau-hafod-a-hendre	7521	25	0	0	0	222	9	1	32	21
 cy/erthyglau/caer-rufeinig-coelbren	6130	25	0	0	0	210	9	1	48	11
 cy/erthyglau/caer-rufeinig-pen-y-gaer	6435	26	0	0	0	205	8	1	35	19
@@ -1020,6 +1021,7 @@ cy/erthyglau/george-auger-cardiff-giant	4466	20	0	0	0	348	5	1	59	32
 cy/erthyglau/gildas-a-saint-oes-arthur	6297	27	0	0	0	200	10	1	26	23
 cy/erthyglau/gilwern-a-bryn-llanelli	5510	25	0	0	0	162	7	1	30	13
 cy/erthyglau/glyndwr	5842	23	0	0	0	268	6	1	32	31
+cy/erthyglau/glyndwr-michael-y-dyn-na-fu-erioed	5299	24	0	0	0	431	6	1	70	43
 cy/erthyglau/gorsafoedd-coll-cymru	6463	25	0	0	0	361	5	1	45	43
 cy/erthyglau/griffith-park-griffith-j-griffith	5120	23	0	0	0	526	8	1	78	59
 cy/erthyglau/grindell-matthews-tor-clawdd	5182	22	0	0	0	470	7	1	68	52
@@ -1060,11 +1062,13 @@ cy/erthyglau/ingotau-plwm-ceredigion	4349	23	0	0	0	204	10	1	46	12
 cy/erthyglau/inscribed	10659	34	1	0	0	239	65	60	30	25
 cy/erthyglau/iolo	3181	30	2	0	0	0	6	1	0	0
 cy/erthyglau/ivor-the-engine-cymru	5061	23	0	0	0	390	8	1	58	43
+cy/erthyglau/jack-anthony-joci-grand-national	4625	21	0	0	0	547	4	1	67	69
 cy/erthyglau/jerry-the-tyke-y-ci-cartwn	4531	22	0	0	0	256	9	1	51	20
 cy/erthyglau/john-lewis-llynwene-a-hanes-prydain-fawr	4353	26	0	0	0	144	5	1	25	12
 cy/erthyglau/john-morris-ac-oes-arthur	4830	25	0	0	0	248	7	1	38	24
 cy/erthyglau/john-sparkes-comedian	4840	22	0	0	0	433	7	1	59	49
 cy/erthyglau/john-williams-a-madog	6045	27	2	0	0	234	5	1	41	19
+cy/erthyglau/john-williams-ystrad-meurig	6332	24	0	0	0	397	7	1	72	34
 cy/erthyglau/joseph	3509	26	1	0	0	33	7	1	7	2
 cy/erthyglau/language	7303	23	0	0	0	384	7	1	46	42
 cy/erthyglau/learning	7395	23	0	0	0	354	6	1	42	39
@@ -1130,6 +1134,7 @@ cy/erthyglau/merthyr-rising	10133	34	2	0	0	589	13	1	38	100
 cy/erthyglau/miles-o-gaerloyw	4892	22	0	0	0	332	8	1	61	29
 cy/erthyglau/mwynglawdd	7901	28	0	0	0	521	5	1	76	56
 cy/erthyglau/mynwent-llancatal	4369	21	0	0	0	169	9	1	41	9
+cy/erthyglau/mynydd-berwyn-1974	4274	20	0	0	0	247	6	1	51	17
 cy/erthyglau/mynydd-helygain	7376	25	0	0	0	364	6	1	65	32
 cy/erthyglau/nansi-richards-telynores-maldwyn	5619	26	0	0	0	319	9	1	63	25
 cy/erthyglau/nant-gwrtheyrn-y-pentref	7389	29	0	0	0	541	6	1	86	55
@@ -1178,6 +1183,7 @@ cy/erthyglau/rhyfel-y-degwm	6224	29	0	0	0	320	8	1	54	29
 cy/erthyglau/rhys	5299	25	0	0	0	148	8	1	18	16
 cy/erthyglau/rhys-williams-hollywood-actor	4986	22	0	0	0	437	7	1	69	44
 cy/erthyglau/rice-rees-a-seintiau-cymru	5502	26	1	0	0	232	6	1	31	26
+cy/erthyglau/richard-davies-actor-dowlais	5531	22	0	0	0	457	7	1	67	49
 cy/erthyglau/richard-deacon-a-madog	4388	27	2	0	0	201	5	1	24	26
 cy/erthyglau/richard-maybery-flying-ace	4734	22	0	0	0	303	5	1	56	25
 cy/erthyglau/ryseitiau-cymreig	6541	54	0	0	0	345	10	1	41	37
@@ -1219,6 +1225,7 @@ cy/erthyglau/tramffordd-fforest-fawr	6835	27	0	0	0	446	6	1	77	42
 cy/erthyglau/tredegar-a-chwm-ebwy-yn-1850	6664	29	0	0	0	186	8	1	35	16
 cy/erthyglau/trefi-cymru-yn-yr-oesoedd-canol	6345	24	0	0	0	168	8	1	24	16
 cy/erthyglau/tremeirchion-a-dafydd-ddu	6139	24	0	0	0	277	9	1	60	19
+cy/erthyglau/trychineb-bad-achub-y-rhyl-1853	5023	23	0	0	0	406	5	1	66	39
 cy/erthyglau/tryleg-y-dref-goll	7382	30	0	0	0	505	6	1	86	49
 cy/erthyglau/tryweryn	5593	31	3	0	0	154	11	1	22	16
 cy/erthyglau/twmpathau-llosg-de-cymru	6542	27	0	0	0	261	10	1	63	12
@@ -1228,6 +1235,7 @@ cy/erthyglau/tyrau-crwn-nant-y-glo	7278	29	0	0	0	544	5	1	77	63
 cy/erthyglau/unconquered	10248	24	0	0	0	419	9	1	49	47
 cy/erthyglau/welsh-not	7409	30	6	0	0	239	10	1	21	32
 cy/erthyglau/welsh-revival	7087	26	2	0	0	360	9	1	32	48
+cy/erthyglau/william-davies-evans-gwyddbwyll	4350	20	0	0	0	279	6	1	51	23
 cy/erthyglau/william-hall	6359	26	2	0	0	376	12	1	65	33
 cy/erthyglau/william-jones-elusendai-trefynwy	3849	23	0	0	0	250	5	1	47	21
 cy/erthyglau/william-marshal-a-i-bum-mab	6664	29	1	0	0	435	13	1	52	57
@@ -3407,7 +3415,7 @@ cy/pobl/teulyddog	3113	15	2	0	1	156	14	1	25	16
 cy/pobl/tewdrig	9192	56	0	0	4	280	100	1	30	38
 cy/pobl/teyrnog	5249	29	1	0	1	160	13	1	35	10
 cy/pobl/teyrnon	4298	34	0	0	5	84	71	1	14	7
-cy/pobl/theophilus-evans	6353	40	1	0	6	210	25	1	27	25
+cy/pobl/theophilus-evans	6432	41	1	0	6	210	26	1	27	25
 cy/pobl/theophilus-jones	6121	34	4	0	3	177	20	1	39	10
 cy/pobl/thomas-bushell	3146	25	0	0	3	158	21	1	23	17
 cy/pobl/thomas-button	6255	39	0	0	4	222	30	1	39	20
@@ -5665,6 +5673,7 @@ en/long-reads/b-l-coombes	5814	26	0	0	0	198	8	1	28	21
 en/long-reads/barry-flanagan-hare-sculptor	5353	20	0	0	0	450	5	1	71	46
 en/long-reads/beating-the-bounds-tretower-crickhowell	6406	24	0	0	0	185	6	1	35	15
 en/long-reads/beli-and-bran	6945	26	0	0	0	198	7	1	44	11
+en/long-reads/berwyn-mountain-1974	4362	20	0	0	0	247	6	1	51	17
 en/long-reads/bill-cooper-after-the-flood	4593	25	0	0	0	171	6	1	38	10
 en/long-reads/black-friars-of-cardiff	7403	24	0	0	0	312	8	1	59	24
 en/long-reads/black-ox-bank	7972	28	0	0	0	484	11	1	62	54
@@ -5693,6 +5702,7 @@ en/long-reads/builth-longhouses	8975	26	0	0	0	364	14	1	57	34
 en/long-reads/bulkeley-papers-baron-hill	7510	24	0	0	0	228	9	1	56	10
 en/long-reads/burnt-mounds-of-south-wales	6921	27	0	0	0	261	10	1	63	12
 en/long-reads/cad-goddeu	9442	29	1	0	0	415	12	1	52	49
+en/long-reads/cadrawd	4467	25	0	0	0	215	7	1	46	13
 en/long-reads/cae-mickney-and-presaddfed-urns	7072	26	0	0	0	279	8	1	63	15
 en/long-reads/caerau-hillfort	6424	24	1	0	0	352	10	1	52	37
 en/long-reads/caernarfon-gold-talisman	6196	24	0	0	0	174	9	1	40	9
@@ -5794,6 +5804,7 @@ en/long-reads/gilwern-llanelly-hill	5593	25	0	0	0	162	7	1	30	13
 en/long-reads/gladstones-library-hawarden	4973	25	0	0	0	314	7	1	51	30
 en/long-reads/glastonbury-grave-1191	5518	25	0	0	0	158	8	1	23	15
 en/long-reads/glyndwr	6255	23	0	0	0	268	6	1	32	31
+en/long-reads/glyndwr-michael-man-who-never-was	5392	24	0	0	0	431	6	1	70	43
 en/long-reads/glyndwr-war	16656	34	0	0	0	894	18	1	97	113
 en/long-reads/glyndwrs-daughters	6226	26	0	0	0	293	11	1	32	40
 en/long-reads/golden-age	11863	28	2	0	0	433	12	1	40	55
@@ -5834,11 +5845,13 @@ en/long-reads/inscribed	10780	34	1	0	0	239	65	60	30	25
 en/long-reads/iolo	3540	30	2	0	0	0	6	1	0	0
 en/long-reads/iron-and-tinplate	8099	23	0	0	0	451	12	1	52	55
 en/long-reads/ivor-the-engine-wales	5179	23	0	0	0	390	8	1	58	43
+en/long-reads/jack-anthony-grand-national-jockey	4746	21	0	0	0	547	4	1	67	69
 en/long-reads/jerry-the-tyke	4630	22	0	0	0	256	9	1	51	20
 en/long-reads/john-lewis-history-of-great-britain	5208	26	0	0	0	144	5	1	25	12
 en/long-reads/john-morris-age-of-arthur	5218	25	0	0	0	248	7	1	38	24
 en/long-reads/john-sparkes-comedian	5052	22	0	0	0	433	7	1	59	49
 en/long-reads/john-williams-madog-enquiry	6450	27	2	0	0	234	5	1	41	19
+en/long-reads/john-williams-ystrad-meurig	6559	24	0	0	0	397	7	1	72	34
 en/long-reads/joseph	3827	26	1	0	0	33	7	1	7	2
 en/long-reads/kenfig-under-the-sand	8253	26	0	0	0	349	6	1	65	28
 en/long-reads/kerry-hill-dykes	8889	23	0	0	0	273	10	1	44	26
@@ -5972,9 +5985,11 @@ en/long-reads/revival	10888	21	0	0	0	583	10	1	72	65
 en/long-reads/revolution-1688-william-lloyd	5377	26	0	0	0	163	7	1	28	14
 en/long-reads/rhayader-coldest-night-1940	4763	21	0	0	0	359	6	1	56	36
 en/long-reads/rhosnesni-hoard	5579	24	0	0	0	174	9	1	42	8
+en/long-reads/rhyl-lifeboat-disaster-1853	5184	23	0	0	0	406	5	1	66	39
 en/long-reads/rhys	5767	25	0	0	0	148	8	1	18	16
 en/long-reads/rhys-williams-hollywood-actor	5059	22	0	0	0	437	7	1	69	44
 en/long-reads/rice-rees-welsh-saints	6122	26	1	0	0	232	6	1	31	26
+en/long-reads/richard-davies-actor-dowlais	5535	22	0	0	0	457	7	1	67	49
 en/long-reads/richard-deacon-madoc	4828	27	2	0	0	201	5	1	24	26
 en/long-reads/richard-maybery-flying-ace	4975	22	0	0	0	303	5	1	56	25
 en/long-reads/roman-coins-of-caernarfonshire	6752	25	0	0	0	210	10	1	42	14
@@ -6073,6 +6088,7 @@ en/long-reads/welsh-revival	7202	26	2	0	0	360	9	1	32	48
 en/long-reads/welsh-surnames	6017	28	1	0	0	251	7	1	43	23
 en/long-reads/what-if-wales-kept-its-wealth	9882	26	0	0	0	500	10	1	58	59
 en/long-reads/when-did-wales-become-a-country	8983	27	0	0	0	374	11	1	45	42
+en/long-reads/william-davies-evans-gambit	4460	20	0	0	0	279	6	1	51	23
 en/long-reads/william-hall	6342	26	2	0	0	376	12	1	65	33
 en/long-reads/william-jones-monmouth-almshouses	4063	23	0	0	0	250	5	1	47	21
 en/long-reads/william-marshal-and-his-five-sons	6987	29	1	0	0	435	13	1	52	57
@@ -6987,7 +7003,7 @@ en/people/teulyddog	3344	15	2	0	1	156	14	1	25	16
 en/people/tewdrig	10073	56	0	0	4	280	100	1	30	38
 en/people/teyrnog	5591	29	1	0	1	160	13	1	35	10
 en/people/teyrnon	4584	34	0	0	5	84	71	1	14	7
-en/people/theophilus-evans	7004	40	1	0	6	210	25	1	27	25
+en/people/theophilus-evans	7091	41	1	0	6	210	26	1	27	25
 en/people/theophilus-jones	6954	34	4	0	3	177	20	1	39	10
 en/people/thomas-bushell	3315	25	0	0	3	158	21	1	23	17
 en/people/thomas-button	6733	39	0	0	4	222	30	1	39	20
@@ -8560,7 +8576,3 @@ en/visit/stdavids	1727	29	0	0	0	0	26	1	0	0
 en/visit/teifi	1768	29	0	0	0	0	26	1	0	0
 en/visit/tywi	1866	29	0	0	0	0	26	1	0	0
 en/visit/valleys	2185	33	0	0	0	0	29	1	0	0
-cy/erthyglau/cadrawd	4152	25	0	0	0	215	7	1	46	13
-cy/erthyglau/john-williams-ystrad-meurig	6332	24	0	0	0	397	7	1	72	34
-en/long-reads/cadrawd	4467	25	0	0	0	215	7	1	46	13
-en/long-reads/john-williams-ystrad-meurig	6559	24	0	0	0	397	7	1	72	34

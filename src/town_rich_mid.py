@@ -1229,6 +1229,7 @@ LONG["town-haverfordwest"] = dict(rich=True, en=[
     "The ruins of a priory of Augustinian canons, probably founded in the late 12th or early 13th century, stand on the banks of the Cleddau just outside the old town walls, and its restored garden is the only medieval monastic garden left in Britain. The town was a leading port of west Wales until the railway came in 1853.[[cite:g03-cadw-hwest-priory,g03-hwtc-sheriff]]",
     "## People",
     "The painter Gwen John was born here in 1876, and so was the poet Waldo Williams in 1904.[[cite:pm-gj-dwb,pm-wald-dwb]] In 2019 a new primary school in the town took his name, chosen by its pupils.[[cite:g03-wt-waldo-school]]",
+    "-> story-william-davies-evans-gambit.html | Captain Evans and the Evans Gambit",
 ], cy=[
     "Tyfodd Hwlffordd, tref sirol Sir Benfro, o amgylch ei chastell ar ben llanw’r Cleddau, a bu am ganrifoedd yn sir yn ei hawl ei hun.[[cite:g03-hwtc-about,g03-hwtc-sheriff]]",
     "|| Codi’r castell | tua 1110[[cite:g03-hwtc-about]]",
@@ -1244,6 +1245,7 @@ LONG["town-haverfordwest"] = dict(rich=True, en=[
     "Saif adfeilion priordy canoniaid Awstinaidd, a sefydlwyd ar ddiwedd y 12fed ganrif neu ddechrau’r 13eg yn ôl pob tebyg, ar lan y Cleddau ychydig y tu allan i hen furiau’r dref, a’i ardd adferedig yw’r unig ardd fynachaidd ganoloesol sydd ar ôl ym Mhrydain. Roedd y dref yn un o brif borthladdoedd gorllewin Cymru nes i’r rheilffordd ddod yn 1853.[[cite:g03-cadw-hwest-priory,g03-hwtc-sheriff]]",
     "## Pobl",
     "Ganed yr arlunydd Gwen John yma yn 1876, a’r bardd Waldo Williams yn 1904.[[cite:pm-gj-dwb,pm-wald-dwb]] Yn 2019 cymerodd ysgol gynradd newydd yn y dref ei enw, a ddewiswyd gan ei disgyblion.[[cite:g03-wt-waldo-school]]",
+    "-> story-william-davies-evans-gambit.html | Capten Evans a Gambit Evans",
 ])
 LONG["town-fishguard"] = dict(rich=True, en=[
     "Fishguard, Abergwaun, is the town where the people of Pembrokeshire saw off the last invasion of mainland Britain in February 1797.[[cite:g03-bbc-wreck,g03-wo-tate]]",
@@ -1374,6 +1376,7 @@ LONG["town-milford-haven"] = dict(rich=True, en=[
     "The docks opened in 1888 for the Atlantic passenger trade, but a fishing fleet grew up there instead, with a fish market from 1890. In 1959, with the Esso refinery rising, the MP for Pembroke told the Commons that the haven was one of the finest natural harbours in the world, the only place left where ships of 100,000 tons could dock at all states of the tide.[[cite:g03-heneb-milford,g03-hansard-milford-1959]]",
     "The docks and the trawlers made Milford a working town of the sea, and its children went far. James Frederick Rees, born at Milford Haven in 1883, the son of a dock worker, became Principal of the University College at Cardiff for twenty years, twice vice-chancellor of the University of Wales, and was knighted in 1945.[[cite:g21-dwb-jfrees]]",
     "In 1952 the Pembrokeshire Coast became the fifth national park in the United Kingdom, and it takes in the upper reaches of the Milford Haven Waterway as well as the coast path, the islands and the Preseli Hills.[[cite:g84-cnp-pembs]] So the haven that carried Brynach, the French army of Owain Glyndŵr and Harri Tudur is still both a great working port and one of the loveliest waters in Wales, and the two swords of the Cleddau still run down into it, as T. Morgan said, side by side.",
+    "-> story-william-davies-evans-gambit.html | Captain Evans and the Evans Gambit",
 ], cy=[
     "Mae Aberdaugleddau yn dref a gynlluniwyd yn y 1790au, wedi’i gosod ar grid o strydoedd ar lan ogleddol dyfrffordd fawr yr aber.[[cite:g03-heneb-milford]]",
     "|| Deddf sefydlu’r porthladd | 1790[[cite:g03-heneb-milford]]",
@@ -1427,6 +1430,7 @@ LONG["town-milford-haven"] = dict(rich=True, en=[
     "Agorodd y dociau yn 1888 ar gyfer y fasnach deithwyr dros yr Iwerydd, ond tyfodd llynges bysgota yno yn hytrach, gyda marchnad bysgod o 1890. Yn 1959, a phurfa Esso’n codi, dywedodd AS Penfro wrth Dŷ’r Cyffredin fod yr aber yn un o harbwrs naturiol gorau’r byd, yr unig fan ar ôl lle gallai llongau 100,000 tunnell docio ar bob cyflwr o’r llanw.[[cite:g03-heneb-milford,g03-hansard-milford-1959]]",
     "Gwnaeth y dociau a’r treillongau Aberdaugleddau yn dref waith y môr, ac aeth ei phlant ymhell. Daeth James Frederick Rees, a aned yn Aberdaugleddau yn 1883, yn fab i weithiwr dociau, yn Brifathro Coleg Prifysgol Caerdydd am ugain mlynedd, ddwywaith yn is-ganghellor Prifysgol Cymru, a chafodd ei urddo’n farchog yn 1945.[[cite:g21-dwb-jfrees]]",
     "Yn 1952 daeth Arfordir Penfro yn bumed parc cenedlaethol y Deyrnas Unedig, ac mae’n cynnwys rhannau uchaf Dyfrffordd Aberdaugleddau yn ogystal â llwybr yr arfordir, yr ynysoedd a Mynyddoedd y Preseli.[[cite:g84-cnp-pembs]] Felly mae’r aber a gludodd Frynach, byddin Ffrengig Owain Glyndŵr a Harri Tudur yn dal yn borthladd gwaith mawr ac yn un o ddyfroedd harddaf Cymru, ac mae dau gleddyf y Cleddau yn dal i redeg i lawr iddi, fel y dywedodd T. Morgan, ochr yn ochr.",
+    "-> story-william-davies-evans-gambit.html | Capten Evans a Gambit Evans",
 ])
 LONG["town-newport-pembrokeshire"] = dict(rich=True, en=[
     "Newport, Trefdraeth, lies at the foot of Carn Ingli on the north coast of Pembrokeshire, in country lived in since the Middle Stone Age, with Pentre Ifan and other ancient tombs around it.[[cite:g03-coflein-newport-town,g03-coflein-pentreifan]]",
@@ -1721,6 +1725,7 @@ LONG["town-carmarthen"] = dict(rich=True, en=[
     "St Peter’s church, recorded from the 1100s and listed Grade I, keeps the tomb of Sir Rhys ap Thomas, brought here from the friary after the Dissolution, with his effigy in armour.[[cite:g03-cadw-stpeter-carm]]",
     "## 1966",
     "On 14 July 1966 Gwynfor Evans won the Carmarthen by-election for Plaid Cymru and entered Parliament. He held the seat until 1970 and again from 1974 to 1979, and gave his life to teaching that Wales was a nation with an inspiring past and that self-government was its moral right.[[cite:g03-hop-gwynfor,pm-gwev-dwb]]",
+    "-> story-jack-anthony-grand-national-jockey.html | Jack Anthony, three times winner of the Grand National",
 ], cy=[
     "Mae gwreiddiau Caerfyrddin yng nghaer Rufeinig Moridunum, a godwyd yn 75 OC, ac mae’n hawlio mai hi yw tref hynaf Cymru.[[cite:g03-coflein-carmarthen]]",
     "|| Caer Rufeinig | tua 75 OC[[cite:g03-coflein-carmarthen]]",
@@ -1738,6 +1743,7 @@ LONG["town-carmarthen"] = dict(rich=True, en=[
     "Mae eglwys Sant Pedr, a gofnodwyd o’r 1100au ac sy’n rhestredig Gradd I, yn cadw beddrod Syr Rhys ap Thomas, a ddygwyd yma o’r brodordy wedi’r Diddymu, gyda’i ddelw mewn arfwisg.[[cite:g03-cadw-stpeter-carm]]",
     "## 1966",
     "Ar 14 Gorffennaf 1966 enillodd Gwynfor Evans isetholiad Caerfyrddin dros Blaid Cymru a mynd i’r Senedd. Daliodd y sedd hyd 1970 ac eto o 1974 hyd 1979, a rhoddodd ei fywyd i ddysgu bod Cymru’n genedl â gorffennol ysbrydoledig a bod hunanlywodraeth yn hawl foesol iddi.[[cite:g03-hop-gwynfor,pm-gwev-dwb]]",
+    "-> story-jack-anthony-grand-national-jockey.html | Jack Anthony, enillydd y Grand National deirgwaith",
 ])
 LONG["town-llandeilo"] = dict(rich=True, en=[
     "Llandeilo Fawr was the monastery of Saint Teilo, and beside it stands Dinefwr, the seat of the kingdom of Deheubarth.[[cite:ps-teilo,g03-coflein-llandeilo,g04-cadw-dinefwr]]",
@@ -1822,6 +1828,7 @@ LONG["town-kidwelly"] = dict(rich=True, en=[
     "Between 1107 and 1115 St Mary’s church was given as a priory to the Benedictines of Sherborne, and about 1115 Kidwelly became a borough, one of the oldest in Wales. St Mary’s, with its fine broach spire, is the largest parish church in south-west Wales (Dyfed), and the Gothic Town Hall tells of the town’s Victorian prosperity.[[cite:g03-coflein-kidwelly-church,g03-kidwelly-tc-history]]",
     "## Tinplate",
     "The tinplate works set up here in 1737 was the second earliest in the kingdom. Between 1766 and 1768 Thomas Kymer built a three-mile canal and a dock to carry coal from his pits to the coast, and Kymer’s dock was restored in the 1980s with a short stretch of the canal.[[cite:g03-kidwelly-tc-history,g03-kidwelly-tc-quay]]",
+    "-> story-jack-anthony-grand-national-jockey.html | Jack Anthony, three times winner of the Grand National",
 ], cy=[
     "Saif Cydweli gyferbyn â’i chastell mawr ar draws y Gwendraeth Fach, ac yma yn 1136 arweiniodd Gwenllian wŷr ei gŵr yn erbyn y Normaniaid.[[cite:g04-cadw-kidwelly,pm-gwenllian-dwb]]",
     "|| Sefydlu’r castell | tua 1106[[cite:g04-cadw-kidwelly,lp-kidwelly-coflein]]",
@@ -1837,6 +1844,7 @@ LONG["town-kidwelly"] = dict(rich=True, en=[
     "Rhwng 1107 a 1115 rhoddwyd eglwys y Santes Fair yn briordy i Fenedictiaid Sherborne, a thua 1115 daeth Cydweli yn fwrdeistref, un o’r hynaf yng Nghymru. Y Santes Fair, â’i meindwr brits cain, yw eglwys blwyf fwyaf de-orllewin Cymru (Dyfed), ac mae Neuadd y Dref Gothig yn adrodd am ffyniant y dref yn oes Fictoria.[[cite:g03-coflein-kidwelly-church,g03-kidwelly-tc-history]]",
     "## Tunplat",
     "Y gwaith tunplat a sefydlwyd yma yn 1737 oedd yr ail gynharaf yn y deyrnas. Rhwng 1766 a 1768 adeiladodd Thomas Kymer gamlas tair milltir a doc i gludo glo o’i byllau i’r arfordir, ac adferwyd doc Kymer yn yr 1980au gyda darn byr o’r gamlas.[[cite:g03-kidwelly-tc-history,g03-kidwelly-tc-quay]]",
+    "-> story-jack-anthony-grand-national-jockey.html | Jack Anthony, enillydd y Grand National deirgwaith",
 ])
 LONG["town-llanelli"] = dict(rich=True, en=[
     "Llanelli, named after Saint Elli, is a coastal town where Welsh is widely spoken, long bound up with tinplate, steel and coal, and the home of the Scarlets.[[cite:g03-dwb-elli,g03-llanellitc]]",
