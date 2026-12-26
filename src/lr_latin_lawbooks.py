@@ -1,6 +1,6 @@
 """The Latin Lawbooks of Wales: The Law of Hywel in the Language of Europe, a ten-minute long read
 (story-latin-lawbooks.html, /en/long-reads/latin-lawbooks, /cy/erthyglau/llyfrau-cyfraith-lladin), 3 December 2026.
-One of the lawbook cards that had no page (notes/cards-to-ten.md); src/kings_before_rome.py reads lr_*.py.
+One of the lawbook cards that had no page (notes/archive/cards-to-ten.md); src/kings_before_rome.py reads lr_*.py.
 
 Read for this page: Aneurin Owen, Ancient Laws and Institutes of Wales (1841): preface (the Latin transcripts, the
 Latin verses on Blegywryd), Leges Wallicae (Latin A: prologue and the officers of the court) and the triad of the

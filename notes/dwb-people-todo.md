@@ -17,33 +17,13 @@ Done entries (with live addresses) moved word for word to `notes/archive/dwb-peo
 - [~] Rhys Gethin (d. 1405): Glyndŵr's general (Pilleth) (skipped 30 Nov: no Dictionary article of their own)
 - [~] Maredudd ab Owain Glyndŵr (fl. 1400–1421): son of Owain Glyndŵr (skipped 30 Nov: no Dictionary article of their own)
 - [~] Marged Hanmer (fl. 1400): wife of Owain Glyndŵr (skipped 30 Nov: no Dictionary article of their own)
-- [x] Thomas Jones CH (1870–1955): civil servant, founder of Coleg Harlech (/en/people/thomas-jones-ch, 14 Dec)
 - [~] Arthur Horner (1894–1968): miners' leader (no Dictionary article of his own, 9 Dec)
 - [ ] G. J. Williams (1892–1963): scholar
-- [x] Sir Thomas Parry (1904–1985): scholar (/en/people/thomas-parry, 14 Dec)
-- [x] R. T. Jenkins (1881–1969): historian, editor of the Dictionary (/en/people/r-t-jenkins, 14 Dec)
-- [x] Sir Percy Thomas (1883–1969): architect (/en/people/percy-thomas, 14 Dec)
 - [~] Islwyn Ffowc Elis (1924–2004): novelist (no Dictionary article found, 14 Dec)
-- [x] Cledwyn Hughes (1916–2001): Secretary of State for Wales (/en/people/cledwyn-hughes, 16 Dec)
 - [ ] Carwyn James (1929–1983): rugby coach, 1971 Lions
-- [x] Nansi Richards (1888–1979): harpist (/en/people/nansi-richards, 16 Dec)
-- [x] Wynford Vaughan-Thomas (1908–1987): broadcaster and writer (/en/people/wynford-vaughan-thomas, 16 Dec)
 
 ## Tier 2: important
 
-- [x] Owain ap Cadwgan (d. 1116): prince of Powys (/en/people/owain-ap-cadwgan, 16 Dec)
-- [x] Hywel ap Goronwy (d. 1106): lord in Deheubarth (no Dictionary article covers him; page written from Brut y Tywysogion, J. E. Lloyd, Olding, Stephenson and Guy instead: /en/people/hywel-ap-goronwy, 21 Dec)
-- [x] Morgan ab Owain (d. 1158): lord of Gwynllŵg and Caerleon (/en/people/morgan-ab-owain, 21 Dec)
-- [x] Iorwerth Drwyndwn (d. c. 1174): father of Llywelyn Fawr (/en/people/iorwerth-drwyndwn, 21 Dec)
-- [x] Rhodri ab Owain Gwynedd (d. 1195): king in Gwynedd (/en/people/rhodri-ab-owain-gwynedd, 21 Dec)
-- [x] Dafydd ab Owain Gwynedd (d. 1203): king in Gwynedd (/en/people/dafydd-ab-owain-gwynedd, 23 Dec)
-- [x] Owain Brogyntyn (fl. 1160–1215): lord in Powys (/en/people/owain-brogyntyn, 23 Dec)
-- [x] Gruffudd ap Madog (d. 1269): lord of Powys Fadog (/en/people/gruffudd-ap-madog, 23 Dec)
-- [x] Einion ap Gwalchmai (fl. 1203–1223): poet of the princes (/en/people/einion-ap-gwalchmai, 23 Dec)
-- [x] Elidir Sais (fl. 1195–1246): poet of the princes (/en/people/elidir-sais, 25 Dec)
-- [x] Llygad Gŵr (fl. 1258–1293): poet of Llywelyn ap Gruffudd (/en/people/llygad-gwr, 25 Dec)
-- [x] Bleddyn Fardd (fl. 1258–1284): poet of the princes (/en/people/bleddyn-fardd, 25 Dec)
-- [x] Anian (bishop of Bangor) (d. 1306): bishop (/en/people/anian-bishop-of-bangor, 25 Dec)
 - [ ] Goronwy ab Ednyfed (d. 1268): seneschal of Llywelyn ap Gruffudd
 - [ ] Morgan ap Maredudd (fl. 1294): leader in Glamorgan in 1294
 - [ ] John of Wales (Johannes Wallensis) (d. c. 1285): Franciscan scholar

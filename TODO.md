@@ -32,6 +32,5 @@ Copy the 157 pictures still loading from commons.wikimedia.org (202 pages: saint
 
 The Civil War long reads (`src/civilwar.py`) are live; the trail (Raglan, St Fagans, Pembroke, Colby Moor, Conwy, Harlech) waits for the next set of six trails. Portraits of Owen, Worcester, Williams and Carbery taken as public domain (old prints), not confirmed on Commons from the cloud.
 
-
 ## Money in pounds: later improvements (outside audit, 16 Dec 2026)
-Not needed now (coordinator, 16 Dec): a central money-records file that holds each original sum, date, currency and rate and writes the EN and CY figures from it; a scan of the built pages (`_site`) as well as `src/`; unit tests for the pounds rule. Undated Canadian totals for Terry Matthews (Wesley Clover, Lumiere Gala) are given as ranges in pounds until a dated source is found.
+Not needed now: a central money-records file that holds each original sum, date, currency and rate and writes the EN and CY figures from it; a scan of the built pages (`_site`) as well as `src/`; unit tests for the pounds rule. Undated Canadian totals for Terry Matthews (Wesley Clover, Lumiere Gala) are given as ranges in pounds until a dated source is found.

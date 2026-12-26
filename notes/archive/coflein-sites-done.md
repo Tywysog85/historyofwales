@@ -41,3 +41,18 @@
 - [x] Bryn Cader Faner (Gwynedd): cairn circle (/en/places/bryn-cader-faner-cairn-circle, 9 Dec)
 - [x] Maen Llia and Maen Madoc (Powys): standing stones (/en/places/maen-llia-standing-stone, 9 Dec)
 - [x] Cerrig Duon (Powys): stone circle (/en/places/cerrig-duon-stone-circle, 9 Dec)
+
+## Moved 26 Dec 2026, word for word
+
+- [x] Canovium, Caerhun (Conwy): Roman fort (/en/places/canovium-roman-fort, 14 Dec)
+- [x] Nidum, Neath (Neath Port Talbot): Roman fort (/en/places/nidum-roman-fort, 14 Dec)
+- [x] Caersws (Powys): Roman fort (/en/places/caersws-roman-fort, 14 Dec)
+- [x] Plas Newydd, Anglesey (Anglesey): house (/en/places/plas-newydd-anglesey, 16 Dec)
+- [x] Aberconwy House (Conwy): merchant's house (/en/places/aberconwy-house, 16 Dec)
+- [x] Tudor Merchant's House, Tenby (Pembrokeshire): merchant's house (/en/places/tudor-merchants-house-tenby, 21 Dec)
+- [x] Llanerchaeron (Ceredigion): estate (/en/places/llanerchaeron, 21 Dec)
+- [x] Hafod Estate (Ceredigion): estate of Thomas Johnes (already had a page: /en/places/hafod, checked 23 Dec)
+- [x] Nanteos (Ceredigion): mansion (/en/places/nanteos, 23 Dec)
+- [x] Aberglasney (Carmarthenshire): house and gardens (/en/places/aberglasney, 23 Dec)
+- [x] Gregynog (Powys): house and press (/en/places/gregynog, 25 Dec)
+- [x] Plas yn Rhiw (Gwynedd): house (/en/places/plas-yn-rhiw, 25 Dec)

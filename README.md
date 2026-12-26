@@ -4,7 +4,7 @@ A proud, bilingual (English and Cymraeg) history of Wales, live at [historyofwal
 
 ## What is on it
 
-Over 6,000 pages in English and Cymraeg: the twelve ages, a timeline with a page for every event, people, places, towns, castles, battles, kings and princes, saints, long reads, the Library of old texts, maps, 3D tours, games and quizzes, and teacher packs. Addresses are tidy by language and kind (`/en/people/…`, `/cy/pobl/…`; `src/routes.py`).
+Over 8,000 pages in English and Cymraeg: the twelve ages, a timeline with a page for every event, people, places, towns, castles, battles, kings and princes, saints, long reads, the Library of old texts, maps, 3D tours, games and quizzes, and teacher packs. Addresses are tidy by language and kind (`/en/people/…`, `/cy/pobl/…`; `src/routes.py`).
 
 The notes in this folder (`EDITORIAL.md`, `STYLE.md`, `SOURCES.md`, `SKILLS.md`, `TODO.md`, `notes/`) are listed in `CLAUDE.md`, which is the place to start.
 
@@ -26,6 +26,7 @@ Everything is plain HTML, CSS and JavaScript. There is no framework and nothing 
 | A page for every timeline event, and its full story | `src/eventpages.py` and `src/events_more.py`; the full stories are in `src/event_long_<age>.py`, gathered by `src/event_long.py` |
 | The castles map | `src/castles.py`, `src/castles_data.json`, `src/static/castles.js` |
 | Plan a day out (`visit.html`) and the 18 ready-made days out (`visit-*.html`) | `src/visitplan.py`; the planner in the browser is `src/static/visitplan.js` (check the two agree with `python3 tools/visit_check.py`) |
+| Welsh remedies hub, monuments hub, churches hub | `src/remedieshub.py`, `src/monumentshub.py`, `src/churches.py` |
 | Teacher packs (`pack-*.html`) | `src/teachpacks.py` |
 | Family history: surnames, ap and ferch, finding your ancestors (`family-history.html`) | `src/family.py` |
 | Ride with Glyndŵr (`ride-glyndwr.html`) | `src/ride.py` |
@@ -81,4 +82,4 @@ Pictures the cloud can't reach are fetched by Ifan's PC (`SKILLS.md`, "Jobs on t
 - **Pronunciation**: MP3s go in `src/static/audio/` (see the README there). Without them, the play buttons use the device's own voice.
 - **Your journey** (`journey.html`) shows what a visitor has read and the badges they have earned. It is stored only in their browser.
 - **The twelve ages**: see "Adding or splitting an age" in `SKILLS.md`.
-- **Accuracy**: checking facts against sources is an open job in `TODO.md`.
+- **Accuracy**: every new page gets a second fact-check, and live pages are rechecked every night (`EDITORIAL.md`, "Fact-checking").

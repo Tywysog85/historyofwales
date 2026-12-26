@@ -4192,7 +4192,7 @@ def triads_page():
                 main, era="saints", ld=ld, og_type="website", active="literature.html", track="page:triads", extra=js)
 
 
-# The four lawbooks on the Laws page -> their 10+ minute page; the others wait for theirs (notes/cards-to-ten.md).
+# The four lawbooks on the Laws page -> their 10+ minute page; the others wait for theirs (notes/archive/cards-to-ten.md).
 LAW_BOOK_PAGES = {"Llyfr Iorwerth": "text-llyfr-iorwerth.html", "Llyfr Cyfnerth": "text-llyfr-cyfnerth.html",
                   "Llyfr Blegywryd": "text-llyfr-blegywryd.html", "Y llyfrau Lladin": "story-latin-lawbooks.html"}
 # Symbols cards -> their 10+ minute page (Ifan, 1 Dec 2026: every card clickable, to a 10-minute page).
@@ -4210,7 +4210,7 @@ def symbols_page():
         sym_pic["costume"] = card_pic("person-lady-llanover.html")[0]  # Lady Llanover, who championed the Welsh costume
     def sym_card(i, s):
         # Every card links to a 10+ minute page (Ifan, 1 Dec 2026). Cards with no such page yet stay plain
-        # until theirs is written (notes/cards-to-ten.md); add the page to SYMBOL_PAGES when it goes live.
+        # until theirs is written (notes/archive/cards-to-ten.md); add the page to SYMBOL_PAGES when it goes live.
         href = SYMBOL_PAGES.get(s[0])
         tag, attr = ("a", f' href="{href}"') if href else ("article", "")
         go = f'<span class="go">{bi("Read the full story", "Darllen yr hanes llawn")} →</span>' if href else ""
