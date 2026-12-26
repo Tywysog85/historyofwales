@@ -1,0 +1,25 @@
+"""FAQ for our own 27 December page (src/lr_john_williams_ystrad_meurig.py)."""
+FAQ = {
+    "story-john-williams-ystrad-meurig.html": [
+        ("Who was John Williams of Ystrad Meurig?",
+         "A Welsh scholar and schoolmaster, born at Ystrad Meurig in Cardiganshire on 11 April 1792, the son of the headmaster of its famous school. He was vicar of Lampeter, the first rector of the Edinburgh Academy, Archdeacon of Cardigan and the first warden of Llandovery College. He died on 27 December 1858.",
+         "Pwy oedd John Williams o Ystrad Meurig?",
+         "Ysgolhaig ac ysgolfeistr o Gymro, a aned yn Ystrad Meurig, Sir Aberteifi, ar 11 Ebrill 1792, yn fab i brifathro ei hysgol enwog. Bu’n ficer Llanbedr Pont Steffan, yn rheithor cyntaf Academi Caeredin, yn Archddiacon Ceredigion ac yn warden cyntaf Coleg Llanymddyfri. Bu farw ar 27 Rhagfyr 1858."),
+        ("How did John Williams know Sir Walter Scott?",
+         "Williams’s friend from Balliol College, John Gibson Lockhart, was Scott’s son-in-law. In 1820 Scott sent his second son, Charles, to Williams at Lampeter to be prepared for Oxford, and in 1824 Scott used his influence to help Williams become rector of the new Edinburgh Academy.",
+         "Sut yr oedd John Williams yn adnabod Syr Walter Scott?",
+         "Roedd cyfaill Williams o Goleg Balliol, John Gibson Lockhart, yn fab-yng-nghyfraith i Scott. Yn 1820 anfonodd Scott ei ail fab, Charles, at Williams yn Llanbedr Pont Steffan i’w baratoi at Rydychen, ac yn 1824 defnyddiodd Scott ei ddylanwad i helpu Williams i ddod yn rheithor Academi newydd Caeredin."),
+        ("Which Walter Scott novel did John Williams inspire?",
+         "The Betrothed, one of the Tales of the Crusaders. Lockhart wrote that it was mainly prompted by Williams’s lively conversation on Welsh history and antiquities. It is set on the Welsh border in 1187 and has a prince of Powys, Gwenwyn, and his bard Cadwallon among its figures.",
+         "Pa nofel gan Walter Scott a ysbrydolwyd gan John Williams?",
+         "The Betrothed, un o’r Tales of the Crusaders. Ysgrifennodd Lockhart mai sgwrs fywiog Williams am hanes a hynafiaethau Cymru a’i hysgogodd yn bennaf. Fe’i gosodwyd ar y gororau yn 1187, ac ymhlith ei chymeriadau mae tywysog Powys, Gwenwyn, a’i fardd Cadwallon."),
+        ("Who read the burial service at Sir Walter Scott’s funeral?",
+         "John Williams, then rector of the Edinburgh Academy. On 26 September 1832 he walked behind the chief mourner in a white surplice and read the burial service of the Church of England at Dryburgh Abbey, where Scott was laid beside his wife at about half past five.",
+         "Pwy a ddarllenodd y gwasanaeth claddu yn angladd Syr Walter Scott?",
+         "John Williams, rheithor Academi Caeredin ar y pryd. Ar 26 Medi 1832 cerddodd y tu ôl i’r prif alarwr mewn gwenwisg a darllen gwasanaeth claddu Eglwys Loegr yn Abaty Dryburgh, lle rhoddwyd Scott i orwedd wrth ochr ei wraig tua hanner awr wedi pump."),
+        ("What did John Williams do for Llandovery College?",
+         "He was its first warden. The college opened on St David’s Day, 1 March 1848, with fifteen boys, and its building went up in 1849–51 while he was in charge. He stayed until his health failed at Easter 1853, and by then the school’s reputation was established.",
+         "Beth a wnaeth John Williams dros Goleg Llanymddyfri?",
+         "Ef oedd ei warden cyntaf. Agorodd y coleg ar Ddydd Gŵyl Dewi, 1 Mawrth 1848, gyda phymtheg o fechgyn, a chodwyd ei adeilad yn 1849–51 tra oedd ef wrth y llyw. Arhosodd nes i’w iechyd dorri adeg y Pasg 1853, ac erbyn hynny roedd enw da’r ysgol wedi’i sefydlu."),
+    ],
+}
