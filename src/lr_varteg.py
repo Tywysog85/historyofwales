@@ -54,7 +54,7 @@ STORY = dict(id="varteg-british-ironworks", era="industrial", art="pit", mins=16
          ("town-blaenavon.html", "Blaenavon", "Blaenafon"),
          ("town-pontypool.html", "Pontypool", "Pont-y-pŵl")],
   en="The Varteg and the British Ironworks: Iron and Coal on the Mountain Above Abersychan",
-  cy="Y Farteg a Gwaith Haearn y British: Haearn a Glo ar y Mynydd uwchben Abersychan",
+  cy="Y Farteg a’r British: Haearn a Glo uwchben Abersychan",
   sumEn="On the hills between Abersychan and Blaenavon stood the Varteg Ironworks, begun in 1802–03 and grown to five furnaces by 1830, and the great works of the British Iron Company at Abersychan, built in 1826–27 with six furnaces, a forge and rolling mills. Thousands came to work them, many of them Cymry from as far as Cardiganshire. The furnaces went out between 1864 and 1881 and the coal of Varteg Hill ran on until 1957, but at the British a rare air furnace, a Cornish engine house and a foundry quadrangle still stand, protected by law.",
   sumCy="Ar y bryniau rhwng Abersychan a Blaenafon safai Gwaith Haearn y Farteg, a ddechreuwyd yn 1802–03 ac a dyfodd i bum ffwrnais erbyn 1830, a gwaith mawr y British Iron Company yn Abersychan, a godwyd yn 1826–27 gyda chwe ffwrnais, gefail a melinau rholio. Daeth miloedd i weithio ynddynt, llawer ohonynt yn Gymry o mor bell â Sir Aberteifi. Diffoddodd y ffwrneisi rhwng 1864 a 1881 a pharhaodd glo Bryn y Farteg hyd 1957, ond yn y British mae ffwrnais aer brin, tŷ injan Cernywaidd a chwadrangl ffowndri yn dal i sefyll, dan warchodaeth y gyfraith.",
   pEn=[
