@@ -507,7 +507,7 @@ ADD["battle:cetill844"] = dict(
         "That strength was soon tested. In 853, the Welsh Annals say, Môn was laid waste by the “black gentiles”, the "
         "Danes from Ireland.[[cite:ki-ac,b3b-wcd-rhodri]] Three years later Rhodri struck back: in 856 he killed their "
         "leader, Horm.[[cite:b3b-wcd-rhodri]]",
-        "News of that victory seems to have travelled far. The Irish scholar Sedulius Scottus wrote a poem of praise to "
+        "News of Rhodri’s victory over Horm seems to have travelled far. The Irish scholar Sedulius Scottus wrote a poem of praise to "
         "a king Roricus, perhaps Rhodri, who had set up a Christian altar to hold the relics of the saints, and another "
         "poem, perhaps also to him, celebrates a victory over the Northmen, perhaps that of 856.[[cite:b3b-wcd-rhodri]] "
         "The Dictionary of Welsh Biography finds in these years the evidence of bold and vigorous leadership, at a time "
@@ -546,7 +546,7 @@ ADD["battle:cetill844"] = dict(
         "Profwyd y nerth hwnnw’n fuan. Yn 853, medd Annales Cambriae, anrheithiwyd Môn gan y “cenhedloedd duon”, y "
         "Daniaid o Iwerddon.[[cite:ki-ac,b3b-wcd-rhodri]] Dair blynedd yn ddiweddarach tarodd Rhodri’n ôl: yn 856 lladdodd "
         "eu harweinydd, Horm.[[cite:b3b-wcd-rhodri]]",
-        "Mae’n debyg i’r newydd am y fuddugoliaeth honno deithio ymhell. Ysgrifennodd yr ysgolhaig Gwyddelig Sedulius "
+        "Mae’n debyg i’r newydd am fuddugoliaeth Rhodri ar Horm deithio ymhell. Ysgrifennodd yr ysgolhaig Gwyddelig Sedulius "
         "Scottus gerdd o fawl i frenin o’r enw Roricus, Rhodri efallai, a oedd wedi codi allor Gristnogol i ddal "
         "creiriau’r saint, ac mae cerdd arall, iddo ef hefyd efallai, yn dathlu buddugoliaeth dros y Gwŷr o’r Gogledd, "
         "un 856 efallai.[[cite:b3b-wcd-rhodri]] Mae’r Bywgraffiadur yn gweld yn y blynyddoedd hyn dystiolaeth o "
@@ -558,7 +558,7 @@ ADD["battle:cetill844"] = dict(
         "farwolaeth, maent yn ychwanegu pennill sy’n ei alw’n “Ruaidri o Fanaw, gem hyfrydwch”.[[cite:b3b-wcd-rhodri,b3b-wcd-merfyn]]",
         "Mae hen driawd yn cofio sut y daeth ei deulu i’r orsedd. Mae’n sôn am y tair gwaith y daeth arglwyddiaeth "
         "Gwynedd “drwy’r cogail”, drwy wraig, a’r drydedd oedd drwy Esyllt ferch Cynan Dindaethwy, gwraig Merfyn Frych a "
-        "mam Rhodri Mawr.[[cite:b3b-wcd-merfyn]] Roedd Nest, mam Rhodri, o dŷ brenhinol Powys, fel bod etifeddiaeth dwy "
+        "mam Rhodri Mawr.[[cite:b3b-wcd-merfyn]] Mae’r Bywgraffiadur yn enwi mam Rhodri fel Nest, o dŷ brenhinol Powys, fel bod etifeddiaeth dwy "
         "hen linach frenhinol wedi dod ynghyd ynddo ef.[[cite:pk-rhodri-dwb]]",
         "## Y llyfr sy’n cadw Cetill",
         "Daw popeth a wyddys am frwydr Cetill o ychydig eiriau mewn un hen lyfr. Annales Cambriae yw’r croniclau "
