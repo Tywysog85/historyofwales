@@ -179,7 +179,8 @@ P_EN = _own([a for a, b in _T])
 P_CY = _own([b for a, b in _T])
 
 STORY = dict(id="john-sparkes-comedian", era="modern", art="book", mins=11, figs=FIGS, people=[], places=[],
-  links=[("town-swansea.html", "Swansea", "Abertawe"), ("story-cartoons-made-in-wales.html", "The cartoons made in Wales", "Y cartwnau a wnaed yng Nghymru")],
+  links=[("story-fireman-sam-tan-wales.html", "Fireman Sam: how Wales gave the world Sam Tân", "Sam Tân: arwr Pontypandy"),
+         ("town-swansea.html", "Swansea", "Abertawe"), ("story-cartoons-made-in-wales.html", "The cartoons made in Wales", "Y cartwnau a wnaed yng Nghymru")],
   en=TITLE, cy=TITLE_CY,
   sumEn="John Sparkes was a bank clerk at Mumbles and a teacher in Bicester before he made people laugh. He gave Wales Siadwel, Barry Welsh and Hugh Pugh of Fishguard, and he gave Peppa Pig her narrator, Fireman Sam his voice and Shaun the Sheep’s farmer his grunts.",
   sumCy="Bu John Sparkes yn glerc banc yn y Mwmbwls ac yn athro yn Bicester cyn iddo wneud i bobl chwerthin. Rhoddodd Siadwel, Barry Welsh a Hugh Pugh Abergwaun i Gymru, ac ef yw adroddwr Peppa Pig, llais Fireman Sam a’r Ffermwr sy’n rhochian yn Shaun the Sheep.",
