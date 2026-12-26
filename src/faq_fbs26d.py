@@ -1,0 +1,25 @@
+"""FAQ for the 26 December batch of Facebook pages, writer d (src/lr_agatha_christie_wales.py)."""
+FAQ = {
+    "story-agatha-christie-wales.html": [
+        ("What was Agatha Christie’s connection with Wales?",
+         "Her daughter Rosalind married Hubert Prichard of Pwll-y-wrach, Colwinston, in 1940. Their son Mathew, her only grandchild, grew up there, and she was a frequent visitor.",
+         "Beth oedd cysylltiad Agatha Christie â Chymru?",
+         "Priododd ei merch Rosalind Hubert Prichard o Bwll-y-wrach, Tregolwyn, yn 1940. Yno y magwyd eu mab Mathew, ei hunig ŵyr, ac ymwelai hi’n aml."),
+        ("Which Agatha Christie book was inspired by the Vale of Glamorgan?",
+         "Endless Night, published in 1967. It is dedicated to Nora Prichard, Mathew’s other grandmother, who told her about a cursed field near Pentre Meyrick.",
+         "Pa lyfr gan Agatha Christie a ysbrydolwyd gan Fro Morgannwg?",
+         "Endless Night, a gyhoeddwyd yn 1967. Cyflwynwyd ef i Nora Prichard, mam-gu arall Mathew, a soniodd wrthi am gae dan felltith ger Pentre Meyrick."),
+        ("Which Agatha Christie books have scenes in Wales?",
+         "Jane Finn hides her papers in a cliff near Holyhead in The Secret Adversary (1922), and Why Didn’t They Ask Evans? (1934) begins at Marchbolt, an invented town on the Welsh coast.",
+         "Pa lyfrau gan Agatha Christie sydd â golygfeydd yng Nghymru?",
+         "Mae Jane Finn yn cuddio’i phapurau mewn clogwyn ger Caergybi yn The Secret Adversary (1922), ac yn Marchbolt, tref ddychmygol ar arfordir Cymru, y dechreua Why Didn’t They Ask Evans? (1934)."),
+        ("Where was Why Didn’t They Ask Evans? filmed in Wales?",
+         "In Gower. The 2022 series by Hugh Laurie used Three Cliffs Bay, Pennard Castle and Pennard golf course.",
+         "Ble yng Nghymru y ffilmiwyd Why Didn’t They Ask Evans?",
+         "Ym Mhenrhyn Gŵyr. Defnyddiodd cyfres 2022 Hugh Laurie Fae’r Tri Chlogwyn, Castell Pennard a chwrs golff Pennard."),
+        ("How does The Mousetrap help Wales?",
+         "Agatha Christie gave the rights to her grandson Mathew Prichard for his ninth birthday. In 1995 he set up the Colwinston Charitable Trust with its earnings, and about four fifths of the grants go to Wales.",
+         "Sut mae The Mousetrap yn helpu Cymru?",
+         "Rhoddodd Agatha Christie yr hawliau i’w hŵyr Mathew Prichard ar ei ben-blwydd yn naw oed. Yn 1995 sefydlodd ef Ymddiriedolaeth Elusennol Colwinston â’r enillion, ac i Gymru yr â tua phedair rhan o bump o’r grantiau."),
+    ],
+}

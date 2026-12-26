@@ -790,6 +790,7 @@ LONG["town-aberystwyth"] = dict(rich=True, en=[
     "-> place-nanteos.html | Nanteos",
     "## Visiting",
     "The cliff railway up Constitution Hill opened on 1 August 1896. It cost £60,000 and climbs 400 feet, and it is the only railway of its kind built in Wales and the second longest in Britain.[[cite:g02-cadw-clifrailway]]",
+    "-> story-aberystwyth-storm-1938.html | Aberystwyth’s great storm of 1938",
 ], cy=[
     "Mae Aberystwyth, lle mae’r Rheidol a’r Ystwyth yn cyrraedd Bae Ceredigion, yn gartref i Lyfrgell Genedlaethol Cymru ac i’r coleg a dalodd pobl Cymru amdano eu hunain.[[cite:g02-aber-history,pi-sjw-dwb,g02-coflein-pendinas]]",
     "|| Bryngaer Pen Dinas | y fwyaf yng Ngheredigion[[cite:g02-coflein-pendinas]]",
@@ -812,6 +813,7 @@ LONG["town-aberystwyth"] = dict(rich=True, en=[
     "-> place-nanteos.html | Nanteos",
     "## Ymweld",
     "Agorodd y rheilffordd glogwyn i fyny Craig Glais ar 1 Awst 1896. Costiodd £60,000 ac mae’n dringo 400 troedfedd, a hi yw’r unig reilffordd o’i bath a godwyd yng Nghymru a’r ail hiraf ym Mhrydain.[[cite:g02-cadw-clifrailway]]",
+    "-> story-aberystwyth-storm-1938.html | Storm fawr Aberystwyth, 1938",
 ])
 LONG["town-cardigan"] = dict(rich=True, en=[
     "Cardigan, Aberteifi, stands where the tidal Teifi parts Ceredigion from Pembrokeshire. Here the Lord Rhys rebuilt the castle in stone and held the first recorded eisteddfod.[[cite:g02-cardigancastle-history,g02-brut-cardigan]]",

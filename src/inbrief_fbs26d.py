@@ -1,0 +1,8 @@
+"""In Brief boxes for the 26 December batch of Facebook pages, writer d (src/lr_agatha_christie_wales.py)."""
+BRIEF = {
+    "story-agatha-christie-wales.html": dict(
+        en="Agatha Christie’s link with Wales was her family. Her only child, Rosalind, married Hubert Prichard of Pwll-y-wrach, Colwinston, in the Vale of Glamorgan, in 1940, and Christie often stayed there with her grandson Mathew. His other grandmother, Nora Prichard, told her about a cursed field near Pentre Meyrick, which became Endless Night (1967). The Secret Adversary (1922) has scenes at Holyhead, and Why Didn’t They Ask Evans? (1934) begins on the Welsh coast. She gave Mathew the rights to The Mousetrap, and since 1995 its earnings have helped the arts in Wales through the Colwinston Charitable Trust.",
+        cy="Ei theulu oedd cysylltiad Agatha Christie â Chymru. Priododd Rosalind, ei hunig blentyn, Hubert Prichard o Bwll-y-wrach, Tregolwyn, ym Mro Morgannwg, yn 1940, ac arhosai Christie yno’n aml gyda’i hŵyr Mathew. Ei fam-gu arall, Nora Prichard, a soniodd wrthi am gae dan felltith ger Pentre Meyrick, a drodd yn Endless Night (1967). Mae golygfeydd yng Nghaergybi yn The Secret Adversary (1922), ac ar arfordir Cymru y dechreua Why Didn’t They Ask Evans? (1934). Rhoddodd hawliau The Mousetrap i Mathew, ac ers 1995 mae ei henillion wedi helpu’r celfyddydau yng Nghymru drwy Ymddiriedolaeth Elusennol Colwinston.",
+        about=dict(jobTitle=None, events=[("The Mousetrap opens in the West End", "1952-11-25", "London"), ("Agatha Christie dies", "1976-01-12", "England")],
+                   alternateName=["Agatha Christie’s Welsh links", "Agatha Christie and Pwllywrach", "Agatha Christie Colwinston"], homeLocation=None)),
+}
