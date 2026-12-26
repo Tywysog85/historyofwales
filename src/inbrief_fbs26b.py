@@ -1,0 +1,13 @@
+"""In Brief boxes for the 11 January Facebook pages (src/lr_leslie_dilley.py, src/lr_barry_flanagan.py)."""
+BRIEF = {
+    "story-leslie-dilley-star-wars-oscars.html": dict(
+        en="Leslie Dilley, known as Les, was born at Pontygwaith in the Rhondda on 11 January 1941 and became a plasterer’s apprentice at a film studio at fifteen. As an art director he won Oscars for Star Wars and for Raiders of the Lost Ark, and was nominated for Alien, The Empire Strikes Back and The Abyss. He was responsible for R2-D2 on the set, and it was he who persuaded Kenny Baker to play the robot. BAFTA Cymru honoured him in 2020. He died in 2025.",
+        cy="Ym Mhont-y-gwaith yn y Rhondda y ganed Leslie Dilley, neu Les, ar 11 Ionawr 1941, a daeth yn brentis plastrwr mewn stiwdio ffilm yn bymtheg oed. Yn gyfarwyddwr celf enillodd Oscars am Star Wars ac am Raiders of the Lost Ark, a’i enwebu am Alien, The Empire Strikes Back a The Abyss. Ef oedd yn gyfrifol am R2-D2 ar y set, ac ef a berswadiodd Kenny Baker i chwarae’r robot. Anrhydeddwyd ef gan BAFTA Cymru yn 2020. Bu farw yn 2025.",
+        about=dict(jobTitle="Art director and production designer", events=[("Leslie Dilley is born", "1941-01-11", "Rhondda")],
+                   alternateName=["Les Dilley", "Ivor Leslie Dilley", "Star Wars art director from the Rhondda"], homeLocation=None)),
+    "story-barry-flanagan-hare-sculptor.html": dict(
+        en="Barry Flanagan, the sculptor of hares, was born at Prestatyn on 11 January 1941, to Irish parents who worked in the theatre. He first became known in the 1960s for sculptures of sand, rope and sacking. In 1979 he cast a leaping hare in bronze, after reading The Leaping Hare by George Ewart Evans of Abercynon and David Thomson. His hares have stood on Park Avenue in New York and O’Connell Street in Dublin. He represented Britain at Venice in 1982, and died in Ibiza in 2009.",
+        cy="Ym Mhrestatyn, ar 11 Ionawr 1941, y ganed Barry Flanagan, cerflunydd yr ysgyfarnogod, i rieni o Wyddelod a weithiai yn y theatr. Daeth i sylw gyntaf yn y 1960au am gerfluniau o dywod, rhaff a sachau. Yn 1979 castiodd ysgyfarnog yn llamu mewn efydd, wedi darllen The Leaping Hare gan George Ewart Evans o Abercynon a David Thomson. Bu ei ysgyfarnogod yn sefyll ar Park Avenue yn Efrog Newydd ac O’Connell Street yn Nulyn. Cynrychiolodd Brydain yn Fenis yn 1982, a bu farw yn Ibiza yn 2009.",
+        about=dict(jobTitle="Sculptor", events=[("Barry Flanagan is born", "1941-01-11", "Prestatyn")],
+                   alternateName=["Barry Flanagan RA", "The hare sculptor", "Welsh-born sculptor of bronze hares"], homeLocation=None)),
+}

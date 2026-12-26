@@ -1,0 +1,25 @@
+"""FAQ for the 26 December batch of Facebook pages, writer c (src/lr_cardiff_trolleybus.py)."""
+FAQ = {
+    "story-cardiff-last-trolleybus-1970.html": [
+        ("When did the last trolleybus run in Cardiff?",
+         "On 11 January 1970, after three trolleybuses had made farewell runs. Number 262 was the last into the Newport Road depot, and the power was then switched off. It was the last trolleybus in Wales.",
+         "Pryd y rhedodd y bws troli olaf yng Nghaerdydd?",
+         "Ar 11 Ionawr 1970, wedi i dri bws troli fynd ar deithiau ffarwél. Rhif 262 oedd yr olaf i mewn i ddepo Heol Casnewydd, ac yna diffoddwyd y trydan. Hwn oedd bws troli olaf Cymru."),
+        ("When did trolleybuses start in Cardiff?",
+         "On St David’s Day, 1 March 1942, between Wood Street and Clarence Road. The first ones were painted wartime grey. The route was carried on to Llandaff Fields on 8 November 1942.",
+         "Pryd y dechreuodd bysiau troli yng Nghaerdydd?",
+         "Ar Ddydd Gŵyl Dewi, 1 Mawrth 1942, rhwng Stryd Wood a Heol Clarence. Llwyd rhyfel oedd lliw’r rhai cyntaf. Estynnwyd y llwybr i Gaeau Llandaf ar 8 Tachwedd 1942."),
+        ("How much did it cost to ride on a Cardiff trolleybus?",
+         "One old penny for any distance, dropped into a clear box on the way in, with no ticket and no change. Ticket machines came in on 12 November 1950.",
+         "Faint oedd pris taith ar fws troli yng Nghaerdydd?",
+         "Un hen geiniog am unrhyw bellter, wedi ei gollwng i flwch clir wrth fynd i mewn, heb docyn na newid. Daeth peiriannau tocynnau ar 12 Tachwedd 1950."),
+        ("Which other places in Wales had trolleybuses?",
+         "Aberdare from January 1914, the Rhondda from December 1914 to March 1915, Pontypridd from 1930 to 1957, and Llanelli from 1932 to 1952.",
+         "Pa leoedd eraill yng Nghymru oedd â bysiau troli?",
+         "Aberdâr o fis Ionawr 1914, y Rhondda o fis Rhagfyr 1914 hyd fis Mawrth 1915, Pontypridd o 1930 hyd 1957, a Llanelli o 1932 hyd 1952."),
+        ("Where can you see a Cardiff trolleybus today?",
+         "Four survive. Numbers 243 and 262 are being restored by volunteers in Broad Street, Barry, who welcome visitors. Number 203 is at the Trolleybus Museum at Sandtoft in Lincolnshire, and number 215 is in the national museum’s store at Nantgarw.",
+         "Ble mae gweld bws troli o Gaerdydd heddiw?",
+         "Mae pedwar ar ôl. Mae gwirfoddolwyr yn adfer rhifau 243 a 262 yn Broad Street, y Barri, ac yn croesawu ymwelwyr. Mae rhif 203 yn y Trolleybus Museum yn Sandtoft, Swydd Lincoln, a rhif 215 yn storfa’r amgueddfa genedlaethol yn Nantgarw."),
+    ],
+}

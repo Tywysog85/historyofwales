@@ -568,31 +568,31 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 - [x] Two Cross-Incised Stones in St Digain's Churchyard, Llangernyw (Llangernyw; Cross-marked stone; SAM DE161; 53.19209,-3.68513) [B]
 
 ### Denbighshire
-- [ ] Blaen-y-Cwm Inscribed Stone (Now in Llandrillo Church) (Llandrillo; Inscribed Stone; SAM ME066; 52.92230,-3.43791) [A]
-- [ ] Churchyard Cross, St Meugan's Church (Llanbedr Dyffryn Clwyd; Cross; SAM DE188; 53.10995,-3.28612) [B]
-- [ ] Corwen Churchyard Cross (Corwen; Cross; SAM ME052; 52.97997,-3.37359) [B]
-- [ ] Criccin Cross (Rhuddlan; Cross shaft; SAM FL102; 53.28259,-3.43959) [A]
-- [ ] Derwen Cross (Derwen; Cross; SAM DE162; 53.04560,-3.38831) [A]
+- [x] Blaen-y-Cwm Inscribed Stone (Now in Llandrillo Church) (Llandrillo; Inscribed Stone; SAM ME066; 52.92230,-3.43791) [A]
+- [x] Churchyard Cross, St Meugan's Church (Llanbedr Dyffryn Clwyd; Cross; SAM DE188; 53.10995,-3.28612) [B]
+- [x] Corwen Churchyard Cross (Corwen; Cross; SAM ME052; 52.97997,-3.37359) [B]
+- [x] Criccin Cross (Rhuddlan; Cross shaft; SAM FL102; 53.28259,-3.43959) [A]
+- [x] Derwen Cross (Derwen; Cross; SAM DE162; 53.04560,-3.38831) [A]
 
 ### Flintshire
-- [ ] Downing Hall Inscribed Stone (now in Whitford Church) (Whitford; Inscribed Stone; SAM FL013; 53.29367,-3.28263) [A]
-- [ ] Maen Achwyfan Cross (Whitford; Cross; SAM FL005; 53.29866,-3.30854) [A]
-- [ ] Trelawnyd Churchyard Cross (Trelawnyd and Gwaenysgor; Cross; SAM FL115; 53.30567,-3.36848) [B]
+- [x] Downing Hall Inscribed Stone (now in Whitford Church) (Whitford; Inscribed Stone; SAM FL013; 53.29367,-3.28263) [A]
+- [x] Maen Achwyfan Cross (Whitford; Cross; SAM FL005; 53.29866,-3.30854) [A]
+- [x] Trelawnyd Churchyard Cross (Trelawnyd and Gwaenysgor; Cross; SAM FL115; 53.30567,-3.36848) [B]
 
 ### Gwynedd
 - [x] Cross Inscribed Stone Near Capel Uchaf (Clynnog; Cross-marked stone; SAM CN213; 53.02303,-4.34163) [B] /en/places/bachwen-and-the-monuments-of-clynnog (shared page)
 - [ ] Cross Slab Built into Farm Building Ty'n-y-Cae (Nefyn; Cross-marked stone; SAM CN180; 52.94042,-4.51264) [B]
 - [ ] Cross-Incised Stone in Llangybi Churchyard (Llanystumdwy; Cross-marked stone; SAM CN100; 52.94471,-4.34020) [B]
-- [ ] Cross-Inscribed Stone in the Chapel, Bardsey Island (Aberdaron; Cross-marked stone; SAM CN141; 52.76408,-4.78681) [B]
+- [x] Cross-Inscribed Stone in the Chapel, Bardsey Island (Aberdaron; Cross-marked stone; SAM CN141; 52.76408,-4.78681) [B]
 - [ ] Early Christian Inscribed Stone in the Churchyard, Llanaelhaearn (Llanaelhaearn; Inscribed Stone; SAM CN084; 52.97639,-4.40405) [B]
 - [ ] Gesail Gyfarch Inscribed Stone (Dolbenmaen; Inscribed Stone; SAM CN019; 52.95284,-4.17455) [A]
 - [ ] Inscribed Stone in Llanfihangel Traethau Churchyard (Talsarnau; Inscribed Stone; SAM ME050; 52.89753,-4.09024) [B]
-- [ ] Inscribed Stone in St Cian's Churchyard, Llangian (Llanengan; Inscribed Stone; SAM CN087; 52.83095,-4.53133) [B]
-- [ ] Inscribed Stone in the Chapel, Bardsey Island (Aberdaron; Inscribed Stone; SAM CN142; 52.76409,-4.78680) [B]
+- [x] Inscribed Stone in St Cian's Churchyard, Llangian (Llanengan; Inscribed Stone; SAM CN087; 52.83095,-4.53133) [B]
+- [x] Inscribed Stone in the Chapel, Bardsey Island (Aberdaron; Inscribed Stone; SAM CN142; 52.76409,-4.78680) [B]
 - [ ] Llystyn Gwyn Inscribed Stone (Dolbenmaen; Inscribed Stone; SAM CN021; 52.98554,-4.26259) [A]
 - [ ] Part of Inscribed Stone Built into Wall of Churchyard (Llanaelhaearn; Inscribed Stone; SAM CN085; 52.97628,-4.40409) [B]
-- [ ] The Senacus Stone (formerly in Tudweiliog, Dwyfor) (Aberdaron; Inscribed Stone; SAM CN089; 52.80391,-4.71132) [A]
-- [ ] The Veracius Stone (formerly in Tudweiliog, Dwyfor) (Aberdaron; Inscribed Stone; SAM CN090; 52.80391,-4.71130) [A]
+- [x] The Senacus Stone (formerly in Tudweiliog, Dwyfor) (Aberdaron; Inscribed Stone; SAM CN089; 52.80391,-4.71132) [A]
+- [x] The Veracius Stone (formerly in Tudweiliog, Dwyfor) (Aberdaron; Inscribed Stone; SAM CN090; 52.80391,-4.71130) [A]
 - [ ] Tymawr Cross-Incised Stone (Pistyll; Cross-marked stone; SAM CN101; 52.94732,-4.50235) [A]
 
 ### Isle of Anglesey

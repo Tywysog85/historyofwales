@@ -171,7 +171,8 @@ P_EN = _own([a for a, b in _T])
 P_CY = _own([b for a, b in _T])
 
 STORY = dict(id="gary-jones-stargate-actor", era="modern", art="book", mins=11, figs=FIGS, people=[], places=[],
-  links=[("town-swansea.html", "Swansea", "Abertawe"), ("story-alan-david-actor.html", "Alan David of Merthyr", "Alan David o Ferthyr")],
+  links=[("story-leslie-dilley-star-wars-oscars.html", "Leslie Dilley, who took R2-D2 to the desert", "Leslie Dilley, a aeth ag R2-D2 i’r anialwch"),
+         ("town-swansea.html", "Swansea", "Abertawe"), ("story-alan-david-actor.html", "Alan David of Merthyr", "Alan David o Ferthyr")],
   en=TITLE, cy=TITLE_CY,
   sumEn="Gary Jones was born in Swansea and learned the longest word in Wales from his mother. For ten years he was Walter Harriman, the man at the desk in Stargate SG-1 who called out the chevrons. The story of a comedian who became known around the world by keeping a straight face.",
   sumCy="Yn Abertawe y ganed Gary Jones, a chan ei fam y dysgodd air hwyaf Cymru. Am ddeng mlynedd ef oedd Walter Harriman, y dyn wrth y ddesg yn Stargate SG-1 a alwai’r chevronau. Hanes digrifwr a ddaeth yn adnabyddus ledled y byd drwy gadw wyneb syth.",

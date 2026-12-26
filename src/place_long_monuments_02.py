@@ -622,6 +622,8 @@ LONG["cefnamwlch-coetan-arthur"] = _page([
      "-> place-kings-quoit-manorbier.html | Coetan y Brenin, Maenorbŷr"),
     ("-> person-arthur.html | King Arthur",
      "-> person-arthur.html | Y Brenin Arthur"),
+    ("-> place-inscribed-stones-of-bardsey-llangian-and-aberdaron.html | Inscribed Stones of Bardsey, Llangian and Aberdaron",
+     "-> place-inscribed-stones-of-bardsey-llangian-and-aberdaron.html | Cerrig Arysgrifenedig Enlli, Llangian ac Aberdaron"),
 ])
 
 

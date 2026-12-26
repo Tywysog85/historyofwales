@@ -1,0 +1,8 @@
+"""In Brief box for the 26 December batch of Facebook pages, writer c (src/lr_cardiff_trolleybus.py)."""
+BRIEF = {
+    "story-cardiff-last-trolleybus-1970.html": dict(
+        en="Trolleybuses, electric buses fed from overhead wires, ran in Cardiff from St David’s Day, 1 March 1942, until 11 January 1970. They took over from the city’s trams, and for years one old penny, dropped in a box, paid for a journey of any length. At its largest the system had 79 vehicles and 14 routes, with the last extension reaching Ely in 1955. Aberdare, the Rhondda, Pontypridd and Llanelli had trolleybuses too, but Cardiff’s were the last in Wales. The final one into the Newport Road depot was number 262, bought by local enthusiasts, and volunteers in Barry are restoring it today.",
+        cy="Bu bysiau troli, bysiau trydan a fwydid o wifrau uwchben, yn rhedeg yng Nghaerdydd o Ddydd Gŵyl Dewi, 1 Mawrth 1942, hyd 11 Ionawr 1970. Cymerasant le tramiau’r ddinas, ac am flynyddoedd talai un hen geiniog, a ollyngid i flwch, am daith o unrhyw hyd. Ar ei fwyaf roedd gan y system 79 o gerbydau a 14 o lwybrau, a’r estyniad olaf yn cyrraedd Trelái yn 1955. Bu bysiau troli yn Aberdâr, y Rhondda, Pontypridd a Llanelli hefyd, ond rhai Caerdydd oedd yr olaf yng Nghymru. Rhif 262, a brynwyd gan selogion lleol, oedd yr olaf i mewn i ddepo Heol Casnewydd, ac mae gwirfoddolwyr yn y Barri yn ei adfer heddiw.",
+        about=dict(jobTitle=None, events=[("Cardiff’s trolleybuses begin", "1942-03-01", "Cardiff"), ("The last trolleybus in Wales", "1970-01-11", "Cardiff")],
+                   alternateName=["Cardiff trolleybuses", "Trolleybuses in Cardiff", "Cardiff trolleybus 262", "Cardiff Corporation trolleybuses"], homeLocation=None)),
+}
