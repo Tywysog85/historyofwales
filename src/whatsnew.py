@@ -11,6 +11,8 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-26", "New Page: Gus Risman", "Tudalen Newydd: Gus Risman", "The boy from Tiger Bay who captained Wales and Great Britain, led the 1946 Indomitables to the Ashes and lifted the Challenge Cup at Wembley at forty-one.", "Y bachgen o Tiger Bay a fu’n gapten Cymru a Phrydain Fawr, a arweiniodd yr Indomitables at y Lludw yn 1946 ac a gododd y Gwpan Her yn Wembley yn un a deugain oed.", "person-gus-risman.html"),
+    ("2026-12-26", "New Page: J. J. Williams", "Tudalen Newydd: J. J. Williams", "The sprinter from Nantyffyllon who ran for Wales at the 1970 Commonwealth Games, then won two Grand Slams on the wing for Wales and scored four Test tries for the unbeaten 1974 Lions.", "Y sbrintiwr o Nantyffyllon a redodd dros Gymru yng Ngemau’r Gymanwlad 1970, ac wedyn a enillodd ddwy Gamp Lawn ar yr asgell i Gymru a sgorio pedwar cais prawf i Lewod di-guro 1974.", "person-jj-williams.html"),
     ("2026-12-26", "Goose Blood Tart, the Christmas Treat of Four Montgomeryshire Villages", "Cacen Waed Gwyddau, Danteithfwyd Nadolig Pedwar Pentref ym Maldwyn",
      "A new long read: the sweet Christmas tart of Trefeglwys, Staylittle, Llanbrynmair and Llangurig, made with goose blood, currants and golden syrup and found nowhere else in Wales, with the recipe, the geese that paid the rent and the goose that broke a man out of prison.",
      "Darn hir newydd: cacen Nadolig felys Trefeglwys, Penffordd-las, Llanbryn-mair a Llangurig, o waed gwyddau, cyrens a thriog melyn, na chafwyd mohoni yn unman arall yng Nghymru, gyda’r rysáit, y gwyddau a dalai’r rhent a’r ŵydd a ryddhaodd ddyn o’r carchar.",

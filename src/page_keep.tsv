@@ -2483,7 +2483,7 @@ cy/oesoedd/glyndwr	16919	104	0	0	9	565	113	1	46	79
 cy/oesoedd/industrial	14893	220	0	0	6	132	260	1	13	17
 cy/oesoedd/kings	5512	85	0	0	7	0	108	1	0	0
 cy/oesoedd/medieval	10039	115	0	0	10	9	286	1	1	1
-cy/oesoedd/modern	14191	251	0	0	7	9	285	1	1	1
+cy/oesoedd/modern	14311	253	0	0	7	9	287	1	1	1
 cy/oesoedd/revival	7450	118	0	0	4	0	133	1	0	0
 cy/oesoedd/roman	13914	80	1	0	5	459	75	1	54	53
 cy/oesoedd/saints	27224	392	0	0	7	0	419	1	0	0
@@ -2858,6 +2858,7 @@ cy/pobl/gruffudd-ap-rhys	8421	38	0	0	5	317	72	1	31	45
 cy/pobl/gruffudd-llwyd	4402	24	0	0	5	203	16	1	39	15
 cy/pobl/gruffudd-young	6923	33	1	0	6	369	19	1	57	37
 cy/pobl/gruffydd-robert	3041	25	0	0	4	96	16	1	21	6
+cy/pobl/gus-risman	7158	30	4	0	1	588	18	1	70	79
 cy/pobl/guto-r-glyn	5325	31	1	0	3	192	33	1	15	29
 cy/pobl/gutun-owain	4741	33	0	0	3	138	39	1	15	17
 cy/pobl/gwalchmai	7605	41	0	0	5	205	87	1	28	22
@@ -2906,7 +2907,7 @@ cy/pobl/gwyndaf-hen	7516	22	0	0	1	314	6	1	39	38
 cy/pobl/gwynen	5041	25	0	0	1	223	9	1	32	24
 cy/pobl/gwyneth-jones	6035	27	2	0	7	415	18	1	58	50
 cy/pobl/gwyneth-lewis	4092	24	0	0	1	321	18	1	33	44
-cy/pobl/gwynfor-evans	8431	49	4	0	1	441	40	1	54	56
+cy/pobl/gwynfor-evans	8450	49	4	0	1	441	41	1	54	56
 cy/pobl/gwynhoedl	3783	17	0	0	1	170	14	1	19	22
 cy/pobl/gwynin	3743	15	1	0	1	159	14	1	18	20
 cy/pobl/gwynio	3152	15	0	0	1	167	13	1	20	20
@@ -2997,6 +2998,7 @@ cy/pobl/jim-driscoll	6550	22	1	0	3	581	16	1	65	80
 cy/pobl/jim-griffiths	3317	28	1	0	1	103	21	1	23	6
 cy/pobl/jim-sullivan	6916	31	4	0	1	556	17	1	52	85
 cy/pobl/jimmy-wilde	8096	32	1	0	2	553	19	1	64	74
+cy/pobl/jj-williams	7841	32	5	0	1	492	17	1	46	75
 cy/pobl/joe-calzaghe	8539	24	0	0	2	631	27	1	66	85
 cy/pobl/joe-cordina	4661	22	3	0	1	279	18	1	47	28
 cy/pobl/john-ap-john	4453	23	0	0	4	148	17	1	19	17
@@ -4002,7 +4004,7 @@ cy/trefi/bala	6986	35	0	0	4	337	23	1	44	39
 cy/trefi/bangor	6332	39	0	0	4	225	27	1	36	22
 cy/trefi/bargoed	4976	28	0	0	4	184	18	1	36	13
 cy/trefi/barmouth	5838	26	0	0	4	239	16	1	40	21
-cy/trefi/barry	7758	41	0	0	4	382	21	1	49	42
+cy/trefi/barry	7828	42	0	0	4	382	22	1	49	42
 cy/trefi/beaumaris	8043	43	0	0	4	321	17	1	49	32
 cy/trefi/beddgelert	7913	27	1	0	4	329	18	1	47	34
 cy/trefi/bethesda	6729	36	0	0	4	391	25	1	47	46
@@ -4266,7 +4268,7 @@ en/ages/glyndwr	18174	104	0	0	9	574	113	1	47	80
 en/ages/industrial	15125	220	0	0	6	132	260	1	13	17
 en/ages/kings	5791	85	0	0	7	0	108	1	0	0
 en/ages/medieval	10532	115	0	0	10	9	286	1	1	1
-en/ages/modern	14130	251	0	0	7	9	285	1	1	1
+en/ages/modern	14241	253	0	0	7	9	287	1	1	1
 en/ages/revival	7691	118	0	0	4	9	133	1	1	1
 en/ages/roman	14461	80	1	0	5	459	75	1	54	53
 en/ages/saints	29429	392	0	0	7	0	419	1	0	0
@@ -6414,6 +6416,7 @@ en/people/gruffudd-ap-rhys	9332	38	0	0	5	317	72	1	31	45
 en/people/gruffudd-llwyd	4610	24	0	0	5	203	16	1	39	15
 en/people/gruffudd-young	7497	33	1	0	6	369	19	1	57	37
 en/people/gruffydd-robert	3239	25	0	0	4	96	16	1	21	6
+en/people/gus-risman	7623	30	4	0	1	588	18	1	70	79
 en/people/guto-r-glyn	5954	31	1	0	3	192	33	1	15	29
 en/people/gutun-owain	5316	33	0	0	3	138	39	1	15	17
 en/people/gwalchmai	7966	41	0	0	5	205	87	1	28	22
@@ -6462,7 +6465,7 @@ en/people/gwyndaf-hen	7914	22	0	0	1	314	6	1	39	38
 en/people/gwynen	5722	25	0	0	1	223	9	1	32	24
 en/people/gwyneth-jones	6150	27	2	0	7	415	18	1	58	50
 en/people/gwyneth-lewis	4269	24	0	0	1	321	18	1	33	44
-en/people/gwynfor-evans	8771	49	4	0	1	441	40	1	54	56
+en/people/gwynfor-evans	8790	49	4	0	1	441	41	1	54	56
 en/people/gwynhoedl	4005	17	0	0	1	170	14	1	19	22
 en/people/gwynin	3928	15	1	0	1	159	14	1	18	20
 en/people/gwynio	3409	15	0	0	1	167	13	1	20	20
@@ -6553,6 +6556,7 @@ en/people/jim-driscoll	6672	22	1	0	3	581	16	1	65	80
 en/people/jim-griffiths	3438	28	1	0	1	103	21	1	23	6
 en/people/jim-sullivan	7028	31	4	0	1	556	17	1	52	85
 en/people/jimmy-wilde	8145	32	1	0	2	553	19	1	64	74
+en/people/jj-williams	7791	32	5	0	1	492	17	1	46	75
 en/people/joe-calzaghe	8557	24	0	0	2	631	27	1	66	85
 en/people/joe-cordina	4727	22	3	0	1	279	18	1	47	28
 en/people/john-ap-john	4594	23	0	0	4	148	17	1	19	17
@@ -8231,7 +8235,7 @@ en/towns/bala	7408	35	0	0	4	337	23	1	44	39
 en/towns/bangor	6707	39	0	0	4	225	27	1	36	22
 en/towns/bargoed	5393	28	0	0	4	184	18	1	36	13
 en/towns/barmouth	6391	26	0	0	4	239	16	1	40	21
-en/towns/barry	7946	41	0	0	4	382	21	1	49	42
+en/towns/barry	8009	42	0	0	4	382	22	1	49	42
 en/towns/beaumaris	8405	43	0	0	4	321	17	1	49	32
 en/towns/beddgelert	8444	27	1	0	4	329	18	1	47	34
 en/towns/bethesda	7375	36	0	0	4	391	25	1	47	46

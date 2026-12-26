@@ -2338,6 +2338,7 @@ cy/pobl/gruffudd-ap-rhys	p6a17379f pb035bd61 s16aab3ee s1e094d17 s462ef52b s4e61
 cy/pobl/gruffudd-llwyd	pff4f493e s0c339622 s2aea19e7 s346af814 s42e2bbf7 s4d9a074b s5b938abe s6083f557 s7d5fa4e3 s7de5c59b s82135e17 s90eb0869 sada4bc00 sddbd61aa
 cy/pobl/gruffudd-young	p17c52e61 p4f9902b8 p625d5727 p76c0d1fb s120a50da s151db7f5 s22f2304c s310c5a4f s46f145cd s56c4a8ad s631490df s70d93f85 s7ba2851e s982b9ba3 s9ea2200a sa3d72dd6 sa557718e sb36a460b sc815367e sd4e351e8 sdb413572 sdcad2206 seb93a052 sef4b9427 sfaf0c1e4 sfb711353
 cy/pobl/gruffydd-robert	p5f972012 s4e80fce5 s5210ac4d s8a1ac0e6 sd82a1c37
+cy/pobl/gus-risman	p0a8c1403 p38b77ca6 p4aee776a pea9fb1af s040a407f s07db8ef2 s0acc6626 s0c2a9fc7 s19f980a5 s2fd07583 s60cc11b2 s83fee286 s9d7cbcf6 sb170b6fd sd70673fb sd944a8c5 se25b6147 se2d43e98 sf621a810
 cy/pobl/guto-r-glyn	pc497aa2f s14031a5d s201310ed s251a5421 s283c9d00 s29f7fcd4 s2f77f5bb s31fb82e9 s344b98dd s4a3fe249 s78a3efec s93d44b8f sc31c089e sc7e9800f sdffd8a5b sf6ccea54 sfb3631fe
 cy/pobl/gutun-owain	p4eeeae75 s22d047a8 s29f7fcd4 s2f389fc0 s58ec5724 s6798e257 s7ef4c499 s99676b8d sac161bdb safa0ba03 se274ddf4 se3d81382 sf0396524
 cy/pobl/gwalchmai	p6bc8e58f pbf4933ef pf8d6be90 s17943287 s225818aa s393df488 s587946cb s5b0d2f09 s5d4ae779 s64691647 s7090068a s8ed8b3da saec86048 sbd093165 sbd54d00f scb604a97 sce34fcba sd7f8e04b
@@ -2477,6 +2478,7 @@ cy/pobl/jim-driscoll	p9efc6270 pab1ead2e s074d635e s19b2dc9b s214b2f21 s28b212ad
 cy/pobl/jim-griffiths	pf0529b32 s33d944ef s3e21d126 sa9c77f0a sec7d2740
 cy/pobl/jim-sullivan	p12c9abc7 p60e24200 pd3d36fa2 s0d34fb82 s2dd177bd s471da1e8 s4afd373a s52f2d6ae s65099b68 s76d8c4d6 s77e77a90 s85b3e723 s933af505 s98911337 s9b1e5d29 sb01c6a94 sb15034f4 sd6a5964b see9e24ab sfc4e66a7
 cy/pobl/jimmy-wilde	p2ef649c9 p6c1deb66 p96cae6b3 pe6ff0958 s1031be8a s312475bc s3531801a s4f85fde1 s538eee0b s696d6372 s8a977890 s981cf35e s9fe421ff sa9e53a6b sb465dad9 sc0f69d14 scbbb3e7d sd3c5d20b sddba1d5e sed1e917f
+cy/pobl/jj-williams	p40de8a8b p853b36af p9d9d2f37 s06194887 s51b58264 s5d7323e1 s703bc3c4 s88a80e52 s89c801d1 s8ac9450e sa378047b sbed7d407 sc2fa17a3 se86b902a sf73277b7 sfd634314
 cy/pobl/joe-calzaghe	pa15d2dc0 pa6136a54 pc5622633 s001aa37e s00c103a9 s015a2d47 s0c3f73b3 s1031be8a s1954a852 s2063e89c s3113fef5 s3531801a s386431d6 s3e1bdadb s4f85fde1 s4f9e8070 s56ce0db8 s57823d3a s5f97a420 s6108af69 s6f474ef8 s7f9c392b s80f50a2c s919647d2 s97f97193 s9b4d3394 s9d65af96 sa2ffbba6 sa9e53a6b saaa10e8a sad14eed4 sbba8b0da sc0f69d14 scae553e4 scbbb3e7d sd104983c sd2e5ee0c sd3c4c6de sd3c5d20b sdb673600 sdde6e233 se579bfb6 se809ee66 sf27e6dbf sfdd6a7a4
 cy/pobl/joe-cordina	p34450cef p43ca8fe9 s43b4883f s50c97789 s5f598de2 s70225fac s75b32cee s9959be79 safc787d6 se7111c00 sf06f1fff
 cy/pobl/john-ap-john	pe446bc1c s1fb3b964 s3ee101b2 s4fa4822f s80ce80b5 sa047fa3c sa5299d98 scfeb573f sd43b8df1 sd9b88946 sdc09663c sf6d2a261
@@ -5376,6 +5378,7 @@ en/people/gruffudd-ap-rhys	p6a17379f pb035bd61 s16aab3ee s1e094d17 s462ef52b s4e
 en/people/gruffudd-llwyd	pff4f493e s0c339622 s2aea19e7 s346af814 s42e2bbf7 s4d9a074b s5b938abe s6083f557 s7d5fa4e3 s7de5c59b s82135e17 s90eb0869 sada4bc00 sddbd61aa
 en/people/gruffudd-young	p17c52e61 p4f9902b8 p625d5727 p76c0d1fb s120a50da s151db7f5 s22f2304c s310c5a4f s46f145cd s56c4a8ad s631490df s70d93f85 s7ba2851e s982b9ba3 s9ea2200a sa3d72dd6 sa557718e sb36a460b sc815367e sd4e351e8 sdb413572 sdcad2206 seb93a052 sef4b9427 sfaf0c1e4 sfb711353
 en/people/gruffydd-robert	p5f972012 s4e80fce5 s5210ac4d s8a1ac0e6 sd82a1c37
+en/people/gus-risman	p0a8c1403 p38b77ca6 p4aee776a pea9fb1af s040a407f s07db8ef2 s0acc6626 s0c2a9fc7 s19f980a5 s2fd07583 s60cc11b2 s83fee286 s9d7cbcf6 sb170b6fd sd70673fb sd944a8c5 se25b6147 se2d43e98 sf621a810
 en/people/guto-r-glyn	pc497aa2f s14031a5d s201310ed s251a5421 s283c9d00 s29f7fcd4 s2f77f5bb s31fb82e9 s344b98dd s4a3fe249 s78a3efec s93d44b8f sc31c089e sc7e9800f sdffd8a5b sf6ccea54 sfb3631fe
 en/people/gutun-owain	p4eeeae75 s22d047a8 s29f7fcd4 s2f389fc0 s58ec5724 s6798e257 s7ef4c499 s99676b8d sac161bdb safa0ba03 se274ddf4 se3d81382 sf0396524
 en/people/gwalchmai	p6bc8e58f pbf4933ef pf8d6be90 s17943287 s225818aa s393df488 s587946cb s5b0d2f09 s5d4ae779 s64691647 s7090068a s8ed8b3da saec86048 sbd093165 sbd54d00f scb604a97 sce34fcba sd7f8e04b
@@ -5515,6 +5518,7 @@ en/people/jim-driscoll	p9efc6270 pab1ead2e s074d635e s19b2dc9b s214b2f21 s28b212
 en/people/jim-griffiths	pf0529b32 s33d944ef s3e21d126 sa9c77f0a sec7d2740
 en/people/jim-sullivan	p12c9abc7 p60e24200 pd3d36fa2 s0d34fb82 s2dd177bd s471da1e8 s4afd373a s52f2d6ae s65099b68 s76d8c4d6 s77e77a90 s85b3e723 s933af505 s98911337 s9b1e5d29 sb01c6a94 sb15034f4 sd6a5964b see9e24ab sfc4e66a7
 en/people/jimmy-wilde	p2ef649c9 p6c1deb66 p96cae6b3 pe6ff0958 s1031be8a s312475bc s3531801a s4f85fde1 s538eee0b s696d6372 s8a977890 s981cf35e s9fe421ff sa9e53a6b sb465dad9 sc0f69d14 scbbb3e7d sd3c5d20b sddba1d5e sed1e917f
+en/people/jj-williams	p40de8a8b p853b36af p9d9d2f37 s06194887 s51b58264 s5d7323e1 s703bc3c4 s88a80e52 s89c801d1 s8ac9450e sa378047b sbed7d407 sc2fa17a3 se86b902a sf73277b7 sfd634314
 en/people/joe-calzaghe	pa15d2dc0 pa6136a54 pc5622633 s001aa37e s00c103a9 s015a2d47 s0c3f73b3 s1031be8a s1954a852 s2063e89c s3113fef5 s3531801a s386431d6 s3e1bdadb s4f85fde1 s4f9e8070 s56ce0db8 s57823d3a s5f97a420 s6108af69 s6f474ef8 s7f9c392b s80f50a2c s919647d2 s97f97193 s9b4d3394 s9d65af96 sa2ffbba6 sa9e53a6b saaa10e8a sad14eed4 sbba8b0da sc0f69d14 scae553e4 scbbb3e7d sd104983c sd2e5ee0c sd3c4c6de sd3c5d20b sdb673600 sdde6e233 se579bfb6 se809ee66 sf27e6dbf sfdd6a7a4
 en/people/joe-cordina	p34450cef p43ca8fe9 s43b4883f s50c97789 s5f598de2 s70225fac s75b32cee s9959be79 safc787d6 se7111c00 sf06f1fff
 en/people/john-ap-john	pe446bc1c s1fb3b964 s3ee101b2 s4fa4822f s80ce80b5 sa047fa3c sa5299d98 scfeb573f sd43b8df1 sd9b88946 sdc09663c sf6d2a261
