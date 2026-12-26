@@ -275,7 +275,7 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Gwenfrewi | 3:10644 | 5298 | page | gwenfrewi |
 | Gwenfron | 3:11246 | 181 | shared saints-of-north-pembrokeshire | gwenfron |
 | Gwenfyl | 3:11272 | 201 | shared saints-of-ceredigion (batch 16) | gwenfyl |
-| Gwenllwyfo | 3:11310 | 102 | add to saints-of-anglesey | gwenllwyfo |
+| Gwenllwyfo | 3:11310 | 102 | shared saints-of-anglesey (batch 20) | gwenllwyfo |
 | Gwenog | 3:11334 | 226 | shared saints-of-ceredigion (batch 16) | gwenog |
 | Gwenonwy | 3:11361 | 255 | shared meugan | gwenonwy |
 | Gwerydd | 3:11410 | 166 | shared saints-of-gower-and-glamorgan (batch 17) | gwerydd |
@@ -290,7 +290,7 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Gwrin | 3:11900 | 215 | shared cynddylig (batch 16) | gwrin |
 | Gwrnerth | 3:11949 | 427 | batch 7 | gwrnerth |
 | Gwrthefyr | 3:12007 | 1718 | page | gwerthefyr-fendigaid |
-| Gwrthwl | 3:12199 | 378 | add to saints-of-brycheiniog | gwrthwl |
+| Gwrthwl | 3:12199 | 378 | shared saints-of-brycheiniog (batch 20) | gwrthwl |
 | Gwrw | 3:12246 | 363 | shared saints-of-north-pembrokeshire | gwrw |
 | Gwryd | 3:12282 | 279 | shared gwalchmai-ap-meilyr | gwryd |
 | Gwyddalus | 3:12377 | 406 | batch 7 | gwyddalus |
@@ -413,11 +413,11 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Mordaf | 3:28572 | 354 | page | mordaf-hael |
 | Mordeyrn | 3:28617 | 751 | batch 3 | mordeyrn |
 | Morfael | 3:28705 | 198 | shared saints-of-gower-and-glamorgan (batch 16) | morfael |
-| Morhaiarn | 3:28729 | 117 | add to saints-of-anglesey | morhaiarn |
+| Morhaiarn | 3:28729 | 117 | shared saints-of-anglesey (batch 20) | morhaiarn |
 | Mwrog | 3:28772 | 803 | batch 3 | mwrog |
 | Myfor | 3:28884 | 223 | shared gofor | myfor |
 | Mygnach | 3:28914 | 347 | batch 9 | mygnach |
-| Mynno | 3:28959 | 108 | add to saints-of-north-pembrokeshire | mynno |
+| Mynno | 3:28959 | 108 | shared saints-of-north-pembrokeshire (batch 20) | mynno |
 | Nefydd | 4:326 | 589 | batch 5 | nefydd |
 | Nidan | 4:950 | 680 | batch 3 | nidan |
 | Noe | 4:1250 | 207 | shared saints-of-cardiff-and-gwent (batch 16) | noe |
@@ -459,7 +459,7 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Sadwrn Of Henllan | 4:7272 | 390 | batch 7 | sadwrn-of-henllan |
 | Sadyrnin | 4:7318 | 204 | shared cynyr (batch 16) | sadyrnin |
 | Saeran | 4:7350 | 586 | batch 5 | saeran |
-| Samled | 4:7424 | 70 | add to saints-of-gower-and-glamorgan | samled |
+| Samled | 4:7424 | 70 | shared saints-of-gower-and-glamorgan (batch 20) | samled |
 | Samson | 4:7437 | 19529 | page | samson |
 | Sant | 4:9821 | 614 | batch 5 | sant-ab-ceredig |
 | Sawyl | 4:9990 | 617 | batch 5 | sawyl |
@@ -489,7 +489,7 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Tegwyn | 4:12751 | 509 | batch 6 | tegwyn |
 | Teilo | 4:12807 | 8142 | page | teilo |
 | Teloi | 4:13837 | 198 | shared saints-of-north-pembrokeshire (batch 16) | teloi |
-| Tenni | 4:14183 | 131 | add to saints-of-cardiff-and-gwent | tenni |
+| Tenni | 4:14183 | 131 | shared saints-of-cardiff-and-gwent (batch 20) | tenni |
 | Tenoi | 4:14203 | 356 | batch 9 | tenoi |
 | Teon | 4:14247 | 245 | shared llywelyn-sant | teon |
 | Teulyddog | 4:14278 | 381 | batch 8 | teulyddog |
@@ -517,13 +517,13 @@ LBS = vol:line in the OCR text (`/mnt/project-files/work/saints-research/lbs<vol
 | Tydiwg | 4:16327 | 191 | shared saints-of-cardiff-and-gwent (batch 19) | tydiwg |
 | Tyfaen | 4:16352 | 251 | shared saints-of-llandeilo-fawr | tyfaen |
 | Tyfai | 4:16386 | 454 | batch 7 | tyfai |
-| Tyfalle | 4:16440 | 89 | add to saints-of-brycheiniog | tyfalle |
+| Tyfalle | 4:16440 | 89 | shared saints-of-brycheiniog (batch 20) | tyfalle |
 | Tyfanog | 4:16452 | 204 | shared stinan | tyfanog |
 | Tyfodwg | 4:16486 | 391 | batch 6 | tyfodwg |
 | Tyfriog | 4:16538 | 148 | shared briog | tyfriog |
 | Tyfrydog | 4:16556 | 458 | batch 7 | tyfrydog |
 | Tyrnog | 4:16612 | 1158 | batch 3 | tyrnog |
-| Tysoi | 4:16771 | 144 | add to saints-of-cardiff-and-gwent | tysoi |
+| Tysoi | 4:16771 | 144 | shared saints-of-cardiff-and-gwent (batch 20) | tysoi |
 | Tyssilio | 4:16789 | 3150 | page | tysilio |
 | Tyssilio | 4:17138 | 1103 | page | tysilio |
 | Tyssul | 4:17270 | 424 | page | tysul |

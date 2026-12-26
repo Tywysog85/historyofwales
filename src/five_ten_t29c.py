@@ -329,8 +329,7 @@ ADD["battle:metcaut"] = dict(
         "That means Urien was in the field against the house of Ida for something like twenty years. The Historia is honest "
         "about how it went: ‘sometimes the enemy and sometimes our countrymen were defeated’.[[cite:t29c-hb]] Lloyd thought "
         "the Britons of those years were much divided and fought under the leadership of local princes, with no single "
-        "great ruler over them all, and that the struggle with Bernicia was what first made them call themselves Cymry, "
-        "fellow-countrymen.[[cite:t29c-lloyd-bern]] The siege of Metcaut was the moment when those princes stood "
+        "great ruler over them all.[[cite:t29c-lloyd-bern]] The siege of Metcaut was the moment when those princes stood "
         "together, and it shows what the Men of the North could do when they did.",
         "After Hussa the tide turned. In AD 592, Lloyd writes, a grandson of Ida, Æthelfrith, took the crown, a man whom "
         "Bede called a very Saul for plundering his enemies, and by the end of the century Bernicia had grown, out of small "
@@ -353,9 +352,8 @@ ADD["battle:metcaut"] = dict(
         "beside its poems to Urien and Owain.[[cite:t29c-dwb-tal]] Put on a map, the four kingdoms ran from the Clyde to "
         "the Pennines: the whole of the British North marching to one island on the Bernician coast.",
         "## Twice a Day an Island",
-        "The place they chose to pen the enemy is still ruled by the sea, as it was then. Bede wrote that Lindisfarne, ‘as "
-        "the tide flows and ebbs twice a day, is enclosed by the waves of the sea like an island; and again, twice in the "
-        "day, when the shore is left dry, becomes contiguous to the land.’[[cite:t29c-bede3]] Those who go there today "
+        "The place they chose to pen the enemy is still ruled by the sea, as it was then: twice a day an island and twice a "
+        "day joined to the land, as Bede wrote.[[cite:t29c-bede3]] Those who go there today "
         "cross by a causeway road, and Northumberland County Council publishes safe crossing times for it. It warns that "
         "they should be treated with caution, since local weather such as a high wind can change them, and that 30 minutes "
         "should always be added to them.[[cite:t29c-ncc-tides]]",
@@ -366,9 +364,8 @@ ADD["battle:metcaut"] = dict(
         "Bernicians on the island could not come off; when it went out, they could come off only over open sand toward the "
         "spears waiting for them, and with the sea coming back behind them.",
         "This is how I read the Historia’s three days and three nights: six tides, each one closing the island again, "
-        "with the kings of the Cymry holding the mainland. The Irish chronicler of Tigernach knew the island as Inis "
-        "Metgoit, and the Historia itself uses the British name again when it records, a century later, that Cuthbert "
-        "‘died in the island of Medcaut’.[[cite:t29c-hb]] For the Britons it stayed Urien’s island, the place where the "
+        "with the kings of the Cymry holding the mainland. The Historia kept the British name a century later "
+        "too, for Cuthbert’s death on Medcaut.[[cite:t29c-hb]] For the Britons it stayed Urien’s island, the place where the "
         "sea had fought on their side.",
         "## Aidan’s Island",
         "Within two generations of the siege, the island where the Angles had been penned became the cradle of their "
@@ -434,8 +431,7 @@ ADD["battle:metcaut"] = dict(
         "yn ei erbyn.[[cite:t29c-lloyd-bern]]",
         "Golyga hynny fod Urien yn y maes yn erbyn tŷ Ida am ryw ugain mlynedd. Mae’r Historia yn onest am y modd yr aeth "
         "pethau: weithiau’r gelyn ac weithiau ein cydwladwyr a orchfygid.[[cite:t29c-hb]] Credai Lloyd fod Brythoniaid y "
-        "blynyddoedd hynny yn rhanedig iawn ac yn ymladd dan arweinwyr lleol, heb un rheolwr mawr drostynt i gyd, ac mai’r "
-        "frwydr â Brynaich a barodd iddynt alw eu hunain yn Gymry, cyd-wladwyr, am y tro cyntaf.[[cite:t29c-lloyd-bern]] "
+        "blynyddoedd hynny yn rhanedig iawn ac yn ymladd dan arweinwyr lleol, heb un rheolwr mawr drostynt i gyd.[[cite:t29c-lloyd-bern]] "
         "Gwarchae Metcaut oedd yr awr pan safodd yr arweinwyr hynny gyda’i gilydd, ac mae’n dangos beth allai Gwŷr y "
         "Gogledd ei wneud pan wnaent hynny.",
         "Wedi Hussa trodd y llanw. Yn 592 OC, ysgrifenna Lloyd, cymerodd ŵyr i Ida, Æthelfrith, y goron, gŵr a alwodd Beda yn "
@@ -459,9 +455,8 @@ ADD["battle:metcaut"] = dict(
         "gerddi i Urien ac Owain.[[cite:t29c-dwb-tal]] Ar fap, ymestynnai’r pedair teyrnas o Glud i’r Pennines: holl "
         "Ogledd y Brythoniaid yn gorymdeithio at un ynys ar arfordir Brynaich.",
         "## Ynys Ddwywaith y Dydd",
-        "Mae’r môr yn dal i reoli’r lle a ddewiswyd i gau’r gelyn ynddo, fel y gwnâi bryd hynny. Ysgrifennodd Beda fod "
-        "Lindisfarne, wrth i’r llanw lifo a thrai ddwywaith y dydd, yn cael ei chau gan donnau’r môr fel ynys, ac eto, "
-        "ddwywaith y dydd, pan adewir y traeth yn sych, yn cyffwrdd â’r tir.[[cite:t29c-bede3]] Mae’r rhai sy’n mynd yno "
+        "Mae’r môr yn dal i reoli’r lle a ddewiswyd i gau’r gelyn ynddo, fel y gwnâi bryd hynny: ynys ddwywaith y dydd, ac "
+        "ynghlwm wrth y tir ddwywaith y dydd, fel yr ysgrifennodd Beda.[[cite:t29c-bede3]] Mae’r rhai sy’n mynd yno "
         "heddiw yn croesi ar hyd ffordd sarn, ac mae Cyngor Sir Northumberland yn cyhoeddi amserau croesi diogel ar ei "
         "chyfer. Rhybuddia y dylid eu trin yn ofalus, gan y gall tywydd lleol fel gwynt cryf eu newid, ac y dylid ychwanegu "
         "30 munud atynt bob amser.[[cite:t29c-ncc-tides]]",
@@ -472,9 +467,8 @@ ADD["battle:metcaut"] = dict(
         "gwŷr Brynaich ar yr ynys ddod oddi arni; pan âi allan, ni allent ddod ond dros dywod agored tua’r gwaywffyn a oedd "
         "yn aros amdanynt, a’r môr yn dod yn ôl y tu ôl iddynt.",
         "Felly y darllenaf dridiau a theirnos yr Historia: chwe llanw, pob un yn cau’r ynys eto, a brenhinoedd y Cymry yn "
-        "dal y tir mawr. Adwaenai croniclwr Gwyddelig Tigernach yr ynys fel Inis Metgoit, ac mae’r Historia ei hun yn "
-        "defnyddio’r enw Brythonig eto pan gofnoda, ganrif yn ddiweddarach, i Cuthbert farw yn ynys "
-        "Medcaut.[[cite:t29c-hb]] I’r Brythoniaid arhosodd yn ynys Urien, y lle yr ymladdodd y môr o’u plaid.",
+        "dal y tir mawr. Cadwodd yr Historia yr enw Brythonig ganrif yn "
+        "ddiweddarach hefyd, wrth gofnodi marw Cuthbert ar Medcaut.[[cite:t29c-hb]] I’r Brythoniaid arhosodd yn ynys Urien, y lle yr ymladdodd y môr o’u plaid.",
         "## Ynys Aidan",
         "O fewn dwy genhedlaeth i’r gwarchae, daeth yr ynys lle caewyd yr Eingl yn grud eu ffydd Gristnogol. Dywed Beda, "
         "pan ddaeth Aidan o Iona, i’r brenin Oswald roi iddo ei esgobaeth ar ynys Lindisfarne, fel y dymunai, ac mae’n "
@@ -660,12 +654,12 @@ ADD["event:Urien besieges Lindisfarne"] = dict(
         "ei harnais amryliw, a roddai feirch i’r rhai a ofynnai.[[cite:t29c-skene-tal]]",
         "Drwy Owain yr aeth tŷ Urien allan o’r Hen Ogledd ac i lenyddiaeth Ewrop gyfan, yn y rhamantau a adroddwyd eisoes "
         "ar y dudalen hon. Ond yr Owain hynaf yw hwn, arglwydd ifanc Rheged a alarwyd gan fardd ei dad. Mae’r un Llyfr "
-        "Taliesin sy’n moli Urien yn cynnwys y cerddi i’w fab, a chyfrifai Ifor Williams y cerddi hynny ymhlith y dwsin "
-        "neu fwy yn y llyfr a all fod yn wirioneddol gynnar.[[cite:t29c-dwb-tal]] Gorwedd tad a mab ochr yn ochr ar ei "
+        "Taliesin sy’n moli Urien yn cynnwys y cerddi i’w fab, a chyfrifai Ifor Williams y cerddi hynny ymhlith y rhyw "
+        "ddwsin yn y llyfr a all fod yn wirioneddol gynnar.[[cite:t29c-dwb-tal]] Gorwedd tad a mab ochr yn ochr ar ei "
         "dudalennau, fel y safent ochr yn ochr yn erbyn Fflamddwyn.",
         "## Pen a Borthaf",
         "Pan syrthiodd Urien ar yr ymgyrch ger y môr, ei gefnder Llywarch Hen a wnaeth y beirdd yn gludydd ei ben. Geilw’r "
-        "Bywgraffiadur Gymreig Lywarch yn dywysog Brythonig o’r chweched ganrif, yn gefnder o’r ddwy ochr i Urien Rheged, "
+        "Bywgraffiadur Cymreig Lywarch yn dywysog Brythonig o’r chweched ganrif, yn gefnder o’r ddwy ochr i Urien Rheged, "
         "ac yn arwr cylch o gerddi a luniwyd ym Mhowys tua chanol y nawfed ganrif, mewn cyfnod o adfyd i’r deyrnas honno; "
         "mae eu henglynion ar gael yn bennaf yn Llyfr Coch Hergest, a golygodd Ifor Williams hwy fel Canu Llywarch Hen yn "
         "1935.[[cite:t29c-dwb-llyw]]",
