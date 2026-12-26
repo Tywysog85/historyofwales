@@ -350,7 +350,7 @@ ADD["battle:dinasnewydd921"] = dict(
         "trawyd ceiniog arian yn enw Hywel ei hun, yr unig ddarn arian y gwyddys iddo gael ei wneud i frenin Cymreig.[[cite:tl0112a-lloyd-law]]",
         "!! place-hendygwyn",
         "Yna daeth y gwaith a wnaeth ei enw. Dywed rhagymadroddion y llyfrau cyfraith i Hywel alw chwe gŵr o bob cantref yng "
-        "Nghymru i’w hendy hela, Y Tŷ Gwyn ar Daf, lle saif tref Hendy-gwyn heddiw. Cyfarfuant yn y Grawys ac eistedd drwy "
+        "Nghymru i’w dŷ hela, Y Tŷ Gwyn ar Daf, lle saif tref Hendy-gwyn heddiw. Cyfarfuant yn y Grawys ac eistedd drwy "
         "chwe wythnos gyfan y tymor hwnnw, gan gasglu hen arferion y wlad, a drosglwyddwyd ym mhob ardal fel trysor "
         "gwerthfawr, yn un gyfraith i Gymru gyfan. Ni chofnodir cynulliad cenedlaethol arall o’r fath yn hanes Cymru hyd y "
         "bymthegfed ganrif.[[cite:tl0112a-lloyd-law]]",

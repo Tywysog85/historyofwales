@@ -620,12 +620,12 @@ _c("f21a-geof-sabrina", ("Geoffrey of Monmouth", "Sieffre o Fynwy"), "Histories 
     "lygriad mewn iaith arall."),
    "https://archive.org/details/geoffreyofmonmou00geofuoft")
 _c("f21a-morris-dolforwyn", _MORRIS_S, "The Welsh Wars of Edward I, chapter on the settlement after 1277, pp. 146–147", _MORRIS_BY,
-   ("On the central march Roger de Mortimer held four castles, Radnor, Cefnllys, Dinbod and Dolforwyn, the last restored "
+   ("On the central march Roger de Mortimer held four castles, Radnor, Cefnllys, Dunawd and Dolforwyn, the last restored "
     "to him by the king; Mortimer had lost Builth, castle and lands, to Llywelyn long before, the Earl of Lincoln had "
     "reoccupied the site with his paid forces, and the crown claimed and kept it, restoring Dolforwyn probably by way of "
     "recompense; as Llywelyn had destroyed the old castle, an entirely new one had to be built from the foundations, the "
     "work beginning in 1277 under Hywel ap Meurig.",
-    "Ar y Mers canol daliai Roger de Mortimer bedwar castell, Maesyfed, Cefnllys, Dinbod a Dolforwyn, a’r olaf wedi’i "
+    "Ar y Mers canol daliai Roger de Mortimer bedwar castell, Maesyfed, Cefnllys, Dunawd a Dolforwyn, a’r olaf wedi’i "
     "adfer iddo gan y brenin; collasai Mortimer Lanfair-ym-Muallt, castell a thiroedd, i Lywelyn ymhell cyn hynny, "
     "ailfeddiannodd Iarll Lincoln y safle â’i luoedd cyflog, a hawliodd y goron ef a’i gadw, gan adfer Dolforwyn, mae’n "
     "debyg, yn iawndal; gan fod Llywelyn wedi dinistrio’r hen gastell, bu’n rhaid codi un cwbl newydd o’i sylfeini, a "
@@ -643,7 +643,7 @@ ADD["battle:dolforwyn1277"] = dict(
         "In 1321–22 the castle was in the king’s hands and its contents were listed. By 1381 it was in poor repair, and by 1398 it was ‘ruinous and worth nothing’. The borough Llywelyn had founded beside it was moved away and replaced by Newtown.[[cite:t3e-coflein-dolforwyn-plan]] Lawrence Butler began to excavate the castle in 1981.[[cite:g06-cadw-lb-dolforwyn]]",
         "## A Castle for a Castle",
         "After 1277 the castle went back to Roger Mortimer, and J. E. Morris found the reason in the fate of Builth. Mortimer had lost Builth, castle and lands, to Llywelyn long before; the Earl of Lincoln’s paid troops took the site again in 1277, and the Crown kept it, giving Dolforwyn to Mortimer, probably by way of recompense.[[cite:f21a-morris-dolforwyn]]",
-        "So Mortimer held four castles on the central March, Radnor, Cefnllys, Dinbod and Dolforwyn, while at Builth an entirely new castle had to be built from the foundations, because Llywelyn had destroyed the old one. The work began in 1277 under Hywel ap Meurig.[[cite:f21a-morris-dolforwyn]]",
+        "So Mortimer held four castles on the central March, Radnor, Cefnllys, Dunawd and Dolforwyn, while at Builth an entirely new castle had to be built from the foundations, because Llywelyn had destroyed the old one. The work began in 1277 under Hywel ap Meurig.[[cite:f21a-morris-dolforwyn]]",
         "Yet the ridge above Abermule still speaks for the prince who built there. When he was told to stop, Llywelyn answered that he did not need the king’s leave to build on his own land, and the walls he raised in the Maiden’s Meadow still stand as his answer.[[cite:g06-cadw-dolforwyn]]",
     ],
     cy=[
@@ -657,7 +657,7 @@ ADD["battle:dolforwyn1277"] = dict(
         "Yn 1321–22 roedd y castell yn nwylo’r brenin a rhestrwyd ei gynnwys. Erbyn 1381 roedd mewn cyflwr gwael, ac erbyn 1398 roedd yn adfail ac yn werth dim. Symudwyd y fwrdeistref a sefydlodd Llywelyn wrth ei ymyl a daeth y Drenewydd yn ei lle.[[cite:t3e-coflein-dolforwyn-plan]] Dechreuodd Lawrence Butler gloddio’r castell yn 1981.[[cite:g06-cadw-lb-dolforwyn]]",
         "## Castell am gastell",
         "Wedi 1277 aeth y castell yn ôl i Roger Mortimer, a chafodd J. E. Morris y rheswm yn hanes Llanfair-ym-Muallt. Collasai Mortimer Lanfair-ym-Muallt, castell a thiroedd, i Lywelyn ymhell cyn hynny; cipiodd milwyr cyflog Iarll Lincoln y safle eto yn 1277, a chadwodd y Goron ef, gan roi Dolforwyn i Mortimer, mae’n debyg yn iawndal.[[cite:f21a-morris-dolforwyn]]",
-        "Felly daliai Mortimer bedwar castell ar y Mers canol, Maesyfed, Cefnllys, Dinbod a Dolforwyn, tra bu’n rhaid codi castell cwbl newydd o’i sylfeini yn Llanfair-ym-Muallt, am fod Llywelyn wedi dinistrio’r hen un. Dechreuodd y gwaith yn 1277 dan Hywel ap Meurig.[[cite:f21a-morris-dolforwyn]]",
+        "Felly daliai Mortimer bedwar castell ar y Mers canol, Maesyfed, Cefnllys, Dunawd a Dolforwyn, tra bu’n rhaid codi castell cwbl newydd o’i sylfeini yn Llanfair-ym-Muallt, am fod Llywelyn wedi dinistrio’r hen un. Dechreuodd y gwaith yn 1277 dan Hywel ap Meurig.[[cite:f21a-morris-dolforwyn]]",
         "Ac eto mae’r grib uwchben Aber-miwl yn dal i siarad dros y tywysog a adeiladodd yno. Pan ddywedwyd wrtho am roi’r gorau iddi, atebodd Llywelyn nad oedd arno angen caniatâd y brenin i adeiladu ar ei dir ei hun, ac mae’r muriau a gododd yn Nôl y Forwyn yn sefyll o hyd yn ateb iddo.[[cite:g06-cadw-dolforwyn]]",
     ],
 )

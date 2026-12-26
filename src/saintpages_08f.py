@@ -8,7 +8,7 @@ the shrine, the pilgrimages, his churches), 399–400 (the Dyfrwyr at Mathry), 4
 (Gwenddydd), 196 (Gwenfron), 215 (Gwrw), 479–480 (Meugan); vol. IV pp. 60 (Patrick), 109–110 (Rheithian, Rhiell,
 Rhian), 442 (the correction on Edren). Site chips reused: g06-dwb-georgeowen, b3a-lloyd-mynyw, f2c-lloyd1-dyfed,
 b3e-lloyd-452. Baring-Gould's own doubts are left out (EDITORIAL.md). No coordinates for Eglwyswrw or St Edrins in
-the places list, so `places` is left empty."""
+the places list, so `places` is left empty. Added 26 Dec 2026: Mynno of Moylgrove (vol. III p. 509)."""
 from people2a import P
 from refs2 import BARING
 
@@ -40,7 +40,7 @@ PEOPLE = [
 LONG = {
     _ID: dict(en=[
         "In the north of old Dyfed two churches keep the names of two holy women. Gwrw is the saint of Eglwyswrw, Eglwys Wrw, the church of Gwrw, in Cemais, in the north-east of Pembrokeshire. Edren is the saint of St Edrins, Llanedrin, in Pebidiog, the land of Dewi around St Davids. No Life of either has come down, and Bonedd y Saint does not name them, but their churches, a feast in the calendar, a tomb, a chapel of pilgrimage, place-names on the lands of St Davids and an old cure keep them in the record. This page tells what is known of each, and of the holy country around them.[[cite:sp-npem-gwrw,sp-npem-edren]]",
-        "|| Saints | Gwrw of Eglwyswrw; Edren of St Edrins",
+        "|| Saints | Gwrw of Eglwyswrw; Edren of St Edrins; Mynno of Moylgrove",
         "|| Other forms | Urw, Erw, Eirw; Edrin, Edrain, Edryn, Hedryn, Edrina",
         "|| Feast day | Gwrw, 21 October (Gŵyl Wrw Forwyn)",
         "|| Churches | Eglwyswrw, in Cemais; St Edrins, once a chapel under St Lawrence",
@@ -72,6 +72,7 @@ LONG = {
         "In Nevern churchyard, south of the porch, stands Croes Fyrnach, a cross about thirteen feet high, covered in interlaced carving. It was said that each year the cuckoo first sang perched upon it, on Brynach’s own day, 7 April.[[cite:sp-npem-brynach]]",
         "Meugan, son of Gwyndaf Hen, left more traces in Cemais than anywhere else. He had a chapel in the parish of Llanfair Nant-gwyn, known as St Meugan’s in Cemais, which drew so many pilgrims to his shrine that it was pulled down by order of the Privy Council in 1592. There was a Capel Meugan in Bridell as well, a chapel of pilgrimage used for solemn processions on holy days, and his father Gwyndaf has a church in the same county, at Llanwnda.[[cite:sp-npem-meugan]]",
         "George Owen counted several chapels in the parish of Nevern ‘olim peregrinationis causa erectae’, built long ago for pilgrimage and used for solemn processions on holy days: Capel Padrig, Capel Gwenfron, Capel Gwenddydd, Capell Reall and a chapel of Saint Ffraid. Most were in ruins in his day, and only their names are left. Capel Erow at Eglwyswrw belongs to the same country of pilgrim chapels.[[cite:sp-npem-chapels,sp-npem-gwrw]]",
+        "George Owen kept the name of one more saint of Cemais. Mynno is the saint of Moylgrove, Trewyddel in Welsh, whose church came to be given to Saint Andrew. Under that parish the Vairdre Book records a strip of ground, a stang, given to the church for its tithe, and the strip ‘is called stanged mynno’. So the saint’s name was kept on a piece of the parish land, and joined with Llan it would take the softened form Wynno.[[cite:sp-saints-of-north-pembrokeshire-add-mynno]]",
         "## Pebidiog, the Land of Dewi",
         "St Edrins lies in the other half of north Pembrokeshire, Pebidiog, which came to be called Dewisland. The cantref of Pebidiog had three commotes, Mynyw, Pencaer and Pebidiog, and its name comes from Pebyd, a man’s name. Welsh tradition in the Iolo Manuscripts holds that Cynyr of Caer Gawch, the father of Saint Non, gave all his lands, Pebidiog and its dependencies, to God and Dewi, and helped him to found the monastery of Mynyw.[[cite:sp-npem-pebidiog]]",
         "In the valley of Hodnant, within a few miles of the westernmost cape of Dyfed, stood the church of Mynyw, the mother-monastery of all the churches of Dewi. The historian John Edward Lloyd judged that Pebidiog may have had no lord in early times save the successor of Saint David, and in the Middle Ages it was the bishop’s own cantref.[[cite:b3a-lloyd-mynyw,f2c-lloyd1-dyfed,b3e-lloyd-452]]",
@@ -86,7 +87,7 @@ LONG = {
         "Welsh tradition sets Dewi himself on the road through Cemais. William Gambold wrote in 1722 that whenever David went from St Davids to Llanddewi Brefi he called at Nevern and lodged a night with his friend Brynach, and that the great cross there was a stone David meant for Llanddewi Brefi, which Brynach persuaded him to give to Nevern. Churches dedicated to Dewi stand in the same county, among them Whitchurch, Brawdy, Llanychllwydog, Llanychaer and Bridell.[[cite:sp-npem-brynach,sp-npem-david]]",
     ], cy=[
         "Yng ngogledd yr hen Ddyfed mae dwy eglwys yn cadw enwau dwy santes. Gwrw yw santes Eglwyswrw, Eglwys Wrw, eglwys Gwrw, yng Nghemais, yng ngogledd-ddwyrain Sir Benfro. Edren yw santes Llanedrin, St Edrins, ym Mhebidiog, gwlad Dewi o amgylch Tyddewi. Ni ddaeth Buchedd i’r naill na’r llall i lawr atom, ac nid yw Bonedd y Saint yn eu henwi, ond mae eu heglwysi, gŵyl yn y calendr, bedd, capel pererindod, enwau lleoedd ar diroedd Tyddewi a hen feddyginiaeth yn eu cadw ar gof. Mae’r dudalen hon yn adrodd yr hyn a wyddys am y ddwy, ac am y wlad sanctaidd o’u hamgylch.[[cite:sp-npem-gwrw,sp-npem-edren]]",
-        "|| Santesau | Gwrw o Eglwyswrw; Edren o Lanedrin",
+        "|| Saint | Gwrw o Eglwyswrw; Edren o Lanedrin; Mynno o Drewyddel",
         "|| Ffurfiau eraill | Urw, Erw, Eirw; Edrin, Edrain, Edryn, Hedryn, Edrina",
         "|| Dydd gŵyl | Gwrw, 21 Hydref (Gŵyl Wrw Forwyn)",
         "|| Eglwysi | Eglwyswrw, yng Nghemais; Llanedrin, gynt yn gapel dan St Lawrence",
@@ -118,6 +119,7 @@ LONG = {
         "Ym mynwent Nanhyfer, i’r de o’r porth, saif Croes Fyrnach, croes tua thair troedfedd ar ddeg o uchder, wedi’i gorchuddio â cherfio plethog. Dywedid mai arni hi y clwydai’r gog i ganu gyntaf bob blwyddyn, ar ddydd Brynach ei hun, 7 Ebrill.[[cite:sp-npem-brynach]]",
         "Gadawodd Meugan, mab Gwyndaf Hen, fwy o olion yng Nghemais nag yn unman arall. Roedd ganddo gapel ym mhlwyf Llanfair Nant-gwyn, a elwid Sant Meugan yng Nghemais, a dynnai gymaint o bererinion i’w greirfa nes iddo gael ei dynnu i lawr ar orchymyn y Cyfrin Gyngor yn 1592. Roedd Capel Meugan ym Mridell hefyd, capel pererindod a ddefnyddid ar gyfer gorymdeithiau dwys ar ddyddiau gŵyl, ac mae gan ei dad Gwyndaf eglwys yn yr un sir, yn Llanwnda.[[cite:sp-npem-meugan]]",
         "Rhifodd George Owen sawl capel ym mhlwyf Nanhyfer ‘olim peregrinationis causa erectae’, a godwyd gynt ar gyfer pererindod ac a ddefnyddid ar gyfer gorymdeithiau dwys ar ddyddiau gŵyl: Capel Padrig, Capel Gwenfron, Capel Gwenddydd, Capell Reall a chapel i Santes Ffraid. Roedd y rhan fwyaf yn adfeilion yn ei ddydd ef, a dim ond eu henwau sydd ar ôl. Mae Capel Erow yn Eglwyswrw yn perthyn i’r un wlad o gapeli pererinion.[[cite:sp-npem-chapels,sp-npem-gwrw]]",
+        "Cadwodd George Owen enw un sant arall o Gemais. Mynno yw sant Trewyddel, Moylgrove yn Saesneg, y daethpwyd i roi ei heglwys i Sant Andreas. Dan y plwyf hwnnw mae’r Vairdre Book yn cofnodi llain o dir a roddwyd i’r eglwys am ei degwm, a elwid ‘stanged mynno’, sef ystang y sant hwnnw. Felly cadwyd enw’r sant ar ddarn o dir y plwyf, ac o’i gyfuno â Llan byddai’n cymryd y ffurf feddal Wynno.[[cite:sp-saints-of-north-pembrokeshire-add-mynno]]",
         "## Pebidiog, Gwlad Dewi",
         "Mae Llanedrin yn hanner arall gogledd Sir Benfro, Pebidiog, a ddaeth i’w alw’n Dewsland. Roedd tri chwmwd yng nghantref Pebidiog, Mynyw, Pencaer a Phebidiog, ac mae’r enw’n dod o Pebyd, enw dyn. Yn ôl traddodiad Cymru yn Llawysgrifau Iolo, rhoddodd Cynyr o Gaer Gawch, tad Santes Non, ei holl diroedd, Pebidiog a’i ddibyniaethau, i Dduw ac i Ddewi, a’i helpu i sefydlu mynachlog Mynyw.[[cite:sp-npem-pebidiog]]",
         "Yng nglyn Hodnant, o fewn ychydig filltiroedd i benrhyn mwyaf gorllewinol Dyfed, safai eglwys Mynyw, mam-fynachlog holl eglwysi Dewi. Barnodd yr hanesydd John Edward Lloyd efallai nad oedd gan Bebidiog arglwydd yn yr oesoedd cynnar ond olynydd Dewi Sant, ac yn yr Oesoedd Canol cantref yr esgob ei hun ydoedd.[[cite:b3a-lloyd-mynyw,f2c-lloyd1-dyfed,b3e-lloyd-452]]",
@@ -191,3 +193,7 @@ CITES["sp-saints-of-north-pembrokeshire-add-tridian"] = dict(short=_LBS, t="The 
     note=("There was clearly a Welsh saint named Tridian or Trudian; there is a Landridian and a Ffynnon Dridian in the parish of S. Nicholas, in Pembrokeshire, and also a farm called Llandridion or Llandrudion, in the parish of S. David’s.",
           "Roedd yn amlwg sant Cymreig o’r enw Tridian neu Trudian; mae Landridian a Ffynnon Dridian ym mhlwyf St Nicholas, yn Sir Benfro, a hefyd fferm o’r enw Llandridion neu Llandrudion, ym mhlwyf Tyddewi."),
     url=_LBS4, lang="en")
+CITES["sp-saints-of-north-pembrokeshire-add-mynno"] = dict(short=_LBS, t="The Lives of the British Saints, vol. III, p. 509: S. Mynno, Confessor", by=_LBS_BY,
+    note=("This is the patron Saint of Moylgrove (in Welsh, Tre Wyddel), Pembrokeshire, which is to-day given S. Andrew as its patron; in the Vairdre Book, under the parish (Owen’s Pembrokeshire, ii, p. 307): a strip of ground given to the church for the said tithe, which ‘stange is called stanged mynno vzd such a saintes stang’; in composition with Llan the name would be liable to be modified into Wynno.",
+          "Dyma nawddsant Trewyddel (Moylgrove), Sir Benfro, y rhoddir iddi heddiw Sant Andreas yn nawddsant; yn y Vairdre Book, dan y plwyf (Owen’s Pembrokeshire, ii, t. 307), enwir ystang o dir a roddwyd i’r eglwys am y degwm, a elwir ‘stanged mynno’, sef ystang y sant hwnnw; o’i gyfuno â Llan byddai’r enw’n debyg o droi’n Wynno."),
+    url=_LBS3, lang="en")

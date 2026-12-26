@@ -590,7 +590,7 @@ LONG["cetill844"] = dict(
     en=[
         "In the year that Merfyn Frych died, the Welsh Annals record ‘the battle of Cetill’. The whole entry for 844 is four words of Latin in the oldest copy, ‘mermin moritur. gueith cetill’: Merfyn dies; the battle of Cetill. Where it was fought, and against whom, the annals do not say.[[cite:b3b-ac-cetill,b3b-lloyd-sea]]",
         "## The words of the chronicles",
-        "As at Hereford, the annalist wrote the battle’s name in Welsh inside his Latin: gueith, the gwaith of the old chronicles, an action or battle.[[cite:b3b-lloyd-sea]] Brut y Tywysogion turns the two items round, putting the battle first and the king’s death after it: ‘y bu gweith Ketyll. Ac y bu varw Meruyn urych’, the action of Cetyll took place, and Merfyn the Freckled died.[[cite:b3b-brut-cetill]]",
+        "As he did for the battle of Hereford in AD 760, the annalist wrote the battle’s name in Welsh inside his Latin: gueith, the gwaith of the old chronicles, an action or battle.[[cite:b3b-lloyd-sea]] Brut y Tywysogion turns the two items round, putting the battle first and the king’s death after it: ‘y bu gweith Ketyll. Ac y bu varw Meruyn urych’, the action of Cetyll took place, and Merfyn the Freckled died.[[cite:b3b-brut-cetill]]",
         "> And, two years after that the action of Cetyll took place. And Mervyn the Freckled died. | Brut y Tywysogion, the year 844, " + AB,
         "## Merfyn Frych",
         "Merfyn the Freckled had taken the throne of Gwynedd and the royal seat of Aberffraw on the death of Hywel in 825. Bardic tradition said he came ‘o dir Manaw’, from the land of Manaw, and a ninth-century stone found on the Isle of Man in 1896, inscribed ‘Crux Guriat’, the cross of Gwriad, seems to bear the name of his father.[[cite:b3b-lloyd-sea,g10-lloyd-sea,b3b-wcd-merfyn]]",
@@ -607,7 +607,7 @@ LONG["cetill844"] = dict(
     cy=[
         "Yn y flwyddyn y bu farw Merfyn Frych, mae Annales Cambriae yn cofnodi ‘brwydr Cetill’. Pedwar gair o Ladin yw’r cofnod cyfan am 844 yn y copi hynaf, ‘mermin moritur. gueith cetill’: bu farw Merfyn; gwaith Cetill. Nid yw’r annalau’n dweud ble yr ymladdwyd hi, nac yn erbyn pwy.[[cite:b3b-ac-cetill,b3b-lloyd-sea]]",
         "## Geiriau’r croniclau",
-        "Fel yn achos Henffordd, ysgrifennodd yr annalydd enw’r frwydr yn Gymraeg yng nghanol ei Ladin: gueith, ‘gwaith’ yr hen groniclau, brwydr.[[cite:b3b-lloyd-sea]] Mae Brut y Tywysogion yn troi’r ddau gofnod o chwith, gan roi’r frwydr yn gyntaf a marw’r brenin wedyn: ‘y bu gweith Ketyll. Ac y bu varw Meruyn urych’.[[cite:b3b-brut-cetill]]",
+        "Fel y gwnaeth gyda brwydr Henffordd yn 760 OC, ysgrifennodd yr annalydd enw’r frwydr yn Gymraeg yng nghanol ei Ladin: gueith, ‘gwaith’ yr hen groniclau, brwydr.[[cite:b3b-lloyd-sea]] Mae Brut y Tywysogion yn troi’r ddau gofnod o chwith, gan roi’r frwydr yn gyntaf a marw’r brenin wedyn: ‘y bu gweith Ketyll. Ac y bu varw Meruyn urych’.[[cite:b3b-brut-cetill]]",
         "> Ac dwy vlyned wedy hynny y bu gweith Ketyll. Ac y bu varw Meruyn vrych. | Brut y Tywysogion, " + AB_CY + ", y flwyddyn 844",
         "## Merfyn Frych",
         "Roedd Merfyn Frych wedi cymryd gorsedd Gwynedd a llys brenhinol Aberffraw ar farw Hywel yn 825. Dywedai traddodiad y beirdd iddo ddod ‘o dir Manaw’, ac mae carreg o’r nawfed ganrif a gafwyd ar Ynys Manaw yn 1896, ac arni ‘Crux Guriat’, croes Gwriad, fel petai’n dwyn enw ei dad.[[cite:b3b-lloyd-sea,g10-lloyd-sea,b3b-wcd-merfyn]]",

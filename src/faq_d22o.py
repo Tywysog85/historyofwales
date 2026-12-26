@@ -232,9 +232,9 @@ FAQ = {
          "Pryd codwyd y doc yn y Felinheli?",
          "Estynnwyd y ceiau fesul cam nes gorffen y ‘cei mawr’ llanwol yn 1844–5. Yna, rhwng Ebrill 1897 a Rhagfyr 1900, codwyd system ddociau gyflawn â loc mynediad, doc hir a doc sych i gynllun Frank Oswell, am £18,527."),
         ("How did the slate reach Y Felinheli?",
-         "An eight-mile horse-drawn tramway from the quarry to the docks opened in 1820. It was replaced by the Dinorwic slate railway in 1840, worked by horses until steam came in 1848, and at their height over 400 ships a year left the harbour with slate.",
+         "An eight-mile horse-drawn tramway from the quarry to the docks opened in 1820. It was replaced by the Padarn Railway, which opened in 1843, worked by horses until steam came in 1848, and at their height over 400 ships a year left the harbour with slate.",
          "Sut deuai’r llechi i’r Felinheli?",
-         "Agorodd tramffordd geffylau wyth milltir o’r chwarel i’r dociau yn 1820. Daeth lein lechi Dinorwig yn ei lle yn 1840, â cheffylau nes i stêm ddod yn 1848, ac ar eu hanterth gadawai dros 400 o longau’r harbwr bob blwyddyn yn llawn llechi."),
+         "Agorodd tramffordd geffylau wyth milltir o’r chwarel i’r dociau yn 1820. Daeth Rheilffordd Padarn yn ei lle, a agorodd yn 1843, â cheffylau nes i stêm ddod yn 1848, ac ar eu hanterth gadawai dros 400 o longau’r harbwr bob blwyddyn yn llawn llechi."),
     ],
     "town-ystradgynlais.html": [
         ("What does Ystradgynlais mean?",

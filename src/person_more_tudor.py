@@ -112,10 +112,10 @@ CITES["pxt-but-ne"] = wp("Nelson River", "Nelson_River",
     "Mae afon Nelson yn 400 milltir o hyd ac yn cario dŵr Llyn Winnipeg i Fae Hudson; mae 2,370 metr ciwbig yr eiliad yn llifo ynddi ar gyfartaledd ac mae ei dalgylch yn 414,020 milltir sgwâr; fe’i henwyd ar ôl Robert Nelson, meistr llong a fu farw yno; mae Port Nelson, ger York Factory, yn wag yn awr; defnyddir yr afon i wneud trydan dŵr, fel yng ngorsaf Jenpeg.")
 ADD["thomas-button"] = dict(en=[
     "## The Nelson River",
-    "Button reached the river on 15 August 1612, after passing through Hudson Strait and sailing south-west across Hudson Bay. Three centuries later, in 1912, Nelson was chosen as the port at the end of the Hudson Bay Railway, and buildings went up there, but engineering problems and the First World War meant that the plans were never realised.[[cite:g27-mhs-button,g27-mhs-portnelson]]",
+    "Button reached the river in August 1612 (on the 27th, by the board he left there; the Manitoba Historical Society gives 15 August), after passing through Hudson Strait and sailing south-west across Hudson Bay. Three centuries later, in 1912, Nelson was chosen as the port at the end of the Hudson Bay Railway, and buildings went up there, but engineering problems and the First World War meant that the plans were never realised.[[cite:g27-mhs-button,g27-mhs-portnelson]]",
 ], cy=[
     "## Afon Nelson",
-    "Cyrhaeddodd Button yr afon ar 15 Awst 1612, ar ôl mynd drwy Gulfor Hudson a hwylio i’r de-orllewin ar draws Bae Hudson. Dair canrif yn ddiweddarach, yn 1912, dewiswyd Nelson yn borthladd ar ben Rheilffordd Bae Hudson, a chodwyd adeiladau yno, ond oherwydd problemau peirianneg a’r Rhyfel Byd Cyntaf ni wireddwyd y cynlluniau.[[cite:g27-mhs-button,g27-mhs-portnelson]]",
+    "Cyrhaeddodd Button yr afon ym mis Awst 1612 (ar y 27ain, yn ôl y bwrdd a adawodd yno; mae Cymdeithas Hanes Manitoba yn rhoi 15 Awst), ar ôl mynd drwy Gulfor Hudson a hwylio i’r de-orllewin ar draws Bae Hudson. Dair canrif yn ddiweddarach, yn 1912, dewiswyd Nelson yn borthladd ar ben Rheilffordd Bae Hudson, a chodwyd adeiladau yno, ond oherwydd problemau peirianneg a’r Rhyfel Byd Cyntaf ni wireddwyd y cynlluniau.[[cite:g27-mhs-button,g27-mhs-portnelson]]",
 ])
 
 # ---------------------------------------------------------------- George Herbert
