@@ -52,9 +52,9 @@ FAQ = {
          "Beth oedd gwlad Gwrthrynion?",
          "Roedd Rhaeadr yn hen wlad Gwrthrynion, rhwng afon Gwy a bryniau Elfael a Maelienydd. Mae’r enw’n cofio Gwrtheyrn, brenin y Brythoniaid yn y bumed ganrif. Yn y ddeuddegfed ganrif fe’i daliwyd gan Einion ap Rhys, mab-yng-nghyfraith yr Arglwydd Rhys."),
         ("What happened at Rhayader in 1843?",
-         "In 1843 the Rebecca rioters broke the town’s toll gates. Rhayader, a meeting place of roads from England to the coast at Aberystwyth and of drovers and their cattle, was a stronghold of Rebecca, as it had been a castle of the princes of Deheubarth and a borough before.",
+         "In September 1843 the followers of Rebecca, the small farmers who rose against the tollgates, attacked the gates around Rhayader. At about one o’clock in the morning of 29 September forty or fifty men in women’s clothes sawed off the posts of the gates by Rhayader bridge, broke the gates and threw the pieces into the Wye, and nobody gave ‘Rebecca’ away.",
          "Beth ddigwyddodd yn Rhaeadr yn 1843?",
-         "Yn 1843 drylliodd terfysgwyr Beca dollbyrth y dref. Roedd Rhaeadr, man cyfarfod ffyrdd o Loegr i’r arfordir yn Aberystwyth ac i borthmyn a’u gwartheg, yn gadarnle i Beca, fel y bu cyn hynny’n gastell i dywysogion Deheubarth ac yn fwrdeistref."),
+         "Ym mis Medi 1843 ymosododd dilynwyr Beca, y mân ffermwyr a gododd yn erbyn y tollbyrth, ar y clwydi o gwmpas Rhaeadr. Tua un o’r gloch y bore ar 29 Medi llifiodd deugain neu hanner cant o ddynion mewn dillad merched byst y clwydi ger pont Rhaeadr, torri’r clwydi a thaflu’r darnau i afon Gwy, ac ni fradychodd neb ‘Beca’."),
     ],
     "town-rhymney.html": [
         ("How did Rhymney grow?",
