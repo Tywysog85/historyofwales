@@ -921,7 +921,7 @@ ADD["event:The first Welsh-medium secondary school"] = dict(
         "Gymraeg oedd prif iaith addysgu yn ysgolion cynradd rhannau o’r gogledd a "
         "Cheredigion.[[cite:f5b-gov-review]]",
         "Yn 1939 agorodd yr ysgol Gymraeg yn Aberystwyth, drwy ymdrechion Syr Ifan ab Owen Edwards, sylfaenydd yr Urdd, "
-        "a’i cyfrifai’r gwaith mwyaf llwyddiannus a gwerthfawr y bu’n rhan ohono erioed.[[cite:pm-iaoe-dwb]] Ar Ddydd "
+        "a chyfrifai hyn y gwaith mwyaf llwyddiannus a gwerthfawr y bu’n rhan ohono erioed.[[cite:pm-iaoe-dwb]] Ar Ddydd "
         "Gŵyl Dewi 1947 agorodd Ysgol Gymraeg Llanelli, Ysgol Dewi Sant yn ddiweddarach, gyda 34 o ddisgyblion, yr ysgol Gymraeg gyntaf a "
         "gynhelid yn llwyr gan awdurdod addysg lleol.[[cite:e5-carms-dewisant]] Byddai angen ysgol uwchradd eu hunain "
         "ryw ddydd ar blant ysgolion fel y rhain, ac yn 1956 Glan Clwyd oedd y gyntaf.[[cite:e5-gov-review]]",
