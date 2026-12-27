@@ -1,0 +1,237 @@
+"""Elizabeth Mortimer of Usk, wife of Hotspur and Shakespeare's Lady Percy: a long read (story-elizabeth-mortimer-usk.html,
+/en/long-reads/elizabeth-mortimer-usk, /cy/erthyglau/elizabeth-mortimer-brynbuga). For 12 February, her birthday (1371).
+
+Read for this page (no Wikipedia): Dictionary of National Biography (T. F. Tout and James Tait: Edmund Mortimer the third earl, Sir Edmund
+Mortimer, Roger the fourth earl, Hotspur, and Hotspur's son); the Chronicle of Adam of Usk (tr. Maunde Thompson, 1904); Rymer's Foedera
+viii. 334 (the warrant of 8 October 1403, in full, British History Online); Wylie, History of England under Henry the Fourth, i-iii;
+Victoria County History of Sussex iv (Trotton); Monumental Brass Society (Trotton, 2022); Henry IV Parts 1 and 2 (Folger).
+The birth date rests on the Wigmore annalist (Monasticon vi. 354), whom the Dictionary calls 'contemporary and fairly trustworthy' here.
+Sources differ: the DNB thought that she might be an Isabel Camoys who died in 1444; the Brass Society gives 1417 and is followed.
+Left out, no good source: the date of her marriage to Hotspur; his burial in York Minster; whether Sir Roger Camoys was her son.
+"""
+from lrkit import SA2, SA4, fig, sources
+
+_O, _B, _W = "p", "b", "w"
+_src, _own = sources("em-")
+_D39 = "https://archive.org/details/dictionaryofnati0039sidn"
+_D44 = "https://archive.org/details/dictionaryofnati0044unse_g5i6"
+_DHO = "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Percy,_Henry_(1364-1403)"
+_ADA = "https://archive.org/details/chroniconadaedeu00adamuoft"
+_FOE = "https://www.british-history.ac.uk/rymer-foedera/vol8/pp334-345"
+_WY1 = "https://archive.org/details/historyofengland01wyliuoft"
+_WY2 = "https://archive.org/details/historyofengland02wyliuoft"
+_WY3 = "https://archive.org/details/historyofengland03wyliuoft"
+_VCH = "https://www.british-history.ac.uk/vch/sussex/vol4/pp32-39"
+_MBS = "https://www.mbs-brasses.co.uk/public/files/trotton-flyer-2262060403.pdf"
+_FO1 = "https://www.folger.edu/explore/shakespeares-works/henry-iv-part-1/read/"
+_FO2 = "https://www.folger.edu/explore/shakespeares-works/henry-iv-part-2/read/"
+
+FIGS = {
+    "em-usk": fig("Ruins of Usk Castle - geograph.org.uk - 1426120.jpg", "Pauline Eccles", SA2,
+        "The ruined towers of Usk Castle. Elizabeth Mortimer was born at Usk on 12 February 1371",
+        "Tyrau adfeiliedig Castell Brynbuga. Ym Mrynbuga y ganed Elizabeth Mortimer ar 12 Chwefror 1371", 640, 480),
+    "em-pilleth": fig("Bryn Glâs and Pilleth Church - geograph.org.uk - 1861670.jpg", "Ian Paterson", SA2,
+        "Bryn Glas and the church of Pilleth, where Owain Glyndŵr captured Elizabeth’s brother Edmund on 22 June 1402",
+        "Bryn Glas ac eglwys Pyllalai, lle daliodd Owain Glyndŵr Edmund, brawd Elizabeth, ar 22 Mehefin 1402", 1280, 960),
+    "em-plaque": fig("Dafydd ap Gruffudd and Harry Hotspur execution place, Shrewsbury.jpg", "Tipcake", SA4,
+        "The plaque in Shrewsbury. The left side remembers Dafydd ap Gruffudd, Prince of Wales, and the right side tells how Hotspur’s body was shown there in 1403",
+        "Y plac yn Amwythig. Mae’r ochr chwith yn cofio Dafydd ap Gruffudd, Tywysog Cymru, a’r ochr dde yn dweud sut y dangoswyd corff Hotspur yno yn 1403", 1280, 630),
+}
+
+CITES = dict([
+    _src("earl", "Dictionary of National Biography, the third earl", "Dictionary of National Biography, y trydydd iarll", "MORTIMER, EDMUND (II) DE, third Earl of March (1351–1381)", "T. F. Tout, Dictionary of National Biography, vol. 39, 1894, pp. 119–121", "T. F. Tout, Dictionary of National Biography, cyf. 39, 1894, tt. 119–121",
+         "Elizabeth’s father, with the birth dates of his children from the Wigmore annalist.", "Tad Elizabeth, gyda dyddiadau geni ei blant o waith croniclydd Wigmore.", _D39),
+    _src("edm", "Dictionary of National Biography, Sir Edmund", "Dictionary of National Biography, Syr Edmund", "MORTIMER, SIR EDMUND (III) DE (1376–1409?)", "T. F. Tout, Dictionary of National Biography, vol. 39, 1894, pp. 121–123", "T. F. Tout, Dictionary of National Biography, cyf. 39, 1894, tt. 121–123",
+         "Her brother: Bryn Glas, his marriage to Catrin, the partition and Harlech.", "Ei brawd: Bryn Glas, ei briodas â Chatrin, y rhannu a Harlech.", _D39),
+    _src("rog", "Dictionary of National Biography, the fourth earl", "Dictionary of National Biography, y pedwerydd iarll", "MORTIMER, ROGER (VI) DE, fourth Earl of March and Ulster (1374–1398)", "T. F. Tout, Dictionary of National Biography, vol. 39, 1894, pp. 145–146", "T. F. Tout, Dictionary of National Biography, cyf. 39, 1894, tt. 145–146",
+         "Her brother Roger, born at Usk, heir to the throne.", "Ei brawd Roger, a aned ym Mrynbuga, etifedd y goron.", _D39),
+    _src("hot", "Dictionary of National Biography, Hotspur", "Dictionary of National Biography, Hotspur", "PERCY, SIR HENRY, called Hotspur (1364–1403)", "James Tait, Dictionary of National Biography, vol. 44, 1895", "James Tait, Dictionary of National Biography, cyf. 44, 1895",
+         "His years in north Wales, his quarrel with the king, his death, his wife and children.", "Ei flynyddoedd yng ngogledd Cymru, ei ffrae â’r brenin, ei farwolaeth, ei wraig a’i blant.", _DHO),
+    _src("son", "Dictionary of National Biography, Hotspur’s son", "Dictionary of National Biography, mab Hotspur", "PERCY, HENRY, second Earl of Northumberland (1394–1455)", "Dictionary of National Biography, vol. 44, 1895", "Dictionary of National Biography, cyf. 44, 1895",
+         "The boy at York, his years in Scotland and his return.", "Y bachgen yn Efrog, ei flynyddoedd yn yr Alban a’i ddychweliad.", _D44),
+    _src("ada", "Adam of Usk", "Adda o Frynbuga", "Chronicon Adae de Usk, A.D. 1377–1421", "Adam of Usk, translated by Edward Maunde Thompson, 1904, pp. 166–167, 246–254, 282, 297–298", "Adda o Frynbuga, cyfieithiad Edward Maunde Thompson, 1904, tt. 166–167, 246–254, 282, 297–298",
+         "The Mortimer family tree, Bryn Glas and Shrewsbury, by a man of Usk who knew them.", "Achau’r Mortimeriaid, Bryn Glas ac Amwythig, gan ŵr o Frynbuga a’u hadwaenai.", _ADA),
+    _src("foe", "Rymer’s Foedera, 1403", "Foedera Rymer, 1403", "De arestando Elizabetham Percy: warrant to Robert Waterton, 8 October 1403", "Thomas Rymer, Foedera, vol. viii, p. 334; British History Online", "Thomas Rymer, Foedera, cyf. viii, t. 334; British History Online",
+         "The king’s own order to find and arrest her, in full.", "Gorchymyn y brenin ei hun i’w chael a’i dal, yn gyflawn.", _FOE, "la"),
+    _src("wy1", "Wylie, vol. I", "Wylie, cyf. I", "History of England under Henry the Fourth, vol. I", "James Hamilton Wylie, London, 1884", "James Hamilton Wylie, Llundain, 1884",
+         "The messages between Hotspur’s family and Owain in 1401, and the days after Shrewsbury.", "Y negeseuon rhwng teulu Hotspur ac Owain yn 1401, a’r dyddiau wedi Amwythig.", _WY1),
+    _src("wy2", "Wylie, vol. II", "Wylie, cyf. II", "History of England under Henry the Fourth, vol. II, pp. 409–410", "James Hamilton Wylie, London, 1894", "James Hamilton Wylie, Llundain, 1894",
+         "Lord Camoys, his marriage to Hotspur’s widow, and his trial in 1406.", "Yr Arglwydd Camoys, ei briodas â gweddw Hotspur, a’i brawf yn 1406.", _WY2),
+    _src("wy3", "Wylie, vol. III", "Wylie, cyf. III", "History of England under Henry the Fourth, vol. III, p. 433", "James Hamilton Wylie, London, 1896", "James Hamilton Wylie, Llundain, 1896",
+         "Her baptism by the Bishop of Hereford at four days old.", "Ei bedyddio gan Esgob Henffordd yn bedwar diwrnod oed.", _WY3),
+    _src("vch", "Victoria County History, Trotton", "Victoria County History, Trotton", "Trotton, in A History of the County of Sussex, vol. 4", "ed. L. F. Salzman, London, 1953; British History Online", "gol. L. F. Salzman, Llundain, 1953; British History Online",
+         "Lord Camoys at Agincourt, and the tomb described piece by piece.", "Yr Arglwydd Camoys yn Agincourt, a’r bedd wedi’i ddisgrifio ddarn wrth ddarn.", _VCH),
+    _src("mbs", "Monumental Brass Society", "Monumental Brass Society", "Trotton, Sussex, 15 October 2022", "Monumental Brass Society, 2022", "Monumental Brass Society, 2022",
+         "The brass, and the year of her death.", "Y pres, a blwyddyn ei marwolaeth.", _MBS),
+    _src("fo1", "Henry IV, Part 1", "Henry IV, Rhan 1", "Henry IV, Part 1, act 2 scene 3 and act 3 scene 1", "William Shakespeare; Folger Shakespeare Library", "William Shakespeare; Folger Shakespeare Library",
+         "Kate and Hotspur, and the evening in Wales with Glendower.", "Kate a Hotspur, a’r noson yng Nghymru gyda Glendower.", _FO1),
+    _src("fo2", "Henry IV, Part 2", "Henry IV, Rhan 2", "Henry IV, Part 2, act 2 scene 3", "William Shakespeare; Folger Shakespeare Library", "William Shakespeare; Folger Shakespeare Library",
+         "Lady Percy’s speech as a widow.", "Araith yr Arglwyddes Percy yn weddw.", _FO2),
+])
+
+TITLE = "Elizabeth Mortimer of Usk, the Real Lady Percy of Shakespeare"
+TITLE_CY = "Elizabeth Mortimer o Frynbuga, Arglwyddes Percy Shakespeare"
+
+P_EN = _own([
+    "On 8 October 1403 the king of England was at Gloucester, and he sealed an order to a squire named Robert Waterton. Waterton was to look for a woman. He was to arrest her wherever she could be found, take as many horses as he needed for the work, and bring her before the king in person, to answer what would be put to her.[[foe]]",
+    "Her name was Elizabeth. The order calls her the wife of the late Henry Percy, knight.[[foe]] Everyone knew him as Hotspur. He had been killed eleven weeks before, at Shrewsbury, on his way to join Owain Glyndŵr.[[hot]]",
+    "She was a daughter of Usk, and Llywelyn the Great was her forefather. Her brother had married Owain’s daughter. Nearly two hundred years later Shakespeare put her on the stage in London, and he called her Kate.[[earl,ada,edm,vch]]",
+    "|| Born | Usk, 12 February 1371",
+    "|| Parents | Edmund Mortimer, third Earl of March, and Philippa, granddaughter of Edward III",
+    "|| Forefather | Llywelyn the Great, through his daughter Gwladus Ddu",
+    "|| Husbands | Sir Henry Percy, called Hotspur; Thomas, Lord Camoys",
+    "|| Brother | Sir Edmund Mortimer, husband of Catrin, daughter of Owain Glyndŵr",
+    "|| Children | Henry, second Earl of Northumberland, and Elizabeth",
+    "|| Died | 1417; her tomb is at Trotton in Sussex",
+    "## Born at Usk",
+    "The canons of Wigmore Abbey kept a chronicle of the Mortimers, because the Mortimers had founded their house. Elizabeth was the eldest, and she was born at Usk on 12 February 1371.[[earl]] When she was four days old the Bishop of Hereford baptised her and confirmed her, both on the same day.[[wy3]]",
+    "!! em-usk",
+    "Her father was twenty. He was Edmund Mortimer, Earl of March, and he had been called to his first parliament only the month before. Her mother was Philippa, the only daughter of Lionel, Duke of Clarence, who was a son of Edward III.[[earl]]",
+    "Between them they had an enormous amount of land. It lay in Shropshire and Herefordshire, all through the March of Wales, and across the sea in Ireland.[[earl]] The earl was lord of Usk.[[ada]] Elizabeth’s brother Roger was born there too, in April 1374, and the prioress of Usk was one of those who stood as his sponsors at the font. Philippa and young Edmund came after them, and they were born at Ludlow.[[earl,rog]]",
+    "-> place-usk-castle.html | Usk Castle, home of the Mortimers",
+    "The earl looked after his own people in Usk. One of his tenants had a clever son called Adam, and he paid for the boy to study law at Oxford.[[earl]] Adam of Usk never forgot it. He wrote a chronicle of his times, and half a lifetime later, when he had to tell how the earl’s younger son had been beaten in battle, he stopped to say that this was the son of ‘the lord of Usk’, who ‘gave me an exhibition at the schools’.[[ada]]",
+    "-> person-adam-of-usk.html | Adam of Usk, the chronicler",
+    "## The Blood of Gwladus Ddu",
+    "It was Adam who set out the family tree, name by name. He went back from the Mortimers of his own day, father to father, until he came to ‘Gwladus the Dark, daughter of Llewellyn, son of Jorwerth’, prince of north Wales. From there he took the line on through the kings of Britain, all the way to Adam in the garden.[[ada]]",
+    "Gwladus Ddu was the daughter of Llywelyn the Great, and she had married Ralph Mortimer of Wigmore in 1230.[[cite:e8a-lloyd2,e8a-dwb-mortimer]] So Elizabeth had the blood of the princes of Gwynedd in her.",
+    "-> person-gwladus-ddu.html | Gwladus Ddu, daughter of Llywelyn the Great",
+    "It had not always made the Mortimers good kinsmen. In 1282 it was two of the grandsons of Gwladus, Roger and Edmund, who let Llywelyn ap Gruffudd believe that they would come over to him, and drew him to his death near Builth.[[cite:g05-stephenson,cbb-tjones-builth]] A hundred and twenty years later another Edmund Mortimer stood beside a Prince of Wales, and he was Elizabeth’s own brother.",
+    "## An Oak Bridge from the Usk",
+    "She was not a child for long. In 1379 the king made her father his lieutenant in Ireland. He made his will at Denbigh on 1 May 1380, and sailed. He wanted to build a bridge in Ulster, over the river Bann, and the forests there were in the hands of the O’Neills and he could get no timber out of them. He sent home for it. The oak came over the sea from his lands on the Usk.[[earl]]",
+    "In the winter of 1381 he crossed a river in Munster and caught cold, and he died at Cork two days after Christmas. His wife had died before him.[[earl]] Elizabeth was ten years old. Roger, who was seven, was Earl of March, and he was a ward of the king.[[rog]]",
+    "She was married to the heir of one of the great families of the north of England. Henry Percy was the eldest son of the Earl of Northumberland, and he was nearly seven years older than she was.[[hot]] He had been knighted at Windsor before he was thirteen, and had gone to war the year after. He spent much of his youth on the border, chasing the Scots, and it was the Scots who gave him his name. They called him Hatspore, because he was never still.[[hot]]",
+    "They had a son, Henry, and a daughter who was called Elizabeth after her mother.[[hot]]",
+    "## Hotspur in Wales",
+    "In 1385 Richard II, who had no children, told his parliament that if he died the crown would go to Roger Mortimer, the boy from Usk.[[rog]] It did not turn out so. Roger was killed in Ireland in 1398, and his son was a child of six. The next year Henry of Lancaster took the throne from Richard and became Henry IV.[[rog,hot]]",
+    "The Percys had helped him to do it, and they had their reward. Hotspur was given north Wales to govern. He was justiciar there, he was constable of Chester, Flint, Conwy and Caernarfon, and he had Anglesey and Beaumaris for his life.[[hot]] It was a fine present until September 1400. Then Owain Glyndŵr raised his standard.[[cite:gl-owain-dwb]]",
+    "On Good Friday 1401 Owain’s cousins of the house of Tudur took Conwy Castle. Hotspur besieged it for a month before he had it back, and the king would pay only half of what it had cost him. He gave up his post in Wales that autumn.[[hot]]",
+    "There were other messages going to and fro that winter, and Elizabeth’s family was in the middle of them. The Percys sent to her brother, Sir Edmund Mortimer, and Edmund passed the word to Owain. Owain answered that he was willing to have peace. The ruin and the killing were no fault of his, he said, and part of his own inheritance had been taken from him.[[wy1]]",
+    "## A Brother Taken at Bryn Glas",
+    "The next summer Owain came into Maelienydd, which was Mortimer land. Edmund was at Ludlow. He was twenty-five, and he was the head of the family while his nephew was a boy. He called out the men of Herefordshire, and his own Welsh tenants, and went to meet him.[[edm]]",
+    "They fought on 22 June 1402, on the hill called Bryn Glas above the church of Pilleth. Edmund led his men up the slope. When the fighting began some of his Welsh archers turned round and shot for Owain. It was a great victory for Owain, and at the end of the day Edmund Mortimer was Owain’s prisoner.[[edm,ada]]",
+    "!! em-pilleth",
+    "-> battle-bryn-glas-pilleth.html | Bryn Glas, 1402, Owain’s great victory",
+    "Owain took him away to the mountains of Eryri, and treated him with kindness and respect.[[edm]] Elizabeth’s husband set about getting him home. A ransom was the usual thing, and the king forbade it. In October he sent for Edmund’s silver and his jewels, and had them carried to the treasury.[[edm]]",
+    "Hotspur had it out with him to his face. He had just beaten the Scots at Homildon Hill, and he would not hand over his chief prisoner, and he asked again to be let ransom his brother-in-law. The king called him a traitor. One chronicle says that he drew his dagger. Hotspur walked out. ‘Not here,’ he said, ‘but in the field.’[[hot]]",
+    "Edmund did not wait for any of them. About the end of November he married Catrin, Owain’s daughter, with great splendour, and the prisoner was a son of the house.[[edm]] A fortnight later he wrote to his tenants in Radnor. Owain’s quarrel, he told them, was ‘good and reasonable’, and he had joined it. It was to restore King Richard if he was alive, and if he was not, to put the crown on ‘my honoured nephew, who is the right heir’. And Owain was to have his right in Wales.[[cite:aia-bradley-letter]]",
+    "-> person-catrin-glyndwr.html | Catrin, daughter of Owain Glyndŵr",
+    "## Eleven Weeks",
+    "The honoured nephew was Elizabeth’s nephew as well. In July 1403 Hotspur came to Chester with a hundred and sixty horsemen, and called on the county to rise. Henry was to be put down, young Edmund Mortimer was to be king, and Wales was to be free under Owain. They were to meet Owain on the Severn.[[hot]]",
+    "The king got to Shrewsbury first, by a day. Hotspur had spent the night at a village two miles off, and in the morning he found that he had left his favourite sword there. He asked what the place was called, and they told him that it was Berwick. A soothsayer had once said that he would die at Berwick, and he had always thought that it meant the town on the Scottish border. ‘Then has my plough reached its last furrow,’ he said.[[hot,ada]]",
+    "He was killed that afternoon, 21 July, a long way out in front of his men.[[hot]] Adam of Usk was in Rome that year. Hotspur, he wrote, was ‘the flower and glory of the chivalry of Christendom’.[[ada]]",
+    "-> battle-shrewsbury-1403.html | The Battle of Shrewsbury, 1403",
+    "They buried him at Whitchurch. A day or two later, so that nobody should say that he was still alive, the king had him dug up again and brought back to Shrewsbury. His body was set up between two millstones in the open street, with soldiers to guard it. Then his head was sent to York, and the rest of him to London, Bristol, Newcastle and Chester.[[hot,wy1]]",
+    "!! em-plaque",
+    "Elizabeth had been married to him, and was the sister of the man at Owain’s right hand, and the aunt of the boy who ought to have been king. The order of 8 October gives no charge against her. It says only that there were ‘certain causes specially moving us’.[[foe]] She was put under arrest.[[hot]] Her son Henry, who was nine, had been taken to York in August by his grandfather, and shown to the king.[[son]]",
+    "## The Three Shares",
+    "The family did not give in. On 28 February 1405 three men put their seals to an agreement to divide the kingdom. The south of England was for Edmund Mortimer, and the north of it for the Earl of Northumberland. Owain was to have Wales, and a Wales that ran far out beyond its old borders, to the Severn and the Trent.[[cite:gl-ogs-1405,g20-bradley-indenture,gl-owain-dwb]]",
+    "It is called the Tripartite Indenture. Edmund was Elizabeth’s brother. Northumberland was Hotspur’s father. Owain was her brother’s father-in-law. All three of the men who were to share out Wales and England were bound to her by blood or by marriage.[[edm,hot]]",
+    "-> event-the-tripartite-indenture.html | The Tripartite Indenture, 1405",
+    "It was a hard spring. In March Owain’s eldest son, Gruffudd, attacked the castle of Usk, where she had been a child, and he was captured there.[[ada]] The old earl fled to Scotland that year. Her son, who was eleven, had gone there before him, and the Scots kept him for ten years, though they always treated him with honour.[[son]]",
+    "Edmund stayed with Owain to the last. He died in the siege of Harlech, and there were songs about him afterwards.[[edm,ada]] When the castle fell in 1409 Catrin was taken to London with her mother and her children, and she died there in 1413.[[cite:g46-bradley-catrin,g46-bbc-catrin-2003]]",
+    "## Lord Camoys",
+    "By 1406 Elizabeth had married again. Thomas, Lord Camoys, was a Sussex man, and the king had trusted him to bring his new queen over from Brittany.[[wy2]]",
+    "That year Lord Camoys was in charge of the ships that saw the king across the mouth of the Thames. The French fell on them in the middle of the river. They took four ships, and the king himself barely got to land. Afterwards it was suspected that Camoys had arranged it, for he was the husband of Hotspur’s widow. He was arrested and put on trial, and on 31 October he was cleared.[[wy2]]",
+    "Henry IV died in 1413. The new king took pity on Elizabeth’s son, and in November 1414 he gave him back his title and his lands.[[son]] The next autumn, on the field of Agincourt, it was Lord Camoys who commanded the left wing for Henry V.[[vch]] And on 16 March 1416 young Henry Percy, home from Scotland, stood up in parliament and did homage as Earl of Northumberland.[[son]] His mother lived just long enough to know it. She died in 1417, and Lord Camoys four years after her.[[mbs]]",
+    "They are in the church of St George at Trotton. The tomb stands by itself in the middle of the chancel, under a slab of Purbeck marble more than nine feet long, and the two of them are on it in brass. He is in his armour with the Garter. She has a mantle, and her hair is done up in a net. He is holding her hand. The Monumental Brass Society says that it might well be chosen as the finest English brass of the fifteenth century.[[vch,mbs]] Three of the old shields are left, and on one of them are the arms of Mortimer.[[vch]]",
+    "## Gentle Kate",
+    "When Shakespeare wrote Henry IV he gave Hotspur a wife who was not afraid of him. He called her Kate. She finds him talking in his sleep about ‘iron wars’, and wants to know what he is hiding. ‘I fear my brother Mortimer doth stir about his title,’ she says. He will not tell her. ‘In faith, I’ll break thy little finger, Harry,’ says Kate, ‘an if thou wilt not tell me all things true.’[[fo1]]",
+    "In the next play she is a widow. The old earl means to go to war again, and she tells him that it is too late. Her Harry had looked to the north for his father’s soldiers, and they had never come. ‘Had my sweet Harry had but half their numbers,’ she says, she might have been hanging on his neck that day.[[fo2]]",
+    "There is one evening when Shakespeare takes her to Wales. The men have been dividing up the map in Glendower’s house, and the wives come in to say goodbye. Mortimer’s wife is Glendower’s daughter. ‘My wife can speak no English, I no Welsh,’ says Mortimer, and he swears that he will learn it, for her tongue makes it ‘as sweet as ditties highly penned, sung by a fair queen in a summer’s bower’. Then she speaks to him in Cymraeg (Welsh), and she sings. Shakespeare did not write her words down. The book says only that the lady sings a Welsh song.[[fo1]]",
+    "Hotspur makes a joke of it. ‘Now I perceive the devil understands Welsh,’ he says. And Kate tells him to be quiet. ‘Lie still, you thief, and hear the lady sing in Welsh.’[[fo1]]",
+    "The real Elizabeth had been born in a Welsh town, of the line of Llywelyn the Great, and the lady of the song was her brother’s wife. She paid for it. She lost a husband and a brother in Owain’s war, her son was taken from her, and a king sent a squire to hunt for her.[[ada,edm,hot,son,foe]] But her son was an earl in the end, and the crown came to her family after all, for her brother Roger’s great-grandson was King Edward IV.[[rog]] And in the theatres of London, when the Welsh song began, it was Kate from Usk who made the English soldier hold his tongue and listen.[[fo1]]",
+])
+
+P_CY = _own([
+    "Ar 8 Hydref 1403 roedd brenin Lloegr yng Nghaerloyw, a seliodd orchymyn i ysgwïer o’r enw Robert Waterton. Roedd Waterton i ddod o hyd i un wraig neilltuol. Roedd i’w dal ble bynnag y gellid cael hyd iddi, i gymryd cynifer o geffylau ag yr oedd eu hangen at y gwaith, ac i’w dwyn gerbron y brenin ei hun, i ateb yr hyn a ofynnid iddi.[[foe]]",
+    "Elizabeth oedd ei henw. Gwraig y diweddar Henry Percy, marchog, yw hi yn y gorchymyn.[[foe]] Fel Hotspur yr adwaenai pawb ef. Fe’i lladdwyd un wythnos ar ddeg ynghynt, yn Amwythig, ar ei ffordd i ymuno ag Owain Glyndŵr.[[hot]]",
+    "Merch o Frynbuga oedd hi, ac un o’i chyndadau oedd Llywelyn Fawr. Roedd ei brawd wedi priodi merch Owain. Bron ddau gan mlynedd wedyn rhoddodd Shakespeare hi ar lwyfan yn Llundain, a Kate yw ei henw ganddo ef.[[earl,ada,edm,vch]]",
+    "|| Ganed | Brynbuga, 12 Chwefror 1371",
+    "|| Rhieni | Edmund Mortimer, trydydd Iarll y Mers, a Philippa, wyres Edward III",
+    "|| Cyndad | Llywelyn Fawr, drwy ei ferch Gwladus Ddu",
+    "|| Gwŷr | Syr Henry Percy, a elwid Hotspur; Thomas, Arglwydd Camoys",
+    "|| Brawd | Syr Edmund Mortimer, gŵr Catrin, merch Owain Glyndŵr",
+    "|| Plant | Henry, ail Iarll Northumberland, ac Elizabeth",
+    "|| Bu farw | 1417; mae ei bedd yn Trotton yn Sussex",
+    "## Ganed ym Mrynbuga",
+    "Cadwai canoniaid Abaty Wigmore gronicl o’r Mortimeriaid, am mai’r Mortimeriaid a sefydlodd eu tŷ. Elizabeth oedd yr hynaf o’r plant, ac ym Mrynbuga y ganed hi ar 12 Chwefror 1371.[[earl]] Pan oedd yn bedwar diwrnod oed fe’i bedyddiwyd ac fe’i conffirmiwyd gan Esgob Henffordd, y ddau ar yr un diwrnod.[[wy3]]",
+    "!! em-usk",
+    "Ugain oed oedd ei thad. Edmund Mortimer, Iarll y Mers, oedd ef, a’r mis cynt y galwyd ef i’w senedd gyntaf. Philippa oedd ei mam, unig ferch Lionel, Dug Clarence, a oedd yn fab i Edward III.[[earl]]",
+    "Rhyngddynt roedd ganddynt lawer iawn o dir. Roedd yn swydd Amwythig a swydd Henffordd, ar hyd y Mers yng Nghymru, a thros y môr yn Iwerddon.[[earl]] Yr iarll oedd arglwydd Brynbuga.[[ada]] Yno hefyd y ganed Roger, brawd Elizabeth, ym mis Ebrill 1374, ac roedd priores Brynbuga yn un o’i noddwyr wrth y bedyddfaen. Daeth Philippa ac Edmund ifanc ar eu hôl, ac yn Llwydlo y ganed y ddau.[[earl,rog]]",
+    "-> place-usk-castle.html | Castell Brynbuga, cartref y Mortimeriaid",
+    "Gofalai’r iarll am ei bobl ei hun ym Mrynbuga. Roedd gan un o’i denantiaid fab galluog o’r enw Adda, a thalodd yr iarll i’r bachgen astudio’r gyfraith yn Rhydychen.[[earl]] Nid anghofiodd Adda o Frynbuga hynny erioed. Ysgrifennodd gronicl o’i oes, a hanner oes yn ddiweddarach, pan oedd yn rhaid iddo adrodd sut y trechwyd mab iau’r iarll mewn brwydr, arhosodd i ddweud mai mab oedd hwn i arglwydd Brynbuga, a dalodd am ei addysg.[[ada]]",
+    "-> person-adam-of-usk.html | Adda o Frynbuga, y croniclydd",
+    "## Gwaed Gwladus Ddu",
+    "Adda a osododd yr achau i lawr, enw wrth enw. Aeth yn ôl o Fortimeriaid ei ddydd ei hun, o dad i dad, nes dod at Wladus Ddu, merch Llywelyn ab Iorwerth, tywysog Gwynedd. Oddi yno aeth â’r llinach ymlaen drwy frenhinoedd Prydain, yr holl ffordd at yr Adda cyntaf yn yr ardd.[[ada]]",
+    "Merch Llywelyn Fawr oedd Gwladus Ddu, ac roedd wedi priodi Ralph Mortimer o Wigmore yn 1230.[[cite:e8a-lloyd2,e8a-dwb-mortimer]] Felly roedd gwaed tywysogion Gwynedd yn Elizabeth.",
+    "-> person-gwladus-ddu.html | Gwladus Ddu, merch Llywelyn Fawr",
+    "Nid oedd hynny bob amser wedi gwneud y Mortimeriaid yn geraint da. Yn 1282 dau o wyrion Gwladus, Roger ac Edmund, a adawodd i Lywelyn ap Gruffudd gredu y dôi’r ddau drosodd ato, a’i ddenu i’w farwolaeth ger Llanfair-ym-Muallt.[[cite:g05-stephenson,cbb-tjones-builth]] Ganrif ac ugain mlynedd wedyn safodd Edmund Mortimer arall wrth ochr Tywysog Cymru, a brawd Elizabeth oedd hwnnw.",
+    "## Pont o Dderw Dyffryn Wysg",
+    "Ni chafodd fod yn blentyn yn hir. Yn 1379 gwnaeth y brenin ei thad yn rhaglaw iddo yn Iwerddon. Gwnaeth yr iarll ei ewyllys yn Ninbych ar 1 Mai 1380, a hwylio. Roedd am godi pont yn Ulster, dros afon Bann, ond roedd y coedwigoedd yno yn nwylo’r O’Neilliaid ac ni allai gael coed ohonynt. Anfonodd adref amdanynt. Dros y môr o’i diroedd ar lannau Wysg y daeth y derw.[[earl]]",
+    "Yng ngaeaf 1381 croesodd afon yn Munster a chael annwyd, a bu farw yng Nghorc ddeuddydd wedi’r Nadolig. Roedd ei wraig wedi marw o’i flaen.[[earl]] Deg oed oedd Elizabeth. Roger, yn saith oed, oedd Iarll y Mers, ac roedd dan ofal y brenin.[[rog]]",
+    "Fe’i priodwyd ag etifedd un o deuluoedd mawr gogledd Lloegr. Henry Percy oedd mab hynaf Iarll Northumberland, ac roedd bron saith mlynedd yn hŷn na hi.[[hot]] Fe’i hurddwyd yn farchog yn Windsor cyn ei fod yn dair ar ddeg, ac aeth i ryfel y flwyddyn wedyn. Ar y ffin y treuliodd lawer o’i ieuenctid, yn ymlid yr Albanwyr, a’r Albanwyr a roddodd ei enw iddo. Hatspore oedd eu henw arno, am na fyddai byth yn llonydd.[[hot]]",
+    "Cawsant fab, Henry, a merch a enwyd yn Elizabeth ar ôl ei mam.[[hot]]",
+    "## Hotspur yng Nghymru",
+    "Yn 1385 dywedodd Richard II, nad oedd ganddo blant, wrth ei senedd mai i Roger Mortimer, y bachgen o Frynbuga, yr âi’r goron pe bai ef yn marw.[[rog]] Nid felly y bu. Lladdwyd Roger yn Iwerddon yn 1398, a phlentyn chwech oed oedd ei fab. Y flwyddyn wedyn cymerodd Harri o Gaerhirfryn yr orsedd oddi ar Richard, a dod yn Harri IV.[[rog,hot]]",
+    "Roedd y Percyaid wedi’i helpu, a chawsant eu gwobr. Rhoddwyd gogledd Cymru i Hotspur i’w lywodraethu. Ef oedd yr ustus yno, ef oedd cwnstabl Caer, y Fflint, Conwy a Chaernarfon, a châi Ynys Môn a Biwmares am ei oes.[[hot]] Anrheg wych oedd hi hyd fis Medi 1400. Yna cododd Owain Glyndŵr ei faner.[[cite:gl-owain-dwb]]",
+    "Ar Wener y Groglith 1401 cipiodd cefndryd Owain, o deulu Tudur, Gastell Conwy. Bu Hotspur yn gwarchae arno am fis cyn ei gael yn ôl, a dim ond hanner y gost a dalai’r brenin iddo. Rhoddodd ei swydd yng Nghymru heibio yr hydref hwnnw.[[hot]]",
+    "Roedd negeseuon eraill yn mynd ac yn dod y gaeaf hwnnw, a theulu Elizabeth yn eu canol. Anfonodd y Percyaid at ei brawd, Syr Edmund Mortimer, a throsglwyddodd Edmund y gair i Owain. Atebodd Owain ei fod yn fodlon cael heddwch. Nid arno ef yr oedd y bai am y difrod a’r lladd, meddai, ac roedd rhan o’i etifeddiaeth ei hun wedi’i dwyn oddi arno.[[wy1]]",
+    "## Dal ei Brawd ym Mryn Glas",
+    "Yr haf canlynol daeth Owain i Faelienydd, a thir y Mortimeriaid oedd hwnnw. Yn Llwydlo yr oedd Edmund. Pump ar hugain oedd ei oed, ac ef oedd pen y teulu tra oedd ei nai yn fachgen. Galwodd ynghyd wŷr swydd Henffordd, a’i denantiaid Cymreig ei hun, a mynd i’w gyfarfod.[[edm]]",
+    "Ar 22 Mehefin 1402 y buont yn ymladd, ar y bryn a elwir Bryn Glas uwchben eglwys Pyllalai. Arweiniodd Edmund ei wŷr i fyny’r llethr. Pan ddechreuodd yr ymladd trodd rhai o’i saethwyr Cymreig a saethu dros Owain. Buddugoliaeth fawr i Owain oedd hi, ac ar ddiwedd y dydd roedd Edmund Mortimer yn garcharor iddo.[[edm,ada]]",
+    "!! em-pilleth",
+    "-> battle-bryn-glas-pilleth.html | Bryn Glas, 1402, buddugoliaeth fawr Owain",
+    "Aeth Owain ag ef i fynyddoedd Eryri, a’i drin yn garedig ac â pharch.[[edm]] Aeth gŵr Elizabeth ati i’w gael adref. Pridwerth oedd y drefn arferol, ond gwaharddodd y brenin hynny. Ym mis Hydref anfonodd am lestri arian Edmund a’i emau, a’u cludo i’r trysorlys.[[edm]]",
+    "Aeth Hotspur ato a dweud ei feddwl yn ei wyneb. Roedd newydd guro’r Albanwyr ar Homildon Hill, ac ni fynnai roi ei garcharor pennaf i fyny, a gofynnodd eto am gael talu pridwerth ei frawd-yng-nghyfraith. Galwodd y brenin ef yn fradwr. Dywed un cronicl iddo dynnu ei ddagr. Cerddodd Hotspur allan. ‘Nid yma,’ meddai, ‘ond ar y maes.’[[hot]]",
+    "Nid arhosodd Edmund am yr un ohonynt. Tua diwedd Tachwedd priododd Gatrin, merch Owain, â rhwysg mawr, ac roedd y carcharor yn fab yn y tŷ.[[edm]] Bythefnos yn ddiweddarach ysgrifennodd at ei denantiaid ym Maesyfed. Roedd achos Owain, meddai wrthynt, yn dda ac yn rhesymol, ac roedd wedi ymuno ag ef. Y nod oedd adfer y Brenin Richard os oedd yn fyw, ac os nad oedd, rhoi’r goron i’w nai anrhydeddus, yr etifedd cyfiawn. Ac roedd Owain i gael ei hawl yng Nghymru.[[cite:aia-bradley-letter]]",
+    "-> person-catrin-glyndwr.html | Catrin, merch Owain Glyndŵr",
+    "## Un Wythnos ar Ddeg",
+    "Roedd y nai anrhydeddus yn nai i Elizabeth hefyd. Ym mis Gorffennaf 1403 daeth Hotspur i Gaer gyda chant a thrigain o wŷr meirch, a galw ar y sir i godi. Roedd Harri i’w ddiorseddu, Edmund Mortimer ifanc i fod yn frenin, a Chymru i fod yn rhydd dan Owain. Ar lan Hafren yr oeddent i gyfarfod ag Owain.[[hot]]",
+    "Y brenin a gyrhaeddodd Amwythig gyntaf, o ddiwrnod. Roedd Hotspur wedi treulio’r nos mewn pentref ddwy filltir i ffwrdd, ac yn y bore gwelodd ei fod wedi gadael ei hoff gleddyf yno. Gofynnodd beth oedd enw’r lle, a dywedwyd wrtho mai Berwick ydoedd. Roedd dewin wedi dweud wrtho unwaith mai yn Berwick y byddai farw, a’r dref ar ffin yr Alban oedd honno yn ei feddwl ef erioed. ‘Felly mae fy aradr wedi cyrraedd ei chwys olaf,’ meddai.[[hot,ada]]",
+    "Fe’i lladdwyd y prynhawn hwnnw, 21 Gorffennaf, ymhell ar y blaen i’w wŷr.[[hot]] Yn Rhufain yr oedd Adda o Frynbuga y flwyddyn honno. Hotspur, ysgrifennodd, oedd blodeuyn a gogoniant marchogion Cred.[[ada]]",
+    "-> battle-shrewsbury-1403.html | Brwydr Amwythig, 1403",
+    "Fe’i claddwyd yn Whitchurch. Ymhen diwrnod neu ddau, rhag i neb ddweud ei fod yn fyw o hyd, parodd y brenin ei godi o’r bedd a’i ddwyn yn ôl i Amwythig. Gosodwyd ei gorff i sefyll rhwng dau faen melin yn y stryd agored, a milwyr yn ei warchod. Yna anfonwyd ei ben i Efrog, a’r gweddill ohono i Lundain, Bryste, Newcastle a Chaer.[[hot,wy1]]",
+    "!! em-plaque",
+    "Buasai Elizabeth yn wraig iddo, ac roedd yn chwaer i’r gŵr ar ddeheulaw Owain, ac yn fodryb i’r bachgen a ddylai fod yn frenin. Nid yw gorchymyn 8 Hydref yn enwi’r un cyhuddiad yn ei herbyn. Dywed yn unig fod rhesymau arbennig yn cymell y brenin.[[foe]] Fe’i daliwyd.[[hot]] Roedd ei mab Henry, yn naw oed, wedi’i ddwyn i Efrog ym mis Awst gan ei daid, a’i ddangos i’r brenin.[[son]]",
+    "## Y Tair Rhan",
+    "Nid ildiodd y teulu. Ar 28 Chwefror 1405 rhoddodd tri gŵr eu sêl ar gytundeb i rannu’r deyrnas. De Lloegr oedd rhan Edmund Mortimer, a’i gogledd oedd rhan Iarll Northumberland. Roedd Owain i gael Cymru, a honno’n Gymru a ymestynnai ymhell y tu hwnt i’w hen ffiniau, hyd at Hafren a Thrent.[[cite:gl-ogs-1405,g20-bradley-indenture,gl-owain-dwb]]",
+    "Y Cytundeb Tridarn yw’r enw arno. Brawd Elizabeth oedd Edmund. Tad Hotspur oedd Northumberland. Tad-yng-nghyfraith ei brawd oedd Owain. Roedd pob un o’r tri a oedd i rannu Cymru a Lloegr rhyngddynt yn perthyn iddi drwy waed neu drwy briodas.[[edm,hot]]",
+    "-> event-the-tripartite-indenture.html | Y Cytundeb Tridarn, 1405",
+    "Gwanwyn caled oedd hwnnw. Ym mis Mawrth ymosododd Gruffudd, mab hynaf Owain, ar gastell Brynbuga, lle buasai hi’n blentyn, ac fe’i daliwyd yno.[[ada]] Ffodd yr hen iarll i’r Alban y flwyddyn honno. Roedd ei mab, yn un ar ddeg oed, wedi mynd yno o’i flaen, a chadwodd yr Albanwyr ef am ddeng mlynedd, er iddynt ei drin ag anrhydedd bob amser.[[son]]",
+    "Arhosodd Edmund gydag Owain hyd y diwedd. Bu farw yng ngwarchae Harlech, a bu canu amdano wedyn.[[edm,ada]] Pan syrthiodd y castell yn 1409 aed â Chatrin i Lundain gyda’i mam a’i phlant, ac yno y bu farw yn 1413.[[cite:g46-bradley-catrin,g46-bbc-catrin-2003]]",
+    "## Yr Arglwydd Camoys",
+    "Erbyn 1406 roedd Elizabeth wedi priodi eto. Gŵr o Sussex oedd Thomas, Arglwydd Camoys, ac roedd y brenin wedi ymddiried ynddo i ddod â’i frenhines newydd drosodd o Lydaw.[[wy2]]",
+    "Y flwyddyn honno yr Arglwydd Camoys oedd yng ngofal y llongau a hebryngai’r brenin ar draws aber Tafwys. Ymosododd y Ffrancwyr arnynt ar ganol yr afon. Cipiwyd pedair llong, a phrin y cyrhaeddodd y brenin ei hun y lan. Wedyn amheuwyd mai Camoys a drefnodd y peth, am ei fod yn ŵr i weddw Hotspur. Fe’i daliwyd a’i roi ar brawf, ac ar 31 Hydref fe’i cafwyd yn ddieuog.[[wy2]]",
+    "Bu farw Harri IV yn 1413. Tosturiodd y brenin newydd wrth fab Elizabeth, ac ym mis Tachwedd 1414 rhoddodd ei deitl a’i diroedd yn ôl iddo.[[son]] Yr hydref wedyn, ar faes Agincourt, yr Arglwydd Camoys oedd yn arwain yr adain chwith dros Harri V.[[vch]] Ac ar 16 Mawrth 1416 safodd Henry Percy ifanc, gartref o’r Alban, yn y senedd a thalu gwrogaeth yn Iarll Northumberland.[[son]] Prin y cafodd ei fam fyw i wybod hynny. Bu farw yn 1417, a’r Arglwydd Camoys bedair blynedd ar ei hôl.[[mbs]]",
+    "Yn eglwys San Siôr yn Trotton y maent. Saif y bedd ar ei ben ei hun ar ganol y gangell, dan slab o farmor Purbeck dros naw troedfedd o hyd, ac arno mae’r ddau mewn pres. Mae ef yn ei arfwisg gyda’r Gardas. Mae ganddi hi fantell, a’i gwallt wedi’i godi mewn rhwyd. Mae ef yn dal ei llaw. Dywed y Monumental Brass Society y gellid yn hawdd ei ddewis yn bres gorau Lloegr yn y bymthegfed ganrif.[[vch,mbs]] Mae tair o’r hen darianau ar ôl, ac ar un ohonynt mae arfau Mortimer.[[vch]]",
+    "## Kate Dirion",
+    "Pan ysgrifennodd Shakespeare Henry IV rhoddodd i Hotspur wraig nad oedd yn ei ofni. Galwodd hi’n Kate. Mae’n ei glywed yn siarad yn ei gwsg am ryfeloedd haearn, ac mae arni eisiau gwybod beth y mae’n ei guddio. Mae arni ofn, meddai, fod ei brawd Mortimer yn codi i hawlio ei deitl. Ni wna Hotspur ddweud. Ar fy ngwir, meddai Kate, mi dorraf dy fys bach di, Harry, os na ddywedi di’r cwbl wrthyf yn onest.[[fo1]]",
+    "Yn y ddrama nesaf gweddw yw hi. Mae’r hen iarll am fynd i ryfel eto, a dywed hithau wrtho ei bod yn rhy hwyr. Roedd ei Harry wedi edrych tua’r gogledd am filwyr ei dad, ac ni ddaethant byth. Pe bai fy Harry annwyl wedi cael dim ond hanner eu nifer, meddai, gallai fod yn hongian am ei wddf y diwrnod hwnnw.[[fo2]]",
+    "Mae un noson pan aiff Shakespeare â hi i Gymru. Bu’r dynion yn rhannu’r map yn nhŷ Glendower, a daw’r gwragedd i mewn i ffarwelio. Merch Glendower yw gwraig Mortimer. Ni fedr fy ngwraig air o Saesneg, na minnau air o Gymraeg, meddai Mortimer, ac mae’n tyngu y bydd yn dysgu’r iaith, am fod ei thafod hi’n ei gwneud mor felys â chaneuon cain a genir gan frenhines deg mewn deildy haf. Yna mae hi’n siarad ag ef yn Gymraeg, ac yn canu. Nid ysgrifennodd Shakespeare ei geiriau. Dywed y llyfr yn unig fod y foneddiges yn canu cân Gymraeg.[[fo1]]",
+    "Gwna Hotspur jôc o’r peth. Gwelaf yn awr fod y diafol yn deall Cymraeg, meddai. A Kate sy’n dweud wrtho am dewi. Gorwedd yn llonydd, y lleidr, a gwrando ar y foneddiges yn canu yn Gymraeg.[[fo1]]",
+    "Mewn tref yng Nghymru y ganed yr Elizabeth go iawn, o linach Llywelyn Fawr, a gwraig ei brawd oedd boneddiges y gân. Talodd yn ddrud am hynny. Collodd ŵr a brawd yn rhyfel Owain, dygwyd ei mab oddi arni, ac anfonodd brenin ysgwïer i chwilio amdani.[[ada,edm,hot,son,foe]] Ond iarll oedd ei mab yn y diwedd, a daeth y goron i’w theulu wedi’r cwbl, oherwydd gor-ŵyr ei brawd Roger oedd y Brenin Edward IV.[[rog]] Ac yn theatrau Llundain, pan ddechreuai’r gân Gymraeg, Kate o Frynbuga a wnâi i’r milwr o Sais ddal ei dafod a gwrando.[[fo1]]",
+])
+
+STORY = dict(id="elizabeth-mortimer-usk", era="medieval", art="castle", mins=11, figs=FIGS, people=[], places=[],
+  links=[("place-usk-castle.html", "Usk Castle", "Castell Brynbuga"), ("person-catrin-glyndwr.html", "Catrin Glyndŵr", "Catrin Glyndŵr")],
+  en=TITLE, cy=TITLE_CY,
+  sumEn="Elizabeth Mortimer was born at Usk in 1371, of the line of Llywelyn the Great. Her husband was Hotspur, and her brother married Owain Glyndŵr’s daughter. After Shrewsbury the king ordered her arrest, and Shakespeare made her Lady Percy, the Kate who listens to the Welsh song.",
+  sumCy="Ym Mrynbuga yn 1371 y ganed Elizabeth Mortimer, o linach Llywelyn Fawr. Hotspur oedd ei gŵr, a phriododd ei brawd ferch Owain Glyndŵr. Wedi Amwythig gorchmynnodd y brenin ei dal, a gwnaeth Shakespeare hi’n Arglwyddes Percy, y Kate sy’n gwrando ar y gân Gymraeg.",
+  pEn=P_EN, pCy=P_CY)
+
+WIRE = {"elizabeth-mortimer-usk": dict(cy_slug="elizabeth-mortimer-brynbuga", picture="c:Ruins of Usk Castle - geograph.org.uk - 1426120.jpg",
+    related=[], subjects=["kings", "war"], dwb=[],
+    refs=[
+      (_O, "T. F. Tout", "MORTIMER, EDMUND (II) and SIR EDMUND (III)", "Dictionary of National Biography, vol. 39, 1894",
+       "Elizabeth’s father and brother, with the dates from Wigmore Abbey.", "Tad a brawd Elizabeth, gyda’r dyddiadau o Abaty Wigmore.", _D39),
+      (_O, "James Tait", "PERCY, SIR HENRY, called Hotspur", "Dictionary of National Biography, vol. 44, 1895",
+       "Her first husband’s life.", "Bywyd ei gŵr cyntaf.", _DHO),
+      (_O, "Adam of Usk", "Chronicon Adae de Usk, A.D. 1377–1421", "tr. Edward Maunde Thompson, 1904",
+       "The chronicle of a man of Usk.", "Cronicl gŵr o Frynbuga.", _ADA),
+      (_O, "Thomas Rymer", "Foedera, vol. viii", "British History Online",
+       "The warrant of 8 October 1403.", "Gorchymyn 8 Hydref 1403.", _FOE),
+      (_O, "Victoria County History", "Trotton, in A History of the County of Sussex, vol. 4", "London, 1953; British History Online",
+       "Her tomb.", "Ei bedd.", _VCH),
+      (_O, "William Shakespeare", "Henry IV, Part 1", "Folger Shakespeare Library",
+       "Kate, Hotspur and the Welsh song.", "Kate, Hotspur a’r gân Gymraeg.", _FO1),
+    ])}

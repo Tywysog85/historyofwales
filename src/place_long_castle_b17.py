@@ -577,6 +577,7 @@ LONG["usk-castle"] = dict(
         "## More to Read",
         "-> town-usk.html | Usk, the town",
         "-> place-rhaglan.html | Raglan Castle, a few miles to the north",
+    "-> story-elizabeth-mortimer-usk.html | Elizabeth Mortimer of Usk, Hotspur’s wife",
     ],
     cy=[
         "Saif Castell Brynbuga ar fryn serth, coediog uwchben tref fach Brynbuga, lle daw afon Wysg allan o’r bryniau i’w dyffryn llydan. Ysgrifennodd William Coxe yn 1801 na fu unrhyw gastell yn Sir Fynwy dan ymosodiad yn amlach.[[cite:cb17-coxe-usk]] Dros bum canrif fe’i cipiwyd gan arglwydd Cymreig o Gaerllion, ei fradychu a’i ennill yn ôl, gosododd brenin warchae arno, rhuthrodd gwŷr Owain Glyndŵr arno, a daeth yn hoff gartref tŷ Iorc. Dan ei furiau ymladdodd mab Owain Glyndŵr un o frwydrau caletaf y gwrthryfel mawr.[[cite:cb17-lloyd-usk,bt-pwll-usk,cb17-coxe-usk]]",
@@ -638,6 +639,7 @@ LONG["usk-castle"] = dict(
         "## Rhagor i’w Ddarllen",
         "-> town-usk.html | Tref Brynbuga",
         "-> place-rhaglan.html | Castell Rhaglan, ychydig filltiroedd i’r gogledd",
+    "-> story-elizabeth-mortimer-usk.html | Elizabeth Mortimer o Frynbuga, gwraig Hotspur",
     ])
 
 

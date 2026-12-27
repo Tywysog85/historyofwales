@@ -1,0 +1,25 @@
+"""FAQ for Welsh Language Music Day, Dydd Miwsig Cymru (5 February 2027): src/lr_welsh_language_music_day.py."""
+FAQ = {
+    "story-welsh-language-music-day.html": [
+        ("When is Welsh Language Music Day in 2027?",
+         "It is on Friday 5 February 2027. The day is always in February, but the date changes from year to year. In 2026 it was on Friday 13 February.",
+         "Pryd mae Dydd Miwsig Cymru yn 2027?",
+         "Ddydd Gwener, 5 Chwefror 2027. Ym mis Chwefror y mae bob tro, ond mae’r dyddiad yn newid o flwyddyn i flwyddyn. Yn 2026 ar ddydd Gwener, 13 Chwefror yr oedd."),
+        ("Who started Welsh Language Music Day?",
+         "The broadcaster Huw Stephens launched it in 2013. The Welsh Government took it up, and by its count the day in 2025 was the tenth.",
+         "Pwy a ddechreuodd Dydd Miwsig Cymru?",
+         "Y darlledwr Huw Stephens a’i lansiodd yn 2013. Cydiodd Llywodraeth Cymru ynddo, ac yn ôl ei chyfrif hi diwrnod 2025 oedd y degfed."),
+        ("What was the first record in Cymraeg?",
+         "The first known one is Hen Wlad Fy Nhadau, sung by Madge Breese for the Gramophone Company in London on 11 March 1899. It lasts one minute and seventeen seconds.",
+         "Beth oedd y record Gymraeg gyntaf?",
+         "Y gyntaf y gwyddys amdani yw Hen Wlad Fy Nhadau, a ganwyd gan Madge Breese i’r Gramophone Company yn Llundain ar 11 Mawrth 1899. Mae’n para un funud a dwy eiliad ar bymtheg."),
+        ("Who were the first rock band to sing in Cymraeg?",
+         "Y Blew, a group of students at Aberystwyth, in 1967. They played about fifty times and made one record, Maes B, which was named after the camping field at the National Eisteddfod in Bala.",
+         "Pwy oedd y band roc cyntaf i ganu yn Gymraeg?",
+         "Y Blew, grŵp o fyfyrwyr yn Aberystwyth, yn 1967. Chwaraesant ryw hanner cant o weithiau a gwneud un record, Maes B, a enwyd ar ôl y maes pebyll yn Eisteddfod Genedlaethol y Bala."),
+        ("What is the best-selling album in Cymraeg?",
+         "Mwng, by Super Furry Animals. It came out on 15 May 2000 and reached number eleven, the first album in Cymraeg to be in the top twenty. It took two weeks to make, and cost £6,000.",
+         "Beth yw’r albwm Cymraeg sydd wedi gwerthu orau?",
+         "Mwng, gan y Super Furry Animals. Daeth allan ar 15 Mai 2000 a chyrraedd rhif un ar ddeg, yr albwm Cymraeg cyntaf i fod yn yr ugain uchaf. Pythefnos a gymerodd i’w wneud, a £6,000 oedd ei gost."),
+    ],
+}

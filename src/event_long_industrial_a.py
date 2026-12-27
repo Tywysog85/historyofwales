@@ -1110,6 +1110,7 @@ LONG["Dowlais, biggest in the world"] = dict(
         "## From iron to steel",
         "Its Goat Mill, built in 1857–9, was a powerful new mill for rolling large rails. Dowlais was the first to license the Bessemer process, and the first Bessemer steel was rolled there in 1865. Iron-making at Dowlais stopped in 1936.[[cite:g09-graces-dowlaisco,g12-ggat-dowlais]]",
         "!! library",
+    "-> story-megan-watts-hughes.html | Megan Watts Hughes, who drew with her voice",
     ],
     cy=[
         "Yn 1845 roedd gan Waith Haearn Dowlais ym Merthyr Tudful 18 o ffwrneisi chwyth a 7,300 o weithwyr, a gwnâi tua 89,000 tunnell o haearn y flwyddyn. Yn y 19eg ganrif daeth yn waith haearn mwyaf y byd.[[cite:g09-graces-dowlaisco,cadw-dowlais]]",
@@ -1125,6 +1126,7 @@ LONG["Dowlais, biggest in the world"] = dict(
         "## O haearn i ddur",
         "Roedd Melin Goat, a godwyd yn 1857–9, yn felin newydd rymus i rolio rheiliau mawr. Dowlais oedd y cyntaf i gael trwydded proses Bessemer, a rholiwyd y dur Bessemer cyntaf yno yn 1865. Peidiodd gwneud haearn yn Nowlais yn 1936.[[cite:g09-graces-dowlaisco,g12-ggat-dowlais]]",
         "!! library",
+    "-> story-megan-watts-hughes.html | Megan Watts Hughes, a dynnai luniau â’i llais",
     ],
     refs=[IRON_MAKING, MERTHYR, JOHN_DAVIES],
 )

@@ -165,6 +165,7 @@ LONG["joseph-parry"] = dict(
         "From 1881 he lived at Swansea, as organist of Ebenezer chapel and head of a college of music he founded. In 1888 he became lecturer in music at the University College in Cardiff, and his countrymen called him Y Doctor Mawr, the Great Doctor. He was in constant demand as adjudicator and conductor at eisteddfodau and singing festivals in Wales and America, and wrote oratorios, cantatas, several operas and a great many songs, anthems and hymns.[[cite:pi-jpar-dwb,g49-bott-aber,g49-jpsoc-home]]",
         "## Remembered",
         "Joseph Parry died at Penarth on 17 February 1903 and was buried at St Augustine’s Church there. His birthplace in Chapel Row, Merthyr, is now a museum, and his life inspired Jack Jones’s novel Off to Philadelphia in the Morning.[[cite:pi-jpar-dwb,g49-cadw-staugustine,g33-coflein-chapelrow,g49-bott-aber]]",
+    "-> story-megan-watts-hughes.html | Megan Watts Hughes, who drew with her voice",
     ],
     cy=[
         "Aeth Joseph Parry i lawr y pwll ym Merthyr yn naw oed a gweithiodd yn y gwaith haearn yn ddeuddeg, ond daeth yn brif ffigur bywyd cerddorol Cymru yn ei ddydd. Ysgrifennodd Myfanwy, un o’r caneuon Cymraeg mwyaf annwyl oll, yr emyn-dôn fawr Aberystwyth, a Blodwen, yr opera gyntaf yn yr iaith Gymraeg. Ef oedd cerddor enwocaf Cymru’r bedwaredd ganrif ar bymtheg, ac yn ei oes ni allai neb amau ei fri.[[cite:pi-jpar-dwb,g49-jpsoc-home,g33-tycerdd-parry]]",
@@ -189,6 +190,7 @@ LONG["joseph-parry"] = dict(
         "O 1881 bu’n byw yn Abertawe, yn organydd capel Ebenezer ac yn bennaeth coleg cerdd a sefydlodd. Yn 1888 daeth yn ddarlithydd cerdd yng Ngholeg y Brifysgol yng Nghaerdydd, a’i gyd-wladwyr a’i galwai’n Y Doctor Mawr. Roedd galw cyson arno fel beirniad ac arweinydd mewn eisteddfodau a chymanfaoedd yng Nghymru ac America, ac ysgrifennodd oratorios, cantatâu, amryw operâu a llu o ganeuon, anthemau ac emynau.[[cite:pi-jpar-dwb,g49-bott-aber,g49-jpsoc-home]]",
         "## Ei gofio",
         "Bu farw Joseph Parry ym Mhenarth ar 17 Chwefror 1903 a’i gladdu yn Eglwys Sant Awstin yno. Mae ei fan geni yn Chapel Row, Merthyr, yn amgueddfa heddiw, ac ysbrydolodd ei fywyd nofel Jack Jones, Off to Philadelphia in the Morning.[[cite:pi-jpar-dwb,g49-cadw-staugustine,g33-coflein-chapelrow,g49-bott-aber]]",
+    "-> story-megan-watts-hughes.html | Megan Watts Hughes, a dynnai luniau â’i llais",
     ],
     refs=[ENCYC],
 )

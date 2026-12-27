@@ -420,6 +420,7 @@ G = [
     "Her father lies today not far from the country she left. The stone coffin of Llywelyn the Great, brought from Maenan at the Dissolution, rests in the Gwydir Chapel beside St Crwst’s church at Llanrwst.[[cite:g23-lewis-llanrwst]]",
     "## A Princess of the March",
     "Gwladus Ddu left no letters, no poems and no portrait. She is known from a chronicle entry, two marriages and the castles that went with them. But she stands at one of the great turning points of Welsh history. She was given to the March to make peace between her father and his enemies, and in the end the March was given back to her line: the Mortimer lands, the castles of Wigmore and Ludlow, and at last the crown itself. I think she deserves to be remembered as the poets of the fifteenth century remembered her, not as a footnote in the history of the Mortimers but as Gwladus Ddu, daughter of Llywelyn, the princess through whom the kings of England became the heirs of Gwynedd.",
+    "-> story-elizabeth-mortimer-usk.html | Elizabeth Mortimer of Usk, Hotspur’s wife",
 ]
 
 G_CY = [
@@ -489,6 +490,7 @@ G_CY = [
     "Gorwedd ei thad heddiw heb fod ymhell o’r wlad a adawodd hi. Mae arch garreg Llywelyn Fawr, a ddygwyd o Faenan adeg y Diddymu, yng Nghapel Gwydir wrth eglwys Sant Crwst yn Llanrwst.[[cite:g23-lewis-llanrwst]]",
     "## Tywysoges y Mers",
     "Ni adawodd Gwladus Ddu lythyrau, cerddi na phortread. Fe’i hadwaenir o gofnod mewn cronicl, dwy briodas a’r cestyll a ddaeth gyda hwy. Ond saif ar un o drobwyntiau mawr hanes Cymru. Fe’i rhoddwyd i’r Mers i wneud heddwch rhwng ei thad a’i elynion, ac yn y diwedd rhoddwyd y Mers yn ôl i’w llinach: tiroedd y Mortimeriaid, cestyll Wigmore a Llwydlo, ac yn olaf y goron ei hun. Credaf ei bod yn haeddu cael ei chofio fel y cofiodd beirdd y bymthegfed ganrif hi, nid fel troednodyn yn hanes y Mortimeriaid ond fel Gwladus Ddu, merch Llywelyn, y dywysoges y daeth brenhinoedd Lloegr drwyddi yn etifeddion Gwynedd.",
+    "-> story-elizabeth-mortimer-usk.html | Elizabeth Mortimer o Frynbuga, gwraig Hotspur",
 ]
 
 LONG["gwladus-ddu"] = dict(en=G, cy=G_CY,

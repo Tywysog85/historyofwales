@@ -46,6 +46,7 @@ LONG["catrin-glyndwr"] = dict(
         "Catrin spent four years as a prisoner in the Tower of London, and she died in 1413, some six months after Henry V came to the throne; her children died too. How she died is not known. She was buried with her children at St Swithin’s Church in London, the only known resting place of any of Owain’s family.[[cite:g46-bbc-catrin-2003,g46-bradley-catrin,g46-parks-stswithin]]",
         "## Remembered",
         "In 2001 a memorial to Catrin, a ten-foot sculpture of Gelligaer bluestone, was unveiled by the actress Siân Phillips in the garden where St Swithin’s churchyard once was; it honours her and the suffering of all women and children in war. In 2003 the National Library of Wales held an exhibition in her honour, and its centrepiece was a stone carved with a couplet by the poet Menna Elfyn.[[cite:g46-bbc-catrin-2003,g46-parks-stswithin]]",
+    "-> story-elizabeth-mortimer-usk.html | Elizabeth Mortimer of Usk, Hotspur’s wife",
     ],
     cy=[
         "Priododd Catrin, merch Owain Glyndŵr a Marged Hanmer, â Syr Edmund Mortimer ar ddiwedd 1402, a seliodd ei phriodas gynghrair fawr rhyfel ei thad. Rhannodd ei beryglon hyd y diwedd: fe’i daliwyd yn Harlech yn 1409, a bu farw’n garcharor yn Llundain yn 1413. Heddiw mae cofeb yn Ninas Llundain yn ei hanrhydeddu.[[cite:g46-bradley-catrin,g46-bbc-catrin-2003,g46-parks-stswithin]]",
@@ -66,6 +67,7 @@ LONG["catrin-glyndwr"] = dict(
         "Treuliodd Catrin bedair blynedd yn garcharor yn Nhŵr Llundain, a bu farw yn 1413, tua chwe mis wedi i Harri V ddod i’r orsedd; bu farw ei phlant hefyd. Nid yw’n hysbys sut y bu farw. Fe’i claddwyd gyda’i phlant yn Eglwys San Swithin yn Llundain, yr unig fan claddu hysbys i un o deulu Owain.[[cite:g46-bbc-catrin-2003,g46-bradley-catrin,g46-parks-stswithin]]",
         "## Ei chofio",
         "Yn 2001 dadorchuddiwyd cofeb i Gatrin, cerflun deg troedfedd o garreg las Gelligaer, gan yr actores Siân Phillips yn yr ardd lle bu mynwent San Swithin gynt; mae’n ei hanrhydeddu hi a dioddefaint pob gwraig a phlentyn mewn rhyfel. Yn 2003 cynhaliodd y Llyfrgell Genedlaethol arddangosfa er anrhydedd iddi, a’i chanolbwynt oedd carreg ac arni gwpled gan y bardd Menna Elfyn.[[cite:g46-bbc-catrin-2003,g46-parks-stswithin]]",
+    "-> story-elizabeth-mortimer-usk.html | Elizabeth Mortimer o Frynbuga, gwraig Hotspur",
     ],
     refs=[REVOLT, ADAM_USK, JOHN_DAVIES],
 )
