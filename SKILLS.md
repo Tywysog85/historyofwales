@@ -79,6 +79,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **True facts that read as negative go to Ifan first** (27 Dec 2026): e.g. DWB's four enslaved people in Goronwy Owen's estate; Ifan said add it, one plain sourced line EN+CY, no comment.
 - **Writers stop early when told a time limit** (27 Dec 2026): a writer told "finish in 45 minutes, fewer pages fully" finished 1 of 4; give 2 pages a writer with the full time and say "use the time", and run its checker beside the next writer (2 helpers).
 - **Sport page lead picture used once** (27 Dec 2026): the photos2.py picture shows as the top picture AND in the picture block below it, so never also put the same file in the story FIGS (it showed three times on Charvis/Thomas); pick a different file for the story.
 - **A place name with "Welsh" in it** (Welshman’s Gully, New Zealand) is changed to "Cymro’s" by the Cymraeg rule: add it to `KEEP_TITLES` in `src/cymraeg_rule.py`.
