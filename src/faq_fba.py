@@ -1,0 +1,25 @@
+"""FAQ for How France Borrowed King Arthur from Wales: src/lr_france_borrowed_arthur.py."""
+FAQ = {
+    "story-france-borrowed-arthur.html": [
+        ("Are the French romances of King Arthur made up?",
+         "The adventures mostly are. They were composed from the 1100s on to entertain the courts of France. But Arthur and many of his people came into them from Wales and Brittany: Gwenhwyfar, Cai, Bedwyr, Gwalchmai and Owain ab Urien among them.",
+         "Ai dychymyg yw rhamantau Ffrangeg y Brenin Arthur?",
+         "Ie, gan mwyaf, o ran yr anturiaethau. Fe’u cyfansoddwyd o’r ddeuddegfed ganrif ymlaen i ddifyrru llysoedd Ffrainc. Ond o Gymru a Llydaw y daeth Arthur a llawer o’i bobl iddynt, a Gwenhwyfar, Cai, Bedwyr, Gwalchmai ac Owain ab Urien yn eu plith."),
+        ("Which knights of the French romances were Welsh?",
+         "Yvain is Owain ab Urien, Gauvain (Gawain) is Gwalchmai, Keu (Kay) is Cai, Bedoiier (Bedivere) is Bedwyr, and Yder is Edern son of Nudd. Perceval is called ‘li Gallois’, the Welshman, and his Welsh name is Peredur.",
+         "Pa rai o farchogion y rhamantau Ffrangeg oedd yn Gymry?",
+         "Owain ab Urien yw Yvain, Gwalchmai yw Gauvain, Cai yw Keu, Bedwyr yw Bedoiier, ac Edern fab Nudd yw Yder. ‘Li Gallois’, y Cymro, yw’r enw ar Perceval, a Pheredur yw ei enw Cymraeg."),
+        ("Is Lancelot in the old Welsh stories?",
+         "No. Lancelot’s love for the queen seems to appear first in the poem that Chrétien de Troyes wrote for Marie, Countess of Champagne. In the older Welsh story it is Arthur himself who goes to win Gwenhwyfar back from Melwas.",
+         "A yw Lancelot yn yr hen straeon Cymraeg?",
+         "Nac ydyw. Hyd y gwelir, yn y gerdd a ysgrifennodd Chrétien de Troyes i Marie, Iarlles Champagne, y mae cariad Lancelot at y frenhines yn ymddangos gyntaf. Yn y stori Gymreig hŷn Arthur ei hun sy’n mynd i ennill Gwenhwyfar yn ôl oddi ar Felwas."),
+        ("Where does Chrétien de Troyes put Arthur’s court?",
+         "Erec and Enide opens with the court at Cardigan at Easter, and Yvain opens ‘at Carduel in Wales’. In Lancelot Arthur has come from Caerleon and holds his court at Camelot.",
+         "Ble mae Chrétien de Troyes yn gosod llys Arthur?",
+         "Yn Aberteifi, adeg y Pasg, y mae’r llys ar ddechrau Erec et Enide, ac yn Carduel yng Nghymru ar ddechrau Yvain. Yn Lancelot mae Arthur wedi dod o Gaerllion ac yn cynnal ei lys yn Camelot."),
+        ("Who first wrote about the Round Table?",
+         "Wace, in his French Roman de Brut, finished in 1155. He says that Arthur had it made so that none of his lords could sit above another, and that it was famous among the Britons.",
+         "Pwy a ysgrifennodd gyntaf am y Ford Gron?",
+         "Wace, yn ei Roman de Brut Ffrangeg, a orffennwyd yn 1155. Dywed i Arthur beri ei gwneud fel na allai’r un o’i arglwyddi eistedd yn uwch na’r llall, a’i bod yn enwog ymhlith y Brythoniaid."),
+    ],
+}
