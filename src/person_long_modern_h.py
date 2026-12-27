@@ -485,6 +485,7 @@ LONG["laura-ashley"] = dict(
         "Shops opened in Paris and San Francisco in 1974 and in Tokyo in 1985. At its peak the company employed more than 13,000 people in some 500 shops and 13 factories around the world, and it overtook farming as the largest employer in north Powys.[[cite:g56-laheritage,g56-bbc-lashley-plaque]]",
         "## Remembered",
         "Laura Ashley died on 17 September 1985, just after her sixtieth birthday, and lies buried at Carno. A plaque marks the Pimlico house where it all began, and the foundation set up in her name in 1986, now the Ashley Family Foundation, supports the arts and community projects in Wales.[[cite:g56-dwb-lashley,g56-laheritage,g56-aff-history]]",
+    "-> story-mary-quant-welsh-parents.html | Mary Quant, daughter of Kidwelly and Merthyr",
     ],
     cy=[
         "Dechreuodd Laura Ashley o Ddowlais gyda £10 ac ychydig o sgarffiau pen wedi’u hargraffu ar fwrdd y gegin, ac adeiladodd dŷ ffasiwn gyda’i ffatri ym Maldwyn ac, ar ei anterth, tua phum cant o siopau o gwmpas y byd. Daeth ei henw yn adnabyddus ym mhob aelwyd am ei defnyddiau blodeuog â naws hen gefn gwlad.[[cite:g56-dwb-lashley,g56-laheritage,g56-bbc-lashley-plaque,g02-bbc-lauraashley]]",
@@ -508,6 +509,7 @@ LONG["laura-ashley"] = dict(
         "Agorodd siopau ym Mharis a San Francisco yn 1974 ac yn Tokyo yn 1985. Ar ei anterth cyflogai’r cwmni dros 13,000 o bobl mewn tua 500 o siopau a 13 o ffatrïoedd o gwmpas y byd, a goddiweddodd ffermio fel y cyflogwr mwyaf yng ngogledd Powys.[[cite:g56-laheritage,g56-bbc-lashley-plaque]]",
         "## Ei chofio",
         "Bu farw Laura Ashley ar 17 Medi 1985, yn fuan wedi’i phen-blwydd yn drigain, ac fe’i claddwyd yng Ngharno. Mae plac yn nodi’r tŷ yn Pimlico lle dechreuodd y cyfan, ac mae’r sefydliad a sefydlwyd yn ei henw yn 1986, Sefydliad Teulu Ashley erbyn hyn, yn cefnogi’r celfyddydau a phrosiectau cymunedol yng Nghymru.[[cite:g56-dwb-lashley,g56-laheritage,g56-aff-history]]",
+    "-> story-mary-quant-welsh-parents.html | Mary Quant, merch Cydweli a Merthyr",
     ],
     refs=[ENCYC],
 )
