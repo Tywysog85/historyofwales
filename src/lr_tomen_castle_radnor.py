@@ -243,7 +243,7 @@ CITES = {
         "Tomen hirgrwn hyd at 9 m o uchder, olion gwaith maen ar ei chopa; crybwyllir gyntaf yn 1195; cipiwyd gan Lywelyn ap Gruffudd yn 1262; adfail erbyn 1304."),
     "tcr-cadw-tinboeth": _cadw("Castell Tinboeth", "RD038", "1918",
         "A 13th-century castle on the site of an Iron Age hillfort, in the community of Llanbadarn Fynydd; a curtain wall enclosing a bailey about 50 m across; a gatehouse about 8 m square in the north-east corner.",
-        "Castell o’r 13eg ganrif ar safle bryngaer o Oes yr Haearn; llenfur; porthdy tua 8 m sgwâr."),
+        "Castell o’r 13eg ganrif ar safle bryngaer o Oes yr Haearn; llenfur; porthdy tua 8 m wrth 8 m."),
     "tcr-cadw-foelallt": _cadw("Castell Foel-Allt", "RD060", "1924",
         "Above the north bank of the river Lugg; a motte about 37 m across at the base, rising about 5 m above its ditch, in a complex of earthwork enclosures; at the northern corner a second mound, claimed as a burial place for the fallen at the battle of Bryn Glas in 1402.",
         "Uwchben afon Llugwy; mwnt tua 5 m uwchben ei ffos mewn grŵp o lociau; ail domen a gyfrifir yn fedd i’r rhai a syrthiodd ym Mryn Glas, 1402."),

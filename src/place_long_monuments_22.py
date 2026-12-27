@@ -75,7 +75,7 @@ CITES[_HB] = src(
 CITES[_ML] = src(
     "Cadw: AN089", "Cadw: AN089", "Malltraeth Yard Standing Stone, Bodorgan, scheduled monument AN089", *_CADW,
     "Cadw’s description: a standing stone, probably Bronze Age (c. 2300–800 BC), 2.7 m high and 1 m square, leaning slightly to the north-east.",
-    "Disgrifiad Cadw: maen hir, o’r Oes Efydd yn ôl pob tebyg (tua 2300–800 CC), 2.7 m o uchder ac 1 m sgwâr, yn gwyro ychydig tua’r gogledd-ddwyrain.",
+    "Disgrifiad Cadw: maen hir, o’r Oes Efydd yn ôl pob tebyg (tua 2300–800 CC), 2.7 m o uchder ac 1 m wrth 1 m, yn gwyro ychydig tua’r gogledd-ddwyrain.",
     url=_AM + "130448-malltraeth-yard-standing-stone-bodorgan")
 CITES[_TG] = src(
     "Cadw: AN018", "Cadw: AN018", "Tregwehelydd Standing Stone, Bodedern, scheduled monument AN018", *_CADW,
@@ -257,7 +257,7 @@ LONG["henblas-and-the-stone-of-malltraeth"] = _page([
     ("## The Standing Stone of Malltraeth",
      "## Maen Hir Malltraeth"),
     ("Two miles from Henblas, on the edge of the old marsh near Malltraeth, stands the Malltraeth Yard standing stone. Cadw records it as a stone 2.7 metres high and 1 metre square, leaning slightly to the north-east, and dates it probably to the Bronze Age, from about 2,300 to 800 BC.[[cite:" + _ML + "]]",
-     "Ddwy filltir o Henblas, ar ymyl yr hen gors ger Malltraeth, saif maen hir Iard Malltraeth. Mae Cadw yn ei gofnodi fel maen 2.7 metr o uchder ac 1 metr sgwâr, yn gwyro ychydig tua’r gogledd-ddwyrain, ac yn ei ddyddio i’r Oes Efydd yn ôl pob tebyg, o tua 2,300 i 800 CC.[[cite:" + _ML + "]]"),
+     "Ddwy filltir o Henblas, ar ymyl yr hen gors ger Malltraeth, saif maen hir Iard Malltraeth. Mae Cadw yn ei gofnodi fel maen 2.7 metr o uchder ac 1 metr wrth 1 metr, yn gwyro ychydig tua’r gogledd-ddwyrain, ac yn ei ddyddio i’r Oes Efydd yn ôl pob tebyg, o tua 2,300 i 800 CC.[[cite:" + _ML + "]]"),
     ("!! mon-malltraeth-yard", "!! mon-malltraeth-yard"),
     ("A maen hir, in Cymraeg (Welsh), is a ‘long stone’: a standing stone, a monolith.[[cite:m16-gpc-maen]] The square shape of the Malltraeth stone makes it a pillar rather than a slab. It belongs to the age after the tomb builders, when the descendants of the first farmers set single great stones upright in the land.[[cite:" + _ML + "]]",
      "Ystyr maen hir yn Gymraeg yw ‘carreg hir’: carreg ar ei sefyll, monolith.[[cite:m16-gpc-maen]] Mae siâp sgwâr maen Malltraeth yn ei wneud yn biler yn hytrach na slab. Mae’n perthyn i’r oes wedi adeiladwyr y beddrodau, pan osododd disgynyddion y ffermwyr cyntaf feini mawr unigol yn unionsyth yn y tir.[[cite:" + _ML + "]]"),

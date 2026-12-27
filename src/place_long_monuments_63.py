@@ -76,7 +76,7 @@ CITES[_MM] = src(
 CITES[_BG] = src(
     "Cadw: CM155", "Cadw: CM155", "Bryngwyn Standing Stone, Cyngor Bro Dyffryn Cennen, scheduled monument CM155", *_CADW,
     "Cadw’s description: the remains of a standing stone, which probably dates to the Bronze Age (c. 2300–800 BC). The stone measures 2.1 m high and is 0.5 m square; broken c. 0.5 m above the base, it has been repaired.",
-    "Disgrifiad Cadw: gweddillion maen hir, o’r Oes Efydd yn ôl pob tebyg (tua 2300–800 CC). Mae’r maen yn 2.1 m o uchder ac yn 0.5 m sgwâr; torrodd tua 0.5 m uwchben y bôn, ac fe’i trwsiwyd.",
+    "Disgrifiad Cadw: gweddillion maen hir, o’r Oes Efydd yn ôl pob tebyg (tua 2300–800 CC). Mae’r maen yn 2.1 m o uchder ac yn 0.5 m wrth 0.5 m; torrodd tua 0.5 m uwchben y bôn, ac fe’i trwsiwyd.",
     url=_AM + "128300-bryngwyn-standing-stone-cyngor-bro-dyffryn-cennen")
 CITES[_FF] = src(
     "Cadw: CM325", "Cadw: CM325", "Ffairfach Standing Stone, Cyngor Bro Dyffryn Cennen, scheduled monument CM325", *_CADW,
@@ -160,7 +160,7 @@ LONG["standing-stones-of-myddfai-dyffryn-cennen-and-caeo"] = _page([
     ("## Bryngwyn, by Llandeilo",
      "## Bryngwyn, ger Llandeilo"),
     ("Bryngwyn, the white hill, gives its name to the next stone. It stands in the community of Dyffryn Cennen, 2.5 miles east of Llandeilo. Cadw dates it probably to the Bronze Age, c. 2300–800 BC. It is a slender pillar, 2.1 metres high and 0.5 metres square.[[cite:" + _BG + "]]",
-     "Bryngwyn sy’n rhoi ei enw i’r maen nesaf. Saif yng nghymuned Dyffryn Cennen, 2.5 milltir i’r dwyrain o Landeilo. Mae Cadw yn ei ddyddio i’r Oes Efydd yn ôl pob tebyg, tua 2300–800 CC. Colofn fain ydyw, 2.1 metr o uchder a 0.5 metr sgwâr.[[cite:" + _BG + "]]"),
+     "Bryngwyn sy’n rhoi ei enw i’r maen nesaf. Saif yng nghymuned Dyffryn Cennen, 2.5 milltir i’r dwyrain o Landeilo. Mae Cadw yn ei ddyddio i’r Oes Efydd yn ôl pob tebyg, tua 2300–800 CC. Colofn fain ydyw, 2.1 metr o uchder a 0.5 metr wrth 0.5 metr.[[cite:" + _BG + "]]"),
     ("!! mon-bryngwyn-stone", "!! mon-bryngwyn-stone"),
     ("The Bryngwyn stone has been broken and mended. Cadw records that it was ‘broken c 0.5m above the base’ and ‘has been repaired’, so the pillar stands again to its full height of 2.1 metres.[[cite:" + _BG + "]]",
      "Mae maen Bryngwyn wedi’i dorri a’i drwsio. Mae Cadw yn cofnodi iddo dorri tua 0.5 metr uwchben y bôn ac iddo gael ei drwsio, felly mae’r golofn yn sefyll eto i’w huchder llawn o 2.1 metr.[[cite:" + _BG + "]]"),

@@ -287,7 +287,7 @@ CITES = {
         short=("Cadw", "Cadw"), t="Owain Glyndŵr’s Mount and moated site, Corwen (scheduled monument)",
         by=("Cadw’s scheduling description, on Ancient Monuments UK", "Disgrifiad amserlennu Cadw, ar Ancient Monuments UK"),
         note=("The motte on a low glacial hillock on the southern flank of the Dee valley, some 6.5 m high, its oval top about 12 m across, with no trace of a bailey; in a hollow about 180 m to the east, a wet, flat-bottomed ditch round a level platform about 40 m square, the site of a medieval manor house, assumed to be Owain Glyndŵr’s timber mansion destroyed by English forces in 1403; a feeder leat to the north-east.",
-              "Y domen ar fryncyn rhewlifol isel ar ochr ddeheuol dyffryn Dyfrdwy, tua 6.5 m o uchder, ei chopa hirgrwn tua 12 m ar draws, heb olion beili; mewn pant tua 180 m i’r dwyrain, ffos wlyb â gwaelod gwastad o gwmpas llwyfan gwastad tua 40 m sgwâr, safle maenordy canoloesol, plasty pren Owain Glyndŵr yn ôl y dybiaeth, a ddinistriwyd gan luoedd Lloegr yn 1403; ffrwd fwydo i’r gogledd-ddwyrain."),
+              "Y domen ar fryncyn rhewlifol isel ar ochr ddeheuol dyffryn Dyfrdwy, tua 6.5 m o uchder, ei chopa hirgrwn tua 12 m ar draws, heb olion beili; mewn pant tua 180 m i’r dwyrain, ffos wlyb â gwaelod gwastad o gwmpas llwyfan gwastad tua 40 m wrth 40 m, safle maenordy canoloesol, plasty pren Owain Glyndŵr yn ôl y dybiaeth, a ddinistriwyd gan luoedd Lloegr yn 1403; ffrwd fwydo i’r gogledd-ddwyrain."),
         url="https://ancientmonuments.uk/130843-owain-glyndwrs-mount-corwen", lang="en"),
     "ct-gatehouse-glyn": dict(
         short=("Gatehouse", "Gatehouse"), t="Owain Glyndŵr’s House (Glyndyfrdwy)",

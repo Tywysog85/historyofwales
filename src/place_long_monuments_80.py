@@ -89,7 +89,7 @@ CITES[_BM] = src(
 CITES[_BL] = src(
     "Cadw: GM150", "Cadw: GM150", "Burry Lesser Standing Stone, Port Eynon, scheduled monument GM150", *_CADW,
     "Cadw’s description: the remains of a standing stone, which probably dates to the Bronze Age (c. 2300–800 BC). The stone is a quartz conglomerate and measures 1.6 m high with a base 0.6 m square. The top is furrowed and uneven, suggesting a piece has been broken off. The stone lies 135 m due west of GM134 (Burry Menhir).",
-    "Disgrifiad Cadw: gweddillion maen hir, o’r Oes Efydd yn ôl pob tebyg (tua 2300–800 CC). Cyd-dyrfaen cwarts yw’r maen, 1.6 m o uchder â bôn 0.6 m sgwâr. Mae’r pen yn rhychog ac yn anwastad, sy’n awgrymu bod darn wedi torri i ffwrdd. Mae’r maen 135 m i’r gorllewin yn union o GM134 (Maen Hir Burry).",
+    "Disgrifiad Cadw: gweddillion maen hir, o’r Oes Efydd yn ôl pob tebyg (tua 2300–800 CC). Cyd-dyrfaen cwarts yw’r maen, 1.6 m o uchder â bôn 0.6 m wrth 0.6 m. Mae’r pen yn rhychog ac yn anwastad, sy’n awgrymu bod darn wedi torri i ffwrdd. Mae’r maen 135 m i’r gorllewin yn union o GM134 (Maen Hir Burry).",
     url=_AM + "128354-burry-lesser-standing-stone-port-eynon")
 CITES[_BS] = src(
     "Cadw: GM191", "Cadw: GM191", "Burry Standing Stone, Port Eynon, scheduled monument GM191", *_CADW,
@@ -201,7 +201,7 @@ LONG["burry-stones-and-newton-henge-gower"] = _page([
     ("## The Lesser Stone, 135 Metres to the West",
      "## Y Maen Llai, 135 Metr i’r Gorllewin"),
     ("Cadw places the Burry Lesser Standing Stone ‘135m due west’ of the menhir. It is a quartz conglomerate too, probably of the Bronze Age, c. 2300–800 BC. It stands 1.6 metres high on a base 0.6 metres square. Its top is furrowed and uneven, which, in Cadw’s words, suggests ‘a piece has been broken off’.[[cite:" + _BL + "]]",
-     "Mae Cadw yn gosod Maen Hir Llai Burry 135 metr i’r gorllewin yn union o’r maen hir. Cyd-dyrfaen cwarts yw hwn hefyd, o’r Oes Efydd yn ôl pob tebyg, tua 2300–800 CC. Saif 1.6 metr o uchder ar fôn 0.6 metr sgwâr. Mae ei ben yn rhychog ac yn anwastad, sydd, yng ngeiriau Cadw, yn awgrymu bod darn wedi torri i ffwrdd.[[cite:" + _BL + "]]"),
+     "Mae Cadw yn gosod Maen Hir Llai Burry 135 metr i’r gorllewin yn union o’r maen hir. Cyd-dyrfaen cwarts yw hwn hefyd, o’r Oes Efydd yn ôl pob tebyg, tua 2300–800 CC. Saif 1.6 metr o uchder ar fôn 0.6 metr wrth 0.6 metr. Mae ei ben yn rhychog ac yn anwastad, sydd, yng ngeiriau Cadw, yn awgrymu bod darn wedi torri i ffwrdd.[[cite:" + _BL + "]]"),
     ("The two Burry stones are of the same rock, a great slab and a slender square pillar, set 135 metres apart on a line from east to west. Cadw records no dig at the lesser stone.[[cite:" + _BM + "," + _BL + "]]",
      "Mae’r ddau faen Burry o’r un graig, slab mawr a cholofn sgwâr fain, wedi’u gosod 135 metr oddi wrth ei gilydd ar linell o’r dwyrain i’r gorllewin. Nid yw Cadw yn cofnodi unrhyw gloddio wrth y maen llai.[[cite:" + _BM + "," + _BL + "]]"),
 

@@ -96,7 +96,7 @@ def _page(pairs):
 CITES[_CR] = src(
     "Cadw: PE045", "Cadw: PE045", "Rhos y Clegyrn Circle and Standing Stone, Pencaer (St Nicholas), scheduled monument PE045", *_CADW,
     "Cadw’s description: an earthwork or stone-built enclosure, its date and nature unknown, with a standing stone; both are likely to be prehistoric. The enclosure is a low bank about 28 m in diameter, about 1 m wide and 0.4 m high. The standing stone stands immediately to its north-east; it is 2.7 m high and about 0.7 m square at the base, tapering to a rounded tip. Excavation showed that the stone had been one of a pair, 10 m apart, with a stony area about 15 m by 15 m, containing a Bronze Age cremation, extending to the north; beneath this lay a cluster of seven subcircular and rectangular structures.",
-    "Disgrifiad Cadw: clostir o bridd neu o gerrig, nad yw ei ddyddiad na’i natur yn hysbys, a maen hir; mae’r ddau’n debygol o fod yn gynhanesyddol. Clawdd isel yw’r clostir, tua 28 m ar draws, tua 1 m o led a 0.4 m o uchder. Saif y maen hir yn union i’r gogledd-ddwyrain ohono; mae’n 2.7 m o uchder a thua 0.7 m sgwâr wrth ei fôn, ac yn meinhau i flaen crwn. Dangosodd cloddio fod y maen wedi bod yn un o bâr, 10 m ar wahân, ag ardal garegog tua 15 m wrth 15 m, yn cynnwys amlosgiad o’r Oes Efydd, yn ymestyn i’r gogledd; oddi tani gorweddai clwstwr o saith adeiledd hanner crwn a phetryal.",
+    "Disgrifiad Cadw: clostir o bridd neu o gerrig, nad yw ei ddyddiad na’i natur yn hysbys, a maen hir; mae’r ddau’n debygol o fod yn gynhanesyddol. Clawdd isel yw’r clostir, tua 28 m ar draws, tua 1 m o led a 0.4 m o uchder. Saif y maen hir yn union i’r gogledd-ddwyrain ohono; mae’n 2.7 m o uchder a thua 0.7 m wrth 0.7 m yn ei fôn, ac yn meinhau i flaen crwn. Dangosodd cloddio fod y maen wedi bod yn un o bâr, 10 m ar wahân, ag ardal garegog tua 15 m wrth 15 m, yn cynnwys amlosgiad o’r Oes Efydd, yn ymestyn i’r gogledd; oddi tani gorweddai clwstwr o saith adeiledd hanner crwn a phetryal.",
     url=_AM + "131241-rhos-y-clegyrn-circle-standing-stone-pencaer")
 CITES[_CC] = src(
     "Cadw: PE258", "Cadw: PE258", "Incised Cross at Cemetery Cross Roads, Fishguard and Goodwick, scheduled monument PE258", *_CADW,
@@ -213,7 +213,7 @@ LONG["rhos-y-clegyrn-and-the-crosses-of-pencaer"] = _page([
     ("|| Date | Rhos y Clegyrn prehistoric, with a Bronze Age cremation; the crosses probably medieval (Cadw)[[cite:" + _ALL + "]]",
      "|| Dyddiad | Rhos y Clegyrn yn gynhanesyddol, ag amlosgiad o’r Oes Efydd; y croesau o’r Oesoedd Canol yn ôl pob tebyg (Cadw)[[cite:" + _ALL + "]]"),
     ("|| Rhos y Clegyrn stone | 2.7 m high, about 0.7 m square at the base (Cadw)[[cite:" + _CR + "]]",
-     "|| Maen Rhos y Clegyrn | 2.7 m o uchder, tua 0.7 m sgwâr wrth ei fôn (Cadw)[[cite:" + _CR + "]]"),
+     "|| Maen Rhos y Clegyrn | 2.7 m o uchder, tua 0.7 m wrth 0.7 m yn ei fôn (Cadw)[[cite:" + _CR + "]]"),
     ("|| Excavated | 1962 and 1965–68[[cite:" + _TJ + "]]",
      "|| Cloddiwyd | 1962 a 1965–68[[cite:" + _TJ + "]]"),
 
@@ -240,7 +240,7 @@ LONG["rhos-y-clegyrn-and-the-crosses-of-pencaer"] = _page([
     ("Cadw describes two things side by side. The first is an enclosure, a low bank about 28 metres across, about a metre wide and 0.4 metres high, built of earth or stone. Cadw gives its date and purpose as unknown, and judges it likely to be prehistoric.[[cite:" + _CR + "]]",
      "Mae Cadw yn disgrifio dau beth ochr yn ochr. Y cyntaf yw clostir, clawdd isel tua 28 metr ar draws, tua metr o led a 0.4 metr o uchder, wedi’i godi o bridd neu o gerrig. Mae Cadw yn rhoi ei ddyddiad a’i bwrpas yn anhysbys, ac yn barnu ei fod yn debygol o fod yn gynhanesyddol.[[cite:" + _CR + "]]"),
     ("The second is the standing stone, immediately north-east of the bank. It is 2.7 metres high and about 0.7 metres square at its base, and it tapers to a rounded tip.[[cite:" + _CR + "]] Rees called it ‘The fine standing stone at Rhos y Clegyrn’ and gave the same height, 2.7 metres.[[cite:" + _SR + "]]",
-     "Yr ail yw’r maen hir, yn union i’r gogledd-ddwyrain o’r clawdd. Mae’n 2.7 metr o uchder a thua 0.7 metr sgwâr wrth ei fôn, ac mae’n meinhau i flaen crwn.[[cite:" + _CR + "]] Galwodd Rees ef yn ‘The fine standing stone at Rhos y Clegyrn’ a rhoi’r un uchder, 2.7 metr.[[cite:" + _SR + "]]"),
+     "Yr ail yw’r maen hir, yn union i’r gogledd-ddwyrain o’r clawdd. Mae’n 2.7 metr o uchder a thua 0.7 metr wrth 0.7 metr yn ei fôn, ac mae’n meinhau i flaen crwn.[[cite:" + _CR + "]] Galwodd Rees ef yn ‘The fine standing stone at Rhos y Clegyrn’ a rhoi’r un uchder, 2.7 metr.[[cite:" + _SR + "]]"),
 
     ("## What Did the Royal Commission Find in 1920?",
      "## Beth a Gafodd y Comisiwn Brenhinol yn 1920?"),

@@ -381,7 +381,7 @@ _g("srs-gh-baglan", 458, "Plas Baglan",
    "in the seventeenth century; if founded before 1200, its builder may have been Morgan ap Caradog, lord of Afan.",
    "Gan ddyfynnu’r Comisiwn Brenhinol (1991): castell carreg Cymreig a oedd yn bod erbyn y drydedd ganrif ar ddeg ac a "
    "sefydlwyd yn y ddeuddegfed yn ôl pob tebyg, ar ymyl ceunant Cwm Baglan, tua milltir a hanner i’r gogledd-ogledd-"
-   "orllewin o gastell Aberafan a ger eglwys Sant Baglan; llwyfan tua 21 m sgwâr â ffos, gyda mur morter a thŵr neu "
+   "orllewin o gastell Aberafan a ger eglwys Sant Baglan; llwyfan tua 21 m wrth 21 m â ffos, gyda mur morter a thŵr neu "
    "neuadd llawr cyntaf 17.37 m wrth 10.06 m a’i muriau 1.52 m o drwch; gallai naddu garw ar rai o’r cerrig nadd awgrymu’r ddeuddegfed ganrif; enwir yn Bagelan yn Arolwg 1262, pan nad oedd "
    "Morgan Fychan yn ddyledus ond ebediw o farch ac arfau; o’r fan hon, mae’n debyg, y llywodraethai arglwyddi Afan cyn "
    "sefydlu eu bwrdeistref yn Aberafan tua 1304; arhosodd dwy gangen o’r teulu, yn disgyn o Rys, brawd iau Lleision ap Morgan Fychan, ym Maglan wedi i’r arglwyddiaeth fynd i "

@@ -264,7 +264,7 @@ CITES["cld-cadw-stdavid"] = src(
     "Theodore Baily; a big ashlar font by Eric Gill; a rood with the Crucifixion, St Mary and St John carved in "
     "Oberammergau.",
     "Eglwys ganoloesol a adferwyd yn 1838, 1900 a 1925 yn ôl arysgrifau yn y porth; mae cynllun ei chorff byr a’i changell "
-    "fer yn awgrymu’r 12fed ganrif neu ddechrau’r 13eg; gwaith 1925 gan J. Coates Carter; y corff tua 9 metr sgwâr a’r "
+    "fer yn awgrymu’r 12fed ganrif neu ddechrau’r 13eg; gwaith 1925 gan J. Coates Carter; y corff tua 9 metr wrth 9 metr a’r "
     "muriau tua 90 centimetr o drwch; y drws gorllewinol a ddatgelwyd yn 1907, Normanaidd o bosibl; gwydr lliw gan Dom "
     "Theodore Baily; bedyddfaen mawr o gerrig nadd gan Eric Gill; crog â’r Croeshoeliad, Mair ac Ioan wedi’u cerfio yn "
     "Oberammergau.",
@@ -535,7 +535,7 @@ LONG["caldey-island"] = dict(
         "Landudoch tua 1113–15, yn un o’i thri merch-dŷ gyda Pill ar Aberdaugleddau a Glascarreg yn "
         "Iwerddon.[[cite:cld-mw-site]] Bach fu erioed. Ddiwedd y ddeuddegfed ganrif nid oedd ond un neu ddau fynach; yn 1402 "
         "roedd pedwar, ac yn 1504 chwech.[[cite:cld-mw-site,cld-cadw-priory]]",
-        "Cafodd Richard Fenton, a ymwelodd yn amser Thomas Kynaston, yr hen adeiladau’n dal i sefyll yn rhan o’r tŷ: roedd hen dŵr eglwys y priordy, a’i ‘goron o feindwr carreg’, yn gyfan, roedd yr ystafelloedd isaf yn gromennog, ac roedd gan y gegin, ffreutur y mynaich gynt, do bwaog rhyfedd.[[cite:cld-pritchard]] Mae Tŵr y Prior yn cadw’i seler gromennog, tua 4.6 metr sgwâr, a thŷ bach oedd y twred bach â’i saethdyllau ar ei gornel ogledd-ddwyreiniol.[[cite:cld-cadw-priory]]",
+        "Cafodd Richard Fenton, a ymwelodd yn amser Thomas Kynaston, yr hen adeiladau’n dal i sefyll yn rhan o’r tŷ: roedd hen dŵr eglwys y priordy, a’i ‘goron o feindwr carreg’, yn gyfan, roedd yr ystafelloedd isaf yn gromennog, ac roedd gan y gegin, ffreutur y mynaich gynt, do bwaog rhyfedd.[[cite:cld-pritchard]] Mae Tŵr y Prior yn cadw’i seler gromennog, tua 4.6 metr wrth 4.6 metr, a thŷ bach oedd y twred bach â’i saethdyllau ar ei gornel ogledd-ddwyreiniol.[[cite:cld-cadw-priory]]",
         "## Yr Hen Briordy ac Eglwys Illtud",
         "Mae adeiladau mynaich Tiron yn dal i sefyll o gwmpas cwrt bychan, i’r de o’r abaty: eglwys ar yr ochr ddeheuol, "
         "porthdy ar y gorllewin, rhes ar y dwyrain a thŵr bach caerog yn y gornel ogledd-ddwyreiniol, Tŵr y "

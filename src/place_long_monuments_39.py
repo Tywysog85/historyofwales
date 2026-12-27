@@ -89,7 +89,7 @@ def _page(pairs):
 CITES[_TM] = src(
     "Cadw: PE130", "Cadw: PE130", "Tre-Maen Hir Standing Stones, Brawdy, scheduled monument PE130", *_CADW,
     "Cadw’s description: two standing stones, probably of the Bronze Age (about 2300–800 BC). The north-west stone is 2.3 m high and 0.6 m square at the base, tapering to a point, and stands in open ground; the second, about 100 m to the south-east in a hedge bank, is 2.7 m high, 2 m wide and 1.7 m deep.",
-    "Disgrifiad Cadw: dau faen hir, o’r Oes Efydd yn ôl pob tebyg (tua 2300–800 CC). Mae’r maen gogledd-orllewinol yn 2.3 m o uchder ac yn 0.6 m sgwâr wrth ei fôn, yn meinhau i bwynt, ac yn sefyll ar dir agored; mae’r ail, tua 100 m i’r de-ddwyrain mewn clawdd, yn 2.7 m o uchder, 2 m o led ac 1.7 m o ddyfnder.",
+    "Disgrifiad Cadw: dau faen hir, o’r Oes Efydd yn ôl pob tebyg (tua 2300–800 CC). Mae’r maen gogledd-orllewinol yn 2.3 m o uchder ac yn 0.6 m wrth 0.6 m yn ei fôn, yn meinhau i bwynt, ac yn sefyll ar dir agored; mae’r ail, tua 100 m i’r de-ddwyrain mewn clawdd, yn 2.7 m o uchder, 2 m o led ac 1.7 m o ddyfnder.",
     url=_AM + "131863-tre-maen-hir-standing-stones-brawdy")
 CITES[_TC] = src(
     "Cadw: PE414", "Cadw: PE414", "Standing Stone North-West of Trecenny Farm, St Davids, scheduled monument PE414", *_CADW,
@@ -238,7 +238,7 @@ LONG["standing-stones-and-crosses-of-dewisland"] = _page([
     ("## The Two Stones of Tre-maen-hir",
      "## Dau Faen Tre-maen-hir"),
     ("Cadw records two stones. The north-western stands in open ground, 2.3 metres high and 0.6 metres square at its base, tapering to a point. The second, about 100 metres to the south-east in a hedge bank, is the more massive: 2.7 metres high, 2 metres wide and 1.7 metres deep. Cadw dates them to the Bronze Age.[[cite:" + _TM + "]]",
-     "Mae Cadw yn cofnodi dau faen. Saif yr un gogledd-orllewinol ar dir agored, 2.3 metr o uchder a 0.6 metr sgwâr wrth ei fôn, yn meinhau i bwynt. Yr ail, tua 100 metr i’r de-ddwyrain mewn clawdd, yw’r mwyaf swmpus: 2.7 metr o uchder, 2 fetr o led ac 1.7 metr o ddyfnder. Mae Cadw yn eu dyddio i’r Oes Efydd.[[cite:" + _TM + "]]"),
+     "Mae Cadw yn cofnodi dau faen. Saif yr un gogledd-orllewinol ar dir agored, 2.3 metr o uchder a 0.6 metr wrth 0.6 metr yn ei fôn, yn meinhau i bwynt. Yr ail, tua 100 metr i’r de-ddwyrain mewn clawdd, yw’r mwyaf swmpus: 2.7 metr o uchder, 2 fetr o led ac 1.7 metr o ddyfnder. Mae Cadw yn eu dyddio i’r Oes Efydd.[[cite:" + _TM + "]]"),
     ("The Royal Commission came on 20 April 1921. It listed the stones under the old parish of Whitchurch and wrote: ‘On the farm of Tre maenhir are two standing stones; one erect in the hedge of the farm-yard, the other recumbent on the further side of the road. Both are rude monoliths from 7 feet to 8 feet high.’ One of them bore the initials J. G., those of John Gibbon.[[cite:" + _ITM + "]]",
      "Daeth y Comisiwn Brenhinol ar 20 Ebrill 1921. Rhestrodd y meini dan hen blwyf Whitchurch ac ysgrifennu: ‘On the farm of Tre maenhir are two standing stones; one erect in the hedge of the farm-yard, the other recumbent on the further side of the road. Both are rude monoliths from 7 feet to 8 feet high.’ Roedd y llythrennau J. G. ar un ohonynt, sef rhai John Gibbon.[[cite:" + _ITM + "]]"),
     ("The Commission’s map reference for the stones matches Cadw’s record of PE130, so the two accounts describe the same pair: in 1921 one lay on the far side of the road, and Cadw now records both as standing stones, one in the open and one in a hedge bank.[[cite:" + _ITM + "," + _TM + "]]",

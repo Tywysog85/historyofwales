@@ -313,7 +313,7 @@ LONG["beddgelert-priory"] = dict(
         "|| Dissolved | January 1536, then given to Chertsey and Bisham[[cite:bdg-mw-dissol]]",
         "|| Church today | St Mary’s, Grade II* listed, its medieval work largely of about 1220–30[[cite:bdg-cadw-church]]",
         "## A House at the Foot of Eryri",
-        "The parish of Beddgelert is one of the largest in Wales. Samuel Lewis measured it at 26,716 acres of pasture and "
+        "The parish of Beddgelert is one of the largest in Wales. Samuel Lewis gave its area as 26,716 acres, chiefly pasture and "
         "mountain sheepwalk, reaching to the summit of Yr Wyddfa and taking in Moel Hebog, Mynydd Mawr and part of Moel "
         "Siabod.[[cite:bdg-lewis]] The village lies in the middle of it, where two rivers join, on the road that runs down "
         "Nant Gwynant from the high passes towards the sea. Lewis wrote that the parish was anciently called Llan-Ybor, and on "
@@ -485,7 +485,7 @@ LONG["beddgelert-priory"] = dict(
         "|| Diddymu | Ionawr 1536, yna i Chertsey a Bisham[[cite:bdg-mw-dissol]]",
         "|| Yr eglwys heddiw | Y Santes Fair, rhestredig Gradd II*, ei gwaith canoloesol o tua 1220–30 gan mwyaf[[cite:bdg-cadw-church]]",
         "## Tŷ wrth Droed Eryri",
-        "Mae plwyf Beddgelert ymhlith y mwyaf yng Nghymru. Mesurodd Samuel Lewis ef yn 26,716 erw o borfa a thir pori defaid ar y mynydd, yn "
+        "Mae plwyf Beddgelert ymhlith y mwyaf yng Nghymru. Yn ôl Samuel Lewis roedd ei arwynebedd yn 26,716 erw, yn borfa a thir pori defaid ar y mynydd gan mwyaf, yn "
         "cyrraedd copa’r Wyddfa ac yn cynnwys Moel Hebog, Mynydd Mawr a rhan o Foel Siabod.[[cite:bdg-lewis]] Saif y pentref "
         "yn ei ganol, lle mae dwy afon yn uno, ar y ffordd sy’n dod i lawr Nant Gwynant o’r bylchau uchel tua’r môr. "
         "Ysgrifennodd Lewis mai Llan-Ybor oedd hen enw’r plwyf, ac ar lan Llyn Gwynant cafodd adfeilion capel bach, Capel Nant "

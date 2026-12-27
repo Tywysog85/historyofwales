@@ -18,7 +18,7 @@ FAQ = {
         ("What is left of the Mountain burial chamber?",
          "A capstone 4 metres square lying mostly on the ground inside a hedge bank, held up at its northern end by one side stone, with three more side stones to the west; the capstone runs through the bank into the next field. When the Royal Commission came in September 1914 it counted five supporters and gave the capstone as about 12 feet long.",
          "Beth sydd ar ôl o siambr gladdu Mountain?",
-         "Maen capan 4 metr sgwâr yn gorwedd ar y ddaear gan mwyaf y tu mewn i glawdd, wedi’i ddal i fyny ar ei ben gogleddol gan un maen ochr, a thri maen ochr arall i’r gorllewin; mae’r maen capan yn rhedeg drwy’r clawdd i’r cae nesaf. Pan ddaeth y Comisiwn Brenhinol ym mis Medi 1914 cyfrifodd bum cynhaliwr a rhoi’r maen capan yn tua 12 troedfedd o hyd."),
+         "Maen capan 4 metr wrth 4 metr yn gorwedd ar y ddaear gan mwyaf y tu mewn i glawdd, wedi’i ddal i fyny ar ei ben gogleddol gan un maen ochr, a thri maen ochr arall i’r gorllewin; mae’r maen capan yn rhedeg drwy’r clawdd i’r cae nesaf. Pan ddaeth y Comisiwn Brenhinol ym mis Medi 1914 cyfrifodd bum cynhaliwr a rhoi’r maen capan yn tua 12 troedfedd o hyd."),
         ("How are these tombs linked to the bluestones of Stonehenge?",
          "They lie in the Preseli hills, whose dolerite H. H. Thomas matched with the bluestones of Stonehenge, especially at Carn Meini (Carn Menyn) and Cerrig Marchogion. Carn Menyn is 1.4 miles west of Mountain and 2.6 miles from Bedd yr Afanc.",
          "Sut mae’r beddrodau hyn yn gysylltiedig â cherrig gleision Côr y Cewri?",

@@ -14,7 +14,7 @@ FAQ = {
         ("What does the Penallt cross look like?",
          "Cadw records a cross 2.1 m high in all on three steps, 3 m square at the bottom, with a block 0.5 m high whose large rounded corner stops turn it from square to octagonal, and an octagonal shaft 0.6 m high. Mitchell called it ‘A handsome base on three steps on the South side of Penalt Church.’",
          "Sut olwg sydd ar groes Penallt?",
-         "Mae Cadw yn cofnodi croes 2.1 m o uchder i gyd ar dri gris, 3 m sgwâr ar y gwaelod, â bloc 0.5 m o uchder y mae ei stopiau crwn mawr ar y corneli yn ei droi o sgwâr i wythochrog, a choes wythochrog 0.6 m o uchder. Galwodd Mitchell hi’n fôn hardd ar dri gris ar ochr ddeheuol eglwys Penallt."),
+         "Mae Cadw yn cofnodi croes 2.1 m o uchder i gyd ar dri gris, 3 m wrth 3 m ar y gwaelod, â bloc 0.5 m o uchder y mae ei stopiau crwn mawr ar y corneli yn ei droi o sgwâr i wythochrog, a choes wythochrog 0.6 m o uchder. Galwodd Mitchell hi’n fôn hardd ar dri gris ar ochr ddeheuol eglwys Penallt."),
         ("How old is the St Arvans cross-slab?",
          "Cadw dates it as probably of the late tenth or early eleventh century AD, which makes it the oldest dated carving of the four monuments on the page. It was found during the restoration of the church in the 1880s and now stands on a plinth at the west end of the south aisle of St Arvan’s Church.",
          "Pa mor hen yw llech groes Sain Arfan?",

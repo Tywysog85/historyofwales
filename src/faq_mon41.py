@@ -14,7 +14,7 @@ FAQ = {
         ("How big is the Rhos y Clegyrn standing stone?",
          "Cadw records it as 2.7 metres high and about 0.7 metres square at the base, tapering to a rounded tip. The Royal Commission in 1920 gave it as 9 feet above the surface, with a girth of 12 feet 6 inches. Beside it is a low enclosure bank about 28 metres across.",
          "Pa mor fawr yw maen hir Rhos y Clegyrn?",
-         "Mae Cadw yn ei gofnodi’n 2.7 metr o uchder a thua 0.7 metr sgwâr wrth ei fôn, yn meinhau i flaen crwn. Rhoddodd y Comisiwn Brenhinol yn 1920 ef yn 9 troedfedd uwchben y wyneb, â chylchedd o 12 troedfedd 6 modfedd. Wrth ei ymyl mae clawdd clostir isel tua 28 metr ar draws."),
+         "Mae Cadw yn ei gofnodi’n 2.7 metr o uchder a thua 0.7 metr wrth 0.7 metr yn ei fôn, yn meinhau i flaen crwn. Rhoddodd y Comisiwn Brenhinol yn 1920 ef yn 9 troedfedd uwchben y wyneb, â chylchedd o 12 troedfedd 6 modfedd. Wrth ei ymyl mae clawdd clostir isel tua 28 metr ar draws."),
         ("What did the excavations at Rhos y Clegyrn find?",
          "The site was dug in 1962 and 1965–68. The dig showed that the stone had been one of a pair, 10 metres apart, with a stony area about 15 metres by 15 metres holding a Bronze Age cremation, and beneath it a cluster of seven round and rectangular structures. Pottery of collared urn and food-vessel type and wheat pollen were found, and J. M. Lewis published the report in Archaeologia Cambrensis in 1974.",
          "Beth a gafwyd wrth gloddio yn Rhos y Clegyrn?",

@@ -26,7 +26,7 @@ FAQ = {
         ("How old are the monuments?",
          "Cadw dates Henblas to the Neolithic, about 4,400 to 2,900 BC, the age of the first farmers. The Malltraeth standing stone is probably of the Bronze Age, about 2,300 to 800 BC; it is 2.7 metres high and 1 metre square.",
          "Pa mor hen yw’r henebion?",
-         "Mae Cadw yn dyddio Henblas i’r Oes Neolithig, tua 4,400 i 2,900 CC, oes y ffermwyr cyntaf. Mae maen hir Malltraeth o’r Oes Efydd yn ôl pob tebyg, tua 2,300 i 800 CC; mae’n 2.7 metr o uchder ac 1 metr sgwâr."),
+         "Mae Cadw yn dyddio Henblas i’r Oes Neolithig, tua 4,400 i 2,900 CC, oes y ffermwyr cyntaf. Mae maen hir Malltraeth o’r Oes Efydd yn ôl pob tebyg, tua 2,300 i 800 CC; mae’n 2.7 metr o uchder ac 1 metr wrth 1 metr."),
     ],
     "place-standing-stones-of-the-alaw.html": [
         ("Which monuments does this page cover?",
