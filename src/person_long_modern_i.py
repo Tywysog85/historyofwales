@@ -541,6 +541,7 @@ LONG["sian-phillips"] = dict(
         "On the stage she played Marlene Dietrich in Marlene, in the West End and on Broadway, where she earned a Tony nomination, and she starred in the musicals Pal Joey, Gigi and A Little Night Music. She told her own story in two volumes of autobiography, Private Faces (1999) and Public Places (2001).[[cite:g56-wici-sphi,g56-bbcarts-sphi,g56-guardian-sphi-2001]]",
         "## Still acting",
         "She was made a CBE in 2000 for services to drama, and a Dame in the New Year Honours of 2016. In 2024, past ninety, she appeared in Doctor Who, and on St David’s Day that year the BBC broadcast Siân Phillips at 90, her own story of a long and remarkable life on stage and screen. In 2026, at ninety-three, she stepped back from full-scale stage productions, but not from acting.[[cite:g56-bbc-sphi-2026,g56-govuk-honours2016,g56-bbc-doctorwho-73yards,g56-bbc-sphi90]]",
+    "-> story-rachel-thomas-actress.html | Rachel Thomas, the Welsh Mam of the screen",
     ],
     cy=[
         "Daeth y Fonesig Siân Phillips o Waun-Cae-Gurwen, merch fferm na siaradai ond Cymraeg am ran helaeth o’i phlentyndod, yn seren ar lwyfan Llundain ac ar y teledu. Yn adnabyddus yn anad dim fel Livia yn I, Claudius, dechreuodd ar y radio yng Nghymru yn un ar ddeg a serennu yn Siwan Saunders Lewis, ac roedd yn dal i actio yn ei nawdegau.[[cite:g56-bbcarts-sphi,g56-wici-sphi,g56-bbc-sphi-2026]]",
@@ -567,6 +568,7 @@ LONG["sian-phillips"] = dict(
         "Ar y llwyfan chwaraeodd Marlene Dietrich yn Marlene, yn y West End ac ar Broadway, lle cafodd enwebiad Tony, a serennodd yn y sioeau cerdd Pal Joey, Gigi ac A Little Night Music. Adroddodd ei stori ei hun mewn dwy gyfrol o hunangofiant, Private Faces (1999) a Public Places (2001).[[cite:g56-wici-sphi,g56-bbcarts-sphi,g56-guardian-sphi-2001]]",
         "## Yn dal i actio",
         "Fe’i gwnaed yn CBE yn 2000 am ei gwasanaeth i ddrama, ac yn Fonesig yn Anrhydeddau’r Flwyddyn Newydd 2016. Yn 2024, a hithau dros ei naw deg, ymddangosodd yn Doctor Who, ac ar Ddydd Gŵyl Dewi y flwyddyn honno darlledodd y BBC Siân Phillips at 90, ei stori ei hun am fywyd hir a hynod ar lwyfan a sgrin. Yn 2026, yn 93 oed, camodd yn ôl o gynyrchiadau llwyfan mawr, ond nid o actio.[[cite:g56-bbc-sphi-2026,g56-govuk-honours2016,g56-bbc-doctorwho-73yards,g56-bbc-sphi90]]",
+    "-> story-rachel-thomas-actress.html | Rachel Thomas, Mam Gymreig y sgrin",
     ],
     refs=[ENCYC],
 )
