@@ -552,6 +552,20 @@ EXTRA = {
            "The Berwyn mountains from Foel Cwm Siân Llwyd", "Mynyddoedd y Berwyn o Foel Cwm Siân Llwyd"),
     "St Dogwells Church - geograph.org.uk - 3733447.jpg": ("Dylan Moore", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
            "The church at St Dogwells, Pembrokeshire", "Eglwys Llantydewi, Sir Benfro"),
+    "Stone Circle, Kerry Ridgeway - geograph.org.uk - 3382272.jpg": ("Chris Andrews", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+           "The stone circle on the Kerry Ridgeway", "Y cylch cerrig ar Gefnffordd Ceri"),
+    "Amlwch Port From The Headland - geograph.org.uk - 1436555.jpg": ("Whatlep", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+           "Amlwch Port from the headland", "Porth Amlwch o’r penrhyn"),
+    "Castle Square, Haverfordwest.jpg": ("Richard Kelly", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",
+           "Castle Square, Haverfordwest", "Sgwâr y Castell, Hwlffordd"),
+    "Wreckage of Vickers Wellington B.III -BK309 JN-N- (42397998030).jpg": ("Alan Wilson", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+           "The wreck of Ken Rees’s Wellington, in the museum at Sola, Norway", "Gweddillion Wellington Ken Rees, yn yr amgueddfa yn Sola, Norwy"),
+    "Hen Neuadd y Dref Merthyr.jpg": ("Robin Drayton", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+           "The old Town Hall, Merthyr Tydfil", "Hen Neuadd y Dref, Merthyr Tudful"),
+    "Aberystwyth University Old College 02.jpg": ("Jopparn", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",
+           "The Old College, Aberystwyth", "Yr Hen Goleg, Aberystwyth"),
+    "Amundsen-scott-south pole station 2007.jpg": ("Bill Spindler, U.S. Antarctic Program, National Science Foundation", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
+           "The South Pole, with its marker and flags", "Pegwn y De, â’i nod a’i faneri"),
     "Dan yr Ogof caves (9085).jpg": ("Nilfanion", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",
            "The figure of a cave diver at the water’s edge in the show caves of Dan yr Ogof", "Ffigur deifiwr ogofâu ar lan y dŵr yn ogofâu arddangos Dan yr Ogof"),
     "Hendre'r ywydd open hearth.jpg": ("Sionk", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -1918,6 +1932,9 @@ EXTRA["Bleddyn Williams 1950.jpg"] = ("Crown Studios, Wellington", "Public domai
 PAGE["person-bleddyn-williams.html"] = "c:Bleddyn Williams 1950.jpg@50% 20%"
 PAGE["person-jj-williams.html"] = "c:Stradey Park.jpg@50% 50%"
 PAGE["person-gus-risman.html"] = "c:Cardiff Bay Rugby Codebreakers (3).jpg@50% 25%"
+EXTRA["Dan Biggar 2015.jpg"] = ("Stefano Delfrate", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+    "Dan Biggar playing for the Ospreys against Zebre in Parma, 6 December 2015", "Dan Biggar yn chwarae i’r Gweilch yn erbyn Zebre yn Parma, 6 Rhagfyr 2015")
+PAGE["person-dan-biggar.html"] = "c:Dan Biggar 2015.jpg@50% 20%"
 PAGE["sport.html"] = "c:Cardiff Bay Rugby Codebreakers - geograph.org.uk - 8355595.jpg@50% 40%"
 PAGE["person-jay-harris.html"] = "g:buil-swansea-guildhall"
 PAGE["person-liam-williams.html"] = "g:place-tonypandy"

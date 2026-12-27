@@ -157,7 +157,8 @@ P_EN = _own([a for a, b in _T])
 P_CY = _own([b for a, b in _T])
 
 STORY = dict(id="rhayader-coldest-night-1940", era="modern", art="book", mins=11, figs=FIGS, people=[], places=[],
-  links=[("town-rhayader.html", "Rhayader", "Rhaeadr Gwy"), ("story-mid-wales-railway.html", "The Mid-Wales Railway", "Rheilffordd Canolbarth Cymru")],
+  links=[("story-ice-storm-1940.html", "The ice storm of 1940", "Storm iâ 1940"),
+         ("town-rhayader.html", "Rhayader", "Rhaeadr Gwy"), ("story-mid-wales-railway.html", "The Mid-Wales Railway", "Rheilffordd Canolbarth Cymru")],
   en=TITLE, cy=TITLE_CY,
   sumEn="On 21 January 1940 the thermometer at Rhayader fell to −23.3 °C, the lowest ever recorded in Wales. The story of a wartime winter that was kept secret, of the cold air that runs down the hills of Radnorshire, and of the winters that have tried to beat it.",
   sumCy="Ar 21 Ionawr 1940 disgynnodd y thermomedr yn Rhaeadr Gwy i −23.3 °C, yr isaf a gofnodwyd erioed yng Nghymru. Hanes gaeaf rhyfel a gadwyd yn gyfrinach, yr aer oer sy’n rhedeg i lawr bryniau sir Faesyfed, a’r gaeafau a geisiodd guro’r record.",
