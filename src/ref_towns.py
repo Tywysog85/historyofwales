@@ -75,7 +75,7 @@ TOWNS = {
     "Cododd Llywelyn Fawr y castell ar ei bentir. Magwyd David Lloyd George gerllaw ac mae wedi’i gladdu ger afon Dwyfor.", ["person-lloyd-george.html", "person-llywelyn-fawr.html"]),
   T("Tywyn", "Tywyn", "sand dunes", "twyni tywod",
     "St Cadfan’s church holds the Cadfan stone, which bears the oldest written Welsh, from the 700s or 800s.",
-    "Yn eglwys Sant Cadfan mae carreg Cadfan, sy’n dwyn y Gymraeg ysgrifenedig hynaf, o’r 700au neu’r 800au.", ["a-z.html#az-inscribed-stones"]),
+    "Yn eglwys Sant Cadfan mae carreg Cadfan, sy’n dwyn y Gymraeg ysgrifenedig hynaf, o’r 700au neu’r 800au.", ["a-z.html#az-inscribed-stones", "story-abergynolwyn-bryn-eglwys.html"]),
   T("Aberdyfi", "Aberdyfi", "mouth of the river Dyfi", "aber afon Dyfi",
     "Llywelyn the Great gathered the rulers of Wales here in 1216 to share out Deheubarth, in what has been called the first Welsh parliament.",
     "Casglodd Llywelyn Fawr reolwyr Cymru yma yn 1216 i rannu Deheubarth, yn yr hyn a alwyd yn senedd Gymreig gyntaf.", ["person-llywelyn-fawr.html"]),
