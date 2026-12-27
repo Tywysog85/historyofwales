@@ -79,6 +79,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Monument helpers use the standing brief** (27 Dec 2026): give writers `/mnt/project-files/monuments/writer-brief.md` as it is and put the night's pages, file numbers, ids and area names in each helper's task; fold any new lesson into that brief's rules (no numbered briefs).
 
 The full wording of everything below: archive from line 3938 to its end ("New skills section as of 26 December 2026"), and older sections through `notes/skills-index.md`.
 

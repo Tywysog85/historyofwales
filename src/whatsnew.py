@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-27", "The Crosses of Llangan, St Bride's Major and Gower", "Croesau Llangan, Saint-y-brid a Gŵyr",
+     "More Monuments of Wales: the carved wheel-cross of St Canna's Church, Llangan, with the Crucifixion on its face, the tall lantern crosses of Llangan and St Mary Hill, the churchyard cross of St Bride's Major and Croes Antoni by the roadside; and the early crosses of Gower: St Cennydd's interlaced cross-shaft at Llangennith, the two cross-carved stones of St Madoc's, Llanmadoc, the Stout Hall cross-slab at Reynoldston and the great cross-base of Llangyfelach.",
+     "Rhagor o Henebion Cymru: croes olwyn gerfiedig Eglwys Santes Canna, Llangan, a’r Croeshoeliad ar ei hwyneb, croesau llusern tal Llangan a Llanfair-y-Mynydd, croes mynwent Saint-y-brid a Chroes Antoni ar fin y ffordd; a chroesau cynnar Gŵyr: coes groes blethog Sant Cennydd yn Llangynydd, dwy garreg groes Sant Madog yn Llanmadog, llech groes Stout Hall yn Reynoldston a bôn croes fawr Llangyfelach.",
+     "place-crosses-of-llangan-and-st-brides-major.html"),
     ("2026-12-26", 'The Varteg and the British Ironworks', 'Y Farteg a Gwaith Haearn y British',
      'The Varteg and the British Ironworks: the iron and coal villages on the mountain above Abersychan, from the first Varteg furnace of 1803 to the rare air furnace and engine house that still stand at the British.',
      'Y Farteg a Gwaith Haearn y British: pentrefi haearn a glo y mynydd uwchben Abersychan, o ffwrnais gyntaf y Farteg yn 1803 hyd y ffwrnais aer brin a’r tŷ injan sy’n dal i sefyll yn y British.',
