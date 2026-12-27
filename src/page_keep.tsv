@@ -3060,7 +3060,7 @@ cy/pobl/joe-cordina	4661	22	3	0	1	279	18	1	47	28
 cy/pobl/john-ap-john	4453	23	0	0	4	148	17	1	19	17
 cy/pobl/john-barnard-jenkins	4431	27	1	0	7	191	19	1	15	31
 cy/pobl/john-cale	6498	22	0	0	1	426	16	1	58	50
-cy/pobl/john-charles	3284	21	0	0	1	120	23	1	18	13
+cy/pobl/john-charles	6870	36	0	0	1	315	23	1	41	38
 cy/pobl/john-collis	2749	22	0	0	2	138	17	1	18	15
 cy/pobl/john-davies-mallwyd	4319	34	0	0	4	158	28	1	23	16
 cy/pobl/john-dee	5896	44	0	0	4	187	33	1	30	19
@@ -6657,7 +6657,7 @@ en/people/joe-cordina	4727	22	3	0	1	279	18	1	47	28
 en/people/john-ap-john	4594	23	0	0	4	148	17	1	19	17
 en/people/john-barnard-jenkins	4486	27	1	0	7	191	19	1	15	31
 en/people/john-cale	6663	22	0	0	1	426	16	1	58	50
-en/people/john-charles	3392	21	0	0	1	120	23	1	18	13
+en/people/john-charles	6875	36	0	0	1	315	23	1	41	38
 en/people/john-collis	2836	22	0	0	2	138	17	1	18	15
 en/people/john-davies-mallwyd	4553	34	0	0	4	158	28	1	23	16
 en/people/john-dee	6360	44	0	0	4	187	33	1	30	19
@@ -8610,3 +8610,5 @@ en/visit/stdavids	1727	29	0	0	0	0	26	1	0	0
 en/visit/teifi	1768	29	0	0	0	0	26	1	0	0
 en/visit/tywi	1866	29	0	0	0	0	26	1	0	0
 en/visit/valleys	2185	33	0	0	0	0	29	1	0	0
+cy/erthyglau/william-fuller-vc	5047	23	2	0	0	378	5	1	51	45
+en/long-reads/william-fuller-vc	4983	23	2	0	0	378	5	1	51	45

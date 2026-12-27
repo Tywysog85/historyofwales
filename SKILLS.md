@@ -79,6 +79,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Long-read top picture caption (27 Dec 2026):** a `c:` file that already has a row in `src/pictures.py` shows THAT row's caption as the page's top picture, not the page's own FIGS caption (the Fuller VC page showed a Cwmbrwyn caption). Pick a picture with a neutral caption (e.g. `q:laugharne-castle`) or a file not in pictures.py. A new Commons file stops the build ("picture loads from Wikimedia") until `python3 tools/fetch_photos.py` keeps a copy; commit `src/photo_files.json` and the two webp files.
 - **Monument helpers use the standing brief** (27 Dec 2026): give writers `/mnt/project-files/monuments/writer-brief.md` as it is and put the night's pages, file numbers, ids and area names in each helper's task; fold any new lesson into that brief's rules (no numbered briefs).
 
 The full wording of everything below: archive from line 3938 to its end ("New skills section as of 26 December 2026"), and older sections through `notes/skills-index.md`.

@@ -2540,7 +2540,7 @@ cy/pobl/joe-cordina	p34450cef p43ca8fe9 s43b4883f s50c97789 s5f598de2 s70225fac 
 cy/pobl/john-ap-john	pe446bc1c s1fb3b964 s3ee101b2 s4fa4822f s80ce80b5 sa047fa3c sa5299d98 scfeb573f sd43b8df1 sd9b88946 sdc09663c sf6d2a261
 cy/pobl/john-barnard-jenkins	p2ac10edd s0e3cc1d8 s1a372c60 s513cfb73 s595c1035 s6622c523 s85b8e75d scac13f9e scbb6362c
 cy/pobl/john-cale	pe49d92e6 s07188de6 s2926c958 s490f00f3 s4c8dc921 s4fa2e8c5 s52b39ab8 s533c97f1 s63fa0986 s6ae9c859 s6c84d7f9 s82e9d323 s9f201472 sa3852449 sa81508e7 sce51a4e2 se9110434
-cy/pobl/john-charles	p585bc3c7 p61edce57 pd3adefc5 s204ed101 s2d01c98d sa53644b6 sa72dbdd7 sbf4a2f28 sca043cc9
+cy/pobl/john-charles	p585bc3c7 p61edce57 pd3adefc5 s204ed101 s239ee569 s2d01c98d s38f3c1b0 s4a767c6f s75eff7cc s78e8ebfa s85592166 s88e27f59 sa53644b6 sa72dbdd7 sacb8573a sbf4a2f28 sca043cc9 sf3698192
 cy/pobl/john-collis	pcf4e8d20 s0e323353 s0e727330 s151c9855 s19f35898 s205b852f s72dd7334 s876b85e6 sa7b6ce6b sd74dd0a6 sff1e507e
 cy/pobl/john-davies-mallwyd	pb3a7edec s117e7811 s136460aa s25e84765 s2b96fe24 s56851fa2 s5d687bab s89c27791 saddbac8b sbf338aad sc00c4c76 sdf637cec sf02b07c1
 cy/pobl/john-dee	p2d6ff52e p332c1ba3 pa99e2151 pab441add pd7fb8622 s201cb57e s259a6996 s46a955da s58909120 s6d85c7b7 s744a73a0 s7e8028fa s87781007 sdc3a00a7
@@ -5619,7 +5619,7 @@ en/people/joe-cordina	p34450cef p43ca8fe9 s43b4883f s50c97789 s5f598de2 s70225fa
 en/people/john-ap-john	pe446bc1c s1fb3b964 s3ee101b2 s4fa4822f s80ce80b5 sa047fa3c sa5299d98 scfeb573f sd43b8df1 sd9b88946 sdc09663c sf6d2a261
 en/people/john-barnard-jenkins	p2ac10edd s0e3cc1d8 s1a372c60 s513cfb73 s595c1035 s6622c523 s85b8e75d scac13f9e scbb6362c
 en/people/john-cale	pe49d92e6 s07188de6 s2926c958 s490f00f3 s4c8dc921 s4fa2e8c5 s52b39ab8 s533c97f1 s63fa0986 s6ae9c859 s6c84d7f9 s82e9d323 s9f201472 sa3852449 sa81508e7 sce51a4e2 se9110434
-en/people/john-charles	p585bc3c7 p61edce57 pd3adefc5 s204ed101 s2d01c98d sa53644b6 sa72dbdd7 sbf4a2f28 sca043cc9
+en/people/john-charles	p585bc3c7 p61edce57 pd3adefc5 s204ed101 s239ee569 s2d01c98d s38f3c1b0 s4a767c6f s75eff7cc s78e8ebfa s85592166 s88e27f59 sa53644b6 sa72dbdd7 sacb8573a sbf4a2f28 sca043cc9 sf3698192
 en/people/john-collis	pcf4e8d20 s0e323353 s0e727330 s151c9855 s19f35898 s205b852f s72dd7334 s876b85e6 sa7b6ce6b sd74dd0a6 sff1e507e
 en/people/john-davies-mallwyd	pb3a7edec s117e7811 s136460aa s25e84765 s2b96fe24 s56851fa2 s5d687bab s89c27791 saddbac8b sbf338aad sc00c4c76 sdf637cec sf02b07c1
 en/people/john-dee	p2d6ff52e p332c1ba3 pa99e2151 pab441add pd7fb8622 s201cb57e s259a6996 s46a955da s58909120 s6d85c7b7 s744a73a0 s7e8028fa s87781007 sdc3a00a7
@@ -7528,3 +7528,5 @@ en/trails/women	s04f39dd0 s2a2a607b s31ba629c s60a2833a s6d607a4b s8c5b57b4 s919
 en/trails/world	s4313adb9 s446139ce s60c047c3 s6f68b6fb s7beef24c s8a668143 s94731b5e sa0af1b53 scfeb573f sf15dfe11
 en/visit/conwy	s0aedd74c s120a5582 s1af8a939 s1ded1a78 s1f92458f s3e2f21bf s42ae74b1 s6c5ec5c7 s6e4b569b s6e9bac5d sa2b7d21c safa429cd sd07b6259 sef53720c
 en/visit/gwent	s07020dff s1543de78 s24498568 s57676018 s6a2dd4f1 s765231cc sa098b4f5 sa2fbb3b9 sa34f5699 saf2fba28 sc30978d7 sdd206f7c se0fbfe41 se72cc03e sff6f8782
+cy/erthyglau/william-fuller-vc	p6b8c5bb8 padda8a8a s3c5125aa s67ed5325 s685a8e52 s8b5b1237 s94e5b5e6 s956bc259 sb4781145 sc474bcb1 sc9cf41a7 sf18ab14c sf7f6bd79
+en/long-reads/william-fuller-vc	p6b8c5bb8 padda8a8a s3c5125aa s67ed5325 s685a8e52 s8b5b1237 s94e5b5e6 s956bc259 sb4781145 sc474bcb1 sc9cf41a7 sf18ab14c sf7f6bd79

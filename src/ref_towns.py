@@ -292,7 +292,7 @@ TOWNS = {
     "Tinopolis, prifddinas tunplat y byd ddiwedd yr 1800au. Trechodd ei chlwb rygbi’r Crysau Duon yn 1972.", ["topic-industry.html"]),
   T("Laugharne", "Talacharn", "a Welsh name of uncertain meaning", "enw Cymraeg o ystyr ansicr",
     "Dylan Thomas lived and wrote at the Boathouse here for his last years, and is buried in the churchyard.",
-    "Bu Dylan Thomas yn byw ac ysgrifennu yn y Boathouse yma am ei flynyddoedd olaf, ac mae wedi’i gladdu yn y fynwent.", ["place-talacharn.html", "person-dylan-thomas.html"]),
+    "Bu Dylan Thomas yn byw ac ysgrifennu yn y Boathouse yma am ei flynyddoedd olaf, ac mae wedi’i gladdu yn y fynwent.", ["place-talacharn.html", "person-dylan-thomas.html", "story-william-fuller-vc.html"]),
   T("Whitland", "Hendy-gwyn", "the old white house (on the river Taf)", "yr hen dŷ gwyn (ar Daf)",
     "Here, tradition says, Hywel Dda called representatives from every cantref to gather the laws of Wales.",
     "Yma, yn ôl traddodiad, galwodd Hywel Dda gynrychiolwyr o bob cantref i gasglu cyfreithiau Cymru.", ["place-hendygwyn.html", "laws.html"]),
