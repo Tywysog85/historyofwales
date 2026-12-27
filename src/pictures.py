@@ -429,6 +429,9 @@ _BY = "https://creativecommons.org/licenses/by/"
 _BYSA = "https://creativecommons.org/licenses/by-sa/"
 _PD = "https://creativecommons.org/publicdomain/mark/1.0/"
 EXTRA = {
+    "Mabinogion_-_Peredur_and_the_bloody_spear.jpg": ("S. Williams", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
+        "Peredur sees the bleeding spear, from an old edition of the Mabinogion",
+        "Peredur yn gweld y waywffon waedlyd, o hen argraffiad o’r Mabinogion"),
     "Jubilee Tower - geograph.org.uk - 1325231.jpg": ("Chris Heaton", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0", "The stump of the Jubilee Tower on the summit of Moel Famau, highest point of the Clwydian Range, begun in 1810 for George III’s golden jubilee and blown down in 1862", "Bôn Tŵr y Jiwbilî ar gopa Moel Famau, man uchaf Bryniau Clwyd, a ddechreuwyd yn 1810 ar gyfer jiwbilî aur Siôr III ac a chwythwyd i lawr yn 1862"),
     "Kilns and chimneys at Porth Wen brickworks - geograph.org.uk - 1121394.jpg": ("Eric Jones", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0", "The three beehive kilns and chimneys of Porth Wen Brickworks, Llanbadrig, Ynys Môn", "Tair odyn gwch gwenyn a simneiau Gwaith Brics Porth Wen, Llanbadrig, Ynys Môn"),
     "Abergynolwyn nestling in the valley - geograph.org.uk - 1921533.jpg": ("John Firth", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0", "Abergynolwyn in the Dysynni valley, the village built in the 1860s for the men of Bryn Eglwys slate quarry", "Abergynolwyn yng nghwm Dysynni, y pentref a godwyd yn y 1860au i ddynion chwarel lechi Bryneglwys"),
@@ -1967,6 +1970,12 @@ PAGE["person-rob-howley.html"] = "c:Millennium Stadium - Stadiwm y Mileniwm (806
 EXTRA["Liberty Stadium, Swansea - geograph.org.uk - 4996438.jpg"] = ("Bill Boaden", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
     "The Liberty Stadium, Swansea, home of the Ospreys, the region Adam Jones played 195 games for between 2003 and 2014", "Stadiwm Liberty, Abertawe, cartref y Gweilch, y rhanbarth y chwaraeodd Adam Jones 195 o gemau iddo rhwng 2003 a 2014")
 PAGE["person-adam-jones-rugby.html"] = "c:Liberty Stadium, Swansea - geograph.org.uk - 4996438.jpg@50% 50%"
+EXTRA["A4240 Alexandra Road, Gorseinon - geograph.org.uk - 1480632.jpg"] = ("Ruth Sharville", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+    "Alexandra Road, Gorseinon, the town where Lewis Jones was born and where he signed for Leeds in 1952", "Heol Alexandra, Gorseinon, y dref lle ganed Lewis Jones ac lle arwyddodd i Leeds yn 1952")
+PAGE["person-lewis-jones-rugby.html"] = "c:A4240 Alexandra Road, Gorseinon - geograph.org.uk - 1480632.jpg@50% 50%"
+EXTRA["Rodney Parade Newport 2020.jpg"] = ("COYB01", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",
+    "Rodney Parade, Newport, where Jamie Roberts watched rugby from the terraces as a boy and where he played for the Dragons from 2020", "Rodney Parade, Casnewydd, lle gwyliodd Jamie Roberts rygbi o’r terasau’n fachgen a lle chwaraeodd i’r Dreigiau o 2020")
+PAGE["person-jamie-roberts.html"] = "c:Rodney Parade Newport 2020.jpg@50% 50%"
 PAGE["sport.html"] = "c:Cardiff Bay Rugby Codebreakers - geograph.org.uk - 8355595.jpg@50% 40%"
 PAGE["person-jay-harris.html"] = "g:buil-swansea-guildhall"
 PAGE["person-liam-williams.html"] = "g:place-tonypandy"

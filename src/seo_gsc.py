@@ -6423,3 +6423,33 @@ DC27C = {'person-gruffydd-robert.html': 'Gruffydd Robert o Sir Gaernarfon, canon
   'person-gwenfrewi.html': 'Gwenfrewi, nith Beuno, abades Gwytherin a santes Treffynnon, y mae capel ei ffynnon o tua 1500 yn gysegrfa genedlaethol Cymru.'}
 assert all(len(v) <= 65 for v in list(T27C.values()) + list(TC27C.values()))
 T.update(T27C); TC.update(TC27C); D.update(D27C); DC.update(DC27C)
+T27D = {'person-cynddelw.html': 'Cynddelw Brydydd Mawr: Court Poet of the Welsh Princes, 1155–1200',
+  'person-saunders-lewis.html': 'Saunders Lewis: Plaid Cymru, Penyberth and Tynged yr Iaith',
+  'person-colin-charvis.html': 'Colin Charvis: Wales Captain, 94 Caps and a World Try Record',
+  'person-barry-john.html': 'Barry John, ‘The King’: Wales Fly-Half and the 1971 Lions',
+  'person-andrew-vicari.html': 'Andrew Vicari: The Neath Painter of Kings and the Saudi Court',
+  'event-the-capture-of-edward-ii-in-wales.html': 'The Capture of Edward II in Wales, 1326: Neath to Llantrisant',
+  'person-gwrthefyr.html': 'Gwrthefyr (Vortipor): King of Dyfed and the Voteporix Stone'}
+TC27D = {'person-cynddelw.html': 'Cynddelw Brydydd Mawr: pencerdd Powys a bardd tywysogion Cymru',
+  'person-saunders-lewis.html': 'Saunders Lewis: Plaid Cymru, Penyberth a Tynged yr Iaith',
+  'person-colin-charvis.html': 'Colin Charvis: capten Cymru, 94 cap a record byd am geisiau',
+  'person-barry-john.html': 'Barry John, ‘Y Brenin’: maswr Cymru a Llewod 1971',
+  'person-andrew-vicari.html': 'Andrew Vicari: arlunydd o Gastell-nedd a pheintiwr brenhinoedd',
+  'event-the-capture-of-edward-ii-in-wales.html': 'Dal Edward II yng Nghymru, 1326: o Abaty Nedd i Bant-y-Brâd',
+  'person-gwrthefyr.html': 'Gwrthefyr (Vortipor): Brenin Dyfed a Charreg Voteporix'}
+D27D = {'person-cynddelw.html': 'Cynddelw Brydydd Mawr, chief poet of Madog ap Maredudd of Powys and elegist of Owain Gwynedd, sang for all Wales from about 1155 to the taking of Mold in 1199.',
+  'person-saunders-lewis.html': 'Saunders Lewis (1893–1985) helped found Plaid Cymru, was jailed after the Penyberth fire of 1936, wrote Siwan and Blodeuwedd, and gave Tynged yr Iaith in 1962.',
+  'person-colin-charvis.html': 'Colin Charvis won 94 caps for Wales from 1996 to 2007, captained Wales in 22 Tests including the 2003 World Cup, and set a world try record for a forward.',
+  'person-barry-john.html': 'Barry John of Cefneithin won the 1971 Grand Slam with Wales, then scored 30 of the Lions’ 48 Test points in New Zealand, where he was crowned ‘The King’.',
+  'person-andrew-vicari.html': 'Andrew Vicari (1932–2016), son of an Italian café family in Neath, won the Eisteddfod gold medal at twelve and became official painter to the Saudi court.',
+  'event-the-capture-of-edward-ii-in-wales.html': 'In November 1326 Edward of Caernarfon hid at Neath Abbey, trusting the Cymry, and was taken at Pant-y-Brâd near Llantrisant on 16 November.',
+  'person-gwrthefyr.html': 'Gwrthefyr, Vortipor, sixth-century king of Dyfed: his memorial stone from Castell Dwyran, MEMORIA VOTEPORIGIS PROTICTORIS, in Latin and ogham.'}
+DC27D = {'person-cynddelw.html': 'Cynddelw Brydydd Mawr, pencerdd Madog ap Maredudd o Bowys a marwnadwr Owain Gwynedd, a ganodd i Gymru gyfan o tua 1155 hyd gipio’r Wyddgrug yn 1199.',
+  'person-saunders-lewis.html': 'Saunders Lewis (1893–1985): un o sefydlwyr Plaid Cymru, carcharor Penyberth 1936, awdur Siwan a Blodeuwedd, a llais Tynged yr Iaith yn 1962.',
+  'person-colin-charvis.html': 'Enillodd Colin Charvis 94 cap dros Gymru rhwng 1996 a 2007, bu’n gapten mewn 22 gêm brawf, gan gynnwys Cwpan y Byd 2003, a gosododd record byd am geisiau.',
+  'person-barry-john.html': 'Enillodd Barry John o Gefneithin y Gamp Lawn gyda Chymru yn 1971, a sgoriodd 30 o 48 pwynt prawf y Llewod yn Seland Newydd, lle’i coronwyd yn ‘Frenin’.',
+  'person-andrew-vicari.html': 'Andrew Vicari (1932–2016), mab teulu caffi Eidalaidd yng Nghastell-nedd, a enillodd fedal aur yr Eisteddfod yn ddeuddeg oed ac a ddaeth yn arlunydd llys Saudi.',
+  'event-the-capture-of-edward-ii-in-wales.html': 'Ym mis Tachwedd 1326 cuddiodd Edward o Gaernarfon yn Abaty Nedd, gan ymddiried yn y Cymry, a daliwyd ef ym Mhant-y-Brâd ger Llantrisant ar 16 Tachwedd.',
+  'person-gwrthefyr.html': 'Gwrthefyr, Vortipor, brenin Dyfed yn y chweched ganrif: ei garreg goffa o Gastell Dwyran, MEMORIA VOTEPORIGIS PROTICTORIS, mewn Lladin ac ogam.'}
+assert all(len(v) <= 65 for v in list(T27D.values()) + list(TC27D.values()))
+T.update(T27D); TC.update(TC27D); D.update(D27D); DC.update(DC27D)
