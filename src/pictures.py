@@ -429,6 +429,8 @@ _BY = "https://creativecommons.org/licenses/by/"
 _BYSA = "https://creativecommons.org/licenses/by-sa/"
 _PD = "https://creativecommons.org/publicdomain/mark/1.0/"
 EXTRA = {
+    "Jubilee Tower - geograph.org.uk - 1325231.jpg": ("Chris Heaton", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0", "The stump of the Jubilee Tower on the summit of Moel Famau, highest point of the Clwydian Range, begun in 1810 for George III’s golden jubilee and blown down in 1862", "Bôn Tŵr y Jiwbilî ar gopa Moel Famau, man uchaf Bryniau Clwyd, a ddechreuwyd yn 1810 ar gyfer jiwbilî aur Siôr III ac a chwythwyd i lawr yn 1862"),
+    "Kilns and chimneys at Porth Wen brickworks - geograph.org.uk - 1121394.jpg": ("Eric Jones", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0", "The three beehive kilns and chimneys of Porth Wen Brickworks, Llanbadrig, Ynys Môn", "Tair odyn gwch gwenyn a simneiau Gwaith Brics Porth Wen, Llanbadrig, Ynys Môn"),
     "Abergynolwyn nestling in the valley - geograph.org.uk - 1921533.jpg": ("John Firth", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0", "Abergynolwyn in the Dysynni valley, the village built in the 1860s for the men of Bryn Eglwys slate quarry", "Abergynolwyn yng nghwm Dysynni, y pentref a godwyd yn y 1860au i ddynion chwarel lechi Bryneglwys"),
     "Derelict pumping engine house, The British - geograph.org.uk - 7107401.jpg": ("M J Roscoe", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0", "The derelict Cornish pumping engine house of 1845 at the British, Abersychan, built by the British Iron Company to drain its mines (February 2022)", "Tŷ injan bwmpio Cernywaidd 1845 yn y British, Abersychan, a godwyd gan y British Iron Company i sychu ei byllau (Chwefror 2022)"),
     "The old church at Vaynor - geograph.org.uk - 3718571.jpg": ("Jeremy Bolwell", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0", "The tower of the old church of St Gwynno at Vaynor, the last fragment of the medieval parish church above the Taf Fechan", "Tŵr hen eglwys Sant Gwynno yn y Faenor, darn olaf yr eglwys blwyf ganoloesol uwchben Taf Fechan"),
@@ -566,6 +568,14 @@ EXTRA = {
            "The Old College, Aberystwyth", "Yr Hen Goleg, Aberystwyth"),
     "Amundsen-scott-south pole station 2007.jpg": ("Bill Spindler, U.S. Antarctic Program, National Science Foundation", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
            "The South Pole, with its marker and flags", "Pegwn y De, â’i nod a’i faneri"),
+    "Caerphilly aerial.jpg": ("Cadw", "OGL v1.0", "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/1/",
+           "Caerphilly from the air", "Caerffili o’r awyr"),
+    "Big Pit, Blaenavon - geograph.org.uk - 2872479.jpg": ("Chris Andrews", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+           "Big Pit, Blaenavon", "Pwll Mawr, Blaenafon"),
+    "Pontcysyllte Aqueduct from the south end.jpg": ("DeFacto", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",
+           "The Pontcysyllte Aqueduct from its south end", "Traphont Ddŵr Pontcysyllte o’r pen deheuol"),
+    "The official programme. New Zealand v Wales. Cardiff Arms Park, December 16th, 1905. Printed and published by Rees' Electric Press, Plymouth Street, Cardiff, in conjunction with the Welsh Football (21311280700).jpg": ("National Library of New Zealand", "No known copyright restrictions", "https://www.flickr.com/commons/usage/",
+           "The official programme for New Zealand v Wales, 16 December 1905", "Rhaglen swyddogol Seland Newydd v Cymru, 16 Rhagfyr 1905"),
     "Dan yr Ogof caves (9085).jpg": ("Nilfanion", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",
            "The figure of a cave diver at the water’s edge in the show caves of Dan yr Ogof", "Ffigur deifiwr ogofâu ar lan y dŵr yn ogofâu arddangos Dan yr Ogof"),
     "Hendre'r ywydd open hearth.jpg": ("Sionk", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",

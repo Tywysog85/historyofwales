@@ -1234,7 +1234,6 @@
   "clydog": "2026-11-23T10:46:05Z",
   "clydwyn": "2026-12-03T10:52:36Z",
   "coel-hen": "2026-11-11T20:54:05Z",
-  "colin-charvis": "2026-12-27T10:48:58Z",
   "colin-jackson": "2026-11-11T20:28:37Z",
   "colin-jones": "2026-11-23T04:27:02Z",
   "collen": "2026-11-18T18:24:37Z",
@@ -1633,7 +1632,6 @@
   "johnny-owen": "2026-11-23T02:10:34Z",
   "jonathan-davies": "2026-12-22T10:49:35Z",
   "jonathan-roose": "2026-11-17T19:01:27Z",
-  "jonathan-thomas-rugby": "2026-12-27T10:48:58Z",
   "joseph-harris-gomer": "2026-12-03T11:12:40Z",
   "joseph-parry": "2026-11-11T19:49:30Z",
   "jpr-williams": "2026-11-11T20:28:37Z",
@@ -2058,7 +2056,9 @@
   "yr-arglwydd-rhys": "2026-11-11T19:49:30Z",
   "ysbaddaden": "2026-11-12T23:21:30Z",
   "ystyffan": "2026-11-18T18:24:37Z",
-  "zephaniah-williams": "2026-11-30T04:21:51Z"
+  "zephaniah-williams": "2026-11-30T04:21:51Z",
+  "colin-charvis": "2026-12-27T10:48:58Z",
+  "jonathan-thomas-rugby": "2026-12-27T10:48:58Z"
  },
  "place": {
   "aber-castle-mound": "2026-12-07T09:52:33Z",
@@ -3044,6 +3044,7 @@
   "miles-of-gloucester": "2026-12-24T10:27:29Z",
   "minera-lead-mountain": "2026-12-15T01:58:29Z",
   "moated-manor-sites": "2026-12-07T01:50:21Z",
+  "moel-famau-jubilee-tower": "2026-12-27T10:50:27Z",
   "monkton-priory-pembroke": "2026-12-22T23:33:42Z",
   "morgan-norman-era": "2026-12-14T01:56:12Z",
   "morgan-saxon-wars": "2026-12-14T01:56:12Z",
@@ -3085,6 +3086,7 @@
   "poets-of-brycheiniog": "2026-12-07T01:50:21Z",
   "point-of-ayr-talacre": "2026-12-24T02:35:01Z",
   "pontypool-folly": "2026-12-22T01:53:52Z",
+  "porth-wen-brickworks": "2026-12-27T10:50:27Z",
   "prisoners-of-war-in-wales": "2026-12-17T02:16:51Z",
   "protest": "2026-11-11T19:49:30Z",
   "pryces-of-gunley": "2026-12-22T21:09:15Z",
@@ -3238,7 +3240,12 @@
   "wynne-history-of-wales": "2026-12-14T01:56:12Z",
   "ynys-hir": "2026-12-05T09:18:17Z",
   "ynys-wen-white-island": "2026-12-08T03:05:52Z",
-  "ystafell-fach-stone": "2026-12-14T02:16:57Z"
+  "ystafell-fach-stone": "2026-12-14T02:16:57Z",
+  "geraint-watkins-pianist": "2026-12-27T11:00:00Z",
+  "llanerch-colliery-explosion-1890": "2026-12-27T11:00:00Z",
+  "wales-new-zealand": "2026-12-27T11:00:00Z",
+  "kenny-morgans-munich": "2026-12-27T11:00:00Z",
+  "jonathan-rogers-gc": "2026-12-27T11:00:00Z"
  },
  "topic": {
   "abroad": "2026-11-12T00:41:01Z",

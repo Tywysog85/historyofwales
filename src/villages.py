@@ -19,7 +19,7 @@ ADD = {
   T("Cemaes", "Cemaes", "a bend or bay of the shore (camas, cemais)", "tro neu fae yn y glannau (camas, cemais)",
     "The most northerly village in Wales, an old harbour of herring boats and little coasting ships. On the headland above stands Llanbadrig, the church of Patrick.",
     "Y pentref mwyaf gogleddol yng Nghymru, hen harbwr cychod penwaig a llongau bach y glannau. Ar y pentir uwchben saif Llanbadrig, eglwys Padrig.",
-    ["person-patrick.html"], (53.4121, -4.4519)),
+    ["person-patrick.html", "story-porth-wen-brickworks.html"], (53.4121, -4.4519)),
   T("Moelfre", "Moelfre", "the bare hill (moel + bre, bryn)", "y bryn moel (moel + bre, bryn)",
     "A village of seafarers and lifeboatmen. The Royal Charter, sailing home from Australia with gold, was wrecked here in the great storm of October 1859.",
     "Pentref morwyr a dynion y bad achub. Drylliwyd y Royal Charter, ar ei ffordd adref o Awstralia ag aur, yma yn storm fawr Hydref 1859.",
