@@ -1,0 +1,25 @@
+"""FAQ for the 9 and 10 February Facebook pages (src/lr_gipsy_daniels_boxer.py, src/lr_jonathan_rogers_gc.py)."""
+FAQ = {
+    "story-gipsy-daniels-boxer.html": [
+        ("Who was Gipsy Daniels?",
+         "He was a boxer from Llanelli, born William Daniel in 1903, one of thirteen children. He was light-heavyweight champion of Wales, Britain and the Commonwealth, and had about 160 contests between 1919 and 1938.",
+         "Pwy oedd Gipsy Daniels?",
+         "Bocsiwr o Lanelli, a aned yn William Daniel yn 1903, yn un o dri ar ddeg o blant. Bu’n bencampwr pwysau trwm ysgafn Cymru, Prydain a’r Gymanwlad, a chafodd tua 160 o ornestau rhwng 1919 ac 1938."),
+        ("Did Gipsy Daniels really beat Max Schmeling?",
+         "Yes. He knocked Schmeling out in the first round at Frankfurt on 25 February 1928. Schmeling had beaten him on points two months before. The Everlast record book for 1929 printed the result the wrong way round.",
+         "A gurodd Gipsy Daniels Max Schmeling mewn gwirionedd?",
+         "Do. Lloriodd Schmeling yn y rownd gyntaf yn Frankfurt ar 25 Chwefror 1928. Roedd Schmeling wedi’i guro ar bwyntiau ddeufis ynghynt. Argraffodd llyfr recordiau Everlast am 1929 y canlyniad o chwith."),
+        ("Was Gipsy Daniels a gypsy?",
+         "No. In New York in October 1922 the manager Jimmy Johnston gave him brass curtain rings for his ears and told the papers that he was the son of a gypsy king. His father was David John Daniel, who won eight caps for Wales at rugby.",
+         "Ai sipsi oedd Gipsy Daniels?",
+         "Nage. Yn Efrog Newydd ym mis Hydref 1922 rhoddodd y rheolwr Jimmy Johnston fodrwyau llenni pres ar ei glustiau a dweud wrth y papurau mai mab i frenin y sipsiwn ydoedd. Ei dad oedd David John Daniel, a enillodd wyth cap rygbi dros Gymru."),
+        ("When did he become British champion?",
+         "On 25 April 1927, when he beat Tom Berry on points over twenty rounds in London. Two weeks earlier he had won the Welsh title from Frank Moody of Pontypridd.",
+         "Pryd y daeth yn bencampwr Prydain?",
+         "Ar 25 Ebrill 1927, pan gurodd Tom Berry ar bwyntiau dros ugain rownd yn Llundain. Bythefnos ynghynt roedd wedi curo Frank Moody o Bontypridd am deitl Cymru."),
+        ("What did he do in later life?",
+         "He toured the west country of England with a boxing booth, where he taught Freddie Mills, a later champion of the world. In the war he moved to Plymouth and worked in the dockyard, and he died there in 1967.",
+         "Beth a wnaeth yn ddiweddarach yn ei fywyd?",
+         "Teithiodd orllewin Lloegr gyda bwth bocsio, lle y dysgodd Freddie Mills, a ddaeth wedyn yn bencampwr y byd. Yn ystod y rhyfel symudodd i Plymouth a gweithio yn iard y llynges, ac yno y bu farw yn 1967."),
+    ],
+}

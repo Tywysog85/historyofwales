@@ -932,6 +932,7 @@ cy/erthyglau/celc-rhufeinig-trwyn-y-fuwch	5335	25	0	0	0	159	9	1	41	6
 cy/erthyglau/celts	4212	24	1	0	0	75	6	1	13	6
 cy/erthyglau/cenedl-o-ddarllenwyr	9372	34	0	0	0	347	15	1	32	48
 cy/erthyglau/cerniw-llysoedd-arthur-ym-morgannwg	6168	25	0	0	0	171	8	1	29	16
+cy/erthyglau/chaz-davies-rasiwr	4702	19	0	0	0	559	5	1	67	73
 cy/erthyglau/christian-bale-haverfordwest	5212	24	0	0	0	423	6	1	51	51
 cy/erthyglau/christianity	3574	26	3	0	0	0	5	1	0	0
 cy/erthyglau/chwyldro-1688-yr-esgob-william-lloyd	5167	26	0	0	0	163	7	1	28	14
@@ -1027,6 +1028,7 @@ cy/erthyglau/george-auger-cardiff-giant	4466	20	0	0	0	348	5	1	59	32
 cy/erthyglau/geraint-watkins-pianydd	4980	23	0	0	0	501	5	1	74	54
 cy/erthyglau/gildas-a-saint-oes-arthur	6297	27	0	0	0	200	10	1	26	23
 cy/erthyglau/gilwern-a-bryn-llanelli	5510	25	0	0	0	162	7	1	30	13
+cy/erthyglau/gipsy-daniels-bocsiwr	5028	21	0	0	0	467	6	1	74	48
 cy/erthyglau/glyndwr	5842	23	0	0	0	268	6	1	32	31
 cy/erthyglau/glyndwr-michael-y-dyn-na-fu-erioed	5299	24	0	0	0	431	6	1	70	43
 cy/erthyglau/gorsafoedd-coll-cymru	6463	25	0	0	0	361	5	1	45	43
@@ -1074,6 +1076,7 @@ cy/erthyglau/iolo	3181	30	2	0	0	0	6	1	0	0
 cy/erthyglau/ivor-the-engine-cymru	5061	23	0	0	0	390	8	1	58	43
 cy/erthyglau/jack-anthony-joci-grand-national	4625	21	0	0	0	547	4	1	67	69
 cy/erthyglau/jerry-the-tyke-y-ci-cartwn	4531	22	0	0	0	256	9	1	51	20
+cy/erthyglau/joe-erskine-bocsiwr	5849	20	0	0	0	654	6	1	86	79
 cy/erthyglau/john-lewis-llynwene-a-hanes-prydain-fawr	4353	26	0	0	0	144	5	1	25	12
 cy/erthyglau/john-morris-ac-oes-arthur	4830	25	0	0	0	248	7	1	38	24
 cy/erthyglau/john-sparkes-comedian	4840	22	0	0	0	433	7	1	59	49
@@ -1128,6 +1131,7 @@ cy/erthyglau/maesyronnen	6047	27	0	0	0	427	6	1	98	25
 cy/erthyglau/map-ser-gorllewin-cymru	4397	24	0	0	0	90	7	1	28	1
 cy/erthyglau/mari-lwyd	5199	25	2	0	0	229	9	1	40	20
 cy/erthyglau/maria-leijerstam-pegwn-y-de	5485	20	0	0	0	589	6	1	82	68
+cy/erthyglau/mary-quant-rhieni-o-gymru	4949	19	0	0	0	547	8	1	66	73
 cy/erthyglau/meddyginiaethau-afu-arennau-a-charreg	6290	26	0	0	0	234	5	1	39	21
 cy/erthyglau/meddyginiaethau-brathiadau-a-llosgiadau	5672	26	0	0	0	177	5	1	31	14
 cy/erthyglau/meddyginiaethau-brest-a-chalon	5718	27	0	0	0	167	5	1	26	15
@@ -1187,6 +1191,7 @@ cy/erthyglau/prydain-fab-aedd-mawr	4357	23	0	0	0	99	8	1	19	7
 cy/erthyglau/pytheas-a-r-brythoniaid	4964	26	4	0	0	132	9	1	22	12
 cy/erthyglau/r-w-morgan-a-r-normaniaid	5231	27	0	0	0	185	14	1	40	11
 cy/erthyglau/r-w-morgan-rhyfeloedd-y-saeson	4900	27	0	0	0	191	10	1	42	11
+cy/erthyglau/rachel-thomas-actores	4591	20	0	0	0	415	7	1	77	35
 cy/erthyglau/rasys-nos-galan	4944	22	0	0	0	278	8	1	56	20
 cy/erthyglau/revival	10360	21	0	0	0	583	10	1	72	65
 cy/erthyglau/rheilffordd-canolbarth-cymru	7493	25	0	0	0	515	5	1	76	57
@@ -5756,6 +5761,7 @@ en/long-reads/cerniw-courts-of-arthur	6398	25	0	0	0	171	8	1	29	16
 en/long-reads/changed-the-world	13876	26	1	0	0	586	16	1	63	74
 en/long-reads/chapels	5592	24	0	0	0	246	12	1	42	22
 en/long-reads/chariot-burial	7966	24	0	0	0	575	11	1	93	59
+en/long-reads/chaz-davies-racer	4770	19	0	0	0	559	5	1	67	73
 en/long-reads/cholera-in-wales	7679	27	0	0	0	266	6	1	36	31
 en/long-reads/christian-bale-haverfordwest	5362	24	0	0	0	423	6	1	51	51
 en/long-reads/christianity	3757	26	3	0	0	0	5	1	0	0
@@ -5844,6 +5850,7 @@ en/long-reads/geraint-watkins-pianist	5062	23	0	0	0	501	5	1	74	54
 en/long-reads/gerald-description-of-wales	6058	26	0	0	0	153	9	1	31	10
 en/long-reads/gesail-gyfarch-stone	6667	26	0	0	0	234	10	1	58	10
 en/long-reads/gilwern-llanelly-hill	5593	25	0	0	0	162	7	1	30	13
+en/long-reads/gipsy-daniels-boxer	5183	21	0	0	0	467	6	1	74	48
 en/long-reads/gladstones-library-hawarden	4973	25	0	0	0	314	7	1	51	30
 en/long-reads/glastonbury-grave-1191	5518	25	0	0	0	158	8	1	23	15
 en/long-reads/glyndwr	6255	23	0	0	0	268	6	1	32	31
@@ -5892,6 +5899,7 @@ en/long-reads/iron-and-tinplate	8099	23	0	0	0	451	12	1	52	55
 en/long-reads/ivor-the-engine-wales	5179	23	0	0	0	390	8	1	58	43
 en/long-reads/jack-anthony-grand-national-jockey	4746	21	0	0	0	547	4	1	67	69
 en/long-reads/jerry-the-tyke	4630	22	0	0	0	256	9	1	51	20
+en/long-reads/joe-erskine-boxer	5981	20	0	0	0	654	6	1	86	79
 en/long-reads/john-lewis-history-of-great-britain	5208	26	0	0	0	144	5	1	25	12
 en/long-reads/john-morris-age-of-arthur	5218	25	0	0	0	248	7	1	38	24
 en/long-reads/john-sparkes-comedian	5052	22	0	0	0	433	7	1	59	49
@@ -5955,6 +5963,7 @@ en/long-reads/mancot-roman-settlement	4081	21	0	0	0	171	10	1	42	8
 en/long-reads/manor-of-roath-keynsham	6797	25	0	0	0	222	8	1	60	7
 en/long-reads/mari-lwyd	5375	25	2	0	0	229	9	1	40	20
 en/long-reads/maria-leijerstam-south-pole	5482	20	0	0	0	589	6	1	82	68
+en/long-reads/mary-quant-welsh-parents	5005	19	0	0	0	547	8	1	66	73
 en/long-reads/mayors-of-tenby	9413	26	0	0	0	430	9	1	57	51
 en/long-reads/menvendanus-stone	8247	26	0	0	0	347	9	1	60	31
 en/long-reads/merddyn-gwyn-barrow	7108	28	0	0	0	282	8	1	64	15
@@ -6014,6 +6023,7 @@ en/long-reads/pryces-of-gunley	5912	22	0	0	0	243	9	1	65	8
 en/long-reads/prydain-son-of-aedd	4948	23	0	0	0	99	8	1	19	7
 en/long-reads/pytheas	4836	26	4	0	0	132	9	1	22	12
 en/long-reads/queen-marsia	5174	23	0	0	0	171	9	1	40	9
+en/long-reads/rachel-thomas-actress	4882	20	0	0	0	415	7	1	77	35
 en/long-reads/radnor-forest-churches	8135	26	0	0	0	531	5	1	83	54
 en/long-reads/radnorshire-bronze-tools	6545	23	0	0	0	243	9	1	45	18
 en/long-reads/radnorshire-cymraeg	4333	21	0	0	0	111	8	1	23	7
