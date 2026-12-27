@@ -129,3 +129,15 @@ cy/erthyglau/y-farteg-a-gwaith-haearn-british.html /cy/pobl/william-jones-charti
 en/long-reads/varteg-british-ironworks.html /en/people/william-jones-chartist x2
 en/places/churchyard-crosses-of-llanwern-marshfield-machen-and-llantarnam.html /en/places/newport-castle-gwent
 cy/lleoedd/churchyard-crosses-of-llanwern-marshfield-machen-and-llantarnam.html /cy/lleoedd/newport-castle-gwent
+cy/a-z.html /cy/pobl/lewis-jones-patagonia
+cy/erthyglau/world.html /cy/pobl/lewis-jones-patagonia x2
+cy/pobl/abraham-matthews.html /cy/pobl/lewis-jones-patagonia
+cy/pobl/index.html /cy/pobl/lewis-jones-patagonia
+cy/pobl/index.html /cy/pobl/lewis-jones-rugby
+cy/welsh-overseas.html /cy/pobl/lewis-jones-patagonia
+en/a-z.html /en/people/lewis-jones-patagonia
+en/long-reads/world.html /en/people/lewis-jones-patagonia x2
+en/people/abraham-matthews.html /en/people/lewis-jones-patagonia
+en/people/index.html /en/people/lewis-jones-patagonia
+en/people/index.html /en/people/lewis-jones-rugby
+en/welsh-overseas.html /en/people/lewis-jones-patagonia
