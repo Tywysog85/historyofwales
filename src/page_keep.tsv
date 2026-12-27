@@ -2540,7 +2540,7 @@ cy/oesoedd/modern	14311	253	0	0	7	9	287	1	1	1
 cy/oesoedd/revival	7450	118	0	0	4	0	133	1	0	0
 cy/oesoedd/roman	13914	80	1	0	5	459	75	1	54	53
 cy/oesoedd/saints	27376	392	0	0	7	0	425	1	0	0
-cy/oesoedd/today	7513	129	0	0	5	28	120	1	3	3
+cy/oesoedd/today	7588	130	0	0	5	28	121	1	3	3
 cy/oesoedd/tudor	6811	113	0	0	4	9	118	1	1	1
 cy/pobl/a-g-edwards	7208	23	0	0	3	336	16	1	62	26
 cy/pobl/abraham-matthews	6538	23	0	0	3	383	15	1	74	30
@@ -2750,6 +2750,7 @@ cy/pobl/dafydd-llwyd-mathafarn	7634	23	0	0	7	330	16	1	61	27
 cy/pobl/dafydd-nanmor	7891	29	1	0	7	370	21	1	60	35
 cy/pobl/dafydd-wigley	6422	24	0	0	1	428	19	1	53	51
 cy/pobl/dai-rees	5511	22	0	0	1	296	18	1	48	28
+cy/pobl/dan-biggar	7012	33	10	0	5	497	19	1	73	57
 cy/pobl/daniel-james-gwyrosydd	7521	24	1	0	1	455	17	1	42	68
 cy/pobl/daniel-owen	5016	25	0	0	1	213	29	1	42	16
 cy/pobl/daniel-rowland	6931	27	0	0	4	345	26	1	54	33
@@ -4192,7 +4193,7 @@ cy/trefi/moelfre	6220	26	0	0	4	271	18	1	43	24
 cy/trefi/mold	7628	33	0	0	4	346	23	1	41	44
 cy/trefi/monmouth	6030	31	0	0	4	329	19	1	43	37
 cy/trefi/montgomery	6632	44	0	0	4	288	17	1	36	32
-cy/trefi/morriston	5795	26	0	0	4	271	18	1	39	28
+cy/trefi/morriston	5886	27	0	0	4	271	19	1	39	28
 cy/trefi/mountain-ash	8012	30	0	0	4	380	16	1	47	44
 cy/trefi/mumbles	6677	28	0	0	4	479	18	1	51	64
 cy/trefi/myddfai	5037	29	0	0	4	168	19	1	34	11
@@ -4325,7 +4326,7 @@ en/ages/modern	14241	253	0	0	7	9	287	1	1	1
 en/ages/revival	7691	118	0	0	4	9	133	1	1	1
 en/ages/roman	14461	80	1	0	5	459	75	1	54	53
 en/ages/saints	29596	392	0	0	7	0	425	1	0	0
-en/ages/today	7265	129	0	0	5	28	120	1	3	3
+en/ages/today	7318	130	0	0	5	28	121	1	3	3
 en/ages/tudor	6963	113	0	0	4	9	118	1	1	1
 en/battles/aber-tywi	4907	22	1	0	3	163	8	1	22	18
 en/battles/aberafan-castle-stormed	3960	24	2	0	3	129	8	1	23	10
@@ -6346,6 +6347,7 @@ en/people/dafydd-llwyd-mathafarn	8675	23	0	0	7	330	16	1	61	27
 en/people/dafydd-nanmor	8448	29	1	0	7	370	21	1	60	35
 en/people/dafydd-wigley	6649	24	0	0	1	428	19	1	53	51
 en/people/dai-rees	5552	22	0	0	1	296	18	1	48	28
+en/people/dan-biggar	6664	33	10	0	5	497	19	1	73	57
 en/people/daniel-james-gwyrosydd	7963	24	1	0	1	455	17	1	42	68
 en/people/daniel-owen	5329	25	0	0	1	213	29	1	42	16
 en/people/daniel-rowland	7338	27	0	0	4	345	26	1	54	33
@@ -8475,7 +8477,7 @@ en/towns/moelfre	6696	26	0	0	4	271	18	1	43	24
 en/towns/mold	7806	33	0	0	4	346	23	1	41	44
 en/towns/monmouth	6818	31	0	0	4	329	19	1	43	37
 en/towns/montgomery	7312	44	0	0	4	288	17	1	36	32
-en/towns/morriston	6074	26	0	0	4	271	18	1	39	28
+en/towns/morriston	6151	27	0	0	4	271	19	1	39	28
 en/towns/mountain-ash	8491	30	0	0	4	380	16	1	47	44
 en/towns/mumbles	6899	28	0	0	4	479	18	1	51	64
 en/towns/myddfai	5526	29	0	0	4	168	19	1	34	11
