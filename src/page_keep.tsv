@@ -999,7 +999,7 @@ cy/erthyglau/elidir-war	5415	24	0	0	0	248	7	1	58	13
 cy/erthyglau/emral-a-theulu-puleston	7297	23	1	0	0	442	9	1	64	50
 cy/erthyglau/enwau-lleoedd-2026	4529	23	2	0	0	157	7	1	25	14
 cy/erthyglau/enwogion-cymru-1852	5442	23	0	0	0	171	11	1	33	13
-cy/erthyglau/epynt	7965	28	1	0	0	358	16	1	45	42
+cy/erthyglau/epynt	8071	28	1	0	0	367	16	1	46	43
 cy/erthyglau/erwyd	7148	25	0	0	0	511	6	1	70	57
 cy/erthyglau/evan-jones-tyn-y-pant-hanesydd-buallt	5114	22	0	0	0	147	9	1	35	8
 cy/erthyglau/ffeiriau-cyflogi	5555	22	0	0	0	174	9	1	34	13
@@ -1572,7 +1572,7 @@ cy/lleoedd/elan	3810	30	0	0	6	160	15	1	26	15
 cy/lleoedd/electric-mountain	6198	35	0	0	7	474	8	1	64	55
 cy/lleoedd/eliseg	7918	36	1	0	7	392	15	1	38	57
 cy/lleoedd/enlli	9311	48	0	0	7	443	21	1	61	48
-cy/lleoedd/epynt	7911	52	0	0	7	356	21	1	49	39
+cy/lleoedd/epynt	8017	52	0	0	7	365	21	1	50	40
 cy/lleoedd/erddig	3446	28	0	0	4	219	8	1	22	31
 cy/lleoedd/erddig-castle	6581	27	0	0	10	351	12	1	60	33
 cy/lleoedd/ewenny-priory	6563	33	0	0	10	317	9	1	48	32
@@ -5790,7 +5790,7 @@ en/long-reads/emral-and-the-pulestons	8824	23	1	0	0	442	9	1	64	50
 en/long-reads/end-of-the-drove	6233	22	0	0	0	348	9	1	47	36
 en/long-reads/enwogion-cymru-1852	5823	23	0	0	0	171	11	1	33	13
 en/long-reads/eo-gordon-prehistoric-london	4852	26	0	0	0	171	6	1	26	17
-en/long-reads/epynt	8138	28	1	0	0	358	16	1	45	42
+en/long-reads/epynt	8248	28	1	0	0	367	16	1	46	43
 en/long-reads/epynt-inns	6564	25	1	0	0	360	6	1	62	33
 en/long-reads/epynt-last-week	7587	27	2	0	0	313	6	1	58	27
 en/long-reads/erwood	7432	25	0	0	0	511	6	1	70	57
@@ -7381,7 +7381,7 @@ en/places/elan	3899	30	0	0	6	160	15	1	26	15
 en/places/electric-mountain	6255	35	0	0	7	474	8	1	64	55
 en/places/eliseg	8524	36	1	0	7	392	15	1	38	57
 en/places/enlli	9653	48	0	0	7	443	21	1	61	48
-en/places/epynt	8258	52	0	0	7	356	21	1	49	39
+en/places/epynt	8368	52	0	0	7	365	21	1	50	40
 en/places/erddig	3569	28	0	0	4	219	8	1	22	31
 en/places/erddig-castle	7009	27	0	0	10	351	12	1	60	33
 en/places/ewenny-priory	7086	33	0	0	10	314	9	1	47	32
