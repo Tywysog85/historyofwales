@@ -1389,6 +1389,7 @@ LONG["town-milford-haven"] = dict(rich=True, en=[
     "The docks and the trawlers made Milford a working town of the sea, and its children went far. James Frederick Rees, born at Milford Haven in 1883, the son of a dock worker, became Principal of the University College at Cardiff for twenty years, twice vice-chancellor of the University of Wales, and was knighted in 1945.[[cite:g21-dwb-jfrees]]",
     "In 1952 the Pembrokeshire Coast became the fifth national park in the United Kingdom, and it takes in the upper reaches of the Milford Haven Waterway as well as the coast path, the islands and the Preseli Hills.[[cite:g84-cnp-pembs]] So the haven that carried Brynach, the French army of Owain Glyndŵr and Harri Tudur is still both a great working port and one of the loveliest waters in Wales, and the two swords of the Cleddau still run down into it, as T. Morgan said, side by side.",
     "-> story-william-davies-evans-gambit.html | Captain Evans and the Evans Gambit",
+    "-> story-wales-new-zealand.html | The Cymry in New Zealand",
 ], cy=[
     "Mae Aberdaugleddau yn dref a gynlluniwyd yn y 1790au, wedi’i gosod ar grid o strydoedd ar lan ogleddol dyfrffordd fawr yr aber.[[cite:g03-heneb-milford]]",
     "|| Deddf sefydlu’r porthladd | 1790[[cite:g03-heneb-milford]]",
@@ -1443,6 +1444,7 @@ LONG["town-milford-haven"] = dict(rich=True, en=[
     "Gwnaeth y dociau a’r treillongau Aberdaugleddau yn dref waith y môr, ac aeth ei phlant ymhell. Daeth James Frederick Rees, a aned yn Aberdaugleddau yn 1883, yn fab i weithiwr dociau, yn Brifathro Coleg Prifysgol Caerdydd am ugain mlynedd, ddwywaith yn is-ganghellor Prifysgol Cymru, a chafodd ei urddo’n farchog yn 1945.[[cite:g21-dwb-jfrees]]",
     "Yn 1952 daeth Arfordir Penfro yn bumed parc cenedlaethol y Deyrnas Unedig, ac mae’n cynnwys rhannau uchaf Dyfrffordd Aberdaugleddau yn ogystal â llwybr yr arfordir, yr ynysoedd a Mynyddoedd y Preseli.[[cite:g84-cnp-pembs]] Felly mae’r aber a gludodd Frynach, byddin Ffrengig Owain Glyndŵr a Harri Tudur yn dal yn borthladd gwaith mawr ac yn un o ddyfroedd harddaf Cymru, ac mae dau gleddyf y Cleddau yn dal i redeg i lawr iddi, fel y dywedodd T. Morgan, ochr yn ochr.",
     "-> story-william-davies-evans-gambit.html | Capten Evans a Gambit Evans",
+    "-> story-wales-new-zealand.html | Y Cymry yn Seland Newydd",
 ])
 LONG["town-newport-pembrokeshire"] = dict(rich=True, en=[
     "Newport, Trefdraeth, lies at the foot of Carn Ingli on the north coast of Pembrokeshire, in country lived in since the Middle Stone Age, with Pentre Ifan and other ancient tombs around it.[[cite:g03-coflein-newport-town,g03-coflein-pentreifan]]",

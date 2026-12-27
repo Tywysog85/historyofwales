@@ -189,7 +189,8 @@ P_EN = _own([a for a, b in _T])
 P_CY = _own([b for a, b in _T])
 
 STORY = dict(id="ken-rees-great-escape", era="modern", art="book", mins=12, figs=FIGS, people=[], places=[],
-  links=[("town-ruabon.html", "Ruabon", "Rhiwabon"), ("town-wrexham.html", "Wrexham", "Wrecsam"),
+  links=[("story-jonathan-rogers-gc.html", "Jonathan Rogers GC of Froncysyllte", "Jonathan Rogers GC o Froncysyllte"),
+         ("town-ruabon.html", "Ruabon", "Rhiwabon"), ("town-wrexham.html", "Wrexham", "Wrecsam"),
          ("story-prisoners-of-war-in-wales.html", "The prisoner of war camps of Wales", "Gwersylloedd carcharorion rhyfel Cymru")],
   en=TITLE, cy=TITLE_CY,
   sumEn="Ken Rees of Wrexham landed a burning bomber on a lake in Norway, baffled the Germans with his Welsh, dug the tunnel called Harry and was the last man back through it. Then he captained London Welsh. The story of the Great Escape, much of it in his own words.",

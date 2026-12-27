@@ -66,6 +66,7 @@ LONG["town-swansea"] = dict(rich=True, en=[
     "-> story-gary-jones-stargate-actor.html | Gary Jones, the man who opened the Stargate",
     "-> story-john-sparkes-comedian.html | John Sparkes, from Siadwel to Peppa Pig",
     "-> story-terry-williams-drummer.html | Terry Williams, the drummer behind Money for Nothing",
+    "-> story-kenny-morgans-munich.html | Kenny Morgans of Swansea and Munich",
 ], cy=[
     "Abertawe, aber afon Tawe, yw ail ddinas fwyaf Cymru. Yn yr 1800au hi oedd prif ganolfan toddi copr y byd, a ganed Dylan Thomas yma yn 1914.[[cite:g08-bbc-swcity,swansea-copper,pm-dyth-dwb]]",
     "|| Seren Gomer | 1814, y wythnosolyn Cymraeg cyntaf[[cite:k8-seren-nlw]]",
@@ -87,6 +88,7 @@ LONG["town-swansea"] = dict(rich=True, en=[
     "-> story-gary-jones-stargate-actor.html | Gary Jones, y dyn a agorai’r Stargate",
     "-> story-john-sparkes-comedian.html | John Sparkes, o Siadwel i Peppa Pig",
     "-> story-terry-williams-drummer.html | Terry Williams, y drymiwr a agorodd Money for Nothing",
+    "-> story-kenny-morgans-munich.html | Kenny Morgans o Abertawe a Munich",
 ])
 
 LONG["town-mumbles"] = dict(rich=True, en=[
@@ -1934,6 +1936,7 @@ LONG["town-senghenydd"] = dict(rich=True, en=[
     "At ten past eight on the morning of 14 October 1913, as the 950 men of the day shift began work, an explosion tore through the Universal Colliery. The men on the east side were all brought out safely, but the west side was an inferno from which only a few escaped, and 439 miners and one rescuer were lost, the worst mining disaster in the history of the British coalfields.[[cite:g09-mw-senghenydd,ic-agor-time]]",
     "## The national memorial",
     "On the hundredth anniversary, 14 October 2013, a garden of remembrance was opened at Senghenydd for everyone lost in the mining disasters of Wales. Its bronze statue shows a rescuer coming to the aid of a survivor, and its path of memory has a tile for each of the 152 mining disasters of Wales; in 2024 it was named the National Mining Disaster Memorial Garden of Wales.[[cite:g09-cadw-senghenydd]]",
+    "-> story-geraint-watkins-pianist.html | Geraint Watkins of Abertridwr",
 ], cy=[
     "Mae Senghennydd, ym mhen uchaf cwm Aber, yn cario enw hen arglwyddiaeth Gymreig Senghennydd yn y blaenau. Tyfodd o gwmpas Glofa’r Universal, y suddwyd ei siafft gyntaf yn 1891, ac ers 2013 yma mae Cofeb Genedlaethol Glofaol Cymru.[[cite:lp-caerffili-coflein,g09-aber-universal,g09-cadw-senghenydd]]",
     "|| Dechrau Glofa’r Universal | 1891[[cite:g09-aber-universal]]",
@@ -1947,6 +1950,7 @@ LONG["town-senghenydd"] = dict(rich=True, en=[
     "Am ddeg munud wedi wyth fore 14 Hydref 1913, a 950 o ddynion shifft y dydd yn dechrau gweithio, rhwygodd ffrwydrad drwy Lofa’r Universal. Daethpwyd â’r dynion ar yr ochr ddwyreiniol i gyd allan yn ddiogel, ond roedd yr ochr orllewinol yn uffern o dân na ddihangodd ond ychydig ohoni, a chollwyd 439 o lowyr ac un achubwr, y drychineb waethaf yn hanes meysydd glo Prydain.[[cite:g09-mw-senghenydd,ic-agor-time]]",
     "## Y gofeb genedlaethol",
     "Ar y canmlwyddiant, 14 Hydref 2013, agorwyd gardd goffa yn Senghennydd i bawb a gollwyd yn nhrychinebau glofaol Cymru. Mae ei cherflun efydd yn dangos achubwr yn dod i helpu un a oroesodd, ac mae gan ei llwybr cof deilsen i bob un o 152 o drychinebau glofaol Cymru; yn 2024 fe’i henwyd yn Ardd Goffa Genedlaethol Trychinebau Glofaol Cymru.[[cite:g09-cadw-senghenydd]]",
+    "-> story-geraint-watkins-pianist.html | Geraint Watkins o Abertridwr",
 ])
 
 # ---------- Caerphilly, Blaenau Gwent and Torfaen ----------
@@ -2009,6 +2013,7 @@ LONG["town-caerphilly"] = dict(rich=True, en=[
     "Civil War gunpowder left its south-east tower leaning, ‘even wonkier than that of Pisa’. The third and fourth Marquesses of Bute restored it, and after it passed to the state in 1950 its lakes were filled again.[[cite:g09-cadw-caerphilly-visit,g09-cadw-caerphilly-lb,caerphilly-cadw]]",
     "## The town",
     "The Big Cheese festival, first held in 1998, brought food, music and the Great Cheese Race to the town beside the castle. In 2013, its sixteenth year, some 60,000 people came, and teams carried a wooden cheese round a 600-metre course in the Great Cheese Race.[[cite:g09-argus-bigcheese]] The 2020 festival was cancelled, and in 2022, while work at the castle prevented the usual event, the county borough council held the Little Cheese Festival instead.[[cite:rv8-ccbc-littlecheese]]",
+    "-> story-geraint-watkins-pianist.html | Geraint Watkins of Abertridwr",
 ], cy=[
     "Credir mai caer Ffili, mab Sant Cenydd, yw Caerffili; dywedir iddo godi caer o gwmpas ysgol ei dad yma. Roedd gan y Rhufeiniaid gaer yma tua 75 OC, ac uwchben y dref saif y castell mwyaf yng Nghymru, yn ail ym Mhrydain i Windsor yn unig.[[cite:g09-morgan-handbook,lp-caerffili-coflein,caerphilly-cadw]]",
     "|| Caer Rufeinig | tua 75 OC[[cite:lp-caerffili-coflein]]",
@@ -2022,6 +2027,7 @@ LONG["town-caerphilly"] = dict(rich=True, en=[
     "Gadawodd powdr gwn y Rhyfel Cartref ei dŵr de-ddwyreiniol yn gwyro, yn gamach na thŵr Pisa hyd yn oed. Adferwyd ef gan y trydydd a’r pedwerydd Ardalydd Bute, ac wedi iddo fynd i ddwylo’r wladwriaeth yn 1950 llanwyd ei lynnoedd eto.[[cite:g09-cadw-caerphilly-visit,g09-cadw-caerphilly-lb,caerphilly-cadw]]",
     "## Y dref",
     "Daeth gŵyl y Caws Mawr, a gynhaliwyd gyntaf yn 1998, â bwyd, cerddoriaeth a Ras y Caws Fawr i’r dref wrth y castell. Yn 2013, ei hunfed flwyddyn ar bymtheg, daeth tua 60,000 o bobl, a chariodd timau gaws pren o gwmpas cwrs 600 metr yn Ras y Caws Fawr.[[cite:g09-argus-bigcheese]] Canslwyd gŵyl 2020, ac yn 2022, pan rwystrodd y gwaith ar y castell y digwyddiad arferol, cynhaliodd y cyngor bwrdeistref sirol Ŵyl y Caws Bach yn ei lle.[[cite:rv8-ccbc-littlecheese]]",
+    "-> story-geraint-watkins-pianist.html | Geraint Watkins o Abertridwr",
 ])
 
 LONG["town-bargoed"] = dict(rich=True, en=[
@@ -2246,6 +2252,7 @@ LONG["town-blaenavon"] = dict(rich=True, en=[
     "## Ken Jones",
     "Ken Jones began his rugby with Blaenavon, won an Olympic silver medal in the relay in 1948 and 44 caps for Wales, and was Wales’ record cap holder for nearly twenty years.[[cite:g09-bbc-kenjones]]",
     "-> story-terry-cobner-pontypool-captain.html | Terry Cobner, captain of Pontypool",
+    "-> story-llanerch-colliery-explosion-1890.html | The Llanerch Colliery explosion, 1890",
 ], cy=[
     "Blaenafon, blaen yr afon, yw un o’r enghreifftiau gorau yn y byd o dirwedd a wnaed gan gloddio a gwneud haearn. Daeth ei gwaith haearn, ei glo a’i thref gyda’i gilydd yn Safle Treftadaeth y Byd yn 2000, yn dangos mai de Cymru oedd prif gynhyrchydd haearn a glo’r byd yn y 19g.[[cite:g09-cadw-blaenavon-whs,unesco-blaenavon]]",
     "|| Eglwys San Pedr | 1804[[cite:g09-cadw-stpeter]]",
@@ -2260,6 +2267,7 @@ LONG["town-blaenavon"] = dict(rich=True, en=[
     "## Ken Jones",
     "Dechreuodd Ken Jones chwarae rygbi gyda Blaenafon, enillodd fedal arian Olympaidd yn y ras gyfnewid yn 1948 a 44 o gapiau dros Gymru, a bu’n dal record capiau Cymru am bron i ugain mlynedd.[[cite:g09-bbc-kenjones]]",
     "-> story-terry-cobner-pontypool-captain.html | Terry Cobner, capten Pont-y-pŵl",
+    "-> story-llanerch-colliery-explosion-1890.html | Tanchwa Glofa Llanerch, 1890",
 ])
 
 LONG["town-pontypool"] = dict(rich=True, en=[
@@ -2306,6 +2314,8 @@ LONG["town-pontypool"] = dict(rich=True, en=[
     "From iron and tinplate to rugby, politics and the cinema, the people of this small town on the Afon Lwyd have made their mark on Wales and on the world. Walk down Crane Street today, past the chapel where Thomas Thomas preached, through the gates of the Hanburys’ park and up to the Shell Grotto, and you walk through three hundred years of that story. The furnaces and forges are gone, but the town that made the first tinplate in Britain, that marched for the vote in 1839 and that gave Wales its most famous front row still stands proud in its valley below Mynydd Maen. Come and see it for yourself.",
     "-> story-terry-cobner-pontypool-captain.html | Terry Cobner, captain of Pontypool",
     "-> story-william-jones-monmouth-almshouses.html | William Jones and the Monmouth almshouses",
+    "-> story-llanerch-colliery-explosion-1890.html | The Llanerch Colliery explosion, 1890",
+    "-> story-kenny-morgans-munich.html | Kenny Morgans of Swansea and Munich",
 ], cy=[
     "Bu Pont-y-pŵl yn fro haearn ers oes y Rhufeiniaid. Cymerodd Richard Hanbury waith haearn bychan yma yn 1578, a chododd yr Hanburys ffortiwn y dref ar haearn a thunplat, gan gadw’r gwaith hyd 1860.[[cite:g09-coflein-pontypool]]",
     "|| Gwaith haearn Hanbury | 1578[[cite:g09-coflein-pontypool]]",
@@ -2350,6 +2360,8 @@ LONG["town-pontypool"] = dict(rich=True, en=[
     "O haearn a thunplat i rygbi, gwleidyddiaeth a’r sinema, mae pobl y dref fach hon ar yr Afon Lwyd wedi gadael eu hôl ar Gymru ac ar y byd. Cerddwch i lawr Crane Street heddiw, heibio i’r capel lle pregethai Thomas Thomas, drwy byrth parc yr Hanburys ac i fyny at y Groto Cregyn, ac rydych yn cerdded drwy dri chan mlynedd o’r hanes hwnnw. Mae’r ffwrneisi a’r gefeiliau wedi mynd, ond mae’r dref a wnaeth y tunplat cyntaf ym Mhrydain, a orymdeithiodd dros y bleidlais yn 1839 ac a roddodd i Gymru ei rheng flaen enwocaf yn dal i sefyll yn falch yn ei chwm islaw Mynydd Maen. Dewch i’w gweld drosoch eich hun.",
     "-> story-terry-cobner-pontypool-captain.html | Terry Cobner, capten Pont-y-pŵl",
     "-> story-william-jones-monmouth-almshouses.html | William Jones ac elusendai Trefynwy",
+    "-> story-llanerch-colliery-explosion-1890.html | Tanchwa Glofa Llanerch, 1890",
+    "-> story-kenny-morgans-munich.html | Kenny Morgans o Abertawe a Munich",
 ])
 
 
@@ -2366,6 +2378,7 @@ LONG["town-cwmbran"] = dict(rich=True, en=[
     "The Cwmbran Development Corporation was set up on 24 November 1949 to build homes, shops and halls, and the planners put the town centre on the flat floor of the valley and the houses on the higher ground.[[cite:mb-cwmbran-council]]",
     "## Cwmbran Stadium",
     "Colin Jackson, world champion and world record holder over the 110 metres hurdles, set Welsh all-comers’ records at Cwmbran in 1986 and again in 1987.[[cite:g09-wshof-jackson]]",
+    "-> story-kenny-morgans-munich.html | Kenny Morgans of Swansea and Munich",
 ], cy=[
     "Ar 4 Tachwedd 1949 enwyd Cwmbrân, rhwng Casnewydd a Phont-y-pŵl, yn dref newydd, y gyntaf yng Nghymru, i roi cartrefi i weithwyr diwydiannau’r cwm.[[cite:mb-cwmbran-council]]",
     "|| Abaty Llantarnam | 22 Gorffennaf 1179[[cite:g09-monwales-llantarnam]]",
@@ -2379,6 +2392,7 @@ LONG["town-cwmbran"] = dict(rich=True, en=[
     "Sefydlwyd Corfforaeth Ddatblygu Cwmbrân ar 24 Tachwedd 1949 i godi tai, siopau a neuaddau, a gosododd y cynllunwyr ganol y dref ar lawr gwastad y cwm a’r tai ar y tir uwch.[[cite:mb-cwmbran-council]]",
     "## Stadiwm Cwmbrân",
     "Gosododd Colin Jackson, pencampwr y byd a deiliad record y byd dros 110 metr dros y clwydi, recordiau agored Cymru yng Nghwmbrân yn 1986 ac eto yn 1987.[[cite:g09-wshof-jackson]]",
+    "-> story-kenny-morgans-munich.html | Kenny Morgans o Abertawe a Munich",
 ])
 
 # ---------- Monmouthshire and Newport ----------
