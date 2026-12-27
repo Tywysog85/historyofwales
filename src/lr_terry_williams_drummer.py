@@ -137,7 +137,8 @@ P_EN = _own([a for a, b in _T])
 P_CY = _own([b for a, b in _T])
 
 STORY = dict(id="terry-williams-drummer", era="modern", art="book", mins=12, figs=FIGS, people=[], places=[],
-  links=[("town-swansea.html", "Swansea", "Abertawe"), ("person-bonnie-tyler.html", "Bonnie Tyler", "Bonnie Tyler")],
+  links=[("story-geraint-watkins-pianist.html", "Geraint Watkins of Abertridwr", "Geraint Watkins o Abertridwr"),
+         ("town-swansea.html", "Swansea", "Abertawe"), ("person-bonnie-tyler.html", "Bonnie Tyler", "Bonnie Tyler")],
   en=TITLE, cy=TITLE_CY,
   sumEn="Terry Williams of Swansea was given a set of drums for Christmas and six months to find a band. He found Love Sculpture, Man, Rockpile and Dire Straits, and played the drum opening of Money for Nothing. The story of a Welsh drummer who never had a lesson.",
   sumCy="Cafodd Terry Williams o Abertawe set o ddrymiau’n anrheg Nadolig a chwe mis i gael band. Cafodd Love Sculpture, Man, Rockpile a Dire Straits, ac ef sy’n agor Money for Nothing ar y drymiau. Hanes drymiwr o Gymro na chafodd wers erioed.",
