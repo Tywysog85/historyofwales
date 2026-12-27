@@ -1,0 +1,10 @@
+# -*- coding: utf-8 -*-
+"""In Brief boxes for the page grown to ten minutes on 27 December 2026 (batch d27b): Sir William Goscombe John."""
+
+BRIEF = {
+    "person-goscombe-john.html": dict(
+        en="Sir William Goscombe John (1860–1952) was the sculptor of the new Wales. Born in Cardiff on 21 February 1860, the son of a woodcarver to the third Marquess of Bute, he carved at Cardiff Castle as a boy, trained in London and studied in Rodin’s studio in Paris in 1891. He designed the Eisteddfod’s Hirlas Horn in 1898, made the regalia and medals of the 1911 investiture and the tools that laid the National Museum’s foundation stone in 1912, and carved St David for Cardiff City Hall. His statues of Tom Ellis, Caradog and Lloyd George, his war memorials at Lampeter, Carmarthen, Llandaff and Wrexham, and the anthem memorial at Pontypridd, unveiled in 1930, still stand. He was knighted in 1911 and died on 15 December 1952.",
+        cy="Syr William Goscombe John (1860–1952) oedd cerflunydd y Gymru newydd. Fe’i ganed yng Nghaerdydd ar 21 Chwefror 1860, yn fab i gerfiwr pren i 3ydd Ardalydd Bute; cerfiodd yng Nghastell Caerdydd yn fachgen, hyfforddodd yn Llundain ac astudiodd yn stiwdio Rodin ym Mharis yn 1891. Cynlluniodd Gorn Hirlas yr Eisteddfod yn 1898, gwnaeth regalia a medalau arwisgo 1911 a’r offer a osododd garreg sylfaen yr Amgueddfa Genedlaethol yn 1912, a cherfiodd Ddewi Sant i Neuadd y Ddinas, Caerdydd. Mae ei gerfluniau o Tom Ellis, Caradog a Lloyd George, ei gofebion rhyfel yn Llanbedr Pont Steffan, Caerfyrddin, Llandaf a Wrecsam, a chofeb yr anthem ym Mhontypridd, a ddadorchuddiwyd yn 1930, yn dal i sefyll. Fe’i gwnaed yn farchog yn 1911 a bu farw ar 15 Rhagfyr 1952.",
+        about=dict(jobTitle="Sculptor and medallist", events=[("Studies in Rodin’s studio", "1891", "Paris"), ("Regalia for the investiture at Caernarfon", "1911", "Caernarfon"), ("Anthem memorial unveiled in Ynysangharad Park", "1930-07-23", "Pontypridd")],
+                   alternateName=["William Goscombe John"], homeLocation=["Cardiff"])),
+}

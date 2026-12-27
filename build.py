@@ -3114,7 +3114,7 @@ _NOT_THIS_PERSON = {
 
 
 # ...and the right person where the story gives no year beside a name many people bore
-_THIS_PERSON = {"llanwddyn": "william-morgan", "gwenllian-morgan": "henry-vaughan"}
+_THIS_PERSON = {"llanwddyn": "william-morgan", "gwenllian-morgan": "henry-vaughan", "amlwch-riots-1817": "thomas-williams-llanidan"}
 
 
 def _names_person(p, x):

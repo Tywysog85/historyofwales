@@ -6386,3 +6386,18 @@ DC27A = {'person-gilfaethwy.html': 'Gilfaethwy fab Dôn, nai Math ym Mhedwaredd 
          'person-geraint-evans.html': 'Syr Geraint Evans (1922–1992), mab y glöwr o Gilfynydd a ganodd Figaro ledled y byd a Falstaff yn Glyndebourne o 1957, ac a urddwyd yn farchog yn 1969.'}
 assert all(len(v) <= 65 for v in list(T27A.values()) + list(TC27A.values()))
 T.update(T27A); TC.update(TC27A); D.update(D27A); DC.update(DC27A)
+
+T27B = {'person-gofan.html': 'Saint Gofan: Hermit of St Govan’s Chapel, Pembrokeshire',
+        'person-goronwy-owen.html': 'Goronwy Owen (1723–1769): Anglesey Poet Who Died in Virginia',
+        'person-gronw-pebr.html': 'Gronw Pebr: Lord of Penllyn, Blodeuwedd’s Lover and Llech Ronw'}
+TC27B = {'person-gofan.html': 'Sant Gofan: meudwy Capel Sant Gofan yng nghlogwyni Penfro',
+         'person-goronwy-owen.html': 'Goronwy Owen (1723–1769): bardd o Fôn a fu farw yn Virginia',
+         'person-gronw-pebr.html': 'Gronw Pebr: arglwydd Penllyn, cariad Blodeuwedd a Llech Ronw'}
+D27B = {'person-gofan.html': 'Saint Gofan, sixth-century hermit of the Pembrokeshire cliffs: the rock that opened, his Grade I chapel in the cleft, the holy well and the steps.',
+        'person-goronwy-owen.html': 'Goronwy Ddu o Fôn: the Anglesey poet of the strict metres, pupil of Lewis Morris, who wrote of Môn as a second Eden and died a parson in Virginia.',
+        'person-gronw-pebr.html': 'Gronw Pebr, lord of Penllyn in the Fourth Branch of the Mabinogi: the hunt to the Cynfal, Blodeuwedd, the spear and the Stone of Gronw.'}
+DC27B = {'person-gofan.html': 'Sant Gofan, meudwy o’r chweched ganrif ar glogwyni Penfro: y graig a agorodd, ei gapel Gradd I yn yr hollt, y ffynnon sanctaidd a’r grisiau.',
+         'person-goronwy-owen.html': 'Goronwy Ddu o Fôn: bardd y mesurau caeth o Fôn, disgybl Lewis Morris, a ganodd am Fôn fel ail Eden ac a fu farw’n berson yn Virginia.',
+         'person-gronw-pebr.html': 'Gronw Pebr, arglwydd Penllyn ym Mhedwaredd Gainc y Mabinogi: yr hela at y Cynfal, Blodeuwedd, y waywffon a Llech Ronw ar lan afon Cynfal.'}
+assert all(len(v) <= 65 for v in list(T27B.values()) + list(TC27B.values()))
+T.update(T27B); TC.update(TC27B); D.update(D27B); DC.update(DC27B)
