@@ -86,6 +86,7 @@ STORY = {
     "story-rhayader-coldest-night-1940.html": {"town-newport.html": None},   # Newport in Shropshire
     "story-emral-and-the-pulestons.html": {"town-newport.html": None},   # Newport in Shropshire
     "story-amlwch-riots-1817.html": {"person-david-jones-artist.html": None},   # David J. V. Jones, historian
+    "story-benbow-phillips-brazil.html": {"person-arthur.html": None},   # Arthur, small son of T. B. Phillips, not King Arthur
     "story-bulkeley-papers-baron-hill.html": {"person-william-jones.html": None},   # a servant in the wage list of 1706
     "story-male-voice-choirs.html": {"person-caratacus.html": "person-caradog-griffith-rhys-jones.html"},
     "story-celts.html": {"person-william-jones.html": None},   # Edward Lhuyd's helper, not the mathematician

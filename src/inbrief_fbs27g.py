@@ -1,0 +1,8 @@
+"""In Brief box for Welsh Language Music Day, Dydd Miwsig Cymru (5 February 2027): src/lr_welsh_language_music_day.py."""
+BRIEF = {
+    "story-welsh-language-music-day.html": dict(
+        en="Welsh Language Music Day, Dydd Miwsig Cymru, is a day for music of every kind in Cymraeg (Welsh). The broadcaster Huw Stephens launched it in 2013. It falls on a Friday in February, and in 2027 it is on 5 February. The first known record in Cymraeg was made on 11 March 1899, when Madge Breese sang Hen Wlad Fy Nhadau in London. Y Blew of Aberystwyth were the first rock band in Cymraeg, in 1967. Dafydd Iwan and Huw Jones founded Sain in 1969 with a loan of £500. Mwng, by Super Furry Animals, reached number eleven in 2000, and Alffa’s Gwenwyn passed a million plays on Spotify in 2018.",
+        cy="Diwrnod i fiwsig o bob math yn Gymraeg yw Dydd Miwsig Cymru. Y darlledwr Huw Stephens a’i lansiodd yn 2013. Ar ddydd Gwener ym mis Chwefror y mae’n disgyn, ac yn 2027 ar 5 Chwefror y bydd. Gwnaed y record Gymraeg gyntaf y gwyddys amdani ar 11 Mawrth 1899, pan ganodd Madge Breese Hen Wlad Fy Nhadau yn Llundain. Y Blew o Aberystwyth oedd y band roc Cymraeg cyntaf, yn 1967. Sefydlodd Dafydd Iwan a Huw Jones Sain yn 1969 â benthyciad o £500. Cyrhaeddodd Mwng, gan y Super Furry Animals, rif un ar ddeg yn 2000, a chwaraewyd Gwenwyn gan Alffa dros filiwn o weithiau ar Spotify yn 2018.",
+        about=dict(events=[("Madge Breese records Hen Wlad Fy Nhadau", "1899-03-11", "London"), ("Sain is founded", "1969", "Cardiff"), ("The first Welsh Language Music Day", "2013", "Wales")],
+                   alternateName=["Dydd Miwsig Cymru", "Welsh Music Day"])),
+}

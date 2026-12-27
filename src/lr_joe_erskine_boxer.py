@@ -225,7 +225,8 @@ P_CY = _own([
 ])
 
 STORY = dict(id="joe-erskine-boxer", era="modern", art="book", mins=11, figs=FIGS, people=[], places=[],
-  links=[("person-billy-boston.html", "Billy Boston", "Billy Boston"), ("town-cardiff.html", "Cardiff", "Caerdydd")],
+  links=[("story-john-graham-chambers.html", "John Graham Chambers, who wrote the Queensberry Rules", "John Graham Chambers, awdur Rheolau Queensberry"),
+         ("person-billy-boston.html", "Billy Boston", "Billy Boston"), ("town-cardiff.html", "Cardiff", "Caerdydd")],
   en=TITLE, cy=TITLE_CY,
   sumEn="On a wet night in August 1956 two Welshmen boxed for the heavyweight title of Britain, and Joe Erskine of Tiger Bay won it. His father was from Jamaica and his mother was Welsh. The story of the clever boxer from Angelina Street who beat Henry Cooper twice.",
   sumCy="Ar noson wlyb ym mis Awst 1956 bu dau Gymro’n bocsio am deitl pwysau trwm Prydain, a Joe Erskine o Tiger Bay a enillodd. O Jamaica y dôi ei dad, a Chymraes oedd ei fam. Hanes y bocsiwr clyfar o Angelina Street a gurodd Henry Cooper ddwywaith.",

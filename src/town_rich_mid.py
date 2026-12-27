@@ -972,6 +972,7 @@ LONG["town-tregaron"] = dict(rich=True, en=[
     "Near the town stands Strata Florida Abbey, founded in 1164, the resting place of generations of Welsh princes, where the poet Dafydd ap Gwilym is said to be buried. The great raised bog of Cors Caron is one of the most intact in the United Kingdom.[[cite:g07-monastic-strata,g06-cadw-strata,g02-discover-tregaron]]",
     "## Welsh Tregaron",
     "Tregaron is a truly Welsh town: more than 60% of its people can speak Welsh, and the National Eisteddfod came here in 2022.[[cite:g02-discover-tregaron]]",
+    "-> story-benbow-phillips-brazil.html | Nova Cambria, the Welsh in Brazil",
 ], cy=[
     "Bu Tregaron, ‘tref Sant Caron’, yn fan casglu i borthmyn Cymru, yn gartref i Twm Siôn Cati ac yn fan geni Henry Richard, gŵr yr heddwch.[[cite:g02-discover-tregaron,pt-twm-dwb,pi-hrich-dwb]]",
     "|| Siarter marchnad | 1292[[cite:g02-discover-tregaron]]",
@@ -989,6 +990,7 @@ LONG["town-tregaron"] = dict(rich=True, en=[
     "Ger y dref saif Abaty Ystrad Fflur, a sefydlwyd yn 1164, man gorffwys cenedlaethau o dywysogion Cymru, lle dywedir bod y bardd Dafydd ap Gwilym wedi’i gladdu. Mae cors godi fawr Cors Caron yn un o’r rhai mwyaf cyflawn yn y Deyrnas Unedig.[[cite:g07-monastic-strata,g06-cadw-strata,g02-discover-tregaron]]",
     "## Tregaron Gymraeg",
     "Mae Tregaron yn dref wirioneddol Gymreig: gall dros 60% o’i phobl siarad Cymraeg, a daeth yr Eisteddfod Genedlaethol yma yn 2022.[[cite:g02-discover-tregaron]]",
+    "-> story-benbow-phillips-brazil.html | Nova Cambria, Cymry Brasil",
 ])
 LONG["town-llandysul"] = dict(rich=True, en=[
     "Llandysul stands on a beautiful reach of the Teifi, where, as Samuel Lewis wrote in 1833, bold and richly wooded heights close round the vale in scenery of great beauty and grandeur.[[cite:g02-chs-llandysul]]",
@@ -1885,6 +1887,7 @@ LONG["town-llanelli"] = dict(rich=True, en=[
     "Sosban Fach is the anthem of Stradey Park, where rugby was played for 129 years. At the last game, on 24 October 2008, the Scarlets beat Bristol before a full house, and two choirs sang Sosban Fach and Hen Wlad fy Nhadau before the move to Parc y Scarlets.[[cite:g03-bbc-stradey-2008]]",
     "-> story-cardiff-last-trolleybus-1970.html | Cardiff’s last trolleybus, 1970",
     "-> story-gipsy-daniels-boxer.html | Gipsy Daniels of Llanelli",
+    "-> story-john-graham-chambers.html | John Graham Chambers, who wrote the Queensberry Rules",
 ], cy=[
     "Tref arfordirol a enwyd ar ôl Sant Elli yw Llanelli, lle siaredir y Gymraeg yn eang, tref a fu’n gysylltiedig erioed â thunplat, dur a glo, a chartref y Sgarlets.[[cite:g03-dwb-elli,g03-llanellitc]]",
     "|| Plas Llanelli | 1714[[cite:g03-cadw-llanellyhouse]]",
@@ -1902,6 +1905,7 @@ LONG["town-llanelli"] = dict(rich=True, en=[
     "Sosban Fach yw anthem Parc y Strade, lle chwaraewyd rygbi am 129 o flynyddoedd. Yn y gêm olaf, ar 24 Hydref 2008, curodd y Sgarlets Fryste o flaen torf lawn, a chanodd dau gôr Sosban Fach a Hen Wlad fy Nhadau cyn y symud i Barc y Scarlets.[[cite:g03-bbc-stradey-2008]]",
     "-> story-cardiff-last-trolleybus-1970.html | Bws troli olaf Caerdydd, 1970",
     "-> story-gipsy-daniels-boxer.html | Gipsy Daniels o Lanelli",
+    "-> story-john-graham-chambers.html | John Graham Chambers, awdur Rheolau Queensberry",
 ])
 LONG["town-laugharne"] = dict(rich=True, en=[
     "Laugharne, Talacharn, on the estuary of the Taf, keeps the towers of its medieval castle, and was the last home of Dylan Thomas.[[cite:g03-cadw-laugharne-castle,g03-cadw-boathouse]]",
