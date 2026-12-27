@@ -156,7 +156,8 @@ P_EN = _own([a for a, b in _T])
 P_CY = _own([b for a, b in _T])
 
 STORY = dict(id="leighton-rees-darts-champion", era="modern", art="book", mins=11, figs=FIGS, people=[], places=[],
-  links=[("story-llanwonno.html", "Llanwonno", "Llanwynno"), ("town-pontypridd.html", "Pontypridd", "Pontypridd"), ("town-mountain-ash.html", "Mountain Ash", "Aberpennar")],
+  links=[("story-chaz-davies-racer.html", "Chaz Davies, world champion on two wheels", "Chaz Davies, pencampwr byd ar ddwy olwyn"),
+         ("story-llanwonno.html", "Llanwonno", "Llanwynno"), ("town-pontypridd.html", "Pontypridd", "Pontypridd"), ("town-mountain-ash.html", "Mountain Ash", "Aberpennar")],
   en=TITLE, cy=TITLE_CY,
   sumEn="Leighton Rees learned his darts in a factory’s dinner hour. In December 1977 he won the first World Cup for Wales with one dart at double twenty, and ten weeks later he was the first champion of the world. The story of the man from Ynysybwl who put Wales on top of the game.",
   sumCy="Yn awr ginio ffatri y dysgodd Leighton Rees ei ddartiau. Ym mis Rhagfyr 1977 enillodd Gwpan y Byd cyntaf i Gymru ag un dart at ddwbl ugain, a deg wythnos wedyn ef oedd pencampwr cyntaf y byd. Hanes y gŵr o Ynys-y-bŵl a roddodd Gymru ar ben y gêm.",

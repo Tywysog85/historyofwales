@@ -212,7 +212,8 @@ P_CY = _own([
 ])
 
 STORY = dict(id="kenny-morgans-munich", era="modern", art="book", mins=11, figs=FIGS, people=[], places=[],
-  links=[("event-wales-at-the-world-cup.html", "Wales at the World Cup, 1958", "Cymru yng Nghwpan y Byd, 1958"), ("town-swansea.html", "Swansea", "Abertawe")],
+  links=[("story-gipsy-daniels-boxer.html", "Gipsy Daniels of Llanelli", "Gipsy Daniels o Lanelli"),
+         ("event-wales-at-the-world-cup.html", "Wales at the World Cup, 1958", "Cymru yng Nghwpan y Byd, 1958"), ("town-swansea.html", "Swansea", "Abertawe")],
   en=TITLE, cy=TITLE_CY,
   sumEn="Kenny Morgans of Swansea was eighteen, and had played ten games for Manchester United without losing one, when the team’s aeroplane crashed at Munich on 6 February 1958. He was found about five hours later. The story of the youngest of the Busby Babes, and of his long road home.",
   sumCy="Roedd Kenny Morgans o Abertawe yn ddeunaw oed, ac wedi chwarae deg gêm i Manchester United heb golli’r un, pan ddaeth awyren y tîm i lawr ym Munich ar 6 Chwefror 1958. Cafwyd hyd iddo ryw bum awr wedyn. Hanes yr ieuengaf o’r Busby Babes, a’i ffordd hir adref.",

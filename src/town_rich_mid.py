@@ -508,6 +508,7 @@ LONG["town-knighton"] = dict(rich=True, en=[
     "On St Alban’s Day, 22 June 1402, at Bryn Glas by Pilleth near Knighton, Owain Glyndŵr came down from the mountains and won a hard-fought battle against the English under Sir Edmund Mortimer. ‘The victory being with Owen’, wrote Adam of Usk, and Mortimer was taken.[[cite:lp-pilleth-coflein,bt-brynglas-usk]]",
     "## The town",
     "Knighton was long a centre for the farming people of the border, with its livestock sales, and the railway pushed on from here across Radnorshire, reaching Llandrindod by October 1865 and crossing the valley at Knucklas on a viaduct 70 feet high. In the middle of the town the Town Clock marks the start of Glyndŵr’s Way.[[cite:g02-powys-knighton,g02-nt-glyndwrsway]]",
+    "-> story-chaz-davies-racer.html | Chaz Davies, world champion on two wheels",
 ], cy=[
     "Saif Tref-y-Clawdd ar y ffin â Lloegr lle mae afon Tefeidiad yn llifo i Loegr, a thyfodd yn fan croesi dan reolaeth ar Glawdd Offa.[[cite:g02-powys-knighton]]",
     "|| Llywelyn ap Gruffudd yn cipio Tref-y-Clawdd | 1262[[cite:g05-lloyd-1260]]",
@@ -521,6 +522,7 @@ LONG["town-knighton"] = dict(rich=True, en=[
     "Ar Ddydd Sant Alban, 22 Mehefin 1402, ym Mryn Glas ger Pyllalai, nid nepell o Dref-y-Clawdd, daeth Owain Glyndŵr i lawr o’r mynyddoedd ac ennill brwydr galed yn erbyn y Saeson dan Syr Edmund Mortimer. ‘Owain biau’r fuddugoliaeth’, ysgrifennodd Adda o Frynbuga, a daliwyd Mortimer.[[cite:lp-pilleth-coflein,bt-brynglas-usk]]",
     "## Y dref",
     "Bu Tref-y-Clawdd yn ganolfan i ffermwyr y ffin ers tro, gyda’i harwerthiannau da byw, ac aeth y rheilffordd yn ei blaen oddi yma ar draws Sir Faesyfed, gan gyrraedd Llandrindod erbyn Hydref 1865 a chroesi’r dyffryn yng Nghnwclas ar draphont 70 troedfedd o uchder. Yng nghanol y dref mae Cloc y Dref yn nodi man cychwyn Llwybr Glyndŵr.[[cite:g02-powys-knighton,g02-nt-glyndwrsway]]",
+    "-> story-chaz-davies-racer.html | Chaz Davies, pencampwr byd ar ddwy olwyn",
 ])
 LONG["town-presteigne"] = dict(rich=True, en=[
     "Presteigne, Llanandras, was a town of the courts, where the Great Sessions sat, and its Judge’s Lodging is now an award-winning museum.[[cite:g02-powys-marymorgan,g02-judgeslodging]]",
@@ -536,6 +538,7 @@ LONG["town-presteigne"] = dict(rich=True, en=[
     "## The Judge’s Lodging",
     "The Judge’s Lodging is now an award-winning museum, where visitors step into the 1870s and the world of a most unusual household, and weddings can even be held in its court.[[cite:g02-judgeslodging]]",
     "-> story-ice-storm-1940.html | The ice storm of 1940",
+    "-> story-chaz-davies-racer.html | Chaz Davies, world champion on two wheels",
 ], cy=[
     "Roedd Llanandras yn dref y llysoedd, lle eisteddai’r Sesiwn Fawr, ac mae Llety’r Barnwr bellach yn amgueddfa sydd wedi ennill gwobrau.[[cite:g02-powys-marymorgan,g02-judgeslodging]]",
     "|| Llywelyn ap Gruffudd yn cipio Llanandras | 1262[[cite:g05-lloyd-1260]]",
@@ -550,6 +553,7 @@ LONG["town-presteigne"] = dict(rich=True, en=[
     "## Llety’r Barnwr",
     "Mae Llety’r Barnwr bellach yn amgueddfa sydd wedi ennill gwobrau, lle mae ymwelwyr yn camu i’r 1870au ac i fyd aelwyd anghyffredin iawn, a gellir hyd yn oed gynnal priodasau yn ei lys.[[cite:g02-judgeslodging]]",
     "-> story-ice-storm-1940.html | Storm iâ 1940",
+    "-> story-chaz-davies-racer.html | Chaz Davies, pencampwr byd ar ddwy olwyn",
 ])
 LONG["town-rhayader"] = dict(rich=True, en=[
     "Rhayader, Rhaeadr Gwy, stands above the falls of the Wye at the gateway to the Elan valley. Its story begins with a castle of the Lord Rhys.[[cite:g02-gerald-rhayader,g02-coflein-rhayadercastle,g02-brut-rhayader,g02-powys-elan]]",
@@ -1845,6 +1849,7 @@ LONG["town-kidwelly"] = dict(rich=True, en=[
     "## Tinplate",
     "The tinplate works set up here in 1737 was the second earliest in the kingdom. Between 1766 and 1768 Thomas Kymer built a three-mile canal and a dock to carry coal from his pits to the coast, and Kymer’s dock was restored in the 1980s with a short stretch of the canal.[[cite:g03-kidwelly-tc-history,g03-kidwelly-tc-quay]]",
     "-> story-jack-anthony-grand-national-jockey.html | Jack Anthony, three times winner of the Grand National",
+    "-> story-mary-quant-welsh-parents.html | Mary Quant, daughter of Kidwelly and Merthyr",
 ], cy=[
     "Saif Cydweli gyferbyn â’i chastell mawr ar draws y Gwendraeth Fach, ac yma yn 1136 arweiniodd Gwenllian wŷr ei gŵr yn erbyn y Normaniaid.[[cite:g04-cadw-kidwelly,pm-gwenllian-dwb]]",
     "|| Sefydlu’r castell | tua 1106[[cite:g04-cadw-kidwelly,lp-kidwelly-coflein]]",
@@ -1861,6 +1866,7 @@ LONG["town-kidwelly"] = dict(rich=True, en=[
     "## Tunplat",
     "Y gwaith tunplat a sefydlwyd yma yn 1737 oedd yr ail gynharaf yn y deyrnas. Rhwng 1766 a 1768 adeiladodd Thomas Kymer gamlas tair milltir a doc i gludo glo o’i byllau i’r arfordir, ac adferwyd doc Kymer yn yr 1980au gyda darn byr o’r gamlas.[[cite:g03-kidwelly-tc-history,g03-kidwelly-tc-quay]]",
     "-> story-jack-anthony-grand-national-jockey.html | Jack Anthony, enillydd y Grand National deirgwaith",
+    "-> story-mary-quant-welsh-parents.html | Mary Quant, merch Cydweli a Merthyr",
 ])
 LONG["town-llanelli"] = dict(rich=True, en=[
     "Llanelli, named after Saint Elli, is a coastal town where Welsh is widely spoken, long bound up with tinplate, steel and coal, and the home of the Scarlets.[[cite:g03-dwb-elli,g03-llanellitc]]",
@@ -1878,6 +1884,7 @@ LONG["town-llanelli"] = dict(rich=True, en=[
     "## Sosban Fach",
     "Sosban Fach is the anthem of Stradey Park, where rugby was played for 129 years. At the last game, on 24 October 2008, the Scarlets beat Bristol before a full house, and two choirs sang Sosban Fach and Hen Wlad fy Nhadau before the move to Parc y Scarlets.[[cite:g03-bbc-stradey-2008]]",
     "-> story-cardiff-last-trolleybus-1970.html | Cardiff’s last trolleybus, 1970",
+    "-> story-gipsy-daniels-boxer.html | Gipsy Daniels of Llanelli",
 ], cy=[
     "Tref arfordirol a enwyd ar ôl Sant Elli yw Llanelli, lle siaredir y Gymraeg yn eang, tref a fu’n gysylltiedig erioed â thunplat, dur a glo, a chartref y Sgarlets.[[cite:g03-dwb-elli,g03-llanellitc]]",
     "|| Plas Llanelli | 1714[[cite:g03-cadw-llanellyhouse]]",
@@ -1894,6 +1901,7 @@ LONG["town-llanelli"] = dict(rich=True, en=[
     "## Sosban Fach",
     "Sosban Fach yw anthem Parc y Strade, lle chwaraewyd rygbi am 129 o flynyddoedd. Yn y gêm olaf, ar 24 Hydref 2008, curodd y Sgarlets Fryste o flaen torf lawn, a chanodd dau gôr Sosban Fach a Hen Wlad fy Nhadau cyn y symud i Barc y Scarlets.[[cite:g03-bbc-stradey-2008]]",
     "-> story-cardiff-last-trolleybus-1970.html | Bws troli olaf Caerdydd, 1970",
+    "-> story-gipsy-daniels-boxer.html | Gipsy Daniels o Lanelli",
 ])
 LONG["town-laugharne"] = dict(rich=True, en=[
     "Laugharne, Talacharn, on the estuary of the Taf, keeps the towers of its medieval castle, and was the last home of Dylan Thomas.[[cite:g03-cadw-laugharne-castle,g03-cadw-boathouse]]",

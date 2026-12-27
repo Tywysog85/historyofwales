@@ -563,6 +563,7 @@ LONG["town-pontardawe"] = dict(rich=True, en=[
     "David James Jones, Gwenallt, was born in Pontardawe on 18 May 1899, and the family soon moved to Alltwen. A memorial stone to him is set in a wall beside the square in Pontardawe.[[cite:pm-gwen-dwb,g08-bbc-gwenallt]]",
     "## Mary Hopkin",
     "Mary Hopkin was born here in 1950. She made her first records in Welsh for Cambrian, a local label.[[cite:g08-bbc-mhopkin]] After winning the television talent show Opportunity Knocks in 1968, she released Those Were the Days on the Beatles’ Apple label. The single reached number one in the United Kingdom and number two on the Billboard Hot 100 in the United States.[[cite:g08-bbc-mhopkin,rv8-oc-hopkin]]",
+    "-> story-rachel-thomas-actress.html | Rachel Thomas, the Welsh Mam of the screen",
 ], cy=[
     "Tyfodd Pontardawe, y bont ar afon Tawe, o groesfan afon yn dref ddiwydiannol ar Gamlas Abertawe. Ganed y bardd Gwenallt a’r gantores Mary Hopkin yma.[[cite:pv-wedwards-dwb,g08-scs-history,pm-gwen-dwb,g08-bbc-mhopkin]]",
     "|| Yr hen bont | gwaith William Edwards[[cite:pv-wedwards-dwb]]",
@@ -578,6 +579,7 @@ LONG["town-pontardawe"] = dict(rich=True, en=[
     "Ganed David James Jones, Gwenallt, ym Mhontardawe ar 18 Mai 1899, a symudodd y teulu’n fuan i’r Alltwen. Mae carreg goffa iddo mewn wal ar ymyl y sgwâr ym Mhontardawe.[[cite:pm-gwen-dwb,g08-bbc-gwenallt]]",
     "## Mary Hopkin",
     "Ganed Mary Hopkin yma yn 1950. Gwnaeth ei recordiau cyntaf yn Gymraeg i Cambrian, label lleol.[[cite:g08-bbc-mhopkin]] Wedi iddi ennill y sioe dalent deledu Opportunity Knocks yn 1968, rhyddhaodd Those Were the Days ar label Apple y Beatles. Cyrhaeddodd y sengl rif un yn y Deyrnas Unedig a rhif dau ar y Billboard Hot 100 yn yr Unol Daleithiau.[[cite:g08-bbc-mhopkin,rv8-oc-hopkin]]",
+    "-> story-rachel-thomas-actress.html | Rachel Thomas, Mam Gymreig y sgrin",
 ])
 
 LONG["town-briton-ferry"] = dict(rich=True, en=[
@@ -1104,6 +1106,7 @@ LONG["town-cardiff"] = dict(rich=True, en=[
     "-> story-george-auger-cardiff-giant.html | George Auger, the Cardiff Giant",
     "-> story-eleanor-vachell-botanist.html | Eleanor Vachell, the Cardiff botanist",
     "-> story-cardiff-last-trolleybus-1970.html | Cardiff’s last trolleybus, 1970",
+    "-> story-joe-erskine-boxer.html | Joe Erskine, heavyweight champion from Tiger Bay",
 ], cy=[
     "Tyfodd Caerdydd, y gaer ar y Taf, o gaer Rufeinig a chastell Normanaidd yn un o borthladdoedd prysuraf y byd, ac ers 1955 hi yw prifddinas Cymru. Yma mae’r Senedd, yr Amgueddfa Genedlaethol a’r stadiwm cenedlaethol.[[cite:g08-coflein-cdfroman,g08-coflein-cdfcastle,g08-bbc-qadock,g08-hansard-capital,g08-senedd-siambr,g08-museum-1922,g08-bbc-stadiumpitch]]",
     "|| Dinas | 1905[[cite:g08-visitcardiff]]",
@@ -1128,6 +1131,7 @@ LONG["town-cardiff"] = dict(rich=True, en=[
     "-> story-george-auger-cardiff-giant.html | George Auger, Cawr Caerdydd",
     "-> story-eleanor-vachell-botanist.html | Eleanor Vachell, y botanegydd o Gaerdydd",
     "-> story-cardiff-last-trolleybus-1970.html | Bws troli olaf Caerdydd, 1970",
+    "-> story-joe-erskine-boxer.html | Joe Erskine, pencampwr pwysau trwm o Tiger Bay",
 ])
 
 LONG["town-llandaff"] = dict(rich=True, en=[
@@ -1815,6 +1819,7 @@ LONG["town-merthyr-tydfil"] = dict(rich=True, en=[
     "-> story-alan-david-actor.html | Alan David, the Merthyr actor",
     "-> story-richard-davies-actor-dowlais.html | Richard Davies, actor from Dowlais",
     "-> story-david-jason-welsh-mother.html | David Jason’s mother from Merthyr",
+    "-> story-mary-quant-welsh-parents.html | Mary Quant, daughter of Kidwelly and Merthyr",
 ], cy=[
     "Mae Merthyr Tudful yn cymryd ei henw oddi wrth Tudful, merch y Brenin Brychan. Gwnaeth ei phedwar gwaith haearn mawr hi’n dref fwyaf Cymru rhwng 1800 a 1860, a daeth Dowlais yn waith haearn mwyaf y byd.[[cite:g09-morgan-placenames,g09-mw-rhydycar,cadw-dowlais]]",
     "|| Gwaith Haearn Dowlais | 1759[[cite:mr-ggat]]",
@@ -1835,6 +1840,7 @@ LONG["town-merthyr-tydfil"] = dict(rich=True, en=[
     "-> story-alan-david-actor.html | Alan David, yr actor o Ferthyr",
     "-> story-richard-davies-actor-dowlais.html | Richard Davies, actor o Ddowlais",
     "-> story-david-jason-welsh-mother.html | Mam David Jason o Ferthyr",
+    "-> story-mary-quant-welsh-parents.html | Mary Quant, merch Cydweli a Merthyr",
 ])
 
 LONG["town-aberfan"] = dict(rich=True, en=[
