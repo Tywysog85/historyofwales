@@ -576,6 +576,14 @@ EXTRA = {
            "The Pontcysyllte Aqueduct from its south end", "Traphont Ddŵr Pontcysyllte o’r pen deheuol"),
     "The official programme. New Zealand v Wales. Cardiff Arms Park, December 16th, 1905. Printed and published by Rees' Electric Press, Plymouth Street, Cardiff, in conjunction with the Welsh Football (21311280700).jpg": ("National Library of New Zealand", "No known copyright restrictions", "https://www.flickr.com/commons/usage/",
            "The official programme for New Zealand v Wales, 16 December 1905", "Rhaglen swyddogol Seland Newydd v Cymru, 16 Rhagfyr 1905"),
+    "Grade II listed Llanelli Town Hall (geograph 3054862).jpg": ("Jaggery", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+           "Llanelli Town Hall", "Neuadd y Dref, Llanelli"),
+    "Maindy Pool & Cycle Track.jpg": ("Seth Whales", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
+           "Maindy, Cardiff, where Joe Erskine won the title", "Maendy, Caerdydd, lle enillodd Joe Erskine y teitl"),
+    "Mary Quant (1966).jpg": ("Jack de Nijs for Anefo", "CC0", "https://creativecommons.org/publicdomain/zero/1.0/",
+           "Mary Quant in 1966", "Mary Quant yn 1966"),
+    "Chaz Riding Daytona 2008.jpg": ("David Pettit", "CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0/",
+           "Chaz Davies riding at Daytona in 2008", "Chaz Davies yn rasio yn Daytona yn 2008"),
     "Dan yr Ogof caves (9085).jpg": ("Nilfanion", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",
            "The figure of a cave diver at the water’s edge in the show caves of Dan yr Ogof", "Ffigur deifiwr ogofâu ar lan y dŵr yn ogofâu arddangos Dan yr Ogof"),
     "Hendre'r ywydd open hearth.jpg": ("Sionk", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -1949,6 +1957,10 @@ EXTRA["Wales team at RWC.jpg"] = ("Manuel", "CC BY-SA 2.0", "https://creativecom
     "The Wales team at the World Cup in Nantes, 9 September 2007, the day Colin Charvis came off the bench to score against Canada", "Tîm Cymru yng Nghwpan y Byd yn Nantes, 9 Medi 2007, y diwrnod y daeth Colin Charvis oddi ar y fainc i sgorio yn erbyn Canada")
 PAGE["person-colin-charvis.html"] = "c:Wales team at RWC.jpg@30% 45%"
 PAGE["person-jonathan-thomas-rugby.html"] = "c:Millennium Stadium - Stadiwm y Mileniwm (8062048904).jpg@50% 50%"
+PAGE["person-rob-howley.html"] = "c:Millennium Stadium - Stadiwm y Mileniwm (8062048904).jpg@50% 50%"
+EXTRA["Liberty Stadium, Swansea - geograph.org.uk - 4996438.jpg"] = ("Bill Boaden", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+    "The Liberty Stadium, Swansea, home of the Ospreys, the region Adam Jones played 195 games for between 2003 and 2014", "Stadiwm Liberty, Abertawe, cartref y Gweilch, y rhanbarth y chwaraeodd Adam Jones 195 o gemau iddo rhwng 2003 a 2014")
+PAGE["person-adam-jones-rugby.html"] = "c:Liberty Stadium, Swansea - geograph.org.uk - 4996438.jpg@50% 50%"
 PAGE["sport.html"] = "c:Cardiff Bay Rugby Codebreakers - geograph.org.uk - 8355595.jpg@50% 40%"
 PAGE["person-jay-harris.html"] = "g:buil-swansea-guildhall"
 PAGE["person-liam-williams.html"] = "g:place-tonypandy"

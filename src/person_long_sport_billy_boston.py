@@ -165,6 +165,7 @@ LONG["billy-boston"] = dict(
         "> From a working class lad in Cardiff to the King of Wigan. | Shaun Edwards, August 2026",
         "## The Boy from Tiger Bay",
         "Billy Boston’s story runs from Angelina Street to Catterick, Central Park, Brisbane, Auckland, Odsal and Wembley, and back to the water’s edge in Cardiff Bay. He scored 478 tries for Wigan and 571 in all, set a Lions record of 36 tries in 18 games, won three Challenge Cups and a World Cup, and became the first knight of his sport. He opened the door of the Lions tour to black players in 1954, and every honour that followed showed how far that door had been opened. Wigan made him its own, but he was always a son of Tiger Bay, and today he stands in bronze in Cardiff Bay beside Gus Risman and Clive Sullivan, a few streets from the house where he was born.[[cite:sp-billy-boston-rfl-memoriam,sp-billy-boston-sky-2026,sp-billy-boston-rfl-codebreakers]]",
+    "-> story-joe-erskine-boxer.html | Joe Erskine, heavyweight champion from Tiger Bay",
     ],
     cy=[
         "Syr Billy Boston, y bachgen o Stryd Angelina yn Tiger Bay, Caerdydd, oedd un o sgorwyr ceisiau mwyaf hanes rygbi’r gynghrair. Mewn pymtheg tymor ar yr asgell i Wigan sgoriodd 478 o geisiau, ac yn ei yrfa gyfan 571, record Brydeinig. Yn 1954 ef oedd y chwaraewr du cyntaf i’w ddewis ar daith y Llewod, ac yn 2025 ef oedd y chwaraewr rygbi’r gynghrair cyntaf i’w urddo’n farchog.[[cite:sp-billy-boston-rfl-memoriam,sp-billy-boston-sky-2026,sp-billy-boston-sky-knight]]",
@@ -235,6 +236,7 @@ LONG["billy-boston"] = dict(
         "> From a working class lad in Cardiff to the King of Wigan. | Shaun Edwards, Awst 2026",
         "## Y Bachgen o Tiger Bay",
         "Mae hanes Billy Boston yn rhedeg o Stryd Angelina i Catterick, Central Park, Brisbane, Auckland, Odsal a Wembley, ac yn ôl i lan y dŵr ym Mae Caerdydd. Sgoriodd 478 o geisiau i Wigan a 571 i gyd, gosododd record y Llewod o 36 cais mewn 18 gêm, enillodd dri Chwpan Her a Chwpan y Byd, a daeth yn farchog cyntaf ei gamp. Agorodd ddrws taith y Llewod i chwaraewyr du yn 1954, a dangosodd pob anrhydedd a ddilynodd pa mor llydan yr agorwyd y drws hwnnw. Gwnaeth Wigan ef yn un o’i phobl ei hun, ond bu bob amser yn fab i Tiger Bay, a heddiw saif mewn efydd ym Mae Caerdydd wrth ochr Gus Risman a Clive Sullivan, ychydig strydoedd o’r tŷ lle cafodd ei eni.[[cite:sp-billy-boston-rfl-memoriam,sp-billy-boston-sky-2026,sp-billy-boston-rfl-codebreakers]]",
+    "-> story-joe-erskine-boxer.html | Joe Erskine, pencampwr pwysau trwm o Tiger Bay",
     ],
     refs=[ENCYC],
 )
