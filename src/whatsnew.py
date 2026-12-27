@@ -11,6 +11,8 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+("2026-12-27", "New Page: Lewis Jones", "Tudalen Newydd: Lewis Jones", "The Golden Boy from Gorseinon who won two Grand Slams with Wales, became the first Lion to fly to a tour, and scored a world record 496 points for Leeds in 1956–57.", "Y Bachgen Euraid o Orseinon a enillodd ddwy Gamp Lawn gyda Chymru, a fu’r Llew cyntaf i hedfan i daith, ac a sgoriodd record byd o 496 pwynt i Leeds yn 1956–57.", "person-lewis-jones-rugby.html"),
+("2026-12-27", "New Page: Jamie Roberts", "Tudalen Newydd: Jamie Roberts", "The Newport-born centre and doctor who won 94 caps and the Grand Slams of 2008 and 2012 for Wales, was the Lions Player of the Series in South Africa in 2009 and scored a try in the Lions’ series-winning Test in Sydney in 2013.", "Y canolwr a’r meddyg o Gasnewydd a enillodd 94 o gapiau a Champau Llawn 2008 a 2012 i Gymru, a fu’n Chwaraewr y Gyfres i’r Llewod yn Ne Affrica yn 2009 ac a sgoriodd gais yng ngêm brawf fuddugol y Llewod yn Sydney yn 2013.", "person-jamie-roberts.html"),
     ("2026-12-27", "How France Borrowed King Arthur from Wales", "Sut y Benthycodd Ffrainc y Brenin Arthur o Gymru",
      "A new long read: the French romances of Arthur opened at Cardigan and took their heroes from the Britons, and Owain ab Urien rode through them as Yvain, the Knight of the Lion.",
      "Erthygl hir newydd: yn Aberteifi yr agorodd rhamantau Ffrangeg Arthur, gan y Brythoniaid y cawsant eu harwyr, a marchogodd Owain ab Urien drwyddynt fel Yvain, Marchog y Llew.",
