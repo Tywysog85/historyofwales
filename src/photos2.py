@@ -198,6 +198,7 @@ PERSON_PHOTOS_MORE = {
  'bleddyn-williams': ('Bleddyn Williams 1950.jpg', 'Bleddyn Williams on the 1950 Lions tour of New Zealand and Australia', 'Bleddyn Williams ar daith y Llewod i Seland Newydd ac Awstralia yn 1950', 'Crown Studios, Wellington, public domain'),
  'jj-williams': ('Stradey Park.jpg', 'Stradey Park, Llanelli, where J. J. Williams scored 165 tries in 223 games', 'Parc y Strade, Llanelli, lle sgoriodd J. J. Williams 165 cais mewn 223 gêm', 'AlexJ, public domain'),
  'gus-risman': ('Cardiff Bay Rugby Codebreakers (3).jpg', 'Gus Risman on the Rugby Codebreakers statue in Cardiff Bay', 'Gus Risman ar gerflun y Torwyr Côd ym Mae Caerdydd', 'Sionk, CC BY-SA 4.0'),
+ 'dan-biggar': ('Dan Biggar 2015.jpg', 'Dan Biggar playing for the Ospreys against Zebre in Parma, 6 December 2015', 'Dan Biggar yn chwarae i’r Gweilch yn erbyn Zebre yn Parma, 6 Rhagfyr 2015', 'Stefano Delfrate, CC BY-SA 2.0'),
  'lauren-price': ('Lauren_Price_in_2021.png', 'Lauren Price', 'Lauren Price', 'National Lottery Good Causes, CC BY 3.0'),
  'red-lady-of-paviland': ('Red_Lady_of_Paviland_from_feet.jpg', 'The bones of the Red Lady, stained with ochre', 'Esgyrn y Ddynes Goch, wedi’u lliwio ag ocr', 'Ethan Doyle White, CC BY-SA 3.0'),
  'caswallon': ('Cassivellaunus,_New_York_Public_Library,_version2.jpg', 'Cassivellaunus, from an old print', 'Caswallon, o hen brint', 'New York Public Library, CC BY-SA 4.0'),

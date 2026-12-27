@@ -11,6 +11,7 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-27", "New Page: Dan Biggar", "Tudalen Newydd: Dan Biggar", "The fly-half from Morriston who won 112 caps for Wales, the 2019 Grand Slam and three Six Nations titles, kicked 23 points to beat England at the 2015 World Cup and captained Wales to their first win in South Africa.", "Y maswr o Dreforys a enillodd 112 o gapiau i Gymru, Camp Lawn 2019 a thri theitl y Chwe Gwlad, a giciodd 23 o bwyntiau i guro Lloegr yng Nghwpan y Byd 2015 ac a fu’n gapten Cymru yn eu buddugoliaeth gyntaf yn Ne Affrica.", "person-dan-biggar.html"),
     ("2026-12-27", "Maria Leijerstam, the First to Cycle to the South Pole", "Maria Leijerstam, y Gyntaf i Seiclo i Begwn y De",
      "A new long read: born in Aberdare, schooled in Cowbridge, and in at the South Pole on three wheels at one in the morning on 27 December 2013.",
      "Erthygl hir newydd: o Aberdâr ac ysgol y Bont-faen i Begwn y De ar dair olwyn, am un o’r gloch y bore ar 27 Rhagfyr 2013.",
