@@ -79,6 +79,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Sport page lead picture used once** (27 Dec 2026): the photos2.py picture shows as the top picture AND in the picture block below it, so never also put the same file in the story FIGS (it showed three times on Charvis/Thomas); pick a different file for the story.
 - **Long-read top picture caption (27 Dec 2026):** a `c:` file that already has a row in `src/pictures.py` shows THAT row's caption as the page's top picture, not the page's own FIGS caption (the Fuller VC page showed a Cwmbrwyn caption). Pick a picture with a neutral caption (e.g. `q:laugharne-castle`) or a file not in pictures.py. A new Commons file stops the build ("picture loads from Wikimedia") until `python3 tools/fetch_photos.py` keeps a copy; commit `src/photo_files.json` and the two webp files.
 - **Pages a writer can't fill to 10 minutes** (27 Dec 2026): when blocked sources (NYT, Met archive, museum.wales) leave a page short, merge it at its true length and say so; never pad. maryjones.us now bot-checks scripts: read Guest's Mabinogion in Project Gutenberg 5160 instead; Bartrum's WCD full text loads from the archive.org djvu.txt address.
 - **Monument helpers use the standing brief** (27 Dec 2026): give writers `/mnt/project-files/monuments/writer-brief.md` as it is and put the night's pages, file numbers, ids and area names in each helper's task; fold any new lesson into that brief's rules (no numbered briefs).
