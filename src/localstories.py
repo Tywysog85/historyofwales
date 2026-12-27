@@ -64,6 +64,7 @@ STORIES = [
     ("pontypool-folly", "torfaen"),
     ("point-of-ayr-talacre", "flintshire"),
     ("nine-mile-point-stay-down", "caerphilly"),
+    ("porth-wen-brickworks", "anglesey"),
     ("abergynolwyn-bryn-eglwys", "gwynedd"),
     ("varteg-british-ironworks", "torfaen"),
     ("vaynor-taf-fechan", "merthyr"),

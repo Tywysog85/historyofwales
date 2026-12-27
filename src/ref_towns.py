@@ -25,7 +25,7 @@ TOWNS = {
     "Tref farchnad yng nghanol Ynys Môn, cartref Oriel Môn a’r arlunydd Kyffin Williams.", ["person-kyffin-williams.html"]),
   T("Amlwch", "Amlwch", "‘near the creek’ (am + llwch, a pool or inlet)", "‘ger y llwch’ (am + llwch, pwll neu gilfach)",
     "In the 1780s the copper of nearby Parys Mountain, the largest copper mine in the world, made Amlwch one of the busiest ports in Wales.",
-    "Yn yr 1780au gwnaeth copr Mynydd Parys gerllaw, mwynglawdd copr mwyaf y byd, Amlwch yn un o borthladdoedd prysuraf Cymru.", ["place-parys.html", "story-copper-kingdom.html", "story-copperopolis.html", "place-amlwch-port.html"]),
+    "Yn yr 1780au gwnaeth copr Mynydd Parys gerllaw, mwynglawdd copr mwyaf y byd, Amlwch yn un o borthladdoedd prysuraf Cymru.", ["place-parys.html", "story-copper-kingdom.html", "story-copperopolis.html", "place-amlwch-port.html", "story-porth-wen-brickworks.html"]),
   T("Aberffraw", "Aberffraw", "mouth of the river Ffraw", "aber afon Ffraw",
     "The chief court of the kings and princes of Gwynedd, whose rulers were called lords of Aberffraw. Its llys stood here for centuries.",
     "Prif lys brenhinoedd a thywysogion Gwynedd, a elwid yn arglwyddi Aberffraw. Safodd y llys yma am ganrifoedd.", ["place-aberffraw.html", "kings-gwynedd.html"]),
