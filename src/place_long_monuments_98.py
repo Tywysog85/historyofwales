@@ -286,6 +286,8 @@ LONG["inscribed-stones-and-crosses-of-merthyr-mawr"] = _page([
      "-> town-bridgend.html | Pen-y-bont ar Ogwr"),
     ("-> town-porthcawl.html | Porthcawl",
      "-> town-porthcawl.html | Porthcawl"),
+    ("-> place-crosses-of-llangan-and-st-brides-major.html | Crosses of Llangan and St Bride’s Major",
+     "-> place-crosses-of-llangan-and-st-brides-major.html | Croesau Llangan a Saint-y-brid"),
 ])
 
 PLACES = [

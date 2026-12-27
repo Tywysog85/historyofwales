@@ -1,0 +1,25 @@
+"""FAQ for the 27 December Facebook page (src/lr_maria_leijerstam_south_pole.py)."""
+FAQ = {
+    "story-maria-leijerstam-south-pole.html": [
+        ("Who was the first person to cycle to the South Pole?",
+         "Maria Leijerstam, who was born in Aberdare and went to school in Cowbridge. She was the first person to cycle there from the edge of the Antarctic continent, and arrived on 27 December 2013.",
+         "Pwy oedd y person cyntaf i seiclo i Begwn y De?",
+         "Maria Leijerstam, a aned yn Aberdâr ac a fu yn yr ysgol yn y Bont-faen. Hi oedd y person cyntaf i seiclo yno o ymyl cyfandir yr Antarctig, a chyrhaeddodd ar 27 Rhagfyr 2013."),
+        ("How long did it take her?",
+         "10 days, 14 hours and 56 minutes, for 396 miles. She rode for up to seventeen hours a day. It was also the fastest journey from the coast to the Pole that anybody had made by human strength.",
+         "Faint o amser a gymerodd iddi?",
+         "10 diwrnod, 14 awr a 56 munud, am 396 milltir. Seiclai am hyd at ddwy awr ar bymtheg y dydd. Hon hefyd oedd y daith gyflymaf a wnaethai neb o’r arfordir i’r Pegwn drwy nerth y corff."),
+        ("What did she ride?",
+         "The Polar Cycle, a low three-wheeler with tyres almost five inches wide and a very low bottom gear. It was made by Inspired Cycle Engineering (ICE) of Falmouth in Cornwall, from their Sprint tricycle.",
+         "Beth oedd ganddi i’w seiclo?",
+         "Y Polar Cycle, treisicl isel â theiars bron bum modfedd o led a gêr isaf isel iawn. Fe’i gwnaed gan Inspired Cycle Engineering (ICE) o Falmouth yng Nghernyw, o’u treisicl Sprint."),
+        ("Did she have help on the way?",
+         "Yes, from the fifth day. Until then she carried all her own kit. Her knee was injured and she was slowing down, so the trucks that travelled with her took the kit, and Guinness World Records says so in the entry. She cycled every inch of the way.",
+         "A gafodd hi gymorth ar y ffordd?",
+         "Do, o’r pumed dydd. Hyd hynny hi a gariai ei holl offer. Roedd wedi anafu ei phen-glin ac yn arafu, felly cymerodd y tryciau a deithiai gyda hi’r offer, a dywed Guinness World Records hynny yn y cofnod. Seiclodd bob modfedd o’r ffordd."),
+        ("Who else cycled to the South Pole that season?",
+         "Juan Menéndez Granados of Spain arrived on 17 January 2014, the first to do it with no support or supplies, using skis where the snow was too soft. Daniel Burton of Utah arrived on 21 January. Both rode bicycles with fat tyres on a route of about 700 miles from Hercules Inlet.",
+         "Pwy arall a seiclodd i Begwn y De y tymor hwnnw?",
+         "Cyrhaeddodd Juan Menéndez Granados o Sbaen ar 17 Ionawr 2014, y cyntaf i’w wneud heb gymorth na nwyddau, gan ddefnyddio sgïau lle’r oedd yr eira’n rhy feddal. Cyrhaeddodd Daniel Burton o Utah ar 21 Ionawr. Beiciau â theiars tew oedd gan y ddau, ar lwybr o ryw 700 milltir o Hercules Inlet."),
+    ],
+}

@@ -906,6 +906,7 @@ LONG["town-cowbridge"] = dict(rich=True, en=[
     "## The grammar school",
     "Sir Edward and Sir John Stradling of St Donats founded Cowbridge Grammar School beside the church in 1608. Among its pupils were the poet Alun Lewis and the actor Anthony Hopkins, and in 1830 the Town Hall moved into the old prison.[[cite:g08-pcw-cowgrammar,pm-alew-dwb,g08-pcw-cowappraisal]]",
     "-> story-agatha-christie-wales.html | Agatha Christie in Wales",
+    "-> story-maria-leijerstam-south-pole.html | Maria Leijerstam, first to cycle to the South Pole",
 ], cy=[
     "Tref gaerog ganoloesol ym Mro Morgannwg yw’r Bont-faen, gyda phorth canoloesol, ysgol ramadeg o 1608 a siop Iolo Morganwg.[[cite:g08-coflein-cowbridge,g08-pcw-cowgrammar,lp-trefflemin-dwb]]",
     "|| Siarter bwrdeistref | 13 Mawrth 1254[[cite:g08-pcw-cowcharters]]",
@@ -920,6 +921,7 @@ LONG["town-cowbridge"] = dict(rich=True, en=[
     "## Yr ysgol ramadeg",
     "Sefydlodd Syr Edward a Syr John Stradling o Sain Dunwyd Ysgol Ramadeg y Bont-faen wrth yr eglwys yn 1608. Ymhlith ei disgyblion roedd y bardd Alun Lewis a’r actor Anthony Hopkins, ac yn 1830 symudodd Neuadd y Dref i’r hen garchar.[[cite:g08-pcw-cowgrammar,pm-alew-dwb,g08-pcw-cowappraisal]]",
     "-> story-agatha-christie-wales.html | Agatha Christie yng Nghymru",
+    "-> story-maria-leijerstam-south-pole.html | Maria Leijerstam, y gyntaf i seiclo i Begwn y De",
 ])
 
 LONG["town-barry"] = dict(rich=True, en=[
@@ -1382,6 +1384,7 @@ LONG["town-aberdare"] = dict(rich=True, en=[
     "From the poets of Duffryn to the Côr Mawr at the Crystal Palace, from the red flag at Hirwaun to the first National Eisteddfod and Tarian y Gweithiwr, Aberdare has always sung, argued and written in Welsh. It was built by iron and coal, but it was made by its people: the ironworkers and colliers, the preachers and printers, the singers and the teachers. Their voices still carry down the valley of the Cynon.",
     "-> story-nick-evans-painter.html | Nick Evans, the engine driver who painted the pit",
     "-> story-cardiff-last-trolleybus-1970.html | Cardiff’s last trolleybus, 1970",
+    "-> story-maria-leijerstam-south-pole.html | Maria Leijerstam, first to cycle to the South Pole",
 ], cy=[
     "Tyfodd Aberdâr, lle mae’r Dâr yn cwrdd â’r Cynon, ar haearn a glo yn dref o gorau, capeli a phapurau newydd Cymraeg. Cyfarfu’r Eisteddfod Genedlaethol gyntaf yn y gyfres fodern yma yn 1861.[[cite:g08-cvhs-chron,in-1819-museum]]",
     "|| Enw wedi’i gofnodi | Aberdar 1203, Aberdaar 1349, Aberdayer 1536–39, Aberdare 1578[[cite:pn-morgan-aberdar]]",
@@ -1433,6 +1436,7 @@ LONG["town-aberdare"] = dict(rich=True, en=[
     "O feirdd y Dyffryn i’r Côr Mawr yn y Palas Grisial, o’r faner goch yn Hirwaun i’r Eisteddfod Genedlaethol gyntaf a Tharian y Gweithiwr, mae Aberdâr erioed wedi canu, dadlau ac ysgrifennu yn Gymraeg. Fe’i codwyd gan haearn a glo, ond ei phobl a’i gwnaeth: y gweithwyr haearn a’r glowyr, y pregethwyr a’r argraffwyr, y cantorion a’r athrawon. Mae eu lleisiau’n dal i gario i lawr Cwm Cynon.",
     "-> story-nick-evans-painter.html | Nick Evans, y gyrrwr trên a beintiodd y pwll glo",
     "-> story-cardiff-last-trolleybus-1970.html | Bws troli olaf Caerdydd, 1970",
+    "-> story-maria-leijerstam-south-pole.html | Maria Leijerstam, y gyntaf i seiclo i Begwn y De",
 ])
 
 LONG["town-tonypandy"] = dict(rich=True, en=[
@@ -1548,6 +1552,7 @@ LONG["town-llantrisant"] = dict(rich=True, en=[
     "## The Royal Mint",
     "The newest chapter of the town’s story began in 1967. Work on the new Royal Mint at Llantrisant began in August that year, and on 17 December 1968 the Queen struck the first coins there, ready for decimal coinage.[[cite:g08-rmm-timeline]] The last coin was struck at the old Mint on Tower Hill in London on 10 November 1975, and since then the coins of the United Kingdom have been made at Llantrisant.[[cite:g08-rmm-timeline]] For many years it also made circulating coins for countries around the world, and it employed more than nine hundred people.[[cite:g08-royalmint-about]] In its annual report for 2024–25 the Mint confirmed that it had stopped making circulating coins for other countries; it still makes the circulating coins of the United Kingdom at Llantrisant.[[cite:rv8-royalmint-ar2425]]",
     "So the town of the longbowmen of Crécy now makes the money of the kingdom, and the freemen who walk their bounds every seven years march right past the Mint’s gates. Few places in Wales hold their past and their present so close together, on one small hill above the Vale. Climb it today and you can stand by the church of the three saints, look out over the Vale as Lewis did in 1849, and walk down past the Guildhall to the Bull Ring, where the story of the town is told in stone and bronze.",
+    "-> story-ice-storm-1940.html | The ice storm of 1940",
 ], cy=[
     "Saif Llantrisant, plwyf y tri sant, ar ei fryn uwchben Bro Morgannwg. Cofir ei saethwyr bwa hir o Crécy yn 1346, ceisiodd Dr William Price amlosgi ei fab bach yma yn 1884, ac ers 1968 mae’r Bathdy Brenhinol wedi bathu arian ychydig y tu allan i’r dref.[[cite:g08-bbc-freemen2024,g08-bbc-wprice,g08-rmm-timeline]]",
     "|| Siarter frenhinol | 1346[[cite:g08-bbc-bounds,g08-bbc-bounds2010]]",
@@ -1595,6 +1600,7 @@ LONG["town-llantrisant"] = dict(rich=True, en=[
     "## Y Bathdy Brenhinol",
     "Dechreuodd y bennod ddiweddaraf yn hanes y dref yn 1967. Dechreuodd y gwaith ar y Bathdy Brenhinol newydd yn Llantrisant ym mis Awst y flwyddyn honno, ac ar 17 Rhagfyr 1968 bathodd y Frenhines y darnau arian cyntaf yno, yn barod ar gyfer arian degol.[[cite:g08-rmm-timeline]] Bathwyd y darn arian olaf yn yr hen Fathdy ar Tower Hill yn Llundain ar 10 Tachwedd 1975, ac ers hynny gwneir darnau arian y Deyrnas Unedig yn Llantrisant.[[cite:g08-rmm-timeline]] Am flynyddoedd lawer bu hefyd yn gwneud darnau arian cylchrediad i wledydd ledled y byd, ac roedd yn cyflogi mwy na naw cant o bobl.[[cite:g08-royalmint-about]] Yn ei adroddiad blynyddol ar gyfer 2024–25 cadarnhaodd y Bathdy ei fod wedi rhoi’r gorau i wneud darnau arian cylchrediad i wledydd eraill; mae’n dal i wneud darnau arian cylchrediad y Deyrnas Unedig yn Llantrisant.[[cite:rv8-royalmint-ar2425]]",
     "Felly mae tref saethwyr bwa hir Crécy bellach yn gwneud arian y deyrnas, ac mae’r rhyddfreinwyr sy’n cerdded eu ffiniau bob saith mlynedd yn gorymdeithio heibio i byrth y Bathdy. Ychydig o leoedd yng Nghymru sy’n dal eu gorffennol a’u presennol mor agos at ei gilydd, ar un bryn bach uwchben y Fro. Dringwch ef heddiw a gallwch sefyll wrth eglwys y tri sant, edrych allan dros y Fro fel y gwnaeth Lewis yn 1849, a cherdded i lawr heibio i Neuadd y Dref i’r Bull Ring, lle adroddir hanes y dref mewn carreg ac efydd.",
+    "-> story-ice-storm-1940.html | Storm iâ 1940",
 ])
 
 LONG["town-mountain-ash"] = dict(rich=True, en=[
@@ -1806,6 +1812,7 @@ LONG["town-merthyr-tydfil"] = dict(rich=True, en=[
     "Joseph Parry, whose hymn tune Aberystwyth has become a classic, was born in Merthyr on 21 May 1841. John Hughes of Merthyr built ironworks in the Donets basin and the town of Hughesoffka, named after him, Samuel Griffith of Merthyr became chief justice of Queensland, and in 1900 the town sent Keir Hardie to Parliament, the first Labour member from Wales.[[cite:pi-jpar-dwb,pi-jhughes-dwb,pi-sgrif-dwb,ic-agor-time]]",
     "-> story-alan-david-actor.html | Alan David, the Merthyr actor",
     "-> story-richard-davies-actor-dowlais.html | Richard Davies, actor from Dowlais",
+    "-> story-david-jason-welsh-mother.html | David Jason’s mother from Merthyr",
 ], cy=[
     "Mae Merthyr Tudful yn cymryd ei henw oddi wrth Tudful, merch y Brenin Brychan. Gwnaeth ei phedwar gwaith haearn mawr hi’n dref fwyaf Cymru rhwng 1800 a 1860, a daeth Dowlais yn waith haearn mwyaf y byd.[[cite:g09-morgan-placenames,g09-mw-rhydycar,cadw-dowlais]]",
     "|| Gwaith Haearn Dowlais | 1759[[cite:mr-ggat]]",
@@ -1825,6 +1832,7 @@ LONG["town-merthyr-tydfil"] = dict(rich=True, en=[
     "Ganed Joseph Parry, y daeth ei emyn-dôn Aberystwyth yn glasur, ym Merthyr ar 21 Mai 1841. Cododd John Hughes o Ferthyr waith haearn ym masn Donets a thref Hughesoffka, a enwyd ar ei ôl, daeth Samuel Griffith o Ferthyr yn brif ustus Queensland, ac yn 1900 anfonodd y dref Keir Hardie i’r Senedd, yr aelod Llafur cyntaf o Gymru.[[cite:pi-jpar-dwb,pi-jhughes-dwb,pi-sgrif-dwb,ic-agor-time]]",
     "-> story-alan-david-actor.html | Alan David, yr actor o Ferthyr",
     "-> story-richard-davies-actor-dowlais.html | Richard Davies, actor o Ddowlais",
+    "-> story-david-jason-welsh-mother.html | Mam David Jason o Ferthyr",
 ])
 
 LONG["town-aberfan"] = dict(rich=True, en=[

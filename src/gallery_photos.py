@@ -2,6 +2,9 @@
 # (Welsh captions: tools/gallery_cy.json; left out: tools/gallery_skip.json).
 # id -> (Commons file name, author, licence, licence link, what it shows EN, CY, width, height)
 GALLERY = {
+    'mon-llangyfelach-tower': ('The tower of St Davids & St Cyfelachs Church (geograph 2480094).jpg', 'Chris Andrews', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The tower of the church of St David and St Cyfelach, Llangyfelach', 'Tŵr eglwys Dewi Sant a Chyfelach, Llangyfelach', 750, 1000),
+    'mon-llangennith-church': ("St Cenydd's church, Llangennith - geograph.org.uk - 4520578.jpg", 'David Gearing', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'St Cennydd’s Church, Llangennith', 'Eglwys Sant Cennydd, Llangynydd', 800, 600),
+    'mon-st-brides-major-churchyard-cross': ('Preaching cross and church in St Brides Major (geograph 6257247).jpg', 'Jaggery', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The churchyard cross and church at St Bride’s Major', 'Croes y fynwent a’r eglwys yn Saint-y-brid', 902, 1000),
     'mon-partrishow-churchyard-cross': ('Partrishow church and cross (geograph 3755882).jpg', 'Philip Halling', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The churchyard cross at Partrishow', 'Croes y fynwent ym Mhatrisio', 960, 637),
     'mon-cwmdu-church': ('St Michael from the south east - geograph.org.uk - 7988456.jpg', 'Bill Nicholls', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'St Michael’s Church, Cwmdu', 'Eglwys Sant Mihangel, Cwm-du', 960, 640),
     'mon-llanhamlach-moridic-stone': ('The Mordic Stone - geograph.org.uk - 8368059.jpg', 'Bill Nicholls', 'CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0', 'The Moridic stone in the church at Llanhamlach', 'Carreg Moridic yn eglwys Llanhamlach', 750, 1000),

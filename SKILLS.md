@@ -79,8 +79,12 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Pages a writer can't fill to 10 minutes** (27 Dec 2026): when blocked sources (NYT, Met archive, museum.wales) leave a page short, merge it at its true length and say so; never pad. maryjones.us now bot-checks scripts: read Guest's Mabinogion in Project Gutenberg 5160 instead; Bartrum's WCD full text loads from the archive.org djvu.txt address.
+- **Monument helpers use the standing brief** (27 Dec 2026): give writers `/mnt/project-files/monuments/writer-brief.md` as it is and put the night's pages, file numbers, ids and area names in each helper's task; fold any new lesson into that brief's rules (no numbered briefs).
 
 The full wording of everything below: archive from line 3938 to its end ("New skills section as of 26 December 2026"), and older sections through `notes/skills-index.md`.
+
+- **Finishing a stopped growth batch (27 Dec 2026):** a writer's untracked `src/woven_<batch>.py` survives `git checkout --detach origin/main` in its worktree, so move the worktree to the newest main, then give a new writer the old prompt plus a RESUME NOTE: check the file against the saved page_lines JSON (2,350+ words, old cites and lines kept), fix only what fails, then write the In Brief, FAQ, What's New and sources files. Yesterday's file was 40 to 540 words short on every page, so always recount.
 
 - **Fetch pictures before the build** (26 Dec 2026): list Commons file names one a line in `tools/photos_wanted.txt` (not in git) and run `python3 tools/fetch_photos.py` against the last `_site`, so the first build passes; on a 429 wait 2 minutes and retry one file. If a build stops only at the last step (shared names), check with `cd src && python3 -c "import shared_names as S; S.check('../_site')"`, but rebuild before merging: `keep_save()` runs after it.
 

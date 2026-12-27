@@ -429,6 +429,7 @@ _BY = "https://creativecommons.org/licenses/by/"
 _BYSA = "https://creativecommons.org/licenses/by-sa/"
 _PD = "https://creativecommons.org/publicdomain/mark/1.0/"
 EXTRA = {
+    "Abergynolwyn nestling in the valley - geograph.org.uk - 1921533.jpg": ("John Firth", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0", "Abergynolwyn in the Dysynni valley, the village built in the 1860s for the men of Bryn Eglwys slate quarry", "Abergynolwyn yng nghwm Dysynni, y pentref a godwyd yn y 1860au i ddynion chwarel lechi Bryneglwys"),
     "Derelict pumping engine house, The British - geograph.org.uk - 7107401.jpg": ("M J Roscoe", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0", "The derelict Cornish pumping engine house of 1845 at the British, Abersychan, built by the British Iron Company to drain its mines (February 2022)", "Tŷ injan bwmpio Cernywaidd 1845 yn y British, Abersychan, a godwyd gan y British Iron Company i sychu ei byllau (Chwefror 2022)"),
     "The old church at Vaynor - geograph.org.uk - 3718571.jpg": ("Jeremy Bolwell", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0", "The tower of the old church of St Gwynno at Vaynor, the last fragment of the medieval parish church above the Taf Fechan", "Tŵr hen eglwys Sant Gwynno yn y Faenor, darn olaf yr eglwys blwyf ganoloesol uwchben Taf Fechan"),
     "Cwmorthin Terrace (Tai Llyn) - geograph.org.uk - 6937575.jpg": ("Brian Deegan", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0", "The ruined quarrymen's homes of Cwmorthin Terrace (Tai Llyn) beside Llyn Cwmorthin, above Tanygrisiau", "Adfeilion cartrefi'r chwarelwyr yn Rhes Cwmorthin (Tai Llyn) ger Llyn Cwmorthin, uwchben Tanygrisiau"),
@@ -551,6 +552,20 @@ EXTRA = {
            "The Berwyn mountains from Foel Cwm Siân Llwyd", "Mynyddoedd y Berwyn o Foel Cwm Siân Llwyd"),
     "St Dogwells Church - geograph.org.uk - 3733447.jpg": ("Dylan Moore", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
            "The church at St Dogwells, Pembrokeshire", "Eglwys Llantydewi, Sir Benfro"),
+    "Stone Circle, Kerry Ridgeway - geograph.org.uk - 3382272.jpg": ("Chris Andrews", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+           "The stone circle on the Kerry Ridgeway", "Y cylch cerrig ar Gefnffordd Ceri"),
+    "Amlwch Port From The Headland - geograph.org.uk - 1436555.jpg": ("Whatlep", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+           "Amlwch Port from the headland", "Porth Amlwch o’r penrhyn"),
+    "Castle Square, Haverfordwest.jpg": ("Richard Kelly", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",
+           "Castle Square, Haverfordwest", "Sgwâr y Castell, Hwlffordd"),
+    "Wreckage of Vickers Wellington B.III -BK309 JN-N- (42397998030).jpg": ("Alan Wilson", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+           "The wreck of Ken Rees’s Wellington, in the museum at Sola, Norway", "Gweddillion Wellington Ken Rees, yn yr amgueddfa yn Sola, Norwy"),
+    "Hen Neuadd y Dref Merthyr.jpg": ("Robin Drayton", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+           "The old Town Hall, Merthyr Tydfil", "Hen Neuadd y Dref, Merthyr Tudful"),
+    "Aberystwyth University Old College 02.jpg": ("Jopparn", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",
+           "The Old College, Aberystwyth", "Yr Hen Goleg, Aberystwyth"),
+    "Amundsen-scott-south pole station 2007.jpg": ("Bill Spindler, U.S. Antarctic Program, National Science Foundation", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
+           "The South Pole, with its marker and flags", "Pegwn y De, â’i nod a’i faneri"),
     "Dan yr Ogof caves (9085).jpg": ("Nilfanion", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",
            "The figure of a cave diver at the water’s edge in the show caves of Dan yr Ogof", "Ffigur deifiwr ogofâu ar lan y dŵr yn ogofâu arddangos Dan yr Ogof"),
     "Hendre'r ywydd open hearth.jpg": ("Sionk", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",

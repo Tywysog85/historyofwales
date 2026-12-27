@@ -6371,3 +6371,18 @@ DC26A = {'story-plague-at-haverfordwest.html': 'Yn Hydref 1651 cyrhaeddodd y pla
          'person-elis-gruffydd.html': 'Milwr o sir y Fflint a ymunodd â garsiwn Calais yn 1529 ac a ysgrifennodd Gronicl y Chwech Oes, y gwaith naratif hiraf yn Gymraeg, sy’n cadw Hanes Taliesin.'}
 assert all(len(v) <= 65 for v in list(T26A.values()) + list(TC26A.values()))
 T.update(T26A); TC.update(TC26A); D.update(D26A); DC.update(DC26A)
+
+T27A = {'person-gilfaethwy.html': 'Gilfaethwy fab Dôn: Gwydion’s Brother in the Fourth Branch',
+        'person-glewlwyd.html': 'Glewlwyd Gafaelfawr: Arthur’s Gatekeeper in the Old Welsh Texts',
+        'person-geraint-evans.html': 'Sir Geraint Evans: Cilfynydd’s Great Figaro and Falstaff'}
+TC27A = {'person-gilfaethwy.html': 'Gilfaethwy fab Dôn: brawd Gwydion yn y Bedwaredd Gainc',
+         'person-glewlwyd.html': 'Glewlwyd Gafaelfawr: porthor Arthur yn yr hen destunau',
+         'person-geraint-evans.html': 'Syr Geraint Evans: Figaro a Falstaff Mawr Cilfynydd'}
+D27A = {'person-gilfaethwy.html': 'Gilfaethwy son of Dôn, Math’s nephew in the Fourth Branch of the Mabinogi: his love for Goewin, the war of the swine with Pryderi and three years as wild beasts.',
+        'person-glewlwyd.html': 'Glewlwyd Gafaelfawr, chief porter of Arthur’s court, in Pa Gŵr yw y Porthor? in the Black Book of Carmarthen, Culhwch and Olwen, Owain and Geraint.',
+        'person-geraint-evans.html': 'Sir Geraint Evans (1922–1992), the collier’s son from Cilfynydd who sang Figaro around the world, Falstaff at Glyndebourne from 1957, and was knighted in 1969.'}
+DC27A = {'person-gilfaethwy.html': 'Gilfaethwy fab Dôn, nai Math ym Mhedwaredd Gainc y Mabinogi: ei gariad at Goewin, rhyfel y moch â Phryderi a thair blynedd yn anifeiliaid gwyllt.',
+         'person-glewlwyd.html': 'Glewlwyd Gafaelfawr, prif borthor llys Arthur, yn Pa Gŵr yw y Porthor? yn Llyfr Du Caerfyrddin, Culhwch ac Olwen, Owain a Geraint.',
+         'person-geraint-evans.html': 'Syr Geraint Evans (1922–1992), mab y glöwr o Gilfynydd a ganodd Figaro ledled y byd a Falstaff yn Glyndebourne o 1957, ac a urddwyd yn farchog yn 1969.'}
+assert all(len(v) <= 65 for v in list(T27A.values()) + list(TC27A.values()))
+T.update(T27A); TC.update(TC27A); D.update(D27A); DC.update(DC27A)
