@@ -79,6 +79,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Old chronicles and Welsh Journals, word for word** (27 Dec 2026): the Cymraeg of Brut y Tywysogion in Peniarth 20 is typed out page by page at `rhyddiaithganoloesol.caerdydd.ac.uk/en/ms-page.php?ms=Pen20&page=292` (curl works). Welsh Journals blocks the cloud: in the PC browser fetch `/search?query=…` and read the snippets, then `iiif.llyfrgell.cymru/manifests/2.0/<issue>/manifest.json` for the page picture.
 - **Checkers catch a wrong cite as well as a wrong fact** (27 Dec): a quote or claim cited to a source that doesn't hold it gets the right cite (e.g. the Rhuddlan quote to Cadw), and a page photo reused as an in-text picture is dropped, so no FIGS hook is needed.
 - **Page ideas from a Substack** (27 Dec 2026): `<site>/sitemap.xml` lists every post; `<site>/api/v1/posts/<slug>` gives each one's date, `audience` (paid or free) and full text, no sign-in. The `archive` address now refuses `offset`. Rank by Welsh names, then check each idea against the live sitemaps and `src/`. Leads only, never a source.
 - **True facts that read as negative go to Ifan first** (27 Dec 2026): e.g. DWB's four enslaved people in Goronwy Owen's estate; Ifan said add it, one plain sourced line EN+CY, no comment.

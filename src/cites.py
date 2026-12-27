@@ -1281,6 +1281,8 @@ S.update(_COELBREN)
 from archives import CITES as _ARCHIVES  # noqa: E402  (Archives and Sources hub, src/archives.py)
 assert not set(_ARCHIVES) & set(S), "archives.py reuses source keys"
 S.update(_ARCHIVES)
+from medieval_realms import CITES as _MREALMS  # noqa: E402  (the twelve additions of 27 December 2026, src/medieval_realms.py)
+S.update(_MREALMS)
 
 
 def _proper():
