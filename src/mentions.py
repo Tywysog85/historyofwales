@@ -83,6 +83,7 @@ STORY = {
     "story-fferreg.html": {"person-caratacus.html": None},
     "story-welsh-art-of-war.html": {"person-caratacus.html": None},   # Caradog ap Gruffudd at Mynydd Carn
     "story-william-the-conqueror-and-wales.html": {"person-caratacus.html": None},   # Caradog ap Gruffudd of Gwent
+    "story-amlwch-riots-1817.html": {"person-david-jones-artist.html": None},   # David J. V. Jones, historian
     "story-bulkeley-papers-baron-hill.html": {"person-william-jones.html": None},   # a servant in the wage list of 1706
     "story-male-voice-choirs.html": {"person-caratacus.html": "person-caradog-griffith-rhys-jones.html"},
     "story-celts.html": {"person-william-jones.html": None},   # Edward Lhuyd's helper, not the mathematician

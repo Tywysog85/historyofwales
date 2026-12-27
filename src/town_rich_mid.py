@@ -166,6 +166,7 @@ LONG["town-newtown"] = dict(rich=True, en=[
     "Pryce Pryce-Jones’s catalogue of 1861 let people far from any town order Welsh flannel by post, sent out at first by coach and then by train. By 1880 he had over 100,000 customers, Queen Victoria and Florence Nightingale among them, and in 1879 he built the Royal Welsh Warehouse beside Newtown station.[[cite:g02-bbc-ppj-2020,g02-bbc-legacies-ppj,pi-ppj-dwb]]",
     "## Robert Owen",
     "Robert Owen was born in Newtown on 14 May 1771, the son of a saddler. At New Lanark he became the pioneer of factory reform, the father of distributive co-operation and the founder of nursery schools.[[cite:pi-owen-dwb]]",
+    "-> story-ice-storm-1940.html | The ice storm of 1940",
 ], cy=[
     "Llanfair-yng-Nghedewain oedd enw arall y Drenewydd. Yma y ganed Robert Owen, ac oddi yma yr anfonodd Pryce Pryce-Jones y catalogau a’i gwnaeth yn un o arloeswyr archebu drwy’r post y byd.[[cite:g02-hpn-newtown,pi-owen-dwb,g02-bbc-ppj-2020]]",
     "|| Tref farchnad | ers 1279[[cite:g02-bbc-legacies-wool]]",
@@ -181,6 +182,7 @@ LONG["town-newtown"] = dict(rich=True, en=[
     "Gadawodd catalog Pryce Pryce-Jones yn 1861 i bobl ymhell o unrhyw dref archebu gwlanen Gymreig drwy’r post, a’i chael ar y goets i ddechrau ac yna ar y trên. Erbyn 1880 roedd ganddo dros 100,000 o gwsmeriaid, y Frenhines Victoria a Florence Nightingale yn eu plith, ac yn 1879 cododd y Warws Gymreig Frenhinol ger gorsaf y Drenewydd.[[cite:g02-bbc-ppj-2020,g02-bbc-legacies-ppj,pi-ppj-dwb]]",
     "## Robert Owen",
     "Ganed Robert Owen yn y Drenewydd ar 14 Mai 1771, yn fab i gyfrwywr. Yn New Lanark daeth yn arloeswr diwygio’r ffatrïoedd, yn dad cydweithrediad dosbarthol ac yn sylfaenydd ysgolion meithrin.[[cite:pi-owen-dwb]]",
+    "-> story-ice-storm-1940.html | Storm iâ 1940",
 ])
 LONG["town-llandrindod-wells"] = dict(rich=True, en=[
     "Llandrindod grew in a short time from wild common land into a spa town of hotels and new streets, and in 2017 the Church in Wales chose its archbishop here.[[cite:g02-powys-llandrindod,g02-bbc-archbishop2017]]",
@@ -533,6 +535,7 @@ LONG["town-presteigne"] = dict(rich=True, en=[
     "The Great Sessions sat at Presteigne, and one of their most famous trials was that of Mary Morgan, a servant at Maesllwch Castle near Glasbury, whose story has been bound up with the town since her death in 1805.[[cite:g02-powys-marymorgan]]",
     "## The Judge’s Lodging",
     "The Judge’s Lodging is now an award-winning museum, where visitors step into the 1870s and the world of a most unusual household, and weddings can even be held in its court.[[cite:g02-judgeslodging]]",
+    "-> story-ice-storm-1940.html | The ice storm of 1940",
 ], cy=[
     "Roedd Llanandras yn dref y llysoedd, lle eisteddai’r Sesiwn Fawr, ac mae Llety’r Barnwr bellach yn amgueddfa sydd wedi ennill gwobrau.[[cite:g02-powys-marymorgan,g02-judgeslodging]]",
     "|| Llywelyn ap Gruffudd yn cipio Llanandras | 1262[[cite:g05-lloyd-1260]]",
@@ -546,6 +549,7 @@ LONG["town-presteigne"] = dict(rich=True, en=[
     "Eisteddai’r Sesiwn Fawr yn Llanandras, ac un o’i hachosion enwocaf oedd achos Mary Morgan, morwyn yng Nghastell Maesllwch ger y Clas-ar-Wy, y mae ei stori ynghlwm wrth y dref byth ers ei marwolaeth yn 1805.[[cite:g02-powys-marymorgan]]",
     "## Llety’r Barnwr",
     "Mae Llety’r Barnwr bellach yn amgueddfa sydd wedi ennill gwobrau, lle mae ymwelwyr yn camu i’r 1870au ac i fyd aelwyd anghyffredin iawn, a gellir hyd yn oed gynnal priodasau yn ei lys.[[cite:g02-judgeslodging]]",
+    "-> story-ice-storm-1940.html | Storm iâ 1940",
 ])
 LONG["town-rhayader"] = dict(rich=True, en=[
     "Rhayader, Rhaeadr Gwy, stands above the falls of the Wye at the gateway to the Elan valley. Its story begins with a castle of the Lord Rhys.[[cite:g02-gerald-rhayader,g02-coflein-rhayadercastle,g02-brut-rhayader,g02-powys-elan]]",
@@ -800,6 +804,7 @@ LONG["town-aberystwyth"] = dict(rich=True, en=[
     "The cliff railway up Constitution Hill opened on 1 August 1896. It cost £60,000 and climbs 400 feet, and it is the only railway of its kind built in Wales and the second longest in Britain.[[cite:g02-cadw-clifrailway]]",
     "-> story-aberystwyth-storm-1938.html | Aberystwyth’s great storm of 1938",
     "-> story-owen-edwards-s4c.html | Owen Edwards, the first Director of S4C",
+    "-> story-graham-sutton-weather.html | Graham Sutton of Cwmcarn",
 ], cy=[
     "Mae Aberystwyth, lle mae’r Rheidol a’r Ystwyth yn cyrraedd Bae Ceredigion, yn gartref i Lyfrgell Genedlaethol Cymru ac i’r coleg a dalodd pobl Cymru amdano eu hunain.[[cite:g02-aber-history,pi-sjw-dwb,g02-coflein-pendinas]]",
     "|| Bryngaer Pen Dinas | y fwyaf yng Ngheredigion[[cite:g02-coflein-pendinas]]",
@@ -824,6 +829,7 @@ LONG["town-aberystwyth"] = dict(rich=True, en=[
     "Agorodd y rheilffordd glogwyn i fyny Craig Glais ar 1 Awst 1896. Costiodd £60,000 ac mae’n dringo 400 troedfedd, a hi yw’r unig reilffordd o’i bath a godwyd yng Nghymru a’r ail hiraf ym Mhrydain.[[cite:g02-cadw-clifrailway]]",
     "-> story-aberystwyth-storm-1938.html | Storm fawr Aberystwyth, 1938",
     "-> story-owen-edwards-s4c.html | Owen Edwards, cyfarwyddwr cyntaf S4C",
+    "-> story-graham-sutton-weather.html | Graham Sutton o Gwmcarn",
 ])
 LONG["town-cardigan"] = dict(rich=True, en=[
     "Cardigan, Aberteifi, stands where the tidal Teifi parts Ceredigion from Pembrokeshire. Here the Lord Rhys rebuilt the castle in stone and held the first recorded eisteddfod.[[cite:g02-cardigancastle-history,g02-brut-cardigan]]",
@@ -1230,6 +1236,7 @@ LONG["town-haverfordwest"] = dict(rich=True, en=[
     "## People",
     "The painter Gwen John was born here in 1876, and so was the poet Waldo Williams in 1904.[[cite:pm-gj-dwb,pm-wald-dwb]] In 2019 a new primary school in the town took his name, chosen by its pupils.[[cite:g03-wt-waldo-school]]",
     "-> story-william-davies-evans-gambit.html | Captain Evans and the Evans Gambit",
+    "-> story-christian-bale-haverfordwest.html | Christian Bale and the films of Pembrokeshire",
 ], cy=[
     "Tyfodd Hwlffordd, tref sirol Sir Benfro, o amgylch ei chastell ar ben llanw’r Cleddau, a bu am ganrifoedd yn sir yn ei hawl ei hun.[[cite:g03-hwtc-about,g03-hwtc-sheriff]]",
     "|| Codi’r castell | tua 1110[[cite:g03-hwtc-about]]",
@@ -1246,6 +1253,7 @@ LONG["town-haverfordwest"] = dict(rich=True, en=[
     "## Pobl",
     "Ganed yr arlunydd Gwen John yma yn 1876, a’r bardd Waldo Williams yn 1904.[[cite:pm-gj-dwb,pm-wald-dwb]] Yn 2019 cymerodd ysgol gynradd newydd yn y dref ei enw, a ddewiswyd gan ei disgyblion.[[cite:g03-wt-waldo-school]]",
     "-> story-william-davies-evans-gambit.html | Capten Evans a Gambit Evans",
+    "-> story-christian-bale-haverfordwest.html | Christian Bale a ffilmiau Sir Benfro",
 ])
 LONG["town-fishguard"] = dict(rich=True, en=[
     "Fishguard, Abergwaun, is the town where the people of Pembrokeshire saw off the last invasion of mainland Britain in February 1797.[[cite:g03-bbc-wreck,g03-wo-tate]]",
@@ -1263,6 +1271,8 @@ LONG["town-fishguard"] = dict(rich=True, en=[
     "## The liners",
     "In the early 1900s the Great Western Railway made Fishguard a port for the Atlantic liners, the nearest British port to New York, and passengers landing here took a special train to London, 262 miles away, in under five hours.[[cite:g03-herald-fgport]]",
     "-> story-john-sparkes-comedian.html | John Sparkes, from Siadwel to Peppa Pig",
+    "-> story-christian-bale-haverfordwest.html | Christian Bale and the films of Pembrokeshire",
+    "-> story-david-jason-welsh-mother.html | David Jason’s mother from Merthyr",
 ], cy=[
     "Abergwaun yw’r dref lle gyrrodd pobl Sir Benfro y goresgyniad olaf ar dir mawr Prydain ymaith ym mis Chwefror 1797.[[cite:g03-bbc-wreck,g03-wo-tate]]",
     "|| Enw Norseg | Fiskigarðr, ‘cored bysgod’[[cite:g03-fgtc-history]]",
@@ -1279,6 +1289,8 @@ LONG["town-fishguard"] = dict(rich=True, en=[
     "## Y llongau mawr",
     "Ar ddechrau’r 1900au gwnaeth Rheilffordd y Great Western Abergwaun yn borthladd i longau mawr yr Iwerydd, y porthladd Prydeinig agosaf at Efrog Newydd, a châi teithwyr a laniai yma drên arbennig i Lundain, 262 milltir i ffwrdd, mewn llai na phum awr.[[cite:g03-herald-fgport]]",
     "-> story-john-sparkes-comedian.html | John Sparkes, o Siadwel i Peppa Pig",
+    "-> story-christian-bale-haverfordwest.html | Christian Bale a ffilmiau Sir Benfro",
+    "-> story-david-jason-welsh-mother.html | Mam David Jason o Ferthyr",
 ])
 LONG["town-tenby"] = dict(rich=True, en=[
     "Tenby, Dinbych-y-pysgod, was praised in a Welsh poem of the 800s as the fortress of the kings of Dyfed, and its medieval walls, among the most important in Britain, still ring the old town.[[cite:g03-dark-etmic,g03-cadw-tenby-walls]]",
@@ -1572,6 +1584,7 @@ LONG["town-pembroke-dock"] = dict(rich=True, en=[
     "## The Millennium Falcon",
     "In the winter of 1979 the only full-size Millennium Falcon, for The Empire Strikes Back, was built in secret in that same eastern hangar.[[cite:g13-bbc-starwars]]",
     "-> story-leslie-dilley-star-wars-oscars.html | Leslie Dilley, who won an Oscar for Star Wars",
+    "-> story-christian-bale-haverfordwest.html | Christian Bale and the films of Pembrokeshire",
 ], cy=[
     "Tyfodd Doc Penfro ger pentref pysgota Paterchurch wedi i’r Llynges Frenhinol sefydlu ei hiard longau yma yn 1814.[[cite:g03-rmg-pdock]]",
     "|| Agor yr iard longau | 1814[[cite:g03-rmg-pdock]]",
@@ -1588,6 +1601,7 @@ LONG["town-pembroke-dock"] = dict(rich=True, en=[
     "## Y Millennium Falcon",
     "Yng ngaeaf 1979 adeiladwyd yr unig Millennium Falcon maint llawn, ar gyfer The Empire Strikes Back, yn gyfrinachol yn yr un hangar dwyreiniol hwnnw.[[cite:g13-bbc-starwars]]",
     "-> story-leslie-dilley-star-wars-oscars.html | Leslie Dilley, a enillodd Oscar am Star Wars",
+    "-> story-christian-bale-haverfordwest.html | Christian Bale a ffilmiau Sir Benfro",
 ])
 LONG["town-neyland"] = dict(rich=True, en=[
     "Neyland, once called New Milford, grew up where Brunel brought the railway to the waters of Milford Haven in 1856, and he is counted the founder of the town.[[cite:g03-neyland-history]]",

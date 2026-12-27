@@ -77,6 +77,7 @@ LONG["town-beaumaris"] = dict(rich=True, en=[
     "In 1403 the men of Owain Glyndŵr took Biwmares and held it for two years. Afterwards the town and its port were the centre of the money and the shipping of Môn until the 1600s.[[cite:lp-beaumaris-coflein]]",
     "## Visiting",
     "The castle, now a World Heritage Site, stands beside the town.[[cite:mc-castles-unesco,lp-beaumaris-coflein]] Opposite it stands the courthouse of 1614, an assize court until 1971 and now a museum, and by 1849 the town council had built a fine pier for the steamers.[[cite:g23-cadw-beaumaris-court,g23-lewis-beaumaris]] The church was built about 1330 for the borough founded in 1296; its choir stalls of about 1500, with nineteen misericords, came probably from Llanfaes Priory, and in its porch lies the stone coffin of Siwan, daughter of King John and wife of Llywelyn the Great, rescued from Llan-faes to Baron Hill in 1808 before it came to the church; a tablet in the chancel remembers David Hughes, who founded the town’s first school in 1603.[[cite:g23-cadw-beaumaris-church]]",
+    "-> story-amlwch-riots-1817.html | The Amlwch riots of 1817",
 ], cy=[
     "Saif Biwmares ar Fôn ar lan Afon Menai. Filltir i ffwrdd roedd Llan-faes, porthladd prysur dan Lywelyn Fawr, a roddodd ei wraig Siwan i orwedd yno, a daeth y dref a dyfodd wrth y castell newydd yn dref bwysicaf yr ynys.[[cite:g23-cadw-more-beaumaris,dwb-siwan]]",
     "|| Enw | O beau mareys, ‘y gors hardd’[[cite:g05-cadw-beaumaris-visit]]",
@@ -90,6 +91,7 @@ LONG["town-beaumaris"] = dict(rich=True, en=[
     "Yn 1403 cipiodd gwŷr Owain Glyndŵr Fiwmares a’i dal am ddwy flynedd. Wedi hynny bu’r dref a’i phorthladd yn ganolfan arian a llongau Môn hyd y 1600au.[[cite:lp-beaumaris-coflein]]",
     "## Ymweld",
     "Saif y castell, sydd bellach yn Safle Treftadaeth y Byd, ger y dref.[[cite:mc-castles-unesco,lp-beaumaris-coflein]] Gyferbyn ag ef saif llys barn 1614, llys y sesiwn fawr hyd 1971 ac amgueddfa heddiw, ac erbyn 1849 roedd y cyngor tref wedi codi pier gwych i’r llongau stêm.[[cite:g23-cadw-beaumaris-court,g23-lewis-beaumaris]] Codwyd yr eglwys tua 1330 i’r fwrdeistref a sefydlwyd yn 1296; daeth ei seddau côr o tua 1500, gyda phedwar ar bymtheg o fisericordiau, o Briordy Llan-faes yn ôl pob tebyg, ac yn ei phorth gorwedd arch garreg Siwan, merch y Brenin John a gwraig Llywelyn Fawr, a achubwyd o Lan-faes i Baron Hill yn 1808 cyn dod i’r eglwys; mae llechen yn y gangell yn cofio David Hughes, a sefydlodd ysgol gyntaf y dref yn 1603.[[cite:g23-cadw-beaumaris-church]]",
+    "-> story-amlwch-riots-1817.html | Terfysg Amlwch 1817",
 ])
 
 LONG["town-llangefni"] = dict(rich=True, en=[
@@ -133,6 +135,7 @@ LONG["town-amlwch"] = dict(rich=True, en=[
     "Thomas Williams, called Twm Chwarae Teg, ‘Tom Fairplay’, in the Anglesey countryside, ran the mines and built one business from the mine to the market, with smelting furnaces at Amlwch, mills near Holywell and a fleet of ships sailing from Amlwch port. Parys copper sheathed Nelson’s men-of-war, the mines struck their own coins, and by 1800 half the copper industry was in his hands.[[cite:pv-twll-dwb,g12-bbc-parys-nw]]",
     "## The port and the town",
     "A new pier and quay were built at Amlwch Port by 1785, and an Act of Parliament of 1793 allowed the harbour to be deepened and widened. Shipbuilders, breweries and chemical works grew up around the port, and the church of St Eleth was built in 1800 for the growing town.[[cite:cu-graces-parys,g12-bbc-parys-nw,g12-bbc-parys-hh,g23-lewis-amlwch]]",
+    "-> story-amlwch-riots-1817.html | The Amlwch riots of 1817",
 ], cy=[
     "Tyfodd Amlwch, ar arfordir gogleddol Môn, o bentrefan pysgotwyr gyda chopr Mynydd Parys. Yn yr 1780au arweiniai’r mwyngloddiau uwchben y dref farchnadoedd copr y byd, ac erbyn diwedd y ganrif honno cynhyrchai Parys fwy o gopr na holl fwyngloddiau eraill y deyrnas gyda’i gilydd.[[cite:g23-lewis-amlwch,g12-bbc-parys-hh]]",
     "|| Deddf yr harbwr | 1793[[cite:g23-lewis-amlwch,g12-bbc-parys-nw]]",
@@ -146,6 +149,7 @@ LONG["town-amlwch"] = dict(rich=True, en=[
     "Rhedodd Thomas Williams, Twm Chwarae Teg i bobl cefn gwlad Môn, y mwyngloddiau a chreu un busnes o’r mwynglawdd i’r farchnad, gyda ffwrneisi toddi yn Amlwch, melinau ger Treffynnon a llynges o longau’n hwylio o borthladd Amlwch. Gorchuddiai copr Parys longau rhyfel Nelson, bathodd y mwyngloddiau eu harian eu hunain, ac erbyn 1800 roedd hanner y diwydiant copr yn ei ddwylo.[[cite:pv-twll-dwb,g12-bbc-parys-nw]]",
     "## Y porthladd a’r dref",
     "Codwyd pier a cheiau newydd ym Mhorth Amlwch erbyn 1785, a chaniataodd Deddf Seneddol 1793 ddyfnhau a lledu’r harbwr. Tyfodd adeiladwyr llongau, bragdai a gweithfeydd cemegol o amgylch y porthladd, a chodwyd eglwys Sant Eleth yn 1800 ar gyfer y dref a oedd yn tyfu.[[cite:cu-graces-parys,g12-bbc-parys-nw,g12-bbc-parys-hh,g23-lewis-amlwch]]",
+    "-> story-amlwch-riots-1817.html | Terfysg Amlwch 1817",
 ])
 
 LONG["town-aberffraw"] = dict(rich=True, en=[
@@ -1512,6 +1516,7 @@ LONG["town-wrexham"] = dict(rich=True, en=[
     "On 1 September 2022, in the year of the Platinum Jubilee, Wrexham became a city, the seventh in Wales beside Cardiff, Swansea, Newport, Bangor, St Davids and St Asaph. In December the King came to St Giles’ to mark the honour formally, and wished the new city ‘llongyfarchiadau’.[[cite:g24-wxm-city,g24-royal-wrexham]]",
     "## Visiting",
     "Among the older buildings are the timber-framed houses of Church Street, dated 1681, two houses of the 1500s on Town Hill, and the Wynnstay Arms in Yorke Street, of the mid-1700s. The National Eisteddfod came to Wrexham in 1888, 1912, 1933, 1977, 2011 and 2025.[[cite:g24-cpat-wrexham,g24-eisteddfod-places]]",
+    "-> story-ken-rees-great-escape.html | Ken Rees and the Great Escape",
 ], cy=[
     "Tyfodd Wrecsam yn dref farchnad yng nghanol arglwyddiaeth Brwmffild ac Iâl. Galwodd yr hanesydd Derrick Pratt hi’n ‘aderyn prin’, tref Gymreig a dyfodd ohoni ei hun, ac mae eglwys ogoneddus San Silyn yn dal i godi uwch ei phen.[[cite:g24-cpat-wrexham]]",
     "|| Enw | ‘Dôl afon Wryhtel’ yn ôl pob tebyg[[cite:g24-cpat-wrexham]]",
@@ -1532,6 +1537,7 @@ LONG["town-wrexham"] = dict(rich=True, en=[
     "Ar 1 Medi 2022, ym mlwyddyn y Jiwbilî Platinwm, daeth Wrecsam yn ddinas, y seithfed yng Nghymru gyda Chaerdydd, Abertawe, Casnewydd, Bangor, Tyddewi a Llanelwy. Ym mis Rhagfyr daeth y Brenin i San Silyn i nodi’r anrhydedd yn ffurfiol, a dymuno ‘llongyfarchiadau’ i’r ddinas newydd.[[cite:g24-wxm-city,g24-royal-wrexham]]",
     "## Ymweld",
     "Ymhlith yr adeiladau hŷn mae tai ffrâm bren Stryt yr Eglwys, a ddyddiwyd 1681, dau dŷ o’r 1500au ar Town Hill, a’r Wynnstay Arms yn Stryt Yorke, o ganol y 1700au. Daeth yr Eisteddfod Genedlaethol i Wrecsam yn 1888, 1912, 1933, 1977, 2011 a 2025.[[cite:g24-cpat-wrexham,g24-eisteddfod-places]]",
+    "-> story-ken-rees-great-escape.html | Ken Rees a’r Dihangiad Mawr",
 ])
 
 LONG["town-rhyl"] = dict(rich=True, en=[
@@ -1992,6 +1998,7 @@ LONG["town-ruabon"] = dict(rich=True, en=[
     "Samuel Lewis wrote that Ruabon owed its first prosperity to Wynnstay and its later importance to the ironstone and coal that abound in the parish. A brick-making industry grew up with the collieries in the 19th century and lasted well into the 20th. From the mid-1800s until 2008 the Wrexham district, nicknamed ‘Terracottapolis’, was known the world over for its red bricks, tiles and terracotta, and the name of Dennis of Ruabon is still known across the country. The Pierhead in Cardiff Bay, opened in 1897, is built of J. C. Edwards’ Ruabon terracotta.[[cite:g24-lewis-ruabon,g24-cpat-ruabon,g24-wxm-terracotta,g24-senedd-pierhead]]",
     "## The Football Association of Wales",
     "In May 1876 a meeting in the ballroom of the Wynnstay Arms at Ruabon agreed the name ‘Football Association of Wales’ and drew up its constitution. The talk ran so late that the policeman called time, but Sir Watkin Williams-Wynn, the local magistrate and member of Parliament, opened the court next door and extended the hotel’s hours. Llewelyn Kenrick became the first chairman and honorary secretary.[[cite:g24-hof-faw]]",
+    "-> story-ken-rees-great-escape.html | Ken Rees and the Great Escape",
 ], cy=[
     "Daw enw Rhiwabon o ‘fryn Mabon’, ac mae’r pentref rhwng Clawdd Offa i’r gorllewin a Chlawdd Wat i’r dwyrain. Gwnaeth rhyfelwr-fardd, telynor, pregethwr a hanesydd i gyd eu henw yma.[[cite:g24-cpat-ruabon,pv-parry-dwb,pt-apjohn-dwb,g24-dwb-powel]]",
     "|| Enw Cymraeg | Rhiwabon, ‘bryn Mabon’[[cite:g24-cpat-ruabon]]",
@@ -2011,6 +2018,7 @@ LONG["town-ruabon"] = dict(rich=True, en=[
     "Ysgrifennodd Samuel Lewis mai i Wynnstay y mae Rhiwabon yn ddyledus am ei llwyddiant cyntaf, ac i’r mwyn haearn a’r glo sy’n doreithiog yn y plwyf am ei phwysigrwydd diweddarach. Tyfodd diwydiant gwneud brics gyda’r glofeydd yn y 19eg ganrif, gan barhau ymhell i’r 20fed. O ganol y 1800au hyd 2008 roedd ardal Wrecsam, a’i llysenw ‘Terracottapolis’, yn enwog drwy’r byd am ei brics coch, ei theils a’i therracota, ac mae enw Dennis Rhiwabon yn dal yn adnabyddus ledled y wlad. Mae’r Pierhead ym Mae Caerdydd, a agorodd yn 1897, wedi’i godi o derracota Rhiwabon J. C. Edwards.[[cite:g24-lewis-ruabon,g24-cpat-ruabon,g24-wxm-terracotta,g24-senedd-pierhead]]",
     "## Cymdeithas Bêl-droed Cymru",
     "Ym mis Mai 1876 cytunodd cyfarfod yn ystafell ddawns y Wynnstay Arms yn Rhiwabon ar yr enw ‘Football Association of Wales’ a llunio’i chyfansoddiad. Aeth y siarad mor hwyr nes i’r plismon alw amser, ond agorodd Syr Watkin Williams-Wynn, ynad ac aelod seneddol yr ardal, y llys drws nesaf ac estyn oriau’r gwesty. Daeth Llewelyn Kenrick yn gadeirydd ac ysgrifennydd mygedol cyntaf.[[cite:g24-hof-faw]]",
+    "-> story-ken-rees-great-escape.html | Ken Rees a’r Dihangiad Mawr",
 ])
 LONG["town-overton-on-dee"] = dict(rich=True, en=[
     "Overton, Owrtyn, stands on high ground above the Dee in Maelor Saesneg, and its churchyard is ringed by yews of great age. It is a small place today, but it was a borough of Edward I, the seat of the old hundred of Maelor, and the home of one of the Seven Wonders of Wales.[[cite:g24-lewis-overton,g24-cpat-overton]]",

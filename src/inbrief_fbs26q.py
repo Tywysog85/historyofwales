@@ -1,0 +1,13 @@
+"""In Brief boxes for the ice storm of 1940 and the Amlwch riots of 1817."""
+BRIEF = {
+    "story-ice-storm-1940.html": dict(
+        en="On the night of 27 January 1940 rain fell on frozen Wales and turned to ice on everything it touched. In the Post Office region that took in Wales and the border counties, 1,500 telephone poles broke and 190 exchanges were cut off, and the men who went out to mend the lines found birds frozen to death in the trees. A belt of forest from Aberystwyth across mid Wales was smashed, with Kerry and Radnor among the worst. In wartime the newspapers did not say how bad it had been until six weeks later.",
+        cy="Ar noson 27 Ionawr 1940 disgynnodd glaw ar Gymru rewedig a throi’n iâ ar bopeth a gyffyrddodd. Yn rhanbarth Swyddfa’r Post a gynhwysai Gymru a’r gororau torrodd 1,500 o bolion ffôn ac ynyswyd 190 o gyfnewidfeydd, a chafodd y dynion a aeth allan i drwsio’r llinellau adar wedi rhewi i farwolaeth yn y coed. Malwyd llain o goedwig o Aberystwyth ar draws y canolbarth, a Cheri a Maesyfed ymhlith y gwaethaf. Adeg rhyfel oedd hi, ac ni ddywedodd y papurau newydd mor ddrwg y bu tan chwe wythnos yn ddiweddarach.",
+        about=dict(jobTitle=None, events=[("The great ice storm of January 1940", "1940-01-27", "Wales")],
+                   alternateName=["Ice storm of 1940", "Glazed frost of January 1940", "Silver thaw of 1940", "Storm iâ 1940"], homeLocation=None)),
+    "story-amlwch-riots-1817.html": dict(
+        en="On 28 January 1817, in the hungry winter after the year without a summer, the people of Amlwch took the rudder off the Wellington, a ship loaded with oats and oatmeal for Liverpool, and hid it at Llanwenllwyfo church. For four weeks the town was in their hands. The magistrates swore in thirty special constables, and the crowd pelted them with stones and slag. It ended when 164 soldiers came from Dublin. Three people were found guilty at the spring assizes and two were acquitted.",
+        cy="Ar 28 Ionawr 1817, yn y gaeaf newynog wedi’r flwyddyn heb haf, tynnodd pobl Amlwch y llyw oddi ar y Wellington, llong yn llwythog o geirch a blawd ceirch i Lerpwl, a’i guddio yn eglwys Llanwenllwyfo. Am bedair wythnos roedd y dref yn eu dwylo. Tyngodd yr ynadon lw deg ar hugain o gwnstabliaid arbennig, a pheltiodd y dyrfa hwy â cherrig a slag. Daeth i ben pan ddaeth 164 o filwyr o Ddulyn. Cafwyd tri’n euog ym mrawdlys y gwanwyn, a dau’n ddieuog.",
+        about=dict(jobTitle=None, events=[("The Amlwch riots", "1817-01-28", "Amlwch")],
+                   alternateName=["Amlwch corn riots", "Amlwch food riots of 1817", "Terfysg Amlwch 1817"], homeLocation=None)),
+}
