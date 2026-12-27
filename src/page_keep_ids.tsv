@@ -1009,6 +1009,7 @@ cy/erthyglau/gorsafoedd-coll-cymru	s03965a2a s20c312aa s217718f7 s27660b04 s2e35
 cy/erthyglau/graham-sutton-tywydd	p3a9c15c8 p43a38ce6 s045a46f5 s313d36da s5c82a648 s69aee5ab s80f95719 sbfa7aefb scfb5b1b7 sea10bec8 sf3bd1827
 cy/erthyglau/griffith-park-griffith-j-griffith	pa78dedc4 pb1e30321 pffbc1ca6 s2c5064f0 s35050cfc s455b1409 s481e4757 s630d990c s6a237807 s7b39f676 s7f4a9d10 s86f3ed12 s902b8e72 sabbe8994 sb94c6aea sbf2ffc84 sd1ca3f6a sd435e37c se964a729 sef67668f
 cy/erthyglau/grindell-matthews-tor-clawdd	p105ba0e4 p9b11a19f pa9f14605 s00c30942 s05067b15 s05db5317 s064611cb s12de0a2b s1ff48338 s20855d9e s2e7085d3 s4205bd22 s59777a6f s7171d9bf s7d0f6561 s7dbed266 s85f6d374 s896259f2 sbb8ed417 sbe67d080 scb8cd195 sdb370858 sfda5f992
+cy/erthyglau/gwaith-brics-porth-wen	s056ed319 s150153a6 s191226bc s2c8770e2 s55196b1e s5e01e30b s6febd5b1 s81867997 s89272601 sae93c0e5 scb04b4fe
 cy/erthyglau/gwaith-gwifrau-tyndyrn	s18c60f87 s1e5eaad4 s312cd3f6 s3f1f2d80 s407ed821 s42fced6b s5f3d18ed s79703720 s80206fc2 s93edbd12 sc76f2c8a scf3edb11 sfabdfe0d sfae8d678 sfe0bb244
 cy/erthyglau/gwaith-haearn-clydach	p102545a2 p7c102560 s19c04a4d s404c560b s46fcb11c s5c00d460 s674246c8 s742643c2 s77b51a8a saec23fb8 se6382725
 cy/erthyglau/gweirydd	p797b79aa pa3e70b80 pd958c2d0 s00e1a396 s0610289e s11e7bfb5 s3232d8b7 s5e933fbf s6bc4a3cd sc0e92f4f sd9d3fd53
@@ -1120,6 +1121,7 @@ cy/erthyglau/meredith-jones-mapiwr-aberhonddu	p7a5e124a padd153f8 pd958c2d0 s325
 cy/erthyglau/merthyr-a-dowlais-yn-1849	p102545a2 p9287e372 s091ad195 s323c4fa4 s4432ef00 s48513920 s56428dff s7f943982 s9136112c s9a8bdee3 sbf8bb2ca sd412a9eb seeed131d
 cy/erthyglau/merthyr-rising	p45873bb5 p5190e4c6 p5d482368 p6b366228 p87fc8292 p8f886e4d p99373ddb pf486af7a s04cb5bb8 s04dde6b5 s09eecaf3 s1439f925 s1a918253 s1e445b0d s20558577 s23fcd604 s301e75e9 s39819159 s49c3441d s4a3699b9 s4ead07cb s5738c285 s5e983d02 s5ecdbfab s6ce20f54 s7222bd93 s72d4e843 s83e85973 s87b52d4d s9472fec2 sa1cc7ba5 sa559906a sa674fdf0 sadc1aa08 sb710746a sc153a8df sc249867c sce6acb76 scffd52c2 sd7925dbc sd8ac73bd sdd474116 se54225f7 sf68de55c sf7d31941 sf9e1a517
 cy/erthyglau/miles-o-gaerloyw	p04a4eea7 p1403dd1c pf2e0ed07 s0478ce25 s11f26f5e s1b33e792 s1e8eee92 s233ad086 s32fc7f98 s4fbb1274 sa1f1a091 sca9b104a sec3df8aa sf08fac78 sf8cfd2dc
+cy/erthyglau/moel-famau-twr-y-jiwbili	s142482e9 s341ee357 s47c76bd6 s4895290b s4b030126 s6026bd85 s6a8ea633 s9196afb9 s95eefe07 sbfbc2779 scbb36e74 scedced08 sd972463c se2e2cdb0 sf14e52f8
 cy/erthyglau/mwynglawdd	s1eac8efc s23c5fe70 s3b4cecd0 s3c246601 s40292f6f s4b109a7f s502ab963 s58de357d s5ffbf7b0 s601cf557 s648e3cea s75a5b59a s7ba41c6f s85fdab9d s8a16d0f8 s973e9707 s99c6b87e sb42b3df7 sb791fdd8 sca301e1e se2847477 se6470de5 se8c8950d sece73919 sf8c172a1
 cy/erthyglau/mynwent-llancatal	p0ad082b8 p18a13a43 p372c20d0 p8add9c80 s4cd4c892 s83c24317 s95ca161b sa9b56ec9
 cy/erthyglau/mynydd-berwyn-1974	pa1775c08 pb92be9eb pea315840 s011b4977 s1fc3f39a s23689c93 s3bded863 s4ca4f09a s53f5f188 s6dca819a sa491b6a1 sc9149946 sccc14040 sdfa93e3e sf7b09378
@@ -4923,6 +4925,7 @@ en/long-reads/mid-wales-railway	s0a29ca75 s2cc2f99e s3a459127 s3c8d5a0c s458d6dd
 en/long-reads/miles-of-gloucester	p04a4eea7 p1403dd1c pf2e0ed07 s0478ce25 s11f26f5e s1b33e792 s1e8eee92 s233ad086 s32fc7f98 s4fbb1274 sa1f1a091 sca9b104a sec3df8aa sf08fac78 sf8cfd2dc
 en/long-reads/minera-lead-mountain	s1eac8efc s23c5fe70 s3b4cecd0 s3c246601 s40292f6f s4b109a7f s502ab963 s58de357d s5ffbf7b0 s601cf557 s648e3cea s75a5b59a s7ba41c6f s85fdab9d s8a16d0f8 s973e9707 s99c6b87e sb42b3df7 sb791fdd8 sca301e1e se2847477 se6470de5 se8c8950d sece73919 sf8c172a1
 en/long-reads/moated-manor-sites	p079a37ce p5be17d82 s316769fd s32553153 s348156e3 s3f0648ee s63cff6a4 sc275e997 sc6e7591e sf7e736fb
+en/long-reads/moel-famau-jubilee-tower	s142482e9 s341ee357 s47c76bd6 s4895290b s4b030126 s6026bd85 s6a8ea633 s9196afb9 s95eefe07 sbfbc2779 scbb36e74 scedced08 sd972463c se2e2cdb0 sf14e52f8
 en/long-reads/monkton-priory-pembroke	p3b251bfc p717917f4 pc1034e0d pf004aaa1 s0b12b6ea s0d900b72 s1e3f468c s6727cab0 s692bb78f s6df9ab07 s76329699 s7be7964a s9029f6d7 sa13c89df sdff1f464 se7a64b1f sf2f76f0c sf55e5c6f sf5b41b76
 en/long-reads/morgan-norman-era	p30c3aebb p3a48de9c p7b6a7729 p7be9bce5 p886dc333 p8c8b1e7c pbf729bff pd991de15 s035c17d9 s0d4ce57e s1c55b933 s29e2194b s559ad996 s630cbcf9 s74ae5255 s89418fbc sbc94bea1 sfc3f1859
 en/long-reads/morgan-saxon-wars	p1b89e570 p1b902c9d p1ee61c3c p2259c93b p478ddf37 s0d7058af s306348a5 s3e3313d9 s6aeb0da2 sa4d8803c sd30da3e1 secf92f22 sf7b816d3 sfc13a2af sfd076f6e
@@ -4964,6 +4967,7 @@ en/long-reads/plague-at-haverfordwest	pc9503eca pcd50d5a5 s0aa4d081 s0d378d94 s1
 en/long-reads/poets-of-brycheiniog	p079a37ce p09d0b4e1 p7a5e124a s01a6ea73 s04d2cddc s05435665 s074cca9e s0b2deb0b s139c2284 s4400d945 s488e069f s6ebb7a23 sa5b590f1 sdfa9fa06 sf4d6b3e6
 en/long-reads/point-of-ayr-talacre	s0342051c s17af3a5e s1f716584 s21b7aa91 s33bfcfc8 s34e9e601 s3b9de553 s3cc24af8 s4e870023 s5e4fe2b1 s619ca6d6 s71ee2c34 s762b64e1 s7aa51685 s80509177 s849ef6a2 sabb47555 sbe7b8bd5 sdb836521 sdf7d0ba4 se8b5df60 sfe40bfab sff83b950
 en/long-reads/pontypool-folly	s0476e07c s0baccace s1d98872c s2567e759 s379495d8 s5b555482 s73c99d2e sa44abab2 sb2998c20 sbbe1dce6 sf4c61b3c sfec72e7e
+en/long-reads/porth-wen-brickworks	s056ed319 s150153a6 s191226bc s2c8770e2 s55196b1e s5e01e30b s6febd5b1 s81867997 s89272601 sae93c0e5 scb04b4fe
 en/long-reads/prisoners-of-war-in-wales	p5f22ced2 s143e300c s17a4f4e1 s3417e215 s38ae2edb s3bd68734 s3ed80e2e s4c242532 s5189293a s5aabfa5e s63a2d785 s76c1712d s8f745053 s99b853ba s9c187c9f sa1f1481a sb04eb8ba sb86ae8ff sbd297bf7 sc0addad0 sc47b2891 scb750304 sd03cbc9e se5094023 se881385f seefaf0f7
 en/long-reads/protest	s04dde6b5 s18383edc s21bcd2e3 s28445449 s30e3f82a s49c3441d s4a3699b9 s506ddd2b s5c58b318 s5ecdbfab s62b1dde7 s6af38f3b s7b533c7a s7d2eb4b7 s8d402295 s9786e906 s99f131bc sa674fdf0 saa99de3d sb710746a sc0bad237 sc153a8df sc3674430 sc9005a96 scb8865be sd43bd8e8 sd43f046d sdd8fecba se2434ad8 sf1059fcb sf33bd38d
 en/long-reads/pryces-of-gunley	p4904cbfc pcf567207 pdb78b830 s0bf53e92 s19c207d0 s1f468421 s40342988 s5fc0e1a0 s97b71c07 sd870c774 sdfc19575
