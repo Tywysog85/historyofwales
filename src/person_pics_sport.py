@@ -243,6 +243,8 @@ PICS = {
 
 
 AT = {  # (person id, Commons file) -> a phrase from the English text the picture belongs beside (see place())
+    ('geraint-thomas', 'Geraint Thomas Homecoming after Tour de France 2018 Geraint Thomas, Digwyddiad i’w Croesawu Gartref ar ôl Tour de France 2018 (53271197857).jpg'):
+        'Wales welcomed him home on 9 August 2018',
     ('alun-wyn-jones', 'Alun Wyn Jones 2008 (cropped).jpg'):
         'He played his first game for the Ospreys in September 2005',
     ('jpr-williams', 'The British Lions team lifts the trophy after beating the French team in Mont de Marsan JPR Williams extrem left.jpg'):
