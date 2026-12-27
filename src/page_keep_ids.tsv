@@ -2380,20 +2380,20 @@ cy/pobl/gillian-clarke	pb08b9706 pb4328f01 pe881b841 s01edfdb1 s0b8b3043 s119cf1
 cy/pobl/glewlwyd	p09d0b4e1 p5efb4a5e p66055dc6 p797b79aa s0a3c64b8 s0f78cfae s3b78994d s44721a81 s64691647 s732cb387 s8ed93b09 s9dc96859 sbcedf045 scadc76ca scc9d5cd5 sd8781161 sf7ae22bf
 cy/pobl/glyn-jones	p10220155 p1a8cd857 pca8eecba s075cca42 s5f479b09 s7d235eb3
 cy/pobl/glywys-cernyw	p06ce0bff p372c20d0 s842682f4 s8bfbef63 s8cc1acfc sa4aba44e sa9719a7a sac8f72dc sbb2b0f24 sc5b825b7
-cy/pobl/gnawan	s02a4ff44 s1c8115b7 s44218dea s5fb974a5 s742df2d4
-cy/pobl/goewin	p8763df95 s122e3cc4 s22003a83 scd1398d7 sd47e8e54 sd683be30 sfdd2fa02
-cy/pobl/gofan	p9c0a899e s0d46e6da s1996648f s32be0d6a s404fe0ed s4ecd1fd4 s5d97ba75 s5d9bafdd s86c1db8b sa2c775cf sd179dec6
-cy/pobl/gofor	s004456d0 s15819dbb s6d607a4b saa501054 sba282de2 sd2890b7b sf45fc91b sff5e4b99
+cy/pobl/gnawan	p572fd628 p7c01806d s02a4ff44 s1c8115b7 s44218dea s5fb974a5 s742df2d4
+cy/pobl/goewin	p0bb34ad5 p51753dfc p8763df95 s07da2ef7 s122e3cc4 s22003a83 s38e3b476 scd1398d7 sd47e8e54 sd683be30 sfdd2fa02
+cy/pobl/gofan	p12e46e83 p9c0a899e pe0b691a9 s0d46e6da s1996648f s32be0d6a s404fe0ed s4ecd1fd4 s5d97ba75 s5d9bafdd s86c1db8b sa2c775cf sd179dec6
+cy/pobl/gofor	p572fd628 pee799f6d s004456d0 s15819dbb s38e3b476 s6d607a4b saa501054 sba282de2 sd2890b7b sf45fc91b sff5e4b99
 cy/pobl/gogfran-gawr	p55bb4191 p79c098a0 p90e806f3 s172cd21b s197a54ca s3c9a4022 s4cbf1503 s5e3ad0d6 s7a13ed69 sa97e2a57 se6cbcb0d sf042c295
 cy/pobl/gormant	p0ade56a3 p5efb4a5e pef0775d7 s0ad190a0 s1e244dff s83afc127 s94a7a53a sa1bea360 sa5456b29 sc2ee9bbd se1cff817 sf71c69a4
-cy/pobl/goronwy-owen	p3c387eca s5264daac sbd2f23c9 sf8a6617c
-cy/pobl/goscombe-john	p044388c7 s051e8d29 s07130a5e s07802fbd s333a0b66 s33f12198 s44fcdc05 s4967b772 s4b750e44 s50cd102a s540ddff0 s5bc49fb7 s672a0088 s90866ea8 sa9fd4b45 sb34dcd57 sc8460d25 sd1ef6f51 sd4267396 sf69c9b30
+cy/pobl/goronwy-owen	p1b89e570 p3c387eca pafaef594 s02909abb s5264daac sbd2f23c9 sded2e2b8 sf8a6617c
+cy/pobl/goscombe-john	p044388c7 p38ee7103 p8539f07d pe62d4118 s051e8d29 s07130a5e s07802fbd s295b7bfd s333a0b66 s33f12198 s44fcdc05 s4967b772 s4b750e44 s50cd102a s540ddff0 s5bc49fb7 s5cbcfa0c s672a0088 s90866ea8 sa9fd4b45 sb34dcd57 sc002d71d sc394dcd3 sc8460d25 sd1ef6f51 sd4267396 sf69c9b30 sfaab2d56
 cy/pobl/grace-williams	p407a6791 pc20fb569 pccc7dd0f s1b7d7a74 s354a87cd s437e7aa6 s4e4bfe38 s5a54a691 sa8f1c2ec saaad0d50 sbac2f69e sbe92bbd5 sc0d7598f sead41b69 sfc473efe
 cy/pobl/gredfyw	s1c8709c2 s6b723e5c s904a5260 sc7e1d23a
 cy/pobl/gredifael	s0eb4c1db s4d5ea935 s4eeaa71b s55d34a0f s7176c821 s727b3ff1 s73c52df7 s86219c45 s8754d57e s8c0e4cf9 s93f2b3db s9565d58a sa48e818a sb8d06e32 sc0961f5f scbd2233c scd6b46a2 sd7f7b657 sd877ec56 sddad1464 se52cb7f6
-cy/pobl/griffith-john	pe04fdad7 s0cc5662f s2c4401ea s36eb6ab9 s4abfc792 s803f856b s80ebc624 s99c92a7e sb73a67e9 sbf40f9ab sca991a42 sfc7969d0
-cy/pobl/griffith-jones	pf467f325 s092ffec2 s114bb8e5 s6aef8b3e s6fb395b6 s7f295715 s9caa89c2 sb9e96411 sce9dab17 sef1c30e0
-cy/pobl/gronw-pebr	p8763df95 s22003a83 s22bc4b26 s327d72a6 s3ee101b2 s43e00804 s5499a5e4 s6236f7a8 s8749f9bd s881c733a sb498c888 sd581cab5 sedca585f sfa41549e
+cy/pobl/griffith-john	p17df76c7 p231a1eec p6e6c81bf pe04fdad7 s0cc5662f s1bc16a0d s2c4401ea s36eb6ab9 s3c1cd1be s4abfc792 s5833851d s803f856b s80ebc624 s99c92a7e s9fbdda65 sa5d18faf sb73a67e9 sbf40f9ab sca991a42 sd02090fd sfc7969d0
+cy/pobl/griffith-jones	p231a1eec pe3a61006 pf467f325 s092ffec2 s0bdab38c s114bb8e5 s60bfdabf s6aef8b3e s6c2c7cb8 s6fb395b6 s7f295715 s9caa89c2 sb9e96411 sbf4c4b47 sce9dab17 sef1c30e0
+cy/pobl/gronw-pebr	p1e3d6b93 p66055dc6 p8763df95 pc152b8cf s22003a83 s22bc4b26 s327d72a6 s3ee101b2 s43e00804 s5499a5e4 s6236f7a8 s76011d89 s8749f9bd s881c733a s9234bbee sa3fe93db sb498c888 sd581cab5 se3fe562e sedca585f sfa41549e
 cy/pobl/gruff-rhys	p2f2db12d p7f02e415 s03aac878 s14601d58 s2d5ac542 s33163a06 s38e90917 s3efaf416 s3fea1aa0 s5ff6901b s678ee68a s6a5a9375 s751dd446 s7738f459 s7765d8f4 s85b68664 s9047d478 s97779a6e s9ad103e0 s9d544b7f saefff630 sb26fcf67 sbb7c23b2 sbc194ac0 se9130f6f sea21d5d9 sf4478c2f sfd04b035
 cy/pobl/gruffudd-ab-yr-ynad-coch	p79c098a0 p90e806f3 pb58363f7 pd4b752c4 s1d4106db s31a955fe s32355f8e s34f16574 s3cbdd93f s42b40a40 s4d9a074b s5751dea6 s57f85c0e s7e70cfaa s8a646f55 s8e934b18 s960b2bc7 s9e5fae13 sa16f30ae saaa83add sbb032905 sbf067235 sc18590a7 sf949853c sfa9c01ad
 cy/pobl/gruffudd-ap-cynan	p1075a92f p7b6a7729 s5c686fce s602071d3 s6f00acef s6f587d27 s77a6e557 s7d8d3988 s8e03b761 s91e7ccd5 s96ea324a s99924855 sae9b33df sb589463f sdf682164 se6f2090d
@@ -5470,20 +5470,20 @@ en/people/gillian-clarke	pb08b9706 pb4328f01 pe881b841 s01edfdb1 s0b8b3043 s119c
 en/people/glewlwyd	p09d0b4e1 p5efb4a5e p66055dc6 p797b79aa s0a3c64b8 s0f78cfae s3b78994d s44721a81 s64691647 s732cb387 s8ed93b09 s9dc96859 sbcedf045 scadc76ca scc9d5cd5 sd8781161 sf7ae22bf
 en/people/glyn-jones	p10220155 p1a8cd857 pca8eecba s075cca42 s5f479b09 s7d235eb3
 en/people/glywys-cernyw	p06ce0bff p372c20d0 s842682f4 s8bfbef63 s8cc1acfc sa4aba44e sa9719a7a sac8f72dc sbb2b0f24 sc5b825b7
-en/people/gnawan	s02a4ff44 s1c8115b7 s44218dea s5fb974a5 s742df2d4
-en/people/goewin	p8763df95 s122e3cc4 s22003a83 scd1398d7 sd47e8e54 sd683be30 sfdd2fa02
-en/people/gofan	p9c0a899e s0d46e6da s1996648f s32be0d6a s404fe0ed s4ecd1fd4 s5d97ba75 s5d9bafdd s86c1db8b sa2c775cf sd179dec6
-en/people/gofor	s004456d0 s15819dbb s6d607a4b saa501054 sba282de2 sd2890b7b sf45fc91b sff5e4b99
+en/people/gnawan	p572fd628 p7c01806d s02a4ff44 s1c8115b7 s44218dea s5fb974a5 s742df2d4
+en/people/goewin	p0bb34ad5 p51753dfc p8763df95 s07da2ef7 s122e3cc4 s22003a83 s38e3b476 scd1398d7 sd47e8e54 sd683be30 sfdd2fa02
+en/people/gofan	p12e46e83 p9c0a899e pe0b691a9 s0d46e6da s1996648f s32be0d6a s404fe0ed s4ecd1fd4 s5d97ba75 s5d9bafdd s86c1db8b sa2c775cf sd179dec6
+en/people/gofor	p572fd628 pee799f6d s004456d0 s15819dbb s38e3b476 s6d607a4b saa501054 sba282de2 sd2890b7b sf45fc91b sff5e4b99
 en/people/gogfran-gawr	p55bb4191 p79c098a0 p90e806f3 s172cd21b s197a54ca s3c9a4022 s4cbf1503 s5e3ad0d6 s7a13ed69 sa97e2a57 se6cbcb0d sf042c295
 en/people/gormant	p0ade56a3 p5efb4a5e pef0775d7 s0ad190a0 s1e244dff s83afc127 s94a7a53a sa1bea360 sa5456b29 sc2ee9bbd se1cff817 sf71c69a4
-en/people/goronwy-owen	p3c387eca s5264daac sbd2f23c9 sf8a6617c
-en/people/goscombe-john	p044388c7 s051e8d29 s07130a5e s07802fbd s333a0b66 s33f12198 s44fcdc05 s4967b772 s4b750e44 s50cd102a s540ddff0 s5bc49fb7 s672a0088 s90866ea8 sa9fd4b45 sb34dcd57 sc8460d25 sd1ef6f51 sd4267396 sf69c9b30
+en/people/goronwy-owen	p1b89e570 p3c387eca pafaef594 s02909abb s5264daac sbd2f23c9 sded2e2b8 sf8a6617c
+en/people/goscombe-john	p044388c7 p38ee7103 p8539f07d pe62d4118 s051e8d29 s07130a5e s07802fbd s295b7bfd s333a0b66 s33f12198 s44fcdc05 s4967b772 s4b750e44 s50cd102a s540ddff0 s5bc49fb7 s5cbcfa0c s672a0088 s90866ea8 sa9fd4b45 sb34dcd57 sc002d71d sc394dcd3 sc8460d25 sd1ef6f51 sd4267396 sf69c9b30 sfaab2d56
 en/people/grace-williams	p407a6791 pc20fb569 pccc7dd0f s1b7d7a74 s354a87cd s437e7aa6 s4e4bfe38 s5a54a691 sa8f1c2ec saaad0d50 sbac2f69e sbe92bbd5 sc0d7598f sead41b69 sfc473efe
 en/people/gredfyw	s1c8709c2 s6b723e5c s904a5260 sc7e1d23a
 en/people/gredifael	s0eb4c1db s4d5ea935 s4eeaa71b s55d34a0f s7176c821 s727b3ff1 s73c52df7 s86219c45 s8754d57e s8c0e4cf9 s93f2b3db s9565d58a sa48e818a sb8d06e32 sc0961f5f scbd2233c scd6b46a2 sd7f7b657 sd877ec56 sddad1464 se52cb7f6
-en/people/griffith-john	pe04fdad7 s0cc5662f s2c4401ea s36eb6ab9 s4abfc792 s803f856b s80ebc624 s99c92a7e sb73a67e9 sbf40f9ab sca991a42 sfc7969d0
-en/people/griffith-jones	pf467f325 s092ffec2 s114bb8e5 s6aef8b3e s6fb395b6 s7f295715 s9caa89c2 sb9e96411 sce9dab17 sef1c30e0
-en/people/gronw-pebr	p8763df95 s22003a83 s22bc4b26 s327d72a6 s3ee101b2 s43e00804 s5499a5e4 s6236f7a8 s8749f9bd s881c733a sb498c888 sd581cab5 sedca585f sfa41549e
+en/people/griffith-john	p17df76c7 p231a1eec p6e6c81bf pe04fdad7 s0cc5662f s1bc16a0d s2c4401ea s36eb6ab9 s3c1cd1be s4abfc792 s5833851d s803f856b s80ebc624 s99c92a7e s9fbdda65 sa5d18faf sb73a67e9 sbf40f9ab sca991a42 sd02090fd sfc7969d0
+en/people/griffith-jones	p231a1eec pe3a61006 pf467f325 s092ffec2 s0bdab38c s114bb8e5 s60bfdabf s6aef8b3e s6c2c7cb8 s6fb395b6 s7f295715 s9caa89c2 sb9e96411 sbf4c4b47 sce9dab17 sef1c30e0
+en/people/gronw-pebr	p1e3d6b93 p66055dc6 p8763df95 pc152b8cf s22003a83 s22bc4b26 s327d72a6 s3ee101b2 s43e00804 s5499a5e4 s6236f7a8 s76011d89 s8749f9bd s881c733a s9234bbee sa3fe93db sb498c888 sd581cab5 se3fe562e sedca585f sfa41549e
 en/people/gruff-rhys	p2f2db12d p7f02e415 s03aac878 s14601d58 s2d5ac542 s33163a06 s38e90917 s3efaf416 s3fea1aa0 s5ff6901b s678ee68a s6a5a9375 s751dd446 s7738f459 s7765d8f4 s85b68664 s9047d478 s97779a6e s9ad103e0 s9d544b7f saefff630 sb26fcf67 sbb7c23b2 sbc194ac0 se9130f6f sea21d5d9 sf4478c2f sfd04b035
 en/people/gruffudd-ab-yr-ynad-coch	p79c098a0 p90e806f3 pb58363f7 pd4b752c4 s1d4106db s31a955fe s32355f8e s34f16574 s3cbdd93f s42b40a40 s4d9a074b s5751dea6 s57f85c0e s7e70cfaa s8a646f55 s8e934b18 s960b2bc7 s9e5fae13 sa16f30ae saaa83add sbb032905 sbf067235 sc18590a7 sf949853c sfa9c01ad
 en/people/gruffudd-ap-cynan	p1075a92f p7b6a7729 s5c686fce s602071d3 s6f00acef s6f587d27 s77a6e557 s7d8d3988 s8e03b761 s91e7ccd5 s96ea324a s99924855 sae9b33df sb589463f sdf682164 se6f2090d
