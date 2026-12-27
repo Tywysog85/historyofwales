@@ -3109,12 +3109,12 @@ _NOT_THIS_PERSON = {
     "revolution-1688-william-lloyd": ("richard-davies",), "corris-railway": ("edward-thomas",), "great-forest-of-brecknock": ("william-jones",),
     "red-kites": ("william-jones",), "ynys-hir": ("mary-jones", "jonathan-davies"), "blue-books": ("henry-vaughan",), "wool-and-the-looms": ("thomas-williams-llanidan",),
     "old-churches": ("william-salesbury",), "newport-ship": ("dewi-sant",),
-    "welsh-copper-chile": ("robert-owen",),
+    "welsh-copper-chile": ("robert-owen",), "amlwch-riots-1817": ("david-jones-artist",),
 }
 
 
 # ...and the right person where the story gives no year beside a name many people bore
-_THIS_PERSON = {"llanwddyn": "william-morgan", "gwenllian-morgan": "henry-vaughan"}
+_THIS_PERSON = {"llanwddyn": "william-morgan", "gwenllian-morgan": "henry-vaughan", "amlwch-riots-1817": "thomas-williams-llanidan"}
 
 
 def _names_person(p, x):
@@ -3210,7 +3210,10 @@ def story_next_row(x, others):
     why = ("Next on this subject", "Nesaf ar y pwnc hwn")
     cards = [story_card(y, why=why if k == 0 else ("More on this subject", "Rhagor ar y pwnc hwn")) for k, y in enumerate(others[:2])]
     if p:
-        cards.append(next_card(f"person-{p[0]}.html", ("Meet a person from this story", "Cwrdd â rhywun o’r stori hon"), p[3], p[4], f"{p[2]}. {p[7] if len(p) > 7 else p[5]}", f"{p[2]}. {p[8] if len(p) > 8 else p[6]}", p[1] if p[1] in ERA else x["era"]))
+        # a person set in _THIS_PERSON whom the story does not name (Thomas Williams the Copper King beside the Amlwch riots) is not "from this story"
+        named = p[3].split(" of ")[0] in " ".join(c for c in x.get("pEn", []) if isinstance(c, str))
+        who = ("Meet a person from this story", "Cwrdd â rhywun o’r stori hon") if named or x["id"] not in _THIS_PERSON else ("Meet a person on this subject", "Cwrdd â rhywun o’r un pwnc")
+        cards.append(next_card(f"person-{p[0]}.html", who, p[3], p[4], f"{p[2]}. {p[7] if len(p) > 7 else p[5]}", f"{p[2]}. {p[8] if len(p) > 8 else p[6]}", p[1] if p[1] in ERA else x["era"]))
     elif len(others) > 2:
         cards.append(story_card(others[2], why=("More on this subject", "Rhagor ar y pwnc hwn")))
     if t:

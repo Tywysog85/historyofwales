@@ -142,7 +142,7 @@ CITES["gdw-cadw-me017"] = src(
     "of national importance, with high potential for buried archaeological evidence.",
     "Dwy ran: mwnt wedi’i gadw’n dda ar ymyl llethr serth uwchben dyffryn Dyfrdwy, tua 6.5 m o uchder gyda chopa hirgrwn tua 12 m "
     "ar draws, a godwyd efallai yn y 12fed ganrif i reoli’r ffordd ar hyd y dyffryn; a thua 180 m i’r dwyrain ffos wlyb o gwmpas "
-    "llwyfan tua 40 m sgwâr lle safai maenordy canoloesol, safle plasty pren Owain Glyndŵr yn ôl y dybiaeth, a ddinistriwyd gan "
+    "llwyfan tua 40 m wrth 40 m lle safai maenordy canoloesol, safle plasty pren Owain Glyndŵr yn ôl y dybiaeth, a ddinistriwyd gan "
     "luoedd Lloegr yn 1403; yn gysylltiedig â’i gyhoeddi’n Dywysog Cymru yng Nglyndyfrdwy yn 1400; o bwys cenedlaethol, gyda "
     "photensial uchel i dystiolaeth archaeolegol gladdedig.",
     url="https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?id=3665")

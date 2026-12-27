@@ -58,7 +58,7 @@ CITES["lbg-ca"] = src(
     "Mark Redknap, a arweiniodd ddeg tymor o 1994 hyd 2012 ar fferm Y Glyn, tua hanner milltir o’r môr; cysylltir celc o "
     "freichledau arian cyfan a gafwyd 1887–1894 tua milltir i’r gogledd-ddwyrain ag Ingimund, a yrrwyd o Ddulyn yn 902 OC; "
     "mae’r lloc bach yn perthyn i’r 540au–650au OC, a’r un mwy, gyda rhagfur 2–2.2 m o led ag wyneb o gerrig a chlai yn "
-    "amgáu tua dwy erw, i’r 650au–990au; ffynnon a chistern carreg 4 m sgwâr a grisiau; Adeilad 1, neuadd ag aelwyd "
+    "amgáu tua dwy erw, i’r 650au–990au; ffynnon a chistern carreg 4 m wrth 4 m a grisiau; Adeilad 1, neuadd ag aelwyd "
     "ganol, meinciau, pen deheuol palmantog â darnau o freuanau a phen gogleddol suddedig, allan o ddefnydd erbyn tua 970 "
     "OC; popty wrth y ffynnon (656–775 OC, llenwad uchaf 772–901 OC); y safle mwy bum gwaith yn fwy na safleoedd tywysogaidd "
     "cynnar y gogledd-orllewin, canolfan ystad yn magu gwartheg; ceiniogau: ceiniog Cynethryth, celc bach o Gae Howel o wyth "
@@ -435,7 +435,7 @@ LONG["llanbedrgoch"] = dict(
         "Yna, ganol y seithfed ganrif, newidiodd popeth. Llanwyd yr hen ffos a chloddiwyd un newydd a llawer mwy, gyda "
         "rhagfur cadarn y tu ôl iddi, dau fetr i ddau fetr a chwarter o led ac wyneb o furiau cerrig wedi’u gosod mewn "
         "clai. Amgylchynai’r amddiffynfeydd newydd tua dwy erw, deirgwaith maint yr hen fferm, a chaeent am ffynnon naturiol "
-        "sy’n dal i roi dŵr croyw heddiw. Troed y ffynnon yn gistern fawr wedi’i leinio â cherrig, 4 metr sgwâr, gyda "
+        "sy’n dal i roi dŵr croyw heddiw. Troed y ffynnon yn gistern fawr wedi’i leinio â cherrig, 4 metr wrth 4 metr, gyda "
         "grisiau i lawr un ochr at y dŵr.[[cite:lbg-ca]]",
         "Pam codi’r fath fur? Mae’r adroddiad yn ei gysylltu â helyntion yr oes. Yn 629 OC ymosododd Edwin, brenin "
         "Northumbria, ar Wynedd, a dioddefodd yr ynys. Ychwanega adroddiad yr amgueddfa yn 2012 i Edwin ddal Môn a Manaw nes "

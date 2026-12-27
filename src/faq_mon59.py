@@ -14,7 +14,7 @@ FAQ = {
         ("What are the Nant Tarw stone circles?",
          "Two stone circles and a round cairn, probably of the Bronze Age, on open moorland at about 400 metres near the headwaters of the Usk in Llywel. The eastern circle has 14 stones and is 21 metres across, its largest stone 1 metre square on the east; the western circle, 110 metres away, has 16 stones and is 20 metres across; the cairn lies about 100 metres east of the eastern circle.",
          "Beth yw cylchoedd cerrig Nant Tarw?",
-         "Dau gylch cerrig a charnedd gron, o’r Oes Efydd yn ôl pob tebyg, ar rostir agored tua 400 metr i fyny ger blaenau Wysg yn Llywel. Mae gan y cylch dwyreiniol 14 maen ac mae’n 21 metr ar draws, a’i faen mwyaf, 1 metr sgwâr, ar y dwyrain; mae gan y cylch gorllewinol, 110 metr i ffwrdd, 16 maen ac mae’n 20 metr ar draws; mae’r garnedd tua 100 metr i’r dwyrain o’r cylch dwyreiniol."),
+         "Dau gylch cerrig a charnedd gron, o’r Oes Efydd yn ôl pob tebyg, ar rostir agored tua 400 metr i fyny ger blaenau Wysg yn Llywel. Mae gan y cylch dwyreiniol 14 maen ac mae’n 21 metr ar draws, a’i faen mwyaf, 1 metr wrth 1 metr, ar y dwyrain; mae gan y cylch gorllewinol, 110 metr i ffwrdd, 16 maen ac mae’n 20 metr ar draws; mae’r garnedd tua 100 metr i’r dwyrain o’r cylch dwyreiniol."),
         ("How old is the Waun Llwyd stone setting?",
          "Cadw dates it to the Late Neolithic or Early Bronze Age. It is a sub-circular ring of small upright and recumbent stones about 20 metres across on a flat saddle on the northern slopes of the Black Mountain in Llanddeusant, with a worn recumbent stone between its two largest uprights in the south-east.",
          "Pa mor hen yw trefniant cerrig Waun Llwyd?",

@@ -14,7 +14,7 @@ FAQ = {
         ("Why does the Bedwellty cross carry a sundial?",
          "Mitchell wrote in 1893 that part of the shaft had been recut and used to carry a sundial. Cadw records a chamfered sundial shaft 0.95 metres high on a medieval socket-stone, dated 1722, and an inscription on the east face of the socket-stone recording the restoration of the cross in 1925. The whole stands on three steps 2.8 metres square at ground level.",
          "Pam mae croes Bedwellte yn dal deial haul?",
-         "Ysgrifennodd Mitchell yn 1893 fod rhan o’r goes wedi’i thorri eto a’i defnyddio i ddal deial haul. Mae Cadw yn cofnodi coes deial haul siamffrog 0.95 metr o uchder ar faen soced canoloesol, wedi’i dyddio i 1722, ac arysgrif ar wyneb dwyreiniol y maen soced yn cofnodi adfer y groes yn 1925. Saif y cyfan ar dri gris 2.8 metr sgwâr ar lefel y ddaear."),
+         "Ysgrifennodd Mitchell yn 1893 fod rhan o’r goes wedi’i thorri eto a’i defnyddio i ddal deial haul. Mae Cadw yn cofnodi coes deial haul siamffrog 0.95 metr o uchder ar faen soced canoloesol, wedi’i dyddio i 1722, ac arysgrif ar wyneb dwyreiniol y maen soced yn cofnodi adfer y groes yn 1925. Saif y cyfan ar dri gris 2.8 metr wrth 2.8 metr ar lefel y ddaear."),
         ("Why is St Mellons called Llaneirwg in Welsh?",
          "Baring-Gould and Fisher wrote that the church was once dedicated to St Lleirwg, as Llanleirwg, later Llaneirwg, and that Latin documents have called it the church of St Melanus since at least the thirteenth century. Lleirwg, or Lleurwg, is a Welsh form of the name of Lucius, the king of the Britons who sent to Rome for teachers of the faith. William Coxe in 1801 read Eirwg as meaning ‘golden’.",
          "Pam y gelwir St Mellons yn Llaneirwg yn Gymraeg?",

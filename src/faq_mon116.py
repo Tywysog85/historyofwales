@@ -27,6 +27,6 @@ FAQ = {
         ("How is the Bryngwyn cross different from the others?",
          "Cadw records a single ashlar step 1.07 m square and 0.19 m high, with a socket-stone about 0.81 m wide that has plain broached stops and a chamfered top, carrying a modern shaft and head. Mitchell called it ‘a restored churchyard cross’ with an ancient base. She also thanked Miss Crawley of Bryngwyn for guidance on the wayside crosses of her neighbourhood.",
          "Ym mha ffordd y mae croes Bryngwyn yn wahanol i’r lleill?",
-         "Mae Cadw yn cofnodi un gris o gerrig nadd 1.07 m sgwâr a 0.19 m o uchder, â charreg soced tua 0.81 m o led â stopiau broetsiog plaen a brig wedi’i siamffro, yn dal coes a phen modern. Galwodd Mitchell hi yn groes mynwent wedi’i hadfer â bôn hynafol. Diolchodd hefyd i Miss Crawley o Fryngwyn am arweiniad ar groesau ymyl ffordd ei hardal."),
+         "Mae Cadw yn cofnodi un gris o gerrig nadd 1.07 m wrth 1.07 m a 0.19 m o uchder, â charreg soced tua 0.81 m o led â stopiau broetsiog plaen a brig wedi’i siamffro, yn dal coes a phen modern. Galwodd Mitchell hi yn groes mynwent wedi’i hadfer â bôn hynafol. Diolchodd hefyd i Miss Crawley o Fryngwyn am arweiniad ar groesau ymyl ffordd ei hardal."),
     ],
 }

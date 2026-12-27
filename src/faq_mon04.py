@@ -32,7 +32,7 @@ FAQ = {
         ("How big is it?",
          "Cadw records a capstone 4.7 metres long, 4 metres wide and 1.4 metres thick, over a chamber below ground 3 metres square and only 0.7 metres high, open to the south. Barnwell measured the capstone at nearly 14 feet long, 8 wide and 2 thick.",
          "Pa mor fawr ydyw?",
-         "Mae Cadw yn cofnodi maen capan 4.7 metr o hyd, 4 metr o led ac 1.4 metr o drwch, dros siambr o dan y ddaear 3 metr sgwâr a dim ond 0.7 metr o uchder, yn agored i’r de. Mesurodd Barnwell y maen capan bron yn 14 troedfedd o hyd, 8 o led a 2 o drwch."),
+         "Mae Cadw yn cofnodi maen capan 4.7 metr o hyd, 4 metr o led ac 1.4 metr o drwch, dros siambr o dan y ddaear 3 metr wrth 3 metr a dim ond 0.7 metr o uchder, yn agored i’r de. Mesurodd Barnwell y maen capan bron yn 14 troedfedd o hyd, 8 o led a 2 o drwch."),
         ("Has anything been found in it?",
          "The artist J. T. Blight crawled underneath and found a fragment of flint, which must have been carried there. Fenton heard of charcoal and rough pottery picked up under the great cromlech that Barnwell took to be this one.",
          "A gafwyd unrhyw beth ynddi?",

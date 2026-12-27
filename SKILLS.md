@@ -79,6 +79,8 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **"3.5 m square" in Cymraeg** (27 Dec 2026, audit J09): write "3.5 metr wrth 3.5 metr"; "3.5 metr sgwâr" means an area of 3.5 square metres. About 190 fixed across the site; before "y gwaelod" use "yn", not a third "wrth".
+- **A namesake in a long read** (27 Dec 2026): `STORY` in `src/mentions.py` stops the link in the text, but the Read next person card needs its own line in `_NOT_THIS_PERSON` (`build.py`).
 - **Writers stop early when told a time limit** (27 Dec 2026): a writer told "finish in 45 minutes, fewer pages fully" finished 1 of 4; give 2 pages a writer with the full time and say "use the time", and run its checker beside the next writer (2 helpers).
 - **Sport page lead picture used once** (27 Dec 2026): the photos2.py picture shows as the top picture AND in the picture block below it, so never also put the same file in the story FIGS (it showed three times on Charvis/Thomas); pick a different file for the story.
 - **A place name with "Welsh" in it** (Welshman’s Gully, New Zealand) is changed to "Cymro’s" by the Cymraeg rule: add it to `KEEP_TITLES` in `src/cymraeg_rule.py`.

@@ -1695,7 +1695,7 @@ ADD["town:town-beddgelert"] = dict(
         "The church of St Mary that came down from the priory was 77 feet long and 26½ feet wide, built in the Early English style. In its north wall stood two tall, sharply pointed arches that had once opened into a north aisle, and at the east end was a fine window of three lancet lights.[[cite:f13a-lewis-beddgelert]]",
         "## Between Two Rivers, Under Snowdon",
         "The village stands where the Glaslyn and the Colwyn meet, and by 1849 an excellent inn had been built there for "
-        "the growing number of visitors. The parish was huge, 26,716 acres of pasture and mountain sheep-walks, reaching "
+        "the growing number of visitors. The parish was huge, 26,716 acres, chiefly pasture and mountain sheep-walks, reaching "
         "to the summit of Snowdon itself and taking in Moel Hebog, Aran, Craig Goch, Mynydd Mawr and part of Moel "
         "Siabod. To the north-west lies Llyn Cwellyn, more than a mile and a half long, its clear water full of char, "
         "and above it on a rocky height stands Castell Cidwm, a natural fortress guarding a pass into Eryri, where the "
@@ -1728,7 +1728,7 @@ ADD["town:town-beddgelert"] = dict(
         "Roedd eglwys y Santes Fair a ddaeth i lawr o’r priordy yn 77 troedfedd o hyd a 26½ troedfedd o led, wedi’i chodi yn yr arddull Seisnig Gynnar. Yn ei mur gogleddol safai dau fwa uchel, pigfain a agorai gynt i ystlys ogleddol, ac yn y pen dwyreiniol roedd ffenestr hardd o dair lansed.[[cite:f13a-lewis-beddgelert]]",
         "## Rhwng dwy afon, dan yr Wyddfa",
         "Saif y pentref lle cyferfydd Glaslyn a Cholwyn, ac erbyn 1849 roedd tafarn ragorol wedi’i chodi yno i’r nifer "
-        "cynyddol o ymwelwyr. Roedd y plwyf yn enfawr, 26,716 erw o borfa a rhosydd defaid mynydd, yn cyrraedd copa’r Wyddfa "
+        "cynyddol o ymwelwyr. Roedd y plwyf yn enfawr, 26,716 erw, yn borfa a rhosydd defaid mynydd gan mwyaf, yn cyrraedd copa’r Wyddfa "
         "ei hun ac yn cynnwys Moel Hebog, yr Aran, Craig Goch, Mynydd Mawr a rhan o Foel Siabod. I’r gogledd-orllewin gorwedd "
         "Llyn Cwellyn, dros filltir a hanner o hyd, a’i ddŵr clir yn llawn torgoch, ac uwch ei ben ar graig saif Castell "
         "Cidwm, caer naturiol yn gwarchod bwlch i Eryri, lle cafodd y Cymry loches mewn perygl a man i ymgynnull erioed."

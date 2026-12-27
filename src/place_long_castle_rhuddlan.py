@@ -628,7 +628,7 @@ LONG["rhuddlan"] = dict(
         "Saif Castell Rhuddlan ar lannau cochion afon Clwyd, uwchlaw’r morfa lle mae’r afon yn cwrdd â’r môr. Ychydig o lefydd yng Nghymru a welodd gymaint. Yn ôl traddodiad Cymru syrthiodd Caradog, brenin Gwynedd, ar y morfa hwnnw yn 798 OC, cadwodd Gruffudd ap Llywelyn, brenin Cymru gyfan, ei lys a’i longau yma, enillodd Owain Gwynedd a’r Arglwydd Rhys ef gyda’i gilydd yn 1167, a gwnaeth Llywelyn ap Gruffudd ei heddwch ag Edward I yma. Y castell a gododd Edward oedd y cyntaf o gestyll consentrig James o St George, ac yma y rhoddwyd Statud Rhuddlan.[[cite:g75-cpat-rhuddlan,rh-tay-1277,g24-cadw-rhuddlan-visit,g05-bowen-statutes]]",
         "|| Codwyd | 1277 hyd 1282, gan James o St George[[cite:rh-tay-1277,g05-cadw-rhuddlan]]",
         "|| Cost | £9,613 2s 8½c, y castell, y dref, y bont a’r afon ynghyd[[cite:rh-tay-cost]]",
-        "|| Ward fewnol | Tua 43 metr sgwâr, diemwnt ar bwyntiau’r cwmpawd[[cite:lp-rhuddlan-coflein,rh-tay-plan]]",
+        "|| Ward fewnol | Tua 43 metr wrth 43 metr, diemwnt ar bwyntiau’r cwmpawd[[cite:lp-rhuddlan-coflein,rh-tay-plan]]",
         "|| Yng ngofal | Cadw, sy’n ei alw’n Castell Rhuddlan yn y ddwy iaith[[cite:g11-cadw-names]]",
         "## Rhyd y lan goch",
         "Mae’r enw’n cyfuno rhudd a glan, oherwydd saif y dref yn uchel ar y clai coch uwchlaw’r afon. Tyfodd wrth y man isaf lle gellid croesi afon Clwyd ar droed, sydd hefyd y man uchaf y cyrhaedda’r llanw, ac o’r rhyd arweiniai llwybr dros y morfa.[[cite:g75-cpat-rhuddlan,rh-tay-early,rh-pen-battle]] Cyn bod y Rhyl na ffordd yr arfordir, roedd afon Clwyd a’i morfeydd yn cau’r ffordd ar hyd glannau’r gogledd i’r mynyddoedd, felly pwy bynnag a ddaliai’r rhyd a ddaliai ddrws Gwynedd.[[cite:rh-tay-early]]",
