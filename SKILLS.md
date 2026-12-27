@@ -79,6 +79,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Checkers catch a wrong cite as well as a wrong fact** (27 Dec): a quote or claim cited to a source that doesn't hold it gets the right cite (e.g. the Rhuddlan quote to Cadw), and a page photo reused as an in-text picture is dropped, so no FIGS hook is needed.
 - **Page ideas from a Substack** (27 Dec 2026): `<site>/sitemap.xml` lists every post; `<site>/api/v1/posts/<slug>` gives each one's date, `audience` (paid or free) and full text, no sign-in. The `archive` address now refuses `offset`. Rank by Welsh names, then check each idea against the live sitemaps and `src/`. Leads only, never a source.
 - **True facts that read as negative go to Ifan first** (27 Dec 2026): e.g. DWB's four enslaved people in Goronwy Owen's estate; Ifan said add it, one plain sourced line EN+CY, no comment.
 - **"3.5 m square" in Cymraeg** (27 Dec 2026, audit J09): write "3.5 metr wrth 3.5 metr"; "3.5 metr sgwâr" means an area of 3.5 square metres. About 190 fixed across the site; before "y gwaelod" use "yn", not a third "wrth".

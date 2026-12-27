@@ -6401,3 +6401,25 @@ DC27B = {'person-gofan.html': 'Sant Gofan, meudwy o’r chweched ganrif ar glogw
          'person-gronw-pebr.html': 'Gronw Pebr, arglwydd Penllyn ym Mhedwaredd Gainc y Mabinogi: yr hela at y Cynfal, Blodeuwedd, y waywffon a Llech Ronw ar lan afon Cynfal.'}
 assert all(len(v) <= 65 for v in list(T27B.values()) + list(TC27B.values()))
 T.update(T27B); TC.update(TC27B); D.update(D27B); DC.update(DC27B)
+T27C = {'person-gruffydd-robert.html': 'Gruffydd Robert: Canon of Milan and the First Welsh Grammar',
+  'person-guto-r-glyn.html': 'Guto’r Glyn: Soldier-Poet of Raglan and Valle Crucis',
+  'person-gwallog.html': 'Gwallog ap Lleënog: King of Elmet and Pillar of Battle',
+  'person-gwenasedd.html': 'Saint Gwenasedd: Mother of Saint Asaph, Pupil of Kentigern',
+  'person-gwenfrewi.html': 'Saint Gwenfrewi (Winefride) and Her Holy Well at Holywell'}
+TC27C = {'person-gruffydd-robert.html': 'Gruffydd Robert: Canon Milan a’r Gramadeg Cymraeg Cyntaf',
+  'person-guto-r-glyn.html': 'Guto’r Glyn: Milwr-fardd Rhaglan a Glyn y Groes',
+  'person-gwallog.html': 'Gwallog ap Lleënog: Brenin Elfed a Phost Cad',
+  'person-gwenasedd.html': 'Santes Gwenasedd: Mam Sant Asaff o Lanelwy',
+  'person-gwenfrewi.html': 'Santes Gwenfrewi a’i Ffynnon Sanctaidd yn Nhreffynnon'}
+D27C = {'person-gruffydd-robert.html': 'Gruffydd Robert of Caernarfonshire, canon of Milan, printed the first grammar of Cymraeg, Dosparth Byrr, in 1567. His life from Anglesey to Rome and Milan.',
+  'person-guto-r-glyn.html': 'Guto’r Glyn, archer in Normandy and great Welsh praise poet, sang Raglan and William Herbert, ‘Gwna’n un o Gonwy i Nedd’, and died at Valle Crucis about 1493.',
+  'person-gwallog.html': 'Gwallog, king of Elmet around Leeds, fought Hussa with Urien and Rhydderch about AD 590 and was sung by Taliesin as ‘a judge over Elmet’.',
+  'person-gwenasedd.html': 'Gwenasedd, daughter of Rhun Hael and wife of Sawyl son of Pabo, was the mother of Saint Asaph, Kentigern’s pupil and successor at Llanelwy.',
+  'person-gwenfrewi.html': 'Gwenfrewi, niece of Beuno, abbess of Gwytherin and saint of Holywell, whose well chapel of about 1500 is Wales’s national shrine.'}
+DC27C = {'person-gruffydd-robert.html': 'Gruffydd Robert o Sir Gaernarfon, canon Milan, a argraffodd y gramadeg Cymraeg cyntaf, Dosparth Byrr, yn 1567. Ei fywyd o Fôn i Rufain a Milan.',
+  'person-guto-r-glyn.html': 'Guto’r Glyn, saethwr yn Normandi a bardd mawl mawr, a ganodd i Raglan a Wiliam Herbert, ‘Gwna’n un o Gonwy i Nedd’, a bu farw yng Nglyn y Groes tua 1493.',
+  'person-gwallog.html': 'Gwallog, brenin Elfed o gwmpas Leeds, a ymladdodd yn erbyn Hussa gydag Urien a Rhydderch tua 590 OC, ac a ganwyd gan Daliesin yn farnwr ar Elfed.',
+  'person-gwenasedd.html': 'Gwenasedd, merch Rhun Hael a gwraig Sawyl fab Pabo, oedd mam Sant Asaff, disgybl ac olynydd Cyndeyrn yn Llanelwy.',
+  'person-gwenfrewi.html': 'Gwenfrewi, nith Beuno, abades Gwytherin a santes Treffynnon, y mae capel ei ffynnon o tua 1500 yn gysegrfa genedlaethol Cymru.'}
+assert all(len(v) <= 65 for v in list(T27C.values()) + list(TC27C.values()))
+T.update(T27C); TC.update(TC27C); D.update(D27C); DC.update(DC27C)

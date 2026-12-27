@@ -4,7 +4,7 @@
 PERSON_PHOTOS_MORE = {
  'william-crawshay-ii': ('William_Crawshay_II_(1788–1867).jpg', 'William Crawshay II, the Iron King of Cyfarthfa, painted about 1850 (Cyfarthfa Castle Museum and Art Gallery)', 'William Crawshay II, Brenin Haearn Cyfarthfa, a beintiwyd tua 1850 (Amgueddfa ac Oriel Gelf Castell Cyfarthfa)', 'Unknown artist, Public domain'),
  'riothamus': ('Sidonius_Riothamo_suo.jpg', '‘Sidonius to his friend Riothamus’: the letter to the king of the Britons, in a medieval copy of the letters of Sidonius', '‘Sidonius at ei gyfaill Riothamus’: y llythyr at frenin y Brythoniaid, mewn copi canoloesol o lythyrau Sidonius', 'Bibliothèque nationale de France MS lat. 2782, photograph ThêtaBlackhole, CC BY-SA 4.0'),
- 'gwenole': ("045_Statue_de_saint_Guénolé_en_kersanton_réalisée_en_1522_à_la_demande_de_l'abbé_Jehan_du_Vieux-Chastel.JPG", 'Gwenole, a statue carved in 1522 for his abbey of Landévennec', 'Gwenole, cerflun a gerfiwyd yn 1522 i’w abaty yn Landevenneg', 'Moreau.henri, CC BY-SA 3.0'),
+ 'gwenole': ("045_Statue_de_saint_Guénolé_en_kersanton_réalisée_en_1522_à_la_demande_de_l'abbé_Jehan_du_Vieux-Chastel.JPG", 'Gwenole, a statue in kersanton stone', 'Gwenole, cerflun mewn carreg kersanton', 'Moreau.henri, CC BY-SA 3.0'),
  'caratacus': ('CaractacusClaudius.jpg', 'Caratacus before the Emperor Claudius, from an old engraving', 'Caradog o flaen yr Ymerawdwr Clawdiws, o hen engrafiad', 'Public domain'),
  'macsen-wledig': ('Gold Solidus of Magnus Maximus.jpg', 'A gold coin of Magnus Maximus, struck at Trier', 'Darn arian aur Macsen Wledig, a fathwyd yn Trier', 'American Numismatic Society, CC0'),
  'pelagius': ('Pelagius.jpg', 'Pelagius', 'Pelagius', 'Public domain'),
