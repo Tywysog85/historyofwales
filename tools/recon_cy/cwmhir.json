@@ -51,7 +51,6 @@
   "The church stands on a terrace above the Clywedog. Grass marks on its southern side trace the cloister.": "Saif yr eglwys ar deras uwchben y Clywedog. Mae olion yn y glaswellt ar ei hochr ddeheuol yn dangos ôl y clas.",
   "The low aisle roofs leave room for a second tier of windows. Their light reaches the centre of the nave.": "Mae toeau isel yr eiliau yn gadael lle i ail res o ffenestri. Mae eu golau yn cyrraedd canol corff yr eglwys.",
   "Two facing rows of oak stalls leave the centre open to the altar. A chant book rests on the lectern and candles flank the altar.": "Mae dwy res o seddau derw yn wynebu ei gilydd gan adael y canol yn agored at yr allor. Mae llyfr siant ar y ddarllenfa a chanhwyllau bob ochr i’r allor.",
-  "Hold the left mouse button and drag to rotate around the abbey. Hold the right mouse button and drag to move the view sideways or up and down. Scroll up to zoom in or down to zoom out.": "Daliwch fotwm chwith y llygoden a llusgo i droi o amgylch yr abaty. Daliwch y botwm de a llusgo i symud yr olygfa i’r ochr neu i fyny ac i lawr. Sgroliwch i fyny i chwyddo i mewn neu i lawr i chwyddo allan.",
   "Drag with one finger to rotate around the abbey. Drag with two fingers to move the view. Pinch to zoom.": "Llusgwch ag un bys i droi o amgylch yr abaty. Llusgwch â dau fys i symud yr olygfa. Pinsiwch i chwyddo.",
   "In 1231 Roger of Wendover called the abbey “sumptuous”, as the Abbey Cwmhir Heritage Trust recounts. The surviving carving gives that adjective a tangible counterpart. Five arches and six capitals at St Idloes in Llanidloes preserve stonework from Cwmhir. Examine the grouped shafts and undercut leaves in the Carved capital view.": "Yn 1231 galwodd Roger o Wendover yr abaty yn “ysblennydd”, fel y mae Ymddiriedolaeth Treftadaeth Abaty Cwm-hir yn adrodd. Mae’r cerfiadau sydd wedi goroesi yn rhoi gwedd y gellir ei chyffwrdd i’r gair hwnnw. Mae pum bwa a chwe phen colofn yn eglwys Sant Idloes yn Llanidloes yn cadw gwaith maen o Gwm-hir. Edrychwch ar y siafftiau clwm a’r dail dwfn yng ngolygfa’r Pen Colofn Cerfiedig.",
   "The 2019 survey traces the old excavation line across the nave. A low partition marks one possible entrance to the working choir. Its height, opening and presence in summer 1282 are uncertain.": "Mae arolwg 2019 yn olrhain hen linell y cloddio ar draws corff yr eglwys. Mae pared isel yn nodi un fynedfa bosibl i’r côr a oedd yn cael ei ddefnyddio. Nid yw ei uchder, ei agoriad na’i fodolaeth yn haf 1282 yn sicr.",
@@ -93,10 +92,13 @@
   "Figure faces adapted from": "Wynebau’r ffigurau wedi’u haddasu o",
   "Rotate": "Troi",
   "Abaty Cwm Hir ·": "Abaty Cwm Hir ·",
-  "Drag to look around. Right-drag to move across the floor. Scroll to move forwards or backwards.": "Llusgwch i edrych o’ch cwmpas. Llusgwch â’r botwm de i symud ar draws y llawr. Sgroliwch i symud ymlaen neu yn ôl.",
   "Drag with one finger to look around. Drag with two fingers to move the view. Pinch to move forwards or backwards.": "Llusgwch ag un bys i edrych o’ch cwmpas. Llusgwch â dau fys i symud yr olygfa. Pinsiwch i symud ymlaen neu yn ôl.",
   "Preparing lighting and drawing the first view…": "Yn paratoi’r golau a’r olygfa gyntaf…",
-  "The reconstruction could not load. Open this file in a current browser with WebGL 2 enabled.": "Methodd yr ailgread lwytho. Agorwch ef mewn porwr cyfredol gyda WebGL 2 ymlaen."
+  "The reconstruction could not load. Open this file in a current browser with WebGL 2 enabled.": "Methodd yr ailgread lwytho. Agorwch ef mewn porwr cyfredol gyda WebGL 2 ymlaen.",
+  "Hold the left mouse button and drag to rotate around the abbey. Hold the right mouse button and drag to move the view sideways or up and down. Scroll up to zoom in or down to zoom out. Press W, A, S and D to move forward, left, back and right. Press E to go up and Q to go down.": "Daliwch fotwm chwith y llygoden a llusgo i droi o amgylch yr abaty. Daliwch y botwm de a llusgo i symud yr olygfa i’r ochr neu i fyny ac i lawr. Sgroliwch i fyny i chwyddo i mewn, neu i lawr i chwyddo allan. Pwyswch W, A, S a D i symud ymlaen, i’r chwith, yn ôl ac i’r dde. Pwyswch E i fynd i fyny a Q i fynd i lawr.",
+  "Drag to look around. Right-drag to move across the floor. Scroll to move forwards or backwards. Press W, A, S and D to move forward, left, back and right. Press E to go up and Q to go down.": "Llusgwch i edrych o’ch cwmpas. Llusgwch â’r botwm de i symud ar draws y llawr. Sgroliwch i symud ymlaen neu yn ôl. Pwyswch W, A, S a D i symud ymlaen, i’r chwith, yn ôl ac i’r dde. Pwyswch E i fynd i fyny a Q i fynd i lawr.",
+  "Cwmhir Abbey, summer 1282": "Abaty Cwm Hir, haf 1282",
+  "Abbeycwmhir The Abbey Ruins": "Adfeilion Abaty Cwm-hir"
  },
  "attr": {
   "Interactive 3D reconstruction of Cwmhir Abbey. Use the pointer to orbit, or arrow keys to pan.": "Ailgread 3D rhyngweithiol o Abaty Cwm Hir. Defnyddiwch y pwyntydd i droi o’i amgylch, neu’r bysellau saeth i symud.",
@@ -112,7 +114,12 @@
   "Close reconstruction notes": "Cau nodiadau’r ailgread",
   "Turn in place": "Troi yn yr unfan"
  },
- "html": {
-  "hint": "<span class=\"mouse-hint\">Daliwch fotwm chwith y llygoden a llusgo i droi o amgylch yr abaty. Daliwch y botwm de a llusgo i symud yr olygfa i’r ochr neu i fyny ac i lawr. Sgroliwch i fyny i chwyddo i mewn, neu i lawr i chwyddo allan.</span><span class=\"touch-hint\">Llusgwch ag un bys i droi o amgylch yr abaty. Llusgwch â dau fys i symud yr olygfa. Pinsiwch i chwyddo.</span>"
+ "canvas": {
+  "N": "G",
+  "N ↑": "G ↑",
+  "↑ N": "↑ G",
+  "Church": "Eglwys",
+  "Cloister": "Clas",
+  "Clywedog Brook": "Nant Clywedog"
  }
 }
