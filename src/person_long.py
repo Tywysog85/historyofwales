@@ -190,6 +190,11 @@ def grow(short):
         LONG[_k]["figs"] = dict(LONG[_k].get("figs") or {}, **_wv28b.FIGS)
     import woven_d27d as _wd27d  # Griffith John: Memorial College, Brecon picture in the text (daytime batch 27 Dec)
     LONG["griffith-john"]["figs"] = dict(LONG["griffith-john"].get("figs") or {}, **_wd27d.FIGS)
+    import woven_d27t as _wd27t  # Malo: Llancarfan church picture in the text (night batch 27 Dec)
+    LONG["malo"]["figs"] = dict(LONG["malo"].get("figs") or {}, **_wd27t.FIGS)
+    import woven_d27u as _wd27u  # Owain Tudur, W. H. Davies, Pryce Pryce-Jones pictures in the text (night batch 27 Dec)
+    for _k in ("owain-tudur", "w-h-davies", "pryce-pryce-jones"):
+        LONG[_k]["figs"] = dict(LONG[_k].get("figs") or {}, **_wd27u.FIGS)
     import person_pics_sport as _pps  # pictures through the sports people's stories (Ifan, 14 Dec 2026)
     _pps.place(LONG)
     import person_pics_n01 as _pp1  # pictures in the text, night 1 (15 Dec 2026): 40 more people
