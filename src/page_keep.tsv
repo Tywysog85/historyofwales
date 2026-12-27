@@ -16,7 +16,7 @@ cy/3d/sycharth	359	1	0	0	0	0	2	1	0	0
 cy/athrawon/ancient	2288	22	0	0	0	0	6	1	0	0
 cy/athrawon/britons	3480	27	1	0	0	31	11	1	2	5
 cy/athrawon/glyndwr	2542	27	1	0	0	0	11	1	0	0
-cy/athrawon/industrial	3125	27	1	0	0	9	11	1	1	1
+cy/athrawon/industrial	3005	27	1	0	0	9	11	1	1	1
 cy/athrawon/kings	2703	27	1	0	0	0	11	1	0	0
 cy/athrawon/medieval	3199	27	1	0	0	0	11	1	0	0
 cy/athrawon/modern	2686	27	1	0	0	0	11	1	0	0
@@ -141,7 +141,7 @@ cy/brwydrau/frontinus-and-the-silures	7701	26	1	0	3	359	8	1	36	47
 cy/brwydrau/gaza-and-jerusalem	5463	28	1	0	3	182	5	1	33	14
 cy/brwydrau/gelli-carnant	4452	19	1	0	3	174	6	1	26	17
 cy/brwydrau/gerald-of-windsors-raid	4327	23	1	0	3	190	8	1	25	21
-cy/brwydrau/gheluvelt	2553	18	0	0	3	102	5	1	21	7
+cy/brwydrau/gheluvelt	2630	18	0	0	3	102	5	1	21	7
 cy/brwydrau/glasbury	4035	22	1	0	3	155	7	1	24	15
 cy/brwydrau/glywysing-laid-waste	6837	30	0	0	3	290	8	1	41	31
 cy/brwydrau/gothfriths-raid-on-mon	3487	21	1	0	3	138	7	1	21	13
@@ -962,6 +962,7 @@ cy/erthyglau/cymdeithas-amaethyddol-brycheiniog	4608	22	0	0	0	170	10	1	43	7
 cy/erthyglau/cymraeg-a-sansgrit	6397	23	0	0	0	232	9	1	28	28
 cy/erthyglau/cymru-a-r-pabau	7017	26	0	0	0	231	8	1	34	22
 cy/erthyglau/cymru-fu-eryri-a-nant-gwrtheyrn	5181	25	0	0	0	153	9	1	26	13
+cy/erthyglau/cymru-seland-newydd	5385	22	0	0	0	326	7	1	49	31
 cy/erthyglau/cymru-yn-erbyn-rhufain	9955	26	1	0	0	470	17	1	52	57
 cy/erthyglau/cymru-yn-y-rhyfel	9631	24	0	0	0	581	13	1	64	69
 cy/erthyglau/cymry-a-newidiodd-y-byd	13160	26	1	0	0	586	16	1	63	74
@@ -1023,6 +1024,7 @@ cy/erthyglau/fwa	7046	26	0	0	0	316	8	1	33	43
 cy/erthyglau/fychaniaid-corsygedol	7156	28	0	0	0	352	9	1	58	34
 cy/erthyglau/gary-jones-stargate-actor	4746	21	0	0	0	394	6	1	53	48
 cy/erthyglau/george-auger-cardiff-giant	4466	20	0	0	0	348	5	1	59	32
+cy/erthyglau/geraint-watkins-pianydd	4980	23	0	0	0	501	5	1	74	54
 cy/erthyglau/gildas-a-saint-oes-arthur	6297	27	0	0	0	200	10	1	26	23
 cy/erthyglau/gilwern-a-bryn-llanelli	5510	25	0	0	0	162	7	1	30	13
 cy/erthyglau/glyndwr	5842	23	0	0	0	268	6	1	32	31
@@ -1076,8 +1078,10 @@ cy/erthyglau/john-morris-ac-oes-arthur	4830	25	0	0	0	248	7	1	38	24
 cy/erthyglau/john-sparkes-comedian	4840	22	0	0	0	433	7	1	59	49
 cy/erthyglau/john-williams-a-madog	6045	27	2	0	0	234	5	1	41	19
 cy/erthyglau/john-williams-ystrad-meurig	6332	24	0	0	0	397	7	1	72	34
+cy/erthyglau/jonathan-rogers-croes-sior	5320	20	0	0	0	553	5	1	68	71
 cy/erthyglau/joseph	3509	26	1	0	0	33	7	1	7	2
 cy/erthyglau/ken-rees-y-dihangiad-mawr	5372	25	0	0	0	508	7	1	69	62
+cy/erthyglau/kenny-morgans-munich	4879	20	0	0	0	451	7	1	78	43
 cy/erthyglau/language	7303	23	0	0	0	384	7	1	46	42
 cy/erthyglau/learning	7395	23	0	0	0	354	6	1	42	39
 cy/erthyglau/leighton-rees-pencampwr-dartiau	4877	22	0	0	0	410	8	1	69	38
@@ -1222,6 +1226,7 @@ cy/erthyglau/tai-hir-buallt	8908	26	0	0	0	364	14	1	57	34
 cy/erthyglau/tai-teras	4455	22	1	0	0	214	10	1	37	20
 cy/erthyglau/tanchwa-glofa-albion-cilfynydd-1894	7402	28	0	0	0	435	6	1	85	35
 cy/erthyglau/tanchwa-glofa-dinas-1879	4317	21	0	0	0	289	5	1	69	15
+cy/erthyglau/tanchwa-glofa-llanerch-1890	4793	25	0	0	0	414	5	1	81	33
 cy/erthyglau/ted-lewis-machynlleth-pel-fas	4495	24	0	0	0	296	5	1	62	20
 cy/erthyglau/temlau-wedi-eu-gosod-gan-y-ser	6409	23	0	0	0	189	8	1	24	23
 cy/erthyglau/terfysg-amlwch-1817	4863	23	0	0	0	390	8	1	70	34
@@ -1250,6 +1255,7 @@ cy/erthyglau/unconquered	10248	24	0	0	0	419	9	1	49	47
 cy/erthyglau/welsh-not	7409	30	6	0	0	239	10	1	21	32
 cy/erthyglau/welsh-revival	7087	26	2	0	0	360	9	1	32	48
 cy/erthyglau/william-davies-evans-gwyddbwyll	4350	20	0	0	0	279	6	1	51	23
+cy/erthyglau/william-fuller-vc	5047	23	2	0	0	378	5	1	51	45
 cy/erthyglau/william-hall	6359	26	2	0	0	376	12	1	65	33
 cy/erthyglau/william-jones-elusendai-trefynwy	3849	23	0	0	0	250	5	1	47	21
 cy/erthyglau/william-marshal-a-i-bum-mab	6664	29	1	0	0	435	13	1	52	57
@@ -2549,10 +2555,8 @@ cy/oesoedd/medieval	10236	115	0	0	10	9	296	1	1	1
 cy/oesoedd/modern	14311	253	0	0	7	9	287	1	1	1
 cy/oesoedd/revival	7450	118	0	0	4	0	133	1	0	0
 cy/oesoedd/roman	13914	80	1	0	5	459	75	1	54	53
-cy/oesoedd/saints	27376	392	0	0	7	0	425	1	0	0
-cy/oesoedd/today	7588	130	0	0	5	28	121	1	3	3
 cy/oesoedd/saints	27386	392	0	0	7	0	426	1	0	0
-cy/oesoedd/today	7513	129	0	0	5	28	120	1	3	3
+cy/oesoedd/today	7588	130	0	0	5	28	121	1	3	3
 cy/oesoedd/tudor	6811	113	0	0	4	9	118	1	1	1
 cy/pobl/a-g-edwards	7208	23	0	0	3	336	16	1	62	26
 cy/pobl/abraham-matthews	6538	23	0	0	3	383	15	1	74	30
@@ -4337,10 +4341,8 @@ en/ages/medieval	10741	115	0	0	10	9	296	1	1	1
 en/ages/modern	14241	253	0	0	7	9	287	1	1	1
 en/ages/revival	7691	118	0	0	4	9	133	1	1	1
 en/ages/roman	14461	80	1	0	5	459	75	1	54	53
-en/ages/saints	29596	392	0	0	7	0	425	1	0	0
-en/ages/today	7318	130	0	0	5	28	121	1	3	3
 en/ages/saints	29605	392	0	0	7	0	426	1	0	0
-en/ages/today	7265	129	0	0	5	28	120	1	3	3
+en/ages/today	7318	130	0	0	5	28	121	1	3	3
 en/ages/tudor	6963	113	0	0	4	9	118	1	1	1
 en/battles/aber-tywi	4907	22	1	0	3	163	8	1	22	18
 en/battles/aberafan-castle-stormed	3960	24	2	0	3	129	8	1	23	10
@@ -5834,6 +5836,7 @@ en/long-reads/fwa	7252	26	0	0	0	316	8	1	33	43
 en/long-reads/gary-jones-stargate-actor	4992	21	0	0	0	394	6	1	53	48
 en/long-reads/gentry-houses	5632	22	0	0	0	289	11	1	53	25
 en/long-reads/george-auger-cardiff-giant	4517	20	0	0	0	348	5	1	59	32
+en/long-reads/geraint-watkins-pianist	5062	23	0	0	0	501	5	1	74	54
 en/long-reads/gerald-description-of-wales	6058	26	0	0	0	153	9	1	31	10
 en/long-reads/gesail-gyfarch-stone	6667	26	0	0	0	234	10	1	58	10
 en/long-reads/gilwern-llanelly-hill	5593	25	0	0	0	162	7	1	30	13
@@ -5890,9 +5893,11 @@ en/long-reads/john-morris-age-of-arthur	5218	25	0	0	0	248	7	1	38	24
 en/long-reads/john-sparkes-comedian	5052	22	0	0	0	433	7	1	59	49
 en/long-reads/john-williams-madog-enquiry	6450	27	2	0	0	234	5	1	41	19
 en/long-reads/john-williams-ystrad-meurig	6559	24	0	0	0	397	7	1	72	34
+en/long-reads/jonathan-rogers-gc	5437	20	0	0	0	553	5	1	68	71
 en/long-reads/joseph	3827	26	1	0	0	33	7	1	7	2
 en/long-reads/ken-rees-great-escape	5403	25	0	0	0	508	7	1	69	62
 en/long-reads/kenfig-under-the-sand	8253	26	0	0	0	349	6	1	65	28
+en/long-reads/kenny-morgans-munich	4895	20	0	0	0	451	7	1	78	43
 en/long-reads/kerry-hill-dykes	8889	23	0	0	0	273	10	1	44	26
 en/long-reads/king-of-africa-lost-city	6162	25	0	0	0	179	8	1	30	16
 en/long-reads/kingdom-divided	6382	25	0	0	0	209	6	1	29	21
@@ -5914,6 +5919,7 @@ en/long-reads/llandaff-charters	5827	24	0	0	0	167	9	1	28	15
 en/long-reads/llanddulas-fish-trap	4486	24	0	0	0	133	9	1	29	8
 en/long-reads/llandovery-college	6869	28	0	0	0	361	5	1	62	33
 en/long-reads/llanegryn-and-its-rood-screen	9561	26	1	0	0	393	10	1	95	18
+en/long-reads/llanerch-colliery-explosion-1890	4872	25	0	0	0	414	5	1	81	33
 en/long-reads/llangurig	7131	23	0	0	0	273	9	1	69	12
 en/long-reads/llangwyllog-hoard	7000	24	0	0	0	261	10	1	61	13
 en/long-reads/llanwddyn	5549	28	0	0	0	302	10	1	40	35
@@ -6108,6 +6114,7 @@ en/long-reads/voice-for-peace	6028	25	0	0	0	340	9	1	44	39
 en/long-reads/wales-against-rome	10218	26	1	0	0	470	17	1	52	57
 en/long-reads/wales-and-the-popes	7620	26	0	0	0	231	8	1	34	22
 en/long-reads/wales-at-war	9644	24	0	0	0	581	13	1	64	69
+en/long-reads/wales-new-zealand	5594	22	0	0	0	326	7	1	49	31
 en/long-reads/wales-water-and-power	5842	26	0	0	0	217	8	1	37	19
 en/long-reads/wallace	4689	24	1	0	0	115	8	1	16	12
 en/long-reads/war-in-the-valleys	8408	24	0	0	0	346	8	1	55	32
@@ -6134,6 +6141,7 @@ en/long-reads/welsh-surnames	6017	28	1	0	0	251	7	1	43	23
 en/long-reads/what-if-wales-kept-its-wealth	9882	26	0	0	0	500	10	1	58	59
 en/long-reads/when-did-wales-become-a-country	8983	27	0	0	0	374	11	1	45	42
 en/long-reads/william-davies-evans-gambit	4460	20	0	0	0	279	6	1	51	23
+en/long-reads/william-fuller-vc	4983	23	2	0	0	378	5	1	51	45
 en/long-reads/william-hall	6342	26	2	0	0	376	12	1	65	33
 en/long-reads/william-jones-monmouth-almshouses	4063	23	0	0	0	250	5	1	47	21
 en/long-reads/william-marshal-and-his-five-sons	6987	29	1	0	0	435	13	1	52	57
@@ -8630,5 +8638,3 @@ en/visit/stdavids	1727	29	0	0	0	0	26	1	0	0
 en/visit/teifi	1768	29	0	0	0	0	26	1	0	0
 en/visit/tywi	1866	29	0	0	0	0	26	1	0	0
 en/visit/valleys	2185	33	0	0	0	0	29	1	0	0
-cy/erthyglau/william-fuller-vc	5047	23	2	0	0	378	5	1	51	45
-en/long-reads/william-fuller-vc	4983	23	2	0	0	378	5	1	51	45
