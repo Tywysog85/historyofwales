@@ -2187,6 +2187,7 @@ cy/pobl/clydno-eidyn	p02c324e9 p95087ee0 pf706254e s22c079a6 s29b54070 s422c7985
 cy/pobl/clydog	p572fd628 p845fd462 pa2bdd3aa s0be5dd87 s0d239c65 s1040dab5 s2419da34 s246f75a4 s33662dc5 s77a0a953 s80423cf5 s80c48409 s86a9ffa7 s942bcd11 sd5c66bdc sd8375e06 se633a39a se7061c40 se77f2903 sea2d212b
 cy/pobl/clydwyn	s132427fa s1b756461 s30d7860d s41a47b78 s6062d51e s65b6a691 s9f601967 sce89c8d1 se18e5e0b
 cy/pobl/coel-hen	p13d995c5 p97ff8c7a s0cf538c7 s15dae1db s15f801d1 s54bd7c35 s85f15e2c s8616d407 s8ce316cd s97fa0ed2 s9a03a4d9 sa23d3ebd sa52f69cd sc01eeec7 sfef38566 sff631889
+cy/pobl/colin-charvis	p60e24200 p821529fb pa15d2dc0 s06c52966 s2238fd87 s2542121b s2c9818a4 s5596acac s57fd8e09 s65cced83 s6ada0665 s98deba15 sbfedae00 sd4ee21bf sd5c7b1f2 sd99c36c4 sff9cd5e1
 cy/pobl/colin-jackson	p2a6f2421 p4cf8a314 pbf25b5b3 s0a6178b8 s1e1522b6 s2a37762b s3c9c74cd s45496980 s4e57e820 s52e6cf3f s55052034 s6ec36084 s836d6d6f s8eb26f45 sa51506fa sbafa1683 sbf595665 sc21d0d06 scdde0cb3
 cy/pobl/colin-jones	p149036d7 pd590e717 s538eee0b s77563fdd s9954b36f sb07ef1c4 sbf5d1d00 sc0639792 sda9b7762
 cy/pobl/collen	p60a4917f p8c2f2f28 pc497aa2f s010dff6c s074fac58 s34dc5cf2 s453ffc53 s5c9b3878 s85ea0c31 s9599fad1 s97853b77 sb3318f16 sb3dda48e see8bd8b2
@@ -2585,6 +2586,7 @@ cy/pobl/john-wynn-gwydir	p1a44e772 p1a86f75d p66282f50 p6e3c14cb s22c079a6 s25e8
 cy/pobl/johnny-owen	p1a8cd857 p244e94de p91d9f4fd s29ab6508 s3f9092db s42986f6f s4f85fde1 s547e99e8 s59c08aa7 s6ac139b9 s779cdc3a s77acf18a sb465dad9 sbead24e6 sc0639792 scae553e4 sd1b77c53 sd1e205a4 sd2e5ee0c sd3c5d20b sd706f893 seaf6a4db sebdb2149
 cy/pobl/jonathan-davies	p075d993b p12c9abc7 p9d9d2f37 paef3f0fc s00d85201 s0c194a51 s0cb291da s114a221f s12bb9ec1 s32c141c7 s588df965 s591e19d0 s59997d49 s6f222e96 s72d6a0a6 s826eb794 sa349781b
 cy/pobl/jonathan-roose	p17df76c7 p3090d04c pf41dd291 s1efe7f41 s238b9a55 s260057ec s34ced7dd s40976575 s4c3ca4e0 s55a839e6 s6676d456 s669b6c94 s6a4e1123 s7e270aca s88ef212a sa1469f00 sbd549c76 sccd97b6c sd3c00a8e sdb0f6cc3
+cy/pobl/jonathan-thomas-rugby	p821529fb pa15d2dc0 pe5617983 s0a6f397d s1a2d1f51 s223075a3 s479c6b9e s49545b6e s4e1d7cef s56a328ef s6efb83bd s89236ce3 sa4fd005b sa5714ba6 sa9658fdd sadf45318 sc3c94e5e sd50383e3 secfac70d sf042a84c
 cy/pobl/joseph-harris-gomer	pd6463ab5 s0dda9af3 s4b00ca81 s627f0890 s7b7aea74 s9d1d6172 sa92ba951 sc6c76f66 sc94ab240 se6484b6f
 cy/pobl/joseph-parry	p689f8984 s5f46581a s76b7d91f s7ec437fc s806bf5e0 s839792c4 s8a96d9fb sb0525af2 sb2ef51da sc00bf76e se1994e3a se382ab4f
 cy/pobl/jpr-williams	p1dbc03a3 p35d13905 s09d06c0b s14c5dbd2 s22b1fb50 s3867430d s3df034e3 s3fdadd2a s475f9a75 s507823e8 s5cfd3cb3 s61b962fc s87e2e256 s87fa572e s8a6ada31 saaa6ec38 sbfe8220a se3912f9a
@@ -5282,6 +5284,7 @@ en/people/clydno-eidyn	p02c324e9 p95087ee0 pf706254e s22c079a6 s29b54070 s422c79
 en/people/clydog	p572fd628 p845fd462 pa2bdd3aa s0be5dd87 s0d239c65 s1040dab5 s2419da34 s246f75a4 s33662dc5 s77a0a953 s80423cf5 s80c48409 s86a9ffa7 s942bcd11 sd5c66bdc sd8375e06 se633a39a se7061c40 se77f2903 sea2d212b
 en/people/clydwyn	s132427fa s1b756461 s30d7860d s41a47b78 s6062d51e s65b6a691 s9f601967 sce89c8d1 se18e5e0b
 en/people/coel-hen	p13d995c5 p97ff8c7a s0cf538c7 s15dae1db s15f801d1 s54bd7c35 s85f15e2c s8616d407 s8ce316cd s97fa0ed2 s9a03a4d9 sa23d3ebd sa52f69cd sc01eeec7 sfef38566 sff631889
+en/people/colin-charvis	p60e24200 p821529fb pa15d2dc0 s06c52966 s2238fd87 s2542121b s2c9818a4 s5596acac s57fd8e09 s65cced83 s6ada0665 s98deba15 sbfedae00 sd4ee21bf sd5c7b1f2 sd99c36c4 sff9cd5e1
 en/people/colin-jackson	p2a6f2421 p4cf8a314 pbf25b5b3 s0a6178b8 s1e1522b6 s2a37762b s3c9c74cd s45496980 s4e57e820 s52e6cf3f s55052034 s6ec36084 s836d6d6f s8eb26f45 sa51506fa sbafa1683 sbf595665 sc21d0d06 scdde0cb3
 en/people/colin-jones	p149036d7 pd590e717 s538eee0b s77563fdd s9954b36f sb07ef1c4 sbf5d1d00 sc0639792 sda9b7762
 en/people/collen	p60a4917f p8c2f2f28 pc497aa2f s010dff6c s074fac58 s34dc5cf2 s453ffc53 s5c9b3878 s85ea0c31 s9599fad1 s97853b77 sb3318f16 sb3dda48e see8bd8b2
@@ -5680,6 +5683,7 @@ en/people/john-wynn-gwydir	p1a44e772 p1a86f75d p66282f50 p6e3c14cb s22c079a6 s25
 en/people/johnny-owen	p1a8cd857 p244e94de p91d9f4fd s29ab6508 s3f9092db s42986f6f s4f85fde1 s547e99e8 s59c08aa7 s6ac139b9 s779cdc3a s77acf18a sb465dad9 sbead24e6 sc0639792 scae553e4 sd1b77c53 sd1e205a4 sd2e5ee0c sd3c5d20b sd706f893 seaf6a4db sebdb2149
 en/people/jonathan-davies	p075d993b p12c9abc7 p9d9d2f37 paef3f0fc s00d85201 s0c194a51 s0cb291da s114a221f s12bb9ec1 s32c141c7 s588df965 s591e19d0 s59997d49 s6f222e96 s72d6a0a6 s826eb794 sa349781b
 en/people/jonathan-roose	p17df76c7 p3090d04c pf41dd291 s1efe7f41 s238b9a55 s260057ec s34ced7dd s40976575 s4c3ca4e0 s55a839e6 s6676d456 s669b6c94 s6a4e1123 s7e270aca s88ef212a sa1469f00 sbd549c76 sccd97b6c sd3c00a8e sdb0f6cc3
+en/people/jonathan-thomas-rugby	p821529fb pa15d2dc0 pe5617983 s0a6f397d s1a2d1f51 s223075a3 s479c6b9e s49545b6e s4e1d7cef s56a328ef s6efb83bd s89236ce3 sa4fd005b sa5714ba6 sa9658fdd sadf45318 sc3c94e5e sd50383e3 secfac70d sf042a84c
 en/people/joseph-harris-gomer	pd6463ab5 s0dda9af3 s4b00ca81 s627f0890 s7b7aea74 s9d1d6172 sa92ba951 sc6c76f66 sc94ab240 se6484b6f
 en/people/joseph-parry	p689f8984 s5f46581a s76b7d91f s7ec437fc s806bf5e0 s839792c4 s8a96d9fb sb0525af2 sb2ef51da sc00bf76e se1994e3a se382ab4f
 en/people/jpr-williams	p1dbc03a3 p35d13905 s09d06c0b s14c5dbd2 s22b1fb50 s3867430d s3df034e3 s3fdadd2a s475f9a75 s507823e8 s5cfd3cb3 s61b962fc s87e2e256 s87fa572e s8a6ada31 saaa6ec38 sbfe8220a se3912f9a

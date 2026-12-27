@@ -11,6 +11,8 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+("2026-12-27", "New Page: Colin Charvis", "Tudalen Newydd: Colin Charvis", "The Swansea back-row forward, born on 27 December 1972, who won 94 caps, captained Wales at the 2003 World Cup, toured with the Lions in 2001 and in 2007 scored his 22nd Test try, a world record for a forward.", "Blaenwr rheng ôl Abertawe, a aned ar 27 Rhagfyr 1972, a enillodd 94 o gapiau, a fu’n gapten Cymru yng Nghwpan y Byd 2003, a aeth ar daith gyda’r Llewod yn 2001 ac a sgoriodd ei 22ain cais prawf yn 2007, record byd i flaenwr.", "person-colin-charvis.html"),
+("2026-12-27", "New Page: Jonathan Thomas", "Tudalen Newydd: Jonathan Thomas", "The forward from Pembroke who captained the Ospreys at twenty-one, was part of the Wales Grand Slams of 2005 and 2008, and won 67 caps.", "Y blaenwr o Benfro a fu’n gapten ar y Gweilch yn un ar hugain, a fu’n rhan o Gampau Llawn Cymru yn 2005 a 2008, ac a enillodd 67 o gapiau.", "person-jonathan-thomas-rugby.html"),
     ("2026-12-27", "Llanerch, 1890: The Morning Abersychan Lost 176", "Llanerch, 1890: Y Bore y Collodd Abersychan 176",
      "A new long read: two months after a warning about its lamps, gas exploded in the pit above Abersychan. The youngest of the dead was eleven.",
      "Erthygl hir newydd: ddau fis wedi rhybudd am y lampau, ffrwydrodd nwy yn y pwll uwchlaw Abersychan. Un ar ddeg oed oedd yr ieuengaf o’r meirw.",
