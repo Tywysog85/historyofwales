@@ -716,3 +716,7 @@ Line numbers are fixed: the archive does not change except for entries added at 
 **New skills section as of 26 December 2026, 3 PM (word for word)**
 
 - Number-word What's New titles, factplaces text not woven, writers' worktree and added.json, holiday closing dates, Bing cumulative CSV, Old Style dates, Commons 429, shared saint pages woven, owner-approved verse box, food and custom sources, lost landscapes for 3D, Cwmhir swap, short forms of 22–25 Dec, offensive adverts in photos, Five savings SAVING line, sticky red buttons: lines 3938–3981
+
+**New skills as of 27 December 2026, evening (word for word)**
+
+- Checkers fix wrong cites, Substack page ideas, true negative facts to Ifan first, "3.5 m square" in Cymraeg, namesakes in long reads, writers and time limits, sport lead pictures, place names with "Welsh", long-read top picture captions, pages that can't reach 10 minutes, monument standing brief, finishing a stopped batch, Cymraeg buttons on the PC models and Cwmhir: lines 3985–3998
