@@ -1935,6 +1935,10 @@ PAGE["person-gus-risman.html"] = "c:Cardiff Bay Rugby Codebreakers (3).jpg@50% 2
 EXTRA["Dan Biggar 2015.jpg"] = ("Stefano Delfrate", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
     "Dan Biggar playing for the Ospreys against Zebre in Parma, 6 December 2015", "Dan Biggar yn chwarae i’r Gweilch yn erbyn Zebre yn Parma, 6 Rhagfyr 2015")
 PAGE["person-dan-biggar.html"] = "c:Dan Biggar 2015.jpg@50% 20%"
+EXTRA["Wales team at RWC.jpg"] = ("Manuel", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+    "The Wales team at the World Cup in Nantes, 9 September 2007, the day Colin Charvis came off the bench to score against Canada", "Tîm Cymru yng Nghwpan y Byd yn Nantes, 9 Medi 2007, y diwrnod y daeth Colin Charvis oddi ar y fainc i sgorio yn erbyn Canada")
+PAGE["person-colin-charvis.html"] = "c:Wales team at RWC.jpg@30% 45%"
+PAGE["person-jonathan-thomas-rugby.html"] = "c:Millennium Stadium - Stadiwm y Mileniwm (8062048904).jpg@50% 50%"
 PAGE["sport.html"] = "c:Cardiff Bay Rugby Codebreakers - geograph.org.uk - 8355595.jpg@50% 40%"
 PAGE["person-jay-harris.html"] = "g:buil-swansea-guildhall"
 PAGE["person-liam-williams.html"] = "g:place-tonypandy"
