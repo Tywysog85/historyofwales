@@ -79,6 +79,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Pages a writer can't fill to 10 minutes** (27 Dec 2026): when blocked sources (NYT, Met archive, museum.wales) leave a page short, merge it at its true length and say so; never pad. maryjones.us now bot-checks scripts: read Guest's Mabinogion in Project Gutenberg 5160 instead; Bartrum's WCD full text loads from the archive.org djvu.txt address.
 
 The full wording of everything below: archive from line 3938 to its end ("New skills section as of 26 December 2026"), and older sections through `notes/skills-index.md`.
 
