@@ -2042,6 +2042,7 @@ cy/oesoedd/today	s83052723 s8a821ddf s9e7af12a
 cy/oesoedd/tudor	sf15dfe11
 cy/pobl/a-g-edwards	p0f7cde16 s10dd1cdb s11fd706b s13996c9d s41a41f81 s56851fa2 s5710fad4 s58a2461c s6fe4ce66 s7e14a790 s809d0f65 s8bf3d94d s8d29c28b sa471f14a sab9bf5e5 saddbac8b sb0e1b2ae sc4121e2d sc5c9db5d sdb197eb7 see20b8fc sf80c748e sfe550444
 cy/pobl/abraham-matthews	pd7b7587a s13f0907a s1fe78ddf s2d2104f8 s44d8418d s4b602230 s59b57ea4 s6f743349 s75b858f8 s78539f7d s83052723 s94731b5e s9a753456 sa0af1b53 sbd83b372 sc8cf6fb3 sdd30e6e3 se11771d7 se35cffeb
+cy/pobl/adam-jones-rugby	p075d993b p7a39ace2 pa15d2dc0 pe29573d6 s021b0446 s0b1d4577 s156b6b0c s3239aaa5 s474130c9 s55f8bf80 s5b6ce6fd s682b83a1 s6842553c s6c6266bb s72113c75 s7467ed33 s80088df6 s8d0d3023 s91cb2288 sa6c382bd sb43e0797 sc4d7c9a5 sc7c07841 sd31bf064 sdc4470e8 se26c4ac5 se935b347 sfd478f28
 cy/pobl/adam-of-usk	p13152589 p6d1b061e p7a1d3f05 p9416c691 s2aa9ee34 s333381b0 s4957b43e s66e7e74e s75afe3b1 s8df8777b sbaa91823 scd26be5c sdc2dfc1a sdf1ac9fd
 cy/pobl/aelhaearn	p1faf9ff9 p2224e24c pa2f0bcb8 s109162f5 s1b42dae1 s290219aa s3551c4c1 s46810cce s4c00c1df s5ead9b5b s6a8c9f29 s6c5b77a1 s72810fac s79395584 safa8023f sebbb9a09
 cy/pobl/aelrhiw	s005e6e0d s0635f39e s27c26b1c s447294eb s5b3ee100 s5bcab1f3 s7d2439ec s851516fc sabaf7e99 sc46453fc sdd3ad2be sdecad641 sf850c6ff sfcc1fe09
@@ -2837,6 +2838,7 @@ cy/pobl/richey-edwards	p14fea24d pa88f843c pec7e1736 pfb059a5a s0852dada s4f331d
 cy/pobl/riothamus	p5a1c24d5 s07dab316 s38ef5c15 s692fa7f2 s7e133b87 s95f82df1 s970d84b6 sf9fd0ea9
 cy/pobl/roald-dahl	p44ebc9e8 p572fd628 p94681c70 s0078dfeb s03bd7ae4 s21b34550 s58d7dd93 s5dc0521f s5e7d3e84 s71f541f0 s74f77838 s7787bd54 s8a893a6c s8e4b9ad2 sa0e76a07 sc5dc1a2f sca286279 sd731eff8 se54fcc53 sef58a6ef sf363dfbd
 cy/pobl/rob-brydon	p776ae108 s0cbcfc2c s0d18af8e s10172aa1 s12ffc447 s148c2ca6 s21e5503b s24c65cbb s26685af5 s3dcd45cf s4322daa2 s46c01bc6 s698e788f s6d88c0d4 s75508ed5 s7dde6836 s7f06dc7b s82386c59 s9a629a9c sa8297b3d sbeb69399 sbfcdbd20 sc631d715 sc8c8382b scd05e558 sd0a12fc4 sd20bb4a0 se0e10266 se162bb91 se5fd1cd0 sf2f259dc sfb60314a
+cy/pobl/rob-howley	p12c9abc7 pa15d2dc0 pda3b5e50 s0a11b5ee s0c53fad8 s1a80547e s1dcd94c6 s30865926 s43d64099 s4ca3064e s64b98ee9 s689e94b1 s6e3d65a0 s74203c0f s8ad60d5c s8e1c507e s9a9226cb sa5f20993 sa93a165e saf5c5894 sbf61ecb3 scbf99a24 sdb44be67 sdd495870 se2790d78 sed4eab42
 cy/pobl/robbie-regan	p695598c7 pfb059a5a s101d4cb8 s2798ecdb s292e4f78 s8a977890 s9ef6bdad sad14eed4 sb11ee5f4 sc0639792 sc0f69d14 scf3fb277 sd2e5ee0c seee3d9b1
 cy/pobl/robert-ap-gwilym-ddu	p26d84749 s2a264fdb s3a22c172 s45a23a2b s64d1ae53 s7355fbc4 s9c83fbf3 s9f1e32e4 sa36ca9f6 sc6c76f66 sdc9ac863 se54d37e1 se853eb2f sf8a6617c
 cy/pobl/robert-jones-surgeon	p2c2190db p67ced5a2 s0947f4bc s22a9a17f s31b637f6 s5c884184 s6f29407d s9aa04ae9 sb26f89f3 sde5c720f
@@ -5139,6 +5141,7 @@ en/mabinogion/rhonabwy	p66055dc6 s1211691f s149d1c38 s3478546d s3b6d1ed4 s5219fa
 en/mabinogion/taliesin	p7d6a85e8 pa06d6a09 s01438f6f s1c8115b7 s2732cbb2 s3f741e84 s5d687bab s624a562a s6c19814d s8409b74e s85b509cc s96546352 sc1aa777b sca699676 se2bfc8e1
 en/people/a-g-edwards	p0f7cde16 s10dd1cdb s11fd706b s13996c9d s41a41f81 s56851fa2 s5710fad4 s58a2461c s6fe4ce66 s7e14a790 s809d0f65 s8bf3d94d s8d29c28b sa471f14a sab9bf5e5 saddbac8b sb0e1b2ae sc4121e2d sc5c9db5d sdb197eb7 see20b8fc sf80c748e sfe550444
 en/people/abraham-matthews	pd7b7587a s13f0907a s1fe78ddf s2d2104f8 s44d8418d s4b602230 s59b57ea4 s6f743349 s75b858f8 s78539f7d s83052723 s94731b5e s9a753456 sa0af1b53 sbd83b372 sc8cf6fb3 sdd30e6e3 se11771d7 se35cffeb
+en/people/adam-jones-rugby	p075d993b p7a39ace2 pa15d2dc0 pe29573d6 s021b0446 s0b1d4577 s156b6b0c s3239aaa5 s474130c9 s55f8bf80 s5b6ce6fd s682b83a1 s6842553c s6c6266bb s72113c75 s7467ed33 s80088df6 s8d0d3023 s91cb2288 sa6c382bd sb43e0797 sc4d7c9a5 sc7c07841 sd31bf064 sdc4470e8 se26c4ac5 se935b347 sfd478f28
 en/people/adam-of-usk	p13152589 p6d1b061e p7a1d3f05 p9416c691 s2aa9ee34 s333381b0 s4957b43e s66e7e74e s75afe3b1 s8df8777b sbaa91823 scd26be5c sdc2dfc1a sdf1ac9fd
 en/people/aelhaearn	p1faf9ff9 p2224e24c pa2f0bcb8 s109162f5 s1b42dae1 s290219aa s3551c4c1 s46810cce s4c00c1df s5ead9b5b s6a8c9f29 s6c5b77a1 s72810fac s79395584 safa8023f sebbb9a09
 en/people/aelrhiw	s005e6e0d s0635f39e s27c26b1c s447294eb s5b3ee100 s5bcab1f3 s7d2439ec s851516fc sabaf7e99 sc46453fc sdd3ad2be sdecad641 sf850c6ff sfcc1fe09
@@ -5934,6 +5937,7 @@ en/people/richey-edwards	p14fea24d pa88f843c pec7e1736 pfb059a5a s0852dada s4f33
 en/people/riothamus	p5a1c24d5 s07dab316 s38ef5c15 s692fa7f2 s7e133b87 s95f82df1 s970d84b6 sf9fd0ea9
 en/people/roald-dahl	p44ebc9e8 p572fd628 p94681c70 s0078dfeb s03bd7ae4 s21b34550 s58d7dd93 s5dc0521f s5e7d3e84 s71f541f0 s74f77838 s7787bd54 s8a893a6c s8e4b9ad2 sa0e76a07 sc5dc1a2f sca286279 sd731eff8 se54fcc53 sef58a6ef sf363dfbd
 en/people/rob-brydon	p776ae108 s0cbcfc2c s0d18af8e s10172aa1 s12ffc447 s148c2ca6 s21e5503b s24c65cbb s26685af5 s3dcd45cf s4322daa2 s46c01bc6 s698e788f s6d88c0d4 s75508ed5 s7dde6836 s7f06dc7b s82386c59 s9a629a9c sa8297b3d sbeb69399 sbfcdbd20 sc631d715 sc8c8382b scd05e558 sd0a12fc4 sd20bb4a0 se0e10266 se162bb91 se5fd1cd0 sf2f259dc sfb60314a
+en/people/rob-howley	p12c9abc7 pa15d2dc0 pda3b5e50 s0a11b5ee s0c53fad8 s1a80547e s1dcd94c6 s30865926 s43d64099 s4ca3064e s64b98ee9 s689e94b1 s6e3d65a0 s74203c0f s8ad60d5c s8e1c507e s9a9226cb sa5f20993 sa93a165e saf5c5894 sbf61ecb3 scbf99a24 sdb44be67 sdd495870 se2790d78 sed4eab42
 en/people/robbie-regan	p695598c7 pfb059a5a s101d4cb8 s2798ecdb s292e4f78 s8a977890 s9ef6bdad sad14eed4 sb11ee5f4 sc0639792 sc0f69d14 scf3fb277 sd2e5ee0c seee3d9b1
 en/people/robert-ap-gwilym-ddu	p26d84749 s2a264fdb s3a22c172 s45a23a2b s64d1ae53 s7355fbc4 s9c83fbf3 s9f1e32e4 sa36ca9f6 sc6c76f66 sdc9ac863 se54d37e1 se853eb2f sf8a6617c
 en/people/robert-jones-surgeon	p2c2190db p67ced5a2 s0947f4bc s22a9a17f s31b637f6 s5c884184 s6f29407d s9aa04ae9 sb26f89f3 sde5c720f

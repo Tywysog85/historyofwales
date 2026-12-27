@@ -2558,10 +2558,11 @@ cy/oesoedd/modern	14311	253	0	0	7	9	287	1	1	1
 cy/oesoedd/revival	7450	118	0	0	4	0	133	1	0	0
 cy/oesoedd/roman	13914	80	1	0	5	459	75	1	54	53
 cy/oesoedd/saints	27386	392	0	0	7	0	426	1	0	0
-cy/oesoedd/today	7769	132	0	0	5	28	123	1	3	3
+cy/oesoedd/today	7962	134	0	0	5	28	125	1	3	3
 cy/oesoedd/tudor	6811	113	0	0	4	9	118	1	1	1
 cy/pobl/a-g-edwards	7208	23	0	0	3	336	16	1	62	26
 cy/pobl/abraham-matthews	6538	23	0	0	3	383	15	1	74	30
+cy/pobl/adam-jones-rugby	7192	32	7	0	5	597	18	1	86	67
 cy/pobl/adam-of-usk	5837	43	0	0	4	177	40	1	28	18
 cy/pobl/aelhaearn	5977	30	1	0	1	179	13	1	34	13
 cy/pobl/aelrhiw	4636	26	4	0	1	175	10	1	29	15
@@ -3357,6 +3358,7 @@ cy/pobl/richey-edwards	6779	25	0	0	1	393	19	1	45	53
 cy/pobl/riothamus	3235	23	0	0	1	138	13	1	18	17
 cy/pobl/roald-dahl	6547	38	0	0	1	272	28	1	36	32
 cy/pobl/rob-brydon	7345	23	0	0	1	507	17	1	47	74
+cy/pobl/rob-howley	8285	36	8	0	5	705	16	1	101	82
 cy/pobl/robbie-regan	5677	22	6	0	1	389	17	1	61	38
 cy/pobl/robert-ap-gwilym-ddu	6033	25	0	0	3	235	16	1	49	15
 cy/pobl/robert-jones-surgeon	6299	35	0	0	1	292	18	1	45	32
@@ -4089,7 +4091,7 @@ cy/trefi/blaenavon	6350	26	0	0	4	375	16	1	49	43
 cy/trefi/bodelwyddan	5434	26	0	0	4	269	18	1	44	26
 cy/trefi/borth	5641	25	1	0	4	241	13	1	39	23
 cy/trefi/brecon	5475	46	0	0	4	185	25	1	32	16
-cy/trefi/bridgend	6952	39	0	0	4	358	19	1	45	39
+cy/trefi/bridgend	7116	40	0	0	4	358	20	1	45	39
 cy/trefi/briton-ferry	6220	25	0	0	4	291	17	1	41	30
 cy/trefi/brymbo	6577	25	0	0	4	346	17	1	56	33
 cy/trefi/brynamman	7057	32	0	0	4	373	22	1	39	48
@@ -4346,7 +4348,7 @@ en/ages/modern	14241	253	0	0	7	9	287	1	1	1
 en/ages/revival	7691	118	0	0	4	9	133	1	1	1
 en/ages/roman	14461	80	1	0	5	459	75	1	54	53
 en/ages/saints	29605	392	0	0	7	0	426	1	0	0
-en/ages/today	7478	132	0	0	5	28	123	1	3	3
+en/ages/today	7648	134	0	0	5	28	125	1	3	3
 en/ages/tudor	6963	113	0	0	4	9	118	1	1	1
 en/battles/aber-tywi	4907	22	1	0	3	163	8	1	22	18
 en/battles/aberafan-castle-stormed	3960	24	2	0	3	129	8	1	23	10
@@ -6177,6 +6179,7 @@ en/mabinogion/rhonabwy	6037	25	1	0	6	205	11	1	34	19
 en/mabinogion/taliesin	6143	25	1	0	7	148	13	1	19	17
 en/people/a-g-edwards	7807	23	0	0	3	336	16	1	62	26
 en/people/abraham-matthews	7277	23	0	0	3	383	15	1	74	30
+en/people/adam-jones-rugby	7043	32	7	0	5	597	18	1	86	67
 en/people/adam-of-usk	6232	43	0	0	4	177	40	1	28	18
 en/people/aelhaearn	6274	30	1	0	1	179	13	1	34	13
 en/people/aelrhiw	5391	26	4	0	1	175	10	1	29	15
@@ -6972,6 +6975,7 @@ en/people/richey-edwards	7163	25	0	0	1	393	19	1	45	53
 en/people/riothamus	3437	23	0	0	1	138	13	1	18	17
 en/people/roald-dahl	6594	38	0	0	1	272	28	1	36	32
 en/people/rob-brydon	7632	23	0	0	1	507	17	1	47	74
+en/people/rob-howley	8314	36	8	0	5	705	16	1	101	82
 en/people/robbie-regan	5757	22	6	0	1	389	17	1	61	38
 en/people/robert-ap-gwilym-ddu	6499	25	0	0	3	235	16	1	49	15
 en/people/robert-jones-surgeon	6603	35	0	0	1	292	18	1	45	32
@@ -8394,7 +8398,7 @@ en/towns/blaenavon	6894	26	0	0	4	375	16	1	49	43
 en/towns/bodelwyddan	6181	26	0	0	4	269	18	1	44	26
 en/towns/borth	5916	25	1	0	4	241	13	1	39	23
 en/towns/brecon	5900	46	0	0	4	185	25	1	32	16
-en/towns/bridgend	7072	39	0	0	4	358	19	1	45	39
+en/towns/bridgend	7225	40	0	0	4	358	20	1	45	39
 en/towns/briton-ferry	6614	25	0	0	4	291	17	1	41	30
 en/towns/brymbo	6835	25	0	0	4	346	17	1	56	33
 en/towns/brynamman	7410	32	0	0	4	373	22	1	39	48
