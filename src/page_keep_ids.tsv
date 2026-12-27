@@ -1498,6 +1498,7 @@ cy/lleoedd/crosses-and-holy-well-of-cwm-gwaun	p8a5c7e47 p906dc352 s03708798 s038
 cy/lleoedd/crosses-and-stones-of-whitford-rhuddlan-and-trelawnyd	p1893cd36 p939c91dc pf140072e s09e67318 s1a3268b8 s24e921c8 s3592d668 s3f9584cf s500da7b2 s6b92ad9e s7ed4149d s873e2dba s92897365 sab01aa8c sc7b36a5a scdba7520 sf5999ea7
 cy/lleoedd/crosses-of-corwen-derwen-llandrillo-and-llanrhudd	p0130ecc3 p2a95759b pa12d8f5a s02de155f s041045b3 s39c54971 s412382cd s542abac8 s5e8b97fd s639efbd0 s7587b618 s8dddff16 sa0f5cf97 sb1d3704e sc0294c5c sc9f6dff9 sca586338 sd74d81c3 sd7b8f6b6 seedef587 sf7162d63 sfd63250e
 cy/lleoedd/crosses-of-eglwyswrw-and-nevern	pdbc416aa s1172545a s126d316e s183e2ec5 s1d400e90 s2a4d75bf s43b2aceb s4be5e084 s5a81d55e s65b534e5 s7b1461c3 s7c9e159c s822eafca s829693aa s8bba2514 s96f6e737 sa20dd97c saa5de17a sb271b4d1 sebdf5656
+cy/lleoedd/crosses-of-llangan-and-st-brides-major	p174a4509 p2fe1a4d6 s07137c50 s1189c310 s1902d4f1 s31656913 s42d3328a s43f80e51 s4ff1a16a s699c955d s73adef25 sc5cf59b6 sde148784 sfe4fbe41
 cy/lleoedd/crosses-of-mitchel-troy-penallt-kilgwrrwg-and-st-arvans	p8e85a230 pa70f3f04 pba3c610c s10d77056 s19b603bd s1e613d29 s236b9c8a s2b4b1e4e s3311cb68 s4653c601 s558e2429 s619723f3 s731fb4ca s8835d058 s94b3590e sa38ec109 sa6080ded sb1d16aa1 sb30562ef sbe8b08a9 sc0a197bc sc3277946 sc7f40e5b sd6a1ed47 sfcafcc83
 cy/lleoedd/crug-eryr-castle	p4abedbd9 s2f832278 s551af331 s5d7b7205 s6787feb8 s8dbf7728 sa0c5b142 sca1b39a8 sd8639b92 sf2a93996
 cy/lleoedd/crug-hywel	s3ffc2b55 s48302f16 s4bdf8320 s9b4234c1 sa08c3b36 saf0c61f6 sb4c1b32c sc45a391b se13f9453 sf34fc0f6
@@ -1540,6 +1541,7 @@ cy/lleoedd/dyffryn-ardudwy-chambered-tomb	peaa4b5e7 s0c21a671 s1883cbd9 s22c1919
 cy/lleoedd/dyffryn-circle-and-the-stones-of-puncheston	p8731121d s181b92f9 s1bb01f45 s240ea2b7 s2664cf28 s3fd8060b s4073e10c s5366d1c0 s684491dd s7afed7ac s7ca00f9f s84dfe819 s885a5efe s9fff0915 saefc2060 sb2fdbf22 sbbcc44b9 sc799fb8a sde0fd75a se0670a23 se3008846 sff79f244
 cy/lleoedd/dyfi-furnace	pe30254b2 s05ddd1ca s1c85e364 s3c607a1d s3c739fef s5a371a2e s5edf4972 s60a91d3b s79205b68 s7ce3450b s9af7ce32 sbd121038 sc494a258 se0201fd3
 cy/lleoedd/dyserth-castle	p21d7f7f5 s0f1dd285 s35d97a95 s37cd5f60 s4b5ffcf8 s5f835227 s768b0277 s86372fd3 s8d061157 s93a02270 s9b4cce46 s9e6d64b1 sa68b4f37 sb6860c15 sc096eb3d sce991c91 sde9b7c75 se0dd57d2 sf373ec0b
+cy/lleoedd/early-crosses-of-llangennith-llanmadoc-and-llangyfelach	pafb021f5 pe474602e pfb615017 s3971ca25 s51c1295f s6c557e87 s76aa4714 s795efeca s7a0ccb76 s8809ee87 s90753812 s9a5bd8df sc83ad147 se3c32647
 cy/lleoedd/east-orchard-castle	p69ef8ffa s2266c6a1 s3136f349 s411b6426 s455b710b s55050b2d s682d71dd s6b779c37 s79ea661c s930f7d53 s9ca24851 sbdac48db sf11fe0b7 sfc4a93f5
 cy/lleoedd/eglwys-gwyddelod-and-the-stones-of-tywyn	p5f638b1c p6dd8b460 s03708798 s08ede3b8 s0b79bf90 s0e954ef7 s12dc5d0d s21573cda s4073e10c s416a0dc0 s5a0f77de s681d2c59 sa0aa6fbf saafab841 sb075ba15 se99353f0 seb38c4a4 sf311ba00
 cy/lleoedd/eigiau	s5df70d0d s6774cbc3 sa0254b53 se804700e
@@ -6296,6 +6298,7 @@ en/places/crosses-and-holy-well-of-cwm-gwaun	p8a5c7e47 p906dc352 s03708798 s0382
 en/places/crosses-and-stones-of-whitford-rhuddlan-and-trelawnyd	p1893cd36 p939c91dc pf140072e s09e67318 s1a3268b8 s24e921c8 s3592d668 s3f9584cf s500da7b2 s6b92ad9e s7ed4149d s873e2dba s92897365 sab01aa8c sc7b36a5a scdba7520 sf5999ea7
 en/places/crosses-of-corwen-derwen-llandrillo-and-llanrhudd	p0130ecc3 p2a95759b pa12d8f5a s02de155f s041045b3 s39c54971 s412382cd s542abac8 s5e8b97fd s639efbd0 s7587b618 s8dddff16 sa0f5cf97 sb1d3704e sc0294c5c sc9f6dff9 sca586338 sd74d81c3 sd7b8f6b6 seedef587 sf7162d63 sfd63250e
 en/places/crosses-of-eglwyswrw-and-nevern	pdbc416aa s1172545a s126d316e s183e2ec5 s1d400e90 s2a4d75bf s43b2aceb s4be5e084 s5a81d55e s65b534e5 s7b1461c3 s7c9e159c s822eafca s829693aa s8bba2514 s96f6e737 sa20dd97c saa5de17a sb271b4d1 sebdf5656
+en/places/crosses-of-llangan-and-st-brides-major	p174a4509 p2fe1a4d6 s07137c50 s1189c310 s1902d4f1 s31656913 s42d3328a s43f80e51 s4ff1a16a s699c955d s73adef25 sc5cf59b6 sde148784 sfe4fbe41
 en/places/crosses-of-mitchel-troy-penallt-kilgwrrwg-and-st-arvans	p8e85a230 pa70f3f04 pba3c610c s10d77056 s19b603bd s1e613d29 s236b9c8a s2b4b1e4e s3311cb68 s4653c601 s558e2429 s619723f3 s731fb4ca s8835d058 s94b3590e sa38ec109 sa6080ded sb1d16aa1 sb30562ef sbe8b08a9 sc0a197bc sc3277946 sc7f40e5b sd6a1ed47 sfcafcc83
 en/places/crug-eryr-castle	p4abedbd9 s2f832278 s551af331 s5d7b7205 s6787feb8 s8dbf7728 sa0c5b142 sca1b39a8 sd8639b92 sf2a93996
 en/places/crug-hywel	s3ffc2b55 s48302f16 s4bdf8320 s9b4234c1 sa08c3b36 saf0c61f6 sb4c1b32c sc45a391b se13f9453 sf34fc0f6
@@ -6338,6 +6341,7 @@ en/places/dyffryn-ardudwy-chambered-tomb	peaa4b5e7 s0c21a671 s1883cbd9 s22c19196
 en/places/dyffryn-circle-and-the-stones-of-puncheston	p8731121d s181b92f9 s1bb01f45 s240ea2b7 s2664cf28 s3fd8060b s4073e10c s5366d1c0 s684491dd s7afed7ac s7ca00f9f s84dfe819 s885a5efe s9fff0915 saefc2060 sb2fdbf22 sbbcc44b9 sc799fb8a sde0fd75a se0670a23 se3008846 sff79f244
 en/places/dyfi-furnace	pe30254b2 s05ddd1ca s1c85e364 s3c607a1d s3c739fef s5a371a2e s5edf4972 s60a91d3b s79205b68 s7ce3450b s9af7ce32 sbd121038 sc494a258 se0201fd3
 en/places/dyserth-castle	p21d7f7f5 s0f1dd285 s35d97a95 s37cd5f60 s4b5ffcf8 s5f835227 s768b0277 s86372fd3 s8d061157 s93a02270 s9b4cce46 s9e6d64b1 sa68b4f37 sb6860c15 sc096eb3d sce991c91 sde9b7c75 se0dd57d2 sf373ec0b
+en/places/early-crosses-of-llangennith-llanmadoc-and-llangyfelach	pafb021f5 pe474602e pfb615017 s3971ca25 s51c1295f s6c557e87 s76aa4714 s795efeca s7a0ccb76 s8809ee87 s90753812 s9a5bd8df sc83ad147 se3c32647
 en/places/east-orchard-castle	p69ef8ffa s2266c6a1 s3136f349 s411b6426 s455b710b s55050b2d s682d71dd s6b779c37 s79ea661c s930f7d53 s9ca24851 sbdac48db sf11fe0b7 sfc4a93f5
 en/places/eglwys-gwyddelod-and-the-stones-of-tywyn	p5f638b1c p6dd8b460 s03708798 s08ede3b8 s0b79bf90 s0e954ef7 s12dc5d0d s21573cda s4073e10c s416a0dc0 s5a0f77de s681d2c59 sa0aa6fbf saafab841 sb075ba15 se99353f0 seb38c4a4 sf311ba00
 en/places/eigiau	s5df70d0d s6774cbc3 sa0254b53 se804700e

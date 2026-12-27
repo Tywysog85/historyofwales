@@ -249,6 +249,8 @@ LONG["sampsons-jack-and-the-standing-stones-of-west-gower"] = _page([
      "-> town-swansea.html | Abertawe"),
     ("-> story-stones.html | The Standing Stones of Wales",
      "-> story-stones.html | Meini Hirion Cymru"),
+    ("-> place-early-crosses-of-llangennith-llanmadoc-and-llangyfelach.html | Early Crosses of Llangennith, Llanmadoc and Llangyfelach",
+     "-> place-early-crosses-of-llangennith-llanmadoc-and-llangyfelach.html | Croesau Cynnar Llangynydd, Llanmadog a Llangyfelach"),
 ])
 
 PLACES = [
