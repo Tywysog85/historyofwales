@@ -262,6 +262,8 @@ LONG["coychurch-crosses-and-the-stones-of-nottage-and-pyle"] = _page([
      "-> place-carewcross.html | Croes Caeriw"),
     ("-> story-inscribed.html | Every Early Inscribed Stone of Wales",
      "-> story-inscribed.html | Cerrig Arysgrifenedig Cynnar Cymru"),
+    ("-> place-crosses-of-llangan-and-st-brides-major.html | Crosses of Llangan and St Bride’s Major",
+     "-> place-crosses-of-llangan-and-st-brides-major.html | Croesau Llangan a Saint-y-brid"),
 ])
 
 PLACES = [

@@ -650,7 +650,7 @@ ADD["event:Gerald’s journey"] = dict(
         "cyfarfu’r Archesgob Baldwin, gyda Ranulf de Glanvill, ustus y brenin, â’r Arglwydd Rhys a llawer o uchelwyr y parthau hynny, "
         "ac esboniwyd ei bregeth ar y Groesgad i’r Cymry gan gyfieithydd." + "[[cite:f3b-gerald-radnor]]",
         "Cododd Gerallt yn gyntaf, ar anogaeth addewidion y brenin a’r archesgob a’r ustus, syrthio wrth draed Baldwin a chymryd "
-        "arwydd y groes. Dilynwyd ef gan Pedr, esgob Tyddewi, ac yna gan Einion ab Einion Clud, tywysog Elfael, a gododd a dweud "
+        "arwydd y groes. Dilynwyd ef gan Bedr, esgob Tyddewi, ac yna gan Einion ab Einion Clud, tywysog Elfael, a gododd a dweud "
         "wrth Rys, yr oedd wedi priodi ei ferch: ‘Fy nhad a’m harglwydd! gyda’th ganiatâd brysiaf i ddial y cam a wnaed i dad mawr "
         "pawb.’ Yr un noson cymerodd Maelgwn ap Cadwallon, tywysog Maelienydd, y groes hefyd, er i’w gyfeillion wylo o’i weld." + "[[cite:f3b-gerald-radnor]]",
         "## Gyda Rhys a’i feibion",
