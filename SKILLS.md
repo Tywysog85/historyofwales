@@ -79,6 +79,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Woven page lost old sources** (27 Dec): a grown page must carry every fact of its old `five_*.py` `ADD["place:<id>"]` top-up (grep `src/five_*.py` first), or keep-info stops the build ("source f26c-… gone"); weave those lines in EN+CY (Clynnog, PR to follow), never allow-list them
 - **Resume a short writer instead of a new one** (27 Dec): when a writer stops under its word targets, SendMessage the same agent with the gaps and the sources it already listed; it tops up in ~20 minutes without re-reading everything.
 - **Old chronicles and Welsh Journals, word for word** (27 Dec 2026): the Cymraeg of Brut y Tywysogion in Peniarth 20 is typed out page by page at `rhyddiaithganoloesol.caerdydd.ac.uk/en/ms-page.php?ms=Pen20&page=292` (curl works). Welsh Journals blocks the cloud: in the PC browser fetch `/search?query=…` and read the snippets, then `iiif.llyfrgell.cymru/manifests/2.0/<issue>/manifest.json` for the page picture.
 - **Home page Google summary** (Ifan, 27 Dec 2026): every word on the EN and CY home pages sits inside a `data-nosnippet` block (only on div/span/section, which Google honours), so Google can only show the meta description. `src/home_snippet_rule.py` stops the build on any loose text; run `python3 src/home_snippet_rule.py <folder>` on a saved copy to list it.
