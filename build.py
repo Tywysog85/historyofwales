@@ -3109,7 +3109,7 @@ _NOT_THIS_PERSON = {
     "revolution-1688-william-lloyd": ("richard-davies",), "corris-railway": ("edward-thomas",), "great-forest-of-brecknock": ("william-jones",),
     "red-kites": ("william-jones",), "ynys-hir": ("mary-jones", "jonathan-davies"), "blue-books": ("henry-vaughan",), "wool-and-the-looms": ("thomas-williams-llanidan",),
     "old-churches": ("william-salesbury",), "newport-ship": ("dewi-sant",),
-    "welsh-copper-chile": ("robert-owen",),
+    "welsh-copper-chile": ("robert-owen",), "amlwch-riots-1817": ("david-jones-artist",),
 }
 
 

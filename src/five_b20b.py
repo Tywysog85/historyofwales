@@ -120,7 +120,7 @@ _c("f20b-gatehouse-caergwrle", ("Gatehouse Gazetteer", "Gatehouse Gazetteer"),
     "wedyn; mae’r llenfur mewnol drylliog, o gynllun afreolaidd, o rwbel lleol â wyneb o garreg nadd sgwâr, gydag olion tyrau "
     "hirion ar ffurf D i’r gogledd a’r de-ddwyrain; olion grisiau tro a geudy yn nhrwch y llenfur ychydig i’r gorllewin o’r tŵr "
     "gogleddol; ffos wedi’i thorri yn y graig a chlawdd y tu hwnt iddi yn ei amddiffyn i’r gogledd a’r dwyrain; popty bara o’r "
-    "drydedd ganrif ar ddeg yn y gornel dde-ddwyreiniol, 4 m sgwâr a 1 m o uchder."),
+    "drydedd ganrif ar ddeg yn y gornel dde-ddwyreiniol, 4 m wrth 4 m a 1 m o uchder."),
    "https://gatehouse-gazetteer.info/Welshsites/304.html")
 
 _c("f20b-measure2011", ("Measure 2011", "Mesur 2011"),

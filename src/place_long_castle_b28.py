@@ -94,7 +94,7 @@ _s("cb28-cadw-dixtoncross", "Cadw, Dixton cross", "Cadw, croes Llandidiwg", "St 
    "single step 1.35 m square, an octagonal socket-stone about 0.75 m wide with large pyramid stops at the corners, and the "
    "original octagonal shaft surviving to 0.95 m; recorded in its present position in 1893; scheduled on 31 October 2002.",
    "Croes ganoloesol ar ei phen ei hun ym mynwent eglwys Sant Pedr, Llandidiwg, tua 4 m i’r gorllewin o’r tŵr gorllewinol: "
-   "un gris 1.35 m sgwâr, carreg soced wythochrog tua 0.75 m o led gyda phennau pyramid mawr ar y corneli, a’r siafft "
+   "un gris 1.35 m wrth 1.35 m, carreg soced wythochrog tua 0.75 m o led gyda phennau pyramid mawr ar y corneli, a’r siafft "
    "wythochrog wreiddiol yn goroesi i 0.95 m; fe’i cofnodwyd yn ei lle presennol yn 1893; fe’i cofrestrwyd ar 31 Hydref 2002.",
    _SAM + "3903")
 _s("cb28-cadw-hadnock", "Cadw, Little Hadnock", "Cadw, Little Hadnock", "Little Hadnock Roman Villa, Dixton Newtown (scheduled monument MM195, record 305)", *_CADW,
@@ -424,7 +424,7 @@ _s("cb28-gh-eastorchard", "Gatehouse, East Orchard", "Gatehouse, East Orchard", 
    "tile, green window glass, an ornamented bronze buckle, iron scissors and a few medieval sherds. Gatehouse: said to be a "
    "possibly fortified manor house of the Berkerolles; D. J. C. King and C. J. Spurgeon class it as a house, not a castle. "
    "Coflein 18619; Cadw GM082; listed buildings 83125 and 83118.",
-   "Coflein: clwstwr maenoraidd wedi’i osod yn llac o gwmpas dau gwrt dros ardal tua 75 m sgwâr; neuadd yw’r brif res gyda "
+   "Coflein: clwstwr maenoraidd wedi’i osod yn llac o gwmpas dau gwrt dros ardal tua 75 m wrth 75 m; neuadd yw’r brif res gyda "
    "rhesi dau neu dri llawr bob pen; mae olion cegin, ysgubor fawr, capel a cholomendy; credir bod y prif adeiladwaith o’r "
    "14eg ganrif gydag ychwanegiadau diweddarach, a datgymalwyd y tŷ o 1756 ymlaen. Ymddiriedolaeth Archaeolegol "
    "Morgannwg-Gwent: pan syrthiodd mur pared, rhoddodd y rwbel caeedig deilsen grib fawr, gwydr ffenestr gwyrdd, bwcl efydd "
@@ -455,7 +455,7 @@ _s("cb28-cadw-dovecote", "Cadw, East Orchard", "Cadw, East Orchard", "Dovecote a
    "with a segmental head, low-pitched gables with some crow-steps, and walls lined inside with nesting boxes; one of the "
    "two most complete survivals of the East Orchard great house.",
    "Mae’r colomendy yn dyddio o’r 16eg ganrif yn ôl pob tebyg, ac fe’i troswyd efallai’n ysgubor ŷd ganol y 19eg ganrif; "
-   "adeilad talcennog ar ei ben ei hun tua 4 m sgwâr o rwbel calchfaen lias lleol gyda chonglfeini nadd, drws bach ar y de "
+   "adeilad talcennog ar ei ben ei hun tua 4 m wrth 4 m o rwbel calchfaen lias lleol gyda chonglfeini nadd, drws bach ar y de "
    "â phen bwaog, talcenni isel â rhai grisiau brain, a muriau wedi’u leinio y tu mewn â thyllau nythu; un o’r ddau "
    "weddillion mwyaf cyflawn o dŷ mawr East Orchard.",
    _LB + "83118")
@@ -817,7 +817,7 @@ LONG["dixton-motte"] = dict(
         "## Yr Eglwys wrth yr Afon",
         "Cadwodd eglwys Llandidiwg hen gyswllt dros y ffin. Pan ysgrifennodd William Coxe ei Historical Tour in Monmouthshire, a gyhoeddwyd yn 1801, nododd fod y sir gyfan yn esgobaeth Llandaf, ac eithrio Llandidiwg, Welsh Bicknor ac eglwys y Santes Fair yn Nhrefynwy, a berthynai i esgobaeth Henffordd.[[cite:cb28-coxe-dixton]]",
         "Daeth Coxe i lawr afon Gwy mewn cwch tua Threfynwy. Aeth heibio i gadwyn o fryniau coediog o Hadnock i’r Kymin a rhes o ddolydd breision, ‘gydag eglwys fach ond ddiarffordd Dixon, yn sefyll ger ymyl yr afon’.[[cite:cb28-coxe-dixton]]",
-        "Ym mynwent Sant Pedr mae croes ganoloesol yn sefyll o hyd, tua 4 metr i’r gorllewin o’r tŵr. Un gris 1.35 metr sgwâr yw ei sylfaen. Arni mae carreg soced wythochrog gyda phennau pyramid mawr ar y corneli, ac mae’r siafft wythochrog wreiddiol yn goroesi i uchder o 0.95 metr.[[cite:cb28-cadw-dixtoncross]] Fe’i cofnodwyd yn ei lle presennol yn 1893 ac fe’i cofrestrwyd yn 2002.[[cite:cb28-cadw-dixtoncross]]",
+        "Ym mynwent Sant Pedr mae croes ganoloesol yn sefyll o hyd, tua 4 metr i’r gorllewin o’r tŵr. Un gris 1.35 metr wrth 1.35 metr yw ei sylfaen. Arni mae carreg soced wythochrog gyda phennau pyramid mawr ar y corneli, ac mae’r siafft wythochrog wreiddiol yn goroesi i uchder o 0.95 metr.[[cite:cb28-cadw-dixtoncross]] Fe’i cofnodwyd yn ei lle presennol yn 1893 ac fe’i cofrestrwyd yn 2002.[[cite:cb28-cadw-dixtoncross]]",
         "## Ymweld â Llandidiwg",
         "Mae’r eglwys, y groes a’r twmpath gyda’i gilydd yn nolydd yr afon ychydig y tu allan i Drefynwy.[[cite:cb28-cadw-dixton,cb28-cadw-dixtoncross]] Heneb gofrestredig yw’r twmpath, ac mae Gatehouse yn atgoffa ymwelwyr fod y rhan fwyaf o safleoedd o’r fath ar dir preifat: gofynnwch ganiatâd y tirfeddiannwr, a pheidiwch byth ag aflonyddu ar heneb gofrestredig.[[cite:cb28-gh-dixton]]",
         "Mae tair haen o hanes yn cwrdd yn y ddôl hon: cefn gwlad Rhufeinig yr ail ganrif, eglwys a roddodd un o frenhinoedd Gwent i saint Llandaf, a thwmpath o flynyddoedd cyntaf y Normaniaid ar afon Gwy.[[cite:cb28-cadw-dixton,cb28-llandav-tituuc,cb28-gh-dixton]]",
@@ -1070,7 +1070,7 @@ LONG["east-orchard-castle"] = dict(
         "|| Gwarchodaeth | Heneb gofrestredig GM082; adeiladau rhestredig 83125 ac 83118[[cite:cb28-cadw-eastorchard,cb28-gh-eastorchard]]",
         "## Maenor uwchben Ddawan",
         "Saif yr adfeilion ar lethr yn wynebu’r dwyrain uwchben dyffryn bach afon Ddawan, a’r ffordd atynt drwy diroedd Rock Farm.[[cite:cb28-cadw-eastorchard,cb28-cadw-retainers]] Gwelodd Lewis hwy ‘ar ymyl llethr serth’, gyda nant fach yn troelli o gwmpas y codiad tir y safent arno a’r muriau drylliedig dan eiddew.[[cite:cb28-lewis-stathan]]",
-        "Mae cofnod y Comisiwn Brenhinol, Coflein, yn disgrifio clwstwr maenoraidd wedi’i osod yn llac o gwmpas dau gwrt, dros ardal tua 75 metr sgwâr.[[cite:cb28-gh-eastorchard]] Neuadd oedd y brif res, gyda rhesi dau neu dri llawr bob pen. Mae olion hefyd o gegin, ysgubor fawr, capel ar ei ben ei hun a cholomendy.[[cite:cb28-gh-eastorchard]] Credir bod y prif adeiladwaith o’r bedwaredd ganrif ar ddeg, gydag ychwanegiadau diweddarach.[[cite:cb28-gh-eastorchard]]",
+        "Mae cofnod y Comisiwn Brenhinol, Coflein, yn disgrifio clwstwr maenoraidd wedi’i osod yn llac o gwmpas dau gwrt, dros ardal tua 75 metr wrth 75 metr.[[cite:cb28-gh-eastorchard]] Neuadd oedd y brif res, gyda rhesi dau neu dri llawr bob pen. Mae olion hefyd o gegin, ysgubor fawr, capel ar ei ben ei hun a cholomendy.[[cite:cb28-gh-eastorchard]] Credir bod y prif adeiladwaith o’r bedwaredd ganrif ar ddeg, gydag ychwanegiadau diweddarach.[[cite:cb28-gh-eastorchard]]",
         "## Y Prif Adeilad",
         "Mae Cadw yn disgrifio’r prif adeilad yn sefyll ar dir gwastad ac yn edrych dros ddyffryn yr afon. Fe’i codwyd o garreg lwyd mewn haenau bras, gyda muriau tua 0.7 metr o drwch a hyd at 6 metr o uchder, ac nid oes to arno.[[cite:cb28-cadw-eastorchard]]",
         "Mae’r mur gogleddol yn sefyll i 6 metr o hyd, gyda thalcen yn ei ben dwyreiniol, tyllau sgwâr bach ac un ffenestr uchel. Mae’r mur dwyreiniol cyn daled, gydag agoriadau ffenestri a drws wedi’i gau ar lefel y llawr. Y tu mewn, mae plastr yn glynu wrth y muriau o hyd, yn enwedig yn uchel, ac mae lleoedd tân a simneiau ar ôl yn y lloriau uchaf.[[cite:cb28-cadw-eastorchard]]",
@@ -1088,7 +1088,7 @@ LONG["east-orchard-castle"] = dict(
         "## Neuadd y Gwŷr",
         "Cred Cadw i’r Stradlingiaid godi rhannau newydd o’r tŷ ddechrau’r unfed ganrif ar bymtheg. Un yw rhes hir unllawr, neuadd i wŷr East Orchard yn ôl pob tebyg, a rannai’r cwrt uchaf a’r isaf.[[cite:cb28-cadw-retainers]] Fe’i codwyd o rwbel calchfaen lias lleol, gyda gwaelod goleddol i’w muriau. Mae ei dau ddrws gyferbyn â’i gilydd, ac mae pen pigfain gan yr un dwyreiniol o hyd.[[cite:cb28-cadw-retainers]]",
         "Roedd gan ffenestr uwchben, a gofnodwyd yn 1869, ben trideilen. Trowyd y rhes yn ysgubor wedyn a chafodd do newydd yn y bedwaredd ganrif ar bymtheg, ac fe’i dangosir yn cael ei defnyddio ar fap y degwm yn 1839.[[cite:cb28-cadw-retainers]]",
-        "Adeilad talcennog ar ei ben ei hun tua 4 metr sgwâr yw’r colomendy, o’r unfed ganrif ar bymtheg yn ôl pob tebyg, gyda rhai grisiau brain ar ei dalcenni isel o hyd. Y tu mewn, mae ei furiau wedi’u leinio â thyllau nythu. Efallai iddo gael ei droi’n ysgubor ŷd yn y bedwaredd ganrif ar bymtheg.[[cite:cb28-cadw-dovecote]] Y neuadd a’r colomendy yw’r ddau weddillion mwyaf cyflawn o dŷ mawr East Orchard.[[cite:cb28-cadw-retainers,cb28-cadw-dovecote]]",
+        "Adeilad talcennog ar ei ben ei hun tua 4 metr wrth 4 metr yw’r colomendy, o’r unfed ganrif ar bymtheg yn ôl pob tebyg, gyda rhai grisiau brain ar ei dalcenni isel o hyd. Y tu mewn, mae ei furiau wedi’u leinio â thyllau nythu. Efallai iddo gael ei droi’n ysgubor ŷd yn y bedwaredd ganrif ar bymtheg.[[cite:cb28-cadw-dovecote]] Y neuadd a’r colomendy yw’r ddau weddillion mwyaf cyflawn o dŷ mawr East Orchard.[[cite:cb28-cadw-retainers,cb28-cadw-dovecote]]",
         "## Yn Adfail",
         "Ar ôl y Stradlingiaid aeth East Orchard i berchnogion newydd, teulu Jones o Gastell Ffwl-y-mwn, a gadawsant iddo adfeilio.[[cite:cb28-cadw-retainers]] Mae Coflein yn cofnodi i’r tŷ gael ei ddatgymalu o 1756 ymlaen.[[cite:cb28-gh-eastorchard]] Gwnaeth perchennog diweddarach y neuadd yn ysgubor a’r colomendy yn ysgubor ŷd yn ôl pob tebyg, ac mae’r ddau wedi sefyll yn wag ers amser hir.[[cite:cb28-cadw-retainers,cb28-cadw-dovecote]]",
         "Cofrestrwyd yr adfeilion yn heneb ar 3 Mai 1935, a rhestrwyd y neuadd a’r colomendy yn 1963.[[cite:cb28-cadw-eastorchard,cb28-cadw-retainers]]",

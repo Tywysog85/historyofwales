@@ -673,7 +673,7 @@ _c("f18b-cadw-neathabbey", ("Cadw", "Cadw"),
     "ddau deulu o Grynwyr, teulu Fox o Falmouth o 1792 a Joseph Tregelles Price o 1817, a than Price daeth yn enwog am "
     "beirianwaith o safon uchel, gan gynnwys locomotifau, peiriannau sefydlog a llongau ager; caeodd y gwaith yn 1886; "
     "mae’r ffwrnais, o rwbel tywodfaen Pennant, yn sgwâr ac yn meinhau, wedi’i chodi yn erbyn wyneb craig i’w llwytho’n "
-    "hwylus, tua 19.8 metr o uchder ar sylfaen tua 11.6 metr sgwâr; rhestredig Gradd II* fel un o ddwy o’r ffwrneisi "
+    "hwylus, tua 19.8 metr o uchder ar sylfaen tua 11.6 metr wrth 11.6 metr; rhestredig Gradd II* fel un o ddwy o’r ffwrneisi "
     "chwyth maen uchaf a godwyd erioed, yn rhan o heneb gofrestredig Gwaith Haearn Abaty Nedd."),
    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=82333")
 
@@ -729,7 +729,7 @@ ADD["person:david-thomas-iron"] = dict(
         "llongau ager.[[cite:f18b-cadw-neathabbey]]",
         "Codwyd dwy ffwrnais chwyth fawr iawn yno yn 1793, wedi’u cynllunio gan Peter Price, a oedd yn gyfarwydd â "
         "ffwrneisi Prydain ac America. Maent yn sefyll yn erbyn wyneb craig, er mwyn eu llwytho oddi uchod, ac mae un "
-        "ohonynt yn codi tua 19.8 metr o sylfaen tua 11.6 metr sgwâr. Mae Cadw yn eu cyfrif ymysg y ffwrneisi chwyth maen "
+        "ohonynt yn codi tua 19.8 metr o sylfaen tua 11.6 metr wrth 11.6 metr. Mae Cadw yn eu cyfrif ymysg y ffwrneisi chwyth maen "
         "uchaf a godwyd erioed, ac yn rhestru ffwrnais rhif 2 yn Radd II*. Caeodd y gwaith yn 1886.[[cite:f18b-cadw-neathabbey]]",
         "## Plwyf Llangatwg",
         "Roedd plwyf ei eni yn un o’r prysuraf yng Nghymru. Yn 1849 cafodd Samuel Lewis Langatwg-juxta-Nedd yr un mor "

@@ -18,7 +18,7 @@ FAQ = {
         ("What did Mitchell say about the Machen cross?",
          "She described part of a shaft fixed in a base ‘which has probably been tampered with, as it is sloped in an unusual manner’, standing on two steps on the south side of the church. Cadw records an octagonal shaft 0.88 m high in a square, chamfered socket-stone on two rubble-built steps 2.0 m square, recorded in its present position in 1893.",
          "Beth a ddywedodd Mitchell am groes Machen?",
-         "Disgrifiodd ran o goes wedi’i gosod mewn bôn yr ymyrrwyd ag ef yn ôl pob tebyg, gan ei fod yn goleddu mewn modd anarferol, yn sefyll ar ddau ris ar ochr ddeheuol yr eglwys. Mae Cadw yn cofnodi coes wythochrog 0.88 m o uchder mewn carreg soced sgwâr, siamffrog, ar ddau ris o rwbel 2.0 m sgwâr, a gofnodwyd yn ei safle presennol yn 1893."),
+         "Disgrifiodd ran o goes wedi’i gosod mewn bôn yr ymyrrwyd ag ef yn ôl pob tebyg, gan ei fod yn goleddu mewn modd anarferol, yn sefyll ar ddau ris ar ochr ddeheuol yr eglwys. Mae Cadw yn cofnodi coes wythochrog 0.88 m o uchder mewn carreg soced sgwâr, siamffrog, ar ddau ris o rwbel 2.0 m wrth 2.0 m, a gofnodwyd yn ei safle presennol yn 1893."),
         ("How has the Llantarnam cross changed since 1893?",
          "Mitchell saw a great deal of the shaft on four steps, ‘surmounted by a ball, substituted, it is needless to say, in modern times, for the cross’. Cadw today records the original socket-stone and the lower 1.8 m of the octagonal shaft, with modern steps beneath and a modern cross above.",
          "Sut mae croes Llantarnam wedi newid ers 1893?",

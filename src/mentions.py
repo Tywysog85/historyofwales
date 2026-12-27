@@ -83,6 +83,8 @@ STORY = {
     "story-fferreg.html": {"person-caratacus.html": None},
     "story-welsh-art-of-war.html": {"person-caratacus.html": None},   # Caradog ap Gruffudd at Mynydd Carn
     "story-william-the-conqueror-and-wales.html": {"person-caratacus.html": None},   # Caradog ap Gruffudd of Gwent
+    "story-rhayader-coldest-night-1940.html": {"town-newport.html": None},   # Newport in Shropshire
+    "story-emral-and-the-pulestons.html": {"town-newport.html": None},   # Newport in Shropshire
     "story-amlwch-riots-1817.html": {"person-david-jones-artist.html": None},   # David J. V. Jones, historian
     "story-bulkeley-papers-baron-hill.html": {"person-william-jones.html": None},   # a servant in the wage list of 1706
     "story-male-voice-choirs.html": {"person-caratacus.html": "person-caradog-griffith-rhys-jones.html"},

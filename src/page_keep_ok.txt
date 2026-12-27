@@ -254,3 +254,5 @@ en/places/lliw-reservoirs | references 7->6 | 2026-12-25 | new page moved from T
 cy/lleoedd/lliw-reservoirs | references 7->6 | 2026-12-25 | new page moved from Twentieth-Century to Victorian Wales, so the age-page reference changed
 en/ages/modern | pictures 284->283 | 2026-12-25 | the Lliw reservoirs (built 1862-94) moved to the Victorian age page
 cy/oesoedd/modern | pictures 284->283 | 2026-12-25 | the Lliw reservoirs (built 1862-94) moved to the Victorian age page
+en/long-reads/amlwch-riots-1817 | pictures 8->7 | 2026-12-27 | audit J07: the painter David Jones's card removed; the story's David J. V. Jones is the historian
+cy/erthyglau/terfysg-amlwch-1817 | pictures 8->7 | 2026-12-27 | audit J07: the painter David Jones's card removed; the story's David J. V. Jones is the historian

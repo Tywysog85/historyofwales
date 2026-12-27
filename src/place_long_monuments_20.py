@@ -104,7 +104,7 @@ CITES[_PD] = src(
 CITES[_HF] = src(
     "Cadw: CN116", "Cadw: CN116", "Hafotty Standing Stone, Henryd, scheduled monument CN116", *_CADW,
     "Cadw’s description: a standing stone, probably Bronze Age, 2.25 m high and nearly 0.8 m square.",
-    "Disgrifiad Cadw: maen hir, o’r Oes Efydd yn ôl pob tebyg, 2.25 m o uchder a bron 0.8 m sgwâr.",
+    "Disgrifiad Cadw: maen hir, o’r Oes Efydd yn ôl pob tebyg, 2.25 m o uchder a bron 0.8 m wrth 0.8 m.",
     url=_AM + "129902-hafotty-standing-stone-henryd")
 CITES[_MC] = src(
     "Cadw: CN340", "Cadw: CN340", "Maen Crwn standing stone, Penmaenmawr, scheduled monument CN340", *_CADW,
@@ -450,7 +450,7 @@ LONG["bwlch-y-ddeufaen-and-the-old-road"] = _page([
     ("## The Hafotty Stone",
      "## Maen Hafotty"),
     ("A mile north-north-east of Maen Penddu stands the Hafotty standing stone. Cadw records it as probably of the Bronze Age, 2.25 metres high and nearly 0.8 metres square.[[cite:" + _HF + "]] The Roman fort of Canovium lies 3.4 miles to its south-south-east, down in the Conwy valley.[[cite:" + _HF + "]]",
-     "Filltir i’r gogledd-gogledd-ddwyrain o Faen Penddu saif maen hir Hafotty. Mae Cadw yn ei gofnodi fel maen o’r Oes Efydd yn ôl pob tebyg, 2.25 metr o uchder a bron 0.8 metr sgwâr.[[cite:" + _HF + "]] Mae caer Rufeinig Canovium 3.4 milltir i’r de-de-ddwyrain ohono, i lawr yn nyffryn Conwy.[[cite:" + _HF + "]]"),
+     "Filltir i’r gogledd-gogledd-ddwyrain o Faen Penddu saif maen hir Hafotty. Mae Cadw yn ei gofnodi fel maen o’r Oes Efydd yn ôl pob tebyg, 2.25 metr o uchder a bron 0.8 metr wrth 0.8 metr.[[cite:" + _HF + "]] Mae caer Rufeinig Canovium 3.4 milltir i’r de-de-ddwyrain ohono, i lawr yn nyffryn Conwy.[[cite:" + _HF + "]]"),
     ("Bezant Lowe described a ‘Maen Hir’ in just this place: ‘situated in the middle of a field’ west-south-west of the farm of Hafoty, in Gyffin parish, and north-north-west of Llangelynin Old Church. ‘It is 7 feet high, 6 feet 9 inches in girth at the top, and 7 feet 6 inches at the base, and it tapers to a roundish point at the top. It is nearly round in section, except on the west, where there is a flat surface, about 2 feet 7 inches wide.’ And he added: ‘There is no other monolith, except Maen-y-Campau, in the immediate vicinity.’[[cite:" + _BLS + "]]",
      "Disgrifiodd Bezant Lowe ‘Maen Hir’ yn union yn y lle hwn: ‘situated in the middle of a field’ i’r gorllewin-de-orllewin o fferm Hafoty, ym mhlwyf Gyffin, ac i’r gogledd-gogledd-orllewin o Hen Eglwys Llangelynin. ‘It is 7 feet high, 6 feet 9 inches in girth at the top, and 7 feet 6 inches at the base, and it tapers to a roundish point at the top. It is nearly round in section, except on the west, where there is a flat surface, about 2 feet 7 inches wide.’ Ac ychwanegodd: ‘There is no other monolith, except Maen-y-Campau, in the immediate vicinity.’[[cite:" + _BLS + "]]"),
     ("His 7 feet is close to Cadw’s 2.25 metres. Near it he knew of no other standing stone but Maen y Campau, the Maen Penddu of today, a mile away.[[cite:" + _BLS + "," + _HF + "," + _PD + "]]",

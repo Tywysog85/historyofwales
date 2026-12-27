@@ -10,7 +10,7 @@ FAQ = {
         ("What is at Hafod-y-Dre?",
          "Cadw records about 120 small stones set into the turf in rows, covering an area of about 20 metres square, with a cairn 5.5 metres across about 8 metres to the south-west. In 1884 A. H. Cocks counted sixteen parallel rows forming a square 57 feet each way; the sixth row held 15 stones.",
          "Beth sydd yn Hafod-y-Dre?",
-         "Mae Cadw yn cofnodi tua 120 o gerrig bach wedi’u gosod yn y dywarchen mewn rhesi, dros ardal o tua 20 metr sgwâr, gyda charnedd 5.5 metr ar draws tua 8 metr i’r de-orllewin. Yn 1884 cyfrifodd A. H. Cocks un ar bymtheg o resi cyfochrog yn ffurfio sgwâr 57 troedfedd bob ffordd; roedd 15 maen yn y chweched rhes."),
+         "Mae Cadw yn cofnodi tua 120 o gerrig bach wedi’u gosod yn y dywarchen mewn rhesi, dros ardal o tua 20 metr wrth 20 metr, gyda charnedd 5.5 metr ar draws tua 8 metr i’r de-orllewin. Yn 1884 cyfrifodd A. H. Cocks un ar bymtheg o resi cyfochrog yn ffurfio sgwâr 57 troedfedd bob ffordd; roedd 15 maen yn y chweched rhes."),
         ("How old are the monuments?",
          "Cadw dates Hafod-y-Dre and Carreg-y-llech probably to the Bronze Age, c. 2300–800 BC, and Nant Heilyn to the Late Neolithic or Early Bronze Age.",
          "Pa mor hen yw’r henebion?",

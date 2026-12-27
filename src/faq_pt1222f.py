@@ -14,7 +14,7 @@ FAQ = {
         ("Where was Madog’s court?",
          "Madog’s chief court was Mathrafal, on a tributary of the Vyrnwy a little above Meifod, counted by the poets as the chief seat of Powys. Coflein records a banked and ditched enclosure about 100 metres square beside the river Banwy, with a mound 4.7 metres high at one corner, dug by archaeologists in 1989.",
          "Ble roedd llys Madog?",
-         "Prif lys Madog oedd Mathrafal, ar un o lednentydd Efyrnwy ychydig uwchlaw Meifod, a gyfrifid gan y beirdd yn brif sedd Powys. Mae Coflein yn cofnodi lloc â chlawdd a ffos tua 100 metr sgwâr wrth afon Banwy, gyda thwmpath 4.7 metr o uchder yn un gornel, a gloddiwyd gan archaeolegwyr yn 1989."),
+         "Prif lys Madog oedd Mathrafal, ar un o lednentydd Efyrnwy ychydig uwchlaw Meifod, a gyfrifid gan y beirdd yn brif sedd Powys. Mae Coflein yn cofnodi lloc â chlawdd a ffos tua 100 metr wrth 100 metr ar lan afon Banwy, gyda thwmpath 4.7 metr o uchder yn un gornel, a gloddiwyd gan archaeolegwyr yn 1989."),
         ("What happened to Powys after Madog died?",
          "His eldest son Llywelyn was killed very soon after him, and Powys was shared out between Owain Cyfeiliog, Iorwerth Goch and Madog’s other sons. J. E. Lloyd wrote that it was never again under the rule of a single prince.",
          "Beth a ddigwyddodd i Bowys wedi marw Madog?",
