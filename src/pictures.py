@@ -429,6 +429,9 @@ _BY = "https://creativecommons.org/licenses/by/"
 _BYSA = "https://creativecommons.org/licenses/by-sa/"
 _PD = "https://creativecommons.org/publicdomain/mark/1.0/"
 EXTRA = {
+    "Mabinogion_-_Peredur_and_the_bloody_spear.jpg": ("S. Williams", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
+        "Peredur sees the bleeding spear, from an old edition of the Mabinogion",
+        "Peredur yn gweld y waywffon waedlyd, o hen argraffiad o’r Mabinogion"),
     "Jubilee Tower - geograph.org.uk - 1325231.jpg": ("Chris Heaton", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0", "The stump of the Jubilee Tower on the summit of Moel Famau, highest point of the Clwydian Range, begun in 1810 for George III’s golden jubilee and blown down in 1862", "Bôn Tŵr y Jiwbilî ar gopa Moel Famau, man uchaf Bryniau Clwyd, a ddechreuwyd yn 1810 ar gyfer jiwbilî aur Siôr III ac a chwythwyd i lawr yn 1862"),
     "Kilns and chimneys at Porth Wen brickworks - geograph.org.uk - 1121394.jpg": ("Eric Jones", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0", "The three beehive kilns and chimneys of Porth Wen Brickworks, Llanbadrig, Ynys Môn", "Tair odyn gwch gwenyn a simneiau Gwaith Brics Porth Wen, Llanbadrig, Ynys Môn"),
     "Abergynolwyn nestling in the valley - geograph.org.uk - 1921533.jpg": ("John Firth", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0", "Abergynolwyn in the Dysynni valley, the village built in the 1860s for the men of Bryn Eglwys slate quarry", "Abergynolwyn yng nghwm Dysynni, y pentref a godwyd yn y 1860au i ddynion chwarel lechi Bryneglwys"),

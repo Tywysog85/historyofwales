@@ -79,6 +79,7 @@ Names in quotes are archive entries (look them up in `notes/skills-index.md`).
 ---
 
 ## New skills
+- **Camelot in the old books** (27 Dec 2026): Caxton’s 1485 preface to Malory (Gutenberg 1251) puts “the town of Camelot” in Wales, so never write that it was never found. The old French poems in English are free to quote: Comfort’s Chrétien (Gutenberg 831), Mason’s Wace (10472) and Marie de France (11417). Long-read `era` ids have no "princes": 1100–1485 is `medieval` or `glyndwr`. A full build can pass 10 minutes: run it in the background.
 - **27 Dec** (full text archive lines 3985–3998): true facts that read as negative go to Ifan first; Cymraeg "3.5 metr wrth 3.5 metr", never "3.5 metr sgwâr" for a square; a namesake needs `STORY` (`src/mentions.py`) and `_NOT_THIS_PERSON` (`build.py`); place names with "Welsh" go in `KEEP_TITLES`; never pad a page that blocked sources leave short.
 - **27 Dec, pictures:** a sport page's photos2.py lead picture shows twice already, so never put it in FIGS too; a `c:` file with a row in `src/pictures.py` shows that row's caption, so pick another picture or give it its own row; checkers drop an in-text copy of the page photo.
 - **27 Dec, helpers:** 2 pages per writer with the full time ("use the time"), checker beside the next writer; monument writers get `/mnt/project-files/monuments/writer-brief.md` unchanged plus the night's pages; resume a stopped batch from the worktree's untracked `src/woven_<batch>.py` with a RESUME NOTE. Substack ideas: `/sitemap.xml` and `/api/v1/posts/<slug>`.
