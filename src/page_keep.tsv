@@ -835,6 +835,7 @@ cy/digwyddiadau/yes-to-devolution	6518	38	0	0	4	301	13	1	37	36
 cy/erthyglau/ab-ithel-a-r-hen-gofnodion	5011	27	2	0	0	219	6	1	28	26
 cy/erthyglau/aberfan	5326	26	3	0	0	190	7	1	12	31
 cy/erthyglau/abergwesyn	7652	28	0	0	0	461	6	1	63	51
+cy/erthyglau/abergynolwyn-a-bryneglwys	7734	27	0	0	0	491	6	1	61	61
 cy/erthyglau/acton-griscom-a-sieffre	4279	25	0	0	0	166	6	1	36	10
 cy/erthyglau/adelina-patti-craig-y-nos	5755	28	0	0	0	168	9	1	28	14
 cy/erthyglau/aer-lingus-st-kevin-eryri-1952	5067	19	0	0	0	387	4	1	64	39
@@ -1955,7 +1956,7 @@ cy/lleoedd/wrexham-rc-cathedral	5985	31	0	0	6	391	8	1	60	43
 cy/lleoedd/wrexham-university	6053	28	1	0	6	382	9	1	48	48
 cy/lleoedd/y-bwlwarcau	5085	35	0	0	7	239	9	1	43	20
 cy/lleoedd/ybala	8167	31	0	0	4	378	13	1	43	47
-cy/lleoedd/ybere	9020	39	0	0	10	427	18	1	68	42
+cy/lleoedd/ybere	9228	40	0	0	10	427	19	1	68	42
 cy/lleoedd/ygaer	8113	31	0	0	5	375	13	1	44	47
 cy/lleoedd/ynys-seiriol	7386	36	0	0	10	438	8	1	56	54
 cy/lleoedd/yrysgwrn	8099	27	0	0	7	529	11	1	48	78
@@ -3187,7 +3188,7 @@ cy/pobl/martin-evans	3654	19	0	0	1	192	26	1	22	25
 cy/pobl/martyn-lloyd-jones	3011	21	2	0	1	85	15	1	21	4
 cy/pobl/mary-dillwyn	5838	23	0	0	1	309	18	1	55	29
 cy/pobl/mary-hopkin	6376	24	0	0	1	348	26	1	40	45
-cy/pobl/mary-jones	6086	41	1	0	3	223	29	1	37	22
+cy/pobl/mary-jones	6255	42	1	0	3	223	30	1	37	22
 cy/pobl/math	4392	36	0	0	5	93	73	1	17	7
 cy/pobl/matholwch	3931	34	0	0	5	69	71	1	15	4
 cy/pobl/maurice-turnbull	6727	31	2	0	1	552	17	1	50	87
@@ -3433,7 +3434,7 @@ cy/pobl/theophilus-evans	6432	41	1	0	6	210	26	1	27	25
 cy/pobl/theophilus-jones	6121	34	4	0	3	177	20	1	39	10
 cy/pobl/thomas-bushell	3146	25	0	0	3	158	21	1	23	17
 cy/pobl/thomas-button	6255	39	0	0	4	222	30	1	39	20
-cy/pobl/thomas-charles	6676	32	0	0	4	288	33	1	33	37
+cy/pobl/thomas-charles	6884	33	0	0	4	288	34	1	33	37
 cy/pobl/thomas-coke	8648	34	0	0	4	362	15	1	61	31
 cy/pobl/thomas-gee	3639	30	0	0	3	139	20	1	22	14
 cy/pobl/thomas-johnes	5922	27	0	0	4	266	19	1	48	22
@@ -5663,6 +5664,7 @@ en/library/wynne-history-wales-trahaearn-and-gruffudd-ap-cynan	9577	10	0	0	0	0	5
 en/long-reads/ab-ithel-old-records	5862	27	2	0	0	219	6	1	28	26
 en/long-reads/aberfan	5407	26	3	0	0	190	7	1	12	31
 en/long-reads/abergwesyn	7775	28	0	0	0	461	6	1	63	51
+en/long-reads/abergynolwyn-bryn-eglwys	7903	27	0	0	0	491	6	1	61	61
 en/long-reads/aberystwyth-storm-1938	4974	19	0	0	0	463	5	1	70	48
 en/long-reads/acton-griscom-geoffrey	4698	25	0	0	0	166	6	1	36	10
 en/long-reads/adelina-patti-craig-y-nos	6029	28	0	0	0	168	9	1	28	14
@@ -6783,7 +6785,7 @@ en/people/martin-evans	3789	19	0	0	1	192	26	1	22	25
 en/people/martyn-lloyd-jones	3186	21	2	0	1	85	15	1	21	4
 en/people/mary-dillwyn	6098	23	0	0	1	309	18	1	55	29
 en/people/mary-hopkin	6524	24	0	0	1	348	26	1	40	45
-en/people/mary-jones	6249	41	1	0	3	223	29	1	37	22
+en/people/mary-jones	6441	42	1	0	3	223	30	1	37	22
 en/people/math	4788	36	0	0	5	93	73	1	17	7
 en/people/matholwch	4344	34	0	0	5	69	71	1	15	4
 en/people/maurice-turnbull	6658	31	2	0	1	552	17	1	50	87
@@ -7029,7 +7031,7 @@ en/people/theophilus-evans	7091	41	1	0	6	210	26	1	27	25
 en/people/theophilus-jones	6954	34	4	0	3	177	20	1	39	10
 en/people/thomas-bushell	3315	25	0	0	3	158	21	1	23	17
 en/people/thomas-button	6733	39	0	0	4	222	30	1	39	20
-en/people/thomas-charles	6927	32	0	0	4	288	33	1	33	37
+en/people/thomas-charles	7152	33	0	0	4	288	34	1	33	37
 en/people/thomas-coke	9038	34	0	0	4	362	15	1	61	31
 en/people/thomas-gee	3842	30	0	0	3	139	20	1	22	14
 en/people/thomas-johnes	6374	27	0	0	4	266	19	1	48	22
@@ -7764,7 +7766,7 @@ en/places/wrexham-rc-cathedral	6189	31	0	0	6	391	8	1	60	43
 en/places/wrexham-university	6233	28	1	0	6	382	9	1	48	48
 en/places/y-bwlwarcau	5244	35	0	0	7	239	9	1	43	20
 en/places/ybala	8609	31	0	0	4	378	13	1	43	47
-en/places/ybere	9331	39	0	0	10	427	18	1	68	42
+en/places/ybere	9569	40	0	0	10	427	19	1	68	42
 en/places/ygaer	8761	31	0	0	5	375	13	1	44	47
 en/places/ynys-seiriol	7694	36	0	0	10	438	8	1	56	54
 en/places/yrysgwrn	8552	27	0	0	7	529	11	1	48	78
