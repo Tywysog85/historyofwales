@@ -1,0 +1,13 @@
+"""In Brief boxes for src/lr_david_jason_welsh_mother.py and src/lr_graham_sutton_weather.py."""
+BRIEF = {
+    "story-david-jason-welsh-mother.html": dict(
+        en="David Jason, who played Del Boy in Only Fools and Horses, was born in north London on 2 February 1940. His mother, Olwen Jones, was from Merthyr Tydfil, and by 1931 at least ten thousand young women from Wales were working in service in London. His first part in a film was Nogood Boyo in Under Milk Wood, made in the harbour at Fishguard with Richard Burton. In 1996 he put on a Welsh voice as Ivor Hardy, to play a trick on Rodney. He was knighted in 2005.",
+        cy="Yng ngogledd Llundain, ar 2 Chwefror 1940, y ganed David Jason, a chwaraeodd Del Boy yn Only Fools and Horses. Un o Ferthyr Tudful oedd ei fam, Olwen Jones, ac erbyn 1931 roedd o leiaf ddeng mil o fenywod ifanc o Gymru’n gweini yn Llundain. Ei ran gyntaf mewn ffilm oedd Nogood Boyo yn Under Milk Wood, a wnaed yn harbwr Abergwaun gyda Richard Burton. Yn 1996 gwnaeth lais Cymro, Ivor Hardy, i dynnu coes Rodney. Fe’i hurddwyd yn farchog yn 2005.",
+        about=dict(jobTitle="Actor", events=[("David Jason is born", "1940-02-02", "Edmonton, London")],
+                   alternateName=["David Jason Welsh mother", "Olwen Jones Merthyr Tydfil", "Nogood Boyo", "Ivor Hardy Only Fools and Horses"], homeLocation=None)),
+    "story-graham-sutton-weather.html": dict(
+        en="Sir Graham Sutton was born at Cwmcarn in Monmouthshire on 4 February 1903, the son of the village headmaster. He worked out how smoke spreads and thins in the wind, and sat on the Beaver Committee, whose report led to the Clean Air Act of 1956. He was head of the Meteorological Office from 1953 to 1965, the years of the first live television forecast, the telephone forecast, the new headquarters at Bracknell and the first weather computers. He died in Swansea in 1977.",
+        cy="Yng Nghwmcarn, sir Fynwy, ar 4 Chwefror 1903, y ganed Syr Graham Sutton, yn fab i brifathro’r pentref. Gweithiodd allan sut y mae mwg yn lledu ac yn teneuo yn y gwynt, a bu’n aelod o Bwyllgor Beaver, yr arweiniodd ei adroddiad at Ddeddf Aer Glân 1956. Bu’n bennaeth y Swyddfa Dywydd o 1953 hyd 1965, blynyddoedd y rhagolwg teledu byw cyntaf, y rhagolwg dros y ffôn, y pencadlys newydd yn Bracknell a’r cyfrifiaduron tywydd cyntaf. Bu farw yn Abertawe yn 1977.",
+        about=dict(jobTitle="Meteorologist", events=[("Graham Sutton is born", "1903-02-04", "Cwmcarn"), ("The first live television weather forecast", "1954-01-11", "London")],
+                   alternateName=["Oliver Graham Sutton", "Sir Graham Sutton meteorologist", "O. G. Sutton", "Graham Sutton Cwmcarn"], homeLocation=None)),
+}
