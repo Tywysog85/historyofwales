@@ -1820,6 +1820,7 @@ LONG["town-merthyr-tydfil"] = dict(rich=True, en=[
     "-> story-richard-davies-actor-dowlais.html | Richard Davies, actor from Dowlais",
     "-> story-david-jason-welsh-mother.html | David Jason’s mother from Merthyr",
     "-> story-mary-quant-welsh-parents.html | Mary Quant, daughter of Kidwelly and Merthyr",
+    "-> story-megan-watts-hughes.html | Megan Watts Hughes, who drew with her voice",
 ], cy=[
     "Mae Merthyr Tudful yn cymryd ei henw oddi wrth Tudful, merch y Brenin Brychan. Gwnaeth ei phedwar gwaith haearn mawr hi’n dref fwyaf Cymru rhwng 1800 a 1860, a daeth Dowlais yn waith haearn mwyaf y byd.[[cite:g09-morgan-placenames,g09-mw-rhydycar,cadw-dowlais]]",
     "|| Gwaith Haearn Dowlais | 1759[[cite:mr-ggat]]",
@@ -1841,6 +1842,7 @@ LONG["town-merthyr-tydfil"] = dict(rich=True, en=[
     "-> story-richard-davies-actor-dowlais.html | Richard Davies, actor o Ddowlais",
     "-> story-david-jason-welsh-mother.html | Mam David Jason o Ferthyr",
     "-> story-mary-quant-welsh-parents.html | Mary Quant, merch Cydweli a Merthyr",
+    "-> story-megan-watts-hughes.html | Megan Watts Hughes, a dynnai luniau â’i llais",
 ])
 
 LONG["town-aberfan"] = dict(rich=True, en=[
@@ -2229,6 +2231,7 @@ LONG["town-brynmawr"] = dict(rich=True, en=[
     "In the summer of 1931 more than a hundred volunteers, 41 of them from abroad, built an open-air swimming pool and a park on an old rubbish tip. Opened in July 1932, it was the first international voluntary project in Britain.[[cite:g09-coflein-brynpool]]",
     "## The cinema",
     "The market hall of 1894 is now the Market Hall Cinema, the oldest cinema in Wales.[[cite:g09-bg-markethall]]",
+    "-> story-benbow-phillips-brazil.html | Nova Cambria, the Welsh in Brazil",
 ], cy=[
     "Gwaun Helygen, comin yr helyg, oedd Bryn-mawr gynt, a chafodd ei henw newydd pan ddaeth yn ganolfan i’r fasnach haearn a glo. Yn y blynyddoedd caled wedi 1928 daeth yn gartref i Arbrawf Bryn-mawr, pan ddaeth Crynwyr yno i helpu tref heb waith.[[cite:g09-morgan-placenames,g09-bhs-experiment]]",
     "|| Neuadd y farchnad | 1894[[cite:g09-bg-markethall]]",
@@ -2242,6 +2245,7 @@ LONG["town-brynmawr"] = dict(rich=True, en=[
     "Yn haf 1931 cododd dros gant o wirfoddolwyr, 41 ohonynt o dramor, bwll nofio awyr agored a pharc ar hen domen sbwriel. Wedi’i agor ym mis Gorffennaf 1932, hwn oedd y prosiect gwirfoddol rhyngwladol cyntaf ym Mhrydain.[[cite:g09-coflein-brynpool]]",
     "## Y sinema",
     "Neuadd y farchnad o 1894 yw Sinema Neuadd y Farchnad bellach, y sinema hynaf yng Nghymru.[[cite:g09-bg-markethall]]",
+    "-> story-benbow-phillips-brazil.html | Nova Cambria, Cymry Brasil",
 ])
 
 LONG["town-blaenavon"] = dict(rich=True, en=[
@@ -2663,6 +2667,7 @@ LONG["town-usk"] = dict(rich=True, en=[
     "Alfred Russel Wallace, whose theory of evolution was presented together with Darwin’s at the Linnean Society on 1 July 1858, was born at Kensington Cottage, Usk, on 8 January 1823.[[cite:pi-arw-dwb]]",
     "## A town in bloom",
     "In 2016 Usk won its 35th Wales in Bloom title in a row, with its highest points total for eight years.[[cite:g09-beacon-bloom]]",
+    "-> story-elizabeth-mortimer-usk.html | Elizabeth Mortimer of Usk, Hotspur’s wife",
 ], cy=[
     "Dechreuodd Brynbuga yn Burrium, caer Rufeinig fawr a godwyd tua 55 OC, gan yr Ugeinfed Leng mae’n debyg, yn ganolfan i oresgyn de Cymru. Ni ellid troi Silwriaid de Cymru, meddai Tacitus, ‘na thrwy greulondeb na thrwy drugaredd rhag dilyn rhyfel’.[[cite:g09-mw-usk,g09-usk-civic]]",
     "|| Caer Rufeinig | tua 55 OC[[cite:g09-mw-usk]]",
@@ -2676,6 +2681,7 @@ LONG["town-usk"] = dict(rich=True, en=[
     "Ganed Alfred Russel Wallace, y cyflwynwyd ei ddamcaniaeth esblygiad ynghyd â fersiwn Darwin yng Nghymdeithas Linnaeus ar 1 Gorffennaf 1858, yn Kensington Cottage, Brynbuga, ar 8 Ionawr 1823.[[cite:pi-arw-dwb]]",
     "## Tref yn ei blodau",
     "Yn 2016 enillodd Brynbuga ei 35ain teitl Cymru yn ei Blodau yn olynol, gyda’i chyfanswm pwyntiau uchaf ers wyth mlynedd.[[cite:g09-beacon-bloom]]",
+    "-> story-elizabeth-mortimer-usk.html | Elizabeth Mortimer o Frynbuga, gwraig Hotspur",
 ])
 
 LONG["town-raglan"] = dict(rich=True, en=[

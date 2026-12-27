@@ -170,6 +170,7 @@ LONG["lewis-jones-patagonia"] = dict(
         "## Remembered in two countries",
         "His statue stands in the Parque Centenario in Trelew.[[cite:ov-lj-pcw-bio]] In July 2015, at the celebrations of a hundred and fifty years of Y Wladfa, the First Minister of Wales laid a wreath at his tomb.[[cite:g41-gov-fmpatagonia]] That year Trelew and Caernarfon were twinned, the town he founded and the town where he was born, and the mayors of Trelew still speak of it with pride.[[cite:ov-lj-revis,wl-merco-2021]] In 2019 a plaque to him was put up in Caernarfon, unveiled on St David’s Day by Argentina’s ambassador.[[cite:g33-dp-lewisjones]]",
         "Lewis Jones began with a box of type and a dream talked over in Liverpool rooms. He ended as the father of a town, with a railway, two newspapers and a book to his name, and a daughter who wrote the finest Welsh prose of Patagonia. Every time a train once ran up from the bay, and every time Y Drafod was read by a farmhouse fire in the valley, his work went on.",
+    "-> story-benbow-phillips-brazil.html | Nova Cambria, the Welsh in Brazil",
     ],
     cy=[
         "Argraffydd o Gaernarfon oedd Lewis Jones a helpodd i greu gwlad Gymreig yr ochr draw i’r byd. Aeth allan i weld y tir yn 1862, aeth o flaen y Mimosa yn 1865, perswadiodd y gwladfawyr i aros pan oeddynt yn barod i roi’r gorau iddi, rhoddodd iddynt eu gwasg argraffu a’u papurau newydd eu hunain, safodd dros eu hawliau hyd yn oed pan gostiodd hynny ei ryddid iddo, a phwysodd am y rheilffordd a gariai eu gwenith i’r môr. Enwyd y dref ym mhen draw’r lein yn Nhrelew, tref Llew, ar ei ôl.[[cite:pi-ljp-dwb,ov-lj-pcw-bio,g33-pcw-lewisjones]]",
@@ -215,6 +216,7 @@ LONG["lewis-jones-patagonia"] = dict(
         "## Ei gofio mewn dwy wlad",
         "Saif ei gerflun ym Mharque Centenario yn Nhrelew.[[cite:ov-lj-pcw-bio]] Ym mis Gorffennaf 2015, yn nathliadau cant a hanner o flynyddoedd y Wladfa, gosododd Prif Weinidog Cymru dorch ar ei fedd.[[cite:g41-gov-fmpatagonia]] Y flwyddyn honno gefeilliwyd Trelew a Chaernarfon, y dref a sefydlodd a’r dref lle’i ganed, ac mae meiri Trelew yn dal i sôn am hynny’n falch.[[cite:ov-lj-revis,wl-merco-2021]] Yn 2019 gosodwyd plac iddo yng Nghaernarfon, a ddadorchuddiwyd ar Ddydd Gŵyl Dewi gan lysgennad yr Ariannin.[[cite:g33-dp-lewisjones]]",
         "Dechreuodd Lewis Jones gyda chas o deip a breuddwyd a drafodwyd mewn ystafelloedd yn Lerpwl. Gorffennodd yn dad i dref, gyda rheilffordd, dau bapur newydd a llyfr i’w enw, a merch a ysgrifennodd ryddiaith Gymraeg orau Patagonia. Bob tro y rhedai trên i fyny o’r bae, a bob tro y darllenid Y Drafod wrth dân ffermdy yn y dyffryn, âi ei waith yn ei flaen.",
+    "-> story-benbow-phillips-brazil.html | Nova Cambria, Cymry Brasil",
     ],
     figs={
         "edwyn": fig("EdwynCynrigRoberts.jpg", "Unknown photographer", PD,

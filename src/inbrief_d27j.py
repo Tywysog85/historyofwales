@@ -1,0 +1,16 @@
+# -*- coding: utf-8 -*-
+"""In Brief boxes for two pages grown to ten minutes on 27 December 2026 (batch d27j): Gwyneth Lewis and
+Sir Harry Secombe."""
+
+BRIEF = {
+    "person-gwyneth-lewis.html": dict(
+        en="Gwyneth Lewis, born in Cardiff on 4 November 1959 and educated at Ysgol Gyfun Rhydfelen, Cambridge and Oxford, writes poetry in Cymraeg and English. Her words, Creu gwir fel gwydr o ffwrnais awen and In These Stones Horizons Sing, run in letters of glass across the Wales Millennium Centre, opened in 2004. In 2005 she became the first National Poet of Wales. Parables and Faxes won the Aldeburgh prize in 1995, Y Llofrudd Iaith was Book of the Year in 2000, and in 2012 she won the Crown at the National Eisteddfod. With Rowan Williams she translated the Book of Taliesin (2019).",
+        cy="Mae Gwyneth Lewis, a aned yng Nghaerdydd ar 4 Tachwedd 1959 ac a addysgwyd yn Ysgol Gyfun Rhydfelen, Caergrawnt a Rhydychen, yn ysgrifennu barddoniaeth yn Gymraeg ac yn Saesneg. Mae ei geiriau, Creu gwir fel gwydr o ffwrnais awen ac In These Stones Horizons Sing, yn rhedeg mewn llythrennau gwydr ar draws Canolfan Mileniwm Cymru, a agorwyd yn 2004. Yn 2005 hi oedd Bardd Cenedlaethol cyntaf Cymru. Enillodd Parables and Faxes wobr Aldeburgh yn 1995, Y Llofrudd Iaith oedd Llyfr y Flwyddyn yn 2000, ac yn 2012 enillodd y Goron yn yr Eisteddfod Genedlaethol. Gyda Rowan Williams cyfieithodd Lyfr Taliesin (2019).",
+        about=dict(jobTitle="Poet", events=[("Words on the Wales Millennium Centre", "2004-11", "Cardiff"), ("First National Poet of Wales", "2005", "Wales"), ("Wins the Crown at the National Eisteddfod", "2012-08", "Vale of Glamorgan")],
+                   alternateName=None, homeLocation=["Cardiff"])),
+    "person-harry-secombe.html": dict(
+        en="Sir Harry Secombe was born in St Thomas, Swansea, on 8 September 1921, and sang as a choirboy at seven. He served with the Royal Artillery in North Africa, Sicily and Italy, where he met Spike Milligan. With Milligan, Peter Sellers and Michael Bentine he made The Goon Show (1951–1960), playing Neddie Seagoon. A fine tenor, he starred in Pickwick in 1963, singing If I Ruled the World, and played Mr Bumble in Oliver! (1968). He presented Highway for ten years from 1983, was knighted in 1981 and died on 11 April 2001. In 2004 a blue plaque was unveiled to him at St Thomas church, Swansea.",
+        cy="Ganed Syr Harry Secombe yn St Thomas, Abertawe, ar 8 Medi 1921, a chanai’n fachgen côr yn saith oed. Gwasanaethodd gyda’r Magnelwyr Brenhinol yng Ngogledd Affrica, Sisili a’r Eidal, lle cyfarfu â Spike Milligan. Gyda Milligan, Peter Sellers a Michael Bentine gwnaeth The Goon Show (1951–1960), gan chwarae Neddie Seagoon. Yn denor gwych, serennodd yn Pickwick yn 1963, gan ganu If I Ruled the World, a chwaraeodd Mr Bumble yn Oliver! (1968). Cyflwynodd Highway am ddeng mlynedd o 1983, fe’i hurddwyd yn farchog yn 1981 a bu farw ar 11 Ebrill 2001. Yn 2004 dadorchuddiwyd plac glas iddo yn eglwys St Thomas, Abertawe.",
+        about=dict(jobTitle="Comedian and singer", events=[("The Goon Show first broadcast", "1951-05-28", "London"), ("Stars in Pickwick", "1963", "London"), ("Blue plaque unveiled at St Thomas church", "2004-03-27", "Swansea")],
+                   alternateName=["Harry Donald Secombe"], homeLocation=["Swansea"])),
+}

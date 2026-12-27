@@ -423,6 +423,7 @@ LONG["mary-hopkin"] = dict(
         "Of all her albums she remained most pleased with Earth Song/Ocean Song, which she felt was more her own style, with Danny Thompson of Pentangle on double bass and Ralph McTell on guitar.[[cite:g59-bbc-mhopkin-bio]]",
         "## Later years",
         "After leaving Apple she married the producer Tony Visconti and stepped back from music to bring up her children, though she still recorded from time to time, among other things on George Martin’s production of Dylan Thomas’s Under Milk Wood. In 2005 her daughter Jessica started the family label, Mary Hopkin Music, and in 2023 mother and daughter brought out an album of duets, Two Hearts, on Mary’s birthday.[[cite:g59-bbc-mhopkin-bio,g59-mhm-label,g59-nation-mhopkin]]",
+    "-> story-welsh-language-music-day.html | Welsh Language Music Day and the records behind it",
     ],
     cy=[
         "Daeth Mary Hopkin, merch o Bontardawe a wnaeth ei recordiau cyntaf yn Gymraeg, yn un o sêr label y Beatles eu hunain, Apple. Bu ei sengl gyntaf i Apple, Those Were the Days, yn rhif un yn 1968 ac fe’i henwebwyd am Grammy.[[cite:g59-bbc-mhopkin-bio,g59-nation-mhopkin,g59-grammy-mhopkin]]",
@@ -442,6 +443,7 @@ LONG["mary-hopkin"] = dict(
         "O’i holl albymau, Earth Song/Ocean Song oedd yr un y bu hi fwyaf balch ohono, gan ei bod yn teimlo ei fod yn fwy yn ei harddull ei hun, gyda Danny Thompson o Pentangle ar y bas dwbl a Ralph McTell ar y gitâr.[[cite:g59-bbc-mhopkin-bio]]",
         "## Y blynyddoedd wedyn",
         "Ar ôl gadael Apple priododd y cynhyrchydd Tony Visconti a chamu’n ôl o fyd cerddoriaeth i fagu ei phlant, er iddi ddal i recordio o bryd i’w gilydd, yn eu plith ar gynhyrchiad George Martin o Under Milk Wood Dylan Thomas. Yn 2005 sefydlodd ei merch Jessica label y teulu, Mary Hopkin Music, ac yn 2023 cyhoeddodd y fam a’r ferch albwm o ddeuawdau, Two Hearts, ar ben-blwydd Mary.[[cite:g59-bbc-mhopkin-bio,g59-mhm-label,g59-nation-mhopkin]]",
+    "-> story-welsh-language-music-day.html | Dydd Miwsig Cymru a’r recordiau y tu ôl iddo",
     ],
     refs=[ENCYC],
 )

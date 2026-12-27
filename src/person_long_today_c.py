@@ -459,6 +459,7 @@ LONG["gruff-rhys"] = dict(
         "His first solo album, Yr Atal Genhedlaeth, came in January 2005, and he took it on tour round the theatres of Wales. Candylion followed, showing his folkier side, and Hotel Shampoo won the Welsh Music Prize in 2011.[[cite:g67-bbccy-grhys,g67-bbcw-grhys]]",
         "## American Interior",
         "Following John Evans of Waunfawr, who went to America in 1792 in search of a Welsh-speaking tribe, he travelled across the United States and made American Interior: an album, a film, a book and an app. He has also written songs on the Welsh of Patagonia, scored the Dylan Thomas film Set Fire to the Stars, and been nominated for the Mercury Prize with Neon Neon.[[cite:g67-indy-grhys-2014,g67-american-interior,g67-bbccy-grhys]]",
+    "-> story-welsh-language-music-day.html | Welsh Language Music Day and the records behind it",
     ],
     cy=[
         "Gruff Rhys, a fagwyd ym Methesda, yw prif gyfansoddwr a chanwr Super Furry Animals, ac mae’n canu yn Gymraeg yn ogystal â Saesneg. Ysgrifennodd Super Furry Animals wyliau Dydd Gŵyl Ddewi i mewn i’w cytundeb recordio, a bu eu halbwm Gymraeg Mwng yn llwyddiant mawr yn 2000.[[cite:g67-bbccy-grhys,g67-bbcw-grhys]]",
@@ -477,6 +478,7 @@ LONG["gruff-rhys"] = dict(
         "Daeth ei albwm unigol cyntaf, Yr Atal Genhedlaeth, yn Ionawr 2005, ac aeth ag ef ar daith o amgylch theatrau Cymru. Dilynodd Candylion, yn dangos ei ochr fwy gwerinol, ac enillodd Hotel Shampoo y Wobr Gerddoriaeth Gymreig yn 2011.[[cite:g67-bbccy-grhys,g67-bbcw-grhys]]",
         "## I Grombil Cyfandir Pell",
         "Gan ddilyn John Evans o Waunfawr, a aeth i America yn 1792 i chwilio am lwyth a siaradai Gymraeg, teithiodd ar draws yr Unol Daleithiau a gwnaeth American Interior: albwm, ffilm, llyfr ac ap. Mae hefyd wedi ysgrifennu caneuon am Gymry Patagonia, cyfansoddi’r gerddoriaeth i’r ffilm am Dylan Thomas Set Fire to the Stars, a chael ei enwebu am Wobr Mercury gyda Neon Neon.[[cite:g67-indy-grhys-2014,g67-american-interior,g67-bbccy-grhys]]",
+    "-> story-welsh-language-music-day.html | Dydd Miwsig Cymru a’r recordiau y tu ôl iddo",
     ],
     refs=[ENCYC],
 )

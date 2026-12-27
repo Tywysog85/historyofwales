@@ -156,6 +156,7 @@ LONG["shrewsbury1403"] = dict(
         'When Hotspur’s body was found, the king is said to have shed tears over it.[[cite:bt5-wylie1-shrews]] Two centuries later Shakespeare made the battle famous in Henry IV, Part 1, where Owain appears as Glendower.[[cite:bt-folger-1h4]]',
         '## Owain fights on',
         'The great alliance against King Henry was broken that day, but Owain’s war was not. In 1404 he took Aberystwyth and Harlech and made a treaty with France, and in 1405 the Tripartite Indenture with Mortimer and Hotspur’s father, the Earl of Northumberland, foresaw for Owain a dominion reaching well beyond the old bounds of Wales.[[cite:gl-owain-dwb]] On the field the king vowed a chapel for the souls of the slain. It is the church of St Mary Magdalene, still called Battlefield, close to the great pit where most of the dead were buried.[[cite:bt5-wylie1-shrews]]',
+    "-> story-elizabeth-mortimer-usk.html | Elizabeth Mortimer of Usk, Hotspur’s wife",
     ],
     cy=[
         'Ar 21 Gorffennaf 1403, yn y caeau ger Berwick ychydig i’r gogledd o Amwythig, ymladdodd Harri Hotspur, etifedd y Percyaid a chynghreiriad Owain Glyndŵr, â’r Brenin Harri IV am goron Lloegr. Roedd wedi’i drefnu y byddai Owain yn ei gyfarfod â byddin o Gymry, a phe bai Hotspur wedi ennill, efallai y byddai hanes Cymru wedi rhedeg yn wahanol iawn.[[cite:bt5-wylie1-shrews]]',
@@ -171,6 +172,7 @@ LONG["shrewsbury1403"] = dict(
         'Pan gafwyd corff Hotspur, dywedir i’r brenin wylo drosto.[[cite:bt5-wylie1-shrews]] Ddwy ganrif yn ddiweddarach gwnaeth Shakespeare y frwydr yn enwog yn Henry IV, Part 1, lle mae Owain yn ymddangos fel Glendower.[[cite:bt-folger-1h4]]',
         '## Owain yn ymladd ymlaen',
         'Torrwyd y gynghrair fawr yn erbyn y Brenin Harri y diwrnod hwnnw, ond nid rhyfel Owain. Yn 1404 cipiodd Aberystwyth a Harlech a gwneud cytundeb â Ffrainc, ac yn 1405 rhagwelai’r Cytundeb Tridarn gyda Mortimer a thad Hotspur, Iarll Northumberland, arglwyddiaeth i Owain ymhell y tu hwnt i hen ffiniau Cymru.[[cite:gl-owain-dwb]] Ar y maes addunedodd y brenin gapel dros eneidiau’r lladdedigion. Eglwys Fair Fadlen yw hi, a elwir Battlefield o hyd, gerllaw’r pwll mawr lle claddwyd y rhan fwyaf o’r meirw.[[cite:bt5-wylie1-shrews]]',
+    "-> story-elizabeth-mortimer-usk.html | Elizabeth Mortimer o Frynbuga, gwraig Hotspur",
     ],
 )
 

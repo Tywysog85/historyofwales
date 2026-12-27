@@ -179,6 +179,7 @@ LONG["meic-stevens"] = dict(
         "## A lifetime of song",
         "Album after album followed. Ysbryd Solva came out at the National Eisteddfod in St Davids in 2002, and in 2005 he recorded his songs with the BBC National Orchestra of Wales. He also worked with Geraint Jarman, and told his own story in the book Mas o ’Ma.[[cite:g58-bbccymru-meic]]",
         "Younger Welsh bands took up his songs, and Y Brawd Houdini became a live favourite of Super Furry Animals. For his sixtieth birthday in 2002 Sain brought out Disgwyl Rhywbeth Gwell i Ddod, three CDs of his songs from 1968 to 1979, and the BBC asked: ‘The Welsh Bob Dylan? Few would disagree.’[[cite:g58-bbc-meic-bio]]",
+    "-> story-welsh-language-music-day.html | Welsh Language Music Day and the records behind it",
     ],
     cy=[
         "Mae Meic Stevens o Solfach, a elwir gan rai yn Bob Dylan Cymreig, wedi chwarae rhan allweddol yn creu canu poblogaidd modern yn y Gymraeg. Am dros hanner can mlynedd mae wedi ysgrifennu a chanu caneuon Cymraeg, o Gwely Gwag a Merch o’r Ffatri Wlân i Môr o Gariad, a chanodd bandiau fel Super Furry Animals ei ganeuon.[[cite:g58-wt-meic,g58-bbc-meic-bio,g58-bbccymru-meic,g58-bbc-meic-canada]]",
@@ -197,6 +198,7 @@ LONG["meic-stevens"] = dict(
         "## Oes o ganu",
         "Dilynodd albwm ar ôl albwm. Daeth Ysbryd Solva allan yn yr Eisteddfod Genedlaethol yn Nhyddewi yn 2002, ac yn 2005 recordiodd ei ganeuon gyda Cherddorfa Genedlaethol Gymreig y BBC. Gweithiodd hefyd gyda Geraint Jarman, ac adroddodd ei hanes ei hun yn y llyfr Mas o ’Ma.[[cite:g58-bbccymru-meic]]",
         "Canodd bandiau Cymreig iau ei ganeuon, a daeth Y Brawd Houdini yn ffefryn byw gan y Super Furry Animals. Ar gyfer ei ben-blwydd yn drigain yn 2002 cyhoeddodd Sain Disgwyl Rhywbeth Gwell i Ddod, tair CD o’i ganeuon rhwng 1968 ac 1979, a gofynnodd y BBC: ‘Y Bob Dylan Cymreig? Prin y byddai neb yn anghytuno.’[[cite:g58-bbc-meic-bio]]",
+    "-> story-welsh-language-music-day.html | Dydd Miwsig Cymru a’r recordiau y tu ôl iddo",
     ],
     refs=[ENCYC],
 )
@@ -379,6 +381,7 @@ LONG["dafydd-iwan"] = dict(
         "## Leader and preacher",
         "From 2003 to 2010 he was President of Plaid Cymru, and for more than twenty years he served on Gwynedd council. By 2003 he had written and sung some 200 songs, made eighteen albums and written his autobiography, and he is also a lay preacher.[[cite:g58-bbc-iwan-farewell,g58-bbc-iwan-2003]]",
         "In 2023 Bangor University gave him an honorary degree, and in August 2025, the day before his eighty-second birthday, he sang his farewell concert with his band at the Llanuwchllyn Festival, in the village where he had grown up.[[cite:g58-bangor-iwan,g58-bbccymrufyw-iwan,g58-bbc-iwan-farewell]]",
+    "-> story-welsh-language-music-day.html | Welsh Language Music Day and the records behind it",
     ],
     cy=[
         "Mae Dafydd Iwan o Frynaman wedi canu dros y Gymraeg ers trigain mlynedd. Gwnaeth ei ganeuon, o Carlo a Peintio’r Byd yn Wyrdd i Yma o Hyd, ef yn un o ffigyrau amlycaf cerddoriaeth Cymru; aeth i’r carchar dros yr iaith, cyd-sefydlodd Recordiau Sain, ac arweiniodd Blaid Cymru. Ddeugain mlynedd wedi iddo ei hysgrifennu, canwyd Yma o Hyd gan dîm pêl-droed Cymru ar eu ffordd i Gwpan y Byd.[[cite:g58-bbc-iwan-farewell,g58-bbccymru-iwan,g18-wo-bale-ymaohyd]]",
@@ -401,6 +404,7 @@ LONG["dafydd-iwan"] = dict(
         "## Arweinydd a phregethwr",
         "O 2003 hyd 2010 bu’n Llywydd Plaid Cymru, a bu’n gynghorydd yng Ngwynedd am dros ugain mlynedd. Erbyn 2003 roedd wedi ysgrifennu a chanu tua 200 o ganeuon, gwneud deunaw albwm ac ysgrifennu ei hunangofiant, ac mae’n bregethwr lleyg hefyd.[[cite:g58-bbc-iwan-farewell,g58-bbc-iwan-2003]]",
         "Yn 2023 rhoddodd Prifysgol Bangor radd er anrhydedd iddo, ac ym mis Awst 2025, y diwrnod cyn ei ben-blwydd yn wyth deg dau, canodd ei gyngerdd ffarwél gyda’i fand yng Ngŵyl Llanuwchllyn, yn y pentref lle cafodd ei fagu.[[cite:g58-bangor-iwan,g58-bbccymrufyw-iwan,g58-bbc-iwan-farewell]]",
+    "-> story-welsh-language-music-day.html | Dydd Miwsig Cymru a’r recordiau y tu ôl iddo",
     ],
     refs=[ENCYC],
 )
