@@ -11,6 +11,10 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-27", 'Abergynolwyn and Bryn Eglwys', 'Abergynolwyn a Bryneglwys',
+     'A new long read tells how Bryn Eglwys slate quarry built the village of Abergynolwyn, with its planned terraces, its own Village Incline and the Talyllyn Railway to Tywyn, from the 1844 lease to the great collapse of Boxing Day 1946.',
+     'Mae erthygl hir newydd yn adrodd sut y cododd chwarel lechi Bryneglwys bentref Abergynolwyn, gyda’i resi tai cynlluniedig, ei Inclên y Pentref ei hun a Rheilffordd Talyllyn i Dywyn, o brydles 1844 hyd y cwymp mawr ar Ŵyl San Steffan 1946.',
+     "story-abergynolwyn-bryn-eglwys.html"),
     ("2026-12-26", 'The Varteg and the British Ironworks', 'Y Farteg a Gwaith Haearn y British',
      'The Varteg and the British Ironworks: the iron and coal villages on the mountain above Abersychan, from the first Varteg furnace of 1803 to the rare air furnace and engine house that still stand at the British.',
      'Y Farteg a Gwaith Haearn y British: pentrefi haearn a glo y mynydd uwchben Abersychan, o ffwrnais gyntaf y Farteg yn 1803 hyd y ffwrnais aer brin a’r tŷ injan sy’n dal i sefyll yn y British.',
