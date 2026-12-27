@@ -18,7 +18,7 @@ cy/athrawon/britons	3480	27	1	0	0	31	11	1	2	5
 cy/athrawon/glyndwr	2542	27	1	0	0	0	11	1	0	0
 cy/athrawon/industrial	3110	27	1	0	0	9	11	1	1	1
 cy/athrawon/kings	2703	27	1	0	0	0	11	1	0	0
-cy/athrawon/medieval	3199	27	1	0	0	0	11	1	0	0
+cy/athrawon/medieval	3018	27	1	0	0	0	11	1	0	0
 cy/athrawon/modern	2686	27	1	0	0	0	11	1	0	0
 cy/athrawon/revival	2991	27	1	0	0	0	11	1	0	0
 cy/athrawon/roman	3329	27	1	0	0	0	11	1	0	0
@@ -1014,6 +1014,7 @@ cy/erthyglau/ffermydd-bannau-brycheiniog	6285	26	0	0	0	153	7	1	29	11
 cy/erthyglau/fferreg	5674	25	0	0	0	220	7	1	40	17
 cy/erthyglau/ffoli-pont-y-pwl	6102	24	0	0	0	412	6	1	71	39
 cy/erthyglau/fforest-fawr-brycheiniog	5804	23	0	0	0	171	8	1	25	16
+cy/erthyglau/ffrainc-yn-benthyg-arthur	5368	23	0	0	0	329	10	1	48	31
 cy/erthyglau/ffrynt-cartref-brycheiniog	7603	27	0	0	0	202	8	1	32	19
 cy/erthyglau/ffynhonnau-sanctaidd-1846	8580	27	0	0	0	263	9	1	45	22
 cy/erthyglau/ffynnon-fair-cefn-meiriadog	6462	28	0	0	0	384	5	1	72	33
@@ -2599,7 +2600,7 @@ cy/pobl/arianell	3826	14	1	0	1	174	10	1	23	20
 cy/pobl/arianrhod	7312	34	0	0	5	257	70	1	30	31
 cy/pobl/arthgal	7273	32	0	0	2	357	48	1	38	48
 cy/pobl/arthmael	5778	31	0	0	1	190	15	1	38	14
-cy/pobl/arthur	9513	85	5	0	7	85	145	1	8	11
+cy/pobl/arthur	9584	86	5	0	7	85	146	1	8	11
 cy/pobl/arthur-ap-pedr	7427	28	0	0	8	379	15	1	30	61
 cy/pobl/arthur-gould	7724	30	2	0	1	473	19	1	44	72
 cy/pobl/arthur-linton	7878	29	3	0	1	481	19	1	37	79
@@ -2616,7 +2617,7 @@ cy/pobl/bardd-y-brenin	5744	38	0	0	3	156	20	1	27	13
 cy/pobl/barry-john	6628	39	0	0	1	328	27	1	45	38
 cy/pobl/barti-ddu	5365	27	0	0	4	178	26	1	33	15
 cy/pobl/baruc	5606	29	2	0	1	220	15	1	26	28
-cy/pobl/bedwyr	8086	49	1	0	5	202	148	1	23	25
+cy/pobl/bedwyr	8146	50	1	0	5	202	149	1	23	25
 cy/pobl/beli-mawr	6982	46	0	0	6	197	75	1	31	19
 cy/pobl/benjamin-hall	7482	26	0	0	3	370	16	1	66	32
 cy/pobl/bertrand-russell	5416	23	1	0	1	328	16	1	49	36
@@ -2660,7 +2661,7 @@ cy/pobl/cadwallon-lawhir	9030	25	0	0	3	296	22	1	27	43
 cy/pobl/cadwgan-ap-bleddyn	9735	30	0	0	8	480	19	1	59	60
 cy/pobl/caemen	5429	21	1	0	1	177	11	1	30	16
 cy/pobl/caffo	3553	17	3	0	1	159	14	1	23	17
-cy/pobl/cai	6998	46	0	0	5	156	146	1	16	21
+cy/pobl/cai	7050	47	0	0	5	156	147	1	16	21
 cy/pobl/caleb-howells	4740	23	0	0	2	136	21	1	21	14
 cy/pobl/camber	6668	32	1	0	4	264	15	1	37	28
 cy/pobl/canna	5169	28	1	0	1	173	11	1	27	17
@@ -2951,7 +2952,7 @@ cy/pobl/gwenddolau	7773	35	0	0	5	288	61	1	32	37
 cy/pobl/gwendoline-margaret-davies	6777	37	0	0	1	387	18	1	46	51
 cy/pobl/gwenfaen	4625	18	0	0	1	209	15	1	22	28
 cy/pobl/gwenfrewi	5952	30	0	0	5	183	33	1	22	23
-cy/pobl/gwenhwyfar	9593	46	0	0	7	333	86	1	30	46
+cy/pobl/gwenhwyfar	9619	47	0	0	7	333	87	1	30	46
 cy/pobl/gwenllian	9888	46	0	0	7	481	82	1	63	56
 cy/pobl/gwenllian-ferch-llywelyn	7966	38	0	0	10	254	73	1	35	27
 cy/pobl/gwenllian-ferch-rhys	6322	29	2	0	5	310	26	1	50	29
@@ -3272,7 +3273,7 @@ cy/pobl/nudd-hael	7775	31	0	0	7	341	52	1	40	42
 cy/pobl/olwen	5966	46	0	0	4	105	144	1	11	13
 cy/pobl/om-edwards	6770	42	1	0	1	248	30	1	37	26
 cy/pobl/onbrawst	6317	27	0	0	13	185	84	1	17	25
-cy/pobl/owain-ab-urien	5962	45	1	0	4	94	183	1	6	15
+cy/pobl/owain-ab-urien	6016	46	1	0	4	94	184	1	6	15
 cy/pobl/owain-ap-beli	5953	32	0	0	7	281	46	1	36	33
 cy/pobl/owain-ap-cadwgan	12618	36	0	0	6	632	15	1	77	79
 cy/pobl/owain-ap-hywel	10237	31	0	0	7	379	54	1	38	51
@@ -3301,7 +3302,7 @@ cy/pobl/peithian	4402	16	2	0	1	164	13	1	18	21
 cy/pobl/pelagius	4623	24	1	0	4	169	16	1	15	24
 cy/pobl/percy-jones	6320	26	2	0	1	497	19	1	65	62
 cy/pobl/percy-thomas	5546	38	0	0	1	333	16	1	74	21
-cy/pobl/peredur	7797	44	0	0	4	180	144	1	21	22
+cy/pobl/peredur	7852	46	0	0	4	180	145	1	21	22
 cy/pobl/peris	6124	31	2	0	1	195	14	1	34	17
 cy/pobl/peter-williams	4897	22	0	0	3	220	17	1	41	17
 cy/pobl/peulan	3325	15	0	0	1	133	13	1	17	16
@@ -5844,6 +5845,7 @@ en/long-reads/first-welsh-town-charters	7296	25	0	0	0	261	9	1	53	17
 en/long-reads/firsts	10929	21	0	0	0	538	8	1	52	67
 en/long-reads/forgotten-stones-hero-kings	6146	26	0	0	0	180	7	1	30	16
 en/long-reads/four-branches-read-anew	6004	26	0	0	0	145	7	1	28	11
+en/long-reads/france-borrowed-arthur	5540	23	0	0	0	329	10	1	48	31
 en/long-reads/frongoch-camp	5202	24	1	0	0	321	8	1	57	28
 en/long-reads/future-generations-act-2015	7036	24	0	0	0	319	8	1	31	45
 en/long-reads/fwa	7252	26	0	0	0	316	8	1	33	43
@@ -6223,7 +6225,7 @@ en/people/arianell	4200	14	1	0	1	174	10	1	23	20
 en/people/arianrhod	8052	34	0	0	5	257	70	1	30	31
 en/people/arthgal	7734	32	0	0	2	357	48	1	38	48
 en/people/arthmael	6196	31	0	0	1	190	15	1	38	14
-en/people/arthur	10381	85	5	0	7	85	145	1	8	11
+en/people/arthur	10448	86	5	0	7	85	146	1	8	11
 en/people/arthur-ap-pedr	8161	28	0	0	8	379	15	1	30	61
 en/people/arthur-gould	7728	30	2	0	1	473	19	1	44	72
 en/people/arthur-linton	8089	29	3	0	1	481	19	1	37	79
@@ -6240,7 +6242,7 @@ en/people/bardd-y-brenin	6254	38	0	0	3	156	20	1	27	13
 en/people/barry-john	6528	39	0	0	1	328	27	1	45	38
 en/people/barti-ddu	5465	27	0	0	4	178	26	1	33	15
 en/people/baruc	5995	29	2	0	1	220	15	1	26	28
-en/people/bedwyr	8829	49	1	0	5	202	148	1	23	25
+en/people/bedwyr	8883	50	1	0	5	202	149	1	23	25
 en/people/beli-mawr	7791	46	0	0	6	197	75	1	31	19
 en/people/benjamin-hall	8118	26	0	0	3	370	16	1	66	32
 en/people/bertrand-russell	5795	23	1	0	1	328	16	1	49	36
@@ -6284,7 +6286,7 @@ en/people/cadwallon-lawhir	9731	25	0	0	3	296	22	1	27	43
 en/people/cadwgan-ap-bleddyn	10497	30	0	0	8	480	19	1	59	60
 en/people/caemen	5755	21	1	0	1	177	11	1	30	16
 en/people/caffo	3758	17	3	0	1	159	14	1	23	17
-en/people/cai	7590	46	0	0	5	156	146	1	16	21
+en/people/cai	7636	47	0	0	5	156	147	1	16	21
 en/people/caleb-howells	4800	23	0	0	2	136	21	1	21	14
 en/people/camber	7142	32	1	0	4	264	15	1	37	28
 en/people/canna	5841	28	1	0	1	173	11	1	27	17
@@ -6575,7 +6577,7 @@ en/people/gwenddolau	8438	35	0	0	5	288	61	1	32	37
 en/people/gwendoline-margaret-davies	6904	37	0	0	1	387	18	1	46	51
 en/people/gwenfaen	4852	18	0	0	1	209	15	1	22	28
 en/people/gwenfrewi	6097	30	0	0	5	183	33	1	22	23
-en/people/gwenhwyfar	10486	46	0	0	7	333	86	1	30	46
+en/people/gwenhwyfar	10485	47	0	0	7	333	87	1	30	46
 en/people/gwenllian	10666	46	0	0	7	481	82	1	63	56
 en/people/gwenllian-ferch-llywelyn	8516	38	0	0	10	254	73	1	35	27
 en/people/gwenllian-ferch-rhys	6796	29	2	0	5	310	26	1	50	29
@@ -6896,7 +6898,7 @@ en/people/nudd-hael	8580	31	0	0	7	341	52	1	40	42
 en/people/olwen	6392	46	0	0	4	105	144	1	11	13
 en/people/om-edwards	7209	42	1	0	1	239	30	1	37	24
 en/people/onbrawst	6832	27	0	0	13	185	84	1	17	25
-en/people/owain-ab-urien	6504	45	1	0	4	94	183	1	6	15
+en/people/owain-ab-urien	6553	46	1	0	4	94	184	1	6	15
 en/people/owain-ap-beli	6703	32	0	0	7	281	46	1	36	33
 en/people/owain-ap-cadwgan	13608	36	0	0	6	632	15	1	77	79
 en/people/owain-ap-hywel	10922	31	0	0	7	379	54	1	38	51
@@ -6925,7 +6927,7 @@ en/people/peithian	4697	16	2	0	1	164	13	1	18	21
 en/people/pelagius	4763	24	1	0	4	169	16	1	15	24
 en/people/percy-jones	6594	26	2	0	1	497	19	1	65	62
 en/people/percy-thomas	6356	38	0	0	1	333	16	1	74	21
-en/people/peredur	8455	44	0	0	4	180	144	1	21	22
+en/people/peredur	8504	46	0	0	4	180	145	1	21	22
 en/people/peris	6499	31	2	0	1	195	14	1	34	17
 en/people/peter-williams	5343	22	0	0	3	220	17	1	41	17
 en/people/peulan	3570	15	0	0	1	133	13	1	17	16
@@ -7858,7 +7860,7 @@ en/teachers/britons	3567	27	1	0	0	31	11	1	2	5
 en/teachers/glyndwr	2584	27	1	0	0	0	11	1	0	0
 en/teachers/industrial	3120	27	1	0	0	9	11	1	1	1
 en/teachers/kings	2824	27	1	0	0	0	11	1	0	0
-en/teachers/medieval	3232	27	1	0	0	0	11	1	0	0
+en/teachers/medieval	3099	27	1	0	0	0	11	1	0	0
 en/teachers/modern	2679	27	1	0	0	0	11	1	0	0
 en/teachers/revival	2991	27	1	0	0	0	11	1	0	0
 en/teachers/roman	3276	27	1	0	0	0	11	1	0	0

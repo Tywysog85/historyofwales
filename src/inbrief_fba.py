@@ -1,0 +1,6 @@
+"""In Brief box for How France Borrowed King Arthur from Wales: src/lr_france_borrowed_arthur.py."""
+BRIEF = {
+    "story-france-borrowed-arthur.html": dict(
+        en="The French romances of Arthur were written from the 1150s on to entertain the courts, and most of their adventures were composed for that. The people in them came from the Britons of Wales and Brittany. Owain ab Urien became Yvain, Cai became Kay, Gwalchmai became Gawain, and Peredur has the same story as Perceval ‘the Welshman’. Chrétien de Troyes opened his first Arthurian poem with the king’s court at Cardigan. Lancelot’s love for the queen, the name of Camelot and the Grail as a holy cup were French additions. In the Middle Ages the stories were turned back into Cymraeg.",
+        cy="O’r 1150au ymlaen yr ysgrifennwyd rhamantau Ffrangeg Arthur, i ddifyrru’r llysoedd, ac at hynny y cyfansoddwyd y rhan fwyaf o’u hanturiaethau. Gan Frythoniaid Cymru a Llydaw y cafwyd y bobl ynddynt. Aeth Owain ab Urien yn Yvain, Cai yn Kay a Gwalchmai yn Gawain, a’r un stori sydd gan Peredur a Perceval ‘y Cymro’. Agorodd Chrétien de Troyes ei gerdd Arthuraidd gyntaf â llys y brenin yn Aberteifi. Ychwanegiadau Ffrangeg oedd cariad Lancelot at y frenhines, yr enw Camelot, a’r Greal yn gwpan sanctaidd. Yn yr Oesoedd Canol trowyd y straeon yn ôl i’r Gymraeg."),
+}

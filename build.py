@@ -677,10 +677,10 @@ def search_field():
     """The big search box on the home page and the Timeline, People and Map pages (Ifan, 17 Nov 2026: make search
     impossible to miss). It is a button that looks like a box: a tap opens the site search (src/static/search.js)."""
     return (f'<button type="button" class="sfield" data-search aria-label="Search the whole site‖Chwilio’r wefan gyfan">{SEARCH_SVG}'
-            f'<span class="sf-ph">{bi("Search people, places, castles, battles, dates…", "Chwilio pobl, lleoedd, cestyll, brwydrau, dyddiadau…")}</span>'
+            f'<span class="sf-ph" data-nosnippet>{bi("Search people, places, castles, battles, dates…", "Chwilio pobl, lleoedd, cestyll, brwydrau, dyddiadau…")}</span>'
             '<kbd aria-hidden="true">/</kbd></button>'
             # With scripts off the search cannot run: the box gives way to the A–Z of every page (site review, 14 Dec 2026)
-            f'<noscript><a class="sfield" href="browse.html">{SEARCH_SVG}<span class="sf-ph">{bi("Search needs JavaScript: browse every page, A to Z", "Mae angen JavaScript i chwilio: porwch bob tudalen, A i Y")}</span></a></noscript>')
+            f'<noscript><a class="sfield" href="browse.html">{SEARCH_SVG}<span class="sf-ph" data-nosnippet>{bi("Search needs JavaScript: browse every page, A to Z", "Mae angen JavaScript i chwilio: porwch bob tudalen, A i Y")}</span></a></noscript>')
 
 
 # ---------- what's new, the email sign-up and the news feed (src/whatsnew.py) ----------
@@ -921,21 +921,21 @@ def nav(active="", skip="#main", home=False):
     more = "".join(f'<details class="menu-group{" mg-ages" if links and len(links[0]) == 5 else ""}" open><summary class="eyebrow">{bi(ge, gc)}</summary><ul class="menu-more">' + "".join(li_more(*x) for x in links) + "</ul></details>" for ge, gc, links in NAV_GROUPS)
     # Phones get a bar along the bottom with the four things people reach for most: Search, The Twelve Ages, Timeline and Menu (Ifan, 23 Nov 2026; The Twelve Ages before Timeline everywhere, Ifan 30 Nov 2026).
     def tab(h, a, b, icon):
-        return f'<a class="tb" href="{h}"{" aria-current=page" if active == h else ""}>{icon}<span>{bi(a, b)}</span></a>'
+        return f'<a class="tb" href="{h}"{" aria-current=page" if active == h else ""}>{icon}<span data-nosnippet>{bi(a, b)}</span></a>'
     tabbar = ('<nav class="tabbar" aria-label="Quick links‖Dolenni cyflym">'
-              f'<button type="button" class="tb" data-search>{SEARCH_SVG}<span>{bi("Search", "Chwilio")}</span></button>'
-              f'<noscript><a class="tb" href="browse.html">{SEARCH_SVG}<span>{bi("Browse", "Pori")}</span></a></noscript>'
+              f'<button type="button" class="tb" data-search>{SEARCH_SVG}<span data-nosnippet>{bi("Search", "Chwilio")}</span></button>'
+              f'<noscript><a class="tb" href="browse.html">{SEARCH_SVG}<span data-nosnippet>{bi("Browse", "Pori")}</span></a></noscript>'
               + tab("index.html#chapters", "The Twelve Ages", "Y Deuddeg Oes", AGES_SVG) + tab("timeline.html", "Timeline", "Llinell amser", TIMELINE_SVG) +
-              f'<a class="tb" href="browse.html" data-menu aria-controls="menu"><span class="bars" aria-hidden="true"><i></i><i></i></span><span>{bi("Menu", "Dewislen")}</span></a></nav>')
+              f'<a class="tb" href="browse.html" data-menu aria-controls="menu"><span class="bars" aria-hidden="true"><i></i><i></i></span><span data-nosnippet>{bi("Menu", "Dewislen")}</span></a></nav>')
     # Both Menu controls are links to Browse everything, so they still work when scripts do not run (audits, 23 and 24 Nov 2026); site.js opens the menu instead
-    return (f'<a class="skip" href="{skip}">{bi("Skip to content", "Neidio i’r cynnwys")}</a><div class="progress" aria-hidden="true"><i id="progress"></i></div>'
-            f'<nav class="nav" aria-label="Main‖Prif ddewislen"><div class="wrap">' + f'<a class="brand" href="index.html">{BRAND}</a>' +
+    return (f'<a class="skip" href="{skip}"><span data-nosnippet>{bi("Skip to content", "Neidio i’r cynnwys")}</span></a><div class="progress" aria-hidden="true"><i id="progress"></i></div>'
+            f'<nav class="nav" aria-label="Main‖Prif ddewislen"><div class="wrap" data-nosnippet>' + f'<a class="brand" href="index.html">{BRAND}</a>' +
             f'<a class="journey-chip" href="journey.html" id="journey-chip" data-total="{JOURNEY_TOTAL}" title="Your journey: the ages, people, places, stories and legends you have read‖Eich taith: yr oesoedd, y bobl, y lleoedd, y straeon a’r chwedlau a ddarllenoch" aria-label="0 pages visited: your journey‖0 tudalen wedi’u hagor: eich taith"><span class="jc-ring"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="15" class="tr"/><circle cx="18" cy="18" r="15" class="fg" id="journey-ring" stroke-dasharray="0 94.25"/></svg><b id="journey-n">0</b></span><span class="jc-l" aria-hidden="true">{bi("pages visited", "tudalen wedi’u hagor")}</span></a>'
             f'<button type="button" class="search-btn" data-search aria-label="Search‖Chwilio">{SEARCH_SVG}<span class="sb-l" aria-hidden="true">{bi("Search", "Chwilio")}</span><span class="sb-ph" aria-hidden="true">{bi("Search people, places, dates…", "Chwilio pobl, lleoedd, dyddiadau…")}</span></button>'
             f'<noscript><a class="search-btn" href="browse.html" aria-label="Browse every page, A to Z‖Pori pob tudalen, A i Y">{SEARCH_SVG}</a></noscript>'
              '<div class="lang" role="group" aria-label="Language‖Iaith"><button type="button" id="lang-en" aria-pressed="true">EN</button><button type="button" id="lang-cy" aria-pressed="false">CY</button></div>'
             f'<a class="menu-btn" id="menu-btn" href="browse.html" aria-controls="menu" aria-label="Menu‖Dewislen" data-news="{WN.NEWS[0][0]}" data-news-id="{e(WN.NEWS[0][5])}"><span class="bars" aria-hidden="true"><i></i><i></i></span>{bi("Menu", "Dewislen")}</a></div></nav>'
-            f'<div class="menu" id="menu" hidden><div class="wrap"><ul class="menu-big">{big}</ul><div class="menu-side"><div class="menu-groups">{more}</div>'
+            f'<div class="menu" id="menu" hidden data-nosnippet><div class="wrap"><ul class="menu-big">{big}</ul><div class="menu-side"><div class="menu-groups">{more}</div>'
             f'<p class="menu-note">{bi("230,000 years of history, in English and Cymraeg.", "230,000 o flynyddoedd o hanes, yn Gymraeg ac yn Saesneg.")}</p></div>'
             # Ifan, 30 Nov 2026: the newsletter, Support the Site and Diolch at the very bottom of the Menu too, same order as the footer
             f'<div class="menu-foot">{follow_box("menu")}{SUP.foot_box()}<p class="big">Diolch<span>.</span></p>'
@@ -979,7 +979,7 @@ def footer():
     copy_cy = (f"© {yrs} {COPYRIGHT_OWNER_CY}. Rhennir testun y wefan hon dan {cc}drwydded Creative Commons Cydnabyddiaeth-AnFasnachol 4.0 (CC BY-NC 4.0)</a>: "
                f"gallwch ei rannu, ei argraffu a’i addasu at unrhyw ddefnydd anfasnachol, megis mewn ysgolion, cyn belled â’ch bod yn cydnabod {COPYRIGHT_OWNER_CY}, yn rhoi dolen i’r dudalen ac i’r drwydded, ac yn dweud os newidioch chi rywbeth. "
                "Mae’r ffotograffau yn eiddo i’w crewyr eu hunain ac fe’u defnyddir dan eu trwyddedau eu hunain, a ddangosir gyda phob un.")
-    return ('<footer class="site-foot"><div class="wrap"><div class="foot-top">'
+    return ('<footer class="site-foot"><div class="wrap" data-nosnippet><div class="foot-top">'
             f'{follow_box("foot")}{SUP.foot_card()}<p class="big">Diolch<span>.</span></p>'
             f'<p class="foot-tag">{bi("Thank you for reading. Wales is a small country with a long memory; this site is a way in.", "Diolch am ddarllen. Gwlad fach â chof hir yw Cymru; ffordd i mewn yw’r wefan hon.")}</p></div>'
             f'<div class="foot-cols">{eras_col}{col("Explore", "Archwilio", explore)}{col("Read", "Darllen", read)}{col("Play", "Chwarae", play)}</div>'
@@ -2682,7 +2682,7 @@ def page_refs(path):
 SHELF = [  # (id, heading EN, heading CY, the reading lists whose works it takes; the first section to claim a work keeps it)
     ("start", "Start here: the whole story", "Dechrau yma: yr hanes cyfan", ["general", "wales-in-10", "upper-hepste-valley"]),
     ("britons", "The Britons and Rome", "Y Brythoniaid a Rhufain", ["era-ancient", "era-britons", "era-roman", "druids", "celts", "brutus", "lost-tribes", "first-britons", "pytheas", "caradog", "macsen", "andragathius", "two-king-arthurs", "hillforts", "wales-against-rome", "crymych-fort", "neglected-british-history", "peter-roberts-chronicle", "acton-griscom-geoffrey", "bill-cooper-after-the-flood", "odyssey-in-the-atlantic", "trojan-war-650-bc", "star-map-of-west-wales", "pirate-kingdom-carausius", "stone-of-brutus", "great-stone-tombs-of-wales", "atlantic-sea-roads", "ynys-wen-white-island", "roman-writers-on-wales", "arthurian-dynasty-glamorgan", "pen-y-gaer-roman-fort"]),
-    ("kings", "Kings, kingdoms and the Old North", "Brenhinoedd, teyrnasoedd a’r Hen Ogledd", ["era-saints", "era-kings", "kings", "coins", "kings-*", "family-trees", "arthur", "arthur-ii", "arthurs-battles", "earlier-madoc", "arthur-circle", "hen-ogledd", "kings-of-the-britons", "hu-gadarn", "prydain-son-of-aedd", "bladud", "llyr-and-his-daughters", "beli-and-bran", "queen-marsia", "gweirydd", "thirteen-treasures", "wilson-blackett", "unconquered", "john-morris-age-of-arthur", "glastonbury-grave-1191", "fferreg", "daily-life-early-medieval-wales", "the-holy-kingdom", "llandaff-charters", "forgotten-stones-hero-kings", "king-of-africa-lost-city", "dynasty-of-the-holy-grail", "discovery-of-the-ark-of-the-covenant", "ark-of-the-covenant-in-wales", "temples-laid-out-by-the-stars", "arthur-and-the-gilgamesh-epic", "artorius-rex-discovered", "cerniw-courts-of-arthur", "struggle-for-the-throne-after-arthur", "royal-graves-of-glamorgan", "efrog", "gwrgant-and-morydd", "elidir-the-compassionate", "morgan-saxon-wars"]),
+    ("kings", "Kings, kingdoms and the Old North", "Brenhinoedd, teyrnasoedd a’r Hen Ogledd", ["era-saints", "era-kings", "kings", "coins", "kings-*", "family-trees", "arthur", "arthur-ii", "arthurs-battles", "france-borrowed-arthur", "earlier-madoc", "arthur-circle", "hen-ogledd", "kings-of-the-britons", "hu-gadarn", "prydain-son-of-aedd", "bladud", "llyr-and-his-daughters", "beli-and-bran", "queen-marsia", "gweirydd", "thirteen-treasures", "wilson-blackett", "unconquered", "john-morris-age-of-arthur", "glastonbury-grave-1191", "fferreg", "daily-life-early-medieval-wales", "the-holy-kingdom", "llandaff-charters", "forgotten-stones-hero-kings", "king-of-africa-lost-city", "dynasty-of-the-holy-grail", "discovery-of-the-ark-of-the-covenant", "ark-of-the-covenant-in-wales", "temples-laid-out-by-the-stars", "arthur-and-the-gilgamesh-epic", "artorius-rex-discovered", "cerniw-courts-of-arthur", "struggle-for-the-throne-after-arthur", "royal-graves-of-glamorgan", "efrog", "gwrgant-and-morydd", "elidir-the-compassionate", "morgan-saxon-wars"]),
     ("law", "The laws of Hywel Dda", "Cyfreithiau Hywel Dda", ["laws", "hywel", "topic-law", "latin-lawbooks", "welsh-manors-hay-pencelli"]),
     ("saints", "Saints, learning and faith", "Seintiau, dysg a ffydd", ["dust-veil", "christianity", "first-church", "first-home", "joseph", "lucius", "patrick", "saints", "saints-*", "learning", "brittany", "stones", "inscribed", "leys", "sun-stones", "topic-faith", "empress-helen-true-cross", "linus-son-of-caradog", "british-church-said-no", "brecon-priory-monasteries", "royal-college-of-the-christians"]),
     ("princes", "Princes, castles and Owain Glyndŵr", "Tywysogion, cestyll ac Owain Glyndŵr", ["era-medieval", "era-glyndwr", "castles", "glyndwr", "glyndwr-war", "pennal-letter", "wallace", "longbow", "battles", "battle-*", "documents", "topic-war", "nest", "rhys", "croes-naid", "llywelyn-and-the-conquest", "brycheiniog-holds-on", "moated-manor-sites", "teulu-and-llu", "fields-hafod-and-hendre", "welsh-in-flanders-1297", "history-of-gruffudd-ap-cynan", "morgan-norman-era", "welsh-medieval-towns", "chronicler-of-cwmhir", "welsh-art-of-war"]),
@@ -8458,6 +8458,7 @@ def main():
     SRCCHK.leftover(out)
     import release_checks as RELC; RELC.check(out)  # release checks: search marks, promoted pages in search, structured data, section/map links, castle years, print (src/release_checks.py, 7 Dec 2026)
     import shared_names as SHN; SHN.check(out)  # new links to a person/place name shared by two pages or places stop until confirmed (src/shared_names.py, Ifan 7 Dec 2026)
+    import home_snippet_rule as HSNIP; HSNIP.check(out)  # every word on the EN and CY home pages is data-nosnippet, so Google shows the summary (Ifan, 27 Dec 2026: src/home_snippet_rule.py)
     TCHK.check(out)  # browser titles: none missing, repeated or cut mid-bracket (src/titlecheck.py)
     SCHK.cache_urls(out)   # a changed script always gets a new ?v= (src/site_checks.py, second 30 Nov 2026 review)
     count_files(out)   # Cloudflare's 20,000-file limit: warn early, stop before an upload would fail
