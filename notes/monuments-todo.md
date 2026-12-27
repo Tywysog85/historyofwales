@@ -694,23 +694,23 @@ FIRST: Dol-Wilym Burial Chamber = Gwal y Filiast, Llanglydwen (Llanboidy communi
 - [ ] Tarren Deusant Sculptured Rock & Spring (Llantrisant; Decorated stone; SAM GM406; 51.57580,-3.36938) [A]
 
 ### Swansea
-- [ ] Cross-Slab from Woodlands, Stout Hall (now in St George's Church, Reynoldston) (Reynoldston; Cross-marked stone; SAM GM089; 51.58848,-4.19621) [B]
-- [ ] Llangyfelach Cross-Base (Llangyfelach; Cross; SAM GM299; 51.67277,-3.95899) [A]
-- [ ] St Cennydd's Church Cross-shaft (Llangennith, Llanmadoc and Cheriton; Cross shaft; SAM GM621; 51.59960,-4.26999) [A]
-- [ ] St Madoc's Church cross-incised stones (Llangennith, Llanmadoc and Cheriton; Cross; SAM GM223; 51.61802,-4.25637) [A]
+- [x] Cross-Slab from Woodlands, Stout Hall (now in St George's Church, Reynoldston) (Reynoldston; Cross-marked stone; SAM GM089; 51.58848,-4.19621) [B]
+- [x] Llangyfelach Cross-Base (Llangyfelach; Cross; SAM GM299; 51.67277,-3.95899) [A]
+- [x] St Cennydd's Church Cross-shaft (Llangennith, Llanmadoc and Cheriton; Cross shaft; SAM GM621; 51.59960,-4.26999) [A]
+- [x] St Madoc's Church cross-incised stones (Llangennith, Llanmadoc and Cheriton; Cross; SAM GM223; 51.61802,-4.25637) [A]
 
 ### Torfaen
 - [x] Churchyard Cross (Llantarnam; Cross; SAM MM136; 51.63278,-3.00275) [B]
 - [x] St. Peter's Churchyard Cross, Henllys (Henllys; Cross; SAM MM309; 51.61320,-3.05909) [B]
 
 ### Vale of Glamorgan
-- [ ] Croes Antoni (St. Bride's Major; Cross; SAM GM333; 51.46484,-3.59457) [A]
-- [ ] Cross in St Mary's Churchyard (Llangan; Cross; SAM GM224; 51.50303,-3.50282) [B]
-- [ ] Llangan Celtic Cross (Llangan; Cross; SAM GM211; 51.48975,-3.50305) [A]
-- [ ] Medieval Cross in Churchyard (Llangan; Cross; SAM GM210; 51.48962,-3.50289) [B]
+- [x] Croes Antoni (St. Bride's Major; Cross; SAM GM333; 51.46484,-3.59457) [A]
+- [x] Cross in St Mary's Churchyard (Llangan; Cross; SAM GM224; 51.50303,-3.50282) [B]
+- [x] Llangan Celtic Cross (Llangan; Cross; SAM GM211; 51.48975,-3.50305) [A]
+- [x] Medieval Cross in Churchyard (Llangan; Cross; SAM GM210; 51.48962,-3.50289) [B]
 - [ ] Penarth Churchyard Cross (Now in St Augustine's Church) (Penarth; Cross; SAM GM227; 51.44154,-3.16936) [B]
 - [ ] Pillar-Cross in Llandough Churchyard (Llandough; Cross; SAM GM209; 51.45218,-3.19879) [B]
-- [ ] St Bride's Major Churchyard Cross (St. Bride's Major; Cross; SAM GM174; 51.46326,-3.59304) [B]
+- [x] St Bride's Major Churchyard Cross (St. Bride's Major; Cross; SAM GM174; 51.46326,-3.59304) [B]
 
 ### Wrexham
 - [ ] Hanmer Churchyard Cross (Hanmer; Cross; SAM FL098; 52.95208,-2.81313) [B]
