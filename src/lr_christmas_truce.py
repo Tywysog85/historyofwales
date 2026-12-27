@@ -205,7 +205,7 @@ STORY = dict(id="christmas-truce-1914-wales", era="modern", art="book", mins=11,
   pEn=P_EN, pCy=P_CY)
 
 WIRE = {"christmas-truce-1914-wales": dict(cy_slug="cadoediad-nadolig-1914-cymru", picture="c:Christmas Truce 1914 IWM Q 50719.jpg",
-    related=["welsh-christmas-customs", "male-voice-choirs"], subjects=["war", "modern"], dwb=[],
+    related=["welsh-christmas-customs", "male-voice-choirs", "william-fuller-vc"], subjects=["war", "modern"], dwb=[],
     refs=[
       (_B, "Frank Richards", "Old Soldiers Never Die", "1933 (Faded Page; still in copyright in Britain)",
        "The truce at Houplines by a private who was there.", "Y cadoediad yn Houplines gan breifat a oedd yno.", _OS),

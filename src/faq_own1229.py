@@ -1,0 +1,25 @@
+"""FAQ for the 29 December own page (src/lr_william_fuller_vc.py)."""
+FAQ = {
+    "story-william-fuller-vc.html": [
+        ("Who was William Charles Fuller VC?",
+         "William Charles Fuller was a soldier of the 2nd Battalion, the Welsh Regiment, born at Laugharne in 1884 and brought up in Swansea. He was the first Welsh soldier of the First World War to win the Victoria Cross, for carrying his wounded captain out of German fire on the Aisne on 14 September 1914.",
+         "Pwy oedd William Charles Fuller VC?",
+         "Milwr yn 2il Fataliwn Catrawd Cymru oedd William Charles Fuller, a aned yn Nhalacharn yn 1884 ac a fagwyd yn Abertawe. Ef oedd y milwr cyntaf o Gymru yn y Rhyfel Byd Cyntaf i ennill Croes Victoria, am gario’i gapten clwyfedig allan o dân yr Almaenwyr ar yr Aisne ar 14 Medi 1914."),
+        ("What did William Fuller do to win the Victoria Cross?",
+         "Near Chivy on the Aisne, Captain Mark Haggard was shot while leading an attack on a German machine gun. Fuller went out about 100 yards under very heavy rifle and machine-gun fire, carried him back to cover, dressed his wounds, fetched his rifle, and helped bring him to a barn used as a dressing station.",
+         "Beth wnaeth William Fuller i ennill Croes Victoria?",
+         "Ger Chivy ar yr Aisne, saethwyd y Capten Mark Haggard wrth arwain ymosodiad ar wn peiriant Almaenig. Aeth Fuller allan tua chanllath dan dân reifflau a gynnau peiriant trwm iawn, ei gario’n ôl i gysgod, rhwymo’i glwyfau, nôl ei reiffl, a helpu i ddod ag ef i ysgubor a ddefnyddid yn orsaf gymorth."),
+        ("What does “Stick it, Welsh” mean?",
+         "They were the words Captain Mark Haggard called to his men as he lay wounded on 14 September 1914, and the last words he spoke to Fuller. His wife had them cut on his headstone at Vendresse British Cemetery, and newspapers around the world repeated them as a picture of Welsh grit.",
+         "Beth yw ystyr “Stick it, Welsh”?",
+         "Dyna’r geiriau a alwodd y Capten Mark Haggard ar ei ddynion wrth orwedd yn glwyfedig ar 14 Medi 1914, a’r geiriau olaf a ddywedodd wrth Fuller. Rhoddodd ei wraig hwy ar ei garreg fedd ym Mynwent Brydeinig Vendresse, ac fe’u hailadroddwyd gan bapurau newydd ar draws y byd yn ddarlun o ddycnwch y Cymry."),
+        ("When and where did William Fuller die?",
+         "He died at his home, 55 Westbury Street, Swansea, on 29 December 1974, aged ninety. He was laid to rest in Oystermouth Cemetery, Mumbles, on 2 January 1975. The grave had no headstone until his family raised one in 2005.",
+         "Pryd a ble y bu farw William Fuller?",
+         "Bu farw yn ei gartref, 55 Westbury Street, Abertawe, ar 29 Rhagfyr 1974, yn naw deg oed. Fe’i rhoddwyd i orwedd ym Mynwent Ystumllwynarth, y Mwmbwls, ar 2 Ionawr 1975. Nid oedd carreg ar y bedd nes i’w deulu godi un yn 2005."),
+        ("How is William Fuller remembered in Laugharne?",
+         "A paving stone was laid in his honour at the Memorial Hall in Laugharne on 14 September 2014, a hundred years to the day after his deed, the first such stone in Wales. A silver candlestick in Laugharne church remembers him, and his name is on the Victoria Cross memorial in Llandaff Cathedral.",
+         "Sut y cofir William Fuller yn Nhalacharn?",
+         "Gosodwyd carreg balmant er anrhydedd iddo wrth y Neuadd Goffa yn Nhalacharn ar 14 Medi 2014, ganrif union wedi ei weithred, y garreg gyntaf o’r fath yng Nghymru. Mae canhwyllbren arian yn eglwys Talacharn yn ei gofio, ac mae ei enw ar gofeb Croes Victoria yn Eglwys Gadeiriol Llandaf."),
+    ],
+}
