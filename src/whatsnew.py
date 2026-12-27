@@ -11,6 +11,7 @@ The newest line must come first. The home page shows the first three.
 import daily
 
 NEWS = [
+    ("2026-12-27", "New Page: Dan Biggar", "Tudalen Newydd: Dan Biggar", "The fly-half from Morriston who won 112 caps for Wales, the 2019 Grand Slam and three Six Nations titles, kicked 23 points to beat England at the 2015 World Cup and captained Wales to their first win in South Africa.", "Y maswr o Dreforys a enillodd 112 o gapiau i Gymru, Camp Lawn 2019 a thri theitl y Chwe Gwlad, a giciodd 23 o bwyntiau i guro Lloegr yng Nghwpan y Byd 2015 ac a fu’n gapten Cymru yn eu buddugoliaeth gyntaf yn Ne Affrica.", "person-dan-biggar.html"),
     ("2026-12-26", 'The Varteg and the British Ironworks', 'Y Farteg a Gwaith Haearn y British',
      'The Varteg and the British Ironworks: the iron and coal villages on the mountain above Abersychan, from the first Varteg furnace of 1803 to the rare air furnace and engine house that still stand at the British.',
      'Y Farteg a Gwaith Haearn y British: pentrefi haearn a glo y mynydd uwchben Abersychan, o ffwrnais gyntaf y Farteg yn 1803 hyd y ffwrnais aer brin a’r tŷ injan sy’n dal i sefyll yn y British.',

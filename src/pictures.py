@@ -1917,6 +1917,9 @@ EXTRA["Bleddyn Williams 1950.jpg"] = ("Crown Studios, Wellington", "Public domai
 PAGE["person-bleddyn-williams.html"] = "c:Bleddyn Williams 1950.jpg@50% 20%"
 PAGE["person-jj-williams.html"] = "c:Stradey Park.jpg@50% 50%"
 PAGE["person-gus-risman.html"] = "c:Cardiff Bay Rugby Codebreakers (3).jpg@50% 25%"
+EXTRA["Dan Biggar 2015.jpg"] = ("Stefano Delfrate", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+    "Dan Biggar playing for the Ospreys against Zebre in Parma, 6 December 2015", "Dan Biggar yn chwarae i’r Gweilch yn erbyn Zebre yn Parma, 6 Rhagfyr 2015")
+PAGE["person-dan-biggar.html"] = "c:Dan Biggar 2015.jpg@50% 20%"
 PAGE["sport.html"] = "c:Cardiff Bay Rugby Codebreakers - geograph.org.uk - 8355595.jpg@50% 40%"
 PAGE["person-jay-harris.html"] = "g:buil-swansea-guildhall"
 PAGE["person-liam-williams.html"] = "g:place-tonypandy"
