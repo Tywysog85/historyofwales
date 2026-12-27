@@ -30,7 +30,7 @@ LONG["cyfarthfa-castle"] = dict(
         "## The furnaces",
         "The Cyfarthfa works ran until after the First World War, when it closed and was taken down to the ground.[[cite:g12-bbc-cyfarthfa]] The great stone bank of its blast furnaces still stands below the castle, and is recorded in the national monuments record.[[cite:g12-coflein-cyffurnaces]] When ground was cleared for a new store, archaeologists uncovered the remains of the works: a canal, tram lines, the foundations of coking plants and huge flues for hot air, which they recorded before the site was covered again.[[cite:g12-bbc-cyfarthfa]]",
         "## A castle for the people",
-        "In 1909 the castle was sold to Merthyr Corporation, and its grand rooms became a museum and art gallery for the people of the town.[[cite:g09-cadw-cyfarthfa]] The house of the ironmasters now keeps the story of the ironworkers, the town and its art. In 2024 the castle marked two hundred years, and the Welsh Government gave £4.5 million towards its future.[[cite:it-gov-cyfarthfa200]]",
+        "In 1909 the castle was sold to Merthyr Corporation, and its grand rooms became a museum and art gallery for the people of the town.[[cite:g09-cadw-cyfarthfa]] The house of the ironmasters now keeps the story of the ironworkers, the town and its art. In 2025 the castle marked two hundred years, and the Welsh Government, through Cadw, and Merthyr Tydfil council set aside £4.5 million between them for its conservation.[[cite:it-gov-cyfarthfa200]]",
         "Work to restore the castle and its park is going on, and the museum reopened in March 2026 after a short closure for improvements; in 2025 it welcomed more than 59,000 visitors.[[cite:it-nation-cyfarthfa-2026]] Because the work is still going on, it is worth checking the museum’s own website before you go.[[cite:g12-cyfarthfa-museum]]",
         "## Around Cyfarthfa",
         "From the castle it is a short way to the other sites of iron Merthyr: Dowlais, once the largest ironworks in the world, the line of Trevithick’s tramroad of 1804 from Penydarren, and the town where the Rising of 1831 began.[[cite:g12-dwb-guest,g09-mw-trevithick,mr-gaw-1959]] The whole story is told in my long reads Iron and tinplate and Iron, Power and Protest.",
@@ -50,7 +50,7 @@ LONG["cyfarthfa-castle"] = dict(
         "## Y ffwrneisi",
         "Bu gwaith Cyfarthfa’n gweithio hyd wedi’r Rhyfel Byd Cyntaf, pan gaeodd a chael ei dynnu i lawr i’r llawr.[[cite:g12-bbc-cyfarthfa]] Mae clawdd carreg mawr ei ffwrneisi chwyth yn dal i sefyll islaw’r castell, ac fe’i cofnodir yng nghofnod henebion y genedl.[[cite:g12-coflein-cyffurnaces]] Pan gliriwyd tir ar gyfer siop newydd, datgelodd archaeolegwyr olion y gwaith: camlas, llinellau tram, sylfeini ffyrnau golosg a ffliwiau mawr i aer poeth, a’u cofnodi cyn gorchuddio’r safle eto.[[cite:g12-bbc-cyfarthfa]]",
         "## Castell i’r bobl",
-        "Yn 1909 gwerthwyd y castell i Gorfforaeth Merthyr, a daeth ei ystafelloedd crand yn amgueddfa ac oriel gelf i bobl y dref.[[cite:g09-cadw-cyfarthfa]] Mae tŷ’r meistri haearn bellach yn cadw hanes y gweithwyr haearn, y dref a’i chelf. Yn 2024 nododd y castell ddau gan mlynedd, a rhoddodd Llywodraeth Cymru £4.5 miliwn tuag at ei ddyfodol.[[cite:it-gov-cyfarthfa200]]",
+        "Yn 1909 gwerthwyd y castell i Gorfforaeth Merthyr, a daeth ei ystafelloedd crand yn amgueddfa ac oriel gelf i bobl y dref.[[cite:g09-cadw-cyfarthfa]] Mae tŷ’r meistri haearn bellach yn cadw hanes y gweithwyr haearn, y dref a’i chelf. Yn 2025 nododd y castell ddau gan mlynedd, a neilltuodd Llywodraeth Cymru, drwy Cadw, a chyngor Merthyr Tudful £4.5 miliwn rhyngddynt ar gyfer ei gadwraeth.[[cite:it-gov-cyfarthfa200]]",
         "Mae gwaith i adfer y castell a’i barc yn mynd rhagddo, ac ailagorodd yr amgueddfa ym Mawrth 2026 wedi cau am gyfnod byr ar gyfer gwelliannau; yn 2025 croesawodd fwy na 59,000 o ymwelwyr.[[cite:it-nation-cyfarthfa-2026]] Gan fod y gwaith yn dal i fynd rhagddo, mae’n werth gwirio gwefan yr amgueddfa ei hun cyn mynd.[[cite:g12-cyfarthfa-museum]]",
         "## O gwmpas Cyfarthfa",
         "O’r castell mae’n daith fer at safleoedd eraill y Merthyr haearn: Dowlais, a fu unwaith yn waith haearn mwyaf y byd, llwybr tramffordd Trevithick yn 1804 o Benydarren, a’r dref lle dechreuodd Gwrthryfel 1831.[[cite:g12-dwb-guest,g09-mw-trevithick,mr-gaw-1959]] Adroddir yr hanes cyfan yn fy erthyglau Haearn a thunplat a Haearn, Grym a Phrotest.",
@@ -151,10 +151,10 @@ CITES["it-cadw-dowlais-engine"] = dict(
           "Tŷ peiriant chwythu o 1905–7, a godwyd i Guest, Keen and Nettlefolds i roi chwyth i’r ffwrneisi chwyth newydd yng Ngwaith Dowlais, a gwblhawyd yn 1909; rhestredig gradd II* ar 22 Awst 1975."),
     url="https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=11491", lang="en")
 CITES["it-gov-cyfarthfa200"] = dict(
-    short=("Welsh Government, 2024", "Llywodraeth Cymru, 2024"), t="Cyfarthfa celebrates 200 years with £4.5 million boost",
+    short=("Welsh Government, 2025", "Llywodraeth Cymru, 2025"), t="Cyfarthfa celebrates 200 years with £4.5 million boost",
     by=("Welsh Government news", "Newyddion Llywodraeth Cymru"),
-    note=("Welsh Government funding of £4.5 million for Cyfarthfa Castle and park, marking two hundred years since the castle was built.",
-          "Cyllid o £4.5 miliwn gan Lywodraeth Cymru i Gastell a pharc Cyfarthfa, i nodi dau gan mlynedd ers codi’r castell."),
+    note=("Published 4 July 2025: as Cyfarthfa Castle marked two hundred years, £4.5 million for urgent conservation of the oldest part of the castle and of Pont-y-Cafnau, £2.25 million each from the Welsh Government, through Cadw, and Merthyr Tydfil County Borough Council.",
+          "Cyhoeddwyd 4 Gorffennaf 2025: wrth i Gastell Cyfarthfa nodi dau gan mlynedd, £4.5 miliwn ar gyfer cadwraeth frys ar ran hynaf y castell ac ar Bont-y-Cafnau, £2.25 miliwn yr un gan Lywodraeth Cymru, drwy Cadw, a Chyngor Bwrdeistref Sirol Merthyr Tudful."),
     url="https://media.service.gov.wales/news/cyfarthfa-celebrates-200-years-with-gbp-4-5million-boost", lang="en")
 CITES["it-nation-cyfarthfa-2026"] = dict(
     short=("Nation.Cymru, 2026", "Nation.Cymru, 2026"), t="Major heritage attraction reopens after improvements",
