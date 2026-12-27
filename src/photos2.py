@@ -199,15 +199,10 @@ PERSON_PHOTOS_MORE = {
  'jj-williams': ('Stradey Park.jpg', 'Stradey Park, Llanelli, where J. J. Williams scored 165 tries in 223 games', 'Parc y Strade, Llanelli, lle sgoriodd J. J. Williams 165 cais mewn 223 gêm', 'AlexJ, public domain'),
  'gus-risman': ('Cardiff Bay Rugby Codebreakers (3).jpg', 'Gus Risman on the Rugby Codebreakers statue in Cardiff Bay', 'Gus Risman ar gerflun y Torwyr Côd ym Mae Caerdydd', 'Sionk, CC BY-SA 4.0'),
  'dan-biggar': ('Dan Biggar 2015.jpg', 'Dan Biggar playing for the Ospreys against Zebre in Parma, 6 December 2015', 'Dan Biggar yn chwarae i’r Gweilch yn erbyn Zebre yn Parma, 6 Rhagfyr 2015', 'Stefano Delfrate, CC BY-SA 2.0'),
-<<<<<<< HEAD
- 'colin-charvis': ('Wales team at RWC.jpg', 'The Wales team at the World Cup in Nantes, 9 September 2007, the day Colin Charvis came off the bench to score against Canada', 'Tîm Cymru yng Nghwpan y Byd yn Nantes, 9 Medi 2007, y diwrnod y daeth Colin Charvis oddi ar y fainc i sgorio yn erbyn Canada', 'Manuel, CC BY-SA 2.0'),
- 'jonathan-thomas-rugby': ('Millennium Stadium - Stadiwm y Mileniwm (8062048904).jpg', 'The Millennium Stadium, Cardiff, where Jonathan Thomas helped Wales win the 2008 Grand Slam', 'Stadiwm y Mileniwm, Caerdydd, lle helpodd Jonathan Thomas Gymru i ennill Camp Lawn 2008', 'Peter Broster, CC BY 2.0'),
-=======
  'colin-charvis': ('Wales team at RWC.jpg', 'The Wales team at the World Cup in Nantes, 9 September 2007, the day Colin Charvis came off the bench to score against Canada', 'Tîm Cymru yng Nghwpan y Byd yn Nantes, 9 Medi 2007, y diwrnod y daeth Colin Charvis oddi ar y fainc i sgorio yn erbyn Canada', 'Manuel, CC BY-SA 2.0'),
  'jonathan-thomas-rugby': ('Millennium Stadium - Stadiwm y Mileniwm (8062048904).jpg', 'The Millennium Stadium, Cardiff, where Jonathan Thomas helped Wales win the 2008 Grand Slam', 'Stadiwm y Mileniwm, Caerdydd, lle helpodd Jonathan Thomas Gymru i ennill Camp Lawn 2008', 'Peter Broster, CC BY 2.0'),
  'rob-howley': ('Millennium Stadium - Stadiwm y Mileniwm (8062048904).jpg', 'The Millennium Stadium, Cardiff, where Rob Howley captained Wales in the first match played there, in 1999', 'Stadiwm y Mileniwm, Caerdydd, lle bu Rob Howley yn gapten Cymru yn y gêm gyntaf yno, yn 1999', 'Peter Broster, CC BY 2.0'),
  'adam-jones-rugby': ('Liberty Stadium, Swansea - geograph.org.uk - 4996438.jpg', 'The Liberty Stadium, Swansea, home of the Ospreys, the region Adam Jones played 195 games for between 2003 and 2014', 'Stadiwm Liberty, Abertawe, cartref y Gweilch, y rhanbarth y chwaraeodd Adam Jones 195 o gemau iddo rhwng 2003 a 2014', 'Bill Boaden, CC BY-SA 2.0'),
->>>>>>> origin/main
  'lauren-price': ('Lauren_Price_in_2021.png', 'Lauren Price', 'Lauren Price', 'National Lottery Good Causes, CC BY 3.0'),
  'red-lady-of-paviland': ('Red_Lady_of_Paviland_from_feet.jpg', 'The bones of the Red Lady, stained with ochre', 'Esgyrn y Ddynes Goch, wedi’u lliwio ag ocr', 'Ethan Doyle White, CC BY-SA 3.0'),
  'caswallon': ('Cassivellaunus,_New_York_Public_Library,_version2.jpg', 'Cassivellaunus, from an old print', 'Caswallon, o hen brint', 'New York Public Library, CC BY-SA 4.0'),
