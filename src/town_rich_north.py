@@ -622,6 +622,7 @@ LONG["town-llanberis"] = dict(rich=True, en=[
     "The Snowdon Mountain Railway opened in 1896 and climbs five miles from Llanberis to the top of Yr Wyddfa. It is the only rack and pinion railway in Britain, and the summit building, Hafod Eryri, 3,560 feet above the sea, was opened by the First Minister, Rhodri Morgan, in June 2009.[[cite:g23-dp-smr,g23-bbc-hafod]]",
     "## Visiting",
     "The Victorian quarry workshops at Gilfach Ddu have housed the National Slate Museum since 1972. The workshops are temporarily closed for redevelopment. Museum Wales currently shares the collection at other venues, including the nearby Quarry Hospital.[[cite:g16-bbc-nsm2024,g16-mw-nsm2006,msl-close,msl-gov]] Llyn Peris and Llyn Padarn, the upper and lower lakes, are parted by a neck of land only 200 yards wide.[[cite:g23-lewis-llanberis]] Dolbadarn, painted by Turner among many others, still stands above the lake.[[cite:g05-cadw-dolbadarn]]",
+    "-> story-wales-new-zealand.html | The Cymry in New Zealand",
 ], cy=[
     "Gorwedd Llanberis wrth droed yr Wyddfa, dan dŵr Dolbadarn a phonciau chwarel Dinorwig.[[cite:g05-coflein-dolbadarn,g16-mw-storyofslate,g23-dp-smr]] Daw ei henw o Sant Peris, ac mae tri o bob pedwar o bobl Bro Peris yn siarad Cymraeg.[[cite:g23-lewis-llanberis,g23-gwynedd-census2021]]",
     "|| Enw | Eglwys Sant Peris[[cite:g23-lewis-llanberis]]",
@@ -635,6 +636,7 @@ LONG["town-llanberis"] = dict(rich=True, en=[
     "Agorodd Rheilffordd yr Wyddfa yn 1896, ac mae’n dringo pum milltir o Lanberis i gopa’r Wyddfa. Hi yw’r unig reilffordd rac a phiniwn ym Mhrydain, ac agorwyd yr adeilad ar y copa, Hafod Eryri, 3,560 troedfedd uwchben y môr, gan y Prif Weinidog, Rhodri Morgan, ym Mehefin 2009.[[cite:g23-dp-smr,g23-bbc-hafod]]",
     "## Ymweld",
     "Mae gweithdai Fictoraidd y chwarel yng Ngilfach Ddu wedi bod yn gartref i Amgueddfa Lechi Cymru ers 1972. Mae’r gweithdai ar gau dros dro i’w hailddatblygu. Mae Amgueddfa Cymru yn rhannu’r casgliad mewn mannau eraill yn y cyfamser, gan gynnwys Ysbyty’r Chwarel gerllaw.[[cite:g16-bbc-nsm2024,g16-mw-nsm2006,msl-close,msl-gov]] Mae Llyn Peris a Llyn Padarn, y llyn uchaf a’r isaf, wedi’u gwahanu gan wddf o dir dim ond 200 llath o led.[[cite:g23-lewis-llanberis]] Mae Dolbadarn, a baentiwyd gan Turner a llawer arall, yn dal i sefyll uwchben y llyn.[[cite:g05-cadw-dolbadarn]]",
+    "-> story-wales-new-zealand.html | Y Cymry yn Seland Newydd",
 ])
 
 LONG["town-bethesda"] = dict(rich=True, en=[
@@ -1367,6 +1369,7 @@ LONG["town-llangollen"] = dict(rich=True, en=[
     "The International Eisteddfod grew from a meeting of 1943, when men of the Allied governments in exile came to the National Eisteddfod at Bangor. Harold Tudor of the British Council brought the idea to Llangollen, in the faith that friendship between ordinary people would bring the nations closer, and in 1947 thirty-three choirs came, from seven countries overseas and from Wales, England and Scotland. More than 400,000 competitors from over 140 nations have since sung and danced on its stage, Placido Domingo had his first professional engagement in Britain here in 1968, and in 2004 the Eisteddfod was nominated for the Nobel Peace Prize.[[cite:g24-llie-history]]",
     "## Visiting",
     "The town’s stone bridge over the Dee, built in 1345 by John Trevor, Bishop of St Asaph, was counted of old among the wonders of north Wales. Llangollen has been home to the International Eisteddfod since 1947; during the pandemic the live festival could not be held in 2020, and in 2021 the organisers ran it online.[[cite:g35-llangollen-2021]] In 1955 the young Luciano Pavarotti sang here with his father in a choir from Modena that won the male choirs competition.[[cite:g24-lewis-llangollen,g15-bbc-pavarotti,g15-lime-movietone]]",
+    "-> story-jonathan-rogers-gc.html | Jonathan Rogers GC of Froncysyllte",
 ], cy=[
     "Gorwedd Llangollen yn nyffryn dwfn y Ddyfrdwy, islaw craig Dinas Brân. O’i chwmpas saif cofadeiladau brenhinoedd a thywysogion Powys, ac ers 1947 bu’n gartref i’r Eisteddfod Ryngwladol, gan groesawu cantorion a dawnswyr o bedwar ban byd.[[cite:g24-lewis-llangollen,g10-cadw-eliseg,lp-vallecrucis-coflein,g15-lime-movietone]]",
     "|| Enw | Llan Sant Collen[[cite:g24-lewis-llangollen]]",
@@ -1382,6 +1385,7 @@ LONG["town-llangollen"] = dict(rich=True, en=[
     "Tyfodd yr Eisteddfod Ryngwladol o gyfarfod yn 1943, pan ddaeth gwŷr llywodraethau alltud y Cynghreiriaid i’r Eisteddfod Genedlaethol ym Mangor. Daeth Harold Tudor o’r Cyngor Prydeinig â’r syniad i Langollen, gan gredu y byddai cyfeillgarwch rhwng pobl gyffredin yn dod â’r cenhedloedd yn nes, ac yn 1947 daeth tri chôr ar ddeg ar hugain, o saith gwlad dramor ac o Gymru, Lloegr a’r Alban. Mae dros 400,000 o gystadleuwyr o fwy na 140 o genhedloedd wedi canu a dawnsio ar ei llwyfan ers hynny, cafodd Placido Domingo ei waith proffesiynol cyntaf ym Mhrydain yma yn 1968, ac yn 2004 enwebwyd yr Eisteddfod ar gyfer Gwobr Heddwch Nobel.[[cite:g24-llie-history]]",
     "## Ymweld",
     "Cyfrifid pont garreg y dref dros y Ddyfrdwy, a godwyd yn 1345 gan John Trefor, Esgob Llanelwy, gynt ymhlith rhyfeddodau gogledd Cymru. Llangollen fu cartref yr Eisteddfod Ryngwladol ers 1947; yn ystod y pandemig ni ellid cynnal yr ŵyl fyw yn 2020, ac yn 2021 fe’i cynhaliwyd ar-lein gan y trefnwyr.[[cite:g35-llangollen-2021]] Yn 1955 canodd y Luciano Pavarotti ifanc yma gyda’i dad mewn côr o Modena a enillodd gystadleuaeth y corau meibion.[[cite:g24-lewis-llangollen,g15-bbc-pavarotti,g15-lime-movietone]]",
+    "-> story-jonathan-rogers-gc.html | Jonathan Rogers GC o Froncysyllte",
 ])
 CITES["tw-flint-wiki"] = wp("Flint, Flintshire", "Flint,_Flintshire",
                           "Flint, Y Fflint, on the Dee estuary; in 1277 Edward I began Flint Castle in his campaign to conquer Wales, the first of his ring of royal castles in Wales; in 1399 Richard II was handed over to his cousin Henry Bolingbroke in the castle; population 13,732 in 2021.",
@@ -1999,6 +2003,7 @@ LONG["town-ruabon"] = dict(rich=True, en=[
     "## The Football Association of Wales",
     "In May 1876 a meeting in the ballroom of the Wynnstay Arms at Ruabon agreed the name ‘Football Association of Wales’ and drew up its constitution. The talk ran so late that the policeman called time, but Sir Watkin Williams-Wynn, the local magistrate and member of Parliament, opened the court next door and extended the hotel’s hours. Llewelyn Kenrick became the first chairman and honorary secretary.[[cite:g24-hof-faw]]",
     "-> story-ken-rees-great-escape.html | Ken Rees and the Great Escape",
+    "-> story-jonathan-rogers-gc.html | Jonathan Rogers GC of Froncysyllte",
 ], cy=[
     "Daw enw Rhiwabon o ‘fryn Mabon’, ac mae’r pentref rhwng Clawdd Offa i’r gorllewin a Chlawdd Wat i’r dwyrain. Gwnaeth rhyfelwr-fardd, telynor, pregethwr a hanesydd i gyd eu henw yma.[[cite:g24-cpat-ruabon,pv-parry-dwb,pt-apjohn-dwb,g24-dwb-powel]]",
     "|| Enw Cymraeg | Rhiwabon, ‘bryn Mabon’[[cite:g24-cpat-ruabon]]",
@@ -2019,6 +2024,7 @@ LONG["town-ruabon"] = dict(rich=True, en=[
     "## Cymdeithas Bêl-droed Cymru",
     "Ym mis Mai 1876 cytunodd cyfarfod yn ystafell ddawns y Wynnstay Arms yn Rhiwabon ar yr enw ‘Football Association of Wales’ a llunio’i chyfansoddiad. Aeth y siarad mor hwyr nes i’r plismon alw amser, ond agorodd Syr Watkin Williams-Wynn, ynad ac aelod seneddol yr ardal, y llys drws nesaf ac estyn oriau’r gwesty. Daeth Llewelyn Kenrick yn gadeirydd ac ysgrifennydd mygedol cyntaf.[[cite:g24-hof-faw]]",
     "-> story-ken-rees-great-escape.html | Ken Rees a’r Dihangiad Mawr",
+    "-> story-jonathan-rogers-gc.html | Jonathan Rogers GC o Froncysyllte",
 ])
 LONG["town-overton-on-dee"] = dict(rich=True, en=[
     "Overton, Owrtyn, stands on high ground above the Dee in Maelor Saesneg, and its churchyard is ringed by yews of great age. It is a small place today, but it was a borough of Edward I, the seat of the old hundred of Maelor, and the home of one of the Seven Wonders of Wales.[[cite:g24-lewis-overton,g24-cpat-overton]]",

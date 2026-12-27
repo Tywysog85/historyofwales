@@ -568,6 +568,14 @@ EXTRA = {
            "The Old College, Aberystwyth", "Yr Hen Goleg, Aberystwyth"),
     "Amundsen-scott-south pole station 2007.jpg": ("Bill Spindler, U.S. Antarctic Program, National Science Foundation", "Public domain", "https://creativecommons.org/publicdomain/mark/1.0/",
            "The South Pole, with its marker and flags", "Pegwn y De, â’i nod a’i faneri"),
+    "Caerphilly aerial.jpg": ("Cadw", "OGL v1.0", "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/1/",
+           "Caerphilly from the air", "Caerffili o’r awyr"),
+    "Big Pit, Blaenavon - geograph.org.uk - 2872479.jpg": ("Chris Andrews", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+           "Big Pit, Blaenavon", "Pwll Mawr, Blaenafon"),
+    "Pontcysyllte Aqueduct from the south end.jpg": ("DeFacto", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",
+           "The Pontcysyllte Aqueduct from its south end", "Traphont Ddŵr Pontcysyllte o’r pen deheuol"),
+    "The official programme. New Zealand v Wales. Cardiff Arms Park, December 16th, 1905. Printed and published by Rees' Electric Press, Plymouth Street, Cardiff, in conjunction with the Welsh Football (21311280700).jpg": ("National Library of New Zealand", "No known copyright restrictions", "https://www.flickr.com/commons/usage/",
+           "The official programme for New Zealand v Wales, 16 December 1905", "Rhaglen swyddogol Seland Newydd v Cymru, 16 Rhagfyr 1905"),
     "Dan yr Ogof caves (9085).jpg": ("Nilfanion", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",
            "The figure of a cave diver at the water’s edge in the show caves of Dan yr Ogof", "Ffigur deifiwr ogofâu ar lan y dŵr yn ogofâu arddangos Dan yr Ogof"),
     "Hendre'r ywydd open hearth.jpg": ("Sionk", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -1937,6 +1945,10 @@ PAGE["person-gus-risman.html"] = "c:Cardiff Bay Rugby Codebreakers (3).jpg@50% 2
 EXTRA["Dan Biggar 2015.jpg"] = ("Stefano Delfrate", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
     "Dan Biggar playing for the Ospreys against Zebre in Parma, 6 December 2015", "Dan Biggar yn chwarae i’r Gweilch yn erbyn Zebre yn Parma, 6 Rhagfyr 2015")
 PAGE["person-dan-biggar.html"] = "c:Dan Biggar 2015.jpg@50% 20%"
+EXTRA["Wales team at RWC.jpg"] = ("Manuel", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+    "The Wales team at the World Cup in Nantes, 9 September 2007, the day Colin Charvis came off the bench to score against Canada", "Tîm Cymru yng Nghwpan y Byd yn Nantes, 9 Medi 2007, y diwrnod y daeth Colin Charvis oddi ar y fainc i sgorio yn erbyn Canada")
+PAGE["person-colin-charvis.html"] = "c:Wales team at RWC.jpg@30% 45%"
+PAGE["person-jonathan-thomas-rugby.html"] = "c:Millennium Stadium - Stadiwm y Mileniwm (8062048904).jpg@50% 50%"
 PAGE["sport.html"] = "c:Cardiff Bay Rugby Codebreakers - geograph.org.uk - 8355595.jpg@50% 40%"
 PAGE["person-jay-harris.html"] = "g:buil-swansea-guildhall"
 PAGE["person-liam-williams.html"] = "g:place-tonypandy"

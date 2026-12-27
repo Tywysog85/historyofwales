@@ -1,0 +1,25 @@
+"""FAQ for the 10 February Facebook page (src/lr_gipsy_daniels_boxer.py, src/lr_jonathan_rogers_gc.py)."""
+FAQ = {
+    "story-jonathan-rogers-gc.html": [
+        ("Who was Jonathan Rogers GC?",
+         "He was a sailor from Froncysyllte, near Llangollen, born on 16 September 1920. He was coxswain of HMAS Voyager in the Australian navy, and was awarded the George Cross for what he did when she was sunk in 1964.",
+         "Pwy oedd Jonathan Rogers GC?",
+         "Morwr o Froncysyllte, ger Llangollen, a aned ar 16 Medi 1920. Ef oedd cocsyn HMAS Voyager yn llynges Awstralia, a dyfarnwyd Croes Siôr iddo am yr hyn a wnaeth pan suddwyd hi yn 1964."),
+        ("What happened to HMAS Voyager?",
+         "On the evening of 10 February 1964 she crossed in front of the aircraft carrier HMAS Melbourne off Jervis Bay, New South Wales, and was cut in two. There were 314 men on board, and 82 of them died.",
+         "Beth a ddigwyddodd i HMAS Voyager?",
+         "Gyda’r nos ar 10 Chwefror 1964 croesodd o flaen y llong awyrennau HMAS Melbourne oddi ar Fae Jervis, De Cymru Newydd, a thorrwyd hi’n ddwy. Roedd 314 o ddynion ar ei bwrdd, a bu farw 82 ohonynt."),
+        ("Why was he awarded the George Cross?",
+         "He took charge of more than fifty men trapped in the dark, sent as many as he could towards the hatches that would open, and led those who could not escape in a prayer and a hymn. The award is dated 19 March 1965.",
+         "Pam y dyfarnwyd Croes Siôr iddo?",
+         "Cymerodd ofal o fwy na hanner cant o ddynion a oedd yn gaeth yn y tywyllwch, anfonodd gynifer ag y gallai at yr hatsys a agorai, ac arweiniodd y rhai na allent ddianc mewn gweddi ac emyn. 19 Mawrth 1965 yw dyddiad y dyfarniad."),
+        ("What hymn did they sing on the Voyager?",
+         "Abide with Me. Alan Hellier, a radio operator who was probably the last man to get out of that part of the ship alive, remembered it.",
+         "Pa emyn a ganwyd ar y Voyager?",
+         "Abide with Me. Alan Hellier a’i cofiai, gweithredwr radio a’r olaf, yn ôl pob tebyg, i ddod allan o’r rhan honno o’r llong yn fyw."),
+        ("Where is Jonathan Rogers remembered?",
+         "His George Cross is in the Hall of Valour at the Australian War Memorial in Canberra. Rogers Park at Woy Woy was named after him in 1986, and there is a memorial to the men of the Voyager at Huskisson on Jervis Bay.",
+         "Ble y cofir Jonathan Rogers?",
+         "Mae ei Groes Siôr yn yr Hall of Valour yng Nghofeb Ryfel Awstralia yn Canberra. Enwyd Rogers Park yn Woy Woy ar ei ôl yn 1986, ac mae cofeb i ddynion y Voyager yn Huskisson ar Fae Jervis."),
+    ],
+}
