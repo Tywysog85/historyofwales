@@ -175,6 +175,43 @@ dialog h2{font-size:1.45rem;line-height:1.15;overflow-wrap:break-word;margin-rig
 </style>"""
 
 
+# A model saved with its own Cymraeg button (Ifan, 26 Dec 2026; Cwmhir first on the site) changes its own words both ways,
+# so CY_JS would only fight it. The site's words join the button's list instead, tools/recon_cy/<id>.json winning over
+# the model's own copy, and this short script starts the viewer in the language of the page it was opened from and keeps
+# the links to the site in the language showing.
+BUTTON_JS = r"""<script id="hw-cy">(function () {
+  var here = location.search + location.hash, from = "", cy = /[?#&](lang=)?cy\b/.test(here);
+  try { from = new URL(document.referrer).pathname; } catch (e) {}
+  if (cy || /^\/(cy|en)\//.test(from)) try { sessionStorage.setItem("tour-cymraeg", cy || /^\/cy\//.test(from) ? "cy" : "en"); } catch (e) {}
+  function links() {
+    var w = document.documentElement.lang === "cy";
+    [].forEach.call(document.querySelectorAll('a[href*="/en/3d/"],a[href*="/cy/3d/"]'), function (a) { a.href = a.href.replace(/\/(en|cy)\/3d\//, w ? "/cy/3d/" : "/en/3d/"); });
+    [].forEach.call(document.querySelectorAll('a[href="https://historyofwales.cymru/"],a[href="https://historyofwales.cymru/cy/"]'), function (a) { a.href = "https://historyofwales.cymru/" + (w ? "cy/" : ""); });
+  }
+  new MutationObserver(links).observe(document.documentElement, {attributes: true, attributeFilter: ["lang"]});
+  document.addEventListener("DOMContentLoaded", links);
+})();</script>"""
+
+
+def own_button(s, words, titles, back_txt, mb):
+    """Give the model's own Cymraeg button the site's words. titles: (English, Cymraeg) for the page and the short form."""
+    import json
+    start = s.index('<script id="cymraeg-words">')
+    k = s.index("const WORDS = ", start) + len("const WORDS = ")
+    own, n = json.JSONDecoder().raw_decode(s[k:])
+    (t_en, t_cy), (_, short_cy) = titles
+    site = json.loads("{" + re.search(r'var T = \{(.*?)"__TEN__"', CY_JS, re.S).group(1).rstrip().rstrip(",") + "}")
+    site.update({t_en: t_cy, back_txt: f"{short_cy} mewn 3D: am y model hwn", "← " + back_txt: f"← {short_cy} mewn 3D: am y model hwn",
+                 f"About {mb} MB to load: best on Wi-Fi.": f"Tua {mb} MB i’w lwytho: gorau ar Wi-Fi.",
+                 "The 3D could not load. Please check your connection and try again.": "Methodd y 3D lwytho. Gwiriwch eich cysylltiad a rhowch gynnig arall arni.",
+                 "Try again": "Rhoi cynnig arall"})
+    own["text"] = {**site, **own["text"], **words.get("text", {})}
+    for part in ("attr", "canvas"):
+        own[part] = {**own.get(part, {}), **words.get(part, {})}
+    s = s[:k] + json.dumps(own, ensure_ascii=False).replace("<", "\\u003c") + s[k + n:]
+    return s[:start] + BUTTON_JS + "\n" + s[start:]
+
+
 def gate(s, rid, mb):
     """The tap-to-start screen and the site's own head tags. Ifan's model and code are not touched."""
     sys.path.insert(0, os.path.join(ROOT, "src"))
@@ -210,6 +247,9 @@ def gate(s, rid, mb):
         import json
         x = json.load(open(cyx, encoding="utf-8"))
         x.pop("_about", None)
+    short = lambda t: t.split(" in about")[0].split(" tua ")[0].split(" yn ")[0].split(" in ")[0]  # noqa: E731
+    if 'id="cymraeg-words"' in s:
+        return own_button(s, x, ((t_en, t_cy), (short(t_en), short(t_cy))), back_txt, mb)
     xs = json.dumps(x, ensure_ascii=False) if x else "{}"
     s = s.replace("</body>", CY_JS.replace("__CYX__", xs).replace("__TENS__", t_en.split(" in about")[0].split(" in ")[0]).replace("__TEN__", t_en).replace("__TCYS__", t_cy.split(" tua ")[0].split(" yn ")[0]).replace("__TCY__", t_cy) + "\n</body>", 1)
     return s
