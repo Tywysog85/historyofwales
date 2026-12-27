@@ -1957,6 +1957,10 @@ EXTRA["Wales team at RWC.jpg"] = ("Manuel", "CC BY-SA 2.0", "https://creativecom
     "The Wales team at the World Cup in Nantes, 9 September 2007, the day Colin Charvis came off the bench to score against Canada", "Tîm Cymru yng Nghwpan y Byd yn Nantes, 9 Medi 2007, y diwrnod y daeth Colin Charvis oddi ar y fainc i sgorio yn erbyn Canada")
 PAGE["person-colin-charvis.html"] = "c:Wales team at RWC.jpg@30% 45%"
 PAGE["person-jonathan-thomas-rugby.html"] = "c:Millennium Stadium - Stadiwm y Mileniwm (8062048904).jpg@50% 50%"
+PAGE["person-rob-howley.html"] = "c:Millennium Stadium - Stadiwm y Mileniwm (8062048904).jpg@50% 50%"
+EXTRA["Liberty Stadium, Swansea - geograph.org.uk - 4996438.jpg"] = ("Bill Boaden", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0/",
+    "The Liberty Stadium, Swansea, home of the Ospreys, the region Adam Jones played 195 games for between 2003 and 2014", "Stadiwm Liberty, Abertawe, cartref y Gweilch, y rhanbarth y chwaraeodd Adam Jones 195 o gemau iddo rhwng 2003 a 2014")
+PAGE["person-adam-jones-rugby.html"] = "c:Liberty Stadium, Swansea - geograph.org.uk - 4996438.jpg@50% 50%"
 PAGE["sport.html"] = "c:Cardiff Bay Rugby Codebreakers - geograph.org.uk - 8355595.jpg@50% 40%"
 PAGE["person-jay-harris.html"] = "g:buil-swansea-guildhall"
 PAGE["person-liam-williams.html"] = "g:place-tonypandy"
